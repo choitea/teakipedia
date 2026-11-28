@@ -2034,21 +2034,26 @@
       : "";
     var origin = tea.origin || "";
     if (!opt.best) origin = shortText(origin, 90);
+    var headMedia = tea.photo
+      ? '<span class="qr-photo"><img src="' +
+        esc(photoSrc(tea.photo)) +
+        '" alt="" loading="lazy" width="46" height="46" /></span>'
+      : '<span class="qr-glyph" style="background:' +
+        tea.accent +
+        "1f;color:" +
+        tea.accent +
+        ";border-color:" +
+        tea.accent +
+        '55">' +
+        esc(tea.hanja) +
+        "</span>";
     return (
       '<article class="qr-card' +
       (opt.best ? " best" : "") +
       '">' +
       (opt.best ? '<span class="qr-badge">' + esc(t("quiz.best")) + "</span>" : "") +
       '<div class="qr-head">' +
-      '<span class="qr-glyph" style="background:' +
-      tea.accent +
-      "1f;color:" +
-      tea.accent +
-      ";border-color:" +
-      tea.accent +
-      '55">' +
-      esc(tea.hanja) +
-      "</span>" +
+      headMedia +
       '<span class="qr-id"><b>' +
       esc(tea.name) +
       '</b><span class="qr-native">' +
