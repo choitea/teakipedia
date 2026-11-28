@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-24",
- "note": "티백 211종·16개 브랜드. 제품명은 각 브랜드가 실제로 판매하는 라인만 실었습니다. 트와이닝은 공식 사이트(twinings.co.uk)의 Fruit & Herbal·Redbush 라인, 타바론은 공식몰의 허브차 카테고리, 아마드티는 아마드티 공식 스토어의 허브차·과일차, 아만프리미엄티는 공식몰의 티백 상품을 옮겼습니다. 우림 온도·시간은 트와이닝(끓는 물 3분)·타바론(100℃ 5분)·아마드티(100℃ 5분)가 공식 안내를 밝혀 그대로 적었고(brewSource: brand), 오설록·아만프리미엄티처럼 온도를 밝히지 않은 곳은 같은 차종의 일반 기준을 따랐습니다(brewSource: category). 무카페인 여부는 허브·과일 인퓨전을 caffeine: false로 두고, 마테가 든 아만프리미엄티 로스트 인 초콜릿만 true로 적었습니다. 같은 차의 10·50·100개입과 퍼플 리필처럼 용량만 다른 포장은 대표 1종으로 합쳤고, 잎차 전용 제품, 여러 차가 섞인 선물·시음 세트, 콜드브루 전용, 티 파우더와 아만프리미엄티의 17종 중 택1 묶음 상품은 넣지 않았습니다. 제품 사진은 각 브랜드·판매처의 공개 상품 이미지를 560×560 흰 배경으로 정리해 넣었습니다(출처는 각 항목의 photo 필드). 2026-11-24 베질루르(스리랑카) 19종을 신규 브랜드로 추가하고 아마드티 공식 단품 23종을 보강했다. 베질루르 우림은 글로벌 공식몰 제품 페이지 안내를 우선 적용했고, 무카페인 제품의 카페인 단계 태그는 기존 다수 표기(c-none)로 통일했다.",
+ "updated": "2026-11-29",
+ "note": "티백 219종·17개 브랜드. 제품명은 각 브랜드가 실제로 판매하는 라인만 실었습니다. 트와이닝은 공식 사이트(twinings.co.uk)의 Fruit & Herbal·Redbush 라인, 타바론은 공식몰의 허브차 카테고리, 아마드티는 아마드티 공식 스토어의 허브차·과일차, 아만프리미엄티는 공식몰의 티백 상품을 옮겼습니다. 우림 온도·시간은 트와이닝(끓는 물 3분)·타바론(100℃ 5분)·아마드티(100℃ 5분)가 공식 안내를 밝혀 그대로 적었고(brewSource: brand), 오설록·아만프리미엄티처럼 온도를 밝히지 않은 곳은 같은 차종의 일반 기준을 따랐습니다(brewSource: category). 무카페인 여부는 허브·과일 인퓨전을 caffeine: false로 두고, 마테가 든 아만프리미엄티 로스트 인 초콜릿만 true로 적었습니다. 같은 차의 10·50·100개입과 퍼플 리필처럼 용량만 다른 포장은 대표 1종으로 합쳤고, 잎차 전용 제품, 여러 차가 섞인 선물·시음 세트, 콜드브루 전용, 티 파우더와 아만프리미엄티의 17종 중 택1 묶음 상품은 넣지 않았습니다. 제품 사진은 각 브랜드·판매처의 공개 상품 이미지를 560×560 흰 배경으로 정리해 넣었습니다(출처는 각 항목의 photo 필드). 2026-11-24 베질루르(스리랑카) 19종을 신규 브랜드로 추가하고 아마드티 공식 단품 23종을 보강했다. 베질루르 우림은 글로벌 공식몰 제품 페이지 안내를 우선 적용했고, 무카페인 제품의 카페인 단계 태그는 기존 다수 표기(c-none)로 통일했다. 2026-11-29 아일레스(독일 Eilles) 디럭스 25개입 8종을 신규 브랜드로 추가했다. 아일레스 우림은 같은 차종의 일반 기준을 따랐다(brewSource: category).",
  "brands": {
   "twinings": {
    "name": "Twinings",
@@ -93,6 +93,13 @@
    "country": "UK",
    "zh-CN": "立顿",
    "zh-TW": "立頓"
+  },
+  "eilles": {
+   "name": "Eilles",
+   "ko": "아일레스",
+   "country": "DE",
+   "zh-CN": "Eilles",
+   "zh-TW": "Eilles"
   },
   "tavalon": {
    "name": "Tavalon",
@@ -7699,6 +7706,253 @@
    ],
    "temp": 95,
    "type": "fruit"
+  },
+  {
+   "bag": "2.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "fruit",
+   "id": "eilles-apple",
+   "name": {
+    "en": "Apple Fruits",
+    "ko": "애플",
+    "zh-CN": "苹果果茶",
+    "zh-TW": "蘋果果茶"
+   },
+   "note": {
+    "en": "A red fruit infusion of hibiscus and apple pieces — sweet-tart, and famous in Korea as the bag behind café apple-yuja tea.",
+    "ko": "히비스커스에 사과 조각을 더한 붉은 과일차. 새콤달콤한 맛으로 카페 사과유자차에 쓰이는 티백으로도 유명합니다.",
+    "zh-CN": "洛神花配苹果片的红色果茶，酸甜可口，也是韩国咖啡馆苹果柚子茶用的茶包。",
+    "zh-TW": "洛神花配蘋果片的紅色果茶，酸甜可口，也是韓國咖啡館蘋果柚子茶用的茶包。"
+   },
+   "seconds": 300,
+   "tags": [
+    "a-fruit",
+    "k-sweet",
+    "s-hot",
+    "s-iced",
+    "c-none",
+    "p-dessert"
+   ],
+   "temp": 100,
+   "type": "fruit"
+  },
+  {
+   "bag": "2.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "fruit",
+   "id": "eilles-summer-berries",
+   "name": {
+    "en": "Summer Berries",
+    "ko": "썸머베리",
+    "zh-CN": "夏日莓果",
+    "zh-TW": "夏日莓果"
+   },
+   "note": {
+    "en": "Hibiscus and rosehip with strawberry and raspberry aroma — bright and tart, especially good iced.",
+    "ko": "히비스커스와 로즈힙에 딸기·라즈베리 향을 입힌 여름 베리 블렌드. 차갑게 마시면 새콤함이 또렷합니다.",
+    "zh-CN": "洛神花与玫瑰果配草莓、覆盆子香的夏日莓果拼配，冷饮酸爽分明。",
+    "zh-TW": "洛神花與玫瑰果配草莓、覆盆子香的夏日莓果拼配，冷飲酸爽分明。"
+   },
+   "seconds": 300,
+   "tags": [
+    "a-fruit",
+    "k-sweet",
+    "s-hot",
+    "s-iced",
+    "c-none",
+    "m-refresh"
+   ],
+   "temp": 100,
+   "type": "fruit"
+  },
+  {
+   "bag": "1.25g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "herb",
+   "id": "eilles-chamomile",
+   "name": {
+    "en": "Chamomile",
+    "ko": "캐모마일",
+    "zh-CN": "洋甘菊",
+    "zh-TW": "洋甘菊"
+   },
+   "note": {
+    "en": "Pure chamomile flowers in the German style, with a soft apple-like sweetness for the evening.",
+    "ko": "카모마일 꽃만 담은 독일식 허브티. 사과를 닮은 은은한 단향이 밤 시간에 잘 어울립니다.",
+    "zh-CN": "只用洋甘菊花的德式花草茶，带苹果般的淡淡甜香，适合夜晚。",
+    "zh-TW": "只用洋甘菊花的德式花草茶，帶蘋果般的淡淡甜香，適合夜晚。"
+   },
+   "seconds": 240,
+   "tags": [
+    "a-floral",
+    "k-sweet",
+    "s-hot",
+    "c-none",
+    "m-calm",
+    "t-night"
+   ],
+   "temp": 95,
+   "type": "herb"
+  },
+  {
+   "bag": "1.75g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "herb",
+   "id": "eilles-peppermint",
+   "name": {
+    "en": "Peppermint",
+    "ko": "페퍼민트",
+    "zh-CN": "薄荷",
+    "zh-TW": "薄荷"
+   },
+   "note": {
+    "en": "Cool peppermint leaves that leave the palate clean — a light cup after a meal.",
+    "ko": "페퍼민트 잎의 청량감이 입안을 깔끔하게 정리합니다. 식후 한 잔으로 가볍습니다.",
+    "zh-CN": "薄荷叶的清凉让口腔清爽，饭后一杯正好。",
+    "zh-TW": "薄荷葉的清涼讓口腔清爽，飯後一杯正好。"
+   },
+   "seconds": 240,
+   "tags": [
+    "a-herb",
+    "k-crisp",
+    "s-hot",
+    "s-iced",
+    "c-none",
+    "m-refresh"
+   ],
+   "temp": 100,
+   "type": "herb"
+  },
+  {
+   "bag": "2g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "herb",
+   "id": "eilles-rooibos-vanilla",
+   "name": {
+    "en": "Rooibos Vanilla",
+    "ko": "루이보스 바닐라",
+    "zh-CN": "路易波士香草",
+    "zh-TW": "路易波士香草"
+   },
+   "note": {
+    "en": "South African rooibos with vanilla — caffeine-free, and lovely as a milk latte.",
+    "ko": "남아공 루이보스에 바닐라 향을 더했습니다. 카페인이 없어 우유를 넣은 라테로도 좋습니다.",
+    "zh-CN": "南非路易波士配香草香，无咖啡因，加奶做拿铁也很好。",
+    "zh-TW": "南非路易波士配香草香，無咖啡因，加奶做拿鐵也很好。"
+   },
+   "seconds": 300,
+   "tags": [
+    "a-roast",
+    "k-sweet",
+    "s-hot",
+    "s-milk",
+    "c-none",
+    "m-cozy"
+   ],
+   "temp": 100,
+   "type": "herb"
+  },
+  {
+   "bag": "1.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": true,
+   "guideGroup": "black",
+   "id": "eilles-assam-special",
+   "name": {
+    "en": "Assam Special",
+    "ko": "아쌈 스페셜",
+    "zh-CN": "阿萨姆特级",
+    "zh-TW": "阿薩姆特級"
+   },
+   "note": {
+    "en": "Broken Assam in Eilles' special grade — deep malt that stands up in milk tea.",
+    "ko": "아쌈 홍차를 잘게 부순 스페셜 등급. 몰트 향이 진해 밀크티 베이스로 힘이 좋습니다.",
+    "zh-CN": "碎形阿萨姆特级红茶，麦芽香浓，做奶茶基底有力。",
+    "zh-TW": "碎形阿薩姆特級紅茶，麥芽香濃，做奶茶基底有力。"
+   },
+   "seconds": 180,
+   "tags": [
+    "a-malt",
+    "k-sweet",
+    "s-hot",
+    "s-milk",
+    "c-high",
+    "b-full"
+   ],
+   "temp": 95,
+   "type": "black"
+  },
+  {
+   "bag": "1.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": true,
+   "guideGroup": "black",
+   "id": "eilles-darjeeling-royal",
+   "name": {
+    "en": "Darjeeling Royal",
+    "ko": "다즐링 로얄",
+    "zh-CN": "大吉岭皇家",
+    "zh-TW": "大吉嶺皇家"
+   },
+   "note": {
+    "en": "A royal Darjeeling blend with muscatel notes — best taken clear and light.",
+    "ko": "다즐링의 머스캣 향을 살린 로얄 블렌드. 맑게 우려 가볍게 마시기 좋습니다.",
+    "zh-CN": "带麝香葡萄香的大吉岭皇家拼配，清饮轻盈。",
+    "zh-TW": "帶麝香葡萄香的大吉嶺皇家拼配，清飲輕盈。"
+   },
+   "seconds": 180,
+   "tags": [
+    "a-floral",
+    "k-crisp",
+    "s-hot",
+    "c-mid",
+    "b-light"
+   ],
+   "temp": 95,
+   "type": "black"
+  },
+  {
+   "bag": "1.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": true,
+   "guideGroup": "black",
+   "id": "eilles-earl-grey",
+   "name": {
+    "en": "Earl Grey Premium",
+    "ko": "얼그레이 프리미엄",
+    "zh-CN": "伯爵茶",
+    "zh-TW": "伯爵茶"
+   },
+   "note": {
+    "en": "A black-tea blend with clear bergamot — bright enough to take a slice of lemon.",
+    "ko": "홍차 블렌드에 베르가못 향을 입힌 프리미엄 얼그레이. 향이 또렷해 레몬을 곁들여도 좋습니다.",
+    "zh-CN": "红茶拼配配佛手柑香的优质伯爵茶，香气清晰，配柠檬也好。",
+    "zh-TW": "紅茶拼配配佛手柑香的優質伯爵茶，香氣清晰，配檸檬也好。"
+   },
+   "seconds": 180,
+   "tags": [
+    "a-floral",
+    "k-crisp",
+    "s-hot",
+    "s-milk",
+    "c-high",
+    "p-dessert"
+   ],
+   "temp": 95,
+   "type": "black"
   }
  ]
 }
