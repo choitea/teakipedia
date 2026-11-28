@@ -92,6 +92,13 @@
       thumb: "images/store/fin-milk-evap.jpg"
     },
     {
+      id: "milk-carnation",
+      q: "카네이션 무가당 연유",
+      title: { ko: "카네이션 무가당 연유 405g", en: "Carnation evaporated milk 405g", "zh-CN": "雀巢三花淡奶 405g", "zh-TW": "雀巢三花淡奶 405g", ja: "カーネーション エバミルク 405g", yue: "三花淡奶 405g" },
+      note: { ko: "홍콩 밀크티의 정석, 네슬레 카네이션", en: "Nestlé Carnation, the classic for Hong Kong milk tea", "zh-CN": "港式奶茶的经典之选", "zh-TW": "港式奶茶的經典之選", yue: "港式奶茶嘅經典之選" },
+      price: 5850
+    },
+    {
       id: "black-ceylon-bag",
       q: "실론 홍차 티백",
       title: { ko: "실론 홍차 티백 (대용량)", en: "Ceylon black tea bags, large pack", "zh-CN": "锡兰红茶茶包（大包装）", "zh-TW": "錫蘭紅茶茶包（大包裝）", ja: "セイロン紅茶ティーバッグ", yue: "錫蘭紅茶茶包（大包）" },
