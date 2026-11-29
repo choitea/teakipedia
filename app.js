@@ -1312,7 +1312,7 @@
     var facts = [
       [t("fact.temp"), item.tempRange],
       [t("fact.leaf"), item.leaf + " / " + item.water],
-      [t("fact.first"), fmtDur(item.steeps[0])]
+      [t("fact.first"), fmtDur(item.steeps[0]) + (!isGroup && item.rounds ? " · " + item.rounds : "")]
     ];
     if (!isGroup && item.caffeine) {
       var cf2 = item.caffeine;
@@ -1355,9 +1355,7 @@
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
-    var meta =
-      esc(item.groupName) +
-      (isGroup ? " · " + esc(t("unit.teas", { n: item.count })) : " · " + esc(item.rounds || ""));
+    var meta = isGroup ? esc(item.groupName) + " · " + esc(t("unit.teas", { n: item.count })) : "";
 
     return (
       '<article class="tea-card' +
@@ -1380,9 +1378,9 @@
       esc(item.name) +
       '</b><span class="tea-native">' +
       nativeLine.join(" · ") +
-      '</span><span class="tea-meta">' +
-      meta +
-      "</span></span>" +
+      "</span>" +
+      (isGroup ? '<span class="tea-meta">' + meta + "</span>" : "") +
+      "</span>" +
       '<span class="tea-caret"><svg width="17" height="17"><use href="#ic-caret"/></svg></span>' +
       "</div>" +
       '<p class="tea-oneline">' +
