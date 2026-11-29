@@ -2102,7 +2102,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Harmanı",
-    "oneLine": "Hong Kong'un cha chaan teng'lerinde yeniden doğan İngiliz sütlü çayı — güçlü, Seylan bazlı bir dem, güçlü Seylan çayı notaları ve buharlaştırılmış sütün yuvarlak tatlılığıyla.",
+    "oneLine": "Esasen Seylan siyah çayı üzerine kurulu bir Hong Kong sütlü çayı harmanı — şekersiz buharlaştırılmış sütle ünlü Hong Kong sütlü çayına (ipek çorap sütlü çayı) dönüşür.",
     "oxidation": "95%",
     "ratioNote": "200 ml için 8 g; süt damak tadınıza göre",
     "rounds": "Tek demleme",

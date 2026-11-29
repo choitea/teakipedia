@@ -2098,7 +2098,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-hongkong": {
     "name": "Trà Pha Trộn Hồng Kông (Hong Kong Blending)",
-    "oneLine": "Trà sữa kiểu Anh tái sinh trong các quán cha chaan teng của Hồng Kông — nền Ceylon mạnh với nốt trà Ceylon đậm và vị ngọt tròn của sữa đặc không đường (sữa bay hơi).",
+    "oneLine": "Blend trà đen chuyên dụng cho trà sữa Hồng Kông, với trà đen Ceylon là nguyên liệu chính — khi gặp sữa đặc không đường, nó trở thành món trà sữa Hồng Kông nổi tiếng (trà sữa vớ lụa).",
     "oxidation": "95%",
     "ratioNote": "8 g cho 200 ml; sữa tùy khẩu vị",
     "rounds": "Pha một lần",

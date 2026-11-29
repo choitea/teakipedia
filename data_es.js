@@ -2102,7 +2102,7 @@ window.TEAFaiDataEs = (function () {
   },
   "blend-hongkong": {
     "name": "Mezcla de Hong Kong",
-    "oneLine": "El té con leche británico renacido en los cha chaan teng de Hong Kong: una infusión fuerte con base de Ceilán, con notas intensas de té de Ceilán y el dulzor redondo de la leche evaporada.",
+    "oneLine": "Una mezcla de té con leche de Hong Kong construida principalmente sobre té negro de Ceilán: con leche evaporada sin azúcar se convierte en el famoso té con leche de Hong Kong (té con leche de media de seda).",
     "oxidation": "95%",
     "ratioNote": "8 g por 200 ml; leche al gusto",
     "rounds": "Una sola preparación",
