@@ -7805,8 +7805,12 @@ window.TEAFaiCulture = [
      "p": "태국의 차옌(Thai tea)은 타이 티 믹스로 진하게 우린 홍차에 연유를 넣어 섞은 뒤 얼음이 가득 찬 컵에 붓고, 마지막으로 무가당 연유를 한 번 더 부어 마무리하는 음료입니다. 특유의 주황빛은 차 자체의 색에 바닐라 등 향료를 더한 태국식 블렌드에서 오며, 달고 진한 맛이 매운 태국 음식과 잘 어울립니다. 말레이시아의 테타릭(Teh Tarik)은 '당긴 차'라는 뜻으로, 뜨거운 밀크티를 두 컵 사이로 길게 주고받으며 거품을 내고 온도를 맞춥니다. 인도계 무슬림 노점인 마막에서 발전한 기술로, 길게 당길수록 거품이 풍성하고 질감이 부드러워집니다. 두 음료 모두 연유의 진한 단맛이 중심에 있다는 공통점이 있습니다."
     },
     {
-     "h": "영국과 일본 — 우유를 넣는 두 가지 방식",
-     "p": "영국에서는 홍차에 우유를 조금 더하는 방식이 표준이 됐습니다. 우유를 먼저 넣는 MIF(Milk In First)와 차를 먼저 넣는 TIF(Tea In First)를 두고 150년 넘게 논쟁이 이어질 만큼 일상 깊숙이 자리 잡은 음료입니다. 우유 단백질의 대부분을 차지하는 카제인이 75도 이상에서 변성되기 때문에 먼저 넣는 편이 낫다는 것이 왕립화학회의 조언이었습니다. 일본의 로열 밀크티는 반대 방향의 발명입니다. 1965년 립톤이 등록해 판매한 이름으로, 립톤과 제휴를 맺었던 교토의 회사에서 처음 선보였습니다. 차를 물에 우린 뒤 우유를 더하는 대신 우유(또는 우유와 물)에 잎을 직접 넣고 끓이듯 우려내 훨씬 진하고 크리미한 맛을 냅니다. 이름과 달리 영국 왕실과는 관계없는, 일본에서 태어난 밀크티입니다."
+     "h": "영국 — 우유를 먼저 넣을까, 나중에 넣을까",
+     "p": "영국에서는 홍차에 우유를 조금 더하는 방식이 표준이 됐습니다. 영국에서 '차(tea)'라고 하면 대개 밀크티를 가리킬 만큼 일상 깊숙이 자리 잡은 음료입니다. 우유를 먼저 넣는 MIF(Milk In First)와 차를 먼저 넣는 TIF(Tea In First)를 두고 150년 넘게 논쟁이 이어져 왔습니다. 우유 단백질의 대부분을 차지하는 카제인이 75도 이상에서 변성돼 맛이 달라질 수 있으니 먼저 넣는 편이 낫다는 것이 왕립화학회의 조언이었습니다. 다만 정해진 정답은 없고, 대부분 자라면서 마셔 온 방식 그대로 만듭니다."
+    },
+    {
+     "h": "로열 밀크티와 런던 포그 — 카페의 밀크티",
+     "p": "일본의 로열 밀크티는 영국식과 반대 방향의 발명입니다. 1965년 립톤이 등록해 판매한 이름으로, 립톤과 제휴를 맺었던 교토의 회사에서 처음 선보였습니다. 차를 우린 뒤 우유를 더하는 대신, 적은 물로 진하게 우린 차에 우유를 넣고 냄비에서 함께 데우거나 아예 우유에 잎을 직접 넣어 끓이듯 우려내기 때문에 훨씬 진하고 크리미합니다. 이름과 달리 영국 왕실과는 관계가 없습니다. 캐나다의 런던 포그는 카페 문화가 낳은 밀크티로, 1990년대 밴쿠버에서 시작됐습니다. 얼그레이에 스팀 밀크와 바닐라 시럽을 더한 음료이며, 이름의 '포그(안개)'는 스팀 밀크의 뽀얀 거품을 가리킵니다. 만드는 법은 컵에 바닐라 시럽을 두르고, 진하게 우린 얼그레이에 설탕을 녹인 뒤, 데운 우유를 홍차와 2 대 1에서 1 대 1 비율로 붓는 순서입니다. 두유와 헤이즐넛 시럽을 쓴 시애틀 포그, 아이리시 브렉퍼스트로 만드는 더블린 포그, 라벤더를 더한 빅토리아 포그처럼 도시 이름을 딴 변형도 여럿 생겼습니다."
     },
     {
      "h": "소금과 버터의 밀크티 — 몽골과 티베트",
@@ -7839,8 +7843,12 @@ window.TEAFaiCulture = [
      "p": "Thailand's cha yen starts with strong tea brewed from a Thai tea mix, stirred with sweetened condensed milk, poured over a cup full of ice, and finished with a float of evaporated milk on top. Its orange glow comes from Thai blends that add flavourings such as vanilla to the leaf, and its rich sweetness is made to stand beside spicy food. Malaysia's teh tarik, literally 'pulled tea', is made by pouring hot milk tea back and forth between two vessels from a height, which builds foam and brings it to drinking temperature. The technique grew up in the mamak stalls run by Indian Muslim vendors; the longer the pull, the silkier the foam. Both drinks put the deep sweetness of condensed milk at the centre."
     },
     {
-     "h": "Britain and Japan — two ways of meeting milk",
-     "p": "In Britain, the standard is a little milk added to black tea — and the choice between MIF (milk in first) and TIF (tea in first) has fuelled debate for over 150 years. The Royal Society of Chemistry once advised milk first, because casein, most of milk's protein, denatures above 75°C. Japan's royal milk tea took the opposite path. The name was registered and sold by Lipton in 1965, first served by Lipton's partner company in Kyoto. Instead of steeping in water and adding milk, the leaves are simmered directly in milk, or milk and water, producing a far richer, creamier cup. Despite the name, it has nothing to do with royalty — it is a milk tea born in Japan."
+     "h": "Britain — milk first, or tea first?",
+     "p": "In Britain, the standard is a little milk added to black tea — 'tea' there usually means milk tea, so deeply is it woven into daily life. The choice between MIF (milk in first) and TIF (tea in first) has fuelled debate for over 150 years. The Royal Society of Chemistry once advised milk first, because casein, most of milk's protein, denatures above 75°C and can change the taste. There is no settled answer, though; most people simply make it the way they grew up with."
+    },
+    {
+     "h": "Royal milk tea and the London fog — café milk teas",
+     "p": "Japan's royal milk tea took the opposite path from the British cup. The name was registered and sold by Lipton in 1965, first served by Lipton's partner company in Kyoto. Instead of steeping tea and adding milk, a small amount of water brews the leaves strong, milk is added and warmed together in the pan — or the leaves are simmered directly in milk — making a far richer, creamier drink. Despite the name, it has nothing to do with royalty. Canada's London fog is a café-born milk tea that began in Vancouver in the 1990s: Earl Grey with steamed milk and vanilla syrup, the 'fog' being the pale foam of the steamed milk. To make it, coat the cup with vanilla syrup, dissolve sugar in strongly brewed Earl Grey, then pour in warmed milk at two parts milk to one part tea, down to equal parts. City-named variants followed, such as the Seattle fog with soy milk and hazelnut syrup, the Dublin fog made with Irish breakfast tea, and the Victoria fog with lavender."
     },
     {
      "h": "Salt and butter — Mongolia and Tibet",
@@ -7873,8 +7881,12 @@ window.TEAFaiCulture = [
      "p": "泰国的泰式茶（cha yen）先用泰国茶混合料泡出浓茶，加入加糖炼乳搅匀，倒进装满冰块的杯子，最后在表面再淋上一层淡奶。它的橙色光泽来自泰国拼配茶在茶叶中加入的香草等香料，浓郁的甜味正好搭配辛辣食物。马来西亚的拉茶（teh tarik）字面意思就是“拉出来的茶”：把热奶茶在两个容器之间高高地来回拉倒，打出泡沫并降到适饮的温度。这门手艺源自印度穆斯林经营的嘛嘛档（mamak），拉得越长，泡沫越绵密。两种饮品都以炼乳浓郁的甜味为核心。"
     },
     {
-     "h": "英国与日本——与牛奶相遇的两种方式",
-     "p": "在英国，标准做法是在红茶里加一点牛奶，而先加奶（MIF，milk in first）还是先倒茶（TIF，tea in first）之争已经持续了150多年。英国皇家化学学会曾建议先加奶，因为牛奶蛋白质的大部分——酪蛋白——在75°C以上会变性。日本的皇家奶茶则走了相反的路。这个名字由立顿在1965年注册并销售，最初由立顿在京都的合作公司推出。它不用水冲泡再加奶，而是把茶叶直接放进牛奶（或牛奶与水）中小火煮泡，成品浓郁得多、口感也更顺滑。尽管名字里有“皇家”，它与王室毫无关系，是一款诞生于日本的奶茶。"
+     "h": "英国——先加奶，还是先倒茶？",
+     "p": "在英国，标准做法是在红茶里加一点牛奶——在那里，“茶”通常指的就是奶茶，它已深深融入日常生活。MIF（milk in first，先加奶）与 TIF（tea in first，先倒茶）之间的选择，已经引发了 150 多年的争论。英国皇家化学学会（Royal Society of Chemistry）曾建议先加奶，因为酪蛋白（casein）——牛奶蛋白质的主要成分——在 75°C 以上会变性，从而改变味道。不过，这个问题并没有定论；大多数人只是按照自己从小习惯的方式来泡。"
+    },
+    {
+     "h": "皇家奶茶与伦敦雾——咖啡馆里的奶茶",
+     "p": "日本的皇家奶茶走了一条与英国那杯截然相反的路。这个名字由立顿（Lipton）在 1965 年注册并销售，最初由立顿在京都（Kyoto）的合作公司推出。它不是泡好茶再加奶，而是用少量水把茶叶泡浓，再加入牛奶在锅里一起加热——或者直接把茶叶放进牛奶里小火慢煮——做出口感浓郁得多的奶香饮品。尽管名字里有“皇家”二字，它其实与王室毫无关系。加拿大的伦敦雾（London fog）是诞生于咖啡馆的奶茶，1990 年代起源于温哥华：伯爵茶（Earl Grey）配蒸奶和香草糖浆，所谓“雾”指的就是蒸奶那层淡淡的奶泡。做法是先在杯壁淋上香草糖浆，在泡得浓浓的伯爵茶里溶化糖，再倒入加热好的牛奶，比例从两份奶对一份茶到一比一不等。后来还出现了以城市命名的各种变体，比如用豆奶和榛子糖浆的西雅图雾（Seattle fog）、用爱尔兰早餐茶（Irish breakfast）的都柏林雾（Dublin fog），以及加了薰衣草的维多利亚雾（Victoria fog）。"
     },
     {
      "h": "盐与黄油——蒙古与西藏",
@@ -7907,8 +7919,12 @@ window.TEAFaiCulture = [
      "p": "泰國的泰式茶（cha yen）先用泰國茶混合料泡出濃茶，加入加糖煉乳攪勻，倒進裝滿冰塊的杯子，最後在表面再淋上一層淡奶。它的橙色光澤來自泰國拼配茶在茶葉中加入的香草等香料，濃郁的甜味正好搭配辛辣食物。馬來西亞的拉茶（teh tarik）字面意思就是「拉出來的茶」：把熱奶茶在兩個容器之間高高地來回拉倒，打出泡沫並降到適飲的溫度。這門手藝源自印度穆斯林經營的嘛嘛檔（mamak），拉得越長，泡沫越綿密。兩種飲品都以煉乳濃郁的甜味為核心。"
     },
     {
-     "h": "英國與日本——與牛奶相遇的兩種方式",
-     "p": "在英國，標準做法是在紅茶裡加一點牛奶，而先加奶（MIF，milk in first）還是先倒茶（TIF，tea in first）之爭已經持續了150多年。英國皇家化學學會曾建議先加奶，因為牛奶蛋白質的大部分——酪蛋白——在75°C以上會變性。日本的皇家奶茶則走了相反的路。這個名字由立頓在1965年註冊並銷售，最初由立頓在京都的合作公司推出。它不用水沖泡再加奶，而是把茶葉直接放進牛奶（或牛奶與水）中小火煮泡，成品濃郁得多、口感也更順滑。儘管名字裡有「皇家」，它與王室毫無關係，是一款誕生於日本的奶茶。"
+     "h": "英國——先加奶，還是先倒茶？",
+     "p": "在英國，標準做法是在紅茶裡加一點牛奶——在那裡，「茶」通常指的就是奶茶，它已深深融入日常生活。MIF（milk in first，先加奶）與 TIF（tea in first，先倒茶）之間的選擇，已經引發了 150 多年的爭論。英國皇家化學學會（Royal Society of Chemistry）曾建議先加奶，因為酪蛋白（casein）——牛奶蛋白質的主要成分——在 75°C 以上會變性，從而改變味道。不過，這個問題並沒有定論；大多數人只是按照自己從小習慣的方式來泡。"
+    },
+    {
+     "h": "皇家奶茶與倫敦霧——咖啡館裡的奶茶",
+     "p": "日本的皇家奶茶走了一條與英國那杯截然相反的路。這個名字由立頓（Lipton）在 1965 年註冊並銷售，最初由立頓在京都（Kyoto）的合作公司推出。它不是泡好茶再加奶，而是用少量水把茶葉泡濃，再加入牛奶在鍋裡一起加熱——或者直接把茶葉放進牛奶裡小火慢煮——做出口感濃郁得多的奶香飲品。儘管名字裡有「皇家」二字，它其實與王室毫無關係。加拿大的倫敦霧（London fog）是誕生於咖啡館的奶茶，1990 年代起源於溫哥華：伯爵茶（Earl Grey）配蒸奶和香草糖漿，所謂「霧」指的就是蒸奶那層淡淡的奶泡。做法是先在杯壁淋上香草糖漿，在泡得濃濃的伯爵茶裡溶化糖，再倒入加熱好的牛奶，比例從兩份奶對一份茶到一比一不等。後來還出現了以城市命名的各種變體，比如用豆奶和榛子糖漿的西雅圖霧（Seattle fog）、用愛爾蘭早餐茶（Irish breakfast）的都柏林霧（Dublin fog），以及加了薰衣草的維多利亞霧（Victoria fog）。"
     },
     {
      "h": "鹽與黃油——蒙古與西藏",
@@ -7941,8 +7957,12 @@ window.TEAFaiCulture = [
      "p": "タイのチャーイェンは、タイティーミックスで濃く淹れた紅茶に加糖練乳を混ぜ、氷でいっぱいのグラスに注ぎ、最後にエバミルクを表面に浮かべて仕上げます。あのオレンジ色の輝きは、バニラなどの香料を茶葉に加えたタイブレンドによるもので、濃厚な甘さは辛い料理の脇役として生まれました。マレーシアのテタレは文字通り「引っ張ったお茶」で、熱いミルクティーを二つの容器の間で高く注ぎ往復させ、泡を立てて飲み頃の温度まで下げます。インド系ムスリムの屋台「ママッ」で育まれた技術で、長く引くほど泡がきめ細かくなります。どちらの飲み物も、練乳の深い甘さが中心にあります。"
     },
     {
-     "h": "イギリスと日本 ― ミルクとの二つの出会い方",
-     "p": "イギリスでは紅茶に少量のミルクを加えるのが標準で、先にミルクを入れるMIF（milk in first）か、先にお茶を注ぐTIF（tea in first）かをめぐる論争は150年以上続いています。王立化学会はかつて、先にミルクを入れるよう助言しました。牛乳のタンパク質の大半を占めるカゼインが75°C以上で変性するためです。日本のロイヤルミルクティーはその逆を行きました。この名称は1965年にリプトンが登録して販売したもので、最初に提供したのは京都にあったリプトンの提携会社です。お湯で淹れてからミルクを加えるのではなく、茶葉をミルク（またはミルクと水）の中で直接煮出すため、はるかに濃厚でクリーミーな一杯になります。名前に反して王室とは無関係で、日本で生まれたミルクティーです。"
+     "h": "イギリス — 先にミルクか、先に紅茶か？",
+     "p": "イギリスでは、紅茶に少量のミルクを加えるのが標準で、現地では「tea（お茶）」といえば普通はミルクティーを指すほど、日常生活に深く溶け込んでいます。MIF（milk in first＝先にミルク）と TIF（tea in first＝先に紅茶）のどちらにするかは、150年以上にわたって議論の的になってきました。英国王立化学会（Royal Society of Chemistry）はかつて、先にミルクを入れるよう勧めました。牛乳のたんぱく質の大部分を占めるカゼイン（casein）が75°Cを超えると変性し、味を変えてしまうからです。とはいえ結論は出ておらず、ほとんどの人は子どもの頃から慣れた方法で作っています。"
+    },
+    {
+     "h": "ロイヤルミルクティーとロンドンフォグ — カフェのミルクティー",
+     "p": "日本のロイヤルミルクティーは、イギリス式とは正反対の道をたどりました。その名は1965年にリプトン（Lipton）が登録・販売したもので、最初に提供したのは京都（Kyoto）にあったリプトンの提携会社でした。紅茶を淹れてからミルクを加えるのではなく、少量の水で茶葉を濃く抽出し、そこにミルクを加えて鍋で一緒に温める——あるいは茶葉をミルクで直接煮出す——ことで、はるかに濃厚でクリーミーな一杯に仕上げます。名前に反して、王室とは何の関係もありません。カナダのロンドンフォグ（London fog）は、1990年代にバンクーバーで生まれたカフェ発のミルクティーです。アールグレイ（Earl Grey）にスチームミルクとバニラシロップを合わせたもので、「フォグ（霧）」とはスチームミルクの淡い泡のこと。作り方は、カップにバニラシロップを回しかけ、濃く淹れたアールグレイに砂糖を溶かし、そこへ温めたミルクをミルク2：紅茶1から1：1までの割合で注ぎます。その後、都市名を冠したバリエーションも生まれました。豆乳とヘーゼルナッツシロップを使うシアトルフォグ（Seattle fog）、アイリッシュブレックファスト（Irish breakfast）で作るダブリンフォグ（Dublin fog）、ラベンダーを加えたヴィクトリアフォグ（Victoria fog）などです。"
     },
     {
      "h": "塩とバター——モンゴルとチベット",
@@ -7975,8 +7995,12 @@ window.TEAFaiCulture = [
      "p": "泰國嘅泰式茶（cha yen）先用泰國茶混合料沖出濃茶，加入加糖煉奶拌勻，倒落裝滿冰嘅杯，最後喺面頭再淋一層淡奶。佢嗰種橙色光澤，來自泰國拼配茶喺茶葉加入雲呢拿等香料，濃郁嘅甜味正係為咗配辛辣食物而設。馬來西亞嘅拉茶（teh tarik）字面就係「拉出嚟嘅茶」：將熱奶茶喺兩個容器之間高高來回拉倒，打出泡沫並降到啱飲嘅溫度。呢門手藝源自印度穆斯林經營嘅嘛嘛檔（mamak），拉得越長，泡越綿密。兩種飲品都以煉奶濃郁嘅甜味為核心。"
     },
     {
-     "h": "英國同日本——同牛奶相遇嘅兩種方式",
-     "p": "喺英國，標準做法係喺紅茶加少少牛奶，而先落奶（MIF，milk in first）定先倒茶（TIF，tea in first）之爭，已經持續咗150幾年。英國皇家化學學會曾經建議先落奶，因為牛奶蛋白質嘅大部分——酪蛋白——喺75°C以上會變性。日本嘅皇家奶茶就走相反嘅路。呢個名由立頓喺1965年註冊並推出市場，最初由立頓喺京都嘅合作公司供應。佢唔係用水沖茶再加奶，而係將茶葉直接放入牛奶（或者牛奶加水）入面細火煲出嚟，成品濃郁好多、口感亦更順滑。雖然個名有「皇家」兩個字，但同王室完全無關，係一款喺日本誕生嘅奶茶。"
+     "h": "英國——先落奶，定先斟茶？",
+     "p": "喺英國，標準做法係喺紅茶加少少奶——喺嗰度，「茶」通常就係指奶茶，佢已經深深融入日常生活之中。MIF（milk in first，先落奶）同 TIF（tea in first，先斟茶）點樣揀，已經爭論咗超過150年。英國皇家化學學會（Royal Society of Chemistry）曾經建議先落奶，因為酪蛋白（casein）——牛奶蛋白質嘅主要成分——喺75°C以上會變性，可能會改變味道。不過，呢個問題並冇定論；大多數人都係按返自己由細到大嘅習慣嚟沖。"
+    },
+    {
+     "h": "皇家奶茶同倫敦霧——咖啡店嘅奶茶",
+     "p": "日本嘅皇家奶茶同英國嗰杯行咗完全相反嘅路。呢個名由立頓（Lipton）喺1965年註冊同發售，最初由立頓喺京都（Kyoto）嘅合作公司推出。佢唔係沖好茶再加奶，而係用少量水將茶葉焗到好濃，再加奶入鍋一齊加熱——或者直接將茶葉放入牛奶慢火煮——做出一杯濃郁得多、奶香十足嘅飲品。雖然個名有「皇家」兩個字，但其實同王室完全冇關係。加拿大嘅倫敦霧（London fog）係誕生於咖啡店嘅奶茶，1990年代源自溫哥華：伯爵茶（Earl Grey）配蒸奶同雲呢拿糖漿，所謂「霧」就係蒸奶上面嗰層淡色奶泡。做法係先喺杯邊淋上雲呢拿糖漿，將糖溶入沖得濃濃嘅伯爵茶，再倒入加熱好嘅牛奶，比例由兩份奶對一份茶到一比一不等。之後仲出現咗以城市命名嘅變奏版，例如用豆奶同榛子糖漿嘅西雅圖霧（Seattle fog）、用愛爾蘭早餐茶（Irish breakfast）嘅都柏林霧（Dublin fog），同埋加咗薰衣草嘅維多利亞霧（Victoria fog）。"
     },
     {
      "h": "鹽同牛油——蒙古同西藏",
@@ -8009,8 +8033,12 @@ window.TEAFaiCulture = [
      "p": "थाईलैंड की चा येन थाई टी मिक्स से बनी तेज़ चाय से शुरू होती है, जिसे मीठे गाढ़े दूध (कंडेंस्ड मिल्क) के साथ मिलाकर बर्फ़ से भरे गिलास में उड़ेला जाता है और ऊपर से वाष्पित दूध की एक परत डालकर पूरा किया जाता है। इसकी नारंगी चमक थाई मिश्रणों से आती है, जिनमें पत्तियों में वेनिला जैसे सुगंधित तत्व मिलाए जाते हैं, और इसकी भरपूर मिठास तीखे खाने के साथ खड़ी होने के लिए बनाई गई है। मलेशिया की तेह तारिक, जिसका शाब्दिक अर्थ है 'खींची हुई चाय', गर्म मिल्क टी को ऊँचाई से दो बर्तनों के बीच बार-बार उड़ेलकर बनाई जाती है, जिससे झाग बनता है और वह पीने योग्य तापमान पर आ जाती है। यह तकनीक भारतीय मुस्लिम विक्रेताओं के मामाक स्टॉलों में विकसित हुई; जितना लंबा खींचा जाए, झाग उतना ही रेशमी होता है। दोनों पेयों के केंद्र में गाढ़े दूध की गहरी मिठास है।"
     },
     {
-     "h": "ब्रिटेन और जापान — दूध से मिलने के दो तरीके",
-     "p": "ब्रिटेन में काली चाय में थोड़ा दूध मिलाना आम बात है — और MIF (पहले दूध) तथा TIF (पहले चाय) के बीच का चुनाव 150 से अधिक वर्षों से बहस को हवा देता आया है। रॉयल सोसाइटी ऑफ़ केमिस्ट्री ने एक बार पहले दूध डालने की सलाह दी थी, क्योंकि दूध के प्रोटीन का अधिकांश हिस्सा, केसीन, 75°C से ऊपर विकृत हो जाता है। जापान की रॉयल मिल्क टी ने उल्टा रास्ता अपनाया। यह नाम 1965 में लिप्टन द्वारा पंजीकृत और बेचा गया, और सबसे पहले क्योटो में लिप्टन की साझेदार कंपनी ने इसे परोसा। पानी में भिगोकर दूध मिलाने के बजाय, पत्तियों को सीधे दूध में, या दूध और पानी में, धीमी आँच पर पकाया जाता है, जिससे कहीं अधिक गाढ़ा और मलाईदार प्याला बनता है। नाम के बावजूद, इसका शाही परिवार से कोई लेना-देना नहीं है — यह जापान में जन्मी मिल्क टी है।"
+     "h": "ब्रिटेन — पहले दूध, या पहले चाय?",
+     "p": "ब्रिटेन में आम तरीका है काली चाय में थोड़ा-सा दूध मिलाना — वहाँ 'चाय' का मतलब आमतौर पर दूध वाली चाय ही होता है, इतनी गहराई से यह रोज़मर्रा की ज़िंदगी में रची-बसी है। MIF (milk in first, पहले दूध) और TIF (tea in first, पहले चाय) के बीच का चुनाव 150 से भी ज़्यादा वर्षों से बहस का विषय बना हुआ है। Royal Society of Chemistry ने एक बार पहले दूध डालने की सलाह दी थी, क्योंकि दूध के प्रोटीन का अधिकांश हिस्सा, casein, 75°C से ऊपर विकृत हो जाता है और स्वाद बदल सकता है। हालांकि इसका कोई तय जवाब नहीं है; ज़्यादातर लोग बस उसी तरह बनाते हैं जैसे वे बनाते हुए बड़े हुए हैं।"
+    },
+    {
+     "h": "रॉयल मिल्क टी और London fog — कैफ़े वाली दूध चाय",
+     "p": "जापान की रॉयल मिल्क टी ने ब्रिटिश कप से उलटा रास्ता अपनाया। यह नाम 1965 में Lipton द्वारा पंजीकृत और बेचा गया था, और इसे सबसे पहले Kyoto में Lipton की साझेदार कंपनी ने परोसा था। चाय बनाकर उसमें दूध मिलाने के बजाय, थोड़े-से पानी में पत्तियों को गाढ़ा काढ़ा जाता है, फिर दूध मिलाकर पैन में साथ गरम किया जाता है — या पत्तियों को सीधे दूध में ही उबाला जाता है — जिससे कहीं ज़्यादा गाढ़ा और मलाईदार पेय बनता है। नाम के बावजूद, इसका राजघराने से कोई लेना-देना नहीं है। कनाडा का London fog कैफ़े में जन्मी एक दूध चाय है जो 1990 के दशक में Vancouver में शुरू हुई: Earl Grey, भाप से गरम दूध और वेनिला सिरप के साथ, जहाँ 'fog' (कोहरा) भाप वाले दूध की हल्की झाग को कहते हैं। इसे बनाने के लिए कप में वेनिला सिरप लगाएँ, गाढ़ी बनी Earl Grey में चीनी घोलें, फिर गरम दूध डालें — दो भाग दूध और एक भाग चाय के अनुपात से लेकर बराबर-बराबर हिस्सों तक। इसके बाद शहरों के नाम वाले रूप भी आए, जैसे सोया दूध और हेज़लनट सिरप वाला Seattle fog, Irish breakfast चाय से बना Dublin fog, और लैवेंडर वाला Victoria fog।"
     },
     {
      "h": "नमक और मक्खन — मंगोलिया और तिब्बत",
@@ -8043,8 +8071,12 @@ window.TEAFaiCulture = [
      "p": "ชาเย็นของไทยเริ่มต้นจากชาเข้มที่ชงจากผงชาไทยผสม ผสมกับนมข้นหวาน เทลงบนแก้วที่เต็มไปด้วยน้ำแข็ง และปิดท้ายด้วยการราดนมระเหยไว้ด้านบน สีส้มเรืองรองของมันมาจากชาผสมแบบไทยที่เติมแต่งกลิ่นอย่างวานิลลาลงในใบชา และความหวานเข้มข้นของมันถูกออกแบบมาให้ทานคู่กับอาหารรสเผ็ด ส่วนเต๊ะตาริก (teh tarik) ของมาเลเซีย ซึ่งแปลตรงตัวว่า 'ชาดึง' ทำโดยเทชานมร้อนกลับไปกลับมาระหว่างภาชนะสองใบจากที่สูง ซึ่งทำให้เกิดฟองและลดอุณหภูมิลงจนดื่มได้ เทคนิคนี้เติบโตขึ้นในร้านมามัก (mamak) ที่ดำเนินการโดยพ่อค้าชาวอินเดียมุสลิม ยิ่งดึงนาน ฟองก็ยิ่งเนียน ทั้งสองเครื่องดื่มให้ความหวานเข้มข้นของนมข้นเป็นหัวใจสำคัญ"
     },
     {
-     "h": "อังกฤษและญี่ปุ่น — สองวิธีในการเจอกับนม",
-     "p": "ในอังกฤษ มาตรฐานคือการเติมนมเล็กน้อยลงในชาดำ — และการเลือกระหว่าง MIF (ใส่นมก่อน) กับ TIF (ใส่ชาก่อน) ได้จุดประเด็นถกเถียงมานานกว่า 150 ปี ราชสมาคมเคมี (Royal Society of Chemistry) เคยแนะนำให้ใส่นมก่อน เพราะเคซีน (casein) ซึ่งเป็นโปรตีนส่วนใหญ่ของนม จะเสียสภาพเมื่ออุณหภูมิสูงกว่า 75°C ชานมโรยัลของญี่ปุ่นเดินไปในทิศทางตรงกันข้าม ชื่อนี้ถูกจดทะเบียนและจำหน่ายโดยลิปตัน (Lipton) ในปี 1965 และเสิร์ฟครั้งแรกโดยบริษัทพันธมิตรของลิปตันในเกียวโต แทนที่จะแช่ใบชาในน้ำแล้วเติมนม ใบชาจะถูกเคี่ยวโดยตรงในนม หรือนมผสมน้ำ ทำให้ได้ชาที่เข้มข้นและครีมมี่กว่ามาก แม้จะมีชื่อเช่นนั้น มันก็ไม่เกี่ยวข้องกับราชวงศ์เลย — มันคือชานมที่เกิดในญี่ปุ่น"
+     "h": "อังกฤษ — ใส่นมก่อน หรือใส่ชาก่อน?",
+     "p": "ในอังกฤษ วิธีมาตรฐานคือเติมนมเล็กน้อยลงในชาดำ คำว่า 'ชา' ที่นั่นมักหมายถึงชานม เพราะมันฝังลึกอยู่ในชีวิตประจำวันเหลือเกิน การเลือกระหว่าง MIF (milk in first ใส่นมก่อน) กับ TIF (tea in first ใส่ชาก่อน) เป็นประเด็นถกเถียงกันมานานกว่า 150 ปี Royal Society of Chemistry เคยแนะนำให้ใส่นมก่อน เพราะเคซีน (casein) ซึ่งเป็นโปรตีนส่วนใหญ่ในนมจะเสียสภาพเมื่ออุณหภูมิสูงกว่า 75°C และอาจทำให้รสชาติเปลี่ยนไป อย่างไรก็ตาม เรื่องนี้ยังไม่มีคำตอบตายตัว คนส่วนใหญ่ก็แค่ชงตามแบบที่ตัวเองคุ้นเคยมาตั้งแต่เด็ก"
+    },
+    {
+     "h": "รอยัลมิลก์ทีและลอนดอนฟ็อก — ชานมสไตล์คาเฟ่",
+     "p": "รอยัลมิลก์ทีของญี่ปุ่นเดินไปในทิศทางตรงกันข้ามกับชาอังกฤษ ชื่อนี้ได้รับการจดทะเบียนและวางจำหน่ายโดย Lipton ในปี 1965 และเสิร์ฟครั้งแรกโดยบริษัทคู่ค้าของ Lipton ในเกียวโต แทนที่จะชงชาแล้วเติมนม จะใช้น้ำเพียงเล็กน้อยชงใบชาให้เข้มข้น จากนั้นเติมนมแล้วอุ่นไปด้วยกันในหม้อ หรือเคี่ยวใบชาในนมโดยตรง ทำให้ได้เครื่องดื่มที่เข้มข้นและครีมมี่กว่ามาก แม้ชื่อจะฟังดูสูงศักดิ์ แต่จริง ๆ แล้วไม่ได้เกี่ยวข้องกับราชวงศ์เลย ส่วนลอนดอนฟ็อก (London fog) ของแคนาดาเป็นชานมที่ถือกำเนิดในคาเฟ่ โดยเริ่มขึ้นที่แวนคูเวอร์ในช่วงทศวรรษ 1990 ประกอบด้วยเอิร์ลเกรย์ นมที่อุ่นด้วยไอน้ำ และไซรัปวานิลลา โดยคำว่า 'fog' (หมอก) หมายถึงฟองสีอ่อนของนมที่ตีด้วยไอน้ำ วิธีทำคือเคลือบแก้วด้วยไซรัปวานิลลา ละลายน้ำตาลลงในเอิร์ลเกรย์ที่ชงเข้มข้น แล้วรินนมอุ่นตามลงไปในอัตราส่วนนมสองส่วนต่อชาหนึ่งส่วน หรือลดลงจนถึงสัดส่วนเท่ากัน จากนั้นก็มีชานมรุ่นที่ตั้งชื่อตามเมืองต่าง ๆ ตามมา เช่น ซีแอตเทิลฟ็อก (Seattle fog) ที่ใช้นมถั่วเหลืองและไซรัปเฮเซลนัต ดับลินฟ็อก (Dublin fog) ที่ทำจากชาไอริชเบรกฟาสต์ และวิกตอเรียฟ็อก (Victoria fog) ที่ใส่ลาเวนเดอร์"
     },
     {
      "h": "เกลือและเนย — มองโกเลียและทิเบต",
@@ -8077,8 +8109,12 @@ window.TEAFaiCulture = [
      "p": "Cha yen của Thái Lan bắt đầu bằng trà đậm pha từ hỗn hợp trà Thái, khuấy với sữa đặc có đường, rót lên một ly đầy đá, và hoàn thiện bằng một lớp sữa bay hơi phủ lên trên. Màu cam rực của nó đến từ các hỗn hợp trà Thái có thêm hương liệu như vani vào lá trà, và vị ngọt đậm của nó được tạo ra để sánh cùng món ăn cay. Teh tarik của Malaysia, nghĩa đen là 'trà kéo', được làm bằng cách rót trà sữa nóng qua lại giữa hai vật chứa từ trên cao, tạo bọt và đưa trà về nhiệt độ uống được. Kỹ thuật này phát triển ở các quầy mamak do người Hồi giáo gốc Ấn điều hành; kéo càng dài, bọt càng mịn. Cả hai thức uống đều đặt vị ngọt sâu của sữa đặc làm trung tâm."
     },
     {
-     "h": "Anh và Nhật Bản — hai cách gặp sữa",
-     "p": "Ở Anh, chuẩn mực là cho một ít sữa vào trà đen — và lựa chọn giữa MIF (milk in first, cho sữa trước) và TIF (tea in first, cho trà trước) đã châm ngòi tranh luận hơn 150 năm. Hiệp hội Hóa học Hoàng gia (Royal Society of Chemistry) từng khuyên cho sữa trước, vì casein, phần lớn protein của sữa, bị biến tính ở nhiệt độ trên 75°C. Trà sữa hoàng gia của Nhật Bản đi theo con đường ngược lại. Tên gọi này được Lipton đăng ký và bán vào năm 1965, lần đầu được phục vụ bởi công ty đối tác của Lipton ở Kyoto. Thay vì ngâm lá trong nước rồi thêm sữa, lá trà được đun liu riu trực tiếp trong sữa, hoặc sữa và nước, tạo ra một ly trà đậm đà và béo ngậy hơn nhiều. Dù mang tên như vậy, nó chẳng liên quan gì đến hoàng gia — đó là trà sữa sinh ra ở Nhật Bản."
+     "h": "Anh — cho sữa trước, hay cho trà trước?",
+     "p": "Ở Anh, cách pha chuẩn là thêm một chút sữa vào trà đen — từ 'trà' ở đó thường có nghĩa là trà sữa, bởi nó đã ăn sâu vào đời sống hằng ngày đến thế. Việc lựa chọn giữa MIF (milk in first, cho sữa trước) và TIF (tea in first, cho trà trước) đã làm dấy lên tranh luận suốt hơn 150 năm. Royal Society of Chemistry từng khuyên nên cho sữa trước, vì casein, thành phần chiếm phần lớn protein trong sữa, sẽ biến tính ở nhiệt độ trên 75°C và có thể làm thay đổi hương vị. Tuy vậy, vẫn chưa có đáp án dứt khoát; hầu hết mọi người chỉ đơn giản pha theo cách mà họ đã quen từ nhỏ."
+    },
+    {
+     "h": "Trà sữa hoàng gia và London fog — những món trà sữa kiểu quán cà phê",
+     "p": "Trà sữa hoàng gia của Nhật Bản đi theo hướng ngược lại với tách trà của người Anh. Cái tên này được Lipton đăng ký và bán ra vào năm 1965, và được phục vụ lần đầu bởi công ty đối tác của Lipton tại Kyoto. Thay vì pha trà rồi thêm sữa, người ta dùng một lượng nước nhỏ để ủ lá trà thật đậm, sau đó thêm sữa và đun ấm cùng nhau trong nồi — hoặc hầm lá trà trực tiếp trong sữa — tạo nên một thức uống đậm đà và béo ngậy hơn nhiều. Dù mang tên 'hoàng gia', nó chẳng hề liên quan gì đến hoàng tộc. London fog của Canada là một món trà sữa sinh ra từ quán cà phê, khởi nguồn ở Vancouver vào những năm 1990: trà Earl Grey với sữa hấp nóng và siro vani, trong đó 'fog' (sương mù) chỉ lớp bọt nhạt của sữa hấp. Để làm món này, hãy tráng cốc bằng siro vani, hòa tan đường vào trà Earl Grey pha đậm, rồi rót sữa đã làm ấm vào theo tỉ lệ hai phần sữa một phần trà, hoặc giảm dần xuống tỉ lệ bằng nhau. Về sau xuất hiện các biến thể mang tên thành phố, như Seattle fog dùng sữa đậu nành và siro hạt phỉ, Dublin fog làm từ trà Irish breakfast, và Victoria fog có thêm hoa oải hương."
     },
     {
      "h": "Muối và bơ — Mông Cổ và Tây Tạng",
@@ -8111,8 +8147,12 @@ window.TEAFaiCulture = [
      "p": "يبدأ التشا ين التايلاندي بشاي قوي يُنقع من خليط شاي تايلاندي، يُحرَّك مع الحليب المكثّف المحلّى، ويُسكب فوق كوب مليء بالثلج، ويُختتم بطبقة من الحليب المبخّر على الوجه. يأتي توهّجه البرتقالي من الخلطات التايلاندية التي تضيف نكهات مثل الفانيليا إلى الورق، وحلاوته الغنية مصمّمة لتقف إلى جانب الطعام الحار. أما التيه طارق الماليزي، ومعناه حرفيًا «الشاي المسحوب»، فيُصنع بسكب شاي الحليب الساخن ذهابًا وإيابًا بين وعاءين من ارتفاع، ما يبني الرغوة ويُوصله إلى حرارة صالحة للشرب. نشأت هذه التقنية في أكشاك «الماماك» التي يديرها باعة مسلمون هنود؛ وكلما طال السحب ازدادت الرغوة حريرية. يضع المشروبان حلاوة الحليب المكثّف العميقة في المركز."
     },
     {
-     "h": "بريطانيا واليابان — طريقتان للقاء الحليب",
-     "p": "في بريطانيا، المعيار هو إضافة القليل من الحليب إلى الشاي الأسود — والاختيار بين MIF (الحليب أولًا) وTIF (الشاي أولًا) ما زال يغذّي الجدل منذ أكثر من 150 عامًا. نصحت الجمعية الملكية للكيمياء (Royal Society of Chemistry) ذات مرة بوضع الحليب أولًا، لأن الكازين (casein)، وهو معظم بروتين الحليب، تتغيّر طبيعته فوق 75°C. أما شاي الحليب الملكي الياباني فسلك الطريق المعاكس. سجّلت شركة ليبتون (Lipton) هذا الاسم وباعته عام 1965، وقدّمته أولًا الشركة الشريكة لليبتون في كيوتو. وبدلًا من نقع الأوراق في الماء ثم إضافة الحليب، تُطهى الأوراق على نار هادئة مباشرة في الحليب، أو الحليب والماء، ما يُنتج كوبًا أغنى وأكثر دسمًا بكثير. ورغم الاسم، لا علاقة له بالملوك — إنه شاي حليب وُلد في اليابان."
+     "h": "بريطانيا — الحليب أولًا، أم الشاي أولًا؟",
+     "p": "في بريطانيا، الطريقة المعتادة هي إضافة قليل من الحليب إلى الشاي الأسود — فكلمة «شاي» هناك تعني عادةً شاي الحليب، إلى هذا الحدّ هو متجذّر في الحياة اليومية. وقد ظلّ الاختيار بين MIF (milk in first، الحليب أولًا) وTIF (tea in first، الشاي أولًا) مثار جدل لأكثر من 150 عامًا. وقد نصحت Royal Society of Chemistry ذات مرة بوضع الحليب أولًا، لأن الكازين (casein)، الذي يشكّل معظم بروتين الحليب، يتغيّر طبيعته فوق 75°C وقد يغيّر الطعم. ومع ذلك، لا توجد إجابة محسومة؛ فمعظم الناس ببساطة يعدّونه بالطريقة التي نشأوا عليها."
+    },
+    {
+     "h": "شاي الحليب الملكي ولندن فوغ — أنواع شاي الحليب على طريقة المقاهي",
+     "p": "سلك شاي الحليب الملكي في اليابان طريقًا معاكسًا لكوب الشاي البريطاني. فقد سجّلت شركة Lipton هذا الاسم وباعته في عام 1965، وقدّمته لأول مرة شركة شريكة لـLipton في كيوتو (Kyoto). وبدلًا من نقع الشاي ثم إضافة الحليب، تُنقع الأوراق في كمية صغيرة من الماء لتكون قوية، ثم يُضاف الحليب ويُسخّن معها في القدر — أو تُطهى الأوراق مباشرة في الحليب على نار هادئة — فينتج مشروب أغنى بكثير وأكثر كريمية. ورغم الاسم، لا علاقة له بالعائلات الملكية. أما لندن فوغ (London fog) الكندي فهو شاي حليب وُلد في المقاهي، وبدأ في فانكوفر في تسعينيات القرن العشرين (1990s): شاي إيرل غراي (Earl Grey) مع حليب مُبخّر وشراب الفانيليا، حيث تشير كلمة «فوغ» (fog، الضباب) إلى رغوة الحليب المُبخّر الشاحبة. ولتحضيره، تُطلى الكوب بشراب الفانيليا، ويُذاب السكر في شاي إيرل غراي مُحضّر بقوة، ثم يُسكب الحليب الدافئ بنسبة جزأين من الحليب إلى جزء واحد من الشاي، وصولًا إلى أجزاء متساوية. وتبعته أنواع تحمل أسماء مدن، مثل سياتل فوغ (Seattle fog) بحليب الصويا وشراب البندق، ودبلن فوغ (Dublin fog) المصنوع من شاي الإفطار الأيرلندي (Irish breakfast)، وفيكتوريا فوغ (Victoria fog) باللافندر."
     },
     {
      "h": "الملح والزبدة — منغوليا والتبت",
@@ -8145,8 +8185,12 @@ window.TEAFaiCulture = [
      "p": "Cha yen Thailand dimulai dengan teh pekat yang diseduh dari campuran teh Thai, diaduk dengan susu kental manis, dituangkan ke atas segelas penuh es, dan diakhiri dengan lapisan susu evaporasi yang mengapung di atasnya. Warna jingganya berasal dari campuran teh Thai yang menambahkan perisa seperti vanila ke daun teh, dan rasa manisnya yang kaya dibuat untuk mendampingi makanan pedas. Teh tarik Malaysia, yang secara harfiah berarti 'teh yang ditarik', dibuat dengan menuangkan teh susu panas bolak-balik di antara dua wadah dari ketinggian, yang membentuk buih dan menurunkannya ke suhu minum. Teknik ini berkembang di warung mamak yang dijalankan oleh pedagang Muslim India; semakin lama ditarik, semakin lembut buihnya. Kedua minuman ini menempatkan rasa manis susu kental yang pekat sebagai pusatnya."
     },
     {
-     "h": "Inggris dan Jepang — dua cara bertemu susu",
-     "p": "Di Inggris, standarnya adalah sedikit susu yang ditambahkan ke teh hitam — dan pilihan antara MIF (milk in first, susu lebih dulu) dan TIF (tea in first, teh lebih dulu) telah memicu perdebatan selama lebih dari 150 tahun. Royal Society of Chemistry pernah menyarankan susu lebih dulu, karena kasein, sebagian besar protein susu, terdenaturasi di atas 75°C. Teh susu royal Jepang menempuh jalan sebaliknya. Namanya didaftarkan dan dijual oleh Lipton pada 1965, pertama kali disajikan oleh perusahaan mitra Lipton di Kyoto. Alih-alih menyeduh daun dalam air lalu menambahkan susu, daunnya direbus perlahan langsung dalam susu, atau susu dan air, menghasilkan cangkir yang jauh lebih kaya dan lembut. Terlepas dari namanya, minuman ini tidak ada hubungannya dengan keluarga kerajaan — ini adalah teh susu yang lahir di Jepang."
+     "h": "Britania — susu dulu, atau teh dulu?",
+     "p": "Di Britania, standarnya adalah sedikit susu yang ditambahkan ke teh hitam — 'tea' di sana biasanya berarti teh susu, sedemikian dalamnya minuman ini menyatu dengan kehidupan sehari-hari. Pilihan antara MIF (milk in first, susu dimasukkan pertama) dan TIF (tea in first, teh dimasukkan pertama) telah memicu perdebatan selama lebih dari 150 tahun. Royal Society of Chemistry pernah menyarankan susu dimasukkan pertama, karena kasein, sebagian besar protein susu, berubah sifat di atas 75°C dan dapat mengubah rasa. Namun, tidak ada jawaban yang pasti; kebanyakan orang membuatnya dengan cara yang biasa mereka kenal sejak kecil."
+    },
+    {
+     "h": "Royal milk tea dan London fog — teh susu kafe",
+     "p": "Royal milk tea Jepang mengambil jalan yang berlawanan dengan cangkir ala Britania. Nama itu didaftarkan dan dijual oleh Lipton pada 1965, pertama kali disajikan oleh perusahaan mitra Lipton di Kyoto. Alih-alih menyeduh teh lalu menambahkan susu, sedikit air digunakan untuk menyeduh daun teh hingga pekat, susu ditambahkan dan dihangatkan bersama dalam panci — atau daun teh direbus perlahan langsung dalam susu — menghasilkan minuman yang jauh lebih kaya dan lembut. Terlepas dari namanya, minuman ini tidak ada hubungannya dengan keluarga kerajaan. London fog dari Kanada adalah teh susu yang lahir di kafe, bermula di Vancouver pada 1990-an: Earl Grey dengan susu yang dikukus dan sirup vanila, 'fog' (kabut) merujuk pada busa pucat dari susu kukus tersebut. Untuk membuatnya, lapisi cangkir dengan sirup vanila, larutkan gula dalam Earl Grey yang diseduh pekat, lalu tuangkan susu hangat dengan perbandingan dua bagian susu berbanding satu bagian teh, hingga bagian yang sama besar. Varian bernama kota kemudian bermunculan, seperti Seattle fog dengan susu kedelai dan sirup hazelnut, Dublin fog yang dibuat dengan teh Irish breakfast, dan Victoria fog dengan lavender."
     },
     {
      "h": "Garam dan mentega — Mongolia dan Tibet",
@@ -8179,8 +8223,12 @@ window.TEAFaiCulture = [
      "p": "Tayland'ın cha yen'i, Tay çayı karışımından demlenen koyu çayla başlar; tatlandırılmış yoğun sütle karıştırılır, buzla dolu bir bardağa dökülür ve üzerinde yüzen bir kat buharlaştırılmış sütle tamamlanır. Turuncu parıltısı, yaprağa vanilya gibi aromalar ekleyen Tay harmanlarından gelir ve yoğun tatlılığı baharatlı yemeklerin yanında durmak için tasarlanmıştır. Malezya'nın teh tarik'i, kelime anlamıyla 'çekilmiş çay', sıcak sütlü çayın iki kap arasında yüksekten ileri geri dökülmesiyle yapılır; bu işlem köpük oluşturur ve çayı içme sıcaklığına getirir. Teknik, Hint Müslüman satıcıların işlettiği mamak tezgâhlarında gelişti; çekme ne kadar uzun sürerse köpük o kadar ipeksi olur. Her iki içecek de yoğun sütün derin tatlılığını merkeze koyar."
     },
     {
-     "h": "Britanya ve Japonya — sütle buluşmanın iki yolu",
-     "p": "Britanya'da standart, siyah çaya biraz süt eklemektir — ve MIF (milk in first, önce süt) ile TIF (tea in first, önce çay) arasındaki tercih 150 yılı aşkın süredir tartışma yaratır. Royal Society of Chemistry bir zamanlar önce sütü önerdi, çünkü sütün proteininin büyük bölümünü oluşturan kazein 75°C'nin üzerinde denatüre olur. Japonya'nın royal sütlü çayı ise tam tersi yolu seçti. Adı 1965'te Lipton tarafından tescil edilip satışa sunuldu ve ilk kez Lipton'ın Kyoto'daki ortak şirketi tarafından servis edildi. Yapraklar suda demlenip sonra süt eklemek yerine, doğrudan sütte ya da süt ve suda hafifçe kaynatılır; böylece çok daha zengin ve kremamsı bir fincan elde edilir. Adına rağmen kraliyetle hiçbir ilgisi yoktur — Japonya'da doğmuş bir sütlü çaydır."
+     "h": "Britanya — önce süt mü, çay mı?",
+     "p": "Britanya'da standart, siyah çaya biraz süt eklemektir — orada 'tea' genellikle sütlü çay anlamına gelir; içecek günlük yaşama o kadar işlemiştir. MIF (milk in first, önce süt) ile TIF (tea in first, önce çay) arasındaki seçim 150 yılı aşkın süredir tartışma yaratmaktadır. Royal Society of Chemistry bir zamanlar sütün önce konmasını tavsiye etmiştir, çünkü süt proteininin çoğunu oluşturan kazein 75°C'nin üzerinde denatüre olur ve tadı değiştirebilir. Yine de kesinleşmiş bir cevap yoktur; çoğu insan çayı çocukluğundan alıştığı şekilde yapar."
+    },
+    {
+     "h": "Royal milk tea ve London fog — kafe sütlü çayları",
+     "p": "Japonya'nın royal milk tea'si, Britanya usulü fincanın tersi bir yol izlemiştir. Bu isim 1965'te Lipton tarafından tescil edilmiş ve satılmıştır; ilk kez Lipton'ın Kyoto'daki ortak şirketi tarafından servis edilmiştir. Çayı demleyip süt eklemek yerine, az miktarda su yaprakları koyu şekilde demler, süt eklenir ve tavada birlikte ısıtılır — ya da yapraklar doğrudan sütün içinde hafifçe kaynatılır — böylece çok daha zengin ve kremsi bir içecek elde edilir. İsme rağmen kraliyetle hiçbir ilgisi yoktur. Kanada'nın London fog'u, 1990'larda Vancouver'da başlayan, kafelerde doğmuş bir sütlü çaydır: buharla ısıtılmış süt ve vanilya şurubu ile hazırlanan Earl Grey; 'fog' (sis), buharla ısıtılmış sütün soluk köpüğünü ifade eder. Hazırlamak için bardağı vanilya şurubuyla kaplayın, koyu demlenmiş Earl Grey içinde şekeri eritin, ardından ısıtılmış sütü iki ölçü süte bir ölçü çay oranından eşit ölçülere kadar dökün. Bunu, soya sütü ve fındık şurubu içeren Seattle fog, Irish breakfast çayı ile yapılan Dublin fog ve lavantalı Victoria fog gibi şehir adını taşıyan çeşitler izlemiştir."
     },
     {
      "h": "Tuz ve tereyağı — Moğolistan ve Tibet",
@@ -8213,8 +8261,12 @@ window.TEAFaiCulture = [
      "p": "El cha yen de Tailandia comienza con un té fuerte infusionado a partir de una mezcla de té tailandés, revuelto con leche condensada azucarada, vertido sobre un vaso lleno de hielo y coronado con una capa flotante de leche evaporada. Su brillo anaranjado procede de las mezclas tailandesas que añaden aromatizantes como la vainilla a la hoja, y su rico dulzor está pensado para acompañar la comida picante. El teh tarik de Malasia, literalmente «té tirado», se prepara vertiendo el té con leche caliente de un recipiente a otro desde cierta altura, lo que crea espuma y lo lleva a la temperatura de consumo. La técnica creció en los puestos mamak regentados por vendedores musulmanes indios; cuanto más largo es el tirado, más sedosa es la espuma. Ambas bebidas ponen en el centro el dulzor profundo de la leche condensada."
     },
     {
-     "h": "Gran Bretaña y Japón — dos maneras de encontrarse con la leche",
-     "p": "En Gran Bretaña, lo habitual es añadir un poco de leche al té negro, y la elección entre MIF (milk in first, la leche primero) y TIF (tea in first, el té primero) ha alimentado el debate durante más de 150 años. La Royal Society of Chemistry aconsejó en su día poner la leche primero, porque la caseína, la mayor parte de la proteína de la leche, se desnaturaliza por encima de 75 °C. El té con leche royal de Japón tomó el camino opuesto. El nombre fue registrado y comercializado por Lipton en 1965, servido por primera vez por la empresa socia de Lipton en Kioto. En lugar de infusionar las hojas en agua y añadir la leche, las hojas se cuecen a fuego lento directamente en leche, o en leche y agua, lo que produce una taza mucho más rica y cremosa. A pesar del nombre, no tiene nada que ver con la realeza: es un té con leche nacido en Japón."
+     "h": "Gran Bretaña — ¿primero la leche o primero el té?",
+     "p": "En Gran Bretaña, lo habitual es añadir un poco de leche al té negro: allí, «tea» suele significar té con leche, de tan profundamente entretejido que está en la vida cotidiana. La elección entre MIF (milk in first, la leche primero) y TIF (tea in first, el té primero) ha alimentado el debate durante más de 150 años. La Royal Society of Chemistry aconsejó en su momento poner primero la leche, porque la caseína, la mayor parte de la proteína de la leche, se desnaturaliza por encima de 75 °C y puede cambiar el sabor. Sin embargo, no hay una respuesta definitiva; la mayoría de la gente simplemente lo prepara como lo ha hecho desde su infancia."
+    },
+    {
+     "h": "El royal milk tea y el London fog — tés con leche de cafetería",
+     "p": "El royal milk tea de Japón tomó el camino opuesto al de la taza británica. El nombre fue registrado y comercializado por Lipton en 1965, y lo sirvió por primera vez la empresa asociada de Lipton en Kyoto. En lugar de infusionar el té y añadir leche, una pequeña cantidad de agua infusiona las hojas hasta dejarlas intensas, se añade la leche y se calienta todo junto en el cazo —o las hojas se cuecen a fuego lento directamente en la leche—, lo que produce una bebida mucho más rica y cremosa. A pesar del nombre, no tiene nada que ver con la realeza. El London fog de Canadá es un té con leche nacido en las cafeterías que comenzó en Vancouver en la década de 1990: Earl Grey con leche vaporizada y jarabe de vainilla; la «fog» (niebla) es la espuma pálida de la leche vaporizada. Para prepararlo, cubre la taza con jarabe de vainilla, disuelve azúcar en Earl Grey infusionado bien fuerte y luego vierte leche caliente, desde dos partes de leche por una de té hasta partes iguales. Le siguieron variantes con nombre de ciudad, como el Seattle fog con leche de soja y jarabe de avellana, el Dublin fog elaborado con té Irish breakfast y el Victoria fog con lavanda."
     },
     {
      "h": "Sal y mantequilla: Mongolia y el Tíbet",
@@ -8247,8 +8299,12 @@ window.TEAFaiCulture = [
      "p": "Le cha yen thaïlandais commence par un thé fort infusé à partir d'un mélange de thé thaï, remué avec du lait concentré sucré, versé sur un verre plein de glace et terminé par une couche flottante de lait évaporé. Sa lueur orangée vient des mélanges thaïlandais qui ajoutent des arômes comme la vanille à la feuille, et sa douceur riche est faite pour tenir tête aux plats épicés. Le teh tarik malaisien, littéralement « thé tiré », se prépare en versant le thé au lait chaud d'un récipient à l'autre en hauteur, ce qui crée de la mousse et l'amène à température de dégustation. La technique s'est développée dans les échoppes mamak tenues par des vendeurs musulmans indiens ; plus le tirage est long, plus la mousse est soyeuse. Les deux boissons placent au centre la douceur profonde du lait concentré."
     },
     {
-     "h": "Grande-Bretagne et Japon — deux façons de rencontrer le lait",
-     "p": "En Grande-Bretagne, la norme est un peu de lait ajouté au thé noir — et le choix entre MIF (milk in first, le lait d'abord) et TIF (tea in first, le thé d'abord) alimente le débat depuis plus de 150 ans. La Royal Society of Chemistry a un jour conseillé le lait d'abord, car la caséine, l'essentiel des protéines du lait, se dénature au-dessus de 75 °C. Le thé au lait royal du Japon a pris le chemin inverse. Le nom a été déposé et commercialisé par Lipton en 1965, servi pour la première fois par la société partenaire de Lipton à Kyoto. Au lieu d'infuser les feuilles dans l'eau puis d'ajouter le lait, les feuilles mijotent directement dans le lait, ou dans le lait et l'eau, ce qui donne une tasse bien plus riche et crémeuse. Malgré son nom, il n'a rien à voir avec la royauté — c'est un thé au lait né au Japon."
+     "h": "Grande-Bretagne — le lait d'abord, ou le thé d'abord ?",
+     "p": "En Grande-Bretagne, la norme consiste à ajouter un peu de lait au thé noir — là-bas, « tea » désigne habituellement le thé au lait, tant il est profondément ancré dans la vie quotidienne. Le choix entre MIF (milk in first, le lait en premier) et TIF (tea in first, le thé en premier) alimente le débat depuis plus de 150 ans. La Royal Society of Chemistry a un jour conseillé de mettre le lait en premier, car la caséine, qui constitue l'essentiel des protéines du lait, se dénature au-dessus de 75 °C et peut modifier le goût. Il n'existe toutefois aucune réponse définitive ; la plupart des gens le préparent simplement comme ils l'ont toujours fait depuis l'enfance."
+    },
+    {
+     "h": "Le royal milk tea et le London fog — les thés au lait des cafés",
+     "p": "Le royal milk tea du Japon a pris le chemin inverse de la tasse britannique. Ce nom a été déposé et commercialisé par Lipton en 1965, et servi pour la première fois par l'entreprise partenaire de Lipton à Kyoto. Au lieu d'infuser le thé puis d'ajouter le lait, une petite quantité d'eau infuse les feuilles de manière corsée, le lait est ajouté et chauffé avec le thé dans la casserole — ou les feuilles mijotent directement dans le lait —, ce qui donne une boisson bien plus riche et crémeuse. Malgré son nom, il n'a rien à voir avec la royauté. Le London fog du Canada est un thé au lait né dans les cafés, apparu à Vancouver dans les années 1990 : un Earl Grey avec du lait vaporisé et du sirop de vanille, le « fog » (brouillard) désignant la mousse pâle du lait vaporisé. Pour le préparer, nappez la tasse de sirop de vanille, dissolvez du sucre dans un Earl Grey infusé bien fort, puis versez le lait chauffé, à raison de deux parts de lait pour une part de thé, jusqu'à parts égales. Des variantes portant des noms de villes ont suivi, comme le Seattle fog au lait de soja et au sirop de noisette, le Dublin fog préparé avec du thé Irish breakfast, et le Victoria fog à la lavande."
     },
     {
      "h": "Sel et beurre — la Mongolie et le Tibet",
@@ -8281,8 +8337,12 @@ window.TEAFaiCulture = [
      "p": "Cha yen Thailand bermula dengan teh pekat yang dibancuh daripada campuran teh Thai, dikacau dengan susu pekat manis, dituang ke atas secawan penuh ais, dan diakhiri dengan susu sejat yang dituang terapung di atasnya. Warna jingganya yang menyala datang daripada adunan Thai yang menambah perisa seperti vanila pada daun teh, dan kemanisannya yang kaya dibuat untuk berdampingan dengan makanan pedas. Teh tarik Malaysia, yang secara harfiah bermaksud 'teh yang ditarik', dibuat dengan menuang teh susu panas berulang kali antara dua bekas dari ketinggian, yang menghasilkan buih dan membawanya ke suhu yang sesuai untuk diminum. Teknik ini berkembang di gerai mamak yang dikendalikan oleh peniaga Muslim India; semakin lama tarikan, semakin sutera buihnya. Kedua-dua minuman meletakkan kemanisan pekat susu pekat di tengah-tengahnya."
     },
     {
-     "h": "Britain dan Jepun — dua cara bertemu susu",
-     "p": "Di Britain, piawaiannya ialah sedikit susu yang ditambah kepada teh hitam — dan pilihan antara MIF (milk in first, susu dimasukkan dahulu) dan TIF (tea in first, teh dimasukkan dahulu) telah mencetuskan perdebatan selama lebih 150 tahun. Royal Society of Chemistry pernah menasihatkan susu dimasukkan dahulu, kerana kasein, sebahagian besar protein susu, terdenaturasi pada suhu melebihi 75°C. Teh susu royal Jepun mengambil jalan yang bertentangan. Nama itu didaftarkan dan dijual oleh Lipton pada 1965, pertama kali dihidangkan oleh syarikat rakan kongsi Lipton di Kyoto. Daripada merendam teh dalam air dan menambah susu, daun teh direbus perlahan terus di dalam susu, atau susu dan air, menghasilkan cawan yang jauh lebih kaya dan berkrim. Walaupun namanya, ia tiada kaitan dengan keluarga diraja — ia teh susu yang lahir di Jepun."
+     "h": "Britain — susu dahulu, atau teh dahulu?",
+     "p": "Di Britain, kebiasaannya ialah sedikit susu ditambah ke dalam teh hitam — perkataan 'tea' di sana biasanya bermaksud teh susu, begitulah ia sebati dalam kehidupan seharian. Pilihan antara MIF (milk in first, susu dituang dahulu) dan TIF (tea in first, teh dituang dahulu) telah menjadi perdebatan selama lebih 150 tahun. Royal Society of Chemistry pernah menasihatkan supaya susu dituang dahulu, kerana kasein, iaitu sebahagian besar protein susu, terdenaturasi pada suhu melebihi 75°C dan boleh mengubah rasa. Namun tiada jawapan yang muktamad; kebanyakan orang hanya membuatnya mengikut cara yang mereka biasa sejak kecil."
+    },
+    {
+     "h": "Teh susu royal dan London fog — teh susu gaya kafe",
+     "p": "Teh susu royal Jepun mengambil jalan yang berlawanan dengan cawan Britain. Nama itu didaftarkan dan dijual oleh Lipton pada tahun 1965, mula-mula dihidangkan oleh syarikat rakan kongsi Lipton di Kyoto. Berbanding membancuh teh lalu menambah susu, sedikit air digunakan untuk membancuh daun teh dengan pekat, kemudian susu ditambah dan dipanaskan bersama di dalam periuk — atau daun teh direneh terus di dalam susu — menghasilkan minuman yang jauh lebih kaya dan berkrim. Walaupun namanya begitu, ia tiada kaitan dengan kerabat diraja. London fog dari Kanada ialah teh susu ciptaan kafe yang bermula di Vancouver pada tahun 1990-an: Earl Grey dengan susu kukus dan sirap vanila, dengan 'fog' (kabus) merujuk kepada buih pucat susu kukus itu. Untuk membuatnya, salutkan cawan dengan sirap vanila, larutkan gula dalam Earl Grey yang dibancuh pekat, kemudian tuangkan susu yang dipanaskan pada nisbah dua bahagian susu kepada satu bahagian teh, hingga kepada bahagian yang sama banyak. Varian bernama bandar menyusul kemudian, seperti Seattle fog dengan susu soya dan sirap hazelnut, Dublin fog yang dibuat dengan teh Irish breakfast, dan Victoria fog dengan lavender."
     },
     {
      "h": "Garam dan mentega — Mongolia dan Tibet",
@@ -8315,8 +8375,12 @@ window.TEAFaiCulture = [
      "p": "Тайский ча йен начинается с крепкого чая, заваренного из тайской чайной смеси: его размешивают со сладким сгущённым молоком, наливают на полный стакан льда и завершают слоем концентрированного молока сверху. Его оранжевое сияние дают тайские купажи, добавляющие к листу ароматизаторы, например ваниль, а насыщенная сладость создана, чтобы сопровождать острую еду. Малайзийский тех тарик, буквально «тянутый чай», готовят, многократно переливая горячий чай с молоком между двумя сосудами с высоты, что создаёт пену и доводит напиток до температуры, при которой его можно пить. Техника выросла в ларьках «мамак», которыми управляют индийские торговцы-мусульмане; чем дольше тянут, тем шелковистее пена. В обоих напитках глубокая сладость сгущённого молока находится в центре вкуса."
     },
     {
-     "h": "Британия и Япония — два способа встречи с молоком",
-     "p": "В Британии стандарт — немного молока, добавленного к чёрному чаю, а выбор между MIF (milk in first — молоко первым) и TIF (tea in first — чай первым) уже более 150 лет подпитывает споры. Royal Society of Chemistry когда-то советовало наливать молоко первым, потому что казеин, основная часть молочного белка, денатурирует при температуре выше 75°C. Японский роял милк ти пошёл противоположным путём. Это название было зарегистрировано и продавалось компанией Lipton в 1965 году, а впервые напиток подала компания — партнёр Lipton в Киото. Вместо того чтобы заваривать чай в воде и добавлять молоко, листья томят прямо в молоке или в молоке с водой, что даёт гораздо более насыщенную и сливочную чашку. Несмотря на название, к королевской семье он отношения не имеет — это чай с молоком, родившийся в Японии."
+     "h": "Британия — сначала молоко или сначала чай?",
+     "p": "В Британии принято добавлять немного молока в чёрный чай — слово «tea» там обычно и означает чай с молоком, настолько глубоко он вплетён в повседневную жизнь. Выбор между MIF (milk in first — сначала молоко) и TIF (tea in first — сначала чай) уже более 150 лет служит предметом споров. Королевское химическое общество (Royal Society of Chemistry) однажды посоветовало наливать сначала молоко, потому что казеин, составляющий большую часть молочного белка, денатурирует при температуре выше 75°C и может изменить вкус. Окончательного ответа, впрочем, нет; большинство людей просто готовят так, как привыкли с детства."
+    },
+    {
+     "h": "Королевский молочный чай и London fog — молочные чаи из кафе",
+     "p": "Японский королевский молочный чай пошёл противоположным путём по сравнению с британской чашкой. Название было зарегистрировано и продавалось компанией Lipton в 1965 году, а впервые напиток подала компания-партнёр Lipton в Киото. Вместо того чтобы заваривать чай и добавлять молоко, листья крепко заваривают в небольшом количестве воды, затем добавляют молоко и подогревают всё вместе в кастрюле — либо листья томят прямо в молоке, — получая гораздо более насыщенный и сливочный напиток. Несмотря на название, к королевской семье он отношения не имеет. Канадский London fog — молочный чай, рождённый в кафе: он появился в Ванкувере в 1990-х годах. Это Earl Grey со вспененным на пару молоком и ванильным сиропом, а «fog» (туман) — это бледная пена вспененного молока. Чтобы его приготовить, покройте чашку ванильным сиропом, растворите сахар в крепко заваренном Earl Grey, затем влейте подогретое молоко — от двух частей молока на одну часть чая до равных частей. За ним последовали варианты, названные по городам: Seattle fog с соевым молоком и сиропом фундука, Dublin fog на чае Irish breakfast и Victoria fog с лавандой."
     },
     {
      "h": "Соль и масло — Монголия и Тибет",
