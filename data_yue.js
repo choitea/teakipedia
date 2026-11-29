@@ -1087,7 +1087,7 @@ window.TEAFaiDataYue = (function () {
  "blend-hongkong": {
   "t": {
    "name": "港式拼配茶",
-   "oneLine": "英式奶茶喺香港茶餐廳重生嘅拼配——以錫蘭做基底濃泡，濃郁嘅錫蘭茶風味配淡奶嘅圓潤甜味。",
+   "oneLine": "以錫蘭紅茶為主要材料嘅港式奶茶專用拼配紅茶——配上無糖淡奶，就成為嗰杯出名嘅港式奶茶（絲襪奶茶）。",
    "oxidation": "95%",
    "ratioNote": "200毫升配8克，淡奶按個人口味",
    "rounds": "1次",

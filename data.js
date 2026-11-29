@@ -5568,7 +5568,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "홍콩 블렌딩",
-        "영국식 밀크티가 홍콩 차찬텡에서 다시 태어난 블렌딩 — 실론을 진하게 우려 진한 실론티의 노트와 연유의 단맛이 납니다.",
+        "실론 홍차를 주 재료로 하는 홍콩 밀크티 전용 블렌딩 홍차 - 무가당 연유와 만나 그 유명한 홍콩 밀크티(실크 스타킹 밀크티)가 됩니다.",
         "95%",
         "200ml에 8g, 연유는 취향껏",
         "1회",
@@ -5582,7 +5582,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hong Kong Blending",
-        "British milk tea reborn in Hong Kong's cha chaan tengs — a strong Ceylon-based brew with notes of strong Ceylon tea and the round sweetness of evaporated milk.",
+        "A Hong Kong milk tea blend built mainly on Ceylon black tea - with unsweetened evaporated milk it becomes the famous Hong Kong milk tea (silk stocking milk tea).",
         "95%",
         "8 g to 200 ml; milk to taste",
         "One brew",
@@ -5596,7 +5596,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "港式拼配茶",
-        "英式奶茶在香港茶餐厅重生的拼配——锡兰基底浓泡，浓郁的锡兰茶风味与淡奶的圆润甜味。",
+        "以锡兰红茶为主料的港式奶茶专用拼配红茶——加入无糖淡奶，就成为著名的港式奶茶（丝袜奶茶）。",
         "95%",
         "200毫升配8克，淡奶按口味",
         "1次",
@@ -5610,7 +5610,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "港式拼配茶",
-        "英式奶茶在香港茶餐廳重生的拼配——錫蘭基底濃泡，濃郁的錫蘭茶風味與淡奶的圓潤甜味。",
+        "以錫蘭紅茶為主料的港式奶茶專用拼配紅茶——加入無糖淡奶，就成為著名的港式奶茶（絲襪奶茶）。",
         "95%",
         "200毫升配8公克，淡奶按口味",
         "1次",
