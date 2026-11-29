@@ -2102,15 +2102,15 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Harmanı",
-    "oneLine": "Hong Kong'un cha chaan teng'lerinde yeniden doğan İngiliz sütlü çayı — güçlü, Seylan bazlı bir dem, cesur malt ve buharlaştırılmış sütün yuvarlak tatlılığıyla.",
+    "oneLine": "Hong Kong'un cha chaan teng'lerinde yeniden doğan İngiliz sütlü çayı — güçlü, Seylan bazlı bir dem, güçlü Seylan çayı notaları ve buharlaştırılmış sütün yuvarlak tatlılığıyla.",
     "oxidation": "95%",
     "ratioNote": "200 ml için 8 g; süt damak tadınıza göre",
     "rounds": "Tek demleme",
     "steepBasis": "98 °C'de 5 dakika, güçlü; buz ve süt onu yumuşatmasın diye.",
-    "origin": "Hong Kong çay lokantaları; güçlü bir Seylan ve Assam harmanı kullanılır.",
+    "origin": "Hong Kong çay lokantaları; Sri Lanka siyah çay harmanı kullanılır.",
     "process": "Birkaç siyah çay harmanlanır ve güçlü demlenir, sonra buharlaştırılmış süt eklenir.",
     "story": "İngiliz sütlü çayı Hong Kong'da buharlaştırılmış sütlü güçlü bir fincan olarak yerleşti.",
-    "flavor": "Güçlü malt ve sütün yuvarlak tatlılığı; dolgun bir doku.",
+    "flavor": "Güçlü Seylan çayı notaları ve sütün yuvarlak tatlılığı; dolgun bir doku.",
     "pairing": "Ananaslı çörek, tost, yumurtalı tart.",
     "brewTip": "Beş dakika, güçlü. Sütü en son ekleyip karıştırın."
   },

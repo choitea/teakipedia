@@ -2098,16 +2098,16 @@ window.TEAFaiDataId = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Blending",
-    "oneLine": "Teh susu Inggris yang lahir kembali di cha chaan teng Hong Kong — seduhan kuat berbasis Ceylon dengan malt yang berani dan manis bulat dari susu evaporasi.",
+    "oneLine": "Teh susu Inggris yang lahir kembali di cha chaan teng Hong Kong — seduhan kuat berbasis Ceylon dengan not teh Ceylon yang kuat dan manis bulat dari susu evaporasi.",
     "oxidation": "95%",
     "ratioNote": "8 g untuk 200 ml; susu sesuai selera",
     "rounds": "Satu kali seduh",
     "steepBasis": "98 °C selama 5 menit, pekat, agar es dan susu tidak membuatnya hambar.",
-    "origin": "Restoran teh Hong Kong, menggunakan campuran Ceylon dan Assam yang kuat.",
+    "origin": "Restoran teh Hong Kong, menggunakan campuran teh hitam Sri Lanka.",
     "process": "Beberapa teh hitam dicampur dan diseduh pekat, lalu ditambahkan susu evaporasi.",
     "story": "Teh susu Inggris menetap di Hong Kong sebagai cangkir pekat dengan susu evaporasi.",
-    "flavor": "Malt kuat dan manis susu yang bulat, dengan tekstur tebal.",
-    "pairing": "Roti nanas, roti panggang bermentega, tart telur, dan roti panggang Prancis berpadu baik. Malt kuat, rasa manis bulat susu kental manis, dan tekstur tebal cocok dengan roti cha chaan teng seolah dibuat bersama. Salad sederhana berjalan pada tekstur yang berbeda.",
+    "flavor": "Not teh Ceylon yang kuat dan manis susu yang bulat, dengan tekstur tebal.",
+    "pairing": "Roti nanas, roti panggang bermentega, tart telur, dan roti panggang Prancis berpadu baik. Not teh Ceylon yang kuat, rasa manis bulat susu kental manis, dan tekstur tebal cocok dengan roti cha chaan teng seolah dibuat bersama. Salad sederhana berjalan pada tekstur yang berbeda.",
     "brewTip": "Lima menit, pekat. Tambahkan susu terakhir dan aduk."
   },
   "black-lapsang-unsmoked": {

@@ -2098,16 +2098,16 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-hongkong": {
     "name": "Trà Pha Trộn Hồng Kông (Hong Kong Blending)",
-    "oneLine": "Trà sữa kiểu Anh tái sinh trong các quán cha chaan teng của Hồng Kông — nền Ceylon mạnh với mạch nha đậm và vị ngọt tròn của sữa đặc không đường (sữa bay hơi).",
+    "oneLine": "Trà sữa kiểu Anh tái sinh trong các quán cha chaan teng của Hồng Kông — nền Ceylon mạnh với nốt trà Ceylon đậm và vị ngọt tròn của sữa đặc không đường (sữa bay hơi).",
     "oxidation": "95%",
     "ratioNote": "8 g cho 200 ml; sữa tùy khẩu vị",
     "rounds": "Pha một lần",
     "steepBasis": "98 °C trong 5 phút, pha đậm để đá và sữa không làm nhạt.",
-    "origin": "Các quán trà ở Hồng Kông, dùng blend Ceylon và Assam đậm.",
+    "origin": "Các quán trà ở Hồng Kông, dùng blend trà đen Sri Lanka.",
     "process": "Nhiều loại hồng trà được phối trộn và pha đậm, rồi thêm sữa đặc không đường.",
     "story": "Trà sữa kiểu Anh định hình ở Hồng Kông thành một tách trà đậm với sữa đặc không đường.",
-    "flavor": "Mạch nha mạnh và vị ngọt tròn của sữa, kết cấu dày.",
-    "pairing": "Bánh dứa (pineapple bun), bánh mì nướng phết bơ, tart trứng và bánh mì nướng kiểu Pháp kết hợp tốt. Mạch nha mạnh, vị ngọt tròn của sữa đặc và kết cấu dày của trà hợp với bánh mì cha chaan teng như thể chúng sinh ra để đi cùng nhau. Salad đơn giản chạy trên một kết cấu khác.",
+    "flavor": "Nốt trà Ceylon mạnh và vị ngọt tròn của sữa, kết cấu dày.",
+    "pairing": "Bánh dứa (pineapple bun), bánh mì nướng phết bơ, tart trứng và bánh mì nướng kiểu Pháp kết hợp tốt. Nốt trà Ceylon mạnh, vị ngọt tròn của sữa đặc và kết cấu dày của trà hợp với bánh mì cha chaan teng như thể chúng sinh ra để đi cùng nhau. Salad đơn giản chạy trên một kết cấu khác.",
     "brewTip": "Năm phút, pha đậm. Thêm sữa sau cùng và khuấy đều."
   },
   "black-lapsang-unsmoked": {

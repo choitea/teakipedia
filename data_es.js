@@ -2102,15 +2102,15 @@ window.TEAFaiDataEs = (function () {
   },
   "blend-hongkong": {
     "name": "Mezcla de Hong Kong",
-    "oneLine": "El té con leche británico renacido en los cha chaan teng de Hong Kong: una infusión fuerte con base de Ceilán, de malta intensa y el dulzor redondo de la leche evaporada.",
+    "oneLine": "El té con leche británico renacido en los cha chaan teng de Hong Kong: una infusión fuerte con base de Ceilán, con notas intensas de té de Ceilán y el dulzor redondo de la leche evaporada.",
     "oxidation": "95%",
     "ratioNote": "8 g por 200 ml; leche al gusto",
     "rounds": "Una sola preparación",
     "steepBasis": "98 °C durante 5 minutos, fuerte, para que el hielo y la leche no lo aplanen.",
-    "origin": "Restaurantes de té de Hong Kong, con una mezcla fuerte de Ceilán y Assam.",
+    "origin": "Restaurantes de té de Hong Kong, con una mezcla de té negro de Sri Lanka.",
     "process": "Se mezclan varios tés negros y se infusionan fuerte, luego se añade leche evaporada.",
     "story": "El té con leche británico se asentó en Hong Kong como una taza fuerte con leche evaporada.",
-    "flavor": "Malta fuerte y la dulzura redonda de la leche, con una textura densa.",
+    "flavor": "Notas intensas de té de Ceilán y la dulzura redonda de la leche, con una textura densa.",
     "pairing": "Bollo de piña, tostadas, tarta de huevo.",
     "brewTip": "Cinco minutos, fuerte. Añade la leche al final y remueve."
   },
