@@ -7790,7 +7790,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "홍콩 — 스타킹 밀크티와 차찬텡",
-     "p": "홍콩식 밀크티의 핵심은 블렌딩과 거르기입니다. 실론과 아쌈 등 여러 홍차를 섞어 진하게 끓인 뒤, 긴 천 주머니에 넣고 여러 번 왕복해 붓습니다. 이 과정에서 공기가 들어가 질감이 부드러워지고, 찻물이 밴 천이 스타킹을 닮았다고 해서 '스타킹 밀크티(絲襪奶茶)'라는 이름이 붙었습니다. 우유 대신 무가당 연유(에바밀크)를 쓰는 것도 특징인데, 단맛은 연유가 아니라 설탕으로 내는 것이 홍콩식의 기본입니다. 가당 연유를 쓸 때도 농도를 맞출 만큼만 넣고 부족한 단맛은 설탕으로 보충합니다. 1952년 문을 연 란팡유엔(蘭芳園)이 이 방식을 처음 선보인 집으로 꼽히고, 밀크티 7에 커피 3의 비율로 섞는 동윤영(鴛鴦)도 차찬텡의 대표 메뉴입니다. 홍콩의 대중 식당 차찬텡에서는 지금도 아침마다 이 밀크티가 식탁에 오릅니다."
+     "p": "홍콩식 밀크티의 핵심은 블렌딩과 거르기입니다. 실론을 주재료로 여러 홍차를 블렌딩해 진하게 끓인 뒤, 긴 천 주머니에 넣고 여러 번 왕복해 붓습니다. 이 과정에서 공기가 들어가 질감이 부드러워지고, 찻물이 밴 천이 스타킹을 닮았다고 해서 '스타킹 밀크티(絲襪奶茶)'라는 이름이 붙었습니다. 우유 대신 무가당 연유(에바밀크)를 쓰는 것도 특징인데, 단맛은 연유가 아니라 설탕으로 내는 것이 홍콩식의 기본입니다. 가당 연유를 쓸 때도 농도를 맞출 만큼만 넣고 부족한 단맛은 설탕으로 보충합니다. 1952년 문을 연 란퐁윈(蘭芳園)이 이 방식을 처음 선보인 집으로 꼽히고, 밀크티 7에 커피 3의 비율로 섞는 동윤영(鴛鴦)도 차찬텡의 대표 메뉴입니다. 홍콩의 대중 식당 차찬텡에서는 지금도 아침마다 이 밀크티가 식탁에 오릅니다."
     },
     {
      "h": "대만 — 버블티의 탄생",
@@ -7828,7 +7828,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — silk-stocking tea and the cha chaan teng",
-     "p": "Hong Kong milk tea is built on blending and straining. Several black teas, usually Ceylon and Assam, are brewed very strong, then poured back and forth through a long cloth sack. The repeated pouring aerates the tea and softens its texture, and because the tea-stained cloth resembles a stocking, the drink earned the name 'silk-stocking milk tea'. It uses unsweetened evaporated milk instead of fresh milk, and — a point often missed — the sweetness comes from sugar, not from the milk; even with sweetened condensed milk, Hongkongers add only enough for body and make up the sweetness with sugar. Lan Fong Yuen, opened in 1952, is credited with pioneering the method, and yuanyang, seven parts milk tea to three parts coffee, is the cha chaan teng's other signature. In Hong Kong's diners, this is still the default cup of the morning."
+     "p": "Hong Kong milk tea is built on blending and straining. A blend of black teas built mainly on Ceylon is brewed very strong, then poured back and forth through a long cloth sack. The repeated pouring aerates the tea and softens its texture, and because the tea-stained cloth resembles a stocking, the drink earned the name 'silk-stocking milk tea'. It uses unsweetened evaporated milk instead of fresh milk, and — a point often missed — the sweetness comes from sugar, not from the milk; even with sweetened condensed milk, Hongkongers add only enough for body and make up the sweetness with sugar. Lan Fong Yuen, opened in 1952, is credited with pioneering the method, and yuanyang, seven parts milk tea to three parts coffee, is the cha chaan teng's other signature. In Hong Kong's diners, this is still the default cup of the morning."
     },
     {
      "h": "Taiwan — the birth of bubble tea",
@@ -7866,7 +7866,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "香港——丝袜奶茶与茶餐厅",
-     "p": "香港奶茶的核心在于拼配与过滤。几种红茶——通常是锡兰和阿萨姆——拼配后煮得格外浓烈，再用长布袋反复来回冲滤。反复冲滤让空气进入茶汤、口感变得柔顺，而被茶染色的布袋看起来像丝袜，于是有了“丝袜奶茶”这个名字。它用的是无糖淡奶而非鲜奶；还有一点常被忽略——甜味来自砂糖，而不是奶。即使使用加糖炼乳，香港人也只加到足够增加醇厚度，甜味仍用砂糖补足。1952年开业的兰芳园被认为首创了这种做法，而奶茶与咖啡按7:3调配的鸳鸯，也是茶餐厅的另一招牌。在香港的茶餐厅里，这依然是每天早晨的标配。"
+     "p": "港式奶茶的核心在于拼配与过滤。以锡兰红茶为主料、拼配多种红茶的茶底冲泡得格外浓烈，再倒入长长的布袋中来回冲拉。反复冲拉让茶汤充入空气、口感变得柔滑，而被茶汤染色的布袋看上去像丝袜，于是有了“丝袜奶茶”这个名字。它不用鲜奶，而用无糖淡奶，而且——这一点常被忽略——甜味来自砂糖而非牛奶；即使用炼乳，也只加到足够增添醇厚感为止，不足的甜味再用糖补足。1952年开业的兰芳园被视为这一做法的开创者，而奶茶与咖啡七三开的鸳鸯则是茶餐厅的另一款招牌。在香港的茶餐厅里，它至今仍是每天早晨雷打不动的那一杯。"
     },
     {
      "h": "台湾——珍珠奶茶的诞生",
@@ -7904,7 +7904,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "香港——絲襪奶茶與茶餐廳",
-     "p": "香港奶茶的核心在於拼配與過濾。幾種紅茶——通常是錫蘭和阿薩姆——拼配後煮得格外濃烈，再用長布袋反覆來回沖濾。反覆沖濾讓空氣進入茶湯、口感變得柔順，而被茶染色的布袋看起來像絲襪，於是有了「絲襪奶茶」這個名字。它用的是無糖淡奶而非鮮奶；還有一點常被忽略——甜味來自砂糖，而不是奶。即使使用加糖煉乳，香港人也只加到足夠增加醇厚度，甜味仍用砂糖補足。1952年開業的蘭芳園被認為首創了這種做法，而奶茶與咖啡按7:3調配的鴛鴦，也是茶餐廳的另一招牌。在香港的茶餐廳裡，這依然是每天早晨的標配。"
+     "p": "港式奶茶的核心在於拼配與過濾。以錫蘭紅茶為主料、拼配多種紅茶的茶底沖泡得格外濃烈，再倒入長長的布袋中來回沖拉。反覆沖拉讓茶湯充入空氣、口感變得柔滑，而被茶湯染色的布袋看上去像絲襪，於是有了「絲襪奶茶」這個名字。它不用鮮奶，而用無糖淡奶，而且——這一點常被忽略——甜味來自砂糖而非牛奶；即使用煉乳，也只加到足夠增添醇厚感為止，不足的甜味再用糖補足。1952年開業的蘭芳園被視為這一做法的開創者，而奶茶與咖啡七三開的鴛鴦則是茶餐廳的另一款招牌。在香港的茶餐廳裡，它至今仍是每天早晨雷打不動的那一杯。"
     },
     {
      "h": "台灣——珍珠奶茶的誕生",
@@ -7942,7 +7942,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "香港 ― シルクストッキングティーと茶餐廳",
-     "p": "香港式ミルクティーの核は、ブレンドと濾すことにあります。セイロンやアッサムなど数種の紅茶をブレンドして非常に濃く煮出し、長い布袋で何度も注ぎ往復させます。繰り返し注ぐことで空気が入り、口当たりがまろやかになります。紅茶で染まった布がストッキングのように見えることから、「シルクストッキングミルクティー（絲襪奶茶）」と呼ばれるようになりました。牛乳ではなく無糖のエバミルクを使うのが特徴で、見落とされがちな点として、甘さはミルクではなく砂糖で付けます。加糖練乳を使う場合でも、香港の人々はコクを出す分だけ加え、甘さは砂糖で補います。1952年創業の蘭芳園がこの製法の先駆けとされ、ミルクティー7に対してコーヒー3の割合で合わせた鴛鴦（ユンヨン）も茶餐廳のもう一つの看板です。香港の大衆食堂では、今でも朝の一杯といえばこれです。"
+     "p": "香港式ミルクティーの核心は、ブレンドと濾す工程にあります。セイロン茶を主原料に数種の紅茶をブレンドし、非常に濃く淹れたうえで、長い布袋に入れて何度も注ぎ往復させます。繰り返し注ぐことで空気が入り、口当たりがまろやかになります。茶の色に染まった布がストッキングのように見えることから、「シルクストッキング・ミルクティー（絲襪奶茶）」と呼ばれるようになりました。生乳の代わりに無糖のエバミルクを使うのも特徴で、しばしば見落とされがちですが、甘みはミルクではなく砂糖で付けるのが基本です。加糖練乳を使う場合でも、コクを出す分だけ加え、足りない甘みは砂糖で補います。1952年創業の蘭芳園がこの製法の先駆けとされ、ミルクティー7に対してコーヒー3の割合で合わせた鴛鴦茶（ユンヨン）も茶餐廳のもうひとつの看板メニューです。香港の大衆食堂では、今でも朝の一杯といえばこれです。"
     },
     {
      "h": "台湾——タピオカミルクティーの誕生",
@@ -7980,7 +7980,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "香港——絲襪奶茶同茶餐廳",
-     "p": "港式奶茶嘅核心在於拼配同撞茶。幾種紅茶——通常係錫蘭同阿薩姆——拼埋一齊煲到非常濃，再用長布袋來回反覆沖。反覆沖茶令空氣入到茶湯，口感變得順滑，而俾茶染咗色嘅布袋睇落似絲襪，所以就叫「絲襪奶茶」。佢用嘅係無糖淡奶而唔係鮮奶；仲有一點成日俾人忽略——甜味係來自砂糖，唔係來自啲奶。就算用加糖煉奶，香港人都只會落到啱啱夠醇厚，唔夠嘅甜味用砂糖補返。1952年開業嘅蘭芳園被公認為首創呢種做法，而奶茶同咖啡以7:3調配嘅鴛鴦，亦都係茶餐廳嘅另一招牌。喺香港嘅茶餐廳，呢杯仍然係每日朝早嘅指定飲品。"
+     "p": "港式奶茶嘅精髓在於拼配同隔茶。茶底以錫蘭紅茶為主料，拼配幾種紅茶，煲到非常濃，再倒入長長嘅布袋入面來回沖撞。反覆沖撞令茶湯入咗空氣，口感變得順滑，而俾茶染到啡色嘅布袋睇落好似絲襪咁，於是就有了「絲襪奶茶」呢個名。佢用嘅唔係鮮奶，而係無糖淡奶，而且——呢一點成日俾人忽略——甜味係嚟自砂糖，唔係嚟自奶；就算用煉奶，都只會落到啱啱好帶出厚身口感為止，唔夠甜就用糖補返。1952年開業嘅蘭芳園被視為呢種做法嘅始創者，而奶茶同咖啡七三比例混合嘅鴛鴦，就係茶餐廳另一款招牌。喺香港嘅茶餐廳，佢到今日都仲係每日朝早必飲嗰一杯。"
     },
     {
      "h": "台灣——珍珠奶茶嘅誕生",
@@ -8018,7 +8018,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "हांगकांग — सिल्क-स्टॉकिंग चाय और चा चान तेंग",
-     "p": "हांगकांग की मिल्क टी मिश्रण (ब्लेंडिंग) और छानने की कला पर आधारित है। कई तरह की काली चायों को, आमतौर पर सीलोन और असम को, बहुत तेज़ काढ़ा बनाकर लंबे कपड़े की थैली से बार-बार उड़ेला जाता है। बार-बार उड़ेलने से चाय में हवा मिलती है और उसका गाढ़ापन नरम हो जाता है, और चाय के रंग से रँगा कपड़ा स्टॉकिंग जैसा दिखने के कारण इस पेय को 'सिल्क-स्टॉकिंग मिल्क टी' नाम मिला। इसमें ताज़े दूध की जगह बिना मीठा वाष्पित दूध (इवैपोरेटेड मिल्क) इस्तेमाल होता है, और — एक बात जो अक्सर छूट जाती है — मिठास दूध से नहीं, चीनी से आती है; मीठा गाढ़ा दूध (कंडेंस्ड मिल्क) इस्तेमाल करने पर भी हांगकांग के लोग उसे सिर्फ़ गाढ़ापन देने भर डालते हैं और मिठास चीनी से पूरी करते हैं। 1952 में खुले लान फोंग युएन को इस विधि का प्रवर्तक माना जाता है, और युआनयांग — सात भाग मिल्क टी और तीन भाग कॉफ़ी — चा चान तेंग की दूसरी पहचान है। हांगकांग के इन भोजनालयों में यह आज भी सुबह का रोज़ का प्याला है।"
+     "p": "हांगकांग की मिल्क टी मिश्रण (ब्लेंडिंग) और छानने की कला पर टिकी है। मुख्य रूप से सीलोन चाय पर आधारित काली चायों का एक मिश्रण बहुत तेज़ काढ़ा बनाकर तैयार किया जाता है, फिर उसे एक लंबे कपड़े की थैली में बार-बार इधर-उधर उंडेला जाता है। बार-बार उंडेलने से चाय में हवा मिलती है और उसकी बनावट नरम हो जाती है, और क्योंकि चाय से रंगा हुआ कपड़ा एक स्टॉकिंग जैसा दिखता है, इसलिए इस पेय को 'सिल्क-स्टॉकिंग मिल्क टी' नाम मिला। इसमें ताज़े दूध के बजाय बिना मीठा किया हुआ वाष्पित दूध (इवैपोरेटेड मिल्क) इस्तेमाल होता है, और — एक बात जो अक्सर छूट जाती है — मिठास दूध से नहीं, चीनी से आती है; मीठे गाढ़े दूध (कंडेंस्ड मिल्क) के साथ भी हांगकांग के लोग सिर्फ़ गाढ़ापन लाने भर के लिए ही उसे डालते हैं और मिठास चीनी से पूरी करते हैं। 1952 में खुले Lan Fong Yuen को इस विधि की शुरुआत का श्रेय दिया जाता है, और yuanyang — सात भाग मिल्क टी और तीन भाग कॉफ़ी — चा चान तेंग (cha chaan teng) की दूसरी पहचान है। हांगकांग के भोजनालयों में यह आज भी सुबह का सबसे आम कप है।"
     },
     {
      "h": "ताइवान — बबल टी का जन्म",
@@ -8056,7 +8056,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "ฮ่องกง — ชานมถุงน่องไหมและร้านฉ่าชานเท้ง",
-     "p": "ชานมฮ่องกงสร้างขึ้นจากการผสมและการกรอง ชาดำหลายชนิด โดยทั่วไปคือซีลอนและอัสสัม ถูกชงให้เข้มมาก แล้วเทกลับไปกลับมาผ่านถุงผ้ายาว การเทซ้ำ ๆ ทำให้ชาได้อากาศและเนื้อสัมผัสนุ่มลง และเพราะผ้าที่เปื้อนสีชาดูคล้ายถุงน่อง เครื่องดื่มนี้จึงได้ชื่อว่า 'ชานมถุงน่องไหม' ชานี้ใช้นมระเหยไม่หวานแทนนมสด และ — ประเด็นที่มักถูกมองข้าม — ความหวานมาจากน้ำตาล ไม่ใช่จากนม แม้จะใช้นมข้นหวาน คนฮ่องกงก็ใส่เพียงพอให้มีเนื้อสัมผัส และเติมความหวานด้วยน้ำตาล หลานฟองหยวน (Lan Fong Yuen) ซึ่งเปิดในปี 1952 ได้รับการยกย่องว่าเป็นผู้บุกเบิกวิธีนี้ และหยวนยาง (yuanyang) ซึ่งผสมชานมเจ็ดส่วนกับกาแฟสามส่วน ก็เป็นอีกหนึ่งเมนูเอกลักษณ์ของร้านฉ่าชานเท้ง ในร้านอาหารแบบฮ่องกงเหล่านี้ ชานมยังคงเป็นแก้วประจำยามเช้า"
+     "p": "ชานมฮ่องกงสร้างขึ้นจากการเบลนด์และการกรอง ชาเบลนด์ที่ประกอบด้วยชาดำโดยมีชาซีลอนเป็นหลักจะถูกชงให้เข้มข้นมาก จากนั้นเทกลับไปกลับมาผ่านถุงผ้ายาว ๆ การเทซ้ำ ๆ ช่วยเติมอากาศให้ชาและทำให้เนื้อสัมผัสนุ่มลง และเพราะผ้าที่เปื้อนสีชาดูคล้ายถุงน่อง เครื่องดื่มนี้จึงได้ชื่อว่า 'ชานมถุงน่องไหม' (silk-stocking milk tea) ชานมชนิดนี้ใช้นมระเหย (evaporated milk) แบบไม่หวานแทนนมสด และ — ประเด็นที่มักถูกมองข้าม — ความหวานมาจากน้ำตาล ไม่ใช่จากนม แม้จะใช้นมข้นหวาน ชาวฮ่องกงก็ใส่เพียงพอให้ได้ความเข้มข้นของเนื้อชาเท่านั้น แล้วเติมความหวานด้วยน้ำตาล Lan Fong Yuen ซึ่งเปิดในปี 1952 ได้รับเครดิตว่าเป็นผู้บุกเบิกวิธีนี้ และ yuanyang ซึ่งผสมชานมเจ็ดส่วนกับกาแฟสามส่วน ก็เป็นอีกหนึ่งเมนูเอกลักษณ์ของ cha chaan teng ในร้านอาหารของฮ่องกง นี่คือถ้วยประจำยามเช้าจนถึงทุกวันนี้"
     },
     {
      "h": "ไต้หวัน — กำเนิดชานมไข่มุก",
@@ -8094,7 +8094,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hồng Kông — trà tất lụa và cha chaan teng",
-     "p": "Trà sữa Hồng Kông được xây dựng trên việc phối trộn và lọc trà. Nhiều loại trà đen, thường là Ceylon và Assam, được pha thật đặc, rồi rót qua rót lại qua một túi vải dài. Việc rót đi rót lại giúp trà tiếp xúc với không khí và làm mềm kết cấu, và vì tấm vải nhuốm màu trà trông giống chiếc tất, thức uống này được gọi là 'trà sữa tất lụa'. Trà dùng sữa bay hơi không đường thay cho sữa tươi, và — một điểm thường bị bỏ qua — vị ngọt đến từ đường, không phải từ sữa; ngay cả khi dùng sữa đặc có đường, người Hồng Kông cũng chỉ cho đủ để tạo độ sánh và bù vị ngọt bằng đường. Lan Fong Yuen, mở cửa năm 1952, được coi là nơi tiên phong phương pháp này, và yuanyang — bảy phần trà sữa, ba phần cà phê — là đặc sản còn lại của cha chaan teng. Trong các quán ăn của Hồng Kông, đây vẫn là ly trà mặc định mỗi buổi sáng."
+     "p": "Trà sữa Hồng Kông được xây dựng trên nghệ thuật pha trộn và lọc trà. Một hỗn hợp các loại trà đen với trà Ceylon là thành phần chính được pha thật đậm, rồi rót qua rót lại qua một túi vải dài. Việc rót đi rót lại giúp trà tiếp xúc với không khí và làm mềm kết cấu của nó, và vì tấm vải nhuốm màu trà trông giống một chiếc vớ dài, thức uống này có tên gọi 'trà sữa vớ lụa' (silk-stocking milk tea). Nó dùng sữa bay hơi (evaporated milk) không đường thay vì sữa tươi, và — một điểm thường bị bỏ qua — vị ngọt đến từ đường chứ không phải từ sữa; ngay cả khi dùng sữa đặc có đường, người Hồng Kông cũng chỉ cho vừa đủ để tạo độ sánh và bù phần ngọt còn lại bằng đường. Lan Fong Yuen, mở cửa năm 1952, được ghi nhận là nơi tiên phong phương pháp này, và yuanyang — bảy phần trà sữa pha với ba phần cà phê — là đặc sản còn lại của cha chaan teng. Tại các quán ăn ở Hồng Kông, đây vẫn là tách trà mặc định của buổi sáng."
     },
     {
      "h": "Đài Loan — sự ra đời của trà sữa trân châu",
@@ -8132,7 +8132,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "هونغ كونغ — شاي الجورب الحريري ومطاعم تشا تشان تنغ",
-     "p": "يقوم شاي الحليب في هونغ كونغ على المزج والتصفية. تُنقع عدة أنواع من الشاي الأسود، عادةً سيلان وآسام، بقوة كبيرة، ثم تُسكب ذهابًا وإيابًا عبر كيس قماشي طويل. السكب المتكرر يُدخل الهواء إلى الشاي ويُنعّم قوامه، ولأن القماش الملطّخ بالشاي يشبه الجورب، اكتسب المشروب اسم «شاي الحليب بالجورب الحريري». يستخدم الحليب المبخّر غير المحلّى بدلًا من الحليب الطازج، و— وهي نقطة غالبًا ما تُفوَّت — تأتي الحلاوة من السكر لا من الحليب؛ حتى مع الحليب المكثّف المحلّى، يضيف أهل هونغ كونغ منه ما يكفي فقط لمنح القوام، ويعوّضون الحلاوة بالسكر. يُنسب إلى «لان فونغ يوين» (Lan Fong Yuen)، الذي افتُتح عام 1952، ريادة هذه الطريقة، ويُعدّ «يوانيانغ» (yuanyang) — سبعة أجزاء شاي حليب إلى ثلاثة أجزاء قهوة — التوقيع الآخر لمطاعم تشا تشان تنغ. في مطاعم هونغ كونغ، ما زال هذا هو الكوب الافتراضي للصباح."
+     "p": "يقوم شاي الحليب في هونغ كونغ على فنّي المزج والتصفية. يُحضَّر مزيج من أنواع الشاي الأسود يعتمد أساسًا على شاي سيلان، ويُنقع بتركيز شديد، ثم يُسكب ذهابًا وإيابًا عبر كيس قماشي طويل. إن السكب المتكرر يُدخل الهواء إلى الشاي ويُنعّم قوامه، ولأن القماش الملطّخ بالشاي يشبه الجورب، اكتسب المشروب اسم «شاي الحليب بالجورب الحريري» (silk-stocking milk tea). ويُستخدم فيه الحليب المبخّر (evaporated milk) غير المحلّى بدلًا من الحليب الطازج، و — وهي نقطة كثيرًا ما تُغفَل — تأتي الحلاوة من السكر لا من الحليب؛ فحتى مع الحليب المكثّف المحلّى، لا يضيف أهل هونغ كونغ منه إلا ما يكفي لمنح القوام، ويكملون الحلاوة بالسكر. ويُنسب إلى مطعم Lan Fong Yuen، الذي افتُتح عام 1952، فضلُ ابتكار هذه الطريقة، أما مشروب yuanyang — سبعة أجزاء من شاي الحليب مقابل ثلاثة أجزاء من القهوة — فهو التوقيع الآخر لمطاعم cha chaan teng. وفي مطاعم هونغ كونغ، ما يزال هذا هو الكوب الافتراضي للصباح."
     },
     {
      "h": "تايوان — ولادة شاي الفقاعات",
@@ -8170,7 +8170,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — teh stocking sutra dan cha chaan teng",
-     "p": "Teh susu Hong Kong bertumpu pada pencampuran dan penyaringan. Beberapa jenis teh hitam, biasanya Ceylon dan Assam, diseduh sangat pekat, lalu dituang bolak-balik melalui kantong kain panjang. Penuangan berulang ini memberi udara pada teh dan melembutkan teksturnya, dan karena kain yang ternoda teh itu menyerupai stocking, minuman ini dijuluki 'teh susu stocking sutra'. Minuman ini menggunakan susu evaporasi tanpa gula, bukan susu segar, dan — hal yang sering terlewatkan — rasa manisnya berasal dari gula, bukan dari susu; bahkan ketika memakai susu kental manis, orang Hong Kong hanya menambahkan secukupnya untuk memberi kekentalan dan melengkapi rasa manis dengan gula. Lan Fong Yuen, yang dibuka pada 1952, diakui sebagai pelopor metode ini, dan yuanyang, tujuh bagian teh susu berbanding tiga bagian kopi, adalah sajian khas cha chaan teng lainnya. Di kedai-kedai makan Hong Kong, ini tetap menjadi cangkir standar di pagi hari."
+     "p": "Teh susu Hong Kong dibangun di atas dua hal: pencampuran dan penyaringan. Campuran teh hitam yang bahan utamanya teh Ceylon diseduh sangat pekat, lalu dituang bolak-balik melalui kantong kain panjang. Penuangan berulang itu memberi udara pada teh dan melembutkan teksturnya, dan karena kain yang ternoda teh itu menyerupai stoking, minuman ini mendapat nama 'teh susu stoking sutra'. Teh ini menggunakan susu evaporasi tanpa gula, bukan susu segar, dan — hal yang sering terlewatkan — rasa manisnya berasal dari gula, bukan dari susunya; bahkan ketika memakai susu kental manis, orang Hong Kong hanya menambahkan secukupnya untuk memberi kekentalan dan melengkapi rasa manisnya dengan gula. Lan Fong Yuen, yang dibuka pada 1952, dianggap sebagai pelopor metode ini, dan yuanyang — tujuh bagian teh susu berbanding tiga bagian kopi — adalah minuman khas lain dari cha chaan teng. Di kedai-kedai makan Hong Kong, ini tetap menjadi minuman baku di pagi hari."
     },
     {
      "h": "Taiwan — lahirnya bubble tea",
@@ -8208,7 +8208,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — ipek çorap çayı ve cha chaan teng",
-     "p": "Hong Kong sütlü çayı, harmanlamaya ve süzmeye dayanır. Genellikle Seylan ve Assam olmak üzere birkaç siyah çay çok koyu demlenir, ardından uzun bir bez torbanın içinden ileri geri dökülür. Bu tekrarlanan dökme işlemi çayı havalandırır ve dokusunu yumuşatır; çay lekesi tutmuş bez bir çoraba benzediği için içecek 'ipek çorap sütlü çayı' adını almıştır. Taze süt yerine şekersiz yoğunlaştırılmış (buharlaştırılmış) süt kullanılır ve — sıkça gözden kaçan bir nokta — tatlılık sütten değil şekerden gelir; tatlandırılmış yoğun süt kullanıldığında bile Hong Konglular onu yalnızca gövde vermesi için katar ve tatlılığı şekerle tamamlar. 1952'de açılan Lan Fong Yuen, bu yöntemin öncüsü sayılır; yedi ölçü sütlü çaya üç ölçü kahve karıştırılan yuanyang ise cha chaan teng'in diğer imzasıdır. Hong Kong lokantalarında bu, hâlâ sabahın varsayılan fincanıdır."
+     "p": "Hong Kong sütlü çayı, harmanlama ve süzme üzerine kuruludur. Ana malzemesi Seylan çayı olan bir siyah çay harmanı çok koyu demlenir, ardından uzun bir bez torbadan ileri geri dökülür. Bu tekrarlanan dökme işlemi çayı havalandırır ve dokusunu yumuşatır; çay lekesi tutan bez bir çorabı andırdığı için içecek 'ipek çorap sütlü çayı' adını almıştır. Taze süt yerine şekersiz yoğunlaştırılmış (evapore) süt kullanılır ve — sıkça gözden kaçan bir nokta — tatlılığı sütten değil şekerden gelir; tatlandırılmış yoğunlaştırılmış süt kullanıldığında bile Hong Konglular yalnızca gövde vermesi için yeterince ekler ve tatlılığı şekerle tamamlar. 1952'de açılan Lan Fong Yuen bu yöntemin öncüsü sayılır; yedi ölçü sütlü çaya üç ölçü kahve karıştırılan yuanyang ise cha chaan teng'in bir diğer imza içeceğidir. Hong Kong lokantalarında bu, hâlâ sabahın varsayılan fincanıdır."
     },
     {
      "h": "Tayvan — bubble tea'nin doğuşu",
@@ -8246,7 +8246,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — el té de media de seda y el cha chaan teng",
-     "p": "El té con leche de Hong Kong se basa en mezclar y colar. Varios tés negros, normalmente de Ceilán y Assam, se infusionan muy fuertes y luego se vierten de un lado a otro a través de una larga bolsa de tela. El vertido repetido airea el té y suaviza su textura, y como la tela teñida de té se parece a una media, la bebida se ganó el nombre de «té con leche de media de seda». Utiliza leche evaporada sin azúcar en lugar de leche fresca y —un detalle que a menudo se pasa por alto— el dulzor procede del azúcar, no de la leche; incluso con leche condensada azucarada, los hongkoneses añaden solo la necesaria para dar cuerpo y completan el dulzor con azúcar. Lan Fong Yuen, abierto en 1952, es considerado el pionero del método, y el yuanyang, siete partes de té con leche por tres de café, es la otra especialidad del cha chaan teng. En los comedores de Hong Kong, esta sigue siendo la taza por defecto de la mañana."
+     "p": "El té con leche de Hong Kong se basa en mezclar y colar. Una mezcla de tés negros elaborada principalmente con té de Ceilán se prepara muy fuerte y luego se vierte de un lado a otro a través de una larga bolsa de tela. El vertido repetido airea el té y suaviza su textura, y como la tela teñida de té se parece a una media, la bebida se ganó el nombre de «té con leche de media de seda». Utiliza leche evaporada sin azúcar en lugar de leche fresca y —un detalle que a menudo se pasa por alto— el dulzor proviene del azúcar, no de la leche; incluso con leche condensada azucarada, los hongkoneses añaden solo la necesaria para dar cuerpo y completan el dulzor con azúcar. A Lan Fong Yuen, abierto en 1952, se le atribuye la creación del método, y el yuanyang —siete partes de té con leche por tres de café— es la otra bebida emblemática del cha chaan teng. En los comedores de Hong Kong, sigue siendo la taza habitual de la mañana."
     },
     {
      "h": "Taiwán: el nacimiento del bubble tea",
@@ -8284,7 +8284,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — le thé aux bas de soie et le cha chaan teng",
-     "p": "Le thé au lait de Hong Kong repose sur l'assemblage et le filtrage. Plusieurs thés noirs, généralement de Ceylan et d'Assam, sont infusés très forts, puis versés d'avant en arrière à travers un long sac de tissu. Ce va-et-vient aère le thé et adoucit sa texture, et comme le tissu teinté de thé ressemble à un bas, la boisson a gagné le nom de « thé au lait aux bas de soie ». Il utilise du lait évaporé non sucré plutôt que du lait frais et — point souvent négligé — le sucre vient du sucre, pas du lait ; même avec du lait concentré sucré, les Hongkongais n'en ajoutent que juste assez pour donner du corps et complètent la douceur avec du sucre. Lan Fong Yuen, ouvert en 1952, est considéré comme le pionnier de la méthode, et le yuanyang, sept parts de thé au lait pour trois parts de café, est l'autre spécialité du cha chaan teng. Dans les cantines de Hong Kong, c'est toujours la tasse par défaut du matin."
+     "p": "Le thé au lait de Hong Kong repose sur l'assemblage et le filtrage. Un mélange de thés noirs composé principalement de thé de Ceylan est infusé très fort, puis versé d'avant en arrière à travers un long sac en tissu. Ce versement répété aère le thé et adoucit sa texture, et comme le tissu taché de thé ressemble à un bas, la boisson a reçu le nom de « thé au lait au bas de soie ». Il utilise du lait évaporé non sucré plutôt que du lait frais et — point souvent négligé — la douceur vient du sucre, non du lait ; même avec du lait concentré sucré, les Hongkongais n'en ajoutent que juste assez pour donner du corps et complètent la douceur avec du sucre. Lan Fong Yuen, ouvert en 1952, est considéré comme le pionnier de la méthode, et le yuanyang — sept parts de thé au lait pour trois parts de café — est l'autre boisson emblématique du cha chaan teng. Dans les cantines de Hong Kong, c'est toujours la tasse par défaut du matin."
     },
     {
      "h": "Taïwan — la naissance du bubble tea",
@@ -8322,7 +8322,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Hong Kong — teh stoking sutera dan cha chaan teng",
-     "p": "Teh susu Hong Kong dibina atas pengadunan dan penapisan. Beberapa jenis teh hitam, biasanya Ceylon dan Assam, dibancuh sangat pekat, kemudian dituang berulang kali melalui karung kain yang panjang. Tuangan berulang itu mengudarakan teh dan melembutkan teksturnya, dan kerana kain yang diwarnai teh itu menyerupai stoking, minuman ini mendapat nama 'teh susu stoking sutera'. Ia menggunakan susu sejat tanpa gula dan bukannya susu segar, dan — satu perkara yang sering terlepas pandang — kemanisannya datang daripada gula, bukan daripada susu; walaupun menggunakan susu pekat manis, orang Hong Kong hanya menambah secukupnya untuk rasa berlemak dan melengkapkan kemanisan dengan gula. Lan Fong Yuen, yang dibuka pada 1952, dikatakan mempelopori kaedah ini, dan yuanyang, tujuh bahagian teh susu kepada tiga bahagian kopi, ialah satu lagi minuman istimewa cha chaan teng. Di kedai makan Hong Kong, ini masih menjadi cawan pagi yang lazim."
+     "p": "Teh susu Hong Kong dibina atas pengadunan dan penapisan. Adunan teh hitam yang berasaskan terutamanya teh Ceylon dibancuh sangat pekat, kemudian dituang berulang-alik melalui kantung kain yang panjang. Tuangan berulang itu mengudarakan teh dan melembutkan teksturnya, dan kerana kain yang ternoda teh itu menyerupai stoking, minuman ini mendapat nama 'teh susu stoking sutera'. Ia menggunakan susu sejat tanpa gula sebagai ganti susu segar, dan — satu perkara yang sering terlepas pandang — kemanisannya datang daripada gula, bukan daripada susu; walaupun menggunakan susu pekat manis, orang Hong Kong hanya menambah secukupnya untuk rasa berkrim dan melengkapkan kemanisan dengan gula. Lan Fong Yuen, yang dibuka pada tahun 1952, dikreditkan sebagai perintis kaedah ini, dan yuanyang, tujuh bahagian teh susu kepada tiga bahagian kopi, ialah satu lagi minuman istimewa cha chaan teng. Di kedai-kedai makan Hong Kong, ini masih menjadi cawan pagi yang lazim."
     },
     {
      "h": "Taiwan — kelahiran teh buih",
@@ -8360,7 +8360,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Гонконг — чай «шёлковый чулок» и чхачхантхэн",
-     "p": "Гонконгский чай с молоком строится на купажировании и процеживании. Несколько сортов чёрного чая, обычно цейлонский и ассам, заваривают очень крепко, а затем многократно переливают туда и обратно через длинный тканевый мешок. Многократное переливание насыщает чай воздухом и смягчает его текстуру, а поскольку окрашенная чаем ткань напоминает чулок, напиток получил название «шёлковый чулок». В нём используется несладкое концентрированное молоко вместо свежего, и — момент, который часто упускают из виду, — сладость даёт сахар, а не молоко; даже при использовании сладкого сгущённого молока гонконгцы добавляют его лишь столько, сколько нужно для плотности, а недостающую сладость добирают сахаром. Считается, что этот метод впервые применили в Lan Fong Yuen, открывшемся в 1952 году, а юанян — семь частей чая с молоком на три части кофе — ещё один фирменный напиток чхачхантхэна. В гонконгских закусочных это по-прежнему обычная утренняя чашка."
+     "p": "Гонконгский молочный чай строится на купажировании и процеживании. Купаж чёрных чаёв, построенный главным образом на цейлонском чае, заваривают очень крепко, а затем многократно переливают через длинный тканевый мешочек. Многократное переливание насыщает чай воздухом и смягчает его текстуру, а поскольку окрашенная чаем ткань напоминает чулок, напиток получил название «молочный чай шёлкового чулка». В нём вместо свежего молока используется несладкое концентрированное молоко, и — момент, который часто упускают из виду, — сладость даёт сахар, а не молоко; даже при использовании сладкого сгущённого молока гонконгцы добавляют его лишь столько, сколько нужно для плотности вкуса, а недостающую сладость добирают сахаром. Считается, что этот метод впервые применили в Lan Fong Yuen, открытом в 1952 году, а юаньян — семь частей молочного чая на три части кофе — является другой фирменной позицией чачхантхэна. В гонконгских закусочных это по-прежнему обычная утренняя чашка."
     },
     {
      "h": "Тайвань — рождение бабл-ти",
