@@ -212,7 +212,7 @@
     if (!items.length) return "";
     var out =
       '<h2 class="culture-cat">' + esc(t("news.title")) + '</h2><div class="news-list">';
-    items.slice(0, 10).forEach(function (n) {
+    items.slice(0, 9).forEach(function (n) {
       out +=
         '<a class="news-card" href="' +
         esc(n.url || "#") +
@@ -2863,7 +2863,7 @@
   var NEWS_KEY = "teafai.news.v1";
   var NEWS = null;
 
-  /* 뉴스는 최신 10건만 유지합니다 — 새 뉴스가 들어온 만큼 오래된 뉴스부터 버립니다 */
+  /* 뉴스는 최신 9건만 유지합니다 — 새 뉴스가 들어온 만큼 오래된 뉴스부터 버립니다 */
   function capNews(data) {
     if (data && data.items) {
       data.items = data.items
@@ -2871,7 +2871,7 @@
         .sort(function (a, b) {
           return (b.date || "") < (a.date || "") ? -1 : (b.date || "") > (a.date || "") ? 1 : 0;
         })
-        .slice(0, 10);
+        .slice(0, 9);
     }
     return data;
   }
