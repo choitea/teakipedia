@@ -3020,11 +3020,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "재질이 맛을 바꾼다 — 자기와 유리",
-     "p": "자기는 표면이 매끄럽고 향을 흡수하지 않아 어떤 차를 우렸는지 맛에 남지 않습니다. 그래서 여러 차를 한 다구로 즐기는 입문자에게 가장 무난합니다. 유리는 찻물의 수색과 잎이 펼쳐지는 모습을 눈으로 즐길 수 있어 녹차나 꽃차에 잘 어울리지만, 보온이 약해 차가 빨리 식는 편입니다."
+     "p": "자기는 표면이 매끄럽고 향을 흡수하지 않아 어떤 차를 우렸는지 맛에 남지 않습니다. 그래서 여러 차를 한 다구로 즐기는 입문자에게 가장 무난합니다. 유리는 찻물의 수색과 잎이 펼쳐지는 모습을 눈으로 즐길 수 있어 녹차나 꽃차에 잘 어울리지만, 보온이 약해 차가 빨리 식는 편입니다. 어울리는 차로 보면, 자기는 향을 빼앗지 않아 녹차·백차·황차처럼 향이 섬세한 차부터 홍차와 우롱차까지 모든 차에 무난합니다. 유리는 잎이 펼쳐지는 모습과 수색을 눈으로 즐기는 녹차와 백차, 꽃차에 특히 좋고, 보온이 약한 만큼 뜨거운 물을 유지해야 하는 우롱차와 흑차에는 아쉽습니다."
     },
     {
      "h": "재질이 맛을 바꾼다 — 자사와 철",
-     "p": "자사는 점토의 미세한 구멍이 차의 향을 머금는 재질이라 한 계열 전용으로 쓰는 것이 좋고, 철은 물을 끓이는 데 강점이 있는 재질입니다. 결국 재질마다 잘하는 일이 다릅니다. 향을 그대로 전하는 자기의 중립성, 보는 즐거움의 유리, 차와 함께 길드는 자사, 물을 책임지는 철 — 어떤 차를 어떤 자리에서 마실지가 재질 선택의 기준입니다."
+     "p": "자사는 점토의 미세한 구멍이 차의 향을 머금는 재질이라 한 계열 전용으로 쓰는 것이 좋고, 철은 물을 끓이는 데 강점이 있는 재질입니다. 결국 재질마다 잘하는 일이 다릅니다. 향을 그대로 전하는 자기의 중립성, 보는 즐거움의 유리, 차와 함께 길드는 자사, 물을 책임지는 철 — 어떤 차를 어떤 자리에서 마실지가 재질 선택의 기준입니다. 자사는 보온이 좋고 향을 머금는 성질 덕분에 우롱차(청차)와 흑차(보이차)처럼 고온으로 여러 번 우려 마시는 차와 가장 잘 어울리고, 섬세한 향이 생명인 녹차와 백차에는 향을 흙이 가져가 버려 아깝습니다. 철은 차를 직접 우리는 재질은 아니지만, 철주전자에 끓인 부드러운 물은 여섯 가지 차 모두의 바탕이 됩니다. 안쪽을 법랑으로 코팅한 철 다관에 직접 우린다면, 진하게 우려 마시는 홍차와 흑차가 무난합니다."
     },
     {
      "h": "크기와 모양이 맛에 미치는 영향",
@@ -3090,11 +3090,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Material changes the flavour — porcelain and glass",
-     "p": "Porcelain has a smooth, non-absorbent surface, so nothing of the last tea lingers in the next cup — the most forgiving material for a beginner brewing many kinds of tea in one vessel. Glass lets you watch the liquor's colour and the leaves unfurl, a pleasure with green teas and flowering teas, but it loses heat quickly and the tea cools fast."
+     "p": "Porcelain has a smooth, non-absorbent surface, so nothing of the last tea lingers in the next cup — the most forgiving material for a beginner brewing many kinds of tea in one vessel. Glass lets you watch the liquor's colour and the leaves unfurl, a pleasure with green teas and flowering teas, but it loses heat quickly and the tea cools fast. As for which teas suit them: porcelain steals no aroma, so it is safe for everything from delicate green, white and yellow teas to black tea and oolong. Glass is at its best with green and white teas and flowering teas, where watching the leaves open and the colour develop is half the pleasure; its weak heat retention makes it a poorer match for oolong and dark teas, which need the water to stay hot."
     },
     {
      "h": "Material changes the flavour — zisha clay and iron",
-     "p": "Zisha clay absorbs aroma and so belongs to one family of tea; iron's strength is boiling water. In the end, every material has its own job: porcelain's neutrality carries flavour faithfully, glass gives the pleasure of watching, zisha grows with its tea, and iron takes charge of the water. Which tea, in which setting, decides the material."
+     "p": "Zisha clay absorbs aroma and so belongs to one family of tea; iron's strength is boiling water. In the end, every material has its own job: porcelain's neutrality carries flavour faithfully, glass gives the pleasure of watching, zisha grows with its tea, and iron takes charge of the water. Which tea, in which setting, decides the material. Zisha holds heat well and keeps aroma, so it pairs best with teas brewed hot and often — oolong and dark teas such as puerh — while for green and white teas, whose delicate scent is the whole point, the clay takes too much of it away. Iron is not really a brewing material at all, but the soft water from an iron kettle is a good base for all six families of tea; in an enamel-lined iron pot used for brewing, strongly brewed black and dark teas are the safest match."
     },
     {
      "h": "How size and shape affect the cup",
@@ -3160,11 +3160,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "材质改变味道——瓷与玻璃",
-     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不会留在下一杯里——对于用一件器具泡多种茶的初学者来说，是最宽容的材质。玻璃可以让你观赏茶汤的颜色和茶叶舒展的样子，配绿茶和花茶是一种享受，但它散热快，茶凉得也快。"
+     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不会留在下一杯里——对于用一件器具泡多种茶的初学者来说，是最宽容的材质。玻璃可以让你观赏茶汤的颜色和茶叶舒展的样子，配绿茶和花茶是一种享受，但它散热快，茶凉得也快。至于适合什么茶：瓷不夺香，从娇嫩的绿茶、白茶、黄茶，到红茶和乌龙茶，都可以放心使用。玻璃最适合绿茶、白茶和花茶，看着茶叶舒展、茶汤颜色渐变，本身就是一半的乐趣；但它保温性弱，与需要水保持高温的乌龙茶和黑茶不太相配。"
     },
     {
      "h": "材质改变味道——紫砂与铁",
-     "p": "紫砂吸附香气，所以应该专用于一个茶类；铁的强项是烧水。归根结底，每种材质都有自己的本职：瓷的中立忠实传递风味，玻璃带来观赏的乐趣，紫砂与茶一起成长，铁负责水。喝什么茶、在什么场合，决定了用什么材质。"
+     "p": "紫砂吸附香气，所以应该专用于一个茶类；铁的强项是烧水。归根结底，每种材质都有自己的本职：瓷的中立忠实传递风味，玻璃带来观赏的乐趣，紫砂与茶一起成长，铁负责水。喝什么茶、在什么场合，决定了用什么材质。紫砂保温好、留香，所以最适合高温冲泡、反复冲泡的茶——乌龙茶和普洱等黑茶；而绿茶、白茶讲究的正是那股细腻的清香，紫砂却会把香气夺走太多。铁严格说并不算冲泡材质，但铁壶烧出的柔和水质，是六大茶类共同的好基础；若用搪瓷内衬的铁壶直接泡茶，味道浓重的红茶和黑茶是最稳妥的选择。"
     },
     {
      "h": "大小和形状如何影响茶汤",
@@ -3230,11 +3230,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "材質改變味道——瓷與玻璃",
-     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不會留在下一杯裡——對於用一件器具泡多種茶的初學者來說，是最寬容的材質。玻璃可以讓你觀賞茶湯的顏色和茶葉舒展的樣子，配綠茶和花茶是一種享受，但它散熱快，茶涼得也快。"
+     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不會留在下一杯裡——對於用一件器具泡多種茶的初學者來說，是最寬容的材質。玻璃可以讓你觀賞茶湯的顏色和茶葉舒展的樣子，配綠茶和花茶是一種享受，但它散熱快，茶涼得也快。至於適合什麼茶：瓷不奪香，從嬌嫩的綠茶、白茶、黃茶，到紅茶和烏龍茶，都可以放心使用。玻璃最適合綠茶、白茶和花茶，看著茶葉舒展、茶湯顏色漸變，本身就是一半的樂趣；但它保溫性弱，與需要水保持高溫的烏龍茶和黑茶不太相配。"
     },
     {
      "h": "材質改變味道——紫砂與鐵",
-     "p": "紫砂吸附香氣，所以應該專用於一個茶類；鐵的強項是燒水。歸根結底，每種材質都有自己的本職：瓷的中立忠實傳遞風味，玻璃帶來觀賞的樂趣，紫砂與茶一起成長，鐵負責水。喝什麼茶、在什麼場合，決定了用什麼材質。"
+     "p": "紫砂吸附香氣，所以應該專用於一個茶類；鐵的強項是燒水。歸根結底，每種材質都有自己的本職：瓷的中立忠實傳遞風味，玻璃帶來觀賞的樂趣，紫砂與茶一起成長，鐵負責水。喝什麼茶、在什麼場合，決定了用什麼材質。紫砂保溫好、留香，所以最適合高溫沖泡、反覆沖泡的茶——烏龍茶和普洱等黑茶；而綠茶、白茶講究的正是那股細膩的清香，紫砂卻會把香氣奪走太多。鐵嚴格說並不算沖泡材質，但鐵壺燒出的柔和水質，是六大茶類共同的好基礎；若用搪瓷內襯的鐵壺直接泡茶，味道濃重的紅茶和黑茶是最穩妥的選擇。"
     },
     {
      "h": "大小和形狀如何影響茶湯",
@@ -3300,11 +3300,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "素材が味を変える——磁器とガラス",
-     "p": "磁器は表面が滑らかで吸収しないため、前の茶の風味が次の一杯に残りません。一つの器で多種のお茶を淹れる初心者にとって最も扱いやすい素材です。ガラスは茶の色や茶葉が開く様子を眺める楽しみがあり、緑茶や花茶によく合いますが、熱を逃がしやすく、茶が冷めやすいのが弱点です。"
+     "p": "磁器は表面が滑らかで吸収しないため、前の茶の風味が次の一杯に残りません。一つの器で多種のお茶を淹れる初心者にとって最も扱いやすい素材です。ガラスは茶の色や茶葉が開く様子を眺める楽しみがあり、緑茶や花茶によく合いますが、熱を逃がしやすく、茶が冷めやすいのが弱点です。どんなお茶に合うかというと、磁器は香りを奪わないので、繊細な緑茶・白茶・黄茶から紅茶や烏龍茶まで、安心して使えます。ガラスは緑茶・白茶、そして花茶（工芸茶）に最適で、茶葉が開き色づく様子を眺めることが楽しみの半分です。ただし保温性が弱いため、お湯の熱を保ちたい烏龍茶や黒茶にはあまり向きません。"
     },
     {
      "h": "素材が味を変える——紫砂と鉄",
-     "p": "紫砂は香りを吸収するため、一つの茶の系統に専用にします。鉄の強みは水を沸かすことです。結局、素材にはそれぞれの役割があります。風味を忠実に伝える磁器の中立性、眺める楽しみのガラス、茶とともに育つ紫砂、水を担う鉄。どの茶を、どんな場で飲むかが、素材を決めます。"
+     "p": "紫砂は香りを吸収するため、一つの茶の系統に専用にします。鉄の強みは水を沸かすことです。結局、素材にはそれぞれの役割があります。風味を忠実に伝える磁器の中立性、眺める楽しみのガラス、茶とともに育つ紫砂、水を担う鉄。どの茶を、どんな場で飲むかが、素材を決めます。紫砂は保温性が高く香りを保つため、高温で何度も淹れるお茶——烏龍茶やプーアル茶などの黒茶——に最もよく合います。一方、繊細な香りこそ命の緑茶や白茶では、粘土が香りを奪いすぎてしまいます。鉄は厳密には淹れるための素材ではありませんが、鉄瓶で沸かしたまろやかなお湯は、六大茶類すべての良い土台になります。ほうろう引きの鉄器で淹れる場合は、濃く淹れた紅茶や黒茶が最も無難です。"
     },
     {
      "h": "大きさと形が一杯に与える影響",
@@ -3370,11 +3370,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "材質改變味道——瓷同玻璃",
-     "p": "瓷嘅表面光滑、唔吸味，所以上一泡茶嘅味道唔會留喺下一杯——對用一件器具沖多種茶嘅新手嚟講，係最寬容嘅材質。玻璃可以畀你欣賞茶湯嘅顏色同茶葉舒展嘅樣子，配綠茶同花茶係一種享受，但佢散熱快，茶好快就凍。"
+     "p": "瓷嘅表面光滑、唔吸味，所以上一泡茶嘅味道唔會留喺下一杯——對用一件器具沖多種茶嘅新手嚟講，係最寬容嘅材質。玻璃可以畀你欣賞茶湯嘅顏色同茶葉舒展嘅樣子，配綠茶同花茶係一種享受，但佢散熱快，茶好快就凍。至於啱咩茶：瓷唔奪香，由嬌嫩嘅綠茶、白茶、黃茶，到紅茶同烏龍茶，都可以放心用。玻璃最啱綠茶、白茶同花茶，睇住茶葉舒展、茶色慢慢變，本身就係一半樂趣；不過佢保溫弱，同需要水保持高溫嘅烏龍茶同黑茶就唔太夾。"
     },
     {
      "h": "材質改變味道——紫砂同鐵",
-     "p": "紫砂會吸收香氣，所以應該專用於一個茶類；鐵嘅強項係燒水。講到底，每種材質都有自己嘅本份：瓷嘅中立忠實傳遞風味，玻璃帶嚟觀賞嘅樂趣，紫砂同茶一齊成長，鐵就負責水。飲咩茶、喺咩場合，就決定用咩材質。"
+     "p": "紫砂會吸收香氣，所以應該專用於一個茶類；鐵嘅強項係燒水。講到底，每種材質都有自己嘅本份：瓷嘅中立忠實傳遞風味，玻璃帶嚟觀賞嘅樂趣，紫砂同茶一齊成長，鐵就負責水。飲咩茶、喺咩場合，就決定用咩材質。紫砂保溫好又留香，所以最啱高溫沖、沖得密嘅茶——烏龍茶同普洱等黑茶；但綠茶、白茶講究嘅正正係嗰股細膩清香，紫砂反而會奪走太多。鐵嚴格嚟講唔算沖泡材質，不過鐵壺煲出嚟嘅柔和水質，係六大茶類共同嘅好基礎；如果用搪瓷內層嘅鐵壺直接沖茶，味道濃重嘅紅茶同黑茶係最穩陣嘅選擇。"
     },
     {
      "h": "大細同形狀點樣影響茶湯",
@@ -3440,11 +3440,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "सामग्री स्वाद बदलती है — चीनी मिट्टी और काँच",
-     "p": "चीनी मिट्टी की सतह चिकनी और गैर-अवशोषक होती है, इसलिए पिछली चाय का कुछ भी अगले कप में नहीं रहता — एक ही बर्तन में कई तरह की चाय बनाने वाले शुरुआती के लिए सबसे क्षमाशील सामग्री। काँच आपको चाय के पानी का रंग और पत्तियों को खुलते हुए देखने देता है, हरी चायों और फूलों वाली चायों के साथ एक आनंद, लेकिन यह गर्मी जल्दी खो देता है और चाय तेज़ी से ठंडी हो जाती है।"
+     "p": "चीनी मिट्टी की सतह चिकनी और गैर-अवशोषक होती है, इसलिए पिछली चाय का कुछ भी अगले कप में नहीं रहता — एक ही बर्तन में कई तरह की चाय बनाने वाले शुरुआती के लिए सबसे क्षमाशील सामग्री। काँच आपको चाय के पानी का रंग और पत्तियों को खुलते हुए देखने देता है, हरी चायों और फूलों वाली चायों के साथ एक आनंद, लेकिन यह गर्मी जल्दी खो देता है और चाय तेज़ी से ठंडी हो जाती है। जहाँ तक बात है कि कौन सी चायें इनके लिए उपयुक्त हैं: चीनी मिट्टी कोई खुशबू नहीं चुराती, इसलिए नाज़ुक हरी, सफ़ेद और पीली चायों से लेकर काली चाय और ऊलोंग तक सबके लिए सुरक्षित है। काँच हरी और सफ़ेद चायों तथा फूलों वाली चायों के साथ सबसे अच्छा रहता है, जहाँ पत्तियों को खुलते और रंग को गहराते देखना ही आधा आनंद है; इसकी कमज़ोर गर्मी-रोक क्षमता इसे ऊलोंग और डार्क चायों के लिए कम उपयुक्त बनाती है, जिन्हें पानी का गर्म रहना ज़रूरी होता है।"
     },
     {
      "h": "सामग्री स्वाद बदलती है — ज़िशा मिट्टी और लोहा",
-     "p": "ज़िशा मिट्टी खुशबू सोखती है और इसलिए चाय के एक ही परिवार से संबंधित है; लोहे की ताकत पानी उबालना है। अंत में, हर सामग्री का अपना काम है: चीनी मिट्टी की तटस्थता स्वाद को वफ़ादारी से ले जाती है, काँच देखने का आनंद देता है, ज़िशा अपनी चाय के साथ बढ़ती है, और लोहा पानी की ज़िम्मेदारी लेता है। कौन सी चाय, किस माहौल में, यही सामग्री तय करती है।"
+     "p": "ज़िशा मिट्टी खुशबू सोखती है और इसलिए चाय के एक ही परिवार से संबंधित है; लोहे की ताकत पानी उबालना है। अंत में, हर सामग्री का अपना काम है: चीनी मिट्टी की तटस्थता स्वाद को वफ़ादारी से ले जाती है, काँच देखने का आनंद देता है, ज़िशा अपनी चाय के साथ बढ़ती है, और लोहा पानी की ज़िम्मेदारी लेता है। कौन सी चाय, किस माहौल में, यही सामग्री तय करती है। ज़िशा गर्मी अच्छी तरह रोकती है और खुशबू बनाए रखती है, इसलिए यह उन चायों के साथ सबसे अच्छी जोड़ी बनाती है जो गर्म और बार-बार बनाई जाती हैं — ऊलोंग और पुएर जैसी डार्क चायें — जबकि हरी और सफ़ेद चायों के लिए, जिनकी नाज़ुक खुशबू ही सब कुछ है, मिट्टी उसका बहुत ज़्यादा हिस्सा सोख लेती है। लोहा असल में बनाने की सामग्री है ही नहीं, लेकिन लोहे की केतली का नरम पानी सभी छह चाय-परिवारों के लिए अच्छा आधार है; एनामेल-लाइन वाली लोहे की केतली में चाय बनानी हो तो तेज़ बनाई गई काली और डार्क चायें सबसे सुरक्षित मेल हैं।"
     },
     {
      "h": "आकार और आकृति कप को कैसे प्रभावित करते हैं",
@@ -3510,11 +3510,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "วัสดุเปลี่ยนรสชาติ — พอร์ซเลนและแก้ว",
-     "p": "พอร์ซเลนมีพื้นผิวเรียบและไม่ดูดซับ ดังนั้นชาถ้วยก่อนหน้าจะไม่ทิ้งอะไรไว้ในถ้วยถัดไป — เป็นวัสดุที่ให้อภัยมากที่สุดสำหรับผู้เริ่มต้นที่ชงชาหลายชนิดในภาชนะใบเดียว แก้วให้คุณชมสีของน้ำชาและใบชาที่คลี่ตัวได้ เป็นความเพลิดเพลินกับชาเขียวและชาดอกไม้ แต่แก้วสูญเสียความร้อนเร็วและชาจะเย็นลงอย่างรวดเร็ว"
+     "p": "พอร์ซเลนมีพื้นผิวเรียบและไม่ดูดซับ ดังนั้นชาถ้วยก่อนหน้าจะไม่ทิ้งอะไรไว้ในถ้วยถัดไป — เป็นวัสดุที่ให้อภัยมากที่สุดสำหรับผู้เริ่มต้นที่ชงชาหลายชนิดในภาชนะใบเดียว แก้วให้คุณชมสีของน้ำชาและใบชาที่คลี่ตัวได้ เป็นความเพลิดเพลินกับชาเขียวและชาดอกไม้ แต่แก้วสูญเสียความร้อนเร็วและชาจะเย็นลงอย่างรวดเร็ว ส่วนชาชนิดใดเหมาะกับวัสดุเหล่านี้: พอร์ซเลนไม่แย่งกลิ่นหอม จึงใช้ได้อย่างปลอดภัยตั้งแต่ชาเขียว ชาขาว และชาเหลืองที่บอบบาง ไปจนถึงชาดำและชาอู่หลง แก้วเหมาะที่สุดกับชาเขียว ชาขาว และชาดอกไม้บาน ที่ซึ่งการชมใบชาคลี่ตัวและสีของน้ำชาที่ค่อย ๆ เข้มขึ้นคือครึ่งหนึ่งของความเพลิดเพลิน แต่การเก็บความร้อนที่อ่อนของแก้วทำให้มันไม่ค่อยเข้ากับชาอู่หลงและชาหมัก ที่ต้องการให้น้ำร้อนอยู่เสมอ"
     },
     {
      "h": "วัสดุเปลี่ยนรสชาติ — ดินจื่อซาและเหล็ก",
-     "p": "ดินจื่อซาดูดซับกลิ่นหอม จึงควรเป็นของชาตระกูลเดียว ส่วนจุดแข็งของเหล็กคือการต้มน้ำ ท้ายที่สุด วัสดุแต่ละชนิดมีงานของตัวเอง ความเป็นกลางของพอร์ซเลนถ่ายทอดรสชาติอย่างซื่อตรง แก้วให้ความเพลิดเพลินในการชม ดินจื่อซาเติบโตไปพร้อมกับชาของมัน และเหล็กรับหน้าที่ดูแลน้ำ ชาชนิดใด ในบรรยากาศแบบใด คือสิ่งที่ตัดสินวัสดุ"
+     "p": "ดินจื่อซาดูดซับกลิ่นหอม จึงควรเป็นของชาตระกูลเดียว ส่วนจุดแข็งของเหล็กคือการต้มน้ำ ท้ายที่สุด วัสดุแต่ละชนิดมีงานของตัวเอง ความเป็นกลางของพอร์ซเลนถ่ายทอดรสชาติอย่างซื่อตรง แก้วให้ความเพลิดเพลินในการชม ดินจื่อซาเติบโตไปพร้อมกับชาของมัน และเหล็กรับหน้าที่ดูแลน้ำ ชาชนิดใด ในบรรยากาศแบบใด คือสิ่งที่ตัดสินวัสดุ ดินจื่อซาเก็บความร้อนได้ดีและรักษากลิ่นหอม จึงเข้ากันได้ดีที่สุดกับชาที่ชงร้อนและชงบ่อย ๆ — ชาอู่หลงและชาหมักอย่างผู่เอ๋อร์ — ขณะที่สำหรับชาเขียวและชาขาว ซึ่งกลิ่นหอมอันละเอียดอ่อนคือหัวใจสำคัญ ดินจะดูดกลิ่นนั้นไปมากเกินไป เหล็กไม่ใช่วัสดุสำหรับชงชาโดยแท้จริง แต่น้ำอ่อนจากกาต้มน้ำเหล็กเป็นพื้นฐานที่ดีสำหรับชาทั้งหกตระกูล หากใช้หม้อเหล็กเคลือบอีนาเมลในการชง ชาดำและชาหมักที่ชงเข้มคือคู่ที่ปลอดภัยที่สุด"
     },
     {
      "h": "ขนาดและรูปทรงส่งผลต่อถ้วยชาอย่างไร",
@@ -3580,11 +3580,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Chất liệu thay đổi hương vị — sứ và thủy tinh",
-     "p": "Sứ có bề mặt trơn, không thấm hút, nên không có gì của trà trước lưu lại trong chén tiếp theo — chất liệu dễ tính nhất cho người mới bắt đầu pha nhiều loại trà trong cùng một vật dụng. Thủy tinh cho phép bạn ngắm màu nước trà và lá trà bung nở, một niềm vui với trà xanh và trà hoa nở, nhưng nó mất nhiệt nhanh và trà nguội đi nhanh chóng."
+     "p": "Sứ có bề mặt trơn, không thấm hút, nên không có gì của trà trước lưu lại trong chén tiếp theo — chất liệu dễ tính nhất cho người mới bắt đầu pha nhiều loại trà trong cùng một vật dụng. Thủy tinh cho phép bạn ngắm màu nước trà và lá trà bung nở, một niềm vui với trà xanh và trà hoa nở, nhưng nó mất nhiệt nhanh và trà nguội đi nhanh chóng. Còn về loại trà nào phù hợp: sứ không cướp hương thơm, nên an toàn cho mọi loại, từ trà xanh, trà trắng và trà vàng thanh nhã đến hồng trà và ô long. Thủy tinh hợp nhất với trà xanh, trà trắng và trà hoa nở, nơi ngắm lá trà bung nở và màu nước dần đậm lên đã là một nửa niềm vui; khả năng giữ nhiệt kém khiến nó kém hợp với ô long và hắc trà, những loại cần nước luôn nóng."
     },
     {
      "h": "Chất liệu thay đổi hương vị — đất tử sa và sắt",
-     "p": "Đất tử sa thấm hút hương thơm nên thuộc về một họ trà duy nhất; thế mạnh của sắt là đun nước. Cuối cùng, mỗi chất liệu có công việc riêng: tính trung tính của sứ truyền tải hương vị một cách trung thực, thủy tinh mang lại niềm vui ngắm nhìn, tử sa lớn lên cùng loại trà của nó, và sắt đảm nhận phần nước. Loại trà nào, trong hoàn cảnh nào, sẽ quyết định chất liệu."
+     "p": "Đất tử sa thấm hút hương thơm nên thuộc về một họ trà duy nhất; thế mạnh của sắt là đun nước. Cuối cùng, mỗi chất liệu có công việc riêng: tính trung tính của sứ truyền tải hương vị một cách trung thực, thủy tinh mang lại niềm vui ngắm nhìn, tử sa lớn lên cùng loại trà của nó, và sắt đảm nhận phần nước. Loại trà nào, trong hoàn cảnh nào, sẽ quyết định chất liệu. Tử sa giữ nhiệt tốt và giữ hương thơm, nên hợp nhất với những loại trà pha nóng và pha nhiều lần — ô long và hắc trà như phổ nhĩ — trong khi với trà xanh và trà trắng, mà hương thơm thanh nhã là tất cả, đất sét lại lấy đi quá nhiều hương ấy. Sắt thực ra không hẳn là chất liệu để pha trà, nhưng nước mềm từ ấm sắt là nền tảng tốt cho cả sáu họ trà; nếu dùng ấm sắt tráng men để pha trà, hồng trà và hắc trà pha đậm là lựa chọn an toàn nhất."
     },
     {
      "h": "Kích cỡ và hình dáng ảnh hưởng đến chén trà ra sao",
@@ -3650,11 +3650,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "المادة تغيّر النكهة — الخزف والزجاج",
-     "p": "للخزف سطح أملس غير ماص، فلا يبقى شيء من الشاي السابق في الفنجان التالي — إنه المادة الأكثر تسامحاً لمبتدئ يحضّر أنواعاً كثيرة من الشاي في إناء واحد. يتيح لك الزجاج مشاهدة لون السائل والأوراق وهي تتفتح، متعة مع الشايات الخضراء وشايات الزهور، لكنه يفقد الحرارة بسرعة فيبرد الشاي سريعاً."
+     "p": "للخزف سطح أملس غير ماص، فلا يبقى شيء من الشاي السابق في الفنجان التالي — إنه المادة الأكثر تسامحاً لمبتدئ يحضّر أنواعاً كثيرة من الشاي في إناء واحد. يتيح لك الزجاج مشاهدة لون السائل والأوراق وهي تتفتح، متعة مع الشايات الخضراء وشايات الزهور، لكنه يفقد الحرارة بسرعة فيبرد الشاي سريعاً. أما الشايات التي تناسبهما: فالخزف لا يسرق أي عطر، لذا فهو آمن لكل شيء، من الشايات الخضراء والبيضاء والصفراء الرقيقة إلى الشاي الأسود والأولونغ. والزجاج في أفضل حالاته مع الشايات الخضراء والبيضاء وشايات الزهور، حيث مشاهدة الأوراق وهي تتفتح واللون وهو يتطور هي نصف المتعة؛ أما احتفاظه الضعيف بالحرارة فيجعله أقل ملاءمة للأولونغ والشايات الداكنة، التي تحتاج إلى أن يبقى الماء ساخناً."
     },
     {
      "h": "المادة تغيّر النكهة — طين زيشا والحديد",
-     "p": "طين زيشا يمتص العطر ولذا ينتمي إلى عائلة شاي واحدة؛ وقوة الحديد في غلي الماء. في النهاية، لكل مادة وظيفتها: حياد الخزف ينقل النكهة بأمانة، والزجاج يمنح متعة المشاهدة، وزيشا ينمو مع شايه، والحديد يتولى أمر الماء. أي شاي، وفي أي مجلس، هو ما يقرر المادة."
+     "p": "طين زيشا يمتص العطر ولذا ينتمي إلى عائلة شاي واحدة؛ وقوة الحديد في غلي الماء. في النهاية، لكل مادة وظيفتها: حياد الخزف ينقل النكهة بأمانة، والزجاج يمنح متعة المشاهدة، وزيشا ينمو مع شايه، والحديد يتولى أمر الماء. أي شاي، وفي أي مجلس، هو ما يقرر المادة. يحتفظ زيشا بالحرارة جيداً ويحفظ العطر، لذا يليق أكثر بالشايات التي تُحضَّر ساخنة ومراراً — الأولونغ والشايات الداكنة مثل بوير — أما الشايات الخضراء والبيضاء، التي عبيرها الرقيق هو جوهرها كله، فيأخذ الطين منها الكثير جداً. والحديد ليس في الحقيقة مادة تحضير أصلاً، لكن الماء الطري من غلاية حديدية قاعدة جيدة لعائلات الشاي الست جميعاً؛ وفي إبريق حديدي مبطّن بالمينا يُستخدم للتحضير، الشايات السوداء والداكنة المحضّرة بقوة هي الاختيار الأسلم."
     },
     {
      "h": "كيف يؤثر الحجم والشكل في الفنجان",
@@ -3720,11 +3720,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Bahan mengubah rasa — porselen dan kaca",
-     "p": "Porselen memiliki permukaan halus dan tidak menyerap, sehingga tidak ada sisa teh sebelumnya yang tertinggal di cangkir berikutnya — bahan yang paling memaafkan bagi pemula yang menyeduh banyak jenis teh dalam satu wadah. Kaca memungkinkan Anda menyaksikan warna cairan dan daun yang mengembang, sebuah kenikmatan dengan teh hijau dan teh bunga mekar, tetapi kaca cepat kehilangan panas dan teh cepat dingin."
+     "p": "Porselen memiliki permukaan halus dan tidak menyerap, sehingga tidak ada sisa teh sebelumnya yang tertinggal di cangkir berikutnya — bahan yang paling memaafkan bagi pemula yang menyeduh banyak jenis teh dalam satu wadah. Kaca memungkinkan Anda menyaksikan warna cairan dan daun yang mengembang, sebuah kenikmatan dengan teh hijau dan teh bunga mekar, tetapi kaca cepat kehilangan panas dan teh cepat dingin. Adapun teh apa yang cocok untuk keduanya: porselen tidak mencuri aroma apa pun, jadi aman untuk segala teh, dari teh hijau, putih, dan kuning yang lembut hingga teh hitam dan oolong. Kaca paling baik dengan teh hijau dan putih serta teh bunga mekar, di mana menyaksikan daun membuka dan warna berkembang adalah separuh kenikmatannya; daya tahan panasnya yang lemah membuatnya kurang cocok untuk oolong dan teh gelap, yang membutuhkan air tetap panas."
     },
     {
      "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
-     "p": "Tanah liat zisha menyerap aroma sehingga ia milik satu keluarga teh; kekuatan besi adalah merebus air. Pada akhirnya, setiap bahan memiliki tugasnya sendiri: netralitas porselen menyampaikan rasa dengan setia, kaca memberi kenikmatan menyaksikan, zisha tumbuh bersama tehnya, dan besi mengurus airnya. Teh apa, dalam suasana apa, yang menentukan bahannya."
+     "p": "Tanah liat zisha menyerap aroma sehingga ia milik satu keluarga teh; kekuatan besi adalah merebus air. Pada akhirnya, setiap bahan memiliki tugasnya sendiri: netralitas porselen menyampaikan rasa dengan setia, kaca memberi kenikmatan menyaksikan, zisha tumbuh bersama tehnya, dan besi mengurus airnya. Teh apa, dalam suasana apa, yang menentukan bahannya. Zisha menahan panas dengan baik dan menyimpan aroma, jadi paling cocok dengan teh yang diseduh panas dan sering — oolong dan teh gelap seperti puerh — sementara untuk teh hijau dan putih, yang aroma lembutnya adalah inti utamanya, tanah liat ini menyerap terlalu banyak darinya. Besi sebenarnya bukan bahan penyeduh sama sekali, tetapi air lembut dari ketel besi adalah dasar yang baik untuk keenam keluarga teh; dalam panci besi berlapis enamel yang digunakan untuk menyeduh, teh hitam dan teh gelap yang diseduh pekat adalah padanan paling aman."
     },
     {
      "h": "Bagaimana ukuran dan bentuk memengaruhi cangkir",
@@ -3790,11 +3790,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Malzeme tadı değiştirir — porselen ve cam",
-     "p": "Porselenin pürüzsüz, emici olmayan bir yüzeyi vardır; böylece bir önceki çaydan hiçbir şey sonraki fincana kalmaz — tek bir kapta birçok çay türü demleyen bir başlangıç için en bağışlayıcı malzemedir. Cam, çayın rengini ve yaprakların açılışını izlemenizi sağlar; yeşil çaylar ve çiçek çaylarıyla bir zevktir, ama ısıyı çabuk kaybeder ve çay hızla soğur."
+     "p": "Porselenin pürüzsüz, emici olmayan bir yüzeyi vardır; böylece bir önceki çaydan hiçbir şey sonraki fincana kalmaz — tek bir kapta birçok çay türü demleyen bir başlangıç için en bağışlayıcı malzemedir. Cam, çayın rengini ve yaprakların açılışını izlemenizi sağlar; yeşil çaylar ve çiçek çaylarıyla bir zevktir, ama ısıyı çabuk kaybeder ve çay hızla soğur. Hangi çaylara uygun olduklarına gelince: porselen hiçbir aromayı çalmaz, bu yüzden narin yeşil, beyaz ve sarı çaylardan siyah çaya ve oolong'a kadar her şey için güvenlidir. Cam, yaprakların açılışını ve rengin gelişimini izlemenin keyfin yarısı olduğu yeşil ve beyaz çaylar ile çiçek çaylarında en iyisidir; zayıf ısı tutuşu ise suyun sıcak kalması gereken oolong ve koyu çaylarla onu daha zayıf bir eşleşme yapar."
     },
     {
      "h": "Malzeme tadı değiştirir — zisha kili ve demir",
-     "p": "Zisha kili aromayı emer ve bu yüzden tek bir çay ailesine aittir; demirin gücü su kaynatmaktır. Sonunda her malzemenin kendi işi vardır: porselenin tarafsızlığı tadı sadakatle taşır, cam izleme zevkini verir, zisha çayıyla birlikte büyür ve demir suyu üstlenir. Hangi çay, hangi ortamda — malzemeyi bu belirler."
+     "p": "Zisha kili aromayı emer ve bu yüzden tek bir çay ailesine aittir; demirin gücü su kaynatmaktır. Sonunda her malzemenin kendi işi vardır: porselenin tarafsızlığı tadı sadakatle taşır, cam izleme zevkini verir, zisha çayıyla birlikte büyür ve demir suyu üstlenir. Hangi çay, hangi ortamda — malzemeyi bu belirler. Zisha ısıyı iyi tutar ve aromayı korur, bu yüzden sıcak ve sık demlenen çaylarla — oolong ve puerh gibi koyu çaylarla — en iyi eşleşir; oysa narin kokusu her şeyi olan yeşil ve beyaz çaylarda kil, o kokunun çok fazlasını alıp götürür. Demir aslında bir demleme malzemesi değildir, ama demir bir çaydanlıktan gelen yumuşak su, altı çay ailesinin hepsi için iyi bir temeldir; demlemek için kullanılan emaye kaplı bir demir kapta, güçlü demlenmiş siyah ve koyu çaylar en güvenli eşleşmedir."
     },
     {
      "h": "Boyut ve şekil fincanı nasıl etkiler",
@@ -3860,11 +3860,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "El material cambia el sabor — porcelana y vidrio",
-     "p": "La porcelana tiene una superficie lisa y no absorbente, así que nada del último té queda en la siguiente taza: el material más indulgente para un principiante que prepara muchos tipos de té en un solo recipiente. El vidrio permite ver el color del licor y cómo se despliegan las hojas, un placer con los tés verdes y los tés florecientes, pero pierde calor rápidamente y el té se enfría pronto."
+     "p": "La porcelana tiene una superficie lisa y no absorbente, así que nada del último té queda en la siguiente taza: el material más indulgente para un principiante que prepara muchos tipos de té en un solo recipiente. El vidrio permite ver el color del licor y cómo se despliegan las hojas, un placer con los tés verdes y los tés florecientes, pero pierde calor rápidamente y el té se enfría pronto. En cuanto a qué tés les convienen: la porcelana no roba aroma alguno, así que es segura para todo, desde los delicados tés verdes, blancos y amarillos hasta el té negro y el oolong. El vidrio está en su mejor momento con los tés verdes y blancos y los tés florecientes, donde ver cómo se abren las hojas y se desarrolla el color es la mitad del placer; su débil retención del calor lo hace menos adecuado para el oolong y los tés oscuros, que necesitan que el agua se mantenga caliente."
     },
     {
      "h": "El material cambia el sabor — arcilla zisha y hierro",
-     "p": "La arcilla zisha absorbe el aroma y por eso pertenece a una sola familia de té; la fortaleza del hierro es hervir el agua. Al final, cada material tiene su propio trabajo: la neutralidad de la porcelana transmite el sabor con fidelidad, el vidrio da el placer de mirar, la zisha crece con su té y el hierro se encarga del agua. Qué té, en qué contexto, decide el material."
+     "p": "La arcilla zisha absorbe el aroma y por eso pertenece a una sola familia de té; la fortaleza del hierro es hervir el agua. Al final, cada material tiene su propio trabajo: la neutralidad de la porcelana transmite el sabor con fidelidad, el vidrio da el placer de mirar, la zisha crece con su té y el hierro se encarga del agua. Qué té, en qué contexto, decide el material. La zisha retiene bien el calor y guarda el aroma, así que combina mejor con los tés que se preparan calientes y a menudo — el oolong y los tés oscuros como el puerh —, mientras que para los tés verdes y blancos, cuyo delicado perfume lo es todo, la arcilla se lleva demasiado de él. El hierro no es en realidad un material de preparación, pero el agua blanda de un hervidor de hierro es una buena base para las seis familias del té; en una olla de hierro revestida de esmalte usada para preparar, los tés negros y oscuros preparados fuertes son la combinación más segura."
     },
     {
      "h": "Cómo el tamaño y la forma afectan a la taza",
@@ -3930,11 +3930,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "La matière change le goût — porcelaine et verre",
-     "p": "La porcelaine a une surface lisse et non absorbante, donc rien du dernier thé ne reste dans la tasse suivante — la matière la plus indulgente pour un débutant qui infuse de nombreux types de thé dans un seul récipient. Le verre laisse regarder la couleur de la liqueur et les feuilles se déployer, un plaisir avec les thés verts et les thés en fleurs, mais il perd vite sa chaleur et le thé refroidit rapidement."
+     "p": "La porcelaine a une surface lisse et non absorbante, donc rien du dernier thé ne reste dans la tasse suivante — la matière la plus indulgente pour un débutant qui infuse de nombreux types de thé dans un seul récipient. Le verre laisse regarder la couleur de la liqueur et les feuilles se déployer, un plaisir avec les thés verts et les thés en fleurs, mais il perd vite sa chaleur et le thé refroidit rapidement. Quant aux thés qui leur conviennent : la porcelaine ne vole aucun parfum, elle est donc sûre pour tout, des délicats thés verts, blancs et jaunes au thé noir et à l'oolong. Le verre donne le meilleur de lui-même avec les thés verts et blancs et les thés en fleurs, où regarder les feuilles s'ouvrir et la couleur se développer est la moitié du plaisir ; sa faible rétention de la chaleur en fait un moins bon compagnon pour l'oolong et les thés sombres, qui ont besoin que l'eau reste chaude."
     },
     {
      "h": "La matière change le goût — argile zisha et fer",
-     "p": "L'argile zisha absorbe le parfum et appartient donc à une seule famille de thé ; la force du fer, c'est de faire bouillir l'eau. Au bout du compte, chaque matière a son propre travail : la neutralité de la porcelaine transmet le goût fidèlement, le verre donne le plaisir de regarder, la zisha grandit avec son thé, et le fer prend en charge l'eau. Quel thé, dans quel cadre, décide de la matière."
+     "p": "L'argile zisha absorbe le parfum et appartient donc à une seule famille de thé ; la force du fer, c'est de faire bouillir l'eau. Au bout du compte, chaque matière a son propre travail : la neutralité de la porcelaine transmet le goût fidèlement, le verre donne le plaisir de regarder, la zisha grandit avec son thé, et le fer prend en charge l'eau. Quel thé, dans quel cadre, décide de la matière. La zisha retient bien la chaleur et garde le parfum, elle s'accorde donc le mieux avec les thés infusés chauds et souvent — l'oolong et les thés sombres comme le puerh —, tandis que pour les thés verts et blancs, dont le parfum délicat est tout l'intérêt, l'argile en emporte trop. Le fer n'est pas vraiment une matière d'infusion, mais l'eau douce d'une bouilloire en fer est une bonne base pour les six familles de thé ; dans une théière en fer émaillé utilisée pour infuser, les thés noirs et sombres infusés forts sont le choix le plus sûr."
     },
     {
      "h": "Comment la taille et la forme influencent la tasse",
@@ -4000,11 +4000,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Bahan mengubah rasa — porselin dan kaca",
-     "p": "Porselin mempunyai permukaan licin dan tidak menyerap, jadi tiada apa daripada teh terakhir kekal dalam cawan berikutnya — bahan paling memaafkan untuk pemula yang membancuh banyak jenis teh dalam satu bekas. Kaca membolehkan anda melihat warna air teh dan daun mengembang, suatu keseronokan dengan teh hijau dan teh bunga, tetapi ia kehilangan haba dengan cepat dan teh cepat sejuk."
+     "p": "Porselin mempunyai permukaan licin dan tidak menyerap, jadi tiada apa daripada teh terakhir kekal dalam cawan berikutnya — bahan paling memaafkan untuk pemula yang membancuh banyak jenis teh dalam satu bekas. Kaca membolehkan anda melihat warna air teh dan daun mengembang, suatu keseronokan dengan teh hijau dan teh bunga, tetapi ia kehilangan haba dengan cepat dan teh cepat sejuk. Adapun teh apa yang sesuai dengannya: porselin tidak mencuri sebarang aroma, jadi ia selamat untuk segala-galanya, daripada teh hijau, putih dan kuning yang halus kepada teh hitam dan oolong. Kaca paling baik dengan teh hijau dan putih serta teh bunga, di mana melihat daun terbuka dan warna berkembang adalah separuh daripada keseronokannya; pengekalan habanya yang lemah menjadikannya kurang sesuai untuk oolong dan teh gelap, yang memerlukan air kekal panas."
     },
     {
      "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
-     "p": "Tanah liat zisha menyerap aroma dan kerana itu milik satu keluarga teh; kekuatan besi ialah mendidihkan air. Akhirnya, setiap bahan ada tugasnya sendiri: keberkecualian porselin menyampaikan rasa dengan setia, kaca memberi keseronokan melihat, zisha membesar bersama tehnya, dan besi mengurus air. Teh apa, dalam suasana apa, menentukan bahan."
+     "p": "Tanah liat zisha menyerap aroma dan kerana itu milik satu keluarga teh; kekuatan besi ialah mendidihkan air. Akhirnya, setiap bahan ada tugasnya sendiri: keberkecualian porselin menyampaikan rasa dengan setia, kaca memberi keseronokan melihat, zisha membesar bersama tehnya, dan besi mengurus air. Teh apa, dalam suasana apa, menentukan bahan. Zisha menahan haba dengan baik dan menyimpan aroma, jadi ia paling sesuai dengan teh yang dibancuh panas dan kerap — oolong dan teh gelap seperti puerh — manakala bagi teh hijau dan putih, yang aroma halusnya adalah keseluruhan tujuannya, tanah liat ini mengambil terlalu banyak daripadanya. Besi sebenarnya bukan bahan membancuh langsung, tetapi air lembut daripada cerek besi adalah asas yang baik untuk keenam-enam keluarga teh; dalam periuk besi bersalut enamel yang digunakan untuk membancuh, teh hitam dan teh gelap yang dibancuh pekat adalah padanan paling selamat."
     },
     {
      "h": "Cara saiz dan bentuk mempengaruhi cawan",
@@ -4070,11 +4070,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Материал меняет вкус — фарфор и стекло",
-     "p": "У фарфора гладкая, не впитывающая поверхность, поэтому от прошлого чая в следующей чашке ничего не остаётся — самый снисходительный материал для новичка, заваривающего много видов чая в одном сосуде. Стекло позволяет наблюдать цвет настоя и то, как разворачиваются листья, — удовольствие с зелёными чаями и распускающимися цветочными чаями, но оно быстро теряет тепло, и чай быстро остывает."
+     "p": "У фарфора гладкая, не впитывающая поверхность, поэтому от прошлого чая в следующей чашке ничего не остаётся — самый снисходительный материал для новичка, заваривающего много видов чая в одном сосуде. Стекло позволяет наблюдать цвет настоя и то, как разворачиваются листья, — удовольствие с зелёными чаями и распускающимися цветочными чаями, но оно быстро теряет тепло, и чай быстро остывает. Что до того, каким чаям они подходят: фарфор не крадёт аромат, поэтому безопасен для всего — от нежных зелёных, белых и жёлтых чаёв до чёрного чая и улуна. Стекло лучше всего проявляет себя с зелёными и белыми чаями и распускающимися цветочными чаями, где наблюдение за тем, как раскрываются листья и развивается цвет, — половина удовольствия; его слабое удержание тепла делает его худшей парой для улуна и тёмных чаёв, которым нужно, чтобы вода оставалась горячей."
     },
     {
      "h": "Материал меняет вкус — глина цзыша и железо",
-     "p": "Глина цзыша впитывает аромат и потому принадлежит одной семье чая; сила железа — в кипячении воды. В конце концов, у каждого материала своя работа: нейтральность фарфора верно передаёт вкус, стекло дарит удовольствие наблюдения, цзыша растёт вместе со своим чаем, а железо отвечает за воду. Какой чай и в какой обстановке — это и решает выбор материала."
+     "p": "Глина цзыша впитывает аромат и потому принадлежит одной семье чая; сила железа — в кипячении воды. В конце концов, у каждого материала своя работа: нейтральность фарфора верно передаёт вкус, стекло дарит удовольствие наблюдения, цзыша растёт вместе со своим чаем, а железо отвечает за воду. Какой чай и в какой обстановке — это и решает выбор материала. Цзыша хорошо держит тепло и сохраняет аромат, поэтому лучше всего сочетается с чаями, которые заваривают горячими и часто, — улуном и тёмными чаями, такими как пуэр, — тогда как для зелёных и белых чаёв, чей тонкий аромат и есть вся суть, глина забирает его слишком много. Железо, по сути, вообще не материал для заваривания, но мягкая вода из железного чайника — хорошая основа для всех шести семей чая; в железном чайнике с эмалевым покрытием, используемом для заваривания, надёжнее всего крепко заваренные чёрные и тёмные чаи."
     },
     {
      "h": "Как размер и форма влияют на чашку",
@@ -4102,6 +4102,10 @@ window.TEAFaiCulture = [
    "4": [
     "images/culture/ware-photo-gaiwan-use.jpg",
     "Photo: Difference engine · Wikimedia Commons (CC BY-SA 4.0)"
+   ],
+   "5": [
+    "images/culture/ware-photo-piaoyi.jpg",
+    "Photo: ChoiTea"
    ],
    "6": [
     "images/culture/ware-photo-press.jpg",
