@@ -2102,7 +2102,7 @@ window.TEAFaiDataMs = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Blending",
-    "oneLine": "Teh susu British yang lahir semula di cha chaan teng Hong Kong — bancuhan kuat berasaskan Ceylon dengan not teh Ceylon yang kuat dan kemanisan bulat susu sejat.",
+    "oneLine": "Adunan teh susu Hong Kong yang dibina terutamanya atas teh hitam Ceylon — dengan susu sejat tanpa gula, ia menjadi teh susu Hong Kong yang terkenal (teh susu stoking sutera).",
     "oxidation": "95%",
     "ratioNote": "8 g untuk 200 ml; susu mengikut citarasa",
     "rounds": "Satu bancuhan",
