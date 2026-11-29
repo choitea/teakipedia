@@ -430,7 +430,7 @@
   ];
   var COURSE_IDS = [
     "basics-six-types", "basics-temp-time", "basics-caffeine", "basics-storage",
-    "ware-gaiwan", "ware-pot-cup", "culture-korea", "culture-china-gongfu"
+    "ware-types", "culture-korea", "culture-china-gongfu"
   ];
   var beginnerState = { col: "starter" };
 

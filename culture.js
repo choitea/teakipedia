@@ -1,4 +1,4 @@
-/* 차 문화 글 19편 — 나라별 다례 · 다구 입문 · 차 상식 (16개 언어) */
+/* 차 문화 글 18편 — 나라별 다례 · 다구 입문 · 차 상식 (16개 언어) */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -2925,895 +2925,1172 @@ window.TEAFaiCulture = [
   }
  },
  {
-  "id": "ware-gaiwan",
-  "img": "images/culture/ware-gaiwan.jpg",
+  "id": "ware-types",
+  "img": "images/culture/ware-types.jpg",
   "cat": "ware",
   "title": {
-   "ko": "개완 사용법 — 뚜껑 하나로 차 우리기",
-   "en": "How to Use a Gaiwan — Brewing with a Lid, a Bowl, and a Saucer",
-   "zh-CN": "盖碗怎么用——盖、碗、托三件套",
-   "zh-TW": "蓋碗怎麼用——蓋、碗、托三件組",
-   "ja": "蓋碗（ガイワン）の使い方——蓋ひとつで淹れるお茶",
-   "yue": "蓋碗點用——蓋、碗身同托碟",
-   "hi": "गाइवान का उपयोग कैसे करें — ढक्कन, कटोरे और तश्तरी से चाय बनाना",
-   "th": "วิธีใช้ไก้หว่าน — ชงชาด้วยฝา ชาม และจานรอง",
-   "vi": "Cách Dùng Gaiwan — Pha Trà với Nắp, Chén và Đĩa",
-   "ar": "كيفية استخدام الغايوان — التحضير بغطاء ووعاء وصحن",
-   "ind": "Cara Menggunakan Gaiwan — Menyeduh dengan Tutup, Mangkuk, dan Tatakan",
-   "tur": "Gaiwan Nasıl Kullanılır — Kapak, Kâse ve Tabakla Demleme",
-   "si": "ගයිවාන් එකක් භාවිතා කරන ආකාරය — පියනක්, බඳුනක් සහ පීරිසියක් සමඟ තේ නිවීම",
-   "es": "Cómo usar un gaiwan: preparar té con tapa, cuenco y platillo",
-   "fr": "Comment utiliser un gaiwan — infuser avec un couvercle, un bol et une soucoupe",
-   "ne": "गाइवान कसरी प्रयोग गर्ने — ढक्कन, कचौरा र थालीसँग चिया बनाउने तरिका",
-   "ms": "Cara Menggunakan Gaiwan — Membancuh dengan Penutup, Mangkuk, dan Piring",
-   "ru": "Как пользоваться гайванью — заваривание с крышкой, чашей и блюдцем"
+   "ko": "다구의 종류 — 차를 우리는 도구 총정리",
+   "en": "Teaware, All of It — Every Vessel for Brewing Tea",
+   "zh-CN": "茶具全览——所有泡茶的器具",
+   "zh-TW": "茶具全覽——所有泡茶的器具",
+   "ja": "茶器のすべて——お茶を淹れる道具の総まとめ",
+   "yue": "茶具大全——沖茶器具一覽",
+   "hi": "टीवेयर की पूरी दुनिया — चाय बनाने का हर बर्तन",
+   "th": "อุปกรณ์ชงชาทั้งหมด — ทุกภาชนะสำหรับชงชา",
+   "vi": "Tất cả dụng cụ pha trà — Mọi vật dụng để pha trà",
+   "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
+   "ind": "Peralatan Teh, Semuanya — Setiap Wadah untuk Menyeduh Teh",
+   "tur": "Çay Gereçlerinin Hepsi — Çay Demlemek İçin Her Kap",
+   "es": "Todos los utensilios para el té — Cada recipiente para preparar té",
+   "fr": "Tous les accessoires à thé — Chaque récipient pour infuser le thé",
+   "ms": "Peralatan Teh, Kesemuanya — Setiap Bekas untuk Membancuh Teh",
+   "ru": "Чайная посуда целиком — каждый сосуд для заваривания чая"
   },
   "summary": {
-   "ko": "뚜껑·몸통·받침으로 이루어진 개완은 중국 차의 가장 기본적인 다구입니다. 잡는 법부터 뜨거울 때 대처법까지, 처음 써 보는 사람도 따라 할 수 있게 정리했습니다.",
-   "en": "The gaiwan — a lid, a bowl, and a saucer — is the most basic vessel in Chinese tea. From how to hold it to what to do when it feels too hot, this guide walks first-time users through every step.",
-   "zh-CN": "盖碗由碗盖、碗身和托碟三部分组成，是中国茶最基本的茶具。本文从握法、注水、出汤到烫手时的应对，一步步讲给第一次使用盖碗的人听。",
-   "zh-TW": "蓋碗由碗蓋、碗身和托碟三部分組成，是中國茶最基本的茶具。本文從握法、注水、出湯到燙手時的應對，一步步講給第一次使用蓋碗的人聽。",
-   "ja": "蓋・碗・受け皿の三つからなる蓋碗は、中国茶の最も基本的な茶器です。持ち方から注ぎ方、熱いときの対処法まで、初めて使う人にも分かるようまとめました。",
-   "yue": "蓋碗由碗蓋、碗身同托碟三部分組成，係中國茶最基本嘅茶具。呢篇會由點樣揸、點樣注水出湯，到燙手嗰陣點算，一步步講畀第一次用蓋碗嘅人聽。",
-   "hi": "गाइवान — एक ढक्कन, एक कटोरा और एक तश्तरी — चीनी चाय का सबसे बुनियादी बर्तन है। इसे पकड़ने के तरीके से लेकर ज़्यादा गरम लगने पर क्या करें, यह मार्गदर्शिका पहली बार उपयोग करने वालों को हर कदम समझाती है।",
-   "th": "ไก้หว่าน — ฝา ชาม และจานรอง — คือภาชนะพื้นฐานที่สุดของชาจีน คู่มือนี้จะพาผู้ใช้ครั้งแรกไปทีละขั้นตอน ตั้งแต่วิธีจับไปจนถึงวิธีแก้เมื่อร้อนมือ",
-   "vi": "Gaiwan — gồm nắp, chén và đĩa — là dụng cụ cơ bản nhất trong trà đạo Trung Hoa. Từ cách cầm đến cách xử lý khi quá nóng, bài viết này hướng dẫn người mới dùng qua từng bước.",
-   "ar": "الغايوان — غطاء ووعاء وصحن — هو أبسط أواني الشاي الصينية. من كيفية إمساكه إلى ما تفعله عندما يبدو ساخنًا جدًا، يأخذ هذا الدليل المستخدمين لأول مرة عبر كل خطوة.",
-   "ind": "Gaiwan — tutup, mangkuk, dan tatakan — adalah wadah paling dasar dalam teh Tiongkok. Dari cara memegangnya hingga apa yang dilakukan saat terasa terlalu panas, panduan ini menuntun pengguna pertama kali melalui setiap langkah.",
-   "tur": "Gaiwan — bir kapak, bir kâse ve bir tabak — Çin çayının en temel kabıdır. Nasıl tutulacağından, elinizi yaktığında ne yapacağınıza kadar bu rehber, ilk kez kullananları her adımda yönlendiriyor.",
-   "si": "ගයිවාන් — පියන, බඳුන සහ පීරිසිය — චීන තේ වල මූලිකම භාජනයයි. එය අල්ලන ආකාරයේ සිට, එය අධිකව රත් වූ විට කළ යුතු දේ දක්වා, මෙම මාර්ගෝපදේශය පළමු වරට භාවිතා කරන්නන් සෑම පියවරක් හරහාම රැගෙන යයි.",
-   "es": "El gaiwan —una tapa, un cuenco y un platillo— es el recipiente más básico del té chino. Desde cómo sostenerlo hasta qué hacer cuando se siente demasiado caliente, esta guía acompaña paso a paso a quienes lo usan por primera vez.",
-   "fr": "Le gaiwan — un couvercle, un bol et une soucoupe — est le récipient le plus élémentaire du thé chinois. De la façon de le tenir à ce qu'il faut faire quand il semble trop chaud, ce guide accompagne les débutants étape par étape.",
-   "ne": "गाइवान — ढक्कन, कचौरा र थाली — चिनियाँ चियाको सबैभन्दा आधारभूत भाँडो हो। यसलाई कसरी समात्ने देखि धेरै तातो लाग्दा के गर्ने सम्म, यो मार्गदर्शिकाले पहिलोपटक प्रयोग गर्नेहरूलाई हरेक चरण बुझाउँछ।",
-   "ms": "Gaiwan — penutup, mangkuk, dan piring — ialah bekas paling asas dalam teh Cina. Dari cara memegangnya hingga apa yang perlu dilakukan apabila terasa terlalu panas, panduan ini membimbing pengguna kali pertama melalui setiap langkah.",
-   "ru": "Гайвань — крышка, чаша и блюдце — самая базовая посуда в китайском чае. От того, как её держать, до того, что делать, когда слишком горячо, — это руководство шаг за шагом проведёт новичков через каждый этап."
+   "ko": "머그컵과 인퓨저부터 개완, 자사호, 표일배, 프렌치프레스까지 — 차를 우리는 도구를 인기순으로 총정리했습니다. 재질과 크기가 맛을 바꾸는 이유, 입문용 첫 다구 고르는 법까지 한 글에 담았습니다.",
+   "en": "From the mug and infuser to the gaiwan, the zisha pot, the piao yi bei and the French press — every vessel for brewing tea, in order of popularity, plus how material and size change the cup and how to choose your first piece.",
+   "zh-CN": "从马克杯和滤茶器，到盖碗、紫砂壶、飘逸杯和法压壶——按受欢迎程度盘点所有泡茶的器具，并讲解材质与大小如何改变茶汤，以及如何挑选你的第一件茶具。",
+   "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。",
+   "ja": "マグカップと茶こしから、蓋碗、紫砂壺、飄逸杯、フレンチプレスまで——お茶を淹れる道具を人気順に総ざらい。素材と大きさが味わいをどう変えるか、最初の一品の選び方まで紹介します。",
+   "yue": "由水杯同濾茶器，到蓋碗、紫砂壺、飄逸杯同法式壓濾壺——按受歡迎程度介紹晒所有沖茶嘅器具，仲講埋材質同大細點樣影響茶湯，同埋點揀第一件茶具。",
+   "hi": "मग और इन्फ़्यूज़र से लेकर गाइवान, ज़िशा पॉट, प्याओ यी बेई और फ़्रेंच प्रेस तक — चाय बनाने का हर बर्तन, लोकप्रियता के क्रम में, साथ ही यह भी कि सामग्री और आकार कप का स्वाद कैसे बदलते हैं और अपना पहला बर्तन कैसे चुनें।",
+   "th": "ตั้งแต่มักและที่กรองชา ไปจนถึงไก้หว่าน กาดินจื่อซา เปียวอี้เปย์ และเฟรนช์เพรส — ทุกภาชนะสำหรับชงชา เรียงตามความนิยม พร้อมทั้งวิธีที่วัสดุและขนาดเปลี่ยนรสชาติในถ้วย และวิธีเลือกชิ้นแรกของคุณ",
+   "vi": "Từ cốc và rây lọc trà đến gaiwan, ấm tử sa, piao yi bei và French press — mọi vật dụng để pha trà, xếp theo mức độ phổ biến, cùng với cách chất liệu và kích cỡ thay đổi chén trà và cách chọn món đầu tiên của bạn.",
+   "ar": "من الكوب والمصفاة إلى الغايوان وإبريق زيشا وبياو يي بي والمكبس الفرنسي — كل إناء لتحضير الشاي، مرتبة حسب الشعبية، بالإضافة إلى كيفية تأثير المادة والحجم في الفنجان وكيفية اختيار قطعتك الأولى.",
+   "ind": "Dari cangkir dan saringan infuser hingga gaiwan, teko zisha, piao yi bei, dan French press — setiap wadah untuk menyeduh teh, diurutkan berdasarkan popularitas, ditambah bagaimana bahan dan ukuran mengubah rasa, serta cara memilih peralatan pertama Anda.",
+   "tur": "Kupadan ve demleme süzgecinden gaiwana, zisha demliğe, piao yi bei'ye ve French press'e — çay demlemek için kullanılan her kap, popülerlik sırasına göre; ayrıca malzeme ve boyutun fincanı nasıl değiştirdiği ve ilk parçanızı nasıl seçeceğiniz.",
+   "es": "Del vaso con infusor a la gaiwan, la tetera de zisha, el piao yi bei y la prensa francesa — todos los recipientes para preparar té, en orden de popularidad, además de cómo el material y el tamaño cambian la taza y cómo elegir tu primera pieza.",
+   "fr": "De la tasse et de l'infuseur à la gaiwan, à la théière en zisha, au piao yi bei et à la cafetière à piston — tous les récipients pour infuser le thé, par ordre de popularité, et aussi comment la matière et la taille changent la tasse, et comment choisir votre première pièce.",
+   "ms": "Daripada cawan dan penapis hingga gaiwan, teko zisha, piao yi bei dan French press — setiap bekas untuk membancuh teh, mengikut urutan populariti, serta cara bahan dan saiz mengubah cawan dan cara memilih peralatan pertama anda.",
+   "ru": "От кружки и ситечка до гайвани, чайника из цзыша, пяо и бэя и френч-пресса — все сосуды для заваривания чая в порядке популярности, а также о том, как материал и размер меняют вкус, и как выбрать первую вещь."
   },
   "body": {
    "ko": [
     {
-     "h": "개완의 구조 — 하늘, 사람, 땅",
-     "p": "개완은 뚜껑, 몸통인 완(碗), 받침 접시 세 부분으로 이루어집니다. 예부터 뚜껑은 하늘, 받침은 땅, 그 사이의 완은 사람에 비유해 '삼재완(三才碗)'이라고도 불렀습니다. 뚜껑은 향을 가두는 역할도 하므로, 차를 우린 뒤 뚜껑 안쪽에 밴 향을 맡아 보는 것도 개완의 즐거움 중 하나입니다."
+     "h": "차를 우리는 도구, 왜 이렇게 많을까",
+     "p": "같은 찻잎도 어떤 도구에 우리느냐에 따라 맛이 달라집니다. 도구가 머금는 열, 잎이 펼쳐지는 공간, 거르는 방식이 다르기 때문입니다. 그래서 차 문화마다 그 차에 맞는 도구가 따로 자라났습니다. 이 글에서는 지금 실제로 많이 쓰이는 순서대로, 차를 우리는 도구들을 하나씩 살펴봅니다."
     },
     {
-     "h": "우리는 순서",
-     "p": "먼저 뜨거운 물로 개완을 한 번 데운 뒤 물을 버리고 찻잎을 넣습니다. 물을 붓고 뚜껑을 덮어 잠시 우린 다음, 뚜껑으로 표면의 거품을 살짝 걷어 내면 준비가 끝납니다. 찻잎의 양은 차 종류마다 다르지만, 처음에는 개완 용량의 3분의 1쯤 넣는 것부터 시작해 보세요."
+     "h": "1. 머그컵과 티 인퓨저 — 가장 흔한 한 잔",
+     "p": "전 세계에서 차가 가장 많이 우러나는 곳은 아마 머그컵 안일 것입니다. 머그컵에 바스켓형 거름망(티 인퓨저)을 걸고 잎을 넣어 우려 건져 내는 방식은 설거지가 간단하고 한 잔 분량에 정확합니다. 티백도 이 방식의 연장선에 있습니다. 잎이 좁은 볼형 인퓨저에 갇히면 잘 펼쳐지지 않으니, 잎차에는 컵 안쪽을 넉넉히 쓰는 바스켓형이 좋습니다. 사무실과 집에서 잎차를 시작하는 사람의 첫 다구가 대개 이것입니다."
     },
     {
-     "h": "따르는 법 — 뚜껑 틈이 핵심",
-     "p": "뚜껑을 살짝 비스듬히 기울여 찻물이 빠져나갈 작은 틈을 만듭니다. 한 손의 엄지와 중지로 완의 양쪽 가장자리를 잡고, 검지로는 뚜껑 위를 가볍게 눌러 고정하세요. 그대로 손목을 기울이면 찻물만 따라지고 잎은 뚜껑에 걸려 남습니다. 틈이 너무 넓으면 잎이 함께 쏟아지니, 처음에는 좁게 여는 것이 요령입니다."
+     "h": "2. 티팟 — 여럿이 나누는 찻주전자",
+     "p": "서양식 티팟은 홍차 문화의 중심입니다. 도자기나 스테인리스로 만든 몸통에 거름망을 내장해, 한 번에 여러 잔을 우려 티코지(보온 덮개)를 씌워 두고 나눠 마십니다. 영국식 애프터눈 티의 큰 티팟이 대표적입니다. 잎이 주전자 안에서 자유롭게 펼쳐져 맛이 고르게 우러나고, 잔 수가 많은 자리에 강합니다. 대신 한 번 우린 양이 많아 혼자 여러 번 나눠 우려 마시는 공부차 방식과는 결이 다릅니다."
     },
     {
-     "h": "뜨거울 때 대처법",
-     "p": "개완이 뜨거워 잡기 힘들다면 대개 물을 너무 가득 채운 경우입니다. 물은 완의 8부쯤까지만 채우고, 그래도 뜨거우면 받침째 들어 올려 옮기세요. 입구가 밖으로 살짝 벌어진 개완은 손가락이 닿는 가장자리가 덜 뜨거워 입문용으로 좋습니다."
+     "h": "3. 개완 — 중국 차의 기본 다구",
+     "p": "뚜껑·몸통·받침 세 조각으로 된 개완은 중국 차의 가장 기본적인 다구입니다. 뚜껑을 살짝 기울여 그 틈으로 찻물만 따라 내는 방식으로, 우롱차·녹차·백차·홍차까지 거의 모든 차를 우릴 수 있습니다. 뚜껑에 남은 향을 맡아 차 상태를 확인하기도 합니다. 구조가 단순해 세척이 쉽고 차의 맛을 가감 없이 보여 줘서, 차를 평가하는 시음의 표준 도구로도 쓰입니다. 뜨거운 물을 가득 부으면 손이 뜨거울 수 있어, 처음에는 물을 8할만 채우는 것이 요령입니다."
     },
     {
-     "h": "초보자에게 좋은 이유",
-     "p": "개완은 구조가 단순해 세척이 쉽고, 뚜껑을 열면 잎이 우러나는 모습을 직접 눈으로 볼 수 있습니다. 우림 시간을 자유롭게 조절할 수 있어 차마다 다른 최적의 맛을 찾기도 좋습니다. 가격 부담도 적어 첫 다구로 가장 많이 추천되는 이유입니다."
+     "h": "개완 사용법 — 데우고, 따르고, 뜨거울 때",
+     "p": "개완의 세 조각에는 옛 비유가 있습니다. 뚜껑은 하늘, 받침은 땅, 그 사이의 완은 사람이라 '삼재완(三才碗)'이라고도 불렀습니다. 우리는 순서는 이렇습니다. 먼저 뜨거운 물로 개완을 데워 물을 버리고 찻잎을 넣는데, 양은 처음에는 용량의 3분의 1쯤이 좋습니다. 물을 붓고 뚜껑을 덮어 우린 뒤, 뚜껑으로 표면의 거품을 살짝 걷어 냅니다. 따를 때는 뚜껑을 비스듬히 기울여 작은 틈을 만들고, 엄지와 중지로 완의 양쪽 가장자리를 잡고 검지로 뚜껑을 눌러 고정한 채 손목을 기울이면 찻물만 따라지고 잎은 남습니다. 뜨거워 잡기 힘들다면 대개 물을 너무 가득 채운 경우이니 8부까지만 채우고, 그래도 뜨거우면 받침째 들어 옮기세요. 입구가 밖으로 살짝 벌어진 개완은 가장자리가 덜 뜨거워 입문용으로 좋습니다. 세척이 쉽고 우러나는 모습이 그대로 보여, 개완이 첫 다구로 가장 많이 추천되는 이유입니다."
+    },
+    {
+     "h": "4. 표일배 — 버튼 하나로 거르는 다기",
+     "p": "표일배(飄逸杯)는 대만에서 나온 현대식 다구입니다. 윗부분의 우림 공간에 잎과 물을 넣고, 다 우러나면 버튼을 눌러 아래쪽 잔이나 서버로 찻물만 걸러 내립니다. 잎과 물을 정확한 시간에 분리할 수 있어 과추출이 없고, 버튼 하나로 끝나니 사무실에서도 부담이 없습니다. 공부차의 번거로움과 티백의 아쉬움 사이에서 타협한 도구로, 잎차 입문자에게 특히 인기가 많습니다."
+    },
+    {
+     "h": "5. 프렌치프레스 — 커피 도구로 차 우리기",
+     "p": "프렌치프레스는 원래 커피 도구지만 차 우리기에도 널리 쓰입니다. 유리 비커에 잎과 뜨거운 물을 넣고 두었다가 금속 거름망 달린 뚜껑(플런저)을 눌러 잎을 바닥에 가라앉히는 방식입니다. 용량이 커서 아이스티나 허브차를 대량으로 우릴 때 편리합니다. 주의할 점은 눌러 둔 뒤에도 잎이 찻물에 잠겨 있어 계속 우러난다는 것 — 다 우러나면 바로 다른 주전자나 잔에 따라 내야 쓴맛이 나지 않습니다."
+    },
+    {
+     "h": "6. 자사호 — 흙이 차를 기억하는 주전자",
+     "p": "자사호는 중국 이싱(宜興)의 자사(紫砂) 점토로 빚은 작은 주전자입니다. 유약을 바르지 않아 점토의 미세한 구멍이 차의 향을 조금씩 머금고, 오래 쓸수록 같은 계열의 차 맛이 둥글어진다고 여겨집니다. 대신 향이 배기 때문에 한 자사호에는 한 계열의 차만 우려 쓰는 것이 좋습니다. 크기가 작아 우롱차와 보이차처럼 여러 번 우려 마시는 차에 잘 맞고, 애호가들은 차마다 전용 자사호를 따로 두기도 합니다."
+    },
+    {
+     "h": "7. 급수와 호힌 — 일본 녹차의 다구",
+     "p": "급수(急須)는 손잡이가 옆에 달린 일본의 한손 주전자입니다. 전차나 옥로 같은 일본 녹차를 낮은 온도의 물로 짧게 우려 내는 데 맞춰져 있고, 입구에 찻잎을 거르는 망이 붙어 있는 것이 많습니다. 호힌(宝瓶)은 손잡이가 없는 급수로, 손으로 감싸 쥐고 따릅니다. 열이 손에 그대로 전해져 온도를 가늠하기 좋아, 고급 옥로를 우리는 도구로 사랑받습니다."
+    },
+    {
+     "h": "8. 텟빈 — 물을 끓이는 철주전자",
+     "p": "일본의 텟빈(鉄瓶)은 본래 차를 우리는 도구가 아니라 물을 끓이는 철주전자입니다. 무쇠의 무게감 덕분에 보온과 열 유지가 뛰어나고, 철주전자에 끓인 물은 부드럽다는 평이 많습니다. 안쪽에 법랑 코팅을 한 제품은 찻주전자로 쓸 수 있게 나온 것이지만, 코팅 없는 텟빈에 차를 직접 우리면 철과 차의 탄닌이 만나 맛이 변할 수 있어 물을 끓이는 용도로 쓰는 것이 원칙입니다."
+    },
+    {
+     "h": "9. 말차 다구 — 다완, 차센, 차샤쿠",
+     "p": "말차는 우려 내는 차가 아니라 가루를 물에 풀어 거품을 내는 차라 도구도 다릅니다. 넓고 깊은 다완(茶碗)에 가루를 담고, 대나무를 가늘게 갈라 만든 차센(茶筅)으로 빠르게 저어 고운 거품을 냅니다. 차샤쿠(茶杓)는 말차 가루를 뜨는 대나무 숟가락이고, 가루를 고르게 거르는 작은 체(차코시)를 함께 쓰기도 합니다. 다완은 마시는 잔이자 우리는 도구인 셈입니다."
+    },
+    {
+     "h": "10. 공도배와 찻잔 — 나눠 담고, 향을 맡는 도구",
+     "p": "공도배(公道杯)는 다관에서 우린 찻물을 먼저 받아 농도를 고르게 섞은 뒤 잔에 나눠 담는 서버입니다. 먼저 따른 잔과 나중 잔의 진하기가 달라지지 않게 해 주는, 이름 그대로 공평한 도구입니다. 대만식 공부차에서는 향을 맡는 길쭉한 문향배와 마시는 품명배를 한 쌍으로 쓰기도 합니다. 찻잔은 작고 얇을수록 향이 모이고, 안쪽이 흰 잔은 찻물의 수색을 정확히 보여 줍니다."
+    },
+    {
+     "h": "11. 냉침 보틀 — 찬물에 맡기는 우리기",
+     "p": "거름망 달린 뚜껑이 있는 보틀에 찻잎과 찬물을 넣고 냉장고에서 몇 시간 두면 냉침차가 됩니다. 뜨거운 물 없이 우러나니 떫은맛이 적고 단맛과 향이 또렷해, 여름철 녹차와 우롱차, 허브차에 인기입니다. 우리는 도구라기보다 기다리는 도구에 가깝지만, 물 온도와 시간을 다루는 방식이 다른 엄연한 한 가지 방법입니다."
+    },
+    {
+     "h": "재질이 맛을 바꾼다 — 자기와 유리",
+     "p": "자기는 표면이 매끄럽고 향을 흡수하지 않아 어떤 차를 우렸는지 맛에 남지 않습니다. 그래서 여러 차를 한 다구로 즐기는 입문자에게 가장 무난합니다. 유리는 찻물의 수색과 잎이 펼쳐지는 모습을 눈으로 즐길 수 있어 녹차나 꽃차에 잘 어울리지만, 보온이 약해 차가 빨리 식는 편입니다."
+    },
+    {
+     "h": "재질이 맛을 바꾼다 — 자사와 철",
+     "p": "자사는 점토의 미세한 구멍이 차의 향을 머금는 재질이라 한 계열 전용으로 쓰는 것이 좋고, 철은 물을 끓이는 데 강점이 있는 재질입니다. 결국 재질마다 잘하는 일이 다릅니다. 향을 그대로 전하는 자기의 중립성, 보는 즐거움의 유리, 차와 함께 길드는 자사, 물을 책임지는 철 — 어떤 차를 어떤 자리에서 마실지가 재질 선택의 기준입니다."
+    },
+    {
+     "h": "크기와 모양이 맛에 미치는 영향",
+     "p": "작은 다관은 찻잎과 물의 비율이 높아 향이 진하게 모이고, 여러 번 우려 마시는 공부차 방식에 잘 맞습니다. 큰 다관은 한 번에 많은 양을 우려 여럿이 나눠 마시기 좋습니다. 주둥이의 물 끊김이 깔끔한지, 뚜껑이 잘 맞는지도 맛만큼 중요한 확인 포인트입니다. 잔도 마찬가지로, 작고 얇은 잔은 향을 모아 주고 한 모금의 온도를 느끼기 좋습니다."
+    },
+    {
+     "h": "입문용 첫 다구 고르는 법",
+     "p": "처음에는 100~150ml 정도의 자기 개완이나 작은 자기 다관에 잔 두 개를 갖추는 것부터 시작해 보세요. 재질이 중립적이라 어떤 차든 맛을 그대로 보여 주고, 관리도 쉽습니다. 잎과 물을 분리하는 정확함이 필요하면 표일배, 한 잔의 간편함이 우선이면 바스켓 인퓨저가 좋은 첫 선택입니다. 차의 세계가 넓어지면 그때 자사호처럼 계열 전용 다구를 하나씩 늘려 가는 재미가 있습니다."
     }
    ],
    "en": [
     {
-     "h": "The three parts — heaven, people, earth",
-     "p": "A gaiwan has three parts: a lid, a bowl, and a saucer. Traditionally the lid was compared to heaven, the saucer to earth, and the bowl between them to people, which is why it is sometimes called the 'three talents bowl.' The lid also traps aroma, so lifting it after brewing and smelling the inside of the lid is one of the small pleasures of using a gaiwan."
+     "h": "Why are there so many ways to brew tea?",
+     "p": "The same leaves taste different in different vessels. Each tool holds heat differently, gives the leaves a different amount of room to open, and strains in its own way — so every tea culture grew the vessel that suited its tea. This guide walks through the brewers people actually use today, in order of popularity."
     },
     {
-     "h": "Brewing, step by step",
-     "p": "First warm the gaiwan with hot water, pour that water away, and add the tea leaves. Pour in fresh water, cover with the lid, and let the tea steep briefly; then skim any foam off the surface with the edge of the lid. Leaf amounts vary by tea, but filling about a third of the gaiwan is a good place to start."
+     "h": "1. The mug and the tea infuser — the commonest cup of all",
+     "p": "More tea is probably brewed in a mug than in anything else. A basket infuser hung inside a mug, filled with leaves and lifted out when the brew is done, is simple to wash and exact for a single cup; the tea bag is an extension of the same idea. Leaves crammed into a small ball infuser cannot open properly, so for loose leaf a roomy basket that fills the mug is the better tool. For most people starting loose-leaf tea at home or at a desk, this is the first teaware they own."
     },
     {
-     "h": "Pouring — the gap in the lid is the key",
-     "p": "Tilt the lid slightly so a small gap opens for the tea to flow through. Hold the rim of the bowl between your thumb and middle finger, and press the top of the lid gently with your index finger to keep it in place. Tip your wrist and only the liquid pours out, while the lid holds the leaves back. If the gap is too wide the leaves escape too, so keep it narrow at first."
+     "h": "2. The teapot — a pot for sharing",
+     "p": "The Western teapot is the heart of black-tea culture: a porcelain or steel body with a built-in strainer, brewing several cups at once to be shared, sometimes under a tea cosy to keep warm. The big pots of English afternoon tea are the classic example. Leaves swim freely in the pot, so the flavour comes out even, and it shines when many cups are needed. The trade-off is volume — it is a different world from gongfu brewing, where one small pot is re-steeped many times for one or two people."
     },
     {
-     "h": "When it feels too hot",
-     "p": "If the gaiwan is too hot to hold, you have usually filled it too full. Fill only to about eight-tenths, and if it is still hot, lift and move it by the saucer instead. A gaiwan whose rim flares slightly outward stays cooler where your fingers touch, which makes it a friendly choice for beginners."
+     "h": "3. The gaiwan — the basic vessel of Chinese tea",
+     "p": "A lid, a bowl and a saucer: the gaiwan is the most basic brewer in Chinese tea. Tilt the lid and pour through the gap, and it can brew almost anything — oolong, green, white or black tea. Lifting the lid to smell the aroma on it is part of how a tea is judged, and because the gaiwan shows a tea's flavour without adding anything of its own, it is also the standard vessel for tasting and evaluation. It is easy to wash, but fill it only about 80 percent full at first — a brimming gaiwan is hot to hold."
     },
     {
-     "h": "Why it suits beginners",
-     "p": "A gaiwan is simple to wash, and because you can open the lid you can watch the leaves unfurl as they brew. You control the steeping time freely, which makes it easy to find each tea's sweet spot. It is also inexpensive, which is why it is so often recommended as a first piece of teaware."
+     "h": "Using a gaiwan — warming, pouring, and the heat",
+     "p": "A gaiwan's three pieces carry an old symbolism: the lid is heaven, the saucer is earth, and the bowl between them is the person — hence its other name, the three-powers bowl (三才碗). To brew, first warm the gaiwan with hot water and discard it, then add the leaves; about a third of the bowl's volume is a good starting amount. Pour the water, cover, steep briefly, and skim any foam from the surface with the lid. To pour, tilt the lid to open a small gap, hold the bowl's rim between your thumb and middle finger with your index finger pressing the lid in place, and tip your wrist — the liquor flows out while the leaves stay behind the lid. If it feels too hot to hold, the usual cause is overfilling: fill only to about 80 percent, and if it is still hot, lift the whole gaiwan by its saucer. A gaiwan whose rim flares slightly outward also stays cooler at the fingertips, which makes it a good beginner's piece. Easy to wash and open to watch as the leaves unfurl, the gaiwan is the most recommended first vessel of all."
+    },
+    {
+     "h": "4. The piao yi bei — straining at the push of a button",
+     "p": "The piao yi bei (飄逸杯) is a modern brewer from Taiwan. Leaves and water go into the upper chamber; when the brew is ready, a button press drains the liquor through a filter into the cup or server below, leaving the leaves behind. Because leaf and water separate at exactly the chosen moment, over-steeping is nearly impossible, and the one-button routine suits a desk as well as a kitchen. Sitting between the ritual of gongfu tea and the compromise of a tea bag, it is especially popular with loose-leaf beginners."
+    },
+    {
+     "h": "5. The French press — a coffee tool that brews tea",
+     "p": "The French press was designed for coffee but is widely used for tea. Leaves and hot water rest in the glass beaker, then the plunger — a rod with a fine metal filter — is pressed to pin the leaves at the bottom. Its large capacity makes it handy for iced tea and herbal teas in quantity. One caution: even pressed down, the leaves stay in contact with the water and keep extracting, so pour everything into another pot or cups as soon as it is brewed, or the last cup turns bitter."
+    },
+    {
+     "h": "6. The zisha pot — clay that remembers tea",
+     "p": "The zisha pot is a small teapot made from the purple clay (紫砂) of Yixing, China. Left unglazed, the clay's fine pores take in a little of the tea's aroma with every brew, and a well-used pot is said to round out the flavour of its tea over time. The same absorbency means one pot should be dedicated to one family of tea — oolong in one, puerh in another. Their small size suits teas brewed many times over, and devoted drinkers keep a separate pot for each favourite."
+    },
+    {
+     "h": "7. Kyusu and houhin — vessels for Japanese green tea",
+     "p": "The kyusu (急須) is a Japanese one-handed pot with a side handle, shaped around sencha and gyokuro — green teas brewed briefly in cooler water — and many have a fine mesh built into the spout to catch the small leaves. The houhin (宝瓶) is a kyusu without a handle, cradled in the palm to pour; because the heat reaches the hand directly, it helps judge the water's temperature, and it is loved for brewing fine gyokuro."
+    },
+    {
+     "h": "8. The tetsubin — an iron kettle for water, not tea",
+     "p": "Japan's tetsubin (鉄瓶) is, strictly, not a brewer at all but a cast-iron kettle for boiling water. Its heavy iron holds heat superbly, and water from an iron kettle has a long-standing reputation for softness. Enamel-lined versions are sold for brewing, but in an unlined tetsubin the iron meets the tea's tannins and changes the flavour — the classic rule is to boil water in it, and brew in something else."
+    },
+    {
+     "h": "9. Matcha ware — chawan, chasen, chashaku",
+     "p": "Matcha is not steeped but whisked, so its tools are different. The powder goes into a wide, deep chawan (tea bowl), and a chasen — a whisk carved from a single piece of bamboo split into fine prongs — whips it into a smooth froth. A chashaku, a slim bamboo scoop, measures the powder, and a small sieve keeps lumps out. The bowl is both the brewing vessel and the drinking cup."
+    },
+    {
+     "h": "10. The fairness pitcher and the cup — sharing and smelling",
+     "p": "The gong dao bei, or fairness pitcher, receives the brewed tea from the pot first, evening out its strength before it is poured into cups — fair to every drinker, as the name promises, so the first cup and the last taste the same. In Taiwanese gongfu service, a tall aroma cup for smelling is paired with the small drinking cup it is poured into. Cups themselves matter too: small, thin cups gather aroma, and a white interior shows the liquor's true colour."
+    },
+    {
+     "h": "11. The cold-brew bottle — brewing by waiting",
+     "p": "A bottle with a strainer in its lid, filled with leaves and cold water and left in the fridge for a few hours, makes cold-brew tea. With no hot water involved, bitterness stays low and the sweetness and aroma come forward — a summer favourite for green tea, oolong and herbals. It is less a brewer than a way of waiting, but it is a genuine method with its own handling of time and temperature."
+    },
+    {
+     "h": "Material changes the flavour — porcelain and glass",
+     "p": "Porcelain has a smooth, non-absorbent surface, so nothing of the last tea lingers in the next cup — the most forgiving material for a beginner brewing many kinds of tea in one vessel. Glass lets you watch the liquor's colour and the leaves unfurl, a pleasure with green teas and flowering teas, but it loses heat quickly and the tea cools fast."
+    },
+    {
+     "h": "Material changes the flavour — zisha clay and iron",
+     "p": "Zisha clay absorbs aroma and so belongs to one family of tea; iron's strength is boiling water. In the end, every material has its own job: porcelain's neutrality carries flavour faithfully, glass gives the pleasure of watching, zisha grows with its tea, and iron takes charge of the water. Which tea, in which setting, decides the material."
+    },
+    {
+     "h": "How size and shape affect the cup",
+     "p": "A small pot keeps the leaf-to-water ratio high, concentrating aroma — the right shape for gongfu brewing and many short steeps. A large pot brews a generous amount at once for a table of drinkers. Check the practical details too: a spout that cuts the stream cleanly and a lid that fits well matter as much as looks. Cups follow the same logic — small, thin cups gather aroma and let you feel each sip's temperature."
+    },
+    {
+     "h": "Choosing your first teaware",
+     "p": "Start with a porcelain gaiwan or a small porcelain pot of about 100–150 ml and two cups. The neutral material shows every tea as it is, and care is easy. If separating leaf and water precisely matters most, a piao yi bei is a fine first choice; if one-cup simplicity wins, make it a basket infuser. Later, as your tea world widens, adding a dedicated vessel like a zisha pot for one family of tea is one of the hobby's quiet pleasures."
     }
    ],
    "zh-CN": [
     {
-     "h": "盖碗的结构——天、人、地",
-     "p": "盖碗由碗盖、碗身和托碟三部分组成。古人把碗盖比作天，托碟比作地，中间的碗身比作人，因此盖碗也被称为“三才碗”。碗盖还有聚香的作用，泡好之后闻一闻盖子内侧凝聚的香气，也是用盖碗的一大乐趣。"
+     "h": "为什么泡茶的方式有这么多？",
+     "p": "同样的茶叶，在不同的器具里泡出来的味道也不一样。每种工具的保温方式不同，留给茶叶舒展的空间不同，过滤的方式也各有不同——于是每种茶文化都发展出了最适合自己茶叶的器具。这篇文章按受欢迎的程度，逐一介绍人们今天实际在用的泡茶工具。"
     },
     {
-     "h": "冲泡的顺序",
-     "p": "先用热水把盖碗温一遍，倒掉水后放入茶叶。注入热水，盖上碗盖稍等片刻，再用碗盖轻轻刮去表面的浮沫即可。投茶量因茶而异，初次尝试时可以先放约盖碗容量的三分之一。"
+     "h": "1. 马克杯和滤茶器——最常见的一杯茶",
+     "p": "用马克杯泡的茶，恐怕比用任何其他器具泡的都多。把篮式滤茶器挂在马克杯里，放入茶叶，泡好后提出来即可，清洗简单，一杯的量刚刚好；茶包也是同一个思路的延伸。茶叶挤在小小的球形滤茶器里无法好好舒展，所以泡散茶时，能占满杯子的宽敞篮式滤茶器是更好的工具。对于大多数在家里或办公桌前开始喝散茶的人来说，这是他们拥有的第一件茶具。"
     },
     {
-     "h": "出汤的方法——关键在盖子的缝隙",
-     "p": "把碗盖微微倾斜，留出一道让茶汤流出的小缝。用一只手的拇指和中指捏住碗身两侧的边缘，食指轻按盖顶固定。手腕一倾，茶汤就会流出，茶叶则被碗盖挡在碗里。缝隙开得太大茶叶会跟着冲出来，初学时开窄一点更稳妥。"
+     "h": "2. 茶壶——用来分享的一壶茶",
+     "p": "西式茶壶是红茶文化的核心：瓷或不锈钢的壶身配有内置滤网，一次泡出几杯茶与人分享，有时还会套上茶壶保暖套保温。英式下午茶的大茶壶就是经典例子。茶叶在壶里自由舒展，味道均匀，在需要很多杯茶时表现出色。代价是量大——这和功夫泡茶用一把小壶反复冲泡、供一两个人品饮，是完全不同的世界。"
     },
     {
-     "h": "烫手时怎么办",
-     "p": "盖碗烫得拿不住，多半是水注得太满。水只注到八分满即可；还是觉得烫，就连托碟一起端起来移动。碗口微微外撇的盖碗，手指接触的边缘没那么烫，很适合初学者。"
+     "h": "3. 盖碗——中国茶的基本器具",
+     "p": "一个盖、一个碗、一个托：盖碗是中国茶最基本的冲泡器具。把盖子微微倾斜，从缝隙倒出茶汤，几乎什么茶都能泡——乌龙、绿茶、白茶或红茶都可以。掀开盖子闻盖上的香气，也是品鉴一款茶的一部分；因为盖碗不会给茶增添自己的味道，只如实呈现茶的风味，它也是品鉴和评审的标准器具。盖碗容易清洗，但一开始只倒八分满左右——盛得太满的盖碗端起来很烫手。"
     },
     {
-     "h": "为什么适合初学者",
-     "p": "盖碗结构简单，清洗方便，打开盖子就能亲眼看到茶叶舒展的过程。出汤时间可以自由掌控，容易为每种茶找到最合适的味道。价格也亲民，因此常被推荐为第一件茶具。"
+     "h": "盖碗怎么用——温杯、注水与烫手的应对",
+     "p": "盖碗的三件带着古老的象征：盖是天，托是地，中间的碗是人——所以它还有一个名字，叫三才碗（「三才碗」）。冲泡时，先用热水温一遍盖碗并倒掉，再放入茶叶；大约占碗容量的三分之一是合适的起始量。注水、盖上盖子，短暂浸泡，用盖子撇去表面的浮沫。出汤时，将盖子倾斜留出一道小缝，拇指和中指捏住碗沿，食指按住盖子，手腕一翻——茶汤流出，茶叶被盖子挡在碗里。如果拿着觉得太烫，通常是水装得太满：只装到八成左右即可；若还是烫，就连托碟一起端起。碗沿微微外撇的盖碗，指尖处也不容易烫，是适合初学者的一件。盖碗容易清洗，又能敞开看着茶叶舒展，是最值得推荐的第一件茶具。"
+    },
+    {
+     "h": "4. 飘逸杯——按一下按钮就过滤",
+     "p": "飘逸杯是来自台湾的现代泡茶器。把茶叶和水放进上层，泡好后按一下按钮，茶汤就过滤后流进下方的杯子或公道杯里，茶叶留在上面。因为叶水在选定的时刻精确分离，几乎不可能泡过头，一键操作在办公桌和厨房都方便。它介于功夫茶的仪式感和茶包的妥协之间，尤其受散茶新手的欢迎。"
+    },
+    {
+     "h": "5. 法压壶——泡茶的咖啡工具",
+     "p": "法压壶本是为咖啡设计的，但也广泛用来泡茶。茶叶和热水在玻璃杯里静置，然后压下压杆——一根带细密金属滤网的杆——把茶叶压在底部。它的容量大，适合大量制作冰茶和花草茶。有一点要注意：即使压下之后，茶叶仍与茶水接触、继续萃取，所以泡好后要立刻把茶全部倒进另一个壶或杯子里，否则最后一杯会变苦。"
+    },
+    {
+     "h": "6. 紫砂壶——记得住茶的泥土",
+     "p": "紫砂壶是用中国宜兴的紫砂泥做成的小茶壶。不上釉的泥料有细微的气孔，每泡一次茶就吸收一点茶香；一把用久了的壶，据说会让它所泡的茶味道越来越圆润。同样的吸附性也意味着一把壶应该专用于一个茶类——一把泡乌龙，一把泡普洱。它的小巧尺寸适合反复冲泡的茶，讲究的茶客会为每款心头好各备一把壶。"
+    },
+    {
+     "h": "7. 急须和宝瓶——日本绿茶的器具",
+     "p": "急须（急須）是日本的侧把单手壶，专为煎茶和玉露这类用较低水温短时间冲泡的绿茶而设计，许多急须在壶嘴内侧装有细网，拦住细小的茶叶。宝瓶（宝瓶）是没有把手的急须，捧在掌心里倒茶；因为热量直接传到手上，有助于判断水温，深受喜爱用来冲泡上等玉露。"
+    },
+    {
+     "h": "8. 铁瓶——烧水的铁壶，而不是泡茶的壶",
+     "p": "日本的铁瓶（鉄瓶）严格来说并不是泡茶器具，而是烧水用的铸铁壶。厚重的铁保温极佳，铁壶烧的水素来以柔和著称。市面上有内衬珐琅、可以泡茶的版本，但在没有内衬的铁瓶里，铁会与茶中的单宁接触并改变味道——经典的原则是：用它烧水，用别的器具泡茶。"
+    },
+    {
+     "h": "9. 抹茶器具——茶碗、茶筅、茶杓",
+     "p": "抹茶不是泡出来的，而是搅打出来的，所以器具也不同。把茶粉放进宽而深的茶碗（茶碗），用茶筅——一整块竹子劈削成细齿的搅拌器——搅打出顺滑细腻的泡沫。茶杓是细长的竹勺，用来量取茶粉；小筛子则能防止结块。茶碗既是冲泡的器具，也是饮用的杯子。"
+    },
+    {
+     "h": "10. 公道杯和茶杯——分茶与闻香",
+     "p": "公道杯先接住从壶里倒出的茶汤，把浓度调匀后再分到各个杯子里——正如其名，对每位饮茶者都公平，让第一杯和最后一杯味道一致。在台湾的功夫茶席上，高高的闻香杯与倒茶进去的小品茗杯成对使用。杯子本身也很重要：小而薄的杯子能聚拢香气，白色的内壁能呈现茶汤真实的颜色。"
+    },
+    {
+     "h": "11. 冷泡瓶——靠等待来泡茶",
+     "p": "在盖子里带滤网的瓶子里放入茶叶和冷水，放进冰箱几个小时，就能做成冷泡茶。不用热水，苦味低，甜味和香气更突出——是绿茶、乌龙和花草茶在夏天的热门选择。它与其说是一件泡茶器具，不如说是一种等待的方式，但它确实是一种有自己时间和温度处理方式的正经方法。"
+    },
+    {
+     "h": "材质改变味道——瓷与玻璃",
+     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不会留在下一杯里——对于用一件器具泡多种茶的初学者来说，是最宽容的材质。玻璃可以让你观赏茶汤的颜色和茶叶舒展的样子，配绿茶和花茶是一种享受，但它散热快，茶凉得也快。"
+    },
+    {
+     "h": "材质改变味道——紫砂与铁",
+     "p": "紫砂吸附香气，所以应该专用于一个茶类；铁的强项是烧水。归根结底，每种材质都有自己的本职：瓷的中立忠实传递风味，玻璃带来观赏的乐趣，紫砂与茶一起成长，铁负责水。喝什么茶、在什么场合，决定了用什么材质。"
+    },
+    {
+     "h": "大小和形状如何影响茶汤",
+     "p": "小壶让茶水比例保持高位，香气浓缩——正是功夫泡茶和多次短泡的合适形状。大壶一次能泡很多，适合一桌人分享。也要留意实用细节：壶嘴断水利落、壶盖严丝合缝，和外观一样重要。杯子也是同样的道理——小而薄的杯子聚拢香气，让你感受每一口的温度。"
+    },
+    {
+     "h": "如何挑选你的第一件茶具",
+     "p": "从一把瓷盖碗或一只约100–150毫升的小瓷壶，再配两个杯子开始。材质中立，能如实呈现每款茶，保养也容易。如果精确分离叶水最重要，飘逸杯是很好的首选；如果简单的一杯优先，那就选篮式滤茶器。以后随着你的茶的世界变宽，为某个茶类添置一件专用器具，比如一把紫砂壶，是这个爱好里安静的乐趣之一。"
     }
    ],
    "zh-TW": [
     {
-     "h": "蓋碗的結構——天、人、地",
-     "p": "蓋碗由碗蓋、碗身和托碟三部分組成。古人把碗蓋比作天，托碟比作地，中間的碗身比作人，因此蓋碗也被稱為「三才碗」。碗蓋還有聚香的作用，泡好之後聞一聞蓋子內側凝聚的香氣，也是用蓋碗的一大樂趣。"
+     "h": "為什麼泡茶的方式有這麼多？",
+     "p": "同樣的茶葉，在不同的器具裡泡出來的味道也不一樣。每種工具的保溫方式不同，留給茶葉舒展的空間不同，濾茶的方式也各有不同——於是每種茶文化都發展出了最適合自己茶葉的器具。這篇文章按受歡迎的程度，逐一介紹人們今天實際在用的泡茶工具。"
     },
     {
-     "h": "沖泡的順序",
-     "p": "先用熱水把蓋碗溫一遍，倒掉水後放入茶葉。注入熱水，蓋上碗蓋稍等片刻，再用碗蓋輕輕刮去表面的浮沫即可。投茶量因茶而異，初次嘗試時可以先放約蓋碗容量的三分之一。"
+     "h": "1. 馬克杯和濾茶器——最常見的一杯茶",
+     "p": "用馬克杯泡的茶，恐怕比用任何其他器具泡的都多。把籃式濾茶器掛在馬克杯裡，放入茶葉，泡好後提起來即可，清洗簡單，一杯的份量剛剛好；茶包也是同一個概念的延伸。茶葉擠在小小的球形濾茶器裡無法好好舒展，所以泡散茶時，能占滿杯子的寬敞籃式濾茶器是更好的工具。對於大多數在家裡或辦公桌前開始喝散茶的人來說，這是他們擁有的第一件茶具。"
     },
     {
-     "h": "出湯的方法——關鍵在蓋子的縫隙",
-     "p": "把碗蓋微微傾斜，留出一道讓茶湯流出的小縫。用一隻手的拇指和中指捏住碗身兩側的邊緣，食指輕按蓋頂固定。手腕一傾，茶湯就會流出，茶葉則被碗蓋擋在碗裡。縫隙開得太大茶葉會跟著沖出來，初學時開窄一點更穩妥。"
+     "h": "2. 茶壺——用來分享的一壺茶",
+     "p": "西式茶壺是紅茶文化的核心：瓷或不鏽鋼的壺身配有內建濾網，一次泡出幾杯茶與人分享，有時還會套上茶壺保溫套保溫。英式下午茶的大茶壺就是經典例子。茶葉在壺裡自由舒展，味道均勻，在需要很多杯茶時表現出色。代價是份量大——這和功夫泡茶用一把小壺反覆沖泡、供一兩個人品飲，是完全不同的世界。"
     },
     {
-     "h": "燙手時怎麼辦",
-     "p": "蓋碗燙得拿不住，多半是水注得太滿。水只注到八分滿即可；還是覺得燙，就連托碟一起端起來移動。碗口微微外撇的蓋碗，手指接觸的邊緣沒那麼燙，很適合初學者。"
+     "h": "3. 蓋碗——中國茶的基本器具",
+     "p": "一個蓋、一個碗、一個托：蓋碗是中國茶最基本的沖泡器具。把蓋子微微傾斜，從縫隙倒出茶湯，幾乎什麼茶都能泡——烏龍、綠茶、白茶或紅茶都可以。掀開蓋子聞蓋上的香氣，也是品鑑一款茶的一部分；因為蓋碗不會給茶增添自己的味道，只如實呈現茶的風味，它也是品鑑和評審的標準器具。蓋碗容易清洗，但一開始只倒八分滿左右——盛得太滿的蓋碗端起來很燙手。"
     },
     {
-     "h": "為什麼適合初學者",
-     "p": "蓋碗結構簡單，清洗方便，打開蓋子就能親眼看到茶葉舒展的過程。出湯時間可以自由掌控，容易為每種茶找到最合適的味道。價格也親民，因此常被推薦為第一件茶具。"
+     "h": "蓋碗怎麼用——溫杯、注水與燙手的應對",
+     "p": "蓋碗的三件帶著古老的象徵：蓋是天，托是地，中間的碗是人——所以它還有一個名字，叫三才碗（「三才碗」）。沖泡時，先用熱水溫一遍蓋碗並倒掉，再放入茶葉；大約占碗容量的三分之一是合適的起始量。注水、蓋上蓋子，短暫浸泡，用蓋子撇去表面的浮沫。出湯時，將蓋子傾斜留出一道小縫，拇指和中指捏住碗沿，食指按住蓋子，手腕一翻——茶湯流出，茶葉被蓋子擋在碗裡。如果拿著覺得太燙，通常是水裝得太滿：只裝到八成左右即可；若還是燙，就連托碟一起端起。碗沿微微外撇的蓋碗，指尖處也不容易燙，是適合初學者的一件。蓋碗容易清洗，又能敞開看著茶葉舒展，是最值得推薦的第一件茶具。"
+    },
+    {
+     "h": "4. 飄逸杯——按一下按鈕就濾茶",
+     "p": "飄逸杯是來自台灣的現代泡茶器。把茶葉和水放進上層，泡好後按一下按鈕，茶湯就過濾後流進下方的杯子或公道杯裡，茶葉留在上面。因為葉水在選定的時刻精確分離，幾乎不可能泡過頭，一鍵操作在辦公桌和廚房都方便。它介於功夫茶的儀式感和茶包的妥協之間，尤其受散茶新手的歡迎。"
+    },
+    {
+     "h": "5. 法式濾壓壺——泡茶的咖啡工具",
+     "p": "法式濾壓壺本是為咖啡設計的，但也廣泛用來泡茶。茶葉和熱水在玻璃杯裡靜置，然後壓下壓桿——一根帶細密金屬濾網的桿——把茶葉壓在底部。它的容量大，適合大量製作冰茶和花草茶。有一點要注意：即使壓下之後，茶葉仍與茶水接觸、繼續萃取，所以泡好後要立刻把茶全部倒進另一個壺或杯子裡，否則最後一杯會變苦。"
+    },
+    {
+     "h": "6. 紫砂壺——記得住茶的泥土",
+     "p": "紫砂壺是用中國宜興的紫砂泥做成的小茶壺。不上釉的泥料有細微的氣孔，每泡一次茶就吸收一點茶香；一把用久了的壺，據說會讓它所泡的茶味道越來越圓潤。同樣的吸附性也意味著一把壺應該專用於一個茶類——一把泡烏龍，一把泡普洱。它的小巧尺寸適合反覆沖泡的茶，講究的茶客會為每款心頭好各備一把壺。"
+    },
+    {
+     "h": "7. 急須和寶瓶——日本綠茶的器具",
+     "p": "急須（急須）是日本的側把單手壺，專為煎茶和玉露這類用較低水溫短時間沖泡的綠茶而設計，許多急須在壺嘴內側裝有細網，攔住細小的茶葉。寶瓶（寶瓶）是沒有把手的急須，捧在掌心裡倒茶；因為熱量直接傳到手上，有助於判斷水溫，深受喜愛用來沖泡上等玉露。"
+    },
+    {
+     "h": "8. 鐵瓶——燒水的鐵壺，而不是泡茶的壺",
+     "p": "日本的鐵瓶（鉄瓶）嚴格來說並不是泡茶器具，而是燒水用的鑄鐵壺。厚重的鐵保溫極佳，鐵壺燒的水素來以柔和著稱。市面上有內襯琺瑯、可以泡茶的版本，但在沒有內襯的鐵瓶裡，鐵會與茶中的單寧接觸並改變味道——經典的原則是：用它燒水，用別的器具泡茶。"
+    },
+    {
+     "h": "9. 抹茶器具——茶碗、茶筅、茶杓",
+     "p": "抹茶不是泡出來的，而是攪打出來的，所以器具也不同。把茶粉放進寬而深的茶碗（茶碗），用茶筅——一整塊竹子劈削成細齒的攪拌器——攪打出順滑細膩的泡沫。茶杓是細長的竹勺，用來量取茶粉；小篩子則能防止結塊。茶碗既是沖泡的器具，也是飲用的杯子。"
+    },
+    {
+     "h": "10. 公道杯和茶杯——分茶與聞香",
+     "p": "公道杯先接住從壺裡倒出的茶湯，把濃度調勻後再分到各個杯子裡——正如其名，對每位飲茶者都公平，讓第一杯和最後一杯味道一致。在台灣的功夫茶席上，高高的聞香杯與倒茶進去的小品茗杯成對使用。杯子本身也很重要：小而薄的杯子能聚攏香氣，白色的內壁能呈現茶湯真實的顏色。"
+    },
+    {
+     "h": "11. 冷泡瓶——靠等待來泡茶",
+     "p": "在蓋子裡帶濾網的瓶子裡放入茶葉和冷水，放進冰箱幾個小時，就能做成冷泡茶。不用熱水，苦味低，甜味和香氣更突出——是綠茶、烏龍和花草茶在夏天的熱門選擇。它與其說是一件泡茶器具，不如說是一種等待的方式，但它確實是一種有自己時間和溫度處理方式的正經方法。"
+    },
+    {
+     "h": "材質改變味道——瓷與玻璃",
+     "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不會留在下一杯裡——對於用一件器具泡多種茶的初學者來說，是最寬容的材質。玻璃可以讓你觀賞茶湯的顏色和茶葉舒展的樣子，配綠茶和花茶是一種享受，但它散熱快，茶涼得也快。"
+    },
+    {
+     "h": "材質改變味道——紫砂與鐵",
+     "p": "紫砂吸附香氣，所以應該專用於一個茶類；鐵的強項是燒水。歸根結底，每種材質都有自己的本職：瓷的中立忠實傳遞風味，玻璃帶來觀賞的樂趣，紫砂與茶一起成長，鐵負責水。喝什麼茶、在什麼場合，決定了用什麼材質。"
+    },
+    {
+     "h": "大小和形狀如何影響茶湯",
+     "p": "小壺讓茶水比例保持高位，香氣濃縮——正是功夫泡茶和多次短泡的合適形狀。大壺一次能泡很多，適合一桌人分享。也要留意實用細節：壺嘴斷水利落、壺蓋嚴絲合縫，和外觀一樣重要。杯子也是同樣的道理——小而薄的杯子聚攏香氣，讓你感受每一口的溫度。"
+    },
+    {
+     "h": "如何挑選你的第一件茶具",
+     "p": "從一把瓷蓋碗或一隻約100–150毫升的小瓷壺，再配兩個杯子開始。材質中立，能如實呈現每款茶，保養也容易。如果精確分離葉水最重要，飄逸杯是很好的首選；如果簡單的一杯優先，那就選籃式濾茶器。以後隨著你的茶的世界變寬，為某個茶類添置一件專用器具，比如一把紫砂壺，是這個愛好裡安靜的樂趣之一。"
     }
    ],
    "ja": [
     {
-     "h": "蓋碗の構造——天・人・地",
-     "p": "蓋碗は蓋、碗（本体）、受け皿の三つからできています。昔の人は蓋を天に、受け皿を地に、その間の碗を人に見立て、「三才碗」とも呼びました。蓋には香りを閉じ込める役割もあり、淹れたあとに蓋の内側に残った香りを嗅ぐのも蓋碗の楽しみのひとつです。"
+     "h": "なぜお茶の淹れ方はこんなに多いのか",
+     "p": "同じ茶葉でも、道具が違えば味は変わります。道具ごとに熱の保ち方、茶葉が開くスペース、こし方が異なるため、それぞれの茶文化は自分たちのお茶に合った器を育ててきました。この記事では、今日実際に使われている淹れる道具を、人気順にたどります。"
     },
     {
-     "h": "淹れる手順",
-     "p": "まず熱湯で蓋碗を温め、そのお湯を捨ててから茶葉を入れます。お湯を注いで蓋をし、しばらく蒸らしたら、蓋で表面の泡を軽くすくい取れば準備完了です。茶葉の量はお茶によって異なりますが、最初は蓋碗の容量の3分の1ほどから試してみてください。"
+     "h": "1. マグカップとティーインフューザー——最も身近な一杯",
+     "p": "世界で最も多くのお茶が淹れられているのは、おそらくマグカップの中です。マグカップにバスケット型の茶こしを掛け、茶葉を入れて淹れ終わったら引き上げる方式は、洗うのが簡単で一杯分にぴったり。ティーバッグも同じ発想の延長です。小さなボール型の茶こしに茶葉を詰め込むと十分に開けないので、散茶にはカップいっぱいに広がる大きめのバスケットが向いています。家やデスクでリーフティーを始める人の多くが、最初に手にする茶器です。"
     },
     {
-     "h": "注ぐコツ——蓋のすき間が要",
-     "p": "蓋を少し斜めにずらし、茶湯が流れ出る小さなすき間を作ります。片手の親指と中指で碗の両側の縁を持ち、人差し指で蓋の上を軽く押さえて固定します。そのまま手首を傾ければ茶湯だけが注がれ、茶葉は蓋にせき止められて残ります。すき間が広すぎると茶葉も出てしまうので、最初は狭めに開けるのがコツです。"
+     "h": "2. ティーポット——分かち合うためのポット",
+     "p": "西洋のティーポットは紅茶文化の中心です。磁器やステンレスの本体に茶こしを内蔵し、一度に何杯分も淹れて分かち合い、ティーコジーで保温することもあります。イギリスのアフタヌーンティーの大きなポットが代表例です。茶葉がポットの中で自由に泳ぐため味が均一に出て、杯数が多い場面で力を発揮します。その分量の多さは、小さなポットで一、二人のために何度も淹れ直す工夫茶の世界とは対照的です。"
     },
     {
-     "h": "熱いときの対処法",
-     "p": "蓋碗が熱くて持てないときは、大抵お湯を入れすぎています。お湯は碗の8分目までにとどめ、それでも熱ければ受け皿ごと持ち上げて移動しましょう。口縁が少し外側に開いた蓋碗は、指が触れる部分が熱くなりにくく、入門用に向いています。"
+     "h": "3. 蓋碗（ガイワン）——中国茶の基本の器",
+     "p": "蓋・碗・受け皿の三つからなる蓋碗は、中国茶で最も基本的な抽出器具です。蓋を少し傾けて隙間から注げば、烏龍茶、緑茶、白茶、紅茶と、ほぼ何でも淹れられます。蓋を持ち上げてその香りを嗅ぐことも、茶を評価する行為の一部です。蓋碗は茶の風味に自分の味を加えずそのまま見せるため、テイスティングや評価の標準器でもあります。洗いやすく、最初は八分目ほどに注ぐのがコツ——なみなみの蓋碗は持つのが熱いのです。"
     },
     {
-     "h": "初心者に向いている理由",
-     "p": "蓋碗は構造がシンプルで洗いやすく、蓋を開ければ茶葉が開いていく様子を目で確認できます。抽出時間を自由に調整できるので、お茶ごとに最適な味を探しやすいのも利点です。価格も手ごろで、最初の茶器としてよく勧められます。"
+     "h": "蓋碗の使い方——温める、注ぐ、そして熱さへの対処",
+     "p": "蓋碗の三つの部分には古い象徴があります。蓋は天、受け皿は地、その間の碗は人——だからこそ「三才碗」（三才碗）という別名があります。淹れるときは、まず熱いお湯で蓋碗を温めて捨て、次に茶葉を入れます。碗の容量の約3分の1が目安の量です。お湯を注いで蓋をし、短く蒸らしたら、蓋で表面の泡をすくい取ります。注ぐときは蓋を傾けて小さな隙間を作り、親指と中指で碗の縁を持ち、人差し指で蓋を押さえながら手首を返します——茶の湯だけが流れ出し、茶葉は蓋の後ろに残ります。持つのが熱すぎると感じる場合、原因はたいてい注ぎすぎです。8割ほどまでに控え、それでも熱ければ受け皿ごと持ち上げましょう。縁が少し外側に開いた蓋碗は指先も熱くなりにくく、初心者におすすめの一品です。洗いやすく、茶葉が開く様子も眺められる蓋碗は、最初の一品として最もおすすめの茶器です。"
+    },
+    {
+     "h": "4. 飄逸杯——ボタンひとつでこす器",
+     "p": "飄逸杯は台湾生まれの現代的な抽出器具です。上のチャンバーに茶葉とお湯を入れ、淹れ終わったらボタンを押すと、フィルターを通った茶液が下のカップやサーバーに流れ落ち、茶葉は上に残ります。葉と水を選んだ瞬間に正確に分けられるため淹れ過ぎはほぼなく、ボタンひとつの手軽さはデスクにもキッチンにも向いています。工夫茶の儀式性とティーバッグの妥協の間に位置し、リーフティー初心者に特に人気があります。"
+    },
+    {
+     "h": "5. フレンチプレス——コーヒーの道具でお茶を淹れる",
+     "p": "フレンチプレスはコーヒーのために設計されましたが、お茶にも広く使われています。ガラスのビーカーに茶葉とお湯を入れて置き、細かい金属フィルターのついたプランジャーを押し下げて茶葉を底に押さえます。容量が大きいので、アイスティーやハーブティーを量多く作るのに便利です。注意点はひとつ。押し下げた後も茶葉はお湯に触れ続けて抽出が進むので、淹れ終わったらすぐに別のポットやカップに全部注ぎ分けないと、最後の一杯が苦くなります。"
+    },
+    {
+     "h": "6. 紫砂壺——お茶を記憶する土",
+     "p": "紫砂壺は、中国・宜興の紫砂（紫色の土）で作られた小さな急須です。釉薬をかけないため、土の細かな気孔が淹れるたびに茶の香りを少しずつ吸い込み、使い込んだ壺はその茶の味わいを丸く整えると言われます。吸収する性質ゆえ、一つの壺は一つの茶の系統に専用にするのが原則——烏龍茶用とプーアル茶用は分けます。小さいサイズは繰り返し淹れる茶に向いており、愛好家はお気に入りごとに専用の壺を持っています。"
+    },
+    {
+     "h": "7. 急須と宝瓶——日本緑茶の器",
+     "p": "急須は横手の取っ手がついた日本の片手ポットで、低めの湯で短く淹れる煎茶や玉露のために形作られました。細かい茶葉を受け止める細かな網が注ぎ口に内蔵されているものも多くあります。宝瓶は取っ手のない急須で、手のひらに抱えて注ぎます。熱が手に直接伝わるため湯の温度を感じ取りやすく、上等な玉露を淹れる器として愛されています。"
+    },
+    {
+     "h": "8. 鉄瓶——お茶ではなく、お湯を沸かす鉄の壺",
+     "p": "日本の鉄瓶は、厳密には淹れる道具ではなく、水を沸かすための鋳鉄の壺です。重い鉄は保温性に優れ、鉄瓶で沸かしたお湯はまろやかだという評判が長くあります。内側にホーロー加工をして淹れる用途で売られているものもありますが、加工のない鉄瓶では鉄が茶のタンニンと触れて味わいが変わります。鉄瓶ではお湯を沸かし、淹れるのは別の器で——これが昔からの原則です。"
+    },
+    {
+     "h": "9. 抹茶の道具——茶碗、茶筅、茶杓",
+     "p": "抹茶は浸すのではなく点てるものなので、道具も異なります。粉を広く深い茶碗に入れ、一本の竹を細かく割いて作った茶筅でなめらかな泡を立てます。茶杓は細い竹の匙で粉を量り、小さな篩でダマを防ぎます。茶碗は淹れる器であり、飲む器でもあります。"
+    },
+    {
+     "h": "10. 公道杯と茶杯——分かち合い、香りを楽しむ",
+     "p": "公道杯（公平杯）は、ポットから淹れた茶をまず受け止めて濃さを均一にし、それから杯に注ぎ分けるサーバーです。名前の通り、最初の一杯と最後の一杯が同じ味になるよう、飲む人全員に公平であるための道具です。台湾の工夫茶では、香りを嗅ぐための背の高い聞香杯と、それを注いで飲む小さな茶杯がペアで使われます。杯自体も大切で、小さく薄い杯は香りを集め、白い内側は茶の色を正確に見せてくれます。"
+    },
+    {
+     "h": "11. コールドブリュー（水出し）ボトル——待つことで淹れる",
+     "p": "蓋に茶こしのついたボトルに茶葉と冷水を入れ、冷蔵庫で数時間置けば水出し茶ができます。お湯を使わないため苦みが少なく、甘みと香りが前に出ます。緑茶、烏龍茶、ハーブティーの夏の定番です。淹れる道具というより待つための道具ですが、時間と温度の扱いに独自の作法を持つ、れっきとした一つの方法です。"
+    },
+    {
+     "h": "素材が味を変える——磁器とガラス",
+     "p": "磁器は表面が滑らかで吸収しないため、前の茶の風味が次の一杯に残りません。一つの器で多種のお茶を淹れる初心者にとって最も扱いやすい素材です。ガラスは茶の色や茶葉が開く様子を眺める楽しみがあり、緑茶や花茶によく合いますが、熱を逃がしやすく、茶が冷めやすいのが弱点です。"
+    },
+    {
+     "h": "素材が味を変える——紫砂と鉄",
+     "p": "紫砂は香りを吸収するため、一つの茶の系統に専用にします。鉄の強みは水を沸かすことです。結局、素材にはそれぞれの役割があります。風味を忠実に伝える磁器の中立性、眺める楽しみのガラス、茶とともに育つ紫砂、水を担う鉄。どの茶を、どんな場で飲むかが、素材を決めます。"
+    },
+    {
+     "h": "大きさと形が一杯に与える影響",
+     "p": "小さなポットは葉と水の比率が高く保たれ、香りが凝縮します。工夫茶や何度も短く淹れるスタイルに合った形です。大きなポットは一度にたくさん淹れて、テーブルを囲む人たちで分け合えます。実用面も確認しましょう。注ぎ口のキレのよさや蓋の合い具合は、見た目と同じくらい大切です。杯も同じ考え方で、小さく薄い杯は香りを集め、一口ごとの温度を感じさせてくれます。"
+    },
+    {
+     "h": "最初の茶器の選び方",
+     "p": "まずは磁器の蓋碗か、100〜150mlほどの小さな磁器ポットと、杯二つから始めましょう。中立な素材はどの茶もそのままの姿で見せてくれ、手入れも簡単です。葉と水を正確に分けることを最優先するなら飄逸杯も良い最初の一品。一杯の手軽さが勝つならバスケット型の茶こしです。やがて茶の世界が広がったら、紫砂壺のように一つの茶の系統専用の器を増やしていくのも、この趣味の静かな楽しみの一つです。"
     }
    ],
    "yue": [
     {
-     "h": "蓋碗嘅結構——天、人、地",
-     "p": "蓋碗由碗蓋、碗身同托碟三部分組成。古人將碗蓋比喻做天，托碟比喻做地，中間嘅碗身就係人，所以蓋碗又叫做「三才碗」。碗蓋仲有聚香嘅作用，沖好之後聞下蓋入面凝聚嘅香氣，都係用蓋碗嘅一大樂趣。"
+     "h": "點解沖茶嘅方法有咁多？",
+     "p": "同一款茶葉，用唔同器具沖出嚟嘅味道都唔同。每種工具保溫嘅方式唔同，畀茶葉舒展嘅空間唔同，隔渣嘅方法亦各有各。每個茶文化都發展出最啱自己種茶嘅器具。呢篇會按受歡迎程度，逐一介紹而家人們實際用緊嘅沖茶工具。"
     },
     {
-     "h": "沖泡嘅次序",
-     "p": "先用熱水將蓋碗燙一燙，倒咗啲水之後放入茶葉。注入熱水，冚上碗蓋等一陣，再用碗蓋輕輕刮走表面嘅浮沫就得。投茶量每種茶都唔同，初初試可以放大概蓋碗容量嘅三分之一先。"
+     "h": "1. 水杯同濾茶器——最常見嘅一杯",
+     "p": "全世界最多茶可能都係喺水杯入面沖嘅。將籃式濾茶器掛喺杯入面，放入茶葉，沖好就成個拎起，清洗簡單，一杯嘅份量啱啱好；茶包都係同一個概念嘅延伸。茶葉塞喺細細個嘅球形濾茶器入面唔能夠好好舒展，所以沖散茶最好用可以佔滿成隻杯嘅寬敞籃式濾茶器。對大多數喺屋企或者辦公枱開始飲散茶嘅人嚟講，呢個係佢哋第一件擁有嘅茶具。"
     },
     {
-     "h": "出湯嘅方法——關鍵喺蓋嘅罅隙",
-     "p": "將碗蓋微微傾斜，留一條細罅畀茶湯流出嚟。用一隻手嘅拇指同中指捏住碗身兩邊嘅邊緣，食指輕輕按住蓋頂固定。手腕一傾，茶湯就會流出，茶葉就俾碗蓋擋住留喺碗入面。罅隙開得太大，茶葉會跟住沖出嚟，初學嗰陣開窄啲會穩陣啲。"
+     "h": "2. 茶壺——用嚟分享嘅一壺",
+     "p": "西式茶壺係紅茶文化嘅核心：瓷或者不鏽鋼嘅壺身內置濾網，一次沖幾杯同人分享，有時會套上茶壺保暖套保溫。英式下午茶嘅大茶壺就係經典例子。茶葉喺壺入面自由舒展，味道均勻，需要好多杯茶嗰陣就最啱用。代價係份量大——同功夫茶用一隻細壺沖完又沖、畀一兩個人飲嘅世界完全唔同。"
     },
     {
-     "h": "燙手嗰陣點算",
-     "p": "蓋碗燙到揸唔住，多數係水注得太滿。水注到八分滿就夠；如果都係覺得燙，就連托碟一齊捧起嚟移動。碗口微微向外撇嘅蓋碗，手指掂到嘅邊緣冇咁燙，好啱初學者用。"
+     "h": "3. 蓋碗——中國茶嘅基本器具",
+     "p": "一個蓋、一個碗、一個托：蓋碗係中國茶最基本嘅沖泡器具。將蓋微微傾斜，喺罅隙度倒出茶湯，幾乎咩茶都沖得——烏龍、綠茶、白茶或者紅茶都得。揭開蓋聞吓蓋上面嘅香氣，都係品評一款茶嘅一部分；因為蓋碗唔會為茶加上自己嘅味道，只會如實呈現茶嘅風味，所以佢亦係品評同評審嘅標準器具。蓋碗容易清洗，但初初只好倒八成滿左右——倒到滿瀉嘅蓋碗拎上手會好辣手。"
     },
     {
-     "h": "點解啱初學者",
-     "p": "蓋碗結構簡單，清洗方便，打開蓋就可以親眼睇到茶葉舒展嘅過程。出湯時間可以自由控制，容易幫每種茶搵到最啱嘅味道。價錢又唔貴，所以成日俾人推薦做第一件茶具。"
+     "h": "蓋碗點用——溫杯、注水同熱手點算",
+     "p": "蓋碗三件嘢帶住古老嘅象徵：蓋係天，托碟係地，中間隻碗係人——所以佢仲有個名，叫三才碗（「三才碗」）。沖茶嗰陣，先用熱水溫一溫個蓋碗再倒咗佢，然後落茶葉；大約係碗容量嘅三分之一，係一個唔錯嘅起步份量。注水、冚蓋，浸一陣，再用蓋刮走面頭啲浮泡。出湯嗰陣，將個蓋斜少少留條細縫，用拇指同中指捏住碗邊，食指按實個蓋，手腕一反——茶湯就流出嚟，茶葉就俾個蓋擋住留喺碗入面。如果揸上手覺得太熱，通常係水裝得太滿：裝到八成左右就夠；如果仲係熱，就成個蓋碗連托碟一齊拎起。碗邊微微向外撇嘅蓋碗，指尖冇咁容易燙親，好適合初學者用。蓋碗又容易洗，又可以敞開睇住茶葉慢慢舒展，係最值得推薦嘅第一件茶具。"
+    },
+    {
+     "h": "4. 飄逸杯——撳個掣就隔渣",
+     "p": "飄逸杯係嚟自台灣嘅現代沖茶器具。將茶葉同水放入上層，沖好之後撳一下掣，茶湯就會經過濾網流落下面嘅杯或者公道杯，茶葉留喺上面。因為葉同水可以喺揀定嘅時刻準確分開，幾乎唔會沖過頭，一掣搞掂，喺辦公枱同廚房都咁方便。佢介乎功夫茶嘅儀式感同茶包嘅妥協之間，特別受散茶新手歡迎。"
+    },
+    {
+     "h": "5. 法式壓濾壺——用咖啡工具沖茶",
+     "p": "法式壓濾壺本來係為咖啡而設計，但亦廣泛用嚟沖茶。茶葉同熱水喺玻璃壺入面靜置，然後壓低壓桿——一支連住細密金屬濾網嘅桿——將茶葉壓喺底部。佢容量大，適合大量沖冰茶同花草茶。要留意一點：就算壓咗落去，茶葉仍然浸住茶水繼續釋出味道，所以沖好之後要即刻將茶全部倒去另一個壺或者杯，唔係最後嗰杯就會變苦。"
+    },
+    {
+     "h": "6. 紫砂壺——記得住茶味嘅泥",
+     "p": "紫砂壺係用中國宜興嘅紫砂泥做嘅細茶壺。唔上釉嘅泥有細微嘅氣孔，每沖一次茶就吸收少少茶香；一把用耐咗嘅壺，據講會令佢沖嘅茶味道越嚟越圓潤。同樣嘅吸附性亦即係話，一把壺應該專用於一個茶類——一把沖烏龍，一把沖普洱。佢嘅細小尺寸啱晒反覆沖泡嘅茶，講究嘅茶友會為每款心水茶各備一把。"
+    },
+    {
+     "h": "7. 急須同寶瓶——日本綠茶嘅器具",
+     "p": "急須係日本嘅側柄單手壺，專為煎茶同玉露呢啲用較低水溫短時間沖泡嘅綠茶而設計，好多急須喺壺嘴入面裝有細網，隔住細小嘅茶葉。寶瓶係冇柄嘅急須，捧喺掌心倒茶；因為熱力直接傳到手，可以幫助判斷水溫，所以深受鍾意用嚟沖上等玉露嘅人歡迎。"
+    },
+    {
+     "h": "8. 鐵瓶——燒水嘅鐵壺，唔係沖茶嘅壺",
+     "p": "日本嘅鐵瓶，嚴格嚟講唔係沖茶器具，而係燒水用嘅鑄鐵壺。厚重嘅鐵保溫極佳，鐵壺燒嘅水一向以柔和出名。市面上有內襯琺瑯、可以用嚟沖茶嘅版本，但喺冇內襯嘅鐵瓶入面，鐵會同茶入面嘅單寧接觸，改變味道——經典原則係：用佢燒水，用其他器具沖茶。"
+    },
+    {
+     "h": "9. 抹茶器具——茶碗、茶筅、茶杓",
+     "p": "抹茶唔係沖出嚟，而係打出嚟，所以器具都唔同。將茶粉放入寬而深嘅茶碗，用茶筅——由一整塊竹劈成細齒嘅攪拌器——打出順滑嘅泡沫。茶杓係細長嘅竹勺，用嚟量茶粉；細篩就可以防止結粒。茶碗既係沖茶嘅器具，亦係飲茶嘅杯。"
+    },
+    {
+     "h": "10. 公道杯同茶杯——分茶同聞香",
+     "p": "公道杯先接住由壺倒出嘅茶湯，將濃度勻和之後先分落各個杯——正如佢個名，對每位飲茶嘅人都公平，令第一杯同最後一杯味道一樣。喺台灣功夫茶席上面，高身嘅聞香杯會同倒茶入去飲嘅細品茗杯成對使用。杯本身都好重要：細而薄嘅杯可以聚香，白色嘅內壁可以呈現茶湯真實嘅顏色。"
+    },
+    {
+     "h": "11. 冷泡樽——靠等待嚟沖茶",
+     "p": "喺蓋入面有濾網嘅樽入面放入茶葉同凍水，放入雪櫃幾個鐘，就整到冷泡茶。唔使熱水，苦澀味低，甜味同香氣更突出——係綠茶、烏龍同花草茶夏天嘅熱門選擇。佢與其話係沖茶器具，不如話係一種等待嘅方式，但佢的確係一種有自己時間同溫度處理方法嘅正經沖泡法。"
+    },
+    {
+     "h": "材質改變味道——瓷同玻璃",
+     "p": "瓷嘅表面光滑、唔吸味，所以上一泡茶嘅味道唔會留喺下一杯——對用一件器具沖多種茶嘅新手嚟講，係最寬容嘅材質。玻璃可以畀你欣賞茶湯嘅顏色同茶葉舒展嘅樣子，配綠茶同花茶係一種享受，但佢散熱快，茶好快就凍。"
+    },
+    {
+     "h": "材質改變味道——紫砂同鐵",
+     "p": "紫砂會吸收香氣，所以應該專用於一個茶類；鐵嘅強項係燒水。講到底，每種材質都有自己嘅本份：瓷嘅中立忠實傳遞風味，玻璃帶嚟觀賞嘅樂趣，紫砂同茶一齊成長，鐵就負責水。飲咩茶、喺咩場合，就決定用咩材質。"
+    },
+    {
+     "h": "大細同形狀點樣影響茶湯",
+     "p": "細壺令茶同水嘅比例保持高，香氣濃縮——正係功夫茶同多次短泡啱用嘅形狀。大壺一次可以沖好多，啱一枱人分享。實用細節都要留意：壺嘴出水斷得乾淨、壺蓋啱位，同外觀一樣重要。杯都係同一個道理——細而薄嘅杯聚香，令你感受到每一啖嘅溫度。"
+    },
+    {
+     "h": "點揀第一件茶具",
+     "p": "由一隻瓷蓋碗或者一隻約100–150毫升嘅細瓷壺，加兩隻杯開始。中立嘅材質會如實呈現每款茶，保養又容易。如果準確分開葉同水最重要，飄逸杯係好好嘅首選；如果一杯嘅簡單行先，就揀籃式濾茶器。之後隨住你嘅茶世界越嚟越闊，為某個茶類加一件專用器具，例如一把紫砂壺，係呢個嗜好入面安靜嘅樂趣之一。"
     }
    ],
    "hi": [
     {
-     "h": "तीन भाग — स्वर्ग, मनुष्य, पृथ्वी",
-     "p": "गाइवान के तीन भाग होते हैं: ढक्कन, कटोरा और तश्तरी। पारंपरिक रूप से ढक्कन की तुलना स्वर्ग से, तश्तरी की पृथ्वी से और बीच वाले कटोरे की मनुष्यों से की जाती थी, इसीलिए इसे कभी-कभी 'तीन प्रतिभाओं का कटोरा' भी कहा जाता है। ढक्कन सुगंध को अंदर रोककर भी रखता है, इसलिए चाय बनने के बाद ढक्कन उठाकर उसके भीतरी हिस्से को सूँघना गाइवान उपयोग के छोटे-छोटे आनंदों में से एक है।"
+     "h": "चाय बनाने के इतने सारे तरीके क्यों हैं?",
+     "p": "वही पत्तियाँ अलग-अलग बर्तनों में अलग स्वाद देती हैं। हर उपकरण गर्मी को अलग तरह से रोकता है, पत्तियों को खुलने के लिए अलग जगह देता है, और अपने ढंग से छानता है — इसलिए हर चाय संस्कृति ने वह बर्तन विकसित किया जो उसकी चाय के अनुकूल था। यह मार्गदर्शिका उन बर्तनों से गुज़रती है जिनका लोग आज सचमुच उपयोग करते हैं, लोकप्रियता के क्रम में।"
     },
     {
-     "h": "चाय बनाना, कदम-दर-कदम",
-     "p": "पहले गाइवान को गरम पानी से गरम करें, वह पानी फेंक दें और चाय की पत्तियाँ डालें। ताज़ा पानी डालें, ढक्कन लगाएँ और चाय को थोड़ी देर भीगने दें; फिर ढक्कन के किनारे से सतह पर आया झाग हटा दें। पत्तियों की मात्रा चाय के अनुसार बदलती है, लेकिन गाइवान का लगभग एक-तिहाई भरना शुरुआत के लिए अच्छा रहता है।"
+     "h": "1. मग और टी इन्फ़्यूज़र — सबसे आम कप",
+     "p": "दुनिया में शायद किसी भी चीज़ से ज़्यादा चाय मग में बनती है। मग के अंदर लटकाया गया बास्केट इन्फ़्यूज़र, जिसमें पत्तियाँ भरी जाती हैं और चाय तैयार होने पर बाहर निकाल लिया जाता है, धोने में आसान है और एक कप के लिए बिल्कुल सटीक है; टी बैग उसी विचार का विस्तार है। छोटे बॉल इन्फ़्यूज़र में ठूँसी गई पत्तियाँ ठीक से खुल नहीं पातीं, इसलिए खुली पत्तियों के लिए मग को भर देने वाला विशाल बास्केट बेहतर उपकरण है। घर पर या डेस्क पर खुली पत्तियों की चाय शुरू करने वाले ज़्यादातर लोगों के पास यह पहला टीवेयर होता है।"
     },
     {
-     "h": "उँड़ेलना — ढक्कन का अंतर ही कुंजी है",
-     "p": "ढक्कन को हल्का सा तिरछा करें ताकि चाय बहने के लिए एक छोटा सा अंतर खुल जाए। कटोरे के किनारे को अँगूठे और मध्यमा उँगली के बीच पकड़ें, और ढक्कन को जगह पर रखने के लिए तर्जनी उँगली से उसके ऊपर हल्का दबाव दें। कलाई को झुकाएँ तो केवल तरल बाहर आएगा, जबकि ढक्कन पत्तियों को पीछे रोके रखेगा। अंतर ज़्यादा चौड़ा हो तो पत्तियाँ भी निकल जाती हैं, इसलिए शुरुआत में इसे संकरा रखें।"
+     "h": "2. टीपॉट — साझा करने के लिए एक बर्तन",
+     "p": "पश्चिमी टीपॉट काली चाय की संस्कृति का केंद्र है: चीनी मिट्टी या स्टील का बना बर्तन, जिसमें छलनी अंदर ही लगी होती है, एक साथ कई कप बनाता है जिन्हें साझा किया जाता है, कभी-कभी गर्म रखने के लिए टी कोज़ी के नीचे। अंग्रेज़ी अपराह्न चाय के बड़े बर्तन इसका क्लासिक उदाहरण हैं। पत्तियाँ बर्तन में स्वतंत्र रूप से तैरती हैं, इसलिए स्वाद समान रूप से निकलता है, और जब कई कप चाहिए हों तो यह चमकता है। समझौता मात्रा का है — यह गोंगफ़ू ब्रूइंग से बिल्कुल अलग दुनिया है, जहाँ एक या दो लोगों के लिए एक छोटे बर्तन को बार-बार भिगोया जाता है।"
     },
     {
-     "h": "जब यह ज़्यादा गरम लगे",
-     "p": "अगर गाइवान पकड़ने में ज़्यादा गरम लगे, तो आमतौर पर आपने उसे ज़्यादा भर दिया होता है। इसे केवल दस में से आठ हिस्से तक ही भरें, और फिर भी गरम लगे तो तश्तरी से उठाकर इधर-उधर करें। ऐसा गाइवान जिसका किनारा हल्का सा बाहर की ओर फैला हो, वह उँगलियों के स्पर्श वाली जगह पर ठंडा रहता है, जिससे यह शुरुआती लोगों के लिए एक अच्छा विकल्प बनता है।"
+     "h": "3. गाइवान — चीनी चाय का मूल बर्तन",
+     "p": "एक ढक्कन, एक कटोरा और एक तश्तरी: गाइवान चीनी चाय का सबसे मूल ब्रूअर है। ढक्कन को तिरछा करके खाली जगह से डालें, और यह लगभग कुछ भी बना सकता है — ऊलोंग, हरी, सफ़ेद या काली चाय। ढक्कन उठाकर उस पर जमी खुशबू सूँघना चाय को परखने का हिस्सा है, और क्योंकि गाइवान चाय के स्वाद को बिना कुछ जोड़े दिखाता है, यह चखने और मूल्यांकन के लिए मानक बर्तन भी है। इसे धोना आसान है, लेकिन शुरुआत में इसे केवल लगभग 80 प्रतिशत तक भरें — लबालब भरा गाइवान पकड़ने में गर्म लगता है।"
     },
     {
-     "h": "यह शुरुआती लोगों के लिए क्यों उपयुक्त है",
-     "p": "गाइवान धोने में आसान है, और ढक्कन खोल सकने के कारण आप चाय बनते समय पत्तियों को खुलते हुए देख सकते हैं। भिगोने का समय आप स्वतंत्र रूप से नियंत्रित करते हैं, जिससे हर चाय का सबसे अच्छा स्वाद बिंदु खोजना आसान हो जाता है। यह सस्ता भी है, इसीलिए इसे अक्सर चाय के बर्तनों की पहली खरीद के रूप में सुझाया जाता है।"
+     "h": "गाइवान का उपयोग — गर्म करना, डालना और गर्मी से निपटना",
+     "p": "गाइवान के तीनों हिस्सों में एक पुराना प्रतीक छिपा है: ढक्कन स्वर्ग है, तश्तरी पृथ्वी है, और बीच का कटोरा मनुष्य — इसीलिए इसका एक और नाम है, तीन-शक्तियों का कटोरा (三才碗)। चाय बनाने के लिए पहले गाइवान को गर्म पानी से गर्म करके वह पानी फेंक दें, फिर पत्तियाँ डालें; कटोरे की क्षमता का लगभग एक-तिहाई हिस्सा शुरुआत के लिए अच्छी मात्रा है। पानी डालें, ढक दें, थोड़ी देर भीगने दें, और ढक्कन से सतह पर आया झाग हटा दें। परोसते समय ढक्कन को झुकाकर एक छोटी सी दरार खोलें, कटोरे के किनारे को अँगूठे और मध्यमा उँगली के बीच पकड़ें और तर्जनी से ढक्कन को दबाए रखें, फिर कलाई मोड़ें — चाय बाहर बहती है और पत्तियाँ ढक्कन के पीछे रह जाती हैं। अगर पकड़ने में बहुत गर्म लगे, तो इसका कारण आमतौर पर ज़रूरत से ज़्यादा भरना होता है: केवल लगभग 80 प्रतिशत तक ही भरें, और फिर भी गर्म लगे तो पूरे गाइवान को उसकी तश्तरी से उठाएँ। जिस गाइवान का किनारा हल्का सा बाहर की ओर फैला हो, वह उँगलियों पर भी ठंडा रहता है, इसलिए वह शुरुआती लोगों के लिए अच्छा रहता है। धोने में आसान और पत्तियों को खुलते हुए देखने की सुविधा देने वाला गाइवान, पहली चाय-वस्तु के रूप में सबसे ज़्यादा अनुशंसित है।"
+    },
+    {
+     "h": "4. प्याओ यी बेई — बटन दबाते ही छनाई",
+     "p": "प्याओ यी बेई (飄逸杯) ताइवान का एक आधुनिक ब्रूअर है। पत्तियाँ और पानी ऊपरी कक्ष में जाते हैं; जब चाय तैयार हो जाए, तो बटन दबाने से चाय फ़िल्टर से होकर नीचे के कप या सर्वर में उतर जाती है, और पत्तियाँ पीछे रह जाती हैं। क्योंकि पत्ती और पानी ठीक चुने हुए क्षण पर अलग हो जाते हैं, ज़रूरत से ज़्यादा भिगोना लगभग असंभव है, और एक-बटन की दिनचर्या डेस्क पर भी उतनी ही सुविधाजनक है जितनी रसोई में। गोंगफ़ू चाय की रस्म और टी बैग के समझौते के बीच स्थित, यह खुली पत्तियों के शुरुआती लोगों में विशेष रूप से लोकप्रिय है।"
+    },
+    {
+     "h": "5. फ़्रेंच प्रेस — कॉफ़ी का उपकरण जो चाय बनाता है",
+     "p": "फ़्रेंच प्रेस कॉफ़ी के लिए डिज़ाइन किया गया था, लेकिन चाय के लिए व्यापक रूप से उपयोग होता है। पत्तियाँ और गर्म पानी काँच के बीकर में रहते हैं, फिर प्लंजर — बारीक धातु के फ़िल्टर वाली एक छड़ — को दबाकर पत्तियों को तल पर दबा दिया जाता है। इसकी बड़ी क्षमता इसे मात्रा में आइस्ड टी और हर्बल चाय के लिए उपयोगी बनाती है। एक सावधानी: दबाए जाने के बाद भी पत्तियाँ पानी के संपर्क में रहती हैं और अर्क निकालती रहती हैं, इसलिए बनते ही सब कुछ किसी दूसरे बर्तन या कपों में डाल दें, वरना आखिरी कप कड़वा हो जाता है।"
+    },
+    {
+     "h": "6. ज़िशा पॉट — मिट्टी जो चाय को याद रखती है",
+     "p": "ज़िशा पॉट चीन के यिशिंग की बैंगनी मिट्टी (紫砂) से बना एक छोटा टीपॉट है। बिना ग्लेज़ के छोड़ी गई मिट्टी के बारीक छिद्र हर बार बनाने पर चाय की खुशबू का थोड़ा-सा हिस्सा सोख लेते हैं, और कहा जाता है कि अच्छी तरह उपयोग किया गया बर्तन समय के साथ अपनी चाय के स्वाद को गोल बना देता है। वही सोखने की क्षमता का मतलब है कि एक बर्तन एक ही परिवार की चाय के लिए समर्पित होना चाहिए — एक में ऊलोंग, दूसरे में पुएर। उनका छोटा आकार उन चायों के अनुकूल है जिन्हें कई बार भिगोया जाता है, और समर्पित पीने वाले हर पसंदीदा चाय के लिए अलग बर्तन रखते हैं।"
+    },
+    {
+     "h": "7. क्यूसु और होहिन — जापानी हरी चाय के बर्तन",
+     "p": "क्यूसु (急須) एक जापानी एक-हाथ वाला बर्तन है जिसके किनारे हैंडल होता है, जो सेंचा और ग्योकुरो के आकार के अनुसार बना है — हरी चायें जो ठंडे पानी में संक्षेप में बनाई जाती हैं — और कई में टोंटी में बारीक जाली बनी होती है जो छोटी पत्तियों को पकड़ती है। होहिन (宝瓶) बिना हैंडल का क्यूसु है, जिसे हथेली में संभालकर डाला जाता है; क्योंकि गर्मी सीधे हाथ तक पहुँचती है, यह पानी के तापमान का अंदाज़ा लगाने में मदद करता है, और बढ़िया ग्योकुरो बनाने के लिए पसंद किया जाता है।"
+    },
+    {
+     "h": "8. तेत्सुबिन — पानी के लिए लोहे की केतली, चाय के लिए नहीं",
+     "p": "जापान का तेत्सुबिन (鉄瓶) सख्ती से कहें तो ब्रूअर बिल्कुल नहीं है, बल्कि पानी उबालने के लिए ढलवाँ लोहे की केतली है। इसका भारी लोहा गर्मी को बेहतरीन ढंग से रोकता है, और लोहे की केतली के पानी की कोमलता के लिए लंबे समय से प्रतिष्ठा है। इनैमल-लाइन वाले संस्करण बनाने के लिए बेचे जाते हैं, लेकिन बिना लाइन वाले तेत्सुबिन में लोहा चाय के टैनिन से मिलता है और स्वाद बदल देता है — क्लासिक नियम यह है कि इसमें पानी उबालें, और चाय किसी और चीज़ में बनाएँ।"
+    },
+    {
+     "h": "9. माचा वेयर — चावान, चासेन, चाशाकु",
+     "p": "माचा को भिगोया नहीं जाता बल्कि फेंटा जाता है, इसलिए इसके उपकरण अलग हैं। पाउडर एक चौड़े, गहरे चावान (चाय के कटोरे) में जाता है, और चासेन — बाँस के एक ही टुकड़े से तराशा गया व्हिस्क, जिसे बारीक काँटों में बाँटा गया है — इसे चिकनी झाग में फेंटता है। चाशाकु, एक पतला बाँस का स्कूप, पाउडर को मापता है, और एक छोटी छलनी गांठों को बाहर रखती है। कटोरा बनाने का बर्तन भी है और पीने का कप भी।"
+    },
+    {
+     "h": "10. फ़ेयरनेस पिचर और कप — साझा करना और सूँघना",
+     "p": "गोंग दाओ बेई, या फ़ेयरनेस पिचर, बर्तन से बनी चाय को पहले प्राप्त करता है, और कपों में डालने से पहले उसकी ताकत को समान कर देता है — हर पीने वाले के प्रति निष्पक्ष, जैसा कि नाम वादा करता है, ताकि पहला कप और आखिरी कप एक जैसा स्वाद दें। ताइवानी गोंगफ़ू सेवा में, सूँघने के लिए एक लंबा अरोमा कप उस छोटे पीने के कप के साथ जोड़ा जाता है जिसमें इसे डाला जाता है। कप स्वयं भी मायने रखते हैं: छोटे, पतले कप खुशबू इकट्ठा करते हैं, और सफ़ेद अंदरूनी हिस्सा चाय के पानी का असली रंग दिखाता है।"
+    },
+    {
+     "h": "11. कोल्ड-ब्रू बोतल — इंतज़ार करके बनाना",
+     "p": "ढक्कन में छलनी वाली बोतल, जिसमें पत्तियाँ और ठंडा पानी भरकर कुछ घंटों के लिए फ्रिज में रख दिया जाए, कोल्ड-ब्रू चाय बनाती है। गर्म पानी शामिल न होने से कड़वाहट कम रहती है और मिठास व खुशबू आगे आती है — हरी चाय, ऊलोंग और हर्बल के लिए गर्मियों की पसंदीदा। यह ब्रूअर कम और इंतज़ार का तरीका ज़्यादा है, लेकिन यह समय और तापमान के अपने संचालन के साथ एक वास्तविक विधि है।"
+    },
+    {
+     "h": "सामग्री स्वाद बदलती है — चीनी मिट्टी और काँच",
+     "p": "चीनी मिट्टी की सतह चिकनी और गैर-अवशोषक होती है, इसलिए पिछली चाय का कुछ भी अगले कप में नहीं रहता — एक ही बर्तन में कई तरह की चाय बनाने वाले शुरुआती के लिए सबसे क्षमाशील सामग्री। काँच आपको चाय के पानी का रंग और पत्तियों को खुलते हुए देखने देता है, हरी चायों और फूलों वाली चायों के साथ एक आनंद, लेकिन यह गर्मी जल्दी खो देता है और चाय तेज़ी से ठंडी हो जाती है।"
+    },
+    {
+     "h": "सामग्री स्वाद बदलती है — ज़िशा मिट्टी और लोहा",
+     "p": "ज़िशा मिट्टी खुशबू सोखती है और इसलिए चाय के एक ही परिवार से संबंधित है; लोहे की ताकत पानी उबालना है। अंत में, हर सामग्री का अपना काम है: चीनी मिट्टी की तटस्थता स्वाद को वफ़ादारी से ले जाती है, काँच देखने का आनंद देता है, ज़िशा अपनी चाय के साथ बढ़ती है, और लोहा पानी की ज़िम्मेदारी लेता है। कौन सी चाय, किस माहौल में, यही सामग्री तय करती है।"
+    },
+    {
+     "h": "आकार और आकृति कप को कैसे प्रभावित करते हैं",
+     "p": "छोटा बर्तन पत्ती-पानी अनुपात को ऊँचा रखता है, खुशबू को केंद्रित करता है — गोंगफ़ू ब्रूइंग और कई छोटी भिगोइयों के लिए सही आकृति। बड़ा बर्तन पीने वालों की मेज़ के लिए एक बार में उदार मात्रा बनाता है। व्यावहारिक विवरण भी जाँचें: धार को साफ़ काटने वाली टोंटी और अच्छी तरह फिट होने वाला ढक्कन दिखावे जितना ही मायने रखता है। कप भी वही तर्क अपनाते हैं — छोटे, पतले कप खुशबू इकट्ठा करते हैं और हर घूँट के तापमान को महसूस करने देते हैं।"
+    },
+    {
+     "h": "अपना पहला टीवेयर चुनना",
+     "p": "लगभग 100–150 ml के चीनी मिट्टी के गाइवान या छोटे चीनी मिट्टी के बर्तन और दो कपों से शुरुआत करें। तटस्थ सामग्री हर चाय को वैसा ही दिखाती है जैसी वह है, और देखभाल आसान है। अगर पत्ती और पानी को ठीक-ठीक अलग करना सबसे ज़्यादा मायने रखता है, तो प्याओ यी बेई एक बढ़िया पहला विकल्प है; अगर एक-कप की सरलता जीतती है, तो बास्केट इन्फ़्यूज़र बनाएँ। बाद में, जैसे-जैसे आपकी चाय की दुनिया फैलती है, चाय के एक परिवार के लिए ज़िशा पॉट जैसा समर्पित बर्तन जोड़ना इस शौक के शांत आनंदों में से एक है।"
     }
    ],
    "th": [
     {
-     "h": "สามชิ้นส่วน — ฟ้า คน ดิน",
-     "p": "ไก้หว่านประกอบด้วยสามชิ้น คือ ฝา ชาม และจานรอง ตามธรรมเนียม ฝาเปรียบเหมือนฟ้า จานรองเปรียบเหมือนดิน และชามที่อยู่ตรงกลางเปรียบเหมือนคน จึงมีชื่อเรียกอีกอย่างว่า 'ชามสามประสาน' ฝายังช่วยกักกลิ่นหอมไว้ด้วย หลังชงเสร็จ การยกฝาขึ้นมาดมกลิ่นด้านในของฝาจึงเป็นความเพลิดเพลินเล็ก ๆ อย่างหนึ่งของการใช้ไก้หว่าน"
+     "h": "ทำไมวิธีชงชาถึงมีมากมายขนาดนี้",
+     "p": "ใบชาเดียวกันก็ให้รสชาติต่างกันในภาชนะที่ต่างกัน อุปกรณ์แต่ละชิ้นเก็บความร้อนได้ต่างกัน ให้พื้นที่ใบชาคลี่ตัวต่างกัน และกรองในแบบของตัวเอง — วัฒนธรรมชาแต่ละแห่งจึงพัฒนาภาชนะที่เหมาะกับชาของตนขึ้นมา คู่มือนี้จะพาไปดูอุปกรณ์ชงชาที่ผู้คนใช้กันจริงในปัจจุบัน เรียงตามลำดับความนิยม"
     },
     {
-     "h": "วิธีชงทีละขั้นตอน",
-     "p": "ขั้นแรก อุ่นไก้หว่านด้วยน้ำร้อนก่อน แล้วเทน้ำนั้นทิ้ง จากนั้นใส่ใบชาลงไป รินน้ำใหม่ลงไป ปิดฝา และแช่ชาทิ้งไว้ครู่หนึ่ง แล้วใช้ขอบฝาปาดฟองบนผิวน้ำออก ปริมาณใบชาขึ้นอยู่กับชนิดของชา แต่ใส่ประมาณหนึ่งในสามของไก้หว่านก็เป็นจุดเริ่มต้นที่ดี"
+     "h": "1. มักและที่กรองชา — ถ้วยที่พบได้บ่อยที่สุด",
+     "p": "ชาส่วนใหญ่น่าจะถูกชงในมักมากกว่าภาชนะอื่นใด ที่กรองชาแบบตะกร้าที่แขวนไว้ในมัก ใส่ใบชาลงไปแล้วยกออกเมื่อชงเสร็จ ล้างง่ายและพอดีสำหรับชาหนึ่งถ้วยพอดี ส่วนถุงชาก็เป็นส่วนขยายของแนวคิดเดียวกัน ใบชาที่ยัดอยู่ในที่กรองแบบลูกบอลเล็ก ๆ จะคลี่ตัวได้ไม่เต็มที่ ดังนั้นสำหรับชาใบหลวม ๆ ตะกร้ากว้าง ๆ ที่เต็มมักจึงเป็นเครื่องมือที่ดีกว่า สำหรับคนส่วนใหญ่ที่เริ่มชงชาใบหลวมที่บ้านหรือที่โต๊ะทำงาน นี่คืออุปกรณ์ชงชาชิ้นแรกที่พวกเขามี"
     },
     {
-     "h": "การริน — ช่องว่างของฝาคือหัวใจสำคัญ",
-     "p": "เอียงฝาเล็กน้อยให้เกิดช่องเล็ก ๆ ให้น้ำชาไหลผ่าน จับขอบชามไว้ระหว่างนิ้วโป้งกับนิ้วกลาง แล้วใช้นิ้วชี้กดด้านบนของฝาเบา ๆ ให้อยู่กับที่ พลิกข้อมือลง น้ำชาจะไหลออกมาอย่างเดียว ส่วนฝาจะกันใบชาไว้ ถ้าช่องกว้างเกินไป ใบชาจะหลุดออกมาด้วย ตอนแรกจึงควรเปิดช่องให้แคบไว้ก่อน"
+     "h": "2. กาน้ำชา — หม้อสำหรับแบ่งกันดื่ม",
+     "p": "กาน้ำชาแบบตะวันตกคือหัวใจของวัฒนธรรมชาดำ ตัวกาทำจากพอร์ซเลนหรือเหล็กกล้าไร้สนิมพร้อมที่กรองในตัว ชงได้หลายถ้วยในครั้งเดียวเพื่อแบ่งกันดื่ม บางครั้งคลุมด้วยที่ครอบกากันความร้อนเพื่อให้อุ่นอยู่เสมอ กาใบใหญ่ของอาฟเตอร์นูนทีแบบอังกฤษคือตัวอย่างคลาสสิก ใบชาลอยได้อย่างอิสระในกา รสชาติจึงออกมาสม่ำเสมอ และโดดเด่นเมื่อต้องการชาหลายถ้วย ข้อแลกเปลี่ยนคือปริมาณ — เป็นโลกที่ต่างจากการชงแบบกงฟู่ ที่ซึ่งกาขนาดเล็กหนึ่งใบถูกชงซ้ำหลายครั้งสำหรับคนหนึ่งหรือสองคน"
     },
     {
-     "h": "เมื่อร้อนมือจนจับไม่ไหว",
-     "p": "ถ้าไก้หว่านร้อนจนจับไม่ไหว สาเหตุมักมาจากการเติมน้ำเต็มเกินไป ให้เติมเพียงประมาณแปดในสิบส่วน และถ้ายังร้อนอยู่ ให้ยกและเคลื่อนย้ายโดยจับที่จานรองแทน ไก้หว่านที่ขอบปากบานออกเล็กน้อยจะเย็นกว่าบริเวณที่นิ้วสัมผัส จึงเป็นตัวเลือกที่เป็นมิตรกับผู้เริ่มต้น"
+     "h": "3. ไก้หว่าน — ภาชนะพื้นฐานของชาจีน",
+     "p": "ฝา ชาม และจานรอง ไก้หว่านคืออุปกรณ์ชงชาพื้นฐานที่สุดในชาจีน เพียงเอียงฝาแล้วรินผ่านช่องว่าง ก็สามารถชงได้แทบทุกอย่าง — อู่หลง ชาเขียว ชาขาว หรือชาดำ การยกฝาขึ้นดมกลิ่นหอมที่ติดอยู่บนฝาเป็นส่วนหนึ่งของการตัดสินคุณภาพชา และเพราะไก้หว่านแสดงรสชาติของชาโดยไม่เพิ่มอะไรของตัวเองเข้าไป จึงเป็นภาชนะมาตรฐานสำหรับการชิมและประเมินด้วย ล้างง่าย แต่ตอนแรกให้เติมน้ำเพียงประมาณ 80 เปอร์เซ็นต์เท่านั้น — ไก้หว่านที่เต็มปริ่มจะร้อนมือเวลาถือ"
     },
     {
-     "h": "ทำไมจึงเหมาะกับผู้เริ่มต้น",
-     "p": "ไก้หว่านล้างทำความสะอาดง่าย และเพราะเปิดฝาได้ จึงมองเห็นใบชาค่อย ๆ คลี่ตัวขณะชงได้ คุณควบคุมเวลาแช่ได้อย่างอิสระ ทำให้หาจุดที่พอดีที่สุดของชาแต่ละชนิดได้ง่าย อีกทั้งยังมีราคาไม่แพง นี่จึงเป็นเหตุผลที่ไก้หว่านมักถูกแนะนำให้เป็นอุปกรณ์ชงชาชิ้นแรก"
+     "h": "วิธีใช้ไก้หว่าน — การอุ่น การริน และการรับมือกับความร้อน",
+     "p": "ชิ้นส่วนทั้งสามของไก้หว่านมีสัญลักษณ์โบราณอยู่ ฝาคือสวรรค์ จานรองคือพื้นดิน และชามที่อยู่ตรงกลางคือมนุษย์ — จึงมีอีกชื่อหนึ่งว่า ชามสามพลัง (三才碗) วิธีชงคือ อุ่นไก้หว่านด้วยน้ำร้อนก่อนแล้วเททิ้ง จากนั้นใส่ใบชา ประมาณหนึ่งในสามของความจุของชามเป็นปริมาณเริ่มต้นที่เหมาะสม รินน้ำ ปิดฝา แช่ไว้สักครู่ แล้วใช้ฝากวาดฟองบนผิวน้ำออก เวลาริน ให้เอียงฝาเปิดช่องเล็ก ๆ จับขอบชามด้วยนิ้วโป้งและนิ้วกลาง ใช้นิ้วชี้กดฝาไว้ แล้วพลิกข้อมือ — น้ำชาจะไหลออก ส่วนใบชาจะค้างอยู่หลังฝา หากถือแล้วรู้สึกร้อนเกินไป สาเหตุมักมาจากการเติมน้ำมากเกินไป ให้เติมเพียงประมาณ 80 เปอร์เซ็นต์ และถ้ายังร้อนอยู่ ให้ยกไก้หว่านทั้งใบขึ้นมาพร้อมจานรอง ไก้หว่านที่ขอบบานออกเล็กน้อยจะร้อนน้อยกว่าที่ปลายนิ้ว จึงเหมาะเป็นชิ้นแรกสำหรับผู้เริ่มต้น ล้างง่ายและเปิดดูใบชาคลี่ตัวได้ ไก้หว่านจึงเป็นภาชนะชิ้นแรกที่แนะนำมากที่สุด"
+    },
+    {
+     "h": "4. เปียวอี้เปย์ — กรองได้เพียงกดปุ่ม",
+     "p": "เปียวอี้เปย์ (飄逸杯) เป็นอุปกรณ์ชงชาสมัยใหม่จากไต้หวัน ใบชาและน้ำใส่ในห้องชงด้านบน เมื่อชงเสร็จ เพียงกดปุ่ม น้ำชาก็จะไหลผ่านตัวกรองลงสู่ถ้วยหรือเหยือกเสิร์ฟด้านล่าง โดยทิ้งใบชาไว้ข้างบน เพราะใบชาและน้ำแยกจากกันในจังหวะที่เลือกไว้พอดี การแช่นานเกินไปจึงแทบเป็นไปไม่ได้ และขั้นตอนแบบปุ่มเดียวยังเหมาะกับทั้งโต๊ะทำงานและห้องครัว อยู่ระหว่างพิธีการของชากงฟู่กับการประนีประนอมของถุงชา จึงเป็นที่นิยมเป็นพิเศษในหมู่ผู้เริ่มต้นชงชาใบหลวม"
+    },
+    {
+     "h": "5. เฟรนช์เพรส — เครื่องมือกาแฟที่ชงชาได้",
+     "p": "เฟรนช์เพรสถูกออกแบบมาสำหรับกาแฟ แต่ถูกใช้ชงชาอย่างแพร่หลาย ใบชาและน้ำร้อนพักอยู่ในโถแก้ว จากนั้นจึงกดลูกสูบ — ก้านที่มีตัวกรองโลหะละเอียด — ลงไปเพื่อตรึงใบชาไว้ที่ก้นโถ ความจุขนาดใหญ่ทำให้เหมาะกับการชงชาเย็นและชาสมุนไพรในปริมาณมาก ข้อควรระวังอย่างหนึ่งคือ แม้กดลงไปแล้ว ใบชายังคงสัมผัสกับน้ำและสกัดรสชาติต่อไป ดังนั้นเมื่อชงเสร็จให้รินทั้งหมดลงในกาหรือถ้วยอื่นทันที มิฉะนั้นถ้วยสุดท้ายจะขม"
+    },
+    {
+     "h": "6. กาจื่อซา — ดินที่จดจำชา",
+     "p": "กาจื่อซาเป็นกาน้ำชาขนาดเล็กที่ทำจากดินสีม่วง (紫砂) ของอี้ซิง ประเทศจีน ดินที่ไม่เคลือบมีรูพรุนละเอียดที่ซึมซับกลิ่นหอมของชาไว้เล็กน้อยในทุกครั้งที่ชง และกาที่ใช้มาอย่างดีว่ากันว่าจะทำให้รสชาติของชานุ่มนวลกลมกล่อมขึ้นเมื่อเวลาผ่านไป ความสามารถในการดูดซับเดียวกันนี้หมายความว่ากาหนึ่งใบควรอุทิศให้กับชาตระกูลเดียว — อู่หลงในใบหนึ่ง ผู่เอ๋อร์ในอีกใบหนึ่ง ขนาดที่เล็กเหมาะกับชาที่ชงซ้ำหลายครั้ง และผู้ดื่มที่ทุ่มเทจะเก็บกาแยกไว้สำหรับชาโปรดแต่ละชนิด"
+    },
+    {
+     "h": "7. คิวสุและโฮฮิน — ภาชนะสำหรับชาเขียวญี่ปุ่น",
+     "p": "คิวสุ (急須) เป็นกาญี่ปุ่นแบบมือเดียวที่มีหูจับด้านข้าง ออกแบบมาตามเซนฉะและเกียวคุโระ — ชาเขียวที่ชงในน้ำเย็นกว่าในเวลาสั้น ๆ — และหลายใบมีตะแกรงละเอียดในตัวที่พวยกาเพื่อดักใบชาเล็ก ๆ โฮฮิน (宝瓶) คือคิวสุที่ไม่มีหูจับ อุ้มไว้ในฝ่ามือเพื่อริน เพราะความร้อนส่งถึงมือโดยตรง จึงช่วยกะอุณหภูมิน้ำได้ และเป็นที่รักสำหรับการชงเกียวคุโระชั้นดี"
+    },
+    {
+     "h": "8. เท็ตสึบิน — กาต้มน้ำเหล็กสำหรับน้ำ ไม่ใช่สำหรับชา",
+     "p": "เท็ตสึบิน (鉄瓶) ของญี่ปุ่น พูดอย่างเคร่งครัด ไม่ใช่อุปกรณ์ชงชาเลย แต่เป็นกาต้มน้ำเหล็กหล่อสำหรับต้มน้ำ เหล็กหนักของมันเก็บความร้อนได้อย่างยอดเยี่ยม และน้ำจากกาต้มเหล็กมีชื่อเสียงมายาวนานเรื่องความนุ่มนวล รุ่นที่เคลือบอีนาเมลด้านในมีขายสำหรับชงชา แต่ในเท็ตสึบินที่ไม่เคลือบ เหล็กจะสัมผัสกับแทนนินของชาและเปลี่ยนรสชาติ — กฎคลาสสิกคือต้มน้ำในมัน และชงชาในภาชนะอื่น"
+    },
+    {
+     "h": "9. อุปกรณ์มัทฉะ — ชาวัน ชาเซ็น ชาชากุ",
+     "p": "มัทฉะไม่ได้แช่แต่ตีให้เป็นฟอง อุปกรณ์จึงแตกต่างออกไป ผงชาใส่ลงในชาวัน (ถ้วยชา) ที่กว้างและลึก และชาเซ็น — ที่ตีชาที่แกะสลักจากไม้ไผ่ชิ้นเดียวแยกเป็นซี่ละเอียด — จะตีให้เป็นฟองเนียน ชาชากุ คือทัพพีไม้ไผ่เรียวสำหรับตวงผงชา และตะแกรงเล็ก ๆ ช่วยไม่ให้จับตัวเป็นก้อน ถ้วยใบนี้เป็นทั้งภาชนะชงและถ้วยดื่มในใบเดียว"
+    },
+    {
+     "h": "10. เหยือกแบ่งชาและถ้วย — การแบ่งปันและการดมกลิ่น",
+     "p": "กงเต้าเปย์ หรือเหยือกแบ่งชา รับน้ำชาที่ชงแล้วจากกาเป็นอันดับแรก ปรับความเข้มให้เท่ากันก่อนรินลงถ้วย — ยุติธรรมต่อผู้ดื่มทุกคน สมดังชื่อที่สัญญาไว้ เพื่อให้ถ้วยแรกและถ้วยสุดท้ายมีรสชาติเหมือนกัน ในการเสิร์ฟแบบกงฟู่ของไต้หวัน ถ้วยดมกลิ่นทรงสูงสำหรับดมกลิ่นจะจับคู่กับถ้วยดื่มขนาดเล็กที่รินชาลงไป ตัวถ้วยเองก็สำคัญเช่นกัน ถ้วยเล็กและบางรวบรวมกลิ่นหอมได้ดี และภายในสีขาวแสดงสีที่แท้จริงของน้ำชา"
+    },
+    {
+     "h": "11. ขวดโคลด์บรูว์ — ชงด้วยการรอ",
+     "p": "ขวดที่มีที่กรองอยู่ในฝา ใส่ใบชาและน้ำเย็น แล้วทิ้งไว้ในตู้เย็นสองสามชั่วโมง จะได้ชาโคลด์บรูว์ เมื่อไม่มีน้ำร้อนเข้ามาเกี่ยวข้อง ความขมฝาดจะต่ำและความหวานกับกลิ่นหอมจะโดดเด่นขึ้นมา — เป็นที่ชื่นชอบในฤดูร้อนสำหรับชาเขียว อู่หลง และชาสมุนไพร มันเป็นวิธีรอคอยมากกว่าจะเป็นอุปกรณ์ชงชา แต่ก็เป็นวิธีที่แท้จริงซึ่งมีการจัดการเวลาและอุณหภูมิในแบบของตัวเอง"
+    },
+    {
+     "h": "วัสดุเปลี่ยนรสชาติ — พอร์ซเลนและแก้ว",
+     "p": "พอร์ซเลนมีพื้นผิวเรียบและไม่ดูดซับ ดังนั้นชาถ้วยก่อนหน้าจะไม่ทิ้งอะไรไว้ในถ้วยถัดไป — เป็นวัสดุที่ให้อภัยมากที่สุดสำหรับผู้เริ่มต้นที่ชงชาหลายชนิดในภาชนะใบเดียว แก้วให้คุณชมสีของน้ำชาและใบชาที่คลี่ตัวได้ เป็นความเพลิดเพลินกับชาเขียวและชาดอกไม้ แต่แก้วสูญเสียความร้อนเร็วและชาจะเย็นลงอย่างรวดเร็ว"
+    },
+    {
+     "h": "วัสดุเปลี่ยนรสชาติ — ดินจื่อซาและเหล็ก",
+     "p": "ดินจื่อซาดูดซับกลิ่นหอม จึงควรเป็นของชาตระกูลเดียว ส่วนจุดแข็งของเหล็กคือการต้มน้ำ ท้ายที่สุด วัสดุแต่ละชนิดมีงานของตัวเอง ความเป็นกลางของพอร์ซเลนถ่ายทอดรสชาติอย่างซื่อตรง แก้วให้ความเพลิดเพลินในการชม ดินจื่อซาเติบโตไปพร้อมกับชาของมัน และเหล็กรับหน้าที่ดูแลน้ำ ชาชนิดใด ในบรรยากาศแบบใด คือสิ่งที่ตัดสินวัสดุ"
+    },
+    {
+     "h": "ขนาดและรูปทรงส่งผลต่อถ้วยชาอย่างไร",
+     "p": "กาขนาดเล็กรักษาอัตราส่วนใบชาต่อน้ำให้สูง ทำให้กลิ่นหอมเข้มข้น — เป็นรูปทรงที่เหมาะกับการชงแบบกงฟู่และการชงสั้น ๆ หลายครั้ง กาขนาดใหญ่ชงได้ปริมาณมากในครั้งเดียวสำหรับโต๊ะที่เต็มไปด้วยผู้ดื่ม ตรวจสอบรายละเอียดที่ใช้งานจริงด้วย พวยกาที่ตัดสายน้ำได้สะอาดและฝาที่พอดีสนิทสำคัญไม่แพ้รูปลักษณ์ ถ้วยก็ใช้ตรรกะเดียวกัน — ถ้วยเล็กและบางรวบรวมกลิ่นหอมและให้คุณสัมผัสอุณหภูมิของแต่ละจิบได้"
+    },
+    {
+     "h": "การเลือกอุปกรณ์ชงชาชิ้นแรกของคุณ",
+     "p": "เริ่มด้วยไก้หว่านพอร์ซเลนหรือกาพอร์ซเลนขนาดเล็กประมาณ 100–150 มิลลิลิตร และถ้วยสองใบ วัสดุที่เป็นกลางแสดงชาทุกชนิดตามที่เป็นจริง และการดูแลก็ง่าย หากการแยกใบชาและน้ำอย่างแม่นยำสำคัญที่สุด เปียวอี้เปย์เป็นตัวเลือกแรกที่ดี หากความเรียบง่ายแบบถ้วยเดียวชนะ ก็เลือกที่กรองชาแบบตะกร้า ต่อมาเมื่อโลกของชาของคุณกว้างขึ้น การเพิ่มภาชนะเฉพาะทางอย่างกาจื่อซาสำหรับชาตระกูลเดียว เป็นหนึ่งในความสุขอันเงียบสงบของงานอดิเรกนี้"
     }
    ],
    "vi": [
     {
-     "h": "Ba bộ phận — trời, người, đất",
-     "p": "Một bộ gaiwan gồm ba phần: nắp, chén và đĩa. Theo truyền thống, nắp được ví với trời, đĩa ví với đất, còn chén ở giữa ví với con người, vì thế nó đôi khi được gọi là 'chén tam tài'. Nắp còn giúp giữ hương, nên sau khi pha, nhấc nắp lên và ngửi mặt trong của nắp là một trong những thú vui nhỏ khi dùng gaiwan."
+     "h": "Vì sao có nhiều cách pha trà đến vậy?",
+     "p": "Cùng một lá trà lại cho hương vị khác nhau trong những vật dụng khác nhau. Mỗi dụng cụ giữ nhiệt theo cách khác nhau, cho lá trà khoảng không khác nhau để bung nở, và lọc theo cách riêng — vì vậy mỗi nền văn hóa trà đã tạo ra vật dụng phù hợp với loại trà của mình. Bài viết này đi qua những dụng cụ pha trà mà mọi người thực sự dùng ngày nay, theo thứ tự phổ biến."
     },
     {
-     "h": "Pha trà, từng bước một",
-     "p": "Trước tiên tráng gaiwan bằng nước nóng để làm ấm, đổ bỏ nước đó rồi cho lá trà vào. Rót nước mới vào, đậy nắp và để trà ngâm trong chốc lát; sau đó dùng mép nắp gạt bỏ lớp bọt trên bề mặt. Lượng lá tùy thuộc vào loại trà, nhưng cho đầy khoảng một phần ba gaiwan là điểm khởi đầu hợp lý."
+     "h": "1. Cốc và rây lọc trà — chén trà phổ biến nhất",
+     "p": "Có lẽ trà được pha trong cốc nhiều hơn bất kỳ vật dụng nào khác. Một rây lọc dạng giỏ treo bên trong cốc, cho lá trà vào rồi nhấc ra khi pha xong, dễ rửa và chính xác cho đúng một chén; túi trà là sự mở rộng của cùng ý tưởng đó. Lá trà bị nhồi vào rây lọc dạng quả cầu nhỏ sẽ không bung nở đúng cách, nên với trà lá rời, một chiếc giỏ rộng rãi lấp đầy cốc là dụng cụ tốt hơn. Với hầu hết những người bắt đầu uống trà lá rời tại nhà hay tại bàn làm việc, đây là dụng cụ trà đầu tiên họ sở hữu."
     },
     {
-     "h": "Rót trà — khe hở ở nắp là chìa khóa",
-     "p": "Nghiêng nắp nhẹ để mở một khe nhỏ cho trà chảy qua. Giữ vành chén giữa ngón cái và ngón giữa, đồng thời dùng ngón trỏ ấn nhẹ lên đỉnh nắp để giữ nắp ở đúng vị trí. Nghiêng cổ tay, chỉ phần nước chảy ra, còn nắp giữ lá trà lại. Nếu khe quá rộng, lá cũng thoát ra theo, nên lúc đầu hãy giữ khe thật hẹp."
+     "h": "2. Ấm trà — một chiếc ấm để sẻ chia",
+     "p": "Ấm trà phương Tây là trái tim của văn hóa hồng trà: thân ấm bằng sứ hoặc thép với rây lọc tích hợp, pha nhiều chén cùng lúc để chia sẻ, đôi khi được ủ dưới bao giữ ấm trà. Những chiếc ấm lớn của trà chiều kiểu Anh là ví dụ kinh điển. Lá trà bơi tự do trong ấm nên hương vị chiết xuất đều, và nó tỏa sáng khi cần nhiều chén. Đánh đổi là thể tích — đó là một thế giới khác hẳn với pha trà công phu, nơi một chiếc ấm nhỏ được ngâm đi ngâm lại nhiều lần cho một hoặc hai người."
     },
     {
-     "h": "Khi cầm thấy quá nóng",
-     "p": "Nếu gaiwan quá nóng không cầm được, thường là vì bạn đã rót quá đầy. Chỉ rót đến khoảng tám phần mười, và nếu vẫn nóng, hãy nhấc và di chuyển nó bằng đĩa lót. Gaiwan có vành hơi loe ra ngoài sẽ mát hơn ở chỗ ngón tay chạm vào, là lựa chọn thân thiện cho người mới bắt đầu."
+     "h": "3. Gaiwan — vật dụng cơ bản của trà Trung Hoa",
+     "p": "Một nắp, một chén và một đĩa lót: gaiwan là dụng cụ pha cơ bản nhất trong trà Trung Hoa. Nghiêng nắp và rót qua khe hở, nó có thể pha gần như mọi thứ — ô long, trà xanh, trà trắng hay hồng trà. Nhấc nắp lên ngửi hương thơm đọng trên đó là một phần của việc đánh giá trà, và vì gaiwan thể hiện hương vị của trà mà không thêm bất cứ thứ gì của riêng mình, nó cũng là vật dụng tiêu chuẩn để nếm và thẩm định. Nó dễ rửa, nhưng lúc đầu chỉ nên châm đầy khoảng 80 phần trăm — một chiếc gaiwan đầy tràn sẽ nóng khi cầm."
     },
     {
-     "h": "Vì sao gaiwan hợp với người mới",
-     "p": "Gaiwan dễ rửa, và vì mở được nắp nên bạn có thể ngắm lá trà nở ra trong khi pha. Bạn tự do kiểm soát thời gian ngâm, nhờ đó dễ tìm được điểm ngon nhất của từng loại trà. Nó cũng không đắt, và đó là lý do gaiwan thường được khuyên dùng như món trà cụ đầu tiên."
+     "h": "Cách dùng gaiwan — làm ấm, rót trà và xử lý khi nóng",
+     "p": "Ba bộ phận của gaiwan mang một biểu tượng xưa: nắp là trời, đĩa lót là đất, và chiếc chén ở giữa là con người — vì thế nó còn có một cái tên khác, chén tam tài (三才碗). Khi pha, trước tiên hãy làm ấm gaiwan bằng nước nóng rồi đổ bỏ, sau đó cho lá trà vào; khoảng một phần ba dung tích của chén là lượng khởi đầu phù hợp. Rót nước, đậy nắp, ngâm trong thời gian ngắn, và dùng nắp gạt bỏ lớp bọt trên bề mặt. Khi rót ra, hãy nghiêng nắp để mở một khe nhỏ, giữ vành chén giữa ngón cái và ngón giữa, dùng ngón trỏ ấn giữ nắp, rồi lật cổ tay — nước trà sẽ chảy ra trong khi lá trà bị giữ lại sau nắp. Nếu cầm thấy quá nóng, nguyên nhân thường là do rót quá đầy: chỉ rót đến khoảng 80 phần trăm, và nếu vẫn còn nóng, hãy nhấc cả gaiwan lên bằng đĩa lót của nó. Một chiếc gaiwan có vành hơi loe ra ngoài cũng sẽ mát hơn ở đầu ngón tay, là lựa chọn tốt cho người mới bắt đầu. Dễ rửa và mở ra để ngắm lá trà nở bung, gaiwan là dụng cụ đầu tiên được khuyên dùng nhất."
+    },
+    {
+     "h": "4. Piao yi bei — lọc trà chỉ bằng một nút bấm",
+     "p": "Piao yi bei (飄逸杯) là một dụng cụ pha hiện đại đến từ Đài Loan. Lá trà và nước cho vào khoang trên; khi trà đã sẵn sàng, một lần nhấn nút sẽ cho nước trà chảy qua bộ lọc xuống cốc hoặc bình chứa bên dưới, để lại lá trà phía trên. Vì lá và nước tách nhau đúng vào khoảnh khắc đã chọn, việc ngâm quá lâu gần như không thể xảy ra, và thao tác một nút bấm phù hợp với bàn làm việc cũng như nhà bếp. Nằm giữa nghi thức của trà công phu và sự thỏa hiệp của túi trà, nó đặc biệt phổ biến với những người mới uống trà lá rời."
+    },
+    {
+     "h": "5. French press — dụng cụ cà phê pha được trà",
+     "p": "French press được thiết kế cho cà phê nhưng được dùng rộng rãi cho trà. Lá trà và nước nóng ngâm trong bình thủy tinh, sau đó pít-tông — một thanh có lưới lọc kim loại mịn — được ấn xuống để ghìm lá trà ở đáy. Dung tích lớn khiến nó tiện cho trà đá và trà thảo mộc với số lượng nhiều. Một lưu ý: ngay cả khi đã ấn xuống, lá trà vẫn tiếp xúc với nước và tiếp tục chiết xuất, vì vậy hãy rót hết sang ấm khác hoặc ra chén ngay khi pha xong, nếu không chén cuối cùng sẽ bị đắng."
+    },
+    {
+     "h": "6. Ấm tử sa — đất sét nhớ hương trà",
+     "p": "Ấm tử sa là một ấm trà nhỏ làm từ đất tử sa (紫砂) của Nghi Hưng, Trung Quốc. Không tráng men, các lỗ nhỏ li ti của đất sét thấm vào một chút hương thơm của trà sau mỗi lần pha, và một chiếc ấm được dùng lâu được cho là sẽ làm hương vị của trà trở nên tròn trịa hơn theo thời gian. Chính khả năng thấm hút đó có nghĩa là một chiếc ấm nên dành riêng cho một họ trà — ô long trong một ấm, phổ nhĩ trong một ấm khác. Kích thước nhỏ của chúng phù hợp với những loại trà được ngâm nhiều lần, và những người uống trà tận tâm giữ một ấm riêng cho mỗi loại yêu thích."
+    },
+    {
+     "h": "7. Kyusu và houhin — vật dụng cho trà xanh Nhật Bản",
+     "p": "Kyusu (急須) là ấm Nhật Bản dùng một tay với tay cầm bên hông, được tạo hình theo sencha và gyokuro — những loại trà xanh được pha nhanh trong nước mát hơn — và nhiều chiếc có lưới mịn tích hợp ở vòi để giữ lại những lá trà nhỏ. Houhin (宝瓶) là kyusu không có tay cầm, được ôm trong lòng bàn tay để rót; vì hơi nóng truyền thẳng đến tay, nó giúp phán đoán nhiệt độ của nước, và được yêu thích để pha gyokuro hảo hạng."
+    },
+    {
+     "h": "8. Tetsubin — ấm sắt để đun nước, không phải để pha trà",
+     "p": "Tetsubin (鉄瓶) của Nhật Bản, nói một cách nghiêm ngặt, hoàn toàn không phải dụng cụ pha trà mà là ấm gang để đun nước. Lớp sắt nặng của nó giữ nhiệt tuyệt vời, và nước từ ấm sắt từ lâu đã có tiếng là mềm mại. Các phiên bản tráng men bên trong được bán để pha trà, nhưng trong một chiếc tetsubin không tráng, sắt gặp tannin của trà và làm thay đổi hương vị — quy tắc cổ điển là đun nước trong đó, và pha trà bằng thứ khác."
+    },
+    {
+     "h": "9. Dụng cụ matcha — chawan, chasen, chashaku",
+     "p": "Matcha không được ngâm mà được đánh, nên dụng cụ của nó cũng khác. Bột trà cho vào một chiếc chawan (bát trà) rộng và sâu, và chasen — chiếc phới được chạm khắc từ một mảnh tre duy nhất chẻ thành nhiều răng mịn — đánh nó thành bọt mịn mượt. Chashaku, một chiếc muỗng tre mảnh, dùng để đong bột, và một chiếc rây nhỏ giữ cho bột không vón cục. Chiếc bát vừa là vật dụng pha vừa là chén uống."
+    },
+    {
+     "h": "10. Bình công đạo và chén trà — sẻ chia và ngửi hương",
+     "p": "Gong dao bei, hay bình công đạo, tiếp nhận trà đã pha từ ấm trước, làm đều độ đậm trước khi rót vào các chén — công bằng với mọi người uống, như cái tên hứa hẹn, để chén đầu tiên và chén cuối cùng có vị như nhau. Trong cách phục vụ công phu của Đài Loan, một chén ngửi hương cao dùng để ngửi được ghép đôi với chén uống nhỏ mà trà được rót vào. Bản thân các chén cũng quan trọng: chén nhỏ, mỏng tụ hương, và lòng chén trắng cho thấy màu sắc thật của nước trà."
+    },
+    {
+     "h": "11. Bình cold-brew — pha trà bằng cách chờ đợi",
+     "p": "Một chiếc bình có rây lọc ở nắp, cho lá trà và nước lạnh vào rồi để trong tủ lạnh vài giờ, sẽ tạo ra trà cold-brew. Không có nước nóng, vị chát đắng giữ ở mức thấp và vị ngọt cùng hương thơm nổi bật — món được yêu thích vào mùa hè cho trà xanh, ô long và trà thảo mộc. Nó ít giống một dụng cụ pha mà giống một cách chờ đợi hơn, nhưng đó là một phương pháp thực sự với cách xử lý thời gian và nhiệt độ riêng."
+    },
+    {
+     "h": "Chất liệu thay đổi hương vị — sứ và thủy tinh",
+     "p": "Sứ có bề mặt trơn, không thấm hút, nên không có gì của trà trước lưu lại trong chén tiếp theo — chất liệu dễ tính nhất cho người mới bắt đầu pha nhiều loại trà trong cùng một vật dụng. Thủy tinh cho phép bạn ngắm màu nước trà và lá trà bung nở, một niềm vui với trà xanh và trà hoa nở, nhưng nó mất nhiệt nhanh và trà nguội đi nhanh chóng."
+    },
+    {
+     "h": "Chất liệu thay đổi hương vị — đất tử sa và sắt",
+     "p": "Đất tử sa thấm hút hương thơm nên thuộc về một họ trà duy nhất; thế mạnh của sắt là đun nước. Cuối cùng, mỗi chất liệu có công việc riêng: tính trung tính của sứ truyền tải hương vị một cách trung thực, thủy tinh mang lại niềm vui ngắm nhìn, tử sa lớn lên cùng loại trà của nó, và sắt đảm nhận phần nước. Loại trà nào, trong hoàn cảnh nào, sẽ quyết định chất liệu."
+    },
+    {
+     "h": "Kích cỡ và hình dáng ảnh hưởng đến chén trà ra sao",
+     "p": "Một chiếc ấm nhỏ giữ tỷ lệ lá trên nước ở mức cao, cô đặc hương thơm — hình dáng phù hợp cho pha trà công phu và nhiều lần ngâm ngắn. Một chiếc ấm lớn pha một lượng hào phóng cùng lúc cho cả bàn người uống. Cũng nên kiểm tra các chi tiết thực tế: vòi rót cắt dòng nước gọn gàng và nắp vừa khít cũng quan trọng như vẻ ngoài. Các chén cũng theo cùng logic đó — chén nhỏ, mỏng tụ hương và cho phép bạn cảm nhận nhiệt độ của từng ngụm."
+    },
+    {
+     "h": "Chọn dụng cụ trà đầu tiên của bạn",
+     "p": "Hãy bắt đầu với một chiếc gaiwan bằng sứ hoặc một ấm sứ nhỏ khoảng 100–150 ml và hai chiếc chén. Chất liệu trung tính thể hiện mọi loại trà đúng như bản chất của nó, và việc chăm sóc cũng dễ dàng. Nếu việc tách lá và nước một cách chính xác quan trọng nhất, piao yi bei là lựa chọn đầu tiên tuyệt vời; nếu sự đơn giản một chén thắng thế, hãy chọn rây lọc dạng giỏ. Sau này, khi thế giới trà của bạn mở rộng, việc thêm một vật dụng chuyên dụng như ấm tử sa cho một họ trà là một trong những niềm vui lặng lẽ của thú vui này."
     }
    ],
    "ar": [
     {
-     "h": "الأجزاء الثلاثة — السماء والإنسان والأرض",
-     "p": "للغايوان ثلاثة أجزاء: غطاء ووعاء وصحن. تقليديًا قورن الغطاء بالسماء، والصحن بالأرض، والوعاء بينهما بالإنسان، ولهذا يسمى أحيانًا «وعاء المواهب الثلاث». ويحبس الغطاء أيضًا الرائحة، لذا فإن رفعه بعد التحضير وشم داخل الغطاء من متع استخدام الغايوان الصغيرة."
+     "h": "لماذا توجد طرق كثيرة جداً لتحضير الشاي؟",
+     "p": "تختلف نكهة الأوراق نفسها باختلاف الإناء. فكل أداة تحتفظ بالحرارة بطريقة مختلفة، وتمنح الأوراق مساحة مختلفة لتتفتح، وتصفّي بطريقتها الخاصة — وهكذا طوّرت كل ثقافة شاي الإناء الذي يناسب شايها. يستعرض هذا الدليل أدوات التحضير التي يستخدمها الناس فعلياً اليوم، مرتبة حسب الشعبية."
     },
     {
-     "h": "التحضير خطوة بخطوة",
-     "p": "أولًا سخّن الغايوان بالماء الساخن، واسكب ذلك الماء بعيدًا، وأضف أوراق الشاي. اسكب ماءً طازجًا، وغطِّ بالغطاء، واترك الشاي ينقع قليلًا؛ ثم اكشط أي رغوة عن السطح بحافة الغطاء. تختلف كميات الأوراق حسب الشاي، لكن ملء حوالي ثلث الغايوان بداية جيدة."
+     "h": "1. الكوب ومصفاة الشاي — أكثر فنجان شيوعاً على الإطلاق",
+     "p": "ربما يُحضَّر من الشاي في الأكواب أكثر مما يُحضَّر في أي شيء آخر. مصفاة السلة المعلّقة داخل كوب، تُملأ بالأوراق وتُرفع عند انتهاء التحضير، سهلة الغسل ودقيقة لفنجان واحد؛ وكيس الشاي امتداد للفكرة نفسها. الأوراق المحشورة في مصفاة كروية صغيرة لا تستطيع أن تتفتح كما ينبغي، لذا فإن السلة الواسعة التي تملأ الكوب هي الأداة الأفضل للشاي السائب. بالنسبة لمعظم من يبدؤون شرب الشاي السائب في المنزل أو على المكتب، هذه أول أداة شاي يمتلكونها."
     },
     {
-     "h": "السكب — فجوة الغطاء هي المفتاح",
-     "p": "أمل الغطاء قليلًا حتى تنفتح فجوة صغيرة يتدفق الشاي عبرها. أمسك حافة الوعاء بين إبهامك وإصبعك الأوسط، واضغط على أعلى الغطاء بلطف بإصبعك السبابة لإبقائه في مكانه. أمل معصمك فينسكب السائل فقط، بينما يحبس الغطاء الأوراق. إذا كانت الفجوة واسعة جدًا تهرب الأوراق أيضًا، فأبقها ضيقة في البداية."
+     "h": "2. إبريق الشاي — إناء للمشاركة",
+     "p": "إبريق الشاي الغربي هو قلب ثقافة الشاي الأسود: جسم من الخزف أو الفولاذ مع مصفاة مدمجة، يحضّر عدة فناجين دفعة واحدة لتُشارك، وأحياناً تحت غطاء قماشي للحفاظ على حرارته. الأباريق الكبيرة في شاي ما بعد الظهيرة الإنجليزي هي المثال الكلاسيكي. تسبح الأوراق بحرية في الإبريق، فتخرج النكهة متساوية، ويبرع هذا الإبريق عندما تكون هناك حاجة إلى فناجين كثيرة. المقابل هو الحجم — فهو عالم مختلف عن تحضير الغونغ فو، حيث يُعاد نقع إبريق صغير واحد مرات عديدة لشخص أو شخصين."
     },
     {
-     "h": "عندما يبدو ساخنًا جدًا",
-     "p": "إذا كان الغايوان ساخنًا جدًا بحيث لا يمكن إمساكه، فعادة ما تكون قد ملأته أكثر من اللازم. املأه حتى ثمانية أعشاره فقط، وإذا بقي ساخنًا، ارفعه وحرّكه من الصحن بدلًا من ذلك. الغايوان الذي تتسع حافته قليلًا نحو الخارج يبقى أبرد حيث تلمسه أصابعك، ما يجعله خيارًا ودودًا للمبتدئين."
+     "h": "3. الغايوان — الإناء الأساسي في الشاي الصيني",
+     "p": "غطاء ووعاء وصحن: الغايوان هو أبسط أداة تحضير في الشاي الصيني. أمِل الغطاء واسكب من خلال الفجوة، فيمكنه تحضير أي شيء تقريباً — أولونغ أو أخضر أو أبيض أو أسود. رفع الغطاء لشم العطر العالق عليه جزء من كيفية تقييم الشاي، ولأن الغايوان يُظهر نكهة الشاي دون أن يضيف شيئاً من عنده، فهو أيضاً الإناء المعياري للتذوق والتقييم. غسله سهل، لكن املأه في البداية بنسبة 80 بالمئة فقط — فالغايوان الممتلئ حتى الحافة ساخن عند الإمساك به."
     },
     {
-     "h": "لماذا يناسب المبتدئين",
-     "p": "الغايوان سهل الغسل، ولأنك تستطيع فتح الغطاء يمكنك مشاهدة الأوراق تتفتح أثناء التحضير. تتحكم في وقت النقع بحرية، ما يجعل من السهل العثور على النقطة المثالية لكل شاي. وهو أيضًا غير مكلف، ولهذا يوصى به كثيرًا كأول قطعة من أدوات الشاي."
+     "h": "استخدام الغايوان — التدفئة والصبّ والحرارة",
+     "p": "تحمل أجزاء الغايوان الثلاثة رمزية قديمة: الغطاء هو السماء، والصحن هو الأرض، والوعاء بينهما هو الإنسان — ومن هنا جاء اسمه الآخر، وعاء القوى الثلاث (三才碗). للتحضير، سخّن الغايوان أولاً بالماء الساخن ثم تخلّص منه، وبعدها أضف الأوراق؛ نحو ثلث حجم الوعاء كمية بداية جيدة. اسكب الماء، وغطِّ الوعاء، وانقعه قليلاً، ثم اكشط أي رغوة على السطح بالغطاء. عند الصبّ، أمِل الغطاء لفتح فجوة صغيرة، وأمسك حافة الوعاء بين إبهامك وإصبعك الأوسط مع ضغط السبابة على الغطاء لتثبيته، ثم أمِل معصمك — ينسكب المشروب بينما تبقى الأوراق خلف الغطاء. إذا شعرت أنه ساخن جداً عند الإمساك به، فالسبب المعتاد هو الإفراط في الملء: املأه حتى نحو 80 بالمئة فقط، وإذا بقي ساخناً، ارفع الغايوان كاملاً من صحنه. كما أن الغايوان الذي تتسع حافته قليلاً نحو الخارج يبقى أبرد عند أطراف الأصابع، ما يجعله قطعة مناسبة للمبتدئين. وسهل الغسل ومفتوح لمشاهدة الأوراق وهي تتفتح، فالغايوان هو الوعاء الأول الأكثر توصية على الإطلاق."
+    },
+    {
+     "h": "4. بياو يي بي — التصفية بضغطة زر",
+     "p": "بياو يي بي (飄逸杯) أداة تحضير حديثة من تايوان. توضع الأوراق والماء في الحجرة العلوية؛ وعندما يجهز المشروب، تُصرّف ضغطة زر السائل عبر مرشح إلى الكوب أو الإبريق في الأسفل، تاركة الأوراق خلفها. ولأن الورقة والماء ينفصلان في اللحظة المختارة بالضبط، يكاد يكون الإفراط في النقع مستحيلاً، وروتين الزر الواحد يناسب المكتب كما يناسب المطبخ. وبوقوعه بين طقوس شاي الغونغ فو وتسوية كيس الشاي، يحظى بشعبية خاصة لدى مبتدئي الشاي السائب."
+    },
+    {
+     "h": "5. المكبس الفرنسي (فرنش برس) — أداة قهوة تحضّر الشاي",
+     "p": "صُمم المكبس الفرنسي للقهوة لكنه يُستخدم على نطاق واسع للشاي. ترتاح الأوراق والماء الساخن في الوعاء الزجاجي، ثم يُضغط الغاطس — وهو قضيب مزود بمرشح معدني دقيق — لتثبيت الأوراق في القاع. سعته الكبيرة تجعله عملياً للشاي المثلج وشايات الأعشاب بكميات كبيرة. تنبيه واحد: حتى بعد الضغط، تبقى الأوراق على تماس مع الماء وتواصل الاستخلاص، لذا اسكب كل شيء في إبريق آخر أو في فناجين فور انتهاء التحضير، وإلا أصبح الفنجان الأخير مرّاً."
+    },
+    {
+     "h": "6. إبريق زيشا — طين يتذكّر الشاي",
+     "p": "إبريق زيشا إبريق صغير مصنوع من الطين الأرجواني (紫砂) من ييشينغ في الصين. يُترك دون طلاء زجاجي، فتمتص مسام الطين الدقيقة قليلاً من عطر الشاي مع كل تحضير، ويُقال إن الإبريق المستعمل جيداً يُنعّم نكهة شايه مع مرور الوقت. الامتصاص نفسه يعني أن إبريقاً واحداً ينبغي أن يُخصَّص لعائلة شاي واحدة — أولونغ في واحد، وبور في آخر. حجمه الصغير يناسب الشايات التي تُحضَّر مرات عديدة، ويحتفظ الشاربون المخلصون بإبريق منفصل لكل شاي مفضل."
+    },
+    {
+     "h": "7. كيوسو وهوهين — أوانٍ للشاي الأخضر الياباني",
+     "p": "الكيوسو (急須) إبريق ياباني يُمسك بيد واحدة وله مقبض جانبي، مصمم حول السينشا والغيوكورو — شايان أخضران يُحضَّران لفترة وجيزة في ماء أبرد — وكثير منها يحتوي على شبكة دقيقة مدمجة في الفوهة لالتقاط الأوراق الصغيرة. الهوهين (宝瓶) كيوسو بلا مقبض، يُحتضن في راحة اليد للسكب؛ ولأن الحرارة تصل إلى اليد مباشرة، فهو يساعد على تقدير حرارة الماء، ويحظى بالمحبة لتحضير الغيوكورو الفاخر."
+    },
+    {
+     "h": "8. تيتسوبين — غلاية حديدية للماء، لا للشاي",
+     "p": "التيتسوبين الياباني (鉄瓶)، بدقة، ليس أداة تحضير على الإطلاق بل غلاية من الحديد الزهر لغلي الماء. حديده الثقيل يحتفظ بالحرارة بشكل ممتاز، والماء من غلاية حديدية له سمعة قديمة بالنعومة. تُباع نسخ مبطنة بالمينا للتحضير، لكن في التيتسوبين غير المبطن يلتقي الحديد بعفص الشاي فيغيّر النكهة — القاعدة الكلاسيكية هي: اغلِ الماء فيه، وحضّر الشاي في شيء آخر."
+    },
+    {
+     "h": "9. أدوات الماتشا — تشاوان، تشاسين، تشاشاكو",
+     "p": "الماتشا لا تُنقع بل تُخفق، لذا أدواتها مختلفة. يوضع المسحوق في تشاوان واسع وعميق (وعاء شاي)، وتشاسين — خفاقة منحوتة من قطعة خيزران واحدة مشقوقة إلى أسنان دقيقة — تخفقه حتى يصبح رغوة ناعمة. والتشاشاكو، مغرفة خيزران رفيعة، تقيس المسحوق، ومنخل صغير يمنع التكتلات. الوعاء هو إناء التحضير وكوب الشرب في آن واحد."
+    },
+    {
+     "h": "10. إبريق الإنصاف والفنجان — المشاركة والشم",
+     "p": "إبريق غونغ داو بي، أو إبريق الإنصاف، يستقبل الشاي المحضّر من الإبريق أولاً، فيعادل قوته قبل أن يُسكب في الفناجين — عادل مع كل شارب، كما يعد اسمه، بحيث يتطابق طعم الفنجان الأول والأخير. في تقديم الغونغ فو التايواني، يقترن فنجان عطر طويل للشم بفنجان الشرب الصغير الذي يُسكب فيه. الفناجين نفسها مهمة أيضاً: الفناجين الصغيرة الرقيقة تجمع العطر، والداخلية البيضاء تُظهر لون الشاي الحقيقي."
+    },
+    {
+     "h": "11. زجاجة النقع البارد — تحضير بالانتظار",
+     "p": "زجاجة بمصفاة في غطائها، تُملأ بالأوراق والماء البارد وتُترك في الثلاجة لبضع ساعات، تصنع شاي النقع البارد. من دون ماء ساخن، تبقى المرارة منخفضة وتبرز الحلاوة والعطر — مفضل صيفي للشاي الأخضر والأولونغ والأعشاب. إنه أقل من أداة تحضير وأقرب إلى طريقة انتظار، لكنه أسلوب حقيقي له تعامله الخاص مع الوقت ودرجة الحرارة."
+    },
+    {
+     "h": "المادة تغيّر النكهة — الخزف والزجاج",
+     "p": "للخزف سطح أملس غير ماص، فلا يبقى شيء من الشاي السابق في الفنجان التالي — إنه المادة الأكثر تسامحاً لمبتدئ يحضّر أنواعاً كثيرة من الشاي في إناء واحد. يتيح لك الزجاج مشاهدة لون السائل والأوراق وهي تتفتح، متعة مع الشايات الخضراء وشايات الزهور، لكنه يفقد الحرارة بسرعة فيبرد الشاي سريعاً."
+    },
+    {
+     "h": "المادة تغيّر النكهة — طين زيشا والحديد",
+     "p": "طين زيشا يمتص العطر ولذا ينتمي إلى عائلة شاي واحدة؛ وقوة الحديد في غلي الماء. في النهاية، لكل مادة وظيفتها: حياد الخزف ينقل النكهة بأمانة، والزجاج يمنح متعة المشاهدة، وزيشا ينمو مع شايه، والحديد يتولى أمر الماء. أي شاي، وفي أي مجلس، هو ما يقرر المادة."
+    },
+    {
+     "h": "كيف يؤثر الحجم والشكل في الفنجان",
+     "p": "الإبريق الصغير يبقي نسبة الورق إلى الماء مرتفعة، فيركّز العطر — الشكل المناسب لتحضير الغونغ فو والنقعات القصيرة الكثيرة. الإبريق الكبير يحضّر كمية سخية دفعة واحدة لطاولة من الشاربين. تحقق من التفاصيل العملية أيضاً: فوهة تقطع التيار بنظافة وغطاء محكم الإغلاق مهمان بقدر المظهر. الفناجين تتبع المنطق نفسه — الفناجين الصغيرة الرقيقة تجمع العطر وتتيح لك الإحساس بحرارة كل رشفة."
+    },
+    {
+     "h": "اختيار أدوات الشاي الأولى لك",
+     "p": "ابدأ بغايوان خزفي أو إبريق خزفي صغير بسعة نحو 100–150 مل وفنجانين. المادة المحايدة تُظهر كل شاي كما هو، والعناية بها سهلة. إذا كان فصل الورقة عن الماء بدقة هو الأهم، فبياو يي بي خيار أول جيد؛ وإذا فازت بساطة الفنجان الواحد، فاجعله مصفاة سلة. لاحقاً، ومع اتساع عالم الشاي لديك، فإن إضافة إناء مخصص مثل إبريق زيشا لعائلة شاي واحدة هي إحدى متع هذه الهواية الهادئة."
     }
    ],
    "ind": [
     {
-     "h": "Tiga bagian — langit, manusia, bumi",
-     "p": "Gaiwan memiliki tiga bagian: tutup, mangkuk, dan tatakan. Secara tradisional tutup dibandingkan dengan langit, tatakan dengan bumi, dan mangkuk di antara keduanya dengan manusia, itulah mengapa ia kadang disebut 'mangkuk tiga bakat.' Tutupnya juga memerangkap aroma, sehingga mengangkatnya setelah menyeduh dan mencium bagian dalam tutup adalah salah satu kenikmatan kecil menggunakan gaiwan."
+     "h": "Mengapa ada begitu banyak cara menyeduh teh?",
+     "p": "Daun yang sama terasa berbeda dalam wadah yang berbeda. Setiap alat menahan panas dengan cara berbeda, memberi ruang berbeda bagi daun untuk mengembang, dan menyaring dengan caranya sendiri — sehingga setiap budaya teh mengembangkan wadah yang cocok dengan tehnya. Panduan ini membahas alat seduh yang benar-benar digunakan orang saat ini, diurutkan berdasarkan popularitas."
     },
     {
-     "h": "Menyeduh, langkah demi langkah",
-     "p": "Pertama hangatkan gaiwan dengan air panas, buang air itu, dan masukkan daun teh. Tuangkan air segar, tutup dengan tutupnya, dan biarkan teh menyeduh sebentar; lalu singkirkan busa dari permukaan dengan tepi tutup. Jumlah daun bervariasi menurut teh, tetapi mengisi sekitar sepertiga gaiwan adalah tempat yang baik untuk memulai."
+     "h": "1. Cangkir dan infuser teh — cangkir paling umum dari semuanya",
+     "p": "Mungkin lebih banyak teh diseduh dalam cangkir daripada dalam wadah apa pun. Infuser keranjang yang digantung di dalam cangkir, diisi daun lalu diangkat saat seduhan selesai, mudah dicuci dan pas untuk satu cangkir; kantong teh adalah perpanjangan dari gagasan yang sama. Daun yang dijejalkan ke dalam infuser bola kecil tidak dapat mengembang dengan baik, jadi untuk teh daun lepas, keranjang lapang yang memenuhi cangkir adalah alat yang lebih baik. Bagi kebanyakan orang yang memulai teh daun lepas di rumah atau di meja kerja, inilah peralatan teh pertama yang mereka miliki."
     },
     {
-     "h": "Menuang — celah pada tutup adalah kuncinya",
-     "p": "Miringkan tutup sedikit sehingga celah kecil terbuka untuk teh mengalir keluar. Pegang tepi mangkuk di antara ibu jari dan jari tengah Anda, dan tekan bagian atas tutup dengan lembut menggunakan jari telunjuk agar tetap pada tempatnya. Miringkan pergelangan tangan Anda dan hanya cairan yang mengalir keluar, sementara tutup menahan daun. Jika celahnya terlalu lebar, daun ikut keluar juga, jadi pertahankan sempit pada awalnya."
+     "h": "2. Teko — wadah untuk berbagi",
+     "p": "Teko ala Barat adalah jantung budaya teh hitam: badan porselen atau baja dengan saringan bawaan, menyeduh beberapa cangkir sekaligus untuk dibagikan, kadang di bawah penutup kain (tea cosy) agar tetap hangat. Teko besar pada afternoon tea Inggris adalah contoh klasiknya. Daun berenang bebas di dalam teko, sehingga rasa keluar merata, dan teko ini unggul saat dibutuhkan banyak cangkir. Kekurangannya adalah volume — ini dunia yang berbeda dari seduhan gongfu, di mana satu teko kecil diseduh berulang kali untuk satu atau dua orang."
     },
     {
-     "h": "Saat terasa terlalu panas",
-     "p": "Jika gaiwan terlalu panas untuk dipegang, biasanya Anda mengisinya terlalu penuh. Isi hanya sampai sekitar delapan persepuluh, dan jika masih panas, angkat dan pindahkan dengan tatakannya. Gaiwan yang tepinya sedikit melebar ke luar tetap lebih dingin di tempat jari Anda menyentuh, yang menjadikannya pilihan yang ramah untuk pemula."
+     "h": "3. Gaiwan — wadah dasar teh Tiongkok",
+     "p": "Tutup, mangkuk, dan tatakan: gaiwan adalah alat seduh paling dasar dalam teh Tiongkok. Miringkan tutupnya dan tuang melalui celahnya, dan gaiwan dapat menyeduh hampir apa saja — oolong, hijau, putih, atau hitam. Mengangkat tutup untuk mencium aroma yang menempel padanya adalah bagian dari cara menilai teh, dan karena gaiwan menampilkan rasa teh tanpa menambahkan apa pun dari dirinya, ia juga merupakan wadah standar untuk mencicipi dan mengevaluasi. Mudah dicuci, tetapi pada awalnya isi hanya sekitar 80 persen — gaiwan yang penuh meluber panas untuk dipegang."
     },
     {
-     "h": "Mengapa cocok untuk pemula",
-     "p": "Gaiwan mudah dicuci, dan karena Anda dapat membuka tutupnya, Anda dapat menyaksikan daun mengembang saat menyeduh. Anda mengendalikan waktu seduh dengan bebas, yang memudahkan menemukan titik manis setiap teh. Ia juga tidak mahal, itulah mengapa ia begitu sering direkomendasikan sebagai peralatan teh pertama."
+     "h": "Menggunakan gaiwan — menghangatkan, menuang, dan panasnya",
+     "p": "Tiga bagian gaiwan membawa simbolisme kuno: tutupnya adalah langit, tatakannya adalah bumi, dan mangkuk di antara keduanya adalah manusia — dari situlah nama lainnya, mangkuk tiga daya (三才碗). Untuk menyeduh, pertama hangatkan gaiwan dengan air panas lalu buang airnya, kemudian masukkan daun teh; sekitar sepertiga volume mangkuk adalah jumlah awal yang baik. Tuangkan air, tutup, seduh sebentar, dan singkirkan busa di permukaan dengan tutupnya. Untuk menuang, miringkan tutupnya hingga terbuka celah kecil, pegang tepi mangkuk di antara ibu jari dan jari tengah dengan jari telunjuk menekan tutupnya agar tetap di tempat, lalu miringkan pergelangan tangan Anda — cairan teh mengalir keluar sementara daunnya tertahan di balik tutup. Jika terasa terlalu panas untuk dipegang, penyebab yang biasa adalah mengisinya terlalu penuh: isi hanya sampai sekitar 80 persen, dan jika masih panas, angkat seluruh gaiwan dari tatakannya. Gaiwan yang tepinya sedikit melebar ke luar juga tetap lebih dingin di ujung jari, sehingga cocok sebagai wadah pertama bagi pemula. Mudah dicuci dan terbuka untuk menyaksikan daun-daunnya mengembang, gaiwan adalah wadah pertama yang paling direkomendasikan."
+    },
+    {
+     "h": "4. Piao yi bei — menyaring dengan satu tekanan tombol",
+     "p": "Piao yi bei (飄逸杯) adalah alat seduh modern dari Taiwan. Daun dan air dimasukkan ke ruang atas; saat seduhan siap, satu tekanan tombol mengalirkan cairan melalui saringan ke cangkir atau server di bawahnya, meninggalkan daunnya. Karena daun dan air berpisah tepat pada saat yang dipilih, penyeduhan berlebihan hampir tidak mungkin terjadi, dan rutinitas satu tombol ini cocok untuk meja kerja maupun dapur. Berada di antara ritual teh gongfu dan kompromi kantong teh, alat ini sangat populer di kalangan pemula teh daun lepas."
+    },
+    {
+     "h": "5. French press — alat kopi yang menyeduh teh",
+     "p": "French press dirancang untuk kopi tetapi banyak digunakan untuk teh. Daun dan air panas didiamkan dalam gelas kaca, lalu plunger — batang dengan saringan logam halus — ditekan untuk menahan daun di dasar. Kapasitasnya yang besar membuatnya praktis untuk es teh dan teh herbal dalam jumlah banyak. Satu peringatan: meski sudah ditekan, daun tetap bersentuhan dengan air dan terus terekstraksi, jadi tuangkan semuanya ke teko lain atau cangkir segera setelah diseduh, atau cangkir terakhir akan terasa pahit."
+    },
+    {
+     "h": "6. Teko zisha — tanah liat yang mengingat teh",
+     "p": "Teko zisha adalah teko kecil yang terbuat dari tanah liat ungu (紫砂) dari Yixing, Tiongkok. Dibiarkan tanpa glasir, pori-pori halus tanah liatnya menyerap sedikit aroma teh pada setiap seduhan, dan teko yang terawat baik dikatakan membuat rasa tehnya semakin bulat seiring waktu. Daya serap yang sama berarti satu teko sebaiknya dikhususkan untuk satu keluarga teh — oolong di satu teko, puerh di teko lain. Ukurannya yang kecil cocok untuk teh yang diseduh berkali-kali, dan para penikmat setia menyimpan teko terpisah untuk setiap teh favorit."
+    },
+    {
+     "h": "7. Kyusu dan houhin — wadah untuk teh hijau Jepang",
+     "p": "Kyusu (急須) adalah teko Jepang satu tangan dengan gagang samping, dibentuk untuk sencha dan gyokuro — teh hijau yang diseduh sebentar dalam air yang lebih dingin — dan banyak yang memiliki jaring halus yang terpasang di ceratnya untuk menangkap daun-daun kecil. Houhin (宝瓶) adalah kyusu tanpa gagang, digenggam dalam telapak tangan untuk menuang; karena panas mencapai tangan secara langsung, ia membantu menilai suhu air, dan disukai untuk menyeduh gyokuro berkualitas."
+    },
+    {
+     "h": "8. Tetsubin — ketel besi untuk air, bukan untuk teh",
+     "p": "Tetsubin Jepang (鉄瓶), secara tegas, bukanlah alat seduh sama sekali, melainkan ketel besi cor untuk merebus air. Besinya yang berat menahan panas dengan sangat baik, dan air dari ketel besi sejak lama dikenal lembut. Versi berlapis enamel dijual untuk menyeduh, tetapi pada tetsubin tanpa lapisan, besi bertemu dengan tanin teh dan mengubah rasanya — aturan klasiknya adalah merebus air di dalamnya, dan menyeduh di wadah lain."
+    },
+    {
+     "h": "9. Peralatan matcha — chawan, chasen, chashaku",
+     "p": "Matcha tidak diseduh melainkan dikocok, jadi alatnya berbeda. Bubuk dimasukkan ke dalam chawan (mangkuk teh) yang lebar dan dalam, dan chasen — pengocok yang diukir dari sepotong bambu yang dibelah menjadi gigi-gigi halus — mengocoknya hingga menjadi busa yang lembut. Chashaku, sendok bambu ramping, menakar bubuknya, dan ayakan kecil mencegah gumpalan. Mangkuk itu sekaligus wadah seduh dan cangkir minum."
+    },
+    {
+     "h": "10. Pitcher keadilan dan cangkir — berbagi dan mencium aroma",
+     "p": "Gong dao bei, atau pitcher keadilan, menerima teh yang diseduh dari teko terlebih dahulu, meratakan kekuatannya sebelum dituangkan ke cangkir — adil bagi setiap peminum, seperti yang dijanjikan namanya, sehingga cangkir pertama dan terakhir rasanya sama. Dalam penyajian gongfu Taiwan, cangkir aroma yang tinggi untuk mencium dipasangkan dengan cangkir minum kecil tempat teh dituangkan. Cangkir itu sendiri juga penting: cangkir kecil dan tipis mengumpulkan aroma, dan bagian dalam yang putih menunjukkan warna asli cairan teh."
+    },
+    {
+     "h": "11. Botol cold-brew — menyeduh dengan menunggu",
+     "p": "Botol dengan saringan pada tutupnya, diisi daun dan air dingin lalu dibiarkan di lemari es selama beberapa jam, menghasilkan teh cold-brew. Tanpa air panas, rasa pahit tetap rendah dan rasa manis serta aroma menonjol — favorit musim panas untuk teh hijau, oolong, dan herbal. Ia lebih merupakan cara menunggu daripada alat seduh, tetapi ini adalah metode yang sesungguhnya dengan penanganan waktu dan suhunya sendiri."
+    },
+    {
+     "h": "Bahan mengubah rasa — porselen dan kaca",
+     "p": "Porselen memiliki permukaan halus dan tidak menyerap, sehingga tidak ada sisa teh sebelumnya yang tertinggal di cangkir berikutnya — bahan yang paling memaafkan bagi pemula yang menyeduh banyak jenis teh dalam satu wadah. Kaca memungkinkan Anda menyaksikan warna cairan dan daun yang mengembang, sebuah kenikmatan dengan teh hijau dan teh bunga mekar, tetapi kaca cepat kehilangan panas dan teh cepat dingin."
+    },
+    {
+     "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
+     "p": "Tanah liat zisha menyerap aroma sehingga ia milik satu keluarga teh; kekuatan besi adalah merebus air. Pada akhirnya, setiap bahan memiliki tugasnya sendiri: netralitas porselen menyampaikan rasa dengan setia, kaca memberi kenikmatan menyaksikan, zisha tumbuh bersama tehnya, dan besi mengurus airnya. Teh apa, dalam suasana apa, yang menentukan bahannya."
+    },
+    {
+     "h": "Bagaimana ukuran dan bentuk memengaruhi cangkir",
+     "p": "Teko kecil menjaga rasio daun terhadap air tetap tinggi, memusatkan aroma — bentuk yang tepat untuk seduhan gongfu dan banyak seduhan singkat. Teko besar menyeduh dalam jumlah banyak sekaligus untuk semeja peminum. Periksa juga detail praktisnya: cerat yang memotong aliran dengan bersih dan tutup yang pas sama pentingnya dengan penampilan. Cangkir mengikuti logika yang sama — cangkir kecil dan tipis mengumpulkan aroma dan memungkinkan Anda merasakan suhu setiap tegukan."
+    },
+    {
+     "h": "Memilih peralatan teh pertama Anda",
+     "p": "Mulailah dengan gaiwan porselen atau teko porselen kecil sekitar 100–150 ml dan dua cangkir. Bahan yang netral menampilkan setiap teh apa adanya, dan perawatannya mudah. Jika memisahkan daun dan air dengan tepat adalah yang terpenting, piao yi bei adalah pilihan pertama yang baik; jika kesederhanaan satu cangkir yang menang, pilihlah infuser keranjang. Nantinya, seiring dunia teh Anda meluas, menambahkan wadah khusus seperti teko zisha untuk satu keluarga teh adalah salah satu kenikmatan hobi yang tenang."
     }
    ],
    "tur": [
     {
-     "h": "Üç parça — gök, insan, yer",
-     "p": "Bir gaiwan üç parçadan oluşur: bir kapak, bir kâse ve bir tabak. Geleneksel olarak kapak göğe, tabak yere, aralarındaki kâse ise insana benzetilir; bu yüzden bazen 'üç yetenek kâsesi' diye de anılır. Kapak ayrıca aromayı hapseder; demledikten sonra kapağı kaldırıp iç yüzünü koklamak, gaiwan kullanmanın küçük keyiflerindendir."
+     "h": "Çay demlemenin neden bu kadar çok yolu var?",
+     "p": "Aynı yapraklar farklı kaplarda farklı tat verir. Her alet ısıyı farklı tutar, yapraklara açılması için farklı miktarda alan verir ve kendi tarzında süzer — böylece her çay kültürü, çayına uyan kabı geliştirdi. Bu rehber, insanların bugün gerçekten kullandığı demleme aletlerini popülerlik sırasına göre ele alıyor."
     },
     {
-     "h": "Adım adım demleme",
-     "p": "Önce gaiwanı sıcak suyla ısıtın, o suyu dökün ve çay yapraklarını ekleyin. Taze su dökün, kapağı kapatın ve çayı kısa süre demlenmeye bırakın; sonra kapağın kenarıyla yüzeydeki köpüğü sıyırın. Yaprak miktarı çaya göre değişir ama gaiwanın yaklaşık üçte birini doldurmak iyi bir başlangıç noktasıdır."
+     "h": "1. Kupa ve çay demleme süzgeci — hepsinin en yaygını",
+     "p": "Muhtemelen her şeyden çok kupada çay demlenir. Kupanın içine asılan, yaprakla doldurulup demleme bitince çıkarılan bir sepet süzgeç, yıkanması basit ve tek fincan için tam ölçüsündedir; çay poşeti de aynı fikrin bir uzantısıdır. Küçük bir top süzgecin içine sıkıştırılan yapraklar düzgün açılamaz, bu yüzden dökme çay için kupayı dolduran geniş bir sepet daha iyi bir alettir. Evde ya da masasında dökme çaya başlayan çoğu kişi için sahip olunan ilk çay gereci budur."
     },
     {
-     "h": "Dökerken — kapaktaki aralık anahtardır",
-     "p": "Kapağı hafifçe eğin ki çayın akacağı küçük bir aralık açılsın. Kâsenin kenarını başparmağınız ile orta parmağınız arasında tutun ve işaret parmağınızla kapağın üstüne hafifçe bastırarak yerinde kalmasını sağlayın. Bileğinizi eğin; yalnızca sıvı dökülür, kapak yaprakları geride tutar. Aralık çok geniş olursa yapraklar da kaçar, bu yüzden başta dar tutun."
+     "h": "2. Demlik — paylaşmak için bir kap",
+     "p": "Batılı demlik, siyah çay kültürünün kalbidir: yerleşik süzgeçli porselen veya çelik gövdesiyle bir seferde birkaç fincan demler ve paylaşılır, bazen sıcak kalsın diye bir çay örtüsünün (tea cosy) altında tutulur. İngiliz ikindi çayının büyük demlikleri klasik örnektir. Yapraklar demliğin içinde serbestçe yüzer, böylece tat dengeli çıkar ve çok fincan gerektiğinde parlar. Bedeli hacimdir — bir ya da iki kişi için küçük bir demliğin defalarca demlendiği gongfu demlemesinden farklı bir dünyadır."
     },
     {
-     "h": "Elinizi yaktığında",
-     "p": "Gaiwan tutulamayacak kadar sıcaksa, genellikle fazla doldurmuşsunuz demektir. Yalnızca onda sekizine kadar doldurun; hâlâ sıcaksa tabağından tutup kaldırın ve öyle taşıyın. Kenarı hafifçe dışa kıvrılan bir gaiwan, parmaklarınızın değdiği yerde daha serin kalır; bu da onu yeni başlayanlar için dostane bir seçim yapar."
+     "h": "3. Gaiwan — Çin çayının temel kabı",
+     "p": "Bir kapak, bir kâse ve bir tabak: gaiwan, Çin çayındaki en temel demleme kabıdır. Kapağı eğin ve aralıktan dökün; neredeyse her şeyi demleyebilir — oolong, yeşil, beyaz ya da siyah çay. Kapağı kaldırıp üzerindeki aromayı koklamak, bir çayın nasıl değerlendirildiğinin bir parçasıdır; gaiwan çayın tadını kendinden bir şey katmadan gösterdiği için tadım ve değerlendirme için de standart kaptır. Yıkanması kolaydır, ama başlangıçta yalnızca yaklaşık yüzde 80 doldurun — ağzına kadar dolu bir gaiwan elde sıcak olur."
     },
     {
-     "h": "Neden yeni başlayanlara uygun",
-     "p": "Gaiwanın yıkanması basittir ve kapağı açabildiğiniz için yaprakların demlenirken açılışını izleyebilirsiniz. Demleme süresini özgürce kontrol edersiniz; bu da her çayın tatlı noktasını bulmayı kolaylaştırır. Ayrıca ucuzdur, bu yüzden ilk çay gereci olarak sıkça önerilir."
-    }
-   ],
-   "si": [
-    {
-     "h": "කොටස් තුන — ස්වර්ගය, මිනිසුන්, පොළොව",
-     "p": "ගයිවාන් එකක කොටස් තුනක් ඇත: පියනක්, බඳුනක් සහ පීරිසියක්. සම්ප්‍රදායිකව පියන ස්වර්ගයටත්, පීරිසිය පොළොවටත්, ඒ අතර ඇති බඳුන මිනිසුන්ටත් සමාන කළ නිසා, එය සමහර විට 'කුසලතා තුනේ බඳුන' ලෙස හැඳින්වේ. පියන සුවඳ ද රඳවා ගනී, එබැවින් තේ නිවා ගත් පසු එය ඔසවා පියනේ ඇතුළු පැත්තේ සුවඳ බැලීම ගයිවාන් එකක් භාවිතා කිරීමේ කුඩා සතුටකි."
+     "h": "Gaiwan kullanmak — ısıtma, dökme ve sıcaklık",
+     "p": "Gaiwan'ın üç parçası eski bir sembolizm taşır: kapak gökyüzü, tabak yeryüzü ve aradaki kâse insandır — diğer adı olan üç güç kâsesi (三才碗) buradan gelir. Demlemek için önce gaiwan'ı sıcak suyla ısıtıp suyu dökün, sonra yaprakları ekleyin; kâsenin hacminin yaklaşık üçte biri iyi bir başlangıç miktarıdır. Suyu dökün, kapağını kapatın, kısaca demleyin ve yüzeydeki köpüğü kapakla sıyırın. Dökerken kapağı hafifçe eğerek küçük bir aralık açın, kâsenin kenarını başparmağınız ile orta parmağınız arasında tutarken işaret parmağınızla kapağı yerinde bastırın ve bileğinizi eğin — dem dışarı akarken yapraklar kapağın arkasında kalır. Elde tutmak için fazla sıcak geliyorsa, olağan neden aşırı doldurmaktır: yalnızca yaklaşık yüzde 80'e kadar doldurun, hâlâ sıcaksa gaiwan'ın tamamını tabağından kaldırın. Kenarı hafifçe dışa doğru açılan bir gaiwan parmak uçlarında da daha serin kalır, bu da onu iyi bir başlangıç parçası yapar. Yıkanması kolay ve yaprakların açılışını izlemeye açık olan gaiwan, en çok tavsiye edilen ilk demleme kabıdır."
     },
     {
-     "h": "තේ නිවීම, පියවරෙන් පියවර",
-     "p": "පළමුව ගයිවාන් එක උණු ජලයෙන් රත් කර, ඒ ජලය ඉවත දමා, තේ කොළ දමන්න. අලුත් ජලය වත් කර, පියනෙන් වසා, තේ ටික වේලාවක් නිවෙන්නට හරින්න; ඉන්පසු පියනේ දාරයෙන් මතුපිට ඇති පෙණ ඉවත් කරන්න. තේ කොළ ප්‍රමාණය තේ වර්ගය අනුව වෙනස් වේ, නමුත් ගයිවාන් එකෙන් තුනෙන් එකක් පමණ පිරවීම ආරම්භ කිරීමට හොඳ තැනකි."
+     "h": "4. Piao yi bei — bir düğmeye basarak süzme",
+     "p": "Piao yi bei (飄逸杯), Tayvan'dan modern bir demleme aletidir. Yapraklar ve su üst bölmeye konur; dem hazır olduğunda bir düğmeye basmak, çayı bir filtreden geçirerek aşağıdaki fincana ya da sürahiye boşaltır ve yaprakları geride bırakır. Yaprak ile su tam seçilen anda ayrıldığı için fazla demleme neredeyse imkânsızdır ve tek düğmeli rutin, mutfağa olduğu kadar çalışma masasına da uygundur. Gongfu çayının ritüeli ile çay poşetinin uzlaşması arasında duran bu alet, özellikle dökme çaya yeni başlayanlar arasında popülerdir."
     },
     {
-     "h": "වත් කිරීම — පියනේ හිඩැසයි වැදගත් වන්නේ",
-     "p": "තේ ගලා යාමට කුඩා හිඩැසක් විවෘත වන පරිදි පියන මදක් ඇල කරන්න. ඔබේ මාපටැඟිල්ල සහ මැද ඇඟිල්ල අතර බඳුනේ දාරය අල්ලා, දබරැඟිල්ලෙන් පියනේ මුදුන මෘදුව තද කර එය තබා ගන්න. මැණික් කටුව ඇල කළ විට දියරය පමණක් වත් වන අතර, පියන කොළ රඳවා ගනී. හිඩැස අධිකව විශාල නම් කොළ ද පිටතට එන බැවින්, මුලදී එය පටුව තබා ගන්න."
+     "h": "5. French press — çay demleyen bir kahve aleti",
+     "p": "French press kahve için tasarlanmıştır ama çay için de yaygın olarak kullanılır. Yapraklar ve sıcak su cam haznede bekler, sonra piston — ince metal filtreli bir çubuk — bastırılarak yapraklar dibe sabitlenir. Büyük kapasitesi, onu buzlu çay ve bitki çaylarını bol miktarda hazırlamak için kullanışlı kılar. Bir uyarı: bastırılmış olsa bile yapraklar suyla temas hâlinde kalır ve öz çıkarmaya devam eder, bu yüzden demlenir demlenmez her şeyi başka bir demliğe ya da fincanlara boşaltın, yoksa son fincan acılaşır."
     },
     {
-     "h": "එය අධිකව රත් වූ විට",
-     "p": "ගයිවාන් එක අල්ලන්නට බැරි තරම් රත් වී ඇත්නම්, සාමාන්‍යයෙන් ඔබ එය අධිකව පුරවා ඇත. දහයෙන් අටක් පමණ පමණක් පුරවන්න, තවමත් රත් නම්, පීරිසියෙන් එය ඔසවා ගෙනයන්න. දාරය මදක් පිටතට පැතිරෙන ගයිවාන් එකක් ඔබේ ඇඟිලි ස්පර්ශ වන තැන සිසිල්ව පවතින බැවින්, එය ආරම්භකයින්ට හිතකාමී තේරීමකි."
+     "h": "6. Zisha demliği — çayı hatırlayan kil",
+     "p": "Zisha demliği, Çin'in Yixing bölgesinin mor kilinden (紫砂) yapılan küçük bir demliktir. Sırsız bırakılan kilin ince gözenekleri her demlemede çayın aromasından birazını içine çeker ve iyi kullanılmış bir demliğin zamanla çayının tadını yumuşattığı söylenir. Aynı emicilik, bir demliğin tek bir çay ailesine adanması gerektiği anlamına gelir — birinde oolong, diğerinde puerh. Küçük boyutları, defalarca demlenen çaylara uygundur ve tutkulu içiciler her favori çayları için ayrı bir demlik bulundurur."
     },
     {
-     "h": "එය ආරම්භකයින්ට සුදුසු ඇයි",
-     "p": "ගයිවාන් එකක් සේදීම සරලය, තවද පියන විවෘත කළ හැකි නිසා තේ නිවෙන විට කොළ දිග හැරෙන ආකාරය ඔබට බලා සිටිය හැකිය. නිවෙන වේලාව ඔබට නිදහසේ පාලනය කළ හැකි බැවින්, එක් එක් තේ වල රසවත්ම තැන සොයා ගැනීම පහසුය. එය මිල අඩු ද වන අතර, එය බොහෝ විට පළමු තේ භාජනය ලෙස නිර්දේශ වන්නේ එබැවිනි."
+     "h": "7. Kyusu ve houhin — Japon yeşil çayı için kaplar",
+     "p": "Kyusu (急須), yan saplı, tek elle kullanılan bir Japon demliğidir; daha serin suda kısa süre demlenen yeşil çaylar olan sencha ve gyokuroya göre şekillenmiştir ve birçoğunun ağzında küçük yaprakları yakalamak için yerleşik ince bir süzgeç bulunur. Houhin (宝瓶), sapsız bir kyusudur; dökmek için avuç içinde tutulur ve ısı ele doğrudan ulaştığı için suyun sıcaklığını değerlendirmeye yardımcı olur; kaliteli gyokuro demlemek için çok sevilir."
+    },
+    {
+     "h": "8. Tetsubin — su için demir bir kettle, çay için değil",
+     "p": "Japonya'nın tetsubin'i (鉄瓶), kesin konuşmak gerekirse, bir demleme aleti değil, su kaynatmak için dökme demir bir kettle'dır. Ağır demiri ısıyı mükemmel tutar ve demir bir kettle'dan gelen suyun yumuşaklığıyla uzun süredir bir ünü vardır. Emaye kaplı versiyonları demleme için satılır, ancak kaplamasız bir tetsubin'de demir, çayın tanenleriyle buluşur ve tadı değiştirir — klasik kural, suyu onda kaynatmak ve demlemeyi başka bir şeyde yapmaktır."
+    },
+    {
+     "h": "9. Matcha gereçleri — chawan, chasen, chashaku",
+     "p": "Matcha demlenmez, çırpılır; bu yüzden aletleri farklıdır. Toz, geniş ve derin bir chawan'a (çay kâsesi) konur ve tek parça bambunun ince dişlere ayrılmasıyla oyulmuş bir çırpıcı olan chasen, onu pürüzsüz bir köpüğe dönüştürür. İnce bir bambu kaşık olan chashaku tozu ölçer ve küçük bir elek topakları engeller. Kâse hem demleme kabı hem de içme fincanıdır."
+    },
+    {
+     "h": "10. Adalet sürahisi ve fincan — paylaşmak ve koklamak",
+     "p": "Gong dao bei, yani adalet sürahisi, demlenmiş çayı önce demlikten alır ve fincanlara dökülmeden önce gücünü eşitler — adının vaat ettiği gibi her içiciye adildir, böylece ilk fincan ile son fincan aynı tadı verir. Tayvan gongfu servisinde, koklamak için uzun bir aroma fincanı, içine döküldüğü küçük içme fincanıyla eşleştirilir. Fincanların kendisi de önemlidir: küçük, ince fincanlar aromayı toplar ve beyaz bir iç yüzey çayın gerçek rengini gösterir."
+    },
+    {
+     "h": "11. Soğuk demleme şişesi — bekleyerek demleme",
+     "p": "Kapağında süzgeç bulunan, yaprak ve soğuk suyla doldurulup buzdolabında birkaç saat bırakılan bir şişe, soğuk demleme çay yapar. Sıcak su söz konusu olmadığı için acılık düşük kalır, tatlılık ve aroma öne çıkar — yeşil çay, oolong ve bitki çayları için bir yaz favorisidir. Bir demleme aletinden çok bir bekleme yoludur, ama zaman ve sıcaklıkla kendi ilişkisi olan gerçek bir yöntemdir."
+    },
+    {
+     "h": "Malzeme tadı değiştirir — porselen ve cam",
+     "p": "Porselenin pürüzsüz, emici olmayan bir yüzeyi vardır; böylece bir önceki çaydan hiçbir şey sonraki fincana kalmaz — tek bir kapta birçok çay türü demleyen bir başlangıç için en bağışlayıcı malzemedir. Cam, çayın rengini ve yaprakların açılışını izlemenizi sağlar; yeşil çaylar ve çiçek çaylarıyla bir zevktir, ama ısıyı çabuk kaybeder ve çay hızla soğur."
+    },
+    {
+     "h": "Malzeme tadı değiştirir — zisha kili ve demir",
+     "p": "Zisha kili aromayı emer ve bu yüzden tek bir çay ailesine aittir; demirin gücü su kaynatmaktır. Sonunda her malzemenin kendi işi vardır: porselenin tarafsızlığı tadı sadakatle taşır, cam izleme zevkini verir, zisha çayıyla birlikte büyür ve demir suyu üstlenir. Hangi çay, hangi ortamda — malzemeyi bu belirler."
+    },
+    {
+     "h": "Boyut ve şekil fincanı nasıl etkiler",
+     "p": "Küçük bir demlik, yaprak-su oranını yüksek tutarak aromayı yoğunlaştırır — gongfu demlemesi ve çok sayıda kısa demleme için doğru şekildir. Büyük bir demlik, bir masa dolusu içici için bir seferde bol miktarda demler. Pratik ayrıntıları da kontrol edin: akışı temiz kesen bir ağız ve iyi oturan bir kapak, görünüm kadar önemlidir. Fincanlar da aynı mantığı izler — küçük, ince fincanlar aromayı toplar ve her yudumun sıcaklığını hissetmenizi sağlar."
+    },
+    {
+     "h": "İlk çay gereçlerinizi seçmek",
+     "p": "Bir porselen gaiwan ya da yaklaşık 100–150 ml'lik küçük bir porselen demlik ve iki fincanla başlayın. Tarafsız malzeme her çayı olduğu gibi gösterir ve bakımı kolaydır. Yaprağı sudan tam olarak ayırmak en önemli şeyse, piao yi bei iyi bir ilk seçimdir; tek fincanlık sadelik kazanırsa, onu bir sepet süzgeç yapın. Daha sonra, çay dünyanız genişledikçe, tek bir çay ailesi için zisha demliği gibi özel bir kap eklemek, bu hobinin sessiz zevklerinden biridir."
     }
    ],
    "es": [
     {
-     "h": "Las tres partes: cielo, personas y tierra",
-     "p": "Un gaiwan tiene tres partes: una tapa, un cuenco y un platillo. Tradicionalmente, la tapa se comparaba con el cielo, el platillo con la tierra y el cuenco entre ambos con las personas, por lo que a veces se le llama el «cuenco de los tres talentos». La tapa también atrapa el aroma, así que levantarla después de preparar el té y oler su interior es uno de los pequeños placeres de usar un gaiwan."
+     "h": "¿Por qué hay tantas maneras de preparar té?",
+     "p": "Las mismas hojas saben distinto en recipientes distintos. Cada utensilio retiene el calor de otra manera, da a las hojas un espacio diferente para abrirse y filtra a su modo, así que cada cultura del té desarrolló el recipiente que convenía a su té. Esta guía recorre los métodos que la gente realmente usa hoy, en orden de popularidad."
     },
     {
-     "h": "Preparación, paso a paso",
-     "p": "Primero calienta el gaiwan con agua caliente, desecha esa agua y agrega las hojas de té. Vierte agua fresca, cubre con la tapa y deja reposar el té por poco tiempo; luego retira la espuma de la superficie con el borde de la tapa. La cantidad de hojas varía según el té, pero llenar cerca de un tercio del gaiwan es un buen punto de partida."
+     "h": "1. La taza y el infusor de té — la taza más común de todas",
+     "p": "Probablemente se prepara más té en una taza que en cualquier otro recipiente. Un infusor de cesta colgado dentro de una taza, lleno de hojas y retirado cuando la infusión está lista, es fácil de lavar y exacto para una sola taza; la bolsita de té es una extensión de la misma idea. Las hojas apretadas en un infusor de bola pequeño no pueden abrirse bien, así que para el té en hojas sueltas es mejor una cesta amplia que llene la taza. Para la mayoría de quienes empiezan con el té en hojas en casa o en un escritorio, este es el primer utensilio que tienen."
     },
     {
-     "h": "Al verter: la abertura de la tapa es la clave",
-     "p": "Inclina la tapa ligeramente para que se abra una pequeña abertura por donde fluya el té. Sostén el borde del cuenco entre el pulgar y el dedo medio, y presiona suavemente la parte superior de la tapa con el dedo índice para mantenerla en su lugar. Inclina la muñeca y solo saldrá el líquido, mientras la tapa retiene las hojas. Si la abertura es demasiado ancha, las hojas también se escaparán, así que al principio mantenla estrecha."
+     "h": "2. La tetera — una jarra para compartir",
+     "p": "La tetera occidental es el corazón de la cultura del té negro: un cuerpo de porcelana o acero con un filtro incorporado, que prepara varias tazas a la vez para compartir, a veces bajo una funda térmica para mantener el calor. Las teteras grandes del té de la tarde inglés son el ejemplo clásico. Las hojas nadan libremente en la tetera, así que el sabor sale uniforme, y brilla cuando se necesitan muchas tazas. La contrapartida es el volumen: es un mundo distinto al de la infusión gongfu, donde una tetera pequeña se vuelve a infusionar muchas veces para una o dos personas."
     },
     {
-     "h": "Cuando se siente demasiado caliente",
-     "p": "Si el gaiwan está demasiado caliente para sostenerlo, por lo general lo llenaste demasiado. Llénalo solo hasta unas ocho décimas partes y, si aún está caliente, levántalo y muévelo por el platillo. Un gaiwan cuyo borde se ensancha ligeramente hacia afuera se mantiene más fresco donde tocan tus dedos, lo que lo convierte en una opción amable para principiantes."
+     "h": "3. La gaiwan — el recipiente básico del té chino",
+     "p": "Una tapa, un cuenco y un platillo: la gaiwan es el utensilio más básico del té chino. Inclina la tapa y vierte por la rendija, y puede preparar casi cualquier cosa: té oolong, verde, blanco o negro. Levantar la tapa para oler el aroma que queda en ella forma parte de cómo se juzga un té, y como la gaiwan muestra el sabor del té sin añadir nada propio, también es el recipiente estándar para catar y evaluar. Es fácil de lavar, pero al principio llénala solo hasta un 80 por ciento aproximadamente: una gaiwan hasta el borde quema al sostenerla."
     },
     {
-     "h": "Por qué es ideal para principiantes",
-     "p": "Un gaiwan es fácil de lavar y, como puedes abrir la tapa, puedes ver cómo se despliegan las hojas mientras se prepara el té. Controlas el tiempo de infusión con libertad, lo que facilita encontrar el punto ideal de cada té. También es económico, por lo que a menudo se recomienda como la primera pieza de utensilios para té."
+     "h": "Cómo usar un gaiwan: calentar, servir y el calor",
+     "p": "Las tres piezas del gaiwan tienen un simbolismo antiguo: la tapa es el cielo, el platillo es la tierra y el cuenco entre ambos es la persona; de ahí su otro nombre, el cuenco de los tres poderes (三才碗). Para preparar, primero calienta el gaiwan con agua caliente y deséchala, luego añade las hojas; alrededor de un tercio del volumen del cuenco es una buena cantidad para empezar. Vierte el agua, tapa, deja infusionar brevemente y retira con la tapa cualquier espuma de la superficie. Para servir, inclina la tapa para abrir una pequeña rendija, sujeta el borde del cuenco entre el pulgar y el dedo corazón con el índice presionando la tapa en su sitio, y gira la muñeca: el licor sale mientras las hojas quedan detrás de la tapa. Si se siente demasiado caliente al sostenerlo, la causa habitual es llenarlo en exceso: llénalo solo hasta aproximadamente el 80 por ciento, y si aún quema, levanta todo el gaiwan por su platillo. Un gaiwan cuyo borde se abre ligeramente hacia fuera también se mantiene más fresco al tacto, lo que lo convierte en una buena pieza para principiantes. Fácil de lavar y abierto para ver cómo se despliegan las hojas, el gaiwan es el recipiente más recomendado para empezar."
+    },
+    {
+     "h": "4. El piao yi bei — filtrar con solo pulsar un botón",
+     "p": "El piao yi bei (飄逸杯) es un utensilio moderno de Taiwán. Las hojas y el agua van en la cámara superior; cuando la infusión está lista, al pulsar un botón el licor baja a través de un filtro hasta la taza o el servidor de abajo, dejando las hojas atrás. Como la hoja y el agua se separan exactamente en el momento elegido, es casi imposible sobreinfusionar, y la rutina de un solo botón conviene tanto a un escritorio como a una cocina. Situado entre el ritual del té gongfu y el compromiso de la bolsita de té, es especialmente popular entre quienes empiezan con el té en hojas."
+    },
+    {
+     "h": "5. La prensa francesa — una herramienta de café que prepara té",
+     "p": "La prensa francesa fue diseñada para el café, pero se usa mucho para el té. Las hojas y el agua caliente reposan en el vaso de vidrio, y luego se presiona el émbolo —una varilla con un filtro metálico fino— para sujetar las hojas en el fondo. Su gran capacidad la hace práctica para té helado y tisanas en cantidad. Una precaución: incluso con el émbolo bajado, las hojas siguen en contacto con el agua y continúan extrayéndose, así que vierte todo en otra jarra o en las tazas en cuanto esté preparado, o la última taza saldrá amarga."
+    },
+    {
+     "h": "6. La tetera de zisha — arcilla que recuerda el té",
+     "p": "La tetera de zisha es una tetera pequeña hecha con la arcilla púrpura (紫砂) de Yixing, China. Sin esmaltar, los finos poros de la arcilla absorben un poco del aroma del té en cada infusión, y se dice que una tetera bien usada redondea con el tiempo el sabor de su té. Esa misma capacidad de absorción significa que una tetera debe dedicarse a una sola familia de té: oolong en una, puerh en otra. Su tamaño pequeño conviene a los tés que se infusionan muchas veces, y los bebedores dedicados guardan una tetera aparte para cada favorito."
+    },
+    {
+     "h": "7. Kyusu y houhin — recipientes para el té verde japonés",
+     "p": "La kyusu (急須) es una tetera japonesa de una mano con asa lateral, pensada para el sencha y el gyokuro —tés verdes que se infusionan brevemente en agua más fría— y muchas tienen una malla fina incorporada en el pico para retener las hojas pequeñas. La houhin (宝瓶) es una kyusu sin asa, que se sostiene en la palma para verter; como el calor llega directamente a la mano, ayuda a juzgar la temperatura del agua, y es muy apreciada para preparar gyokuro fino."
+    },
+    {
+     "h": "8. La tetsubin — una tetera de hierro para el agua, no para el té",
+     "p": "La tetsubin (鉄瓶) de Japón es, en rigor, no un utensilio de infusión sino una tetera de hierro fundido para hervir agua. Su hierro pesado retiene el calor de maravilla, y el agua de una tetera de hierro tiene una larga reputación de suavidad. Las versiones con revestimiento de esmalte se venden para infusionar, pero en una tetsubin sin revestimiento el hierro se encuentra con los taninos del té y cambia el sabor: la regla clásica es hervir el agua en ella e infusionar en otra cosa."
+    },
+    {
+     "h": "9. Utensilios para matcha — chawan, chasen, chashaku",
+     "p": "El matcha no se infusiona, se bate, así que sus utensilios son diferentes. El polvo va a un chawan (cuenco de té) ancho y profundo, y un chasen —un batidor tallado en una sola pieza de bambú dividida en finas púas— lo bate hasta lograr una espuma suave. Un chashaku, una cucharilla fina de bambú, mide el polvo, y un tamiz pequeño evita los grumos. El cuenco es a la vez el recipiente de preparación y la taza para beber."
+    },
+    {
+     "h": "10. La jarra de la equidad y la taza — compartir y oler",
+     "p": "La gong dao bei, o jarra de la equidad, recibe primero el té preparado de la tetera, igualando su intensidad antes de verterlo en las tazas —justa con cada bebedor, como promete su nombre, para que la primera taza y la última sepan igual. En el servicio gongfu taiwanés, una taza alta para oler el aroma se combina con la tacita en la que se vierte para beber. Las tazas también importan: las tazas pequeñas y finas concentran el aroma, y un interior blanco muestra el color verdadero del licor."
+    },
+    {
+     "h": "11. La botella para infusión en frío — preparar esperando",
+     "p": "Una botella con un filtro en la tapa, llena de hojas y agua fría y dejada en la nevera unas horas, hace té en frío. Sin agua caliente de por medio, el amargor se mantiene bajo y la dulzura y el aroma salen a relucir: un favorito del verano para el té verde, el oolong y las tisanas. Es menos un utensilio de infusión que una manera de esperar, pero es un método genuino con su propio manejo del tiempo y la temperatura."
+    },
+    {
+     "h": "El material cambia el sabor — porcelana y vidrio",
+     "p": "La porcelana tiene una superficie lisa y no absorbente, así que nada del último té queda en la siguiente taza: el material más indulgente para un principiante que prepara muchos tipos de té en un solo recipiente. El vidrio permite ver el color del licor y cómo se despliegan las hojas, un placer con los tés verdes y los tés florecientes, pero pierde calor rápidamente y el té se enfría pronto."
+    },
+    {
+     "h": "El material cambia el sabor — arcilla zisha y hierro",
+     "p": "La arcilla zisha absorbe el aroma y por eso pertenece a una sola familia de té; la fortaleza del hierro es hervir el agua. Al final, cada material tiene su propio trabajo: la neutralidad de la porcelana transmite el sabor con fidelidad, el vidrio da el placer de mirar, la zisha crece con su té y el hierro se encarga del agua. Qué té, en qué contexto, decide el material."
+    },
+    {
+     "h": "Cómo el tamaño y la forma afectan a la taza",
+     "p": "Una tetera pequeña mantiene alta la proporción de hoja y agua, concentrando el aroma: la forma adecuada para la infusión gongfu y muchas infusiones cortas. Una tetera grande prepara una cantidad generosa de una vez para una mesa de bebedores. Revisa también los detalles prácticos: un pico que corte el chorro con limpieza y una tapa que encaje bien importan tanto como el aspecto. Las tazas siguen la misma lógica: las tazas pequeñas y finas concentran el aroma y te dejan sentir la temperatura de cada sorbo."
+    },
+    {
+     "h": "Cómo elegir tu primer utensilio",
+     "p": "Empieza con una gaiwan de porcelana o una tetera pequeña de porcelana de unos 100–150 ml y dos tazas. El material neutro muestra cada té tal como es, y el cuidado es fácil. Si lo más importante es separar hoja y agua con precisión, un piao yi bei es una buena primera elección; si gana la sencillez de una sola taza, que sea un infusor de cesta. Más tarde, a medida que tu mundo del té se amplía, añadir un recipiente dedicado como una tetera de zisha para una familia de té es uno de los placeres tranquilos de esta afición."
     }
    ],
    "fr": [
     {
-     "h": "Les trois parties — le ciel, l'humain, la terre",
-     "p": "Un gaiwan se compose de trois parties : un couvercle, un bol et une soucoupe. Traditionnellement, le couvercle était comparé au ciel, la soucoupe à la terre, et le bol entre les deux aux humains, ce qui lui vaut parfois le nom de « bol des trois talents ». Le couvercle retient aussi le parfum, si bien que le soulever après l'infusion et sentir l'intérieur du couvercle est l'un des petits plaisirs du gaiwan."
+     "h": "Pourquoi y a-t-il tant de façons d'infuser le thé ?",
+     "p": "Les mêmes feuilles n'ont pas le même goût selon le récipient. Chaque ustensile garde la chaleur différemment, laisse aux feuilles un espace différent pour s'ouvrir et filtre à sa manière — chaque culture du thé a donc développé le récipient adapté à son thé. Ce guide passe en revue les méthodes que les gens utilisent vraiment aujourd'hui, par ordre de popularité."
     },
     {
-     "h": "L'infusion, étape par étape",
-     "p": "Réchauffez d'abord le gaiwan avec de l'eau chaude, jetez cette eau, puis ajoutez les feuilles de thé. Versez de l'eau fraîche, couvrez avec le couvercle et laissez infuser brièvement ; ensuite, écumez la mousse éventuelle à la surface avec le bord du couvercle. La quantité de feuilles varie selon le thé, mais remplir environ un tiers du gaiwan est un bon point de départ."
+     "h": "1. La tasse et l'infuseur à thé — la tasse la plus courante de toutes",
+     "p": "C'est sans doute dans une tasse que l'on infuse le plus de thé. Un infuseur panier suspendu dans une tasse, rempli de feuilles et retiré une fois l'infusion terminée, est simple à laver et précis pour une seule tasse ; le sachet de thé est le prolongement de la même idée. Des feuilles tassées dans un petit infuseur boule ne peuvent pas s'ouvrir correctement, donc pour le thé en vrac, un panier spacieux qui remplit la tasse est le meilleur outil. Pour la plupart des gens qui débutent le thé en vrac à la maison ou au bureau, c'est le premier accessoire qu'ils possèdent."
     },
     {
-     "h": "Verser — l'entrebâillement du couvercle est la clé",
-     "p": "Inclinez légèrement le couvercle pour ouvrir un petit espace par lequel le thé peut s'écouler. Tenez le bord du bol entre le pouce et le majeur, et appuyez doucement sur le dessus du couvercle avec l'index pour le maintenir en place. Inclinez le poignet : seul le liquide s'écoule, tandis que le couvercle retient les feuilles. Si l'espace est trop large, les feuilles s'échappent aussi ; gardez-le donc étroit au début."
+     "h": "2. La théière — un pot à partager",
+     "p": "La théière occidentale est au cœur de la culture du thé noir : un corps en porcelaine ou en acier avec un filtre intégré, qui infuse plusieurs tasses à la fois à partager, parfois sous un couvre-théière pour garder la chaleur. Les grandes théières de l'afternoon tea anglais en sont l'exemple classique. Les feuilles nagent librement dans la théière, le goût en ressort donc homogène, et elle excelle quand il faut beaucoup de tasses. Le revers, c'est le volume — un monde différent de l'infusion gongfu, où une petite théière est réinfusée de nombreuses fois pour une ou deux personnes."
     },
     {
-     "h": "Quand il semble trop chaud",
-     "p": "Si le gaiwan est trop chaud pour être tenu, c'est généralement que vous l'avez trop rempli. Ne le remplissez qu'aux huit dixièmes environ, et s'il reste chaud, soulevez-le et déplacez-le par la soucoupe. Un gaiwan dont le bord s'évase légèrement vers l'extérieur reste plus frais là où vos doigts le touchent, ce qui en fait un choix accueillant pour les débutants."
+     "h": "3. La gaiwan — le récipient de base du thé chinois",
+     "p": "Un couvercle, un bol et une soucoupe : la gaiwan est l'infuseur le plus élémentaire du thé chinois. Inclinez le couvercle et versez par l'entrebâillement, et elle peut infuser presque tout — oolong, thé vert, blanc ou noir. Soulever le couvercle pour sentir le parfum qui s'y est déposé fait partie de la façon de juger un thé, et comme la gaiwan montre le goût du thé sans rien y ajouter, c'est aussi le récipient de référence pour la dégustation et l'évaluation. Elle se lave facilement, mais au début ne la remplissez qu'à environ 80 pour cent : une gaiwan pleine à ras bord est chaude à tenir."
     },
     {
-     "h": "Pourquoi il convient aux débutants",
-     "p": "Un gaiwan est simple à laver, et comme on peut ouvrir le couvercle, on peut regarder les feuilles se déployer pendant l'infusion. Vous contrôlez librement le temps d'infusion, ce qui permet de trouver facilement le point d'équilibre de chaque thé. Il est aussi peu coûteux, et c'est pourquoi on le recommande si souvent comme première pièce d'ustensiles à thé."
-    }
-   ],
-   "ne": [
-    {
-     "h": "तीन भाग — स्वर्ग, मानिस, पृथ्वी",
-     "p": "गाइवानका तीन भाग हुन्छन्: ढक्कन, कचौरा र थाली। परम्परागत रूपमा ढक्कनलाई स्वर्गसँग, थालीलाई पृथ्वीसँग, र बीचको कचौरालाई मानिससँग तुलना गरिन्थ्यो, त्यसैले यसलाई कहिलेकाहीं 'तीन प्रतिभाको कचौरा' पनि भनिन्छ। ढक्कनले सुगन्ध पनि थुन्छ, त्यसैले चिया बनेपछि ढक्कन उठाएर त्यसको भित्री भाग सुँघ्नु गाइवान प्रयोग गर्ने सानो आनन्दहरूमध्ये एक हो।"
+     "h": "Utiliser un gaiwan — réchauffer, verser et gérer la chaleur",
+     "p": "Les trois pièces du gaiwan portent un symbolisme ancien : le couvercle est le ciel, la soucoupe est la terre, et le bol entre les deux est la personne — d'où son autre nom, le bol des trois puissances (三才碗). Pour infuser, réchauffez d'abord le gaiwan avec de l'eau chaude et jetez-la, puis ajoutez les feuilles ; environ un tiers du volume du bol est une bonne quantité de départ. Versez l'eau, couvrez, laissez infuser brièvement et écumez la surface avec le couvercle. Pour verser, inclinez le couvercle afin d'ouvrir un petit interstice, tenez le bord du bol entre le pouce et le majeur avec l'index appuyé sur le couvercle pour le maintenir en place, puis basculez le poignet — la liqueur s'écoule tandis que les feuilles restent derrière le couvercle. S'il semble trop chaud à tenir, la cause habituelle est un remplissage excessif : ne le remplissez qu'à environ 80 pour cent, et s'il est encore chaud, soulevez l'ensemble du gaiwan par sa soucoupe. Un gaiwan dont le bord s'évase légèrement vers l'extérieur reste aussi plus frais au bout des doigts, ce qui en fait une bonne pièce pour débuter. Facile à laver et ouvert pour regarder les feuilles se déployer, le gaiwan est le récipient le plus recommandé pour commencer."
     },
     {
-     "h": "चिया बनाउने तरिका, चरणबद्ध रूपमा",
-     "p": "पहिले गाइवानलाई तातो पानीले तताउनुहोस्, त्यो पानी फाल्नुहोस्, र चियापत्ती हाल्नुहोस्। ताजा पानी खन्याउनुहोस्, ढक्कनले छोप्नुहोस्, र चियालाई केही बेर भिज्न दिनुहोस्; त्यसपछि ढक्कनको किनारले सतहको फिँज हटाउनुहोस्। पत्तीको मात्रा चियाअनुसार फरक हुन्छ, तर गाइवानको करिब एक तिहाइ भर्नु राम्रो सुरुवात हो।"
+     "h": "4. Le piao yi bei — filtrer d'une pression de bouton",
+     "p": "Le piao yi bei (飄逸杯) est un infuseur moderne venu de Taïwan. Les feuilles et l'eau vont dans la chambre supérieure ; quand l'infusion est prête, une pression sur un bouton fait descendre la liqueur à travers un filtre dans la tasse ou le serveur en dessous, en laissant les feuilles derrière. Comme la feuille et l'eau se séparent exactement au moment choisi, la sur-infusion est presque impossible, et ce geste à un bouton convient aussi bien à un bureau qu'à une cuisine. Entre le rituel du thé gongfu et le compromis du sachet de thé, il est particulièrement populaire auprès des débutants du thé en vrac."
     },
     {
-     "h": "खन्याउने तरिका — ढक्कनको खाली ठाउँ नै मुख्य कुरा",
-     "p": "ढक्कनलाई अलिकति ढल्काउनुहोस् ताकि चिया बग्नका लागि सानो खाली ठाउँ खुलोस्। कचौराको किनारलाई बूढी औंला र माझी औंबीच समात्नुहोस्, र ढक्कनलाई ठाउँमा राख्न चोर औंलाले ढक्कनको माथिल्लो भाग बिस्तारै थिच्नुहोस्। नाडी ढल्काउनुहोस्, तरल मात्र बाहिर खनिन्छ, ढक्कनले पत्तीहरू भित्रै रोक्छ। खाली ठाउँ धेरै फराकिलो भयो भने पत्ती पनि बाहिर निस्कन्छ, त्यसैले सुरुमा साँघुरो राख्नुहोस्।"
+     "h": "5. La cafetière à piston — un outil à café qui infuse le thé",
+     "p": "La cafetière à piston a été conçue pour le café, mais elle est très utilisée pour le thé. Les feuilles et l'eau chaude reposent dans le récipient en verre, puis on enfonce le piston — une tige munie d'un fin filtre métallique — pour plaquer les feuilles au fond. Sa grande capacité la rend pratique pour le thé glacé et les tisanes en quantité. Une précaution : même piston enfoncé, les feuilles restent en contact avec l'eau et continuent d'infuser, alors versez tout dans un autre pot ou dans les tasses dès que c'est prêt, sinon la dernière tasse devient amère."
     },
     {
-     "h": "धेरै तातो लाग्दा",
-     "p": "गाइवान समात्न धेरै तातो छ भने प्रायः तपाईंले त्यसलाई धेरै भर्नुभएको हुन्छ। करिब दश भागको आठ भाग मात्र भर्नुहोस्, र अझै तातो छ भने थालीबाट उठाएर सार्नुहोस्। किनार अलिकति बाहिरतिर फैलिएको गाइवान औंला छुने ठाउँमा चिसो रहन्छ, जसले गर्दा यो नयाँ सिक्नेहरूका लागि उपयुक्त छनोट हो।"
+     "h": "6. La théière en zisha — une argile qui se souvient du thé",
+     "p": "La théière en zisha est une petite théière faite de l'argile violette (紫砂) de Yixing, en Chine. Sans glaçure, les pores fins de l'argile absorbent un peu du parfum du thé à chaque infusion, et on dit qu'une théière bien utilisée arrondit avec le temps le goût de son thé. Cette même absorption signifie qu'une théière doit être dédiée à une seule famille de thé — l'oolong dans l'une, le puerh dans l'autre. Leur petite taille convient aux thés infusés de nombreuses fois, et les buveurs passionnés gardent une théière distincte pour chaque favori."
     },
     {
-     "h": "यो किन नयाँ सिक्नेहरूका लागि उपयुक्त छ",
-     "p": "गाइवान धुन सजिलो छ, र ढक्कन खोल्न सकिने भएकाले चिया बन्दै गर्दा पत्तीहरू फुल्दै गरेको हेर्न सकिन्छ। भिजाउने समय आफैं नियन्त्रण गर्न सकिन्छ, जसले गर्दा हरेक चियाको उत्तम स्वादको बिन्दु पत्ता लगाउन सजिलो हुन्छ। यो सस्तो पनि छ, त्यसैले यसलाई प्रायः पहिलो चिया भाँडाका रूपमा सिफारिस गरिन्छ।"
+     "h": "7. Kyusu et houhin — des récipients pour le thé vert japonais",
+     "p": "La kyusu (急須) est une théière japonaise à une main, avec une poignée latérale, pensée pour le sencha et le gyokuro — des thés verts infusés brièvement dans une eau plus fraîche — et beaucoup ont un fin grillage intégré au bec pour retenir les petites feuilles. La houhin (宝瓶) est une kyusu sans poignée, que l'on tient dans la paume pour verser ; comme la chaleur atteint directement la main, elle aide à juger la température de l'eau, et elle est très appréciée pour infuser un gyokuro fin."
+    },
+    {
+     "h": "8. La tetsubin — une bouilloire en fer pour l'eau, pas pour le thé",
+     "p": "La tetsubin (鉄瓶) du Japon n'est, à strictement parler, pas un infuseur mais une bouilloire en fonte pour faire bouillir l'eau. Son fer lourd garde superbement la chaleur, et l'eau d'une bouilloire en fer a depuis longtemps la réputation d'être douce. Les versions à revêtement émaillé sont vendues pour infuser, mais dans une tetsubin non revêtue, le fer rencontre les tanins du thé et en change le goût — la règle classique est d'y faire bouillir l'eau et d'infuser dans autre chose."
+    },
+    {
+     "h": "9. Les ustensiles du matcha — chawan, chasen, chashaku",
+     "p": "Le matcha ne s'infuse pas, il se fouette, ses ustensiles sont donc différents. La poudre va dans un chawan (bol à thé) large et profond, et un chasen — un fouet taillé dans un seul morceau de bambou fendu en fines dents — la fouette en une mousse lisse. Un chashaku, une fine cuillère de bambou, dose la poudre, et un petit tamis évite les grumeaux. Le bol est à la fois le récipient d'infusion et la tasse pour boire."
+    },
+    {
+     "h": "10. Le pichet d'équité et la tasse — partager et sentir",
+     "p": "Le gong dao bei, ou pichet d'équité, reçoit d'abord le thé infusé de la théière et en égalise la force avant de le verser dans les tasses — juste envers chaque buveur, comme son nom le promet, pour que la première tasse et la dernière aient le même goût. Dans le service gongfu taïwanais, une haute tasse à parfum pour sentir s'associe à la petite tasse dans laquelle on verse pour boire. Les tasses elles-mêmes comptent aussi : petites et fines, elles rassemblent le parfum, et un intérieur blanc montre la vraie couleur de la liqueur."
+    },
+    {
+     "h": "11. La bouteille d'infusion à froid — infuser en attendant",
+     "p": "Une bouteille avec un filtre dans le couvercle, remplie de feuilles et d'eau froide et laissée au réfrigérateur quelques heures, donne un thé infusé à froid. Sans eau chaude, l'amertume reste faible et la douceur et le parfum ressortent — un favori de l'été pour le thé vert, l'oolong et les tisanes. C'est moins un infuseur qu'une façon d'attendre, mais c'est une vraie méthode, avec sa propre gestion du temps et de la température."
+    },
+    {
+     "h": "La matière change le goût — porcelaine et verre",
+     "p": "La porcelaine a une surface lisse et non absorbante, donc rien du dernier thé ne reste dans la tasse suivante — la matière la plus indulgente pour un débutant qui infuse de nombreux types de thé dans un seul récipient. Le verre laisse regarder la couleur de la liqueur et les feuilles se déployer, un plaisir avec les thés verts et les thés en fleurs, mais il perd vite sa chaleur et le thé refroidit rapidement."
+    },
+    {
+     "h": "La matière change le goût — argile zisha et fer",
+     "p": "L'argile zisha absorbe le parfum et appartient donc à une seule famille de thé ; la force du fer, c'est de faire bouillir l'eau. Au bout du compte, chaque matière a son propre travail : la neutralité de la porcelaine transmet le goût fidèlement, le verre donne le plaisir de regarder, la zisha grandit avec son thé, et le fer prend en charge l'eau. Quel thé, dans quel cadre, décide de la matière."
+    },
+    {
+     "h": "Comment la taille et la forme influencent la tasse",
+     "p": "Une petite théière garde un rapport feuille-eau élevé et concentre le parfum — la forme juste pour l'infusion gongfu et de nombreuses infusions courtes. Une grande théière infuse une quantité généreuse d'un coup pour une table de buveurs. Vérifiez aussi les détails pratiques : un bec qui coupe le jet proprement et un couvercle bien ajusté comptent autant que l'apparence. Les tasses suivent la même logique — petites et fines, elles rassemblent le parfum et laissent sentir la température de chaque gorgée."
+    },
+    {
+     "h": "Choisir votre premier accessoire à thé",
+     "p": "Commencez par une gaiwan en porcelaine ou une petite théière en porcelaine d'environ 100–150 ml et deux tasses. La matière neutre montre chaque thé tel qu'il est, et l'entretien est facile. Si séparer feuille et eau avec précision compte le plus, un piao yi bei est un bon premier choix ; si la simplicité d'une seule tasse l'emporte, prenez un infuseur panier. Plus tard, à mesure que votre monde du thé s'élargit, ajouter un récipient dédié comme une théière en zisha pour une famille de thé est l'un des plaisirs tranquilles de ce passe-temps."
     }
    ],
    "ms": [
     {
-     "h": "Tiga bahagian — langit, manusia, bumi",
-     "p": "Gaiwan mempunyai tiga bahagian: penutup, mangkuk, dan piring. Secara tradisinya penutup dibandingkan dengan langit, piring dengan bumi, dan mangkuk di antaranya dengan manusia, sebab itulah ia kadang-kadang dipanggil 'mangkuk tiga bakat.' Penutupnya juga memerangkap aroma, jadi mengangkatnya selepas membancuh dan menghidu bahagian dalam penutup adalah salah satu keseronokan kecil menggunakan gaiwan."
+     "h": "Mengapa ada begitu banyak cara membancuh teh?",
+     "p": "Daun yang sama terasa berbeza dalam bekas yang berbeza. Setiap alat menahan haba dengan cara tersendiri, memberi ruang yang berbeza kepada daun untuk mengembang, dan menapis dengan caranya sendiri — jadi setiap budaya teh menumbuhkan bekas yang sesuai dengan tehnya. Panduan ini menyusuri alat bancuhan yang benar-benar digunakan orang hari ini, mengikut urutan populariti."
     },
     {
-     "h": "Membancuh, langkah demi langkah",
-     "p": "Mula-mula panaskan gaiwan dengan air panas, buang air itu, dan masukkan daun teh. Tuangkan air baharu, tutup dengan penutup, dan biarkan teh meresap seketika; kemudian kikis sebarang buih di permukaan dengan tepi penutup. Jumlah daun berbeza mengikut teh, tetapi mengisi kira-kira satu pertiga gaiwan adalah permulaan yang baik."
+     "h": "1. Cawan dan penapis teh — cawan yang paling biasa",
+     "p": "Mungkin lebih banyak teh dibancuh dalam cawan berbanding apa-apa bekas lain. Penapis bakul yang digantung di dalam cawan, diisi daun dan diangkat keluar apabila bancuhan siap, mudah dibasuh dan tepat untuk secawan; uncang teh ialah lanjutan idea yang sama. Daun yang disumbat ke dalam penapis bola kecil tidak dapat mengembang dengan baik, jadi untuk daun teh lepas, bakul luas yang memenuhi cawan ialah alat yang lebih baik. Bagi kebanyakan orang yang bermula dengan teh daun lepas di rumah atau di meja kerja, inilah peralatan teh pertama mereka."
     },
     {
-     "h": "Menuang — celah pada penutup adalah kuncinya",
-     "p": "Condongkan penutup sedikit supaya celah kecil terbuka untuk teh mengalir keluar. Pegang tepi mangkuk di antara ibu jari dan jari tengah anda, dan tekan bahagian atas penutup perlahan-lahan dengan jari telunjuk untuk mengekalkannya di tempatnya. Condongkan pergelangan tangan anda dan hanya cecair yang mengalir keluar, manakala penutup menahan daun. Jika celah terlalu lebar, daun akan terlepas juga, jadi kekalkannya sempit pada mulanya."
+     "h": "2. Teko — bekas untuk berkongsi",
+     "p": "Teko Barat ialah nadi budaya teh hitam: badan porselin atau keluli dengan penapis terbina dalam, membancuh beberapa cawan sekaligus untuk dikongsi, kadangkala di bawah penutup penghangat untuk kekal suam. Teko besar teh petang Inggeris ialah contoh klasiknya. Daun berenang bebas di dalam teko, jadi rasanya keluar sekata, dan ia menyerlah apabila banyak cawan diperlukan. Kelemahannya ialah isipadu — dunia yang berbeza daripada bancuhan gongfu, di mana satu teko kecil dibancuh semula berkali-kali untuk satu atau dua orang."
     },
     {
-     "h": "Apabila terasa terlalu panas",
-     "p": "Jika gaiwan terlalu panas untuk dipegang, biasanya anda telah mengisinya terlalu penuh. Isi hanya kira-kira lapan persepuluh, dan jika masih panas, angkat dan gerakkannya menggunakan piring. Gaiwan yang tepinya melebar sedikit ke luar kekal lebih sejuk di tempat jari anda menyentuhnya, menjadikannya pilihan yang mesra untuk pemula."
+     "h": "3. Gaiwan — bekas asas teh Cina",
+     "p": "Satu penutup, satu mangkuk dan satu piring: gaiwan ialah alat bancuhan paling asas dalam teh Cina. Condongkan penutup dan tuang melalui celahnya, dan ia boleh membancuh hampir apa sahaja — oolong, teh hijau, putih atau hitam. Mengangkat penutup untuk menghidu aroma padanya ialah sebahagian cara menilai sesuatu teh, dan kerana gaiwan menunjukkan rasa teh tanpa menambah apa-apa daripadanya, ia juga bekas piawai untuk merasa dan menilai. Ia mudah dibasuh, tetapi pada mulanya isilah hanya kira-kira 80 peratus penuh — gaiwan yang penuh melimpah panas untuk dipegang."
     },
     {
-     "h": "Mengapa ia sesuai untuk pemula",
-     "p": "Gaiwan mudah dibasuh, dan kerana anda boleh membuka penutupnya, anda boleh melihat daun mengembang semasa ia dibancuh. Anda mengawal masa peresapan dengan bebas, yang memudahkan untuk mencari titik manis setiap teh. Ia juga murah, sebab itulah ia sering disyorkan sebagai peralatan teh pertama."
+     "h": "Menggunakan gaiwan — memanaskan, menuang, dan haba",
+     "p": "Tiga bahagian gaiwan membawa perlambangan lama: penutupnya ialah langit, piring alasnya ialah bumi, dan mangkuk di antara keduanya ialah manusia — maka nama lainnya, mangkuk tiga kuasa (三才碗). Untuk membancuh, panaskan gaiwan terlebih dahulu dengan air panas dan buang airnya, kemudian masukkan daun teh; kira-kira satu pertiga daripada isi padu mangkuk ialah jumlah permulaan yang baik. Tuangkan air, tutup, rendam sebentar, dan buang sebarang buih di permukaan dengan penutupnya. Untuk menuang, condongkan penutup untuk membuka celah kecil, pegang tepi mangkuk di antara ibu jari dan jari tengah dengan jari telunjuk menekan penutup supaya kekal di tempatnya, lalu condongkan pergelangan tangan anda — air teh mengalir keluar manakala daunnya kekal di belakang penutup. Jika terasa terlalu panas untuk dipegang, punca biasanya ialah mengisinya terlalu penuh: isi hanya sehingga kira-kira 80 peratus, dan jika masih panas, angkat keseluruhan gaiwan melalui piring alasnya. Gaiwan yang tepinya sedikit kembang ke luar juga kekal lebih sejuk di hujung jari, menjadikannya pilihan yang baik untuk pemula. Mudah dibasuh dan terbuka untuk melihat daun-daunnya mengembang, gaiwan ialah bekas pertama yang paling disyorkan."
+    },
+    {
+     "h": "4. Piao yi bei — menapis dengan menekan satu butang",
+     "p": "Piao yi bei (飄逸杯) ialah alat bancuhan moden dari Taiwan. Daun dan air masuk ke ruang atas; apabila bancuhan siap, menekan butang mengalirkan air teh melalui penapis ke cawan atau bekas di bawah, meninggalkan daun di belakang. Kerana daun dan air berpisah tepat pada saat yang dipilih, terlebih bancuh hampir mustahil, dan rutin satu butang ini sesuai untuk meja kerja mahupun dapur. Berada di antara ritual teh gongfu dan kompromi uncang teh, ia amat popular dalam kalangan pemula teh daun lepas."
+    },
+    {
+     "h": "5. French press — alat kopi yang membancuh teh",
+     "p": "French press direka untuk kopi tetapi digunakan secara meluas untuk teh. Daun dan air panas berehat di dalam bikar kaca, kemudian pelocok — batang dengan penapis logam halus — ditekan untuk menahan daun di dasar. Kapasitinya yang besar menjadikannya berguna untuk teh ais dan teh herba dalam kuantiti banyak. Satu peringatan: walaupun sudah ditekan, daun kekal bersentuhan dengan air dan terus mengekstrak, jadi tuangkan semuanya ke dalam teko lain atau cawan sebaik sahaja siap dibancuh, atau cawan terakhir menjadi pahit."
+    },
+    {
+     "h": "6. Teko zisha — tanah liat yang mengingati teh",
+     "p": "Teko zisha ialah teko kecil yang diperbuat daripada tanah liat ungu (紫砂) dari Yixing, China. Tanpa sayu, liang halus tanah liat menyerap sedikit aroma teh pada setiap bancuhan, dan teko yang digunakan dengan baik dikatakan melembutkan rasa tehnya dari masa ke masa. Keupayaan menyerap yang sama bermakna satu teko harus dikhaskan untuk satu keluarga teh — oolong dalam satu, puerh dalam yang lain. Saiznya yang kecil sesuai untuk teh yang dibancuh berkali-kali, dan peminum setia menyimpan teko berasingan untuk setiap kegemaran."
+    },
+    {
+     "h": "7. Kyusu dan houhin — bekas untuk teh hijau Jepun",
+     "p": "Kyusu (急須) ialah teko Jepun sebelah tangan dengan pemegang sisi, dibentuk untuk sencha dan gyokuro — teh hijau yang dibancuh sekejap dalam air lebih sejuk — dan banyak yang mempunyai jaring halus terbina pada muncungnya untuk menahan daun kecil. Houhin (宝瓶) ialah kyusu tanpa pemegang, dipegang dalam tapak tangan untuk menuang; kerana haba sampai terus ke tangan, ia membantu menilai suhu air, dan ia disukai untuk membancuh gyokuro yang halus."
+    },
+    {
+     "h": "8. Tetsubin — cerek besi untuk air, bukan teh",
+     "p": "Tetsubin (鉄瓶) Jepun, secara tegasnya, bukan alat bancuhan langsung tetapi cerek besi tuang untuk mendidihkan air. Besinya yang berat menahan haba dengan sangat baik, dan air daripada cerek besi telah lama terkenal dengan kelembutannya. Versi bersalut enamel dijual untuk membancuh, tetapi dalam tetsubin tanpa salutan, besi bertemu tanin teh dan mengubah rasanya — peraturan klasiknya ialah mendidihkan air di dalamnya, dan membancuh dalam bekas lain."
+    },
+    {
+     "h": "9. Peralatan matcha — chawan, chasen, chashaku",
+     "p": "Matcha tidak direndam tetapi dipukul, jadi alatnya berbeza. Serbuk dimasukkan ke dalam chawan (mangkuk teh) yang lebar dan dalam, dan chasen — pemukul yang diukir daripada sepotong buluh yang dibelah menjadi juring halus — memukulnya menjadi buih yang licin. Chashaku, sudu buluh yang nipis, menyukat serbuk, dan penapis kecil mengelakkan ketulan. Mangkuk itu ialah bekas bancuhan dan cawan minuman sekali gus."
+    },
+    {
+     "h": "10. Bekas keadilan dan cawan — berkongsi dan menghidu",
+     "p": "Gong dao bei, atau bekas keadilan, menerima teh yang dibancuh daripada teko terlebih dahulu, menyamaratakan kekuatannya sebelum dituang ke dalam cawan — adil kepada setiap peminum, seperti yang dijanjikan namanya, supaya cawan pertama dan terakhir terasa sama. Dalam hidangan gongfu Taiwan, cawan aroma yang tinggi untuk menghidu dipadankan dengan cawan minum kecil tempat teh dituangkan. Cawan itu sendiri juga penting: cawan kecil dan nipis mengumpulkan aroma, dan bahagian dalam yang putih menunjukkan warna sebenar air teh."
+    },
+    {
+     "h": "11. Botol bancuhan sejuk — membancuh dengan menunggu",
+     "p": "Botol dengan penapis pada penutupnya, diisi daun dan air sejuk lalu ditinggalkan di dalam peti sejuk selama beberapa jam, menghasilkan teh bancuhan sejuk. Tanpa air panas, kepahitan kekal rendah dan kemanisan serta aroma menonjol — kegemaran musim panas untuk teh hijau, oolong dan herba. Ia kurang alat bancuhan dan lebih cara menunggu, tetapi ia kaedah sebenar dengan pengendalian masa dan suhu tersendiri."
+    },
+    {
+     "h": "Bahan mengubah rasa — porselin dan kaca",
+     "p": "Porselin mempunyai permukaan licin dan tidak menyerap, jadi tiada apa daripada teh terakhir kekal dalam cawan berikutnya — bahan paling memaafkan untuk pemula yang membancuh banyak jenis teh dalam satu bekas. Kaca membolehkan anda melihat warna air teh dan daun mengembang, suatu keseronokan dengan teh hijau dan teh bunga, tetapi ia kehilangan haba dengan cepat dan teh cepat sejuk."
+    },
+    {
+     "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
+     "p": "Tanah liat zisha menyerap aroma dan kerana itu milik satu keluarga teh; kekuatan besi ialah mendidihkan air. Akhirnya, setiap bahan ada tugasnya sendiri: keberkecualian porselin menyampaikan rasa dengan setia, kaca memberi keseronokan melihat, zisha membesar bersama tehnya, dan besi mengurus air. Teh apa, dalam suasana apa, menentukan bahan."
+    },
+    {
+     "h": "Cara saiz dan bentuk mempengaruhi cawan",
+     "p": "Teko kecil mengekalkan nisbah daun kepada air yang tinggi, memekatkan aroma — bentuk yang sesuai untuk bancuhan gongfu dan banyak bancuhan pendek. Teko besar membancuh jumlah yang banyak sekali gus untuk semeja peminum. Periksa juga butiran praktikal: muncung yang memotong aliran dengan bersih dan penutup yang muat dengan baik sama penting dengan rupa. Cawan mengikut logik yang sama — cawan kecil dan nipis mengumpulkan aroma dan membolehkan anda merasa suhu setiap tegukan."
+    },
+    {
+     "h": "Memilih peralatan teh pertama anda",
+     "p": "Mulakan dengan gaiwan porselin atau teko porselin kecil kira-kira 100–150 ml dan dua cawan. Bahan neutral menunjukkan setiap teh sebagaimana adanya, dan penjagaannya mudah. Jika memisahkan daun dan air dengan tepat paling penting, piao yi bei ialah pilihan pertama yang baik; jika kesederhanaan secawan menang, pilihlah penapis bakul. Kemudian, apabila dunia teh anda meluas, menambah bekas khusus seperti teko zisha untuk satu keluarga teh ialah salah satu keseronokan tenang hobi ini."
     }
    ],
    "ru": [
     {
-     "h": "Три части — небо, человек, земля",
-     "p": "Гайвань состоит из трёх частей: крышки, чаши и блюдца. Традиционно крышку сравнивали с небом, блюдце — с землёй, а чашу между ними — с человеком, поэтому её иногда называют «чашей трёх начал». Крышка также удерживает аромат, поэтому поднять её после заваривания и вдохнуть запах с внутренней стороны крышки — одно из маленьких удовольствий использования гайвани."
+     "h": "Почему существует так много способов заваривать чай?",
+     "p": "Одни и те же листья в разных сосудах дают разный вкус. Каждый инструмент по-своему держит тепло, даёт листьям разное пространство для раскрытия и по-своему процеживает — поэтому каждая чайная культура вырастила сосуд, подходящий её чаю. Этот обзор проходит по способам заваривания, которыми люди действительно пользуются сегодня, в порядке популярности."
     },
     {
-     "h": "Заваривание шаг за шагом",
-     "p": "Сначала прогрейте гайвань горячей водой, вылейте эту воду и добавьте чайные листья. Залейте свежей водой, накройте крышкой и дайте чаю ненадолго настояться; затем снимите пену с поверхности краем крышки. Количество листьев зависит от чая, но заполнение примерно трети гайвани — хорошая отправная точка."
+     "h": "1. Кружка и ситечко для чая — самая обычная чашка",
+     "p": "Вероятно, больше всего чая заваривается в кружке, а не в чём-либо другом. Ситечко-корзинка, подвешенное внутри кружки, наполненное листьями и вынутое, когда заварка готова, просто мыть, и оно точно подходит для одной чашки; чайный пакетик — продолжение той же идеи. Листьям, утрамбованным в маленькое шариковое ситечко, негде раскрыться, поэтому для рассыпного чая лучше просторная корзинка на всю кружку. Для большинства людей, начинающих пить рассыпной чай дома или за рабочим столом, это первая чайная принадлежность."
     },
     {
-     "h": "Разливание — щель в крышке — ключ",
-     "p": "Слегка наклоните крышку, чтобы открылась небольшая щель, через которую будет вытекать чай. Держите ободок чаши между большим и средним пальцами, а указательным пальцем мягко прижимайте верх крышки, чтобы удерживать её на месте. Наклоните запястье — и выльется только жидкость, а крышка удержит листья. Если щель слишком широкая, листья тоже выскользнут, поэтому сначала держите её узкой."
+     "h": "2. Заварочный чайник — сосуд, чтобы делиться",
+     "p": "Западный заварочный чайник — сердце культуры чёрного чая: фарфоровый или стальной корпус со встроенным ситечком, заваривающий сразу несколько чашек, чтобы делиться, иногда под стёганым чехлом для сохранения тепла. Классический пример — большие чайники английского послеполуденного чая. Листья свободно плавают в чайнике, поэтому вкус получается ровным, и он блистает, когда нужно много чашек. Обратная сторона — объём: это другой мир по сравнению с завариванием гунфу, где один маленький чайник перезаваривают много раз для одного-двух человек."
     },
     {
-     "h": "Когда слишком горячо",
-     "p": "Если гайвань слишком горячая, чтобы держать её в руках, обычно вы наполнили её слишком сильно. Наполняйте только примерно на восемь десятых, а если всё ещё горячо, поднимайте и перемещайте её за блюдце. Гайвань, ободок которой слегка расширяется наружу, остаётся прохладнее там, где касаются пальцы, что делает её удобным выбором для новичков."
+     "h": "3. Гайвань — базовый сосуд китайского чая",
+     "p": "Крышка, чаша и блюдце: гайвань — самый базовый сосуд для заваривания в китайском чае. Наклоните крышку и лейте через щель — и она может заварить почти всё: улун, зелёный, белый или чёрный чай. Поднять крышку и понюхать оставшийся на ней аромат — часть того, как оценивают чай, а поскольку гайвань показывает вкус чая, ничего к нему не добавляя, она также является стандартным сосудом для дегустации и оценки. Её легко мыть, но поначалу наполняйте её лишь примерно на 80 процентов: полная до краёв гайвань обжигает руки."
     },
     {
-     "h": "Почему она подходит новичкам",
-     "p": "Гайвань легко мыть, а поскольку крышку можно открыть, вы можете наблюдать, как листья раскрываются во время заваривания. Вы свободно контролируете время настаивания, что облегчает поиск идеальной точки для каждого чая. Она также недорогая, поэтому её так часто рекомендуют как первый предмет чайной посуды."
+     "h": "Как пользоваться гайванью — прогрев, слив и жар",
+     "p": "Три части гайвани несут древнюю символику: крышка — это небо, блюдце — земля, а чаша между ними — человек; отсюда и другое её название — чаша трёх сил (三才碗). Чтобы заварить чай, сначала прогрейте гайвань горячей водой и слейте её, затем положите листья; примерно треть объёма чаши — хорошее количество для начала. Налейте воду, накройте крышкой, дайте немного настояться и снимите крышкой пену с поверхности. Чтобы слить настой, наклоните крышку, открыв небольшой зазор, удерживайте край чаши между большим и средним пальцами, прижимая крышку указательным, и наклоните запястье — настой вытекает, а листья остаются за крышкой. Если держать слишком горячо, обычная причина — переполнение: наливайте только примерно до 80 процентов, а если всё ещё горячо, поднимайте всю гайвань за блюдце. Гайвань, край которой слегка расширяется наружу, также остаётся более прохладной для пальцев, что делает её хорошим выбором для новичка. Лёгкая в мытье и открытая для наблюдения за тем, как разворачиваются листья, гайвань — самый рекомендуемый первый сосуд из всех."
+    },
+    {
+     "h": "4. Пяо и бэй — процеживание нажатием кнопки",
+     "p": "Пяо и бэй (飄逸杯) — современный сосуд для заваривания из Тайваня. Листья и вода помещаются в верхнюю камеру; когда заварка готова, нажатие кнопки сливает настой через фильтр в чашку или сервер ниже, оставляя листья позади. Поскольку лист и вода разделяются ровно в выбранный момент, перезаварить чай почти невозможно, а ритуал одной кнопки подходит и рабочему столу, и кухне. Находясь между ритуалом гунфу и компромиссом чайного пакетика, он особенно популярен у новичков в рассыпном чае."
+    },
+    {
+     "h": "5. Френч-пресс — кофейный инструмент, заваривающий чай",
+     "p": "Френч-пресс был создан для кофе, но широко используется и для чая. Листья и горячая вода настаиваются в стеклянной колбе, затем поршень — стержень с тонкой металлической сеткой — опускается, прижимая листья ко дну. Большой объём делает его удобным для холодного чая и травяных сборов в количестве. Одно предостережение: даже опущенный поршень не мешает листьям оставаться в контакте с водой и продолжать экстракцию, поэтому, как только чай заварился, перелейте всё в другой чайник или по чашкам, иначе последняя чашка станет горькой."
+    },
+    {
+     "h": "6. Чайник из цзыша — глина, которая помнит чай",
+     "p": "Чайник из цзыша — маленький чайник из фиолетовой глины (紫砂) из Исина, Китай. Без глазури тонкие поры глины впитывают немного аромата чая при каждом заваривании, и считается, что хорошо послуживший чайник со временем округляет вкус своего чая. Та же впитываемость означает, что один чайник следует посвящать одной семье чая — улуну в одном, пуэру в другом. Их небольшой размер подходит чаям, которые заваривают много раз, и преданные любители держат отдельный чайник для каждого любимого чая."
+    },
+    {
+     "h": "7. Кюсу и хохин — сосуды для японского зелёного чая",
+     "p": "Кюсу (急須) — японский чайник для одной руки с боковой ручкой, созданный под сэнтя и гёкуро — зелёные чаи, завариваемые недолго в более прохладной воде, — и у многих в носик встроена тонкая сетка, задерживающая мелкие листья. Хохин (宝瓶) — кюсу без ручки, который обхватывают ладонью, чтобы наливать; поскольку жар напрямую достигает руки, это помогает судить о температуре воды, и его любят для заваривания тонкого гёкуро."
+    },
+    {
+     "h": "8. Тэцубин — железный чайник для воды, а не для чая",
+     "p": "Японский тэцубин (鉄瓶), строго говоря, вовсе не сосуд для заваривания, а чугунный чайник для кипячения воды. Его тяжёлое железо превосходно держит тепло, а вода из железного чайника издавна славится мягкостью. Версии с эмалевым покрытием продаются для заваривания, но в тэцубине без покрытия железо встречается с танинами чая и меняет вкус — классическое правило: кипятить в нём воду, а заваривать в чём-то другом."
+    },
+    {
+     "h": "9. Посуда для маття — тяван, тясэн, тясяку",
+     "p": "Маття не заваривают, а взбивают, поэтому и инструменты у него другие. Порошок помещают в широкую глубокую тяван (чашу для чая), а тясэн — венчик, вырезанный из цельного куска бамбука, расщеплённого на тонкие зубцы, — взбивает его в гладкую пену. Тясяку, тонкая бамбуковая ложечка, отмеряет порошок, а небольшое сито не даёт образоваться комочкам. Чаша — одновременно сосуд для приготовления и чашка для питья."
+    },
+    {
+     "h": "10. Чаша справедливости и чашка — делиться и вдыхать аромат",
+     "p": "Гун дао бэй, или чаша справедливости, сначала принимает заваренный чай из чайника, выравнивая его крепость перед разливанием по чашкам, — справедлива к каждому пьющему, как обещает её имя, чтобы первая и последняя чашки были одинаковы на вкус. В тайваньской церемонии гунфу высокая чашка для аромата, чтобы вдыхать запах, сочетается с маленькой питьевой чашкой, в которую чай переливают. Сами чашки тоже важны: маленькие тонкие чашки собирают аромат, а белая внутренняя поверхность показывает настоящий цвет настоя."
+    },
+    {
+     "h": "11. Бутылка для холодного заваривания — заваривание ожиданием",
+     "p": "Бутылка с ситечком в крышке, наполненная листьями и холодной водой и оставленная в холодильнике на несколько часов, даёт чай холодного заваривания. Без горячей воды горечь остаётся низкой, а сладость и аромат выходят на первый план — летний фаворит для зелёного чая, улуна и травяных сборов. Это скорее не сосуд для заваривания, а способ ждать, но это подлинный метод со своим обращением со временем и температурой."
+    },
+    {
+     "h": "Материал меняет вкус — фарфор и стекло",
+     "p": "У фарфора гладкая, не впитывающая поверхность, поэтому от прошлого чая в следующей чашке ничего не остаётся — самый снисходительный материал для новичка, заваривающего много видов чая в одном сосуде. Стекло позволяет наблюдать цвет настоя и то, как разворачиваются листья, — удовольствие с зелёными чаями и распускающимися цветочными чаями, но оно быстро теряет тепло, и чай быстро остывает."
+    },
+    {
+     "h": "Материал меняет вкус — глина цзыша и железо",
+     "p": "Глина цзыша впитывает аромат и потому принадлежит одной семье чая; сила железа — в кипячении воды. В конце концов, у каждого материала своя работа: нейтральность фарфора верно передаёт вкус, стекло дарит удовольствие наблюдения, цзыша растёт вместе со своим чаем, а железо отвечает за воду. Какой чай и в какой обстановке — это и решает выбор материала."
+    },
+    {
+     "h": "Как размер и форма влияют на чашку",
+     "p": "Маленький чайник сохраняет высокое соотношение листа к воде, концентрируя аромат, — правильная форма для заваривания гунфу и множества коротких проливов. Большой чайник заваривает щедрый объём за раз для стола пьющих. Проверьте и практические детали: носик, чисто обрывающий струю, и хорошо подогнанная крышка значат не меньше, чем внешний вид. Чашки следуют той же логике — маленькие тонкие чашки собирают аромат и позволяют почувствовать температуру каждого глотка."
+    },
+    {
+     "h": "Как выбрать первую чайную посуду",
+     "p": "Начните с фарфоровой гайвани или маленького фарфорового чайника объёмом около 100–150 мл и двух чашек. Нейтральный материал показывает каждый чай таким, какой он есть, а уход прост. Если точнее всего важно разделять лист и воду, пяо и бэй — хороший первый выбор; если побеждает простота одной чашки, пусть это будет ситечко-корзинка. Позже, по мере расширения вашего чайного мира, добавление отдельного сосуда, например чайника из цзыша для одной семьи чая, — одно из тихих удовольствий этого хобби."
     }
    ]
   },
   "related": [
    "oolong-dancong",
-   "green-longjing"
+   "green-longjing",
+   "black-assam"
   ]
- },
- {
-  "id": "ware-pot-cup",
-  "img": "images/culture/ware-pot-cup.jpg",
-  "cat": "ware",
-  "title": {
-   "ko": "다관과 찻잔 고르기 — 재질이 맛을 바꾼다",
-   "en": "Choosing a Teapot and Cups — How Material Changes the Taste",
-   "zh-CN": "如何挑选茶壶与茶杯——材质会影响味道",
-   "zh-TW": "如何挑選茶壺與茶杯——材質會影響味道",
-   "ja": "急須（茶壺）と茶杯の選び方——素材で味が変わる",
-   "yue": "點揀茶壺同茶杯——材質會影響味道",
-   "hi": "चायदानी और कप चुनना — सामग्री कैसे स्वाद बदलती है",
-   "th": "การเลือกกาน้ำชาและถ้วย — วัสดุเปลี่ยนรสชาติอย่างไร",
-   "vi": "Chọn Ấm và Chén — Chất Liệu Làm Thay Đổi Hương Vị",
-   "ar": "اختيار إبريق الشاي والأكواب — كيف تغيّر المادة المذاق",
-   "ind": "Memilih Teko dan Cangkir — Bagaimana Bahan Mengubah Rasa",
-   "tur": "Demlik ve Fincan Seçimi — Malzeme Tadı Nasıl Değiştirir",
-   "si": "තේ භාජනයක් සහ කෝප්ප තෝරා ගැනීම — ද්‍රව්‍යය රසය වෙනස් කරන ආකාරය",
-   "es": "Cómo elegir una tetera y tazas: cómo el material cambia el sabor",
-   "fr": "Choisir une théière et des tasses — comment le matériau change le goût",
-   "ne": "चियादानी र कप छान्ने तरिका — सामग्रीले स्वाद कसरी बदल्छ",
-   "ms": "Memilih Teko dan Cawan — Bagaimana Bahan Mengubah Rasa",
-   "ru": "Выбор чайника и чашек — как материал меняет вкус"
-  },
-  "summary": {
-   "ko": "자기, 유리, 자사, 철 — 다구 재질마다 어울리는 차가 다릅니다. 크기와 모양이 맛에 미치는 영향부터 입문용으로 사기 좋은 첫 조합까지 안내합니다.",
-   "en": "Porcelain, glass, Yixing clay, iron — every teaware material suits different teas. This guide explains how size and shape affect flavor, and suggests a sensible first set for beginners.",
-   "zh-CN": "瓷器、玻璃、紫砂、铁——每种茶具材质适合的茶都不同。本文介绍大小和形状如何影响味道，并推荐一套适合入门者入手的组合。",
-   "zh-TW": "瓷器、玻璃、紫砂、鐵——每種茶具材質適合的茶都不同。本文介紹大小和形狀如何影響味道，並推薦一套適合入門者入手的組合。",
-   "ja": "磁器、ガラス、紫砂、鉄——茶器の素材ごとに合うお茶は異なります。大きさや形が味に与える影響から、入門用に買いやすい最初の組み合わせまで案内します。",
-   "yue": "瓷器、玻璃、紫砂、鐵——每種茶具材質啱沖嘅茶都唔同。呢篇會講下大細同形狀點樣影響味道，仲會推薦一套啱新手入手嘅組合。",
-   "hi": "चीनी मिट्टी, काँच, यीशिंग मिट्टी, लोहा — हर बर्तन-सामग्री अलग-अलग चायों के अनुकूल होती है। यह मार्गदर्शिका बताती है कि आकार और आकृति स्वाद को कैसे प्रभावित करते हैं, और शुरुआती लोगों के लिए एक समझदारी भरा पहला सेट सुझाती है।",
-   "th": "กระเบื้อง แก้ว ดินอี๋ซิง เหล็ก — วัสดุของอุปกรณ์ชาแต่ละชนิดเหมาะกับชาต่างกัน คู่มือนี้อธิบายว่าขนาดและรูปทรงส่งผลต่อรสชาติอย่างไร พร้อมแนะนำชุดแรกที่เหมาะสมสำหรับผู้เริ่มต้น",
-   "vi": "Sứ, thủy tinh, đất tử sa Nghi Hưng, sắt — mỗi chất liệu trà cụ hợp với những loại trà khác nhau. Bài viết này giải thích kích thước và hình dáng ảnh hưởng đến hương vị ra sao, và gợi ý một bộ đầu tiên hợp lý cho người mới.",
-   "ar": "الخزف والزجاج وطين ييشينغ والحديد — كل مادة من مواد أدوات الشاي تناسب أنواع شاي مختلفة. يشرح هذا الدليل كيف يؤثر الحجم والشكل في النكهة، ويقترح مجموعة أولى معقولة للمبتدئين.",
-   "ind": "Porselen, kaca, tanah liat Yixing, besi — setiap bahan peralatan teh cocok untuk teh yang berbeda. Panduan ini menjelaskan bagaimana ukuran dan bentuk memengaruhi rasa, dan menyarankan set pertama yang masuk akal untuk pemula.",
-   "tur": "Porselen, cam, Yixing kili, demir — her çay gereci malzemesi farklı çaylara uyar. Bu rehber, boyut ve şeklin lezzeti nasıl etkilediğini açıklıyor ve yeni başlayanlar için mantıklı bir ilk set öneriyor.",
-   "si": "පෝසිලේන්, වීදුරු, යිෂිං මැටි, යකඩ — සෑම තේ භාජන ද්‍රව්‍යයක්ම විවිධ තේ වලට ගැලපේ. ප්‍රමාණය සහ හැඩය රසයට බලපාන ආකාරය මෙම මාර්ගෝපදේශය පැහැදිලි කරන අතර, ආරම්භකයින් සඳහා සාධාරණ පළමු කට්ටලයක් යෝජනා කරයි.",
-   "es": "Porcelana, vidrio, arcilla de Yixing, hierro: cada material para utensilios de té combina con tés diferentes. Esta guía explica cómo el tamaño y la forma afectan el sabor, y sugiere un primer juego sensato para principiantes.",
-   "fr": "Porcelaine, verre, argile de Yixing, fer — chaque matériau d'ustensile convient à des thés différents. Ce guide explique comment la taille et la forme influencent la saveur, et propose un premier ensemble raisonnable pour les débutants.",
-   "ne": "चिनीमाटो, सिसा, यिसिङ माटो, फलाम — हरेक चिया भाँडाको सामग्री फरक फरक चियाका लागि उपयुक्त हुन्छ। यो मार्गदर्शिकाले आकार र आकृतिले स्वादमा कसरी असर गर्छ भनेर बुझाउँछ, र नयाँ सिक्नेहरूका लागि बुद्धिमानी पहिलो सेट सुझाउँछ।",
-   "ms": "Porselin, kaca, tanah liat Yixing, besi — setiap bahan peralatan teh sesuai dengan teh yang berbeza. Panduan ini menerangkan bagaimana saiz dan bentuk mempengaruhi rasa, dan mencadangkan set pertama yang munasabah untuk pemula.",
-   "ru": "Фарфор, стекло, исинская глина, чугун — каждый материал чайной посуды подходит для разных чаёв. В этом руководстве объясняется, как размер и форма влияют на вкус, и предлагается разумный первый набор для новичков."
-  },
-  "body": {
-   "ko": [
-    {
-     "h": "재질별 특징 — 자기와 유리",
-     "p": "자기는 표면이 매끄럽고 향을 흡수하지 않아 어떤 차를 우렸는지 맛에 남지 않습니다. 그래서 여러 차를 한 다구로 즐기는 입문자에게 가장 무난합니다. 유리는 찻물의 색과 잎이 펼쳐지는 모습을 눈으로 즐길 수 있어 녹차나 꽃차에 잘 어울리지만, 보온이 약해 차가 빨리 식는 편입니다."
-    },
-    {
-     "h": "재질별 특징 — 자사와 철",
-     "p": "자사호는 점토의 미세한 구멍이 차의 향을 조금씩 머금어, 오래 쓸수록 같은 계열의 차 맛이 둥글어진다고 여겨집니다. 대신 향이 배기 때문에 한 자사호에는 우롱차면 우롱차처럼 한 계열만 우려 쓰는 것이 좋습니다. 철제 탕관(주전자)은 물을 끓이는 도구로 보온과 열 유지가 뛰어나고, 물을 부드럽게 한다는 평이 많습니다."
-    },
-    {
-     "h": "크기와 모양이 맛에 미치는 영향",
-     "p": "작은 다관은 찻잎과 물의 비율이 높아 향이 진하게 모이고, 여러 번 우려 마시는 공부차 방식에 잘 맞습니다. 큰 다관은 한 번에 많은 양을 우려 여럿이 나눠 마시기 좋습니다. 주둥이의 물 끊김이 깔끔한지, 뚜껑이 잘 맞는지도 맛만큼 중요한 확인 포인트입니다."
-    },
-    {
-     "h": "찻잔 고르는 법",
-     "p": "작고 얇은 잔은 차의 향을 모아 주고 한 모금의 온도를 느끼기 좋습니다. 잔 안쪽이 흰색이면 찻물의 색을 정확히 볼 수 있어 차를 알아 가는 재미가 붙습니다. 공부차에서는 향을 맡는 문향배와 마시는 품명배를 함께 쓰기도 하지만, 처음에는 잔 하나로 충분합니다."
-    },
-    {
-     "h": "입문용 첫 조합",
-     "p": "처음에는 100~150ml 정도의 자기 개완이나 작은 자기 다관에 잔 두 개를 갖추는 것부터 시작해 보세요. 재질이 중립적이라 어떤 차든 맛을 그대로 보여 주고, 관리도 쉽습니다. 차의 세계가 넓어지면 그때 자사호처럼 계열 전용 다구를 하나씩 늘려 가는 재미가 있습니다."
-    }
-   ],
-   "en": [
-    {
-     "h": "Materials, part one — porcelain and glass",
-     "p": "Porcelain has a smooth, non-porous surface that does not absorb aroma, so one vessel can serve many different teas without carrying flavors over. That makes it the safest choice for beginners who brew a bit of everything. Glass lets you watch the color of the liquor and the leaves unfurling — lovely for green teas and flower teas — but it loses heat quickly, so the tea cools fast."
-    },
-    {
-     "h": "Materials, part two — Yixing clay and iron",
-     "p": "Yixing (zisha) clay has fine pores that gradually take in the aroma of the tea, and a well-used pot is said to round out the flavor of one family of teas over time. Because it absorbs scent, it is best to dedicate one pot to a single family, such as oolongs only. Iron kettles are used for boiling water; they hold heat well and are often praised for giving water a softer feel."
-    },
-    {
-     "h": "How size and shape affect flavor",
-     "p": "A small pot keeps the leaf-to-water ratio high and concentrates aroma, which suits the many short infusions of gongfu brewing. A large pot brews a generous amount at once for sharing. Also check that the spout pours and stops cleanly and that the lid fits snugly — these matter as much as the material."
-    },
-    {
-     "h": "Choosing cups",
-     "p": "Small, thin-walled cups gather the aroma and let you feel the temperature of each sip. A white interior shows the true color of the tea, which adds to the pleasure of getting to know a tea. Gongfu sets sometimes pair a tall aroma cup with a tasting cup, but a single cup is plenty when you start."
-    },
-    {
-     "h": "A sensible first set",
-     "p": "Begin with a porcelain gaiwan or small porcelain pot of about 100–150 ml and two cups. The neutral material shows each tea as it is, and care is easy. As your interest grows, adding a dedicated pot such as a Yixing for one tea family becomes part of the fun."
-    }
-   ],
-   "zh-CN": [
-    {
-     "h": "材质特点（一）——瓷器与玻璃",
-     "p": "瓷器表面光滑，不吸收香气，泡过什么茶都不会串味，因此最适合用一件茶具泡多种茶的入门者。玻璃能让人欣赏茶汤的颜色和茶叶舒展的样子，很适合绿茶和花茶，但保温较弱，茶容易凉。"
-    },
-    {
-     "h": "材质特点（二）——紫砂与铁",
-     "p": "紫砂壶的泥料有细微气孔，会一点点留住茶的香气，用久了被认为能让同一类茶的味道更圆润。但也正因为会吸香，一把紫砂壶最好只泡一类茶，比如只泡乌龙茶。铁壶是烧水的工具，保温和持热出色，也有不少人觉得它能让水变得柔和。"
-    },
-    {
-     "h": "大小与形状如何影响味道",
-     "p": "小壶的茶水比例高，香气集中，适合多次冲泡的工夫茶泡法。大壶一次能泡很多，适合多人分享。另外，出水是否利落、壶盖是否严合，也是和材质同样重要的挑选要点。"
-    },
-    {
-     "h": "茶杯怎么挑",
-     "p": "小而薄的杯子能聚拢香气，也能让人感受每一口的温度。杯内是白色的话，可以准确看到茶汤的颜色，品茶的乐趣会慢慢增加。工夫茶里有时会搭配闻香杯和品茗杯，但刚开始时一只杯子就足够了。"
-    },
-    {
-     "h": "入门的第一套组合",
-     "p": "可以先从一只100～150毫升的瓷盖碗或小瓷壶，再配两只杯子开始。瓷质中立，能如实呈现每种茶的味道，也容易打理。等兴趣变广之后，再慢慢添置紫砂壶这类专茶专用的茶具，也是乐趣所在。"
-    }
-   ],
-   "zh-TW": [
-    {
-     "h": "材質特點（一）——瓷器與玻璃",
-     "p": "瓷器表面光滑，不吸收香氣，泡過什麼茶都不會串味，因此最適合用一件茶具泡多種茶的入門者。玻璃能讓人欣賞茶湯的顏色和茶葉舒展的樣子，很適合綠茶和花茶，但保溫較弱，茶容易涼。"
-    },
-    {
-     "h": "材質特點（二）——紫砂與鐵",
-     "p": "紫砂壺的泥料有細微氣孔，會一點點留住茶的香氣，用久了被認為能讓同一類茶的味道更圓潤。但也正因為會吸香，一把紫砂壺最好只泡一類茶，比如只泡烏龍茶。鐵壺是燒水的工具，保溫和持熱出色，也有不少人覺得它能讓水變得柔和。"
-    },
-    {
-     "h": "大小與形狀如何影響味道",
-     "p": "小壺的茶水比例高，香氣集中，適合多次沖泡的工夫茶泡法。大壺一次能泡很多，適合多人分享。另外，出水是否俐落、壺蓋是否嚴合，也是和材質同樣重要的挑選要點。"
-    },
-    {
-     "h": "茶杯怎麼挑",
-     "p": "小而薄的杯子能聚攏香氣，也能讓人感受每一口的溫度。杯內是白色的話，可以準確看到茶湯的顏色，品茶的樂趣會慢慢增加。工夫茶裡有時會搭配聞香杯和品茗杯，但剛開始時一隻杯子就足夠了。"
-    },
-    {
-     "h": "入門的第一套組合",
-     "p": "可以先從一隻100～150毫升的瓷蓋碗或小瓷壺，再配兩隻杯子開始。瓷質中立，能如實呈現每種茶的味道，也容易打理。等興趣變廣之後，再慢慢添置紫砂壺這類專茶專用的茶具，也是樂趣所在。"
-    }
-   ],
-   "ja": [
-    {
-     "h": "素材の特徴（1）——磁器とガラス",
-     "p": "磁器は表面がなめらかで香りを吸収しないため、何を淹れても味が移りません。いろいろなお茶をひとつの茶器で楽しむ入門者には最も無難な素材です。ガラスは茶湯の色や茶葉が開く様子を目で楽しめ、緑茶や花茶によく合いますが、保温性が弱くお茶が冷めやすい面があります。"
-    },
-    {
-     "h": "素材の特徴（2）——紫砂と鉄",
-     "p": "紫砂壺は泥の細かな気孔がお茶の香りを少しずつ蓄え、長く使うほど同じ系統のお茶の味がまろやかになると言われます。その分香りが移るので、一つの壺ではウーロン茶ならウーロン茶というように系統を決めて使うのがおすすめです。鉄の湯沸かし（鉄瓶）はお湯を沸かす道具で、保温性に優れ、水がまろやかになるとも評されます。"
-    },
-    {
-     "h": "大きさと形が味に与える影響",
-     "p": "小さな壺は茶葉とお湯の比率が高くなって香りが凝縮し、何煎も淹れる工夫茶のスタイルに向きます。大きな壺は一度にたくさん淹れて大勢で分け合うのに便利です。注ぎ口の水切れが良いか、蓋がきちんと合うかも、素材と同じくらい大切な確認ポイントです。"
-    },
-    {
-     "h": "茶杯の選び方",
-     "p": "小さく薄い杯は香りを集め、一口ごとの温度も感じ取りやすくなります。内側が白ければ茶湯の色を正確に見ることができ、お茶を知る楽しみが増えます。工夫茶では香りを嗅ぐ聞香杯と飲む品茗杯を組み合わせることもありますが、最初は杯ひとつで十分です。"
-    },
-    {
-     "h": "入門用の最初の組み合わせ",
-     "p": "最初は100〜150mlほどの磁器の蓋碗か小さな磁器の壺に、杯を2つそろえることから始めてみてください。素材が中立なのでどのお茶の味もそのまま表れ、手入れも簡単です。興味が広がったら、紫砂壺のような系統専用の茶器を少しずつ増やしていく楽しみがあります。"
-    }
-   ],
-   "yue": [
-    {
-     "h": "材質特點（一）——瓷器同玻璃",
-     "p": "瓷器表面光滑，唔會吸收香氣，沖過咩茶都唔會串味，所以最啱用一件茶具沖多種茶嘅新手。玻璃可以俾人欣賞茶湯嘅顏色同茶葉舒展嘅樣，好適合綠茶同花茶，不過保溫較弱，茶好快涼。"
-    },
-    {
-     "h": "材質特點（二）——紫砂同鐵",
-     "p": "紫砂壺嘅泥料有細微氣孔，會慢慢留住茶嘅香氣，用得耐會令人覺得同一類茶嘅味道更加圓潤。但正因為佢會吸香，一把紫砂壺最好只沖一類茶，例如淨係沖烏龍茶。鐵壺係煲水嘅工具，保溫同持熱都出色，亦有唔少人覺得佢可以令水變得柔和啲。"
-    },
-    {
-     "h": "大細同形狀點樣影響味道",
-     "p": "細壺嘅茶水比例高，香氣集中，適合多次沖泡嘅工夫茶泡法。大壺一次可以沖好多，適合多人分享。另外，出水係咪俐落、壺蓋係咪合得嚴，都係同材質一樣重要嘅挑選要點。"
-    },
-    {
-     "h": "茶杯點揀",
-     "p": "細而薄嘅杯可以聚埋香氣，又可以令人感受到每一啖嘅溫度。杯入面係白色嘅話，可以準確睇到茶湯嘅顏色，品茶嘅樂趣會慢慢增加。工夫茶有時會配埋聞香杯同品茗杯，但初初開始，一隻杯就夠喇。"
-    },
-    {
-     "h": "新手第一套組合",
-     "p": "可以先由一隻100至150毫升嘅瓷蓋碗或者細瓷壺，再配兩隻杯開始。瓷質中立，可以如實呈現每種茶嘅味道，又容易打理。等興趣廣咗之後，再慢慢添置紫砂壺呢類專茶專用嘅茶具，都係樂趣之一。"
-    }
-   ],
-   "hi": [
-    {
-     "h": "सामग्री, भाग एक — चीनी मिट्टी और काँच",
-     "p": "चीनी मिट्टी की सतह चिकनी और छिद्ररहित होती है जो सुगंध सोखती नहीं है, इसलिए एक ही बर्तन कई अलग-अलग चायों के लिए बिना स्वाद मिलाए उपयोग किया जा सकता है। यही इसे उन शुरुआती लोगों के लिए सबसे सुरक्षित विकल्प बनाता है जो थोड़ी-थोड़ी हर तरह की चाय बनाते हैं। काँच में आप चाय के रंग और खुलती हुई पत्तियों को देख सकते हैं — हरी चायों और फूलों वाली चायों के लिए सुंदर — लेकिन यह गरमी जल्दी खो देता है, इसलिए चाय तेज़ी से ठंडी हो जाती है।"
-    },
-    {
-     "h": "सामग्री, भाग दो — यीशिंग मिट्टी और लोहा",
-     "p": "यीशिंग (ज़ीशा) मिट्टी में बारीक छिद्र होते हैं जो धीरे-धीरे चाय की सुगंध अपने अंदर ले लेते हैं, और कहा जाता है कि अच्छी तरह उपयोग किया गया बर्तन समय के साथ चाय के एक परिवार के स्वाद को और गोल बना देता है। चूँकि यह सुगंध सोखती है, इसलिए एक बर्तन को एक ही परिवार के लिए समर्पित रखना सबसे अच्छा है, जैसे केवल ऊलोंग के लिए। लोहे की केतलियाँ पानी उबालने के लिए उपयोग होती हैं; वे गरमी अच्छी तरह बनाए रखती हैं और अक्सर पानी को नरम अनुभव देने के लिए सराही जाती हैं।"
-    },
-    {
-     "h": "आकार और आकृति स्वाद को कैसे प्रभावित करते हैं",
-     "p": "छोटा बर्तन पत्ती-पानी का अनुपात ऊँचा रखता है और सुगंध को केंद्रित करता है, जो गोंगफ़ू शैली के कई छोटे-छोटे काढ़ों के अनुकूल है। बड़ा बर्तन एक बार में साझा करने के लिए पर्याप्त मात्रा बनाता है। यह भी जाँचें कि टोंटी साफ़-सुथरी तरह से उँड़ेले और रुके और ढक्कन ठीक से बैठे — ये बातें सामग्री जितनी ही महत्वपूर्ण हैं।"
-    },
-    {
-     "h": "कप चुनना",
-     "p": "छोटे, पतली दीवार वाले कप सुगंध को इकट्ठा करते हैं और आपको हर चुस्की का तापमान महसूस करने देते हैं। सफ़ेद भीतरी हिस्सा चाय का असली रंग दिखाता है, जो किसी चाय को जानने के आनंद को बढ़ाता है। गोंगफ़ू सेटों में कभी-कभी ऊँचा सुगंध कप चखने वाले कप के साथ जोड़ा जाता है, लेकिन शुरुआत में एक ही कप पर्याप्त है।"
-    },
-    {
-     "h": "एक समझदारी भरा पहला सेट",
-     "p": "लगभग 100–150 ml की चीनी मिट्टी की गाइवान या छोटी चीनी मिट्टी की चायदानी और दो कपों से शुरुआत करें। तटस्थ सामग्री हर चाय को वैसी ही दिखाती है जैसी वह है, और देखभाल आसान है। जैसे-जैसे आपकी रुचि बढ़े, किसी एक चाय परिवार के लिए यीशिंग जैसी समर्पित चायदानी जोड़ना मज़े का हिस्सा बन जाता है।"
-    }
-   ],
-   "th": [
-    {
-     "h": "วัสดุ ตอนที่หนึ่ง — กระเบื้องและแก้ว",
-     "p": "กระเบื้องมีผิวเรียบไม่มีรูพรุน จึงไม่ดูดซับกลิ่น ภาชนะใบเดียวใช้ชงชาได้หลายชนิดโดยกลิ่นไม่ติดค้างข้ามกัน จึงเป็นตัวเลือกที่ปลอดภัยที่สุดสำหรับผู้เริ่มต้นที่ชงชาหลากหลาย แก้วช่วยให้มองเห็นสีของน้ำชาและใบชาที่กำลังคลี่ตัว เหมาะมากกับชาเขียวและชาดอกไม้ แต่แก้วเก็บความร้อนได้ไม่ดี ชาจึงเย็นเร็ว"
-    },
-    {
-     "h": "วัสดุ ตอนที่สอง — ดินอี๋ซิงและเหล็ก",
-     "p": "ดินอี๋ซิง (จื่อซา) มีรูพรุนละเอียดที่ค่อย ๆ ดูดซับกลิ่นหอมของชา และว่ากันว่ากาที่ใช้มานานจะช่วยทำให้รสชาติของชาตระกูลหนึ่งนุ่มนวลขึ้นเรื่อย ๆ เพราะมันดูดกลิ่น จึงควรใช้กาหนึ่งใบกับชาตระกูลเดียว เช่น อู่หลงอย่างเดียว ส่วนกาเหล็กใช้สำหรับต้มน้ำ เก็บความร้อนได้ดี และมักได้รับคำชมว่าทำให้น้ำมีสัมผัสนุ่มนวลขึ้น"
-    },
-    {
-     "h": "ขนาดและรูปทรงส่งผลต่อรสชาติอย่างไร",
-     "p": "กาใบเล็กทำให้สัดส่วนใบชาต่อน้ำสูงและกลิ่นหอมเข้มข้น เหมาะกับการชงหลายน้ำสั้น ๆ แบบกังฟู กาใบใหญ่ชงชาได้ปริมาณมากในคราวเดียวสำหรับแบ่งกันดื่ม นอกจากนี้ควรตรวจดูด้วยว่าพวยการินน้ำได้ดีและตัดน้ำสะอาดหรือไม่ และฝาปิดสนิทดีหรือไม่ สิ่งเหล่านี้สำคัญไม่แพ้ตัววัสดุเลย"
-    },
-    {
-     "h": "การเลือกถ้วย",
-     "p": "ถ้วยใบเล็กผนังบางช่วยรวมกลิ่นหอมและให้รู้สึกถึงอุณหภูมิในแต่ละจิบ ถ้วยที่มีด้านในสีขาวจะแสดงสีที่แท้จริงของน้ำชา ช่วยเพิ่มความเพลิดเพลินในการทำความรู้จักชาชนิดหนึ่ง ชุดกังฟูบางชุดจับคู่ถ้วยดมกลิ่นทรงสูงกับถ้วยชิม แต่เมื่อเริ่มต้น ถ้วยเพียงใบเดียวก็เพียงพอแล้ว"
-    },
-    {
-     "h": "ชุดแรกที่เหมาะสม",
-     "p": "เริ่มจากไก้หว่านกระเบื้องหรือกากระเบื้องใบเล็กขนาดประมาณ 100–150 ml กับถ้วยสองใบ วัสดุที่เป็นกลางจะแสดงรสชาติของชาแต่ละชนิดตามที่เป็นจริง และการดูแลก็ง่าย เมื่อความสนใจเพิ่มขึ้น การเพิ่มกาเฉพาะทางอย่างอี๋ซิงสำหรับชาตระกูลหนึ่งก็กลายเป็นส่วนหนึ่งของความสนุก"
-    }
-   ],
-   "vi": [
-    {
-     "h": "Chất liệu, phần một — sứ và thủy tinh",
-     "p": "Sứ có bề mặt nhẵn, không lỗ rỗng nên không hút hương, vì thế một dụng cụ có thể dùng cho nhiều loại trà khác nhau mà không lưu lại mùi vị. Điều đó khiến sứ là lựa chọn an toàn nhất cho người mới pha đủ thứ trà. Thủy tinh cho phép bạn ngắm màu nước trà và lá trà nở ra — rất hợp với trà xanh và trà hoa — nhưng nó mất nhiệt nhanh nên trà nguội nhanh."
-    },
-    {
-     "h": "Chất liệu, phần hai — đất tử sa Nghi Hưng và sắt",
-     "p": "Đất tử sa Nghi Hưng (zisha) có những lỗ rỗng li ti dần dần hấp thụ hương trà, và một chiếc ấm dùng lâu được cho là làm hương vị của một họ trà trở nên tròn trịa hơn theo thời gian. Vì nó hút mùi, tốt nhất nên dành riêng một ấm cho một họ trà duy nhất, chẳng hạn chỉ dùng cho ô long. Ấm đun nước bằng sắt được dùng để đun nước; chúng giữ nhiệt tốt và thường được khen là cho nước có cảm giác mềm hơn."
-    },
-    {
-     "h": "Kích thước và hình dáng ảnh hưởng đến hương vị",
-     "p": "Ấm nhỏ giữ tỷ lệ lá trên nước cao và làm hương thơm đậm đặc, hợp với nhiều lần ngâm ngắn của cách pha công phu. Ấm lớn pha được lượng nhiều trong một lần để chia sẻ. Cũng hãy kiểm tra xem vòi ấm rót và ngắt nước có gọn không, nắp có khít không — những điều này cũng quan trọng như chất liệu."
-    },
-    {
-     "h": "Chọn chén",
-     "p": "Chén nhỏ, thành mỏng gom hương thơm lại và cho bạn cảm nhận nhiệt độ của từng ngụm. Lòng chén trắng cho thấy màu thật của trà, tăng thêm niềm vui khi tìm hiểu một loại trà. Bộ công phu đôi khi kết hợp chén ngửi hương cao với chén thưởng trà, nhưng khi mới bắt đầu, một chiếc chén là đủ."
-    },
-    {
-     "h": "Một bộ đầu tiên hợp lý",
-     "p": "Hãy bắt đầu với một gaiwan bằng sứ hoặc một ấm sứ nhỏ khoảng 100–150 ml và hai chiếc chén. Chất liệu trung tính cho thấy mỗi loại trà đúng như bản chất của nó, và việc chăm sóc cũng dễ dàng. Khi sở thích lớn dần, việc thêm một chiếc ấm chuyên dụng như ấm tử sa Nghi Hưng cho một họ trà sẽ trở thành một phần của niềm vui."
-    }
-   ],
-   "ar": [
-    {
-     "h": "المواد، الجزء الأول — الخزف والزجاج",
-     "p": "للخزف سطح أملس غير مسامي لا يمتص الرائحة، لذا يمكن لوعاء واحد تقديم أنواع شاي كثيرة مختلفة دون نقل النكهات. وهذا يجعله الخيار الأكثر أمانًا للمبتدئين الذين يحضّرون قليلًا من كل شيء. أما الزجاج فيتيح لك مشاهدة لون السائل والأوراق وهي تتفتح — جميل للشاي الأخضر وشاي الزهور — لكنه يفقد الحرارة بسرعة، فيبرد الشاي بسرعة."
-    },
-    {
-     "h": "المواد، الجزء الثاني — طين ييشينغ والحديد",
-     "p": "لطين ييشينغ (زيشا) مسام دقيقة تمتص رائحة الشاي تدريجيًا، ويقال إن الإبريق المستعمل جيدًا يُنعّم نكهة عائلة واحدة من الشاي مع مرور الوقت. ولأنه يمتص العبير، من الأفضل تخصيص إبريق واحد لعائلة واحدة، مثل الأولونغ فقط. وتُستخدم غلايات الحديد لغلي الماء؛ فهي تحتفظ بالحرارة جيدًا وغالبًا ما تُمدح لمنحها الماء ملمسًا أنعم."
-    },
-    {
-     "h": "كيف يؤثر الحجم والشكل في النكهة",
-     "p": "يبقي الإبريق الصغير نسبة الأوراق إلى الماء عالية ويركّز الرائحة، ما يناسب النقعات القصيرة الكثيرة في تحضير غونغ فو. أما الإبريق الكبير فيحضّر كمية سخية دفعة واحدة للمشاركة. تحقق أيضًا من أن الفوهة تسكب وتتوقف بنظافة وأن الغطاء محكم — فهذه الأمور مهمة بقدر المادة."
-    },
-    {
-     "h": "اختيار الأكواب",
-     "p": "تجمع الأكواب الصغيرة رقيقة الجدران الرائحة وتتيح لك الشعور بدرجة حرارة كل رشفة. ويُظهر الداخل الأبيض اللون الحقيقي للشاي، ما يضيف إلى متعة التعرف على الشاي. وتجمع مجموعات غونغ فو أحيانًا بين كوب رائحة طويل وكوب تذوق، لكن كوبًا واحدًا يكفي تمامًا عند البدء."
-    },
-    {
-     "h": "مجموعة أولى معقولة",
-     "p": "ابدأ بغايوان خزفي أو إبريق خزفي صغير بحجم حوالي 100–150 مل وكوبين. تُظهر المادة المحايدة كل شاي كما هو، والعناية سهلة. ومع نمو اهتمامك، تصبح إضافة إبريق مخصص مثل ييشينغ لعائلة شاي واحدة جزءًا من المتعة."
-    }
-   ],
-   "ind": [
-    {
-     "h": "Bahan, bagian satu — porselen dan kaca",
-     "p": "Porselen memiliki permukaan halus dan tidak berpori yang tidak menyerap aroma, sehingga satu wadah dapat melayani banyak teh berbeda tanpa membawa rasa sebelumnya. Itu menjadikannya pilihan teraman untuk pemula yang menyeduh sedikit dari segalanya. Kaca memungkinkan Anda menyaksikan warna cairan dan daun yang mengembang — indah untuk teh hijau dan teh bunga — tetapi ia kehilangan panas dengan cepat, sehingga teh cepat dingin."
-    },
-    {
-     "h": "Bahan, bagian dua — tanah liat Yixing dan besi",
-     "p": "Tanah liat Yixing (zisha) memiliki pori-pori halus yang secara bertahap menyerap aroma teh, dan teko yang terawat baik dikatakan membulatkan rasa satu keluarga teh dari waktu ke waktu. Karena ia menyerap aroma, yang terbaik adalah mendedikasikan satu teko untuk satu keluarga, misalnya hanya oolong. Ceret besi digunakan untuk mendidihkan air; ia menahan panas dengan baik dan sering dipuji karena memberi air rasa yang lebih lembut."
-    },
-    {
-     "h": "Bagaimana ukuran dan bentuk memengaruhi rasa",
-     "p": "Teko kecil menjaga rasio daun-air tetap tinggi dan memusatkan aroma, yang cocok untuk banyak seduhan singkat dalam penyeduhan gongfu. Teko besar menyeduh dalam jumlah banyak sekaligus untuk berbagi. Periksa juga bahwa cerat menuang dan berhenti dengan bersih dan tutupnya pas dengan rapat — ini sama pentingnya dengan bahannya."
-    },
-    {
-     "h": "Memilih cangkir",
-     "p": "Cangkir kecil berdinding tipis mengumpulkan aroma dan memungkinkan Anda merasakan suhu setiap tegukan. Bagian dalam yang putih menunjukkan warna teh yang sebenarnya, yang menambah kenikmatan mengenal suatu teh. Set gongfu kadang memasangkan cangkir aroma tinggi dengan cangkir cicip, tetapi satu cangkir sudah lebih dari cukup saat Anda memulai."
-    },
-    {
-     "h": "Set pertama yang masuk akal",
-     "p": "Mulailah dengan gaiwan porselen atau teko porselen kecil sekitar 100–150 ml dan dua cangkir. Bahan yang netral menunjukkan setiap teh apa adanya, dan perawatannya mudah. Seiring minat Anda tumbuh, menambahkan teko khusus seperti Yixing untuk satu keluarga teh menjadi bagian dari kesenangan."
-    }
-   ],
-   "tur": [
-    {
-     "h": "Malzemeler, birinci bölüm — porselen ve cam",
-     "p": "Porselenin pürüzsüz, gözeneksiz yüzeyi aroma emmez; böylece tek bir kap, tatları birbirine taşımadan birçok farklı çaya hizmet edebilir. Bu, her şeyden biraz demleyen yeni başlayanlar için onu en güvenli seçim yapar. Cam, çayın rengini ve yaprakların açılışını izlemenizi sağlar — yeşil çaylar ve çiçek çayları için çok hoştur — ama ısıyı çabuk kaybeder, bu yüzden çay hızlı soğur."
-    },
-    {
-     "h": "Malzemeler, ikinci bölüm — Yixing kili ve demir",
-     "p": "Yixing (zisha) kilinin ince gözenekleri çayın aromasını zamanla içine çeker ve iyi kullanılmış bir demliğin, tek bir çay ailesinin lezzetini zamanla yumuşattığı söylenir. Koku emdiği için bir demliği oolonglar gibi tek bir aileye ayırmak en iyisidir. Demir çaydanlıklar su kaynatmak için kullanılır; ısıyı iyi tutarlar ve suya daha yumuşak bir his verdikleri sıkça övülür."
-    },
-    {
-     "h": "Boyut ve şekil lezzeti nasıl etkiler",
-     "p": "Küçük bir demlik, yaprak-su oranını yüksek tutup aromayı yoğunlaştırır; bu, gongfu demlemenin çok sayıda kısa demine uyar. Büyük bir demlik, paylaşmak için bir seferde bol miktarda çay demler. Ayrıca ağzın temiz döküp damlatmadan durduğunu ve kapağın tam oturduğunu kontrol edin — bunlar malzeme kadar önemlidir."
-    },
-    {
-     "h": "Fincan seçimi",
-     "p": "Küçük, ince duvarlı fincanlar aromayı toplar ve her yudumun sıcaklığını hissetmenizi sağlar. Beyaz bir iç yüzey çayın gerçek rengini gösterir; bu da bir çayı tanıma keyfini artırır. Gongfu setlerinde bazen uzun bir aroma fincanı bir tadım fincanıyla eşleştirilir ama başlangıçta tek bir fincan fazlasıyla yeter."
-    },
-    {
-     "h": "Mantıklı bir ilk set",
-     "p": "Yaklaşık 100–150 ml'lik bir porselen gaiwan ya da küçük porselen demlik ve iki fincanla başlayın. Nötr malzeme her çayı olduğu gibi gösterir ve bakımı kolaydır. İlginiz arttıkça, Yixing gibi tek bir çay ailesine ayrılmış bir demlik eklemek keyfin bir parçası haline gelir."
-    }
-   ],
-   "si": [
-    {
-     "h": "ද්‍රව්‍ය, පළමු කොටස — පෝසිලේන් සහ වීදුරු",
-     "p": "පෝසිලේන් වල සිදුරු නැති සිනිඳු මතුපිටක් ඇති බැවින් එය සුවඳ අවශෝෂණය නොකරයි, එබැවින් එක් භාජනයකින් රසයන් ඉදිරියට ගෙන නොගොස් විවිධ තේ වර්ග රැසක් පිළිගැන්විය හැකිය. සියල්ලෙන් ටික ටික නිවන ආරම්භකයින් සඳහා එය ආරක්ෂිතම තේරීම වන්නේ එබැවිනි. වීදුරු වලින් තේ දියරයේ වර්ණය සහ කොළ දිග හැරෙන ආකාරය බලා සිටිය හැකිය — කොළ තේ සහ මල් තේ සඳහා අලංකාරය — නමුත් එය තාපය ඉක්මනින් නැති කර ගන්නා බැවින්, තේ ඉක්මනින් සිසිල් වේ."
-    },
-    {
-     "h": "ද්‍රව්‍ය, දෙවන කොටස — යිෂිං මැටි සහ යකඩ",
-     "p": "යිෂිං (zisha) මැටි වල තේ වල සුවඳ ක්‍රමයෙන් ඇතුළු කර ගන්නා සියුම් සිදුරු ඇති අතර, හොඳින් භාවිතා කළ භාජනයක් කාලයත් සමඟ එක් තේ පවුලක රසය වටකුරු කරන බව කියැවේ. එය සුවඳ අවශෝෂණය කරන බැවින්, එක් භාජනයක් උදාහරණයක් ලෙස ඌලොං සඳහා පමණක් වැනි එක් තේ පවුලක් සඳහා වෙන් කිරීම වඩාත් සුදුසුය. යකඩ කේතල ජලය නැටවීමට භාවිතා කරයි; ඒවා තාපය හොඳින් රඳවා ගන්නා අතර, ජලයට මෘදු ගතියක් දෙන බවට බොහෝ විට ප්‍රශංසා ලබයි."
-    },
-    {
-     "h": "ප්‍රමාණය සහ හැඩය රසයට බලපාන ආකාරය",
-     "p": "කුඩා භාජනයක් කොළ-ජල අනුපාතය ඉහළින් තබා සුවඳ සාන්ද්‍රණය කරයි, එය ගොංෆු නිවීමේ බොහෝ කෙටි නිවීම් වලට ගැලපේ. විශාල භාජනයක් බෙදා ගැනීම සඳහා එකවර බොහෝ ප්‍රමාණයක් නිවයි. එසේම තුණ්ඩය පිරිසිදුව වත් කර නවතින බවත්, පියන හොඳින් ගැලපෙන බවත් පරීක්ෂා කරන්න — මේවා ද්‍රව්‍යය තරම්ම වැදගත්ය."
-    },
-    {
-     "h": "කෝප්ප තෝරා ගැනීම",
-     "p": "කුඩා, සිහින් බිත්ති ඇති කෝප්ප සුවඳ රැස් කරන අතර එක් එක් උගුරේ උෂ්ණත්වය ඔබට දැනෙන්නට සලස්වයි. සුදු ඇතුළු පැත්තක් තේ වල සැබෑ වර්ණය පෙන්වන අතර, එය තේ වර්ගයක් හඳුනා ගැනීමේ සතුටට එක් වේ. ගොංෆු කට්ටල සමහර විට උස සුවඳ කෝප්පයක් රස බැලීමේ කෝප්පයක් සමඟ යුගල කරයි, නමුත් ඔබ ආරම්භ කරන විට එක් කෝප්පයක් හොඳටම ප්‍රමාණවත්ය."
-    },
-    {
-     "h": "සාධාරණ පළමු කට්ටලයක්",
-     "p": "මිලි ලීටර් 100–150 ක් පමණ වන පෝසිලේන් ගයිවාන් එකකින් හෝ කුඩා පෝසිලේන් භාජනයකින් සහ කෝප්ප දෙකකින් ආරම්භ කරන්න. මධ්‍යස්ථ ද්‍රව්‍යය සෑම තේ වර්ගයක්ම එය ඇති ආකාරයෙන්ම පෙන්වන අතර, රැකබලා ගැනීම පහසුය. ඔබේ උනන්දුව වැඩි වන විට, එක් තේ පවුලක් සඳහා යිෂිං වැනි වෙන් කළ භාජනයක් එක් කිරීම සතුටේ කොටසක් බවට පත් වේ."
-    }
-   ],
-   "es": [
-    {
-     "h": "Materiales, primera parte: porcelana y vidrio",
-     "p": "La porcelana tiene una superficie lisa y no porosa que no absorbe aromas, por lo que un mismo recipiente puede servir para muchos tés diferentes sin arrastrar sabores. Eso la convierte en la opción más segura para principiantes que preparan un poco de todo. El vidrio permite ver el color del licor y cómo se despliegan las hojas —encantador para tés verdes y tés de flores—, pero pierde calor rápidamente, así que el té se enfría pronto."
-    },
-    {
-     "h": "Materiales, segunda parte: arcilla de Yixing y hierro",
-     "p": "La arcilla de Yixing (zisha) tiene poros finos que poco a poco absorben el aroma del té, y se dice que una tetera bien usada redondea con el tiempo el sabor de una familia de tés. Como absorbe el aroma, es mejor dedicar una tetera a una sola familia, por ejemplo solo a los oolong. Las teteras de hierro se usan para hervir agua; conservan bien el calor y a menudo se elogian por darle al agua una sensación más suave."
-    },
-    {
-     "h": "Cómo el tamaño y la forma afectan el sabor",
-     "p": "Una tetera pequeña mantiene alta la proporción de hojas respecto al agua y concentra el aroma, lo que combina con las muchas infusiones cortas de la preparación gongfu. Una tetera grande prepara una cantidad generosa de una vez para compartir. Revisa también que el pico vierta y se detenga limpiamente y que la tapa ajuste bien: estos detalles importan tanto como el material."
-    },
-    {
-     "h": "Cómo elegir las tazas",
-     "p": "Las tazas pequeñas y de paredes delgadas reúnen el aroma y te permiten sentir la temperatura de cada sorbo. Un interior blanco muestra el color verdadero del té, lo que suma al placer de conocer un té. Los juegos gongfu a veces combinan una taza alta para aroma con una taza para degustar, pero una sola taza es más que suficiente cuando empiezas."
-    },
-    {
-     "h": "Un primer juego sensato",
-     "p": "Empieza con un gaiwan de porcelana o una tetera pequeña de porcelana de unos 100–150 ml y dos tazas. El material neutro muestra cada té tal como es, y su cuidado es fácil. A medida que crece tu interés, agregar una tetera dedicada, como una de Yixing para una familia de té, se vuelve parte de la diversión."
-    }
-   ],
-   "fr": [
-    {
-     "h": "Les matériaux, première partie — porcelaine et verre",
-     "p": "La porcelaine a une surface lisse et non poreuse qui n'absorbe pas les parfums, si bien qu'un même récipient peut servir à de nombreux thés différents sans transmettre les saveurs. C'est donc le choix le plus sûr pour les débutants qui infusent un peu de tout. Le verre permet de regarder la couleur de la liqueur et les feuilles se déployer — ravissant pour les thés verts et les thés aux fleurs — mais il perd vite sa chaleur, et le thé refroidit rapidement."
-    },
-    {
-     "h": "Les matériaux, deuxième partie — argile de Yixing et fer",
-     "p": "L'argile de Yixing (zisha) possède de fins pores qui absorbent peu à peu le parfum du thé, et l'on dit qu'une théière bien utilisée arrondit avec le temps la saveur d'une même famille de thés. Comme elle absorbe les odeurs, mieux vaut dédier une théière à une seule famille, par exemple uniquement aux oolongs. Les bouilloires en fer servent à faire bouillir l'eau ; elles gardent bien la chaleur et sont souvent louées pour donner à l'eau une sensation plus douce."
-    },
-    {
-     "h": "Comment la taille et la forme influencent la saveur",
-     "p": "Une petite théière maintient un rapport feuilles/eau élevé et concentre le parfum, ce qui convient aux nombreuses infusions courtes de la méthode gongfu. Une grande théière infuse une généreuse quantité à partager d'un seul coup. Vérifiez aussi que le bec verseur verse et s'arrête nettement et que le couvercle ferme bien — cela compte autant que le matériau."
-    },
-    {
-     "h": "Choisir les tasses",
-     "p": "Les petites tasses à parois fines rassemblent le parfum et permettent de sentir la température de chaque gorgée. Un intérieur blanc révèle la vraie couleur du thé, ce qui ajoute au plaisir d'apprendre à connaître un thé. Les ensembles gongfu associent parfois une haute tasse à parfum à une tasse de dégustation, mais une seule tasse suffit largement pour commencer."
-    },
-    {
-     "h": "Un premier ensemble raisonnable",
-     "p": "Commencez par un gaiwan en porcelaine ou une petite théière en porcelaine d'environ 100–150 ml et deux tasses. Le matériau neutre montre chaque thé tel qu'il est, et l'entretien est facile. À mesure que votre intérêt grandit, ajouter une théière dédiée, comme une Yixing pour une famille de thés, fait partie du plaisir."
-    }
-   ],
-   "ne": [
-    {
-     "h": "सामग्री, भाग एक — चिनीमाटो र सिसा",
-     "p": "चिनीमाटोको सतह चिल्लो र छिद्ररहित हुन्छ, जसले सुगन्ध सोस्दैन, त्यसैले एउटै भाँडाले स्वाद नमिसाई धेरै किसिमका चिया दिन सक्छ। त्यसैले अलि अलि सबैथोक बनाउने नयाँ सिक्नेहरूका लागि यो सबैभन्दा सुरक्षित छनोट हो। सिसाले तपाईंलाई चियाको रङ र फुल्दै गरेका पत्तीहरू हेर्न दिन्छ — हरियो चिया र फूल चियाका लागि रमाइलो — तर यसले ताप छिटो गुमाउँछ, त्यसैले चिया छिटो चिसिन्छ।"
-    },
-    {
-     "h": "सामग्री, भाग दुई — यिसिङ माटो र फलाम",
-     "p": "यिसिङ (जिशा) माटोमा मसिना छिद्रहरू हुन्छन् जसले बिस्तारै चियाको सुगन्ध लिन्छन्, र राम्ररी प्रयोग गरिएको भाँडाले समयसँगै एउटै परिवारको चियाको स्वादलाई गोलाकार बनाउँछ भनिन्छ। यसले गन्ध सोस्ने भएकाले एउटै भाँडो एउटै परिवारका लागि छुट्याउनु राम्रो हुन्छ, जस्तै उलोङका लागि मात्र। फलामका कित्लीहरू पानी उमाल्न प्रयोग गरिन्छन्; तिनले ताप राम्ररी राख्छन् र पानीलाई नरम अनुभूति दिने भनेर प्रायः प्रशंसा गरिन्छ।"
-    },
-    {
-     "h": "आकार र आकृतिले स्वादमा पार्ने असर",
-     "p": "सानो भाँडाले पत्ती र पानीको अनुपात उच्च राख्छ र सुगन्धलाई केन्द्रित गर्छ, जुन गोङफु तरिकाका धेरै छोटा पकाइहरूका लागि उपयुक्त छ। ठूलो भाँडाले एकैपटक धेरै मात्रामा चिया बनाउँछ, बाँड्नका लागि। यो पनि जाँच्नुहोस् कि टुँडोले सफासँग खन्याउँछ र रोकिन्छ, र ढक्कन टम्म मिल्छ — यी कुराहरू सामग्रीजत्तिकै महत्त्वपूर्ण छन्।"
-    },
-    {
-     "h": "कप छान्ने तरिका",
-     "p": "साना, पातलो पर्खाल भएका कपहरूले सुगन्ध जम्मा गर्छन् र हरेक चुस्कीको तापक्रम महसुस गर्न दिन्छन्। सेतो भित्री भागले चियाको वास्तविक रङ देखाउँछ, जसले चियालाई चिन्ने आनन्द थप्छ। गोङफु सेटमा कहिलेकाहीं अग्लो सुगन्ध कप र स्वाद कपको जोडी हुन्छ, तर सुरु गर्दा एउटै कप पर्याप्त हुन्छ।"
-    },
-    {
-     "h": "बुद्धिमानी पहिलो सेट",
-     "p": "करिब 100–150 ml को चिनीमाटोको गाइवान वा सानो चिनीमाटोको भाँडो र दुईवटा कपबाट सुरु गर्नुहोस्। तटस्थ सामग्रीले हरेक चियालाई जस्ताको तस्तै देखाउँछ, र हेरचाह सजिलो छ। रुचि बढ्दै जाँदा, एउटा चिया परिवारका लागि यिसिङजस्तो छुट्टै भाँडो थप्नु रमाइलोकै हिस्सा बन्छ।"
-    }
-   ],
-   "ms": [
-    {
-     "h": "Bahan, bahagian satu — porselin dan kaca",
-     "p": "Porselin mempunyai permukaan licin dan tidak berliang yang tidak menyerap aroma, jadi satu bekas boleh digunakan untuk pelbagai teh tanpa membawa perisa sebelumnya. Ini menjadikannya pilihan paling selamat untuk pemula yang membancuh pelbagai jenis teh. Kaca membolehkan anda melihat warna air teh dan daun yang mengembang — cantik untuk teh hijau dan teh bunga — tetapi ia kehilangan haba dengan cepat, jadi teh cepat sejuk."
-    },
-    {
-     "h": "Bahan, bahagian dua — tanah liat Yixing dan besi",
-     "p": "Tanah liat Yixing (zisha) mempunyai liang halus yang beransur-ansur menyerap aroma teh, dan teko yang digunakan dengan baik dikatakan membulatkan rasa satu keluarga teh dari masa ke masa. Kerana ia menyerap bau, sebaiknya satu teko dikhususkan untuk satu keluarga sahaja, seperti oolong sahaja. Cerek besi digunakan untuk mendidihkan air; ia mengekalkan haba dengan baik dan sering dipuji kerana memberi air rasa yang lebih lembut."
-    },
-    {
-     "h": "Bagaimana saiz dan bentuk mempengaruhi rasa",
-     "p": "Teko kecil mengekalkan nisbah daun kepada air yang tinggi dan memekatkan aroma, yang sesuai dengan banyak bancuhan pendek dalam pembancuhan gongfu. Teko besar membancuh jumlah yang banyak sekali gus untuk dikongsi. Periksa juga bahawa muncung menuang dan berhenti dengan bersih dan penutupnya padan dengan kemas — ini sama penting dengan bahan."
-    },
-    {
-     "h": "Memilih cawan",
-     "p": "Cawan kecil berdinding nipis mengumpulkan aroma dan membolehkan anda merasai suhu setiap hirupan. Bahagian dalam yang putih menunjukkan warna sebenar teh, yang menambah keseronokan mengenali sesuatu teh. Set gongfu kadang-kadang memadankan cawan aroma yang tinggi dengan cawan merasa, tetapi satu cawan sahaja sudah cukup apabila anda bermula."
-    },
-    {
-     "h": "Set pertama yang munasabah",
-     "p": "Mulakan dengan gaiwan porselin atau teko porselin kecil kira-kira 100–150 ml dan dua cawan. Bahan yang neutral menunjukkan setiap teh sebagaimana adanya, dan penjagaannya mudah. Apabila minat anda berkembang, menambah teko khusus seperti Yixing untuk satu keluarga teh menjadi sebahagian daripada keseronokan."
-    }
-   ],
-   "ru": [
-    {
-     "h": "Материалы, часть первая — фарфор и стекло",
-     "p": "У фарфора гладкая, непористая поверхность, которая не впитывает аромат, поэтому один сосуд может служить для многих разных чаёв, не перенося вкусы. Это делает его самым безопасным выбором для новичков, которые заваривают понемногу всего. Стекло позволяет наблюдать за цветом настоя и раскрытием листьев — прекрасно для зелёных чаёв и цветочных чаёв, — но оно быстро теряет тепло, поэтому чай быстро остывает."
-    },
-    {
-     "h": "Материалы, часть вторая — исинская глина и чугун",
-     "p": "Исинская глина (цзыша) имеет мелкие поры, которые постепенно впитывают аромат чая, и считается, что хорошо используемый чайник со временем округляет вкус одной семьи чаёв. Поскольку она впитывает запах, лучше посвятить один чайник одной семье, например только улунам. Чугунные чайники используют для кипячения воды; они хорошо держат тепло, и их часто хвалят за то, что вода кажется мягче."
-    },
-    {
-     "h": "Как размер и форма влияют на вкус",
-     "p": "Маленький чайник сохраняет высокое соотношение листа к воде и концентрирует аромат, что подходит для множества коротких проливов при заваривании гунфу. Большой чайник заваривает щедрое количество за один раз, чтобы делиться. Также проверьте, что носик льёт и останавливается чисто, а крышка прилегает плотно, — это так же важно, как и материал."
-    },
-    {
-     "h": "Выбор чашек",
-     "p": "Маленькие тонкостенные чашки собирают аромат и позволяют почувствовать температуру каждого глотка. Белый интерьер показывает настоящий цвет чая, что добавляет удовольствия от знакомства с чаем. В наборах гунфу иногда сочетают высокую чашку для аромата с дегустационной чашкой, но для начала достаточно одной чашки."
-    },
-    {
-     "h": "Разумный первый набор",
-     "p": "Начните с фарфоровой гайвани или небольшого фарфорового чайника объёмом около 100–150 мл и двух чашек. Нейтральный материал показывает каждый чай таким, какой он есть, а уход прост. По мере роста интереса добавление специального чайника, например исинского для одной семьи чаёв, становится частью удовольствия."
-    }
-   ]
-  },
-  "related": []
  },
  {
   "id": "ware-gongfu-set",
