@@ -921,7 +921,7 @@ a {
 
 .tea-head {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   gap: 12px;
 }
 
@@ -939,6 +939,9 @@ a {
 .tea-title {
   flex: 1;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .tea-title b {
@@ -957,10 +960,15 @@ a {
   margin-top: 1px;
 }
 
+.tea-title .tea-native {
+  font-size: 12.5px;
+}
+
 .tea-caret {
   color: var(--muted);
   transition: transform 0.25s;
   flex: 0 0 auto;
+  align-self: center;
 }
 
 .tea-card.open .tea-caret {
@@ -3896,6 +3904,7 @@ body.modal-open {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: space-between;
   gap: 4px;
   flex: 0 0 auto;
 }
