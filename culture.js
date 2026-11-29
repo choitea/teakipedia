@@ -4086,6 +4086,56 @@ window.TEAFaiCulture = [
     }
    ]
   },
+  "photos": {
+   "1": [
+    "images/culture/ware-photo-infuser.jpg",
+    "Photo: Afanasovich · Wikimedia Commons (CC BY 3.0)"
+   ],
+   "2": [
+    "images/culture/ware-photo-teapot.jpg",
+    "Photo: Shixart1985 · Wikimedia Commons (CC BY 2.0)"
+   ],
+   "3": [
+    "images/culture/ware-photo-gaiwan.jpg",
+    "Photo: Gary Stevens · Wikimedia Commons (CC BY 2.0)"
+   ],
+   "4": [
+    "images/culture/ware-photo-gaiwan-use.jpg",
+    "Photo: Difference engine · Wikimedia Commons (CC BY-SA 4.0)"
+   ],
+   "6": [
+    "images/culture/ware-photo-press.jpg",
+    "Photo: Corn cheese · Wikimedia Commons (CC0)"
+   ],
+   "7": [
+    "images/culture/ware-photo-zisha.jpg",
+    "Photo: Eugene.shi · Wikimedia Commons (CC BY-SA 3.0)"
+   ],
+   "8": [
+    "images/culture/ware-photo-kyusu.jpg",
+    "Photo: Nesnad · Wikimedia Commons (CC BY 3.0)"
+   ],
+   "9": [
+    "images/culture/ware-photo-tetsubin.jpg",
+    "Photo: Misakubo · Wikimedia Commons (CC BY-SA 3.0)"
+   ],
+   "10": [
+    "images/culture/ware-photo-matcha.jpg",
+    "Photo: Kaminix · Wikimedia Commons (CC BY 3.0)"
+   ],
+   "11": [
+    "images/culture/ware-photo-gongfu.jpg",
+    "Photo: Il lupa · Wikimedia Commons (CC BY-SA 4.0)"
+   ],
+   "12": [
+    "images/culture/ware-photo-coldbrew.jpg",
+    "Photo: Ariwakada · Wikimedia Commons (CC BY-SA 2.0)"
+   ],
+   "13": [
+    "images/culture/ware-photo-glass.jpg",
+    "Photo: Anarkia777 · Wikimedia Commons (CC BY-SA 3.0)"
+   ]
+  },
   "related": [
    "oolong-dancong",
    "green-longjing",

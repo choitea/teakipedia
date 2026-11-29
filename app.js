@@ -259,8 +259,17 @@
         '<p class="culture-summary">' +
         esc(cultureField(art.summary)) +
         "</p>";
-      body.forEach(function (sec) {
+      var photos = art.photos || {};
+      body.forEach(function (sec, idx) {
         html += '<div class="culture-sec"><h3>' + esc(sec.h || "") + "</h3>";
+        var ph = photos[idx];
+        if (ph) {
+          html +=
+            '<img class="culture-photo" src="' +
+            esc(ph[0]) +
+            '" alt="" loading="lazy">' +
+            (ph[1] ? '<p class="culture-cap">' + esc(ph[1]) + "</p>" : "");
+        }
         var ps = Array.isArray(sec.p) ? sec.p : [sec.p];
         ps.forEach(function (p) {
           html += "<p>" + esc(p || "") + "</p>";
