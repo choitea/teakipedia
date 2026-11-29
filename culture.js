@@ -1435,10 +1435,6 @@ window.TEAFaiCulture = [
      "p": "A cha chaan teng is the everyday diner found on every corner of Hong Kong. It grew out of the bing sutt (冰室), shops selling iced drinks and simple Western snacks, and after the Second World War became the place for fast, inexpensive Western food remade in Hong Kong style. Toast and milk tea at breakfast, fried noodles at lunch — it is daily life in Hong Kong served at a table."
     },
     {
-     "h": "Silk-stocking milk tea",
-     "p": "The face of the cha chaan teng is Hong Kong milk tea. Several black teas are blended and brewed strong, then strained again and again through a long cloth bag that looks like a stocking, which makes the tea silky smooth. Evaporated or condensed milk gives it body and richness, and the straining bag earned it the nickname 'silk-stocking milk tea' (絲襪奶茶)."
-    },
-    {
      "h": "Yuanyang and iced lemon tea",
      "p": "Yuanyang (鴛鴦), a mix of coffee and milk tea named after mandarin ducks that pair for life, is the diner's other signature drink. Iced lemon tea (凍檸茶) — black tea over ice with slices of lemon — is just as essential. Poking the lemon with your straw to release the juice and tune the flavour is part of the Hong Kong ritual."
     },
@@ -1455,10 +1451,6 @@ window.TEAFaiCulture = [
     {
      "h": "茶餐廳とは?",
      "p": "茶餐廳(チャーチャーンテーン)は、香港のどこにでもある大衆食堂です。冷たい飲み物と軽い洋食を出す冰室(ベンサッ)から発展し、第二次世界大戦後、洋食を香港風にアレンジして安く速く出す店として定着しました。トーストとミルクティーで朝が始まり、焼きそばや炒飯で昼を済ませる、香港の人々の日常そのものの空間です。"
-    },
-    {
-     "h": "絲襪奶茶、ストッキング・ミルクティー",
-     "p": "茶餐廳の顔は香港式ミルクティーです。数種の紅茶をブレンドして濃く淹れ、ストッキングに似た長い布袋で何度も濾してなめらかにします。無糖練乳や練乳を加えてコクを出し、この布袋のおかげで「絲襪奶茶(シーワッナーイチャー)」、つまりストッキング・ミルクティーの愛称が付きました。"
     },
     {
      "h": "鴛鴦と凍檸茶",
@@ -1479,10 +1471,6 @@ window.TEAFaiCulture = [
      "p": "차찬탱(茶餐廳)은 홍콩 어디서나 볼 수 있는 대중 식당입니다. 얼음 음료와 간단한 서양식을 팔던 빙실(冰室)에서 발전해, 제2차 세계대전 이후 서양 음식을 홍콩식으로 바꿔 싸고 빠르게 내놓는 식당으로 자리 잡았습니다. 토스트와 밀크티로 아침을 열고, 볶음면과 볶음밥으로 점심을 해결하는, 홍콩 사람들의 일상 그 자체인 공간입니다."
     },
     {
-     "h": "실크 스타킹 밀크티, 홍콩 밀크티",
-     "p": "차찬탱의 얼굴은 홍콩식 밀크티입니다. 여러 가지 홍차를 블렌딩해 진하게 우린 뒤, 스타킹처럼 생긴 긴 천 주머니에 여러 번 걸러 찻물을 부드럽게 만듭니다. 여기에 무당연유나 연유를 넣어 진하고 매끈한 맛을 내는데, 이 거름망 때문에 '실크 스타킹 밀크티(絲襪奶茶)'라는 이름이 붙었습니다."
-    },
-    {
      "h": "원앙과 동링차",
      "p": "커피와 밀크티를 섞은 원앙(鴛鴦)은 차찬탱을 대표하는 또 하나의 음료로, 이름처럼 두 가지가 한 잔에 어우러집니다. 얼음을 채운 홍차에 레몬 조각을 넣은 동링차(凍檸茶)도 빼놓을 수 없습니다. 빨대로 레몬을 콕콕 찔러 즙을 짜내며 농도를 조절하는 것이 홍콩식 재미입니다."
     },
@@ -1499,10 +1487,6 @@ window.TEAFaiCulture = [
     {
      "h": "茶餐廳係咩嚟?",
      "p": "茶餐廳係香港周圍都見到嘅大眾食堂。佢由賣凍飲同簡單西式小食嘅冰室發展出嚟,第二次世界大戰之後,慢慢變成將西餐本地化、平得嚟又快手嘅餐廳。多士加奶茶開始一個早晨,炒麵炒飯搞掂一餐晏晝,呢度就係香港人日常嘅縮影。"
-    },
-    {
-     "h": "絲襪奶茶",
-     "p": "茶餐廳嘅招牌就係港式奶茶。用幾種紅茶拼配,沖到濃濃哋,再用一條好似絲襪咁樣嘅長布袋反覆拉茶隔渣,令茶湯滑溜。加埋淡奶或者煉奶之後茶味香濃順口,正因為呢個布袋,佢先至有「絲襪奶茶」呢個花名。"
     },
     {
      "h": "鴛鴦同凍檸茶",
@@ -1523,10 +1507,6 @@ window.TEAFaiCulture = [
      "p": "茶餐厅是香港随处可见的大众食堂。它由卖冰饮和简单西式小吃的冰室发展而来，第二次世界大战后，逐渐成为把西餐本地化、便宜又快速的餐厅。多士配奶茶开启早晨，炒面炒饭解决午餐，这里就是香港人日常生活的缩影。"
     },
     {
-     "h": "丝袜奶茶",
-     "p": "茶餐厅的招牌是港式奶茶。选用几种红茶拼配，冲得浓烈，再用形似丝袜的长布袋反复拉茶过滤，让茶汤顺滑。加入淡奶或炼奶后茶味浓厚顺口，正因为这个布袋，它得了“丝袜奶茶”的外号。"
-    },
-    {
      "h": "鸳鸯与冻柠茶",
      "p": "咖啡与奶茶混合的鸳鸯，是茶餐厅另一款代表饮品，取鸳鸯成双成对之意，两种味道在一杯中交融。红茶加冰与柠檬片的冻柠茶同样不可或缺。用吸管把柠檬戳出汁来、自己调节酸度，是港式喝法的小乐趣。"
     },
@@ -1543,10 +1523,6 @@ window.TEAFaiCulture = [
     {
      "h": "茶餐廳是什麼？",
      "p": "茶餐廳是香港隨處可見的大眾食堂。它由賣冰飲和簡單西式小吃的冰室發展而來，第二次世界大戰後，逐漸成為把西餐本地化、便宜又快速的餐廳。多士配奶茶開啟早晨，炒麵炒飯解決午餐，這裡就是香港人日常生活的縮影。"
-    },
-    {
-     "h": "絲襪奶茶",
-     "p": "茶餐廳的招牌是港式奶茶。選用幾種紅茶拼配，沖得濃烈，再用形似絲襪的長布袋反覆拉茶過濾，讓茶湯順滑。加入淡奶或煉奶後茶味濃厚順口，正因為這個布袋，它得了「絲襪奶茶」的外號。"
     },
     {
      "h": "鴛鴦與凍檸茶",
@@ -1567,10 +1543,6 @@ window.TEAFaiCulture = [
      "p": "चा चान टेंग हांगकांग के हर कोने में मिलने वाला रोज़मर्रा का भोजनालय है। यह बिंग सुट (冰室) से विकसित हुआ — वे दुकानें जो ठंडे पेय और साधारण पश्चिमी नाश्ता बेचती थीं — और द्वितीय विश्व युद्ध के बाद यह हांगकांग शैली में बनाए गए तेज़, सस्ते पश्चिमी भोजन का स्थान बन गया। नाश्ते में टोस्ट और दूध वाली चाय, दोपहर के भोजन में तले हुए नूडल्स — यह हांगकांग की रोज़मर्रा की ज़िंदगी है जो एक मेज़ पर परोसी जाती है।"
     },
     {
-     "h": "सिल्क-स्टॉकिंग दूध वाली चाय",
-     "p": "चा चान टेंग की पहचान है हांगकांग की दूध वाली चाय। कई काली चायों को मिलाकर तेज़ बनाया जाता है, फिर एक लंबे कपड़े के थैले से बार-बार छाना जाता है जो मोज़े जैसा दिखता है, जिससे चाय रेशमी चिकनी हो जाती है। वाष्पित या गाढ़ा दूध इसे गाढ़ापन और समृद्धि देता है, और छानने वाले थैले के कारण ही इसे 'सिल्क-स्टॉकिंग दूध वाली चाय' (絲襪奶茶) का उपनाम मिला।"
-    },
-    {
      "h": "युआनयांग और बर्फ़ वाली नींबू चाय",
      "p": "युआनयांग (鴛鴦) — कॉफ़ी और दूध वाली चाय का मिश्रण, जिसका नाम जीवन भर साथ रहने वाली मंदारिन बत्तखों पर रखा गया है — इस भोजनालय का दूसरा प्रमुख पेय है। बर्फ़ वाली नींबू चाय (凍檸茶) — बर्फ़ पर डाली काली चाय जिसमें नींबू के टुकड़े हों — भी उतनी ही ज़रूरी है। अपने स्ट्रॉ से नींबू को दबाकर रस निकालना और स्वाद को अपने अनुसार ढालना हांगकांग के अनुष्ठान का हिस्सा है।"
     },
@@ -1587,10 +1559,6 @@ window.TEAFaiCulture = [
     {
      "h": "ฉาฉานเท้งคืออะไร?",
      "p": "ฉาฉานเท้งคือร้านอาหารในชีวิตประจำวันที่พบได้ทุกหัวมุมถนนของฮ่องกง ร้านแบบนี้เติบโตมาจาก ปิงซัท (冰室) ร้านที่ขายเครื่องดื่มเย็นและของว่างแบบตะวันตกง่าย ๆ และหลังสงครามโลกครั้งที่สองก็กลายเป็นสถานที่สำหรับอาหารตะวันตกที่รวดเร็ว ราคาไม่แพง และดัดแปลงเป็นสไตล์ฮ่องกง ขนมปังปิ้งกับชานมในมื้อเช้า บะหมี่ผัดในมื้อกลางวัน — นี่คือชีวิตประจำวันของฮ่องกงที่เสิร์ฟอยู่บนโต๊ะ"
-    },
-    {
-     "h": "ชานมถุงน่องไหม",
-     "p": "หน้าตาของฉาฉานเท้งคือชานมฮ่องกง ชาดำหลายชนิดถูกผสมและชงให้เข้มข้น จากนั้นกรองซ้ำแล้วซ้ำเล่าผ่านถุงผ้ายาวที่ดูคล้ายถุงน่อง ทำให้ชานุ่มลื่นดุจไหม นมข้นจืดหรือนมข้นหวานช่วยเพิ่มความหนักและความเข้มข้น และถุงกรองนั้นเองที่ทำให้ชานี้ได้ฉายาว่า 'ชานมถุงน่องไหม' (絲襪奶茶)"
     },
     {
      "h": "หยวนหยางและชามะนาวเย็น",
@@ -1611,10 +1579,6 @@ window.TEAFaiCulture = [
      "p": "Cha chaan teng là quán ăn thường ngày có ở mọi góc phố Hồng Kông. Nó phát triển từ bing sutt (冰室), những tiệm bán đồ uống đá và đồ ăn nhẹ kiểu Tây đơn giản, và sau Chiến tranh thế giới thứ hai đã trở thành nơi phục vụ món Tây nhanh, rẻ được làm lại theo phong cách Hồng Kông. Bánh mì nướng và trà sữa vào bữa sáng, mì xào vào bữa trưa — đó là đời sống thường ngày của Hồng Kông được bày trên bàn ăn."
     },
     {
-     "h": "Trà sữa tất lụa",
-     "p": "Gương mặt của cha chaan teng là trà sữa Hồng Kông. Nhiều loại trà đen được phối trộn và pha đậm, rồi lọc đi lọc lại qua một túi vải dài trông giống chiếc tất, khiến trà mượt mà như lụa. Sữa đặc không đường hoặc sữa đặc có đường tạo độ béo và đậm đà, và chiếc túi lọc đã mang lại cho nó biệt danh 'trà sữa tất lụa' (絲襪奶茶)."
-    },
-    {
      "h": "Yuanyang và trà chanh đá",
      "p": "Yuanyang (鴛鴦), hỗn hợp cà phê và trà sữa được đặt tên theo chim uyên ương sống chung thủy trọn đời, là thức uống đặc trưng khác của quán. Trà chanh đá (凍檸茶) — trà đen với đá và vài lát chanh — cũng thiết yếu không kém. Dùng ống hút chọc vào chanh để ép nước cốt và điều chỉnh hương vị là một phần của nghi thức Hồng Kông."
     },
@@ -1631,10 +1595,6 @@ window.TEAFaiCulture = [
     {
      "h": "ما هو تشا تشان تينغ؟",
      "p": "تشا تشان تينغ هو المطعم اليومي الموجود في كل ركن من هونغ كونغ. نشأ من البينغ سوت (冰室)، وهي محلات تبيع المشروبات المثلجة والوجبات الغربية الخفيفة البسيطة، وبعد الحرب العالمية الثانية أصبح المكان للطعام الغربي السريع وغير المكلف المعاد صنعه على طريقة هونغ كونغ. الخبز المحمص وشاي الحليب على الإفطار، والنودلز المقلية على الغداء — إنها الحياة اليومية في هونغ كونغ تُقدَّم على طاولة."
-    },
-    {
-     "h": "شاي حليب «جورب الحرير»",
-     "p": "وجه تشا تشان تينغ هو شاي الحليب في هونغ كونغ. تُخلط عدة أنواع من الشاي الأسود وتُحضَّر قوية، ثم تُصفّى مرارًا وتكرارًا عبر كيس قماشي طويل يشبه الجورب، ما يجعل الشاي ناعمًا حريريًا. يمنحه الحليب المبخر أو المكثف قوامًا وغنى، وقد أكسبه كيس التصفية لقب «شاي حليب جورب الحرير» (絲襪奶茶)."
     },
     {
      "h": "يوانيانغ وشاي الليمون المثلج",
@@ -1655,10 +1615,6 @@ window.TEAFaiCulture = [
      "p": "Cha chaan teng adalah kedai makan sehari-hari yang ditemukan di setiap sudut Hong Kong. Ia tumbuh dari bing sutt (冰室), toko yang menjual minuman es dan camilan Barat sederhana, dan setelah Perang Dunia Kedua menjadi tempat makanan Barat cepat dan murah yang dibuat ulang dengan gaya Hong Kong. Roti panggang dan teh susu saat sarapan, mi goreng saat makan siang — inilah kehidupan sehari-hari Hong Kong yang tersaji di meja."
     },
     {
-     "h": "Teh susu 'stoking sutra'",
-     "p": "Wajah cha chaan teng adalah teh susu Hong Kong. Beberapa teh hitam dicampur dan diseduh pekat, lalu disaring berulang kali melalui kantong kain panjang yang tampak seperti stoking, yang membuat tehnya sehalus sutra. Susu evaporasi atau susu kental manis memberinya kekentalan dan kekayaan rasa, dan kantong saringan itu memberinya julukan 'teh susu stoking sutra' (絲襪奶茶)."
-    },
-    {
      "h": "Yuanyang dan teh lemon es",
      "p": "Yuanyang (鴛鴦), campuran kopi dan teh susu yang dinamai dari bebek mandarin yang berpasangan seumur hidup, adalah minuman khas kedai ini lainnya. Teh lemon es (凍檸茶) — teh hitam di atas es dengan irisan lemon — sama pentingnya. Menusuk lemon dengan sedotan untuk mengeluarkan sarinya dan menyesuaikan rasa adalah bagian dari ritual Hong Kong."
     },
@@ -1675,10 +1631,6 @@ window.TEAFaiCulture = [
     {
      "h": "Cha chaan teng nedir?",
      "p": "Cha chaan teng, Hong Kong'un her köşesinde bulunan gündelik bir lokantadır. Buzlu içecekler ve basit Batı tarzı atıştırmalıklar satan bing sutt (冰室) dükkânlarından doğdu ve İkinci Dünya Savaşı'ndan sonra, Hong Kong tarzında yeniden yorumlanmış hızlı ve ucuz Batı yemeklerinin adresi oldu. Kahvaltıda tost ve sütlü çay, öğle yemeğinde kızarmış noodle — bir masada sunulan Hong Kong gündelik hayatıdır."
-    },
-    {
-     "h": "İpek çorap sütlü çayı",
-     "p": "Cha chaan teng'in yüzü Hong Kong sütlü çayıdır. Birkaç siyah çay harmanlanır ve koyu demlenir; ardından çoraba benzeyen uzun bir bez torbadan defalarca süzülür, bu da çayı ipeksi bir pürüzsüzlüğe kavuşturur. Buharlaştırılmış ya da yoğunlaştırılmış süt ona gövde ve zenginlik verir; süzme torbası ona 'ipek çorap sütlü çayı' (絲襪奶茶) lakabını kazandırmıştır."
     },
     {
      "h": "Yuanyang ve buzlu limon çayı",
@@ -1699,10 +1651,6 @@ window.TEAFaiCulture = [
      "p": "චා චාන් තෙන් යනු හොංකොංහි සෑම කොනකම දක්නට ලැබෙන එදිනෙදා ආපනශාලාවයි. එය අයිස් කළ පාන සහ සරල බටහිර කෑම විකුණන බිං සුට් (冰室) නම් කඩවලින් වර්ධනය වූ අතර, දෙවන ලෝක යුද්ධයෙන් පසු හොංකොං විලාසයෙන් නැවත සාදන ලද වේගවත්, ලාභදායී බටහිර ආහාර සඳහා ස්ථානය බවට පත්විය. උදේ ආහාරයට ටෝස්ට් සහ කිරි තේ, දිවා ආහාරයට බැදපු නූඩ්ල්ස් — එය මේසයක් මත පිළිගන්වන හොංකොංහි එදිනෙදා ජීවිතයයි."
     },
     {
-     "h": "සේද-මේස් කිරි තේ",
-     "p": "චා චාන් තෙන්හි මුහුණත හොංකොං කිරි තේය. කළු තේ වර්ග කිහිපයක් මිශ්‍ර කර තදින් පෙරා, පසුව මේසයක් මෙන් පෙනෙන දිගු රෙදි බෑගයක් හරහා නැවත නැවත පෙරා, තේ සේද මෙන් සිනිඳු කරයි. උකු කළ කිරි හෝ ඝන කළ කිරි එයට සාරය සහ පොහොසත්කම ලබා දෙන අතර, පෙරන බෑගය නිසා එයට 'සේද-මේස් කිරි තේ' (絲襪奶茶) යන අනුනාමය ලැබුණි."
-    },
-    {
      "h": "යුවාන්යැං සහ අයිස් කළ ලෙමන් තේ",
      "p": "ජීවිත කාලය පුරාම යුගල වන මැන්ඩරින් තාරාවන්ගේ නමින් නම් කළ කෝපි සහ කිරි තේ මිශ්‍රණයක් වන යුවාන්යැං (鴛鴦), ආපනශාලාවේ අනෙක් අත්සන පානයයි. අයිස් කළ ලෙමන් තේ (凍檸茶) — ලෙමන් පෙති සමඟ අයිස් මත කළු තේ — ද එලෙසම අත්‍යවශ්‍යයි. යුෂ මුදා හැර රසය සකස් කිරීමට ඔබේ පිදුරු ගොටුවෙන් ලෙමන් ඇනීම හොංකොං චාරිත්‍රයේ කොටසකි."
     },
@@ -1719,10 +1667,6 @@ window.TEAFaiCulture = [
     {
      "h": "¿Qué es un cha chaan teng?",
      "p": "Un cha chaan teng es el comedor cotidiano que se encuentra en cada esquina de Hong Kong. Surgió del bing sutt (冰室), locales que vendían bebidas heladas y sencillos bocadillos occidentales, y después de la Segunda Guerra Mundial se convirtió en el lugar de la comida occidental rápida y económica, rehecha al estilo de Hong Kong. Tostadas y té con leche en el desayuno, fideos salteados en el almuerzo: es la vida diaria de Hong Kong servida en una mesa."
-    },
-    {
-     "h": "Té con leche «media de seda»",
-     "p": "La cara del cha chaan teng es el té con leche de Hong Kong. Se mezclan varios tés negros y se preparan fuertes, y luego se cuelan una y otra vez a través de una larga bolsa de tela que parece una media, lo que le da al té una textura sedosa. La leche evaporada o condensada le aporta cuerpo y riqueza, y la bolsa para colar le valió el apodo de «té con leche media de seda» (絲襪奶茶)."
     },
     {
      "h": "Yuanyang y té helado de limón",
@@ -1743,10 +1687,6 @@ window.TEAFaiCulture = [
      "p": "Un cha chaan teng est le petit restaurant du quotidien que l'on trouve à tous les coins de rue de Hong Kong. Il est issu des bing sutt (冰室), des échoppes vendant des boissons glacées et de simples en-cas occidentaux, et après la Seconde Guerre mondiale, il est devenu le lieu d'une cuisine occidentale rapide et bon marché, revisitée à la hongkongaise. Toast et thé au lait au petit-déjeuner, nouilles sautées au déjeuner — c'est la vie quotidienne de Hong Kong servie à table."
     },
     {
-     "h": "Le thé au lait « bas de soie »",
-     "p": "L'emblème du cha chaan teng, c'est le thé au lait de Hong Kong. Plusieurs thés noirs sont mélangés et infusés corsés, puis filtrés encore et encore à travers un long sac en tissu qui ressemble à un bas, ce qui rend le thé soyeux et onctueux. Le lait évaporé ou concentré lui donne corps et richesse, et ce sac filtrant lui a valu le surnom de « thé au lait bas de soie » (絲襪奶茶)."
-    },
-    {
      "h": "Yuanyang et thé glacé au citron",
      "p": "Le yuanyang (鴛鴦), mélange de café et de thé au lait nommé d'après les canards mandarins qui s'unissent pour la vie, est l'autre boisson signature de ces restaurants. Le thé glacé au citron (凍檸茶) — un thé noir servi sur glace avec des tranches de citron — est tout aussi incontournable. Piquer le citron avec sa paille pour en libérer le jus et ajuster la saveur fait partie du rituel hongkongais."
     },
@@ -1763,10 +1703,6 @@ window.TEAFaiCulture = [
     {
      "h": "चा चान तेङ भनेको के हो?",
      "p": "चा चान तेङ हङकङको हरेक कुनामा पाइने दैनिक भोजनालय हो। यो बिङ सुट्ट (冰室) बाट विकसित भयो, बरफयुक्त पेय र साधारण पश्चिमी खाजा बेच्ने पसलहरू, र दोस्रो विश्वयुद्धपछि हङकङ शैलीमा पुनः बनाइएको छिटो, सस्तो पश्चिमी खानाको ठाउँ बन्यो। बिहानको खाजामा टोस्ट र दूध चिया, खाजामा भुटेको चाउचाउ — यो टेबुलमा पस्किएको हङकङको दैनिक जीवन हो।"
-    },
-    {
-     "h": "रेशमी-मोजा दूध चिया",
-     "p": "चा चान तेङको अनुहार हङकङ दूध चिया हो। धेरै कालो चियाहरू मिसाएर गाढा बनाइन्छ, त्यसपछि मोजाजस्तो देखिने लामो कपडाको थैलीबाट बारम्बार छानिन्छ, जसले चियालाई रेशमी चिल्लो बनाउँछ। वाष्पीकृत वा गाढा दूधले यसलाई गहिराइ र समृद्धि दिन्छ, र छान्ने थैलीले यसलाई 'रेशमी-मोजा दूध चिया' (絲襪奶茶) उपनाम दिलायो।"
     },
     {
      "h": "युआनयाङ र बरफ कागती चिया",
@@ -1787,10 +1723,6 @@ window.TEAFaiCulture = [
      "p": "Cha chaan teng ialah kedai makan harian yang terdapat di setiap sudut Hong Kong. Ia berkembang daripada bing sutt (冰室), kedai yang menjual minuman sejuk dan snek Barat yang ringkas, dan selepas Perang Dunia Kedua menjadi tempat makanan Barat yang pantas dan murah yang dibuat semula mengikut gaya Hong Kong. Roti bakar dan teh susu untuk sarapan, mi goreng untuk makan tengah hari — ia adalah kehidupan harian di Hong Kong yang dihidangkan di meja."
     },
     {
-     "h": "Teh susu stoking sutera",
-     "p": "Wajah cha chaan teng ialah teh susu Hong Kong. Beberapa teh hitam diadun dan dibancuh pekat, kemudian ditapis berulang kali melalui beg kain panjang yang kelihatan seperti stoking, yang menjadikan teh itu licin seperti sutera. Susu sejat atau susu pekat memberikan kepekatan dan kekayaan rasa, dan beg tapisan itu memberikannya gelaran 'teh susu stoking sutera' (絲襪奶茶)."
-    },
-    {
      "h": "Yuanyang dan teh lemon sejuk",
      "p": "Yuanyang (鴛鴦), campuran kopi dan teh susu yang dinamakan sempena itik mandarin yang berpasangan seumur hidup, ialah minuman istimewa lain kedai makan itu. Teh lemon sejuk (凍檸茶) — teh hitam di atas ais dengan hirisan lemon — sama pentingnya. Menusuk lemon dengan penyedut minuman anda untuk mengeluarkan jusnya dan melaraskan rasa adalah sebahagian daripada ritual Hong Kong."
     },
@@ -1807,10 +1739,6 @@ window.TEAFaiCulture = [
     {
      "h": "Что такое ча чан тен?",
      "p": "Ча чан тен — это повседневная закусочная, которую можно найти на каждом углу Гонконга. Она выросла из бин сат (冰室), лавок, продававших холодные напитки и простые западные закуски, и после Второй мировой войны стала местом быстрой, недорогой западной еды, переделанной в гонконгском стиле. Тост и молочный чай на завтрак, жареная лапша на обед — это повседневная жизнь Гонконга, поданная за столом."
-    },
-    {
-     "h": "Молочный чай «шёлковый чулок»",
-     "p": "Лицо ча чан тен — гонконгский молочный чай. Несколько чёрных чаёв смешивают и заваривают крепко, затем снова и снова процеживают через длинный тканевый мешок, похожий на чулок, что делает чай шёлковисто гладким. Сгущённое молоко без сахара или с сахаром придаёт ему плотность и насыщенность, а мешок для процеживания дал ему прозвище «молочный чай шёлковый чулок» (絲襪奶茶)."
     },
     {
      "h": "Юаньян и холодный лимонный чай",
@@ -1833,44 +1761,44 @@ window.TEAFaiCulture = [
    "blend-hongkong"
   ],
   "summary": {
-   "en": "Strong milk tea, coffee-tea yuanyang and pineapple buns at Hong Kong's cha chaan teng diners — a fast, lively introduction to the city's tea culture.",
-   "ja": "香港の大衆食堂・茶餐廳で出会う濃いミルクティー、鴛鴦、パイナップルパン——速くて活気ある香港式お茶文化への入門。",
-   "ko": "홍콩의 대중 식당 차찬탱에서 만나는 진한 밀크티와 원앙, 파인애플번 — 빠르고 활기찬 홍콩식 차 문화 입문.",
-   "yue": "喺香港嘅大眾食堂茶餐廳，遇見香濃嘅絲襪奶茶、鴛鴦同菠蘿包——快手又熱鬧嘅港式茶文化入門。",
-   "zh-CN": "在香港大众食堂茶餐厅里，遇见香浓的丝袜奶茶、鸳鸯和菠萝包——快节奏又热闹的港式茶文化入门。",
-   "zh-TW": "在香港大眾食堂茶餐廳裡，遇見香濃的絲襪奶茶、鴛鴦和菠蘿包——快節奏又熱鬧的港式茶文化入門。",
-   "hi": "हांगकांग के चा चान टेंग भोजनालयों में तेज़ दूध वाली चाय, कॉफ़ी-चाय युआनयांग और पाइनएप्पल बन — शहर की चाय संस्कृति का एक तेज़, जीवंत परिचय।",
-   "th": "ชานมเข้มข้น หยวนหยางที่ผสมกาแฟกับชา และขนมปังสับปะรด ที่ร้านอาหารตามสั่งแบบฮ่องกงที่เรียกว่า ฉาฉานเท้ง — บทนำสู่วัฒนธรรมชาของเมืองนี้ที่รวดเร็วและคึกคัก",
-   "vi": "Trà sữa đậm, yuanyang cà phê-trà và bánh dứa tại các quán ăn cha chaan teng của Hồng Kông — một giới thiệu nhanh và sôi động về văn hóa trà của thành phố.",
-   "ar": "شاي حليب قوي، ويوانيانغ من القهوة والشاي، وكعك الأناناس في مطاعم تشا تشان تينغ في هونغ كونغ — مقدمة سريعة وحيوية لثقافة الشاي في المدينة.",
-   "ind": "Teh susu pekat, yuanyang kopi-teh, dan roti nanas di kedai cha chaan teng Hong Kong — pengantar yang cepat dan meriah tentang budaya teh kota ini.",
-   "tur": "Hong Kong'un cha chaan teng lokantalarında koyu sütlü çay, kahve-çay karışımı yuanyang ve ananaslı çörekler — şehrin çay kültürüne hızlı ve canlı bir giriş.",
+   "en": "Coffee-tea yuanyang, pineapple buns and shared tables at Hong Kong's cha chaan teng diners — a fast, lively introduction to the city's tea culture.",
+   "ja": "香港の大衆食堂・茶餐廳で味わうコーヒーと紅茶の鴛鴦(ユンヨン)、パイナップルパン、そして相席文化——にぎやかでテンポのよい香港式お茶文化への入門編です。",
+   "ko": "홍콩의 대중 식당 차찬텡에서 만나는 원앙과 파인애플번, 합석 문화 — 빠르고 활기찬 홍콩식 차 문화 입문.",
+   "yue": "喺香港大眾食堂茶餐廳品嚐鴛鴦同菠蘿包,感受搭枱文化——快節奏又熱鬧嘅香港式茶文化入門。",
+   "zh-CN": "在香港大众食堂茶餐厅里品尝鸳鸯咖啡茶与菠萝包,感受拼桌文化——快速又热闹的香港式茶文化入门。",
+   "zh-TW": "在香港的大眾食堂茶餐廳裡品嚐鴛鴦與菠蘿包,感受搭枱文化——快速又熱鬧的香港式茶文化入門。",
+   "hi": "हांगकांग के आम भोजनालय चा चान टेंग में कॉफ़ी-चाय युआनयांग, पाइनएप्पल बन और साझा मेज़ों की संस्कृति — शहर की तेज़ और जीवंत चाय संस्कृति का एक परिचय।",
+   "th": "หยวนหยางกาแฟผสมชา ขนมปังสับปะรด และวัฒนธรรมนั่งโต๊ะร่วมกันที่ฉ่าช้านแท็ง ร้านอาหารพื้นบ้านของฮ่องกง — บทนำสู่วัฒนธรรมชาสไตล์ฮ่องกงที่รวดเร็วและคึกคัก",
+   "vi": "Cà phê-trà yuanyang, bánh dứa và văn hóa ngồi chung bàn tại các quán ăn bình dân cha chaan teng của Hồng Kông — lời giới thiệu nhanh và sôi động về văn hóa trà của thành phố.",
+   "ar": "قهوة وشاي يوان يانغ، وكعك الأناناس، وثقافة مشاركة الطاولات في مطاعم تشا تشان تينغ الشعبية في هونغ كونغ — مقدمة سريعة ونابضة بالحياة إلى ثقافة الشاي في المدينة.",
+   "ind": "Yuanyang kopi-teh, roti nanas, dan budaya berbagi meja di kedai makan rakyat cha chaan teng Hong Kong — pengantar yang cepat dan meriah ke budaya teh kota ini.",
+   "tur": "Hong Kong'un halk lokantaları cha chaan teng'lerde kahve-çay yuanyang, ananaslı çörekler ve masa paylaşma kültürü — şehrin çay kültürüne hızlı ve canlı bir giriş.",
    "si": "හොංකොංහි චා චාන් තෙන් ආපනශාලාවල තද කිරි තේ, කෝපි-තේ යුවාන්යැං සහ අන්නාසි බන් — නගරයේ තේ සංස්කෘතියට වේගවත්, ජීවමාන හැඳින්වීමක්.",
-   "es": "Té con leche fuerte, yuanyang de café y té y bollos de piña en los comedores cha chaan teng de Hong Kong: una introducción rápida y animada a la cultura del té de la ciudad.",
-   "fr": "Thé au lait corsé, yuanyang café-thé et brioches à l'ananas dans les cha chaan teng de Hong Kong — une introduction rapide et animée à la culture du thé de la ville.",
+   "es": "Yuanyang de café y té, bollos de piña y mesas compartidas en los cha chaan teng, los comedores populares de Hong Kong: una introducción rápida y animada a la cultura del té de la ciudad.",
+   "fr": "Yuanyang café-thé, brioches à l'ananas et tables partagées dans les cha chaan teng, ces cantines populaires de Hong Kong — une introduction rapide et animée à la culture du thé de la ville.",
    "ne": "हङकङका चा चान तेङ भोजनालयहरूमा गाढा दूध चिया, कफी-चिया युआनयाङ र अनानास बनहरू — शहरको चिया संस्कृतिको छिटो, जीवन्त परिचय।",
-   "ms": "Teh susu pekat, yuanyang kopi-teh dan roti nanas di kedai makan cha chaan teng Hong Kong — pengenalan pantas dan meriah kepada budaya teh bandar itu.",
-   "ru": "Крепкий молочный чай, юаньян из кофе и чая и ананасовые булочки в гонконгских закусочных ча чан тен — быстрое, живое знакомство с чайной культурой города."
+   "ms": "Yuanyang kopi-teh, ban nanas dan budaya berkongsi meja di kedai makan rakyat cha chaan teng di Hong Kong — pengenalan yang pantas dan meriah kepada budaya teh bandar ini.",
+   "ru": "Кофе-чай юаньян, ананасовые булочки и общие столики в гонконгских народных закусочных ча чхан тхэн — быстрое и живое знакомство с чайной культурой города."
   },
   "title": {
-   "en": "Hong Kong Cha Chaan Teng and Milk Tea",
-   "ja": "香港の茶餐廳とミルクティー",
-   "ko": "홍콩 차찬탱과 밀크티",
-   "yue": "香港茶餐廳同港式奶茶",
-   "zh-CN": "香港茶餐厅与港式奶茶",
-   "zh-TW": "香港茶餐廳與港式奶茶",
-   "hi": "हांगकांग के चा चान टेंग और दूध वाली चाय",
-   "th": "ฉาฉานเท้งและชานมของฮ่องกง",
-   "vi": "Cha Chaan Teng Hồng Kông và Trà Sữa",
-   "ar": "تشا تشان تينغ في هونغ كونغ وشاي الحليب",
-   "ind": "Cha Chaan Teng Hong Kong dan Teh Susu",
-   "tur": "Hong Kong Cha Chaan Teng'i ve Sütlü Çay",
+   "en": "Hong Kong's Cha Chaan Teng",
+   "ja": "香港の茶餐廳(チャーチャーンテーン)",
+   "ko": "홍콩 차찬텡",
+   "yue": "香港茶餐廳",
+   "zh-CN": "香港茶餐厅",
+   "zh-TW": "香港茶餐廳",
+   "hi": "हांगकांग का चा चान टेंग",
+   "th": "ฉ่าช้านแท็งของฮ่องกง",
+   "vi": "Cha Chaan Teng của Hồng Kông",
+   "ar": "تشا تشان تينغ في هونغ كونغ",
+   "ind": "Cha Chaan Teng Hong Kong",
+   "tur": "Hong Kong'un Cha Chaan Teng'i",
    "si": "හොංකොං චා චාන් තෙන් සහ කිරි තේ",
-   "es": "El cha chaan teng de Hong Kong y el té con leche",
-   "fr": "Le cha chaan teng de Hong Kong et son thé au lait",
+   "es": "Los cha chaan teng de Hong Kong",
+   "fr": "Les cha chaan teng de Hong Kong",
    "ne": "हङकङ चा चान तेङ र दूध चिया",
-   "ms": "Cha Chaan Teng Hong Kong dan Teh Susu",
-   "ru": "Гонконгские ча чан тен и молочный чай"
+   "ms": "Cha Chaan Teng Hong Kong",
+   "ru": "Гонконгские ча чхан тхэн"
   }
  },
  {
@@ -2246,381 +2174,6 @@ window.TEAFaiCulture = [
    "ne": "ब्रिटिश दिउँसोको चिया",
    "ms": "Teh Petang British",
    "ru": "Британский послеобеденный чай"
-  }
- },
- {
-  "body": {
-   "en": [
-    {
-     "h": "Brewed by boiling, not steeping",
-     "p": "Masala chai is not made by steeping leaves in hot water. Instead, black tea, sugar and spices are boiled together in a pot with water and milk. As it simmers, the spice aromas and the strength of the tea soak into the milk, producing a sweet, full-bodied cup. Every home and stall has its own slightly different spice blend, and its own taste."
-    },
-    {
-     "h": "Masala: the spice mix",
-     "p": "\"Masala\" simply means a blend of spices, and the ones most often used in chai are cardamom, ginger, cinnamon, cloves and black pepper. These warming spices meet rich milk to give a drink that feels hearty and comforting. Many families make ginger-heavy chai when someone has a cold."
-    },
-    {
-     "h": "The chaiwala on the street",
-     "p": "On streets and at railway stations across India, you will find chaiwalas boiling chai in small pots wherever you go. Chai is served in small glasses or disposable clay cups, and people stop to finish a cup standing up, several times a day. The Indian way is small servings, often."
-    },
-    {
-     "h": "A drink that runs the day",
-     "p": "From the first cup that opens the morning to work breaks and welcoming guests, chai sits inside the rhythm of the day. Offering someone chai is the most everyday expression of hospitality in India. Strong and sweet, a single sip wakes you up and starts conversations — a drink at the centre of Indian life."
-    }
-   ],
-   "ja": [
-    {
-     "h": "淹れるのではなく、煮出すお茶",
-     "p": "マサラチャイは、茶葉を熱いお湯で淹れるのではなく、水とミルクに紅茶と砂糖、スパイスを一緒に入れて鍋で煮出すのが特徴です。煮ている間にスパイスの香りと紅茶の味がミルクにしっかり溶け込み、甘く濃厚な一杯ができあがります。家庭ごと、店ごとにスパイスの配合が少しずつ違い、それぞれの味があります。"
-    },
-    {
-     "h": "スパイスの組み合わせ、マサラ",
-     "p": "「マサラ」とはスパイスを混ぜたもののことで、チャイによく使われるのはカルダモン、ショウガ、シナモン、クローブ、黒コショウなどです。体を温めるスパイスが濃いミルクと合わさると、しっかりとしてほっとする味わいになります。風邪のときにショウガをたっぷり入れたチャイを飲む家庭も多くあります。"
-    },
-    {
-     "h": "路上のチャイワーラー",
-     "p": "インドの街角や駅では、小さな鍋でチャイを煮出して売る「チャイワーラー」をどこでも見かけます。チャイは小さなグラスや使い捨ての素焼きカップに少しずつ注がれ、人々は一日に何度も立ち止まって一杯を飲み干します。量は少なく、その分回数を多く飲むのがインド流です。"
-    },
-    {
-     "h": "一日を動かす生活の飲み物",
-     "p": "朝を始める最初の一杯から、仕事の合間の休憩、客のもてなしまで、チャイは一日のリズムのあちこちに 자리 잡고 있습니다。インドで誰かにチャイを勧めることは、最も日常的なおもてなしの表れです。濃くて甘い一口が眠気を覚まし、会話を開く、インドの生活の中心にある飲み物です。"
-    }
-   ],
-   "ko": [
-    {
-     "h": "우려내지 않고 끓여 내는 차",
-     "p": "마살라 차이는 찻잎을 뜨거운 물에 우리는 방식이 아니라, 물과 우유에 홍차와 설탕, 향신료를 함께 넣고 냄비에서 끓여 만드는 것이 특징입니다. 끓이는 동안 향신료의 향과 홍차의 맛이 우유에 진하게 배어, 달고 진한 한 잔이 완성됩니다. 가정마다, 가게마다 향신료 배합이 조금씩 달라 그 집만의 맛이 있습니다."
-    },
-    {
-     "h": "향신료의 조합, 마살라",
-     "p": "'마살라'는 향신료를 섞은 것을 뜻하는 말로, 차이에 흔히 쓰이는 것은 카다멈, 생강, 계피, 정향, 후추 등입니다. 몸을 따뜻하게 하는 향신료들이라, 진한 우유와 만나면 든든하고 포근한 맛이 납니다. 감기에 걸렸을 때 생강을 듬뿍 넣은 차이를 마시는 가정도 많습니다."
-    },
-    {
-     "h": "길거리의 차이왈라",
-     "p": "인도의 거리와 기차역에서는 작은 냄비로 차이를 끓여 파는 '차이왈라'를 어디서나 만날 수 있습니다. 차이는 작은 유리잔이나 흙으로 빚은 일회용 컵에 조금씩 담겨 나오고, 사람들은 하루에도 몇 번씩 서서 한 잔을 비웁니다. 양이 적은 대신 자주 마시는 것이 인도의 방식입니다."
-    },
-    {
-     "h": "하루를 여는 생활 음료",
-     "p": "차이는 아침을 여는 첫 잔부터 일하는 중간의 휴식, 손님 접대까지 하루의 리듬 곳곳에 자리 잡고 있습니다. 인도에서 누군가에게 차이를 권하는 것은 가장 일상적인 환대의 표현입니다. 진하고 달콤한 한 모금이 잠을 깨우고 대화를 여는, 인도 생활의 중심에 있는 음료입니다."
-    }
-   ],
-   "yue": [
-    {
-     "h": "唔係沖出嚟，而係煮出嚟",
-     "p": "馬薩拉茶嘅做法唔係用熱水沖茶葉，而係將紅茶、糖同香料連水同奶一齊放入煲度煮。煮嘅過程入面，香料嘅香味同紅茶嘅味道充分融入啲奶，做成一杯又甜又濃嘅茶。每家人、每個檔口嘅香料配方都略有唔同，各有自家嘅味道。"
-    },
-    {
-     "h": "香料嘅組合：馬薩拉",
-     "p": "「馬薩拉」即係混合香料咁解，茶入面常用嘅有豆蔻、薑、肉桂、丁香同黑胡椒。呢啲暖身嘅香料同濃郁嘅奶相遇，味道扎實又溫暖。屋企有人感冒嗰陣，唔少人都會煮杯多薑嘅茶嚟飲。"
-    },
-    {
-     "h": "街邊嘅賣茶人",
-     "p": "喺印度嘅街道同火車站，周圍都見到用細煲煮茶嘅「茶販」（chaiwala）。茶裝喺細玻璃杯或者一次性陶土杯入面，分量唔多，大家一日要企住飲好幾次。分量少、次數多，呢個就係印度式嘅飲法。"
-    },
-    {
-     "h": "支撐一日嘅生活飲品",
-     "p": "由清晨第一杯，到做嘢中途嘅休息，再到招呼客人，茶貫穿住成日嘅節奏。喺印度，請人飲杯茶係最日常嘅待客方式。又濃又甜嘅一啖茶可以提神、可以打開話題，係印度生活正中央嘅飲品。"
-    }
-   ],
-   "zh-CN": [
-    {
-     "h": "不是泡出来的，而是煮出来的",
-     "p": "马萨拉茶的做法不是用热水冲泡茶叶，而是把红茶、糖和香料与水、牛奶一起放进锅里煮。煮的过程中，香料的香气和红茶的味道充分融入牛奶，做成一杯又甜又浓的茶。每家每户、每个摊位的香料配方都略有不同，都有自家的味道。"
-    },
-    {
-     "h": "香料的组合：马萨拉",
-     "p": "\"马萨拉\"就是混合香料的意思，茶里常用的有豆蔻、生姜、肉桂、丁香和黑胡椒。这些暖身的香料与浓郁的牛奶相遇，味道扎实又温暖。家里有人感冒时，不少人还会煮一杯多放姜的茶来喝。"
-    },
-    {
-     "h": "街边的卖茶人",
-     "p": "在印度的街道和火车站，到处都能见到用小锅煮茶的\"茶贩\"（chaiwala）。茶盛在小玻璃杯或一次性陶土杯里，量不多，人们一天要站着喝上好几次。分量少、次数多，这就是印度式的喝法。"
-    },
-    {
-     "h": "支撑一天的生活饮品",
-     "p": "从清晨的第一杯，到工作间隙的休息，再到招待客人，茶贯穿了一天的节奏。在印度，请人喝一杯茶是最日常的待客方式。又浓又甜的一口茶能提神、能打开话匣子，是印度生活正中央的饮品。"
-    }
-   ],
-   "zh-TW": [
-    {
-     "h": "不是泡出來的，而是煮出來的",
-     "p": "馬薩拉茶的做法不是用熱水沖泡茶葉，而是把紅茶、糖和香料與水、牛奶一起放進鍋裡煮。煮的過程中，香料的香氣和紅茶的味道充分融入牛奶，做成一杯又甜又濃的茶。每家每戶、每個攤位的香料配方都略有不同，都有自家的味道。"
-    },
-    {
-     "h": "香料的組合：馬薩拉",
-     "p": "「馬薩拉」就是混合香料的意思，茶裡常用的有豆蔻、薑、肉桂、丁香和黑胡椒。這些暖身的香料與濃郁的牛奶相遇，味道扎實又溫暖。家裡有人感冒時，不少人還會煮一杯多放薑的茶來喝。"
-    },
-    {
-     "h": "街邊的賣茶人",
-     "p": "在印度的街道和火車站，到處都能見到用小鍋煮茶的「茶販」（chaiwala）。茶盛在小玻璃杯或一次性陶土杯裡，量不多，人們一天要站著喝上好幾次。分量少、次數多，這就是印度式的喝法。"
-    },
-    {
-     "h": "支撐一天的生活飲品",
-     "p": "從清晨的第一杯，到工作間隙的休息，再到招待客人，茶貫穿了一天的節奏。在印度，請人喝一杯茶是最日常的待客方式。又濃又甜的一口茶能提神、能打開話匣子，是印度生活正中央的飲品。"
-    }
-   ],
-   "hi": [
-    {
-     "h": "भिगोकर नहीं, उबालकर बनाई जाती है",
-     "p": "मसाला चाय पत्तियों को गर्म पानी में भिगोकर नहीं बनाई जाती। इसके बजाय काली चाय, चीनी और मसालों को एक बर्तन में पानी और दूध के साथ एक साथ उबाला जाता है। जैसे-जैसे यह खौलती है, मसालों की खुशबू और चाय की तेज़ी दूध में घुल जाती है, जिससे एक मीठा, भरपूर स्वाद वाला कप तैयार होता है। हर घर और हर ठेले का अपना थोड़ा अलग मसाला मिश्रण होता है, और अपना स्वाद।"
-    },
-    {
-     "h": "मसाला: मसालों का मिश्रण",
-     "p": "\"मसाला\" का अर्थ ही है मसालों का मिश्रण, और चाय में सबसे अक्सर इस्तेमाल होने वाले मसाले हैं इलायची, अदरक, दालचीनी, लौंग और काली मिर्च। ये गरम मसाले गाढ़े दूध से मिलकर एक ऐसा पेय बनाते हैं जो भरपूर और सुकून देने वाला लगता है। कई परिवार किसी को सर्दी होने पर अदरक-प्रधान चाय बनाते हैं।"
-    },
-    {
-     "h": "गली का चायवाला",
-     "p": "पूरे भारत में गलियों और रेलवे स्टेशनों पर आपको हर जगह छोटे बर्तनों में चाय उबालते चायवाले मिलेंगे। चाय छोटे गिलासों या फेंकने योग्य मिट्टी के कुल्हड़ों में परोसी जाती है, और लोग खड़े-खड़े एक कप ख़त्म करने के लिए दिन में कई बार रुकते हैं। भारतीय तरीका है — छोटी मात्रा, अक्सर।"
-    },
-    {
-     "h": "वह पेय जो दिन को चलाता है",
-     "p": "सुबह खोलने वाले पहले कप से लेकर काम के विराम और मेहमानों के स्वागत तक, चाय दिन की लय के भीतर बैठी है। किसी को चाय पेश करना भारत में मेहमाननवाज़ी की सबसे रोज़मर्रा की अभिव्यक्ति है। तेज़ और मीठी, एक घूँट आपको जगा देता है और बातचीत शुरू कर देता है — भारतीय जीवन के केंद्र में एक पेय।"
-    }
-   ],
-   "th": [
-    {
-     "h": "ชงด้วยการต้ม ไม่ใช่การแช่",
-     "p": "มาซาลาจายไม่ได้ทำโดยการแช่ใบชาในน้ำร้อน แต่ชาดำ น้ำตาล และเครื่องเทศจะถูกต้มรวมกันในหม้อพร้อมน้ำและนม ขณะเคี่ยวไปเรื่อย ๆ กลิ่นเครื่องเทศและความเข้มของชาจะซึมเข้าไปในนม กลายเป็นชาที่หวานและหนักแน่นเต็มรส ทุกบ้านและทุกร้านต่างมีสูตรผสมเครื่องเทศที่ต่างกันเล็กน้อย และมีรสชาติเป็นของตัวเอง"
-    },
-    {
-     "h": "มาซาลา: ส่วนผสมเครื่องเทศ",
-     "p": "คำว่า \"มาซาลา\" หมายถึงส่วนผสมของเครื่องเทศอย่างตรงไปตรงมา และเครื่องเทศที่ใช้ในจายบ่อยที่สุดคือ กระวาน ขิง อบเชย กานพลู และพริกไทยดำ เครื่องเทศที่ให้ความอบอุ่นเหล่านี้เมื่อพบกับนมเข้มข้น จะให้เครื่องดื่มที่รู้สึกหนักแน่นและอบอุ่นใจ หลายครอบครัวจะชงจายที่เน้นขิงเป็นพิเศษเมื่อมีใครในบ้านเป็นหวัด"
-    },
-    {
-     "h": "จายวาลาริมถนน",
-     "p": "ตามท้องถนนและสถานีรถไฟทั่วอินเดีย คุณจะพบจายวาลาต้มจายในหม้อเล็ก ๆ อยู่ทุกหนแห่ง จายจะเสิร์ฟในแก้วเล็ก ๆ หรือถ้วยดินเผาแบบใช้แล้วทิ้ง และผู้คนจะหยุดยืนดื่มจนหมดถ้วย วันละหลายครั้ง วิถีแบบอินเดียคือ เสิร์ฟน้อย ๆ แต่บ่อย ๆ"
-    },
-    {
-     "h": "เครื่องดื่มที่ขับเคลื่อนวันทั้งวัน",
-     "p": "ตั้งแต่ถ้วยแรกที่เปิดเช้าวันใหม่ ไปจนถึงช่วงพักงานและการต้อนรับแขก จายอยู่ภายในจังหวะของวัน การเสนอจายให้ใครสักคนคือการแสดงน้ำใจต้อนรับที่เป็นเรื่องประจำวันมากที่สุดในอินเดีย เข้มข้นและหวาน เพียงจิบเดียวก็ปลุกให้ตื่นและเริ่มต้นบทสนทนา — เครื่องดื่มที่อยู่ใจกลางชีวิตของชาวอินเดีย"
-    }
-   ],
-   "vi": [
-    {
-     "h": "Pha bằng cách đun sôi, không phải ủ",
-     "p": "Masala chai không được làm bằng cách ủ lá trà trong nước nóng. Thay vào đó, trà đen, đường và gia vị được đun sôi cùng nhau trong nồi với nước và sữa. Khi sôi liu riu, hương gia vị và độ đậm của trà ngấm vào sữa, tạo nên một cốc trà ngọt ngào, đậm đà. Mỗi gia đình và quầy hàng đều có hỗn hợp gia vị hơi khác nhau, và hương vị riêng của mình."
-    },
-    {
-     "h": "Masala: hỗn hợp gia vị",
-     "p": "\"Masala\" đơn giản có nghĩa là hỗn hợp gia vị, và những loại được dùng nhiều nhất trong chai là bạch đậu khấu, gừng, quế, đinh hương và tiêu đen. Những gia vị cay ấm này gặp sữa béo ngậy tạo nên một thức uống mang lại cảm giác no ấm và dễ chịu. Nhiều gia đình pha chai nhiều gừng khi có người bị cảm."
-    },
-    {
-     "h": "Chaiwala trên đường phố",
-     "p": "Trên đường phố và tại các ga tàu khắp Ấn Độ, bạn sẽ thấy các chaiwala đun chai trong những chiếc nồi nhỏ ở khắp mọi nơi. Chai được phục vụ trong ly thủy tinh nhỏ hoặc cốc đất dùng một lần, và mọi người dừng lại uống hết một cốc trong tư thế đứng, nhiều lần trong ngày. Cách của người Ấn Độ là khẩu phần nhỏ, uống thường xuyên."
-    },
-    {
-     "h": "Thức uống vận hành cả ngày",
-     "p": "Từ cốc trà đầu tiên mở đầu buổi sáng đến giờ nghỉ làm và đón khách, chai nằm trong nhịp sống của cả ngày. Mời ai đó uống chai là cách thể hiện lòng hiếu khách thường ngày nhất ở Ấn Độ. Đậm và ngọt, chỉ một ngụm cũng đánh thức bạn và khơi mào những cuộc trò chuyện — một thức uống ở trung tâm đời sống Ấn Độ."
-    }
-   ],
-   "ar": [
-    {
-     "h": "يُحضَّر بالغلي لا بالنقع",
-     "p": "لا يُصنع تشاي الماسالا بنقع الأوراق في ماء ساخن. بدلًا من ذلك، يُغلى الشاي الأسود والسكر والتوابل معًا في قدر مع الماء والحليب. وأثناء الغليان، تتسرب روائح التوابل وقوة الشاي إلى الحليب، منتجة كوبًا حلوًا كامل القوام. ولكل بيت وكشك خلطة توابل مختلفة قليلًا، ومذاقه الخاص."
-    },
-    {
-     "h": "الماسالا: خلطة التوابل",
-     "p": "تعني «ماسالا» ببساطة خلطة من التوابل، وأكثرها استخدامًا في التشاي هي الهيل والزنجبيل والقرفة والقرنفل والفلفل الأسود. تلتقي هذه التوابل الدافئة بالحليب الغني لتمنح مشروبًا يبعث على الشبع والراحة. وكثير من العائلات تصنع تشاي غنيًا بالزنجبيل عندما يصاب أحد أفرادها بنزلة برد."
-    },
-    {
-     "h": "بائع التشاي في الشارع",
-     "p": "في الشوارع ومحطات القطارات في أنحاء الهند، ستجد باعة تشاي يغلون التشاي في قدور صغيرة أينما ذهبت. يُقدَّم التشاي في أكواب زجاجية صغيرة أو أكواب طينية تستخدم لمرة واحدة، ويتوقف الناس لإنهاء كوب وهم واقفون، عدة مرات في اليوم. فالطريقة الهندية هي حصص صغيرة، وكثيرًا."
-    },
-    {
-     "h": "مشروب يدير اليوم",
-     "p": "من أول كوب يفتتح الصباح إلى استراحات العمل واستقبال الضيوف، يجلس التشاي داخل إيقاع اليوم. وتقديم التشاي لشخص ما هو أكثر تعبيرات الضيافة يومية في الهند. قوي وحلو، ورشفة واحدة منه توقظك وتبدأ الأحاديث — مشروب في قلب الحياة الهندية."
-    }
-   ],
-   "ind": [
-    {
-     "h": "Dibuat dengan merebus, bukan menyeduh",
-     "p": "Masala chai tidak dibuat dengan menyeduh daun dalam air panas. Sebaliknya, teh hitam, gula, dan rempah direbus bersama dalam panci dengan air dan susu. Saat mendidih perlahan, aroma rempah dan kekuatan teh meresap ke dalam susu, menghasilkan secangkir minuman yang manis dan kaya. Setiap rumah dan warung memiliki campuran rempah yang sedikit berbeda, dan rasanya sendiri."
-    },
-    {
-     "h": "Masala: campuran rempah",
-     "p": "\"Masala\" berarti campuran rempah, dan yang paling sering digunakan dalam chai adalah kapulaga, jahe, kayu manis, cengkih, dan lada hitam. Rempah-rempah penghangat ini bertemu susu yang kaya untuk memberikan minuman yang terasa mengenyangkan dan menenangkan. Banyak keluarga membuat chai yang kaya jahe ketika ada anggota keluarga yang sedang pilek."
-    },
-    {
-     "h": "Chaiwala di pinggir jalan",
-     "p": "Di jalanan dan stasiun kereta di seluruh India, Anda akan menemukan chaiwala merebus chai dalam panci kecil di mana pun Anda pergi. Chai disajikan dalam gelas kecil atau cangkir tanah liat sekali pakai, dan orang-orang berhenti untuk menghabiskan secangkir sambil berdiri, beberapa kali sehari. Cara India adalah porsi kecil, sering."
-    },
-    {
-     "h": "Minuman yang menggerakkan hari",
-     "p": "Dari cangkir pertama yang membuka pagi hingga jeda kerja dan menyambut tamu, chai berada di dalam irama hari. Menawarkan chai kepada seseorang adalah ungkapan keramahtamahan paling sehari-hari di India. Kuat dan manis, satu tegukan membangunkan Anda dan memulai percakapan — minuman di pusat kehidupan India."
-    }
-   ],
-   "tur": [
-    {
-     "h": "Demleyerek değil, kaynatarak yapılır",
-     "p": "Masala chai, yaprakların sıcak suda demlenmesiyle yapılmaz. Bunun yerine siyah çay, şeker ve baharatlar bir tencerede su ve sütle birlikte kaynatılır. Kaynadıkça baharat kokuları ve çayın gücü süte işler; tatlı, gövdeli bir fincan ortaya çıkar. Her evin ve tezgâhın kendine özgü, biraz farklı bir baharat karışımı ve kendi tadı vardır."
-    },
-    {
-     "h": "Masala: baharat karışımı",
-     "p": "\"Masala\" basitçe bir baharat karışımı anlamına gelir ve chai'de en sık kullanılanlar kakule, zencefil, tarçın, karanfil ve karabiberdir. Bu içinizi ısıtan baharatlar zengin sütle buluşarak doyurucu ve rahatlatıcı hissettiren bir içecek verir. Birçok aile, evde biri üşüttüğünde zencefili bol chai yapar."
-    },
-    {
-     "h": "Sokaktaki chaiwala",
-     "p": "Hindistan'ın her yerinde, sokaklarda ve tren istasyonlarında, küçük tencerelerde chai kaynatan chaiwala'lara rastlarsınız. Chai küçük bardaklarda ya da tek kullanımlık toprak fincanlarda servis edilir; insanlar günde birkaç kez durup ayakta bir fincan bitirir. Hint usulü: küçük porsiyonlar, sık sık."
-    },
-    {
-     "h": "Günü taşıyan bir içecek",
-     "p": "Sabahı açan ilk fincandan iş molalarına ve misafir ağırlamaya kadar chai, günün ritminin içinde oturur. Birine chai sunmak, Hindistan'da misafirperverliğin en gündelik ifadesidir. Güçlü ve tatlı; tek bir yudum sizi uyandırır ve sohbetleri başlatır — Hint yaşamının merkezinde bir içecek."
-    }
-   ],
-   "si": [
-    {
-     "h": "පෙරීමෙන් නොව, උණු කිරීමෙන් සාදනු ලැබේ",
-     "p": "මසාලා චායි සාදනු ලබන්නේ උණු වතුරේ දළු පෙරීමෙන් නොවේ. ඒ වෙනුවට, කළු තේ, සීනි සහ කුළුබඩු බඳුනක ජලය සහ කිරි සමඟ එකට උණු කරනු ලැබේ. එය සිමර් වන විට, කුළුබඩු සුවඳ සහ තේවල ශක්තිය කිරිවලට උරා ගෙන, පැණි රස, පූර්ණ සාරවත් කෝප්පයක් නිපදවයි. සෑම නිවසකම සහ කඩයකම තමන්ගේම තරමක් වෙනස් කුළුබඩු මිශ්‍රණයක් සහ තමන්ගේම රසයක් ඇත."
-    },
-    {
-     "h": "මසාලා: කුළුබඩු මිශ්‍රණය",
-     "p": "\"මසාලා\" යන්නෙන් සරලවම අදහස් කරන්නේ කුළුබඩු මිශ්‍රණයක් වන අතර, චායි සඳහා බොහෝ විට භාවිතා කරන ඒවා වන්නේ එනසාල්, ඉඟුරු, කුරුඳු, කරාබුනැටි සහ කළු ගම්මිරිස් ය. මෙම උණුසුම් කුළුබඩු පොහොසත් කිරි සමඟ හමු වී හෘදයාංගම සහ සැනසිලිදායක බවක් දැනෙන පානයක් ලබා දෙයි. යමෙකුට සෙම්ප්‍රතිශ්‍යාව ඇති විට බොහෝ පවුල් ඉඟුරු වැඩි චායි සාදති."
-    },
-    {
-     "h": "වීදියේ චායිවාලා",
-     "p": "ඉන්දියාව පුරා වීදිවල සහ දුම්රිය ස්ථානවල, ඔබ යන ඕනෑම තැනක කුඩා බඳුන්වල චායි උණු කරන චායිවාලාවරුන් ඔබට හමුවනු ඇත. චායි කුඩා වීදුරුවල හෝ ඉවත දැමිය හැකි මැටි කෝප්පවල පිළිගන්වනු ලැබෙන අතර, මිනිසුන් දිනකට කිහිප වතාවක් නැගී සිට කෝප්පයක් අවසන් කිරීමට නතර වෙති. ඉන්දියානු ක්‍රමය වන්නේ කුඩා ප්‍රමාණ, නිතර නිතර යන්නයි."
-    },
-    {
-     "h": "දවස ගෙන යන පානයක්",
-     "p": "උදෑසන විවෘත කරන පළමු කෝප්පයේ සිට වැඩ විවේක සහ අමුත්තන් පිළිගැනීම දක්වා, චායි දවසේ රිද්මය තුළ පවතී. යමෙකුට චායි පිළිගැන්වීම ඉන්දියාවේ ආගන්තුක සත්කාරයේ වඩාත්ම එදිනෙදා ප්‍රකාශනයයි. තද සහ පැණි රස, එක් උගුරක් ඔබව අවදි කර සංවාද ආරම්භ කරයි — ඉන්දියානු ජීවිතයේ කේන්ද්‍රයේ ඇති පානයකි."
-    }
-   ],
-   "es": [
-    {
-     "h": "Preparado hirviendo, no en reposo",
-     "p": "El masala chai no se hace dejando las hojas en reposo en agua caliente. En su lugar, el té negro, el azúcar y las especias se hierven juntos en una olla con agua y leche. Mientras hierve a fuego lento, los aromas de las especias y la fuerza del té se impregnan en la leche, produciendo una taza dulce y con mucho cuerpo. Cada hogar y cada puesto tiene su propia mezcla de especias, ligeramente distinta, y su propio sabor."
-    },
-    {
-     "h": "Masala: la mezcla de especias",
-     "p": "«Masala» significa simplemente una mezcla de especias, y las que más se usan en el chai son el cardamomo, el jengibre, la canela, el clavo y la pimienta negra. Estas especias cálidas se encuentran con la leche cremosa para dar una bebida que se siente sustanciosa y reconfortante. Muchas familias preparan un chai con mucho jengibre cuando alguien está resfriado."
-    },
-    {
-     "h": "El chaiwala de la calle",
-     "p": "En las calles y estaciones de tren de toda la India encontrarás chaiwalas hirviendo chai en ollas pequeñas por dondequiera que vayas. El chai se sirve en vasos pequeños o en tazas desechables de barro, y la gente se detiene a terminar una taza de pie, varias veces al día. La forma india es en porciones pequeñas, con frecuencia."
-    },
-    {
-     "h": "Una bebida que marca el día",
-     "p": "Desde la primera taza que abre la mañana hasta las pausas del trabajo y la bienvenida a los invitados, el chai está dentro del ritmo del día. Ofrecer chai a alguien es la expresión más cotidiana de la hospitalidad en la India. Fuerte y dulce, un solo sorbo te despierta e inicia conversaciones: una bebida en el centro de la vida india."
-    }
-   ],
-   "fr": [
-    {
-     "h": "Préparé par ébullition, pas par infusion",
-     "p": "Le masala chai ne se prépare pas en infusant des feuilles dans de l'eau chaude. Au lieu de cela, le thé noir, le sucre et les épices sont bouillis ensemble dans une casserole avec de l'eau et du lait. Pendant que le mélange mijote, les arômes des épices et la force du thé imprègnent le lait, donnant une tasse douce et corsée. Chaque foyer et chaque échoppe a son propre mélange d'épices, légèrement différent, et son propre goût."
-    },
-    {
-     "h": "Masala : le mélange d'épices",
-     "p": "« Masala » signifie simplement un mélange d'épices, et celles que l'on utilise le plus souvent dans le chai sont la cardamome, le gingembre, la cannelle, les clous de girofle et le poivre noir. Ces épices réchauffantes rencontrent un lait riche pour donner une boisson qui semble généreuse et réconfortante. Beaucoup de familles préparent un chai riche en gingembre quand quelqu'un est enrhumé."
-    },
-    {
-     "h": "Le chaiwala dans la rue",
-     "p": "Dans les rues et les gares de toute l'Inde, vous trouverez partout des chaiwalas faisant bouillir du chai dans de petites casseroles. Le chai est servi dans de petits verres ou des gobelets en argile jetables, et les gens s'arrêtent pour finir une tasse debout, plusieurs fois par jour. La manière indienne : de petites portions, souvent."
-    },
-    {
-     "h": "Une boisson qui rythme la journée",
-     "p": "De la première tasse qui ouvre la matinée aux pauses au travail et à l'accueil des invités, le chai s'inscrit dans le rythme de la journée. Offrir un chai à quelqu'un est l'expression la plus quotidienne de l'hospitalité en Inde. Fort et sucré, une seule gorgée vous réveille et lance les conversations — une boisson au centre de la vie indienne."
-    }
-   ],
-   "ne": [
-    {
-     "h": "भिजाएर होइन, उमालेर बनाइन्छ",
-     "p": "मसाला चाय तातो पानीमा पत्ती भिजाएर बनाइँदैन। बरु, कालो चिया, चिनी र मसलाहरू पानी र दूधसँगै पात्रमा उमालिन्छन्। यो उम्लिँदै गर्दा, मसलाको सुगन्ध र चियाको गाढापन दूधमा मिसिन्छ, जसले मीठो, गहिरो कप उत्पादन गर्छ। हरेक घर र ठेलाको आफ्नै अलिकति फरक मसला मिश्रण हुन्छ, र आफ्नै स्वाद।"
-    },
-    {
-     "h": "मसाला: मसलाको मिश्रण",
-     "p": "\"मसाला\" को अर्थ केवल मसलाहरूको मिश्रण हो, र चायमा प्रायः प्रयोग हुनेहरू अलैंची, अदुवा, दालचीनी, ल्वाङ र कालो मरिच हुन्। यी तातो पार्ने मसलाहरू गाढा दूधसँग मिसिएर मन भर्ने र आरामदायी महसुस हुने पेय दिन्छन्। कसैलाई रुघा लाग्दा धेरै परिवारहरू अदुवा बढी भएको चाय बनाउँछन्।"
-    },
-    {
-     "h": "सडकमा चायवाला",
-     "p": "भारतभरका सडक र रेलवे स्टेसनहरूमा, तपाईंले जहाँ गए पनि साना पात्रहरूमा चाय उमालिरहेका चायवालाहरू भेट्नुहुनेछ। चाय साना गिलास वा फाल्न मिल्ने माटाका कपहरूमा पस्किइन्छ, र मानिसहरू दिनमा धेरै पटक उभिएरै कप सक्न रोकिन्छन्। भारतीय तरिका भनेको सानो मात्रा, बारम्बार हो।"
-    },
-    {
-     "h": "दिन चलाउने पेय",
-     "p": "बिहान खोल्ने पहिलो कपदेखि कामको विश्राम र पाहुनाको स्वागतसम्म, चाय दिनको तालभित्र बस्छ। कसैलाई चाय दिनु भारतमा आतिथ्यको सबैभन्दा दैनिक अभिव्यक्ति हो। गाढा र मीठो, एउटै चुस्कीले तपाईंलाई जगाउँछ र कुराकानी सुरु गर्छ — भारतीय जीवनको केन्द्रमा रहेको पेय।"
-    }
-   ],
-   "ms": [
-    {
-     "h": "Dibancuh dengan mendidih, bukan merendam",
-     "p": "Masala chai tidak dibuat dengan merendam daun dalam air panas. Sebaliknya, teh hitam, gula dan rempah dididihkan bersama dalam periuk dengan air dan susu. Semasa ia mereneh, aroma rempah dan kepekatan teh meresap ke dalam susu, menghasilkan secawan teh yang manis dan berperisa penuh. Setiap rumah dan gerai mempunyai adunan rempahnya yang sedikit berbeza, dan rasanya sendiri."
-    },
-    {
-     "h": "Masala: adunan rempah",
-     "p": "\"Masala\" hanya bermaksud adunan rempah, dan yang paling kerap digunakan dalam chai ialah buah pelaga, halia, kayu manis, cengkih dan lada hitam. Rempah yang menghangatkan ini bertemu susu yang kaya untuk memberikan minuman yang terasa mengenyangkan dan menyelesakan. Banyak keluarga membuat chai yang banyak halia apabila seseorang selsema."
-    },
-    {
-     "h": "Chaiwala di jalanan",
-     "p": "Di jalanan dan di stesen kereta api di seluruh India, anda akan menemui chaiwala mendidihkan chai dalam periuk kecil di mana sahaja anda pergi. Chai dihidangkan dalam gelas kecil atau cawan tanah liat pakai buang, dan orang ramai berhenti untuk menghabiskan secawan sambil berdiri, beberapa kali sehari. Cara India ialah hidangan kecil, dengan kerap."
-    },
-    {
-     "h": "Minuman yang menggerakkan hari",
-     "p": "Daripada cawan pertama yang membuka pagi kepada waktu rehat kerja dan menyambut tetamu, chai berada di dalam irama hari. Menawarkan chai kepada seseorang adalah ungkapan layanan mesra yang paling harian di India. Pekat dan manis, satu tegukan menyegarkan anda dan memulakan perbualan — minuman di tengah-tengah kehidupan India."
-    }
-   ],
-   "ru": [
-    {
-     "h": "Заваривается кипячением, а не настаиванием",
-     "p": "Масала чай не делают настаиванием листьев в горячей воде. Вместо этого чёрный чай, сахар и специи кипятят вместе в кастрюле с водой и молоком. Пока он кипит на медленном огне, ароматы специй и крепость чая пропитывают молоко, создавая сладкую, насыщенную чашку. У каждого дома и ларька есть своя, слегка отличающаяся смесь специй и свой вкус."
-    },
-    {
-     "h": "Масала: смесь специй",
-     "p": "«Масала» просто означает смесь специй, и те, что чаще всего используют в чае, — это кардамон, имбирь, корица, гвоздика и чёрный перец. Эти согревающие специи встречаются с насыщенным молоком, чтобы дать напиток, который ощущается сытным и утешающим. Многие семьи делают чай с большим количеством имбиря, когда кто-то простужен."
-    },
-    {
-     "h": "Чайвала на улице",
-     "p": "На улицах и на железнодорожных станциях по всей Индии вы найдёте чайвал, кипящих чай в маленьких кастрюлях, куда бы вы ни пошли. Чай подают в маленьких стаканах или одноразовых глиняных чашках, и люди останавливаются, чтобы допить чашку стоя, несколько раз в день. Индийский способ — маленькие порции, часто."
-    },
-    {
-     "h": "Напиток, который управляет днём",
-     "p": "От первой чашки, открывающей утро, до перерывов в работе и встречи гостей, чай находится внутри ритма дня. Предложить кому-то чай — самое повседневное выражение гостеприимства в Индии. Крепкий и сладкий, один глоток будит вас и начинает разговоры — напиток в центре индийской жизни."
-    }
-   ]
-  },
-  "cat": "ceremony",
-  "id": "culture-india-chai",
-  "img": "images/culture/culture-india-chai.jpg",
-  "related": [
-   "blend-masala",
-   "black-assam"
-  ],
-  "summary": {
-   "en": "India's beloved drink: black tea simmered with milk, sugar and spices like cardamom and ginger, served in small cups by street-side chaiwalas all day long.",
-   "ja": "紅茶にミルクと砂糖、カルダモンやショウガなどのスパイスを入れて一緒に煮出す、インドの国民的飲み物。路上のチャイワーラーの小さな一杯が一日を動かします。",
-   "ko": "홍차에 우유와 설탕, 카다멈·생강 같은 향신료를 넣고 함께 끓여 내는 인도의 국민 음료. 길거리 차이왈라의 작은 한 잔이 하루를 움직입니다.",
-   "yue": "喺紅茶入面加奶、糖同豆蔻、薑等香料一齊煮出嚟嘅印度國民飲品。街邊茶檔嘅一小杯，支撐住大家成日嘅生活。",
-   "zh-CN": "在红茶中加入牛奶、糖和豆蔻、生姜等香料一起煮出的印度国民饮品。街边茶摊的一小杯，支撑着人们的一整天。",
-   "zh-TW": "在紅茶中加入牛奶、糖和豆蔻、薑等香料一起煮出的印度國民飲品。街邊茶攤的一小杯，支撐著人們的一整天。",
-   "hi": "भारत का प्रिय पेय: काली चाय को दूध, चीनी और इलायची व अदरक जैसे मसालों के साथ उबालकर बनाया जाता है, और गली-किनारे के चायवाले दिन भर छोटे कपों में परोसते हैं।",
-   "th": "เครื่องดื่มอันเป็นที่รักของอินเดีย: ชาดำเคี่ยวกับนม น้ำตาล และเครื่องเทศอย่างกระวานและขิง เสิร์ฟในถ้วยเล็ก ๆ โดยจายวาลาริมถนนตลอดทั้งวัน",
-   "vi": "Thức uống được yêu thích của Ấn Độ: trà đen đun sôi cùng sữa, đường và các gia vị như bạch đậu khấu và gừng, được các chaiwala ven đường phục vụ trong những chiếc cốc nhỏ suốt cả ngày.",
-   "ar": "مشروب الهند المحبوب: شاي أسود يُغلى مع الحليب والسكر وتوابل مثل الهيل والزنجبيل، ويُقدَّم في أكواب صغيرة لدى باعة التشاي على الأرصفة طوال اليوم.",
-   "ind": "Minuman tercinta India: teh hitam yang direbus bersama susu, gula, dan rempah seperti kapulaga dan jahe, disajikan dalam cangkir kecil oleh chaiwala di pinggir jalan sepanjang hari.",
-   "tur": "Hindistan'ın sevilen içeceği: siyah çayın süt, şeker ve kakule ile zencefil gibi baharatlarla kaynatılması; sokaktaki chaiwala'lar tarafından gün boyu küçük fincanlarda servis edilir.",
-   "si": "ඉන්දියාවේ ආදරණීය පානය: එනසාල් සහ ඉඟුරු වැනි කුළුබඩු සමඟ කිරි, සීනි සමඟ උණු කරන ලද කළු තේ, දවස පුරාම වීදි අයිනේ චායිවාලාවරුන් විසින් කුඩා කෝප්පවලින් පිළිගන්වනු ලැබේ.",
-   "es": "La bebida querida de la India: té negro cocido a fuego lento con leche, azúcar y especias como cardamomo y jengibre, servido en tazas pequeñas por los chaiwalas callejeros durante todo el día.",
-   "fr": "La boisson bien-aimée de l'Inde : un thé noir mijoté avec du lait, du sucre et des épices comme la cardamome et le gingembre, servi en petites tasses toute la journée par les chaiwalas des rues.",
-   "ne": "भारतको प्रिय पेय: अलैंची र अदुवाजस्ता मसलाहरूसँग दूध र चिनीमा उमालिएको कालो चिया, सडकछेउका चायवालाहरूद्वारा दिनभर साना कपहरूमा पस्किइन्छ।",
-   "ms": "Minuman kegemaran India: teh hitam direneh dengan susu, gula dan rempah seperti buah pelaga dan halia, dihidangkan dalam cawan kecil oleh penjual chai tepi jalan sepanjang hari.",
-   "ru": "Любимый напиток Индии: чёрный чай, сваренный с молоком, сахаром и специями, такими как кардамон и имбирь, подаваемый в маленьких чашках уличными чайвалами весь день."
-  },
-  "title": {
-   "en": "India's Masala Chai",
-   "ja": "インドのマサラチャイ",
-   "ko": "인도의 마살라 차이",
-   "yue": "印度嘅馬薩拉茶",
-   "zh-CN": "印度的马萨拉茶",
-   "zh-TW": "印度的馬薩拉茶",
-   "hi": "भारत का मसाला चाय",
-   "th": "มาซาลาจายของอินเดีย",
-   "vi": "Masala Chai của Ấn Độ",
-   "ar": "تشاي الماسالا الهندي",
-   "ind": "Masala Chai India",
-   "tur": "Hindistan'ın Masala Chai'si",
-   "si": "ඉන්දියාවේ මසාලා චායි",
-   "es": "El masala chai de la India",
-   "fr": "Le masala chai de l'Inde",
-   "ne": "भारतको मसाला चाय",
-   "ms": "Masala Chai India",
-   "ru": "Индийский масала чай"
   }
  },
  {
@@ -8561,6 +8114,598 @@ window.TEAFaiCulture = [
   "related": [
    "dark-sheng",
    "dark-shou"
+  ]
+ },
+ {
+  "id": "basics-world-milk-tea",
+  "img": "images/culture/basics-world-milk-tea.jpg",
+  "cat": "basics",
+  "title": {
+   "ko": "세계의 밀크티",
+   "en": "Milk Teas of the World",
+   "zh-CN": "世界奶茶",
+   "zh-TW": "世界奶茶",
+   "ja": "世界のミルクティー",
+   "yue": "世界奶茶",
+   "hi": "दुनिया की मिल्क टी",
+   "th": "ชานมจากทั่วโลก",
+   "vi": "Trà sữa khắp thế giới",
+   "ar": "شايات الحليب حول العالم",
+   "ind": "Teh Susu dari Seluruh Dunia",
+   "tur": "Dünyanın Sütlü Çayları",
+   "es": "Los tés con leche del mundo",
+   "fr": "Les thés au lait du monde",
+   "ms": "Teh Susu dari Seluruh Dunia",
+   "ru": "Молочные чаи мира"
+  },
+  "summary": {
+   "ko": "홍차에 우유를 더한 단순한 조합이 홍콩의 스타킹 밀크티, 대만의 버블티, 인도의 마살라 차이, 몽골의 소금 밀크티까지 전혀 다른 음료가 됐습니다. 나라별 밀크티의 역사와 특징, 집에서 만드는 법을 정리했습니다.",
+   "en": "The simple pairing of black tea and milk became Hong Kong's silk-stocking tea, Taiwan's bubble tea, India's masala chai and Mongolia's salted milk tea. A tour of the world's milk teas, their stories, and how to make them at home.",
+   "zh-CN": "红茶加牛奶这样简单的组合，变成了香港的丝袜奶茶、台湾的珍珠奶茶、印度的马萨拉奶茶和蒙古的咸奶茶。一起巡游世界各地的奶茶，了解它们的故事，以及在家制作的方法。",
+   "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。",
+   "ja": "紅茶にミルクを合わせただけのシンプルな組み合わせが、香港の絲襪奶茶（ストッキングミルクティー）、台湾のタピオカミルクティー、インドのマサラチャイ、モンゴルの塩ミルクティーへと姿を変えました。世界のミルクティーとその物語、そして家庭での作り方をめぐる旅です。",
+   "yue": "紅茶加牛奶咁簡單嘅組合，變成咗香港嘅絲襪奶茶、台灣嘅珍珠奶茶、印度嘅馬薩拉奶茶同蒙古嘅鹹奶茶。一齊走遍世界各地嘅奶茶，了解佢哋嘅故事，同埋點樣喺屋企自己整。",
+   "hi": "काली चाय और दूध की साधारण जोड़ी हांगकांग की सिल्क-स्टॉकिंग टी, ताइवान की बबल टी, भारत की मसाला चाय और मंगोलिया की नमकीन दूध वाली चाय बन गई। दुनिया भर की मिल्क टी की सैर, उनकी कहानियाँ, और घर पर उन्हें बनाने का तरीका।",
+   "th": "การจับคู่เรียบง่ายระหว่างชาดำกับนม กลายเป็นชาถุงน่องของฮ่องกง ชานมไข่มุกของไต้หวัน ชามาซาลาของอินเดีย และชานมใส่เกลือของมองโกเลีย ทัวร์ชานมจากทั่วโลก เรื่องราวของพวกมัน และวิธีทำเองที่บ้าน",
+   "vi": "Sự kết hợp đơn giản giữa trà đen và sữa đã trở thành trà tất lụa của Hồng Kông, trà sữa trân châu của Đài Loan, masala chai của Ấn Độ và trà sữa mặn của Mông Cổ. Một chuyến dạo quanh các loại trà sữa trên thế giới, câu chuyện của chúng và cách pha tại nhà.",
+   "ar": "تحوّل المزيج البسيط من الشاي الأسود والحليب إلى شاي الجورب الحريري في هونغ كونغ، وشاي الفقاعات في تايوان، وتشاي الماسالا في الهند، وشاي الحليب المملّح في منغوليا. جولة في شايات الحليب حول العالم وقصصها وطريقة تحضيرها في المنزل.",
+   "ind": "Perpaduan sederhana antara teh hitam dan susu menjelma menjadi teh stocking sutra Hong Kong, bubble tea Taiwan, masala chai India, hingga teh susu asin Mongolia. Jelajahi teh susu dari berbagai negara, kisah di baliknya, dan cara membuatnya di rumah.",
+   "tur": "Siyah çay ile sütün basit buluşması; Hong Kong'un ipek çorap çayına, Tayvan'ın bubble tea'sine, Hindistan'ın masala chai'sine ve Moğolistan'ın tuzlu sütlü çayına dönüştü. Dünyanın sütlü çaylarına, hikâyelerine ve evde nasıl yapılacaklarına bir yolculuk.",
+   "es": "La sencilla combinación de té negro y leche se convirtió en el té de media de seda de Hong Kong, el bubble tea de Taiwán, el masala chai de la India y el té con leche salado de Mongolia. Un recorrido por los tés con leche del mundo, sus historias y cómo prepararlos en casa.",
+   "fr": "Le simple mariage du thé noir et du lait est devenu le thé « bas de soie » de Hong Kong, le bubble tea de Taïwan, le masala chai de l'Inde et le thé au lait salé de Mongolie. Un tour du monde des thés au lait, de leurs histoires et de la façon de les préparer chez soi.",
+   "ms": "Gabungan mudah antara teh hitam dan susu telah menjadi teh stoking sutera Hong Kong, teh buih Taiwan, masala chai India dan teh susu masin Mongolia. Ikuti jelajah teh susu dunia, kisah di sebaliknya, dan cara membuatnya di rumah.",
+   "ru": "Простое сочетание чёрного чая и молока превратилось в гонконгский «шёлковый чулок», тайваньский бабл-ти, индийский масала-чай и монгольский солёный молочный чай. Путешествие по молочным чаям мира, их истории — и как приготовить их дома."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "밀크티란 — 단순한 조합, 끝없는 변주",
+     "p": "밀크티는 진하게 우린 차에 우유와 단맛을 더한 음료입니다. 재료만 보면 어디서나 같지만, 실제로는 나라마다 완전히 다른 음료가 됐습니다. 우유를 먼저 넣느냐 나중에 넣느냐, 연유를 쓰느냐 생우유를 쓰느냐, 향신료를 넣느냐 소금을 넣느냐에 따라 맛의 결이 갈립니다. 가장 오래된 형태는 중앙아시아 유목민의 소금 밀크티로, 차가 귀하던 시절 벽돌차를 우유와 함께 끓여 한 끼 식사처럼 마시던 방식입니다. 오늘날 카페에서 파는 달콤한 밀크티는 그 긴 역사의 가장 최근 모습일 뿐입니다. 공통점은 하나, 우유에 지지 않을 만큼 차를 진하게 우려야 한다는 것입니다."
+    },
+    {
+     "h": "홍콩 — 스타킹 밀크티와 차찬텡",
+     "p": "홍콩식 밀크티의 핵심은 블렌딩과 거르기입니다. 실론과 아쌈 등 여러 홍차를 섞어 진하게 끓인 뒤, 긴 천 주머니에 넣고 여러 번 왕복해 붓습니다. 이 과정에서 공기가 들어가 질감이 부드러워지고, 찻물이 밴 천이 스타킹을 닮았다고 해서 '스타킹 밀크티(絲襪奶茶)'라는 이름이 붙었습니다. 우유 대신 무가당 연유(에바밀크)를 쓰는 것도 특징인데, 단맛은 연유가 아니라 설탕으로 내는 것이 홍콩식의 기본입니다. 가당 연유를 쓸 때도 농도를 맞출 만큼만 넣고 부족한 단맛은 설탕으로 보충합니다. 1952년 문을 연 란팡유엔(蘭芳園)이 이 방식을 처음 선보인 집으로 꼽히고, 밀크티 7에 커피 3의 비율로 섞는 동윤영(鴛鴦)도 차찬텡의 대표 메뉴입니다. 홍콩의 대중 식당 차찬텡에서는 지금도 아침마다 이 밀크티가 식탁에 오릅니다."
+    },
+    {
+     "h": "대만 — 버블티의 탄생",
+     "p": "1980년대 후반 대만에서 밀크티는 전혀 다른 방향으로 진화했습니다. 차갑게 흔들어 거품을 낸 홍차에 쫀득한 타피오카 펄을 넣은 '펄 밀크티(珍珠奶茶)'가 등장한 것입니다. 타이중의 춘수당(春水堂)과 타이난의 한린차관(翰林茶館)이 모두 원조를 주장해 지금도 논쟁이 있지만, 누가 먼저든 버블티가 대만을 넘어 전 세계 카페 메뉴가 된 것은 분명합니다. 당도와 얼음 양을 단계별로 고르는 주문 문화, 굵은 빨대, 씹는 재미를 더한 토핑의 다양화가 대만식 밀크티의 정체성입니다. 베이스는 홍차가 기본이지만 자스민 녹차나 우롱차로 만든 밀크티도 널리 마십니다."
+    },
+    {
+     "h": "인도 — 향신료와 함께 끓이는 마살라 차이",
+     "p": "인도의 차이(Chai)는 '우리는' 음료가 아니라 '끓이는' 음료입니다. 아쌈 CTC처럼 진하고 저렴한 홍차를 우유와 물에 넣고 카다멈, 생강, 계피, 정향 같은 향신료와 함께 팔팔 끓입니다. 향신료 배합은 집집마다, 가게마다 달라서 그 집의 개성이 됩니다. 길거리의 차이왈라(차 끓이는 사람)는 하루 종일 냄비를 끓이며 작은 유리잔이나 쿨하드라는 흙잔에 차를 내줍니다. 설탕을 넉넉히 넣는 것이 보통이고, 우유 비율이 높아 한 잔만으로도 든든합니다. 영국 식민지 시절 퍼진 홍차 문화가 인도의 향신료와 만나 완전히 새로운 음료가 된 경우입니다."
+    },
+    {
+     "h": "태국과 말레이시아 — 차옌과 테타릭",
+     "p": "태국의 차옌(Thai tea)은 타이 티 믹스로 진하게 우린 홍차에 연유를 넣어 섞은 뒤 얼음이 가득 찬 컵에 붓고, 마지막으로 무가당 연유를 한 번 더 부어 마무리하는 음료입니다. 특유의 주황빛은 차 자체의 색에 바닐라 등 향료를 더한 태국식 블렌드에서 오며, 달고 진한 맛이 매운 태국 음식과 잘 어울립니다. 말레이시아의 테타릭(Teh Tarik)은 '당긴 차'라는 뜻으로, 뜨거운 밀크티를 두 컵 사이로 길게 주고받으며 거품을 내고 온도를 맞춥니다. 인도계 무슬림 노점인 마막에서 발전한 기술로, 길게 당길수록 거품이 풍성하고 질감이 부드러워집니다. 두 음료 모두 연유의 진한 단맛이 중심에 있다는 공통점이 있습니다."
+    },
+    {
+     "h": "영국과 일본 — 우유를 넣는 두 가지 방식",
+     "p": "영국에서는 홍차에 우유를 조금 더하는 방식이 표준이 됐습니다. 우유를 먼저 넣는 MIF(Milk In First)와 차를 먼저 넣는 TIF(Tea In First)를 두고 150년 넘게 논쟁이 이어질 만큼 일상 깊숙이 자리 잡은 음료입니다. 우유 단백질의 대부분을 차지하는 카제인이 75도 이상에서 변성되기 때문에 먼저 넣는 편이 낫다는 것이 왕립화학회의 조언이었습니다. 일본의 로열 밀크티는 반대 방향의 발명입니다. 1965년 립톤이 등록해 판매한 이름으로, 립톤과 제휴를 맺었던 교토의 회사에서 처음 선보였습니다. 차를 물에 우린 뒤 우유를 더하는 대신 우유(또는 우유와 물)에 잎을 직접 넣고 끓이듯 우려내 훨씬 진하고 크리미한 맛을 냅니다. 이름과 달리 영국 왕실과는 관계없는, 일본에서 태어난 밀크티입니다."
+    },
+    {
+     "h": "소금과 버터의 밀크티 — 몽골과 티베트",
+     "p": "달지 않은 밀크티도 있습니다. 몽골의 수테차(Сүүтэй цай)는 벽돌차를 우유와 물에 끓이고 소금으로 간을 하며, 때로 볶은 곡물이나 버터를 더해 식사처럼 마십니다. 추운 초원에서 몸을 데우고 지방을 보충하는 생활의 음료입니다. 티베트의 버터차(뽀차)는 찻잎을 진하게 끓인 물에 야크 버터와 소금을 넣고 전용 통에서 세게 저어 유화시킨 것으로, 고산 지대에서 하루에도 수십 잔씩 마십니다. 두 음료 모두 단맛이 아닌 짠맛과 지방의 고소함이 중심이며, 밀크티의 출발점이 '디저트'가 아니라 '식량'이었음을 보여줍니다."
+    },
+    {
+     "h": "집에서 만드는 법 — 위키 레시피 세 가지",
+     "p": "홍콩식으로 만들려면 블렌드한 잎차를 평소보다 두 배쯤 진하게 끓여 천이나 고운 체로 여러 번 걸러 붓고, 잔에 무가당 연유를 먼저 넣은 뒤 뜨거운 차를 부어 설탕으로 단맛을 맞춥니다. 두 잔 기준으로 잎차 12g에 물 500ml, 연유는 잔마다 60~70ml가 적당합니다. 로열 밀크티는 위키백과와 나무위키에 실린 레시피가 널리 알려져 있습니다. 작은 팬에 물 80~100ml를 끓여 찻잎 4~6g을 넣고 2~3분 우린 뒤 우유 80~200ml를 넣어 약불로 천천히 데우고, 우유가 끓기 전에 불을 꺼 걸러 냅니다. 우유가 눌어붙지 않도록 데우는 동안 계속 젓는 것이 요령입니다. 가장 간단한 영국식은 끓는 물 200~300ml에 티백 한 개(찻잎 3g)를 3~4분 우린 뒤 우유를 붓고 설탕을 넣는 것으로, 영국식은 홍차와 우유가 9 대 1 안팎이지만 한국에서는 1 대 1에서 4 대 1까지 우유를 넉넉히 넣는 편입니다. 만든 밀크티는 냉장 보관해 하루 안에 마시고, 카페인에 민감하다면 늦은 오후에는 피하는 편이 좋습니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "What milk tea is — one pairing, endless variations",
+     "p": "Milk tea is simply strong tea with milk and sweetness, yet that one pairing became a different drink in every country. Whether the milk goes in first or last, whether it is evaporated milk or fresh, whether spices or salt join in — each choice changes the cup completely. The oldest form is the salted milk tea of Central Asian nomads, who boiled brick tea with milk and drank it almost as a meal when tea was precious. The sweet café milk teas of today are only the latest chapter of that long story. One rule holds everywhere: the tea must be brewed strong enough to stand up to the milk."
+    },
+    {
+     "h": "Hong Kong — silk-stocking tea and the cha chaan teng",
+     "p": "Hong Kong milk tea is built on blending and straining. Several black teas, usually Ceylon and Assam, are brewed very strong, then poured back and forth through a long cloth sack. The repeated pouring aerates the tea and softens its texture, and because the tea-stained cloth resembles a stocking, the drink earned the name 'silk-stocking milk tea'. It uses unsweetened evaporated milk instead of fresh milk, and — a point often missed — the sweetness comes from sugar, not from the milk; even with sweetened condensed milk, Hongkongers add only enough for body and make up the sweetness with sugar. Lan Fong Yuen, opened in 1952, is credited with pioneering the method, and yuanyang, seven parts milk tea to three parts coffee, is the cha chaan teng's other signature. In Hong Kong's diners, this is still the default cup of the morning."
+    },
+    {
+     "h": "Taiwan — the birth of bubble tea",
+     "p": "In the late 1980s, Taiwan took milk tea in a completely different direction: iced tea shaken to a foam and served with chewy tapioca pearls — pearl milk tea. Chun Shui Tang in Taichung and Hanlin Tea Room in Tainan both claim to have invented it, and the argument has never been settled, but whoever was first, bubble tea went on to colonise café menus worldwide. Choosing your sweetness and ice level, the wide straw, and an ever-growing list of toppings became the identity of Taiwanese milk tea. Black tea is the classic base, though jasmine green tea and oolong versions are everywhere too."
+    },
+    {
+     "h": "India — masala chai, boiled with spices",
+     "p": "Indian chai is not steeped; it is boiled. Strong, inexpensive black tea such as Assam CTC goes into a pot with milk and water, along with cardamom, ginger, cinnamon and cloves, and everything is brought to a rolling boil together. Every household and stall has its own spice blend, and that blend is its signature. Street chaiwalas keep their pots going all day, serving small glasses or unglazed clay cups called kulhad. It is usually generously sweetened and milky enough to count as a small meal. Tea culture planted in the colonial era met India's spices and became something entirely new."
+    },
+    {
+     "h": "Thailand and Malaysia — cha yen and teh tarik",
+     "p": "Thailand's cha yen starts with strong tea brewed from a Thai tea mix, stirred with sweetened condensed milk, poured over a cup full of ice, and finished with a float of evaporated milk on top. Its orange glow comes from Thai blends that add flavourings such as vanilla to the leaf, and its rich sweetness is made to stand beside spicy food. Malaysia's teh tarik, literally 'pulled tea', is made by pouring hot milk tea back and forth between two vessels from a height, which builds foam and brings it to drinking temperature. The technique grew up in the mamak stalls run by Indian Muslim vendors; the longer the pull, the silkier the foam. Both drinks put the deep sweetness of condensed milk at the centre."
+    },
+    {
+     "h": "Britain and Japan — two ways of meeting milk",
+     "p": "In Britain, the standard is a little milk added to black tea — and the choice between MIF (milk in first) and TIF (tea in first) has fuelled debate for over 150 years. The Royal Society of Chemistry once advised milk first, because casein, most of milk's protein, denatures above 75°C. Japan's royal milk tea took the opposite path. The name was registered and sold by Lipton in 1965, first served by Lipton's partner company in Kyoto. Instead of steeping in water and adding milk, the leaves are simmered directly in milk, or milk and water, producing a far richer, creamier cup. Despite the name, it has nothing to do with royalty — it is a milk tea born in Japan."
+    },
+    {
+     "h": "Salt and butter — Mongolia and Tibet",
+     "p": "Not all milk tea is sweet. Mongolia's süütei tsai is brick tea boiled with milk and water, seasoned with salt, and sometimes enriched with roasted grain or butter — a warming staple on the cold steppe, drunk more like food than dessert. Tibet's butter tea, po cha, is made by churning strong tea with yak butter and salt until the fat emulsifies; at high altitude people may drink dozens of cups a day. In both, salt and rich fat take the place of sugar, a reminder that milk tea began as sustenance, not a treat."
+    },
+    {
+     "h": "Making it at home — three wiki recipes",
+     "p": "For the Hong Kong way, brew blended leaves about twice as strong as usual, strain them back and forth through cloth or a fine sieve, put unsweetened evaporated milk in the cup first, pour the hot tea over it, and sweeten with sugar. For two cups, 12g of leaves in 500ml of water with 60–70ml of evaporated milk per cup works well. Royal milk tea follows the recipe carried in Wikipedia and Namu Wiki: bring 80–100ml of water to a boil in a small pan, add 4–6g of leaves for 2–3 minutes, pour in 80–200ml of milk, warm it slowly over low heat, and take it off and strain before the milk boils — keep stirring so the milk does not catch and scorch. The simplest British version steeps one tea bag (3g of leaves) in 200–300ml of boiling water for 3–4 minutes, then adds milk and sugar; Britain runs about nine parts tea to one part milk, while Korean tastes go from 1:1 to 4:1. Keep homemade milk tea refrigerated and drink it the same day, and if caffeine bothers you, keep it to the earlier hours."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "奶茶是什么——一种搭配，无穷变化",
+     "p": "奶茶说白了就是浓茶加牛奶和甜味，但就是这一种搭配，在每个国家都变成了不同的饮品。牛奶是先放还是后放，用的是淡奶还是鲜奶，加不加香料或盐——每一个选择都会让这杯茶完全不同。最古老的形式是中亚游牧民族的咸奶茶：茶还很珍贵的时候，他们把砖茶和牛奶一起煮，几乎当作一顿饭来喝。今天咖啡馆里甜甜的奶茶，不过是这段漫长历史的最新一章。有一条规则到处都成立：茶必须泡得够浓，才能压得住牛奶。"
+    },
+    {
+     "h": "香港——丝袜奶茶与茶餐厅",
+     "p": "香港奶茶的核心在于拼配与过滤。几种红茶——通常是锡兰和阿萨姆——拼配后煮得格外浓烈，再用长布袋反复来回冲滤。反复冲滤让空气进入茶汤、口感变得柔顺，而被茶染色的布袋看起来像丝袜，于是有了“丝袜奶茶”这个名字。它用的是无糖淡奶而非鲜奶；还有一点常被忽略——甜味来自砂糖，而不是奶。即使使用加糖炼乳，香港人也只加到足够增加醇厚度，甜味仍用砂糖补足。1952年开业的兰芳园被认为首创了这种做法，而奶茶与咖啡按7:3调配的鸳鸯，也是茶餐厅的另一招牌。在香港的茶餐厅里，这依然是每天早晨的标配。"
+    },
+    {
+     "h": "台湾——珍珠奶茶的诞生",
+     "p": "1980年代末，台湾让奶茶走向了完全不同的方向：把冰茶摇出泡沫，再加入有嚼劲的珍珠粉圆——珍珠奶茶就此诞生。台中的春水堂（春水堂）和台南的翰林茶馆（翰林茶館）都声称自己是发明者，这场争论至今没有定论；但无论谁是第一，珍珠奶茶后来征服了全世界的咖啡馆菜单。可以自选甜度和冰量、粗吸管、越来越多样的配料，成了台湾奶茶的标志。红茶是经典的基底，不过茉莉绿茶和乌龙茶版本也随处可见。"
+    },
+    {
+     "h": "印度——加香料一起煮的马萨拉奶茶",
+     "p": "印度的奶茶不是「泡」出来的，而是「煮」出来的。把阿萨姆CTC这类浓郁又便宜的红茶和牛奶、水一起放进锅里，再加入小豆蔻、姜、肉桂和丁香，所有东西一起煮到翻滚。每户人家、每个摊位都有自己的香料配方，这个配方就是它的招牌。街边的茶摊老板整天守着锅，用小玻璃杯或一种叫kulhad的素陶杯盛茶。它通常加糖加得很足，奶味浓到可以当一顿小餐。殖民时期传入的饮茶文化遇上印度的香料，变成了一种全新的东西。"
+    },
+    {
+     "h": "泰国与马来西亚——泰式茶与拉茶",
+     "p": "泰国的泰式茶（cha yen）先用泰国茶混合料泡出浓茶，加入加糖炼乳搅匀，倒进装满冰块的杯子，最后在表面再淋上一层淡奶。它的橙色光泽来自泰国拼配茶在茶叶中加入的香草等香料，浓郁的甜味正好搭配辛辣食物。马来西亚的拉茶（teh tarik）字面意思就是“拉出来的茶”：把热奶茶在两个容器之间高高地来回拉倒，打出泡沫并降到适饮的温度。这门手艺源自印度穆斯林经营的嘛嘛档（mamak），拉得越长，泡沫越绵密。两种饮品都以炼乳浓郁的甜味为核心。"
+    },
+    {
+     "h": "英国与日本——与牛奶相遇的两种方式",
+     "p": "在英国，标准做法是在红茶里加一点牛奶，而先加奶（MIF，milk in first）还是先倒茶（TIF，tea in first）之争已经持续了150多年。英国皇家化学学会曾建议先加奶，因为牛奶蛋白质的大部分——酪蛋白——在75°C以上会变性。日本的皇家奶茶则走了相反的路。这个名字由立顿在1965年注册并销售，最初由立顿在京都的合作公司推出。它不用水冲泡再加奶，而是把茶叶直接放进牛奶（或牛奶与水）中小火煮泡，成品浓郁得多、口感也更顺滑。尽管名字里有“皇家”，它与王室毫无关系，是一款诞生于日本的奶茶。"
+    },
+    {
+     "h": "盐与黄油——蒙古与西藏",
+     "p": "并不是所有奶茶都是甜的。蒙古的咸奶茶（süütei tsai）是把砖茶和牛奶、水一起煮，用盐调味，有时还会加入炒过的谷物或黄油——在寒冷的草原上，它是暖身的主食，喝起来更像食物而不是甜点。西藏的酥油茶（po cha）则是把浓茶和牦牛酥油、盐一起搅打，直到油脂乳化；在高原上，人们一天能喝上几十杯。两者都用盐和浓郁的油脂代替了糖，提醒我们：奶茶最初是赖以生存的食物，而不是享受。"
+    },
+    {
+     "h": "在家自制——三个维基食谱",
+     "p": "香港式的做法：把拼配茶叶按平时约两倍的浓度煮浓，用布袋或细筛反复冲滤，先在杯中放入无糖淡奶，再冲入热茶，用砂糖调甜。两杯的量可用12g茶叶配500ml水，每杯60–70ml淡奶。皇家奶茶采用维基百科与Namu Wiki记载的食谱：在小锅中将80–100ml水煮沸，加入4–6g茶叶泡2–3分钟，倒入80–200ml牛奶，用小火慢慢加热，在牛奶沸腾前离火过滤；加热时要不停搅拌，以免牛奶粘锅烧焦。最简单的英式做法是把一个茶包（3g茶叶）放入200–300ml沸水中泡3–4分钟，再加奶和糖；英国的比例约为茶与奶9:1，而韩国人的口味则在1:1到4:1之间。自制奶茶请冷藏并在当天喝完；如果对咖啡因敏感，尽量在白天早些时候饮用。"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "奶茶是什麼——一種搭配，無窮變化",
+     "p": "奶茶說白了就是濃茶加牛奶和甜味，但就是這一種搭配，在每個國家都變成了不同的飲品。牛奶是先放還是後放，用的是淡奶還是鮮奶，加不加香料或鹽——每一個選擇都會讓這杯茶完全不同。最古老的形式是中亞遊牧民族的鹹奶茶：茶還很珍貴的時候，他們把磚茶和牛奶一起煮，幾乎當作一頓飯來喝。今天咖啡館裡甜甜的奶茶，不過是這段漫長歷史的最新一章。有一條規則到處都成立：茶必須泡得夠濃，才能壓得住牛奶。"
+    },
+    {
+     "h": "香港——絲襪奶茶與茶餐廳",
+     "p": "香港奶茶的核心在於拼配與過濾。幾種紅茶——通常是錫蘭和阿薩姆——拼配後煮得格外濃烈，再用長布袋反覆來回沖濾。反覆沖濾讓空氣進入茶湯、口感變得柔順，而被茶染色的布袋看起來像絲襪，於是有了「絲襪奶茶」這個名字。它用的是無糖淡奶而非鮮奶；還有一點常被忽略——甜味來自砂糖，而不是奶。即使使用加糖煉乳，香港人也只加到足夠增加醇厚度，甜味仍用砂糖補足。1952年開業的蘭芳園被認為首創了這種做法，而奶茶與咖啡按7:3調配的鴛鴦，也是茶餐廳的另一招牌。在香港的茶餐廳裡，這依然是每天早晨的標配。"
+    },
+    {
+     "h": "台灣——珍珠奶茶的誕生",
+     "p": "1980年代末，台灣讓奶茶走向了完全不同的方向：把冰茶搖出泡沫，再加入有嚼勁的珍珠粉圓——珍珠奶茶就此誕生。台中的春水堂（春水堂）和台南的翰林茶館（翰林茶館）都聲稱自己是發明者，這場爭論至今沒有定論；但無論誰是第一，珍珠奶茶後來征服了全世界的咖啡館菜單。可以自選甜度和冰量、粗吸管、越來越多樣的配料，成了台灣奶茶的標誌。紅茶是經典的基底，不過茉莉綠茶和烏龍茶版本也隨處可見。"
+    },
+    {
+     "h": "印度——加香料一起煮的馬薩拉奶茶",
+     "p": "印度的奶茶不是「泡」出來的，而是「煮」出來的。把阿薩姆CTC這類濃郁又便宜的紅茶和牛奶、水一起放進鍋裡，再加入小豆蔻、薑、肉桂和丁香，所有東西一起煮到翻滾。每戶人家、每個攤位都有自己的香料配方，這個配方就是它的招牌。街邊的茶攤老闆整天守著鍋，用小玻璃杯或一種叫kulhad的素陶杯盛茶。它通常加糖加得很足，奶味濃到可以當一頓小餐。殖民時期傳入的飲茶文化遇上印度的香料，變成了一種全新的東西。"
+    },
+    {
+     "h": "泰國與馬來西亞——泰式茶與拉茶",
+     "p": "泰國的泰式茶（cha yen）先用泰國茶混合料泡出濃茶，加入加糖煉乳攪勻，倒進裝滿冰塊的杯子，最後在表面再淋上一層淡奶。它的橙色光澤來自泰國拼配茶在茶葉中加入的香草等香料，濃郁的甜味正好搭配辛辣食物。馬來西亞的拉茶（teh tarik）字面意思就是「拉出來的茶」：把熱奶茶在兩個容器之間高高地來回拉倒，打出泡沫並降到適飲的溫度。這門手藝源自印度穆斯林經營的嘛嘛檔（mamak），拉得越長，泡沫越綿密。兩種飲品都以煉乳濃郁的甜味為核心。"
+    },
+    {
+     "h": "英國與日本——與牛奶相遇的兩種方式",
+     "p": "在英國，標準做法是在紅茶裡加一點牛奶，而先加奶（MIF，milk in first）還是先倒茶（TIF，tea in first）之爭已經持續了150多年。英國皇家化學學會曾建議先加奶，因為牛奶蛋白質的大部分——酪蛋白——在75°C以上會變性。日本的皇家奶茶則走了相反的路。這個名字由立頓在1965年註冊並銷售，最初由立頓在京都的合作公司推出。它不用水沖泡再加奶，而是把茶葉直接放進牛奶（或牛奶與水）中小火煮泡，成品濃郁得多、口感也更順滑。儘管名字裡有「皇家」，它與王室毫無關係，是一款誕生於日本的奶茶。"
+    },
+    {
+     "h": "鹽與黃油——蒙古與西藏",
+     "p": "並不是所有奶茶都是甜的。蒙古的鹹奶茶（süütei tsai）是把磚茶和牛奶、水一起煮，用鹽調味，有時還會加入炒過的穀物或黃油——在寒冷的草原上，它是暖身的主食，喝起來更像食物而不是甜點。西藏的酥油茶（po cha）則是把濃茶和氂牛酥油、鹽一起攪打，直到油脂乳化；在高原上，人們一天能喝上幾十杯。兩者都用鹽和濃郁的油脂代替了糖，提醒我們：奶茶最初是賴以生存的食物，而不是享受。"
+    },
+    {
+     "h": "在家自製——三個維基食譜",
+     "p": "香港式的做法：把拼配茶葉按平時約兩倍的濃度煮濃，用布袋或細篩反覆沖濾，先在杯中放入無糖淡奶，再沖入熱茶，用砂糖調甜。兩杯的量可用12g茶葉配500ml水，每杯60–70ml淡奶。皇家奶茶採用維基百科與Namu Wiki記載的食譜：在小鍋中將80–100ml水煮沸，加入4–6g茶葉泡2–3分鐘，倒入80–200ml牛奶，用小火慢慢加熱，在牛奶沸騰前離火過濾；加熱時要不停攪拌，以免牛奶黏鍋燒焦。最簡單的英式做法是把一個茶包（3g茶葉）放入200–300ml沸水中泡3–4分鐘，再加奶和糖；英國的比例約為茶與奶9:1，而韓國人的口味則在1:1到4:1之間。自製奶茶請冷藏並在當天喝完；如果對咖啡因敏感，盡量在白天早些時候飲用。"
+    }
+   ],
+   "ja": [
+    {
+     "h": "ミルクティーとは——ひとつの組み合わせ、無限のバリエーション",
+     "p": "ミルクティーとは、濃く淹れたお茶にミルクと甘みを加えたもの。それだけのはずなのに、この組み合わせは国ごとにまったく違う飲み物になりました。ミルクを先に入れるか後に入れるか、エバミルクか生乳か、スパイスや塩を加えるかどうか——その選択ひとつひとつが、カップの中身を大きく変えます。最も古い形は中央アジアの遊牧民の塩ミルクティーで、お茶が貴重だった時代、磚茶（レンガ茶）をミルクと一緒に煮て、ほとんど食事のように飲んでいました。今日のカフェの甘いミルクティーは、その長い物語の最新章にすぎません。どこでも共通するルールはひとつ。ミルクに負けないよう、お茶は濃く淹れることです。"
+    },
+    {
+     "h": "香港 ― シルクストッキングティーと茶餐廳",
+     "p": "香港式ミルクティーの核は、ブレンドと濾すことにあります。セイロンやアッサムなど数種の紅茶をブレンドして非常に濃く煮出し、長い布袋で何度も注ぎ往復させます。繰り返し注ぐことで空気が入り、口当たりがまろやかになります。紅茶で染まった布がストッキングのように見えることから、「シルクストッキングミルクティー（絲襪奶茶）」と呼ばれるようになりました。牛乳ではなく無糖のエバミルクを使うのが特徴で、見落とされがちな点として、甘さはミルクではなく砂糖で付けます。加糖練乳を使う場合でも、香港の人々はコクを出す分だけ加え、甘さは砂糖で補います。1952年創業の蘭芳園がこの製法の先駆けとされ、ミルクティー7に対してコーヒー3の割合で合わせた鴛鴦（ユンヨン）も茶餐廳のもう一つの看板です。香港の大衆食堂では、今でも朝の一杯といえばこれです。"
+    },
+    {
+     "h": "台湾——タピオカミルクティーの誕生",
+     "p": "1980年代後半、台湾でミルクティーはまったく別の方向へ進化しました。アイスティーを泡立つまでシェイクし、もちもちのタピオカパールを入れた「パールミルクティー」の登場です。台中の春水堂（Chun Shui Tang）と台南の翰林茶館（Hanlin）はどちらも自らが発祥だと主張し、論争はいまだ決着していません。ただ、どちらが最初にせよ、タピオカミルクティーは世界中のカフェメニューを席巻しました。甘さと氷の量を選べる注文スタイル、太いストロー、次々増えるトッピングの数々が、台湾式ミルクティーのアイデンティティです。ベースは紅茶が定番ですが、ジャスミン緑茶やウーロン茶のバージョンもあちこちで見かけます。"
+    },
+    {
+     "h": "インド——スパイスと一緒に煮るマサラチャイ",
+     "p": "インドのチャイは「淹れる」のではなく「煮る」飲み物です。アッサムCTCのような濃くて安価な紅茶を、ミルクと水、カルダモン、しょうが、シナモン、クローブと一緒に鍋に入れ、ぐらぐらと沸騰させます。スパイスの配合は家庭ごと、屋台ごとに異なり、それがその店の個性になります。通りのチャイワーラー（チャイ売り）は一日中鍋を煮立て続け、小さなグラスや、クルハド（kulhad）と呼ばれる素焼きの土のカップで提供します。砂糖はたっぷり入れるのが普通で、ミルクの割合も高く、一杯で小さな食事になるほどです。植民地時代にもたらされた紅茶文化がインドのスパイスと出会い、まったく新しいものになりました。"
+    },
+    {
+     "h": "タイとマレーシア ― チャーイェンとテタレ",
+     "p": "タイのチャーイェンは、タイティーミックスで濃く淹れた紅茶に加糖練乳を混ぜ、氷でいっぱいのグラスに注ぎ、最後にエバミルクを表面に浮かべて仕上げます。あのオレンジ色の輝きは、バニラなどの香料を茶葉に加えたタイブレンドによるもので、濃厚な甘さは辛い料理の脇役として生まれました。マレーシアのテタレは文字通り「引っ張ったお茶」で、熱いミルクティーを二つの容器の間で高く注ぎ往復させ、泡を立てて飲み頃の温度まで下げます。インド系ムスリムの屋台「ママッ」で育まれた技術で、長く引くほど泡がきめ細かくなります。どちらの飲み物も、練乳の深い甘さが中心にあります。"
+    },
+    {
+     "h": "イギリスと日本 ― ミルクとの二つの出会い方",
+     "p": "イギリスでは紅茶に少量のミルクを加えるのが標準で、先にミルクを入れるMIF（milk in first）か、先にお茶を注ぐTIF（tea in first）かをめぐる論争は150年以上続いています。王立化学会はかつて、先にミルクを入れるよう助言しました。牛乳のタンパク質の大半を占めるカゼインが75°C以上で変性するためです。日本のロイヤルミルクティーはその逆を行きました。この名称は1965年にリプトンが登録して販売したもので、最初に提供したのは京都にあったリプトンの提携会社です。お湯で淹れてからミルクを加えるのではなく、茶葉をミルク（またはミルクと水）の中で直接煮出すため、はるかに濃厚でクリーミーな一杯になります。名前に反して王室とは無関係で、日本で生まれたミルクティーです。"
+    },
+    {
+     "h": "塩とバター——モンゴルとチベット",
+     "p": "ミルクティーは甘いものばかりではありません。モンゴルのスーテーツァイ（süütei tsai）は、磚茶をミルクと水で煮て塩で味付けし、ときには炒った穀物やバターを加える、寒い草原を温める主食のような飲み物で、デザートというより食事として飲まれます。チベットのバター茶（ポチャ、po cha）は、濃いお茶にヤクのバターと塩を加え、脂肪が乳化するまでかき混ぜて作ります。高地では1日に何十杯も飲むことがあります。どちらも砂糖の代わりに塩と豊かな脂肪が主役で、ミルクティーがもともと「ごちそう」ではなく「糧（かて）」だったことを思い出させてくれます。"
+    },
+    {
+     "h": "おうちで作る ― ウィキのレシピ3種",
+     "p": "香港式は、ブレンド茶葉を通常の約2倍の濃さで煮出し、布や目の細かい茶こしで何度も注ぎ濾してから、カップに無糖エバミルクを先に入れ、熱いお茶を注いで砂糖で甘さを整えます。2杯分なら、茶葉12gに水500ml、エバミルクは1杯あたり60–70mlが目安です。ロイヤルミルクティーは、WikipediaとNamu Wikiに載るレシピに従います。小鍋で水80–100mlを沸かし、茶葉4–6gを入れて2–3分蒸らし、牛乳80–200mlを注いで弱火でゆっくり温め、沸騰する前に火から下ろして濾します。牛乳が焦げ付かないよう、温めている間はかき混ぜ続けるのがコツです。最も簡単なイギリス式は、ティーバッグ1個（茶葉3g）を熱湯200–300mlで3–4分蒸らし、ミルクと砂糖を加えるもの。イギリスの比率はお茶とミルクがおよそ9:1ですが、韓国の好みでは1:1から4:1まで幅があります。手作りのミルクティーは冷蔵してその日のうちに飲み、カフェインが気になる人は早めの時間帯にどうぞ。"
+    }
+   ],
+   "yue": [
+    {
+     "h": "奶茶係咩——一種配搭，無窮變化",
+     "p": "奶茶講穿咗就係濃茶加牛奶同甜味，但係就係呢一種配搭，喺每個國家都變成唔同嘅飲品。牛奶係先落定後落，用淡奶定鮮奶，加唔加香料或者鹽——每一個選擇都會令呢杯茶完全唔同。最古老嘅形式係中亞遊牧民族嘅鹹奶茶：喺茶仲好珍貴嘅年代，佢哋將磚茶同牛奶一齊煲，幾乎當一餐飯咁飲。而家咖啡室入面甜甜哋嘅奶茶，只不過係呢段漫長歷史嘅最新一章。有一條規則去到邊度都啱用：茶一定要沖得夠濃，先至壓得住啲奶。"
+    },
+    {
+     "h": "香港——絲襪奶茶同茶餐廳",
+     "p": "港式奶茶嘅核心在於拼配同撞茶。幾種紅茶——通常係錫蘭同阿薩姆——拼埋一齊煲到非常濃，再用長布袋來回反覆沖。反覆沖茶令空氣入到茶湯，口感變得順滑，而俾茶染咗色嘅布袋睇落似絲襪，所以就叫「絲襪奶茶」。佢用嘅係無糖淡奶而唔係鮮奶；仲有一點成日俾人忽略——甜味係來自砂糖，唔係來自啲奶。就算用加糖煉奶，香港人都只會落到啱啱夠醇厚，唔夠嘅甜味用砂糖補返。1952年開業嘅蘭芳園被公認為首創呢種做法，而奶茶同咖啡以7:3調配嘅鴛鴦，亦都係茶餐廳嘅另一招牌。喺香港嘅茶餐廳，呢杯仍然係每日朝早嘅指定飲品。"
+    },
+    {
+     "h": "台灣——珍珠奶茶嘅誕生",
+     "p": "1980年代尾，台灣令奶茶行咗一條完全唔同嘅路：將凍茶搖到起泡，再加入煙韌嘅珍珠粉圓——珍珠奶茶就咁誕生。台中嘅春水堂（春水堂）同台南嘅翰林茶館（翰林茶館）都話自己係發明者，呢場爭論到而家都未有定論；但無論邊個係第一，珍珠奶茶後來征服咗全世界嘅咖啡室餐牌。可以自己揀甜度同冰量、粗飲管、同越嚟越多花款嘅配料，成為咗台灣奶茶嘅標誌。紅茶係經典嘅基底，不過茉莉綠茶同烏龍茶版本亦都周圍都飲得到。"
+    },
+    {
+     "h": "印度——加香料一齊煲嘅馬薩拉奶茶",
+     "p": "印度嘅奶茶唔係「沖」出嚟嘅，而係「煲」出嚟嘅。將阿薩姆CTC呢類濃郁又平嘅紅茶，同牛奶、水一齊放入煲，再加入小豆蔻、薑、肉桂同丁香，所有嘢一齊煲到滾。每家人、每檔攤都有自己嘅香料配方，呢個配方就係佢嘅招牌。街邊嘅茶檔老闆成日守住個煲，用細玻璃杯或者一種叫做kulhad嘅素陶杯裝茶。佢通常落糖落得好足，奶味濃到可以當一餐細餐。殖民時期傳入嘅飲茶文化遇上印度嘅香料，變成咗一樣全新嘅嘢。"
+    },
+    {
+     "h": "泰國同馬來西亞——泰式茶同拉茶",
+     "p": "泰國嘅泰式茶（cha yen）先用泰國茶混合料沖出濃茶，加入加糖煉奶拌勻，倒落裝滿冰嘅杯，最後喺面頭再淋一層淡奶。佢嗰種橙色光澤，來自泰國拼配茶喺茶葉加入雲呢拿等香料，濃郁嘅甜味正係為咗配辛辣食物而設。馬來西亞嘅拉茶（teh tarik）字面就係「拉出嚟嘅茶」：將熱奶茶喺兩個容器之間高高來回拉倒，打出泡沫並降到啱飲嘅溫度。呢門手藝源自印度穆斯林經營嘅嘛嘛檔（mamak），拉得越長，泡越綿密。兩種飲品都以煉奶濃郁嘅甜味為核心。"
+    },
+    {
+     "h": "英國同日本——同牛奶相遇嘅兩種方式",
+     "p": "喺英國，標準做法係喺紅茶加少少牛奶，而先落奶（MIF，milk in first）定先倒茶（TIF，tea in first）之爭，已經持續咗150幾年。英國皇家化學學會曾經建議先落奶，因為牛奶蛋白質嘅大部分——酪蛋白——喺75°C以上會變性。日本嘅皇家奶茶就走相反嘅路。呢個名由立頓喺1965年註冊並推出市場，最初由立頓喺京都嘅合作公司供應。佢唔係用水沖茶再加奶，而係將茶葉直接放入牛奶（或者牛奶加水）入面細火煲出嚟，成品濃郁好多、口感亦更順滑。雖然個名有「皇家」兩個字，但同王室完全無關，係一款喺日本誕生嘅奶茶。"
+    },
+    {
+     "h": "鹽同牛油——蒙古同西藏",
+     "p": "唔係所有奶茶都係甜嘅。蒙古嘅鹹奶茶（süütei tsai）係將磚茶同牛奶、水一齊煲，用鹽調味，有時仲會加入炒過嘅穀物或者牛油——喺寒冷嘅草原上面，佢係暖身嘅主食，飲落去似食物多過似甜品。西藏嘅酥油茶（po cha）就係將濃茶同氂牛酥油、鹽一齊攪打，打到油脂乳化為止；喺高原上面，人哋一日可以飲幾十杯。兩者都用鹽同濃郁嘅油脂代替咗糖，提醒我哋：奶茶最初係賴以生存嘅食物，而唔係享受。"
+    },
+    {
+     "h": "喺屋企自己整——三個維基食譜",
+     "p": "港式做法：將拼配茶葉以平時約兩倍濃度煲濃，用布袋或者幼篩反覆沖濾，先喺杯入面放無糖淡奶，再沖入熱茶，用砂糖調甜。兩杯份量可用12g茶葉配500ml水，每杯60–70ml淡奶。皇家奶茶就跟維基百科同Namu Wiki所載嘅食譜：喺細煲將80–100ml水煲滾，加入4–6g茶葉焗2–3分鐘，倒入80–200ml牛奶，用細火慢慢加熱，喺牛奶滾之前熄火隔渣；加熱期間要不停攪拌，免得啲奶黐底燶咗。最簡單嘅英式做法係將一個茶包（3g茶葉）放入200–300ml滾水焗3–4分鐘，再加奶同糖；英國嘅比例大約係茶同奶9:1，而韓國人口味就由1:1到4:1都有。自家製奶茶要雪藏並即日飲完；如果對咖啡因敏感，最好喺日頭早啲飲。"
+    }
+   ],
+   "hi": [
+    {
+     "h": "मिल्क टी क्या है — एक जोड़ी, अनगिनत रूप",
+     "p": "मिल्क टी बस कड़क चाय में दूध और मिठास मिलाने का नाम है, फिर भी यही एक जोड़ी हर देश में एक अलग पेय बन गई। दूध पहले डाला जाए या बाद में, वाष्पित दूध (इवैपोरेटेड मिल्क) हो या ताज़ा, मसाले मिलें या नमक — हर चुनाव प्याले को पूरी तरह बदल देता है। इसका सबसे पुराना रूप मध्य एशिया के खानाबदोशों की नमकीन दूध वाली चाय है, जो ईंट जैसी दबाई हुई चाय को दूध के साथ उबालकर पीते थे; जब चाय कीमती हुआ करती थी, तो यह लगभग एक भोजन की तरह होती थी। आज की मीठी कैफ़े वाली मिल्क टी उसी लंबी कहानी का सबसे नया अध्याय मात्र है। एक नियम हर जगह लागू होता है: चाय इतनी कड़क बननी चाहिए कि दूध के सामने टिक सके।"
+    },
+    {
+     "h": "हांगकांग — सिल्क-स्टॉकिंग चाय और चा चान तेंग",
+     "p": "हांगकांग की मिल्क टी मिश्रण (ब्लेंडिंग) और छानने की कला पर आधारित है। कई तरह की काली चायों को, आमतौर पर सीलोन और असम को, बहुत तेज़ काढ़ा बनाकर लंबे कपड़े की थैली से बार-बार उड़ेला जाता है। बार-बार उड़ेलने से चाय में हवा मिलती है और उसका गाढ़ापन नरम हो जाता है, और चाय के रंग से रँगा कपड़ा स्टॉकिंग जैसा दिखने के कारण इस पेय को 'सिल्क-स्टॉकिंग मिल्क टी' नाम मिला। इसमें ताज़े दूध की जगह बिना मीठा वाष्पित दूध (इवैपोरेटेड मिल्क) इस्तेमाल होता है, और — एक बात जो अक्सर छूट जाती है — मिठास दूध से नहीं, चीनी से आती है; मीठा गाढ़ा दूध (कंडेंस्ड मिल्क) इस्तेमाल करने पर भी हांगकांग के लोग उसे सिर्फ़ गाढ़ापन देने भर डालते हैं और मिठास चीनी से पूरी करते हैं। 1952 में खुले लान फोंग युएन को इस विधि का प्रवर्तक माना जाता है, और युआनयांग — सात भाग मिल्क टी और तीन भाग कॉफ़ी — चा चान तेंग की दूसरी पहचान है। हांगकांग के इन भोजनालयों में यह आज भी सुबह का रोज़ का प्याला है।"
+    },
+    {
+     "h": "ताइवान — बबल टी का जन्म",
+     "p": "1980 के दशक के अंत में ताइवान ने मिल्क टी को बिल्कुल अलग दिशा दी: बर्फ़ वाली चाय को झाग आने तक हिलाकर चबाने वाले टैपिओका मोतियों के साथ परोसा गया — पर्ल मिल्क टी। ताइचुंग का चुन शुई तांग और ताइनान का हैनलिन टी रूम, दोनों इसके आविष्कार का दावा करते हैं, और यह बहस कभी सुलझी नहीं, लेकिन जो भी पहले रहा हो, बबल टी दुनिया भर के कैफ़े मेनू पर छा गई। अपनी मिठास और बर्फ़ का स्तर चुनना, चौड़ी स्ट्रॉ, और लगातार बढ़ती टॉपिंग की सूची ताइवानी मिल्क टी की पहचान बन गई। काली चाय इसका क्लासिक आधार है, हालाँकि जैस्मिन हरी चाय और ऊलोंग वाले संस्करण भी हर जगह मिलते हैं।"
+    },
+    {
+     "h": "भारत — मसाला चाय, मसालों के साथ उबाली हुई",
+     "p": "भारतीय चाय भिगोई नहीं जाती; वह उबाली जाती है। असम CTC जैसी कड़क और सस्ती काली चाय दूध और पानी के साथ एक बर्तन में जाती है, साथ में इलायची, अदरक, दालचीनी और लौंग, और सब कुछ एक साथ तेज़ उबाल पर लाया जाता है। हर घर और हर ठेले का अपना मसाला मिश्रण होता है, और वही मिश्रण उसकी पहचान है। गली के चायवाले दिन भर अपने बर्तन उबालते रहते हैं, छोटे गिलासों या बिना चमक वाले मिट्टी के कुल्हड़ों में चाय परोसते हैं। यह आमतौर पर भरपूर मीठी होती है और इतनी दूधिया कि एक छोटा भोजन गिनी जा सके। औपनिवेशिक युग में लगाई गई चाय संस्कृति भारत के मसालों से मिली और कुछ बिल्कुल नया बन गई।"
+    },
+    {
+     "h": "थाईलैंड और मलेशिया — चा येन और तेह तारिक",
+     "p": "थाईलैंड की चा येन थाई टी मिक्स से बनी तेज़ चाय से शुरू होती है, जिसे मीठे गाढ़े दूध (कंडेंस्ड मिल्क) के साथ मिलाकर बर्फ़ से भरे गिलास में उड़ेला जाता है और ऊपर से वाष्पित दूध की एक परत डालकर पूरा किया जाता है। इसकी नारंगी चमक थाई मिश्रणों से आती है, जिनमें पत्तियों में वेनिला जैसे सुगंधित तत्व मिलाए जाते हैं, और इसकी भरपूर मिठास तीखे खाने के साथ खड़ी होने के लिए बनाई गई है। मलेशिया की तेह तारिक, जिसका शाब्दिक अर्थ है 'खींची हुई चाय', गर्म मिल्क टी को ऊँचाई से दो बर्तनों के बीच बार-बार उड़ेलकर बनाई जाती है, जिससे झाग बनता है और वह पीने योग्य तापमान पर आ जाती है। यह तकनीक भारतीय मुस्लिम विक्रेताओं के मामाक स्टॉलों में विकसित हुई; जितना लंबा खींचा जाए, झाग उतना ही रेशमी होता है। दोनों पेयों के केंद्र में गाढ़े दूध की गहरी मिठास है।"
+    },
+    {
+     "h": "ब्रिटेन और जापान — दूध से मिलने के दो तरीके",
+     "p": "ब्रिटेन में काली चाय में थोड़ा दूध मिलाना आम बात है — और MIF (पहले दूध) तथा TIF (पहले चाय) के बीच का चुनाव 150 से अधिक वर्षों से बहस को हवा देता आया है। रॉयल सोसाइटी ऑफ़ केमिस्ट्री ने एक बार पहले दूध डालने की सलाह दी थी, क्योंकि दूध के प्रोटीन का अधिकांश हिस्सा, केसीन, 75°C से ऊपर विकृत हो जाता है। जापान की रॉयल मिल्क टी ने उल्टा रास्ता अपनाया। यह नाम 1965 में लिप्टन द्वारा पंजीकृत और बेचा गया, और सबसे पहले क्योटो में लिप्टन की साझेदार कंपनी ने इसे परोसा। पानी में भिगोकर दूध मिलाने के बजाय, पत्तियों को सीधे दूध में, या दूध और पानी में, धीमी आँच पर पकाया जाता है, जिससे कहीं अधिक गाढ़ा और मलाईदार प्याला बनता है। नाम के बावजूद, इसका शाही परिवार से कोई लेना-देना नहीं है — यह जापान में जन्मी मिल्क टी है।"
+    },
+    {
+     "h": "नमक और मक्खन — मंगोलिया और तिब्बत",
+     "p": "सारी मिल्क टी मीठी नहीं होती। मंगोलिया की सूते साई ईंट चाय को दूध और पानी के साथ उबालकर, नमक से स्वाद देकर बनाई जाती है, और कभी-कभी भुने अनाज या मक्खन से और समृद्ध की जाती है — ठंडे मैदानों (स्टेपी) में गर्म रखने वाला रोज़ का आहार, मिठाई से ज़्यादा भोजन की तरह पिया जाता है। तिब्बत की मक्खन चाय, पो चा, कड़क चाय को याक के मक्खन और नमक के साथ तब तक मथकर बनाई जाती है जब तक वसा घुल-मिल न जाए; ऊँचाई पर लोग दिन में दर्जनों प्याले पी सकते हैं। दोनों में नमक और गाढ़ी वसा चीनी की जगह लेते हैं — यह याद दिलाता है कि मिल्क टी की शुरुआत किसी मिठाई के रूप में नहीं, बल्कि जीवन-रक्षक आहार के रूप में हुई थी।"
+    },
+    {
+     "h": "घर पर बनाना — तीन विकि रेसिपी",
+     "p": "हांगकांग तरीके के लिए, मिश्रित पत्तियों को सामान्य से लगभग दोगुना तेज़ बनाएं, उन्हें कपड़े या बारीक छलनी से बार-बार छानें, कप में पहले बिना मीठा वाष्पित दूध डालें, ऊपर से गर्म चाय उड़ेलें और चीनी से मीठा करें। दो कप के लिए, 500ml पानी में 12g पत्तियाँ और प्रति कप 60–70ml वाष्पित दूध अच्छा रहता है। रॉयल मिल्क टी विकिपीडिया और नामु विकि में दी गई रेसिपी का अनुसरण करती है: एक छोटे पैन में 80–100ml पानी उबालें, 2–3 मिनट के लिए 4–6g पत्तियाँ डालें, 80–200ml दूध डालें, धीमी आँच पर धीरे-धीरे गरम करें, और दूध उबलने से पहले उतारकर छान लें — चलाते रहें ताकि दूध तले में लगे और जले नहीं। सबसे सरल ब्रिटिश संस्करण में एक टी बैग (3g पत्तियाँ) को 200–300ml उबलते पानी में 3–4 मिनट भिगोया जाता है, फिर दूध और चीनी मिलाई जाती है; ब्रिटेन में अनुपात लगभग नौ भाग चाय और एक भाग दूध रहता है, जबकि कोरियाई स्वाद 1:1 से 4:1 तक जाता है। घर की बनी मिल्क टी को फ्रिज में रखें और उसी दिन पी लें, और यदि कैफ़ीन आपको प्रभावित करता है, तो इसे दिन के शुरुआती घंटों तक ही रखें।"
+    }
+   ],
+   "th": [
+    {
+     "h": "ชานมคืออะไร — คู่เดียว แปรผันไม่รู้จบ",
+     "p": "ชานมก็คือชาเข้มข้นเติมนมและความหวาน แต่การจับคู่เพียงอย่างเดียวนั้นกลับกลายเป็นเครื่องดื่มที่ต่างกันไปในทุกประเทศ ใส่นมก่อนหรือหลัง ใช้นมข้นระเหยหรือนมสด ใส่เครื่องเทศหรือเกลือ แต่ละทางเลือกเปลี่ยนเครื่องดื่มในแก้วไปอย่างสิ้นเชิง รูปแบบที่เก่าแก่ที่สุดคือชานมใส่เกลือของชนเผ่าเร่ร่อนในเอเชียกลาง ผู้คนต้มชาอัดก้อนกับนมและดื่มแทบจะเป็นอาหารหนึ่งมื้อในสมัยที่ชายังเป็นของมีค่า ชานมหวาน ๆ ในคาเฟ่ทุกวันนี้เป็นเพียงบทล่าสุดของเรื่องราวอันยาวนานนั้น กฎข้อเดียวที่ใช้ได้ทุกที่คือ ชาต้องชงให้เข้มพอที่จะสู้นมได้"
+    },
+    {
+     "h": "ฮ่องกง — ชานมถุงน่องไหมและร้านฉ่าชานเท้ง",
+     "p": "ชานมฮ่องกงสร้างขึ้นจากการผสมและการกรอง ชาดำหลายชนิด โดยทั่วไปคือซีลอนและอัสสัม ถูกชงให้เข้มมาก แล้วเทกลับไปกลับมาผ่านถุงผ้ายาว การเทซ้ำ ๆ ทำให้ชาได้อากาศและเนื้อสัมผัสนุ่มลง และเพราะผ้าที่เปื้อนสีชาดูคล้ายถุงน่อง เครื่องดื่มนี้จึงได้ชื่อว่า 'ชานมถุงน่องไหม' ชานี้ใช้นมระเหยไม่หวานแทนนมสด และ — ประเด็นที่มักถูกมองข้าม — ความหวานมาจากน้ำตาล ไม่ใช่จากนม แม้จะใช้นมข้นหวาน คนฮ่องกงก็ใส่เพียงพอให้มีเนื้อสัมผัส และเติมความหวานด้วยน้ำตาล หลานฟองหยวน (Lan Fong Yuen) ซึ่งเปิดในปี 1952 ได้รับการยกย่องว่าเป็นผู้บุกเบิกวิธีนี้ และหยวนยาง (yuanyang) ซึ่งผสมชานมเจ็ดส่วนกับกาแฟสามส่วน ก็เป็นอีกหนึ่งเมนูเอกลักษณ์ของร้านฉ่าชานเท้ง ในร้านอาหารแบบฮ่องกงเหล่านี้ ชานมยังคงเป็นแก้วประจำยามเช้า"
+    },
+    {
+     "h": "ไต้หวัน — กำเนิดชานมไข่มุก",
+     "p": "ในช่วงปลายทศวรรษ 1980 ไต้หวันพาชานมไปในทิศทางที่ต่างออกไปอย่างสิ้นเชิง ชาเย็นที่เขย่าจนเกิดฟอง เสิร์ฟพร้อมไข่มุกมันสำปะหลังเหนียวหนึบ — ชานมไข่มุก ร้านชุน ฉุ่ย ถังในไถจงและร้านฮั่นหลิน ที รูมในไถหนานต่างอ้างว่าตนเป็นผู้คิดค้น และข้อถกเถียงนี้ไม่เคยยุติ แต่ไม่ว่าใครจะเป็นคนแรก ชานมไข่มุกก็แพร่ไปทั่วเมนูคาเฟ่ทั่วโลก การเลือกระดับความหวานและน้ำแข็งได้ คาหลอดกว้าง และท็อปปิ้งที่เพิ่มขึ้นเรื่อย ๆ กลายเป็นเอกลักษณ์ของชานมไต้หวัน ชาดำคือเบสคลาสสิก แม้ว่าแบบชาเขียวมะลิและอู่หลงก็มีอยู่ทั่วไปเช่นกัน"
+    },
+    {
+     "h": "อินเดีย — มาซาลา ชัย ต้มกับเครื่องเทศ",
+     "p": "ชัยของอินเดียไม่ได้ชง แต่ต้ม ชาดำราคาถูกและเข้มข้นอย่างอัสสัม CTC ใส่ลงในหม้อพร้อมนมและน้ำ พร้อมกระวาน ขิง อบเชย และกานพลู แล้วทุกอย่างถูกต้มจนเดือดพล่านไปด้วยกัน ทุกครัวเรือนและทุกแผงลอยมีสูตรผสมเครื่องเทศของตัวเอง และสูตรนั้นคือลายเซ็นของร้าน คนขายชาริมถนนที่เรียกว่าชัยวาลาจะต้มหม้อของตนไว้ทั้งวัน เสิร์ฟในแก้วเล็ก ๆ หรือถ้วยดินเผาไม่เคลือบที่เรียกว่า กุลฮัด โดยทั่วไปจะหวานจัดและมีนมมากพอที่จะนับเป็นอาหารมื้อเล็ก ๆ ได้ วัฒนธรรมชาที่ปลูกไว้ในยุคอาณานิคมได้พบกับเครื่องเทศของอินเดียและกลายเป็นสิ่งใหม่โดยสิ้นเชิง"
+    },
+    {
+     "h": "ไทยและมาเลเซีย — ชาเย็นและเต๊ะตาริก",
+     "p": "ชาเย็นของไทยเริ่มต้นจากชาเข้มที่ชงจากผงชาไทยผสม ผสมกับนมข้นหวาน เทลงบนแก้วที่เต็มไปด้วยน้ำแข็ง และปิดท้ายด้วยการราดนมระเหยไว้ด้านบน สีส้มเรืองรองของมันมาจากชาผสมแบบไทยที่เติมแต่งกลิ่นอย่างวานิลลาลงในใบชา และความหวานเข้มข้นของมันถูกออกแบบมาให้ทานคู่กับอาหารรสเผ็ด ส่วนเต๊ะตาริก (teh tarik) ของมาเลเซีย ซึ่งแปลตรงตัวว่า 'ชาดึง' ทำโดยเทชานมร้อนกลับไปกลับมาระหว่างภาชนะสองใบจากที่สูง ซึ่งทำให้เกิดฟองและลดอุณหภูมิลงจนดื่มได้ เทคนิคนี้เติบโตขึ้นในร้านมามัก (mamak) ที่ดำเนินการโดยพ่อค้าชาวอินเดียมุสลิม ยิ่งดึงนาน ฟองก็ยิ่งเนียน ทั้งสองเครื่องดื่มให้ความหวานเข้มข้นของนมข้นเป็นหัวใจสำคัญ"
+    },
+    {
+     "h": "อังกฤษและญี่ปุ่น — สองวิธีในการเจอกับนม",
+     "p": "ในอังกฤษ มาตรฐานคือการเติมนมเล็กน้อยลงในชาดำ — และการเลือกระหว่าง MIF (ใส่นมก่อน) กับ TIF (ใส่ชาก่อน) ได้จุดประเด็นถกเถียงมานานกว่า 150 ปี ราชสมาคมเคมี (Royal Society of Chemistry) เคยแนะนำให้ใส่นมก่อน เพราะเคซีน (casein) ซึ่งเป็นโปรตีนส่วนใหญ่ของนม จะเสียสภาพเมื่ออุณหภูมิสูงกว่า 75°C ชานมโรยัลของญี่ปุ่นเดินไปในทิศทางตรงกันข้าม ชื่อนี้ถูกจดทะเบียนและจำหน่ายโดยลิปตัน (Lipton) ในปี 1965 และเสิร์ฟครั้งแรกโดยบริษัทพันธมิตรของลิปตันในเกียวโต แทนที่จะแช่ใบชาในน้ำแล้วเติมนม ใบชาจะถูกเคี่ยวโดยตรงในนม หรือนมผสมน้ำ ทำให้ได้ชาที่เข้มข้นและครีมมี่กว่ามาก แม้จะมีชื่อเช่นนั้น มันก็ไม่เกี่ยวข้องกับราชวงศ์เลย — มันคือชานมที่เกิดในญี่ปุ่น"
+    },
+    {
+     "h": "เกลือและเนย — มองโกเลียและทิเบต",
+     "p": "ชานมไม่ได้หวานไปทั้งหมด ซูเตย์ ไซของมองโกเลียคือชาอัดก้อนต้มกับนมและน้ำ ปรุงรสด้วยเกลือ และบางครั้งเพิ่มธัญพืชคั่วหรือเนย — อาหารหลักที่ให้ความอบอุ่นบนทุ่งหญ้าสเตปป์อันหนาวเย็น ดื่มเหมือนอาหารมากกว่าของหวาน ส่วนชาเนยของทิเบต หรือโพ ชา ทำโดยการปั่นชาเข้มข้นกับเนยจามรีและเกลือจนไขมันเข้ากันเป็นเนื้อเดียว บนที่สูง ผู้คนอาจดื่มวันละหลายสิบแก้ว ในทั้งสองอย่าง เกลือและไขมันเข้มข้นเข้ามาแทนที่น้ำตาล เป็นเครื่องเตือนใจว่าชานมเริ่มต้นจากอาหารยังชีพ ไม่ใช่ของอร่อยเล่น"
+    },
+    {
+     "h": "ทำเองที่บ้าน — สามสูตรจากวิกิ",
+     "p": "สำหรับวิธีแบบฮ่องกง ให้ชงใบชาผสมให้เข้มกว่าปกติประมาณสองเท่า กรองกลับไปกลับมาผ่านผ้าหรือตะแกรงละเอียด ใส่นมระเหยไม่หวานลงในถ้วยก่อน เทชาร้อนลงไป และเติมน้ำตาลให้หวาน สำหรับสองถ้วย ใบชา 12g ในน้ำ 500ml กับนมระเหย 60–70ml ต่อถ้วยกำลังดี ชานมโรยัลทำตามสูตรที่อยู่ในวิกิพีเดียและนามูวิกิ: ต้มน้ำ 80–100ml ในหม้อเล็กให้เดือด ใส่ใบชา 4–6g แช่ไว้ 2–3 นาที เทนม 80–200ml ลงไป อุ่นอย่างช้า ๆ ด้วยไฟอ่อน และยกลงมากรองก่อนนมจะเดือด — คนต่อไปเรื่อย ๆ เพื่อไม่ให้นมติดก้นและไหม้ วิธีแบบอังกฤษที่ง่ายที่สุดคือแช่ถุงชาหนึ่งถุง (ใบชา 3g) ในน้ำเดือด 200–300ml นาน 3–4 นาที แล้วเติมนมและน้ำตาล อังกฤษใช้อัตราส่วนประมาณชาเก้าส่วนต่อนมหนึ่งส่วน ขณะที่รสชาติแบบเกาหลีอยู่ระหว่าง 1:1 ถึง 4:1 เก็บชานมที่ทำเองไว้ในตู้เย็นและดื่มให้หมดภายในวันเดียวกัน และหากคาเฟอีนส่งผลต่อคุณ ควรดื่มในช่วงเช้าของวัน"
+    }
+   ],
+   "vi": [
+    {
+     "h": "Trà sữa là gì — một sự kết hợp, vô vàn biến tấu",
+     "p": "Trà sữa đơn giản là trà đậm pha với sữa và vị ngọt, vậy mà sự kết hợp duy nhất ấy lại trở thành một thức uống khác nhau ở mỗi quốc gia. Cho sữa vào trước hay sau, dùng sữa bay hơi hay sữa tươi, thêm gia vị hay muối — mỗi lựa chọn thay đổi hoàn toàn ly trà. Hình thức cổ xưa nhất là trà sữa mặn của những người du mục Trung Á, họ đun trà bánh nén với sữa và uống gần như một bữa ăn khi trà còn quý hiếm. Những ly trà sữa ngọt ở quán cà phê ngày nay chỉ là chương mới nhất của câu chuyện dài ấy. Một quy tắc đúng ở mọi nơi: trà phải pha đủ đậm để đứng vững trước sữa."
+    },
+    {
+     "h": "Hồng Kông — trà tất lụa và cha chaan teng",
+     "p": "Trà sữa Hồng Kông được xây dựng trên việc phối trộn và lọc trà. Nhiều loại trà đen, thường là Ceylon và Assam, được pha thật đặc, rồi rót qua rót lại qua một túi vải dài. Việc rót đi rót lại giúp trà tiếp xúc với không khí và làm mềm kết cấu, và vì tấm vải nhuốm màu trà trông giống chiếc tất, thức uống này được gọi là 'trà sữa tất lụa'. Trà dùng sữa bay hơi không đường thay cho sữa tươi, và — một điểm thường bị bỏ qua — vị ngọt đến từ đường, không phải từ sữa; ngay cả khi dùng sữa đặc có đường, người Hồng Kông cũng chỉ cho đủ để tạo độ sánh và bù vị ngọt bằng đường. Lan Fong Yuen, mở cửa năm 1952, được coi là nơi tiên phong phương pháp này, và yuanyang — bảy phần trà sữa, ba phần cà phê — là đặc sản còn lại của cha chaan teng. Trong các quán ăn của Hồng Kông, đây vẫn là ly trà mặc định mỗi buổi sáng."
+    },
+    {
+     "h": "Đài Loan — sự ra đời của trà sữa trân châu",
+     "p": "Vào cuối những năm 1980, Đài Loan đưa trà sữa đi theo một hướng hoàn toàn khác: trà đá lắc đến sủi bọt và phục vụ cùng trân châu dai — trà sữa trân châu. Chun Shui Tang ở Đài Trung và Hanlin Tea Room ở Đài Nam đều tuyên bố đã phát minh ra nó, và cuộc tranh luận chưa bao giờ ngã ngũ, nhưng dù ai là người đầu tiên, trà sữa trân châu đã chinh phục thực đơn quán cà phê trên toàn thế giới. Việc chọn mức đường và đá, ống hút to, và danh sách topping ngày càng dài đã trở thành bản sắc của trà sữa Đài Loan. Trà đen là nền cổ điển, dù các phiên bản trà xanh hoa nhài và ô long cũng có ở khắp nơi."
+    },
+    {
+     "h": "Ấn Độ — masala chai, đun cùng gia vị",
+     "p": "Chai của Ấn Độ không được ngâm; nó được đun sôi. Trà đen mạnh và rẻ như Assam CTC được cho vào nồi cùng sữa và nước, cùng bạch đậu khấu, gừng, quế và đinh hương, và tất cả được đun sôi sùng sục cùng nhau. Mỗi gia đình và mỗi quầy hàng có hỗn hợp gia vị riêng, và hỗn hợp ấy là dấu ấn của họ. Những người bán chai ven đường giữ nồi của mình sôi cả ngày, phục vụ trong ly nhỏ hoặc cốc đất không tráng men gọi là kulhad. Nó thường được làm ngọt đậm và đủ sữa để tính như một bữa ăn nhỏ. Văn hóa trà được trồng vào thời thuộc địa đã gặp gia vị của Ấn Độ và trở thành một thứ hoàn toàn mới."
+    },
+    {
+     "h": "Thái Lan và Malaysia — cha yen và teh tarik",
+     "p": "Cha yen của Thái Lan bắt đầu bằng trà đậm pha từ hỗn hợp trà Thái, khuấy với sữa đặc có đường, rót lên một ly đầy đá, và hoàn thiện bằng một lớp sữa bay hơi phủ lên trên. Màu cam rực của nó đến từ các hỗn hợp trà Thái có thêm hương liệu như vani vào lá trà, và vị ngọt đậm của nó được tạo ra để sánh cùng món ăn cay. Teh tarik của Malaysia, nghĩa đen là 'trà kéo', được làm bằng cách rót trà sữa nóng qua lại giữa hai vật chứa từ trên cao, tạo bọt và đưa trà về nhiệt độ uống được. Kỹ thuật này phát triển ở các quầy mamak do người Hồi giáo gốc Ấn điều hành; kéo càng dài, bọt càng mịn. Cả hai thức uống đều đặt vị ngọt sâu của sữa đặc làm trung tâm."
+    },
+    {
+     "h": "Anh và Nhật Bản — hai cách gặp sữa",
+     "p": "Ở Anh, chuẩn mực là cho một ít sữa vào trà đen — và lựa chọn giữa MIF (milk in first, cho sữa trước) và TIF (tea in first, cho trà trước) đã châm ngòi tranh luận hơn 150 năm. Hiệp hội Hóa học Hoàng gia (Royal Society of Chemistry) từng khuyên cho sữa trước, vì casein, phần lớn protein của sữa, bị biến tính ở nhiệt độ trên 75°C. Trà sữa hoàng gia của Nhật Bản đi theo con đường ngược lại. Tên gọi này được Lipton đăng ký và bán vào năm 1965, lần đầu được phục vụ bởi công ty đối tác của Lipton ở Kyoto. Thay vì ngâm lá trong nước rồi thêm sữa, lá trà được đun liu riu trực tiếp trong sữa, hoặc sữa và nước, tạo ra một ly trà đậm đà và béo ngậy hơn nhiều. Dù mang tên như vậy, nó chẳng liên quan gì đến hoàng gia — đó là trà sữa sinh ra ở Nhật Bản."
+    },
+    {
+     "h": "Muối và bơ — Mông Cổ và Tây Tạng",
+     "p": "Không phải trà sữa nào cũng ngọt. Süütei tsai của Mông Cổ là trà bánh nén đun với sữa và nước, nêm muối, và đôi khi thêm ngũ cốc rang hoặc bơ — một món ăn chính giữ ấm trên thảo nguyên lạnh, được uống như thức ăn hơn là món tráng miệng. Trà bơ của Tây Tạng, po cha, được làm bằng cách khuấy trà mạnh với bơ yak và muối cho đến khi chất béo nhũ hóa; ở vùng cao, người ta có thể uống hàng chục ly mỗi ngày. Ở cả hai, muối và chất béo đậm thay chỗ cho đường, một lời nhắc rằng trà sữa bắt đầu như lương thực, không phải món ngon."
+    },
+    {
+     "h": "Tự làm tại nhà — ba công thức từ wiki",
+     "p": "Theo cách Hồng Kông, pha lá trà phối trộn đậm gấp khoảng hai lần bình thường, lọc qua lại bằng vải hoặc rây mịn, cho sữa bay hơi không đường vào ly trước, rót trà nóng lên trên và làm ngọt bằng đường. Cho hai ly, 12g lá trà trong 500ml nước với 60–70ml sữa bay hơi mỗi ly là vừa. Trà sữa hoàng gia làm theo công thức đăng trên Wikipedia và Namu Wiki: đun sôi 80–100ml nước trong một chiếc nồi nhỏ, cho 4–6g lá trà trong 2–3 phút, rót vào 80–200ml sữa, đun ấm từ từ trên lửa nhỏ, và nhấc xuống lọc trước khi sữa sôi — khuấy liên tục để sữa không bén đáy và cháy. Phiên bản Anh đơn giản nhất ngâm một túi trà (3g lá) trong 200–300ml nước sôi trong 3–4 phút, rồi thêm sữa và đường; ở Anh tỷ lệ khoảng chín phần trà một phần sữa, trong khi khẩu vị Hàn Quốc dao động từ 1:1 đến 4:1. Giữ trà sữa tự làm trong tủ lạnh và uống trong ngày, và nếu caffeine ảnh hưởng đến bạn, hãy uống vào những giờ sớm trong ngày."
+    }
+   ],
+   "ar": [
+    {
+     "h": "ما هو شاي الحليب — مزيج واحد وتنويعات لا تنتهي",
+     "p": "شاي الحليب هو ببساطة شاي قوي مع الحليب والتحلية، ومع ذلك أصبح هذا المزيج الواحد مشروبًا مختلفًا في كل بلد. سواء دخل الحليب أولًا أو أخيرًا، وسواء كان حليبًا مبخّرًا أو طازجًا، وسواء انضمّت إليه التوابل أو الملح — كل اختيار يغيّر الكوب بالكامل. أقدم أشكاله هو شاي الحليب المملّح لدى بدو آسيا الوسطى، الذين كانوا يغلون شاي القوالب مع الحليب ويشربونه كوجبة تقريبًا حين كان الشاي ثمينًا. أما شايات الحليب الحلوة في مقاهي اليوم فليست سوى الفصل الأحدث من تلك القصة الطويلة. وقاعدة واحدة ثابتة في كل مكان: يجب أن يُخمَّر الشاي قويًا بما يكفي ليصمد أمام الحليب."
+    },
+    {
+     "h": "هونغ كونغ — شاي الجورب الحريري ومطاعم تشا تشان تنغ",
+     "p": "يقوم شاي الحليب في هونغ كونغ على المزج والتصفية. تُنقع عدة أنواع من الشاي الأسود، عادةً سيلان وآسام، بقوة كبيرة، ثم تُسكب ذهابًا وإيابًا عبر كيس قماشي طويل. السكب المتكرر يُدخل الهواء إلى الشاي ويُنعّم قوامه، ولأن القماش الملطّخ بالشاي يشبه الجورب، اكتسب المشروب اسم «شاي الحليب بالجورب الحريري». يستخدم الحليب المبخّر غير المحلّى بدلًا من الحليب الطازج، و— وهي نقطة غالبًا ما تُفوَّت — تأتي الحلاوة من السكر لا من الحليب؛ حتى مع الحليب المكثّف المحلّى، يضيف أهل هونغ كونغ منه ما يكفي فقط لمنح القوام، ويعوّضون الحلاوة بالسكر. يُنسب إلى «لان فونغ يوين» (Lan Fong Yuen)، الذي افتُتح عام 1952، ريادة هذه الطريقة، ويُعدّ «يوانيانغ» (yuanyang) — سبعة أجزاء شاي حليب إلى ثلاثة أجزاء قهوة — التوقيع الآخر لمطاعم تشا تشان تنغ. في مطاعم هونغ كونغ، ما زال هذا هو الكوب الافتراضي للصباح."
+    },
+    {
+     "h": "تايوان — ولادة شاي الفقاعات",
+     "p": "في أواخر ثمانينيات القرن العشرين، أخذت تايوان شاي الحليب في اتجاه مختلف تمامًا: شاي مثلج يُرجّ حتى تتكوّن الرغوة ويُقدَّم مع لآلئ التابيوكا المطاطية — شاي الحليب باللآلئ. يدّعي كلٌّ من تشون شوي تانغ في تايتشونغ وقاعة هانلين للشاي في تاينان أنه اخترعه، ولم يُحسم الجدل أبدًا، لكن أيًّا كان الأول، فقد غزا شاي الفقاعات قوائم المقاهي في أنحاء العالم. وأصبح اختيار مستوى الحلاوة والثلج، والقشة العريضة، وقائمة الإضافات المتزايدة باستمرار، هوية شاي الحليب التايواني. والشاي الأسود هو الأساس الكلاسيكي، وإن كانت نسخ الشاي الأخضر بالياسمين والأولونغ موجودة في كل مكان أيضًا."
+    },
+    {
+     "h": "الهند — تشاي الماسالا، يُغلى مع التوابل",
+     "p": "التشاي الهندي لا يُنقع؛ بل يُغلى. يدخل شاي أسود قوي ورخيص مثل آسام CTC إلى قدر مع الحليب والماء، إلى جانب الهيل والزنجبيل والقرفة والقرنفل، ويُغلى كل شيء معًا غليانًا قويًا. ولكل بيت وكشك خلطة توابل خاصة به، وتلك الخلطة هي بصمته. ويُبقي باعة التشاي في الشوارع قدورهم تغلي طوال اليوم، ويقدّمون الشاي في أكواب صغيرة أو أكواب طينية غير مزجّجة تُسمى كولهاد. وعادةً ما يكون مُحلّى بسخاء وغنيًا بالحليب بما يكفي ليُحسب وجبة صغيرة. لقد التقت ثقافة الشاي المزروعة في الحقبة الاستعمارية بتوابل الهند فأصبحت شيئًا جديدًا تمامًا."
+    },
+    {
+     "h": "تايلاند وماليزيا — تشا ين وتيه طارق",
+     "p": "يبدأ التشا ين التايلاندي بشاي قوي يُنقع من خليط شاي تايلاندي، يُحرَّك مع الحليب المكثّف المحلّى، ويُسكب فوق كوب مليء بالثلج، ويُختتم بطبقة من الحليب المبخّر على الوجه. يأتي توهّجه البرتقالي من الخلطات التايلاندية التي تضيف نكهات مثل الفانيليا إلى الورق، وحلاوته الغنية مصمّمة لتقف إلى جانب الطعام الحار. أما التيه طارق الماليزي، ومعناه حرفيًا «الشاي المسحوب»، فيُصنع بسكب شاي الحليب الساخن ذهابًا وإيابًا بين وعاءين من ارتفاع، ما يبني الرغوة ويُوصله إلى حرارة صالحة للشرب. نشأت هذه التقنية في أكشاك «الماماك» التي يديرها باعة مسلمون هنود؛ وكلما طال السحب ازدادت الرغوة حريرية. يضع المشروبان حلاوة الحليب المكثّف العميقة في المركز."
+    },
+    {
+     "h": "بريطانيا واليابان — طريقتان للقاء الحليب",
+     "p": "في بريطانيا، المعيار هو إضافة القليل من الحليب إلى الشاي الأسود — والاختيار بين MIF (الحليب أولًا) وTIF (الشاي أولًا) ما زال يغذّي الجدل منذ أكثر من 150 عامًا. نصحت الجمعية الملكية للكيمياء (Royal Society of Chemistry) ذات مرة بوضع الحليب أولًا، لأن الكازين (casein)، وهو معظم بروتين الحليب، تتغيّر طبيعته فوق 75°C. أما شاي الحليب الملكي الياباني فسلك الطريق المعاكس. سجّلت شركة ليبتون (Lipton) هذا الاسم وباعته عام 1965، وقدّمته أولًا الشركة الشريكة لليبتون في كيوتو. وبدلًا من نقع الأوراق في الماء ثم إضافة الحليب، تُطهى الأوراق على نار هادئة مباشرة في الحليب، أو الحليب والماء، ما يُنتج كوبًا أغنى وأكثر دسمًا بكثير. ورغم الاسم، لا علاقة له بالملوك — إنه شاي حليب وُلد في اليابان."
+    },
+    {
+     "h": "الملح والزبدة — منغوليا والتبت",
+     "p": "ليست كل شايات الحليب حلوة. فالسُّوتي تساي المنغولي هو شاي قوالب يُغلى مع الحليب والماء، ويُتبَّل بالملح، ويُغنى أحيانًا بالحبوب المحمّصة أو الزبدة — غذاء أساسي دافئ في السهوب الباردة، يُشرب كطعام أكثر منه حلوى. أما شاي الزبدة التبتي، بو تشا، فيُصنع بخفق الشاي القوي مع زبدة الياك والملح حتى تستحلب الدهون؛ وعلى المرتفعات العالية قد يشرب الناس عشرات الأكواب يوميًا. وفي كليهما، يحلّ الملح والدهن الغني محل السكر، تذكيرًا بأن شاي الحليب بدأ قوتًا لا متعة."
+    },
+    {
+     "h": "صنعه في المنزل — ثلاث وصفات من الويكي",
+     "p": "للطريقة الهونغ كونغية، انقع أوراق الشاي الممزوجة بقوة تعادل ضعف المعتاد تقريبًا، وصفِّها ذهابًا وإيابًا عبر قماش أو مصفاة دقيقة، وضع الحليب المبخّر غير المحلّى في الكوب أولًا، واسكب الشاي الساخن فوقه، وحلِّ بالسكر. لكوبين، تعمل 12g من الأوراق في 500ml من الماء مع 60–70ml من الحليب المبخّر لكل كوب بشكل جيد. يتبع شاي الحليب الملكي الوصفة المنشورة في ويكيبيديا ونامو ويكي: اغلِ 80–100ml من الماء في قدر صغير، وأضف 4–6g من الأوراق لمدة 2–3 دقائق، واسكب 80–200ml من الحليب، وسخّنه ببطء على نار هادئة، وارفعه وصفِّه قبل أن يغلي الحليب — وحرّك باستمرار حتى لا يلتصق الحليب ويحترق. أبسط نسخة بريطانية تنقع كيس شاي واحدًا (3g من الأوراق) في 200–300ml من الماء المغلي لمدة 3–4 دقائق، ثم تضيف الحليب والسكر؛ تسير بريطانيا على نحو تسعة أجزاء شاي إلى جزء واحد من الحليب، بينما تتراوح الأذواق الكورية من 1:1 إلى 4:1. احفظ شاي الحليب المنزلي في الثلاجة واشربه في اليوم نفسه، وإذا كان الكافيين يزعجك، فاجعله في ساعات اليوم المبكرة."
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa itu teh susu — satu perpaduan, variasi tanpa akhir",
+     "p": "Teh susu pada dasarnya adalah teh pekat dengan susu dan pemanis, tetapi perpaduan yang satu itu menjadi minuman yang berbeda di setiap negara. Entah susu dituang lebih dulu atau belakangan, entah memakai susu evaporasi atau susu segar, entah ditambah rempah atau garam — setiap pilihan mengubah isi cangkirnya sama sekali. Bentuk tertuanya adalah teh susu asin para pengembara Asia Tengah, yang merebus teh bata bersama susu dan meminumnya hampir seperti makanan ketika teh masih sangat berharga. Teh susu kafe yang manis seperti sekarang hanyalah bab terbaru dari kisah panjang itu. Satu aturan berlaku di mana-mana: tehnya harus diseduh cukup pekat agar tidak kalah oleh susu."
+    },
+    {
+     "h": "Hong Kong — teh stocking sutra dan cha chaan teng",
+     "p": "Teh susu Hong Kong bertumpu pada pencampuran dan penyaringan. Beberapa jenis teh hitam, biasanya Ceylon dan Assam, diseduh sangat pekat, lalu dituang bolak-balik melalui kantong kain panjang. Penuangan berulang ini memberi udara pada teh dan melembutkan teksturnya, dan karena kain yang ternoda teh itu menyerupai stocking, minuman ini dijuluki 'teh susu stocking sutra'. Minuman ini menggunakan susu evaporasi tanpa gula, bukan susu segar, dan — hal yang sering terlewatkan — rasa manisnya berasal dari gula, bukan dari susu; bahkan ketika memakai susu kental manis, orang Hong Kong hanya menambahkan secukupnya untuk memberi kekentalan dan melengkapi rasa manis dengan gula. Lan Fong Yuen, yang dibuka pada 1952, diakui sebagai pelopor metode ini, dan yuanyang, tujuh bagian teh susu berbanding tiga bagian kopi, adalah sajian khas cha chaan teng lainnya. Di kedai-kedai makan Hong Kong, ini tetap menjadi cangkir standar di pagi hari."
+    },
+    {
+     "h": "Taiwan — lahirnya bubble tea",
+     "p": "Pada akhir 1980-an, Taiwan membawa teh susu ke arah yang sama sekali berbeda: teh es yang dikocok hingga berbusa dan disajikan dengan mutiara tapioka kenyal — teh susu mutiara. Chun Shui Tang di Taichung dan Hanlin Tea Room di Tainan sama-sama mengklaim sebagai penemunya, dan perdebatan itu tak pernah selesai, tetapi siapa pun yang pertama, bubble tea kemudian menguasai menu kafe di seluruh dunia. Pilihan tingkat manis dan es, sedotan lebar, dan daftar topping yang terus bertambah menjadi identitas teh susu Taiwan. Teh hitam adalah bahan dasar klasiknya, meski versi teh hijau melati dan oolong juga ada di mana-mana."
+    },
+    {
+     "h": "India — masala chai, direbus bersama rempah",
+     "p": "Chai India tidak diseduh; ia direbus. Teh hitam yang kuat dan murah seperti Assam CTC dimasukkan ke dalam panci bersama susu dan air, ditambah kapulaga, jahe, kayu manis, dan cengkeh, lalu semuanya dididihkan bersama-sama. Setiap rumah dan warung punya campuran rempahnya sendiri, dan campuran itulah ciri khasnya. Para penjual chai di jalanan, chaiwala, menyalakan panci mereka sepanjang hari dan menyajikan chai dalam gelas kecil atau cangkir tanah liat tanpa glasir bernama kulhad. Chai biasanya diberi banyak gula dan cukup banyak susu hingga bisa dianggap makanan ringan. Budaya teh yang ditanam pada era kolonial bertemu rempah-rempah India dan menjadi sesuatu yang benar-benar baru."
+    },
+    {
+     "h": "Thailand dan Malaysia — cha yen dan teh tarik",
+     "p": "Cha yen Thailand dimulai dengan teh pekat yang diseduh dari campuran teh Thai, diaduk dengan susu kental manis, dituangkan ke atas segelas penuh es, dan diakhiri dengan lapisan susu evaporasi yang mengapung di atasnya. Warna jingganya berasal dari campuran teh Thai yang menambahkan perisa seperti vanila ke daun teh, dan rasa manisnya yang kaya dibuat untuk mendampingi makanan pedas. Teh tarik Malaysia, yang secara harfiah berarti 'teh yang ditarik', dibuat dengan menuangkan teh susu panas bolak-balik di antara dua wadah dari ketinggian, yang membentuk buih dan menurunkannya ke suhu minum. Teknik ini berkembang di warung mamak yang dijalankan oleh pedagang Muslim India; semakin lama ditarik, semakin lembut buihnya. Kedua minuman ini menempatkan rasa manis susu kental yang pekat sebagai pusatnya."
+    },
+    {
+     "h": "Inggris dan Jepang — dua cara bertemu susu",
+     "p": "Di Inggris, standarnya adalah sedikit susu yang ditambahkan ke teh hitam — dan pilihan antara MIF (milk in first, susu lebih dulu) dan TIF (tea in first, teh lebih dulu) telah memicu perdebatan selama lebih dari 150 tahun. Royal Society of Chemistry pernah menyarankan susu lebih dulu, karena kasein, sebagian besar protein susu, terdenaturasi di atas 75°C. Teh susu royal Jepang menempuh jalan sebaliknya. Namanya didaftarkan dan dijual oleh Lipton pada 1965, pertama kali disajikan oleh perusahaan mitra Lipton di Kyoto. Alih-alih menyeduh daun dalam air lalu menambahkan susu, daunnya direbus perlahan langsung dalam susu, atau susu dan air, menghasilkan cangkir yang jauh lebih kaya dan lembut. Terlepas dari namanya, minuman ini tidak ada hubungannya dengan keluarga kerajaan — ini adalah teh susu yang lahir di Jepang."
+    },
+    {
+     "h": "Garam dan mentega — Mongolia dan Tibet",
+     "p": "Tidak semua teh susu itu manis. Süütei tsai dari Mongolia adalah teh bata yang direbus dengan susu dan air, dibumbui garam, dan kadang diperkaya dengan biji-bijian sangrai atau mentega — makanan pokok yang menghangatkan di stepa yang dingin, diminum lebih sebagai makanan daripada hidangan penutup. Teh mentega Tibet, po cha, dibuat dengan mengocok teh pekat bersama mentega yak dan garam hingga lemaknya teremulsi; di dataran tinggi, orang bisa meminumnya puluhan cangkir sehari. Pada keduanya, garam dan lemak yang kaya menggantikan gula — pengingat bahwa teh susu bermula sebagai sumber tenaga, bukan camilan."
+    },
+    {
+     "h": "Membuatnya di rumah — tiga resep wiki",
+     "p": "Untuk cara Hong Kong, seduh daun teh campuran sekitar dua kali lebih pekat dari biasanya, saring bolak-balik melalui kain atau saringan halus, masukkan susu evaporasi tanpa gula ke dalam cangkir terlebih dahulu, tuangkan teh panas ke atasnya, dan maniskan dengan gula. Untuk dua cangkir, 12g daun dalam 500ml air dengan 60–70ml susu evaporasi per cangkir adalah takaran yang pas. Teh susu royal mengikuti resep yang dimuat di Wikipedia dan Namu Wiki: didihkan 80–100ml air dalam panci kecil, tambahkan 4–6g daun selama 2–3 menit, tuangkan 80–200ml susu, hangatkan perlahan dengan api kecil, lalu angkat dan saring sebelum susu mendidih — terus aduk agar susu tidak lengket dan gosong. Versi Inggris yang paling sederhana menyeduh satu kantong teh (3g daun) dalam 200–300ml air mendidih selama 3–4 menit, lalu menambahkan susu dan gula; Inggris memakai perbandingan sekitar sembilan bagian teh berbanding satu bagian susu, sedangkan selera Korea berkisar dari 1:1 hingga 4:1. Simpan teh susu buatan sendiri di lemari es dan habiskan pada hari yang sama, dan jika kafein mengganggu Anda, batasi pada jam-jam awal hari."
+    }
+   ],
+   "tur": [
+    {
+     "h": "Sütlü çay nedir — tek bir buluşma, sonsuz çeşit",
+     "p": "Sütlü çay, en basit hâliyle süt ve tatlılık katılmış koyu bir çaydır; ama bu tek buluşma her ülkede bambaşka bir içeceğe dönüştü. Sütün önce mi sonra mı konduğu, buharlaştırılmış süt mü taze süt mü kullanıldığı, baharat mı tuz mu eklendiği — her seçim bardağı tamamen değiştirir. En eski biçimi, Orta Asya göçebelerinin tuzlu sütlü çayıdır; çayın çok değerli olduğu zamanlarda tuğla çayı sütle kaynatır, neredeyse bir öğün gibi içerlerdi. Bugünün tatlı kafe sütlü çayları, o uzun hikâyenin yalnızca en yeni bölümüdür. Her yerde geçerli tek bir kural vardır: çay, süte yenilmeyecek kadar koyu demlenmelidir."
+    },
+    {
+     "h": "Hong Kong — ipek çorap çayı ve cha chaan teng",
+     "p": "Hong Kong sütlü çayı, harmanlamaya ve süzmeye dayanır. Genellikle Seylan ve Assam olmak üzere birkaç siyah çay çok koyu demlenir, ardından uzun bir bez torbanın içinden ileri geri dökülür. Bu tekrarlanan dökme işlemi çayı havalandırır ve dokusunu yumuşatır; çay lekesi tutmuş bez bir çoraba benzediği için içecek 'ipek çorap sütlü çayı' adını almıştır. Taze süt yerine şekersiz yoğunlaştırılmış (buharlaştırılmış) süt kullanılır ve — sıkça gözden kaçan bir nokta — tatlılık sütten değil şekerden gelir; tatlandırılmış yoğun süt kullanıldığında bile Hong Konglular onu yalnızca gövde vermesi için katar ve tatlılığı şekerle tamamlar. 1952'de açılan Lan Fong Yuen, bu yöntemin öncüsü sayılır; yedi ölçü sütlü çaya üç ölçü kahve karıştırılan yuanyang ise cha chaan teng'in diğer imzasıdır. Hong Kong lokantalarında bu, hâlâ sabahın varsayılan fincanıdır."
+    },
+    {
+     "h": "Tayvan — bubble tea'nin doğuşu",
+     "p": "1980'lerin sonunda Tayvan, sütlü çayı bambaşka bir yöne taşıdı: köpürene kadar çalkalanmış buzlu çay, çiğnenebilir tapyoka incileriyle servis edildi — inci sütlü çay. Taichung'daki Chun Shui Tang ile Tainan'daki Hanlin Tea Room, ikisi de kendilerinin icat ettiğini iddia eder ve bu tartışma hiç sonuca bağlanmamıştır; ama ilk kim olursa olsun bubble tea, dünya çapında kafe menülerini ele geçirdi. Tatlılık ve buz seviyesini seçebilmek, geniş pipet ve giderek uzayan ek malzeme listesi, Tayvan sütlü çayının kimliği hâline geldi. Klasik baz siyah çaydır, ancak yaseminli yeşil çay ve oolong çeşitleri de her yerdedir."
+    },
+    {
+     "h": "Hindistan — baharatlarla kaynatılan masala chai",
+     "p": "Hint chai'si demlenmez; kaynatılır. Assam CTC gibi güçlü ve ucuz siyah çay, süt ve suyla birlikte bir tencereye girer; kakule, zencefil, tarçın ve karanfil de eklenir ve hepsi birlikte harlı ateşte kaynatılır. Her evin ve tezgâhın kendi baharat karışımı vardır ve o karışım onun imzasıdır. Sokaktaki chaiwala'lar tencerelerini gün boyu kaynatır, küçük bardaklarda ya da kulhad denilen sırsız toprak kaplarda servis eder. Genellikle bol şekerlidir ve küçük bir öğün sayılacak kadar sütlüdür. Sömürge döneminde ekilen çay kültürü, Hindistan'ın baharatlarıyla buluşup tamamen yeni bir şeye dönüştü."
+    },
+    {
+     "h": "Tayland ve Malezya — cha yen ve teh tarik",
+     "p": "Tayland'ın cha yen'i, Tay çayı karışımından demlenen koyu çayla başlar; tatlandırılmış yoğun sütle karıştırılır, buzla dolu bir bardağa dökülür ve üzerinde yüzen bir kat buharlaştırılmış sütle tamamlanır. Turuncu parıltısı, yaprağa vanilya gibi aromalar ekleyen Tay harmanlarından gelir ve yoğun tatlılığı baharatlı yemeklerin yanında durmak için tasarlanmıştır. Malezya'nın teh tarik'i, kelime anlamıyla 'çekilmiş çay', sıcak sütlü çayın iki kap arasında yüksekten ileri geri dökülmesiyle yapılır; bu işlem köpük oluşturur ve çayı içme sıcaklığına getirir. Teknik, Hint Müslüman satıcıların işlettiği mamak tezgâhlarında gelişti; çekme ne kadar uzun sürerse köpük o kadar ipeksi olur. Her iki içecek de yoğun sütün derin tatlılığını merkeze koyar."
+    },
+    {
+     "h": "Britanya ve Japonya — sütle buluşmanın iki yolu",
+     "p": "Britanya'da standart, siyah çaya biraz süt eklemektir — ve MIF (milk in first, önce süt) ile TIF (tea in first, önce çay) arasındaki tercih 150 yılı aşkın süredir tartışma yaratır. Royal Society of Chemistry bir zamanlar önce sütü önerdi, çünkü sütün proteininin büyük bölümünü oluşturan kazein 75°C'nin üzerinde denatüre olur. Japonya'nın royal sütlü çayı ise tam tersi yolu seçti. Adı 1965'te Lipton tarafından tescil edilip satışa sunuldu ve ilk kez Lipton'ın Kyoto'daki ortak şirketi tarafından servis edildi. Yapraklar suda demlenip sonra süt eklemek yerine, doğrudan sütte ya da süt ve suda hafifçe kaynatılır; böylece çok daha zengin ve kremamsı bir fincan elde edilir. Adına rağmen kraliyetle hiçbir ilgisi yoktur — Japonya'da doğmuş bir sütlü çaydır."
+    },
+    {
+     "h": "Tuz ve tereyağı — Moğolistan ve Tibet",
+     "p": "Her sütlü çay tatlı değildir. Moğolistan'ın süütei tsai'si, süt ve suyla kaynatılan, tuzla tatlandırılan, bazen kavrulmuş tahıl ya da tereyağıyla zenginleştirilen bir tuğla çayıdır — soğuk bozkırda ısıtan bir temel gıda, tatlıdan çok yemek gibi içilir. Tibet'in tereyağlı çayı po cha, koyu çayın yak tereyağı ve tuzla, yağ emülsiyon hâline gelene kadar çırpılmasıyla yapılır; yüksek rakımda insanlar günde onlarca bardak içebilir. İkisinde de tuz ve zengin yağ, şekerin yerini alır; bu, sütlü çayın bir ikram olarak değil, besin olarak başladığını hatırlatır."
+    },
+    {
+     "h": "Evde yapmak — üç wiki tarifi",
+     "p": "Hong Kong usulü için harmanlanmış yaprakları her zamankinden yaklaşık iki kat koyu demleyin, bezden ya da ince bir süzgeçten ileri geri süzün, şekersiz yoğunlaştırılmış sütü önce fincana koyun, sıcak çayı üzerine dökün ve şekerle tatlandırın. İki fincan için 500ml suda 12g yaprak ve fincan başına 60–70ml yoğunlaştırılmış süt iyi sonuç verir. Royal sütlü çay, Wikipedia ve Namu Wiki'de yer alan tarifi izler: küçük bir tencerede 80–100ml suyu kaynatın, 4–6g yaprağı 2–3 dakika ekleyin, 80–200ml sütü dökün, kısık ateşte yavaşça ısıtın ve süt kaynamadan ocaktan alıp süzün — sütün tutmaması ve yanmaması için sürekli karıştırın. En basit Britanya usulünde bir çay poşeti (3g yaprak) 200–300ml kaynar suda 3–4 dakika demlenir, ardından süt ve şeker eklenir; Britanya'da oran yaklaşık dokuz ölçü çaya bir ölçü sütken, Kore damak tadı 1:1 ile 4:1 arasında değişir. Ev yapımı sütlü çayı buzdolabında saklayıp aynı gün için ve kafein sizi rahatsız ediyorsa günün erken saatleriyle sınırlı tutun."
+    }
+   ],
+   "es": [
+    {
+     "h": "Qué es el té con leche: una combinación, infinitas variaciones",
+     "p": "El té con leche es, en esencia, un té fuerte con leche y un toque dulce, pero esa única combinación se convirtió en una bebida distinta en cada país. Si la leche va primero o al final, si es leche evaporada o fresca, si se suman especias o sal: cada elección cambia por completo la taza. La forma más antigua es el té con leche salado de los nómadas de Asia Central, que hervían el té en ladrillo con leche y lo bebían casi como una comida cuando el té era un bien precioso. Los dulces tés con leche de cafetería de hoy son solo el capítulo más reciente de esa larga historia. Una regla se mantiene en todas partes: el té debe prepararse lo bastante fuerte para imponerse a la leche."
+    },
+    {
+     "h": "Hong Kong — el té de media de seda y el cha chaan teng",
+     "p": "El té con leche de Hong Kong se basa en mezclar y colar. Varios tés negros, normalmente de Ceilán y Assam, se infusionan muy fuertes y luego se vierten de un lado a otro a través de una larga bolsa de tela. El vertido repetido airea el té y suaviza su textura, y como la tela teñida de té se parece a una media, la bebida se ganó el nombre de «té con leche de media de seda». Utiliza leche evaporada sin azúcar en lugar de leche fresca y —un detalle que a menudo se pasa por alto— el dulzor procede del azúcar, no de la leche; incluso con leche condensada azucarada, los hongkoneses añaden solo la necesaria para dar cuerpo y completan el dulzor con azúcar. Lan Fong Yuen, abierto en 1952, es considerado el pionero del método, y el yuanyang, siete partes de té con leche por tres de café, es la otra especialidad del cha chaan teng. En los comedores de Hong Kong, esta sigue siendo la taza por defecto de la mañana."
+    },
+    {
+     "h": "Taiwán: el nacimiento del bubble tea",
+     "p": "A finales de los años ochenta, Taiwán llevó el té con leche en una dirección completamente distinta: té helado agitado hasta formar espuma y servido con perlas de tapioca masticables: el té con leche de perlas. Chun Shui Tang, en Taichung, y Hanlin Tea Room, en Tainan, reclaman ambos haberlo inventado, y la discusión nunca se ha resuelto; pero fuera quien fuera el primero, el bubble tea acabó colonizando las cartas de cafeterías de todo el mundo. Elegir el nivel de dulzor y de hielo, la pajita ancha y una lista de toppings en constante crecimiento se convirtieron en la identidad del té con leche taiwanés. El té negro es la base clásica, aunque las versiones con té verde de jazmín y oolong también están por todas partes."
+    },
+    {
+     "h": "India: masala chai, hervido con especias",
+     "p": "El chai indio no se infusiona: se hierve. Un té negro fuerte y barato, como el Assam CTC, va a una olla con leche y agua, junto con cardamomo, jengibre, canela y clavo, y todo se lleva a ebullición conjuntamente. Cada hogar y cada puesto tiene su propia mezcla de especias, y esa mezcla es su firma. Los chaiwala callejeros mantienen sus ollas en marcha todo el día y sirven vasos pequeños o tazas de barro sin esmaltar llamadas kulhad. Suele ser generosamente dulce y lo bastante lechoso como para contar como una pequeña comida. La cultura del té plantada en la época colonial se encontró con las especias de la India y se convirtió en algo completamente nuevo."
+    },
+    {
+     "h": "Tailandia y Malasia — cha yen y teh tarik",
+     "p": "El cha yen de Tailandia comienza con un té fuerte infusionado a partir de una mezcla de té tailandés, revuelto con leche condensada azucarada, vertido sobre un vaso lleno de hielo y coronado con una capa flotante de leche evaporada. Su brillo anaranjado procede de las mezclas tailandesas que añaden aromatizantes como la vainilla a la hoja, y su rico dulzor está pensado para acompañar la comida picante. El teh tarik de Malasia, literalmente «té tirado», se prepara vertiendo el té con leche caliente de un recipiente a otro desde cierta altura, lo que crea espuma y lo lleva a la temperatura de consumo. La técnica creció en los puestos mamak regentados por vendedores musulmanes indios; cuanto más largo es el tirado, más sedosa es la espuma. Ambas bebidas ponen en el centro el dulzor profundo de la leche condensada."
+    },
+    {
+     "h": "Gran Bretaña y Japón — dos maneras de encontrarse con la leche",
+     "p": "En Gran Bretaña, lo habitual es añadir un poco de leche al té negro, y la elección entre MIF (milk in first, la leche primero) y TIF (tea in first, el té primero) ha alimentado el debate durante más de 150 años. La Royal Society of Chemistry aconsejó en su día poner la leche primero, porque la caseína, la mayor parte de la proteína de la leche, se desnaturaliza por encima de 75 °C. El té con leche royal de Japón tomó el camino opuesto. El nombre fue registrado y comercializado por Lipton en 1965, servido por primera vez por la empresa socia de Lipton en Kioto. En lugar de infusionar las hojas en agua y añadir la leche, las hojas se cuecen a fuego lento directamente en leche, o en leche y agua, lo que produce una taza mucho más rica y cremosa. A pesar del nombre, no tiene nada que ver con la realeza: es un té con leche nacido en Japón."
+    },
+    {
+     "h": "Sal y mantequilla: Mongolia y el Tíbet",
+     "p": "No todo té con leche es dulce. El süütei tsai de Mongolia es té en ladrillo hervido con leche y agua, sazonado con sal y a veces enriquecido con grano tostado o mantequilla: un alimento básico que calienta en la fría estepa y se bebe más como comida que como postre. El té de mantequilla del Tíbet, po cha, se prepara batiendo té fuerte con mantequilla de yak y sal hasta que la grasa se emulsiona; a gran altitud, la gente puede beber docenas de tazas al día. En ambos, la sal y la grasa abundante ocupan el lugar del azúcar, un recordatorio de que el té con leche nació como sustento, no como un capricho."
+    },
+    {
+     "h": "Prepararlo en casa — tres recetas de wiki",
+     "p": "Para el estilo de Hong Kong, infusiona las hojas mezcladas aproximadamente el doble de fuertes de lo habitual, cuélalas de un lado a otro a través de una tela o un colador fino, pon primero la leche evaporada sin azúcar en la taza, vierte el té caliente encima y endulza con azúcar. Para dos tazas, funcionan bien 12 g de hojas en 500 ml de agua con 60–70 ml de leche evaporada por taza. El té con leche royal sigue la receta recogida en Wikipedia y Namu Wiki: lleva 80–100 ml de agua a ebullición en un cazo pequeño, añade 4–6 g de hojas durante 2–3 minutos, vierte 80–200 ml de leche, caliéntala lentamente a fuego bajo y retírala y cuélala antes de que la leche hierva; remueve sin parar para que la leche no se pegue ni se queme. La versión británica más sencilla infusiona una bolsita de té (3 g de hojas) en 200–300 ml de agua hirviendo durante 3–4 minutos y luego añade leche y azúcar; Gran Bretaña usa unas nueve partes de té por una de leche, mientras que el gusto coreano va de 1:1 a 4:1. Guarda el té con leche casero en el frigorífico y bébelo el mismo día, y si la cafeína te afecta, limítalo a las primeras horas."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce qu'est le thé au lait — un seul mariage, des variations sans fin",
+     "p": "Le thé au lait n'est, au fond, qu'un thé corsé additionné de lait et d'une touche sucrée ; pourtant, ce seul mariage est devenu une boisson différente dans chaque pays. Le lait versé avant ou après, le choix entre lait concentré non sucré et lait frais, l'ajout d'épices ou de sel : chaque décision transforme complètement la tasse. La forme la plus ancienne est le thé au lait salé des nomades d'Asie centrale, qui faisaient bouillir le thé en brique avec du lait et le buvaient presque comme un repas, à une époque où le thé était précieux. Les thés au lait sucrés des cafés d'aujourd'hui ne sont que le dernier chapitre de cette longue histoire. Une règle vaut partout : le thé doit être infusé assez fort pour tenir tête au lait."
+    },
+    {
+     "h": "Hong Kong — le thé aux bas de soie et le cha chaan teng",
+     "p": "Le thé au lait de Hong Kong repose sur l'assemblage et le filtrage. Plusieurs thés noirs, généralement de Ceylan et d'Assam, sont infusés très forts, puis versés d'avant en arrière à travers un long sac de tissu. Ce va-et-vient aère le thé et adoucit sa texture, et comme le tissu teinté de thé ressemble à un bas, la boisson a gagné le nom de « thé au lait aux bas de soie ». Il utilise du lait évaporé non sucré plutôt que du lait frais et — point souvent négligé — le sucre vient du sucre, pas du lait ; même avec du lait concentré sucré, les Hongkongais n'en ajoutent que juste assez pour donner du corps et complètent la douceur avec du sucre. Lan Fong Yuen, ouvert en 1952, est considéré comme le pionnier de la méthode, et le yuanyang, sept parts de thé au lait pour trois parts de café, est l'autre spécialité du cha chaan teng. Dans les cantines de Hong Kong, c'est toujours la tasse par défaut du matin."
+    },
+    {
+     "h": "Taïwan — la naissance du bubble tea",
+     "p": "À la fin des années 1980, Taïwan a emmené le thé au lait dans une direction complètement différente : un thé glacé secoué jusqu'à mousser, servi avec des perles de tapioca moelleuses — le thé au lait aux perles. Chun Shui Tang, à Taichung, et Hanlin Tea Room, à Tainan, revendiquent tous deux l'invention, et le débat n'a jamais été tranché ; mais quel que soit le premier, le bubble tea a fini par coloniser les cartes des cafés du monde entier. Choisir son niveau de sucre et de glace, la paille large et une liste de garnitures sans cesse croissante sont devenus l'identité du thé au lait taïwanais. Le thé noir est la base classique, même si les versions au thé vert au jasmin et à l'oolong sont également partout."
+    },
+    {
+     "h": "Inde — le masala chai, bouilli avec des épices",
+     "p": "Le chai indien ne s'infuse pas ; il se bout. Un thé noir fort et bon marché, comme l'Assam CTC, part dans une casserole avec du lait et de l'eau, accompagné de cardamome, de gingembre, de cannelle et de clous de girofle, et le tout est porté ensemble à gros bouillons. Chaque foyer et chaque échoppe a son propre mélange d'épices, et ce mélange est sa signature. Les chaiwala des rues gardent leurs casseroles en marche toute la journée et servent de petits verres ou des gobelets d'argile non émaillée appelés kulhad. Il est en général généreusement sucré et assez lacté pour compter comme un petit repas. La culture du thé plantée à l'époque coloniale a rencontré les épices de l'Inde et est devenue quelque chose d'entièrement nouveau."
+    },
+    {
+     "h": "Thaïlande et Malaisie — cha yen et teh tarik",
+     "p": "Le cha yen thaïlandais commence par un thé fort infusé à partir d'un mélange de thé thaï, remué avec du lait concentré sucré, versé sur un verre plein de glace et terminé par une couche flottante de lait évaporé. Sa lueur orangée vient des mélanges thaïlandais qui ajoutent des arômes comme la vanille à la feuille, et sa douceur riche est faite pour tenir tête aux plats épicés. Le teh tarik malaisien, littéralement « thé tiré », se prépare en versant le thé au lait chaud d'un récipient à l'autre en hauteur, ce qui crée de la mousse et l'amène à température de dégustation. La technique s'est développée dans les échoppes mamak tenues par des vendeurs musulmans indiens ; plus le tirage est long, plus la mousse est soyeuse. Les deux boissons placent au centre la douceur profonde du lait concentré."
+    },
+    {
+     "h": "Grande-Bretagne et Japon — deux façons de rencontrer le lait",
+     "p": "En Grande-Bretagne, la norme est un peu de lait ajouté au thé noir — et le choix entre MIF (milk in first, le lait d'abord) et TIF (tea in first, le thé d'abord) alimente le débat depuis plus de 150 ans. La Royal Society of Chemistry a un jour conseillé le lait d'abord, car la caséine, l'essentiel des protéines du lait, se dénature au-dessus de 75 °C. Le thé au lait royal du Japon a pris le chemin inverse. Le nom a été déposé et commercialisé par Lipton en 1965, servi pour la première fois par la société partenaire de Lipton à Kyoto. Au lieu d'infuser les feuilles dans l'eau puis d'ajouter le lait, les feuilles mijotent directement dans le lait, ou dans le lait et l'eau, ce qui donne une tasse bien plus riche et crémeuse. Malgré son nom, il n'a rien à voir avec la royauté — c'est un thé au lait né au Japon."
+    },
+    {
+     "h": "Sel et beurre — la Mongolie et le Tibet",
+     "p": "Tous les thés au lait ne sont pas sucrés. Le süütei tsai de Mongolie est un thé en brique bouilli avec du lait et de l'eau, assaisonné de sel et parfois enrichi de grains grillés ou de beurre — un aliment de base réchauffant dans la steppe froide, bu davantage comme un repas que comme un dessert. Le thé au beurre du Tibet, le po cha, se prépare en barattant un thé fort avec du beurre de yak et du sel jusqu'à ce que la matière grasse s'émulsionne ; en haute altitude, on peut en boire des dizaines de tasses par jour. Dans les deux cas, le sel et la matière grasse riche prennent la place du sucre — un rappel que le thé au lait a commencé comme une nourriture, et non comme une friandise."
+    },
+    {
+     "h": "Le préparer à la maison — trois recettes wiki",
+     "p": "Pour la méthode de Hong Kong, infusez des feuilles mélangées environ deux fois plus fortes que d'habitude, filtrez-les d'avant en arrière à travers un tissu ou une passoire fine, mettez d'abord le lait évaporé non sucré dans la tasse, versez le thé chaud par-dessus et sucrez. Pour deux tasses, 12 g de feuilles dans 500 ml d'eau avec 60–70 ml de lait évaporé par tasse conviennent bien. Le thé au lait royal suit la recette figurant dans Wikipédia et Namu Wiki : portez 80–100 ml d'eau à ébullition dans une petite casserole, ajoutez 4–6 g de feuilles pendant 2–3 minutes, versez 80–200 ml de lait, faites chauffer lentement à feu doux, puis retirez du feu et filtrez avant que le lait ne bouille — remuez sans cesse pour que le lait n'attache pas et ne brûle pas. La version britannique la plus simple infuse un sachet de thé (3 g de feuilles) dans 200–300 ml d'eau bouillante pendant 3–4 minutes, puis ajoute le lait et le sucre ; la Grande-Bretagne tourne autour de neuf parts de thé pour une part de lait, tandis que le goût coréen va de 1:1 à 4:1. Conservez le thé au lait maison au réfrigérateur et buvez-le le jour même, et si la caféine vous gêne, limitez-le aux premières heures de la journée."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Apa itu teh susu — satu gabungan, variasi tanpa penghujung",
+     "p": "Teh susu sebenarnya hanyalah teh pekat yang ditambah susu dan kemanisan, namun gabungan tunggal itu menjadi minuman yang berbeza di setiap negara. Sama ada susu dituang dahulu atau kemudian, sama ada susu sejat atau susu segar yang digunakan, sama ada rempah atau garam turut serta — setiap pilihan mengubah rasa secawannya sepenuhnya. Bentuk yang paling tua ialah teh susu masin masyarakat nomad Asia Tengah, yang merebus teh bata bersama susu dan meminumnya hampir seperti makanan ketika teh masih berharga. Teh susu manis di kafe masa kini hanyalah bab terbaru dalam kisah yang panjang itu. Satu peraturan kekal di mana-mana: teh mesti dibancuh cukup pekat untuk menandingi susu."
+    },
+    {
+     "h": "Hong Kong — teh stoking sutera dan cha chaan teng",
+     "p": "Teh susu Hong Kong dibina atas pengadunan dan penapisan. Beberapa jenis teh hitam, biasanya Ceylon dan Assam, dibancuh sangat pekat, kemudian dituang berulang kali melalui karung kain yang panjang. Tuangan berulang itu mengudarakan teh dan melembutkan teksturnya, dan kerana kain yang diwarnai teh itu menyerupai stoking, minuman ini mendapat nama 'teh susu stoking sutera'. Ia menggunakan susu sejat tanpa gula dan bukannya susu segar, dan — satu perkara yang sering terlepas pandang — kemanisannya datang daripada gula, bukan daripada susu; walaupun menggunakan susu pekat manis, orang Hong Kong hanya menambah secukupnya untuk rasa berlemak dan melengkapkan kemanisan dengan gula. Lan Fong Yuen, yang dibuka pada 1952, dikatakan mempelopori kaedah ini, dan yuanyang, tujuh bahagian teh susu kepada tiga bahagian kopi, ialah satu lagi minuman istimewa cha chaan teng. Di kedai makan Hong Kong, ini masih menjadi cawan pagi yang lazim."
+    },
+    {
+     "h": "Taiwan — kelahiran teh buih",
+     "p": "Pada akhir 1980-an, Taiwan membawa teh susu ke arah yang sama sekali berbeza: teh ais yang digoncang hingga berbuih dan dihidangkan dengan bebola ubi kayu yang kenyal — teh susu mutiara. Chun Shui Tang di Taichung dan Hanlin Tea Room di Tainan kedua-duanya mendakwa sebagai penciptanya, dan pertikaian itu tidak pernah selesai, tetapi siapa pun yang pertama, teh buih terus menakluki menu kafe di seluruh dunia. Pilihan tahap kemanisan dan ais, straw yang lebar, dan senarai topping yang semakin panjang menjadi identiti teh susu Taiwan. Teh hitam ialah asas klasiknya, walaupun versi teh hijau melati dan oolong juga ada di mana-mana."
+    },
+    {
+     "h": "India — masala chai, direbus bersama rempah",
+     "p": "Chai India tidak direndam; ia direbus. Teh hitam yang pekat dan murah seperti Assam CTC dimasukkan ke dalam periuk bersama susu dan air, bersama buah pelaga, halia, kayu manis dan bunga cengkih, dan semuanya dididihkan bersama-sama. Setiap rumah dan gerai mempunyai campuran rempah sendiri, dan campuran itulah tandatangannya. Penjual chai jalanan, chaiwala, membiarkan periuk mereka mendidih sepanjang hari, menghidangkan dalam gelas kecil atau cawan tanah liat tanpa glis yang dipanggil kulhad. Ia biasanya dimaniskan dengan banyak dan cukup bersusu sehingga boleh dianggap sebagai hidangan kecil. Budaya teh yang ditanam pada era kolonial bertemu rempah India dan menjadi sesuatu yang sama sekali baharu."
+    },
+    {
+     "h": "Thailand dan Malaysia — cha yen dan teh tarik",
+     "p": "Cha yen Thailand bermula dengan teh pekat yang dibancuh daripada campuran teh Thai, dikacau dengan susu pekat manis, dituang ke atas secawan penuh ais, dan diakhiri dengan susu sejat yang dituang terapung di atasnya. Warna jingganya yang menyala datang daripada adunan Thai yang menambah perisa seperti vanila pada daun teh, dan kemanisannya yang kaya dibuat untuk berdampingan dengan makanan pedas. Teh tarik Malaysia, yang secara harfiah bermaksud 'teh yang ditarik', dibuat dengan menuang teh susu panas berulang kali antara dua bekas dari ketinggian, yang menghasilkan buih dan membawanya ke suhu yang sesuai untuk diminum. Teknik ini berkembang di gerai mamak yang dikendalikan oleh peniaga Muslim India; semakin lama tarikan, semakin sutera buihnya. Kedua-dua minuman meletakkan kemanisan pekat susu pekat di tengah-tengahnya."
+    },
+    {
+     "h": "Britain dan Jepun — dua cara bertemu susu",
+     "p": "Di Britain, piawaiannya ialah sedikit susu yang ditambah kepada teh hitam — dan pilihan antara MIF (milk in first, susu dimasukkan dahulu) dan TIF (tea in first, teh dimasukkan dahulu) telah mencetuskan perdebatan selama lebih 150 tahun. Royal Society of Chemistry pernah menasihatkan susu dimasukkan dahulu, kerana kasein, sebahagian besar protein susu, terdenaturasi pada suhu melebihi 75°C. Teh susu royal Jepun mengambil jalan yang bertentangan. Nama itu didaftarkan dan dijual oleh Lipton pada 1965, pertama kali dihidangkan oleh syarikat rakan kongsi Lipton di Kyoto. Daripada merendam teh dalam air dan menambah susu, daun teh direbus perlahan terus di dalam susu, atau susu dan air, menghasilkan cawan yang jauh lebih kaya dan berkrim. Walaupun namanya, ia tiada kaitan dengan keluarga diraja — ia teh susu yang lahir di Jepun."
+    },
+    {
+     "h": "Garam dan mentega — Mongolia dan Tibet",
+     "p": "Bukan semua teh susu itu manis. Süütei tsai Mongolia ialah teh bata yang direbus dengan susu dan air, diperasakan dengan garam, dan kadangkala diperkaya dengan bijirin panggang atau mentega — makanan ruji yang menghangatkan di steppe yang sejuk, diminum lebih sebagai makanan daripada pencuci mulut. Teh mentega Tibet, po cha, dibuat dengan menggodak teh pekat bersama mentega yak dan garam sehingga lemaknya teremulsi; di altitud tinggi, orang mungkin minum berpuluh cawan sehari. Dalam kedua-duanya, garam dan lemak yang kaya menggantikan gula, peringatan bahawa teh susu bermula sebagai makanan keperluan, bukan hidangan istimewa."
+    },
+    {
+     "h": "Membuatnya di rumah — tiga resipi wiki",
+     "p": "Untuk cara Hong Kong, bancuh daun teh adunan kira-kira dua kali lebih pekat daripada biasa, tapis berulang kali melalui kain atau penapis halus, letakkan susu sejat tanpa gula di dalam cawan terlebih dahulu, tuangkan teh panas ke atasnya, dan maniskan dengan gula. Untuk dua cawan, 12g daun teh dalam 500ml air dengan 60–70ml susu sejat setiap cawan adalah sesuai. Teh susu royal mengikut resipi yang dimuatkan dalam Wikipedia dan Namu Wiki: didihkan 80–100ml air dalam periuk kecil, masukkan 4–6g daun teh selama 2–3 minit, tuangkan 80–200ml susu, panaskan perlahan-lahan dengan api kecil, dan angkat serta tapis sebelum susu mendidih — teruskan mengacau supaya susu tidak melekat dan hangus. Versi British yang paling ringkas merendam satu uncang teh (3g daun teh) dalam 200–300ml air mendidih selama 3–4 minit, kemudian menambah susu dan gula; Britain menggunakan kira-kira sembilan bahagian teh kepada satu bahagian susu, manakala cita rasa Korea berkisar antara 1:1 hingga 4:1. Simpan teh susu buatan sendiri di dalam peti sejuk dan minum pada hari yang sama, dan jika kafein mengganggu anda, hadkan kepada waktu yang lebih awal."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что такое молочный чай — одно сочетание, бесконечные вариации",
+     "p": "Молочный чай — это просто крепкий чай с молоком и сладостью, но это единственное сочетание в каждой стране стало совершенно другим напитком. Молоко первым или последним, сгущённое без сахара или свежее, со специями или с солью — каждый выбор полностью меняет чашку. Самая древняя форма — солёный молочный чай кочевников Центральной Азии, которые варили плиточный чай с молоком и пили его почти как еду, когда чай был редкостью. Сладкие кафе-варианты наших дней — лишь новейшая глава этой долгой истории. Одно правило действует везде: чай должен быть заварен достаточно крепко, чтобы не потеряться за молоком."
+    },
+    {
+     "h": "Гонконг — чай «шёлковый чулок» и чхачхантхэн",
+     "p": "Гонконгский чай с молоком строится на купажировании и процеживании. Несколько сортов чёрного чая, обычно цейлонский и ассам, заваривают очень крепко, а затем многократно переливают туда и обратно через длинный тканевый мешок. Многократное переливание насыщает чай воздухом и смягчает его текстуру, а поскольку окрашенная чаем ткань напоминает чулок, напиток получил название «шёлковый чулок». В нём используется несладкое концентрированное молоко вместо свежего, и — момент, который часто упускают из виду, — сладость даёт сахар, а не молоко; даже при использовании сладкого сгущённого молока гонконгцы добавляют его лишь столько, сколько нужно для плотности, а недостающую сладость добирают сахаром. Считается, что этот метод впервые применили в Lan Fong Yuen, открывшемся в 1952 году, а юанян — семь частей чая с молоком на три части кофе — ещё один фирменный напиток чхачхантхэна. В гонконгских закусочных это по-прежнему обычная утренняя чашка."
+    },
+    {
+     "h": "Тайвань — рождение бабл-ти",
+     "p": "В конце 1980-х Тайвань повёл молочный чай в совершенно ином направлении: холодный чай, взбитый до пены, с жевательными шариками тапиоки — жемчужный молочный чай. Chun Shui Tang в Тайчжуне и Hanlin Tea Room в Тайнане оба заявляют, что изобрели его, и спор так и не разрешён, но кем бы ни был первый, бабл-ти завоевал меню кафе по всему миру. Выбор уровня сладости и льда, широкая трубочка и постоянно растущий список топпингов стали визитной карточкой тайваньского молочного чая. Классическая основа — чёрный чай, хотя версии с жасминовым зелёным чаем и улуном встречаются повсюду."
+    },
+    {
+     "h": "Индия — масала-чай, сваренный со специями",
+     "p": "Индийский чай не заваривают — его варят. Крепкий недорогой чёрный чай, например ассам CTC, кладут в кастрюлю с молоком и водой вместе с кардамоном, имбирём, корицей и гвоздикой, и всё доводят до бурного кипения вместе. У каждого дома и каждой лавки своя смесь специй, и эта смесь — их фирменный знак. Уличные чайвалы держат свои кастрюли на огне весь день, подавая чай в маленьких стаканах или в неглазурованных глиняных стаканчиках кулхад. Обычно он щедро подслащён и настолько молочный, что сойдёт за небольшую еду. Чайная культура, принесённая в колониальную эпоху, встретилась с индийскими специями и стала чем-то совершенно новым."
+    },
+    {
+     "h": "Таиланд и Малайзия — ча йен и тех тарик",
+     "p": "Тайский ча йен начинается с крепкого чая, заваренного из тайской чайной смеси: его размешивают со сладким сгущённым молоком, наливают на полный стакан льда и завершают слоем концентрированного молока сверху. Его оранжевое сияние дают тайские купажи, добавляющие к листу ароматизаторы, например ваниль, а насыщенная сладость создана, чтобы сопровождать острую еду. Малайзийский тех тарик, буквально «тянутый чай», готовят, многократно переливая горячий чай с молоком между двумя сосудами с высоты, что создаёт пену и доводит напиток до температуры, при которой его можно пить. Техника выросла в ларьках «мамак», которыми управляют индийские торговцы-мусульмане; чем дольше тянут, тем шелковистее пена. В обоих напитках глубокая сладость сгущённого молока находится в центре вкуса."
+    },
+    {
+     "h": "Британия и Япония — два способа встречи с молоком",
+     "p": "В Британии стандарт — немного молока, добавленного к чёрному чаю, а выбор между MIF (milk in first — молоко первым) и TIF (tea in first — чай первым) уже более 150 лет подпитывает споры. Royal Society of Chemistry когда-то советовало наливать молоко первым, потому что казеин, основная часть молочного белка, денатурирует при температуре выше 75°C. Японский роял милк ти пошёл противоположным путём. Это название было зарегистрировано и продавалось компанией Lipton в 1965 году, а впервые напиток подала компания — партнёр Lipton в Киото. Вместо того чтобы заваривать чай в воде и добавлять молоко, листья томят прямо в молоке или в молоке с водой, что даёт гораздо более насыщенную и сливочную чашку. Несмотря на название, к королевской семье он отношения не имеет — это чай с молоком, родившийся в Японии."
+    },
+    {
+     "h": "Соль и масло — Монголия и Тибет",
+     "p": "Не весь молочный чай сладкий. Монгольский сүүтэй цай — это плиточный чай, сваренный с молоком и водой, приправленный солью, а иногда обогащённый жареным зерном или маслом, — согревающая основа жизни в холодной степи, которую пьют скорее как еду, а не десерт. Тибетский масляный чай по ча готовят, взбивая крепкий чай с маслом яка и солью до эмульсии жира; на большой высоте люди могут выпивать десятки чашек в день. В обоих напитках соль и насыщенный жир занимают место сахара — напоминание о том, что молочный чай начинался как пища, а не как лакомство."
+    },
+    {
+     "h": "Готовим дома — три рецепта из вики",
+     "p": "По-гонконгски заварите купажированные листья примерно вдвое крепче обычного, многократно процедите их туда и обратно через ткань или мелкое сито, сначала налейте в чашку несладкое концентрированное молоко, влейте поверх горячий чай и подсластите сахаром. На две чашки хорошо подходят 12 г листьев на 500 мл воды и 60–70 мл концентрированного молока на чашку. Роял милк ти следует рецепту, приведённому в Wikipedia и Namu Wiki: доведите 80–100 мл воды до кипения в маленькой кастрюле, добавьте 4–6 г листьев на 2–3 минуты, влейте 80–200 мл молока, медленно прогрейте на слабом огне и снимите с огня и процедите до того, как молоко закипит, — постоянно помешивайте, чтобы молоко не прилипло и не пригорело. Самый простой британский вариант: один чайный пакетик (3 г листьев) заваривают в 200–300 мл кипятка 3–4 минуты, затем добавляют молоко и сахар; в Британии соотношение составляет примерно девять частей чая на одну часть молока, тогда как корейские вкусы варьируются от 1:1 до 4:1. Домашний чай с молоком храните в холодильнике и выпивайте в тот же день, а если кофеин вам мешает, оставьте его на более ранние часы."
+    }
+   ]
+  },
+  "related": [
+   "blend-hongkong",
+   "blend-masala",
+   "black-assam"
   ]
  }
 ];
