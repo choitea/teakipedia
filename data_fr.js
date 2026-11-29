@@ -2102,15 +2102,15 @@ window.TEAFaiDataFr = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Blending",
-    "oneLine": "Le thé au lait britannique réinventé dans les cha chaan teng de Hong Kong — une infusion forte à base de Ceylan, au malt affirmé et à la douceur ronde du lait concentré non sucré.",
+    "oneLine": "Le thé au lait britannique réinventé dans les cha chaan teng de Hong Kong — une infusion forte à base de Ceylan, aux notes affirmées de thé de Ceylan et à la douceur ronde du lait concentré non sucré.",
     "oxidation": "95%",
     "ratioNote": "8 g pour 200 ml ; lait selon le goût",
     "rounds": "Une infusion",
     "steepBasis": "98 °C pendant 5 minutes, corsé, pour que la glace et le lait ne l'aplatissent pas.",
-    "origin": "Les restaurants de thé de Hong Kong, utilisant un mélange corsé de Ceylan et d'Assam.",
+    "origin": "Les restaurants de thé de Hong Kong, utilisant un mélange de thé noir du Sri Lanka.",
     "process": "Plusieurs thés noirs sont assemblés et infusés fort, puis on ajoute du lait évaporé.",
     "story": "Le thé au lait britannique s'installa à Hong Kong sous forme de tasse corsée au lait évaporé.",
-    "flavor": "Malt fort et douceur ronde du lait, avec une texture épaisse.",
+    "flavor": "Notes affirmées de thé de Ceylan et douceur ronde du lait, avec une texture épaisse.",
     "pairing": "Brioche à l'ananas, pain grillé, tarte aux œufs.",
     "brewTip": "Cinq minutes, corsé. Ajoutez le lait en dernier et remuez."
   },

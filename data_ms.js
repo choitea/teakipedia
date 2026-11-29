@@ -2102,15 +2102,15 @@ window.TEAFaiDataMs = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Blending",
-    "oneLine": "Teh susu British yang lahir semula di cha chaan teng Hong Kong — bancuhan kuat berasaskan Ceylon dengan malt berani dan kemanisan bulat susu sejat.",
+    "oneLine": "Teh susu British yang lahir semula di cha chaan teng Hong Kong — bancuhan kuat berasaskan Ceylon dengan not teh Ceylon yang kuat dan kemanisan bulat susu sejat.",
     "oxidation": "95%",
     "ratioNote": "8 g untuk 200 ml; susu mengikut citarasa",
     "rounds": "Satu bancuhan",
     "steepBasis": "98 °C selama 5 minit, pekat, supaya ais dan susu tidak meratakannya.",
-    "origin": "Restoran teh Hong Kong, menggunakan campuran Ceylon dan Assam yang kuat.",
+    "origin": "Restoran teh Hong Kong, menggunakan campuran teh hitam Sri Lanka.",
     "process": "Beberapa teh hitam dicampur dan dibancuh pekat, kemudian susu sejat ditambah.",
     "story": "Teh susu British menetap di Hong Kong sebagai cawan pekat dengan susu sejat.",
-    "flavor": "Malt yang kuat dan kemanisan susu yang bulat, dengan tekstur pekat.",
+    "flavor": "Not teh Ceylon yang kuat dan kemanisan susu yang bulat, dengan tekstur pekat.",
     "pairing": "Ban nanas, roti bakar, tart telur.",
     "brewTip": "Lima minit, pekat. Tambah susu terakhir dan kacau."
   },
