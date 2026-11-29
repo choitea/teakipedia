@@ -1357,8 +1357,7 @@
     var country = isGroup ? "" : countryName(item);
     var meta =
       esc(item.groupName) +
-      (isGroup ? " · " + esc(t("unit.teas", { n: item.count })) : " · " + esc(item.rounds || "")) +
-      (country ? '<span class="origin-badge">' + esc(country) + "</span>" : "");
+      (isGroup ? " · " + esc(t("unit.teas", { n: item.count })) : " · " + esc(item.rounds || ""));
 
     return (
       '<article class="tea-card' +
@@ -1373,7 +1372,10 @@
       open +
       '">' +
       '<div class="tea-head">' +
+      '<span class="tea-lead">' +
       lead +
+      (country ? '<span class="tea-country">' + esc(country) + "</span>" : "") +
+      "</span>" +
       '<span class="tea-title"><b>' +
       esc(item.name) +
       '</b><span class="tea-native">' +

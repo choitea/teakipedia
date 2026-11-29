@@ -3891,6 +3891,24 @@ body.modal-open {
   flex: 0 0 auto;
 }
 
+/* 카드 왼쪽 열: 사진 바로 아래에 원산지 나라 이름 */
+.tea-lead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+.tea-country {
+  font-size: 10px;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  text-align: center;
+  max-width: 76px;
+}
+
 /* ---------- 찻잎 사진 카드 ---------- */
 .tea-thumb {
   width: 54px;
@@ -3910,23 +3928,7 @@ body.modal-open {
   display: block;
 }
 
-.origin-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  padding: 1px 7px;
-  border-radius: 999px;
-  background: var(--paper-3);
-  color: var(--ink-soft);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0;
-  vertical-align: 1px;
-}
 
-.tea-meta .origin-badge {
-  margin-left: 4px;
-}
 
 .tea-photo {
   margin: 0 0 12px;
@@ -5446,16 +5448,16 @@ h3 {
     text-overflow: ellipsis;
   }
 
-  /* 원산지 배지는 글자 폭만큼만 차지하고 아래 줄 가운데에 놓입니다
-     (.tea-title span 의 display:block 을 되돌려 카드 폭으로 늘어나지 않게) */
-  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .origin-badge {
+  /* 그리드 카드: 나라 이름은 사진 아래 가운데에 */
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-lead {
     display: block;
-    width: -webkit-fit-content;
-    width: fit-content;
-    margin: 3px auto 0;
-    text-align: left;
-    font-size: 8.4px;
-    padding: 1px 5px;
+  }
+
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-country {
+    display: block;
+    margin-top: 4px;
+    max-width: none;
+    font-size: 9px;
   }
 
   /* 펼침 표시는 사진 위 오른쪽 모서리에 작게 */
