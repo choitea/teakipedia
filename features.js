@@ -224,7 +224,7 @@
     { id: "leaf", key: "store.catLeaf", glyph: "葉" },
     { id: "teaware", key: "store.catTeaware", glyph: "具" },
     { id: "bag", key: "store.catBag", glyph: "包" },
-    { id: "milk", key: "store.catMilk", glyph: "他" }
+    { id: "milk", key: "store.catMilk", glyph: "他", img: "images/store/fin-milk-hongkong.jpg" }
   ];
 
   function renderStoreCats() {
@@ -236,7 +236,13 @@
       btn.type = "button";
       btn.className = "chip small";
       btn.setAttribute("aria-pressed", String(storeState.cat === c.id));
-      btn.textContent = t(c.key);
+      if (c.img) {
+        btn.innerHTML =
+          '<img class="cat-chip-img" src="' + c.img + '" alt="" loading="lazy" decoding="async" width="18" height="18" /><span></span>';
+        btn.lastChild.textContent = t(c.key);
+      } else {
+        btn.textContent = t(c.key);
+      }
       btn.addEventListener("click", function () {
         storeState.cat = c.id;
         storeState.bagId = null;
@@ -248,7 +254,13 @@
 
   function storeItemHtml(it) {
     var glyph = "茶";
-    for (var i = 0; i < CATS.length; i++) if (CATS[i].id === it.cat) glyph = CATS[i].glyph;
+    var catImg = "";
+    for (var i = 0; i < CATS.length; i++)
+      if (CATS[i].id === it.cat) {
+        glyph = CATS[i].glyph;
+        catImg = CATS[i].img || "";
+      }
+    var thumbSrc = it.thumb || catImg;
     return (
       '<a class="store-item" href="' +
       esc(it.url) +
@@ -256,13 +268,13 @@
       (it.paid ? "sponsored noopener" : "noopener") +
       '">' +
       '<span class="store-thumb' +
-      (it.thumb ? " has-photo" : "") +
+      (thumbSrc ? " has-photo" : "") +
       '" aria-hidden="true">' +
       '<em class="store-glyph">' +
       esc(glyph) +
       "</em>" +
-      (it.thumb
-        ? '<img src="' + esc(it.thumb) + '" alt="" loading="lazy" decoding="async" width="160" height="160" />'
+      (thumbSrc
+        ? '<img src="' + esc(thumbSrc) + '" alt="" loading="lazy" decoding="async" width="160" height="160" />'
         : "") +
       "</span>" +
       '<span class="store-body"><span class="store-badge' +
