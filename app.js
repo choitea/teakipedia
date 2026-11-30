@@ -243,6 +243,8 @@
     if (art) {
       listEl.hidden = true;
       detailEl.hidden = false;
+      var glossEl0 = $("#glossaryPanel");
+      if (glossEl0) glossEl0.hidden = true;
       markCultureRead(art.id);
       var body =
         art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || art.body.ko) || [];
@@ -338,6 +340,18 @@
       });
       return;
     }
+    if (glossaryOpen) {
+      listEl.hidden = true;
+      detailEl.hidden = true;
+      var glossEl1 = $("#glossaryPanel");
+      if (glossEl1) {
+        glossEl1.hidden = false;
+        renderGlossary();
+      }
+      return;
+    }
+    var glossEl2 = $("#glossaryPanel");
+    if (glossEl2) glossEl2.hidden = true;
     detailEl.hidden = true;
     listEl.hidden = false;
     var cats = [
@@ -347,6 +361,14 @@
     ];
     var out = "";
     out += newsSectionHtml();
+    out +=
+      '<button type="button" class="gloss-entry" id="glossEntry"><span class="gloss-entry-txt"><b>' +
+      esc(t("gloss.title")) +
+      "</b><span>" +
+      esc(t("gloss.lead")) +
+      '</span></span><span class="gloss-entry-count">' +
+      esc(t("gloss.count", { n: glossTerms().length })) +
+      "</span></button>";
     var readSet = cultureReadSet();
     var courseArts = COURSE_IDS.map(function (id) {
       return (
@@ -416,6 +438,175 @@
         window.scrollTo(0, 0);
       });
     });
+    var glossEntry = $("#glossEntry", listEl);
+    if (glossEntry)
+      glossEntry.addEventListener("click", function () {
+        glossaryOpen = true;
+        renderCulture();
+        window.scrollTo(0, 0);
+      });
+  }
+
+  /* ---------------- 차 용어사전 ---------------- */
+  var glossaryOpen = false;
+  var glossState = { q: "", cat: "all", sort: "alpha" };
+  var GLOSS_CATS = ["make", "leaf", "brew", "ware", "taste", "etc"];
+
+  function glossTerms() {
+    return (window.TEAFaiGlossary && window.TEAFaiGlossary.terms) || [];
+  }
+  function glossField(obj) {
+    if (!obj) return "";
+    return obj[lang] || (lang === "yue" ? obj["zh-TW"] : null) || obj.en || obj.ko || "";
+  }
+  function glossName(term) {
+    return glossField(term.name);
+  }
+  function glossFiltered() {
+    var q = glossState.q.trim().toLowerCase();
+    return glossTerms().filter(function (term) {
+      if (glossState.cat !== "all" && term.cat !== glossState.cat) return false;
+      if (!q) return true;
+      var hay = [
+        glossName(term),
+        (term.name && term.name.ko) || "",
+        (term.name && term.name.en) || "",
+        term.script || "",
+        glossField(term.def)
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+  }
+  function glossSorted(list) {
+    var loc = NAME_LOCALE[lang] || lang;
+    return list.slice().sort(function (a, b) {
+      return glossName(a).localeCompare(glossName(b), loc);
+    });
+  }
+  function glossItemHtml(term) {
+    var sub = "";
+    if (lang === "en") sub = term.script || "";
+    else
+      sub = [term.script, term.name && term.name.en]
+        .filter(function (x) {
+          return !!x;
+        })
+        .join(" · ");
+    return (
+      '<div class="gloss-item"><div class="gloss-head"><b>' +
+      esc(glossName(term)) +
+      "</b>" +
+      (sub ? '<span class="gloss-sub">' + esc(sub) + "</span>" : "") +
+      '</div><p class="gloss-def">' +
+      esc(glossField(term.def)) +
+      "</p></div>"
+    );
+  }
+  function renderGlossList() {
+    var box = $("#glossList");
+    if (!box) return;
+    var list = glossFiltered();
+    var count = $("#glossCount");
+    if (count) count.textContent = t("gloss.count", { n: list.length });
+    if (!list.length) {
+      box.innerHTML = '<div class="empty">' + esc(t("gloss.empty")) + "</div>";
+      return;
+    }
+    if (glossState.sort === "cat") {
+      var html = "";
+      GLOSS_CATS.forEach(function (cat) {
+        var items = glossSorted(
+          list.filter(function (x) {
+            return x.cat === cat;
+          })
+        );
+        if (!items.length) return;
+        html += '<h3 class="gloss-cat">' + esc(t("gloss.cat." + cat)) + "</h3>";
+        items.forEach(function (term) {
+          html += glossItemHtml(term);
+        });
+      });
+      box.innerHTML = html;
+    } else {
+      box.innerHTML = glossSorted(list).map(glossItemHtml).join("");
+    }
+  }
+  function renderGlossary() {
+    var panel = $("#glossaryPanel");
+    if (!panel) return;
+    panel.innerHTML =
+      '<button type="button" class="culture-back" id="glossBack">' +
+      esc(t("culture.back")) +
+      "</button>" +
+      '<h1 class="culture-title">' +
+      esc(t("gloss.title")) +
+      "</h1>" +
+      '<p class="culture-summary">' +
+      esc(t("gloss.lead")) +
+      "</p>" +
+      '<div class="search-row"><div class="search-box"><svg><use href="#ic-search"/></svg>' +
+      '<input type="search" id="glossSearch" placeholder="' +
+      esc(t("gloss.searchPh")) +
+      '" autocomplete="off"></div>' +
+      '<label class="field-inline sort-inline"><span>' +
+      esc(t("sort.label")) +
+      '</span><select id="glossSort"><option value="alpha">' +
+      esc(t("gloss.sortAlpha")) +
+      '</option><option value="cat">' +
+      esc(t("gloss.sortCat")) +
+      "</option></select></label></div>" +
+      '<div class="chip-row wrap" id="glossChips"></div>' +
+      '<p class="bag-source" id="glossCount" aria-live="polite"></p>' +
+      '<div id="glossList"></div>';
+    var chips = $("#glossChips", panel);
+    var chipDefs = [["all", t("gloss.all")]].concat(
+      GLOSS_CATS.map(function (c) {
+        return [c, t("gloss.cat." + c)];
+      })
+    );
+    chips.innerHTML = chipDefs
+      .map(function (pair) {
+        return (
+          '<button type="button" class="chip" data-gloss-cat="' +
+          pair[0] +
+          '" aria-pressed="' +
+          (glossState.cat === pair[0] ? "true" : "false") +
+          '">' +
+          esc(pair[1]) +
+          "</button>"
+        );
+      })
+      .join("");
+    $$("[data-gloss-cat]", chips).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        glossState.cat = btn.getAttribute("data-gloss-cat");
+        $$("[data-gloss-cat]", chips).forEach(function (b) {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        renderGlossList();
+      });
+    });
+    var input = $("#glossSearch", panel);
+    input.value = glossState.q;
+    input.addEventListener("input", function () {
+      glossState.q = input.value;
+      renderGlossList();
+    });
+    var sel = $("#glossSort", panel);
+    sel.value = glossState.sort;
+    sel.addEventListener("change", function () {
+      glossState.sort = sel.value;
+      renderGlossList();
+    });
+    var back = $("#glossBack", panel);
+    back.addEventListener("click", function () {
+      glossaryOpen = false;
+      renderCulture();
+      window.scrollTo(0, 0);
+    });
+    renderGlossList();
   }
 
   /* ============================================================

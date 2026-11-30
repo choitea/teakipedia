@@ -6674,3 +6674,62 @@ h3 {
   color: var(--muted, #6b6f66);
   background: var(--surface, transparent);
 }
+
+/* 차 용어사전 */
+.gloss-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  margin: 0 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-2);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.gloss-entry-txt b {
+  display: block;
+  font-size: 16px;
+}
+.gloss-entry-txt span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.gloss-entry-count {
+  font-size: 12.5px;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.gloss-item {
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--line);
+}
+.gloss-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.gloss-head b {
+  font-size: 15.5px;
+}
+.gloss-sub {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.gloss-def {
+  margin: 4px 0 2px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.gloss-cat {
+  margin: 18px 0 4px;
+  font-size: 15px;
+}
