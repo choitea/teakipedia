@@ -610,9 +610,16 @@
   }
 
   /* ---------------- 회원 등급 3단계 ----------------
-     개인(3,900) ⊂ 찻집(13,900) ⊂ 제조사(23,900) — 위 등급은 아래 등급의 기능을 모두 포함합니다.
+     개인(1,900) ⊂ 찻집(13,900) ⊂ 제조사(23,900) — 위 등급은 아래 등급의 기능을 모두 포함합니다.
      결제는 Google Play 인앱 정기구독 상품으로 엽니다. */
   var MEMBER_KEY = "teafai.member.v1";
+  /* 회원 게이팅 활성화 스위치 — Play Console에 구독 상품 3개를 등록·활성화한 뒤
+     true로 바꾸면 파트너 목록 잠금과 구독 버튼이 켜집니다. 꺼져 있는 동안은
+     오픈 무료 기간으로 전 기능이 열립니다. */
+  var MEMBERSHIP_LIVE = false;
+  function membershipLive() {
+    return MEMBERSHIP_LIVE;
+  }
   var SKU = {
     personal: "teakipedia_personal_monthly",
     teahouse: "teakipedia_teahouse_monthly",
@@ -705,10 +712,46 @@
           toast(t("member.playMissing"));
           return;
         }
-        /* 웹에서는 Play 결제 창이 열리지 않습니다 — 앱 안내로 대신합니다 */
-        toast(t("member.webNote"));
-        if (service && typeof service.listDetails === "function") {
-          service.listDetails([SKU[plan] || SKU.personal]).catch(function () {});
+        /* Digital Goods API + PaymentRequest로 Play 구독 결제 창을 엽니다.
+           웹에서는 이 창이 열리지 않아 webNote 안내로 떨어집니다. */
+        var sku = SKU[plan] || SKU.personal;
+        try {
+          var req = new PaymentRequest(
+            [
+              {
+                supportedMethods: "https://play.google.com/billing",
+                data: { sku: sku }
+              }
+            ],
+            { total: { label: "Teakipedia", amount: { currency: "KRW", value: "0" } } }
+          );
+          req
+            .show()
+            .then(function (resp) {
+              var token =
+                (resp.details && (resp.details.purchaseToken || resp.details.token)) || "";
+              var done = function () {
+                checkPurchases().then(function (r2) {
+                  if (r2.ok) {
+                    toast(t("member.unlocked"));
+                    renderMemberPanel();
+                    if (bridge()) A.renderPartnerShops();
+                  }
+                });
+              };
+              resp.complete("success").then(function () {
+                if (token && typeof service.acknowledge === "function") {
+                  service.acknowledge(token, "repeatable").then(done, done);
+                } else {
+                  done();
+                }
+              }, done);
+            })
+            .catch(function () {
+              /* 사용자가 결제 창을 닫았습니다 */
+            });
+        } catch (e) {
+          toast(t("member.webNote"));
         }
       });
     });
@@ -727,9 +770,15 @@
       esc(t("member." + plan)) +
       '</b><span class="pb-price">' +
       esc(t("member." + plan + "Price")) +
-      '</span></div><span class="pb-soon">' +
-      esc(t("partner.soon")) +
-      "</span><ul>" +
+      '</span></div>' +
+      (MEMBERSHIP_LIVE
+        ? '<button class="btn btn-dark btn-block plan-sub" type="button" data-subscribe="' +
+          plan +
+          '">' +
+          esc(t("member.subscribe")) +
+          "</button>"
+        : '<span class="pb-soon">' + esc(t("partner.soon")) + "</span>") +
+      "<ul>" +
       feats
         .map(function (f) {
           return "<li>" + esc(t(f)) + "</li>";
@@ -739,12 +788,12 @@
     );
   }
 
-  /* 파트너 탭은 오픈 무료 기간입니다 — 잠금 카드 대신 무료 안내와
-     회원 등급(추후 지원 예정)을 보여 주고, 입점 신청은 열어 둡니다. */
+  /* MEMBERSHIP_LIVE가 꺼져 있는 동안은 오픈 무료 기간 — 잠금 없이 무료 안내를
+     보여 줍니다. 켜지면 파트너 목록이 잠기고 요금제에 구독 버튼이 붙습니다. */
   function renderMemberPanel() {
     var box = $("#memberPanel");
     var main = $("#partnerMain");
-    if (main) main.hidden = false;
+    if (main) main.hidden = MEMBERSHIP_LIVE && !unlocked();
     if (!box) return;
     var state = memberState();
     if (state.plan !== "none") {
@@ -765,20 +814,49 @@
       '<div class="section-head"><h2>' +
       esc(t("partner.plansTitle")) +
       "</h2></div>" +
-      '<div class="lock-card free">' +
-      '<span class="free-pill">' +
-      esc(t("partner.freePill")) +
-      "</span><h3>" +
-      esc(t("member.freeTitle")) +
-      "</h3><p>" +
-      esc(t("member.freeBody")) +
-      "</p></div>" +
+      (MEMBERSHIP_LIVE
+        ? '<div class="lock-card"><h3>' +
+          esc(t("member.lockTitle")) +
+          "</h3><p>" +
+          esc(t("member.lockBody")) +
+          "</p></div>"
+        : '<div class="lock-card free">' +
+          '<span class="free-pill">' +
+          esc(t("partner.freePill")) +
+          "</span><h3>" +
+          esc(t("member.freeTitle")) +
+          "</h3><p>" +
+          esc(t("member.freeBody")) +
+          "</p></div>") +
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
+      (MEMBERSHIP_LIVE
+        ? '<button class="btn btn-ghost btn-block" type="button" id="memberRestore">' +
+          esc(t("member.restore")) +
+          "</button>"
+        : "") +
       '<p class="member-note">' +
       esc(t("member.priceNote")) +
       "</p>";
+
+    var subs = box.querySelectorAll("[data-subscribe]");
+    for (var i = 0; i < subs.length; i++) {
+      subs[i].addEventListener("click", function () {
+        startSubscribe(this.getAttribute("data-subscribe"));
+      });
+    }
+    var restore = $("#memberRestore");
+    if (restore) {
+      restore.addEventListener("click", function () {
+        toast(t("member.checking"));
+        checkPurchases().then(function (res) {
+          toast(res.ok ? t("member.unlocked") : t("member.none"));
+          renderMemberPanel();
+          if (bridge()) A.renderPartnerShops();
+        });
+      });
+    }
 
     renderUploads();
   }
@@ -849,6 +927,8 @@
           esc(t("upload.kindBag")) +
           '</option><option value="teaware">' +
           esc(t("upload.kindTeaware")) +
+          '</option><option value="other">' +
+          esc(t("upload.kindOther")) +
           "</option></select></div>" +
           '<div class="field"><label for="bizPrice">' +
           esc(t("upload.prodPrice")) +
@@ -967,6 +1047,10 @@
     renderStore();
     renderLens();
     renderMemberPanel();
+    /* 이미 구독 중인 사용자는 앱을 열 때 등급을 복원합니다 */
+    checkPurchases().then(function (res) {
+      if (res.ok) renderMemberPanel();
+    });
   }
 
   window.TeaFaiExtra = {
@@ -980,6 +1064,7 @@
     canUploadShop: canUploadShop,
     canUploadProduct: canUploadProduct,
     memberState: memberState,
+    membershipLive: membershipLive,
     rank: rank,
     checkPurchases: checkPurchases
   };
