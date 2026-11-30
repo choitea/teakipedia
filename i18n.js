@@ -10795,7 +10795,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "ch.bookTitle": "Электронные книги — магазин Etsy TEAKIPEDIA", "ch.bookSub": "Две электронные книги на английском · постер-таблица заваривания чая" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26];
+
+  /* ── 2026-11 개인 회원 권한 목록 (세 줄) ── */
+  var V27 = {
+    "ko": { "member.personalF1": "차 백과, 차 문화", "member.personalF2": "우림 타이머, 커뮤니티, 노트", "member.personalF3": "입점 파트너 지도, 정보, 메뉴 열람" },
+    "en": { "member.personalF1": "Tea encyclopedia, tea culture", "member.personalF2": "Steeping timer, community, notes", "member.personalF3": "Partner map, details and menus" },
+    "zh-CN": { "member.personalF1": "茶百科, 茶文化", "member.personalF2": "冲泡计时器, 社区, 笔记", "member.personalF3": "入驻合作地图、信息与菜单" },
+    "zh-TW": { "member.personalF1": "茶百科, 茶文化", "member.personalF2": "沖泡計時器, 社區, 筆記", "member.personalF3": "入駐合作地圖、資訊與菜單" },
+    "ja": { "member.personalF1": "お茶百科, 茶文化", "member.personalF2": "抽出タイマー, コミュニティ, ノート", "member.personalF3": "入店パートナーの地図・情報・メニュー" },
+    "hi": { "member.personalF1": "चाय विश्वकोश, चाय संस्कृति", "member.personalF2": "काढ़ा टाइमर, समुदाय, नोट्स", "member.personalF3": "भागीदार मानचित्र, जानकारी और मेनू" },
+    "th": { "member.personalF1": "สารานุกรมชา, วัฒนธรรมชา", "member.personalF2": "ตัวจับเวลาชงชา, ชุมชน, โน้ต", "member.personalF3": "แผนที่ ข้อมูล และเมนูของพาร์ทเนอร์" },
+    "vi": { "member.personalF1": "Bách khoa trà, văn hóa trà", "member.personalF2": "Hẹn giờ pha trà, cộng đồng, ghi chú", "member.personalF3": "Bản đồ, thông tin và thực đơn đối tác" },
+    "ar": { "member.personalF1": "موسوعة الشاي، ثقافة الشاي", "member.personalF2": "مؤقّت النقع، المجتمع، الملاحظات", "member.personalF3": "خريطة الشركاء ومعلوماتهم وقوائمهم" },
+    "ind": { "member.personalF1": "Ensiklopedia teh, budaya teh", "member.personalF2": "Pengatur waktu seduh, komunitas, catatan", "member.personalF3": "Peta, info dan menu mitra" },
+    "tur": { "member.personalF1": "Çay ansiklopedisi, çay kültürü", "member.personalF2": "Demleme zamanlayıcısı, topluluk, notlar", "member.personalF3": "Partner haritası, bilgileri ve menüleri" },
+    "es": { "member.personalF1": "Enciclopedia del té, cultura del té", "member.personalF2": "Temporizador de infusión, comunidad, notas", "member.personalF3": "Mapa, información y menús de socios" },
+    "fr": { "member.personalF1": "Encyclopédie du thé, culture du thé", "member.personalF2": "Minuteur d'infusion, communauté, notes", "member.personalF3": "Carte, infos et menus des partenaires" },
+    "ms": { "member.personalF1": "Ensiklopedia teh, budaya teh", "member.personalF2": "Pemasa bancuhan, komuniti, nota", "member.personalF3": "Peta, maklumat dan menu rakan kongsi" },
+    "ru": { "member.personalF1": "Чайная энциклопедия, чайная культура", "member.personalF2": "Таймер заваривания, сообщество, заметки", "member.personalF3": "Карта, информация и меню партнёров" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
