@@ -917,7 +917,7 @@ window.TEAFaiData = (function () {
       maxSteep: 3,
       oxidationValue: 0,
       ko: {
-        name: "벽라춘",
+        name: "벽라춘 (동정)",
         oneLine: "강희제가 이름 붙인 둥팅산 봄 싹의 명차 — 달팽이처럼 만 잎에서 복숭아·살구의 과일 향과 청량한 단맛이 피어납니다.",
         oxidation: "0%",
         ratioNote: "150ml에 3g, 낮은 온도가 핵심",
