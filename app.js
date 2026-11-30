@@ -4303,7 +4303,7 @@
           .join(", ")
     );
     L1.push(t("apply.contact") + ": " + app.contact);
-    if (app.bizCert) L1.push(t("apply.bizCert") + ": " + app.bizCert.name);
+    if (app.bizCert) L1.push(t("apply.bizCert") + ": " + app.bizCert.name + (app.bizCertPath ? " · " + app.bizCertPath : ""));
     L1.push(t("apply.links") + ": " + app.links);
     L1.push(t("apply.memo") + ": " + app.memo);
     return L1.join("\n");
@@ -4520,18 +4520,38 @@
         if (submitBtn) submitBtn.disabled = false;
       };
 
-      if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
-        window.TeaFaiSupabase.submitApplication(app).then(function (res) {
-          if (res && res.ok) {
-            showApplyResult(app, "server");
-            toast(t("apply.ok"));
-            if (submitBtn) submitBtn.disabled = false;
-          } else {
-            finishLocal();
-          }
+      var proceed = function () {
+        if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
+          window.TeaFaiSupabase.submitApplication(app).then(function (res) {
+            if (res && res.ok) {
+              showApplyResult(app, "server");
+              toast(t("apply.ok"));
+              if (submitBtn) submitBtn.disabled = false;
+            } else {
+              finishLocal();
+            }
+          });
+        } else {
+          finishLocal();
+        }
+      };
+
+      /* 사업자등록증이 첨부돼 있으면 먼저 Storage에 올리고 경로를 신청서에 남깁니다 */
+      var certInputEl = $("#applyBizCert");
+      var certFile =
+        applyCert && certInputEl && certInputEl.files ? certInputEl.files[0] : null;
+      if (
+        certFile &&
+        window.TeaFaiSupabase &&
+        window.TeaFaiSupabase.uploadBizCert &&
+        window.TeaFaiSupabase.isConfigured()
+      ) {
+        window.TeaFaiSupabase.uploadBizCert(certFile, applyCert.dataUrl).then(function (up) {
+          if (up && up.ok) app.bizCertPath = up.path;
+          proceed();
         });
       } else {
-        finishLocal();
+        proceed();
       }
     });
   }

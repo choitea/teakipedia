@@ -204,7 +204,8 @@ window.TeaFaiSupabase = (function () {
     if (a.menu) lines.push("[대표 차] " + a.menu);
     if (a.tags && a.tags.length) lines.push("[취향 태그] " + a.tags.join(", "));
     if (a.links) lines.push("[SNS·지도] " + a.links);
-    if (a.bizCert) lines.push("[사업자등록증] " + a.bizCert.name + " (" + Math.round((a.bizCert.size || 0) / 1024) + "KB 첨부)");
+    if (a.bizCertPath) lines.push("[사업자등록증] 서버 저장: " + a.bizCertPath);
+    else if (a.bizCert) lines.push("[사업자등록증] " + a.bizCert.name + " (" + Math.round((a.bizCert.size || 0) / 1024) + "KB 첨부)");
     if (a.memo) lines.push("[메모] " + a.memo);
     return {
       shop_name: String(a.shopName || "").slice(0, 80),
@@ -223,6 +224,45 @@ window.TeaFaiSupabase = (function () {
      그래서 RETURNING 없이 보냅니다(return=minimal). */
   function submitApplication(app) {
     return request("POST", cfg().tables.applications, applicationRow(app), null, "return=minimal");
+  }
+
+  /* ---------- 사업자등록증 파일 업로드 (Storage: business-certs 버킷) ----------
+     버킷이 없거나 정책이 닫혀 있으면 조용히 실패를 돌려주고, 신청 자체는
+     파일 없이 진행됩니다. 이미지는 앱이 줄인 JPEG(dataUrl)를 올립니다. */
+  function uploadBizCert(file, dataUrl) {
+    if (!isConfigured() || !file || typeof fetch !== "function") {
+      return Promise.resolve({ ok: false, reason: "not_ready" });
+    }
+    var c = cfg();
+    var base = String(c.url).replace(/\/+$/, "");
+    var safe = String(file.name || "cert").replace(/[^\w.\-]+/g, "_").slice(-60);
+    var path = "certs/" + Date.now().toString(36) + "-" + safe;
+    var toBlob = dataUrl
+      ? fetch(dataUrl).then(function (r) {
+          return r.blob();
+        })
+      : Promise.resolve(file);
+    return toBlob
+      .then(function (blob) {
+        return fetch(base + "/storage/v1/object/business-certs/" + encodeURI(path), {
+          method: "POST",
+          headers: {
+            apikey: cfg().anonKey,
+            Authorization: "Bearer " + c.anonKey,
+            "Content-Type": blob.type || file.type || "application/octet-stream",
+            "x-upsert": "false"
+          },
+          body: blob
+        });
+      })
+      .then(function (res) {
+        return res.ok
+          ? { ok: true, path: "business-certs/" + path }
+          : { ok: false, reason: "http_" + res.status };
+      })
+      .catch(function () {
+        return { ok: false, reason: "network" };
+      });
   }
 
   /* ---------- 새 티백 등록 (스마트렌즈) ---------- */
@@ -307,6 +347,7 @@ window.TeaFaiSupabase = (function () {
     submitReport: submitReport,
     reportRow: reportRow,
     submitApplication: submitApplication,
+    uploadBizCert: uploadBizCert,
     submitTeaBag: submitTeaBag,
     submitShopUpload: submitShopUpload,
     submitMakerProduct: submitMakerProduct,
