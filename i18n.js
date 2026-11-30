@@ -10875,7 +10875,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "gloss.title": "Словарь чайных терминов", "gloss.lead": "От фиксации и скручивания до хуэйгань и хоуюнь — основные термины для изучения чая.", "gloss.searchPh": "Поиск терминов (напр. скручивание, хуэйгань)", "gloss.sortAlpha": "По названию", "gloss.sortCat": "По категориям", "gloss.count": "Терминов: {n}", "gloss.empty": "Термины не найдены.", "gloss.all": "Все", "gloss.cat.make": "Производство и обработка", "gloss.cat.leaf": "Лист и сбор", "gloss.cat.brew": "Заваривание", "gloss.cat.ware": "Чайная утварь", "gloss.cat.taste": "Вкус, аромат и оценка", "gloss.cat.etc": "Хранение, сорта и культура" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30];
+
+  /* ── 2026-11 용어사전 제목·열기 문구 ── */
+  var V31 = {
+    "ko": { "gloss.title": "용어사전", "gloss.open": "전체 용어 보기" },
+    "en": { "gloss.title": "Glossary", "gloss.open": "Browse all terms" },
+    "zh-CN": { "gloss.title": "术语词典", "gloss.open": "查看全部术语" },
+    "zh-TW": { "gloss.title": "術語詞典", "gloss.open": "查看全部術語" },
+    "ja": { "gloss.title": "用語辞典", "gloss.open": "すべての用語を見る" },
+    "hi": { "gloss.title": "शब्दावली", "gloss.open": "सभी शब्द देखें" },
+    "th": { "gloss.title": "พจนานุกรมศัพท์", "gloss.open": "ดูคำศัพท์ทั้งหมด" },
+    "vi": { "gloss.title": "Từ điển thuật ngữ", "gloss.open": "Xem tất cả thuật ngữ" },
+    "ar": { "gloss.title": "قاموس المصطلحات", "gloss.open": "تصفح كل المصطلحات" },
+    "ind": { "gloss.title": "Kamus istilah", "gloss.open": "Lihat semua istilah" },
+    "tur": { "gloss.title": "Terimler sözlüğü", "gloss.open": "Tüm terimleri gör" },
+    "es": { "gloss.title": "Glosario", "gloss.open": "Ver todos los términos" },
+    "fr": { "gloss.title": "Glossaire", "gloss.open": "Voir tous les termes" },
+    "ms": { "gloss.title": "Glosari istilah", "gloss.open": "Lihat semua istilah" },
+    "ru": { "gloss.title": "Словарь терминов", "gloss.open": "Все термины" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

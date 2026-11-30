@@ -362,13 +362,17 @@
     var out = "";
     out += newsSectionHtml();
     out +=
-      '<button type="button" class="gloss-entry" id="glossEntry"><span class="gloss-entry-txt"><b>' +
+      '<h2 class="culture-cat">' +
       esc(t("gloss.title")) +
-      "</b><span>" +
+      '</h2><p class="course-sub">' +
       esc(t("gloss.lead")) +
-      '</span></span><span class="gloss-entry-count">' +
+      '</p><div class="course-list"><button type="button" class="course-item" id="glossEntry"><span class="course-num">' +
+      glossTerms().length +
+      '</span><span class="course-txt"><b>' +
+      esc(t("gloss.open")) +
+      "</b><span>" +
       esc(t("gloss.count", { n: glossTerms().length })) +
-      "</span></button>";
+      "</span></span></button></div>";
     var readSet = cultureReadSet();
     var courseArts = COURSE_IDS.map(function (id) {
       return (
