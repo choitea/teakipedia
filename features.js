@@ -50,7 +50,7 @@
     return bridge() ? A.l10n(obj) : String(obj || "");
   }
 
-  /* ---------------- 밀크티·홍차 완제품 (쿠팡 검색 링크) ----------------
+  /* ---------------- 기타 — 구 밀크티·홍차 완제품 (쿠팡 검색 링크) ----------------
      발급받은 쿠팡파트너스 단축 링크가 없는 품목이라, 있는 척하는 가짜 링크
      대신 실제 쿠팡 검색 주소를 씁니다. paid:false 이므로 대가성 문구와 분리됩니다. */
   var SEARCH = "https://www.coupang.com/np/search?lptag=AF2343239&q=";
@@ -224,7 +224,7 @@
     { id: "leaf", key: "store.catLeaf", glyph: "葉" },
     { id: "teaware", key: "store.catTeaware", glyph: "具" },
     { id: "bag", key: "store.catBag", glyph: "包" },
-    { id: "milk", key: "store.catMilk", glyph: "奶" }
+    { id: "milk", key: "store.catMilk", glyph: "他" }
   ];
 
   function renderStoreCats() {
