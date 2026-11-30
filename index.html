@@ -248,6 +248,10 @@
         <svg class="theme-ic-sun" width="17" height="17" aria-hidden="true"><use href="#ic-sun" /></svg>
         <svg class="theme-ic-moon" width="17" height="17" aria-hidden="true"><use href="#ic-moon" /></svg>
       </button>
+      <!-- 글자 크기 버튼 — 누르면 보통·크게·아주 크게 선택 화면이 열립니다 -->
+      <button class="font-open" id="fontOpen" type="button" aria-haspopup="true" data-i18n-aria="font.title">
+        <span class="font-open-glyph" aria-hidden="true">가</span>
+      </button>
       <!-- 폰(899px 이하)에서만 보이는 언어 버튼 — 누르면 언어 선택 화면이 열립니다 -->
       <button class="lang-open" id="langOpen" type="button" aria-haspopup="true" data-i18n-aria="a11y.lang">
         <svg width="16" height="16" aria-hidden="true"><use href="#ic-globe" /></svg><span id="langOpenLabel">한국어</span>
@@ -274,6 +278,17 @@
         <span class="lang-picker-title" data-i18n="theme.title">화면 모드</span>
       </div>
       <div class="lang-picker-list" id="themePickerList"></div>
+    </div>
+
+    <!-- 글자 크기 선택 화면 -->
+    <div class="lang-picker" id="fontPicker" hidden role="dialog" aria-modal="true" data-i18n-aria="font.title">
+      <div class="lang-picker-head">
+        <button class="lang-picker-back" id="fontPickerBack" type="button" aria-label="Back">
+          <svg width="22" height="22" aria-hidden="true"><use href="#ic-arrow" /></svg>
+        </button>
+        <span class="lang-picker-title" data-i18n="font.title">글자 크기</span>
+      </div>
+      <div class="lang-picker-list" id="fontPickerList"></div>
     </div>
 
     <main class="viewport">

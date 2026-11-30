@@ -4984,10 +4984,78 @@
     closeThemePicker();
   }
 
+  /* ---------- 글자 크기 (보통 · 크게 · 아주 크게) ---------- */
+  var FONT_KEY = "teafai.font.v1";
+  var FONT_MODES = [
+    { id: "normal", key: "font.normal", scale: "1", glyph: 15 },
+    { id: "large", key: "font.large", scale: "1.15", glyph: 19 },
+    { id: "xlarge", key: "font.xlarge", scale: "1.3", glyph: 23 }
+  ];
+  var fontPref = storeGet(FONT_KEY, "normal");
+  if (fontPref !== "large" && fontPref !== "xlarge") fontPref = "normal";
+
+  function fontMode() {
+    for (var i = 0; i < FONT_MODES.length; i++)
+      if (FONT_MODES[i].id === fontPref) return FONT_MODES[i];
+    return FONT_MODES[0];
+  }
+
+  function applyFont() {
+    document.documentElement.setAttribute("data-font", fontPref);
+    if (document.body) document.body.style.zoom = fontMode().scale;
+    renderFontRows();
+  }
+
+  function renderFontRows() {
+    var list = $("#fontPickerList");
+    if (!list) return;
+    list.innerHTML = "";
+    FONT_MODES.forEach(function (mode) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "lang-row";
+      b.setAttribute("data-font-mode", mode.id);
+      b.setAttribute("aria-pressed", String(mode.id === fontPref));
+      var ic = document.createElement("span");
+      ic.className = "font-row-ic";
+      ic.style.fontSize = mode.glyph + "px";
+      ic.textContent = "가";
+      ic.setAttribute("aria-hidden", "true");
+      var span = document.createElement("span");
+      span.textContent = t(mode.key);
+      b.appendChild(ic);
+      b.appendChild(span);
+      if (mode.id === fontPref) {
+        var check = document.createElement("span");
+        check.className = "lang-row-check";
+        check.textContent = "✓";
+        check.setAttribute("aria-hidden", "true");
+        b.appendChild(check);
+      }
+      b.addEventListener("click", function () {
+        pickFont(mode.id);
+      });
+      list.appendChild(b);
+    });
+  }
+
+  function closeFontPicker() {
+    var p = $("#fontPicker");
+    if (p) p.hidden = true;
+  }
+
+  function pickFont(next) {
+    fontPref = next;
+    storeSet(FONT_KEY, next);
+    applyFont();
+    closeFontPicker();
+  }
+
   /* 폰용 언어 선택 화면과 헤더 언어 버튼의 현재 언어 표시를 맞춥니다 */
   function syncLangUI() {
     L.mountPicker($("#langPickerList"), lang, pickLang);
     renderThemeRows();
+    renderFontRows();
     var lbl = $("#langOpenLabel");
     if (lbl) lbl.textContent = L.LABEL[lang] || lang;
   }
@@ -5031,6 +5099,16 @@
       });
     var themeBackBtn = $("#themePickerBack");
     if (themeBackBtn) themeBackBtn.addEventListener("click", closeThemePicker);
+
+    applyFont();
+    var fontOpenBtn = $("#fontOpen");
+    if (fontOpenBtn)
+      fontOpenBtn.addEventListener("click", function () {
+        var p = $("#fontPicker");
+        if (p) p.hidden = false;
+      });
+    var fontBackBtn = $("#fontPickerBack");
+    if (fontBackBtn) fontBackBtn.addEventListener("click", closeFontPicker);
     if (themeMq && themeMq.addEventListener)
       themeMq.addEventListener("change", function () {
         if (themePref === "system") applyTheme();

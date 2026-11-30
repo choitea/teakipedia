@@ -10895,7 +10895,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "gloss.title": "Словарь терминов", "gloss.open": "Все термины" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31];
+
+  /* ── 2026-11 글자 크기 ── */
+  var V32 = {
+    "ko": { "font.title": "글자 크기", "font.normal": "보통", "font.large": "크게", "font.xlarge": "아주 크게" },
+    "en": { "font.title": "Text size", "font.normal": "Normal", "font.large": "Large", "font.xlarge": "Extra large" },
+    "zh-CN": { "font.title": "字体大小", "font.normal": "标准", "font.large": "大", "font.xlarge": "特大" },
+    "zh-TW": { "font.title": "字體大小", "font.normal": "標準", "font.large": "大", "font.xlarge": "特大" },
+    "ja": { "font.title": "文字サイズ", "font.normal": "標準", "font.large": "大", "font.xlarge": "特大" },
+    "hi": { "font.title": "अक्षरों का आकार", "font.normal": "सामान्य", "font.large": "बड़ा", "font.xlarge": "बहुत बड़ा" },
+    "th": { "font.title": "ขนาดตัวอักษร", "font.normal": "ปกติ", "font.large": "ใหญ่", "font.xlarge": "ใหญ่มาก" },
+    "vi": { "font.title": "Cỡ chữ", "font.normal": "Thường", "font.large": "Lớn", "font.xlarge": "Rất lớn" },
+    "ar": { "font.title": "حجم الخط", "font.normal": "عادي", "font.large": "كبير", "font.xlarge": "كبير جدًا" },
+    "ind": { "font.title": "Ukuran huruf", "font.normal": "Normal", "font.large": "Besar", "font.xlarge": "Sangat besar" },
+    "tur": { "font.title": "Yazı boyutu", "font.normal": "Normal", "font.large": "Büyük", "font.xlarge": "Çok büyük" },
+    "es": { "font.title": "Tamaño del texto", "font.normal": "Normal", "font.large": "Grande", "font.xlarge": "Muy grande" },
+    "fr": { "font.title": "Taille du texte", "font.normal": "Normale", "font.large": "Grande", "font.xlarge": "Très grande" },
+    "ms": { "font.title": "Saiz huruf", "font.normal": "Normal", "font.large": "Besar", "font.xlarge": "Sangat besar" },
+    "ru": { "font.title": "Размер текста", "font.normal": "Обычный", "font.large": "Крупный", "font.xlarge": "Очень крупный" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
