@@ -1268,7 +1268,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "말차",
-        oneLine: "맷돌로 한 시간에 40g만 갈아내는 잎 전체의 차 — 선명한 녹색 거품 아래 짙은 감칠맛과 끝의 쌉싸름함이 남습니다.",
+        oneLine: "멧돌로 곱게 갈아내어 잎 전체를 마시는 차 — 선명한 녹색 거품 아래 짙은 감칠맛과 끝의 쌉싸름함이 남습니다.",
         oxidation: "0%",
         ratioNote: "우스차 2g에 60ml, 고이차는 4g에 60ml",
         rounds: "1회",
