@@ -616,7 +616,7 @@
   /* 회원 게이팅 활성화 스위치 — Play Console에 구독 상품 3개를 등록·활성화한 뒤
      true로 바꾸면 파트너 목록 잠금과 구독 버튼이 켜집니다. 꺼져 있는 동안은
      오픈 무료 기간으로 전 기능이 열립니다. */
-  var MEMBERSHIP_LIVE = false;
+  var MEMBERSHIP_LIVE = true;
   function membershipLive() {
     return MEMBERSHIP_LIVE;
   }
