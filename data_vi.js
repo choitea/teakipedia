@@ -1746,6 +1746,38 @@ window.TEAFaiDataVi = (function () {
     "pairing": "Cà ri Nam Ấn, sandwich rau, trái cây cam quýt như cam và samosa kết hợp đẹp. Sự mát lạnh cam quýt, giống bạc hà của trà làm dịu cái cay của cà ri cay và để lại vị giác tươi mới. Món tráng miệng kem đậm sẽ làm phẳng sự tươi sáng đó, nên hãy giữ mọi thứ nhẹ nhàng.",
     "brewTip": "95 °C trong 3 phút. Uống đá cũng ngon."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Trà từ những sườn núi được tuyết nuôi dưỡng của Kangra, 'thung lũng của các vị thần' — chỉ làm theo phương pháp chính thống (orthodox), hương hoa và gỗ khô trên hậu vị ngọt, dịu hơn Darjeeling.",
+    "oxidation": "khoảng 90%",
+    "ratioNote": "2,5–3 g cho 250 ml",
+    "rounds": "2–3 lần pha",
+    "steepBasis": "90 °C trong 3 phút, sau đó 3½ và 4 phút.",
+    "origin": "Thung lũng Kangra ở Himachal Pradesh, Ấn Độ, trên sườn phía nam của dãy Dhauladhar, độ cao 900–1.400 m.",
+    "process": "Làm héo → vò → oxy hóa → sấy khô. Chỉ làm orthodox, không CTC.",
+    "story": "Các vườn trà ra đời sau khi Tiến sĩ Jameson kết luận năm 1849 rằng thung lũng hợp với cây trà, và lá Kangra đã giành huy chương tại London và Amsterdam từ năm 1886 đến 1895. Đây là chỉ dẫn địa lý (GI) số 25 của Ấn Độ (2005) và giữ vị thế PGI của EU từ năm 2023.",
+    "flavor": "Hoa và gỗ khô, chút hương trái cây nhẹ ở vụ đầu, hậu vị ngọt. Hương thơm dịu hơn Darjeeling, nhưng nước trà hơi sâu hơn và thân vị đầy hơn.",
+    "pairing": "Bánh scone, tart mơ hoặc đào, gà nướng và bánh quy hạt đều hợp. Hương hoa và gỗ khô của trà nâng vị béo của bơ một cách nhẹ nhàng, và thân vị đầy hơn Darjeeling cũng dễ dàng đi cùng thịt nướng. Gia vị cay mạnh sẽ che mất hương hoa tinh tế.",
+    "brewTip": "90 °C trong 3 phút. Uống không sữa để giữ hương hoa.",
+    "keep": "Đóng kín, giữ nơi mát và tối; lá orthodox có hương nhẹ, nên dùng hết trong khoảng sáu tháng.",
+    "keywords": "Kangra hồng trà Himachal Pradesh Ấn Độ Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Hồng trà từ Munnar thuộc dãy Western Ghats ở độ cao 950–2.600 m — hương bánh quy và mạch nha trong trẻo, nước trà vàng óng có chiều sâu màu cam, và sức mạnh tươi mát trên thân vị tròn đầy.",
+    "oxidation": "khoảng 95%",
+    "ratioNote": "2,5 g cho 250 ml",
+    "rounds": "2–3 lần pha",
+    "steepBasis": "90–95 °C trong 3 phút, sau đó 3½ và 4 phút.",
+    "origin": "Munnar ở Kerala, Ấn Độ, thuộc dãy Western Ghats ở độ cao 950–2.600 m; những vườn trà gần 2.200 m khiến nơi đây là một trong những vùng trà cao nhất thế giới.",
+    "process": "Làm héo → vò → oxy hóa → sấy khô. Munnar làm cả trà CTC lẫn orthodox, và lá orthodox của nơi này được đánh giá cao.",
+    "story": "Việc khai phá bắt đầu ở đồi Kannan Devan năm 1877 và cây trà đầu tiên được trồng năm 1880; Finlay mua lại các điền trang năm 1895, và công ty Kannan Devan, thành lập năm 1897, đã xây dựng các điền trang lớn. Ngày nay khoảng 13.000 hecta quanh Munnar cho sản lượng khoảng 27 triệu kg mỗi năm.",
+    "flavor": "Bánh quy ngọt và mạch nha nhẹ, nước trà vàng óng có chiều sâu màu cam, sự tươi mát sống động trên thân vị tròn, vị ngọt còn đọng lại.",
+    "pairing": "Trà sữa, masala chai, món ăn vặt Nam Ấn như samosa và parotta, cùng bánh mì nướng phết bơ đều hợp. Hương bánh quy và mạch nha của trà gặp vị ngọt của sữa, và sự tươi mát cắt đi độ dầu của món chiên. Món cá tinh tế có thể bị lấn át, nên đừng pha quá đậm cho chúng.",
+    "brewTip": "90–95 °C trong 3 phút; pha trà sữa dùng 4 g cho 150 ml và pha đậm hơn.",
+    "keep": "Đóng kín và giữ khô; hương bánh quy giữ được khoảng một năm nếu tránh ẩm.",
+    "keywords": "Munnar hồng trà Kerala Nam Ấn Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": " 'Sâm panh của Ceylon' từ những vườn trà cao nhất của nó ở 1.800 m — không khí mát giữ cam quýt, hoa trắng và chút bạc hà tươi sáng, tinh tế.",
