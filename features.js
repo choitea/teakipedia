@@ -237,9 +237,16 @@
       btn.className = "chip small";
       btn.setAttribute("aria-pressed", String(storeState.cat === c.id));
       if (c.img) {
-        btn.innerHTML =
-          '<img class="cat-chip-img" src="' + c.img + '" alt="" loading="lazy" decoding="async" width="18" height="18" /><span></span>';
-        btn.lastChild.textContent = t(c.key);
+        var catIm = document.createElement("img");
+        catIm.className = "cat-chip-img";
+        catIm.src = c.img;
+        catIm.alt = "";
+        catIm.width = 18;
+        catIm.height = 18;
+        btn.appendChild(catIm);
+        var catLb = document.createElement("span");
+        catLb.textContent = t(c.key);
+        btn.appendChild(catLb);
       } else {
         btn.textContent = t(c.key);
       }
