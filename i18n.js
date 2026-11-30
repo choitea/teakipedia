@@ -10775,7 +10775,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "apply.bizCert": "Свидетельство о регистрации бизнеса", "apply.bizCertHint": "Для заявок чайных и производителей загрузите фото или PDF свидетельства о регистрации бизнеса.", "apply.bizCertBad": "Разрешены только файлы изображений или PDF.", "apply.bizCertBig": "Файл слишком большой. Пожалуйста, не более 10 МБ." }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25];
+
+  /* ── 2026-11 전자책 링크를 엣시 샵으로 교체 ── */
+  var V26 = {
+    "ko": { "ch.bookTitle": "전자책 — 엣시 샵 TEAKIPEDIA", "ch.bookSub": "영어 전자책 2권 · 차 우리기 차트 포스터" },
+    "en": { "ch.bookTitle": "E-books — Etsy shop TEAKIPEDIA", "ch.bookSub": "Two English e-books · tea brewing chart poster" },
+    "zh-CN": { "ch.bookTitle": "电子书 — Etsy 商店 TEAKIPEDIA", "ch.bookSub": "两本英文电子书 · 冲茶图表海报" },
+    "zh-TW": { "ch.bookTitle": "電子書 — Etsy 商店 TEAKIPEDIA", "ch.bookSub": "兩本英文電子書 · 沖茶圖表海報" },
+    "ja": { "ch.bookTitle": "電子書籍 — Etsyショップ TEAKIPEDIA", "ch.bookSub": "英語の電子書籍2冊 · お茶の淹れ方チャートポスター" },
+    "hi": { "ch.bookTitle": "ई-बुक — Etsy शॉप TEAKIPEDIA", "ch.bookSub": "दो अंग्रेज़ी ई-बुक · चाय बनाने का चार्ट पोस्टर" },
+    "th": { "ch.bookTitle": "อีบุ๊ก — ร้าน Etsy TEAKIPEDIA", "ch.bookSub": "อีบุ๊กภาษาอังกฤษ 2 เล่ม · โปสเตอร์ตารางการชงชา" },
+    "vi": { "ch.bookTitle": "Sách điện tử — Cửa hàng Etsy TEAKIPEDIA", "ch.bookSub": "Hai sách điện tử tiếng Anh · áp phích biểu đồ pha trà" },
+    "ar": { "ch.bookTitle": "كتب إلكترونية — متجر Etsy TEAKIPEDIA", "ch.bookSub": "كتابان إلكترونيان بالإنجليزية · ملصق جدول تحضير الشاي" },
+    "ind": { "ch.bookTitle": "E-book — Toko Etsy TEAKIPEDIA", "ch.bookSub": "Dua e-book bahasa Inggris · poster tabel penyeduhan teh" },
+    "tur": { "ch.bookTitle": "E-kitaplar — Etsy mağazası TEAKIPEDIA", "ch.bookSub": "İki İngilizce e-kitap · çay demleme tablosu posteri" },
+    "es": { "ch.bookTitle": "Libros electrónicos — Tienda Etsy TEAKIPEDIA", "ch.bookSub": "Dos libros electrónicos en inglés · póster de tabla de infusión" },
+    "fr": { "ch.bookTitle": "E-books — Boutique Etsy TEAKIPEDIA", "ch.bookSub": "Deux e-books en anglais · affiche du tableau d'infusion" },
+    "ms": { "ch.bookTitle": "E-buku — Kedai Etsy TEAKIPEDIA", "ch.bookSub": "Dua e-buku bahasa Inggeris · poster carta bancuhan teh" },
+    "ru": { "ch.bookTitle": "Электронные книги — магазин Etsy TEAKIPEDIA", "ch.bookSub": "Две электронные книги на английском · постер-таблица заваривания чая" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
