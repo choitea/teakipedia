@@ -10755,7 +10755,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "member.claimNow": "Займите своё место сейчас" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24];
+
+  /* ── 2026-11 사업자등록증 업로드 문구 ── */
+  var V25 = {
+    "ko": { "apply.bizCert": "사업자등록증", "apply.bizCertHint": "찻집·제조사 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.", "apply.bizCertBad": "이미지 또는 PDF 파일만 올릴 수 있어요.", "apply.bizCertBig": "파일이 너무 큽니다. 10MB 이하로 올려 주세요." },
+    "en": { "apply.bizCert": "Business registration certificate", "apply.bizCertHint": "For tea house and maker applications, upload a photo or PDF of your business registration certificate.", "apply.bizCertBad": "Only image or PDF files are allowed.", "apply.bizCertBig": "The file is too large. Please keep it under 10MB." },
+    "zh-CN": { "apply.bizCert": "营业执照", "apply.bizCertHint": "茶馆·厂商入驻申请时，请上传营业执照照片或PDF。", "apply.bizCertBad": "只能上传图片或PDF文件。", "apply.bizCertBig": "文件太大，请控制在10MB以内。" },
+    "zh-TW": { "apply.bizCert": "營業執照", "apply.bizCertHint": "茶館·廠商入駐申請時，請上傳營業執照照片或PDF。", "apply.bizCertBad": "只能上傳圖片或PDF檔案。", "apply.bizCertBig": "檔案太大，請控制在10MB以內。" },
+    "ja": { "apply.bizCert": "事業者登録証", "apply.bizCertHint": "茶館・メーカー入店申請時は、事業者登録証の写真またはPDFをアップロードしてください。", "apply.bizCertBad": "画像またはPDFファイルのみアップロードできます。", "apply.bizCertBig": "ファイルが大きすぎます。10MB以下にしてください。" },
+    "hi": { "apply.bizCert": "व्यवसाय पंजीकरण प्रमाणपत्र", "apply.bizCertHint": "चाय घर और निर्माता आवेदन के लिए अपने व्यवसाय पंजीकरण प्रमाणपत्र की फोटो या PDF अपलोड करें।", "apply.bizCertBad": "केवल छवि या PDF फ़ाइलें ही मान्य हैं।", "apply.bizCertBig": "फ़ाइल बहुत बड़ी है। कृपया 10MB से कम रखें।" },
+    "th": { "apply.bizCert": "ใบจดทะเบียนธุรกิจ", "apply.bizCertHint": "สำหรับการสมัครร้านน้ำชาและผู้ผลิต โปรดอัปโหลดรูปหรือ PDF ของใบจดทะเบียนธุรกิจ", "apply.bizCertBad": "อัปโหลดได้เฉพาะไฟล์รูปภาพหรือ PDF เท่านั้น", "apply.bizCertBig": "ไฟล์ใหญ่เกินไป โปรดใช้ไฟล์ไม่เกิน 10MB" },
+    "vi": { "apply.bizCert": "Giấy đăng ký kinh doanh", "apply.bizCertHint": "Đối với đơn đăng ký phòng trà và nhà sản xuất, hãy tải lên ảnh hoặc PDF giấy đăng ký kinh doanh của bạn.", "apply.bizCertBad": "Chỉ chấp nhận tệp hình ảnh hoặc PDF.", "apply.bizCertBig": "Tệp quá lớn. Vui lòng giữ dưới 10MB." },
+    "ar": { "apply.bizCert": "شهادة تسجيل النشاط التجاري", "apply.bizCertHint": "لطلبات غرف الشاي والصانعين، حمّل صورة أو PDF لشهادة تسجيل نشاطك التجاري.", "apply.bizCertBad": "يُسمح فقط بملفات الصور أو PDF.", "apply.bizCertBig": "الملف كبير جدًا. يُرجى إبقاؤه أقل من 10MB." },
+    "ind": { "apply.bizCert": "Sertifikat pendaftaran usaha", "apply.bizCertHint": "Untuk pengajuan kedai teh dan pembuat, unggah foto atau PDF sertifikat pendaftaran usaha Anda.", "apply.bizCertBad": "Hanya file gambar atau PDF yang diperbolehkan.", "apply.bizCertBig": "File terlalu besar. Harap di bawah 10MB." },
+    "tur": { "apply.bizCert": "İşletme kayıt belgesi", "apply.bizCertHint": "Çay evi ve üretici başvuruları için işletme kayıt belgenizin fotoğrafını veya PDF'sini yükleyin.", "apply.bizCertBad": "Yalnızca resim veya PDF dosyalarına izin verilir.", "apply.bizCertBig": "Dosya çok büyük. Lütfen 10MB altında tutun." },
+    "es": { "apply.bizCert": "Certificado de registro comercial", "apply.bizCertHint": "Para solicitudes de salones de té y fabricantes, sube una foto o PDF de tu certificado de registro comercial.", "apply.bizCertBad": "Solo se permiten archivos de imagen o PDF.", "apply.bizCertBig": "El archivo es demasiado grande. Mantenlo por debajo de 10MB." },
+    "fr": { "apply.bizCert": "Certificat d'enregistrement d'entreprise", "apply.bizCertHint": "Pour les candidatures de salons de thé et de fabricants, téléversez une photo ou un PDF de votre certificat d'enregistrement.", "apply.bizCertBad": "Seuls les fichiers image ou PDF sont autorisés.", "apply.bizCertBig": "Le fichier est trop volumineux. Merci de rester sous 10 Mo." },
+    "ms": { "apply.bizCert": "Sijil pendaftaran perniagaan", "apply.bizCertHint": "Untuk permohonan rumah teh dan pembuat, muat naik foto atau PDF sijil pendaftaran perniagaan anda.", "apply.bizCertBad": "Hanya fail imej atau PDF dibenarkan.", "apply.bizCertBig": "Fail terlalu besar. Sila kekalkan di bawah 10MB." },
+    "ru": { "apply.bizCert": "Свидетельство о регистрации бизнеса", "apply.bizCertHint": "Для заявок чайных и производителей загрузите фото или PDF свидетельства о регистрации бизнеса.", "apply.bizCertBad": "Разрешены только файлы изображений или PDF.", "apply.bizCertBig": "Файл слишком большой. Пожалуйста, не более 10 МБ." }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

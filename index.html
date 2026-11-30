@@ -771,6 +771,12 @@
               <textarea id="applyLinks" maxlength="300" placeholder="예: instagram.com/..., map.naver.com/..." data-i18n-ph="apply.ph.links"></textarea>
             </div>
             <div class="field">
+              <label for="applyBizCert" data-i18n="apply.bizCert">사업자등록증</label>
+              <p class="field-hint" data-i18n="apply.bizCertHint">찻집·제조사 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.</p>
+              <input type="file" id="applyBizCert" accept="image/*,.pdf" />
+              <div class="cert-preview" id="applyCertPreview" hidden></div>
+            </div>
+            <div class="field">
               <label for="applyMemo" data-i18n="apply.memo">신청자 메모</label>
               <textarea id="applyMemo" maxlength="1000" placeholder="소개하고 싶은 점, 원하는 플랜, 문의" data-i18n-ph="apply.ph.memo"></textarea>
             </div>

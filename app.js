@@ -2821,6 +2821,7 @@
   var cafeState = { q: "", region: "all", tag: "all", open: null };
   var commState = { filter: "all", type: "review", rating: 0, reportId: null, reportReason: "spam", reportFocus: null };
   var applyState = { plan: null, tags: [], result: null };
+  var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
   /* 취향 태그 가운데 화면에 보여 줄 8개 (TRAITS 어휘와 같습니다) */
   var TAG_KEYS = ["a-floral", "a-fruit", "a-roast", "a-grass", "a-malt", "a-herb", "k-sweet", "k-crisp"];
@@ -4265,7 +4266,11 @@
       hours: ($("#applyHours") || {}).value || "",
       contact: ($("#applyContact") || {}).value || "",
       links: ($("#applyLinks") || {}).value || "",
-      memo: ($("#applyMemo") || {}).value || ""
+      memo: ($("#applyMemo") || {}).value || "",
+      bizCert: applyCert
+        ? { name: applyCert.name, size: applyCert.size, type: applyCert.type }
+        : null,
+      bizCertData: applyCert ? applyCert.dataUrl : null
     };
   }
 
@@ -4298,6 +4303,7 @@
           .join(", ")
     );
     L1.push(t("apply.contact") + ": " + app.contact);
+    if (app.bizCert) L1.push(t("apply.bizCert") + ": " + app.bizCert.name);
     L1.push(t("apply.links") + ": " + app.links);
     L1.push(t("apply.memo") + ": " + app.memo);
     return L1.join("\n");
@@ -4381,6 +4387,78 @@
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
+
+  /* 사업자등록증 첨부 — 이미지는 긴 변 1200px JPEG로 줄여 신청 기록에 보관합니다 */
+  function handleCertFile(input) {
+    var preview = $("#applyCertPreview");
+    var file = input.files && input.files[0];
+    if (!file) {
+      applyCert = null;
+      if (preview) {
+        preview.hidden = true;
+        preview.innerHTML = "";
+      }
+      return;
+    }
+    var isPdf =
+      file.type === "application/pdf" || /\.pdf$/i.test(file.name || "");
+    var isImg = (file.type || "").indexOf("image/") === 0;
+    if (!isImg && !isPdf) {
+      toast(t("apply.bizCertBad"));
+      input.value = "";
+      return;
+    }
+    if (file.size > 10 * 1024 * 1024) {
+      toast(t("apply.bizCertBig"));
+      input.value = "";
+      return;
+    }
+    var showPreview = function (dataUrl) {
+      if (!preview) return;
+      preview.innerHTML = "";
+      if (dataUrl) {
+        var img = document.createElement("img");
+        img.src = dataUrl;
+        img.alt = file.name;
+        preview.appendChild(img);
+      }
+      var cap = document.createElement("span");
+      cap.textContent =
+        file.name + " · " + Math.max(1, Math.round(file.size / 1024)) + "KB";
+      preview.appendChild(cap);
+      preview.hidden = false;
+    };
+    if (isPdf) {
+      applyCert = { name: file.name, size: file.size, type: "application/pdf", dataUrl: null };
+      showPreview(null);
+      return;
+    }
+    var url = URL.createObjectURL(file);
+    var image = new Image();
+    image.onload = function () {
+      try {
+        var scale = Math.min(1, 1200 / Math.max(image.width, image.height));
+        var canvas = document.createElement("canvas");
+        canvas.width = Math.round(image.width * scale);
+        canvas.height = Math.round(image.height * scale);
+        canvas.getContext("2d").drawImage(image, 0, 0, canvas.width, canvas.height);
+        var dataUrl = canvas.toDataURL("image/jpeg", 0.75);
+        applyCert = { name: file.name, size: file.size, type: "image/jpeg", dataUrl: dataUrl };
+        showPreview(dataUrl);
+      } catch (e) {
+        applyCert = { name: file.name, size: file.size, type: file.type, dataUrl: null };
+        showPreview(null);
+      }
+      URL.revokeObjectURL(url);
+    };
+    image.onerror = function () {
+      URL.revokeObjectURL(url);
+      toast(t("apply.bizCertBad"));
+      input.value = "";
+    };
+    image.src = url;
+  }
+
   function bindApply() {
     $$("[data-apply-open]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -4398,6 +4476,13 @@
         if (modal && !modal.hidden) closeApply();
       }
     });
+
+    var certInput = $("#applyBizCert");
+    if (certInput) {
+      certInput.addEventListener("change", function () {
+        handleCertFile(certInput);
+      });
+    }
 
     var form = $("#applyForm");
     if (!form) return;

@@ -204,6 +204,7 @@ window.TeaFaiSupabase = (function () {
     if (a.menu) lines.push("[대표 차] " + a.menu);
     if (a.tags && a.tags.length) lines.push("[취향 태그] " + a.tags.join(", "));
     if (a.links) lines.push("[SNS·지도] " + a.links);
+    if (a.bizCert) lines.push("[사업자등록증] " + a.bizCert.name + " (" + Math.round((a.bizCert.size || 0) / 1024) + "KB 첨부)");
     if (a.memo) lines.push("[메모] " + a.memo);
     return {
       shop_name: String(a.shopName || "").slice(0, 80),
