@@ -1746,6 +1746,38 @@ window.TEAFaiDataId = (function () {
     "pairing": "Kari India Selatan, sandwich sayuran, buah jeruk seperti jeruk manis, dan samosa berpadu apik. Kesejukan jeruk dan mirip mint-nya meredakan panas kari pedas dan membuat mulut segar. Hidangan penutup krim berat akan meratakan kecerahan itu, jadi jagalah tetap ringan.",
     "brewTip": "95 °C selama 3 menit. Enak disajikan dingin."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Teh dari lereng Kangra yang dialiri salju, 'lembah para dewa' — dibuat hanya dengan metode ortodoks, bunga dan kayu kering di atas akhir rasa manis, lebih lembut daripada Darjeeling.",
+    "oxidation": "sekitar 90%",
+    "ratioNote": "2,5–3 g untuk 250 ml",
+    "rounds": "2–3 seduhan",
+    "steepBasis": "90 °C selama 3 menit, lalu 3½ dan 4.",
+    "origin": "Lembah Kangra di Himachal Pradesh, India, di lereng selatan rangkaian Dhauladhar pada ketinggian 900–1.400 m.",
+    "process": "Pelayuan → penggulungan → oksidasi → pengeringan. Hanya ortodoks; tanpa CTC.",
+    "story": "Kebun-kebun menyusul penilaian Dr Jameson pada 1849 bahwa lembah ini cocok untuk teh, dan daun Kangra memenangkan medali di London dan Amsterdam antara 1886 dan 1895. Teh ini adalah Indikasi Geografis No. 25 India (2005) dan menyandang status indikasi geografis terlindungi Uni Eropa sejak 2023.",
+    "flavor": "Bunga dan kayu kering, sentuhan buah ringan pada petikan pertama, akhir rasa manis. Aromanya lebih lembut daripada Darjeeling, dengan warna seduhan sedikit lebih dalam dan bodi lebih penuh.",
+    "pairing": "Scone, tart aprikot atau persik, ayam panggang, dan kue kacang cocok sekali. Bunga dan kayu keringnya menyangga rasa mentega dengan lembut, dan bodinya yang lebih penuh daripada Darjeeling mudah berpadu dengan daging panggang. Bumbu pedas yang kuat akan menutupi aroma bunga yang halus.",
+    "brewTip": "90 °C selama 3 menit. Minum tanpa susu agar aroma bunganya terjaga.",
+    "keep": "Segel dan simpan di tempat sejuk dan gelap; daun ortodoks aromanya ringan, jadi habiskan dalam waktu sekitar enam bulan.",
+    "keywords": "Kangra teh hitam Himachal Pradesh India ortodoks Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Teh hitam dari Munnar di Ghats Barat pada ketinggian 950–2.600 m — aroma biskuit dan malt yang bersih, seduhan keemasan dengan kedalaman oranye, dan kekuatan segar di atas bodi yang bulat.",
+    "oxidation": "sekitar 95%",
+    "ratioNote": "2,5 g untuk 250 ml",
+    "rounds": "2–3 seduhan",
+    "steepBasis": "90–95 °C selama 3 menit, lalu 3½ dan 4.",
+    "origin": "Munnar di Kerala, India, di Ghats Barat pada ketinggian 950–2.600 m; kebun di dekat 2.200 m menjadikannya salah satu kawasan teh tertinggi di dunia.",
+    "process": "Pelayuan → penggulungan → oksidasi → pengeringan. Munnar membuat teh CTC dan ortodoks, dan daun ortodoksnya dihargai baik.",
+    "story": "Pembukaan lahan dimulai di perbukitan Kannan Devan pada 1877 dan teh pertama ditanam pada 1880; Finlay membeli perkebunan-perkebunan itu pada 1895, dan perusahaan Kannan Devan, yang dibentuk pada 1897, membangun perkebunan besar. Kini sekitar 13.000 hektare di sekitar Munnar menghasilkan sekitar 27 juta kg per tahun.",
+    "flavor": "Biskuit manis dan malt ringan, seduhan keemasan dengan kedalaman oranye, kesegaran yang hidup di atas bodi bulat, rasa manis yang tinggal.",
+    "pairing": "Teh susu, masala chai, camilan India Selatan seperti samosa dan parotta, serta roti panggang bermentega cocok sekali. Biskuit dan maltnya bertemu manisnya susu, dan kesegarannya memotong minyak gorengan. Hidangan ikan yang halus bisa tertindih, jadi jangan seduh terlalu pekat untuknya.",
+    "brewTip": "90–95 °C selama 3 menit; untuk teh susu gunakan 4 g untuk 150 ml dan seduh lebih pekat.",
+    "keep": "Segel dan simpan kering; aroma biskuitnya bertahan sekitar satu tahun jauh dari kelembapan.",
+    "keywords": "Munnar teh hitam Kerala India Selatan Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": "‘Sampanye-nya Ceylon’ dari kebun tertingginya pada 1.800 m — udara sejuk menjaga jeruk, bunga putih, dan sentuhan mint tetap cerah dan halus.",

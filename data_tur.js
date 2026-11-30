@@ -1750,6 +1750,38 @@ window.TEAFaiDataTur = (function () {
     "pairing": "Güney Hindistan körisi, sandviçler, meyve.",
     "brewTip": "95 °C'de 3 dakika. Buzlu da güzeldir."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Tanrılar vadisi Kangra'nın karla beslenen yamaçlarından çay — yalnızca ortodoks yöntemle yapılır, tatlı bir bitişin üzerinde çiçekler ve kuru odun, Darjeeling'den daha yumuşak.",
+    "oxidation": "yaklaşık 90%",
+    "ratioNote": "250 ml için 2,5–3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "90 °C'de 3 dakika, sonra 3½ ve 4 dakika.",
+    "origin": "Hindistan'da Himachal Pradesh'in Kangra vadisi, Dhauladhar silsilesinin güney yamaçlarında 900–1.400 m.",
+    "process": "Soldurma → kıvırma → oksidasyon → kurutma. Yalnızca ortodoks; CTC yok.",
+    "story": "Bahçeler, Dr Jameson'ın 1849'da vadinin çaya uygun olduğu hükmünün ardından kuruldu ve Kangra yaprağı 1886 ile 1895 arasında Londra ve Amsterdam'da madalyalar kazandı. Hindistan'ın 25 numaralı coğrafi işaretidir (2005) ve 2023'ten beri AB korumalı coğrafi işaret statüsüne sahiptir.",
+    "flavor": "Çiçekler ve kuru odun, ilk hasatta hafif bir meyve notası, tatlı bir bitiş. Aroması Darjeeling'den yumuşak, dem rengi biraz daha derin ve gövdesi daha dolgun.",
+    "pairing": "Scone, kayısı veya şeftali tartı, fırında tavuk ve kuruyemişli kurabiyeler iyi gider. Çiçekleri ve kuru odunu tereyağı zenginliğini nazikçe taşır, Darjeeling'den dolgun gövdesi kızarmış etle de rahatça oturur. Güçlü baharatlı çeşniler ince çiçek aromalarını örter.",
+    "brewTip": "90 °C'de 3 dakika. Çiçek aromalarını korumak için sütsüz için.",
+    "keep": "Ağzını kapatıp serin ve karanlıkta saklayın; ortodoks yaprağın aroması hafiftir, yaklaşık altı ay içinde bitirin.",
+    "keywords": "Kangra siyah çay Himachal Pradesh Hindistan ortodoks Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Batı Gatlar'da 950–2.600 m'deki Munnar'dan siyah çay — temiz bir bisküvi ve malt kokusu, turuncu derinlikli altın dem rengi ve yuvarlak bir gövde üzerinde canlı bir güç.",
+    "oxidation": "yaklaşık 95%",
+    "ratioNote": "250 ml için 2,5 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "90–95 °C'de 3 dakika, sonra 3½ ve 4 dakika.",
+    "origin": "Hindistan'da Kerala'nın Munnar kasabası, Batı Gatlar'da 950–2.600 m; 2.200 m civarındaki bahçeler burayı dünyanın en yüksek çay bölgelerinden biri yapar.",
+    "process": "Soldurma → kıvırma → oksidasyon → kurutma. Munnar hem CTC hem ortodoks çay yapar ve ortodoks yaprağı beğenilir.",
+    "story": "Kannan Devan tepelerinde temizlik 1877'de başladı ve ilk çay 1880'de dikildi; Finlay 1895'te mülkleri satın aldı, 1897'de kurulan Kannan Devan şirketi büyük mülkleri inşa etti. Bugün Munnar çevresindeki yaklaşık 13.000 hektar yılda yaklaşık 27 milyon kg verir.",
+    "flavor": "Tatlı bisküvi ve hafif malt, turuncu derinlikli altın dem rengi, yuvarlak gövde üzerinde canlı bir ferahlık, kalıcı bir tatlılık.",
+    "pairing": "Sütlü çay, masala chai, samosa ve parotta gibi Güney Hindistan atıştırmalıkları ve tereyağlı tost iyi gider. Bisküvi ve maltı sütün tatlılığıyla buluşur, ferahlığı kızarmış atıştırmalıkların yağını keser. Narin balık yemekleri ezilebilir, onlar için çok koyu demlemeyin.",
+    "brewTip": "90–95 °C'de 3 dakika; sütlü çay için 150 ml'ye 4 g kullanıp daha koyu demleyin.",
+    "keep": "Ağzını kapatıp kuru saklayın; bisküvi kokusu nemden uzakta yaklaşık bir yıl dayanır.",
+    "keywords": "Munnar siyah çay Kerala Güney Hindistan Batı Gatlar Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": "1.800 m'deki en yüksek bahçelerinden 'Seylan'ın şampanyası' — serin hava narenciye, beyaz çiçekler ve bir nane dokunuşunu parlak ve narin tutar.",

@@ -1750,6 +1750,38 @@ window.TEAFaiDataFr = (function () {
     "pairing": "Curry du sud de l'Inde, sandwichs, fruits.",
     "brewTip": "95 °C pendant 3 minutes. Bon glacé aussi."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Thé des pentes nourries par la neige de Kangra, la « vallée des dieux » — élaboré uniquement selon la méthode orthodoxe, fleurs et bois sec sur une finale douce, plus doux que le Darjeeling.",
+    "oxidation": "environ 90%",
+    "ratioNote": "2,5 à 3 g pour 250 ml",
+    "rounds": "2 à 3 infusions",
+    "steepBasis": "90 °C pendant 3 minutes, puis 3½ et 4.",
+    "origin": "La vallée de Kangra dans l'Himachal Pradesh, en Inde, sur les pentes sud de la chaîne du Dhauladhar, à 900–1 400 m.",
+    "process": "Flétrissage → roulage → oxydation → séchage. Méthode orthodoxe uniquement ; pas de CTC.",
+    "story": "Les jardins suivirent l'avis du Dr Jameson en 1849, selon lequel la vallée convenait au thé, et la feuille de Kangra remporta des médailles à Londres et à Amsterdam entre 1886 et 1895. C'est l'indication géographique n° 25 de l'Inde (2005) et elle bénéficie du statut d'IGP de l'UE depuis 2023.",
+    "flavor": "Fleurs et bois sec, une légère note fruitée à la première récolte, une finale douce. Plus doux en arôme que le Darjeeling, avec une liqueur un peu plus profonde et plus de corps.",
+    "pairing": "Scones, tartes à l'abricot ou à la pêche, poulet rôti et biscuits aux noix s'accordent bien. Ses fleurs et son bois sec portent le beurre en douceur, et un corps plus plein que le Darjeeling va bien avec la viande rôtie. Un assaisonnement épicé fort couvrirait les délicates notes florales.",
+    "brewTip": "90 °C pendant 3 minutes. Buvez-le sans lait pour garder les notes florales.",
+    "keep": "Scellez et gardez au frais et à l'obscurité ; la feuille orthodoxe a un arôme léger, finissez-la en six mois environ.",
+    "keywords": "Kangra thé noir Himachal Pradesh Inde orthodoxe Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Thé noir de Munnar, dans les Ghâts occidentaux, à 950–2 600 m — un parfum net de biscuit et de malt, une liqueur dorée à fond orangé, et une force vive sur un corps rond.",
+    "oxidation": "environ 95%",
+    "ratioNote": "2,5 g pour 250 ml",
+    "rounds": "2 à 3 infusions",
+    "steepBasis": "90–95 °C pendant 3 minutes, puis 3½ et 4.",
+    "origin": "Munnar, au Kerala, en Inde, dans les Ghâts occidentaux, à 950–2 600 m ; des jardins proches de 2 200 m en font l'une des régions de thé les plus hautes du monde.",
+    "process": "Flétrissage → roulage → oxydation → séchage. Munnar produit des thés CTC et orthodoxes, et sa feuille orthodoxe est bien réputée.",
+    "story": "Le défrichement commença dans les collines de Kannan Devan en 1877 et le premier thé fut planté en 1880 ; Finlay racheta les domaines en 1895, et la société Kannan Devan, fondée en 1897, construisit les grands domaines. Aujourd'hui, environ 13 000 hectares autour de Munnar produisent quelque 27 millions de kg par an.",
+    "flavor": "Biscuit doux et malt léger, liqueur dorée à fond orangé, vivacité fraîche sur un corps rond, une douceur persistante.",
+    "pairing": "Le thé au lait, le masala chai, les en-cas du sud de l'Inde comme les samosas et le parotta, et le pain grillé beurré s'accordent bien. Son biscuit et son malt rencontrent la douceur du lait, et sa vivacité tranche le gras des fritures. Les plats de poisson délicats peuvent être écrasés, ne le préparez donc pas trop fort pour eux.",
+    "brewTip": "90–95 °C pendant 3 minutes ; pour le thé au lait, utilisez 4 g pour 150 ml et préparez-le plus fort.",
+    "keep": "Scellez et gardez au sec ; le parfum de biscuit tient environ un an à l'abri de l'humidité.",
+    "keywords": "Munnar thé noir Kerala sud de l'Inde Ghâts occidentaux Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": "Le « champagne de Ceylan », de ses jardins les plus hauts à 1 800 m — l'air frais garde agrumes, fleurs blanches et une touche de menthe vifs et délicats.",

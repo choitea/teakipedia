@@ -1750,6 +1750,38 @@ window.TEAFaiDataEs = (function () {
     "pairing": "Curry del sur de India, sándwiches, fruta.",
     "brewTip": "95 °C durante 3 minutos. Queda bien helado."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Té de las laderas alimentadas por la nieve de Kangra, el 'valle de los dioses': elaborado solo con el método ortodoxo, flores y madera seca sobre un final dulce, más suave que el Darjeeling.",
+    "oxidation": "aprox. 90%",
+    "ratioNote": "2,5–3 g por 250 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "90 °C durante 3 minutos, luego 3½ y 4.",
+    "origin": "El valle de Kangra en Himachal Pradesh, India, en las laderas meridionales de la cordillera Dhauladhar, a 900–1.400 m.",
+    "process": "Marchitado → enrollado → oxidación → secado. Solo método ortodoxo; sin CTC.",
+    "story": "Los jardines siguieron el dictamen del Dr. Jameson en 1849 de que el valle era apto para el té, y la hoja de Kangra ganó medallas en Londres y Ámsterdam entre 1886 y 1895. Es la indicación geográfica n.º 25 de la India (2005) y tiene el estatus de IGP de la UE desde 2023.",
+    "flavor": "Flores y madera seca, una ligera nota frutal en la primera cosecha, un final dulce. Más suave en aroma que el Darjeeling, con un licor algo más profundo y más cuerpo.",
+    "pairing": "Scones, tartas de albaricoque o melocotón, pollo asado y galletas de frutos secos combinan bien. Sus flores y madera seca acompañan la mantequilla con suavidad, y un cuerpo más lleno que el Darjeeling encaja bien con la carne asada. Los condimentos picantes fuertes taparían los delicados florales.",
+    "brewTip": "90 °C durante 3 minutos. Tómalo sin leche para conservar los florales.",
+    "keep": "Sella y guarda en un lugar fresco y oscuro; la hoja ortodoxa tiene un aroma ligero, así que consúmela en unos seis meses.",
+    "keywords": "Kangra té negro Himachal Pradesh India ortodoxo Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Té negro de Munnar, en los Ghats occidentales, a 950–2.600 m: un aroma limpio a galleta y malta, licor dorado con un fondo anaranjado y fuerza vivaz sobre un cuerpo redondo.",
+    "oxidation": "aprox. 95%",
+    "ratioNote": "2,5 g por 250 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "90–95 °C durante 3 minutos, luego 3½ y 4.",
+    "origin": "Munnar, en Kerala, India, en los Ghats occidentales, a 950–2.600 m; los jardines cercanos a 2.200 m lo convierten en una de las regiones de té más altas del mundo.",
+    "process": "Marchitado → enrollado → oxidación → secado. Munnar elabora té CTC y ortodoxo, y su hoja ortodoxa es muy apreciada.",
+    "story": "El desbroce comenzó en las colinas de Kannan Devan en 1877 y el primer té se plantó en 1880; Finlay compró las fincas en 1895, y la compañía Kannan Devan, fundada en 1897, construyó las grandes fincas. Hoy unas 13.000 hectáreas en torno a Munnar rinden unos 27 millones de kg al año.",
+    "flavor": "Galleta dulce y una malta ligera, licor dorado con un fondo anaranjado, viveza fresca sobre un cuerpo redondo, un dulzor persistente.",
+    "pairing": "El té con leche, el masala chai, los aperitivos del sur de la India como samosas y parotta, y las tostadas con mantequilla combinan bien. Su galleta y malta se encuentran con el dulzor de la leche, y su viveza corta la grasa de los fritos. Los platos delicados de pescado pueden quedar aplastados, así que no lo prepares demasiado fuerte para ellos.",
+    "brewTip": "90–95 °C durante 3 minutos; para té con leche usa 4 g por 150 ml y prepáralo más fuerte.",
+    "keep": "Sella y guarda en seco; el aroma a galleta dura alrededor de un año lejos de la humedad.",
+    "keywords": "Munnar té negro Kerala sur de la India Ghats occidentales Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": "El «champán de Ceilán», de sus jardines más altos a 1.800 m: el aire frío mantiene luminosos y delicados los cítricos, las flores blancas y un toque de menta.",
