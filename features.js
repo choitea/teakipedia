@@ -1041,6 +1041,38 @@
   var partnerMap = null;
   var partnerMapMarkers = [];
 
+  /* 사용자 국가 추정 — 위치 권한 없이 기기 시간대·언어 지역으로 판단합니다.
+     구독자의 국가에 입점 파트너가 있으면 그 국가 지도를 먼저 보여 줍니다. */
+  var TZ_COUNTRY = {
+    "Asia/Seoul": "KR", "Asia/Shanghai": "CN", "Asia/Chongqing": "CN",
+    "Asia/Taipei": "TW", "Asia/Hong_Kong": "HK", "Asia/Tokyo": "JP",
+    "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Bangkok": "TH",
+    "Asia/Ho_Chi_Minh": "VN", "Asia/Saigon": "VN", "Asia/Jakarta": "ID",
+    "Asia/Kuala_Lumpur": "MY", "Asia/Singapore": "SG", "Asia/Manila": "PH",
+    "Asia/Dubai": "AE", "Europe/Istanbul": "TR", "Asia/Istanbul": "TR",
+    "Europe/Madrid": "ES", "Europe/Paris": "FR", "Europe/Moscow": "RU",
+    "Europe/London": "GB", "Europe/Berlin": "DE", "America/New_York": "US",
+    "America/Chicago": "US", "America/Denver": "US", "America/Los_Angeles": "US",
+    "America/Anchorage": "US", "Pacific/Honolulu": "US", "America/Toronto": "CA",
+    "America/Vancouver": "CA", "America/Mexico_City": "MX",
+    "America/Sao_Paulo": "BR", "Australia/Sydney": "AU", "Australia/Perth": "AU",
+    "Pacific/Auckland": "NZ"
+  };
+  function userCountry() {
+    try {
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      if (TZ_COUNTRY[tz]) return TZ_COUNTRY[tz];
+      if (tz.indexOf("America/") === 0) return "US";
+      if (tz.indexOf("Australia/") === 0) return "AU";
+    } catch (e) {}
+    try {
+      var loc = navigator.language || "";
+      var parts = loc.split("-");
+      if (parts.length > 1) return parts[parts.length - 1].toUpperCase();
+    } catch (e) {}
+    return "";
+  }
+
   function loadLeaflet() {
     return new Promise(function (resolve) {
       if (window.L) return resolve(true);
@@ -1110,8 +1142,17 @@
           partnerMapMarkers.push(m);
           pts.push([sh.lat, sh.lng]);
         });
-        if (pts.length === 1) partnerMap.setView(pts[0], 15);
-        else if (pts.length > 1) partnerMap.fitBounds(pts, { padding: [24, 24] });
+        var uc = userCountry();
+        var home = shops.filter(function (sh) {
+          return (sh.country || "KR") === uc;
+        });
+        var focus = home.length
+          ? home.map(function (sh) {
+              return [sh.lat, sh.lng];
+            })
+          : pts;
+        if (focus.length === 1) partnerMap.setView(focus[0], 13);
+        else if (focus.length > 1) partnerMap.fitBounds(focus, { padding: [24, 24] });
         setTimeout(function () {
           if (partnerMap) partnerMap.invalidateSize();
         }, 80);
@@ -1147,6 +1188,10 @@
     renderLens: renderLens,
     renderMemberPanel: renderMemberPanel,
     renderPartnerMap: renderPartnerMap,
+    userCountry: userCountry,
+    partnerMapCenter: function () {
+      return partnerMap ? partnerMap.getCenter() : null;
+    },
     openStoreFor: openStoreFor,
     openStoreForBag: openStoreForBag,
     unlocked: unlocked,

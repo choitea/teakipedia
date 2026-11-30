@@ -4,7 +4,7 @@
  "note": "최상위 파트너 홍콩티(불광점)를 파트너 목록 맨 위에 고정 노출합니다(pinned: 숫자가 클수록 위). 좌표는 카카오맵 주소 지오코딩 결과(2026-11-20), 가격·영업시간은 네이버 스마트플레이스 공개 정보 기준. 6개 언어(한·영·간체·번체·일본어·광동어) 문구를 갖습니다. 확인되지 않은 값은 null 로 둡니다. 이 파일은 앱 껍데기 프리캐시에 넣지 않고 stale-while-revalidate 로 갱신합니다.",
  "shops": [
   {
-   "slug": "hongkongtea-bulgwang",
+   "slug": "hongkongtea-bulgwang", "country": "KR",
    "pinned": 2,
    "name": {
     "ko": "홍콩티 (NC불광점 지하1층)",
