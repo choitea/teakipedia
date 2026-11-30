@@ -807,6 +807,7 @@
         esc(t("member.upgrade")) +
         "</p>";
       renderUploads();
+      renderPartnerMap();
       return;
     }
 
@@ -859,6 +860,7 @@
     }
 
     renderUploads();
+    renderPartnerMap();
   }
 
   /* ---------------- 찻집 회원 · 제조사 회원 업로드 ---------------- */
@@ -1033,6 +1035,92 @@
     e.target.reset();
   }
 
+  /* ---------------- 파트너 지도 (Leaflet + OpenStreetMap) ----------------
+     shops.json의 lat/lng로 파트너 매장을 지도에 표시합니다.
+     Leaflet은 CDN에서 동적으로 불러오고, 실패하면 지도만 숨깁니다. */
+  var partnerMap = null;
+  var partnerMapMarkers = [];
+
+  function loadLeaflet() {
+    return new Promise(function (resolve) {
+      if (window.L) return resolve(true);
+      try {
+        var css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+        document.head.appendChild(css);
+        var sc = document.createElement("script");
+        sc.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+        sc.onload = function () {
+          resolve(!!window.L);
+        };
+        sc.onerror = function () {
+          resolve(false);
+        };
+        document.head.appendChild(sc);
+      } catch (e) {
+        resolve(false);
+      }
+    });
+  }
+
+  function renderPartnerMap() {
+    try {
+      var el = document.getElementById("partnerMap");
+      if (!el) return;
+      var A = bridge();
+      if (!A || !A.partner) return;
+      var shops = (A.partner.shops || []).filter(function (sh) {
+        return typeof sh.lat === "number" && typeof sh.lng === "number";
+      });
+      if (!shops.length) {
+        el.hidden = true;
+        return;
+      }
+      el.hidden = false;
+      loadLeaflet().then(function (ok) {
+        if (!ok || !window.L) {
+          el.hidden = true;
+          return;
+        }
+        if (!partnerMap) {
+          partnerMap = L.map(el, { scrollWheelZoom: false });
+          L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            maxZoom: 19,
+            attribution: "&copy; OpenStreetMap"
+          }).addTo(partnerMap);
+        }
+        partnerMapMarkers.forEach(function (m) {
+          partnerMap.removeLayer(m);
+        });
+        partnerMapMarkers = [];
+        var pts = [];
+        shops.forEach(function (sh) {
+          var name = A.l10n ? A.l10n(sh.name) : (sh.name && (sh.name[lang()] || sh.name.ko)) || "";
+          var addr = A.l10n ? A.l10n(sh.address) : "";
+          var html = "<b>" + esc(name) + "</b>";
+          if (addr) html += "<br>" + esc(addr);
+          if (sh.maps && sh.maps.naver) {
+            html +=
+              '<br><a href="' +
+              sh.maps.naver +
+              '" target="_blank" rel="noopener">Naver Map</a>';
+          }
+          var m = L.marker([sh.lat, sh.lng]).addTo(partnerMap).bindPopup(html);
+          partnerMapMarkers.push(m);
+          pts.push([sh.lat, sh.lng]);
+        });
+        if (pts.length === 1) partnerMap.setView(pts[0], 15);
+        else if (pts.length > 1) partnerMap.fitBounds(pts, { padding: [24, 24] });
+        setTimeout(function () {
+          if (partnerMap) partnerMap.invalidateSize();
+        }, 80);
+      });
+    } catch (e) {
+      /* 지도는 부가 기능 — 실패해도 파트너 탭은 그대로 씁니다 */
+    }
+  }
+
   /* ---------------- 시작 ---------------- */
   function init() {
     bridge();
@@ -1058,6 +1146,7 @@
     renderStore: renderStore,
     renderLens: renderLens,
     renderMemberPanel: renderMemberPanel,
+    renderPartnerMap: renderPartnerMap,
     openStoreFor: openStoreFor,
     openStoreForBag: openStoreForBag,
     unlocked: unlocked,

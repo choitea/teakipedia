@@ -10717,7 +10717,26 @@ window.TEAFaiI18N = (function () {
     "ru": { "upload.kindOther": "Прочее" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22];
+  /* ── 2026-11 파트너 지도 제목 ── */
+  var V23 = {
+    "ko": { "partner.mapTitle": "지도로 보기" },
+    "en": { "partner.mapTitle": "Map" },
+    "zh-CN": { "partner.mapTitle": "地图" },
+    "zh-TW": { "partner.mapTitle": "地圖" },
+    "ja": { "partner.mapTitle": "地図" },
+    "hi": { "partner.mapTitle": "मानचित्र" },
+    "th": { "partner.mapTitle": "แผนที่" },
+    "vi": { "partner.mapTitle": "Bản đồ" },
+    "ar": { "partner.mapTitle": "الخريطة" },
+    "ind": { "partner.mapTitle": "Peta" },
+    "tur": { "partner.mapTitle": "Harita" },
+    "es": { "partner.mapTitle": "Mapa" },
+    "fr": { "partner.mapTitle": "Carte" },
+    "ms": { "partner.mapTitle": "Peta" },
+    "ru": { "partner.mapTitle": "Карта" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
