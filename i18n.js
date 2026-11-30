@@ -10736,7 +10736,26 @@ window.TEAFaiI18N = (function () {
     "ru": { "partner.mapTitle": "Карта" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23];
+  /* ── 2026-11 선점 문구 ── */
+  var V24 = {
+    "ko": { "member.claimNow": "지금 선점하세요" },
+    "en": { "member.claimNow": "Claim your spot now" },
+    "zh-CN": { "member.claimNow": "立即抢占先机" },
+    "zh-TW": { "member.claimNow": "立即搶佔先機" },
+    "ja": { "member.claimNow": "今すぐ先行確保" },
+    "hi": { "member.claimNow": "अभी अपनी जगह पक्की करें" },
+    "th": { "member.claimNow": "จองสิทธิ์ของคุณตอนนี้" },
+    "vi": { "member.claimNow": "Giữ chỗ của bạn ngay hôm nay" },
+    "ar": { "member.claimNow": "احجز مكانك الآن" },
+    "ind": { "member.claimNow": "Amankan tempat Anda sekarang" },
+    "tur": { "member.claimNow": "Yerinizi şimdi ayırtın" },
+    "es": { "member.claimNow": "Asegura tu lugar ahora" },
+    "fr": { "member.claimNow": "Réservez votre place dès maintenant" },
+    "ms": { "member.claimNow": "Tempah tempat anda sekarang" },
+    "ru": { "member.claimNow": "Займите своё место сейчас" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

@@ -6629,3 +6629,12 @@ h3 {
 .partner-map .leaflet-container {
   font: inherit;
 }
+
+/* 요금제 선점 문구 */
+.pb-claim {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber);
+}

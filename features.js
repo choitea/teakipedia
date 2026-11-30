@@ -770,7 +770,9 @@
       esc(t("member." + plan)) +
       '</b><span class="pb-price">' +
       esc(t("member." + plan + "Price")) +
-      '</span></div>' +
+      '</span></div><span class="pb-claim">' +
+      esc(t("member.claimNow")) +
+      "</span>" +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-dark btn-block plan-sub" type="button" data-subscribe="' +
           plan +
