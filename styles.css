@@ -1603,14 +1603,11 @@ html[lang="zh-TW"] .quiz-q {
 .tea-title .tea-native {
   font-size: 11.5px;
   letter-spacing: 0.01em;
-  line-height: 1.35;
   color: var(--ink-soft);
   margin-top: 2px;
   overflow: hidden;
-  /* 원어 이름이 길면(힌디어 등) 한 줄에 잘려 원어가 안 보이므로 두 줄까지 보여 줍니다 */
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .tea-title .tea-meta {
