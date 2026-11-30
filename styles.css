@@ -6658,3 +6658,8 @@ h3 {
   color: var(--muted, #6b6f66);
   word-break: break-all;
 }
+
+/* 비구독 회원 안내 박스 */
+.plan-box.free-box {
+  margin-bottom: 12px;
+}

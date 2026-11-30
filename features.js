@@ -831,6 +831,13 @@
           "</h3><p>" +
           esc(t("member.freeBody")) +
           "</p></div>") +
+      '<div class="plan-box free-box"><div class="pb-top"><b>' +
+      esc(t("member.free")) +
+      '</b></div><ul><li>' +
+      esc(t("member.freeF1")) +
+      "</li><li>" +
+      esc(t("member.freeF2")) +
+      "</li></ul></div>" +
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +

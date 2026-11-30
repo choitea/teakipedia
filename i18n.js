@@ -2106,7 +2106,7 @@ window.TEAFaiI18N = (function () {
       "lens.cameraDenied": "카메라를 열 수 없어 이미지 선택으로 넘어갑니다.",
       "member.lockTitle": "파트너 목록과 지도는 회원에게 열립니다",
       "member.lockBody": "입점한 파트너 매장 목록과 전국 지도 검색은 회원 구독으로 볼 수 있습니다. 구독하면 다른 찻집도 앱 안에서 찾을 수 있습니다.",
-      "member.general": "일반 회원",
+      "member.general": "비구독 회원",
       "member.business": "사업자 회원",
       "member.generalPrice": "월 4,000원",
       "member.businessPrice": "월 14,000원",
@@ -10815,7 +10815,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "member.personalF1": "Чайная энциклопедия, чайная культура", "member.personalF2": "Таймер заваривания, сообщество, заметки", "member.personalF3": "Карта, информация и меню партнёров" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27];
+
+  /* ── 2026-11 개인 권한 3줄 + 비구독 회원 표기 ── */
+  var V28 = {
+    "ko": { "member.personalF1": "우림 타이머", "member.personalF2": "커뮤니티, 노트", "member.personalF3": "입점 파트너 지도, 정보, 메뉴 열람", "member.free": "비구독 회원", "member.freeF1": "차 백과, 차 문화 열람 가능", "member.freeF2": "스토어 이용 가능" },
+    "en": { "member.personalF1": "Steeping timer", "member.personalF2": "Community, notes", "member.personalF3": "Partner map, details and menus", "member.free": "Non-subscriber", "member.freeF1": "Tea encyclopedia and tea culture", "member.freeF2": "Store access" },
+    "zh-CN": { "member.personalF1": "冲泡计时器", "member.personalF2": "社区, 笔记", "member.personalF3": "入驻合作地图、信息与菜单", "member.free": "非订阅会员", "member.freeF1": "可查看茶百科、茶文化", "member.freeF2": "可使用商店" },
+    "zh-TW": { "member.personalF1": "沖泡計時器", "member.personalF2": "社區, 筆記", "member.personalF3": "入駐合作地圖、資訊與菜單", "member.free": "非訂閱會員", "member.freeF1": "可查看茶百科、茶文化", "member.freeF2": "可使用商店" },
+    "ja": { "member.personalF1": "抽出タイマー", "member.personalF2": "コミュニティ, ノート", "member.personalF3": "入店パートナーの地図・情報・メニュー", "member.free": "未購読会員", "member.freeF1": "お茶百科・茶文化を閲覧可能", "member.freeF2": "ストア利用可能" },
+    "hi": { "member.personalF1": "काढ़ा टाइमर", "member.personalF2": "समुदाय, नोट्स", "member.personalF3": "भागीदार मानचित्र, जानकारी और मेनू", "member.free": "गैर-सदस्य", "member.freeF1": "चाय विश्वकोश और चाय संस्कृति देख सकते हैं", "member.freeF2": "स्टोर का उपयोग संभव" },
+    "th": { "member.personalF1": "ตัวจับเวลาชงชา", "member.personalF2": "ชุมชน, โน้ต", "member.personalF3": "แผนที่ ข้อมูล และเมนูของพาร์ทเนอร์", "member.free": "สมาชิกที่ไม่ได้สมัคร", "member.freeF1": "ดูสารานุกรมชาและวัฒนธรรมชาได้", "member.freeF2": "ใช้ร้านค้าได้" },
+    "vi": { "member.personalF1": "Hẹn giờ pha trà", "member.personalF2": "Cộng đồng, ghi chú", "member.personalF3": "Bản đồ, thông tin và thực đơn đối tác", "member.free": "Thành viên chưa đăng ký", "member.freeF1": "Xem bách khoa trà và văn hóa trà", "member.freeF2": "Dùng cửa hàng được" },
+    "ar": { "member.personalF1": "مؤقّت النقع", "member.personalF2": "المجتمع، الملاحظات", "member.personalF3": "خريطة الشركاء ومعلوماتهم وقوائمهم", "member.free": "عضو غير مشترك", "member.freeF1": "يمكنه عرض موسوعة الشاي وثقافة الشاي", "member.freeF2": "يمكنه استخدام المتجر" },
+    "ind": { "member.personalF1": "Pengatur waktu seduh", "member.personalF2": "Komunitas, catatan", "member.personalF3": "Peta, info dan menu mitra", "member.free": "Anggota non-langganan", "member.freeF1": "Dapat melihat ensiklopedia teh dan budaya teh", "member.freeF2": "Dapat menggunakan toko" },
+    "tur": { "member.personalF1": "Demleme zamanlayıcısı", "member.personalF2": "Topluluk, notlar", "member.personalF3": "Partner haritası, bilgileri ve menüleri", "member.free": "Abone olmayan üye", "member.freeF1": "Çay ansiklopedisi ve çay kültürünü görüntüleyebilir", "member.freeF2": "Mağazayı kullanabilir" },
+    "es": { "member.personalF1": "Temporizador de infusión", "member.personalF2": "Comunidad, notas", "member.personalF3": "Mapa, información y menús de socios", "member.free": "Miembro sin suscripción", "member.freeF1": "Puede ver la enciclopedia y la cultura del té", "member.freeF2": "Puede usar la tienda" },
+    "fr": { "member.personalF1": "Minuteur d'infusion", "member.personalF2": "Communauté, notes", "member.personalF3": "Carte, infos et menus des partenaires", "member.free": "Membre non abonné", "member.freeF1": "Peut consulter l'encyclopédie et la culture du thé", "member.freeF2": "Peut utiliser la boutique" },
+    "ms": { "member.personalF1": "Pemasa bancuhan", "member.personalF2": "Komuniti, nota", "member.personalF3": "Peta, maklumat dan menu rakan kongsi", "member.free": "Ahli bukan langganan", "member.freeF1": "Boleh melihat ensiklopedia teh dan budaya teh", "member.freeF2": "Boleh menggunakan kedai" },
+    "ru": { "member.personalF1": "Таймер заваривания", "member.personalF2": "Сообщество, заметки", "member.personalF3": "Карта, информация и меню партнёров", "member.free": "Член без подписки", "member.freeF1": "Доступны чайная энциклопедия и чайная культура", "member.freeF2": "Доступен магазин" }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
