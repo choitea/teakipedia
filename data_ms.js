@@ -1750,6 +1750,38 @@ window.TEAFaiDataMs = (function () {
     "pairing": "Kari India Selatan, sandwic, buah.",
     "brewTip": "95 °C selama 3 minit. Sedap diminum sejuk."
   },
+  "black-kangra": {
+    "name": "Kangra",
+    "oneLine": "Teh dari lereng Kangra yang dialiri salji, 'lembah para dewa' — dibuat hanya dengan kaedah ortodoks, bunga dan kayu kering di atas pengakhiran manis, lebih lembut daripada Darjeeling.",
+    "oxidation": "sekitar 90%",
+    "ratioNote": "2.5–3 g untuk 250 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "90 °C selama 3 minit, kemudian 3½ dan 4.",
+    "origin": "Lembah Kangra di Himachal Pradesh, India, di lereng selatan banjaran Dhauladhar pada 900–1,400 m.",
+    "process": "Pelayuan → penggulungan → pengoksidaan → pengeringan. Ortodoks sahaja; tiada CTC.",
+    "story": "Kebun-kebun menyusul penilaian Dr Jameson pada 1849 bahawa lembah itu sesuai untuk teh, dan daun Kangra memenangi pingat di London dan Amsterdam antara 1886 dan 1895. Ia ialah petunjuk geografi (GI) No. 25 India (2005) dan memegang status petunjuk geografi terlindung EU sejak 2023.",
+    "flavor": "Bunga dan kayu kering, nota buah ringan pada petikan pertama, pengakhiran manis. Aromanya lebih lembut daripada Darjeeling, dengan warna bancuhan yang sedikit lebih dalam dan badan lebih penuh.",
+    "pairing": "Skon, tart aprikot atau pic, ayam panggang dan biskut kacang serasi. Bunga dan kayu keringnya menyokong kekayaan mentega dengan lembut, dan badannya yang lebih penuh daripada Darjeeling mudah serasi dengan daging panggang. Perasa pedas yang kuat akan menutupi aroma bunga yang halus.",
+    "brewTip": "90 °C selama 3 minit. Minum tanpa susu untuk mengekalkan aroma bunga.",
+    "keep": "Kedapkan dan simpan di tempat sejuk dan gelap; daun ortodoks aromanya ringan, jadi habiskan dalam kira-kira enam bulan.",
+    "keywords": "Kangra teh hitam Himachal Pradesh India ortodoks Kangra Himachal Pradesh India black tea orthodox GI"
+  },
+  "black-munnar": {
+    "name": "Munnar",
+    "oneLine": "Teh hitam dari Munnar di Ghat Barat pada 950–2,600 m — aroma biskut dan malt yang bersih, bancuhan keemasan dengan kedalaman oren, dan kekuatan segar di atas badan yang bulat.",
+    "oxidation": "sekitar 95%",
+    "ratioNote": "2.5 g untuk 250 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "90–95 °C selama 3 minit, kemudian 3½ dan 4.",
+    "origin": "Munnar di Kerala, India, di Ghat Barat pada 950–2,600 m; kebun berhampiran 2,200 m menjadikannya antara kawasan teh tertinggi di dunia.",
+    "process": "Pelayuan → penggulungan → pengoksidaan → pengeringan. Munnar membuat teh CTC dan ortodoks, dan daun ortodoksnya dihargai baik.",
+    "story": "Pembukaan tanah bermula di bukit Kannan Devan pada 1877 dan teh pertama ditanam pada 1880; Finlay membeli ladang-ladang itu pada 1895, dan syarikat Kannan Devan, yang ditubuhkan pada 1897, membina ladang-ladang besar. Kini kira-kira 13,000 hektar di sekitar Munnar menghasilkan kira-kira 27 juta kg setahun.",
+    "flavor": "Biskut manis dan malt ringan, bancuhan keemasan dengan kedalaman oren, kesegaran yang hidup di atas badan bulat, kemanisan yang berpanjangan.",
+    "pairing": "Teh susu, masala chai, snek India Selatan seperti samosa dan parotta, serta roti bakar bermentega serasi. Biskut dan maltnya bertemu kemanisan susu, dan kesegarannya memotong minyak makanan bergoreng. Hidangan ikan yang halus boleh tertindih, jadi jangan bancuh terlalu pekat untuknya.",
+    "brewTip": "90–95 °C selama 3 minit; untuk teh susu gunakan 4 g untuk 150 ml dan bancuh lebih pekat.",
+    "keep": "Kedapkan dan simpan kering; aroma biskutnya bertahan kira-kira setahun jauh daripada kelembapan.",
+    "keywords": "Munnar teh hitam Kerala India Selatan Munnar Kerala South India black tea orthodox Western Ghats"
+  },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
     "oneLine": "'Sampanye Ceylon' dari kebun tertingginya pada 1,800 m — udara sejuk mengekalkan sitrus, bunga putih dan sentuhan pudina cerah dan halus.",
