@@ -152,7 +152,26 @@
     return out || obj.en || obj.ko || "";
   }
 
+  /* 쿠팡 배송이 되는 한국에서만 쿠팡 링크를 쓰고, 그 외 지역으로 추정되면
+     구글 쇼핑 검색으로 연결합니다 (국가 추정은 시간대·언어 기반) */
+  function coupangOK() {
+    var c = "";
+    try {
+      c = userCountry();
+    } catch (e) {}
+    return !c || c === "KR";
+  }
+  function googleShopUrl(q) {
+    return "https://www.google.com/search?tbm=shop&q=" + encodeURIComponent(q || "");
+  }
+  function enTitle(obj) {
+    if (obj == null) return "";
+    if (typeof obj === "string") return obj;
+    return obj.en || obj.ko || normTitle(obj);
+  }
+
   function storeItems() {
+    var cok = coupangOK();
     var out = [];
     var aff = affiliate();
     (aff && aff.items ? aff.items : []).forEach(function (it) {
@@ -166,7 +185,8 @@
         title: normTitle(it.title) || normTitle(it.name),
         sub: "",
         price: it.price_krw || null,
-        url: String(it.url),
+        url: cok ? String(it.url) : googleShopUrl(enTitle(it.title)),
+        google: !cok,
         thumb: it.thumb || null
       });
     });
@@ -184,7 +204,12 @@
         title: (brand ? brand + " · " : "") + name,
         sub: t("bag.brew", { temp: bag.temp, dur: fmtDur(bag.seconds) }),
         price: (aff && aff.price) || null,
-        url: aff ? String(aff.url) : SEARCH + encodeURIComponent((brand ? brand + " " : "") + name + " 티백"),
+        url: cok
+          ? aff
+            ? String(aff.url)
+            : SEARCH + encodeURIComponent((brand ? brand + " " : "") + name + " 티백")
+          : googleShopUrl((brand ? brand + " " : "") + enTitle(bag.name) + " tea bags"),
+        google: !cok,
         thumb: (aff && aff.thumb) || bag.thumb || (bag.photo && bag.photo.f) || null
       });
     });
@@ -198,7 +223,12 @@
         title: normTitle(f.title),
         sub: normTitle(f.note),
         price: f.price || null,
-        url: f.url ? String(f.url) : SEARCH + encodeURIComponent(f.q),
+        url: cok
+          ? f.url
+            ? String(f.url)
+            : SEARCH + encodeURIComponent(f.q)
+          : googleShopUrl(enTitle(f.title)),
+        google: !cok,
         thumb: f.thumb || null
       });
     });
@@ -272,7 +302,7 @@
       '<a class="store-item" href="' +
       esc(it.url) +
       '" target="_blank" rel="' +
-      (it.paid ? "sponsored noopener" : "noopener") +
+      (it.google ? "noopener" : it.paid ? "sponsored noopener" : "noopener") +
       '">' +
       '<span class="store-thumb' +
       (thumbSrc ? " has-photo" : "") +
@@ -296,7 +326,7 @@
       (it.price ? '<span class="store-price">' + esc(won(it.price)) + "</span>" : "") +
       "</span>" +
       '<span class="store-cta">' +
-      esc(it.paid ? t("store.buy") : t("store.browse")) +
+      esc(it.google ? t("store.shopGoogle") : it.paid ? t("store.buy") : t("store.browse")) +
       '<svg width="12" height="12"><use href="#ic-arrow"/></svg></span></a>'
     );
   }
@@ -304,6 +334,19 @@
   function renderStore() {
     var list = $("#storeList");
     if (!list) return;
+    var regionNote = $("#storeRegionNote");
+    if (!coupangOK()) {
+      if (!regionNote) {
+        regionNote = document.createElement("p");
+        regionNote.id = "storeRegionNote";
+        regionNote.className = "store-region-note";
+        list.parentNode.insertBefore(regionNote, list);
+      }
+      regionNote.textContent = t("store.noCoupang");
+      regionNote.hidden = false;
+    } else if (regionNote) {
+      regionNote.hidden = true;
+    }
     renderStoreCats();
     var items = visibleStoreItems();
     var count = $("#storeCount");
@@ -374,7 +417,9 @@
         title: (brand ? brand + " · " : "") + normTitle(bag.name),
         sub: t("bag.brew", { temp: bag.temp, dur: fmtDur(bag.seconds) }),
         glyph: "包",
-        url: SEARCH + encodeURIComponent((brand ? brand + " " : "") + normTitle(bag.name) + " 티백")
+        url: coupangOK()
+          ? SEARCH + encodeURIComponent((brand ? brand + " " : "") + normTitle(bag.name) + " 티백")
+          : googleShopUrl((brand ? brand + " " : "") + enTitle(bag.name) + " tea bags")
       });
     });
     if (!out.length) {
@@ -388,7 +433,9 @@
           title: tea.name,
           sub: tea.groupName || "",
           glyph: tea.hanja || "茶",
-          url: SEARCH + encodeURIComponent(tea.name + " 찻잎"),
+          url: coupangOK()
+            ? SEARCH + encodeURIComponent(tea.name + " 찻잎")
+            : googleShopUrl(tea.name + " tea"),
           accent: g ? g.accent : null
         });
       });
@@ -1202,6 +1249,7 @@
       return partnerMap ? partnerMap.getCenter() : null;
     },
     openStoreFor: openStoreFor,
+    coupangOK: coupangOK,
     openStoreForBag: openStoreForBag,
     unlocked: unlocked,
     canUploadShop: canUploadShop,

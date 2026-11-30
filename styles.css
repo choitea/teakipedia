@@ -6663,3 +6663,14 @@ h3 {
 .plan-box.free-box {
   margin-bottom: 12px;
 }
+
+/* 쿠팡 미배송 지역 안내 */
+.store-region-note {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--line, #e3ddcf);
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--muted, #6b6f66);
+  background: var(--surface, transparent);
+}

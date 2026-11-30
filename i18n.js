@@ -10835,7 +10835,27 @@ window.TEAFaiI18N = (function () {
     "ru": { "member.personalF1": "Таймер заваривания", "member.personalF2": "Сообщество, заметки", "member.personalF3": "Карта, информация и меню партнёров", "member.free": "Член без подписки", "member.freeF1": "Доступны чайная энциклопедия и чайная культура", "member.freeF2": "Доступен магазин" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28];
+
+  /* ── 2026-11 쿠팡 미배송 지역은 구글 쇼핑으로 ── */
+  var V29 = {
+    "ko": { "store.shopGoogle": "구글 쇼핑에서 찾기", "store.noCoupang": "이 지역에서는 쿠팡 배송이 되지 않아, 구글 쇼핑 검색으로 연결됩니다." },
+    "en": { "store.shopGoogle": "Find on Google Shopping", "store.noCoupang": "Coupang doesn't deliver to your region, so store links open a Google Shopping search instead." },
+    "zh-CN": { "store.shopGoogle": "在 Google 购物搜索", "store.noCoupang": "您所在的地区不在 Coupang 配送范围内，商店链接将改为 Google 购物搜索。" },
+    "zh-TW": { "store.shopGoogle": "在 Google 購物搜尋", "store.noCoupang": "您所在的地區不在 Coupang 配送範圍內，商店連結將改為 Google 購物搜尋。" },
+    "ja": { "store.shopGoogle": "Google ショッピングで探す", "store.noCoupang": "お住まいの地域は Coupang の配送対象外のため、ストアのリンクは Google ショッピング検索に切り替わります。" },
+    "hi": { "store.shopGoogle": "Google Shopping पर खोजें", "store.noCoupang": "आपके क्षेत्र में Coupang डिलीवरी नहीं होती, इसलिए स्टोर लिंक Google Shopping खोज से खुलेंगे।" },
+    "th": { "store.shopGoogle": "ค้นหาใน Google Shopping", "store.noCoupang": "พื้นที่ของคุณไม่อยู่ในเขตจัดส่งของ Coupang ลิงก์ร้านค้าจะเปิดการค้นหาใน Google Shopping แทน" },
+    "vi": { "store.shopGoogle": "Tìm trên Google Shopping", "store.noCoupang": "Coupang không giao hàng tới khu vực của bạn, nên liên kết cửa hàng sẽ mở tìm kiếm Google Shopping." },
+    "ar": { "store.shopGoogle": "ابحث في Google Shopping", "store.noCoupang": "لا يوصل Coupang إلى منطقتك، لذا ستفتح روابط المتجر بحث Google Shopping بدلاً من ذلك." },
+    "ind": { "store.shopGoogle": "Cari di Google Shopping", "store.noCoupang": "Coupang tidak mengirim ke wilayah Anda, jadi tautan toko akan membuka pencarian Google Shopping." },
+    "tur": { "store.shopGoogle": "Google Alışveriş'te ara", "store.noCoupang": "Coupang bölgenize teslimat yapmadığından mağaza bağlantıları Google Alışveriş araması açar." },
+    "es": { "store.shopGoogle": "Buscar en Google Shopping", "store.noCoupang": "Coupang no hace envíos a tu región, así que los enlaces de la tienda abren una búsqueda en Google Shopping." },
+    "fr": { "store.shopGoogle": "Rechercher sur Google Shopping", "store.noCoupang": "Coupang ne livre pas dans votre région : les liens de la boutique ouvrent donc une recherche Google Shopping." },
+    "ms": { "store.shopGoogle": "Cari di Google Shopping", "store.noCoupang": "Coupang tidak menghantar ke kawasan anda, jadi pautan kedai akan membuka carian Google Shopping." },
+    "ru": { "store.shopGoogle": "Найти в Google Покупках", "store.noCoupang": "Coupang не доставляет в ваш регион, поэтому ссылки магазина открывают поиск в Google Покупках." }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
