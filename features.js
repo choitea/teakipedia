@@ -1140,23 +1140,29 @@
       }
       navigator.geolocation.getCurrentPosition(
         function (pos) {
-          if (!partnerMap || !window.L) {
-            toast(t("partner.locateFail"));
-            return;
-          }
           var ll = [pos.coords.latitude, pos.coords.longitude];
-          partnerMap.setView(ll, 14);
-          if (partnerMeMarker) partnerMap.removeLayer(partnerMeMarker);
-          partnerMeMarker = L.circleMarker(ll, {
-            radius: 8,
-            color: "#2563eb",
-            weight: 2,
-            fillColor: "#3b82f6",
-            fillOpacity: 0.7
-          })
-            .addTo(partnerMap)
-            .bindPopup(esc(t("partner.locate")));
-          partnerMeMarker.openPopup();
+          var tries = 0;
+          (function place() {
+            if (partnerMap && window.L) {
+              partnerMap.setView(ll, 14);
+              if (partnerMeMarker) partnerMap.removeLayer(partnerMeMarker);
+              partnerMeMarker = L.circleMarker(ll, {
+                radius: 8,
+                color: "#2563eb",
+                weight: 2,
+                fillColor: "#3b82f6",
+                fillOpacity: 0.7
+              })
+                .addTo(partnerMap)
+                .bindPopup(esc(t("partner.locate")));
+              partnerMeMarker.openPopup();
+            } else if (tries++ < 3) {
+              renderPartnerMap();
+              setTimeout(place, 1200);
+            } else {
+              toast(t("partner.locateFail"));
+            }
+          })();
         },
         function () {
           toast(t("partner.locateFail"));
