@@ -11167,7 +11167,71 @@ window.TEAFaiI18N = (function () {
     }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35];
+  /* ── 2026-12-01 V36: 매장 메뉴판 사진 (shop.menuBoard/menuZoom) ── */
+  var V36 = {
+    "ko": {
+      "shop.menuBoard": "메뉴판",
+      "shop.menuZoom": "이미지를 누르면 크게 볼 수 있어요"
+    },
+    "en": {
+      "shop.menuBoard": "Menu board",
+      "shop.menuZoom": "Tap the image to view it full-size"
+    },
+    "zh-CN": {
+      "shop.menuBoard": "菜单",
+      "shop.menuZoom": "点按图片可放大查看"
+    },
+    "zh-TW": {
+      "shop.menuBoard": "菜單",
+      "shop.menuZoom": "點按圖片可放大查看"
+    },
+    "ja": {
+      "shop.menuBoard": "メニュー表",
+      "shop.menuZoom": "画像をタップすると大きく表示されます"
+    },
+    "hi": {
+      "shop.menuBoard": "मेनू बोर्ड",
+      "shop.menuZoom": "बड़ा देखने के लिए छवि पर टैप करें"
+    },
+    "th": {
+      "shop.menuBoard": "เมนู",
+      "shop.menuZoom": "แตะรูปเพื่อดูขนาดเต็ม"
+    },
+    "vi": {
+      "shop.menuBoard": "Thực đơn",
+      "shop.menuZoom": "Chạm vào hình để xem kích thước đầy đủ"
+    },
+    "ar": {
+      "shop.menuBoard": "قائمة الطعام",
+      "shop.menuZoom": "اضغط على الصورة لعرضها بالحجم الكامل"
+    },
+    "ind": {
+      "shop.menuBoard": "Papan menu",
+      "shop.menuZoom": "Ketuk gambar untuk melihat ukuran penuh"
+    },
+    "tur": {
+      "shop.menuBoard": "Menü panosu",
+      "shop.menuZoom": "Tam boy görmek için resme dokunun"
+    },
+    "es": {
+      "shop.menuBoard": "Carta",
+      "shop.menuZoom": "Toca la imagen para verla a tamaño completo"
+    },
+    "fr": {
+      "shop.menuBoard": "Carte des menus",
+      "shop.menuZoom": "Touchez l'image pour l'afficher en plein écran"
+    },
+    "ms": {
+      "shop.menuBoard": "Papan menu",
+      "shop.menuZoom": "Ketik gambar untuk melihat saiz penuh"
+    },
+    "ru": {
+      "shop.menuBoard": "Меню",
+      "shop.menuZoom": "Нажмите на изображение, чтобы увидеть в полном размере"
+    }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

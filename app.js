@@ -2734,6 +2734,19 @@
       "</h4><ul class=\"sc-hours\">" +
       menuRows +
       "</ul>" +
+      (shop.menuPhoto
+        ? "<h4>" +
+          esc(t("shop.menuBoard")) +
+          '</h4><a href="' +
+          esc(shop.menuPhoto) +
+          '" target="_blank" rel="noopener"><img class="sc-menu-photo" src="' +
+          esc(shop.menuPhoto) +
+          '" alt="' +
+          esc(name) +
+          '" loading="lazy" /></a><p class="sc-note">' +
+          esc(t("shop.menuZoom")) +
+          "</p>"
+        : "") +
       "<h4>" +
       esc(t("shop.address")) +
       "</h4><p class=\"sc-addr\">" +
