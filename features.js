@@ -1125,6 +1125,46 @@
      Leaflet은 CDN에서 동적으로 불러오고, 실패하면 지도만 숨깁니다. */
   var partnerMap = null;
   var partnerMapMarkers = [];
+  var partnerMeMarker = null;
+  var partnerLocateBound = false;
+
+  /* 현재 위치 버튼 — 누르면 기기 위치로 지도를 이동하고 내 위치를 표시합니다 */
+  function bindPartnerLocate() {
+    var btn = document.getElementById("partnerLocate");
+    if (!btn || partnerLocateBound) return;
+    partnerLocateBound = true;
+    btn.addEventListener("click", function () {
+      if (!navigator.geolocation) {
+        toast(t("partner.locateFail"));
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          if (!partnerMap || !window.L) {
+            toast(t("partner.locateFail"));
+            return;
+          }
+          var ll = [pos.coords.latitude, pos.coords.longitude];
+          partnerMap.setView(ll, 14);
+          if (partnerMeMarker) partnerMap.removeLayer(partnerMeMarker);
+          partnerMeMarker = L.circleMarker(ll, {
+            radius: 8,
+            color: "#2563eb",
+            weight: 2,
+            fillColor: "#3b82f6",
+            fillOpacity: 0.7
+          })
+            .addTo(partnerMap)
+            .bindPopup(esc(t("partner.locate")));
+          partnerMeMarker.openPopup();
+        },
+        function () {
+          toast(t("partner.locateFail"));
+        },
+        { timeout: 10000, maximumAge: 60000 }
+      );
+    });
+  }
 
   /* 사용자 국가 추정 — 위치 권한 없이 기기 시간대·언어 지역으로 판단합니다.
      구독자의 국가에 입점 파트너가 있으면 그 국가 지도를 먼저 보여 줍니다. */
@@ -1195,6 +1235,7 @@
         return;
       }
       el.hidden = false;
+      bindPartnerLocate();
       loadLeaflet().then(function (ok) {
         if (!ok || !window.L) {
           el.hidden = true;

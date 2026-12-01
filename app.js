@@ -3115,7 +3115,6 @@
     renderBagFilters();
     renderBagList();
     renderRegionChips();
-    renderCafeTagChips();
     renderPartnerShops();
     renderApplyMeta();
     renderPostForm();
@@ -3516,31 +3515,6 @@
       });
   }
 
-  function renderCafeTagChips() {
-    var wrap = $("#cafeTagChips");
-    if (!wrap) return;
-    wrap.innerHTML = "";
-    [{ id: "all", name: t("cafe.tagAll") }]
-      .concat(
-        TAG_KEYS.map(function (tag) {
-          return { id: tag, name: t("tag." + tag) };
-        })
-      )
-      .forEach(function (item) {
-        var btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "chip small tag-chip";
-        btn.setAttribute("aria-pressed", String(cafeState.tag === item.id));
-        btn.textContent = item.name;
-        btn.addEventListener("click", function () {
-          cafeState.tag = item.id;
-          renderCafeTagChips();
-          renderPartnerShops();
-        });
-        wrap.appendChild(btn);
-      });
-  }
-
   /* 파트너 목록 — 고정 매장(pinned)을 맨 위에 두고, 그 아래에 나머지 입점 매장을 잇습니다.
      오픈 무료 기간이라 로그인·결제 없이 누구나 바로 봅니다. */
   function pinnedShops() {
@@ -3562,8 +3536,6 @@
     if (sb) sb.hidden = few;
     var rc = $("#regionChips");
     if (rc) rc.hidden = few;
-    var tc = $("#cafeTagChips");
-    if (tc) tc.hidden = few;
     /* 딥링크(#partner/<slug>)로 들어오면 해당 매장 카드를 펼쳐 보여 줍니다 */
     if (!pendingShopSlug) return;
     var slug = pendingShopSlug;
@@ -4933,7 +4905,6 @@
     renderBagFilters();
     renderBagList();
     renderRegionChips();
-    renderCafeTagChips();
     renderPartnerShops();
     renderMemberPanel();
     renderStore();

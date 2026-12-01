@@ -11231,7 +11231,74 @@ window.TEAFaiI18N = (function () {
     }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36];
+  /* ── 2026-12-02 V37: 파트너 지도 현재 위치 (partner.locate/locateFail) ── */
+  var V37 = {
+    "ko": {
+      "partner.locate": "현재 위치",
+      "partner.locateFail": "현재 위치를 가져올 수 없어요"
+    },
+    "en": {
+      "partner.locate": "My location",
+      "partner.locateFail": "Couldn't get your location"
+    },
+    "zh-CN": {
+      "partner.locate": "我的位置",
+      "partner.locateFail": "无法获取当前位置"
+    },
+    "zh-TW": {
+      "partner.locate": "我的位置",
+      "partner.locateFail": "無法取得目前位置"
+    },
+    "ja": {
+      "partner.locate": "現在地",
+      "partner.locateFail": "現在地を取得できませんでした"
+    },
+    "yue": {
+      "partner.locate": "我嘅位置",
+      "partner.locateFail": "攞唔到你而家嘅位置"
+    },
+    "hi": {
+      "partner.locate": "मेरा स्थान",
+      "partner.locateFail": "आपका स्थान नहीं मिल सका"
+    },
+    "th": {
+      "partner.locate": "ตำแหน่งของฉัน",
+      "partner.locateFail": "ไม่สามารถระบุตำแหน่งของคุณได้"
+    },
+    "vi": {
+      "partner.locate": "Vị trí của tôi",
+      "partner.locateFail": "Không lấy được vị trí của bạn"
+    },
+    "ar": {
+      "partner.locate": "موقعي",
+      "partner.locateFail": "تعذر الحصول على موقعك"
+    },
+    "ind": {
+      "partner.locate": "Lokasi saya",
+      "partner.locateFail": "Tidak dapat mengambil lokasi Anda"
+    },
+    "tur": {
+      "partner.locate": "Konumum",
+      "partner.locateFail": "Konumunuz alınamadı"
+    },
+    "es": {
+      "partner.locate": "Mi ubicación",
+      "partner.locateFail": "No se pudo obtener tu ubicación"
+    },
+    "fr": {
+      "partner.locate": "Ma position",
+      "partner.locateFail": "Impossible d'obtenir votre position"
+    },
+    "ms": {
+      "partner.locate": "Lokasi saya",
+      "partner.locateFail": "Tidak dapat mengambil lokasi anda"
+    },
+    "ru": {
+      "partner.locate": "Моё местоположение",
+      "partner.locateFail": "Не удалось определить местоположение"
+    }
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
