@@ -11069,7 +11069,56 @@ window.TEAFaiI18N = (function () {
     }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33];
+  /* ── 2026-12-01 V34: 대표 파트너(홍콩티)는 회원 여부와 관계없이 항상 노출 ── */
+  var V34 = {
+    "ko": {
+      "partner.freeLine": "대표 파트너 홍콩티는 모두에게 열려 있습니다"
+    },
+    "en": {
+      "partner.freeLine": "Our featured partner, Hong Kong Tea, is open to everyone"
+    },
+    "zh-CN": {
+      "partner.freeLine": "代表合作店香港茶对所有人开放"
+    },
+    "zh-TW": {
+      "partner.freeLine": "代表合作店香港茶對所有人開放"
+    },
+    "ja": {
+      "partner.freeLine": "代表パートナー香港茶はどなたでもご覧いただけます"
+    },
+    "hi": {
+      "partner.freeLine": "हमारी प्रमुख साझेदार, Hong Kong Tea, सभी के लिए खुली है"
+    },
+    "th": {
+      "partner.freeLine": "พาร์ทเนอร์ตัวแทน Hong Kong Tea เปิดให้ทุกคนเข้าชม"
+    },
+    "vi": {
+      "partner.freeLine": "Đối tác tiêu biểu Hong Kong Tea mở cho mọi người"
+    },
+    "ar": {
+      "partner.freeLine": "شريكنا المميز Hong Kong Tea مفتوح للجميع"
+    },
+    "ind": {
+      "partner.freeLine": "Mitra unggulan kami, Hong Kong Tea, terbuka untuk semua orang"
+    },
+    "tur": {
+      "partner.freeLine": "Öne çıkan ortağımız Hong Kong Tea herkese açıktır"
+    },
+    "es": {
+      "partner.freeLine": "Nuestro socio destacado, Hong Kong Tea, está abierto a todos"
+    },
+    "fr": {
+      "partner.freeLine": "Notre partenaire à l'honneur, Hong Kong Tea, est ouvert à tous"
+    },
+    "ms": {
+      "partner.freeLine": "Rakan kongsi utama kami, Hong Kong Tea, terbuka kepada semua orang"
+    },
+    "ru": {
+      "partner.freeLine": "Наш главный партнёр Hong Kong Tea открыт для всех"
+    }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

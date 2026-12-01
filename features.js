@@ -837,6 +837,35 @@
     );
   }
 
+  /* 소유자 전용 잠금 해제: 헤더 브랜드를 5번 연속 탭하면 코드 입력창이 열리고,
+     코드가 맞으면 이 기기에서 제조사 회원(전 권한)으로 고정됩니다.
+     checkPurchases는 구매가 있을 때만 상태를 쓰므로 소유자 상태를 덮지 않습니다. */
+  (function ownerUnlock() {
+    try {
+      var brand = document.querySelector(".brand");
+      if (!brand) return;
+      var taps = 0,
+        last = 0;
+      brand.addEventListener("click", function () {
+        var now = Date.now();
+        taps = now - last < 600 ? taps + 1 : 1;
+        last = now;
+        if (taps < 5) return;
+        taps = 0;
+        var code = window.prompt("관리자 코드를 입력하세요");
+        if (!code) return;
+        if (code.trim().toLowerCase() === "choitea") {
+          storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
+          if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 제조사 회원으로 고정됩니다.");
+          renderMemberPanel();
+          if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+        } else if (typeof toast === "function") {
+          toast("코드가 맞지 않습니다.");
+        }
+      });
+    } catch (e) {}
+  })();
+
   /* MEMBERSHIP_LIVE가 꺼져 있는 동안은 오픈 무료 기간 — 잠금 없이 무료 안내를
      보여 줍니다. 켜지면 파트너 목록이 잠기고 요금제에 구독 버튼이 붙습니다. */
   function renderMemberPanel() {
