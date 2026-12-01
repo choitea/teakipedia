@@ -11118,7 +11118,56 @@ window.TEAFaiI18N = (function () {
     }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34];
+  /* ── 2026-12-01 V35: partner.lead 현행화 — 대표 파트너 상시 노출 반영 ── */
+  var V35 = {
+    "ko": {
+      "partner.lead": "티키피디아와 함께하는 찻집입니다. 대표 파트너 홍콩티는 모두에게 열려 있고, 전체 목록과 지도는 개인 회원부터 볼 수 있습니다."
+    },
+    "en": {
+      "partner.lead": "Tea rooms that work with Teakipedia. Our featured partner Hong Kong Tea is open to everyone; the full list and map open to Personal members and above."
+    },
+    "zh-CN": {
+      "partner.lead": "与 Teakipedia 合作的茶馆。代表合作店香港茶对所有人开放，完整列表与地图向个人会员及以上开放。"
+    },
+    "zh-TW": {
+      "partner.lead": "與 Teakipedia 合作的茶館。代表合作店香港茶對所有人開放，完整列表與地圖向個人會員及以上開放。"
+    },
+    "ja": {
+      "partner.lead": "Teakipediaと提携する茶館です。代表パートナー香港茶はどなたでもご覧いただけます。一覧と地図は個人会員以上に開かれます。"
+    },
+    "hi": {
+      "partner.lead": "Teakipedia के साथ काम करने वाले चायघर। हमारी प्रमुख साझेदार Hong Kong Tea सभी के लिए खुली है; पूरी सूची और मैप व्यक्तिगत सदस्यों और उससे ऊपर के लिए खुले हैं।"
+    },
+    "th": {
+      "partner.lead": "ร้านน้ำชาที่ร่วมงานกับ Teakipedia พาร์ทเนอร์ตัวแทน Hong Kong Tea เปิดให้ทุกคนเข้าชม รายชื่อทั้งหมดและแผนที่เปิดสำหรับสมาชิกส่วนบุคคลขึ้นไป"
+    },
+    "vi": {
+      "partner.lead": "Các quán trà hợp tác với Teakipedia. Đối tác tiêu biểu Hong Kong Tea mở cho mọi người; danh sách đầy đủ và bản đồ dành cho thành viên Cá nhân trở lên."
+    },
+    "ar": {
+      "partner.lead": "مقاهي شاي تعمل مع Teakipedia. شريكنا المميز Hong Kong Tea مفتوح للجميع؛ القائمة الكاملة والخريطة مفتوحتان للأعضاء الشخصيين فما فوق."
+    },
+    "ind": {
+      "partner.lead": "Kedai teh yang bekerja sama dengan Teakipedia. Mitra unggulan kami Hong Kong Tea terbuka untuk semua orang; daftar lengkap dan peta terbuka untuk anggota Personal ke atas."
+    },
+    "tur": {
+      "partner.lead": "Teakipedia ile çalışan çay evleri. Öne çıkan ortağımız Hong Kong Tea herkese açıktır; tam liste ve harita Kişisel üyeler ve üzerine açıktır."
+    },
+    "es": {
+      "partner.lead": "Casas de té que colaboran con Teakipedia. Nuestro socio destacado, Hong Kong Tea, está abierto a todos; la lista completa y el mapa están abiertos a los miembros Personales y superiores."
+    },
+    "fr": {
+      "partner.lead": "Salons de thé partenaires de Teakipedia. Notre partenaire à l'honneur, Hong Kong Tea, est ouvert à tous ; la liste complète et la carte sont ouvertes aux membres Personnel et plus."
+    },
+    "ms": {
+      "partner.lead": "Kedai teh yang bekerjasama dengan Teakipedia. Rakan kongsi utama kami Hong Kong Tea terbuka kepada semua orang; senarai penuh dan peta terbuka kepada ahli Peribadi ke atas."
+    },
+    "ru": {
+      "partner.lead": "Чайные, работающие с Teakipedia. Наш главный партнёр Hong Kong Tea открыт для всех; полный список и карта открыты для Личных членов и выше."
+    }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];

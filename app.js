@@ -2667,6 +2667,9 @@
       '<article class="shop-card" data-slug="' +
       esc(shop.slug) +
       '">' +
+      (shop.photo
+        ? '<img class="sc-photo" src="' + esc(shop.photo) + '" alt="' + esc(name) + '" loading="lazy" />'
+        : "") +
       '<div class="sc-top">' +
       (shop.pinned
         ? '<span class="sc-badge top">' + esc(t("partner.featuredBadge")) + "</span>"
@@ -3537,6 +3540,32 @@
       });
   }
 
+  var pendingShopSlug = null;
+
+  function partnerAfterRender() {
+    /* 매장이 적을 때는 검색·필터를 숨겨 화면을 가볍게 유지합니다 */
+    var few = (PARTNER.shops || []).length <= 3;
+    var sb = $("#partnerSearchBox");
+    if (sb) sb.hidden = few;
+    var rc = $("#regionChips");
+    if (rc) rc.hidden = few;
+    var tc = $("#cafeTagChips");
+    if (tc) tc.hidden = few;
+    /* 딥링크(#partner/<slug>)로 들어오면 해당 매장 카드를 펼쳐 보여 줍니다 */
+    if (!pendingShopSlug) return;
+    var slug = pendingShopSlug;
+    var card = document.querySelector('.shop-card[data-slug="' + slug + '"]');
+    if (!card) return;
+    pendingShopSlug = null;
+    var main = $("#partnerMain");
+    if (main && main.hidden && main.contains(card)) return;
+    var btn = card.querySelector('[data-shop-more="' + slug + '"]');
+    if (btn) btn.click();
+    setTimeout(function () {
+      card.scrollIntoView({ block: "start", behavior: "smooth" });
+    }, 60);
+  }
+
   function renderPartnerShops() {
     var row = $("#partnerShops");
     var pinnedRow = $("#partnerPinned");
@@ -3569,10 +3598,12 @@
     if (!others.length) {
       /* 아직 다른 입점 매장이 없으면 안내 문구로 다음 자리를 채웁니다 */
       row.innerHTML = '<div class="empty">' + esc(t(rest.length ? "cafe.empty" : "partner.othersEmpty")) + "</div>";
+      partnerAfterRender();
       return;
     }
     row.innerHTML = others.map(shopCardHtml).join("");
     bindShop(row);
+    partnerAfterRender();
   }
 
   function cafeCardHtml(cafe) {
@@ -5158,14 +5189,27 @@
     syncHeaderHeight();
     window.addEventListener("resize", syncHeaderHeight);
 
+    function routeHash(h) {
+      if (h === "quiz") {
+        openQuiz();
+        return true;
+      }
+      if (h.indexOf("partner/") === 0) {
+        pendingShopSlug = h.slice("partner/".length) || null;
+        go("partner");
+        renderPartnerShops();
+        return true;
+      }
+      if (VIEWS.indexOf(h) >= 0) {
+        go(h);
+        return true;
+      }
+      return false;
+    }
     var hash = (location.hash || "").replace("#", "");
-    if (hash === "quiz") openQuiz();
-    else if (VIEWS.indexOf(hash) >= 0 && hash !== "guide") go(hash);
-    else go("guide");
+    if (!routeHash(hash)) go("guide");
     window.addEventListener("hashchange", function () {
-      var h = (location.hash || "").replace("#", "");
-      if (h === "quiz") openQuiz();
-      else if (VIEWS.indexOf(h) >= 0) go(h);
+      routeHash((location.hash || "").replace("#", ""));
     });
 
     if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
