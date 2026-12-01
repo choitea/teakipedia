@@ -1146,21 +1146,15 @@
             if (partnerMap && window.L) {
               partnerMap.setView(ll, 15);
               if (partnerMeMarker) partnerMap.removeLayer(partnerMeMarker);
-              var halo = L.circleMarker(ll, {
-                radius: 14,
-                color: "#ffffff",
-                weight: 3,
-                fillColor: "#ffffff",
-                fillOpacity: 0.9
+              var meIcon = L.divIcon({
+                className: "me-dot-wrap",
+                html: '<span class="me-dot-pulse"></span><span class="me-dot-core"></span>',
+                iconSize: [44, 44],
+                iconAnchor: [22, 22]
               });
-              var dot = L.circleMarker(ll, {
-                radius: 8,
-                color: "#ffffff",
-                weight: 2,
-                fillColor: "#2563eb",
-                fillOpacity: 1
-              }).bindPopup(esc(t("partner.locate")));
-              partnerMeMarker = L.layerGroup([halo, dot]).addTo(partnerMap);
+              partnerMeMarker = L.marker(ll, { icon: meIcon, zIndexOffset: 1000 })
+                .addTo(partnerMap)
+                .bindPopup(esc(t("partner.locate")));
             } else if (tries++ < 3) {
               renderPartnerMap();
               setTimeout(place, 1200);
