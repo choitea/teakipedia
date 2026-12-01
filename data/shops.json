@@ -232,7 +232,7 @@
       "ms": "Dim sum",
       "ru": "Дим-самы"
      },
-     "price": null,
+     "price": 8000,
      "signature": false,
      "teaId": null
     },
@@ -256,6 +256,29 @@
       "ru": "Лапша с вонтонами"
      },
      "price": null,
+     "signature": false,
+     "teaId": null
+    },
+    {
+     "name": {
+      "ko": "행인두부",
+      "en": "Cantonese almond pudding",
+      "zh-CN": "杏仁豆腐",
+      "zh-TW": "杏仁豆腐",
+      "ja": "杏仁豆腐",
+      "yue": "杏仁豆腐",
+      "hi": "कैंटोनीज़ बादाम पुडिंग",
+      "th": "พุดดิ้งอัลมอนด์กวางตุ้ง",
+      "vi": "Pudding hạnh nhân Quảng Đông",
+      "ar": "بودنغ اللوز الكانتوني",
+      "ind": "Puding almond Kanton",
+      "tur": "Kanton badem pudingi",
+      "es": "Pudín de almendras cantonés",
+      "fr": "Pudding cantonais aux amandes",
+      "ms": "Puding badam Kantonis",
+      "ru": "Кантонский миндальный пудинг"
+     },
+     "price": 5000,
      "signature": false,
      "teaId": null
     }
