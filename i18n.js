@@ -10915,7 +10915,161 @@ window.TEAFaiI18N = (function () {
     "ru": { "font.title": "Размер текста", "font.normal": "Обычный", "font.large": "Крупный", "font.xlarge": "Очень крупный" }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32];
+  /* ── 2026-12-01 V33: 회원제 활성화 후 문구 현행화 — V14의 오픈 무료 기간 문구(lock·priceNote·gate·soon·apply)를 덮는다 ── */
+  var V33 = {
+    "ko": {
+      "member.lockTitle": "파트너 목록과 지도는 회원에게 열립니다",
+      "member.lockBody": "입점한 파트너 찻집 목록과 전국 지도 검색은 회원 구독으로 볼 수 있습니다. 찻집·제조사 회원은 매장과 제품을 직접 올릴 수 있습니다.",
+      "member.priceNote": "표시 가격은 Google Play 등록가 기준입니다.",
+      "member.gateShop": "매장 정보 직접 등록은 찻집 회원부터 가능합니다.",
+      "member.gateProduct": "제품 직접 등록은 제조사 회원부터 가능합니다.",
+      "upload.soonTitle": "매장·제품 직접 등록",
+      "upload.soonBody": "찻집 회원은 매장 정보를, 제조사 회원은 자사 제품까지 앱에서 직접 올릴 수 있습니다. 회원이 아니어도 아래 '내 매장 입점 신청'으로 신청할 수 있습니다.",
+      "apply.lead": "매장 정보를 보내 주시면 확인 뒤 파트너 목록에 올려 드립니다. 입점 신청은 무료입니다."
+    },
+    "en": {
+      "member.lockTitle": "The partner list and map open to members",
+      "member.lockBody": "The list of partner tea rooms and the nationwide map search are part of the membership. Tea-house and maker members can upload their own shop and products.",
+      "member.priceNote": "Prices match the Google Play listing.",
+      "member.gateShop": "Adding shop details yourself starts with the Tea house tier.",
+      "member.gateProduct": "Adding products yourself starts with the Maker tier.",
+      "upload.soonTitle": "Add your shop and products",
+      "upload.soonBody": "Tea house members can add their shop details, and Maker members can add their products too, right in the app. Not a member yet? You can still apply with 'List my shop' below.",
+      "apply.lead": "Send us your shop details and we will add you to the partner list after a quick check. Applying is free."
+    },
+    "zh-CN": {
+      "member.lockTitle": "合作店列表与地图向会员开放",
+      "member.lockBody": "入驻合作茶馆列表与全国地图搜索属于会员订阅。茶馆、厂商会员可以自己上传门店与产品。",
+      "member.priceNote": "显示价格以 Google Play 上架价格为准。",
+      "member.gateShop": "门店信息自助登记从茶馆会员起开放。",
+      "member.gateProduct": "产品自助登记从厂商会员起开放。",
+      "upload.soonTitle": "门店·产品自助登记",
+      "upload.soonBody": "茶馆会员可以直接在应用内登记门店信息，厂商会员还可以登记自家产品。还不是会员也可以通过下方“申请入驻我的门店”提交申请。",
+      "apply.lead": "提交门店信息后，我们确认后会将其加入合作店列表。入驻申请免费。"
+    },
+    "zh-TW": {
+      "member.lockTitle": "合作店列表與地圖向會員開放",
+      "member.lockBody": "入駐合作茶館列表與全國地圖搜尋屬於會員訂閱。茶館、廠商會員可以自己上傳門店與產品。",
+      "member.priceNote": "顯示價格以 Google Play 上架價格為準。",
+      "member.gateShop": "門店資訊自助登記從茶館會員起開放。",
+      "member.gateProduct": "產品自助登記從廠商會員起開放。",
+      "upload.soonTitle": "門店·產品自助登記",
+      "upload.soonBody": "茶館會員可以直接在應用程式內登記門店資訊，廠商會員還可以登記自家產品。還不是會員也可以透過下方「申請入駐我的門店」提交申請。",
+      "apply.lead": "提交門店資訊後，我們確認後會將其加入合作店列表。入駐申請免費。"
+    },
+    "ja": {
+      "member.lockTitle": "パートナーの一覧と地図は会員に開かれます",
+      "member.lockBody": "入店パートナー茶館の一覧と全国地図の検索は会員サブスクリプションで見られます。茶館・メーカー会員は店舗と製品を自分で登録できます。",
+      "member.priceNote": "表示価格は Google Play の登録価格が基準です。",
+      "member.gateShop": "店舗情報の直接登録は茶館会員から可能です。",
+      "member.gateProduct": "製品の直接登録はメーカー会員から可能です。",
+      "upload.soonTitle": "店舗・製品の直接登録",
+      "upload.soonBody": "茶館会員は店舗情報を、メーカー会員は自社製品までアプリから直接登録できます。会員でなくても下の「出店申請」から申請できます。",
+      "apply.lead": "店舗情報を送っていただければ、確認のうえパートナー一覧に掲載します。出店申請は無料です。"
+    },
+    "hi": {
+      "member.lockTitle": "साझेदार सूची और मैप सदस्यों के लिए खुले हैं",
+      "member.lockBody": "साझेदार चायघरों की सूची और देशव्यापी मैप खोज सदस्यता का हिस्सा है। चायघर और निर्माता सदस्य अपनी दुकान और उत्पाद स्वयं अपलोड कर सकते हैं।",
+      "member.priceNote": "दिखाई गई कीमतें Google Play पर दर्ज कीमतों के अनुसार हैं।",
+      "member.gateShop": "दुकान की जानकारी स्वयं जोड़ना चायघर सदस्यता से शुरू होता है।",
+      "member.gateProduct": "उत्पाद स्वयं जोड़ना निर्माता सदस्यता से शुरू होता है।",
+      "upload.soonTitle": "अपनी दुकान और उत्पाद जोड़ें",
+      "upload.soonBody": "चायघर सदस्य अपनी दुकान की जानकारी और निर्माता सदस्य अपने उत्पाद भी ऐप में सीधे जोड़ सकते हैं। सदस्य नहीं हैं? नीचे 'मेरी दुकान जोड़ें' से आवेदन कर सकते हैं।",
+      "apply.lead": "अपनी दुकान की जानकारी भेजें, जाँच के बाद हम उसे साझेदार सूची में जोड़ देंगे। आवेदन मुफ़्त है।"
+    },
+    "th": {
+      "member.lockTitle": "รายชื่อพาร์ทเนอร์และแผนที่เปิดสำหรับสมาชิก",
+      "member.lockBody": "รายชื่อร้านน้ำชาพาร์ทเนอร์และการค้นหาแผนที่ทั่วประเทศเป็นส่วนหนึ่งของสมาชิก สมาชิกร้านน้ำชาและผู้ผลิตสามารถอัปโหลดร้านและสินค้าของตนได้เอง",
+      "member.priceNote": "ราคาที่แสดงอิงตามราคาที่ลงทะเบียนใน Google Play",
+      "member.gateShop": "การลงข้อมูลร้านด้วยตนเองเริ่มตั้งแต่สมาชิกร้านน้ำชา",
+      "member.gateProduct": "การลงสินค้าด้วยตนเองเริ่มตั้งแต่สมาชิกผู้ผลิต",
+      "upload.soonTitle": "ลงข้อมูลร้านและสินค้าด้วยตนเอง",
+      "upload.soonBody": "สมาชิกร้านน้ำชาสามารถลงข้อมูลร้าน และสมาชิกผู้ผลิตสามารถลงสินค้าของตนได้โดยตรงในแอป ยังไม่เป็นสมาชิกก็สมัครผ่าน 'สมัครร้านของฉัน' ด้านล่างได้",
+      "apply.lead": "ส่งข้อมูลร้านของคุณมา เราจะตรวจสอบและเพิ่มลงในรายชื่อพาร์ทเนอร์ให้ การสมัครเข้าร่วมฟรี"
+    },
+    "vi": {
+      "member.lockTitle": "Danh sách đối tác và bản đồ dành cho thành viên",
+      "member.lockBody": "Danh sách quán trà đối tác và tìm kiếm bản đồ toàn quốc thuộc gói thành viên. Thành viên quán trà và nhà sản xuất có thể tự tải lên quán và sản phẩm của mình.",
+      "member.priceNote": "Giá hiển thị theo giá đã đăng ký trên Google Play.",
+      "member.gateShop": "Tự đăng thông tin quán bắt đầu từ gói Quán trà.",
+      "member.gateProduct": "Tự đăng sản phẩm bắt đầu từ gói Nhà sản xuất.",
+      "upload.soonTitle": "Tự đăng quán và sản phẩm",
+      "upload.soonBody": "Thành viên quán trà có thể đăng thông tin quán, thành viên nhà sản xuất có thể đăng cả sản phẩm của mình ngay trong ứng dụng. Chưa là thành viên? Bạn vẫn có thể đăng ký bằng 'Đăng ký quán của tôi' bên dưới.",
+      "apply.lead": "Gửi thông tin quán của bạn, chúng tôi sẽ kiểm tra và thêm vào danh sách đối tác. Đăng ký tham gia miễn phí."
+    },
+    "ar": {
+      "member.lockTitle": "قائمة الشركاء والخريطة مفتوحتان للأعضاء",
+      "member.lockBody": "قائمة مقاهي الشاي الشريكة والبحث على الخريطة في جميع أنحاء البلاد جزء من العضوية. يمكن لأعضاء مقاهي الشاي وصانعي المنتجات رفع متاجرهم ومنتجاتهم بأنفسهم.",
+      "member.priceNote": "الأسعار المعروضة وفق الأسعار المسجلة في Google Play.",
+      "member.gateShop": "إضافة تفاصيل المتجر بنفسك تبدأ من فئة مقهى الشاي.",
+      "member.gateProduct": "إضافة المنتجات بنفسك تبدأ من فئة الصانع.",
+      "upload.soonTitle": "أضف متجرك ومنتجاتك بنفسك",
+      "upload.soonBody": "يمكن لأعضاء مقاهي الشاي إضافة تفاصيل متاجرهم، ويمكن لأعضاء الصانعين إضافة منتجاتهم أيضًا، مباشرة في التطبيق. لست عضوًا بعد؟ يمكنك التقديم عبر «تسجيل متجري» أدناه.",
+      "apply.lead": "أرسل تفاصيل متجرك وسنضيفه إلى قائمة الشركاء بعد التحقق. التقديم مجاني."
+    },
+    "ind": {
+      "member.lockTitle": "Daftar mitra dan peta terbuka untuk anggota",
+      "member.lockBody": "Daftar kedai teh mitra dan pencarian peta nasional adalah bagian dari keanggotaan. Anggota kedai teh dan pembuat dapat mengunggah toko dan produk mereka sendiri.",
+      "member.priceNote": "Harga yang ditampilkan mengikuti harga terdaftar di Google Play.",
+      "member.gateShop": "Menambahkan detail toko sendiri mulai dari tingkat Kedai Teh.",
+      "member.gateProduct": "Menambahkan produk sendiri mulai dari tingkat Pembuat.",
+      "upload.soonTitle": "Tambahkan toko dan produk Anda",
+      "upload.soonBody": "Anggota kedai teh dapat menambahkan detail tokonya, dan anggota pembuat dapat menambahkan produknya juga, langsung di aplikasi. Belum jadi anggota? Anda tetap bisa mendaftar lewat 'Daftarkan toko saya' di bawah.",
+      "apply.lead": "Kirimkan detail toko Anda dan kami akan menambahkannya ke daftar mitra setelah pemeriksaan. Pendaftaran gratis."
+    },
+    "tur": {
+      "member.lockTitle": "Ortak listesi ve harita üyelere açıktır",
+      "member.lockBody": "Ortak çay evlerinin listesi ve ülke çapında harita arama, üyeliğin bir parçasıdır. Çay evi ve üretici üyeler kendi mağaza ve ürünlerini kendileri yükleyebilir.",
+      "member.priceNote": "Gösterilen fiyatlar Google Play'de kayıtlı fiyatlara göre belirlenir.",
+      "member.gateShop": "Mağaza bilgilerini kendiniz eklemek Çay Evi üyeliğiyle başlar.",
+      "member.gateProduct": "Ürünleri kendiniz eklemek Üretici üyeliğiyle başlar.",
+      "upload.soonTitle": "Mağazanızı ve ürünlerinizi ekleyin",
+      "upload.soonBody": "Çay evi üyeleri mağaza bilgilerini, üretici üyeler ürünlerini de doğrudan uygulamada ekleyebilir. Henüz üye değil misiniz? Aşağıdaki 'Mağazamı kaydet' ile başvurabilirsiniz.",
+      "apply.lead": "Mağaza bilgilerinizi gönderin, kontrol ettikten sonra ortak listesine ekleyelim. Başvuru ücretsizdir."
+    },
+    "es": {
+      "member.lockTitle": "La lista de socios y el mapa están abiertos a los miembros",
+      "member.lockBody": "La lista de casas de té asociadas y la búsqueda en el mapa nacional forman parte de la membresía. Los miembros de casa de té y fabricantes pueden subir su propia tienda y productos.",
+      "member.priceNote": "Los precios mostrados coinciden con los registrados en Google Play.",
+      "member.gateShop": "Añadir los datos de tu tienda tú mismo empieza con el nivel Casa de té.",
+      "member.gateProduct": "Añadir productos tú mismo empieza con el nivel Fabricante.",
+      "upload.soonTitle": "Añade tu tienda y tus productos",
+      "upload.soonBody": "Los miembros de casa de té pueden añadir los datos de su tienda y los fabricantes también sus productos, directamente en la app. ¿Aún no eres miembro? Puedes registrarte con «Registrar mi tienda» abajo.",
+      "apply.lead": "Envíanos los datos de tu tienda y la añadiremos a la lista de socios tras una breve revisión. Registrarse es gratis."
+    },
+    "fr": {
+      "member.lockTitle": "La liste des partenaires et la carte sont ouvertes aux membres",
+      "member.lockBody": "La liste des salons de thé partenaires et la recherche sur la carte nationale font partie de l'abonnement. Les membres salon de thé et fabricants peuvent ajouter eux-mêmes leur boutique et leurs produits.",
+      "member.priceNote": "Les prix affichés correspondent aux prix enregistrés sur Google Play.",
+      "member.gateShop": "L'ajout des informations de votre boutique par vous-même commence avec le niveau Salon de thé.",
+      "member.gateProduct": "L'ajout de produits par vous-même commence avec le niveau Fabricant.",
+      "upload.soonTitle": "Ajoutez votre boutique et vos produits",
+      "upload.soonBody": "Les membres salon de thé peuvent ajouter les informations de leur boutique, et les membres fabricants aussi leurs produits, directement dans l'application. Pas encore membre ? Vous pouvez vous inscrire via « Inscrire ma boutique » ci-dessous.",
+      "apply.lead": "Envoyez-nous les informations de votre boutique et nous l'ajouterons à la liste des partenaires après vérification. L'inscription est gratuite."
+    },
+    "ms": {
+      "member.lockTitle": "Senarai rakan kongsi dan peta terbuka kepada ahli",
+      "member.lockBody": "Senarai kedai teh rakan kongsi dan carian peta seluruh negara adalah sebahagian daripada keahlian. Ahli kedai teh dan pembuat boleh memuat naik kedai dan produk mereka sendiri.",
+      "member.priceNote": "Harga yang dipaparkan mengikut harga berdaftar di Google Play.",
+      "member.gateShop": "Menambah maklumat kedai sendiri bermula dengan peringkat Kedai Teh.",
+      "member.gateProduct": "Menambah produk sendiri bermula dengan peringkat Pembuat.",
+      "upload.soonTitle": "Tambah kedai dan produk anda",
+      "upload.soonBody": "Ahli kedai teh boleh menambah maklumat kedai mereka, dan ahli pembuat boleh menambah produk mereka juga, terus dalam aplikasi. Belum menjadi ahli? Anda masih boleh memohon melalui 'Daftarkan kedai saya' di bawah.",
+      "apply.lead": "Hantar maklumat kedai anda dan kami akan menambahkannya ke senarai rakan kongsi selepas semakan. Permohonan adalah percuma."
+    },
+    "ru": {
+      "member.lockTitle": "Список партнёров и карта открыты для участников",
+      "member.lockBody": "Список партнёрских чайных и поиск по карте страны входят в подписку. Участники уровней «Чайная» и «Производитель» могут сами загружать свой магазин и товары.",
+      "member.priceNote": "Указанные цены соответствуют ценам, зарегистрированным в Google Play.",
+      "member.gateShop": "Самостоятельное добавление данных магазина доступно с уровня «Чайная».",
+      "member.gateProduct": "Самостоятельное добавление товаров доступно с уровня «Производитель».",
+      "upload.soonTitle": "Добавьте свой магазин и товары",
+      "upload.soonBody": "Участники уровня «Чайная» могут добавлять данные магазина, а участники уровня «Производитель» — ещё и свои товары, прямо в приложении. Ещё не участник? Можно подать заявку через «Зарегистрировать мой магазин» ниже.",
+      "apply.lead": "Пришлите данные вашего магазина, и мы добавим его в список партнёров после проверки. Заявка бесплатна."
+    }
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
