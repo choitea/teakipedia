@@ -55,6 +55,19 @@
     </script>
   </head>
   <body>
+    <!-- 로딩 화면 — 앱이 준비되면 app.js가 걷어 냅니다 (3초 failsafe 포함) -->
+    <div id="splash" style="position:fixed;inset:0;z-index:200;background:#1b3b2b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px" aria-hidden="true">
+      <img class="sp-mark" src="icons/logo_tea_mark.svg" alt="" width="92" height="92" />
+      <div class="sp-name">티키피디아</div>
+      <div class="sp-sub">TEAKIPEDIA</div>
+    </div>
+    <script>
+      window.__splashT0 = Date.now();
+      setTimeout(function () {
+        var el = document.getElementById("splash");
+        if (el && el.parentNode) { el.style.opacity = "0"; el.style.pointerEvents = "none"; setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 450); }
+      }, 3000);
+    </script>
     <!-- 아이콘 스프라이트 -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <defs>

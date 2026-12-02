@@ -6879,3 +6879,15 @@ h3 {
   font-weight: 700;
   line-height: 1;
 }
+
+/* ── 로딩 화면 (앱을 열 때 잠깐 보이는 브랜드 화면) ── */
+#splash { transition: opacity 0.45s ease; }
+#splash.splash-hide { opacity: 0; pointer-events: none; }
+#splash .sp-mark { animation: spPulse 1.6s ease-in-out infinite; }
+#splash .sp-name { color: #eae5d3; font-size: 30px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.1; }
+#splash .sp-sub { color: #d7a05b; font-size: 13px; font-weight: 600; letter-spacing: 0.42em; margin-left: 0.42em; }
+@keyframes spPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+@media (prefers-reduced-motion: reduce) {
+  #splash { transition: none; }
+  #splash .sp-mark { animation: none; }
+}
