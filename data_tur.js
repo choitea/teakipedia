@@ -7,38 +7,6 @@ window.TEAFaiDataTur = (function () {
   "use strict";
 
   var TEAS = {
-  "green-thainguyen": {
-    "name": "Thai Nguyen Yeşil Çayı (Vietnam)",
-    "oneLine": "Vietnam'ın 'birinci ünlü çayı' dediği Thai Nguyen yeşil çayı — tavada kavrulup elle kıvrılmış; kavrulmuş ot kokusu ve burukluktan tatlılığa dönen bir bitiş.",
-    "oxidation": "0%",
-    "ratioNote": "150 ml için 3 g",
-    "rounds": "3 demleme",
-    "steepBasis": "80 °C'de 1½ dakika, sonra 30 saniye, sonra 45 saniye.",
-    "origin": "Kuzey Vietnam'da Thai Nguyen ilinde Tam Dao sıradağlarının doğu yamaçlarındaki alçak tepeler; en ünlüsü Thai Nguyen kentinin güneybatısındaki Tan Cuong çevresi.",
-    "process": "Soldurma, enzimleri durdurmak için tavada kavurma (sao che), elle kanca biçiminde kıvırma ve kurutma.",
-    "story": "Thai Nguyen, Vietnam'ın en geniş çay alanına sahip ili: yaklaşık 22.500 hektar, bu yüzden ülkenin 'birinci ünlü çayı' sayılır. Tan Cuong çayı 2007'de Vietnam'ın 00013 numaralı coğrafi işareti olarak tescil edildi, 2015'te komşu köylere genişletildi ve buradaki çay yetiştirme ile işleme bilgisi ulusal somut olmayan kültürel miras oldu.",
-    "flavor": "İnce kıvrık, yeşilimsi gümüş yapraklar; berrak, açık sarı-yeşil dem. Kavrulmuş ot kokusu ve hafif çiçek notası, önce burukluk sonra tatlılık, neredeyse acı yok.",
-    "pairing": "Pho, banh mi gibi hafif Vietnam yemekleri, buharda balık ve karides iyi gider. Tatlıya dönüş yağı yıkar, kavrulmuş nota yumuşak baharatlarla çatışmaz. Ağır kızartmalar veya keskin soslar ince çiçeklerini örter.",
-    "brewTip": "80–85 °C ve kısa. Vietnam usulü: 150 ml'ye 4–5 g, her seferinde 30 saniye, birçok kez.",
-    "keep": "Açtıktan sonra bir ay içinde; sıkıca kapatıp buzdolabında saklayın, kavrulmuş koku daha uzun kalır.",
-    "keywords": "Thai Nguyen Tan Cuong Vietnam yeşil çay kavurma coğrafi işaret"
-  },
-  "oolong-cuiyu": {
-    "name": "Cui Yu Oolong (Tayvan)",
-    "oneLine": "Tayvan Çay Araştırma ve Yayım İstasyonu'nun 1981'de TTES No. 13 adıyla tescil ettiği kültivar Cui Yu — demlenince betel çiçeği ve gardenya gibi yabani bir koku burnu doldurur, ardından hafif ve temiz bir tatlılık gelir.",
-    "oxidation": "yaklaşık 18%",
-    "ratioNote": "150 ml için 4 g",
-    "rounds": "4 demleme",
-    "steepBasis": "90 °C'de 1 dakika, sonra 40 saniye, sonra 50 saniye.",
-    "origin": "Tayvan'ın orta ve düşük rakımlı çay bölgeleri: Nantou'da Mingjian (Songboling) ve Zhushan, New Taipei'de Pinglin, Yilan ve Taitung.",
-    "process": "Soldurma → çalkalama → enzim durdurma → kıvırma (top veya şerit) → kurutma; %15–20 oksidasyonlu hafif bir oolong.",
-    "story": "İstasyon, ana olarak Hard-stem Red Heart ile baba olarak TTES No. 80'i melezledi; seçim numarası 2029 olduğu için üreticiler ona 'iki-dokuz' (二九仔) der. 1981'de (Çin Cumhuriyeti'nin 70. yılı) TTES No. 13 adını aldı. Kokusu çok beğenilse de verimi Jin Xuan'dan düşük olduğu için ekim alanı sürekli azalıyor.",
-    "flavor": "Sıkı sarılmış yeşim yeşili yapraklar, berrak altın rengi dem. Güçlü betel çiçeği, gardenya ve yabani zencefil kokusu, girişte yumuşak tatlılık, gövde Qingxin oolong'dan daha hafif ve canlı.",
-    "pairing": "Tayvan usulü tuz-karabiber tavuk, kızarmış karides, ananaslı kek ve kuruyemiş iyi gider. Güçlü çiçekler kızartmanın yağını keser, hafif tatlılık kavrulmuş kuruyemişle buluşur. Ağır soteler veya kahve bu kokuyu örter.",
-    "brewTip": "90 °C'de bir dakika. Koku o kadar güçlü ki aromalı sanılır, oysa kültivarın kendi kokusudur. Kaynar su buruklaştırır, 90 °C'ye soğutun.",
-    "keep": "Sıkıca kapalı, serin ve kuru yerde. Hafif oolong: açtıktan sonra üç-altı ay içinde tüketin.",
-    "keywords": "Cui Yu TTES 13 Tayvan oolong betel çiçeği Mingjian"
-  },
   "green-longjing": {
     "name": "West Lake Longjing",
     "oneLine": "Çin'in en ünlü yeşil çayı, bir imparatorun gözdesi — tavada kavrulmuş yassı yapraklar, kavrulmuş fasulye ve kestane aromasıyla berrak bir tatlılık.",
@@ -908,7 +876,7 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "İlk demlemeyi dökün. Yuvarlanmış bir çayın açılması için tam 45 saniye gerekir."
   },
   "oolong-dahongpao": {
-    "name": "Da Hong Pao (Wuyi)",
+    "name": "Da Hong Pao",
     "oneLine": "Kırmızı kaftan efsanesinin ve uçurumdaki ana çalıların Wuyi kaya çayı — kömürde üç ila altı kez kavrulan yapraklar kakao, ıslak kaya ve uzun bir bitiş bırakır.",
     "oxidation": "55%",
     "ratioNote": "Gaiwan'da 110 ml'ye 7 g",
@@ -1215,7 +1183,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Hong Shui oolong Tayvan geleneksel derin oksidasyon fırınlanmış"
   },
   "oolong-thai-doi": {
-    "name": "Oolong (Doi Mae Salong)",
+    "name": "Doi Mae Salong Oolong",
     "oneLine": "Tayvan yöntemleri ve fidelerine dayanan kuzey Tayland oolong'u — hafif çiçekler ve tatlılık, Tayvan'ın yüksek dağ fincanlarından daha yumuşak.",
     "oxidation": "yaklaşık 25%",
     "ratioNote": "150 ml'ye 6 g",
@@ -1231,7 +1199,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Doi Mae Salong Tay oolong Chiang Rai yayla"
   },
   "oolong-vietnam-mocchau": {
-    "name": "Oolong (Moc Chau)",
+    "name": "Moc Chau Oolong",
     "oneLine": "Fransızların ilk çay diktiği Vietnam'ın Moc Chau platosundan oolong — ot, hafif çiçekler ve temiz tatlılık, Tayvan'ınkinden daha taze.",
     "oxidation": "yaklaşık 30%",
     "ratioNote": "150 ml'ye 6 g",
@@ -1679,7 +1647,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Ruby oolong Tayland Chiang Rai Doi Mae Salong kavrulmuş top"
   },
   "oolong-jeju": {
-    "name": "Jeju Volkanik Kaya Çayı",
+    "name": "Volkanik Kaya Çayı (Jeju)",
     "oneLine": "Bazalt toprakta, deniz rüzgârında ve geniş gece-gündüz farklarıyla yetişmiş Jeju yaprağından yarı okside bir oolong — mineral kenarlı ve düzgün tatlılıklı, temiz çiçekler ve çimen.",
     "oxidation": "Yaklaşık 30%",
     "ratioNote": "150 ml'ye 5 g",
@@ -1997,7 +1965,7 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "95 °C'de 3 dakika; aromayı korumak için sütsüz."
   },
   "black-nepal": {
-    "name": "Ilam (Nepal)",
+    "name": "Ilam",
     "oneLine": "Darjeeling'in hemen yanındaki Nepal, Ilam'dan yüksekte yetişen siyah çay — küçük çiftlik yaprakları çiçekler, yeşil üzüm ve muscatel ile hafifçe açılır.",
     "oxidation": "90%",
     "ratioNote": "200 ml için 3 g",
@@ -2011,7 +1979,7 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "90–95 °C'de 3 dakika, sütsüz."
   },
   "black-kenya": {
-    "name": "CTC (Kenya)",
+    "name": "Kenya CTC",
     "oneLine": "Dünyanın en büyük üç siyah çay ihracatçısından biri olan ekvator Kenya'sından CTC — parçalanmış yaprak koyu kırmızı dem, güçlü malt ve süte dayanıklı güç verir.",
     "oxidation": "95%",
     "ratioNote": "200 ml için 4 g",
@@ -2195,7 +2163,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Zhengshan Xiaozhong fümesiz Lapsang Wuyi siyah çay"
   },
   "black-yingde": {
-    "name": "Siyah Çay (Yingde)",
+    "name": "Yingde",
     "oneLine": "Guangdong büyük yaprak gücüne dayanan Yingde siyah çayı — malt, bal ve kırmızı meyve, sütle bile canlılığını koruyan koyu bir demde.",
     "oxidation": "yaklaşık %95",
     "ratioNote": "200 ml için 3 g; sütlü çay için 150 ml'ye 5 g",
@@ -2227,7 +2195,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Rize çayı Türkiye çayı Karadeniz çaydanlık"
   },
   "black-cameron": {
-    "name": "Siyah Çay (Cameron Highlands)",
+    "name": "Cameron Highlands (Teh Hitam)",
     "oneLine": "Bir bahçenin 1929'dan beri çay yetiştirdiği Malezya'nın Cameron Highlands'inden siyah çay — süt için yapılmış koyu bir demde malt ve kızarmışlık.",
     "oxidation": "yaklaşık %95",
     "ratioNote": "200 ml için 3 g",
@@ -2259,7 +2227,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Ruanda siyah çayı Doğu Afrika yayla CTC"
   },
   "black-dooars": {
-    "name": "Siyah Çay (Dooars)",
+    "name": "Dooars",
     "oneLine": "Darjeeling ile Assam arasındaki güçlü ova çayı — malt ve kızarmışlık, adil bir tutuşla, sütlü bir kahvaltı fincanı için.",
     "oxidation": "yaklaşık %92",
     "ratioNote": "200 ml için 3 g",
@@ -5122,6 +5090,25 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "Kaynar suda beş dakika; kökler 10. Aromayı tutmak için çiçeklerin üzerini kapatın. Rooibos sütü iyi kabul eder.",
     "keep": "Kavrulmuş tahıl aromasını çabuk kaybeder: küçük miktarlarda, serin yerde 3–6 ay saklayın; çiçekler ve yapraklar kapalı olarak 12 ay.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "blend": {
+    "name": "Harman Çayı",
+    "oneLine": "Farklı bahçelerin yaprakları karıştırılarak — ya da kokulandırılarak — tek bir tamamlanmış lezzete dönüştürülür.",
+    "oxidation": "Baza göre değişir",
+    "ratioNote": "200 ml'ye 2–3 g — yaklaşık bir poşet çay",
+    "rounds": "1–2 demleme",
+    "steepBasis": "Baz çaydan başlayın: siyah çay bazında 95 °C'de 3 dakika, yeşil çay bazında 80 °C'de 2 dakika.",
+    "process": "Harmanlama, farklı köken ve kalitelerdeki yaprakları oranla karıştırır; kokulandırma üstüne çiçek, meyve veya aroma katmanı ekler; birçok çay ikisini de kullanır. Earl Grey ve kahvaltı harmanları klasik örneklerdir.",
+    "varieties": [
+      "Earl Grey",
+      "English Breakfast",
+      "Hong Kong harmanı"
+    ],
+    "flavor": "Baz çay çerçeveyi verir; bergamot, çiçek veya meyve üstüne katmanlanır. Harmanlar tek bir bahçenin karakterinden çok denge ve tutarlılığı hedefler.",
+    "pairing": "Sütlü çay ve tatlılarla geniş ölçüde uyumludur. Güçlü kokulu harmanlar yemeksiz de kendi başına tamamdır.",
+    "brewTip": "Poşeti suda bekletmeyin — zamanında çıkarın, yoksa aroma donuklaşır.",
+    "keep": "Aroma esastır: hava almayacak şekilde kapatıp karanlık, kokusuz bir yerde saklayın; kokulu harmanları açtıktan sonra 3–6 ay içinde tüketin.",
+    "keywords": "harman earl grey kahvaltı kokulu sütlü çay baz"
   }
 };
 

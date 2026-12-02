@@ -7,38 +7,6 @@ window.TEAFaiDataEs = (function () {
   "use strict";
 
   var TEAS = {
-  "green-thainguyen": {
-    "name": "Té verde de Thai Nguyen (Vietnam)",
-    "oneLine": "El té verde de Thai Nguyen, al que Vietnam llama su «primer té famoso»: tostado en sartén y retorcido a mano, con aroma a hierba tostada y un final que pasa de astringente a dulce.",
-    "oxidation": "0%",
-    "ratioNote": "3 g por 150 ml",
-    "rounds": "3 infusiones",
-    "steepBasis": "80 °C durante 1½ minutos, luego 30 segundos y 45.",
-    "origin": "Huertas en colinas bajas de las laderas orientales de la sierra de Tam Dao, provincia de Thai Nguyen, norte de Vietnam; las más famosas están alrededor de Tan Cuong, al suroeste de la ciudad de Thai Nguyen.",
-    "process": "Marchitado, tostado en sartén (sao che) para detener las enzimas, retorcido a mano en forma de gancho y secado.",
-    "story": "Thai Nguyen tiene la mayor superficie de té de Vietnam, unas 22.500 hectáreas, y por eso se la llama el «primer té famoso» del país. El té de Tan Cuong se registró como indicación geográfica vietnamita n.º 00013 en 2007, se amplió a comunas vecinas en 2015, y el saber local de cultivar y elaborar té es patrimonio cultural inmaterial nacional.",
-    "flavor": "Hojas finas y retorcidas de gris plateado verdoso; licor claro, amarillo verdoso pálido. Aroma a hierba tostada con una nota floral discreta, astringente al principio y luego dulce, casi sin amargor.",
-    "pairing": "El pho, el banh mi y otros platos ligeros vietnamitas, el pescado al vapor y las gambas le van bien. El giro dulce lava la grasa y la nota tostada no choca con especias suaves. Las frituras pesadas o las salsas fuertes taparían sus flores finas.",
-    "brewTip": "80–85 °C y corto. Al estilo vietnamita: 4–5 g por 150 ml, 30 segundos por infusión, muchas veces.",
-    "keep": "En el mes siguiente a la apertura; bien cerrado en la nevera conserva el aroma tostado.",
-    "keywords": "Thai Nguyen Tan Cuong Vietnam té verde tostado indicación geográfica"
-  },
-  "oolong-cuiyu": {
-    "name": "Oolong Cui Yu (Taiwán)",
-    "oneLine": "Cui Yu, el cultivar que la Estación de Investigación y Extensión del Té de Taiwán nombró en 1981 como TTES n.º 13: al servir, un aroma silvestre a flor de betel y gardenia llena la nariz, sobre una dulzura ligera y limpia.",
-    "oxidation": "aprox. 18%",
-    "ratioNote": "4 g por 150 ml",
-    "rounds": "4 infusiones",
-    "steepBasis": "90 °C durante 1 minuto, luego 40 segundos y 50.",
-    "origin": "Zonas teteras de altitud media y baja de Taiwán: Mingjian (Songboling) y Zhushan en Nantou, Pinglin en Nuevo Taipéi, Yilan y Taitung.",
-    "process": "Marchitado → zarandeo → fijación → enrollado (en bolas o tiras) → secado; un oolong ligero con 15–20 % de oxidación.",
-    "story": "La estación cruzó Hard-stem Red Heart como madre con TTES n.º 80 como padre; la selección fue la n.º 2029, por eso los agricultores lo llaman «dos-nueve» (二九仔). Se nombró TTES n.º 13 en 1981 (año 70 de la República de China). Su rendimiento es menor que el de Jin Xuan, así que su superficie no deja de reducirse aunque su aroma se aprecia mucho.",
-    "flavor": "Hoja verde jade bien apretada, licor dorado y claro. Fuertes notas de flor de betel, gardenia y jengibre silvestre, dulzura suave de entrada y un cuerpo más ligero y vivo que el oolong Qingxin.",
-    "pairing": "El pollo frito taiwanés con sal y pimienta, las gambas fritas, el pastel de piña y los frutos secos le van bien. Las flores fuertes cortan la grasa de la fritura y la dulzura ligera acompaña a los frutos tostados. Los guisos intensos o el café taparían el aroma.",
-    "brewTip": "90 °C durante un minuto. El aroma es tan fuerte que se sospecha aromatización, pero viene del propio cultivar. El agua hirviendo lo vuelve astringente, así que déjala bajar a 90 °C.",
-    "keep": "Cerrado, fresco y seco. Al ser un oolong ligero, termínalo en tres a seis meses desde la apertura.",
-    "keywords": "Cui Yu TTES 13 Taiwán oolong flor de betel Mingjian"
-  },
   "green-longjing": {
     "name": "Longjing del Lago del Oeste",
     "oneLine": "El té verde más famoso de China, favorito de un emperador: hojas planas tostadas al wok, con aroma a judías tostadas y castaña y un dulzor limpio.",
@@ -908,7 +876,7 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "Descarta el primer vertido como enjuague. Un té enrollado necesita los 45 segundos completos para abrirse."
   },
   "oolong-dahongpao": {
-    "name": "Da Hong Pao (Wuyi)",
+    "name": "Da Hong Pao",
     "oneLine": "El té de roca de Wuyi de la leyenda del manto rojo y los arbustos madre del acantilado: hojas tostadas de tres a seis veces al carbón dejan cacao, roca húmeda y un final prolongado.",
     "oxidation": "55%",
     "ratioNote": "7 g por 110 ml en un gaiwan",
@@ -1215,7 +1183,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Hong Shui oolong Taiwán tradicional oxidación profunda horneado"
   },
   "oolong-thai-doi": {
-    "name": "Oolong (Doi Mae Salong)",
+    "name": "Doi Mae Salong Oolong",
     "oneLine": "El oolong del norte de Tailandia, arraigado en métodos y plantones taiwaneses: flores ligeras y dulzor, más suave que las tazas de alta montaña de Taiwán.",
     "oxidation": "alrededor del 25%",
     "ratioNote": "6 g por 150 ml",
@@ -1231,7 +1199,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Doi Mae Salong oolong tailandés Chiang Rai tierras altas"
   },
   "oolong-vietnam-mocchau": {
-    "name": "Oolong (Moc Chau)",
+    "name": "Moc Chau Oolong",
     "oneLine": "Oolong de la meseta vietnamita de Moc Chau, donde los franceses plantaron té por primera vez: hierba, flores ligeras y un dulzor limpio, más fresco que el de Taiwán.",
     "oxidation": "alrededor del 30%",
     "ratioNote": "6 g por 150 ml",
@@ -1679,7 +1647,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "oolong Ruby Tailandia Chiang Rai Doi Mae Salong bola tostada"
   },
   "oolong-jeju": {
-    "name": "Té de roca volcánica de Jeju",
+    "name": "Té de roca volcánica (Jeju)",
     "oneLine": "Un oolong semioxidado de hoja de Jeju criada en suelo basáltico, viento marino y fuertes oscilaciones día-noche: flores limpias y hierba con un filo mineral y un dulzor nítido.",
     "oxidation": "Alrededor del 30%",
     "ratioNote": "5 g por 150 ml",
@@ -1997,7 +1965,7 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "95 °C durante 3 minutos; sin leche, para conservar el aroma."
   },
   "black-nepal": {
-    "name": "Ilam (Nepal)",
+    "name": "Ilam",
     "oneLine": "Un té negro de altura de Ilam, en Nepal, justo al lado de Darjeeling: hojas de pequeñas fincas que florecen con ligereza en flores, uva verde y moscatel.",
     "oxidation": "90%",
     "ratioNote": "3 g por 200 ml",
@@ -2011,7 +1979,7 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "90–95 °C durante 3 minutos, sin leche."
   },
   "black-kenya": {
-    "name": "CTC (Kenia)",
+    "name": "Kenia CTC",
     "oneLine": "CTC de la Kenia ecuatorial, uno de los tres mayores exportadores de té negro del mundo: hoja triturada que da un licor rojo profundo, malta intensa y una fuerza que resiste la leche.",
     "oxidation": "95%",
     "ratioNote": "4 g por 200 ml",
@@ -2195,7 +2163,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Zhengshan Xiaozhong sin ahumar Lapsang Wuyi té negro"
   },
   "black-yingde": {
-    "name": "Té negro (Yingde)",
+    "name": "Yingde",
     "oneLine": "Té negro de Yingde construido sobre la fuerza de la hoja grande de Guangdong: malta, miel y fruta roja en un licor oscuro que se mantiene vivo con leche.",
     "oxidation": "alrededor del 95%",
     "ratioNote": "3 g por 200 ml; 5 g por 150 ml para té con leche",
@@ -2227,7 +2195,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Rize cay té turco mar Negro"
   },
   "black-cameron": {
-    "name": "Té negro (Cameron Highlands)",
+    "name": "Cameron Highlands (Teh Hitam)",
     "oneLine": "Té negro de las Cameron Highlands de Malasia, donde una finca cultiva té desde 1929: malta y tostado en un licor oscuro hecho para la leche.",
     "oxidation": "alrededor del 95%",
     "ratioNote": "3 g por 200 ml",
@@ -2259,7 +2227,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "té negro de Ruanda África oriental altura CTC"
   },
   "black-dooars": {
-    "name": "Té negro (Dooars)",
+    "name": "Dooars",
     "oneLine": "El té fuerte de llanura entre Darjeeling y Assam: malta y tostado con un agarre considerable, hecho para una taza de desayuno con leche.",
     "oxidation": "alrededor del 92%",
     "ratioNote": "3 g por 200 ml",
@@ -5122,6 +5090,25 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "Cinco minutos en agua hirviendo; las raíces, 10. Las flores, bajo una tapa para retener el aroma. El rooibos acepta bien la leche.",
     "keep": "El grano tostado pierde su aroma rápido: guárdalo en cantidades pequeñas, en frío, durante 3–6 meses; las flores y hojas, selladas durante 12 meses.",
     "keywords": "té cotidiano cebada arroz integral trigo sarraceno seda de maíz casia bardana rooibos mate diente de león sin cafeína té de hierbas manzanilla menta piperita lavanda hierba limón crisantemo hibisco"
+  },
+  "blend": {
+    "name": "Té mezclado",
+    "oneLine": "Hojas de distintos jardines mezcladas — o perfumadas — para construir un solo sabor acabado.",
+    "oxidation": "Según la base",
+    "ratioNote": "2–3 g en 200 ml — aproximadamente una bolsita",
+    "rounds": "1–2 infusiones",
+    "steepBasis": "Parte del té base: 95 °C durante 3 minutos con base de té negro, 80 °C durante 2 minutos con base de té verde.",
+    "process": "Mezclar combina hojas de distintos orígenes y grados en proporción; perfumar añade capas de flores, fruta o aromas; muchos tés usan ambos. El Earl Grey y las mezclas de desayuno son los clásicos.",
+    "varieties": [
+      "Earl Grey",
+      "English Breakfast",
+      "Mezcla de Hong Kong"
+    ],
+    "flavor": "El té base da la estructura; la bergamota, las flores o la fruta se superponen. Las mezclas buscan equilibrio y constancia, no el carácter de un solo jardín.",
+    "pairing": "Combina ampliamente con el té con leche y los postres. Las mezclas muy perfumadas se bastan solas, sin comida.",
+    "brewTip": "No dejes la bolsita en el agua — retírala a tiempo o el aroma se apaga.",
+    "keep": "El aroma es lo esencial: ciérralo hermético en un lugar oscuro y sin olores, y consume las mezclas perfumadas en 3–6 meses desde su apertura.",
+    "keywords": "mezcla blended earl grey desayuno perfumado té con leche base"
   }
 };
 

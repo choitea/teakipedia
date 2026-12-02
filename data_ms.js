@@ -7,38 +7,6 @@ window.TEAFaiDataMs = (function () {
   "use strict";
 
   var TEAS = {
-  "green-thainguyen": {
-    "name": "Teh Hijau Thai Nguyen (Vietnam)",
-    "oneLine": "Teh hijau Thai Nguyen yang dipanggil Vietnam sebagai 'teh termasyhur pertama' — disangrai dalam kuali dan dipintal dengan tangan, dengan aroma rumput sangrai dan akhir yang berubah daripada kelat kepada manis.",
-    "oxidation": "0%",
-    "ratioNote": "3 g untuk 150 ml",
-    "rounds": "3 bancuhan",
-    "steepBasis": "80 °C selama 1½ minit, kemudian 30 saat, kemudian 45 saat.",
-    "origin": "Kebun di bukit rendah lereng timur banjaran Tam Dao, Wilayah Thai Nguyen, utara Vietnam; yang paling terkenal di sekitar Tan Cuong, barat daya bandar Thai Nguyen.",
-    "process": "Dilayukan, disangrai dalam kuali (sao che) untuk menghentikan enzim, dipintal dengan tangan menjadi bentuk cangkuk lalu dikeringkan.",
-    "story": "Thai Nguyen mempunyai kawasan teh terluas di Vietnam, kira-kira 22,500 hektar, kerana itu digelar 'teh termasyhur pertama' negara itu. Teh Tan Cuong didaftarkan sebagai petunjuk geografi Vietnam No. 00013 pada 2007, diperluas ke kampung jiran pada 2015, dan ilmu menanam serta membuat teh di sana menjadi warisan budaya tidak ketara kebangsaan.",
-    "flavor": "Daun halus terpintal kelabu kehijauan; air bancuhan jernih kuning-hijau pucat. Aroma rumput sangrai dengan sentuhan bunga tenang, kelat pada awalnya kemudian manis, hampir tiada pahit.",
-    "pairing": "Pho, banh mi dan masakan Vietnam ringan, ikan kukus serta udang sesuai. Manisnya membasuh lemak dan aroma sangrai tidak bertembung dengan rempah lembut. Gorengan berat atau sos pekat akan menutup bunganya yang halus.",
-    "brewTip": "80–85 °C dan singkat. Gaya Vietnam: 4–5 g untuk 150 ml, 30 saat setiap bancuhan, berkali-kali.",
-    "keep": "Habiskan dalam sebulan selepas dibuka; simpan tertutup rapat dalam peti sejuk supaya aroma sangrai kekal.",
-    "keywords": "Thai Nguyen Tan Cuong Vietnam teh hijau sangrai petunjuk geografi"
-  },
-  "oolong-cuiyu": {
-    "name": "Oolong Cui Yu (Taiwan)",
-    "oneLine": "Cui Yu, kultivar yang dinamakan Stesen Penyelidikan dan Pengembangan Teh Taiwan pada 1981 sebagai TTES No. 13 — apabila dibancuh, bau bunga betel dan gardenia liar memenuhi hidung, diikuti manis yang ringan dan bersih.",
-    "oxidation": "sekitar 18%",
-    "ratioNote": "4 g untuk 150 ml",
-    "rounds": "4 bancuhan",
-    "steepBasis": "90 °C selama 1 minit, kemudian 40 saat, kemudian 50 saat.",
-    "origin": "Daerah teh tanah tinggi sederhana dan rendah di Taiwan: Mingjian (Songboling) dan Zhushan di Nantou, Pinglin di New Taipei, Yilan dan Taitung.",
-    "process": "Pelayuan → goncangan → hentian enzim → penggulungan (jadi bebola atau lembaran) → pengeringan; oolong ringan dengan pengoksidaan 15–20%.",
-    "story": "Stesen mengacukkan Hard-stem Red Heart sebagai induk betina dengan TTES No. 80 sebagai induk jantan; pilihan nombor 2029, jadi pekebun memanggilnya 'dua-sembilan' (二九仔). Ia dinamakan TTES No. 13 pada 1981 (tahun ke-70 Republik China). Hasilnya lebih rendah daripada Jin Xuan, jadi kawasan penanamannya terus mengecil walaupun aromanya digemari.",
-    "flavor": "Daun hijau jed terpilin padat, air bancuhan keemasan jernih. Aroma bunga betel, gardenia dan halia liar kuat, manis lembut pada awal, badan lebih ringan dan segar daripada oolong Qingxin.",
-    "pairing": "Ayam goreng garam-lada Taiwan, udang goreng, kek nanas dan kacang sesuai. Bunga yang kuat memotong lemak gorengan dan manisnya bertemu kacang sangrai. Masakan kicap pekat atau kopi akan menutup aromanya.",
-    "brewTip": "90 °C selama satu minit. Aromanya terlalu kuat hingga disangka berperisa, padahal itu aroma kultivar itu sendiri. Air mendidih menjadikannya kelat, jadi turunkan ke 90 °C dahulu.",
-    "keep": "Tertutup rapat, sejuk dan kering. Oolong ringan: habiskan dalam tiga hingga enam bulan selepas dibuka.",
-    "keywords": "Cui Yu TTES 13 Taiwan oolong bunga betel Mingjian"
-  },
   "green-longjing": {
     "name": "Longjing Tasik Barat",
     "oneLine": "Teh hijau paling terkenal di China, kegemaran seorang maharaja — daun leper disangrai dalam kuali, beraroma kacang sangrai dan berangan dengan rasa manis yang jernih.",
@@ -908,7 +876,7 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "Bilas dan buang seduhan pertama. Teh yang digulung memerlukan 45 saat penuh untuk terbuka."
   },
   "oolong-dahongpao": {
-    "name": "Da Hong Pao (Wuyi)",
+    "name": "Da Hong Pao",
     "oneLine": "Teh batu Wuyi daripada legenda jubah merah dan semak induk di tebing — daun yang disangrai tiga hingga enam kali di atas arang meninggalkan koko, batu basah dan penamat yang panjang.",
     "oxidation": "55%",
     "ratioNote": "7 g untuk 110 ml dalam gaiwan",
@@ -1215,7 +1183,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Hong Shui oolong Taiwan tradisional pengoksidaan dalam bakar"
   },
   "oolong-thai-doi": {
-    "name": "Oolong (Doi Mae Salong)",
+    "name": "Doi Mae Salong Oolong",
     "oneLine": "Oolong Thailand utara, berakar pada kaedah dan anak benih Taiwan — bunga ringan dan kemanisan, lebih lembut daripada cawan gunung tinggi Taiwan.",
     "oxidation": "kira-kira 25%",
     "ratioNote": "6 g untuk 150 ml",
@@ -1231,7 +1199,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Doi Mae Salong oolong Thai Chiang Rai tanah tinggi"
   },
   "oolong-vietnam-mocchau": {
-    "name": "Oolong (Moc Chau)",
+    "name": "Moc Chau Oolong",
     "oneLine": "Oolong dari dataran tinggi Moc Chau Vietnam, tempat Perancis pertama menanam teh — rumput, bunga ringan dan kemanisan bersih, lebih segar daripada Taiwan.",
     "oxidation": "kira-kira 30%",
     "ratioNote": "6 g untuk 150 ml",
@@ -1679,7 +1647,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Ruby oolong Thailand Chiang Rai Doi Mae Salong bebola panggang"
   },
   "oolong-jeju": {
-    "name": "Teh Batu Volkanik Jeju",
+    "name": "Teh Batu Volkanik (Jeju)",
     "oneLine": "Oolong separuh teroksida daripada daun Jeju yang tumbuh di tanah basalt, angin laut dan ayunan siang–malam yang besar — bunga dan rumput yang bersih dengan sisi mineral dan kemanisan yang kemas.",
     "oxidation": "Kira-kira 30%",
     "ratioNote": "5 g untuk 150 ml",
@@ -1997,7 +1965,7 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "95 °C selama 3 minit; tanpa susu, untuk mengekalkan aroma."
   },
   "black-nepal": {
-    "name": "Ilam (Nepal)",
+    "name": "Ilam",
     "oneLine": "Teh hitam tinggi dari Ilam, Nepal, betul-betul di sebelah Darjeeling — daun ladang kecil mekar ringan dengan bunga, anggur hijau dan muskatel.",
     "oxidation": "90%",
     "ratioNote": "3 g untuk 200 ml",
@@ -2011,7 +1979,7 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "90–95 °C selama 3 minit, tanpa susu."
   },
   "black-kenya": {
-    "name": "CTC (Kenya)",
+    "name": "Kenya CTC",
     "oneLine": "CTC dari Kenya khatulistiwa, salah satu daripada tiga pengeksport teh hitam teratas dunia — daun carik memberi air seduhan merah pekat, malt kuat dan kekuatan yang tahan susu.",
     "oxidation": "95%",
     "ratioNote": "4 g untuk 200 ml",
@@ -2195,7 +2163,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Zhengshan Xiaozhong tanpa asap Lapsang Wuyi teh hitam"
   },
   "black-yingde": {
-    "name": "Teh Hitam (Yingde)",
+    "name": "Yingde",
     "oneLine": "Teh hitam Yingde dibina di atas kekuatan daun besar Guangdong — malt, madu dan buah merah dalam air seduhan gelap yang kekal terang dengan susu.",
     "oxidation": "kira-kira 95%",
     "ratioNote": "3 g untuk 200 ml; 5 g untuk 150 ml untuk teh susu",
@@ -2227,7 +2195,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Rize cay teh Turki Laut Hitam"
   },
   "black-cameron": {
-    "name": "Teh Hitam (Tanah Tinggi Cameron)",
+    "name": "Tanah Tinggi Cameron (Teh Hitam)",
     "oneLine": "Teh hitam dari Tanah Tinggi Cameron Malaysia, tempat satu estet menanam teh sejak 1929 — malt dan panggang dalam air seduhan gelap yang dibuat untuk susu.",
     "oxidation": "kira-kira 95%",
     "ratioNote": "3 g untuk 200 ml",
@@ -2259,7 +2227,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Teh hitam Rwanda Afrika Timur tanah tinggi CTC"
   },
   "black-dooars": {
-    "name": "Teh Hitam (Dooars)",
+    "name": "Dooars",
     "oneLine": "Teh kuat tanam dataran antara Darjeeling dan Assam — malt dan panggang dengan cengkaman yang baik, dibuat untuk cawan sarapan bersusu.",
     "oxidation": "kira-kira 92%",
     "ratioNote": "3 g untuk 200 ml",
@@ -5122,6 +5090,25 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "Lima minit dalam air mendidih; akar 10. Bunga di bawah penutup untuk menahan aroma. Rooibos sesuai dengan susu.",
     "keep": "Bijirin panggang cepat kehilangan aromanya: simpan dalam jumlah kecil, sejuk, selama 3–6 bulan; bunga dan daun ditutup rapat selama 12 bulan.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "blend": {
+    "name": "Teh Campuran",
+    "oneLine": "Daun dari pelbagai kebun dicampur — atau diwangikan — untuk membina satu rasa yang lengkap.",
+    "oxidation": "Mengikut asas",
+    "ratioNote": "2–3 g untuk 200 ml — kira-kira satu uncang teh",
+    "rounds": "1–2 rendaman",
+    "steepBasis": "Mulakan daripada teh asas: 95 °C selama 3 minit untuk asas teh hitam, 80 °C selama 2 minit untuk asas teh hijau.",
+    "process": "Pengadunan mencampur daun pelbagai asal dan gred mengikut nisbah; pewangian melapisi bunga, buah atau perisa di atasnya; banyak teh menggunakan kedua-duanya. Earl Grey dan adunan sarapan adalah contoh klasik.",
+    "varieties": [
+      "Earl Grey",
+      "English Breakfast",
+      "Adunan Hong Kong"
+    ],
+    "flavor": "Teh asas memberi rangka; bergamot, bunga atau buah dilapis di atasnya. Adunan mengejar keseimbangan dan konsistensi, bukan watak satu kebun.",
+    "pairing": "Sesuai secara meluas dengan teh susu dan pencuci mulut. Adunan beraroma kuat sudah lengkap dengan sendirinya, tanpa makanan.",
+    "brewTip": "Jangan biarkan uncang terendam dalam air — angkat tepat pada masanya agar aromanya tidak tumpul.",
+    "keep": "Aroma ialah intinya: tutup kedap udara di tempat gelap tanpa bau lain, dan habiskan adunan beraroma dalam masa 3–6 bulan selepas dibuka.",
+    "keywords": "campuran adunan earl grey sarapan beraroma teh susu asas"
   }
 };
 
