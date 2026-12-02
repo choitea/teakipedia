@@ -23,6 +23,22 @@ window.TEAFaiDataMs = (function () {
     "keep": "Tutup kedap udara di tempat sejuk dan kering. Pucuk emas cepat kehilangan aroma; terbaik diminum dalam masa 6 bulan selepas dibuka.",
     "keywords": "jin mao hou golden monkey fujian teh hitam pucuk emas koko"
   },
+  "black-new-vithanakande": {
+    "name": "New Vithanakande",
+    "oneLine": "Ladang tanah rendah yang terkenal berhampiran Ratnapura, kota permata — coklat pahit manis, karamel dan madu di atas rasa yang bulat dan penuh.",
+    "oxidation": "90%",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "1–2 seduhan",
+    "steepBasis": "95 °C selama 3 minit, kemudian 4 minit.",
+    "origin": "Bukit Delwala berhampiran Ratnapura di Sabaragamuwa, Sri Lanka, pada ketinggian kira-kira 130 m — tanah rendah di pinggir hutan hujan Sinharaja.",
+    "process": "Pelayuan → penggulungan → pengoksidaan → pengeringan. Kilang ortodoks tradisional — daunnya digulung, bukan dipotong CTC, jadi bentuknya kekal.",
+    "story": "Dibina pada tahun 1940-an dan diuruskan oleh keluarga Pilapitiya sejak 1947. Kilang ini memproses daun dari kebunnya sendiri serta daun daripada kira-kira 6,000 keluarga pekebun kecil berdekatan, dan tehnya berulang kali mencatat harga rekod tertinggi sepanjang zaman di lelongan Colombo. Pada tahun 2025, tehnya memenangi emas untuk Sabaragamuwa dalam pertandingan Specialty Estate Tea of the Year anjuran Lembaga Teh Sri Lanka, kemudian dijual pada lelongan amal di Osaka pada harga ¥125,000 (kira-kira US$840) sekilogram — Rekod Dunia Guinness untuk teh termahal yang dijual di lelongan.",
+    "flavor": "Air seduhan perang kemerahan yang pekat. Coklat pahit manis, karamel dan kemanisan madu dengan nota buah yang lembut; kelatnya rendah, bulat dan licin.",
+    "pairing": "Coklat gelap, puding karamel, biskut mentega dan kek madu sangat sesuai digandingkan. Kemanisan coklat dan karamelnya mengalir semula jadi ke dalam pencuci mulut, dan dengan susu ia menjadi teh susu karamel yang lembut. Buah yang sangat masam boleh mengganggu keseimbangan rasa manisnya.",
+    "brewTip": "95 °C selama 3 minit. Diminum begitu sahaja, nota coklatnya paling jelas; dibancuh pekat dengan susu, kemanisan karamelnya tetap kekal.",
+    "keep": "Simpan kedap udara di tempat yang sejuk dan kering. Aromanya cepat pudar; terbaik diminum dalam masa 3–6 bulan selepas dibuka.",
+    "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Haruman sudut jalan Taiwan — bunga michelia putih diwangikan pada oolong: nota bunga yang manis dan ringkas terletak ringan di atas rasa teh yang bersih.",
