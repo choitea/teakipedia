@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-11-21",
+ "version": 3,
+ "updated": "2026-12-02",
  "currency": "KRW",
  "billing": "monthly",
  "_editGuide": {
@@ -16,31 +16,31 @@
   "yue": "會員等級 · 入駐介紹"
  },
  "lead": {
-  "ko": "지금은 오픈 무료 기간이라 입점 신청과 등록이 모두 무료입니다. 아래 세 등급은 추후 Google Play 정기구독으로 열릴 예정이며, 신청서를 보내 주시면 확인 뒤 연락드립니다.",
-  "en": "Everything is free during the launch period. The three tiers below will open later as Google Play subscriptions; send the form and we will get back to you after a check.",
-  "zh-CN": "上线免费期间，入驻申请与登记全部免费。以下三个等级将在后续以 Google Play 定期订阅开放，发送申请表后我们会确认并联系您。",
-  "zh-TW": "上線免費期間，入駐申請與登記全部免費。以下三個等級將在後續以 Google Play 定期訂閱開放，發送申請表後我們會確認並聯繫您。",
-  "ja": "今はオープン無料期間で、入店申請・登録はすべて無料です。下の3ランクは今後 Google Play の定期購読で開始予定です。申請書をお送りいただければ確認後にご連絡します。",
-  "yue": "而家開張免費期間，申請入駐同登記都係免費。下面三個等級遲啲會用 Google Play 定期訂閱開，send 張申請表過嚟，我哋睇完會搵你。"
+  "ko": "입점 신청은 무료입니다. 아래 세 등급은 Google Play 정기구독으로 이용할 수 있으며, 신청서를 보내 주시면 확인 뒤 연락드립니다.",
+  "en": "Applying is free. The three tiers below are available as Google Play subscriptions; send the form and we will get back to you after a check.",
+  "zh-CN": "入驻申请免费。以下三个等级可通过 Google Play 订阅使用，发送申请表后我们会确认并联系您。",
+  "zh-TW": "入駐申請免費。以下三個等級可透過 Google Play 訂閱使用，發送申請表後我們會確認並聯繫您。",
+  "ja": "入店申請は無料です。下の3ランクは Google Play の定期購読でご利用いただけます。申請書をお送りいただければ確認後にご連絡します。",
+  "yue": "申請入駐係免費。下面三個等級可以用 Google Play 訂閱，send 張申請表過嚟，我哋睇完會搵你。"
  },
  "vatNote": {
-  "ko": "표시 금액은 부가세 별도이며, 유료 전환 시점의 가격입니다.",
-  "en": "Prices exclude VAT and apply from the day paid tiers open.",
-  "zh-CN": "所示金额不含增值税，为开始收费时的价格。",
-  "zh-TW": "所示金額不含營業稅，為開始收費時的價格。",
-  "ja": "表示金額は税別で、有料化した時点の価格です。",
-  "yue": "價錢未計稅，係開始收費嗰時嘅價。"
+  "ko": "표시 금액은 부가세 별도입니다.",
+  "en": "Prices exclude VAT.",
+  "zh-CN": "所示金额不含增值税。",
+  "zh-TW": "所示金額不含營業稅。",
+  "ja": "表示金額は税別です。",
+  "yue": "價錢未計稅。"
  },
  "plans": [
   {
    "id": "personal",
    "name": {
-    "ko": "개인 회원",
-    "en": "Personal",
-    "zh-CN": "个人会员",
-    "zh-TW": "個人會員",
-    "ja": "個人会員",
-    "yue": "個人會員"
+    "ko": "다우 회원",
+    "en": "Tea Friend",
+    "zh-CN": "茶友会员",
+    "zh-TW": "茶友會員",
+    "ja": "茶友会員",
+    "yue": "茶友會員"
    },
    "price": 1900,
    "period": {
@@ -52,49 +52,49 @@
     "yue": "每月"
    },
    "summary": {
-    "ko": "파트너 매장 목록·지도·매장 정보 열람",
-    "en": "Partner list, map and shop details",
-    "zh-CN": "合作门店列表、地图与门店信息",
-    "zh-TW": "合作門店列表、地圖與門店資訊",
-    "ja": "パートナー店の一覧・地図・店舗情報",
-    "yue": "合作舖頭名單、地圖同舖頭資料"
+    "ko": "커뮤니티, 입점 파트너 지도·정보·메뉴 열람",
+    "en": "Community, partner map, info and menus",
+    "zh-CN": "社区，入驻合作方地图·信息·菜单",
+    "zh-TW": "社區，入駐合作方地圖·資訊·菜單",
+    "ja": "コミュニティ、入店パートナーの地図・情報・メニュー",
+    "yue": "社區，入駐夥伴地圖·資料·菜單"
    },
    "features": [
     {
-     "ko": "우림 타이머",
-     "en": "Steeping timer",
-     "zh-CN": "冲泡计时器",
-     "zh-TW": "沖泡計時器",
-     "ja": "抽出タイマー",
-     "yue": "沖泡計時器"
+     "ko": "커뮤니티 글 읽기와 쓰기",
+     "en": "Read and post in the community",
+     "zh-CN": "在社区阅读和发帖",
+     "zh-TW": "在社區閱讀和發帖",
+     "ja": "コミュニティの閲覧と投稿",
+     "yue": "喺社區睇同出帖"
     },
     {
-     "ko": "커뮤니티, 노트",
-     "en": "Community, notes",
-     "zh-CN": "社区, 笔记",
-     "zh-TW": "社區, 筆記",
-     "ja": "コミュニティ, ノート",
-     "yue": "社區, 筆記"
+     "ko": "입점 파트너 지도·정보·메뉴 열람",
+     "en": "Partner maps, shop info and menus",
+     "zh-CN": "查看入驻合作方地图·信息·菜单",
+     "zh-TW": "查看入駐合作方地圖·資訊·菜單",
+     "ja": "入店パートナーの地図・情報・メニュー閲覧",
+     "yue": "睇入駐夥伴地圖·資料·菜單"
     },
     {
-     "ko": "입점 파트너 지도, 정보, 메뉴 열람",
-     "en": "Partner map, details and menus",
-     "zh-CN": "入驻合作地图、信息与菜单",
-     "zh-TW": "入駐合作地圖、資訊與菜單",
-     "ja": "入店パートナーの地図・情報・メニュー",
-     "yue": "入駐合作地圖、資訊與菜單"
+     "ko": "파트너 제품 검색",
+     "en": "Partner product search",
+     "zh-CN": "搜索合作方产品",
+     "zh-TW": "搜尋合作方產品",
+     "ja": "パートナー商品の検索",
+     "yue": "搜尋夥伴產品"
     }
    ]
   },
   {
    "id": "teahouse",
    "name": {
-    "ko": "찻집 회원",
-    "en": "Tea house",
-    "zh-CN": "茶馆会员",
-    "zh-TW": "茶館會員",
-    "ja": "茶館会員",
-    "yue": "茶館會員"
+    "ko": "다실 회원",
+    "en": "Tea Room",
+    "zh-CN": "茶室会员",
+    "zh-TW": "茶室會員",
+    "ja": "茶室会員",
+    "yue": "茶室會員"
    },
    "price": 11900,
    "period": {
@@ -106,21 +106,21 @@
     "yue": "每月"
    },
    "summary": {
-    "ko": "개인 회원 전체 + 파트너 목록·지도에 내 매장 노출",
-    "en": "Everything in Personal + your shop in the partner list and map",
-    "zh-CN": "含个人会员全部 + 在合作店列表与地图展示我的门店",
-    "zh-TW": "含個人會員全部 + 在合作店列表與地圖展示我的門店",
-    "ja": "個人会員のすべて + パートナー一覧・地図に自分の店を掲載",
-    "yue": "個人會員全部 + 我間舖喺名單同地圖見到"
+    "ko": "다우 회원 전체 + 파트너 목록·지도에 내 매장 노출",
+    "en": "Everything in Tea Friend + your shop on the partner list and map",
+    "zh-CN": "茶友会员全部 + 在合作名单·地图展示我的门店",
+    "zh-TW": "茶友會員全部 + 在合作名單·地圖展示我的店家",
+    "ja": "茶友会員のすべて + パートナー一覧・地図に自店を掲載",
+    "yue": "茶友會員全部 + 喺夥伴名單·地圖展示我嘅舖頭"
    },
    "features": [
     {
-     "ko": "개인 회원의 모든 기능",
-     "en": "Everything in Personal",
-     "zh-CN": "个人会员全部功能",
-     "zh-TW": "個人會員全部功能",
-     "ja": "個人会員のすべての機能",
-     "yue": "個人會員全部功能"
+     "ko": "다우 회원의 모든 기능",
+     "en": "Everything in Tea Friend",
+     "zh-CN": "茶友会员的全部功能",
+     "zh-TW": "茶友會員的全部功能",
+     "ja": "茶友会員のすべての機能",
+     "yue": "茶友會員嘅全部功能"
     },
     {
      "ko": "파트너 목록·지도에 내 매장 노출",
@@ -143,12 +143,12 @@
   {
    "id": "maker",
    "name": {
-    "ko": "제조사 회원",
-    "en": "Maker",
-    "zh-CN": "厂商会员",
-    "zh-TW": "廠商會員",
-    "ja": "メーカー会員",
-    "yue": "廠商會員"
+    "ko": "다원 회원",
+    "en": "Tea Garden",
+    "zh-CN": "茶园会员",
+    "zh-TW": "茶園會員",
+    "ja": "茶園会員",
+    "yue": "茶園會員"
    },
    "price": 21900,
    "period": {
@@ -160,21 +160,21 @@
     "yue": "每月"
    },
    "summary": {
-    "ko": "찻집 회원 전체 + 자사 제품(찻잎·티백·다구) 등록",
-    "en": "Everything in Tea house + your own products in the app",
-    "zh-CN": "含茶馆会员全部 + 登记自家产品（茶叶·茶包·茶具）",
-    "zh-TW": "含茶館會員全部 + 登記自家產品（茶葉·茶包·茶具）",
-    "ja": "茶館会員のすべて + 自社製品（茶葉・ティーバッグ・茶器）の登録",
-    "yue": "茶館會員全部 + 登記自家產品（茶葉、茶包、茶具）"
+    "ko": "다실 회원 전체 + 자사 제품(찻잎·티백·다구) 등록",
+    "en": "Everything in Tea Room + register your products (leaf tea, tea bags, teaware)",
+    "zh-CN": "茶室会员全部 + 登记自家产品（散茶·茶包·茶具）",
+    "zh-TW": "茶室會員全部 + 登記自家產品（散茶·茶包·茶具）",
+    "ja": "茶室会員のすべて + 自社商品（リーフティー・ティーバッグ・茶器）の登録",
+    "yue": "茶室會員全部 + 登記自家產品（茶葉·茶包·茶具）"
    },
    "features": [
     {
-     "ko": "찻집 회원의 모든 기능",
-     "en": "Everything in Tea house",
-     "zh-CN": "茶馆会员全部功能",
-     "zh-TW": "茶館會員全部功能",
-     "ja": "茶館会員のすべての機能",
-     "yue": "茶館會員全部功能"
+     "ko": "다실 회원의 모든 기능",
+     "en": "Everything in Tea Room",
+     "zh-CN": "茶室会员的全部功能",
+     "zh-TW": "茶室會員的全部功能",
+     "ja": "茶室会員のすべての機能",
+     "yue": "茶室會員嘅全部功能"
     },
     {
      "ko": "자사 제품(찻잎·티백·다구) 등록",
@@ -289,12 +289,12 @@
   }
  ],
  "paymentNote": {
-  "ko": "유료 전환은 Google Play 인앱 정기구독으로 열립니다. 앱에는 계좌번호를 표시하지 않습니다.",
-  "en": "Paid tiers will open as Google Play in-app subscriptions. No account number is shown in the app.",
-  "zh-CN": "付费转换将以 Google Play 应用内定期订阅开放。应用内不显示账户号码。",
-  "zh-TW": "付費轉換將以 Google Play 應用內定期訂閱開放。應用內不顯示帳戶號碼。",
-  "ja": "有料化は Google Play のアプリ内定期購読で開始します。アプリに口座番号は表示しません。",
-  "yue": "收費會用 Google Play 應用內定期訂閱開。應用度唔會顯示銀行帳戶號碼。"
+  "ko": "회원 등급은 Google Play 인앱 정기구독으로 이용합니다. 앱에는 계좌번호를 표시하지 않습니다.",
+  "en": "Membership tiers are used through Google Play in-app subscriptions. No account number is shown in the app.",
+  "zh-CN": "会员等级通过 Google Play 应用内订阅使用。应用内不显示账户号码。",
+  "zh-TW": "會員等級透過 Google Play 應用內訂閱使用。應用內不顯示帳戶號碼。",
+  "ja": "会員ランクは Google Play のアプリ内定期購読でご利用いただけます。アプリに口座番号は表示しません。",
+  "yue": "會員等級用 Google Play 應用內訂閱。應用度唔會顯示銀行帳戶號碼。"
  },
  "contactEmail": "rotroka@naver.com",
  "faq": [
@@ -308,30 +308,30 @@
     "yue": "而家入駐使唔使畀錢？"
    },
    "a": {
-    "ko": "아니요. 오픈 기간에는 입점 신청과 등록이 모두 무료입니다. 유료 회원 등급은 추후 지원 예정입니다.",
-    "en": "No. Applying and listing are free during the launch period. Paid tiers will come later.",
-    "zh-CN": "不用。上线期间入驻申请与登记全部免费，付费会员等级将在后续支持。",
-    "zh-TW": "不用。上線期間入駐申請與登記全部免費，付費會員等級將在後續支援。",
-    "ja": "いいえ。オープン期間は入店申請・登録がすべて無料です。有料ランクは今後対応予定です。",
-    "yue": "唔使。開張期間申請入駐同登記都係免費，收費等級遲啲先有。"
+    "ko": "아니요. 입점 신청과 등록은 무료입니다. 매장 노출·제품 등록 같은 회원 기능은 Google Play 정기구독으로 이용합니다.",
+    "en": "No. Applying and listing are free. Member features such as shop exposure and product registration are used through a Google Play subscription.",
+    "zh-CN": "不用。入驻申请与登记免费。门店展示、产品登记等会员功能通过 Google Play 订阅使用。",
+    "zh-TW": "不用。入駐申請與登記免費。店家展示、產品登記等會員功能透過 Google Play 訂閱使用。",
+    "ja": "いいえ。入店申請・登録は無料です。店舗掲載・商品登録などの会員機能は Google Play の定期購読でご利用いただけます。",
+    "yue": "唔使。申請入駐同登記係免費。舖頭展示、產品登記呢啲會員功能就用 Google Play 訂閱。"
    }
   },
   {
    "q": {
-    "ko": "유료 전환은 언제, 어떻게 하나요?",
-    "en": "When and how do paid tiers start?",
-    "zh-CN": "付费转换何时、如何进行？",
-    "zh-TW": "付費轉換何時、如何進行？",
-    "ja": "有料化はいつ、どうやって始まりますか？",
-    "yue": "幾時開始收費？點收？"
+    "ko": "회원 등급은 어떻게 이용하나요?",
+    "en": "How do I use a membership tier?",
+    "zh-CN": "会员等级如何使用？",
+    "zh-TW": "會員等級如何使用？",
+    "ja": "会員ランクはどうやって使いますか？",
+    "yue": "會員等級點樣用？"
    },
    "a": {
-    "ko": "Google Play 인앱 정기구독으로 열릴 예정이며, 전환 전에 앱과 등록해 주신 연락처로 안내드립니다.",
-    "en": "As Google Play in-app subscriptions. We will let you know in the app and at the contact you gave us before anything changes.",
-    "zh-CN": "将以 Google Play 应用内定期订阅开放，转换前会通过应用与您留下的联系方式通知您。",
-    "zh-TW": "將以 Google Play 應用內定期訂閱開放，轉換前會透過應用與您留下的聯絡方式通知您。",
-    "ja": "Google Play のアプリ内定期購読で開始予定です。切り替え前にアプリとご登録の連絡先へお知らせします。",
-    "yue": "會用 Google Play 應用內定期訂閱開。轉之前會喺應用同你留低嘅聯絡方法通知你。"
+    "ko": "파트너 화면에서 Google Play 정기구독으로 바로 이용할 수 있습니다.",
+    "en": "You can start right away with a Google Play subscription on the Partner screen.",
+    "zh-CN": "在合作伙伴页面通过 Google Play 订阅即可立即使用。",
+    "zh-TW": "在合作夥伴頁面透過 Google Play 訂閱即可立即使用。",
+    "ja": "パートナー画面で Google Play の定期購読ですぐにご利用いただけます。",
+    "yue": "喺夥伴頁面用 Google Play 訂閱就即刻用到。"
    }
   },
   {
@@ -344,12 +344,12 @@
     "yue": "第時可以轉等級嗎？"
    },
    "a": {
-    "ko": "네. 유료 등급이 열리면 언제든 바꿀 수 있습니다.",
-    "en": "Yes, whenever you like once paid tiers open.",
-    "zh-CN": "可以，付费等级开放后随时可以更改。",
-    "zh-TW": "可以，付費等級開放後隨時可以更改。",
-    "ja": "はい。有料ランクが始まればいつでも変更できます。",
-    "yue": "可以，收費等級一開隨時轉都得。"
+    "ko": "네. Google Play 구독 관리에서 언제든 바꿀 수 있습니다.",
+    "en": "Yes. You can change it anytime in your Google Play subscription settings.",
+    "zh-CN": "可以。随时可在 Google Play 订阅管理中更改。",
+    "zh-TW": "可以。隨時可在 Google Play 訂閱管理中更改。",
+    "ja": "はい。Google Play の定期購読管理でいつでも変更できます。",
+    "yue": "可以。隨時喺 Google Play 訂閱管理度改。"
    }
   }
  ]
