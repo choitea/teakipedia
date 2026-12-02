@@ -2338,22 +2338,7 @@ window.TEAFaiDataMs = (function () {
     "keep": "Dimeterai dan kering.",
     "keywords": "Teh Dooars India Bengal Barat sarapan"
   },
-  "black-yeongdeok": {
-    "name": "Teh Hitam Yeongdeok",
-    "oneLine": "Teh hitam Korea ladang kecil dari bukit pantai timur Yeongdeok, daun musim panas teroksida sepenuhnya — malt, nota bunga samar dan kemanisan lembut.",
-    "oxidation": "kira-kira 90%",
-    "ratioNote": "3 g untuk 150 ml",
-    "rounds": "3 bancuhan",
-    "steepBasis": "90 °C: 3 minit, kemudian 2, kemudian 2½.",
-    "origin": "Daerah Yeongdeok, Gyeongsangbuk-do, 100–300 m di pantai timur.",
-    "process": "Dilayukan, digulung, dioksidakan penuh, dikeringkan — daun musim panas.",
-    "story": "Yeongdeok, di pantai timur Korea, mempunyai ladang kecil yang membuat teh hitam daripada daun tempatan; jumlahnya kecil dan kebanyakannya dijual secara tempatan.",
-    "flavor": "Malt dengan nota bunga yang samar, kemanisan lembut; lebih ringan daripada teh hitam Hadong.",
-    "pairing": "Pencuci mulut ringkas, buah kering, teh pagi.",
-    "brewTip": "Tiga minit pada 90 °C; daun lembut memberikan dua bancuhan yang baik.",
-    "keep": "Dimeterai, sejuk dan kering.",
-    "keywords": "Teh hitam Yeongdeok Korea pantai timur"
-  },
+  
   "dark-fuzhuan": {
     "name": "Teh Bata Fu",
     "oneLine": "Teh bata dengan 'bunga emas' kuning mekar di dalamnya — cendawan, tanah dan bijirin di atas kemanisan lembut yang bulat, semakin licin semakin banyak bunga.",
