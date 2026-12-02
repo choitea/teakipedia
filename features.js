@@ -916,6 +916,8 @@
       esc(t("member.freeF1")) +
       "</li><li>" +
       esc(t("member.freeF2")) +
+      "</li><li>" +
+      esc(t("member.freeF3")) +
       "</li></ul></div>" +
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +

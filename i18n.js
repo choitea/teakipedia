@@ -6431,6 +6431,16 @@ window.TEAFaiI18N = (function () {
     "upload.shopPhotosHintOne": "舖頭相最多可以上載 1 張",
     "upload.shopPhotosMaxOne": "只可以揀 1 張相"
   };
+  var YUE15 = {
+    "member.commLockTitle": "社群係畀會員用嘅",
+    "member.commLockBody": "社群要茶友會員先可以睇同寫帖。",
+    "member.commPlansBtn": "睇收費計劃",
+    "member.freeF2": "沖泡計時器同品茶筆記",
+    "member.freeF3": "可以用商店",
+    "member.personalF1": "喺社群睇帖同寫帖",
+    "member.personalF2": "睇入駐夥伴地圖、資料同菜單",
+    "member.personalF3": "搜尋夥伴產品"
+  };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
     "a11y.filter": "تصفية حسب نوع الشاي",
@@ -11404,7 +11414,26 @@ window.TEAFaiI18N = (function () {
     "ms": {"member.personalF3": "Cari peta, maklumat, menu dan produk rakan kongsi", "member.teahouseF3": "Muat naik peta, maklumat dan menu kedai anda (1 foto utama)", "member.makerF2": "Tambah teh daun & uncang teh ke ensiklopedia, produk ke kedai", "member.makerF3": "Sehingga 3 foto utama untuk kedai anda", "upload.shopPhotosHintOne": "Anda boleh menambah 1 foto kedai", "upload.shopPhotosMaxOne": "Hanya 1 foto boleh dipilih"},
     "ru": {"member.personalF3": "Поиск по картам, информации, меню и продуктам партнёров", "member.teahouseF3": "Загрузите карту, информацию и меню вашего магазина (1 главное фото)", "member.makerF2": "Добавляйте листовой чай и пакетики в энциклопедию, товары — в магазин", "member.makerF3": "До 3 главных фото вашего магазина", "upload.shopPhotosHintOne": "Можно добавить 1 фото магазина", "upload.shopPhotosMaxOne": "Можно выбрать только 1 фото"}
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41];
+
+  /* ── 2026-12-02 V42: 커뮤니티 회원 전용 게이팅 + 요금제 문구 현행화 ── */
+  var V42 = {
+    "ko": {"member.commLockTitle": "커뮤니티는 회원에게 열립니다", "member.commLockBody": "커뮤니티는 다우 회원부터 글을 읽고 쓸 수 있습니다.", "member.commPlansBtn": "요금제 보기", "member.freeF2": "우림 타이머·시음 노트 이용 가능", "member.freeF3": "스토어 이용 가능", "member.personalF1": "커뮤니티 글 읽기와 쓰기", "member.personalF2": "입점 파트너 지도·정보·메뉴 열람", "member.personalF3": "파트너 제품 검색"},
+    "en": {"member.commLockTitle": "The community is open to members", "member.commLockBody": "Reading and posting in the community is available from the Tea Friend plan.", "member.commPlansBtn": "See plans", "member.freeF2": "Steeping timer & tasting notes", "member.freeF3": "Store access", "member.personalF1": "Read and post in the community", "member.personalF2": "Partner maps, shop info and menus", "member.personalF3": "Partner product search"},
+    "zh-CN": {"member.commLockTitle": "社区向会员开放", "member.commLockBody": "社区从茶友会员起可阅读和发帖。", "member.commPlansBtn": "查看套餐", "member.freeF2": "冲泡计时器和品茶笔记", "member.freeF3": "可使用商店", "member.personalF1": "阅读和发布社区帖子", "member.personalF2": "查看入驻伙伴地图、信息和菜单", "member.personalF3": "搜索伙伴产品"},
+    "zh-TW": {"member.commLockTitle": "社群向會員開放", "member.commLockBody": "社群從茶友會員起可閱讀和發帖。", "member.commPlansBtn": "查看方案", "member.freeF2": "沖泡計時器和品茶筆記", "member.freeF3": "可使用商店", "member.personalF1": "閱讀和發布社群帖子", "member.personalF2": "查看入駐夥伴地圖、資訊和菜單", "member.personalF3": "搜尋夥伴產品"},
+    "ja": {"member.commLockTitle": "コミュニティは会員向けです", "member.commLockBody": "コミュニティの閲覧と投稿は茶友会員から利用できます。", "member.commPlansBtn": "プランを見る", "member.freeF2": "抽出タイマーとテイスティングノート", "member.freeF3": "ストア利用可能", "member.personalF1": "コミュニティの閲覧と投稿", "member.personalF2": "加盟パートナーの地図・情報・メニューを閲覧", "member.personalF3": "パートナー製品の検索"},
+    "hi": {"member.commLockTitle": "समुदाय सदस्यों के लिए खुला है", "member.commLockBody": "समुदाय में पढ़ना और पोस्ट करना टी फ्रेंड सदस्यता से उपलब्ध है।", "member.commPlansBtn": "प्लान देखें", "member.freeF2": "स्टीपिंग टाइमर और टेस्टिंग नोट्स", "member.freeF3": "स्टोर का उपयोग", "member.personalF1": "समुदाय में पढ़ें और पोस्ट करें", "member.personalF2": "पार्टनर मानचित्र, जानकारी और मेनू देखें", "member.personalF3": "पार्टनर उत्पाद खोज"},
+    "th": {"member.commLockTitle": "ชุมชนเปิดสำหรับสมาชิก", "member.commLockBody": "การอ่านและโพสต์ในชุมชนใช้ได้ตั้งแต่สมาชิก Tea Friend", "member.commPlansBtn": "ดูแพ็กเกจ", "member.freeF2": "ตัวจับเวลาชงชาและบันทึกการชิม", "member.freeF3": "ใช้ร้านค้าได้", "member.personalF1": "อ่านและโพสต์ในชุมชน", "member.personalF2": "ดูแผนที่ ข้อมูล และเมนูของพาร์ทเนอร์", "member.personalF3": "ค้นหาสินค้าของพาร์ทเนอร์"},
+    "vi": {"member.commLockTitle": "Cộng đồng dành cho thành viên", "member.commLockBody": "Đọc và đăng bài trong cộng đồng có từ gói Tea Friend.", "member.commPlansBtn": "Xem các gói", "member.freeF2": "Hẹn giờ pha trà và ghi chú nếm trà", "member.freeF3": "Sử dụng cửa hàng", "member.personalF1": "Đọc và đăng bài trong cộng đồng", "member.personalF2": "Xem bản đồ, thông tin và thực đơn đối tác", "member.personalF3": "Tìm kiếm sản phẩm đối tác"},
+    "ar": {"member.commLockTitle": "المجتمع مفتوح للأعضاء", "member.commLockBody": "قراءة المجتمع والنشر فيه متاحان من عضوية صديق الشاي.", "member.commPlansBtn": "عرض الخطط", "member.freeF2": "مؤقت النقع وملاحظات التذوق", "member.freeF3": "استخدام المتجر", "member.personalF1": "القراءة والنشر في المجتمع", "member.personalF2": "عرض خرائط الشركاء ومعلوماتهم وقوائمهم", "member.personalF3": "البحث في منتجات الشركاء"},
+    "ind": {"member.commLockTitle": "Komunitas terbuka untuk anggota", "member.commLockBody": "Membaca dan menulis di komunitas tersedia mulai keanggotaan Tea Friend.", "member.commPlansBtn": "Lihat paket", "member.freeF2": "Timer seduh & catatan cicip", "member.freeF3": "Akses toko", "member.personalF1": "Baca dan tulis di komunitas", "member.personalF2": "Lihat peta, info, dan menu mitra", "member.personalF3": "Cari produk mitra"},
+    "tur": {"member.commLockTitle": "Topluluk üyelere açıktır", "member.commLockBody": "Toplulukta okuma ve paylaşma Tea Friend üyeliğinden itibaren kullanılabilir.", "member.commPlansBtn": "Planları gör", "member.freeF2": "Demleme zamanlayıcı ve tadım notları", "member.freeF3": "Mağaza kullanımı", "member.personalF1": "Toplulukta okuma ve paylaşma", "member.personalF2": "Partner haritaları, bilgileri ve menüleri", "member.personalF3": "Partner ürün arama"},
+    "es": {"member.commLockTitle": "La comunidad es para miembros", "member.commLockBody": "Leer y publicar en la comunidad está disponible desde el plan Tea Friend.", "member.commPlansBtn": "Ver planes", "member.freeF2": "Temporizador de infusión y notas de cata", "member.freeF3": "Acceso a la tienda", "member.personalF1": "Leer y publicar en la comunidad", "member.personalF2": "Mapas, información y menús de socios", "member.personalF3": "Búsqueda de productos de socios"},
+    "fr": {"member.commLockTitle": "La communauté est réservée aux membres", "member.commLockBody": "Lire et publier dans la communauté est possible dès l'offre Tea Friend.", "member.commPlansBtn": "Voir les offres", "member.freeF2": "Minuteur d'infusion et notes de dégustation", "member.freeF3": "Accès à la boutique", "member.personalF1": "Lire et publier dans la communauté", "member.personalF2": "Cartes, infos et menus des partenaires", "member.personalF3": "Recherche de produits partenaires"},
+    "ms": {"member.commLockTitle": "Komuniti terbuka untuk ahli", "member.commLockBody": "Membaca dan menulis dalam komuniti tersedia mulai keahlian Tea Friend.", "member.commPlansBtn": "Lihat pelan", "member.freeF2": "Pemasa bancuhan & nota rasa", "member.freeF3": "Akses kedai", "member.personalF1": "Baca dan tulis dalam komuniti", "member.personalF2": "Lihat peta, maklumat dan menu rakan kongsi", "member.personalF3": "Cari produk rakan kongsi"},
+    "ru": {"member.commLockTitle": "Сообщество открыто для участников", "member.commLockBody": "Читать и писать в сообществе можно с тарифа Tea Friend.", "member.commPlansBtn": "Смотреть тарифы", "member.freeF2": "Таймер заваривания и заметки дегустации", "member.freeF3": "Доступ в магазин", "member.personalF1": "Чтение и публикации в сообществе", "member.personalF2": "Карты, информация и меню партнёров", "member.personalF3": "Поиск продуктов партнёров"}
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11432,6 +11461,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE12) merged[k] = YUE12[k];
       for (k in YUE13) merged[k] = YUE13[k];
       for (k in YUE14) merged[k] = YUE14[k];
+      for (k in YUE15) merged[k] = YUE15[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
