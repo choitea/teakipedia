@@ -649,7 +649,7 @@ window.TEAFaiDataTh = (function () {
     "keywords": "ชาฮุ่ยหมิง จิ่งหนิง เจ้อเจียง ชาเขียววัด Huiming tea Jingning Zhejiang temple green tea"
   },
   "green-boseong": {
-    "name": "ชาเขียว (โบซอง)",
+    "name": "ชาเขียวโบซอง",
     "oneLine": "ชาเขียวจากโบซอง ไร่ชาที่กว้างที่สุดของเกาหลี — เก็บตั้งแต่ฤดูใบไม้ผลิจนถึงแทจัก หอมคั่วและหญ้าพร้อมความหวานอยู่เบื้องหลัง",
     "oxidation": "0%",
     "ratioNote": "ใบชา 3 g ต่อน้ำ 150 ml",
@@ -729,7 +729,7 @@ window.TEAFaiDataTh = (function () {
     "keywords": "ต้าฝอหลงจิ่ง ซินชาง เจ้อเจียง ชาเขียวแบน Dafo Longjing Xinchang Zhejiang flat green tea"
   },
   "green-laoshan": {
-    "name": "ชาเขียว (เหลาซาน)",
+    "name": "ชาเขียวเหลาซาน",
     "oneLine": "จากขอบเหนือของแดนชาจีน ใบหนาที่ปลูกในลมทะเลและดินหินแกรนิต — กลิ่นคั่วหอมและความหวานมั่นคงตลอดการชงหลายครั้ง",
     "oxidation": "0%",
     "ratioNote": "ใบชา 3 g ต่อน้ำ 150 ml",
@@ -2391,7 +2391,7 @@ window.TEAFaiDataTh = (function () {
     "keywords": "ดูอาร์ส ชา อินเดีย เบงกอลตะวันตก อาหารเช้า Dooars tea India West Bengal breakfast"
   },
   "black-yeongdeok": {
-    "name": "ชาดำ (ยองด็อก)",
+    "name": "ชาดำยองด็อก",
     "oneLine": "ชาดำเกาหลีจากฟาร์มเล็กในเนินเขาชายฝั่งตะวันออกของยองด็อก ใบฤดูร้อนหมักเต็มที่ — มอลต์ โน้ตดอกไม้จาง ๆ และความหวานนุ่ม",
     "oxidation": "ประมาณ 90%",
     "ratioNote": "ชา 3 g ต่อน้ำ 150 ml",

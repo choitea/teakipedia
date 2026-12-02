@@ -9182,14 +9182,15 @@ window.TEAFaiData = (function () {
     "group": "green",
     "kind": "tea",
     "hanja": "寶",
-    "sub": "Green Tea (Boseong)",
+    "sub": "Boseong Green Tea",
     "alias": [
+      "녹차 (보성)",
       "보성 녹차",
       "보성차"
     ],
     "hz": "寶城綠茶",
     "hs": "宝城绿茶",
-    "rom": "Nokcha (Boseong)",
+    "rom": "Boseong Nokcha",
     "temp": 75,
     "tempRange": "70~80℃",
     "leaf": "3g",
@@ -9227,7 +9228,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "녹차 (보성)",
+      "name": "보성녹차",
       "oneLine": "한국에서 차밭이 가장 넓게 이어지는 보성의 녹차 — 봄부터 대작까지 이어 따 구수한 덖음 향과 단맛이 겹칩니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
@@ -9243,7 +9244,7 @@ window.TEAFaiData = (function () {
       "keywords": "보성 녹차 전남 대한다원 우전 세작 중작 대작"
     },
     "en": {
-      "name": "Green Tea (Boseong)",
+      "name": "Boseong Green Tea",
       "oneLine": "Green tea from Boseong, Korea's widest tea fields — picked from spring through daejak, roasted and grassy with sweetness behind.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
@@ -9759,14 +9760,14 @@ window.TEAFaiData = (function () {
     "group": "green",
     "kind": "tea",
     "hanja": "嶗",
-    "sub": "Green Tea (Laoshan)",
+    "sub": "Laoshan Green Tea",
     "alias": [
-      "노산녹차",
+      "녹차 (노산)",
       "라오산 녹차"
     ],
     "hz": "嶗山綠茶",
     "hs": "崂山绿茶",
-    "rom": "Lucha (Laoshan)",
+    "rom": "Nosan Nokcha",
     "temp": 80,
     "tempRange": "75~85℃",
     "leaf": "3g",
@@ -9804,7 +9805,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "녹차 (노산)",
+      "name": "노산녹차",
       "oneLine": "중국 차 산지의 북쪽 끝, 바닷바람과 화강암이 키운 두꺼운 잎 — 구수한 볶음 향과 진한 단맛이 여러 번 우러납니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
@@ -9820,7 +9821,7 @@ window.TEAFaiData = (function () {
       "keywords": "노산녹차 라오산 녹차 칭다오 산둥 북방 차밭"
     },
     "en": {
-      "name": "Green Tea (Laoshan)",
+      "name": "Laoshan Green Tea",
       "oneLine": "From the northern edge of China's tea country, thick leaves grown in sea wind and granite soil — toasty roast and solid sweetness over many infusions.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
@@ -13099,8 +13100,9 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "盈",
-    "sub": "Black Tea (Yeongdeok)",
+    "sub": "Yeongdeok Black Tea",
     "alias": [
+      "홍차 (영덕)",
       "영덕 홍차",
       "동해안 홍차"
     ],
@@ -13144,7 +13146,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "홍차 (영덕)",
+      "name": "영덕홍차",
       "oneLine": "동해 바람 부는 영덕 소규모 차밭의 여름잎 홍차 — 몰트에 옅은 꽃 향과 부드러운 단맛이 하동 잭살보다 가볍게 남습니다.",
       "oxidation": "약 90%",
       "ratioNote": "150ml에 3g",
@@ -13160,7 +13162,7 @@ window.TEAFaiData = (function () {
       "keywords": "영덕 홍차 경북 동해안 한국 홍차"
     },
     "en": {
-      "name": "Black Tea (Yeongdeok)",
+      "name": "Yeongdeok Black Tea",
       "oneLine": "A small-farm Korean black tea from Yeongdeok's east-coast hills, fully oxidised summer leaf — malt, a faint floral note and soft sweetness.",
       "oxidation": "about 90%",
       "ratioNote": "3 g to 150 ml",

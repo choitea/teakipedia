@@ -649,7 +649,7 @@ window.TEAFaiDataHi = (function () {
     "keywords": "Huiming tea Jingning Zhejiang मंदिर हरी चाय"
   },
   "green-boseong": {
-    "name": "हरी चाय (बोसोंग)",
+    "name": "बोसोंग हरी चाय",
     "oneLine": "बोसोंग की हरी चाय, कोरिया के सबसे चौड़े चाय खेतों से — वसंत से दाएजाक तक तोड़ी गई, भुनी और घास-सी, पीछे मिठास के साथ।",
     "oxidation": "0%",
     "ratioNote": "150 ml पानी में 3 g",
@@ -729,7 +729,7 @@ window.TEAFaiDataHi = (function () {
     "keywords": "Dafo Longjing Xinchang Zhejiang चपटी हरी चाय"
   },
   "green-laoshan": {
-    "name": "हरी चाय (लाओशान)",
+    "name": "लाओशान हरी चाय",
     "oneLine": "चीन के चाय क्षेत्र के उत्तरी किनारे से, समुद्री हवा और ग्रेनाइट मिट्टी में उगी मोटी पत्तियाँ — कई बार भिगोने पर भी भुनी खुशबू और ठोस मिठास।",
     "oxidation": "0%",
     "ratioNote": "150 ml पानी में 3 g",
@@ -2391,7 +2391,7 @@ window.TEAFaiDataHi = (function () {
     "keywords": "डूअर्स चाय भारत पश्चिम बंगाल नाश्ता Dooars tea India West Bengal breakfast"
   },
   "black-yeongdeok": {
-    "name": "काली चाय (योंगदोक)",
+    "name": "योंगदोक काली चाय",
     "oneLine": "योंगदोक की पूर्वी-तट पहाड़ियों की छोटे खेत की कोरियाई काली चाय, पूरी तरह ऑक्सीकृत गर्मी की पत्ती — माल्ट, मंद फूलों की झलक और नरम मिठास।",
     "oxidation": "लगभग 90%",
     "ratioNote": "150 ml के लिए 3 g",
