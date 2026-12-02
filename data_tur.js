@@ -24,7 +24,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "jin mao hou golden monkey fujian siyah çay altın uç kakao"
   },
   "oolong-yulan": {
-    "name": "Yulan Oolong (Taiwan)",
+    "name": "Yulan",
     "oneLine": "Tayvan'ın sokak köşesi kokusu — oolong'a kokulandırılmış beyaz michelia çiçekleri: temiz çay tadının üzerinde hafifçe duran tatlı, sade bir çiçek notası.",
     "oxidation": "yaklaşık %20",
     "ratioNote": "150 ml'ye 4 g",
@@ -1789,7 +1789,7 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "85–90 °C'de 2½ dakika. Sütsüz için."
   },
   "black-assam": {
-    "name": "Assam",
+    "name": "Assam Orthodox",
     "oneLine": "Dünyanın en büyük siyah çay bölgesi olan Brahmaputra ovasından büyük yapraklı çay — kalın bir gövdede malt, bal ve kuru üzüm, sütlü çayın bel kemiği.",
     "oxidation": "95%",
     "ratioNote": "200 ml için 5 g; sütlü çay için 150 ml'ye 5 g",

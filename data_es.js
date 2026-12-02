@@ -24,7 +24,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "jin mao hou golden monkey té negro fujian puntas doradas cacao"
   },
   "oolong-yulan": {
-    "name": "Yulan Oolong (Taiwan)",
+    "name": "Yulan",
     "oneLine": "El aroma de las esquinas de Taiwán: flores de michelia blanca perfumadas sobre oolong, una nota floral dulce y sencilla que descansa ligera sobre un sabor a té limpio.",
     "oxidation": "alrededor del 20 %",
     "ratioNote": "4 g en 150 ml",
@@ -1789,7 +1789,7 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "85–90 °C durante 2½ minutos. Sin leche."
   },
   "black-assam": {
-    "name": "Assam",
+    "name": "Assam ortodoxo",
     "oneLine": "Té de hoja grande de la llanura del Brahmaputra, la mayor región de té negro del mundo: malta, miel y pasas en un cuerpo denso, la columna del té con leche.",
     "oxidation": "95%",
     "ratioNote": "5 g por 200 ml; 5 g por 150 ml para té con leche",
