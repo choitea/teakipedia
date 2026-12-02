@@ -968,6 +968,19 @@
         "</p>";
       return;
     }
+    var openBtns =
+      '<div class="biz-open-row">' +
+      (shop
+        ? '<button class="btn btn-dark" type="button" id="bizOpenShop" aria-expanded="false">' +
+          esc(t("upload.btnShop")) +
+          "</button>"
+        : "") +
+      (prod
+        ? '<button class="btn btn-dark" type="button" id="bizOpenProd" aria-expanded="false">' +
+          esc(t("upload.btnProd")) +
+          "</button>"
+        : "") +
+      "</div>";
     var groupOpts = "";
     try {
       (D.use(lang()).groups || []).forEach(function (g) {
@@ -979,8 +992,9 @@
       cafOpts += '<option value="' + lv + '">' + esc(t("caf." + lv)) + "</option>";
     });
     mount.innerHTML =
+      openBtns +
       (shop
-        ? '<div class="section-head"><h2>' +
+        ? '<div id="shopUploadWrap" hidden><div class="section-head"><h2>' +
           esc(t("upload.shopTitle")) +
           "</h2></div>" +
           '<p class="member-note" style="margin-top:-6px">' +
@@ -1012,10 +1026,10 @@
           '</p><div class="cert-preview" id="upShopPhotoPreview" hidden></div></div>' +
           '<button class="btn btn-dark btn-block" type="submit">' +
           esc(t("upload.shopSubmit")) +
-          "</button></form>"
+          "</button></form></div>"
         : '<p class="member-note">' + esc(t("member.gateShop")) + "</p>") +
       (prod
-        ? '<div class="section-head"><h2>' +
+        ? '<div id="prodUploadWrap" hidden><div class="section-head"><h2>' +
           esc(t("upload.prodTitle")) +
           "</h2></div>" +
           '<p class="member-note" style="margin-top:-6px">' +
@@ -1131,7 +1145,7 @@
           '</label><textarea id="bizNote" maxlength="300"></textarea></div>' +
           '<button class="btn btn-dark btn-block" type="submit">' +
           esc(t("upload.prodSubmit")) +
-          "</button></form>"
+          "</button></form></div>"
         : '<p class="member-note">' + esc(t("member.gateProduct")) + "</p>");
 
     var shopForm = $("#shopForm");
@@ -1145,6 +1159,24 @@
     var prodPhoto = $("#bizPhoto");
     if (prodPhoto) prodPhoto.addEventListener("change", onBizPhotoChange);
     toggleLeafFields();
+    var openShopBtn = $("#bizOpenShop");
+    if (openShopBtn)
+      openShopBtn.addEventListener("click", function () {
+        toggleUploadWrap("#shopUploadWrap", openShopBtn);
+      });
+    var openProdBtn = $("#bizOpenProd");
+    if (openProdBtn)
+      openProdBtn.addEventListener("click", function () {
+        toggleUploadWrap("#prodUploadWrap", openProdBtn);
+      });
+  }
+
+  function toggleUploadWrap(sel, btn) {
+    var wrap = $(sel);
+    if (!wrap) return;
+    wrap.hidden = !wrap.hidden;
+    if (btn) btn.setAttribute("aria-expanded", String(!wrap.hidden));
+    if (!wrap.hidden) wrap.scrollIntoView({ block: "start", behavior: "smooth" });
   }
 
   var productPhotoItem = null;

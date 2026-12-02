@@ -6891,3 +6891,7 @@ h3 {
   #splash { transition: none; }
   #splash .sp-mark { animation: none; }
 }
+
+/* 파트너 업로드 열기 버튼 (v213) */
+.biz-open-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+.biz-open-row .btn { flex: 1 1 150px; }
