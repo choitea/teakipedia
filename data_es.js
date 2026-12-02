@@ -622,7 +622,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Té Huiming Jingning Zhejiang té verde de templo"
   },
   "green-boseong": {
-    "name": "Té verde (Boseong)",
+    "name": "Té verde de Boseong",
     "oneLine": "Té verde de Boseong, los campos de té más amplios de Corea: cosechado de la primavera al daejak, tostado y herbáceo con dulzor detrás.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
@@ -702,7 +702,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Dafo Longjing Xinchang Zhejiang té verde plano"
   },
   "green-laoshan": {
-    "name": "Té verde (Laoshan)",
+    "name": "Té verde de Laoshan",
     "oneLine": "Del borde norte del país del té de China, hojas gruesas cultivadas con viento marino y suelo de granito: un tostado intenso y un dulzor sólido en muchas infusiones.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
@@ -2339,7 +2339,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "té de Dooars India Bengala Occidental desayuno"
   },
   "black-yeongdeok": {
-    "name": "Té negro (Yeongdeok)",
+    "name": "Té negro de Yeongdeok",
     "oneLine": "Un té negro coreano de pequeña finca de las colinas de la costa este de Yeongdeok, hoja de verano totalmente oxidada: malta, una tenue nota floral y un dulzor suave.",
     "oxidation": "alrededor del 90%",
     "ratioNote": "3 g por 150 ml",

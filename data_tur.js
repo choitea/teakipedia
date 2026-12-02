@@ -622,7 +622,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Huiming çayı Jingning Zhejiang tapınak yeşil çayı"
   },
   "green-boseong": {
-    "name": "Yeşil Çay (Boseong)",
+    "name": "Boseong Yeşil Çayı",
     "oneLine": "Kore'nin en geniş çay tarlalarından Boseong yeşil çayı — bahardan daejak'a toplanır, kavrulmuş ve otsu, arkasında tatlılıkla.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
@@ -702,7 +702,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Dafo Longjing Xinchang Zhejiang düz yeşil çay"
   },
   "green-laoshan": {
-    "name": "Yeşil Çay (Laoshan)",
+    "name": "Laoshan Yeşil Çayı",
     "oneLine": "Çin çay ülkesinin kuzey kenarından, deniz rüzgârı ve granit toprakta yetişen kalın yapraklar — birçok demlemede kavrulmuş kavurma tadı ve sağlam tatlılık.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
@@ -2339,7 +2339,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Dooars çayı Hindistan Batı Bengal kahvaltı"
   },
   "black-yeongdeok": {
-    "name": "Siyah Çay (Yeongdeok)",
+    "name": "Yeongdeok Siyah Çayı",
     "oneLine": "Yeongdeok'un doğu kıyısı tepelerinden küçük çiftlik Kore siyah çayı, tamamen okside yaz yaprağı — malt, belli belirsiz bir çiçek notası ve yumuşak tatlılık.",
     "oxidation": "yaklaşık %90",
     "ratioNote": "150 ml için 3 g",

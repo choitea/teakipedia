@@ -622,7 +622,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Huiming tea Jingning Zhejiang temple green tea"
   },
   "green-boseong": {
-    "name": "Teh Hijau (Boseong)",
+    "name": "Teh Hijau Boseong",
     "oneLine": "Teh hijau dari Boseong, ladang teh terluas Korea — dipetik dari musim bunga hingga daejak, panggang dan berumput dengan kemanisan di belakang.",
     "oxidation": "0%",
     "ratioNote": "3 g untuk 150 ml",
@@ -702,7 +702,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Dafo Longjing Xinchang Zhejiang flat green tea"
   },
   "green-laoshan": {
-    "name": "Teh Hijau (Laoshan)",
+    "name": "Teh Hijau Laoshan",
     "oneLine": "Dari pinggir utara negara teh China, daun tebal ditanam dalam angin laut dan tanah granit — sangrai panggang dan kemanisan kukuh merentasi banyak seduhan.",
     "oxidation": "0%",
     "ratioNote": "3 g untuk 150 ml",
@@ -2339,7 +2339,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Teh Dooars India Bengal Barat sarapan"
   },
   "black-yeongdeok": {
-    "name": "Teh Hitam (Yeongdeok)",
+    "name": "Teh Hitam Yeongdeok",
     "oneLine": "Teh hitam Korea ladang kecil dari bukit pantai timur Yeongdeok, daun musim panas teroksida sepenuhnya — malt, nota bunga samar dan kemanisan lembut.",
     "oxidation": "kira-kira 90%",
     "ratioNote": "3 g untuk 150 ml",

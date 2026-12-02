@@ -622,7 +622,7 @@ window.TEAFaiDataFr = (function () {
     "keywords": "Huiming Jingning Zhejiang thé vert de temple"
   },
   "green-boseong": {
-    "name": "Thé vert (Boseong)",
+    "name": "Thé vert de Boseong",
     "oneLine": "Thé vert de Boseong, les plus vastes champs de thé de Corée — cueilli du printemps jusqu'au daejak, grillé et herbacé, avec la douceur derrière.",
     "oxidation": "0%",
     "ratioNote": "3 g pour 150 ml",
@@ -702,7 +702,7 @@ window.TEAFaiDataFr = (function () {
     "keywords": "Dafo Longjing Xinchang Zhejiang thé vert plat"
   },
   "green-laoshan": {
-    "name": "Thé vert (Laoshan)",
+    "name": "Thé vert de Laoshan",
     "oneLine": "De la lisière nord du pays du thé en Chine, feuilles épaisses cultivées dans le vent marin et un sol de granite — torréfaction grillée et douceur solide au fil des infusions.",
     "oxidation": "0%",
     "ratioNote": "3 g pour 150 ml",
@@ -2339,7 +2339,7 @@ window.TEAFaiDataFr = (function () {
     "keywords": "Dooars tea India West Bengal breakfast"
   },
   "black-yeongdeok": {
-    "name": "Thé noir (Yeongdeok)",
+    "name": "Thé noir de Yeongdeok",
     "oneLine": "Thé noir coréen de petite ferme, des collines de la côte est de Yeongdeok, feuille d'été entièrement oxydée — malt, faible note florale et douceur moelleuse.",
     "oxidation": "environ 90%",
     "ratioNote": "3 g pour 150 ml",
