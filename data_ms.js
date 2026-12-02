@@ -88,7 +88,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 Taiwan oolong bunga pinang Mingjian"
   },
   "green-thainguyen": {
-    "name": "Teh Hijau Thai Nguyen",
+    "name": "Thai Nguyen",
     "oneLine": "Teh hijau Thai Nguyen, yang dipanggil Vietnam sebagai 'teh terkenal pertama' negara itu — digoreng dalam kuali dan dipintal dengan tangan, dengan aroma hijau panggang dan penamat yang bertukar daripada kelat kepada manis.",
     "oxidation": "0%",
     "ratioNote": "3 g untuk 150 ml",

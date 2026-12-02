@@ -88,7 +88,7 @@ window.TEAFaiDataRu = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 Тайвань улун цветок бетелевой пальмы Mingjian"
   },
   "green-thainguyen": {
-    "name": "Зелёный чай Thai Nguyen",
+    "name": "Thai Nguyen",
     "oneLine": "Зелёный чай из Thai Nguyen, который Вьетнам называет своим «первым знаменитым чаем»: обжаренный на сковороде и скрученный вручную, с жареным зелёным ароматом и послевкусием, которое переходит от терпкости к сладости.",
     "oxidation": "0%",
     "ratioNote": "3 г на 150 мл",
