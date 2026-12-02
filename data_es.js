@@ -39,6 +39,22 @@ window.TEAFaiDataEs = (function () {
     "keep": "Ciérralo hermético en un lugar fresco y seco. El aroma se desvanece rápido; mejor consumirlo en 3–6 meses tras abrirlo.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bailin Gongfu",
+    "oneLine": "Un té negro de Fuding, la tierra del té blanco: hojas con brotes dorados que saben a boniato asado, caramelo y miel.",
+    "oxidation": "95%",
+    "ratioNote": "3 g en 200 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "90 °C durante 3 minutos, luego 4 y 5 minutos.",
+    "origin": "La localidad de Bailin en Fuding, Fujian, China: las faldas del monte Taimu, cerca del mar de China Oriental, región famosa por su té blanco.",
+    "process": "Marchitado → enrollado → oxidación completa → secado. Se elabora con brotes y hojas jóvenes del cultivar Fuding Da Bai, por eso los brotes dorados se entremezclan con la hoja oscura.",
+    "story": "Lo crearon los comerciantes de té de Bailin en la década de 1850 y, junto con Tanyang y Zhenghe, es uno de los tres grandes tés negros gongfu de Fujian (Minhong). Empezó con plantas de hoja pequeña y pasó al Fuding Da Bai a principios del siglo XX; a finales del XIX se exportaba por Fuzhou. Los mismos brotes de Fuding Da Bai dan tés blancos como la Aguja de Plata: un té negro nacido en tierra de té blanco.",
+    "flavor": "Licor rojo anaranjado y claro, con un anillo dorado en el borde. Boniato asado en el centro, con capas de caramelo, miel y dulzor de albaricoque seco; sedoso y suave, con poca astringencia.",
+    "pairing": "Pudín de caramelo, pastel de miel, boniato asado y albaricoques secos. Su dulzor propio manda, así que los postres suaves le van mejor que la comida de sabor fuerte.",
+    "brewTip": "90 °C durante 3 minutos. Con tantos brotes, el agua hirviendo saca la astringencia antes que el dulzor: vigila la temperatura.",
+    "keep": "Ciérralo hermético en un lugar fresco y seco. El aroma de los brotes se pierde rápido; mejor en 3–6 meses desde su apertura.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "El aroma de las esquinas de Taiwán: flores de michelia blanca perfumadas sobre oolong, una nota floral dulce y sencilla que descansa ligera sobre un sabor a té limpio.",

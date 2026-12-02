@@ -39,6 +39,22 @@ window.TEAFaiDataFr = (function () {
     "keep": "Fermez hermétiquement dans un endroit frais et sec. L'arôme s'estompe vite ; à consommer de préférence dans les 3–6 mois après ouverture.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bailin Gongfu",
+    "oneLine": "Un thé noir de Fuding, pays du thé blanc — des feuilles parsemées de bourgeons dorés, aux notes de patate douce rôtie, de caramel et de miel.",
+    "oxidation": "95%",
+    "ratioNote": "3 g pour 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "90 °C pendant 3 minutes, puis 4 et 5 minutes.",
+    "origin": "Le bourg de Bailin à Fuding, Fujian, Chine — les contreforts du mont Taimu près de la mer de Chine orientale, région célèbre pour son thé blanc.",
+    "process": "Flétrissage → roulage → oxydation complète → séchage. Fait de bourgeons et de jeunes feuilles du cultivar Fuding Da Bai, d'où les pointes dorées dans la feuille sombre.",
+    "story": "Créé par les marchands de thé de Bailin dans les années 1850, il forme avec Tanyang et Zhenghe les trois grands thés noirs gongfu du Fujian (Minhong). D'abord fait de plants à petites feuilles, il est passé au Fuding Da Bai au début du XXe siècle ; à la fin du XIXe, il s'exportait par Fuzhou. Les mêmes bourgeons de Fuding Da Bai donnent aussi des thés blancs comme l'Aiguille d'Argent — un thé noir né au pays du thé blanc.",
+    "flavor": "Liqueur rouge orangé limpide, avec un anneau doré au bord. Patate douce rôtie au centre, nappée de caramel, de miel et d'une douceur d'abricot sec ; soyeux et doux, peu astringent.",
+    "pairing": "Pudding au caramel, gâteau au miel, patate douce rôtie et abricots secs. Sa douceur propre tient le premier rôle : les desserts délicats lui conviennent mieux que les plats très parfumés.",
+    "brewTip": "90 °C pendant 3 minutes. Avec autant de bourgeons, l'eau bouillante tire l'astringence avant la douceur — surveillez la température.",
+    "keep": "Fermé hermétiquement au frais et au sec. Le parfum des bourgeons s'évanouit vite ; à son meilleur dans les 3–6 mois après ouverture.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Le parfum des coins de rue de Taïwan — des fleurs de michelia blanc parfumées sur un oolong : une note florale douce et simple qui repose légèrement sur un goût de thé net.",

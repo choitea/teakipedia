@@ -39,6 +39,22 @@ window.TEAFaiDataMs = (function () {
     "keep": "Simpan kedap udara di tempat yang sejuk dan kering. Aromanya cepat pudar; terbaik diminum dalam masa 3–6 bulan selepas dibuka.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bailin Gongfu",
+    "oneLine": "Teh hitam dari Fuding, tanah asal teh putih — daun bertaburan pucuk keemasan dengan rasa keledek panggang, karamel dan madu.",
+    "oxidation": "95%",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "90 °C selama 3 minit, kemudian 4 dan 5 minit.",
+    "origin": "Pekan Bailin di Fuding, Fujian, China — kaki Gunung Taimu berhampiran Laut China Timur, kawasan yang terkenal dengan teh putihnya.",
+    "process": "Pelayuan → penggulungan → pengoksidaan penuh → pengeringan. Dibuat daripada pucuk dan daun muda kultivar Fuding Da Bai, jadi pucuk keemasan bertaburan di celah daun gelap.",
+    "story": "Mula dibuat oleh pedagang teh Bailin pada 1850-an; bersama Tanyang dan Zhenghe, ia salah satu daripada tiga teh hitam gongfu besar Fujian (Minhong). Asalnya memakai pokok berdaun kecil, beralih kepada Fuding Da Bai pada awal abad ke-20; pada akhir 1800-an ia dieksport melalui Fuzhou. Pucuk Fuding Da Bai yang sama juga menghasilkan teh putih seperti Silver Needle — teh hitam yang lahir di negeri teh putih.",
+    "flavor": "Air teh merah jingga jernih dengan cincin keemasan di tepinya. Keledek panggang sebagai teras, dilapisi karamel, madu dan kemanisan seperti aprikot kering; lembut seperti sutera dan kurang kelat.",
+    "pairing": "Puding karamel, kek madu, keledek panggang dan aprikot kering serasi dengannya. Kemanisan aslinya yang utama, jadi pencuci mulut yang ringan lebih sesuai daripada makanan berperisa kuat.",
+    "brewTip": "90 °C selama 3 minit. Pucuk yang banyak membuat air mendidih mengeluarkan kelat sebelum manis — perhatikan suhu.",
+    "keep": "Tutup rapat di tempat sejuk dan kering. Aroma pucuk cepat hilang; terbaik dalam 3–6 bulan selepas dibuka.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Haruman sudut jalan Taiwan — bunga michelia putih diwangikan pada oolong: nota bunga yang manis dan ringkas terletak ringan di atas rasa teh yang bersih.",

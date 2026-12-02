@@ -39,6 +39,22 @@ window.TEAFaiDataTur = (function () {
     "keep": "Serin ve kuru bir yerde hava almayacak şekilde kapatın. Aroması çabuk uçar; açtıktan sonra 3–6 ay içinde tüketmek en iyisidir.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bailin Gongfu",
+    "oneLine": "Beyaz çayın memleketi Fuding'den bir siyah çay — altın tomurcuklu yapraklarından fırınlanmış tatlı patates, karamel ve bal tatlılığı.",
+    "oxidation": "%95",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "90 °C'de 3 dakika, sonra 4 ve 5 dakika.",
+    "origin": "Bailin kasabası, Fuding, Fujian, Çin — Doğu Çin Denizi yakınında, beyaz çayıyla ünlü Taimu Dağı etekleri.",
+    "process": "Soldurma → kıvırma → tam oksidasyon → kurutma. Fuding Da Bai çeşidinin tomurcuk ve genç yapraklarından yapılır; koyu yaprakların arasında altın tomurcuklar görünür.",
+    "story": "1850'lerde Bailin çay tüccarları tarafından ilk kez yapıldı; Tanyang ve Zhenghe ile birlikte Fujian'ın (Minhong) üç büyük gongfu siyah çayından biridir. Başta küçük yapraklı bitkilerle yapılırdı, 20. yüzyıl başında Fuding Da Bai'ye geçildi; 1800'lerin sonunda Fuzhou üzerinden ihraç ediliyordu. Aynı Fuding Da Bai tomurcukları Silver Needle gibi beyaz çayları da verir — beyaz çay ülkesinde doğmuş bir siyah çay.",
+    "flavor": "Berrak mandalina kırmızısı dem, kenarında altın bir halka. Merkezde fırınlanmış tatlı patates, üzerinde karamel, bal ve kuru kayısı tatlılığı; ipeksi, pürüzsüz ve az buruk.",
+    "pairing": "Karamel puding, ballı kek, fırınlanmış tatlı patates ve kuru kayısı iyi gider. Kendi tatlılığı başrolde olduğu için hafif tatlılar, güçlü aromalı yemeklerden daha uygun.",
+    "brewTip": "90 °C'de 3 dakika. Tomurcuğu bol olduğu için kaynar su tatlılıktan önce burukluğu çıkarır — sıcaklığa dikkat edin.",
+    "keep": "Serin ve kuru yerde hava almayacak şekilde saklayın. Tomurcuk aroması çabuk kaçar; açıldıktan sonra 3–6 ay içinde en iyi halinde.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Tayvan'ın sokak köşesi kokusu — oolong'a kokulandırılmış beyaz michelia çiçekleri: temiz çay tadının üzerinde hafifçe duran tatlı, sade bir çiçek notası.",
