@@ -856,7 +856,7 @@
         if (!code) return;
         if (code.trim().toLowerCase() === "choitea") {
           storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
-          if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 제조사 회원으로 고정됩니다.");
+          if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원 회원으로 고정됩니다.");
           renderMemberPanel();
           if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
         } else if (typeof toast === "function") {
