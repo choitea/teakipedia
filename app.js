@@ -3268,11 +3268,12 @@
       slot.innerHTML = list
         .map(function (b) {
           var alt = b.alt ? b.alt[lang] || b.alt.ko || b.alt.en || "" : "";
-          return (
-            '<a class="ad-banner" href="' + esc(b.url) + '" target="_blank" rel="noopener sponsored">' +
+          var inner =
             '<img src="' + esc(b.img) + '" alt="' + esc(alt) + '" loading="lazy" />' +
-            '<span class="ad-badge">' + esc(label) + "</span></a>"
-          );
+            '<span class="ad-badge">' + esc(label) + "</span>";
+          return b.url
+            ? '<a class="ad-banner" href="' + esc(b.url) + '" target="_blank" rel="noopener sponsored">' + inner + "</a>"
+            : '<div class="ad-banner">' + inner + "</div>";
         })
         .join("");
       slot.hidden = false;

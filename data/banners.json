@@ -4,17 +4,17 @@
  "note": "직접 판매 광고 배너. 항목 스키마: {id, img, url, alt{ko,en}, placement(store|guide), starts(YYYY-MM-DD), ends(YYYY-MM-DD, 비우면 상시), sponsor}. 이미지는 원본 비율 그대로 표시됨.",
  "banners": [
   {
-   "id": "hongkongtea-house",
-   "img": "images/ads/hongkongtea-house.jpg",
-   "url": "https://choitea.github.io/teakipedia/#partner/hongkongtea-bulgwang",
+   "id": "recruiting",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
    "alt": {
-    "ko": "홍콩티 — 홍콩 밀크티 전문점, NC백화점 불광점 지하 1층",
-    "en": "Hong Kong Tea — Hong Kong milk tea, NC Bulgwang B1"
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
    },
    "placement": "store",
    "starts": "2026-12-03",
    "ends": "",
-   "sponsor": "홍콩티"
+   "sponsor": ""
   }
  ]
 }
