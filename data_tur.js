@@ -2466,22 +2466,6 @@ window.TEAFaiDataTur = (function () {
     "keep": "Ağzı kapalı ve serin yerde; solmuş yapraklar solmuş koku demektir.",
     "keywords": "gül çayı meigui kokulu siyah çay"
   },
-  "blend-lychee": {
-    "name": "Liçi Siyah Çayı",
-    "oneLine": "Liçi ile kokulandırılan Guangdong'un meyve siyah çayı — meyvenin tatlı parfümü maltın üzerinde, buz üzerine dökülse bile hâlâ berrak.",
-    "oxidation": "yaklaşık %90",
-    "ratioNote": "200 ml için 3 g",
-    "rounds": "3 demleme",
-    "steepBasis": "90 °C: 2½ dakika, sonra 2, sonra 2½ dakika. Buz üzerinde de güzeldir.",
-    "origin": "Güney Guangdong ve Fujian; temel, Çin siyah çayıdır.",
-    "process": "Güney Guangdong ve Fujian'ın bir meyvesi olan liçi ile kokulandırılmış Kanton siyah çayı.",
-    "story": "Siyah yaprak liçi ile kokulandırılır ya da kurutulmuş meyve içine harmanlanır.",
-    "flavor": "Maltın üzerinde tatlı liçi; aroma buza dayanır.",
-    "pairing": "Meyveli tatlılar, buzlu çay.",
-    "brewTip": "90 °C'de 2½ dakika; buzlu çay için iki kat güçlü demleyin.",
-    "keep": "Ağzı kapalı ve serin yerde.",
-    "keywords": "liçi siyah çayı lizhi Guangdong meyve çayı"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "Tayland'ın turuncu sokak fincanı, ince kırılmış siyah çay yoğunlaştırılmış sütle buz üzerinde güçlü demlenir — derin malt ve kremsi tatlılık.",

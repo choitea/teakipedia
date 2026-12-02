@@ -2466,22 +2466,6 @@ window.TEAFaiDataEs = (function () {
     "keep": "Sellado y fresco; pétalos descoloridos significan aroma perdido.",
     "keywords": "té de rosa meigui té negro aromatizado"
   },
-  "blend-lychee": {
-    "name": "Té negro de lichi",
-    "oneLine": "El té negro frutal de Guangdong, aromatizado con lichi: el dulce perfume de la fruta sobre la malta, claro incluso servido sobre hielo.",
-    "oxidation": "alrededor del 90%",
-    "ratioNote": "3 g por 200 ml",
-    "rounds": "3 infusiones",
-    "steepBasis": "90 °C: 2½ minutos, luego 2, luego 2½. Bueno sobre hielo.",
-    "origin": "El sur de Guangdong y Fujian; la base es té negro chino.",
-    "process": "Té negro cantonés aromatizado con lichi, una fruta del sur de Guangdong y Fujian.",
-    "story": "La hoja negra se aromatiza con lichi, o se mezcla fruta seca.",
-    "flavor": "Lichi dulce sobre malta; el aroma sobrevive al hielo.",
-    "pairing": "Postres de fruta, té helado.",
-    "brewTip": "2½ minutos a 90 °C; prepáralo al doble de fuerza para té helado.",
-    "keep": "Sellado y fresco.",
-    "keywords": "té negro de lichi lizhi Guangdong té de fruta"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "El vaso naranja callejero de Tailandia, té negro finamente partido infusionado fuerte con leche condensada sobre hielo: malta profunda y un dulzor cremoso.",

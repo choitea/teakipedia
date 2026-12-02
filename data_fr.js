@@ -2466,22 +2466,6 @@ window.TEAFaiDataFr = (function () {
     "keep": "Hermétique et au frais ; des pétales fanés signifient un parfum fané.",
     "keywords": "rose tea meigui scented black tea"
   },
-  "blend-lychee": {
-    "name": "Thé noir au litchi",
-    "oneLine": "Thé noir fruité du Guangdong, parfumé au litchi — le parfum doux du fruit sur le malt, encore net même versé sur glace.",
-    "oxidation": "environ 90%",
-    "ratioNote": "3 g pour 200 ml",
-    "rounds": "3 infusions",
-    "steepBasis": "90 °C : 2½ minutes, puis 2, puis 2½. Bon sur glace.",
-    "origin": "Sud du Guangdong et Fujian ; la base est un thé noir chinois.",
-    "process": "Thé noir cantonais parfumé au litchi, un fruit du sud du Guangdong et du Fujian.",
-    "story": "La feuille noire est parfumée au litchi, ou le fruit séché est assemblé dedans.",
-    "flavor": "Litchi sucré sur du malt ; l'arôme survit à la glace.",
-    "pairing": "Desserts aux fruits, thé glacé.",
-    "brewTip": "2½ minutes à 90 °C ; infusez double force pour le thé glacé.",
-    "keep": "Hermétique et au frais.",
-    "keywords": "lychee black tea lizhi Guangdong fruit tea"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "La tasse orange des rues de Thaïlande, thé noir finement brisé infusé fort avec du lait concentré sucré sur glace — malt profond et douceur crémeuse.",

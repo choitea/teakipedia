@@ -2466,22 +2466,6 @@ window.TEAFaiDataMs = (function () {
     "keep": "Dimeterai dan sejuk; kelopak pudar bermakna aroma pudar.",
     "keywords": "teh ros meigui teh hitam wangi"
   },
-  "blend-lychee": {
-    "name": "Teh Hitam Laici",
-    "oneLine": "Teh hitam buah Guangdong, diwangi dengan laici — keharuman manis buah di atas malt, kekal jernih walaupun dituang di atas ais.",
-    "oxidation": "kira-kira 90%",
-    "ratioNote": "3 g untuk 200 ml",
-    "rounds": "3 bancuhan",
-    "steepBasis": "90 °C: 2½ minit, kemudian 2, kemudian 2½. Sedap di atas ais.",
-    "origin": "Selatan Guangdong dan Fujian; asasnya ialah teh hitam China.",
-    "process": "Teh hitam Kantonis yang diwangikan dengan laici, buah dari selatan Guangdong dan Fujian.",
-    "story": "Daun hitam diwangikan dengan laici, atau buah kering dicampurkan.",
-    "flavor": "Laici manis di atas malt; aromanya kekal melalui ais.",
-    "pairing": "Pencuci mulut buah, teh ais.",
-    "brewTip": "2½ minit pada 90 °C; bancuh dua kali pekat untuk teh ais.",
-    "keep": "Dimeterai dan sejuk.",
-    "keywords": "teh hitam laici lizhi Guangdong teh buah"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "Cawan jalanan oren Thailand, teh hitam hancur halus dibancuh pekat dengan susu pekat di atas ais — malt pekat dan kemanisan berkrim.",
