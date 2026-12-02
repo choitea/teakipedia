@@ -39,6 +39,22 @@ window.TEAFaiDataId = (function () {
     "keep": "Simpan rapat kedap udara di tempat yang sejuk dan kering. Aromanya cepat memudar; terbaik diminum dalam 3–6 bulan setelah dibuka.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bailin Gongfu",
+    "oneLine": "Teh hitam dari Fuding, kampung halaman teh putih — daun bertabur pucuk keemasan dengan rasa ubi panggang, karamel, dan madu.",
+    "oxidation": "95%",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 seduhan",
+    "steepBasis": "90 °C selama 3 menit, lalu 4 dan 5 menit.",
+    "origin": "Kota Bailin di Fuding, Fujian, Tiongkok — kaki Gunung Taimu dekat Laut Tiongkok Timur, daerah yang terkenal dengan teh putihnya.",
+    "process": "Pelayuan → penggulungan → oksidasi penuh → pengeringan. Dibuat dari pucuk dan daun muda kultivar Fuding Da Bai, sehingga pucuk keemasan tersebar di antara daun gelap.",
+    "story": "Pertama dibuat oleh pedagang teh Bailin pada 1850-an, teh ini bersama Tanyang dan Zhenghe adalah salah satu dari tiga teh hitam gongfu besar Fujian (Minhong). Awalnya memakai tanaman berdaun kecil, lalu beralih ke Fuding Da Bai pada awal abad ke-20; pada akhir 1800-an diekspor melalui Fuzhou. Pucuk Fuding Da Bai yang sama juga membuat teh putih seperti Silver Needle — teh hitam yang lahir di negeri teh putih.",
+    "flavor": "Seduhan merah jingga jernih dengan cincin keemasan di tepinya. Ubi panggang sebagai inti, dilapisi karamel, madu, dan manis seperti aprikot kering; lembut bak sutra dan sedikit sepat.",
+    "pairing": "Puding karamel, kue madu, ubi panggang, dan aprikot kering cocok dengannya. Manis alaminya yang utama, jadi hidangan penutup yang ringan lebih pas daripada makanan beraroma kuat.",
+    "brewTip": "90 °C selama 3 menit. Banyak pucuk membuat air mendidih mengeluarkan sepat sebelum manis — perhatikan suhu.",
+    "keep": "Tutup rapat di tempat sejuk dan kering. Aroma pucuk cepat hilang; terbaik dalam 3–6 bulan setelah dibuka.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Aroma sudut jalan Taiwan — bunga michelia putih yang diwangikan ke oolong: nuansa bunga yang manis dan sederhana, ringan di atas rasa teh yang bersih.",

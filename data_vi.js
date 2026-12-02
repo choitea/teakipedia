@@ -39,6 +39,22 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đậy kín, để nơi khô mát. Hương thơm bay nhanh; ngon nhất trong 3–6 tháng sau khi mở.",
     "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
   },
+  "black-bailin": {
+    "name": "Bạch Lâm Công Phu",
+    "oneLine": "Hồng trà từ Phúc Đỉnh, quê hương của bạch trà — lá điểm những búp vàng, cho hương khoai lang nướng, caramel và mật ong.",
+    "oxidation": "95%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "2–3 lần",
+    "steepBasis": "90 °C trong 3 phút, rồi 4 và 5 phút.",
+    "origin": "Thị trấn Bạch Lâm, Phúc Đỉnh, Phúc Kiến, Trung Quốc — chân núi Thái Mụ gần Biển Hoa Đông, vùng nổi tiếng với bạch trà.",
+    "process": "Làm héo → vò → oxy hóa hoàn toàn → sấy. Làm từ búp và lá non của giống Phúc Đỉnh Đại Bạch, nên những búp vàng điểm xuyết trong lá sẫm màu.",
+    "story": "Được các thương nhân trà Bạch Lâm làm ra từ những năm 1850, cùng với Thản Dương và Chính Hòa, đây là một trong ba loại hồng trà công phu lớn của Phúc Kiến (Mân Hồng). Ban đầu làm từ giống lá nhỏ, đầu thế kỷ 20 chuyển sang Phúc Đỉnh Đại Bạch; cuối những năm 1800 được xuất khẩu qua Phúc Châu. Cũng chính những búp Phúc Đỉnh Đại Bạch ấy làm nên bạch trà như Ngân Châm — một loại hồng trà sinh ra ở xứ bạch trà.",
+    "flavor": "Nước trà đỏ cam trong, viền vàng quanh miệng chén. Hương khoai lang nướng làm nền, lớp trên là caramel, mật ong và vị ngọt như mơ khô; mượt mà, ít chát.",
+    "pairing": "Pudding caramel, bánh mật ong, khoai lang nướng và mơ khô rất hợp. Vị ngọt tự thân của trà là chính, nên món tráng miệng nhẹ hợp hơn món đậm vị.",
+    "brewTip": "90 °C trong 3 phút. Nhiều búp nên nước sôi sẽ kéo vị chát ra trước vị ngọt — hãy chú ý nhiệt độ.",
+    "keep": "Đậy kín, để nơi mát và khô. Hương búp bay nhanh; ngon nhất trong 3–6 tháng sau khi mở.",
+    "keywords": "bailin gongfu fuding fujian min hong golden tips sweet potato"
+  },
   "oolong-yulan": {
     "name": "Ngọc Lan",
     "oneLine": "Hương thơm góc phố của Đài Loan — hoa ngọc lan trắng ướp lên trà ô long: hương hoa ngọt ngào, giản dị nhẹ nhàng phủ trên vị trà thanh sạch.",
