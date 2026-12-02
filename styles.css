@@ -6454,25 +6454,62 @@ h3 {
   padding: 2px 0;
 }
 
-/* ---------- 차 뉴스 (차 문화 목록 맨 위) ---------- */
-.news-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 10px;
+/* ---------- 차 뉴스 (차 문화 목록 맨 위) — 게시판 목록 스타일 ---------- */
+.news-board {
+  border-top: 1px solid var(--line);
+  margin-bottom: 4px;
 }
 
-.news-card {
+.news-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.news-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  padding: 11px 2px;
+  background: none;
+  border: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.news-src {
+  flex: none;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--amber);
+}
+
+.news-ttl {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.news-item.open .news-ttl {
+  white-space: normal;
+  font-weight: 700;
+}
+
+.news-date {
+  flex: none;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.news-body {
   display: flex;
   flex-direction: column;
-  gap: 3px;
-  padding: 13px 15px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--paper-2);
-  box-shadow: var(--shadow);
-  color: var(--ink);
-  text-decoration: none;
+  gap: 7px;
+  padding: 2px 2px 13px;
 }
 
 .news-meta {
@@ -6482,16 +6519,44 @@ h3 {
   color: var(--amber);
 }
 
-.news-card b {
-  font-size: 15px;
-  line-height: 1.45;
-  letter-spacing: -0.01em;
-}
-
 .news-sum {
+  margin: 0;
   font-size: 13px;
   line-height: 1.55;
   color: var(--ink-soft);
+}
+
+.news-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--amber);
+  text-decoration: none;
+}
+
+.news-pages {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 0 6px;
+}
+
+.news-page {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.news-page.on {
+  background: var(--paper-2);
+  border-color: var(--line);
+  font-weight: 700;
 }
 
 /* ============================================================

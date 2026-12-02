@@ -206,26 +206,69 @@
     return obj.ko || obj.en || "";
   }
 
-  /* 차 뉴스 (data/news.json) — 차 문화 목록 맨 위에 최신순으로 붙습니다 */
+  /* 차 뉴스 (data/news.json) — 게시판 목록 스타일: [출처] 제목 한 줄 + 페이지네이션.
+     줄을 누르면 요약이 펼쳐지고 원문 링크가 나옵니다. */
+  var newsPage = 1;
+  var newsOpenId = null;
+  var NEWS_PER_PAGE = 5;
+
   function newsSectionHtml() {
     var items = (NEWS && NEWS.items) || [];
     if (!items.length) return "";
+    var pages = Math.max(1, Math.ceil(items.length / NEWS_PER_PAGE));
+    if (newsPage > pages) newsPage = pages;
+    if (newsPage < 1) newsPage = 1;
     var out =
-      '<h2 class="culture-cat">' + esc(t("news.title")) + '</h2><div class="news-list">';
-    items.slice(0, 9).forEach(function (n) {
+      '<h2 class="culture-cat">' + esc(t("news.title")) + '</h2><div class="news-board">';
+    var start = (newsPage - 1) * NEWS_PER_PAGE;
+    items.slice(start, start + NEWS_PER_PAGE).forEach(function (n) {
+      var open = !!newsOpenId && n.id === newsOpenId;
+      out += '<div class="news-item' + (open ? " open" : "") + '">';
       out +=
-        '<a class="news-card" href="' +
-        esc(n.url || "#") +
-        '" target="_blank" rel="noopener"><span class="news-meta">' +
-        esc(n.date || "") +
-        (n.source ? " · " + esc(n.source) : "") +
-        "</span><b>" +
+        '<button type="button" class="news-row" data-news-row="' +
+        esc(n.id) +
+        '"><span class="news-src">[' +
+        esc(n.source || "") +
+        ']</span><span class="news-ttl">' +
         esc(l10n(n.title)) +
-        '</b><span class="news-sum">' +
-        esc(l10n(n.summary)) +
-        "</span></a>";
+        '</span><span class="news-date">' +
+        esc((n.date || "").slice(5)) +
+        "</span></button>";
+      if (open) {
+        out +=
+          '<div class="news-body"><p class="news-sum">' +
+          esc(l10n(n.summary)) +
+          '</p><span class="news-meta">' +
+          esc(n.date || "") +
+          (n.source ? " · " + esc(n.source) : "") +
+          "</span>";
+        if (n.url)
+          out +=
+            '<a class="news-link" href="' +
+            esc(n.url) +
+            '" target="_blank" rel="noopener">' +
+            esc(t("news.open")) +
+            "</a>";
+        out += "</div>";
+      }
+      out += "</div>";
     });
-    return out + "</div>";
+    out += "</div>";
+    if (pages > 1) {
+      out += '<div class="news-pages">';
+      for (var p = 1; p <= pages; p++) {
+        out +=
+          '<button type="button" class="news-page' +
+          (p === newsPage ? " on" : "") +
+          '" data-news-page="' +
+          p +
+          '">' +
+          p +
+          "</button>";
+      }
+      out += "</div>";
+    }
+    return out;
   }
 
   function renderCulture() {
@@ -449,6 +492,19 @@
         renderCulture();
         window.scrollTo(0, 0);
       });
+    $$("[data-news-row]", listEl).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-news-row");
+        newsOpenId = newsOpenId === id ? null : id;
+        renderCulture();
+      });
+    });
+    $$("[data-news-page]", listEl).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        newsPage = parseInt(btn.getAttribute("data-news-page"), 10) || 1;
+        renderCulture();
+      });
+    });
   }
 
   /* ---------------- 차 용어사전 ---------------- */
@@ -614,7 +670,7 @@
   }
 
   /* ============================================================
-     1. 차 백과 (기본 첫 화면) — 계열 필터 · 247종 · 실물 사진 · 원산지
+     1. 차 백과 (기본 첫 화면) — 계열 필터 · 245종 · 실물 사진 · 원산지
      ============================================================ */
 
   /* ============================================================
