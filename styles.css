@@ -2162,7 +2162,6 @@ html[lang="zh-TW"] .quiz-q {
   width: calc(100% + 30px);
   margin: -14px -15px 6px;
   height: auto;
-  max-height: 360px;
   object-fit: cover;
   display: block;
   border-radius: 17px 17px 0 0;
@@ -2181,7 +2180,7 @@ html[lang="zh-TW"] .quiz-q {
 
 .sc-photo-thumb {
   width: 100%;
-  height: 84px;
+  height: auto;
   object-fit: cover;
   display: block;
   border-radius: 10px;
