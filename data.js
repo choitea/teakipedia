@@ -26022,10 +26022,10 @@ window.TEAFaiData = (function () {
   "green-matcha": {
     "f": "green-matcha.jpg",
     "m": "exact",
-    "cr": "prtimes.jp",
-    "lic": "",
+    "cr": "unsplash.com",
+    "lic": "Unsplash License",
     "lu": "",
-    "pg": "https://prtimes.jp/main/html/rd/p/000000027.000051990.html"
+    "pg": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%B0%B1%EC%83%89-%ED%91%9C%EB%A9%B4%EC%97%90-%EB%85%B9%EC%83%89-%EB%B6%84%EB%A7%90-IlhnN3jikmk"
   },
   "green-jeju": {
     "f": "green-jeju.jpg",
