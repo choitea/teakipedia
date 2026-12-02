@@ -3672,18 +3672,18 @@ window.TEAFaiData = (function () {
     {
       id: "black-assam",
       group: "black",
-      alias: ["아쌈"],
+      alias: ["아쌈", "아쌈 오서독스"],
       h: "麥",
       hz: "阿薩姆",
       hs: "阿萨姆",
-      rom: "Assam",
-      sub: "Assam",
+      rom: "Assam Orthodox",
+      sub: "Assam Orthodox",
       t: 98,
       l: "5g",
       s: [180, 240, 240],
       ox: 95,
       ko: [
-        "아쌈",
+        "아쌈 오서독스",
         "세계 최대 홍차 산지, 브라마푸트라 평원의 큰잎 차 — 몰트·꿀·건포도 향과 두꺼운 바디가 밀크티의 뼈대를 이룹니다.",
         "95%",
         "200ml에 5g, 밀크티는 150ml에 5g",
@@ -3697,7 +3697,7 @@ window.TEAFaiData = (function () {
         "98도에서 3분. 우유를 넣으면 5g에 150ml로 진하게."
       ],
       en: [
-        "Assam",
+        "Assam Orthodox",
         "Large-leaf tea from the Brahmaputra plain, the world's largest black-tea region — malt, honey and raisins in a thick body, the backbone of milk tea.",
         "95%",
         "5 g to 200 ml; 5 g to 150 ml for milk tea",
@@ -3711,7 +3711,7 @@ window.TEAFaiData = (function () {
         "98 °C for 3 minutes. For milk, use 5 g to 150 ml."
       ],
       "zh-CN": [
-        "阿萨姆",
+        "传统阿萨姆",
         "世界最大红茶产区布拉马普特拉平原的大叶茶——麦芽、蜂蜜与葡萄干香盛在厚实汤体里，是奶茶的骨架。",
         "95%",
         "200毫升配5克，奶茶用150毫升配5克",
@@ -3725,7 +3725,7 @@ window.TEAFaiData = (function () {
         "98度3分钟。加奶则5克配150毫升。"
       ],
       "zh-TW": [
-        "阿薩姆",
+        "傳統阿薩姆",
         "世界最大紅茶產區布拉馬普特拉平原的大葉茶——麥芽、蜂蜜與葡萄乾香盛在厚實湯體裡，是奶茶的骨架。",
         "95%",
         "200毫升配5公克，奶茶用150毫升配5公克",
@@ -4523,6 +4523,7 @@ window.TEAFaiData = (function () {
     {
       id: "black-dianhong",
       group: "black",
+      alias: ["홍차 (운남)", "운남 홍차"],
       h: "滇",
       hz: "滇紅",
       hs: "滇红",
@@ -7486,7 +7487,7 @@ window.TEAFaiData = (function () {
       s: [60, 40, 50],
       ox: 20,
       ko: [
-        "옥란 우롱",
+        "옥란",
         "대만 길거리의 향기, 백옥란꽃을 우롱에 입힌 가향 우롱 — 달큰하고 소박한 꽃향이 맑은 차 맛 위에 살포시 얹힙니다.",
         "약 20%",
         "150ml에 4g",
@@ -7502,7 +7503,7 @@ window.TEAFaiData = (function () {
         "옥란 우롱 백옥란 대만 가향 꽃차 핑둥 밍젠"
       ],
       en: [
-        "Yulan Oolong (Taiwan)",
+        "Yulan",
         "Taiwan's street-corner scent — white michelia blossoms scented onto oolong: a sweet, simple floral note resting lightly over a clean tea taste.",
         "about 20%",
         "4 g to 150 ml",
