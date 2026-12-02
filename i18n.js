@@ -6458,6 +6458,10 @@ window.TEAFaiI18N = (function () {
     "upload.fCafRange": "咖啡因含量（例如 40-70mg）",
     "upload.fPhoto": "茶葉相"
   };
+  var YUE17 = {
+    "upload.btnShop": "上傳我嘅店舖",
+    "upload.btnProd": "上傳我嘅產品"
+  };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
     "a11y.filter": "تصفية حسب نوع الشاي",
@@ -11469,7 +11473,26 @@ window.TEAFaiI18N = (function () {
     "ms": {"upload.leafSection": "Butiran teh daun", "upload.leafSectionBody": "Ini ialah medan yang dipaparkan apabila teh daun dibuka dalam ensiklopedia. Isi yang anda tahu sahaja.", "upload.fGroup": "Jenis teh", "upload.fCountry": "Negara asal", "upload.fSub": "Nama Inggeris", "upload.fOneLine": "Penerangan satu baris", "upload.fOxidation": "Pengoksidaan (cth. 10-20%)", "upload.fTemp": "Suhu air (cth. 80-85℃)", "upload.fLeaf": "Jumlah daun (cth. 3g)", "upload.fWater": "Jumlah air (cth. 150ml)", "upload.fSteep": "Bancuhan pertama (cth. 2 minit)", "upload.fRounds": "Bilangan bancuhan (cth. 3-4)", "upload.fCafLevel": "Tahap kafein", "upload.fCafRange": "Kafein (cth. 40-70mg)", "upload.fPhoto": "Foto daun teh"},
     "ru": {"upload.leafSection": "Сведения о листовом чае", "upload.leafSectionBody": "Это поля, которые показываются при открытии листового чая в энциклопедии. Заполните то, что знаете.", "upload.fGroup": "Вид чая", "upload.fCountry": "Страна происхождения", "upload.fSub": "Название по-английски", "upload.fOneLine": "Описание в одну строку", "upload.fOxidation": "Окисление (напр. 10-20%)", "upload.fTemp": "Температура воды (напр. 80-85℃)", "upload.fLeaf": "Количество листа (напр. 3 г)", "upload.fWater": "Количество воды (напр. 150 мл)", "upload.fSteep": "Первое заваривание (напр. 2 мин)", "upload.fRounds": "Число завариваний (напр. 3-4)", "upload.fCafLevel": "Уровень кофеина", "upload.fCafRange": "Кофеин (напр. 40-70 мг)", "upload.fPhoto": "Фото листа"}
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43];
+
+  /* ── 2026-12-02 V44: 업로드 열기 버튼 ── */
+  var V44 = {
+    "ko": {"upload.btnShop": "내 매장 올리기", "upload.btnProd": "내 제품 올리기"},
+    "en": {"upload.btnShop": "Add my shop", "upload.btnProd": "Add my product"},
+    "zh-CN": {"upload.btnShop": "上传我的店铺", "upload.btnProd": "上传我的产品"},
+    "zh-TW": {"upload.btnShop": "上傳我的店家", "upload.btnProd": "上傳我的產品"},
+    "ja": {"upload.btnShop": "お店を登録", "upload.btnProd": "商品を登録"},
+    "hi": {"upload.btnShop": "मेरी दुकान जोड़ें", "upload.btnProd": "मेरा उत्पाद जोड़ें"},
+    "th": {"upload.btnShop": "เพิ่มร้านของฉัน", "upload.btnProd": "เพิ่มสินค้าของฉัน"},
+    "vi": {"upload.btnShop": "Thêm cửa hàng của tôi", "upload.btnProd": "Thêm sản phẩm của tôi"},
+    "ar": {"upload.btnShop": "إضافة متجري", "upload.btnProd": "إضافة منتجي"},
+    "ind": {"upload.btnShop": "Tambah toko saya", "upload.btnProd": "Tambah produk saya"},
+    "tur": {"upload.btnShop": "Dükkanımı ekle", "upload.btnProd": "Ürünümü ekle"},
+    "es": {"upload.btnShop": "Añadir mi tienda", "upload.btnProd": "Añadir mi producto"},
+    "fr": {"upload.btnShop": "Ajouter ma boutique", "upload.btnProd": "Ajouter mon produit"},
+    "ms": {"upload.btnShop": "Tambah kedai saya", "upload.btnProd": "Tambah produk saya"},
+    "ru": {"upload.btnShop": "Добавить мой магазин", "upload.btnProd": "Добавить мой товар"}
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11499,6 +11522,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE14) merged[k] = YUE14[k];
       for (k in YUE15) merged[k] = YUE15[k];
       for (k in YUE16) merged[k] = YUE16[k];
+      for (k in YUE17) merged[k] = YUE17[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
