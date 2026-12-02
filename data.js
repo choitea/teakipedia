@@ -7632,6 +7632,86 @@ window.TEAFaiData = (function () {
       ]
     },
     {
+      id: "black-bailin",
+      group: "black",
+      alias: ["백림공부홍차", "복정공부", "Bai Lin Gong Fu"],
+      h: "琳",
+      hz: "白琳工夫",
+      hs: "白琳工夫",
+      rom: "Bailin Gongfu",
+      sub: "Bailin Gongfu",
+      t: 90,
+      tr: "90~95℃",
+      l: "3g",
+      w: "200ml",
+      s: [180, 240, 300],
+      ox: 95,
+      ko: [
+        "백림공부",
+        "백차의 고장 복정에서 온 홍차 — 황금빛 싹이 섞인 잎에서 군고구마와 캐러멜, 꿀의 단맛이 부드럽게 번집니다.",
+        "95%",
+        "200ml에 3g",
+        "2~3회",
+        "90도에서 3분, 두 번째 4분, 세 번째 5분.",
+        "중국 복건성 복정시 백림진. 백차로 이름난 태모산 자락, 동중국해와 가까운 복건 북동부 산지입니다.",
+        "위조 → 유념 → 산화 → 건조. 복정대백 품종의 싹과 어린잎을 완전히 산화시켜, 황금빛 싹(골든 팁)이 검은 잎 사이에 섞여 있습니다.",
+        "1850년대 백림의 차 상인들이 만들기 시작해, 탄양공부·정화공부와 함께 '민홍 3대 공부'로 꼽힙니다. 처음에는 소엽종으로 만들다가 20세기 초 복정대백으로 바뀌었고, 19세기 후반에는 복주를 거쳐 해외로도 수출됐습니다. 같은 복정대백 싹으로 백호은침 같은 백차도 만드는, 백차의 고장에서 태어난 홍차입니다.",
+        "맑은 귤홍색 수색에 잔 가장자리로 금빛 테가 돕니다. 군고구마 향을 중심으로 캐러멜과 꿀, 말린 살구 같은 과일 단맛이 겹치고, 떫은맛이 적어 실크처럼 부드럽게 넘어갑니다.",
+        "캐러멜 푸딩, 꿀 케이크, 군고구마, 말린 살구와 어울립니다. 차 자체의 단맛이 주인공이라, 향이 강한 음식보다 담백하게 단 디저트가 잘 맞습니다.",
+        "90도에서 3분. 싹이 많은 차라 끓는 물에서는 단맛보다 떫은맛이 먼저 나오니 온도를 지키는 편이 좋습니다.",
+        "밀봉해 서늘하고 건조한 곳에. 싹의 향이 빠지기 쉬워 개봉 후 3~6개월 안에 마시는 편이 좋습니다.",
+        "백림공부 백림 공부 홍차 복정 복건 민홍 골든팁 군고구마 Bailin Gongfu"
+      ],
+      en: [
+        "Bailin Gongfu",
+        "A black tea from Fuding, the home of white tea — golden-tipped leaves that brew up roasted sweet potato, caramel and honey.",
+        "95%",
+        "3 g to 200 ml",
+        "2–3 infusions",
+        "90 °C for 3 minutes, then 4 and 5 minutes.",
+        "Bailin town in Fuding, Fujian, China — the foothills of Mt. Taimu near the East China Sea, a region famed for white tea.",
+        "Withering → rolling → full oxidation → drying. Made from buds and young leaves of the Fuding Da Bai cultivar, so golden tips run through the dark leaf.",
+        "First made by Bailin tea merchants in the 1850s, it stands with Tanyang and Zhenghe as one of the three great Fujian (Minhong) gongfu black teas. It began on small-leaf plants and moved to Fuding Da Bai in the early 20th century, and in the late 1800s it was exported through Fuzhou. The same Fuding Da Bai buds also make white teas such as Silver Needle — a black tea born in white-tea country.",
+        "A clear tangerine-red liquor with a golden ring at the rim. Roasted sweet potato at the centre, layered with caramel, honey and dried-apricot sweetness; silky and smooth with little astringency.",
+        "Caramel pudding, honey cake, roasted sweet potato and dried apricots. Its own sweetness leads, so gentle desserts suit it better than strongly flavoured food.",
+        "90 °C for 3 minutes. With so many buds, boiling water pulls astringency out before the sweetness — mind the temperature.",
+        "Seal airtight in a cool, dry place. The bud aroma fades fast; best within 3–6 months of opening.",
+        "bailin gongfu fuding fujian min hong golden tips sweet potato"
+      ],
+      "zh-CN": [
+        "白琳工夫",
+        "来自白茶之乡福鼎的红茶——金毫点缀的茶叶，透着烤红薯、焦糖与蜂蜜的甜香。",
+        "95%",
+        "200毫升配3克",
+        "2~3泡",
+        "90度3分钟，第二泡4分钟，第三泡5分钟。",
+        "中国福建省福鼎市白琳镇。白茶名山太姥山山麓，靠近东海的闽东北山区。",
+        "萎凋 → 揉捻 → 发酵 → 干燥。用福鼎大白茶品种的芽与嫩叶全发酵制成，金色芽毫（金毫）杂在黑叶之间。",
+        "1850年代由白琳茶商创制，与坦洋工夫、政和工夫并称“闽红三大工夫”。最初用小叶种制作，20世纪初改用福鼎大白；19世纪后半叶曾经福州出口海外。同一批福鼎大白芽既能做白毫银针等白茶，也能做这款红茶——是白茶之乡里诞生的红茶。",
+        "清澈的橘红色茶汤，杯沿带一圈金边。以烤红薯香为核心，叠着焦糖、蜂蜜与杏干般的果甜，涩感低，如丝绸般顺滑。",
+        "焦糖布丁、蜂蜜蛋糕、烤红薯和杏干相配。茶本身的甜是主角，清淡的甜点比浓重口味的食物更合。",
+        "90度泡3分钟。芽多，沸水会先逼出涩味再出甜味，注意水温。",
+        "密封放在阴凉干燥处。芽香易散，开封后最好3~6个月内喝完。",
+        "白琳工夫 福鼎 福建 闽红 金毫 烤红薯"
+      ],
+      "zh-TW": [
+        "白琳工夫",
+        "來自白茶之鄉福鼎的紅茶——金毫點綴的茶葉，透著烤紅薯、焦糖與蜂蜜的甜香。",
+        "95%",
+        "200毫升配3克",
+        "2~3泡",
+        "90度3分鐘，第二泡4分鐘，第三泡5分鐘。",
+        "中國福建省福鼎市白琳鎮。白茶名山太姥山山麓，靠近東海的閩東北山區。",
+        "萎凋 → 揉捻 → 發酵 → 乾燥。用福鼎大白茶品種的芽與嫩葉全發酵製成，金色芽毫（金毫）雜在黑葉之間。",
+        "1850年代由白琳茶商創製，與坦洋工夫、政和工夫並稱「閩紅三大工夫」。最初用小葉種製作，20世紀初改用福鼎大白；19世紀後半葉曾經福州出口海外。同一批福鼎大白芽既能做白毫銀針等白茶，也能做這款紅茶——是白茶之鄉裡誕生的紅茶。",
+        "清澈的橘紅色茶湯，杯沿帶一圈金邊。以烤紅薯香為核心，疊著焦糖、蜂蜜與杏乾般的果甜，澀感低，如絲綢般順滑。",
+        "焦糖布丁、蜂蜜蛋糕、烤紅薯和杏乾相配。茶本身的甜是主角，清淡的甜點比濃重口味的食物更合。",
+        "90度泡3分鐘。芽多，沸水會先逼出澀味再出甜味，注意水溫。",
+        "密封放在陰涼乾燥處。芽香易散，開封後最好3~6個月內喝完。",
+        "白琳工夫 福鼎 福建 閩紅 金毫 烤紅薯"
+      ]
+    },
+    {
       id: "green-bitan",
       group: "green",
       alias: ["벽담표설", "벽담표설 자스민", "碧潭飘雪", "碧潭飄雪"],
@@ -7890,6 +7970,7 @@ window.TEAFaiData = (function () {
     "oolong-cuiyu": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     "black-jinmaohou": "t-morning t-afternoon a-malt a-fruit b-full k-sweet r-clean s-hot w-quick p-dessert c-high m-cozy",
     "black-new-vithanakande": "t-morning t-afternoon a-malt a-fruit b-full k-sweet s-hot s-milk w-quick p-dessert c-high m-cozy",
+    "black-bailin": "t-morning t-afternoon a-malt a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-high m-cozy",
     "oolong-yulan": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     "green-bitan": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
     /* 녹차 */
@@ -8004,6 +8085,7 @@ window.TEAFaiData = (function () {
     "oolong-cuiyu": ["mid", 25, 45],
     "black-jinmaohou": ["high", 40, 70],
     "black-new-vithanakande": ["high", 40, 70],
+    "black-bailin": ["high", 40, 70],
     "oolong-yulan": ["mid", 25, 45],
     "green-bitan": ["mid", 30, 50],
     "black-kangra": ["high", 40, 70],
@@ -25947,6 +26029,14 @@ window.TEAFaiData = (function () {
       "lu": "https://creativecommons.org/licenses/by/3.0",
       "pg": "https://commons.wikimedia.org/wiki/File:Ceylon_tea_Leafs.JPG"
     },
+  "black-bailin": {
+    "f": "black-bailin.jpg",
+    "m": "exact",
+    "cr": "valleyoftea.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.valleyoftea.com/"
+  },
   "oolong-yulan": {
     "f": "oolong-yulan.jpg",
     "m": "family",
@@ -27949,6 +28039,15 @@ window.TEAFaiData = (function () {
     "yue": "斯里蘭卡",
     "ja": "スリランカ",
     "code": "lk"
+  },
+  "black-bailin": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
   },
   "oolong-yulan": {
     "ko": "대만",
