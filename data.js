@@ -40,6 +40,7 @@ window.TEAFaiData = (function () {
     oolong: "狙ったところで正確に止める半発酵の芸術。",
     black: "完全発酵。赤い水色とミルクに負けない力はここから生まれる。",
     dark: "時間が保存期間ではなく材料になるお茶。",
+    blend: "産地の異なる葉を混ぜたり香りを付けたりして、一つの完成した味に仕上げるお茶。",
     everyday: "穀物・根・実を炒るか乾かして淹れる一杯と、花や葉をそのまま淹れるハーブティー。カフェインなしで一日のそばに。",
   };
 
@@ -50,6 +51,7 @@ window.TEAFaiData = (function () {
     oolong: "烏龍茶",
     black: "紅茶",
     dark: "黒茶・プーアル茶",
+    blend: "ブレンド茶",
     everyday: "代用茶・ハーブティー",
   };
 
@@ -685,6 +687,81 @@ window.TEAFaiData = (function () {
       }
     },
     {
+      id: "blend",
+      kind: "group",
+      hanja: "配",
+      sub: "Blended Tea",
+      accent: "#75548C",
+      accentSoft: "#EFE7F4",
+      temp: 95,
+      tempRange: "90~100℃",
+      leaf: "2~3g",
+      water: "200ml",
+      steeps: [180, 240],
+      maxSteep: 2,
+      oxidationValue: 85,
+      ko: {
+          name: "블렌딩차",
+          oneLine: "여러 산지의 잎을 섞거나 향을 입혀, 하나의 완성된 맛으로 만드는 차.",
+          oxidation: "베이스 차에 따라 다름",
+          ratioNote: "200ml에 2~3g — 티백 하나 분량",
+          rounds: "1~2회",
+          steepBasis: "베이스를 기준으로 합니다. 홍차 베이스는 95도에서 3분, 녹차 베이스는 80도에서 2분.",
+          process: "산지와 등급이 다른 잎을 비율로 섞는 블렌딩, 꽃·과일·향료를 입히는 가향, 두 방식을 함께 쓰기도 합니다. 얼그레이와 브렉퍼스트 블렌드가 대표적입니다.",
+          varieties: ["얼그레이", "잉글리쉬 브렉퍼스트", "홍콩 블렌딩"],
+          flavor: "베이스가 되는 차의 골격 위에 베르가못·꽃·과일 같은 향이 겹쳐집니다. 단일 산지 차보다 맛의 균형과 일정함을 겨냥합니다.",
+          pairing: "밀크티와 디저트 전반에 넓게 어울립니다. 향이 강한 블렌드는 음식 없이 차만으로도 완성도가 높습니다.",
+          brewTip: "티백은 물에 오래 담가 두지 말고, 시간이 되면 바로 건져야 향이 탁해지지 않습니다.",
+          keep: "향이 생명이라 개봉 후에는 밀폐해 어둡고 냄새 없는 곳에 두고, 가향 블렌드는 3~6개월 안에 마시는 것이 좋습니다.",
+          keywords: "블렌딩 블렌드 얼그레이 브렉퍼스트 가향 홍차 밀크티 베이스"
+      },
+      en: {
+          name: "Blended tea",
+          oneLine: "Leaves from different gardens mixed — or scented — to build one finished flavour.",
+          oxidation: "Varies by base",
+          ratioNote: "2–3 g to 200 ml — about one tea bag",
+          rounds: "1–2 infusions",
+          steepBasis: "Start from the base tea: 95 °C for 3 minutes on a black-tea base, 80 °C for 2 minutes on a green-tea base.",
+          process: "Blending mixes leaves of different origins and grades by ratio; scenting layers flowers, fruit or flavourings on top; many teas use both. Earl Grey and breakfast blends are the classics.",
+          varieties: ["Earl Grey", "English Breakfast", "Hong Kong blend"],
+          flavor: "The base tea gives the frame; bergamot, flowers or fruit are layered over it. Blends aim for balance and consistency rather than a single garden's character.",
+          pairing: "Works broadly with milk tea and desserts. Strongly scented blends stand complete on their own, without food.",
+          brewTip: "Don't leave the bag sitting in the water — lift it out on time or the aroma turns dull.",
+          keep: "Aroma is the point: seal it airtight in a dark, odour-free place, and drink scented blends within 3–6 months of opening.",
+          keywords: "blend blended earl grey breakfast scented flavoured milk tea base"
+      },
+      "zh-CN": {
+          name: "拼配茶",
+          oneLine: "把不同产地的叶片拼配，或加以熏香，做成一种完整风味的茶。",
+          oxidation: "视基底而定",
+          ratioNote: "200毫升配2~3克——约一个茶包",
+          rounds: "1~2泡",
+          steepBasis: "以基底为准：红茶基底95度3分钟，绿茶基底80度2分钟。",
+          process: "拼配是把不同产地、等级的叶片按比例混合；熏香则在叶片上叠加花、果或香料；两者也常并用。伯爵茶与早餐拼配是代表。",
+          varieties: ["伯爵茶", "英式早餐茶", "香港拼配"],
+          flavor: "基底茶撑起骨架，佛手柑、花香或果香叠在上面。拼配追求的是均衡与稳定，而不是单一产地的个性。",
+          pairing: "与奶茶和各类甜点广泛相配。香气强的拼配茶单喝也完整。",
+          brewTip: "茶包不要久泡，时间到就取出，香气才不会变浊。",
+          keep: "香气是关键：开封后密封放在阴暗无异味处，加香拼配茶最好在3~6个月内喝完。",
+          keywords: "拼配 伯爵 早餐茶 加香 奶茶 基底"
+      },
+      "zh-TW": {
+          name: "拼配茶",
+          oneLine: "把不同產地的葉片拼配，或加以薰香，做成一種完整風味的茶。",
+          oxidation: "視基底而定",
+          ratioNote: "200毫升配2~3克——約一個茶包",
+          rounds: "1~2泡",
+          steepBasis: "以基底為準：紅茶基底95度3分鐘，綠茶基底80度2分鐘。",
+          process: "拼配是把不同產地、等級的葉片按比例混合；薰香則在葉片上疊加花、果或香料；兩者也常並用。伯爵茶與早餐拼配是代表。",
+          varieties: ["伯爵茶", "英式早餐茶", "香港拼配"],
+          flavor: "基底茶撐起骨架，佛手柑、花香或果香疊在上面。拼配追求的是均衡與穩定，而不是單一產地的個性。",
+          pairing: "與奶茶和各類甜點廣泛相配。香氣強的拼配茶單喝也完整。",
+          brewTip: "茶包不要久泡，時間到就取出，香氣才不會變濁。",
+          keep: "香氣是關鍵：開封後密封放在陰暗無異味處，加香拼配茶最好在3~6個月內喝完。",
+          keywords: "拼配 伯爵 早餐茶 加香 奶茶 基底"
+      }
+    },
+    {
       id: "everyday",
       kind: "group",
       hanja: "代",
@@ -830,7 +907,7 @@ window.TEAFaiData = (function () {
       maxSteep: 3,
       oxidationValue: 0,
       ko: {
-        name: "용정",
+        name: "서호용정",
         oneLine: "건륭제가 아낀 중국 명차의 으뜸 — 솥에 덖은 납작한 잎에서 볶은 콩·밤의 고소함과 맑은 단맛이 피어납니다.",
         oxidation: "0%",
         ratioNote: "150ml에 3g, 유리잔이면 물을 먼저",
@@ -2911,9 +2988,9 @@ window.TEAFaiData = (function () {
       h: "袍",
       hz: "武夷大紅袍",
       hs: "武夷大红袍",
-      rom: "Da Hong Pao (Wuyi)",
+      rom: "Da Hong Pao",
       sub: "Da Hong Pao (Wuyi)",
-      alias: ["무이 대홍포", "대홍포", "무이 암차"],
+      alias: ["무이 대홍포", "대홍포", "무이 암차", "대홍포 (무이)"],
       t: 98,
       tr: "95~100℃",
       l: "7g",
@@ -2921,7 +2998,7 @@ window.TEAFaiData = (function () {
       s: [30, 20, 25],
       ox: 55,
       ko: [
-        "대홍포 (무이)",
+        "대홍포",
         "붉은 도포 전설과 절벽 모수를 품은 무이 암차 — 숯불에 구운 잎에서 코코아와 젖은 바위 향, 긴 여운이 남습니다.",
         "55%",
         "개완 110ml에 7g",
@@ -4659,15 +4736,15 @@ window.TEAFaiData = (function () {
       h: "蘭",
       hz: "伊拉姆",
       hs: "伊拉姆",
-      rom: "Ilam (Nepal)",
-      sub: "Ilam (Nepal)",
-      alias: ["네팔 일람"],
+      rom: "Ilam",
+      sub: "Ilam",
+      alias: ["네팔 일람", "일람 (네팔)"],
       t: 95,
       l: "3g",
       s: [180, 210, 240],
       ox: 90,
       ko: [
-        "일람 (네팔)",
+        "일람",
         "다즐링 바로 옆 네팔 일람의 고산 홍차 — 소농의 손길로 만든 잎에서 꽃·청포도와 옅은 머스캣이 가볍게 피어납니다.",
         "90%",
         "200ml에 3g",
@@ -4729,15 +4806,15 @@ window.TEAFaiData = (function () {
       h: "赤",
       hz: "肯尼亞",
       hs: "肯尼亚",
-      rom: "CTC (Kenya)",
-      sub: "CTC (Kenya)",
-      alias: ["케냐 CTC"],
+      rom: "Kenya CTC",
+      sub: "Kenya CTC",
+      alias: ["케냐 CTC", "CTC (케냐)"],
       t: 98,
       l: "4g",
       s: [180, 240, 240],
       ox: 95,
       ko: [
-        "CTC (케냐)",
+        "케냐 CTC",
         "세계 3대 홍차 수출국 케냐의 적도 고지 CTC — 부순 잎이 진한 붉은 수색과 강한 몰트, 우유도 견디는 힘을 냅니다.",
         "95%",
         "200ml에 4g",
@@ -10898,7 +10975,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "고산 우롱 (이산)",
+      "name": "고산 우롱 (리산)",
       "oneLine": "밤낮 온도차가 큰 해발 2,000m 과수원 사이의 고산차 — 잘 익은 과일·꽃 향과 부드러운 단맛이 우러납니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
@@ -11819,7 +11896,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "우롱 (도이매살롱)",
+      "name": "도이매살롱 우롱",
       "oneLine": "대만의 제법과 묘목이 건너가 자리 잡은 태국 북부의 우롱 — 가벼운 꽃 향과 단맛이 대만 고산차보다 부드럽게 번집니다.",
       "oxidation": "약 25%",
       "ratioNote": "150ml에 6g",
@@ -11835,7 +11912,7 @@ window.TEAFaiData = (function () {
       "keywords": "도이매살롱 태국 우롱 치앙라이"
     },
     "en": {
-      "name": "Oolong (Doi Mae Salong)",
+      "name": "Doi Mae Salong Oolong",
       "oneLine": "Northern Thailand's oolong, rooted in Taiwanese methods and seedlings — light flowers and sweetness, softer than Taiwan's high-mountain cups.",
       "oxidation": "about 25%",
       "ratioNote": "6 g to 150 ml",
@@ -11935,7 +12012,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "우롱 (목쩌우)",
+      "name": "목차우 우롱",
       "oneLine": "프랑스가 차를 들여온 베트남 목쩌우 고원의 우롱 — 풀 향과 가벼운 꽃 향, 깨끗한 단맛이 대만 우롱보다 산뜻합니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 6g",
@@ -11951,7 +12028,7 @@ window.TEAFaiData = (function () {
       "keywords": "목쩌우 베트남 우롱 선라 고원"
     },
     "en": {
-      "name": "Oolong (Moc Chau)",
+      "name": "Moc Chau Oolong",
       "oneLine": "Oolong from Vietnam's Moc Chau plateau, where the French first planted tea — grass, light flowers and clean sweetness, fresher than Taiwan's.",
       "oxidation": "about 30%",
       "ratioNote": "6 g to 150 ml",
@@ -12166,7 +12243,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "영덕홍차 (광둥)",
+      "name": "잉더",
       "oneLine": "광둥 대엽종의 힘을 담은 영덕의 홍차 — 몰트와 꿀, 붉은 과일 향이 진한 수색에 우유를 넣어도 또렷이 남습니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g, 밀크티는 150ml에 5g",
@@ -12182,7 +12259,7 @@ window.TEAFaiData = (function () {
       "keywords": "영덕홍차 잉더 홍차 광둥 대엽종 밀크티"
     },
     "en": {
-      "name": "Black Tea (Yingde)",
+      "name": "Yingde",
       "oneLine": "Yingde black tea built on Guangdong large-leaf strength — malt, honey and red fruit in a dark liquor that stays vivid with milk.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml; 5 g to 150 ml for milk tea",
@@ -12395,7 +12472,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "홍차 (캐머런 하이랜드)",
+      "name": "캐머런 하이랜드 (테 히탐)",
       "oneLine": "1929년부터 이어진 말레이시아 고원 차밭의 홍차 — 몰트와 구운 향이 진한 수색으로 우러나 우유와 잘 어울립니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g",
@@ -12411,7 +12488,7 @@ window.TEAFaiData = (function () {
       "keywords": "캐머런 하이랜드 말레이시아 홍차 고원"
     },
     "en": {
-      "name": "Black Tea (Cameron Highlands)",
+      "name": "Cameron Highlands (Teh Hitam)",
       "oneLine": "Black tea from Malaysia's Cameron Highlands, where one estate has grown tea since 1929 — malt and toast in a dark liquor made for milk.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml",
@@ -12623,7 +12700,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "홍차 (두아르)",
+      "name": "두아르",
       "oneLine": "다즐링과 아쌈 사이 평원에서 자란 진한 홍차 — 몰트와 구운 향, 적당한 떫음이 우유를 넣은 아침 잔에 잘 맞습니다.",
       "oxidation": "약 92%",
       "ratioNote": "200ml에 3g",
@@ -12639,7 +12716,7 @@ window.TEAFaiData = (function () {
       "keywords": "두아르 인도 서벵골 홍차 아침"
     },
     "en": {
-      "name": "Black Tea (Dooars)",
+      "name": "Dooars",
       "oneLine": "The strong plain-grown tea between Darjeeling and Assam — malt and toast with a fair grip, made for a milky breakfast cup.",
       "oxidation": "about 92%",
       "ratioNote": "3 g to 200 ml",
@@ -18415,7 +18492,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "제주화산암차",
+      "name": "화산암차 (제주)",
       "oneLine": "현무암 화산토와 해풍이 기른 제주 잎의 반발효 우롱 — 맑은 꽃향과 풀 향에 미네랄감과 깔끔한 단맛이 어우러집니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 5g",
@@ -18431,7 +18508,7 @@ window.TEAFaiData = (function () {
       "keywords": "제주화산암차 제주 우롱 한국 화산토 미네랄"
     },
     "en": {
-      "name": "Jeju Volcanic Rock Tea",
+      "name": "Volcanic Rock Tea (Jeju)",
       "oneLine": "A half-oxidised oolong from Jeju leaf raised on basalt soil, sea wind and wide day–night swings — clean flowers and grass with a mineral edge and neat sweetness.",
       "oxidation": "About 30%",
       "ratioNote": "5 g to 150 ml",
