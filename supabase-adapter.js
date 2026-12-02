@@ -275,6 +275,11 @@ window.TeaFaiSupabase = (function () {
     return uploadToBucket(file, dataUrl, "shop-photos");
   }
 
+  /* ---------- 제품 사진 업로드 (Storage: business-certs 버킷, product-photos 폴더) ---------- */
+  function uploadProductPhoto(file, dataUrl) {
+    return uploadToBucket(file, dataUrl, "product-photos");
+  }
+
   /* ---------- 새 티백 등록 (스마트렌즈) ---------- */
   /* community_posts 는 post_type 이 review|bag|question 만 허용합니다.
      새 티백은 post_type=bag 으로, 본문 첫 줄에 표식을 남겨 구분합니다. */
@@ -331,6 +336,24 @@ window.TeaFaiSupabase = (function () {
     if (e.weight) lines.push("용량: " + e.weight);
     if (e.origin) lines.push("산지: " + e.origin);
     if (e.note) lines.push("소개: " + e.note);
+    var tea = e.tea || {};
+    if (tea.group) lines.push("차 종류: " + tea.group);
+    if (tea.country) lines.push("원산지 국가: " + tea.country);
+    if (tea.sub) lines.push("영어 이름: " + tea.sub);
+    if (tea.oneLine) lines.push("한 줄 설명: " + tea.oneLine);
+    if (tea.oxidation) lines.push("산화도: " + tea.oxidation);
+    if (tea.temp) lines.push("우림 온도: " + tea.temp);
+    if (tea.leaf || tea.water) lines.push("찻잎·물: " + [tea.leaf, tea.water].filter(Boolean).join(" / "));
+    if (tea.steep) lines.push("첫 우림: " + tea.steep);
+    if (tea.rounds) lines.push("우림 횟수: " + tea.rounds);
+    if (tea.cafLevel || tea.cafRange) lines.push("카페인: " + [tea.cafLevel, tea.cafRange].filter(Boolean).join(" "));
+    if (tea.process) lines.push("제다 핵심: " + tea.process);
+    if (tea.story) lines.push("이름과 유래: " + tea.story);
+    if (tea.flavor) lines.push("향미 노트: " + tea.flavor);
+    if (tea.pairing) lines.push("음식 페어링: " + tea.pairing);
+    if (tea.keep) lines.push("보관·구매: " + tea.keep);
+    if (tea.brewTip) lines.push("우리기 포인트: " + tea.brewTip);
+    if (e.photo) lines.push("사진: " + e.photo);
     var row = {
       client_id: String(e.id || "bz" + Date.now()),
       post_type: "bag",
@@ -338,7 +361,7 @@ window.TeaFaiSupabase = (function () {
       teabag_id: null,
       tea_name: String(e.name || "").slice(0, 120),
       nickname: String(e.owner || "제조사 등록").slice(0, 20),
-      body: lines.join("\n").slice(0, 1000),
+      body: lines.join("\n").slice(0, 6000),
       lang: e.lang === "yue" ? "zh-TW" : e.lang || "ko",
       status: "published"
     };
@@ -363,6 +386,7 @@ window.TeaFaiSupabase = (function () {
     submitTeaBag: submitTeaBag,
     submitShopUpload: submitShopUpload,
     submitMakerProduct: submitMakerProduct,
+    uploadProductPhoto: uploadProductPhoto,
     postRow: postRow,
     applicationRow: applicationRow
   };

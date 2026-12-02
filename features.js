@@ -968,6 +968,16 @@
         "</p>";
       return;
     }
+    var groupOpts = "";
+    try {
+      (D.use(lang()).groups || []).forEach(function (g) {
+        groupOpts += '<option value="' + g.id + '">' + esc(g.name) + "</option>";
+      });
+    } catch (e) {}
+    var cafOpts = '<option value=""></option>';
+    ["none", "low", "mid", "high"].forEach(function (lv) {
+      cafOpts += '<option value="' + lv + '">' + esc(t("caf." + lv)) + "</option>";
+    });
     mount.innerHTML =
       (shop
         ? '<div class="section-head"><h2>' +
@@ -1028,6 +1038,86 @@
           esc(t("upload.kindOther")) +
           "</option></select></div>" +
           "</div>" +
+          '<div id="bizLeafFields">' +
+          '<div class="section-head"><h3>' +
+          esc(t("upload.leafSection")) +
+          '</h3></div><p class="member-note" style="margin-top:-6px">' +
+          esc(t("upload.leafSectionBody")) +
+          "</p>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizGroup">' +
+          esc(t("upload.fGroup")) +
+          '</label><select id="bizGroup">' +
+          groupOpts +
+          "</select></div>" +
+          '<div class="field"><label for="bizCountry">' +
+          esc(t("upload.fCountry")) +
+          '</label><input id="bizCountry" type="text" maxlength="60" /></div>' +
+          "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizSub">' +
+          esc(t("upload.fSub")) +
+          '</label><input id="bizSub" type="text" maxlength="80" /></div>' +
+          '<div class="field"><label for="bizOneLine">' +
+          esc(t("upload.fOneLine")) +
+          '</label><input id="bizOneLine" type="text" maxlength="160" /></div>' +
+          "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizOx">' +
+          esc(t("upload.fOxidation")) +
+          '</label><input id="bizOx" type="text" maxlength="30" /></div>' +
+          '<div class="field"><label for="bizTemp">' +
+          esc(t("upload.fTemp")) +
+          '</label><input id="bizTemp" type="text" maxlength="30" /></div>' +
+          "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizLeafAmt">' +
+          esc(t("upload.fLeaf")) +
+          '</label><input id="bizLeafAmt" type="text" maxlength="30" /></div>' +
+          '<div class="field"><label for="bizWater">' +
+          esc(t("upload.fWater")) +
+          '</label><input id="bizWater" type="text" maxlength="30" /></div>' +
+          "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizSteep">' +
+          esc(t("upload.fSteep")) +
+          '</label><input id="bizSteep" type="text" maxlength="30" /></div>' +
+          '<div class="field"><label for="bizRounds">' +
+          esc(t("upload.fRounds")) +
+          '</label><input id="bizRounds" type="text" maxlength="30" /></div>' +
+          "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizCafLevel">' +
+          esc(t("upload.fCafLevel")) +
+          '</label><select id="bizCafLevel">' +
+          cafOpts +
+          "</select></div>" +
+          '<div class="field"><label for="bizCafRange">' +
+          esc(t("upload.fCafRange")) +
+          '</label><input id="bizCafRange" type="text" maxlength="30" /></div>' +
+          "</div>" +
+          '<div class="field"><label for="bizProcess">' +
+          esc(t("detail.process")) +
+          '</label><textarea id="bizProcess" maxlength="400"></textarea></div>' +
+          '<div class="field"><label for="bizStory">' +
+          esc(t("detail.story")) +
+          '</label><textarea id="bizStory" maxlength="400"></textarea></div>' +
+          '<div class="field"><label for="bizFlavor">' +
+          esc(t("detail.flavor")) +
+          '</label><textarea id="bizFlavor" maxlength="300"></textarea></div>' +
+          '<div class="field"><label for="bizPairing">' +
+          esc(t("detail.pairing")) +
+          '</label><textarea id="bizPairing" maxlength="300"></textarea></div>' +
+          '<div class="field"><label for="bizKeep">' +
+          esc(t("detail.keep")) +
+          '</label><textarea id="bizKeep" maxlength="300"></textarea></div>' +
+          '<div class="field"><label for="bizBrew">' +
+          esc(t("detail.brew")) +
+          '</label><textarea id="bizBrew" maxlength="300"></textarea></div>' +
+          '<div class="field"><label for="bizPhoto">' +
+          esc(t("upload.fPhoto")) +
+          '</label><input id="bizPhoto" type="file" accept="image/*" /><div class="cert-preview" id="bizPhotoPreview" hidden></div></div>' +
+          "</div>" +
           '<div class="form-grid">' +
           '<div class="field"><label for="bizWeight">' +
           esc(t("upload.prodWeight")) +
@@ -1050,6 +1140,37 @@
     if (shopPhotosInput) shopPhotosInput.addEventListener("change", onShopPhotosChange);
     var prodForm = $("#bizForm");
     if (prodForm) prodForm.addEventListener("submit", submitProduct);
+    var kindSel = $("#bizKind");
+    if (kindSel) kindSel.addEventListener("change", toggleLeafFields);
+    var prodPhoto = $("#bizPhoto");
+    if (prodPhoto) prodPhoto.addEventListener("change", onBizPhotoChange);
+    toggleLeafFields();
+  }
+
+  var productPhotoItem = null;
+  function toggleLeafFields() {
+    var wrap = $("#bizLeafFields");
+    if (!wrap) return;
+    var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
+    wrap.hidden = kind !== "leaf";
+  }
+  function onBizPhotoChange() {
+    var input = $("#bizPhoto");
+    productPhotoItem = null;
+    var prev = $("#bizPhotoPreview");
+    if (prev) {
+      prev.innerHTML = "";
+      prev.hidden = true;
+    }
+    if (!input || !input.files || !input.files[0]) return;
+    readShopPhoto(input.files[0], function (item) {
+      if (!item) return;
+      productPhotoItem = item;
+      if (prev && item.dataUrl) {
+        prev.innerHTML = '<img src="' + item.dataUrl + '" alt="" />';
+        prev.hidden = false;
+      }
+    });
   }
 
   /* 매장 사진: 등급별 최대 장수(다실 1장·다원 3장), 올리기 전에 1200px JPEG로 줄여 둡니다 */
@@ -1196,29 +1317,90 @@
       if (nameEl) nameEl.focus();
       return;
     }
+    var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
     var entry = {
       id: "pz" + Date.now().toString(36),
       name: name.slice(0, 80),
-      kind: $("#bizKind") ? $("#bizKind").value : "leaf",
+      kind: kind,
       weight: $("#bizWeight") ? $("#bizWeight").value.trim().slice(0, 30) : "",
       origin: $("#bizOrigin") ? $("#bizOrigin").value.trim().slice(0, 80) : "",
       note: $("#bizNote") ? $("#bizNote").value.trim().slice(0, 300) : "",
       createdAt: Date.now(),
       lang: lang()
     };
-    var list = storeGet("teafai.maker_products.v1", []);
-    if (!Array.isArray(list)) list = [];
-    list.push(entry);
-    storeSet("teafai.maker_products.v1", list);
-
-    if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
-      window.TeaFaiSupabase.submitMakerProduct(entry).then(function (res) {
-        toast(res && res.ok ? t("upload.prodOk") : t("upload.prodFail"));
-      });
-    } else {
-      toast(t("upload.prodOk"));
+    if (kind === "leaf") {
+      var gv = function (sel, max) {
+        var el = $(sel);
+        return el ? el.value.trim().slice(0, max) : "";
+      };
+      entry.tea = {
+        group: gv("#bizGroup", 30),
+        country: gv("#bizCountry", 60),
+        sub: gv("#bizSub", 80),
+        oneLine: gv("#bizOneLine", 160),
+        oxidation: gv("#bizOx", 30),
+        temp: gv("#bizTemp", 30),
+        leaf: gv("#bizLeafAmt", 30),
+        water: gv("#bizWater", 30),
+        steep: gv("#bizSteep", 30),
+        rounds: gv("#bizRounds", 30),
+        cafLevel: gv("#bizCafLevel", 10),
+        cafRange: gv("#bizCafRange", 30),
+        process: gv("#bizProcess", 400),
+        story: gv("#bizStory", 400),
+        flavor: gv("#bizFlavor", 300),
+        pairing: gv("#bizPairing", 300),
+        keep: gv("#bizKeep", 300),
+        brewTip: gv("#bizBrew", 300)
+      };
     }
-    e.target.reset();
+    var form = e.target;
+    var btn = form.querySelector('button[type="submit"]');
+    var finish = function () {
+      var list = storeGet("teafai.maker_products.v1", []);
+      if (!Array.isArray(list)) list = [];
+      list.push(entry);
+      storeSet("teafai.maker_products.v1", list);
+
+      if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
+        window.TeaFaiSupabase.submitMakerProduct(entry).then(function (res) {
+          toast(res && res.ok ? t("upload.prodOk") : t("upload.prodFail"));
+        });
+      } else {
+        toast(t("upload.prodOk"));
+      }
+      productPhotoItem = null;
+      form.reset();
+      var prev = $("#bizPhotoPreview");
+      if (prev) {
+        prev.innerHTML = "";
+        prev.hidden = true;
+      }
+      toggleLeafFields();
+      if (btn) btn.disabled = false;
+    };
+    /* 잎차 사진이 있으면 먼저 Storage에 올리고 경로를 신청에 남깁니다(실패해도 신청은 진행) */
+    if (
+      kind === "leaf" &&
+      productPhotoItem &&
+      window.TeaFaiSupabase &&
+      window.TeaFaiSupabase.uploadProductPhoto &&
+      window.TeaFaiSupabase.isConfigured &&
+      window.TeaFaiSupabase.isConfigured()
+    ) {
+      if (btn) btn.disabled = true;
+      window.TeaFaiSupabase.uploadProductPhoto(productPhotoItem.file, productPhotoItem.dataUrl).then(
+        function (up) {
+          if (up && up.ok) entry.photo = up.path;
+          finish();
+        },
+        function () {
+          finish();
+        }
+      );
+    } else {
+      finish();
+    }
   }
 
   /* ---------------- 파트너 지도 (Leaflet + OpenStreetMap) ----------------
