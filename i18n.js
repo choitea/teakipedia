@@ -6423,6 +6423,14 @@ window.TEAFaiI18N = (function () {
     "upload.shopPhotosHint": "舖頭相最多可以上傳3張",
     "upload.shopPhotosMax": "相最多揀3張"
   };
+  var YUE14 = {
+    "member.personalF3": "入駐夥伴地圖、資訊、菜單同產品搜尋",
+    "member.teahouseF3": "上載自己舖頭地圖、資訊同菜單（代表相 1 張）",
+    "member.makerF2": "將茶葉同茶包上架到茶百科，產品上架到商店",
+    "member.makerF3": "自己舖頭代表相最多 3 張",
+    "upload.shopPhotosHintOne": "舖頭相最多可以上載 1 張",
+    "upload.shopPhotosMaxOne": "只可以揀 1 張相"
+  };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
     "a11y.filter": "تصفية حسب نوع الشاي",
@@ -11378,7 +11386,25 @@ window.TEAFaiI18N = (function () {
     "ru": {"upload.shopPhotos": "Фото магазина", "upload.shopPhotosHint": "Добавьте до 3 фотографий вашего магазина", "upload.shopPhotosMax": "Можно выбрать не более 3 фотографий"}
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40];
+  /* ── 2026-12-02 V41: 회원 권한 표기 현행화 (다우 제품 검색·다실 대표사진 1장·다원 3장) ── */
+  var V41 = {
+    "ko": {"member.personalF3": "입점 파트너 지도, 정보, 메뉴, 제품 검색", "member.teahouseF3": "내 사업장 지도·정보·메뉴 업로드 (대표사진 1장)", "member.makerF2": "차 백과 잎차·티백, 스토어 제품 업로드", "member.makerF3": "내 매장 대표사진 3장까지 등록", "upload.shopPhotosHintOne": "매장 사진은 1장까지 올릴 수 있어요", "upload.shopPhotosMaxOne": "사진은 1장만 선택할 수 있어요"},
+    "en": {"member.personalF3": "Partner maps, info, menus and product search", "member.teahouseF3": "Upload your shop's map listing, info and menu (1 profile photo)", "member.makerF2": "Add leaf teas & tea bags to the encyclopedia, products to the store", "member.makerF3": "Up to 3 profile photos for your shop", "upload.shopPhotosHintOne": "You can add 1 shop photo", "upload.shopPhotosMaxOne": "Only 1 photo can be selected"},
+    "zh-CN": {"member.personalF3": "入驻伙伴地图、信息、菜单和产品搜索", "member.teahouseF3": "上传本店地图、信息和菜单（1张主图）", "member.makerF2": "把散茶、茶包上架到茶百科，产品上架到商店", "member.makerF3": "本店主图最多3张", "upload.shopPhotosHintOne": "店铺照片最多可上传1张", "upload.shopPhotosMaxOne": "只能选择1张照片"},
+    "zh-TW": {"member.personalF3": "入駐夥伴地圖、資訊、菜單和產品搜尋", "member.teahouseF3": "上傳本店地圖、資訊和菜單（1張主圖）", "member.makerF2": "把散茶、茶包上架到茶百科，產品上架到商店", "member.makerF3": "本店主圖最多3張", "upload.shopPhotosHintOne": "店鋪照片最多可上傳1張", "upload.shopPhotosMaxOne": "只能選擇1張照片"},
+    "ja": {"member.personalF3": "加盟パートナーの地図・情報・メニュー・製品検索", "member.teahouseF3": "自店の地図・情報・メニューをアップロード（代表写真1枚）", "member.makerF2": "茶百科に茶葉・ティーバッグ、ストアに製品を登録", "member.makerF3": "自店の代表写真は3枚まで", "upload.shopPhotosHintOne": "店舗の写真は1枚まで追加できます", "upload.shopPhotosMaxOne": "写真は1枚だけ選択できます"},
+    "hi": {"member.personalF3": "पार्टनर मानचित्र, जानकारी, मेनू और उत्पाद खोज", "member.teahouseF3": "अपनी दुकान का मानचित्र, जानकारी और मेनू अपलोड करें (1 मुख्य फ़ोटो)", "member.makerF2": "विश्वकोश में पत्ती चाय व टी बैग, स्टोर में उत्पाद जोड़ें", "member.makerF3": "अपनी दुकान की अधिकतम 3 मुख्य फ़ोटो", "upload.shopPhotosHintOne": "आप दुकान की 1 फ़ोटो जोड़ सकते हैं", "upload.shopPhotosMaxOne": "केवल 1 फ़ोटो चुनी जा सकती है"},
+    "th": {"member.personalF3": "ค้นหาแผนที่ ข้อมูล เมนู และสินค้าของพาร์ทเนอร์", "member.teahouseF3": "อัปโหลดแผนที่ ข้อมูล และเมนูร้านของคุณ (รูปหลัก 1 รูป)", "member.makerF2": "เพิ่มชาใบและถุงชาในสารานุกรม และสินค้าในร้านค้า", "member.makerF3": "รูปหลักของร้านได้สูงสุด 3 รูป", "upload.shopPhotosHintOne": "เพิ่มรูปร้านได้ 1 รูป", "upload.shopPhotosMaxOne": "เลือกได้เพียง 1 รูป"},
+    "vi": {"member.personalF3": "Tìm kiếm bản đồ, thông tin, thực đơn và sản phẩm của đối tác", "member.teahouseF3": "Tải lên bản đồ, thông tin và thực đơn quán của bạn (1 ảnh đại diện)", "member.makerF2": "Thêm trà lá và trà túi lọc vào bách khoa, sản phẩm vào cửa hàng", "member.makerF3": "Tối đa 3 ảnh đại diện cho quán của bạn", "upload.shopPhotosHintOne": "Bạn có thể thêm 1 ảnh quán", "upload.shopPhotosMaxOne": "Chỉ có thể chọn 1 ảnh"},
+    "ar": {"member.personalF3": "بحث في خرائط الشركاء ومعلوماتهم وقوائمهم ومنتجاتهم", "member.teahouseF3": "ارفع خريطة متجرك ومعلوماته وقائمته (صورة رئيسية واحدة)", "member.makerF2": "أضف الشاي السائب وأكياس الشاي إلى الموسوعة والمنتجات إلى المتجر", "member.makerF3": "حتى 3 صور رئيسية لمتجرك", "upload.shopPhotosHintOne": "يمكنك إضافة صورة واحدة للمتجر", "upload.shopPhotosMaxOne": "يمكن اختيار صورة واحدة فقط"},
+    "ind": {"member.personalF3": "Cari peta, info, menu, dan produk mitra", "member.teahouseF3": "Unggah peta, info, dan menu toko Anda (1 foto utama)", "member.makerF2": "Tambahkan teh daun & kantong teh ke ensiklopedia, produk ke toko", "member.makerF3": "Hingga 3 foto utama untuk toko Anda", "upload.shopPhotosHintOne": "Anda dapat menambahkan 1 foto toko", "upload.shopPhotosMaxOne": "Hanya 1 foto yang dapat dipilih"},
+    "tur": {"member.personalF3": "Partner haritaları, bilgileri, menüleri ve ürün arama", "member.teahouseF3": "Dükkanınızın haritasını, bilgilerini ve menüsünü yükleyin (1 kapak fotoğrafı)", "member.makerF2": "Ansiklopediye yaprak çay ve poşet çay, mağazaya ürün ekleyin", "member.makerF3": "Dükkanınız için en fazla 3 kapak fotoğrafı", "upload.shopPhotosHintOne": "1 dükkan fotoğrafı ekleyebilirsiniz", "upload.shopPhotosMaxOne": "Yalnızca 1 fotoğraf seçilebilir"},
+    "es": {"member.personalF3": "Busca mapas, información, menús y productos de socios", "member.teahouseF3": "Sube el mapa, la información y el menú de tu tienda (1 foto principal)", "member.makerF2": "Añade tés en hoja y bolsitas a la enciclopedia y productos a la tienda", "member.makerF3": "Hasta 3 fotos principales para tu tienda", "upload.shopPhotosHintOne": "Puedes añadir 1 foto de la tienda", "upload.shopPhotosMaxOne": "Solo se puede elegir 1 foto"},
+    "fr": {"member.personalF3": "Recherche de cartes, infos, menus et produits des partenaires", "member.teahouseF3": "Ajoutez la carte, les infos et le menu de votre boutique (1 photo principale)", "member.makerF2": "Ajoutez thés en feuilles et sachets à l'encyclopédie, produits à la boutique", "member.makerF3": "Jusqu'à 3 photos principales pour votre boutique", "upload.shopPhotosHintOne": "Vous pouvez ajouter 1 photo de la boutique", "upload.shopPhotosMaxOne": "Une seule photo peut être choisie"},
+    "ms": {"member.personalF3": "Cari peta, maklumat, menu dan produk rakan kongsi", "member.teahouseF3": "Muat naik peta, maklumat dan menu kedai anda (1 foto utama)", "member.makerF2": "Tambah teh daun & uncang teh ke ensiklopedia, produk ke kedai", "member.makerF3": "Sehingga 3 foto utama untuk kedai anda", "upload.shopPhotosHintOne": "Anda boleh menambah 1 foto kedai", "upload.shopPhotosMaxOne": "Hanya 1 foto boleh dipilih"},
+    "ru": {"member.personalF3": "Поиск по картам, информации, меню и продуктам партнёров", "member.teahouseF3": "Загрузите карту, информацию и меню вашего магазина (1 главное фото)", "member.makerF2": "Добавляйте листовой чай и пакетики в энциклопедию, товары — в магазин", "member.makerF3": "До 3 главных фото вашего магазина", "upload.shopPhotosHintOne": "Можно добавить 1 фото магазина", "upload.shopPhotosMaxOne": "Можно выбрать только 1 фото"}
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11405,6 +11431,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE11) merged[k] = YUE11[k];
       for (k in YUE12) merged[k] = YUE12[k];
       for (k in YUE13) merged[k] = YUE13[k];
+      for (k in YUE14) merged[k] = YUE14[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

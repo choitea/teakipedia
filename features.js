@@ -697,6 +697,9 @@
     return rank() >= 2;
   }
   /* 제조사 회원 — 자사 제품 업로드 */
+  function shopPhotoMax() {
+    return canUploadProduct() ? 3 : 1;
+  }
   function canUploadProduct() {
     return rank() >= 3;
   }
@@ -993,7 +996,7 @@
           '<div class="field"><label for="upShopPhotos">' +
           esc(t("upload.shopPhotos")) +
           '</label><input id="upShopPhotos" type="file" accept="image/*" multiple /><p class="field-hint">' +
-          esc(t("upload.shopPhotosHint")) +
+          esc(t(shopPhotoMax() > 1 ? "upload.shopPhotosHint" : "upload.shopPhotosHintOne")) +
           '</p><div class="cert-preview" id="upShopPhotoPreview" hidden></div></div>' +
           '<button class="btn btn-dark btn-block" type="submit">' +
           esc(t("upload.shopSubmit")) +
@@ -1047,7 +1050,7 @@
     if (prodForm) prodForm.addEventListener("submit", submitProduct);
   }
 
-  /* 매장 사진: 최대 3장, 올리기 전에 1200px JPEG로 줄여 둡니다 */
+  /* 매장 사진: 등급별 최대 장수(다실 1장·다원 3장), 올리기 전에 1200px JPEG로 줄여 둡니다 */
   var shopPhotoItems = [];
   function onShopPhotosChange() {
     var input = $("#upShopPhotos");
@@ -1058,8 +1061,10 @@
       preview.hidden = true;
     }
     if (!input || !input.files || !input.files.length) return;
-    if (input.files.length > 3) toast(t("upload.shopPhotosMax"));
-    var files = Array.prototype.slice.call(input.files, 0, 3);
+    var maxPhotos = shopPhotoMax();
+    if (input.files.length > maxPhotos)
+      toast(t(maxPhotos > 1 ? "upload.shopPhotosMax" : "upload.shopPhotosMaxOne"));
+    var files = Array.prototype.slice.call(input.files, 0, maxPhotos);
     files.forEach(function (file) {
       readShopPhoto(file, function (item) {
         if (!item) return;
@@ -1154,7 +1159,7 @@
       if (btn) btn.disabled = false;
     };
     /* 사진이 있으면 먼저 Storage에 올리고 경로를 신청에 남깁니다(실패해도 신청은 진행) */
-    var items = shopPhotoItems.slice(0, 3);
+    var items = shopPhotoItems.slice(0, shopPhotoMax());
     if (
       items.length &&
       window.TeaFaiSupabase &&
