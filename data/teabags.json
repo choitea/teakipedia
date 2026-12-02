@@ -7726,6 +7726,11 @@
     "zh-CN": "洛神花配苹果片的红色果茶，酸甜可口，也是韩国咖啡馆苹果柚子茶用的茶包。",
     "zh-TW": "洛神花配蘋果片的紅色果茶，酸甜可口，也是韓國咖啡館蘋果柚子茶用的茶包。"
    },
+   "photo": {
+    "f": "images/teabags/eilles-apple.jpg",
+    "cr": "darbovensklep.pl",
+    "pg": "https://darbovensklep.pl/produkt/eilles-apfel-fruchte-koperty-foliowane-25-szt-x-25-g/"
+   },
    "seconds": 300,
    "tags": [
     "a-fruit",
@@ -7756,6 +7761,11 @@
     "ko": "히비스커스와 로즈힙에 딸기·라즈베리 향을 입힌 여름 베리 블렌드. 차갑게 마시면 새콤함이 또렷합니다.",
     "zh-CN": "洛神花与玫瑰果配草莓、覆盆子香的夏日莓果拼配，冷饮酸爽分明。",
     "zh-TW": "洛神花與玫瑰果配草莓、覆盆子香的夏日莓果拼配，冷飲酸爽分明。"
+   },
+   "photo": {
+    "f": "images/teabags/eilles-summer-berries.jpg",
+    "cr": "fork.si",
+    "pg": "https://fork.si/collections/tea/eilles"
    },
    "seconds": 300,
    "tags": [
@@ -7788,6 +7798,11 @@
     "zh-CN": "只用洋甘菊花的德式花草茶，带苹果般的淡淡甜香，适合夜晚。",
     "zh-TW": "只用洋甘菊花的德式花草茶，帶蘋果般的淡淡甜香，適合夜晚。"
    },
+   "photo": {
+    "f": "images/teabags/eilles-chamomile.jpg",
+    "cr": "ahagift.co.kr",
+    "pg": "https://ahagift.co.kr/product/아일레스티eilles카모마일티다이아몬드-아일레스-허브티-허브차-20개입-아하/131/"
+   },
    "seconds": 240,
    "tags": [
     "a-floral",
@@ -7818,6 +7833,11 @@
     "ko": "페퍼민트 잎의 청량감이 입안을 깔끔하게 정리합니다. 식후 한 잔으로 가볍습니다.",
     "zh-CN": "薄荷叶的清凉让口腔清爽，饭后一杯正好。",
     "zh-TW": "薄荷葉的清涼讓口腔清爽，飯後一杯正好。"
+   },
+   "photo": {
+    "f": "images/teabags/eilles-peppermint.jpg",
+    "cr": "hochstrasser.ch",
+    "pg": "https://www.hochstrasser.ch/de/product/eilles-pfefferminzblaetter-tea-diamond-6490110"
    },
    "seconds": 240,
    "tags": [
@@ -7850,6 +7870,11 @@
     "zh-CN": "南非路易波士配香草香，无咖啡因，加奶做拿铁也很好。",
     "zh-TW": "南非路易波士配香草香，無咖啡因，加奶做拿鐵也很好。"
    },
+   "photo": {
+    "f": "images/teabags/eilles-rooibos-vanilla.jpg",
+    "cr": "dongeorge.ch",
+    "pg": "https://www.dongeorge.ch/fr/product/eilles-rooibos-vanille-tea-diamond-6490107"
+   },
    "seconds": 300,
    "tags": [
     "a-roast",
@@ -7880,6 +7905,11 @@
     "ko": "아쌈 홍차를 잘게 부순 스페셜 등급. 몰트 향이 진해 밀크티 베이스로 힘이 좋습니다.",
     "zh-CN": "碎形阿萨姆特级红茶，麦芽香浓，做奶茶基底有力。",
     "zh-TW": "碎形阿薩姆特級紅茶，麥芽香濃，做奶茶基底有力。"
+   },
+   "photo": {
+    "f": "images/teabags/eilles-assam-special.jpg",
+    "cr": "drinks2cash.com",
+    "pg": "https://drinks2cash.com/herbata-w-saszetkach"
    },
    "seconds": 180,
    "tags": [
@@ -7912,6 +7942,11 @@
     "zh-CN": "带麝香葡萄香的大吉岭皇家拼配，清饮轻盈。",
     "zh-TW": "帶麝香葡萄香的大吉嶺皇家拼配，清飲輕盈。"
    },
+   "photo": {
+    "f": "images/teabags/eilles-darjeeling-royal.jpg",
+    "cr": "darbovensklep.pl",
+    "pg": "https://darbovensklep.pl/kategoria-produktu/herbata/czarna/"
+   },
    "seconds": 180,
    "tags": [
     "a-floral",
@@ -7941,6 +7976,11 @@
     "ko": "홍차 블렌드에 베르가못 향을 입힌 프리미엄 얼그레이. 향이 또렷해 레몬을 곁들여도 좋습니다.",
     "zh-CN": "红茶拼配配佛手柑香的优质伯爵茶，香气清晰，配柠檬也好。",
     "zh-TW": "紅茶拼配配佛手柑香的優質伯爵茶，香氣清晰，配檸檬也好。"
+   },
+   "photo": {
+    "f": "images/teabags/eilles-earl-grey.jpg",
+    "cr": "dongeorge.ch",
+    "pg": "https://www.dongeorge.ch/de/product/eilles-earl-grey-premium-blatt-tea-diamond-6490106"
    },
    "seconds": 180,
    "tags": [
