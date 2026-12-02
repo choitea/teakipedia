@@ -421,6 +421,7 @@
     ];
     var out = "";
     out += newsSectionHtml();
+    out += '<div id="adSlotCulture" class="ad-slot" hidden></div>';
     out +=
       '<h2 class="culture-cat">' +
       esc(t("gloss.title")) +
@@ -505,6 +506,7 @@
       out += "</div>";
     }
     listEl.innerHTML = out;
+    renderBanners();
     $$("[data-culture]", listEl).forEach(function (btn) {
       btn.addEventListener("click", function () {
         cultureOpenId = btn.getAttribute("data-culture");
