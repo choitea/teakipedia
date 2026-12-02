@@ -2338,22 +2338,7 @@ window.TEAFaiDataTur = (function () {
     "keep": "Ağzı kapalı ve kuru yerde.",
     "keywords": "Dooars çayı Hindistan Batı Bengal kahvaltı"
   },
-  "black-yeongdeok": {
-    "name": "Yeongdeok Siyah Çayı",
-    "oneLine": "Yeongdeok'un doğu kıyısı tepelerinden küçük çiftlik Kore siyah çayı, tamamen okside yaz yaprağı — malt, belli belirsiz bir çiçek notası ve yumuşak tatlılık.",
-    "oxidation": "yaklaşık %90",
-    "ratioNote": "150 ml için 3 g",
-    "rounds": "3 demleme",
-    "steepBasis": "90 °C: 3 dakika, sonra 2, sonra 2½ dakika.",
-    "origin": "Yeongdeok ilçesi, Gyeongsangbuk-do, doğu kıyısında 100–300 m.",
-    "process": "Soldurulur, kıvrılır, tamamen oksitlenir, kurutulur — yaz yaprağı.",
-    "story": "Kore'nin doğu kıyısındaki Yeongdeok'ta küçük çiftlikler, yörede yetişen yapraktan siyah çay yapar; miktar azdır ve çoğunlukla yörede satılır.",
-    "flavor": "Hafif çiçek notalı malt, yumuşak tatlılık; Hadong siyah çayından hafiftir.",
-    "pairing": "Sade tatlılar, kuru meyve, sabah çayı.",
-    "brewTip": "90 °C'de üç dakika; narin yaprak iki iyi demleme verir.",
-    "keep": "Ağzı kapalı, serin ve kuru yerde.",
-    "keywords": "Yeongdeok siyah çayı Kore doğu kıyısı"
-  },
+  
   "dark-fuzhuan": {
     "name": "Fu Tuğla Çayı",
     "oneLine": "İçinde sarı 'altın çiçekler' açan tuğla çayı — mantar, toprak ve tahıl, yumuşak, yuvarlak bir tatlılığın üzerinde; çiçekler çoğaldıkça daha pürüzsüz.",

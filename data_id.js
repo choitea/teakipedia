@@ -2334,22 +2334,7 @@ window.TEAFaiDataId = (function () {
     "keep": "Tertutup rapat dan kering.",
     "keywords": "Dooars teh India Benggala Barat sarapan"
   },
-  "black-yeongdeok": {
-    "name": "Yeongdeok Black Tea",
-    "oneLine": "Teh hitam Korea dari pertanian kecil di perbukitan pesisir timur Yeongdeok, daun musim panas yang teroksidasi penuh — malt, nuansa bunga samar, dan manis yang lembut.",
-    "oxidation": "sekitar 90%",
-    "ratioNote": "3 g untuk 150 ml",
-    "rounds": "3 seduhan",
-    "steepBasis": "90 °C: 3 menit, lalu 2, lalu 2½.",
-    "origin": "Kabupaten Yeongdeok, Gyeongsangbuk-do, 100–300 m di pesisir timur.",
-    "process": "Dilayukan, digulung, dioksidasi penuh, dikeringkan — daun musim panas.",
-    "story": "Yeongdeok, di pesisir timur Korea, memiliki pertanian kecil yang membuat teh hitam dari daun setempat; volumenya kecil dan sebagian besar dijual secara lokal.",
-    "flavor": "Malt dengan sedikit aroma bunga, manis lembut; lebih ringan dari teh hitam Hadong.",
-    "pairing": "Hidangan penutup sederhana, buah kering, secangkir pagi, dan kerupuk beras berpadu baik. Malt dengan nuansa bunga samar dan rasa manis lembut lebih ringan daripada teh hitam Hadong, tidak pernah mengganggu camilan ringan. Hidangan kuat seperti kari kaya akan menutupi keringanannya.",
-    "brewTip": "Tiga menit pada 90 °C; daun yang lembut memberikan dua seduhan yang baik.",
-    "keep": "Tertutup rapat, sejuk dan kering.",
-    "keywords": "Yeongdeok teh hitam Korea pesisir timur"
-  },
+  
   "dark-fuzhuan": {
     "name": "Fu Brick Tea",
     "oneLine": "Teh bata dengan 'bunga emas' kuning yang mekar di dalamnya — jamur, tanah, dan biji-bijian di atas manis lembut yang bulat, semakin halus semakin banyak bunganya.",

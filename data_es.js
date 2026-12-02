@@ -2338,22 +2338,7 @@ window.TEAFaiDataEs = (function () {
     "keep": "Sellado y seco.",
     "keywords": "té de Dooars India Bengala Occidental desayuno"
   },
-  "black-yeongdeok": {
-    "name": "Té negro de Yeongdeok",
-    "oneLine": "Un té negro coreano de pequeña finca de las colinas de la costa este de Yeongdeok, hoja de verano totalmente oxidada: malta, una tenue nota floral y un dulzor suave.",
-    "oxidation": "alrededor del 90%",
-    "ratioNote": "3 g por 150 ml",
-    "rounds": "3 infusiones",
-    "steepBasis": "90 °C: 3 minutos, luego 2, luego 2½.",
-    "origin": "El condado de Yeongdeok, Gyeongsangbuk-do, 100–300 m en la costa este.",
-    "process": "Marchitado, enrollado, totalmente oxidado, secado: hoja de verano.",
-    "story": "Yeongdeok, en la costa este de Corea, tiene pequeñas granjas que elaboran té negro con hoja local; los volúmenes son pequeños y se venden sobre todo en la zona.",
-    "flavor": "Malta con una tenue nota floral, dulzura suave; más ligero que el té negro de Hadong.",
-    "pairing": "Postres sencillos, fruta seca, té de la mañana.",
-    "brewTip": "Tres minutos a 90 °C; la hoja tierna da dos buenas infusiones.",
-    "keep": "Sellado, fresco y seco.",
-    "keywords": "té negro de Yeongdeok Corea costa este"
-  },
+  
   "dark-fuzhuan": {
     "name": "Té en ladrillo Fu",
     "oneLine": "El té en ladrillo con «flores doradas» amarillas floreciendo en su interior: setas, tierra y grano sobre un dulzor suave y redondo, más suave cuantas más flores.",

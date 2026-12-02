@@ -2338,22 +2338,7 @@ window.TEAFaiDataFr = (function () {
     "keep": "Hermétique et au sec.",
     "keywords": "Dooars tea India West Bengal breakfast"
   },
-  "black-yeongdeok": {
-    "name": "Thé noir de Yeongdeok",
-    "oneLine": "Thé noir coréen de petite ferme, des collines de la côte est de Yeongdeok, feuille d'été entièrement oxydée — malt, faible note florale et douceur moelleuse.",
-    "oxidation": "environ 90%",
-    "ratioNote": "3 g pour 150 ml",
-    "rounds": "3 infusions",
-    "steepBasis": "90 °C : 3 minutes, puis 2, puis 2½.",
-    "origin": "Comté de Yeongdeok, Gyeongsangbuk-do, 100–300 m sur la côte est.",
-    "process": "Flétri, roulé, entièrement oxydé, séché — feuille d'été.",
-    "story": "Yeongdeok, sur la côte est de la Corée, compte de petites fermes qui fabriquent du thé noir à partir de feuilles locales ; les volumes sont faibles et vendus surtout sur place.",
-    "flavor": "Malt avec une légère note florale, douceur souple ; plus léger que le thé noir de Hadong.",
-    "pairing": "Desserts nature, fruits secs, thé du matin.",
-    "brewTip": "Trois minutes à 90 °C ; la feuille tendre donne deux bonnes infusions.",
-    "keep": "Hermétique, au frais et au sec.",
-    "keywords": "Yeongdeok black tea Korea east coast"
-  },
+  
   "dark-fuzhuan": {
     "name": "Thé en brique Fu",
     "oneLine": "Le thé en brique où fleurissent à l'intérieur les « fleurs dorées » jaunes — champignon, terre et grain sur une douceur douce et ronde, plus lisse quand les fleurs abondent.",
