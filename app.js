@@ -4924,7 +4924,7 @@
   }
 
   function openGuideTab(tab, navigate) {
-    guideState.tab = tab === "bag" ? "bag" : "leaf";
+    guideState.tab = "leaf"; /* 차 백과는 잎차만 (티백은 파트너 제품용으로 추후 개편) */
     var leafPanel = $("#leafPanel");
     var bagPanel = $("#bagPanel");
     var leafFilters = $("#leafFilters");

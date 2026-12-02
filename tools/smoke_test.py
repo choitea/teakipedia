@@ -231,8 +231,8 @@ CHECK = r"""
   } catch (e) { out.errors.push('lens: ' + e); }
 
   try {
-    var seg = document.querySelector('#segLeafCount');
-    out.leafCount = seg.textContent;
+    var tl = document.querySelector('#teaList');
+    out.leafCount = String(tl ? (tl.innerHTML.match(/class="tea-card/g) || []).length : 0);
   } catch (e) { out.errors.push('seg: ' + e); }
 
   return JSON.stringify(out);
