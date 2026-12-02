@@ -3255,7 +3255,7 @@
   }
 
   function renderBanners() {
-    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);
