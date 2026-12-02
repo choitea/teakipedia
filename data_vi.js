@@ -24,7 +24,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "jin mao hou golden monkey trà đen phúc kiến búp vàng ca cao"
   },
   "oolong-yulan": {
-    "name": "Ô long Ngọc Lan (Yulan – Đài Loan)",
+    "name": "Ngọc Lan",
     "oneLine": "Hương thơm góc phố của Đài Loan — hoa ngọc lan trắng ướp lên trà ô long: hương hoa ngọt ngào, giản dị nhẹ nhàng phủ trên vị trà thanh sạch.",
     "oxidation": "khoảng 20%",
     "ratioNote": "4 g cho 150 ml",
@@ -1798,7 +1798,7 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "85–90 °C trong 2½ phút. Không thêm sữa."
   },
   "black-assam": {
-    "name": "Assam",
+    "name": "Assam Orthodox",
     "oneLine": "Trà lá lớn từ đồng bằng Brahmaputra, vùng hồng trà lớn nhất thế giới — mạch nha, mật ong và nho khô trong thân vị dày, trụ cột của trà sữa.",
     "oxidation": "95%",
     "ratioNote": "5 g cho 200 ml; pha trà sữa dùng 5 g cho 150 ml",
