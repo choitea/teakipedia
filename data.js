@@ -8047,7 +8047,6 @@ window.TEAFaiData = (function () {
     "blend-irish-breakfast": ["high", 40, 70],
     "blend-jasmine": ["mid", 20, 40],
     "blend-ladygrey": ["high", 40, 70],
-    "blend-lychee": ["mid", 30, 55],
     "blend-masala": ["high", 40, 70],
     "blend-moroccan-mint": ["mid", 20, 40],
     "blend-thaitea": ["high", 40, 70],
@@ -14014,121 +14013,6 @@ window.TEAFaiData = (function () {
       "brewTip": "85度，沸水會衝散花香只剩澀。",
       "keep": "密封陰涼，開封後花香易散。",
       "keywords": "桂花茶 桂林 窨制 花茶"
-    },
-    "originCountryCode": "cn"
-  },
-  {
-    "id": "blend-lychee",
-    "group": "black",
-    "kind": "tea",
-    "hanja": "荔",
-    "sub": "Lychee Black Tea",
-    "alias": [
-      "여지홍차",
-      "리치홍차"
-    ],
-    "hz": "荔枝紅茶",
-    "hs": "荔枝红茶",
-    "rom": "Lizhi Hongcha",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      150,
-      120,
-      150
-    ],
-    "maxSteep": 3,
-    "oxidationValue": 90,
-    "traits": "t-morning t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
-    "originCountry": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國"
-    },
-    "x": {
-      "ko": [
-        "광둥의 홍차에 여지 향을 입힌 차입니다. 여지는 광둥·푸젠 남부의 과일입니다.",
-        "홍차잎에 여지 향을 흡착시키거나 말린 여지를 섞어 만듭니다."
-      ],
-      "en": [
-        "Cantonese black tea scented with lychee, a fruit of southern Guangdong and Fujian.",
-        "Black leaf is scented with lychee, or dried fruit is blended in."
-      ],
-      "zh-CN": [
-        "广东红茶窨荔枝香，荔枝为粤闽南部水果。",
-        "茶坯吸附荔枝香，或拼入干果。"
-      ],
-      "zh-TW": [
-        "廣東紅茶窨荔枝香，荔枝為粵閩南部水果。",
-        "茶坯吸附荔枝香，或拼入乾果。"
-      ]
-    },
-    "ko": {
-      "name": "여지홍차",
-      "oneLine": "광둥 홍차에 여지 향을 입힌 과일 홍차 — 여지의 달콤한 향과 홍차의 몰트가 얼음을 넣어도 또렷이 남습니다.",
-      "oxidation": "약 90%",
-      "ratioNote": "200ml에 3g",
-      "rounds": "3회",
-      "steepBasis": "90도에서 2분 30초, 2포 2분, 3포 2분 30초. 차갑게 마셔도 좋습니다.",
-      "origin": "광둥·푸젠 남부. 베이스는 중국 홍차.",
-      "process": "홍차잎에 여지 향을 입히거나 말린 여지를 섞습니다.",
-      "story": "여지는 광둥의 대표 과일로, 6~7월에 익습니다.",
-      "flavor": "여지의 달콤한 향과 홍차의 몰트. 얼음을 넣어도 향이 남습니다.",
-      "pairing": "과일 디저트, 여지 젤리, 아이스티, 코코넛 푸딩이 어울립니다. 여지의 달콤한 향이 얼음을 넣어도 남아 차갑게 마실 때 과일 디저트의 향과 달콤하게 겹쳐집니다. 진한 고기 요리는 과일 향과 결이 달라 따로 즐기세요.",
-      "brewTip": "90도에서 2분 30초. 아이스티는 두 배로 진하게 우립니다.",
-      "keep": "밀봉해 서늘하게.",
-      "keywords": "여지홍차 리치홍차 광둥 과일홍차"
-    },
-    "en": {
-      "name": "Lychee Black Tea",
-      "oneLine": "Guangdong's fruit black tea, scented with lychee — the fruit's sweet perfume over malt, still clear even poured over ice.",
-      "oxidation": "about 90%",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "3 infusions",
-      "steepBasis": "90 °C: 2½ minutes, then 2, then 2½. Good over ice.",
-      "origin": "Southern Guangdong and Fujian; the base is Chinese black tea.",
-      "process": "Black leaf scented with lychee, or dried fruit blended in.",
-      "story": "Lychee is Guangdong's signature fruit, ripe in June and July.",
-      "flavor": "Sweet lychee over malt; the aroma survives ice.",
-      "pairing": "Fruit desserts, lychee jelly, iced tea and coconut pudding pair well. The sweet lychee aroma survives ice, layering sweetly over fruit desserts when served cold. Heavy meat dishes run against the fruit aroma.",
-      "brewTip": "2½ minutes at 90 °C; brew double strength for iced tea.",
-      "keep": "Sealed and cool.",
-      "keywords": "lychee black tea lizhi Guangdong fruit tea"
-    },
-    "zh-CN": {
-      "name": "荔枝红茶",
-      "oneLine": "广东红茶窨入荔枝香的果香茶——荔枝的甜香叠着麦芽，加冰也依然鲜明。",
-      "oxidation": "约90%",
-      "ratioNote": "200毫升配3克",
-      "rounds": "3泡",
-      "steepBasis": "90度泡2分30秒，第二泡2分钟，第三泡2分30秒，冷饮亦佳。",
-      "origin": "广东、闽南，茶坯为中国红茶。",
-      "process": "茶坯吸香或拼入干荔枝。",
-      "story": "荔枝是广东代表水果，六七月成熟。",
-      "flavor": "荔枝甜香与麦芽味，加冰仍香。",
-      "pairing": "水果甜点、荔枝果冻、冰茶和椰子布丁搭配得很好。甜美的荔枝香气在冰中也能存活，冷饮时甜美地叠在水果甜点之上。厚重肉类菜肴与水果香气相违。",
-      "brewTip": "90度两分半；做冰茶投茶加倍。",
-      "keep": "密封阴凉。",
-      "keywords": "荔枝红茶 广东 果香红茶"
-    },
-    "zh-TW": {
-      "name": "荔枝紅茶",
-      "oneLine": "廣東紅茶窨入荔枝香的果香茶——荔枝的甜香疊著麥芽，加冰也依然鮮明。",
-      "oxidation": "約90%",
-      "ratioNote": "200毫升配3克",
-      "rounds": "3泡",
-      "steepBasis": "90度泡2分30秒，第二泡2分鐘，第三泡2分30秒，冷飲亦佳。",
-      "origin": "廣東、閩南，茶坯為中國紅茶。",
-      "process": "茶坯吸香或拼入幹荔枝。",
-      "story": "荔枝是廣東代表水果，六七月成熟。",
-      "flavor": "荔枝甜香與麥芽味，加冰仍香。",
-      "pairing": "水果甜點、荔枝果凍、冰茶和椰子布丁搭配起來很好。甜美的荔枝香在冰中也不消失,冰鎮享用時甜美地疊在水果甜點之上。厚重的肉類料理與水果香相逆。",
-      "brewTip": "90度兩分半；做冰茶投茶加倍。",
-      "keep": "密封陰涼。",
-      "keywords": "荔枝紅茶 廣東 果香紅茶"
     },
     "originCountryCode": "cn"
   },
@@ -26114,7 +25998,6 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
-  "blend-lychee": "t-morning t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
   "blend-thaitea": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-iced s-milk p-dessert c-high m-energy",
   "blend-moroccan-mint": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
     "blend-irish-breakfast": "t-morning a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
@@ -27931,14 +27814,6 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "https://www.tealife.com.au/products/oolong-osmanthus-tea"
-  },
-  "blend-lychee": {
-    "f": "blend-lychee.jpg",
-    "m": "family",
-    "cr": "PanShiBo",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Black_Tea_sold_in_JianYang.JPG"
   },
   "blend-thaitea": {
     "f": "blend-thaitea.jpg",
@@ -30161,15 +30036,6 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "blend-guihua": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "blend-lychee": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
