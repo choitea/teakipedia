@@ -7552,6 +7552,86 @@ window.TEAFaiData = (function () {
       ]
     },
     {
+      id: "black-new-vithanakande",
+      group: "black",
+      alias: ["비싸나칸데", "뉴 비타나칸데", "New Vithanakande"],
+      h: "寶",
+      hz: "維薩納坎德",
+      hs: "维萨纳坎德",
+      rom: "New Vithanakande",
+      sub: "New Vithanakande",
+      t: 95,
+      tr: "95~98℃",
+      l: "3g",
+      w: "200ml",
+      s: [180, 240, 240],
+      ox: 90,
+      ko: [
+        "뉴 비싸나칸데",
+        "보석의 도시 라트나푸라의 저지대 명원 — 초콜릿과 캐러멜, 꿀의 단맛이 둥글고 진하게 깔리는 실론 홍차입니다.",
+        "90%",
+        "200ml에 3g",
+        "1~2회",
+        "95도에서 3분, 두 번째 4분.",
+        "스리랑카 사바라가무와, 라트나푸라 인근 델왈라 언덕 해발 약 130m. 신하라자 열대우림 자락의 저지대입니다.",
+        "위조 → 유념 → 산화 → 건조. CTC가 아닌 전통 정통(오서독스) 방식으로 잎의 모양을 살려 만듭니다.",
+        "1940년대에 세워져 1947년부터 필라피티야 가문이 운영해 온 가족 공장입니다. 자체 다원과 인근 소농 6천여 가구의 잎을 가공하며, 콜롬보 경매에서 등급별 역대 최고가를 여러 차례 경신해 왔습니다. 2025년에는 스리랑카 티보드의 '올해의 스페셜티 농원차' 사바라가무와 부문 금상을 받았고, 그 차가 오사카 자선 경매에서 kg당 125,000엔(약 840달러)에 낙찰돼 '경매에서 팔린 가장 비싼 차'로 기네스 세계기록에 올랐습니다.",
+        "진한 홍갈색 수색. 비터스위트 초콜릿과 캐러멜, 꿀의 단맛에 은은한 과일 향이 겹치고, 떫은맛이 적어 둥글고 부드럽게 넘어갑니다.",
+        "다크 초콜릿, 캐러멜 푸딩, 버터 쿠키, 꿀 케이크가 어울립니다. 초콜릿과 캐러멜의 단맛이 디저트와 자연스럽게 이어지고, 우유를 넣으면 캐러멜 밀크티처럼 부드러워집니다. 신맛이 강한 과일은 단맛의 균형을 깨니 주의하세요.",
+        "95도에서 3분. 스트레이트로 마시면 초콜릿 향이 또렷하고, 진하게 우려 우유를 넣어도 캐러멜 단맛이 남습니다.",
+        "밀봉해 서늘하고 건조한 곳에. 향이 빠지기 쉬워 개봉 후 3~6개월 안에 마시는 편이 좋습니다.",
+        "뉴 비싸나칸데 비싸나칸데 실론 스리랑카 라트나푸라 사바라가무와 저지대 초콜릿 캐러멜"
+      ],
+      en: [
+        "New Vithanakande",
+        "A famed low-country estate by Ratnapura, the city of gems — bittersweet chocolate, caramel and honey over a round, full body.",
+        "90%",
+        "3 g to 200 ml",
+        "1–2 infusions",
+        "95 °C for 3 minutes, then 4 minutes.",
+        "The Delwala hills near Ratnapura in Sabaragamuwa, Sri Lanka, at about 130 m — low country on the edge of the Sinharaja rainforest.",
+        "Withering → rolling → oxidation → drying. A traditional orthodox factory — the leaf is rolled, not CTC-cut, so its shape survives.",
+        "Built in the 1940s and run by the Pilapitiya family since 1947. The factory works its own gardens plus leaf from some 6,000 smallholder families nearby, and its teas have repeatedly set all-time record prices at the Colombo auction. In 2025 its tea won gold for Sabaragamuwa at the Sri Lanka Tea Board's Specialty Estate Tea of the Year competition, then sold at a charity auction in Osaka for ¥125,000 (about US$840) per kg — a Guinness World Record for the most expensive tea sold at auction.",
+        "Deep reddish-brown liquor. Bittersweet chocolate, caramel and honeyed sweetness with a soft fruit note; low in astringency, round and smooth.",
+        "Dark chocolate, caramel pudding, butter cookies and honey cake pair well. Its chocolate-and-caramel sweetness flows into desserts, and with milk it turns into a soft caramel milk tea. Very sour fruit can upset the sweet balance.",
+        "95 °C for 3 minutes. Taken straight, the chocolate note is clearest; brewed strong with milk, the caramel sweetness still holds.",
+        "Seal airtight in a cool, dry place. The aroma fades quickly; best within 3–6 months of opening.",
+        "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+      ],
+      "zh-CN": [
+        "纽维萨纳坎德",
+        "宝石之城拉特纳普勒的低地名园——苦甜巧克力、焦糖与蜂蜜的甜，圆润浓厚地铺展的锡兰红茶。",
+        "90%",
+        "200毫升配3克",
+        "1~2泡",
+        "95度3分钟，第二泡4分钟。",
+        "斯里兰卡萨巴拉加穆瓦，拉特纳普勒附近的德尔瓦拉山丘，海拔约130米，辛哈拉贾热带雨林边缘的低地。",
+        "萎凋 → 揉捻 → 发酵 → 干燥。不用CTC，而是以传统正统工艺揉制，保留叶片形状。",
+        "建于1940年代，1947年起由皮拉皮蒂亚家族经营的家庭工厂。加工自有茶园及附近约六千户小农的鲜叶，其茶曾多次在科伦坡拍卖会上刷新各等级的历史最高价。2025年，它的茶在斯里兰卡茶局“年度特色庄园茶”评选中获萨巴拉加穆瓦产区金奖，随后在大阪慈善拍卖会上以每公斤125,000日元（约840美元）成交，创下“拍卖成交最贵茶叶”的吉尼斯世界纪录。",
+        "深红褐色茶汤。苦甜巧克力、焦糖与蜂蜜的甜，叠着淡淡果香，涩感低，圆润顺滑。",
+        "黑巧克力、焦糖布丁、黄油饼干和蜂蜜蛋糕相配。巧克力与焦糖的甜与甜点自然衔接，加牛奶后像焦糖奶茶一样柔和。酸味强的水果会打破甜感平衡，需注意。",
+        "95度泡3分钟。净饮时巧克力香最清晰；泡浓加奶，焦糖的甜依然留得住。",
+        "密封放在阴凉干燥处。香气易散，开封后最好3~6个月内喝完。",
+        "纽维萨纳坎德 锡兰 斯里兰卡 拉特纳普勒 低地 巧克力 焦糖"
+      ],
+      "zh-TW": [
+        "紐維薩納坎德",
+        "寶石之城拉特納普勒的低地名園——苦甜巧克力、焦糖與蜂蜜的甜，圓潤濃厚地鋪展的錫蘭紅茶。",
+        "90%",
+        "200毫升配3公克",
+        "1~2泡",
+        "95度3分鐘，第二泡4分鐘。",
+        "斯里蘭卡薩巴拉加穆瓦，拉特納普勒附近的德爾瓦拉山丘，海拔約130米，辛哈拉賈熱帶雨林邊緣的低地。",
+        "萎凋 → 揉捻 → 發酵 → 乾燥。不用CTC，而是以傳統正統工藝揉製，保留葉片形狀。",
+        "建於1940年代，1947年起由皮拉皮蒂亞家族經營的家庭工廠。加工自有茶園及附近約六千戶小農的鮮葉，其茶曾多次在科倫坡拍賣會上刷新各等級的歷史最高價。2025年，它的茶在斯里蘭卡茶局「年度特色莊園茶」評選中獲薩巴拉加穆瓦產區金獎，隨後在大阪慈善拍賣會上以每公斤125,000日元（約840美元）成交，創下「拍賣成交最貴茶葉」的吉尼斯世界紀錄。",
+        "深紅褐色茶湯。苦甜巧克力、焦糖與蜂蜜的甜，疊著淡淡果香，澀感低，圓潤順滑。",
+        "黑巧克力、焦糖布丁、奶油餅乾和蜂蜜蛋糕相配。巧克力與焦糖的甜與甜點自然銜接，加牛奶後像焦糖奶茶一樣柔和。酸味強的水果會打破甜感平衡，需注意。",
+        "95度泡3分鐘。淨飲時巧克力香最清晰；泡濃加奶，焦糖的甜依然留得住。",
+        "密封放在陰涼乾燥處。香氣易散，開封後最好3~6個月內喝完。",
+        "紐維薩納坎德 錫蘭 斯里蘭卡 拉特納普勒 低地 巧克力 焦糖"
+      ]
+    },
+    {
       id: "green-bitan",
       group: "green",
       alias: ["벽담표설", "벽담표설 자스민", "碧潭飘雪", "碧潭飄雪"],
@@ -7809,6 +7889,7 @@ window.TEAFaiData = (function () {
     "green-thainguyen": "t-morning t-afternoon a-roast a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
     "oolong-cuiyu": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     "black-jinmaohou": "t-morning t-afternoon a-malt a-fruit b-full k-sweet r-clean s-hot w-quick p-dessert c-high m-cozy",
+    "black-new-vithanakande": "t-morning t-afternoon a-malt a-fruit b-full k-sweet s-hot s-milk w-quick p-dessert c-high m-cozy",
     "oolong-yulan": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     "green-bitan": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
     /* 녹차 */
@@ -7922,6 +8003,7 @@ window.TEAFaiData = (function () {
     "green-thainguyen": ["mid", 20, 40],
     "oolong-cuiyu": ["mid", 25, 45],
     "black-jinmaohou": ["high", 40, 70],
+    "black-new-vithanakande": ["high", 40, 70],
     "oolong-yulan": ["mid", 25, 45],
     "green-bitan": ["mid", 30, 50],
     "black-kangra": ["high", 40, 70],
@@ -26087,6 +26169,14 @@ window.TEAFaiData = (function () {
     "lu": "https://creativecommons.org/licenses/by/3.0",
     "pg": "https://commons.wikimedia.org/wiki/File:GoldenDianHong.jpg"
   },
+  "black-new-vithanakande": {
+      "f": "black-new-vithanakande.jpg",
+      "m": "family",
+      "cr": "HeroidShehu",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0",
+      "pg": "https://commons.wikimedia.org/wiki/File:Ceylon_tea_Leafs.JPG"
+    },
   "oolong-yulan": {
     "f": "oolong-yulan.jpg",
     "m": "family",
@@ -28095,6 +28185,15 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
+  },
+  "black-new-vithanakande": {
+    "ko": "스리랑카",
+    "en": "Sri Lanka",
+    "zh-CN": "斯里兰卡",
+    "zh-TW": "斯里蘭卡",
+    "yue": "斯里蘭卡",
+    "ja": "スリランカ",
+    "code": "lk"
   },
   "oolong-yulan": {
     "ko": "대만",
