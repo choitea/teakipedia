@@ -1017,9 +1017,6 @@
           '</option><option value="other">' +
           esc(t("upload.kindOther")) +
           "</option></select></div>" +
-          '<div class="field"><label for="bizPrice">' +
-          esc(t("upload.prodPrice")) +
-          '</label><input id="bizPrice" type="number" min="0" inputmode="numeric" /></div>' +
           "</div>" +
           '<div class="form-grid">' +
           '<div class="field"><label for="bizWeight">' +
@@ -1098,7 +1095,6 @@
       id: "pz" + Date.now().toString(36),
       name: name.slice(0, 80),
       kind: $("#bizKind") ? $("#bizKind").value : "leaf",
-      price: $("#bizPrice") ? Number($("#bizPrice").value || 0) : 0,
       weight: $("#bizWeight") ? $("#bizWeight").value.trim().slice(0, 30) : "",
       origin: $("#bizOrigin") ? $("#bizOrigin").value.trim().slice(0, 80) : "",
       note: $("#bizNote") ? $("#bizNote").value.trim().slice(0, 300) : "",
