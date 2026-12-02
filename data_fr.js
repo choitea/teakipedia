@@ -88,7 +88,7 @@ window.TEAFaiDataFr = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 Taïwan oolong fleur de noix de bétel Mingjian"
   },
   "green-thainguyen": {
-    "name": "Thé vert Thai Nguyen",
+    "name": "Thai Nguyen",
     "oneLine": "Le thé vert de Thai Nguyen, que le Vietnam appelle son « premier thé célèbre » — torréfié à la poêle et torsadé à la main, avec un arôme vert grillé et une finale qui passe de l'astringence à la douceur.",
     "oxidation": "0 %",
     "ratioNote": "3 g pour 150 ml",

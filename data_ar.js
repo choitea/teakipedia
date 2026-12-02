@@ -88,7 +88,7 @@ window.TEAFaiDataAr = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 أولونغ تايوان زهرة جوز التنبول Mingjian"
   },
   "green-thainguyen": {
-    "name": "شاي Thai Nguyen الأخضر",
+    "name": "Thai Nguyen",
     "oneLine": "الشاي الأخضر من Thai Nguyen، الذي تسميه فيتنام 'أشهر شاي' لديها — محمّص في المقلاة وملفوف يدويًا، برائحة خضراء محمّصة ونهاية تتحول من القابض إلى الحلو.",
     "oxidation": "0%",
     "ratioNote": "3 غرام لكل 150 مل",
