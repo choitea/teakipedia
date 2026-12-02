@@ -27482,10 +27482,10 @@ window.TEAFaiData = (function () {
   "green-boseong": {
     "f": "green-boseong.jpg",
     "m": "exact",
-    "cr": "russian.alibaba.com",
+    "cr": "sciencetool.co.kr",
     "lic": "",
     "lu": "",
-    "pg": "https://russian.alibaba.com/product-detail/China-Manufacturer-Good-Quality-Jasmine-Green-1600588553575.html"
+    "pg": "https://sciencetool.co.kr/category/지학사/285"
   },
   "green-sanxia-biluochun": {
     "f": "green-sanxia-biluochun.jpg",
