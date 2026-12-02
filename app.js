@@ -1737,6 +1737,10 @@
       cards.forEach(function (item) {
         out.push(cardHtml(item));
       });
+      if (guideState.filter === "all" && !q) {
+        if (g.id === "green") out.push('<div id="adSlotGuide" class="ad-slot" hidden></div>');
+        if (g.id === "oolong") out.push('<div id="adSlotGuide2" class="ad-slot" hidden></div>');
+      }
     });
 
     if (!out.length) {
@@ -1747,6 +1751,7 @@
       return;
     }
     list.innerHTML = out.join("");
+    renderBanners();
 
     $$("[data-toggle]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -3255,7 +3260,7 @@
   }
 
   function renderBanners() {
-    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);

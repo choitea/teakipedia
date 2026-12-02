@@ -41,6 +41,19 @@
    "starts": "2026-12-03",
    "ends": "",
    "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide2",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide2",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
   }
  ]
 }
