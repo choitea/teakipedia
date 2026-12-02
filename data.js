@@ -7234,10 +7234,10 @@ window.TEAFaiData = (function () {
     {
       id: "green-thainguyen",
       group: "green",
-      alias: ["타이응우옌", "타이응우엔", "타이응우옌 차", "떤끄엉 차", "베트남 녹차"],
+      alias: ["타이 응우옌 녹차", "타이응우옌", "타이응우엔", "타이응우옌 차", "떤끄엉 차", "베트남 녹차"],
       h: "越",
-      hz: "太原綠茶",
-      hs: "太原绿茶",
+      hz: "太原",
+      hs: "太原",
       rom: "Trà Thái Nguyên",
       sub: "Thai Nguyen",
       t: 80,
@@ -7247,7 +7247,7 @@ window.TEAFaiData = (function () {
       s: [90, 30, 45],
       ox: 0,
       ko: [
-        "타이 응우옌 녹차",
+        "타이 응우옌",
         "베트남이 '제일 명차'라 부르는 타이 응우옌의 녹차 — 솥에서 덖어 꼬아 말린 잎이 고소한 풀 향과, 떫다가 단맛으로 돌아오는 여운을 냅니다.",
         "0%",
         "150ml에 3g",
@@ -7263,7 +7263,7 @@ window.TEAFaiData = (function () {
         "타이 응우옌 타이응우옌 타이응우옌차 떤끄엉 베트남 녹차 사오체 지리적표시"
       ],
       en: [
-        "Thai Nguyen Green Tea",
+        "Thai Nguyen",
         "The green tea of Thai Nguyen, which Vietnam calls its 'first famous tea' — pan-fired and hand-twisted, with a roasted green aroma and a finish that turns from astringent to sweet.",
         "0%",
         "3 g to 150 ml",
@@ -7279,7 +7279,7 @@ window.TEAFaiData = (function () {
         "Thai Nguyen Tan Cuong Vietnam green tea sao che geographical indication"
       ],
       "zh-CN": [
-        "太原绿茶",
+        "太原",
         "越南称作“第一名茶”的太原绿茶——锅里炒青、手工揉成钩状，带炒豆般的青香，入口微涩随即回甘。",
         "0%",
         "150毫升配3克",
@@ -7295,7 +7295,7 @@ window.TEAFaiData = (function () {
         "太原 新刚 越南 绿茶 炒青 地理标志"
       ],
       "zh-TW": [
-        "太原綠茶",
+        "太原",
         "越南稱作「第一名茶」的太原綠茶——鍋裡炒青、手工揉成鉤狀，帶炒豆般的青香，入口微澀隨即回甘。",
         "0%",
         "150毫升配3公克",
@@ -8037,7 +8037,7 @@ window.TEAFaiData = (function () {
     "black-sikkim": ["high", 40, 70],
     "black-udapussellawa": ["high", 40, 70],
     "black-uva": ["high", 40, 70],
-    "black-yeongdeok": ["mid", 30, 55],
+    
     "black-yingde": ["high", 40, 70],
     "black-ziya": ["mid", 30, 55],
     "blend-earlgrey": ["high", 40, 70],
@@ -13094,122 +13094,7 @@ window.TEAFaiData = (function () {
     },
     "originCountryCode": "in"
   },
-  {
-    "id": "black-yeongdeok",
-    "group": "black",
-    "kind": "tea",
-    "hanja": "盈",
-    "sub": "Yeongdeok Black Tea",
-    "alias": [
-      "홍차 (영덕)",
-      "영덕 홍차",
-      "동해안 홍차"
-    ],
-    "hz": "盈德紅茶",
-    "hs": "盈德红茶",
-    "rom": "Yeongdeok Hongcha",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "3g",
-    "water": "150ml",
-    "steeps": [
-      180,
-      120,
-      150
-    ],
-    "maxSteep": 3,
-    "oxidationValue": 90,
-    "traits": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot s-milk p-dessert c-mid m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "위조 → 유념 → 산화 → 건조. 여름잎을 완전 산화시켜 만듭니다.",
-        "경북 영덕은 동해 바람이 부는 곳으로, 소규모 농가가 재배한 잎으로 홍차를 만듭니다. 생산량이 적어 지역 안에서 주로 소비됩니다."
-      ],
-      "en": [
-        "Withered, rolled, fully oxidised, dried — summer leaf.",
-        "Yeongdeok, on Korea's east coast, has small farms making black tea from locally grown leaf; volumes are small and mostly sold locally."
-      ],
-      "zh-CN": [
-        "萎凋 → 揉捻 → 全发酵 → 干燥，多用夏叶。",
-        "韩国庆北盈德受东海海风影响，小农以本地鲜叶制红茶，产量少，多在当地销售。"
-      ],
-      "zh-TW": [
-        "萎凋 → 揉捻 → 全發酵 → 乾燥，多用夏葉。",
-        "韓國慶北盈德受東海海風影響，小農以本地鮮葉制紅茶，產量少，多在當地銷售。"
-      ]
-    },
-    "ko": {
-      "name": "영덕홍차",
-      "oneLine": "동해 바람 부는 영덕 소규모 차밭의 여름잎 홍차 — 몰트에 옅은 꽃 향과 부드러운 단맛이 하동 잭살보다 가볍게 남습니다.",
-      "oxidation": "약 90%",
-      "ratioNote": "150ml에 3g",
-      "rounds": "3회",
-      "steepBasis": "90도에서 3분, 2포 2분, 3포 2분 30초.",
-      "origin": "경상북도 영덕군 일대, 해발 100~300m의 동해안 구릉.",
-      "process": "위조 → 유념 → 산화 → 건조.",
-      "story": "생산량이 적어 전국 유통보다 지역 소비와 관광 판매 중심으로 나옵니다.",
-      "flavor": "몰트에 옅은 꽃 향, 부드러운 단맛. 잭살보다 가볍습니다.",
-      "pairing": "담백한 디저트, 말린 과일, 아침 차 한 잔, 쌀 과자가 어울립니다. 몰트에 옅은 꽃 향과 부드러운 단맛이 잭살보다 가벼워 담백한 간식의 맛을 방해하지 않습니다. 진한 카레 같은 강한 음식은 이 가벼움을 덮어 버립니다.",
-      "brewTip": "90도에서 3분. 잎이 여려 두 번이면 충분합니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "영덕 홍차 경북 동해안 한국 홍차"
-    },
-    "en": {
-      "name": "Yeongdeok Black Tea",
-      "oneLine": "A small-farm Korean black tea from Yeongdeok's east-coast hills, fully oxidised summer leaf — malt, a faint floral note and soft sweetness.",
-      "oxidation": "about 90%",
-      "ratioNote": "3 g to 150 ml",
-      "rounds": "3 infusions",
-      "steepBasis": "90 °C: 3 minutes, then 2, then 2½.",
-      "origin": "Yeongdeok county, Gyeongsangbuk-do, 100–300 m on the east coast.",
-      "process": "Withered, rolled, oxidised, dried.",
-      "story": "Output is small, so it sells locally and to visitors rather than nationwide.",
-      "flavor": "Malt with a faint floral note, soft sweetness; lighter than Hadong black tea.",
-      "pairing": "Plain desserts, dried fruit, a morning cup and rice crackers pair well. Malt with a faint floral note and soft sweetness is lighter than Hadong black tea, never intruding on mild snacks. Strong dishes like rich curry would cover its lightness.",
-      "brewTip": "Three minutes at 90 °C; the tender leaf gives two good infusions.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "Yeongdeok black tea Korea east coast"
-    },
-    "zh-CN": {
-      "name": "盈德红茶",
-      "oneLine": "东海海风里小农茶园的夏叶韩国红茶——麦芽带淡淡花香与柔和的甜，比河东红茶更轻。",
-      "oxidation": "约90%",
-      "ratioNote": "150毫升配3克",
-      "rounds": "3泡",
-      "steepBasis": "90度泡3分钟，第二泡2分钟，第三泡2分30秒。",
-      "origin": "韩国庆尚北道盈德郡，海拔100~300米的东海丘陵。",
-      "process": "萎凋 → 揉捻 → 发酵 → 干燥。",
-      "story": "产量小，主要在当地与游客渠道销售。",
-      "flavor": "麦芽香带淡花香，甜柔，比河东红茶轻。",
-      "pairing": "原味甜点、干果、晨间一杯和米饼搭配得很好。带淡淡花香的麦芽与柔和甘甜比河东红茶更轻盈，不会侵扰清淡小吃。浓郁咖喱等浓重菜肴会盖住它的轻盈。",
-      "brewTip": "90度三分钟，两泡足够。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "盈德红茶 韩国 庆北 东海"
-    },
-    "zh-TW": {
-      "name": "盈德紅茶",
-      "oneLine": "東海海風裡小農茶園的夏葉韓國紅茶——麥芽帶淡淡花香與柔和的甜，比河東紅茶更輕。",
-      "oxidation": "約90%",
-      "ratioNote": "150毫升配3克",
-      "rounds": "3泡",
-      "steepBasis": "90度泡3分鐘，第二泡2分鐘，第三泡2分30秒。",
-      "origin": "韓國慶尚北道盈德郡，海拔100~300米的東海丘陵。",
-      "process": "萎凋 → 揉捻 → 發酵 → 乾燥。",
-      "story": "產量小，主要在當地與遊客渠道銷售。",
-      "flavor": "麥芽香帶淡花香，甜柔，比河東紅茶輕。",
-      "pairing": "清淡甜點、果乾、晨間一杯和米果搭配起來很好。帶淡淡花香的麥芽與柔和甜味,比河東紅茶更輕盈,不會侵擾清淡的小吃。濃咖哩等強烈的菜會蓋住它的輕盈。",
-      "brewTip": "90度三分鐘，兩泡足夠。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "盈德紅茶 韓國 慶北 東海"
-    },
-    "originCountryCode": "kr"
-  },
+  
   {
     "id": "dark-fuzhuan",
     "group": "dark",
@@ -25990,7 +25875,7 @@ window.TEAFaiData = (function () {
   "black-cameron": "t-morning t-afternoon a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
   "black-rwanda": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
   "black-dooars": "t-morning t-afternoon a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
-  "black-yeongdeok": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot s-milk p-dessert c-mid m-cozy",
+  
   "dark-fuzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-qianliang": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-kangzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot s-milk w-gongfu p-meal c-high m-cozy",
@@ -27751,14 +27636,7 @@ window.TEAFaiData = (function () {
     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
     "pg": "https://commons.wikimedia.org/wiki/File:Assam-hajua.jpg"
   },
-  "black-yeongdeok": {
-    "f": "black-yeongdeok.jpg",
-    "m": "exact",
-    "cr": "alibaba.com",
-    "lic": "",
-    "lu": "",
-    "pg": "https://www.alibaba.com/showroom/black-tea-pakistan.html"
-  },
+  
   "dark-fuzhuan": {
     "f": "dark-fuzhuan.jpg",
     "m": "exact",
@@ -29972,15 +29850,7 @@ window.TEAFaiData = (function () {
     "ja": "インド",
     "code": "in"
   },
-  "black-yeongdeok": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
+  
   "dark-fuzhuan": {
     "ko": "중국",
     "en": "China",
