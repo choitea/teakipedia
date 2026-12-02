@@ -3214,6 +3214,71 @@
       .catch(function () {});
   }
 
+
+  /* 광고 배너 (data/banners.json) — 유료 광고 슬롯입니다.
+     배너가 없으면 슬롯이 숨겨진 채로 화면에 아무 변화가 없고,
+     광고주가 생기면 banners.json 에 항목만 추가해 게시합니다 (앱 업데이트 불필요).
+     항목: {id, img, url, alt:{ko,en,...}, placement:"store"|"guide", starts, ends, sponsor}
+     starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
+  var BANNERS_KEY = "teafai.banners.v1";
+  var BANNERS = null;
+  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама" };
+
+  function loadBanners() {
+    try {
+      var raw = localStorage.getItem(BANNERS_KEY);
+      if (raw) BANNERS = JSON.parse(raw);
+    } catch (e) {}
+    renderBanners();
+    if (!("fetch" in window) || location.protocol === "file:") return;
+    readJson("data/banners.json", BANNERS_KEY)
+      .then(function (data) {
+        if (data && data.banners) {
+          BANNERS = data;
+          renderBanners();
+        }
+      })
+      .catch(function () {});
+  }
+
+  function activeBanners(place) {
+    if (!BANNERS || !BANNERS.banners) return [];
+    var today = new Date();
+    var t = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
+    return BANNERS.banners.filter(function (b) {
+      if (!b || !b.img || !b.url) return false;
+      if ((b.placement || "store") !== place) return false;
+      if (b.starts && t < b.starts) return false;
+      if (b.ends && t > b.ends) return false;
+      return true;
+    });
+  }
+
+  function renderBanners() {
+    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"]].forEach(function (pair) {
+      var slot = $(pair[0]);
+      if (!slot) return;
+      var list = activeBanners(pair[1]);
+      if (!list.length) {
+        slot.hidden = true;
+        slot.innerHTML = "";
+        return;
+      }
+      var label = AD_LABEL[lang] || AD_LABEL.en;
+      slot.innerHTML = list
+        .map(function (b) {
+          var alt = b.alt ? b.alt[lang] || b.alt.ko || b.alt.en || "" : "";
+          return (
+            '<a class="ad-banner" href="' + esc(b.url) + '" target="_blank" rel="noopener sponsored">' +
+            '<img src="' + esc(b.img) + '" alt="' + esc(alt) + '" loading="lazy" />' +
+            '<span class="ad-badge">' + esc(label) + "</span></a>"
+          );
+        })
+        .join("");
+      slot.hidden = false;
+    });
+  }
+
   function renderFeatureSections() {
     renderBagFilters();
     renderBagList();
@@ -5233,6 +5298,7 @@
     L.mountSwitcher($("#langSwitch"), lang, setLang);
     syncLangUI();
     rerender();
+    renderBanners();
     syncHeaderHeight();
   }
 
@@ -5314,6 +5380,7 @@
     loadPartnerData();
     loadFeatureData();
     loadNewsData();
+    loadBanners();
     if (window.TeaFaiExtra) window.TeaFaiExtra.init();
 
     document.title = titleFor(currentView);
