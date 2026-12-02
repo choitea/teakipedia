@@ -340,7 +340,7 @@ def main():
         and result["msGroups"] == 8
         and result["pinnedOrder"] == "hongkong-first"
         and result["pinnedHtml"] > 200
-        and result["pinnedThumbs"] == 0
+        and result["pinnedThumbs"] == 2
         and result["partnerShopsText"] is True
         and shop_ok
     )

@@ -2161,7 +2161,8 @@ html[lang="zh-TW"] .quiz-q {
 .sc-photo {
   width: calc(100% + 30px);
   margin: -14px -15px 6px;
-  height: 158px;
+  height: auto;
+  max-height: 360px;
   object-fit: cover;
   display: block;
   border-radius: 17px 17px 0 0;
