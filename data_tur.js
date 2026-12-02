@@ -88,7 +88,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 Tayvan oolong betel cevizi çiçeği Mingjian"
   },
   "green-thainguyen": {
-    "name": "Thai Nguyen Yeşil Çayı",
+    "name": "Thai Nguyen",
     "oneLine": "Vietnam'ın 'ilk ünlü çayı' dediği Thai Nguyen yeşil çayı — tavada kavrulmuş ve elle kıvrılmış, kavrulmuş yeşil bir koku ve burukluktan tatlılığa dönen bir bitiş.",
     "oxidation": "%0",
     "ratioNote": "150 ml'ye 3 g",

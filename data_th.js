@@ -88,7 +88,7 @@ window.TEAFaiDataTh = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 อู่หลง ไต้หวัน ดอกหมาก Mingjian"
   },
   "green-thainguyen": {
-    "name": "ชาเขียว Thai Nguyen",
+    "name": "Thai Nguyen",
     "oneLine": "ชาเขียวแห่ง Thai Nguyen ที่เวียดนามเรียกว่า 'ชาดังอันดับหนึ่ง' — คั่วในกระทะและบิดด้วยมือ มีกลิ่นหอมเขียวคั่ว และรสชาติเปลี่ยนจากฝาดเป็นหวานในตอนท้าย",
     "oxidation": "0%",
     "ratioNote": "3 g ต่อ 150 ml",

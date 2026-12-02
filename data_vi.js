@@ -88,7 +88,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 ô long Đài Loan hoa cau Mingjian"
   },
   "green-thainguyen": {
-    "name": "Trà xanh Thai Nguyen",
+    "name": "Thai Nguyen",
     "oneLine": "Trà xanh của Thai Nguyen, nơi Việt Nam gọi là 'danh trà đệ nhất' — sao chảo và xoắn tay, với hương xanh rang và hậu vị chuyển từ chát sang ngọt.",
     "oxidation": "0%",
     "ratioNote": "3 g cho 150 ml",

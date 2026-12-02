@@ -88,7 +88,7 @@ window.TEAFaiDataHi = (function () {
     "keywords": "Cui Yu Tsui Yu TTES No.13 ताइवान ऊलोंग सुपारी फूल Mingjian"
   },
   "green-thainguyen": {
-    "name": "Thai Nguyen हरी चाय",
+    "name": "Thai Nguyen",
     "oneLine": "Thai Nguyen की हरी चाय, जिसे वियतनाम अपनी 'पहली प्रसिद्ध चाय' कहता है — कड़ाही में सेंकी और हाथ से मरोड़ी गई, भुनी हरी खुशबू के साथ और अंत में कसैलेपन से मिठास में बदलती हुई।",
     "oxidation": "0%",
     "ratioNote": "150 ml में 3 g",
