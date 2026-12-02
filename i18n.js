@@ -11388,7 +11388,7 @@ window.TEAFaiI18N = (function () {
 
   /* ── 2026-12-02 V41: 회원 권한 표기 현행화 (다우 제품 검색·다실 대표사진 1장·다원 3장) ── */
   var V41 = {
-    "ko": {"member.personalF3": "입점 파트너 지도, 정보, 메뉴, 제품 검색", "member.teahouseF3": "내 사업장 지도·정보·메뉴 업로드 (대표사진 1장)", "member.makerF2": "차 백과 잎차·티백, 스토어 제품 업로드", "member.makerF3": "내 매장 대표사진 3장까지 등록", "upload.shopPhotosHintOne": "매장 사진은 1장까지 올릴 수 있어요", "upload.shopPhotosMaxOne": "사진은 1장만 선택할 수 있어요"},
+    "ko": {"member.personalF3": "입점 파트너 지도, 정보, 메뉴, 제품 검색", "member.teahouseF3": "내 사업장 지도·정보·메뉴 업로드 (대표사진 1장)", "member.makerF2": "차 백과에 내 잎차·티백, 스토어에 내 제품 업로드", "member.makerF3": "내 매장 대표사진 3장까지 등록", "upload.shopPhotosHintOne": "매장 사진은 1장까지 올릴 수 있어요", "upload.shopPhotosMaxOne": "사진은 1장만 선택할 수 있어요"},
     "en": {"member.personalF3": "Partner maps, info, menus and product search", "member.teahouseF3": "Upload your shop's map listing, info and menu (1 profile photo)", "member.makerF2": "Add leaf teas & tea bags to the encyclopedia, products to the store", "member.makerF3": "Up to 3 profile photos for your shop", "upload.shopPhotosHintOne": "You can add 1 shop photo", "upload.shopPhotosMaxOne": "Only 1 photo can be selected"},
     "zh-CN": {"member.personalF3": "入驻伙伴地图、信息、菜单和产品搜索", "member.teahouseF3": "上传本店地图、信息和菜单（1张主图）", "member.makerF2": "把散茶、茶包上架到茶百科，产品上架到商店", "member.makerF3": "本店主图最多3张", "upload.shopPhotosHintOne": "店铺照片最多可上传1张", "upload.shopPhotosMaxOne": "只能选择1张照片"},
     "zh-TW": {"member.personalF3": "入駐夥伴地圖、資訊、菜單和產品搜尋", "member.teahouseF3": "上傳本店地圖、資訊和菜單（1張主圖）", "member.makerF2": "把散茶、茶包上架到茶百科，產品上架到商店", "member.makerF3": "本店主圖最多3張", "upload.shopPhotosHintOne": "店鋪照片最多可上傳1張", "upload.shopPhotosMaxOne": "只能選擇1張照片"},

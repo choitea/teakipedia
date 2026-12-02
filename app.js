@@ -474,12 +474,22 @@
       });
       out += "</div>";
     }
+    var merged = [];
     cats.forEach(function (pair) {
-      var items = arts.filter(function (x) {
-        return x.cat === pair[0];
-      });
-      if (!items.length) return;
-      out += '<h2 class="culture-cat">' + esc(pair[1]) + '</h2><div class="culture-grid">';
+      arts
+        .filter(function (x) {
+          return x.cat === pair[0];
+        })
+        .forEach(function (x) {
+          merged.push(x);
+        });
+    });
+    if (merged.length) {
+      var items = merged;
+      out +=
+        '<h2 class="culture-cat">' +
+        esc(t("culture.cat.basics")) +
+        '</h2><div class="culture-grid">';
       items.forEach(function (x) {
         out +=
           '<button type="button" class="culture-card" data-culture="' +
@@ -493,7 +503,7 @@
           "</span></span></button>";
       });
       out += "</div>";
-    });
+    }
     listEl.innerHTML = out;
     $$("[data-culture]", listEl).forEach(function (btn) {
       btn.addEventListener("click", function () {
