@@ -229,14 +229,14 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 사업자등록증 파일 업로드 (Storage: business-certs 버킷) ----------
      버킷이 없거나 정책이 닫혀 있으면 조용히 실패를 돌려주고, 신청 자체는
      파일 없이 진행됩니다. 이미지는 앱이 줄인 JPEG(dataUrl)를 올립니다. */
-  function uploadBizCert(file, dataUrl) {
+  function uploadToBucket(file, dataUrl, folder) {
     if (!isConfigured() || !file || typeof fetch !== "function") {
       return Promise.resolve({ ok: false, reason: "not_ready" });
     }
     var c = cfg();
     var base = String(c.url).replace(/\/+$/, "");
     var safe = String(file.name || "cert").replace(/[^\w.\-]+/g, "_").slice(-60);
-    var path = "certs/" + Date.now().toString(36) + "-" + safe;
+    var path = folder + "/" + Date.now().toString(36) + "-" + safe;
     var toBlob = dataUrl
       ? fetch(dataUrl).then(function (r) {
           return r.blob();
@@ -263,6 +263,16 @@ window.TeaFaiSupabase = (function () {
       .catch(function () {
         return { ok: false, reason: "network" };
       });
+  }
+
+  function uploadBizCert(file, dataUrl) {
+    return uploadToBucket(file, dataUrl, "certs");
+  }
+
+  /* ---------- 매장 사진 업로드 (Storage: business-certs 버킷, shop-photos 폴더) ----------
+     검수용으로만 쌓고, 노출 사진은 등록 단계에서 images/shops 로 옮깁니다. */
+  function uploadShopPhoto(file, dataUrl) {
+    return uploadToBucket(file, dataUrl, "shop-photos");
   }
 
   /* ---------- 새 티백 등록 (스마트렌즈) ---------- */
@@ -298,6 +308,7 @@ window.TeaFaiSupabase = (function () {
     if (e.place) lines.push("위치·지도: " + e.place);
     if (e.hours) lines.push("영업시간: " + e.hours);
     if (e.menu) lines.push("메뉴: " + e.menu);
+    if (e.photos && e.photos.length) lines.push("사진: " + e.photos.join(", "));
     var row = {
       shop_name: String(e.shopName || "").slice(0, 80) || "이름 없음",
       owner_name: "찻집 회원".slice(0, 40),
@@ -348,6 +359,7 @@ window.TeaFaiSupabase = (function () {
     reportRow: reportRow,
     submitApplication: submitApplication,
     uploadBizCert: uploadBizCert,
+    uploadShopPhoto: uploadShopPhoto,
     submitTeaBag: submitTeaBag,
     submitShopUpload: submitShopUpload,
     submitMakerProduct: submitMakerProduct,

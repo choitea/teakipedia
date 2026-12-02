@@ -2719,12 +2719,33 @@
       })
       .join("");
 
+    var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 3);
     return (
       '<article class="shop-card" data-slug="' +
       esc(shop.slug) +
       '">' +
-      (shop.photo
-        ? '<img class="sc-photo" src="' + esc(shop.photo) + '" alt="' + esc(name) + '" loading="lazy" />'
+      (shopPhotos.length
+        ? '<img class="sc-photo" src="' +
+          esc(shopPhotos[0]) +
+          '" alt="' +
+          esc(name) +
+          '" loading="lazy" />' +
+          (shopPhotos.length > 1
+            ? '<div class="sc-photo-row">' +
+              shopPhotos
+                .slice(1)
+                .map(function (p) {
+                  return (
+                    '<a href="' +
+                    esc(p) +
+                    '" target="_blank" rel="noopener"><img class="sc-photo-thumb" src="' +
+                    esc(p) +
+                    '" alt="" loading="lazy" /></a>'
+                  );
+                })
+                .join("") +
+              "</div>"
+            : "")
         : "") +
       '<div class="sc-top">' +
       (shop.pinned

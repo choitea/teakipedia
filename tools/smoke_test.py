@@ -217,6 +217,8 @@ CHECK = r"""
     out.pinnedHtml = pin.length;
     out.pinnedOrder = pin.indexOf('홍콩티') >= 0 ? 'hongkong-first' : 'missing';
     out.partnerShopsHtml = others ? others.innerHTML.length : -1;
+    out.pinnedThumbs = (pin.match(/sc-photo-thumb/g) || []).length;
+    out.otherThumbs = others ? (others.innerHTML.match(/sc-photo-thumb/g) || []).length : -1;
     out.partnerShopsText = others ? others.innerHTML.indexOf('준비 중') >= 0 : false;
     var othersHead = document.querySelector('#partnerOthersHead');
     out.othersHeadHidden = othersHead ? othersHead.hidden : null;
@@ -304,40 +306,41 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     ok = (
         not result["errors"]
-        and result["teas"] == 247
-        and result["teaWithPhoto"] == 247
-        and result["teaWithCountry"] == 247
+        and result["teas"] == 251
+        and result["teaWithPhoto"] == 251
+        and result["teaWithCountry"] == 251
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000
         and result["memberHtml"] > 100
         and result["lensHtml"] > 100
-        and result["leafCount"] == "247"
-        and result["teaIdsOk"] == 247
-        and result["cafTeas"] == 247
-        and result["yueCantonese"] == 247
-        and result["hiTeas"] == 247
-        and result["thTeas"] == 247
-        and result["viTeas"] == 247
-        and result["arTeas"] == 247
-        and result["indTeas"] == 247
-        and result["turTeas"] == 247
-        and result["esTeas"] == 247
-        and result["frTeas"] == 247
-        and result["msTeas"] == 247
-        and result["ruTeas"] == 247
-        and result["hiGroups"] == 7
-        and result["thGroups"] == 7
-        and result["viGroups"] == 7
-        and result["arGroups"] == 7
-        and result["indGroups"] == 7
-        and result["turGroups"] == 7
-        and result["siGroups"] == 7
-        and result["esGroups"] == 7
-        and result["frGroups"] == 7
-        and result["neGroups"] == 7
-        and result["msGroups"] == 7
+        and result["leafCount"] == "251"
+        and result["teaIdsOk"] == 251
+        and result["cafTeas"] == 251
+        and result["yueCantonese"] == 251
+        and result["hiTeas"] == 251
+        and result["thTeas"] == 251
+        and result["viTeas"] == 251
+        and result["arTeas"] == 251
+        and result["indTeas"] == 251
+        and result["turTeas"] == 251
+        and result["esTeas"] == 251
+        and result["frTeas"] == 251
+        and result["msTeas"] == 251
+        and result["ruTeas"] == 251
+        and result["hiGroups"] == 8
+        and result["thGroups"] == 8
+        and result["viGroups"] == 8
+        and result["arGroups"] == 8
+        and result["indGroups"] == 8
+        and result["turGroups"] == 8
+        and result["siGroups"] == 8
+        and result["esGroups"] == 8
+        and result["frGroups"] == 8
+        and result["neGroups"] == 8
+        and result["msGroups"] == 8
         and result["pinnedOrder"] == "hongkong-first"
         and result["pinnedHtml"] > 200
+        and result["pinnedThumbs"] == 0
         and result["partnerShopsText"] is True
         and shop_ok
     )
@@ -353,6 +356,7 @@ def main():
             "pinned": 0,
             "tier": 1,
             "name": {"ko": "테스트 찻집", "en": "Test tea room", "zh-CN": "测试茶馆", "zh-TW": "測試茶館", "ja": "テスト茶館", "yue": "測試茶館"},
+            "photos": ["images/shops/hongkongtea.jpg", "images/shops/hongkongtea.jpg", "images/shops/hongkongtea.jpg"],
             "region": {"ko": "서울 마포구", "en": "Mapo-gu, Seoul", "zh-CN": "首尔 麻浦区", "zh-TW": "首爾 麻浦區", "ja": "ソウル 麻浦区", "yue": "首爾 麻浦區"},
         }
     )
@@ -375,6 +379,7 @@ def main():
         and other["pinnedHtml"] > 200
         and other["partnerShopsHtml"] > 200
         and other["partnerShopsText"] is False
+        and other["otherThumbs"] == 2
         and other["othersHeadHidden"] is False
     )
     print(json.dumps({"other": {k: other[k] for k in ("pinnedOrder", "partnerShopsHtml", "partnerShopsText", "othersHeadHidden")}},

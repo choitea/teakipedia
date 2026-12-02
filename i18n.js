@@ -6418,6 +6418,11 @@ window.TEAFaiI18N = (function () {
     "pv.r3.k": "茶園會員商品登記",
     "pv.s6.body": "茶友會員、茶室會員、茶園會員嘅月費經 Google Play 應用內購買處理。付款方法同卡資料由 Google Play 處理，茶基百科唔會直接收或者存卡號。應用淨係讀 Google Play 講嘅訂閱狀態（買咗邊個商品、仲有冇效）嚟開會員等級，再將呢個等級存喺部機。取消訂閱同退款跟 Google Play 嘅政策同流程。"
   };
+  var YUE13 = {
+    "upload.shopPhotos": "舖頭相",
+    "upload.shopPhotosHint": "舖頭相最多可以上傳3張",
+    "upload.shopPhotosMax": "相最多揀3張"
+  };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
     "a11y.filter": "تصفية حسب نوع الشاي",
@@ -11354,7 +11359,26 @@ window.TEAFaiI18N = (function () {
     "ru": {"member.personal": "Друг чая", "member.teahouse": "Чайная", "member.maker": "Чайный сад", "member.teahouseF1": "Всё из уровня «Друг чая»", "member.makerF1": "Всё из уровня «Чайная»", "member.lockBody": "Список партнёрских чайных и поиск по карте страны входят в подписку. Участники уровней «Чайная» и «Чайный сад» могут сами загружать свой магазин и товары.", "member.gateShop": "Самостоятельное добавление данных магазина доступно с уровня «Чайная».", "member.gateProduct": "Самостоятельное добавление товаров доступно с уровня «Чайный сад».", "partner.lead": "Чайные, работающие с Teakipedia. Наш главный партнёр Hong Kong Tea открыт для всех; полный список и карта открыты для членов «Друг чая» и выше.", "partner.applyNote": "Заявка бесплатна. Показ и управление магазином — с уровня «Чайная».", "upload.shopLead": "Добавьте ваше местоположение, данные и меню в список партнёров и на карту (уровень «Чайная» и выше).", "upload.prodLead": "Внесите свои листья, пакетики, утварь и другое в базу данных приложения (уровень «Чайный сад»).", "upload.soonBody": "Участники уровня «Чайная» могут добавлять данные магазина, а участники уровня «Чайный сад» — ещё и свои товары, прямо в приложении. Ещё не участник? Можно подать заявку через «Зарегистрировать мой магазин» ниже.", "pv.s6.body": "Ежемесячные планы для участников «Друг чая», «Чайная» и «Чайный сад» обрабатываются через биллинг в приложении Google Play. Google Play обрабатывает способ оплаты и данные карт; Teakipedia никогда не получает и не хранит номер карты. Приложение только читает состояние подписки, о котором сообщает Google Play (купленный продукт и его действительность), чтобы разблокировать уровень членства, и хранит этот уровень на вашем устройстве. Отмена и возвраты следуют политикам и процедурам Google Play.", "pv.r3.k": "Запись продукта Чайного сада"}
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39];
+  /* ── 2026-12-02 V40: 매장 사진 최대 3장 업로드 ── */
+  var V40 = {
+    "ko": {"upload.shopPhotos": "매장 사진", "upload.shopPhotosHint": "매장 사진은 최대 3장까지 올릴 수 있어요", "upload.shopPhotosMax": "사진은 최대 3장까지만 선택할 수 있어요"},
+    "en": {"upload.shopPhotos": "Shop photos", "upload.shopPhotosHint": "Add up to 3 photos of your shop", "upload.shopPhotosMax": "You can select up to 3 photos"},
+    "zh-CN": {"upload.shopPhotos": "门店照片", "upload.shopPhotosHint": "最多可上传3张门店照片", "upload.shopPhotosMax": "最多只能选择3张照片"},
+    "zh-TW": {"upload.shopPhotos": "門店照片", "upload.shopPhotosHint": "最多可上傳3張門店照片", "upload.shopPhotosMax": "最多只能選擇3張照片"},
+    "ja": {"upload.shopPhotos": "店舗の写真", "upload.shopPhotosHint": "店舗の写真は最大3枚まで追加できます", "upload.shopPhotosMax": "写真は最大3枚まで選択できます"},
+    "hi": {"upload.shopPhotos": "दुकान की तस्वीरें", "upload.shopPhotosHint": "अपनी दुकान की अधिकतम 3 तस्वीरें जोड़ें", "upload.shopPhotosMax": "आप अधिकतम 3 तस्वीरें चुन सकते हैं"},
+    "th": {"upload.shopPhotos": "รูปภาพร้าน", "upload.shopPhotosHint": "เพิ่มรูปภาพร้านได้สูงสุด 3 รูป", "upload.shopPhotosMax": "เลือกรูปได้สูงสุด 3 รูป"},
+    "vi": {"upload.shopPhotos": "Ảnh cửa hàng", "upload.shopPhotosHint": "Thêm tối đa 3 ảnh cửa hàng", "upload.shopPhotosMax": "Bạn chỉ có thể chọn tối đa 3 ảnh"},
+    "ar": {"upload.shopPhotos": "صور المتجر", "upload.shopPhotosHint": "أضف ما يصل إلى 3 صور لمتجرك", "upload.shopPhotosMax": "يمكنك اختيار ما يصل إلى 3 صور"},
+    "ind": {"upload.shopPhotos": "Foto toko", "upload.shopPhotosHint": "Tambahkan hingga 3 foto toko Anda", "upload.shopPhotosMax": "Anda dapat memilih hingga 3 foto"},
+    "tur": {"upload.shopPhotos": "Mağaza fotoğrafları", "upload.shopPhotosHint": "Mağazanızın en fazla 3 fotoğrafını ekleyin", "upload.shopPhotosMax": "En fazla 3 fotoğraf seçebilirsiniz"},
+    "es": {"upload.shopPhotos": "Fotos de la tienda", "upload.shopPhotosHint": "Añade hasta 3 fotos de tu tienda", "upload.shopPhotosMax": "Puedes seleccionar hasta 3 fotos"},
+    "fr": {"upload.shopPhotos": "Photos de la boutique", "upload.shopPhotosHint": "Ajoutez jusqu'à 3 photos de votre boutique", "upload.shopPhotosMax": "Vous pouvez sélectionner jusqu'à 3 photos"},
+    "ms": {"upload.shopPhotos": "Foto kedai", "upload.shopPhotosHint": "Tambah sehingga 3 foto kedai anda", "upload.shopPhotosMax": "Anda boleh memilih sehingga 3 foto"},
+    "ru": {"upload.shopPhotos": "Фото магазина", "upload.shopPhotosHint": "Добавьте до 3 фотографий вашего магазина", "upload.shopPhotosMax": "Можно выбрать не более 3 фотографий"}
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11380,6 +11404,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE10) merged[k] = YUE10[k];
       for (k in YUE11) merged[k] = YUE11[k];
       for (k in YUE12) merged[k] = YUE12[k];
+      for (k in YUE13) merged[k] = YUE13[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
