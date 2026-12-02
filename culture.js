@@ -8728,5 +8728,406 @@ window.TEAFaiCulture = [
    "blend-masala",
    "black-assam"
   ]
+ },
+ {
+  "id": "basics-grades",
+  "img": "images/culture/basics-grades.jpg",
+  "cat": "basics",
+  "title": {
+   "ko": "차 등급 읽기 — 오렌지 페코, BOPF가 뭐예요?",
+   "en": "Reading Tea Grades — What Are Orange Pekoe and BOPF?",
+   "zh-CN": "读懂茶叶等级——橙白毫与BOPF是什么？",
+   "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？",
+   "ja": "お茶の等級の読み方 — オレンジペコーとBOPFって何？",
+   "yue": "睇懂茶葉等級——橙白毫同BOPF係乜嘢？",
+   "hi": "चाय के ग्रेड पढ़ना — ऑरेंज पेको और BOPF क्या हैं?",
+   "th": "อ่านเกรดชา — Orange Pekoe กับ BOPF คืออะไร?",
+   "vi": "Đọc cấp hạng trà — Orange Pekoe và BOPF là gì?",
+   "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
+   "ind": "Membaca Grade Teh — Apa Itu Orange Pekoe dan BOPF?",
+   "tur": "Çay Derecelerini Okumak — Orange Pekoe ve BOPF Nedir?",
+   "es": "Cómo leer los grados del té — ¿Qué son Orange Pekoe y BOPF?",
+   "fr": "Lire les grades de thé — que sont l'Orange Pekoe et le BOPF ?",
+   "ms": "Membaca Gred Teh — Apakah Itu Orange Pekoe dan BOPF?",
+   "ru": "Как читать сорта чая — что такое Orange Pekoe и BOPF?"
+  },
+  "summary": {
+   "ko": "홍차 포장의 OP·FOP·BOPF는 품질 순위가 아니라 잎의 크기와 싹의 비율을 적은 표기예요. 등급 글자 읽는 법을 정리했습니다.",
+   "en": "The OP, FOP and BOPF on black-tea packets are not quality rankings — they record leaf size and the share of buds. Here is how to read the letters.",
+   "zh-CN": "红茶包装上的OP、FOP、BOPF不是品质排名，而是叶片大小与芽头比例的标记。这里整理读懂等级字母的方法。",
+   "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。",
+   "ja": "紅茶のパッケージに書かれたOP、FOP、BOPFは品質の順位ではなく、葉の大きさと芽の割合を示す表記です。等級の文字の読み方をまとめました。",
+   "yue": "紅茶包裝上面嘅OP、FOP、BOPF唔係品質排名，而係葉片大小同芽頭比例嘅標記。呢度整理點樣睇懂等級字母。",
+   "hi": "काली चाय के पैकेट पर लिखे OP, FOP और BOPF गुणवत्ता की रैंकिंग नहीं हैं — ये पत्ती के आकार और कलियों के अनुपात को दर्शाते हैं। यहाँ इन अक्षरों को पढ़ने का तरीका बताया गया है।",
+   "th": "OP, FOP และ BOPF บนซองชาดำไม่ใช่การจัดอันดับคุณภาพ แต่เป็นเครื่องหมายบอกขนาดใบและสัดส่วนของยอดอ่อน มาดูวิธีอ่านตัวอักษรเหล่านี้กัน",
+   "vi": "OP, FOP và BOPF trên gói trà đen không phải là xếp hạng chất lượng — chúng ghi lại kích thước lá và tỷ lệ búp. Đây là cách đọc các chữ cái này.",
+   "ar": "إن OP وFOP وBOPF المكتوبة على عبوات الشاي الأسود ليست ترتيبًا للجودة — بل تسجّل حجم الورقة ونسبة البراعم. إليك كيفية قراءة هذه الحروف.",
+   "ind": "OP, FOP, dan BOPF pada kemasan teh hitam bukanlah peringkat kualitas — melainkan catatan ukuran daun dan porsi pucuk. Berikut cara membaca huruf-huruf tersebut.",
+   "tur": "Siyah çay paketlerindeki OP, FOP ve BOPF bir kalite sıralaması değildir — yaprak boyutunu ve tomurcuk oranını kaydederler. İşte bu harfleri nasıl okuyacağınız.",
+   "es": "El OP, el FOP y el BOPF de los paquetes de té negro no son clasificaciones de calidad: registran el tamaño de la hoja y la proporción de brotes. Aquí te explicamos cómo leer las letras.",
+   "fr": "Les OP, FOP et BOPF sur les paquets de thé noir ne sont pas des classements de qualité : ils indiquent la taille des feuilles et la part de bourgeons. Voici comment lire ces lettres.",
+   "ms": "OP, FOP dan BOPF pada paket teh hitam bukanlah kedudukan kualiti — ia mencatatkan saiz daun dan nisbah pucuk. Berikut cara membaca huruf-huruf tersebut.",
+   "ru": "Буквы OP, FOP и BOPF на пачках чёрного чая — это не рейтинг качества: они обозначают размер листа и долю почек. Вот как читать эти буквы."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "등급은 맛이 아니라 '잎의 모양' 표기",
+     "p": "홍차 포장에서 만나는 오렌지 페코(Orange Pekoe), FOP, BOPF 같은 알파벳은 영국식 홍차 거래에서 자리 잡은 '등급(grade)' 표기입니다. 여기서 등급은 상·중·하 같은 품질 순위가 아니라, 만든 잎의 크기와 어린 싹(팁)이 얼마나 섞였는지를 알려 주는 약속이에요. 큰 온잎일수록 위쪽, 잘게 부순 잎일수록 아래쪽에 둡니다. '오렌지'는 과일 오렌지와 무관합니다 — 네덜란드 오라녜 왕가의 이름에서 왔다는 설이 널리 알려져 있어요."
+    },
+    {
+     "h": "온잎 사다리 — OP에서 SFTGFOP까지",
+     "p": "기준은 OP(오렌지 페코), 온잎 홍차의 기본 등급입니다. 여기에 글자가 붙을수록 싹의 비율과 정선 수준이 올라가요. FOP(플라워리 오렌지 페코)는 어린 싹이 섞인 것, GFOP의 G는 골든(금빛 싹), TGFOP의 T는 티피(팁이 많은), FTGFOP의 F는 파이니스트(가장 고운), SFTGFOP의 S는 스페셜이라는 뜻입니다. 끝에 붙는 숫자 1은 같은 다원 안에서 상위 로트라는 뜻인 경우가 많아요. 다만 이 사다리는 주로 인도·스리랑카식 표기이고, 글자가 길다고 무조건 더 맛있는 차는 아닙니다."
+    },
+    {
+     "h": "부순 잎의 등급 — BOP, 패닝, 더스트",
+     "p": "BOP(브로큰 오렌지 페코)는 온잎을 잘게 부순 등급입니다. 여기서 더 작아지면 BOPF(브로큰 오렌지 페코 패닝스), 패닝스(Fannings), 더스트(Dust) 순으로 내려가요. 작은 잎은 빨리, 진하게 우러나 티백과 밀크티, CTC 홍차에 널리 쓰입니다. 등급이 낮다고 품질이 나쁜 것이 아니라 용도가 다른 거예요 — 아침에 진한 한 잔이 필요하면 오히려 부순 잎이 제격입니다."
+    },
+    {
+     "h": "나라마다 다른 표기",
+     "p": "이 알파벳 등급은 인도 아쌈·다즐링과 스리랑카(실론) 홍차가 중심입니다. 중국과 대만은 특급·일급 같은 자체 표기와 품종·산지 이름을 앞세우고, 녹차는 등급 글자보다 수확 시기(명전, 우전)와 품종으로 말하는 경우가 많아요. 일본차도 센차·교쿠로처럼 차의 종류 자체가 구분의 기준입니다. 그래서 등급 표기는 '홍차, 그중에서도 남아시아식 홍차'의 언어로 이해하면 됩니다."
+    },
+    {
+     "h": "등급표 똑똑하게 읽는 법",
+     "p": "포장에서 등급을 볼 때는 세 가지를 함께 보세요. 첫째, 등급은 잎의 형태일 뿐 맛의 보증이 아닙니다. 둘째, 같은 OP라도 산지와 수확 시즌(퍼스트 플러시, 세컨드 플러시)에 따라 맛이 크게 갈려요. 셋째, 우릴 방식에 맞는 크기를 고르는 것이 핵심입니다 — 천천히 우리는 잎차는 온잎 등급, 빠르고 진하게 마실 차는 브로큰·패닝 등급이 어울려요."
+    }
+   ],
+   "en": [
+    {
+     "h": "Grades describe the leaf's shape, not its taste",
+     "p": "The letters on black-tea packets — Orange Pekoe, FOP, BOPF — are 'grades' settled in the British tea trade. A grade here is not a quality ranking like high, medium and low; it is a code for the size of the made leaf and how much young bud (tip) is mixed in. Large whole leaves sit at the top, finely broken leaves at the bottom. 'Orange' has nothing to do with the fruit — the widely told story traces it to the Dutch House of Orange."
+    },
+    {
+     "h": "The whole-leaf ladder — OP up to SFTGFOP",
+     "p": "The baseline is OP (Orange Pekoe), the standard whole-leaf grade. Each added letter raises the share of buds and the care in sorting. FOP (Flowery Orange Pekoe) includes young buds; the G in GFOP is Golden (golden tips), the T in TGFOP is Tippy (rich in tips), the F in FTGFOP is Finest, and the S in SFTGFOP is Special. A trailing 1 usually marks the better lot within one garden. But this ladder is mainly the Indian and Sri Lankan system — a longer string of letters does not automatically mean a tastier tea."
+    },
+    {
+     "h": "Broken-leaf grades — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) is whole leaf broken small. Smaller still come BOPF (Broken Orange Pekoe Fannings), then Fannings, then Dust. Small leaves infuse fast and strong, so they fill tea bags, milk teas and CTC black teas. A lower rung is not worse quality — it is a different job: when you want a strong cup in the morning, broken leaf is exactly right."
+    },
+    {
+     "h": "Every country writes it differently",
+     "p": "These letter grades centre on Indian Assam and Darjeeling and on Sri Lankan (Ceylon) black tea. China and Taiwan put their own marks (special grade, first grade) and cultivar and origin names first; green teas are spoken of by picking season (before Qingming, before the rains) and cultivar more than by grade letters. In Japan, the kind of tea itself — sencha, gyokuro — is the classification. So read letter grades as the language of black tea, above all South Asian black tea."
+    },
+    {
+     "h": "How to read a grade mark wisely",
+     "p": "When you meet a grade on a packet, keep three things in mind. First, a grade describes the leaf's form, not a promise of flavour. Second, two OPs can taste very different depending on origin and picking season (first flush, second flush). Third, match the size to how you brew: whole-leaf grades for slow loose-leaf brewing, broken and fannings grades for a fast, strong cup."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "等级记的是叶形，不是味道",
+     "p": "红茶包装上的橙白毫（Orange Pekoe）、FOP、BOPF等字母，是英国红茶贸易中定型的'等级（grade）'标记。这里的等级不是上、中、下那样的品质排名，而是说明做好的叶片大小、以及嫩芽（芽尖）混入多少的约定。完整的大叶排在上面，细碎的叶片排在下面。'橙（Orange）'与水果橙子无关——普遍的说法是它源自荷兰奥兰治王室之名。"
+    },
+    {
+     "h": "整叶阶梯——从OP到SFTGFOP",
+     "p": "基准是OP（橙白毫），整叶红茶的基本等级。字母越往上加，芽头比例与精选程度越高。FOP（花香橙白毫）混有嫩芽；GFOP的G是Golden（金色芽头），TGFOP的T是Tippy（多芽尖），FTGFOP的F是Finest（最精细），SFTGFOP的S是Special（特级）。末尾的数字1多表示同一茶园中较好的批次。不过这套阶梯主要是印度与斯里兰卡的标记法，字母越长并不等于茶越好喝。"
+    },
+    {
+     "h": "碎叶等级——BOP、碎末与粉末",
+     "p": "BOP（碎橙白毫）是把整叶切碎的等级。再小下去依次是BOPF（碎橙白毫碎末）、Fannings（碎末）、Dust（粉末）。小叶片出汤快、滋味浓，广泛用于茶包、奶茶和CTC红茶。等级低不代表品质差，而是用途不同——早上想喝浓烈的一杯，碎叶反而正合适。"
+    },
+    {
+     "h": "各国标记各不相同",
+     "p": "这套字母等级以印度阿萨姆、大吉岭和斯里兰卡（锡兰）红茶为中心。中国与台湾更看重特级、一级等自有标记以及品种与产地之名；绿茶也多以采摘时节（明前、雨前）和品种来论，而不是等级字母。日本茶则以煎茶、玉露等茶类本身作为区分。所以把等级字母理解为'红茶、尤其是南亚红茶'的语言就好。"
+    },
+    {
+     "h": "聪明读懂等级标记",
+     "p": "看包装上的等级时，请同时记住三点。第一，等级只是叶形，不是味道的保证。第二，同为OP，产地与采摘季节（头水、二水）不同，味道可以差很多。第三，按冲泡方式选大小：慢慢泡的散茶选整叶等级，想快速喝浓茶就选碎叶与碎末等级。"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "等級記的是葉形，不是味道",
+     "p": "紅茶包裝上的橙白毫（Orange Pekoe）、FOP、BOPF等字母，是英國紅茶貿易中定型的'等級（grade）'標記。這裡的等級不是上、中、下那樣的品質排名，而是說明做好的葉片大小、以及嫩芽（芽尖）混入多少的約定。完整的大葉排在上面，細碎的葉片排在下面。'橙（Orange）'與水果橙子無關——普遍的說法是它源自荷蘭奧蘭治王室之名。"
+    },
+    {
+     "h": "整葉階梯——從OP到SFTGFOP",
+     "p": "基準是OP（橙白毫），整葉紅茶的基本等級。字母越往上加，芽頭比例與精選程度越高。FOP（花香橙白毫）混有嫩芽；GFOP的G是Golden（金色芽頭），TGFOP的T是Tippy（多芽尖），FTGFOP的F是Finest（最精細），SFTGFOP的S是Special（特級）。末尾的數字1多表示同一茶園中較好的批次。不過這套階梯主要是印度與斯里蘭卡的標記法，字母越長並不等於茶越好喝。"
+    },
+    {
+     "h": "碎葉等級——BOP、碎末與粉末",
+     "p": "BOP（碎橙白毫）是把整葉切碎的等級。再小下去依次是BOPF（碎橙白毫碎末）、Fannings（碎末）、Dust（粉末）。小葉片出湯快、滋味濃，廣泛用於茶包、奶茶和CTC紅茶。等級低不代表品質差，而是用途不同——早上想喝濃烈的一杯，碎葉反而正合適。"
+    },
+    {
+     "h": "各國標記各不相同",
+     "p": "這套字母等級以印度阿薩姆、大吉嶺和斯里蘭卡（錫蘭）紅茶為中心。中國與台灣更看重特級、一級等自有標記以及品種與產地之名；綠茶也多以採摘時節（明前、雨前）和品種來論，而不是等級字母。日本茶則以煎茶、玉露等茶類本身作為區分。所以把等級字母理解為'紅茶、尤其是南亞紅茶'的語言就好。"
+    },
+    {
+     "h": "聰明讀懂等級標記",
+     "p": "看包裝上的等級時，請同時記住三點。第一，等級只是葉形，不是味道的保證。第二，同為OP，產地與採摘季節（頭水、二水）不同，味道可以差很多。第三，按沖泡方式選大小：慢慢泡的散茶選整葉等級，想快速喝濃茶就選碎葉與碎末等級。"
+    }
+   ],
+   "ja": [
+    {
+     "h": "等級は味ではなく「葉の形」の表記",
+     "p": "紅茶のパッケージで見かけるオレンジペコー（Orange Pekoe）、FOP、BOPFといったアルファベットは、イギリスの紅茶取引で定着した「等級（グレード）」の表記です。ここでいう等級は上・中・下のような品質の順位ではなく、仕上がった葉の大きさと、若い芽（ティップ）がどれくらい混ざっているかを示す約束事です。大きなホールリーフ（全葉）ほど上に、細かく砕けた葉ほど下に置かれます。「オレンジ」は果物のオレンジとは無関係で、オランダのオラニエ家（House of Orange）の名に由来するという説が広く知られています。"
+    },
+    {
+     "h": "ホールリーフの階段 — OPからSFTGFOPまで",
+     "p": "基準はOP（Orange Pekoe）で、ホールリーフ紅茶の標準的な等級です。文字が加わるごとに、芽の割合と選別の丁寧さが上がります。FOP（Flowery Orange Pekoe）は若い芽を含むもの、GFOPのGはGolden（金色の芽）、TGFOPのTはTippy（ティップが豊富）、FTGFOPのFはFinest（最上）、SFTGFOPのSはSpecial（特別）を意味します。末尾に付く数字の1は、同じ茶園の中で上位のロットを指すことが多いものです。ただしこの階段は主にインドとスリランカの方式で、文字が長いからといって必ずしもおいしいお茶とは限りません。"
+    },
+    {
+     "h": "砕けた葉の等級 — BOP、ファニングス、ダスト",
+     "p": "BOP（Broken Orange Pekoe）は、ホールリーフを小さく砕いた等級です。さらに小さくなると、BOPF（Broken Orange Pekoe Fannings）、Fannings（ファニングス）、Dust（ダスト）の順に下がります。小さい葉は速く濃く抽出できるため、ティーバッグやミルクティー、CTC紅茶に広く使われます。段が低いからといって品質が劣るのではなく、用途が違うだけです — 朝に濃い一杯がほしいときは、むしろ砕けた葉がぴったりです。"
+    },
+    {
+     "h": "国ごとに違う表記",
+     "p": "このアルファベット等級の中心は、インドのアッサムとダージリン、そしてスリランカ（セイロン）の紅茶です。中国と台湾は特級・一級といった独自の表記と、品種や産地の名を前面に出します。緑茶は等級の文字よりも、摘採の時期（清明前、雨前）や品種で語られることが多いものです。日本茶では、煎茶や玉露といったお茶の種類そのものが分類の基準になります。つまり等級の文字は「紅茶、とりわけ南アジアの紅茶」の言葉として理解するとよいでしょう。"
+    },
+    {
+     "h": "等級表記を賢く読むコツ",
+     "p": "パッケージで等級を見たら、三つのことを一緒に考えてください。第一に、等級は葉の形を示すだけで、味の保証ではありません。第二に、同じOPでも産地と摘採シーズン（ファーストフラッシュ、セカンドフラッシュ）によって味は大きく変わります。第三に、淹れ方に合った大きさを選ぶことが大切です — ゆっくり淹れるリーフティーにはホールリーフの等級、速く濃く飲みたいときはブロークンやファニングスの等級が向いています。"
+    }
+   ],
+   "yue": [
+    {
+     "h": "等級記嘅係葉形，唔係味道",
+     "p": "紅茶包裝上面嘅橙白毫（Orange Pekoe）、FOP、BOPF等字母，係英國紅茶貿易入面定型嘅「等級（grade）」標記。呢度嘅等級唔係上、中、下咁樣嘅品質排名，而係一個約定，講明做好嘅葉片有幾大、同埋有幾多嫩芽（芽尖）混咗入去。完整嘅大葉排喺上面，細碎嘅葉片排喺下面。「橙（Orange）」同生果橙冇關係——普遍嘅講法係佢源自荷蘭奧蘭治王室個名。"
+    },
+    {
+     "h": "成葉階梯——由OP到SFTGFOP",
+     "p": "基準係OP（橙白毫），成葉紅茶嘅基本等級。字母越加越多，芽頭比例同精選程度就越高。FOP（花香橙白毫）混有嫩芽；GFOP嘅G係Golden（金色芽頭），TGFOP嘅T係Tippy（多芽尖），FTGFOP嘅F係Finest（最精細），SFTGFOP嘅S係Special（特級）。尾巴嘅數字1多數表示同一個茶園入面較好嘅批次。不過呢套階梯主要係印度同斯里蘭卡嘅標記法，字母越長並唔等於杯茶越好飲。"
+    },
+    {
+     "h": "碎葉等級——BOP、碎末同粉末",
+     "p": "BOP（碎橙白毫）係將成葉切碎嘅等級。再細落去依次係BOPF（碎橙白毫碎末）、Fannings（碎末）、Dust（粉末）。細葉片出湯快、味道濃，廣泛用喺茶包、奶茶同CTC紅茶度。等級低唔代表品質差，而係用途唔同——朝早想飲濃烈嘅一杯，碎葉反而啱啱好。"
+    },
+    {
+     "h": "各國標記各有唔同",
+     "p": "呢套字母等級以印度阿薩姆、大吉嶺同斯里蘭卡（錫蘭）紅茶為中心。中國同台灣就更睇重特級、一級等自家標記，同埋品種同產地個名；綠茶亦多數以採摘時節（明前、雨前）同品種嚟講，而唔係等級字母。日本茶就以煎茶、玉露等茶類本身嚟區分。所以將等級字母理解為「紅茶、尤其係南亞紅茶」嘅語言就得㗎喇。"
+    },
+    {
+     "h": "醒目睇懂等級標記",
+     "p": "睇包裝上面嘅等級嗰陣，請同時記住三點。第一，等級只係葉形，唔係味道嘅保證。第二，同樣係OP，產地同採摘季節（頭水、二水）唔同，味道可以差好遠。第三，按沖泡方式揀大小：慢慢泡嘅散茶揀成葉等級，想快啲飲濃茶就揀碎葉同碎末等級。"
+    }
+   ],
+   "hi": [
+    {
+     "h": "ग्रेड स्वाद नहीं, 'पत्ती का आकार' बताते हैं",
+     "p": "काली चाय के पैकेटों पर मिलने वाले अक्षर — Orange Pekoe, FOP, BOPF — ब्रिटिश चाय व्यापार में तय हुए 'ग्रेड' हैं। यहाँ ग्रेड का मतलब ऊँचा, मध्यम और नीचा जैसी गुणवत्ता रैंकिंग नहीं है; यह बनी हुई पत्ती के आकार और उसमें मिली युवा कली (टिप) की मात्रा का एक कोड है। बड़ी साबुत पत्तियाँ सबसे ऊपर होती हैं, बारीक टूटी पत्तियाँ सबसे नीचे। 'Orange' का फल संतरे से कोई लेना-देना नहीं है — व्यापक रूप से सुनाई जाने वाली कहानी इसे डच House of Orange से जोड़ती है।"
+    },
+    {
+     "h": "साबुत पत्ती की सीढ़ी — OP से SFTGFOP तक",
+     "p": "आधार OP (Orange Pekoe) है, जो मानक साबुत-पत्ती ग्रेड है। हर जुड़ा अक्षर कलियों की हिस्सेदारी और छँटाई की सावधानी को बढ़ाता है। FOP (Flowery Orange Pekoe) में युवा कलियाँ शामिल होती हैं; GFOP का G यानी Golden (सुनहरी कलियाँ), TGFOP का T यानी Tippy (टिप्स से भरपूर), FTGFOP का F यानी Finest, और SFTGFOP का S यानी Special। अंत में आने वाला 1 आमतौर पर एक ही बागान के भीतर बेहतर लॉट को दर्शाता है। लेकिन यह सीढ़ी मुख्य रूप से भारतीय और श्रीलंकाई प्रणाली है — अक्षरों की लंबी शृंखला का मतलब अपने आप यह नहीं कि चाय ज़्यादा स्वादिष्ट होगी।"
+    },
+    {
+     "h": "टूटी पत्ती के ग्रेड — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) साबुत पत्ती को छोटा तोड़कर बनाया गया ग्रेड है। इससे भी छोटे क्रम में BOPF (Broken Orange Pekoe Fannings), फिर Fannings, फिर Dust आते हैं। छोटी पत्तियाँ तेज़ी से और गाढ़ा स्वाद देती हैं, इसलिए वे टी बैग, दूध वाली चाय और CTC काली चाय में भरी जाती हैं। निचला पायदान खराब गुणवत्ता नहीं है — उसका काम अलग है: जब सुबह एक कड़क कप चाहिए, तो टूटी पत्ती ही बिल्कुल सही होती है।"
+    },
+    {
+     "h": "हर देश इसे अलग ढंग से लिखता है",
+     "p": "ये अक्षर-ग्रेड भारतीय Assam और Darjeeling तथा श्रीलंकाई (Ceylon) काली चाय पर केंद्रित हैं। चीन और ताइवान अपने स्वयं के चिह्न (विशेष ग्रेड, प्रथम ग्रेड) तथा किस्म और मूल स्थान के नामों को आगे रखते हैं; हरी चाय की बात ग्रेड अक्षरों से ज़्यादा तुड़ाई के मौसम (Qingming से पहले, बारिश से पहले) और किस्म से होती है। जापान में चाय का प्रकार स्वयं — sencha, gyokuro — ही वर्गीकरण है। इसलिए अक्षर-ग्रेड को काली चाय की, और सबसे बढ़कर दक्षिण एशियाई काली चाय की भाषा के रूप में पढ़ें।"
+    },
+    {
+     "h": "ग्रेड चिह्न को समझदारी से कैसे पढ़ें",
+     "p": "जब पैकेट पर कोई ग्रेड देखें, तो तीन बातें ध्यान में रखें। पहली, ग्रेड पत्ती का रूप बताता है, स्वाद का वादा नहीं। दूसरी, मूल स्थान और तुड़ाई के मौसम (first flush, second flush) के आधार पर दो OP का स्वाद बहुत अलग हो सकता है। तीसरी, आकार को अपनी बनाने की विधि से मिलाएँ: धीरे-धीरे बनाई जाने वाली खुली पत्ती वाली चाय के लिए साबुत-पत्ती ग्रेड, और तेज़, कड़क कप के लिए टूटी और fannings ग्रेड।"
+    }
+   ],
+   "th": [
+    {
+     "h": "เกรดบอก 'รูปทรงของใบ' ไม่ใช่รสชาติ",
+     "p": "ตัวอักษรบนซองชาดำ — Orange Pekoe, FOP, BOPF — คือ 'เกรด' ที่กำหนดขึ้นในการค้าชาของอังกฤษ เกรดในที่นี้ไม่ใช่การจัดอันดับคุณภาพแบบสูง กลาง ต่ำ แต่เป็นรหัสบอกขนาดของใบชาที่ผลิตเสร็จ และปริมาณยอดอ่อน (tip) ที่ปนอยู่ ใบใหญ่เต็มใบอยู่ด้านบน ส่วนใบที่แตกเล็กอยู่ด้านล่าง คำว่า 'Orange' ไม่เกี่ยวกับผลส้มเลย — เรื่องเล่าที่แพร่หลายบอกว่ามาจากราชวงศ์ House of Orange ของเนเธอร์แลนด์"
+    },
+    {
+     "h": "บันไดใบเต็มใบ — จาก OP ถึง SFTGFOP",
+     "p": "จุดตั้งต้นคือ OP (Orange Pekoe) เกรดมาตรฐานของชาใบเต็มใบ ยิ่งเพิ่มตัวอักษร สัดส่วนของยอดอ่อนและความพิถีพิถันในการคัดแยกก็ยิ่งสูงขึ้น FOP (Flowery Orange Pekoe) มีส่วนผสมของยอดอ่อน ตัว G ใน GFOP คือ Golden (ยอดสีทอง) ตัว T ใน TGFOP คือ Tippy (ยอดอ่อนมาก) ตัว F ใน FTGFOP คือ Finest และตัว S ใน SFTGFOP คือ Special ส่วนเลข 1 ที่ต่อท้ายมักหมายถึงล็อตที่ดีกว่าภายในสวนชาเดียวกัน แต่บันไดนี้เป็นระบบของอินเดียและศรีลังกาเป็นหลัก — ตัวอักษรที่ยาวกว่าไม่ได้หมายความว่าชาจะอร่อยกว่าเสมอไป"
+    },
+    {
+     "h": "เกรดใบแตก — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) คือใบเต็มใบที่ทำให้แตกเป็นชิ้นเล็ก เล็กลงไปอีกคือ BOPF (Broken Orange Pekoe Fannings) แล้วจึงเป็น Fannings และ Dust ตามลำดับ ใบเล็กชงได้เร็วและเข้ม จึงถูกบรรจุในถุงชา ชานม และชาดำ CTC ขั้นที่ต่ำกว่าไม่ได้หมายถึงคุณภาพที่แย่กว่า แต่เป็นงานคนละแบบกัน — เมื่อต้องการชาเข้ม ๆ สักถ้วยในตอนเช้า ใบแตกนี่แหละที่เหมาะที่สุด"
+    },
+    {
+     "h": "แต่ละประเทศเขียนไม่เหมือนกัน",
+     "p": "เกรดตัวอักษรเหล่านี้มีศูนย์กลางอยู่ที่ชาดำ Assam และ Darjeeling ของอินเดีย และชาดำของศรีลังกา (Ceylon) ส่วนจีนและไต้หวันให้ความสำคัญกับเครื่องหมายของตนเอง (เกรดพิเศษ เกรดหนึ่ง) รวมถึงชื่อพันธุ์และแหล่งกำเนิดก่อน ชาเขียวมักพูดกันด้วยฤดูเก็บเกี่ยว (ก่อน Qingming ก่อนฤดูฝน) และพันธุ์ มากกว่าตัวอักษรเกรด ในญี่ปุ่น ชนิดของชาเอง — sencha, gyokuro — คือการจำแนก ดังนั้นให้อ่านเกรดตัวอักษรเป็นภาษาของชาดำ โดยเฉพาะชาดำเอเชียใต้"
+    },
+    {
+     "h": "วิธีอ่านเครื่องหมายเกรดอย่างชาญฉลาด",
+     "p": "เมื่อเจอเกรดบนซอง ให้จำสามสิ่งไว้ หนึ่ง เกรดอธิบายรูปทรงของใบ ไม่ใช่คำสัญญาเรื่องรสชาติ สอง ชา OP สองตัวอาจมีรสชาติต่างกันมาก ขึ้นอยู่กับแหล่งกำเนิดและฤดูเก็บเกี่ยว (first flush, second flush) สาม เลือกขนาดให้เข้ากับวิธีชงของคุณ: เกรดใบเต็มใบสำหรับการชงใบชาแบบช้า ๆ ส่วนเกรดใบแตกและ fannings สำหรับถ้วยที่เร็วและเข้ม"
+    }
+   ],
+   "vi": [
+    {
+     "h": "Cấp hạng mô tả hình dạng của lá, không phải hương vị",
+     "p": "Các chữ cái trên gói trà đen — Orange Pekoe, FOP, BOPF — là những 'cấp hạng' (grade) được định hình trong ngành buôn trà của Anh. Cấp hạng ở đây không phải là thứ hạng chất lượng kiểu cao, trung bình, thấp; đó là mã hiệu cho kích thước của lá trà thành phẩm và lượng búp non (tip) trộn trong đó. Lá nguyên lớn nằm ở trên, lá vỡ nhỏ nằm ở dưới. 'Orange' không liên quan gì đến quả cam — câu chuyện được kể rộng rãi cho rằng nó bắt nguồn từ House of Orange của Hà Lan."
+    },
+    {
+     "h": "Thang lá nguyên — từ OP đến SFTGFOP",
+     "p": "Mốc cơ bản là OP (Orange Pekoe), cấp lá nguyên tiêu chuẩn. Mỗi chữ cái thêm vào làm tăng tỷ lệ búp và sự kỹ lưỡng trong phân loại. FOP (Flowery Orange Pekoe) gồm các búp non; chữ G trong GFOP là Golden (búp vàng), chữ T trong TGFOP là Tippy (giàu búp), chữ F trong FTGFOP là Finest, và chữ S trong SFTGFOP là Special. Số 1 ở cuối thường đánh dấu lô tốt hơn trong cùng một vườn trà. Nhưng thang này chủ yếu là hệ thống của Ấn Độ và Sri Lanka — chuỗi chữ cái dài hơn không tự động có nghĩa là trà ngon hơn."
+    },
+    {
+     "h": "Các cấp lá vỡ — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) là lá nguyên được làm vỡ nhỏ. Nhỏ hơn nữa là BOPF (Broken Orange Pekoe Fannings), rồi Fannings, rồi Dust. Lá nhỏ pha nhanh và đậm, nên chúng được dùng trong trà túi lọc, trà sữa và trà đen CTC. Bậc thấp hơn không có nghĩa là chất lượng kém hơn — mà là một công việc khác: khi bạn muốn một tách trà đậm vào buổi sáng, lá vỡ chính là lựa chọn đúng đắn."
+    },
+    {
+     "h": "Mỗi nước viết một cách khác nhau",
+     "p": "Các cấp hạng bằng chữ cái này tập trung vào trà đen Assam và Darjeeling của Ấn Độ và trà đen Sri Lanka (Ceylon). Trung Quốc và Đài Loan đặt các ký hiệu riêng của mình (cấp đặc biệt, cấp một) cùng tên giống và tên vùng lên trước; trà xanh được nói đến bằng mùa hái (trước Qingming, trước mùa mưa) và giống nhiều hơn là bằng chữ cái cấp hạng. Ở Nhật Bản, chính loại trà — sencha, gyokuro — là sự phân loại. Vì vậy hãy đọc các cấp hạng bằng chữ cái như ngôn ngữ của trà đen, trên hết là trà đen Nam Á."
+    },
+    {
+     "h": "Cách đọc ký hiệu cấp hạng một cách khôn ngoan",
+     "p": "Khi gặp một cấp hạng trên gói trà, hãy ghi nhớ ba điều. Thứ nhất, cấp hạng mô tả hình dạng của lá, không phải lời hứa về hương vị. Thứ hai, hai loại OP có thể có vị rất khác nhau tùy thuộc vào vùng trồng và mùa hái (first flush, second flush). Thứ ba, hãy chọn kích thước phù hợp với cách pha của bạn: cấp lá nguyên cho cách pha lá rời chậm rãi, cấp lá vỡ và fannings cho một tách trà nhanh và đậm."
+    }
+   ],
+   "ar": [
+    {
+     "h": "الدرجات تصف شكل الورقة، لا طعمها",
+     "p": "الحروف الموجودة على عبوات الشاي الأسود — Orange Pekoe وFOP وBOPF — هي «درجات» (grades) استقرت في تجارة الشاي البريطانية. الدرجة هنا ليست ترتيبًا للجودة مثل عالٍ ومتوسط ومنخفض؛ بل هي رمز لحجم الورقة المصنّعة وكمية البراعم الصغيرة (tip) المخلوطة فيها. الأوراق الكاملة الكبيرة في الأعلى، والأوراق المكسّرة الناعمة في الأسفل. وكلمة «Orange» لا علاقة لها بفاكهة البرتقال — فالقصة المتداولة على نطاق واسع ترجعها إلى House of Orange الهولندية."
+    },
+    {
+     "h": "سلّم الأوراق الكاملة — من OP إلى SFTGFOP",
+     "p": "الأساس هو OP (Orange Pekoe)، درجة الورقة الكاملة القياسية. كل حرف يُضاف يرفع نسبة البراعم والعناية في الفرز. تشمل FOP (Flowery Orange Pekoe) براعم صغيرة؛ والحرف G في GFOP هو Golden (براعم ذهبية)، والحرف T في TGFOP هو Tippy (غني بالبراعم)، والحرف F في FTGFOP هو Finest، والحرف S في SFTGFOP هو Special. والرقم 1 في النهاية عادةً ما يميّز الدفعة الأفضل داخل الحديقة الواحدة. لكن هذا السلّم هو أساسًا نظام هندي وسريلانكي — فالسلسلة الأطول من الحروف لا تعني تلقائيًا شايًا ألذّ."
+    },
+    {
+     "h": "درجات الأوراق المكسّرة — BOP وFannings وDust",
+     "p": "إن BOP (Broken Orange Pekoe) هي ورقة كاملة مكسّرة إلى قطع صغيرة. والأصغر من ذلك تأتي BOPF (Broken Orange Pekoe Fannings)، ثم Fannings، ثم Dust. الأوراق الصغيرة تنقع بسرعة وبقوة، لذا تملأ أكياس الشاي وشاي الحليب وشاي CTC الأسود. الدرجة الأدنى لا تعني جودة أسوأ — بل هي مهمة مختلفة: عندما تريد كوبًا قويًا في الصباح، تكون الورقة المكسّرة هي الخيار الصحيح تمامًا."
+    },
+    {
+     "h": "كل بلد يكتبها بطريقته",
+     "p": "تتمحور درجات الحروف هذه حول شاي Assam وDarjeeling الهندي وشاي سريلانكا (Ceylon) الأسود. أما الصين وتايوان فتقدّمان علاماتهما الخاصة (الدرجة الخاصة، الدرجة الأولى) وأسماء الأصناف والمنشأ؛ ويُتحدث عن الشاي الأخضر بموسم القطف (قبل Qingming، قبل الأمطار) والصنف أكثر مما يُتحدث عنه بحروف الدرجات. وفي اليابان، نوع الشاي نفسه — sencha وgyokuro — هو التصنيف. لذا اقرأ درجات الحروف كلغة الشاي الأسود، وقبل كل شيء شاي جنوب آسيا الأسود."
+    },
+    {
+     "h": "كيف تقرأ علامة الدرجة بحكمة",
+     "p": "عندما تصادف درجة على عبوة، ضع ثلاثة أشياء في ذهنك. أولًا، الدرجة تصف شكل الورقة، وليست وعدًا بالنكهة. ثانيًا، قد يختلف طعم نوعين من OP اختلافًا كبيرًا بحسب المنشأ وموسم القطف (first flush، second flush). ثالثًا، طابِق الحجم مع طريقة تحضيرك: درجات الأوراق الكاملة للتحضير البطيء بأوراق سائبة، ودرجات الأوراق المكسّرة وfannings لكوب سريع وقوي."
+    }
+   ],
+   "ind": [
+    {
+     "h": "Grade menggambarkan bentuk daun, bukan rasanya",
+     "p": "Huruf-huruf pada kemasan teh hitam — Orange Pekoe, FOP, BOPF — adalah 'grade' yang ditetapkan dalam perdagangan teh Inggris. Grade di sini bukan peringkat kualitas seperti tinggi, sedang, dan rendah; melainkan kode untuk ukuran daun jadi dan seberapa banyak pucuk muda (tip) yang tercampur di dalamnya. Daun utuh yang besar berada di atas, daun yang dihancurkan halus berada di bawah. 'Orange' tidak ada hubungannya dengan buah jeruk — kisah yang banyak diceritakan menelusurinya ke House of Orange Belanda."
+    },
+    {
+     "h": "Tangga daun utuh — OP hingga SFTGFOP",
+     "p": "Dasarnya adalah OP (Orange Pekoe), grade daun utuh standar. Setiap huruf yang ditambahkan menaikkan porsi pucuk dan ketelitian dalam penyortiran. FOP (Flowery Orange Pekoe) mencakup pucuk muda; G pada GFOP adalah Golden (pucuk keemasan), T pada TGFOP adalah Tippy (kaya pucuk), F pada FTGFOP adalah Finest, dan S pada SFTGFOP adalah Special. Angka 1 di akhir biasanya menandai lot yang lebih baik dalam satu kebun yang sama. Namun tangga ini terutama merupakan sistem India dan Sri Lanka — rangkaian huruf yang lebih panjang tidak otomatis berarti teh yang lebih enak."
+    },
+    {
+     "h": "Grade daun patah — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) adalah daun utuh yang dipatahkan kecil. Lebih kecil lagi ada BOPF (Broken Orange Pekoe Fannings), lalu Fannings, lalu Dust. Daun kecil menyeduh dengan cepat dan kuat, sehingga mengisi kantong teh, teh susu, dan teh hitam CTC. Anak tangga yang lebih rendah bukan berarti kualitas lebih buruk — melainkan pekerjaan yang berbeda: ketika Anda menginginkan secangkir teh yang kuat di pagi hari, daun patah justru tepat."
+    },
+    {
+     "h": "Setiap negara menulisnya secara berbeda",
+     "p": "Grade huruf ini berpusat pada teh hitam Assam dan Darjeeling India serta teh hitam Sri Lanka (Ceylon). Tiongkok dan Taiwan mengedepankan tanda mereka sendiri (grade istimewa, grade satu) serta nama kultivar dan asal; teh hijau dibicarakan berdasarkan musim petik (sebelum Qingming, sebelum musim hujan) dan kultivar lebih daripada huruf grade. Di Jepang, jenis teh itu sendiri — sencha, gyokuro — adalah klasifikasinya. Jadi bacalah grade huruf sebagai bahasa teh hitam, terutama teh hitam Asia Selatan."
+    },
+    {
+     "h": "Cara membaca tanda grade dengan bijak",
+     "p": "Saat Anda menjumpai grade pada kemasan, ingatlah tiga hal. Pertama, grade menggambarkan bentuk daun, bukan janji rasa. Kedua, dua OP bisa terasa sangat berbeda tergantung asal dan musim petik (first flush, second flush). Ketiga, sesuaikan ukuran dengan cara Anda menyeduh: grade daun utuh untuk penyeduhan daun lepas yang perlahan, grade patahan dan fannings untuk secangkir teh yang cepat dan kuat."
+    }
+   ],
+   "tur": [
+    {
+     "h": "Dereceler yaprağın şeklini anlatır, tadını değil",
+     "p": "Siyah çay paketlerindeki harfler — Orange Pekoe, FOP, BOPF — İngiliz çay ticaretinde yerleşmiş 'derecelerdir'. Buradaki derece, yüksek, orta ve düşük gibi bir kalite sıralaması değildir; işlenmiş yaprağın boyutunun ve ne kadar genç tomurcuk (tip) karıştığının bir kodudur. Büyük bütün yapraklar en üstte, ince kırılmış yapraklar en altta yer alır. 'Orange' kelimesinin meyveyle hiçbir ilgisi yoktur — yaygın olarak anlatılan hikâye, onu Hollanda'nın Orange Hanedanı'na bağlar."
+    },
+    {
+     "h": "Bütün yaprak merdiveni — OP'den SFTGFOP'a",
+     "p": "Temel ölçü, standart bütün yaprak derecesi olan OP'dir (Orange Pekoe). Eklenen her harf, tomurcuk oranını ve ayıklamadaki özeni yükseltir. FOP (Flowery Orange Pekoe) genç tomurcuklar içerir; GFOP'taki G, Golden (altın uçlar), TGFOP'taki T, Tippy (uç bakımından zengin), FTGFOP'taki F, Finest ve SFTGFOP'taki S, Special demektir. Sondaki 1, genellikle aynı bahçe içindeki daha iyi partiyi işaret eder. Ancak bu merdiven esas olarak Hindistan ve Sri Lanka sistemidir — daha uzun bir harf dizisi, otomatik olarak daha lezzetli bir çay anlamına gelmez."
+    },
+    {
+     "h": "Kırık yaprak dereceleri — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe), küçük parçalara kırılmış bütün yapraktır. Daha da küçüğü BOPF (Broken Orange Pekoe Fannings), ardından Fannings, ardından Dust gelir. Küçük yapraklar hızlı ve güçlü demlenir, bu yüzden poşet çayları, sütlü çayları ve CTC siyah çayları doldururlar. Daha alttaki bir basamak daha kötü kalite demek değildir — farklı bir iştir: sabah güçlü bir fincan istediğinizde, kırık yaprak tam da doğru seçimdir."
+    },
+    {
+     "h": "Her ülke bunu farklı yazar",
+     "p": "Bu harf dereceleri, Hindistan'ın Assam ve Darjeeling çayları ile Sri Lanka (Ceylon) siyah çayı etrafında yoğunlaşır. Çin ve Tayvan kendi işaretlerini (özel derece, birinci derece) ile çeşit ve köken adlarını öne çıkarır; yeşil çaylar, derece harflerinden çok toplama mevsimiyle (Qingming öncesi, yağmurlar öncesi) ve çeşidiyle anılır. Japonya'da sınıflandırma, çayın türünün kendisidir — sencha, gyokuro. Yani harf derecelerini siyah çayın, her şeyden önce Güney Asya siyah çayının dili olarak okuyun."
+    },
+    {
+     "h": "Derece işaretini akıllıca okumak",
+     "p": "Bir pakette bir dereceyle karşılaştığınızda üç şeyi aklınızda tutun. Birincisi, derece yaprağın biçimini anlatır, lezzet vaadi değildir. İkincisi, iki OP, kökene ve toplama mevsimine (first flush, second flush) göre çok farklı tatlar verebilir. Üçüncüsü, boyutu demleme şeklinizle eşleştirin: yavaş yaprak çay demlemesi için bütün yaprak dereceleri, hızlı ve güçlü bir fincan için kırık ve fannings dereceleri."
+    }
+   ],
+   "es": [
+    {
+     "h": "Los grados describen la forma de la hoja, no su sabor",
+     "p": "Las letras de los paquetes de té negro — Orange Pekoe, FOP, BOPF — son 'grados' establecidos en el comercio británico del té. Un grado aquí no es una clasificación de calidad como alto, medio y bajo; es un código del tamaño de la hoja elaborada y de cuánta yema joven (tip) lleva mezclada. Las hojas enteras grandes quedan arriba; las hojas finamente rotas, abajo. 'Orange' no tiene nada que ver con la fruta: la historia más difundida lo vincula con la Casa de Orange holandesa."
+    },
+    {
+     "h": "La escalera de hoja entera — de OP a SFTGFOP",
+     "p": "La base es OP (Orange Pekoe), el grado estándar de hoja entera. Cada letra añadida eleva la proporción de yemas y el cuidado en la selección. FOP (Flowery Orange Pekoe) incluye yemas jóvenes; la G de GFOP es Golden (puntas doradas), la T de TGFOP es Tippy (rico en puntas), la F de FTGFOP es Finest y la S de SFTGFOP es Special. Un 1 al final suele marcar el mejor lote dentro de un mismo jardín. Pero esta escalera es sobre todo el sistema de India y Sri Lanka: una cadena de letras más larga no significa automáticamente un té más sabroso."
+    },
+    {
+     "h": "Grados de hoja rota — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) es hoja entera rota en trozos pequeños. Aún más pequeños vienen BOPF (Broken Orange Pekoe Fannings), luego Fannings y luego Dust. Las hojas pequeñas infusionan rápido y con fuerza, así que llenan las bolsitas de té, los tés con leche y los tés negros CTC. Un peldaño más bajo no es peor calidad: es otro trabajo. Cuando quieres una taza fuerte por la mañana, la hoja rota es justo lo adecuado."
+    },
+    {
+     "h": "Cada país lo escribe de otra manera",
+     "p": "Estos grados de letras se centran en el Assam y el Darjeeling de la India y en el té negro de Sri Lanka (Ceylon). China y Taiwán ponen por delante sus propias marcas (grado especial, primer grado) y los nombres de variedad y origen; de los tés verdes se habla más por la época de cosecha (antes de Qingming, antes de las lluvias) y la variedad que por letras de grado. En Japón, la clasificación es el tipo de té en sí: sencha, gyokuro. Así que lee los grados de letras como el lenguaje del té negro, sobre todo del té negro del sur de Asia."
+    },
+    {
+     "h": "Cómo leer con acierto una marca de grado",
+     "p": "Cuando encuentres un grado en un paquete, ten en cuenta tres cosas. Primero, un grado describe la forma de la hoja, no una promesa de sabor. Segundo, dos OP pueden saber muy distinto según el origen y la época de cosecha (first flush, second flush). Tercero, ajusta el tamaño a tu forma de preparar: grados de hoja entera para una infusión lenta de hojas sueltas, grados rotos y fannings para una taza rápida y fuerte."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Les grades décrivent la forme de la feuille, pas son goût",
+     "p": "Les lettres sur les paquets de thé noir — Orange Pekoe, FOP, BOPF — sont des « grades » établis dans le commerce britannique du thé. Ici, un grade n'est pas un classement de qualité comme haut, moyen et bas ; c'est un code indiquant la taille de la feuille fabriquée et la quantité de jeunes bourgeons (tips) mélangés. Les grandes feuilles entières sont en haut, les feuilles finement brisées en bas. « Orange » n'a rien à voir avec le fruit — l'histoire la plus répandue le rattache à la Maison d'Orange néerlandaise."
+    },
+    {
+     "h": "L'échelle des feuilles entières — de OP à SFTGFOP",
+     "p": "La base est OP (Orange Pekoe), le grade standard de feuille entière. Chaque lettre ajoutée augmente la part de bourgeons et le soin du tri. FOP (Flowery Orange Pekoe) comprend de jeunes bourgeons ; le G de GFOP signifie Golden (pointes dorées), le T de TGFOP Tippy (riche en pointes), le F de FTGFOP Finest et le S de SFTGFOP Special. Un 1 à la fin désigne généralement le meilleur lot au sein d'un même jardin. Mais cette échelle est surtout le système de l'Inde et du Sri Lanka — une suite de lettres plus longue ne signifie pas automatiquement un thé plus savoureux."
+    },
+    {
+     "h": "Les grades de feuilles brisées — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) est une feuille entière brisée en petits morceaux. Plus petit encore viennent BOPF (Broken Orange Pekoe Fannings), puis Fannings, puis Dust. Les petites feuilles infusent vite et fort, c'est pourquoi elles remplissent les sachets de thé, les thés au lait et les thés noirs CTC. Un échelon plus bas n'est pas une moins bonne qualité — c'est un autre usage : quand vous voulez une tasse corsée le matin, la feuille brisée est exactement ce qu'il faut."
+    },
+    {
+     "h": "Chaque pays l'écrit différemment",
+     "p": "Ces grades en lettres se concentrent sur l'Assam et le Darjeeling indiens et sur le thé noir du Sri Lanka (Ceylon). La Chine et Taïwan mettent en avant leurs propres mentions (grade spécial, premier grade) ainsi que les noms de cultivar et d'origine ; pour les thés verts, on parle davantage de la saison de récolte (avant Qingming, avant les pluies) et du cultivar que de lettres de grade. Au Japon, la classification est le type de thé lui-même — sencha, gyokuro. Lisez donc les grades en lettres comme la langue du thé noir, avant tout du thé noir d'Asie du Sud."
+    },
+    {
+     "h": "Lire une mention de grade avec bon sens",
+     "p": "Quand vous rencontrez un grade sur un paquet, gardez trois choses à l'esprit. D'abord, un grade décrit la forme de la feuille, pas une promesse de saveur. Ensuite, deux OP peuvent avoir un goût très différent selon l'origine et la saison de récolte (first flush, second flush). Enfin, adaptez la taille à votre façon d'infuser : les grades de feuille entière pour une infusion lente en vrac, les grades brisés et fannings pour une tasse rapide et corsée."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Gred menerangkan bentuk daun, bukan rasanya",
+     "p": "Huruf-huruf pada paket teh hitam — Orange Pekoe, FOP, BOPF — ialah 'gred' yang ditetapkan dalam perdagangan teh British. Gred di sini bukanlah kedudukan kualiti seperti tinggi, sederhana dan rendah; ia ialah kod bagi saiz daun yang telah diproses dan berapa banyak pucuk muda (tip) yang bercampur di dalamnya. Daun penuh yang besar berada di atas, daun yang dipecahkan halus di bawah. 'Orange' tiada kaitan dengan buah oren — kisah yang meluas diceritakan mengaitkannya dengan House of Orange Belanda."
+    },
+    {
+     "h": "Tangga daun penuh — OP hingga SFTGFOP",
+     "p": "Asasnya ialah OP (Orange Pekoe), gred daun penuh yang standard. Setiap huruf yang ditambah menaikkan nisbah pucuk dan ketelitian pengasingan. FOP (Flowery Orange Pekoe) mengandungi pucuk muda; G dalam GFOP ialah Golden (hujung keemasan), T dalam TGFOP ialah Tippy (kaya dengan hujung pucuk), F dalam FTGFOP ialah Finest, dan S dalam SFTGFOP ialah Special. Angka 1 di hujung biasanya menandakan lot yang lebih baik dalam satu kebun yang sama. Namun tangga ini terutamanya sistem India dan Sri Lanka — rentetan huruf yang lebih panjang tidak semestinya bermakna teh yang lebih sedap."
+    },
+    {
+     "h": "Gred daun pecah — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) ialah daun penuh yang dipecahkan kecil. Lebih kecil lagi ialah BOPF (Broken Orange Pekoe Fannings), kemudian Fannings, kemudian Dust. Daun kecil meresap dengan cepat dan kuat, jadi ia mengisi uncang teh, teh susu dan teh hitam CTC. Anak tangga yang lebih rendah bukanlah kualiti yang lebih teruk — ia kerja yang berbeza: apabila anda mahukan secawan teh yang kuat pada waktu pagi, daun pecah memang tepat."
+    },
+    {
+     "h": "Setiap negara menulisnya dengan cara berbeza",
+     "p": "Gred huruf ini berpusat pada teh Assam dan Darjeeling di India serta teh hitam Sri Lanka (Ceylon). China dan Taiwan mengutamakan tanda mereka sendiri (gred khas, gred pertama) serta nama kultivar dan asal; teh hijau pula lebih banyak diperkatakan mengikut musim petikan (sebelum Qingming, sebelum hujan) dan kultivar berbanding huruf gred. Di Jepun, jenis teh itu sendiri — sencha, gyokuro — ialah pengelasannya. Jadi bacalah gred huruf sebagai bahasa teh hitam, terutamanya teh hitam Asia Selatan."
+    },
+    {
+     "h": "Cara membaca tanda gred dengan bijak",
+     "p": "Apabila anda menemui gred pada sesuatu paket, ingat tiga perkara. Pertama, gred menerangkan bentuk daun, bukan janji rasa. Kedua, dua OP boleh mempunyai rasa yang sangat berbeza bergantung pada asal dan musim petikan (first flush, second flush). Ketiga, padankan saiz dengan cara anda membancuh: gred daun penuh untuk bancuhan daun longgar yang perlahan, gred pecah dan fannings untuk secawan teh yang cepat dan kuat."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Сорта описывают форму листа, а не его вкус",
+     "p": "Буквы на пачках чёрного чая — Orange Pekoe, FOP, BOPF — это «сорта» (grades), сложившиеся в британской чайной торговле. Сорт здесь — не рейтинг качества вроде «высокий, средний и низкий», а код, обозначающий размер готового листа и то, сколько в нём молодых почек (типсов). Крупный цельный лист — наверху, мелко ломаный — внизу. Слово «Orange» не имеет ничего общего с фруктом: самая распространённая версия связывает его с нидерландским Домом Оранских (House of Orange)."
+    },
+    {
+     "h": "Лестница цельного листа — от OP до SFTGFOP",
+     "p": "База — OP (Orange Pekoe), стандартный сорт цельного листа. Каждая добавленная буква повышает долю почек и тщательность сортировки. FOP (Flowery Orange Pekoe) включает молодые почки; G в GFOP — это Golden (золотистые типсы), T в TGFOP — Tippy (богатый типсами), F в FTGFOP — Finest, а S в SFTGFOP — Special. Единица в конце обычно обозначает лучшую партию внутри одного сада. Но эта лестница — в основном система Индии и Шри-Ланки: более длинная цепочка букв не означает автоматически более вкусный чай."
+    },
+    {
+     "h": "Сорта ломаного листа — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) — это цельный лист, ломаный на мелкие кусочки. Ещё мельче идут BOPF (Broken Orange Pekoe Fannings), затем Fannings, затем Dust. Мелкий лист заваривается быстро и крепко, поэтому им наполняют чайные пакетики, молочные чаи и чёрные чаи CTC. Более низкая ступень — не худшее качество, а другая задача: когда утром нужна крепкая чашка, ломаный лист — именно то, что надо."
+    },
+    {
+     "h": "Каждая страна пишет по-своему",
+     "p": "Эти буквенные сорта сосредоточены вокруг индийских Ассама (Assam) и Дарджилинга (Darjeeling) и шри-ланкийского (цейлонского, Ceylon) чёрного чая. Китай и Тайвань выдвигают на первый план собственные обозначения (специальный сорт, первый сорт) и названия культиваров и мест происхождения; о зелёных чаях чаще говорят по сезону сбора (до Цинмина — Qingming, до дождей) и по культивару, чем по буквенным сортам. В Японии классификацией служит сам вид чая — сенча, гёкуро. Так что читайте буквенные сорта как язык чёрного чая, прежде всего южноазиатского."
+    },
+    {
+     "h": "Как разумно читать обозначение сорта",
+     "p": "Встретив сорт на пачке, держите в уме три вещи. Во-первых, сорт описывает форму листа, а не обещает вкус. Во-вторых, два OP могут сильно отличаться по вкусу в зависимости от происхождения и сезона сбора (first flush, second flush). В-третьих, подбирайте размер под свой способ заваривания: сорта цельного листа — для медленного заваривания рассыпного чая, ломаные сорта и fannings — для быстрой крепкой чашки."
+    }
+   ]
+  },
+  "related": [
+   "black-assam",
+   "black-assam-ctc",
+   "black-darjeeling-first",
+   "black-kenya"
+  ]
  }
 ];
