@@ -219,6 +219,7 @@ CHECK = r"""
     out.partnerShopsHtml = others ? others.innerHTML.length : -1;
     out.pinnedThumbs = (pin.match(/sc-photo-thumb/g) || []).length;
     out.otherThumbs = others ? (others.innerHTML.match(/sc-photo-thumb/g) || []).length : -1;
+    out.otherDescLink = others ? others.innerHTML.indexOf('<a href="https://example.com/shop"') >= 0 : false;
     out.partnerShopsText = others ? others.innerHTML.indexOf('준비 중') >= 0 : false;
     var othersHead = document.querySelector('#partnerOthersHead');
     out.othersHeadHidden = othersHead ? othersHead.hidden : null;
@@ -358,6 +359,7 @@ def main():
             "name": {"ko": "테스트 찻집", "en": "Test tea room", "zh-CN": "测试茶馆", "zh-TW": "測試茶館", "ja": "テスト茶館", "yue": "測試茶館"},
             "photos": ["images/shops/hongkongtea.jpg", "images/shops/hongkongtea.jpg", "images/shops/hongkongtea.jpg"],
             "region": {"ko": "서울 마포구", "en": "Mapo-gu, Seoul", "zh-CN": "首尔 麻浦区", "zh-TW": "首爾 麻浦區", "ja": "ソウル 麻浦区", "yue": "首爾 麻浦區"},
+            "desc": {"ko": "소개글은 https://example.com/shop 에서 보세요.", "en": "See https://example.com/shop"},
         }
     )
     with_other["shops"] = shops["shops"] + [extra]
@@ -380,6 +382,7 @@ def main():
         and other["partnerShopsHtml"] > 200
         and other["partnerShopsText"] is False
         and other["otherThumbs"] == 2
+        and other["otherDescLink"] is True
         and other["othersHeadHidden"] is False
     )
     print(json.dumps({"other": {k: other[k] for k in ("pinnedOrder", "partnerShopsHtml", "partnerShopsText", "othersHeadHidden")}},

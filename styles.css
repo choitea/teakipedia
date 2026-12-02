@@ -2167,6 +2167,12 @@ html[lang="zh-TW"] .quiz-q {
   border-radius: 17px 17px 0 0;
 }
 
+.sc-desc a,
+.cf-desc a,
+.bag-note a {
+  color: var(--amber);
+  text-decoration: underline;
+}
 .sc-photo-row {
   display: flex;
   gap: 6px;

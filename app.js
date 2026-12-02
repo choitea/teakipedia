@@ -48,6 +48,23 @@
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
   }
+  function linkify(html) {
+    return String(html || "").replace(
+      /(https?:\/\/[^\s<]+|www\.[^\s<]+)/g,
+      function (m) {
+        var trail = "";
+        var mm = m.match(/[.,!?;:'")\]]+$/);
+        if (mm) {
+          trail = mm[0];
+          m = m.slice(0, m.length - trail.length);
+        }
+        var href = m.indexOf("www.") === 0 ? "https://" + m : m;
+        return (
+          '<a href="' + href + '" target="_blank" rel="noopener">' + m + "</a>" + trail
+        );
+      }
+    );
+  }
   function storeGet(key, fallback) {
     try {
       var raw = window.localStorage.getItem(key);
@@ -2764,7 +2781,7 @@
       esc(l10n(shop.near)) +
       "</span>" +
       '<p class="sc-desc">' +
-      esc(l10n(shop.desc)) +
+      linkify(esc(l10n(shop.desc))) +
       "</p>" +
       '<div class="sc-signature">' +
       menu
@@ -3393,7 +3410,7 @@
       esc(bag.bag || "") +
       "</span></span>" +
       '<p class="bag-note">' +
-      esc(l10n(bag.note)) +
+      linkify(esc(l10n(bag.note))) +
       "</p>" +
       '<span class="bag-brew"><span>' +
       esc(t("bag.brew", { temp: bag.temp, dur: fmtDur(bag.seconds) })) +
@@ -3740,7 +3757,7 @@
       esc(l10n(cafe.signature)) +
       "</p>" +
       '<p class="cf-desc">' +
-      esc(l10n(cafe.desc)) +
+      linkify(esc(l10n(cafe.desc))) +
       "</p>" +
       (tags ? '<div class="cf-tags">' + tags + "</div>" : "") +
       '<div class="sc-actions">' +
