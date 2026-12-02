@@ -1,6 +1,20 @@
 {
  "version": 1,
  "updated": "2026-12-03",
- "note": "유료 광고 배너 슬롯. banners에 항목을 추가하면 앱 업데이트 없이 바로 게시됩니다. placement는 store(스토어 상단)·guide(차 백과 하단). starts/ends는 YYYY-MM-DD이고 비우면 상시 게시. img는 images/ads/ 아래에 올린 배너 이미지 경로, url은 광고주 링크, alt는 언어별 대체 텍스트(ko·en 필수).",
- "banners": []
+ "note": "직접 판매 광고 배너. 항목 스키마: {id, img, url, alt{ko,en}, placement(store|guide), starts(YYYY-MM-DD), ends(YYYY-MM-DD, 비우면 상시), sponsor}. 이미지는 원본 비율 그대로 표시됨.",
+ "banners": [
+  {
+   "id": "hongkongtea-house",
+   "img": "images/ads/hongkongtea-house.jpg",
+   "url": "https://choitea.github.io/teakipedia/#partner/hongkongtea-bulgwang",
+   "alt": {
+    "ko": "홍콩티 — 홍콩 밀크티 전문점, NC백화점 불광점 지하 1층",
+    "en": "Hong Kong Tea — Hong Kong milk tea, NC Bulgwang B1"
+   },
+   "placement": "store",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": "홍콩티"
+  }
+ ]
 }
