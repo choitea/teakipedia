@@ -25926,10 +25926,10 @@ window.TEAFaiData = (function () {
   "oolong-cuiyu": {
     "f": "oolong-cuiyu.jpg",
     "m": "exact",
-    "cr": "daebyday-official.com",
+    "cr": "curioustea.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.daebyday-official.com/zh-TW/blogs/茶日子-x-茶品介紹/jade-oolong-tea"
+    "pg": "https://www.curioustea.com/tea/oolong-tea/jade-oolong/"
   },
   "black-jinmaohou": {
     "f": "black-jinmaohou.jpg",
@@ -25974,10 +25974,10 @@ window.TEAFaiData = (function () {
   "black-munnar": {
     "f": "black-munnar.jpg",
     "m": "exact",
-    "cr": "munnarteashop.com",
+    "cr": "tstories.in",
     "lic": "",
     "lu": "",
-    "pg": "https://munnarteashop.com/shop-now/11-even-blend-leaf-munnar-tea.html"
+    "pg": "https://tstories.in/products/the-palar-onyx"
   },
   "green-longjing": {
     "f": "green-longjing.jpg",
@@ -26038,10 +26038,10 @@ window.TEAFaiData = (function () {
   "white-silverneedle": {
     "f": "white-silverneedle.jpg",
     "m": "exact",
-    "cr": "tealao.com",
+    "cr": "vipoftea.com",
     "lic": "",
     "lu": "",
-    "pg": "https://tealao.com/ru/tea/baihao-yinzhen"
+    "pg": "https://vipoftea.com/"
   },
   "white-peony": {
     "f": "white-peony.jpg",
@@ -26133,11 +26133,11 @@ window.TEAFaiData = (function () {
   },
   "green-sejak": {
     "f": "green-sejak.jpg",
-    "m": "family",
-    "cr": "User:USAGI-WRP",
-    "lic": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Chakan_aracha_kesencha_yabukita_2009.jpg"
+    "m": "exact",
+    "cr": "kteashop.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://kteashop.com/products/osulloc-sejak-green-tea"
   },
   "green-jungjak": {
     "f": "green-jungjak.jpg",
@@ -26246,10 +26246,10 @@ window.TEAFaiData = (function () {
   "oolong-jin-xuan": {
     "f": "oolong-jin-xuan.jpg",
     "m": "exact",
-    "cr": "evergreen-teashop.de",
+    "cr": "valleyoftea.com",
     "lic": "",
     "lu": "",
-    "pg": "https://evergreen-teashop.de/en/blogs/tee-geschichten/der-mythos-jin-xuan-milky-oolong-warum-ist-dieser-tee-so-beliebt-bei-teeliebhabern-taiwanesischer-teesorten"
+    "pg": "https://www.valleyoftea.com/products/milkoolong"
   },
   "oolong-pouchong": {
     "f": "oolong-pouchong.jpg",
@@ -26285,11 +26285,11 @@ window.TEAFaiData = (function () {
   },
   "black-nilgiri": {
     "f": "black-nilgiri.jpg",
-    "m": "family",
-    "cr": "Oraola",
-    "lic": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Assam-mangalam.jpg"
+    "m": "exact",
+    "cr": "murchies.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://murchies.com/product/nilgiri-loose-tea/"
   },
   "black-nuwaraeliya": {
     "f": "black-nuwaraeliya.jpg",
@@ -26317,11 +26317,11 @@ window.TEAFaiData = (function () {
   },
   "black-dimbula": {
     "f": "black-dimbula.jpg",
-    "m": "family",
-    "cr": "HeroidShehu",
-    "lic": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Ceylon_tea_Leafs.JPG"
+    "m": "exact",
+    "cr": "basilurtea.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.basilurtea.com/products/dimbula"
   },
   "black-sabaragamuwa": {
     "f": "black-sabaragamuwa.jpg",
@@ -26389,11 +26389,11 @@ window.TEAFaiData = (function () {
   },
   "black-sikkim": {
     "f": "black-sikkim.jpg",
-    "m": "family",
-    "cr": "No machine-readable author provided. Green assumed (based on copyright claims).",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Bancha_tea_yoshino-nikkan.jpg"
+    "m": "exact",
+    "cr": "nordqvisttea.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://nordqvisttea.com/products/classic-sikkim-ftgfop-temi-80-g"
   },
   "black-nepal": {
     "f": "black-nepal.jpg",
@@ -26462,18 +26462,18 @@ window.TEAFaiData = (function () {
   "dark-cheongtaejeon": {
     "f": "dark-cheongtaejeon.jpg",
     "m": "exact",
-    "cr": "Nongmin (농민신문)",
+    "cr": "teaformeplease.com",
     "lic": "",
     "lu": "",
-    "pg": "https://nongmin.com/article/20261013500583"
+    "pg": "https://www.teaformeplease.com/teas-unique-korean-coin/"
   },
   "blend-earlgrey": {
     "f": "blend-earlgrey.jpg",
     "m": "exact",
-    "cr": "WJ Houtman",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Earl_Grey_FBOP-Wilson_Ceylon_Teas.jpg"
+    "cr": "englishteastore.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.englishteastore.com/products/earl-grey-loose-leaf-tea"
   },
   "blend-ladygrey": {
     "f": "blend-ladygrey.jpg",
@@ -26502,10 +26502,10 @@ window.TEAFaiData = (function () {
   "blend-hongkong": {
     "f": "blend-hongkong.jpg",
     "m": "exact",
-    "cr": "hk01.com",
+    "cr": "imperialtea.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.hk01.com/教煮/60387207/港式奶茶做法-師傅教6步驟加奶先-奶茶比例1隻匙羹代替撈茶"
+    "pg": "https://www.imperialtea.com/products/hong-kong-milk-tea"
   },
   "fruit-daechu": {
     "f": "fruit-daechu.jpg",
@@ -26518,10 +26518,10 @@ window.TEAFaiData = (function () {
   "herb-ginger": {
     "f": "herb-ginger.jpg",
     "m": "exact",
-    "cr": "Snarkmaster",
-    "lic": "Public domain",
+    "cr": "tgtea-kw.com",
+    "lic": "",
     "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:Ginger-cross-section.jpg"
+    "pg": "https://www.tgtea-kw.com/products/ginger-organic-no1241"
   },
   "fruit-yuja": {
     "f": "fruit-yuja.jpg",
@@ -26541,19 +26541,19 @@ window.TEAFaiData = (function () {
   },
   "herb-ssanghwa": {
     "f": "herb-ssanghwa.jpg",
-    "m": "family",
-    "cr": "Alina Zienowicz Ala z",
-    "lic": "CC BY-SA 3.0",
-    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "pg": "https://commons.wikimedia.org/wiki/File:Herb_001.JPG"
+    "m": "exact",
+    "cr": "kosbee.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://kosbee.com/ko/products/kosbee-korean-ssanghwa-tang-herbal-mix"
   },
   "herb-dunggulle": {
     "f": "herb-dunggulle.jpg",
     "m": "exact",
-    "cr": "TCM Food Therapy",
+    "cr": "mountainroseherbs.com",
     "lic": "",
     "lu": "",
-    "pg": "https://tcmfoodtherapy.net/chinese_medicine/solomons-seal/"
+    "pg": "https://mountainroseherbs.com/solomons-seal-root"
   },
   "herb-buckwheat": {
     "f": "herb-buckwheat.jpg",
@@ -26630,10 +26630,10 @@ window.TEAFaiData = (function () {
   "herb-peppermint": {
     "f": "herb-peppermint.jpg",
     "m": "exact",
-    "cr": "www.hellorf.com",
+    "cr": "tgtea-kw.com",
     "lic": "",
     "lu": "",
-    "pg": "ippr_z2C$qAzdH3FAzdH3Fooo_z&e3Bijss56u_z&e3Bv54AzdH3Ft4w2jAzdH3Ffi5oAzdH3F809ammb8dm"
+    "pg": "https://www.tgtea-kw.com/products/peppermint-organic-no1147"
   },
   "herb-hibiscus": {
     "f": "herb-hibiscus.jpg",
@@ -27198,11 +27198,11 @@ window.TEAFaiData = (function () {
   },
   "oolong-red":   {
     "f": "oolong-red.jpg",
-    "m": "family",
-    "cr": "Pure Taiwan Tea",
+    "m": "exact",
+    "cr": "moychay.nl",
     "lic": "",
     "lu": "",
-    "pg": "https://www.puretaiwantea.com/red-oolong-tea.html"
+    "pg": "https://moychay.nl/en-en/products/red-oolong"
   },
   "oolong-qilan":   {
     "f": "oolong-qilan.jpg",
@@ -27383,10 +27383,10 @@ window.TEAFaiData = (function () {
   "green-kabusecha": {
     "f": "green-kabusecha.jpg",
     "m": "exact",
-    "cr": "oldteashop.fi",
+    "cr": "moheitea.com",
     "lic": "",
     "lu": "",
-    "pg": "https://oldteashop.fi/en/products/kabusecha-asuka-luomu-25-g-vihrea-tee"
+    "pg": "https://moheitea.com/products/5-hoshitsukiyo-kabusecha"
   },
   "green-kamairicha": {
     "f": "green-kamairicha.jpg",
@@ -27462,11 +27462,11 @@ window.TEAFaiData = (function () {
   },
   "yellow-wanxi-huangdacha": {
     "f": "yellow-wanxi-huangdacha.jpg",
-    "m": "family",
-    "cr": "Vypij.cz",
-    "lic": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Huo_Shan_Huang_Ya_-_%C5%BElut%C3%BD_%C4%8Daj.jpg"
+    "m": "exact",
+    "cr": "curioustea.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.curioustea.com/tea/yellow-tea/huoshan-huang-da-cha/"
   },
   "yellow-yuanan-luyuan": {
     "f": "yellow-yuanan-luyuan.jpg",
@@ -27736,10 +27736,10 @@ window.TEAFaiData = (function () {
   "herb-gugija": {
     "f": "herb-gugija.jpg",
     "m": "exact",
-    "cr": "GiryaGirl",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Goji_Berries.jpg"
+    "cr": "homegrownlivingfoods.ca",
+    "lic": "",
+    "lu": "",
+    "pg": "https://homegrownlivingfoods.ca/product/home-grown-organic-goji-berries/"
   },
   "herb-cornus": {
     "f": "herb-cornus.jpg",
@@ -27760,34 +27760,34 @@ window.TEAFaiData = (function () {
   "herb-cornsilk": {
     "f": "herb-cornsilk.jpg",
     "m": "exact",
-    "cr": "Amazon",
+    "cr": "ebay.com",
     "lic": "",
-    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "pg": ""
+    "lu": "",
+    "pg": "https://www.ebay.com/itm/176059835955"
   },
   "herb-lemonbalm": {
     "f": "herb-lemonbalm.jpg",
-    "m": "family",
-    "cr": "Alex Abair / Wikimedia Commons",
-    "lic": "CC BY 4.0",
-    "lu": "https://creativecommons.org/licenses/by/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Melissa_officinalis_298706390.jpg"
+    "m": "exact",
+    "cr": "oregonswildharvest.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://oregonswildharvest.com/products/lemon-balm-leaf-organic-cut-and-sift"
   },
   "herb-rosemary": {
     "f": "herb-rosemary.jpg",
-    "m": "family",
-    "cr": "User:Fir0002 / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0",
-    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "pg": "https://commons.wikimedia.org/wiki/File:Rosemary_white_bg.jpg"
+    "m": "exact",
+    "cr": "thegraingrocer.com.au",
+    "lic": "",
+    "lu": "",
+    "pg": "https://thegraingrocer.com.au/product/organic-dried-rosemary-leaves-bulk/"
   },
   "herb-basil": {
     "f": "herb-basil.jpg",
-    "m": "family",
-    "cr": "CosyCobra / Wikimedia Commons",
-    "lic": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_apex_leaves_01.jpg"
+    "m": "exact",
+    "cr": "etsy.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.etsy.com/listing/1170102291/dried-basil-05oz-sweet-basil-dried-herbs"
   },
   "herb-thyme": {
     "f": "herb-thyme.jpg",
@@ -27799,51 +27799,51 @@ window.TEAFaiData = (function () {
   },
   "herb-tulsi": {
     "f": "herb-tulsi.jpg",
-    "m": "family",
-    "cr": "Vengolis / Wikimedia Commons",
-    "lic": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Ocimum_tenuiflorum_5725.jpg"
+    "m": "exact",
+    "cr": "mountainroseherbs.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://mountainroseherbs.com/krishna-holy-basil"
   },
   "herb-fennel": {
     "f": "herb-fennel.jpg",
     "m": "exact",
-    "cr": "Holly Cheng / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0",
-    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "pg": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg"
+    "cr": "etsy.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.etsy.com/listing/1881931428/fennel-seed-organic-herb-1-oz-whole"
   },
   "herb-anise": {
     "f": "herb-anise.jpg",
     "m": "exact",
-    "cr": "User:Ben_pcc. / Wikimedia Commons",
-    "lic": "Public domain",
+    "cr": "mountainroseherbs.com",
+    "lic": "",
     "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:AniseSeeds.jpg"
+    "pg": "https://mountainroseherbs.com/anise-seed"
   },
   "herb-marigold": {
     "f": "herb-marigold.jpg",
     "m": "exact",
-    "cr": "Joydeep / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Tagetes_erecta_26122014_(2).jpg"
+    "cr": "stonecreekhealthessentials.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://stonecreekhealthessentials.com/products/calendula-marigold-flowers"
   },
   "herb-sage": {
     "f": "herb-sage.jpg",
-    "m": "family",
-    "cr": "https://www.flickr.com/people/iesmgb/ / Wikimedia Commons",
-    "lic": "CC BY-SA 2.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/2.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Salvia_officinalis._Sarxa.jpg"
+    "m": "exact",
+    "cr": "tgtea-kw.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.tgtea-kw.com/products/sage-leaves-organic-no1148"
   },
   "herb-lemonverbena": {
     "f": "herb-lemonverbena.jpg",
-    "m": "family",
-    "cr": "H. Zell / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Aloysia_citriodora_002.jpg"
+    "m": "exact",
+    "cr": "tgtea-kw.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.tgtea-kw.com/products/verbena-organic-no-1126"
   },
   "herb-cardamom": {
     "f": "herb-cardamom.jpg",
@@ -27856,10 +27856,10 @@ window.TEAFaiData = (function () {
   "herb-clove": {
     "f": "herb-clove.jpg",
     "m": "exact",
-    "cr": "Rillke / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0 de",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-    "pg": "https://commons.wikimedia.org/wiki/File:Cariophylli_flos_-_Myrtaceae_245049.jpg"
+    "cr": "reluctanttrading.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://reluctanttrading.com/collections/spices/products/whole-cloves"
   },
   "herb-staranise": {
     "f": "herb-staranise.jpg",
@@ -27888,18 +27888,18 @@ window.TEAFaiData = (function () {
   "herb-rose": {
     "f": "herb-rose.jpg",
     "m": "exact",
-    "cr": "Loppy poppy",
-    "lic": "CC BY 4.0",
+    "cr": "mountainroseherbs.com",
+    "lic": "",
     "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:Cup_of_rosebud_tea_with_dried_pink_rose_buds.jpg"
+    "pg": "https://mountainroseherbs.com/rose-buds"
   },
   "herb-butterflypea": {
     "f": "herb-butterflypea.jpg",
     "m": "exact",
-    "cr": "Shino jacob koottanad",
-    "lic": "CC BY-SA 4.0",
+    "cr": "webstaurantstore.com",
+    "lic": "",
     "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:Flower_of_Clitoria_ternatea.jpg"
+    "pg": "https://www.webstaurantstore.com/wild-hibiscus-flower-co-dried-butterfly-pea-flowers-8-oz/703BUTTERFLYPEA8.html"
   },
   "herb-osmanthus": {
     "f": "herb-osmanthus.jpg",
