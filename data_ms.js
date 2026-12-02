@@ -24,7 +24,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "jin mao hou golden monkey fujian teh hitam pucuk emas koko"
   },
   "oolong-yulan": {
-    "name": "Yulan Oolong (Taiwan)",
+    "name": "Yulan",
     "oneLine": "Haruman sudut jalan Taiwan — bunga michelia putih diwangikan pada oolong: nota bunga yang manis dan ringkas terletak ringan di atas rasa teh yang bersih.",
     "oxidation": "kira-kira 20%",
     "ratioNote": "4 g untuk 150 ml",
@@ -1789,7 +1789,7 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "85–90 °C selama 2½ minit. Tanpa susu."
   },
   "black-assam": {
-    "name": "Assam",
+    "name": "Assam Orthodox",
     "oneLine": "Teh daun besar dari dataran Brahmaputra, kawasan teh hitam terbesar di dunia — malt, madu dan kismis dalam badan pekat, tulang belakang teh susu.",
     "oxidation": "95%",
     "ratioNote": "5 g untuk 200 ml; 5 g untuk 150 ml bagi teh susu",

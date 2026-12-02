@@ -675,7 +675,7 @@ window.TEAFaiDataYue = (function () {
  },
  "black-assam": {
   "t": {
-   "name": "阿薩姆",
+   "name": "傳統阿薩姆",
    "oneLine": "世界最大紅茶產區布拉馬普特拉平原嘅大葉茶——麥芽、蜂蜜同葡萄乾香盛喺厚實茶身入面，係奶茶嘅骨架。",
    "oxidation": "95%",
    "ratioNote": "200毫升配5克，奶茶用150毫升配5克",
