@@ -7,6 +7,38 @@ window.TEAFaiDataEs = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Té verde de Thai Nguyen (Vietnam)",
+    "oneLine": "El té verde de Thai Nguyen, al que Vietnam llama su «primer té famoso»: tostado en sartén y retorcido a mano, con aroma a hierba tostada y un final que pasa de astringente a dulce.",
+    "oxidation": "0%",
+    "ratioNote": "3 g por 150 ml",
+    "rounds": "3 infusiones",
+    "steepBasis": "80 °C durante 1½ minutos, luego 30 segundos y 45.",
+    "origin": "Huertas en colinas bajas de las laderas orientales de la sierra de Tam Dao, provincia de Thai Nguyen, norte de Vietnam; las más famosas están alrededor de Tan Cuong, al suroeste de la ciudad de Thai Nguyen.",
+    "process": "Marchitado, tostado en sartén (sao che) para detener las enzimas, retorcido a mano en forma de gancho y secado.",
+    "story": "Thai Nguyen tiene la mayor superficie de té de Vietnam, unas 22.500 hectáreas, y por eso se la llama el «primer té famoso» del país. El té de Tan Cuong se registró como indicación geográfica vietnamita n.º 00013 en 2007, se amplió a comunas vecinas en 2015, y el saber local de cultivar y elaborar té es patrimonio cultural inmaterial nacional.",
+    "flavor": "Hojas finas y retorcidas de gris plateado verdoso; licor claro, amarillo verdoso pálido. Aroma a hierba tostada con una nota floral discreta, astringente al principio y luego dulce, casi sin amargor.",
+    "pairing": "El pho, el banh mi y otros platos ligeros vietnamitas, el pescado al vapor y las gambas le van bien. El giro dulce lava la grasa y la nota tostada no choca con especias suaves. Las frituras pesadas o las salsas fuertes taparían sus flores finas.",
+    "brewTip": "80–85 °C y corto. Al estilo vietnamita: 4–5 g por 150 ml, 30 segundos por infusión, muchas veces.",
+    "keep": "En el mes siguiente a la apertura; bien cerrado en la nevera conserva el aroma tostado.",
+    "keywords": "Thai Nguyen Tan Cuong Vietnam té verde tostado indicación geográfica"
+  },
+  "oolong-cuiyu": {
+    "name": "Oolong Cui Yu (Taiwán)",
+    "oneLine": "Cui Yu, el cultivar que la Estación de Investigación y Extensión del Té de Taiwán nombró en 1981 como TTES n.º 13: al servir, un aroma silvestre a flor de betel y gardenia llena la nariz, sobre una dulzura ligera y limpia.",
+    "oxidation": "aprox. 18%",
+    "ratioNote": "4 g por 150 ml",
+    "rounds": "4 infusiones",
+    "steepBasis": "90 °C durante 1 minuto, luego 40 segundos y 50.",
+    "origin": "Zonas teteras de altitud media y baja de Taiwán: Mingjian (Songboling) y Zhushan en Nantou, Pinglin en Nuevo Taipéi, Yilan y Taitung.",
+    "process": "Marchitado → zarandeo → fijación → enrollado (en bolas o tiras) → secado; un oolong ligero con 15–20 % de oxidación.",
+    "story": "La estación cruzó Hard-stem Red Heart como madre con TTES n.º 80 como padre; la selección fue la n.º 2029, por eso los agricultores lo llaman «dos-nueve» (二九仔). Se nombró TTES n.º 13 en 1981 (año 70 de la República de China). Su rendimiento es menor que el de Jin Xuan, así que su superficie no deja de reducirse aunque su aroma se aprecia mucho.",
+    "flavor": "Hoja verde jade bien apretada, licor dorado y claro. Fuertes notas de flor de betel, gardenia y jengibre silvestre, dulzura suave de entrada y un cuerpo más ligero y vivo que el oolong Qingxin.",
+    "pairing": "El pollo frito taiwanés con sal y pimienta, las gambas fritas, el pastel de piña y los frutos secos le van bien. Las flores fuertes cortan la grasa de la fritura y la dulzura ligera acompaña a los frutos tostados. Los guisos intensos o el café taparían el aroma.",
+    "brewTip": "90 °C durante un minuto. El aroma es tan fuerte que se sospecha aromatización, pero viene del propio cultivar. El agua hirviendo lo vuelve astringente, así que déjala bajar a 90 °C.",
+    "keep": "Cerrado, fresco y seco. Al ser un oolong ligero, termínalo en tres a seis meses desde la apertura.",
+    "keywords": "Cui Yu TTES 13 Taiwán oolong flor de betel Mingjian"
+  },
   "green-longjing": {
     "name": "Longjing del Lago del Oeste",
     "oneLine": "El té verde más famoso de China, favorito de un emperador: hojas planas tostadas al wok, con aroma a judías tostadas y castaña y un dulzor limpio.",

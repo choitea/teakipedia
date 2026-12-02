@@ -7,6 +7,38 @@ window.TEAFaiDataVi = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Trà xanh Thái Nguyên",
+    "oneLine": "Trà xanh Thái Nguyên mà người Việt gọi là 'đệ nhất danh trà' — sao trong chảo rồi vò tay thành móc câu, thơm mùi cỏ rang và hậu ngọt sau vị chát.",
+    "oxidation": "0%",
+    "ratioNote": "3 g cho 150 ml",
+    "rounds": "3 lần pha",
+    "steepBasis": "80 °C: 1 phút 30 giây, rồi 30 giây, rồi 45 giây.",
+    "origin": "Đồi chè thấp ở sườn đông dãy Tam Đảo, tỉnh Thái Nguyên, miền Bắc Việt Nam; nổi tiếng nhất là vùng Tân Cương phía tây nam thành phố Thái Nguyên.",
+    "process": "Làm héo, sao trong chảo (sao chè) để diệt men, vò tay thành hình móc câu rồi sấy khô.",
+    "story": "Thái Nguyên có diện tích chè lớn nhất cả nước, khoảng 22.500 ha, nên được gọi là 'đệ nhất danh trà'. Chè Tân Cương được cấp chỉ dẫn địa lý số 00013 năm 2007 và mở rộng tới các xã lân cận năm 2015; tri thức trồng và chế biến chè nơi đây là di sản văn hóa phi vật thể quốc gia.",
+    "flavor": "Cánh chè nhỏ, xoăn, xanh ánh bạc; nước trong, vàng xanh nhạt. Hương cỏ rang và hoa nhẹ, đầu chát rồi ngọt, gần như không đắng.",
+    "pairing": "Phở, bánh mì và các món thanh nhẹ, cá hấp, tôm rất hợp. Vị ngọt hậu rửa bớt dầu mỡ, hương rang không xung với gia vị nhẹ. Món chiên ngập dầu hay sốt đậm sẽ che mất hương hoa mảnh.",
+    "brewTip": "80–85 °C và pha nhanh. Kiểu Việt Nam: 4–5 g cho 150 ml, mỗi lần 30 giây, pha nhiều lần.",
+    "keep": "Dùng trong một tháng sau khi mở; đậy kín để ngăn mát, hương rang giữ được lâu.",
+    "keywords": "Thái Nguyên Tân Cương Việt Nam trà xanh sao chè chỉ dẫn địa lý"
+  },
+  "oolong-cuiyu": {
+    "name": "Ô long Thúy Ngọc (Đài Loan)",
+    "oneLine": "Thúy Ngọc, giống trà Trạm Nghiên cứu và Khuyến nông Trà Đài Loan đặt tên năm 1981 là Đài Trà số 13 — vừa rót nước, hương hoa cau và dành dành đã xộc vào mũi, phía sau là vị ngọt nhẹ, trong.",
+    "oxidation": "khoảng 18%",
+    "ratioNote": "4 g cho 150 ml",
+    "rounds": "4 lần pha",
+    "steepBasis": "90 °C: 1 phút, rồi 40 giây, rồi 50 giây.",
+    "origin": "Các vùng trà độ cao trung bình và thấp của Đài Loan: Danh Gian (Tùng Bách Lĩnh) và Trúc Sơn ở Nam Đầu, Bình Lâm ở Tân Bắc, Nghi Lan và Đài Đông.",
+    "process": "Làm héo → lắc → diệt men → vò (thành viên tròn hoặc thanh) → sấy khô, thành ô long nhẹ oxy hóa 15–20%.",
+    "story": "Trạm nghiên cứu lai giống lấy Hồng Tâm cứng làm mẹ, Đài Nông 80 làm cha; mã tuyển chọn 2029 nên người trồng gọi là 'nhị cửu tử' (二九仔). Năm 1981 (Dân Quốc năm 70) giống được đặt tên Đài Trà số 13. Hương thơm nổi bật nhưng năng suất thấp hơn Kim Huyên nên diện tích cứ giảm.",
+    "flavor": "Cánh trà vo tròn chặt, màu ngọc bích; nước trong, vàng óng. Hương hoa cau, dành dành và gừng rừng mạnh, vào miệng ngọt mềm, thân trà nhẹ và sảng khoái hơn Thanh Tâm ô long.",
+    "pairing": "Gà chiên muối tiêu Đài Loan, tôm chiên, bánh dứa và các loại hạt rất hợp. Hương hoa mạnh cắt vị ngấy của đồ chiên, vị ngọt nhẹ bắt với hạt rang. Món kho đậm hay cà phê sẽ che mất hương.",
+    "brewTip": "90 °C trong một phút. Hương đậm đến mức nhiều người nghĩ có ướp hương, nhưng đó là hương của giống. Nước sôi già sẽ làm chát, nên để nguội còn 90 °C.",
+    "keep": "Đậy kín, để nơi khô mát. Là ô long nhẹ, nên uống trong ba đến sáu tháng sau khi mở.",
+    "keywords": "Thúy Ngọc Đài Trà 13 Đài Loan ô long hoa cau Danh Gian"
+  },
   "green-longjing": {
     "name": "Tây Hồ Long Tỉnh",
     "oneLine": "Trà xanh nổi tiếng nhất Trung Quốc, từng được hoàng đế yêu thích — lá dẹt sao trong chảo, hương đậu rang và hạt dẻ, vị ngọt trong trẻo.",

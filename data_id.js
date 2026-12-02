@@ -7,6 +7,38 @@ window.TEAFaiDataId = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Teh Hijau Thai Nguyen (Vietnam)",
+    "oneLine": "Teh hijau Thai Nguyen yang disebut Vietnam sebagai 'teh termasyhur pertama' — disangrai di wajan dan dipilin tangan, dengan aroma rumput sangrai dan akhir yang berubah dari sepat menjadi manis.",
+    "oxidation": "0%",
+    "ratioNote": "3 g untuk 150 ml",
+    "rounds": "3 seduhan",
+    "steepBasis": "80 °C selama 1½ menit, lalu 30 detik, lalu 45 detik.",
+    "origin": "Kebun di perbukitan rendah lereng timur pegunungan Tam Dao, Provinsi Thai Nguyen, Vietnam utara; yang paling terkenal di sekitar Tan Cuong, barat daya kota Thai Nguyen.",
+    "process": "Dilayukan, disangrai di wajan (sao che) untuk menghentikan enzim, dipilin tangan menjadi bentuk kait lalu dikeringkan.",
+    "story": "Thai Nguyen punya luas kebun teh terbesar di Vietnam, sekitar 22.500 hektare, karena itu dijuluki 'teh termasyhur pertama' negeri itu. Teh Tan Cuong terdaftar sebagai indikasi geografis Vietnam No. 00013 pada 2007, diperluas ke desa tetangga pada 2015, dan pengetahuan menanam serta membuat teh di sana menjadi warisan budaya takbenda nasional.",
+    "flavor": "Daun kecil terpilin kelabu kehijauan; air seduhan bening kuning-hijau pucat. Aroma rumput sangrai dengan sentuhan bunga tenang, sepat di awal lalu manis, hampir tanpa pahit.",
+    "pairing": "Pho, banh mi, dan masakan Vietnam ringan lain, ikan kukus, dan udang cocok. Rasa manisnya mencuci lemak dan aroma sangrai tidak bentrok dengan rempah lembut. Gorengan berat atau saus pekat akan menutup bunga halusnya.",
+    "brewTip": "80–85 °C dan singkat. Gaya Vietnam: 4–5 g untuk 150 ml, 30 detik tiap seduhan, berkali-kali.",
+    "keep": "Habiskan dalam sebulan setelah dibuka; simpan tertutup rapat di lemari es agar aroma sangrai bertahan.",
+    "keywords": "Thai Nguyen Tan Cuong Vietnam teh hijau sangrai indikasi geografis"
+  },
+  "oolong-cuiyu": {
+    "name": "Oolong Cui Yu (Taiwan)",
+    "oneLine": "Cui Yu, kultivar yang dinamai Stasiun Penelitian dan Penyuluhan Teh Taiwan pada 1981 sebagai TTES No. 13 — begitu diseduh, aroma bunga betel dan gardenia liar memenuhi hidung, diikuti manis yang ringan dan bersih.",
+    "oxidation": "sekitar 18%",
+    "ratioNote": "4 g untuk 150 ml",
+    "rounds": "4 seduhan",
+    "steepBasis": "90 °C selama 1 menit, lalu 40 detik, lalu 50 detik.",
+    "origin": "Daerah teh dataran menengah dan rendah Taiwan: Mingjian (Songboling) dan Zhushan di Nantou, Pinglin di New Taipei, Yilan, dan Taitung.",
+    "process": "Pelayuan → penggoyangan → penghentian enzim → penggulungan (jadi bola atau lembar) → pengeringan; oolong ringan dengan oksidasi 15–20%.",
+    "story": "Stasiun menyilangkan Hard-stem Red Heart sebagai induk betina dengan TTES No. 80 sebagai induk jantan; seleksinya No. 2029 sehingga petani menyebutnya 'dua-sembilan' (二九仔). Namanya menjadi TTES No. 13 pada 1981 (tahun ke-70 Republik Tiongkok). Hasil panennya lebih rendah dari Jin Xuan, jadi luas tanamnya terus menyusut meski aromanya digemari.",
+    "flavor": "Daun hijau batu giok terpilin padat, air seduhan keemasan bening. Aroma bunga betel, gardenia, dan jahe liar kuat, manis lembut di awal, tubuh lebih ringan dan segar daripada oolong Qingxin.",
+    "pairing": "Ayam goreng garam-lada Taiwan, udang goreng, kue nanas, dan kacang-kacangan cocok. Bunga yang kuat memotong lemak gorengan dan manis ringannya bertemu kacang sangrai. Masakan kecap pekat atau kopi akan menutup aromanya.",
+    "brewTip": "90 °C selama satu menit. Aromanya begitu kuat sampai disangka diberi perisa, padahal itu aroma kultivarnya sendiri. Air mendidih membuatnya sepat, jadi turunkan dulu ke 90 °C.",
+    "keep": "Tertutup rapat, sejuk dan kering. Oolong ringan: habiskan dalam tiga sampai enam bulan setelah dibuka.",
+    "keywords": "Cui Yu TTES 13 Taiwan oolong bunga betel Mingjian"
+  },
   "green-longjing": {
     "name": "West Lake Longjing",
     "oneLine": "Teh hijau paling terkenal di Tiongkok, kegemaran kaisar — daun pipih disangrai dalam wajan, beraroma kacang sangrai dan kastanye dengan rasa manis yang jernih.",

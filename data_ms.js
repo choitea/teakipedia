@@ -7,6 +7,38 @@ window.TEAFaiDataMs = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Teh Hijau Thai Nguyen (Vietnam)",
+    "oneLine": "Teh hijau Thai Nguyen yang dipanggil Vietnam sebagai 'teh termasyhur pertama' — disangrai dalam kuali dan dipintal dengan tangan, dengan aroma rumput sangrai dan akhir yang berubah daripada kelat kepada manis.",
+    "oxidation": "0%",
+    "ratioNote": "3 g untuk 150 ml",
+    "rounds": "3 bancuhan",
+    "steepBasis": "80 °C selama 1½ minit, kemudian 30 saat, kemudian 45 saat.",
+    "origin": "Kebun di bukit rendah lereng timur banjaran Tam Dao, Wilayah Thai Nguyen, utara Vietnam; yang paling terkenal di sekitar Tan Cuong, barat daya bandar Thai Nguyen.",
+    "process": "Dilayukan, disangrai dalam kuali (sao che) untuk menghentikan enzim, dipintal dengan tangan menjadi bentuk cangkuk lalu dikeringkan.",
+    "story": "Thai Nguyen mempunyai kawasan teh terluas di Vietnam, kira-kira 22,500 hektar, kerana itu digelar 'teh termasyhur pertama' negara itu. Teh Tan Cuong didaftarkan sebagai petunjuk geografi Vietnam No. 00013 pada 2007, diperluas ke kampung jiran pada 2015, dan ilmu menanam serta membuat teh di sana menjadi warisan budaya tidak ketara kebangsaan.",
+    "flavor": "Daun halus terpintal kelabu kehijauan; air bancuhan jernih kuning-hijau pucat. Aroma rumput sangrai dengan sentuhan bunga tenang, kelat pada awalnya kemudian manis, hampir tiada pahit.",
+    "pairing": "Pho, banh mi dan masakan Vietnam ringan, ikan kukus serta udang sesuai. Manisnya membasuh lemak dan aroma sangrai tidak bertembung dengan rempah lembut. Gorengan berat atau sos pekat akan menutup bunganya yang halus.",
+    "brewTip": "80–85 °C dan singkat. Gaya Vietnam: 4–5 g untuk 150 ml, 30 saat setiap bancuhan, berkali-kali.",
+    "keep": "Habiskan dalam sebulan selepas dibuka; simpan tertutup rapat dalam peti sejuk supaya aroma sangrai kekal.",
+    "keywords": "Thai Nguyen Tan Cuong Vietnam teh hijau sangrai petunjuk geografi"
+  },
+  "oolong-cuiyu": {
+    "name": "Oolong Cui Yu (Taiwan)",
+    "oneLine": "Cui Yu, kultivar yang dinamakan Stesen Penyelidikan dan Pengembangan Teh Taiwan pada 1981 sebagai TTES No. 13 — apabila dibancuh, bau bunga betel dan gardenia liar memenuhi hidung, diikuti manis yang ringan dan bersih.",
+    "oxidation": "sekitar 18%",
+    "ratioNote": "4 g untuk 150 ml",
+    "rounds": "4 bancuhan",
+    "steepBasis": "90 °C selama 1 minit, kemudian 40 saat, kemudian 50 saat.",
+    "origin": "Daerah teh tanah tinggi sederhana dan rendah di Taiwan: Mingjian (Songboling) dan Zhushan di Nantou, Pinglin di New Taipei, Yilan dan Taitung.",
+    "process": "Pelayuan → goncangan → hentian enzim → penggulungan (jadi bebola atau lembaran) → pengeringan; oolong ringan dengan pengoksidaan 15–20%.",
+    "story": "Stesen mengacukkan Hard-stem Red Heart sebagai induk betina dengan TTES No. 80 sebagai induk jantan; pilihan nombor 2029, jadi pekebun memanggilnya 'dua-sembilan' (二九仔). Ia dinamakan TTES No. 13 pada 1981 (tahun ke-70 Republik China). Hasilnya lebih rendah daripada Jin Xuan, jadi kawasan penanamannya terus mengecil walaupun aromanya digemari.",
+    "flavor": "Daun hijau jed terpilin padat, air bancuhan keemasan jernih. Aroma bunga betel, gardenia dan halia liar kuat, manis lembut pada awal, badan lebih ringan dan segar daripada oolong Qingxin.",
+    "pairing": "Ayam goreng garam-lada Taiwan, udang goreng, kek nanas dan kacang sesuai. Bunga yang kuat memotong lemak gorengan dan manisnya bertemu kacang sangrai. Masakan kicap pekat atau kopi akan menutup aromanya.",
+    "brewTip": "90 °C selama satu minit. Aromanya terlalu kuat hingga disangka berperisa, padahal itu aroma kultivar itu sendiri. Air mendidih menjadikannya kelat, jadi turunkan ke 90 °C dahulu.",
+    "keep": "Tertutup rapat, sejuk dan kering. Oolong ringan: habiskan dalam tiga hingga enam bulan selepas dibuka.",
+    "keywords": "Cui Yu TTES 13 Taiwan oolong bunga betel Mingjian"
+  },
   "green-longjing": {
     "name": "Longjing Tasik Barat",
     "oneLine": "Teh hijau paling terkenal di China, kegemaran seorang maharaja — daun leper disangrai dalam kuali, beraroma kacang sangrai dan berangan dengan rasa manis yang jernih.",

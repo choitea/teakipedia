@@ -7,6 +7,38 @@ window.TEAFaiDataFr = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Thé vert de Thai Nguyen (Vietnam)",
+    "oneLine": "Le thé vert de Thai Nguyen, que le Vietnam appelle son « premier thé célèbre » : chauffé à la poêle et torsadé à la main, avec un arôme d'herbe grillée et une finale qui passe de l'astringence à la douceur.",
+    "oxidation": "0%",
+    "ratioNote": "3 g pour 150 ml",
+    "rounds": "3 infusions",
+    "steepBasis": "80 °C pendant 1 min 30, puis 30 secondes, puis 45.",
+    "origin": "Vergers de basses collines sur les versants est de la chaîne du Tam Dao, province de Thai Nguyen, au nord du Vietnam ; les plus réputés entourent Tan Cuong, au sud-ouest de la ville de Thai Nguyen.",
+    "process": "Flétrissage, chauffage à la poêle (sao che) pour arrêter les enzymes, torsadage à la main en forme de crochet puis séchage.",
+    "story": "Thai Nguyen possède la plus grande surface de thé du Vietnam, environ 22 500 hectares, d'où son surnom de « premier thé célèbre » du pays. Le thé de Tan Cuong a été enregistré comme indication géographique vietnamienne n° 00013 en 2007, étendue aux communes voisines en 2015, et le savoir local de la culture et de la fabrication du thé est un patrimoine culturel immatériel national.",
+    "flavor": "Feuilles fines et torsadées d'un gris argenté verdoyant ; liqueur limpide jaune-vert pâle. Arôme d'herbe grillée et note florale discrète, astringence d'abord puis douceur, presque sans amertume.",
+    "pairing": "Le pho, le banh mi et les plats vietnamiens légers, le poisson vapeur et les crevettes s'y accordent. Le retour de douceur lave le gras et la note grillée ne heurte pas les épices douces. Les fritures lourdes ou les sauces puissantes couvriraient ses fleurs délicates.",
+    "brewTip": "80–85 °C et court. À la vietnamienne : 4–5 g pour 150 ml, 30 secondes par infusion, plusieurs fois.",
+    "keep": "Dans le mois suivant l'ouverture ; bien fermé au réfrigérateur, l'arôme grillé tient plus longtemps.",
+    "keywords": "Thai Nguyen Tan Cuong Vietnam thé vert poêle indication géographique"
+  },
+  "oolong-cuiyu": {
+    "name": "Oolong Cui Yu (Taïwan)",
+    "oneLine": "Cui Yu, le cultivar que la Station de recherche et de vulgarisation du thé de Taïwan a nommé en 1981 TTES n° 13 : au service, un parfum sauvage de fleur de bétel et de gardénia emplit le nez, sur une douceur légère et nette.",
+    "oxidation": "environ 18%",
+    "ratioNote": "4 g pour 150 ml",
+    "rounds": "4 infusions",
+    "steepBasis": "90 °C pendant 1 minute, puis 40 secondes, puis 50.",
+    "origin": "Les régions de thé d'altitude moyenne et basse de Taïwan : Mingjian (Songboling) et Zhushan à Nantou, Pinglin à Nouveau Taipei, Yilan et Taitung.",
+    "process": "Flétrissage → secouage → fixation → roulage (en boules ou en bandes) → séchage ; un oolong léger à 15–20 % d'oxydation.",
+    "story": "La station a croisé Hard-stem Red Heart comme mère avec TTES n° 80 comme père ; la sélection portait le n° 2029, d'où le surnom « deux-neuf » (二九仔). Il a été nommé TTES n° 13 en 1981 (an 70 de la République de Chine). Son rendement est inférieur à celui du Jin Xuan, si bien que ses surfaces ne cessent de reculer malgré un parfum recherché.",
+    "flavor": "Feuille vert jade roulée serrée, liqueur dorée et limpide. Fortes notes de fleur de bétel, de gardénia et de gingembre sauvage, douceur souple en attaque, corps plus léger et plus vif que l'oolong Qingxin.",
+    "pairing": "Le poulet frit taïwanais au sel et poivre, les crevettes frites, le gâteau à l'ananas et les fruits secs s'y accordent. Les fleurs puissantes coupent le gras de la friture et la douceur légère accompagne les fruits secs grillés. Les plats mijotés riches ou le café couvriraient le parfum.",
+    "brewTip": "90 °C pendant une minute. Le parfum est si fort qu'on le croit aromatisé, mais il vient du cultivar lui-même. L'eau bouillante le rend astringent : laissez-la descendre à 90 °C.",
+    "keep": "Fermé, au frais et au sec. Oolong léger : à boire dans les trois à six mois après ouverture.",
+    "keywords": "Cui Yu TTES 13 Taïwan oolong fleur de bétel Mingjian"
+  },
   "green-longjing": {
     "name": "Longjing du lac de l'Ouest",
     "oneLine": "Le thé vert le plus célèbre de Chine, favori d'un empereur — feuilles plates torréfiées au wok, arômes de haricot grillé et de châtaigne, douceur limpide.",

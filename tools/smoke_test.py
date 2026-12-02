@@ -304,27 +304,27 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     ok = (
         not result["errors"]
-        and result["teas"] == 245
-        and result["teaWithPhoto"] == 245
-        and result["teaWithCountry"] == 245
+        and result["teas"] == 247
+        and result["teaWithPhoto"] == 247
+        and result["teaWithCountry"] == 247
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000
         and result["memberHtml"] > 100
         and result["lensHtml"] > 100
-        and result["leafCount"] == "245"
-        and result["teaIdsOk"] == 245
-        and result["cafTeas"] == 245
-        and result["yueCantonese"] == 245
-        and result["hiTeas"] == 245
-        and result["thTeas"] == 245
-        and result["viTeas"] == 245
-        and result["arTeas"] == 245
-        and result["indTeas"] == 245
-        and result["turTeas"] == 245
-        and result["esTeas"] == 245
-        and result["frTeas"] == 245
-        and result["msTeas"] == 245
-        and result["ruTeas"] == 245
+        and result["leafCount"] == "247"
+        and result["teaIdsOk"] == 247
+        and result["cafTeas"] == 247
+        and result["yueCantonese"] == 247
+        and result["hiTeas"] == 247
+        and result["thTeas"] == 247
+        and result["viTeas"] == 247
+        and result["arTeas"] == 247
+        and result["indTeas"] == 247
+        and result["turTeas"] == 247
+        and result["esTeas"] == 247
+        and result["frTeas"] == 247
+        and result["msTeas"] == 247
+        and result["ruTeas"] == 247
         and result["hiGroups"] == 7
         and result["thGroups"] == 7
         and result["viGroups"] == 7

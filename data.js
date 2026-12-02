@@ -7153,7 +7153,166 @@ window.TEAFaiData = (function () {
         "蜜漬2勺兌80~90度水200毫升，連果肉一起放。"
       ]
     },
-
+    {
+      id: "green-thainguyen",
+      group: "green",
+      alias: ["타이응우옌", "타이응우옌 차", "떤끄엉 차", "베트남 녹차"],
+      h: "越",
+      hz: "太原綠茶",
+      hs: "太原绿茶",
+      rom: "Trà Thái Nguyên",
+      sub: "Thai Nguyen",
+      t: 80,
+      tr: "80~85℃",
+      l: "3g",
+      w: "150ml",
+      s: [90, 30, 45],
+      ox: 0,
+      ko: [
+        "타이응우옌 녹차 (베트남)",
+        "베트남이 '제일 명차'라 부르는 타이응우옌의 녹차 — 솥에서 덖어 꼬아 말린 잎이 고소한 풀 향과, 떫다가 단맛으로 돌아오는 여운을 냅니다.",
+        "0%",
+        "150ml에 3g",
+        "3회",
+        "80도에서 1분 30초, 두 번째 30초, 세 번째 45초.",
+        "베트남 북부 타이응우옌성, 땀다오 산맥 동쪽 기슭의 낮은 언덕 차밭. 가장 이름난 곳은 타이응우옌시 남서쪽 떤끄엉 일대입니다.",
+        "따서 시들린 뒤 솥에서 덖어(사오 체) 효소를 끄고, 손으로 꼬아 갈고리 모양으로 만든 다음 건조합니다.",
+        "타이응우옌은 베트남에서 차밭이 가장 넓은 성(약 2만 2,500ha)이며 '제일 명차'로 불립니다. 떤끄엉 차는 2007년 베트남 지리적표시 제00013호로 등록됐고 2015년 인근 마을까지 범위가 넓어졌으며, 이 지역의 차 재배·제다 지식은 국가 무형문화유산이 됐습니다.",
+        "청록빛이 도는 은회색으로 가늘게 꼬인 잎, 맑은 연황록 수색. 고소한 풀 향과 은은한 꽃 향이 나고, 첫맛은 떫지만 곧 단맛으로 돌아오며 쓴맛은 거의 없습니다.",
+        "베트남 쌀국수·반미 같은 담백한 요리, 생선찜, 새우 요리와 어울립니다. 떫다가 도는 단맛이 기름기를 씻어 주고, 고소한 향이 은은한 향신료와도 부딪히지 않습니다. 진한 튀김이나 강한 소스는 가는 꽃 향을 덮으니 피하세요.",
+        "80~85도에서 짧게. 150ml에 4~5g을 넣고 30초씩 여러 번 우리는 베트남식으로 마셔도 좋습니다.",
+        "개봉 후 한 달 안에. 밀봉해 냉장 보관하면 고소한 향이 오래갑니다.",
+        "타이응우옌 타이응우옌차 떤끄엉 베트남 녹차 사오체 지리적표시"
+      ],
+      en: [
+        "Thai Nguyen Green Tea (Vietnam)",
+        "The green tea of Thai Nguyen, which Vietnam calls its 'first famous tea' — pan-fired and hand-twisted, with a roasted green aroma and a finish that turns from astringent to sweet.",
+        "0%",
+        "3 g to 150 ml",
+        "3 infusions",
+        "80 °C: 1½ minutes, then 30 seconds, then 45.",
+        "Low hill gardens on the eastern slopes of the Tam Dao range in Thai Nguyen province, northern Vietnam; the most famous are around Tan Cuong, south-west of Thai Nguyen city.",
+        "Withered, then pan-fired (sao che) to stop the enzymes, hand-twisted into hook shapes and dried.",
+        "Thai Nguyen has the largest tea area of any province in Vietnam, about 22,500 hectares, and is called the country's 'first famous tea'. Tan Cuong tea was registered as Vietnam's geographical indication No. 00013 in 2007, extended to neighbouring communes in 2015, and the local knowledge of growing and making tea is a national intangible cultural heritage.",
+        "Slender, twisted leaves of green-tinged silver-grey; clear pale yellow-green liquor. A roasted green aroma with a quiet floral note, astringent at first and then sweet, with almost no bitterness.",
+        "Pho, banh mi and other light Vietnamese dishes, steamed fish and prawns suit it. The turn to sweetness washes fat away and the roasted note sits easily with gentle spice. Heavy frying or strong sauces would cover its fine florals.",
+        "80–85 °C and short. Vietnamese style: 4–5 g to 150 ml, 30 seconds a steep, many times.",
+        "Within a month of opening; sealed in the fridge keeps the roasted aroma.",
+        "Thai Nguyen Tan Cuong Vietnam green tea sao che geographical indication"
+      ],
+      "zh-CN": [
+        "太原绿茶（越南）",
+        "越南称作“第一名茶”的太原绿茶——锅里炒青、手工揉成钩状，带炒豆般的青香，入口微涩随即回甘。",
+        "0%",
+        "150毫升配3克",
+        "3泡",
+        "80度泡1分30秒，第二泡30秒，第三泡45秒。",
+        "越南北部太原省三岛山脉东麓的低丘茶园，最著名的是太原市西南的新刚（Tân Cương）一带。",
+        "萎凋后用锅炒青（sao chè）杀青，手工揉成钩状再干燥。",
+        "太原省是越南茶园面积最大的省份（约2.25万公顷），被称为“第一名茶”。新刚茶2007年注册为越南地理标志第00013号，2015年范围扩大到邻近各社，当地种茶制茶技艺被列为国家非物质文化遗产。",
+        "细紧卷曲、青中带银灰的干茶，汤色清澈浅黄绿。炒青的豆香与淡花香，入口微涩很快转甜，几乎不苦。",
+        "越南河粉、越式法包等清淡菜、清蒸鱼和虾都合适。回甘能洗去油腻，炒香与温和的香料也不冲突。浓油炸物或重酱汁会盖住细致的花香，宜避开。",
+        "80~85度快出汤；越式喝法150毫升放4~5克，每次30秒，可冲多次。",
+        "开封后一个月内，密封冷藏，炒香能留得更久。",
+        "太原 新刚 越南 绿茶 炒青 地理标志"
+      ],
+      "zh-TW": [
+        "太原綠茶（越南）",
+        "越南稱作「第一名茶」的太原綠茶——鍋裡炒青、手工揉成鉤狀，帶炒豆般的青香，入口微澀隨即回甘。",
+        "0%",
+        "150毫升配3公克",
+        "3泡",
+        "80度泡1分30秒，第二泡30秒，第三泡45秒。",
+        "越南北部太原省三島山脈東麓的低丘茶園，最著名的是太原市西南的新剛（Tân Cương）一帶。",
+        "萎凋後用鍋炒青（sao chè）殺青，手工揉成鉤狀再乾燥。",
+        "太原省是越南茶園面積最大的省份（約2.25萬公頃），被稱為「第一名茶」。新剛茶2007年註冊為越南地理標誌第00013號，2015年範圍擴大到鄰近各社，當地種茶製茶技藝被列為國家非物質文化遺產。",
+        "細緊捲曲、青中帶銀灰的乾茶，湯色清澈淺黃綠。炒青的豆香與淡花香，入口微澀很快轉甜，幾乎不苦。",
+        "越南河粉、越式法包等清淡菜、清蒸魚和蝦都合適。回甘能洗去油膩，炒香與溫和的香料也不衝突。濃油炸物或重醬汁會蓋住細緻的花香，宜避開。",
+        "80~85度快出湯；越式喝法150毫升放4~5公克，每次30秒，可沖多次。",
+        "開封後一個月內，密封冷藏，炒香能留得更久。",
+        "太原 新剛 越南 綠茶 炒青 地理標誌"
+      ]
+    },
+    {
+      id: "oolong-cuiyu",
+      group: "oolong",
+      alias: ["추이위", "취옥 우롱", "타이차 13호", "얼주자", "翠玉烏龍"],
+      h: "玉",
+      hz: "翠玉",
+      hs: "翠玉",
+      rom: "Cui Yu",
+      sub: "Cui Yu",
+      t: 90,
+      tr: "85~90℃",
+      l: "4g",
+      w: "150ml",
+      s: [60, 40, 50],
+      ox: 18,
+      ko: [
+        "추이위 우롱 (대만)",
+        "대만 차업개량장이 1981년 내놓은 품종 '타이차 13호' — 마시면 빈랑꽃·치자꽃 같은 향이 코를 찌르고, 가볍고 맑은 단맛이 따라옵니다.",
+        "약 18%",
+        "150ml에 4g",
+        "4회",
+        "90도에서 1분, 두 번째 40초, 세 번째 50초.",
+        "대만 중·저고도 차구. 난터우 밍젠(쑹바이링)과 주산, 신베이 핑린, 이란, 타이둥 등지에서 자랍니다.",
+        "위조 → 요청(교반) → 살청 → 유념(구슬 모양 또는 봉 모양) → 건조. 산화 15~20%의 가벼운 청차로 만듭니다.",
+        "차업개량장이 경지홍심을 어미로, 타이농 80호를 아비로 교배해 만든 품종입니다. 선발 번호 2029에서 따 '얼주자(二九仔)'라고도 부르고, 1981년(중화민국 70년) '타이차 13호'로 이름을 얻었습니다. 향이 좋은 대신 수확량이 적어 재배 면적이 줄고 있습니다.",
+        "옥색으로 단단히 뭉친 잎, 금빛 도는 맑은 수색. 빈랑꽃·치자꽃·야생 생강꽃 같은 향이 강하고 첫맛은 부드럽게 달며, 바디는 청심우롱보다 가볍고 산뜻합니다.",
+        "대만식 소금후추 닭튀김, 새우 튀김, 파인애플 케이크, 견과류가 어울립니다. 강한 꽃향이 튀김의 느끼함을 끊어 주고 가벼운 단맛이 견과의 고소함을 받칩니다. 진한 홍소 요리나 커피는 이 향을 덮습니다.",
+        "90도에서 1분. 향이 워낙 진해 향료를 넣은 차로 오해받기도 하지만 잎 자체의 품종향입니다. 끓는 물을 그대로 쓰면 떫어지니 90도로 식혀 쓰세요.",
+        "밀봉해 서늘하고 건조한 곳에. 가벼운 청차라 개봉 후 3~6개월 안에 마시는 편이 좋습니다.",
+        "추이위 취옥 타이차13호 얼주자 대만 우롱 빈랑꽃 밍젠"
+      ],
+      en: [
+        "Cui Yu Oolong (Taiwan)",
+        "Cui Yu, the cultivar Taiwan's Tea Research and Extension Station named in 1981 as TTES No. 13 — a wild white-flower scent of betel-nut flower and gardenia that fills the nose, over a light, clean sweetness.",
+        "about 18%",
+        "4 g to 150 ml",
+        "4 infusions",
+        "90 °C: 1 minute, then 40 seconds, then 50.",
+        "Mid- and low-elevation tea districts of Taiwan: Mingjian (Songboling) and Zhushan in Nantou, Pinglin in New Taipei, Yilan and Taitung.",
+        "Withering → tossing → firing → rolling (into balls or strips) → drying, as a light oolong of 15–20 % oxidation.",
+        "The station crossed Hard-stem Red Heart as the mother with TTES No. 80 as the father; the selection was No. 2029, so growers call it 'two-nine' (二九仔). It was named TTES No. 13 in 1981 (ROC year 70). Its yield is lower than Jin Xuan's, so its acreage keeps shrinking even though the scent is prized.",
+        "Tightly rolled jade-green leaf, clear golden liquor. Strong betel-nut flower, gardenia and wild ginger flower, softly sweet on entry, with a lighter, brisker body than Qingxin oolong.",
+        "Taiwanese salt-and-pepper fried chicken, fried prawns, pineapple cake and nuts pair well. The strong florals cut the oil of frying and the light sweetness meets toasted nuts. Rich braised dishes or coffee would cover the scent.",
+        "90 °C for one minute. The scent is so strong that people suspect flavouring, but it comes from the cultivar itself. Boiling water makes it astringent, so let it cool to 90.",
+        "Sealed, cool and dry. As a light oolong, finish within three to six months of opening.",
+        "Cui Yu Tsui Yu TTES No.13 Taiwan oolong betel nut flower Mingjian"
+      ],
+      "zh-CN": [
+        "翠玉乌龙（台湾）",
+        "台湾茶业改良场1981年命名的台茶13号——一开汤，槟榔花与栀子花般的野花香直冲鼻端，尾随轻盈干净的甜。",
+        "约18%",
+        "150毫升配4克",
+        "4泡",
+        "90度泡1分钟，第二泡40秒，第三泡50秒。",
+        "台湾中低海拔茶区：南投名间（松柏岭）、竹山，新北坪林，宜兰、台东等地。",
+        "萎凋 → 搅拌 → 杀青 → 揉捻（揉成球或条） → 干燥，做成15~20%发酵的轻发酵乌龙。",
+        "茶业改良场以硬枝红心为母本、台农80号为父本杂交育成，选拔编号2029，茶农俗称“二九仔”，1981年（民国70年）命名为台茶13号。香气出众，产量却低于金萱，种植面积逐年减少。",
+        "墨绿紧结的球型干茶，汤色金黄清亮。槟榔花、栀子花与野姜花香强烈，入口柔甜，茶体比青心乌龙轻盈爽利。",
+        "台式盐酥鸡、炸虾、凤梨酥和坚果都合适。强花香能切断油炸的腻，清甜接住坚果的香。浓油赤酱的卤味或咖啡会盖住香气。",
+        "90度泡1分钟。香得太浓常被误会有加香精，其实是品种本身的香。沸水直冲会涩，放凉到90度再用。",
+        "密封、阴凉干燥。轻发酵茶，开封后三到六个月内喝完。",
+        "翠玉 台茶13号 二九仔 台湾乌龙 槟榔花 名间"
+      ],
+      "zh-TW": [
+        "翠玉烏龍（台灣）",
+        "台灣茶業改良場1981年命名的台茶13號——一開湯，檳榔花與梔子花般的野花香直衝鼻端，尾隨輕盈乾淨的甜。",
+        "約18%",
+        "150毫升配4公克",
+        "4泡",
+        "90度泡1分鐘，第二泡40秒，第三泡50秒。",
+        "台灣中低海拔茶區：南投名間（松柏嶺）、竹山，新北坪林，宜蘭、台東等地。",
+        "萎凋 → 攪拌 → 殺青 → 揉捻（揉成球或條） → 乾燥，做成15~20%發酵的輕發酵烏龍。",
+        "茶業改良場以硬枝紅心為母本、台農80號為父本雜交育成，選拔編號2029，茶農俗稱「二九仔」，1981年（民國70年）命名為台茶13號。香氣出眾，產量卻低於金萱，種植面積逐年減少。",
+        "墨綠緊結的球型乾茶，湯色金黃清亮。檳榔花、梔子花與野薑花香強烈，入口柔甜，茶體比青心烏龍輕盈爽利。",
+        "台式鹽酥雞、炸蝦、鳳梨酥和堅果都合適。強花香能切斷油炸的膩，清甜接住堅果的香。濃油赤醬的滷味或咖啡會蓋住香氣。",
+        "90度泡1分鐘。香得太濃常被誤會有加香精，其實是品種本身的香。沸水直沖會澀，放涼到90度再用。",
+        "密封、陰涼乾燥。輕發酵茶，開封後三到六個月內喝完。",
+        "翠玉 台茶13號 二九仔 台灣烏龍 檳榔花 名間"
+      ]
+    }
   ];
 
   /* ---------------- 홈: 기분·상황별 추천 ---------------- */
@@ -7328,6 +7487,9 @@ window.TEAFaiData = (function () {
   var TRAITS = {
     "black-kangra": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert p-meal c-high m-calm",
     "black-munnar": "t-morning t-afternoon a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    /* 2026-12 신규 2종 */
+    "green-thainguyen": "t-morning t-afternoon a-roast a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+    "oolong-cuiyu": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     /* 녹차 */
     "green-longjing": "t-morning t-afternoon a-roast a-grass b-medium k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
     "green-biluochun": "t-morning t-afternoon a-floral a-fruit a-grass b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
@@ -7436,6 +7598,8 @@ window.TEAFaiData = (function () {
      기존 카페인 특성 태그(c-none/c-low/c-mid/c-high)를 단계로 삼고, 말차·옥로·분말차처럼
      잎째 섭취하거나 농축해 마시는 차는 실제 섭취량에 맞게 단계를 조정했다. */
   var CAFFEINE = {
+    "green-thainguyen": ["mid", 20, 40],
+    "oolong-cuiyu": ["mid", 25, 45],
     "black-kangra": ["high", 40, 70],
     "black-munnar": ["high", 40, 70],
     "black-assam": ["high", 40, 70],
@@ -25575,6 +25739,22 @@ window.TEAFaiData = (function () {
   /* ── 162종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "green-thainguyen": {
+    "f": "green-thainguyen.jpg",
+    "m": "family",
+    "cr": "Teakipedia AI image",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
+  "oolong-cuiyu": {
+    "f": "oolong-cuiyu.jpg",
+    "m": "family",
+    "cr": "Teakipedia AI image",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
   "black-kangra": {
     "f": "black-kangra.jpg",
     "m": "family",
@@ -27541,6 +27721,24 @@ window.TEAFaiData = (function () {
 
   /* ── 162종 원산지 국가 ── */
   var ORIGIN = {
+  "green-thainguyen": {
+    "ko": "베트남",
+    "en": "Vietnam",
+    "zh-CN": "越南",
+    "zh-TW": "越南",
+    "yue": "越南",
+    "ja": "ベトナム",
+    "code": "vn"
+  },
+  "oolong-cuiyu": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
+  },
   "black-kangra": {
     "ko": "인도",
     "en": "India",

@@ -7,6 +7,38 @@ window.TEAFaiDataTur = (function () {
   "use strict";
 
   var TEAS = {
+  "green-thainguyen": {
+    "name": "Thai Nguyen Yeşil Çayı (Vietnam)",
+    "oneLine": "Vietnam'ın 'birinci ünlü çayı' dediği Thai Nguyen yeşil çayı — tavada kavrulup elle kıvrılmış; kavrulmuş ot kokusu ve burukluktan tatlılığa dönen bir bitiş.",
+    "oxidation": "0%",
+    "ratioNote": "150 ml için 3 g",
+    "rounds": "3 demleme",
+    "steepBasis": "80 °C'de 1½ dakika, sonra 30 saniye, sonra 45 saniye.",
+    "origin": "Kuzey Vietnam'da Thai Nguyen ilinde Tam Dao sıradağlarının doğu yamaçlarındaki alçak tepeler; en ünlüsü Thai Nguyen kentinin güneybatısındaki Tan Cuong çevresi.",
+    "process": "Soldurma, enzimleri durdurmak için tavada kavurma (sao che), elle kanca biçiminde kıvırma ve kurutma.",
+    "story": "Thai Nguyen, Vietnam'ın en geniş çay alanına sahip ili: yaklaşık 22.500 hektar, bu yüzden ülkenin 'birinci ünlü çayı' sayılır. Tan Cuong çayı 2007'de Vietnam'ın 00013 numaralı coğrafi işareti olarak tescil edildi, 2015'te komşu köylere genişletildi ve buradaki çay yetiştirme ile işleme bilgisi ulusal somut olmayan kültürel miras oldu.",
+    "flavor": "İnce kıvrık, yeşilimsi gümüş yapraklar; berrak, açık sarı-yeşil dem. Kavrulmuş ot kokusu ve hafif çiçek notası, önce burukluk sonra tatlılık, neredeyse acı yok.",
+    "pairing": "Pho, banh mi gibi hafif Vietnam yemekleri, buharda balık ve karides iyi gider. Tatlıya dönüş yağı yıkar, kavrulmuş nota yumuşak baharatlarla çatışmaz. Ağır kızartmalar veya keskin soslar ince çiçeklerini örter.",
+    "brewTip": "80–85 °C ve kısa. Vietnam usulü: 150 ml'ye 4–5 g, her seferinde 30 saniye, birçok kez.",
+    "keep": "Açtıktan sonra bir ay içinde; sıkıca kapatıp buzdolabında saklayın, kavrulmuş koku daha uzun kalır.",
+    "keywords": "Thai Nguyen Tan Cuong Vietnam yeşil çay kavurma coğrafi işaret"
+  },
+  "oolong-cuiyu": {
+    "name": "Cui Yu Oolong (Tayvan)",
+    "oneLine": "Tayvan Çay Araştırma ve Yayım İstasyonu'nun 1981'de TTES No. 13 adıyla tescil ettiği kültivar Cui Yu — demlenince betel çiçeği ve gardenya gibi yabani bir koku burnu doldurur, ardından hafif ve temiz bir tatlılık gelir.",
+    "oxidation": "yaklaşık 18%",
+    "ratioNote": "150 ml için 4 g",
+    "rounds": "4 demleme",
+    "steepBasis": "90 °C'de 1 dakika, sonra 40 saniye, sonra 50 saniye.",
+    "origin": "Tayvan'ın orta ve düşük rakımlı çay bölgeleri: Nantou'da Mingjian (Songboling) ve Zhushan, New Taipei'de Pinglin, Yilan ve Taitung.",
+    "process": "Soldurma → çalkalama → enzim durdurma → kıvırma (top veya şerit) → kurutma; %15–20 oksidasyonlu hafif bir oolong.",
+    "story": "İstasyon, ana olarak Hard-stem Red Heart ile baba olarak TTES No. 80'i melezledi; seçim numarası 2029 olduğu için üreticiler ona 'iki-dokuz' (二九仔) der. 1981'de (Çin Cumhuriyeti'nin 70. yılı) TTES No. 13 adını aldı. Kokusu çok beğenilse de verimi Jin Xuan'dan düşük olduğu için ekim alanı sürekli azalıyor.",
+    "flavor": "Sıkı sarılmış yeşim yeşili yapraklar, berrak altın rengi dem. Güçlü betel çiçeği, gardenya ve yabani zencefil kokusu, girişte yumuşak tatlılık, gövde Qingxin oolong'dan daha hafif ve canlı.",
+    "pairing": "Tayvan usulü tuz-karabiber tavuk, kızarmış karides, ananaslı kek ve kuruyemiş iyi gider. Güçlü çiçekler kızartmanın yağını keser, hafif tatlılık kavrulmuş kuruyemişle buluşur. Ağır soteler veya kahve bu kokuyu örter.",
+    "brewTip": "90 °C'de bir dakika. Koku o kadar güçlü ki aromalı sanılır, oysa kültivarın kendi kokusudur. Kaynar su buruklaştırır, 90 °C'ye soğutun.",
+    "keep": "Sıkıca kapalı, serin ve kuru yerde. Hafif oolong: açtıktan sonra üç-altı ay içinde tüketin.",
+    "keywords": "Cui Yu TTES 13 Tayvan oolong betel çiçeği Mingjian"
+  },
   "green-longjing": {
     "name": "West Lake Longjing",
     "oneLine": "Çin'in en ünlü yeşil çayı, bir imparatorun gözdesi — tavada kavrulmuş yassı yapraklar, kavrulmuş fasulye ve kestane aromasıyla berrak bir tatlılık.",
