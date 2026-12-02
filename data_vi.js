@@ -7,38 +7,6 @@ window.TEAFaiDataVi = (function () {
   "use strict";
 
   var TEAS = {
-  "green-thainguyen": {
-    "name": "Trà xanh Thái Nguyên",
-    "oneLine": "Trà xanh Thái Nguyên mà người Việt gọi là 'đệ nhất danh trà' — sao trong chảo rồi vò tay thành móc câu, thơm mùi cỏ rang và hậu ngọt sau vị chát.",
-    "oxidation": "0%",
-    "ratioNote": "3 g cho 150 ml",
-    "rounds": "3 lần pha",
-    "steepBasis": "80 °C: 1 phút 30 giây, rồi 30 giây, rồi 45 giây.",
-    "origin": "Đồi chè thấp ở sườn đông dãy Tam Đảo, tỉnh Thái Nguyên, miền Bắc Việt Nam; nổi tiếng nhất là vùng Tân Cương phía tây nam thành phố Thái Nguyên.",
-    "process": "Làm héo, sao trong chảo (sao chè) để diệt men, vò tay thành hình móc câu rồi sấy khô.",
-    "story": "Thái Nguyên có diện tích chè lớn nhất cả nước, khoảng 22.500 ha, nên được gọi là 'đệ nhất danh trà'. Chè Tân Cương được cấp chỉ dẫn địa lý số 00013 năm 2007 và mở rộng tới các xã lân cận năm 2015; tri thức trồng và chế biến chè nơi đây là di sản văn hóa phi vật thể quốc gia.",
-    "flavor": "Cánh chè nhỏ, xoăn, xanh ánh bạc; nước trong, vàng xanh nhạt. Hương cỏ rang và hoa nhẹ, đầu chát rồi ngọt, gần như không đắng.",
-    "pairing": "Phở, bánh mì và các món thanh nhẹ, cá hấp, tôm rất hợp. Vị ngọt hậu rửa bớt dầu mỡ, hương rang không xung với gia vị nhẹ. Món chiên ngập dầu hay sốt đậm sẽ che mất hương hoa mảnh.",
-    "brewTip": "80–85 °C và pha nhanh. Kiểu Việt Nam: 4–5 g cho 150 ml, mỗi lần 30 giây, pha nhiều lần.",
-    "keep": "Dùng trong một tháng sau khi mở; đậy kín để ngăn mát, hương rang giữ được lâu.",
-    "keywords": "Thái Nguyên Tân Cương Việt Nam trà xanh sao chè chỉ dẫn địa lý"
-  },
-  "oolong-cuiyu": {
-    "name": "Ô long Thúy Ngọc (Đài Loan)",
-    "oneLine": "Thúy Ngọc, giống trà Trạm Nghiên cứu và Khuyến nông Trà Đài Loan đặt tên năm 1981 là Đài Trà số 13 — vừa rót nước, hương hoa cau và dành dành đã xộc vào mũi, phía sau là vị ngọt nhẹ, trong.",
-    "oxidation": "khoảng 18%",
-    "ratioNote": "4 g cho 150 ml",
-    "rounds": "4 lần pha",
-    "steepBasis": "90 °C: 1 phút, rồi 40 giây, rồi 50 giây.",
-    "origin": "Các vùng trà độ cao trung bình và thấp của Đài Loan: Danh Gian (Tùng Bách Lĩnh) và Trúc Sơn ở Nam Đầu, Bình Lâm ở Tân Bắc, Nghi Lan và Đài Đông.",
-    "process": "Làm héo → lắc → diệt men → vò (thành viên tròn hoặc thanh) → sấy khô, thành ô long nhẹ oxy hóa 15–20%.",
-    "story": "Trạm nghiên cứu lai giống lấy Hồng Tâm cứng làm mẹ, Đài Nông 80 làm cha; mã tuyển chọn 2029 nên người trồng gọi là 'nhị cửu tử' (二九仔). Năm 1981 (Dân Quốc năm 70) giống được đặt tên Đài Trà số 13. Hương thơm nổi bật nhưng năng suất thấp hơn Kim Huyên nên diện tích cứ giảm.",
-    "flavor": "Cánh trà vo tròn chặt, màu ngọc bích; nước trong, vàng óng. Hương hoa cau, dành dành và gừng rừng mạnh, vào miệng ngọt mềm, thân trà nhẹ và sảng khoái hơn Thanh Tâm ô long.",
-    "pairing": "Gà chiên muối tiêu Đài Loan, tôm chiên, bánh dứa và các loại hạt rất hợp. Hương hoa mạnh cắt vị ngấy của đồ chiên, vị ngọt nhẹ bắt với hạt rang. Món kho đậm hay cà phê sẽ che mất hương.",
-    "brewTip": "90 °C trong một phút. Hương đậm đến mức nhiều người nghĩ có ướp hương, nhưng đó là hương của giống. Nước sôi già sẽ làm chát, nên để nguội còn 90 °C.",
-    "keep": "Đậy kín, để nơi khô mát. Là ô long nhẹ, nên uống trong ba đến sáu tháng sau khi mở.",
-    "keywords": "Thúy Ngọc Đài Trà 13 Đài Loan ô long hoa cau Danh Gian"
-  },
   "green-longjing": {
     "name": "Tây Hồ Long Tỉnh",
     "oneLine": "Trà xanh nổi tiếng nhất Trung Quốc, từng được hoàng đế yêu thích — lá dẹt sao trong chảo, hương đậu rang và hạt dẻ, vị ngọt trong trẻo.",
@@ -909,7 +877,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "thiết quan âm an khê ô long phúc kiến hương lan Tieguanyin Anxi oolong"
   },
   "oolong-dahongpao": {
-    "name": "Đại Hồng Bào (Vũ Di)",
+    "name": "Đại Hồng Bào",
     "oneLine": "Nham trà Vũ Di của truyền thuyết áo đỏ và những bụi mẹ trên vách đá — lá nướng ba đến sáu lần trên than để lại ca cao, đá ướt và dư vị dài.",
     "oxidation": "55%",
     "ratioNote": "7 g trà với 110 ml nước trong chén khải",
@@ -1224,7 +1192,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Ô long Hồng Thủy Đài Loan truyền thống oxy hóa sâu nướng Hong Shui oolong Taiwan traditional deep oxidation baked"
   },
   "oolong-thai-doi": {
-    "name": "Ô long (Doi Mae Salong)",
+    "name": "Doi Mae Salong Ô long",
     "oneLine": "Ô long của miền bắc Thái Lan, bắt nguồn từ phương pháp và cây giống Đài Loan — hoa nhẹ và vị ngọt, mềm hơn những chén núi cao của Đài Loan.",
     "oxidation": "khoảng 25%",
     "ratioNote": "6 g trà với 150 ml nước",
@@ -1240,7 +1208,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Doi Mae Salong ô long Thái Lan Chiang Rai vùng cao Doi Mae Salong Thai oolong Chiang Rai highland"
   },
   "oolong-vietnam-mocchau": {
-    "name": "Ô long (Mộc Châu)",
+    "name": "Mộc Châu Ô long",
     "oneLine": "Ô long từ cao nguyên Mộc Châu của Việt Nam, nơi người Pháp trồng trà đầu tiên — cỏ, hoa nhẹ và vị ngọt sạch, tươi hơn của Đài Loan.",
     "oxidation": "khoảng 30%",
     "ratioNote": "6 g trà với 150 ml nước",
@@ -1688,7 +1656,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "ô long Ruby Thái Lan Chiang Rai Doi Mae Salong viên nướng Ruby oolong Thailand Chiang Rai Doi Mae Salong roasted ball"
   },
   "oolong-jeju": {
-    "name": "Trà nham thạch núi lửa Jeju",
+    "name": "Trà nham thạch núi lửa (Jeju)",
     "oneLine": "Ô long bán oxy hóa từ lá Jeju lớn trên đất bazan, gió biển và chênh lệch ngày–đêm lớn — hoa và cỏ sạch với cạnh khoáng chất và vị ngọt gọn.",
     "oxidation": "Khoảng 30%",
     "ratioNote": "5 g trà với 150 ml nước",
@@ -1993,7 +1961,7 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "95 °C trong 3 phút; không thêm sữa để giữ hương."
   },
   "black-nepal": {
-    "name": "Ilam (Nepal)",
+    "name": "Ilam",
     "oneLine": "Hồng trà cao nguyên từ Ilam của Nepal, ngay sát Darjeeling — lá từ nông trại nhỏ nở nhẹ với hoa, nho xanh và hương muscatel.",
     "oxidation": "90%",
     "ratioNote": "3 g cho 200 ml",
@@ -2007,7 +1975,7 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "90–95 °C trong 3 phút, không thêm sữa."
   },
   "black-kenya": {
-    "name": "CTC (Kenya)",
+    "name": "Kenya CTC",
     "oneLine": "CTC từ Kenya vùng xích đạo, một trong ba nước xuất khẩu hồng trà lớn nhất thế giới — lá xé nhỏ cho nước trà đỏ đậm, mạch nha mạnh và sức mạnh chịu được sữa.",
     "oxidation": "95%",
     "ratioNote": "4 g cho 200 ml",
@@ -2191,7 +2159,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Chính Sơn Tiểu Chủng không hun khói Zhengshan Xiaozhong unsmoked Lapsang Vũ Di hồng trà"
   },
   "black-yingde": {
-    "name": "Hồng Trà Anh Đức (Yingde)",
+    "name": "Yingde",
     "oneLine": "Hồng trà Anh Đức xây trên sức mạnh lá lớn Quảng Đông — mạch nha, mật ong và trái cây đỏ trong nước trà sẫm vẫn sống động với sữa.",
     "oxidation": "khoảng 95%",
     "ratioNote": "3 g cho 200 ml; pha trà sữa dùng 5 g cho 150 ml",
@@ -2223,7 +2191,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Rize cay trà Thổ Nhĩ Kỳ Biển Đen"
   },
   "black-cameron": {
-    "name": "Hồng Trà Cameron Highlands",
+    "name": "Cameron Highlands (Teh Hitam)",
     "oneLine": "Hồng trà từ Cao nguyên Cameron của Malaysia, nơi một điền trang đã trồng trà từ năm 1929 — mạch nha và vị rang trong nước trà sẫm làm ra cho sữa.",
     "oxidation": "khoảng 95%",
     "ratioNote": "3 g cho 200 ml",
@@ -2255,7 +2223,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "hồng trà Rwanda Đông Phi cao nguyên CTC"
   },
   "black-dooars": {
-    "name": "Hồng Trà Dooars",
+    "name": "Dooars",
     "oneLine": "Trà đồng bằng mạnh nằm giữa Darjeeling và Assam — mạch nha và vị rang với độ bám khá, làm ra cho chén bữa sáng với sữa.",
     "oxidation": "khoảng 92%",
     "ratioNote": "3 g cho 200 ml",
@@ -5142,6 +5110,25 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "Năm phút trong nước sôi; rễ củ 10 phút. Đậy nắp khi ngâm hoa để giữ hương. Rooibos hợp với sữa.",
     "keep": "Ngũ cốc rang mất hương nhanh: giữ lượng nhỏ, nơi mát, trong 3–6 tháng; hoa và lá đóng kín trong 12 tháng.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "blend": {
+    "name": "Trà phối trộn",
+    "oneLine": "Lá trà từ nhiều vùng được trộn lại — hoặc ướp hương — để tạo thành một hương vị hoàn chỉnh.",
+    "oxidation": "Tùy trà nền",
+    "ratioNote": "2–3 g cho 200 ml — khoảng một túi trà",
+    "rounds": "Pha 1–2 lần",
+    "steepBasis": "Bắt đầu từ trà nền: nền hồng trà 95 °C trong 3 phút, nền trà xanh 80 °C trong 2 phút.",
+    "process": "Phối trộn là trộn lá trà khác vùng, khác cấp theo tỉ lệ; ướp hương là phủ thêm hoa, quả hoặc hương liệu; nhiều loại trà dùng cả hai. Earl Grey và trà điểm tâm là những ví dụ kinh điển.",
+    "varieties": [
+      "Earl Grey",
+      "English Breakfast",
+      "Trà phối Hồng Kông"
+    ],
+    "flavor": "Trà nền tạo khung, cam bergamot, hoa hoặc quả phủ lên trên. Trà phối nhắm tới sự cân bằng và ổn định hơn là cá tính của một vườn trà duy nhất.",
+    "pairing": "Hợp rộng rãi với trà sữa và các món tráng miệng. Trà phối ướp hương mạnh tự nó đã trọn vẹn, không cần món ăn kèm.",
+    "brewTip": "Đừng để túi trà ngâm mãi trong nước — nhấc ra đúng lúc kẻo hương bị đục.",
+    "keep": "Hương thơm là cốt lõi: đậy kín, để nơi tối và không có mùi lạ, trà phối ướp hương nên uống hết trong 3–6 tháng sau khi mở.",
+    "keywords": "phối trộn earl grey điểm tâm ướp hương trà sữa nền"
   }
 };
 

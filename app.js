@@ -89,7 +89,7 @@
 
   /* 계열 버튼·백과 목록 순서 — 녹차·우롱차·홍차·흑차(보이차)·백차·황차 다음에
      블렌딩차·대용차·전통차·허브차·과일차가 옵니다. */
-  var GROUP_ORDER = ["green", "oolong", "black", "dark", "white", "yellow", "everyday", "fruit"];
+  var GROUP_ORDER = ["green", "oolong", "black", "dark", "white", "yellow", "blend", "everyday", "fruit"];
 
   function orderedGroups() {
     var out = [];
