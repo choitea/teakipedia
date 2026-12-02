@@ -6539,7 +6539,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-thainguyen": {
   "t": {
-   "name": "太原綠茶（越南）",
+   "name": "太原綠茶",
    "oneLine": "越南稱作「第一名茶」嘅太原綠茶——喺鑊度炒青、人手捽成鉤狀，帶炒豆咁嘅青香，入口微微澀，跟住就回甘。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",

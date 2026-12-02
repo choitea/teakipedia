@@ -7169,7 +7169,7 @@ window.TEAFaiData = (function () {
       s: [90, 30, 45],
       ox: 0,
       ko: [
-        "타이 응우옌 녹차 (베트남)",
+        "타이 응우옌 녹차",
         "베트남이 '제일 명차'라 부르는 타이 응우옌의 녹차 — 솥에서 덖어 꼬아 말린 잎이 고소한 풀 향과, 떫다가 단맛으로 돌아오는 여운을 냅니다.",
         "0%",
         "150ml에 3g",
@@ -7185,7 +7185,7 @@ window.TEAFaiData = (function () {
         "타이 응우옌 타이응우옌 타이응우옌차 떤끄엉 베트남 녹차 사오체 지리적표시"
       ],
       en: [
-        "Thai Nguyen Green Tea (Vietnam)",
+        "Thai Nguyen Green Tea",
         "The green tea of Thai Nguyen, which Vietnam calls its 'first famous tea' — pan-fired and hand-twisted, with a roasted green aroma and a finish that turns from astringent to sweet.",
         "0%",
         "3 g to 150 ml",
@@ -7201,7 +7201,7 @@ window.TEAFaiData = (function () {
         "Thai Nguyen Tan Cuong Vietnam green tea sao che geographical indication"
       ],
       "zh-CN": [
-        "太原绿茶（越南）",
+        "太原绿茶",
         "越南称作“第一名茶”的太原绿茶——锅里炒青、手工揉成钩状，带炒豆般的青香，入口微涩随即回甘。",
         "0%",
         "150毫升配3克",
@@ -7217,7 +7217,7 @@ window.TEAFaiData = (function () {
         "太原 新刚 越南 绿茶 炒青 地理标志"
       ],
       "zh-TW": [
-        "太原綠茶（越南）",
+        "太原綠茶",
         "越南稱作「第一名茶」的太原綠茶——鍋裡炒青、手工揉成鉤狀，帶炒豆般的青香，入口微澀隨即回甘。",
         "0%",
         "150毫升配3公克",
