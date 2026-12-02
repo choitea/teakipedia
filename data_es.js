@@ -23,6 +23,22 @@ window.TEAFaiDataEs = (function () {
     "keep": "Guárdalo hermético en un lugar fresco y seco. Los brotes dorados pierden aroma rápido; mejor consumirlo en los 6 meses tras abrirlo.",
     "keywords": "jin mao hou golden monkey té negro fujian puntas doradas cacao"
   },
+  "black-new-vithanakande": {
+    "name": "New Vithanakande",
+    "oneLine": "Una famosa finca de tierras bajas junto a Ratnapura, la ciudad de las gemas: chocolate agridulce, caramelo y miel sobre un cuerpo redondo y pleno.",
+    "oxidation": "90%",
+    "ratioNote": "3 g por 200 ml",
+    "rounds": "1–2 infusiones",
+    "steepBasis": "95 °C durante 3 minutos, luego 4 minutos.",
+    "origin": "Las colinas de Delwala, cerca de Ratnapura, en Sabaragamuwa, Sri Lanka, a unos 130 m: tierras bajas al borde de la selva de Sinharaja.",
+    "process": "Marchitado → enrollado → oxidación → secado. Una fábrica ortodoxa tradicional: la hoja se enrolla, no se corta como CTC, así que conserva su forma.",
+    "story": "Construida en la década de 1940 y gestionada por la familia Pilapitiya desde 1947. La fábrica trabaja sus propios jardines más la hoja de unas 6.000 familias de pequeños productores cercanos, y sus tés han marcado repetidamente precios récord históricos en la subasta de Colombo. En 2025 su té ganó el oro para Sabaragamuwa en el concurso Specialty Estate Tea of the Year del Sri Lanka Tea Board, y luego se vendió en una subasta benéfica en Osaka por ¥125.000 (unos US$840) el kilo: un récord Guinness al té más caro vendido en subasta.",
+    "flavor": "Licor marrón rojizo profundo. Chocolate agridulce, caramelo y dulzor a miel con una suave nota frutal; poca astringencia, redondo y suave.",
+    "pairing": "Chocolate negro, pudín de caramelo, galletas de mantequilla y pastel de miel combinan muy bien. Su dulzor de chocolate y caramelo fluye hacia los postres, y con leche se convierte en un suave té con leche de caramelo. La fruta muy ácida puede romper el equilibrio dulce.",
+    "brewTip": "95 °C durante 3 minutos. Solo, la nota de chocolate es la más clara; fuerte y con leche, el dulzor a caramelo se mantiene.",
+    "keep": "Ciérralo hermético en un lugar fresco y seco. El aroma se desvanece rápido; mejor consumirlo en 3–6 meses tras abrirlo.",
+    "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "El aroma de las esquinas de Taiwán: flores de michelia blanca perfumadas sobre oolong, una nota floral dulce y sencilla que descansa ligera sobre un sabor a té limpio.",

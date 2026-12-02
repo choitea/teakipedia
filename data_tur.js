@@ -23,6 +23,22 @@ window.TEAFaiDataTur = (function () {
     "keep": "Serin ve kuru bir yerde hava almayacak şekilde saklayın. Altın tomurcuklar aromasını çabuk kaybeder; açıldıktan sonra 6 ay içinde tüketmek en iyisidir.",
     "keywords": "jin mao hou golden monkey fujian siyah çay altın uç kakao"
   },
+  "black-new-vithanakande": {
+    "name": "New Vithanakande",
+    "oneLine": "Ratnapura — mücevherler şehri — yakınlarında ünlü bir alçak bölge çay bahçesi; yuvarlak ve dolgun gövdesinin üzerinde acı-tatlı çikolata, karamel ve bal.",
+    "oxidation": "90%",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "1–2 demleme",
+    "steepBasis": "95 °C'de 3 dakika, sonra 4 dakika.",
+    "origin": "Sri Lanka, Sabaragamuwa'da Ratnapura yakınlarındaki Delwala tepeleri, yaklaşık 130 m — Sinharaja yağmur ormanının kıyısında alçak bölge.",
+    "process": "Soldurma → kıvırma → oksidasyon → kurutma. Geleneksel bir ortodoks fabrika — yaprak CTC ile kesilmez, kıvrılır, böylece şekli korunur.",
+    "story": "1940'larda inşa edilmiş ve 1947'den beri Pilapitiya ailesi tarafından işletilmektedir. Fabrika, kendi bahçelerinin yanı sıra çevredeki yaklaşık 6.000 küçük üretici ailenin yapraklarını işler ve çayları Colombo müzayedesinde defalarca tüm zamanların rekor fiyatlarına ulaşmıştır. 2025'te çayı, Sri Lanka Tea Board'un Specialty Estate Tea of the Year yarışmasında Sabaragamuwa için altın madalya kazandı, ardından Osaka'daki bir yardım müzayedesinde kg başına ¥125.000 (yaklaşık US$840) fiyata satıldı — müzayedede satılan en pahalı çay olarak Guinness Dünya Rekoru kırdı.",
+    "flavor": "Koyu kırmızımsı kahverengi dem. Yumuşak bir meyve notasıyla birlikte acı-tatlı çikolata, karamel ve bal tatlılığı; burukluğu düşük, yuvarlak ve pürüzsüz.",
+    "pairing": "Bitter çikolata, karamel puding, tereyağlı kurabiye ve ballı kek çok yakışır. Çikolata ve karamel tatlılığı tatlılara doğru akar; sütle yumuşak bir karamel süt çayına dönüşür. Çok ekşi meyveler tatlı dengeyi bozabilir.",
+    "brewTip": "95 °C'de 3 dakika. Sade içildiğinde çikolata notası en belirgindir; koyu demlenip sütle içildiğinde karamel tatlılığı yine de korunur.",
+    "keep": "Serin ve kuru bir yerde hava almayacak şekilde kapatın. Aroması çabuk uçar; açtıktan sonra 3–6 ay içinde tüketmek en iyisidir.",
+    "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Tayvan'ın sokak köşesi kokusu — oolong'a kokulandırılmış beyaz michelia çiçekleri: temiz çay tadının üzerinde hafifçe duran tatlı, sade bir çiçek notası.",

@@ -23,6 +23,22 @@ window.TEAFaiDataFr = (function () {
     "keep": "Conservez hermétiquement dans un endroit frais et sec. Les bourgeons dorés perdent vite leur arôme ; à consommer de préférence dans les 6 mois après ouverture.",
     "keywords": "jin mao hou golden monkey thé noir fujian pointes dorées cacao"
   },
+  "black-new-vithanakande": {
+    "name": "New Vithanakande",
+    "oneLine": "Un célèbre domaine de basse altitude près de Ratnapura, la cité des gemmes — chocolat doux-amer, caramel et miel sur un corps rond et ample.",
+    "oxidation": "90%",
+    "ratioNote": "3 g pour 200 ml",
+    "rounds": "1–2 infusions",
+    "steepBasis": "95 °C pendant 3 minutes, puis 4 minutes.",
+    "origin": "Les collines de Delwala, près de Ratnapura, dans la province de Sabaragamuwa, au Sri Lanka, à environ 130 m — une basse région au bord de la forêt tropicale de Sinharaja.",
+    "process": "Flétrissage → roulage → oxydation → séchage. Une usine orthodoxe traditionnelle — la feuille est roulée, non coupée en CTC, si bien sa forme survit.",
+    "story": "Construit dans les années 1940 et dirigé par la famille Pilapitiya depuis 1947. L'usine travaille ses propres jardins ainsi que la feuille d'environ 6 000 familles de petits producteurs des environs, et ses thés ont à plusieurs reprises atteint des prix records absolus aux enchères de Colombo. En 2025, son thé a remporté l'or pour Sabaragamuwa au concours Specialty Estate Tea of the Year du Sri Lanka Tea Board, puis s'est vendu lors d'une vente caritative à Osaka pour ¥125 000 (environ US$840) le kilo — un record du monde Guinness pour le thé le plus cher vendu aux enchères.",
+    "flavor": "Liqueur brun-rouge profond. Chocolat doux-amer, caramel et douceur miellée avec une douce note fruitée ; faible en astringence, rond et lisse.",
+    "pairing": "Le chocolat noir, le pudding au caramel, les biscuits au beurre et le gâteau au miel s'accordent très bien. Sa douceur chocolat-caramel coule vers les desserts, et avec du lait il devient un doux thé au lait caramélisé. Les fruits très acides peuvent rompre l'équilibre sucré.",
+    "brewTip": "95 °C pendant 3 minutes. Nature, la note de chocolat est la plus nette ; infusé fort avec du lait, la douceur de caramel tient toujours.",
+    "keep": "Fermez hermétiquement dans un endroit frais et sec. L'arôme s'estompe vite ; à consommer de préférence dans les 3–6 mois après ouverture.",
+    "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+  },
   "oolong-yulan": {
     "name": "Yulan",
     "oneLine": "Le parfum des coins de rue de Taïwan — des fleurs de michelia blanc parfumées sur un oolong : une note florale douce et simple qui repose légèrement sur un goût de thé net.",
