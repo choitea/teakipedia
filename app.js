@@ -4050,7 +4050,51 @@
     });
   }
 
+
+  function communityLocked() {
+    var X = window.TeaFaiExtra;
+    return !!(X && X.membershipLive && X.membershipLive() && X.unlocked && !X.unlocked());
+  }
+
+  /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
+  function renderCommunityGate() {
+    var locked = communityLocked();
+    var actions = $("#view-community .comm-actions");
+    if (actions) actions.hidden = locked;
+    ["commLead", "commRules", "commDemoNote", "commFilterChips", "postList", "commHiddenNote"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.hidden = locked;
+    });
+    var form = $("#postForm");
+    if (form) form.hidden = true;
+    var mount = $("#commLock");
+    if (!mount) return locked;
+    if (!locked) {
+      mount.innerHTML = "";
+      mount.hidden = true;
+      return false;
+    }
+    mount.hidden = false;
+    mount.innerHTML =
+      '<div class="lock-card"><h3>' +
+      esc(t("member.commLockTitle")) +
+      "</h3><p>" +
+      esc(t("member.commLockBody")) +
+      "</p>" +
+      '<button class="btn btn-dark" type="button" id="commPlansBtn">' +
+      esc(t("member.commPlansBtn")) +
+      "</button></div>";
+    var btn = $("#commPlansBtn");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        go("partner");
+      });
+    }
+    return true;
+  }
+
   function renderPostList() {
+    if (renderCommunityGate()) return;
     var list = $("#postList");
     if (!list) return;
     var hiddenIds = loadHidden();
