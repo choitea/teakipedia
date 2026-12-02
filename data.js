@@ -26032,19 +26032,19 @@ window.TEAFaiData = (function () {
   var PHOTOS = {
   "green-thainguyen": {
     "f": "green-thainguyen.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
+    "m": "exact",
+    "cr": "travuong.com",
     "lic": "",
     "lu": "",
-    "pg": ""
+    "pg": "https://travuong.com/san-pham/tra-moc-cau-thai-nguyen"
   },
   "oolong-cuiyu": {
     "f": "oolong-cuiyu.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
+    "m": "exact",
+    "cr": "daebyday-official.com",
     "lic": "",
     "lu": "",
-    "pg": ""
+    "pg": "https://www.daebyday-official.com/zh-TW/blogs/茶日子-x-茶品介紹/jade-oolong-tea"
   },
   "black-jinmaohou": {
     "f": "black-jinmaohou.jpg",
@@ -26080,19 +26080,19 @@ window.TEAFaiData = (function () {
   },
   "black-kangra": {
     "f": "black-kangra.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
+    "m": "exact",
+    "cr": "dantaherbs.in",
     "lic": "",
     "lu": "",
-    "pg": ""
+    "pg": "https://www.dantaherbs.in/products/wah-special-kangra-spring-black-tea"
   },
   "black-munnar": {
     "f": "black-munnar.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
+    "m": "exact",
+    "cr": "munnarteashop.com",
     "lic": "",
     "lu": "",
-    "pg": ""
+    "pg": "https://munnarteashop.com/shop-now/11-even-blend-leaf-munnar-tea.html"
   },
   "green-longjing": {
     "f": "green-longjing.jpg",
@@ -26105,10 +26105,10 @@ window.TEAFaiData = (function () {
   "green-biluochun": {
     "f": "green-biluochun.jpg",
     "m": "exact",
-    "cr": "indonesian.alibaba.com",
+    "cr": "jd.com",
     "lic": "",
     "lu": "",
-    "pg": "https://indonesian.alibaba.com/product-detail/early-spring-High-quality-Single-Buds-1787593731.html"
+    "pg": "https://www.jd.com"
   },
   "green-maofeng": {
     "f": "green-maofeng.jpg",
@@ -26137,10 +26137,10 @@ window.TEAFaiData = (function () {
   "green-matcha": {
     "f": "green-matcha.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "prtimes.jp",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/High-Quality-Matcha-Powder-Smooth-Rich_1601818787592.html"
+    "pg": "https://prtimes.jp/main/html/rd/p/000000027.000051990.html"
   },
   "green-jeju": {
     "f": "green-jeju.jpg",
@@ -26297,10 +26297,10 @@ window.TEAFaiData = (function () {
   "yellow-huoshan": {
     "f": "yellow-huoshan.jpg",
     "m": "exact",
-    "cr": "shop.teaworks.ru",
+    "cr": "kongqueshuo.com",
     "lic": "",
     "lu": "",
-    "pg": "https://shop.teaworks.ru/khuan-shan-mao-fen-2025-p/"
+    "pg": "https://www.kongqueshuo.com/tea/huangcha/huoshanhuangya-41.html"
   },
   "oolong-tieguanyin": {
     "f": "oolong-tieguanyin.jpg",
@@ -26321,10 +26321,10 @@ window.TEAFaiData = (function () {
   "oolong-dancong": {
     "f": "oolong-dancong.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "pinduoduo.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/Wholesale-Direct-From-Manufacturer-Phoenix-Dancong_1601702295765.html"
+    "pg": "https://www.pinduoduo.com"
   },
   "oolong-dongding": {
     "f": "oolong-dongding.jpg",
@@ -26513,10 +26513,10 @@ window.TEAFaiData = (function () {
   "black-nepal": {
     "f": "black-nepal.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "nepalteaexchange.com.np",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/FRESH-2024-BPS-BLACK-TEA-ORTHODOX_10000015101147.html"
+    "pg": "https://nepalteaexchange.com.np/products/01-organic-ilam-black-tea"
   },
   "black-kenya": {
     "f": "black-kenya.jpg",
@@ -26529,10 +26529,10 @@ window.TEAFaiData = (function () {
   "black-jaksal": {
     "f": "black-jaksal.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "magpie-and-tiger.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/Famous-Chinese-tea-High-grade-rock_11000017686670.html"
+    "pg": "https://magpie-and-tiger.com"
   },
   "black-ruby18": {
     "f": "black-ruby18.jpg",
@@ -26617,10 +26617,10 @@ window.TEAFaiData = (function () {
   "blend-hongkong": {
     "f": "blend-hongkong.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "hk01.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/Chinese-black-tea-Leaves-Loose-Bulk_1600795782252.html"
+    "pg": "https://www.hk01.com/教煮/60387207/港式奶茶做法-師傅教6步驟加奶先-奶茶比例1隻匙羹代替撈茶"
   },
   "fruit-daechu": {
     "f": "fruit-daechu.jpg",
@@ -26785,10 +26785,10 @@ window.TEAFaiData = (function () {
   "herb-lemongrass": {
     "f": "herb-lemongrass.jpg",
     "m": "exact",
-    "cr": "alibaba.com",
+    "cr": "kadsan.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.alibaba.com/product-detail/Premium-Quality-Spring-Tea-China-Famous_1601115000185.html"
+    "pg": "https://kadsan.com/s8256965641"
   },
   "herb-chrysanthemum": {
     "f": "herb-chrysanthemum.jpg",
@@ -27682,10 +27682,10 @@ window.TEAFaiData = (function () {
   "oolong-hongshui": {
     "f": "oolong-hongshui.jpg",
     "m": "exact",
-    "cr": "tearoma.ee",
+    "cr": "shopee.tw",
     "lic": "",
     "lu": "",
-    "pg": "https://tearoma.ee/et/product/shui-xian"
+    "pg": "https://shopee.tw"
   },
   "oolong-thai-doi": {
     "f": "oolong-thai-doi.jpg",
@@ -27714,10 +27714,10 @@ window.TEAFaiData = (function () {
   "black-yingde": {
     "f": "black-yingde.jpg",
     "m": "exact",
-    "cr": "domtea.ru",
+    "cr": "smzdm.com",
     "lic": "",
     "lu": "",
-    "pg": "https://domtea.ru/catalog/red-tea/tproduct/491303244-323700043461-dyan-hun-krasnii-chai-iz-yunnani"
+    "pg": "https://wiki.m.smzdm.com"
   },
   "black-rize": {
     "f": "black-rize.jpg",
@@ -27794,18 +27794,18 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": {
     "f": "dark-laoqingzhuan.jpg",
     "m": "exact",
-    "cr": "중국 차문화 사이트",
+    "cr": "chayepu.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.zhantingshejigs.com/zhjj/19728.html"
+    "pg": "https://www.chayepu.com/chinatea/darktea/218.html"
   },
   "dark-tianjian": {
     "f": "dark-tianjian.jpg",
     "m": "exact",
-    "cr": "중국 차문화 사이트",
+    "cr": "chayepu.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.zhantingshejigs.com/zhjj/19728.html"
+    "pg": "https://www.chayepu.com/chinatea/darktea/211.html"
   },
   "blend-guihua": {
     "f": "blend-guihua.jpg",
