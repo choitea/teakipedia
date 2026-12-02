@@ -3246,7 +3246,7 @@
     var today = new Date();
     var t = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
     return BANNERS.banners.filter(function (b) {
-      if (!b || !b.img || !b.url) return false;
+      if (!b || !b.img) return false;
       if ((b.placement || "store") !== place) return false;
       if (b.starts && t < b.starts) return false;
       if (b.ends && t > b.ends) return false;
