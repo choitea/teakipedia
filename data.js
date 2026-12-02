@@ -30562,6 +30562,18 @@ window.TEAFaiData = (function () {
       if (kt && kt.name) return kt.name;
     }
     if (code === "uk" || code === "ie" || code === "ke" || code === "rw" || code === "za") return tea.sub || tea.rom || "";
+    var NATIVE_NAMES = {
+      "black-nuwaraeliya": "නුවර එළිය",
+      "black-udapussellawa": "උඩ පුස්සැල්ලාව",
+      "black-uva": "ඌව",
+      "black-dimbula": "දිඹුල",
+      "black-sabaragamuwa": "සබරගමුව",
+      "black-kandy": "මහනුවර",
+      "black-ruhuna": "රුහුණ",
+      "black-new-vithanakande": "නිව් විතානකන්දේ",
+      "black-nepal": "इलाम"
+    };
+    if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") return tea.hs || tea.hz || tea.rom || "";
     if (code === "tw" || code === "hk") return tea.hz || tea.hs || tea.rom || "";
     if (lang === "zh-CN") return tea.hs || tea.hz || tea.rom || "";
