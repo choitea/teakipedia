@@ -23,6 +23,22 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đậy kín, để nơi khô ráo, thoáng mát. Búp vàng nhanh mất hương; ngon nhất trong vòng 6 tháng sau khi mở.",
     "keywords": "jin mao hou golden monkey trà đen phúc kiến búp vàng ca cao"
   },
+  "black-new-vithanakande": {
+    "name": "New Vithanakande",
+    "oneLine": "Đồn điền vùng thấp nổi tiếng gần Ratnapura, thành phố đá quý — sô cô la đắng ngọt, caramel và mật ong trên nền trà tròn đầy, đậm đà.",
+    "oxidation": "90%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "1–2 lần pha",
+    "steepBasis": "95 °C trong 3 phút, rồi 4 phút.",
+    "origin": "Đồi Delwala gần Ratnapura ở Sabaragamuwa, Sri Lanka, cao khoảng 130 m — vùng thấp ven rừng mưa Sinharaja.",
+    "process": "Làm héo → vò → oxy hóa → sấy khô. Một nhà máy orthodox truyền thống — lá trà được vò chứ không cắt kiểu CTC, nên vẫn giữ được hình dáng.",
+    "story": "Được xây dựng vào những năm 1940 và do gia đình Pilapitiya điều hành từ năm 1947. Nhà máy chế biến lá từ vườn của chính mình cùng với lá của khoảng 6.000 hộ nông dân nhỏ quanh vùng, và trà của họ đã nhiều lần lập kỷ lục giá cao nhất mọi thời đại tại phiên đấu giá Colombo. Năm 2025, trà của đồn điền giành huy chương vàng cho Sabaragamuwa tại cuộc thi Specialty Estate Tea of the Year của Sri Lanka Tea Board, rồi được bán tại một phiên đấu giá từ thiện ở Osaka với giá ¥125.000 (khoảng US$840) mỗi kg — Kỷ lục Guinness World Record cho loại trà đắt nhất bán tại đấu giá.",
+    "flavor": "Nước trà nâu đỏ đậm. Sô cô la đắng ngọt, caramel và vị ngọt như mật ong cùng chút hương trái cây nhẹ; ít chát, tròn và mượt.",
+    "pairing": "Sô cô la đen, pudding caramel, bánh quy bơ và bánh mật ong rất hợp. Vị ngọt sô cô la và caramel hòa vào các món tráng miệng, và khi thêm sữa sẽ thành trà sữa caramel mềm mại. Trái cây quá chua có thể làm mất cân bằng vị ngọt.",
+    "brewTip": "95 °C trong 3 phút. Uống nguyên chất thì hương sô cô la rõ nhất; pha đậm với sữa, vị ngọt caramel vẫn giữ nguyên.",
+    "keep": "Đậy kín, để nơi khô mát. Hương thơm bay nhanh; ngon nhất trong 3–6 tháng sau khi mở.",
+    "keywords": "new vithanakande ceylon sri lanka ratnapura sabaragamuwa low grown chocolate caramel"
+  },
   "oolong-yulan": {
     "name": "Ngọc Lan",
     "oneLine": "Hương thơm góc phố của Đài Loan — hoa ngọc lan trắng ướp lên trà ô long: hương hoa ngọt ngào, giản dị nhẹ nhàng phủ trên vị trà thanh sạch.",
