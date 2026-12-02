@@ -2334,22 +2334,7 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đậy kín và khô ráo.",
     "keywords": "trà Dooars Ấn Độ Tây Bengal bữa sáng"
   },
-  "black-yeongdeok": {
-    "name": "Hồng Trà Yeongdeok",
-    "oneLine": "Hồng trà Hàn Quốc từ nông trại nhỏ ở những đồi ven biển phía đông của Yeongdeok, lá mùa hè oxy hóa hoàn toàn — mạch nha, nốt hoa thoảng và vị ngọt mềm.",
-    "oxidation": "khoảng 90%",
-    "ratioNote": "3 g cho 150 ml",
-    "rounds": "3 lần pha",
-    "steepBasis": "90 °C: 3 phút, sau đó 2 phút, rồi 2½ phút.",
-    "origin": "Huyện Yeongdeok, Gyeongsangbuk-do, 100–300 m ở bờ biển phía đông.",
-    "process": "Làm héo, vò, oxy hóa hoàn toàn, sấy khô — lá vụ hè.",
-    "story": "Yeongdeok, ở bờ biển phía đông Hàn Quốc, có các nông trại nhỏ làm hồng trà từ lá trồng tại địa phương; sản lượng nhỏ và phần lớn bán tại chỗ.",
-    "flavor": "Mạch nha với nốt hoa thoảng, ngọt dịu; nhẹ hơn hồng trà Hadong.",
-    "pairing": "Món tráng miệng thanh đạm, trái cây khô, một chén trà buổi sáng và bánh quy gạo kết hợp tốt. Mạch nha với nốt hoa mờ và vị ngọt dịu của trà nhẹ hơn hồng trà Hadong, không bao giờ xâm phạm đồ ăn vặt nhẹ nhàng. Món ăn mạnh như cà ri đậm sẽ che mất sự nhẹ nhàng của trà.",
-    "brewTip": "Ba phút ở 90 °C; lá non cho hai lần pha ngon.",
-    "keep": "Đậy kín, để nơi mát và khô.",
-    "keywords": "hồng trà Yeongdeok Hàn Quốc bờ biển phía đông"
-  },
+  
   "dark-fuzhuan": {
     "name": "Trà Gạch Phó Chuyên (Fu Brick Tea)",
     "oneLine": "Trà gạch với 'hoa vàng' màu vàng nở bên trong — nấm, đất và ngũ cốc trên nền vị ngọt mềm, tròn, càng nhiều hoa càng mượt.",
