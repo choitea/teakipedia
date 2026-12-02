@@ -2462,22 +2462,6 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đậy kín và mát; cánh hoa phai màu nghĩa là hương cũng phai.",
     "keywords": "trà hoa hồng rose tea meigui hồng trà ướp hương"
   },
-  "blend-lychee": {
-    "name": "Hồng Trà Vải (Lychee Black Tea)",
-    "oneLine": "Hồng trà trái cây của Quảng Đông, ướp hương vải — hương thơm ngọt của quả phủ trên mạch nha, vẫn trong trẻo ngay cả khi rót trên đá.",
-    "oxidation": "khoảng 90%",
-    "ratioNote": "3 g cho 200 ml",
-    "rounds": "3 lần pha",
-    "steepBasis": "90 °C: 2½ phút, sau đó 2 phút, rồi 2½ phút. Uống đá cũng ngon.",
-    "origin": "Miền nam Quảng Đông và Phúc Kiến; nền là hồng trà Trung Quốc.",
-    "process": "Hồng trà Quảng Đông ướp hương vải, loại trái cây của miền nam Quảng Đông và Phúc Kiến.",
-    "story": "Lá hồng trà được ướp hương vải, hoặc trái cây khô được phối vào.",
-    "flavor": "Vải ngọt trên nền mạch nha; hương vẫn giữ khi uống đá.",
-    "pairing": "Món tráng miệng trái cây, thạch vải, trà đá và pudding dừa kết hợp tốt. Hương vải ngọt của trà vẫn sống được qua đá, lớp lớp ngọt ngào trên món tráng miệng trái cây khi dùng lạnh. Món thịt nặng đi ngược với hương trái cây của trà.",
-    "brewTip": "2½ phút ở 90 °C; pha gấp đôi độ đậm cho trà đá.",
-    "keep": "Đậy kín và mát.",
-    "keywords": "hồng trà vải lychee lizhi Quảng Đông trà trái cây"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "Ly trà đường phố màu cam của Thái Lan, hồng trà vụn mịn pha đậm với sữa đặc trên đá — mạch nha sâu và vị ngọt béo mịn.",

@@ -2462,22 +2462,6 @@ window.TEAFaiDataId = (function () {
     "keep": "Tertutup rapat dan sejuk; kelopak yang pudar berarti aroma yang pudar.",
     "keywords": "rose tea meigui teh hitam beraroma mawar"
   },
-  "blend-lychee": {
-    "name": "Lychee Black Tea",
-    "oneLine": "Teh hitam buah Guangdong, diharumkan dengan leci — parfum manis buahnya di atas malt, tetap jernih bahkan saat dituang di atas es.",
-    "oxidation": "sekitar 90%",
-    "ratioNote": "3 g untuk 200 ml",
-    "rounds": "3 seduhan",
-    "steepBasis": "90 °C: 2½ menit, lalu 2, lalu 2½. Enak di atas es.",
-    "origin": "Guangdong selatan dan Fujian; basisnya adalah teh hitam Tiongkok.",
-    "process": "Teh hitam Kanton beraroma leci, buah dari Guangdong selatan dan Fujian.",
-    "story": "Daun teh hitam diberi aroma leci, atau buah kering dicampurkan ke dalamnya.",
-    "flavor": "Leci manis di atas malt; aromanya bertahan meski diberi es.",
-    "pairing": "Hidangan penutup buah, jeli leci, es teh, dan puding kelapa berpadu baik. Aroma leci manis bertahan meski dengan es, berlapis manis di atas hidangan penutup buah saat disajikan dingin. Hidangan daging berat berlawanan dengan aroma buah.",
-    "brewTip": "2½ menit pada 90 °C; seduh dua kali lebih pekat untuk es teh.",
-    "keep": "Tertutup rapat dan sejuk.",
-    "keywords": "lychee black tea lizhi Guangdong teh buah leci"
-  },
   "blend-thaitea": {
     "name": "Cha Yen",
     "oneLine": "Cangkir jalanan oranye Thailand, teh hitam remuk halus diseduh pekat dengan susu kental manis di atas es — malt yang dalam dan manis lembut seperti krim.",
