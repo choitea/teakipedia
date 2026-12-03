@@ -1799,22 +1799,6 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đóng kín, để nơi mát và khô; trong hai tháng sau khi mở.",
     "keywords": "ô long Ceylon Sri Lanka Uva oxy hóa một nửa vùng cao Ceylon oolong Sri Lanka Uva half-oxidised high-grown"
   },
-  "oolong-cheong": {
-    "name": "Ô long Thanh (Cheong)",
-    "oneLine": "Thanh trà oxy hóa nhẹ kiểu Đài Loan làm từ lá Hàn Quốc ở Jeju, Boseong và Hadong — lan và hoa đồng cỏ trong trẻo, tươi mới giữa trà xanh và ô long.",
-    "oxidation": "Khoảng 20%",
-    "ratioNote": "6 g trà với 150 ml nước",
-    "rounds": "pha được 6 lần",
-    "steepBasis": "90 °C trong 45 giây, sau đó 30, rồi 45.",
-    "origin": "Các vùng trà Hàn Quốc như Jeju, Boseong và Hadong, được làm theo phương pháp oxy hóa nhẹ của Đài Loan.",
-    "process": "Làm héo → lắc làm dập lá → sao diệt men → vò viên → sấy khô — thanh trà oxy hóa nhẹ kiểu Đài Loan từ lá Hàn Quốc.",
-    "story": "Một tên phong cách hơn là tên vườn, được sản xuất ở Jeju, Boseong, Hadong và các nơi khác ở Hàn Quốc.",
-    "flavor": "Hoa lan và hoa đồng cỏ trong trẻo, vị ngọt nhẹ — nằm giữa trà xanh và ô long.",
-    "pairing": "Trà kết hợp tốt với trái cây tươi, món tráng miệng nhẹ và salad. Hoa lan và hoa đồng cỏ trong trẻo với vị ngọt nhẹ của trà cho ấn tượng tươi mới giữa trà xanh và ô long, là bạn đồng hành dễ chịu cho bữa ăn nhẹ. Món thịt đậm vị nhanh chóng chôn vùi sự tươi mới đó.",
-    "brewTip": "85–90 °C, pha ngắn và thường xuyên, giữ hương hoa trong trẻo.",
-    "keep": "Đóng kín và để tủ lạnh; trong một tháng sau khi mở.",
-    "keywords": "ô long Thanh Hàn Quốc thanh trà oxy hóa nhẹ kiểu Đài Loan Cheong oolong Korean oolong qingcha light oxidation Taiwanese style"
-  },
   "oolong-jasmine": {
     "name": "Ô long Long Châu Nhài",
     "oneLine": "Long châu nhài thường có nền trà xanh; phiên bản hiếm của Đài Loan vo nền ô long — nhài trong trẻo và vị ngọt dịu trong nước trà kem nhạt.",

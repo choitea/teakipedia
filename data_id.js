@@ -1799,22 +1799,6 @@ window.TEAFaiDataId = (function () {
     "keep": "Tersegel, sejuk dan kering; dalam dua bulan setelah dibuka.",
     "keywords": "Ceylon teh oolong Sri Lanka Uva setengah oksidasi dataran tinggi Ceylon oolong Sri Lanka Uva half-oxidised high-grown"
   },
-  "oolong-cheong": {
-    "name": "Cheong Oolong",
-    "oneLine": "Qingcha oksidasi ringan gaya Taiwan yang dibuat dari daun Korea di Jeju, Boseong, dan Hadong — anggrek dan bunga padang jernih, segar di antara teh hijau dan oolong.",
-    "oxidation": "Sekitar 20%",
-    "ratioNote": "6 g untuk 150 ml",
-    "rounds": "6 seduhan",
-    "steepBasis": "90 °C selama 45 detik, lalu 30, lalu 45.",
-    "origin": "Daerah teh Korea seperti Jeju, Boseong dan Hadong, dibuat dengan metode oksidasi ringan Taiwan.",
-    "process": "Pelayuan → penggosokan → penyangraian → penggulungan bola → pengeringan — qingcha oksidasi ringan Taiwan dari daun Korea.",
-    "story": "Nama gaya dan bukan nama kebun, diproduksi di Jeju, Boseong, Hadong dan tempat lain di Korea.",
-    "flavor": "Anggrek jernih dan bunga padang rumput, manis ringan — di antara teh hijau dan oolong.",
-    "pairing": "Teh ini cocok dengan buah segar, hidangan penutup ringan, dan salad. Anggrek dan bunga padang rumput yang jernih dengan rasa manis ringan memberi kesan segar di antara teh hijau dan oolong, teman yang mudah untuk santapan ringan. Hidangan daging kaya dengan cepat mengubur kesegaran itu.",
-    "brewTip": "85–90 °C, singkat dan sering, menjaga bunga-bunganya tetap jernih.",
-    "keep": "Tersegel dan didinginkan di kulkas; dalam sebulan setelah dibuka.",
-    "keywords": "Cheong teh oolong Korea qingcha oksidasi ringan gaya Taiwan Cheong oolong Korean oolong qingcha light oxidation Taiwanese style"
-  },
   "oolong-jasmine": {
     "name": "Jasmine Dragon Pearls Oolong",
     "oneLine": "Mutiara naga melati biasanya berbasis teh hijau; versi langka Taiwan ini menggulung basis oolong — melati jernih dan manis lembut dalam cairan krem pucat.",
