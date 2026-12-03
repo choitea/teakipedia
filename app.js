@@ -1740,8 +1740,8 @@
         out.push(cardHtml(item));
       });
       if (guideState.filter === "all" && !q) {
-        if (g.id === "green") out.push('<div id="adSlotGuide" class="ad-slot" hidden></div>');
-        if (g.id === "oolong") out.push('<div id="adSlotGuide2" class="ad-slot" hidden></div>');
+        var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", everyday: "adSlotGuide7", fruit: "adSlotGuide8" }[g.id];
+        if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
       }
     });
 
@@ -3262,7 +3262,7 @@
   }
 
   function renderBanners() {
-    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotGuide3", "guide3"], ["#adSlotGuide4", "guide4"], ["#adSlotGuide5", "guide5"], ["#adSlotGuide6", "guide6"], ["#adSlotGuide7", "guide7"], ["#adSlotGuide8", "guide8"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);

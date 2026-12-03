@@ -54,6 +54,84 @@
    "starts": "2026-12-03",
    "ends": "",
    "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide3",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide3",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide4",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide4",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide5",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide5",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide6",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide6",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide7",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide7",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
+  },
+  {
+   "id": "recruiting-guide8",
+   "img": "images/ads/recruiting.jpg",
+   "url": "",
+   "alt": {
+    "ko": "광고사 모집 중 — 이 자리에 광고를 게재할 수 있습니다",
+    "en": "Advertise here — this space is available"
+   },
+   "placement": "guide8",
+   "starts": "2026-12-03",
+   "ends": "",
+   "sponsor": ""
   }
  ]
 }

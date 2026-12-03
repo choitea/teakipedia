@@ -26472,10 +26472,10 @@ window.TEAFaiData = (function () {
   "blend-earlgrey": {
     "f": "blend-earlgrey.jpg",
     "m": "exact",
-    "cr": "englishteastore.com",
+    "cr": "i-etik.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.englishteastore.com/products/earl-grey-loose-leaf-tea"
+    "pg": ""
   },
   "blend-ladygrey": {
     "f": "blend-ladygrey.jpg",
