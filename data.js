@@ -26711,10 +26711,10 @@ window.TEAFaiData = (function () {
   "herb-mulberry": {
     "f": "herb-mulberry.jpg",
     "m": "exact",
-    "cr": "François Nguyen",
-    "lic": "CC BY 2.0",
-    "lu": "https://creativecommons.org/licenses/by/2.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Dried_mulberry_leaves.jpg"
+    "cr": "nutrilyt.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://nutrilyt.com/"
   },
   "herb-lotus": {
     "f": "herb-lotus.jpg",
