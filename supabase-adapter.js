@@ -383,7 +383,7 @@ window.TeaFaiSupabase = (function () {
 
   /* 방문 통계 — 하단 작은 글씨로 누적·오늘 방문 수를 채웁니다 */
   var VISIT_LABEL = {
-    ko: ["누적 방문", "오늘"], en: ["Total visits", "Today"],
+    ko: ["누적 방문", "오늘 방문"], en: ["Total visits", "Today"],
     "zh-CN": ["累计访问", "今天"], "zh-TW": ["累計訪問", "今天"],
     ja: ["累計アクセス", "今日"], yue: ["累積訪問", "今日"],
     hi: ["कुल विज़िट", "आज"], es: ["Visitas totales", "Hoy"],
@@ -402,9 +402,9 @@ window.TeaFaiSupabase = (function () {
     return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) return;
       var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-      var text = lab[0] + " " + Number(res.data.total || 0).toLocaleString() + " · " + lab[1] + " " + Number(res.data.today || 0).toLocaleString();
+      var html = lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString();
       var els = document.querySelectorAll(".visit-stats");
-      for (var i = 0; i < els.length; i++) { els[i].textContent = text; els[i].hidden = false; }
+      for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
     }).catch(function () {});
   }
 
