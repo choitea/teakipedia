@@ -368,14 +368,60 @@ window.TeaFaiSupabase = (function () {
     return request("POST", cfg().tables.posts, row, null, "return=minimal");
   }
 
+  /* 방문 카운터 — 세션당 1회만 기록합니다 (개인정보 없이 언어만) */
+  function recordVisit() {
+    if (!isConfigured()) return Promise.resolve({ ok: false, mode: "local" });
+    try {
+      if (window.sessionStorage.getItem("teafai.visit.v1")) return Promise.resolve({ ok: true, skipped: true });
+      window.sessionStorage.setItem("teafai.visit.v1", "1");
+    } catch (e) {}
+    var lang = null;
+    try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
+    if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
+    return request("POST", "visits", { lang: lang }, null, "return=minimal");
+  }
+
+  /* 방문 통계 — 하단 작은 글씨로 누적·오늘 방문 수를 채웁니다 */
+  var VISIT_LABEL = {
+    ko: ["누적 방문", "오늘"], en: ["Total visits", "Today"],
+    "zh-CN": ["累计访问", "今天"], "zh-TW": ["累計訪問", "今天"],
+    ja: ["累計アクセス", "今日"], yue: ["累積訪問", "今日"],
+    hi: ["कुल विज़िट", "आज"], es: ["Visitas totales", "Hoy"],
+    ar: ["إجمالي الزيارات", "اليوم"], fr: ["Visites totales", "Aujourd'hui"],
+    ru: ["Всего посещений", "Сегодня"], ind: ["Total kunjungan", "Hari ini"],
+    tur: ["Toplam ziyaret", "Bugün"], vi: ["Tổng lượt truy cập", "Hôm nay"],
+    th: ["เข้าชมทั้งหมด", "วันนี้"], ms: ["Jumlah lawatan", "Hari ini"]
+  };
+  function currentLang() {
+    var lang = null;
+    try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
+    return lang ? String(lang).replace(/"/g, "") : "ko";
+  }
+  function fillVisitStats() {
+    if (!isConfigured()) return Promise.resolve();
+    return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
+      if (!res || !res.ok || !res.data) return;
+      var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
+      var text = lab[0] + " " + Number(res.data.total || 0).toLocaleString() + " · " + lab[1] + " " + Number(res.data.today || 0).toLocaleString();
+      var els = document.querySelectorAll(".visit-stats");
+      for (var i = 0; i < els.length; i++) { els[i].textContent = text; els[i].hidden = false; }
+    }).catch(function () {});
+  }
+
   /* 화면에 현재 저장 위치를 알려 줄 문구용 */
   function mode() {
     return isConfigured() ? "server" : "local";
   }
 
+  try {
+    recordVisit().then(function () { fillVisitStats(); });
+  } catch (e) {}
+
   return {
     isConfigured: isConfigured,
     mode: mode,
+    recordVisit: recordVisit,
+    fillVisitStats: fillVisitStats,
     submitPost: submitPost,
     fetchPosts: fetchPosts,
     submitReport: submitReport,
