@@ -1742,38 +1742,6 @@ window.TEAFaiDataFr = (function () {
     "keep": "Hermétique, au frais et au sec ; dans les deux mois après ouverture.",
     "keywords": "oolong de Ceylan Sri Lanka Uva semi-oxydé altitude"
   },
-  "oolong-ruby": {
-    "name": "Ruby Oolong",
-    "oneLine": "Un oolong en boules fortement torréfié, façonné avec le savoir-faire taïwanais autour de Doi Mae Salong et nommé d'après sa liqueur rouge — douceur de prune séchée et de raisin sec, avec des noix torréfiées.",
-    "oxidation": "Environ 50%",
-    "ratioNote": "6 g pour 150 ml",
-    "rounds": "6 infusions",
-    "steepBasis": "95 °C pendant 1 minute, puis 45 secondes, puis 1 minute ; le goût s'approfondit à mesure que la boule s'ouvre.",
-    "origin": "Autour de Doi Mae Salong, Chiang Rai, Thaïlande, vers 1 200 m.",
-    "process": "Flétrissage → meurtrissure → torréfaction → roulage en boules → séchage → torréfaction forte ; profond à la fois en oxydation et en torréfaction.",
-    "story": "Fait avec le savoir-faire taïwanais dans les hautes terres de Chiang Rai, autour de Doi Mae Salong ; nommé pour sa liqueur rouge.",
-    "flavor": "Douceur de prune séchée et de raisin sec, noix torréfiées, liqueur rouge.",
-    "pairing": "Fruits secs, chocolat noir, desserts aux noix.",
-    "brewTip": "95 °C. Un rinçage rapide pour réveiller la boule suffit.",
-    "keep": "Hermétique, au frais et au sec ; l'arôme de torréfaction déteste l'humidité.",
-    "keywords": "Ruby oolong Thaïlande Chiang Rai Doi Mae Salong boule torréfiée"
-  },
-  "oolong-jeju": {
-    "name": "Thé de roche volcanique (Jeju)",
-    "oneLine": "Un oolong semi-oxydé issu de feuilles de Jeju élevées sur sol basaltique, vent marin et forts écarts jour-nuit — fleurs et herbe nettes, avec un bord minéral et une douceur soignée.",
-    "oxidation": "Environ 30%",
-    "ratioNote": "5 g pour 150 ml",
-    "rounds": "5 infusions",
-    "steepBasis": "90 °C pendant 1 minute, puis 45 secondes, puis 1 minute.",
-    "origin": "Les jardins de Jeju, sur sol volcanique, nourris de basalte, de vent marin et de fortes variations jour–nuit.",
-    "process": "Flétrissage → meurtrissure → torréfaction → roulage → séchage — une feuille de Jeju travaillée en oolong semi-oxydé.",
-    "story": "Une expérience d'oolong des jardins de Jeju, construite sur le caractère minéral du sol de basalte.",
-    "flavor": "Fleurs et herbe nettes, une note minérale du sol volcanique, douceur propre.",
-    "pairing": "Fruits de mer, namul, plats coréens légers.",
-    "brewTip": "85–90 °C. Il supporte une infusion plus longue que le thé vert de Jeju sans devenir âpre.",
-    "keep": "Hermétique et réfrigéré ; dans le mois après ouverture.",
-    "keywords": "thé de roche volcanique de Jeju oolong coréen sol volcanique minéral"
-  },
   "oolong-cheong": {
     "name": "Oolong Cheong",
     "oneLine": "Un qingcha à oxydation légère de style taïwanais, fait de feuilles coréennes à Jeju, Boseong et Hadong — orchidée limpide et fleurs de prairie, frais entre le thé vert et l'oolong.",

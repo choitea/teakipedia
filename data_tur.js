@@ -1742,38 +1742,6 @@ window.TEAFaiDataTur = (function () {
     "keep": "Ağzı kapalı, serin ve kuru; açtıktan sonra iki ay içinde.",
     "keywords": "Seylan oolong Sri Lanka Uva yarı okside yüksekte yetişmiş"
   },
-  "oolong-ruby": {
-    "name": "Ruby Oolong",
-    "oneLine": "Kırmızı demi için adlandırılmış, Doi Mae Salong çevresinde Tayvan ustalığıyla yapılan ağır kavrulmuş bir top oolong — kavrulmuş kuruyemişlerle kuru erik ve kuru üzüm tatlılığı.",
-    "oxidation": "Yaklaşık 50%",
-    "ratioNote": "150 ml'ye 6 g",
-    "rounds": "6 demleme",
-    "steepBasis": "95 °C'de 1 dakika, sonra 45 saniye, sonra 1 dakika; top açıldıkça lezzet derinleşir.",
-    "origin": "Doi Mae Salong çevresi, Chiang Rai, Tayland, yaklaşık 1.200 m.",
-    "process": "Soldurma → zedeleme → kavurma → top yuvarlama → kurutma → ağır fırınlama; hem oksidasyonda hem fırında derin.",
-    "story": "Chiang Rai yaylalarında, Doi Mae Salong çevresinde Tayvan zanaatıyla yapılır; adını kırmızı deminden alır.",
-    "flavor": "Kuru erik ve kuru üzüm tatlılığı, kavrulmuş kuruyemiş, kırmızı bir dem.",
-    "pairing": "Kuru meyve, bitter çikolata, kuruyemişli tatlılar.",
-    "brewTip": "95 °C. Topu uyandırmak için hızlı bir çalkalama yeter.",
-    "keep": "Ağzı kapalı, serin ve kuru; fırın aroması nemden nefret eder.",
-    "keywords": "Ruby oolong Tayland Chiang Rai Doi Mae Salong kavrulmuş top"
-  },
-  "oolong-jeju": {
-    "name": "Volkanik Kaya Çayı (Jeju)",
-    "oneLine": "Bazalt toprakta, deniz rüzgârında ve geniş gece-gündüz farklarıyla yetişmiş Jeju yaprağından yarı okside bir oolong — mineral kenarlı ve düzgün tatlılıklı, temiz çiçekler ve çimen.",
-    "oxidation": "Yaklaşık 30%",
-    "ratioNote": "150 ml'ye 5 g",
-    "rounds": "5 demleme",
-    "steepBasis": "90 °C'de 1 dakika, sonra 45 saniye, sonra 1 dakika.",
-    "origin": "Jeju Adası'nın volkanik topraklı bahçeleri; bazalt, deniz rüzgârı ve geniş gece-gündüz farklarıyla yetişir.",
-    "process": "Soldurma → zedeleme → kavurma → yuvarlama → kurutma — yarı okside oolong olarak yapılmış Jeju yaprağı.",
-    "story": "Jeju bahçelerinden, bazalt toprağının mineral karakteri üzerine kurulu bir oolong denemesi.",
-    "flavor": "Temiz çiçekler ve çimen, volkanik topraktan bir mineral notası, düzgün tatlılık.",
-    "pairing": "Deniz ürünleri, namul, hafif Kore yemekleri.",
-    "brewTip": "85–90 °C. Jeju yeşil çayından daha uzun demlemeyi sertleşmeden kaldırır.",
-    "keep": "Ağzı kapalı ve buzdolabında; açtıktan sonra bir ay içinde.",
-    "keywords": "Jeju volkanik kaya çayı Kore oolong volkanik toprak mineral"
-  },
   "oolong-cheong": {
     "name": "Cheong Oolong",
     "oneLine": "Jeju, Boseong ve Hadong'da Kore yaprağından yapılan Tayvan tarzı hafif oksidasyonlu bir qingcha — yeşil çay ile oolong arasında taze, berrak orkide ve çayır çiçekleri.",

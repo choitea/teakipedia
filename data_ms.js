@@ -1742,38 +1742,6 @@ window.TEAFaiDataMs = (function () {
     "keep": "Kedap, sejuk dan kering; dalam masa dua bulan selepas dibuka.",
     "keywords": "Ceylon oolong Sri Lanka Uva separa teroksida tanah tinggi"
   },
-  "oolong-ruby": {
-    "name": "Ruby Oolong",
-    "oneLine": "Oolong bebola panggang berat yang dibuat dengan ketukangan Taiwan di sekitar Doi Mae Salong, dinamakan sempena air seduhannya yang merah — kemanisan plum kering dan kismis dengan kekacang panggang.",
-    "oxidation": "Kira-kira 50%",
-    "ratioNote": "6 g untuk 150 ml",
-    "rounds": "6 seduhan",
-    "steepBasis": "95 °C selama 1 minit, kemudian 45 saat, kemudian 1 minit; rasa menjadi dalam apabila bebola terbuka.",
-    "origin": "Di sekitar Doi Mae Salong, Chiang Rai, Thailand, pada kira-kira 1,200 m.",
-    "process": "Pelayuan → penglebaman → pemanasan → penggulungan bebola → pengeringan → pemanggangan berat; dalam dalam kedua-dua pengoksidaan dan panggangan.",
-    "story": "Dibuat dengan kraf Taiwan di tanah tinggi Chiang Rai di sekitar Doi Mae Salong; dinamakan sempena air seduhannya yang merah.",
-    "flavor": "Kemanisan plum kering dan kismis, kacang panggang, air seduhan merah.",
-    "pairing": "Buah kering, coklat gelap, pencuci mulut kacang.",
-    "brewTip": "95 °C. Bilasan pantas untuk membangunkan bebola adalah baik.",
-    "keep": "Kedap, sejuk dan kering; aroma panggangan membenci kelembapan.",
-    "keywords": "Ruby oolong Thailand Chiang Rai Doi Mae Salong bebola panggang"
-  },
-  "oolong-jeju": {
-    "name": "Teh Batu Volkanik (Jeju)",
-    "oneLine": "Oolong separuh teroksida daripada daun Jeju yang tumbuh di tanah basalt, angin laut dan ayunan siang–malam yang besar — bunga dan rumput yang bersih dengan sisi mineral dan kemanisan yang kemas.",
-    "oxidation": "Kira-kira 30%",
-    "ratioNote": "5 g untuk 150 ml",
-    "rounds": "5 seduhan",
-    "steepBasis": "90 °C selama 1 minit, kemudian 45 saat, kemudian 1 minit.",
-    "origin": "Kebun tanah volkanik Pulau Jeju, dibesarkan di atas basalt, angin laut dan perbezaan suhu siang–malam yang besar.",
-    "process": "Pelayuan → penglebaman → pemanasan → penggulungan → pengeringan — daun Jeju dibuat sebagai oolong separuh teroksida.",
-    "story": "Eksperimen oolong dari kebun Jeju, dibina di atas ciri mineral tanah basalt.",
-    "flavor": "Bunga dan rumput bersih, nota mineral daripada tanah volkanik, kemanisan kemas.",
-    "pairing": "Makanan laut, namul, hidangan Korea ringan.",
-    "brewTip": "85–90 °C. Ia tahan seduhan lebih lama berbanding teh hijau Jeju tanpa menjadi kasar.",
-    "keep": "Kedap dan disejukkan; dalam masa sebulan selepas dibuka.",
-    "keywords": "Teh batu volkanik Jeju oolong Korea tanah volkanik mineral"
-  },
   "oolong-cheong": {
     "name": "Cheong Oolong",
     "oneLine": "Qingcha pengoksidaan ringan gaya Taiwan yang dibuat daripada daun Korea di Jeju, Boseong dan Hadong — orkid dan bunga padang rumput yang jernih, segar antara teh hijau dan oolong.",
