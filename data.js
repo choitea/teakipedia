@@ -27793,10 +27793,10 @@ window.TEAFaiData = (function () {
   "blend-guihua": {
     "f": "blend-guihua.jpg",
     "m": "exact",
-    "cr": "Tea Life (AU)",
+    "cr": "drinkgreatteamarketplace.com",
     "lic": "",
     "lu": "",
-    "pg": "https://www.tealife.com.au/products/oolong-osmanthus-tea"
+    "pg": "https://drinkgreatteamarketplace.com/"
   },
   "blend-thaitea": {
     "f": "blend-thaitea.jpg",
