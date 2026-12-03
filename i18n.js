@@ -9,7 +9,7 @@ window.TEAFaiI18N = (function () {
   "use strict";
 
   var STORE_KEY = "teafai.lang.v1";
-  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "th", "vi", "ar", "ind", "tur", "es", "fr", "ms", "ru"];
+  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "es", "ar", "fr", "ru", "ind", "tur", "vi", "th", "ms"];
   /* 버튼에는 국기와 짧은 이름을 함께 보여 줍니다(헤더 폭이 좁아 6글자까지) */
   var LABEL = { ko: "한국어", en: "ENGLISH", "zh-CN": "简体中文", "zh-TW": "繁體中文", ja: "日本語", yue: "粵語", hi: "हिन्दी", th: "ไทย", vi: "Tiếng Việt", ar: "العربية", ind: "Bahasa Indonesia", tur: "Türkçe", es: "Español", fr: "Français", ms: "Bahasa Melayu", ru: "Русский" };
   var FULL_LABEL = {
