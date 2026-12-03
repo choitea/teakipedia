@@ -1751,38 +1751,6 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đóng kín, để nơi mát và khô; trong hai tháng sau khi mở.",
     "keywords": "ô long Ceylon Sri Lanka Uva oxy hóa một nửa vùng cao Ceylon oolong Sri Lanka Uva half-oxidised high-grown"
   },
-  "oolong-ruby": {
-    "name": "Ô long Ruby",
-    "oneLine": "Ô long viên rang đậm làm bằng tay nghề Đài Loan quanh Doi Mae Salong, mang tên theo nước trà đỏ — vị ngọt mận khô và nho khô cùng hạt rang.",
-    "oxidation": "Khoảng 50%",
-    "ratioNote": "6 g trà với 150 ml nước",
-    "rounds": "pha được 6 lần",
-    "steepBasis": "95 °C trong 1 phút, sau đó 45 giây, rồi 1 phút; hương vị đậm dần khi viên trà nở ra.",
-    "origin": "Quanh Doi Mae Salong, Chiang Rai, Thái Lan, ở độ cao khoảng 1,200 m.",
-    "process": "Làm héo → lắc làm dập lá → sao diệt men → vò viên → sấy khô → nướng đậm; sâu cả về oxy hóa lẫn nướng.",
-    "story": "Được làm bằng tay nghề Đài Loan ở vùng cao Chiang Rai quanh Doi Mae Salong; được đặt tên theo nước trà đỏ của nó.",
-    "flavor": "Vị ngọt của mận khô và nho khô, hạt rang, nước trà đỏ.",
-    "pairing": "Trà kết hợp tốt với trái cây khô, sô cô la đen và món tráng miệng hạt. Vị ngọt mận khô và nho khô cùng độ bùi hạt rang của trà chồng lên vị ngọt sâu của món tráng miệng để cảm thấy đầy đặn hơn. Vị ngọt cô đặc của trà có thể ngồi tách rời khỏi salad trái cây tươi sáng.",
-    "brewTip": "95 °C. Tráng nhanh để đánh thức viên trà cũng được.",
-    "keep": "Đóng kín, để nơi mát và khô; hương nướng ghét độ ẩm.",
-    "keywords": "ô long Ruby Thái Lan Chiang Rai Doi Mae Salong viên nướng Ruby oolong Thailand Chiang Rai Doi Mae Salong roasted ball"
-  },
-  "oolong-jeju": {
-    "name": "Trà nham thạch núi lửa (Jeju)",
-    "oneLine": "Ô long bán oxy hóa từ lá Jeju lớn trên đất bazan, gió biển và chênh lệch ngày–đêm lớn — hoa và cỏ sạch với cạnh khoáng chất và vị ngọt gọn.",
-    "oxidation": "Khoảng 30%",
-    "ratioNote": "5 g trà với 150 ml nước",
-    "rounds": "pha được 5 lần",
-    "steepBasis": "90 °C trong 1 phút, sau đó 45 giây, rồi 1 phút.",
-    "origin": "Các vườn trên đất núi lửa của đảo Jeju, được nuôi dưỡng bởi đá bazan, gió biển và chênh lệch ngày–đêm lớn.",
-    "process": "Làm héo → lắc làm dập lá → sao diệt men → vò → sấy khô — lá Jeju được làm thành ô long oxy hóa một nửa.",
-    "story": "Một thử nghiệm ô long từ các vườn của Jeju, xây dựng trên tính chất khoáng của đất bazan.",
-    "flavor": "Hoa và cỏ sạch, nốt khoáng từ đất núi lửa, vị ngọt gọn.",
-    "pairing": "Trà kết hợp tốt với hải sản, namul và món kèm Hàn Quốc nhẹ. Hoa và cỏ trong trẻo của trà, với nốt khoáng gợi nhớ đất núi lửa, hợp với sự tinh tế của hải sản, vị ngọt gọn gàng không bao giờ làm phiền hương vị nhẹ của namul. Hương thơm trong trẻo của trà xung đột với món kho nêm nếm đậm.",
-    "brewTip": "85–90 °C. Nó chịu được thời gian pha lâu hơn trà xanh Jeju mà không trở nên gắt.",
-    "keep": "Đóng kín và để tủ lạnh; trong một tháng sau khi mở.",
-    "keywords": "trà nham thạch núi lửa Jeju ô long Hàn Quốc đất núi lửa khoáng chất Jeju volcanic rock tea Korean oolong volcanic soil mineral"
-  },
   "oolong-cheong": {
     "name": "Ô long Thanh (Cheong)",
     "oneLine": "Thanh trà oxy hóa nhẹ kiểu Đài Loan làm từ lá Hàn Quốc ở Jeju, Boseong và Hadong — lan và hoa đồng cỏ trong trẻo, tươi mới giữa trà xanh và ô long.",
