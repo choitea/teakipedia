@@ -26897,11 +26897,11 @@ window.TEAFaiData = (function () {
   },
   "black-jiuqu":   {
     "f": "black-jiuqu.jpg",
-    "m": "family",
-    "cr": "Tea of East",
+    "m": "exact",
+    "cr": "中国茶",
     "lic": "",
     "lu": "",
-    "pg": "https://www.teaofeast.com/products/jiu-qu-hong-mei-%E4%B9%9D%E6%9B%B2%E7%BA%A2%E6%A2%85-chinese-black-tea?cfb=61e8d3c3-6650-4477-be2b-d3bc31c40eec&scm=collection.v38.177.202.203.204&score=0.05950426659452265&ssp=-"
+    "pg": ""
   },
   "black-mizhuan":   {
     "f": "black-mizhuan.jpg",
