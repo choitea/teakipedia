@@ -8498,7 +8498,6 @@ window.TEAFaiData = (function () {
     "oolong-beauty": ["mid", 25, 45],
     "oolong-benshan": ["mid", 25, 45],
     "oolong-ceylon": ["mid", 25, 45],
-    "oolong-cheong": ["mid", 25, 45],
     "oolong-dahongpao": ["mid", 25, 45],
     "oolong-dancong": ["mid", 25, 45],
     "oolong-dancong-baxian": ["mid", 25, 45],
@@ -18749,123 +18748,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "lk"
   },
   {
-    "id": "oolong-cheong",
-    "group": "oolong",
-    "kind": "tea",
-    "hanja": "靑",
-    "sub": "Cheong Oolong (Korean Light Oolong)",
-    "alias": [
-      "청차",
-      "한국 청우롱",
-      "Cheong Oolong",
-      "靑烏龍"
-    ],
-    "hz": "靑烏龍",
-    "hs": "青乌龙",
-    "rom": "Cheong Oolong (Korean Light Oolong)",
-    "temp": 90,
-    "tempRange": "85~90℃",
-    "leaf": "6g",
-    "water": "150ml",
-    "steeps": [
-      45,
-      30,
-      45
-    ],
-    "maxSteep": 6,
-    "oxidationValue": 20,
-    "traits": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot s-iced w-gongfu p-solo c-mid m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "위조 → 요청 → 살청 → 구형 유념 → 건조. 대만식 경발효 청차를 한국 잎으로 만듭니다.",
-        "특정 다원이 아닌 제법의 이름으로, 제주·보성·하동 등지에서 생산됩니다."
-      ],
-      "en": [
-        "Withering → bruising → firing → ball rolling → drying — Taiwanese light-oxidation qingcha from Korean leaf.",
-        "A style name rather than a garden, produced in Jeju, Boseong, Hadong and elsewhere in Korea."
-      ],
-      "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 球形揉捻 → 干燥。用韩国叶做台湾式轻发酵青茶。",
-        "是工艺的名字而非茶园，济州、宝城、河东等地都有生产。"
-      ],
-      "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 球形揉捻 → 乾燥。用韓國葉做台灣式輕發酵青茶。",
-        "是工藝的名字而非茶園，濟州、寶城、河東等地都有生產。"
-      ]
-    },
-    "ko": {
-      "name": "청우롱",
-      "oneLine": "제주·보성·하동에서 대만식 경발효로 만드는 한국 청차 — 맑은 난초와 풀꽃 향, 가벼운 단맛이 산뜻하게 섭니다.",
-      "oxidation": "약 20%",
-      "ratioNote": "150ml에 6g",
-      "rounds": "6회",
-      "steepBasis": "90도에서 45초, 2포 30초, 3포 45초.",
-      "origin": "한국의 차 산지(제주·보성·하동 등)에서 대만식 청차 제법으로 만듭니다.",
-      "process": "위조 → 요청 → 살청 → 구형 유념 → 건조. 발효를 가볍게 멈추는 대만식 경발효(청차) 방식입니다.",
-      "story": "청우롱은 특정 다원의 이름이 아니라, 한국에서 대만식 경발효 우롱을 가리키는 이름으로 쓰입니다.",
-      "flavor": "맑은 난초·풀꽃 향과 가벼운 단맛. 녹차와 우롱의 사이에 있는 산뜻한 맛.",
-      "pairing": "신선한 과일과 가벼운 디저트, 샐러드와 잘 어울립니다. 맑은 난초·풀꽃 향과 가벼운 단맛이 녹차와 우롱 사이의 산뜻한 인상을 주어, 가벼운 식사 곁에서 부담 없이 어울립니다. 진한 고기 요리와는 산뜻한 맛이 금세 묻힙니다.",
-      "brewTip": "85~90도. 짧게 여러 번 우리면 꽃향이 또렷합니다.",
-      "keep": "밀봉 냉장. 개봉 후 한 달 안.",
-      "keywords": "청우롱 한국 우롱 청차 경발효 대만식"
-    },
-    "en": {
-      "name": "Cheong Oolong",
-      "oneLine": "Taiwanese-style light-oxidation qingcha made from Korean leaf in Jeju, Boseong and Hadong — clear orchid and meadow flowers, fresh between green tea and oolong.",
-      "oxidation": "About 20%",
-      "ratioNote": "6 g to 150 ml",
-      "rounds": "6 infusions",
-      "steepBasis": "90 °C for 45 seconds, then 30, then 45.",
-      "origin": "Korean tea regions such as Jeju, Boseong and Hadong, made by the Taiwanese light-oxidation method.",
-      "process": "Withering → bruising → firing → ball rolling → drying; the light oxidation of Taiwanese qingcha.",
-      "story": "Cheong oolong is not one garden's brand but the name used in Korea for Taiwanese-style lightly oxidised oolong.",
-      "flavor": "Clear orchid and meadow flowers, light sweetness — between green tea and oolong.",
-      "pairing": "It pairs well with fresh fruit, light desserts and salads. The clear orchid and meadow flowers with light sweetness give a fresh impression between green tea and oolong, easy company for a light meal. Rich meat dishes quickly bury that freshness.",
-      "brewTip": "85–90 °C, short and often, keeps the flowers clear.",
-      "keep": "Sealed and refrigerated; within a month of opening.",
-      "keywords": "Cheong oolong Korean oolong qingcha light oxidation Taiwanese style"
-    },
-    "zh-CN": {
-      "name": "青乌龙",
-      "oneLine": "济州、宝城、河东等韩国产地以台湾轻发酵方式制作的青茶——清澈兰花与野花香、轻盈甘甜，爽朗地立于绿茶与乌龙之间。",
-      "oxidation": "约20%",
-      "ratioNote": "150毫升配6克",
-      "rounds": "6泡",
-      "steepBasis": "90度泡45秒，第二泡30秒，第三泡45秒。",
-      "origin": "韩国茶产区（济州、宝城、河东等）按台湾青茶工艺制作。",
-      "process": "萎凋 → 摇青 → 杀青 → 球形揉捻 → 干燥。台湾式轻发酵（青茶）做法。",
-      "story": "青乌龙不是某个茶园的名字，而是韩国对台湾式轻发酵乌龙的称呼。",
-      "flavor": "清亮的兰花与野花香、轻盈的甜，介于绿茶与乌龙之间。",
-      "pairing": "与新鲜水果、清淡甜点和沙拉都很搭配。清澈的兰花与草地花香加上轻盈甘甜，带来介于绿茶与乌龙之间的清新印象，是清淡一餐的轻松伙伴。丰盛肉类菜肴很快会掩埋那份清新。",
-      "brewTip": "85~90度，短泡多泡花香更清楚。",
-      "keep": "密封冷藏，开封后一个月内。",
-      "keywords": "青乌龙 韩国乌龙 青茶 轻发酵 台湾式"
-    },
-    "zh-TW": {
-      "name": "青烏龍",
-      "oneLine": "濟州、寶城、河東等韓國產地以台灣輕發酵方式製作的青茶——清澈蘭花與野花香、輕盈甘甜，爽朗地立於綠茶與烏龍之間。",
-      "oxidation": "約20%",
-      "ratioNote": "150毫升配6公克",
-      "rounds": "6泡",
-      "steepBasis": "90度泡45秒，第二泡30秒，第三泡45秒。",
-      "origin": "韓國茶產區（濟州、寶城、河東等）按台灣青茶工藝製作。",
-      "process": "萎凋 → 搖菁 → 殺菁 → 球形揉捻 → 乾燥。台灣式輕發酵（青茶）做法。",
-      "story": "青烏龍不是某個茶園的名字，而是韓國對台灣式輕發酵烏龍的稱呼。",
-      "flavor": "清亮的蘭花與野花香、輕盈的甜，介於綠茶與烏龍之間。",
-      "pairing": "很適合搭配新鮮水果、清淡甜點和沙拉。清澈的蘭花與草原花香加上輕盈甜味,給人介於綠茶與烏龍之間的清新印象,是清淡餐食的好夥伴。豐盛的肉類料理很快就會埋沒這份清新。",
-      "brewTip": "85~90度，短泡多泡花香更清楚。",
-      "keep": "密封冷藏，開封後一個月內。",
-      "keywords": "青烏龍 韓國烏龍 青茶 輕發酵 台灣式"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "black-chuanhong",
     "group": "black",
     "kind": "tea",
@@ -25890,7 +25772,6 @@ window.TEAFaiData = (function () {
     "oolong-jasmine": "t-afternoon a-floral b-light k-sweet r-clean s-hot w-gongfu p-solo c-mid m-calm",
     "oolong-assam": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-hot s-milk w-gongfu p-meal c-high m-energy",
     "oolong-ceylon": "t-morning t-afternoon a-floral b-light k-crisp r-clean s-hot s-iced w-gongfu p-dessert c-mid m-refresh",
-    "oolong-cheong": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot s-iced w-gongfu p-solo c-mid m-refresh",
     "black-chuanhong": "t-morning t-afternoon a-floral a-malt b-full k-sweet r-clean s-hot w-quick p-meal c-high m-energy",
     "black-jiuqu": "t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-cozy",
     "black-mizhuan": "t-morning a-malt b-full k-blend r-clean s-hot s-milk w-quick p-meal c-high m-energy",
@@ -27148,14 +27029,6 @@ window.TEAFaiData = (function () {
     "lic": "CC BY-SA 3.0",
     "lu": "",
     "pg": "https://commons.wikimedia.org/wiki/File:Fo_Shou_Oolong_tea_leaf.jpg"
-  },
-  "oolong-cheong":   {
-    "f": "oolong-cheong.jpg",
-    "m": "family",
-    "cr": "Treasure Green Tea Company",
-    "lic": "",
-    "lu": "",
-    "pg": "https://treasuregreen.com/en-gb/products/alishan-oolong-high-mt-%E9%98%BF%E9%87%8C%E5%B1%B1%E9%AB%98%E5%B1%B1%E7%83%8F%E9%BE%8D"
   },
   "black-chuanhong":   {
     "f": "black-chuanhong.jpg",
@@ -29306,15 +29179,6 @@ window.TEAFaiData = (function () {
     "yue": "斯里蘭卡",
     "ja": "スリランカ",
     "code": "lk"
-  },
-  "oolong-cheong":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
   },
   "black-chuanhong":   {
     "ko": "중국",
