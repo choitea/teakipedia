@@ -26560,280 +26560,280 @@ window.TEAFaiData = (function () {
   },
   "herb-sipjeondaebotang":   {
     "f": "herb-sipjeondaebotang.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "m.media-amazon.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-greentangerine":   {
     "f": "herb-greentangerine.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "cdn.shopify.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-chicory":   {
     "f": "herb-chicory.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "australherbs.com.au",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-redbean":   {
     "f": "herb-redbean.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "seedvilleusa.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-raisintree":   {
     "f": "herb-raisintree.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "static.kuma.tridge.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-pumpkin":   {
     "f": "herb-pumpkin.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "stat.ameba.jp",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-redginseng":   {
     "f": "herb-redginseng.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "cbu01.alicdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-astragalus":   {
     "f": "herb-astragalus.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "nutricity.co.nz",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-reishi":   {
     "f": "herb-reishi.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "slimminglabs.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-mulberry-fruit":   {
     "f": "herb-mulberry-fruit.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "s.alicdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-corn":   {
     "f": "herb-corn.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "images.squarespace-cdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-turmeric":   {
     "f": "herb-turmeric.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "cpimg.tistatic.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-polygala":   {
     "f": "herb-polygala.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "agameherbal.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-coix":   {
     "f": "herb-coix.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "s-yoolk-images.s3.amazonaws.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-ginkgo":   {
     "f": "herb-ginkgo.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "gdimg.gmarket.co.kr",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-ginseng":   {
     "f": "herb-ginseng.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "m.media-amazon.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-grapefruit":   {
     "f": "herb-grapefruit.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "m.media-amazon.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-purple-perilla":   {
     "f": "herb-purple-perilla.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "i.etsystatic.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-swordbean":   {
     "f": "herb-swordbean.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "joannamarket.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-beet":   {
     "f": "herb-beet.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "static.tildacdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-apple":   {
     "f": "herb-apple.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "mirovita.si",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-pomegranate":   {
     "f": "herb-pomegranate.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "i.pinimg.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-pineneedle":   {
     "f": "herb-pineneedle.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "alicdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-bittermelon":   {
     "f": "herb-bittermelon.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "i.etsystatic.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-lotusroot":   {
     "f": "herb-lotusroot.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "down-sg.img.susercontent.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-jerusalemartichoke":   {
     "f": "herb-jerusalemartichoke.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "focdn.gcdn.samsungsdscloud.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-eucommia":   {
     "f": "herb-eucommia.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "img.alicdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-perilla":   {
     "f": "herb-perilla.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "api.tastekoreanfood.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-lemon":   {
     "f": "herb-lemon.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "levelsofgrandeur.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-maesil":   {
     "f": "herb-maesil.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "bestsuppliers.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-plumblossom":   {
     "f": "herb-plumblossom.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "m.media-amazon.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-poria":   {
     "f": "herb-poria.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "image.sourcingai.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-licorice":   {
     "f": "herb-licorice.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "cdn.shopify.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-cinnamon":   {
     "f": "herb-cinnamon.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "i.pinimg.com",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-tangerine-peel":   {
     "f": "herb-tangerine-peel.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "ae01.alicdn.com",
     "lic": "",
     "lu": "",
     "pg": ""
@@ -26841,16 +26841,16 @@ window.TEAFaiData = (function () {
   
   "herb-angelica":   {
     "f": "herb-angelica.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "cowork-storage.nosdn.127.net",
     "lic": "",
     "lu": "",
     "pg": ""
   },
   "herb-deodeok":   {
     "f": "herb-deodeok.jpg",
-    "m": "family",
-    "cr": "",
+    "m": "exact",
+    "cr": "art.whisk.com",
     "lic": "",
     "lu": "",
     "pg": ""
