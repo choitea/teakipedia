@@ -1790,22 +1790,6 @@ window.TEAFaiDataTur = (function () {
     "keep": "Ağzı kapalı, serin ve kuru; açtıktan sonra iki ay içinde.",
     "keywords": "Seylan oolong Sri Lanka Uva yarı okside yüksekte yetişmiş"
   },
-  "oolong-cheong": {
-    "name": "Cheong Oolong",
-    "oneLine": "Jeju, Boseong ve Hadong'da Kore yaprağından yapılan Tayvan tarzı hafif oksidasyonlu bir qingcha — yeşil çay ile oolong arasında taze, berrak orkide ve çayır çiçekleri.",
-    "oxidation": "Yaklaşık 20%",
-    "ratioNote": "150 ml'ye 6 g",
-    "rounds": "6 demleme",
-    "steepBasis": "90 °C'de 45 saniye, sonra 30, sonra 45.",
-    "origin": "Jeju, Boseong ve Hadong gibi Kore çay bölgeleri; Tayvan hafif oksidasyon yöntemiyle yapılır.",
-    "process": "Soldurma → zedeleme → kavurma → top yuvarlama → kurutma — Kore yaprağından Tayvan hafif oksidasyon qingcha'sı.",
-    "story": "Bir bahçeden çok bir tarz adı; Kore'de Jeju, Boseong, Hadong ve başka yerlerde üretilir.",
-    "flavor": "Berrak orkide ve çayır çiçekleri, hafif tatlılık — yeşil çay ile oolong arasında.",
-    "pairing": "Meyve, hafif tatlılar, salatalar.",
-    "brewTip": "85–90 °C, kısa ve sık; çiçekleri berrak tutar.",
-    "keep": "Ağzı kapalı ve buzdolabında; açtıktan sonra bir ay içinde.",
-    "keywords": "Cheong oolong Kore oolong qingcha hafif oksidasyon Tayvan tarzı"
-  },
   "oolong-jasmine": {
     "name": "Yasemin Ejderha İncileri Oolong",
     "oneLine": "Yasemin ejderha incileri genelde yeşil bazlıdır; Tayvan'ın nadir versiyonu bir oolong bazı yuvarlar — soluk krem bir demde berrak yasemin ve nazik bir tatlılık.",

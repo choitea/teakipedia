@@ -1790,22 +1790,6 @@ window.TEAFaiDataMs = (function () {
     "keep": "Kedap, sejuk dan kering; dalam masa dua bulan selepas dibuka.",
     "keywords": "Ceylon oolong Sri Lanka Uva separa teroksida tanah tinggi"
   },
-  "oolong-cheong": {
-    "name": "Cheong Oolong",
-    "oneLine": "Qingcha pengoksidaan ringan gaya Taiwan yang dibuat daripada daun Korea di Jeju, Boseong dan Hadong — orkid dan bunga padang rumput yang jernih, segar antara teh hijau dan oolong.",
-    "oxidation": "Kira-kira 20%",
-    "ratioNote": "6 g untuk 150 ml",
-    "rounds": "6 seduhan",
-    "steepBasis": "90 °C selama 45 saat, kemudian 30, kemudian 45.",
-    "origin": "Kawasan teh Korea seperti Jeju, Boseong dan Hadong, dibuat dengan kaedah pengoksidaan ringan Taiwan.",
-    "process": "Pelayuan → penglebaman → pemanasan → penggulungan bebola → pengeringan — qingcha pengoksidaan ringan Taiwan daripada daun Korea.",
-    "story": "Nama gaya dan bukannya kebun, dihasilkan di Jeju, Boseong, Hadong dan tempat lain di Korea.",
-    "flavor": "Orkid jelas dan bunga padang rumput, kemanisan ringan — antara teh hijau dan oolong.",
-    "pairing": "Buah, pencuci mulut ringan, salad.",
-    "brewTip": "85–90 °C, pendek dan kerap, mengekalkan bunga jelas.",
-    "keep": "Kedap dan disejukkan; dalam masa sebulan selepas dibuka.",
-    "keywords": "Cheong oolong oolong Korea qingcha pengoksidaan ringan gaya Taiwan"
-  },
   "oolong-jasmine": {
     "name": "Oolong Mutiara Naga Jasmine",
     "oneLine": "Mutiara naga jasmine biasanya berasaskan teh hijau; versi Taiwan yang jarang ini menggulung asas oolong — jasmine jernih dan kemanisan lembut dalam air seduhan krim pucat.",

@@ -1790,22 +1790,6 @@ window.TEAFaiDataFr = (function () {
     "keep": "Hermétique, au frais et au sec ; dans les deux mois après ouverture.",
     "keywords": "oolong de Ceylan Sri Lanka Uva semi-oxydé altitude"
   },
-  "oolong-cheong": {
-    "name": "Oolong Cheong",
-    "oneLine": "Un qingcha à oxydation légère de style taïwanais, fait de feuilles coréennes à Jeju, Boseong et Hadong — orchidée limpide et fleurs de prairie, frais entre le thé vert et l'oolong.",
-    "oxidation": "Environ 20%",
-    "ratioNote": "6 g pour 150 ml",
-    "rounds": "6 infusions",
-    "steepBasis": "90 °C pendant 45 secondes, puis 30, puis 45.",
-    "origin": "Des régions de thé coréennes comme Jeju, Boseong et Hadong, selon la méthode taïwanaise d'oxydation légère.",
-    "process": "Flétrissage → meurtrissure → torréfaction → roulage en boules → séchage — un qingcha d'oxydation légère à la taïwanaise, issu de feuille coréenne.",
-    "story": "Un nom de style plutôt qu'un jardin, produit à Jeju, Boseong, Hadong et ailleurs en Corée.",
-    "flavor": "Orchidée nette et fleurs de prairie, douceur légère — entre thé vert et oolong.",
-    "pairing": "Fruits, desserts légers, salades.",
-    "brewTip": "85–90 °C, court et souvent, garde les fleurs nettes.",
-    "keep": "Hermétique et réfrigéré ; dans le mois après ouverture.",
-    "keywords": "oolong Cheong oolong coréen qingcha oxydation légère style taïwanais"
-  },
   "oolong-jasmine": {
     "name": "Oolong Perles de dragon au jasmin",
     "oneLine": "Les perles de dragon au jasmin sont d'ordinaire à base verte ; la rare version taïwanaise roule une base d'oolong — jasmin limpide et douceur délicate dans une liqueur crème pâle.",

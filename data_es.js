@@ -1790,22 +1790,6 @@ window.TEAFaiDataEs = (function () {
     "keep": "Sellado, fresco y seco; en dos meses tras abrirlo.",
     "keywords": "oolong de Ceilán Sri Lanka Uva medio oxidado de altura"
   },
-  "oolong-cheong": {
-    "name": "Oolong Cheong",
-    "oneLine": "Qingcha de oxidación ligera al estilo taiwanés, elaborado con hoja coreana en Jeju, Boseong y Hadong: orquídea clara y flores de prado, fresco entre el té verde y el oolong.",
-    "oxidation": "Alrededor del 20%",
-    "ratioNote": "6 g por 150 ml",
-    "rounds": "6 infusiones",
-    "steepBasis": "90 °C durante 45 segundos, luego 30, luego 45.",
-    "origin": "Regiones de té coreanas como Jeju, Boseong y Hadong, elaboradas con el método taiwanés de oxidación ligera.",
-    "process": "Marchitado → magullado → fijado → enrollado en bolas → secado: qingcha taiwanés de oxidación ligera a partir de hoja coreana.",
-    "story": "Un nombre de estilo más que de jardín, producido en Jeju, Boseong, Hadong y otros lugares de Corea.",
-    "flavor": "Orquídea clara y flores de prado, dulzor ligero: entre el té verde y el oolong.",
-    "pairing": "Fruta, postres ligeros, ensaladas.",
-    "brewTip": "85–90 °C, corto y a menudo, mantiene las flores claras.",
-    "keep": "Sellado y refrigerado; en un mes tras abrirlo.",
-    "keywords": "oolong Cheong oolong coreano qingcha oxidación ligera estilo taiwanés"
-  },
   "oolong-jasmine": {
     "name": "Perlas de dragón de jazmín oolong",
     "oneLine": "Las perlas de dragón de jazmín suelen tener base verde; la rara versión de Taiwán enrolla una base de oolong: jazmín claro y un dulzor suave en un licor crema pálido.",
