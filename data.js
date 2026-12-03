@@ -30564,7 +30564,9 @@ window.TEAFaiData = (function () {
       "black-kandy": "මහනුවර",
       "black-ruhuna": "රුහුණ",
       "black-new-vithanakande": "නිව් විතානකන්දේ",
-      "black-nepal": "इलाम"
+      "black-nepal": "इलाम",
+      "herb-saffron": "زعفران",
+      "oolong-ceylon": "ලංකා ඌලොං"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") return tea.hs || tea.hz || tea.rom || "";
