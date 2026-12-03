@@ -8276,7 +8276,6 @@ window.TEAFaiData = (function () {
     "oolong-hongshui": ["high", 35, 55],
     "oolong-huangjingui": ["mid", 25, 45],
     "oolong-jasmine": ["mid", 25, 45],
-    "oolong-jeju": ["mid", 25, 45],
     "oolong-jin-xuan": ["mid", 25, 45],
     "oolong-lishan": ["mid", 25, 45],
     "oolong-meizhan": ["mid", 25, 45],
@@ -8286,7 +8285,6 @@ window.TEAFaiData = (function () {
     "oolong-qilan": ["mid", 25, 45],
     "oolong-red": ["mid", 25, 45],
     "oolong-rougui": ["high", 35, 55],
-    "oolong-ruby": ["mid", 25, 45],
     "oolong-shanlinxi": ["mid", 25, 45],
     "oolong-shuijingui": ["mid", 25, 45],
     "oolong-shuixian": ["high", 35, 55],
@@ -18505,241 +18503,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "lk"
   },
   {
-    "id": "oolong-ruby",
-    "group": "oolong",
-    "kind": "tea",
-    "hanja": "紅",
-    "sub": "Ruby Oolong",
-    "alias": [
-      "루비우롱",
-      "태국 루비 우롱",
-      "Ruby Oolong",
-      "紅寶石烏龍"
-    ],
-    "hz": "紅寶石烏龍",
-    "hs": "红宝石乌龙",
-    "rom": "Ruby Oolong",
-    "temp": 95,
-    "tempRange": "90~95℃",
-    "leaf": "6g",
-    "water": "150ml",
-    "steeps": [
-      60,
-      45,
-      60,
-      90
-    ],
-    "maxSteep": 6,
-    "oxidationValue": 50,
-    "traits": "t-afternoon t-night a-roast a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-cozy",
-    "originCountry": {
-      "ko": "태국",
-      "en": "Thailand",
-      "zh-CN": "泰国",
-      "zh-TW": "泰國"
-    },
-    "x": {
-      "ko": [
-        "위조 → 요청 → 살청 → 구형 유념 → 건조 → 진한 배화. 산화와 배화가 모두 깊은 태국식 우롱입니다.",
-        "도이매살롱 등 치앙라이 고산에서 대만식 제다로 만들며, 붉은 수색이 이름의 유래입니다."
-      ],
-      "en": [
-        "Withering → bruising → firing → ball rolling → drying → heavy roasting; deep in both oxidation and roast.",
-        "Made with Taiwanese craft in the Chiang Rai highlands around Doi Mae Salong; named for its red liquor."
-      ],
-      "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 球形揉捻 → 干燥 → 重焙火。发酵与焙火都深的泰国式乌龙。",
-        "清莱美斯乐一带以台湾工艺制作，红亮的汤色是名字的由来。"
-      ],
-      "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 球形揉捻 → 乾燥 → 重焙火。發酵與焙火都深的泰國式烏龍。",
-        "清萊美斯樂一帶以台灣工藝製作，紅亮的湯色是名字的由來。"
-      ]
-    },
-    "ko": {
-      "name": "루비 우롱",
-      "oneLine": "도이매살롱 고산에서 대만식으로 만들고 붉은 수색에서 이름을 얻은 우롱 — 건과일 단맛과 구운 견과의 고소함입니다.",
-      "oxidation": "약 50%",
-      "ratioNote": "150ml에 6g",
-      "rounds": "6회",
-      "steepBasis": "95도에서 1분, 2포 45초, 3포 1분. 뭉친 잎이 풀리며 향이 깊어집니다.",
-      "origin": "태국 치앙라이, 도이매살롱 일대 해발 1,200m 안팎의 고산 차밭.",
-      "process": "위조 → 요청 → 살청 → 단단히 뭉쳐 유념 → 건조 → 진한 배화. 산화를 깊게 하고 불을 세게 입힙니다.",
-      "story": "대만에서 건너간 차나무와 제다 기술이 태국 북부 고산에 자리 잡으며 생긴 스타일로, 붉은 수색에서 루비라는 이름이 붙었습니다.",
-      "flavor": "건자두·건포도 같은 건과일 단맛과 구운 견과의 고소함, 붉은 수색.",
-      "pairing": "건과일과 다크초콜릿, 견과류 디저트와 잘 어울립니다. 건자두·건포도 같은 건과일의 단맛과 구운 견과의 고소함이 디저트의 진한 단맛과 겹쳐 풍성해집니다. 상큼한 과일 샐러드와는 농축된 단맛이 따로 놀기 쉽습니다.",
-      "brewTip": "95도. 첫 포는 잎을 깨우는 린스로 짧게 버려도 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조하게. 배화향은 습기에 약합니다.",
-      "keywords": "루비 우롱 태국 치앙라이 도이매살롱 배화 구형"
-    },
-    "en": {
-      "name": "Ruby Oolong",
-      "oneLine": "A heavily roasted ball oolong made with Taiwanese craft around Doi Mae Salong, named for its red liquor — dried plum and raisin sweetness with roasted nuts.",
-      "oxidation": "About 50%",
-      "ratioNote": "6 g to 150 ml",
-      "rounds": "6 infusions",
-      "steepBasis": "95 °C for 1 minute, then 45 seconds, then 1 minute; the flavour deepens as the ball opens.",
-      "origin": "Around Doi Mae Salong, Chiang Rai, Thailand, at about 1,200 m.",
-      "process": "Withering → bruising → firing → tight ball rolling → drying → heavy roasting, with deep oxidation.",
-      "story": "Taiwanese bushes and craft settled in Thailand's northern highlands; the name comes from the red liquor.",
-      "flavor": "Dried plum and raisin sweetness, roasted nuts, a red liquor.",
-      "pairing": "It pairs well with dried fruit, dark chocolate and nut desserts. The dried plum and raisin sweetness and roasted-nut richness overlap with the desserts' deep sweetness to feel fuller. Its concentrated sweetness can sit apart from a bright fruit salad.",
-      "brewTip": "95 °C. A quick rinse to wake the ball is fine.",
-      "keep": "Sealed, cool and dry; roast aroma hates humidity.",
-      "keywords": "Ruby oolong Thailand Chiang Rai Doi Mae Salong roasted ball"
-    },
-    "zh-CN": {
-      "name": "红宝石乌龙",
-      "oneLine": "在湄沙龙高山以台湾工艺制作、因红色汤色得名的重焙乌龙——干梅子与葡萄干的甜香伴着烘烤坚果的醇香。",
-      "oxidation": "约50%",
-      "ratioNote": "150毫升配6克",
-      "rounds": "6泡",
-      "steepBasis": "95度泡1分钟，第二泡45秒，第三泡1分钟。团揉的叶展开后香气变深。",
-      "origin": "泰国清莱美斯乐一带，海拔1200米上下。",
-      "process": "萎凋 → 摇青 → 杀青 → 紧团揉 → 干燥 → 重焙火。发酵深、火功足。",
-      "story": "台湾茶苗与制茶技术落脚泰国北部高山，汤色红亮而得名红宝石。",
-      "flavor": "梅干、葡萄干般的干果甜与烤坚果香，汤色红。",
-      "pairing": "与干果、黑巧克力和坚果甜点都很搭配。干梅与葡萄干的甘甜和烤坚果的丰润与甜点深厚的甜味重叠而更显丰满。它浓缩的甘甜在明亮水果沙拉旁可能显得分离。",
-      "brewTip": "95度。第一泡可快速润茶倒掉。",
-      "keep": "密封、阴凉干燥，焙火香怕潮。",
-      "keywords": "红宝石乌龙 泰国 清莱 美斯乐 焙火 球形"
-    },
-    "zh-TW": {
-      "name": "紅寶石烏龍",
-      "oneLine": "在湄沙龍高山以台灣工藝製作、因紅色湯色得名的重焙烏龍——乾梅子與葡萄乾的甜香伴著烘烤堅果的醇香。",
-      "oxidation": "約50%",
-      "ratioNote": "150毫升配6公克",
-      "rounds": "6泡",
-      "steepBasis": "95度泡1分鐘，第二泡45秒，第三泡1分鐘。團揉的葉展開後香氣變深。",
-      "origin": "泰國清萊美斯樂一帶，海拔1200米上下。",
-      "process": "萎凋 → 搖菁 → 殺菁 → 緊團揉 → 乾燥 → 重焙火。發酵深、火功足。",
-      "story": "台灣茶苗與製茶技術落腳泰國北部高山，湯色紅亮而得名紅寶石。",
-      "flavor": "梅乾、葡萄乾般的乾果甜與烤堅果香，湯色紅。",
-      "pairing": "很適合搭配果乾、黑巧克力和堅果甜點。梅乾與葡萄乾的甜味和烘烤堅果的豐潤,與甜點深沉的甜味重疊,感覺更豐滿。它濃縮的甜味在明亮的水果沙拉旁可能顯得格格不入。",
-      "brewTip": "95度。第一泡可快速潤茶倒掉。",
-      "keep": "密封、陰涼乾燥，焙火香怕潮。",
-      "keywords": "紅寶石烏龍 泰國 清萊 美斯樂 焙火 球形"
-    },
-    "originCountryCode": "th"
-  },
-  {
-    "id": "oolong-jeju",
-    "group": "oolong",
-    "kind": "tea",
-    "hanja": "濟",
-    "sub": "Jeju Volcanic Rock Tea",
-    "alias": [
-      "제주 화산암차",
-      "제주 우롱",
-      "Jeju Volcanic Rock Tea",
-      "濟州火山岩茶"
-    ],
-    "hz": "濟州火山岩茶",
-    "hs": "济州火山岩茶",
-    "rom": "Jeju Volcanic Rock Tea",
-    "temp": 90,
-    "tempRange": "85~90℃",
-    "leaf": "5g",
-    "water": "150ml",
-    "steeps": [
-      60,
-      45,
-      60
-    ],
-    "maxSteep": 5,
-    "oxidationValue": 30,
-    "traits": "t-morning t-afternoon a-floral a-herb b-light k-sweet r-clean s-hot w-gongfu p-meal c-mid m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 제주 잎을 반발효로 만든 한국 우롱입니다.",
-        "화산암(현무암) 토양에서 자란 잎의 미네랄감을 앞세운, 제주 차밭의 우롱 시도입니다."
-      ],
-      "en": [
-        "Withering → bruising → firing → rolling → drying — Jeju leaf made as a half-oxidised oolong.",
-        "An oolong experiment from Jeju's gardens, built on the mineral character of basalt soil."
-      ],
-      "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。济州叶做的半发酵韩国乌龙。",
-        "主打火山岩（玄武岩）土壤矿物感的济州茶园乌龙尝试。"
-      ],
-      "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。濟州葉做的半發酵韓國烏龍。",
-        "主打火山岩（玄武岩）土壤礦物感的濟州茶園烏龍嘗試。"
-      ]
-    },
-    "ko": {
-      "name": "화산암차 (제주)",
-      "oneLine": "현무암 화산토와 해풍이 기른 제주 잎의 반발효 우롱 — 맑은 꽃향과 풀 향에 미네랄감과 깔끔한 단맛이 어우러집니다.",
-      "oxidation": "약 30%",
-      "ratioNote": "150ml에 5g",
-      "rounds": "5회",
-      "steepBasis": "90도에서 1분, 2포 45초, 3포 1분.",
-      "origin": "제주도 화산토 차밭. 현무암 토양과 해풍, 큰 일교차가 잎을 기릅니다.",
-      "process": "위조 → 요청 → 살청 → 유념 → 건조. 제주 잎에 우롱의 반발효 제법을 적용합니다.",
-      "story": "녹차 중심이던 제주 차밭에서 제법을 넓히려는 시도로 만든 한국 우롱으로, 화산암 토양의 개성을 내세웁니다.",
-      "flavor": "맑은 꽃향과 풀 향, 화산토에서 오는 듯한 미네랄감과 깔끔한 단맛.",
-      "pairing": "해산물과 나물, 가벼운 한식 반찬과 잘 어울립니다. 맑은 꽃향과 풀 향, 화산토를 닮은 미네랄감이 해산물의 담백함과 어울리고, 깔끔한 단맛이 나물의 순한 맛을 해치지 않습니다. 진한 양념의 찜 요리와는 맑은 향이 부딪힙니다.",
-      "brewTip": "85~90도. 제주 녹차보다 길게 우려도 떫음이 적습니다.",
-      "keep": "밀봉 냉장. 개봉 후 한 달 안.",
-      "keywords": "제주화산암차 제주 우롱 한국 화산토 미네랄"
-    },
-    "en": {
-      "name": "Volcanic Rock Tea (Jeju)",
-      "oneLine": "A half-oxidised oolong from Jeju leaf raised on basalt soil, sea wind and wide day–night swings — clean flowers and grass with a mineral edge and neat sweetness.",
-      "oxidation": "About 30%",
-      "ratioNote": "5 g to 150 ml",
-      "rounds": "5 infusions",
-      "steepBasis": "90 °C for 1 minute, then 45 seconds, then 1 minute.",
-      "origin": "Jeju Island's volcanic-soil gardens, raised on basalt, sea wind and wide day–night swings.",
-      "process": "Withering → bruising → firing → rolling → drying; oolong half-oxidation applied to Jeju leaf.",
-      "story": "An experiment from Jeju's green-tea gardens to widen the island's craft, named for its volcanic rock soil.",
-      "flavor": "Clean flowers and grass, a mineral note from the volcanic soil, neat sweetness.",
-      "pairing": "It pairs well with seafood, namul and light Korean side dishes. The clean flowers and grass, with a mineral note reminiscent of volcanic soil, suit the seafood's delicacy, and the neat sweetness never disturbs the namul's mild flavors. Its clear aroma clashes with heavily seasoned braised dishes.",
-      "brewTip": "85–90 °C. It takes a longer steep than Jeju green tea without turning harsh.",
-      "keep": "Sealed and refrigerated; within a month of opening.",
-      "keywords": "Jeju volcanic rock tea Korean oolong volcanic soil mineral"
-    },
-    "zh-CN": {
-      "name": "济州火山岩茶",
-      "oneLine": "玄武岩火山土、海风与大昼夜温差养育的济州叶半发酵乌龙——清澈花香草香交融着矿物感与干净甘甜。",
-      "oxidation": "约30%",
-      "ratioNote": "150毫升配5克",
-      "rounds": "5泡",
-      "steepBasis": "90度泡1分钟，第二泡45秒，第三泡1分钟。",
-      "origin": "济州岛火山土茶园，玄武岩土壤、海风与大昼夜温差养叶。",
-      "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。把乌龙的半发酵工艺用在济州叶上。",
-      "story": "以绿茶为主的济州茶园拓展工艺的尝试之作，主打火山岩土壤的个性。",
-      "flavor": "清亮的花香与青草香，像来自火山土的矿物感，甜味干净。",
-      "pairing": "与海鲜、野菜和清淡韩式小菜都很搭配。干净的花与青草，加上令人联想火山土壤的矿物气息，适合海鲜的精致，整洁的甘甜不会打扰野菜清淡的滋味。它清澈的香气与调味浓重的炖菜冲突。",
-      "brewTip": "85~90度。比济州绿茶泡久也不太涩。",
-      "keep": "密封冷藏，开封后一个月内。",
-      "keywords": "济州火山岩茶 济州乌龙 韩国 火山土 矿物感"
-    },
-    "zh-TW": {
-      "name": "濟州火山岩茶",
-      "oneLine": "玄武岩火山土、海風與大晝夜溫差養育的濟州葉半發酵烏龍——清澈花香草香交融著礦物感與乾淨甘甜。",
-      "oxidation": "約30%",
-      "ratioNote": "150毫升配5公克",
-      "rounds": "5泡",
-      "steepBasis": "90度泡1分鐘，第二泡45秒，第三泡1分鐘。",
-      "origin": "濟州島火山土茶園，玄武岩土壤、海風與大晝夜溫差養葉。",
-      "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。把烏龍的半發酵工藝用在濟州葉上。",
-      "story": "以綠茶為主的濟州茶園拓展工藝的嘗試之作，主打火山岩土壤的個性。",
-      "flavor": "清亮的花香與青草香，像來自火山土的礦物感，甜味乾淨。",
-      "pairing": "很適合搭配海鮮、涼拌野菜和清淡的韓式小菜。乾淨的花香與青草,加上令人想起火山土壤的礦物氣息,適合海鮮的細緻,俐落的甜味不會打擾野菜清淡的味道。它清澈的香氣與調味濃重的燉煮料理衝突。",
-      "brewTip": "85~90度。比濟州綠茶泡久也不太澀。",
-      "keep": "密封冷藏，開封後一個月內。",
-      "keywords": "濟州火山岩茶 濟州烏龍 韓國 火山土 礦物感"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "oolong-cheong",
     "group": "oolong",
     "kind": "tea",
@@ -25881,8 +25644,6 @@ window.TEAFaiData = (function () {
     "oolong-jasmine": "t-afternoon a-floral b-light k-sweet r-clean s-hot w-gongfu p-solo c-mid m-calm",
     "oolong-assam": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-hot s-milk w-gongfu p-meal c-high m-energy",
     "oolong-ceylon": "t-morning t-afternoon a-floral b-light k-crisp r-clean s-hot s-iced w-gongfu p-dessert c-mid m-refresh",
-    "oolong-ruby": "t-afternoon t-night a-roast a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-cozy",
-    "oolong-jeju": "t-morning t-afternoon a-floral a-herb b-light k-sweet r-clean s-hot w-gongfu p-meal c-mid m-refresh",
     "oolong-cheong": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot s-iced w-gongfu p-solo c-mid m-refresh",
     "black-chuanhong": "t-morning t-afternoon a-floral a-malt b-full k-sweet r-clean s-hot w-quick p-meal c-high m-energy",
     "black-jiuqu": "t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-cozy",
@@ -27117,22 +26878,6 @@ window.TEAFaiData = (function () {
     "lic": "CC BY-SA 3.0",
     "lu": "",
     "pg": "https://commons.wikimedia.org/wiki/File:Fo_Shou_Oolong_tea_leaf.jpg"
-  },
-  "oolong-ruby":   {
-    "f": "oolong-ruby.jpg",
-    "m": "family",
-    "cr": "Tea Gallery",
-    "lic": "",
-    "lu": "",
-    "pg": "https://teagallery.eu/products/ruby-18-taiwan-black-tea"
-  },
-  "oolong-jeju":   {
-    "f": "oolong-jeju.jpg",
-    "m": "family",
-    "cr": "Nadav Spiegelman",
-    "lic": "CC BY-SA 4.0",
-    "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:Wuyi_oolong_tea.jpg"
   },
   "oolong-cheong":   {
     "f": "oolong-cheong.jpg",
@@ -29264,24 +29009,6 @@ window.TEAFaiData = (function () {
     "yue": "斯里蘭卡",
     "ja": "スリランカ",
     "code": "lk"
-  },
-  "oolong-ruby":   {
-    "ko": "태국",
-    "en": "Thailand",
-    "zh-CN": "泰国",
-    "zh-TW": "泰國",
-    "yue": "泰國",
-    "ja": "タイ",
-    "code": "th"
-  },
-  "oolong-jeju":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
   },
   "oolong-cheong":   {
     "ko": "한국",
