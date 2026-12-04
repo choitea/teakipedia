@@ -2978,7 +2978,7 @@ window.TEAFaiGlossary = {
    "cat": "brew",
    "script": "功夫茶",
    "name": {
-    "ko": "공푸",
+    "ko": "공부",
     "en": "Gongfu tea",
     "zh-CN": "功夫茶",
     "zh-TW": "功夫茶",
@@ -3346,7 +3346,7 @@ window.TEAFaiGlossary = {
     "ru": "Ароматная чаша (вэнь сян бэй)"
    },
    "def": {
-    "ko": "길쭉한 모양으로 향을 모아 맡는 잔. 대만 공푸 다법에서 품명배와 짝을 이룹니다.",
+    "ko": "길쭉한 모양으로 향을 모아 맡는 잔. 대만 공부 다법에서 품명배와 짝을 이룹니다.",
     "en": "A tall, narrow cup that gathers aroma for smelling. In Taiwanese gongfu service it is paired with the tasting cup.",
     "zh-CN": "细长的小杯，用来聚拢香气以便闻香。在台湾功夫茶中与品茗杯搭配使用。",
     "zh-TW": "高而窄、能聚攏香氣供人聞香的杯子。在台灣功夫茶席中與品茗杯成對使用。",
