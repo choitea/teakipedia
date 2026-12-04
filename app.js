@@ -1720,6 +1720,13 @@
     renderBeginner();
     var q = guideState.q.trim().toLowerCase();
     var out = [];
+    if (guideState.filter === "all" && !q) {
+      out.push(
+        '<p class="teas-total">' +
+          esc(t("guide.totalTeas", { n: D.teas.length })) +
+          "</p>"
+      );
+    }
 
     orderedGroups().forEach(function (g) {
       if (guideState.filter !== "all" && guideState.filter !== g.id) return;

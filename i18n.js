@@ -6483,6 +6483,9 @@ window.TEAFaiI18N = (function () {
     "upload.btnShop": "上傳我嘅店舖",
     "upload.btnProd": "上傳我嘅產品"
   };
+  var YUE18 = {
+    "guide.totalTeas": "收錄茶種：{n}種"
+  };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
     "a11y.filter": "تصفية حسب نوع الشاي",
@@ -11534,7 +11537,25 @@ window.TEAFaiI18N = (function () {
     "ms": {"upload.btnShop": "Tambah kedai saya", "upload.btnProd": "Tambah produk saya"},
     "ru": {"upload.btnShop": "Добавить мой магазин", "upload.btnProd": "Добавить мой товар"}
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44];
+  /* ── 2026-12-04 V45: 수록 차종 총수 표기 ── */
+  var V45 = {
+    "ko": {"guide.totalTeas": "수록 차종: {n}종"},
+    "en": {"guide.totalTeas": "Teas in this guide: {n}"},
+    "zh-CN": {"guide.totalTeas": "收录茶种：{n}种"},
+    "zh-TW": {"guide.totalTeas": "收錄茶種：{n}種"},
+    "ja": {"guide.totalTeas": "収録茶種：{n}種"},
+    "hi": {"guide.totalTeas": "इस गाइड में चाय: {n}"},
+    "th": {"guide.totalTeas": "ชาในคู่มือนี้: {n} ชนิด"},
+    "vi": {"guide.totalTeas": "Số loại trà trong cẩm nang: {n}"},
+    "ar": {"guide.totalTeas": "أنواع الشاي في هذا الدليل: {n}"},
+    "ind": {"guide.totalTeas": "Teh dalam panduan ini: {n}"},
+    "tur": {"guide.totalTeas": "Bu rehberdeki çaylar: {n}"},
+    "es": {"guide.totalTeas": "Tés en esta guía: {n}"},
+    "fr": {"guide.totalTeas": "Thés dans ce guide : {n}"},
+    "ms": {"guide.totalTeas": "Teh dalam panduan ini: {n}"},
+    "ru": {"guide.totalTeas": "Чаёв в этом справочнике: {n}"}
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11565,6 +11586,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE15) merged[k] = YUE15[k];
       for (k in YUE16) merged[k] = YUE16[k];
       for (k in YUE17) merged[k] = YUE17[k];
+      for (k in YUE18) merged[k] = YUE18[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
