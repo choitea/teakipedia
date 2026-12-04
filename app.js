@@ -3239,6 +3239,25 @@
   var BANNERS = null;
   var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама" };
 
+  var RECRUIT_TEXT = {
+    ko: { title: "광고사 모집 중", sub: "이 자리에 광고를 게재할 수 있습니다", size: "배너 이미지 1200 × 628 px" },
+    en: { title: "Advertisers Wanted", sub: "Your ad can be placed here", size: "Banner image 1200 × 628 px" },
+    "zh-CN": { title: "广告商招募中", sub: "您的广告可以刊登在这里", size: "横幅图片 1200 × 628 像素" },
+    "zh-TW": { title: "廣告商招募中", sub: "您的廣告可以刊登在這裡", size: "橫幅圖片 1200 × 628 像素" },
+    ja: { title: "広告主募集中", sub: "このスペースに広告を掲載できます", size: "バナー画像 1200 × 628 px" },
+    yue: { title: "廣告商招募中", sub: "您的廣告可以刊登喺呢度", size: "橫幅圖片 1200 × 628 像素" },
+    hi: { title: "विज्ञापनदाता आमंत्रित हैं", sub: "आपका विज्ञापन यहाँ लगाया जा सकता है", size: "बैनर छवि 1200 × 628 px" },
+    th: { title: "เปิดรับผู้ลงโฆษณา", sub: "โฆษณาของคุณสามารถแสดงที่นี่ได้", size: "ภาพแบนเนอร์ 1200 × 628 px" },
+    vi: { title: "Đang tuyển nhà quảng cáo", sub: "Quảng cáo của bạn có thể xuất hiện tại đây", size: "Ảnh banner 1200 × 628 px" },
+    ar: { title: "مطلوب معلنون", sub: "يمكن عرض إعلانك هنا", size: "صورة البانر 1200 × 628 بكسل" },
+    ind: { title: "Dicari Pengiklan", sub: "Iklan Anda dapat ditampilkan di sini", size: "Gambar banner 1200 × 628 px" },
+    tur: { title: "Reklamverenler Aranıyor", sub: "Reklamınız burada yayınlanabilir", size: "Banner görseli 1200 × 628 px" },
+    es: { title: "Se buscan anunciantes", sub: "Su anuncio puede aparecer aquí", size: "Imagen del banner 1200 × 628 px" },
+    fr: { title: "Annonceurs recherchés", sub: "Votre publicité peut apparaître ici", size: "Image de la bannière 1200 × 628 px" },
+    ms: { title: "Pengiklan Diperlukan", sub: "Iklan anda boleh dipaparkan di sini", size: "Imej banner 1200 × 628 px" },
+    ru: { title: "Приглашаем рекламодателей", sub: "Ваша реклама может быть размещена здесь", size: "Изображение баннера 1200 × 628 px" }
+  };
+
   function loadBanners() {
     try {
       var raw = localStorage.getItem(BANNERS_KEY);
@@ -3282,6 +3301,17 @@
       var label = AD_LABEL[lang] || AD_LABEL.en;
       slot.innerHTML = list
         .map(function (b) {
+          if (b.txt) {
+            var rt2 = RECRUIT_TEXT[lang] || RECRUIT_TEXT.en;
+            return (
+              '<div class="ad-banner ad-text"><div class="ad-text-in">' +
+              '<div class="ad-text-title">' + esc(rt2.title) + "</div>" +
+              '<div class="ad-text-sub">' + esc(rt2.sub) + "</div>" +
+              '<div class="ad-text-brand">TEAKIPEDIA</div>' +
+              '<div class="ad-text-size">' + esc(rt2.size) + "</div>" +
+              '</div><span class="ad-badge">' + esc(label) + "</span></div>"
+            );
+          }
           var alt = b.alt ? b.alt[lang] || b.alt.ko || b.alt.en || "" : "";
           var inner =
             '<img src="' + esc(b.img) + '" alt="' + esc(alt) + '" loading="lazy" />' +
