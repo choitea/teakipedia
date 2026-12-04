@@ -4536,7 +4536,7 @@ window.TEAFaiGlossary = {
   {
    "id": "blending",
    "cat": "etc",
-   "script": "拼配",
+   "script": "",
    "name": {
     "ko": "블렌딩",
     "en": "Blending",
