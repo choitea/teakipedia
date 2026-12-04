@@ -4432,6 +4432,22 @@ window.TEAFaiDataId = (function () {
     "keep": "Simpan tertutup rapat, sejuk dan kering.",
     "keywords": "basil manis sweet basil teh herbal pesto"
   },
+  "green-gunpowder": {
+    "name": "Gunpowder",
+    "oneLine": "Teh hijau Tiongkok yang digulung menjadi pelet kecil — dinamai karena mirip butiran mesiu, dan teh hijau ekspor yang menjadi dasar teh mint Maghreb.",
+    "oxidation": "Tanpa oksidasi · disangrai wajan",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 kali",
+    "steepBasis": "85 °C selama 2 menit.",
+    "origin": "Dibuat terutama di sekitar Pingshui, Shaoxing, Zhejiang, Tiongkok.",
+    "process": "Daun muda disangrai wajan, lalu digulung menjadi pelet bulat saat dikeringkan.",
+    "story": "Bentuk peletnya mirip butiran mesiu zaman dulu, maka nama Inggrisnya 'Gunpowder'. Teh hijau ekspor unggulan Tiongkok, dikirim dalam jumlah besar ke Afrika Utara dan menjadi dasar teh mint Maghreb.",
+    "flavor": "Aroma hijau yang dalam dengan sentuhan asap, badan yang kokoh dan pahit yang jelas.",
+    "pairing": "Terbaik ala Maghreb dengan mint dan gula. Jauhkan dari hidangan penutup yang lembut.",
+    "brewTip": "Air terlalu panas membuatnya kasar — jaga 85 °C. Pelet lebih kecil dan padat berarti teh lebih baik.",
+    "keep": "Tersegel di tempat sejuk dan kering.",
+    "keywords": "gunpowder teh hijau tiongkok pelet"
+  },
   "black-purple": {
     "name": "Teh Ungu Kenya",
     "oneLine": "Kultivar baru Kenya yang daunnya sendiri ungu — kaya antosianin, rendah sepat, teh hitam yang menyeduh lembut.",

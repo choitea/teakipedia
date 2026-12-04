@@ -4432,6 +4432,22 @@ window.TEAFaiDataVi = (function () {
     "keep": "Đóng kín, để nơi mát và khô.",
     "keywords": "húng quế ngọt trà húng quế basil sweet basil herbal tea pesto"
   },
+  "green-gunpowder": {
+    "name": "Trà Gunpowder",
+    "oneLine": "Trà xanh Trung Quốc vo thành viên nhỏ — hình giống hạt thuốc súng nên có tên 'Gunpowder', và là trà xanh xuất khẩu làm nền cho trà bạc hà Maghreb.",
+    "oxidation": "Không oxy hóa · sao chảo",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "2–3 lần",
+    "steepBasis": "85 °C trong 2 phút.",
+    "origin": "Làm chủ yếu quanh Bình Thủy, Thiệu Hưng, Chiết Giang, Trung Quốc.",
+    "process": "Lá non sao chảo rồi vo thành viên tròn khi sấy khô.",
+    "story": "Hình viên giống hạt thuốc súng xưa nên tiếng Anh gọi là 'Gunpowder'. Là trà xanh xuất khẩu chủ lực của Trung Quốc, xuất sang Bắc Phi với số lượng lớn và trở thành nền của trà bạc hà Maghreb.",
+    "flavor": "Hương xanh đậm, phảng phất khói, thể trà chắc và vị đắng rõ.",
+    "pairing": "Ngon nhất kiểu Maghreb với bạc hà và đường. Tránh món tráng miệng tinh tế.",
+    "brewTip": "Nước quá nóng sẽ gắt — giữ 85 °C. Viên càng nhỏ và chắc, trà càng ngon.",
+    "keep": "Sealed, in a cool, dry place.",
+    "keywords": "gunpowder tra xanh trung quoc vien"
+  },
   "black-purple": {
     "name": "Trà Tím Kenya",
     "oneLine": "Giống trà mới của Kenya với lá tím tự nhiên — giàu anthocyanin, ít chát, pha mềm mại như trà đen.",
