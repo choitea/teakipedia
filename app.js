@@ -4825,7 +4825,7 @@
     if (!box) return;
     var text = applySummaryText(app);
     applyState.result = { app: app, mode: mode, text: text };
-    var mail = "mailto:" + ((FEATURE.plans && FEATURE.plans.contactEmail) || "rotroka@naver.com");
+    var mail = "mailto:" + ((FEATURE.plans && FEATURE.plans.contactEmail) || "teakipedia@gmail.com");
     mail += "?subject=" + encodeURIComponent("[" + t("apply.title") + "] " + app.shopName);
     mail += "&body=" + encodeURIComponent(text);
     box.hidden = false;
