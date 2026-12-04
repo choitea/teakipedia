@@ -209,7 +209,7 @@ window.TEAFaiGlossary = {
    "cat": "make",
    "script": "浪菁",
    "name": {
-    "ko": "량청",
+    "ko": "랑청",
     "en": "Langqing (leaf shaking)",
     "zh-CN": "浪青",
     "zh-TW": "浪菁",
@@ -928,7 +928,7 @@ window.TEAFaiGlossary = {
     "ru": "Яоцин (встряхивание)"
    },
    "def": {
-    "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·량청과 함께 우롱의 향을 만드는 단계입니다.",
+    "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
     "en": "A core oolong step. Withered leaves are shaken and tossed on a bamboo tray so their edges bruise; oxidation starts at those edges and the floral aroma develops. Together with zuoqing and langqing, it builds oolong's fragrance.",
     "zh-CN": "乌龙茶的核心工艺。把萎凋后的叶子放在竹筛上摇动翻动，使叶缘相互碰撞受伤，氧化便从叶缘开始，花香随之产生。与做青、晾青一起构成乌龙香气的来源。",
     "zh-TW": "烏龍茶的核心工藝。把萎凋後的葉子放在竹篩上搖動翻動，使葉緣相互碰撞受傷，氧化便從葉緣開始，花香隨之產生。與做青、晾青一起構成烏龍香氣的來源。",

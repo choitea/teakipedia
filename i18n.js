@@ -11683,7 +11683,29 @@ window.TEAFaiI18N = (function () {
     "exam.qTermDef": "以下術語係咩意思?",
     "exam.qTempTime": "{name}嘅適宜沖泡溫度同時間係?"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50];
+  /* ── 2026-12-04 V51: 지식 퀴즈 재편성 (제다 핵심·향미 노트) ── */
+  var V51 = {
+    "ko": {"exam.qProcess": "{name}의 제다 핵심은 무엇일까요?", "exam.qFlavor": "{name}의 향미 노트는?"},
+    "en": {"exam.qProcess": "What is the key to how {name} is made?", "exam.qFlavor": "What are the flavor notes of {name}?"},
+    "zh-CN": {"exam.qProcess": "{name}的制茶核心是什么?", "exam.qFlavor": "{name}的风味是怎样的?"},
+    "zh-TW": {"exam.qProcess": "{name}的製茶核心是什麼?", "exam.qFlavor": "{name}的風味是怎樣的?"},
+    "ja": {"exam.qProcess": "{name}の製茶の核心はどれ?", "exam.qFlavor": "{name}の香味ノートはどれ?"},
+    "hi": {"exam.qProcess": "{name} बनाने का मुख्य तरीका क्या है?", "exam.qFlavor": "{name} के स्वाद नोट्स क्या हैं?"},
+    "th": {"exam.qProcess": "หัวใจสำคัญของการทำ{name}คือข้อใด?", "exam.qFlavor": "โน้ตกลิ่นรสของ{name}คือข้อใด?"},
+    "vi": {"exam.qProcess": "Đâu là cốt lõi trong cách chế biến {name}?", "exam.qFlavor": "Hương vị đặc trưng của {name} là gì?"},
+    "ar": {"exam.qProcess": "ما جوهر طريقة صنع {name}؟", "exam.qFlavor": "ما نكهات {name} المميزة؟"},
+    "ind": {"exam.qProcess": "Apa inti cara pembuatan {name}?", "exam.qFlavor": "Apa catatan rasa dari {name}?"},
+    "tur": {"exam.qProcess": "{name} yapımının özü nedir?", "exam.qFlavor": "{name} için tat notları nelerdir?"},
+    "es": {"exam.qProcess": "¿Cuál es la clave de elaboración de {name}?", "exam.qFlavor": "¿Cuáles son las notas de sabor de {name}?"},
+    "fr": {"exam.qProcess": "Quelle est la clé de fabrication de {name} ?", "exam.qFlavor": "Quelles sont les notes de saveur de {name} ?"},
+    "ms": {"exam.qProcess": "Apakah teras pembuatan {name}?", "exam.qFlavor": "Apakah nota rasa {name}?"},
+    "ru": {"exam.qProcess": "В чём суть изготовления {name}?", "exam.qFlavor": "Каковы вкусовые ноты {name}?"}
+  };
+  var YUE24 = {
+    "exam.qProcess": "{name}嘅製茶核心係邊樣?",
+    "exam.qFlavor": "{name}嘅風味係點樣?"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11720,6 +11742,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE21) merged[k] = YUE21[k];
       for (k in YUE22) merged[k] = YUE22[k];
       for (k in YUE23) merged[k] = YUE23[k];
+      for (k in YUE24) merged[k] = YUE24[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

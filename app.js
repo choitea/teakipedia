@@ -2255,18 +2255,29 @@
       return tea;
     }
     var i, tea, made;
-    /* ① 품종 → 원산지 ×2 */
-    for (i = 0; i < 2; i++) {
-      tea = freshTea();
-      if (!tea || !tea.country) break;
-      var cName = countryName(tea);
-      var cPool = examSample(teas.filter(function (x) { return x.country && x.country.code !== tea.country.code; }), 12)
-        .map(function (x) { return countryName(x); })
-        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== cName; })
+    /* ① 품종 → 제다 핵심 ×1 (원산지 문제는 제외 — 2026-12-04 CHOI 재편성) */
+    tea = freshTea();
+    if (tea && tea.process) {
+      var procPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.process; }), 12)
+        .map(function (x) { return x.process; })
+        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== tea.process; })
         .slice(0, 3);
-      if (cPool.length < 3) break;
-      made = examChoices(cName, cPool);
-      qs.push({ stem: t("exam.qCountry", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+      if (procPool.length === 3) {
+        made = examChoices(tea.process, procPool);
+        qs.push({ stem: t("exam.qProcess", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+      }
+    }
+    /* ② 품종 → 향미 노트 ×1 */
+    tea = freshTea();
+    if (tea && tea.flavor) {
+      var flPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.flavor; }), 12)
+        .map(function (x) { return x.flavor; })
+        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== tea.flavor; })
+        .slice(0, 3);
+      if (flPool.length === 3) {
+        made = examChoices(tea.flavor, flPool);
+        qs.push({ stem: t("exam.qFlavor", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+      }
     }
     /* ② 용어사전: 설명 → 용어 ×2 */
     var terms = examSample(glossTerms(), 10);
