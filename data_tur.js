@@ -4416,6 +4416,22 @@ window.TEAFaiDataTur = (function () {
     "keep": "Ağzı kapalı, serin ve kuru saklayın.",
     "keywords": "fesleğen sweet basil bitki çayı pesto"
   },
+  "green-gunpowder": {
+    "name": "Gunpowder",
+    "oneLine": "Küçük peletler halinde yuvarlanmış Çin yeşil çayı — eski barut tanelerine benzediği için 'Gunpowder' adını almış, Mağrip nane çayının tabanı olmuş ihracat yeşil çayı.",
+    "oxidation": "Oksidasyonsuz · tavada kavrulmuş",
+    "ratioNote": "200 ml için 3 g",
+    "rounds": "2–3 kez",
+    "steepBasis": "85 °C'de 2 dakika.",
+    "origin": "Esas olarak Çin, Zhejiang, Shaoxing'un Pingshui çevresinde yapılır.",
+    "process": "Genç yapraklar tavada kavrulur, kururken yuvarlak peletler halinde yuvarlanır.",
+    "story": "Pelet şekli eski barut tanelerine benzediği için İngilizce adı 'Gunpowder' oldu. Çin'in önde gelen ihracat yeşil çayı olarak Kuzey Afrika'ya büyük miktarda gitti ve Mağrip nane çayının tabanı oldu.",
+    "flavor": "Hafif duman dokunuşuyla derin yeşil koku, sağlam gövde ve net acılık.",
+    "pairing": "Nane ve şekerle Mağrip usulü en iyisi. Hassas tatlılardan uzak tutun.",
+    "brewTip": "Çok sıcak su sertleştirir — 85 °C'yi koruyun. Daha küçük, sıkı peletler daha iyi çay demektir.",
+    "keep": "Kapalı, serin ve kuru yerde saklayın.",
+    "keywords": "gunpowder yesil cay cin pelet"
+  },
   "black-purple": {
     "name": "Kenya Mor Çayı",
     "oneLine": "Yaprakları kendiliğinden mor olan Kenya'nın yeni çeşidi — antosiyanin bakımından zengin, az buruk, yumuşak demlenen bir siyah çay.",

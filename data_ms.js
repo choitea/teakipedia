@@ -4416,6 +4416,22 @@ window.TEAFaiDataMs = (function () {
     "steepBasis": "90 °C selama 4 minit.",
     "story": "Inilah selasih yang sama dalam pesto Itali. Apabila dikeringkan, aromanya kekal cukup baik untuk teko."
   },
+  "green-gunpowder": {
+    "name": "Gunpowder",
+    "oneLine": "Teh hijau China yang digulung menjadi pelet kecil — dinamakan kerana menyerupai butiran serbuk letupan, dan teh hijau eksport yang menjadi asas teh pudina Maghreb.",
+    "oxidation": "Tiada pengoksidaan · disangrai kuali",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 kali",
+    "steepBasis": "85 °C selama 2 minit.",
+    "origin": "Dibuat terutamanya di sekitar Pingshui, Shaoxing, Zhejiang, China.",
+    "process": "Daun muda disangrai kuali, kemudian digulung menjadi pelet bulat semasa dikeringkan.",
+    "story": "Bentuk peletnya menyerupai butiran serbuk letupan lama, maka nama Inggerisnya 'Gunpowder'. Teh hijau eksport utama China, dihantar dalam jumlah besar ke Afrika Utara dan menjadi asas teh pudina Maghreb.",
+    "flavor": "Aroma hijau yang dalam dengan sentuhan asap, badan teguh dan pahit yang jelas.",
+    "pairing": "Terbaik ala Maghreb dengan pudina dan gula. Jauhkan daripada pencuci mulut halus.",
+    "brewTip": "Air terlalu panas menjadikannya kasar — kekalkan 85 °C. Pelet lebih kecil dan padat bermakna teh lebih baik.",
+    "keep": "Bertutup rapat di tempat sejuk dan kering.",
+    "keywords": "gunpowder teh hijau china pelet"
+  },
   "black-purple": {
     "name": "Teh Ungu Kenya",
     "oneLine": "Kultivar baharu Kenya dengan daun ungu sendiri — kaya antosianin, rendah kelat, teh hitam yang membancuh lembut.",

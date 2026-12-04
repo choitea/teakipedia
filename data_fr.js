@@ -4416,6 +4416,22 @@ window.TEAFaiDataFr = (function () {
     "steepBasis": "90 °C pendant 4 minutes.",
     "story": "C'est le basilic même du pesto italien. Séché, son parfum survit assez bien pour la théière."
   },
+  "green-gunpowder": {
+    "name": "Gunpowder",
+    "oneLine": "Un thé vert chinois roulé en petites billes — nommé pour sa ressemblance avec les grains de poudre à canon, et le thé vert d'exportation devenu la base du thé à la menthe maghrébin.",
+    "oxidation": "Sans oxydation · torréfié à la poêle",
+    "ratioNote": "3 g pour 200 ml",
+    "rounds": "2–3 fois",
+    "steepBasis": "85 °C pendant 2 minutes.",
+    "origin": "Élaboré principalement autour de Pingshui, Shaoxing, dans le Zhejiang, en Chine.",
+    "process": "Les jeunes feuilles sont torréfiées à la poêle puis roulées en billes rondes en séchant.",
+    "story": "Sa forme de bille rappelait les anciens grains de poudre, d'où le nom anglais « Gunpowder ». Thé vert d'exportation emblématique de la Chine, expédié en volume vers l'Afrique du Nord, où il est devenu la base du thé à la menthe maghrébin.",
+    "flavor": "Parfum vert profond avec une pointe de fumée, corps ferme et amertume nette.",
+    "pairing": "Meilleur à la maghrébine avec menthe et sucre. Éloignez-le des desserts délicats.",
+    "brewTip": "Une eau trop chaude le rend âpre : gardez 85 °C. Des billes plus petites et serrées signifient un meilleur thé.",
+    "keep": "Scellé, au frais et au sec.",
+    "keywords": "gunpowder the vert chine billes"
+  },
   "black-purple": {
     "name": "Thé Pourpre du Kenya",
     "oneLine": "Le nouveau cultivar du Kenya aux feuilles pourpres — riche en anthocyanes, faible en astringence, un thé noir à l'infusion douce.",

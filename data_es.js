@@ -4416,6 +4416,22 @@ window.TEAFaiDataEs = (function () {
     "keep": "Sellado, en lugar fresco y seco.",
     "keywords": "albahaca albahaca dulce pesto basil sweet basil"
   },
+  "green-gunpowder": {
+    "name": "Gunpowder",
+    "oneLine": "Un té verde chino enrollado en pequeñas bolitas: llamado así por su parecido con los granos de pólvora, y el té verde de exportación que se convirtió en la base del té de menta magrebí.",
+    "oxidation": "Sin oxidación · tostado en sartén",
+    "ratioNote": "3 g por 200 ml",
+    "rounds": "2–3 veces",
+    "steepBasis": "85 °C durante 2 minutos.",
+    "origin": "Se elabora principalmente en torno a Pingshui, Shaoxing, en Zhejiang, China.",
+    "process": "Las hojas jóvenes se tuestan en sartén y se enrollan en bolitas redondas al secarse.",
+    "story": "Su forma de bolita recordaba a los antiguos granos de pólvora, de ahí el nombre inglés 'Gunpowder'. Té verde de exportación emblemático de China, enviado en volumen al norte de África, donde se convirtió en la base del té de menta magrebí.",
+    "flavor": "Aroma verde profundo con un toque de humo, cuerpo firme y amargor claro.",
+    "pairing": "Mejor al estilo magrebí con menta y azúcar. Aléjalo de postres delicados.",
+    "brewTip": "El agua demasiado caliente lo vuelve áspero: mantén 85 °C. Bolitas más pequeñas y apretadas, mejor té.",
+    "keep": "Sellado, en lugar fresco y seco.",
+    "keywords": "gunpowder te verde china bolitas"
+  },
   "black-purple": {
     "name": "Té Púrpura de Kenia",
     "oneLine": "El nuevo cultivar de Kenia con hojas púrpuras: rico en antocianinas, bajo en astringencia, un té negro de infusión suave.",
