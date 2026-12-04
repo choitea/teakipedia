@@ -820,8 +820,18 @@
     if (!box) return;
     var show =
       guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all";
-    box.hidden = !show;
-    if (!show) return;
+    if (!show) {
+      /* 필터·검색 중에도 퀴즈 버튼만은 항상 보이게 (2026-12-04 CHOI: 퀴즈가 안 보인다는 지적) */
+      box.hidden = false;
+      box.innerHTML =
+        '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
+        esc(t("begin.quizCta")) +
+        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>';
+      var qSolo = $("#beginQuiz", box);
+      if (qSolo) qSolo.addEventListener("click", openQuiz);
+      return;
+    }
+    box.hidden = false;
     var col =
       COLLECTIONS.filter(function (c) { return c.id === beginnerState.col; })[0] ||
       COLLECTIONS[0];
