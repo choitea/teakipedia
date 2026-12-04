@@ -227,7 +227,7 @@
      줄을 누르면 요약이 펼쳐지고 원문 링크가 나옵니다. */
   var newsPage = 1;
   var newsOpenId = null;
-  var NEWS_PER_PAGE = 5;
+  var NEWS_PER_PAGE = 10;
 
   function newsSectionHtml() {
     var items = (NEWS && NEWS.items) || [];
