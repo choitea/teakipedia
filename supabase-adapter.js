@@ -368,7 +368,29 @@ window.TeaFaiSupabase = (function () {
     return request("POST", cfg().tables.posts, row, null, "return=minimal");
   }
 
-  /* 방문 카운터 — 세션당 1회만 기록합니다 (개인정보 없이 언어만) */
+  /* 방문 카운터 — 세션당 1회만 기록합니다 (언어와 접속 국가 코드만, IP 자체는 저장하지 않음) */
+  function lookupCountry() {
+    var ctrl = "AbortController" in window ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 2500) : null;
+    var done = function () { if (timer) clearTimeout(timer); };
+    return fetch("https://api.country.is/", { signal: ctrl ? ctrl.signal : undefined, cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        done();
+        var c = j && j.country ? String(j.country).toUpperCase() : "";
+        return /^[A-Z]{2}$/.test(c) ? c : null;
+      })
+      .catch(function () {
+        done();
+        return fetch("https://ipapi.co/country/", { cache: "no-store" })
+          .then(function (r) { return r.text(); })
+          .then(function (t) {
+            var c = String(t || "").trim().toUpperCase();
+            return /^[A-Z]{2}$/.test(c) ? c : null;
+          })
+          .catch(function () { return null; });
+      });
+  }
   function recordVisit() {
     if (!isConfigured()) return Promise.resolve({ ok: false, mode: "local" });
     try {
@@ -378,7 +400,14 @@ window.TeaFaiSupabase = (function () {
     var lang = null;
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
-    return request("POST", "visits", { lang: lang }, null, "return=minimal");
+    return lookupCountry().then(function (country) {
+      var row = { lang: lang };
+      if (country) row.country = country;
+      return request("POST", "visits", row, null, "return=minimal").then(function (res) {
+        if (res && res.ok === false && country) return request("POST", "visits", { lang: lang }, null, "return=minimal");
+        return res;
+      });
+    });
   }
 
   /* 방문 통계 — 하단 작은 글씨로 누적·오늘 방문 수를 채웁니다 */
@@ -397,15 +426,34 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     return lang ? String(lang).replace(/"/g, "") : "ko";
   }
+  function countryName(code) {
+    try {
+      return new Intl.DisplayNames([currentLang()], { type: "region" }).of(code) || code;
+    } catch (e) { return code; }
+  }
+  function countrySuffix(list) {
+    if (!list || !list.length) return "";
+    var parts = [];
+    for (var i = 0; i < Math.min(list.length, 8); i++) parts.push(countryName(list[i].country) + " " + Number(list[i].n || 0).toLocaleString());
+    return " (" + parts.join(" · ") + ")";
+  }
   function fillVisitStats() {
     if (!isConfigured()) return Promise.resolve();
-    return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
-      if (!res || !res.ok || !res.data) return;
+    return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
+      if (!res || !res.ok || !res.data) throw new Error("v2");
       var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-      var html = lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString();
+      var html = lab[1] + " " + Number(res.data.today || 0).toLocaleString() + countrySuffix(res.data.today_by_country) + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString() + countrySuffix(res.data.total_by_country);
       var els = document.querySelectorAll(".visit-stats");
       for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
-    }).catch(function () {});
+    }).catch(function () {
+      return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
+        if (!res || !res.ok || !res.data) return;
+        var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
+        var html = lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString();
+        var els = document.querySelectorAll(".visit-stats");
+        for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
+      }).catch(function () {});
+    });
   }
 
   /* 화면에 현재 저장 위치를 알려 줄 문구용 */
