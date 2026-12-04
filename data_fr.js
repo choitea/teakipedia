@@ -5189,7 +5189,7 @@ window.TEAFaiDataFr = (function () {
     "varieties": [
       "Orge · riz brun · sarrasin",
       "Fil de maïs · graine de casse · bardane",
-      "Rooibos · maté · pissenlit",
+      "Rooibos · pissenlit",
       "Camomille · menthe poivrée · lavande",
       "Hibiscus · chrysanthème · citronnelle"
     ],
@@ -5198,6 +5198,23 @@ window.TEAFaiDataFr = (function () {
     "brewTip": "Cinq minutes dans l'eau bouillante ; les racines 10. Les fleurs sous un couvercle pour garder l'arôme. Le rooibos prend bien le lait.",
     "keep": "Les grains rôtis perdent vite leur arôme : gardez-les en petites quantités, au frais, 3–6 mois ; les fleurs et les feuilles scellées 12 mois.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "etc": {
+    "name": "Autres",
+    "oneLine": "Des thés qui n'entrent dans aucun groupe — comme le maté, caféiné, à la frontière des catégories.",
+    "oxidation": "Variable",
+    "ratioNote": "Selon le thé",
+    "rounds": "Variable",
+    "steepBasis": "Suivez le guide de chaque thé.",
+    "process": "Pas une méthode mais une collection — voir la fabrication sur la page de chaque thé.",
+    "varieties": [
+      "Maté"
+    ],
+    "flavor": "Variable selon le thé.",
+    "pairing": "Voir les notes de chaque thé.",
+    "brewTip": "Consultez le guide de chaque thé.",
+    "keep": "Suivez le guide de chaque thé.",
+    "keywords": "autres maté"
   },
   "blend": {
     "name": "Thé mélangé",

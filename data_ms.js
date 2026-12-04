@@ -5189,7 +5189,7 @@ window.TEAFaiDataMs = (function () {
     "varieties": [
       "Barli · beras perang · soba",
       "Janggut jagung · biji cassia · burdock",
-      "Rooibos · mate · dandelion",
+      "Rooibos · dandelion",
       "Chamomile · pudina · lavender",
       "Bunga raya · kekwa · serai"
     ],
@@ -5198,6 +5198,23 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "Lima minit dalam air mendidih; akar 10. Bunga di bawah penutup untuk menahan aroma. Rooibos sesuai dengan susu.",
     "keep": "Bijirin panggang cepat kehilangan aromanya: simpan dalam jumlah kecil, sejuk, selama 3–6 bulan; bunga dan daun ditutup rapat selama 12 bulan.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "etc": {
+    "name": "Lain-lain",
+    "oneLine": "Teh yang tidak padan dengan mana-mana kumpulan — seperti mate yang berkafein, teh di pinggir kategori.",
+    "oxidation": "Berbeza-beza",
+    "ratioNote": "Mengikut teh",
+    "rounds": "Berbeza-beza",
+    "steepBasis": "Ikut panduan setiap teh.",
+    "process": "Bukan satu kaedah tetapi koleksi — lihat cara buat di halaman setiap teh.",
+    "varieties": [
+      "Mate"
+    ],
+    "flavor": "Mengikut teh.",
+    "pairing": "Lihat nota setiap teh.",
+    "brewTip": "Semak panduan setiap teh.",
+    "keep": "Ikut panduan setiap teh.",
+    "keywords": "lain-lain mate"
   },
   "blend": {
     "name": "Teh Campuran",
