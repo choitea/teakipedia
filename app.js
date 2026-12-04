@@ -844,11 +844,15 @@
       COLLECTIONS[0];
     var teas = collectionTeas(col);
     var html =
-      '<div class="begin-head"><h2>' +
+      '<div class="begin-heads"><div class="begin-head"><h2>' +
       esc(t("begin.title")) +
       "</h2><p>" +
       esc(t("begin.sub")) +
-      "</p></div>" +
+      '</p></div><div class="begin-head"><h2>' +
+      esc(t("begin.examTitle")) +
+      "</h2><p>" +
+      esc(t("begin.examSub")) +
+      "</p></div></div>" +
       '<div class="begin-duo">' +
       '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
       esc(t("begin.quizCta")) +

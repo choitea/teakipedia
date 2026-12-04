@@ -6411,6 +6411,17 @@ h3 {
   margin: 0 0 10px;
 }
 
+/* 입문 박스 제목도 버튼과 같은 좌우 2분할 (2026-12-04 CHOI) */
+.begin-heads {
+  display: flex;
+  gap: 9px;
+}
+
+.begin-heads .begin-head {
+  flex: 1;
+  min-width: 0;
+}
+
 .begin-quiz {
   display: flex;
   align-items: center;
