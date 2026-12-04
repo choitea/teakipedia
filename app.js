@@ -2255,41 +2255,7 @@
       return tea;
     }
     var i, tea, made;
-    /* 그룹에서 벗어난 차 찾기 ×1 (사진 문제는 실물과 다르게 보일 수 있어 지식 문제로 대체 — 2026-12-04 CHOI) */
-    (function () {
-      var gids = ["green", "oolong", "black", "dark", "white", "yellow", "everyday"];
-      var g = gids[Math.floor(Math.random() * gids.length)];
-      var inG = examSample(teas.filter(function (x) { return x.group === g; }), 3);
-      var outPool = teas.filter(function (x) { return x.group !== g; });
-      if (inG.length === 3 && outPool.length) {
-        var out = outPool[Math.floor(Math.random() * outPool.length)];
-        used[out.id] = 1;
-        inG.forEach(function (x) { used[x.id] = 1; });
-        var m = examChoices(out.name, inG.map(function (x) { return x.name; }));
-        qs.push({ stem: t("exam.qOutlier", { group: inG[0].groupName }), choices: m.choices, answer: m.answer, explain: out.oneLine });
-      }
-    })();
-    /* 같은 그룹의 차 찾기 ×1 */
-    tea = freshTea();
-    if (tea) {
-      var mates = examSample(teas.filter(function (x) { return x.group === tea.group && x.id !== tea.id; }), 1);
-      var foes = examSample(teas.filter(function (x) { return x.group !== tea.group; }), 3);
-      if (mates.length && foes.length === 3) {
-        made = examChoices(mates[0].name, foes.map(function (x) { return x.name; }));
-        qs.push({ stem: t("exam.qSameGroup", { name: tea.name }), choices: made.choices, answer: made.answer, explain: mates[0].oneLine });
-      }
-    }
-    /* 카페인 없는 차 찾기 ×1 */
-    (function () {
-      var noCaf = teas.filter(function (x) { return x.caffeine && x.caffeine[0] === "none"; });
-      var withCaf = teas.filter(function (x) { return x.caffeine && x.caffeine[0] !== "none"; });
-      if (noCaf.length && withCaf.length >= 3) {
-        var nc = noCaf[Math.floor(Math.random() * noCaf.length)];
-        var m = examChoices(nc.name, examSample(withCaf, 3).map(function (x) { return x.name; }));
-        qs.push({ stem: t("exam.qNoCaffeine"), choices: m.choices, answer: m.answer, explain: nc.oneLine });
-      }
-    })();
-    /* 원산지 ×2 */
+    /* ① 품종 → 원산지 ×2 */
     for (i = 0; i < 2; i++) {
       tea = freshTea();
       if (!tea || !tea.country) break;
@@ -2302,30 +2268,8 @@
       made = examChoices(cName, cPool);
       qs.push({ stem: t("exam.qCountry", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
     }
-    /* 그룹 ×2 */
-    var groupNames = {};
-    (D.groups || []).forEach(function (g) { groupNames[g.id] = g.name; });
-    for (i = 0; i < 2; i++) {
-      tea = freshTea();
-      if (!tea) break;
-      var gName = tea.groupName || groupNames[tea.group];
-      var gPool = Object.keys(groupNames)
-        .filter(function (gid) { return gid !== tea.group && groupNames[gid] !== gName; })
-        .map(function (gid) { return groupNames[gid]; });
-      made = examChoices(gName, examSample(gPool, 3));
-      qs.push({ stem: t("exam.qGroup", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
-    }
-    /* 우림 온도 ×1 */
-    tea = freshTea();
-    if (tea && tea.tempRange) {
-      var allRanges = [];
-      teas.forEach(function (x) { if (x.tempRange && allRanges.indexOf(x.tempRange) < 0) allRanges.push(x.tempRange); });
-      var tPool = examSample(allRanges.filter(function (r) { return r !== tea.tempRange; }), 3);
-      made = examChoices(tea.tempRange, tPool);
-      qs.push({ stem: t("exam.qTemp", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
-    }
-    /* 용어사전: 설명 → 용어 ×2 */
-    var terms = examSample(glossTerms(), 8);
+    /* ② 용어사전: 설명 → 용어 ×2 */
+    var terms = examSample(glossTerms(), 10);
     for (i = 0; i < Math.min(2, terms.length); i++) {
       var term = terms[i];
       var termPool = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3)
@@ -2338,6 +2282,53 @@
         answer: made.answer,
         explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
       });
+    }
+    /* ③ 설명 → 품종 ×2 (맛·향 설명에서 차 이름을 가리고 출제) */
+    for (i = 0; i < 2; i++) {
+      tea = freshTea();
+      if (!tea) break;
+      var desc = "";
+      [tea.flavor, tea.origin, tea.story].forEach(function (tx) {
+        if (!desc && tx && tx.length >= 12) desc = tx;
+      });
+      if (!desc) continue;
+      var hidden = desc.split(tea.name).join("○○○");
+      if (tea.name.indexOf(" ") >= 0) hidden = hidden.split(tea.name.replace(/ /g, "")).join("○○○");
+      if (tea.hz) hidden = hidden.split(tea.hz).join("○○○");
+      if (tea.hs && tea.hs !== tea.hz) hidden = hidden.split(tea.hs).join("○○○");
+      var dPool = examSample(teas.filter(function (x) { return x.group === tea.group && x.id !== tea.id; }), 3);
+      if (dPool.length < 3)
+        dPool = dPool.concat(examSample(teas.filter(function (x) { return x.id !== tea.id && dPool.indexOf(x) < 0; }), 3 - dPool.length));
+      made = examChoices(tea.name, dPool.map(function (x) { return x.name; }));
+      qs.push({ stem: t("exam.qDesc"), body: hidden, choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    }
+    /* ④ 용어사전: 용어 → 설명 ×2 */
+    for (i = 2; i < Math.min(4, terms.length); i++) {
+      var term2 = terms[i];
+      var defPool = examSample(glossTerms().filter(function (x) { return x.id !== term2.id; }), 3)
+        .map(function (x) { return glossField(x.def); });
+      made = examChoices(glossField(term2.def), defPool);
+      qs.push({
+        stem: t("exam.qTermDef"),
+        body: glossName(term2) + (term2.script ? " (" + term2.script + ")" : ""),
+        choices: made.choices,
+        answer: made.answer,
+        explain: glossName(term2) + (term2.script ? " (" + term2.script + ")" : "")
+      });
+    }
+    /* ⑤ 품종 → 우림 온도와 시간 ×2 */
+    for (i = 0; i < 2; i++) {
+      tea = freshTea();
+      if (!tea || !tea.tempRange || !tea.steeps || !tea.steeps.length) break;
+      var pairOf = function (x) { return x.tempRange + " · " + fmtDur(x.steeps[0]); };
+      var myPair = pairOf(tea);
+      var pPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.tempRange && x.steeps && x.steeps.length; }), 12)
+        .map(pairOf)
+        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myPair; })
+        .slice(0, 3);
+      if (pPool.length < 3) break;
+      made = examChoices(myPair, pPool);
+      qs.push({ stem: t("exam.qTempTime", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
     }
     return examShuffle(qs).slice(0, 10);
   }

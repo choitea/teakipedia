@@ -11660,7 +11660,30 @@ window.TEAFaiI18N = (function () {
     "exam.qSameGroup": "以下邊一款同{name}係同一組?",
     "exam.qNoCaffeine": "以下邊一款茶冇咖啡因?"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49];
+  /* ── 2026-12-04 V50: 지식 퀴즈 출제 구성 확정 (원산지2·용어4·설명2·온도시간2) ── */
+  var V50 = {
+    "ko": {"exam.qDesc": "다음 설명에 맞는 차는 무엇일까요?", "exam.qTermDef": "다음 용어의 뜻은 무엇일까요?", "exam.qTempTime": "{name}의 적정 우림 온도와 시간은?"},
+    "en": {"exam.qDesc": "Which tea matches this description?", "exam.qTermDef": "What does this term mean?", "exam.qTempTime": "What are the ideal temperature and steeping time for {name}?"},
+    "zh-CN": {"exam.qDesc": "以下说明讲的是哪款茶?", "exam.qTermDef": "以下术语是什么意思?", "exam.qTempTime": "{name}的适宜冲泡温度和时间是?"},
+    "zh-TW": {"exam.qDesc": "以下說明講的是哪款茶?", "exam.qTermDef": "以下術語是什麼意思?", "exam.qTempTime": "{name}的適宜沖泡溫度和時間是?"},
+    "ja": {"exam.qDesc": "次の説明に合うお茶はどれ?", "exam.qTermDef": "次の用語の意味はどれ?", "exam.qTempTime": "{name}の適温と抽出時間は?"},
+    "hi": {"exam.qDesc": "इस विवरण से मेल खाने वाली चाय कौन सी है?", "exam.qTermDef": "इस शब्द का अर्थ क्या है?", "exam.qTempTime": "{name} के लिए सही तापमान और समय क्या है?"},
+    "th": {"exam.qDesc": "คำอธิบายต่อไปนี้คือชาใด?", "exam.qTermDef": "คำต่อไปนี้หมายความว่าอย่างไร?", "exam.qTempTime": "อุณหภูมิและเวลาชงที่เหมาะสมสำหรับ{name}คือ?"},
+    "vi": {"exam.qDesc": "Mô tả sau đây là về trà nào?", "exam.qTermDef": "Thuật ngữ sau có nghĩa là gì?", "exam.qTempTime": "Nhiệt độ và thời gian pha thích hợp cho {name} là?"},
+    "ar": {"exam.qDesc": "أي شاي يطابق هذا الوصف؟", "exam.qTermDef": "ماذا يعني هذا المصطلح؟", "exam.qTempTime": "ما درجة الحرارة ووقت النقع المناسبان لـ{name}؟"},
+    "ind": {"exam.qDesc": "Teh manakah yang sesuai dengan penjelasan ini?", "exam.qTermDef": "Apa arti istilah berikut?", "exam.qTempTime": "Suhu dan waktu seduh yang tepat untuk {name} adalah?"},
+    "tur": {"exam.qDesc": "Aşağıdaki açıklama hangi çaya aittir?", "exam.qTermDef": "Aşağıdaki terimin anlamı nedir?", "exam.qTempTime": "{name} için uygun demleme sıcaklığı ve süresi nedir?"},
+    "es": {"exam.qDesc": "¿Qué té coincide con esta descripción?", "exam.qTermDef": "¿Qué significa este término?", "exam.qTempTime": "¿Cuál es la temperatura y el tiempo de infusión ideales para {name}?"},
+    "fr": {"exam.qDesc": "Quel thé correspond à cette description ?", "exam.qTermDef": "Que signifie ce terme ?", "exam.qTempTime": "Quelle est la température et le temps d'infusion idéaux pour {name} ?"},
+    "ms": {"exam.qDesc": "Teh manakah yang sepadan dengan penerangan ini?", "exam.qTermDef": "Apakah maksud istilah berikut?", "exam.qTempTime": "Apakah suhu dan masa bancuhan yang sesuai untuk {name}?"},
+    "ru": {"exam.qDesc": "Какой чай соответствует этому описанию?", "exam.qTermDef": "Что означает этот термин?", "exam.qTempTime": "Каковы подходящие температура и время заваривания для {name}?"}
+  };
+  var YUE23 = {
+    "exam.qDesc": "以下說明講緊邊款茶?",
+    "exam.qTermDef": "以下術語係咩意思?",
+    "exam.qTempTime": "{name}嘅適宜沖泡溫度同時間係?"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11696,6 +11719,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE20) merged[k] = YUE20[k];
       for (k in YUE21) merged[k] = YUE21[k];
       for (k in YUE22) merged[k] = YUE22[k];
+      for (k in YUE23) merged[k] = YUE23[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
