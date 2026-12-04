@@ -5205,7 +5205,7 @@ window.TEAFaiDataVi = (function () {
     "varieties": [
       "Lúa mạch · gạo lứt · kiều mạch",
       "Râu ngô · hạt quyết minh · ngưu bàng",
-      "Rooibos · mate · bồ công anh",
+      "Rooibos · bồ công anh",
       "Cúc La Mã · bạc hà cay · oải hương",
       "Dâm bụt · hoa cúc · sả"
     ],
@@ -5214,6 +5214,23 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "Năm phút trong nước sôi; rễ củ 10 phút. Đậy nắp khi ngâm hoa để giữ hương. Rooibos hợp với sữa.",
     "keep": "Ngũ cốc rang mất hương nhanh: giữ lượng nhỏ, nơi mát, trong 3–6 tháng; hoa và lá đóng kín trong 12 tháng.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "etc": {
+    "name": "Khác",
+    "oneLine": "Những loại trà không khớp hẳn vào nhóm nào — như mate có caffeine, những trà ở rìa phân loại.",
+    "oxidation": "Khác nhau",
+    "ratioNote": "Tùy loại trà",
+    "rounds": "Khác nhau",
+    "steepBasis": "Theo hướng dẫn của từng loại trà.",
+    "process": "Không phải một phương pháp mà là một tập hợp — xem cách làm ở trang từng loại.",
+    "varieties": [
+      "Mate"
+    ],
+    "flavor": "Tùy loại trà.",
+    "pairing": "Xem ghi chú của từng loại.",
+    "brewTip": "Xem hướng dẫn của từng loại trà.",
+    "keep": "Theo hướng dẫn của từng loại.",
+    "keywords": "khác mate"
   },
   "blend": {
     "name": "Trà phối trộn",

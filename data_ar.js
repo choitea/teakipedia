@@ -5205,7 +5205,7 @@ window.TEAFaiDataAr = (function () {
     "varieties": [
       "الشعير · الأرز البني · الحنطة السوداء",
       "حرير الذرة · بذور الكاسيا · الأرقطيون",
-      "الرويبوس · المتة · الهندباء",
+      "الرويبوس · الهندباء",
       "البابونج · النعناع الفلفلي · الخزامى",
       "الكركديه · الأقحوان · عشبة الليمون"
     ],
@@ -5214,6 +5214,23 @@ window.TEAFaiDataAr = (function () {
     "brewTip": "خمس دقائق في ماء مغلي؛ والجذور 10. الزهور تحت غطاء للحفاظ على الرائحة. الرويبوس يقبل الحليب جيدًا.",
     "keep": "الحبوب المحمّصة تفقد رائحتها بسرعة: احفظها بكميات صغيرة، باردة، لمدة 3–6 أشهر؛ والزهور والأوراق مغلقة لمدة 12 شهرًا.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "etc": {
+    "name": "أخرى",
+    "oneLine": "أنواع شاي لا تناسب أي مجموعة تمامًا — مثل المتة التي تحتوي على الكافيين، أنواع على حافة التصنيفات.",
+    "oxidation": "يختلف",
+    "ratioNote": "حسب كل شاي",
+    "rounds": "يختلف",
+    "steepBasis": "اتبع دليل كل شاي.",
+    "process": "ليست طريقة واحدة بل مجموعة — انظر طريقة صنع كل شاي في صفحته.",
+    "varieties": [
+      "المتة"
+    ],
+    "flavor": "يختلف حسب الشاي.",
+    "pairing": "انظر ملاحظات كل شاي.",
+    "brewTip": "راجع دليل كل شاي.",
+    "keep": "اتبع دليل كل شاي.",
+    "keywords": "أخرى متة"
   },
   "blend": {
     "name": "شاي مخلوط",
