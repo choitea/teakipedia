@@ -14164,10 +14164,12 @@ window.TEAFaiData = (function () {
     "hanja": "薄",
     "sub": "Maghrebi Mint Tea",
     "alias": [
+      "모로코 민트",
       "모로코 민트티",
-      "마그레브 민트차"
+      "마그레브 민트차",
+      "摩洛哥薄荷茶"
     ],
-    "hz": "薄荷綠茶",
+    "hz": "馬格里布薄荷茶",
     "hs": "薄荷绿茶",
     "rom": "Maghrebi Mint Tea",
     "temp": 85,
@@ -14207,7 +14209,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "모로코 민트",
+      "name": "마그레브",
       "oneLine": "중국 군피우더에 박하와 설탕을 넣고 높이 부어 거품 낸 마그레브의 차 — 박하의 청량함과 진한 단맛이 뜨거워도 상쾌합니다.",
       "oxidation": "약 5% (녹차 베이스)",
       "ratioNote": "200ml에 4g, 박하 한 줌·설탕은 취향껏",
@@ -14220,7 +14222,7 @@ window.TEAFaiData = (function () {
       "pairing": "꿀이나 설탕을 곁들인 단 과자, 쿠스쿠스 요리, 양고기 요리와 어울립니다. 박하의 청량함과 진한 단맛이 기름진 식사 뒤 입안을 시원하게 씻어 주고, 녹차의 풀 향이 민트 아래에서 균형을 잡아 줍니다. 섬세한 생선 요리와는 민트 향이 앞섭니다.",
       "brewTip": "85도에서 짧게. 박하는 마지막에 넣어야 향이 살아 있습니다.",
       "keep": "차잎은 밀봉해 건조하게. 박하는 그때그때 신선한 잎을 씁니다.",
-      "keywords": "모로코 민트티 박하 군피우더 마그레브"
+      "keywords": "모로코 민트 모로코 민트티 박하 군피우더 마그레브"
     },
     "en": {
       "name": "Maghrebi Mint Tea",
@@ -14239,7 +14241,7 @@ window.TEAFaiData = (function () {
       "keywords": "Moroccan mint tea gunpowder Maghreb spearmint"
     },
     "zh-CN": {
-      "name": "摩洛哥薄荷茶",
+      "name": "马格里布薄荷茶",
       "oneLine": "中国珠茶加鲜薄荷与糖、高举冲注出泡沫的马格里布茶——薄荷的清凉压着浓甜，热饮也爽口。",
       "oxidation": "约5%（绿茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖随口味",
@@ -14255,7 +14257,7 @@ window.TEAFaiData = (function () {
       "keywords": "摩洛哥薄荷茶 珠茶 马格里布 薄荷"
     },
     "zh-TW": {
-      "name": "摩洛哥薄荷茶",
+      "name": "馬格里布薄荷茶",
       "oneLine": "中國珠茶加鮮薄荷與糖、高舉沖注出泡沫的馬格里布茶——薄荷的清涼壓著濃甜，熱飲也爽口。",
       "oxidation": "約5%（綠茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖隨口味",

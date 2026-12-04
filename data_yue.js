@@ -5396,7 +5396,7 @@ window.TEAFaiDataYue = (function () {
  },
  "blend-moroccan-mint": {
   "t": {
-   "name": "摩洛哥薄荷茶",
+   "name": "馬格里布薄荷茶",
    "oneLine": "中國珠茶加鮮薄荷同糖、高高舉起沖注出泡沫嘅馬格里布茶——薄荷清涼壓住濃甜，熱飲都爽口。",
    "oxidation": "大約5%（綠茶底）",
    "ratioNote": "200毫升配4克，薄荷一揸、糖隨個人口味",

@@ -910,7 +910,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "Viễn An Lộc Uyển Yu'an Luyuan Hồ Bắc Hubei trà vàng trà chùa temple"
   },
   "blend-moroccan-mint": {
-    "name": "Trà bạc hà Maroc (Maghreb)",
+    "name": "Trà bạc hà Maghreb",
     "oneLine": "Trà bạc hà của Maghreb, trà gunpowder Trung Quốc rót từ trên cao với bạc hà tươi và đường — bạc hà mát trên nền vị ngọt sâu, sảng khoái ngay cả khi nóng.",
     "oxidation": "khoảng 5% (nền trà xanh)",
     "ratioNote": "4 g cho 200 ml; một nắm bạc hà và đường tùy khẩu vị",
