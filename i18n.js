@@ -11555,7 +11555,28 @@ window.TEAFaiI18N = (function () {
     "ms": {"guide.totalTeas": "Teh dalam panduan ini: {n}"},
     "ru": {"guide.totalTeas": "Чаёв в этом справочнике: {n}"}
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45];
+  /* ── 2026-12-04 V46: 비즈니스 문의 표기 ── */
+  var V46 = {
+    "ko": {"footer.biz": "비즈니스 문의"},
+    "en": {"footer.biz": "Business inquiries"},
+    "zh-CN": {"footer.biz": "商务咨询"},
+    "zh-TW": {"footer.biz": "商務諮詢"},
+    "ja": {"footer.biz": "ビジネスに関するお問い合わせ"},
+    "hi": {"footer.biz": "व्यावसायिक पूछताछ"},
+    "th": {"footer.biz": "ติดต่อธุรกิจ"},
+    "vi": {"footer.biz": "Liên hệ kinh doanh"},
+    "ar": {"footer.biz": "للاستفسارات التجارية"},
+    "ind": {"footer.biz": "Pertanyaan bisnis"},
+    "tur": {"footer.biz": "İş ile ilgili sorularınız"},
+    "es": {"footer.biz": "Consultas comerciales"},
+    "fr": {"footer.biz": "Demandes professionnelles"},
+    "ms": {"footer.biz": "Pertanyaan perniagaan"},
+    "ru": {"footer.biz": "По деловым вопросам"}
+  };
+  var YUE19 = {
+    "footer.biz": "商務查詢"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11587,6 +11608,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE16) merged[k] = YUE16[k];
       for (k in YUE17) merged[k] = YUE17[k];
       for (k in YUE18) merged[k] = YUE18[k];
+      for (k in YUE19) merged[k] = YUE19[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
