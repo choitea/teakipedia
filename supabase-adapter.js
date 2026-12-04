@@ -401,10 +401,9 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
     return lookupCountry().then(function (country) {
-      var row = { lang: lang };
-      if (country) row.country = country;
+      var row = { lang: lang, country: country || "XX" };
       return request("POST", "visits", row, null, "return=minimal").then(function (res) {
-        if (res && res.ok === false && country) return request("POST", "visits", { lang: lang }, null, "return=minimal");
+        if (res && res.ok === false) return request("POST", "visits", { lang: lang }, null, "return=minimal");
         return res;
       });
     });
@@ -426,19 +425,28 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     return lang ? String(lang).replace(/"/g, "") : "ko";
   }
+  var UNKNOWN_LABEL = {
+    ko: "미확인", en: "Unknown", "zh-CN": "未知", "zh-TW": "未知",
+    ja: "不明", yue: "未知", hi: "अज्ञात", es: "Desconocido",
+    ar: "غير معروف", fr: "Inconnu", ru: "Неизвестно", ind: "Tidak diketahui",
+    tur: "Bilinmiyor", vi: "Không rõ", th: "ไม่ทราบ", ms: "Tidak diketahui"
+  };
   function countryName(code) {
+    if (code === "XX") return UNKNOWN_LABEL[currentLang()] || UNKNOWN_LABEL.en;
     try {
       return new Intl.DisplayNames([currentLang()], { type: "region" }).of(code) || code;
     } catch (e) { return code; }
   }
   function countrySuffix(list) {
     var rows = (list || []).slice();
-    var kr = 0;
+    var kr = 0, xx = 0;
     for (var i = rows.length - 1; i >= 0; i--) {
       if (rows[i].country === "KR") { kr = Number(rows[i].n || 0); rows.splice(i, 1); }
+      else if (rows[i].country === "XX") { xx = Number(rows[i].n || 0); rows.splice(i, 1); }
     }
     var parts = [countryName("KR") + " " + kr.toLocaleString()];
-    for (var j = 0; j < Math.min(rows.length, 7); j++) parts.push(countryName(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
+    for (var j = 0; j < rows.length; j++) parts.push(countryName(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
+    if (xx > 0) parts.push(countryName("XX") + " " + xx.toLocaleString());
     return " (" + parts.join(" · ") + ")";
   }
   function fillVisitStats() {
