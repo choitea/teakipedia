@@ -391,7 +391,21 @@ window.TeaFaiSupabase = (function () {
           .catch(function () { return null; });
       });
   }
+  /* 검증용 접속(?notrack=1)은 방문 통계에서 제외합니다 — 2026-12-04 CHOI 지시 */
+  function trackOptOut() {
+    try {
+      if (/[?&]notrack(=|&|$)/.test(window.location.search)) {
+        window.localStorage.setItem("teafai.notrack", "1");
+        return true;
+      }
+      return window.localStorage.getItem("teafai.notrack") === "1";
+    } catch (e) {
+      return false;
+    }
+  }
+
   function recordVisit() {
+    if (trackOptOut()) return Promise.resolve({ ok: true, skipped: "notrack" });
     if (!isConfigured()) return Promise.resolve({ ok: false, mode: "local" });
     try {
       if (window.sessionStorage.getItem("teafai.visit.v1")) return Promise.resolve({ ok: true, skipped: true });
