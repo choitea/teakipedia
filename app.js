@@ -2255,17 +2255,40 @@
       return tea;
     }
     var i, tea, made;
-    /* 사진 보고 차 이름 맞히기 ×3 */
-    for (i = 0; i < 3; i++) {
-      tea = freshTea();
-      if (!tea || !tea.photo) break;
-      var sameGroup = teas.filter(function (x) { return x.id !== tea.id && x.group === tea.group; });
-      var others = examSample(sameGroup, 3);
-      if (others.length < 3)
-        others = others.concat(examSample(teas.filter(function (x) { return x.id !== tea.id && others.indexOf(x) < 0; }), 3 - others.length));
-      made = examChoices(tea.name, others.map(function (x) { return x.name; }));
-      qs.push({ stem: t("exam.qPhoto"), photo: photoSrc(tea.photo), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    /* 그룹에서 벗어난 차 찾기 ×1 (사진 문제는 실물과 다르게 보일 수 있어 지식 문제로 대체 — 2026-12-04 CHOI) */
+    (function () {
+      var gids = ["green", "oolong", "black", "dark", "white", "yellow", "everyday"];
+      var g = gids[Math.floor(Math.random() * gids.length)];
+      var inG = examSample(teas.filter(function (x) { return x.group === g; }), 3);
+      var outPool = teas.filter(function (x) { return x.group !== g; });
+      if (inG.length === 3 && outPool.length) {
+        var out = outPool[Math.floor(Math.random() * outPool.length)];
+        used[out.id] = 1;
+        inG.forEach(function (x) { used[x.id] = 1; });
+        var m = examChoices(out.name, inG.map(function (x) { return x.name; }));
+        qs.push({ stem: t("exam.qOutlier", { group: inG[0].groupName }), choices: m.choices, answer: m.answer, explain: out.oneLine });
+      }
+    })();
+    /* 같은 그룹의 차 찾기 ×1 */
+    tea = freshTea();
+    if (tea) {
+      var mates = examSample(teas.filter(function (x) { return x.group === tea.group && x.id !== tea.id; }), 1);
+      var foes = examSample(teas.filter(function (x) { return x.group !== tea.group; }), 3);
+      if (mates.length && foes.length === 3) {
+        made = examChoices(mates[0].name, foes.map(function (x) { return x.name; }));
+        qs.push({ stem: t("exam.qSameGroup", { name: tea.name }), choices: made.choices, answer: made.answer, explain: mates[0].oneLine });
+      }
     }
+    /* 카페인 없는 차 찾기 ×1 */
+    (function () {
+      var noCaf = teas.filter(function (x) { return x.caffeine && x.caffeine[0] === "none"; });
+      var withCaf = teas.filter(function (x) { return x.caffeine && x.caffeine[0] !== "none"; });
+      if (noCaf.length && withCaf.length >= 3) {
+        var nc = noCaf[Math.floor(Math.random() * noCaf.length)];
+        var m = examChoices(nc.name, examSample(withCaf, 3).map(function (x) { return x.name; }));
+        qs.push({ stem: t("exam.qNoCaffeine"), choices: m.choices, answer: m.answer, explain: nc.oneLine });
+      }
+    })();
     /* 원산지 ×2 */
     for (i = 0; i < 2; i++) {
       tea = freshTea();

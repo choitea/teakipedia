@@ -11637,7 +11637,30 @@ window.TEAFaiI18N = (function () {
     "exam.retry": "再做一次",
     "exam.toGuide": "返去茶百科"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48];
+  /* ── 2026-12-04 V49: 지식 퀴즈 문항 추가 (사진 문제 대체) ── */
+  var V49 = {
+    "ko": {"exam.qOutlier": "다음 중 {group}에 속하지 않는 차는?", "exam.qSameGroup": "다음 중 {name}과(와) 같은 그룹의 차는?", "exam.qNoCaffeine": "다음 중 카페인이 없는 차는?"},
+    "en": {"exam.qOutlier": "Which of these does NOT belong to {group}?", "exam.qSameGroup": "Which of these is in the same group as {name}?", "exam.qNoCaffeine": "Which of these teas has no caffeine?"},
+    "zh-CN": {"exam.qOutlier": "以下哪一款不属于{group}?", "exam.qSameGroup": "以下哪一款与{name}属于同一组?", "exam.qNoCaffeine": "以下哪一款不含咖啡因?"},
+    "zh-TW": {"exam.qOutlier": "以下哪一款不屬於{group}?", "exam.qSameGroup": "以下哪一款與{name}屬於同一組?", "exam.qNoCaffeine": "以下哪一款不含咖啡因?"},
+    "ja": {"exam.qOutlier": "次のうち{group}に属さないのはどれ?", "exam.qSameGroup": "次のうち{name}と同じグループのお茶はどれ?", "exam.qNoCaffeine": "次のうちカフェインを含まないお茶はどれ?"},
+    "hi": {"exam.qOutlier": "इनमें से कौन सी {group} में नहीं आती?", "exam.qSameGroup": "इनमें से कौन सी {name} के समूह की है?", "exam.qNoCaffeine": "इनमें से किस चाय में कैफीन नहीं है?"},
+    "th": {"exam.qOutlier": "ข้อใดต่อไปนี้ไม่อยู่ในกลุ่ม{group}?", "exam.qSameGroup": "ข้อใดอยู่ในกลุ่มเดียวกับ{name}?", "exam.qNoCaffeine": "ชาใดต่อไปนี้ไม่มีคาเฟอีน?"},
+    "vi": {"exam.qOutlier": "Trà nào sau đây KHÔNG thuộc nhóm {group}?", "exam.qSameGroup": "Trà nào sau đây cùng nhóm với {name}?", "exam.qNoCaffeine": "Trà nào sau đây không chứa caffeine?"},
+    "ar": {"exam.qOutlier": "أي مما يلي لا ينتمي إلى {group}؟", "exam.qSameGroup": "أي مما يلي في نفس مجموعة {name}؟", "exam.qNoCaffeine": "أي من هذه الأنواع لا يحتوي على الكافيين؟"},
+    "ind": {"exam.qOutlier": "Manakah yang TIDAK termasuk {group}?", "exam.qSameGroup": "Manakah yang sekelompok dengan {name}?", "exam.qNoCaffeine": "Teh manakah yang tidak mengandung kafein?"},
+    "tur": {"exam.qOutlier": "Aşağıdakilerden hangisi {group} grubuna ait DEĞİLDİR?", "exam.qSameGroup": "Aşağıdakilerden hangisi {name} ile aynı gruptadır?", "exam.qNoCaffeine": "Aşağıdaki çaylardan hangisi kafein içermez?"},
+    "es": {"exam.qOutlier": "¿Cuál de estos NO pertenece a {group}?", "exam.qSameGroup": "¿Cuál de estos está en el mismo grupo que {name}?", "exam.qNoCaffeine": "¿Cuál de estos tés no tiene cafeína?"},
+    "fr": {"exam.qOutlier": "Lequel de ces thés n'appartient PAS au groupe {group} ?", "exam.qSameGroup": "Lequel de ces thés est dans le même groupe que {name} ?", "exam.qNoCaffeine": "Lequel de ces thés ne contient pas de caféine ?"},
+    "ms": {"exam.qOutlier": "Yang manakah TIDAK tergolong dalam {group}?", "exam.qSameGroup": "Yang manakah sekumpulan dengan {name}?", "exam.qNoCaffeine": "Teh manakah yang tidak mengandungi kafein?"},
+    "ru": {"exam.qOutlier": "Какой из этих чаёв НЕ относится к группе {group}?", "exam.qSameGroup": "Какой из этих чаёв в одной группе с {name}?", "exam.qNoCaffeine": "В каком из этих чаёв нет кофеина?"}
+  };
+  var YUE22 = {
+    "exam.qOutlier": "以下邊一款唔屬於{group}?",
+    "exam.qSameGroup": "以下邊一款同{name}係同一組?",
+    "exam.qNoCaffeine": "以下邊一款茶冇咖啡因?"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11672,6 +11695,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE19) merged[k] = YUE19[k];
       for (k in YUE20) merged[k] = YUE20[k];
       for (k in YUE21) merged[k] = YUE21[k];
+      for (k in YUE22) merged[k] = YUE22[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
