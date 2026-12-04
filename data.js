@@ -30620,7 +30620,7 @@ window.TEAFaiData = (function () {
     var langName = function (key) {
       return raw && raw[key] && raw[key].name ? raw[key].name : "";
     };
-    var byLang = { "in": "hi", "th": "th", "vn": "vi", "eg": "ar", "sd": "ar", "ma": "ar", "tr": "tur", "ar": "es", "pe": "es", "fr": "fr", "my": "ms", "mx": "es", "idn": "ms" };
+    var byLang = { "in": "hi", "th": "th", "vn": "vi", "eg": "ar", "sd": "ar", "ma": "ar", "tr": "tur", "ar": "es", "pe": "es", "fr": "fr", "my": "ms", "mx": "es", "idn": "ms", "cl": "es" };
     if (byLang[code]) {
       var ln = langName(byLang[code]);
       if (ln) return ln;
@@ -30629,7 +30629,7 @@ window.TEAFaiData = (function () {
       var kt = raw ? textFor(raw, "ko") : null;
       if (kt && kt.name) return kt.name;
     }
-    if (code === "uk" || code === "ie" || code === "ke" || code === "rw" || code === "za") return tea.sub || tea.rom || "";
+    if (code === "uk" || code === "ie" || code === "ke" || code === "rw" || code === "za" || code === "us" || code === "au") return tea.sub || tea.rom || "";
     var NATIVE_NAMES = {
       "black-nuwaraeliya": "නුවර එළිය",
       "black-udapussellawa": "උඩ පුස්සැල්ලාව",
