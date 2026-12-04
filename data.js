@@ -21446,6 +21446,7 @@ window.TEAFaiData = (function () {
     "hanja": "珠",
     "sub": "Gunpowder Green Tea",
     "alias": [
+      "군피우더",
       "주차",
       "珠茶",
       "군피우더 녹차",
@@ -21490,8 +21491,8 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "군피우더",
-      "oneLine": "잎을 작은 알갱이로 둥글게 만 중국 녹차 — 모양이 화약 알갱이를 닮아 '군피우더'라 불리며, 마그레브 민트차의 베이스가 되는 수출형 녹차입니다.",
+      "name": "화약차",
+      "oneLine": "잎을 작은 알갱이로 둥글게 만 중국 녹차 — 모양이 화약 알갱이를 닮아 화약차라 불리며, 마그레브 민트차의 베이스가 되는 수출형 녹차입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
