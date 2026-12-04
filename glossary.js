@@ -170,7 +170,7 @@ window.TEAFaiGlossary = {
    "cat": "make",
    "script": "做青",
    "name": {
-    "ko": "착청",
+    "ko": "주청",
     "en": "Zuoqing (bruising)",
     "zh-CN": "做青",
     "zh-TW": "做青",
@@ -209,7 +209,7 @@ window.TEAFaiGlossary = {
    "cat": "make",
    "script": "浪菁",
    "name": {
-    "ko": "랑청",
+    "ko": "량청",
     "en": "Langqing (leaf shaking)",
     "zh-CN": "浪青",
     "zh-TW": "浪菁",
@@ -226,7 +226,7 @@ window.TEAFaiGlossary = {
     "ru": "Ланцин (потряхивание листа)"
    },
    "def": {
-    "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일. 착청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
+    "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일. 주청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
     "en": "Shaking the leaves in Taiwanese oolong making to encourage oxidation. Part of zuoqing; the leaf edges begin to turn reddish.",
     "zh-CN": "台湾乌龙茶制作中摇动叶子以促进氧化的做法。属于做青的一部分，叶缘开始泛红。",
     "zh-TW": "台灣烏龍茶製程中搖動茶葉以促進氧化的工序，屬於做青的一部分；此時葉緣開始泛紅。",
@@ -928,7 +928,7 @@ window.TEAFaiGlossary = {
     "ru": "Яоцин (встряхивание)"
    },
    "def": {
-    "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 착청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
+    "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·량청과 함께 우롱의 향을 만드는 단계입니다.",
     "en": "A core oolong step. Withered leaves are shaken and tossed on a bamboo tray so their edges bruise; oxidation starts at those edges and the floral aroma develops. Together with zuoqing and langqing, it builds oolong's fragrance.",
     "zh-CN": "乌龙茶的核心工艺。把萎凋后的叶子放在竹筛上摇动翻动，使叶缘相互碰撞受伤，氧化便从叶缘开始，花香随之产生。与做青、晾青一起构成乌龙香气的来源。",
     "zh-TW": "烏龍茶的核心工藝。把萎凋後的葉子放在竹篩上搖動翻動，使葉緣相互碰撞受傷，氧化便從葉緣開始，花香隨之產生。與做青、晾青一起構成烏龍香氣的來源。",
