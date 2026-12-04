@@ -2283,16 +2283,30 @@
         qs.push({ stem: t("exam.qFlavor", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
       }
     }
-    /* ② 용어사전: 설명 → 용어 ×2 */
+    /* ② 용어사전: 설명 → 용어 ×2 (설명 안에 용어명이 들어 있으면 정답이 드러나므로 후보 용어명·한자는 가립니다) */
+    function examRedact(text, names) {
+      var out = text;
+      names.forEach(function (nm) {
+        if (nm) out = out.split(nm).join("○○");
+      });
+      return out;
+    }
+    function termNames(ts) {
+      var arr = [];
+      ts.forEach(function (x) {
+        arr.push(glossName(x));
+        if (x.script) arr.push(x.script);
+      });
+      return arr;
+    }
     var terms = examSample(glossTerms(), 10);
     for (i = 0; i < Math.min(2, terms.length); i++) {
       var term = terms[i];
-      var termPool = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3)
-        .map(function (x) { return glossName(x); });
-      made = examChoices(glossName(term), termPool);
+      var others = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3);
+      made = examChoices(glossName(term), others.map(function (x) { return glossName(x); }));
       qs.push({
         stem: t("exam.qTerm"),
-        body: glossField(term.def),
+        body: examRedact(glossField(term.def), termNames([term].concat(others))),
         choices: made.choices,
         answer: made.answer,
         explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
@@ -2307,22 +2321,28 @@
         if (!desc && tx && tx.length >= 12) desc = tx;
       });
       if (!desc) continue;
-      var hidden = desc.split(tea.name).join("○○○");
-      if (tea.name.indexOf(" ") >= 0) hidden = hidden.split(tea.name.replace(/ /g, "")).join("○○○");
-      if (tea.hz) hidden = hidden.split(tea.hz).join("○○○");
-      if (tea.hs && tea.hs !== tea.hz) hidden = hidden.split(tea.hs).join("○○○");
       var dPool = examSample(teas.filter(function (x) { return x.group === tea.group && x.id !== tea.id; }), 3);
       if (dPool.length < 3)
         dPool = dPool.concat(examSample(teas.filter(function (x) { return x.id !== tea.id && dPool.indexOf(x) < 0; }), 3 - dPool.length));
+      var hidden = desc;
+      [tea].concat(dPool).forEach(function (x) {
+        hidden = hidden.split(x.name).join("○○○");
+        if (x.name.indexOf(" ") >= 0) hidden = hidden.split(x.name.replace(/ /g, "")).join("○○○");
+        if (x.hz) hidden = hidden.split(x.hz).join("○○○");
+        if (x.hs && x.hs !== x.hz) hidden = hidden.split(x.hs).join("○○○");
+      });
       made = examChoices(tea.name, dPool.map(function (x) { return x.name; }));
       qs.push({ stem: t("exam.qDesc"), body: hidden, choices: made.choices, answer: made.answer, explain: tea.oneLine });
     }
-    /* ④ 용어사전: 용어 → 설명 ×2 */
+    /* ④ 용어사전: 용어 → 설명 ×2 (선택지 설명에 용어명이 들어 있으면 정답이 드러나므로 전부 가립니다) */
     for (i = 2; i < Math.min(4, terms.length); i++) {
       var term2 = terms[i];
-      var defPool = examSample(glossTerms().filter(function (x) { return x.id !== term2.id; }), 3)
-        .map(function (x) { return glossField(x.def); });
-      made = examChoices(glossField(term2.def), defPool);
+      var others2 = examSample(glossTerms().filter(function (x) { return x.id !== term2.id; }), 3);
+      var hideNames = termNames([term2].concat(others2));
+      made = examChoices(
+        examRedact(glossField(term2.def), hideNames),
+        others2.map(function (x) { return examRedact(glossField(x.def), hideNames); })
+      );
       qs.push({
         stem: t("exam.qTermDef"),
         body: glossName(term2) + (term2.script ? " (" + term2.script + ")" : ""),
