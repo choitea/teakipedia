@@ -102,7 +102,7 @@
   /* ---------------- 화면 전환 ---------------- */
   /* 차 백과가 1번 탭이자 기본 첫 화면입니다. */
   var currentView = "guide";
-  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "notes", "quiz"];
+  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "notes", "quiz", "exam"];
 
   /* 계열 버튼·백과 목록 순서 — 녹차·우롱차·홍차·흑차(보이차)·백차·황차 다음에
      블렌딩차·대용차·전통차·허브차·과일차가 옵니다. */
@@ -183,7 +183,7 @@
     });
     $$(".tab").forEach(function (tab) {
       /* 취향 테스트는 노트에서 열리므로 노트 탭을 켜 둡니다 */
-      var on = tab.getAttribute("data-view") === (view === "quiz" ? "notes" : view);
+      var on = tab.getAttribute("data-view") === (view === "quiz" ? "notes" : view === "exam" ? "guide" : view);
       tab.classList.toggle("active", on);
       if (on) tab.setAttribute("aria-current", "page");
       else tab.removeAttribute("aria-current");
@@ -824,11 +824,18 @@
       /* 필터·검색 중에도 퀴즈 버튼만은 항상 보이게 (2026-12-04 CHOI: 퀴즈가 안 보인다는 지적) */
       box.hidden = false;
       box.innerHTML =
+        '<div class="begin-duo">' +
         '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
         esc(t("begin.quizCta")) +
-        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>';
+        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+        '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
+        esc(t("begin.examCta")) +
+        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+        "</div>";
       var qSolo = $("#beginQuiz", box);
       if (qSolo) qSolo.addEventListener("click", openQuiz);
+      var qeSolo = $("#beginExam", box);
+      if (qeSolo) qeSolo.addEventListener("click", openExam);
       return;
     }
     box.hidden = false;
@@ -842,10 +849,16 @@
       "</h2><p>" +
       esc(t("begin.sub")) +
       "</p></div>" +
+      '<div class="begin-duo">' +
       '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
       esc(t("begin.quizCta")) +
       "</b></span>" +
       '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+      '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
+      esc(t("begin.examCta")) +
+      "</b></span>" +
+      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+      "</div>" +
       '<div class="chip-row wrap begin-chips">';
     COLLECTIONS.forEach(function (c) {
       html +=
@@ -862,6 +875,8 @@
     box.innerHTML = html;
     var q = $("#beginQuiz", box);
     if (q) q.addEventListener("click", openQuiz);
+    var qe = $("#beginExam", box);
+    if (qe) qe.addEventListener("click", openExam);
     $$("[data-col]", box).forEach(function (btn) {
       btn.addEventListener("click", function () {
         beginnerState.col = btn.getAttribute("data-col");
@@ -2205,6 +2220,199 @@
     renderQuiz();
   }
 
+  /* ───────── 차 지식 퀴즈 (문제집) — 차 백과·용어사전 데이터로 매번 새로 출제, 모두 이용 가능 ───────── */
+  var examState = { list: [], idx: 0, score: 0, picked: -1 };
+
+  function examShuffle(a) {
+    var arr = a.slice();
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = arr[i];
+      arr[i] = arr[j];
+      arr[j] = tmp;
+    }
+    return arr;
+  }
+
+  function examSample(a, n) {
+    return examShuffle(a).slice(0, n);
+  }
+
+  function examChoices(correct, distractors) {
+    var opts = examShuffle([correct].concat(distractors));
+    return { choices: opts, answer: opts.indexOf(correct) };
+  }
+
+  function buildExam() {
+    var teas = D.teas.slice();
+    var qs = [];
+    var used = {};
+    function freshTea() {
+      var pool = teas.filter(function (x) { return !used[x.id]; });
+      if (!pool.length) return null;
+      var tea = pool[Math.floor(Math.random() * pool.length)];
+      used[tea.id] = 1;
+      return tea;
+    }
+    var i, tea, made;
+    /* 사진 보고 차 이름 맞히기 ×3 */
+    for (i = 0; i < 3; i++) {
+      tea = freshTea();
+      if (!tea || !tea.photo) break;
+      var sameGroup = teas.filter(function (x) { return x.id !== tea.id && x.group === tea.group; });
+      var others = examSample(sameGroup, 3);
+      if (others.length < 3)
+        others = others.concat(examSample(teas.filter(function (x) { return x.id !== tea.id && others.indexOf(x) < 0; }), 3 - others.length));
+      made = examChoices(tea.name, others.map(function (x) { return x.name; }));
+      qs.push({ stem: t("exam.qPhoto"), photo: photoSrc(tea.photo), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    }
+    /* 원산지 ×2 */
+    for (i = 0; i < 2; i++) {
+      tea = freshTea();
+      if (!tea || !tea.country) break;
+      var cName = countryName(tea);
+      var cPool = examSample(teas.filter(function (x) { return x.country && x.country.code !== tea.country.code; }), 12)
+        .map(function (x) { return countryName(x); })
+        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== cName; })
+        .slice(0, 3);
+      if (cPool.length < 3) break;
+      made = examChoices(cName, cPool);
+      qs.push({ stem: t("exam.qCountry", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    }
+    /* 그룹 ×2 */
+    var groupNames = {};
+    (D.groups || []).forEach(function (g) { groupNames[g.id] = g.name; });
+    for (i = 0; i < 2; i++) {
+      tea = freshTea();
+      if (!tea) break;
+      var gName = tea.groupName || groupNames[tea.group];
+      var gPool = Object.keys(groupNames)
+        .filter(function (gid) { return gid !== tea.group && groupNames[gid] !== gName; })
+        .map(function (gid) { return groupNames[gid]; });
+      made = examChoices(gName, examSample(gPool, 3));
+      qs.push({ stem: t("exam.qGroup", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    }
+    /* 우림 온도 ×1 */
+    tea = freshTea();
+    if (tea && tea.tempRange) {
+      var allRanges = [];
+      teas.forEach(function (x) { if (x.tempRange && allRanges.indexOf(x.tempRange) < 0) allRanges.push(x.tempRange); });
+      var tPool = examSample(allRanges.filter(function (r) { return r !== tea.tempRange; }), 3);
+      made = examChoices(tea.tempRange, tPool);
+      qs.push({ stem: t("exam.qTemp", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    }
+    /* 용어사전: 설명 → 용어 ×2 */
+    var terms = examSample(glossTerms(), 8);
+    for (i = 0; i < Math.min(2, terms.length); i++) {
+      var term = terms[i];
+      var termPool = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3)
+        .map(function (x) { return glossName(x); });
+      made = examChoices(glossName(term), termPool);
+      qs.push({
+        stem: t("exam.qTerm"),
+        body: glossField(term.def),
+        choices: made.choices,
+        answer: made.answer,
+        explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
+      });
+    }
+    return examShuffle(qs).slice(0, 10);
+  }
+
+  function openExam() {
+    go("exam");
+    startExam();
+  }
+
+  function startExam() {
+    examState = { list: buildExam(), idx: 0, score: 0, picked: -1 };
+    renderExamQ();
+  }
+
+  function renderExamQ() {
+    var body = $("#examBody");
+    if (!body) return;
+    var total = examState.list.length;
+    var bar = $("#examBar");
+    if (bar) bar.style.width = Math.round(((examState.idx + 1) / total) * 100) + "%";
+    var cnt = $("#examCount");
+    if (cnt) cnt.textContent = examState.idx + 1 + " / " + total;
+    var q = examState.list[examState.idx];
+    if (!q) return;
+    var html = '<div class="exam-card">';
+    html += '<h3 class="exam-stem">' + esc(q.stem) + "</h3>";
+    if (q.photo) html += '<img class="exam-photo" src="' + esc(q.photo) + '" alt="" />';
+    if (q.body) html += '<p class="exam-qbody">' + esc(q.body) + "</p>";
+    html += '<div class="exam-opts">';
+    q.choices.forEach(function (c, ix) {
+      html += '<button type="button" class="exam-opt" data-ix="' + ix + '">' + esc(c) + "</button>";
+    });
+    html += "</div>";
+    html += '<div class="exam-after" hidden></div>';
+    html += "</div>";
+    body.innerHTML = html;
+    $$(".exam-opt", body).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        pickExam(Number(btn.getAttribute("data-ix")));
+      });
+    });
+  }
+
+  function pickExam(ix) {
+    if (examState.picked >= 0) return;
+    examState.picked = ix;
+    var q = examState.list[examState.idx];
+    var ok = ix === q.answer;
+    if (ok) examState.score += 1;
+    var body = $("#examBody");
+    $$(".exam-opt", body).forEach(function (btn) {
+      var bix = Number(btn.getAttribute("data-ix"));
+      btn.disabled = true;
+      if (bix === q.answer) btn.classList.add("ok");
+      else if (bix === ix) btn.classList.add("no");
+    });
+    var after = $(".exam-after", body);
+    if (after) {
+      after.hidden = false;
+      var last = examState.idx + 1 >= examState.list.length;
+      after.innerHTML =
+        '<p class="exam-verdict">' + esc(ok ? t("exam.correct") : t("exam.wrong")) + "</p>" +
+        (q.explain ? '<p class="exam-explain">' + esc(q.explain) + "</p>" : "") +
+        '<button type="button" class="btn btn-dark exam-next">' + esc(last ? t("exam.showResult") : t("exam.next")) + "</button>";
+      var nb = $(".exam-next", after);
+      if (nb)
+        nb.addEventListener("click", function () {
+          if (last) renderExamResult();
+          else {
+            examState.idx += 1;
+            examState.picked = -1;
+            renderExamQ();
+          }
+        });
+    }
+  }
+
+  function renderExamResult() {
+    var body = $("#examBody");
+    if (!body) return;
+    var total = examState.list.length;
+    var score = examState.score;
+    var msg = score >= total ? t("exam.msgPerfect") : score >= 7 ? t("exam.msgGreat") : score >= 4 ? t("exam.msgGood") : t("exam.msgStart");
+    body.innerHTML =
+      '<div class="exam-card exam-result"><h3>' + esc(t("exam.resultTitle")) + "</h3>" +
+      '<p class="exam-score">' + esc(t("exam.scoreLine", { score: score, total: total })) + "</p>" +
+      '<p class="exam-msg">' + esc(msg) + "</p>" +
+      '<div class="exam-result-btns"><button type="button" class="btn btn-dark" id="examRetry">' + esc(t("exam.retry")) + "</button>" +
+      '<button type="button" class="btn" id="examToGuide">' + esc(t("exam.toGuide")) + "</button></div></div>";
+    var r = $("#examRetry", body);
+    if (r) r.addEventListener("click", startExam);
+    var g = $("#examToGuide", body);
+    if (g)
+      g.addEventListener("click", function () {
+        go("guide");
+      });
+  }
+
   function quizAnswered(i) {
     return quizState.answers[i] != null;
   }
@@ -2562,6 +2770,11 @@
   function bindQuiz() {
     var back = $("#quizBack");
     if (back) back.addEventListener("click", quizBack);
+    var eback = $("#examBack");
+    if (eback)
+      eback.addEventListener("click", function () {
+        go("guide");
+      });
   }
 
   /* ============================================================

@@ -6434,6 +6434,146 @@ h3 {
   font-weight: 600;
 }
 
+/* 입문 박스: 취향 테스트(좌) · 지식 퀴즈(우) 좌우 2분할 */
+.begin-duo {
+  display: flex;
+  gap: 9px;
+  margin: 0 0 12px;
+}
+
+.begin-duo .begin-quiz {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.begin-duo .qs-text b {
+  font-size: 13.5px;
+}
+
+/* ───────── 차 지식 퀴즈 ───────── */
+.exam-card {
+  max-width: 560px;
+  margin: 6px auto 0;
+}
+
+.exam-stem {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 4px 0 12px;
+}
+
+.exam-photo {
+  display: block;
+  width: min(300px, 78vw);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 2px auto 8px;
+}
+
+.exam-qbody {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 13px 15px;
+  margin: 0 0 6px;
+}
+
+.exam-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.exam-opt {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 15px;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s, transform 0.14s;
+}
+
+.exam-opt:active {
+  transform: scale(0.986);
+}
+
+.exam-opt.ok {
+  border-color: #3f7a4f;
+  background: rgba(63, 122, 79, 0.16);
+  font-weight: 700;
+}
+
+.exam-opt.no {
+  border-color: #b0483e;
+  background: rgba(176, 72, 62, 0.13);
+}
+
+.exam-opt:disabled {
+  cursor: default;
+  opacity: 0.92;
+}
+
+.exam-after {
+  margin-top: 14px;
+}
+
+.exam-verdict {
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.exam-explain {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0 0 12px;
+}
+
+.exam-next {
+  width: 100%;
+}
+
+.exam-result {
+  text-align: center;
+  padding-top: 18px;
+}
+
+.exam-score {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 8px 0 6px;
+}
+
+.exam-msg {
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+.exam-result-btns {
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+}
+
 .begin-chips {
   margin-bottom: 10px;
 }

@@ -704,6 +704,20 @@
         <div id="quizBody"></div>
       </section>
 
+      <!-- ───────── 차 지식 퀴즈 (다우 회원부터) ───────── -->
+      <section class="view" id="view-exam" aria-label="차 지식 퀴즈" data-i18n-aria="exam.title">
+        <div class="quiz-top">
+          <button class="quiz-back" type="button" id="examBack" aria-label="차 백과로 돌아가기" data-i18n-aria="exam.toGuide">
+            <svg width="17" height="17"><use href="#ic-arrow" /></svg>
+          </button>
+          <div class="quiz-progress" role="group" aria-label="진행 상황" data-i18n-aria="quiz.a11yProgress">
+            <div class="qp-bar"><span id="examBar"></span></div>
+            <span class="qp-count" id="examCount" aria-live="polite">1 / 10</span>
+          </div>
+        </div>
+        <div id="examBody"></div>
+      </section>
+
       <div class="app-footer global-footer">
         <a href="privacy.html" data-i18n="privacy.link">개인정보처리방침</a>
         <div class="visit-stats" hidden></div>
