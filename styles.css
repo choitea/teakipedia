@@ -5511,24 +5511,31 @@ h3 {
 
 /* 버튼에는 지금 눌러 바뀔 모양의 아이콘을 보여 줍니다 */
 .view-toggle .ic-grid,
-.view-toggle .ic-list {
+.view-toggle .ic-grid3 {
   display: none;
 }
 
-.mode-list .view-toggle .ic-grid {
+.mode-grid3 .view-toggle .ic-grid {
   display: block;
 }
 
-.mode-grid .view-toggle .ic-list {
+.mode-grid2 .view-toggle .ic-grid3 {
   display: block;
 }
 
 /* ---------- 폰: 2열 그리드 ---------- */
 @media (max-width: 899px) {
-  .mode-grid #teaList {
+  .mode-grid3 #teaList {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
+    align-items: start;
+  }
+
+  .mode-grid2 #teaList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
     align-items: start;
   }
 
@@ -5663,10 +5670,17 @@ h3 {
   }
 
   /* 스토어: 상품도 세 칸으로 */
-  .mode-grid .store-list {
+  .mode-grid3 .store-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
+    align-items: start;
+  }
+
+  .mode-grid2 .store-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
     align-items: start;
   }
 
@@ -5713,8 +5727,8 @@ h3 {
 /* 520~899px(폴드 펼친 화면·태블릿)에서는 폭에 맞춰 칸을 늘립니다.
    세 칸으로 두면 카드 하나가 너무 커져 화면이 비어 보입니다. */
 @media (min-width: 520px) and (max-width: 899px) {
-  .mode-grid #teaList,
-  .mode-grid .store-list {
+  .mode-grid3 #teaList,
+  .mode-grid3 .store-list {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }
 }
@@ -5862,10 +5876,17 @@ h3 {
 
 @media (max-width: 899px) {
 /* 3열 그리드 — 잎차 카드와 같은 결(사진 위, 이름 가운데) */
-#bagPanel.mode-grid #bagList {
+#bagPanel.mode-grid3 #bagList {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
+  align-items: start;
+}
+
+#bagPanel.mode-grid2 #bagList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
   align-items: start;
 }
 
@@ -6989,3 +7010,22 @@ h3 {
 /* 파트너 업로드 열기 버튼 (v213) */
 .biz-open-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
 .biz-open-row .btn { flex: 1 1 150px; }
+
+/* ---------- 보기 방식: PC에서도 2열/3열 선택을 그대로 반영 ---------- */
+@media (min-width: 900px) {
+  .mode-grid2 #teaList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mode-grid3 #teaList {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mode-grid2 .store-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mode-grid3 .store-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

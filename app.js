@@ -1388,17 +1388,18 @@
   /* ---------- 보기 방식: 1열 리스트 ↔ 2열 그리드 ---------- */
   var VIEW_KEY = "teafai.viewmode.v1";
   var viewPref = storeGet(VIEW_KEY, null);
-  if (viewPref !== "grid" && viewPref !== "list") viewPref = null;
+  if (viewPref === "grid") viewPref = "grid3";
+  if (viewPref !== "grid2" && viewPref !== "grid3") viewPref = null;
 
   function narrowScreen() {
     if (window.matchMedia) return window.matchMedia("(max-width: 899px)").matches;
     return (window.innerWidth || 390) < 900;
   }
 
-  /* 저장한 값이 없으면 지금까지의 기본 모양을 그대로 씁니다 (폰=리스트, PC=그리드) */
+  /* 보기 방식은 2열 그리드와 3열 그리드 두 가지입니다 (1열 리스트는 2026-12-04 삭제) */
   function viewMode() {
     if (viewPref) return viewPref;
-    return narrowScreen() ? "list" : "grid";
+    return "grid3";
   }
 
   function applyViewMode() {
@@ -1406,13 +1407,15 @@
     ["view-guide", "view-store", "bagPanel"].forEach(function (id) {
       var sec = document.getElementById(id);
       if (!sec) return;
-      sec.classList.toggle("mode-grid", mode === "grid");
-      sec.classList.toggle("mode-list", mode === "list");
+      sec.classList.add("mode-grid");
+      sec.classList.remove("mode-list");
+      sec.classList.toggle("mode-grid2", mode === "grid2");
+      sec.classList.toggle("mode-grid3", mode === "grid3");
     });
     ["#viewToggle", "#storeViewToggle", "#bagViewToggle"].forEach(function (sel) {
       var btn = $(sel);
       if (!btn) return;
-      var label = mode === "grid" ? t("view.toList") : t("view.toGrid");
+      var label = mode === "grid2" ? t("view.toGrid3") : t("view.toGrid2");
       btn.setAttribute("aria-label", label);
       btn.setAttribute("title", label);
     });
@@ -1438,7 +1441,7 @@
       var btn = $(sel);
       if (!btn) return;
       btn.addEventListener("click", function () {
-        viewPref = viewMode() === "grid" ? "list" : "grid";
+        viewPref = viewMode() === "grid2" ? "grid3" : "grid2";
         storeSet(VIEW_KEY, viewPref);
         applyViewMode();
       });

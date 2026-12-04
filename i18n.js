@@ -11576,7 +11576,29 @@ window.TEAFaiI18N = (function () {
   var YUE19 = {
     "footer.biz": "商務查詢"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46];
+  /* ── 2026-12-04 V47: 보기 방식 2열/3열 그리드 ── */
+  var V47 = {
+    "ko": {"view.toGrid2": "2열 그리드로 보기", "view.toGrid3": "3열 그리드로 보기"},
+    "en": {"view.toGrid2": "Switch to 2-column grid", "view.toGrid3": "Switch to 3-column grid"},
+    "zh-CN": {"view.toGrid2": "切换为两列网格", "view.toGrid3": "切换为三列网格"},
+    "zh-TW": {"view.toGrid2": "切換為兩欄網格", "view.toGrid3": "切換為三欄網格"},
+    "ja": {"view.toGrid2": "2列グリッドで見る", "view.toGrid3": "3列グリッドで見る"},
+    "hi": {"view.toGrid2": "2-स्तंभ ग्रिड पर जाएँ", "view.toGrid3": "3-स्तंभ ग्रिड पर जाएँ"},
+    "th": {"view.toGrid2": "สลับไปกริด 2 คอลัมน์", "view.toGrid3": "สลับไปกริด 3 คอลัมน์"},
+    "vi": {"view.toGrid2": "Chuyển sang lưới 2 cột", "view.toGrid3": "Chuyển sang lưới 3 cột"},
+    "ar": {"view.toGrid2": "التبديل إلى شبكة من عمودين", "view.toGrid3": "التبديل إلى شبكة من 3 أعمدة"},
+    "ind": {"view.toGrid2": "Beralih ke grid 2 kolom", "view.toGrid3": "Beralih ke grid 3 kolom"},
+    "tur": {"view.toGrid2": "2 sütunlu görünüme geç", "view.toGrid3": "3 sütunlu görünüme geç"},
+    "es": {"view.toGrid2": "Cambiar a cuadrícula de 2 columnas", "view.toGrid3": "Cambiar a cuadrícula de 3 columnas"},
+    "fr": {"view.toGrid2": "Passer en grille de 2 colonnes", "view.toGrid3": "Passer en grille de 3 colonnes"},
+    "ms": {"view.toGrid2": "Tukar ke grid 2 lajur", "view.toGrid3": "Tukar ke grid 3 lajur"},
+    "ru": {"view.toGrid2": "Переключить на сетку в 2 столбца", "view.toGrid3": "Переключить на сетку в 3 столбца"}
+  };
+  var YUE20 = {
+    "view.toGrid2": "轉兩欄格仔睇",
+    "view.toGrid3": "轉三欄格仔睇"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -11609,6 +11631,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE17) merged[k] = YUE17[k];
       for (k in YUE18) merged[k] = YUE18[k];
       for (k in YUE19) merged[k] = YUE19[k];
+      for (k in YUE20) merged[k] = YUE20[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
