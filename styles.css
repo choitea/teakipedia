@@ -1473,6 +1473,21 @@ a {
   color: var(--muted);
 }
 
+/* 전역 푸터(개인정보·방문 수·비즈니스 문의)는 어느 화면에서도 잘 보이게 크게 */
+.app-footer.global-footer {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.global-footer .visit-stats {
+  font-size: 13.5px;
+  opacity: 0.85;
+}
+
+.global-footer .biz-contact {
+  font-size: 14px;
+}
+
 /* ---------- 개인정보처리방침 링크 ---------- */
 .legal-link {
   margin: 20px 0 4px;
