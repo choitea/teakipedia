@@ -5189,7 +5189,7 @@ window.TEAFaiDataEs = (function () {
     "varieties": [
       "Cebada · arroz integral · trigo sarraceno",
       "Seda de maíz · semilla de casia · bardana",
-      "Rooibos · mate · diente de león",
+      "Rooibos · diente de león",
       "Manzanilla · menta piperita · lavanda",
       "Hibisco · crisantemo · hierba limón"
     ],
@@ -5198,6 +5198,23 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "Cinco minutos en agua hirviendo; las raíces, 10. Las flores, bajo una tapa para retener el aroma. El rooibos acepta bien la leche.",
     "keep": "El grano tostado pierde su aroma rápido: guárdalo en cantidades pequeñas, en frío, durante 3–6 meses; las flores y hojas, selladas durante 12 meses.",
     "keywords": "té cotidiano cebada arroz integral trigo sarraceno seda de maíz casia bardana rooibos mate diente de león sin cafeína té de hierbas manzanilla menta piperita lavanda hierba limón crisantemo hibisco"
+  },
+  "etc": {
+    "name": "Otros",
+    "oneLine": "Tés que no encajan del todo en ningún grupo — como el mate, con cafeína, en el borde de las categorías.",
+    "oxidation": "Varía",
+    "ratioNote": "Según el té",
+    "rounds": "Varía",
+    "steepBasis": "Sigue la guía de cada té.",
+    "process": "No es un método sino una colección — consulta la elaboración en la página de cada té.",
+    "varieties": [
+      "Mate"
+    ],
+    "flavor": "Varía según el té.",
+    "pairing": "Consulta las notas de cada té.",
+    "brewTip": "Consulta la guía de cada té.",
+    "keep": "Sigue la guía de cada té.",
+    "keywords": "otros mate"
   },
   "blend": {
     "name": "Té mezclado",

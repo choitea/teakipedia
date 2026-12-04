@@ -5189,7 +5189,7 @@ window.TEAFaiDataTur = (function () {
     "varieties": [
       "Arpa · esmer pirinç · karabuğday",
       "Mısır püskülü · sinameki tohumu · dulavratotu",
-      "Rooibos · mate · karahindiba",
+      "Rooibos · karahindiba",
       "Papatya · nane · lavanta",
       "Hibiskus · krizantem · limon otu"
     ],
@@ -5198,6 +5198,23 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "Kaynar suda beş dakika; kökler 10. Aromayı tutmak için çiçeklerin üzerini kapatın. Rooibos sütü iyi kabul eder.",
     "keep": "Kavrulmuş tahıl aromasını çabuk kaybeder: küçük miktarlarda, serin yerde 3–6 ay saklayın; çiçekler ve yapraklar kapalı olarak 12 ay.",
     "keywords": "everyday tea barley brown rice buckwheat corn silk cassia burdock rooibos mate dandelion caffeine free herbal tea chamomile peppermint lavender lemongrass chrysanthemum hibiscus"
+  },
+  "etc": {
+    "name": "Diğer",
+    "oneLine": "Hiçbir gruba tam uymayan çaylar — kafeinli mate gibi, kategorilerin kenarındaki çaylar.",
+    "oxidation": "Değişir",
+    "ratioNote": "Çaya göre",
+    "rounds": "Değişir",
+    "steepBasis": "Her çayın kendi kılavuzunu izleyin.",
+    "process": "Tek bir yöntem değil, bir koleksiyon — yapımı her çayın sayfasında.",
+    "varieties": [
+      "Mate"
+    ],
+    "flavor": "Çaya göre değişir.",
+    "pairing": "Her çayın notlarına bakın.",
+    "brewTip": "Her çayın kılavuzuna bakın.",
+    "keep": "Her çayın kılavuzunu izleyin.",
+    "keywords": "diğer mate"
   },
   "blend": {
     "name": "Harman Çayı",
