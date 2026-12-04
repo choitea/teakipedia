@@ -432,9 +432,13 @@ window.TeaFaiSupabase = (function () {
     } catch (e) { return code; }
   }
   function countrySuffix(list) {
-    if (!list || !list.length) return "";
-    var parts = [];
-    for (var i = 0; i < Math.min(list.length, 8); i++) parts.push(countryName(list[i].country) + " " + Number(list[i].n || 0).toLocaleString());
+    var rows = (list || []).slice();
+    var kr = 0;
+    for (var i = rows.length - 1; i >= 0; i--) {
+      if (rows[i].country === "KR") { kr = Number(rows[i].n || 0); rows.splice(i, 1); }
+    }
+    var parts = [countryName("KR") + " " + kr.toLocaleString()];
+    for (var j = 0; j < Math.min(rows.length, 7); j++) parts.push(countryName(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
     return " (" + parts.join(" · ") + ")";
   }
   function fillVisitStats() {
