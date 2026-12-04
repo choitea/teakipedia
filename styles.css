@@ -4156,6 +4156,10 @@ body.modal-open {
 .ad-slot[hidden] {
   display: none;
 }
+#teaList .ad-slot {
+  grid-column: 1 / -1;
+  margin: 2px -8px 16px;
+}
 .ad-banner {
   position: relative;
   display: block;

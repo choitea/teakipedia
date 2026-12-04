@@ -1251,7 +1251,7 @@
     stopTick();
     releaseWakeLock();
     renderTimerText();
-    playChime();
+    playChime(true);
     if (navigator.vibrate) {
       try {
         navigator.vibrate([90, 70, 90]);
@@ -1287,7 +1287,7 @@
     } catch (e) {}
   }
 
-  function playChime() {
+  function playChime(long) {
     if (timer.muted) return;
     try {
       var AC = window.AudioContext || window.webkitAudioContext;
@@ -1311,10 +1311,18 @@
         osc.stop(start + dur + 0.05);
       }
 
-      bell(261.63, now, 0.05, 4.2);
-      bell(523.25, now + 0.02, 0.07, 3.4);
-      bell(659.25, now + 0.22, 0.05, 3.2);
-      bell(783.99, now + 0.42, 0.035, 2.8);
+      function motif(base) {
+        bell(261.63, base, 0.05, 4.2);
+        bell(523.25, base + 0.02, 0.07, 3.4);
+        bell(659.25, base + 0.22, 0.05, 3.2);
+        bell(783.99, base + 0.42, 0.035, 2.8);
+      }
+
+      motif(now);
+      if (long) {
+        motif(now + 4.8);
+        motif(now + 9.6);
+      }
     } catch (e) {}
   }
 
