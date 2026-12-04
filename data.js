@@ -6229,64 +6229,6 @@ window.TEAFaiData = (function () {
       ]
     },
     {
-      id: "herb-buckwheat",
-      group: "everyday",
-      h: "蕎",
-      hz: "蕎麥茶",
-      hs: "荞麦茶",
-      rom: "Memil-cha",
-      sub: "Buckwheat Tea",
-      ox: 0,
-      ko: [
-        "메밀차",
-        "메밀알을 볶아 우린 한국·일본의 곡물차 — 볶은 곡물의 고소함에 메밀 특유의 옅은 쓴맛과 오래 남는 단맛이 겹칩니다.",
-        "무산화 · 카페인 없음",
-        "200ml에 3g",
-        "2회",
-        "95도에서 5분.",
-        "한국·일본. 메밀알을 볶아 우립니다.",
-        "볶은 곡물의 고소함과 메밀 특유의 옅은 쓴맛.",
-        "식후, 밤, 메밀 부침개.",
-        "볶은 메밀은 뜨거운 물에 5분이면 충분합니다.", "볶은 메밀의 고소하고 담백한 맛이 메밀전병·만두·김밥 같은 식사류와 잘 어울립니다. 맛이 순해 어떤 음식 곁에서도 부담이 없고, 식후 입안을 깔끔하게 합니다. 크림이 진한 디저트와는 담백함이 밀려 어울리기 어렵습니다."
-      ],
-      en: [
-        "Buckwheat Tea",
-        "A grain tea of roasted buckwheat groats from Korea and Japan — toasted nuttiness, buckwheat's faint bitterness and a long sweetness.",
-        "None · caffeine-free",
-        "3 g to 200 ml",
-        "2 infusions",
-        "95 °C for 5 minutes.",
-        "Korea and Japan; the groats are roasted before steeping.",
-        "Roasted grain with buckwheat's faint bitterness.",
-        "After meals, at night, with buckwheat pancakes.",
-        "Roasted buckwheat is done in five minutes.", "The roasted buckwheat's nutty, plain taste pairs well with meal foods like buckwheat crepes, dumplings, and gimbap. Gentle enough for almost any dish, it leaves the palate clean after eating. Rich cream desserts overpower its plainness."
-      ],
-      "zh-CN": [
-        "荞麦茶",
-        "炒荞麦粒冲泡的韩日谷物茶——炒谷香、荞麦的淡淡苦味与久留的甜味交叠。",
-        "不发酵 · 无咖啡因",
-        "200毫升配3克",
-        "2泡",
-        "95度泡5分钟。",
-        "韩国与日本，荞麦粒炒过再泡。",
-        "焙谷的香与荞麦特有的淡苦。",
-        "饭后、夜里、配荞麦煎饼。",
-        "炒过的荞麦5分钟就够。", "烤荞麦坚果般朴素的味道与荞麦卷饼、饺子、紫菜包饭等餐食很搭配。温和到几乎能配任何菜，吃完后口腔清爽。浓郁的奶油甜点会压过它的朴素。"
-      ],
-      "zh-TW": [
-        "蕎麥茶",
-        "炒蕎麥粒沖泡的韓日穀物茶——炒穀香、蕎麥的淡淡苦味與久留的甜味交疊。",
-        "不發酵 · 無咖啡因",
-        "200毫升配3公克",
-        "2泡",
-        "95度泡5分鐘。",
-        "韓國與日本，蕎麥粒炒過再泡。",
-        "焙穀的香與蕎麥特有的淡苦。",
-        "飯後、夜裡、配蕎麥煎餅。",
-        "炒過的蕎麥5分鐘就夠。", "烤蕎麥的堅果香與樸實滋味，與蕎麥煎餅、水餃、海苔飯捲等正餐食物很搭。溫和到幾乎什麼菜都能配，餐後口腔清爽。濃郁的奶油甜點會壓過它的樸實。"
-      ]
-    },
-    {
       id: "herb-barley",
       group: "everyday",
       h: "麥",
@@ -6342,64 +6284,6 @@ window.TEAFaiData = (function () {
         "焙穀香，餘味乾淨。",
         "所有餐食、辛辣料理。",
         "煮好放涼，一整天慢慢喝。", "焦香清爽的滋味，與拌飯、泡菜湯、五花肉等韓式料理幾乎全面相配。配豐盛食物一起喝，能讓味蕾清爽。與香氣細緻的花香甜點同席時，焦香可能喧賓奪主，建議分開享用。"
-      ]
-    },
-    {
-      id: "herb-brownrice",
-      group: "everyday",
-      h: "米",
-      hz: "玄米茶",
-      hs: "玄米茶",
-      rom: "Hyeonmi-cha",
-      sub: "Brown Rice Tea",
-      ox: 0,
-      ko: [
-        "현미차",
-        "겉겨를 남긴 현미를 볶아 끓인, 밥을 차로 바꾼 한 잔 — 누룽지 향과 옅은 단맛이 오래 끓일수록 깊어집니다.",
-        "무산화 · 카페인 없음",
-        "1L에 볶은 현미 20g",
-        "1회",
-        "끓는 물에 10분.",
-        "한국·일본. 겉겨를 남긴 현미를 볶습니다.",
-        "누룽지 향, 옅은 단맛.",
-        "식사, 식후.",
-        "오래 끓일수록 진해집니다.", "오래 끓일수록 깊어지는 구수함이 된장찌개·나물 반찬·김밥 같은 소박한 한식과 잘 어울립니다. 고소한 뒷맛이 식사의 든든함을 이어 줍니다. 가벼운 샐러드나 회처럼 담백한 음식과는 차가 무겁게 느껴질 수 있습니다."
-      ],
-      en: [
-        "Brown Rice Tea",
-        "Brown rice with its bran, roasted and boiled — rice turned into tea, with scorched-rice aroma and a sweetness that deepens as it simmers.",
-        "None · caffeine-free",
-        "20 g roasted rice to 1 L",
-        "One brew",
-        "Simmer 10 minutes.",
-        "Korea and Japan; brown rice with the bran left on is roasted.",
-        "Scorched-rice aroma with a light sweetness.",
-        "With meals, after meals.",
-        "The longer it simmers, the deeper it gets.", "Its toastiness, deeper the longer it simmers, pairs well with simple Korean food like soybean paste stew, seasoned greens, and gimbap. The savory finish carries the meal's heartiness. With light food like salads or raw fish, the tea can feel heavy."
-      ],
-      "zh-CN": [
-        "玄米茶",
-        "保留米糠的糙米炒后煮成，把饭变成茶——锅巴香与淡淡甜味，越煮越浓。",
-        "不发酵 · 无咖啡因",
-        "1升水配炒玄米20克",
-        "1次",
-        "煮10分钟。",
-        "韩国与日本，用带麸皮的糙米炒制。",
-        "锅巴香与淡甜。",
-        "配餐、饭后。",
-        "煮得越久越浓。", "久煮之下更深的烘焙香与大酱汤、拌野菜、紫菜包饭等简单的韩餐很搭配。醇和的收尾承载着餐食的扎实感。配沙拉、生鱼等清淡食物时，茶会显得厚重。"
-      ],
-      "zh-TW": [
-        "玄米茶",
-        "保留米糠的糙米炒後煮成，把飯變成茶——鍋巴香與淡淡甜味，越煮越濃。",
-        "不發酵 · 無咖啡因",
-        "1升水配炒玄米20公克",
-        "1次",
-        "煮10分鐘。",
-        "韓國與日本，用帶麩皮的糙米炒製。",
-        "鍋巴香與淡甜。",
-        "配餐、飯後。",
-        "煮得越久越濃。", "久煮後更深沉的焦香，與大醬湯、涼拌野菜、海苔飯捲等簡單的韓式料理很搭。醇香的收尾能承接一餐的扎實感。配沙拉、生魚片等清淡食物時，茶會顯得沉重。"
       ]
     },
     {
@@ -7102,135 +6986,72 @@ window.TEAFaiData = (function () {
     {
       id: "herb-chrysanthemum",
       group: "everyday",
-      alias: ["국화차"],
+      alias: ["국화", "菊花", "국화꽃차"],
       h: "菊",
       hz: "菊花茶",
       hs: "菊花茶",
-      rom: "Chrysanthemum",
+      rom: "Guk Faa Caa",
       sub: "Chrysanthemum Tea",
+      t: 90,
+      tr: "85~95℃",
+      l: "3g",
+      w: "200ml",
+      s: [240, 180],
       ox: 0,
       ko: [
-        "국화",
-        "항저우·황산과 한국의 노란 국화를 말린 가을 꽃차 — 청량한 약재 향과 옅은 단맛이 향긋하게 번집니다.",
+        "국화차",
+        "홍콩의 찻집과 양차 가게에서 사랑받는 꽃차 — 말린 항국 꽃을 우리고, 빙당으로 은은하게 단맛을 더해 마십니다.",
         "무산화 · 카페인 없음",
-        "200ml에 2g(꽃 3~4송이)",
+        "200ml에 3g(꽃 6~8송이)",
         "2회",
-        "95도에서 3분.",
-        "중국 항저우·황산, 한국. 노란 국화를 말립니다.",
-        "청량한 약재 향과 옅은 단맛.",
-        "호두, 대추, 기름진 식사 뒤.",
-        "꽃이 뜨면 뚜껑을 덮어 향을 잡습니다.", "은은한 꽃향과 옅은 단맛이 약과·한과 같은 전통 다과와 잘 어울리고, 찹쌀떡과도 결이 맞습니다. 가을철 구운 밤과 함께해도 좋습니다. 향신료가 강한 음식과는 섬세한 꽃향이 묻혀 피하는 게 좋습니다."
+        "90도에서 4분.",
+        "홍콩에서 널리 마십니다. 저장성 항저우 일대의 항국(杭菊)과 그 꽃봉오리인 태국(胎菊)을 말려 씁니다.",
+        "맑고 청량한 꽃향과 옅은 단맛.",
+        "딤섬, 달콤한 디저트와 함께.",
+        "빙당(얼음설탕)을 조금 넣어 단맛을 맞추면 홍콩식입니다. 오래 끓이면 향이 날아가니 우리는 정도로만 두세요.",
+        "기름진 딤섬의 느끼함을 맑은 꽃향이 씻어 줘, 음차 자리에서는 보이차와 섞은 '국보(菊普)'로도 즐깁니다. 달콤한 에그타르트나 망고 디저트와도 결이 맞습니다. 향신료가 강한 음식과는 섬세한 꽃향이 묻히니 피하세요.",
       ],
       en: [
         "Chrysanthemum Tea",
-        "An autumn flower tea of yellow chrysanthemums from Hangzhou, Huangshan and Korea — a cool herbal note with a light sweetness.",
+        "The flower tea of Hong Kong's tea houses and herbal-tea shops — dried Hangzhou chrysanthemums steeped and gently sweetened with rock sugar.",
         "None · caffeine-free",
-        "2 g (3–4 flowers) to 200 ml",
+        "3 g (6–8 flowers) to 200 ml",
         "2 infusions",
-        "95 °C for 3 minutes.",
-        "Hangzhou and Huangshan in China, and Korea; yellow chrysanthemums dried.",
-        "A cool medicinal note with a light sweetness.",
-        "Walnuts, dates, after rich meals.",
-        "When the flowers float, lid the cup to keep the aroma.", "Its gentle floral aroma and light sweetness pair well with traditional tea sweets like yakgwa and hangwa, and match glutinous rice cakes too. It is also lovely with roasted chestnuts in autumn. Avoid strongly spiced food, which buries the delicate floral scent."
+        "90 °C for 4 minutes.",
+        "Widely drunk in Hong Kong. Dried Hang ju (杭菊) from the Hangzhou area of Zhejiang, and tai ju (胎菊), its unopened buds, are used.",
+        "A clear, cooling floral scent with a light sweetness.",
+        "With dim sum and sweet desserts.",
+        "A little rock sugar makes it Hong Kong style. Do not boil it long — the scent escapes; steeping is enough.",
+        "Its clean floral scent washes away the richness of dim sum, and at yum cha it is also blended with pu-erh as 'guk pou' (菊普). It matches sweet egg tarts and mango desserts too. Avoid strongly spiced food, which buries the delicate scent.",
       ],
       "zh-CN": [
         "菊花茶",
-        "杭州、黄山与韩国黄菊晒干的秋日花茶——清凉药香与淡淡甜味，香气弥漫。",
+        "香港茶楼与凉茶铺钟爱的花茶——杭菊干花冲泡，以冰糖淡淡调甜饮用。",
         "不发酵 · 无咖啡因",
-        "200毫升配2克（3~4朵）",
+        "200毫升配3克（6~8朵）",
         "2泡",
-        "95度泡3分钟。",
-        "中国杭州、黄山与韩国，用黄菊花干燥。",
-        "清凉的药香与淡甜。",
-        "核桃、红枣、油腻餐后。",
-        "花浮起来时盖上盖子留住香气。", "温和的花香与淡淡甘甜与药果、韩果等传统茶点很搭配，也配糯米糕。秋天与烤栗子同享也很美妙。避免香料味强烈的食物，会掩埋细腻的花香。"
+        "90度泡4分钟。",
+        "在香港广受欢迎。用浙江杭州一带的杭菊，及其花蕾胎菊，晒干使用。",
+        "清澈清凉的花香与淡淡甜味。",
+        "配点心与甜品。",
+        "加少许冰糖调甜就是香港式。不要久煮，香气会散，冲泡即可。",
+        "清澈的花香能洗去点心的油腻，饮茶时也常与普洱混泡成'菊普'。与蛋挞、芒果甜品也很搭。避免香料味强的食物，会掩盖细腻花香。",
       ],
       "zh-TW": [
         "菊花茶",
-        "杭州、黃山與韓國黃菊晒乾的秋日花茶——清涼藥香與淡淡甜味，香氣瀰漫。",
+        "香港茶樓與涼茶舖鍾愛的花茶——杭菊乾花沖泡，以冰糖淡淡調甜飲用。",
         "不發酵 · 無咖啡因",
-        "200毫升配2公克（3~4朵）",
+        "200毫升配3公克（6~8朵）",
         "2泡",
-        "95度泡3分鐘。",
-        "中國杭州、黃山與韓國，用黃菊花乾燥。",
-        "清涼的藥香與淡甜。",
-        "核桃、紅棗、油膩餐後。",
-        "花浮起來時蓋上蓋子留住香氣。", "溫和的花香與淡淡甜味，與藥菓、韓菓等傳統茶點很搭，配糯米年糕也合。秋天配烤栗子也很美妙。避免香料味重的食物，會掩蓋細緻的花香。"
-      ]
+        "90度泡4分鐘。",
+        "在香港廣受歡迎。用浙江杭州一帶的杭菊，及其花蕾胎菊，曬乾使用。",
+        "清澈清涼的花香與淡淡甜味。",
+        "配點心與甜品。",
+        "加少許冰糖調甜就是香港式。不要久煮，香氣會散，沖泡即可。",
+        "清澈的花香能洗去點心的油膩，飲茶時也常與普洱混泡成'菊普'。與蛋塔、芒果甜品也很搭。避免香料味強的食物，會掩蓋細緻花香。",
+      ],
     },
     /* ── 과일차 (블렌드 포함) ── */
-    {
-      id: "fruit-mogwa",
-      group: "everyday",
-      h: "木",
-      hz: "木瓜茶",
-      hs: "木瓜茶",
-      rom: "Mogwa-cha",
-      sub: "Quince Tea",
-      t: 85,
-      tr: "80~90℃",
-      l: "청 2큰술",
-      w: "200ml",
-      s: [300, 300],
-      m: 1,
-      ox: 0,
-      ko: [
-        "모과차",
-        "'나무에 열린 향기'라 불린 모과를 씨째 꿀에 절인 차 — 은은한 꽃향과 단맛 끝에 옅은 떫음이 남습니다.",
-        "무산화 · 카페인 없음",
-        "청 2큰술에 200ml",
-        "1회",
-        "80~90도 물에 청을 풀어 마십니다. 끓이면 향이 날아갑니다.",
-        "한국. 모과는 중국 원산으로 한반도에 들어와 정원수로 심었고, 열매는 향이 강해 방에 두거나 옷장에 넣었습니다.",
-        "모과를 얇게 썰어 씨째 설탕·꿀이나 조청에 절여 숙성 → 뜨거운 물에 풀어 마심. 껍질을 살리면 향이 오래갑니다.",
-        "‘나무에 열린 향기’라 불렀습니다. 차로 마시기 전부터 방향(芳香)의 열매로 쓰였습니다.",
-        "은은한 꽃향과 단맛, 끝의 옅은 떫음.",
-        "은은한 꽃향과 단맛, 끝의 옅은 떫음이 약과·호두과자와 잘 어울리고, 구운 밤 같은 겨울 디저트와도 결이 맞습니다. 떫은 뒷맛이 한과의 단맛을 잡아 줘 물리지 않습니다. 신맛이 강한 과일과는 향이 겹칠 수 있습니다.",
-        "청 2큰술을 80~90도 물 200ml에 풀고, 과육을 함께 넣어야 향이 좋습니다."
-      ],
-      en: [
-        "Quince Tea",
-        "Quince, once called 'fragrance borne on a tree', preserved seeds and all in honey — soft floral sweetness ending in faint astringency.",
-        "None · caffeine-free",
-        "2 spoons of cheong to 200 ml",
-        "One brew",
-        "Stir the cheong into 80–90 °C water; boiling drives the aroma off.",
-        "Korea. Quince came from China and was planted in Korean gardens; the fruit's strong perfume went into rooms and wardrobes.",
-        "Thinly sliced quince, seeds and all, preserved in sugar, honey or jocheong → stirred into hot water. Keeping the peel keeps the aroma.",
-        "It was called “fragrance borne on a tree” and used to scent rooms long before anyone drank it.",
-        "A soft floral perfume and sweetness, with a faint astringency at the end.",
-        "Its soft floral perfume, sweetness, and faint astringent end pair well with yakgwa and walnut cakes, and match winter desserts like roasted chestnuts. The astringent finish reins in the sweets' sugar so they never cloy. Strongly sour fruit can crowd its aroma.",
-        "Two spoons of cheong in 200 ml of 80–90 °C water, fruit included."
-      ],
-      "zh-CN": [
-        "木瓜茶",
-        "被称作“树上香气”的木瓜连籽蜜渍成茶——淡淡花香甜味，尾端微涩。",
-        "不发酵 · 无咖啡因",
-        "蜜渍2勺配200毫升",
-        "1次",
-        "用80~90度水冲开蜜渍；煮沸会让香气跑掉。",
-        "韩国。木瓜原产中国，传入韩半岛后多种在庭院，果实香气浓，常放在房里或衣柜中。",
-        "木瓜切薄片（连籽）用糖、蜜或麦芽糖腌渍熟成 → 兑热水饮用。保留果皮香气更久。",
-        "古人称它“长在树上的香”；在作为茶之前，早已用来熏香房间。",
-        "柔和的花香与甜味，尾端有淡淡涩感。",
-        "柔和的花香、甘甜与尾段淡淡的涩感与药果、核桃糕很搭配，也配烤栗子等冬日甜点。涩感的收尾收住甜点的糖分，不会腻人。酸味强烈的水果可能挤压它的香气。",
-        "蜜渍2勺兑80~90度水200毫升，连果肉一起放。"
-      ],
-      "zh-TW": [
-        "木瓜茶",
-        "被稱作「樹上香氣」的木瓜連籽蜜漬成茶——淡淡花香甜味，尾端微澀。",
-        "不發酵 · 無咖啡因",
-        "蜜漬2勺配200毫升",
-        "1次",
-        "用80~90度水沖開蜜漬；煮沸會讓香氣跑掉。",
-        "韓國。木瓜原產中國，傳入韓半島後多種在庭院，果實香氣濃，常放在房裡或衣櫃中。",
-        "木瓜切薄片（連籽）用糖、蜜或麥芽糖醃漬熟成 → 兌熱水飲用。保留果皮香氣更久。",
-        "古人稱它「長在樹上的香」；在作為茶之前，早已用來薰香房間。",
-        "柔和的花香與甜味，尾端有淡淡澀感。",
-        "柔和的花香、甜味與微微澀感的收尾，與藥菓和核桃糕很搭，也適合烤栗子等冬季甜點。澀感的收尾能收住甜點的糖分，不易膩口。酸味強的水果可能擠壓它的香氣。",
-        "蜜漬2勺兌80~90度水200毫升，連果肉一起放。"
-      ]
-    },
     {
       id: "green-thainguyen",
       group: "green",
@@ -8293,9 +8114,7 @@ window.TEAFaiData = (function () {
     "herb-ginger": "t-morning t-night a-herb b-medium k-crisp k-grain s-hot w-quick p-meal c-none m-cozy m-energy",
     "herb-ssanghwa": "t-night a-roast a-herb b-full k-sweet k-grain s-hot w-quick c-none m-cozy m-calm",
     "herb-dunggulle": "t-night a-roast b-medium k-sweet k-grain s-hot w-quick c-none m-calm m-cozy",
-    "herb-buckwheat": "t-afternoon t-night a-roast b-light k-sweet k-grain s-hot w-quick p-meal c-none m-calm",
     "herb-barley": "t-afternoon a-roast b-light k-sweet k-grain s-hot s-iced w-quick p-meal c-none m-refresh",
-    "herb-brownrice": "t-afternoon a-roast b-light k-sweet k-grain s-hot w-quick p-meal c-none m-cozy",
     "herb-persimmon": "t-afternoon a-herb b-light k-crisp k-grain s-hot s-iced w-quick c-none",
     "herb-mulberry": "t-afternoon a-herb a-roast b-light k-crisp k-grain s-hot w-quick c-none",
     "herb-lotus": "t-afternoon a-herb b-light k-crisp k-grain s-hot s-iced w-quick c-none m-refresh",
@@ -8312,7 +8131,6 @@ window.TEAFaiData = (function () {
     "herb-chrysanthemum": "t-afternoon a-floral a-herb b-light k-sweet s-hot s-iced w-quick c-none m-calm m-refresh",
     /* 과일차 */
     "fruit-yuja": "t-afternoon a-fruit a-herb b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "fruit-mogwa": "t-afternoon t-night a-fruit a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-cozy",
     "fruit-omija": "t-afternoon a-fruit a-herb b-light k-crisp s-iced w-quick p-solo c-none m-refresh",
     "fruit-daechu": "t-night a-roast a-fruit b-medium k-sweet s-hot w-quick p-dessert c-none m-cozy m-calm",
   };
@@ -8390,7 +8208,6 @@ window.TEAFaiData = (function () {
     "dark-tianjian": ["high", 35, 60],
     "dark-tibetan": ["high", 35, 60],
     "fruit-daechu": ["none", 0, 0],
-    "fruit-mogwa": ["none", 0, 0],
     "fruit-omija": ["none", 0, 0],
     "fruit-yuja": ["none", 0, 0],
     "green-anji-baipian": ["low", 15, 30],
@@ -8429,31 +8246,21 @@ window.TEAFaiData = (function () {
     "green-tencha": ["mid", 35, 55],
     "green-wuyuan-mingmei": ["mid", 20, 40],
     "green-zhuyeqing": ["mid", 20, 40],
-    "herb-angelica": ["none", 0, 0],
-    "herb-apple": ["none", 0, 0],
     "herb-astragalus": ["none", 0, 0],
     "herb-balloonflower": ["none", 0, 0],
     "herb-barley": ["none", 0, 0],
-    "herb-beet": ["none", 0, 0],
     "herb-bittermelon": ["none", 0, 0],
-    "herb-brownrice": ["none", 0, 0],
-    "herb-buckwheat": ["none", 0, 0],
     "herb-burdock": ["none", 0, 0],
     "herb-cassia-seed": ["none", 0, 0],
     "herb-chamomile": ["none", 0, 0],
     "herb-chicory": ["none", 0, 0],
     "herb-chrysanthemum": ["none", 0, 0],
-    "herb-cinnamon": ["none", 0, 0],
     "herb-coix": ["none", 0, 0],
-    "herb-corn": ["none", 0, 0],
     "herb-cornsilk": ["none", 0, 0],
-    "herb-cornus": ["none", 0, 0],
-    "herb-dandelion": ["none", 0, 0],
     "herb-deodeok": ["none", 0, 0],
     "herb-dunggulle": ["none", 0, 0],
     "herb-eucommia": ["none", 0, 0],
     "herb-ginger": ["none", 0, 0],
-    "herb-ginkgo": ["none", 0, 0],
     "herb-ginseng": ["none", 0, 0],
     "herb-grapefruit": ["none", 0, 0],
     "herb-greentangerine": ["none", 0, 0],
@@ -8461,26 +8268,15 @@ window.TEAFaiData = (function () {
     "herb-hibiscus": ["none", 0, 0],
     "herb-jerusalemartichoke": ["none", 0, 0],
     "herb-lavender": ["none", 0, 0],
-    "herb-lemon": ["none", 0, 0],
     "herb-lemongrass": ["none", 0, 0],
     "herb-licorice": ["none", 0, 0],
     "herb-lotus": ["none", 0, 0],
-    "herb-lotusroot": ["none", 0, 0],
     "herb-maesil": ["none", 0, 0],
     "herb-mate": ["mid", 30, 50],
     "herb-mugwort": ["none", 0, 0],
     "herb-mulberry": ["none", 0, 0],
-    "herb-mulberry-fruit": ["none", 0, 0],
     "herb-peppermint": ["none", 0, 0],
-    "herb-perilla": ["none", 0, 0],
     "herb-persimmon": ["none", 0, 0],
-    "herb-pineneedle": ["none", 0, 0],
-    "herb-plumblossom": ["none", 0, 0],
-    "herb-polygala": ["none", 0, 0],
-    "herb-pomegranate": ["none", 0, 0],
-    "herb-poria": ["none", 0, 0],
-    "herb-pumpkin": ["none", 0, 0],
-    "herb-purple-perilla": ["none", 0, 0],
     "herb-raisintree": ["none", 0, 0],
     "herb-redbean": ["none", 0, 0],
     "herb-redginseng": ["none", 0, 0],
@@ -8489,8 +8285,6 @@ window.TEAFaiData = (function () {
     "herb-sipjeondaebotang": ["none", 0, 0],
     "herb-ssanghwa": ["none", 0, 0],
     "herb-swordbean": ["none", 0, 0],
-    "herb-tangerine-peel": ["none", 0, 0],
-    "herb-turmeric": ["none", 0, 0],
     "oolong-alishan": ["mid", 25, 45],
     "oolong-assam": ["high", 35, 55],
     "oolong-baijiguan": ["mid", 25, 45],
@@ -8560,6 +8354,34 @@ window.TEAFaiData = (function () {
     "herb-lemonbalm": ["none", 0, 0],
     "herb-rosemary": ["none", 0, 0],
     "herb-basil": ["none", 0, 0],
+    "black-purple": ["mid", 25, 45],
+    "green-shantuyet": ["mid", 20, 40],
+    "dark-awabancha": ["low", 10, 20],
+    "oolong-guifei": ["mid", 25, 45],
+    "black-zhenghe": ["high", 40, 70],
+    "black-tanyang": ["high", 40, 70],
+    "green-duyun": ["mid", 20, 40],
+    "herb-ashwagandha": ["none", 0, 0],
+    "herb-moringa": ["none", 0, 0],
+    "herb-honeybush": ["none", 0, 0],
+    "herb-blackberryleaf": ["none", 0, 0],
+    "herb-lemonmyrtle": ["none", 0, 0],
+    "herb-nettle": ["none", 0, 0],
+    "herb-echinacea": ["none", 0, 0],
+    "herb-passionflower": ["none", 0, 0],
+    "herb-valerian": ["none", 0, 0],
+    "herb-sunflower": ["none", 0, 0],
+    "herb-safflower": ["none", 0, 0],
+    "herb-mallow": ["none", 0, 0],
+    "herb-jasmine": ["none", 0, 0],
+    "herb-orangeblossom": ["none", 0, 0],
+    "herb-linden": ["none", 0, 0],
+    "herb-cornflower": ["none", 0, 0],
+    "herb-pandanus": ["none", 0, 0],
+    "herb-elderflower": ["none", 0, 0],
+    "herb-rosehip": ["none", 0, 0],
+    "herb-spearmint": ["none", 0, 0],
+    "herb-wintermelon": ["none", 0, 0],
     "herb-thyme": ["none", 0, 0],
     "herb-tulsi": ["none", 0, 0],
     "herb-fennel": ["none", 0, 0],
@@ -8567,14 +8389,10 @@ window.TEAFaiData = (function () {
     "herb-marigold": ["none", 0, 0],
     "herb-sage": ["none", 0, 0],
     "herb-lemonverbena": ["none", 0, 0],
-    "herb-cardamom": ["none", 0, 0],
-    "herb-clove": ["none", 0, 0],
-    "herb-staranise": ["none", 0, 0],
     "herb-saffron": ["none", 0, 0],
     "herb-fenugreek": ["none", 0, 0],
     "herb-rose": ["none", 0, 0],
     "herb-butterflypea": ["none", 0, 0],
-    "herb-osmanthus": ["none", 0, 0],
   };
 
   /* ── BEGIN generated: research ── */
@@ -14911,234 +14729,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "kr"
   },
   {
-    "id": "herb-cornus",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "茱",
-    "sub": "Cornus Fruit Tea",
-    "alias": [
-      "산수유차",
-      "산수유"
-    ],
-    "hz": "山茱萸茶",
-    "hs": "山茱萸茶",
-    "rom": "Sansuyu-cha",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-fruit a-herb b-medium k-crisp r-clean s-hot p-dessert c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "산수유나무의 붉은 열매를 말려 우린 차입니다. 신맛이 강해 꿀이나 대추를 곁들이기도 합니다.",
-        "말린 열매를 5분 이상 우리거나 대추와 함께 끓입니다."
-      ],
-      "en": [
-        "Dried red cornus fruit steeped as tea; sharply sour, often softened with honey or jujube.",
-        "Dried fruit steeped five minutes or more, or boiled with jujube."
-      ],
-      "zh-CN": [
-        "山茱萸的红色果实晒干冲泡，酸味强，常加蜂蜜或红枣。",
-        "干果泡五分钟以上，或与红枣同煮。"
-      ],
-      "zh-TW": [
-        "山茱萸的紅色果實曬乾衝泡，酸味強，常加蜂蜜或紅棗。",
-        "乾果泡五分鐘以上，或與紅棗同煮。"
-      ]
-    },
-    "ko": {
-      "name": "산수유차",
-      "oneLine": "구례와 산청의 붉은 산수유 열매를 말려 우린 차 — 강한 신맛과 옅은 쓴맛이 붉은 수색으로, 꿀을 더하면 부드러워집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "90도에서 5분. 신맛이 강해 꿀이나 대추를 더하기도 합니다.",
-      "origin": "한국 전역, 특히 전남 구례·경남 산청. 말린 열매를 씁니다.",
-      "process": "붉게 익은 열매를 말려 우리거나 대추와 함께 끓입니다.",
-      "story": "산수유는 한국에서 오래 약재로 쓰였고, 열매를 차로 달이는 방식도 이어졌습니다.",
-      "flavor": "강한 신맛과 옅은 쓴맛, 붉은 수색. 꿀을 더하면 부드러워집니다.",
-      "pairing": "강한 신맛이 기름진 음식을 먹은 뒤 마시면 입안을 개운하게 하고, 꿀이나 대추를 더하면 부드러워져 약과 같은 단 간식과도 어울립니다. 호두 같은 견과와도 결이 맞습니다. 신 과일과는 신맛이 겹쳐 피하는 게 좋습니다.",
-      "brewTip": "90도에서 5분 이상. 신맛이 부담되면 대추를 함께 넣습니다.",
-      "keep": "밀봉해 냉장. 습기를 피합니다.",
-      "keywords": "산수유차 산수유 구례 열매차"
-    },
-    "en": {
-      "name": "Cornus Fruit Tea",
-      "oneLine": "Tea of dried red cornus fruit from Gurye and Sancheong — strong sourness and a little bitterness in a red liquor, softened by honey.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "90 °C for 5 minutes; honey or jujube is often added.",
-      "origin": "Korea, notably Gurye and Sancheong; dried fruit.",
-      "process": "Ripe red fruit is dried, then steeped or boiled with jujube.",
-      "story": "Cornus has long been used as medicine in Korea, and the fruit was also brewed as tea.",
-      "flavor": "Strong sourness, a little bitterness, red liquor; honey softens it.",
-      "pairing": "Its strong sourness refreshes the palate after rich food, and with honey or jujube added it softens enough to suit sweet snacks like yakgwa. It also matches nuts like walnuts. Avoid sour fruit, where the sourness overlaps.",
-      "brewTip": "Five minutes or more at 90 °C; add jujube if the sourness is too much.",
-      "keep": "Sealed and refrigerated.",
-      "keywords": "cornus fruit tea sansuyu Korea sour"
-    },
-    "zh-CN": {
-      "name": "山茱萸茶",
-      "oneLine": "求礼与山清的红色山茱萸干果茶——强酸与淡淡的苦在红色汤色里，加蜂蜜便柔和。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡5分钟，酸强可加蜂蜜或红枣。",
-      "origin": "韩国全境，求礼、山清等地，用干果。",
-      "process": "红果晒干后冲泡，或与红枣同煮。",
-      "story": "山茱萸在韩国长期入药，果实煮茶也相沿成习。",
-      "flavor": "酸味明显、微苦，汤色红，加蜜转柔。",
-      "pairing": "强烈的酸味能在丰盛食物之后清爽味觉，加入蜂蜜或红枣柔和后，也适合药果等甜味小吃。也配核桃等坚果。避免酸味水果，酸味会重叠。",
-      "brewTip": "90度五分钟以上，可加红枣。",
-      "keep": "密封冷藏。",
-      "keywords": "山茱萸茶 求礼 果实茶"
-    },
-    "zh-TW": {
-      "name": "山茱萸茶",
-      "oneLine": "求禮與山清的紅色山茱萸乾果茶——強酸與淡淡的苦在紅色湯色裡，加蜂蜜便柔和。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡5分鐘，酸強可加蜂蜜或紅棗。",
-      "origin": "韓國全境，求禮、山清等地，用乾果。",
-      "process": "紅果曬乾後衝泡，或與紅棗同煮。",
-      "story": "山茱萸在韓國長期入藥，果實煮茶也相沿成習。",
-      "flavor": "酸味明顯、微苦，湯色紅，加蜜轉柔。",
-      "pairing": "強烈的酸味能在豐盛餐食後讓味蕾清爽；加入蜂蜜或大棗變柔和後，也適合藥菓等甜點心。也與核桃等堅果相配。避免酸味水果，酸味會重疊。",
-      "brewTip": "90度五分鐘以上，可加紅棗。",
-      "keep": "密封冷藏。",
-      "keywords": "山茱萸茶 求禮 果實茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-dandelion",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "蒲",
-    "sub": "Dandelion Tea",
-    "alias": [
-      "민들레차",
-      "민들레잎차"
-    ],
-    "hz": "蒲公英茶",
-    "hs": "蒲公英茶",
-    "rom": "Mindulle-cha",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-herb a-roast b-light k-crisp r-clean s-hot p-meal c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "민들레 잎이나 뿌리를 말려 우린 차입니다. 잎은 쌉쌀하고 뿌리는 볶으면 고소해집니다.",
-        "말린 잎은 3분, 볶은 뿌리는 5분 이상 우립니다."
-      ],
-      "en": [
-        "Dried dandelion leaf or root: the leaf is bitter, the roasted root nutty.",
-        "Leaf steeps three minutes; roasted root five minutes or more."
-      ],
-      "zh-CN": [
-        "蒲公英叶或根晒干冲泡，叶苦，炒根香。",
-        "叶泡三分钟，炒根泡五分钟以上。"
-      ],
-      "zh-TW": [
-        "蒲公英葉或根曬乾衝泡，葉苦，炒根香。",
-        "葉泡三分鐘，炒根泡五分鐘以上。"
-      ]
-    },
-    "ko": {
-      "name": "민들레차",
-      "oneLine": "봄에 거둔 민들레 잎과 뿌리를 말려 우린 차 — 잎은 쌉쌀하고 풀 향이, 볶은 뿌리는 구수함과 옅은 단맛이 납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "90도에서 3분, 볶은 뿌리는 5분.",
-      "origin": "한국 전역. 봄에 잎과 뿌리를 채취해 말립니다.",
-      "process": "잎은 그늘에 말리고, 뿌리는 씻어 말린 뒤 볶습니다.",
-      "story": "한국에서는 민들레를 나물로도 차로도 오래 써 왔습니다.",
-      "flavor": "잎은 쌉쌀하고 풀 향이, 볶은 뿌리는 구수함과 옅은 단맛이 납니다.",
-      "pairing": "잎차의 쌉쌀함과 볶은 뿌리의 구수함이 삼겹살·전 같은 기름진 음식을 먹은 뒤 입안을 정리해 줍니다. 나물 반찬 위주의 담백한 식사와도 잘 어울립니다. 단 디저트와는 쌉쌀함이 도드라질 수 있습니다.",
-      "brewTip": "3g이면 충분합니다. 많으면 쌉쌀함이 강해집니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "민들레차 민들레 뿌리 볶은차"
-    },
-    "en": {
-      "name": "Dandelion Tea",
-      "oneLine": "Spring-gathered dandelion, leaf and root dried for the cup — the leaf bitter and grassy, the roasted root toasty with light sweetness.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "90 °C: 3 minutes for leaf, 5 for roasted root.",
-      "origin": "Korea; leaf and root gathered in spring and dried.",
-      "process": "Leaves shade-dried; roots washed, dried and roasted.",
-      "story": "Dandelion has long been eaten as a spring green and drunk as tea in Korea.",
-      "flavor": "Leaf is bitter and grassy; roasted root is toasty with light sweetness.",
-      "pairing": "The leaf's bitterness and the roasted root's toastiness tidy the palate after rich food like pork belly and jeon. It also suits plain meals built around seasoned greens. With sweet desserts, the bitterness can stand out.",
-      "brewTip": "3 g is enough; more turns sharply bitter.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "dandelion tea mindulle Korea roasted root"
-    },
-    "zh-CN": {
-      "name": "蒲公英茶",
-      "oneLine": "春天采收晒干的蒲公英叶与根——叶苦带青草气，炒根则焦香带浅甜。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "90度：叶泡3分钟，炒根泡5分钟。",
-      "origin": "韩国全境，春季采叶与根晒干。",
-      "process": "叶阴干，根洗净晒干后炒制。",
-      "story": "韩国自古把蒲公英当春菜也当茶饮。",
-      "flavor": "叶苦带草香，炒根焦香微甜。",
-      "pairing": "叶子的苦味与烤根茎的烘焙香能在五花肉、煎饼等丰盛食物之后收拾味觉。也适合以拌野菜为主的朴素餐食。配甜味甜点时，苦味可能显得突出。",
-      "brewTip": "3克足够，多则苦。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "蒲公英茶 韩国 炒根"
-    },
-    "zh-TW": {
-      "name": "蒲公英茶",
-      "oneLine": "春天採收曬乾的蒲公英葉與根——葉苦帶青草氣，炒根則焦香帶淺甜。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "90度：葉泡3分鐘，炒根泡5分鐘。",
-      "origin": "韓國全境，春季採葉與根曬乾。",
-      "process": "葉陰乾，根洗淨曬乾後炒制。",
-      "story": "韓國自古把蒲公英當春菜也當茶飲。",
-      "flavor": "葉苦帶草香，炒根焦香微甜。",
-      "pairing": "葉片的苦味與烤根的焦香，能在五花肉、煎餅等豐盛食物後收拾味蕾。也適合以涼拌野菜為主的樸實餐食。配甜的甜點時，苦味可能顯得突出。",
-      "brewTip": "3克足夠，多則苦。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "蒲公英茶 韓國 炒根"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "herb-cornsilk",
     "group": "everyday",
     "kind": "tea",
@@ -19565,351 +19155,7 @@ window.TEAFaiData = (function () {
     },
     "originCountryCode": "kr"
   },
-  {
-    "id": "herb-cinnamon",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "皮",
-    "sub": "Cinnamon Tea",
-    "alias": [
-      "桂皮",
-      "육계차",
-      "桂皮茶"
-    ],
-    "hz": "桂皮茶",
-    "hs": "桂皮茶",
-    "rom": "Gyepi-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon t-night a-herb b-medium k-sweet r-clean s-hot s-iced p-dessert c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "계피(육계) 껍질을 달이거나 우린 차로, 맵싸한 단향이 특징입니다.",
-        "수정과의 재료로 익숙한 계피를 단독으로 우린 차입니다."
-      ],
-      "en": [
-        "Cassia cinnamon bark, decocted or steeped — a spicy-sweet aroma.",
-        "The cinnamon familiar from sujeonggwa, brewed on its own."
-      ],
-      "zh-CN": [
-        "桂皮煎煮或冲泡，带辛甜的香气。",
-        "把水正果里熟悉的桂皮单独冲泡的茶。"
-      ],
-      "zh-TW": [
-        "桂皮煎煮或沖泡，帶辛甜的香氣。",
-        "把水正果裡熟悉的桂皮單獨沖泡的茶。"
-      ]
-    },
-    "ko": {
-      "name": "계피차",
-      "oneLine": "수정과로 익숙한 계피 껍질을 단독으로 달인 차 — 맵싸하고 달콤한 향이 따뜻하고 진한 바디로 퍼집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분씩 두 번. 오래 우리면 매운맛이 강해집니다.",
-      "origin": "한국 전역. 계피나무 껍질을 말린 계피를 씁니다.",
-      "process": "계피를 물에 넣고 달이거나 뜨거운 물에 우립니다.",
-      "story": "수정과로 익숙한 계피를 재료 하나로 우린 차입니다.",
-      "flavor": "맵싸한 향신료 향과 단맛, 따뜻하고 진한 바디.",
-      "pairing": "맵싸한 계피 향과 진한 단맛이 곶감·약과 같은 전통 간식과 잘 어울리고, 사과파이 같은 구운 디저트와도 향이 겹쳐 좋습니다. 진한 바디가 단 간식의 무게를 받아 줍니다. 담백한 떡과는 향이 강하게 앞설 수 있습니다.",
-      "brewTip": "생강을 조금 넣으면 향이 한층 깊어집니다.",
-      "keep": "밀봉해 건조하게. 향이 날아가지 않게 합니다.",
-      "keywords": "계피차 육계 수정과 향신료차"
-    },
-    "en": {
-      "name": "Cinnamon Tea",
-      "oneLine": "The cinnamon bark familiar from sujeonggwa, decocted on its own — a spicy-sweet aroma in a warm, fairly full body.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C, five minutes twice; longer steeping turns up the spice.",
-      "origin": "Across Korea; dried cassia cinnamon bark.",
-      "process": "Bark simmered, or steeped in hot water.",
-      "story": "The cinnamon of sujeonggwa punch, brewed as a tea in its own right.",
-      "flavor": "Spicy-sweet aroma, a warm and fairly full body.",
-      "pairing": "Its spicy-sweet cinnamon aroma and deep sweetness pair well with traditional snacks like dried persimmon and yakgwa, and layer nicely with baked desserts like apple pie. The full body stands up to sweet snacks. With plain rice cakes, its aroma can push too far forward.",
-      "brewTip": "A slice of ginger deepens the aroma.",
-      "keep": "Sealed and dry, to hold the aroma.",
-      "keywords": "cinnamon tea gyepi spice Korea"
-    },
-    "zh-CN": {
-      "name": "桂皮茶",
-      "oneLine": "将水正果中熟悉的桂皮单独煎煮冲泡的茶——辛甜的香料香在温暖浓厚的汤体中舒展。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，两泡。泡久辛味更重。",
-      "origin": "韩国全境，用晒干的桂皮。",
-      "process": "桂皮入水煎煮，或热水冲泡。",
-      "story": "把水正果里熟悉的桂皮单独泡成的茶。",
-      "flavor": "辛甜的香料香，口感温暖浓郁。",
-      "pairing": "辛甜的肉桂香气与深厚甘甜与柿饼、药果等传统小吃很搭配，与苹果派等烘焙甜点叠加也很美妙。饱满的体感能站稳于甜味小吃旁。配朴素的米糕时，它的香气可能过于向前。",
-      "brewTip": "加一点生姜香气更深。",
-      "keep": "密封干燥，防香气散失。",
-      "keywords": "桂皮茶 水正果 香料茶"
-    },
-    "zh-TW": {
-      "name": "桂皮茶",
-      "oneLine": "將水正果中熟悉的桂皮單獨煎煮沖泡的茶——辛甜的香料香在溫暖濃厚的湯體中舒展。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，兩泡。泡久辛味更重。",
-      "origin": "韓國全境，用曬乾的桂皮。",
-      "process": "桂皮入水煎煮，或熱水沖泡。",
-      "story": "把水正果裡熟悉的桂皮單獨泡成的茶。",
-      "flavor": "辛甜的香料香，口感溫暖濃郁。",
-      "pairing": "辛香帶甜的肉桂香氣與深沉甜味，與柿餅、藥菓等傳統點心很搭，與蘋果派等烘焙甜點疊加也很美妙。厚實的茶身能駕馭甜點心。配樸實的年糕時，它的香氣可能過於向前。",
-      "brewTip": "加一點生薑香氣更深。",
-      "keep": "密封乾燥，防香氣散失。",
-      "keywords": "桂皮茶 水正果 香料茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-tangerine-peel",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "橘",
-    "sub": "Tangerine Peel Tea",
-    "alias": [
-      "귤껍질차",
-      "橘皮",
-      "橘皮茶"
-    ],
-    "hz": "橘皮茶",
-    "hs": "橘皮茶",
-    "rom": "Gyulpi-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      180,
-      180
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "귤 껍질을 깨끗이 씻어 말리고 볶아 우린 차로, 상큼한 향이 납니다.",
-        "겨울에 먹고 남은 귤 껍질을 말려 두었다 마시던 민간 차입니다."
-      ],
-      "en": [
-        "Tangerine peel, washed, dried and roasted — a bright citrus aroma.",
-        "A folk tea of winter peels, saved and dried after the fruit was eaten."
-      ],
-      "zh-CN": [
-        "橘皮洗净晒干炒制后冲泡，带清新的柑橘香。",
-        "把冬天吃剩的橘皮晒干存着喝的民间茶。"
-      ],
-      "zh-TW": [
-        "橘皮洗淨曬乾炒製後沖泡，帶清新的柑橘香。",
-        "把冬天吃剩的橘皮曬乾存著喝的民間茶。"
-      ]
-    },
-    "ko": {
-      "name": "귤피차",
-      "oneLine": "겨울 귤 껍질을 말려 볶아 두었다 우린 민간차 — 상큼한 귤 향과 옅은 단맛이 가벼운 뒷맛으로 이어집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 3분씩 두 번. 오래 우리면 껍질의 쓴맛이 납니다.",
-      "origin": "한국 전역, 제주를 비롯한 귤 산지. 귤 껍질을 말려 씁니다.",
-      "process": "귤 껍질을 씻어 말리고 볶은 뒤 뜨거운 물에 우립니다.",
-      "story": "겨울 귤의 껍질을 버리지 않고 말려 마시던 민간 차입니다.",
-      "flavor": "상큼한 귤 향과 옅은 단맛, 가벼운 뒷맛.",
-      "pairing": "상큼한 귤 향이 카스텔라·마들렌 같은 구운 디저트와 잘 어울리고, 기름진 식사 뒤 한 잔으로 마시면 뒷맛이 가볍습니다. 귤 향이 버터 풍미를 산뜻하게 씻어 줍니다. 진한 초콜릿과는 향이 겹칠 수 있습니다.",
-      "brewTip": "껍질의 흰 속부분을 줄이면 쓴맛이 덜합니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "귤피차 귤껍질 감귤 상큼한차"
-    },
-    "en": {
-      "name": "Tangerine Peel Tea",
-      "oneLine": "A folk tea of winter tangerine peels saved, dried and roasted — bright citrus aroma and light sweetness in a clean, light finish.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C, three minutes twice; long steeps draw out peel bitterness.",
-      "origin": "Across Korea, including Jeju citrus country; dried tangerine peel.",
-      "process": "Peel washed, dried, roasted, then steeped.",
-      "story": "A folk tea that saved winter tangerine peels instead of throwing them away.",
-      "flavor": "Fresh citrus aroma, light sweetness, a clean finish.",
-      "pairing": "Its fresh tangerine aroma pairs well with baked desserts like castella and madeleines, and a cup after a rich meal leaves a light finish. The citrus washes the buttery richness away brightly. Dark chocolate can crowd its aroma.",
-      "brewTip": "Less white pith means less bitterness.",
-      "keep": "Sealed and dry.",
-      "keywords": "tangerine peel tea gyulpi citrus Korea"
-    },
-    "zh-CN": {
-      "name": "橘皮茶",
-      "oneLine": "将冬天吃剩的橘皮晒干炒制保存后冲泡的民间茶——清新的柑橘香与淡淡甘甜，余韵轻盈。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡3分钟，两泡。泡久会有皮的苦味。",
-      "origin": "韩国全境及济州等柑橘产地，用晒干的橘皮。",
-      "process": "橘皮洗净、晒干、炒制后冲泡。",
-      "story": "把冬天橘子的皮晒干来喝的民间茶。",
-      "flavor": "清新的橘香、微甜，收尾轻盈。",
-      "pairing": "清新的橘子香气与卡斯特拉、玛德琳等烘焙甜点很搭配，丰盛一餐后一杯，收尾轻盈。柑橘明亮地洗去黄油的浓郁。黑巧克力可能挤压它的香气。",
-      "brewTip": "少留白色内皮，苦味更轻。",
-      "keep": "密封干燥。",
-      "keywords": "橘皮茶 柑橘 清香"
-    },
-    "zh-TW": {
-      "name": "橘皮茶",
-      "oneLine": "將冬天吃剩的橘皮曬乾炒製保存後沖泡的民間茶——清新的柑橘香與淡淡甘甜，餘韻輕盈。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡3分鐘，兩泡。泡久會有皮的苦味。",
-      "origin": "韓國全境及濟州等柑橘產地，用曬乾的橘皮。",
-      "process": "橘皮洗淨、曬乾、炒製後沖泡。",
-      "story": "把冬天橘子的皮曬乾來喝的民間茶。",
-      "flavor": "清新的橘香、微甜，收尾輕盈。",
-      "pairing": "清新的橘皮香氣，與卡斯特拉蛋糕、瑪德蓮等烘焙甜點很搭；豐盛餐食後一杯，收尾輕盈。柑橘香能明亮地洗去奶油的濃郁。黑巧克力可能擠壓它的香氣。",
-      "brewTip": "少留白色內皮，苦味更輕。",
-      "keep": "密封乾燥。",
-      "keywords": "橘皮茶 柑橘 清香"
-    },
-    "originCountryCode": "kr"
-  },
   
-  {
-    "id": "herb-angelica",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "歸",
-    "sub": "Angelica Root Tea",
-    "alias": [
-      "當歸",
-      "당귀뿌리차",
-      "當歸茶"
-    ],
-    "hz": "當歸茶",
-    "hs": "当归茶",
-    "rom": "Danggwi-cha",
-    "temp": 100,
-    "tempRange": "100℃",
-    "leaf": "5g",
-    "water": "300ml",
-    "steeps": [
-      600
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 0,
-    "traits": "t-night a-herb b-medium k-sweet r-clean s-hot c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "당귀 뿌리를 말려 달인 차로, 특유의 진한 약재 향이 납니다.",
-        "한방에서 오래 쓴 재료로, 가정에서는 대추와 함께 달여 마셨습니다."
-      ],
-      "en": [
-        "Dried angelica root decocted — a deep, distinctive herbal aroma.",
-        "Long used in herbal medicine; at home often decocted with jujube."
-      ],
-      "zh-CN": [
-        "当归根晒干煎煮，带特有的浓郁药香。",
-        "是韩方里久用的药材，家里常与大枣同煎。"
-      ],
-      "zh-TW": [
-        "當歸根曬乾煎煮，帶特有的濃郁藥香。",
-        "是韓方裡久用的藥材，家裡常與大棗同煎。"
-      ]
-    },
-    "ko": {
-      "name": "당귀차",
-      "oneLine": "한방에서 오래 쓴 당귀를 대추와 함께 달이던 차 — 진한 약재 향과 은은한 단맛, 따뜻한 바디가 느껴집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "300ml에 5g",
-      "rounds": "1회 (달임)",
-      "steepBasis": "100도에서 10분 달입니다. 대추를 넣으면 향이 부드러워집니다.",
-      "origin": "한국 전역. 당귀의 뿌리를 말려 씁니다.",
-      "process": "말린 당귀 뿌리를 물에 넣고 달여 우립니다.",
-      "story": "한방에서 오래 써 온 재료로, 달여서 차로 마셔 왔습니다.",
-      "flavor": "진한 약재 향과 은은한 단맛, 따뜻한 바디.",
-      "pairing": "진한 약재 향과 따뜻한 바디가 대추와 함께 달이면 한결 부드러워져 밤 시간의 간식과 잘 어울립니다. 약식이나 곶감 같은 달콤한 간식과도 결이 맞습니다. 가벼운 샐러드와는 차의 풍미가 강하게 앞설 수 있습니다.",
-      "brewTip": "처음에는 연하게 달여 향에 익숙해지세요.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "당귀차 약재차 한방 뿌리차"
-    },
-    "en": {
-      "name": "Angelica Root Tea",
-      "oneLine": "Angelica long used in herbal medicine, decocted at home with jujube — the dried root gives a deep herbal aroma, gentle sweetness and a warm body.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 300 ml",
-      "rounds": "1 decoction",
-      "steepBasis": "Simmer 10 minutes at 100 °C; jujube softens the aroma.",
-      "origin": "Across Korea; dried root of Angelica gigas.",
-      "process": "Dried root simmered in water and strained.",
-      "story": "A long-used herbal material, decocted at home as tea.",
-      "flavor": "Deep herbal aroma, gentle sweetness, warm body.",
-      "pairing": "Its deep herbal aroma and warm body soften when decocted with jujube, suiting evening snacks. It also matches sweet snacks like yaksik and dried persimmon. With light salads, the tea's flavor can push too far forward.",
-      "brewTip": "Start with a lighter decoction to get used to the aroma.",
-      "keep": "Sealed and dry.",
-      "keywords": "angelica root tea danggwi herbal Korea"
-    },
-    "zh-CN": {
-      "name": "当归茶",
-      "oneLine": "把汉方中久用的当归在家与红枣同煎的茶——干根散发浓郁药香、淡淡甜味与温暖醇厚感。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "300毫升配5克",
-      "rounds": "1煎",
-      "steepBasis": "100度煎10分钟。加大枣香气更柔和。",
-      "origin": "韩国全境，用晒干的当归根。",
-      "process": "干当归根入水煎煮后饮用。",
-      "story": "是韩方里久用的药材，一直煎来当茶喝。",
-      "flavor": "浓郁药香、微甜，口感温暖。",
-      "pairing": "深厚的草本香气与温暖体感与红枣一起煎煮后柔和下来，适合晚间小吃。也配药食、柿饼等甜味小吃。配清淡沙拉时，茶的风味可能过于向前。",
-      "brewTip": "初次煎淡一点，先适应香气。",
-      "keep": "密封干燥。",
-      "keywords": "当归茶 药材茶 根茶"
-    },
-    "zh-TW": {
-      "name": "當歸茶",
-      "oneLine": "把漢方中久用的當歸在家與紅棗同煎的茶——乾根散發濃郁藥香、淡淡甜味與溫暖醇厚感。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "300毫升配5克",
-      "rounds": "1煎",
-      "steepBasis": "100度煎10分鐘。加大棗香氣更柔和。",
-      "origin": "韓國全境，用曬乾的當歸根。",
-      "process": "乾當歸根入水煎煮後飲用。",
-      "story": "是韓方裡久用的藥材，一直煎來當茶喝。",
-      "flavor": "濃郁藥香、微甜，口感溫暖。",
-      "pairing": "深沉的藥草香氣與溫暖茶身，與大棗一起煎煮後變柔和，適合晚間點心。也與藥食、柿餅等甜點心相配。配清淡沙拉時，茶的風味可能過於向前。",
-      "brewTip": "初次煎淡一點，先適應香氣。",
-      "keep": "密封乾燥。",
-      "keywords": "當歸茶 藥材茶 根茶"
-    },
-    "originCountryCode": "kr"
-  },
   {
     "id": "herb-deodeok",
     "group": "everyday",
@@ -20251,230 +19497,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "kr"
   },
   {
-    "id": "herb-perilla",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "蘇",
-    "sub": "Perilla Seed Tea",
-    "alias": [
-      "자소자차"
-    ],
-    "hz": "紫蘇茶",
-    "hs": "紫苏茶",
-    "rom": "Deulkkae-cha",
-    "temp": 100,
-    "tempRange": "95~100℃",
-    "leaf": "10g",
-    "water": "200ml",
-    "steeps": [
-      300
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-roast b-medium k-sweet r-clean s-hot p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "들깨를 볶아 갈아 끓인 차입니다.",
-        "볶은 씨앗의 고소함이 진하게 우러납니다."
-      ],
-      "en": [
-        "Perilla seeds roasted, ground and boiled.",
-        "The roasted seeds give a deep, nutty body."
-      ],
-      "zh-CN": [
-        "紫苏籽炒后磨碎煮成的茶。",
-        "炒籽的香气浓郁。"
-      ],
-      "zh-TW": [
-        "紫蘇籽炒後磨碎煮成的茶。",
-        "炒籽的香氣濃郁。"
-      ]
-    },
-    "ko": {
-      "name": "들깨차",
-      "oneLine": "가을 들깨를 볶아 갈아 끓이는 고소한 씨앗차 — 볶은 씨앗에서 진한 깨 향과 부드럽고 진한 맛이 우러납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 10g",
-      "rounds": "1회",
-      "steepBasis": "볶아 간 들깨에 물을 붓고 5분 끓입니다.",
-      "origin": "한국 전역. 가을에 거둔 들깨를 볶아 씁니다.",
-      "process": "들깨를 볶아 곱게 간 뒤 물을 붓고 끓입니다.",
-      "story": "들깨는 기름을 짜는 씨앗으로, 볶아 차처럼 끓여 마시기도 했습니다.",
-      "flavor": "고소한 깨 향과 부드럽고 진한 맛.",
-      "pairing": "고소한 깨 향과 부드럽고 진한 맛이 인절미·경단 같은 떡과 잘 어울리고, 추운 날 간식으로 마시면 든든합니다. 진한 바디가 떡의 쫀득함과 결이 맞습니다. 가벼운 샐러드와는 차가 무겁게 느껴질 수 있습니다.",
-      "brewTip": "끓인 뒤 잠시 두면 고소함이 더해집니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "들깨차 자소 고소한차"
-    },
-    "en": {
-      "name": "Perilla Seed Tea",
-      "oneLine": "Autumn perilla seeds roasted, ground and boiled — the roasted seeds steep out a deep, nutty, sesame-like scent, soft and full in the mouth.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "10 g to 200 ml",
-      "rounds": "1 infusion",
-      "steepBasis": "Boil the roasted, ground seeds five minutes.",
-      "origin": "Across Korea; autumn perilla seeds, roasted.",
-      "process": "Seeds roasted, ground fine, then boiled with water.",
-      "story": "An oilseed first, perilla was also roasted and boiled like a tea.",
-      "flavor": "Nutty sesame-like scent, soft and full in the mouth.",
-      "pairing": "Its nutty, sesame-like scent and soft, full taste pair well with rice cakes like injeolmi and gyeongdan, and as a cold-day snack drink it feels substantial. The full body matches the cakes' chewiness. With light salads, the tea can feel heavy.",
-      "brewTip": "Let it sit a moment after boiling; the nuttiness rounds out.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "perilla seed tea deulkkae nutty Korea"
-    },
-    "zh-CN": {
-      "name": "紫苏茶",
-      "oneLine": "把秋季收获的紫苏籽炒后磨碎煮出的香浓种子茶——炒籽浸出浓郁芝麻般香气，口感柔和醇厚。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配10克",
-      "rounds": "1泡",
-      "steepBasis": "炒后磨碎的籽加水煮5分钟。",
-      "origin": "韩国各地，秋天收的紫苏籽炒制使用。",
-      "process": "籽炒后磨细，加水煮。",
-      "story": "紫苏籽本是榨油的种子，也炒来煮茶。",
-      "flavor": "浓郁的芝麻香，口感柔和厚实。",
-      "pairing": "坚果般、芝麻似的香气与柔和饱满的味道与豆粉年糕、蜜粉团子等米糕很搭配，作为寒冷日子的小吃饮品也很扎实。饱满的体感与米糕的嚼劲相配。配清淡沙拉时，茶会显得厚重。",
-      "brewTip": "煮好稍放一会儿，香味更圆。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "紫苏茶 芝麻香 韩国"
-    },
-    "zh-TW": {
-      "name": "紫蘇茶",
-      "oneLine": "把秋季收穫的紫蘇籽炒後磨碎煮出的香濃種子茶——炒籽浸出濃郁芝麻般香氣，口感柔和醇厚。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配10公克",
-      "rounds": "1泡",
-      "steepBasis": "炒後磨碎的籽加水煮5分鐘。",
-      "origin": "韓國各地，秋天收的紫蘇籽炒製使用。",
-      "process": "籽炒後磨細，加水煮。",
-      "story": "紫蘇籽本是榨油的種子，也炒來煮茶。",
-      "flavor": "濃郁的芝麻香，口感柔和厚實。",
-      "pairing": "近似芝麻的堅果香氣與柔和厚實的滋味，與黃豆粉年糕、糯米糰子等年糕很搭；作為冷天的點心飲品也扎實。厚實的茶身與年糕的嚼勁相配。配清淡沙拉時，茶會顯得沉重。",
-      "brewTip": "煮好稍放一會兒，香味更圓。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "紫蘇茶 芝麻香 韓國"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-lemon",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "檬",
-    "sub": "Lemon Tea",
-    "alias": [
-      "레몬청차"
-    ],
-    "hz": "檸檬茶",
-    "hs": "柠檬茶",
-    "rom": "Lemon-cha",
-    "temp": 80,
-    "tempRange": "75~85℃",
-    "leaf": "20g",
-    "water": "200ml",
-    "steeps": [
-      60
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "레몬을 설탕에 재어 만든 청을 물에 타 마시는 차입니다.",
-        "찬물에 타면 여름 음료로도 좋습니다."
-      ],
-      "en": [
-        "Lemon cheong — lemons macerated in sugar — stirred into water.",
-        "In cold water it turns into a summer drink."
-      ],
-      "zh-CN": [
-        "柠檬用糖腌成的青兑水喝的茶。",
-        "兑凉水就是夏日饮品。"
-      ],
-      "zh-TW": [
-        "檸檬用糖醃成的青兌水喝的茶。",
-        "兌涼水就是夏日飲品。"
-      ]
-    },
-    "ko": {
-      "name": "레몬차",
-      "oneLine": "레몬을 설탕에 재어 만든 청을 물에 타는 차 — 상큼한 레몬 향과 달콤함이 옅은 노란빛 수색에 번집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 청 20g",
-      "rounds": "1회",
-      "steepBasis": "80도 안팎의 물에 청을 풀어 한 번 젓습니다.",
-      "origin": "한국의 가정과 카페. 레몬을 설탕에 재어 청으로 만들어 씁니다.",
-      "process": "레몬을 얇게 썰어 설탕에 재어 청을 만들고, 따뜻한 물에 타 마십니다.",
-      "story": "과일청 문화가 발달한 한국에서 레몬차는 겨울철 단골 메뉴가 되었습니다.",
-      "flavor": "상큼한 레몬 향과 달콤함. 수색은 옅은 노란빛입니다.",
-      "pairing": "상큼한 레몬 향과 달콤함이 파운드케이크나 스콘 같은 디저트와 잘 어울리고, 샌드위치 곁에도 산뜻합니다. 신맛이 버터 풍미의 느끼함을 씻어 줍니다. 신맛이 강한 과일과는 신맛이 겹쳐 피하세요.",
-      "brewTip": "너무 뜨거운 물은 향을 날리니 80도 안팎이 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "레몬차 레몬청 과일청"
-    },
-    "en": {
-      "name": "Lemon Tea",
-      "oneLine": "A home-and-café tea of lemon cheong stirred into water — lemons macerated in sugar give a bright lemon scent and sweetness in a pale yellow liquor.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "20 g cheong to 200 ml",
-      "rounds": "1 infusion",
-      "steepBasis": "Stir the cheong into water near 80 °C.",
-      "origin": "Korean homes and cafés; lemons macerated in sugar as cheong.",
-      "process": "Lemons sliced and macerated in sugar, then stirred into warm water.",
-      "story": "In Korea’s rich fruit-cheong culture, lemon tea became a winter staple.",
-      "flavor": "Bright lemon scent and sweetness; a pale yellow liquor.",
-      "pairing": "Its bright lemon scent and sweetness pair well with desserts like pound cake and scones, and feel fresh beside a sandwich. The tartness washes away buttery richness. Avoid strongly sour fruit, where the sourness overlaps.",
-      "brewTip": "Water much hotter than 80 °C dulls the scent.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "lemon tea cheong Korea winter"
-    },
-    "zh-CN": {
-      "name": "柠檬茶",
-      "oneLine": "把柠檬用糖腌成的青兑入水中的家庭与咖啡馆之茶——清爽柠檬香与甜味，晕染在淡黄色汤色中。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配青20克",
-      "rounds": "1泡",
-      "steepBasis": "80度左右的水化开果青，搅一下。",
-      "origin": "韩国家庭与咖啡馆，柠檬用糖腌成果青。",
-      "process": "柠檬切薄用糖腌成青，兑温水喝。",
-      "story": "韩国果青文化发达，柠檬茶成了冬天常客。",
-      "flavor": "清爽的柠檬香与甜味，汤色浅黄。",
-      "pairing": "明亮的柠檬香气与甘甜与磅蛋糕、司康饼等甜点很搭配，放在三明治旁也清爽。酸味洗去黄油的浓郁。避免酸味强烈的水果，酸味会重叠。",
-      "brewTip": "水太烫香气散，80度左右正好。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "柠檬茶 果青 韩国"
-    },
-    "zh-TW": {
-      "name": "檸檬茶",
-      "oneLine": "把檸檬用糖醃成的青兌入水中的家庭與咖啡館之茶——清爽檸檬香與甜味，暈染在淡黃色湯色中。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配青20公克",
-      "rounds": "1泡",
-      "steepBasis": "80度左右的水化開果青，攪一下。",
-      "origin": "韓國家庭與咖啡館，檸檬用糖醃成果青。",
-      "process": "檸檬切薄用糖醃成青，兌溫水喝。",
-      "story": "韓國果青文化發達，檸檬茶成了冬天常客。",
-      "flavor": "清爽的檸檬香與甜味，湯色淺黃。",
-      "pairing": "明亮的檸檬香氣與甜味，與磅蛋糕、司康等甜點很搭，配三明治也清新。酸味能洗去奶油的濃郁。避免酸味強的水果，酸味會重疊。",
-      "brewTip": "水太燙香氣散，80度左右正好。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "檸檬茶 果青 韓國"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "herb-maesil",
     "group": "everyday",
     "kind": "tea",
@@ -20584,689 +19606,6 @@ window.TEAFaiData = (function () {
       "brewTip": "兌涼水就是夏日飲品。",
       "keep": "密封陰涼乾燥。",
       "keywords": "青梅茶 梅青 韓國"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-plumblossom",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "梅",
-    "sub": "Plum Blossom Tea",
-    "alias": [
-      "매화꽃차"
-    ],
-    "hz": "梅花茶",
-    "hs": "梅花茶",
-    "rom": "Maehwa-cha",
-    "temp": 85,
-    "tempRange": "80~90℃",
-    "leaf": "2g",
-    "water": "200ml",
-    "steeps": [
-      120,
-      120
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "매화 꽃봉오리를 그늘에서 말려 우린 꽃차입니다.",
-        "이른 봄 짧게 피는 꽃이라 향이 맑고 귀합니다."
-      ],
-      "en": [
-        "Plum buds and blossoms shade-dried and steeped.",
-        "The bloom is brief in early spring; its scent is clear and prized."
-      ],
-      "zh-CN": [
-        "梅花花苞阴干后冲泡的花茶。",
-        "早春花期短，香气清雅难得。"
-      ],
-      "zh-TW": [
-        "梅花花苞陰乾後沖泡的花茶。",
-        "早春花期短，香氣清雅難得。"
-      ]
-    },
-    "ko": {
-      "name": "매화차",
-      "oneLine": "이른 봄 짧게 피어 향이 맑고 귀한 매화의 꽃차 — 그늘에 말린 꽃봉오리에서 맑고 은은한 꽃향과 옅은 단맛이 피어납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 2g",
-      "rounds": "2회",
-      "steepBasis": "85도에서 2분씩 두 번. 향이 섬세해 오래 우리지 않습니다.",
-      "origin": "한국 전역. 이른 봄에 핀 매화를 말려 씁니다.",
-      "process": "꽃봉오리와 꽃을 그늘에서 말려 뜨거운 물에 우립니다.",
-      "story": "매화는 사군자의 하나로 사랑받아 왔고, 꽃을 말려 차로도 즐겼습니다.",
-      "flavor": "맑고 은은한 꽃향과 옅은 단맛.",
-      "pairing": "맑고 은은한 꽃향이 화전이나 찹쌀떡 같은 떡과 잘 어울리고, 가벼운 다과 자리에도 격이 맞습니다. 옅은 단맛이 떡의 단맛과 겹치지 않아 산뜻합니다. 향이 강한 음식과는 꽃향이 묻혀 피하는 게 좋습니다.",
-      "brewTip": "80~85도. 향이 섬세해 오래 우리지 마세요.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "매화차 매화꽃 꽃차 사군자"
-    },
-    "en": {
-      "name": "Plum Blossom Tea",
-      "oneLine": "Plum blossom, brief in early spring and prized for its clear scent — shade-dried buds open into a quiet floral aroma and light sweetness.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "2 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "85 °C, two minutes each, twice; the scent is delicate, so do not over-steep.",
-      "origin": "Across Korea; blossoms of early spring, dried.",
-      "process": "Buds and blossoms shade-dried, then steeped in hot water.",
-      "story": "One of the Four Gentlemen of ink painting, plum blossom was also dried for tea.",
-      "flavor": "Clear, quiet floral scent and a light sweetness.",
-      "pairing": "Its clear, quiet floral scent pairs well with rice cakes like hwajeon and glutinous rice cakes, and fits a light tea-sweets setting. The light sweetness does not overlap the cakes' sugar, keeping it fresh. Avoid strongly flavored food, which buries the floral scent.",
-      "brewTip": "80–85 °C; keep it short for the delicate scent.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "plum blossom tea maehwa flower Korea"
-    },
-    "zh-CN": {
-      "name": "梅花茶",
-      "oneLine": "早春短暂绽放、香气清澈而珍贵的梅花茶——阴干的花苞绽放清雅花香与淡淡甜味。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配2克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡2分钟，共两泡。香气细，勿久泡。",
-      "origin": "韩国各地，早春的梅花晒干使用。",
-      "process": "花苞与花阴干后用热水冲泡。",
-      "story": "梅花是四君子之一受人喜爱，花也晒干泡茶。",
-      "flavor": "清雅的花香与淡淡甜味。",
-      "pairing": "清亮安静的花香与花煎饼、糯米糕等米糕很搭配，也适合清淡的茶点场合。淡淡的甘甜不与米糕的糖分重叠，保持清爽。避免风味强烈的食物，会掩埋花香。",
-      "brewTip": "80~85度，香气细，不要泡久。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "梅花茶 花茶 四君子 韩国"
-    },
-    "zh-TW": {
-      "name": "梅花茶",
-      "oneLine": "早春短暫綻放、香氣清澈而珍貴的梅花茶——陰乾的花苞綻放清雅花香與淡淡甜味。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配2公克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡2分鐘，共兩泡。香氣細，勿久泡。",
-      "origin": "韓國各地，早春的梅花曬乾使用。",
-      "process": "花苞與花陰乾後用熱水沖泡。",
-      "story": "梅花是四君子之一受人喜愛，花也曬乾泡茶。",
-      "flavor": "清雅的花香與淡淡甜味。",
-      "pairing": "清澈安靜的花香，與花煎、糯米年糕等年糕很搭，也適合清淡的茶點場合。淡淡的甜味不與年糕的糖分重疊，保持清新。避免風味強烈的食物，會掩蓋花香。",
-      "brewTip": "80~85度，香氣細，不要泡久。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "梅花茶 花茶 四君子 韓國"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-poria",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "苓",
-    "sub": "Poria Tea",
-    "alias": [
-      "백복령차"
-    ],
-    "hz": "茯苓茶",
-    "hs": "茯苓茶",
-    "rom": "Bokryeong-cha",
-    "temp": 100,
-    "tempRange": "95~100℃",
-    "leaf": "5g",
-    "water": "300ml",
-    "steeps": [
-      900
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 0,
-    "traits": "t-morning t-night a-herb b-light r-clean s-hot p-solo c-none m-calm",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "복령을 잘게 잘라 달인 약차입니다.",
-        "맛이 담백해 다른 약재와 섞어 달이기 좋습니다."
-      ],
-      "en": [
-        "Poria cut small and simmered.",
-        "So plain that it blends easily with other herbs."
-      ],
-      "zh-CN": [
-        "茯苓切小煮成的药茶。",
-        "味道清淡，适合配其他药材煮。"
-      ],
-      "zh-TW": [
-        "茯苓切小煮成的藥茶。",
-        "味道清淡，適合配其他藥材煮。"
-      ]
-    },
-    "ko": {
-      "name": "복령차",
-      "oneLine": "소나무 뿌리 근처에서 자라는 복령을 달인 약차 — 담백하고 부드러운 맛이 거의 향 없이 조용히 이어집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "300ml에 5g",
-      "rounds": "1회",
-      "steepBasis": "끓는 물에 15분쯤 달입니다.",
-      "origin": "한국과 중국. 소나무 뿌리 근처에서 자라는 복령을 말려 씁니다.",
-      "process": "복령을 잘게 잘라 물에 넣고 15분쯤 달입니다.",
-      "story": "복령은 오래전부터 한방에서 널리 써 온 약재로, 차로 달여 마셔 왔습니다.",
-      "flavor": "담백하고 부드러운 맛, 거의 향이 없습니다.",
-      "pairing": "향이 거의 없어 어떤 식사에도 무난하게 곁들일 수 있고, 식후에 죽·누룽지·담백한 나물 반찬과 함께 마시기 좋습니다. 다른 약차와 섞어 우려도 맛이 튀지 않아 베이스로 쓰기 좋지만, 매운 음식 뒤에는 담백함이 너무 묻혀 존재감이 사라집니다.",
-      "brewTip": "다른 재료와 섞어 달이면 마시기 편합니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "복령차 백복령 약차"
-    },
-    "en": {
-      "name": "Poria Tea",
-      "oneLine": "Poria from beside pine roots, so plain it blends easily with other herbs — cut and simmered, it tastes mild and soft, with almost no scent of its own.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 300 ml",
-      "rounds": "1 infusion",
-      "steepBasis": "Simmer about fifteen minutes in boiling water.",
-      "origin": "Korea and China; poria grows by pine roots and is dried for use.",
-      "process": "Poria cut small and simmered about fifteen minutes.",
-      "story": "A mainstay of herbal medicine for centuries, also simmered as a tea.",
-      "flavor": "Plain and soft, with almost no scent of its own.",
-      "pairing": "With almost no scent of its own, it goes with nearly any meal and is nice after eating, alongside porridge, scorched-rice soup or plain seasoned vegetables. It also works as a quiet base blended with other herbal teas, but after spicy food its plainness disappears entirely.",
-      "brewTip": "Simmer it with other ingredients to make it easier to drink.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "poria tea bokryeong herbal"
-    },
-    "zh-CN": {
-      "name": "茯苓茶",
-      "oneLine": "生于松树根旁、味道清淡而易与其他药材搭配的茯苓茶——切碎煎煮，味道清淡柔和，几乎无香。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "300毫升配5克",
-      "rounds": "1泡",
-      "steepBasis": "沸水煮15分钟左右。",
-      "origin": "韩国与中国，松树根旁生长的茯苓晒干使用。",
-      "process": "茯苓切小，加水煮15分钟左右。",
-      "story": "茯苓自古是中药常用药材，也煮来当茶。",
-      "flavor": "清淡柔和，几乎没有香气。",
-      "pairing": "几乎没有自身的香气，几乎能配任何餐食，饭后与粥、锅巴汤或朴素的拌菜同享也很好。也可作为与其他草本茶拼配的安静基底，但辛辣食物之后，它的朴素会完全消失。",
-      "brewTip": "和其他材料一起煮更好入口。",
-      "keep": "密封阴凉干燥。",
-      "keywords": "茯苓茶 药茶"
-    },
-    "zh-TW": {
-      "name": "茯苓茶",
-      "oneLine": "生於松樹根旁、味道清淡而易與其他藥材搭配的茯苓茶——切碎煎煮，味道清淡柔和，幾乎無香。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "300毫升配5公克",
-      "rounds": "1泡",
-      "steepBasis": "沸水煮15分鐘左右。",
-      "origin": "韓國與中國，松樹根旁生長的茯苓曬乾使用。",
-      "process": "茯苓切小，加水煮15分鐘左右。",
-      "story": "茯苓自古是中藥常用藥材，也煮來當茶。",
-      "flavor": "清淡柔和，幾乎沒有香氣。",
-      "pairing": "本身幾乎沒有香氣，幾乎任何餐食都能配；餐後配粥、鍋巴湯或樸素的涼拌蔬菜也很好。也能作為與其他藥草茶調配的安靜基底，但辛辣食物之後，它的樸實會完全消失。",
-      "brewTip": "和其他材料一起煮更好入口。",
-      "keep": "密封陰涼乾燥。",
-      "keywords": "茯苓茶 藥茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-beet",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "菜",
-    "sub": "Beetroot Tea",
-    "alias": [
-      "홍비트차",
-      "레드비트차",
-      "비트뿌리차"
-    ],
-    "hz": "甜菜根茶",
-    "hs": "甜菜根茶",
-    "rom": "Biteu-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-herb b-medium k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "붉은 비트를 얇게 썰어 말려 우린 채소차입니다. 수색이 루비처럼 붉게 우러납니다.",
-        "비트가 국내에서 널리 재배되면서 가정에서 말려 마시는 차로 퍼졌습니다."
-      ],
-      "en": [
-        "A vegetable tea of thinly sliced dried beet; the liquor brews ruby red.",
-        "Spread as a home tea once beets were widely grown in Korea."
-      ],
-      "zh-CN": [
-        "红甜菜切片晒干的蔬菜茶，汤色如红宝石。",
-        "甜菜在韩国普遍种植后，作为家庭茶流传。"
-      ],
-      "zh-TW": [
-        "紅甜菜切片曬乾的蔬菜茶，湯色如紅寶石。",
-        "甜菜在韓國普遍種植後，作為家庭茶流傳。"
-      ]
-    },
-    "ko": {
-      "name": "비트차",
-      "oneLine": "가정에서 말려 마시기 시작한 붉은 채소차 — 말린 비트에서 흙 내음 섞인 단맛과 루비빛 수색이 우러납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 오래 둘수록 색이 진해집니다.",
-      "origin": "한국 전역. 붉은 비트를 얇게 썰어 말리거나 살짝 볶아 씁니다.",
-      "process": "비트를 얇게 썰어 말리고 살짝 볶은 뒤 우립니다.",
-      "story": "서양 채소인 비트가 국내에서 재배되면서 말린 채소차로 자리 잡았습니다.",
-      "flavor": "흙 내음 섞인 단맛과 깊은 붉은 수색.",
-      "pairing": "샐러드·구운 채소·호밀빵 샌드위치·수프와 잘 어울리고, 겨울철 따뜻하게 마시면 식사 곁들임으로 든든합니다. 흙 내음 도는 단맛이 채소의 풋내와 이어지고 붉은 수색이 식탁에 색을 더해 줍니다. 생선회처럼 섬세한 해산물과는 흙 향이 앞서 아쉽습니다.",
-      "brewTip": "5분 이상. 색이 진하게 우러나도록 충분히 둡니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "비트차 레드비트 비트뿌리 붉은차"
-    },
-    "en": {
-      "name": "Beetroot Tea",
-      "oneLine": "A red vegetable tea that spread as a home brew once beets were widely grown in Korea — thin-sliced and dried, it gives earthy sweetness and a ruby-red liquor.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; the color deepens as it sits.",
-      "origin": "Korea; red beets sliced thin, dried or lightly roasted.",
-      "process": "Beets sliced, dried, lightly roasted, then steeped.",
-      "story": "As beets became a common Korean crop, the dried slices turned into a home tea.",
-      "flavor": "Earthy sweetness and a deep ruby-red liquor.",
-      "pairing": "It goes well with salads, roasted vegetables, rye-bread sandwiches and soups, and served warm in winter it makes a satisfying mealtime cup. Its earthy sweetness flows naturally into the green notes of vegetables and its red liquor brightens the table, but with delicate raw fish the earthy scent takes over.",
-      "brewTip": "Five minutes or more, until the color deepens.",
-      "keep": "Sealed and dry.",
-      "keywords": "beetroot tea red beet earthy ruby"
-    },
-    "zh-CN": {
-      "name": "甜菜根茶",
-      "oneLine": "随甜菜在韩国广泛种植而在家庭中流传的红色蔬菜茶——切薄晒干的甜菜，泡出带土香的甜味与红宝石色汤色。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，久置色更深。",
-      "origin": "韩国全境，红甜菜切片晒干或轻炒。",
-      "process": "甜菜切片晒干、轻炒后冲泡。",
-      "story": "甜菜在韩国普遍种植后，干片成为家庭茶。",
-      "flavor": "带泥土气的甜味，汤色深红。",
-      "pairing": "与沙拉、烤蔬菜、黑麦面包三明治和汤很搭配，冬天温热饮用是令人满足的餐间一杯。大地的甘甜自然流入蔬菜的青绿气息，红色茶汤让餐桌明亮，但配精致的生鱼时，大地香气会占据主导。",
-      "brewTip": "五分钟以上，等颜色变深。",
-      "keep": "密封干燥。",
-      "keywords": "甜菜根茶 红甜菜 泥土香"
-    },
-    "zh-TW": {
-      "name": "甜菜根茶",
-      "oneLine": "隨甜菜在韓國廣泛種植而在家庭中流傳的紅色蔬菜茶——切薄曬乾的甜菜，泡出帶土香的甜味與紅寶石色湯色。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，久置色更深。",
-      "origin": "韓國全境，紅甜菜切片曬乾或輕炒。",
-      "process": "甜菜切片曬乾、輕炒後沖泡。",
-      "story": "甜菜在韓國普遍種植後，乾片成為家庭茶。",
-      "flavor": "帶泥土氣的甜味，湯色深紅。",
-      "pairing": "與沙拉、烤蔬菜、裸麥麵包三明治和湯品很搭；冬天溫熱飲用，是令人滿足的佐餐一杯。大地般的甜味自然融入蔬菜的青綠調，紅色茶湯也讓餐桌明亮；但配精緻的生魚片時，泥土香氣會喧賓奪主。",
-      "brewTip": "五分鐘以上，等顏色變深。",
-      "keep": "密封乾燥。",
-      "keywords": "甜菜根茶 紅甜菜 泥土香"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-apple",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "蘋",
-    "sub": "Apple Tea",
-    "alias": [
-      "건사과차",
-      "사과말린차",
-      "애플티"
-    ],
-    "hz": "蘋果茶",
-    "hs": "苹果茶",
-    "rom": "Sagwa-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "사과를 껍질째 얇게 썰어 말려 우린 과일차입니다.",
-        "가을 사과를 말려 저장해 두고 겨울까지 마시는 방식에서 비롯됐습니다."
-      ],
-      "en": [
-        "A fruit tea of thinly sliced dried apple, peel on.",
-        "From the habit of drying autumn apples to keep for winter drinking."
-      ],
-      "zh-CN": [
-        "苹果连皮切片晒干冲泡的果茶。",
-        "源于晒干秋天苹果、留到冬天饮用的习惯。"
-      ],
-      "zh-TW": [
-        "蘋果連皮切片曬乾沖泡的果茶。",
-        "源於曬乾秋天蘋果、留到冬天飲用的習慣。"
-      ]
-    },
-    "ko": {
-      "name": "사과차",
-      "oneLine": "가을 사과를 말려 두고 겨울까지 마시는 과일차 — 껍질째 말린 사과에서 새콤달콤함이 옅은 노란 수색에 번집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분.",
-      "origin": "한국 전역. 사과를 껍질째 얇게 썰어 말려 씁니다.",
-      "process": "사과를 얇게 썰어 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "가을에 많이 나는 사과를 말려 두었다가 겨울에 마시는 방식에서 비롯됐습니다.",
-      "flavor": "사과의 새콤달콤함과 은은한 향. 옅은 노란 수색.",
-      "pairing": "팬케이크·와플·사과파이·요거트와 잘 어울리고 아이들 간식 시간에 곁들이기 좋습니다. 사과의 새콤달콤함이 밀가루 디저트의 묵직함을 가볍게 풀어 주고, 차갑게 우려 아이스티로 마시면 한층 산뜻합니다. 카레처럼 향신료가 강한 음식과는 향이 부딪힙니다.",
-      "brewTip": "5분 이상. 꿀을 조금 넣어도 잘 어울립니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "사과차 말린사과 과일차 애플티"
-    },
-    "en": {
-      "name": "Apple Tea",
-      "oneLine": "Autumn apples dried and kept for winter drinking — sliced thin with the peel on, they give sweet-tart fruit and a soft aroma in a pale gold liquor.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes.",
-      "origin": "Korea; apples sliced thin with the peel on and dried.",
-      "process": "Apples sliced, dried, then steeped in hot water.",
-      "story": "From drying the autumn apple crop to drink through winter.",
-      "flavor": "Sweet-tart apple with a soft aroma; pale gold liquor.",
-      "pairing": "It pairs nicely with pancakes, waffles, apple pie and yogurt, and makes a good drink for children's snack time. The sweet-tart apple lifts the heaviness of flour-based desserts, and brewed cold as iced tea it turns even brighter. Strongly spiced food like curry clashes with its aroma.",
-      "brewTip": "Five minutes or more; a little honey suits it.",
-      "keep": "Sealed and dry.",
-      "keywords": "apple tea dried apple fruit tea"
-    },
-    "zh-CN": {
-      "name": "苹果茶",
-      "oneLine": "把秋季苹果晒干留存、饮至冬日的果茶——带皮切薄晒干的苹果，酸甜与淡淡香气晕染在淡黄色汤色中。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟。",
-      "origin": "韩国全境，苹果连皮切片晒干。",
-      "process": "苹果切片晒干后热水冲泡。",
-      "story": "把秋天苹果晒干，留到冬天饮用。",
-      "flavor": "苹果的酸甜与淡香，汤色浅金。",
-      "pairing": "与美式松饼、华夫饼、苹果派和酸奶相配得很好，也是孩子点心时间的好饮品。酸甜的苹果味减轻面粉类甜点的厚重，冰镇成冰茶后更加明亮。咖喱等香料味强烈的食物会与它的香气相冲。",
-      "brewTip": "五分钟以上，加少许蜂蜜也好。",
-      "keep": "密封干燥。",
-      "keywords": "苹果茶 干苹果 果茶"
-    },
-    "zh-TW": {
-      "name": "蘋果茶",
-      "oneLine": "把秋季蘋果曬乾留存、飲至冬日的果茶——帶皮切薄曬乾的蘋果，酸甜與淡淡香氣暈染在淡黃色湯色中。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘。",
-      "origin": "韓國全境，蘋果連皮切片曬乾。",
-      "process": "蘋果切片曬乾後熱水沖泡。",
-      "story": "把秋天蘋果曬乾，留到冬天飲用。",
-      "flavor": "蘋果的酸甜與淡香，湯色淺金。",
-      "pairing": "與鬆餅、華夫餅、蘋果派和優格很搭，也是孩子點心時間的好飲品。酸甜的蘋果香能減輕麵粉類甜點的厚重，冷泡成冰茶更新鮮明亮。咖哩等香料味重的食物會與它的香氣相衝。",
-      "brewTip": "五分鐘以上，加少許蜂蜜也好。",
-      "keep": "密封乾燥。",
-      "keywords": "蘋果茶 乾蘋果 果茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-pomegranate",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "榴",
-    "sub": "Pomegranate Tea",
-    "alias": [
-      "석류껍질차",
-      "건석류차"
-    ],
-    "hz": "石榴茶",
-    "hs": "石榴茶",
-    "rom": "Seongnyu-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "석류 열매와 껍질을 말려 우린 과일차입니다. 수색이 붉게 우러납니다.",
-        "석류는 남부에서 흔한 정원수였고, 말린 열매를 차로 마시는 풍습이 전해집니다."
-      ],
-      "en": [
-        "A fruit tea of dried pomegranate, fruit and peel; it brews a clear red.",
-        "Pomegranate was a familiar garden tree in the south, and drying its fruit for tea was a household habit."
-      ],
-      "zh-CN": [
-        "石榴果与皮晒干冲泡的果茶，汤色红艳。",
-        "石榴在南部是常见庭院树，干果泡茶为家常习惯。"
-      ],
-      "zh-TW": [
-        "石榴果與皮曬乾沖泡的果茶，湯色紅豔。",
-        "石榴在南部是常見庭院樹，乾果泡茶為家常習慣。"
-      ]
-    },
-    "ko": {
-      "name": "석류차",
-      "oneLine": "남부에서 흔한 정원수였던 석류의 열매와 껍질을 말린 과일차 — 말려 우리면 새콤달콤한 맛이 루비빛 수색으로 붉게 우러납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 냉침해도 좋습니다.",
-      "origin": "한국 남부. 석류 열매와 껍질을 말려 씁니다.",
-      "process": "석류를 쪼개 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "석류는 남부 지방의 정원수로 흔했고, 열매를 말려 차로 마셔 왔습니다.",
-      "flavor": "새콤달콤한 맛과 루비빛 수색.",
-      "pairing": "치즈케이크·과일 타르트·요거트·젤리와 잘 어울리고, 차갑게 우려 아이스티로 마시면 가벼운 간식과 산뜻하게 맞습니다. 새콤달콤한 맛이 크림 디저트의 느끼함을 끊어 주고 루비빛 수색이 눈으로도 즐겁지만, 담백한 죽과는 산미가 튀어 어울리지 않습니다.",
-      "brewTip": "5분 이상. 차갑게 마시면 산미가 또렷합니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "석류차 석류껍질 과일차 붉은차"
-    },
-    "en": {
-      "name": "Pomegranate Tea",
-      "oneLine": "Fruit and peel of the pomegranate, a familiar southern garden tree, dried for tea — steeped, its sweet-tart taste brews out into a ruby-red liquor.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; cold-brewing works too.",
-      "origin": "Southern Korea; pomegranate fruit and peel, dried.",
-      "process": "Fruit split, dried, then steeped in hot water.",
-      "story": "Pomegranate was a common southern garden tree; the dried fruit became a tea.",
-      "flavor": "Sweet-tart with a ruby-red liquor.",
-      "pairing": "It pairs well with cheesecake, fruit tarts, yogurt and jelly, and brewed cold as iced tea it brightens light snacks. The sweet-tart taste cuts the richness of creamy desserts and the ruby liquor is a treat for the eyes, but its acidity sticks out against plain porridge.",
-      "brewTip": "Five minutes or more; chilled, the tartness sharpens.",
-      "keep": "Sealed and dry.",
-      "keywords": "pomegranate tea dried pomegranate fruit tea"
-    },
-    "zh-CN": {
-      "name": "石榴茶",
-      "oneLine": "把南部常见庭院树石榴的果实与果皮晒干的果茶——冲泡后酸甜之味化作红宝石色汤色。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，冷泡亦可。",
-      "origin": "韩国南部，石榴果与皮晒干。",
-      "process": "石榴剖开晒干后热水冲泡。",
-      "story": "石榴是南部常见庭院树，干果为茶。",
-      "flavor": "酸甜，汤色红宝石般。",
-      "pairing": "与芝士蛋糕、水果塔、酸奶和果冻很搭配，冰镇成冰茶能让清淡小吃更明亮。酸甜滋味削减奶油甜点的浓郁，红宝石般的茶汤也赏心悦目，但它的酸味在朴素的粥面前会显得突出。",
-      "brewTip": "五分钟以上，冷饮酸味更明显。",
-      "keep": "密封干燥。",
-      "keywords": "石榴茶 石榴皮 果茶"
-    },
-    "zh-TW": {
-      "name": "石榴茶",
-      "oneLine": "把南部常見庭院樹石榴的果實與果皮曬乾的果茶——沖泡後酸甜之味化作紅寶石色湯色。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，冷泡亦可。",
-      "origin": "韓國南部，石榴果與皮曬乾。",
-      "process": "石榴剖開曬乾後熱水沖泡。",
-      "story": "石榴是南部常見庭院樹，乾果為茶。",
-      "flavor": "酸甜，湯色紅寶石般。",
-      "pairing": "與起司蛋糕、水果塔、優格和果凍很搭，冷泡成冰茶能讓清淡點心更明亮。酸甜滋味能化解奶油甜點的濃郁，紅寶石般的茶湯也賞心悅目，但對上樸實的粥時，酸味會顯得突出。",
-      "brewTip": "五分鐘以上，冷飲酸味更明顯。",
-      "keep": "密封乾燥。",
-      "keywords": "石榴茶 石榴皮 果茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-pineneedle",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "松",
-    "sub": "Pine Needle Tea",
-    "alias": [
-      "송엽차",
-      "소나무잎차"
-    ],
-    "hz": "松針茶",
-    "hs": "松针茶",
-    "rom": "Solip-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-herb b-light k-crisp r-clean s-hot s-iced w-quick p-solo c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "어린 솔잎을 손질해 말려 우린 차입니다. 송진을 빼는 손질이 맛을 좌우합니다.",
-        "소나무가 흔한 한국에서 잎을 말려 마시는 풍습이 오래 전해집니다."
-      ],
-      "en": [
-        "Young pine needles, prepared and dried; drawing out the resin is what makes or breaks the flavor.",
-        "Where pines are everywhere, drying their needles for tea is an old habit."
-      ],
-      "zh-CN": [
-        "松树嫩针处理晒干冲泡，去松脂是关键。",
-        "松树常见之地，干松针泡茶是老习惯。"
-      ],
-      "zh-TW": [
-        "松樹嫩針處理曬乾沖泡，去松脂是關鍵。",
-        "松樹常見之地，乾松針泡茶是老習慣。"
-      ]
-    },
-    "ko": {
-      "name": "솔잎차",
-      "oneLine": "송진을 빼는 손질이 맛을 좌우하는 솔잎차 — 어린 솔잎에서 상쾌한 솔 향과 깔끔한 맛이 옅은 노란 수색에 번집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 차갑게 우려도 상쾌합니다.",
-      "origin": "한국 전역. 소나무의 어린 잎을 채취해 씁니다.",
-      "process": "솔잎을 물에 담가 송진을 빼고 쪄서 말린 뒤 우립니다.",
-      "story": "소나무는 한국 산 어디에나 있어, 그 잎을 말린 차가 오래전부터 민간에 전해집니다.",
-      "flavor": "상쾌한 솔 향과 깔끔한 맛. 옅은 노란 수색.",
-      "pairing": "기름진 식사 뒤에 마시면 입안이 상쾌해지고, 송편·떡·견과류와도 잘 어울립니다. 또렷한 솔 향이 느끼함을 씻어 주듯 개운하게 마무리해 주며, 차갑게 우려도 향이 살아 있습니다. 진한 치즈 요리처럼 무거운 음식과는 솔 향이 부딪혀 피하는 게 좋습니다.",
-      "brewTip": "송진을 충분히 빼야 떫지 않습니다. 냉침도 좋습니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "솔잎차 소나무잎 송엽 청량"
-    },
-    "en": {
-      "name": "Pine Needle Tea",
-      "oneLine": "Pine needle tea, where drawing out the resin makes or breaks the flavour — young needles prepared and dried give a fresh pine aroma and clean taste in a pale gold liquor.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; refreshing cold-brewed too.",
-      "origin": "Korea; young needles of the Korean red pine.",
-      "process": "Needles soaked to draw out resin, steamed, dried, then steeped.",
-      "story": "Pines grow on every Korean hillside; the dried-needle tea is an old folk standby.",
-      "flavor": "Fresh pine aroma, a clean taste, pale gold liquor.",
-      "pairing": "After a rich meal it leaves the mouth refreshed, and it also goes well with songpyeon, rice cakes and nuts. Its clear pine scent rinses away heaviness for a clean finish, and the aroma survives even when brewed cold. Heavy, rich dishes like cheesy bakes fight the pine, so avoid them.",
-      "brewTip": "Soak the resin out well or it turns harsh; cold-brewing is lovely.",
-      "keep": "Sealed and dry.",
-      "keywords": "pine needle tea songyeop Korean pine"
-    },
-    "zh-CN": {
-      "name": "松针茶",
-      "oneLine": "去松脂的工序决定味道的松针茶——嫩松针处理晒干冲泡，清爽松香与干净味道晕染在淡黄色汤色中。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，冷泡亦清爽。",
-      "origin": "韩国全境，用赤松嫩针。",
-      "process": "松针泡水去松脂，蒸后晒干冲泡。",
-      "story": "松树遍布韩国山地，干松针茶为古老民间饮法。",
-      "flavor": "清爽松香，味道干净，汤色浅金。",
-      "pairing": "丰盛一餐后能让口腔清爽，也与韩式松饼、米糕和坚果很搭配。清亮的松香洗去厚重，收尾干净，冰镇冲泡香气也能存活。芝士焗烤等厚重浓郁的菜会与松香相争，请避免。",
-      "brewTip": "松脂去净才不涩，冷泡也好。",
-      "keep": "密封干燥。",
-      "keywords": "松针茶 松叶 清凉"
-    },
-    "zh-TW": {
-      "name": "松針茶",
-      "oneLine": "去松脂的工序決定味道的松針茶——嫩松針處理曬乾沖泡，清爽松香與乾淨味道暈染在淡黃色湯色中。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，冷泡亦清爽。",
-      "origin": "韓國全境，用赤松嫩針。",
-      "process": "松針泡水去松脂，蒸後曬乾沖泡。",
-      "story": "松樹遍布韓國山地，乾松針茶為古老民間飲法。",
-      "flavor": "清爽松香，味道乾淨，湯色淺金。",
-      "pairing": "豐盛餐食後能讓口腔清爽，也與松片、年糕和堅果很搭。清澈的松香沖去厚重感，收尾乾淨，冷泡時香氣也依然存在。起司焗烤等厚重濃郁的料理會與松香相爭，應避免。",
-      "brewTip": "松脂去淨才不澀，冷泡也好。",
-      "keep": "密封乾燥。",
-      "keywords": "松針茶 松葉 清涼"
     },
     "originCountryCode": "kr"
   },
@@ -21385,120 +19724,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "kr"
   },
   {
-    "id": "herb-lotusroot",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "藕",
-    "sub": "Lotus Root Tea",
-    "alias": [
-      "연뿌리차",
-      "우절차"
-    ],
-    "hz": "蓮藕茶",
-    "hs": "莲藕茶",
-    "rom": "Yeongeun-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-roast b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "연근을 얇게 썰어 말려 볶아 달인 차입니다. 연잎차와는 쓰는 부위가 다릅니다.",
-        "연근은 반찬으로 흔한 재료로, 말려 볶은 차가 가정에서 전해집니다."
-      ],
-      "en": [
-        "Lotus root sliced, dried, roasted and decocted — a different part of the plant from lotus leaf tea.",
-        "A common side-dish ingredient whose roasted slices became a household tea."
-      ],
-      "zh-CN": [
-        "莲藕切片晒干炒后煎煮，与荷叶茶取材不同。",
-        "莲藕是常见配菜，炒片成家庭茶。"
-      ],
-      "zh-TW": [
-        "蓮藕切片曬乾炒後煎煮，與荷葉茶取材不同。",
-        "蓮藕是常見配菜，炒片成家庭茶。"
-      ]
-    },
-    "ko": {
-      "name": "연근차",
-      "oneLine": "연잎이 아닌 연근을 얇게 썰어 말리고 볶아 달인 차 — 구수한 볶은 향 속에 옅은 전분 단맛이 포근하게 감돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 달이면 더 구수합니다.",
-      "origin": "한국 전역. 연근을 얇게 썰어 말리고 볶아 씁니다.",
-      "process": "연근을 썰어 말려 볶은 뒤 물에 달입니다.",
-      "story": "연근은 반찬으로 흔한 재료였고, 말려 볶은 차도 가정에서 마셔 왔습니다.",
-      "flavor": "구수한 볶은 향과 옅은 전분 단맛.",
-      "pairing": "죽·연근조림·구운 떡과 잘 어울리고 겨울철 식사에 곁들이면 든든합니다. 구수한 볶은 향과 옅은 전분 단맛이 뿌리채소 요리의 담백함과 결이 같아 편안하게 이어지지만, 새콤한 과일과는 구수함이 묻혀 버립니다.",
-      "brewTip": "달일수록 구수합니다. 10분가량 달여도 좋습니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "연근차 연뿌리 우절 볶은연근"
-    },
-    "en": {
-      "name": "Lotus Root Tea",
-      "oneLine": "Not the leaf but the root — lotus root sliced, dried, roasted and decocted, with a toasty aroma and faint starchy sweetness.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; decocting deepens the toastiness.",
-      "origin": "Korea; lotus root sliced thin, dried and roasted.",
-      "process": "Root sliced, dried, roasted, then decocted in water.",
-      "story": "Lotus root was a common side-dish ingredient; roasted, it also became a home tea.",
-      "flavor": "Toasty aroma with a faint starchy sweetness.",
-      "pairing": "It pairs well with porridge, braised lotus root and grilled rice cakes, and adds warmth beside a winter meal. Its toasty aroma and faint starchy sweetness share the plain character of root-vegetable dishes, but next to tart fruit the toastiness is drowned out.",
-      "brewTip": "Longer decoction makes it toastier; ten minutes is good.",
-      "keep": "Sealed and dry.",
-      "keywords": "lotus root tea yeongeun roasted"
-    },
-    "zh-CN": {
-      "name": "莲藕茶",
-      "oneLine": "用的不是莲叶而是莲藕，切薄晒干炒后煎煮——焦香之中，淡淡的淀粉甜味温暖环绕。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，煎煮更香。",
-      "origin": "韩国全境，莲藕切片晒干炒制。",
-      "process": "藕切片晒干炒后加水煎煮。",
-      "story": "莲藕是常见配菜，炒干片亦为家庭茶。",
-      "flavor": "焦香，微带淀粉甜。",
-      "pairing": "与粥、红烧莲藕和烤米糕很搭配，在冬日餐食旁增添暖意。烘焙香与淡淡的淀粉甘甜共享根茎类菜肴朴素的气质，但在酸味水果旁，烘焙香会被淹没。",
-      "brewTip": "煎久更香，约十分钟为宜。",
-      "keep": "密封干燥。",
-      "keywords": "莲藕茶 莲藕 炒藕片"
-    },
-    "zh-TW": {
-      "name": "蓮藕茶",
-      "oneLine": "用的不是蓮葉而是蓮藕，切薄曬乾炒後煎煮——焦香之中，淡淡的澱粉甜味溫暖環繞。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，煎煮更香。",
-      "origin": "韓國全境，蓮藕切片曬乾炒製。",
-      "process": "藕切片曬乾炒後加水煎煮。",
-      "story": "蓮藕是常見配菜，炒乾片亦為家庭茶。",
-      "flavor": "焦香，微帶澱粉甜。",
-      "pairing": "與粥、滷蓮藕和烤年糕很搭，配冬季餐食更添溫暖。焦香與淡淡的澱粉甜味，與根莖類料理共享樸實的性格；但配酸味水果時，焦香會被淹沒。",
-      "brewTip": "煎久更香，約十分鐘為宜。",
-      "keep": "密封乾燥。",
-      "keywords": "蓮藕茶 蓮藕 炒藕片"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "herb-reishi",
     "group": "everyday",
     "kind": "tea",
@@ -21609,463 +19834,6 @@ window.TEAFaiData = (function () {
       "brewTip": "切得越薄越易出味，小火慢煎。",
       "keep": "密封乾燥，受潮易發霉。",
       "keywords": "靈芝茶 靈芝 煎茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-mulberry-fruit",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "椹",
-    "sub": "Mulberry Fruit Tea",
-    "alias": [
-      "오디청차",
-      "桑椹茶",
-      "뽕열매차"
-    ],
-    "hz": "桑椹茶",
-    "hs": "桑葚茶",
-    "rom": "Odi-cha",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "10g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "뽕나무 열매 오디를 말려 우린 차입니다. 뽕잎차와는 다른 항목입니다.",
-        "검게 익은 오디를 말리거나 청으로 만들어 마시며, 우린 열매는 그대로 먹기도 합니다."
-      ],
-      "en": [
-        "Dried mulberry fruit steeped in hot water — distinct from mulberry leaf tea.",
-        "Black-ripe berries are dried or made into syrup; the steeped fruit can be eaten."
-      ],
-      "zh-CN": [
-        "用桑树果实桑葚晒干冲泡，与桑叶茶不同。",
-        "桑葚晒干或做成糖渍冲泡，泡过的果实也可食用。"
-      ],
-      "zh-TW": [
-        "用桑樹果實桑葚曬乾沖泡，與桑葉茶不同。",
-        "桑葚曬乾或做成糖漬沖泡，泡過的果實也可食用。"
-      ]
-    },
-    "ko": {
-      "name": "오디차",
-      "oneLine": "초여름 검게 익은 오디를 말려 우린, 뽕잎차와는 다른 열매 차 — 보랏빛 수색에 달콤함과 옅은 신맛, 베리 향이 돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 10g",
-      "rounds": "2회",
-      "steepBasis": "90도에서 5분. 열매를 살짝 으깨면 색과 단맛이 잘 우러납니다.",
-      "origin": "한국 전역. 초여름에 검게 익은 오디를 말려 씁니다.",
-      "process": "오디를 말려 뜨거운 물에 우립니다.",
-      "story": "뽕잎차가 잎의 차라면 오디차는 열매의 차로, 제철 간식이던 오디를 말려 두고 마셨습니다.",
-      "flavor": "달콤하고 옅은 신맛, 베리 같은 향. 수색은 옅은 보랏빛입니다.",
-      "pairing": "요거트·아이스크림·팬케이크·치즈케이크와 잘 어울리고, 차갑게 우려 여름 디저트와 곁들이면 상큼합니다. 오디의 달콤함과 옅은 신맛이 유제품의 부드러움과 어우러져 베리 소스를 곁들인 듯한 조화를 만들지만, 매운 음식 뒤에는 단맛이 튀어 아쉽습니다.",
-      "brewTip": "우린 뒤 열매를 건져 먹으면 단맛이 남습니다.",
-      "keep": "밀봉해 서늘하게. 말린 열매는 습기에 약합니다.",
-      "keywords": "오디차 뽕열매桑椹 오디"
-    },
-    "en": {
-      "name": "Mulberry Fruit Tea",
-      "oneLine": "Mulberries ripened black in early summer, dried and steeped — a fruit tea distinct from mulberry leaf, sweet and lightly tart in pale purple.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "10 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "90 °C for 5 minutes; crush the berries lightly for more color and sweetness.",
-      "origin": "Across Korea; berries ripened black in early summer, dried.",
-      "process": "Berries dried, then steeped in hot water.",
-      "story": "Where mulberry leaf tea uses the leaf, this is the fruit — a seasonal snack preserved by drying.",
-      "flavor": "Sweet with a light tartness and a berry note; pale purple liquor.",
-      "pairing": "It goes well with yogurt, ice cream, pancakes and cheesecake, and brewed cold beside a summer dessert it tastes bright. The mulberry's sweetness and light tartness blend with dairy like a berry sauce, but after spicy food its sweetness jumps out awkwardly.",
-      "brewTip": "Eat the steeped berries afterwards — they stay sweet.",
-      "keep": "Sealed and cool; dried berries dislike humidity.",
-      "keywords": "mulberry fruit tea odi sangshen berry"
-    },
-    "zh-CN": {
-      "name": "桑葚茶",
-      "oneLine": "初夏熟黑的桑葚晒干冲泡，不同于桑叶茶的果茶——淡紫汤色中，甜味、微酸与莓香交融。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配10克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡5分钟，轻轻压碎果实更出色出甜。",
-      "origin": "韩国全境，初夏变黑的桑葚晒干使用。",
-      "process": "桑葚晒干后用热水冲泡。",
-      "story": "桑叶茶用叶，桑葚茶用果，是把时令果子晒干保存的喝法。",
-      "flavor": "甜中带微酸，有浆果香，汤色淡紫。",
-      "pairing": "与酸奶、冰淇淋、美式松饼和芝士蛋糕很搭配，夏天在甜点旁冰镇饮用味道明亮。桑葚的甘甜与淡淡酸味像莓果酱般与乳制品融合，但辛辣食物之后，它的甜味会突兀地跳出来。",
-      "brewTip": "泡过的果实捞出来吃，仍然甜。",
-      "keep": "密封阴凉，干果怕潮。",
-      "keywords": "桑葚茶 桑葚 果茶"
-    },
-    "zh-TW": {
-      "name": "桑葚茶",
-      "oneLine": "初夏熟黑的桑葚曬乾沖泡，不同於桑葉茶的果茶——淡紫湯色中，甜味、微酸與莓香交融。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配10公克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡5分鐘，輕輕壓碎果實更出色出甜。",
-      "origin": "韓國全境，初夏變黑的桑葚曬乾使用。",
-      "process": "桑葚曬乾後用熱水沖泡。",
-      "story": "桑葉茶用葉，桑葚茶用果，是把時令果子曬乾保存的喝法。",
-      "flavor": "甜中帶微酸，有漿果香，湯色淡紫。",
-      "pairing": "與優格、冰淇淋、鬆餅和起司蛋糕很搭，夏天配甜點冷泡滋味明亮。桑椹的甜味與淡淡酸味像莓果醬般與乳製品融合；但辛辣食物之後，它的甜味會突兀地跳出來。",
-      "brewTip": "泡過的果實撈出來吃，仍然甜。",
-      "keep": "密封陰涼，乾果怕潮。",
-      "keywords": "桑葚茶 桑葚 果茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-corn",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "玉",
-    "sub": "Roasted Corn Tea",
-    "alias": [
-      "볶은옥수수차",
-      "옥수수알차"
-    ],
-    "hz": "玉米茶",
-    "hs": "玉米茶",
-    "rom": "Oksusu-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "10g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-roast b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "옥수수 알갱이를 볶아 끓인 차입니다. 수염만 쓰는 옥수수수염차보다 맛이 진합니다.",
-        "알갱이를 노릇하게 볶아 물에 끓이면 팝콘 같은 고소한 향이 납니다."
-      ],
-      "en": [
-        "Roasted corn kernels simmered in water — deeper than corn silk tea, which uses only the silk.",
-        "Kernels roasted until golden give a popcorn-like toastiness when boiled."
-      ],
-      "zh-CN": [
-        "炒玉米粒煮成的茶，比只用须的玉米须茶更浓。",
-        "玉米粒炒至金黄后煮水，有爆米花般的焦香。"
-      ],
-      "zh-TW": [
-        "炒玉米粒煮成的茶，比只用鬚的玉米鬚茶更濃。",
-        "玉米粒炒至金黃後煮水，有爆米花般的焦香。"
-      ]
-    },
-    "ko": {
-      "name": "옥수수차",
-      "oneLine": "수염차가 아닌 알갱이를 볶아 끓여 더 진한 옥수수차 — 노란 수색에 팝콘 같은 볶은 곡물 향과 옅은 단맛이 돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 10g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 주전자에 끓이면 더 구수합니다.",
-      "origin": "한국 전역. 말린 옥수수 알갱이를 볶아 씁니다.",
-      "process": "알갱이를 볶은 뒤 뜨거운 물에 우리거나 끓입니다.",
-      "story": "수염차와 함께 옥수수를 버릴 것 없이 마시던 방식이 차로 자리 잡았습니다.",
-      "flavor": "팝콘 같은 볶은 곡물 향과 옅은 단맛, 노란 수색.",
-      "pairing": "떡볶이·김밥·튀김 같은 분식과 잘 어울리고, 평범한 식사에 물처럼 곁들여도 부담이 없습니다. 팝콘 같은 구수한 볶은 곡물 향이 분식의 매콤달콤함 사이에서 입안을 편안하게 정리해 주며, 차갑게 마셔도 구수합니다. 섬세한 꽃차 다과와는 결이 다릅니다.",
-      "brewTip": "알갱이가 갈라질 만큼 볶은 것이 잘 우러납니다.",
-      "keep": "밀봉해 건조하게. 볶은 알갱이는 눅눅해지기 쉽습니다.",
-      "keywords": "옥수수차 볶은옥수수 구수한차 곡물차"
-    },
-    "en": {
-      "name": "Roasted Corn Tea",
-      "oneLine": "Kernels, not silk — roasted corn simmered for a deeper cup, golden liquor with popcorn-like roasted grain and light sweetness.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "10 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; simmering in a kettle deepens it.",
-      "origin": "Across Korea; dried corn kernels, roasted.",
-      "process": "Kernels roasted, then steeped or simmered.",
-      "story": "Alongside corn silk tea, a no-waste way of drinking the whole corn plant.",
-      "flavor": "Popcorn-like roasted grain and light sweetness; golden liquor.",
-      "pairing": "It pairs well with snack-bar food like tteokbokki, gimbap and fritters, and can sit beside an ordinary meal like water. Its popcorn-like roasted grain flavor settles the palate between bites of sweet-spicy food, and it stays toasty even iced. It is a different world from delicate floral tea sweets.",
-      "brewTip": "Kernels roasted until they split extract best.",
-      "keep": "Sealed and dry — roasted kernels stale quickly.",
-      "keywords": "roasted corn tea oksusu grain tea popcorn"
-    },
-    "zh-CN": {
-      "name": "玉米茶",
-      "oneLine": "不用玉米须而用炒过的玉米粒煮成、味道更浓——金黄汤色中，爆米花般的炒谷香与微甜醇厚可口。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配10克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，用壶煮更香。",
-      "origin": "韩国全境，干玉米粒炒制使用。",
-      "process": "玉米粒炒后冲泡或煮。",
-      "story": "与玉米须茶一样，是把玉米充分利用的喝法。",
-      "flavor": "爆米花般的谷香与微甜，汤色金黄。",
-      "pairing": "与辣炒年糕、紫菜包饭、炸物等小吃摊食物很搭配，也可像水一样放在普通餐食旁。爆米花般的烤谷物风味在甜辣食物的间隙安抚味觉，冰镇后依然烘焙香十足。它与精致的花香茶点是完全不同的世界。",
-      "brewTip": "炒到玉米粒裂开的最易出味。",
-      "keep": "密封干燥，炒粒易受潮。",
-      "keywords": "玉米茶 炒玉米 谷物茶"
-    },
-    "zh-TW": {
-      "name": "玉米茶",
-      "oneLine": "不用玉米鬚而用炒過的玉米粒煮成、味道更濃——金黃湯色中，爆米花般的炒穀香與微甜醇厚可口。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配10公克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，用壺煮更香。",
-      "origin": "韓國全境，乾玉米粒炒製使用。",
-      "process": "玉米粒炒後沖泡或煮。",
-      "story": "與玉米鬚茶一樣，是把玉米充分利用的喝法。",
-      "flavor": "爆米花般的穀香與微甜，湯色金黃。",
-      "pairing": "與辣炒年糕、海苔飯捲、炸物等小吃店食物很搭，也能像水一樣配普通餐食。近似爆米花的烤穀物風味，能在酸甜辛辣的食物之間安頓味蕾，冰飲也依然焦香。它與精緻的花香茶點是完全不同的世界。",
-      "brewTip": "炒到玉米粒裂開的最易出味。",
-      "keep": "密封乾燥，炒粒易受潮。",
-      "keywords": "玉米茶 炒玉米 穀物茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-turmeric",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "鬱",
-    "sub": "Turmeric Tea",
-    "alias": [
-      "강황차",
-      "진도울금차"
-    ],
-    "hz": "鬱金茶",
-    "hs": "郁金茶",
-    "rom": "Ulgeum-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-herb b-medium k-crisp r-clean s-hot s-milk w-quick p-solo c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "생강과의 울금을 썰어 말리거나 가루로 내어 타는 차입니다.",
-        "전남 진도가 울금 산지로 이름났고, 카레의 노란빛을 내는 향신료와 같은 식물입니다."
-      ],
-      "en": [
-        "Turmeric from the ginger family, sliced and dried or powdered into hot water.",
-        "Jindo in Jeollanam-do is known for turmeric; it is the same plant that colors curry yellow."
-      ],
-      "zh-CN": [
-        "姜科的郁金切片晒干或磨粉冲泡的茶。",
-        "全罗南道珍岛是郁金产地，与给咖喱染黄的香料同源。"
-      ],
-      "zh-TW": [
-        "薑科的鬱金切片曬乾或磨粉沖泡的茶。",
-        "全羅南道珍島是鬱金產地，與給咖哩染黃的香料同源。"
-      ]
-    },
-    "ko": {
-      "name": "울금차",
-      "oneLine": "진도가 이름난 산지, 카레의 노란빛을 내는 그 울금의 차 — 진한 노란 수색에 흙 내음과 매콤한 끝맛이 남습니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 가루는 물에 풀어 끓입니다.",
-      "origin": "전남 진도를 비롯한 한국 남부. 가을에 캐어 쪄서 말립니다.",
-      "process": "덩이줄기를 쪄서 말린 뒤 썰거나 가루로 만듭니다.",
-      "story": "카레를 노랗게 물들이는 향신료의 원료로, 진도에서는 차로도 즐깁니다.",
-      "flavor": "흙 내음과 매콤한 끝맛, 진한 노란 수색.",
-      "pairing": "따뜻한 우유에 타서 마시면 부드럽고, 꿀 빵·구운 바나나·카레 같은 향신료 음식과도 결이 맞습니다. 흙 내음과 매콤한 끝맛이 우유의 고소함에 눌려 둥글어지고, 진한 노란 수색이 식탁에 색을 더합니다. 맑은 국과는 향이 앞서 따로 마시는 게 좋습니다.",
-      "brewTip": "옷과 도마에 노란 물이 들기 쉬우니 주의하세요.",
-      "keep": "밀봉해 건조하게. 가루는 향이 빨리 날아갑니다.",
-      "keywords": "울금차 강황 진도 커큐민 노란차"
-    },
-    "en": {
-      "name": "Turmeric Tea",
-      "oneLine": "Turmeric from famed Jindo, the plant that colours curry yellow — deep yellow liquor with an earthy scent and peppery finish.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; powder is whisked in and simmered.",
-      "origin": "Southern Korea, especially Jindo; dug in autumn, steamed and dried.",
-      "process": "Rhizomes steamed, dried, then sliced or ground.",
-      "story": "The spice that turns curry yellow, enjoyed as a tea around Jindo.",
-      "flavor": "Earthy scent, a peppery finish, deep yellow liquor.",
-      "pairing": "Stirred into warm milk it turns soft, and it also matches honeyed bread, baked banana or spiced food like curry. The earthy scent and peppery finish are rounded by the milk's richness, and the deep yellow liquor colors the table. Beside a clear soup the spice leads too much, so drink it apart.",
-      "brewTip": "It stains clothes and boards yellow — handle with care.",
-      "keep": "Sealed and dry; powder loses scent fast.",
-      "keywords": "turmeric tea ulgeum jindo golden"
-    },
-    "zh-CN": {
-      "name": "郁金茶",
-      "oneLine": "产自名产地珍岛、为咖喱染上黄色的郁金——浓黄汤色中，土香与辛辣尾韵分明留存。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，粉末则溶入水中煮。",
-      "origin": "韩国南部，以全罗南道珍岛为代表，秋季采挖蒸干。",
-      "process": "块茎蒸后晒干，切片或磨粉。",
-      "story": "是给咖喱染黄的香料原料，珍岛一带也泡茶喝。",
-      "flavor": "土香、微辣收尾，汤色深黄。",
-      "pairing": "搅入热牛奶会变得柔和，也配蜂蜜面包、烤香蕉或咖喱等香料食物。大地香气与胡椒般的收尾被牛奶的浓郁圆润下来，深黄色茶汤为餐桌着色。但放在清汤旁，香料味过于主导，请分开饮用。",
-      "brewTip": "容易把衣服和砧板染黄，注意使用。",
-      "keep": "密封干燥，粉末香气散得快。",
-      "keywords": "郁金茶 姜黄 珍岛"
-    },
-    "zh-TW": {
-      "name": "鬱金茶",
-      "oneLine": "產自名產地珍島、為咖哩染上黃色的鬱金——濃黃湯色中，土香與辛辣尾韻分明留存。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3公克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，粉末則溶入水中煮。",
-      "origin": "韓國南部，以全羅南道珍島為代表，秋季採挖蒸乾。",
-      "process": "塊莖蒸後曬乾，切片或磨粉。",
-      "story": "是給咖哩染黃的香料原料，珍島一帶也泡茶喝。",
-      "flavor": "土香、微辣收尾，湯色深黃。",
-      "pairing": "攪入溫牛奶會變得柔和，也與蜂蜜麵包、烤香蕉或咖哩等香料食物相配。大地香氣與胡椒般的收尾被牛奶的醇厚圓潤化，深黃色茶湯為餐桌上色。配清湯時香料味太過主導，建議分開喝。",
-      "brewTip": "容易把衣服和砧板染黃，注意使用。",
-      "keep": "密封乾燥，粉末香氣散得快。",
-      "keywords": "鬱金茶 薑黃 珍島"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-polygala",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "志",
-    "sub": "Polygala Root Tea",
-    "alias": [
-      "원지뿌리차",
-      "遠志茶"
-    ],
-    "hz": "遠志茶",
-    "hs": "远志茶",
-    "rom": "Wonji-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "5g",
-    "water": "200ml",
-    "steeps": [
-      600,
-      600
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-night a-herb b-medium r-clean s-hot w-quick p-solo c-none m-calm",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "원지의 뿌리를 말려 달여 마시는 차입니다.",
-        "가늘고 긴 뿌리를 쓰는 한방 약재로, 심지를 빼고 말린 것을 차로 달입니다."
-      ],
-      "en": [
-        "The root of polygala, dried and decocted.",
-        "A slender-rooted herbal material, its core removed before drying and simmering."
-      ],
-      "zh-CN": [
-        "远志的根晒干煎煮的茶。",
-        "细长根的药材，去心晒干后煎水。"
-      ],
-      "zh-TW": [
-        "遠志的根曬乾煎煮的茶。",
-        "細長根的藥材，去心曬乾後煎水。"
-      ]
-    },
-    "ko": {
-      "name": "원지차",
-      "oneLine": "가늘고 긴 뿌리의 심지를 빼고 말려 달이는 한방 약재 원지의 차 — 갈색 수색에 쌉쌀한 첫맛과 구수한 뒷맛이 돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 5g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 10분, 달이듯 우립니다.",
-      "origin": "한국 전역. 가을에 캔 뿌리를 심지를 빼고 말려 씁니다.",
-      "process": "뿌리를 다듬어 말린 뒤 물에 달입니다.",
-      "story": "'뜻을 멀리 둔다'는 이름의 약재로, 오래 한방에서 써 온 뿌리입니다.",
-      "flavor": "쌉쌀한 첫맛과 구수한 뒷맛, 옅은 갈색 수색.",
-      "pairing": "단독으로 마시거나 대추·곶감 같은 단 간식을 곁들이면 잘 어울립니다. 쌉쌀한 첫맛을 단 간식이 눌러 주고 구수한 뒷맛이 천천히 이어져 균형이 잡히지만, 가벼운 샐러드나 과일과는 쓴맛이 앞서 조화가 깨집니다.",
-      "brewTip": "달이는 시간이 짧으면 쌉쌀함만 남습니다. 충분히 달이세요.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "원지차 遠志 뿌리차 약재차"
-    },
-    "en": {
-      "name": "Polygala Root Tea",
-      "oneLine": "Polygala root, cored and dried from slender herbal roots, decocted — pale brown liquor, bitter first taste and a toasty finish.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "5 g to 200 ml",
-      "rounds": "2 decoctions",
-      "steepBasis": "95 °C for 10 minutes, simmered like a decoction.",
-      "origin": "Across Korea; autumn roots, cored and dried.",
-      "process": "Roots trimmed, dried, then simmered.",
-      "story": "A root long used in herbal practice, its name suggesting far-reaching resolve.",
-      "flavor": "Bitter first taste, toasty finish, pale brown liquor.",
-      "pairing": "Drink it on its own or with a sweet snack such as jujubes or dried persimmon. The sweetness presses down the bitter first taste while the toasty finish unfolds slowly for balance, but with a light salad or fruit the bitterness leads and the pairing falls apart.",
-      "brewTip": "Too short a simmer leaves only bitterness — give it time.",
-      "keep": "Sealed and dry.",
-      "keywords": "polygala wonji root tea herbal"
-    },
-    "zh-CN": {
-      "name": "远志茶",
-      "oneLine": "细长根去芯晒干煎煮的韩方药材远志——淡褐汤色中，微苦的初味接上醇香的余味。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配5克",
-      "rounds": "2煎",
-      "steepBasis": "95度煎10分钟。",
-      "origin": "韩国全境，秋季采根去心晒干。",
-      "process": "根修整晒干后煎煮。",
-      "story": "名字寓意志向远大，是沿用已久的根类药材。",
-      "flavor": "先苦后香，汤色浅褐。",
-      "pairing": "单独饮用，或配红枣、柿饼等甜味小吃。甜味压住苦味的前调，烘焙的收尾缓缓展开以求平衡，但与清淡沙拉或水果同享时，苦味主导，搭配会散架。",
-      "brewTip": "煎的时间短只剩苦味，要煎足。",
-      "keep": "密封干燥。",
-      "keywords": "远志茶 远志 根茶"
-    },
-    "zh-TW": {
-      "name": "遠志茶",
-      "oneLine": "細長根去芯曬乾煎煮的韓方藥材遠志——淡褐湯色中，微苦的初味接上醇香的餘味。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配5公克",
-      "rounds": "2煎",
-      "steepBasis": "95度煎10分鐘。",
-      "origin": "韓國全境，秋季採根去心曬乾。",
-      "process": "根修整曬乾後煎煮。",
-      "story": "名字寓意志向遠大，是沿用已久的根類藥材。",
-      "flavor": "先苦後香，湯色淺褐。",
-      "pairing": "單獨喝，或配大棗、柿餅等甜點心。甜味壓住苦味的前調，焦香的收尾緩緩展開以取得平衡；但配清淡沙拉或水果時，苦味會主導，搭配便瓦解。",
-      "brewTip": "煎的時間短只剩苦味，要煎足。",
-      "keep": "密封乾燥。",
-      "keywords": "遠志茶 遠志 根茶"
     },
     "originCountryCode": "kr"
   },
@@ -22181,120 +19949,6 @@ window.TEAFaiData = (function () {
       "brewTip": "粉容易結塊，要少量多次攪。",
       "keep": "密封乾燥，粉易變質。",
       "keywords": "薏苡茶 薏苡仁 穀物茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-ginkgo",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "杏",
-    "sub": "Ginkgo Leaf Tea",
-    "alias": [
-      "은행잎차",
-      "銀杏葉茶"
-    ],
-    "hz": "銀杏茶",
-    "hs": "银杏茶",
-    "rom": "Eunhaeng-cha",
-    "temp": 85,
-    "tempRange": "80~90℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      180,
-      180
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-herb a-grass b-light r-clean s-hot w-quick p-solo c-none m-calm",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "은행나무 잎을 말리고 덖어 우린 차입니다. 열매가 아닌 잎을 씁니다.",
-        "가을에 노랗게 물든 잎을 모아 말리는데, 충분히 말리고 덖어 특유의 성분을 누그러뜨립니다."
-      ],
-      "en": [
-        "Ginkgo leaves dried, pan-fired and steeped — the leaf, not the nut.",
-        "Yellow autumn leaves are gathered and dried; thorough drying and firing softens their harsh edge."
-      ],
-      "zh-CN": [
-        "银杏叶晒干炒制后冲泡，用的是叶不是果。",
-        "收集秋季变黄的叶晒干，充分干燥炒制以缓和其烈性成分。"
-      ],
-      "zh-TW": [
-        "銀杏葉曬乾炒製後沖泡，用的是葉不是果。",
-        "收集秋季變黃的葉曬乾，充分乾燥炒製以緩和其烈性成分。"
-      ]
-    },
-    "ko": {
-      "name": "은행차",
-      "oneLine": "열매가 아닌, 가을에 노랗게 물든 은행잎을 말리고 덖어 우린 잎차 — 노란빛 수색에 옅은 풀 향과 쌉쌀한 뒷맛이 돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "85도에서 3분. 너무 오래 우리면 쌉쌀함이 강해집니다.",
-      "origin": "한국 전역. 가을에 노랗게 물든 은행잎을 말려 씁니다.",
-      "process": "잎을 씻어 말린 뒤 덖어 우립니다.",
-      "story": "열매의 차가 아니라 잎의 차로, 가로수 은행잎을 모아 만들던 가을 차입니다.",
-      "flavor": "옅은 풀 향과 쌉쌀한 뒷맛, 연한 노란빛 수색.",
-      "pairing": "기름진 식사 뒤에 단독으로 마시면 입안이 정리되고, 곁들인다면 구운 은행·밤 같은 소박한 간식이 어울립니다. 옅은 풀 향과 쌉쌀한 뒷맛이 느끼함을 가볍게 끊어 주지만, 단 디저트와 함께 마시면 쌉쌀함이 도드라져 어긋납니다.",
-      "brewTip": "반드시 잘 말리고 덖은 잎을 쓰세요. 생잎은 쓰지 않습니다.",
-      "keep": "밀봉해 건조하게.",
-      "keywords": "은행차 은행잎차 銀杏 잎차"
-    },
-    "en": {
-      "name": "Ginkgo Leaf Tea",
-      "oneLine": "Not the nut but the leaf — autumn-yellow ginkgo leaves dried and pan-fired, pale yellow liquor with a light green scent and bittersweet finish.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "85 °C for 3 minutes; longer steeping turns it harsh.",
-      "origin": "Across Korea; ginkgo leaves gathered when yellow in autumn.",
-      "process": "Leaves washed, dried, pan-fired, then steeped.",
-      "story": "A tea of the leaf, not the nut — an autumn cup made from gathered ginkgo leaves.",
-      "flavor": "Light green scent, bittersweet finish, pale yellow liquor.",
-      "pairing": "On its own after a rich meal it tidies the palate, and a plain snack like roasted ginkgo nuts or chestnuts suits it. Its light green scent and bittersweet finish cut heaviness cleanly, but with a sweet dessert the bitterness stands out and clashes.",
-      "brewTip": "Use only well-dried, fired leaves — never fresh ones.",
-      "keep": "Sealed and dry.",
-      "keywords": "ginkgo leaf tea eunhaeng leaf"
-    },
-    "zh-CN": {
-      "name": "银杏茶",
-      "oneLine": "用的不是果实，而是秋日变黄的银杏叶，晒干炒制——淡黄汤色中，清淡草香与微苦余味浮动。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡3分钟，久泡会太苦。",
-      "origin": "韩国全境，秋季变黄的银杏叶晒干。",
-      "process": "叶洗净晒干炒制后冲泡。",
-      "story": "不是果实而是叶子的茶，是收集行道树银杏叶的秋茶。",
-      "flavor": "淡草香、微苦收尾，汤色浅黄。",
-      "pairing": "丰盛一餐后单独饮用能收拾味觉，烤银杏果或栗子等朴素小吃也适合它。淡淡的青绿香气与苦甜收尾利落地削减厚重感，但与甜味甜点同享时，苦味会突出并相冲。",
-      "brewTip": "务必用充分晒干炒过的叶，不要用生叶。",
-      "keep": "密封干燥。",
-      "keywords": "银杏茶 银杏叶 叶茶"
-    },
-    "zh-TW": {
-      "name": "銀杏茶",
-      "oneLine": "用的不是果實，而是秋日變黃的銀杏葉，曬乾炒製——淡黃湯色中，清淡草香與微苦餘味浮動。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3公克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡3分鐘，久泡會太苦。",
-      "origin": "韓國全境，秋季變黃的銀杏葉曬乾。",
-      "process": "葉洗淨曬乾炒製後沖泡。",
-      "story": "不是果實而是葉子的茶，是收集行道樹銀杏葉的秋茶。",
-      "flavor": "淡草香、微苦收尾，湯色淺黃。",
-      "pairing": "豐盛餐食後單獨喝能收拾味蕾，配烤銀杏或栗子等樸實點心也合適。淡淡的青綠香氣與苦甜收尾俐落地切開厚重感；但配甜的甜點時，苦味會突出而相衝。",
-      "brewTip": "務必用充分曬乾炒過的葉，不要用生葉。",
-      "keep": "密封乾燥。",
-      "keywords": "銀杏茶 銀杏葉 葉茶"
     },
     "originCountryCode": "kr"
   },
@@ -22523,121 +20177,6 @@ window.TEAFaiData = (function () {
       "brewTip": "白色內皮太多會過苦。",
       "keep": "青要冷藏。",
       "keywords": "葡萄柚茶 葡萄柚青 果茶"
-    },
-    "originCountryCode": "kr"
-  },
-  {
-    "id": "herb-purple-perilla",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "蘇",
-    "sub": "Perilla Leaf Tea",
-    "alias": [
-      "차조기차",
-      "자소엽차",
-      "紫蘇葉"
-    ],
-    "hz": "紫蘇茶",
-    "hs": "紫苏茶",
-    "rom": "Jaso-cha",
-    "temp": 85,
-    "tempRange": "80~90℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      180,
-      180
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-herb b-light k-crisp r-clean s-hot w-quick p-meal p-solo c-none m-calm",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "보랏빛 자소(차조기) 잎을 말려 우린 차입니다.",
-        "깻잎과 같은 꿀풀과 식물로, 잎 뒷면이 자줏빛인 품종을 차와 약재로 씁니다."
-      ],
-      "en": [
-        "Purple perilla leaves dried and steeped.",
-        "A mint-family plant like Korean perilla; the purple-backed variety serves as tea and herbal material."
-      ],
-      "zh-CN": [
-        "紫苏叶晒干冲泡的茶。",
-        "与苏子叶同属唇形科，叶背紫色的品种用作茶与药材。"
-      ],
-      "zh-TW": [
-        "紫蘇葉曬乾沖泡的茶。",
-        "與蘇子葉同屬唇形科，葉背紫色的品種用作茶與藥材。"
-      ]
-    },
-    "ko": {
-      "name": "자소차",
-      "oneLine": "깻잎과 같은 꿀풀과, 잎 뒷면이 자줏빛인 자소를 말려 우린 차 — 자줏빛 수색에 자소 특유의 향과 옅은 단맛이 돕니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g",
-      "rounds": "2회",
-      "steepBasis": "85도에서 3분. 뜨거우면 향이 날아갑니다.",
-      "origin": "한국 전역. 여름에 딴 자소 잎을 말려 씁니다.",
-      "process": "잎을 그늘에 말려 우립니다.",
-      "story": "차조기라고도 부르는 잎으로, 장아찌와 약재를 거쳐 차로도 마시게 되었습니다.",
-      "flavor": "자소 특유의 향과 옅은 단맛, 자줏빛이 도는 수색.",
-      "pairing": "삼겹살·튀김 같은 느끼한 음식과 함께 마시면 잘 어울리고, 매실청을 조금 타도 향이 어우러집니다. 자소 특유의 또렷한 향이 기름진 맛을 눌러 입안을 개운하게 해 주지만, 섬세한 꽃향 다과와는 향이 부딪혀 따로 즐기는 게 좋습니다.",
-      "brewTip": "매실청 몇 방울을 더하면 색이 붉게 또렷해집니다.",
-      "keep": "밀봉해 건조하게. 잎차는 향이 빨리 날아갑니다.",
-      "keywords": "자소차 차조기 紫蘇 자소엽"
-    },
-    "en": {
-      "name": "Perilla Leaf Tea",
-      "oneLine": "Purple perilla, a mint-family cousin of Korean perilla with purple-backed leaves, dried and steeped — purple-tinged liquor, distinctive scent, light sweetness.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "85 °C for 3 minutes; hotter water loses the scent.",
-      "origin": "Across Korea; summer perilla leaves, dried.",
-      "process": "Leaves shade-dried, then steeped.",
-      "story": "Also called chajogi — pickled and used as a herb before it became a tea.",
-      "flavor": "Perilla's distinctive scent, light sweetness, purple-tinged liquor.",
-      "pairing": "It goes well with rich food such as grilled pork belly and fritters, and a little plum syrup blends into its scent. Perilla's distinctive aroma presses down the grease and refreshes the mouth, but it collides with delicate floral sweets, so enjoy those apart.",
-      "brewTip": "A few drops of plum syrup turn the color vivid red.",
-      "keep": "Sealed and dry — leaf teas lose scent fast.",
-      "keywords": "perilla jaso shiso purple leaf tea"
-    },
-    "zh-CN": {
-      "name": "紫苏茶",
-      "oneLine": "与苏叶同属唇形科、叶背呈紫色的紫苏晒干冲泡——带紫汤色中，紫苏特有香气与微甜浮动。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配3克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡3分钟，水太烫香气会散。",
-      "origin": "韩国全境，夏季采紫苏叶晒干。",
-      "process": "叶阴干后冲泡。",
-      "story": "在韩国是常见的香辛叶菜，腌渍与药用之外也用来泡茶。",
-      "flavor": "紫苏特有香气、微甜，汤色带紫。",
-      "pairing": "与烤五花肉、炸物等丰盛食物很搭配，一点梅子糖浆能融入它的香气。紫苏独特的香气压住油脂、清爽口腔，但与精致的花香甜点相撞，那些请分开享用。",
-      "brewTip": "滴几滴梅子青，颜色会变鲜红。",
-      "keep": "密封干燥，叶茶香气散得快。",
-      "keywords": "紫苏茶 紫苏叶 叶茶"
-    },
-    "zh-TW": {
-      "name": "紫蘇茶",
-      "oneLine": "與蘇葉同屬唇形科、葉背呈紫色的紫蘇曬乾沖泡——帶紫湯色中，紫蘇特有香氣與微甜浮動。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配3公克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡3分鐘，水太燙香氣會散。",
-      "origin": "韓國全境，夏季採紫蘇葉曬乾。",
-      "process": "葉陰乾後沖泡。",
-      "story": "在韓國是常見的香辛葉菜，醃漬與藥用之外也用來泡茶。",
-      "flavor": "紫蘇特有香氣、微甜，湯色帶紫。",
-      "pairing": "與烤五花肉、炸物等豐盛食物很搭，加一點梅子糖漿能融入它的香氣。紫蘇特有的香氣壓住油膩、讓口腔清爽；但與精緻的花香甜點相衝，建議分開享用。",
-      "brewTip": "滴幾滴梅子青，顏色會變鮮紅。",
-      "keep": "密封乾燥，葉茶香氣散得快。",
-      "keywords": "紫蘇茶 紫蘇葉 葉茶"
     },
     "originCountryCode": "kr"
   },
@@ -23216,121 +20755,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "kr"
   },
   {
-    "id": "herb-pumpkin",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "瓜",
-    "sub": "Pumpkin Tea",
-    "alias": [
-      "호박",
-      "늙은호박",
-      "南瓜"
-    ],
-    "hz": "南瓜茶",
-    "hs": "南瓜茶",
-    "rom": "Hobak-cha",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "10g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-roast b-medium k-sweet r-clean s-hot p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "한국",
-      "en": "South Korea",
-      "zh-CN": "韩国",
-      "zh-TW": "韓國"
-    },
-    "x": {
-      "ko": [
-        "늙은 호박을 썰어 말려 달인 차입니다. 자연스러운 단맛이 납니다.",
-        "겨울 식재료인 늙은 호박을 말려 두었다가 달여 마십니다."
-      ],
-      "en": [
-        "Ripe pumpkin sliced, dried and decocted; naturally sweet.",
-        "A winter store-cupboard tea from a Korean staple vegetable."
-      ],
-      "zh-CN": [
-        "老南瓜切片晒干煎煮，有天然甜味。",
-        "冬季食材老南瓜晒干收存，煎煮饮用。"
-      ],
-      "zh-TW": [
-        "老南瓜切片曬乾煎煮，有天然甜味。",
-        "冬季食材老南瓜曬乾收存，煎煮飲用。"
-      ]
-    },
-    "ko": {
-      "name": "호박차",
-      "oneLine": "겨울 식재료인 늙은 호박을 썰어 말려 두었다가 달이는 차 — 호박 본연의 단맛과 부드러운 전분감이 포근하게 우러납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 말린 호박 10g",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분. 달일수록 단맛이 진해집니다.",
-      "origin": "한국 전역. 늙은 호박을 썰어 말려 씁니다.",
-      "process": "호박을 썰어 말린 뒤 달이거나 우립니다.",
-      "story": "늙은 호박은 호박죽과 떡으로 먹던 식재료로, 말려 두면 차로도 달여 마셨습니다.",
-      "flavor": "호박의 단맛과 부드러운 전분감.",
-      "pairing": "호박죽·호박떡·구운 고구마와 잘 어울리고 겨울철 식사나 간식에 곁들이면 포근합니다. 호박의 단맛과 부드러운 전분감이 같은 재료의 음식과 자연스럽게 이어져 든든하지만, 새콤한 과일과는 단맛과 산미가 따로 놀아 아쉽습니다.",
-      "brewTip": "달일수록 단맛이 진해집니다.",
-      "keep": "말린 호박은 밀봉해 건조하게.",
-      "keywords": "호박차 늙은호박 겨울차"
-    },
-    "en": {
-      "name": "Pumpkin Tea",
-      "oneLine": "Ripe pumpkin, a winter staple, sliced and dried for the store cupboard, then decocted — natural pumpkin sweetness with a soft starchy body.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "10 g dried pumpkin to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes; decocting sweetens it.",
-      "origin": "Across Korea; ripe pumpkin sliced and dried.",
-      "process": "Pumpkin sliced, dried, then decocted or steeped.",
-      "story": "Ripe pumpkin fills porridge and rice cakes in Korea; dried, it brews as tea too.",
-      "flavor": "Pumpkin sweetness with a soft starchy body.",
-      "pairing": "It pairs well with pumpkin porridge, pumpkin rice cakes and roasted sweet potato, and adds coziness to a winter meal or snack. The pumpkin's sweetness and soft starchy body flow naturally into dishes of the same ingredient, but with tart fruit the sweetness and acidity go their own ways.",
-      "brewTip": "Longer decoction makes it sweeter.",
-      "keep": "Keep dried pumpkin sealed and dry.",
-      "keywords": "pumpkin tea hobak Korea sweet"
-    },
-    "zh-CN": {
-      "name": "南瓜茶",
-      "oneLine": "冬季食材老南瓜切片晒干存下煎煮的茶——南瓜天然的甜味与柔和粉糯感温暖溶出。",
-      "oxidation": "不发酵·无咖啡因",
-      "ratioNote": "200毫升配南瓜干10克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟，煎煮更甜。",
-      "origin": "韩国全境，用切片晒干的老南瓜。",
-      "process": "南瓜切片晒干后煎煮或冲泡。",
-      "story": "老南瓜做粥和年糕，晒干后也煎茶。",
-      "flavor": "南瓜甜味与柔和粉糯感。",
-      "pairing": "与南瓜粥、南瓜米糕和烤红薯很搭配，为冬日餐食或小吃增添温馨。南瓜的甘甜与柔和淀粉体感自然流入同食材的菜肴，但与酸味水果同享时，甜与酸会各走各路。",
-      "brewTip": "煮久甜味更浓。",
-      "keep": "南瓜干密封干燥。",
-      "keywords": "南瓜茶 南瓜 韩国"
-    },
-    "zh-TW": {
-      "name": "南瓜茶",
-      "oneLine": "冬季食材老南瓜切片曬乾存下煎煮的茶——南瓜天然的甜味與柔和粉糯感溫暖溶出。",
-      "oxidation": "不發酵·無咖啡因",
-      "ratioNote": "200毫升配南瓜乾10克",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘，煎煮更甜。",
-      "origin": "韓國全境，用切片曬乾的老南瓜。",
-      "process": "南瓜切片曬乾後煎煮或沖泡。",
-      "story": "老南瓜做粥和年糕，曬乾後也煎茶。",
-      "flavor": "南瓜甜味與柔和粉糯感。",
-      "pairing": "與南瓜粥、南瓜年糕和烤地瓜很搭，為冬季餐食或點心增添溫馨。南瓜的甜味與柔和的澱粉茶身，自然融入同一食材的料理；但配酸味水果時，甜味與酸味各走各路。",
-      "brewTip": "煮久甜味更濃。",
-      "keep": "南瓜乾密封乾燥。",
-      "keywords": "南瓜茶 南瓜 韓國"
-    },
-    "originCountryCode": "kr"
-  },
-  {
     "id": "herb-redginseng",
     "group": "everyday",
     "kind": "tea",
@@ -23905,7 +21329,8 @@ window.TEAFaiData = (function () {
     "sub": "Sweet Basil",
     "alias": [
       "나륵",
-      "羅勒"
+      "羅勒",
+      "바질"
     ],
     "hz": "羅勒",
     "hs": "罗勒",
@@ -23946,7 +21371,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "바질",
+      "name": "스위트 바질",
       "oneLine": "인도가 고향인 스위트바질 — 정향을 닮은 달콤한 향신 향이 따뜻한 물에서 피어나고, 끝에는 옅은 단맛이 남는 잎차입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
@@ -23978,7 +21403,7 @@ window.TEAFaiData = (function () {
       "keywords": "basil sweet basil herbal tea pesto"
     },
     "zh-CN": {
-      "name": "罗勒",
+      "name": "甜罗勒",
       "oneLine": "原产印度的甜罗勒——丁香般的甜香料气息在热水中绽放，收尾留下一丝甘甜的叶茶。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
@@ -23994,7 +21419,7 @@ window.TEAFaiData = (function () {
       "keywords": "罗勒 甜罗勒 花草茶"
     },
     "zh-TW": {
-      "name": "羅勒",
+      "name": "甜羅勒",
       "oneLine": "原產印度的甜羅勒——丁香般的甜香料氣息在熱水中綻放，收尾留下一絲甘甜的葉茶。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
@@ -24010,6 +21435,3247 @@ window.TEAFaiData = (function () {
       "keywords": "羅勒 甜羅勒 花草茶"
     },
     "originCountryCode": "in"
+  },
+  {
+    "id": "black-purple",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "紫",
+    "sub": "Kenya Purple Tea",
+    "alias": [
+      "퍼플티",
+      "보라차",
+      "Purple Tea",
+      "紫茶",
+      "케냐 보라차"
+    ],
+    "hz": "紫茶",
+    "hs": "紫茶",
+    "rom": "Purple Tea",
+    "temp": 90,
+    "tempRange": "90℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      120
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
+    "originCountry": {
+      "ko": "케냐",
+      "en": "Kenya",
+      "zh-CN": "肯尼亚",
+      "zh-TW": "肯亞"
+    },
+    "x": {
+      "ko": [
+        "보라색 잎을 홍차 방식으로 위조·유념·발효·건조합니다. 녹차 방식으로 만든 퍼플티도 있습니다.",
+        "케냐 차연구소(TRFK)가 자외선이 강한 고산 환경에 맞게 개발한 품종(TRFK 306/1)에서 태어났습니다. 포도와 블루베리의 보라색 성분인 안토시아닌이 잎에 많아 찻물에 붉은빛이 돕니다. 2011년 무렵부터 본격적으로 팔리기 시작했습니다."
+      ],
+      "en": [
+        "Purple leaves are made in the black-tea way — withered, rolled, fermented and dried. Green-style purple teas also exist.",
+        "It comes from a cultivar (TRFK 306/1) developed by Kenya's Tea Research Foundation for high-UV highlands. Its leaves carry anthocyanins — the purple pigment of grapes and blueberries — giving the liquor a reddish hue. Commercial sales began around 2011."
+      ],
+      "zh-CN": [
+        "紫叶按红茶工艺萎凋、揉捻、发酵、干燥。也有绿茶工艺的紫茶。",
+        "源于肯尼亚茶叶研究所（TRFK）为高紫外线高山环境培育的品种（TRFK 306/1）。叶片含葡萄、蓝莓的紫色成分花青素，茶汤带红光。2011年前后开始正式销售。"
+      ],
+      "zh-TW": [
+        "紫葉按紅茶工藝萎凋、揉捻、發酵、乾燥。也有綠茶工藝的紫茶。",
+        "源於肯亞茶葉研究所（TRFK）為高紫外線高山環境培育的品種（TRFK 306/1）。葉片含葡萄、藍莓的紫色成分花青素，茶湯帶紅光。2011年前後開始正式銷售。"
+      ]
+    },
+    "ko": {
+      "name": "케냐 퍼플티",
+      "oneLine": "잎 자체가 보라색인 케냐의 신품종 차 — 안토시아닌이 풍부하고 떫은맛이 적어 부드럽게 우러나는 홍차입니다.",
+      "oxidation": "완전 산화",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 3분.",
+      "origin": "케냐 고산 차 산지에서 재배합니다.",
+      "process": "보라색 잎을 홍차 방식으로 위조·유념·발효·건조합니다. 녹차 방식으로 만든 퍼플티도 있습니다.",
+      "story": "케냐 차연구소(TRFK)가 자외선이 강한 고산 환경에 맞게 개발한 품종(TRFK 306/1)에서 태어났습니다. 포도와 블루베리의 보라색 성분인 안토시아닌이 잎에 많아 찻물에 붉은빛이 돕니다. 2011년 무렵부터 본격적으로 팔리기 시작했습니다.",
+      "flavor": "가벼운 꽃 향과 과일 향, 일반 홍차보다 적당한 떫은맛과 부드러운 단맛.",
+      "pairing": "가벼운 케이크나 과일과 잘 어울립니다. 레몬을 넣으면 찻물이 분홍빛으로 변해 보는 재미도 있습니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "레몬즙 몇 방울이면 안토시아닌이 반응해 분홍색으로 변합니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "케냐 퍼플티 보라차 안토시아닌 purple tea"
+    },
+    "en": {
+      "name": "Kenya Purple Tea",
+      "oneLine": "Kenya's new cultivar with purple leaves — rich in anthocyanins, low in astringency, a soft-brewing black tea.",
+      "oxidation": "Fully oxidised",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 3 minutes.",
+      "origin": "Grown in Kenya's highland tea country.",
+      "process": "Purple leaves are made in the black-tea way — withered, rolled, fermented and dried. Green-style purple teas also exist.",
+      "story": "It comes from a cultivar (TRFK 306/1) developed by Kenya's Tea Research Foundation for high-UV highlands. Its leaves carry anthocyanins — the purple pigment of grapes and blueberries — giving the liquor a reddish hue. Commercial sales began around 2011.",
+      "flavor": "Light floral and fruity notes, less astringency than ordinary black tea, and a soft sweetness.",
+      "pairing": "Good with light cakes and fruit. A squeeze of lemon turns the liquor pink — fun to watch. Avoid strongly spiced food.",
+      "brewTip": "A few drops of lemon react with the anthocyanins and turn the tea pink.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "kenya purple tea anthocyanin black tea"
+    },
+    "zh-CN": {
+      "name": "肯尼亚紫茶",
+      "oneLine": "叶片本身呈紫色的肯尼亚新品种茶——花青素丰富、涩味少，冲泡柔和的红茶。",
+      "oxidation": "全发酵",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分钟。",
+      "origin": "种植于肯尼亚高山茶区。",
+      "process": "紫叶按红茶工艺萎凋、揉捻、发酵、干燥。也有绿茶工艺的紫茶。",
+      "story": "源于肯尼亚茶叶研究所（TRFK）为高紫外线高山环境培育的品种（TRFK 306/1）。叶片含葡萄、蓝莓的紫色成分花青素，茶汤带红光。2011年前后开始正式销售。",
+      "flavor": "淡淡花香果香，涩味比普通红茶少，带柔和甘甜。",
+      "pairing": "适合轻盈蛋糕与水果。加柠檬茶汤变粉红，别有趣味。避免香料味强的食物。",
+      "brewTip": "滴几滴柠檬汁，花青素反应会使茶汤变粉。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "肯尼亚紫茶 花青素 红茶 purple tea"
+    },
+    "zh-TW": {
+      "name": "肯亞紫茶",
+      "oneLine": "葉片本身呈紫色的肯亞新品種茶——花青素豐富、澀味少，沖泡柔和的紅茶。",
+      "oxidation": "全發酵",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分鐘。",
+      "origin": "種植於肯亞高山茶區。",
+      "process": "紫葉按紅茶工藝萎凋、揉捻、發酵、乾燥。也有綠茶工藝的紫茶。",
+      "story": "源於肯亞茶葉研究所（TRFK）為高紫外線高山環境培育的品種（TRFK 306/1）。葉片含葡萄、藍莓的紫色成分花青素，茶湯帶紅光。2011年前後開始正式銷售。",
+      "flavor": "淡淡花香果香，澀味比普通紅茶少，帶柔和甘甜。",
+      "pairing": "適合輕盈蛋糕與水果。加檸檬茶湯變粉紅，別有趣味。避免香料味強的食物。",
+      "brewTip": "滴幾滴檸檬汁，花青素反應會使茶湯變粉。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "肯亞紫茶 花青素 紅茶 purple tea"
+    },
+    "originCountryCode": "ke"
+  },
+  {
+    "id": "green-shantuyet",
+    "group": "green",
+    "kind": "tea",
+    "hanja": "雪",
+    "sub": "Shan Tuyet",
+    "alias": [
+      "산투옛",
+      "Shan Tuyet",
+      "山雪茶",
+      "트라 산투옛"
+    ],
+    "hz": "山雪茶",
+    "hs": "山雪茶",
+    "rom": "Shan Tuyet",
+    "temp": 85,
+    "tempRange": "80~85℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      120,
+      90
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
+    "originCountry": {
+      "ko": "베트남",
+      "en": "Vietnam",
+      "zh-CN": "越南",
+      "zh-TW": "越南"
+    },
+    "x": {
+      "ko": [
+        "오래된 차나무(고수차)의 어린 싹을 따 덖어 만듭니다. 싹의 흰 털(백호)이 그대로 남습니다.",
+        "'산투옛'은 베트남어로 '산의 눈(山雪)'이라는 뜻으로, 싹을 덮은 흰 털이 눈처럼 보여 붙은 이름입니다. 다오족 등 소수민족이 수백 년 된 차나무에서 손으로 따며, 베트남을 대표하는 고급 차로 꼽힙니다."
+      ],
+      "en": [
+        "Young buds from old (ancient) tea trees are pan-fired, keeping their white down (bai hao).",
+        "'Shan Tuyet' means 'mountain snow' in Vietnamese, for the snow-like white down covering the buds. Ethnic minorities such as the Dao pick them by hand from trees centuries old; it is counted among Vietnam's finest teas."
+      ],
+      "zh-CN": [
+        "采古树嫩芽炒制，白毫保留。",
+        "'Shan Tuyet'在越南语中意为'山雪'，因芽头白毫如雪得名。瑶族等少数民族从数百年的茶树上手工采摘，是越南代表性的高级茶。"
+      ],
+      "zh-TW": [
+        "採古樹嫩芽炒製，白毫保留。",
+        "'Shan Tuyet'在越南語中意為'山雪'，因芽頭白毫如雪得名。瑤族等少數民族從數百年的茶樹上手工採摘，是越南代表性的高級茶。"
+      ]
+    },
+    "ko": {
+      "name": "산투옛",
+      "oneLine": "베트남 하장 고산의 고수차 — 수백 년 된 차나무의 싹에 눈처럼 흰 털이 덮인, 진하고 달콤한 산의 녹차입니다.",
+      "oxidation": "무산화 · 덖음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "85도에서 2분.",
+      "origin": "베트남 북부 하장성 해발 1,000m 이상의 고산에서 납니다.",
+      "process": "오래된 차나무(고수차)의 어린 싹을 따 덖어 만듭니다. 싹의 흰 털(백호)이 그대로 남습니다.",
+      "story": "'산투옛'은 베트남어로 '산의 눈(山雪)'이라는 뜻으로, 싹을 덮은 흰 털이 눈처럼 보여 붙은 이름입니다. 다오족 등 소수민족이 수백 년 된 차나무에서 손으로 따며, 베트남을 대표하는 고급 차로 꼽힙니다.",
+      "flavor": "진한 풀 향과 꿀 같은 단맛, 산차 특유의 묵직한 여운.",
+      "pairing": "담백한 식사와 잘 어울립니다. 진한 향이 가벼운 음식의 맛을 살려 줍니다. 기름진 음식과는 피하세요.",
+      "brewTip": "고수차는 향이 진하니 처음에는 짧게 우려 보세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "산투옛 베트남 하장 고수차 녹차 shan tuyet"
+    },
+    "en": {
+      "name": "Shan Tuyet",
+      "oneLine": "Ancient-tree tea from Vietnam's Ha Giang highlands — buds from centuries-old trees covered in snow-white down; a rich, sweet mountain green tea.",
+      "oxidation": "None · pan-fired",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "85 °C for 2 minutes.",
+      "origin": "From high mountains above 1,000 m in Ha Giang province, northern Vietnam.",
+      "process": "Young buds from old (ancient) tea trees are pan-fired, keeping their white down (bai hao).",
+      "story": "'Shan Tuyet' means 'mountain snow' in Vietnamese, for the snow-like white down covering the buds. Ethnic minorities such as the Dao pick them by hand from trees centuries old; it is counted among Vietnam's finest teas.",
+      "flavor": "A deep green aroma with honey sweetness and the weighty finish of mountain tea.",
+      "pairing": "Good with plain, light food. Its rich aroma lifts simple dishes. Avoid greasy food.",
+      "brewTip": "Ancient-tree tea is intense — start with a shorter steep.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "shan tuyet vietnam ha giang ancient tree green tea"
+    },
+    "zh-CN": {
+      "name": "山雪茶",
+      "oneLine": "越南河江高山的古树茶——数百年茶树的芽头覆满雪白绒毛，滋味浓醇甘甜的山地绿茶。",
+      "oxidation": "不发酵 · 炒青",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分钟。",
+      "origin": "产于越南北部河江省海拔1000米以上的高山。",
+      "process": "采古树嫩芽炒制，白毫保留。",
+      "story": "'Shan Tuyet'在越南语中意为'山雪'，因芽头白毫如雪得名。瑶族等少数民族从数百年的茶树上手工采摘，是越南代表性的高级茶。",
+      "flavor": "青草香浓郁，带蜜甜，山茶特有的厚重余韵。",
+      "pairing": "适合清淡餐食。避免油腻食物。",
+      "brewTip": "古树茶香浓，初泡宜短。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "山雪茶 越南 河江 古树茶 绿茶 shan tuyet"
+    },
+    "zh-TW": {
+      "name": "山雪茶",
+      "oneLine": "越南河江高山的古樹茶——數百年茶樹的芽頭覆滿雪白絨毛，滋味濃醇甘甜的山地綠茶。",
+      "oxidation": "不發酵 · 炒青",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分鐘。",
+      "origin": "產於越南北部河江省海拔1000米以上的高山。",
+      "process": "採古樹嫩芽炒製，白毫保留。",
+      "story": "'Shan Tuyet'在越南語中意為'山雪'，因芽頭白毫如雪得名。瑤族等少數民族從數百年的茶樹上手工採摘，是越南代表性的高級茶。",
+      "flavor": "青草香濃郁，帶蜜甜，山茶特有的厚重餘韻。",
+      "pairing": "適合清淡餐食。避免油膩食物。",
+      "brewTip": "古樹茶香濃，初泡宜短。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "山雪茶 越南 河江 古樹茶 綠茶 shan tuyet"
+    },
+    "originCountryCode": "vn"
+  },
+  {
+    "id": "dark-awabancha",
+    "group": "dark",
+    "kind": "tea",
+    "hanja": "番",
+    "sub": "Awa Bancha",
+    "alias": [
+      "아와반차",
+      "阿波番茶",
+      "Awa Bancha"
+    ],
+    "hz": "阿波番茶",
+    "hs": "阿波番茶",
+    "rom": "Awa Bancha",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "3g",
+    "water": "300ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-afternoon a-herb b-light k-sour r-clean s-hot w-quick p-meal c-low m-refresh",
+    "originCountry": {
+      "ko": "일본",
+      "en": "Japan",
+      "zh-CN": "日本",
+      "zh-TW": "日本"
+    },
+    "x": {
+      "ko": [
+        "여름에 딴 잎을 삶아 비빈 뒤 통에 눌러 담아 젖산균으로 혐기 발효시키고, 햇볕에 말립니다.",
+        "에도 시대부터 도쿠시마 산간에서 이어진 후발효차로, 고이시차와 함께 일본의 독특한 발효차 전통을 이룹니다. 젖산 발효 특유의 신맛 때문에 호불호가 갈리지만, 식사와 함께 마시는 일상차로 사랑받아 왔습니다."
+      ],
+      "en": [
+        "Summer leaves are boiled, rubbed, pressed into barrels to ferment anaerobically with lactic acid bacteria, then sun-dried.",
+        "A post-fermented tea handed down in Tokushima's mountains since the Edo period; with Goishicha it forms Japan's distinctive fermented-tea tradition. Its lactic tang divides opinion, but it has long been loved as an everyday tea with meals."
+      ],
+      "zh-CN": [
+        "夏季采叶，煮后揉捻，压入桶中以乳酸菌厌氧发酵，再晒干。",
+        "江户时代起在德岛山区传承的后发酵茶，与碁石茶同为日本独特的发酵茶传统。乳酸的酸味评价两极，但长久以来是佐餐的日常茶。"
+      ],
+      "zh-TW": [
+        "夏季採葉，煮後揉捻，壓入桶中以乳酸菌厭氧發酵，再曬乾。",
+        "江戶時代起在德島山區傳承的後發酵茶，與碁石茶同為日本獨特的發酵茶傳統。乳酸的酸味評價兩極，但長久以來是佐餐的日常茶。"
+      ]
+    },
+    "ko": {
+      "name": "아와반차",
+      "oneLine": "젖산균으로 발효시킨 일본의 후발효차 — 도쿠시마 아와 지방에서 여름 잎을 삶아 통에 재워 만든, 산뜻한 신맛의 차입니다.",
+      "oxidation": "후발효 · 젖산 발효",
+      "ratioNote": "300ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "끓는 물에서 5분.",
+      "origin": "일본 도쿠시마현(옛 아와국) 가미카쓰 등 산간에서 만듭니다.",
+      "process": "여름에 딴 잎을 삶아 비빈 뒤 통에 눌러 담아 젖산균으로 혐기 발효시키고, 햇볕에 말립니다.",
+      "story": "에도 시대부터 도쿠시마 산간에서 이어진 후발효차로, 고이시차와 함께 일본의 독특한 발효차 전통을 이룹니다. 젖산 발효 특유의 신맛 때문에 호불호가 갈리지만, 식사와 함께 마시는 일상차로 사랑받아 왔습니다.",
+      "flavor": "젖산의 산뜻한 신맛과 가벼운 바디, 구수한 여운.",
+      "pairing": "기름진 식사와 잘 어울립니다. 신맛이 입안을 개운하게 정리해 줍니다. 달콤한 디저트와는 피하세요.",
+      "brewTip": "끓는 물에 충분히 우려야 신맛과 구수함이 균형을 이룹니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "아와반차 일본 후발효차 젖산발효 도쿠시마"
+    },
+    "en": {
+      "name": "Awa Bancha",
+      "oneLine": "Japan's lactic-fermented post-fermented tea — summer leaves from Tokushima's Awa region, boiled and barrel-fermented, with a refreshing sourness.",
+      "oxidation": "Post-fermented · lactic fermentation",
+      "ratioNote": "3 g to 300 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "5 minutes in boiling water.",
+      "origin": "Made in the mountains of Tokushima (old Awa province), including Kamikatsu, Japan.",
+      "process": "Summer leaves are boiled, rubbed, pressed into barrels to ferment anaerobically with lactic acid bacteria, then sun-dried.",
+      "story": "A post-fermented tea handed down in Tokushima's mountains since the Edo period; with Goishicha it forms Japan's distinctive fermented-tea tradition. Its lactic tang divides opinion, but it has long been loved as an everyday tea with meals.",
+      "flavor": "A bright lactic sourness, a light body and a savoury finish.",
+      "pairing": "Good with rich, oily meals — its sourness refreshes the palate. Keep it apart from sweet desserts.",
+      "brewTip": "Use fully boiling water and a full steep so sourness and savouriness balance.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "awa bancha japan post-fermented lactic tokushima"
+    },
+    "zh-CN": {
+      "name": "阿波番茶",
+      "oneLine": "乳酸菌发酵的日本后发酵茶——德岛阿波之地夏叶煮后入桶发酵，酸味清爽。",
+      "oxidation": "后发酵 · 乳酸发酵",
+      "ratioNote": "300毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中泡5分钟。",
+      "origin": "产于日本德岛县（旧阿波国）上胜等山区。",
+      "process": "夏季采叶，煮后揉捻，压入桶中以乳酸菌厌氧发酵，再晒干。",
+      "story": "江户时代起在德岛山区传承的后发酵茶，与碁石茶同为日本独特的发酵茶传统。乳酸的酸味评价两极，但长久以来是佐餐的日常茶。",
+      "flavor": "乳酸的清爽酸味，茶体轻盈，余味醇和。",
+      "pairing": "适合油腻餐食，酸味清口。避免甜点。",
+      "brewTip": "沸水充分浸泡，酸味与醇味才平衡。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "阿波番茶 日本 后发酵茶 乳酸 德岛"
+    },
+    "zh-TW": {
+      "name": "阿波番茶",
+      "oneLine": "乳酸菌發酵的日本後發酵茶——德島阿波之地夏葉煮後入桶發酵，酸味清爽。",
+      "oxidation": "後發酵 · 乳酸發酵",
+      "ratioNote": "300毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中泡5分鐘。",
+      "origin": "產於日本德島縣（舊阿波國）上勝等山區。",
+      "process": "夏季採葉，煮後揉捻，壓入桶中以乳酸菌厭氧發酵，再曬乾。",
+      "story": "江戶時代起在德島山區傳承的後發酵茶，與碁石茶同為日本獨特的發酵茶傳統。乳酸的酸味評價兩極，但長久以來是佐餐的日常茶。",
+      "flavor": "乳酸的清爽酸味，茶體輕盈，餘味醇和。",
+      "pairing": "適合油膩餐食，酸味清口。避免甜點。",
+      "brewTip": "沸水充分浸泡，酸味與醇味才平衡。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "阿波番茶 日本 後發酵茶 乳酸 德島"
+    },
+    "originCountryCode": "jp"
+  },
+  {
+    "id": "oolong-guifei",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "妃",
+    "sub": "Guifei Oolong",
+    "alias": [
+      "귀비차",
+      "貴妃茶",
+      "Guifei",
+      "귀비 우롱"
+    ],
+    "hz": "貴妃茶",
+    "hs": "贵妃茶",
+    "rom": "Guifei",
+    "temp": 90,
+    "tempRange": "90℃",
+    "leaf": "4g",
+    "water": "200ml",
+    "steeps": [
+      60,
+      45
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 60,
+    "traits": "t-afternoon a-floral a-fruit a-malt b-medium k-sweet s-hot w-gongfu p-dessert c-mid m-calm",
+    "originCountry": {
+      "ko": "대만",
+      "en": "Taiwan",
+      "zh-CN": "台湾",
+      "zh-TW": "台灣"
+    },
+    "x": {
+      "ko": [
+        "소록엽선(자소록엽선)이 어린 잎을 물면 그 잎을 따 동정 방식으로 구형으로 만들되, 발효를 더 깊게 하고 배화해 마무리합니다.",
+        "동방미인과 같은 소록엽선의 작용으로 태어나지만, 동정 우롱의 몸에 꿀 향을 입힌 차입니다. 우아한 풍미가 양귀비를 닮았다고 '귀비(貴妃)'라는 이름이 붙었습니다."
+      ],
+      "en": [
+        "Leaves bitten by the tea jassid (leafhopper) are picked and made in the Dong Ding ball-rolled style, but oxidised deeper and finished with roasting.",
+        "Born of the same leafhopper action as Oriental Beauty, but with a Dong Ding body carrying the honey aroma. Its elegant flavour earned it the name Guifei — 'noble consort', after Yang Guifei."
+      ],
+      "zh-CN": [
+        "小绿叶蝉咬过的嫩叶按冻顶球形制法制作，但发酵更深，再以焙火收尾。",
+        "与东方美人同出于小绿叶蝉的作用，却是冻顶乌龙的身子带着蜜香。风味优雅如杨贵妃，故名'贵妃'。"
+      ],
+      "zh-TW": [
+        "小綠葉蟬咬過的嫩葉按凍頂球形製法製作，但發酵更深，再以焙火收尾。",
+        "與東方美人同出於小綠葉蟬的作用，卻是凍頂烏龍的身子帶著蜜香。風味優雅如楊貴妃，故名'貴妃'。"
+      ]
+    },
+    "ko": {
+      "name": "귀비 우롱",
+      "oneLine": "동방미인의 사촌 — 소록엽선이 물어 꿀 향을 품은 동정 계열 우롱으로, 깊게 발효하고 배화해 익은 과일 향이 납니다.",
+      "oxidation": "중발효 · 배화",
+      "ratioNote": "200ml에 4g",
+      "rounds": "3회",
+      "steepBasis": "90도에서 1분.",
+      "origin": "대만 난터우현 루구 동정(凍頂) 산지에서 납니다.",
+      "process": "소록엽선(자소록엽선)이 어린 잎을 물면 그 잎을 따 동정 방식으로 구형으로 만들되, 발효를 더 깊게 하고 배화해 마무리합니다.",
+      "story": "동방미인과 같은 소록엽선의 작용으로 태어나지만, 동정 우롱의 몸에 꿀 향을 입힌 차입니다. 우아한 풍미가 양귀비를 닮았다고 '귀비(貴妃)'라는 이름이 붙었습니다.",
+      "flavor": "꿀과 익은 과일, 구운 곡물의 향이 겹치고 뒷맛이 달콤합니다.",
+      "pairing": "가벼운 케이크나 과일 디저트와 잘 어울립니다. 꿀 향이 디저트의 단맛과 부드럽게 이어집니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "짧게 여러 번 우리면 향의 층이 하나씩 열립니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "귀비 우롱 귀비차 대만 동정 동방미인 꿀향"
+    },
+    "en": {
+      "name": "Guifei Oolong",
+      "oneLine": "Oriental Beauty's cousin — a Dong Ding-style oolong from leafhopper-bitten leaves, deeply oxidised and roasted, with honey and ripe-fruit aroma.",
+      "oxidation": "Medium-heavy oxidation · roasted",
+      "ratioNote": "4 g to 200 ml",
+      "rounds": "3 infusions",
+      "steepBasis": "90 °C for 1 minute.",
+      "origin": "From the Dong Ding area of Lugu, Nantou, Taiwan.",
+      "process": "Leaves bitten by the tea jassid (leafhopper) are picked and made in the Dong Ding ball-rolled style, but oxidised deeper and finished with roasting.",
+      "story": "Born of the same leafhopper action as Oriental Beauty, but with a Dong Ding body carrying the honey aroma. Its elegant flavour earned it the name Guifei — 'noble consort', after Yang Guifei.",
+      "flavor": "Layers of honey, ripe fruit and roasted grain, with a sweet finish.",
+      "pairing": "Good with light cakes and fruit desserts. Its honey note flows gently into dessert sweetness. Avoid strongly spiced food.",
+      "brewTip": "Short repeated steeps open its layers of aroma one by one.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "guifei oolong taiwan dong ding honey leafhopper"
+    },
+    "zh-CN": {
+      "name": "贵妃茶",
+      "oneLine": "东方美人的表亲——小绿叶蝉咬出蜜香的冻顶系乌龙，发酵更深并经焙火，带熟果香。",
+      "oxidation": "中重发酵 · 焙火",
+      "ratioNote": "200毫升配4克",
+      "rounds": "3泡",
+      "steepBasis": "90度泡1分钟。",
+      "origin": "产于台湾南投县鹿谷冻顶山区。",
+      "process": "小绿叶蝉咬过的嫩叶按冻顶球形制法制作，但发酵更深，再以焙火收尾。",
+      "story": "与东方美人同出于小绿叶蝉的作用，却是冻顶乌龙的身子带着蜜香。风味优雅如杨贵妃，故名'贵妃'。",
+      "flavor": "蜂蜜、熟果与焙谷香交叠，回味甘甜。",
+      "pairing": "适合轻盈蛋糕与水果甜点。避免香料味强的食物。",
+      "brewTip": "短泡多次，香气层次逐层打开。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "贵妃茶 台湾 冻顶 东方美人 蜜香 乌龙"
+    },
+    "zh-TW": {
+      "name": "貴妃茶",
+      "oneLine": "東方美人的表親——小綠葉蟬咬出蜜香的凍頂系烏龍，發酵更深並經焙火，帶熟果香。",
+      "oxidation": "中重發酵 · 焙火",
+      "ratioNote": "200毫升配4公克",
+      "rounds": "3泡",
+      "steepBasis": "90度泡1分鐘。",
+      "origin": "產於台灣南投縣鹿谷凍頂山區。",
+      "process": "小綠葉蟬咬過的嫩葉按凍頂球形製法製作，但發酵更深，再以焙火收尾。",
+      "story": "與東方美人同出於小綠葉蟬的作用，卻是凍頂烏龍的身子帶著蜜香。風味優雅如楊貴妃，故名'貴妃'。",
+      "flavor": "蜂蜜、熟果與焙穀香交疊，回味甘甜。",
+      "pairing": "適合輕盈蛋糕與水果甜點。避免香料味強的食物。",
+      "brewTip": "短泡多次，香氣層次逐層打開。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
+    },
+    "originCountryCode": "tw"
+  },
+  {
+    "id": "black-zhenghe",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "政",
+    "sub": "Zhenghe Gongfu",
+    "alias": [
+      "정화공부",
+      "政和工夫",
+      "Zhenghe Gongfu"
+    ],
+    "hz": "政和工夫",
+    "hs": "政和工夫",
+    "rom": "Zhenghe Gongfu",
+    "temp": 90,
+    "tempRange": "90~95℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      120
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt b-full k-sweet r-clean s-hot w-quick p-meal c-high m-cozy",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "대엽종인 정화대백차(政和大白茶)의 잎을 위조·유념·발효·건조한 공부 방식으로 만듭니다. 백호가 많고 잎이 큽니다.",
+        "19세기 후반 정화현에서 크게 성행해 수출 홍차로 이름을 알렸습니다. 백림공부·탄양공부와 함께 '민홍 3대 공부'로 꼽히며, 셋 중 가장 진하고 강한 맛으로 알려졌습니다."
+      ],
+      "en": [
+        "Made gongfu-style from the large-leaf Zhenghe Dabai cultivar — withered, rolled, fermented and dried. Downy, large leaves.",
+        "It flourished in Zhenghe county in the late 19th century as an export black tea. With Bailin and Tanyang gongfu it forms the 'three great Min Hong gongfu' teas, and is known as the richest and strongest of the three."
+      ],
+      "zh-CN": [
+        "以大叶种政和大白茶为原料，经萎凋、揉捻、发酵、干燥的工夫制法。白毫多、叶片大。",
+        "19世纪后半叶在政和县盛行，为出口红茶。与白琳工夫、坦洋工夫并称'闽红三大工夫'，以三者中最浓强著称。"
+      ],
+      "zh-TW": [
+        "以大葉種政和大白茶為原料，經萎凋、揉捻、發酵、乾燥的工夫製法。白毫多、葉片大。",
+        "19世紀後半葉在政和縣盛行，為出口紅茶。與白琳工夫、坦洋工夫並稱'閩紅三大工夫'，以三者中最濃強著稱。"
+      ]
+    },
+    "ko": {
+      "name": "정화공부",
+      "oneLine": "복건 정화의 대엽종 공부홍차 — 백림·탄양과 함께 민홍 3대 공부를 이루는, 진하고 묵직한 홍차입니다.",
+      "oxidation": "완전 산화",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 3분.",
+      "origin": "중국 복건성 정화현에서 납니다.",
+      "process": "대엽종인 정화대백차(政和大白茶)의 잎을 위조·유념·발효·건조한 공부 방식으로 만듭니다. 백호가 많고 잎이 큽니다.",
+      "story": "19세기 후반 정화현에서 크게 성행해 수출 홍차로 이름을 알렸습니다. 백림공부·탄양공부와 함께 '민홍 3대 공부'로 꼽히며, 셋 중 가장 진하고 강한 맛으로 알려졌습니다.",
+      "flavor": "진한 몰트 향과 묵직한 바디, 은은한 단맛.",
+      "pairing": "든든한 식사나 구운 빵과 잘 어울립니다. 진한 맛이 기름진 음식에도 밀리지 않습니다. 섬세한 꽃차와는 피하세요.",
+      "brewTip": "진하게 우려 우유를 넣어도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "정화공부 복건 공부홍차 민홍 대엽종"
+    },
+    "en": {
+      "name": "Zhenghe Gongfu",
+      "oneLine": "The large-leaf gongfu black tea of Fujian's Zhenghe — with Bailin and Tanyang, one of the three great Min Hong gongfu teas; rich and full-bodied.",
+      "oxidation": "Fully oxidised",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 3 minutes.",
+      "origin": "From Zhenghe county, Fujian, China.",
+      "process": "Made gongfu-style from the large-leaf Zhenghe Dabai cultivar — withered, rolled, fermented and dried. Downy, large leaves.",
+      "story": "It flourished in Zhenghe county in the late 19th century as an export black tea. With Bailin and Tanyang gongfu it forms the 'three great Min Hong gongfu' teas, and is known as the richest and strongest of the three.",
+      "flavor": "Deep malt aroma, a heavy body and a quiet sweetness.",
+      "pairing": "Good with hearty meals and toast. Its richness stands up to rich food. Keep it apart from delicate floral teas.",
+      "brewTip": "Brewed strong, it takes milk well.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "zhenghe gongfu fujian black tea min hong"
+    },
+    "zh-CN": {
+      "name": "政和工夫",
+      "oneLine": "福建政和的大叶种工夫红茶——与白琳、坦洋并称闽红三大工夫，滋味浓厚醇重。",
+      "oxidation": "全发酵",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分钟。",
+      "origin": "产于中国福建省政和县。",
+      "process": "以大叶种政和大白茶为原料，经萎凋、揉捻、发酵、干燥的工夫制法。白毫多、叶片大。",
+      "story": "19世纪后半叶在政和县盛行，为出口红茶。与白琳工夫、坦洋工夫并称'闽红三大工夫'，以三者中最浓强著称。",
+      "flavor": "麦芽香浓郁，茶汤醇厚，带淡淡甘甜。",
+      "pairing": "适合丰盛餐食与烤面包。避免与清雅花茶同饮。",
+      "brewTip": "浓泡后加奶也很好。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "政和工夫 福建 工夫红茶 闽红 大叶种"
+    },
+    "zh-TW": {
+      "name": "政和工夫",
+      "oneLine": "福建政和的大葉種工夫紅茶——與白琳、坦洋並稱閩紅三大工夫，滋味濃厚醇重。",
+      "oxidation": "全發酵",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分鐘。",
+      "origin": "產於中國福建省政和縣。",
+      "process": "以大葉種政和大白茶為原料，經萎凋、揉捻、發酵、乾燥的工夫製法。白毫多、葉片大。",
+      "story": "19世紀後半葉在政和縣盛行，為出口紅茶。與白琳工夫、坦洋工夫並稱'閩紅三大工夫'，以三者中最濃強著稱。",
+      "flavor": "麥芽香濃郁，茶湯醇厚，帶淡淡甘甜。",
+      "pairing": "適合豐盛餐食與烤麵包。避免與清雅花茶同飲。",
+      "brewTip": "濃泡後加奶也很好。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "政和工夫 福建 工夫紅茶 閩紅 大葉種"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "black-tanyang",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "坦",
+    "sub": "Tanyang Gongfu",
+    "alias": [
+      "탄양공부",
+      "坦洋工夫",
+      "Tanyang Gongfu"
+    ],
+    "hz": "坦洋工夫",
+    "hs": "坦洋工夫",
+    "rom": "Tanyang Gongfu",
+    "temp": 90,
+    "tempRange": "90~95℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      120
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-high m-cozy",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "어린 잎을 위조·유념·발효·건조한 공부(工夫) 방식으로 만듭니다. 길고 곧은 잎에 금호가 섞입니다.",
+        "1851년 무렵 탄양촌에서 시작돼 영국 등 유럽으로 대량 수출되며 이름을 알렸습니다. 백림공부·정화공부와 함께 '민홍 3대 공부'로 꼽힙니다."
+      ],
+      "en": [
+        "Made in the gongfu way — withering, rolling, fermenting and drying young leaves. Long straight leaves flecked with golden tips.",
+        "Begun around 1851 in Tanyang village, it was exported in volume to Britain and Europe and made its name. With Bailin and Zhenghe gongfu it forms the 'three great Min Hong gongfu' teas."
+      ],
+      "zh-CN": [
+        "嫩叶经萎凋、揉捻、发酵、干燥的工夫制法。条索细长带金毫。",
+        "约1851年始创于坦洋村，曾大量出口英国等欧洲国家。与白琳工夫、政和工夫并称'闽红三大工夫'。"
+      ],
+      "zh-TW": [
+        "嫩葉經萎凋、揉捻、發酵、乾燥的工夫製法。條索細長帶金毫。",
+        "約1851年始創於坦洋村，曾大量出口英國等歐洲國家。與白琳工夫、政和工夫並稱'閩紅三大工夫'。"
+      ]
+    },
+    "ko": {
+      "name": "탄양공부",
+      "oneLine": "복건 탄양촌의 공부홍차 — 백림·정화와 함께 민홍 3대 공부를 이루는, 꿀처럼 달콤하고 부드러운 홍차입니다.",
+      "oxidation": "완전 산화",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 3분.",
+      "origin": "중국 복건성 복안시 탄양촌에서 납니다.",
+      "process": "어린 잎을 위조·유념·발효·건조한 공부(工夫) 방식으로 만듭니다. 길고 곧은 잎에 금호가 섞입니다.",
+      "story": "1851년 무렵 탄양촌에서 시작돼 영국 등 유럽으로 대량 수출되며 이름을 알렸습니다. 백림공부·정화공부와 함께 '민홍 3대 공부'로 꼽힙니다.",
+      "flavor": "꿀과 말린 과일의 달콤함, 부드럽고 둥근 몰트 향.",
+      "pairing": "가벼운 케이크나 비스킷과 잘 어울립니다. 달콤한 향이 디저트의 단맛과 결을 맞춥니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "90도 안팎에서 우리면 단맛이 또렷해집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "탄양공부 복건 공부홍차 민홍 홍차"
+    },
+    "en": {
+      "name": "Tanyang Gongfu",
+      "oneLine": "The gongfu black tea of Fujian's Tanyang village — with Bailin and Zhenghe, one of the three great Min Hong gongfu teas; honey-sweet and soft.",
+      "oxidation": "Fully oxidised",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 3 minutes.",
+      "origin": "From Tanyang village in Fu'an, Fujian, China.",
+      "process": "Made in the gongfu way — withering, rolling, fermenting and drying young leaves. Long straight leaves flecked with golden tips.",
+      "story": "Begun around 1851 in Tanyang village, it was exported in volume to Britain and Europe and made its name. With Bailin and Zhenghe gongfu it forms the 'three great Min Hong gongfu' teas.",
+      "flavor": "Honey and dried-fruit sweetness with a soft, round malt note.",
+      "pairing": "Good with light cakes and biscuits. Its sweetness matches desserts. Avoid strongly spiced food.",
+      "brewTip": "Around 90 °C brings out its sweetness clearly.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "tanyang gongfu fujian black tea min hong"
+    },
+    "zh-CN": {
+      "name": "坦洋工夫",
+      "oneLine": "福建坦洋村的工夫红茶——与白琳、政和并称闽红三大工夫，蜜甜柔和。",
+      "oxidation": "全发酵",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分钟。",
+      "origin": "产于中国福建省福安市坦洋村。",
+      "process": "嫩叶经萎凋、揉捻、发酵、干燥的工夫制法。条索细长带金毫。",
+      "story": "约1851年始创于坦洋村，曾大量出口英国等欧洲国家。与白琳工夫、政和工夫并称'闽红三大工夫'。",
+      "flavor": "蜂蜜与干果的甜香，麦芽气柔和圆润。",
+      "pairing": "适合轻盈蛋糕与饼干。避免香料味强的食物。",
+      "brewTip": "90度左右冲泡甜感更清晰。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "坦洋工夫 福建 工夫红茶 闽红"
+    },
+    "zh-TW": {
+      "name": "坦洋工夫",
+      "oneLine": "福建坦洋村的工夫紅茶——與白琳、政和並稱閩紅三大工夫，蜜甜柔和。",
+      "oxidation": "全發酵",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分鐘。",
+      "origin": "產於中國福建省福安市坦洋村。",
+      "process": "嫩葉經萎凋、揉捻、發酵、乾燥的工夫製法。條索細長帶金毫。",
+      "story": "約1851年始創於坦洋村，曾大量出口英國等歐洲國家。與白琳工夫、政和工夫並稱'閩紅三大工夫'。",
+      "flavor": "蜂蜜與乾果的甜香，麥芽氣柔和圓潤。",
+      "pairing": "適合輕盈蛋糕與餅乾。避免香料味強的食物。",
+      "brewTip": "90度左右沖泡甜感更清晰。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "坦洋工夫 福建 工夫紅茶 閩紅"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "green-duyun",
+    "group": "green",
+    "kind": "tea",
+    "hanja": "尖",
+    "sub": "Duyun Maojian",
+    "alias": [
+      "두균모첨",
+      "都勻毛尖",
+      "Duyun Maojian",
+      "어구차"
+    ],
+    "hz": "都勻毛尖",
+    "hs": "都匀毛尖",
+    "rom": "Duyun Maojian",
+    "temp": 85,
+    "tempRange": "80~85℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      120,
+      90
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "청명 전후의 어린 싹을 따 솥에서 덖고, 손으로 비벼 말아 구부러진 바늘 모양으로 만듭니다.",
+        "귀주 3대 명차의 하나로 중국 10대 명차에 꼽힙니다. 1956년 마오쩌둥이 이 차를 맛보고 '모첨(毛尖)'이라는 이름을 붙였다고 전해집니다. 옛 이름은 어구차(魚鉤茶)였습니다."
+      ],
+      "en": [
+        "Young buds picked around Qingming are pan-fired and hand-rolled into curved, hook-like needles.",
+        "One of Guizhou's three great teas and counted among China's ten famous teas. In 1956 Mao Zedong is said to have tasted it and given it the name Maojian ('hairy tips'). Its old name was Yugou ('fishhook') tea."
+      ],
+      "zh-CN": [
+        "清明前后采嫩芽，锅炒杀青，手揉卷曲成弯钩状。",
+        "贵州三大名茶之一，位列中国十大名茶。相传1956年毛泽东品尝后为其定名'毛尖'。旧称鱼钩茶。"
+      ],
+      "zh-TW": [
+        "清明前後的嫩芽，鍋炒殺青，手揉捲曲成彎鉤狀。",
+        "貴州三大名茶之一，位列中國十大名茶。相傳1956年毛澤東品嚐後為其定名'毛尖'。舊稱魚鉤茶。"
+      ]
+    },
+    "ko": {
+      "name": "두균모첨",
+      "oneLine": "귀주 두균의 명차 — 낚싯바늘처럼 말린 어린 싹에서 진한 향과 달콤한 뒷맛이 나는, 중국 10대 명차입니다.",
+      "oxidation": "무산화 · 덖음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "85도에서 2분.",
+      "origin": "중국 귀주성 두균시, 첸난(黔南) 산지에서 납니다.",
+      "process": "청명 전후의 어린 싹을 따 솥에서 덖고, 손으로 비벼 말아 구부러진 바늘 모양으로 만듭니다.",
+      "story": "귀주 3대 명차의 하나로 중국 10대 명차에 꼽힙니다. 1956년 마오쩌둥이 이 차를 맛보고 '모첨(毛尖)'이라는 이름을 붙였다고 전해집니다. 옛 이름은 어구차(魚鉤茶)였습니다.",
+      "flavor": "진한 숙향과 밤·풀 내음, 삼킨 뒤에 길게 남는 단맛(회감).",
+      "pairing": "담백한 식사와 잘 어울립니다. 진한 향이 가벼운 음식의 맛을 살려 줍니다. 기름진 음식과는 피하세요.",
+      "brewTip": "물이 너무 뜨거우면 싹이 익어 향이 죽으니 85도를 지키세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "두균모첨 귀주 중국10대명차 모첨 녹차"
+    },
+    "en": {
+      "name": "Duyun Maojian",
+      "oneLine": "Guizhou's famous tea from Duyun — young buds curled like fishhooks, with a rich aroma and sweet finish; one of China's ten great teas.",
+      "oxidation": "None · pan-fired",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "85 °C for 2 minutes.",
+      "origin": "From Duyun in Guizhou's Qiannan mountains, China.",
+      "process": "Young buds picked around Qingming are pan-fired and hand-rolled into curved, hook-like needles.",
+      "story": "One of Guizhou's three great teas and counted among China's ten famous teas. In 1956 Mao Zedong is said to have tasted it and given it the name Maojian ('hairy tips'). Its old name was Yugou ('fishhook') tea.",
+      "flavor": "A rich, ripe aroma with chestnut and grass notes, and a long sweet return (huigan).",
+      "pairing": "Good with plain, light food. Its rich aroma lifts simple dishes. Avoid greasy food.",
+      "brewTip": "Water that is too hot cooks the buds and kills the aroma — keep to 85 °C.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "duyun maojian guizhou famous tea green"
+    },
+    "zh-CN": {
+      "name": "都匀毛尖",
+      "oneLine": "贵州都匀名茶——嫩芽卷曲如鱼钩，香气浓郁、回甘悠长，是中国十大名茶之一。",
+      "oxidation": "不发酵 · 炒青",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分钟。",
+      "origin": "产于中国贵州省都匀市黔南山区。",
+      "process": "清明前后采嫩芽，锅炒杀青，手揉卷曲成弯钩状。",
+      "story": "贵州三大名茶之一，位列中国十大名茶。相传1956年毛泽东品尝后为其定名'毛尖'。旧称鱼钩茶。",
+      "flavor": "熟香浓郁，带栗香与青草气，咽下后回甘悠长。",
+      "pairing": "适合清淡餐食。避免油腻食物。",
+      "brewTip": "水温过高会烫熟嫩芽、损香气，请守85度。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "都匀毛尖 贵州 十大名茶 绿茶"
+    },
+    "zh-TW": {
+      "name": "都勻毛尖",
+      "oneLine": "貴州都勻名茶——嫩芽捲曲如魚鉤，香氣濃郁、回甘悠長，是中國十大名茶之一。",
+      "oxidation": "不發酵 · 炒青",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分鐘。",
+      "origin": "產於中國貴州省都勻市黔南山區。",
+      "process": "清明前後的嫩芽，鍋炒殺青，手揉捲曲成彎鉤狀。",
+      "story": "貴州三大名茶之一，位列中國十大名茶。相傳1956年毛澤東品嚐後為其定名'毛尖'。舊稱魚鉤茶。",
+      "flavor": "熟香濃郁，帶栗香與青草氣，嚥下後回甘悠長。",
+      "pairing": "適合清淡餐食。避免油膩食物。",
+      "brewTip": "水溫過高會燙熟嫩芽、損香氣，請守85度。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "都勻毛尖 貴州 十大名茶 綠茶"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "herb-ashwagandha",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "茄",
+    "sub": "Ashwagandha",
+    "alias": [
+      "아슈와간다차",
+      "Ashwagandha",
+      "南非醉茄"
+    ],
+    "hz": "南非醉茄",
+    "hs": "南非醉茄",
+    "rom": "Ashwagandha",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      600,
+      420
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-night a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "인도",
+      "en": "India",
+      "zh-CN": "印度",
+      "zh-TW": "印度"
+    },
+    "x": {
+      "ko": [
+        "뿌리를 캐어 씻고 썰어 말린 뒤, 물이나 우유에 넣고 달입니다.",
+        "푸카와 요기티가 앞세우는 아답토젠(적응) 허브로, 아유르베다에서는 수천 년 동안 밤의 휴식과 기력의 뿌리로 써 왔습니다. 이름은 산스크리트어로 '말(馬)의 냄새'라는 뜻입니다."
+      ],
+      "en": [
+        "Roots are dug, washed, cut and dried, then simmered in water or milk.",
+        "The adaptogen headlined by Pukka and Yogi, used in Ayurveda for thousands of years as a root of night-time rest and strength. Its name is Sanskrit for 'smell of a horse'."
+      ],
+      "zh-CN": [
+        "根挖出洗净切段晒干，入水或牛奶熬煮。",
+        "Pukka与Yogi主推的适应原草本，阿育吠陀数千年来把它当作夜间休息与体力之根。其名在梵语中意为'马的气味'。"
+      ],
+      "zh-TW": [
+        "根挖出洗淨切段曬乾，入水或牛奶熬煮。",
+        "Pukka與Yogi主推的適應原草本，阿育吠陀數千年來把它當作夜間休息與體力之根。其名在梵語中意為'馬的氣味'。"
+      ]
+    },
+    "ko": {
+      "name": "아슈와간다",
+      "oneLine": "아유르베다의 대표 뿌리를 달인 차 — 전 세계 웰니스 블렌드의 간판 재료로, 우유와 함께 달여 마시기도 합니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "끓는 물에서 10분 달이기.",
+      "origin": "인도가 원산으로, 뿌리를 캐어 말려 씁니다.",
+      "process": "뿌리를 캐어 씻고 썰어 말린 뒤, 물이나 우유에 넣고 달입니다.",
+      "story": "푸카와 요기티가 앞세우는 아답토젠(적응) 허브로, 아유르베다에서는 수천 년 동안 밤의 휴식과 기력의 뿌리로 써 왔습니다. 이름은 산스크리트어로 '말(馬)의 냄새'라는 뜻입니다.",
+      "flavor": "흙 내음과 쌉싸름함, 우유와 달이면 부드럽고 구수해집니다.",
+      "pairing": "잠들기 전 우유에 달여 마시는 것이 인도식입니다. 꿀이나 계피를 살짝 넣으면 흙 향이 부드러워집니다.",
+      "brewTip": "뿌리라 달여야 합니다. 우유에 달이면 맛이 한결 둥글어집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "아슈와간다 아유르베다 아답토젠 ashwagandha"
+    },
+    "en": {
+      "name": "Ashwagandha",
+      "oneLine": "The signature root of Ayurveda, simmered into a tea — the headline adaptogen of wellness blends worldwide, often decocted in milk.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "Simmer 10 minutes in boiling water.",
+      "origin": "Native to India. The roots are dug and dried for tea.",
+      "process": "Roots are dug, washed, cut and dried, then simmered in water or milk.",
+      "story": "The adaptogen headlined by Pukka and Yogi, used in Ayurveda for thousands of years as a root of night-time rest and strength. Its name is Sanskrit for 'smell of a horse'.",
+      "flavor": "Earthy and bitter; simmered in milk it turns soft and savoury.",
+      "pairing": "The Indian way is to simmer it in milk before bed. A little honey or cinnamon softens the earthiness.",
+      "brewTip": "As a root it must be decocted. Milk makes it much rounder.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "ashwagandha ayurveda adaptogen root tea"
+    },
+    "zh-CN": {
+      "name": "南非醉茄茶",
+      "oneLine": "阿育吠陀的代表根熬成的茶——世界健康拼配的招牌适应原，也常与牛奶同煮饮用。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中熬10分钟。",
+      "origin": "原产印度。根挖出晒干使用。",
+      "process": "根挖出洗净切段晒干，入水或牛奶熬煮。",
+      "story": "Pukka与Yogi主推的适应原草本，阿育吠陀数千年来把它当作夜间休息与体力之根。其名在梵语中意为'马的气味'。",
+      "flavor": "泥土气与微苦；与牛奶同煮则柔和醇香。",
+      "pairing": "印度式是睡前与牛奶同煮。加少许蜂蜜或肉桂可柔和泥土气。",
+      "brewTip": "根类需熬煮。与牛奶同煮味道更圆润。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "南非醉茄 ashwagandha 阿育吠陀 适应原"
+    },
+    "zh-TW": {
+      "name": "南非醉茄茶",
+      "oneLine": "阿育吠陀的代表根熬成的茶——世界健康拼配的招牌適應原，也常與牛奶同煮飲用。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中熬10分鐘。",
+      "origin": "原產印度。根挖出曬乾使用。",
+      "process": "根挖出洗淨切段曬乾，入水或牛奶熬煮。",
+      "story": "Pukka與Yogi主推的適應原草本，阿育吠陀數千年來把它當作夜間休息與體力之根。其名在梵語中意為'馬的氣味'。",
+      "flavor": "泥土氣與微苦；與牛奶同煮則柔和醇香。",
+      "pairing": "印度式是睡前與牛奶同煮。加少許蜂蜜或肉桂可柔和泥土氣。",
+      "brewTip": "根類需熬煮。與牛奶同煮味道更圓潤。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "南非醉茄 ashwagandha 阿育吠陀 適應原"
+    },
+    "originCountryCode": "in"
+  },
+  {
+    "id": "herb-moringa",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "辣",
+    "sub": "Moringa",
+    "alias": [
+      "모링가차",
+      "Moringa",
+      "辣木"
+    ],
+    "hz": "辣木",
+    "hs": "辣木",
+    "rom": "Moringa",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning a-herb b-light k-crisp s-hot w-quick p-meal c-none m-refresh",
+    "originCountry": {
+      "ko": "인도",
+      "en": "India",
+      "zh-CN": "印度",
+      "zh-TW": "印度"
+    },
+    "x": {
+      "ko": [
+        "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 영양 성분이 열에 약해 너무 오래 달이지 않습니다.",
+        "아유르베다에서 오래 써 온 나무로, 잎의 영양이 풍부해 세계 각지의 웰니스 블렌드와 단일 재료 티로 널리 팔립니다."
+      ],
+      "en": [
+        "Leaves are picked and shade-dried, then steeped in hot water. Its nutrients are heat-sensitive, so it is not boiled long.",
+        "A tree long used in Ayurveda, its nutrient-rich leaves are sold worldwide as single-herb teas and in wellness blends."
+      ],
+      "zh-CN": [
+        "采叶阴干后用热水冲泡。营养成分怕热，不宜久煮。",
+        "阿育吠陀历来使用的树木，叶子营养丰富，作为单一原料茶与健康拼配畅销世界各地。"
+      ],
+      "zh-TW": [
+        "採葉陰乾後用熱水沖泡。營養成分怕熱，不宜久煮。",
+        "阿育吠陀歷來使用的樹木，葉子營養豐富，作為單一原料茶與健康拼配暢銷世界各地。"
+      ]
+    },
+    "ko": {
+      "name": "모링가",
+      "oneLine": "'기적의 나무'의 잎을 말린 차 — 녹차처럼 푸른 맛에 겨자 같은 알싸함이 살짝 도는, 세계가 주목하는 잎차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "인도 북부 히말라야 기슭이 원산으로, 지금은 열대 전역에서 재배합니다.",
+      "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 영양 성분이 열에 약해 너무 오래 달이지 않습니다.",
+      "story": "아유르베다에서 오래 써 온 나무로, 잎의 영양이 풍부해 세계 각지의 웰니스 블렌드와 단일 재료 티로 널리 팔립니다.",
+      "flavor": "녹차처럼 푸른 맛과 겨자·무를 닮은 살짝 알싸한 여운.",
+      "pairing": "샐러드나 가벼운 식사와 잘 어울립니다. 푸른 맛이 담백한 음식을 살려 줍니다. 진한 크림 요리와는 피하세요.",
+      "brewTip": "너무 오래 우리면 알싸함이 강해지니 5분 안팎이 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "모링가 기적의 나무 moringa 웰니스"
+    },
+    "en": {
+      "name": "Moringa",
+      "oneLine": "The dried leaves of the 'miracle tree' — a green, green-tea-like cup with a slight mustardy bite, now a worldwide wellness leaf.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "Native to the Himalayan foothills of northern India, now grown across the tropics.",
+      "process": "Leaves are picked and shade-dried, then steeped in hot water. Its nutrients are heat-sensitive, so it is not boiled long.",
+      "story": "A tree long used in Ayurveda, its nutrient-rich leaves are sold worldwide as single-herb teas and in wellness blends.",
+      "flavor": "A green taste like green tea with a slight mustard-radish bite at the finish.",
+      "pairing": "Good with salads and light meals. Its green note lifts plain food. Avoid heavy cream dishes.",
+      "brewTip": "Over-steeping sharpens the bite — around 5 minutes is best.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "moringa miracle tree wellness tea"
+    },
+    "zh-CN": {
+      "name": "辣木茶",
+      "oneLine": "'奇迹之树'的叶子晒干的茶——绿茶般的清绿味道带一丝芥末辛香，是世界瞩目的叶茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "原产印度北部喜马拉雅山麓，现热带各地栽培。",
+      "process": "采叶阴干后用热水冲泡。营养成分怕热，不宜久煮。",
+      "story": "阿育吠陀历来使用的树木，叶子营养丰富，作为单一原料茶与健康拼配畅销世界各地。",
+      "flavor": "绿茶般的清绿味与芥末、白萝卜般的一丝辛香。",
+      "pairing": "与沙拉和轻盈餐食很搭。避免浓奶油菜肴。",
+      "brewTip": "久泡辛味会重，5分钟左右最好。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "辣木 moringa 奇迹之树 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "辣木茶",
+      "oneLine": "'奇蹟之樹'的葉子曬乾的茶——綠茶般的清綠味道帶一絲芥末辛香，是世界矚目的葉茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "原產印度北部喜馬拉雅山麓，現熱帶各地栽培。",
+      "process": "採葉陰乾後用熱水沖泡。營養成分怕熱，不宜久煮。",
+      "story": "阿育吠陀歷來使用的樹木，葉子營養豐富，作為單一原料茶與健康拼配暢銷世界各地。",
+      "flavor": "綠茶般的清綠味與芥末、白蘿蔔般的一絲辛香。",
+      "pairing": "與沙拉和輕盈餐食很搭。避免濃奶油菜餚。",
+      "brewTip": "久泡辛味會重，5分鐘左右最好。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "辣木 moringa 奇蹟之樹 無咖啡因"
+    },
+    "originCountryCode": "in"
+  },
+  {
+    "id": "herb-honeybush",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "蜜",
+    "sub": "Honeybush",
+    "alias": [
+      "허니부쉬차",
+      "Honeybush",
+      "蜜樹茶"
+    ],
+    "hz": "蜜樹茶",
+    "hs": "蜜树茶",
+    "rom": "Honeybush",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 60,
+    "traits": "t-evening a-herb b-medium k-sweet s-hot s-iced w-quick p-dessert c-none m-calm",
+    "originCountry": {
+      "ko": "남아프리카",
+      "en": "South Africa",
+      "zh-CN": "南非",
+      "zh-TW": "南非"
+    },
+    "x": {
+      "ko": [
+        "줄기와 잎을 잘게 썰어 쌓아 두고 발효(산화)시킨 뒤 햇볕에 말립니다. 루이보스와 같은 방식입니다.",
+        "꽃이 필 때 꿀 냄새가 난다고 허니부시라 불립니다. 루이보스보다 단맛이 부드럽고 떫은맛이 적어, 세계 각지의 허브 블렌드에 널리 쓰입니다."
+      ],
+      "en": [
+        "Stems and leaves are cut fine, heaped to ferment (oxidise) and sun-dried — the same way as rooibos.",
+        "It is named for the honey scent of its flowers. Softer and less astringent than rooibos, it is used in herbal blends around the world."
+      ],
+      "zh-CN": [
+        "茎叶切碎堆置发酵（氧化）后晒干，与路易波士同法。",
+        "因花开时有蜜香而得名。比路易波士更柔和、涩味更少，广泛用于世界各地的草本拼配。"
+      ],
+      "zh-TW": [
+        "莖葉切碎堆置發酵（氧化）後曬乾，與路易波士同法。",
+        "因花開時有蜜香而得名。比路易波士更柔和、澀味更少，廣泛用於世界各地的草本拼配。"
+      ]
+    },
+    "ko": {
+      "name": "허니부쉬",
+      "oneLine": "루이보스의 자매차 — 남아프리카 핀보스 지대의 관목으로, 꿀처럼 달콤한 향과 부드러운 맛이 납니다.",
+      "oxidation": "산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "끓는 물에서 5분.",
+      "origin": "남아프리카 웨스턴케이프의 핀보스 지대에서 자랍니다.",
+      "process": "줄기와 잎을 잘게 썰어 쌓아 두고 발효(산화)시킨 뒤 햇볕에 말립니다. 루이보스와 같은 방식입니다.",
+      "story": "꽃이 필 때 꿀 냄새가 난다고 허니부시라 불립니다. 루이보스보다 단맛이 부드럽고 떫은맛이 적어, 세계 각지의 허브 블렌드에 널리 쓰입니다.",
+      "flavor": "꿀과 살구를 닮은 달콤한 향, 부드럽고 둥근 맛.",
+      "pairing": "그 자체로도, 우유를 넣어도 잘 어울립니다. 달콤한 향이 가벼운 케이크와 결이 맞고, 차갑게 마셔도 좋습니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "오래 우리거나 달여도 떫어지지 않으니 진하게 우려도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "허니부쉬 남아프리카 루이보스 honeybush"
+    },
+    "en": {
+      "name": "Honeybush",
+      "oneLine": "Rooibos's sister tea — a shrub of South Africa's fynbos, with a honey-sweet scent and a soft, round taste.",
+      "oxidation": "Oxidised · caffeine-free",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "5 minutes in boiling water.",
+      "origin": "It grows in the fynbos of South Africa's Western Cape.",
+      "process": "Stems and leaves are cut fine, heaped to ferment (oxidise) and sun-dried — the same way as rooibos.",
+      "story": "It is named for the honey scent of its flowers. Softer and less astringent than rooibos, it is used in herbal blends around the world.",
+      "flavor": "A sweet scent like honey and apricot, with a soft, round taste.",
+      "pairing": "Good on its own or with milk. Its sweetness matches light cakes, and it is lovely iced. Avoid strongly spiced food.",
+      "brewTip": "It never turns bitter, so you can steep or simmer it long and strong.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "honeybush south africa rooibos herbal tea"
+    },
+    "zh-CN": {
+      "name": "蜜树茶",
+      "oneLine": "路易波士的姐妹茶——南非凡波斯地带的灌木，带蜂蜜般的甜香，味道柔和圆润。",
+      "oxidation": "氧化 · 无咖啡因",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中泡5分钟。",
+      "origin": "生长于南非西开普的凡波斯地带。",
+      "process": "茎叶切碎堆置发酵（氧化）后晒干，与路易波士同法。",
+      "story": "因花开时有蜜香而得名。比路易波士更柔和、涩味更少，广泛用于世界各地的草本拼配。",
+      "flavor": "蜂蜜与杏子般的甜香，柔和圆润。",
+      "pairing": "独饮或加奶皆可。甜香与轻盈蛋糕很搭，也适合冷饮。避免香料味强的食物。",
+      "brewTip": "久泡久煮也不苦，可放心浓泡。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "蜜树茶 honeybush 南非 路易波士"
+    },
+    "zh-TW": {
+      "name": "蜜樹茶",
+      "oneLine": "路易波士的姐妹茶——南非凡波斯地帶的灌木，帶蜂蜜般的甜香，味道柔和圓潤。",
+      "oxidation": "氧化 · 無咖啡因",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中泡5分鐘。",
+      "origin": "生長於南非西開普的凡波斯地帶。",
+      "process": "莖葉切碎堆置發酵（氧化）後曬乾，與路易波士同法。",
+      "story": "因花開時有蜜香而得名。比路易波士更柔和、澀味更少，廣泛用於世界各地的草本拼配。",
+      "flavor": "蜂蜜與杏子般的甜香，柔和圓潤。",
+      "pairing": "獨飲或加奶皆可。甜香與輕盈蛋糕很搭，也適合冷飲。避免香料味強的食物。",
+      "brewTip": "久泡久煮也不苦，可放心濃泡。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "蜜樹茶 honeybush 南非 路易波士"
+    },
+    "originCountryCode": "za"
+  },
+  {
+    "id": "herb-blackberryleaf",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "莓",
+    "sub": "Blackberry Leaf",
+    "alias": [
+      "블랙베리잎차",
+      "Blackberry Leaf",
+      "黑莓葉"
+    ],
+    "hz": "黑莓葉",
+    "hs": "黑莓叶",
+    "rom": "Blackberry Leaf",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-evening a-herb b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "잎을 따 그늘에서 말리고, 단맛을 위해 살짝 발효시키기도 합니다.",
+        "셀레스티얼 슬리피타임과 트와이닝의 밤·면역 블렌드에 들어가는 유럽의 전통 베이스 잎으로, 홍차처럼 부드러운 바디를 더합니다."
+      ],
+      "en": [
+        "Leaves are picked, shade-dried, and sometimes lightly fermented to draw out sweetness.",
+        "A traditional European base leaf found in Celestial's Sleepytime and in night and immune blends at Twinings, adding a black-tea-like soft body."
+      ],
+      "zh-CN": [
+        "采叶阴干，也可轻发酵以引出甜味。",
+        "欧洲传统基底叶，见于Celestial的Sleepytime与Twinings的夜间、免疫拼配，添上红茶般的柔和醇感。"
+      ],
+      "zh-TW": [
+        "採葉陰乾，也可輕發酵以引出甜味。",
+        "歐洲傳統基底葉，見於Celestial的Sleepytime與Twinings的夜間、免疫拼配，添上紅茶般的柔和醇感。"
+      ]
+    },
+    "ko": {
+      "name": "블랙베리잎",
+      "oneLine": "유럽 티잔의 바탕이 되는 잎 — 은은한 단맛과 부드러운 바디로, 밤 블렌드의 베이스를 맡습니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 5분.",
+      "origin": "유럽 전역의 블랙베리 덤불에서 잎을 따 말립니다. 발효시켜 단맛을 끌어낸 잎도 있습니다.",
+      "process": "잎을 따 그늘에서 말리고, 단맛을 위해 살짝 발효시키기도 합니다.",
+      "story": "셀레스티얼 슬리피타임과 트와이닝의 밤·면역 블렌드에 들어가는 유럽의 전통 베이스 잎으로, 홍차처럼 부드러운 바디를 더합니다.",
+      "flavor": "은은한 단맛과 부드러운 풀 향, 가벼운 떫은맛.",
+      "pairing": "잠들기 전 그 자체로 마시기 좋습니다. 다른 밤 허브와 섞으면 바디가 잡힙니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "발효한 잎은 단맛이 더 둥글고, 일반 잎은 더 맑습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "블랙베리잎 유럽 티잔 베이스 blackberry leaf"
+    },
+    "en": {
+      "name": "Blackberry Leaf",
+      "oneLine": "The base leaf of European tisanes — a gentle sweetness and soft body that carries night blends.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 5 minutes.",
+      "origin": "Leaves are picked from blackberry brambles across Europe and dried; some are fermented for sweetness.",
+      "process": "Leaves are picked, shade-dried, and sometimes lightly fermented to draw out sweetness.",
+      "story": "A traditional European base leaf found in Celestial's Sleepytime and in night and immune blends at Twinings, adding a black-tea-like soft body.",
+      "flavor": "A gentle sweetness, a soft green note and a light astringency.",
+      "pairing": "Good on its own before bed. It gives body to other night herbs in a blend. Avoid strongly spiced food.",
+      "brewTip": "Fermented leaves taste rounder and sweeter; plain leaves are clearer.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "blackberry leaf european tisane base blend"
+    },
+    "zh-CN": {
+      "name": "黑莓叶茶",
+      "oneLine": "欧洲花草茶的基底叶——淡淡的甜味与柔和的醇感，撑起夜间拼配。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分钟。",
+      "origin": "欧洲各地的黑莓灌木采叶晒干，也有发酵增甜的叶子。",
+      "process": "采叶阴干，也可轻发酵以引出甜味。",
+      "story": "欧洲传统基底叶，见于Celestial的Sleepytime与Twinings的夜间、免疫拼配，添上红茶般的柔和醇感。",
+      "flavor": "淡淡的甜味、柔和的青香与轻微涩感。",
+      "pairing": "适合睡前独饮。与其他夜间草本拼配可撑起醇感。避免香料味强的食物。",
+      "brewTip": "发酵叶更圆润甘甜，普通叶更清澈。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "黑莓叶 blackberry leaf 欧洲花草茶"
+    },
+    "zh-TW": {
+      "name": "黑莓葉茶",
+      "oneLine": "歐洲花草茶的基底葉——淡淡的甜味與柔和的醇感，撐起夜間拼配。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分鐘。",
+      "origin": "歐洲各地的黑莓灌木採葉曬乾，也有發酵增甜的葉子。",
+      "process": "採葉陰乾，也可輕發酵以引出甜味。",
+      "story": "歐洲傳統基底葉，見於Celestial的Sleepytime與Twinings的夜間、免疫拼配，添上紅茶般的柔和醇感。",
+      "flavor": "淡淡的甜味、柔和的青香與輕微澀感。",
+      "pairing": "適合睡前獨飲。與其他夜間草本拼配可撐起醇感。避免香料味強的食物。",
+      "brewTip": "發酵葉更圓潤甘甜，普通葉更清澈。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "黑莓葉 blackberry leaf 歐洲花草茶"
+    },
+    "originCountryCode": "uk"
+  },
+  {
+    "id": "herb-lemonmyrtle",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "檸",
+    "sub": "Lemon Myrtle",
+    "alias": [
+      "레몬머틀차",
+      "Lemon Myrtle",
+      "檸檬香桃"
+    ],
+    "hz": "檸檬香桃",
+    "hs": "柠檬香桃",
+    "rom": "Lemon Myrtle",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning a-herb b-light k-crisp s-hot s-iced w-quick p-meal c-none m-refresh",
+    "originCountry": {
+      "ko": "호주",
+      "en": "Australia",
+      "zh-CN": "澳大利亚",
+      "zh-TW": "澳大利亞"
+    },
+    "x": {
+      "ko": [
+        "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "호주 원주민이 오래 써 온 잎으로, 지금은 T2가 단일 재료 티로 내고 푸카·포트넘앤메이슨의 레몬 블렌드에 들어갑니다. 향 성분 시트랄의 비율이 레몬그라스보다도 높습니다."
+      ],
+      "en": [
+        "Leaves are picked, shade-dried and steeped in hot water.",
+        "Long used by Aboriginal Australians, it is now sold as a single-herb tea by T2 and goes into lemon blends at Pukka and Fortnum & Mason. Its citral content runs even higher than lemongrass."
+      ],
+      "zh-CN": [
+        "采叶阴干后用热水冲泡。",
+        "澳大利亚原住民历来使用这种叶；如今T2推出单一原料茶，Pukka与福南梅森的柠檬拼配也用它。它的柠檬醛含量比柠檬草还高。"
+      ],
+      "zh-TW": [
+        "採葉陰乾後用熱水沖泡。",
+        "澳大利亞原住民歷來使用這種葉；如今T2推出單一原料茶，Pukka與福南梅森的檸檬拼配也用它。它的檸檬醛含量比檸檬草還高。"
+      ]
+    },
+    "ko": {
+      "name": "레몬머틀",
+      "oneLine": "레몬보다 진한 레몬 향의 잎 — 호주의 열대우림 나무 잎을 말린, 시트랄 향이 맑게 터지는 허브차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "호주 퀸즐랜드 열대우림이 원산입니다. 잎을 말려 씁니다.",
+      "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "호주 원주민이 오래 써 온 잎으로, 지금은 T2가 단일 재료 티로 내고 푸카·포트넘앤메이슨의 레몬 블렌드에 들어갑니다. 향 성분 시트랄의 비율이 레몬그라스보다도 높습니다.",
+      "flavor": "레몬 껍질처럼 맑고 진한 시트러스 향과 깨끗한 맛.",
+      "pairing": "생선 요리나 샐러드처럼 가벼운 음식과 잘 어울립니다. 맑은 레몬 향이 담백한 맛을 살려 줍니다. 진한 크림 소스와는 피하세요.",
+      "brewTip": "향이 강하니 양을 조금 줄여 시작하세요. 차갑게 마셔도 향이 선명합니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "레몬머틀 호주 시트랄 lemon myrtle"
+    },
+    "en": {
+      "name": "Lemon Myrtle",
+      "oneLine": "A leaf more lemony than lemon — the dried leaves of an Australian rainforest tree, bursting with clear citral scent.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "Native to the Queensland rainforests of Australia. The leaves are dried for tea.",
+      "process": "Leaves are picked, shade-dried and steeped in hot water.",
+      "story": "Long used by Aboriginal Australians, it is now sold as a single-herb tea by T2 and goes into lemon blends at Pukka and Fortnum & Mason. Its citral content runs even higher than lemongrass.",
+      "flavor": "A clear, intense citrus scent like lemon zest with a clean taste.",
+      "pairing": "Good with light food like fish and salads. Its clear lemon lifts plain flavours. Avoid heavy cream sauces.",
+      "brewTip": "It is strong — start with a little less leaf. The scent stays vivid iced.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "lemon myrtle australia citral herbal tea"
+    },
+    "zh-CN": {
+      "name": "柠檬香桃茶",
+      "oneLine": "比柠檬更柠檬的叶子——澳大利亚雨林树木的干叶，柠檬醛香气清澈迸发。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "原产澳大利亚昆士兰雨林。叶子晒干使用。",
+      "process": "采叶阴干后用热水冲泡。",
+      "story": "澳大利亚原住民历来使用这种叶；如今T2推出单一原料茶，Pukka与福南梅森的柠檬拼配也用它。它的柠檬醛含量比柠檬草还高。",
+      "flavor": "柠檬皮般清澈浓烈的柑橘香与干净的味道。",
+      "pairing": "与鱼类、沙拉等轻盈食物很搭。避免浓奶油酱汁。",
+      "brewTip": "香气强，先少放些。也适合冷饮，香气依然鲜明。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "柠檬香桃 lemon myrtle 澳大利亚 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "檸檬香桃茶",
+      "oneLine": "比檸檬更檸檬的葉子——澳大利亞雨林樹木的乾葉，檸檬醛香氣清澈迸發。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "原產澳大利亞昆士蘭雨林。葉子曬乾使用。",
+      "process": "採葉陰乾後用熱水沖泡。",
+      "story": "澳大利亞原住民歷來使用這種葉；如今T2推出單一原料茶，Pukka與福南梅森的檸檬拼配也用它。它的檸檬醛含量比檸檬草還高。",
+      "flavor": "檸檬皮般清澈濃烈的柑橘香與乾淨的味道。",
+      "pairing": "與魚類、沙拉等輕盈食物很搭。避免濃奶油醬汁。",
+      "brewTip": "香氣強，先少放些。也適合冷飲，香氣依然鮮明。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "檸檬香桃 lemon myrtle 澳大利亞 無咖啡因"
+    },
+    "originCountryCode": "au"
+  },
+  {
+    "id": "herb-nettle",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "蕁",
+    "sub": "Nettle Leaf",
+    "alias": [
+      "네틀",
+      "쐐기풀차",
+      "Nettle",
+      "蕁麻"
+    ],
+    "hz": "蕁麻",
+    "hs": "荨麻",
+    "rom": "Nettle",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      420,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning a-herb b-medium k-crisp s-hot w-slow p-solo c-none m-refresh",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "어린 잎을 따 그늘에서 말립니다. 말리는 동안 찌르는 성분이 사라집니다.",
+        "트래디셔널 메디시널스의 단일 재료 티로 나올 만큼 유럽 티잔의 기본 잎이고, 트와이닝·푸카의 그린·디톡스 블렌드에 공통으로 들어갑니다."
+      ],
+      "en": [
+        "Young leaves are picked and shade-dried; the sting disappears as they dry.",
+        "A staple leaf of European tisanes — sold as a single herb by Traditional Medicinals — and a shared ingredient of green and detox blends at Twinings and Pukka."
+      ],
+      "zh-CN": [
+        "采嫩叶阴干，干燥过程中刺性消失。",
+        "它是欧洲花草茶的基本叶材，Traditional Medicinals有单一原料产品，也进入Twinings与Pukka的绿色排毒拼配。"
+      ],
+      "zh-TW": [
+        "採嫩葉陰乾，乾燥過程中刺性消失。",
+        "它是歐洲花草茶的基本葉材，Traditional Medicinals有單一原料產品，也進入Twinings與Pukka的綠色排毒拼配。"
+      ]
+    },
+    "ko": {
+      "name": "쐐기풀",
+      "oneLine": "찌르는 털로 유명한 풀의 잎을 말린 차 — 말리면 가시가 사라지고, 시금치처럼 푸른 맛의 그린 티잔이 됩니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 7분.",
+      "origin": "유럽·아시아 온대 지역 전역에서 자랍니다. 어린 잎을 말려 씁니다.",
+      "process": "어린 잎을 따 그늘에서 말립니다. 말리는 동안 찌르는 성분이 사라집니다.",
+      "story": "트래디셔널 메디시널스의 단일 재료 티로 나올 만큼 유럽 티잔의 기본 잎이고, 트와이닝·푸카의 그린·디톡스 블렌드에 공통으로 들어갑니다.",
+      "flavor": "시금치와 녹차를 닮은 푸르고 구수한 맛.",
+      "pairing": "아침에 그 자체로 마시기 좋습니다. 레몬즙을 살짝 넣으면 푸른 맛이 맑아집니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "길게 우리면 푸른 맛이 진해집니다. 뚜껑을 덮어 우리세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "쐐기풀 네틀 그린 티잔 nettle leaf"
+    },
+    "en": {
+      "name": "Nettle",
+      "oneLine": "The leaves of the stinging nettle, dried — drying takes the sting away and leaves a green, spinach-like tisane.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 7 minutes.",
+      "origin": "It grows across temperate Europe and Asia. The young leaves are dried for tea.",
+      "process": "Young leaves are picked and shade-dried; the sting disappears as they dry.",
+      "story": "A staple leaf of European tisanes — sold as a single herb by Traditional Medicinals — and a shared ingredient of green and detox blends at Twinings and Pukka.",
+      "flavor": "A green, savoury taste like spinach and green tea.",
+      "pairing": "Good on its own in the morning. A squeeze of lemon clears the green note. Avoid strongly spiced food.",
+      "brewTip": "A long, covered steep deepens the green flavour.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "nettle leaf green tisane detox blend"
+    },
+    "zh-CN": {
+      "name": "荨麻茶",
+      "oneLine": "以刺毛闻名的荨麻叶晒干的茶——晒干后刺性消失，成为菠菜般清绿的花草茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡7分钟。",
+      "origin": "生长于欧洲与亚洲温带各地。嫩叶晒干使用。",
+      "process": "采嫩叶阴干，干燥过程中刺性消失。",
+      "story": "它是欧洲花草茶的基本叶材，Traditional Medicinals有单一原料产品，也进入Twinings与Pukka的绿色排毒拼配。",
+      "flavor": "菠菜与绿茶般的清绿醇香。",
+      "pairing": "适合早晨独饮。加少许柠檬汁，清绿更明快。避免香料味强的食物。",
+      "brewTip": "加盖久泡，清绿味更浓。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "荨麻 nettle 绿色花草茶 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "蕁麻茶",
+      "oneLine": "以刺毛聞名的蕁麻葉曬乾的茶——曬乾後刺性消失，成為菠菜般清綠的花草茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡7分鐘。",
+      "origin": "生長於歐洲與亞洲溫帶各地。嫩葉曬乾使用。",
+      "process": "採嫩葉陰乾，乾燥過程中刺性消失。",
+      "story": "它是歐洲花草茶的基本葉材，Traditional Medicinals有單一原料產品，也進入Twinings與Pukka的綠色排毒拼配。",
+      "flavor": "菠菜與綠茶般的清綠醇香。",
+      "pairing": "適合早晨獨飲。加少許檸檬汁，清綠更明快。避免香料味強的食物。",
+      "brewTip": "加蓋久泡，清綠味更濃。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "蕁麻 nettle 綠色花草茶 無咖啡因"
+    },
+    "originCountryCode": "uk"
+  },
+  {
+    "id": "herb-echinacea",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "錐",
+    "sub": "Echinacea",
+    "alias": [
+      "에키네시아차",
+      "자주천인국",
+      "Echinacea",
+      "紫錐花"
+    ],
+    "hz": "紫錐花",
+    "hs": "紫锥花",
+    "rom": "Echinacea",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      600,
+      420
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-refresh",
+    "originCountry": {
+      "ko": "북아메리카",
+      "en": "North America",
+      "zh-CN": "北美",
+      "zh-TW": "北美"
+    },
+    "x": {
+      "ko": [
+        "꽃과 잎, 뿌리를 말린 뒤 물에 넣고 달이듯 우립니다.",
+        "트래디셔널 메디시널스의 에키네시아 플러스를 비롯해 푸카·요기티·트와이닝의 환절기·면역 블렌드에 공통으로 들어가는 허브입니다. 대만에서는 자추이화(紫錐花)로 널리 재배합니다."
+      ],
+      "en": [
+        "Flowers, leaves and roots are dried, then simmered rather than merely steeped.",
+        "It is the shared herb of seasonal and immune blends at Traditional Medicinals (Echinacea Plus), Pukka, Yogi and Twinings, and is widely grown in Taiwan as zi zhui hua."
+      ],
+      "zh-CN": [
+        "花、叶与根晒干后入水熬煮，而非仅冲泡。",
+        "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings换季拼配的共同草本；台湾也广泛栽培紫锥花。"
+      ],
+      "zh-TW": [
+        "花、葉與根曬乾後入水熬煮，而非僅沖泡。",
+        "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings換季拼配的共同草本；臺灣也廣泛栽培紫錐花。"
+      ]
+    },
+    "ko": {
+      "name": "에키네시아",
+      "oneLine": "북아메리카 초원의 보라 꽃 — 환절기 블렌드의 대표 허브로, 뿌리와 꽃을 함께 달여 마십니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 10분.",
+      "origin": "북아메리카 대초원이 원산입니다. 꽃·잎·뿌리를 말려 씁니다.",
+      "process": "꽃과 잎, 뿌리를 말린 뒤 물에 넣고 달이듯 우립니다.",
+      "story": "트래디셔널 메디시널스의 에키네시아 플러스를 비롯해 푸카·요기티·트와이닝의 환절기·면역 블렌드에 공통으로 들어가는 허브입니다. 대만에서는 자추이화(紫錐花)로 널리 재배합니다.",
+      "flavor": "흙 내음 도는 풀 향과 쌉싸름한 맛, 혀끝이 살짝 얼얼한 여운.",
+      "pairing": "환절기에 그 자체로 마시는 차입니다. 엘더플라워나 꿀과 섞으면 맛이 부드러워집니다.",
+      "brewTip": "뿌리가 섞여 있어 짧게 우리면 옅습니다. 뚜껑을 덮고 충분히 달이세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "에키네시아 자주천인국 환절기 echinacea"
+    },
+    "en": {
+      "name": "Echinacea",
+      "oneLine": "The purple coneflower of the North American prairie — the headline herb of seasonal blends, roots and flowers simmered together.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 10 minutes.",
+      "origin": "Native to the North American prairies. Flowers, leaves and roots are dried for tea.",
+      "process": "Flowers, leaves and roots are dried, then simmered rather than merely steeped.",
+      "story": "It is the shared herb of seasonal and immune blends at Traditional Medicinals (Echinacea Plus), Pukka, Yogi and Twinings, and is widely grown in Taiwan as zi zhui hua.",
+      "flavor": "An earthy grassy note, a bitter edge, and a faint tingle left on the tongue.",
+      "pairing": "A seasonal cup on its own. Blended with elderflower or honey it softens.",
+      "brewTip": "Roots are in the mix, so a short steep stays thin — simmer it covered.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "echinacea coneflower seasonal blend"
+    },
+    "zh-CN": {
+      "name": "紫锥花茶",
+      "oneLine": "北美大草原的紫色花——换季拼配的代表草本，根与花一起熬煮饮用。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡10分钟。",
+      "origin": "原产北美大草原。花、叶、根晒干使用。",
+      "process": "花、叶与根晒干后入水熬煮，而非仅冲泡。",
+      "story": "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings换季拼配的共同草本；台湾也广泛栽培紫锥花。",
+      "flavor": "带泥土气的草香与微苦，舌尖留一丝麻感。",
+      "pairing": "换季时独饮。与接骨木花或蜂蜜拼配更柔和。",
+      "brewTip": "含根，短泡会淡。加盖充分熬煮。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "紫锥花 echinacea 换季 拼配"
+    },
+    "zh-TW": {
+      "name": "紫錐花茶",
+      "oneLine": "北美大草原的紫色花——換季拼配的代表草本，根與花一起熬煮飲用。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡10分鐘。",
+      "origin": "原產北美大草原。花、葉、根曬乾使用。",
+      "process": "花、葉與根曬乾後入水熬煮，而非僅沖泡。",
+      "story": "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings換季拼配的共同草本；臺灣也廣泛栽培紫錐花。",
+      "flavor": "帶泥土氣的草香與微苦，舌尖留一絲麻感。",
+      "pairing": "換季時獨飲。與接骨木花或蜂蜜拼配更柔和。",
+      "brewTip": "含根，短泡會淡。加蓋充分熬煮。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "紫錐花 echinacea 換季 拼配"
+    },
+    "originCountryCode": "us"
+  },
+  {
+    "id": "herb-passionflower",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "蓮",
+    "sub": "Passionflower",
+    "alias": [
+      "패션플라워",
+      "시계꽃차",
+      "Passionflower",
+      "西番蓮"
+    ],
+    "hz": "西番蓮",
+    "hs": "西番莲",
+    "rom": "Passionflower",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      420,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-night a-herb b-light k-bitter s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "아메리카",
+      "en": "Americas",
+      "zh-CN": "美洲",
+      "zh-TW": "美洲"
+    },
+    "x": {
+      "ko": [
+        "꽃이 필 무렵 지상부를 베어 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "트와이닝 슈퍼블렌드 슬립에서는 이 허브가 성분의 절반 안팎을 차지하고, 트래디셔널 메디시널스와 요기티의 밤 블렌드에도 들어갑니다. 꽃 모양이 시계를 닮아 시계꽃이라 불립니다."
+      ],
+      "en": [
+        "The aerial parts are cut around flowering, shade-dried and steeped in hot water.",
+        "In Twinings Superblends Sleep this herb makes up around half the blend, and it also goes into night blends at Traditional Medicinals and Yogi."
+      ],
+      "zh-CN": [
+        "开花前后割取地上部分，阴干后用热水冲泡。",
+        "在Twinings Superblends Sleep中它占拼配近半，也进入Traditional Medicinals与Yogi的夜间拼配。"
+      ],
+      "zh-TW": [
+        "開花前後割取地上部分，陰乾後用熱水沖泡。",
+        "在Twinings Superblends Sleep中它佔拼配近半，也進入Traditional Medicinals與Yogi的夜間拼配。"
+      ]
+    },
+    "ko": {
+      "name": "시계꽃",
+      "oneLine": "패션플라워의 잎과 덩굴을 말린 차 — 트와이닝 수면 블렌드의 주원료로 쓰이는, 밤을 위한 허브입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 7분.",
+      "origin": "아메리카 원산의 덩굴식물로, 잎과 줄기를 말려 씁니다.",
+      "process": "꽃이 필 무렵 지상부를 베어 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "트와이닝 슈퍼블렌드 슬립에서는 이 허브가 성분의 절반 안팎을 차지하고, 트래디셔널 메디시널스와 요기티의 밤 블렌드에도 들어갑니다. 꽃 모양이 시계를 닮아 시계꽃이라 불립니다.",
+      "flavor": "옅은 풀 향과 쌉싸름하고 흙 같은 여운.",
+      "pairing": "잠들기 전 단독으로 마시는 차입니다. 캐모마일이나 린든과 섞으면 맛이 부드러워집니다.",
+      "brewTip": "뚜껑을 덮어 길게 우리세요. 맛이 옅은 편이라 다른 밤 허브와 섞기 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "시계꽃 패션플라워 수면 블렌드 passionflower"
+    },
+    "en": {
+      "name": "Passionflower",
+      "oneLine": "The dried leaves and vines of the passionflower — a night-time herb that headlines Twinings' sleep blends.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 7 minutes.",
+      "origin": "A vine native to the Americas. The leaves and stems are dried for tea.",
+      "process": "The aerial parts are cut around flowering, shade-dried and steeped in hot water.",
+      "story": "In Twinings Superblends Sleep this herb makes up around half the blend, and it also goes into night blends at Traditional Medicinals and Yogi.",
+      "flavor": "A light grassy note with a bitter, earthy finish.",
+      "pairing": "A bedtime cup on its own. Blended with chamomile or linden it tastes softer.",
+      "brewTip": "Steep long under a lid. Its taste is mild, so it blends well with other night herbs.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "passionflower sleep blend night herb"
+    },
+    "zh-CN": {
+      "name": "西番莲茶",
+      "oneLine": "西番莲的叶与藤晒干的茶——Twinings助眠拼配的主原料，是为夜晚而备的草本。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡7分钟。",
+      "origin": "原产美洲的藤本植物。叶与茎晒干使用。",
+      "process": "开花前后割取地上部分，阴干后用热水冲泡。",
+      "story": "在Twinings Superblends Sleep中它占拼配近半，也进入Traditional Medicinals与Yogi的夜间拼配。",
+      "flavor": "淡淡的青草香与微苦的泥土余韵。",
+      "pairing": "睡前独饮。与甘菊或椴树花拼配味道更柔和。",
+      "brewTip": "加盖久泡。味道偏淡，适合与其他夜间草本拼配。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "西番莲 passionflower 助眠 拼配"
+    },
+    "zh-TW": {
+      "name": "西番蓮茶",
+      "oneLine": "西番蓮的葉與藤曬乾的茶——Twinings助眠拼配的主原料，是為夜晚而備的草本。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡7分鐘。",
+      "origin": "原產美洲的藤本植物。葉與莖曬乾使用。",
+      "process": "開花前後割取地上部分，陰乾後用熱水沖泡。",
+      "story": "在Twinings Superblends Sleep中它佔拼配近半，也進入Traditional Medicinals與Yogi的夜間拼配。",
+      "flavor": "淡淡的青草香與微苦的泥土餘韻。",
+      "pairing": "睡前獨飲。與甘菊或椴樹花拼配味道更柔和。",
+      "brewTip": "加蓋久泡。味道偏淡，適合與其他夜間草本拼配。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "西番蓮 passionflower 助眠 拼配"
+    },
+    "originCountryCode": "us"
+  },
+  {
+    "id": "herb-valerian",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "纈",
+    "sub": "Valerian Root",
+    "alias": [
+      "발레리안",
+      "길초근차",
+      "Valerian Root",
+      "纈草根"
+    ],
+    "hz": "纈草根",
+    "hs": "缬草根",
+    "rom": "Valerian Root",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      600,
+      420
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-night a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "뿌리를 캐어 씻고 잘게 썰어 말린 뒤, 물에 넣고 달이듯 우립니다.",
+        "트래디셔널 메디시널스·트와이닝·푸카·요기티의 밤 블렌드에 공통으로 들어가는 재료로, 유럽에서는 고대부터 밤의 휴식과 함께해 온 뿌리입니다."
+      ],
+      "en": [
+        "Roots are dug, washed, chopped and dried, then simmered rather than merely steeped.",
+        "It is the shared ingredient of night blends at Traditional Medicinals, Twinings, Pukka and Yogi, and in Europe the root has accompanied night-time rest since ancient days."
+      ],
+      "zh-CN": [
+        "根挖出洗净切碎晒干，入水熬煮而非仅冲泡。",
+        "它是Traditional Medicinals、Twinings、Pukka、Yogi夜间拼配的共同原料；在欧洲，这味根自古与夜间休息相伴。"
+      ],
+      "zh-TW": [
+        "根挖出洗淨切碎曬乾，入水熬煮而非僅沖泡。",
+        "它是Traditional Medicinals、Twinings、Pukka、Yogi夜間拼配的共同原料；在歐洲，這味根自古與夜間休息相伴。"
+      ]
+    },
+    "ko": {
+      "name": "길초근",
+      "oneLine": "발레리안의 뿌리를 말려 달이는 차 — 세계 브랜드들의 수면 블렌드 한가운데에 있는, 흙 내음 도는 진한 뿌리차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "끓는 물에서 10분 달이기.",
+      "origin": "유럽 원산으로, 뿌리를 캐어 말려 씁니다.",
+      "process": "뿌리를 캐어 씻고 잘게 썰어 말린 뒤, 물에 넣고 달이듯 우립니다.",
+      "story": "트래디셔널 메디시널스·트와이닝·푸카·요기티의 밤 블렌드에 공통으로 들어가는 재료로, 유럽에서는 고대부터 밤의 휴식과 함께해 온 뿌리입니다.",
+      "flavor": "흙과 나무를 닮은 진한 향과 쌉싸름한 맛. 향이 강해 다른 허브와 섞어 마시는 경우가 많습니다.",
+      "pairing": "잠들기 전 단독으로 마시는 차입니다. 꿀을 살짝 넣으면 흙 향이 부드러워집니다. 강한 향의 음식과는 피하세요.",
+      "brewTip": "뿌리라 짧게 우리면 맛이 안 나옵니다. 뚜껑을 덮고 충분히 달이세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "길초근 발레리안 수면 블렌드 valerian root"
+    },
+    "en": {
+      "name": "Valerian Root",
+      "oneLine": "The dried root of valerian, simmered into a tea — the deep, earthy root at the centre of the world's sleep blends.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "Simmer 10 minutes in boiling water.",
+      "origin": "Native to Europe. The roots are dug, and dried for tea.",
+      "process": "Roots are dug, washed, chopped and dried, then simmered rather than merely steeped.",
+      "story": "It is the shared ingredient of night blends at Traditional Medicinals, Twinings, Pukka and Yogi, and in Europe the root has accompanied night-time rest since ancient days.",
+      "flavor": "A deep earthy, woody scent with a bitter edge; strong, so it is often blended with other herbs.",
+      "pairing": "A bedtime cup on its own. A little honey softens the earthiness. Avoid strong-flavoured food.",
+      "brewTip": "As a root it needs time — simmer it covered to draw the flavour out.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "valerian root sleep blend night tea"
+    },
+    "zh-CN": {
+      "name": "缬草根茶",
+      "oneLine": "缬草的根晒干熬煮的茶——世界品牌助眠拼配的核心，带泥土气息的浓郁根茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中熬10分钟。",
+      "origin": "原产欧洲。根挖出晒干使用。",
+      "process": "根挖出洗净切碎晒干，入水熬煮而非仅冲泡。",
+      "story": "它是Traditional Medicinals、Twinings、Pukka、Yogi夜间拼配的共同原料；在欧洲，这味根自古与夜间休息相伴。",
+      "flavor": "泥土与木质的浓郁气息，略带苦味；气味强，常与其他草本拼配。",
+      "pairing": "睡前独饮。加少许蜂蜜可柔和泥土气。避免味道强的食物。",
+      "brewTip": "根类需久熬，加盖充分熬煮才出味。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "缬草根 valerian 助眠 拼配"
+    },
+    "zh-TW": {
+      "name": "纈草根茶",
+      "oneLine": "纈草的根曬乾熬煮的茶——世界品牌助眠拼配的核心，帶泥土氣息的濃郁根茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "沸水中熬10分鐘。",
+      "origin": "原產歐洲。根挖出曬乾使用。",
+      "process": "根挖出洗淨切碎曬乾，入水熬煮而非僅沖泡。",
+      "story": "它是Traditional Medicinals、Twinings、Pukka、Yogi夜間拼配的共同原料；在歐洲，這味根自古與夜間休息相伴。",
+      "flavor": "泥土與木質的濃郁氣息，略帶苦味；氣味強，常與其他草本拼配。",
+      "pairing": "睡前獨飲。加少許蜂蜜可柔和泥土氣。避免味道強的食物。",
+      "brewTip": "根類需久熬，加蓋充分熬煮才出味。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "纈草根 valerian 助眠 拼配"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-sunflower",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "葵",
+    "sub": "Sunflower Petals",
+    "alias": [
+      "해바라기차",
+      "해바라기 꽃잎",
+      "Sunflower Petals",
+      "向日葵"
+    ],
+    "hz": "向日葵",
+    "hs": "向日葵",
+    "rom": "Sunflower Petals",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-refresh",
+    "originCountry": {
+      "ko": "북아메리카",
+      "en": "North America",
+      "zh-CN": "北美",
+      "zh-TW": "北美"
+    },
+    "x": {
+      "ko": [
+        "꽃에서 꽃잎만 골라 말린 뒤 뜨거운 물에 우립니다.",
+        "T2의 프렌치 얼그레이, 위타드의 망고 베르가못처럼 세계적인 블렌드에서 노란 꽃잎으로 쓰이며, 파란 수레국화와 보색을 이룹니다."
+      ],
+      "en": [
+        "Petals are separated from the flower heads, dried and steeped in hot water.",
+        "They appear as yellow petals in world blends such as T2's French Earl Grey and Whittard's Mango Bergamot, forming a complementary pair with blue cornflower."
+      ],
+      "zh-CN": [
+        "从花盘取下花瓣晒干，用热水冲泡。",
+        "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黄色花瓣出现，与蓝色矢车菊成互补色。"
+      ],
+      "zh-TW": [
+        "從花盤取下花瓣曬乾，用熱水沖泡。",
+        "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黃色花瓣出現，與藍色矢車菊成互補色。"
+      ]
+    },
+    "ko": {
+      "name": "해바라기 꽃잎",
+      "oneLine": "블렌드에 노란 햇살을 더하는 꽃잎 — 수레국화의 파랑과 짝을 이루는 색 재료로, 맛은 맑고 가볍습니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "북아메리카 원산으로 지금은 전 세계에서 재배합니다. 꽃잎을 말려 씁니다.",
+      "process": "꽃에서 꽃잎만 골라 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "T2의 프렌치 얼그레이, 위타드의 망고 베르가못처럼 세계적인 블렌드에서 노란 꽃잎으로 쓰이며, 파란 수레국화와 보색을 이룹니다.",
+      "flavor": "맑고 가벼운 풀 향과 옅은 단맛.",
+      "pairing": "가벼운 샌드위치나 과일 디저트와 잘 어울립니다. 맑은 맛이 담백한 음식을 방해하지 않습니다. 강한 훈연 향과는 피하세요.",
+      "brewTip": "색 재료로 쓰는 꽃잎이라 오래 우리면 풀 냄새가 나니 시간을 지키세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "해바라기 꽃잎 sunflower petals 얼그레이 블렌드"
+    },
+    "en": {
+      "name": "Sunflower Petals",
+      "oneLine": "Petals that pour yellow sunshine into blends — the colour partner of blue cornflower, with a clear, light taste of their own.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "Native to North America, now grown worldwide. The petals are dried for tea.",
+      "process": "Petals are separated from the flower heads, dried and steeped in hot water.",
+      "story": "They appear as yellow petals in world blends such as T2's French Earl Grey and Whittard's Mango Bergamot, forming a complementary pair with blue cornflower.",
+      "flavor": "A clear, light grassy note with a faint sweetness.",
+      "pairing": "Good with light sandwiches and fruit desserts. Its clear taste never crowds plain food. Avoid strong smoke flavours.",
+      "brewTip": "A colour petal — over-steeping turns it grassy, so mind the time.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "sunflower petals earl grey blending colour"
+    },
+    "zh-CN": {
+      "name": "向日葵花瓣茶",
+      "oneLine": "为拼配添上黄色阳光的花瓣——与蓝色矢车菊成互补色，味道清澈轻盈。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "原产北美，现世界各地栽培。花瓣晒干使用。",
+      "process": "从花盘取下花瓣晒干，用热水冲泡。",
+      "story": "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黄色花瓣出现，与蓝色矢车菊成互补色。",
+      "flavor": "清澈轻盈的青草香与淡淡甜味。",
+      "pairing": "与轻盈三明治和水果甜点很搭。避免烟熏味重的食物。",
+      "brewTip": "它是点缀色花瓣，久泡会出青草味，请守时。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "向日葵花瓣 sunflower petals 伯爵茶"
+    },
+    "zh-TW": {
+      "name": "向日葵花瓣茶",
+      "oneLine": "為拼配添上黃色陽光的花瓣——與藍色矢車菊成互補色，味道清澈輕盈。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "原產北美，現世界各地栽培。花瓣曬乾使用。",
+      "process": "從花盤取下花瓣曬乾，用熱水沖泡。",
+      "story": "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黃色花瓣出現，與藍色矢車菊成互補色。",
+      "flavor": "清澈輕盈的青草香與淡淡甜味。",
+      "pairing": "與輕盈三明治和水果甜點很搭。避免煙燻味重的食物。",
+      "brewTip": "它是點綴色花瓣，久泡會出青草味，請守時。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "向日葵花瓣 sunflower petals 伯爵茶"
+    },
+    "originCountryCode": "us"
+  },
+  {
+    "id": "herb-safflower",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "紅",
+    "sub": "Safflower",
+    "alias": [
+      "홍화",
+      "잇꽃차",
+      "Safflower",
+      "紅花"
+    ],
+    "hz": "紅花",
+    "hs": "红花",
+    "rom": "Safflower",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-refresh",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "꽃을 따 꽃잎을 골라 말린 뒤 뜨거운 물에 우립니다.",
+        "옛부터 염료와 약재로 귀하게 쓰인 꽃으로, 마리아주 프레르·위타드·포트넘앤메이슨의 블렌드에 주황빛 꽃잎으로 들어갑니다. 한국에서도 홍화로 익숙한 재료입니다."
+      ],
+      "en": [
+        "Flowers are picked, the petals separated and dried, then steeped in hot water.",
+        "Long prized as a dye and a herb, it enters blends at Mariage Frères, Whittard and Fortnum & Mason as orange petals. In Korea it is familiar as honghwa."
+      ],
+      "zh-CN": [
+        "采花后取花瓣晒干，用热水冲泡。",
+        "它自古是珍贵的染料与药材，在玛丽亚热兄弟、Whittard、福南梅森的拼配中以橙色花瓣出现。"
+      ],
+      "zh-TW": [
+        "採花後取花瓣曬乾，用熱水沖泡。",
+        "它自古是珍貴的染料與藥材，在瑪麗亞熱兄弟、Whittard、福南梅森的拼配中以橙色花瓣出現。"
+      ]
+    },
+    "ko": {
+      "name": "잇꽃",
+      "oneLine": "홍화로도 불리는 주황빛 꽃 — 블렌드에 노란·주황색을 더하는 꽃잎으로, 그 자체로는 맑고 은은한 맛이 납니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "중앙아시아·중국 등에서 오래 재배해 왔습니다. 꽃잎을 말려 씁니다.",
+      "process": "꽃을 따 꽃잎을 골라 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "옛부터 염료와 약재로 귀하게 쓰인 꽃으로, 마리아주 프레르·위타드·포트넘앤메이슨의 블렌드에 주황빛 꽃잎으로 들어갑니다. 한국에서도 홍화로 익숙한 재료입니다.",
+      "flavor": "맑고 은은한 풀·꽃 향과 옅은 단맛.",
+      "pairing": "가벼운 떡이나 비스킷과 잘 어울립니다. 맑은 맛이 담백한 음식을 방해하지 않습니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "꽃잎이 얇으니 너무 오래 우리지 마세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "잇꽃 홍화 safflower 꽃잎 블렌드"
+    },
+    "en": {
+      "name": "Safflower",
+      "oneLine": "The orange flower also called honghwa — a petal that lends yellow-orange colour to blends, and on its own a clear, gentle cup.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "Long cultivated in Central Asia and China. The petals are dried for tea.",
+      "process": "Flowers are picked, the petals separated and dried, then steeped in hot water.",
+      "story": "Long prized as a dye and a herb, it enters blends at Mariage Frères, Whittard and Fortnum & Mason as orange petals. In Korea it is familiar as honghwa.",
+      "flavor": "A clear, gentle grassy-floral note with a light sweetness.",
+      "pairing": "Good with light rice cakes and biscuits. Its clear taste never crowds plain food. Avoid strongly spiced dishes.",
+      "brewTip": "The petals are thin — do not over-steep.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "safflower honghwa petals blending"
+    },
+    "zh-CN": {
+      "name": "红花茶",
+      "oneLine": "橙色的红花——为拼配添上黄橙色彩的花瓣，单独冲泡清澈淡雅。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "中亚与中国等地栽培已久。花瓣晒干使用。",
+      "process": "采花后取花瓣晒干，用热水冲泡。",
+      "story": "它自古是珍贵的染料与药材，在玛丽亚热兄弟、Whittard、福南梅森的拼配中以橙色花瓣出现。",
+      "flavor": "清澈淡雅的草花香与淡淡甜味。",
+      "pairing": "与轻盈糕点和饼干很搭。避免香料味强的食物。",
+      "brewTip": "花瓣薄，不要久泡。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "红花 safflower 花瓣 拼配"
+    },
+    "zh-TW": {
+      "name": "紅花茶",
+      "oneLine": "橙色的紅花——為拼配添上黃橙色彩的花瓣，單獨沖泡清澈淡雅。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "中亞與中國等地栽培已久。花瓣曬乾使用。",
+      "process": "採花後取花瓣曬乾，用熱水沖泡。",
+      "story": "它自古是珍貴的染料與藥材，在瑪麗亞熱兄弟、Whittard、福南梅森的拼配中以橙色花瓣出現。",
+      "flavor": "清澈淡雅的草花香與淡淡甜味。",
+      "pairing": "與輕盈糕點和餅乾很搭。避免香料味強的食物。",
+      "brewTip": "花瓣薄，不要久泡。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "紅花 safflower 花瓣 拼配"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "herb-mallow",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "錦",
+    "sub": "Mallow Flower",
+    "alias": [
+      "당아욱꽃",
+      "머로우",
+      "Mallow",
+      "錦葵"
+    ],
+    "hz": "錦葵",
+    "hs": "锦葵",
+    "rom": "Mallow",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      420,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-evening a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "꽃과 잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 차갑게 식힌 물에 오래 담그는 냉침으로도 마십니다.",
+        "마리아주 프레르와 다만의 블렌드에서 수레국화와 짝을 이뤄 보라·청색을 내는 꽃으로, 유럽에서는 오래전부터 목을 달래는 티잔으로 마셔 왔습니다."
+      ],
+      "en": [
+        "Flowers and leaves are picked, shade-dried and steeped in hot water; it is also drunk as a long cold infusion.",
+        "At Mariage Frères and Dammann it partners cornflower to give violet-blue colour, and in Europe it has long been a tisane for soothing the throat."
+      ],
+      "zh-CN": [
+        "采花叶阴干后用热水冲泡，也可冷水久浸后饮用。",
+        "在玛丽亚热兄弟与达曼的拼配中，它与矢车菊搭配出紫蓝色；欧洲人历来把它当作润喉花草茶。"
+      ],
+      "zh-TW": [
+        "採花葉陰乾後用熱水沖泡，也可冷水久浸後飲用。",
+        "在瑪麗亞熱兄弟與達曼的拼配中，它與矢車菊搭配出紫藍色；歐洲人歷來把它當作潤喉花草茶。"
+      ]
+    },
+    "ko": {
+      "name": "당아욱",
+      "oneLine": "보랏빛 꽃잎이 블렌드의 색을 물들이는 유럽의 꽃 — 점액질이 우러나 목이 부드럽고, 맛은 맑고 은은합니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 7분.",
+      "origin": "유럽·서아시아 원산으로, 꽃과 잎을 말려 씁니다.",
+      "process": "꽃과 잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 차갑게 식힌 물에 오래 담그는 냉침으로도 마십니다.",
+      "story": "마리아주 프레르와 다만의 블렌드에서 수레국화와 짝을 이뤄 보라·청색을 내는 꽃으로, 유럽에서는 오래전부터 목을 달래는 티잔으로 마셔 왔습니다.",
+      "flavor": "맑고 은은한 꽃 향과 부드러운 질감.",
+      "pairing": "그 자체로 조용히 마시는 차라 가벼운 비스킷 정도와 어울립니다. 강한 향의 음식은 은은한 맛을 덮으니 피하세요.",
+      "brewTip": "냉수에 1~2시간 담그는 냉침으로 하면 점액질이 부드럽게 우러납니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "당아욱 머로우 mallow 유럽 꽃차"
+    },
+    "en": {
+      "name": "Mallow",
+      "oneLine": "The violet-petalled flower that colours European blends — its mucilage steeps into a soft, soothing cup with a clear, gentle taste.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 7 minutes.",
+      "origin": "Native to Europe and western Asia. The flowers and leaves are dried.",
+      "process": "Flowers and leaves are picked, shade-dried and steeped in hot water; it is also drunk as a long cold infusion.",
+      "story": "At Mariage Frères and Dammann it partners cornflower to give violet-blue colour, and in Europe it has long been a tisane for soothing the throat.",
+      "flavor": "A clear, gentle floral note with a soft texture.",
+      "pairing": "A quiet cup on its own, with a plain biscuit at most. Avoid strong-flavoured food, which covers its subtlety.",
+      "brewTip": "A cold infusion of 1–2 hours draws out the mucilage most softly.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "mallow malva european flower tea"
+    },
+    "zh-CN": {
+      "name": "锦葵茶",
+      "oneLine": "为欧洲拼配染上紫色的花瓣——黏液质溶出后口感柔和，味道清澈淡雅。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡7分钟。",
+      "origin": "原产欧洲与西亚。花与叶晒干使用。",
+      "process": "采花叶阴干后用热水冲泡，也可冷水久浸后饮用。",
+      "story": "在玛丽亚热兄弟与达曼的拼配中，它与矢车菊搭配出紫蓝色；欧洲人历来把它当作润喉花草茶。",
+      "flavor": "清澈淡雅的花香与柔和质感。",
+      "pairing": "适合独自静饮，至多配一块清淡饼干。避免味道强的食物，会掩盖它的淡雅。",
+      "brewTip": "冷水浸1~2小时，黏液质最柔和地溶出。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "锦葵 mallow 欧洲花茶 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "錦葵茶",
+      "oneLine": "為歐洲拼配染上紫色的花瓣——黏液質溶出後口感柔和，味道清澈淡雅。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡7分鐘。",
+      "origin": "原產歐洲與西亞。花與葉曬乾使用。",
+      "process": "採花葉陰乾後用熱水沖泡，也可冷水久浸後飲用。",
+      "story": "在瑪麗亞熱兄弟與達曼的拼配中，它與矢車菊搭配出紫藍色；歐洲人歷來把它當作潤喉花草茶。",
+      "flavor": "清澈淡雅的花香與柔和質感。",
+      "pairing": "適合獨自靜飲，至多配一塊清淡餅乾。避免味道強的食物，會掩蓋它的淡雅。",
+      "brewTip": "冷水浸1~2小時，黏液質最柔和地溶出。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "錦葵 mallow 歐洲花茶 無咖啡因"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-jasmine",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "茉",
+    "sub": "Jasmine Flower",
+    "alias": [
+      "자스민꽃",
+      "자스민차",
+      "Jasmine",
+      "茉莉花"
+    ],
+    "hz": "茉莉花",
+    "hs": "茉莉花",
+    "rom": "Jasmine",
+    "temp": 85,
+    "tempRange": "80~90℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      120
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "해 질 무렵 꽃봉오리를 따 말린 뒤, 너무 뜨겁지 않은 물에 짧게 우립니다.",
+        "복건성 복주의 자스민차는 찻잎에 꽃 향을 입힌 것으로 세계적으로 유명하고, T2·티 포르테·마리아주 프레르 등도 자스민 꽃을 블렌드 재료로 씁니다. 꽃만 우린 차는 카페인이 없습니다."
+      ],
+      "en": [
+        "Buds are picked toward evening, dried, and steeped briefly in water that is hot but not boiling.",
+        "Fuzhou's jasmine tea — leaves scented with the flowers — is world-famous, and T2, Tea Forté and Mariage Frères also use jasmine flowers as a blending ingredient. The flowers alone are caffeine-free."
+      ],
+      "zh-CN": [
+        "傍晚采花蕾晒干，用不太烫的水短时间冲泡。",
+        "福建福州的茉莉花茶以茶坯窨花闻名世界，T2、Tea Forté、玛丽亚热兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。"
+      ],
+      "zh-TW": [
+        "傍晚採花蕾曬乾，用不太燙的水短時間沖泡。",
+        "福建福州的茉莉花茶以茶坯窨花聞名世界，T2、Tea Forté、瑪麗亞熱兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。"
+      ]
+    },
+    "ko": {
+      "name": "자스민",
+      "oneLine": "밤에 향이 깊어지는 하얀 꽃 — 녹차에 향을 입히는 꽃으로 유명하지만, 꽃만 우리면 맑고 달콤한 향이 번집니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "85도에서 3분.",
+      "origin": "중국 복건성 등에서 자스민을 재배합니다. 꽃봉오리를 말려 씁니다.",
+      "process": "해 질 무렵 꽃봉오리를 따 말린 뒤, 너무 뜨겁지 않은 물에 짧게 우립니다.",
+      "story": "복건성 복주의 자스민차는 찻잎에 꽃 향을 입힌 것으로 세계적으로 유명하고, T2·티 포르테·마리아주 프레르 등도 자스민 꽃을 블렌드 재료로 씁니다. 꽃만 우린 차는 카페인이 없습니다.",
+      "flavor": "맑고 달콤한 흰 꽃 향, 부드러운 여운.",
+      "pairing": "딤섬이나 가벼운 디저트와 잘 어울립니다. 맑은 꽃향이 기름진 음식의 느끼함을 정리합니다. 강한 향신료 음식과는 피하세요.",
+      "brewTip": "85도 안팎에서 짧게 우려야 향이 쓰고 진해지지 않습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "자스민 몰리화 jasmine 茉莉花 꽃차"
+    },
+    "en": {
+      "name": "Jasmine",
+      "oneLine": "The white flower whose scent deepens at night — famous for scenting green tea, and steeped alone it gives a clear, sweet fragrance with no caffeine.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "85 °C for 3 minutes.",
+      "origin": "Jasmine is grown in Fujian, China and beyond. The buds are dried for tea.",
+      "process": "Buds are picked toward evening, dried, and steeped briefly in water that is hot but not boiling.",
+      "story": "Fuzhou's jasmine tea — leaves scented with the flowers — is world-famous, and T2, Tea Forté and Mariage Frères also use jasmine flowers as a blending ingredient. The flowers alone are caffeine-free.",
+      "flavor": "A clear, sweet white-floral scent with a soft finish.",
+      "pairing": "Good with dim sum and light desserts. Its clean floral scent cuts richness. Avoid strongly spiced food.",
+      "brewTip": "Keep it around 85 °C and short, so the scent stays sweet, not heavy.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "jasmine flower tea fuzhou caffeine free"
+    },
+    "zh-CN": {
+      "name": "茉莉花茶",
+      "oneLine": "夜里香气渐浓的白花——以窨制绿茶闻名，只泡花本身则清澈甘香，且无咖啡因。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "85度泡3分钟。",
+      "origin": "中国福建等地栽培茉莉。花蕾晒干使用。",
+      "process": "傍晚采花蕾晒干，用不太烫的水短时间冲泡。",
+      "story": "福建福州的茉莉花茶以茶坯窨花闻名世界，T2、Tea Forté、玛丽亚热兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。",
+      "flavor": "清澈甘甜的白花香，余韵柔和。",
+      "pairing": "与点心和轻盈甜点很搭。清澈花香能解油腻。避免香料味强的食物。",
+      "brewTip": "85度左右短泡，香气才不苦不腻。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "茉莉花 jasmine 福州 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "茉莉花茶",
+      "oneLine": "夜裡香氣漸濃的白花——以窨製綠茶聞名，只泡花本身則清澈甘香，且無咖啡因。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "85度泡3分鐘。",
+      "origin": "中國福建等地栽培茉莉。花蕾曬乾使用。",
+      "process": "傍晚採花蕾曬乾，用不太燙的水短時間沖泡。",
+      "story": "福建福州的茉莉花茶以茶坯窨花聞名世界，T2、Tea Forté、瑪麗亞熱兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。",
+      "flavor": "清澈甘甜的白花香，餘韻柔和。",
+      "pairing": "與點心和輕盈甜點很搭。清澈花香能解油膩。避免香料味強的食物。",
+      "brewTip": "85度左右短泡，香氣才不苦不膩。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "茉莉花 jasmine 福州 無咖啡因"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "herb-orangeblossom",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "橙",
+    "sub": "Orange Blossom",
+    "alias": [
+      "오렌지꽃차",
+      "네롤리",
+      "Orange Blossom",
+      "橙花"
+    ],
+    "hz": "橙花",
+    "hs": "橙花",
+    "rom": "Orange Blossom",
+    "temp": 85,
+    "tempRange": "80~90℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      240,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "originCountry": {
+      "ko": "지중해",
+      "en": "Mediterranean",
+      "zh-CN": "地中海",
+      "zh-TW": "地中海"
+    },
+    "x": {
+      "ko": [
+        "꽃을 따 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우립니다.",
+        "다만·마리아주 프레르의 진정 블렌드와 셀레스티얼 슬리피타임에 들어가는 꽃으로, 지중해와 중동에서는 오렌지꽃 물을 음료와 디저트에 넣어 온 전통이 있습니다."
+      ],
+      "en": [
+        "Flowers are picked, shade-dried and steeped in water that is hot but not boiling.",
+        "It goes into calming blends at Dammann and Mariage Frères and into Celestial's Sleepytime, and across the Mediterranean and Middle East orange-blossom water has long flavoured drinks and desserts."
+      ],
+      "zh-CN": [
+        "采花阴干后用不太烫的水冲泡。",
+        "它出现在达曼、玛丽亚热兄弟的舒缓拼配和Celestial的Sleepytime里；地中海与中东则历来把橙花水加入饮品和甜点。"
+      ],
+      "zh-TW": [
+        "採花陰乾後用不太燙的水沖泡。",
+        "它出現在達曼、瑪麗亞熱兄弟的舒緩拼配和Celestial的Sleepytime裡；地中海與中東則歷來把橙花水加入飲品和甜點。"
+      ]
+    },
+    "ko": {
+      "name": "오렌지꽃",
+      "oneLine": "비터 오렌지 나무의 하얀 꽃 — 네롤리를 닮은 우아한 화이트 플로럴 향이 번지는 지중해의 꽃차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "85도에서 4분.",
+      "origin": "지중해 연안의 비터 오렌지 나무에서 봄에 핍니다. 꽃을 말려 씁니다.",
+      "process": "꽃을 따 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우립니다.",
+      "story": "다만·마리아주 프레르의 진정 블렌드와 셀레스티얼 슬리피타임에 들어가는 꽃으로, 지중해와 중동에서는 오렌지꽃 물을 음료와 디저트에 넣어 온 전통이 있습니다.",
+      "flavor": "네롤리 같은 우아한 흰 꽃 향과 옅은 꿀 단맛.",
+      "pairing": "마들렌이나 아몬드 과자 같은 가벼운 구움 과자와 잘 어울립니다. 우아한 꽃향이 담백한 단맛을 받쳐 줍니다. 진한 커피 향과는 부딪히니 피하세요.",
+      "brewTip": "물이 너무 뜨거우면 향이 쓰고 약해지니 85도 안팎이 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "오렌지꽃 네롤리 orange blossom 지중해 꽃차"
+    },
+    "en": {
+      "name": "Orange Blossom",
+      "oneLine": "The white flower of the bitter orange tree — a Mediterranean flower tea with an elegant neroli-like white-floral scent.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "85 °C for 4 minutes.",
+      "origin": "Bitter orange trees bloom around the Mediterranean in spring. The flowers are dried.",
+      "process": "Flowers are picked, shade-dried and steeped in water that is hot but not boiling.",
+      "story": "It goes into calming blends at Dammann and Mariage Frères and into Celestial's Sleepytime, and across the Mediterranean and Middle East orange-blossom water has long flavoured drinks and desserts.",
+      "flavor": "An elegant white-floral scent like neroli with a faint honey sweetness.",
+      "pairing": "Good with madeleines and almond biscuits. The refined floral note lifts plain sweetness. Avoid strong coffee flavours, which clash.",
+      "brewTip": "Water too hot makes it bitter and faint — around 85 °C is best.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "orange blossom neroli mediterranean flower tea"
+    },
+    "zh-CN": {
+      "name": "橙花茶",
+      "oneLine": "苦橙树的白花——带有橙花油般优雅白花香的地中海花茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "85度泡4分钟。",
+      "origin": "地中海沿岸的苦橙树在春天开花。花晒干使用。",
+      "process": "采花阴干后用不太烫的水冲泡。",
+      "story": "它出现在达曼、玛丽亚热兄弟的舒缓拼配和Celestial的Sleepytime里；地中海与中东则历来把橙花水加入饮品和甜点。",
+      "flavor": "橙花油般优雅的白花香与淡淡蜜甜。",
+      "pairing": "与玛德琳、杏仁饼干等轻盈烤点很搭。避免浓咖啡味，会冲突。",
+      "brewTip": "水太烫会苦而香淡，85度左右最好。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "橙花 橙花油 orange blossom 地中海"
+    },
+    "zh-TW": {
+      "name": "橙花茶",
+      "oneLine": "苦橙樹的白花——帶有橙花油般優雅白花香的地中海花茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "85度泡4分鐘。",
+      "origin": "地中海沿岸的苦橙樹在春天開花。花曬乾使用。",
+      "process": "採花陰乾後用不太燙的水沖泡。",
+      "story": "它出現在達曼、瑪麗亞熱兄弟的舒緩拼配和Celestial的Sleepytime裡；地中海與中東則歷來把橙花水加入飲品和甜點。",
+      "flavor": "橙花油般優雅的白花香與淡淡蜜甜。",
+      "pairing": "與瑪德琳、杏仁餅乾等輕盈烤點很搭。避免濃咖啡味，會衝突。",
+      "brewTip": "水太燙會苦而香淡，85度左右最好。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "橙花 橙花油 orange blossom 地中海"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-linden",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "菩",
+    "sub": "Linden Flower",
+    "alias": [
+      "피나무꽃",
+      "린든플라워",
+      "Linden",
+      "Tilleul",
+      "菩提花"
+    ],
+    "hz": "菩提花",
+    "hs": "菩提花",
+    "rom": "Linden",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      420,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-night a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "꽃을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "프랑스에서는 틸륄(tilleul)이라 부르며 저녁 티잔의 대명사로 통하고, 다만·푸카·셀레스티얼 등 세계 브랜드의 수면·휴식 블렌드에 빠지지 않는 꽃입니다."
+      ],
+      "en": [
+        "Flowers are picked, shade-dried and steeped in hot water.",
+        "In France it is tilleul, the byword for an evening tisane, and Dammann, Pukka and Celestial Seasonings all build their sleep and calm blends on it."
+      ],
+      "zh-CN": [
+        "采花阴干后用热水冲泡。",
+        "在法国它叫tilleul，是晚间花草茶的代名词；达曼、Pukka、Celestial等世界品牌的助眠舒缓拼配都少不了它。"
+      ],
+      "zh-TW": [
+        "採花陰乾後用熱水沖泡。",
+        "在法國它叫tilleul，是晚間花草茶的代名詞；達曼、Pukka、Celestial等世界品牌的助眠舒緩拼配都少不了它。"
+      ]
+    },
+    "ko": {
+      "name": "린든",
+      "oneLine": "유럽의 밤을 달래는 피나무꽃 — 꿀처럼 은은하고 달콤한 향이 번지는, 잠들기 전에 마시는 티잔의 대표 꽃입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 7분.",
+      "origin": "유럽 전역의 피나무(린든)에서 초여름에 핍니다. 꽃을 말려 씁니다.",
+      "process": "꽃을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "프랑스에서는 틸륄(tilleul)이라 부르며 저녁 티잔의 대명사로 통하고, 다만·푸카·셀레스티얼 등 세계 브랜드의 수면·휴식 블렌드에 빠지지 않는 꽃입니다.",
+      "flavor": "꿀처럼 은은한 단향과 부드러운 꽃 향.",
+      "pairing": "잠들기 전 그 자체로 마시는 차라 음식보다는 조용한 시간과 어울립니다. 굳이 곁들이면 가벼운 비스킷 정도가 좋고, 강한 향의 음식은 피하세요.",
+      "brewTip": "뚜껑을 덮어 길게 우리면 꿀 같은 향이 진해집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "린든 피나무꽃 틸륄 수면차 linden tilleul"
+    },
+    "en": {
+      "name": "Linden",
+      "oneLine": "The flower that soothes European evenings — lime-tree blossom with a soft honeyed scent, the classic bedtime tisane flower.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 7 minutes.",
+      "origin": "Linden (lime) trees bloom across Europe in early summer. The flowers are dried.",
+      "process": "Flowers are picked, shade-dried and steeped in hot water.",
+      "story": "In France it is tilleul, the byword for an evening tisane, and Dammann, Pukka and Celestial Seasonings all build their sleep and calm blends on it.",
+      "flavor": "A soft honeyed sweetness with gentle floral notes.",
+      "pairing": "A bedtime cup meant for quiet time rather than food. A plain biscuit at most; avoid strong-flavoured dishes.",
+      "brewTip": "Steep long under a lid and the honey note deepens.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "linden lime flower tilleul bedtime tisane"
+    },
+    "zh-CN": {
+      "name": "菩提花茶",
+      "oneLine": "抚慰欧洲夜晚的椴树花——蜜一般的淡淡甜香，是睡前花草茶的代表。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡7分钟。",
+      "origin": "欧洲各地的椴树在初夏开花。花晒干使用。",
+      "process": "采花阴干后用热水冲泡。",
+      "story": "在法国它叫tilleul，是晚间花草茶的代名词；达曼、Pukka、Celestial等世界品牌的助眠舒缓拼配都少不了它。",
+      "flavor": "蜜一般的淡甜香与柔和花香。",
+      "pairing": "睡前独饮的茶，与其配食物，不如配一段安静时光。至多配一块清淡饼干，避免味道强的食物。",
+      "brewTip": "加盖久泡，蜜香更浓。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "菩提花 椴树花 linden 助眠 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "菩提花茶",
+      "oneLine": "撫慰歐洲夜晚的椴樹花——蜜一般的淡淡甜香，是睡前花草茶的代表。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡7分鐘。",
+      "origin": "歐洲各地的椴樹在初夏開花。花曬乾使用。",
+      "process": "採花陰乾後用熱水沖泡。",
+      "story": "在法國它叫tilleul，是晚間花草茶的代名詞；達曼、Pukka、Celestial等世界品牌的助眠舒緩拼配都少不了它。",
+      "flavor": "蜜一般的淡甜香與柔和花香。",
+      "pairing": "睡前獨飲的茶，與其配食物，不如配一段安靜時光。至多配一塊清淡餅乾，避免味道強的食物。",
+      "brewTip": "加蓋久泡，蜜香更濃。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "菩提花 椴樹花 linden 助眠 無咖啡因"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-cornflower",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "矢",
+    "sub": "Cornflower",
+    "alias": [
+      "수레국화꽃",
+      "콘플라워",
+      "Cornflower",
+      "矢車菊"
+    ],
+    "hz": "矢車菊",
+    "hs": "矢车菊",
+    "rom": "Cornflower",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "꽃을 따 꽃잎만 골라 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "쿠스미·마리아주 프레르·하니앤선스 등 세계적인 차 회사들이 얼그레이와 꽃 블렌드에 파란 수레국화 꽃잎을 넣습니다. 블렌드의 색을 살리는 재료로 가장 널리 쓰이는 꽃입니다."
+      ],
+      "en": [
+        "Flowers are picked, the petals separated and shade-dried, then steeped in hot water.",
+        "Kusmi, Mariage Frères, Harney & Sons and other world tea houses put blue cornflower petals into Earl Greys and floral blends. It is the most widely used colour-giving flower in blending."
+      ],
+      "zh-CN": [
+        "采花后只取花瓣，阴干后用热水冲泡。",
+        "Kusmi、玛丽亚热兄弟、哈尼父子等世界茶品牌都把蓝色矢车菊花瓣放进伯爵茶和花香拼配里。它是拼配中最常用的点缀花材。"
+      ],
+      "zh-TW": [
+        "採花後只取花瓣，陰乾後用熱水沖泡。",
+        "Kusmi、瑪麗亞熱兄弟、哈尼父子等世界茶品牌都把藍色矢車菊花瓣放進伯爵茶和花香拼配裡。它是拼配中最常用的點綴花材。"
+      ]
+    },
+    "ko": {
+      "name": "수레국화",
+      "oneLine": "밀밭에서 피던 파란 꽃 — 얼그레이 블렌드의 상징처럼 쓰이는 꽃잎으로, 그 자체로 우리면 옅은 풀 향과 단맛이 납니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "유럽 원산으로 지금은 전 세계에서 재배합니다. 꽃잎을 말려 씁니다.",
+      "process": "꽃을 따 꽃잎만 골라 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "쿠스미·마리아주 프레르·하니앤선스 등 세계적인 차 회사들이 얼그레이와 꽃 블렌드에 파란 수레국화 꽃잎을 넣습니다. 블렌드의 색을 살리는 재료로 가장 널리 쓰이는 꽃입니다.",
+      "flavor": "옅은 풀 향과 은은한 단맛, 맑은 수색.",
+      "pairing": "가벼운 샌드위치나 스콘 같은 애프터눈 티 음식과 잘 어울립니다. 맑은 꽃 향이 담백한 맛을 방해하지 않고, 레몬 케이크와도 결이 맞습니다. 진한 훈연 향의 음식과는 피하세요.",
+      "brewTip": "꽃잎이 얇아 오래 우리면 풀 냄새가 강해지니 시간을 지키세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "수레국화 콘플라워 얼그레이 꽃잎 cornflower"
+    },
+    "en": {
+      "name": "Cornflower",
+      "oneLine": "The blue flower of the cornfields — the signature petal of Earl Grey blends, and on its own a light cup with a gentle grassy sweetness.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "Native to Europe, now grown worldwide. The petals are dried for tea.",
+      "process": "Flowers are picked, the petals separated and shade-dried, then steeped in hot water.",
+      "story": "Kusmi, Mariage Frères, Harney & Sons and other world tea houses put blue cornflower petals into Earl Greys and floral blends. It is the most widely used colour-giving flower in blending.",
+      "flavor": "A light grassy note, faint sweetness and a clear liquor.",
+      "pairing": "Good with light sandwiches and scones at afternoon tea. Its clear floral note never crowds plain flavours, and it matches lemon cake. Avoid strongly smoked food.",
+      "brewTip": "The petals are thin — over-steeping turns them grassy, so mind the time.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "cornflower blue petals earl grey blending flower"
+    },
+    "zh-CN": {
+      "name": "矢车菊",
+      "oneLine": "麦田里开过的蓝花——伯爵茶拼配的标志性花瓣，单独冲泡有淡淡的青草香与甜味。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "原产欧洲，现世界各地栽培。花瓣晒干使用。",
+      "process": "采花后只取花瓣，阴干后用热水冲泡。",
+      "story": "Kusmi、玛丽亚热兄弟、哈尼父子等世界茶品牌都把蓝色矢车菊花瓣放进伯爵茶和花香拼配里。它是拼配中最常用的点缀花材。",
+      "flavor": "淡淡的青草香与隐约甜味，汤色清澈。",
+      "pairing": "与轻盈三明治和司康等下午茶食物很搭。清澈花香不扰清淡味道，也配柠檬蛋糕。避免烟熏味重的食物。",
+      "brewTip": "花瓣薄，久泡会出青草味，请守时。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "矢车菊 cornflower 伯爵茶 花瓣"
+    },
+    "zh-TW": {
+      "name": "矢車菊",
+      "oneLine": "麥田裡開過的藍花——伯爵茶拼配的標誌性花瓣，單獨沖泡有淡淡的青草香與甜味。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "原產歐洲，現世界各地栽培。花瓣曬乾使用。",
+      "process": "採花後只取花瓣，陰乾後用熱水沖泡。",
+      "story": "Kusmi、瑪麗亞熱兄弟、哈尼父子等世界茶品牌都把藍色矢車菊花瓣放進伯爵茶和花香拼配裡。它是拼配中最常用的點綴花材。",
+      "flavor": "淡淡的青草香與隱約甜味，湯色清澈。",
+      "pairing": "與輕盈三明治和司康等下午茶食物很搭。清澈花香不擾清淡味道，也配檸檬蛋糕。避免煙燻味重的食物。",
+      "brewTip": "花瓣薄，久泡會出青草味，請守時。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "矢車菊 cornflower 伯爵茶 花瓣"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-pandanus",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "蘭",
+    "sub": "Pandan Leaf",
+    "alias": [
+      "판단",
+      "판단잎",
+      "Pandan",
+      "班蘭葉",
+      "香蘭葉"
+    ],
+    "hz": "班蘭葉",
+    "hs": "班兰叶",
+    "rom": "Pandan",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-herb b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-refresh",
+    "originCountry": {
+      "ko": "말레이시아",
+      "en": "Malaysia",
+      "zh-CN": "马来西亚",
+      "zh-TW": "馬來西亞"
+    },
+    "x": {
+      "ko": [
+        "잎을 잘라 말린 뒤 뜨거운 물에 우립니다. 생잎은 묶어서 음식에 넣고 끓이기도 합니다.",
+        "말레이시아·인도네시아·태국에서는 판단잎이 디저트(카야, 쿠에)와 밥의 향과 초록빛을 내는 필수품입니다. 향 성분은 팝콘과 바닐라에서 나는 것과 같은 계열로 알려져 있습니다."
+      ],
+      "en": [
+        "Leaves are cut and dried, then steeped in hot water. Fresh leaves are knotted and simmered in dishes.",
+        "In Malaysia, Indonesia and Thailand pandan is essential for the scent and green colour of desserts (kaya, kueh) and rice. Its aroma compound is of the same family as those in popcorn and vanilla."
+      ],
+      "zh-CN": [
+        "叶子切段晒干后用热水冲泡。鲜叶则打结放入食物中同煮。",
+        "在马来西亚、印度尼西亚和泰国，班兰叶是甜点（咖椰、糕点）和米饭香气与绿色的必需品。其香气成分与爆米花、香草属同一家族。"
+      ],
+      "zh-TW": [
+        "葉子切段曬乾後用熱水沖泡。鮮葉則打結放入食物中同煮。",
+        "在馬來西亞、印尼和泰國，班蘭葉是甜點（咖椰、糕點）和米飯香氣與綠色的必需品。其香氣成分與爆米花、香草屬同一家族。"
+      ]
+    },
+    "ko": {
+      "name": "판다누스",
+      "oneLine": "동남아시아의 '바닐라'라 불리는 판단잎 — 바닐라와 코코넛, 갓 지은 밥을 닮은 달콤한 향이 나는 열대 잎차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g(잎 2~3장)",
+      "rounds": "2회",
+      "steepBasis": "95도에서 5분.",
+      "origin": "말레이시아 등 동남아시아가 원산입니다. 긴 잎을 말리거나 생으로 씁니다.",
+      "process": "잎을 잘라 말린 뒤 뜨거운 물에 우립니다. 생잎은 묶어서 음식에 넣고 끓이기도 합니다.",
+      "story": "말레이시아·인도네시아·태국에서는 판단잎이 디저트(카야, 쿠에)와 밥의 향과 초록빛을 내는 필수품입니다. 향 성분은 팝콘과 바닐라에서 나는 것과 같은 계열로 알려져 있습니다.",
+      "flavor": "바닐라·코코넛·헤이즐넛을 닮은 달콤하고 고소한 향.",
+      "pairing": "코코넛 디저트나 카야 토스트, 찹쌀 디저트와 잘 어울립니다. 달콤한 향이 열대 디저트의 맛을 하나로 묶어 줍니다. 맑은 생선 요리와는 향이 겹치니 피하세요.",
+      "brewTip": "잎을 잘게 잘라 우리면 향이 진해집니다. 차갑게 식혀 마셔도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "판다누스 판단 판단잎 pandan 동남아 카야"
+    },
+    "en": {
+      "name": "Pandanus (Pandan Leaf)",
+      "oneLine": "Southeast Asia's 'vanilla' — pandan leaves steep into a tropical tea with a sweet scent of vanilla, coconut and freshly cooked rice.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "3 g (2–3 leaves) to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 5 minutes.",
+      "origin": "Native to Malaysia and Southeast Asia. The long leaves are used dried or fresh.",
+      "process": "Leaves are cut and dried, then steeped in hot water. Fresh leaves are knotted and simmered in dishes.",
+      "story": "In Malaysia, Indonesia and Thailand pandan is essential for the scent and green colour of desserts (kaya, kueh) and rice. Its aroma compound is of the same family as those in popcorn and vanilla.",
+      "flavor": "Sweet, nutty fragrance like vanilla, coconut and hazelnut.",
+      "pairing": "Made for coconut desserts, kaya toast and sticky-rice sweets. Its sweet scent ties tropical desserts together. Avoid it with clear fish dishes.",
+      "brewTip": "Cut the leaves small before steeping for a stronger scent. Also good chilled.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "pandan leaf southeast asia kaya vanilla caffeine free"
+    },
+    "zh-CN": {
+      "name": "班兰叶茶",
+      "oneLine": "被称为东南亚'香草'的班兰叶——带有香草、椰子与新煮米饭般甜香的热带叶茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配3克（2~3片叶）",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分钟。",
+      "origin": "原产马来西亚等东南亚地区。长叶晒干或鲜用。",
+      "process": "叶子切段晒干后用热水冲泡。鲜叶则打结放入食物中同煮。",
+      "story": "在马来西亚、印度尼西亚和泰国，班兰叶是甜点（咖椰、糕点）和米饭香气与绿色的必需品。其香气成分与爆米花、香草属同一家族。",
+      "flavor": "香草、椰子与榛子般的香甜气息。",
+      "pairing": "与椰子甜点、咖椰吐司和糯米甜点很搭。甜香把热带甜点的味道串在一起。避免与清淡鱼类同食。",
+      "brewTip": "冲泡前把叶子剪小，香气更浓。也适合冷饮。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "班兰叶 pandan 东南亚 咖椰 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "班蘭葉茶",
+      "oneLine": "被稱為東南亞'香草'的班蘭葉——帶有香草、椰子與新煮米飯般甜香的熱帶葉茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配3公克（2~3片葉）",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分鐘。",
+      "origin": "原產馬來西亞等東南亞地區。長葉曬乾或鮮用。",
+      "process": "葉子切段曬乾後用熱水沖泡。鮮葉則打結放入食物中同煮。",
+      "story": "在馬來西亞、印尼和泰國，班蘭葉是甜點（咖椰、糕點）和米飯香氣與綠色的必需品。其香氣成分與爆米花、香草屬同一家族。",
+      "flavor": "香草、椰子與榛子般的香甜氣息。",
+      "pairing": "與椰子甜點、咖椰吐司和糯米甜點很搭。甜香把熱帶甜點的味道串在一起。避免與清淡魚類同食。",
+      "brewTip": "沖泡前把葉子剪小，香氣更濃。也適合冷飲。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "班蘭葉 pandan 東南亞 咖椰 無咖啡因"
+    },
+    "originCountryCode": "my"
+  },
+  {
+    "id": "herb-elderflower",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "花",
+    "sub": "Elderflower",
+    "alias": [
+      "엘더플라워차",
+      "Elderflower",
+      "接骨木花"
+    ],
+    "hz": "接骨木花",
+    "hs": "接骨木花",
+    "rom": "Elderflower",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-floral b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-calm",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "꽃송이를 통째로 따 이물질을 털어 내고 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "영국에서는 엘더플라워에 설탕과 레몬을 넣은 코디얼(농축 음료)을 여름마다 만들어 마시고, 북유럽에서도 늦봄의 꽃으로 시럽과 음료를 만듭니다."
+      ],
+      "en": [
+        "Whole flower heads are shaken clean, shade-dried and steeped in hot water.",
+        "In Britain elderflower cordial — flowers with sugar and lemon — is made every summer, and northern Europe turns the blossom into syrups and drinks."
+      ],
+      "zh-CN": [
+        "整簇采下，抖去杂质，阴干后用热水冲泡。",
+        "英国人每年夏天用接骨木花加糖和柠檬做浓缩饮料（cordial），北欧也用这种晚春的花做糖浆和饮品。"
+      ],
+      "zh-TW": [
+        "整簇採下，抖去雜質，陰乾後用熱水沖泡。",
+        "英國人每年夏天用接骨木花加糖和檸檬做濃縮飲料（cordial），北歐也用這種晚春的花做糖漿和飲品。"
+      ]
+    },
+    "ko": {
+      "name": "엘더플라워",
+      "oneLine": "늦봄에 크림빛으로 피어나는 작은 꽃송이 — 머스캣 포도를 닮은 달콤한 향이 맑게 번지는 유럽의 꽃차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 5분.",
+      "origin": "유럽 전역의 엘더베리 나무(엘더)에서 늦봄에 핍니다. 꽃을 따서 말려 씁니다.",
+      "process": "꽃송이를 통째로 따 이물질을 털어 내고 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "영국에서는 엘더플라워에 설탕과 레몬을 넣은 코디얼(농축 음료)을 여름마다 만들어 마시고, 북유럽에서도 늦봄의 꽃으로 시럽과 음료를 만듭니다.",
+      "flavor": "머스캣·리치를 닮은 달콤한 꽃향과 맑은 단맛.",
+      "pairing": "레몬 타르트나 과일 샐러드 같은 가벼운 디저트와 잘 어울립니다. 달콤한 꽃향이 상큼한 맛을 받쳐 주고, 스파클링 워터에 띄워도 좋습니다. 진한 크림 디저트와는 맑은 향이 묻히니 피하세요.",
+      "brewTip": "끓는 물을 한 김 식혀 부으면 섬세한 향이 덜 날아갑니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "엘더플라워 코디얼 elderflower 유럽 꽃차"
+    },
+    "en": {
+      "name": "Elderflower",
+      "oneLine": "Creamy clusters of tiny blossoms from late spring — a European flower tea with a sweet, muscat-grape fragrance.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 5 minutes.",
+      "origin": "The elder tree blooms across Europe in late spring. The flower heads are picked and dried.",
+      "process": "Whole flower heads are shaken clean, shade-dried and steeped in hot water.",
+      "story": "In Britain elderflower cordial — flowers with sugar and lemon — is made every summer, and northern Europe turns the blossom into syrups and drinks.",
+      "flavor": "Sweet floral notes like muscat grape and lychee over a clean sweetness.",
+      "pairing": "Lovely with lemon tarts and fruit salads. Its sweet blossom lifts bright flavours, and it floats well in sparkling water. Avoid heavy cream desserts, which bury its clarity.",
+      "brewTip": "Let boiling water sit a moment before pouring, to keep the delicate scent.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "elderflower cordial european flower tea caffeine free"
+    },
+    "zh-CN": {
+      "name": "接骨木花茶",
+      "oneLine": "晚春绽放的奶油色小花簇——带有麝香葡萄般甜香的欧洲花茶，清澈芬芳。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分钟。",
+      "origin": "欧洲各地的接骨木树在晚春开花。采花晒干使用。",
+      "process": "整簇采下，抖去杂质，阴干后用热水冲泡。",
+      "story": "英国人每年夏天用接骨木花加糖和柠檬做浓缩饮料（cordial），北欧也用这种晚春的花做糖浆和饮品。",
+      "flavor": "麝香葡萄与荔枝般的甜花香，清澈的甜味。",
+      "pairing": "与柠檬挞和水果沙拉等轻盈甜点很搭。甜花香托住清新味道，也可漂在气泡水上。避免浓奶油甜点，会掩盖它的清澈。",
+      "brewTip": "沸水稍放一会儿再冲，细腻的香气不易散。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "接骨木花 elderflower 欧洲花茶 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "接骨木花茶",
+      "oneLine": "晚春綻放的奶油色小花簇——帶有麝香葡萄般甜香的歐洲花茶，清澈芬芳。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡5分鐘。",
+      "origin": "歐洲各地的接骨木樹在晚春開花。採花曬乾使用。",
+      "process": "整簇採下，抖去雜質，陰乾後用熱水沖泡。",
+      "story": "英國人每年夏天用接骨木花加糖和檸檬做濃縮飲料（cordial），北歐也用這種晚春的花做糖漿和飲品。",
+      "flavor": "麝香葡萄與荔枝般的甜花香，清澈的甜味。",
+      "pairing": "與檸檬塔和水果沙拉等輕盈甜點很搭。甜花香托住清新味道，也可漂在氣泡水上。避免濃奶油甜點，會掩蓋它的清澈。",
+      "brewTip": "沸水稍放一會兒再沖，細緻的香氣不易散。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "接骨木花 elderflower 歐洲花茶 無咖啡因"
+    },
+    "originCountryCode": "uk"
+  },
+  {
+    "id": "herb-rosehip",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "薔",
+    "sub": "Rosehip",
+    "alias": [
+      "장미열매",
+      "Rosehip",
+      "玫瑰果",
+      "로즈힙차"
+    ],
+    "hz": "玫瑰果",
+    "hs": "玫瑰果",
+    "rom": "Rosehip",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      480,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-fruit b-light k-sour s-hot s-iced w-slow p-dessert c-none m-refresh",
+    "originCountry": {
+      "ko": "칠레",
+      "en": "Chile",
+      "zh-CN": "智利",
+      "zh-TW": "智利"
+    },
+    "x": {
+      "ko": [
+        "익은 열매를 반으로 갈라 씨와 털을 덜어 내고 말립니다. 우릴 때는 길게 두어야 맛이 우러납니다.",
+        "제2차 세계대전 당시 영국에서는 비타민 C 공급원으로 로즈힙 시럽을 만들어 배급했고, 스웨덴에서는 로즈힙 수프(뉘폰소파)를 국민 음식처럼 먹습니다."
+      ],
+      "en": [
+        "Ripe hips are halved, seeds and hairs removed, and dried. They need a long steep to give up their flavour.",
+        "In wartime Britain rosehip syrup was made and rationed as a vitamin C source, and in Sweden rosehip soup (nyponsoppa) is a national staple."
+      ],
+      "zh-CN": [
+        "成熟果实对半切开，去籽去毛后晒干。冲泡时需久浸才出味。",
+        "二战时英国把玫瑰果糖浆作为维生素C来源配给，瑞典则把玫瑰果汤（nyponsoppa）当作国民食物。"
+      ],
+      "zh-TW": [
+        "成熟果實對半切開，去籽去毛後曬乾。沖泡時需久浸才出味。",
+        "二戰時英國把玫瑰果糖漿作為維生素C來源配給，瑞典則把玫瑰果湯（nyponsoppa）當作國民食物。"
+      ]
+    },
+    "ko": {
+      "name": "로즈힙",
+      "oneLine": "장미가 지고 맺힌 열매를 말린 차 — 새콤한 맛과 붉은 수색, 비타민 C가 풍부한 것으로 알려진 열매차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 8분.",
+      "origin": "유럽 원산의 들장미 열매로, 지금은 칠레가 말린 로즈힙의 큰 산지입니다.",
+      "process": "익은 열매를 반으로 갈라 씨와 털을 덜어 내고 말립니다. 우릴 때는 길게 두어야 맛이 우러납니다.",
+      "story": "제2차 세계대전 당시 영국에서는 비타민 C 공급원으로 로즈힙 시럽을 만들어 배급했고, 스웨덴에서는 로즈힙 수프(뉘폰소파)를 국민 음식처럼 먹습니다.",
+      "flavor": "새콤달콤한 열매 맛과 옅은 꽃향, 붉은빛 수색.",
+      "pairing": "치즈케이크나 베리 디저트와 잘 어울립니다. 새콤함이 달콤한 음식의 느끼함을 정리하고, 꿀을 살짝 넣으면 맛이 둥글어집니다. 진한 초콜릿과는 산미가 부딪히니 피하세요.",
+      "brewTip": "열매를 살짝 으깨거나 잘게 부숴 우리면 맛이 진하게 우러납니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "로즈힙 장미열매 비타민C rosehip 뉘폰소파"
+    },
+    "en": {
+      "name": "Rosehip",
+      "oneLine": "The fruit left after the rose fades, dried for tea — tart, ruby-red and long prized as a source of vitamin C.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 8 minutes.",
+      "origin": "Fruit of European wild roses; Chile is now a major source of dried rosehips.",
+      "process": "Ripe hips are halved, seeds and hairs removed, and dried. They need a long steep to give up their flavour.",
+      "story": "In wartime Britain rosehip syrup was made and rationed as a vitamin C source, and in Sweden rosehip soup (nyponsoppa) is a national staple.",
+      "flavor": "Tart-sweet berry fruit with a faint floral note and a ruby liquor.",
+      "pairing": "Lovely with cheesecake and berry desserts. Its acidity tidies up sweetness, and a little honey rounds it out. Avoid dark chocolate, whose richness fights the tartness.",
+      "brewTip": "Crush or chop the hips before steeping for a fuller flavour.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "rosehip vitamin c nyponsoppa fruit tea caffeine free"
+    },
+    "zh-CN": {
+      "name": "玫瑰果茶",
+      "oneLine": "玫瑰凋谢后结的果实晒干成茶——酸甜、汤色红润，以富含维生素C而闻名。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡8分钟。",
+      "origin": "欧洲野玫瑰的果实，如今智利是干玫瑰果的大产地。",
+      "process": "成熟果实对半切开，去籽去毛后晒干。冲泡时需久浸才出味。",
+      "story": "二战时英国把玫瑰果糖浆作为维生素C来源配给，瑞典则把玫瑰果汤（nyponsoppa）当作国民食物。",
+      "flavor": "酸甜的果味与淡淡花香，汤色红润。",
+      "pairing": "与芝士蛋糕和莓果甜点很搭。酸味能化解甜腻，加少许蜂蜜更圆润。避免与浓黑巧克力同食，酸味会冲突。",
+      "brewTip": "冲泡前把果实轻轻压碎或切碎，味道更浓。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "玫瑰果 维生素C rosehip 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "玫瑰果茶",
+      "oneLine": "玫瑰凋謝後結的果實曬乾成茶——酸甜、湯色紅潤，以富含維生素C而聞名。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡8分鐘。",
+      "origin": "歐洲野玫瑰的果實，如今智利是乾玫瑰果的大產地。",
+      "process": "成熟果實對半切開，去籽去毛後曬乾。沖泡時需久浸才出味。",
+      "story": "二戰時英國把玫瑰果糖漿作為維生素C來源配給，瑞典則把玫瑰果湯（nyponsoppa）當作國民食物。",
+      "flavor": "酸甜的果味與淡淡花香，湯色紅潤。",
+      "pairing": "與起司蛋糕和莓果甜點很搭。酸味能化解甜膩，加少許蜂蜜更圓潤。避免與濃黑巧克力同食，酸味會衝突。",
+      "brewTip": "沖泡前把果實輕輕壓碎或切碎，味道更濃。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "玫瑰果 維生素C rosehip 無咖啡因"
+    },
+    "originCountryCode": "cl"
+  },
+  {
+    "id": "herb-spearmint",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "薄",
+    "sub": "Spearmint",
+    "alias": [
+      "그린민트",
+      "Spearmint",
+      "綠薄荷",
+      "绿薄荷"
+    ],
+    "hz": "綠薄荷",
+    "hs": "绿薄荷",
+    "rom": "Spearmint",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "2g",
+    "water": "200ml",
+    "steeps": [
+      240,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-herb b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
+    "originCountry": {
+      "ko": "유럽",
+      "en": "Europe",
+      "zh-CN": "欧洲",
+      "zh-TW": "歐洲"
+    },
+    "x": {
+      "ko": [
+        "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+        "껌과 치약의 향으로 익숙한 바로 그 민트입니다. 모로코에서는 녹차에 생 스피아민트를 듬뿍 넣어 민트티로 마시고, 페퍼민트보다 멘톨이 적어 맛이 부드럽고 달콤합니다."
+      ],
+      "en": [
+        "Leaves are picked, shade-dried and steeped in hot water.",
+        "The mint of chewing gum and toothpaste. In Morocco it is stuffed fresh into green tea for mint tea, and with less menthol than peppermint it tastes rounder and sweeter."
+      ],
+      "zh-CN": [
+        "摘叶阴干后用热水冲泡。",
+        "正是口香糖和牙膏里熟悉的薄荷香。摩洛哥人把新鲜绿薄荷塞进绿茶里做薄荷茶；它的薄荷醇比胡椒薄荷少，味道更柔和甘甜。"
+      ],
+      "zh-TW": [
+        "摘葉陰乾後用熱水沖泡。",
+        "正是口香糖和牙膏裡熟悉的薄荷香。摩洛哥人把新鮮綠薄荷塞進綠茶裡做薄荷茶；它的薄荷醇比胡椒薄荷少，味道更柔和甘甜。"
+      ]
+    },
+    "ko": {
+      "name": "스피아민트",
+      "oneLine": "페퍼민트보다 부드럽고 달콤한 민트 — 카르본 향이 은은하게 퍼지는, 자극 없이 청량한 잎차입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 2g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 4분.",
+      "origin": "유럽 지중해 연안이 원산으로, 지금은 전 세계에서 재배합니다. 잎을 말려 씁니다.",
+      "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
+      "story": "껌과 치약의 향으로 익숙한 바로 그 민트입니다. 모로코에서는 녹차에 생 스피아민트를 듬뿍 넣어 민트티로 마시고, 페퍼민트보다 멘톨이 적어 맛이 부드럽고 달콤합니다.",
+      "flavor": "부드럽고 달콤한 민트 향, 페퍼민트보다 순한 청량감.",
+      "pairing": "초콜릿 디저트나 양고기 요리처럼 향이 있는 음식과 잘 어울립니다. 달콤한 민트 향이 진한 맛을 받쳐 주고 입안을 개운하게 합니다. 섬세한 생선 요리와는 향이 앞서니 피하세요.",
+      "brewTip": "뚜껑을 덮어 우리면 향이 덜 날아갑니다. 차갑게 식혀 얼음을 넣어도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "스피아민트 그린민트 민트차 spearmint 모로코 민트티"
+    },
+    "en": {
+      "name": "Spearmint",
+      "oneLine": "A softer, sweeter mint than peppermint — dried spearmint leaves steep into a gently cooling cup scented with carvone.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "2 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 4 minutes.",
+      "origin": "Native to Mediterranean Europe, now grown worldwide. The leaves are dried for tea.",
+      "process": "Leaves are picked, shade-dried and steeped in hot water.",
+      "story": "The mint of chewing gum and toothpaste. In Morocco it is stuffed fresh into green tea for mint tea, and with less menthol than peppermint it tastes rounder and sweeter.",
+      "flavor": "Soft, sweet mint with a gentler coolness than peppermint.",
+      "pairing": "Good with chocolate desserts and lamb dishes. The sweet mint lifts rich flavours and leaves the palate clean. Avoid it with delicate fish, which its aroma overruns.",
+      "brewTip": "Steep with a lid on to hold the aroma. Also lovely iced.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "spearmint green mint moroccan mint tea caffeine free"
+    },
+    "zh-CN": {
+      "name": "绿薄荷茶",
+      "oneLine": "比胡椒薄荷更柔和甘甜的薄荷——香芹酮香气淡淡散开，清凉而不刺激的叶茶。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "200毫升配2克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡4分钟。",
+      "origin": "原产欧洲地中海沿岸，现世界各地均有栽培。叶子晒干使用。",
+      "process": "摘叶阴干后用热水冲泡。",
+      "story": "正是口香糖和牙膏里熟悉的薄荷香。摩洛哥人把新鲜绿薄荷塞进绿茶里做薄荷茶；它的薄荷醇比胡椒薄荷少，味道更柔和甘甜。",
+      "flavor": "柔和甘甜的薄荷香，清凉感比胡椒薄荷温和。",
+      "pairing": "与巧克力甜点和羊肉等有香气的食物很搭。甘甜的薄荷香托住浓味并清新口腔。避免与清淡的鱼类同食，香气会喧宾夺主。",
+      "brewTip": "加盖冲泡香气不易散。也适合加冰冷饮。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "绿薄荷 spearmint 摩洛哥薄荷茶 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "綠薄荷茶",
+      "oneLine": "比胡椒薄荷更柔和甘甜的薄荷——香芹酮香氣淡淡散開，清涼而不刺激的葉茶。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "200毫升配2公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡4分鐘。",
+      "origin": "原產歐洲地中海沿岸，現世界各地均有栽培。葉子曬乾使用。",
+      "process": "摘葉陰乾後用熱水沖泡。",
+      "story": "正是口香糖和牙膏裡熟悉的薄荷香。摩洛哥人把新鮮綠薄荷塞進綠茶裡做薄荷茶；它的薄荷醇比胡椒薄荷少，味道更柔和甘甜。",
+      "flavor": "柔和甘甜的薄荷香，清涼感比胡椒薄荷溫和。",
+      "pairing": "與巧克力甜點和羊肉等有香氣的食物很搭。甘甜的薄荷香托住濃味並清新口腔。避免與清淡的魚類同食，香氣會喧賓奪主。",
+      "brewTip": "加蓋沖泡香氣不易散。也適合加冰冷飲。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "綠薄荷 spearmint 摩洛哥薄荷茶 無咖啡因"
+    },
+    "originCountryCode": "fr"
+  },
+  {
+    "id": "herb-wintermelon",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "瓜",
+    "sub": "Winter Melon Tea",
+    "alias": [
+      "겨울멜론차",
+      "冬瓜茶",
+      "Winter Melon Tea",
+      "동아당전"
+    ],
+    "hz": "冬瓜茶",
+    "hs": "冬瓜茶",
+    "rom": "Donggua Cha",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "동아당전 60g",
+    "water": "500ml",
+    "steeps": [
+      1500
+    ],
+    "maxSteep": 1,
+    "oxidationValue": 0,
+    "traits": "t-afternoon a-fruit b-full k-sweet s-iced w-slow p-dessert c-none m-refresh",
+    "originCountry": {
+      "ko": "대만",
+      "en": "Taiwan",
+      "zh-CN": "台湾",
+      "zh-TW": "臺灣"
+    },
+    "x": {
+      "ko": [
+        "동아즙과 설탕을 솥에서 약한 불로 2시간가량 저으며 졸여 시럽으로 만들고, 틀에 부어 굳혀 동아당전(冬瓜糖磚)으로 만듭니다. 마실 때는 당전을 물에 넣고 끓여 녹입니다.",
+        "사탕수수즙·청초차와 함께 대만의 3대 '구자오웨이(古早味, 옛날 맛)' 음료로 꼽힙니다. 타이난의 의풍(義豐) 동아공장은 1912년부터 4대째 전통 방식을 이어 오고, 대만 교육부 사전은 동아차를 '동아와 빙당을 달여 만든 여름 음료'로 정의합니다."
+      ],
+      "en": [
+        "Winter melon juice and sugar are stirred over low heat for about two hours into a syrup, then set in moulds as a sugar brick (冬瓜糖磚). To serve, the brick is boiled in water until dissolved.",
+        "One of Taiwan's three classic 'old-time flavour' (古早味) drinks, alongside sugarcane juice and herbal grass tea. Tainan's Yi Feng winter melon works has kept the traditional method since 1912, and Taiwan's Ministry of Education dictionary defines it as a summer drink of winter melon simmered with rock sugar."
+      ],
+      "zh-CN": [
+        "冬瓜汁与糖在锅中以小火边搅边熬约两小时成糖浆，倒入模具凝固成冬瓜糖砖。饮用时将糖砖入水煮至溶化。",
+        "与甘蔗汁、青草茶并称台湾三大古早味饮品。台南义丰冬瓜工厂自1912年起四代传承传统做法，台湾教育部门辞典将冬瓜茶定义为冬瓜与冰糖熬制的夏日饮品。"
+      ],
+      "zh-TW": [
+        "冬瓜汁與糖在鍋中以小火邊攪邊熬約兩小時成糖漿，倒入模具凝固成冬瓜糖磚。飲用時將糖磚入水煮至溶化。",
+        "與甘蔗汁、青草茶並稱臺灣三大古早味飲品。臺南義豐冬瓜工廠自1912年起四代傳承傳統做法，臺灣教育部門辭典將冬瓜茶定義為冬瓜與冰糖熬製的夏日飲品。"
+      ]
+    },
+    "ko": {
+      "name": "동아차",
+      "oneLine": "대만의 여름을 대표하는 옛날 맛 — 동아를 설탕에 오래 졸여 만든 당전을 물에 풀어 차갑게 마시는, 카라멜 향이 도는 달콤한 음료입니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "물 500ml에 동아당전 60g",
+      "rounds": "1회",
+      "steepBasis": "끓는 물에서 25분 달이기.",
+      "origin": "대만. 동아(겨울멜론)와 설탕, 물만으로 만듭니다.",
+      "process": "동아즙과 설탕을 솥에서 약한 불로 2시간가량 저으며 졸여 시럽으로 만들고, 틀에 부어 굳혀 동아당전(冬瓜糖磚)으로 만듭니다. 마실 때는 당전을 물에 넣고 끓여 녹입니다.",
+      "story": "사탕수수즙·청초차와 함께 대만의 3대 '구자오웨이(古早味, 옛날 맛)' 음료로 꼽힙니다. 타이난의 의풍(義豐) 동아공장은 1912년부터 4대째 전통 방식을 이어 오고, 대만 교육부 사전은 동아차를 '동아와 빙당을 달여 만든 여름 음료'로 정의합니다.",
+      "flavor": "진한 단맛과 오래 졸인 설탕의 카라멜 향, 뒤에 남는 동아의 은은한 풋내음.",
+      "pairing": "대만 야시장의 튀김·꼬치·지파이 같은 간식과 잘 어울립니다. 진한 단맛이 기름진 음식의 느끼함을 눌러 주고, 차갑게 마시면 매운 양념과도 균형이 맞습니다. 단맛이 강한 디저트와 겹치면 서로 묻히니 피하세요.",
+      "brewTip": "다 달인 뒤 냉장해 차갑게 마실 때 맛이 가장 좋습니다. 레몬즙을 살짝 넣으면 단맛이 한결 가벼워집니다.",
+      "keep": "당전은 밀봉해 서늘하고 건조한 곳에. 달인 음료는 냉장 보관하고 2~3일 안에 마십니다.",
+      "keywords": "동아차 겨울멜론 대만 야시장 동아당전 冬瓜茶 donggua winter melon"
+    },
+    "en": {
+      "name": "Winter Melon Tea",
+      "oneLine": "Taiwan's old-fashioned summer drink — winter melon simmered down with sugar into a brick, dissolved in water and served cold, sweet with a caramel aroma.",
+      "oxidation": "None · caffeine-free",
+      "ratioNote": "60 g winter melon brick to 500 ml water",
+      "rounds": "1 infusion",
+      "steepBasis": "Simmer 25 minutes in boiling water.",
+      "origin": "Taiwan. Made only from winter melon, sugar and water.",
+      "process": "Winter melon juice and sugar are stirred over low heat for about two hours into a syrup, then set in moulds as a sugar brick (冬瓜糖磚). To serve, the brick is boiled in water until dissolved.",
+      "story": "One of Taiwan's three classic 'old-time flavour' (古早味) drinks, alongside sugarcane juice and herbal grass tea. Tainan's Yi Feng winter melon works has kept the traditional method since 1912, and Taiwan's Ministry of Education dictionary defines it as a summer drink of winter melon simmered with rock sugar.",
+      "flavor": "Deep sweetness with the caramel note of long-simmered sugar and a faint green hint of melon.",
+      "pairing": "Made for Taiwan night-market snacks — fried chicken cutlets, skewers and fritters. Its strong sweetness cuts through oil, and served cold it balances spicy seasoning. Avoid pairing with very sweet desserts, where the flavours blur.",
+      "brewTip": "It tastes best well chilled from the fridge. A squeeze of lemon lightens the sweetness.",
+      "keep": "Keep the brick sealed in a cool, dry place. Refrigerate the brewed drink and finish within 2–3 days.",
+      "keywords": "winter melon tea donggua taiwan night market sugar brick caffeine free"
+    },
+    "zh-CN": {
+      "name": "冬瓜茶",
+      "oneLine": "台湾夏日的古早味代表——冬瓜与糖久熬成糖砖，冲水溶解后冰凉饮用，甜香中带着焦糖气息。",
+      "oxidation": "不发酵 · 无咖啡因",
+      "ratioNote": "500毫升水配60克冬瓜糖砖",
+      "rounds": "1次",
+      "steepBasis": "沸水中熬煮25分钟。",
+      "origin": "台湾。仅以冬瓜、糖和水制成。",
+      "process": "冬瓜汁与糖在锅中以小火边搅边熬约两小时成糖浆，倒入模具凝固成冬瓜糖砖。饮用时将糖砖入水煮至溶化。",
+      "story": "与甘蔗汁、青草茶并称台湾三大古早味饮品。台南义丰冬瓜工厂自1912年起四代传承传统做法，台湾教育部门辞典将冬瓜茶定义为冬瓜与冰糖熬制的夏日饮品。",
+      "flavor": "浓郁的甜味与久熬糖分的焦糖香，尾韵带一丝冬瓜的清香。",
+      "pairing": "与台湾夜市的炸物、串烧、鸡排等小吃很搭。浓甜能压住油腻，冰饮时与辛辣调味也平衡。避免与过甜的甜点同食，味道会互相掩盖。",
+      "brewTip": "熬好后冷藏冰饮风味最佳。加少许柠檬汁可让甜味更清爽。",
+      "keep": "糖砖密封置于阴凉干燥处。熬好的茶饮冷藏保存，2~3天内饮完。",
+      "keywords": "冬瓜茶 台湾 夜市 糖砖 古早味 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "冬瓜茶",
+      "oneLine": "臺灣夏日的古早味代表——冬瓜與糖久熬成糖磚，沖水溶解後冰涼飲用，甜香中帶著焦糖氣息。",
+      "oxidation": "不發酵 · 無咖啡因",
+      "ratioNote": "500毫升水配60公克冬瓜糖磚",
+      "rounds": "1次",
+      "steepBasis": "沸水中熬煮25分鐘。",
+      "origin": "臺灣。僅以冬瓜、糖和水製成。",
+      "process": "冬瓜汁與糖在鍋中以小火邊攪邊熬約兩小時成糖漿，倒入模具凝固成冬瓜糖磚。飲用時將糖磚入水煮至溶化。",
+      "story": "與甘蔗汁、青草茶並稱臺灣三大古早味飲品。臺南義豐冬瓜工廠自1912年起四代傳承傳統做法，臺灣教育部門辭典將冬瓜茶定義為冬瓜與冰糖熬製的夏日飲品。",
+      "flavor": "濃郁的甜味與久熬糖分的焦糖香，尾韻帶一絲冬瓜的清香。",
+      "pairing": "與臺灣夜市的炸物、串燒、雞排等小吃很搭。濃甜能壓住油膩，冰飲時與辛辣調味也平衡。避免與過甜的甜點同食，味道會互相掩蓋。",
+      "brewTip": "熬好後冷藏冰飲風味最佳。加少許檸檬汁可讓甜味更清爽。",
+      "keep": "糖磚密封置於陰涼乾燥處。熬好的茶飲冷藏保存，2~3天內飲完。",
+      "keywords": "冬瓜茶 臺灣 夜市 糖磚 古早味 無咖啡因"
+    },
+    "originCountryCode": "tw"
   },
   {
     "id": "herb-thyme",
@@ -24810,349 +25476,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "ar"
   },
   {
-    "id": "herb-cardamom",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "豆",
-    "sub": "Green Cardamom",
-    "alias": [
-      "카다몬",
-      "小豆蔻"
-    ],
-    "hz": "小豆蔻",
-    "hs": "小豆蔻",
-    "rom": "Cardamom",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "3g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-morning t-afternoon a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-refresh",
-    "originCountry": {
-      "ko": "인도",
-      "en": "India",
-      "zh-CN": "印度",
-      "zh-TW": "印度"
-    },
-    "x": {
-      "ko": [
-        "그린카다멈 꼬투리를 으깨 우린 차입니다.",
-        "아랍 커피와 인도 짜이에도 같은 꼬투리가 들어갑니다."
-      ],
-      "en": [
-        "Green cardamom pods, crushed and steeped.",
-        "The same pods go into Arabic coffee and Indian chai."
-      ],
-      "zh-CN": [
-        "绿豆蔻荚碾碎后冲泡。",
-        "阿拉伯咖啡与印度奶茶里也放同样的荚。"
-      ],
-      "zh-TW": [
-        "綠豆蔻莢碾碎後沖泡。",
-        "阿拉伯咖啡與印度奶茶裡也放同樣的莢。"
-      ]
-    },
-    "ko": {
-      "name": "카다멈",
-      "oneLine": "인도와 과테말라의 그린카다멈 — '향신료의 여왕'이라 불리는 꼬투리를 깨면 화사하고 시원한 향이 단번에 피어납니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 3g(꼬투리 4~5개)",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분.",
-      "origin": "인도 말라바르 해안 원산, 과테말라도 큰 산지입니다. 꼬투리를 말려 씁니다.",
-      "process": "꼬투리를 말린 뒤 살짝 으깨 뜨거운 물에 우립니다.",
-      "story": "사프란·바닐라와 함께 값비싼 향신료로 꼽힙니다. 아랍 커피와 북유럽 빵, 인도 짜이에 두루 들어갑니다.",
-      "flavor": "유칼립투스처럼 시원하고 화사한 향, 옅은 단맛.",
-      "pairing": "짜이·아랍 커피처럼 향신료 음료와 같은 결로 어울리고, 시나몬 롤·버터 쿠키와도 잘 맞습니다. 화사한 향이 달콤한 빵의 버터 향을 밝게 띄워 줍니다. 섬세한 녹차와는 향이 겹쳐 따로 즐기세요.",
-      "brewTip": "꼬투리를 으깨야 속 씨앗의 향이 나옵니다.",
-      "keep": "꼬투리째 밀봉해 건조하게.",
-      "keywords": "카다멈 카다몬 향신료 여왕 짜이"
-    },
-    "en": {
-      "name": "Green Cardamom",
-      "oneLine": "Green cardamom from India and Guatemala — crack the pod of the 'queen of spices' and a bright, cool aroma blooms at once.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "3 g (4–5 pods) to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes.",
-      "origin": "Native to India's Malabar Coast, with Guatemala a major grower; the pods are dried.",
-      "process": "Pods dried, lightly crushed, then steeped in hot water.",
-      "story": "Counted among the priciest spices with saffron and vanilla. It seasons Arabic coffee, Nordic buns and Indian chai.",
-      "flavor": "A cool, bright eucalyptus-like aroma with light sweetness.",
-      "pairing": "It runs in the same direction as spiced drinks like chai and Arabic coffee, and suits cinnamon rolls and butter cookies. Its bright aroma lifts the butter note of sweet bakes. Delicate green teas clash with its scent, so enjoy them apart.",
-      "brewTip": "Crush the pods — the aroma lives in the seeds inside.",
-      "keep": "Sealed whole pods, dry.",
-      "keywords": "cardamom queen of spices chai pod tea"
-    },
-    "zh-CN": {
-      "name": "小豆蔻",
-      "oneLine": "来自印度与危地马拉的绿豆蔻——敲开有香料女王之称的豆荚，华丽清凉的香气瞬间绽放。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配3克(4~5个荚)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟。",
-      "origin": "原产印度马拉巴尔海岸，危地马拉也是大产地，豆荚晒干使用。",
-      "process": "豆荚晒干后轻轻碾碎，用热水冲泡。",
-      "story": "与藏红花、香草并列的高价香料，用于阿拉伯咖啡、北欧面包和印度奶茶。",
-      "flavor": "桉叶般清凉华丽的香气，带淡淡甘甜。",
-      "pairing": "与奶茶、阿拉伯咖啡等香料饮品同调，也适合肉桂卷和黄油饼干。华丽的香气把甜面包的黄油香衬得明亮。精致的绿茶会与它的香气重叠，请分开享用。",
-      "brewTip": "要碾碎豆荚，里面籽的香气才会出来。",
-      "keep": "整荚密封干燥。",
-      "keywords": "小豆蔻 豆蔻 香料女王"
-    },
-    "zh-TW": {
-      "name": "小豆蔻",
-      "oneLine": "來自印度與瓜地馬拉的綠豆蔻——敲開有香料女王之稱的豆莢，華麗清涼的香氣瞬間綻放。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配3公克(4~5個莢)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘。",
-      "origin": "原產印度馬拉巴爾海岸，瓜地馬拉也是大產地，豆莢曬乾使用。",
-      "process": "豆莢曬乾後輕輕碾碎，用熱水沖泡。",
-      "story": "與藏紅花、香草並列的高價香料，用於阿拉伯咖啡、北歐麵包和印度奶茶。",
-      "flavor": "桉葉般清涼華麗的香氣，帶淡淡甘甜。",
-      "pairing": "與奶茶、阿拉伯咖啡等香料飲品同調，也適合肉桂捲和黃油餅乾。華麗的香氣把甜麵包的黃油香襯得明亮。精緻的綠茶會與它的香氣重疊，請分開享用。",
-      "brewTip": "要碾碎豆莢，裡面籽的香氣才會出來。",
-      "keep": "整莢密封乾燥。",
-      "keywords": "小豆蔻 豆蔻 香料女王"
-    },
-    "originCountryCode": "in"
-  },
-  {
-    "id": "herb-clove",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "丁",
-    "sub": "Clove",
-    "alias": [
-      "클로브",
-      "丁香"
-    ],
-    "hz": "丁香",
-    "hs": "丁香",
-    "rom": "Clove",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "1g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "인도네시아",
-      "en": "Indonesia",
-      "zh-CN": "印度尼西亚",
-      "zh-TW": "印度尼西亞"
-    },
-    "x": {
-      "ko": [
-        "정향 꽃봉오리를 말려 우린 차입니다.",
-        "향 하나가 강해 다른 허브와 섞어 쓰는 일도 많습니다."
-      ],
-      "en": [
-        "Dried clove flower buds, steeped.",
-        "Its scent is so strong that it is often blended with other herbs."
-      ],
-      "zh-CN": [
-        "丁香花蕾晒干冲泡。",
-        "香气极强，常与其他香草混合使用。"
-      ],
-      "zh-TW": [
-        "丁香花蕾曬乾沖泡。",
-        "香氣極強，常與其他香草混合使用。"
-      ]
-    },
-    "ko": {
-      "name": "정향",
-      "oneLine": "인도네시아 향신료 제도의 꽃봉오리 정향 — 작게 말린 봉오리 몇 알이 알싸하고 따뜻한 향으로 잔 전체를 가득 채웁니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 1g(봉오리 3~4알)",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분.",
-      "origin": "인도네시아 말루쿠 제도 원산입니다. 피지 않은 꽃봉오리를 말려 씁니다.",
-      "process": "꽃봉오리를 따 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "말루쿠 제도는 한때 '향신료 제도'라 불리며 정향과 육두구의 고향으로 유럽 상인들을 끌어들였습니다.",
-      "flavor": "알싸하고 따뜻한 향, 끝에 남는 옅은 단맛과 얼얼함.",
-      "pairing": "뱅쇼·글뤼바인 같은 겨울 향신료 음료와 잘 어울리고, 사과 파이·햄 요리와도 결이 맞습니다. 따뜻한 향이 과일의 단맛을 깊게 받쳐 줍니다. 섬세한 허브차와는 향이 앞서니 단독으로 즐기세요.",
-      "brewTip": "향이 강하니 3~4알이면 충분합니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "정향 클로브 향신료제도 말루쿠"
-    },
-    "en": {
-      "name": "Clove",
-      "oneLine": "Clove, the flower bud of Indonesia's Spice Islands — a few small dried buds fill the whole cup with warm, penetrating aroma.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "1 g (3–4 buds) to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes.",
-      "origin": "Native to Indonesia's Maluku Islands; unopened flower buds are dried.",
-      "process": "Buds picked, dried, then steeped in hot water.",
-      "story": "The Maluku Islands were once called the Spice Islands, drawing European traders as the home of cloves and nutmeg.",
-      "flavor": "A warm, penetrating aroma with light sweetness and a tingling finish.",
-      "pairing": "Winter spiced drinks like mulled wine suit it, as do apple pie and ham. Its warm aroma deepens the sweetness of fruit. Delicate herbal teas are outrun by its scent, so enjoy it on its own.",
-      "brewTip": "It is strong — three or four buds are plenty.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "clove spice islands maluku bud tea"
-    },
-    "zh-CN": {
-      "name": "丁香",
-      "oneLine": "印度尼西亚香料群岛的花蕾丁香——几粒小小的干蕾，就以辛香温暖的气息盈满整杯。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配1克(3~4粒蕾)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟。",
-      "origin": "原产印度尼西亚马鲁古群岛，未开的花蕾晒干使用。",
-      "process": "采下花蕾晒干后用热水冲泡。",
-      "story": "马鲁古群岛曾被称为香料群岛，是丁香与肉豆蔻的故乡，引来欧洲商人。",
-      "flavor": "辛香温暖，收尾带淡淡甘甜与微微的麻。",
-      "pairing": "适合热红酒等冬季香料饮品，也与苹果派、火腿料理同调。温暖的香气把水果的甜味托得更深。精致的花草茶会被它的香气抢先，请单独享用。",
-      "brewTip": "香气强，3~4粒就够。",
-      "keep": "密封、阴凉干燥。",
-      "keywords": "丁香 香料群岛 马鲁古"
-    },
-    "zh-TW": {
-      "name": "丁香",
-      "oneLine": "印度尼西亞香料群島的花蕾丁香——幾粒小小的乾蕾，就以辛香溫暖的氣息盈滿整杯。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配1公克(3~4粒蕾)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘。",
-      "origin": "原產印度尼西亞馬魯古群島，未開的花蕾曬乾使用。",
-      "process": "採下花蕾曬乾後用熱水沖泡。",
-      "story": "馬魯古群島曾被稱為香料群島，是丁香與肉豆蔻的故鄉，引來歐洲商人。",
-      "flavor": "辛香溫暖，收尾帶淡淡甘甜與微微的麻。",
-      "pairing": "適合熱紅酒等冬季香料飲品，也與蘋果派、火腿料理同調。溫暖的香氣把水果的甜味托得更深。精緻的花草茶會被它的香氣搶先，請單獨享用。",
-      "brewTip": "香氣強，3~4粒就夠。",
-      "keep": "密封、陰涼乾燥。",
-      "keywords": "丁香 香料群島 馬魯古"
-    },
-    "originCountryCode": "idn"
-  },
-  {
-    "id": "herb-staranise",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "八",
-    "sub": "Star Anise",
-    "alias": [
-      "스타아니스",
-      "팔각회향",
-      "八角"
-    ],
-    "hz": "八角",
-    "hs": "八角",
-    "rom": "Star Anise",
-    "temp": 95,
-    "tempRange": "90~100℃",
-    "leaf": "2g",
-    "water": "200ml",
-    "steeps": [
-      300,
-      300
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
-    "originCountry": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國"
-    },
-    "x": {
-      "ko": [
-        "팔각 열매를 말려 우린 차입니다.",
-        "베트남 쌀국수와 중국 오향분의 핵심 향신료이기도 합니다."
-      ],
-      "en": [
-        "Dried star anise fruit, steeped.",
-        "Also the key spice of Vietnamese pho and Chinese five-spice."
-      ],
-      "zh-CN": [
-        "八角果实晒干冲泡。",
-        "也是越南河粉与五香粉的核心香料。"
-      ],
-      "zh-TW": [
-        "八角果實曬乾沖泡。",
-        "也是越南河粉與五香粉的核心香料。"
-      ]
-    },
-    "ko": {
-      "name": "팔각",
-      "oneLine": "중국 남부의 별 모양 열매 팔각 — 여덟 갈래 껍질 속에 감초처럼 달콤한 향을 품어, 아시아 요리와 차에 두루 씁니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 2g(별 1~2개)",
-      "rounds": "2회",
-      "steepBasis": "95도에서 5분.",
-      "origin": "중국 남부 광시·윈난 일대 원산입니다. 별 모양 열매를 말려 씁니다.",
-      "process": "열매를 따 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "오향분의 한 축이자 베트남 쌀국수 국물의 향을 내는 재료입니다. 아니스와는 다른 식물이지만 달콤한 향 성분을 나눕니다.",
-      "flavor": "감초·아니스를 닮은 달콤한 향과 따뜻한 여운.",
-      "pairing": "족발·동파육 같은 진한 고기 요리와 잘 어울립니다. 달콤한 향이 기름진 고기의 무게를 부드럽게 감싸고, 따뜻한 여운이 입안을 정리합니다. 가벼운 샐러드와는 향이 앞서니 따로 즐기세요.",
-      "brewTip": "별 하나를 반으로 깨 넣으면 향이 빨리 우러납니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "팔각 스타아니스 오향분 향신료"
-    },
-    "en": {
-      "name": "Star Anise",
-      "oneLine": "Star anise from southern China — eight pointed pods holding a liquorice-sweet aroma, used across Asian kitchens and the teapot.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "2 g (1–2 stars) to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "95 °C for 5 minutes.",
-      "origin": "Native to Guangxi and Yunnan in southern China; the star-shaped fruit is dried.",
-      "process": "Fruit picked, dried, then steeped in hot water.",
-      "story": "A pillar of five-spice powder and the scent behind Vietnamese pho broth. A different plant from anise, sharing the same sweet scent compound.",
-      "flavor": "Liquorice and anise sweetness with a warm finish.",
-      "pairing": "Rich meat dishes like braised pork suit it. Its sweet aroma wraps the weight of fatty meat softly, and the warm finish tidies the palate. Light salads are outrun by its scent, so enjoy them apart.",
-      "brewTip": "Break a star in half so the aroma comes out faster.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "star anise five spice pho spice tea"
-    },
-    "zh-CN": {
-      "name": "八角",
-      "oneLine": "中国南部的星形果实八角——八瓣果壳里藏着甘草般的甜香，遍布亚洲料理与茶席。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配2克(1~2颗星)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分钟。",
-      "origin": "原产中国南部广西、云南一带，星形果实晒干使用。",
-      "process": "采果晒干后用热水冲泡。",
-      "story": "是五香粉的一柱，也是越南河粉汤香的来源。与茴芹是不同的植物，却共享同一种甜香成分。",
-      "flavor": "甘草与茴香般的甜香，收尾温暖。",
-      "pairing": "适合猪脚、东坡肉等浓味肉菜。甜香柔和地包裹油腻肉类的厚重，温暖的余韵收拾口腔。清淡的沙拉会被它的香气抢先，请分开享用。",
-      "brewTip": "把一颗星掰开，香气出得更快。",
-      "keep": "密封、阴凉干燥。",
-      "keywords": "八角 大料 五香粉 香料"
-    },
-    "zh-TW": {
-      "name": "八角",
-      "oneLine": "中國南部的星形果實八角——八瓣果殼裡藏著甘草般的甜香，遍布亞洲料理與茶席。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配2公克(1~2顆星)",
-      "rounds": "2泡",
-      "steepBasis": "95度泡5分鐘。",
-      "origin": "原產中國南部廣西、雲南一帶，星形果實曬乾使用。",
-      "process": "採果曬乾後用熱水沖泡。",
-      "story": "是五香粉的一柱，也是越南河粉湯香的來源。與茴芹是不同的植物，卻共享同一種甜香成分。",
-      "flavor": "甘草與茴香般的甜香，收尾溫暖。",
-      "pairing": "適合豬腳、東坡肉等濃味肉菜。甜香柔和地包裹油膩肉類的厚重，溫暖的餘韻收拾口腔。清淡的沙拉會被它的香氣搶先，請分開享用。",
-      "brewTip": "把一顆星掰開，香氣出得更快。",
-      "keep": "密封、陰涼乾燥。",
-      "keywords": "八角 大料 五香粉 香料"
-    },
-    "originCountryCode": "cn"
-  },
-  {
     "id": "herb-saffron",
     "group": "everyday",
     "kind": "tea",
@@ -25609,121 +25932,6 @@ window.TEAFaiData = (function () {
     },
     "originCountryCode": "th"
   },
-  {
-    "id": "herb-osmanthus",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "桂",
-    "sub": "Osmanthus Tea",
-    "alias": [
-      "금계화",
-      "목서차",
-      "桂花"
-    ],
-    "hz": "桂花茶",
-    "hs": "桂花茶",
-    "rom": "Guihua",
-    "temp": 90,
-    "tempRange": "85~95℃",
-    "leaf": "2g",
-    "water": "200ml",
-    "steeps": [
-      150,
-      150
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-calm",
-    "originCountry": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國"
-    },
-    "x": {
-      "ko": [
-        "금목서 꽃을 말려 우린 순수한 꽃차입니다.",
-        "중국 구이린은 '계화나무 숲'이라는 이름 그대로 계화로 유명한 도시입니다."
-      ],
-      "en": [
-        "Golden osmanthus flowers, dried and steeped on their own.",
-        "Guilin in China takes its name from its osmanthus woods — the city is famed for the flower."
-      ],
-      "zh-CN": [
-        "金桂花晒干后单独冲泡的纯花茶。",
-        "中国桂林正如其名'桂树之林'，以桂花闻名。"
-      ],
-      "zh-TW": [
-        "金桂花曬乾後單獨沖泡的純花茶。",
-        "中國桂林正如其名'桂樹之林'，以桂花聞名。"
-      ]
-    },
-    "ko": {
-      "name": "계화차",
-      "oneLine": "중국 구이린을 유명하게 만든 금목서 꽃 계화 — 작은 꽃에서 살구를 닮은 달콤한 향이 진하게 퍼지는 꽃차입니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 2g",
-      "rounds": "2회",
-      "steepBasis": "90도에서 2~3분.",
-      "origin": "중국 광시 구이린이 계화로 유명합니다. 금목서 꽃을 말려 씁니다.",
-      "process": "꽃을 따서 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "구이린이라는 지명 자체가 '계화나무 숲'에서 왔습니다. 찻잎에 계화 향을 입힌 계화 우롱과는 달리, 이 항목은 꽃만 우린 순수한 꽃차입니다.",
-      "flavor": "살구·복숭아를 닮은 달콤한 꽃향과 꿀 같은 단맛.",
-      "pairing": "찹쌀떡·약과 같은 전통 다과와 잘 어울립니다. 달콤한 꽃향이 떡의 은은한 단맛과 같은 결로 이어지고, 꿀 같은 여운이 입안을 부드럽게 감쌉니다. 짭짤한 음식과는 꽃향이 겹치지 않으니 디저트 자리에 두세요.",
-      "brewTip": "꽃이 작아 차 거름망에 넣고 우리면 깔끔합니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "계화차 금목서 계화 구이린 꽃차"
-    },
-    "en": {
-      "name": "Osmanthus Tea",
-      "oneLine": "Osmanthus, the golden flower that made Guilin famous — tiny blossoms pour out a sweet, apricot-like fragrance.",
-      "oxidation": "none · caffeine-free",
-      "ratioNote": "2 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "90 °C for 2–3 minutes.",
-      "origin": "Guilin in Guangxi, China is famed for osmanthus; the golden flowers are dried.",
-      "process": "Flowers picked, dried, then steeped in hot water.",
-      "story": "Guilin's very name means 'osmanthus forest'. Unlike osmanthus oolong, where leaves are scented with the flower, this entry is the pure flower tea on its own.",
-      "flavor": "A sweet floral scent like apricot and peach, with a honeyed sweetness.",
-      "pairing": "Glutinous rice cakes and traditional sweets like yakgwa suit it. Its sweet floral scent runs alongside the cakes' gentle sweetness, and the honeyed finish wraps the palate softly. Salty food sits on another track, so keep it for dessert.",
-      "brewTip": "The flowers are tiny — steep them in an infuser for a clean cup.",
-      "keep": "Sealed, cool and dry.",
-      "keywords": "osmanthus tea guihua Guilin flower tea"
-    },
-    "zh-CN": {
-      "name": "桂花茶",
-      "oneLine": "让中国桂林闻名的金桂花——小小的花朵散发出杏子般浓郁的甜香。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配2克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡2~3分钟。",
-      "origin": "中国广西桂林以桂花闻名，金桂花晒干使用。",
-      "process": "采花晒干后用热水冲泡。",
-      "story": "桂林这个地名本身就来自'桂树之林'。与给茶叶窨香的桂花乌龙不同，这一条目是只泡花的纯花茶。",
-      "flavor": "杏子与桃子般的甜花香，带蜜一样的甘甜。",
-      "pairing": "适合糯米糕与药果等传统茶点。甜花香与米糕淡淡的甜同向而行，蜜一样的余韵柔和地包裹口腔。咸味食物与花香不在一条线上，请留到甜点时间。",
-      "brewTip": "花朵细小，放进滤茶网冲泡更干净。",
-      "keep": "密封、阴凉干燥。",
-      "keywords": "桂花茶 金桂 桂花 桂林 花茶"
-    },
-    "zh-TW": {
-      "name": "桂花茶",
-      "oneLine": "讓中國桂林聞名的金桂花——小小的花朵散發出杏子般濃郁的甜香。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配2公克",
-      "rounds": "2泡",
-      "steepBasis": "90度泡2~3分鐘。",
-      "origin": "中國廣西桂林以桂花聞名，金桂花曬乾使用。",
-      "process": "採花曬乾後用熱水沖泡。",
-      "story": "桂林這個地名本身就來自'桂樹之林'。與給茶葉窨香的桂花烏龍不同，這一條目是只泡花的純花茶。",
-      "flavor": "杏子與桃子般的甜花香，帶蜜一樣的甘甜。",
-      "pairing": "適合糯米糕與藥果等傳統茶點。甜花香與米糕淡淡的甜同向而行，蜜一樣的餘韻柔和地包裹口腔。鹹味食物與花香不在一條線上，請留到甜點時間。",
-      "brewTip": "花朵細小，放進濾茶網沖泡更乾淨。",
-      "keep": "密封、陰涼乾燥。",
-      "keywords": "桂花茶 金桂 桂花 桂林 花茶"
-    },
-    "originCountryCode": "cn"
-  }
 
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -25737,37 +25945,18 @@ window.TEAFaiData = (function () {
     "herb-chicory": "t-morning a-roast b-medium k-crisp r-clean s-hot s-milk p-meal c-none m-energy",
     "herb-redbean": "t-morning t-afternoon a-roast b-light k-sweet r-clean s-hot p-meal c-none m-calm",
     "herb-raisintree": "t-morning a-herb b-medium k-sweet r-clean s-hot p-meal c-none m-calm",
-    "herb-pumpkin": "t-afternoon a-roast b-medium k-sweet r-clean s-hot p-meal c-none m-cozy",
     "herb-redginseng": "t-morning a-herb b-medium k-sweet r-clean s-hot p-solo c-none m-energy",
     "herb-astragalus": "t-morning a-herb b-light k-sweet r-clean s-hot p-meal c-none m-calm",
     "herb-reishi": "t-night a-herb b-medium r-clean s-hot w-quick p-solo c-none m-calm",
-    "herb-mulberry-fruit": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "herb-corn": "t-morning t-afternoon a-roast b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
-    "herb-turmeric": "t-afternoon a-herb b-medium k-crisp r-clean s-hot s-milk w-quick p-solo c-none m-cozy",
-    "herb-polygala": "t-night a-herb b-medium r-clean s-hot w-quick p-solo c-none m-calm",
     "herb-coix": "t-morning a-roast b-medium k-sweet r-clean s-hot w-quick p-meal p-dessert c-none m-cozy",
-    "herb-ginkgo": "t-afternoon a-herb a-grass b-light r-clean s-hot w-quick p-solo c-none m-calm",
     "herb-ginseng": "t-morning a-herb b-medium k-sweet r-clean s-hot w-quick p-solo c-none m-energy",
     "herb-grapefruit": "t-afternoon a-fruit b-light k-crisp r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "herb-purple-perilla": "t-afternoon a-herb b-light k-crisp r-clean s-hot w-quick p-meal p-solo c-none m-calm",
     "herb-swordbean": "t-morning t-afternoon a-roast b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
-    "herb-beet": "t-morning t-afternoon a-herb b-medium k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-cozy",
-    "herb-apple": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "herb-pomegranate": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-    "herb-pineneedle": "t-morning t-afternoon a-herb b-light k-crisp r-clean s-hot s-iced w-quick p-solo c-none m-refresh",
     "herb-bittermelon": "t-afternoon a-herb b-light k-crisp r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
-    "herb-lotusroot": "t-morning t-afternoon a-roast b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
     "herb-jerusalemartichoke": "t-morning t-afternoon a-roast b-light k-sweet r-clean s-hot s-iced p-meal c-none m-refresh",
     "herb-eucommia": "t-morning t-night a-herb b-medium r-clean s-hot p-solo c-none m-calm",
-    "herb-perilla": "t-morning t-afternoon a-roast b-medium k-sweet r-clean s-hot p-meal c-none m-cozy",
-    "herb-lemon": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-none m-refresh",
     "herb-maesil": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-meal c-none m-refresh",
-    "herb-plumblossom": "t-morning t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
-    "herb-poria": "t-morning t-night a-herb b-light r-clean s-hot p-solo c-none m-calm",
     "herb-licorice": "t-afternoon t-night a-herb b-medium k-sweet r-clean s-hot p-solo c-none m-calm",
-    "herb-cinnamon": "t-afternoon t-night a-herb b-medium k-sweet r-clean s-hot s-iced p-dessert c-none m-cozy",
-    "herb-tangerine-peel": "t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-none m-refresh",
-    "herb-angelica": "t-night a-herb b-medium k-sweet r-clean s-hot c-none m-cozy",
     "herb-deodeok": "t-night a-herb b-medium k-sweet r-clean s-hot c-none m-cozy",
     "oolong-jasmine": "t-afternoon a-floral b-light k-sweet r-clean s-hot w-gongfu p-solo c-mid m-calm",
     "oolong-assam": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-hot s-milk w-gongfu p-meal c-high m-energy",
@@ -25859,12 +26048,38 @@ window.TEAFaiData = (function () {
   "herb-cassia-seed": "t-morning t-afternoon t-night a-roast a-roast b-medium k-grain r-clean s-hot p-meal c-none m-calm",
   "herb-burdock": "t-morning t-afternoon t-night a-roast a-roast b-medium k-sweet r-clean s-hot p-meal c-none m-cozy",
   "herb-gugija": "t-morning t-afternoon t-night a-fruit a-herb b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
-  "herb-cornus": "t-morning t-afternoon a-fruit a-herb b-medium k-crisp r-clean s-hot p-dessert c-none m-cozy",
-  "herb-dandelion": "t-morning t-afternoon a-herb a-roast b-light k-crisp r-clean s-hot p-meal c-none m-refresh",
   "herb-cornsilk": "t-morning t-afternoon a-roast a-roast b-light k-sweet r-clean s-hot s-iced p-meal c-none m-refresh",
   "herb-lemonbalm": "t-afternoon t-night a-herb a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-solo c-none m-calm",
   "herb-rosemary": "t-morning t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-refresh",
   "herb-basil": "t-afternoon a-herb b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
+    "black-purple": "t-morning t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
+    "green-shantuyet": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
+    "dark-awabancha": "t-afternoon a-herb b-light k-sour r-clean s-hot w-quick p-meal c-low m-refresh",
+    "oolong-guifei": "t-afternoon a-floral a-fruit a-malt b-medium k-sweet s-hot w-gongfu p-dessert c-mid m-calm",
+    "black-zhenghe": "t-morning t-afternoon a-malt b-full k-sweet r-clean s-hot w-quick p-meal c-high m-cozy",
+    "black-tanyang": "t-morning t-afternoon a-malt a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-high m-cozy",
+    "green-duyun": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
+    "herb-ashwagandha": "t-night a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-calm",
+    "herb-moringa": "t-morning a-herb b-light k-crisp s-hot w-quick p-meal c-none m-refresh",
+    "herb-honeybush": "t-evening a-herb b-medium k-sweet s-hot s-iced w-quick p-dessert c-none m-calm",
+    "herb-blackberryleaf": "t-evening a-herb b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "herb-lemonmyrtle": "t-morning a-herb b-light k-crisp s-hot s-iced w-quick p-meal c-none m-refresh",
+    "herb-nettle": "t-morning a-herb b-medium k-crisp s-hot w-slow p-solo c-none m-refresh",
+    "herb-echinacea": "t-morning a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-refresh",
+    "herb-passionflower": "t-night a-herb b-light k-bitter s-hot w-slow p-solo c-none m-calm",
+    "herb-valerian": "t-night a-herb b-medium k-bitter s-hot w-slow p-solo c-none m-calm",
+    "herb-sunflower": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-refresh",
+    "herb-safflower": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-refresh",
+    "herb-mallow": "t-evening a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "herb-jasmine": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "herb-orangeblossom": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "herb-linden": "t-night a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
+    "herb-cornflower": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
+    "herb-pandanus": "t-afternoon a-herb b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-refresh",
+    "herb-elderflower": "t-afternoon a-floral b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-calm",
+    "herb-rosehip": "t-afternoon a-fruit b-light k-sour s-hot s-iced w-slow p-dessert c-none m-refresh",
+    "herb-spearmint": "t-afternoon a-herb b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
+    "herb-wintermelon": "t-afternoon a-fruit b-full k-sweet s-iced w-slow p-dessert c-none m-refresh",
   "herb-thyme": "t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-refresh",
   "herb-tulsi": "t-morning t-afternoon a-herb b-medium k-sweet r-clean s-hot w-quick p-solo c-none m-calm",
   "herb-fennel": "t-afternoon a-herb b-light k-sweet r-clean s-hot w-quick p-meal c-none m-calm",
@@ -25872,14 +26087,10 @@ window.TEAFaiData = (function () {
   "herb-marigold": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
   "herb-sage": "t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-calm",
   "herb-lemonverbena": "t-afternoon t-night a-fruit a-herb b-light k-sweet r-clean s-hot s-iced w-quick p-solo c-none m-calm",
-  "herb-cardamom": "t-morning t-afternoon a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-refresh",
-  "herb-clove": "t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-cozy",
-  "herb-staranise": "t-afternoon a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
   "herb-saffron": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot w-quick p-dessert c-none m-calm",
   "herb-fenugreek": "t-morning t-afternoon a-roast a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
   "herb-rose": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-calm",
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
-  "herb-osmanthus": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-calm",
 });
 
   /* ── 162종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
@@ -26557,14 +26768,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": "https://mountainroseherbs.com/solomons-seal-root"
   },
-  "herb-buckwheat": {
-    "f": "herb-buckwheat.jpg",
-    "m": "exact",
-    "cr": "www.veer.com",
-    "lic": "",
-    "lu": "",
-    "pg": "ippr_z2C$qAzdH3FAzdH3Fooo_z&e3Bejj6_z&e3Bv54AzdH3Fri5p5AzdH3F90n8lbcbc_z&e3Bip4s"
-  },
   "herb-barley": {
     "f": "herb-barley.jpg",
     "m": "exact",
@@ -26572,14 +26775,6 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "ippr_z2C$qAzdH3FAzdH3Fooo_z&e3Bejj6_z&e3Bv54AzdH3Fri5p5AzdH3F9ncb0l98c"
-  },
-  "herb-brownrice": {
-    "f": "herb-brownrice.jpg",
-    "m": "exact",
-    "cr": "Dragon Tea House",
-    "lic": "",
-    "lu": "",
-    "pg": "https://dragonteahouse.biz/natural-organic-hyeonmicha-japanese-roasted-popcorn-pure-brown-rice-for-tea/"
   },
   "herb-persimmon": {
     "f": "herb-persimmon.jpg",
@@ -26685,14 +26880,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": "ippr_z2C$qAzdH3FAzdH3Fooo_z&e3Bp6w1joijjs_z&e3Bv54AzdH3Fv5AzdH3F27wg2xt-tgg5e-sp1-88nccclAzdH3F"
   },
-  "fruit-mogwa": {
-    "f": "fruit-mogwa.jpg",
-    "m": "exact",
-    "cr": "Baekjangsaeng (Naver SmartStore)",
-    "lic": "",
-    "lu": "",
-    "pg": "https://ibspot.com/products/baekjangsaeng-co-ltd-making-quince-tea-with-baekjangsaeng-domestic-dried-quince-600g-600g"
-  },
   "green-zhuyeqing": {
     "f": "green-zhuyeqing.jpg",
     "m": "family",
@@ -26749,14 +26936,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-pumpkin":   {
-    "f": "herb-pumpkin.jpg",
-    "m": "exact",
-    "cr": "stat.ameba.jp",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-redginseng":   {
     "f": "herb-redginseng.jpg",
     "m": "exact",
@@ -26781,50 +26960,10 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-mulberry-fruit":   {
-    "f": "herb-mulberry-fruit.jpg",
-    "m": "exact",
-    "cr": "s.alicdn.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-corn":   {
-    "f": "herb-corn.jpg",
-    "m": "exact",
-    "cr": "images.squarespace-cdn.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-turmeric":   {
-    "f": "herb-turmeric.jpg",
-    "m": "exact",
-    "cr": "cpimg.tistatic.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-polygala":   {
-    "f": "herb-polygala.jpg",
-    "m": "exact",
-    "cr": "agameherbal.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-coix":   {
     "f": "herb-coix.jpg",
     "m": "exact",
     "cr": "s-yoolk-images.s3.amazonaws.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-ginkgo":   {
-    "f": "herb-ginkgo.jpg",
-    "m": "exact",
-    "cr": "gdimg.gmarket.co.kr",
     "lic": "",
     "lu": "",
     "pg": ""
@@ -26845,14 +26984,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-purple-perilla":   {
-    "f": "herb-purple-perilla.jpg",
-    "m": "exact",
-    "cr": "i.etsystatic.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-swordbean":   {
     "f": "herb-swordbean.jpg",
     "m": "exact",
@@ -26861,50 +26992,10 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-beet":   {
-    "f": "herb-beet.jpg",
-    "m": "exact",
-    "cr": "static.tildacdn.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-apple":   {
-    "f": "herb-apple.jpg",
-    "m": "exact",
-    "cr": "mirovita.si",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-pomegranate":   {
-    "f": "herb-pomegranate.jpg",
-    "m": "exact",
-    "cr": "i.pinimg.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-pineneedle":   {
-    "f": "herb-pineneedle.jpg",
-    "m": "exact",
-    "cr": "alicdn.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-bittermelon":   {
     "f": "herb-bittermelon.jpg",
     "m": "exact",
     "cr": "i.etsystatic.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-lotusroot":   {
-    "f": "herb-lotusroot.jpg",
-    "m": "exact",
-    "cr": "down-sg.img.susercontent.com",
     "lic": "",
     "lu": "",
     "pg": ""
@@ -26925,42 +27016,10 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-perilla":   {
-    "f": "herb-perilla.jpg",
-    "m": "exact",
-    "cr": "api.tastekoreanfood.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-lemon":   {
-    "f": "herb-lemon.jpg",
-    "m": "exact",
-    "cr": "levelsofgrandeur.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-maesil":   {
     "f": "herb-maesil.jpg",
     "m": "exact",
     "cr": "bestsuppliers.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-plumblossom":   {
-    "f": "herb-plumblossom.jpg",
-    "m": "exact",
-    "cr": "m.media-amazon.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-poria":   {
-    "f": "herb-poria.jpg",
-    "m": "exact",
-    "cr": "image.sourcingai.com",
     "lic": "",
     "lu": "",
     "pg": ""
@@ -26973,31 +27032,7 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": ""
   },
-  "herb-cinnamon":   {
-    "f": "herb-cinnamon.jpg",
-    "m": "exact",
-    "cr": "i.pinimg.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-tangerine-peel":   {
-    "f": "herb-tangerine-peel.jpg",
-    "m": "exact",
-    "cr": "ae01.alicdn.com",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   
-  "herb-angelica":   {
-    "f": "herb-angelica.jpg",
-    "m": "exact",
-    "cr": "cowork-storage.nosdn.127.net",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
   "herb-deodeok":   {
     "f": "herb-deodeok.jpg",
     "m": "exact",
@@ -27719,22 +27754,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": "https://homegrownlivingfoods.ca/product/home-grown-organic-goji-berries/"
   },
-  "herb-cornus": {
-    "f": "herb-cornus.jpg",
-    "m": "exact",
-    "cr": "commons.wikimedia.org",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "herb-dandelion": {
-    "f": "herb-dandelion.jpg",
-    "m": "exact",
-    "cr": "Amazon",
-    "lic": "CC0",
-    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "pg": ""
-  },
   "herb-cornsilk": {
     "f": "herb-cornsilk.jpg",
     "m": "exact",
@@ -27766,6 +27785,230 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "https://www.etsy.com/listing/1170102291/dried-basil-05oz-sweet-basil-dried-herbs"
+  },
+  "black-purple": {
+    "f": "black-purple.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://sippingstreams.com/products/purple-leaf-tea"
+  },
+  "green-shantuyet": {
+    "f": "green-shantuyet.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://motogo.tours/shan-tuyet-tea-ha-giang-3392.html"
+  },
+  "dark-awabancha": {
+    "f": "dark-awabancha.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.etsy.com/de/listing/4464423661/awa-bancha-milchsaurehaltiger"
+  },
+  "oolong-guifei": {
+    "f": "oolong-guifei.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "http://memteaimports.com/products/gui-fei"
+  },
+  "black-zhenghe": {
+    "f": "black-zhenghe.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.teetao.fi/tea-selections/p/zhenghe-gongfu-black-tea"
+  },
+  "black-tanyang": {
+    "f": "black-tanyang.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.yunnanpuerh.com/products/tanyang-gongfu-black-tea-chinese-red-black-famous-tanyanggongfu-red-tea"
+  },
+  "green-duyun": {
+    "f": "green-duyun.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://unamitea.com/thes-rouges-hongcha-les-noirs-chinois/607-zheng-shan-xiao-zhong-non-fume-chine-rouge.html"
+  },
+  "herb-ashwagandha": {
+    "f": "herb-ashwagandha.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
+  "herb-moringa": {
+    "f": "herb-moringa.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.algarasspices.com/product/moringa/"
+  },
+  "herb-honeybush": {
+    "f": "herb-honeybush.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.desertcart.in/products/309837927-honeybush-organic-leaf-south-africa-heuningbos-cyclopia-organic-h"
+  },
+  "herb-blackberryleaf": {
+    "f": "herb-blackberryleaf.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.etsy.com/listing/1317576156/blackberry-tea-organic-loose-leaf-by-the"
+  },
+  "herb-lemonmyrtle": {
+    "f": "herb-lemonmyrtle.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.shantitea.ca/home/product/myrtle-leaf"
+  },
+  "herb-nettle": {
+    "f": "herb-nettle.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://de.ankorstore.com/brand/le-jardin-est-la-recette-24399/feuilles-dorties-vrac-250g-origine-france-30605"
+  },
+  "herb-echinacea": {
+    "f": "herb-echinacea.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.bachari.gr/en/herbs/echinacea-echinacea-purpurea"
+  },
+  "herb-passionflower": {
+    "f": "herb-passionflower.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.mexgrocer.com/products/pasiflora-passion-flower-herbs-0-40-oz"
+  },
+  "herb-valerian": {
+    "f": "herb-valerian.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
+  "herb-sunflower": {
+    "f": "herb-sunflower.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
+  "herb-safflower": {
+    "f": "herb-safflower.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://shopiarabia.com/shop/page/102/"
+  },
+  "herb-mallow": {
+    "f": "herb-mallow.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://teapeople.co.uk:443/collections/ingredients/products/blue-mallow-flower-loose-herbal-tea"
+  },
+  "herb-jasmine": {
+    "f": "herb-jasmine.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.desertcart.com.pa/products/157116645-zonesgo-dried-jasmine-flower-buds-petals-herbal-decaffeinated"
+  },
+  "herb-orangeblossom": {
+    "f": "herb-orangeblossom.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.dizin.ca/food-items/beverages/tea-and-herbal/dried-orange-blossom-100gr/"
+  },
+  "herb-linden": {
+    "f": "herb-linden.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.valleyoftea.com/it/collections/blossom-tea-1"
+  },
+  "herb-cornflower": {
+    "f": "herb-cornflower.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.etsy.com/sg-en/listing/986685079/organic-dried-blue-cornflower-petals"
+  },
+  "herb-pandanus": {
+    "f": "herb-pandanus.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://freshbinge.com/product/pandan-leaves/"
+  },
+  "herb-elderflower": {
+    "f": "herb-elderflower.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://mueggenburg-usa.com/products/elderflower"
+  },
+  "herb-rosehip": {
+    "f": "herb-rosehip.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://ikonaromatic.com/products/rosehip-whole-dried-rosehips-whole-rose-hips-loose"
+  },
+  "herb-spearmint": {
+    "f": "herb-spearmint.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.rebeccasherbs.com/products/spearmint-leaf"
+  },
+  "herb-wintermelon": {
+    "f": "herb-wintermelon.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://cdn.shopify.com/s/files/1/0668/7932/4458/files/AshGourdNew_421662da-e348-4d3e-9fc7-62429c7e0"
   },
   "herb-thyme": {
     "f": "herb-thyme.jpg",
@@ -27823,30 +28066,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": "https://www.tgtea-kw.com/products/verbena-organic-no-1126"
   },
-  "herb-cardamom": {
-    "f": "herb-cardamom.jpg",
-    "m": "exact",
-    "cr": "Augustus Binu : flickr / Wikimedia Commons",
-    "lic": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:100_Cardamom_pods.jpg"
-  },
-  "herb-clove": {
-    "f": "herb-clove.jpg",
-    "m": "exact",
-    "cr": "reluctanttrading.com",
-    "lic": "",
-    "lu": "",
-    "pg": "https://reluctanttrading.com/collections/spices/products/whole-cloves"
-  },
-  "herb-staranise": {
-    "f": "herb-staranise.jpg",
-    "m": "exact",
-    "cr": "Sanjay Acharya / Wikimedia Commons",
-    "lic": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-    "pg": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg"
-  },
   "herb-saffron": {
     "f": "herb-saffron.jpg",
     "m": "exact",
@@ -27879,14 +28098,6 @@ window.TEAFaiData = (function () {
     "lu": "",
     "pg": "https://www.webstaurantstore.com/wild-hibiscus-flower-co-dried-butterfly-pea-flowers-8-oz/703BUTTERFLYPEA8.html"
   },
-  "herb-osmanthus": {
-    "f": "herb-osmanthus.jpg",
-    "m": "exact",
-    "cr": "Laitr Keiows",
-    "lic": "CC BY-SA 3.0",
-    "lu": "",
-    "pg": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans_(orange_flowers).jpg"
-  }
 
 };
 
@@ -28648,25 +28859,7 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-buckwheat": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-barley": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-brownrice": {
     "ko": "한국",
     "en": "South Korea",
     "zh-CN": "韩国",
@@ -28784,22 +28977,13 @@ window.TEAFaiData = (function () {
     "code": "th"
   },
   "herb-chrysanthemum": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "fruit-mogwa": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
+    "ko": "홍콩",
+    "en": "Hong Kong",
+    "zh-CN": "香港",
+    "zh-TW": "香港",
+    "yue": "香港",
+    "ja": "香港",
+    "code": "hk"
   },
   "green-zhuyeqing": {
     "ko": "중국",
@@ -28864,15 +29048,6 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-pumpkin":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-redginseng":   {
     "ko": "한국",
     "en": "South Korea",
@@ -28900,52 +29075,7 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-mulberry-fruit":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-corn":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-turmeric":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-polygala":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-coix":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-ginkgo":   {
     "ko": "한국",
     "en": "South Korea",
     "zh-CN": "韩国",
@@ -28972,15 +29102,6 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-purple-perilla":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-swordbean":   {
     "ko": "한국",
     "en": "South Korea",
@@ -28990,52 +29111,7 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-beet":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-apple":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-pomegranate":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-pineneedle":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-bittermelon":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-lotusroot":   {
     "ko": "한국",
     "en": "South Korea",
     "zh-CN": "韩国",
@@ -29062,43 +29138,7 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-perilla":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-lemon":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-maesil":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-plumblossom":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-poria":   {
     "ko": "한국",
     "en": "South Korea",
     "zh-CN": "韩国",
@@ -29116,34 +29156,7 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-cinnamon":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-tangerine-peel":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   
-  "herb-angelica":   {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-deodeok":   {
     "ko": "한국",
     "en": "South Korea",
@@ -29955,24 +29968,6 @@ window.TEAFaiData = (function () {
     "ja": "韓国",
     "code": "kr"
   },
-  "herb-cornus": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
-  "herb-dandelion": {
-    "ko": "한국",
-    "en": "South Korea",
-    "zh-CN": "韩国",
-    "zh-TW": "韓國",
-    "yue": "韓國",
-    "ja": "韓国",
-    "code": "kr"
-  },
   "herb-cornsilk": {
     "ko": "한국",
     "en": "South Korea",
@@ -30008,6 +30003,258 @@ window.TEAFaiData = (function () {
       "yue": "印度",
       "ja": "インド",
       "code": "in"
+  },
+  "black-purple": {
+    "ko": "케냐",
+    "en": "Kenya",
+    "zh-CN": "肯尼亚",
+    "zh-TW": "肯亞",
+    "yue": "肯亞",
+    "ja": "ケニア",
+    "code": "ke"
+  },
+  "green-shantuyet": {
+    "ko": "베트남",
+    "en": "Vietnam",
+    "zh-CN": "越南",
+    "zh-TW": "越南",
+    "yue": "越南",
+    "ja": "ベトナム",
+    "code": "vn"
+  },
+  "dark-awabancha": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
+  },
+  "oolong-guifei": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
+  },
+  "black-zhenghe": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "black-tanyang": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "green-duyun": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "herb-ashwagandha": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "herb-moringa": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "herb-honeybush": {
+    "ko": "남아프리카",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非",
+    "yue": "南非",
+    "ja": "南アフリカ",
+    "code": "za"
+  },
+  "herb-blackberryleaf": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "uk"
+  },
+  "herb-lemonmyrtle": {
+    "ko": "호주",
+    "en": "Australia",
+    "zh-CN": "澳大利亚",
+    "zh-TW": "澳大利亞",
+    "yue": "澳大利亞",
+    "ja": "オーストラリア",
+    "code": "au"
+  },
+  "herb-nettle": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "uk"
+  },
+  "herb-echinacea": {
+    "ko": "북아메리카",
+    "en": "North America",
+    "zh-CN": "北美",
+    "zh-TW": "北美",
+    "yue": "北美",
+    "ja": "北アメリカ",
+    "code": "us"
+  },
+  "herb-passionflower": {
+    "ko": "아메리카",
+    "en": "Americas",
+    "zh-CN": "美洲",
+    "zh-TW": "美洲",
+    "yue": "美洲",
+    "ja": "アメリカ",
+    "code": "us"
+  },
+  "herb-valerian": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "fr"
+  },
+  "herb-sunflower": {
+    "ko": "북아메리카",
+    "en": "North America",
+    "zh-CN": "北美",
+    "zh-TW": "北美",
+    "yue": "北美",
+    "ja": "北アメリカ",
+    "code": "us"
+  },
+  "herb-safflower": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "herb-mallow": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "fr"
+  },
+  "herb-jasmine": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "herb-orangeblossom": {
+    "ko": "지중해",
+    "en": "Mediterranean",
+    "zh-CN": "地中海",
+    "zh-TW": "地中海",
+    "yue": "地中海",
+    "ja": "地中海",
+    "code": "fr"
+  },
+  "herb-linden": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "fr"
+  },
+  "herb-cornflower": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "fr"
+  },
+  "herb-pandanus": {
+    "ko": "말레이시아",
+    "en": "Malaysia",
+    "zh-CN": "马来西亚",
+    "zh-TW": "馬來西亞",
+    "yue": "馬來西亞",
+    "ja": "マレーシア",
+    "code": "my"
+  },
+  "herb-elderflower": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "uk"
+  },
+  "herb-rosehip": {
+    "ko": "칠레",
+    "en": "Chile",
+    "zh-CN": "智利",
+    "zh-TW": "智利",
+    "yue": "智利",
+    "ja": "チリ",
+    "code": "cl"
+  },
+  "herb-spearmint": {
+    "ko": "유럽",
+    "en": "Europe",
+    "zh-CN": "欧洲",
+    "zh-TW": "歐洲",
+    "yue": "歐洲",
+    "ja": "ヨーロッパ",
+    "code": "fr"
+  },
+  "herb-wintermelon": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "臺灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
   },
   "herb-thyme": {
       "ko": "프랑스",
@@ -30072,33 +30319,6 @@ window.TEAFaiData = (function () {
       "ja": "アルゼンチン",
       "code": "ar"
   },
-  "herb-cardamom": {
-      "ko": "인도",
-      "en": "India",
-      "zh-CN": "印度",
-      "zh-TW": "印度",
-      "yue": "印度",
-      "ja": "インド",
-      "code": "in"
-  },
-  "herb-clove": {
-      "ko": "인도네시아",
-      "en": "Indonesia",
-      "zh-CN": "印度尼西亚",
-      "zh-TW": "印度尼西亞",
-      "yue": "印度尼西亞",
-      "ja": "インドネシア",
-      "code": "idn"
-  },
-  "herb-staranise": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國",
-      "yue": "中國",
-      "ja": "中国",
-      "code": "cn"
-  },
   "herb-saffron": {
       "ko": "이란",
       "en": "Iran",
@@ -30135,15 +30355,6 @@ window.TEAFaiData = (function () {
       "ja": "タイ",
       "code": "th"
   },
-  "herb-osmanthus": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國",
-      "yue": "中國",
-      "ja": "中国",
-      "code": "cn"
-  }
 
 };
   /* ── END generated: research ── */
