@@ -25052,7 +25052,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "툴시",
+      "name": "툴시 (홀리 바질)",
       "oneLine": "인도에서 신성하게 여기는 홀리바질 툴시 — 바질보다 깊고 후추처럼 알싸한 향에 옅은 단맛이 겹쳐 차분하게 가라앉는 잎차입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
