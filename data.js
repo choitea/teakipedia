@@ -776,7 +776,7 @@ window.TEAFaiData = (function () {
       maxSteep: 3,
       oxidationValue: 0,
       ko: {
-        name: "대용차 · 허브차",
+        name: "무카페인",
         "oneLine": "차나무 대신 곡물·뿌리·열매를 볶거나 말려 우린 대용차와, 꽃과 잎을 그대로 우린 허브차 — 카페인 없이 하루 곁에.",
         oxidation: "무산화 · 카페인 없음",
         "ratioNote": "200ml에 3g, 곡물은 5g",
