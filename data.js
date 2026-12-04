@@ -8354,6 +8354,7 @@ window.TEAFaiData = (function () {
     "herb-lemonbalm": ["none", 0, 0],
     "herb-rosemary": ["none", 0, 0],
     "herb-basil": ["none", 0, 0],
+    "green-gunpowder": ["mid", 25, 45],
     "black-purple": ["mid", 25, 45],
     "green-shantuyet": ["mid", 20, 40],
     "dark-awabancha": ["low", 10, 20],
@@ -21439,6 +21440,122 @@ window.TEAFaiData = (function () {
     "originCountryCode": "in"
   },
   {
+    "id": "green-gunpowder",
+    "group": "green",
+    "kind": "tea",
+    "hanja": "珠",
+    "sub": "Gunpowder Green Tea",
+    "alias": [
+      "주차",
+      "珠茶",
+      "군피우더 녹차",
+      "Gunpowder"
+    ],
+    "hz": "珠茶",
+    "hs": "珠茶",
+    "rom": "Gunpowder",
+    "temp": 85,
+    "tempRange": "80~85℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      120,
+      90
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-grass a-roast b-medium k-bitter r-smoke s-hot w-quick p-meal c-mid m-energy",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "어린 잎을 덖은 뒤 비비면서 둥근 알갱이 모양으로 말아 건조합니다.",
+        "알갱이 모양이 옛 화약 가루를 닮아 영어권에서 'Gunpowder'라는 이름이 붙었습니다. 중국 수출 녹차의 대표 품목으로, 북아프리카로 대량 수출되어 마그레브 민트차의 베이스가 됐습니다."
+      ],
+      "en": [
+        "Young leaves are pan-fired, then rolled into round pellets as they dry.",
+        "Its pellet shape resembled old gunpowder grains, hence the English name. A flagship Chinese export green tea, shipped in volume to North Africa, where it became the base of Maghreb mint tea."
+      ],
+      "zh-CN": [
+        "嫩叶炒青后，边揉边卷成圆颗粒状干燥。",
+        "颗粒形状像旧时火药，英语世界称其为'Gunpowder'。它是中国出口绿茶的代表，大量销往北非，成为马格里布薄荷茶的基底。"
+      ],
+      "zh-TW": [
+        "嫩葉炒青後，邊揉邊捲成圓顆粒狀乾燥。",
+        "顆粒形狀像舊時火藥，英語世界稱其為'Gunpowder'。它是中國出口綠茶的代表，大量銷往北非，成為馬格里布薄荷茶的基底。"
+      ]
+    },
+    "ko": {
+      "name": "군피우더",
+      "oneLine": "잎을 작은 알갱이로 둥글게 만 중국 녹차 — 모양이 화약 알갱이를 닮아 '군피우더'라 불리며, 마그레브 민트차의 베이스가 되는 수출형 녹차입니다.",
+      "oxidation": "무산화 · 덖음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "85도에서 2분.",
+      "origin": "중국 저장성 사오싱 핑수이 일대에서 주로 만듭니다.",
+      "process": "어린 잎을 덖은 뒤 비비면서 둥근 알갱이 모양으로 말아 건조합니다.",
+      "story": "알갱이 모양이 옛 화약 가루를 닮아 영어권에서 'Gunpowder'라는 이름이 붙었습니다. 중국 수출 녹차의 대표 품목으로, 북아프리카로 대량 수출되어 마그레브 민트차의 베이스가 됐습니다.",
+      "flavor": "진한 풀 향과 약간의 연기 향, 단단한 바디와 또렷한 쓴맛.",
+      "pairing": "박하와 설탕을 더한 마그레브식 민트차로 마시면 가장 잘 어울립니다. 진한 맛이 기름진 식사와도 맞습니다. 섬세한 디저트와는 피하세요.",
+      "brewTip": "물이 너무 뜨거우면 쓴맛이 강해지니 85도를 지키세요. 알이 작고 단단할수록 좋은 차입니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keywords": "군피우더 주차 珠茶 gunpowder 녹차 저장성"
+    },
+    "en": {
+      "name": "Gunpowder",
+      "oneLine": "A Chinese green tea rolled into small pellets — named for its resemblance to gunpowder grains, and the export green tea that became the base of Maghreb mint tea.",
+      "oxidation": "None · pan-fired",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "85 °C for 2 minutes.",
+      "origin": "Made mainly around Pingshui, Shaoxing, in Zhejiang, China.",
+      "process": "Young leaves are pan-fired, then rolled into round pellets as they dry.",
+      "story": "Its pellet shape resembled old gunpowder grains, hence the English name. A flagship Chinese export green tea, shipped in volume to North Africa, where it became the base of Maghreb mint tea.",
+      "flavor": "A deep green aroma with a hint of smoke, a firm body and a clear bitterness.",
+      "pairing": "Best as Maghreb-style mint tea with spearmint and sugar. Its strength also suits rich food. Keep it from delicate desserts.",
+      "brewTip": "Water too hot turns it harsh — hold 85 °C. Smaller, tighter pellets mean better tea.",
+      "keep": "Sealed, in a cool, dry place.",
+      "keywords": "gunpowder green tea zhu cha zhejiang pellets"
+    },
+    "zh-CN": {
+      "name": "珠茶",
+      "oneLine": "把叶片卷成小颗粒的中国绿茶——形似火药颗粒而得英文名Gunpowder，是马格里布薄荷茶的基底出口绿茶。",
+      "oxidation": "不发酵 · 炒青",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分钟。",
+      "origin": "主要产于中国浙江绍兴平水一带。",
+      "process": "嫩叶炒青后，边揉边卷成圆颗粒状干燥。",
+      "story": "颗粒形状像旧时火药，英语世界称其为'Gunpowder'。它是中国出口绿茶的代表，大量销往北非，成为马格里布薄荷茶的基底。",
+      "flavor": "青草香浓，略带烟香，茶体扎实，苦味鲜明。",
+      "pairing": "加薄荷与糖做成马格里布薄荷茶最合适。避免精致甜点。",
+      "brewTip": "水温过高苦味会重，守住85度。颗粒越小越紧实越好。",
+      "keep": "密封置于阴凉干燥处。",
+      "keywords": "珠茶 gunpowder 绿茶 浙江 平水"
+    },
+    "zh-TW": {
+      "name": "珠茶",
+      "oneLine": "把葉片捲成小顆粒的中國綠茶——形似火藥顆粒而得英文名Gunpowder，是馬格里布薄荷茶的基底出口綠茶。",
+      "oxidation": "不發酵 · 炒青",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "85度泡2分鐘。",
+      "origin": "主要產於中國浙江紹興平水一帶。",
+      "process": "嫩葉炒青後，邊揉邊捲成圓顆粒狀乾燥。",
+      "story": "顆粒形狀像舊時火藥，英語世界稱其為'Gunpowder'。它是中國出口綠茶的代表，大量銷往北非，成為馬格里布薄荷茶的基底。",
+      "flavor": "青草香濃，略帶煙香，茶體紮實，苦味鮮明。",
+      "pairing": "加薄荷與糖做成馬格里布薄荷茶最合適。避免精緻甜點。",
+      "brewTip": "水溫過高苦味會重，守住85度。顆粒越小越緊實越好。",
+      "keep": "密封置於陰涼乾燥處。",
+      "keywords": "珠茶 gunpowder 綠茶 浙江 平水"
+    },
+    "originCountryCode": "cn"
+  },
+  {
     "id": "black-purple",
     "group": "black",
     "kind": "tea",
@@ -26054,6 +26171,7 @@ window.TEAFaiData = (function () {
   "herb-lemonbalm": "t-afternoon t-night a-herb a-fruit b-light k-sweet r-clean s-hot s-iced w-quick p-solo c-none m-calm",
   "herb-rosemary": "t-morning t-afternoon a-herb b-medium k-crisp r-clean s-hot w-quick p-meal c-none m-refresh",
   "herb-basil": "t-afternoon a-herb b-light k-sweet r-clean s-hot s-iced w-quick p-meal c-none m-refresh",
+    "green-gunpowder": "t-morning t-afternoon a-grass a-roast b-medium k-bitter r-smoke s-hot w-quick p-meal c-mid m-energy",
     "black-purple": "t-morning t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
     "green-shantuyet": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick w-gongfu p-meal c-mid m-refresh",
     "dark-awabancha": "t-afternoon a-herb b-light k-sour r-clean s-hot w-quick p-meal c-low m-refresh",
@@ -27787,6 +27905,14 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "https://www.etsy.com/listing/1170102291/dried-basil-05oz-sweet-basil-dried-herbs"
+  },
+  "green-gunpowder": {
+    "f": "green-gunpowder.jpg",
+    "m": "exact",
+    "cr": "",
+    "lic": "",
+    "lu": "",
+    "pg": "https://letsdrinktea.com/types-of-tea/green-tea/gunpowder-tea/"
   },
   "black-purple": {
     "f": "black-purple.jpg",
@@ -30005,6 +30131,15 @@ window.TEAFaiData = (function () {
       "yue": "印度",
       "ja": "インド",
       "code": "in"
+  },
+  "green-gunpowder": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
   },
   "black-purple": {
     "ko": "케냐",
