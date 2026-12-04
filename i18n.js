@@ -11707,25 +11707,25 @@ window.TEAFaiI18N = (function () {
   };
   /* ── 2026-12-04 V52: 입문 박스 퀴즈쪽 제목·안내 ── */
   var V52 = {
-    "ko": {"begin.examTitle": "차, 얼마나 아세요?", "begin.examSub": "백과와 용어사전으로 익힌 차 지식, 열 문제로 확인해 보세요."},
-    "en": {"begin.examTitle": "How well do you know tea?", "begin.examSub": "Check what you've picked up from the encyclopedia and glossary with ten questions."},
-    "zh-CN": {"begin.examTitle": "茶,您了解多少?", "begin.examSub": "用十道题检验一下从百科和术语表学到的茶知识。"},
-    "zh-TW": {"begin.examTitle": "茶,您了解多少?", "begin.examSub": "用十道題檢驗一下從百科和術語表學到的茶知識。"},
-    "ja": {"begin.examTitle": "お茶、どれくらい知っていますか?", "begin.examSub": "百科と用語集で学んだ知識を、10問でチェックしてみましょう。"},
-    "hi": {"begin.examTitle": "चाय को कितना जानते हैं?", "begin.examSub": "विश्वकोश और शब्दावली से सीखी बातें दस प्रश्नों में परखें।"},
-    "th": {"begin.examTitle": "คุณรู้จักชามากแค่ไหน?", "begin.examSub": "ลองทดสอบความรู้จากสารานุกรมและอภิธานศัพท์ด้วยคำถาม 10 ข้อ"},
-    "vi": {"begin.examTitle": "Bạn hiểu về trà đến đâu?", "begin.examSub": "Kiểm tra kiến thức từ bách khoa và từ điển thuật ngữ qua mười câu hỏi."},
-    "ar": {"begin.examTitle": "كم تعرف عن الشاي؟", "begin.examSub": "اختبر ما تعلمته من الموسوعة والمسرد بعشرة أسئلة."},
-    "ind": {"begin.examTitle": "Seberapa kenal Anda dengan teh?", "begin.examSub": "Uji pengetahuan dari ensiklopedia dan glosarium lewat sepuluh soal."},
-    "tur": {"begin.examTitle": "Çayı ne kadar tanıyorsunuz?", "begin.examSub": "Ansiklopedi ve sözlükten öğrendiklerinizi on soruyla test edin."},
-    "es": {"begin.examTitle": "¿Cuánto sabes de té?", "begin.examSub": "Pon a prueba lo aprendido en la enciclopedia y el glosario con diez preguntas."},
-    "fr": {"begin.examTitle": "Connaissez-vous bien le thé ?", "begin.examSub": "Testez ce que l'encyclopédie et le glossaire vous ont appris en dix questions."},
-    "ms": {"begin.examTitle": "Sejauh mana anda kenal teh?", "begin.examSub": "Uji pengetahuan dari ensiklopedia dan glosari melalui sepuluh soalan."},
-    "ru": {"begin.examTitle": "Насколько хорошо вы знаете чай?", "begin.examSub": "Проверьте знания из энциклопедии и глоссария в десяти вопросах."}
+    "ko": {"begin.examTitle": "차, 얼마나 아세요?", "begin.examSub": "차 박사님이 될 준비 되셨나요? 만점 받기가 쉽지 않답니다!"},
+    "en": {"begin.examTitle": "How well do you know tea?", "begin.examSub": "Ready to become a tea master? A perfect score is harder than you think!"},
+    "zh-CN": {"begin.examTitle": "茶,您了解多少?", "begin.examSub": "准备好成为茶博士了吗?想拿满分可不容易!"},
+    "zh-TW": {"begin.examTitle": "茶,您了解多少?", "begin.examSub": "準備好成為茶博士了嗎?想拿滿分可不容易!"},
+    "ja": {"begin.examTitle": "お茶、どれくらい知っていますか?", "begin.examSub": "お茶博士になる準備はできましたか?満点はなかなか取れませんよ!"},
+    "hi": {"begin.examTitle": "चाय को कितना जानते हैं?", "begin.examSub": "चाय के ज्ञानी बनने के लिए तैयार हैं? पूरे अंक पाना आसान नहीं है!"},
+    "th": {"begin.examTitle": "คุณรู้จักชามากแค่ไหน?", "begin.examSub": "พร้อมเป็นผู้เชี่ยวชาญชาแล้วหรือยัง? ทำคะแนนเต็มไม่ง่ายเลยนะ!"},
+    "vi": {"begin.examTitle": "Bạn hiểu về trà đến đâu?", "begin.examSub": "Sẵn sàng trở thành bậc thầy trà chưa? Đạt điểm tuyệt đối không dễ đâu!"},
+    "ar": {"begin.examTitle": "كم تعرف عن الشاي؟", "begin.examSub": "هل أنت مستعد لتصبح خبير شاي؟ الحصول على العلامة الكاملة ليس سهلًا!"},
+    "ind": {"begin.examTitle": "Seberapa kenal Anda dengan teh?", "begin.examSub": "Siap jadi ahli teh? Mendapat nilai sempurna itu tidak mudah!"},
+    "tur": {"begin.examTitle": "Çayı ne kadar tanıyorsunuz?", "begin.examSub": "Çay ustası olmaya hazır mısınız? Tam puan almak hiç kolay değil!"},
+    "es": {"begin.examTitle": "¿Cuánto sabes de té?", "begin.examSub": "¿Listo para ser un maestro del té? ¡Sacar la nota perfecta no es fácil!"},
+    "fr": {"begin.examTitle": "Connaissez-vous bien le thé ?", "begin.examSub": "Prêt à devenir un maître du thé ? Le score parfait n'est pas facile à décrocher !"},
+    "ms": {"begin.examTitle": "Sejauh mana anda kenal teh?", "begin.examSub": "Bersedia jadi pakar teh? Dapat markah penuh bukan mudah!"},
+    "ru": {"begin.examTitle": "Насколько хорошо вы знаете чай?", "begin.examSub": "Готовы стать знатоком чая? Набрать максимум не так-то просто!"}
   };
   var YUE25 = {
     "begin.examTitle": "茶,你識幾多?",
-    "begin.examSub": "用十條題目,試吓你喺百科同術語表學到嘅茶知識。"
+    "begin.examSub": "準備好做茶博士未?想攞滿分唔容易㗎!"
   };
   var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52];
 
