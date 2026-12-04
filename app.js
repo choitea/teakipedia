@@ -2369,7 +2369,7 @@
     var q = examState.list[examState.idx];
     if (!q) return;
     var html = '<div class="exam-card">';
-    html += '<h3 class="exam-stem">' + esc(q.stem) + "</h3>";
+    html += '<h3 class="exam-stem"><span class="exam-qno">Q' + (examState.idx + 1) + ".</span> " + esc(q.stem) + "</h3>";
     if (q.photo) html += '<img class="exam-photo" src="' + esc(q.photo) + '" alt="" />';
     if (q.body) html += '<p class="exam-qbody">' + esc(q.body) + "</p>";
     html += '<div class="exam-opts">';
