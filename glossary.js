@@ -28,7 +28,8 @@ window.TEAFaiGlossary = {
     "es": "Fijación (sha qing)",
     "fr": "fixation",
     "ms": "Kill-green",
-    "ru": "Фиксация («убить зелень», шацин)"
+    "ru": "Фиксация («убить зелень», шацин)",
+    "de": "Kill-Green (Erhitzen zum Enzymstopp)"
    },
    "def": {
     "ko": "찻잎 속 효소를 열로 멈춰 산화를 막는 공정. 녹차는 증기로 찌거나 솥에서 덖어 살청하며, 이 단계가 차의 색과 향의 방향을 정합니다.",
@@ -45,7 +46,8 @@ window.TEAFaiGlossary = {
     "es": "Calentar las hojas frescas para detener las enzimas que impulsan la oxidación. El té verde se cuece al vapor o se tuesta en sartén en este paso, que marca la dirección de su color y su aroma.",
     "fr": "Chauffer les feuilles fraîches pour neutraliser les enzymes responsables de l'oxydation. Le thé vert est étuvé ou torréfié à la poêle à cette étape, qui détermine la direction de sa couleur et de son parfum.",
     "ms": "Memanaskan daun segar untuk menghentikan enzim yang menyebabkan pengoksidaan. Teh hijau dikukus atau digoreng dalam kuali pada langkah ini, dan di sinilah arah warna serta aromanya ditentukan.",
-    "ru": "Нагревание свежих листьев, чтобы остановить ферменты, вызывающие окисление. Зелёный чай на этом этапе пропаривают или обжаривают в котле, и именно здесь задаётся направление его цвета и аромата."
+    "ru": "Нагревание свежих листьев, чтобы остановить ферменты, вызывающие окисление. Зелёный чай на этом этапе пропаривают или обжаривают в котле, и именно здесь задаётся направление его цвета и аромата.",
+    "de": "Erhitzen der frischen Blätter, um die Enzyme zu stoppen, die die Oxidation antreiben. Grüner Tee wird in diesem Schritt gedämpft oder in der Pfanne geröstet, was die Richtung von Farbe und Aroma festlegt."
    }
   },
   {
@@ -67,7 +69,8 @@ window.TEAFaiGlossary = {
     "es": "Enrollado",
     "fr": "roulage",
     "ms": "Rolling",
-    "ru": "Скручивание (жоуньень)"
+    "ru": "Скручивание (жоуньень)",
+    "de": "Rollen"
    },
    "def": {
     "ko": "잎을 비벼 말아 세포를 깨뜨리고 즙이 표면에 배어 나오게 하는 공정. 우롱의 구슬 모양과 홍차의 진한 맛이 여기서 옵니다.",
@@ -84,7 +87,8 @@ window.TEAFaiGlossary = {
     "es": "Retorcer y enrollar las hojas para romper sus células y hacer que los jugos afloren a la superficie. Da al oolong su forma de bolitas y al té negro gran parte de su fuerza.",
     "fr": "Tordre et rouler les feuilles pour briser leurs cellules et faire remonter les sucs à la surface. C'est ce qui donne au oolong ses perles et au thé noir une grande partie de sa force.",
     "ms": "Memintal dan menggelek daun untuk memecahkan selnya dan membawa jusnya ke permukaan. Langkah inilah yang memberi oolong bentuk bebola dan teh hitam sebahagian besar kekuatannya.",
-    "ru": "Скручивание и сминание листьев, чтобы разрушить их клетки и вывести сок на поверхность. Именно так улун приобретает форму шариков, а чёрный чай — значительную часть своей крепости."
+    "ru": "Скручивание и сминание листьев, чтобы разрушить их клетки и вывести сок на поверхность. Именно так улун приобретает форму шариков, а чёрный чай — значительную часть своей крепости.",
+    "de": "Verdrehen und Rollen der Blätter, um ihre Zellen aufzubrechen und die Säfte an die Oberfläche zu bringen. Es gibt dem Oolong seine Kügelchenform und dem schwarzen Tee viel von seiner Stärke."
    }
   },
   {
@@ -106,7 +110,8 @@ window.TEAFaiGlossary = {
     "es": "Marchitado",
     "fr": "flétrissage",
     "ms": "Withering",
-    "ru": "Завяливание (вэйдяо)"
+    "ru": "Завяливание (вэйдяо)",
+    "de": "Welken"
    },
    "def": {
     "ko": "딴 잎을 펼쳐 수분을 날려 부드럽게 시들게 하는 공정. 향 성분이 만들어지기 시작하는 첫 단계입니다.",
@@ -123,7 +128,8 @@ window.TEAFaiGlossary = {
     "es": "Extender las hojas recién recogidas para que pierdan humedad y se ablanden. Es el primer paso de la elaboración, cuando empiezan a formarse los compuestos aromáticos.",
     "fr": "Étaler les feuilles cueillies pour qu'elles perdent leur humidité et s'assouplissent. C'est la première étape de la fabrication, celle où les composés aromatiques commencent à se former.",
     "ms": "Menghampar daun yang dipetik supaya kehilangan lembapan dan menjadi lembut. Ini langkah pertama pembuatan teh, ketika sebatian aroma mula terbentuk.",
-    "ru": "Собранные листья раскладывают, чтобы они потеряли влагу и стали мягче. Это первый этап производства, когда начинают образовываться ароматические соединения."
+    "ru": "Собранные листья раскладывают, чтобы они потеряли влагу и стали мягче. Это первый этап производства, когда начинают образовываться ароматические соединения.",
+    "de": "Ausbreiten der gepflückten Blätter, damit sie Feuchtigkeit verlieren und weich werden. Es ist der erste Schritt der Herstellung, bei dem sich Aromastoffe zu bilden beginnen."
    }
   },
   {
@@ -145,7 +151,8 @@ window.TEAFaiGlossary = {
     "es": "Marchitado al sol (shai qing)",
     "fr": "flétrissage au soleil",
     "ms": "Sun withering",
-    "ru": "Завяливание на солнце (шайцин)"
+    "ru": "Завяливание на солнце (шайцин)",
+    "de": "Sonnenwelken"
    },
    "def": {
     "ko": "보이차에서 잎을 햇볕에 말려 시들게 하는 위조. 효소를 완전히 멈추지 않아 뒤의 후발효가 이어질 여지를 남깁니다.",
@@ -162,7 +169,8 @@ window.TEAFaiGlossary = {
     "es": "Marchitar las hojas del pu-erh al sol. Las enzimas no se detienen por completo, lo que deja espacio para la posfermentación posterior.",
     "fr": "Flétrir les feuilles de pu-erh au soleil. Les enzymes ne sont pas complètement neutralisées, ce qui laisse la place à une post-fermentation ultérieure.",
     "ms": "Melayukan daun pu-erh di bawah cahaya matahari. Enzimnya tidak dihentikan sepenuhnya, jadi masih ada ruang untuk penapaian lanjut kemudian.",
-    "ru": "Завяливание листьев пуэра на солнце. Ферменты при этом останавливаются не полностью, что оставляет возможность для постферментации в дальнейшем."
+    "ru": "Завяливание листьев пуэра на солнце. Ферменты при этом останавливаются не полностью, что оставляет возможность для постферментации в дальнейшем.",
+    "de": "Welken der Pu-Erh-Blätter in der Sonne. Die Enzyme werden nicht vollständig gestoppt, sodass später Raum für Nachfermentation bleibt."
    }
   },
   {
@@ -184,7 +192,8 @@ window.TEAFaiGlossary = {
     "es": "Magullado (zuo qing)",
     "fr": "zuoqing (brassage)",
     "ms": "Zuoqing",
-    "ru": "Цзоцин (встряхивание листа)"
+    "ru": "Цзоцин (встряхивание листа)",
+    "de": "Zuoqing (Quetschen der Blattkanten)"
    },
    "def": {
     "ko": "우롱차에서 잎을 흔들고 뒤집어 가장자리만 부분 산화시키는 공정. 꽃향과 단맛의 균형이 여기서 생깁니다.",
@@ -201,7 +210,8 @@ window.TEAFaiGlossary = {
     "es": "En la elaboración del oolong, agitar y voltear las hojas para que solo se magullen y se oxiden los bordes. Aquí nace el equilibrio entre el aroma floral y la dulzura.",
     "fr": "Dans la fabrication du oolong, secouer et retourner les feuilles pour que seuls leurs bords se meurtrissent et s'oxydent. L'équilibre entre parfum floral et douceur naît ici.",
     "ms": "Dalam pembuatan oolong, menggoncang dan memusing daun supaya hanya tepinya yang lebam dan teroksida. Keseimbangan antara aroma bunga dan rasa manis lahir di sini.",
-    "ru": "При производстве улуна листья встряхивают и переворачивают, чтобы ушиблись и окислились только их края. Именно здесь рождается баланс цветочного аромата и сладости."
+    "ru": "При производстве улуна листья встряхивают и переворачивают, чтобы ушиблись и окислились только их края. Именно здесь рождается баланс цветочного аромата и сладости.",
+    "de": "Bei der Oolong-Herstellung werden die Blätter geschüttelt und gewendet, sodass nur ihre Kanten gequetscht werden und oxidieren. Hier entsteht die Balance aus Blütenaroma und Süße."
    }
   },
   {
@@ -223,7 +233,8 @@ window.TEAFaiGlossary = {
     "es": "Agitado de las hojas (lang qing)",
     "fr": "langqing (secouage des feuilles)",
     "ms": "Langqing",
-    "ru": "Ланцин (потряхивание листа)"
+    "ru": "Ланцин (потряхивание листа)",
+    "de": "Langqing (Blattschütteln)"
    },
    "def": {
     "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일. 주청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
@@ -240,7 +251,8 @@ window.TEAFaiGlossary = {
     "es": "Agitar las hojas en la elaboración del oolong taiwanés para favorecer la oxidación. Forma parte del zuo qing; los bordes de las hojas empiezan a volverse rojizos.",
     "fr": "Secouer les feuilles dans la fabrication du oolong taïwanais pour favoriser l'oxydation. C'est une étape du zuoqing ; les bords des feuilles commencent à rougir.",
     "ms": "Menggoncang daun dalam pembuatan oolong Taiwan untuk menggalakkan pengoksidaan. Sebahagian daripada zuoqing; tepi daun mula bertukar kemerahan.",
-    "ru": "Встряхивание листьев при производстве тайваньских улунов для стимуляции окисления. Часть процесса цзоцин; края листьев начинают краснеть."
+    "ru": "Встряхивание листьев при производстве тайваньских улунов для стимуляции окисления. Часть процесса цзоцин; края листьев начинают краснеть.",
+    "de": "Schütteln der Blätter bei der taiwanesischen Oolong-Herstellung, um die Oxidation zu fördern. Teil des Zuoqing; die Blattkanten beginnen sich rötlich zu färben."
    }
   },
   {
@@ -262,7 +274,8 @@ window.TEAFaiGlossary = {
     "es": "Amarilleo sellado (men huang)",
     "fr": "menhuang (jaunissement à l'étouffée)",
     "ms": "Menhuang",
-    "ru": "Мэньхуан (запечатанное томление)"
+    "ru": "Мэньхуан (запечатанное томление)",
+    "de": "Menhuang (versiegeltes Gelbwerden)"
    },
    "def": {
     "ko": "황차의 핵심 공정. 살청한 잎을 종이나 천에 싸서 따뜻하게 두어 노랗게 변하게 하며, 부드럽고 순한 단맛을 만듭니다.",
@@ -279,7 +292,8 @@ window.TEAFaiGlossary = {
     "es": "El paso definitorio del té amarillo. Las hojas ya fijadas se envuelven tibias en papel o tela para que amarilleen lentamente, lo que da una dulzura suave y delicada.",
     "fr": "L'étape caractéristique du thé jaune. Les feuilles fixées sont enveloppées au chaud dans du papier ou un tissu pour jaunir lentement, ce qui donne une douceur souple et fondante.",
     "ms": "Langkah utama teh kuning. Daun yang telah melalui kill-green dibalut suam dengan kertas atau kain supaya menguning perlahan-lahan, menghasilkan kemanisan yang lembut dan ringan.",
-    "ru": "Определяющий этап жёлтого чая. Прошедшие фиксацию листья тёплыми заворачивают в бумагу или ткань, чтобы они медленно желтели, что даёт мягкую, округлую сладость."
+    "ru": "Определяющий этап жёлтого чая. Прошедшие фиксацию листья тёплыми заворачивают в бумагу или ткань, чтобы они медленно желтели, что даёт мягкую, округлую сладость.",
+    "de": "Der entscheidende Schritt des Gelben Tees. Die durch Kill-Green behandelten Blätter werden warm in Papier oder Tuch eingewickelt, damit sie langsam gelb werden – das ergibt eine weiche, milde Süße."
    }
   },
   {
@@ -301,7 +315,8 @@ window.TEAFaiGlossary = {
     "es": "Apilado húmedo (wo dui)",
     "fr": "wodui (fermentation en tas humide)",
     "ms": "Wodui",
-    "ru": "Водуй (влажное скирдование)"
+    "ru": "Водуй (влажное скирдование)",
+    "de": "Wodui (feuchtes Häufen)"
    },
    "def": {
     "ko": "숙차(익힌 보이차)를 빨리 익히는 공정. 모차를 쌓아 물을 뿌리고 덮어 두어 미생물 발효를 촉진합니다.",
@@ -318,7 +333,8 @@ window.TEAFaiGlossary = {
     "es": "El proceso de maduración rápida que da origen al pu-erh maduro. El maocha se apila, se rocía con agua y se cubre para que los microbios lo fermenten rápidamente.",
     "fr": "Le procédé de vieillissement accéléré à l'origine du pu-erh mûr. Le maocha est entassé, aspergé d'eau et couvert pour que les microbes le fermentent rapidement.",
     "ms": "Proses pematangan pantas di sebalik pu-erh masak. Maocha dilonggokkan, dipercik air dan ditutup supaya mikrob menapaikannya dengan cepat.",
-    "ru": "Процесс ускоренного созревания, лежащий в основе зрелого пуэра (шу пуэра). Маоча складывают в кучи, сбрызгивают водой и накрывают, чтобы микробы быстро его ферментировали."
+    "ru": "Процесс ускоренного созревания, лежащий в основе зрелого пуэра (шу пуэра). Маоча складывают в кучи, сбрызгивают водой и накрывают, чтобы микробы быстро его ферментировали.",
+    "de": "Der Schnellalterungsprozess hinter reifem Pu-Erh. Maocha wird aufgehäuft, mit Wasser besprengt und abgedeckt, damit Mikroben ihn rasch fermentieren."
    }
   },
   {
@@ -340,7 +356,8 @@ window.TEAFaiGlossary = {
     "es": "Fermentación",
     "fr": "fermentation",
     "ms": "Penapaian",
-    "ru": "Ферментация"
+    "ru": "Ферментация",
+    "de": "Fermentation"
    },
    "def": {
     "ko": "미생물이 물질을 바꾸는 과정. 차에서는 후발효를 가리킬 때가 많고, 홍차의 '발효'는 사실 산화를 관습적으로 부르는 말인 경우가 많습니다.",
@@ -357,7 +374,8 @@ window.TEAFaiGlossary = {
     "es": "Cambio impulsado por los microbios. En el té suele referirse a la posfermentación; la «fermentación» del té negro es, en rigor, oxidación, llamada así por una vieja costumbre del lenguaje.",
     "fr": "Transformation opérée par les microbes. Pour le thé, le terme désigne le plus souvent la post-fermentation ; la « fermentation » du thé noir est, à strictement parler, une oxydation, selon un usage ancien du mot.",
     "ms": "Perubahan yang didorong oleh mikrob. Dalam dunia teh, ia biasanya bermaksud penapaian lanjut; 'penapaian' teh hitam sebenarnya ialah pengoksidaan, mengikut kebiasaan lama dalam pertuturan.",
-    "ru": "Изменения, вызываемые микробами. В чае это обычно означает постферментацию; «ферментация» чёрного чая, строго говоря, — это окисление, так называемое по давней привычке речи."
+    "ru": "Изменения, вызываемые микробами. В чае это обычно означает постферментацию; «ферментация» чёрного чая, строго говоря, — это окисление, так называемое по давней привычке речи.",
+    "de": "Von Mikroben angetriebene Veränderung. Bei Tee bedeutet sie meist Nachfermentation; die ‚Fermentation' des schwarzen Tees ist streng genommen Oxidation – so hält es der alte Sprachgebrauch."
    }
   },
   {
@@ -379,7 +397,8 @@ window.TEAFaiGlossary = {
     "es": "Oxidación",
     "fr": "oxydation",
     "ms": "Pengoksidaan",
-    "ru": "Окисление"
+    "ru": "Окисление",
+    "de": "Oxidation"
    },
    "def": {
     "ko": "잎의 성분이 공기 중 산소와 만나 변하는 것. 홍차와 우롱의 색과 맛은 산화의 정도로 갈립니다.",
@@ -396,7 +415,8 @@ window.TEAFaiGlossary = {
     "es": "Los compuestos de la hoja cambian al entrar en contacto con el oxígeno del aire. El té negro y el oolong se distinguen por el grado que alcanza esta oxidación.",
     "fr": "Transformation des composés des feuilles au contact de l'oxygène de l'air. Le thé noir et le oolong se distinguent par le degré atteint par cette oxydation.",
     "ms": "Sebatian daun berubah apabila bertemu oksigen dalam udara. Teh hitam dan oolong dibezakan oleh sejauh mana pengoksidaan ini berlaku.",
-    "ru": "Изменение соединений листа при встрече с кислородом воздуха. Чёрный чай и улун различаются по тому, насколько далеко заходит это окисление."
+    "ru": "Изменение соединений листа при встрече с кислородом воздуха. Чёрный чай и улун различаются по тому, насколько далеко заходит это окисление.",
+    "de": "Blattinhaltsstoffe verändern sich, wenn sie auf Sauerstoff in der Luft treffen. Schwarzer Tee und Oolong unterscheiden sich danach, wie weit diese Oxidation geht."
    }
   },
   {
@@ -418,7 +438,8 @@ window.TEAFaiGlossary = {
     "es": "Posfermentación",
     "fr": "post-fermentation",
     "ms": "Penapaian lanjut",
-    "ru": "Постферментация"
+    "ru": "Постферментация",
+    "de": "Nachfermentation"
    },
    "def": {
     "ko": "차를 다 만든 뒤에도 미생물이 계속 작용해 맛이 변해 가는 것. 보이차를 비롯한 흑차의 특징입니다.",
@@ -435,7 +456,8 @@ window.TEAFaiGlossary = {
     "es": "Los microbios siguen actuando sobre el té ya terminado y cambian su sabor con el tiempo. Define al pu-erh y a los demás tés oscuros.",
     "fr": "Les microbes continuent d'agir sur le thé terminé et en modifient le goût au fil du temps. C'est ce qui définit le pu-erh et les autres thés sombres.",
     "ms": "Mikrob terus bekerja pada teh yang sudah siap, mengubah rasanya dari semasa ke semasa. Inilah ciri utama pu-erh dan teh gelap yang lain.",
-    "ru": "Микробы продолжают работать над готовым чаем, со временем меняя его вкус. Это определяет пуэр и другие тёмные чаи."
+    "ru": "Микробы продолжают работать над готовым чаем, со временем меняя его вкус. Это определяет пуэр и другие тёмные чаи.",
+    "de": "Mikroben arbeiten am fertigen Tee weiter und verändern seinen Geschmack mit der Zeit. Sie definiert Pu-Erh und die anderen dunklen Tees."
    }
   },
   {
@@ -457,7 +479,8 @@ window.TEAFaiGlossary = {
     "es": "Tostado",
     "fr": "torréfaction",
     "ms": "Roasting",
-    "ru": "Прокаливание (хунбэй)"
+    "ru": "Прокаливание (хунбэй)",
+    "de": "Rösten"
    },
    "def": {
     "ko": "완성된 차를 다시 불에 구워 향을 깊게 하고 수분을 다잡는 공정. 우롱차의 개성을 좌우합니다.",
@@ -474,7 +497,8 @@ window.TEAFaiGlossary = {
     "es": "Volver a pasar por el fuego el té terminado para profundizar su aroma y estabilizar su humedad. Da forma al carácter de los oolongs.",
     "fr": "Passer à nouveau le thé terminé au feu pour approfondir son parfum et stabiliser son humidité. Elle façonne le caractère des oolongs.",
     "ms": "Memanggang teh yang sudah siap sekali lagi untuk mendalami aromanya dan menstabilkan kandungan lembapannya. Langkah ini membentuk perwatakan oolong.",
-    "ru": "Повторный прогрев готового чая на огне, чтобы углубить его аромат и выровнять влажность. Это формирует характер улунов."
+    "ru": "Повторный прогрев готового чая на огне, чтобы углубить его аромат и выровнять влажность. Это формирует характер улунов.",
+    "de": "Erneutes Feuern des fertigen Tees, um sein Aroma zu vertiefen und seine Feuchtigkeit auszugleichen. Es prägt den Charakter von Oolongs."
    }
   },
   {
@@ -496,7 +520,8 @@ window.TEAFaiGlossary = {
     "es": "Tostado al carbón",
     "fr": "torréfaction au charbon de bois",
     "ms": "Charcoal roasting",
-    "ru": "Прокаливание на углях (таньбэй)"
+    "ru": "Прокаливание на углях (таньбэй)",
+    "de": "Holzkohleröstung"
    },
    "def": {
     "ko": "숯불로 천천히 굽는 전통 홍배. 무이암차와 동정 우롱의 깊은 불향이 여기서 납니다.",
@@ -513,7 +538,8 @@ window.TEAFaiGlossary = {
     "es": "Tostado lento sobre carbón, el método tradicional. Da al té de roca de Wuyi y al oolong Dong Ding su profundo aroma a fuego.",
     "fr": "Torréfaction lente au charbon de bois, selon la méthode traditionnelle. C'est elle qui donne aux thés de roche de Wuyi et au Dong Ding leur profond parfum de feu.",
     "ms": "Pemanggangan perlahan di atas arang, cara tradisional. Inilah yang memberi teh batu Wuyi dan oolong Dong Ding aroma api yang mendalam.",
-    "ru": "Медленное прокаливание на древесном угле — традиционный способ. Именно оно даёт утесным чаям Уи и улуну Дун Дин их глубокий огненный аромат."
+    "ru": "Медленное прокаливание на древесном угле — традиционный способ. Именно оно даёт утесным чаям Уи и улуну Дун Дин их глубокий огненный аромат.",
+    "de": "Langsames Rösten über Holzkohle, die traditionelle Art. Es gibt dem Wuyi-Felsentee und dem Dong-Ding-Oolong ihr tiefes Feueraroma."
    }
   },
   {
@@ -535,7 +561,8 @@ window.TEAFaiGlossary = {
     "es": "Secado",
     "fr": "séchage",
     "ms": "Pengeringan",
-    "ru": "Сушка"
+    "ru": "Сушка",
+    "de": "Trocknen"
    },
    "def": {
     "ko": "잎의 수분을 기준 이하로 낮춰 보존성을 확보하는 마무리 공정. 덜 마르면 곰팡이가 피고, 지나치면 향이 달아납니다.",
@@ -552,7 +579,8 @@ window.TEAFaiGlossary = {
     "es": "Reducir la humedad de la hoja por debajo de un nivel determinado para que el té se conserve. Si es insuficiente, favorece el moho; si es excesiva, se lleva el aroma.",
     "fr": "Abaisser l'humidité de la feuille sous un seuil donné pour que le thé se conserve. Insuffisant, il favorise les moisissures ; excessif, il fait fuir le parfum.",
     "ms": "Menurunkan lembapan daun di bawah paras tertentu supaya teh tahan disimpan. Jika kurang kering, kulat mudah tumbuh; jika terlalu kering, aromanya hilang.",
-    "ru": "Доведение влажности листа ниже установленного уровня, чтобы чай хранился. Если высушить недостаточно — появится плесень; если слишком сильно — уйдёт аромат."
+    "ru": "Доведение влажности листа ниже установленного уровня, чтобы чай хранился. Если высушить недостаточно — появится плесень; если слишком сильно — уйдёт аромат.",
+    "de": "Die Feuchtigkeit des Blattes unter einen festgelegten Wert bringen, damit der Tee haltbar bleibt. Zu wenig lädt Schimmel ein; zu viel treibt das Aroma aus."
    }
   },
   {
@@ -574,7 +602,8 @@ window.TEAFaiGlossary = {
     "es": "Fijación al vapor",
     "fr": "étuvage",
     "ms": "Steaming",
-    "ru": "Пропаривание (чжэнцин)"
+    "ru": "Пропаривание (чжэнцин)",
+    "de": "Dämpfen"
    },
    "def": {
     "ko": "증기로 살청하는 방식. 일본 센차와 중국 은시옥로처럼 맑고 푸른 향이 특징입니다.",
@@ -591,7 +620,8 @@ window.TEAFaiGlossary = {
     "es": "Fijación mediante vapor. Da al sencha japonés y al Enshi Yulu de China su aroma claro y verde.",
     "fr": "Fixation à la vapeur. C'est elle qui donne au sencha japonais et à l'Enshi Yulu de Chine leur parfum clair et vert.",
     "ms": "Kill-green menggunakan wap. Inilah yang memberi sencha Jepun dan Enshi Yulu dari China aroma hijau yang jernih.",
-    "ru": "Фиксация паром. Она даёт японской сэнтя и китайскому Эньши Юйлу их чистый, зелёный аромат."
+    "ru": "Фиксация паром. Она даёт японской сэнтя и китайскому Эньши Юйлу их чистый, зелёный аромат.",
+    "de": "Kill-Green durch Dampf. Es gibt dem japanischen Sencha und dem chinesischen Enshi Yulu ihr klares, grünes Aroma."
    }
   },
   {
@@ -613,7 +643,8 @@ window.TEAFaiGlossary = {
     "es": "Fijación en sartén",
     "fr": "fixation au wok",
     "ms": "Pan-firing",
-    "ru": "Обжарка в котле (чаоцин)"
+    "ru": "Обжарка в котле (чаоцин)",
+    "de": "Pfannenröstung"
    },
    "def": {
     "ko": "뜨거운 솥에서 잎을 볶아 살청하는 방식. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
@@ -630,7 +661,8 @@ window.TEAFaiGlossary = {
     "es": "Fijación salteando las hojas en un wok caliente. Produce tés verdes con un aroma sabroso, parecido al de la castaña, como el Longjing.",
     "fr": "Fixation en remuant les feuilles dans un wok chaud. Elle produit des thés verts au parfum savoureux, proche de la châtaigne, comme le Longjing.",
     "ms": "Kill-green dengan melambung daun dalam kuali panas. Ia menghasilkan teh hijau dengan aroma sedap seperti buah berangan, contohnya Longjing.",
-    "ru": "Фиксация путём обжаривания листьев в горячем воке. Так получаются зелёные чаи с аппетитным, каштановым ароматом, например Лунцзин."
+    "ru": "Фиксация путём обжаривания листьев в горячем воке. Так получаются зелёные чаи с аппетитным, каштановым ароматом, например Лунцзин.",
+    "de": "Kill-Green durch Schwenken der Blätter in einem heißen Wok. Es erzeugt Grüntees mit herzhaftem, kastanienartigem Aroma, etwa Longjing."
    }
   },
   {
@@ -652,7 +684,8 @@ window.TEAFaiGlossary = {
     "es": "Deokeum (tostado coreano en caldero)",
     "fr": "deokeum (torréfaction coréenne)",
     "ms": "Deokeum",
-    "ru": "Тогым (корейская обжарка в котле)"
+    "ru": "Тогым (корейская обжарка в котле)",
+    "de": "Deokeum (koreanische Pfannenröstung)"
    },
    "def": {
     "ko": "솥에서 차를 볶아 익히는 한국의 전통 제다법. 하동 잭살과 보성의 덖음차가 대표적입니다.",
@@ -669,7 +702,8 @@ window.TEAFaiGlossary = {
     "es": "La manera tradicional coreana de tostar el té en un caldero. El Jaksal de Hadong y los tés tostados de Boseong son los ejemplos más conocidos.",
     "fr": "La manière traditionnelle coréenne de torréfier le thé dans un chaudron. Le Jaksal de Hadong et les thés torréfiés de Boseong en sont les exemples les plus connus.",
     "ms": "Cara tradisional Korea memanggang teh dalam kawah. Jaksal dari Hadong dan teh panggang dari Boseong ialah contoh yang paling terkenal.",
-    "ru": "Традиционный корейский способ обжаривания чая в котле. Самые известные примеры — Чаксаль из Хадона и обжаренные чаи из Посона."
+    "ru": "Традиционный корейский способ обжаривания чая в котле. Самые известные примеры — Чаксаль из Хадона и обжаренные чаи из Посона.",
+    "de": "Koreas traditionelle Art, Tee in einem Kessel zu rösten. Hadongs Jaksal und Boseongs geröstete Tees sind die bekanntesten Beispiele."
    }
   },
   {
@@ -691,7 +725,8 @@ window.TEAFaiGlossary = {
     "es": "Beopje (preparación tradicional)",
     "fr": "beopje (préparation traditionnelle)",
     "ms": "Beopje",
-    "ru": "Попче (традиционная обработка)"
+    "ru": "Попче (традиционная обработка)",
+    "de": "Beopje (traditionelle Zubereitung)"
    },
    "def": {
     "ko": "차와 약재를 전통 방식대로 다듬고 가공하는 일. 여러 번 찌고 말리는 구증구포(九蒸九曝)가 대표적입니다.",
@@ -708,7 +743,8 @@ window.TEAFaiGlossary = {
     "es": "Preparar el té y las hierbas medicinales con métodos tradicionales. El ejemplo emblemático es la cocción al vapor y el secado repetidos, nueve veces en el método clásico de Goryeo.",
     "fr": "Préparer le thé et les plantes médicinales selon les méthodes traditionnelles. L'étuvage et le séchage répétés — neuf fois dans la méthode classique de Goryeo — en sont l'exemple emblématique.",
     "ms": "Menyediakan teh dan herba ubatan mengikut kaedah tradisional. Mengukus dan mengering berulang kali — sembilan kali dalam kaedah klasik goryeo — ialah contoh yang paling menonjol.",
-    "ru": "Подготовка чая и лекарственных трав традиционными методами. Показательный пример — многократное пропаривание и сушка: девять раз в классическом методе корё."
+    "ru": "Подготовка чая и лекарственных трав традиционными методами. Показательный пример — многократное пропаривание и сушка: девять раз в классическом методе корё.",
+    "de": "Zubereitung von Tee und Heilkräutern nach traditionellen Methoden. Wiederholtes Dämpfen und Trocknen – neunmal in der klassischen Goryeo-Methode – ist das bekannteste Beispiel."
    }
   },
   {
@@ -730,7 +766,8 @@ window.TEAFaiGlossary = {
     "es": "Ahumado",
     "fr": "fumage",
     "ms": "Pengasapan",
-    "ru": "Копчение"
+    "ru": "Копчение",
+    "de": "Räuchern"
    },
    "def": {
     "ko": "소나무 장작 연기 등으로 잎에 연기 향을 입히는 것. 정산소종의 진한 훈연 향이 유명합니다.",
@@ -747,7 +784,8 @@ window.TEAFaiGlossary = {
     "es": "Dejar que el humo, a menudo de madera de pino, impregne las hojas. El Zhengshan Xiaozhong (Lapsang Souchong) es famoso por ello.",
     "fr": "Laisser la fumée, souvent de bois de pin, imprégner les feuilles. Le Zhengshan Xiaozhong (Lapsang Souchong) est célèbre pour cela.",
     "ms": "Membiarkan asap, selalunya daripada kayu pain, meresap ke dalam daun. Zhengshan Xiaozhong (Lapsang Souchong) terkenal dengan kaedah ini.",
-    "ru": "Насыщение листьев дымом, часто от сосновой древесины. Этим знаменит Чжэншань Сяочжун (Лапсанг Сушонг)."
+    "ru": "Насыщение листьев дымом, часто от сосновой древесины. Этим знаменит Чжэншань Сяочжун (Лапсанг Сушонг).",
+    "de": "Rauch, oft von Kiefernholz, in die Blätter einziehen lassen. Zhengshan Xiaozhong (Lapsang Souchong) ist dafür berühmt."
    }
   },
   {
@@ -769,7 +807,8 @@ window.TEAFaiGlossary = {
     "es": "Aromatización",
     "fr": "parfumage",
     "ms": "Pewangian",
-    "ru": "Ароматизация"
+    "ru": "Ароматизация",
+    "de": "Beduften"
    },
    "def": {
     "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼그레이는 베르가못 향을 더합니다.",
@@ -786,7 +825,8 @@ window.TEAFaiGlossary = {
     "es": "Dar al té el perfume de flores o frutas. El té de jazmín se coloca en capas con las flores para que el aroma penetre; el Earl Grey se aromatiza con bergamota.",
     "fr": "Donner au thé le parfum de fleurs ou de fruits. Le thé au jasmin est disposé en couches avec les fleurs pour que le parfum y pénètre ; l'Earl Grey est aromatisé à la bergamote.",
     "ms": "Memberi teh haruman bunga atau buah. Teh melati dilapis dengan bunga supaya baunya meresap masuk; Earl Grey pula diperisa dengan bergamot.",
-    "ru": "Придание чаю аромата цветов или фруктов. Жасминовый чай переслаивают цветами, чтобы аромат впитался; Эрл Грей ароматизируют бергамотом."
+    "ru": "Придание чаю аромата цветов или фруктов. Жасминовый чай переслаивают цветами, чтобы аромат впитался; Эрл Грей ароматизируют бергамотом.",
+    "de": "Dem Tee den Duft von Blüten oder Früchten geben. Jasmintee wird mit Blüten geschichtet, damit der Duft einsinkt; Earl Grey wird mit Bergamotte aromatisiert."
    }
   },
   {
@@ -808,7 +848,8 @@ window.TEAFaiGlossary = {
     "es": "Compresión",
     "fr": "compression",
     "ms": "Compression",
-    "ru": "Прессование (цзинья)"
+    "ru": "Прессование (цзинья)",
+    "de": "Kompression"
    },
    "def": {
     "ko": "잎을 틀에 넣고 눌러 병차·전차처럼 단단한 모양으로 만드는 것. 보관과 운반이 쉽고 숙성에도 유리합니다.",
@@ -825,7 +866,8 @@ window.TEAFaiGlossary = {
     "es": "Prensar las hojas en un molde para darles formas firmes como pasteles y ladrillos. Facilita el almacenamiento y el transporte, y favorece el envejecimiento.",
     "fr": "Presser les feuilles dans un moule pour former des formes fermes comme les galettes et les briques. Cela facilite le stockage et le transport, et convient au vieillissement.",
     "ms": "Menekan daun dalam acuan menjadi bentuk yang padat seperti kek dan bata. Ia memudahkan penyimpanan dan pengangkutan, serta sesuai untuk pematangan.",
-    "ru": "Прессование листьев в форме в плотные фигуры — лепёшки и кирпичи. Это облегчает хранение и перевозку и подходит для выдержки."
+    "ru": "Прессование листьев в форме в плотные фигуры — лепёшки и кирпичи. Это облегчает хранение и перевозку и подходит для выдержки.",
+    "de": "Pressen der Blätter in einer Form zu festen Formen wie Kuchen und Ziegeln. Es erleichtert Lagerung und Transport und eignet sich zum Reifen."
    }
   },
   {
@@ -847,7 +889,8 @@ window.TEAFaiGlossary = {
     "es": "Recolección de hojas",
     "fr": "Cueillette",
     "ms": "Pemetikan daun",
-    "ru": "Сбор листа"
+    "ru": "Сбор листа",
+    "de": "Pflücken"
    },
    "def": {
     "ko": "차나무에서 새싹과 잎을 따는 일. 따는 시기와 부위(일아이엽 등)에 따라 차의 등급과 맛이 달라져 제다의 첫 단계로 꼽힙니다.",
@@ -864,7 +907,8 @@ window.TEAFaiGlossary = {
     "es": "Recoger los brotes y hojas nuevos del arbusto de té. El momento y la parte recogida (como un brote y una hoja) deciden la categoría y el sabor del té, por lo que se considera el primer paso de su elaboración.",
     "fr": "Cueillir les bourgeons et les jeunes feuilles du théier. Le moment et la partie cueillie (par exemple un bourgeon et une feuille) déterminent la catégorie et le goût du thé ; c'est donc la première étape de sa fabrication.",
     "ms": "Memetik pucuk dan daun baharu daripada pokok teh. Masa dan bahagian yang dipetik (seperti satu pucuk satu daun) menentukan gred dan rasa teh, jadi ia dianggap langkah pertama pembuatan teh.",
-    "ru": "Сбор новых почек и листьев с чайного куста. Время сбора и собираемая часть (например, почка и один лист) определяют сорт и вкус чая, поэтому сбор считается первым этапом его производства."
+    "ru": "Сбор новых почек и листьев с чайного куста. Время сбора и собираемая часть (например, почка и один лист) определяют сорт и вкус чая, поэтому сбор считается первым этапом его производства.",
+    "de": "Ernten neuer Knospen und Blätter vom Teestrauch. Der Zeitpunkt und der gepflückte Teil (etwa eine Knospe und ein Blatt) entscheiden über Stufe und Geschmack des Tees, daher gilt es als erster Schritt der Teeherstellung."
    }
   },
   {
@@ -886,7 +930,8 @@ window.TEAFaiGlossary = {
     "es": "Sombreado",
     "fr": "Ombrage",
     "ms": "Penaungan (lindungan cahaya)",
-    "ru": "Затенение"
+    "ru": "Затенение",
+    "de": "Beschattung"
    },
    "def": {
     "ko": "수확 전 차밭에 차광막을 씌워 햇빛을 가리는 재배법. 빛이 줄면 잎에 감칠맛 성분(테아닌)이 더 쌓여 교쿠로와 말차(텐차)처럼 진한 감칠맛이 납니다.",
@@ -903,7 +948,8 @@ window.TEAFaiGlossary = {
     "es": "Método de cultivo que cubre el campo de té con tela de sombra antes de la cosecha. Con menos luz, las hojas acumulan más teanina, el aminoácido sabroso, lo que da el umami profundo del gyokuro y el matcha (tencha).",
     "fr": "Méthode de culture consistant à couvrir le champ de thé d'une toile d'ombrage avant la récolte. Avec moins de lumière, les feuilles accumulent davantage de théanine, l'acide aminé savoureux, d'où l'umami profond du gyokuro et du matcha (tencha).",
     "ms": "Kaedah penanaman yang menutup ladang teh dengan kain lindungan sebelum tuaian. Apabila cahaya berkurang, daun mengumpul lebih banyak asid amino theanine yang enak, menghasilkan umami yang pekat seperti gyokuro dan matcha (tencha).",
-    "ru": "Способ выращивания, при котором чайную плантацию перед сбором накрывают затеняющей тканью. При меньшем освещении листья накапливают больше вкусной аминокислоты теанина, что даёт глубокий умами, как у гёкуро и матча (тэнтя)."
+    "ru": "Способ выращивания, при котором чайную плантацию перед сбором накрывают затеняющей тканью. При меньшем освещении листья накапливают больше вкусной аминокислоты теанина, что даёт глубокий умами, как у гёкуро и матча (тэнтя).",
+    "de": "Abdecken des Teefeldes mit Schattentuch vor der Ernte. Mit weniger Licht bilden die Blätter mehr von der herzhaften Aminosäure Theanin, was Gyokuro und Matcha (Tencha) ihr tiefes Umami gibt."
    }
   },
   {
@@ -925,7 +971,8 @@ window.TEAFaiGlossary = {
     "es": "Yaoqing (sacudida)",
     "fr": "Yaoqing (secouage)",
     "ms": "Yaoqing (goncangan daun)",
-    "ru": "Яоцин (встряхивание)"
+    "ru": "Яоцин (встряхивание)",
+    "de": "Yaoqing (Schütteln)"
    },
    "def": {
     "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
@@ -942,7 +989,8 @@ window.TEAFaiGlossary = {
     "es": "Paso central del té oolong. Las hojas marchitas se sacuden y se voltean en una bandeja de bambú para magullar sus bordes; la oxidación comienza en esos bordes y surge el aroma floral. Junto con zuoqing y langqing, crea la fragancia del oolong.",
     "fr": "Étape centrale du thé oolong. Les feuilles flétries sont secouées et retournées sur un plateau de bambou pour meurtrir leurs bords ; l'oxydation commence à ces endroits et l'arôme floral se développe. Avec le zuoqing et le langqing, elle crée le parfum de l'oolong.",
     "ms": "Langkah teras teh oolong. Daun yang telah layu digoncang dan dibalikkan di atas dulang buluh supaya tepinya lebam; pengoksidaan bermula di tepi itu dan aroma bunga terbentuk. Bersama zuoqing dan langqing, ia membina keharuman oolong.",
-    "ru": "Ключевой этап улуна. Подвяленные листья встряхивают и переворачивают на бамбуковом подносе, чтобы их края помялись; окисление начинается с этих краёв, и появляется цветочный аромат. Вместе с цзоцин и лянцин создаёт аромат улуна."
+    "ru": "Ключевой этап улуна. Подвяленные листья встряхивают и переворачивают на бамбуковом подносе, чтобы их края помялись; окисление начинается с этих краёв, и появляется цветочный аромат. Вместе с цзоцин и лянцин создаёт аромат улуна.",
+    "de": "Ein zentraler Oolong-Schritt. Gewelkte Blätter werden auf einem Bambustablett geschüttelt und geschwenkt, sodass ihre Kanten gequetscht werden; die Oxidation beginnt an diesen Kanten und das Blütenaroma entwickelt sich. Zusammen mit Zuoqing und Langqing baut es den Duft des Oolongs auf."
    }
   },
   {
@@ -964,7 +1012,8 @@ window.TEAFaiGlossary = {
     "es": "Beihuo (tostado)",
     "fr": "Beihuo (torréfaction)",
     "ms": "Beihuo (pemanggangan api)",
-    "ru": "Бэйхо (обжарка)"
+    "ru": "Бэйхо (обжарка)",
+    "de": "Beihuo (Rösten)"
    },
    "def": {
     "ko": "우롱차와 일부 홍차를 약한 불로 구워 향과 맛을 다듬는 공정. 정도에 따라 약하게, 중간으로, 충분히로 나뉘며 구수한 불 향(배화향)이 생기고 차가 오래 갑니다.",
@@ -981,7 +1030,8 @@ window.TEAFaiGlossary = {
     "es": "Tostar el té oolong y algunos tés negros a fuego suave para refinar el aroma y el sabor. Va de ligero a completo, aporta una cálida nota tostada (aroma beihuo) y ayuda a que el té se conserve más tiempo.",
     "fr": "Torréfier le thé oolong et certains thés noirs à feu doux pour affiner l'arôme et le goût. De légère à complète, elle donne une note torréfiée chaude (arôme beihuo) et aide le thé à se conserver plus longtemps.",
     "ms": "Memanggang teh oolong dan sesetengah teh hitam dengan api perlahan untuk menghaluskan aroma dan rasa. Tahapnya dari ringan hingga penuh, memberi aroma panggang yang hangat (aroma beihuo) dan membuat teh tahan lebih lama.",
-    "ru": "Обжарка улуна и некоторых чёрных чаёв на слабом огне для утончения аромата и вкуса. Бывает лёгкой, средней и полной, даёт тёплую жареную ноту (аромат бэйхо) и помогает чаю дольше храниться."
+    "ru": "Обжарка улуна и некоторых чёрных чаёв на слабом огне для утончения аромата и вкуса. Бывает лёгкой, средней и полной, даёт тёплую жареную ноту (аромат бэйхо) и помогает чаю дольше храниться.",
+    "de": "Rösten von Oolong und manchen schwarzen Tees über sanftem Feuer, um Aroma und Geschmack zu verfeinern. Es reicht von leicht über mittel bis voll, gibt eine warme Röstnote (Beihuo-Aroma) und hilft dem Tee, länger haltbar zu bleiben."
    }
   },
   {
@@ -1003,7 +1053,8 @@ window.TEAFaiGlossary = {
     "es": "Semifermentación",
     "fr": "Semi-fermentation",
     "ms": "Separuh penapaian",
-    "ru": "Полуферментация"
+    "ru": "Полуферментация",
+    "de": "Halbfermentation"
    },
    "def": {
     "ko": "잎의 산화(발효)를 중간 정도에서 멈춘 것. 우롱차가 대표적이며, 녹차의 신선함과 홍차의 깊이 사이의 다채로운 향과 맛을 냅니다.",
@@ -1020,7 +1071,8 @@ window.TEAFaiGlossary = {
     "es": "Detener la oxidación (fermentación) de la hoja a mitad de camino. El oolong es el ejemplo clásico, con aromas y sabores variados entre la frescura del té verde y la profundidad del té negro.",
     "fr": "Arrêter l'oxydation (fermentation) de la feuille à mi-chemin. L'oolong en est l'exemple classique, avec des arômes et des goûts variés entre la fraîcheur du thé vert et la profondeur du thé noir.",
     "ms": "Menghentikan pengoksidaan (penapaian) daun pada tahap pertengahan. Oolong ialah contoh klasiknya, memberi aroma dan rasa yang pelbagai antara kesegaran teh hijau dan kedalaman teh hitam.",
-    "ru": "Остановка окисления (ферментации) листа на полпути. Классический пример — улун, дающий разнообразные ароматы и вкусы между свежестью зелёного чая и глубиной чёрного."
+    "ru": "Остановка окисления (ферментации) листа на полпути. Классический пример — улун, дающий разнообразные ароматы и вкусы между свежестью зелёного чая и глубиной чёрного.",
+    "de": "Die Oxidation (Fermentation) des Blattes auf halbem Weg stoppen. Oolong ist das klassische Beispiel und bietet vielfältige Aromen und Geschmäcker zwischen der Frische von Grüntee und der Tiefe von Schwarztee."
    }
   },
   {
@@ -1042,7 +1094,8 @@ window.TEAFaiGlossary = {
     "es": "Fermentación ligera",
     "fr": "Fermentation légère",
     "ms": "Penapaian ringan",
-    "ru": "Лёгкая ферментация"
+    "ru": "Лёгкая ферментация",
+    "de": "Leichte Fermentation"
    },
    "def": {
     "ko": "산화(발효)를 약하게만 진행한 것. 다즐링 퍼스트 플러시처럼 잎의 푸른 기운과 산뜻한 향을 남기려고 산화를 일찍 멈춥니다.",
@@ -1059,7 +1112,8 @@ window.TEAFaiGlossary = {
     "es": "Dejar que la oxidación (fermentación) avance solo ligeramente. La oxidación se detiene pronto, como en el Darjeeling de primera cosecha, para conservar el frescor verde de la hoja y su aroma vivo.",
     "fr": "Ne laisser l'oxydation (fermentation) progresser que légèrement. On l'arrête tôt, comme pour le Darjeeling de première récolte, afin de garder la fraîcheur verte de la feuille et son arôme vif.",
     "ms": "Membiarkan pengoksidaan (penapaian) berjalan sedikit sahaja. Pengoksidaan dihentikan awal, seperti Darjeeling tuaian pertama, untuk mengekalkan kesegaran hijau daun dan aromanya yang cerah.",
-    "ru": "Когда окислению (ферментации) дают пройти лишь слегка. Окисление останавливают рано, как в дарджилинге первого сбора, чтобы сохранить зелёную свежесть листа и яркий аромат."
+    "ru": "Когда окислению (ферментации) дают пройти лишь слегка. Окисление останавливают рано, как в дарджилинге первого сбора, чтобы сохранить зелёную свежесть листа и яркий аромат.",
+    "de": "Die Oxidation (Fermentation) nur leicht voranschreiten lassen. Die Oxidation wird früh gestoppt, wie beim Darjeeling First Flush, um die grüne Frische und das helle Aroma des Blattes zu bewahren."
    }
   },
   {
@@ -1081,7 +1135,8 @@ window.TEAFaiGlossary = {
     "es": "CTC (Crush, Tear, Curl)",
     "fr": "CTC (Crush, Tear, Curl)",
     "ms": "CTC (Crush, Tear, Curl)",
-    "ru": "CTC (дробление, разрыв, скручивание)"
+    "ru": "CTC (дробление, разрыв, скручивание)",
+    "de": "CTC (Crush, Tear, Curl)"
    },
    "def": {
     "ko": "Crush·Tear·Curl의 약자. 위조한 잎을 롤러로 부수고 찢어 둥글게 말아 작은 과립으로 만드는 홍차 제법으로, 짧은 시간에 진하게 우러나 티백과 밀크티에 널리 씁니다. 잎 모양을 살리는 오서독스 제법과 대비됩니다.",
@@ -1098,7 +1153,8 @@ window.TEAFaiGlossary = {
     "es": "Siglas de Crush, Tear, Curl (triturar, desgarrar, enrollar). Las hojas marchitas pasan por rodillos que las trituran y desgarran en pequeños gránulos; el té infusiona rápido y fuerte, por lo que se usa mucho en bolsitas y té con leche. Contrasta con el método orthodox, que conserva la forma de la hoja.",
     "fr": "Sigle de Crush, Tear, Curl (écraser, déchirer, rouler). Les feuilles flétries passent entre des rouleaux qui les écrasent et les déchirent en petits granulés ; le thé infuse vite et fort, d'où son usage répandu dans les sachets et le thé au lait. Il s'oppose à la méthode orthodoxe, qui conserve la forme de la feuille.",
     "ms": "Singkatan bagi Crush, Tear, Curl (hancur, koyak, gulung). Daun layu melalui penggelek yang menghancurkan dan mengoyakkannya menjadi butiran kecil; teh terhasil dengan cepat dan pekat, jadi ia banyak digunakan untuk uncang teh dan teh susu. Ia berbeza dengan kaedah ortodoks yang mengekalkan bentuk daun.",
-    "ru": "Сокращение от Crush, Tear, Curl (давить, рвать, скручивать). Подвяленные листья проходят через валки, которые дробят и рвут их в мелкие гранулы; чай заваривается быстро и крепко, поэтому широко используется в пакетиках и молочном чае. Противоположность ортодоксальному методу, сохраняющему форму листа."
+    "ru": "Сокращение от Crush, Tear, Curl (давить, рвать, скручивать). Подвяленные листья проходят через валки, которые дробят и рвут их в мелкие гранулы; чай заваривается быстро и крепко, поэтому широко используется в пакетиках и молочном чае. Противоположность ортодоксальному методу, сохраняющему форму листа.",
+    "de": "Abkürzung für Crush, Tear, Curl (Zerdrücken, Zerreißen, Rollen). Gewelkte Blätter laufen durch Walzen, die sie zu kleinen Kügelchen zerdrücken und zerreißen; der Tee zieht stark und schnell auf, daher wird er häufig für Teebeutel und Milchtee verwendet. Er steht im Gegensatz zur orthodoxen Methode, die die Blattform erhält."
    }
   },
   {
@@ -1120,7 +1176,8 @@ window.TEAFaiGlossary = {
     "es": "Método orthodox (tradicional)",
     "fr": "Méthode orthodoxe (traditionnelle)",
     "ms": "Kaedah ortodoks (tradisional)",
-    "ru": "Ортодоксальный метод"
+    "ru": "Ортодоксальный метод",
+    "de": "Orthodox-Methode"
    },
    "def": {
     "ko": "롤러로 잎을 비벼 모양을 살리는 홍차의 정통 제법. 잎의 형태가 남아 우렸을 때 향이 섬세하며, 잎을 잘게 부수는 CTC 제법과 대비됩니다.",
@@ -1137,7 +1194,8 @@ window.TEAFaiGlossary = {
     "es": "El método tradicional de elaborar té negro, enrollando las hojas con rodillos conservando su forma. La forma de la hoja se mantiene y el aroma al infusionar es delicado, a diferencia del método CTC, que corta las hojas en trozos pequeños.",
     "fr": "La méthode traditionnelle du thé noir : les feuilles sont roulées entre des rouleaux en conservant leur forme. La feuille reste entière, ce qui donne un arôme délicat à l'infusion, contrairement à la méthode CTC qui coupe les feuilles en petits morceaux.",
     "ms": "Kaedah tradisional membuat teh hitam, menggulung daun dengan penggelek sambil mengekalkan bentuknya. Bentuk daun terpelihara, menjadikan aromanya halus apabila dibancuh, berbeza dengan kaedah CTC yang memotong daun menjadi kepingan kecil.",
-    "ru": "Традиционный способ производства чёрного чая: листья скручивают валками, сохраняя их форму. Форма листа остаётся, поэтому аромат при заваривании тонкий — в отличие от метода CTC, который режет листья на мелкие кусочки."
+    "ru": "Традиционный способ производства чёрного чая: листья скручивают валками, сохраняя их форму. Форма листа остаётся, поэтому аромат при заваривании тонкий — в отличие от метода CTC, который режет листья на мелкие кусочки.",
+    "de": "Die traditionelle Art der Schwarzteeherstellung: Die Blätter werden mit Walzen gerollt, sodass sie ihre Form behalten. Die Blattform bleibt erhalten und ergibt beim Aufguss ein feines Aroma – im Gegensatz zur CTC-Methode, die die Blätter in kleine Stücke schneidet."
    }
   },
   {
@@ -1159,7 +1217,8 @@ window.TEAFaiGlossary = {
     "es": "Prensado",
     "fr": "Pressage",
     "ms": "Penekanan (pressing)",
-    "ru": "Прессование"
+    "ru": "Прессование",
+    "de": "Pressen"
    },
    "def": {
     "ko": "찻잎을 틀에 넣고 눌러 모양을 굳히는 것. 흑차의 전차·병차나 장평수선처럼 덩어리 차를 만드는 데 쓰며, 긴압과 같은 공정을 가리킵니다.",
@@ -1176,7 +1235,8 @@ window.TEAFaiGlossary = {
     "es": "Poner las hojas de té en un molde y prensarlas hasta que queden firmes. Se usa para hacer tés en bloque, como los ladrillos y pasteles de té oscuro y el Zhangping Shuixian, y se refiere al mismo proceso que la compresión (긴압).",
     "fr": "Mettre les feuilles de thé dans un moule et les presser fermement. Cela sert à fabriquer des thés en bloc, comme les briques et galettes de thé sombre et le Zhangping Shuixian, et désigne le même procédé que la compression (긴압).",
     "ms": "Memasukkan daun teh ke dalam acuan dan menekannya hingga padat. Digunakan untuk membuat teh berbongkah seperti teh bata dan teh kek daripada teh gelap serta Zhangping Shuixian, dan merujuk kepada proses yang sama dengan pemampatan (긴압).",
-    "ru": "Укладывание чайных листьев в форму и плотное прессование. Применяется для изготовления комковых чаёв, таких как кирпичи и лепёшки тёмного чая и Чжанпин Шуйсянь, и обозначает тот же процесс, что и плотное прессование (긴압)."
+    "ru": "Укладывание чайных листьев в форму и плотное прессование. Применяется для изготовления комковых чаёв, таких как кирпичи и лепёшки тёмного чая и Чжанпин Шуйсянь, и обозначает тот же процесс, что и плотное прессование (긴압).",
+    "de": "Teeblätter in eine Form geben und fest pressen. Es erzeugt Klumpentees wie Ziegel und Kuchen aus dunklem Tee und Zhangping Shuixian und bezeichnet denselben Vorgang wie die Kompression."
    }
   },
   {
@@ -1198,7 +1258,8 @@ window.TEAFaiGlossary = {
     "es": "Prensado de forma",
     "fr": "Pressage de forme",
     "ms": "Penekanan bentuk",
-    "ru": "Формовочное прессование"
+    "ru": "Формовочное прессование",
+    "de": "Formpressen"
    },
    "def": {
     "ko": "살청한 잎을 손바닥이나 틀로 눌러 납작한 모양으로 만드는 공정. 서호용정과 태평후괴가 대표적이며, 잎 모양을 균일하게 잡아 줍니다.",
@@ -1215,7 +1276,8 @@ window.TEAFaiGlossary = {
     "es": "Prensar las hojas tras la fijación para aplanarlas con la palma o un molde. El Xihu Longjing y el Taiping Houkui son ejemplos clásicos; da a las hojas una forma plana y uniforme.",
     "fr": "Presser les feuilles après la fixation pour les aplatir avec la paume ou un moule. Le Xihu Longjing et le Taiping Houkui en sont des exemples classiques ; les feuilles prennent une forme plate et régulière.",
     "ms": "Menekan daun yang telah dihentikan enzim supaya leper dengan tapak tangan atau acuan. Xihu Longjing dan Taiping Houkui ialah contoh klasiknya; daun menjadi leper dan seragam.",
-    "ru": "Прессование зафиксированных листьев ладонью или формой до плоского вида. Классические примеры — Сиху Лунцзин и Тайпин Хоукуй; листья приобретают ровную плоскую форму."
+    "ru": "Прессование зафиксированных листьев ладонью или формой до плоского вида. Классические примеры — Сиху Лунцзин и Тайпин Хоукуй; листья приобретают ровную плоскую форму.",
+    "de": "Die durch Kill-Green behandelten Blätter mit der Handfläche oder einer Form flach pressen. Xihu Longjing und Taiping Houkui sind klassische Beispiele; es gibt den Blättern eine gleichmäßig flache Form."
    }
   },
   {
@@ -1237,7 +1299,8 @@ window.TEAFaiGlossary = {
     "es": "Modelado",
     "fr": "Façonnage",
     "ms": "Pembentukan rupa",
-    "ru": "Формовка"
+    "ru": "Формовка",
+    "de": "Formen"
    },
    "def": {
     "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정. 기문홍차의 가는 모습과 남경우화차의 곧은 침 모양이 정형으로 완성됩니다.",
@@ -1254,7 +1317,8 @@ window.TEAFaiGlossary = {
     "es": "Dar a las hojas enrolladas una forma definida, fina y recta o redonda. El aspecto esbelto del té negro Keemun y la forma de aguja recta del té Yuhua de Nanjing se completan con este modelado.",
     "fr": "Donner aux feuilles roulées une forme définie, fine et droite ou ronde. L'allure élancée du thé noir Keemun et la forme d'aiguille droite du thé Yuhua de Nanjing sont achevées par ce façonnage.",
     "ms": "Menyelesaikan daun yang digulung menjadi bentuk tertentu — nipis dan lurus, atau bulat. Rupa langsing teh hitam Keemun dan bentuk jarum lurus teh Yuhua Nanjing disempurnakan melalui pembentukan ini.",
-    "ru": "Придание скрученным листьям заданной формы — тонкой и прямой или круглой. Стройный вид чёрного чая Кэймун и прямая игольчатая форма чая Юйхуа из Нанкина завершаются именно формовкой."
+    "ru": "Придание скрученным листьям заданной формы — тонкой и прямой или круглой. Стройный вид чёрного чая Кэймун и прямая игольчатая форма чая Юйхуа из Нанкина завершаются именно формовкой.",
+    "de": "Die gerollten Blätter in eine festgelegte Form bringen – dünn und gerade oder rund. Das schlanke Aussehen des Keemun-Schwarztees und die gerade Nadelform des Nanjing Yuhua werden durch das Formen vollendet."
    }
   },
   {
@@ -1276,7 +1340,8 @@ window.TEAFaiGlossary = {
     "es": "Primer secado",
     "fr": "Premier séchage",
     "ms": "Pengeringan pertama",
-    "ru": "Первая сушка"
+    "ru": "Первая сушка",
+    "de": "Erste Trocknung"
    },
    "def": {
     "ko": "제다에서 처음으로 잎을 말리는 단계. 수분을 크게 줄여 모양을 고정하고, 뒤의 재건(두 번째 건조)이나 덖음으로 이어집니다.",
@@ -1293,7 +1358,8 @@ window.TEAFaiGlossary = {
     "es": "La primera etapa de secado en la elaboración del té. Elimina gran parte de la humedad y fija la forma, para seguir con un segundo secado o el tostado en sartén.",
     "fr": "La première étape de séchage dans la fabrication du thé. Elle enlève une grande partie de l'humidité et fixe la forme, avant un second séchage ou une torréfaction à la poêle.",
     "ms": "Peringkat pengeringan pertama dalam pembuatan teh. Ia menyingkirkan sebahagian besar kelembapan dan menetapkan bentuk, kemudian diteruskan dengan pengeringan kedua atau sangrai kuali.",
-    "ru": "Первый этап сушки при производстве чая. Удаляет значительную часть влаги и фиксирует форму, после чего следует вторая сушка или обжаривание в котле."
+    "ru": "Первый этап сушки при производстве чая. Удаляет значительную часть влаги и фиксирует форму, после чего следует вторая сушка или обжаривание в котле.",
+    "de": "Die erste Trocknungsstufe der Teeherstellung. Sie entfernt einen Großteil der Feuchtigkeit und fixiert die Form und führt zu einer zweiten Trocknung oder Pfannenröstung."
    }
   },
   {
@@ -1315,7 +1381,8 @@ window.TEAFaiGlossary = {
     "es": "Segundo secado",
     "fr": "Second séchage",
     "ms": "Pengeringan kedua",
-    "ru": "Вторая сушка"
+    "ru": "Вторая сушка",
+    "de": "Zweite Trocknung"
    },
    "def": {
     "ko": "초건을 마친 잎을 다시 한 번 건조하는 단계. 남은 수분을 고르게 빼 향을 안정시키고 보관이 잘되게 합니다.",
@@ -1332,7 +1399,8 @@ window.TEAFaiGlossary = {
     "es": "Secar las hojas una vez más después del primer secado. Extrae la humedad restante de manera uniforme, estabiliza el aroma y ayuda a que el té se conserve bien.",
     "fr": "Sécher les feuilles une fois de plus après le premier séchage. Cela retire l'humidité restante de façon uniforme, stabilise l'arôme et aide le thé à bien se conserver.",
     "ms": "Mengeringkan daun sekali lagi selepas pengeringan pertama. Ia mengeluarkan baki kelembapan secara sekata, menstabilkan aroma dan membantu teh tahan disimpan.",
-    "ru": "Повторная сушка листьев после первой. Равномерно удаляет оставшуюся влагу, стабилизирует аромат и помогает чаю хорошо храниться."
+    "ru": "Повторная сушка листьев после первой. Равномерно удаляет оставшуюся влагу, стабилизирует аромат и помогает чаю хорошо храниться.",
+    "de": "Die Blätter nach der ersten Trocknung noch einmal trocknen. Sie zieht die restliche Feuchtigkeit gleichmäßig heraus, stabilisiert das Aroma und hilft dem Tee, gut haltbar zu bleiben."
    }
   },
   {
@@ -1354,7 +1422,8 @@ window.TEAFaiGlossary = {
     "es": "Primer horneado",
     "fr": "Première cuisson",
     "ms": "Pembakaran pertama",
-    "ru": "Первая прожарка"
+    "ru": "Первая прожарка",
+    "de": "Erstes Backen"
    },
    "def": {
     "ko": "준산은침 같은 황차에서 살청 뒤 처음 약한 불로 굽는 단계. 수분을 일부 줄인 뒤 종이에 싸서 민황으로 넘어갑니다.",
@@ -1371,7 +1440,8 @@ window.TEAFaiGlossary = {
     "es": "En tés amarillos como el Junshan Yinzhen, es el primer horneado suave tras la fijación. Reduce parte de la humedad antes de envolver las hojas en papel para el amarilleo sellado (menhuang).",
     "fr": "Dans les thés jaunes comme le Junshan Yinzhen, c'est la première cuisson douce après la fixation. Elle réduit une partie de l'humidité avant d'envelopper les feuilles dans du papier pour le jaunissement scellé (menhuang).",
     "ms": "Dalam teh kuning seperti Junshan Yinzhen, ini ialah pembakaran lembut pertama selepas kill-green. Ia mengurangkan sebahagian kelembapan sebelum daun dibalut kertas untuk penguningan tertutup (menhuang).",
-    "ru": "В жёлтых чаях, таких как Цзюньшань Иньчжэнь, это первая мягкая прожарка после фиксации. Она уменьшает часть влаги перед тем, как листья завернут в бумагу для закрытого пожелтения (мэньхуан)."
+    "ru": "В жёлтых чаях, таких как Цзюньшань Иньчжэнь, это первая мягкая прожарка после фиксации. Она уменьшает часть влаги перед тем, как листья завернут в бумагу для закрытого пожелтения (мэньхуан).",
+    "de": "Bei Gelben Tees wie Junshan Yinzhen das erste sanfte Backen nach dem Kill-Green. Es verringert etwas Feuchtigkeit, bevor die Blätter zum versiegelten Gelbwerden (Menhuang) in Papier gewickelt werden."
    }
   },
   {
@@ -1393,7 +1463,8 @@ window.TEAFaiGlossary = {
     "es": "Primera envoltura",
     "fr": "Premier enveloppement",
     "ms": "Balutan pertama",
-    "ru": "Первая обёртка"
+    "ru": "Первая обёртка",
+    "de": "Erstes Einwickeln"
    },
    "def": {
     "ko": "황차에서 초홍한 잎을 종이에 싸서 따뜻하게 두는 첫 번째 싸둠. 민황이 시작되는 단계로, 잎이 노랗게 변하며 순한 맛이 생깁니다.",
@@ -1410,7 +1481,8 @@ window.TEAFaiGlossary = {
     "es": "En el té amarillo, la primera envoltura en papel de las hojas ya horneadas una vez, para que reposen en caliente. Aquí comienza el amarilleo sellado (menhuang); las hojas se vuelven amarillas y se forma un sabor suave.",
     "fr": "Dans le thé jaune, le premier enveloppement dans du papier des feuilles déjà cuites une fois, pour les laisser reposer au chaud. C'est là que commence le jaunissement scellé (menhuang) ; les feuilles jaunissent et un goût doux se forme.",
     "ms": "Dalam teh kuning, balutan pertama daun yang telah dibakar kali pertama ke dalam kertas untuk berehat dalam keadaan hangat. Di sinilah penguningan tertutup (menhuang) bermula; daun menjadi kuning dan rasa lembut terbentuk.",
-    "ru": "В жёлтом чае — первая обёртка впервые прожаренных листьев в бумагу для тёплой выстойки. Здесь начинается закрытое пожелтение (мэньхуан); листья желтеют, и формируется мягкий вкус."
+    "ru": "В жёлтом чае — первая обёртка впервые прожаренных листьев в бумагу для тёплой выстойки. Здесь начинается закрытое пожелтение (мэньхуан); листья желтеют, и формируется мягкий вкус.",
+    "de": "Bei Gelbem Tee das erste Einwickeln der erstgebackenen Blätter in Papier, damit sie warm ruhen. Hier beginnt das versiegelte Gelbwerden (Menhuang); die Blätter werden gelb und ein milder Geschmack bildet sich."
    }
   },
   {
@@ -1432,7 +1504,8 @@ window.TEAFaiGlossary = {
     "es": "Rehorneado",
     "fr": "Recuisson",
     "ms": "Pembakaran semula",
-    "ru": "Повторная прожарка"
+    "ru": "Повторная прожарка",
+    "de": "Nachbacken"
    },
    "def": {
     "ko": "민황을 거친 잎을 다시 굽는 단계. 초홍 뒤 초포(민황)를 마친 잎의 수분을 더 줄이고 향을 다듬어 재포로 이어집니다.",
@@ -1449,7 +1522,8 @@ window.TEAFaiGlossary = {
     "es": "Hornear de nuevo las hojas tras el amarilleo sellado. Reduce aún más la humedad de las hojas que terminaron la primera envoltura (menhuang), refina el aroma y conduce a la segunda envoltura.",
     "fr": "Recuire les feuilles après le jaunissement scellé. Cela réduit encore l'humidité des feuilles ayant terminé le premier enveloppement (menhuang), affine l'arôme et mène au second enveloppement.",
     "ms": "Membakar daun semula selepas penguningan tertutup. Ia mengurangkan lagi kelembapan daun yang telah selesai balutan pertama (menhuang), menghaluskan aroma, dan membawa kepada balutan kedua.",
-    "ru": "Повторная прожарка листьев после закрытого пожелтения. Дополнительно снижает влажность листьев, завершивших первую обёртку (мэньхуан), утончает аромат и ведёт ко второй обёртке."
+    "ru": "Повторная прожарка листьев после закрытого пожелтения. Дополнительно снижает влажность листьев, завершивших первую обёртку (мэньхуан), утончает аромат и ведёт ко второй обёртке.",
+    "de": "Die Blätter nach dem versiegelten Gelbwerden erneut backen. Es verringert die Feuchtigkeit der Blätter, die das erste Einwickeln (Menhuang) abgeschlossen haben, weiter, verfeinert das Aroma und führt zum zweiten Einwickeln."
    }
   },
   {
@@ -1471,7 +1545,8 @@ window.TEAFaiGlossary = {
     "es": "Segunda envoltura",
     "fr": "Second enveloppement",
     "ms": "Balutan kedua",
-    "ru": "Вторая обёртка"
+    "ru": "Вторая обёртка",
+    "de": "Zweites Einwickeln"
    },
    "def": {
     "ko": "복홍을 마친 잎을 다시 종이에 싸 두는 단계. 민황을 한 번 더 진행해 황차 특유의 부드러운 단맛을 깊게 합니다.",
@@ -1488,7 +1563,8 @@ window.TEAFaiGlossary = {
     "es": "Volver a envolver en papel las hojas rehorneadas. El amarilleo sellado avanza una segunda ronda y profundiza la suave dulzura propia del té amarillo.",
     "fr": "Envelopper à nouveau dans du papier les feuilles recuites. Le jaunissement scellé se poursuit un second tour, approfondissant la douceur tendre propre au thé jaune.",
     "ms": "Membalut semula daun yang telah dibakar semula ke dalam kertas. Penguningan tertutup berjalan satu pusingan lagi, mendalamkan kemanisan lembut yang khas pada teh kuning.",
-    "ru": "Повторная обёртка повторно прожаренных листьев в бумагу. Закрытое пожелтение проходит второй круг, углубляя мягкую сладость, характерную для жёлтого чая."
+    "ru": "Повторная обёртка повторно прожаренных листьев в бумагу. Закрытое пожелтение проходит второй круг, углубляя мягкую сладость, характерную для жёлтого чая.",
+    "de": "Die nachgebackenen Blätter noch einmal in Papier wickeln. Das versiegelte Gelbwerden durchläuft eine zweite Runde und vertieft die weiche Süße, die für Gelben Tee typisch ist."
    }
   },
   {
@@ -1510,7 +1586,8 @@ window.TEAFaiGlossary = {
     "es": "Fuego final",
     "fr": "Feu final",
     "ms": "Api terakhir",
-    "ru": "Финальный огонь"
+    "ru": "Финальный огонь",
+    "de": "Schlussfeuerung"
    },
    "def": {
     "ko": "마지막에 충분히 불을 쐬어 건조를 마무리하는 공정. 준산은침의 마지막 단계로, 수분을 완전히 빼고 향을 고정합니다.",
@@ -1527,7 +1604,8 @@ window.TEAFaiGlossary = {
     "es": "El paso final que expone las hojas a fuego completo para terminar el secado. Es la última etapa del Junshan Yinzhen: extrae toda la humedad y fija el aroma.",
     "fr": "L'étape de clôture qui expose pleinement les feuilles au feu pour achever le séchage. C'est la dernière étape du Junshan Yinzhen : elle retire toute l'humidité et fixe l'arôme.",
     "ms": "Langkah penutup yang mendedahkan daun kepada api sepenuhnya untuk menyelesaikan pengeringan. Ia peringkat terakhir Junshan Yinzhen, mengeluarkan semua kelembapan dan menetapkan aroma.",
-    "ru": "Завершающий этап, при котором листья полностью прогревают огнём для окончания сушки. Это последняя стадия Цзюньшань Иньчжэнь: удаляет всю влагу и закрепляет аромат."
+    "ru": "Завершающий этап, при котором листья полностью прогревают огнём для окончания сушки. Это последняя стадия Цзюньшань Иньчжэнь: удаляет всю влагу и закрепляет аромат.",
+    "de": "Der abschließende Schritt, der die Blätter vollständig feuert, um die Trocknung zu vollenden. Er ist die letzte Stufe des Junshan Yinzhen, zieht alle Feuchtigkeit heraus und fixiert das Aroma."
    }
   },
   {
@@ -1549,7 +1627,8 @@ window.TEAFaiGlossary = {
     "es": "Duimen (apilado)",
     "fr": "Duimen (mise en tas)",
     "ms": "Duimen (penimbunan)",
-    "ru": "Дуймэнь (вылёживание в куче)"
+    "ru": "Дуймэнь (вылёживание в куче)",
+    "de": "Duimen (Aufhäufen)"
    },
    "def": {
     "ko": "육보차의 일차 가공 공정. 살청하고 처음 유념한 잎을 쌓아 덮어 두면 자체 열과 수분으로 잎이 무르게 익으며, 이후 다시 유념하고 건조합니다. 육보 특유의 부드러운 맛의 바탕이 됩니다.",
@@ -1566,7 +1645,8 @@ window.TEAFaiGlossary = {
     "es": "Etapa primaria del té Liubao. Tras la fijación y un primer enrollado, las hojas se apilan y se cubren; su propio calor y humedad las ablandan y maduran antes de un segundo enrollado y el secado. Es la base del sabor suave del Liubao.",
     "fr": "Étape primaire du thé Liubao. Après la fixation et un premier roulage, les feuilles sont mises en tas et couvertes ; leur propre chaleur et humidité les attendrissent et les mûrissent avant un second roulage et le séchage. C'est la base du goût doux du Liubao.",
     "ms": "Langkah pemprosesan utama teh Liubao. Selepas kill-green dan gulungan pertama, daun ditimbun dan ditutup; haba dan kelembapannya sendiri melembutkan dan mematangkannya, kemudian digulung semula dan dikeringkan. Inilah asas rasa lembut Liubao.",
-    "ru": "Этап первичной обработки чая Любао. После фиксации и первой скрутки листья складывают в кучу и накрывают; собственное тепло и влага смягчают и дозревают их, затем следует вторая скрутка и сушка. Это основа мягкого вкуса Любао."
+    "ru": "Этап первичной обработки чая Любао. После фиксации и первой скрутки листья складывают в кучу и накрывают; собственное тепло и влага смягчают и дозревают их, затем следует вторая скрутка и сушка. Это основа мягкого вкуса Любао.",
+    "de": "Ein Schritt der Primärverarbeitung des Liubao-Tees. Nach Kill-Green und einem ersten Rollen werden die Blätter aufgehäuft und abgedeckt; ihre eigene Wärme und Feuchtigkeit machen sie vor einem zweiten Rollen und Trocknen weich und mild. Es legt die Grundlage für Liubaos glatten Geschmack."
    }
   },
   {
@@ -1588,7 +1668,8 @@ window.TEAFaiGlossary = {
     "es": "Vaporizado y prensado",
     "fr": "Vaporisation et pressage",
     "ms": "Pengukusan dan penekanan",
-    "ru": "Пропаривание и прессование"
+    "ru": "Пропаривание и прессование",
+    "de": "Dampfpressen"
    },
    "def": {
     "ko": "육보차 정제 공정. 악퇴를 마친 차를 증기로 쪄서 부드럽게 한 뒤 대나무 광주리에 눌러 담는 것으로, 광주리째 진화(숙성)시켜 출하합니다.",
@@ -1605,7 +1686,8 @@ window.TEAFaiGlossary = {
     "es": "Etapa de refinado del té Liubao. Tras el apilado húmedo, el té se vaporiza para ablandarlo y se prensa en cestas de bambú, en las que envejece antes de su envío.",
     "fr": "Étape d'affinage du thé Liubao. Après la mise en tas humide, le thé est passé à la vapeur pour l'assouplir puis pressé dans des paniers de bambou, où il vieillit avant l'expédition.",
     "ms": "Langkah penyempurnaan teh Liubao. Selepas penimbunan basah, teh dikukus untuk melembutkannya lalu ditekan ke dalam bakul buluh, dan diperam di dalam bakul itu sebelum dihantar.",
-    "ru": "Этап отделки чая Любао. После влажного скирдования чай пропаривают для смягчения и прессуют в бамбуковые корзины, в которых он и выдерживается перед отправкой."
+    "ru": "Этап отделки чая Любао. После влажного скирдования чай пропаривают для смягчения и прессуют в бамбуковые корзины, в которых он и выдерживается перед отправкой.",
+    "de": "Ein Veredelungsschritt des Liubao-Tees. Nach dem feuchten Häufen wird der Tee gedämpft, um ihn weich zu machen, und in Bambuskörbe gepresst, in denen er vor dem Versand reift (Chen Hua)."
    }
   },
   {
@@ -1627,7 +1709,8 @@ window.TEAFaiGlossary = {
     "es": "Banpian (separación de la hoja)",
     "fr": "Banpian (séparation des feuilles)",
     "ms": "Banpian (pengasingan daun)",
-    "ru": "Баньпянь (отделение листа)"
+    "ru": "Баньпянь (отделение листа)",
+    "de": "Banpian (Blatttrennung)"
    },
    "def": {
     "ko": "육안과편의 첫 공정. 싹과 줄기를 떼어 내고 잎사귀(편)만 골라 남기는 일로, 잎만으로 만드는 과편차의 출발점입니다.",
@@ -1644,7 +1727,8 @@ window.TEAFaiGlossary = {
     "es": "El primer paso del Lu'an Guapian. Se retiran los brotes y los tallos y se conservan solo las láminas de las hojas (pian), el punto de partida de este té hecho únicamente de hojas.",
     "fr": "La première étape du Lu'an Guapian. On retire les bourgeons et les tiges pour ne garder que les limbes des feuilles (pian) — le point de départ de ce thé fait uniquement de feuilles.",
     "ms": "Langkah pertama Lu'an Guapian. Pucuk dan tangkai dibuang dan hanya helai daun (pian) dikekalkan — titik permulaan teh yang dibuat daripada daun semata-mata ini.",
-    "ru": "Первый этап Луань Гуапянь. Почки и стебли удаляют, оставляя только листовые пластинки (пянь), — это отправная точка чая, изготавливаемого только из листьев."
+    "ru": "Первый этап Луань Гуапянь. Почки и стебли удаляют, оставляя только листовые пластинки (пянь), — это отправная точка чая, изготавливаемого только из листьев.",
+    "de": "Der erste Schritt des Lu'an Guapian. Knospen und Stiele werden entfernt und nur die Blattspreiten (Pian) behalten – der Ausgangspunkt dieses Tees, der nur aus Blättern besteht."
    }
   },
   {
@@ -1666,7 +1750,8 @@ window.TEAFaiGlossary = {
     "es": "Maohuo (primer fuego)",
     "fr": "Maohuo (premier feu)",
     "ms": "Maohuo (api pertama)",
-    "ru": "Маохуо (первый огонь)"
+    "ru": "Маохуо (первый огонь)",
+    "de": "Maohuo (erstes Feuer)"
    },
    "def": {
     "ko": "육안과편을 숯불로 구울 때의 첫 번째 불. 홍배의 첫 단계로, 잎의 수분을 줄이며 시작합니다.",
@@ -1683,7 +1768,8 @@ window.TEAFaiGlossary = {
     "es": "El primero de los fuegos de carbón para el Lu'an Guapian. Abre el tostado (hongbei) reduciendo la humedad de las hojas.",
     "fr": "Le premier des feux de charbon pour le Lu'an Guapian. Il ouvre la torréfaction (hongbei) en réduisant l'humidité des feuilles.",
     "ms": "Api arang pertama untuk Lu'an Guapian. Ia membuka pemanggangan (hongbei) dengan mengurangkan kelembapan daun.",
-    "ru": "Первый из угольных огней для Луань Гуапянь. Открывает обжарку (хунбэй), уменьшая влажность листьев."
+    "ru": "Первый из угольных огней для Луань Гуапянь. Открывает обжарку (хунбэй), уменьшая влажность листьев.",
+    "de": "Die erste der Holzkohlefeuerungen für Lu'an Guapian. Sie eröffnet die Röstung (Hongbei) und verringert die Feuchtigkeit der Blätter."
    }
   },
   {
@@ -1705,7 +1791,8 @@ window.TEAFaiGlossary = {
     "es": "Xiaohuo (fuego pequeño)",
     "fr": "Xiaohuo (petit feu)",
     "ms": "Xiaohuo (api kecil)",
-    "ru": "Сяохуо (малый огонь)"
+    "ru": "Сяохуо (малый огонь)",
+    "de": "Xiaohuo (kleines Feuer)"
    },
    "def": {
     "ko": "육안과편 홍배의 두 번째 불. 모화보다 약한 불로 천천히 말려 잎의 향을 끌어올립니다.",
@@ -1722,7 +1809,8 @@ window.TEAFaiGlossary = {
     "es": "El segundo fuego en el tostado del Lu'an Guapian. Un fuego más suave que el maohuo seca las hojas lentamente y realza su aroma.",
     "fr": "Le deuxième feu de la torréfaction du Lu'an Guapian. Un feu plus doux que le maohuo sèche lentement les feuilles et relève leur arôme.",
     "ms": "Api kedua dalam pemanggangan Lu'an Guapian. Api yang lebih lembut daripada maohuo mengeringkan daun secara perlahan dan menaikkan aromanya.",
-    "ru": "Второй огонь в обжарке Луань Гуапянь. Более мягкий, чем маохуо, огонь медленно сушит листья и поднимает их аромат."
+    "ru": "Второй огонь в обжарке Луань Гуапянь. Более мягкий, чем маохуо, огонь медленно сушит листья и поднимает их аромат.",
+    "de": "Die zweite Feuerung in der Röstung des Lu'an Guapian. Ein sanfteres Feuer als Maohuo trocknet die Blätter langsam und hebt ihr Aroma."
    }
   },
   {
@@ -1744,7 +1832,8 @@ window.TEAFaiGlossary = {
     "es": "Laohuo (fuego viejo)",
     "fr": "Laohuo (feu ancien)",
     "ms": "Laohuo (api lama)",
-    "ru": "Лаохуо (старый огонь)"
+    "ru": "Лаохуо (старый огонь)",
+    "de": "Laohuo (altes Feuer)"
    },
    "def": {
     "ko": "육안과편 홍배의 마지막 불. 대나무 광주리에 잎을 담아 가장 센 숯불로 단번에 구워내 과편 특유의 향을 입힙니다.",
@@ -1761,7 +1850,8 @@ window.TEAFaiGlossary = {
     "es": "El último fuego en el tostado del Lu'an Guapian. Las hojas en una cesta de bambú se tuestan de una vez sobre el fuego de carbón más fuerte, dando al Guapian su aroma característico.",
     "fr": "Le dernier feu de la torréfaction du Lu'an Guapian. Les feuilles, dans un panier de bambou, sont torréfiées d'un coup sur le feu de charbon le plus fort, ce qui donne au Guapian son arôme signature.",
     "ms": "Api terakhir dalam pemanggangan Lu'an Guapian. Daun dalam bakul buluh dipanggang sekali gus di atas api arang paling kuat, memberikan Guapian aroma istimewanya.",
-    "ru": "Последний огонь в обжарке Луань Гуапянь. Листья в бамбуковой корзине обжаривают сразу на самом сильном угольном огне, что даёт Гуапяню его фирменный аромат."
+    "ru": "Последний огонь в обжарке Луань Гуапянь. Листья в бамбуковой корзине обжаривают сразу на самом сильном угольном огне, что даёт Гуапяню его фирменный аромат.",
+    "de": "Die letzte Feuerung in der Röstung des Lu'an Guapian. Die Blätter werden in einem Bambuskorb auf einmal über dem stärksten Holzkohlefeuer geröstet, was Guapian sein charakteristisches Aroma gibt."
    }
   },
   {
@@ -1783,7 +1873,8 @@ window.TEAFaiGlossary = {
     "es": "Fahua (floración)",
     "fr": "Fahua (floraison)",
     "ms": "Fahua (pembungaan)",
-    "ru": "Фахуа (цветение)"
+    "ru": "Фахуа (цветение)",
+    "de": "Fahua (Ausblühen)"
    },
    "def": {
     "ko": "복전차 등 흑차를 일정한 온도와 습도에서 건조·숙성할 때 금화균이 꽃처럼 피어나는 공정. 금화가 많을수록 좋다고 보며, 부드럽고 순한 맛을 냅니다.",
@@ -1800,7 +1891,8 @@ window.TEAFaiGlossary = {
     "es": "En tés oscuros como el Fuzhuan, la etapa en que el hongo de la flor dorada florece como flores mientras el té se seca y madura a una temperatura y humedad fijas. Cuantas más flores doradas, mejor se considera, y aportan un sabor suave y meloso.",
     "fr": "Dans les thés sombres comme le Fuzhuan, l'étape où le champignon à fleurs dorées fleurit comme des fleurs pendant que le thé sèche et mûrit à température et humidité contrôlées. Plus il y a de fleurs dorées, mieux c'est jugé, et elles donnent un goût doux et moelleux.",
     "ms": "Dalam teh gelap seperti Fuzhuan, peringkat apabila kulat bunga emas mekar seperti bunga semasa teh kering dan matang pada suhu dan kelembapan tertentu. Lebih banyak bunga emas dianggap lebih baik, dan ia memberi rasa yang lembut dan halus.",
-    "ru": "В тёмных чаях, таких как Фучжуань, это этап, когда грибок «золотые цветы» расцветает, пока чай сохнет и зреет при заданной температуре и влажности. Чем больше золотых цветов, тем лучше считается чай; они дают мягкий, округлый вкус."
+    "ru": "В тёмных чаях, таких как Фучжуань, это этап, когда грибок «золотые цветы» расцветает, пока чай сохнет и зреет при заданной температуре и влажности. Чем больше золотых цветов, тем лучше считается чай; они дают мягкий, округлый вкус.",
+    "de": "Bei dunklen Tees wie Fuzhuan die Phase, in der der Goldblumen-Pilz während des Trocknens und Reifens des Tees bei festgelegter Temperatur und Luftfeuchtigkeit wie Blüten erblüht. Mehr Goldblumen gelten als besser, und sie geben einen weichen, milden Geschmack."
    }
   },
   {
@@ -1822,7 +1914,8 @@ window.TEAFaiGlossary = {
     "es": "Tres frituras, tres enrollados",
     "fr": "Trois torréfactions, trois roulages",
     "ms": "Tiga sangai, tiga gulung",
-    "ru": "Три обжарки, три скрутки"
+    "ru": "Три обжарки, три скрутки",
+    "de": "Dreimal rösten, dreimal rollen"
    },
    "def": {
     "ko": "몽정감로 같은 고급 녹차의 전통 제법. 솥에서 세 번 덖고(삼초) 세 번 비비는(삼유) 과정을 거쳐 잎을 곱고 균일하게 만듭니다.",
@@ -1839,7 +1932,8 @@ window.TEAFaiGlossary = {
     "es": "Una técnica tradicional para tés verdes finos como el Mengding Ganlu. Las hojas se tuestan en sartén tres veces (san chao) y se enrollan tres veces (san rou), quedando finas y uniformes.",
     "fr": "Une technique traditionnelle pour les thés verts fins comme le Mengding Ganlu. Les feuilles sont torréfiées à la poêle trois fois (san chao) et roulées trois fois (san rou), ce qui les rend fines et régulières.",
     "ms": "Teknik tradisional untuk teh hijau halus seperti Mengding Ganlu. Daun disangai dalam kuali tiga kali (san chao) dan digulung tiga kali (san rou), menjadikannya halus dan sekata.",
-    "ru": "Традиционный приём для тонких зелёных чаёв, таких как Мэндин Ганьлу. Листья трижды обжаривают в котле (сань чао) и трижды скручивают (сань жоу), делая их тонкими и ровными."
+    "ru": "Традиционный приём для тонких зелёных чаёв, таких как Мэндин Ганьлу. Листья трижды обжаривают в котле (сань чао) и трижды скручивают (сань жоу), делая их тонкими и ровными.",
+    "de": "Eine traditionelle Technik für feine Grüntees wie Mengding Ganlu. Die Blätter werden dreimal in der Pfanne geröstet (San Chao) und dreimal gerollt (San Rou), was sie fein und gleichmäßig macht."
    }
   },
   {
@@ -1861,7 +1955,8 @@ window.TEAFaiGlossary = {
     "es": "Xunzhi (perfumado con flores)",
     "fr": "Xunzhi (parfumage aux fleurs)",
     "ms": "Xunzhi (pewangi bunga)",
-    "ru": "Сюньчжи (ароматизация цветами)"
+    "ru": "Сюньчжи (ароматизация цветами)",
+    "de": "Xunzhi (Blütenbeduftung)"
    },
    "def": {
     "ko": "찻잎과 생화를 층층이 겹쳐 쌓아 꽃향이 잎에 배게 하는 전통 가향법. 자스민차가 대표적이며, 꽃을 갈아 넣으며 여러 차례 반복하면 향이 깊어집니다.",
@@ -1878,7 +1973,8 @@ window.TEAFaiGlossary = {
     "es": "El método tradicional de perfumado que alterna capas de hojas de té y flores frescas para que las hojas absorban el aroma floral. El té de jazmín es el ejemplo clásico; repetir el proceso con flores frescas profundiza la fragancia.",
     "fr": "La méthode traditionnelle de parfumage qui alterne des couches de feuilles de thé et de fleurs fraîches pour que les feuilles absorbent le parfum floral. Le thé au jasmin en est l'exemple classique ; répéter le processus avec des fleurs fraîches approfondit le parfum.",
     "ms": "Kaedah pewangian tradisional yang melapiskan daun teh dengan bunga segar supaya daun menyerap bau bunga. Teh melati ialah contoh klasiknya; mengulangi proses dengan bunga segar mendalamkan lagi keharumannya.",
-    "ru": "Традиционный способ ароматизации: чайные листья переслаивают свежими цветами, чтобы листья впитали цветочный аромат. Классический пример — жасминовый чай; повторение процесса со свежими цветами углубляет аромат."
+    "ru": "Традиционный способ ароматизации: чайные листья переслаивают свежими цветами, чтобы листья впитали цветочный аромат. Классический пример — жасминовый чай; повторение процесса со свежими цветами углубляет аромат.",
+    "de": "Die traditionelle Beduftungsmethode, Teeblätter mit frischen Blüten zu schichten, damit die Blätter den Blütenduft aufnehmen. Jasmintee ist das klassische Beispiel; die Wiederholung des Vorgangs mit frischen Blüten vertieft den Duft."
    }
   },
   {
@@ -1900,7 +1996,8 @@ window.TEAFaiGlossary = {
     "es": "Molino de piedra",
     "fr": "Meule de pierre",
     "ms": "Pengisar batu",
-    "ru": "Каменная мельница"
+    "ru": "Каменная мельница",
+    "de": "Steinmühle"
    },
    "def": {
     "ko": "텐차를 가루로 가는 돌 맷돌. 천천히 갈아야 열이 오르지 않아 말차의 색과 향이 상하지 않으며, 한 시간에 수십 그램밖에 못 갈 만큼 느립니다.",
@@ -1917,7 +2014,8 @@ window.TEAFaiGlossary = {
     "es": "El molino de piedra que muele el tencha hasta convertirlo en polvo. Moler despacio evita que suba el calor, de modo que el color y el aroma del matcha no se dañan; es tan lento que solo muele unas decenas de gramos por hora.",
     "fr": "La meule de pierre qui moud le tencha en poudre. Moudre lentement empêche la chaleur de monter, de sorte que la couleur et l'arôme du matcha ne sont pas altérés — elle est si lente qu'elle ne moud que quelques dizaines de grammes par heure.",
     "ms": "Pengisar batu yang mengisar tencha menjadi serbuk. Mengisar perlahan menghalang haba daripada naik, jadi warna dan aroma matcha tidak rosak — ia sangat perlahan sehingga hanya beberapa puluh gram dikisar sejam.",
-    "ru": "Каменная мельница, перемалывающая тэнтя в порошок. Медленный помол не даёт подняться теплу, поэтому цвет и аромат матча не страдают, — она настолько медленная, что перемалывает лишь несколько десятков граммов в час."
+    "ru": "Каменная мельница, перемалывающая тэнтя в порошок. Медленный помол не даёт подняться теплу, поэтому цвет и аромат матча не страдают, — она настолько медленная, что перемалывает лишь несколько десятков граммов в час.",
+    "de": "Die Steinmühle, die Tencha zu Pulver mahlt. Langsames Mahlen verhindert, dass Hitze aufsteigt, sodass Farbe und Aroma des Matcha nicht geschädigt werden – sie ist so langsam, dass nur wenige Dutzend Gramm pro Stunde gemahlen werden."
    }
   },
   {
@@ -1939,7 +2037,8 @@ window.TEAFaiGlossary = {
     "es": "Horno de las siete estrellas",
     "fr": "Fourneau aux sept étoiles",
     "ms": "Dapur tujuh bintang",
-    "ru": "Печь «семь звёзд»"
+    "ru": "Печь «семь звёзд»",
+    "de": "Sieben-Sterne-Ofen"
    },
    "def": {
     "ko": "안화흑차를 소나무 연기로 건조할 때 쓰는 전통 화로. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
@@ -1956,7 +2055,8 @@ window.TEAFaiGlossary = {
     "es": "El horno tradicional usado para secar el té oscuro de Anhua con humo de pino. Siete aberturas controlan el fuego y el humo para que las hojas adquieran un aroma a humo de pino (song yan xiang).",
     "fr": "Le fourneau traditionnel utilisé pour sécher le thé sombre d'Anhua à la fumée de pin. Sept ouvertures contrôlent le feu et la fumée afin que les feuilles prennent un arôme de fumée de pin (song yan xiang).",
     "ms": "Dapur tradisional yang digunakan untuk mengeringkan teh gelap Anhua dengan asap pain. Tujuh bukaan mengawal api dan asap supaya daun menyerap aroma asap pain (song yan xiang).",
-    "ru": "Традиционная печь для сушки аньхуаского тёмного чая сосновым дымом. Семь отверстий регулируют огонь и дым, чтобы листья приобрели аромат соснового дыма (сун янь сян)."
+    "ru": "Традиционная печь для сушки аньхуаского тёмного чая сосновым дымом. Семь отверстий регулируют огонь и дым, чтобы листья приобрели аромат соснового дыма (сун янь сян).",
+    "de": "Der traditionelle Ofen, mit dem Anhua-Dunkeltee mit Kiefernrauch getrocknet wird. Sieben Öffnungen steuern Feuer und Rauch, sodass die Blätter ein Kiefernraucharoma (Song Yan Xiang) annehmen."
    }
   },
   {
@@ -1978,7 +2078,8 @@ window.TEAFaiGlossary = {
     "es": "Un brote y una hoja",
     "fr": "un bourgeon et une feuille",
     "ms": "One bud and one leaf",
-    "ru": "Одна почка и один лист (и я и е)"
+    "ru": "Одна почка и один лист (и я и е)",
+    "de": "Eine Knospe und ein Blatt"
    },
    "def": {
     "ko": "싹 하나에 잎 하나를 딴 고급 채엽 기준. 어린잎의 부드러움과 또렷한 향을 함께 얻습니다.",
@@ -1995,7 +2096,8 @@ window.TEAFaiGlossary = {
     "es": "Un estándar de recolección fino: un brote con una hoja. Conserva la ternura del crecimiento joven junto con un aroma más definido.",
     "fr": "Un standard de cueillette fine : un bourgeon accompagné d'une feuille. Il conserve la tendreté des jeunes pousses avec un parfum plus net.",
     "ms": "Piawaian petikan yang halus: satu tunas dengan satu daun. Ia mengekalkan kelembutan pertumbuhan muda dengan aroma yang lebih jelas.",
-    "ru": "Высокий стандарт сбора: одна почка с одним листом. Он сохраняет нежность молодого побега и даёт более чистый аромат."
+    "ru": "Высокий стандарт сбора: одна почка с одним листом. Он сохраняет нежность молодого побега и даёт более чистый аромат.",
+    "de": "Ein feiner Pflückstandard: eine Knospe mit einem Blatt. Er bewahrt die Zartheit des jungen Triebs mit klarerem Aroma."
    }
   },
   {
@@ -2017,7 +2119,8 @@ window.TEAFaiGlossary = {
     "es": "Brote único",
     "fr": "bourgeon seul",
     "ms": "Single bud",
-    "ru": "Одиночная почка (дань я)"
+    "ru": "Одиночная почка (дань я)",
+    "de": "Einzelknospe"
    },
    "def": {
     "ko": "잎이 펴지기 전 싹만 딴 것. 백호은침처럼 귀하고 여린 맛이 납니다.",
@@ -2034,7 +2137,8 @@ window.TEAFaiGlossary = {
     "es": "Recolectar solo el brote sin abrir. Produce tés raros y delicados como el Baihao Yinzhen (Aguja de Plata).",
     "fr": "Cueillir uniquement le bourgeon non encore ouvert. Il donne des thés rares et délicats comme le Baihao Yinzhen (Aiguille d'argent).",
     "ms": "Memetik hanya tunas yang belum terbuka. Ia menghasilkan teh yang jarang dan halus seperti Baihao Yinzhen (Silver Needle).",
-    "ru": "Сбор только нераскрывшейся почки. Из неё делают редкие, деликатные чаи, такие как Байхао Иньчжэнь (Серебряные иглы)."
+    "ru": "Сбор только нераскрывшейся почки. Из неё делают редкие, деликатные чаи, такие как Байхао Иньчжэнь (Серебряные иглы).",
+    "de": "Nur die ungeöffnete Knospe pflücken. Es erzeugt seltene, feine Tees wie Baihao Yinzhen (Silbernadel)."
    }
   },
   {
@@ -2056,7 +2160,8 @@ window.TEAFaiGlossary = {
     "es": "Variedad de hoja grande",
     "fr": "variété à grandes feuilles",
     "ms": "Varieti daun besar",
-    "ru": "Крупнолистовой сорт (да е чжун)"
+    "ru": "Крупнолистовой сорт (да е чжун)",
+    "de": "Großblättrige Sorte"
    },
    "def": {
     "ko": "잎이 큰 차나무 품종군. 윈난과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
@@ -2073,7 +2178,8 @@ window.TEAFaiGlossary = {
     "es": "Variedades de té de hojas grandes, comunes en Yunnan y Assam. Producen tés fuertes y con mucho cuerpo.",
     "fr": "Variétés de théier à grandes feuilles, fréquentes au Yunnan et en Assam. Elles donnent des thés forts et corsés.",
     "ms": "Varieti teh berdaun besar, biasa ditemui di Yunnan dan Assam. Ia menghasilkan teh yang kuat dan penuh badan.",
-    "ru": "Сорта чайного растения с крупными листьями, распространённые в Юньнани и Ассаме. Они дают крепкие, полнотелые чаи."
+    "ru": "Сорта чайного растения с крупными листьями, распространённые в Юньнани и Ассаме. Они дают крепкие, полнотелые чаи.",
+    "de": "Teesorten mit großen Blättern, verbreitet in Yunnan und Assam. Sie ergeben starke, vollmundige Tees."
    }
   },
   {
@@ -2095,7 +2201,8 @@ window.TEAFaiGlossary = {
     "es": "Variedad de hoja pequeña",
     "fr": "variété à petites feuilles",
     "ms": "Varieti daun kecil",
-    "ru": "Мелколистовой сорт (сяо е чжун)"
+    "ru": "Мелколистовой сорт (сяо е чжун)",
+    "de": "Kleinblättrige Sorte"
    },
    "def": {
     "ko": "잎이 작은 차나무 품종군. 대만 우롱과 중국 강남의 녹차에 많고, 섬세한 향이 특징입니다.",
@@ -2112,7 +2219,8 @@ window.TEAFaiGlossary = {
     "es": "Variedades de té de hojas pequeñas, comunes en los oolongs de Taiwán y los tés verdes de Jiangnan. Se aprecian por su aroma delicado.",
     "fr": "Variétés de théier à petites feuilles, fréquentes dans les oolongs de Taïwan et les thés verts du Jiangnan. Elles sont prisées pour leur parfum délicat.",
     "ms": "Varieti teh berdaun kecil, biasa ditemui pada oolong Taiwan dan teh hijau Jiangnan. Ia dihargai kerana aromanya yang halus.",
-    "ru": "Сорта чайного растения с мелкими листьями, распространённые в тайваньских улунах и зелёных чаях Цзяннани. Их ценят за деликатный аромат."
+    "ru": "Сорта чайного растения с мелкими листьями, распространённые в тайваньских улунах и зелёных чаях Цзяннани. Их ценят за деликатный аромат.",
+    "de": "Teesorten mit kleinen Blättern, verbreitet bei taiwanesischen Oolongs und Grüntees aus Jiangnan. Sie werden für ihr feines Aroma geschätzt."
    }
   },
   {
@@ -2134,7 +2242,8 @@ window.TEAFaiGlossary = {
     "es": "Assamica",
     "fr": "assamica",
     "ms": "Assamica",
-    "ru": "Ассамика (Camellia sinensis var. assamica)"
+    "ru": "Ассамика (Camellia sinensis var. assamica)",
+    "de": "Assamica"
    },
    "def": {
     "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카). 인도 아쌈과 윈난 차의 뿌리입니다.",
@@ -2151,7 +2260,8 @@ window.TEAFaiGlossary = {
     "es": "La variedad de hoja grande de la planta del té, Camellia sinensis var. assamica. Es la raíz de los tés de Assam y de Yunnan.",
     "fr": "La variété à grandes feuilles du théier, Camellia sinensis var. assamica. Elle est à l'origine des thés d'Assam et du Yunnan.",
     "ms": "Varieti daun besar bagi tumbuhan teh, Camellia sinensis var. assamica. Ia adalah asal usul teh Assam dan Yunnan.",
-    "ru": "Крупнолистовая разновидность чайного растения, Camellia sinensis var. assamica. Это основа чаёв Ассама и Юньнани."
+    "ru": "Крупнолистовая разновидность чайного растения, Camellia sinensis var. assamica. Это основа чаёв Ассама и Юньнани.",
+    "de": "Die großblättrige Varietät der Teepflanze, Camellia sinensis var. assamica. Sie ist die Wurzel der Tees aus Assam und Yunnan."
    }
   },
   {
@@ -2173,7 +2283,8 @@ window.TEAFaiGlossary = {
     "es": "Mingqian (antes de Qingming)",
     "fr": "mingqian (avant Qingming)",
     "ms": "Mingqian",
-    "ru": "Минцянь (до Цинмина)"
+    "ru": "Минцянь (до Цинмина)",
+    "de": "Mingqian (vor Qingming)"
    },
    "def": {
     "ko": "청명(4월 초) 전에 딴 차. 겨울을 난 첫 싹이라 양이 적고 값이 높으며 맛이 여립니다.",
@@ -2190,7 +2301,8 @@ window.TEAFaiGlossary = {
     "es": "Té recogido antes de la festividad de Qingming, a principios de abril. Los primeros brotes tras el invierno son escasos, caros y tiernos.",
     "fr": "Thé cueilli avant la fête de Qingming, au début d'avril. Les premiers bourgeons après l'hiver sont rares, coûteux et tendres.",
     "ms": "Teh yang dipetik sebelum perayaan Qingming pada awal April. Tunas pertama selepas musim sejuk ini sukar diperoleh, mahal dan lembut.",
-    "ru": "Чай, собранный до праздника Цинмин в начале апреля. Первые почки после зимы редки, дороги и нежны."
+    "ru": "Чай, собранный до праздника Цинмин в начале апреля. Первые почки после зимы редки, дороги и нежны.",
+    "de": "Tee, der vor dem Qingming-Fest Anfang April gepflückt wird. Die ersten Knospen nach dem Winter sind knapp, kostbar und zart."
    }
   },
   {
@@ -2212,7 +2324,8 @@ window.TEAFaiGlossary = {
     "es": "Yuqian (antes de Guyu)",
     "fr": "yuqian (avant Guyu)",
     "ms": "Yuqian",
-    "ru": "Юйцянь (до Гуюя)"
+    "ru": "Юйцянь (до Гуюя)",
+    "de": "Yuqian (vor Guyu)"
    },
    "def": {
     "ko": "곡우 전에 딴 차를 가리키는 말로, 한국에서는 첫물차의 이름으로 널리 쓰입니다. 중국에서는 청명과 곡우 사이에 딴 차를 말합니다.",
@@ -2229,7 +2342,8 @@ window.TEAFaiGlossary = {
     "es": "Té recogido antes de Guyu (la Lluvia de Grano). En Corea, el término designa la primera cosecha en sí; en China, el té recogido entre Qingming y Guyu.",
     "fr": "Thé cueilli avant Guyu (la Pluie des grains). En Corée, le mot désigne la première récolte elle-même ; en Chine, il désigne le thé cueilli entre Qingming et Guyu.",
     "ms": "Teh yang dipetik sebelum Guyu (Hujan Bijirin). Di Korea, perkataan ini merujuk kepada petikan pertama itu sendiri; di China, ia bermaksud teh yang dipetik antara Qingming dan Guyu.",
-    "ru": "Чай, собранный до Гуюя («Хлебных дождей»). В Корее этим словом называют сам первый сбор; в Китае — чай, собранный между Цинмином и Гуюем."
+    "ru": "Чай, собранный до Гуюя («Хлебных дождей»). В Корее этим словом называют сам первый сбор; в Китае — чай, собранный между Цинмином и Гуюем.",
+    "de": "Tee, der vor Guyu (Kornregen) gepflückt wird. In Korea bezeichnet das Wort die erste Pflückung selbst; in China bedeutet es Tee, der zwischen Qingming und Guyu gepflückt wird."
    }
   },
   {
@@ -2251,7 +2365,8 @@ window.TEAFaiGlossary = {
     "es": "Té de primavera",
     "fr": "thé de printemps",
     "ms": "Spring tea",
-    "ru": "Весенний чай (чунь ча)"
+    "ru": "Весенний чай (чунь ча)",
+    "de": "Frühlingstee"
    },
    "def": {
     "ko": "봄에 딴 차의 총칭. 겨울 동안 뿌리에 쌓인 성분 덕에 향과 감칠맛이 가장 좋다고 여깁니다.",
@@ -2268,7 +2383,8 @@ window.TEAFaiGlossary = {
     "es": "El té recogido en primavera en general. Se dice que los nutrientes acumulados durante el invierno le dan el mejor aroma y umami del año.",
     "fr": "Thé cueilli au printemps en général. Les nutriments accumulés pendant l'hiver lui donneraient le meilleur parfum et le meilleur umami de l'année.",
     "ms": "Teh yang dipetik pada musim bunga secara umum. Nutrien yang tersimpan sepanjang musim sejuk dikatakan memberinya aroma dan umami terbaik dalam setahun.",
-    "ru": "Чай весеннего сбора в целом. Считается, что питательные вещества, накопленные за зиму, дают ему лучший аромат и умами в году."
+    "ru": "Чай весеннего сбора в целом. Считается, что питательные вещества, накопленные за зиму, дают ему лучший аромат и умами в году.",
+    "de": "Tee, der allgemein im Frühling gepflückt wird. Die über den Winter gespeicherten Nährstoffe sollen ihm das feinste Aroma und Umami des Jahres geben."
    }
   },
   {
@@ -2290,7 +2406,8 @@ window.TEAFaiGlossary = {
     "es": "Té de árboles viejos",
     "fr": "thé d'arbres anciens",
     "ms": "Old-tree tea",
-    "ru": "Чай со старых деревьев (гу шу ча)"
+    "ru": "Чай со старых деревьев (гу шу ча)",
+    "de": "Altbaumtee"
    },
    "def": {
     "ko": "수령이 오래된 차나무에서 딴 잎으로 만든 차. 보이차에서 귀하게 치며, 깊고 부드러운 맛을 냅니다.",
@@ -2307,7 +2424,8 @@ window.TEAFaiGlossary = {
     "es": "Té procedente de árboles de té viejos y longevos. Muy apreciado en el pu-erh, produce una infusión profunda y suave.",
     "fr": "Thé issu de théiers âgés et de longue vie. Très estimé pour le pu-erh, il donne une infusion profonde et douce.",
     "ms": "Teh daripada pokok teh tua yang telah lama hidup. Dihargai dalam pu-erh, ia menghasilkan bancuhan yang mendalam dan licin.",
-    "ru": "Чай из листьев старых, долгоживущих чайных деревьев. Ценится в пуэре, заваривается глубоко и мягко."
+    "ru": "Чай из листьев старых, долгоживущих чайных деревьев. Ценится в пуэре, заваривается глубоко и мягко.",
+    "de": "Tee von alten, langlebigen Teebäumen. Bei Pu-Erh geschätzt, brüht er tief und weich."
    }
   },
   {
@@ -2329,7 +2447,8 @@ window.TEAFaiGlossary = {
     "es": "Té silvestre",
     "fr": "thé sauvage",
     "ms": "Wild tea",
-    "ru": "Дикорастущий чай (е шэн ча)"
+    "ru": "Дикорастущий чай (е шэн ча)",
+    "de": "Wilder Tee"
    },
    "def": {
     "ko": "사람이 심지 않고 산에서 저절로 자란 차나무의 잎. 거칠지만 강한 개성을 지닙니다.",
@@ -2346,7 +2465,8 @@ window.TEAFaiGlossary = {
     "es": "Hojas de árboles de té que crecieron silvestres en las montañas, sin ser plantados. De carácter áspero, pero con una personalidad fuerte.",
     "fr": "Feuilles de théiers poussés spontanément dans les montagnes, sans avoir été plantés. Un peu rustiques, mais d'un caractère affirmé.",
     "ms": "Daun daripada pokok teh yang tumbuh liar di pergunungan, tanpa ditanam. Kasar sifatnya, tetapi berkarakter kuat.",
-    "ru": "Листья чайных деревьев, выросших в горах дикими, без посадки. Грубоватый, но с сильным характером."
+    "ru": "Листья чайных деревьев, выросших в горах дикими, без посадки. Грубоватый, но с сильным характером.",
+    "de": "Blätter von Teebäumen, die ungepflanzt wild in den Bergen wuchsen. Kantig, aber mit starkem Charakter."
    }
   },
   {
@@ -2368,7 +2488,8 @@ window.TEAFaiGlossary = {
     "es": "Tipo árbol",
     "fr": "type arborescent",
     "ms": "Jenis arbor",
-    "ru": "Древовидный тип (цяо му)"
+    "ru": "Древовидный тип (цяо му)",
+    "de": "Baumtyp"
    },
    "def": {
     "ko": "크게 자라는 키 큰 차나무 형태. 윈난 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
@@ -2385,7 +2506,8 @@ window.TEAFaiGlossary = {
     "es": "Árboles de té que crecen altos como árboles, comunes entre las variedades de hoja grande de Yunnan. Sus raíces profundas dan una infusión densa y con peso.",
     "fr": "Théiers qui grandissent comme des arbres, fréquents parmi les variétés à grandes feuilles du Yunnan. Leurs racines profondes donnent une liqueur épaisse et pesante.",
     "ms": "Pokok teh yang dibiarkan tumbuh tinggi seperti pokok, biasa dalam kalangan stok daun besar Yunnan. Akarnya yang dalam memberi bancuhan yang pekat dan berbobot.",
-    "ru": "Чайные деревья, вырастающие высокими, как деревья; обычны среди юньнаньского крупнолистового сырья. Глубокие корни дают плотный, весомый настой."
+    "ru": "Чайные деревья, вырастающие высокими, как деревья; обычны среди юньнаньского крупнолистового сырья. Глубокие корни дают плотный, весомый настой.",
+    "de": "Teebäume, die hoch wie Bäume wachsen, verbreitet bei großblättrigen Beständen in Yunnan. Tiefe Wurzeln geben einen dichten, gewichtigen Aufguss."
    }
   },
   {
@@ -2407,7 +2529,8 @@ window.TEAFaiGlossary = {
     "es": "Tipo arbusto",
     "fr": "type arbustif",
     "ms": "Jenis semak",
-    "ru": "Кустовой тип (гуань му)"
+    "ru": "Кустовой тип (гуань му)",
+    "de": "Strauchtyp"
    },
    "def": {
     "ko": "낮게 자라는 덤불형 차나무. 가지치기로 관리하기 쉬워 대부분의 다원이 이 형태입니다.",
@@ -2424,7 +2547,8 @@ window.TEAFaiGlossary = {
     "es": "Árboles de té mantenidos como arbustos bajos. Fáciles de podar y recolectar, son la forma de la mayoría de los jardines de té.",
     "fr": "Théier maintenu en buisson bas. Facile à tailler et à cueillir, c'est la forme de la plupart des jardins de thé.",
     "ms": "Pokok teh yang dikekalkan sebagai semak rendah. Mudah dipangkas dan dipetik, dan inilah bentuk kebanyakan ladang teh.",
-    "ru": "Чайное растение, которое держат низким кустом. Его легко обрезать и собирать, и это форма большинства чайных садов."
+    "ru": "Чайное растение, которое держат низким кустом. Его легко обрезать и собирать, и это форма большинства чайных садов.",
+    "de": "Tee, der als niedriger Busch gehalten wird. Leicht zu beschneiden und zu pflücken; die Form der meisten Teegärten."
    }
   },
   {
@@ -2446,7 +2570,8 @@ window.TEAFaiGlossary = {
     "es": "Huangpian",
     "fr": "huangpian",
     "ms": "Huangpian",
-    "ru": "Хуанпянь («жёлтые пластинки»)"
+    "ru": "Хуанпянь («жёлтые пластинки»)",
+    "de": "Huangpian"
    },
    "def": {
     "ko": "보이차를 고를 때 골라내는 크고 누런 잎. 따로 모으면 값싸고 단맛이 좋은 차가 됩니다.",
@@ -2463,7 +2588,8 @@ window.TEAFaiGlossary = {
     "es": "Las hojas grandes y amarillentas que se separan al clasificar el pu-erh. Reunidas por su cuenta, dan un té dulce y económico.",
     "fr": "Les grandes feuilles jaunies écartées lors du tri du pu-erh. Rassemblées à part, elles donnent un thé doux et bon marché.",
     "ms": "Daun besar yang kekuningan yang diasingkan daripada pu-erh. Dikumpulkan sendiri, ia menjadi teh yang murah dan manis.",
-    "ru": "Крупные пожелтевшие листья, отсортированные из пуэра. Собранные отдельно, они дают недорогой сладкий чай."
+    "ru": "Крупные пожелтевшие листья, отсортированные из пуэра. Собранные отдельно, они дают недорогой сладкий чай.",
+    "de": "Die großen, vergilbten Blätter, die aus Pu-Erh aussortiert werden. Für sich gesammelt ergeben sie einen preiswerten, süßen Tee."
    }
   },
   {
@@ -2485,7 +2611,8 @@ window.TEAFaiGlossary = {
     "es": "Cha qing (material de té)",
     "fr": "cha qing (matière à thé)",
     "ms": "Cha Qing",
-    "ru": "Чацин (чайное сырьё)"
+    "ru": "Чацин (чайное сырьё)",
+    "de": "Cha Qing (Teematerial)"
    },
    "def": {
     "ko": "대만에서 제다에 쓰는 생잎이나 모차를 이르는 말입니다.",
@@ -2502,7 +2629,8 @@ window.TEAFaiGlossary = {
     "es": "El término taiwanés para la hoja fresca o el maocha que se usa como material para elaborar el té.",
     "fr": "Le terme taïwanais pour la feuille fraîche ou le maocha utilisés comme matière première pour fabriquer le thé.",
     "ms": "Istilah Taiwan bagi daun segar atau maocha yang digunakan sebagai bahan untuk membuat teh.",
-    "ru": "Тайваньский термин для свежего листа или маоча, используемого как сырьё для производства чая."
+    "ru": "Тайваньский термин для свежего листа или маоча, используемого как сырьё для производства чая.",
+    "de": "Der taiwanesische Begriff für das frische Blatt oder den Maocha, der als Material zur Teeherstellung dient."
    }
   },
   {
@@ -2524,7 +2652,8 @@ window.TEAFaiGlossary = {
     "es": "Maocha",
     "fr": "maocha (thé brut)",
     "ms": "Maocha",
-    "ru": "Маоча (чай-полуфабрикат)"
+    "ru": "Маоча (чай-полуфабрикат)",
+    "de": "Maocha"
    },
    "def": {
     "ko": "일차 가공을 마친 거친 상태의 차. 정제와 긴압을 거치기 전의 보이차 원료가 대표적입니다.",
@@ -2541,7 +2670,8 @@ window.TEAFaiGlossary = {
     "es": "Té tosco, con un primer procesado, antes del refinado. El ejemplo clásico es el material del pu-erh que espera la mezcla y el prensado.",
     "fr": "Thé brut, issu de la première transformation, avant le raffinage. La matière du pu-erh en attente d'assemblage et de compression en est l'exemple classique.",
     "ms": "Teh kasar yang telah melalui pemprosesan utama sebelum ditapis. Bahan pu-erh yang menunggu untuk diadun dan ditekan ialah contoh klasiknya.",
-    "ru": "Грубый чай первичной обработки до окончательной отделки. Классический пример — сырьё пуэра, ожидающее купажирования и прессования."
+    "ru": "Грубый чай первичной обработки до окончательной отделки. Классический пример — сырьё пуэра, ожидающее купажирования и прессования.",
+    "de": "Roher, primär verarbeiteter Tee vor der Veredelung. Das Pu-Erh-Material, das auf Mischen und Pressen wartet, ist das klassische Beispiel."
    }
   },
   {
@@ -2563,7 +2693,8 @@ window.TEAFaiGlossary = {
     "es": "Hoja fresca",
     "fr": "feuille fraîche",
     "ms": "Daun segar",
-    "ru": "Свежий лист (сянь е)"
+    "ru": "Свежий лист (сянь е)",
+    "de": "Frisches Blatt"
    },
    "def": {
     "ko": "막 딴 찻잎. 어떤 가공도 거치지 않은 싱싱한 잎을 말합니다.",
@@ -2580,7 +2711,8 @@ window.TEAFaiGlossary = {
     "es": "Hojas de té recién recogidas, antes de cualquier procesado.",
     "fr": "Feuilles de thé qui viennent d'être cueillies, avant toute transformation.",
     "ms": "Daun teh yang baru dipetik, sebelum sebarang pemprosesan langsung.",
-    "ru": "Только что собранные чайные листья, до какой-либо обработки."
+    "ru": "Только что собранные чайные листья, до какой-либо обработки.",
+    "de": "Frisch gepflückte Teeblätter, vor jeglicher Verarbeitung."
    }
   },
   {
@@ -2602,7 +2734,8 @@ window.TEAFaiGlossary = {
     "es": "Sejak (grado fino)",
     "fr": "Sejak (grade fin)",
     "ms": "Sejak (gred halus)",
-    "ru": "Седжак (тонкий сорт)"
+    "ru": "Седжак (тонкий сорт)",
+    "de": "Sejak (feine Stufe)"
    },
    "def": {
     "ko": "곡우 뒤에 딴 잎으로 만든 한국 녹차의 등급. 우전보다 잎이 조금 자랐지만 아직 여려, 향이 부드럽고 값이 합리적입니다.",
@@ -2619,7 +2752,8 @@ window.TEAFaiGlossary = {
     "es": "Un grado de té verde coreano hecho con hojas recogidas después de Gogu (la lluvia de grano). Las hojas están un poco más crecidas que en el ujeon pero aún tiernas, con aroma suave y precio razonable.",
     "fr": "Un grade de thé vert coréen fait de feuilles cueillies après Gogu (la pluie des grains). Les feuilles sont un peu plus développées que dans l'ujeon mais encore tendres, avec un arôme doux et un prix raisonnable.",
     "ms": "Gred teh hijau Korea yang dibuat daripada daun yang dipetik selepas Gogu (hujan bijirin). Daunnya sedikit lebih besar daripada ujeon tetapi masih lembut, aromanya halus dan harganya berpatutan.",
-    "ru": "Сорт корейского зелёного чая из листьев, собранных после Гогу (зернового дождя). Листья немного крупнее, чем у уджон, но всё ещё нежные, с мягким ароматом и разумной ценой."
+    "ru": "Сорт корейского зелёного чая из листьев, собранных после Гогу (зернового дождя). Листья немного крупнее, чем у уджон, но всё ещё нежные, с мягким ароматом и разумной ценой.",
+    "de": "Eine koreanische Grünteestufe aus Blättern, die nach Gogu (Kornregen) gepflückt werden. Die Blätter sind etwas weiter gewachsen als bei Ujeon, aber noch zart, mit weichem Aroma und angemessenem Preis."
    }
   },
   {
@@ -2641,7 +2775,8 @@ window.TEAFaiGlossary = {
     "es": "Jungjak (grado medio)",
     "fr": "Jungjak (grade moyen)",
     "ms": "Jungjak (gred sederhana)",
-    "ru": "Чунджак (средний сорт)"
+    "ru": "Чунджак (средний сорт)",
+    "de": "Jungjak (mittlere Stufe)"
    },
    "def": {
     "ko": "세작 뒤, 입하 무렵 딴 잎으로 만든 한국 녹차의 등급. 잎이 더 자라 맛이 진하고 구수해 일상 차로 널리 마십니다.",
@@ -2658,7 +2793,8 @@ window.TEAFaiGlossary = {
     "es": "Un grado de té verde coreano hecho con hojas recogidas después del sejak, en torno a Ipha (el inicio del verano). Las hojas están más crecidas, con un sabor más fuerte y tostado, y se bebe mucho como té cotidiano.",
     "fr": "Un grade de thé vert coréen fait de feuilles cueillies après le sejak, vers Ipha (le début de l'été). Les feuilles sont plus développées, le goût est plus fort et plus rond ; on le boit largement comme thé de tous les jours.",
     "ms": "Gred teh hijau Korea yang dibuat daripada daun yang dipetik selepas sejak, sekitar Ipha (permulaan musim panas). Daunnya lebih besar, memberi rasa yang lebih kuat dan berlemak, dan ia diminum secara meluas sebagai teh harian.",
-    "ru": "Сорт корейского зелёного чая из листьев, собранных после седжака, примерно в Ипха (начало лета). Листья крупнее, вкус сильнее и насыщеннее; его широко пьют как повседневный чай."
+    "ru": "Сорт корейского зелёного чая из листьев, собранных после седжака, примерно в Ипха (начало лета). Листья крупнее, вкус сильнее и насыщеннее; его широко пьют как повседневный чай.",
+    "de": "Eine koreanische Grünteestufe aus Blättern, die nach Sejak, um Ipha (Sommerbeginn), gepflückt werden. Die Blätter sind weiter gewachsen, was einen stärkeren, nussigeren Geschmack ergibt, und er wird weithin als Alltagstee getrunken."
    }
   },
   {
@@ -2680,7 +2816,8 @@ window.TEAFaiGlossary = {
     "es": "First Flush (primera cosecha)",
     "fr": "First Flush (première récolte)",
     "ms": "First Flush (tuaian pertama)",
-    "ru": "Первый сбор (First Flush)"
+    "ru": "Первый сбор (First Flush)",
+    "de": "First Flush"
    },
    "def": {
     "ko": "봄에 처음 돋은 새싹으로 만든 다즐링 홍차의 첫물차. 산화를 약하게 멈춰 푸른 잎 기운과 머스캣 같은 산뜻한 향이 나는 것으로 유명합니다.",
@@ -2697,7 +2834,8 @@ window.TEAFaiGlossary = {
     "es": "La primera cosecha del té negro de Darjeeling, hecha con los primeros brotes de la primavera. La oxidación se detiene ligeramente, por lo que es famoso por su frescura verde y su aroma brillante a moscatel.",
     "fr": "La première récolte du thé noir de Darjeeling, faite des premiers bourgeons du printemps. L'oxydation est arrêtée légèrement, d'où sa célébrité pour sa fraîcheur verte et son arôme vif de muscatel.",
     "ms": "Tuaian pertama teh hitam Darjeeling, dibuat daripada pucuk pertama musim bunga. Pengoksidaan dihentikan secara ringan, jadi ia terkenal dengan kesegaran hijaunya dan aroma muscatel yang cerah.",
-    "ru": "Первый сбор чёрного чая Дарджилинг из первых весенних почек. Окисление останавливают слегка, поэтому он славится зелёной свежестью и ярким мускательным ароматом."
+    "ru": "Первый сбор чёрного чая Дарджилинг из первых весенних почек. Окисление останавливают слегка, поэтому он славится зелёной свежестью и ярким мускательным ароматом.",
+    "de": "Die erste Pflückung des Darjeeling-Schwarztees, aus den ersten Knospen des Frühlings gemacht. Die Oxidation wird leicht gestoppt, daher ist er berühmt für seine grüne Frische und sein helles, muskatartiges Aroma."
    }
   },
   {
@@ -2719,7 +2857,8 @@ window.TEAFaiGlossary = {
     "es": "Enjuague",
     "fr": "rinçage",
     "ms": "Rinsing",
-    "ru": "Промывание чая (си ча)"
+    "ru": "Промывание чая (си ча)",
+    "de": "Vorspülen"
    },
    "def": {
     "ko": "본격적으로 우리기 전에 뜨거운 물로 잎을 한 번 헹구는 것. 먼지를 씻어 내고 잎을 깨워 향이 열리게 합니다.",
@@ -2736,7 +2875,8 @@ window.TEAFaiGlossary = {
     "es": "Un enjuague rápido con agua caliente antes de la infusión propiamente dicha. Lava el polvo y despierta las hojas para que su aroma se abra.",
     "fr": "Un bref rinçage à l'eau chaude avant la véritable infusion. Il élimine la poussière et réveille les feuilles pour que leur parfum s'ouvre.",
     "ms": "Bilasan panas yang pantas sebelum bancuhan sebenar. Ia membasuh habuk dan mengejutkan daun supaya aromanya terbuka.",
-    "ru": "Быстрое ополаскивание горячей водой перед настоящим завариванием. Оно смывает пыль и пробуждает листья, чтобы их аромат раскрылся."
+    "ru": "Быстрое ополаскивание горячей водой перед настоящим завариванием. Оно смывает пыль и пробуждает листья, чтобы их аромат раскрылся.",
+    "de": "Ein kurzes heißes Spülen vor dem eigentlichen Brühen. Es wäscht Staub ab und weckt die Blätter, sodass sich ihr Aroma öffnet."
    }
   },
   {
@@ -2758,7 +2898,8 @@ window.TEAFaiGlossary = {
     "es": "Calentar la taza",
     "fr": "réchauffage de la tasse",
     "ms": "Warming the cup",
-    "ru": "Прогрев посуды (вэнь бэй)"
+    "ru": "Прогрев посуды (вэнь бэй)",
+    "de": "Gefäße vorwärmen"
    },
    "def": {
     "ko": "차를 붓기 전에 다구를 뜨거운 물로 데우는 것. 온도를 유지하고 마른 잎의 향을 확인하는 일을 겸합니다.",
@@ -2775,7 +2916,8 @@ window.TEAFaiGlossary = {
     "es": "Calentar los utensilios con agua caliente antes de poner el té. Mantiene la temperatura y permite oler el aroma de la hoja seca.",
     "fr": "Réchauffer les ustensiles à l'eau chaude avant d'y mettre le thé. Cela maintient la température et permet de sentir le parfum des feuilles sèches.",
     "ms": "Memanaskan bekas dengan air panas sebelum teh dimasukkan. Ia mengekalkan suhu dan membolehkan anda menghidu aroma daun kering.",
-    "ru": "Прогрев посуды горячей водой перед тем, как положить чай. Это сохраняет температуру и позволяет почувствовать аромат сухого листа."
+    "ru": "Прогрев посуды горячей водой перед тем, как положить чай. Это сохраняет температуру и позволяет почувствовать аромат сухого листа.",
+    "de": "Die Gefäße vor dem Einfüllen des Tees mit heißem Wasser vorwärmen. Es hält die Temperatur und lässt das Aroma des trockenen Blattes wahrnehmen."
    }
   },
   {
@@ -2797,7 +2939,8 @@ window.TEAFaiGlossary = {
     "es": "Decantado",
     "fr": "transvasement",
     "ms": "Pouring out",
-    "ru": "Слив настоя (чу тан)"
+    "ru": "Слив настоя (чу тан)",
+    "de": "Abgießen"
    },
    "def": {
     "ko": "우린 차를 다관이나 개완에서 공도배로 옮겨 담는 것. 이 순간을 놓치면 차가 과하게 우러납니다.",
@@ -2814,7 +2957,8 @@ window.TEAFaiGlossary = {
     "es": "Verter el té infusionado de la tetera o el gaiwan a la jarra de la equidad. Si se pierde el momento, el té se sobreinfusiona.",
     "fr": "Verser le thé infusé de la théière ou du gaiwan dans le pichet d'équité. Manquez le moment, et le thé sur-infuse.",
     "ms": "Menuang teh yang telah dibancuh keluar dari teko atau gaiwan ke dalam jag keadilan. Jika terlepas saat ini, teh akan terlebih rendam.",
-    "ru": "Переливание заваренного чая из чайника или гайвани в чахай (чашу справедливости). Упустишь момент — и чай перезаварится."
+    "ru": "Переливание заваренного чая из чайника или гайвани в чахай (чашу справедливости). Упустишь момент — и чай перезаварится.",
+    "de": "Den gebrühten Tee aus der Kanne oder dem Gaiwan in den Gerechtigkeitskrug gießen. Verpasst man den Moment, zieht der Tee zu lange."
    }
   },
   {
@@ -2836,7 +2980,8 @@ window.TEAFaiGlossary = {
     "es": "Vertido alto",
     "fr": "versement haut",
     "ms": "High pour",
-    "ru": "Высокая струя (гао чун)"
+    "ru": "Высокая струя (гао чун)",
+    "de": "Hoher Guss"
    },
    "def": {
     "ko": "주전자를 높이 들어 물을 세게 붓는 법. 잎이 물살에 말리면서 향이 더 잘 오릅니다.",
@@ -2853,7 +2998,8 @@ window.TEAFaiGlossary = {
     "es": "Verter el agua desde arriba con un chorro fuerte. Las hojas ruedan en la corriente y su aroma se eleva.",
     "fr": "Verser l'eau de haut, en un jet puissant. Les feuilles roulent dans le courant et leur parfum s'élève.",
     "ms": "Menuang air dari tempat tinggi dalam aliran yang kuat. Daun bergolek dalam arus dan aromanya naik.",
-    "ru": "Наливание воды с высоты сильной струёй. Листья крутятся в потоке, и их аромат поднимается."
+    "ru": "Наливание воды с высоты сильной струёй. Листья крутятся в потоке, и их аромат поднимается.",
+    "de": "Wasser aus großer Höhe in starkem Strahl gießen. Die Blätter rollen in der Strömung und ihr Aroma steigt auf."
    }
   },
   {
@@ -2875,7 +3021,8 @@ window.TEAFaiGlossary = {
     "es": "Diancha (té batido)",
     "fr": "diancha (thé fouetté)",
     "ms": "Diancha",
-    "ru": "Дяньча (взбитый чай)"
+    "ru": "Дяньча (взбитый чай)",
+    "de": "Diancha (geschlagener Tee)"
    },
    "def": {
     "ko": "가루차를 뜨거운 물에 넣고 차선으로 휘저어 거품을 내 마시는 송나라의 방식. 일본 말차의 뿌리가 됐습니다.",
@@ -2892,7 +3039,8 @@ window.TEAFaiGlossary = {
     "es": "El método de la dinastía Song: té en polvo batido en agua caliente hasta formar espuma. Es la raíz de la práctica japonesa del matcha.",
     "fr": "La méthode de la dynastie Song : du thé en poudre fouetté dans l'eau chaude jusqu'à former une mousse. C'est la racine de la pratique japonaise du matcha.",
     "ms": "Cara dinasti Song: teh serbuk dipukul dalam air panas sehingga berbuih. Inilah akar amalan matcha Jepun.",
-    "ru": "Способ эпохи Сун: порошковый чай, взбитый в горячей воде до пены. Это корень японской практики матча."
+    "ru": "Способ эпохи Сун: порошковый чай, взбитый в горячей воде до пены. Это корень японской практики матча.",
+    "de": "Die Art der Song-Dynastie: Pulvertee wird in heißem Wasser zu Schaum geschlagen. Er ist die Wurzel der japanischen Matcha-Praxis."
    }
   },
   {
@@ -2914,7 +3062,8 @@ window.TEAFaiGlossary = {
     "es": "Jeoncha (decocción)",
     "fr": "jeoncha (thé bouilli)",
     "ms": "Jeoncha",
-    "ru": "Чонча (отваривание чая)"
+    "ru": "Чонча (отваривание чая)",
+    "de": "Jeoncha (Abkochen)"
    },
    "def": {
     "ko": "잎을 물과 함께 끓여 마시는 옛 방식. 당나라 때의 기본 다법이었습니다.",
@@ -2931,7 +3080,8 @@ window.TEAFaiGlossary = {
     "es": "Preparar el té hirviendo las hojas en agua. Era el método habitual de la China de la dinastía Tang.",
     "fr": "Infuser en faisant mijoter les feuilles dans l'eau. C'était la méthode standard de la Chine des Tang.",
     "ms": "Membancuh dengan merebus daun dalam air sehingga mendidih. Ia adalah kaedah piawai China pada zaman dinasti Tang.",
-    "ru": "Заваривание путём кипячения листьев в воде. Это был стандартный метод Китая эпохи Тан."
+    "ru": "Заваривание путём кипячения листьев в воде. Это был стандартный метод Китая эпохи Тан.",
+    "de": "Brühen durch Köcheln der Blätter in Wasser. Es war die Standardmethode des China der Tang-Dynastie."
    }
   },
   {
@@ -2953,7 +3103,8 @@ window.TEAFaiGlossary = {
     "es": "Infusión en frío",
     "fr": "infusion à froid",
     "ms": "Cold brewing",
-    "ru": "Холодное настаивание (лэн цзинь)"
+    "ru": "Холодное настаивание (лэн цзинь)",
+    "de": "Kaltaufguss"
    },
    "def": {
     "ko": "찬물에 잎을 오래 담가 우리는 법. 떫은맛이 줄고 단맛과 향이 또렷해집니다.",
@@ -2970,7 +3121,8 @@ window.TEAFaiGlossary = {
     "es": "Dejar las hojas en agua fría durante mucho tiempo. El amargor y la astringencia disminuyen; la dulzura y el aroma pasan al frente.",
     "fr": "Laisser infuser les feuilles longtemps dans l'eau froide. L'amertume et l'astringence s'effacent ; la douceur et le parfum ressortent.",
     "ms": "Merendam daun dalam air sejuk untuk masa yang lama. Kepahitan dan kekelatan berkurang; kemanisan dan aroma pula menonjol.",
-    "ru": "Длительное настаивание листьев в холодной воде. Горечь и терпкость уходят; на первый план выходят сладость и аромат."
+    "ru": "Длительное настаивание листьев в холодной воде. Горечь и терпкость уходят; на первый план выходят сладость и аромат.",
+    "de": "Die Blätter lange in kaltem Wasser ziehen lassen. Bitterkeit und Adstringenz treten zurück; Süße und Aroma kommen nach vorn."
    }
   },
   {
@@ -2992,7 +3144,8 @@ window.TEAFaiGlossary = {
     "es": "Té gongfu",
     "fr": "gongfu cha",
     "ms": "Gongfu tea",
-    "ru": "Гунфу-ча"
+    "ru": "Гунфу-ча",
+    "de": "Gongfu-Tee"
    },
    "def": {
     "ko": "작은 다구로 짧게 여러 번 우리며 향과 맛의 변화를 즐기는 복건·조주 일대의 다법입니다.",
@@ -3009,7 +3162,8 @@ window.TEAFaiGlossary = {
     "es": "Infusionar en poca cantidad y concentrado, en infusiones cortas y repetidas, para seguir cómo cambian el aroma y el sabor. Procede de Fujian y Chaozhou.",
     "fr": "Infuser en petites quantités concentrées, par infusions courtes et répétées, pour suivre l'évolution du parfum et du goût. La méthode vient du Fujian et de Chaozhou.",
     "ms": "Membancuh dalam kuantiti kecil dan pekat, dengan rendaman berulang yang singkat, untuk mengikuti perubahan aroma dan rasa. Ia berasal dari Fujian dan Chaozhou.",
-    "ru": "Заваривание малыми порциями и крепко, короткими повторяющимися проливами, чтобы проследить, как меняются аромат и вкус. Происходит из Фуцзяни и Чаочжоу."
+    "ru": "Заваривание малыми порциями и крепко, короткими повторяющимися проливами, чтобы проследить, как меняются аромат и вкус. Происходит из Фуцзяни и Чаочжоу.",
+    "de": "Klein und stark brühen, in kurzen, wiederholten Aufgüssen, um zu verfolgen, wie sich Aroma und Geschmack verändern. Er stammt aus Fujian und Chaozhou."
    }
   },
   {
@@ -3031,7 +3185,8 @@ window.TEAFaiGlossary = {
     "es": "Infusión (vuelta)",
     "fr": "infusion",
     "ms": "Infusion",
-    "ru": "Пролив (пао)"
+    "ru": "Пролив (пао)",
+    "de": "Aufguss"
    },
    "def": {
     "ko": "차를 한 번 우린 횟수를 세는 단위. '1포, 2포'처럼 쓰며, 포가 거듭될수록 맛이 달라집니다.",
@@ -3048,7 +3203,8 @@ window.TEAFaiGlossary = {
     "es": "La unidad para contar las infusiones: la primera vuelta, la segunda vuelta, y así sucesivamente. El sabor cambia con cada una.",
     "fr": "L'unité pour compter les passages — la première infusion, la deuxième, et ainsi de suite. Le goût change à chacune.",
     "ms": "Unit untuk mengira rendaman — rendaman pertama, rendaman kedua, dan seterusnya. Rasanya berubah dengan setiap rendaman.",
-    "ru": "Единица подсчёта завариваний — первый пролив, второй пролив и так далее. Вкус меняется с каждым из них."
+    "ru": "Единица подсчёта завариваний — первый пролив, второй пролив и так далее. Вкус меняется с каждым из них.",
+    "de": "Die Zähleinheit für Aufgüsse – der erste Aufguss, der zweite Aufguss und so weiter. Der Geschmack verändert sich mit jedem."
    }
   },
   {
@@ -3070,7 +3226,8 @@ window.TEAFaiGlossary = {
     "es": "Infusión en seco",
     "fr": "infusion sèche",
     "ms": "Dry brewing",
-    "ru": "Сухое заваривание (гань пао)"
+    "ru": "Сухое заваривание (гань пао)",
+    "de": "Trockenes Brühen"
    },
    "def": {
     "ko": "물을 최소로 써서 다반 없이 깔끔하게 우리는 현대식 다법입니다.",
@@ -3087,7 +3244,8 @@ window.TEAFaiGlossary = {
     "es": "Un estilo moderno y ordenado que usa muy poca agua y no emplea bandeja de té.",
     "fr": "Un style moderne et épuré qui utilise très peu d'eau et aucun plateau à thé.",
     "ms": "Gaya moden yang kemas menggunakan air yang sangat sedikit dan tanpa dulang teh.",
-    "ru": "Современный аккуратный стиль с очень малым количеством воды и без чайного подноса."
+    "ru": "Современный аккуратный стиль с очень малым количеством воды и без чайного подноса.",
+    "de": "Ein moderner, aufgeräumter Stil mit sehr wenig Wasser und ohne Teetablett."
    }
   },
   {
@@ -3109,7 +3267,8 @@ window.TEAFaiGlossary = {
     "es": "Infusión en húmedo",
     "fr": "infusion humide",
     "ms": "Wet brewing",
-    "ru": "Влажное заваривание (ши пао)"
+    "ru": "Влажное заваривание (ши пао)",
+    "de": "Nasses Brühen"
    },
    "def": {
     "ko": "다반 위에서 물을 넉넉히 써 가며 우리는 전통식 다법입니다.",
@@ -3126,7 +3285,8 @@ window.TEAFaiGlossary = {
     "es": "El estilo tradicional: infusionar generosamente con agua sobre una bandeja de té que recoge lo que se derrama.",
     "fr": "Le style traditionnel : infuser généreusement avec de l'eau, sur un plateau à thé qui recueille ce qui déborde.",
     "ms": "Gaya tradisional: membancuh dengan air yang banyak di atas dulang teh yang menadah limpahannya.",
-    "ru": "Традиционный стиль: щедрое заваривание с водой на чайном подносе, который собирает пролитое."
+    "ru": "Традиционный стиль: щедрое заваривание с водой на чайном подносе, который собирает пролитое.",
+    "de": "Der traditionelle Stil: großzügig mit Wasser über einem Teetablett brühen, das das Überlaufende auffängt."
    }
   },
   {
@@ -3148,7 +3308,8 @@ window.TEAFaiGlossary = {
     "es": "Oler el aroma",
     "fr": "sentir le parfum",
     "ms": "Smelling the aroma",
-    "ru": "Слушание аромата (вэнь сян)"
+    "ru": "Слушание аромата (вэнь сян)",
+    "de": "Aromaprobe"
    },
    "def": {
     "ko": "빈 잔이나 문향배에 남은 향을 맡아 차를 평가하는 일입니다.",
@@ -3165,7 +3326,8 @@ window.TEAFaiGlossary = {
     "es": "Oler el aroma que queda en una taza vacía o que se recoge en la taza de aroma, como parte de la evaluación de un té.",
     "fr": "Sentir le parfum resté dans une tasse vide ou recueilli dans une coupe à parfum, pour juger un thé.",
     "ms": "Menghidu aroma yang tertinggal dalam cawan kosong atau yang terkumpul dalam cawan aroma, sebagai sebahagian daripada penilaian teh.",
-    "ru": "Вдыхание аромата, оставшегося в пустой чашке или удерживаемого ароматной чашей, как часть оценки чая."
+    "ru": "Вдыхание аромата, оставшегося в пустой чашке или удерживаемого ароматной чашей, как часть оценки чая.",
+    "de": "Das Aroma riechen, das in einer leeren Tasse zurückbleibt oder in einer Dufttasse gehalten wird – Teil der Beurteilung eines Tees."
    }
   },
   {
@@ -3187,7 +3349,8 @@ window.TEAFaiGlossary = {
     "es": "Cata",
     "fr": "dégustation",
     "ms": "Tasting",
-    "ru": "Дегустация (пинь мин)"
+    "ru": "Дегустация (пинь мин)",
+    "de": "Verkostung"
    },
    "def": {
     "ko": "차의 색·향·맛을 차례로 음미하고 평가하는 일입니다.",
@@ -3204,7 +3367,8 @@ window.TEAFaiGlossary = {
     "es": "Probar un té con atención —color, aroma y sabor por turnos— y evaluarlo.",
     "fr": "Goûter un thé avec attention — couleur, parfum et goût tour à tour — et le juger.",
     "ms": "Merasa teh dengan penuh perhatian — warna, aroma dan rasa mengikut turutan — dan menilainya.",
-    "ru": "Внимательное пробование чая — цвет, аромат и вкус по очереди — и его оценка."
+    "ru": "Внимательное пробование чая — цвет, аромат и вкус по очереди — и его оценка.",
+    "de": "Einen Tee aufmerksam verkosten – Farbe, Aroma und Geschmack der Reihe nach – und ihn beurteilen."
    }
   },
   {
@@ -3226,7 +3390,8 @@ window.TEAFaiGlossary = {
     "es": "Té espeso (koicha)",
     "fr": "thé épais (koicha)",
     "ms": "Thick tea (koicha)",
-    "ru": "Густой чай (койтя)"
+    "ru": "Густой чай (койтя)",
+    "de": "Dicker Tee (Koicha)"
    },
    "def": {
     "ko": "말차를 진하게 개어 마시는 것. 고이차라고도 하며, 다회에서 귀한 대접에 씁니다.",
@@ -3243,7 +3408,8 @@ window.TEAFaiGlossary = {
     "es": "Matcha batido espeso, llamado koicha en japonés. En la reunión de té se sirve como el té de honor, el formal.",
     "fr": "Matcha fouetté épais, appelé koicha en japonais. Lors de la rencontre de thé, il est servi comme le thé d'honneur, le thé formel.",
     "ms": "Matcha yang dipukul pekat, dipanggil koicha dalam bahasa Jepun. Dalam majlis teh, ia dihidangkan sebagai teh rasmi yang dihormati.",
-    "ru": "Матча, взбитая густо; по-японски называется койтя. На чайном собрании её подают как почётный, официальный чай."
+    "ru": "Матча, взбитая густо; по-японски называется койтя. На чайном собрании её подают как почётный, официальный чай.",
+    "de": "Dick geschlagener Matcha, auf Japanisch Koicha genannt. Bei der Teezeremonie wird er als der geehrte, formelle Tee serviert."
    }
   },
   {
@@ -3265,7 +3431,8 @@ window.TEAFaiGlossary = {
     "es": "Gaiwan",
     "fr": "gaiwan",
     "ms": "Gaiwan",
-    "ru": "Гайвань"
+    "ru": "Гайвань",
+    "de": "Gaiwan"
    },
    "def": {
     "ko": "뚜껑·몸체·받침 세 조각으로 된 중국식 다구. 우리는 것과 마시는 것을 겸하고, 잎이 펴지는 상태를 보기 쉽습니다.",
@@ -3282,7 +3449,8 @@ window.TEAFaiGlossary = {
     "es": "Un recipiente chino con tapa, cuenco y platillo. Infusiona y sirve a la vez, y permite ver cómo se abren las hojas.",
     "fr": "Un récipient chinois composé d'un couvercle, d'un bol et d'une soucoupe. Il infuse et sert à la fois, et permet de regarder les feuilles s'ouvrir.",
     "ms": "Bekas Cina yang terdiri daripada penutup, mangkuk dan piring. Ia membancuh dan menghidang sekali gus, dan membolehkan anda melihat daun terbuka.",
-    "ru": "Китайский сосуд из крышки, чаши и блюдца. Он одновременно заваривает и подаёт, и позволяет наблюдать, как раскрываются листья."
+    "ru": "Китайский сосуд из крышки, чаши и блюдца. Он одновременно заваривает и подаёт, и позволяет наблюдать, как раскрываются листья.",
+    "de": "Ein chinesisches Gefäß aus Deckel, Schale und Untertasse. Er brüht und serviert zugleich und lässt die Blätter beim Öffnen beobachten."
    }
   },
   {
@@ -3304,7 +3472,8 @@ window.TEAFaiGlossary = {
     "es": "Jarra de la equidad",
     "fr": "pichet d'équité",
     "ms": "Fairness pitcher",
-    "ru": "Чахай, чаша справедливости (гун дао бэй)"
+    "ru": "Чахай, чаша справедливости (гун дао бэй)",
+    "de": "Gerechtigkeitskrug (Cha Hai)"
    },
    "def": {
     "ko": "우린 차를 먼저 담아 농도를 고르게 맞춘 뒤 잔에 따르는 그릇입니다.",
@@ -3321,7 +3490,8 @@ window.TEAFaiGlossary = {
     "es": "La jarra a la que pasa primero el té infusionado, para que cada taza se sirva con la misma concentración.",
     "fr": "Le pichet dans lequel le thé infusé passe d'abord, pour que chaque tasse soit versée à la même force.",
     "ms": "Jag yang menampung teh bancuhan terlebih dahulu, supaya setiap cawan dituang pada kekuatan yang sama.",
-    "ru": "Кувшинчик, в который заваренный чай переливают сначала, чтобы каждая чашка налилась одинаковой крепости."
+    "ru": "Кувшинчик, в который заваренный чай переливают сначала, чтобы каждая чашка налилась одинаковой крепости.",
+    "de": "Der Krug, in den der gebrühte Tee zuerst kommt, damit jede Tasse gleich stark eingeschenkt wird."
    }
   },
   {
@@ -3343,7 +3513,8 @@ window.TEAFaiGlossary = {
     "es": "Taza de aroma",
     "fr": "coupe à parfum",
     "ms": "Aroma cup",
-    "ru": "Ароматная чаша (вэнь сян бэй)"
+    "ru": "Ароматная чаша (вэнь сян бэй)",
+    "de": "Dufttasse"
    },
    "def": {
     "ko": "길쭉한 모양으로 향을 모아 맡는 잔. 대만 공부 다법에서 품명배와 짝을 이룹니다.",
@@ -3360,7 +3531,8 @@ window.TEAFaiGlossary = {
     "es": "Una taza alta y estrecha que concentra el aroma para olerlo. En el servicio gongfu taiwanés acompaña a la taza de cata.",
     "fr": "Une coupe haute et étroite qui concentre le parfum pour le sentir. Dans le service gongfu taïwanais, elle accompagne la coupe de dégustation.",
     "ms": "Cawan tinggi dan sempit yang mengumpul aroma untuk dihidu. Dalam hidangan gongfu Taiwan, ia dipadankan dengan cawan rasa.",
-    "ru": "Высокая узкая чаша, собирающая аромат для вдыхания. В тайваньской службе гунфу она составляет пару с дегустационной чашей."
+    "ru": "Высокая узкая чаша, собирающая аромат для вдыхания. В тайваньской службе гунфу она составляет пару с дегустационной чашей.",
+    "de": "Eine hohe, schmale Tasse, die Aroma zum Riechen sammelt. Im taiwanesischen Gongfu-Service wird sie mit der Verkostungstasse gepaart."
    }
   },
   {
@@ -3382,7 +3554,8 @@ window.TEAFaiGlossary = {
     "es": "Taza de cata",
     "fr": "coupe de dégustation",
     "ms": "Tasting cup",
-    "ru": "Дегустационная чаша (пинь мин бэй)"
+    "ru": "Дегустационная чаша (пинь мин бэй)",
+    "de": "Verkostungstasse"
    },
    "def": {
     "ko": "차를 마시며 맛을 보는 작은 잔입니다.",
@@ -3399,7 +3572,8 @@ window.TEAFaiGlossary = {
     "es": "La tacita de la que se bebe realmente y con la que se juzga el sabor.",
     "fr": "La petite coupe dans laquelle on boit réellement et avec laquelle on juge le goût.",
     "ms": "Cawan kecil yang sebenarnya digunakan untuk minum dan menilai rasa.",
-    "ru": "Маленькая чаша, из которой собственно пьют и оценивают вкус."
+    "ru": "Маленькая чаша, из которой собственно пьют и оценивают вкус.",
+    "de": "Die kleine Tasse, aus der man tatsächlich trinkt und mit der man den Geschmack beurteilt."
    }
   },
   {
@@ -3421,7 +3595,8 @@ window.TEAFaiGlossary = {
     "es": "Medidor de té",
     "fr": "cuillère à thé",
     "ms": "Tea scoop",
-    "ru": "Чайная мера (ча цзэ)"
+    "ru": "Чайная мера (ча цзэ)",
+    "de": "Teedosierlöffel"
    },
    "def": {
     "ko": "찻잎의 양을 재어 다관에 넣는 도구. 대나무로 만든 것이 많습니다.",
@@ -3438,7 +3613,8 @@ window.TEAFaiGlossary = {
     "es": "Una herramienta para medir las hojas y ponerlas en la tetera. A menudo está hecha de bambú.",
     "fr": "Un outil pour mesurer les feuilles et les mettre dans la théière. Souvent fabriqué en bambou.",
     "ms": "Alat untuk menyukat daun ke dalam teko. Selalunya dibuat daripada buluh.",
-    "ru": "Инструмент для отмеривания листьев в чайник. Часто изготавливается из бамбука."
+    "ru": "Инструмент для отмеривания листьев в чайник. Часто изготавливается из бамбука.",
+    "de": "Ein Werkzeug, um Blätter in die Kanne zu dosieren. Oft aus Bambus gefertigt."
    }
   },
   {
@@ -3460,7 +3636,8 @@ window.TEAFaiGlossary = {
     "es": "Presentador de hojas",
     "fr": "présentoir à feuilles (chahe)",
     "ms": "Tea holder",
-    "ru": "Чаша для показа листа (ча хэ)"
+    "ru": "Чаша для показа листа (ча хэ)",
+    "de": "Teehalter (Cha He)"
    },
    "def": {
     "ko": "잎을 담아 손님에게 먼저 보여 주고 다관에 옮기는 그릇. 잎의 모양과 향을 확인하는 자리입니다.",
@@ -3477,7 +3654,8 @@ window.TEAFaiGlossary = {
     "es": "Un pequeño recipiente con forma de barca que presenta las hojas a los invitados antes de que pasen a la tetera, para que observen su forma y su aroma.",
     "fr": "Un petit support en forme de bateau qui présente les feuilles aux invités avant qu'elles n'aillent dans la théière, pour en regarder la forme et le parfum.",
     "ms": "Pemegang kecil berbentuk perahu yang mempersembahkan daun kepada tetamu sebelum dimasukkan ke dalam teko, untuk melihat bentuk dan menghidu baunya.",
-    "ru": "Небольшой держатель в форме лодочки, который показывает листья гостям, прежде чем они попадут в чайник, — для осмотра их формы и аромата."
+    "ru": "Небольшой держатель в форме лодочки, который показывает листья гостям, прежде чем они попадут в чайник, — для осмотра их формы и аромата.",
+    "de": "Ein kleiner bootförmiger Halter, der die Blätter den Gästen präsentiert, bevor sie in die Kanne kommen – für einen Blick auf Form und Duft."
    }
   },
   {
@@ -3499,7 +3677,8 @@ window.TEAFaiGlossary = {
     "es": "Paño de té",
     "fr": "chiffon à thé",
     "ms": "Tea cloth",
-    "ru": "Чайное полотенце (ча цзинь)"
+    "ru": "Чайное полотенце (ча цзинь)",
+    "de": "Teetuch"
    },
    "def": {
     "ko": "물기를 닦고 다구를 받치는 천입니다.",
@@ -3516,7 +3695,8 @@ window.TEAFaiGlossary = {
     "es": "El paño para secar las gotas y apoyar los utensilios.",
     "fr": "Le tissu pour essuyer les gouttes et poser les ustensiles.",
     "ms": "Kain untuk mengelap titisan dan mengalas bekas.",
-    "ru": "Ткань для вытирания капель и подкладывания под посуду."
+    "ru": "Ткань для вытирания капель и подкладывания под посуду.",
+    "de": "Das Tuch zum Abwischen von Tropfen und zum Abstellen der Gefäße."
    }
   },
   {
@@ -3538,7 +3718,8 @@ window.TEAFaiGlossary = {
     "es": "Tetera de zisha",
     "fr": "théière en zisha",
     "ms": "Zisha teapot",
-    "ru": "Чайник из цзыша (исинская глина)"
+    "ru": "Чайник из цзыша (исинская глина)",
+    "de": "Zisha-Teekanne"
    },
    "def": {
     "ko": "강소 의흥의 자사 흙으로 만든 주전자. '숨 쉬는 흙'이라 불리며 우롱차와 보이차를 우릴 때 즐겨 씁니다.",
@@ -3555,7 +3736,8 @@ window.TEAFaiGlossary = {
     "es": "Una tetera de arcilla púrpura de Yixing, en Jiangsu. Se dice que esta arcilla porosa respira, y es la preferida para el oolong y el pu-erh.",
     "fr": "Une théière en argile violette de Yixing, dans le Jiangsu. Cette argile poreuse est réputée « respirer », et elle est appréciée pour le oolong et le pu-erh.",
     "ms": "Teko daripada tanah liat ungu Yixing di Jiangsu. Tanahnya yang berliang dikatakan boleh bernafas, dan ia digemari untuk oolong dan pu-erh.",
-    "ru": "Чайник из исинской фиолетовой глины (Цзянсу). Говорят, пористая глина «дышит», и её предпочитают для улуна и пуэра."
+    "ru": "Чайник из исинской фиолетовой глины (Цзянсу). Говорят, пористая глина «дышит», и её предпочитают для улуна и пуэра.",
+    "de": "Eine Teekanne aus Yixing-Zisha-Ton in Jiangsu. Der poröse Ton soll atmen, und sie wird für Oolong und Pu-Erh bevorzugt."
    }
   },
   {
@@ -3577,7 +3759,8 @@ window.TEAFaiGlossary = {
     "es": "Piyibei (vaso de infusión fácil)",
     "fr": "piyibei (tasse à infusion facile)",
     "ms": "Piyibei",
-    "ru": "Пяоибэй (стакан для быстрого заваривания)"
+    "ru": "Пяоибэй (стакан для быстрого заваривания)",
+    "de": "Piyibei (Brühbecher mit Sieb)"
    },
    "def": {
     "ko": "거름망이 달려 차를 쉽게 거를 수 있는 간편 다구. 사무실에서 쓰기 좋습니다.",
@@ -3594,7 +3777,8 @@ window.TEAFaiGlossary = {
     "es": "Un vaso de infusión sencillo con filtro incorporado, que se acciona con un botón o levantando una pieza. Práctico para la oficina.",
     "fr": "Une tasse d'infusion pratique avec filtre intégré, actionné par pression ou par soulèvement. Pratique au bureau.",
     "ms": "Cawan bancuhan mudah dengan penapis terbina dalam, diasingkan dengan tekanan atau diangkat keluar. Sesuai digunakan di atas meja pejabat.",
-    "ru": "Удобная чашка для заваривания со встроенным ситечком, отделяемым нажатием или подъёмом. Удобна на рабочем столе."
+    "ru": "Удобная чашка для заваривания со встроенным ситечком, отделяемым нажатием или подъёмом. Удобна на рабочем столе.",
+    "de": "Ein einfacher Brühbecher mit eingebautem Sieb, getrennt durch Pressen oder Anheben. Praktisch am Schreibtisch."
    }
   },
   {
@@ -3616,7 +3800,8 @@ window.TEAFaiGlossary = {
     "es": "Batidor de té (chasen)",
     "fr": "fouet à thé (chasen)",
     "ms": "Tea whisk",
-    "ru": "Чайный венчик (часэн)"
+    "ru": "Чайный венчик (часэн)",
+    "de": "Teebesen"
    },
    "def": {
     "ko": "말차를 휘저어 거품을 내는 대나무 솔. 일본 다도의 필수품입니다.",
@@ -3633,7 +3818,8 @@ window.TEAFaiGlossary = {
     "es": "El batidor de bambú que espuma el matcha. Indispensable en la ceremonia japonesa del té.",
     "fr": "Le fouet en bambou qui fait mousser le matcha. Indispensable à la cérémonie du thé japonaise.",
     "ms": "Pemukul buluh yang membuihkan matcha. Ia amat diperlukan dalam upacara teh Jepun.",
-    "ru": "Бамбуковый венчик, взбивающий матча в пену. Незаменим в японской чайной церемонии."
+    "ru": "Бамбуковый венчик, взбивающий матча в пену. Незаменим в японской чайной церемонии.",
+    "de": "Der Bambusbesen, der Matcha aufschäumt. Unverzichtbar für die japanische Teezeremonie."
    }
   },
   {
@@ -3655,7 +3841,8 @@ window.TEAFaiGlossary = {
     "es": "Cuenco de desechos",
     "fr": "bol à eaux usées",
     "ms": "Waste-water bowl",
-    "ru": "Чаша для слива (шуй юй)"
+    "ru": "Чаша для слива (шуй юй)",
+    "de": "Abwasserschale"
    },
    "def": {
     "ko": "헹군 물과 찌꺼기를 받는 그릇입니다.",
@@ -3672,7 +3859,8 @@ window.TEAFaiGlossary = {
     "es": "El cuenco que recibe el agua de enjuague y los posos durante el servicio.",
     "fr": "Le bol qui reçoit l'eau de rinçage et les résidus pendant le service.",
     "ms": "Mangkuk yang menerima air bilasan dan hampas semasa hidangan.",
-    "ru": "Чаша, принимающая воду от промывания и остатки во время подачи."
+    "ru": "Чаша, принимающая воду от промывания и остатки во время подачи.",
+    "de": "Die Schale, die während des Service Spülwasser und Satz aufnimmt."
    }
   },
   {
@@ -3694,7 +3882,8 @@ window.TEAFaiGlossary = {
     "es": "Bandeja de té",
     "fr": "plateau à thé",
     "ms": "Tea tray",
-    "ru": "Чайный поднос (ча пань)"
+    "ru": "Чайный поднос (ча пань)",
+    "de": "Teetablett"
    },
    "def": {
     "ko": "다구를 올려놓고 흘린 물을 받는 쟁반. 습포 다법의 기본입니다.",
@@ -3711,7 +3900,8 @@ window.TEAFaiGlossary = {
     "es": "La bandeja que sostiene los utensilios y recoge el agua derramada. Es la base del estilo de infusión en húmedo.",
     "fr": "Le plateau qui porte les ustensiles et recueille l'eau renversée. C'est la base du style d'infusion humide.",
     "ms": "Dulang yang memegang bekas-bekas dan menadah air yang tumpah. Ia adalah asas gaya bancuhan basah.",
-    "ru": "Поднос, на котором стоит посуда и который собирает пролитую воду. Это основа стиля влажного заваривания."
+    "ru": "Поднос, на котором стоит посуда и который собирает пролитую воду. Это основа стиля влажного заваривания.",
+    "de": "Das Tablett, das die Gefäße hält und verschüttetes Wasser auffängt. Es ist die Basis des nassen Brühstils."
    }
   },
   {
@@ -3733,7 +3923,8 @@ window.TEAFaiGlossary = {
     "es": "Huigan (dulzura que regresa)",
     "fr": "huigan (douceur revenante)",
     "ms": "Huigan",
-    "ru": "Хуэйгань (возвращающаяся сладость)"
+    "ru": "Хуэйгань (возвращающаяся сладость)",
+    "de": "Huigan (zurückkehrende Süße)"
    },
    "def": {
     "ko": "쓴맛이 지나간 뒤 입안에 단맛이 되돌아오는 느낌. 좋은 차의 기준으로 꼽습니다.",
@@ -3750,7 +3941,8 @@ window.TEAFaiGlossary = {
     "es": "Dulzura que vuelve a la boca después de que pasa el amargor. Se considera una señal de un buen té.",
     "fr": "Douceur qui revient en bouche une fois l'amertume passée. Elle est tenue pour la marque d'un bon thé.",
     "ms": "Kemanisan yang kembali ke mulut selepas kepahitan berlalu. Ia dianggap sebagai tanda teh yang baik.",
-    "ru": "Сладость, возвращающаяся в рот после того, как проходит горечь. Считается признаком хорошего чая."
+    "ru": "Сладость, возвращающаяся в рот после того, как проходит горечь. Считается признаком хорошего чая.",
+    "de": "Süße, die in den Mund zurückkehrt, nachdem die Bitterkeit vergangen ist. Sie gilt als Zeichen eines guten Tees."
    }
   },
   {
@@ -3772,7 +3964,8 @@ window.TEAFaiGlossary = {
     "es": "Houyun (resonancia en la garganta)",
     "fr": "houyun (résonance en gorge)",
     "ms": "Houyun",
-    "ru": "Хоуюнь (горловое послевкусие)"
+    "ru": "Хоуюнь (горловое послевкусие)",
+    "de": "Houyun (Rachenresonanz)"
    },
    "def": {
     "ko": "목 뒤에서 길게 남는 여운. 무이암차에서는 이를 암운(巖韻)이라 부릅니다.",
@@ -3789,7 +3982,8 @@ window.TEAFaiGlossary = {
     "es": "Una resonancia que perdura en el fondo de la garganta. En el té de roca de Wuyi se la llama la «resonancia de la roca».",
     "fr": "Une résonance qui persiste au fond de la gorge. Dans les thés de roche de Wuyi, on l'appelle la « résonance de la roche ».",
     "ms": "Gema yang berlarutan di belakang tekak. Dalam teh batu Wuyi, ia dipanggil 'gema batu'.",
-    "ru": "Отзвук, долго остающийся в глубине горла. В утесном чае Уи его называют «утесным отзвуком» (яньюнь)."
+    "ru": "Отзвук, долго остающийся в глубине горла. В утесном чае Уи его называют «утесным отзвуком» (яньюнь).",
+    "de": "Eine Resonanz, die hinten im Rachen nachklingt. Beim Wuyi-Felsentee wird sie die ‚Felsenresonanz' genannt."
    }
   },
   {
@@ -3811,7 +4005,8 @@ window.TEAFaiGlossary = {
     "es": "Color de la infusión",
     "fr": "liqueur",
     "ms": "Liquor colour",
-    "ru": "Цвет настоя (шуй сэ)"
+    "ru": "Цвет настоя (шуй сэ)",
+    "de": "Aufgussfarbe"
    },
    "def": {
     "ko": "우린 찻물의 색. 차의 종류와 상태를 가늠하는 첫 단서입니다.",
@@ -3828,7 +4023,8 @@ window.TEAFaiGlossary = {
     "es": "El color del licor del té ya infusionado. Es la primera pista sobre el tipo de té y su estado.",
     "fr": "La couleur de la liqueur de thé infusée. C'est le premier indice sur le type et l'état d'un thé.",
     "ms": "Warna cecair teh yang dibancuh. Ia adalah petunjuk pertama kepada jenis dan keadaan sesuatu teh.",
-    "ru": "Цвет заваренного чайного настоя. Это первая подсказка о виде и состоянии чая."
+    "ru": "Цвет заваренного чайного настоя. Это первая подсказка о виде и состоянии чая.",
+    "de": "Die Farbe des gebrühten Teeaufgusses. Sie ist der erste Hinweis auf Art und Zustand eines Tees."
    }
   },
   {
@@ -3850,7 +4046,8 @@ window.TEAFaiGlossary = {
     "es": "Fondo de hojas (hojas usadas)",
     "fr": "feuilles infusées",
     "ms": "Leaf bottom",
-    "ru": "Спитый лист (е ди)"
+    "ru": "Спитый лист (е ди)",
+    "de": "Blattgrund (nasse Blätter)"
    },
    "def": {
     "ko": "다 우린 뒤에 남은 젖은 잎. 잎의 크기와 부드러움으로 원료의 수준을 봅니다.",
@@ -3867,7 +4064,8 @@ window.TEAFaiGlossary = {
     "es": "Las hojas húmedas que quedan tras la infusión. Su tamaño y su flexibilidad muestran la calidad de la materia prima.",
     "fr": "Les feuilles mouillées restant après l'infusion. Leur taille et leur souplesse révèlent la qualité de la matière première.",
     "ms": "Daun basah yang tinggal selepas bancuhan. Saiz dan kelembutannya menunjukkan kualiti bahan mentah.",
-    "ru": "Мокрые листья, оставшиеся после заваривания. Их размер и упругость показывают качество сырья."
+    "ru": "Мокрые листья, оставшиеся после заваривания. Их размер и упругость показывают качество сырья.",
+    "de": "Die nassen Blätter, die nach dem Brühen zurückbleiben. Ihre Größe und Geschmeidigkeit zeigen die Qualität des Rohmaterials."
    }
   },
   {
@@ -3889,7 +4087,8 @@ window.TEAFaiGlossary = {
     "es": "Cha qi (energía del té)",
     "fr": "cha qi (énergie du thé)",
     "ms": "Cha qi",
-    "ru": "Ци чая (ча ци)"
+    "ru": "Ци чая (ча ци)",
+    "de": "Cha Qi (Tee-Energie)"
    },
    "def": {
     "ko": "차를 마신 뒤 몸이 데워지고 기운이 도는 듯한 느낌을 이르는 말입니다.",
@@ -3906,7 +4105,8 @@ window.TEAFaiGlossary = {
     "es": "La sensación, después de beber, de que el calor se extiende y la energía se mueve por el cuerpo.",
     "fr": "La sensation, après avoir bu, d'une chaleur qui se diffuse et d'une énergie qui circule dans le corps.",
     "ms": "Perasaan, selepas minum, kehangatan merebak dan tenaga bergerak ke seluruh badan.",
-    "ru": "Ощущение после питья, когда тепло разливается и энергия движется по телу."
+    "ru": "Ощущение после питья, когда тепло разливается и энергия движется по телу.",
+    "de": "Das Gefühl nach dem Trinken, dass sich Wärme ausbreitet und Energie durch den Körper bewegt."
    }
   },
   {
@@ -3928,7 +4128,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma añejo",
     "fr": "parfum d'âge",
     "ms": "Aged aroma",
-    "ru": "Аромат выдержки (чэнь сян)"
+    "ru": "Аромат выдержки (чэнь сян)",
+    "de": "Reifearoma"
    },
    "def": {
     "ko": "오래 묵은 차에서 나는 깊고 묵직한 향. 보이차 숙성의 지표로 꼽습니다.",
@@ -3945,7 +4146,8 @@ window.TEAFaiGlossary = {
     "es": "El aroma profundo y suave del té largamente envejecido. Es el aroma de referencia del pu-erh maduro.",
     "fr": "Le parfum profond et fondant d'un thé vieilli longtemps. C'est le parfum de référence du pu-erh mature.",
     "ms": "Bau yang mendalam dan matang daripada teh yang telah lama disimpan. Ia adalah aroma penanda aras pu-erh yang telah matang.",
-    "ru": "Глубокий, зрелый аромат долго выдержанного чая. Это эталонный аромат созревшего пуэра."
+    "ru": "Глубокий, зрелый аромат долго выдержанного чая. Это эталонный аромат созревшего пуэра.",
+    "de": "Der tiefe, milde Duft lang gereiften Tees. Er ist das Referenzaroma für gereiften Pu-Erh."
    }
   },
   {
@@ -3967,7 +4169,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma a orquídea",
     "fr": "parfum d'orchidée",
     "ms": "Orchid aroma",
-    "ru": "Аромат орхидеи (лань сян)"
+    "ru": "Аромат орхидеи (лань сян)",
+    "de": "Orchideenaroma"
    },
    "def": {
     "ko": "난초처럼 우아한 꽃향. 철관음과 단총에서 으뜸으로 치는 향입니다.",
@@ -3984,7 +4187,8 @@ window.TEAFaiGlossary = {
     "es": "Un aroma floral elegante, como el de la orquídea. Es el aroma más apreciado del Tieguanyin y el Dancong.",
     "fr": "Un parfum floral élégant, semblable à celui de l'orchidée. C'est le parfum prisé du Tieguanyin et du Dancong.",
     "ms": "Bau bunga yang anggun seperti orkid. Ia adalah aroma yang dihargai pada Tieguanyin dan Dancong.",
-    "ru": "Изысканный цветочный аромат, подобный орхидее. Это ценимый аромат Те Гуань Инь и даньцунов."
+    "ru": "Изысканный цветочный аромат, подобный орхидее. Это ценимый аромат Те Гуань Инь и даньцунов.",
+    "de": "Ein eleganter Blütenduft wie Orchidee. Er ist das geschätzte Aroma von Tieguanyin und Dancong."
    }
   },
   {
@@ -4006,7 +4210,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma a miel",
     "fr": "parfum de miel",
     "ms": "Honey aroma",
-    "ru": "Медовый аромат (ми сян)"
+    "ru": "Медовый аромат (ми сян)",
+    "de": "Honigaroma"
    },
    "def": {
     "ko": "꿀처럼 달콤한 향. 동방미인에서, 작은 벌레가 물어뜯은 잎에서 나는 향이 대표적입니다.",
@@ -4023,7 +4228,8 @@ window.TEAFaiGlossary = {
     "es": "Un aroma dulce como el de la miel. El caso famoso es el Oriental Beauty, cuyas hojas son mordidas por las cigarritas.",
     "fr": "Un parfum doux comme le miel. Le cas célèbre est celui de l'Oriental Beauty, dont les feuilles sont piquées par les cicadelles.",
     "ms": "Bau manis seperti madu. Kes yang terkenal ialah Oriental Beauty, yang daunnya digigit oleh lelompat daun.",
-    "ru": "Сладкий аромат, подобный мёду. Знаменитый случай — Дунфан Мэйжэнь (Восточная красавица), чьи листья покусаны цикадками."
+    "ru": "Сладкий аромат, подобный мёду. Знаменитый случай — Дунфан Мэйжэнь (Восточная красавица), чьи листья покусаны цикадками.",
+    "de": "Ein süßer Duft wie Honig. Der berühmte Fall ist Oriental Beauty, dessen Blätter von Blattzikaden angebissen werden."
    }
   },
   {
@@ -4045,7 +4251,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma puro y fresco",
     "fr": "parfum pur (qingxiang)",
     "ms": "Pure, fresh aroma",
-    "ru": "Чистый аромат (цин сян)"
+    "ru": "Чистый аромат (цин сян)",
+    "de": "Reines, frisches Aroma"
    },
    "def": {
     "ko": "맑고 가벼운 향의 계열. 가볍게 구운 우롱을 청향형이라 부릅니다.",
@@ -4062,7 +4269,8 @@ window.TEAFaiGlossary = {
     "es": "Un estilo de aroma claro y ligero. Los oolongs de tostado ligero se clasifican como de tipo «aroma puro».",
     "fr": "Un style de parfum clair et léger. Les oolongs légèrement torréfiés sont classés dans le type « parfum pur ».",
     "ms": "Gaya aroma yang jernih dan ringan. Oolong yang dipanggang ringan digolongkan sebagai jenis 'aroma tulen'.",
-    "ru": "Чистый, лёгкий стиль аромата. Слегка прокаленные улуны относят к типу «чистого аромата»."
+    "ru": "Чистый, лёгкий стиль аромата. Слегка прокаленные улуны относят к типу «чистого аромата».",
+    "de": "Ein klarer, leichter Aromastil. Leicht geröstete Oolongs werden als Typ ‚reines Aroma' eingestuft."
    }
   },
   {
@@ -4084,7 +4292,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma intenso",
     "fr": "parfum riche (nongxiang)",
     "ms": "Rich aroma",
-    "ru": "Насыщенный аромат (нун сян)"
+    "ru": "Насыщенный аромат (нун сян)",
+    "de": "Kräftiges Aroma"
    },
    "def": {
     "ko": "진하고 무겁게 구운 향의 계열. 전통 철관음의 맛이 이쪽입니다.",
@@ -4101,7 +4310,8 @@ window.TEAFaiGlossary = {
     "es": "Un estilo de aroma pesado y de tostado profundo: el sabor del Tieguanyin tradicional.",
     "fr": "Un style de parfum lourd, profondément torréfié — le goût du Tieguanyin traditionnel.",
     "ms": "Gaya aroma yang berat dan dipanggang mendalam — rasa Tieguanyin tradisional.",
-    "ru": "Тяжёлый, глубоко прокаленный стиль аромата — вкус традиционной Те Гуань Инь."
+    "ru": "Тяжёлый, глубоко прокаленный стиль аромата — вкус традиционной Те Гуань Инь.",
+    "de": "Ein schwerer, tief gerösteter Aromastil – der Geschmack des traditionellen Tieguanyin."
    }
   },
   {
@@ -4123,7 +4333,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma floral",
     "fr": "parfum floral",
     "ms": "Floral aroma",
-    "ru": "Цветочный аромат (хуа сян)"
+    "ru": "Цветочный аромат (хуа сян)",
+    "de": "Blumenaroma"
    },
    "def": {
     "ko": "꽃을 닮은 향 전반을 이르는 말입니다.",
@@ -4140,7 +4351,8 @@ window.TEAFaiGlossary = {
     "es": "Cualquier aroma que recuerde a las flores.",
     "fr": "Tout parfum qui rappelle les fleurs.",
     "ms": "Sebarang bau yang mengingatkan kepada bunga.",
-    "ru": "Любой аромат, напоминающий цветы."
+    "ru": "Любой аромат, напоминающий цветы.",
+    "de": "Jeder Duft, der an Blüten erinnert."
    }
   },
   {
@@ -4162,7 +4374,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma frutal",
     "fr": "parfum fruité",
     "ms": "Fruity aroma",
-    "ru": "Фруктовый аромат (го сян)"
+    "ru": "Фруктовый аромат (го сян)",
+    "de": "Fruchtaroma"
    },
    "def": {
     "ko": "과일을 닮은 향. 홍차에서 나는 사과·복숭아 향이 예다.",
@@ -4179,7 +4392,8 @@ window.TEAFaiGlossary = {
     "es": "Cualquier aroma que recuerde a la fruta: las notas de manzana y melocotón del té negro, por ejemplo.",
     "fr": "Tout parfum qui rappelle les fruits — les notes de pomme et de pêche du thé noir, par exemple.",
     "ms": "Sebarang bau yang mengingatkan kepada buah — nota epal dan pic pada teh hitam, sebagai contoh.",
-    "ru": "Любой аромат, напоминающий фрукты, — например, яблочные и персиковые ноты чёрного чая."
+    "ru": "Любой аромат, напоминающий фрукты, — например, яблочные и персиковые ноты чёрного чая.",
+    "de": "Jeder Duft, der an Früchte erinnert – zum Beispiel die Apfel- und Pfirsichnoten von schwarzem Tee."
    }
   },
   {
@@ -4201,7 +4415,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma a tostado",
     "fr": "parfum torréfié",
     "ms": "Fired aroma",
-    "ru": "Аромат обжарки (чао сян)"
+    "ru": "Аромат обжарки (чао сян)",
+    "de": "Pfannenröstaroma"
    },
    "def": {
     "ko": "솥에서 볶을 때 생기는 고소한 향. 초청 녹차에서 두드러집니다.",
@@ -4218,7 +4433,8 @@ window.TEAFaiGlossary = {
     "es": "El aroma sabroso que nace en el wok durante la fijación en sartén. Destaca en los tés verdes fijados en sartén.",
     "fr": "Le parfum savoureux né dans le wok pendant la fixation à la poêle. Il ressort dans les thés verts fixés à la poêle.",
     "ms": "Bau sedap yang lahir dalam kuali semasa pan-firing. Ia menonjol dalam teh hijau yang digoreng dalam kuali.",
-    "ru": "Аппетитный аромат, рождающийся в воке во время обжаривания. Он выделяется в зелёных чаях, прошедших фиксацию в котле."
+    "ru": "Аппетитный аромат, рождающийся в воке во время обжаривания. Он выделяется в зелёных чаях, прошедших фиксацию в котле.",
+    "de": "Der herzhafte Duft, der im Wok beim Pfannenrösten entsteht. Er sticht bei pfannengerösteten Grüntees hervor."
    }
   },
   {
@@ -4240,7 +4456,8 @@ window.TEAFaiGlossary = {
     "es": "Astringencia",
     "fr": "astringence",
     "ms": "Astringency",
-    "ru": "Терпкость (сэ вэй)"
+    "ru": "Терпкость (сэ вэй)",
+    "de": "Adstringenz"
    },
    "def": {
     "ko": "입안이 오그라드는 떫은 느낌. 카테킨에서 오며, 지나치면 흠이 됩니다.",
@@ -4257,7 +4474,8 @@ window.TEAFaiGlossary = {
     "es": "La sequedad que contrae la boca, procedente de las catequinas. En exceso es un defecto.",
     "fr": "La sécheresse qui resserre la bouche, due aux catéchines. En excès, c'est un défaut.",
     "ms": "Rasa kering yang mengecut dalam mulut, yang datang daripada katekin. Jika berlebihan, ia dianggap satu kecacatan.",
-    "ru": "Вяжущая сухость во рту, происходящая от катехинов. В избытке это недостаток."
+    "ru": "Вяжущая сухость во рту, происходящая от катехинов. В избытке это недостаток.",
+    "de": "Die zusammenziehende Trockenheit im Mund, die von Catechinen kommt. Im Übermaß ist sie ein Fehler."
    }
   },
   {
@@ -4279,7 +4497,8 @@ window.TEAFaiGlossary = {
     "es": "Amargor",
     "fr": "amertume",
     "ms": "Bitterness",
-    "ru": "Горечь (ку вэй)"
+    "ru": "Горечь (ку вэй)",
+    "de": "Bitterkeit"
    },
    "def": {
     "ko": "쓴맛. 좋은 쓴맛은 회감으로 이어지고, 나쁜 쓴맛은 입에 오래 남습니다.",
@@ -4296,7 +4515,8 @@ window.TEAFaiGlossary = {
     "es": "El sabor amargo. Un buen amargor se convierte en dulzura que regresa; uno malo se queda en la lengua.",
     "fr": "L'amertume. Une bonne amertume se transforme en douceur revenante ; une mauvaise reste sur la langue.",
     "ms": "Kepahitan. Kepahitan yang baik bertukar menjadi kemanisan yang kembali; yang buruk kekal di lidah.",
-    "ru": "Горечь. Хорошая горечь переходит в возвращающуюся сладость; плохая остаётся на языке."
+    "ru": "Горечь. Хорошая горечь переходит в возвращающуюся сладость; плохая остаётся на языке.",
+    "de": "Bitterkeit. Eine gute Bitterkeit verwandelt sich in zurückkehrende Süße; eine schlechte bleibt auf der Zunge."
    }
   },
   {
@@ -4318,7 +4538,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma persistente",
     "fr": "parfum résiduel",
     "ms": "Lingering aroma",
-    "ru": "Аромат пустой чашки (цань сян)"
+    "ru": "Аромат пустой чашки (цань сян)",
+    "de": "Anhaltendes Aroma"
    },
    "def": {
     "ko": "다 마신 빈 잔에 남는 향. 잔향이 길면 좋은 차로 꼽습니다.",
@@ -4335,7 +4556,8 @@ window.TEAFaiGlossary = {
     "es": "El aroma que queda en la taza vacía después de beber. Un aroma de taza prolongado es señal de un buen té.",
     "fr": "Le parfum laissé dans la tasse vide après avoir bu. Un long parfum de tasse est le signe d'un bon thé.",
     "ms": "Bau yang tertinggal dalam cawan kosong selepas minum. Aroma cawan yang lama adalah tanda teh yang baik.",
-    "ru": "Аромат, оставшийся в пустой чашке после питья. Долгий аромат чашки — признак хорошего чая."
+    "ru": "Аромат, оставшийся в пустой чашке после питья. Долгий аромат чашки — признак хорошего чая.",
+    "de": "Der Duft, der nach dem Trinken in der leeren Tasse zurückbleibt. Ein langes Tassenaroma ist ein Zeichen eines guten Tees."
    }
   },
   {
@@ -4357,7 +4579,8 @@ window.TEAFaiGlossary = {
     "es": "Salivación",
     "fr": "salivation (shengjin)",
     "ms": "Salivation",
-    "ru": "Слюноотделение (шэн цзинь)"
+    "ru": "Слюноотделение (шэн цзинь)",
+    "de": "Speichelfluss"
    },
    "def": {
     "ko": "차를 마신 뒤 입에 침이 고이는 현상. 회감과 함께 좋은 차의 신호로 봅니다.",
@@ -4374,7 +4597,8 @@ window.TEAFaiGlossary = {
     "es": "La saliva que fluye tras un sorbo. Junto con la dulzura que regresa, se interpreta como señal de un buen té.",
     "fr": "La salive qui afflue après une gorgée. Avec la douceur revenante, on y lit le signe d'un bon thé.",
     "ms": "Air liur mengalir selepas seteguk teh. Bersama kemanisan yang kembali, ia dibaca sebagai tanda teh yang baik.",
-    "ru": "Слюна, выступающая после глотка. Вместе с возвращающейся сладостью это читается как признак хорошего чая."
+    "ru": "Слюна, выступающая после глотка. Вместе с возвращающейся сладостью это читается как признак хорошего чая.",
+    "de": "Speichel, der nach einem Schluck fließt. Zusammen mit zurückkehrender Süße wird er als Zeichen eines guten Tees gelesen."
    }
   },
   {
@@ -4396,7 +4620,8 @@ window.TEAFaiGlossary = {
     "es": "Aroma alto",
     "fr": "parfum intense",
     "ms": "High aroma",
-    "ru": "Высокий аромат (гао сян)"
+    "ru": "Высокий аромат (гао сян)",
+    "de": "Hohes Aroma"
    },
    "def": {
     "ko": "또렷하게 치솟는 강한 향. 고산 우롱의 자랑입니다.",
@@ -4413,7 +4638,8 @@ window.TEAFaiGlossary = {
     "es": "Un aroma fuerte que se eleva con claridad y altura. Es el orgullo de los oolongs de alta montaña.",
     "fr": "Un parfum puissant qui s'élève nettement et haut. C'est la fierté des oolongs de haute montagne.",
     "ms": "Aroma kuat yang naik dengan jelas dan tinggi. Ia adalah kebanggaan oolong gunung tinggi.",
-    "ru": "Сильный аромат, поднимающийся ясно и высоко. Это гордость высокогорных улунов."
+    "ru": "Сильный аромат, поднимающийся ясно и высоко. Это гордость высокогорных улунов.",
+    "de": "Ein starkes Aroma, das klar und hoch aufsteigt. Es ist der Stolz der Hochgebirgs-Oolongs."
    }
   },
   {
@@ -4435,7 +4661,8 @@ window.TEAFaiGlossary = {
     "es": "Envejecimiento",
     "fr": "vieillissement",
     "ms": "Aging",
-    "ru": "Выдержка, старение (чэньхуа)"
+    "ru": "Выдержка, старение (чэньхуа)",
+    "de": "Alterung"
    },
    "def": {
     "ko": "차를 오래 두어 맛과 향이 깊어지는 변화. 보이차는 오래될수록 좋다는 '월진월향(越陳越香)'으로 통합니다.",
@@ -4452,7 +4679,8 @@ window.TEAFaiGlossary = {
     "es": "El cambio por el que un té almacenado gana profundidad en sabor y aroma. Se dice que el pu-erh mejora con los años.",
     "fr": "La transformation par laquelle un thé conservé gagne en profondeur de goût et de parfum. On dit du pu-erh qu'il s'améliore avec l'âge.",
     "ms": "Perubahan apabila teh yang disimpan menjadi semakin mendalam rasa dan baunya. Pu-erh dikatakan bertambah baik dengan usia.",
-    "ru": "Изменение, при котором хранящийся чай становится глубже во вкусе и аромате. Говорят, что пуэр с возрастом становится лучше."
+    "ru": "Изменение, при котором хранящийся чай становится глубже во вкусе и аромате. Говорят, что пуэр с возрастом становится лучше.",
+    "de": "Die Veränderung, durch die ein gelagerter Tee an Geschmack und Duft an Tiefe gewinnt. Pu-Erh soll mit dem Alter besser werden."
    }
   },
   {
@@ -4474,7 +4702,8 @@ window.TEAFaiGlossary = {
     "es": "Almacenamiento en seco",
     "fr": "stockage à sec",
     "ms": "Dry storage",
-    "ru": "Сухое хранение (гань цан)"
+    "ru": "Сухое хранение (гань цан)",
+    "de": "Trockenlagerung"
    },
    "def": {
     "ko": "건조하고 통풍이 잘되는 곳에 차를 보관하는 방식. 변화가 느린 대신 향이 맑게 남습니다.",
@@ -4491,7 +4720,8 @@ window.TEAFaiGlossary = {
     "es": "Guardar el té en un lugar seco y ventilado. El cambio es lento y el aroma se mantiene limpio.",
     "fr": "Conserver le thé dans un endroit sec et ventilé. La transformation est lente, et le parfum reste propre.",
     "ms": "Menyimpan teh di tempat yang kering dan berventilasi. Perubahannya perlahan, dan aromanya kekal jernih.",
-    "ru": "Хранение чая в сухом и проветриваемом месте. Изменения идут медленно, а аромат остаётся чистым."
+    "ru": "Хранение чая в сухом и проветриваемом месте. Изменения идут медленно, а аромат остаётся чистым.",
+    "de": "Tee an einem trockenen, belüfteten Ort lagern. Die Veränderung ist langsam, und das Aroma bleibt sauber."
    }
   },
   {
@@ -4513,7 +4743,8 @@ window.TEAFaiGlossary = {
     "es": "Almacenamiento húmedo",
     "fr": "stockage humide",
     "ms": "Wet storage",
-    "ru": "Влажное хранение (ши цан)"
+    "ru": "Влажное хранение (ши цан)",
+    "de": "Feuchtlagerung"
    },
    "def": {
     "ko": "습한 곳에 두어 숙성을 앞당기는 방식. 빠르지만 곰팡내가 밸 위험이 있습니다.",
@@ -4530,7 +4761,8 @@ window.TEAFaiGlossary = {
     "es": "Guardar el té en humedad para acelerar su envejecimiento. Es rápido, pero corre el riesgo de un toque a moho.",
     "fr": "Conserver le thé dans l'humidité pour hâter son vieillissement. Rapide, mais avec un risque de goût de moisi.",
     "ms": "Menyimpan teh dalam kelembapan untuk mempercepat pematangannya. Cepat, tetapi berisiko tercemar bau hapak.",
-    "ru": "Хранение чая во влажности, чтобы ускорить его старение. Быстро, но есть риск затхлого привкуса."
+    "ru": "Хранение чая во влажности, чтобы ускорить его старение. Быстро, но есть риск затхлого привкуса.",
+    "de": "Tee in Feuchtigkeit lagern, um seine Alterung zu beschleunigen. Schnell, aber mit dem Risiko eines muffigen Beigeschmacks."
    }
   },
   {
@@ -4552,7 +4784,8 @@ window.TEAFaiGlossary = {
     "es": "Mezcla (blending)",
     "fr": "assemblage",
     "ms": "Blending",
-    "ru": "Купажирование (пинь пэй)"
+    "ru": "Купажирование (пинь пэй)",
+    "de": "Blending (Mischen)"
    },
    "def": {
     "ko": "여러 차를 섞어 맛의 균형과 일관성을 맞추는 기술. 홍차 브랜드의 핵심 기법입니다.",
@@ -4569,7 +4802,8 @@ window.TEAFaiGlossary = {
     "es": "Mezclar tés para equilibrar el sabor y mantenerlo constante. Es el oficio central de las marcas de té negro.",
     "fr": "Mélanger des thés pour équilibrer le goût et le garder constant. C'est le savoir-faire central des marques de thé noir.",
     "ms": "Mencampurkan teh untuk mengimbangi rasa dan mengekalkan konsistensinya. Ia adalah kemahiran teras jenama-jenama teh hitam.",
-    "ru": "Смешивание чаёв для баланса вкуса и его постоянства. Это основное ремесло брендов чёрного чая."
+    "ru": "Смешивание чаёв для баланса вкуса и его постоянства. Это основное ремесло брендов чёрного чая.",
+    "de": "Tees mischen, um den Geschmack auszubalancieren und gleichbleibend zu halten. Es ist das Kernhandwerk der Schwarztee-Marken."
    }
   },
   {
@@ -4591,7 +4825,8 @@ window.TEAFaiGlossary = {
     "es": "Grado especial",
     "fr": "grade spécial",
     "ms": "Special grade",
-    "ru": "Высший сорт (тэ цзи)"
+    "ru": "Высший сорт (тэ цзи)",
+    "de": "Sonderklasse"
    },
    "def": {
     "ko": "등급의 맨 위를 가리키는 말. 다만 기준이 나라와 차마다 달라, 이름만으로 차를 판단하기는 어렵습니다.",
@@ -4608,7 +4843,8 @@ window.TEAFaiGlossary = {
     "es": "La cima de una escala de clasificación. Los criterios difieren según el país y el té, así que el nombre por sí solo no permite juzgar un té.",
     "fr": "Le sommet d'une échelle de grades. Les critères diffèrent selon les pays et les thés, si bien que le nom seul ne permet pas de juger un thé.",
     "ms": "Peringkat teratas dalam skala penggredan. Piawaiannya berbeza mengikut negara dan teh, jadi namanya sahaja tidak boleh menilai sesuatu teh.",
-    "ru": "Верх шкалы классификации. Стандарты различаются по странам и чаям, поэтому по одному названию чай судить нельзя."
+    "ru": "Верх шкалы классификации. Стандарты различаются по странам и чаям, поэтому по одному названию чай судить нельзя.",
+    "de": "Die Spitze einer Einstufungsskala. Die Standards unterscheiden sich nach Land und Tee, daher kann der Name allein einen Tee nicht beurteilen."
    }
   },
   {
@@ -4630,7 +4866,8 @@ window.TEAFaiGlossary = {
     "es": "Té famoso",
     "fr": "thé célèbre",
     "ms": "Famous tea",
-    "ru": "Знаменитый чай (мин ча)"
+    "ru": "Знаменитый чай (мин ча)",
+    "de": "Berühmter Tee"
    },
    "def": {
     "ko": "이름난 산지의 이름난 차. 중국의 10대 명차 같은 목록으로 전해집니다.",
@@ -4647,7 +4884,8 @@ window.TEAFaiGlossary = {
     "es": "Un té célebre de un lugar célebre. Listas como la de los diez tés famosos de China transmiten esos nombres.",
     "fr": "Un thé renommé d'un lieu renommé. Des listes comme celle des dix thés célèbres de Chine en transmettent les noms.",
     "ms": "Teh terkenal dari tempat yang terkenal. Senarai seperti sepuluh teh terkenal China menurunkan nama-nama ini.",
-    "ru": "Знаменитый чай из знаменитого места. Такие списки, как десять знаменитых чаёв Китая, передают эти названия дальше."
+    "ru": "Знаменитый чай из знаменитого места. Такие списки, как десять знаменитых чаёв Китая, передают эти названия дальше.",
+    "de": "Ein gefeierter Tee von einem gefeierten Ort. Listen wie Chinas zehn berühmte Tees tragen die Namen weiter."
    }
   },
   {
@@ -4669,7 +4907,8 @@ window.TEAFaiGlossary = {
     "es": "El camino del té",
     "fr": "voie du thé",
     "ms": "The way of tea",
-    "ru": "Путь чая (ча дао)"
+    "ru": "Путь чая (ча дао)",
+    "de": "Der Weg des Tees"
    },
    "def": {
     "ko": "차를 대하는 예법과 정신 전반을 이르는 말. 나라마다 다른 다례 문화가 있습니다.",
@@ -4686,7 +4925,8 @@ window.TEAFaiGlossary = {
     "es": "La etiqueta y el espíritu del té en conjunto. Cada país ha desarrollado su propia cultura de la ceremonia del té.",
     "fr": "L'étiquette et l'esprit du thé dans leur ensemble. Chaque pays a développé sa propre culture de la cérémonie du thé.",
     "ms": "Adab dan semangat teh secara keseluruhan. Setiap negara telah mengembangkan budaya upacara tehnya sendiri.",
-    "ru": "Этикет и дух чая в целом. Каждая страна вырастила свою культуру чайной церемонии."
+    "ru": "Этикет и дух чая в целом. Каждая страна вырастила свою культуру чайной церемонии.",
+    "de": "Die Etikette und der Geist des Tees als Ganzes. Jedes Land hat seine eigene Teezeremoniekultur entwickelt."
    }
   },
   {
@@ -4708,7 +4948,8 @@ window.TEAFaiGlossary = {
     "es": "Arte del té",
     "fr": "art du thé",
     "ms": "Tea art",
-    "ru": "Искусство чая (ча и)"
+    "ru": "Искусство чая (ча и)",
+    "de": "Teekunst"
    },
    "def": {
     "ko": "차를 우리고 대접하는 기술과 예술. 대만에서 발달한 말입니다.",
@@ -4725,7 +4966,8 @@ window.TEAFaiGlossary = {
     "es": "La habilidad y el arte de infusionar y servir el té. El término se desarrolló en Taiwán.",
     "fr": "Le savoir-faire et l'art d'infuser et de servir le thé. Le terme s'est développé à Taïwan.",
     "ms": "Kemahiran dan kesenian membancuh dan menghidangkan teh. Istilah ini berkembang di Taiwan.",
-    "ru": "Умение и артистизм заваривания и подачи чая. Термин развился на Тайване."
+    "ru": "Умение и артистизм заваривания и подачи чая. Термин развился на Тайване.",
+    "de": "Die Fertigkeit und Kunst des Brühens und Servierens von Tee. Der Begriff entwickelte sich in Taiwan."
    }
   },
   {
@@ -4747,7 +4989,8 @@ window.TEAFaiGlossary = {
     "es": "El té y el zen, un mismo sabor",
     "fr": "le thé et le zen ne font qu'un",
     "ms": "Tea and Zen as one",
-    "ru": "Чай и дзэн — один вкус (ча чань и вэй)"
+    "ru": "Чай и дзэн — один вкус (ча чань и вэй)",
+    "de": "Tee und Zen als Eins"
    },
    "def": {
     "ko": "'차와 선은 둘이 아니다'라는 말. 다도의 정신을 상징합니다.",
@@ -4764,7 +5007,8 @@ window.TEAFaiGlossary = {
     "es": "«El té y el zen son un mismo sabor»: el dicho que simboliza el espíritu del camino del té.",
     "fr": "« Le thé et le zen sont un seul goût » — la formule qui symbolise l'esprit de la voie du thé.",
     "ms": "'Teh dan Zen adalah satu rasa' — ungkapan yang melambangkan semangat jalan teh.",
-    "ru": "«Чай и дзэн — один вкус» — изречение, символизирующее дух пути чая."
+    "ru": "«Чай и дзэн — один вкус» — изречение, символизирующее дух пути чая.",
+    "de": "‚Tee und Zen sind ein Geschmack' – der Spruch, der den Geist des Tee-Weges symbolisiert."
    }
   },
   {
@@ -4786,7 +5030,8 @@ window.TEAFaiGlossary = {
     "es": "Té de tributo",
     "fr": "thé de tribut",
     "ms": "Tribute tea",
-    "ru": "Подносный чай (гун ча)"
+    "ru": "Подносный чай (гун ча)",
+    "de": "Tribut-Tee"
    },
    "def": {
     "ko": "황실에 바치던 최고급 차. 용정과 보이차의 옛 명성이 여기서 왔습니다.",
@@ -4803,7 +5048,8 @@ window.TEAFaiGlossary = {
     "es": "El té más fino, enviado a la corte imperial. La antigua fama del Longjing y el pu-erh creció a partir de él.",
     "fr": "Le thé le plus fin, envoyé à la cour impériale. La renommée ancienne du Longjing et du pu-erh en est née.",
     "ms": "Teh terbaik yang dihantar ke istana maharaja. Kemasyhuran lama Longjing dan pu-erh berkembang daripadanya.",
-    "ru": "Лучший чай, посылавшийся императорскому двору. Старая слава Лунцзина и пуэра выросла из этого."
+    "ru": "Лучший чай, посылавшийся императорскому двору. Старая слава Лунцзина и пуэра выросла из этого.",
+    "de": "Der feinste Tee, der an den Kaiserhof gesandt wurde. Der alte Ruhm von Longjing und Pu-Erh wuchs daraus."
    }
   },
   {
@@ -4825,7 +5071,8 @@ window.TEAFaiGlossary = {
     "es": "Té en hoja suelta",
     "fr": "thé en vrac",
     "ms": "Loose-leaf tea",
-    "ru": "Рассыпной чай (сань ча)"
+    "ru": "Рассыпной чай (сань ча)",
+    "de": "Lose-Blatt-Tee"
    },
    "def": {
     "ko": "눌러 굳히지 않은, 잎 그대로의 차입니다.",
@@ -4842,7 +5089,8 @@ window.TEAFaiGlossary = {
     "es": "Té que se deja en hojas sueltas, sin prensarlo nunca en una forma.",
     "fr": "Thé laissé en feuilles libres, jamais pressé en forme.",
     "ms": "Teh yang dibiarkan sebagai daun longgar, tidak pernah ditekan menjadi bentuk.",
-    "ru": "Чай, оставленный в виде рассыпных листьев, никогда не прессовавшийся в форму."
+    "ru": "Чай, оставленный в виде рассыпных листьев, никогда не прессовавшийся в форму.",
+    "de": "Tee, der als lose Blätter belassen und nie in eine Form gepresst wird."
    }
   },
   {
@@ -4864,7 +5112,8 @@ window.TEAFaiGlossary = {
     "es": "Té en pastel",
     "fr": "galette de thé",
     "ms": "Tea cake",
-    "ru": "Чай-лепёшка (бин ча)"
+    "ru": "Чай-лепёшка (бин ча)",
+    "de": "Teekuchen"
    },
    "def": {
     "ko": "잎을 둥근 떡 모양으로 눌러 굳힌 차. 보이차의 대표 형태입니다.",
@@ -4881,7 +5130,8 @@ window.TEAFaiGlossary = {
     "es": "Hojas prensadas en un pastel redondo. Es la forma clásica del pu-erh.",
     "fr": "Feuilles pressées en une galette ronde. C'est la forme classique du pu-erh.",
     "ms": "Daun yang ditekan menjadi kek bulat. Ia adalah bentuk klasik pu-erh.",
-    "ru": "Листья, спрессованные в круглую лепёшку. Это классическая форма пуэра."
+    "ru": "Листья, спрессованные в круглую лепёшку. Это классическая форма пуэра.",
+    "de": "Blätter, die zu einem runden Kuchen gepresst werden. Er ist die klassische Form des Pu-Erh."
    }
   }
  ]

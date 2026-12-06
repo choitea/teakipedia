@@ -325,6 +325,24 @@ window.TEAFaiCulture = [
      "h": "Повседневное дарэ сегодня",
      "p": "Сегодня широко практикуется упрощённое повседневное дарэ. С одним чайником и несколькими чашками дома или в чайном доме люди делятся чаем как временем для спокойствия и беседы. Если вы только начинаете, просто следить за температурой воды и временем заваривания достаточно, чтобы подать хорошую чашку."
     }
+   ],
+   "de": [
+    {
+     "h": "Charye, ein Ritus des Teeanbietens",
+     "p": "Der koreanische Ahnenritus Charye (차례) wird weithin damit erklärt, dass er aus dem Brauch entstand, den Ahnen Tee darzubringen. In den Tempeln, am Hof und in den Gelehrtenhäusern von Goryeo und Joseon wurde Tee sorgfältig zubereitet, wenn Gäste empfangen und Ahnen geehrt wurden. Tee war nie nur ein Getränk; er war eine Weise, sein Herz zu übermitteln."
+    },
+    {
+     "h": "Der grundlegende Ablauf des Darye",
+     "p": "Zuerst kocht man das Wasser und wärmt Kanne und Schalen mit heißem Wasser vor. Die Blätter kommen in die gewärmte Kanne, man gießt Wasser in der richtigen Temperatur auf und lässt den Tee ziehen. Beim Einschenken wechselt man mit kleinen Mengen zwischen den Schalen, damit jede Schale gleich stark wird."
+    },
+    {
+     "h": "Der Geist der Gastfreundschaft",
+     "p": "Das Herz des Darye ist die Haltung, nicht die Technik. Der Gastgeber bereitet alles vor, bevor der Gast sich setzt, und reicht die Schale mit beiden Händen. Während der Gast trinkt, spricht der Gastgeber wenig und bleibt still aufmerksam, damit der Gast sich auf Duft und Geschmack konzentrieren kann."
+    },
+    {
+     "h": "Alltägliches Darye heute",
+     "p": "Heute wird ein vereinfachtes alltägliches Darye weithin praktiziert. Mit einer Kanne und ein paar Schalen zu Hause oder im Teehaus teilen Menschen Tee als Zeit der Ruhe und des Gesprächs. Wer anfängt, dem genügt es, auf Wassertemperatur und Ziehzeit zu achten, um eine gute Schale zu servieren."
+    }
    ]
   },
   "cat": "ceremony",
@@ -352,7 +370,8 @@ window.TEAFaiCulture = [
    "fr": "En Corée, le thé et l'étiquette ne font depuis longtemps qu'un : le mot qui désigne un rite ancestral, charye, signifie littéralement « rite du thé ». Cet article vous guide dans le déroulement du darye quotidien, de l'eau que l'on fait bouillir à la tasse offerte à deux mains.",
    "ne": "कोरियामा चिया र शिष्टाचार लामो समयदेखि एउटै हुन्: पुर्खाको संस्कारलाई बुझाउने शब्द 'छार्ये' को शाब्दिक अर्थ नै 'चिया संस्कार' हो। यस लेखले पानी उमाल्नेदेखि दुवै हातले कप अर्पण गर्नेसम्म, दैनिक दार्येको प्रवाहलाई चिनाउँछ।",
    "ms": "Di Korea, teh dan adab telah lama menjadi satu: perkataan bagi upacara nenek moyang, charye, secara harfiah bermaksud 'upacara teh.' Artikel ini membawa anda melalui aliran darye harian, daripada mendidihkan air hinggalah mempersembahkan cawan dengan kedua-dua tangan.",
-   "ru": "В Корее чай и этикет издавна были едины: слово, обозначающее обряд почитания предков, чарэ, буквально означает «чайный обряд». В этой статье рассказывается о порядке повседневного дарэ — от кипячения воды до подношения чашки обеими руками."
+   "ru": "В Корее чай и этикет издавна были едины: слово, обозначающее обряд почитания предков, чарэ, буквально означает «чайный обряд». В этой статье рассказывается о порядке повседневного дарэ — от кипячения воды до подношения чашки обеими руками.",
+   "de": "In Korea sind Tee und Etikette seit Langem eins: Das Wort für einen Ahnenritus, Charye, bedeutet wörtlich „Teeritus“. Dieser Artikel führt durch den Ablauf des alltäglichen Darye, vom Wasserkochen bis zum Überreichen der Schale mit beiden Händen."
   },
   "title": {
    "en": "Korean Darye — The Etiquette of Offering Tea",
@@ -372,7 +391,8 @@ window.TEAFaiCulture = [
    "fr": "Le darye coréen — L'étiquette de l'offrande du thé",
    "ne": "कोरियाली दार्ये — चिया अर्पण गर्ने शिष्टाचार",
    "ms": "Darye Korea — Adab Mempersembahkan Teh",
-   "ru": "Корейское дарэ — этикет подношения чая"
+   "ru": "Корейское дарэ — этикет подношения чая",
+   "de": "Koreanisches Darye — Die Etikette des Teeanbietens"
   }
  },
  {
@@ -628,6 +648,20 @@ window.TEAFaiCulture = [
      "h": "Маленькие сосуды, крепкий чай, много кругов",
      "p": "Заваривание гунфу использует чайник размером с ладонь или гайвань, щедро наполненные листьями, завариваемые недолго и повторяемые пять и более раз. Каждый пролив слегка меняется по аромату и вкусу, и пробовать это изменение круг за кругом — удовольствие этого стиля."
     }
+   ],
+   "de": [
+    {
+     "h": "Die Heimat des Gongfu-Tees",
+     "p": "Gongfu-Tee (工夫茶) entwickelte sich in Chaozhou in Guangdong und in der Minnan-Region im südlichen Fujian. Aufzeichnungen aus der Qing-Dynastie beschreiben bereits den Chaozhou-Gongfu-Tee, und dieser Stil hat die Teepraxis in ganz China und Taiwan stark beeinflusst."
+    },
+    {
+     "h": "„Gongfu“ bedeutet Zeit und Sorgfalt",
+     "p": "Hier bedeutet Gongfu keine Kampfkunst. Es bedeutet, einer Sache Zeit und Können zu widmen. Der Name spiegelt die Sorgfalt in jedem Schritt: gute Blätter wählen, das Wasser erhitzen und in kurzen, wiederholten Aufgüssen brühen."
+    },
+    {
+     "h": "Kleine Gefäße, starker Tee, viele Runden",
+     "p": "Beim Gongfu-Brühen wird eine handtellergroße Kanne oder ein Gaiwan großzügig mit Blättern gefüllt, kurz ziehen gelassen und fünfmal oder öfter wiederholt. Jeder Aufguss verändert sich leicht in Duft und Geschmack, und diese Veränderung Runde für Runde zu verkosten ist die Freude an diesem Stil."
+    }
    ]
   },
   "cat": "ceremony",
@@ -655,7 +689,8 @@ window.TEAFaiCulture = [
    "fr": "Né à Chaozhou et dans le sud du Fujian, le thé gongfu prépare un thé corsé dans une minuscule théière ou un gaiwan et se partage en de nombreuses infusions courtes. Découvrez le rôle du pichet d'équité et de la tasse à parfum, et pourquoi « gongfu » signifie temps et soin.",
    "ne": "छाओझोउ र दक्षिणी फुजियानमा जन्मिएको गोङफु चियाले सानो पात्र वा गाइवाङमा गाढा चिया बनाउँछ र धेरै छोटा भिजाइहरूमा बाँड्छ। फेयरनेस पिचर र अरोमा कपले के गर्छन् र 'गोङफु' भनेको किन समय र हेरचाह हो भनेर जान्नुहोस्।",
    "ms": "Lahir di Chaozhou dan selatan Fujian, teh gongfu membancuh teh pekat dalam teko kecil atau gaiwan dan berkongsinya melalui banyak resapan pendek. Ketahui fungsi jag keadilan dan cawan aroma, dan mengapa 'gongfu' bermaksud masa dan ketelitian.",
-   "ru": "Родившийся в Чаочжоу и на юге Фуцзяни, чай гунфу заваривает крепкий чай в крошечном чайнике или гайвани и делится им за множество коротких проливов. Узнайте, для чего нужны чаша справедливости и ароматическая чашка, и почему «гунфу» означает время и заботу."
+   "ru": "Родившийся в Чаочжоу и на юге Фуцзяни, чай гунфу заваривает крепкий чай в крошечном чайнике или гайвани и делится им за множество коротких проливов. Узнайте, для чего нужны чаша справедливости и ароматическая чашка, и почему «гунфу» означает время и заботу.",
+   "de": "In Chaozhou und im südlichen Fujian entstanden, brüht Gongfu-Tee starken Tee in einer winzigen Kanne oder einem Gaiwan und teilt ihn über viele kurze Aufgüsse. Erfahren Sie, was der Fairness-Krug und die Duftschale tun und warum „Gongfu“ Zeit und Sorgfalt bedeutet."
   },
   "title": {
    "en": "Chinese Gongfu Tea — Small Pots, Many Infusions",
@@ -675,7 +710,8 @@ window.TEAFaiCulture = [
    "fr": "Le thé gongfu chinois — Petites théières, nombreuses infusions",
    "ne": "चिनियाँ गोङफु चिया — साना पात्र, धेरै पटकको भिजाइ",
    "ms": "Teh Gongfu Cina — Teko Kecil, Banyak Resapan",
-   "ru": "Китайский чай гунфу — маленькие чайники, много проливов"
+   "ru": "Китайский чай гунфу — маленькие чайники, много проливов",
+   "de": "Chinesischer Gongfu-Tee — Kleine Kannen, viele Aufgüsse"
   }
  },
  {
@@ -1003,6 +1039,24 @@ window.TEAFaiCulture = [
      "h": "Основные правила для гостей",
      "p": "Получив чашу, гость слегка кланяется, затем немного поворачивает чашу на ладони, чтобы не пить с её украшенной передней стороны. Закончив, гость вытирает край, любуется чашей и благодарит хозяина. Знания этого простого порядка вполне достаточно для первого опыта."
     }
+   ],
+   "de": [
+    {
+     "h": "Matcha in einer Schale schlagen",
+     "p": "Im Sadō wird pulverisierter Matcha in eine Teeschale (Chawan) gegeben, heißes Wasser hinzugefügt und der Tee mit einem Bambusbesen (Chasen) schaumig geschlagen. Der Gastgeber bereitet den Tee vor jedem Gast zu, und eine saisonale Süßigkeit wird zuerst serviert, um die Bitterkeit des Matcha auszugleichen."
+    },
+    {
+     "h": "Sen no Rikyū und Wabi",
+     "p": "Sen no Rikyū, dem Teemeister des 16. Jahrhunderts, wird zugeschrieben, den Wabi-Stil des Tees vervollkommnet zu haben — Schönheit in Einfachheit und Unvollkommenheit zu finden. Statt üppiger Utensilien schätzte er rustikale Schalen und kleine Teeräume, und Sadō nahm als Weg geistiger Disziplin Gestalt an."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Der geschätzte Ausdruck Ichi-go ichi-e (一期一會) bedeutet, dass diese Begegnung nur ein einziges Mal im Leben stattfinden wird. Der Gastgeber gießt volle Sorgfalt in einen Anlass, der sich nie wiederholt, und der Gast empfängt diese Sorgfalt mit Dankbarkeit und genießt die eine Schale."
+    },
+    {
+     "h": "Grundlegende Manieren für Gäste",
+     "p": "Beim Empfang der Schale verneigt sich ein Gast leicht, dreht dann die Schale auf der Handfläche ein wenig, um nicht von ihrer verzierten Vorderseite zu trinken. Nach dem Austrinken wischt der Gast den Rand ab, bewundert die Schale und dankt dem Gastgeber. Diesen einfachen Ablauf zu kennen, genügt für eine erste Erfahrung vollkommen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1029,7 +1083,8 @@ window.TEAFaiCulture = [
    "fr": "Dans le sadō japonais, le matcha est fouetté dans un bol à thé et servi à chaque invité. Cet article présente l'esthétique wabi de Sen no Rikyū, l'esprit de l'ichi-go ichi-e et les bonnes manières de base pour les invités débutants.",
    "ne": "जापानी सादोमा, माचा चिया कचौरामा फेटेर हरेक पाहुनालाई पस्किइन्छ। यस लेखले सेन नो रिक्युको वाबी सौन्दर्य, इचि-गो इचि-एको भावना, र शुरुआतीहरूका लागि आधारभूत पाहुना शिष्टाचार चिनाउँछ।",
    "ms": "Dalam sadō Jepun, matcha dikacau dalam mangkuk teh dan dihidangkan kepada setiap tetamu. Artikel ini memperkenalkan estetik wabi Sen no Rikyū, semangat ichi-go ichi-e, dan adab asas tetamu untuk pemula.",
-   "ru": "В японском садо матча взбивается в чайной чаше и подаётся каждому гостю. В этой статье представлены эстетика ваби Сэн-но Рикю, дух ити-го ити-э и основные правила поведения гостя для начинающих."
+   "ru": "В японском садо матча взбивается в чайной чаше и подаётся каждому гостю. В этой статье представлены эстетика ваби Сэн-но Рикю, дух ити-го ити-э и основные правила поведения гостя для начинающих.",
+   "de": "Im japanischen Sadō wird Matcha in einer Teeschale geschlagen und jedem Gast serviert. Dieser Artikel stellt Sen no Rikyūs Wabi-Ästhetik, den Geist des Ichi-go ichi-e und grundlegende Gästemanieren für Anfänger vor."
   },
   "title": {
    "en": "Japanese Sadō — One Cup, One Meeting",
@@ -1049,7 +1104,8 @@ window.TEAFaiCulture = [
    "fr": "Le sadō japonais — Une tasse, une rencontre",
    "ne": "जापानी सादो — एउटा कप, एउटा भेट",
    "ms": "Sadō Jepun — Satu Cawan, Satu Pertemuan",
-   "ru": "Японское садо — одна чашка, одна встреча"
+   "ru": "Японское садо — одна чашка, одна встреча",
+   "de": "Japanisches Sadō — Eine Schale, eine Begegnung"
   }
  },
  {
@@ -1377,6 +1433,24 @@ window.TEAFaiCulture = [
      "h": "Маленький чайник из цзыша, концентрированные глотки",
      "p": "И лаожэнь ча, и чайное искусство используют маленький глиняный чайник из цзыша, щедро наполненный листьями, завариваемый короткими повторяющимися проливами. Чашки крошечные, но каждый глоток концентрированный, и делиться тем, как меняется вкус от пролива к проливу, — радость тайваньского улуна."
     }
+   ],
+   "de": [
+    {
+     "h": "Laoren Cha, langsam geteilter Tee",
+     "p": "Laoren Cha (老人茶, „Tee der Älteren“) war der alltägliche Brauch älterer Menschen, sich unter Bäumen oder Vordächern zu versammeln, Oolong stark in einer kleinen Kanne zu brühen und ihn langsam zu teilen. Das Wort „Ältere“ trägt eine Haltung in sich: Tee wird nie gehetzt."
+    },
+    {
+     "h": "Hinein ins Teekunsthaus",
+     "p": "Als Taiwans Wirtschaft in den 1970er und 1980er Jahren wuchs, vermehrten sich Teehäuser, die dem Tee gewidmet waren — Chayiguan —, und die Art des Laoren Cha wurde zu einer formellen „Teekunst“ verfeinert. Heute sind diese Teehäuser der Ort, an dem Besucher taiwanischen Oolong am häufigsten erleben."
+    },
+    {
+     "h": "Duft zuerst, mit der Duftschale",
+     "p": "Taiwanische Teekunst ist dafür bekannt, den Duft vor dem Geschmack zu genießen. Gebrühter Tee wird zuerst in eine hohe Duftschale (Wenxiangbei) gegossen, dann in die Trinkschale umgefüllt; der Gast hebt dann die geleerte Duftschale und atmet den zurückbleibenden Duft ein — ein Mittel, um das reiche Aroma des Oolong voll zu genießen."
+    },
+    {
+     "h": "Kleine Zisha-Kanne, konzentrierte Schlucke",
+     "p": "Sowohl Laoren Cha als auch die Teekunst verwenden eine kleine Zisha-Tonkanne, großzügig mit Blättern gefüllt und in kurzen wiederholten Aufgüssen gebrüht. Die Schalen sind winzig, aber jeder Schluck ist konzentriert, und zu teilen, wie sich der Geschmack über die Aufgüsse verändert, ist die Freude am taiwanischen Oolong."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1404,7 +1478,8 @@ window.TEAFaiCulture = [
    "fr": "À Taïwan, les anciens se réunissaient autrefois pour partager un oolong corsé préparé dans de minuscules théières en argile — une coutume appelée laoren cha, devenue les maisons d'art du thé d'aujourd'hui. Découvrez le rituel qui met l'arôme à l'honneur grâce à la tasse à parfum.",
    "ne": "ताइवानमा, वृद्धहरू एक समय साना माटाका पात्रहरूबाट गाढा उलोङ बाँड्न भेला हुन्थे — लाओरेन चा भनिने चलन, जुन आजका चिया-कला घरहरूमा विकास भयो। सुगन्ध कप प्रयोग गरेर सुगन्धलाई पहिले राख्ने विधि पत्ता लगाउनुहोस्।",
    "ms": "Di Taiwan, golongan tua dahulu berkumpul untuk berkongsi oolong pekat daripada teko tanah liat yang kecil — adat yang dipanggil laoren cha yang berkembang menjadi rumah seni teh hari ini. Temui ritual mengutamakan aroma menggunakan cawan haruman.",
-   "ru": "На Тайване пожилые люди когда-то собирались, чтобы делиться крепким улуном из крошечных глиняных чайников — обычай под названием лаожэнь ча, который вырос в сегодняшние дома чайного искусства. Откройте для себя ритуал, где аромат на первом месте, с использованием ароматической чашки."
+   "ru": "На Тайване пожилые люди когда-то собирались, чтобы делиться крепким улуном из крошечных глиняных чайников — обычай под названием лаожэнь ча, который вырос в сегодняшние дома чайного искусства. Откройте для себя ритуал, где аромат на первом месте, с использованием ароматической чашки.",
+   "de": "In Taiwan versammelten sich einst Ältere, um starken Oolong aus winzigen Tonkannen zu teilen — ein Brauch namens Laoren Cha, der zu den heutigen Teekunsthäusern heranwuchs. Entdecken Sie das Ritual, bei dem der Duft zuerst kommt, mit der Duftschale."
   },
   "title": {
    "en": "Taiwanese Tea Art — From Laoren Cha to the Teahouse",
@@ -1424,7 +1499,8 @@ window.TEAFaiCulture = [
    "fr": "L'art du thé taïwanais — Du laoren cha à la maison de thé",
    "ne": "ताइवानी चिया कला — लाओरेन चादेखि चियाघरसम्म",
    "ms": "Seni Teh Taiwan — Daripada Laoren Cha ke Kedai Teh",
-   "ru": "Тайваньское чайное искусство — от лаожэнь ча до чайного дома"
+   "ru": "Тайваньское чайное искусство — от лаожэнь ча до чайного дома",
+   "de": "Taiwanische Teekunst — Vom Laoren Cha zum Teehaus"
   }
  },
  {
@@ -1752,6 +1828,24 @@ window.TEAFaiCulture = [
      "h": "Повседневный перерыв на чай",
      "p": "Отдельно от формального послеобеденного чая, короткий перерыв на чай вплетён в повседневную британскую жизнь. Остановить работу ради кружки пакетированного чая с молоком — маленький сигнал, что пора отдохнуть. Предложить посетителю сначала чашку чая — также основной жест британского гостеприимства."
     }
+   ],
+   "de": [
+    {
+     "h": "Wie der Nachmittagstee begann",
+     "p": "Im Großbritannien der Mitte des 19. Jahrhunderts verbreitete sich in der aristokratischen Gesellschaft der Brauch, zwischen Mittagessen und einem späten Abendessen Tee mit leichten Speisen zu sich zu nehmen, und dies gilt als Ursprung des Nachmittagstees. Schwarzer Tee wird stark in einer Teekanne gebrüht, in Tassen gegossen und mit Milch und Zucker nach Geschmack abgerundet. Dieser milchige, kräftige Aufguss wurde zu Großbritanniens charakteristischer Art, Tee zu trinken."
+    },
+    {
+     "h": "Die drei Ebenen, in Reihenfolge",
+     "p": "In Hotels und Teeräumen kommt der Nachmittagstee gewöhnlich auf einem dreistöckigen Ständer. Die übliche Reihenfolge beginnt mit herzhaften Sandwiches wie Gurke auf der untersten Ebene, geht weiter zu Scones mit Clotted Cream und Marmelade in der Mitte und endet mit Kuchen und kleinen Gebäcken oben. Ob zuerst die Sahne oder die Marmelade auf einen Scone kommt, ist an sich schon eine freundschaftliche regionale Rivalität."
+    },
+    {
+     "h": "Milch zuerst oder Tee zuerst?",
+     "p": "In Großbritannien gibt es eine langjährige, gutmütige Debatte darüber, ob die Milch vor dem Tee oder danach in die Tasse gehört. Milch zuerst einzufüllen soll empfindliche Porzellantassen vor dem Schock des heißen Tees geschützt haben. Keine der beiden Arten ist falsch; jeder Haushalt hat einfach seine eigene Gewohnheit."
+    },
+    {
+     "h": "Die alltägliche Teepause",
+     "p": "Getrennt vom formellen Nachmittagstee ist die kurze Teepause in den britischen Alltag eingewoben. Die Arbeit für eine Tasse Beuteltee mit Milch zu unterbrechen, ist ein kleines Zeichen dafür, dass es Zeit ist, sich auszuruhen. Einem Besucher zuerst eine Tasse Tee anzubieten, ist ebenfalls eine grundlegende Geste britischer Gastfreundschaft."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1779,7 +1873,8 @@ window.TEAFaiCulture = [
    "fr": "Un thé noir corsé infusé en théière, servi avec du lait et du sucre, et le rituel des trois étages de sandwichs, scones et gâteaux — sans oublier la pause thé du quotidien.",
    "ne": "पात्रमा गाढा बनाएको कालो चिया, दूध र चिनीसँग पस्किएको, र स्यान्डविच, स्कोन र केकहरूको तीन-तले विधि — साथै दैनिक चिया विश्राम।",
    "ms": "Teh hitam pekat yang dibancuh dalam teko, dihidangkan dengan susu dan gula, serta ritual tiga tingkat sandwic, skon dan kek — serta waktu rehat teh harian.",
-   "ru": "Крепкий чёрный чай, заваренный в чайнике, подаваемый с молоком и сахаром, и трёхъярусный ритуал сэндвичей, сконов и пирожных — плюс повседневный перерыв на чай."
+   "ru": "Крепкий чёрный чай, заваренный в чайнике, подаваемый с молоком и сахаром, и трёхъярусный ритуал сэндвичей, сконов и пирожных — плюс повседневный перерыв на чай.",
+   "de": "Starker schwarzer Tee, in einer Kanne gebrüht, mit Milch und Zucker serviert, und das dreistöckige Ritual aus Sandwiches, Scones und Kuchen — dazu die alltägliche Teepause."
   },
   "title": {
    "en": "British Afternoon Tea",
@@ -1799,7 +1894,8 @@ window.TEAFaiCulture = [
    "fr": "L'afternoon tea britannique",
    "ne": "ब्रिटिश दिउँसोको चिया",
    "ms": "Teh Petang British",
-   "ru": "Британский послеобеденный чай"
+   "ru": "Британский послеобеденный чай",
+   "de": "Britischer Nachmittagstee"
   }
  },
  {
@@ -2127,6 +2223,24 @@ window.TEAFaiCulture = [
      "h": "Символ гостеприимства",
      "p": "Покупаете ли вы что-то в магазине, посещаете офис или впервые приходите к кому-то домой, стакан чая появляется первым. Предложить чай — самый основной приём и сигнал к началу разговора — маленький, горячий стакан, который соединяет людей."
     }
+   ],
+   "de": [
+    {
+     "h": "Der Çaydanlık: eine Teekanne in zwei Stockwerken",
+     "p": "Türkischer Tee wird in einem Çaydanlık zubereitet, einem gestapelten Kesselpaar. Im unteren Kessel kocht Wasser; ein Teil davon benetzt die Blätter im kleineren oberen Kessel, der dann langsam im Dampf zu einem starken Konzentrat brüht. Das Konzentrat wird in ein Glas gegossen und mit heißem Wasser aus dem unteren Kessel aufgefüllt, sodass jeder Trinker die Stärke nach Geschmack anpassen kann."
+    },
+    {
+     "h": "Tulpengläser ohne Henkel",
+     "p": "Der Tee wird in kleinen Glastassen ohne Henkel serviert. Ihre eingeschnürte, tulpenartige Form zeigt die tiefrote Farbe des Tees, und das dünne Glas fühlt sich knackig an den Lippen an. Zucker kommt gewöhnlich als Würfel dazu, statt für einen eingerührt zu werden, mit einer Untertasse und einem kleinen Löffel."
+    },
+    {
+     "h": "Das durstigste Teeland der Welt",
+     "p": "Die Türkei zählt zu den Ländern mit dem weltweit höchsten Teeverbrauch pro Person. Die Region Rize an der Schwarzmeerküste ist ihr bekanntestes Anbaugebiet und liefert einen Großteil des zu Hause getrunkenen Tees. In vielen Haushalten bleibt der Kessel vom Frühstück bis spät in die Nacht auf dem Herd."
+    },
+    {
+     "h": "Ein Symbol der Gastfreundschaft",
+     "p": "Ob man in einem Geschäft etwas kauft, ein Büro besucht oder zum ersten Mal bei jemandem zu Hause ankommt — ein Glas Tee erscheint zuerst. Tee anzubieten ist die grundlegendste Begrüßung und das Zeichen dafür, dass das Gespräch beginnen kann — ein kleines, heißes Glas, das Menschen verbindet."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2153,7 +2267,8 @@ window.TEAFaiCulture = [
    "fr": "Un thé infusé corsé dans un çaydanlık superposé, ajusté à l'eau chaude et servi avec des morceaux de sucre dans des verres tulipe sans anse — l'hospitalité dans le pays où la consommation de thé par habitant est la plus élevée au monde.",
    "ne": "तहबद्ध चायदानलिकमा गाढा बनाएको चिया, तातो पानीले मिलाइएको, र ह्यान्डल नभएका ट्युलिप गिलासहरूमा चिनीका टुक्रासँग पस्किएको — प्रतिव्यक्ति विश्वकै सबैभन्दा बढी चिया खपत हुने देशमा आतिथ्य।",
    "ms": "Teh dibancuh pekat dalam çaydanlık bertingkat, dilaraskan dengan air panas, dan dihidangkan dengan kiub gula dalam gelas tulip tanpa tangkai — layanan mesra di negara dengan penggunaan teh per kapita tertinggi di dunia.",
-   "ru": "Чай, заваренный крепко в составном чайданлыке, разбавленный горячей водой и подаваемый с кусочками сахара в стаканах-тюльпанах без ручек — гостеприимство в стране с самым высоким потреблением чая на человека в мире."
+   "ru": "Чай, заваренный крепко в составном чайданлыке, разбавленный горячей водой и подаваемый с кусочками сахара в стаканах-тюльпанах без ручек — гостеприимство в стране с самым высоким потреблением чая на человека в мире.",
+   "de": "Tee, stark in einem gestapelten Çaydanlık gebrüht, mit heißem Wasser angepasst und mit Zuckerwürfeln in griff­losen Tulpengläsern serviert — Gastfreundschaft in einem Land mit dem weltweit höchsten Teeverbrauch pro Person."
   },
   "title": {
    "en": "Turkish Çay",
@@ -2173,7 +2288,8 @@ window.TEAFaiCulture = [
    "fr": "Le çay turc",
    "ne": "टर्कीको चाय",
    "ms": "Çay Turki",
-   "ru": "Турецкий чай"
+   "ru": "Турецкий чай",
+   "de": "Türkischer Çay"
   }
  },
  {
@@ -2501,6 +2617,24 @@ window.TEAFaiCulture = [
      "h": "Гостеприимство весь день",
      "p": "Атай появляется не только для гостей, но и на семейных трапезах, во время торга в магазинах и за долгими беседами с друзьями. Чай обычно готовит и наливает глава домохозяйства или хозяин, потому что делать это самому — знак уважения. В Марокко чайник чая — это приглашение войти и отдохнуть."
     }
+   ],
+   "de": [
+    {
+     "h": "Grüner Tee mit Minze und Zucker",
+     "p": "Marokkanischer Atay wird gewöhnlich mit chinesischem Gunpowder-Grüntee als Basis zubereitet, in der Kanne mit frischen Minzblättern und einer großzügigen Menge Zucker gebrüht. Der Geschmack ist eine Verbindung aus kühlem Minzduft und starker Süße, zu den Mahlzeiten oder danach als Erfrischung getrunken. Er wird in kleinen, verzierten Gläsern serviert."
+    },
+    {
+     "h": "Das hohe Eingießen und der Schaum",
+     "p": "Atay wird eingegossen, indem die Kanne hoch über dem Glas gehalten wird, in einem dünnen Strahl. Dadurch wird Luft in den Tee gefaltet, sodass sich oben ein feiner Schaum absetzt, und ein guter Schaum ist das Zeichen einer gut gemachten Kanne. Das hohe Eingießen selbst ist eine kleine Darbietung für den Gast — ein Ausdruck von Sorgfalt."
+    },
+    {
+     "h": "Drei Gläser für den Gast",
+     "p": "Marokko ist für den Brauch bekannt, einem Gast bis zu drei Gläser Tee anzubieten. Die mit Teetrinken verbrachte Zeit ist Zeit des Willkommenseins, sodass man, wenn man ein Glas austrinkt und sofort geht, den Sinn des Rituals verfehlen kann. Ein Sprichwort verbindet Bedeutungen mit den drei Gläsern — Sanftheit wie das Leben, Stärke wie die Liebe, Bitterkeit wie der Tod."
+    },
+    {
+     "h": "Gastfreundschaft den ganzen Tag",
+     "p": "Atay erscheint nicht nur für Gäste, sondern bei Familienmahlzeiten, beim Feilschen in Geschäften und bei langen Gesprächen mit Freunden. Der Tee wird gewöhnlich vom Haushaltsvorstand oder Gastgeber zubereitet und eingegossen, weil es ein Zeichen des Respekts ist, ihn selbst zu machen. In Marokko ist eine Kanne Tee eine Einladung, hereinzukommen und sich auszuruhen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2527,7 +2661,8 @@ window.TEAFaiCulture = [
    "fr": "Un thé vert à la menthe fraîche et au sucre, versé de haut pour faire naître une mousse — le rituel d'accueil du Maroc, célèbre pour les trois verres offerts à l'invité.",
    "ne": "ताजा पुदिना र चिनीसहितको हरियो चिया, फिँज उठाउन उचाइबाट खन्याइएको — मोरक्कोको स्वागतको विधि, पाहुनालाई दिइने तीन गिलासका लागि प्रसिद्ध।",
    "ms": "Teh hijau dengan pudina segar dan gula, dituang dari tempat tinggi untuk menaikkan buih — ritual sambutan Maghribi, terkenal dengan tiga gelas yang ditawarkan kepada tetamu.",
-   "ru": "Зелёный чай со свежей мятой и сахаром, наливаемый с высоты, чтобы поднять пену, — марокканский ритуал приветствия, знаменитый тремя стаканами, предлагаемыми гостю."
+   "ru": "Зелёный чай со свежей мятой и сахаром, наливаемый с высоты, чтобы поднять пену, — марокканский ритуал приветствия, знаменитый тремя стаканами, предлагаемыми гостю.",
+   "de": "Grüner Tee mit frischer Minze und Zucker, aus der Höhe eingegossen, um einen Schaum zu erzeugen — Marokkos Willkommensritual, berühmt für die drei Gläser, die einem Gast angeboten werden."
   },
   "title": {
    "en": "Moroccan Atay",
@@ -2547,7 +2682,8 @@ window.TEAFaiCulture = [
    "fr": "L'atay marocain",
    "ne": "मोरक्कोको अताय",
    "ms": "Atay Maghribi",
-   "ru": "Марокканский атай"
+   "ru": "Марокканский атай",
+   "de": "Marokkanischer Atay"
   }
  },
  {
@@ -2875,6 +3011,24 @@ window.TEAFaiCulture = [
      "h": "Самовар на рельсах",
      "p": "В такой огромной стране, как Россия, поезда дальнего следования были частью жизни, а чай — их спутником. В поездах чай подавали в стаканах, вставленных в металлические подстаканники, чтобы напиток не расплёскивался при покачивании вагона, — образ, ставший культовым. И сегодня горячий стакан чая согревает пассажиров в долгих железнодорожных путешествиях по России."
     }
+   ],
+   "de": [
+    {
+     "h": "Der Samowar: ein Kessel, der von selbst kocht",
+     "p": "Ein Samowar ist ein Metallgefäß, das Wasser kocht und heiß hält; sein Name selbst trägt den russischen Sinn von „selbstkochend“. Traditionell wurde er mit Holz oder Holzkohle befeuert; heute sind elektrische Versionen üblich. Mit einem Samowar in der Mitte des Tisches versammelten sich Familie und Gäste um ihn und verbrachten lange Stunden beim Tee."
+    },
+    {
+     "h": "Zavarka: starkes Konzentrat, verdünnt",
+     "p": "Die russische Methode beginnt mit Zavarka — Teeblättern, die in einer kleinen Kanne sehr stark zu einem Konzentrat gebrüht werden. Zum Servieren gießt man ein wenig Zavarka in eine Tasse und füllt mit heißem Wasser aus dem Samowar auf, wobei man die Stärke dem eigenen Geschmack anpasst. Einmal gebrüht, können viele Menschen stundenlang Tee genießen, jeder in seiner bevorzugten Stärke."
+    },
+    {
+     "h": "Marmelade und Zucker zwischen den Zähnen",
+     "p": "Russen nehmen traditionell einen Löffel Marmelade (Varenye) zu ihrem Tee oder rühren sie ein. Ein älterer Brauch war es, einen Zuckerwürfel zwischen den Zähnen zu halten und den Tee hindurch zu schlürfen, sodass die Süße nach und nach einsickert. Bitter und süß zusammen genossen, in kleinen Dosen — eine Teekultur, geprägt von einem kalten Land."
+    },
+    {
+     "h": "Der Samowar auf den Schienen",
+     "p": "In einem so riesigen Land wie Russland gehörten Fernzüge zum Leben, und Tee war ihr Begleiter. In Zügen wurde Tee in Gläsern serviert, die in Metallhaltern namens Podstakannik standen, damit das Getränk nicht verschüttete, während der Wagen schaukelte — ein Bild, das ikonisch wurde. Noch heute tröstet ein heißes Glas Tee Passagiere auf Russlands langen Zugreisen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2901,7 +3055,8 @@ window.TEAFaiCulture = [
    "fr": "De l'eau maintenue bouillante dans un samovar, un concentré fort de zavarka dilué selon le goût — la façon russe de boire le thé, avec de la confiture à côté, des morceaux de sucre entre les dents, et le samovar comme compagnon des longs voyages en train.",
    "ne": "समोवारमा उम्लिरहेको पानी, स्वादअनुसार पातलो पारिने बाक्लो जाभार्का सान्द्र — रुसको चिया खाने तरिका, साथमा जाम, दाँतबीच चिनीको टुक्रा, र लामो रेल यात्राको साथी समोवार।",
    "ms": "Air yang sentiasa mendidih dalam samovar, pati teh zavarka yang pekat dicairkan mengikut citarasa — cara minum teh Rusia, dengan jem di sisi, ketulan gula di celah gigi, dan samovar sebagai teman perjalanan kereta api yang jauh.",
-   "ru": "Вода, постоянно кипящая в самоваре, крепкий концентрат заварки, разбавленный по вкусу, — русский способ пить чай: с вареньем, с сахаром вприкуску и с самоваром как спутником долгих железнодорожных путешествий."
+   "ru": "Вода, постоянно кипящая в самоваре, крепкий концентрат заварки, разбавленный по вкусу, — русский способ пить чай: с вареньем, с сахаром вприкуску и с самоваром как спутником долгих железнодорожных путешествий.",
+   "de": "Wasser, im Samowar kochend gehalten, starkes Zavarka-Konzentrat nach Geschmack verdünnt — Russlands Art des Tees, mit Marmelade dazu, Zuckerwürfeln zwischen den Zähnen und dem Samowar als Begleiter langer Zugreisen."
   },
   "title": {
    "en": "Russia's Samovar",
@@ -2921,7 +3076,8 @@ window.TEAFaiCulture = [
    "fr": "Le samovar russe",
    "ne": "रुसको समोवार",
    "ms": "Samovar Rusia",
-   "ru": "Русский самовар"
+   "ru": "Русский самовар",
+   "de": "Russlands Samowar"
   }
  },
  {
@@ -2944,7 +3100,8 @@ window.TEAFaiCulture = [
    "es": "Todos los utensilios para el té — Cada recipiente para preparar té",
    "fr": "Tous les accessoires à thé — Chaque récipient pour infuser le thé",
    "ms": "Peralatan Teh, Kesemuanya — Setiap Bekas untuk Membancuh Teh",
-   "ru": "Чайная посуда целиком — каждый сосуд для заваривания чая"
+   "ru": "Чайная посуда целиком — каждый сосуд для заваривания чая",
+   "de": "Teegeschirr, alles davon — Jedes Gefäß zum Teebrühen"
   },
   "summary": {
    "ko": "머그컵과 인퓨저부터 개완, 자사호, 표일배, 프렌치프레스까지 — 차를 우리는 도구를 인기순으로 총정리했습니다. 재질과 크기가 맛을 바꾸는 이유, 입문용 첫 다구 고르는 법까지 한 글에 담았습니다.",
@@ -2962,7 +3119,8 @@ window.TEAFaiCulture = [
    "es": "Del vaso con infusor a la gaiwan, la tetera de zisha, el piao yi bei y la prensa francesa — todos los recipientes para preparar té, en orden de popularidad, además de cómo el material y el tamaño cambian la taza y cómo elegir tu primera pieza.",
    "fr": "De la tasse et de l'infuseur à la gaiwan, à la théière en zisha, au piao yi bei et à la cafetière à piston — tous les récipients pour infuser le thé, par ordre de popularité, et aussi comment la matière et la taille changent la tasse, et comment choisir votre première pièce.",
    "ms": "Daripada cawan dan penapis hingga gaiwan, teko zisha, piao yi bei dan French press — setiap bekas untuk membancuh teh, mengikut urutan populariti, serta cara bahan dan saiz mengubah cawan dan cara memilih peralatan pertama anda.",
-   "ru": "От кружки и ситечка до гайвани, чайника из цзыша, пяо и бэя и френч-пресса — все сосуды для заваривания чая в порядке популярности, а также о том, как материал и размер меняют вкус, и как выбрать первую вещь."
+   "ru": "От кружки и ситечка до гайвани, чайника из цзыша, пяо и бэя и френч-пресса — все сосуды для заваривания чая в порядке популярности, а также о том, как материал и размер меняют вкус, и как выбрать первую вещь.",
+   "de": "Vom Becher und Teesieb bis zum Gaiwan, der Zisha-Kanne, dem Piao Yi Bei und der French Press — jedes Gefäß zum Teebrühen, in der Reihenfolge der Beliebtheit, dazu, wie Material und Größe die Tasse verändern und wie man sein erstes Stück auswählt."
   },
   "body": {
    "ko": [
@@ -4084,6 +4242,76 @@ window.TEAFaiCulture = [
      "h": "Как выбрать первую чайную посуду",
      "p": "Начните с фарфоровой гайвани или маленького фарфорового чайника объёмом около 100–150 мл и двух чашек. Нейтральный материал показывает каждый чай таким, какой он есть, а уход прост. Если точнее всего важно разделять лист и воду, пяо и бэй — хороший первый выбор; если побеждает простота одной чашки, пусть это будет ситечко-корзинка. Позже, по мере расширения вашего чайного мира, добавление отдельного сосуда, например чайника из цзыша для одной семьи чая, — одно из тихих удовольствий этого хобби."
     }
+   ],
+   "de": [
+    {
+     "h": "Warum gibt es so viele Arten, Tee zu brühen?",
+     "p": "Dieselben Blätter schmecken in verschiedenen Gefäßen unterschiedlich. Jedes Werkzeug hält die Wärme anders, gibt den Blättern unterschiedlich viel Raum, sich zu öffnen, und siebt auf seine eigene Weise — so ließ jede Teekultur das Gefäß wachsen, das zu ihrem Tee passte. Dieser Leitfaden führt durch die Brüher, die Menschen heute tatsächlich benutzen, in der Reihenfolge der Beliebtheit."
+    },
+    {
+     "h": "1. Der Becher und das Teesieb — die häufigste Tasse von allen",
+     "p": "Mehr Tee wird wahrscheinlich in einem Becher gebrüht als in irgendetwas anderem. Ein Korbsieb, das in einen Becher gehängt, mit Blättern gefüllt und herausgehoben wird, wenn der Aufguss fertig ist, ist einfach zu waschen und genau richtig für eine einzelne Tasse; der Teebeutel ist eine Erweiterung derselben Idee. Blätter, die in ein kleines Kugelsieb gepresst sind, können sich nicht richtig öffnen, sodass für losen Tee ein geräumiger Korb, der den Becher füllt, das bessere Werkzeug ist. Für die meisten Menschen, die zu Hause oder am Schreibtisch mit losem Tee beginnen, ist dies das erste Teegeschirr, das sie besitzen."
+    },
+    {
+     "h": "2. Die Teekanne — eine Kanne zum Teilen",
+     "p": "Die westliche Teekanne ist das Herz der Schwarztee-Kultur: ein Porzellan- oder Stahlkörper mit eingebautem Sieb, der mehrere Tassen auf einmal zum Teilen brüht, manchmal unter einem Teewärmer, um warm zu bleiben. Die großen Kannen des englischen Nachmittagstees sind das klassische Beispiel. Die Blätter schwimmen frei in der Kanne, sodass der Geschmack gleichmäßig herauskommt, und sie glänzt, wenn viele Tassen gebraucht werden. Der Kompromiss ist das Volumen — es ist eine andere Welt als das Gongfu-Brühen, bei dem eine kleine Kanne viele Male für eine oder zwei Personen aufgegossen wird."
+    },
+    {
+     "h": "3. Der Gaiwan — das Grundgefäß des chinesischen Tees",
+     "p": "Ein Deckel, eine Schale und eine Untertasse: Der Gaiwan ist der grundlegendste Brüher im chinesischen Tee. Man kippt den Deckel und gießt durch den Spalt, und er kann fast alles brühen — Oolong, grünen, weißen oder schwarzen Tee. Den Deckel zu heben, um den Duft darauf zu riechen, gehört dazu, wie ein Tee beurteilt wird, und weil der Gaiwan den Geschmack eines Tees zeigt, ohne etwas Eigenes hinzuzufügen, ist er auch das Standardgefäß zum Verkosten und Bewerten. Er ist leicht zu waschen, aber füllen Sie ihn anfangs nur zu etwa 80 Prozent — ein randvoller Gaiwan ist heiß zu halten."
+    },
+    {
+     "h": "Einen Gaiwan benutzen — Wärmen, Gießen und die Hitze",
+     "p": "Die drei Teile eines Gaiwan tragen eine alte Symbolik: Der Deckel ist der Himmel, die Untertasse ist die Erde, und die Schale dazwischen ist der Mensch — daher sein anderer Name, die Drei-Kräfte-Schale (三才碗). Zum Brühen wärmt man zuerst den Gaiwan mit heißem Wasser und schüttet es weg, dann gibt man die Blätter hinein; etwa ein Drittel des Schalenvolumens ist eine gute Anfangsmenge. Gießen Sie das Wasser ein, decken Sie zu, lassen Sie kurz ziehen und streichen Sie mit dem Deckel etwaigen Schaum von der Oberfläche. Zum Ausgießen kippt man den Deckel, um einen kleinen Spalt zu öffnen, hält den Schalenrand zwischen Daumen und Mittelfinger, während der Zeigefinger den Deckel an seinem Platz drückt, und kippt das Handgelenk — der Aufguss fließt heraus, während die Blätter hinter dem Deckel bleiben. Wenn er sich zu heiß anfühlt, ist Überfüllen die übliche Ursache: Füllen Sie nur bis etwa 80 Prozent, und wenn es immer noch heiß ist, heben Sie den ganzen Gaiwan an seiner Untertasse. Ein Gaiwan, dessen Rand leicht nach außen ausgestellt ist, bleibt auch an den Fingerspitzen kühler, was ihn zu einem guten Anfängerstück macht. Leicht zu waschen und offen zu beobachten, wie sich die Blätter entfalten, ist der Gaiwan das am meisten empfohlene erste Gefäß von allen."
+    },
+    {
+     "h": "4. Der Piao Yi Bei — Sieben auf Knopfdruck",
+     "p": "Der Piao Yi Bei (飄逸杯) ist ein moderner Brüher aus Taiwan. Blätter und Wasser kommen in die obere Kammer; wenn der Aufguss bereit ist, lässt ein Knopfdruck den Aufguss durch einen Filter in die Tasse oder den Server darunter ablaufen und lässt die Blätter zurück. Weil sich Blatt und Wasser genau im gewählten Moment trennen, ist Überziehen nahezu unmöglich, und die Ein-Knopf-Routine passt ebenso an einen Schreibtisch wie in eine Küche. Zwischen dem Ritual des Gongfu-Tees und dem Kompromiss eines Teebeutels sitzend, ist er besonders bei Anfängern mit losem Tee beliebt."
+    },
+    {
+     "h": "5. Die French Press — ein Kaffeewerkzeug, das Tee brüht",
+     "p": "Die French Press wurde für Kaffee entworfen, wird aber weithin für Tee verwendet. Blätter und heißes Wasser ruhen im Glasbehälter, dann wird der Stempel — eine Stange mit einem feinen Metallfilter — gedrückt, um die Blätter am Boden festzuhalten. Ihre große Kapazität macht sie nützlich für Eistee und Kräutertees in Menge. Eine Vorsicht: Selbst heruntergedrückt bleiben die Blätter in Kontakt mit dem Wasser und extrahieren weiter, also gießen Sie alles in eine andere Kanne oder Tassen, sobald es gebrüht ist, sonst wird die letzte Tasse bitter."
+    },
+    {
+     "h": "6. Die Zisha-Kanne — Ton, der sich an Tee erinnert",
+     "p": "Die Zisha-Kanne ist eine kleine Teekanne aus dem violetten Ton (紫砂) von Yixing, China. Unglasiert gelassen, nehmen die feinen Poren des Tons bei jedem Aufguss ein wenig vom Duft des Tees auf, und von einer gut gebrauchten Kanne heißt es, sie runde den Geschmack ihres Tees mit der Zeit ab. Dieselbe Saugfähigkeit bedeutet, dass eine Kanne einer Teefamilie gewidmet sein sollte — Oolong in der einen, Puerh in einer anderen. Ihre kleine Größe passt zu Tees, die viele Male gebrüht werden, und hingebungsvolle Trinker halten für jeden Favoriten eine eigene Kanne."
+    },
+    {
+     "h": "7. Kyusu und Houhin — Gefäße für japanischen Grüntee",
+     "p": "Die Kyusu (急須) ist eine japanische einhändige Kanne mit Seitengriff, geformt um Sencha und Gyokuro — Grüntees, die kurz in kühlerem Wasser gebrüht werden —, und viele haben ein feines Netz in der Tülle eingebaut, um die kleinen Blätter aufzufangen. Die Houhin (宝瓶) ist eine Kyusu ohne Griff, in der Handfläche gewiegt zum Ausgießen; weil die Wärme die Hand direkt erreicht, hilft sie, die Temperatur des Wassers zu beurteilen, und sie wird zum Brühen feinen Gyokuros geliebt."
+    },
+    {
+     "h": "8. Die Tetsubin — ein Eisenkessel für Wasser, nicht für Tee",
+     "p": "Japans Tetsubin (鉄瓶) ist streng genommen gar kein Brüher, sondern ein gusseiserner Kessel zum Wasserkochen. Ihr schweres Eisen hält die Wärme hervorragend, und Wasser aus einem Eisenkessel hat seit Langem einen Ruf der Weichheit. Emaillierte Versionen werden zum Brühen verkauft, aber in einer unbeschichteten Tetsubin trifft das Eisen auf die Tannine des Tees und verändert den Geschmack — die klassische Regel lautet, Wasser darin zu kochen und in etwas anderem zu brühen."
+    },
+    {
+     "h": "9. Matcha-Geschirr — Chawan, Chasen, Chashaku",
+     "p": "Matcha wird nicht ziehen gelassen, sondern geschlagen, also sind seine Werkzeuge anders. Das Pulver kommt in eine breite, tiefe Chawan (Teeschale), und ein Chasen — ein Besen, aus einem einzigen Stück Bambus geschnitzt und in feine Zinken gespalten — schlägt ihn zu einem glatten Schaum. Eine Chashaku, ein schlanker Bambuslöffel, misst das Pulver ab, und ein kleines Sieb hält Klumpen heraus. Die Schale ist zugleich Brühgefäß und Trinktasse."
+    },
+    {
+     "h": "10. Der Fairness-Krug und die Tasse — Teilen und Riechen",
+     "p": "Der Gong Dao Bei, oder Fairness-Krug, nimmt den gebrühten Tee zuerst aus der Kanne auf und gleicht seine Stärke aus, bevor er in Tassen gegossen wird — gerecht zu jedem Trinker, wie der Name verspricht, sodass die erste und die letzte Tasse gleich schmecken. Im taiwanischen Gongfu-Service wird eine hohe Dufttasse zum Riechen mit der kleinen Trinktasse gepaart, in die sie gegossen wird. Auch die Tassen selbst zählen: Kleine, dünne Tassen sammeln Duft, und ein weißes Inneres zeigt die wahre Farbe des Aufgusses."
+    },
+    {
+     "h": "11. Die Kaltbrühflasche — Brühen durch Warten",
+     "p": "Eine Flasche mit einem Sieb im Deckel, gefüllt mit Blättern und kaltem Wasser und für ein paar Stunden im Kühlschrank gelassen, macht Kaltbrühtee. Da kein heißes Wasser beteiligt ist, bleibt die Bitterkeit niedrig, und Süße und Duft treten hervor — ein Sommerfavorit für Grüntee, Oolong und Kräuter. Sie ist weniger ein Brüher als eine Art des Wartens, aber sie ist eine echte Methode mit ihrem eigenen Umgang mit Zeit und Temperatur."
+    },
+    {
+     "h": "Material verändert den Geschmack — Porzellan und Glas",
+     "p": "Porzellan hat eine glatte, nicht saugende Oberfläche, sodass nichts vom letzten Tee in der nächsten Tasse zurückbleibt — das nachsichtigste Material für einen Anfänger, der viele Teesorten in einem Gefäß brüht. Glas lässt einen die Farbe des Aufgusses und das Entfalten der Blätter beobachten, eine Freude bei Grüntees und Blütentees, aber es verliert Wärme schnell, und der Tee kühlt rasch ab. Was die passenden Tees betrifft: Porzellan stiehlt kein Aroma, also ist es sicher für alles, von empfindlichem grünen, weißen und gelben Tee bis zu schwarzem Tee und Oolong. Glas ist am besten bei grünen und weißen Tees und Blütentees, wo das Beobachten, wie sich die Blätter öffnen und die Farbe sich entwickelt, die Hälfte der Freude ist; seine schwache Wärmespeicherung macht es zu einer schlechteren Wahl für Oolong und dunkle Tees, die das Wasser heiß brauchen."
+    },
+    {
+     "h": "Material verändert den Geschmack — Zisha-Ton und Eisen",
+     "p": "Zisha-Ton nimmt Aroma auf und gehört daher zu einer Teefamilie; die Stärke des Eisens ist das Wasserkochen. Am Ende hat jedes Material seine eigene Aufgabe: Die Neutralität des Porzellans trägt den Geschmack getreu, Glas gibt die Freude des Zusehens, Zisha wächst mit seinem Tee, und Eisen übernimmt das Wasser. Welcher Tee, in welcher Umgebung, entscheidet das Material. Zisha hält Wärme gut und bewahrt Aroma, also passt es am besten zu Tees, die heiß und oft gebrüht werden — Oolong und dunkle Tees wie Puerh —, während bei grünen und weißen Tees, deren zarter Duft der ganze Punkt ist, der Ton zu viel davon wegnimmt. Eisen ist eigentlich gar kein Brühmaterial, aber das weiche Wasser aus einem Eisenkessel ist eine gute Basis für alle sechs Teefamilien; in einer emaillierten Eisenkanne, die zum Brühen benutzt wird, sind stark gebrühte schwarze und dunkle Tees die sicherste Wahl."
+    },
+    {
+     "h": "Wie Größe und Form die Tasse beeinflussen",
+     "p": "Eine kleine Kanne hält das Blatt-zu-Wasser-Verhältnis hoch und konzentriert das Aroma — die richtige Form für Gongfu-Brühen und viele kurze Aufgüsse. Eine große Kanne brüht eine großzügige Menge auf einmal für einen Tisch voller Trinker. Prüfen Sie auch die praktischen Details: Eine Tülle, die den Strahl sauber abschneidet, und ein Deckel, der gut sitzt, zählen so viel wie das Aussehen. Tassen folgen derselben Logik — kleine, dünne Tassen sammeln Duft und lassen einen die Temperatur jedes Schlucks spüren."
+    },
+    {
+     "h": "Ihr erstes Teegeschirr wählen",
+     "p": "Beginnen Sie mit einem Porzellan-Gaiwan oder einer kleinen Porzellankanne von etwa 100–150 ml und zwei Tassen. Das neutrale Material zeigt jeden Tee, wie er ist, und die Pflege ist einfach. Wenn es am wichtigsten ist, Blatt und Wasser präzise zu trennen, ist ein Piao Yi Bei eine feine erste Wahl; wenn die Einfachheit einer Tasse gewinnt, machen Sie es zu einem Korbsieb. Später, wenn Ihre Teewelt sich weitet, ein gewidmetes Gefäß wie eine Zisha-Kanne für eine Teefamilie hinzuzufügen, ist eine der stillen Freuden des Hobbys."
+    }
    ]
   },
   "photos": {
@@ -4168,7 +4396,8 @@ window.TEAFaiCulture = [
    "fr": "Le service à thé gongfu — noms et rôles de chaque ustensile",
    "ne": "गोङफु चिया सेट — हरेक उपकरणको नाम र भूमिका",
    "ms": "Set Teh Gongfu — Nama dan Peranan Setiap Alat",
-   "ru": "Чайный набор гунфу — названия и роли каждого инструмента"
+   "ru": "Чайный набор гунфу — названия и роли каждого инструмента",
+   "de": "Das Gongfu-Teeset — Namen und Rollen jedes Werkzeugs"
   },
   "summary": {
    "ko": "다반, 공도배, 문향배와 품명배, 차하와 차칙까지 — 공부차 상에 오르는 도구들의 이름과 역할을 하나씩 풀어 설명하고, 집에서 간이로 갖추는 법도 소개합니다.",
@@ -4188,7 +4417,8 @@ window.TEAFaiCulture = [
    "fr": "Plateau à thé, pichet d'équité, tasse à parfum et tasse de dégustation, présentoir à thé et aiguille à thé — ce guide explique chaque ustensile de la table de gongfu et montre comment composer une version simple à la maison.",
    "ne": "चिया ट्रे, निष्पक्ष जग, सुगन्ध कप र स्वाद कप, चिया होल्डर र चिया सियो — यो मार्गदर्शिकाले गोङफु चिया टेबलका हरेक उपकरण बुझाउँछ र घरमा सरल संस्करण कसरी तयार पार्ने भनेर देखाउँछ।",
    "ms": "Dulang teh, kendi keadilan, cawan aroma dan cawan merasa, pemegang teh dan jarum teh — panduan ini menerangkan setiap alat di atas meja teh gongfu dan menunjukkan cara menyusun versi yang ringkas di rumah.",
-   "ru": "Чайный поднос, чаша справедливости, чашка для аромата и дегустационная чашка, держатель для чая и чайная игла — это руководство объясняет каждый инструмент на чайном столе гунфу и показывает, как собрать простой вариант дома."
+   "ru": "Чайный поднос, чаша справедливости, чашка для аромата и дегустационная чашка, держатель для чая и чайная игла — это руководство объясняет каждый инструмент на чайном столе гунфу и показывает, как собрать простой вариант дома.",
+   "de": "Teetablett, Fairness-Krug, Dufttasse und Verkostungstasse, Teehalter und Teenadel — dieser Leitfaden erklärt jedes Werkzeug auf dem Gongfu-Teetisch und zeigt, wie man zu Hause eine einfache Version zusammenstellt."
   },
   "body": {
    "ko": [
@@ -4442,6 +4672,20 @@ window.TEAFaiCulture = [
      "h": "Инструменты для работы с листьями",
      "p": "Держатель для чая (чахэ) — это небольшое блюдо в форме совка для представления сухих листьев гостям и направления их в чайник, а чайная ложка (чацзэ) отмеряет и перемещает листья. Чайная игла очищает листья, застрявшие в носике, а щипцы используют для работы с листьями и горячими чашками. Каждый инструмент мал, но вместе они сохраняют стол аккуратным и неторопливым."
     }
+   ],
+   "de": [
+    {
+     "h": "Teetablett und Fairness-Krug",
+     "p": "Das Teetablett (Chapan) ist das Brett, auf dem alles steht, mit Abfluss gebaut, sodass über das Teegeschirr gegossenes Wasser in ein Reservoir darunter abläuft. Das lässt einen Gefäße genau dort wärmen und spülen, wo man sitzt. Der Fairness-Krug (Gongdaobei) ist ein kleiner Krug, der den gebrühten Tee zuerst aufnimmt und seine Stärke ausgleicht, bevor er unter die Tassen aufgeteilt wird, sodass die zuerst gegossene Tasse genauso schmeckt wie die letzte."
+    },
+    {
+     "h": "Dufttasse und Verkostungstasse",
+     "p": "Die Dufttasse ist eine hohe, schmale Tasse: Tee wird zuerst in sie gegossen, dann in die Verkostungstasse umgefüllt, und man riecht den Duft, der in der leeren Dufttasse zurückbleibt. Die Verkostungstasse ist die, aus der man tatsächlich trinkt. Diese Paarung, in Taiwan populär gemacht, ist eine feine Art, den geschichteten Duft von Oolong-Tees zu würdigen."
+    },
+    {
+     "h": "Werkzeuge zum Umgang mit den Blättern",
+     "p": "Ein Teehalter (Chahe) ist eine kleine löffelförmige Schale, um die trockenen Blätter den Gästen zu präsentieren und sie in die Kanne zu führen, während ein Teelöffel (Chaze) die Blätter misst und bewegt. Eine Teenadel räumt Blätter frei, die in einer Tülle stecken, und Zangen werden zum Umgang mit Blättern und heißen Tassen benutzt. Jedes Werkzeug ist klein, aber zusammen halten sie den Tisch ordentlich und ungehetzt."
+    }
    ]
   },
   "related": [
@@ -4470,7 +4714,8 @@ window.TEAFaiCulture = [
    "fr": "Les six types de thé — une feuille, de nombreux thés",
    "ne": "चियाका छ प्रकार — एउटै पात, धेरै चिया",
    "ms": "Enam Jenis Teh — Satu Daun, Pelbagai Teh",
-   "ru": "Шесть видов чая — один лист, много чаёв"
+   "ru": "Шесть видов чая — один лист, много чаёв",
+   "de": "Die sechs Teesorten — ein Blatt, viele Tees"
   },
   "summary": {
    "ko": "녹차부터 흑차까지, 세상의 차는 모두 같은 차나무 잎에서 출발합니다. 산화와 가공 방법의 차이로 여섯 종류로 나뉘는 원리와, 대용차가 '차'가 아닌 이유를 설명합니다.",
@@ -4490,7 +4735,8 @@ window.TEAFaiCulture = [
    "fr": "Du thé vert au thé sombre, tout vrai thé commence comme une feuille de la même plante. Cet article explique comment l'oxydation et la transformation les divisent en six types — et pourquoi les infusions de plantes ne sont pas, à proprement parler, du thé.",
    "ne": "हरियो चियादेखि गाढा चियासम्म, हरेक वास्तविक चिया एउटै चिया बोटको पातबाट सुरु हुन्छ। यो लेखले अक्सिडेसन र प्रशोधनले तिनलाई कसरी छ प्रकारमा बाँड्छ — र किन हर्बल काढाहरू कडा अर्थमा चिया होइनन् भनेर बुझाउँछ।",
    "ms": "Dari teh hijau hingga teh gelap, setiap teh sejati bermula sebagai daun tumbuhan teh yang sama. Artikel ini menerangkan bagaimana pengoksidaan dan pemprosesan membahagikannya kepada enam jenis — dan mengapa bancuhan herba, secara tegasnya, bukan teh.",
-   "ru": "От зелёного чая до тёмного чая — каждый настоящий чай начинается с листа одного и того же чайного растения. В этой статье объясняется, как окисление и обработка делят их на шесть видов — и почему травяные настои, строго говоря, не являются чаем."
+   "ru": "От зелёного чая до тёмного чая — каждый настоящий чай начинается с листа одного и того же чайного растения. В этой статье объясняется, как окисление и обработка делят их на шесть видов — и почему травяные настои, строго говоря, не являются чаем.",
+   "de": "Vom grünen Tee bis zum dunklen Tee beginnt jeder echte Tee als Blatt derselben Teepflanze. Dieser Artikel erklärt, wie Oxidation und Verarbeitung sie in sechs Sorten unterteilen — und warum Kräuteraufgüsse streng genommen kein Tee sind."
   },
   "body": {
    "ko": [
@@ -5770,6 +6016,77 @@ window.TEAFaiCulture = [
       "Окисление Нет · без кофеина · Вода 90~100℃ · Лист · вода 3 г / 200 мл · Первое настаивание 5 мин"
      ]
     }
+   ],
+   "de": [
+    {
+     "h": "Alles von derselben Pflanze",
+     "p": "Tees, die völlig unterschiedlich wirken — grüner Tee, schwarzer Tee, Oolong — beginnen alle am selben Ort: bei den Blättern einer einzigen Art, Camellia sinensis. Sorte, Boden und Pflückzeit prägen alle den Geschmack, doch was entscheidet, welche Teesorte aus einem Blatt wird, ist vor allem, wie es nach der Ernte verarbeitet wird."
+    },
+    {
+     "h": "Die Oxidation ist der Schlüssel",
+     "p": "Sobald ein Blatt gepflückt ist, beginnt die Oxidation, weil die Inhaltsstoffe darin mit der Luft reagieren. Grüner Tee stoppt diesen Vorgang früh durch Dämpfen oder Rösten in der Pfanne und bewahrt so seinen frischen, grünen Charakter; schwarzer Tee wird gerollt und vollständig oxidiert, was ihm seine rotbraune Farbe und seinen tieferen Geschmack verleiht. Oolong hält irgendwo dazwischen an, weshalb er als teilweise oxidiert bezeichnet wird."
+    },
+    {
+     "h": "Die sechs Sorten auf einen Blick",
+     "p": "Weißer Tee ist am wenigsten verarbeitet — junge Knospen werden einfach gewelkt und getrocknet, sodass er nur leicht oxidiert. Gelber Tee wird ganz ähnlich wie grüner Tee hergestellt, fügt aber einen Schritt hinzu, bei dem die feuchten Blätter aufgeschichtet werden, was den Geschmack milder macht. Dunkler Tee durchläuft nach seiner Herstellung eine mikrobielle Nachfermentation, wobei Pu'er das bekannteste Beispiel ist. Zusammen sind die sechs Sorten grüner, weißer, gelber Tee, Oolong, schwarzer und dunkler Tee."
+    },
+    {
+     "h": "Warum Kräutergetränke kein ‚Tee' sind",
+     "p": "Viele Alltagsgetränke, die Tee genannt werden — Gerstentee, Rooibos, Kamille — enthalten überhaupt keine Blätter der Teepflanze. Streng genommen sind sie Kräuteraufgüsse oder Tisanen, eine eigene Kategorie abseits des echten Tees. Das ist kein Urteil über ihren Geschmack, sondern nur ein Unterschied bei den Zutaten, und ein Blick aufs Etikett ist eine gute Gewohnheit, die die Welt des Tees klarer macht."
+    },
+    {
+     "h": "Jede Familie auf einen Blick",
+     "p": "Die Richtwerte, die einst oben bei jeder Familie in der Enzyklopädie standen, hier zusammengefasst: Oxidation, Wassertemperatur, Verhältnis von Blatt zu Wasser und die Zeit des ersten Aufgusses für jede Familie."
+    },
+    {
+     "h": "Grüner Tee",
+     "p": [
+      "Alles entscheidet sich innerhalb von 24 Stunden nach dem Pflücken — ein Wettlauf gegen die Zeit.",
+      "Oxidation 0% · Wasser 70~80℃ · Blatt · Wasser 2~3g / 200ml · Erster Aufguss 1 Min. 30 Sek."
+     ]
+    },
+    {
+     "h": "Oolong-Tee",
+     "p": [
+      "Die Kunst der Halboxidation: genau an dem Punkt anzuhalten, den man will.",
+      "Oxidation 15–70% · Wasser 90~95℃ · Blatt · Wasser 5~7g / 200ml · Erster Aufguss 45 Sek."
+     ]
+    },
+    {
+     "h": "Schwarzer Tee",
+     "p": [
+      "Vollständig oxidiert. Die rote Farbe und die Kraft, Milch zu tragen, kommen von hier.",
+      "Oxidation 80–95% · Wasser 95~100℃ · Blatt · Wasser 3~5g / 200ml · Erster Aufguss 3 Min."
+     ]
+    },
+    {
+     "h": "Dunkler Tee · Pu-erh",
+     "p": [
+      "Zeit ist hier keine Haltbarkeit; sie ist eine Zutat.",
+      "Oxidation nachfermentiert · Wasser 100℃ · Blatt · Wasser 5g / 100ml · Erster Aufguss 20 Sek."
+     ]
+    },
+    {
+     "h": "Weißer Tee",
+     "p": [
+      "Welken und trocknen — das ist alles, sodass die Qualität des Blattes unverfälscht durchscheint.",
+      "Oxidation 5–10% · Wasser 80~90℃ · Blatt · Wasser 3~4g / 200ml · Erster Aufguss 2 Min."
+     ]
+    },
+    {
+     "h": "Gelber Tee",
+     "p": [
+      "Ein zusätzlicher Schritt — das versiegelte Vergilben — verleiht ihm die weichste Süße der sechs Teefamilien, und er ist die seltenste von ihnen.",
+      "Oxidation 10–20% · Wasser 80~85℃ · Blatt · Wasser 3g / 200ml · Erster Aufguss 1 Min. 30 Sek."
+     ]
+    },
+    {
+     "h": "Alltags- & Kräutertee",
+     "p": [
+      "Getreide, Wurzeln und Früchte, geröstet oder getrocknet statt vom Teestrauch, und Blüten und Blätter, so aufgegossen, wie sie sind — koffeinfrei, immer zur Hand.",
+      "Oxidation keine · koffeinfrei · Wasser 90~100℃ · Blatt · Wasser 3g / 200ml · Erster Aufguss 5 Min."
+     ]
+    }
    ]
   },
   "related": []
@@ -5796,7 +6113,8 @@ window.TEAFaiCulture = [
    "fr": "Température de l'eau et temps d'infusion — les bases",
    "ne": "पानीको तापक्रम र भिजाउने समय — आधारभूत कुराहरू",
    "ms": "Suhu Air dan Masa Peresapan — Asasnya",
-   "ru": "Температура воды и время настаивания — основы"
+   "ru": "Температура воды и время настаивания — основы",
+   "de": "Wassertemperatur und Ziehzeit — die Grundlagen"
   },
   "summary": {
    "ko": "같은 차도 물 온도와 우림 시간에 따라 맛이 완전히 달라집니다. 차 종류별 권장 온도, 너무 뜨거우면 떫어지는 이유, 숙우로 물 식히는 법과 반복 우림의 시간 원칙을 정리했습니다.",
@@ -5816,7 +6134,8 @@ window.TEAFaiCulture = [
    "fr": "Le même thé peut avoir un goût complètement différent selon la température de l'eau et le temps d'infusion. Ce guide présente les températures recommandées par type de thé, pourquoi une eau trop chaude rend le thé amer, comment refroidir l'eau avec un pichet de refroidissement, et comment allonger chaque réinfusion.",
    "ne": "एउटै चियाको स्वाद पानीको तापक्रम र भिजाउने समयअनुसार पूर्ण रूपमा फरक हुन सक्छ। यो मार्गदर्शिकाले चियाको प्रकारअनुसार सिफारिस गरिएका तापक्रम, धेरै तातो पानीले चियालाई किन तितो बनाउँछ, चिस्याउने जगले पानी कसरी चिस्याउने, र हरेक पुनः भिजाइलाई कसरी लम्ब्याउने भनेर समेट्छ।",
    "ms": "Teh yang sama boleh berasa benar-benar berbeza bergantung pada suhu air dan masa peresapan. Panduan ini merangkumi suhu yang disyorkan mengikut jenis teh, mengapa air yang terlalu panas menjadikan teh pahit, cara menyejukkan air dengan kendi penyejuk, dan cara memanjangkan setiap bancuhan semula.",
-   "ru": "Один и тот же чай может иметь совершенно разный вкус в зависимости от температуры воды и времени настаивания. В этом руководстве рассматриваются рекомендуемые температуры по видам чая, почему слишком горячая вода делает чай горьким, как остудить воду с помощью кувшина для охлаждения и как увеличивать каждое повторное настаивание."
+   "ru": "Один и тот же чай может иметь совершенно разный вкус в зависимости от температуры воды и времени настаивания. В этом руководстве рассматриваются рекомендуемые температуры по видам чая, почему слишком горячая вода делает чай горьким, как остудить воду с помощью кувшина для охлаждения и как увеличивать каждое повторное настаивание.",
+   "de": "Derselbe Tee kann je nach Wassertemperatur und Ziehzeit völlig anders schmecken. Dieser Leitfaden behandelt die empfohlenen Temperaturen nach Teesorte, warum zu heißes Wasser den Tee bitter macht, wie man Wasser mit einem Abkühlkrug abkühlt und wie man jeden weiteren Aufguss verlängert."
   },
   "body": {
    "ko": [
@@ -6142,6 +6461,24 @@ window.TEAFaiCulture = [
      "h": "Правило времени настаивания",
      "p": "Начинайте с короткого времени — любой чай становится горьким и резким, если настаивается слишком долго. Для чаёв, завариваемых несколько раз, каждое настаивание извлекает меньше, чем предыдущее, поэтому немного увеличивайте время с каждым раундом, примерно на десять–двадцать секунд. Если чашка на вкус слишком крепкая, сократите время; слишком слабая — увеличьте, и вы найдёте свой собственный стандарт."
     }
+   ],
+   "de": [
+    {
+     "h": "Warum die Temperatur den Geschmack verändert",
+     "p": "Je heißer das Wasser, desto schneller und vollständiger lösen sich die Inhaltsstoffe in den Blättern. Besonders die bitteren und adstringierenden Bestandteile treten in sehr heißem Wasser bereitwillig hervor, sodass kochendes Wasser über einem Tee aus jungen Blättern die Bitterkeit vor die Süße und das Umami treten lässt. Zu kühles Wasser hat das umgekehrte Problem: Aroma und Geschmack bleiben eingeschlossen, und die Tasse schmeckt flach."
+    },
+    {
+     "h": "Empfohlene Temperaturen nach Teesorte",
+     "p": "Grüne Tees aus jungen Blättern werden in der Regel bei 70–80°C aufgebrüht, und feinere grüne Tees verlangen oft nach noch kühlerem Wasser. Weiße und gelbe Tees eignen sich für 80–90°C, während Oolong sich am besten in heißem Wasser um 90°C und darüber öffnet. Schwarze und dunkle Tees haben festere, stärker oxidierte Blätter und brauchen Wasser bei 95–100°C, gerade eben nicht mehr kochend, um am besten zu schmecken."
+    },
+    {
+     "h": "Wasser mit einem Krug abkühlen",
+     "p": "Frisch gekochtes Wasser in einen Abkühlkrug oder ein leeres Gefäß zu gießen, senkt seine Temperatur bei jedem Umfüllen um etwa zehn Grad. Ohne Thermometer kann man über die Zahl der Umfüllvorgänge steuern oder das Wasser einfach eine kurze Weile ohne Deckel stehen lassen. Für grünen Tee ist die sichere Reihenfolge: erst das Wasser abkühlen, dann über die Blätter gießen."
+    },
+    {
+     "h": "Die Regel für die Ziehzeit",
+     "p": "Fangen Sie kurz an — jeder Tee wird bitter und hart, wenn er zu lange zieht. Bei Tees, die mehrmals aufgegossen werden, löst jeder Aufguss weniger heraus als der vorherige, also verlängern Sie die Zeit mit jeder Runde ein wenig, um etwa zehn bis zwanzig Sekunden. Schmeckt eine Tasse zu stark, verkürzen Sie die Zeit; zu schwach, verlängern Sie sie — so finden Sie Ihren eigenen Maßstab."
+    }
    ]
   },
   "related": []
@@ -6168,7 +6505,8 @@ window.TEAFaiCulture = [
    "fr": "Caféine et théanine — la vigilance calme du thé",
    "ne": "क्याफिन र थियानिन — चियाको शान्त सजगता",
    "ms": "Kafein dan Teanina — Kewaspadaan Tenang Teh",
-   "ru": "Кофеин и теанин — спокойная бодрость чая"
+   "ru": "Кофеин и теанин — спокойная бодрость чая",
+   "de": "Koffein und Theanin — die ruhige Wachheit des Tees"
   },
   "summary": {
    "ko": "차에도 카페인이 있지만 커피보다 적은 편이고, 테아닌이 그 작용을 부드럽게 감싸 줍니다. 어떤 차에 카페인이 많은지, 저녁에는 어떤 차가 좋은지, 첫 우림에 대한 오해까지 정리했습니다.",
@@ -6188,7 +6526,8 @@ window.TEAFaiCulture = [
    "fr": "Le thé contient aussi de la caféine, mais généralement moins que le café, et l'acide aminé qu'est la théanine adoucit son effet. Cet article explique quels thés contiennent plus de caféine, quoi boire le soir, et la vérité sur la première infusion.",
    "ne": "चियामा पनि क्याफिन हुन्छ, तर सामान्यतया कफीभन्दा कम, र एमिनो एसिड थियानिनले त्यसको असरलाई नरम बनाउँछ। यो लेखले कुन चियामा बढी क्याफिन हुन्छ, साँझ के पिउने, र पहिलो भिजाइबारेको सत्य बुझाउँछ।",
    "ms": "Teh juga mengandungi kafein, tetapi biasanya kurang daripada kopi, dan asid amino teanina melembutkan kesannya. Artikel ini menerangkan teh mana yang membawa lebih banyak kafein, apa yang sesuai diminum pada waktu petang, dan kebenaran tentang bancuhan pertama.",
-   "ru": "Чай тоже содержит кофеин, но обычно меньше, чем кофе, а аминокислота теанин смягчает его действие. В этой статье объясняется, в каких чаях больше кофеина, что пить вечером и правда о первом проливе."
+   "ru": "Чай тоже содержит кофеин, но обычно меньше, чем кофе, а аминокислота теанин смягчает его действие. В этой статье объясняется, в каких чаях больше кофеина, что пить вечером и правда о первом проливе.",
+   "de": "Tee enthält ebenfalls Koffein, aber meist weniger als Kaffee, und die Aminosäure Theanin mildert seine Wirkung. Dieser Artikel erklärt, welche Tees mehr Koffein enthalten, was man abends trinken kann und was es mit dem ersten Aufguss wirklich auf sich hat."
   },
   "body": {
    "ko": [
@@ -6586,6 +6925,28 @@ window.TEAFaiCulture = [
      "h": "Миф о первом проливе",
      "p": "Утверждение, что отказ от первого пролива удаляет большую часть кофеина, — преувеличение. Кофеин не вымывается за одно ополаскивание; он продолжает растворяться во многих проливах. Ополаскивание листьев в основном нужно для смывания пыли и пробуждения листьев — это не надёжный способ декофеинизировать чай."
     }
+   ],
+   "de": [
+    {
+     "h": "Ja, Tee hat Koffein",
+     "p": "Tee enthält tatsächlich Koffein, auch wenn eine Tasse Tee in der Regel weniger hat als eine Tasse Kaffee. Die Menge schwankt stark je nach Tee und Zubereitung — eine stark aufgebrühte Tasse und eine leicht aufgebrühte können sich erheblich unterscheiden. „Tee hat kein Koffein“ ist also nicht zutreffend; „oft sanfter als Kaffee“ kommt der Wahrheit näher."
+    },
+    {
+     "h": "Theanin macht den Unterschied",
+     "p": "Tee enthält außerdem eine Aminosäure namens Theanin, die die anregende Wirkung des Koffeins abmildert. Deshalb fühlen sich viele Menschen nach Tee ruhig konzentriert statt wie bei Kaffee schlagartig aufgedreht. Theanin ist auch eine Quelle des herzhaften Umami-Geschmacks, sodass theaninreiche Tees — etwa feine, im Schatten angebaute grüne Tees — meist auch tiefer schmecken."
+    },
+    {
+     "h": "Welche Tees mehr Koffein haben",
+     "p": "Koffein ist in jungen Knospen und jungen Blättern tendenziell höher, sodass knospenreiche Tees und Matcha, der als Pulver aus dem ganzen Blatt verzehrt wird, vergleichsweise mehr davon liefern. Tees aus Stängeln oder groben Blättern sowie geröstete Tees enthalten tendenziell weniger. Derselbe Tee gibt auch mehr Koffein ab, wenn er länger in heißerem Wasser zieht."
+    },
+    {
+     "h": "Gute Wahl für den Abend",
+     "p": "Wenn Sie empfindlich auf Koffein reagieren, ist Hojicha — geröstet und koffeinärmer — unter den echten Tees eine gute Wahl für den Abend. Gerstentee, Rooibos, Kamille und andere Kräuteraufgüsse enthalten überhaupt kein Koffein und sind nachts eine unkomplizierte Wahl. Wenn Sie dennoch echten Tee wollen, brühen Sie ihn leicht und in kleiner Menge und lassen Sie einige Stunden bis zum Schlafengehen vergehen."
+    },
+    {
+     "h": "Der Mythos vom ersten Aufguss",
+     "p": "Die Behauptung, das Wegschütten des ersten Aufgusses entferne den größten Teil des Koffeins, ist übertrieben. Koffein wäscht sich nicht in einem einzigen Spülgang heraus; es löst sich über viele Aufgüsse hinweg weiter. Das Spülen der Blätter dient vor allem dazu, Staub abzuwaschen und die Blätter aufzuwecken — kein verlässlicher Weg, den Tee zu entkoffeinieren."
+    }
    ]
   },
   "related": [
@@ -6614,7 +6975,8 @@ window.TEAFaiCulture = [
    "fr": "Comment conserver le thé — le tenir à l'écart de cinq choses",
    "ne": "चिया कसरी भण्डारण गर्ने — पाँच कुराबाट टाढा राख्नुहोस्",
    "ms": "Cara Menyimpan Teh — Jauhi Lima Perkara",
-   "ru": "Как хранить чай — держите подальше от пяти вещей"
+   "ru": "Как хранить чай — держите подальше от пяти вещей",
+   "de": "Tee richtig lagern — fünf Dinge fernhalten"
   },
   "summary": {
    "ko": "차는 빛, 습기, 공기, 냄새, 열에 약합니다. 다섯 가지를 피하는 기본 원칙과 밀폐 용기 고르는 법, 냉장 보관할 때의 주의점, 차 종류별 보관 기간의 감각을 정리했습니다.",
@@ -6634,7 +6996,8 @@ window.TEAFaiCulture = [
    "fr": "Le thé est fragile face à la lumière, à l'humidité, à l'air, aux odeurs et à la chaleur. Ce guide présente les règles de base pour garder le thé frais, comment choisir un récipient hermétique, à quoi faire attention avec la réfrigération, et une idée de la durée de conservation de chaque type.",
    "ne": "चिया उज्यालो, ओस, हावा, गन्ध र तापका अगाडि कमजोर हुन्छ। यो मार्गदर्शिकाले चियालाई ताजा राख्ने आधारभूत नियमहरू, हावा नछिर्ने डिब्बा कसरी छान्ने, फ्रिजमा राख्दा के कुरामा ध्यान दिने, र हरेक प्रकार कति समय रहन्छ भन्ने अनुभूति समेट्छ।",
    "ms": "Teh rapuh berhadapan dengan cahaya, kelembapan, udara, bau, dan haba. Panduan ini merangkumi peraturan asas untuk mengekalkan teh segar, cara memilih bekas kedap udara, apa yang perlu diperhatikan dengan penyejukan, dan gambaran berapa lama setiap jenis boleh disimpan.",
-   "ru": "Чай уязвим перед светом, влагой, воздухом, запахами и теплом. В этом руководстве рассматриваются основные правила сохранения свежести чая, как выбрать герметичный контейнер, на что обратить внимание при хранении в холодильнике, и представление о том, как долго хранится каждый вид."
+   "ru": "Чай уязвим перед светом, влагой, воздухом, запахами и теплом. В этом руководстве рассматриваются основные правила сохранения свежести чая, как выбрать герметичный контейнер, на что обратить внимание при хранении в холодильнике, и представление о том, как долго хранится каждый вид.",
+   "de": "Tee ist empfindlich gegenüber Licht, Feuchtigkeit, Luft, Gerüchen und Hitze. Dieser Leitfaden behandelt die Grundregeln, um Tee frisch zu halten, wie man einen luftdichten Behälter wählt, worauf man bei der Kühlung achten muss und wie lange sich die einzelnen Sorten ungefähr halten."
   },
   "body": {
    "ko": [
@@ -6960,6 +7323,24 @@ window.TEAFaiCulture = [
      "h": "Как долго хранится каждый вид",
      "p": "Зелёный чай меняется быстро, поэтому его лучше выпить в течение нескольких месяцев после открытия; чёрный чай более стойкий и хорошо хранится год или два. Более сильно обжаренные улуны хранятся дольше, чем более зелёные. Тёмные чаи, такие как пуэр, — исключение: ими наслаждаются за то, как они меняются с годами при комнатной температуре с некоторым притоком воздуха, поэтому вентиляция важнее герметичного уплотнения."
     }
+   ],
+   "de": [
+    {
+     "h": "Fünf Dinge, die Tee nicht mag",
+     "p": "Licht lässt Farbe und Aroma eines Tees verblassen, und Feuchtigkeit begünstigt Schimmel und Fehlgeschmäcker. Luftkontakt hält die Oxidation am Laufen und stiehlt den frischen Duft, während trockene Blätter Umgebungsgerüche so bereitwillig aufnehmen, dass Tee neben Gewürzen oder Kaffee zu lagern ihn verdirbt. Hohe Temperaturen lassen das Aroma ebenfalls schneller verfliegen."
+    },
+    {
+     "h": "Behälter und Ort — die Grundlagen",
+     "p": "Als Faustregel gilt ein undurchsichtiger, luftdichter Behälter an einem kühlen, trockenen Ort. Den Tee in kleine Behälter aufzuteilen bedeutet, dass der Hauptvorrat seltener geöffnet wird und so länger duftet. Küchen schwanken in Temperatur und Luftfeuchtigkeit und sind voller Essensgerüche, sodass ein Schrank in einem anderen Raum das bessere Zuhause für Ihren Tee ist."
+    },
+    {
+     "h": "Bei Kühlung ist Vorsicht geboten",
+     "p": "Grüne Tees und zarte Oolongs behalten im Kühlschrank länger ihre Frische, solange die Versiegelung wirklich luftdicht ist. Doch wenn man kalten Tee sofort öffnet, kondensiert die Feuchtigkeit aus der Luft auf den Blättern — lassen Sie den Behälter daher erst auf Raumtemperatur kommen, bevor Sie ihn öffnen. Vermeiden Sie es, geöffneten Tee zwischen Kühlschrank und Regal hin- und herzubewegen — halten Sie ihn kühl und verbrauchen Sie ihn in absehbarer Zeit."
+    },
+    {
+     "h": "Wie lange sich jede Sorte hält",
+     "p": "Grüner Tee verändert sich schnell und sollte am besten innerhalb weniger Monate nach dem Öffnen verbraucht werden; schwarzer Tee ist robuster und hält sich gut ein bis zwei Jahre. Stärker geröstete Oolongs lagern länger als grünere. Dunkle Tees wie Pu'er sind die Ausnahme: Man genießt sie dafür, wie sie sich über die Jahre bei Raumtemperatur mit etwas Luftbewegung verändern, sodass Belüftung wichtiger ist als eine luftdichte Versiegelung."
+    }
    ]
   },
   "related": []
@@ -6984,7 +7365,8 @@ window.TEAFaiCulture = [
    "es": "La caducidad del té: ¿hay que tirarlo cuando pasa la fecha?",
    "fr": "La durée de conservation du thé — faut-il le jeter après la date ?",
    "ms": "Jangka Hayat Teh — Perlu Buang Selepas Tarikh?",
-   "ru": "Срок годности чая — стоит ли выбрасывать после даты?"
+   "ru": "Срок годности чая — стоит ли выбрасывать после даты?",
+   "de": "Die Haltbarkeit von Tee — nach dem Datum wegwerfen?"
   },
   "summary": {
    "ko": "포장에 찍힌 날짜가 지났다고 차를 꼭 버릴 필요는 없습니다. 유통기한과 소비기한의 차이, 차 종류별로 맛이 유지되는 기간, 날짜 지난 차를 확인하는 법과 버리기 전에 활용하는 법을 정리했습니다.",
@@ -7002,7 +7384,8 @@ window.TEAFaiCulture = [
    "es": "Que pase la fecha impresa en el paquete no significa que el té tenga que ir a la basura. Este artículo resume la diferencia entre fecha de venta y fecha de consumo, cuánto dura el sabor de cada tipo de té, cómo revisar un té caducado y cómo aprovechar las hojas viejas antes de tirarlas.",
    "fr": "Une date dépassée sur l'emballage ne signifie pas que le thé doit finir à la poubelle. Cet article résume la différence entre date limite de vente et date limite de consommation, combien de temps chaque type de thé garde sa saveur, comment vérifier un thé périmé et comment utiliser de vieilles feuilles avant de les jeter.",
    "ms": "Tarikh yang tercetak pada bungkusan yang telah berlalu tidak bermakna teh mesti dibuang. Artikel ini merumuskan perbezaan antara tarikh luput jualan dan tarikh luput penggunaan, berapa lama rasa setiap jenis teh bertahan, cara memeriksa teh yang telah melepasi tarikh, dan cara memanfaatkan daun teh lama sebelum dibuang.",
-   "ru": "Дата, напечатанная на упаковке, не означает, что чай внутри должен отправиться в мусор. В этой статье объясняется разница между датой продажи и датой употребления, как долго сохраняется вкус каждого вида чая, как проверить чай с истёкшим сроком и способы использовать старые листья, прежде чем выбрасывать их."
+   "ru": "Дата, напечатанная на упаковке, не означает, что чай внутри должен отправиться в мусор. В этой статье объясняется разница между датой продажи и датой употребления, как долго сохраняется вкус каждого вида чая, как проверить чай с истёкшим сроком и способы использовать старые листья, прежде чем выбрасывать их.",
+   "de": "Ein auf der Packung aufgedrucktes Datum bedeutet nicht, dass der Tee darin in den Müll muss. Dieser Artikel erklärt den Unterschied zwischen Verkaufs- und Verbrauchsdatum, wie lange der Geschmack jeder Teesorte hält, wie man Tee prüft, dessen Datum abgelaufen ist, und wie man ältere Blätter verwerten kann, statt sie wegzuwerfen."
   },
   "body": {
    "ko": [
@@ -7291,6 +7674,24 @@ window.TEAFaiCulture = [
     {
      "h": "Прежде чем выбросить старый чай",
      "p": "Листья, потерявшие аромат, могут вернуть поджаренную глубину, если осторожно прогреть их на сухой сковороде — японская ходзича делается именно так, путём обжаривания сэнтя. Ожившие листья можно пить как есть, заваривать крепко для готовки или класть сухими в маленькие тканевые мешочки как дезодорант для обувных шкафов и холодильника; их также можно заваривать в воду для ванны. Но чай с плесенью никогда не следует использовать ни для чего — выбрасывайте его сразу."
+    }
+   ],
+   "de": [
+    {
+     "h": "Verkaufs- und Verbrauchsdatum sind nicht dasselbe",
+     "p": "Seit 2023 kennzeichnet Korea Lebensmittel mit einem Verbrauchsdatum statt mit dem alten Verkaufsdatum. Das Verkaufsdatum gab an, wie lange ein Produkt zum Verkauf im Regal stehen durfte; das Verbrauchsdatum gibt an, wie lange es bei sachgemäßer Lagerung sicher verzehrt werden kann. Tee ist ein trockenes Lebensmittel mit sehr wenig Feuchtigkeit und verdirbt daher nicht in dem Moment, in dem das Datum verstreicht — bei Tee ist das aufgedruckte Datum eher eine Frist für den „besten Geschmack“ als eine Sicherheitsgrenze. Anders gesagt: Das Datum ist ein Anhaltspunkt dafür, wann Aroma und Geschmack am besten sind, keine Linie, die darüber entscheidet, ob der Tee weggeworfen wird."
+    },
+    {
+     "h": "Wie lange hält sich jede Sorte?",
+     "p": "Grüner Tee und Matcha halten sich am kürzesten: ungeöffnet etwa sechs Monate bis ein Jahr, und nach dem Öffnen am besten innerhalb weniger Monate verbraucht. Schwarzer Tee, bereits vollständig oxidiert, hält mit ein bis zwei Jahren länger. Oolong liegt bei etwa einem Jahr, und stark geröstete Oolongs halten sich noch länger. Weißer Tee und dunkle Tees wie Pu-erh werden gerade dafür genossen, wie sich ihr Geschmack bei guter Lagerung mit dem Alter verändert. Kräuter- und Fruchtmischungen verlieren ihren Duft leichter, peilen Sie also etwa ein Jahr an."
+    },
+    {
+     "h": "Das Datum ist vorbei — kann ich ihn noch trinken?",
+     "p": "Tee, dessen aufgedrucktes Datum verstrichen ist, kann in der Regel noch getrunken werden, solange kein Schimmel und kein fremder Geruch vorhanden ist, auch wenn das Aroma schwächer und der Geschmack flacher sein wird als zuvor. Sehen Sie dagegen Schimmel auf den Blättern oder riechen sie muffig und feucht, werfen Sie sie weg — egal, was das Datum sagt. Tee, der Feuchtigkeit aufgenommen hat, entsorgt man ebenfalls sicherer. Machen Sie es sich zur Gewohnheit, vor dem Aufbrühen an den trockenen Blättern zu riechen und ihre Farbe zu prüfen."
+    },
+    {
+     "h": "Bevor Sie alten Tee wegwerfen",
+     "p": "Blätter, die ihr Aroma verloren haben, können eine röstige Tiefe zurückgewinnen, wenn man sie in einer trockenen Pfanne sanft erwärmt — Japans Hōjicha wird genau so hergestellt, durch Rösten von Sencha. Die wiederbelebten Blätter kann man so trinken, wie sie sind, stark aufgebrüht zum Kochen verwenden oder trocken in kleine Stoffsäckchen füllen — als Geruchsneutralisierer für Schuhschränke und den Kühlschrank; man kann sie auch ins Badewasser geben. Aber Tee mit Schimmel sollte niemals für irgendetwas verwendet werden — werfen Sie ihn sofort weg."
     }
    ]
   },
@@ -7624,6 +8025,24 @@ window.TEAFaiCulture = [
      "h": "Другие категории и предстоящая церемония",
      "p": "Награда Best of Matcha досталась органическому порошковому чаю SAMIDORI от Furukawa Seicha из Японии, а Best of Botanicals — жёлтому чаю Orchid Frost от Seven Teahouse из США. Церемония награждения состоится 22 января 2027 года во флагманском магазине Fortnum & Mason в Лондоне, а на следующий день пройдёт дегустация чаёв, завоевавших золотые медали."
     }
+   ],
+   "de": [
+    {
+     "h": "Was sind The Leafies?",
+     "p": "The Leafies ist ein internationaler Tee-Wettbewerb, der 2022 von der UK Tea Academy ins Leben gerufen wurde, einer britischen Einrichtung für Tee-Bildung. Jedes Jahr werden Hunderte von Tees aus aller Welt eingereicht, und eine Jury aus Fachleuten verschiedener Branchen und kultureller Hintergründe kürt die Gewinner in mehreren Runden von Blindverkostungen. Der britische Luxus-Lebensmittelhändler Fortnum & Mason ist Partner des Wettbewerbs, und prämierte Tees können einen Platz in seinen Regalen oder auf seiner Afternoon-Tea-Karte erhalten."
+    },
+    {
+     "h": "Best in Show 2026 — ein gedämpfter grüner Tee aus Japan",
+     "p": "Die höchste Auszeichnung dieses Jahres, Best in Show, ging an den gedämpften grünen Tee Kodama ‚Special Edition' von Horiguchi Seicha (Wakoen) aus Kagoshima in Japan. Das Dämpfen ist die charakteristische Herstellungsweise japanischen grünen Tees: Die Blätter werden mit Dampf statt mit Pfannenhitze fixiert, was ihr grünes Aroma und ihre herzhafte Tiefe besonders lebendig erhält."
+    },
+    {
+     "h": "Taiwans schwarze Tees ziehen davon",
+     "p": "Best of Black Teas ging an den Mi Ying Black Tea des taiwanischen Herstellers Fusensen. Das 1985 in Tainan gegründete Unternehmen fertigte diesen honigduftenden schwarzen Tee aus Blättern, die in Hualien im Osten Taiwans angebaut wurden. Taiwanische Tees teilten sich außerdem den Preis Best of Retail Teas, und Taiwan nahm bei den diesjährigen Awards sieben Gold-, 22 Silber- und 26 Bronzemedaillen mit nach Hause. Taiwanischer schwarzer Tee gewann den Hauptpreis dieser Kategorie erstmals 2024, und 2025 holte ein taiwanischer Tee sogar selbst den Best in Show — eine Erfolgsserie, die weiterhin anhält."
+    },
+    {
+     "h": "Weitere Kategorien und die bevorstehende Zeremonie",
+     "p": "Best of Matcha ging an den Bio-Pulvertee SAMIDORI von Furukawa Seicha aus Japan und Best of Botanicals an den gelben Tee Orchid Frost von Seven Teahouse aus den USA. Die Preisverleihung findet am 22. Januar 2027 im Flagship-Store von Fortnum & Mason in London statt, gefolgt von einer Verkostung der Goldmedaillen-Tees am nächsten Tag."
+    }
    ]
   },
   "cat": "basics",
@@ -7651,7 +8070,8 @@ window.TEAFaiCulture = [
    "fr": "Les résultats des Leafies 2026 sont tombés : ce concours international du thé est organisé par la UK Tea Academy. La plus haute distinction est allée à un thé vert étuvé de Kagoshima, au Japon, le prix du thé noir à un thé noir aux notes de miel de Taïwan — et Taïwan a raflé 55 médailles en tout, dont sept en or.",
    "ne": "UK Tea Academy ले सञ्चालन गर्ने अन्तर्राष्ट्रिय चिया पुरस्कार The Leafies 2026 को नतिजा आएको छ। शीर्ष सम्मान जापानको कागोशिमाको बाफमा बनाइएको हरियो चियालाई गयो, कालो चियाको पुरस्कार ताइवानको महको सुगन्ध भएको कालो चियालाई — र ताइवानले सात स्वर्णसहित कुल 55 पदक जित्यो।",
    "ms": "Keputusan telah diumumkan untuk The Leafies 2026, anugerah teh antarabangsa yang dikendalikan oleh UK Tea Academy. Penghormatan tertinggi dimenangi oleh teh hijau kukus dari Kagoshima, Jepun, hadiah teh hitam oleh teh hitam berperisa madu dari Taiwan — dan Taiwan menyapu 55 pingat kesemuanya, termasuk tujuh emas.",
-   "ru": "Объявлены результаты The Leafies 2026, международной чайной премии, проводимой UK Tea Academy. Высшая награда досталась пропаренному зелёному чаю из Кагосимы, Япония, приз за чёрный чай — чёрному чаю с медовым ароматом с Тайваня, а Тайвань в общей сложности завоевал 55 медалей, включая семь золотых."
+   "ru": "Объявлены результаты The Leafies 2026, международной чайной премии, проводимой UK Tea Academy. Высшая награда досталась пропаренному зелёному чаю из Кагосимы, Япония, приз за чёрный чай — чёрному чаю с медовым ароматом с Тайваня, а Тайвань в общей сложности завоевал 55 медалей, включая семь золотых.",
+   "de": "Die Ergebnisse von The Leafies 2026 sind da, dem internationalen Tee-Wettbewerb der UK Tea Academy. Die höchste Auszeichnung ging an einen gedämpften grünen Tee aus Kagoshima in Japan, der Preis für schwarzen Tee an einen honigduftenden schwarzen Tee aus Taiwan — und Taiwan räumte insgesamt 55 Medaillen ab, darunter sieben goldene."
   },
   "title": {
    "en": "The Leafies 2026 — The World's Teas of the Year",
@@ -7671,7 +8091,8 @@ window.TEAFaiCulture = [
    "fr": "The Leafies 2026 — les thés de l'année dans le monde",
    "ne": "The Leafies 2026 — विश्वका वर्षका चियाहरू",
    "ms": "The Leafies 2026 — Teh Terbaik Dunia Tahun Ini",
-   "ru": "The Leafies 2026 — чаи года в мире"
+   "ru": "The Leafies 2026 — чаи года в мире",
+   "de": "The Leafies 2026 — die Tees des Jahres aus aller Welt"
   }
  },
  {
@@ -7694,7 +8115,8 @@ window.TEAFaiCulture = [
    "es": "Té pu-erh: mitos y realidades",
    "fr": "Le thé pu-erh : idées reçues et réalités",
    "ms": "Teh Pu-erh: Mitos dan Fakta",
-   "ru": "Чай пуэр: мифы и факты"
+   "ru": "Чай пуэр: мифы и факты",
+   "de": "Pu-erh-Tee: Mythen und Fakten"
   },
   "summary": {
    "ko": "보이차에는 유난히 소문이 많습니다. 오래될수록 무조건 좋다, 곰팡이 냄새가 나야 진짜다, 다이어트와 해독에 특효다 — 어디까지가 사실일까요. 생차와 숙차의 차이부터 보관 상태를 가르는 법까지, 보이차를 둘러싼 오해를 하나씩 정리했습니다.",
@@ -7712,7 +8134,8 @@ window.TEAFaiCulture = [
    "es": "Pocos tés acumulan tantos rumores como el pu-erh. Cuanto más viejo, mejor sin condiciones; el pu-erh auténtico debe oler a moho; es milagroso para adelgazar y desintoxicar — ¿cuánto hay de cierto? Este artículo repasa los mitos uno a uno, desde la diferencia entre pu-erh crudo y maduro hasta cómo reconocer un té mal almacenado.",
    "fr": "Peu de thés traînent autant de rumeurs que le pu-erh. Plus il est vieux, meilleur il serait sans condition ; un vrai pu-erh devrait sentir le moisi ; il serait miraculeux pour maigrir et se détoxifier — qu'en est-il vraiment ? Cet article passe les idées reçues en revue, de la différence entre pu-erh brut et mûr à la façon de reconnaître un thé mal conservé.",
    "ms": "Hanya sedikit teh yang dikelilingi khabar angin sebanyak pu-erh. Semakin tua semakin baik tanpa syarat, pu-erh asli mesti berbau kulat, mujarab untuk langsing dan detoks — sejauh mana benarnya? Artikel ini menyemak mitos satu demi satu, daripada perbezaan pu-erh mentah dan matang hingga cara mengenal pasti teh yang disimpan dengan buruk.",
-   "ru": "Пуэр привлекает больше слухов, чем почти любой другой чай. Чем старше, тем всегда лучше, настоящий пуэр должен пахнуть плесенью, он творит чудеса для похудения и детокса — насколько это правда? От разницы между шэн и шу пуэром до выявления плохо хранившегося чая — эта статья разбирает мифы один за другим."
+   "ru": "Пуэр привлекает больше слухов, чем почти любой другой чай. Чем старше, тем всегда лучше, настоящий пуэр должен пахнуть плесенью, он творит чудеса для похудения и детокса — насколько это правда? От разницы между шэн и шу пуэром до выявления плохо хранившегося чая — эта статья разбирает мифы один за другим.",
+   "de": "Um kaum einen anderen Tee ranken sich so viele Gerüchte wie um Pu-erh. Älter ist immer besser, echter Pu-erh müsse nach Schimmel riechen, er wirke Wunder beim Abnehmen und Entgiften — was davon stimmt? Vom Unterschied zwischen rohem und gereiftem Pu-erh bis zum Erkennen schlecht gelagerten Tees ordnet dieser Artikel die Mythen einen nach dem anderen ein."
   },
   "body": {
    "ko": [
@@ -8066,6 +8489,28 @@ window.TEAFaiCulture = [
      "h": "Утверждения о диете и детоксе — насколько им доверять",
      "p": "Вы можете услышать, что пуэр особенно эффективен для похудения или детокса, но в конечном счёте это ещё один чай с кофеином, а не лекарство. Тёплая чашка после еды — хорошая привычка, но ни от одной чашки чая не следует ожидать действия, как от лекарства. А первый пролив, называемый «промыванием чая», нужен не для удаления яда — он смывает пыль и пробуждает плотно спрессованные листья, чтобы они могли раскрыться."
     }
+   ],
+   "de": [
+    {
+     "h": "Was ist Pu-erh-Tee?",
+     "p": "Pu-erh ist ein dunkler Tee, der aus großblättrigen Teepflanzen in der chinesischen Provinz Yunnan hergestellt wird. Sein Ausgangsmaterial ist Maocha — Blätter, die in der Pfanne erhitzt und dann in der Sonne getrocknet werden (Shaiqing) — und der Tee verändert sich danach weiter durch eine von Mikroben angetriebene Nachfermentation. Ein großer Teil wird in kompakte Formen gepresst: runde Fladen (Bingcha), Ziegel (Zhuancha) und schalenförmige Tuocha. Xishuangbanna, Lincang und die Region Pu'er sind seine bekanntesten Anbaugebiete."
+    },
+    {
+     "h": "Roh und gereift — beides ist echter Pu-erh",
+     "p": "Pu-erh gibt es in zwei Arten. Roher (Sheng-)Pu-erh ist Maocha, der gepresst oder lose aufbewahrt wird und sich über viele Jahre langsam verändert. Gereifter (Shou-)Pu-erh wird mit Wodui, dem „nassen Aufschichten“, hergestellt — einem Verfahren, das um 1973 in Fabriken wie der Kunming Tea Factory entwickelt wurde: Der Maocha wird aufgeschichtet, mit Wasser besprüht und abgedeckt, sodass die mikrobielle Fermentation schnell abläuft und jene Veränderung vorwegnimmt, für die roher Pu-erh Jahre braucht. Gereifter Pu-erh ist keine Fälschung und keine minderwertige Kopie — er ist eine andere Art von Pu-erh, gemacht für einen weichen, tiefen Geschmack in kürzerer Zeit."
+    },
+    {
+     "h": "Wann „älter ist besser“ wirklich gilt",
+     "p": "Reifung bedeutet nur dann etwas, wenn der Ausgangspunkt gut ist. Die Blätter müssen von Anfang an einwandfrei sein, und der Tee muss in einer sauberen Umgebung gelagert werden — belüftet, aber nicht übermäßig feucht —, damit Zeit zu Geschmack werden kann. Tee, der in einem heißen, feuchten Lagerhaus einen schimmeligen Geruch angenommen hat, wird kein guter Tee, egal wie alt er wird. Urteilen Sie nach dem Zustand der Blätter und der Klarheit von Aroma und Geschmack in der Tasse, nicht nach der Jahreszahl auf der Verpackung oder der Größe der Zahl auf dem Preisschild."
+    },
+    {
+     "h": "Sollte echter Pu-erh nach Schimmel riechen?",
+     "p": "Gut gereifter Pu-erh riecht tief und mild — wie Jujube oder Trockenfrüchte, Holz und sanfte Heilkräuter. Ein scharfer, in der Nase stechender Schimmelgeruch oder der muffige Geruch eines feuchten Kellers ist kein Fermentationscharakter; er ist ein Zeichen dafür, dass die Lagerung schiefgegangen ist. Wenn Sie weißen oder grünen Schimmel auf den Blättern sehen, trinken Sie ihn nicht — werfen Sie ihn weg. Ein leicht ungewöhnliches Aroma und ein verdorbener Tee sind zwei verschiedene Dinge."
+    },
+    {
+     "h": "Diät- und Detox-Versprechen — wie weit man ihnen trauen kann",
+     "p": "Man hört bisweilen, Pu-erh sei besonders wirksam beim Abnehmen oder Entgiften, aber letztlich ist er ein weiterer Tee mit Koffein darin, kein Medikament. Eine warme Tasse nach dem Essen ist eine feine Gewohnheit, doch von keiner Tasse Tee sollte man erwarten, dass sie wie ein Arzneimittel wirkt. Und der erste Spülgang, das „Waschen des Tees“, dient nicht dazu, Gift zu entfernen — er spült Staub ab und weckt fest gepresste Blätter auf, damit sie sich öffnen können."
+    }
    ]
   },
   "related": [
@@ -8093,7 +8538,8 @@ window.TEAFaiCulture = [
    "es": "Los tés con leche del mundo",
    "fr": "Les thés au lait du monde",
    "ms": "Teh Susu dari Seluruh Dunia",
-   "ru": "Молочные чаи мира"
+   "ru": "Молочные чаи мира",
+   "de": "Milchtees der Welt"
   },
   "summary": {
    "ko": "홍차에 우유를 더한 단순한 조합이 홍콩의 스타킹 밀크티, 대만의 버블티, 인도의 마살라 차이, 몽골의 소금 밀크티까지 전혀 다른 음료가 됐습니다. 나라별 밀크티의 역사와 특징, 집에서 만드는 법을 정리했습니다.",
@@ -8111,7 +8557,8 @@ window.TEAFaiCulture = [
    "es": "La sencilla combinación de té negro y leche se convirtió en el té de media de seda de Hong Kong, el bubble tea de Taiwán, el masala chai de la India y el té con leche salado de Mongolia. Un recorrido por los tés con leche del mundo, sus historias y cómo prepararlos en casa.",
    "fr": "Le simple mariage du thé noir et du lait est devenu le thé « bas de soie » de Hong Kong, le bubble tea de Taïwan, le masala chai de l'Inde et le thé au lait salé de Mongolie. Un tour du monde des thés au lait, de leurs histoires et de la façon de les préparer chez soi.",
    "ms": "Gabungan mudah antara teh hitam dan susu telah menjadi teh stoking sutera Hong Kong, teh buih Taiwan, masala chai India dan teh susu masin Mongolia. Ikuti jelajah teh susu dunia, kisah di sebaliknya, dan cara membuatnya di rumah.",
-   "ru": "Простое сочетание чёрного чая и молока превратилось в гонконгский «шёлковый чулок», тайваньский бабл-ти, индийский масала-чай и монгольский солёный молочный чай. Путешествие по молочным чаям мира, их истории — и как приготовить их дома."
+   "ru": "Простое сочетание чёрного чая и молока превратилось в гонконгский «шёлковый чулок», тайваньский бабл-ти, индийский масала-чай и монгольский солёный молочный чай. Путешествие по молочным чаям мира, их истории — и как приготовить их дома.",
+   "de": "Die einfache Verbindung von schwarzem Tee und Milch wurde zu Hongkongs Seidenstrumpf-Tee, Taiwans Bubble Tea, Indiens Masala Chai und dem gesalzenen Milchtee der Mongolei. Eine Reise zu den Milchtees der Welt, ihren Geschichten und wie man sie zu Hause macht."
   },
   "body": {
    "ko": [
@@ -8721,6 +9168,44 @@ window.TEAFaiCulture = [
      "h": "Готовим дома — три рецепта из вики",
      "p": "По-гонконгски заварите купажированные листья примерно вдвое крепче обычного, многократно процедите их туда и обратно через ткань или мелкое сито, сначала налейте в чашку несладкое концентрированное молоко, влейте поверх горячий чай и подсластите сахаром. На две чашки хорошо подходят 12 г листьев на 500 мл воды и 60–70 мл концентрированного молока на чашку. Роял милк ти следует рецепту, приведённому в Wikipedia и Namu Wiki: доведите 80–100 мл воды до кипения в маленькой кастрюле, добавьте 4–6 г листьев на 2–3 минуты, влейте 80–200 мл молока, медленно прогрейте на слабом огне и снимите с огня и процедите до того, как молоко закипит, — постоянно помешивайте, чтобы молоко не прилипло и не пригорело. Самый простой британский вариант: один чайный пакетик (3 г листьев) заваривают в 200–300 мл кипятка 3–4 минуты, затем добавляют молоко и сахар; в Британии соотношение составляет примерно девять частей чая на одну часть молока, тогда как корейские вкусы варьируются от 1:1 до 4:1. Домашний чай с молоком храните в холодильнике и выпивайте в тот же день, а если кофеин вам мешает, оставьте его на более ранние часы."
     }
+   ],
+   "de": [
+    {
+     "h": "Was Milchtee ist — eine Verbindung, endlose Variationen",
+     "p": "Milchtee ist einfach starker Tee mit Milch und Süße, und doch wurde diese eine Verbindung in jedem Land zu einem anderen Getränk. Ob die Milch zuerst oder zuletzt hineinkommt, ob es Kondensmilch oder frische Milch ist, ob Gewürze oder Salz dazukommen — jede Entscheidung verändert die Tasse vollständig. Die älteste Form ist der gesalzene Milchtee der zentralasiatischen Nomaden, die Ziegeltee mit Milch kochten und ihn fast wie eine Mahlzeit tranken, als Tee noch kostbar war. Die süßen Café-Milchtees von heute sind nur das jüngste Kapitel dieser langen Geschichte. Eine Regel gilt überall: Der Tee muss stark genug aufgebrüht sein, um sich gegen die Milch zu behaupten."
+    },
+    {
+     "h": "Hongkong — Seidenstrumpf-Tee und das Cha Chaan Teng",
+     "p": "Hongkonger Milchtee beruht auf Mischen und Durchseihen. Eine Mischung schwarzer Tees, die hauptsächlich auf Ceylon aufbaut, wird sehr stark aufgebrüht und dann durch einen langen Stoffsack hin- und hergegossen. Das wiederholte Gießen belüftet den Tee und macht seine Textur weicher, und weil der teeverfärbte Stoff einem Strumpf ähnelt, erhielt das Getränk den Namen „Seidenstrumpf-Milchtee“. Er verwendet ungesüßte Kondensmilch statt frischer Milch, und — ein oft übersehener Punkt — die Süße kommt vom Zucker, nicht von der Milch; selbst bei gesüßter Kondensmilch geben Hongkonger nur so viel hinzu, wie für die Fülle nötig ist, und gleichen die Süße mit Zucker aus. Lan Fong Yuen, 1952 eröffnet, gilt als Pionier dieser Methode, und Yuanyang — sieben Teile Milchtee zu drei Teilen Kaffee — ist die andere Spezialität des Cha Chaan Teng. In Hongkongs Imbisslokalen ist dies noch immer die Tasse des Morgens schlechthin."
+    },
+    {
+     "h": "Taiwan — die Geburt des Bubble Tea",
+     "p": "In den späten 1980er-Jahren schlug Taiwan mit dem Milchtee eine völlig andere Richtung ein: Eistee, zu Schaum geschüttelt und mit zähen Tapiokaperlen serviert — Perlen-Milchtee. Sowohl Chun Shui Tang in Taichung als auch Hanlin Tea Room in Tainan behaupten, ihn erfunden zu haben, und der Streit wurde nie beigelegt; doch wer auch immer der Erste war, Bubble Tea eroberte danach die Café-Karten weltweit. Die Wahl von Süße- und Eisgrad, der breite Strohhalm und eine immer weiter wachsende Liste von Toppings wurden zur Identität des taiwanischen Milchtees. Schwarzer Tee ist die klassische Basis, auch wenn Jasmin-Grüntee- und Oolong-Versionen ebenfalls überall zu finden sind."
+    },
+    {
+     "h": "Indien — Masala Chai, mit Gewürzen gekocht",
+     "p": "Indischer Chai wird nicht gezogen; er wird gekocht. Starker, preiswerter schwarzer Tee wie Assam CTC kommt mit Milch und Wasser in einen Topf, zusammen mit Kardamom, Ingwer, Zimt und Nelken, und alles wird gemeinsam sprudelnd aufgekocht. Jeder Haushalt und jeder Stand hat seine eigene Gewürzmischung, und diese Mischung ist seine Signatur. Straßen-Chaiwalas halten ihre Töpfe den ganzen Tag am Laufen und servieren kleine Gläser oder unglasierte Tonbecher namens Kulhad. Er ist meist großzügig gesüßt und milchig genug, um als kleine Mahlzeit zu zählen. Die in der Kolonialzeit gepflanzte Teekultur traf auf Indiens Gewürze und wurde zu etwas völlig Neuem."
+    },
+    {
+     "h": "Thailand und Malaysia — Cha Yen und Teh Tarik",
+     "p": "Thailands Cha Yen beginnt mit starkem Tee aus einer thailändischen Teemischung, wird mit gesüßter Kondensmilch verrührt, über ein Glas voller Eis gegossen und mit einer Schicht ungesüßter Kondensmilch obenauf vollendet. Sein orangefarbenes Leuchten stammt von thailändischen Mischungen, die dem Blatt Aromen wie Vanille hinzufügen, und seine reiche Süße ist gemacht, um neben scharfem Essen zu bestehen. Malaysias Teh Tarik, wörtlich „gezogener Tee“, entsteht, indem heißer Milchtee aus der Höhe zwischen zwei Gefäßen hin- und hergegossen wird, was Schaum aufbaut und ihn auf Trinktemperatur bringt. Die Technik entstand in den Mamak-Ständen indisch-muslimischer Händler; je länger der Zug, desto seidiger der Schaum. Beide Getränke stellen die tiefe Süße der Kondensmilch in den Mittelpunkt."
+    },
+    {
+     "h": "Großbritannien — erst die Milch oder erst der Tee?",
+     "p": "In Großbritannien ist der Standard etwas Milch zu schwarzem Tee — „Tee“ bedeutet dort gewöhnlich Milchtee, so tief ist er in den Alltag eingewoben. Die Wahl zwischen MIF (milk in first, Milch zuerst) und TIF (tea in first, Tee zuerst) befeuert seit über 150 Jahren Debatten. Die Royal Society of Chemistry riet einst zu Milch zuerst, weil Casein, der größte Teil des Milchproteins, oberhalb von 75°C denaturiert und den Geschmack verändern kann. Eine geklärte Antwort gibt es jedoch nicht; die meisten machen es einfach so, wie sie damit aufgewachsen sind."
+    },
+    {
+     "h": "Royal Milk Tea und London Fog — Café-Milchtees",
+     "p": "Japans Royal Milk Tea schlug den entgegengesetzten Weg zur britischen Tasse ein. Der Name wurde 1965 von Lipton registriert und verkauft, zuerst serviert von Liptons Partnerunternehmen in Kyoto. Statt Tee zu ziehen und Milch hinzuzufügen, brüht eine kleine Menge Wasser die Blätter stark auf, dann wird Milch hinzugegeben und gemeinsam in der Pfanne erwärmt — oder die Blätter werden direkt in Milch geköchelt —, was ein weitaus reicheres, cremigeres Getränk ergibt. Trotz des Namens hat er nichts mit Königshäusern zu tun. Kanadas London Fog ist ein im Café geborener Milchtee, der in den 1990er-Jahren in Vancouver begann: Earl Grey mit aufgeschäumter Milch und Vanillesirup, wobei der „Nebel“ (fog) der blasse Schaum der aufgeschäumten Milch ist. Zur Zubereitung benetzt man die Tasse mit Vanillesirup, löst Zucker in stark aufgebrühtem Earl Grey auf und gießt dann erwärmte Milch hinzu — im Verhältnis von zwei Teilen Milch zu einem Teil Tee bis hin zu gleichen Teilen. Es folgten nach Städten benannte Varianten wie der Seattle Fog mit Sojamilch und Haselnusssirup, der Dublin Fog mit Irish-Breakfast-Tee und der Victoria Fog mit Lavendel."
+    },
+    {
+     "h": "Salz und Butter — Mongolei und Tibet",
+     "p": "Nicht jeder Milchtee ist süß. Der Süütei Tsai der Mongolei ist Ziegeltee, der mit Milch und Wasser gekocht, mit Salz gewürzt und manchmal mit geröstetem Getreide oder Butter angereichert wird — ein wärmendes Grundnahrungsmittel in der kalten Steppe, eher wie Essen getrunken denn als Dessert. Tibets Buttertee, Po Cha, wird hergestellt, indem starker Tee mit Yakbutter und Salz geschlagen wird, bis das Fett emulgiert; in großer Höhe trinken Menschen davon Dutzende Tassen am Tag. In beiden treten Salz und reichhaltiges Fett an die Stelle des Zuckers — eine Erinnerung daran, dass Milchtee als Nahrung begann, nicht als Leckerbissen."
+    },
+    {
+     "h": "Zu Hause gemacht — drei Wiki-Rezepte",
+     "p": "Für die Hongkonger Art brühen Sie gemischte Blätter etwa doppelt so stark wie üblich auf, seihen sie durch ein Tuch oder ein feines Sieb hin und her, geben ungesüßte Kondensmilch zuerst in die Tasse, gießen den heißen Tee darüber und süßen mit Zucker. Für zwei Tassen funktionieren 12g Blätter in 500ml Wasser mit 60–70ml Kondensmilch pro Tasse gut. Royal Milk Tea folgt dem Rezept, das Wikipedia und Namu Wiki führen: 80–100ml Wasser in einer kleinen Pfanne zum Kochen bringen, 4–6g Blätter für 2–3 Minuten hinzugeben, 80–200ml Milch dazugießen, langsam bei niedriger Hitze erwärmen und vom Herd nehmen und abseihen, bevor die Milch kocht — dabei ständig rühren, damit die Milch nicht ansetzt und anbrennt. Die einfachste britische Version zieht einen Teebeutel (3g Blätter) in 200–300ml kochendem Wasser 3–4 Minuten und fügt dann Milch und Zucker hinzu; in Großbritannien beträgt das Verhältnis etwa neun Teile Tee zu einem Teil Milch, während koreanische Geschmäcker von 1:1 bis 4:1 reichen. Bewahren Sie selbst gemachten Milchtee im Kühlschrank auf und trinken Sie ihn am selben Tag, und wenn Koffein Ihnen zu schaffen macht, halten Sie sich an die früheren Stunden."
+    }
    ]
   },
   "related": [
@@ -8749,7 +9234,8 @@ window.TEAFaiCulture = [
    "es": "Cómo leer los grados del té — ¿Qué son Orange Pekoe y BOPF?",
    "fr": "Lire les grades de thé — que sont l'Orange Pekoe et le BOPF ?",
    "ms": "Membaca Gred Teh — Apakah Itu Orange Pekoe dan BOPF?",
-   "ru": "Как читать сорта чая — что такое Orange Pekoe и BOPF?"
+   "ru": "Как читать сорта чая — что такое Orange Pekoe и BOPF?",
+   "de": "Teegrade lesen — was sind Orange Pekoe und BOPF?"
   },
   "summary": {
    "ko": "홍차 포장의 OP·FOP·BOPF는 품질 순위가 아니라 잎의 크기와 싹의 비율을 적은 표기예요. 등급 글자 읽는 법을 정리했습니다.",
@@ -8767,7 +9253,8 @@ window.TEAFaiCulture = [
    "es": "El OP, el FOP y el BOPF de los paquetes de té negro no son clasificaciones de calidad: registran el tamaño de la hoja y la proporción de brotes. Aquí te explicamos cómo leer las letras.",
    "fr": "Les OP, FOP et BOPF sur les paquets de thé noir ne sont pas des classements de qualité : ils indiquent la taille des feuilles et la part de bourgeons. Voici comment lire ces lettres.",
    "ms": "OP, FOP dan BOPF pada paket teh hitam bukanlah kedudukan kualiti — ia mencatatkan saiz daun dan nisbah pucuk. Berikut cara membaca huruf-huruf tersebut.",
-   "ru": "Буквы OP, FOP и BOPF на пачках чёрного чая — это не рейтинг качества: они обозначают размер листа и долю почек. Вот как читать эти буквы."
+   "ru": "Буквы OP, FOP и BOPF на пачках чёрного чая — это не рейтинг качества: они обозначают размер листа и долю почек. Вот как читать эти буквы.",
+   "de": "Die OP, FOP und BOPF auf Schwarztee-Packungen sind keine Qualitätsranglisten — sie geben Blattgröße und Knospenanteil an. So liest man die Buchstaben."
   },
   "body": {
    "ko": [
@@ -9120,6 +9607,28 @@ window.TEAFaiCulture = [
     {
      "h": "Как разумно читать обозначение сорта",
      "p": "Встретив сорт на пачке, держите в уме три вещи. Во-первых, сорт описывает форму листа, а не обещает вкус. Во-вторых, два OP могут сильно отличаться по вкусу в зависимости от происхождения и сезона сбора (first flush, second flush). В-третьих, подбирайте размер под свой способ заваривания: сорта цельного листа — для медленного заваривания рассыпного чая, ломаные сорта и fannings — для быстрой крепкой чашки."
+    }
+   ],
+   "de": [
+    {
+     "h": "Grade beschreiben die Form des Blattes, nicht seinen Geschmack",
+     "p": "Die Buchstaben auf Schwarztee-Packungen — Orange Pekoe, FOP, BOPF — sind „Grade“, die sich im britischen Teehandel eingebürgert haben. Ein Grad ist hier keine Qualitätsrangliste wie hoch, mittel und niedrig; er ist ein Code für die Größe des verarbeiteten Blattes und dafür, wie viel junge Knospe (Tip) beigemischt ist. Große ganze Blätter stehen oben, fein gebrochene Blätter unten. „Orange“ hat nichts mit der Frucht zu tun — die viel erzählte Geschichte führt es auf das niederländische Haus Oranien zurück."
+    },
+    {
+     "h": "Die Ganzblatt-Leiter — von OP bis SFTGFOP",
+     "p": "Die Basis ist OP (Orange Pekoe), der Standardgrad für ganzes Blatt. Jeder zusätzliche Buchstabe erhöht den Knospenanteil und die Sorgfalt beim Sortieren. FOP (Flowery Orange Pekoe) enthält junge Knospen; das G in GFOP steht für Golden (goldene Tips), das T in TGFOP für Tippy (reich an Tips), das F in FTGFOP für Finest und das S in SFTGFOP für Special. Eine abschließende 1 kennzeichnet in der Regel die bessere Partie innerhalb eines Gartens. Doch diese Leiter ist hauptsächlich das indische und sri-lankische System — eine längere Buchstabenkette bedeutet nicht automatisch einen schmackhafteren Tee."
+    },
+    {
+     "h": "Gebrochene Blattgrade — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) ist ganzes Blatt, klein gebrochen. Noch kleiner kommen BOPF (Broken Orange Pekoe Fannings), dann Fannings, dann Dust. Kleine Blätter ziehen schnell und stark, deshalb füllen sie Teebeutel, Milchtees und CTC-Schwarztees. Eine niedrigere Stufe ist keine schlechtere Qualität — es ist eine andere Aufgabe: Wenn man morgens eine starke Tasse will, ist gebrochenes Blatt genau richtig."
+    },
+    {
+     "h": "Jedes Land schreibt es anders",
+     "p": "Diese Buchstabengrade konzentrieren sich auf indischen Assam und Darjeeling sowie auf sri-lankischen (Ceylon-)Schwarztee. China und Taiwan stellen ihre eigenen Bezeichnungen (Sondergrad, erster Grad) sowie Sorten- und Herkunftsnamen voran; bei grünen Tees spricht man mehr über die Pflückzeit (vor Qingming, vor dem Regen) und die Sorte als über Gradbuchstaben. In Japan ist die Teeart selbst — Sencha, Gyokuro — die Klassifikation. Lesen Sie Buchstabengrade also als die Sprache des schwarzen Tees, vor allem des südasiatischen schwarzen Tees."
+    },
+    {
+     "h": "Wie man eine Gradbezeichnung klug liest",
+     "p": "Wenn Sie auf einer Packung einen Grad sehen, behalten Sie drei Dinge im Kopf. Erstens beschreibt ein Grad die Form des Blattes, kein Geschmacksversprechen. Zweitens können zwei OPs je nach Herkunft und Pflückzeit (First Flush, Second Flush) sehr unterschiedlich schmecken. Drittens stimmen Sie die Größe auf Ihre Zubereitung ab: Ganzblattgrade für langsames Aufbrühen loser Blätter, gebrochene und Fannings-Grade für eine schnelle, starke Tasse."
     }
    ]
   },
