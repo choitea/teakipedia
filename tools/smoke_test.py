@@ -165,6 +165,7 @@ CHECK = r"""
   out.frTeas = D.use('fr').teas.filter(function (t) { return !!t.name && !!t.oneLine; }).length;
   out.msTeas = D.use('ms').teas.filter(function (t) { return !!t.name && !!t.oneLine; }).length;
   out.ruTeas = D.use('ru').teas.filter(function (t) { return !!t.name && !!t.oneLine; }).length;
+  out.deTeas = D.use('de').teas.filter(function (t) { return !!t.name && !!t.oneLine; }).length;
   out.hiGroups = D.use('hi').groups.filter(function (g) { return !!g.name; }).length;
   out.thGroups = D.use('th').groups.filter(function (g) { return !!g.name; }).length;
   out.viGroups = D.use('vi').groups.filter(function (g) { return !!g.name; }).length;
@@ -176,6 +177,7 @@ CHECK = r"""
   out.frGroups = D.use('fr').groups.filter(function (g) { return !!g.name; }).length;
   out.neGroups = D.use('ne').groups.filter(function (g) { return !!g.name; }).length;
   out.msGroups = D.use('ms').groups.filter(function (g) { return !!g.name; }).length;
+  out.deGroups = D.use('de').groups.filter(function (g) { return !!g.name; }).length;
   out.yueCantonese = D.use('yue').teas.filter(function (t) {
     return t.oneLine && /嘅|係|唔|冇|喺|啲|咁/.test(t.oneLine);
   }).length;
@@ -250,7 +252,7 @@ def run(plan=None, shops=None):
             "localStorage.setItem('teafai.shops.v1', %r)"
             % json.dumps({"version": shops.get("version"), "shops": shops.get("shops")}, ensure_ascii=False)
         )
-    files = ["supabase-adapter.js", "i18n.js", "data.js", "data_yue.js", "data_hi.js", "data_th.js", "data_vi.js", "data_ar.js", "data_id.js", "data_tur.js", "data_es.js", "data_fr.js", "data_ms.js", "data_ru.js", "data_ja.js", "app.js", "features.js"]
+    files = ["supabase-adapter.js", "i18n.js", "data.js", "data_yue.js", "data_hi.js", "data_th.js", "data_vi.js", "data_ar.js", "data_id.js", "data_tur.js", "data_es.js", "data_fr.js", "data_ms.js", "data_ru.js", "data_de.js", "data_ja.js", "app.js", "features.js"]
     for f in files:
         src = (HERE / f).read_text(encoding="utf-8")
         try:
@@ -328,17 +330,19 @@ def main():
         and result["frTeas"] == 251
         and result["msTeas"] == 251
         and result["ruTeas"] == 251
-        and result["hiGroups"] == 8
-        and result["thGroups"] == 8
-        and result["viGroups"] == 8
-        and result["arGroups"] == 8
-        and result["indGroups"] == 8
-        and result["turGroups"] == 8
-        and result["siGroups"] == 8
-        and result["esGroups"] == 8
-        and result["frGroups"] == 8
-        and result["neGroups"] == 8
-        and result["msGroups"] == 8
+        and result["deTeas"] == 251
+        and result["hiGroups"] == 9
+        and result["thGroups"] == 9
+        and result["viGroups"] == 9
+        and result["arGroups"] == 9
+        and result["indGroups"] == 9
+        and result["turGroups"] == 9
+        and result["siGroups"] == 9
+        and result["esGroups"] == 9
+        and result["frGroups"] == 9
+        and result["neGroups"] == 9
+        and result["msGroups"] == 9
+        and result["deGroups"] == 9
         and result["pinnedOrder"] == "hongkong-first"
         and result["pinnedHtml"] > 200
         and result["pinnedThumbs"] == 2

@@ -25,7 +25,8 @@
     "es": "Té de Hong Kong (NC Bulgwang B1)",
     "fr": "Thé de Hong Kong (NC Bulgwang B1)",
     "ms": "Teh Hong Kong (NC Bulgwang B1)",
-    "ru": "Гонконгский чай (NC Bulgwang B1)"
+    "ru": "Гонконгский чай (NC Bulgwang B1)",
+    "de": "Hong Kong Tea (NC Bulgwang B1)"
    },
    "partner": true,
    "tier": 1,
@@ -45,7 +46,8 @@
     "es": "Eunpyeong-gu, Seúl",
     "fr": "Eunpyeong-gu, Séoul",
     "ms": "Eunpyeong-gu, Seoul",
-    "ru": "Ынпхёнгу, Сеул"
+    "ru": "Ынпхёнгу, Сеул",
+    "de": "Eunpyeong-gu, Seoul"
    },
    "address": {
     "ko": "서울 은평구 불광로 20, NC백화점 불광점 B1 푸드코트",
@@ -63,7 +65,8 @@
     "es": "Zona de restaurantes B1, NC Department Store Bulgwang, 20 Bulgwang-ro, Eunpyeong-gu, Seúl",
     "fr": "Espace restauration B1, NC Department Store Bulgwang, 20 Bulgwang-ro, Eunpyeong-gu, Séoul",
     "ms": "Medan selera B1, Gedung Serbaneka NC Bulgwang, 20 Bulgwang-ro, Eunpyeong-gu, Seoul",
-    "ru": "Фуд-корт на уровне B1, универмаг NC Bulgwang, 20 Bulgwang-ro, Ынпхёнгу, Сеул"
+    "ru": "Фуд-корт на уровне B1, универмаг NC Bulgwang, 20 Bulgwang-ro, Ынпхёнгу, Сеул",
+    "de": "B1 Food Court, NC Kaufhaus Bulgwang, 20 Bulgwang-ro, Eunpyeong-gu, Seoul"
    },
    "near": {
     "ko": "불광역(3·6호선) 6번 출구 121m",
@@ -81,7 +84,8 @@
     "es": "A 121 m de la salida 6 de la estación Bulgwang (líneas 3 y 6)",
     "fr": "À 121 m de la sortie 6 de la station Bulgwang (lignes 3 et 6)",
     "ms": "121 m dari Stesen Bulgwang (laluan 3, 6) pintu keluar 6",
-    "ru": "121 м от станции Bulgwang (линии 3, 6), выход 6"
+    "ru": "121 м от станции Bulgwang (линии 3, 6), выход 6",
+    "de": "121 m vom Bahnhof Bulgwang (Linien 3, 6), Ausgang 6"
    },
    "lat": 37.6097358,
    "lng": 126.9289385,
@@ -112,7 +116,8 @@
     "es": "Todos los días 11:00–21:00 · último pedido 20:30",
     "fr": "Tous les jours 11:00–21:00 · dernière commande 20:30",
     "ms": "Setiap hari 11:00–21:00 · pesanan terakhir 20:30",
-    "ru": "Ежедневно 11:00–21:00 · последний заказ 20:30"
+    "ru": "Ежедневно 11:00–21:00 · последний заказ 20:30",
+    "de": "Täglich 11:00–21:00 Uhr · letzte Bestellung 20:30 Uhr"
    },
    "phone": null,
    "phoneNote": {
@@ -131,7 +136,8 @@
     "es": "Consulta la página de NAVER Place en lugar de llamar",
     "fr": "Consultez la page NAVER Place plutôt que d'appeler",
     "ms": "Sila lihat halaman NAVER Place dan bukannya membuat panggilan",
-    "ru": "Вместо звонка смотрите страницу NAVER Place"
+    "ru": "Вместо звонка смотрите страницу NAVER Place",
+    "de": "Statt anzurufen: siehe NAVER-Place-Seite"
    },
    "placeUrl": "https://map.naver.com/p/search/%ED%99%8D%EC%BD%A9%ED%8B%B0%20%EB%B6%88%EA%B4%91",
    "maps": {
@@ -165,7 +171,8 @@
     "es": "Un restaurante de té al estilo de Hong Kong (cha chaan teng) en la zona de restaurantes B1 de NC Department Store Bulgwang, conectado con la estación Bulgwang. Té con leche de Hong Kong, mango pomelo sago y dim sum.",
     "fr": "Un restaurant de thé à la hongkongaise (cha chaan teng) dans l'espace restauration B1 du NC Department Store Bulgwang, relié à la station Bulgwang. Thé au lait de Hong Kong, mango pomelo sago et dim sum.",
     "ms": "Sebuah kafe teh gaya Hong Kong di medan selera B1 Gedung Serbaneka NC Bulgwang, yang bersambung dengan Stesen Bulgwang. Menyediakan teh susu Hong Kong, sagu mangga limau bali dan dim sum.",
-    "ru": "Кафе-чайная в гонконгском стиле в фуд-корте на уровне B1 универмага NC Bulgwang, соединённого со станцией Bulgwang. Здесь подают гонконгский молочный чай, саго с манго и помело и дим-самы."
+    "ru": "Кафе-чайная в гонконгском стиле в фуд-корте на уровне B1 универмага NC Bulgwang, соединённого со станцией Bulgwang. Здесь подают гонконгский молочный чай, саго с манго и помело и дим-самы.",
+    "de": "Ein Hongkonger Cha Chaan Teng in der Food-Court-Etage B1 des NC Kaufhauses Bulgwang, direkt am Bahnhof Bulgwang. Hongkonger Milchtee, Mango-Pomelo-Sago und Dim Sum."
    },
    "menus": [
     {
@@ -185,7 +192,8 @@
       "es": "Té con leche de Hong Kong",
       "fr": "Thé au lait de Hong Kong",
       "ms": "Teh susu Hong Kong",
-      "ru": "Гонконгский молочный чай"
+      "ru": "Гонконгский молочный чай",
+      "de": "Hongkonger Milchtee"
      },
      "price": 4000,
      "signature": true,
@@ -208,7 +216,8 @@
       "es": "Mango pomelo sago",
       "fr": "Mango pomelo sago",
       "ms": "Sagu mangga limau bali",
-      "ru": "Саго с манго и помело"
+      "ru": "Саго с манго и помело",
+      "de": "Mango-Pomelo-Sago"
      },
      "price": 6000,
      "signature": true,
@@ -231,7 +240,8 @@
       "es": "Dim sum",
       "fr": "Dim sum",
       "ms": "Dim sum",
-      "ru": "Дим-самы"
+      "ru": "Дим-самы",
+      "de": "Dim Sum"
      },
      "price": 8000,
      "signature": false,
@@ -254,7 +264,8 @@
       "es": "Fideos con gambas, cacahuete y chile",
       "fr": "Nouilles aux crevettes, cacahuète et piment",
       "ms": "Mi udang kacang cili",
-      "ru": "Лапша с креветками, арахисом и чили"
+      "ru": "Лапша с креветками, арахисом и чили",
+      "de": "Garnelen-Nudeln mit Erdnuss-Chili"
      },
      "price": 9000,
      "signature": false,
@@ -277,7 +288,8 @@
       "es": "Pudín de almendras cantonés",
       "fr": "Pudding cantonais aux amandes",
       "ms": "Puding badam Kantonis",
-      "ru": "Кантонский миндальный пудинг"
+      "ru": "Кантонский миндальный пудинг",
+      "de": "Kantonesischer Mandelpudding"
      },
      "price": 5000,
      "signature": false,
