@@ -45,7 +45,7 @@ html = html.replace(
 
 # 국기 SVG 는 i18n.js 의 mountSwitcher 가 <img> 로 그리므로 data URI 로 함께 품습니다
 flags = {}
-for code, fname in (("ko", "ko"), ("en", "en"), ("zh-CN", "zh-CN"), ("zh-TW", "zh-TW"), ("ja", "ja"), ("yue", "yue"), ("hi", "hi"), ("th", "th"), ("vi", "vi"), ("ar", "ar"), ("ind", "ind"), ("tur", "tur"), ("es", "es"), ("fr", "fr"), ("ms", "ms"), ("ru", "ru")):
+for code, fname in (("ko", "ko"), ("en", "en"), ("zh-CN", "zh-CN"), ("zh-TW", "zh-TW"), ("ja", "ja"), ("yue", "yue"), ("hi", "hi"), ("th", "th"), ("vi", "vi"), ("ar", "ar"), ("ind", "ind"), ("de", "de"), ("tur", "tur"), ("es", "es"), ("fr", "fr"), ("ms", "ms"), ("ru", "ru")):
     raw = (BASE / "icons" / "flags" / (fname + ".svg")).read_bytes()
     flags[code] = "data:image/svg+xml;base64," + base64.b64encode(raw).decode("ascii")
 flag_js = "<script>window.TEAFaiFlags = " + json.dumps(flags) + ";</script>\n    "

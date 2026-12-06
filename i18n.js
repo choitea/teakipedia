@@ -31,7 +31,7 @@ window.TEAFaiI18N = (function () {
     ms: "Bahasa Melayu",
     ru: "Русский"
   };
-  var FLAG = { ko: "ko", en: "en", "zh-CN": "zh-CN", "zh-TW": "zh-TW", ja: "ja", yue: "yue", hi: "hi", th: "th", vi: "vi", ar: "ar", ind: "ind", tur: "tur", es: "es", fr: "fr", ms: "ms", ru: "ru" };
+  var FLAG = { ko: "ko", en: "en", "zh-CN": "zh-CN", "zh-TW": "zh-TW", ja: "ja", yue: "yue", hi: "hi", th: "th", vi: "vi", ar: "ar", ind: "ind", de: "de", tur: "tur", es: "es", fr: "fr", ms: "ms", ru: "ru" };
   var HTML_LANG = { ko: "ko", en: "en", "zh-CN": "zh-CN", "zh-TW": "zh-TW", ja: "ja", yue: "zh-HK", hi: "hi", th: "th", vi: "vi", ar: "ar", ind: "id", de: "de", tur: "tr", es: "es", fr: "fr", ms: "ms", ru: "ru" };
   var LOCALE = { ko: "ko-KR", en: "en-US", "zh-CN": "zh-CN", "zh-TW": "zh-TW", ja: "ja-JP", yue: "zh-HK", hi: "hi-IN", th: "th-TH", vi: "vi-VN", ar: "ar-SA", ind: "id-ID", de: "de-DE", tur: "tr-TR", es: "es-ES", fr: "fr-FR", ms: "ms-MY", ru: "ru-RU" };
 
@@ -53,6 +53,7 @@ window.TEAFaiI18N = (function () {
     if (s === "ms" || s.indexOf("ms-") === 0 || s.indexOf("ms_") === 0) return "ms";
     if (s === "ru" || s === "rus" || s.indexOf("ru-") === 0 || s.indexOf("ru_") === 0 || s.indexOf("rus-") === 0 || s.indexOf("rus_") === 0) return "ru";
     if (s === "id" || s === "in" || s === "ind" || s.indexOf("id-") === 0 || s.indexOf("id_") === 0 || s.indexOf("in-") === 0 || s.indexOf("in_") === 0 || s.indexOf("ind-") === 0 || s.indexOf("ind_") === 0) return "ind";
+    if (s === "de" || s.indexOf("de-") === 0 || s.indexOf("de_") === 0) return "de";
     /* 광동어: 홍콩·마카오, 또는 yue 로 표기된 경우 */
     if (s === "yue" || s.indexOf("yue-") === 0 || s === "zh-hk" || s === "zh-mo") return "yue";
     if (
