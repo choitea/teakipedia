@@ -1303,7 +1303,7 @@ window.TEAFaiGlossary = {
     "de": "Formen"
    },
    "def": {
-    "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정. 기문홍차의 가는 모습과 남경우화차의 곧은 침 모양이 정형으로 완성됩니다.",
+    "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정. 기문홍차의 가는 모습과 남경우화의 곧은 침 모양이 정형으로 완성됩니다.",
     "en": "Finishing rolled leaves into a set shape — thin and straight, or round. The slender look of Keemun black tea and the straight needle shape of Nanjing Yuhua tea are completed by shaping.",
     "zh-CN": "把揉捻后的叶子修整成细直或圆润等固定形状的工艺。祁门红茶的细条形和南京雨花茶的挺直针形都由整形完成。",
     "zh-TW": "把揉捻後的葉子修整成細直或圓潤等固定形狀的工藝。祁門紅茶的細條形和南京雨花茶的挺直針形都由整形完成。",

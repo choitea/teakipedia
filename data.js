@@ -7869,7 +7869,7 @@ window.TEAFaiData = (function () {
     {
       id: "green-yuhua",
       group: "green",
-      alias: ["우화차", "남경우화", "南京雨花茶", "南京雨花茶", "Nanjing Yuhua", "Yuhua Cha", "Rain Flower Tea"],
+      alias: ["우화차", "남경우화차", "남경우화", "南京雨花茶", "南京雨花茶", "Nanjing Yuhua", "Yuhua Cha", "Rain Flower Tea"],
       h: "花",
       hz: "南京雨花茶",
       hs: "南京雨花茶",
@@ -7882,7 +7882,7 @@ window.TEAFaiData = (function () {
       s: [60, 30, 45],
       ox: 0,
       ko: [
-        "남경우화차",
+        "남경우화",
         "열사를 기리며 만든 남경의 침형 녹차 — 솔잎처럼 가늘고 곧은 잎에서 맑고 상쾌한 풀 향과 부드러운 단맛이 피어납니다.",
         "0%",
         "150ml에 3g, 낮은 온도가 핵심",
