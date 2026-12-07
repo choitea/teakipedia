@@ -1023,7 +1023,7 @@ window.TEAFaiDataFr = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Tieguanyin d'Anxi",
-    "oneLine": "L'oolong de référence d'Anxi, rattaché à un buisson trouvé près d'un temple de Guanyin — ses hémisphères serrés donnent orchidée et lys, onctuosité et douceur qui revient.",
+    "oneLine": "L'un des quatre thés célèbres d'Anxi. L'oolong de référence d'Anxi, rattaché à un buisson trouvé près d'un temple de Guanyin — ses hémisphères serrés donnent orchidée et lys, onctuosité et douceur qui revient.",
     "oxidation": "30%",
     "ratioNote": "7 g pour 110 ml dans un gaiwan",
     "rounds": "7–8 infusions",
@@ -1232,7 +1232,7 @@ window.TEAFaiDataFr = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "Oolong Huangdan d'Anxi, surnommé « parfum qui perce le ciel » — sa feuille légèrement oxydée répand un arôme crémeux, des fleurs et une douceur légère.",
+    "oneLine": "L'un des quatre thés célèbres d'Anxi. Oolong Huangdan d'Anxi, surnommé « parfum qui perce le ciel » — sa feuille légèrement oxydée répand un arôme crémeux, des fleurs et une douceur légère.",
     "oxidation": "environ 35%",
     "ratioNote": "7 g dans un gaiwan de 110 ml",
     "rounds": "6 infusions",
@@ -1248,7 +1248,7 @@ window.TEAFaiDataFr = (function () {
   },
   "oolong-benshan": {
     "name": "Oolong Benshan",
-    "oneLine": "L'oolong plus léger d'Anxi, dit petit frère du Tieguanyin — orchidée et herbe discrètes avec une douceur légère, facile de la première à la dernière gorgée.",
+    "oneLine": "L'un des quatre thés célèbres d'Anxi. L'oolong plus léger d'Anxi, dit petit frère du Tieguanyin — orchidée et herbe discrètes avec une douceur légère, facile de la première à la dernière gorgée.",
     "oxidation": "environ 35%",
     "ratioNote": "7 g dans un gaiwan de 110 ml",
     "rounds": "7 infusions",

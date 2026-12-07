@@ -1023,7 +1023,7 @@ window.TEAFaiDataMs = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Anxi Tieguanyin",
-    "oneLine": "Oolong piawaian Anxi, dijejak kepada semak yang ditemui berhampiran kuil Guanyin — hemisfera ketat memberi orkid dan lili, keberkrim dan kemanisan yang kembali.",
+    "oneLine": "Salah satu daripada empat teh terkenal Anxi. Oolong piawaian Anxi, dijejak kepada semak yang ditemui berhampiran kuil Guanyin — hemisfera ketat memberi orkid dan lili, keberkrim dan kemanisan yang kembali.",
     "oxidation": "30%",
     "ratioNote": "7 g untuk 110 ml dalam gaiwan",
     "rounds": "7–8 seduhan",
@@ -1232,7 +1232,7 @@ window.TEAFaiDataMs = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "Oolong Huangdan Anxi, digelar 'keharuman menembusi langit' — daun teroksida ringan menyebarkan aroma berkrim, bunga dan kemanisan ringan.",
+    "oneLine": "Salah satu daripada empat teh terkenal Anxi. Oolong Huangdan Anxi, digelar 'keharuman menembusi langit' — daun teroksida ringan menyebarkan aroma berkrim, bunga dan kemanisan ringan.",
     "oxidation": "kira-kira 35%",
     "ratioNote": "7 g dalam gaiwan 110 ml",
     "rounds": "6 seduhan",
@@ -1248,7 +1248,7 @@ window.TEAFaiDataMs = (function () {
   },
   "oolong-benshan": {
     "name": "Benshan Oolong",
-    "oneLine": "Oolong Anxi yang lebih ringan digelar adik Tieguanyin — orkid samar dan rumput dengan kemanisan ringan, mudah dari tegukan pertama hingga terakhir.",
+    "oneLine": "Salah satu daripada empat teh terkenal Anxi. Oolong Anxi yang lebih ringan digelar adik Tieguanyin — orkid samar dan rumput dengan kemanisan ringan, mudah dari tegukan pertama hingga terakhir.",
     "oxidation": "kira-kira 35%",
     "ratioNote": "7 g dalam gaiwan 110 ml",
     "rounds": "7 seduhan",

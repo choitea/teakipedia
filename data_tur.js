@@ -1023,7 +1023,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Anxi Tieguanyin",
-    "oneLine": "Bir Guanyin tapınağı yakınında bulunan bir çalıya dayanan, Anxi'nin ölçüt oolong'u — sıkı yarım küreler orkide ve zambak, kremsilik ve dönen tatlılık verir.",
+    "oneLine": "Anxi’nin dört ünlü çayından biri. Bir Guanyin tapınağı yakınında bulunan bir çalıya dayanan, Anxi'nin ölçüt oolong'u — sıkı yarım küreler orkide ve zambak, kremsilik ve dönen tatlılık verir.",
     "oxidation": "30%",
     "ratioNote": "Gaiwan'da 110 ml'ye 7 g",
     "rounds": "7–8 demleme",
@@ -1232,7 +1232,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "'Göğü delen koku' lakaplı Anxi'nin Huangdan oolong'u — hafif okside yaprak kremsi bir aroma, çiçekler ve hafif tatlılık yayar.",
+    "oneLine": "Anxi’nin dört ünlü çayından biri. 'Göğü delen koku' lakaplı Anxi'nin Huangdan oolong'u — hafif okside yaprak kremsi bir aroma, çiçekler ve hafif tatlılık yayar.",
     "oxidation": "yaklaşık 35%",
     "ratioNote": "110 ml'lik gaiwan'da 7 g",
     "rounds": "6 demleme",
@@ -1248,7 +1248,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-benshan": {
     "name": "Benshan Oolong",
-    "oneLine": "Tieguanyin'in küçük kardeşi denen daha hafif Anxi oolong'u — belli belirsiz orkide ve ot, hafif tatlılıkla, ilk yudumdan sonuncuya kolay.",
+    "oneLine": "Anxi’nin dört ünlü çayından biri. Tieguanyin'in küçük kardeşi denen daha hafif Anxi oolong'u — belli belirsiz orkide ve ot, hafif tatlılıkla, ilk yudumdan sonuncuya kolay.",
     "oxidation": "yaklaşık 35%",
     "ratioNote": "110 ml'lik gaiwan'da 7 g",
     "rounds": "7 demleme",

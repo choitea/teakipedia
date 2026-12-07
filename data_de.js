@@ -385,7 +385,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Anxi Tieguanyin",
-    "oneLine": "Anxis Maßstab unter den Oolongs, zurückgeführt auf einen Strauch nahe einem Guanyin-Tempel — die festen Halbkugeln geben Orchidee und Lilie, Cremigkeit und nachwirkende Süße.",
+    "oneLine": "Einer der vier berühmten Tees aus Anxi. Anxis Maßstab unter den Oolongs, zurückgeführt auf einen Strauch nahe einem Guanyin-Tempel — die festen Halbkugeln geben Orchidee und Lilie, Cremigkeit und nachwirkende Süße.",
     "oxidation": "30%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "7–8 Aufgüsse",
@@ -1832,7 +1832,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "Anxis Huangdan-Oolong, mit dem Spitznamen »himmelsdurchdringender Duft« — leicht oxidiertes Blatt, das ein cremiges Aroma, Blüten und leichte Süße ausbreitet.",
+    "oneLine": "Einer der vier berühmten Tees aus Anxi. Anxis Huangdan-Oolong, mit dem Spitznamen »himmelsdurchdringender Duft« — leicht oxidiertes Blatt, das ein cremiges Aroma, Blüten und leichte Süße ausbreitet.",
     "oxidation": "etwa 35%",
     "ratioNote": "7 g in einem 110-ml-Gaiwan",
     "rounds": "6 Aufgüsse",
@@ -1848,7 +1848,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-benshan": {
     "name": "Benshan Oolong",
-    "oneLine": "Der leichtere Anxi-Oolong, Tieguanyins jüngeres Geschwister genannt — feine Orchidee und Gras mit leichter Süße, mühelos vom ersten bis zum letzten Schluck.",
+    "oneLine": "Einer der vier berühmten Tees aus Anxi. Der leichtere Anxi-Oolong, Tieguanyins jüngeres Geschwister genannt — feine Orchidee und Gras mit leichter Süße, mühelos vom ersten bis zum letzten Schluck.",
     "oxidation": "etwa 35%",
     "ratioNote": "7 g in einem 110-ml-Gaiwan",
     "rounds": "7 Aufgüsse",
