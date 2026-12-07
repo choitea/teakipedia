@@ -415,7 +415,8 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
     return lookupCountry().then(function (country) {
-      var row = { lang: lang, country: country || "XX" };
+      if (!country) return { ok: true, skipped: "nocountry" };
+      var row = { lang: lang, country: country };
       return request("POST", "visits", row, null, "return=minimal").then(function (res) {
         if (res && res.ok === false) return request("POST", "visits", { lang: lang }, null, "return=minimal");
         return res;
@@ -453,22 +454,29 @@ window.TeaFaiSupabase = (function () {
   }
   function countrySuffix(list) {
     var rows = (list || []).slice();
-    var kr = 0, xx = 0;
+    var kr = 0;
     for (var i = rows.length - 1; i >= 0; i--) {
       if (rows[i].country === "KR") { kr = Number(rows[i].n || 0); rows.splice(i, 1); }
-      else if (rows[i].country === "XX") { xx = Number(rows[i].n || 0); rows.splice(i, 1); }
+      else if (!rows[i].country || rows[i].country === "XX") { rows.splice(i, 1); }
     }
     var parts = [countryName("KR") + " " + kr.toLocaleString()];
     for (var j = 0; j < rows.length; j++) parts.push(countryName(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
-    if (xx > 0) parts.push(countryName("XX") + " " + xx.toLocaleString());
     return " (" + parts.join(" · ") + ")";
+  }
+  function sumKnown(list, fallback) {
+    if (!list) return Number(fallback || 0);
+    var s = 0;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].country && list[i].country !== "XX") s += Number(list[i].n || 0);
+    }
+    return s;
   }
   function fillVisitStats() {
     if (!isConfigured()) return Promise.resolve();
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) throw new Error("v2");
       var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-      var html = lab[1] + " " + Number(res.data.today || 0).toLocaleString() + countrySuffix(res.data.today_by_country) + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString() + countrySuffix(res.data.total_by_country);
+      var html = lab[1] + " " + sumKnown(res.data.today_by_country, res.data.today).toLocaleString() + countrySuffix(res.data.today_by_country) + "<br>" + lab[0] + " " + sumKnown(res.data.total_by_country, res.data.total).toLocaleString() + countrySuffix(res.data.total_by_country);
       var els = document.querySelectorAll(".visit-stats");
       for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
     }).catch(function () {
