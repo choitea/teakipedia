@@ -5675,7 +5675,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "blend-ladygrey",
-      group: "black",
+      group: "blend",
       h: "淑",
       hz: "仕女伯爵",
       hs: "仕女伯爵",
