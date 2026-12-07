@@ -1023,7 +1023,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Thiết Quan Âm An Khê",
-    "oneLine": "Ô long chuẩn mực của An Khê, truy về một bụi trà tìm thấy gần miếu Quan Âm — những viên bán cầu chặt cho hương lan và hoa huệ, vị béo mịn và hậu ngọt quay lại.",
+    "oneLine": "Một trong bốn danh trà nổi tiếng của Anxi. Ô long chuẩn mực của An Khê, truy về một bụi trà tìm thấy gần miếu Quan Âm — những viên bán cầu chặt cho hương lan và hoa huệ, vị béo mịn và hậu ngọt quay lại.",
     "oxidation": "30%",
     "ratioNote": "7 g trà với 110 ml nước trong chén khải",
     "rounds": "pha được 7–8 lần",
@@ -1241,7 +1241,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-huangjingui": {
     "name": "Hoàng Kim Quế",
-    "oneLine": "Ô long Hoàng Đán của An Khê, có biệt danh 'hương thơm xuyên trời' — lá oxy hóa nhẹ tỏa hương béo mịn, hoa và vị ngọt nhẹ.",
+    "oneLine": "Một trong bốn danh trà nổi tiếng của Anxi. Ô long Hoàng Đán của An Khê, có biệt danh 'hương thơm xuyên trời' — lá oxy hóa nhẹ tỏa hương béo mịn, hoa và vị ngọt nhẹ.",
     "oxidation": "khoảng 35%",
     "ratioNote": "7 g trà trong chén khải 110 ml",
     "rounds": "pha được 6 lần",
@@ -1257,7 +1257,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-benshan": {
     "name": "Bản Sơn",
-    "oneLine": "Ô long An Khê nhẹ hơn, được gọi là người em của Thiết Quan Âm — hoa lan thoảng và cỏ với vị ngọt nhẹ, dễ uống từ ngụm đầu đến cuối.",
+    "oneLine": "Một trong bốn danh trà nổi tiếng của Anxi. Ô long An Khê nhẹ hơn, được gọi là người em của Thiết Quan Âm — hoa lan thoảng và cỏ với vị ngọt nhẹ, dễ uống từ ngụm đầu đến cuối.",
     "oxidation": "khoảng 35%",
     "ratioNote": "7 g trà trong chén khải 110 ml",
     "rounds": "pha được 7 lần",

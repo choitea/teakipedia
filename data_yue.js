@@ -507,7 +507,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-tieguanyin": {
   "t": {
    "name": "安溪鐵觀音",
-   "oneLine": "源自觀音岩旁邊一棵茶樹嘅安溪代表烏龍——半球形葉帶嚟蘭花同百合香、忌廉質地同回甘。",
+   "oneLine": "安溪四大名茶之一。源自觀音岩旁邊一棵茶樹嘅安溪代表烏龍——半球形葉帶嚟蘭花同百合香、忌廉質地同回甘。",
    "oxidation": "30%",
    "ratioNote": "蓋碗110毫升配7克",
    "rounds": "7~8泡",
@@ -4868,7 +4868,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-huangjingui": {
   "t": {
    "name": "黃金桂",
-   "oneLine": "號稱「透天香」嘅安溪黃旦烏龍——輕發酵葉片散出忌廉咁嘅香、花香同輕甜。",
+   "oneLine": "安溪四大名茶之一。號稱「透天香」嘅安溪黃旦烏龍——輕發酵葉片散出忌廉咁嘅香、花香同輕甜。",
    "oxidation": "大約35%",
    "ratioNote": "110毫升蓋碗配7克",
    "rounds": "6泡",
@@ -4890,7 +4890,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-benshan": {
   "t": {
    "name": "本山",
-   "oneLine": "俾人叫做鐵觀音「細佬」嘅清爽安溪烏龍——淡淡蘭香同青草氣、輕甜，輕鬆綿長。",
+   "oneLine": "安溪四大名茶之一。俾人叫做鐵觀音「細佬」嘅清爽安溪烏龍——淡淡蘭香同青草氣、輕甜，輕鬆綿長。",
    "oxidation": "大約35%",
    "ratioNote": "110毫升蓋碗配7克",
    "rounds": "7泡",
