@@ -2724,9 +2724,10 @@ window.TEAFaiData = (function () {
     {
       id: "green-jukro",
       group: "green",
+      alias: ["죽로차"],
       h: "竹",
-      hz: "竹露茶",
-      hs: "竹露茶",
+      hz: "竹露",
+      hs: "竹露",
       rom: "Jukro",
       sub: "Jukro",
       t: 75,
@@ -2736,7 +2737,7 @@ window.TEAFaiData = (function () {
       s: [90, 30, 60],
       ox: 0,
       ko: [
-        "죽로차",
+        "죽로",
         "가마솥에서 두 손으로 300번 넘게 뒤집어 덖는 하동 야생차 — 깊은 감칠맛과 꽃 향이 떫음 없이 맑게 남습니다.",
         "0%",
         "150ml에 3g",
@@ -2764,7 +2765,7 @@ window.TEAFaiData = (function () {
         "75 °C for 1½ minutes. Hand-fired leaf holds plenty of water."
       ],
       "zh-CN": [
-        "竹露茶",
+        "竹露",
         "在铁锅里双手翻炒三百多次的河东野生茶——深厚的鲜味与花香清澈留存，几乎不涩。",
         "0%",
         "150毫升配3克",
@@ -2778,7 +2779,7 @@ window.TEAFaiData = (function () {
         "75度1分30秒。手工炒的叶子吸水量大。"
       ],
       "zh-TW": [
-        "竹露茶",
+        "竹露",
         "在鐵鍋裡雙手翻炒三百多次的河東野生茶——深厚的鮮味與花香清澈留存，幾乎不澀。",
         "0%",
         "150毫升配3公克",

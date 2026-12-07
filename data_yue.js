@@ -442,7 +442,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-jukro": {
   "t": {
-   "name": "竹露茶",
+   "name": "竹露",
    "oneLine": "喺鐵鑊入面用雙手翻炒三百幾次嘅河東野生茶——深厚鮮味同花香清澈咁留低，幾乎唔澀。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
