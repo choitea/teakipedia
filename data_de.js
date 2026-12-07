@@ -3845,6 +3845,38 @@ window.TEAFaiDataDe = (function () {
     "brewTip": "Ein paar Tropfen Zitronensaft verwandeln Blau in Violett. Der zweite Aufguss wird blasser.",
     "keep": "Verschlossen, kühl und trocken aufbewahren.",
     "keywords": "Schmetterlingserbse blauer Tee Anchan Blumentee Thailand"
+  },
+  "green-tamaryokucha": {
+    "name": "Tamaryokucha (Ureshino)",
+    "oneLine": "Der gedämpfte Grüntee aus Ureshino in Saga, dessen Blatt nicht gestreckt, sondern zu Komma-Rollen gedreht wird — das Blatt öffnet sich langsam, so bleibt die Süße über mehrere Aufgüsse.",
+    "oxidation": "0%",
+    "ratioNote": "3 g auf 150 ml",
+    "rounds": "3–4 Aufgüsse",
+    "steepBasis": "70 °C: 1½ Minuten, dann 40 Sekunden, dann 50. Heißeres Wasser macht ihn adstringierend, also niedrig bleiben.",
+    "origin": "Ureshino in der Präfektur Saga: ein sanftes Bergbecken im Nordwesten Kyushus, neblig und mit großem Unterschied zwischen Tag und Nacht. Ureshino ist einer der Orte, an denen der Teeanbau in Japan begann; die Geschichte wird auf über 500 Jahre geschätzt.",
+    "process": "Das Blatt wird gedämpft, um die Enzyme zu stoppen, dann ohne den Seijuu-Schritt, der das Blatt streckt, gerollt und in einer Trommeltrocknung oder einer Form- und Trocknungsmaschine zur Kommaform gebracht. Das nicht gestreckte Blatt unterscheidet ihn vom Sencha.",
+    "story": "Der Name Tamaryokucha wurde 1932 (Showa 7) gewählt, als der Zentralverband des Teehandels einen offenen Wettbewerb für einen Ersatz für „Guricha“ ausschrieb; Guricha kam von der runden Form des nach Russland exportierten Tees. Ureshino-Tee wurde 2008 als regionale Kollektivmarke eingetragen (Nr. 5140676) und gewann 2023–2025 drei Jahre in Folge den Preis des Landwirtschaftsministers beim Nationalen Teewettbewerb, sowohl bei gedämpftem Tamaryokucha als auch bei Kamairicha.",
+    "flavor": "Dunkelgrünes, gerolltes Blatt; blass gelbgrüne Tasse. Grünes Grasaroma vom Dämpfen, ruhige Süße, dahinter milde Adstringenz und Umami am Ende. Aromatischer und runder im Körper als Sencha.",
+    "pairing": "Ein japanisches Frühstück mit Reis, Misosuppe und gegrilltem Fisch, Onigiri, Tempura und Udon passen gut. Umami und milde Adstringenz tragen das Salz von Reis und Miso, das Aroma schneidet das Frittierfett. Zu einem schlichten Essen passt er besser als zu Süßem.",
+    "brewTip": "Niedriges Wasser, etwa 70 °C: aufkochen und zum Abkühlen umgießen. 3 g auf 150 ml, der erste Aufguss 1½ Minuten. Das Blatt ist zu Kugeln gerollt und öffnet sich langsam, gibt also auch im zweiten und dritten Aufguss Geschmack; ab dem zweiten darf das Wasser etwas heißer sein.",
+    "keep": "Dicht verschlossen im Kühlschrank. Als Grüntee am besten innerhalb eines Monats nach dem Öffnen trinken; vor dem Öffnen der Tüte auf Raumtemperatur kommen lassen, damit sich kein Kondenswasser bildet.",
+    "keywords": "tamaryokucha ureshino guricha saga grüntee japan gedämpft",
+  },
+  "oolong-maoxie": {
+    "name": "Maoxie Oolong (Anxi)",
+    "oneLine": "Einer der vier berühmten Tees von Anxi: eine Sorte mit behaarten Trieben und gezähnten Blatträndern, die sich wie Krebszangen krümmen — daher „behaarter Krebs“. Jasminartiges Aroma und klare Süße.",
+    "oxidation": "etwa 20%",
+    "ratioNote": "4 g auf 150 ml",
+    "rounds": "6–7 Aufgüsse",
+    "steepBasis": "95 °C: 45 Sekunden, dann 25, dann 35, jedes Mal 5 Sekunden mehr.",
+    "origin": "Daqiulun im Dorf Fumei, Gemeinde Daping, Kreis Anxi, Fujian. Anxi ist wolken- und nebelreich, der sandige rote Boden entwässert gut, so steigt das Aroma klar auf.",
+    "process": "Sonnenwelken → Ruhen im Haus → vier bis fünf Runden Schütteln → Fixieren über Feuer → Rollen und in Tuch zu Halbkugeln wickeln → Trocknen. Der Frischaroma-Stil wird nur leicht geröstet.",
+    "story": "Eine Aufzeichnung von 1907 (Guangxu 33) berichtet, Zhang Jiaxie aus dem Dorf Pingzhou habe über hundert Setzlinge aus Daqiulun in Fumei geholt und verbreitet. 1985 erkannte das nationale Komitee für Kulturpflanzensorten ihn als nationale Sorte an (GS13006-1985); alte Namen sind Minghua („Teeblüte“) und Maowai.",
+    "flavor": "Dichte sandgrüne Körner mit sichtbarem weißen Flaum; das nasse Blatt ist klein und rund, in der Mitte breit, an beiden Enden spitz, mit tiefen, dichten, nach unten gekrümmten Zähnen. Goldgelbe Tasse, Jasmin und Gardenie, klare Süße und langer Abgang.",
+    "pairing": "Gebratene Garnelen, Ananaskuchen, Nüsse und leichte chinesische Gerichte passen. Die Jasminnote schneidet das Fett, die leichte Süße trifft Nüsse und Desserts. Das Aroma ist hoch, daher Gerichte mit viel Knoblauch oder scharfen Gewürzen meiden.",
+    "brewTip": "Den ersten Aufguss zum Spülen weggießen. 95 °C und kurz: 4 g auf 150 ml, der erste Aufguss 45 Sekunden, damit die festen Kugeln aufgehen; danach kurze, wiederholte Aufgüsse bewahren das Blütenaroma.",
+    "keep": "Dicht verschlossen, kühl und dunkel. Der Frischaroma-Stil hält sein Aroma im Kühlschrank 6–12 Monate; nach dem Öffnen am besten innerhalb von sechs Monaten.",
+    "keywords": "maoxie behaarter krebs anxi oolong jasmin minghua GS13006",
   }
 };
 

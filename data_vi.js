@@ -5072,6 +5072,38 @@ window.TEAFaiDataVi = (function () {
     "steepBasis": "95 °C trong khoảng 3 phút.",
     "story": "Bếp ăn Đông Nam Á từ lâu đã dùng hoa đậu biếc để nhuộm xanh đồ uống, món tráng miệng và cả cơm. Vì màu sắc thay đổi theo độ axit, nó nổi tiếng là thức uống đổi màu khi thêm chanh."
   },
+  "green-tamaryokucha": {
+    "name": "Trà Tamaryokucha (Ureshino)",
+    "oneLine": "Trà xanh hấp của Ureshino, Saga, được vo thành những vòng cong như dấu phẩy thay vì vuốt thẳng — lá mở ra chậm nên vị ngọt còn qua nhiều lần pha.",
+    "oxidation": "0%",
+    "ratioNote": "3 g cho 150 ml",
+    "rounds": "3–4 lần pha",
+    "steepBasis": "70 °C: 1 phút 30 giây, rồi 40 giây, rồi 50 giây. Nước nóng quá sẽ chát, nên giữ thấp.",
+    "origin": "Thị trấn Ureshino, tỉnh Saga: một lòng chảo núi thấp ở tây bắc Kyushu, nhiều sương và chênh lệch nhiệt độ ngày đêm lớn. Ureshino là một trong những nơi trồng trà đầu tiên của Nhật Bản, lịch sử hơn 500 năm.",
+    "process": "Lá được hấp để dừng enzyme, rồi vo tròn mà không qua công đoạn seijuu vuốt thẳng, và tạo hình cong bằng máy sấy quay hoặc máy tạo hình-sấy. Việc không vuốt thẳng lá là điều khác với sencha.",
+    "story": "Tên tamaryokucha được chọn năm 1932 (Chiêu Hòa 7) khi hiệp hội trung ương ngành trà mở cuộc thi công khai để thay tên 'guricha' — vốn bắt nguồn từ hình tròn của trà xuất sang Nga. Trà Ureshino được đăng ký nhãn hiệu tập thể khu vực năm 2008 (số 5140676) và đoạt giải của Bộ trưởng Nông nghiệp tại Hội thi Trà Toàn quốc ba năm liền 2023–2025 ở cả hạng mục tamaryokucha hấp và kamairicha.",
+    "flavor": "Lá xanh đậm vo tròn; nước màu vàng lục nhạt. Hương cỏ tươi từ hơi hấp, vị ngọt dịu, phía sau là chát nhẹ và dư vị umami. Hương mạnh và thân trà tròn hơn sencha.",
+    "pairing": "Bữa sáng Nhật với cơm, súp miso và cá nướng, onigiri, tempura và udon đều hợp. Vị umami và chát dịu đỡ vị mặn của cơm và miso, hương cắt bớt dầu chiên. Hợp với bữa thanh đạm hơn là món ngọt.",
+    "brewTip": "Nước khoảng 70 °C: đun sôi rồi rót sang để nguội. 3 g cho 150 ml, lần đầu 1 phút 30 giây. Lá vo tròn nên mở chậm, vẫn còn vị ở lần hai và ba; từ lần hai có thể dùng nước nóng hơn một chút.",
+    "keep": "Đậy kín, giữ trong tủ lạnh. Là trà xanh, nên uống trong một tháng sau khi mở; lấy ra để về nhiệt độ phòng trước khi mở túi để không đọng nước.",
+    "keywords": "tamaryokucha ureshino guricha saga trà xanh nhật hấp",
+  },
+  "oolong-maoxie": {
+    "name": "Ô long Maoxie (An Khê)",
+    "oneLine": "Một trong bốn danh trà của An Khê: giống có búp non phủ lông tơ và mép lá răng cưa cong như càng cua, vì thế gọi là 'cua lông'. Hương hoa nhài và vị ngọt trong.",
+    "oxidation": "khoảng 20%",
+    "ratioNote": "4 g cho 150 ml",
+    "rounds": "6–7 lần pha",
+    "steepBasis": "95 °C: 45 giây, rồi 25 giây, rồi 35 giây, mỗi lần thêm 5 giây.",
+    "origin": "Daqiulun ở thôn Fumei, xã Daping, huyện An Khê, Phúc Kiến. An Khê nhiều mây và sương, đất đỏ pha cát thoát nước tốt nên hương bay lên trong.",
+    "process": "Phơi héo → nghỉ trong nhà → lắc lá 4–5 lần → sao diệt men → vò và gói vải thành nửa vòng cầu → sấy. Kiểu hương tươi chỉ sao nhẹ.",
+    "story": "Ghi chép năm 1907 (Quang Tự 33) kể rằng Zhang Jiaxie ở thôn Pingzhou mang hơn một trăm cây giống từ Daqiulun ở Fumei về trồng và nhân rộng. Năm 1985 ủy ban giống cây trồng quốc gia công nhận là giống quốc gia (GS13006-1985); tên cũ là Minghua ('hoa trà') và Maowai.",
+    "flavor": "Viên trà xanh rêu đậm, chắc, thấy rõ lông trắng; lá sau khi pha nhỏ và tròn, giữa rộng, hai đầu nhọn, răng cưa sâu dày và cong xuống. Nước vàng óng, hương nhài và dành dành, vị ngọt trong và hậu vị dài.",
+    "pairing": "Tôm chiên, bánh dứa, hạt và món Trung nhẹ đều hợp. Hương nhài cắt vị béo, vị ngọt nhẹ bắt nhịp với hạt và bánh. Hương cao nên tránh món nhiều tỏi hoặc gia vị mạnh.",
+    "brewTip": "Bỏ nước đầu để tráng trà. 95 °C và nhanh: 4 g cho 150 ml, lần đầu 45 giây để viên chắc mở ra, sau đó pha ngắn nhiều lần giữ được hương hoa.",
+    "keep": "Đậy kín, để nơi mát và tối. Kiểu hương tươi giữ mùi 6–12 tháng trong tủ lạnh; sau khi mở nên uống trong sáu tháng.",
+    "keywords": "Maoxie cua lông An Khê ô long hoa nhài Minghua GS13006",
+  }
 };
 
   var GROUPS = {

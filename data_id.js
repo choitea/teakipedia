@@ -5072,6 +5072,38 @@ window.TEAFaiDataId = (function () {
     "steepBasis": "95 °C selama sekitar 3 menit.",
     "story": "Dapur Asia Tenggara telah lama menggunakan bunga ini untuk mewarnai minuman, hidangan penutup, bahkan nasi menjadi biru. Karena warnanya merespons keasaman, ia terkenal sebagai minuman pengubah warna dengan lemon."
   },
+  "green-tamaryokucha": {
+    "name": "Tamaryokucha (Ureshino)",
+    "oneLine": "Teh hijau dikukus dari Ureshino di Saga, digulung menjadi lengkungan seperti koma, bukan diluruskan — daunnya membuka perlahan sehingga rasa manisnya bertahan beberapa seduhan.",
+    "oxidation": "0%",
+    "ratioNote": "3 g untuk 150 ml",
+    "rounds": "3–4 seduhan",
+    "steepBasis": "70 °C: 1½ menit, lalu 40 detik, lalu 50. Air lebih panas membuatnya sepat, jadi tetap rendah.",
+    "origin": "Ureshino, Prefektur Saga: cekungan pegunungan rendah di barat laut Kyushu, berkabut dan selisih suhu siang-malamnya besar. Ureshino salah satu tempat teh mulai ditanam di Jepang, dengan sejarah lebih dari 500 tahun.",
+    "process": "Daun dikukus untuk menghentikan enzim, lalu digulung tanpa tahap seijuu yang meluruskan daun dan dibentuk koma di pengering putar atau mesin pembentuk-pengering. Tidak meluruskan daun inilah yang membedakannya dari sencha.",
+    "story": "Nama tamaryokucha dipilih pada 1932 (Showa 7) ketika asosiasi pusat perdagangan teh mengadakan sayembara untuk mengganti nama 'guricha', yang berasal dari bentuk bulat teh ekspor ke Rusia. Teh Ureshino terdaftar sebagai merek kolektif regional pada 2008 (No. 5140676) dan meraih penghargaan Menteri Pertanian di Kompetisi Teh Nasional tiga tahun berturut-turut 2023–2025, baik pada kategori tamaryokucha kukus maupun kamairicha.",
+    "flavor": "Daun hijau tua tergulung; air kuning-hijau pucat. Aroma rumput hijau dari kukusan, manis tenang, sepat lembut di belakangnya dan umami di akhir. Aromanya lebih kuat dan bodinya lebih bulat daripada sencha.",
+    "pairing": "Sarapan Jepang berupa nasi, sup miso dan ikan bakar, onigiri, tempura serta udon cocok. Umami dan sepat lembutnya menopang rasa asin nasi dan miso, dan aromanya memotong minyak gorengan. Lebih cocok dengan hidangan sederhana daripada hidangan manis.",
+    "brewTip": "Air rendah sekitar 70 °C: didihkan lalu tuang ke wadah lain agar dingin. 3 g untuk 150 ml, seduhan pertama 1½ menit. Daun tergulung bulat sehingga membuka lambat dan masih berasa pada seduhan kedua dan ketiga; mulai seduhan kedua air boleh sedikit lebih panas.",
+    "keep": "Simpan tertutup rapat di lemari es. Sebagai teh hijau, sebaiknya diminum dalam sebulan setelah dibuka; biarkan mencapai suhu ruang sebelum membuka kemasan agar tidak berembun.",
+    "keywords": "tamaryokucha ureshino guricha saga teh hijau jepang kukus",
+  },
+  "oolong-maoxie": {
+    "name": "Oolong Maoxie (Anxi)",
+    "oneLine": "Salah satu dari empat teh termasyhur Anxi: kultivar dengan tunas berbulu dan tepi daun bergerigi melengkung seperti capit kepiting, karena itu disebut 'kepiting berbulu'. Aroma mirip melati dan manis jernih.",
+    "oxidation": "sekitar 20%",
+    "ratioNote": "4 g untuk 150 ml",
+    "rounds": "6–7 seduhan",
+    "steepBasis": "95 °C: 45 detik, lalu 25, lalu 35, tambah 5 detik setiap kali.",
+    "origin": "Daqiulun di Desa Fumei, Kecamatan Daping, Kabupaten Anxi, Fujian. Anxi berawan dan berkabut, tanah merah berpasirnya mengalirkan air baik sehingga aromanya naik jernih.",
+    "process": "Pelayuan di bawah matahari → pendinginan di dalam ruangan → penggoyangan 4–5 kali → penghentian dengan panas → penggulungan dan pembungkusan kain menjadi setengah bola → pengeringan. Gaya aroma segar hanya disangrai ringan.",
+    "story": "Catatan 1907 (Guangxu 33) menyebut Zhang Jiaxie dari Desa Pingzhou membawa lebih dari seratus bibit dari Daqiulun di Fumei dan menyebarkannya. Pada 1985 komite nasional kultivar tanaman menetapkannya sebagai kultivar nasional (GS13006-1985); nama lamanya Minghua ('bunga teh') dan Maowai.",
+    "flavor": "Butiran hijau pasir padat dengan bulu putih terlihat; daun basahnya kecil bulat, lebar di tengah, runcing di kedua ujung, geriginya dalam dan rapat serta melengkung ke bawah. Air keemasan kekuningan, aroma melati dan gardenia, manis jernih dan akhir panjang.",
+    "pairing": "Udang goreng, kue nanas, kacang-kacangan dan masakan Tionghoa ringan cocok. Aroma melati memotong minyak dan manis ringannya bertemu kacang serta kue. Aromanya tinggi, jadi hindari masakan berbau bawang putih kuat atau berbumbu tajam.",
+    "brewTip": "Buang seduhan pertama untuk membilas. 95 °C dan singkat: 4 g untuk 150 ml, seduhan pertama 45 detik agar gumpalan padat terbuka, lalu seduhan pendek berulang menjaga aroma bunga.",
+    "keep": "Tertutup rapat di tempat sejuk dan gelap. Gaya aroma segar bertahan 6–12 bulan di lemari es; setelah dibuka sebaiknya habis dalam enam bulan.",
+    "keywords": "maoxie kepiting berbulu anxi oolong melati minghua GS13006",
+  }
 };
 
   var GROUPS = {

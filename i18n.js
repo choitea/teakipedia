@@ -12825,6 +12825,11 @@ window.TEAFaiI18N = (function () {
       if (m) return m + " мин";
       return s + " сек";
     }
+    if (lang === "de") {
+      if (m && s) return m + " Min. " + s + " Sek.";
+      if (m) return m + " Min.";
+      return s + " Sek.";
+    }
     if (m && s) return m + "분 " + s + "초";
     if (m) return m + "분";
     return s + "초";

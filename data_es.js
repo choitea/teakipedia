@@ -5056,6 +5056,38 @@ window.TEAFaiDataEs = (function () {
     "steepBasis": "95 °C durante unos 3 minutos.",
     "story": "Las cocinas del Sudeste Asiático lo han usado durante mucho tiempo para teñir de azul bebidas, postres e incluso el arroz. Como el color responde a la acidez, es famoso como bebida que cambia de color con limón."
   },
+  "green-tamaryokucha": {
+    "name": "Tamaryokucha (Ureshino)",
+    "oneLine": "El té verde al vapor de Ureshino, en Saga, enrollado en rizos de coma en vez de hojas rectas: la hoja se abre despacio, así que la dulzura dura varias infusiones.",
+    "oxidation": "0%",
+    "ratioNote": "3 g por 150 ml",
+    "rounds": "3–4 infusiones",
+    "steepBasis": "70 °C: 1½ minutos, luego 40 segundos, luego 50. El agua más caliente lo vuelve astringente, así que mantenla baja.",
+    "origin": "Ureshino, prefectura de Saga: una cuenca montañosa suave en el noroeste de Kyushu, con mucha niebla y gran diferencia entre el día y la noche. Ureshino es uno de los lugares donde empezó el cultivo del té en Japón, con más de 500 años de historia.",
+    "process": "La hoja se somete a vapor para detener las enzimas y luego se enrolla sin el paso seijuu que estira la hoja, y se acaba en forma de coma en un secador rotativo o en una máquina de dar forma y secar. No estirar la hoja es lo que lo separa del sencha.",
+    "story": "El nombre tamaryokucha se eligió en 1932 (Showa 7), cuando la asociación central del comercio del té convocó un concurso público para sustituir 'guricha', nombre que venía de la forma redonda del té exportado a Rusia. El té de Ureshino se registró como marca colectiva regional en 2008 (n.º 5140676) y ganó el premio del Ministro de Agricultura en el Concurso Nacional de Té tres años seguidos, 2023–2025, tanto en tamaryokucha al vapor como en kamairicha.",
+    "flavor": "Hoja verde oscura enrollada; licor amarillo verdoso pálido. Aroma verde de hoja al vapor con una dulzura tranquila, una astringencia suave detrás y umami al final. Más aromático y de cuerpo más redondo que el sencha.",
+    "pairing": "Un desayuno japonés de arroz, sopa de miso y pescado a la parrilla, onigiri, tempura y udon le van bien. El umami y la astringencia suave sostienen la sal del arroz y el miso, y el aroma corta el aceite de la fritura. Encaja mejor con una comida sencilla que con postres.",
+    "brewTip": "Agua baja, unos 70 °C: hervir y pasar a otra taza para enfriar. 3 g por 150 ml, 1½ minutos la primera infusión. Como la hoja va enrollada en bolas, se abre despacio y sigue dando sabor en la segunda y la tercera; desde la segunda se puede usar el agua algo más caliente.",
+    "keep": "Cerrado hermético en la nevera. Al ser té verde, mejor dentro del mes siguiente a abrirlo; déjalo atemperar antes de abrir la bolsa para que no se condense agua.",
+    "keywords": "tamaryokucha ureshino guricha saga té verde japón al vapor",
+  },
+  "oolong-maoxie": {
+    "name": "Oolong Maoxie (Anxi)",
+    "oneLine": "Uno de los cuatro tés famosos de Anxi: un cultivar de brotes vellosos y bordes de hoja dentados que se curvan como pinzas de cangrejo, de ahí 'cangrejo peludo'. Aroma a jazmín y dulzura limpia.",
+    "oxidation": "unos 20%",
+    "ratioNote": "4 g por 150 ml",
+    "rounds": "6–7 infusiones",
+    "steepBasis": "95 °C: 45 segundos, luego 25, luego 35, añadiendo 5 segundos cada vez.",
+    "origin": "Daqiulun, aldea de Fumei, municipio de Daping, condado de Anxi, Fujian. Anxi tiene nubes y niebla abundantes y un suelo rojo arenoso que drena bien, así que el aroma sube limpio.",
+    "process": "Marchitado al sol → reposo a la sombra → cuatro o cinco rondas de zarandeo → fijado al fuego → enrollado y envuelto en tela en medias esferas → secado. El estilo de aroma fresco solo se tuesta ligeramente.",
+    "story": "Un relato de 1907 (Guangxu 33) cuenta que Zhang Jiaxie, de la aldea de Pingzhou, trajo más de cien plantones de Daqiulun, en Fumei, y los extendió. En 1985 el comité nacional de variedades agrícolas lo reconoció como cultivar nacional (GS13006-1985); sus nombres antiguos son Minghua ('flor del té') y Maowai.",
+    "flavor": "Gránulos densos de verde arena con pelusa blanca visible; la hoja mojada es pequeña y redonda, ancha en el centro y puntiaguda en los extremos, con dientes profundos y densos curvados hacia abajo. Licor dorado amarillento, jazmín y gardenia, dulzura limpia y final largo.",
+    "pairing": "Gambas fritas, pastel de piña, frutos secos y platos chinos ligeros le van bien. La nota de jazmín corta la grasa y la dulzura ligera se encuentra con frutos secos y postres. Su aroma es alto, así que evita platos con mucho ajo o especias fuertes.",
+    "brewTip": "Tira la primera infusión para enjuagar. 95 °C y corto: 4 g por 150 ml, 45 segundos la primera para que abran las bolas apretadas, y luego infusiones cortas repetidas mantienen el aroma floral.",
+    "keep": "Cerrado, fresco y a oscuras. El estilo de aroma fresco conserva el perfume 6–12 meses en la nevera; una vez abierto, mejor en seis meses.",
+    "keywords": "maoxie cangrejo peludo anxi oolong jazmín minghua GS13006",
+  }
 };
 
   var GROUPS = {

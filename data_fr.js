@@ -5056,6 +5056,38 @@ window.TEAFaiDataFr = (function () {
     "steepBasis": "95 °C pendant environ 3 minutes.",
     "story": "Les cuisines d'Asie du Sud-Est l'utilisent depuis longtemps pour teinter en bleu boissons, desserts et même le riz. Comme la couleur réagit à l'acidité, elle est célèbre comme boisson changeant de couleur avec le citron."
   },
+  "green-tamaryokucha": {
+    "name": "Tamaryokucha (Ureshino)",
+    "oneLine": "Le thé vert étuvé d'Ureshino, à Saga, roulé en boucles de virgule au lieu de feuilles droites : la feuille s'ouvre lentement, si bien que la douceur tient plusieurs infusions.",
+    "oxidation": "0 %",
+    "ratioNote": "3 g pour 150 ml",
+    "rounds": "3–4 infusions",
+    "steepBasis": "70 °C : 1½ minute, puis 40 secondes, puis 50. Une eau plus chaude le rend astringent, alors restez bas.",
+    "origin": "Ureshino, préfecture de Saga : un bassin montagneux doux au nord-ouest de Kyushu, très brumeux et à forte amplitude entre le jour et la nuit. Ureshino est l'un des lieux où la culture du thé a commencé au Japon, avec plus de 500 ans d'histoire.",
+    "process": "La feuille est étuvée pour arrêter les enzymes, puis roulée sans l'étape seijuu qui redresse la feuille, et finie en forme de virgule dans un séchoir rotatif ou une machine à former et sécher. Ne pas redresser la feuille, voilà ce qui le sépare du sencha.",
+    "story": "Le nom tamaryokucha a été choisi en 1932 (Showa 7), quand l'association centrale du commerce du thé a lancé un concours public pour remplacer « guricha », nom venu de la forme ronde du thé exporté vers la Russie. Le thé d'Ureshino a été enregistré comme marque collective régionale en 2008 (n° 5140676) et a remporté le prix du ministre de l'Agriculture au Concours national du thé trois années de suite, 2023–2025, dans les catégories tamaryokucha étuvé et kamairicha.",
+    "flavor": "Feuille vert foncé roulée ; liqueur jaune-vert pâle. Arôme d'herbe verte venu de la vapeur, douceur tranquille, astringence légère derrière et umami en finale. Plus aromatique et de corps plus rond que le sencha.",
+    "pairing": "Un petit-déjeuner japonais riz, soupe miso et poisson grillé, des onigiri, des tempuras et des udon lui conviennent. L'umami et l'astringence douce portent le sel du riz et du miso, et l'arôme coupe l'huile de friture. Il s'accorde mieux à un repas simple qu'à des desserts.",
+    "brewTip": "Eau basse, autour de 70 °C : faire bouillir puis transvaser pour refroidir. 3 g pour 150 ml, 1½ minute à la première infusion. La feuille roulée en boule s'ouvre lentement et donne encore du goût aux deuxième et troisième infusions ; dès la deuxième, l'eau peut être un peu plus chaude.",
+    "keep": "Fermé hermétiquement au réfrigérateur. Thé vert, à boire de préférence dans le mois suivant l'ouverture ; laissez-le revenir à température ambiante avant d'ouvrir le sachet pour éviter la condensation.",
+    "keywords": "tamaryokucha ureshino guricha saga thé vert japon étuvé",
+  },
+  "oolong-maoxie": {
+    "name": "Oolong Maoxie (Anxi)",
+    "oneLine": "L'un des quatre thés célèbres d'Anxi : un cultivar aux bourgeons duveteux et aux bords de feuille dentelés qui se courbent comme des pinces de crabe, d'où « crabe velu ». Arôme de jasmin et douceur limpide.",
+    "oxidation": "environ 20 %",
+    "ratioNote": "4 g pour 150 ml",
+    "rounds": "6–7 infusions",
+    "steepBasis": "95 °C : 45 secondes, puis 25, puis 35, en ajoutant 5 secondes à chaque fois.",
+    "origin": "Daqiulun, village de Fumei, canton de Daping, comté d'Anxi, Fujian. Anxi a nuages et brume en abondance et un sol rouge sableux qui draine bien, si bien que l'arôme monte limpide.",
+    "process": "Flétrissage au soleil → repos à l'ombre → quatre à cinq tours de secouage → fixation au feu → roulage et enveloppement dans un tissu en demi-sphères → séchage. Le style arôme frais n'est que légèrement torréfié.",
+    "story": "Un récit de 1907 (Guangxu 33) rapporte que Zhang Jiaxie, du village de Pingzhou, rapporta plus de cent plants de Daqiulun, à Fumei, et les diffusa. En 1985, le comité national des variétés agricoles l'a reconnu comme cultivar national (GS13006-1985) ; ses anciens noms sont Minghua (« fleur de thé ») et Maowai.",
+    "flavor": "Granules denses vert sable avec un duvet blanc visible ; la feuille infusée est petite et ronde, large au milieu, pointue aux deux extrémités, avec des dents profondes et serrées recourbées vers le bas. Liqueur dorée jaunâtre, jasmin et gardénia, douceur limpide et finale longue.",
+    "pairing": "Crevettes frites, cake à l'ananas, fruits secs et plats chinois légers lui conviennent. La note de jasmin coupe le gras et la douceur légère rencontre fruits secs et desserts. Son arôme est haut, alors évitez les plats très aillés ou fortement épicés.",
+    "brewTip": "Jetez la première infusion pour rincer. 95 °C et court : 4 g pour 150 ml, 45 secondes à la première pour que les boules serrées s'ouvrent, puis des infusions courtes répétées gardent l'arôme floral.",
+    "keep": "Fermé, au frais et à l'abri de la lumière. Le style arôme frais garde son parfum 6–12 mois au réfrigérateur ; une fois ouvert, de préférence dans les six mois.",
+    "keywords": "maoxie crabe velu anxi oolong jasmin minghua GS13006",
+  }
 };
 
   var GROUPS = {

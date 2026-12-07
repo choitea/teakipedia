@@ -5056,6 +5056,38 @@ window.TEAFaiDataTur = (function () {
     "steepBasis": "95 °C'de yaklaşık 3 dakika.",
     "story": "Güneydoğu Asya mutfakları bu çiçeği içecekleri, tatlıları ve hatta pilavı maviye boyamak için uzun zamandır kullanır. Rengi asiditeye tepki verdiği için limonla renk değiştiren içecek olarak ünlüdür."
   },
+  "green-tamaryokucha": {
+    "name": "Tamaryokucha (Ureshino)",
+    "oneLine": "Saga'nın Ureshino kasabasının buharla işlenmiş yeşil çayı; yapraklar düzleştirilmek yerine virgül gibi kıvrılır — yaprak yavaş açıldığı için tatlılık birkaç demleme boyunca sürer.",
+    "oxidation": "%0",
+    "ratioNote": "150 ml'ye 3 g",
+    "rounds": "3–4 demleme",
+    "steepBasis": "70 °C: 1½ dakika, sonra 40 saniye, sonra 50. Daha sıcak su burukluk verir, bu yüzden düşük tutun.",
+    "origin": "Saga ilinin Ureshino kasabası: Kiyuşu'nun kuzeybatısında, sisi bol ve gece-gündüz sıcaklık farkı geniş, yumuşak dağlık bir çanak. Ureshino, Japonya'da çay yetiştiriciliğinin başladığı yerlerden biri; tarihi 500 yıldan fazla.",
+    "process": "Yaprak enzimleri durdurmak için buharla işlenir, sonra yaprağı düzleştiren seijuu aşaması atlanarak yuvarlanır ve döner kurutucuda ya da şekil verip kurutan makinede virgül biçimine getirilir. Yaprağı düzleştirmemek onu sencha'dan ayırır.",
+    "story": "Tamaryokucha adı 1932'de (Showa 7) çay ticaretinin merkez birliği 'guricha' yerine ad seçmek için açık yarışma düzenlediğinde konuldu; guricha, Rusya'ya gönderilen çayın yuvarlak biçiminden geliyordu. Ureshino çayı 2008'de bölgesel toplu marka olarak tescil edildi (No. 5140676) ve 2023–2025 arasında Ulusal Çay Yarışması'nda hem buharlı tamaryokucha hem kamairicha dalında üst üste üç yıl Tarım Bakanı ödülünü aldı.",
+    "flavor": "Koyu yeşil, yuvarlak kıvrılmış yaprak; açık sarı-yeşil renk. Buhardan gelen taze çim kokusu, sakin bir tatlılık, arkasında yumuşak burukluk ve sonunda umami. Sencha'dan daha güçlü kokulu ve daha yuvarlak gövdeli.",
+    "pairing": "Pirinç, miso çorbası ve ızgara balıktan oluşan Japon kahvaltısı, onigiri, tempura ve udon iyi gider. Umami ve yumuşak burukluk pirinç ile misonun tuzunu taşır, koku kızartma yağını keser. Tatlıdan çok sade yemeklerle oturur.",
+    "brewTip": "Su düşük sıcaklıkta, yaklaşık 70 °C: kaynatıp başka kaba aktararak soğutun. 150 ml'ye 3 g, ilk demleme 1½ dakika. Yaprak top gibi kıvrıldığı için yavaş açılır ve ikinci, üçüncü demlemede de tat verir; ikinciden itibaren su biraz daha sıcak olabilir.",
+    "keep": "Sıkıca kapatıp buzdolabında saklayın. Yeşil çay olduğu için açtıktan sonra bir ay içinde içilmesi iyi olur; buzdolabından çıkarınca torbayı açmadan oda sıcaklığına gelmesini bekleyin ki damlacık oluşmasın.",
+    "keywords": "tamaryokucha ureshino guricha saga japon yeşil çay buharlı",
+  },
+  "oolong-maoxie": {
+    "name": "Maoxie Oolong (Anxi)",
+    "oneLine": "Anxi'nin dört ünlü çayından biri: tüylü tomurcukları ve yengeç kıskacı gibi kıvrılan testere kenarları olan kültivar, bu yüzden 'tüylü yengeç' denir. Yasemin benzeri çiçek kokusu ve berrak bir tatlılık.",
+    "oxidation": "yaklaşık %20",
+    "ratioNote": "150 ml'ye 4 g",
+    "rounds": "6–7 demleme",
+    "steepBasis": "95 °C: 45 saniye, sonra 25, sonra 35; her seferinde 5 saniye ekleyin.",
+    "origin": "Fujian, Anxi ilçesi, Daping kasabası, Fumei köyü Daqiulun mevkii. Anxi bulutlu ve sisli, kumlu kırmızı toprağı suyu iyi akıtır, bu yüzden koku berrak yükselir.",
+    "process": "Güneşte soldurma → içeride dinlendirme → dört-beş tur sallama → ateşle durdurma → yuvarlama ve bezle yarım küre biçimi verme → kurutma. Taze koku stilinde yalnızca hafif kavurma yapılır.",
+    "story": "1907 (Guangxu 33) kaydı, Pingzhou köyünden Zhang Jiaxie'nin Fumei'deki Daqiulun'dan yüzden fazla fide alıp yaydığını anlatır. 1985'te ulusal ürün çeşitleri komitesi onu ulusal kültivar olarak kabul etti (GS13006-1985); eski adları Minghua ('çay çiçeği') ve Maowai'dir.",
+    "flavor": "Yoğun kum yeşili taneler üzerinde beyaz tüyler görünür; demlenmiş yaprak küçük yuvarlak, ortası geniş, iki ucu sivri, dişleri derin ve sık, aşağı kıvrık. Altın sarısı berrak renk, yasemin ve gardenya, berrak tatlılık ve uzun bitiş.",
+    "pairing": "Kızarmış karides, ananaslı kek, kuruyemiş ve hafif Çin yemekleri iyi gider. Yasemin kokusu yağı keser, hafif tatlılık kuruyemiş ve tatlıyla buluşur. Kokusu yüksek olduğu için sarımsağı bol ya da baharatı güçlü yemeklerden kaçının.",
+    "brewTip": "İlk suyu döküp yaprağı yıkayın. 95 °C ve kısa süre: 150 ml'ye 4 g, ilk demleme 45 saniye ki sıkı taneler açılsın; sonra kısa kısa birçok demleme çiçek kokusunu uzun tutar.",
+    "keep": "Sıkıca kapatıp serin ve karanlık yerde saklayın. Taze koku stili buzdolabında 6–12 ay kokusunu korur; açtıktan sonra altı ay içinde içilmesi iyi olur.",
+    "keywords": "maoxie tüylü yengeç anxi oolong yasemin minghua GS13006",
+  }
 };
 
   var GROUPS = {
