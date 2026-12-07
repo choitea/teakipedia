@@ -3605,7 +3605,7 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-pouchong",
       group: "oolong",
-      alias: ["포종차"],
+      alias: ["포종차", "포종"],
       h: "包",
       hz: "包種茶",
       hs: "包种茶",
@@ -3637,7 +3637,7 @@ window.TEAFaiData = (function () {
         ]
       },
       ko: {
-        name: "포종",
+        name: "문산포종",
         oneLine: "향을 종이에 싸던 데서 이름 온 문산의 가벼운 우롱 — 녹차에 가까운 산화에서 난초·치자 꽃향이 맑게 납니다.",
         oxidation: "8~12%",
         ratioNote: "150ml에 3g",
@@ -3663,7 +3663,7 @@ window.TEAFaiData = (function () {
         brewTip: "80–85 °C and short. Boiling water brings out astringency before the florals."
       },
       "zh-CN": {
-        name: "包种茶",
+        name: "文山包种茶",
         oneLine: "因用纸包裹保存香气得名的文山轻乌龙——接近绿茶的发酵度让兰花与栀子香清澈轻盈。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3克",
@@ -3676,7 +3676,7 @@ window.TEAFaiData = (function () {
         brewTip: "80~85度短泡。沸水会让涩味先于花香出现。"
       },
       "zh-TW": {
-        name: "包種茶",
+        name: "文山包種茶",
         oneLine: "因用紙包裹保存香氣得名的文山輕烏龍——接近綠茶的發酵度讓蘭花與梔子香清澈輕盈。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3公克",
