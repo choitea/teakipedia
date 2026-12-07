@@ -399,7 +399,7 @@ window.TEAFaiData = (function () {
         steepBasis: "책 기준 첫 물 30초~1분, 이어서 20초·30초·45초로 늘려 갑니다. 짧게 여러 번이 원칙입니다.",
         process:
           "위조 → 요청(4~8회 이상) → 살청 → 유념 → 건조 → 배화. 잎끼리 부딪혀 가장자리만 산화되는 ‘녹엽홍양변’이 우롱차의 핵심입니다.",
-        varieties: ["동방미인", "대만 고산차(아리산·산린시·리산)", "무이암차(대홍포·수선·육계)", "안시 철관음"],
+        varieties: ["동방미인", "대만 고산차(아리산·산린시·리산)", "무이암차(대홍포·수선·육계)", "안계 철관음"],
         flavor:
           "동방미인은 꿀과 잘 익은 복숭아, 고산차는 난초·크림 같은 청량함, 무이암차는 구운 곡물·코코아에 미네랄감(암운), 철관음은 난초 향과 끝의 옅은 떫은맛입니다.",
         pairing:
@@ -3020,21 +3020,21 @@ window.TEAFaiData = (function () {
       ox: 30,
       ko: [
         "철관음 (안계)",
-        "관음암 근처 나무에서 시작된 안계의 대표 우롱 — 반구형 잎에서 난초·백합 향과 크림 질감, 회감이 옵니다.",
+        "안계 4대 명차 중 하나. 관음암 근처 나무에서 시작된 안계의 대표 우롱 — 반구형 잎에서 난초·백합 향과 크림 질감, 회감이 옵니다.",
         "30%",
         "개완 110ml에 7g",
         "7~8회",
         "95도에서 45초, 2포 20초, 3포 30초. 이후 5초씩 늘립니다.",
-        "푸젠성 안시, 해발 600~1,000m. 붉은 흙과 안개가 잎을 두껍게 합니다.",
+        "푸젠성 안계, 해발 600~1,000m. 붉은 흙과 안개가 잎을 두껍게 합니다.",
         "위조 → 요청(6~8회) → 살청 → 유념(천으로 싸서 반구형으로 뭉침) → 건조 → 약한 배화.",
-        "1720년대 안시 송암촌의 차농 위음이 관음암 근처에서 찾은 나무에서 시작되었다는 이야기가 전합니다. 이름은 철처럼 무겁고 관음보살처럼 자비롭다는 뜻으로 풀이됩니다.",
+        "1720년대 안계 송암촌의 차농 위음이 관음암 근처에서 찾은 나무에서 시작되었다는 이야기가 전합니다. 이름은 철처럼 무겁고 관음보살처럼 자비롭다는 뜻으로 풀이됩니다.",
         "난초·백합 향, 크림 같은 질감, 끝의 옅은 떫음과 돌아오는 단맛(회감).",
         "구운 고기와 숙성 치즈, 볶은 견과류, 우롱 밀크티와 잘 어울립니다. 난초 향과 크림 같은 질감이 기름진 맛을 부드럽게 감싸고, 끝의 옅은 떫음이 입을 개운하게 정리해 줍니다. 향이 섬세하니 마늘·고추 양념이 강한 음식은 피하세요.",
         "첫 물은 세차로 버립니다. 구형 차는 포다에 충분히 열려야 하므로 45초를 지키세요."
       ],
       en: [
         "Anxi Tieguanyin",
-        "Anxi's benchmark oolong, traced to a bush found near a Guanyin temple — tight hemispheres give orchid and lily, creaminess and returning sweetness.",
+        "One of the four famous teas of Anxi. Anxi's benchmark oolong, traced to a bush found near a Guanyin temple — tight hemispheres give orchid and lily, creaminess and returning sweetness.",
         "30%",
         "7 g to 110 ml in a gaiwan",
         "7–8 infusions",
@@ -3048,7 +3048,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安溪铁观音",
-        "源于观音岩旁一株茶树的安溪代表乌龙——半球形叶带来兰花与百合香、奶油质地与回甘。",
+        "安溪四大名茶之一。源于观音岩旁一株茶树的安溪代表乌龙——半球形叶带来兰花与百合香、奶油质地与回甘。",
         "30%",
         "盖碗110毫升配7克",
         "7~8泡",
@@ -3062,7 +3062,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安溪鐵觀音",
-        "源於觀音岩旁一株茶樹的安溪代表烏龍——半球形葉帶來蘭花與百合香、奶油質地與回甘。",
+        "安溪四大名茶之一。源於觀音岩旁一株茶樹的安溪代表烏龍——半球形葉帶來蘭花與百合香、奶油質地與回甘。",
         "30%",
         "蓋碗110毫升配7公克",
         "7~8泡",
@@ -7468,7 +7468,7 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-maoxie",
       group: "oolong",
-      alias: ["모해차", "모해 우롱", "털게", "안시 모해", "茗花", "毛外", "Hairy Crab"],
+      alias: ["모해차", "모해 우롱", "털게", "안시 모해", "안계 모해", "茗花", "毛外", "Hairy Crab"],
       h: "蟹",
       hz: "毛蟹",
       hs: "毛蟹",
@@ -7481,13 +7481,13 @@ window.TEAFaiData = (function () {
       s: [45, 25, 35],
       ox: 20,
       ko: [
-        "모해 (안시)",
-        "안시 4대 명차 중 하나. 어린잎에 흰 털이 많고 잎 가장자리 톱니가 게 발처럼 굽어 '털게'라 불리는 품종 — 자스민 같은 꽃향과 맑은 단맛이 돕니다.",
+        "모해 (안계)",
+        "안계 4대 명차 중 하나. 어린잎에 흰 털이 많고 잎 가장자리 톱니가 게 발처럼 굽어 '털게'라 불리는 품종 — 자스민 같은 꽃향과 맑은 단맛이 돕니다.",
         "약 20%",
         "150ml에 4g",
         "6~7회",
         "95도에서 45초, 두 번째 25초, 세 번째 35초. 이후 5초씩 늘립니다.",
-        "푸젠성 안시현 다핑향 푸메이촌 다추런 일대가 원산지. 안시는 구름과 안개가 많고 사질 홍양토라 배수가 좋아 향이 맑게 올라옵니다.",
+        "푸젠성 안계현 다핑향 푸메이촌 다추런 일대가 원산지. 안계는 구름과 안개가 많고 사질 홍양토라 배수가 좋아 향이 맑게 올라옵니다.",
         "햇볕에 시들리기(晒青) → 실내에서 식히기(凉青) → 4~5회 요청 → 살청 → 유념과 포유(천에 싸서 반구형) → 건조. 청향형은 가볍게 배화합니다.",
         "1907년(광서 33년) 핑저우촌의 장자셰가 푸메이 다추런에서 묘목 100여 그루를 얻어 퍼뜨렸다는 기록이 전합니다. 1985년 전국작물품종심정위원회가 국가 품종(GS13006-1985)으로 인정했고, 예부터 '명화(茗花)' 또는 '모외(毛外)'로도 불렸습니다.",
         "진한 사록색으로 단단히 뭉친 잎에 흰 털이 보이고, 우린 잎은 작고 둥글며 가운데가 넓고 양 끝이 뾰족합니다. 톱니가 깊고 촘촘하며 아래로 굽은 것이 특징입니다. 수색은 금빛 도는 연노랑이고, 자스민·치자꽃 향에 맑은 단맛과 긴 여운이 따릅니다.",
@@ -11804,7 +11804,7 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조. 산화가 가벼워 꽃 향이 앞섭니다.",
-        "안시의 황단(黃旦) 품종으로 만드는 차입니다. 향이 세차게 퍼져 ‘투천향(透天香)’이라는 별명이 있습니다."
+        "안계의 황단(黃旦) 품종으로 만드는 차입니다. 향이 세차게 퍼져 ‘투천향(透天香)’이라는 별명이 있습니다."
       ],
       "en": [
         "Withered, shaken, fired, rolled, dried; light oxidation keeps the flowers up front.",
@@ -11821,23 +11821,23 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "황금계",
-      "oneLine": "향이 하늘을 뚫는다는 별명의 안시 황단 우롱 — 가볍게 산화한 잎에서 크림 같은 향과 꽃 향, 가벼운 단맛이 퍼집니다.",
+      "oneLine": "안계 4대 명차 중 하나. 향이 하늘을 뚫는다는 별명의 안계 황단 우롱 — 가볍게 산화한 잎에서 크림 같은 향과 꽃 향, 가벼운 단맛이 퍼집니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "6회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "푸젠성 안시, 해발 400~800m.",
+      "origin": "푸젠성 안계, 해발 400~800m.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조.",
       "story": "황단 품종의 누런 잎에서 ‘황단’이라는 이름이 왔고, ‘황금계’는 황금빛 찻물과 계화 같은 향에서 붙은 이름이라고 전합니다.",
       "flavor": "밀크티 같은 크림 향과 꽃 향, 가벼운 단맛. 철관음보다 산화가 가볍습니다.",
       "pairing": "가벼운 디저트와 제철 과일, 단독 음용과 잘 어울립니다. 밀크티 같은 크림 향과 꽃향이 담백한 과자의 버터 향과 어울리고, 가벼운 단맛이 입안을 산뜻하게 마무리합니다. 철관음보다 힘이 약하니 진한 양념 요리에는 향이 밀립니다.",
       "brewTip": "95도에서 짧게. 향이 세므로 2포부터 마시면 좋습니다.",
       "keep": "밀봉 냉장. 향이 날아가기 쉬워 개봉 후 빨리 마십니다.",
-      "keywords": "황금계 황단 안시 우롱 투천향"
+      "keywords": "황금계 황단 안시 안계 우롱 투천향"
     },
     "en": {
       "name": "Huang Jin Gui",
-      "oneLine": "Anxi's Huangdan oolong, nicknamed 'heaven-piercing fragrance' — lightly oxidised leaf spreading a creamy aroma, flowers and light sweetness.",
+      "oneLine": "One of the four famous teas of Anxi. Anxi's Huangdan oolong, nicknamed 'heaven-piercing fragrance' — lightly oxidised leaf spreading a creamy aroma, flowers and light sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "6 infusions",
@@ -11853,7 +11853,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "黄金桂",
-      "oneLine": "号称“透天香”的安溪黄旦乌龙——轻发酵的叶片散出奶油般的香、花香与轻甜。",
+      "oneLine": "安溪四大名茶之一。号称“透天香”的安溪黄旦乌龙——轻发酵的叶片散出奶油般的香、花香与轻甜。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "6泡",
@@ -11869,7 +11869,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "黃金桂",
-      "oneLine": "號稱「透天香」的安溪黃旦烏龍——輕發酵的葉片散出奶油般的香、花香與輕甜。",
+      "oneLine": "安溪四大名茶之一。號稱「透天香」的安溪黃旦烏龍——輕發酵的葉片散出奶油般的香、花香與輕甜。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "6泡",
@@ -11893,7 +11893,8 @@ window.TEAFaiData = (function () {
     "sub": "Benshan Oolong",
     "alias": [
       "본산",
-      "안시본산"
+      "안시본산",
+      "안계본산"
     ],
     "hz": "本山",
     "hs": "本山",
@@ -11919,7 +11920,7 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조. 잎을 덜 비벼 향을 가볍게 남깁니다.",
-        "철관음과 같은 안시 지역에서 나지만 향이 가볍고 값이 낮아 ‘철관음의 동생’으로 불립니다."
+        "철관음과 같은 안계 지역에서 나지만 향이 가볍고 값이 낮아 ‘철관음의 동생’으로 불립니다."
       ],
       "en": [
         "Withered, shaken, fired, rolled less, dried, which keeps the aroma light.",
@@ -11936,23 +11937,23 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "본산",
-      "oneLine": "철관음의 동생이라 불리는 가볍고 깨끗한 안시 우롱 — 옅은 난초 향과 풀 향, 가벼운 단맛이 부담 없이 이어집니다.",
+      "oneLine": "안계 4대 명차 중 하나. 철관음의 동생이라 불리는 가볍고 깨끗한 안계 우롱 — 옅은 난초 향과 풀 향, 가벼운 단맛이 부담 없이 이어집니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "7회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "푸젠성 안시, 해발 500~900m.",
+      "origin": "푸젠성 안계, 해발 500~900m.",
       "process": "위조 → 요청 → 살청 → 가벼운 유념 → 건조.",
-      "story": "안시의 옛 재배 품종으로, 철관음보다 향이 얇고 값이 낮아 일상차로 많이 마십니다.",
+      "story": "안계의 옛 재배 품종으로, 철관음보다 향이 얇고 값이 낮아 일상차로 많이 마십니다.",
       "flavor": "옅은 난초 향과 풀 향, 가벼운 단맛. 철관음보다 힘이 적습니다.",
       "pairing": "밥과 함께 먹는 반찬, 가벼운 중식 볶음 요리와 잘 어울립니다. 옅은 난초 향과 풀 향이 식사의 맛을 방해하지 않고, 가벼운 단맛이 반찬의 간을 부드럽게 받아 줍니다. 철관음보다 힘이 적어 훈제·양념이 진한 요리와는 존재감이 약합니다.",
       "brewTip": "95도에서 짧게. 잎이 얇아 5포를 넘기면 힘이 빠집니다.",
       "keep": "밀봉 냉장.",
-      "keywords": "본산 안시 우롱 철관음 동생"
+      "keywords": "본산 안시 안계 우롱 철관음 동생"
     },
     "en": {
       "name": "Benshan Oolong",
-      "oneLine": "The lighter Anxi oolong called Tieguanyin's younger sibling — faint orchid and grass with light sweetness, easy from first sip to last.",
+      "oneLine": "One of the four famous teas of Anxi. The lighter Anxi oolong called Tieguanyin's younger sibling — faint orchid and grass with light sweetness, easy from first sip to last.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "7 infusions",
@@ -11968,7 +11969,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "本山",
-      "oneLine": "被称为铁观音“弟弟”的清爽安溪乌龙——淡淡的兰香与青草气、轻甜，轻松绵长。",
+      "oneLine": "安溪四大名茶之一。被称为铁观音“弟弟”的清爽安溪乌龙——淡淡的兰香与青草气、轻甜，轻松绵长。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "7泡",
@@ -11984,7 +11985,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "本山",
-      "oneLine": "被稱為鐵觀音「弟弟」的清爽安溪烏龍——淡淡的蘭香與青草氣、輕甜，輕鬆綿長。",
+      "oneLine": "安溪四大名茶之一。被稱為鐵觀音「弟弟」的清爽安溪烏龍——淡淡的蘭香與青草氣、輕甜，輕鬆綿長。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "7泡",
