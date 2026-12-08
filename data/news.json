@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "date": "2026-12-07",
+      "id": "china-matcha-overtakes-japan-2026",
+      "source": "Matcha Wire",
+      "summary": {
+        "ar": "وفقًا لتقرير صناعة الماتشا الصينية لعام 2026، تجاوز إنتاج الصين من الماتشا 12,000 طن في عام 2025، أي نحو 70% من الإنتاج العالمي وثلاثة أضعاف حجم ما قبل خمس سنوات. وذكر التقرير أن صادرات الماتشا الصينية تجاوزت اليابان لأول مرة العام الماضي. وفي اليابان، ارتفع سعر التينشا إلى 18,000 ين للكيلوغرام، أي ستة أضعاف سعر البانشا، ويضغط تحوّل الحقول نحو الماتشا على إمدادات السينشا.",
+        "de": "Laut dem China Matcha Industry Report 2026 lag Chinas Matcha-Produktion 2025 bei über 12.000 Tonnen, rund 70 % der Weltproduktion und dreimal so viel wie vor fünf Jahren. Dem Bericht zufolge überholten Chinas Matcha-Exporte im vergangenen Jahr erstmals die japanischen. In Japan ist der Tencha-Preis auf 18.000 Yen pro Kilogramm gestiegen, sechsmal so hoch wie Bancha, und die Umstellung der Felder auf Matcha verknappt das Sencha-Angebot.",
+        "en": "According to the 2026 China Matcha Industry Report, China's matcha output passed 12,000 tonnes in 2025, about 70% of world production and triple the volume of five years ago. The report says Chinese matcha exports passed Japan's for the first time last year. In Japan, tencha prices have climbed to ¥18,000 per kg, six times the price of bancha, and the shift of fields toward matcha is squeezing sencha supply.",
+        "es": "Según el Informe de la Industria del Matcha de China 2026, la producción china de matcha superó las 12.000 toneladas en 2025, alrededor del 70 % de la producción mundial y el triple que hace cinco años. El informe señala que las exportaciones chinas de matcha superaron a las japonesas por primera vez el año pasado. En Japón, el precio del tencha ha subido a 18.000 yenes por kilo, seis veces el del bancha, y el giro de los campos hacia el matcha está presionando el suministro de sencha.",
+        "fr": "Selon le rapport 2026 sur l'industrie chinoise du matcha, la production chinoise de matcha a dépassé 12 000 tonnes en 2025, soit environ 70 % de la production mondiale et trois fois le volume d'il y a cinq ans. Le rapport indique que les exportations chinoises de matcha ont dépassé celles du Japon pour la première fois l'an dernier. Au Japon, le prix du tencha a grimpé à 18 000 yens le kilo, six fois celui du bancha, et la conversion des champs vers le matcha comprime l'offre de sencha.",
+        "hi": "2026 की चीन मटचा उद्योग रिपोर्ट के अनुसार, चीन का मटचा उत्पादन 2025 में 12,000 टन से अधिक हो गया, जो दुनिया के उत्पादन का लगभग 70% है और पाँच साल पहले का तीन गुना है। रिपोर्ट में कहा गया है कि पिछले साल चीन का मटचा निर्यात पहली बार जापान से आगे निकल गया। जापान में तेंचा की कीमत बढ़कर 18,000 येन प्रति किलोग्राम हो गई है, जो बांचा का छह गुना है, और खेतों का मटचा की ओर रुख सेंचा की आपूर्ति पर दबाव डाल रहा है।",
+        "ind": "Menurut Laporan Industri Matcha Tiongkok 2026, produksi matcha Tiongkok melampaui 12.000 ton pada 2025, sekitar 70% dari produksi dunia dan tiga kali lipat volume lima tahun lalu. Laporan tersebut menyatakan ekspor matcha Tiongkok melampaui Jepang untuk pertama kalinya tahun lalu. Di Jepang, harga tencha naik hingga ¥18.000 per kg, enam kali harga bancha, dan peralihan lahan ke matcha menekan pasokan sencha.",
+        "ja": "2026年中国抹茶産業報告によると、中国の抹茶生産量は2025年に1万2,000トンを超え、世界生産の約70%を占め、5年前の3倍になりました。報告書は、昨年、中国の抹茶輸出量が日本を初めて上回ったとしています。日本では碾茶の価格が1kgあたり1万8,000円まで上昇し、番茶の6倍に達しており、抹茶原料への転換が煎茶の供給を圧迫しています。",
+        "ko": "2026 중국 말차산업 보고서에 따르면 중국 말차 생산량은 2025년 1만2천 톤을 넘어 세계 생산의 약 70%를 차지했고, 5년 전보다 3배로 늘었습니다. 보고서는 작년 중국 말차 수출량이 일본을 처음 앞질렀다고 밝혔습니다. 일본에서는 덴차 가격이 kg당 1만8천 엔까지 올라 반차의 6배에 달하며, 말차용 재배로의 전환이 센차 공급을 압박하고 있습니다.",
+        "ms": "Menurut Laporan Industri Matcha China 2026, pengeluaran matcha China melebihi 12,000 tan pada 2025, kira-kira 70% daripada pengeluaran dunia dan tiga kali ganda jumlah lima tahun lalu. Laporan itu menyatakan eksport matcha China mengatasi Jepun buat pertama kali tahun lalu. Di Jepun, harga tencha meningkat kepada ¥18,000 sekilogram, enam kali ganda harga bancha, dan peralihan ladang ke arah matcha menekan bekalan sencha.",
+        "ru": "Согласно отчёту о китайской индустрии маття 2026 года, производство маття в Китае в 2025 году превысило 12 000 тонн — около 70% мирового производства и втрое больше, чем пять лет назад. В отчёте говорится, что экспорт китайской маття в прошлом году впервые обошёл японский. В Японии цена тэнтя выросла до 18 000 иен за кг — в шесть раз выше цены бантя, а перевод плантаций на маття давит на предложение сэнтя.",
+        "th": "ตามรายงานอุตสาหกรรมมัทฉะจีนปี 2026 ผลผลิตมัทฉะของจีนในปี 2025 เกิน 12,000 ตัน คิดเป็นประมาณ 70% ของผลผลิตโลก และเพิ่มขึ้น 3 เท่าจากห้าปีก่อน รายงานระบุว่าเมื่อปีที่แล้วปริมาณส่งออกมัทฉะของจีนแซงญี่ปุ่นเป็นครั้งแรก ในญี่ปุ่น ราคาเท็นฉะพุ่งขึ้นถึงกิโลกรัมละ 18,000 เยน หรือ 6 เท่าของบันฉะ และการเปลี่ยนไร่ชาไปผลิตมัทฉะกำลังกดดันอุปทานเซ็นฉะ",
+        "tur": "2026 Çin Matcha Endüstrisi Raporu'na göre Çin'in matcha üretimi 2025'te 12.000 tonu aşarak dünya üretiminin yaklaşık %70'ini oluşturdu ve beş yıl öncesinin üç katına çıktı. Rapora göre Çin'in matcha ihracatı geçen yıl ilk kez Japonya'yı geride bıraktı. Japonya'da tencha fiyatı kilogram başına 18.000 yene çıkarak banchanın 6 katına ulaştı; tarlaların matchaya kayması sencha arzını baskılıyor.",
+        "vi": "Theo Báo cáo ngành matcha Trung Quốc 2026, sản lượng matcha của Trung Quốc năm 2025 vượt 12.000 tấn, chiếm khoảng 70% sản lượng thế giới và gấp 3 lần so với 5 năm trước. Báo cáo cho biết xuất khẩu matcha của Trung Quốc năm ngoái lần đầu vượt Nhật Bản. Tại Nhật Bản, giá tencha đã tăng lên 18.000 yên/kg, gấp 6 lần bancha, và việc chuyển đổi ruộng chè sang sản xuất matcha đang gây sức ép lên nguồn cung sencha.",
+        "yue": "根據2026年中國抹茶產業報告，中國抹茶產量喺2025年超過1.2萬噸，約佔全球產量嘅70%，係五年之前嘅3倍。報告話，舊年中國抹茶出口量首次超過日本。喺日本，碾茶價格已經升到每公斤1.8萬日圓，係番茶嘅6倍，茶園轉向抹茶原料正在擠壓煎茶供應。",
+        "zh-CN": "据2026年中国抹茶产业报告，中国抹茶产量2025年超过1.2万吨，约占全球产量的70%，是五年前的3倍。报告称，去年中国抹茶出口量首次超过日本。在日本，碾茶价格已涨至每公斤1.8万日元，达到番茶的6倍，茶园向抹茶原料的转型正在挤压煎茶供应。",
+        "zh-TW": "據2026年中國抹茶產業報告，中國抹茶產量2025年超過1.2萬噸，約佔全球產量的70%，是五年前的3倍。報告稱，去年中國抹茶出口量首次超過日本。在日本，碾茶價格已漲至每公斤1.8萬日圓，達到番茶的6倍，茶園向抹茶原料的轉型正在擠壓煎茶供應。"
+      },
+      "title": {
+        "ar": "الماتشا الصينية تستحوذ على 70% من الإنتاج العالمي — صادراتها تتجاوز اليابان لأول مرة",
+        "de": "Chinesisches Matcha stellt 70 % der Weltproduktion — Exporte überholen Japan erstmals",
+        "en": "Chinese matcha now 70% of world output as exports pass Japan for the first time",
+        "es": "El matcha chino ya es el 70 % de la producción mundial — sus exportaciones superan a Japón por primera vez",
+        "fr": "Le matcha chinois représente 70 % de la production mondiale — ses exportations dépassent le Japon pour la première fois",
+        "hi": "चीनी मटचा अब दुनिया के उत्पादन का 70% — निर्यात में पहली बार जापान से आगे",
+        "ind": "Matcha Tiongkok kini 70% produksi dunia — ekspor melampaui Jepang untuk pertama kalinya",
+        "ja": "中国抹茶、世界生産の70%に——輸出量が日本を初めて上回る",
+        "ko": "중국 말차, 세계 생산 70% 차지 — 수출량 일본 첫 추월",
+        "ms": "Matcha China kini 70% pengeluaran dunia — eksport mengatasi Jepun buat pertama kali",
+        "ru": "Китайская матча — уже 70% мирового производства, экспорт впервые обошёл Японию",
+        "th": "มัทฉะจีนครอง 70% ของผลผลิตโลก — ส่งออกแซงญี่ปุ่นครั้งแรก",
+        "tur": "Çin matchası dünya üretiminin %70'ini oluşturuyor — ihracatta ilk kez Japonya'yı geçti",
+        "vi": "Matcha Trung Quốc chiếm 70% sản lượng thế giới — xuất khẩu lần đầu vượt Nhật Bản",
+        "yue": "中國抹茶佔全球產量70%——出口量首次超過日本",
+        "zh-CN": "中国抹茶占全球产量70%——出口量首次超过日本",
+        "zh-TW": "中國抹茶佔全球產量70%——出口量首次超過日本"
+      },
+      "url": "https://matchawire.com/weekly"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "kenya-new-tea-cultivars-2026",
+      "source": "People Daily",
+      "summary": {
+        "ar": "كشفت الحكومة الكينية في 5 ديسمبر في معهد أبحاث الشاي التابع لمنظمة البحوث الزراعية والحيوانية الكينية (KALRO) في كيريتشو عن شتلات محسّنة وأصناف جديدة ومنتجات شاي جديدة. وقد طُوّرت الأصناف الجديدة لزيادة الإنتاجية وتحسين الجودة مع مقاومة الآفات والأمراض وتغيّر المناخ، وحثّت الحكومة المزارعين على استخدام مواد زراعة معتمدة فقط. وفي اليوم نفسه، سلّمت وزارة الزراعة شيكًا بقيمة 350 مليون شلن لاستكمال مصنع الشاي التابع للمعهد.",
+        "de": "Die kenianische Regierung stellte am 5. Dezember am Teeforschungsinstitut KALRO in Kericho verbesserte Teesetzlinge, neue Sorten und neue Teeprodukte vor. Die neuen Sorten wurden für höhere Erträge und bessere Qualität entwickelt und sind widerstandsfähig gegen Schädlinge, Krankheiten und den Klimawandel; die Regierung forderte die Landwirte auf, nur zertifiziertes Pflanzgut zu verwenden. Am selben Tag übergab das Landwirtschaftsministerium zudem einen Scheck über 350 Millionen Schilling zur Fertigstellung der Teefabrik des Instituts.",
+        "en": "Kenya unveiled improved tea seedlings, new cultivars and new tea products on 5 December at the KALRO Tea Research Institute in Kericho. The new cultivars were developed for higher yields and better quality while resisting pests, diseases and climate change, and the government urged farmers to use only certified planting material. The agriculture department also handed over a KSh350 million cheque to complete the institute's tea factory.",
+        "es": "El Gobierno de Kenia presentó el 5 de diciembre en el Instituto de Investigación del Té KALRO, en Kericho, plántulas mejoradas, nuevos cultivares y nuevos productos de té. Los nuevos cultivares se desarrollaron para lograr mayores rendimientos y mejor calidad, resistiendo plagas, enfermedades y el cambio climático, y el gobierno instó a los agricultores a usar solo material de plantación certificado. Ese mismo día, el Departamento de Agricultura entregó además un cheque de 350 millones de chelines para completar la fábrica de té del instituto.",
+        "fr": "Le gouvernement kényan a dévoilé le 5 décembre, à l'Institut de recherche sur le thé KALRO de Kericho, des plants améliorés, de nouveaux cultivars et de nouveaux produits de thé. Les nouveaux cultivars ont été développés pour des rendements et une qualité supérieurs, tout en résistant aux ravageurs, aux maladies et au changement climatique, et le gouvernement a exhorté les agriculteurs à n'utiliser que du matériel de plantation certifié. Le même jour, le ministère de l'Agriculture a remis un chèque de 350 millions de shillings pour achever l'usine de thé de l'institut.",
+        "hi": "केन्या सरकार ने 5 दिसंबर को केरिचो स्थित KALRO चाय अनुसंधान संस्थान में उन्नत पौध, नई किस्में और नए चाय उत्पाद पेश किए। नई किस्में अधिक उपज और बेहतर गुणवत्ता के लिए विकसित की गई हैं और कीटों, रोगों व जलवायु परिवर्तन का सामना कर सकती हैं; सरकार ने किसानों से केवल प्रमाणित पौध इस्तेमाल करने का आग्रह किया। उसी दिन कृषि विभाग ने संस्थान की चाय फैक्टरी पूरी करने के लिए 35 करोड़ शिलिंग का चेक भी सौंपा।",
+        "ind": "Pemerintah Kenya memperkenalkan bibit unggul, kultivar baru, dan produk teh baru pada 5 Desember di Institut Penelitian Teh KALRO di Kericho. Kultivar baru ini dikembangkan untuk hasil dan kualitas yang lebih tinggi serta tahan terhadap hama, penyakit, dan perubahan iklim, dan pemerintah mengimbau petani hanya menggunakan bahan tanam bersertifikat. Pada hari yang sama, departemen pertanian juga menyerahkan cek senilai 350 juta shilling untuk menyelesaikan pabrik teh institut tersebut.",
+        "ja": "ケニア政府は12月5日、ケリチョのケニア農畜産研究機構茶研究所（KALRO-TRI）で、改良茶苗と新品種、新しい茶製品を発表しました。新品種は収量と品質を高め、病害虫や気候変動に強いよう開発され、政府は農家に認証済みの苗のみを使うよう呼びかけました。当日、農業省は研究所の茶工場完成のため3億5,000万シリングの小切手も手渡しました。",
+        "ko": "케냐 정부가 12월 5일 케리초의 케냐 농업축산연구기구 차 연구소(KALRO-TRI)에서 개량 묘목과 신품종, 새로운 차 제품을 공개했습니다. 새 품종은 수확량과 품질을 높이고 해충·질병·기후 변화에 강하도록 개발됐으며, 정부는 인증된 묘목만 사용할 것을 농가에 당부했습니다. 이날 농업부는 연구소 차 공장 완공을 위해 3억5천만 실링 수표도 전달했습니다.",
+        "ms": "Kerajaan Kenya memperkenalkan anak benih teh yang diperbaik, kultivar baharu dan produk teh baharu pada 5 Disember di Institut Penyelidikan Teh KALRO di Kericho. Kultivar baharu ini dibangunkan untuk hasil dan kualiti yang lebih tinggi serta tahan terhadap perosak, penyakit dan perubahan iklim, dan kerajaan menggesa petani hanya menggunakan bahan tanaman yang diperakui. Pada hari yang sama, jabatan pertanian turut menyerahkan cek bernilai 350 juta shilling untuk menyiapkan kilang teh institut tersebut.",
+        "ru": "Правительство Кении 5 декабря представило улучшенные саженцы, новые сорта и новые чайные продукты в Научно-исследовательском институте чая KALRO в Керичо. Новые сорта выведены для повышения урожайности и качества, они устойчивы к вредителям, болезням и изменению климата; правительство призвало фермеров использовать только сертифицированный посадочный материал. В тот же день Министерство сельского хозяйства передало чек на 350 миллионов шиллингов на завершение строительства чайной фабрики института.",
+        "th": "รัฐบาลเคนย่าเปิดตัวต้นกล้าชาที่ปรับปรุงแล้ว พันธุ์ใหม่ และผลิตภัณฑ์ชาใหม่เมื่อวันที่ 5 ธันวาคม ที่สถาบันวิจัยชา KALRO ในเมืองเคริโช พันธุ์ใหม่พัฒนาขึ้นเพื่อให้ผลผลิตและคุณภาพสูงขึ้น ทั้งยังทนทานต่อศัตรูพืช โรค และการเปลี่ยนแปลงสภาพภูมิอากาศ รัฐบาลเรียกร้องให้เกษตรกรใช้เฉพาะต้นกล้าที่ได้รับการรับรอง ในวันเดียวกัน กระทรวงเกษตรยังมอบเช็คมูลค่า 350 ล้านชิลลิงเพื่อก่อสร้างโรงงานชาของสถาบันให้แล้วเสร็จ",
+        "tur": "Kenya hükümeti, 5 Aralık'ta Kericho'daki KALRO Çay Araştırma Enstitüsü'nde geliştirilmiş fideler, yeni çeşitler ve yeni çay ürünleri tanıttı. Yeni çeşitler daha yüksek verim ve kalite için geliştirildi, zararlılara, hastalıklara ve iklim değişikliğine dayanıklı; hükümet çiftçilere yalnızca sertifikalı dikim materyali kullanmaları çağrısında bulundu. Aynı gün Tarım Bakanlığı, enstitünün çay fabrikasının tamamlanması için 350 milyon şilinlik çek de teslim etti.",
+        "vi": "Chính phủ Kenya đã giới thiệu cây giống cải tiến, giống chè mới và các sản phẩm chè mới vào ngày 5 tháng 12 tại Viện Nghiên cứu Chè KALRO ở Kericho. Các giống mới được phát triển để cho năng suất và chất lượng cao hơn, đồng thời chống chịu sâu bệnh và biến đổi khí hậu; chính phủ kêu gọi nông dân chỉ sử dụng cây giống đã được chứng nhận. Cùng ngày, Bộ Nông nghiệp cũng trao tấm séc 350 triệu shilling để hoàn thành nhà máy chè của viện.",
+        "yue": "12月5號，肯尼亞政府喺凱里喬嘅肯尼亞農業與畜牧業研究組織茶葉研究所（KALRO-TRI）發布咗改良種苗、新品種同茶葉新產品。新品種旨在提高產量同品質，仲可以抵禦病蟲害同氣候變化；政府敦促農戶淨係用經過認證嘅種苗。當日，農業部仲移交咗3.5億先令嘅支票，用嚟完成研究所嘅茶廠建設。",
+        "zh-CN": "12月5日，肯尼亚政府在凯里乔的肯尼亚农业与畜牧业研究组织茶叶研究所（KALRO-TRI）发布了改良种苗、新品种和茶叶新产品。新品种旨在提高产量和品质，并能抵御病虫害和气候变化；政府敦促农户只使用经认证的种苗。当天，农业部还移交了3.5亿先令的支票，用于完成研究所的茶厂建设。",
+        "zh-TW": "12月5日，肯亞政府在凱里喬的肯亞農業與畜牧業研究組織茶葉研究所（KALRO-TRI）發布了改良種苗、新品種和茶葉新產品。新品種旨在提高產量和品質，並能抵禦病蟲害和氣候變化；政府敦促農戶只使用經認證的種苗。當天，農業部還移交了3.5億先令的支票，用於完成研究所的茶廠建設。"
+      },
+      "title": {
+        "ar": "كينيا تطلق أصناف شاي ومنتجات شاي جديدة — شتلات محسّنة لرفع الإنتاجية والجودة",
+        "de": "Kenia führt neue Teesorten und -produkte ein — verbessertes Pflanzgut für mehr Ertrag und Qualität",
+        "en": "Kenya launches new tea cultivars and products to lift yields and farmer earnings",
+        "es": "Kenia lanza nuevos cultivares y productos de té para aumentar el rendimiento y los ingresos",
+        "fr": "Le Kenya lance de nouveaux cultivars et produits de thé pour augmenter rendements et revenus",
+        "hi": "केन्या ने चाय की नई किस्में और उत्पाद लॉन्च किए — बेहतर पौध से उपज और गुणवत्ता बढ़ेगी",
+        "ind": "Kenya meluncurkan kultivar dan produk teh baru — bibit unggul untuk meningkatkan hasil dan kualitas",
+        "ja": "ケニア、新品種の茶苗と新製品を発表——収量と品質の向上へ",
+        "ko": "케냐, 차 신품종·신제품 출시 — 수확량·품질 높이는 개량 묘목 보급",
+        "ms": "Kenya melancarkan kultivar dan produk teh baharu — anak benih diperbaik untuk hasil dan kualiti lebih tinggi",
+        "ru": "Кения представила новые сорта и продукты чая — улучшенные саженцы для роста урожая и качества",
+        "th": "เคนย่าเปิดตัวพันธุ์ชาและผลิตภัณฑ์ชาใหม่ — ต้นกล้าปรับปรุงช่วยเพิ่มผลผลิตและคุณภาพ",
+        "tur": "Kenya yeni çay çeşitleri ve ürünleri tanıttı — geliştirilmiş fidelerle verim ve kalite artacak",
+        "vi": "Kenya ra mắt giống chè và sản phẩm chè mới — cây giống cải tiến giúp tăng năng suất và chất lượng",
+        "yue": "肯尼亞推出茶葉新品種同新產品——改良種苗幫手增產提質",
+        "zh-CN": "肯尼亚推出茶叶新品种和新产品——改良种苗助力增产提质",
+        "zh-TW": "肯亞推出茶葉新品種和新產品——改良種苗助力增產提質"
+      },
+      "url": "https://peopledaily.digital/news/govt-launches-new-tea-varieties-as-farmers-eye-higher-yields-and-better-earnings"
+    },
+    {
       "date": "2026-12-04",
       "id": "sri-lanka-auction-dollar-decline-2026",
       "source": "Lanka News",
@@ -175,6 +263,50 @@
         "zh-TW": "日本綠茶出口1至10月達878.8億日圓——價格上漲，數量持平"
       },
       "url": "https://www.linkglobal.jp/en/post/matcha-market-size-japan-export-statistics"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "china-lelecha-price-cut-2026",
+      "source": "Nihao Expat",
+      "summary": {
+        "ar": "خفّضت سلسلة شاي الحليب في شنغهاي «ليليتشا» أسعار برنامجها المصغّر بنحو 30% في 27 نوفمبر بمناسبة ذكراها العاشرة. وانخفض سعر مشروبها الشهير «الشاي المتّسخ» من 23 إلى 12.9 يوان، وماء الليمون من 17 إلى 5.9 يوان. وانضمّت «غومينغ» و«تشابايداو» إلى المنافسة السعرية في 30 نوفمبر بإعلانهما عروض «اشترِ واحدًا واحصل على آخر» خلال ديسمبر. وتدير غومينغ نحو 14,262 متجرًا وتشابايداو 8,883 متاجر.",
+        "de": "Die Shanghaier Milchtee-Kette Lelecha senkte am 27. November zum zehnjährigen Jubiläum ihre Preise im Mini-Programm um rund 30 %. Ihr Signature-Drink Dirty Tea fiel von 23 auf 12,9 Yuan, Zitronenwasser von 17 auf 5,9 Yuan. Guming und Chabaidao stiegen am 30. November mit „Buy-one-get-one“-Angeboten für Dezember in den Preiskampf ein. Guming betreibt rund 14.262 Filialen, Chabaidao 8.883.",
+        "en": "Shanghai milk-tea chain Lelecha cut its mini-program prices by about 30% on 27 November for its tenth anniversary. Its signature Dirty Tea fell from 23 to 12.9 yuan, and lemon water from 17 to 5.9 yuan. Guming and Chabaidao joined the price competition on 30 November, announcing December buy-one-get-one offers. Guming runs about 14,262 stores and Chabaidao 8,883.",
+        "es": "La cadena de té con leche de Shanghái Lelecha rebajó sus precios en el miniprograma cerca de un 30 % el 27 de noviembre, por su décimo aniversario. Su bebida insignia, el Dirty Tea, bajó de 23 a 12,9 yuanes, y el agua de limón de 17 a 5,9 yuanes. Guming y Chabaidao se sumaron a la competencia de precios el 30 de noviembre, anunciando ofertas de dos por uno en diciembre. Guming tiene unas 14.262 tiendas y Chabaidao 8.883.",
+        "fr": "La chaîne de thé au lait de Shanghai Lelecha a baissé ses prix sur son mini-programme d'environ 30 % le 27 novembre, pour son dixième anniversaire. Sa boisson signature, le Dirty Tea, est passée de 23 à 12,9 yuans, et l'eau citronnée de 17 à 5,9 yuans. Guming et Chabaidao ont rejoint la guerre des prix le 30 novembre en annonçant des offres « un acheté, un offert » en décembre. Guming exploite environ 14 262 magasins et Chabaidao 8 883.",
+        "hi": "शंघाई की मिल्क-टी श्रृंखला लेले चा ने अपनी दसवीं वर्षगांठ पर 27 नवंबर को मिनी-प्रोग्राम की कीमतों में लगभग 30% की कटौती की। उसका प्रसिद्ध डर्टी टी 23 युआन से घटकर 12.9 युआन और लेमन वॉटर 17 युआन से घटकर 5.9 युआन हो गया। गुमिंग और चाबैदाओ भी 30 नवंबर को दिसंबर के लिए खरीदो-एक-पाओ-एक प्रस्ताव की घोषणा करके मूल्य प्रतिस्पर्धा में शामिल हो गए। गुमिंग के लगभग 14,262 और चाबैदाओ के 8,883 स्टोर हैं।",
+        "ind": "Jaringan teh susu Shanghai, Lelecha, memangkas harga di mini-program sekitar 30% pada 27 November untuk ulang tahun kesepuluhnya. Menu andalannya Dirty Tea turun dari 23 menjadi 12,9 yuan, dan air lemon dari 17 menjadi 5,9 yuan. Guming dan Chabaidao ikut dalam persaingan harga pada 30 November dengan mengumumkan penawaran beli satu gratis satu pada Desember. Guming mengoperasikan sekitar 14.262 gerai dan Chabaidao 8.883 gerai.",
+        "ja": "上海のミルクティーチェーン楽楽茶は創業10周年を機に、11月27日にミニプログラムの価格を約30%引き下げました。看板メニューのダーティーティーは23元から12.9元に、レモンウォーターは17元から5.9元になりました。古茗と茶百道も11月30日に12月の買一送一キャンペーンを発表し、価格競争に加わりました。古茗は約14,262店、茶百道は8,883店を展開しています。",
+        "ko": "상하이 밀크티 체인 러러차가 창립 10주년을 맞아 11월 27일 미니프로그램 가격을 약 30% 내렸습니다. 대표 메뉴 더티차는 23위안에서 12.9위안으로, 레몬워터는 17위안에서 5.9위안으로 내렸습니다. 고밍과 차백도도 11월 30일 12월 1+1 행사를 발표하며 가격 경쟁에 가세했습니다. 고밍은 약 1만4,262개, 차백도는 8,883개 매장을 운영하고 있습니다.",
+        "ms": "Rangkaian teh susu Shanghai, Lelecha, memotong harga dalam program mininya kira-kira 30% pada 27 November sempena ulang tahun kesepuluhnya. Minuman utamanya Dirty Tea turun daripada 23 kepada 12.9 yuan, dan air lemon daripada 17 kepada 5.9 yuan. Guming dan Chabaidao turut menyertai persaingan harga pada 30 November dengan mengumumkan tawaran beli satu percuma satu pada Disember. Guming mengendalikan kira-kira 14,262 cawangan dan Chabaidao 8,883 cawangan.",
+        "ru": "Шанхайская сеть молочного чая Lelecha 27 ноября, к своему десятилетию, снизила цены в мини-программе примерно на 30%. Фирменный «грязный чай» подешевел с 23 до 12,9 юаня, а лимонная вода — с 17 до 5,9 юаня. Guming и Chabaidao 30 ноября присоединились к ценовой конкуренции, объявив декабрьскую акцию «купи один — второй в подарок». У Guming около 14 262 магазинов, у Chabaidao — 8 883.",
+        "th": "ร้านชานมเซี่ยงไฮ้ เล่อเล่อฉา ปรับลดราคาบนมินิโปรแกรมลงประมาณ 30% เมื่อวันที่ 27 พฤศจิกายน เนื่องในโอกาสครบรอบ 10 ปี เมนูดัง เดอร์ตี้ที ลดจาก 23 หยวนเหลือ 12.9 หยวน และน้ำเลมอนลดจาก 17 หยวนเหลือ 5.9 หยวน กู่หมิงและฉาป่ายเต้าก็เข้าร่วมสงครามราคาเมื่อวันที่ 30 พฤศจิกายน โดยประกาศโปรโมชันซื้อหนึ่งแถมหนึ่งในเดือนธันวาคม กู่หมิงมีประมาณ 14,262 สาขา และฉาป่ายเต้ามี 8,883 สาขา",
+        "tur": "Şanghaylı sütlü çay zinciri Lelecha, onuncu yıl dönümünde 27 Kasım'da mini program fiyatlarını yaklaşık %30 indirdi. İmza içeceği Dirty Tea 23 yuandan 12,9 yuana, limonlu su 17 yuandan 5,9 yuana düştü. Guming ve Chabaidao da 30 Kasım'da aralık ayı için alana bir bedava kampanyası açıklayarak fiyat rekabetine katıldı. Guming'in yaklaşık 14.262, Chabaidao'nun 8.883 mağazası bulunuyor.",
+        "vi": "Chuỗi trà sữa Thượng Hải Lelecha đã giảm giá trên mini-program khoảng 30% vào ngày 27 tháng 11 nhân kỷ niệm 10 năm thành lập. Món đặc trưng Dirty Tea giảm từ 23 xuống 12,9 nhân dân tệ, nước chanh giảm từ 17 xuống 5,9 nhân dân tệ. Guming và Chabaidao cũng tham gia cuộc cạnh tranh giá vào ngày 30 tháng 11 khi công bố chương trình mua một tặng một trong tháng 12. Guming có khoảng 14.262 cửa hàng và Chabaidao có 8.883 cửa hàng.",
+        "yue": "上海奶茶連鎖品牌樂樂茶喺創立十週年之際，喺11月27號將小程序價格下調約30%。招牌髒髒茶由23蚊減到12.9蚊，檸檬水由17蚊減到5.9蚊。古茗同茶百道亦喺11月30號宣布12月買一送一活動，加入價格競爭。古茗大約有14,262間分店，茶百道有8,883間。",
+        "zh-CN": "上海奶茶连锁品牌乐乐茶在创立十周年之际，于11月27日将小程序价格下调约30%。招牌脏脏茶从23元降至12.9元，柠檬水从17元降至5.9元。古茗和茶百道也在11月30日宣布12月买一送一活动，加入价格竞争。古茗约有14,262家门店，茶百道为8,883家。",
+        "zh-TW": "上海奶茶連鎖品牌樂樂茶在創立十週年之際，於11月27日將小程式價格下調約30%。招牌髒髒茶從23元降至12.9元，檸檬水從17元降至5.9元。古茗和茶百道也在11月30日宣布12月買一送一活動，加入價格競爭。古茗約有14,262家門店，茶百道為8,883家。"
+      },
+      "title": {
+        "ar": "حرب أسعار في مشروبات الشاي الصينية الحديثة — ليليتشا تخفّض الأسعار 30% وغومينغ وتشابايداو تعرضان «اشترِ واحدًا واحصل على آخر»",
+        "de": "Preiskrieg bei Chinas neuem Tee — Lelecha senkt Preise um 30 %, Guming und Chabaidao bieten „eins kaufen, eins gratis“",
+        "en": "China's new-style tea price war — Lelecha cuts prices 30% as Guming and Chabaidao offer buy-one-get-one",
+        "es": "Guerra de precios del té de nuevo estilo en China — Lelecha baja 30 % y Guming y Chabaidao ofrecen dos por uno",
+        "fr": "Guerre des prix du thé nouvelle génération en Chine — Lelecha baisse de 30 %, Guming et Chabaidao offrent un acheté, un offert",
+        "hi": "चीन में नई शैली की चाय में मूल्य युद्ध — लेले चा ने कीमतें 30% घटाईं, गुमिंग और चाबैदाओ लाए खरीदो-एक-पाओ-एक",
+        "ind": "Perang harga teh gaya baru di Tiongkok — Lelecha potong harga 30%, Guming dan Chabaidao tawarkan beli satu gratis satu",
+        "ja": "中国の新式茶飲で値下げ競争——楽楽茶が30%値下げ、古茗・茶百道は1杯買うと1杯無料",
+        "ko": "중국 신식차 가격 인하 경쟁 — 러러차 30% 내리고 고밍·차백도 1+1",
+        "ms": "Perang harga teh gaya baharu di China — Lelecha potong harga 30%, Guming dan Chabaidao tawar beli satu percuma satu",
+        "ru": "Ценовая война нового китайского чая — Lelecha снизила цены на 30%, Guming и Chabaidao предлагают «купи один — второй в подарок»",
+        "th": "สงครามราคาชาสไตล์ใหม่ในจีน — เล่อเล่อฉาลดราคา 30% กู่หมิงและฉาป่ายเต้าจัดซื้อหนึ่งแถมหนึ่ง",
+        "tur": "Çin'de yeni tarz çayda fiyat savaşı — Lelecha fiyatları %30 indirdi, Guming ve Chabaidao alana bir bedava sunuyor",
+        "vi": "Cuộc chiến giá trà kiểu mới ở Trung Quốc — Lelecha giảm giá 30%, Guming và Chabaidao mua một tặng một",
+        "yue": "中國新式茶飲掀起減價戰——樂樂茶減價30%，古茗、茶百道推買一送一",
+        "zh-CN": "中国新式茶饮掀起降价战——乐乐茶降价30%，古茗、茶百道推买一送一",
+        "zh-TW": "中國新式茶飲掀起降價戰——樂樂茶降價30%，古茗、茶百道推買一送一"
+      },
+      "url": "https://nihaoexpat.com/en/trendy/2026-12-03/chainye-seti-odin-plyus-odin-2026-12-03/"
     },
     {
       "date": "2026-12-02",
@@ -1234,6 +1366,6 @@
     }
   ],
   "note": "티키피디아 차 뉴스 — 아침 브리핑에서 출처·날짜를 확인한 소식만 올립니다. 제목·요약은 11개 언어, 원문은 출처 링크로 연결합니다.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "version": 1
 }
