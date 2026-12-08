@@ -6486,7 +6486,7 @@ window.TEAFaiI18N = (function () {
     "upload.btnProd": "上傳我嘅產品"
   };
   var YUE18 = {
-    "guide.totalTeas": "收錄茶種：{n}種"
+    "guide.totalTeas": "收錄茶種：{n}種 · 茶種每星期更新"
   };
   var VAR = { ar: {
     "a11y.delete": "حذف ملاحظة {name}",
@@ -11541,21 +11541,21 @@ window.TEAFaiI18N = (function () {
   };
   /* ── 2026-12-04 V45: 수록 차종 총수 표기 ── */
   var V45 = {
-    "ko": {"guide.totalTeas": "수록 차종: {n}종"},
-    "en": {"guide.totalTeas": "Teas in this guide: {n}"},
-    "zh-CN": {"guide.totalTeas": "收录茶种：{n}种"},
-    "zh-TW": {"guide.totalTeas": "收錄茶種：{n}種"},
-    "ja": {"guide.totalTeas": "収録茶種：{n}種"},
-    "hi": {"guide.totalTeas": "इस गाइड में चाय: {n}"},
-    "th": {"guide.totalTeas": "ชาในคู่มือนี้: {n} ชนิด"},
-    "vi": {"guide.totalTeas": "Số loại trà trong cẩm nang: {n}"},
-    "ar": {"guide.totalTeas": "أنواع الشاي في هذا الدليل: {n}"},
-    "ind": {"guide.totalTeas": "Teh dalam panduan ini: {n}"},
-    "tur": {"guide.totalTeas": "Bu rehberdeki çaylar: {n}"},
-    "es": {"guide.totalTeas": "Tés en esta guía: {n}"},
-    "fr": {"guide.totalTeas": "Thés dans ce guide : {n}"},
-    "ms": {"guide.totalTeas": "Teh dalam panduan ini: {n}"},
-    "ru": {"guide.totalTeas": "Чаёв в этом справочнике: {n}"}
+    "ko": {"guide.totalTeas": "수록 차종: {n}종 · 차종은 매주 업데이트됩니다."},
+    "en": {"guide.totalTeas": "Teas in this guide: {n} · New teas added every week"},
+    "zh-CN": {"guide.totalTeas": "收录茶种：{n}种 · 茶种每周更新"},
+    "zh-TW": {"guide.totalTeas": "收錄茶種：{n}種 · 茶種每週更新"},
+    "ja": {"guide.totalTeas": "収録茶種：{n}種 · 茶種は毎週更新されます"},
+    "hi": {"guide.totalTeas": "इस गाइड में चाय: {n} · चाय की किस्में हर सप्ताह अपडेट होती हैं"},
+    "th": {"guide.totalTeas": "ชาในคู่มือนี้: {n} ชนิด · อัปเดตชนิดชาทุกสัปดาห์"},
+    "vi": {"guide.totalTeas": "Số loại trà trong cẩm nang: {n} · Các loại trà được cập nhật mỗi tuần"},
+    "ar": {"guide.totalTeas": "أنواع الشاي في هذا الدليل: {n} · تُحدَّث أنواع الشاي كل أسبوع"},
+    "ind": {"guide.totalTeas": "Teh dalam panduan ini: {n} · Jenis teh diperbarui setiap minggu"},
+    "tur": {"guide.totalTeas": "Bu rehberdeki çaylar: {n} · Çay çeşitleri her hafta güncellenir"},
+    "es": {"guide.totalTeas": "Tés en esta guía: {n} · Las variedades se actualizan cada semana"},
+    "fr": {"guide.totalTeas": "Thés dans ce guide : {n} · Les variétés sont mises à jour chaque semaine"},
+    "ms": {"guide.totalTeas": "Teh dalam panduan ini: {n} · Jenis teh dikemas kini setiap minggu"},
+    "ru": {"guide.totalTeas": "Чаёв в этом справочнике: {n} · Сорта обновляются каждую неделю"}
   };
   /* ── 2026-12-04 V46: 비즈니스 문의 표기 ── */
   var V46 = {
@@ -12011,7 +12011,7 @@ window.TEAFaiI18N = (function () {
   "guide.tabLeaf": "Loser Tee",
   "guide.title": "Tee-Ratgeber",
   "guide.toTimer": "Timer für diesen Tee stellen",
-  "guide.totalTeas": "Tees in diesem Ratgeber: {n}",
+  "guide.totalTeas": "Tees in diesem Ratgeber: {n} · Die Sorten werden wöchentlich aktualisiert",
   "info.leaf": "Blatt",
   "info.leafValue": "{leaf} / {water} — {ratio}",
   "info.rinse": "Spülen",
