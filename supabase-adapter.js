@@ -406,6 +406,8 @@ window.TeaFaiSupabase = (function () {
 
   function recordVisit() {
     if (trackOptOut()) return Promise.resolve({ ok: true, skipped: "notrack" });
+    /* 자동화 브라우저(점검 도구 등) 접속은 방문 통계에서 제외합니다 — 2026-12-09 CHOI 지시 */
+    try { if (navigator.webdriver) return Promise.resolve({ ok: true, skipped: "automation" }); } catch (e) {}
     if (!isConfigured()) return Promise.resolve({ ok: false, mode: "local" });
     try {
       if (window.sessionStorage.getItem("teafai.visit.v1")) return Promise.resolve({ ok: true, skipped: true });
