@@ -4369,6 +4369,7 @@
       likes: row.likes || 0,
       helpful: row.helpful || 0,
       createdAt: row.created_at ? Date.parse(row.created_at) : 0,
+      imagePath: row.image_path || null,
       remote: true
     };
   }
@@ -4428,6 +4429,10 @@
       return (yv && yv[field]) || fallback || "";
     }
     var subject = pv("teaName", p.teaName);
+    var photoSrc = "";
+    if (p.imagePath && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.postPhotoUrl === "function")
+      photoSrc = window.TeaFaiSupabase.postPhotoUrl(p.imagePath);
+    else if (p.imageData) photoSrc = p.imageData;
     return (
       '<article class="post' +
       (p.type === "notice" ? " notice" : "") +
@@ -4454,6 +4459,7 @@
       '<p class="post-body">' +
       esc(pv("body", p.body)).replace(/\n/g, "<br />") +
       "</p>" +
+      (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
       '<div class="post-foot"><span class="post-nick">' +
       esc(pv("nickname", p.nickname)) +
       "</span><span class=\"post-date\">" +
@@ -4820,8 +4826,67 @@
     if (cancel && form) {
       cancel.addEventListener("click", function () {
         form.hidden = true;
+        clearPostPhoto();
       });
     }
+    /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
+    var photoInput = $("#postPhotoInput");
+    var postPhoto = null;
+    function clearPostPhoto() {
+      postPhoto = null;
+      if (photoInput) photoInput.value = "";
+      var prev = $("#postPhotoPreview");
+      if (prev) prev.hidden = true;
+      var nm = $("#postPhotoName");
+      if (nm) nm.textContent = "";
+      var im = $("#postPhotoImg");
+      if (im) im.removeAttribute("src");
+    }
+    if (photoInput) {
+      photoInput.addEventListener("change", function () {
+        var file = photoInput.files && photoInput.files[0];
+        if (!file) {
+          clearPostPhoto();
+          return;
+        }
+        if (!/^image\//.test(file.type || "")) {
+          clearPostPhoto();
+          toast(t("comm.photoBad"));
+          return;
+        }
+        var url = URL.createObjectURL(file);
+        var image = new Image();
+        image.onload = function () {
+          try {
+            var scale = Math.min(1, 1200 / Math.max(image.width, image.height));
+            var canvas = document.createElement("canvas");
+            canvas.width = Math.round(image.width * scale);
+            canvas.height = Math.round(image.height * scale);
+            canvas.getContext("2d").drawImage(image, 0, 0, canvas.width, canvas.height);
+            var dataUrl = canvas.toDataURL("image/jpeg", 0.75);
+            postPhoto = { name: file.name, size: file.size, type: "image/jpeg", dataUrl: dataUrl };
+            var im = $("#postPhotoImg");
+            if (im) im.src = dataUrl;
+            var prev = $("#postPhotoPreview");
+            if (prev) prev.hidden = false;
+            var nm = $("#postPhotoName");
+            if (nm) nm.textContent = file.name;
+          } catch (e) {
+            clearPostPhoto();
+            toast(t("comm.photoBad"));
+          }
+          URL.revokeObjectURL(url);
+        };
+        image.onerror = function () {
+          URL.revokeObjectURL(url);
+          clearPostPhoto();
+          toast(t("comm.photoBad"));
+        };
+        image.src = url;
+      });
+    }
+    var photoRemove = $("#postPhotoRemove");
+    if (photoRemove) photoRemove.addEventListener("click", clearPostPhoto);
     if (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
@@ -4868,21 +4933,37 @@
           createdAt: Date.now(),
           lang: lang
         };
-        var list = loadPosts();
-        list.push(post);
-        savePosts(list);
-        if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
-          window.TeaFaiSupabase.submitPost(post).then(function (res) {
-            if (res && res.ok) renderPostList();
+        var finishPost = function (photoFailed) {
+          var list = loadPosts();
+          list.push(post);
+          savePosts(list);
+          if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
+            window.TeaFaiSupabase.submitPost(post).then(function (res) {
+              if (res && res.ok) renderPostList();
+            });
+          }
+          $("#postBody").value = "";
+          $("#postSubject").value = "";
+          commState.rating = 0;
+          form.hidden = true;
+          renderPostForm();
+          renderPostList();
+          clearPostPhoto();
+          toast(photoFailed ? t("comm.photoFail") : t("comm.posted"));
+        };
+        if (postPhoto) post.imageData = postPhoto.dataUrl;
+        if (postPhoto && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
+          window.TeaFaiSupabase.uploadPostPhoto(postPhoto, postPhoto.dataUrl).then(function (up) {
+            if (up && up.ok) {
+              post.imagePath = up.path;
+              finishPost(false);
+            } else {
+              finishPost(true);
+            }
           });
+        } else {
+          finishPost(false);
         }
-        $("#postBody").value = "";
-        $("#postSubject").value = "";
-        commState.rating = 0;
-        form.hidden = true;
-        renderPostForm();
-        renderPostList();
-        toast(t("comm.posted"));
       });
     }
 

@@ -619,6 +619,19 @@
             <label for="postBody" data-i18n="comm.body">내용</label>
             <textarea id="postBody" maxlength="300" placeholder="예: 95도에서 3분, 베르가못이 진하게 올라왔어요." data-i18n-ph="comm.bodyPh"></textarea>
           </div>
+          <div class="field">
+            <label data-i18n="comm.photo">사진</label>
+            <div class="photo-pick">
+              <label class="btn btn-ghost" for="postPhotoInput" data-i18n="comm.photoAdd">사진 첨부</label>
+              <input type="file" id="postPhotoInput" accept="image/*" hidden />
+              <span class="photo-pick-name" id="postPhotoName"></span>
+            </div>
+            <div class="photo-preview" id="postPhotoPreview" hidden>
+              <img id="postPhotoImg" alt="" />
+              <button class="btn btn-ghost" type="button" id="postPhotoRemove" data-i18n="comm.photoRemove">사진 지우기</button>
+            </div>
+            <p class="field-hint" data-i18n="comm.photoHint">사진은 한 장까지 첨부할 수 있어요. 자동으로 크기를 줄여 올립니다.</p>
+          </div>
           <div class="form-row">
             <button class="btn btn-dark" type="submit" data-i18n="comm.submit">올리기</button>
             <button class="btn btn-ghost" type="button" id="postCancel" data-i18n="comm.close">닫기</button>

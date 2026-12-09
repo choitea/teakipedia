@@ -124,6 +124,7 @@ window.TeaFaiSupabase = (function () {
       tea_name: String(p.teaName || "").slice(0, 120) || null,
       nickname: String(p.nickname || "").slice(0, 20),
       body: String(p.body || "").slice(0, 1000),
+      image_path: p.imagePath || null,
       lang: p.lang === "yue" ? "zh-TW" : p.lang || "ko",
       status: "published"
     };
@@ -166,7 +167,7 @@ window.TeaFaiSupabase = (function () {
   /* 공개 글 읽기 — 최신순. 실패하면 로컬 글만 보여 줍니다. */
   function fetchPosts(limit) {
     var q =
-      "?select=client_id,post_type,rating,tea_id,teabag_id,tea_name,nickname,body,likes,helpful,created_at" +
+      "?select=client_id,post_type,rating,tea_id,teabag_id,tea_name,nickname,body,image_path,likes,helpful,created_at" +
       "&status=eq.published&order=created_at.desc&limit=" +
       (limit || 100);
     return request("GET", cfg().tables.posts, null, q);
@@ -229,10 +230,11 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 사업자등록증 파일 업로드 (Storage: business-certs 버킷) ----------
      버킷이 없거나 정책이 닫혀 있으면 조용히 실패를 돌려주고, 신청 자체는
      파일 없이 진행됩니다. 이미지는 앱이 줄인 JPEG(dataUrl)를 올립니다. */
-  function uploadToBucket(file, dataUrl, folder) {
+  function uploadToBucket(file, dataUrl, folder, bucket) {
     if (!isConfigured() || !file || typeof fetch !== "function") {
       return Promise.resolve({ ok: false, reason: "not_ready" });
     }
+    var bucketName = bucket || "business-certs";
     var c = cfg();
     var base = String(c.url).replace(/\/+$/, "");
     var safe = String(file.name || "cert").replace(/[^\w.\-]+/g, "_").slice(-60);
@@ -244,7 +246,7 @@ window.TeaFaiSupabase = (function () {
       : Promise.resolve(file);
     return toBlob
       .then(function (blob) {
-        return fetch(base + "/storage/v1/object/business-certs/" + encodeURI(path), {
+        return fetch(base + "/storage/v1/object/" + bucketName + "/" + encodeURI(path), {
           method: "POST",
           headers: {
             apikey: cfg().anonKey,
@@ -257,7 +259,7 @@ window.TeaFaiSupabase = (function () {
       })
       .then(function (res) {
         return res.ok
-          ? { ok: true, path: "business-certs/" + path }
+          ? { ok: true, path: bucketName + "/" + path }
           : { ok: false, reason: "http_" + res.status };
       })
       .catch(function () {
@@ -278,6 +280,19 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 제품 사진 업로드 (Storage: business-certs 버킷, product-photos 폴더) ---------- */
   function uploadProductPhoto(file, dataUrl) {
     return uploadToBucket(file, dataUrl, "product-photos");
+  }
+
+  /* ---------- 커뮤니티 글 사진 업로드 (Storage: post-photos 공개 버킷) ---------- */
+  function uploadPostPhoto(file, dataUrl) {
+    return uploadToBucket(file, dataUrl, "posts", "post-photos");
+  }
+
+  /* 저장된 사진 경로(post-photos/...)를 공개 주소로 바꿉니다 */
+  function postPhotoUrl(path) {
+    if (!path) return "";
+    var c = cfg();
+    var base = String(c.url || "").replace(/\/+$/, "");
+    return base + "/storage/v1/object/public/" + path;
   }
 
   /* ---------- 새 티백 등록 (스마트렌즈) ---------- */
@@ -519,6 +534,8 @@ window.TeaFaiSupabase = (function () {
     submitShopUpload: submitShopUpload,
     submitMakerProduct: submitMakerProduct,
     uploadProductPhoto: uploadProductPhoto,
+    uploadPostPhoto: uploadPostPhoto,
+    postPhotoUrl: postPhotoUrl,
     postRow: postRow,
     applicationRow: applicationRow
   };
