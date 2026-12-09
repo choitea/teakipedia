@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 6종 + 품종 34종을 한국어·영어·중국어(간체/번체)로 수록
+   · 계열 9종 · 품종 253종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26473,7 +26473,7 @@ window.TEAFaiData = (function () {
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
 });
 
-  /* ── 162종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
+  /* ── 253종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "green-tamaryokucha": {
@@ -28505,7 +28505,7 @@ window.TEAFaiData = (function () {
 
 };
 
-  /* ── 162종 원산지 국가 ── */
+  /* ── 253종 원산지 국가 ── */
   var ORIGIN = {
   "green-tamaryokucha": {
     "ko": "일본",
