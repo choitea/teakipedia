@@ -3334,6 +3334,15 @@ html[lang="zh-TW"] .quiz-q {
   color: #3f5a6b;
 }
 
+.post-type.notice {
+  background: var(--amber);
+  color: #fff8ee;
+}
+
+.post.notice {
+  border-color: var(--amber-light);
+}
+
 .post-stars {
   font-size: 12px;
   letter-spacing: 0.06em;
@@ -3353,6 +3362,13 @@ html[lang="zh-TW"] .quiz-q {
   color: #7a5227;
   border-color: var(--amber-light);
   background: var(--amber-soft);
+}
+
+.post-badge.notice {
+  color: #7a5227;
+  border-color: var(--amber-light);
+  background: var(--amber-soft);
+  font-weight: 700;
 }
 
 .post-subject {
@@ -6978,6 +6994,21 @@ h3 {
 :root[data-theme="dark"] .post-type.question {
   background: #27333d;
   color: #a7c3d4;
+}
+
+:root[data-theme="dark"] .post-type.notice {
+  background: #6b4c22;
+  color: #f5d9ae;
+}
+
+:root[data-theme="dark"] .post.notice {
+  border-color: #6b4c22;
+}
+
+:root[data-theme="dark"] .post-badge.notice {
+  background: #3a2f1e;
+  color: #e7c084;
+  border-color: #6b4c22;
 }
 
 :root[data-theme="dark"] .re-btn.on {

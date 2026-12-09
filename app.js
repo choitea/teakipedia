@@ -4337,15 +4337,84 @@
     return null;
   }
 
+  /* 관리자(소유자) 기기인지 — 공지 작성 권한 판별용.
+     features.js 의 ownerUnlock 이 남긴 source:"owner" 표시를 봅니다. */
+  function isOwnerDevice() {
+    var X = window.TeaFaiExtra;
+    if (X && typeof X.memberState === "function") {
+      var s = X.memberState();
+      if (s) return s.source === "owner";
+    }
+    var raw = storeGet("teafai.member.v1", null);
+    return !!(raw && raw.source === "owner");
+  }
+
+  /* 서버(community_posts)에 올라간 다른 기기의 글 — 어댑터 fetchPosts 로
+     한 번 읽어 로컬 글과 합칩니다. 내 글은 로컬 사본이 우선이라
+     client_id 가 겹치는 서버 사본은 뺍니다. */
+  var remotePosts = [];
+  var remotePostsState = "idle"; /* idle | loading | done */
+  function rowToPost(row) {
+    var type = row.post_type;
+    if (["review", "bag", "question", "notice"].indexOf(type) < 0) type = "review";
+    return {
+      id: String(row.client_id || ""),
+      type: type,
+      rating: row.rating || 0,
+      teaId: row.tea_id || null,
+      bagId: row.teabag_id || null,
+      teaName: row.tea_name || "",
+      nickname: row.nickname || "",
+      body: row.body || "",
+      likes: row.likes || 0,
+      helpful: row.helpful || 0,
+      createdAt: row.created_at ? Date.parse(row.created_at) : 0,
+      remote: true
+    };
+  }
+  function loadRemotePosts() {
+    if (remotePostsState !== "idle") return;
+    if (
+      !(
+        window.TeaFaiSupabase &&
+        typeof window.TeaFaiSupabase.fetchPosts === "function" &&
+        window.TeaFaiSupabase.isConfigured &&
+        window.TeaFaiSupabase.isConfigured()
+      )
+    )
+      return;
+    remotePostsState = "loading";
+    window.TeaFaiSupabase.fetchPosts(100)
+      .then(function (res) {
+        remotePostsState = "done";
+        if (res && res.ok && Array.isArray(res.data)) {
+          var localIds = {};
+          loadPosts().forEach(function (p) {
+            localIds[p.id] = true;
+          });
+          remotePosts = res.data.map(rowToPost).filter(function (p) {
+            return p.id && !localIds[p.id];
+          });
+          renderPostList();
+        }
+      })
+      .catch(function () {
+        remotePostsState = "done";
+      });
+  }
+
   function allPosts() {
-    return SEED_POSTS.concat(loadPosts()).sort(function (a, b) {
-      return (b.createdAt || 0) - (a.createdAt || 0);
-    });
+    return SEED_POSTS.concat(remotePosts)
+      .concat(loadPosts())
+      .sort(function (a, b) {
+        return (b.createdAt || 0) - (a.createdAt || 0);
+      });
   }
 
   function postTypeLabel(type) {
     if (type === "bag") return t("comm.typeBag");
     if (type === "question") return t("comm.typeQ");
+    if (type === "notice") return t("comm.typeNotice");
     return t("comm.typeReview");
   }
 
@@ -4360,7 +4429,9 @@
     }
     var subject = pv("teaName", p.teaName);
     return (
-      '<article class="post" data-post="' +
+      '<article class="post' +
+      (p.type === "notice" ? " notice" : "") +
+      '" data-post="' +
       esc(p.id) +
       '" data-post-id="' +
       esc(p.id) +
@@ -4371,7 +4442,13 @@
       esc(postTypeLabel(p.type)) +
       "</span>" +
       (p.rating ? '<span class="post-stars">' + esc(starsMark(p.rating)) + "</span>" : "") +
-      (p.seed ? '<span class="post-badge">' + esc(t("comm.sample")) + "</span>" : '<span class="post-badge mine">' + esc(t("comm.mine")) + "</span>") +
+      (p.type === "notice"
+        ? '<span class="post-badge notice">' + esc(t("comm.noticeBadge")) + "</span>"
+        : p.seed
+          ? '<span class="post-badge">' + esc(t("comm.sample")) + "</span>"
+          : p.remote
+            ? ""
+            : '<span class="post-badge mine">' + esc(t("comm.mine")) + "</span>") +
       "</div>" +
       (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
       '<p class="post-body">' +
@@ -4411,7 +4488,7 @@
       '">' +
       esc(t("comm.report")) +
       "</button>" +
-      (!p.seed
+      (!p.seed && !p.remote
         ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
         : "") +
       "</div></article>"
@@ -4490,11 +4567,23 @@
     if (renderCommunityGate()) return;
     var list = $("#postList");
     if (!list) return;
+    loadRemotePosts();
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
+      if (p.type === "notice") return true; /* 공지는 필터와 무관하게 항상 보입니다 */
       return commState.filter === "all" || p.type === commState.filter;
     });
+    /* 공지글은 항상 목록 맨 위에 고정합니다 */
+    posts = posts
+      .filter(function (p) {
+        return p.type === "notice";
+      })
+      .concat(
+        posts.filter(function (p) {
+          return p.type !== "notice";
+        })
+      );
     var note = $("#commDemoNote");
     if (note) {
       var server = window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured();
@@ -4543,6 +4632,9 @@
       { id: "bag", name: t("comm.typeBag") },
       { id: "question", name: t("comm.typeQ") }
     ];
+    /* 공지 칩은 관리자(소유자) 기기에서만 보입니다 */
+    if (isOwnerDevice()) items.push({ id: "notice", name: t("comm.typeNotice") });
+    else if (commState.type === "notice") commState.type = "review";
     typeWrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
@@ -4558,7 +4650,7 @@
     });
 
     var ratingField = $("#postRatingField");
-    if (ratingField) ratingField.hidden = commState.type === "question";
+    if (ratingField) ratingField.hidden = commState.type === "question" || commState.type === "notice";
 
     var row = $("#postStarRow");
     if (row) {
@@ -4739,7 +4831,8 @@
           toast(t("comm.required"));
           return;
         }
-        var isQ = commState.type === "question";
+        if (commState.type === "notice" && !isOwnerDevice()) return;
+        var isQ = commState.type === "question" || commState.type === "notice";
         if (!isQ && !commState.rating) {
           toast(t("comm.ratingRequired"));
           return;

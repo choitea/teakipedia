@@ -117,8 +117,8 @@ window.TeaFaiSupabase = (function () {
     var rating = Number(p.rating);
     return {
       client_id: String(p.id || ""),
-      post_type: p.type === "bag" ? "bag" : p.type === "question" ? "question" : "review",
-      rating: p.type === "question" || !rating ? null : Math.max(1, Math.min(5, rating)),
+      post_type: p.type === "bag" ? "bag" : p.type === "question" ? "question" : p.type === "notice" ? "notice" : "review",
+      rating: p.type === "question" || p.type === "notice" || !rating ? null : Math.max(1, Math.min(5, rating)),
       tea_id: p.teaId || null,
       teabag_id: p.bagId || null,
       tea_name: String(p.teaName || "").slice(0, 120) || null,
@@ -281,7 +281,7 @@ window.TeaFaiSupabase = (function () {
   }
 
   /* ---------- 새 티백 등록 (스마트렌즈) ---------- */
-  /* community_posts 는 post_type 이 review|bag|question 만 허용합니다.
+  /* community_posts 는 post_type 이 review|bag|question|notice 를 허용합니다.
      새 티백은 post_type=bag 으로, 본문 첫 줄에 표식을 남겨 구분합니다. */
   function submitTeaBag(entry) {
     var e = entry || {};
