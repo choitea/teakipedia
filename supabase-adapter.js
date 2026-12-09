@@ -435,7 +435,8 @@ window.TeaFaiSupabase = (function () {
     ar: ["إجمالي الزيارات", "اليوم"], fr: ["Visites totales", "Aujourd'hui"],
     ru: ["Всего посещений", "Сегодня"], ind: ["Total kunjungan", "Hari ini"],
     tur: ["Toplam ziyaret", "Bugün"], vi: ["Tổng lượt truy cập", "Hôm nay"],
-    th: ["เข้าชมทั้งหมด", "วันนี้"], ms: ["Jumlah lawatan", "Hari ini"]
+    th: ["เข้าชมทั้งหมด", "วันนี้"], ms: ["Jumlah lawatan", "Hari ini"],
+    de: ["Besuche gesamt", "Heute"]
   };
   function currentLang() {
     var lang = null;
@@ -446,7 +447,8 @@ window.TeaFaiSupabase = (function () {
     ko: "미확인", en: "Unknown", "zh-CN": "未知", "zh-TW": "未知",
     ja: "不明", yue: "未知", hi: "अज्ञात", es: "Desconocido",
     ar: "غير معروف", fr: "Inconnu", ru: "Неизвестно", ind: "Tidak diketahui",
-    tur: "Bilinmiyor", vi: "Không rõ", th: "ไม่ทราบ", ms: "Tidak diketahui"
+    tur: "Bilinmiyor", vi: "Không rõ", th: "ไม่ทราบ", ms: "Tidak diketahui",
+    de: "Unbekannt"
   };
   function countryName(code) {
     if (code === "XX") return UNKNOWN_LABEL[currentLang()] || UNKNOWN_LABEL.en;

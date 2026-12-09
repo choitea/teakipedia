@@ -324,7 +324,7 @@
       '</b><span class="store-sub">' +
       esc(it.sub || "") +
       "</span>" +
-      (it.price ? '<span class="store-price">' + esc(won(it.price)) + "</span>" : "") +
+      (it.price ? '<span class="store-price">' + esc(won(it.price)) + "</span>" : '<span class="store-price unknown">' + esc(t("shop.priceUnknown")) + "</span>") +
       "</span>" +
       '<span class="store-cta">' +
       esc(it.google ? t("store.shopGoogle") : it.paid ? t("store.buy") : t("store.browse")) +

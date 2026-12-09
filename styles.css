@@ -645,8 +645,12 @@ a {
 
 .ring-tea {
   margin-top: 6px;
+  max-width: 200px;
+  margin-left: auto;
+  margin-right: auto;
   font-size: 11.5px;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
+  line-height: 1.7;
   color: var(--muted);
   text-transform: uppercase;
 }
@@ -4089,6 +4093,7 @@ body.modal-open {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  padding-top: 12px;
 }
 
 .store-item {
@@ -4164,6 +4169,11 @@ body.modal-open {
   font-size: 12.5px;
   font-weight: 600;
   color: var(--ink);
+}
+
+.store-price.unknown {
+  font-weight: 400;
+  color: var(--muted);
 }
 
 .store-badge {
