@@ -1251,7 +1251,7 @@ a {
 .star {
   font-size: 25px;
   line-height: 1;
-  color: #ded6c4;
+  color: rgba(222, 214, 196, 0.35);
   padding: 2px 1px;
   transition: color 0.15s, transform 0.15s;
 }

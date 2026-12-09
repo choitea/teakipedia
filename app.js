@@ -4741,7 +4741,7 @@
         }
         var isQ = commState.type === "question";
         if (!isQ && !commState.rating) {
-          toast(t("comm.required"));
+          toast(t("comm.ratingRequired"));
           return;
         }
         var subj = $("#postSubject").value || "";
