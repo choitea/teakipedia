@@ -3528,7 +3528,7 @@ window.TEAFaiI18N = (function () {
     "timer.mute": "通知音",
     "timer.muteOn": "通知音がオンです",
     "timer.muteOff": "通知音がオフです",
-    "timer.ring": "{name} · {steep}煎目",
+    "timer.ring": "{name} · {n}煎目",
     "timer.steep": "{n}煎目",
     "timer.thirdNote": "3煎目以降は10秒ずつ足してください。",
     "state.ready": "準備",
