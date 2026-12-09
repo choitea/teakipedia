@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "nilgiris-tea-auction-slump-2026",
+      "date": "2026-12-08",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/nilgiris-tea-manufacturers-face-mounting-financial-stress-as-auction-prices-fall/article71790180.ece",
+      "title": {
+        "ko": "닐기리 차 제조업체 재정 압박 — 쿠누르 경매 가격 추가 하락",
+        "en": "Nilgiris tea makers under strain as Coonoor auction prices fall further",
+        "zh-CN": "尼尔吉里茶叶制造商承压——库努尔拍卖价格进一步下跌",
+        "zh-TW": "尼爾吉里茶葉製造商承壓——庫努爾拍賣價格進一步下跌",
+        "ja": "ニルギリの茶メーカーが苦境に——クヌール競売で価格がさらに下落",
+        "yue": "尼爾吉里茶葉製造商受壓——庫努爾拍賣價進一步下跌",
+        "hi": "नीलगिरि चाय निर्माताओं पर दबाव — कूनूर नीलामी में कीमतें और गिरीं",
+        "th": "ผู้ผลิตชานิลคีรีเผชิญแรงกดดัน — ราคาประมูลคูนูร์ร่วงลงอีก",
+        "vi": "Các nhà sản xuất trà Nilgiris chịu áp lực — giá đấu giá Coonoor tiếp tục giảm",
+        "ar": "مصنّعو الشاي في نيلغيري تحت الضغط — أسعار مزاد كونور تواصل التراجع",
+        "ind": "Produsen teh Nilgiris tertekan — harga lelang Coonoor makin turun",
+        "de": "Teefabriken in den Nilgiris unter Druck — Preise bei Coonoor-Auktion fallen weiter",
+        "tur": "Nilgiri çay üreticileri baskı altında — Coonoor müzayedesinde fiyatlar düşmeye devam ediyor",
+        "es": "Productores de té de Nilgiris bajo presión: los precios de la subasta de Coonoor siguen cayendo",
+        "fr": "Les fabricants de thé des Nilgiris sous pression — les prix de la vente aux enchères de Coonoor reculent encore",
+        "ms": "Pengeluar teh Nilgiris tertekan — harga lelongan Coonoor terus jatuh",
+        "ru": "Производители чая Нилгири под давлением — цены на аукционе в Кунуре падают дальше"
+      },
+      "summary": {
+        "ko": "인도 닐기리 지역 차 제조업체들이 쿠누르 경매 가격 하락으로 재정 압박이 커지고 있습니다. 최근 경매에서 잎차 230만kg 중 약 110만kg만 팔렸고, 잎차 가격은 kg당 약 147루피에서 140루피로 내렸습니다. 수출업체들은 출하량 증가와 한 대형 수출업체의 이라크 선적 일시 보류를 원인으로 꼽았고, 올해 수출은 지정학적 긴장 탓에 최대 1,700만kg 줄었습니다.",
+        "en": "Tea manufacturers in the Nilgiris face mounting financial pressure after prices fell again at the Coonoor auctions. Of about 2.3 million kg of leaf tea offered, only around 1.1 million kg sold, and leaf prices fell from about 147 to 140 rupees per kg. Exporters blamed higher arrivals and a major exporter temporarily holding back shipments to Iraq, while exports this year are down by as much as 17 million kg amid geopolitical tensions.",
+        "zh-CN": "印度尼尔吉里地区的茶叶制造商在库努尔拍卖价格下跌后面临越来越大的财务压力。最近一次拍卖中，约230万公斤叶茶中仅售出约110万公斤，叶茶价格从每公斤约147卢比跌至140卢比。出口商将原因归结为到货量增加以及一家大型出口商暂时搁置对伊拉克的发货，今年出口则因地缘政治紧张最多减少了1,700万公斤。",
+        "zh-TW": "印度尼爾吉里地區的茶葉製造商在庫努爾拍賣價格下跌後面臨越來越大的財務壓力。最近一次拍賣中，約230萬公斤葉茶中僅售出約110萬公斤，葉茶價格從每公斤約147盧比跌至140盧比。出口商將原因歸結為到貨量增加以及一家大型出口商暫時擱置對伊拉克的出貨，今年出口則因地緣政治緊張最多減少了1,700萬公斤。",
+        "ja": "インド・ニルギリ地方の茶メーカーは、クヌール競売での価格下落により資金繰りの圧力が高まっている。直近の競売では出品された約230万kgの茶葉のうち約110万kgしか売れず、茶葉価格は1kgあたり約147ルピーから140ルピーに下がった。輸出業者は出荷量の増加と大手輸出業者によるイラク向け出荷の一時保留を原因に挙げ、今年の輸出は地政学的緊張の影響で最大1,700万kg減少している。",
+        "yue": "印度尼爾吉里地區嘅茶葉製造商喺庫努爾拍賣價下跌之後，面對愈來愈大嘅財政壓力。最近一次拍賣，約230萬公斤葉茶入面只係賣出約110萬公斤，葉茶價錢由每公斤約147盧比跌到140盧比。出口商話原因係到貨量增加，同埋一間大型出口商暫時押後對伊拉克嘅出貨，而今年出口就因為地緣政治緊張，最多減少咗1,700萬公斤。",
+        "hi": "कूनूर नीलामी में कीमतों में गिरावट के बाद नीलगिरि क्षेत्र के चाय निर्माताओं पर वित्तीय दबाव बढ़ रहा है। हाल की नीलामी में लगभग 23 लाख किलोग्राम पत्ती चाय में से केवल लगभग 11 लाख किलोग्राम बिकी, और पत्ती चाय की कीमत लगभग ₹147 से घटकर ₹140 प्रति किलोग्राम रह गई। निर्यातकों ने अधिक आवक और एक बड़े निर्यातक द्वारा इराक को शिपमेंट अस्थायी रूप से रोके जाने को कारण बताया, जबकि इस साल निर्यात भू-राजनीतिक तनाव के कारण 1.7 करोड़ किलोग्राम तक घटा है।",
+        "th": "ผู้ผลิตชาในเขตนิลคีรีของอินเดียกำลังเผชิญแรงกดดันทางการเงินเพิ่มขึ้น หลังราคาชาตกต่ำในการประมูลที่คูนูร์ ในการประมูลครั้งล่าสุด ชาใบที่นำออกขายราว 2.3 ล้านกิโลกรัม ขายได้เพียงราว 1.1 ล้านกิโลกรัม และราคาชาใบลดลงจากประมาณ 147 รูปี เหลือ 140 รูปีต่อกิโลกรัม ผู้ส่งออกระบุสาเหตุจากปริมาณชาที่เข้าประมูลเพิ่มขึ้น และผู้ส่งออกรายใหญ่รายหนึ่งระงับการส่งออกไปอิรักชั่วคราว ขณะที่การส่งออกปีนี้ลดลงมากถึง 17 ล้านกิโลกรัมจากความตึงเครียดทางภูมิรัฐศาสตร์",
+        "vi": "Các nhà sản xuất trà ở vùng Nilgiris, Ấn Độ đang chịu áp lực tài chính ngày càng lớn sau khi giá trà giảm tại các phiên đấu giá Coonoor. Trong phiên gần nhất, trong khoảng 2,3 triệu kg trà lá được chào bán, chỉ khoảng 1,1 triệu kg được bán, và giá trà lá giảm từ khoảng 147 xuống 140 rupee/kg. Các nhà xuất khẩu cho rằng nguyên nhân là lượng hàng về tăng và một nhà xuất khẩu lớn tạm dừng giao hàng sang Iraq, trong khi xuất khẩu năm nay giảm tới 17 triệu kg do căng thẳng địa chính trị.",
+        "ar": "يواجه مصنّعو الشاي في منطقة نيلغيري بالهند ضغوطًا مالية متزايدة بعد تراجع الأسعار مجددًا في مزادات كونور. ففي أحدث مزاد، بيع نحو 1.1 مليون كغ فقط من أصل نحو 2.3 مليون كغ من الشاي الورقي المعروض، وانخفض سعر الشاي الورقي من نحو 147 إلى 140 روبية للكغ. وعزا المصدّرون ذلك إلى زيادة الكميات الواردة وتوقف أحد كبار المصدّرين مؤقتًا عن الشحن إلى العراق، بينما تراجعت الصادرات هذا العام بما يصل إلى 17 مليون كغ بسبب التوترات الجيوسياسية.",
+        "ind": "Produsen teh di wilayah Nilgiris, India menghadapi tekanan keuangan yang meningkat setelah harga turun lagi dalam lelang Coonoor. Dalam lelang terbaru, dari sekitar 2,3 juta kg teh daun yang ditawarkan, hanya sekitar 1,1 juta kg yang terjual, dan harga teh daun turun dari sekitar 147 menjadi 140 rupee per kg. Para eksportir menyebut penyebabnya adalah meningkatnya pasokan dan penundaan sementara pengiriman ke Irak oleh eksportir besar, sementara ekspor tahun ini turun hingga 17 juta kg akibat ketegangan geopolitik.",
+        "de": "Teehersteller in der indischen Nilgiri-Region geraten nach dem erneuten Preisrückgang bei den Coonoor-Auktionen zunehmend unter finanziellen Druck. Bei der jüngsten Auktion wurden von rund 2,3 Millionen kg angebotenen Blatttees nur etwa 1,1 Millionen kg verkauft; der Preis für Blatttee fiel von rund 147 auf 140 Rupien je kg. Exporteure nannten höhere Anlieferungen und die vorübergehende Zurückhaltung eines großen Exporteurs bei Lieferungen in den Irak als Gründe; die Exporte sind in diesem Jahr wegen geopolitischer Spannungen um bis zu 17 Millionen kg gesunken.",
+        "tur": "Hindistan'ın Nilgiri bölgesindeki çay üreticileri, Coonoor müzayedelerindeki fiyat düşüşünün ardından artan mali baskıyla karşı karşıya. Son müzayedede satışa sunulan yaklaşık 2,3 milyon kg yaprak çayın yalnızca yaklaşık 1,1 milyon kg'ı satıldı ve yaprak çay fiyatı kg başına yaklaşık 147 rupiden 140 rupiye geriledi. İhracatçılar, artan arzı ve büyük bir ihracatçının Irak'a sevkiyatı geçici olarak durdurmasını gerekçe gösterirken, bu yıl ihracat jeopolitik gerilimler nedeniyle 17 milyon kg'a kadar azaldı.",
+        "es": "Los fabricantes de té de la región india de Nilgiris enfrentan una presión financiera creciente tras la caída de los precios en las subastas de Coonoor. En la última subasta, de unos 2,3 millones de kg de té en hoja ofrecidos, solo se vendieron alrededor de 1,1 millones de kg, y el precio del té en hoja bajó de unas 147 a 140 rupias por kg. Los exportadores atribuyeron la caída al aumento de la oferta y a la suspensión temporal de los envíos a Irak por parte de un gran exportador, mientras que las exportaciones de este año han caído hasta 17 millones de kg por las tensiones geopolíticas.",
+        "fr": "Les fabricants de thé de la région indienne des Nilgiris subissent une pression financière croissante après la nouvelle baisse des prix aux enchères de Coonoor. Lors de la dernière vente, sur environ 2,3 millions de kg de thé en feuilles proposés, seuls environ 1,1 million de kg ont été vendus, et le prix du thé en feuilles est passé d'environ 147 à 140 roupies le kg. Les exportateurs invoquent l'augmentation des arrivages et la suspension temporaire des expéditions vers l'Irak par un grand exportateur, tandis que les exportations de cette année ont chuté de jusqu'à 17 millions de kg en raison des tensions géopolitiques.",
+        "ms": "Pengeluar teh di wilayah Nilgiris, India menghadapi tekanan kewangan yang semakin meningkat selepas harga jatuh lagi dalam lelongan Coonoor. Dalam lelongan terkini, daripada kira-kira 2.3 juta kg teh daun yang ditawarkan, hanya kira-kira 1.1 juta kg terjual, dan harga teh daun jatuh daripada kira-kira 147 kepada 140 rupee sekilogram. Pengeksport menyalahkan peningkatan bekalan dan penangguhan sementara penghantaran ke Iraq oleh pengeksport besar, manakala eksport tahun ini susut sehingga 17 juta kg akibat ketegangan geopolitik.",
+        "ru": "Производители чая в индийском регионе Нилгири испытывают растущее финансовое давление после очередного падения цен на аукционах в Кунуре. На последнем аукционе из примерно 2,3 млн кг предложенного листового чая было продано лишь около 1,1 млн кг, а цена листового чая снизилась примерно со 147 до 140 рупий за кг. Экспортёры назвали причинами рост поставок и временную приостановку отгрузок в Ирак крупным экспортёром, а экспорт в этом году из-за геополитической напряжённости сократился на целых 17 млн кг."
+      }
+    },
+    {
       "date": "2026-12-07",
       "id": "china-matcha-overtakes-japan-2026",
       "source": "Matcha Wire",
@@ -43,6 +87,50 @@
         "zh-TW": "中國抹茶佔全球產量70%——出口量首次超過日本"
       },
       "url": "https://matchawire.com/weekly"
+    },
+    {
+      "id": "sakamoto-matcha-us-launch-2026",
+      "date": "2026-12-07",
+      "source": "NOSH",
+      "url": "https://www.nosh.com/pr/2026/12/07/japans-prime-minister-honoured-this-tea-farmer-now-fkro-brings-his-matcha-to-the-us",
+      "title": {
+        "ko": "일본 총리상 수상 사카모토 농장 말차, 미국 출시",
+        "en": "Prime Minister's Award-winning Sakamoto matcha arrives in the US",
+        "zh-CN": "获日本首相奖的坂本农场抹茶登陆美国",
+        "zh-TW": "獲日本首相獎的坂本農場抹茶登陸美國",
+        "ja": "首相賞受賞の坂本農場の抹茶が米国へ",
+        "yue": "攞日本首相獎嘅坂本農場抹茶登陸美國",
+        "hi": "प्रधानमंत्री पुरस्कार विजेता सकामोतो फार्म की माचा अमेरिका में",
+        "th": "มัทฉะฟาร์มซากาโมโตะ เจ้าของรางวัลนายกรัฐมนตรีญี่ปุ่น วางขายในสหรัฐฯ",
+        "vi": "Matcha trang trại Sakamoto đoạt giải Thủ tướng Nhật Bản ra mắt tại Mỹ",
+        "ar": "ماتشا مزرعة ساكاموتو الحائزة جائزة رئيس الوزراء الياباني تصل إلى الولايات المتحدة",
+        "ind": "Matcha pertanian Sakamoto peraih Penghargaan Perdana Menteri Jepang hadir di AS",
+        "de": "Preisträger-Matcha der Sakamoto-Farm kommt in die USA",
+        "tur": "Japonya Başbakanlık Ödüllü Sakamoto çiftliği matchası ABD'de",
+        "es": "El matcha de la granja Sakamoto, ganadora del Premio del Primer Ministro de Japón, llega a EE. UU.",
+        "fr": "Le matcha de la ferme Sakamoto, lauréate du prix du Premier ministre japonais, arrive aux États-Unis",
+        "ms": "Matcha ladang Sakamoto, pemenang Anugerah Perdana Menteri Jepun, tiba di AS",
+        "ru": "Маття фермы Сакамото, лауреата премии премьер-министра Японии, выходит в США"
+      },
+      "summary": {
+        "ko": "FKRO Matcha가 가고시마현 시부시 사카모토 농장의 첫 수확분을 미국에 선보입니다. 사카모토 No.1(세이메이)과 No.2(사에미도리) 각 1,666개 넘버링 틴으로 판매됩니다. 약 4헥타르 규모의 이 농장은 40년 가까이 유기농으로 연 1회 손수확만 해 왔고, 2026년 10월 일본 총리상(차 경영 부문)을 받았습니다. 두 의식용 말차 모두 맷돌로 시간당 30g씩 갈아냅니다.",
+        "en": "FKRO Matcha is bringing the first harvest of the Sakamoto family farm in Shibushi, Kagoshima, to the United States as Sakamoto No.1 (Seimei) and No.2 (Saemidori), each in 1,666 numbered tins. The roughly 10-acre farm, organic for about 40 years and hand-picked once a year, won Japan's Prime Minister's Award for tea farm management in October 2026. Both ceremonial matchas are stone-milled at 30 g an hour.",
+        "zh-CN": "FKRO Matcha将把鹿儿岛县志布志市坂本家族农场的首批采收带到美国，以坂本No.1（Seimei）和No.2（Saemidori）发售，各限量1,666罐编号罐。这座约10英亩的农场坚持有机种植近40年、每年仅手工采摘一次，并于2026年10月获得日本首相奖（茶业经营部门）。两款仪式用抹茶均以石磨每小时30克的速度研磨。",
+        "zh-TW": "FKRO Matcha將把鹿兒島縣志布志市坂本家族農場的首批採收帶到美國，以坂本No.1（Seimei）和No.2（Saemidori）發售，各限量1,666罐編號罐。這座約10英畝的農場堅持有機種植近40年、每年僅手工採摘一次，並於2026年10月獲得日本首相獎（茶業經營部門）。兩款儀式用抹茶均以石磨每小時30克的速度研磨。",
+        "ja": "FKRO Matchaが、鹿児島県志布志市の坂本家農場の初摘みを米国で発売する。坂本No.1（セイメイ）とNo.2（サエミドリ）を各1,666缶のナンバリング缶で販売する。約10エーカーの農場は約40年間有機栽培を続け、年に一度だけ手摘みを行い、2026年10月に日本の首相賞（茶経営部門）を受賞した。2種の儀式用抹茶はいずれも石臼で1時間に30gずつ挽かれている。",
+        "yue": "FKRO Matcha將鹿兒島縣志布志市坂本家族農場嘅首批收成帶到美國，以坂本No.1（Seimei）同No.2（Saemidori）發售，每款限量1,666罐編號罐。呢個約10英畝嘅農場堅持有機種植近40年、每年只係手工採摘一次，並喺2026年10月攞到日本首相獎（茶業經營部門）。兩款儀式用抹茶都係用石磨每小時30克嘅速度磨成。",
+        "hi": "FKRO Matcha कागोशिमा के शिबुशी स्थित सकामोतो परिवार के फार्म की पहली फसल को अमेरिका में सकामोतो No.1 (Seimei) और No.2 (Saemidori) के रूप में ला रहा है, प्रत्येक के 1,666 क्रमांकित टिन। लगभग 10 एकड़ का यह फार्म लगभग 40 वर्षों से जैविक है और साल में एक बार हाथ से चुना जाता है; इसे अक्टूबर 2026 में जापान का प्रधानमंत्री पुरस्कार (चाय फार्म प्रबंधन) मिला। दोनों औपचारिक माचा पत्थर की चक्की से प्रति घंटे 30 ग्राम की दर से पीसी जाती हैं।",
+        "th": "FKRO Matcha นำผลผลิตแรกของฟาร์มตระกูลซากาโมโตะในเมืองชิบูชิ จังหวัดคาโกชิมะ มาจำหน่ายในสหรัฐอเมริกา ในชื่อซากาโมโตะ No.1 (Seimei) และ No.2 (Saemidori) กระป๋องละ 1,666 ใบแบบมีหมายเลข ฟาร์มขนาดราว 10 เอเคอร์แห่งนี้ทำเกษตรอินทรีย์มาเกือบ 40 ปี เก็บเกี่ยวด้วยมือปีละครั้ง และได้รับรางวัลนายกรัฐมนตรีญี่ปุ่นด้านการจัดการฟาร์มชาในเดือนตุลาคม 2026 มัทฉะสำหรับพิธีชงชาทั้งสองชนิดบดด้วยโม่หินในอัตรา 30 กรัมต่อชั่วโมง",
+        "vi": "FKRO Matcha đưa vụ thu hoạch đầu tiên của trang trại gia đình Sakamoto ở Shibushi, Kagoshima, đến Hoa Kỳ với tên gọi Sakamoto No.1 (Seimei) và No.2 (Saemidori), mỗi loại 1.666 hộp đánh số. Trang trại rộng khoảng 10 mẫu Anh này canh tác hữu cơ gần 40 năm, hái tay mỗi năm một lần, và đã đoạt giải Thủ tướng Nhật Bản về quản lý trang trại trà vào tháng 10 năm 2026. Cả hai loại matcha nghi lễ đều được nghiền bằng cối đá với tốc độ 30 g mỗi giờ.",
+        "ar": "تطرح شركة FKRO Matcha أول حصاد لمزرعة عائلة ساكاموتو في شيبوشي، كاغوشيما، في الولايات المتحدة باسم ساكاموتو رقم 1 (Seimei) ورقم 2 (Saemidori)، في علب مرقّمة عددها 1,666 لكل منهما. وتبلغ مساحة المزرعة نحو 10 أفدنة، وهي عضوية منذ نحو 40 عامًا وتُقطف باليد مرة واحدة في السنة، وقد فازت بجائزة رئيس الوزراء الياباني لإدارة مزارع الشاي في أكتوبر 2026. ويُطحن نوعا الماتشا الاحتفاليان بالحجر بمعدل 30 غرامًا في الساعة.",
+        "ind": "FKRO Matcha menghadirkan panen pertama pertanian keluarga Sakamoto di Shibushi, Kagoshima, ke Amerika Serikat sebagai Sakamoto No.1 (Seimei) dan No.2 (Saemidori), masing-masing dalam 1.666 kaleng bernomor. Pertanian seluas sekitar 10 acre ini organik selama hampir 40 tahun dan dipetik dengan tangan setahun sekali, serta memenangkan Penghargaan Perdana Menteri Jepang untuk pengelolaan pertanian teh pada Oktober 2026. Kedua matcha upacara ini digiling dengan batu pada kecepatan 30 g per jam.",
+        "de": "FKRO Matcha bringt die erste Ernte der Familienfarm Sakamoto in Shibushi, Kagoshima, als Sakamoto No.1 (Seimei) und No.2 (Saemidori) in die USA — jeweils in 1.666 nummerierten Dosen. Die rund 10 Acre große Farm wird seit etwa 40 Jahren biologisch bewirtschaftet und nur einmal im Jahr von Hand geerntet; im Oktober 2026 erhielt sie den Preis des japanischen Premierministers für Teefarm-Management. Beide Zeremonien-Matchas werden in Steinmühlen mit 30 g pro Stunde gemahlen.",
+        "tur": "FKRO Matcha, Kagoshima'nın Shibushi kentindeki Sakamoto ailesi çiftliğinin ilk hasadını Sakamoto No.1 (Seimei) ve No.2 (Saemidori) olarak Amerika Birleşik Devletleri'ne getiriyor; her biri 1.666 adet numaralı kutuda satılıyor. Yaklaşık 4 hektarlık çiftlik, yaklaşık 40 yıldır organik tarım yapıyor ve yılda yalnızca bir kez elle toplanıyor; Ekim 2026'da Japonya Başbakanlık Ödülü'nü (çay çiftliği yönetimi) kazandı. Her iki tören matchası da taş değirmende saatte 30 g hızla öğütülüyor.",
+        "es": "FKRO Matcha lleva a Estados Unidos la primera cosecha de la granja familiar Sakamoto, en Shibushi, Kagoshima, como Sakamoto n.º 1 (Seimei) y n.º 2 (Saemidori), cada una en 1.666 latas numeradas. La granja, de unas 10 acres, es orgánica desde hace casi 40 años y se cosecha a mano una sola vez al año; en octubre de 2026 ganó el Premio del Primer Ministro de Japón a la gestión de granjas de té. Ambos matchas ceremoniales se muelen en molino de piedra a 30 g por hora.",
+        "fr": "FKRO Matcha lance aux États-Unis la première récolte de la ferme familiale Sakamoto, à Shibushi, dans la préfecture de Kagoshima, sous les noms Sakamoto n° 1 (Seimei) et n° 2 (Saemidori), chacune en 1 666 boîtes numérotées. La ferme d'environ 10 acres, en agriculture biologique depuis près de 40 ans et récoltée à la main une seule fois par an, a reçu en octobre 2026 le prix du Premier ministre japonais pour la gestion d'une exploitation de thé. Les deux matchas de cérémonie sont moulus à la pierre à raison de 30 g par heure.",
+        "ms": "FKRO Matcha membawa tuaian pertama ladang keluarga Sakamoto di Shibushi, Kagoshima, ke Amerika Syarikat sebagai Sakamoto No.1 (Seimei) dan No.2 (Saemidori), setiap satunya dalam 1,666 tin bernombor. Ladang seluas kira-kira 10 ekar ini mengamalkan pertanian organik selama hampir 40 tahun dan dituai dengan tangan sekali setahun, serta memenangi Anugerah Perdana Menteri Jepun bagi pengurusan ladang teh pada Oktober 2026. Kedua-dua matcha istiadat ini dikisar dengan batu pada kadar 30 g sejam.",
+        "ru": "FKRO Matcha привозит в США первый урожай семейной фермы Сакамото в Сибуси, Кагосима, под названиями Sakamoto No.1 (Seimei) и No.2 (Saemidori) — по 1 666 номерных банок каждого. Ферма площадью около 10 акров около 40 лет ведёт органическое хозяйство и собирается вручную раз в год; в октябре 2026 года она получила премию премьер-министра Японии за управление чайной фермой. Оба церемониальных маття мелются на каменных жерновах со скоростью 30 г в час."
+      }
     },
     {
       "date": "2026-12-05",
@@ -793,6 +881,50 @@
       "url": "https://www.thehindubusinessline.com/economy/agri-business/coonoor-tea-prices-drop-amid-weak-export-demand/article71760362.ece"
     },
     {
+      "id": "chagee-brunei-eighth-market-2026",
+      "date": "2026-11-30",
+      "source": "Tea & Coffee Trade Journal",
+      "url": "https://www.teaandcoffee.net/news/40639/chagee-grows-to-eight-asia-pacific-markets-with-latest-tea-store-opening/",
+      "title": {
+        "ko": "차기, 브루나이 진출로 아시아태평양 8번째 시장 확보",
+        "en": "CHAGEE enters Brunei, its eighth Asia-Pacific market",
+        "zh-CN": "霸王茶姬进军文莱，开拓亚太第八个市场",
+        "zh-TW": "霸王茶姬進軍汶萊，開拓亞太第八個市場",
+        "ja": "CHAGEE、ブルネイ進出でアジア太平洋8番目の市場へ",
+        "yue": "霸王茶姬進軍汶萊，開拓亞太第八個市場",
+        "hi": "CHAGEE ने ब्रुनेई में प्रवेश किया — एशिया-प्रशांत का आठवाँ बाज़ार",
+        "th": "CHAGEE บุกบรูไน ตลาดที่แปดในเอเชียแปซิฟิก",
+        "vi": "CHAGEE tiến vào Brunei, thị trường thứ tám tại châu Á – Thái Bình Dương",
+        "ar": "تشاجي تدخل بروناي، سوقها الثامنة في آسيا والمحيط الهادئ",
+        "ind": "CHAGEE masuk Brunei, pasar kedelapan di Asia-Pasifik",
+        "de": "CHAGEE startet in Brunei — achter Markt im asiatisch-pazifischen Raum",
+        "tur": "CHAGEE Brunei'ye girdi — Asya-Pasifik'teki sekizinci pazarı",
+        "es": "CHAGEE entra en Brunéi, su octavo mercado de Asia-Pacífico",
+        "fr": "CHAGEE entre au Brunéi, son huitième marché d'Asie-Pacifique",
+        "ms": "CHAGEE masuk Brunei, pasaran kelapan di Asia-Pasifik",
+        "ru": "CHAGEE выходит в Бруней — восьмой рынок в Азиатско-Тихоокеанском регионе"
+      },
+      "summary": {
+        "ko": "차기(CHAGEE)가 브루나이에 첫 매장을 열며 아시아태평양 8번째 시장이자 아세안 7번째 시장에 진출했습니다. 창립 9주년을 맞은 이 브랜드는 중화권 밖 매장 약 400개, 전 세계 7,600개 이상의 매장을 운영하고 있으며, 2026년 5월 진출한 한국은 6개월 만에 11개 매장으로 늘었습니다. 10월 서울에서 처음 선보인 새 매장 디자인 'Rooted in Tea'도 공개했습니다.",
+        "en": "CHAGEE has opened its first stores in Brunei, its eighth market in Asia-Pacific and seventh in ASEAN, as the brand marks nine years since its founding. The chain now has nearly 400 stores outside Greater China and more than 7,600 worldwide, including 11 in South Korea, which it entered in May 2026. It also unveiled a new 'Rooted in Tea' store design, first shown in Seoul in October.",
+        "zh-CN": "霸王茶姬在文莱开设首店，成为其在亚太地区的第八个市场、东盟第七个市场，正值品牌创立九周年。该品牌在大中华区以外的门店已近400家，全球门店超过7,600家，其中2026年5月进入的韩国市场半年内已增至11家。品牌还推出了全新门店设计‘Rooted in Tea’，于10月在首尔首次亮相。",
+        "zh-TW": "霸王茶姬在汶萊開設首店，成為其在亞太地區的第八個市場、東盟第七個市場，正值品牌創立九週年。該品牌在大中華區以外的門市已近400家，全球門市超過7,600家，其中2026年5月進入的韓國市場半年內已增至11家。品牌還推出了全新門市設計‘Rooted in Tea’，於10月在首爾首次亮相。",
+        "ja": "CHAGEEがブルネイに初出店し、創業9周年を迎えるなか、アジア太平洋で8番目、ASEANで7番目の市場に進出した。中華圏以外の店舗は約400店、全世界では7,600店を超え、2026年5月に進出した韓国は半年で11店に増えた。10月にソウルで初披露された新店舗デザイン「Rooted in Tea」も発表した。",
+        "yue": "霸王茶姬喺汶萊開咗首間分店，成為佢喺亞太地區第八個市場、東盟第七個市場，啱啱迎來品牌創立九週年。品牌喺大中華區以外嘅分店已經接近400間，全球分店超過7,600間，其中2026年5月進軍嘅韓國市場半年內已經增至11間。品牌亦推出咗全新門市設計「Rooted in Tea」，10月喺首爾首次亮相。",
+        "hi": "CHAGEE ने ब्रुनेई में अपने पहले स्टोर खोले हैं, जो स्थापना के नौ वर्ष पूरे होने पर एशिया-प्रशांत में उसका आठवाँ और आसियान में सातवाँ बाज़ार है। ग्रेटर चीन के बाहर अब उसके लगभग 400 स्टोर हैं और दुनिया भर में 7,600 से अधिक, जिनमें दक्षिण कोरिया के 11 स्टोर शामिल हैं — कोरिया में उसने मई 2026 में प्रवेश किया था। उसने अक्टूबर में सियोल में पहली बार दिखाया गया नया 'Rooted in Tea' स्टोर डिज़ाइन भी पेश किया।",
+        "th": "CHAGEE เปิดร้านแรกในบรูไน กลายเป็นตลาดที่แปดในเอเชียแปซิฟิกและตลาดที่เจ็ดในอาเซียน ในโอกาสครบรอบ 9 ปีของแบรนด์ ขณะนี้มีร้านเกือบ 400 แห่งนอกจีนแผ่นดินใหญ่ และมากกว่า 7,600 แห่งทั่วโลก รวมถึง 11 แห่งในเกาหลีใต้ ซึ่งเปิดตลาดเมื่อเดือนพฤษภาคม 2026 แบรนด์ยังเปิดตัวดีไซน์ร้านใหม่ 'Rooted in Tea' ซึ่งเผยโฉมครั้งแรกที่กรุงโซลในเดือนตุลาคม",
+        "vi": "CHAGEE đã mở các cửa hàng đầu tiên tại Brunei, trở thành thị trường thứ tám của hãng tại châu Á – Thái Bình Dương và thứ bảy tại ASEAN, đúng dịp kỷ niệm 9 năm thành lập. Chuỗi hiện có gần 400 cửa hàng ngoài Trung Quốc đại lục và hơn 7.600 cửa hàng trên toàn thế giới, trong đó có 11 cửa hàng tại Hàn Quốc, thị trường hãng gia nhập từ tháng 5 năm 2026. Hãng cũng giới thiệu thiết kế cửa hàng mới 'Rooted in Tea', ra mắt lần đầu tại Seoul vào tháng 10.",
+        "ar": "افتتحت تشاجي أول متاجرها في بروناي، لتصبح سوقها الثامنة في آسيا والمحيط الهادئ والسابعة في رابطة دول جنوب شرق آسيا (آسيان)، وذلك مع احتفال العلامة بالذكرى التاسعة لتأسيسها. وبات لدى السلسلة نحو 400 متجر خارج الصين الكبرى وأكثر من 7,600 متجر حول العالم، منها 11 متجرًا في كوريا الجنوبية التي دخلتها في مايو 2026. كما كشفت عن تصميم متاجر جديد بعنوان «Rooted in Tea» عُرض لأول مرة في سيول في أكتوبر.",
+        "ind": "CHAGEE telah membuka gerai pertamanya di Brunei, pasar kedelapannya di Asia-Pasifik dan ketujuh di ASEAN, bertepatan dengan sembilan tahun berdirinya merek ini. Jaringan ini kini memiliki hampir 400 gerai di luar Tiongkok Raya dan lebih dari 7.600 gerai di seluruh dunia, termasuk 11 gerai di Korea Selatan, pasar yang dimasukinya pada Mei 2026. CHAGEE juga memperkenalkan desain gerai baru 'Rooted in Tea', yang pertama kali ditampilkan di Seoul pada Oktober.",
+        "de": "CHAGEE hat seine ersten Filialen in Brunei eröffnet — den achten Markt im asiatisch-pazifischen Raum und den siebten in der ASEAN — zum neunten Jahrestag der Marke. Die Kette betreibt inzwischen fast 400 Filialen außerhalb Großchinas und weltweit über 7.600, darunter 11 in Südkorea, wo sie im Mai 2026 gestartet ist. Außerdem stellte sie ein neues Ladendesign namens „Rooted in Tea\" vor, das im Oktober erstmals in Seoul gezeigt wurde.",
+        "tur": "CHAGEE, Brunei'de ilk mağazalarını açarak markanın kuruluşunun dokuzuncu yılında Asya-Pasifik'teki sekizinci, ASEAN'daki yedinci pazarına girdi. Zincirin Büyük Çin dışında yaklaşık 400, dünya genelinde 7.600'ün üzerinde mağazası bulunuyor; Mayıs 2026'da girdiği Güney Kore'deki mağaza sayısı altı ayda 11'e ulaştı. Marka, Ekim ayında Seul'de ilk kez sergilenen 'Rooted in Tea' adlı yeni mağaza tasarımını da tanıttı.",
+        "es": "CHAGEE ha abierto sus primeras tiendas en Brunéi, su octavo mercado en Asia-Pacífico y el séptimo en la ASEAN, al cumplir la marca nueve años desde su fundación. La cadena ya tiene casi 400 tiendas fuera de la Gran China y más de 7.600 en todo el mundo, incluidas 11 en Corea del Sur, mercado al que entró en mayo de 2026. También presentó un nuevo diseño de tienda, «Rooted in Tea», estrenado en Seúl en octubre.",
+        "fr": "CHAGEE a ouvert ses premiers magasins au Brunéi, son huitième marché en Asie-Pacifique et son septième dans l'ASEAN, alors que la marque fête ses neuf ans. La chaîne compte désormais près de 400 magasins hors de la Grande Chine et plus de 7 600 dans le monde, dont 11 en Corée du Sud, marché qu'elle a rejoint en mai 2026. Elle a également dévoilé un nouveau concept de magasin, « Rooted in Tea », présenté pour la première fois à Séoul en octobre.",
+        "ms": "CHAGEE telah membuka kedai pertamanya di Brunei, pasaran kelapannya di Asia-Pasifik dan ketujuh di ASEAN, sempena ulang tahun kesembilan jenama itu. Rangkaian ini kini mempunyai hampir 400 kedai di luar China Raya dan lebih 7,600 kedai di seluruh dunia, termasuk 11 kedai di Korea Selatan, pasaran yang dimasukinya pada Mei 2026. CHAGEE turut memperkenalkan reka bentuk kedai baharu 'Rooted in Tea', yang pertama kali dipamerkan di Seoul pada Oktober.",
+        "ru": "CHAGEE открыла первые магазины в Брунее — это восьмой рынок бренда в Азиатско-Тихоокеанском регионе и седьмой в АСЕАН — в год девятилетия компании. Сейчас у сети почти 400 магазинов за пределами Большого Китая и более 7 600 по всему миру, включая 11 в Южной Корее, куда бренд вышел в мае 2026 года. Компания также представила новый дизайн магазинов «Rooted in Tea», впервые показанный в Сеуле в октябре."
+      }
+    },
+    {
       "id": "india-tea-auction-150",
       "date": "2026-11-29",
       "source": "MySheen",
@@ -1366,6 +1498,6 @@
     }
   ],
   "note": "티키피디아 차 뉴스 — 아침 브리핑에서 출처·날짜를 확인한 소식만 올립니다. 제목·요약은 11개 언어, 원문은 출처 링크로 연결합니다.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "version": 1
 }
