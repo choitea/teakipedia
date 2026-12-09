@@ -5719,6 +5719,8 @@
     L.mountSwitcher($("#langSwitch"), lang, setLang);
     syncLangUI();
     rerender();
+    /* 방문 통계 하단 문구도 새 언어로 다시 채웁니다 */
+    try { if (window.TeaFaiSupabase && window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); } catch (e) {}
     renderBanners();
     syncHeaderHeight();
   }
