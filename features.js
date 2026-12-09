@@ -858,14 +858,25 @@
         taps = 0;
         var code = window.prompt("관리자 코드를 입력하세요");
         if (!code) return;
-        if (code.trim().toLowerCase() === "choitea") {
-          storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
-          if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원 회원으로 고정됩니다.");
-          renderMemberPanel();
-          if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
-        } else if (typeof toast === "function") {
-          toast("코드가 맞지 않습니다.");
+        code = code.trim();
+        var S = window.TeaFaiSupabase;
+        if (!S || typeof S.checkAdminCode !== "function") {
+          if (typeof toast === "function") toast("서버에 연결할 수 없어 관리자 확인을 못 했습니다.");
+          return;
         }
+        S.checkAdminCode(code).then(function (ok) {
+          if (ok) {
+            try {
+              window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
+            } catch (e) {}
+            storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
+            if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원 회원으로 고정됩니다.");
+            renderMemberPanel();
+            if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+          } else if (typeof toast === "function") {
+            toast("코드가 맞지 않습니다.");
+          }
+        });
       });
     } catch (e) {}
   })();

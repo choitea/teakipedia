@@ -4349,6 +4349,43 @@
     return !!(raw && raw.source === "owner");
   }
 
+  /* 관리자 기기에 저장된 관리자 코드(서버 삭제 호출용) */
+  function ownerCodeStored() {
+    try {
+      var raw = window.localStorage.getItem("teafai.owner.v1");
+      var o = raw ? JSON.parse(raw) : null;
+      return o && o.code ? String(o.code) : "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  /* 이 기기에서 쓴 글의 id 목록 — 서버 사본만 남은 내 글을 알아보려고 남깁니다 */
+  function loadMyPostIds() {
+    var v = storeGet("teafai.myposts.v1", []);
+    return Array.isArray(v) ? v : [];
+  }
+  function rememberMyPostId(id) {
+    var ids = loadMyPostIds();
+    if (ids.indexOf(id) < 0) {
+      ids.push(id);
+      storeSet("teafai.myposts.v1", ids.slice(-200));
+    }
+  }
+  function forgetMyPostId(id) {
+    storeSet(
+      "teafai.myposts.v1",
+      loadMyPostIds().filter(function (x) {
+        return x !== id;
+      })
+    );
+  }
+  function isMyPost(p) {
+    if (!p || p.seed) return false;
+    if (!p.remote) return true;
+    return loadMyPostIds().indexOf(p.id) >= 0;
+  }
+
   /* 서버(community_posts)에 올라간 다른 기기의 글 — 어댑터 fetchPosts 로
      한 번 읽어 로컬 글과 합칩니다. 내 글은 로컬 사본이 우선이라
      client_id 가 겹치는 서버 사본은 뺍니다. */
@@ -4494,7 +4531,7 @@
       '">' +
       esc(t("comm.report")) +
       "</button>" +
-      (!p.seed && !p.remote
+      (!p.seed && (isOwnerDevice() || isMyPost(p))
         ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
         : "") +
       "</div></article>"
@@ -4937,6 +4974,7 @@
           var list = loadPosts();
           list.push(post);
           savePosts(list);
+          rememberMyPostId(post.id);
           if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
             window.TeaFaiSupabase.submitPost(post).then(function (res) {
               if (res && res.ok) renderPostList();
@@ -4990,16 +5028,48 @@
         var delBtn = e.target.closest ? e.target.closest("[data-post-del]") : null;
         if (delBtn) {
           var pid = delBtn.getAttribute("data-post-del");
+          var wasRemote = remotePosts.some(function (p) {
+            return p.id === pid;
+          });
           savePosts(
             loadPosts().filter(function (p) {
               return p.id !== pid;
             })
           );
+          forgetMyPostId(pid);
+          hidePost(pid);
           var map2 = loadReactions();
           delete map2[pid];
           saveReactions(map2);
+          var S = window.TeaFaiSupabase;
+          if (wasRemote && isOwnerDevice() && S && typeof S.adminDeletePost === "function") {
+            var code = ownerCodeStored();
+            if (!code) {
+              code = (window.prompt(t("comm.adminCodeAsk")) || "").trim();
+              if (code) {
+                try {
+                  window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
+                } catch (e) {}
+              }
+            }
+            if (code) {
+              S.adminDeletePost(pid, code).then(function (ok) {
+                if (ok) {
+                  remotePosts = remotePosts.filter(function (p) {
+                    return p.id !== pid;
+                  });
+                  renderPostList();
+                  toast(t("comm.deleted"));
+                } else {
+                  toast(t("comm.deleteFail"));
+                }
+              });
+              renderPostList();
+              return;
+            }
+          }
           renderPostList();
-          toast(t("comm.deleted"));
+          toast(wasRemote && !isOwnerDevice() ? t("comm.deleteLocalOnly") : t("comm.deleted"));
         }
       });
     }

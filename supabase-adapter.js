@@ -287,6 +287,25 @@ window.TeaFaiSupabase = (function () {
     return uploadToBucket(file, dataUrl, "posts", "post-photos");
   }
 
+  /* ---------- 관리자 확인·삭제 (서버 함수에서 코드 해시를 대조합니다) ---------- */
+  function checkAdminCode(code) {
+    return request("POST", "rpc/check_admin_code", { p_code: String(code || "") }, null, "return=representation").then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
+  function adminDeletePost(clientId, code) {
+    return request(
+      "POST",
+      "rpc/admin_delete_post",
+      { p_client_id: String(clientId || ""), p_code: String(code || "") },
+      null,
+      "return=representation"
+    ).then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
   /* 저장된 사진 경로(post-photos/...)를 공개 주소로 바꿉니다 */
   function postPhotoUrl(path) {
     if (!path) return "";
@@ -536,6 +555,8 @@ window.TeaFaiSupabase = (function () {
     uploadProductPhoto: uploadProductPhoto,
     uploadPostPhoto: uploadPostPhoto,
     postPhotoUrl: postPhotoUrl,
+    checkAdminCode: checkAdminCode,
+    adminDeletePost: adminDeletePost,
     postRow: postRow,
     applicationRow: applicationRow
   };
