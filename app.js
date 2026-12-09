@@ -1594,7 +1594,7 @@
     var p = item.photo;
     if (!p) return "";
     var tag = p.m === "exact" ? t("photo.exact") : t("photo.family");
-    var artist = p.cr || "Wikimedia Commons";
+    var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "—");
     var lic = p.lu
       ? '<a href="' + esc(p.lu) + '" target="_blank" rel="noopener">' + esc(p.lic || "") + "</a>"
       : esc(p.lic || "");

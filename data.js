@@ -26633,7 +26633,7 @@ window.TEAFaiData = (function () {
     "m": "exact",
     "cr": "unsplash.com",
     "lic": "Unsplash License",
-    "lu": "",
+    "lu": "https://unsplash.com/license",
     "pg": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%B0%B1%EC%83%89-%ED%91%9C%EB%A9%B4%EC%97%90-%EB%85%B9%EC%83%89-%EB%B6%84%EB%A7%90-IlhnN3jikmk"
   },
   "green-jeju": {
@@ -26888,8 +26888,8 @@ window.TEAFaiData = (function () {
     "f": "black-assam-ctc.jpg",
     "m": "exact",
     "cr": "USAGI-WRP",
-    "lic": "CC BY",
-    "lu": "",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0",
     "pg": "https://commons.wikimedia.org/wiki/File:Assam_CTC_Hanamizuki_2009.JPG"
   },
   "black-nilgiri": {
@@ -27450,7 +27450,7 @@ window.TEAFaiData = (function () {
     "m": "family",
     "cr": "Iateasquirrel",
     "lic": "CC BY-SA 3.0",
-    "lu": "",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
     "pg": "https://commons.wikimedia.org/wiki/File:Jin_Fo_Oolong_tea_leaf.jpg"
   },
   "oolong-ceylon":   {
@@ -27458,7 +27458,7 @@ window.TEAFaiData = (function () {
     "m": "family",
     "cr": "Iateasquirrel",
     "lic": "CC BY-SA 3.0",
-    "lu": "",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
     "pg": "https://commons.wikimedia.org/wiki/File:Fo_Shou_Oolong_tea_leaf.jpg"
   },
   "black-chuanhong":   {
