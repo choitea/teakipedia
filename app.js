@@ -4360,6 +4360,29 @@
     }
   }
 
+  /* 닉네임 — 한 번 정하면 이 기기에 고정됩니다. 관리자 기기는 항상 "관리자"로 씁니다 */
+  function savedNickname() {
+    var v = storeGet("teafai.nickname.v1", "");
+    return typeof v === "string" ? v : "";
+  }
+  function effectiveNickname() {
+    if (isOwnerDevice()) return "관리자";
+    return savedNickname();
+  }
+  function applyNicknameLock() {
+    var input = $("#postNick");
+    if (!input) return;
+    var fixed = effectiveNickname();
+    if (fixed) {
+      input.value = fixed;
+      input.readOnly = true;
+      input.classList.add("nick-fixed");
+    } else {
+      input.readOnly = false;
+      input.classList.remove("nick-fixed");
+    }
+  }
+
   /* 이 기기에서 쓴 글의 id 목록 — 서버 사본만 남은 내 글을 알아보려고 남깁니다 */
   function loadMyPostIds() {
     var v = storeGet("teafai.myposts.v1", []);
@@ -4670,6 +4693,7 @@
   function renderPostForm() {
     var typeWrap = $("#postTypeChips");
     if (!typeWrap) return;
+    applyNicknameLock();
     var items = [
       { id: "review", name: t("comm.typeReview") },
       { id: "bag", name: t("comm.typeBag") },
@@ -4927,11 +4951,15 @@
     if (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
-        var nick = ($("#postNick").value || "").trim();
+        var nick = effectiveNickname() || ($("#postNick").value || "").trim();
         var body = ($("#postBody").value || "").trim();
         if (!nick || !body) {
           toast(t("comm.required"));
           return;
+        }
+        if (!isOwnerDevice() && !savedNickname()) {
+          storeSet("teafai.nickname.v1", nick.slice(0, 20));
+          applyNicknameLock();
         }
         if (commState.type === "notice" && !isOwnerDevice()) return;
         var isQ = commState.type === "question" || commState.type === "notice";

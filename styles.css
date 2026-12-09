@@ -3416,6 +3416,11 @@ html[lang="zh-TW"] .quiz-q {
   margin-top: 10px;
 }
 
+#postNick.nick-fixed {
+  background: var(--surface-2, #f3efe4);
+  color: var(--ink-soft, #8a8272);
+}
+
 .photo-preview img {
   display: block;
   width: 100%;
