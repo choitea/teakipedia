@@ -1117,31 +1117,6 @@ a {
   color: var(--ink-soft);
 }
 
-/* 품종별 읽을거리 */
-.reading {
-  margin-top: 6px;
-  padding: 4px 14px 6px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface-2, #f3efe4);
-}
-
-.reading-head {
-  margin: 10px 0 2px;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--ink);
-}
-
-.reading-sec:last-child {
-  border-bottom: 0;
-}
-
-.reading-sec p {
-  line-height: 1.78;
-}
-
 .tags {
   display: flex;
   flex-wrap: wrap;

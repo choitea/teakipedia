@@ -756,7 +756,7 @@
   }
 
   /* ============================================================
-     1. 차 백과 (기본 첫 화면) — 계열 필터 · 320종 이상 · 실물 사진 · 원산지
+     1. 차 백과 (기본 첫 화면) — 계열 필터 · 490종 이상 · 실물 사진 · 원산지
      ============================================================ */
 
   /* ============================================================
@@ -1711,33 +1711,43 @@
   }
 
   /* 품종별 읽을거리 — reading.js 의 한국어 본문. 다른 언어 본문이 준비될 때까지
-     한국어 화면에서만 보여 줍니다(없는 차는 섹션 자체가 없습니다). */
-  function readingHtml(item) {
-    if (lang !== "ko" || item.kind === "group") return "";
+     한국어 화면에서만 보여 줍니다(없는 차는 기존 섹션만 나옵니다).
+     별도 카드로 띄우지 않고 원래 상세 섹션 흐름에 같은 폼으로 섞어 넣으며,
+     기존 필드(이름과 유래·향미 노트)와 겹치는 내용은 한곳으로 합칩니다. */
+  function readingFor(item) {
+    if (lang !== "ko" || item.kind === "group") return null;
     var all = typeof window !== "undefined" ? window.TEAFaiReading : null;
-    var r = all && all[item.id];
-    if (!r) return "";
-    var sections = [
-      ["detail.history", r.history],
-      ["detail.terroir", r.terroir],
-      ["detail.sensory", r.sensory],
-      ["detail.chemistry", r.chemistry],
-      ["detail.anecdote", r.story]
-    ].filter(function (s) {
-      return !!s[1];
-    });
-    if (!sections.length) return "";
-    return (
-      '<div class="reading"><h3 class="reading-head">' +
-      esc(t("detail.reading")) +
-      "</h3>" +
-      sections
-        .map(function (s) {
-          return '<div class="detail reading-sec"><h4>' + esc(t(s[0])) + "</h4><p>" + esc(s[1]) + "</p></div>";
-        })
-        .join("") +
-      "</div>"
-    );
+    return (all && all[item.id]) || null;
+  }
+
+  /* 두 문장이 얼마나 겹치는지 — 글자 두 개 단위 집합의 겹침 비율.
+     읽을거리와 기존 필드가 같은 내용을 반복하는지 가리는 데 씁니다. */
+  function textOverlap(a, b) {
+    function grams(s) {
+      s = (s || "").replace(/[\s.,·~\-—()「」]/g, "");
+      var set = {};
+      for (var i = 0; i + 1 < s.length; i++) set[s.slice(i, i + 2)] = 1;
+      return set;
+    }
+    var A = grams(a);
+    var B = grams(b);
+    var total = 0;
+    var hit = 0;
+    for (var k in A) {
+      total++;
+      if (B[k]) hit++;
+    }
+    return total ? hit / total : 0;
+  }
+
+  /* 기존 짧은 필드를 읽을거리 본문에 합칩니다. 내용이 이미 본문에 녹아 있으면
+     (겹침이 크면) 버리고, 새로운 정보면 앞(prepend)이나 뒤에 한 문장으로 붙입니다. */
+  function mergeInto(body, extra, prepend) {
+    if (!extra) return body || "";
+    if (!body) return extra;
+    if (textOverlap(extra, body) >= 0.35) return body;
+    var e = /[.!?。]$/.test(extra.trim()) ? extra.trim() : extra.trim() + ".";
+    return prepend ? e + " " + body : body + " " + e;
   }
 
   function cardHtml(item) {
@@ -1767,11 +1777,33 @@
         return '<span class="tag">' + esc(v) + "</span>";
       }).join("")]);
     } else {
-      if (item.origin) details.push([t("detail.origin"), item.origin]);
+      /* 읽을거리가 있으면 기존 섹션과 한 흐름으로 합칩니다:
+         산지 → 제다 핵심 → 역사와 문화(이름과 유래 흡수) → 떼루아 →
+         향미와 감각(향미 노트 흡수) → 성분과 화학 → 음식 페어링 →
+         카페인 → 보관 → 우리기 포인트 → 이야기.
+         읽을거리가 없으면 원래 섹션 구성이 그대로 나옵니다. */
+      var rd = readingFor(item);
+      if (item.origin && !(rd && rd.terroir && textOverlap(item.origin, rd.terroir) >= 0.7)) {
+        details.push([t("detail.origin"), item.origin]);
+      }
       if (item.process) details.push([t("detail.process"), item.process]);
-      if (item.story) details.push([t("detail.story"), item.story]);
+      if (rd && rd.history) {
+        var history = item.story && textOverlap(item.story, rd.history + " " + (rd.story || "")) < 0.35
+          ? mergeInto(rd.history, item.story, false)
+          : rd.history;
+        details.push([t("detail.history"), history]);
+      } else if (item.story) {
+        details.push([t("detail.story"), item.story]);
+      }
+      if (rd && rd.terroir) details.push([t("detail.terroir"), rd.terroir]);
+      if (rd && rd.sensory) {
+        details.push([t("detail.sensory"), mergeInto(rd.sensory, item.flavor, true)]);
+      } else if (item.flavor) {
+        details.push([t("detail.flavor"), item.flavor]);
+      }
+      if (rd && rd.chemistry) details.push([t("detail.chemistry"), rd.chemistry]);
     }
-    if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
+    if (isGroup && item.flavor) details.push([t("detail.flavor"), item.flavor]);
     if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
     if (!isGroup && item.caffeine) {
       var cf = item.caffeine;
@@ -1779,6 +1811,7 @@
     }
     if (item.keep) details.push([t("detail.keep"), item.keep]);
     if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
+    if (!isGroup && rd && rd.story) details.push([t("detail.anecdote"), rd.story]);
 
     var detailHtml = details
       .map(function (d) {
@@ -1849,7 +1882,6 @@
       '<div class="tea-more"><div><div class="tea-more-inner">' +
       (isGroup ? "" : teaPhotoHtml(item)) +
       detailHtml +
-      readingHtml(item) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
       (isGroup
         ? ""
