@@ -46574,9 +46574,217 @@ window.TEAFaiData = (function () {
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
 });
 
-  /* ── 255종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
+  /* ── 281종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "oolong-huangmeigui": {
+    "f": "oolong-huangmeigui.jpg",
+    "m": "exact",
+    "cr": "Iateasquirrel",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pg": "https://commons.wikimedia.org/wiki/File:HMG_Oolong_tea_leaf_close.jpg"
+  },
+  "dark-xiaoqinggan": {
+    "f": "dark-xiaoqinggan.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Xiaoqinggan_tea_balls.jpg"
+  },
+  "dark-jingua-gong": {
+    "f": "dark-jingua-gong.jpg",
+    "m": "exact",
+    "cr": "Jason Fasi",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5",
+    "pg": "https://commons.wikimedia.org/wiki/File:Golden_melon.jpg"
+  },
+  "herb-senna": {
+    "f": "herb-senna.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dried_senna_alexandrina_leaf.jpg"
+  },
+  "herb-kuding": {
+    "f": "herb-kuding.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Kuding_tea.jpg"
+  },
+  "herb-hawthorn": {
+    "f": "herb-hawthorn.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dried_hawthorn_slices.jpg"
+  },
+  "herb-bamboo-leaf": {
+    "f": "herb-bamboo-leaf.jpg",
+    "m": "exact",
+    "cr": "François Nguyen",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Bamboo_leaf_tea.jpg"
+  },
+  "green-aracha": {
+    "f": "green-aracha.jpg",
+    "m": "exact",
+    "cr": "User:USAGI-WRP",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Chakan_aracha_kesencha_yabukita_2009.jpg"
+  },
+  "dark-goishicha": {
+    "f": "dark-goishicha.jpg",
+    "m": "exact",
+    "cr": "Asset utilitist",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Goishi-cha_%28tea_leaves_block%29_01.jpg"
+  },
+  "herb-buckwheat": {
+    "f": "herb-buckwheat.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Buckwheat_tea.jpg"
+  },
+  "green-bancha": {
+    "f": "green-bancha.jpg",
+    "m": "exact",
+    "cr": "Difference engine",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Shizuoka_bancha.jpg"
+  },
+  "green-fukamushi": {
+    "f": "green-fukamushi.jpg",
+    "m": "exact",
+    "cr": "FCartegnie",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Snv34502.jpg"
+  },
+  "white-ceylon-silver-tips": {
+    "f": "white-ceylon-silver-tips.jpg",
+    "m": "exact",
+    "cr": "WJ Houtman",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Meepitiya-White_tea-Silver_Tips.jpg"
+  },
+  "herb-jiaogulan": {
+    "f": "herb-jiaogulan.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Gynostemma_tea.jpg"
+  },
+  "green-kukicha": {
+    "f": "green-kukicha.jpg",
+    "m": "exact",
+    "cr": "Difference engine",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Kukicha.jpg"
+  },
+  "green-shincha": {
+    "f": "green-shincha.jpg",
+    "m": "exact",
+    "cr": "Camw",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Shincha-2010.jpg"
+  },
+  "green-trasen": {
+    "f": "green-trasen.jpg",
+    "m": "exact",
+    "cr": "VuThiAnh",
+    "lic": "Public domain",
+    "lu": "https://en.wikipedia.org/wiki/Public_domain",
+    "pg": "https://commons.wikimedia.org/wiki/File:Tra_sen_-_Vietnamese_Lotus_Tea.JPG"
+  },
+  "dark-nuomixiang": {
+    "f": "dark-nuomixiang.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Glutinous_rice_fragrant_Pu%27er.jpg"
+  },
+  "etc-kombucha": {
+    "f": "etc-kombucha.jpg",
+    "m": "exact",
+    "cr": "Nelsnelson",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Kombucha%2C_homemade.jpg"
+  },
+  "green-tianmuhu-baicha": {
+    "f": "green-tianmuhu-baicha.jpg",
+    "m": "exact",
+    "cr": "Walter Grassroot",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E7%9B%AE%E6%B9%96%E7%99%BD%E8%8C%B6_%E6%BA%A7%E9%98%B3%E7%99%BD%E8%8C%B6.jpg"
+  },
+  "herb-lily": {
+    "f": "herb-lily.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dried_lily_tea.jpg"
+  },
+  "herb-honeysuckle": {
+    "f": "herb-honeysuckle.jpg",
+    "m": "exact",
+    "cr": "François Nguyen",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dried_honeysuckle.jpg"
+  },
+  "herb-peach-blossom": {
+    "f": "herb-peach-blossom.jpg",
+    "m": "exact",
+    "cr": "신사임당",
+    "lic": "CC BY 2.0 kr",
+    "lu": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dohwa-cha.jpg"
+  },
+  "green-baimaohou": {
+    "f": "green-baimaohou.jpg",
+    "m": "exact",
+    "cr": "soultea.de /André Helbig",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:White-monkey-gross.jpg"
+  },
+  "herb-calendula": {
+    "f": "herb-calendula.jpg",
+    "m": "exact",
+    "cr": "Rillke",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Calendulae_flos_255043.jpg"
+  },
+  "herb-lemon-slice": {
+    "f": "herb-lemon-slice.jpg",
+    "m": "exact",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Dried_lemon_slices.jpg"
+  },
   "black-sylhet": {
     "f": "black-sylhet.jpg",
     "m": "family",
