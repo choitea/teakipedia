@@ -2691,7 +2691,7 @@ html[lang="zh-TW"] .quiz-q {
 
 /* ---------- 6개 탭 ---------- */
 .tabbar {
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(6, 1fr);
 }
 
 .tab {
@@ -4928,7 +4928,7 @@ body.modal-open {
 
 @media (max-width: 374px) {
   .tabbar {
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
   .tab span {
     font-size: 8.6px;
