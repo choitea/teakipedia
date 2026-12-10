@@ -1660,18 +1660,6 @@ html[lang="zh-TW"] .quiz-q {
 }
 
 /* 계열 구분 머리 */
-.teas-total {
-  grid-column: 1 / -1;
-  margin: 2px 2px 0;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--muted);
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .group-head {
   display: flex;
   align-items: baseline;
