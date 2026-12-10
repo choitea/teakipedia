@@ -9392,7 +9392,7 @@ window.TEAFaiData = (function () {
       group: "green",
       alias: ["가바차", "가바 녹차", "GABA차", "혐기 녹차"],
       h: "巴",
-      hz: "加巴綠茶",
+      hz: "ギャバロン茶",
       hs: "加巴绿茶",
       rom: "GABA Ryokucha",
       sub: "GABA Green Tea",
@@ -9552,7 +9552,7 @@ window.TEAFaiData = (function () {
       group: "green",
       alias: ["쿠키차", "줄기차", "보차", "일본 줄기차"],
       h: "莖",
-      hz: "莖茶",
+      hz: "茎茶",
       hs: "茎茶",
       rom: "Kukicha",
       sub: "Kukicha",
@@ -9952,7 +9952,7 @@ window.TEAFaiData = (function () {
       group: "green",
       alias: ["후카무시 센차", "후카무시", "심증 센차", "깊이 찐 센차"],
       h: "深",
-      hz: "深蒸煎茶",
+      hz: "深蒸し煎茶",
       hs: "深蒸煎茶",
       rom: "Fukamushi Sencha",
       sub: "Fukamushi Sencha",
@@ -37737,6 +37737,8 @@ window.TEAFaiData = (function () {
       if (kt && kt.name) return kt.name;
     }
     if (code === "uk" || code === "ie" || code === "ke" || code === "rw" || code === "za" || code === "us" || code === "au") return tea.sub || tea.rom || "";
+    /* 원산지 언어 표기 — 언어팩을 안 받은 화면에서도 원어명이 나오도록 data.js에 함께 둡니다.
+       (힌디어·태국어 등 언어팩 이름과 같은 값이며, 팩이 로드되면 그쪽이 우선합니다) */
     var NATIVE_NAMES = {
       "black-nuwaraeliya": "නුවර එළිය",
       "black-udapussellawa": "උඩ පුස්සැල්ලාව",
@@ -37750,11 +37752,69 @@ window.TEAFaiData = (function () {
       "herb-saffron": "زعفران",
       "black-sylhet": "실렛",
       "black-lahijan": "라히잔",
-      "oolong-ceylon": "ලංකා ඌලොං"
+      "oolong-ceylon": "ලංකා ඌලොං",
+      "black-darjeeling-first": "दार्जिलिंग फ़र्स्ट फ़्लश",
+      "black-assam": "असम ऑर्थोडॉक्स",
+      "black-assam-ctc": "असम CTC",
+      "black-nilgiri": "नीलगिरि",
+      "blend-masala": "मसाला चाय",
+      "black-sikkim": "टेमी (सिक्किम)",
+      "black-kangra": "कांगड़ा",
+      "black-munnar": "मुन्नार",
+      "herb-chamomile": "البابونج",
+      "herb-hibiscus": "الكركديه",
+      "herb-mate": "Yerba mate",
+      "herb-lavender": "Lavande",
+      "herb-lemongrass": "ชาตะไคร้",
+      "green-thainguyen": "Thai Nguyen",
+      "oolong-thai-doi": "ดอยแม่สลองอู่หลง",
+      "oolong-vietnam-mocchau": "Mộc Châu Ô long",
+      "black-rize": "Rize Çayı",
+      "black-cameron": "Tanah Tinggi Cameron (Teh Hitam)",
+      "black-dooars": "डूअर्स",
+      "blend-thaitea": "ชาเย็น",
+      "blend-moroccan-mint": "شاي النعناع المغاربي",
+      "white-darjeeling": "दार्जिलिंग सफ़ेद चाय",
+      "oolong-darjeeling": "दार्जिलिंग ऊलोंग",
+      "oolong-assam": "असम ऊलोंग",
+      "herb-chicory": "Chicorée",
+      "herb-lemonbalm": "Mélisse",
+      "herb-rosemary": "Romarin",
+      "herb-basil": "मीठी तुलसी (स्वीट बेसिल)",
+      "green-shantuyet": "Trà Shan Tuyết",
+      "herb-ashwagandha": "अश्वगंधा",
+      "herb-moringa": "मोरिंगा",
+      "herb-valerian": "Racine de valériane",
+      "herb-mallow": "Mauve (Mallow)",
+      "herb-orangeblossom": "Fleur d'oranger",
+      "herb-linden": "Tilleul (Linden)",
+      "herb-cornflower": "Bleuet (Cornflower)",
+      "herb-pandanus": "Pandan",
+      "herb-rosehip": "Escaramujo (Rosehip)",
+      "herb-spearmint": "Menthe verte (Spearmint)",
+      "herb-thyme": "Thym",
+      "herb-tulsi": "तुलसी (पवित्र तुलसी)",
+      "herb-fennel": "شاي الشمر",
+      "herb-anise": "شاي اليانسون",
+      "herb-marigold": "Cempasúchil (caléndula mexicana)",
+      "herb-sage": "Adaçayı",
+      "herb-lemonverbena": "Hierbaluisa (verbena de limón)",
+      "herb-fenugreek": "मेथी",
+      "herb-butterflypea": "ดอกอัญชัน",
+      "green-trasen": "Trà sen Tây Hồ",
+      "white-suoi-giang": "Bạch trà Suối Giàng",
+      "white-ceylon-silver-tips": "සිල්වර් ටිප්ස්",
+      "oolong-guranse": "गुराँसे",
+      "oolong-georgian-amber": "ქარვის ჩაი",
+      "green-kolkhida": "კოლხიდა",
+      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") return tea.hs || tea.hz || tea.rom || "";
     if (code === "tw" || code === "hk") return tea.hz || tea.hs || tea.rom || "";
+    if (code === "jp") return tea.hz || tea.rom || "";
+    /* 중국·대만·홍콩·일본이 아닌 원산지는 중국어 표기로 떨어지지 않게 영문 표기를 씁니다 */
+    if (code) return tea.rom || tea.sub || "";
     if (lang === "zh-CN") return tea.hs || tea.hz || tea.rom || "";
     return tea.hz || tea.hs || tea.rom || "";
   }
