@@ -7,6 +7,38 @@ window.TEAFaiDataEs = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Té de Sylhet",
+    "oneLine": "Té del valle de Surma, en Sylhet (Bangladés): profundo, con malta y rojo, el té negro de cada día que se toma como té con leche, doodh cha.",
+    "oxidation": "100%",
+    "ratioNote": "3 g por 200 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "95–100 °C durante 3 minutos, luego 4. Con leche, 4 g y 4–5 minutos.",
+    "origin": "El valle de Surma, en la división de Sylhet, noreste de Bangladés: Sylhet, Moulvibazar, Habiganj y Sunamganj, donde las colinas bajas y las llanuras reúnen la mayoría de los jardines del país.",
+    "process": "Marchitado → enrollado (o triturado CTC) → oxidación → secado → clasificación. El CTC domina en Bangladés, con algo de hoja ortodoxa.",
+    "story": "El té se plantó por primera vez en Chittagong en 1840 (jardín de Kunder, pronto desaparecido); el jardín de Malnichhara, en Sylhet, llegó en 1854 y la producción comercial en 1857. En 1855 se encontró una planta de té silvestre en el montículo de Chandkhani, en Sylhet. Bangladés logró un récord de 102,92 millones de kg en 2023 (93,04 millones en 2024), y 136 de sus 168 jardines están en la región de Sylhet. Más del 95 % se consume en el país.",
+    "flavor": "Licor rojo cobrizo profundo. Malta y grano tostado, una astringencia que agarra y cuerpo espeso; aguanta la leche y el azúcar.",
+    "pairing": "El doodh cha con leche y azúcar, desayunos fritos como paratha y samosa, y curris picantes encajan. La astringencia y el cuerpo sostienen la grasa de la leche y el picante de las especias, y el azúcar redondea. Es un té de fuerza, no de aroma fino.",
+    "brewTip": "95–100 °C durante 3 minutos. Para la leche, 4 g por 200 ml durante 5 minutos y luego la mitad de leche. El doodh cha cuece té y leche juntos, a veces con especias.",
+    "keep": "Cerrar bien y guardar en lugar seco. El CTC pierde aroma rápido y absorbe humedad: consumir en seis meses tras abrir y guardar hermético.",
+    "keywords": "té de sylhet bangladés valle de surma ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Té de Lahijan",
+    "oneLine": "El té de Irán, de Lahijan en la costa del Caspio: más suave y algo más dulce que el té indio, infusionado fuerte en un samovar y aligerado con agua caliente.",
+    "oxidation": "100%",
+    "ratioNote": "3 g por 200 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "90–95 °C durante 3–4 minutos. Al estilo iraní se infusiona fuerte y se aligera con agua caliente.",
+    "origin": "La costa sur del Caspio, en el norte de Irán: la provincia de Gilan (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman y más) y las estribaciones del oeste de Mazandarán. Gilan reúne unas nueve décimas partes de la superficie de té.",
+    "process": "Marchitado → enrollado → oxidación → secado → clasificación, sobre todo en fábricas pequeñas. Domina el té negro ortodoxo, con algo de té verde.",
+    "story": "Un intento en 1882 con semilla india no prosperó; la industria arrancó cuando Kashef al-Saltaneh (Mohammad Mirza), cónsul de Irán en la India, trajo semillas y plántulas hacia 1899–1900 y las plantó en Lahijan. La primera fábrica moderna abrió en Lahijan en 1932. Hoy unos 25.000 hectáreas y más de 55.000 familias producen la cosecha; en el año iraní 1404 (2025) 97.555 toneladas de hoja verde dieron 21.950 de té seco. El té nacional cubre cerca de un cuarto del consumo.",
+    "flavor": "Licor cobrizo claro. Malta suave, astringencia ligera y un dulzor tranquilo al final; más ligero de cuerpo y aroma que el té negro indio.",
+    "pairing": "El té fuerte con azúcar de roca, fruta seca como dátiles e higos, frutos secos y postres como el arroz con leche de azafrán encajan. La astringencia suave y el dulzor se encuentran con el dulzor concentrado de la fruta seca, y el aroma discreto no tapa el postre. Los platos muy especiados superan su fuerza.",
+    "brewTip": "90–95 °C durante 3–4 minutos. Al estilo iraní: el agua hierve en la tetera inferior del samovar y el té se infusiona fuerte arriba; servir un tercio o la mitad y completar con agua caliente. El azúcar de roca suele tenerse en la boca en vez de disolverse.",
+    "keep": "Cerrar bien y guardar en lugar fresco y seco. La hoja es fina y el aroma ligero, así que conviene terminarlo en seis meses tras abrir.",
+    "keywords": "té de lahijan irán gilan caspio samovar",
+  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Un té negro de Fujian cuyos brotes dorados y vellosos se rizan como la garra de un mono: cacao, miel y batata asada sobre un cuerpo suave y redondo.",

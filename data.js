@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 253종을 17개 언어로 수록
+   · 계열 9종 · 품종 255종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -8105,7 +8105,167 @@ window.TEAFaiData = (function () {
         "密封放在陰暗乾燥處。茉莉香會隨時間變淡，開封後最好6個月內喝完。",
         "碧潭飄雪 茉莉 四川 峨眉山 花茶 竹葉青"
       ]
-    }
+    },
+    {
+      id: "black-sylhet",
+      group: "black",
+      alias: ["실렛", "실렛 차", "방글라데시 홍차", "수르마 계곡 홍차"],
+      h: "河",
+      hz: "锡尔赫特",
+      hs: "锡尔赫特",
+      rom: "Sylhet",
+      sub: "Sylhet Tea",
+      t: 95,
+      tr: "95~100℃",
+      l: "3g",
+      w: "200ml",
+      s: [180, 240, 240],
+      ox: 100,
+      ko: [
+        "실렛 홍차",
+        "방글라데시 수르마 계곡 실렛의 차 — 진하고 몰트가 살아 있는 붉은 차로, 우유와 설탕을 넣은 두드 차로 마시는 국민 홍차입니다.",
+        "100%",
+        "200ml에 3g",
+        "2~3회",
+        "95~100도에서 3분, 두 번째 4분. 우유를 넣을 때는 4g으로 4~5분 진하게.",
+        "방글라데시 북동부 실렛주(실렛·물비바자르·하비간지·수남간지)의 수르마 계곡. 낮은 언덕과 평지의 차밭이 나라 차 생산의 대부분을 냅니다.",
+        "위조 → 유념(또는 CTC 분쇄) → 산화 → 건조 → 분류. 방글라데시는 CTC가 주류이고 일부 정통(오서독스) 잎차도 만듭니다.",
+        "1840년 치타공에 처음 차밭이 들어섰고(쿤더 가든, 곧 사라짐), 1854년 실렛 말니차라에 차밭이 서서 1857년부터 상업 생산을 시작했습니다. 1855년에는 실렛 찬드카니 언덕에서 야생 차나무가 발견됐습니다. 2023년 방글라데시는 1억 292만 kg으로 사상 최대를 수확했고(2024년 9,304만 kg), 168개 차밭 가운데 136개가 실렛 지역에 있습니다. 생산량의 95% 이상을 국내에서 마십니다.",
+        "진한 적갈색 수색. 몰트와 구운 곡물 향, 혀를 조이는 떫은맛과 두툼한 바디. 우유와 설탕을 넣어도 맛이 묻히지 않습니다.",
+        "우유와 설탕을 넣은 두드 차, 파라타·사모사 같은 기름진 아침 음식, 매콤한 커리와 잘 맞습니다. 떫은맛과 바디가 우유의 기름기와 향신료를 받쳐 주고 설탕이 단맛을 더합니다. 섬세한 향을 보는 차가 아니라 진하게 마시는 차입니다.",
+        "95~100도에서 3분. 우유를 넣으려면 200ml에 4g을 5분 진하게 우린 뒤 우유를 반쯤 넣습니다. 두드 차는 차와 우유를 함께 끓여 향신료를 더하기도 합니다.",
+        "밀봉해 건조한 곳에. CTC는 향이 빠르고 습기를 잘 먹으므로 개봉 후 6개월 안에 마시고 밀폐 용기에 두세요.",
+        "실렛 홍차 방글라데시 수르마 계곡 CTC 두드차",
+      ],
+      en: [
+        "Sylhet Tea",
+        "Tea from Sylhet in Bangladesh's Surma valley — deep, malty and red, the everyday black tea drunk as milky doodh cha.",
+        "100%",
+        "3 g to 200 ml",
+        "2–3 infusions",
+        "95–100 °C for 3 minutes, then 4. With milk use 4 g and steep 4–5 minutes.",
+        "The Surma valley of Sylhet division in north-east Bangladesh — Sylhet, Moulvibazar, Habiganj and Sunamganj — where low hills and plains hold most of the country's gardens.",
+        "Withering → rolling (or CTC crushing) → oxidation → drying → sorting. CTC dominates in Bangladesh, with some orthodox leaf made as well.",
+        "Tea was first planted at Chittagong in 1840 (Kunder's garden, soon gone), and the Malnichhara garden at Sylhet followed in 1854, with commercial production from 1857. In 1855 a wild tea plant was found on Chandkhani hillock in Sylhet. Bangladesh took a record 102.92 million kg in 2023 (93.04 million in 2024), and 136 of its 168 gardens lie in the Sylhet region. More than 95 percent of the crop is drunk at home.",
+        "A deep coppery red liquor. Malt and toasted grain, a grip of astringency and a thick body; it stands up to milk and sugar.",
+        "Milky, sweet doodh cha, fried breakfasts such as paratha and samosa, and spicy curries all suit it. The grip and body carry the fat of milk and the heat of spice, and sugar rounds it out. It is a tea for strength, not for fine aroma.",
+        "95–100 °C for 3 minutes. For milk, 4 g to 200 ml for 5 minutes, then top with milk. Doodh cha boils tea and milk together, sometimes with spices.",
+        "Seal and keep dry. CTC loses aroma fast and takes up moisture, so finish within six months of opening and store airtight.",
+        "sylhet tea bangladesh surma valley ctc doodh cha",
+      ],
+      "zh-CN": [
+        "锡尔赫特红茶",
+        "孟加拉国苏尔马河谷锡尔赫特的茶——汤色深红、麦芽味浓，是加奶加糖煮成奶茶的国民红茶。",
+        "100%",
+        "200毫升配3克",
+        "2~3泡",
+        "95~100度泡3分钟，第二泡4分钟。加奶时用4克泡4~5分钟。",
+        "孟加拉国东北部锡尔赫特专区（锡尔赫特、毛尔维巴扎尔、哈比甘杰、苏纳姆甘杰）的苏尔马河谷。低丘与平原的茶园占全国产量的大部分。",
+        "萎凋 → 揉捻（或CTC切碎） → 氧化 → 干燥 → 筛分。孟加拉国以CTC为主，也做少量正统工艺的条茶。",
+        "1840年吉大港出现第一片茶园（Kunder茶园，不久荒废），1854年锡尔赫特的马尔尼查拉建园，1857年开始商业生产。1855年在锡尔赫特昌德卡尼小丘发现野生茶树。2023年产量达1亿292万公斤的历史最高（2024年9304万公斤），168个茶园中有136个在锡尔赫特地区。95%以上的茶叶在国内消费。",
+        "深铜红色汤。麦芽与烤谷物香，涩感收紧，汤体厚实；加奶加糖也不失味。",
+        "加奶加糖的奶茶、帕拉塔和萨莫萨等油炸早餐、辛辣咖喱都合适。涩感与厚实的汤体托住奶的油脂和香料的热度，糖再补甜味。这是求浓不求细香的茶。",
+        "95~100度泡3分钟。加奶时200毫升配4克泡5分钟，再兑一半牛奶。奶茶（doodh cha）会把茶与奶一起煮，有时加香料。",
+        "密封置于干燥处。CTC香气散得快、易吸潮，开封后六个月内喝完，放密闭容器。",
+        "锡尔赫特红茶 孟加拉国 苏尔马河谷 CTC 奶茶",
+      ],
+      "zh-TW": [
+        "錫爾赫特紅茶",
+        "孟加拉國蘇爾馬河谷錫爾赫特的茶——湯色深紅、麥芽味濃，是加奶加糖煮成奶茶的國民紅茶。",
+        "100%",
+        "200毫升配3公克",
+        "2~3泡",
+        "95~100度泡3分鐘，第二泡4分鐘。加奶時用4公克泡4~5分鐘。",
+        "孟加拉國東北部錫爾赫特專區（錫爾赫特、毛爾維巴扎爾、哈比甘傑、蘇納姆甘傑）的蘇爾馬河谷。低丘與平原的茶園占全國產量的大部分。",
+        "萎凋 → 揉捻（或CTC切碎） → 氧化 → 乾燥 → 篩分。孟加拉國以CTC為主，也做少量正統工藝的條茶。",
+        "1840年吉大港出現第一片茶園（Kunder茶園，不久荒廢），1854年錫爾赫特的馬爾尼查拉建園，1857年開始商業生產。1855年在錫爾赫特昌德卡尼小丘發現野生茶樹。2023年產量達1億292萬公斤的歷史最高（2024年9304萬公斤），168個茶園中有136個在錫爾赫特地區。95%以上的茶葉在國內消費。",
+        "深銅紅色湯。麥芽與烤穀物香，澀感收緊，湯體厚實；加奶加糖也不失味。",
+        "加奶加糖的奶茶、帕拉塔和薩莫薩等油炸早餐、辛辣咖哩都合適。澀感與厚實的湯體托住奶的油脂和香料的熱度，糖再補甜味。這是求濃不求細香的茶。",
+        "95~100度泡3分鐘。加奶時200毫升配4公克泡5分鐘，再兌一半牛奶。奶茶（doodh cha）會把茶與奶一起煮，有時加香料。",
+        "密封置於乾燥處。CTC香氣散得快、易吸潮，開封後六個月內喝完，放密閉容器。",
+        "錫爾赫特紅茶 孟加拉國 蘇爾馬河谷 CTC 奶茶",
+      ],
+    },
+    {
+      id: "black-lahijan",
+      group: "black",
+      alias: ["라히잔", "이란 홍차", "길란 홍차", "카스피 홍차"],
+      h: "海",
+      hz: "拉希詹",
+      hs: "拉希詹",
+      rom: "Lahijan",
+      sub: "Lahijan Tea",
+      t: 92,
+      tr: "90~95℃",
+      l: "3g",
+      w: "200ml",
+      s: [210, 240, 240],
+      ox: 100,
+      ko: [
+        "라히잔 홍차",
+        "카스피 해 남안 라히잔의 이란 차 — 인도 홍차보다 부드럽고 약간 단맛이 도는 붉은 차로, 사모바르에 진하게 우리고 뜨거운 물로 농도를 맞춥니다.",
+        "100%",
+        "200ml에 3g",
+        "2~3회",
+        "90~95도에서 3~4분. 이란식은 진하게 우린 뒤 뜨거운 물로 희석합니다.",
+        "이란 북부 카스피 해 남안, 길란주(라히잔·랑가루드·아믈라시·루드사르·시아흐칼·푸만 등)와 서부 마잔데란주의 산기슭과 평야. 길란이 재배 면적의 약 90%를 차지합니다.",
+        "위조 → 유념 → 산화 → 건조 → 분류. 소규모 공장이 많고 정통(오서독스) 홍차가 중심이며 녹차도 일부 만듭니다.",
+        "1882년 인도 씨앗으로 처음 재배를 시도했으나 자리를 잡지 못했고, 인도 주재 영사였던 카셰프 오살타네(모하마드 미르자)가 1899~1900년 무렵 씨앗과 묘목을 들여와 라히잔에 심으면서 산업이 시작됐습니다. 1932년 라히잔에 첫 현대식 차 공장이 섰습니다. 지금은 약 2만 5천 ha에서 5만 5천여 농가가 재배하고, 2025년(이란력 1404) 녹엽 9만 7,555t으로 건차 2만 1,950t을 만들었습니다. 국내 생산은 소비의 약 4분의 1을 채웁니다.",
+        "맑은 적갈색 수색. 부드러운 몰트와 가벼운 떫은맛, 끝에 은은한 단맛. 인도 홍차보다 힘이 약하고 향이 온순합니다.",
+        "각설탕과 함께 마시는 진한 차, 대추·무화과 같은 말린 과일, 견과, 사프란 라이스 푸딩 같은 달콤한 디저트와 잘 맞습니다. 부드러운 떫은맛과 단맛이 말린 과일의 농축된 단맛과 이어지고, 향이 강하지 않아 디저트를 덮지 않습니다. 아주 진한 향신료 요리에는 힘이 모자랍니다.",
+        "90~95도에서 3~4분. 이란식은 사모바르 아래 주전자에서 물을 끓이고 위 주전자에 진하게 우려, 잔에 3분의 1~2만 따르고 물로 채웁니다. 각설탕을 차에 적셔 입에 물고 마시는 방식이 흔합니다.",
+        "밀봉해 서늘하고 건조한 곳에. 잎이 가늘고 향이 가벼워 개봉 후 6개월 안에 마시는 편이 좋습니다.",
+        "라히잔 홍차 이란 길란 카스피해 사모바르",
+      ],
+      en: [
+        "Lahijan Tea",
+        "Iran's tea from Lahijan on the Caspian coast — softer and a little sweeter than Indian tea, brewed strong in a samovar and adjusted with hot water.",
+        "100%",
+        "3 g to 200 ml",
+        "2–3 infusions",
+        "90–95 °C for 3–4 minutes. Iranian style is strong, then diluted with hot water.",
+        "The southern Caspian coast of northern Iran: Gilan province (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman and more) and the foothills of western Mazandaran. Gilan holds about nine-tenths of the tea area.",
+        "Withering → rolling → oxidation → drying → sorting, mostly in small factories. Orthodox black tea dominates, with some green tea made as well.",
+        "An 1882 attempt with Indian seed did not take; the industry took hold when Kashef al-Saltaneh (Mohammad Mirza), Iran's consul in India, brought seed and seedlings around 1899–1900 and planted them at Lahijan. The first modern tea factory opened in Lahijan in 1932. Today about 25,000 hectares and more than 55,000 growers produce the crop; in the Iranian year 1404 (2025) 97,555 tonnes of green leaf became 21,950 tonnes of dry tea. Domestic tea covers about a quarter of what Iran drinks.",
+        "A clear coppery liquor. Gentle malt, a light astringency and a quiet sweetness at the end; lighter in body and aroma than Indian black tea.",
+        "Strong tea with rock sugar, dried fruit such as dates and figs, nuts, and desserts like saffron rice pudding pair well. The soft astringency and sweetness meet the concentrated sweetness of dried fruit, and the gentle aroma does not cover a dessert. Very heavily spiced dishes are more than it can carry.",
+        "90–95 °C for 3–4 minutes. Iranian style: water boils in the samovar's lower kettle while tea brews strong in the pot on top; pour a third to a half and top up with hot water. A sugar cube is often held in the mouth rather than stirred in.",
+        "Seal and keep cool and dry. The leaf is fine and light in aroma, so finishing within six months of opening is best.",
+        "lahijan tea iran gilan caspian samovar",
+      ],
+      "zh-CN": [
+        "拉希詹红茶",
+        "伊朗里海南岸拉希詹的茶——比印度红茶柔和、带一点甜，用萨莫瓦壶泡浓后兑热水喝。",
+        "100%",
+        "200毫升配3克",
+        "2~3泡",
+        "90~95度泡3~4分钟。伊朗式泡浓后兑热水。",
+        "伊朗北部里海南岸，吉兰省（拉希詹、朗加鲁德、阿姆拉什、鲁德萨尔、西亚赫卡尔、富曼等）与西马赞德兰省的山麓和平原。吉兰约占种植面积的九成。",
+        "萎凋 → 揉捻 → 氧化 → 干燥 → 筛分，多为小厂。以正统工艺红茶为主，也做少量绿茶。",
+        "1882年用印度茶籽的首次尝试没有成功；曾任驻印度领事的卡谢夫·萨尔塔内（穆罕默德·米尔扎）在1899~1900年前后带回茶籽和茶苗种在拉希詹，产业才站住脚。1932年拉希詹建成第一座现代茶厂。如今约2.5万公顷、5.5万多农户经营茶园；伊朗历1404年（2025年）9万7555吨鲜叶制成2万1950吨干茶，国产茶约占全国消费的四分之一。",
+        "清亮的铜红色汤。柔和的麦芽香、轻涩与尾段的淡淡甜味；比印度红茶体轻、香温。",
+        "配方糖的浓茶、枣和无花果等干果、坚果，以及藏红花米布丁这类甜点都合适。柔和的涩与甜接住干果浓缩的甜，香气不抢甜点。香料极重的菜则显得力不从心。",
+        "90~95度泡3~4分钟。伊朗式：萨莫瓦壶下层烧水，上层壶泡浓，杯中先倒三分之一到一半再兑热水。方糖常含在口中，不搅进茶里。",
+        "密封置于阴凉干燥处。叶片细、香气轻，最好开封后六个月内喝完。",
+        "拉希詹红茶 伊朗 吉兰 里海 萨莫瓦",
+      ],
+      "zh-TW": [
+        "拉希詹紅茶",
+        "伊朗裡海南岸拉希詹的茶——比印度紅茶柔和、帶一點甜，用薩莫瓦壺泡濃後兌熱水喝。",
+        "100%",
+        "200毫升配3公克",
+        "2~3泡",
+        "90~95度泡3~4分鐘。伊朗式泡濃後兌熱水。",
+        "伊朗北部裡海南岸，吉蘭省（拉希詹、朗加魯德、阿姆拉什、魯德薩爾、西亞赫卡爾、富曼等）與西馬贊德蘭省的山麓和平原。吉蘭約占種植面積的九成。",
+        "萎凋 → 揉捻 → 氧化 → 乾燥 → 篩分，多為小廠。以正統工藝紅茶為主，也做少量綠茶。",
+        "1882年用印度茶籽的首次嘗試沒有成功；曾任駐印度領事的卡謝夫·薩爾塔內（穆罕默德·米爾扎）在1899~1900年前後帶回茶籽和茶苗種在拉希詹，產業才站住腳。1932年拉希詹建成第一座現代茶廠。如今約2.5萬公頃、5.5萬多農戶經營茶園；伊朗曆1404年（2025年）9萬7555噸鮮葉製成2萬1950噸乾茶，國產茶約占全國消費的四分之一。",
+        "清亮的銅紅色湯。柔和的麥芽香、輕澀與尾段的淡淡甜味；比印度紅茶體輕、香溫。",
+        "配方糖的濃茶、棗和無花果等乾果、堅果，以及藏紅花米布丁這類甜點都合適。柔和的澀與甜接住乾果濃縮的甜，香氣不搶甜點。香料極重的菜則顯得力不從心。",
+        "90~95度泡3~4分鐘。伊朗式：薩莫瓦壺下層燒水，上層壺泡濃，杯中先倒三分之一到一半再兌熱水。方糖常含在口中，不攪進茶裡。",
+        "密封置於陰涼乾燥處。葉片細、香氣輕，最好開封後六個月內喝完。",
+        "拉希詹紅茶 伊朗 吉蘭 裡海 薩莫瓦",
+      ],
+    },
   ];
 
   /* ---------------- 홈: 기분·상황별 추천 ---------------- */
@@ -8278,6 +8438,9 @@ window.TEAFaiData = (function () {
      시간 t- / 향 a- / 바디 b- / 방식 s- / 카페인 c- / 맛 k- / 배전 r- /
      페어링 p- / 우림 w- / 기분 m-  */
   var TRAITS = {
+    /* 2026-12-10 신규 2종 */
+    "black-sylhet": "t-morning t-afternoon a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "black-lahijan": "t-morning t-afternoon a-malt b-medium k-sweet r-clean s-hot p-dessert p-meal c-high m-cozy",
     "green-tamaryokucha": "t-morning t-afternoon a-grass b-medium k-sweet k-crisp r-clean s-hot w-quick p-meal c-mid m-refresh",
     "oolong-maoxie": "t-afternoon a-floral b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
     "black-kangra": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert p-meal c-high m-calm",
@@ -8398,6 +8561,8 @@ window.TEAFaiData = (function () {
      기존 카페인 특성 태그(c-none/c-low/c-mid/c-high)를 단계로 삼고, 말차·옥로·분말차처럼
      잎째 섭취하거나 농축해 마시는 차는 실제 섭취량에 맞게 단계를 조정했다. */
   var CAFFEINE = {
+    "black-sylhet": ["high", 40, 70],
+    "black-lahijan": ["high", 40, 70],
     "green-tamaryokucha": ["mid", 20, 40],
     "oolong-maoxie": ["mid", 25, 45],
     "green-thainguyen": ["mid", 20, 40],
@@ -26473,9 +26638,25 @@ window.TEAFaiData = (function () {
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
 });
 
-  /* ── 253종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
+  /* ── 255종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "black-sylhet": {
+    "f": "black-sylhet.jpg",
+    "m": "family",
+    "cr": "Teakipedia AI image",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
+  "black-lahijan": {
+    "f": "black-lahijan.jpg",
+    "m": "family",
+    "cr": "Teakipedia AI image",
+    "lic": "",
+    "lu": "",
+    "pg": ""
+  },
   "green-tamaryokucha": {
     "f": "green-tamaryokucha.jpg",
     "m": "exact",
@@ -28505,8 +28686,26 @@ window.TEAFaiData = (function () {
 
 };
 
-  /* ── 253종 원산지 국가 ── */
+  /* ── 255종 원산지 국가 ── */
   var ORIGIN = {
+  "black-sylhet": {
+    "ko": "방글라데시",
+    "en": "Bangladesh",
+    "zh-CN": "孟加拉国",
+    "zh-TW": "孟加拉國",
+    "yue": "孟加拉國",
+    "ja": "バングラデシュ",
+    "code": "bd"
+  },
+  "black-lahijan": {
+    "ko": "이란",
+    "en": "Iran",
+    "zh-CN": "伊朗",
+    "zh-TW": "伊朗",
+    "yue": "伊朗",
+    "ja": "イラン",
+    "code": "ir"
+  },
   "green-tamaryokucha": {
     "ko": "일본",
     "en": "Japan",
@@ -31072,6 +31271,8 @@ window.TEAFaiData = (function () {
       "black-new-vithanakande": "නිව් විතානකන්දේ",
       "black-nepal": "इलाम",
       "herb-saffron": "زعفران",
+      "black-sylhet": "সিলেট",
+      "black-lahijan": "لاهیجان",
       "oolong-ceylon": "ලංකා ඌලොං"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];

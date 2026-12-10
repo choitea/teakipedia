@@ -7,6 +7,38 @@ window.TEAFaiDataFr = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Thé de Sylhet",
+    "oneLine": "Le thé de la vallée de Surma, à Sylhet (Bangladesh) : profond, malté et rouge, le thé noir de tous les jours bu en thé au lait, le doodh cha.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g pour 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "95–100 °C pendant 3 minutes, puis 4. Avec du lait, 4 g et 4 à 5 minutes.",
+    "origin": "La vallée de Surma, dans la division de Sylhet, au nord-est du Bangladesh : Sylhet, Moulvibazar, Habiganj et Sunamganj, où collines basses et plaines réunissent la plupart des jardins du pays.",
+    "process": "Flétrissage → roulage (ou broyage CTC) → oxydation → séchage → tri. Le CTC domine au Bangladesh, avec un peu de feuille orthodoxe.",
+    "story": "Le thé est planté pour la première fois à Chittagong en 1840 (jardin de Kunder, vite disparu) ; le jardin de Malnichhara, à Sylhet, suit en 1854 et la production commerciale en 1857. En 1855, un théier sauvage est découvert sur la butte de Chandkhani, à Sylhet. Le Bangladesh a produit un record de 102,92 millions de kg en 2023 (93,04 millions en 2024), et 136 de ses 168 jardins se trouvent dans la région de Sylhet. Plus de 95 % de la récolte est bue sur place.",
+    "flavor": "Liqueur rouge cuivré profond. Malt et grain grillé, une astringence qui accroche et un corps épais ; il tient face au lait et au sucre.",
+    "pairing": "Le doodh cha au lait et sucré, les petits-déjeuners frits comme le paratha et le samosa, et les currys épicés s'accordent. L'astringence et le corps portent le gras du lait et la chaleur des épices, et le sucre arrondit l'ensemble. C'est un thé de force, pas d'arôme fin.",
+    "brewTip": "95–100 °C pendant 3 minutes. Pour le lait, 4 g pour 200 ml pendant 5 minutes, puis la moitié de lait. Le doodh cha fait bouillir thé et lait ensemble, parfois avec des épices.",
+    "keep": "Fermer hermétiquement et garder au sec. Le CTC perd vite son arôme et prend l'humidité : à consommer dans les six mois après ouverture, en boîte étanche.",
+    "keywords": "thé de sylhet bangladesh vallée de surma ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Thé de Lahijan",
+    "oneLine": "Le thé d'Iran, de Lahijan sur la côte caspienne : plus doux et un peu plus sucré que le thé indien, infusé fort dans un samovar puis allongé à l'eau chaude.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g pour 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "90–95 °C pendant 3 à 4 minutes. À l'iranienne, on infuse fort puis on allonge à l'eau chaude.",
+    "origin": "La côte sud de la Caspienne, au nord de l'Iran : la province de Gilan (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman et d'autres) et les contreforts de l'ouest du Mazandéran. Le Gilan réunit environ neuf dixièmes de la surface de thé.",
+    "process": "Flétrissage → roulage → oxydation → séchage → tri, surtout dans de petites usines. Le thé noir orthodoxe domine, avec un peu de thé vert.",
+    "story": "Une tentative en 1882 avec de la graine indienne n'a pas pris ; la filière s'installe lorsque Kashef al-Saltaneh (Mohammad Mirza), consul d'Iran en Inde, rapporte graines et plants vers 1899–1900 et les plante à Lahijan. La première usine moderne ouvre à Lahijan en 1932. Aujourd'hui environ 25 000 hectares et plus de 55 000 familles produisent la récolte ; en l'an iranien 1404 (2025), 97 555 tonnes de feuille verte ont donné 21 950 tonnes de thé sec. Le thé national couvre environ un quart de la consommation.",
+    "flavor": "Liqueur cuivrée claire. Malt doux, astringence légère et une sucrosité discrète en finale ; plus léger de corps et d'arôme que le thé noir indien.",
+    "pairing": "Le thé fort avec du sucre candi, les fruits secs comme les dattes et les figues, les noix et des desserts comme le riz au lait au safran s'accordent. L'astringence douce et la sucrosité rejoignent la douceur concentrée des fruits secs, et l'arôme discret ne couvre pas le dessert. Les plats très épicés dépassent ses forces.",
+    "brewTip": "90–95 °C pendant 3 à 4 minutes. À l'iranienne : l'eau bout dans la bouilloire inférieure du samovar et le thé infuse fort dans la théière du haut ; verser un tiers à la moitié et compléter à l'eau chaude. Le sucre candi se garde souvent dans la bouche plutôt que dans la tasse.",
+    "keep": "Fermer hermétiquement et garder au frais et au sec. La feuille est fine et l'arôme léger : mieux vaut le finir dans les six mois après ouverture.",
+    "keywords": "thé de lahijan iran gilan caspienne samovar",
+  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Un thé noir du Fujian dont les bourgeons dorés et duveteux se recourbent comme une patte de singe — cacao, miel et patate douce rôtie sur un corps doux et rond.",

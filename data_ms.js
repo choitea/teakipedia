@@ -7,6 +7,38 @@ window.TEAFaiDataMs = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Teh Sylhet",
+    "oneLine": "Teh dari lembah Surma di Sylhet, Bangladesh — pekat, bermalt dan merah; teh hitam harian yang diminum sebagai teh susu doodh cha.",
+    "oxidation": "100%",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "95–100 °C selama 3 minit, kemudian 4 minit. Untuk susu guna 4 g dan bancuh 4–5 minit.",
+    "origin": "Lembah Surma di bahagian Sylhet, timur laut Bangladesh — Sylhet, Moulvibazar, Habiganj dan Sunamganj — tempat bukit rendah dan dataran menampung sebahagian besar ladang teh negara.",
+    "process": "Layu → gulung (atau hancur CTC) → pengoksidaan → kering → asing. CTC mendominasi di Bangladesh, dengan sedikit daun ortodoks.",
+    "story": "Teh mula ditanam di Chittagong pada 1840 (ladang Kunder, tidak lama kemudian hilang), ladang Malnichhara di Sylhet menyusul pada 1854 dan pengeluaran komersial bermula 1857. Pada 1855 pokok teh liar ditemui di bukit Chandkhani, Sylhet. Bangladesh mencatat rekod 102.92 juta kg pada 2023 (93.04 juta kg pada 2024), dan 136 daripada 168 ladang terletak di wilayah Sylhet. Lebih 95 peratus hasilnya diminum di dalam negara.",
+    "flavor": "Likuor merah tembaga pekat. Malt dan bijirin panggang, rasa kelat yang mencengkam dan badan tebal; tetap kuat dengan susu dan gula.",
+    "pairing": "Doodh cha bersusu dan manis, sarapan bergoreng seperti paratha dan samosa, serta kari pedas sesuai. Rasa kelat dan badan menahan lemak susu dan kepedasan rempah, gula melengkapkan manisnya. Ini teh untuk kekuatan, bukan untuk aroma halus.",
+    "brewTip": "95–100 °C selama 3 minit. Untuk susu, 4 g untuk 200 ml selama 5 minit kemudian tambah separuh susu. Doodh cha merebus teh dan susu bersama, kadangkala dengan rempah.",
+    "keep": "Simpan rapat di tempat kering. CTC cepat hilang aroma dan menyerap lembap, jadi habiskan dalam enam bulan selepas dibuka dan simpan dalam bekas kedap udara.",
+    "keywords": "teh sylhet bangladesh lembah surma ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Teh Lahijan",
+    "oneLine": "Teh Iran dari Lahijan di pantai Kaspia — lebih lembut dan sedikit lebih manis daripada teh India, dibancuh pekat dalam samovar kemudian dicairkan dengan air panas.",
+    "oxidation": "100%",
+    "ratioNote": "3 g untuk 200 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "90–95 °C selama 3–4 minit. Gaya Iran dibancuh pekat lalu dicairkan dengan air panas.",
+    "origin": "Pantai selatan Kaspia di utara Iran: wilayah Gilan (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman dan lain-lain) serta kaki bukit Mazandaran barat. Gilan merangkumi kira-kira sembilan persepuluh kawasan teh.",
+    "process": "Layu → gulung → pengoksidaan → kering → asing, kebanyakannya di kilang kecil. Teh hitam ortodoks mendominasi, sedikit teh hijau juga dibuat.",
+    "story": "Percubaan 1882 dengan benih India tidak berjaya; industri bermula apabila Kashef al-Saltaneh (Mohammad Mirza), konsul Iran di India, membawa benih dan anak pokok sekitar 1899–1900 lalu menanamnya di Lahijan. Kilang teh moden pertama dibuka di Lahijan pada 1932. Kini kira-kira 25,000 hektar dan lebih 55,000 keluarga menanamnya; pada tahun Iran 1404 (2025) 97,555 tan daun segar menjadi 21,950 tan teh kering. Teh dalam negara menampung kira-kira satu perempat penggunaan Iran.",
+    "flavor": "Likuor tembaga jernih. Malt lembut, rasa kelat ringan dan manis tenang di hujung; lebih ringan badan dan aroma daripada teh hitam India.",
+    "pairing": "Teh pekat dengan gula batu, buah kering seperti kurma dan tin, kacang, dan pencuci mulut seperti puding beras safron sesuai. Rasa kelat lembut dan manisnya bertemu manis pekat buah kering, dan aromanya tenang tidak menutup pencuci mulut. Hidangan berempah sangat kuat melebihi kemampuannya.",
+    "brewTip": "90–95 °C selama 3–4 minit. Gaya Iran: air mendidih di cerek bawah samovar dan teh dibancuh pekat di teko atas; tuang satu pertiga hingga separuh lalu penuhkan dengan air panas. Gula batu biasanya disimpan di mulut, bukan dikacau ke dalam teh.",
+    "keep": "Simpan rapat di tempat sejuk dan kering. Daunnya halus dan aromanya ringan, jadi elok dihabiskan dalam enam bulan selepas dibuka.",
+    "keywords": "teh lahijan iran gilan kaspia samovar",
+  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Teh hitam dari Fujian yang pucuk emas berbulu halusnya melengkung seperti tapak tangan monyet — koko, madu dan keledek panggang di atas rasa yang lembut dan bulat.",

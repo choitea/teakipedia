@@ -7,6 +7,38 @@ window.TEAFaiDataVi = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Trà Sylhet",
+    "oneLine": "Trà từ thung lũng Surma ở Sylhet, Bangladesh — đậm, nhiều mạch nha và đỏ, loại trà đen uống mỗi ngày dưới dạng sữa trà doodh cha.",
+    "oxidation": "100%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "2–3 lần",
+    "steepBasis": "95–100 °C trong 3 phút, lần hai 4 phút. Nếu pha sữa dùng 4 g, hãm 4–5 phút.",
+    "origin": "Thung lũng Surma thuộc tỉnh Sylhet, đông bắc Bangladesh (Sylhet, Moulvibazar, Habiganj, Sunamganj), nơi đồi thấp và đồng bằng giữ phần lớn đồn điền của cả nước.",
+    "process": "Héo → vò (hoặc nghiền CTC) → oxy hóa → sấy → phân loại. Bangladesh chủ yếu dùng CTC, có làm một ít lá orthodox.",
+    "story": "Năm 1840 trà được trồng lần đầu ở Chittagong (vườn Kunder, chẳng bao lâu thì mất), năm 1854 có vườn Malnichhara ở Sylhet và từ 1857 bắt đầu sản xuất thương mại. Năm 1855 phát hiện cây trà hoang trên đồi Chandkhani ở Sylhet. Năm 2023 Bangladesh đạt kỷ lục 102,92 triệu kg (2024: 93,04 triệu kg), và 136 trong 168 đồn điền nằm ở vùng Sylhet. Hơn 95% sản lượng được uống trong nước.",
+    "flavor": "Nước màu đỏ đồng đậm. Mạch nha và ngũ cốc rang, vị chát siết lưỡi và thân trà dày; thêm sữa và đường vẫn không mất vị.",
+    "pairing": "Sữa trà ngọt doodh cha, bữa sáng chiên như paratha và samosa, và cà ri cay đều hợp. Vị chát và thân trà đỡ chất béo của sữa và độ cay của gia vị, đường làm tròn vị. Đây là trà uống đậm, không phải để thưởng hương.",
+    "brewTip": "95–100 °C trong 3 phút. Muốn pha sữa, dùng 4 g cho 200 ml, hãm 5 phút rồi thêm nửa sữa. Doodh cha đun trà và sữa cùng nhau, đôi khi thêm gia vị.",
+    "keep": "Đậy kín, để nơi khô. CTC mất hương nhanh và hút ẩm, nên dùng hết trong sáu tháng sau khi mở và giữ trong hộp kín.",
+    "keywords": "trà sylhet bangladesh thung lũng surma ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Trà Lahijan",
+    "oneLine": "Trà của Iran từ Lahijan bên bờ Caspian — mềm và hơi ngọt hơn trà Ấn Độ, hãm đậm trong samovar rồi pha loãng bằng nước nóng.",
+    "oxidation": "100%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "2–3 lần",
+    "steepBasis": "90–95 °C trong 3–4 phút. Kiểu Iran hãm đậm rồi pha nước nóng.",
+    "origin": "Bờ nam Caspian ở bắc Iran: tỉnh Gilan (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman…) và chân đồi tây Mazandaran. Gilan chiếm khoảng chín phần mười diện tích trà.",
+    "process": "Héo → vò → oxy hóa → sấy → phân loại, phần lớn ở xưởng nhỏ. Trà đen orthodox là chính, có làm một ít trà xanh.",
+    "story": "Năm 1882 trồng thử bằng hạt Ấn Độ không thành; ngành chỉ đứng vững khi Kashef al-Saltaneh (Mohammad Mirza), lãnh sự Iran tại Ấn Độ, mang hạt và cây giống về khoảng 1899–1900 và trồng tại Lahijan. Năm 1932 nhà máy trà hiện đại đầu tiên mở ở Lahijan. Nay khoảng 25.000 ha với hơn 55.000 hộ trồng; năm Iran 1404 (2025) 97.555 tấn lá tươi cho 21.950 tấn trà khô. Trà trong nước đáp ứng khoảng một phần tư lượng tiêu thụ.",
+    "flavor": "Nước màu đồng trong. Mạch nha nhẹ, vị chát mềm và hậu ngọt dịu; thân và hương nhẹ hơn trà đen Ấn Độ.",
+    "pairing": "Trà đậm với đường phèn, hoa quả khô như chà là và sung, hạt, và món ngọt như cơm sữa nghệ tây đều hợp. Vị chát mềm và ngọt gặp vị ngọt đậm của quả khô, hương nhẹ không lấp món tráng miệng. Món nhiều gia vị quá sức với trà.",
+    "brewTip": "90–95 °C trong 3–4 phút. Kiểu Iran: nước sôi ở ấm dưới của samovar, trà hãm đậm ở ấm trên; rót một phần ba đến một nửa rồi châm nước nóng. Thường ngậm đường phèn thay vì khuấy vào trà.",
+    "keep": "Đậy kín, để nơi mát khô. Lá mịn và hương nhẹ, nên dùng hết trong sáu tháng sau khi mở.",
+    "keywords": "trà lahijan iran gilan caspian samovar",
+  },
   "black-jinmaohou": {
     "name": "Kim Mao Hầu (Jin Mao Hou – Golden Monkey)",
     "oneLine": "Trà đen Phúc Kiến với những búp trà vàng phủ lông tơ xoăn như bàn tay khỉ — ca cao, mật ong và khoai lang nướng trên nền vị mềm mại, tròn trịa.",

@@ -7,6 +7,38 @@ window.TEAFaiDataTur = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Sylhet Çayı",
+    "oneLine": "Bangladeş'in Surma vadisindeki Sylhet'in çayı — koyu, maltlı ve kırmızı; sütlü şekerli 'doodh cha' olarak her gün içilen siyah çay.",
+    "oxidation": "%100",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "95–100 °C'de 3 dakika, sonra 4 dakika. Süt için 4 g ile 4–5 dakika.",
+    "origin": "Bangladeş'in kuzeydoğusundaki Sylhet bölümünün Surma vadisi: Sylhet, Moulvibazar, Habiganj ve Sunamganj. Alçak tepeler ve ovalar ülkenin bahçelerinin çoğunu taşır.",
+    "process": "Soldurma → kıvırma (veya CTC kırma) → oksidasyon → kurutma → tasnif. Bangladeş'te CTC ağırlıklıdır, bir miktar ortodoks yaprak da üretilir.",
+    "story": "Çay ilk kez 1840'ta Chittagong'da dikildi (Kunder bahçesi, kısa sürede kayboldu); 1854'te Sylhet'teki Malnichhara bahçesi kuruldu ve 1857'den itibaren ticari üretim başladı. 1855'te Sylhet'in Chandkhani tepesinde yabani çay bitkisi bulundu. Bangladeş 2023'te rekor 102,92 milyon kg (2024'te 93,04 milyon kg) üretti ve 168 bahçenin 136'sı Sylhet bölgesindedir. Ürünün yüzde 95'inden fazlası ülke içinde içilir.",
+    "flavor": "Koyu bakır kırmızısı dem. Malt ve kavrulmuş tahıl, dili tutan burukluk ve kalın gövde; süt ve şekerle de tadını korur.",
+    "pairing": "Sütlü şekerli doodh cha, paratha ve samosa gibi kızarmış kahvaltılar ve baharatlı köriler iyi gider. Burukluk ve gövde sütün yağını ve baharatın sıcaklığını taşır, şeker tatlılığı tamamlar. İnce aromalı değil, kuvvetli içilen bir çaydır.",
+    "brewTip": "95–100 °C'de 3 dakika. Süt için 200 ml'ye 4 g, 5 dakika demleyip yarısı kadar süt ekleyin. Doodh cha'da çay ve süt birlikte kaynatılır, bazen baharat eklenir.",
+    "keep": "Ağzı kapalı, kuru yerde saklayın. CTC aromasını çabuk yitirir ve nem çeker; açtıktan sonra altı ay içinde tüketin ve hava geçirmez kapta tutun.",
+    "keywords": "sylhet çayı bangladeş surma vadisi ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Lahican Çayı",
+    "oneLine": "İran'ın Hazar kıyısındaki Lahican çayı — Hint çayından daha yumuşak ve biraz daha tatlı; semaverde koyu demlenip sıcak suyla açılır.",
+    "oxidation": "%100",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "90–95 °C'de 3–4 dakika. İran usulü koyu demlenip sıcak suyla açılır.",
+    "origin": "Kuzey İran'ın güney Hazar kıyısı: Gilan eyaleti (Lahican, Langarud, Amlaş, Rudsar, Siahkel, Fumen ve daha fazlası) ile batı Mazenderan'ın etekleri. Gilan, çay alanının yaklaşık onda dokuzunu tutar.",
+    "process": "Soldurma → kıvırma → oksidasyon → kurutma → tasnif, çoğunlukla küçük fabrikalarda. Ortodoks siyah çay ağırlıklı, bir miktar yeşil çay da yapılır.",
+    "story": "1882'de Hint tohumuyla yapılan deneme tutmadı; sektör, Hindistan'da İran başkonsolosu olan Kaşifü's-Saltana'nın (Muhammed Mirza) 1899–1900 civarında tohum ve fidan getirip Lahican'a dikmesiyle kuruldu. 1932'de Lahican'da ilk modern çay fabrikası açıldı. Bugün yaklaşık 25.000 hektarda 55.000'den fazla üretici ailesi çay yetiştiriyor; İran takvimi 1404'te (2025) 97.555 ton yaş yaprak 21.950 ton kuru çay oldu. Yerli üretim, İran'ın tüketiminin yaklaşık dörtte birini karşılıyor.",
+    "flavor": "Açık bakır kırmızısı dem. Yumuşak malt, hafif burukluk ve sonunda sakin bir tatlılık; Hint siyah çayından daha hafif gövdeli ve daha yumuşak kokulu.",
+    "pairing": "Kesme şekerle koyu çay, hurma ve incir gibi kuru meyveler, kuruyemiş ve safranlı sütlaç gibi tatlılar iyi gider. Yumuşak burukluk ve tatlılık kuru meyvenin yoğun tatlılığıyla buluşur, hafif koku tatlıyı örtmez. Çok ağır baharatlı yemekler ise gücünü aşar.",
+    "brewTip": "90–95 °C'de 3–4 dakika. İran usulü: semaverin alt çaydanlığında su kaynar, üst demlikte çay koyu demlenir; bardağa üçte bir ile yarısı kadar doldurup sıcak suyla tamamlayın. Kesme şeker genelde çaya atılmaz, ağızda tutulur.",
+    "keep": "Ağzı kapalı, serin ve kuru yerde saklayın. Yaprak ince ve kokusu hafif olduğu için açtıktan sonra altı ay içinde tüketmek en iyisidir.",
+    "keywords": "lahican çayı iran gilan hazar semaver",
+  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Altın tüylü tomurcukları bir maymun pençesi gibi kıvrılan bir Fujian siyah çayı — yumuşak, dolgun gövdenin üzerinde kakao, bal ve közlenmiş tatlı patates.",

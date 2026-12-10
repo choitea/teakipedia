@@ -7,6 +7,38 @@ window.TEAFaiDataDe = (function () {
   "use strict";
 
   var TEAS = {
+  "black-sylhet": {
+    "name": "Sylhet-Tee",
+    "oneLine": "Tee aus dem Surma-Tal in Sylhet, Bangladesch — tief, malzig und rot; der Alltagsschwarztee, der als Milchtee „Doodh Cha“ getrunken wird.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g auf 200 ml",
+    "rounds": "2–3 Aufgüsse",
+    "steepBasis": "95–100 °C 3 Minuten, dann 4. Mit Milch 4 g und 4–5 Minuten.",
+    "origin": "Das Surma-Tal in der Division Sylhet im Nordosten Bangladeschs — Sylhet, Moulvibazar, Habiganj und Sunamganj — wo niedrige Hügel und Ebenen die meisten Gärten des Landes tragen.",
+    "process": "Welken → Rollen (oder CTC-Schneiden) → Oxidation → Trocknen → Sortieren. In Bangladesch dominiert CTC, etwas orthodoxes Blatt wird ebenfalls gemacht.",
+    "story": "Tee wurde 1840 erstmals in Chittagong gepflanzt (Kunders Garten, bald verschwunden); der Garten Malnichhara in Sylhet folgte 1854, die kommerzielle Produktion 1857. 1855 fand man auf dem Chandkhani-Hügel in Sylhet eine wild wachsende Teepflanze. Bangladesch erntete 2023 den Rekord von 102,92 Mio. kg (2024: 93,04 Mio. kg), und 136 der 168 Gärten liegen in der Region Sylhet. Über 95 Prozent werden im Land getrunken.",
+    "flavor": "Tiefe kupferrote Tasse. Malz und geröstetes Korn, ein Griff von Adstringenz und voller Körper; Milch und Zucker machen ihm nichts aus.",
+    "pairing": "Doodh Cha mit Milch und Zucker, frittierte Frühstücke wie Paratha und Samosa sowie scharfe Currys passen. Griff und Körper tragen das Fett der Milch und die Schärfe der Gewürze, Zucker rundet ab. Ein Tee der Kraft, nicht des feinen Aromas.",
+    "brewTip": "95–100 °C 3 Minuten. Für Milch 4 g auf 200 ml 5 Minuten ziehen lassen, dann zur Hälfte mit Milch auffüllen. Für Doodh Cha werden Tee und Milch zusammen gekocht, manchmal mit Gewürzen.",
+    "keep": "Dicht verschlossen trocken lagern. CTC verliert schnell sein Aroma und zieht Feuchtigkeit; innerhalb von sechs Monaten nach dem Öffnen aufbrauchen und luftdicht halten.",
+    "keywords": "sylhet-tee bangladesch surma-tal ctc doodh cha",
+  },
+  "black-lahijan": {
+    "name": "Lahijan-Tee",
+    "oneLine": "Irans Tee aus Lahijan an der Kaspiküste — weicher und etwas süßer als indischer Tee, im Samowar stark aufgebrüht und mit heißem Wasser gestreckt.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g auf 200 ml",
+    "rounds": "2–3 Aufgüsse",
+    "steepBasis": "90–95 °C 3–4 Minuten. Iranisch wird stark aufgebrüht und dann mit heißem Wasser gestreckt.",
+    "origin": "Die Südküste des Kaspischen Meeres im Nordiran: die Provinz Gilan (Lahijan, Langarud, Amlash, Rudsar, Siahkal, Fuman und mehr) sowie die Vorberge des westlichen Mazandaran. Gilan umfasst etwa neun Zehntel der Teefläche.",
+    "process": "Welken → Rollen → Oxidation → Trocknen → Sortieren, meist in kleinen Fabriken. Orthodoxer Schwarztee dominiert, etwas Grüntee wird ebenfalls gemacht.",
+    "story": "Ein Versuch von 1882 mit indischem Saatgut blieb ohne Erfolg; die Branche entstand, als Kaschef os-Saltane (Mohammad Mirza), Irans Konsul in Indien, um 1899–1900 Saatgut und Setzlinge mitbrachte und in Lahijan pflanzte. 1932 eröffnete in Lahijan die erste moderne Teefabrik. Heute bauen rund 25.000 Hektar und über 55.000 Familien den Tee an; im iranischen Jahr 1404 (2025) wurden aus 97.555 t grünem Blatt 21.950 t trockener Tee. Die eigene Ernte deckt etwa ein Viertel des Verbrauchs.",
+    "flavor": "Klare kupferrote Tasse. Sanftes Malz, leichte Adstringenz und eine stille Süße im Abgang; leichter in Körper und Aroma als indischer Schwarztee.",
+    "pairing": "Kräftiger Tee mit Kandiszucker, Trockenfrüchte wie Datteln und Feigen, Nüsse und Nachspeisen wie Safran-Milchreis passen. Die sanfte Adstringenz und Süße treffen die konzentrierte Süße der Trockenfrüchte, und das leise Aroma deckt den Nachtisch nicht zu. Sehr stark gewürzte Gerichte überfordern ihn.",
+    "brewTip": "90–95 °C 3–4 Minuten. Iranisch: Wasser kocht im unteren Kessel des Samowars, der Tee zieht oben stark; ein Drittel bis die Hälfte eingießen und mit heißem Wasser auffüllen. Kandiszucker wird oft im Mund gehalten statt umgerührt.",
+    "keep": "Dicht verschlossen kühl und trocken lagern. Das Blatt ist fein und das Aroma leicht, daher am besten innerhalb von sechs Monaten nach dem Öffnen trinken.",
+    "keywords": "lahijan-tee iran gilan kaspisches meer samowar",
+  },
   "green-longjing": {
     "name": "Longjing vom Westsee",
     "oneLine": "Chinas berühmtester grüner Tee, einst der Liebling eines Kaisers — flache, im Wok geröstete Blätter mit Noten von gerösteter Bohne und Kastanie über einer klaren Süße.",
