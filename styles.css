@@ -80,10 +80,8 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(247, 243, 235, 0.9);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(229, 221, 203, 0.85);
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
 }
 
 .brand {
@@ -1367,9 +1365,7 @@ a {
   z-index: 50;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  background: rgba(255, 253, 248, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: var(--paper-2);
   border-top: 1px solid var(--line);
   padding-bottom: var(--safe-bottom);
 }
@@ -4779,10 +4775,10 @@ body.modal-open {
    올라오는 카드가 비쳐 보이지 않게 합니다. */
 .guide-sticky {
   position: sticky;
-  top: var(--guide-top);
+  top: calc(var(--guide-top) - 1px);
   z-index: 20;
   margin: 0 -8px;
-  padding: 0 8px 10px;
+  padding: 0 8px 6px;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
   box-shadow: 0 12px 16px -16px rgba(36, 62, 50, 0.4);
@@ -4793,10 +4789,10 @@ body.modal-open {
    상품 목록만 그 아래에서 스크롤됩니다. */
 .store-sticky {
   position: sticky;
-  top: var(--guide-top);
+  top: calc(var(--guide-top) - 1px);
   z-index: 20;
   margin: 0 -8px;
-  padding: 4px 8px 8px;
+  padding: 4px 8px 6px;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
   box-shadow: 0 12px 16px -16px rgba(36, 62, 50, 0.4);
@@ -4869,7 +4865,7 @@ body.modal-open {
 
 .store-sticky .search-row,
 .store-sticky .search-box {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .store-sticky .chip-row.wrap {
@@ -4898,7 +4894,7 @@ body.modal-open {
 
 .guide-sticky .search-row,
 .guide-sticky .search-box {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .guide-sticky .bag-filters {
@@ -4911,6 +4907,7 @@ body.modal-open {
 
 .guide-sticky .chip-row.wrap {
   margin-top: 0;
+  padding: 0;
 }
 
 /* 폰에서는 계열 칩을 조금 줄여 두 줄 안에 들어가게 합니다 */
@@ -4974,9 +4971,7 @@ body.modal-open {
     align-items: center;
     gap: 28px;
     padding: 0 max(8px, calc((100vw - var(--page-max)) / 2));
-    background: rgba(247, 243, 235, 0.92);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+    background: var(--paper);
     border-bottom: 1px solid var(--line);
   }
 
@@ -5070,7 +5065,7 @@ body.modal-open {
   /* 차 백과 고정 영역도 컨테이너 폭에 맞춰 양옆 여백을 맞춥니다 */
   .guide-sticky {
     margin: 0 -8px;
-    padding: 0 8px 12px;
+    padding: 0 8px 8px;
   }
 
   /* 티백 탭이 없어진 뒤로는 한 칸으로: 검색·칩이 본문 폭 전체를 씁니다 (2026-12-04 CHOI: 빈 공간이 너무 크다는 지적) */
@@ -5436,7 +5431,7 @@ body.modal-open {
   }
 
   .guide-sticky {
-    padding-top: 6px;
+    padding-top: 4px;
   }
 }
 
@@ -6979,15 +6974,15 @@ h3 {
 }
 
 :root[data-theme="dark"] .app-header {
-  background: rgba(22, 28, 23, 0.9);
+  background: var(--paper);
 }
 
 :root[data-theme="dark"] .tabbar {
-  background: rgba(31, 40, 33, 0.94);
+  background: var(--paper-2);
 }
 
 :root[data-theme="dark"] .topnav {
-  background: rgba(22, 28, 23, 0.92);
+  background: transparent;
 }
 
 /* 다크 모드에서 배경이 밝은 크림색(--ink)으로 뒤집히는 요소들은 글자를 진한 녹색으로 */
