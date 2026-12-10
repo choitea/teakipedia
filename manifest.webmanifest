@@ -75,9 +75,9 @@
       ]
     },
     {
-      "name": "시음 노트",
-      "short_name": "노트",
-      "url": "./index.html#notes",
+      "name": "시음 리뷰",
+      "short_name": "리뷰",
+      "url": "./index.html#community",
       "icons": [
         {
           "src": "icons/icon-192.png",

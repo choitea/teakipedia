@@ -7,7 +7,7 @@
     <meta
       name="description"
       data-i18n-content="meta.desc"
-      content="녹차·우롱차·홍차·흑차·백차·황차·블렌딩차·전통차·대용차·허브차 250종 이상의 실제 찻잎 사진과 원산지, 우림 온도와 시간, 스토어, 파트너 찻집, 시음 노트를 한 곳에 담은 티키피디아 앱."
+      content="녹차·우롱차·홍차·흑차·백차·황차·블렌딩차·전통차·대용차·허브차 250종 이상의 실제 찻잎 사진과 원산지, 우림 온도와 시간, 스토어, 파트너 찻집, 시음 리뷰를 한 곳에 담은 티키피디아 앱."
     />
     <meta name="theme-color" content="#F7F3EB" />
     <meta name="color-scheme" content="light dark" />
@@ -261,7 +261,6 @@
         <button class="tab" type="button" data-view="guide" aria-current="page"><span data-i18n="tab.guide">차 백과</span></button>
         <button class="tab" type="button" data-view="culture"><span data-i18n="tab.culture">차 문화</span></button>
         <button class="tab" type="button" data-view="timer"><span data-i18n="tab.timer">타이머</span></button>
-        <button class="tab" type="button" data-view="notes"><span data-i18n="tab.notes">노트</span></button>
         <button class="tab" type="button" data-view="community"><span data-i18n="tab.community">커뮤니티</span></button>
         <button class="tab" type="button" data-view="store"><span data-i18n="tab.store">스토어</span></button>
         <button class="tab" type="button" data-view="partner"><span data-i18n="tab.partner">파트너</span></button>
@@ -594,6 +593,9 @@
           <button class="btn btn-dark" type="button" id="commWriteBtn">
             <svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-plus" /></svg><span data-i18n="comm.write">글쓰기</span>
           </button>
+          <button class="btn btn-outline" type="button" id="commReviewBtn">
+            <span data-i18n="comm.writeReview">시음 리뷰 쓰기</span>
+          </button>
         </div>
 
         <p class="comm-rules" id="commRules" data-i18n="comm.rules">욕설·광고·타인의 개인정보가 담긴 글은 숨김·삭제될 수 있어요. 부적절한 글은 ‘신고’로 알려 주세요.</p>
@@ -641,67 +643,10 @@
 
         <div class="demo-note" id="commDemoNote"></div>
         <div class="chip-row" id="commFilterChips" role="group" aria-label="글 필터" data-i18n-aria="a11y.filter"></div>
+        <div class="comm-tea-filter" id="commTeaFilter" hidden></div>
         <div id="adSlotCommunity" class="ad-slot" hidden></div>
         <div id="postList"></div>
         <p class="comm-hidden-note" id="commHiddenNote" hidden></p>
-      </section>
-
-      <!-- ───────── 6. 시음 노트 ───────── -->
-      <section class="view" id="view-notes" aria-labelledby="notesTitle">
-        <div class="view-head" style="margin-bottom: 12px">
-          <p class="eyebrow" data-i18n="notes.kicker">Tasting notes</p>
-          <h1 id="notesTitle" data-i18n="notes.title">시음 노트</h1>
-          <p data-i18n="notes.lead">오늘 우린 차를 한 줄로 남겨 두면, 다음 잔이 조금 더 정확해집니다.</p>
-        </div>
-
-        <div class="note-stats">
-          <div class="note-stat">
-            <span data-i18n="notes.statCups">기록한 잔</span>
-            <b id="statCount">0<small>잔</small></b>
-          </div>
-          <div class="note-stat">
-            <span data-i18n="notes.statAvg">평균 별점</span>
-            <b id="statAvg">—</b>
-          </div>
-        </div>
-
-        <div id="noteReco"></div>
-
-        <form class="form-card" id="noteForm" autocomplete="off">
-          <div class="field">
-            <label for="noteTea" data-i18n="notes.formTea">차 종류</label>
-            <select id="noteTea"></select>
-          </div>
-          <div class="field" id="noteTeaCustomField" hidden>
-            <label for="noteTeaCustom" data-i18n="notes.customName">차 이름</label>
-            <input
-              type="text"
-              id="noteTeaCustom"
-              placeholder="예: 보이차, 2018 생차"
-              data-i18n-ph="notes.customPh"
-              maxlength="40"
-            />
-          </div>
-          <div class="field">
-            <label for="noteName" data-i18n="notes.formName">이름 · 산지</label>
-            <input type="text" id="noteName" placeholder="예: 하동 우전, 2026 봄" data-i18n-ph="notes.namePh" maxlength="60" />
-          </div>
-          <div class="field">
-            <label id="starLabel" data-i18n="notes.formRating">별점</label>
-            <div class="stars" id="starRow" role="group" aria-labelledby="starLabel"></div>
-          </div>
-          <div class="field">
-            <label for="noteText" data-i18n="notes.formText">한 줄 감상</label>
-            <textarea id="noteText" placeholder="예: 75도에서 1분, 떫음 없이 단맛이 오래 남았다." data-i18n-ph="notes.textPh" maxlength="200"></textarea>
-          </div>
-          <button class="btn btn-dark btn-block" type="submit" data-i18n="notes.save">노트 저장</button>
-        </form>
-
-        <div class="section-head">
-          <h2 data-i18n="notes.log">기록</h2>
-          <span id="noteCountLabel">0잔</span>
-        </div>
-        <div id="noteList"></div>
       </section>
 
       <!-- ───────── 취향 테스트 ───────── -->
@@ -748,9 +693,6 @@
       </button>
       <button class="tab" type="button" data-view="timer">
         <svg><use href="#ic-timer" /></svg><span data-i18n="tab.timer">타이머</span>
-      </button>
-      <button class="tab" type="button" data-view="notes">
-        <svg><use href="#ic-note" /></svg><span data-i18n="tab.notes">노트</span>
       </button>
       <button class="tab" type="button" data-view="community">
         <svg><use href="#ic-chat" /></svg><span data-i18n="tab.community">커뮤니티</span>

@@ -102,7 +102,7 @@
   /* ---------------- 화면 전환 ---------------- */
   /* 차 백과가 1번 탭이자 기본 첫 화면입니다. */
   var currentView = "guide";
-  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "notes", "quiz", "exam"];
+  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "quiz", "exam"];
 
   /* 계열 버튼·백과 목록 순서 — 녹차·우롱차·홍차·흑차(보이차)·백차·황차 다음에
      블렌딩차·대용차·전통차·허브차·과일차가 옵니다. */
@@ -182,8 +182,8 @@
       sec.classList.toggle("active", sec.id === "view-" + view);
     });
     $$(".tab").forEach(function (tab) {
-      /* 취향 테스트는 노트에서 열리므로 노트 탭을 켜 둡니다 */
-      var on = tab.getAttribute("data-view") === (view === "quiz" ? "notes" : view === "exam" ? "guide" : view);
+      /* 취향 테스트는 차 백과에서 열리므로 백과 탭을 켜 둡니다 */
+      var on = tab.getAttribute("data-view") === (view === "quiz" ? "guide" : view === "exam" ? "guide" : view);
       tab.classList.toggle("active", on);
       if (on) tab.setAttribute("aria-current", "page");
       else tab.removeAttribute("aria-current");
@@ -197,7 +197,6 @@
     if (view === "community") renderPostList();
     if (view === "store") renderStore();
     if (view === "culture") renderCulture();
-    if (view === "notes") renderNotes();
     if (view === "guide") {
       renderTeaList();
       renderBagList();
@@ -1736,6 +1735,13 @@
           '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
           esc(t("store.forTea")) +
           "</button>") +
+      (isGroup
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-tea-reviews="' +
+          item.id +
+          '">' +
+          esc(t("detail.reviews")) +
+          "</button>") +
       '<button class="btn btn-dark btn-block" type="button" data-timer="' +
       item.id +
       '">' +
@@ -1837,6 +1843,12 @@
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-store-tea");
         openStoreFor(id);
+      });
+    });
+    /* 이 차의 시음 리뷰 → 커뮤니티에서 그 차 리뷰만 모아 보여 줍니다 */
+    $$("[data-tea-reviews]", list).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        openTeaReviews(btn.getAttribute("data-tea-reviews"));
       });
     });
 
@@ -1995,6 +2007,7 @@
   }
 
   function renderNotes() {
+    if (!$("#noteList")) return; /* 시음 노트 화면이 없으면(커뮤니티 시음 리뷰로 대체됨) 건너뜁니다 */
     var notes = loadNotes();
     var list = $("#noteList");
     var count = notes.length;
@@ -2488,7 +2501,7 @@
   function quizBack() {
     window.clearTimeout(quizState.timer);
     if (quizState.step === 0) {
-      go("notes");
+      go("guide");
       return;
     }
     quizState.step -= 1;
@@ -3431,7 +3444,7 @@
   var FEATURE = { bags: null, cafes: null, plans: null };
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
-  var commState = { filter: "all", type: "review", rating: 0, reportId: null, reportReason: "spam", reportFocus: null };
+  var commState = { filter: "all", type: "review", rating: 0, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
@@ -4597,7 +4610,7 @@
     var locked = communityLocked();
     var actions = $("#view-community .comm-actions");
     if (actions) actions.hidden = locked;
-    ["commLead", "commRules", "commDemoNote", "commFilterChips", "postList", "commHiddenNote"].forEach(function (id) {
+    ["commLead", "commRules", "commDemoNote", "commFilterChips", "commTeaFilter", "postList", "commHiddenNote"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
@@ -4629,6 +4642,47 @@
     return true;
   }
 
+  /* 차 상세에서 들어온 경우: 그 차의 시음 리뷰만 보는 중임을 알리고 해제할 수 있게 합니다 */
+  function renderCommTeaFilter() {
+    var box = $("#commTeaFilter");
+    if (!box) return;
+    if (!commState.teaId) {
+      box.hidden = true;
+      box.innerHTML = "";
+      return;
+    }
+    var tea = D.byId(commState.teaId);
+    box.hidden = false;
+    box.innerHTML =
+      "<span>" +
+      esc(t("comm.teaOnly", { tea: tea ? tea.name : "" })) +
+      '</span><button class="comm-undo" type="button" id="commTeaClear">' +
+      esc(t("comm.teaClear")) +
+      "</button>";
+    var btn = $("#commTeaClear", box);
+    if (btn) {
+      btn.addEventListener("click", function () {
+        commState.teaId = null;
+        commState.filter = "all";
+        renderCommFilters();
+        renderPostList();
+      });
+    }
+  }
+
+  /* 차 백과 상세에서 그 차의 시음 리뷰로 바로 이동합니다 (글쓰기 폼에 그 차를 미리 골라 둡니다) */
+  function openTeaReviews(id) {
+    commState.filter = "review";
+    commState.type = "review";
+    commState.teaId = id;
+    go("community");
+    renderCommFilters();
+    renderPostForm();
+    var sel = $("#postSubject");
+    if (sel) sel.value = "tea:" + id;
+    renderPostList();
+  }
+
   function renderPostList() {
     if (renderCommunityGate()) return;
     var list = $("#postList");
@@ -4637,9 +4691,11 @@
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
+      if (commState.teaId) return p.teaId === commState.teaId && p.type === "review";
       if (p.type === "notice") return true; /* 공지는 필터와 무관하게 항상 보입니다 */
       return commState.filter === "all" || p.type === commState.filter;
     });
+    renderCommTeaFilter();
     /* 공지글은 항상 목록 맨 위에 고정합니다 */
     posts = posts
       .filter(function (p) {
@@ -4888,6 +4944,18 @@
       cancel.addEventListener("click", function () {
         form.hidden = true;
         clearPostPhoto();
+      });
+    }
+    /* 시음 리뷰 쓰기 → 글 종류를 시음 리뷰로 맞춰 글쓰기 폼을 엽니다 */
+    var reviewBtn = $("#commReviewBtn");
+    if (reviewBtn && form) {
+      reviewBtn.addEventListener("click", function () {
+        commState.type = "review";
+        form.hidden = false;
+        renderPostForm();
+        form.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        var body = $("#postBody");
+        if (body) body.focus();
       });
     }
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
@@ -5977,7 +6045,8 @@
     bindReportSheet();
     bindApply();
     bindQuiz();
-    $("#noteForm").addEventListener("submit", submitNote);
+    var noteFormEl = $("#noteForm");
+    if (noteFormEl) noteFormEl.addEventListener("submit", submitNote);
     bindNoteCustom();
     loadPartnerData();
     loadFeatureData();
