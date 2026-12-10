@@ -31149,6 +31149,13 @@ window.TEAFaiData = (function () {
     var k;
     for (k in text) o[k] = text[k];
     for (k in extra) o[k] = extra[k];
+    /* 오버레이 언어팩은 process·story를 문구 객체에 직접 담습니다.
+       x에 그 언어가 없을 때만 문구 객체 쪽을 우선합니다 (기본 언어는 x가 기준) */
+    var ownText = entry[lang];
+    if (ownText && !isArray(ownText) && !(entry.x && entry.x[lang])) {
+      if (ownText.process) o.process = ownText.process;
+      if (ownText.story) o.story = ownText.story;
+    }
     return o;
   }
 
