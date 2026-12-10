@@ -22340,8 +22340,8 @@ window.TEAFaiData = (function () {
       "Guifei",
       "귀비 우롱"
     ],
-    "hz": "貴妃茶",
-    "hs": "贵妃茶",
+    "hz": "貴妃烏龍",
+    "hs": "贵妃乌龙",
     "rom": "Guifei",
     "temp": 90,
     "tempRange": "90℃",
@@ -22411,7 +22411,7 @@ window.TEAFaiData = (function () {
       "keywords": "guifei oolong taiwan dong ding honey leafhopper"
     },
     "zh-CN": {
-      "name": "贵妃茶",
+      "name": "贵妃乌龙",
       "oneLine": "东方美人的表亲——小绿叶蝉咬出蜜香的冻顶系乌龙，发酵更深并经焙火，带熟果香。",
       "oxidation": "中重发酵 · 焙火",
       "ratioNote": "200毫升配4克",
@@ -22424,10 +22424,10 @@ window.TEAFaiData = (function () {
       "pairing": "适合轻盈蛋糕与水果甜点。避免香料味强的食物。",
       "brewTip": "短泡多次，香气层次逐层打开。",
       "keep": "密封置于阴凉干燥处。",
-      "keywords": "贵妃茶 台湾 冻顶 东方美人 蜜香 乌龙"
+      "keywords": "贵妃乌龙 贵妃茶 台湾 冻顶 东方美人 蜜香 乌龙"
     },
     "zh-TW": {
-      "name": "貴妃茶",
+      "name": "貴妃烏龍",
       "oneLine": "東方美人的表親——小綠葉蟬咬出蜜香的凍頂系烏龍，發酵更深並經焙火，帶熟果香。",
       "oxidation": "中重發酵 · 焙火",
       "ratioNote": "200毫升配4公克",
@@ -22440,7 +22440,7 @@ window.TEAFaiData = (function () {
       "pairing": "適合輕盈蛋糕與水果甜點。避免香料味強的食物。",
       "brewTip": "短泡多次，香氣層次逐層打開。",
       "keep": "密封置於陰涼乾燥處。",
-      "keywords": "貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
+      "keywords": "貴妃烏龍 貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
     },
     "originCountryCode": "tw"
   },

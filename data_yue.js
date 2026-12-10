@@ -5720,7 +5720,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-guifei": {
   "t": {
-   "name": "貴妃茶",
+   "name": "貴妃烏龍",
    "oneLine": "東方美人嘅表親——小綠葉蟬咬出蜜香嘅凍頂系烏龍，發酵更深並經焙火，帶熟果香。",
    "oxidation": "中重發酵 · 焙火",
    "ratioNote": "200毫升配4克",
@@ -5733,7 +5733,7 @@ window.TEAFaiDataYue = (function () {
    "pairing": "適合輕盈蛋糕同水果甜點。唔好同香料味強嘅食物一齊。",
    "brewTip": "短泡多次，香氣層次逐層打開。",
    "keep": "密封放陰涼乾爽處。",
-   "keywords": "貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
+   "keywords": "貴妃烏龍 貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
   },
   "x": [
    "小绿叶蝉咬过的叶子按冻顶制法深发酵焙火，蜜香熟果。",
