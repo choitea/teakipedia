@@ -1954,8 +1954,6 @@
             esc(g.name) +
             "</h2><span>" +
             esc(t("unit.teas", { n: D.teasOf(g.id).length })) +
-            " · " +
-            esc(g.tempRange) +
             "</span></div>"
         );
       }
