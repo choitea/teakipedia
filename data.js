@@ -46574,9 +46574,97 @@ window.TEAFaiData = (function () {
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
 });
 
-  /* ── 281종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
+  /* ── 292종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "green-jingshan": {
+    "f": "green-jingshan.jpg",
+    "m": "family",
+    "cr": "User:CatOnMars",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:%E5%BE%84%E5%B1%B1%E5%8F%A4%E9%81%93%E8%BE%B9%E5%8D%8A%E9%87%8C%E8%8C%B6%E5%9B%AD.jpg"
+  },
+  "herb-peony-flower": {
+    "f": "herb-peony-flower.jpg",
+    "m": "family",
+    "cr": "Shizhao",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Paeonia_suffruticosa_at_Beijing.jpg"
+  },
+  "herb-azalea": {
+    "f": "herb-azalea.jpg",
+    "m": "family",
+    "cr": "Tae Hoon Kang",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Korea-Jindallae-Rhododendron_mucronulatum-01.jpg"
+  },
+  "herb-apple-blossom": {
+    "f": "herb-apple-blossom.jpg",
+    "m": "family",
+    "cr": "Aiwok",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Malus_domestica_flores.jpg"
+  },
+  "white-suoi-giang": {
+    "f": "white-suoi-giang.jpg",
+    "m": "family",
+    "cr": "Viethavvh at Vietnamese Wikipedia",
+    "lic": "Public domain",
+    "lu": "https://en.wikipedia.org/wiki/Public_domain",
+    "pg": "https://commons.wikimedia.org/wiki/File:Suoi_Giang_tea.JPG"
+  },
+  "black-wakocha": {
+    "f": "black-wakocha.jpg",
+    "m": "family",
+    "cr": "no",
+    "lic": "CC BY 2.1 jp",
+    "lu": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Mariko_Tea_Plantation_135309311_org.jpg"
+  },
+  "herb-carnation": {
+    "f": "herb-carnation.jpg",
+    "m": "family",
+    "cr": "Gong",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0/",
+    "pg": "https://www.flickr.com/photos/74374725@N00/3453105562"
+  },
+  "herb-sanqi-flower": {
+    "f": "herb-sanqi-flower.jpg",
+    "m": "family",
+    "cr": "Fumikas Sagisavas",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pg": "https://commons.wikimedia.org/wiki/File:Panax_notoginseng_flower.jpg"
+  },
+  "green-baisha": {
+    "f": "green-baisha.jpg",
+    "m": "family",
+    "cr": "STW932",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Baisha_tea_plantations_(5).jpg"
+  },
+  "herb-xinhui-chenpi": {
+    "f": "herb-xinhui-chenpi.jpg",
+    "m": "exact",
+    "cr": "Dboxes",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:PRC_Xinhui_Mandarin_orange_peels_a.jpg"
+  },
+  "green-kaga-boucha": {
+    "f": "green-kaga-boucha.jpg",
+    "m": "exact",
+    "cr": "nyanchew",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0/",
+    "pg": "https://www.flickr.com/photos/40046855@N00/39233903520"
+  },
   "oolong-huangmeigui": {
     "f": "oolong-huangmeigui.jpg",
     "m": "exact",
