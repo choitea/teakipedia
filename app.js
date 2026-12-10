@@ -1325,11 +1325,11 @@
       if (ctx.state === "suspended") ctx.resume();
       var now = ctx.currentTime + 0.03;
 
-      /* 리미터는 꼭대기만 살짝 잡습니다. 지난번처럼 세게 걸면 커진 소리가
-         다시 눌려 버립니다 (2026-12-10 재조정) */
+      /* 리미터는 최대 출력 바로 아래에서만 잡습니다. 세게 걸면 커진 소리가
+         다시 눌려 버립니다 (2026-12-10: 소리 3배 추가 상향에 맞춰 천장을 올림) */
       var out = ctx.createDynamicsCompressor();
-      out.threshold.value = -3;
-      out.knee.value = 6;
+      out.threshold.value = -0.5;
+      out.knee.value = 3;
       out.ratio.value = 20;
       out.attack.value = 0.002;
       out.release.value = 0.18;
@@ -1353,11 +1353,11 @@
       }
 
       function motif(base) {
-        bell(261.63, base, 0.55, 6.0);
-        bell(523.25, base + 0.02, 0.75, 5.2);
-        bell(659.25, base + 0.22, 0.55, 4.6);
-        bell(783.99, base + 0.42, 0.45, 4.0);
-        bell(1046.5, base + 0.42, 0.3, 3.2);
+        bell(261.63, base, 1.65, 6.0);
+        bell(523.25, base + 0.02, 2.25, 5.2);
+        bell(659.25, base + 0.22, 1.65, 4.6);
+        bell(783.99, base + 0.42, 1.35, 4.0);
+        bell(1046.5, base + 0.42, 0.9, 3.2);
       }
 
       motif(now);
