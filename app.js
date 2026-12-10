@@ -4592,6 +4592,7 @@
       btn.textContent = item.name;
       btn.addEventListener("click", function () {
         commState.filter = item.id;
+        commState.teaId = null; /* 필터를 직접 고르면 차별 모아보기는 해제됩니다 */
         renderCommFilters();
         renderPostList();
       });

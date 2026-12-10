@@ -3197,6 +3197,9 @@ html[lang="zh-TW"] .quiz-q {
   line-height: 1.5;
   color: var(--ink-soft);
 }
+.comm-tea-filter[hidden] {
+  display: none;
+}
 .comm-tea-filter {
   display: flex;
   align-items: center;
