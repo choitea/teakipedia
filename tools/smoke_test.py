@@ -252,7 +252,7 @@ def run(plan=None, shops=None):
             "localStorage.setItem('teafai.shops.v1', %r)"
             % json.dumps({"version": shops.get("version"), "shops": shops.get("shops")}, ensure_ascii=False)
         )
-    files = ["supabase-adapter.js", "i18n.js", "data.js", "data_yue.js", "data_hi.js", "data_th.js", "data_vi.js", "data_ar.js", "data_id.js", "data_tur.js", "data_es.js", "data_fr.js", "data_ms.js", "data_ru.js", "data_de.js", "data_ja.js", "app.js", "features.js"]
+    files = ["supabase-adapter.js", "i18n.js", "data.js", "reading.js", "data_yue.js", "data_hi.js", "data_th.js", "data_vi.js", "data_ar.js", "data_id.js", "data_tur.js", "data_es.js", "data_fr.js", "data_ms.js", "data_ru.js", "data_de.js", "data_ja.js", "app.js", "features.js"]
     for f in files:
         src = (HERE / f).read_text(encoding="utf-8")
         try:

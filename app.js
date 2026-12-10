@@ -1641,12 +1641,18 @@
   }
 
   function haystack(item) {
+    var rd = (typeof window !== "undefined" && window.TEAFaiReading && window.TEAFaiReading[item.id]) || {};
     return [
       item.name,
       item.sub,
       item.oneLine,
       item.process,
       item.story,
+      rd.history,
+      rd.terroir,
+      rd.sensory,
+      rd.chemistry,
+      rd.story,
       item.origin,
       originText(item),
       item.flavor,
@@ -1701,6 +1707,36 @@
       licBit +
       src +
       "</figcaption></figure>"
+    );
+  }
+
+  /* 품종별 읽을거리 — reading.js 의 한국어 본문. 다른 언어 본문이 준비될 때까지
+     한국어 화면에서만 보여 줍니다(없는 차는 섹션 자체가 없습니다). */
+  function readingHtml(item) {
+    if (lang !== "ko" || item.kind === "group") return "";
+    var all = typeof window !== "undefined" ? window.TEAFaiReading : null;
+    var r = all && all[item.id];
+    if (!r) return "";
+    var sections = [
+      ["detail.history", r.history],
+      ["detail.terroir", r.terroir],
+      ["detail.sensory", r.sensory],
+      ["detail.chemistry", r.chemistry],
+      ["detail.anecdote", r.story]
+    ].filter(function (s) {
+      return !!s[1];
+    });
+    if (!sections.length) return "";
+    return (
+      '<div class="reading"><h3 class="reading-head">' +
+      esc(t("detail.reading")) +
+      "</h3>" +
+      sections
+        .map(function (s) {
+          return '<div class="detail reading-sec"><h4>' + esc(t(s[0])) + "</h4><p>" + esc(s[1]) + "</p></div>";
+        })
+        .join("") +
+      "</div>"
     );
   }
 
@@ -1813,6 +1849,7 @@
       '<div class="tea-more"><div><div class="tea-more-inner">' +
       (isGroup ? "" : teaPhotoHtml(item)) +
       detailHtml +
+      readingHtml(item) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
       (isGroup
         ? ""

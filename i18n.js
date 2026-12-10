@@ -1275,24 +1275,48 @@ window.TEAFaiI18N = (function () {
     ko: {
       "detail.origin": "산지",
       "detail.story": "이름과 유래",
+      "detail.reading": "읽을거리",
+      "detail.history": "역사와 문화",
+      "detail.terroir": "떼루아",
+      "detail.sensory": "향미와 감각",
+      "detail.chemistry": "성분과 화학",
+      "detail.anecdote": "이야기",
       "unit.teas": "{n}종",
       "a11y.group": "계열 선택"
     },
     en: {
       "detail.origin": "Where it comes from",
       "detail.story": "Name & story",
+      "detail.reading": "Reading",
+      "detail.history": "History & culture",
+      "detail.terroir": "Terroir",
+      "detail.sensory": "Aroma & taste",
+      "detail.chemistry": "Chemistry",
+      "detail.anecdote": "Stories",
       "unit.teas": "{n} teas",
       "a11y.group": "Choose a tea family"
     },
     "zh-CN": {
       "detail.origin": "产地",
       "detail.story": "名称与由来",
+      "detail.reading": "延伸阅读",
+      "detail.history": "历史与文化",
+      "detail.terroir": "风土",
+      "detail.sensory": "香气与口感",
+      "detail.chemistry": "成分与化学",
+      "detail.anecdote": "故事",
       "unit.teas": "{n}款",
       "a11y.group": "选择大类"
     },
     "zh-TW": {
       "detail.origin": "產地",
       "detail.story": "名稱與由來",
+      "detail.reading": "延伸閱讀",
+      "detail.history": "歷史與文化",
+      "detail.terroir": "風土",
+      "detail.sensory": "香氣與口感",
+      "detail.chemistry": "成分與化學",
+      "detail.anecdote": "故事",
       "unit.teas": "{n}款",
       "a11y.group": "選擇大類"
     }
