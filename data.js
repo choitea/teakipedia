@@ -46934,9 +46934,81 @@ window.TEAFaiData = (function () {
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
 });
 
-  /* ── 292종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
+  /* ── 301종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "green-meitan-cuiya": {
+    "f": "green-meitan-cuiya.jpg",
+    "m": "family",
+    "cr": "补壁斋",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:%E6%B9%84%E6%BD%AD%E4%B8%87%E4%BA%A9%E8%8C%B6%E6%B5%B7_-_panoramio.jpg"
+  },
+  "blend-bailanhua": {
+    "f": "blend-bailanhua.jpg",
+    "m": "family",
+    "cr": "CommonsDara",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Magnolia-x-alba-blossoms.jpg"
+  },
+  "herb-china-rose": {
+    "f": "herb-china-rose.jpg",
+    "m": "family",
+    "cr": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:00_4761_Rosa_chinensis.jpg"
+  },
+  "green-kolkhida": {
+    "f": "green-kolkhida.jpg",
+    "m": "family",
+    "cr": "Jacques Dupakiers",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:04_-_Colchis_tea_collection_in_Ochamchira_region.jpg"
+  },
+  "white-chenpi": {
+    "f": "white-chenpi.jpg",
+    "m": "family",
+    "cr": "Hanabishi",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Cinpi2.jpg"
+  },
+  "blend-daidaihua": {
+    "f": "blend-daidaihua.jpg",
+    "m": "family",
+    "cr": "Jpbrigand",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Daidai.jpg"
+  },
+  "blend-zhulanhua": {
+    "f": "blend-zhulanhua.jpg",
+    "m": "family",
+    "cr": "Forest & Kim Starr",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Starr_070123-3691_Aglaia_odorata.jpg"
+  },
+  "herb-hongqiaomei": {
+    "f": "herb-hongqiaomei.jpg",
+    "m": "family",
+    "cr": "Mokkie",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Globe_amaranth_(Gomphrena_globosa).jpg"
+  },
+  "herb-luobuma": {
+    "f": "herb-luobuma.jpg",
+    "m": "family",
+    "cr": "Gideon Pisanty (Gidip)",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Apocynum_venetum_1.jpg"
+  },
   "green-jingshan": {
     "f": "green-jingshan.jpg",
     "m": "family",
