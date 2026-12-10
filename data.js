@@ -31171,6 +31171,7 @@ window.TEAFaiData = (function () {
     items: [],
     moods: [],
     use: use,
+    dropCache: dropCache,
     byId: byId,
     groupOf: groupOf,
     teasOf: teasOf,
@@ -31203,6 +31204,12 @@ window.TEAFaiData = (function () {
     });
 
     return { groups: groups, teas: teas, items: items };
+  }
+
+  /* 언어팩이 늦게 얹힌 언어는 만들어 둔 화면 캐시를 버리고 다시 짓습니다 */
+  function dropCache(key) {
+    if (key) delete cache[key];
+    else cache = {};
   }
 
   function use(lang) {

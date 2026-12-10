@@ -67,6 +67,8 @@
   function loadPackAndRefresh(code) {
     ensureLangPack(code, function () {
       if (lang !== code) return;
+      /* 팩이 없던 시점에 만들어진 언어별 화면 캐시를 버리고 다시 짓습니다 */
+      if (D.dropCache) D.dropCache(code);
       D.use(lang);
       rerender();
       renderBanners();
