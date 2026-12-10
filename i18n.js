@@ -1281,6 +1281,10 @@ window.TEAFaiI18N = (function () {
       "detail.sensory": "향미와 감각",
       "detail.chemistry": "성분과 화학",
       "detail.anecdote": "이야기",
+      "detail.originTerroir": "산지 · 떼루아",
+      "detail.historyStory": "역사와 문화 · 이야기",
+      "detail.processBrew": "제다 핵심 · 우리기 포인트",
+      "detail.chemistryCaffeine": "성분과 화학 · 카페인",
       "unit.teas": "{n}종",
       "a11y.group": "계열 선택"
     },
@@ -1293,6 +1297,10 @@ window.TEAFaiI18N = (function () {
       "detail.sensory": "Aroma & taste",
       "detail.chemistry": "Chemistry",
       "detail.anecdote": "Stories",
+      "detail.originTerroir": "Origin · Terroir",
+      "detail.historyStory": "History & culture · Stories",
+      "detail.processBrew": "How it's made · Steeping tips",
+      "detail.chemistryCaffeine": "Chemistry · Caffeine",
       "unit.teas": "{n} teas",
       "a11y.group": "Choose a tea family"
     },
@@ -1305,6 +1313,10 @@ window.TEAFaiI18N = (function () {
       "detail.sensory": "香气与口感",
       "detail.chemistry": "成分与化学",
       "detail.anecdote": "故事",
+      "detail.originTerroir": "产地 · 风土",
+      "detail.historyStory": "历史与文化 · 故事",
+      "detail.processBrew": "制茶要点 · 冲泡要点",
+      "detail.chemistryCaffeine": "成分与化学 · 咖啡因",
       "unit.teas": "{n}款",
       "a11y.group": "选择大类"
     },
@@ -1317,6 +1329,10 @@ window.TEAFaiI18N = (function () {
       "detail.sensory": "香氣與口感",
       "detail.chemistry": "成分與化學",
       "detail.anecdote": "故事",
+      "detail.originTerroir": "產地 · 風土",
+      "detail.historyStory": "歷史與文化 · 故事",
+      "detail.processBrew": "製茶要點 · 沖泡要點",
+      "detail.chemistryCaffeine": "成分與化學 · 咖啡因",
       "unit.teas": "{n}款",
       "a11y.group": "選擇大類"
     }

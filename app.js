@@ -1747,7 +1747,19 @@
     if (!body) return extra;
     if (textOverlap(extra, body) >= 0.35) return body;
     var e = /[.!?。]$/.test(extra.trim()) ? extra.trim() : extra.trim() + ".";
-    return prepend ? e + " " + body : body + " " + e;
+    if (prepend) return e + " " + body;
+    var b = /[.!?。」)]$/.test(body.trim()) ? body.trim() : body.trim() + ".";
+    return b + " " + e;
+  }
+
+  /* 여러 본문을 순서대로 한 섹션으로 합칩니다. 뒤 본문이 앞 내용과 크게
+     겹치면(같은 문장 반복) 건너뛰고, 새로운 내용이면 문장으로 이어 붙입니다. */
+  function joinParts(parts) {
+    var body = "";
+    (parts || []).forEach(function (p) {
+      if (p) body = mergeInto(body, p, false);
+    });
+    return body;
   }
 
   function cardHtml(item) {
@@ -1776,42 +1788,45 @@
       details.push(["", (item.varieties || []).map(function (v) {
         return '<span class="tag">' + esc(v) + "</span>";
       }).join("")]);
+      if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
+      if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
+      if (item.keep) details.push([t("detail.keep"), item.keep]);
+      if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
     } else {
-      /* 읽을거리가 있으면 기존 섹션과 한 흐름으로 합칩니다:
-         산지 → 제다 핵심 → 역사와 문화(이름과 유래 흡수) → 떼루아 →
-         향미와 감각(향미 노트 흡수) → 성분과 화학 → 음식 페어링 →
-         카페인 → 보관 → 우리기 포인트 → 이야기.
-         읽을거리가 없으면 원래 섹션 구성이 그대로 나옵니다. */
+      /* CHOI가 정한 순서로 묶어 보여 줍니다:
+         산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
+         제다 핵심·우리기 포인트 → 향미와 감각(향미 노트 흡수) →
+         성분과 화학·카페인 → 음식 페어링 → 보관·구매.
+         읽을거리가 없는 차와 다른 언어 화면에서는 기존 필드만으로
+         같은 순서·합침이 적용됩니다. */
       var rd = readingFor(item);
-      if (item.origin && !(rd && rd.terroir && textOverlap(item.origin, rd.terroir) >= 0.7)) {
-        details.push([t("detail.origin"), item.origin]);
+
+      var originPart = item.origin;
+      if (originPart && rd && rd.terroir && textOverlap(originPart, rd.terroir) >= 0.7) originPart = "";
+      var originTerroir = joinParts([originPart, rd && rd.terroir]);
+      if (originTerroir) details.push([t("detail.originTerroir"), originTerroir]);
+
+      var historyStory = joinParts([rd && rd.history, item.story, rd && rd.story]);
+      if (historyStory) details.push([t("detail.historyStory"), historyStory]);
+
+      var processBrew = joinParts([item.process, item.brewTip]);
+      if (processBrew) details.push([t("detail.processBrew"), processBrew]);
+
+      var sensory = rd && rd.sensory ? mergeInto(rd.sensory, item.flavor, true) : item.flavor;
+      if (sensory) details.push([t("detail.sensory"), sensory]);
+
+      var caffeineText = "";
+      if (item.caffeine) {
+        var cf = item.caffeine;
+        caffeineText = t("caf.label") + ": " + t("caf." + cf[0]) +
+          (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
-      if (item.process) details.push([t("detail.process"), item.process]);
-      if (rd && rd.history) {
-        var history = item.story && textOverlap(item.story, rd.history + " " + (rd.story || "")) < 0.35
-          ? mergeInto(rd.history, item.story, false)
-          : rd.history;
-        details.push([t("detail.history"), history]);
-      } else if (item.story) {
-        details.push([t("detail.story"), item.story]);
-      }
-      if (rd && rd.terroir) details.push([t("detail.terroir"), rd.terroir]);
-      if (rd && rd.sensory) {
-        details.push([t("detail.sensory"), mergeInto(rd.sensory, item.flavor, true)]);
-      } else if (item.flavor) {
-        details.push([t("detail.flavor"), item.flavor]);
-      }
-      if (rd && rd.chemistry) details.push([t("detail.chemistry"), rd.chemistry]);
+      var chemistryCaffeine = joinParts([rd && rd.chemistry, caffeineText]);
+      if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
+
+      if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
+      if (item.keep) details.push([t("detail.keep"), item.keep]);
     }
-    if (isGroup && item.flavor) details.push([t("detail.flavor"), item.flavor]);
-    if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
-    if (!isGroup && item.caffeine) {
-      var cf = item.caffeine;
-      details.push([t("caf.label"), t("caf." + cf[0]) + (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }))]);
-    }
-    if (item.keep) details.push([t("detail.keep"), item.keep]);
-    if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
-    if (!isGroup && rd && rd.story) details.push([t("detail.anecdote"), rd.story]);
 
     var detailHtml = details
       .map(function (d) {
