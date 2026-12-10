@@ -1325,14 +1325,14 @@
       if (ctx.state === "suspended") ctx.resume();
       var now = ctx.currentTime + 0.03;
 
-      /* 종소리를 3배로 키우면서(2026-12-10) 여러 음이 겹칠 때 찢어지지 않도록
-         컴프레서(리미터)를 거쳐 내보냅니다 */
+      /* 리미터는 꼭대기만 살짝 잡습니다. 지난번처럼 세게 걸면 커진 소리가
+         다시 눌려 버립니다 (2026-12-10 재조정) */
       var out = ctx.createDynamicsCompressor();
-      out.threshold.value = -14;
-      out.knee.value = 18;
-      out.ratio.value = 12;
-      out.attack.value = 0.003;
-      out.release.value = 0.24;
+      out.threshold.value = -3;
+      out.knee.value = 6;
+      out.ratio.value = 20;
+      out.attack.value = 0.002;
+      out.release.value = 0.18;
       out.connect(ctx.destination);
 
       function bell(freq, start, peak, dur) {
@@ -1340,8 +1340,11 @@
         var gain = ctx.createGain();
         osc.type = "sine";
         osc.frequency.value = freq;
+        /* 빠르게 치고 올라가 한동안 음량을 유지한 뒤 길게 잦아듭니다.
+           예전처럼 곧바로 지수 감소하면 실제로 들리는 구간이 1초도 안 됐습니다 */
         gain.gain.setValueAtTime(0.0001, start);
-        gain.gain.exponentialRampToValueAtTime(peak, start + 0.09);
+        gain.gain.exponentialRampToValueAtTime(peak, start + 0.012);
+        gain.gain.exponentialRampToValueAtTime(Math.max(peak * 0.32, 0.0011), start + 0.55);
         gain.gain.exponentialRampToValueAtTime(0.0001, start + dur);
         osc.connect(gain);
         gain.connect(out);
@@ -1350,10 +1353,11 @@
       }
 
       function motif(base) {
-        bell(261.63, base, 0.66, 4.2);
-        bell(523.25, base + 0.02, 0.9, 3.4);
-        bell(659.25, base + 0.22, 0.66, 3.2);
-        bell(783.99, base + 0.42, 0.48, 2.8);
+        bell(261.63, base, 0.55, 6.0);
+        bell(523.25, base + 0.02, 0.75, 5.2);
+        bell(659.25, base + 0.22, 0.55, 4.6);
+        bell(783.99, base + 0.42, 0.45, 4.0);
+        bell(1046.5, base + 0.42, 0.3, 3.2);
       }
 
       motif(now);
