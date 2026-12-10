@@ -2039,7 +2039,8 @@ window.TEAFaiData = (function () {
         "육안차는 명나라 때 공차로 올라갔고, 잎만 쓰는 과편의 형태는 청나라 때 그 안에서 갈라져 나왔습니다. 잎만 쓰는 제법 덕에 향이 오래갑니다.",
         "구운 밤·감자 같은 고소함, 두툼한 바디, 끝의 단맛. 수색은 짙은 노란 연둣빛.",
         "채소 볶음, 군만두, 훈제 오리, 볶은 견과와 잘 어울립니다. 구운 밤과 감자 같은 고소함에 두툼한 바디가 있어 볶음 요리의 기름기와 훈제 향을 무리 없이 받아 내고, 끝의 단맛이 입안을 정리해 줍니다. 섬세한 생선회와는 차의 무게가 앞서니 피하세요.",
-        "잎이 두꺼워 85도에서도 잘 우러납니다. 물을 먼저 붓고 잎을 얹으세요."
+        "잎이 두꺼워 85도에서도 잘 우러납니다. 물을 먼저 붓고 잎을 얹으세요.",
+        "잎만으로 만든 차라 산화가 빨라 밀봉해 냉장 보관하고 개봉 후 한 달 안에 마십니다. 살 때는 그해 봄 제조일과 편평한 잎의 짙은 녹색을 확인하세요."
       ],
       en: [
         "Lu'an Guapian",
@@ -2053,7 +2054,8 @@ window.TEAFaiData = (function () {
         "Lu'an tea itself was Ming tribute; the leaf-only guapian form split off from it under the Qing. Using only leaf is why its aroma keeps so long.",
         "Roasted chestnut and potato, a thick body, sweetness at the end. The liquor is a deep yellow-green.",
         "Vegetable stir-fries, pan-fried dumplings, smoked duck and roasted nuts suit it well. Roasted chestnut and potato notes with a thick body absorb stir-fry oil and smoke comfortably, and the sweetness at the end tidies the palate. Avoid delicate sashimi, where the tea's weight takes the lead.",
-        "The thick leaf opens easily at 85 °C. Water first, leaf on top."
+        "The thick leaf opens easily at 85 °C. Water first, leaf on top.",
+        "Made from leaves alone, it oxidizes quickly, so keep it sealed in the fridge and finish within a month of opening. When buying, check for a current spring production date and deep-green flat leaves."
       ],
       "zh-CN": [
         "六安瓜片",
@@ -2067,7 +2069,8 @@ window.TEAFaiData = (function () {
         "六安茶在明代已是贡茶，只用叶片的瓜片形态在清代从中分化出来。只用叶片的做法让香气留得久。",
         "烤栗子与土豆般的香气，汤体厚，尾端回甜。汤色深黄绿。",
         "炒蔬菜、煎饺、烟熏鸭和烤坚果都很适合。烤栗子与土豆香气加上厚实的体感，能从容吸收炒菜的油与烟熏味，尾段的甘甜收拾口腔。避免精致生鱼片，茶的厚重会占上风。",
-        "叶片厚，85度也很容易出味。先注水再放茶。"
+        "叶片厚，85度也很容易出味。先注水再放茶。",
+        "此茶仅用叶片制成，氧化较快，需密封冷藏，开封后一个月内饮用。选购时请确认当年春季的生产日期，以及叶片是否扁平、色泽深绿。"
       ],
       "zh-TW": [
         "六安瓜片",
@@ -2081,7 +2084,8 @@ window.TEAFaiData = (function () {
         "六安茶在明代已是貢茶，只用葉片的瓜片形態在清代從中分化出來。只用葉片的做法讓香氣留得久。",
         "烤栗子與馬鈴薯般的香氣，湯體厚，尾端回甘。湯色深黃綠。",
         "炒時蔬、煎餃、煙燻鴨和烘烤堅果都很合適。烘烤栗子與馬鈴薯的香氣加上厚實的茶體,能從容吸收炒菜的油與煙燻味,尾韻的甜味收拾口腔。避免精緻的生魚片,茶的份量會佔上風。",
-        "葉片厚，85度也很容易出味。先注水再放茶。"
+        "葉片厚，85度也很容易出味。先注水再放茶。",
+        "此茶僅用葉片製成，氧化較快，需密封冷藏，開封後一個月內飲用。選購時請確認當年春季的生產日期，以及葉片是否扁平、色澤深綠。"
       ]
     },
     {
@@ -2110,7 +2114,8 @@ window.TEAFaiData = (function () {
         "1900년 무렵 후갱의 차농 왕규성이 만들었다는 설이 전하고, ‘후괴’는 원숭이(猴)가 많은 산 이름에서 왔다는 이야기도 있습니다.",
         "난초 향과 옅은 감칠맛, 잎이 커도 떫지 않습니다.",
         "담백한 생선찜, 맑은 죽, 연두부와 어울립니다. 큰 잎에서 나오는 난초 향과 옅은 감칠맛은 양념이 적은 음식 옆에서 가장 맑게 느껴지고, 떫음이 없어 부드러운 식감을 해치지 않습니다. 매콤한 양념 요리는 맑은 난초 향을 지워 버리니 피하세요.",
-        "키 큰 유리잔에 잎을 세워 우려냅니다. 85도에서 1분 30초."
+        "키 큰 유리잔에 잎을 세워 우려냅니다. 85도에서 1분 30초.",
+        "손바닥만 한 큰 잎이 부서지지 않게 눕혀 밀봉하고 냉장 보관합니다. 꺼낼 때는 밀봉한 채 실온에 두어 결로를 피하고, 잎이 온전한 봄차를 고르세요."
       ],
       en: [
         "Taiping Houkui",
@@ -2124,7 +2129,8 @@ window.TEAFaiData = (function () {
         "Tradition credits the Hougang grower Wang Kuisheng around 1900; the name is also said to come from a mountain full of monkeys (hou).",
         "Orchid aroma and a light umami; even a large leaf stays free of bitterness.",
         "Lightly steamed fish, clear congee and soft tofu suit it. The orchid aroma and gentle umami of the large leaves taste clearest beside lightly seasoned food, and with no bitterness it never disturbs soft textures. Avoid spicy seasoned dishes, which erase the clean orchid note.",
-        "Stand the leaf upright in a tall glass. 85 °C for 1½ minutes."
+        "Stand the leaf upright in a tall glass. 85 °C for 1½ minutes.",
+        "Lay the palm-sized leaves flat so they do not break, seal them, and refrigerate. Let the sealed pack reach room temperature before opening to avoid condensation, and choose spring tea with intact leaves."
       ],
       "zh-CN": [
         "太平猴魁",
@@ -2138,7 +2144,8 @@ window.TEAFaiData = (function () {
         "相传1900年前后由猴坑茶农王魁成创制；“猴魁”也有人说是因山中多猴而得名。",
         "兰花香与淡淡的鲜味，叶片虽大却不涩。",
         "清淡蒸鱼、清粥和嫩豆腐都很适合。大叶的兰花香与温和鲜味在清淡调味的食物旁最清晰，没有苦味，也不会干扰柔软的质地。避免辛辣调味菜，会抹去清雅的兰花香。",
-        "用高玻璃杯让叶片竖立冲泡。85度1分30秒。"
+        "用高玻璃杯让叶片竖立冲泡。85度1分30秒。",
+        "将手掌般大的叶片平放密封冷藏，以免折断。取出时先让密封包装回至室温再开封，避免结露；选购时挑叶片完整的春茶。"
       ],
       "zh-TW": [
         "太平猴魁",
@@ -2152,7 +2159,8 @@ window.TEAFaiData = (function () {
         "相傳1900年前後由猴坑茶農王魁成創制；「猴魁」也有人說是因山中多猴而得名。",
         "蘭花香與淡淡的鮮味，葉片雖大卻不澀。",
         "清蒸魚、清粥和嫩豆腐都很合適。大葉的蘭花香與溫和鮮味,在清淡調味的食物旁最為清晰,且沒有苦味,不會干擾柔軟的質地。避免辛辣調味的菜,以免抹去乾淨的蘭花香。",
-        "用高玻璃杯讓葉片豎立沖泡。85度1分30秒。"
+        "用高玻璃杯讓葉片豎立沖泡。85度1分30秒。",
+        "將手掌般大的葉片平放密封冷藏，以免折斷。取出時先讓密封包裝回至室溫再開封，避免結露；選購時挑葉片完整的春茶。"
       ]
     },
     {
@@ -2181,7 +2189,8 @@ window.TEAFaiData = (function () {
         "당나라 문헌에 신양 산지가 기록되어 있고, 1915년 파나마 만국박람회에서 금상을 받았다고 전합니다.",
         "풀잎·밤·옅은 스모크, 산뜻한 떫음.",
         "담백한 두부 조림, 닭가슴살 요리, 두릅·달래 같은 봄나물과 어울립니다. 풀잎과 밤의 향에 옅은 스모크가 겹쳐 슴슴한 재료에 깊이를 더하고, 산뜻한 떫음이 나물의 풋내를 깔끔하게 정리해 줍니다. 크림 소스 요리는 가벼운 향을 눌러 버립니다.",
-        "80도에서 1분 30초. 잎이 가늘어 조금만 넘겨도 떫어집니다."
+        "80도에서 1분 30초. 잎이 가늘어 조금만 넘겨도 떫어집니다.",
+        "가는 바늘잎의 풀 향이 쉽게 날아가니 소분해 밀봉 냉동하고 개봉 후 빨리 마십니다. 구매 시 제조일과 잎이 곧고 잔털이 살아 있는지 확인하세요."
       ],
       en: [
         "Xinyang Maojian",
@@ -2195,7 +2204,8 @@ window.TEAFaiData = (function () {
         "Tang records name Xinyang as a tea region, and the tea is said to have taken gold at the 1915 Panama–Pacific exhibition.",
         "Cut grass, chestnut, a faint smoke, and a lively astringency.",
         "Plain braised tofu, chicken-breast dishes and spring greens such as dureup and wild chives suit it. Grass, chestnut and a faint smoke add depth to mild ingredients, while its lively astringency tidies the greenness of the vegetables. Cream-sauce dishes press down its light aroma.",
-        "80 °C for 1½ minutes. The leaf is fine; a little long and it turns bitter."
+        "80 °C for 1½ minutes. The leaf is fine; a little long and it turns bitter.",
+        "The grassy aroma of these fine needle leaves fades easily, so divide into small sealed portions and freeze; drink soon after opening. Check the production date and look for straight leaves with visible down."
       ],
       "zh-CN": [
         "信阳毛尖",
@@ -2209,7 +2219,8 @@ window.TEAFaiData = (function () {
         "唐代文献已记载信阳产茶，相传1915年巴拿马万国博览会获金奖。",
         "青草、栗子、一丝烟熏，涩感清爽。",
         "原味炖豆腐、鸡胸肉菜肴和春菜如山芹、野韭菜都很适合。青草、栗子与淡淡烟香为清淡食材增添深度，活泼的涩感收拾蔬菜的青气。奶油酱汁菜肴会压住它轻盈的香气。",
-        "80度1分30秒。叶子细，稍久就涩。"
+        "80度1分30秒。叶子细，稍久就涩。",
+        "细针状叶片的清香容易散失，建议小份密封冷冻，开封后尽快饮用。选购时查看生产日期，并确认叶片挺直、白毫明显。"
       ],
       "zh-TW": [
         "信陽毛尖",
@@ -2223,7 +2234,8 @@ window.TEAFaiData = (function () {
         "唐代文獻已記載信陽產茶，相傳1915年巴拿馬萬國博覽會獲金獎。",
         "青草、栗子、一絲煙燻，澀感清爽。",
         "原味燉豆腐、雞胸肉料理,以及刺嫩芽、野韭菜等春季野菜都很合適。青草、栗子與淡淡的煙燻能為清淡食材增添深度,活潑的澀感可收拾蔬菜的青味。奶油醬汁料理會壓住它輕盈的香氣。",
-        "80度1分30秒。葉子細，稍久就澀。"
+        "80度1分30秒。葉子細，稍久就澀。",
+        "細針狀葉片的清香容易散失，建議小份密封冷凍，開封後盡快飲用。選購時查看生產日期，並確認葉片挺直、白毫明顯。"
       ]
     },
     {
@@ -2252,7 +2264,8 @@ window.TEAFaiData = (function () {
         "여산의 차는 당·송대부터 알려졌고, ‘여산운무’라는 이름은 명대 문헌에 보입니다.",
         "부드러운 풀 향과 감칠맛, 떫음이 적습니다.",
         "맑은 죽, 흰살생선찜, 은행 구이와 어울립니다. 부드러운 풀 향과 감칠맛이 자극 없는 음식의 결을 따라가며, 떫음이 적어 섬세한 생선 맛을 가리지 않습니다. 진한 양념의 찌개류와 곁들이면 맑은 향이 묻히니 피하세요.",
-        "80도에서 1분. 잎이 얇아 오래 우리지 않습니다."
+        "80도에서 1분. 잎이 얇아 오래 우리지 않습니다.",
+        "얇은 잎이라 습기와 냄새를 잘 먹으므로 밀봉해 냉장하고 개봉 후 한 달 안을 권합니다. 봄 제조일과 부드러운 녹색, 은은한 풀 향이 나는 차를 고르세요."
       ],
       en: [
         "Lushan Yunwu",
@@ -2266,7 +2279,8 @@ window.TEAFaiData = (function () {
         "Tea from Mount Lu was known in Tang and Song times; the name Lushan Yunwu appears in Ming records.",
         "Soft grass and umami, with little astringency.",
         "Clear congee, steamed white fish and roasted ginkgo nuts suit it. Its soft grass aroma and umami follow the grain of unstimulating food, and the low astringency never masks delicate fish. Avoid richly seasoned stews, which bury its clean aroma.",
-        "80 °C for 1 minute. The leaf is thin, so don't leave it long."
+        "80 °C for 1 minute. The leaf is thin, so don't leave it long.",
+        "Its thin leaves readily absorb moisture and odors, so keep them sealed in the fridge and use within a month of opening. Choose spring tea with a soft green color and a gentle grassy scent."
       ],
       "zh-CN": [
         "庐山云雾",
@@ -2280,7 +2294,8 @@ window.TEAFaiData = (function () {
         "庐山茶在唐宋已知名，“庐山云雾”之名见于明代文献。",
         "柔和的青草香与鲜味，涩感低。",
         "清粥、清蒸白肉鱼和烤银杏都很适合。它柔和的青草香与鲜味顺着无刺激食物的纹理，低涩感不会掩盖精致的鱼味。避免调味浓郁的炖菜，会掩埋它干净的香气。",
-        "80度1分钟。叶子薄，不要久泡。"
+        "80度1分钟。叶子薄，不要久泡。",
+        "叶片较薄，容易吸收潮气和异味，需密封冷藏，建议开封后一个月内饮用。选购时挑春季生产、色泽柔绿、带有清新草香的茶。"
       ],
       "zh-TW": [
         "廬山雲霧",
@@ -2294,7 +2309,8 @@ window.TEAFaiData = (function () {
         "廬山茶在唐宋已知名，「廬山雲霧」之名見於明代文獻。",
         "柔和的青草香與鮮味，澀感低。",
         "清粥、清蒸白肉魚和烤銀杏都很合適。柔和的青草香與鮮味順著不刺激的食物紋理,低澀感不會掩蓋細緻的魚味。避免調味濃郁的燉菜,以免埋沒它乾淨的香氣。",
-        "80度1分鐘。葉子薄，不要久泡。"
+        "80度1分鐘。葉子薄，不要久泡。",
+        "葉片較薄，容易吸收潮氣和異味，需密封冷藏，建議開封後一個月內飲用。選購時挑春季生產、色澤柔綠、帶有清新草香的茶。"
       ]
     },
     {
@@ -2324,7 +2340,8 @@ window.TEAFaiData = (function () {
         "1920년대 교토에서 유통되던 차를 볶아 쓰기 시작한 것이 기원으로 전합니다. 아이와 밤에도 마시는 차로 자리 잡았습니다.",
         "볶은 곡물·카라멜·나무 향, 거의 쓰지 않습니다.",
         "따뜻한 밥과 반찬, 튀김, 푸딩이나 카스테라 같은 단 디저트와 잘 어울립니다. 볶은 곡물과 카라멜의 고소한 향이 식사의 마무리와 겹치고, 거의 쓰지 않아 단 디저트 옆에서도 부담이 없습니다. 섬세한 생선회와는 볶은 향이 더 앞서니 따로 즐기세요.",
-        "95도에서 1분. 끓는 물을 그대로 부어도 좋습니다."
+        "95도에서 1분. 끓는 물을 그대로 부어도 좋습니다.",
+        "볶은 차라 녹차보다 오래가지만 볶은 향이 빠지니 밀봉해 서늘한 곳에 두고 몇 달 안에 마십니다. 살 때는 볶은 날짜가 가깝고 곡물 향이 또렷한지 확인하세요."
       ],
       en: [
         "Hojicha",
@@ -2338,7 +2355,8 @@ window.TEAFaiData = (function () {
         "It is said to have begun in 1920s Kyoto by roasting tea that was already in circulation; it became the cup for children and for night.",
         "Roasted grain, caramel and wood, with almost no bitterness.",
         "Warm rice with side dishes, fried food and sweet desserts such as pudding or castella suit it well. Roasted-grain and caramel notes round off a meal, and with almost no bitterness it sits easily beside sweet desserts. Beside delicate sashimi the roast takes the lead, so enjoy it separately there.",
-        "95 °C for 1 minute. Pouring boiling water straight on works."
+        "95 °C for 1 minute. Pouring boiling water straight on works.",
+        "As a roasted tea it keeps longer than green tea, but the roasted aroma fades, so store it sealed in a cool place and use within a few months. Look for a recent roasting date and a clear grain-like scent."
       ],
       "zh-CN": [
         "焙茶",
@@ -2352,7 +2370,8 @@ window.TEAFaiData = (function () {
         "相传1920年代京都开始把流通中的茶焙炒来喝，后来成了小孩和夜里也能喝的一杯。",
         "焙谷、焦糖与木香，几乎没有苦味。",
         "温热米饭配小菜、油炸食物和布丁、卡斯特拉等甜味甜点都很适合。烤谷物与焦糖香气为一餐收尾，几乎没有苦味，与甜味甜点相处轻松。在精致生鱼片旁焙烤香会占上风，那时请分开享用。",
-        "95度1分钟。直接冲沸水也行。"
+        "95度1分钟。直接冲沸水也行。",
+        "作为烘焙茶，它比绿茶耐放，但焙香会逐渐散失，需密封存放在阴凉处，数月内饮用。选购时确认烘焙日期较近、谷物香清晰。"
       ],
       "zh-TW": [
         "焙茶",
@@ -2366,7 +2385,8 @@ window.TEAFaiData = (function () {
         "相傳1920年代京都開始把流通中的茶焙炒來喝，後來成了小孩和夜裡也能喝的一杯。",
         "焙穀、焦糖與木香，幾乎沒有苦味。",
         "熱白飯配小菜、炸物,以及布丁或長崎蛋糕等甜的甜點都很合適。烘烤穀物與焦糖的香氣能為一餐作結,幾乎沒有苦味,與甜點並坐也很自在。在精緻的生魚片旁烘烤味會佔上風,建議分開享用。",
-        "95度1分鐘。直接沖沸水也行。"
+        "95度1分鐘。直接沖沸水也行。",
+        "作為烘焙茶，它比綠茶耐放，但焙香會逐漸散失，需密封存放在陰涼處，數月內飲用。選購時確認烘焙日期較近、穀物香清晰。"
       ]
     },
     {
@@ -2396,7 +2416,8 @@ window.TEAFaiData = (function () {
         "에도 시대 서민이 적은 차를 아끼려 현미를 섞은 데서 시작했다는 이야기가 전합니다.",
         "누룽지·팝콘 같은 고소함에 센차의 풀 향.",
         "주먹밥, 튀김, 떡볶이 같은 매운 안주와 잘 어울립니다. 누룽지와 팝콘 같은 고소함이 밥 요리와 자연스럽게 이어지고, 센차의 풀 향이 튀김의 기름기와 매운맛을 가볍게 씻어 줍니다. 섬세한 향의 고급 생선 요리와는 고소함이 더 도드라질 수 있습니다.",
-        "90도에서 1분. 현미가 뜨면 잠시 기다렸다 마십니다."
+        "90도에서 1분. 현미가 뜨면 잠시 기다렸다 마십니다.",
+        "볶은 현미의 기름기가 산패할 수 있어 밀봉해 서늘하고 건조한 곳에 두고 개봉 후 빨리 마십니다. 현미가 고소하게 볶이고 찻잎 녹색이 살아 있는 제품을 고르세요."
       ],
       en: [
         "Genmaicha",
@@ -2410,7 +2431,8 @@ window.TEAFaiData = (function () {
         "It is said Edo-era households stretched a little tea by mixing in rice.",
         "Scorched rice and popcorn over sencha's green edge.",
         "Onigiri, tempura and spicy snacks such as tteokbokki suit it well. Its scorched-rice and popcorn toastiness flows naturally into rice dishes, while sencha's green edge lightly washes away frying oil and heat. Beside refined fish dishes, its toastiness can stand out more than the food.",
-        "90 °C for 1 minute. Let the rice settle before drinking."
+        "90 °C for 1 minute. Let the rice settle before drinking.",
+        "The oils in the roasted brown rice can go stale, so keep it sealed in a cool, dry place and drink soon after opening. Choose tea where the rice smells freshly toasted and the leaves are still green."
       ],
       "zh-CN": [
         "玄米茶",
@@ -2424,7 +2446,8 @@ window.TEAFaiData = (function () {
         "相传江户时代百姓为省茶而掺入玄米，由此开始。",
         "锅巴、爆米花般的香，加上煎茶的青草气。",
         "饭团、天妇罗和年糕炒辣酱等辛辣小吃都很适合。它锅巴与爆米花般的烘焙香自然流入米饭类食物，煎茶的青绿边缘轻轻洗去油炸油脂与辣味。在精致鱼类菜肴旁，它的烘焙香可能比食物更突出。",
-        "90度1分钟。玄米浮起时稍等再喝。"
+        "90度1分钟。玄米浮起时稍等再喝。",
+        "炒玄米的油脂容易变质，需密封存放在阴凉干燥处，开封后尽快饮用。选购时挑玄米焦香明显、茶叶仍呈绿色的产品。"
       ],
       "zh-TW": [
         "玄米茶",
@@ -2438,7 +2461,8 @@ window.TEAFaiData = (function () {
         "相傳江戶時代百姓為省茶而摻入玄米，由此開始。",
         "鍋巴、爆米花般的香，加上煎茶的青草氣。",
         "飯糰、天婦羅和辣炒年糕等辛辣小吃都很合適。鍋巴與爆米花般的烘烤香自然融入米飯料理,煎茶的綠意能輕輕洗去油炸的油膩與辣味。在精緻的魚類料理旁,它的烘烤香可能比食物更突出。",
-        "90度1分鐘。玄米浮起時稍等再喝。"
+        "90度1分鐘。玄米浮起時稍等再喝。",
+        "炒玄米的油脂容易變質，需密封存放在陰涼乾燥處，開封後盡快飲用。選購時挑玄米焦香明顯、茶葉仍呈綠色的產品。"
       ]
     },
     /* ── 한국 잎차 ── */
@@ -2469,7 +2493,8 @@ window.TEAFaiData = (function () {
         "하동은 신라 흥덕왕 때 차를 들여왔다는 기록이 있는 한국 차의 오랜 산지입니다. 우전은 곡우(4월 20일경) 전에 딴 가장 이른 잎을 말합니다.",
         "풋풋한 잎 향에 고소함, 떫음이 적고 감칠맛이 길게 남습니다.",
         "나물 비빔밥, 생선구이, 부추전·해물전, 유자 디저트와 어울립니다. 풋풋한 잎 향과 고소함이 산나물과 구운 생선의 향을 살리고, 떫음이 적어 긴 감칠맛이 음식의 여운과 함께 이어집니다. 유자의 상큼한 향과는 봄의 풋풋함끼리 잘 어울립니다.",
-        "70~80도. 첫 물 1분 30초를 넘기지 않으면 떫지 않습니다."
+        "70~80도. 첫 물 1분 30초를 넘기지 않으면 떫지 않습니다.",
+        "곡우 전 여린 잎이라 향이 섬세해 소분 밀봉해 냉동하고 개봉 후 한 달 안에 마십니다. 그해 봄 제조일과 하동 산지를 확인하고 소량씩 사세요."
       ],
       en: [
         "Ujeon (Hadong)",
@@ -2483,7 +2508,8 @@ window.TEAFaiData = (function () {
         "Hadong is one of Korea's oldest tea districts, with records of tea arriving under King Heungdeok of Silla. Ujeon means the earliest pick before Grain Rain (around 20 April).",
         "Fresh green leaf with a toasted note, little astringency and a long umami.",
         "Herb bibimbap, grilled fish, chive or seafood jeon and citron desserts suit it. Its fresh leaf aroma and toastiness lift mountain greens and grilled fish, and with little astringency the long umami carries through the meal's finish. Citron's brightness meets it freshness for freshness.",
-        "70–80 °C. Keep the first pour under 1½ minutes and it won't turn bitter."
+        "70–80 °C. Keep the first pour under 1½ minutes and it won't turn bitter.",
+        "These tender pre-Guyu leaves have a delicate aroma, so freeze them in small sealed portions and finish within a month of opening. Check for the current spring harvest and Hadong origin, and buy in small amounts."
       ],
       "zh-CN": [
         "河东雨前",
@@ -2497,7 +2523,8 @@ window.TEAFaiData = (function () {
         "河东是新罗兴德王时期就有茶传入记载的韩国古老产区。雨前指谷雨（4月20日前后）前采的最早一批。",
         "青草香带焙香，涩味少，鲜味长。",
         "香草拌饭、烤鱼、韭菜或海鲜煎饼和柚子甜点都很适合。它新鲜的叶香与烘焙香提升山野菜与烤鱼，涩感很少，悠长的鲜味贯穿用餐结尾。柚子的明亮与它以清新对清新地相遇。",
-        "70~80度。第一泡不超过1分30秒就不涩。"
+        "70~80度。第一泡不超过1分30秒就不涩。",
+        "谷雨前的嫩叶香气细腻，建议小份密封冷冻，开封后一个月内饮用。选购时确认当年春季采制与河东产地，并少量购买。"
       ],
       "zh-TW": [
         "河東雨前",
@@ -2511,7 +2538,8 @@ window.TEAFaiData = (function () {
         "河東是新羅興德王時期就有茶傳入記載的韓國古老產區。雨前指穀雨（4月20日前後）前採的最早一批。",
         "青草香帶焙香，澀味少，鮮味長。",
         "香草拌飯、烤魚、韭菜煎餅或海鮮煎餅和柚子甜點都很合適。新鮮葉香與烘烤香能提升山野菜與烤魚,澀感低,悠長的鮮味能貫穿一餐的結尾。柚子的明亮與它的清新彼此呼應。",
-        "70~80度。第一泡不超過1分30秒就不澀。"
+        "70~80度。第一泡不超過1分30秒就不澀。",
+        "穀雨前的嫩葉香氣細膩，建議小份密封冷凍，開封後一個月內飲用。選購時確認當年春季採製與河東產地，並少量購買。"
       ]
     },
     {
@@ -2538,7 +2566,8 @@ window.TEAFaiData = (function () {
         "‘세작(細雀)’은 참새의 혀처럼 작다는 뜻으로, 채취 시기로 등급을 나누는 한국 차의 이름입니다.",
         "우전보다 진한 풀 향과 고소함, 끝에 가벼운 떫음.",
         "보리밥, 된장국, 무·감자 조림과 잘 어울립니다. 우전보다 진한 풀 향과 고소함이 구수한 집밥의 맛을 받쳐 주고, 끝의 가벼운 떫음이 된장의 짠맛 뒤를 산뜻하게 정리해 줍니다. 섬세한 회 요리에는 풀 향이 조금 강하게 느껴질 수 있습니다.",
-        "80도에서 1분 15초. 우전보다 5도 높여도 좋습니다."
+        "80도에서 1분 15초. 우전보다 5도 높여도 좋습니다.",
+        "우전보다 진한 풀 향을 지키려면 밀봉해 냉장하고 개봉 후 한 달쯤 안에 마십니다. 곡우 뒤 채엽한 봄차인지 제조일과 여린 잎 모양을 확인하세요."
       ],
       en: [
         "Sejak",
@@ -2552,7 +2581,8 @@ window.TEAFaiData = (function () {
         "Sejak means fine sparrow, the name of a Korean grade set by picking date.",
         "Stronger grass and toast than ujeon, with a light astringency at the end.",
         "Barley rice, soybean-paste soup and braised radish or potato suit it well. A stronger grass note and toastiness than ujeon support hearty home cooking, and the light astringency at the end refreshes after doenjang's saltiness. Beside delicate sashimi, the grass note can feel a touch strong.",
-        "80 °C for 1¼ minutes; five degrees above ujeon suits it."
+        "80 °C for 1¼ minutes; five degrees above ujeon suits it.",
+        "To preserve its fuller grassy aroma, keep it sealed in the fridge and use within about a month of opening. Check that it is spring tea picked after Guyu, with a recent date and tender leaves."
       ],
       "zh-CN": [
         "细雀",
@@ -2566,7 +2596,8 @@ window.TEAFaiData = (function () {
         "“细雀”意为像麻雀舌一样小，是韩国按采摘时间分级的名称。",
         "青草香与焙香比雨前更浓，尾端略带涩。",
         "大麦饭、大酱汤和炖萝卜或土豆都很适合。比雨前茶更强的青草气息与烘焙香支撑着扎实的家常菜，尾段轻微涩感在大酱的咸味之后带来清爽。在精致生鱼片旁，青草气息可能略显强。",
-        "80度1分15秒。比雨前高5度也合适。"
+        "80度1分15秒。比雨前高5度也合适。",
+        "为保留其较浓郁的草香，需密封冷藏，开封后约一个月内饮用。选购时确认是谷雨后采制的春茶，生产日期较新、叶片嫩小。"
       ],
       "zh-TW": [
         "細雀",
@@ -2580,7 +2611,8 @@ window.TEAFaiData = (function () {
         "「細雀」意為像麻雀舌一樣小，是韓國按採摘時間分級的名稱。",
         "青草香與焙香比雨前更濃，尾端略帶澀。",
         "大麥飯、大醬湯和燉蘿蔔或燉馬鈴薯都很合適。比雨前茶更明顯的青草香與烘烤香能支撐扎實的家常菜,尾韻輕微的澀感在大醬的鹹味之後帶來清爽。在精緻的生魚片旁,青草香可能略顯強烈。",
-        "80度1分15秒。比雨前高5度也合適。"
+        "80度1分15秒。比雨前高5度也合適。",
+        "為保留其較濃郁的草香，需密封冷藏，開封後約一個月內飲用。選購時確認是穀雨後採製的春茶，生產日期較新、葉片嫩小。"
       ]
     },
     {
@@ -2607,7 +2639,8 @@ window.TEAFaiData = (function () {
         "중작은 ‘중간 참새’라는 뜻으로, 우전·세작보다 늦게 딴 등급입니다.",
         "구수함과 떫음이 함께, 수색은 짙은 연둣빛.",
         "된장찌개, 고등어구이, 김치전과 잘 어울립니다. 구수함과 떫음이 함께 있어 진한 찌개와 기름진 생선구이 옆에서도 밀리지 않고, 김치전의 매콤함 뒤에 입안을 개운하게 씻어 줍니다. 담백한 생선찜 같은 섬세한 음식에는 떫음이 앞서니 피하세요.",
-        "85도에서 1분. 잎이 두꺼워도 1분을 넘기면 떫습니다."
+        "85도에서 1분. 잎이 두꺼워도 1분을 넘기면 떫습니다.",
+        "잎이 두꺼워 우전·세작보다 덜 예민하지만 밀봉 냉장하고 개봉 후 두 달 안에 마십니다. 구수한 향이 살아 있고 제조일이 그해인 차를 고르세요."
       ],
       en: [
         "Jungjak",
@@ -2621,7 +2654,8 @@ window.TEAFaiData = (function () {
         "Jungjak means middle sparrow, a grade picked after ujeon and sejaak.",
         "Toast and astringency together; the liquor is a deep green.",
         "Soybean-paste stew, grilled mackerel and kimchi pancakes suit it well. Toastiness and astringency together hold their own beside rich stew and oily grilled fish, and it rinses the palate cleanly after kimchi jeon's heat. Avoid delicate dishes such as plain steamed fish, where the astringency takes the lead.",
-        "85 °C for 1 minute. Even a thick leaf turns bitter past it."
+        "85 °C for 1 minute. Even a thick leaf turns bitter past it.",
+        "Its thicker leaves are less delicate than Ujeon or Sejak, but still keep it sealed in the fridge and use within two months of opening. Choose tea from the current year with a lively toasted aroma."
       ],
       "zh-CN": [
         "中雀",
@@ -2635,7 +2669,8 @@ window.TEAFaiData = (function () {
         "“中雀”是中等麻雀之意，比雨前、细雀更晚采的等级。",
         "焙香与涩味并存，汤色深绿。",
         "大酱炖菜、烤鲭鱼和泡菜煎饼都很适合。烘焙香与涩感共同在浓郁炖菜与油润烤鱼旁站稳，能干净地漱清泡菜煎饼辣味之后的口腔。避免清蒸鱼等精致菜肴，涩感会占上风。",
-        "85度1分钟。叶再厚，超过1分钟也会涩。"
+        "85度1分钟。叶再厚，超过1分钟也会涩。",
+        "叶片较厚，不如雨前、细雀娇嫩，但仍需密封冷藏，开封后两个月内饮用。选购时挑当年生产、焦香鲜活的茶。"
       ],
       "zh-TW": [
         "中雀",
@@ -2649,7 +2684,8 @@ window.TEAFaiData = (function () {
         "「中雀」是中等麻雀之意，比雨前、細雀更晚採的等級。",
         "焙香與澀味並存，湯色深綠。",
         "大醬鍋、烤鯖魚和泡菜煎餅都很合適。烘烤香與澀感並行,能在豐盛的燉菜與油潤的烤魚旁站穩,泡菜煎餅的辣味之後能乾淨地洗淨口腔。避免清蒸魚等精緻料理,澀感會佔上風。",
-        "85度1分鐘。葉再厚，超過1分鐘也會澀。"
+        "85度1分鐘。葉再厚，超過1分鐘也會澀。",
+        "葉片較厚，不如雨前、細雀嬌嫩，但仍需密封冷藏，開封後兩個月內飲用。選購時挑當年生產、焦香鮮活的茶。"
       ]
     },
     {
@@ -2676,7 +2712,8 @@ window.TEAFaiData = (function () {
         "‘대작’은 큰 참새라는 뜻으로, 채취 등급의 마지막 자리입니다. 식당에서 흔히 쓰는 자리이기도 합니다.",
         "구수함과 뚜렷한 떫음, 뜨거울 때보다 식으면 부드럽습니다.",
         "매운 찌개, 제육볶음 같은 고기 요리, 백반과 잘 어울립니다. 뚜렷한 떫음과 구수함이 매운맛과 기름기를 단단히 받아 내고, 차가 조금 식으면 떫음이 부드러워져 밥과 함께 마시기 편해집니다. 섬세한 향의 고급 녹차 요리와는 거친 맛이 부딪힙니다.",
-        "90도 이상. 끓는 물에 오래 우리면 떫으니 1분을 지키세요."
+        "90도 이상. 끓는 물에 오래 우리면 떫으니 1분을 지키세요.",
+        "굵은 여름 잎이라 비교적 오래가나 밀봉해 서늘한 곳에 두고 개봉 후 몇 달 안에 마십니다. 일상차로 넉넉히 사도 되지만 제조 연도는 확인하세요."
       ],
       en: [
         "Daejak",
@@ -2690,7 +2727,8 @@ window.TEAFaiData = (function () {
         "Daejak means big sparrow, the last grade of the picking year — the cup restaurants pour.",
         "Toast with a clear astringency that softens as the cup cools.",
         "Spicy stews, meat dishes such as stir-fried pork and a plain rice set meal suit it well. Its clear astringency and toastiness firmly handle heat and grease, and as the cup cools the astringency softens, making it easy to drink with rice. Its rougher taste clashes with refined, delicately flavoured dishes.",
-        "90 °C or above. Long steeping in boiling water turns it bitter; keep it to a minute."
+        "90 °C or above. Long steeping in boiling water turns it bitter; keep it to a minute.",
+        "These coarse summer leaves keep relatively well, but store them sealed in a cool place and use within a few months of opening. It suits buying in larger amounts for daily drinking, though check the production year."
       ],
       "zh-CN": [
         "大雀",
@@ -2704,7 +2742,8 @@ window.TEAFaiData = (function () {
         "“大雀”意为大麻雀，是采摘等级的最后一档，也是餐馆常备的茶。",
         "焙香与明显的涩，凉下来会变柔和。",
         "辛辣炖菜、炒猪肉等肉类菜肴和原味米饭套餐都很适合。它清爽的涩感与烘焙香有力地应对辣味与油脂，茶汤放凉后涩感柔和，配米饭易饮。它较粗犷的滋味与精致细腻的菜肴相冲突。",
-        "90度以上。沸水久泡会涩，控制在1分钟。"
+        "90度以上。沸水久泡会涩，控制在1分钟。",
+        "粗大的夏叶相对耐放，但仍需密封存放在阴凉处，开封后数月内饮用。作为日常茶可多买一些，但要确认生产年份。"
       ],
       "zh-TW": [
         "大雀",
@@ -2718,7 +2757,8 @@ window.TEAFaiData = (function () {
         "「大雀」意為大麻雀，是採摘等級的最後一檔，也是餐館常備的茶。",
         "焙香與明顯的澀，涼下來會變柔和。",
         "辛辣燉菜、炒豬肉等肉類料理和原味白飯套餐都很合適。清晰的澀感與烘烤香能有力地應對辣味與油脂,茶湯放涼後澀感變柔和,配飯很容易入口。它較粗獷的味道與精緻細膩的料理不合。",
-        "90度以上。沸水久泡會澀，控制在1分鐘。"
+        "90度以上。沸水久泡會澀，控制在1分鐘。",
+        "粗大的夏葉相對耐放，但仍需密封存放在陰涼處，開封後數月內飲用。作為日常茶可多買一些，但要確認生產年份。"
       ]
     },
     {
@@ -2748,7 +2788,8 @@ window.TEAFaiData = (function () {
         "‘죽로(竹露)’는 대나무에 맺힌 이슬이라는 뜻으로, 하동 악양의 차밭 이름에서 왔다는 설이 있습니다.",
         "야생 차 특유의 깊은 감칠맛과 꽃 향, 떫음이 적습니다.",
         "고사리·취나물 같은 산나물, 버섯 볶음, 담백한 생선구이, 한과와 어울립니다. 야생 차의 깊은 감칠맛과 꽃 향이 산나물의 쌉싸름함과 버섯의 향을 받쳐 주고, 떫음이 적어 음식의 결을 해치지 않습니다. 강한 양념의 고기 요리는 섬세한 꽃 향을 덮습니다.",
-        "75도에서 1분 30초. 손으로 덖은 잎은 물을 넉넉히 머금습니다."
+        "75도에서 1분 30초. 손으로 덖은 잎은 물을 넉넉히 머금습니다.",
+        "솥 덖음의 꽃 향과 감칠맛이 쉽게 흐려지니 소분 밀봉해 냉장하고 개봉 후 빨리 마십니다. 하동 야생차인지와 그해 봄 제조일을 함께 확인하세요."
       ],
       en: [
         "Jukro",
@@ -2762,7 +2803,8 @@ window.TEAFaiData = (function () {
         "Jukro means bamboo dew, said to come from the name of a tea garden in Agyang.",
         "The deep umami and floral note of wild leaf, with little astringency.",
         "Mountain greens such as bracken and aster, stir-fried mushrooms, lightly grilled fish and hangwa suit it. The deep umami and florals of wild leaf support the greens' slight bitterness and the mushrooms' aroma, and low astringency never disturbs the food's texture. Strongly seasoned meat covers its delicate florals.",
-        "75 °C for 1½ minutes. Hand-fired leaf holds plenty of water."
+        "75 °C for 1½ minutes. Hand-fired leaf holds plenty of water.",
+        "The floral aroma and umami from pan-roasting fade easily, so refrigerate in small sealed portions and drink soon after opening. Verify both the Hadong wild-tea origin and a current spring production date."
       ],
       "zh-CN": [
         "竹露",
@@ -2776,7 +2818,8 @@ window.TEAFaiData = (function () {
         "“竹露”指竹叶上的露水，据说来自岳阳一处茶园的名字。",
         "野生茶特有的深厚鲜味与花香，涩味少。",
         "蕨菜、紫菀等山野菜、炒蘑菇、清淡烤鱼和韩果都很适合。野生叶深厚的鲜味与花香支撑野菜微微的苦与蘑菇的香气，低涩感不会干扰食物质地。调味浓重的肉类会盖住它细腻的花香。",
-        "75度1分30秒。手工炒的叶子吸水量大。"
+        "75度1分30秒。手工炒的叶子吸水量大。",
+        "锅炒带来的花香与鲜味容易变淡，建议小份密封冷藏，开封后尽快饮用。选购时同时确认河东野生茶产地与当年春季生产日期。"
       ],
       "zh-TW": [
         "竹露",
@@ -2790,7 +2833,8 @@ window.TEAFaiData = (function () {
         "「竹露」指竹葉上的露水，據說來自岳陽一處茶園的名字。",
         "野生茶特有的深厚鮮味與花香，澀味少。",
         "高麗菜等山野菜(蕨菜、紫菀)、炒蘑菇、微烤的魚和韓菓都很合適。野生葉深沉的鮮味與花香能支撐野菜微微的苦味與蘑菇的香氣,低澀感不會干擾食物的質地。調味濃重的肉會蓋住它細緻的花香。",
-        "75度1分30秒。手工炒的葉子吸水量大。"
+        "75度1分30秒。手工炒的葉子吸水量大。",
+        "鍋炒帶來的花香與鮮味容易變淡，建議小份密封冷藏，開封後盡快飲用。選購時同時確認河東野生茶產地與當年春季生產日期。"
       ]
     },
     /* ── 황차 ── */
@@ -2819,7 +2863,8 @@ window.TEAFaiData = (function () {
         "당나라 때 이름이 났고 오대(五代)부터 공차로 바쳐졌으며, 청나라 때는 ‘황금보다 귀하다’는 말이 있었습니다. 우릴 때 싹이 세 번 오르내린다는 이야기가 전합니다.",
         "옅은 노란 수색, 옥수수·버터 같은 단맛, 떫음이 거의 없습니다.",
         "담백한 생선찜, 맑은 죽, 은행 구이와 어울립니다. 옥수수와 버터 같은 포근한 단맛이 슴슴한 음식에 부드럽게 겹치고, 떫음이 거의 없어 섬세한 맛을 가리지 않습니다. 매운 양념 요리는 포근한 단맛과 꽃 같은 여운을 지워 버리니 피하세요.",
-        "85도. 유리잔에 우리면 싹이 서는 모습을 볼 수 있습니다."
+        "85도. 유리잔에 우리면 싹이 서는 모습을 볼 수 있습니다.",
+        "종이에 싸 익힌 싹차라 습기에 약하니 밀봉해 냉장하고 개봉 후 한 달 안에 마십니다. 싹이 곧고 황금빛을 띠며 그해 봄에 만든 차를 고르세요."
       ],
       en: [
         "Junshan Yinzhen",
@@ -2833,7 +2878,8 @@ window.TEAFaiData = (function () {
         "Famed in Tang times and sent as tribute from the Five Dynasties on, under the Qing it was said to be worth more than gold. Tradition says the buds rise and fall three times as they steep.",
         "A pale yellow liquor, corn-and-butter sweetness, almost no astringency.",
         "Lightly steamed fish, clear congee and roasted ginkgo nuts suit it. Its cosy corn-and-butter sweetness layers softly over plain food, and with almost no astringency it never masks delicate flavours. Avoid spicy seasoned dishes, which erase its warm sweetness and floral finish.",
-        "85 °C. In a glass you can watch the buds stand up."
+        "85 °C. In a glass you can watch the buds stand up.",
+        "These buds, matured wrapped in paper, are sensitive to moisture, so keep them sealed in the fridge and use within a month of opening. Choose straight, golden buds made in the current spring."
       ],
       "zh-CN": [
         "君山银针",
@@ -2847,7 +2893,8 @@ window.TEAFaiData = (function () {
         "唐代盛名，五代起为贡茶，清代有“贵于黄金”之说。相传冲泡时芽会在杯中三起三落。",
         "汤色浅黄，玉米与奶油般的甜，几乎没有涩味。",
         "清淡蒸鱼、清粥和烤银杏都很适合。它温馨的玉米与黄油甘甜柔和地叠在朴素食物之上，几乎没有涩感，不会掩盖精致滋味。避免辛辣调味菜，会抹去它温暖的甘甜与花香尾韵。",
-        "85度。用玻璃杯能看见芽竖起来的样子。"
+        "85度。用玻璃杯能看见芽竖起来的样子。",
+        "此芽茶以纸包裹闷黄，怕潮，需密封冷藏，开封后一个月内饮用。选购时挑芽头挺直、色泽金黄的当年春茶。"
       ],
       "zh-TW": [
         "君山銀針",
@@ -2861,7 +2908,8 @@ window.TEAFaiData = (function () {
         "唐代盛名，五代起為貢茶，清代有「貴於黃金」之說。相傳沖泡時芽會在杯中三起三落。",
         "湯色淺黃，玉米與奶油般的甜，幾乎沒有澀味。",
         "清蒸魚、清粥和烤銀杏都很合適。溫暖的玉米與奶油甜香柔和地疊在清淡食物之上,幾乎沒有澀感,不會掩蓋細緻的味道。避免辛辣調味的菜,以免抹去它溫暖的甜味與花香尾韻。",
-        "85度。用玻璃杯能看見芽豎起來的樣子。"
+        "85度。用玻璃杯能看見芽豎起來的樣子。",
+        "此芽茶以紙包裹悶黃，怕潮，需密封冷藏，開封後一個月內飲用。選購時挑芽頭挺直、色澤金黃的當年春茶。"
       ]
     },
     {
@@ -2889,7 +2937,8 @@ window.TEAFaiData = (function () {
         "서한 때 차를 심었다는 전승이 있는 산지로, 당나라 때부터 공차로 바쳐진 중국에서 가장 오래된 명차 가운데 하나입니다.",
         "옥수수·버터·은은한 꽃 향, 부드러운 단맛.",
         "담백한 중식 볶음, 죽, 달걀찜이나 스크램블 같은 달걀 요리와 어울립니다. 옥수수와 버터의 부드러운 단맛이 달걀의 고소함과 잘 겹치고, 은은한 꽃 향이 기름지지 않은 중식과도 가볍게 어울립니다. 마라처럼 강한 향신료 요리는 부드러운 향을 덮습니다.",
-        "85도에서 1분 30초. 민황한 잎은 열에 약합니다."
+        "85도에서 1분 30초. 민황한 잎은 열에 약합니다.",
+        "쌓아 익힌 싹의 단맛이 습기에 무너지기 쉬워 밀봉 냉장하고 냄새 강한 식품과 떨어뜨립니다. 구매 시 봄 제조일과 싹의 황색이 고른지 확인하세요."
       ],
       en: [
         "Mengding Huangya",
@@ -2903,7 +2952,8 @@ window.TEAFaiData = (function () {
         "Tradition says tea was planted here in the Western Han; sent as tribute from the Tang on, it is among China's oldest famous teas.",
         "Corn, butter and a quiet floral note, with a soft sweetness.",
         "Light Chinese stir-fries, congee and egg dishes such as steamed egg or scrambled eggs suit it. Its soft corn-and-butter sweetness meets the richness of egg, and the quiet florals sit lightly with non-greasy Chinese food. Strongly spiced dishes such as mala cover its gentle aroma.",
-        "85 °C for 1½ minutes. Yellowed leaf dislikes heat."
+        "85 °C for 1½ minutes. Yellowed leaf dislikes heat.",
+        "The sweetness of these pile-matured buds is easily dulled by moisture, so refrigerate sealed and keep away from strong-smelling foods. Check for a spring production date and evenly yellow buds."
       ],
       "zh-CN": [
         "蒙顶黄芽",
@@ -2917,7 +2967,8 @@ window.TEAFaiData = (function () {
         "相传西汉已在此种茶，唐代起为贡茶，是中国最古老的名茶之一。",
         "玉米、奶油与淡淡花香，柔和的甜。",
         "清淡中式小炒、清粥和蒸蛋或炒蛋等蛋类菜肴都很适合。它柔和的玉米与黄油甘甜与蛋的丰润相遇，安静的花香与不油腻的中餐轻轻相伴。麻辣等香料浓重的菜肴会盖住它温和的香气。",
-        "85度1分30秒。闷黄过的叶子怕热。"
+        "85度1分30秒。闷黄过的叶子怕热。",
+        "堆闷芽茶的甜润容易受潮影响，需密封冷藏，并远离气味浓烈的食物。选购时确认春季生产日期，以及芽色是否均匀金黄。"
       ],
       "zh-TW": [
         "蒙頂黃芽",
@@ -2931,7 +2982,8 @@ window.TEAFaiData = (function () {
         "相傳西漢已在此種茶，唐代起為貢茶，是中國最古老的名茶之一。",
         "玉米、奶油與淡淡花香，柔和的甜。",
         "清淡的中式炒菜、粥,以及蒸蛋或炒蛋等蛋料理都很合適。柔和的玉米與奶油甜香與蛋的豐潤相遇,安靜的花香輕輕陪伴不油膩的中菜。麻辣等香料濃重的菜會蓋住它溫和的香氣。",
-        "85度1分30秒。悶黃過的葉子怕熱。"
+        "85度1分30秒。悶黃過的葉子怕熱。",
+        "堆悶芽茶的甜潤容易受潮影響，需密封冷藏，並遠離氣味濃烈的食物。選購時確認春季生產日期，以及芽色是否均勻金黃。"
       ]
     },
     {
@@ -2959,7 +3011,8 @@ window.TEAFaiData = (function () {
         "명나라 때 곽산의 차가 공차로 올라갔다는 기록이 있습니다. 오랫동안 소량만 만들어졌습니다.",
         "부드러운 곡물 향과 단맛, 끝의 옅은 떫음.",
         "담백한 중식, 맑은 죽, 볶은 견과와 어울립니다. 부드러운 곡물 향과 단맛이 자극 없는 음식의 고소함을 따라가고, 끝의 옅은 떫음이 입안을 가볍게 정리해 줍니다. 진한 소스의 고기 요리와는 곡물 향이 묻히니 피하는 편이 좋습니다.",
-        "85도에서 1분 20초. 잎이 작아 금방 우러납니다."
+        "85도에서 1분 20초. 잎이 작아 금방 우러납니다.",
+        "살짝 덖어 익힌 잎차라 밀봉해 냉장하고 개봉 후 한두 달 안에 마십니다. 곡물 향이 부드럽게 나고 잎이 황록색으로 고른 봄차를 고르세요."
       ],
       en: [
         "Huoshan Huangya",
@@ -2973,7 +3026,8 @@ window.TEAFaiData = (function () {
         "Ming records list Huoshan tea as tribute; for centuries it was made only in small amounts.",
         "Soft grain and sweetness with a faint astringency at the end.",
         "Light Chinese dishes, clear congee and roasted nuts suit it. Its soft grain aroma and sweetness follow the savouriness of unstimulating food, and the faint astringency at the end lightly tidies the palate. Avoid meat in rich sauces, where the grain note gets buried.",
-        "85 °C for 1¼ minutes. The small leaf opens quickly."
+        "85 °C for 1¼ minutes. The small leaf opens quickly.",
+        "This lightly roasted, matured leaf tea should be kept sealed in the fridge and used within one to two months of opening. Choose spring tea with a soft grain aroma and evenly yellow-green leaves."
       ],
       "zh-CN": [
         "霍山黄芽",
@@ -2987,7 +3041,8 @@ window.TEAFaiData = (function () {
         "明代有霍山茶入贡的记载，长期只少量制作。",
         "柔和的谷物香与甜，尾端淡淡涩感。",
         "清淡中式菜肴、清粥和烤坚果都很适合。它柔和的谷物香与甘甜顺着无刺激食物的咸鲜，尾段淡淡的涩感轻轻收拾口腔。避免浓酱肉类，谷物香会被掩埋。",
-        "85度1分20秒。叶小，出味快。"
+        "85度1分20秒。叶小，出味快。",
+        "此茶为轻炒后闷黄的叶茶，需密封冷藏，开封后一至两个月内饮用。选购时挑谷物香柔和、叶色黄绿均匀的春茶。"
       ],
       "zh-TW": [
         "霍山黃芽",
@@ -3001,7 +3056,8 @@ window.TEAFaiData = (function () {
         "明代有霍山茶入貢的記載，長期只少量製作。",
         "柔和的穀物香與甜，尾端淡淡澀感。",
         "清淡的中菜、清粥和烘烤堅果都很合適。柔和的穀物香與甜味順著不刺激食物的鮮味,尾韻淡淡的澀感輕輕收拾口腔。避免濃醬肉類,穀物香會被埋沒。",
-        "85度1分20秒。葉小，出味快。"
+        "85度1分20秒。葉小，出味快。",
+        "此茶為輕炒後悶黃的葉茶，需密封冷藏，開封後一至兩個月內飲用。選購時挑穀物香柔和、葉色黃綠均勻的春茶。"
       ]
     },
     /* ── 우롱차 ── */
@@ -3031,7 +3087,8 @@ window.TEAFaiData = (function () {
         "1720년대 안계 송암촌의 차농 위음이 관음암 근처에서 찾은 나무에서 시작되었다는 이야기가 전합니다. 이름은 철처럼 무겁고 관음보살처럼 자비롭다는 뜻으로 풀이됩니다.",
         "난초·백합 향, 크림 같은 질감, 끝의 옅은 떫음과 돌아오는 단맛(회감).",
         "구운 고기와 숙성 치즈, 볶은 견과류, 우롱 밀크티와 잘 어울립니다. 난초 향과 크림 같은 질감이 기름진 맛을 부드럽게 감싸고, 끝의 옅은 떫음이 입을 개운하게 정리해 줍니다. 향이 섬세하니 마늘·고추 양념이 강한 음식은 피하세요.",
-        "첫 물은 세차로 버립니다. 구형 차는 포다에 충분히 열려야 하므로 45초를 지키세요."
+        "첫 물은 세차로 버립니다. 구형 차는 포다에 충분히 열려야 하므로 45초를 지키세요.",
+        "청향형은 난초 향이 핵심이라 밀봉해 냉장하고 개봉 후 한두 달 안에 마십니다. 봄·가을차인지 확인하고, 진공 포장이 풀리지 않은 것을 고르세요."
       ],
       en: [
         "Anxi Tieguanyin",
@@ -3045,7 +3102,8 @@ window.TEAFaiData = (function () {
         "Tradition traces it to a bush found near the Guanyin temple by Wei Yin of Songyan village in the 1720s; the name is read as heavy as iron and as merciful as Guanyin.",
         "Orchid and lily, a creamy texture, a faint astringency that turns into returning sweetness.",
         "It pairs well with grilled meat, aged cheese, roasted nuts and oolong milk tea. The orchid aroma and creamy texture softly wrap rich, fatty flavors, while the faint astringency at the end leaves the mouth refreshed. Its scent is delicate, so avoid dishes heavy with garlic or chili seasoning.",
-        "Rinse the first pour away. A rolled tea needs the full 45 seconds to open."
+        "Rinse the first pour away. A rolled tea needs the full 45 seconds to open.",
+        "For the fragrant style, orchid aroma is key, so keep it sealed in the fridge and use within one to two months of opening. Check whether it is spring or autumn tea and choose intact vacuum packaging."
       ],
       "zh-CN": [
         "安溪铁观音",
@@ -3059,7 +3117,8 @@ window.TEAFaiData = (function () {
         "相传1720年代安溪松岩村茶农魏荫在观音岩附近发现一株茶树，由此开始。名字被解为“铁一般重、观音般慈悲”。",
         "兰花与百合香，奶油般的质地，尾端轻涩转为回甘。",
         "与烤肉、熟成奶酪、烤坚果和乌龙奶茶都很搭配。兰花香与奶油般质地柔和地包裹丰润油脂的滋味，尾段淡淡的涩感让口腔清爽。它的香气细腻，避免蒜味或辣椒调味重的菜肴。",
-        "第一泡洗茶倒掉。球形茶第一泡要足45秒才展开。"
+        "第一泡洗茶倒掉。球形茶第一泡要足45秒才展开。",
+        "清香型以兰花香为核心，需密封冷藏，开封后一至两个月内饮用。选购时确认春茶或秋茶，并挑真空包装完好的产品。"
       ],
       "zh-TW": [
         "安溪鐵觀音",
@@ -3073,7 +3132,8 @@ window.TEAFaiData = (function () {
         "相傳1720年代安溪松岩村茶農魏蔭在觀音岩附近發現一株茶樹，由此開始。名字被解為「鐵一般重、觀音般慈悲」。",
         "蘭花與百合香，奶油般的質地，尾端輕澀轉為回甘。",
         "很適合搭配烤肉、熟成起司、烘烤堅果和烏龍奶茶。蘭花香與綿密的質地柔和地包裹豐厚油潤的味道,尾韻淡淡的澀感讓口腔恢復清爽。它的香氣細緻,請避免大蒜或辣椒調味重的菜。",
-        "第一泡洗茶倒掉。球形茶第一泡要足45秒才展開。"
+        "第一泡洗茶倒掉。球形茶第一泡要足45秒才展開。",
+        "清香型以蘭花香為核心，需密封冷藏，開封後一至兩個月內飲用。選購時確認春茶或秋茶，並挑真空包裝完好的產品。"
       ]
     },
     {
@@ -3103,7 +3163,8 @@ window.TEAFaiData = (function () {
         "명나라 때 과거길의 수재 정현(丁顯)이 우이산의 차로 병이 나은 뒤 붉은 도포를 바위에 걸었다는 전설이 있습니다. 모수는 구룡과(九龍窠) 절벽의 여섯 그루로 전합니다.",
         "구운 곡물·코코아·젖은 바위 냄새, 두꺼운 바디, 긴 여운.",
         "양고기 구이, 훈제 오리, 된장찌개 같은 된장 요리, 카카오 함량이 높은 다크초콜릿과 잘 맞습니다. 구운 곡물과 코코아 향이 훈연 향·된장의 구수함과 겹치고, 두꺼운 바디가 진한 맛에 밀리지 않습니다. 신맛이 강한 샐러드나 초절임과는 향이 부딪힙니다.",
-        "끓는 물 98~100도. 첫 물은 세차. 배화한 차는 3포부터 향이 열립니다."
+        "끓는 물 98~100도. 첫 물은 세차. 배화한 차는 3포부터 향이 열립니다.",
+        "숯불 볶음이 강해 밀봉하면 상온의 서늘하고 건조한 곳에서도 잘 보관됩니다. 볶은 향이 가라앉은 뒤 마시려면 제조 후 몇 달 지난 차도 좋습니다."
       ],
       en: [
         "Da Hong Pao (Wuyi)",
@@ -3117,7 +3178,8 @@ window.TEAFaiData = (function () {
         "Legend has it that Ding Xian, a scholar on his way to the examinations, was cured by Wuyi tea and hung his red robe on the rock in thanks; the mother bushes are the six on the Jiulongke cliff.",
         "Roasted grain, cocoa and wet rock, a thick body and a long finish.",
         "It goes well with grilled lamb, smoked duck, soybean-paste dishes such as doenjang stew, and high-cacao dark chocolate. The roasted grain and cocoa notes overlap with smoky flavors and the savoriness of fermented paste, and the thick body stands up to rich food. Its aroma clashes with sharply sour salads or pickles.",
-        "98–100 °C. Rinse first. A roasted tea opens from the third infusion."
+        "98–100 °C. Rinse first. A roasted tea opens from the third infusion.",
+        "Its strong charcoal roasting allows sealed storage at room temperature in a cool, dry place. If you prefer the roast to settle, tea made a few months earlier can be a good choice."
       ],
       "zh-CN": [
         "武夷大红袍",
@@ -3131,7 +3193,8 @@ window.TEAFaiData = (function () {
         "相传明代赴考的书生丁显因武夷茶治愈顽疾，把红袍披在岩上以示感恩；母树为九龙窠岩壁上的六株。",
         "焙谷、可可与湿岩气息，汤体厚，余韵长。",
         "与烤羊肉、烟熏鸭、大酱炖菜等豆酱菜肴和高可可含量黑巧克力都很搭配。烤谷物与可可香气与烟熏味和发酵酱的咸鲜重叠，厚实的体感能站稳于丰盛食物。它的香气与尖锐酸味的沙拉或泡菜相冲突。",
-        "98~100度沸水。第一泡洗茶。焙火车从第三泡开始展开。"
+        "98~100度沸水。第一泡洗茶。焙火车从第三泡开始展开。",
+        "炭火烘焙较重，密封后放在阴凉干燥的室温环境即可。若想让火香沉稳下来，可选制作后已放置数月的茶。"
       ],
       "zh-TW": [
         "武夷大紅袍",
@@ -3145,7 +3208,8 @@ window.TEAFaiData = (function () {
         "相傳明代赴考的書生丁顯因武夷茶治癒頑疾，把紅袍披在岩上以示感恩；母樹為九龍窠岩壁上的六株。",
         "焙穀、可可與濕岩氣息，湯體厚，餘韻長。",
         "很適合搭配烤羊肉、煙燻鴨、大醬鍋等豆瓣醬類料理,以及高可可含量的黑巧克力。烘烤穀物與可可的香氣與煙燻味、發酵醬料的鮮鹹重疊,厚實的茶體能站得住豐盛的食物。它的香氣與酸味尖銳的沙拉或泡菜衝突。",
-        "98~100度沸水。第一泡洗茶。焙火茶從第三泡開始展開。"
+        "98~100度沸水。第一泡洗茶。焙火茶從第三泡開始展開。",
+        "炭火烘焙較重，密封後放在陰涼乾燥的室溫環境即可。若想讓火香沉穩下來，可選製作後已放置數月的茶。"
       ]
     },
     {
@@ -3173,7 +3237,8 @@ window.TEAFaiData = (function () {
         "봉황산의 오래된 차나무를 한 그루씩 따로 만들어 ‘한 그루 한 향(單叢)’이라 부른 데서 이름이 왔습니다.",
         "백화향·치자·꿀 같은 화향이 매우 선명하고, 끝에 떫음과 회감이 옵니다.",
         "신선한 과일과 부드러운 치즈, 껍질 바삭하게 구운 생선, 얼음을 띄운 우롱 하이볼과 잘 어울립니다. 치자와 꿀 같은 선명한 화향이 과일의 단맛과 어우러지고, 끝의 떫음과 회감이 생선의 기름기를 씻어 줍니다. 진한 크림소스 요리는 꽃향을 덮어 버립니다.",
-        "짧게 여러 번. 15~30초를 넘기면 화향이 무너집니다."
+        "짧게 여러 번. 15~30초를 넘기면 화향이 무너집니다.",
+        "향형이 생명이라 밀봉해 서늘한 곳에 두고, 청향이 강한 차는 냉장해 개봉 후 빨리 마십니다. 살 때는 향형 이름과 채엽 계절을 확인하세요."
       ],
       en: [
         "Phoenix Dancong",
@@ -3187,7 +3252,8 @@ window.TEAFaiData = (function () {
         "Each old bush on Phoenix Mountain is made separately, hence dancong — single bush.",
         "Very clear white-flower, gardenia and honey aromas, with astringency and returning sweetness at the end.",
         "It pairs well with fresh fruit, soft cheese, fish grilled with crisp skin, and an iced oolong highball. The vivid gardenia and honey florals mingle with the fruit's sweetness, while the astringency and returning sweetness at the end wash away the fish's oiliness. Rich cream-sauce dishes will bury the floral aroma.",
-        "Short and many. Past 15–30 seconds the flowers fall apart."
+        "Short and many. Past 15–30 seconds the flowers fall apart.",
+        "Aroma type is everything, so keep it sealed in a cool place; strongly fragrant styles benefit from refrigeration and prompt drinking after opening. When buying, check the named aroma type and picking season."
       ],
       "zh-CN": [
         "凤凰单丛",
@@ -3201,7 +3267,8 @@ window.TEAFaiData = (function () {
         "凤凰山的老树一棵一棵单独制作，所以叫“单丛”。",
         "白花香、栀子与蜂蜜香非常清晰，尾端带涩与回甘。",
         "与新鲜水果、软奶酪、脆皮烤鱼和冰乌龙高球都很搭配。鲜明的栀子花与蜂蜜花香与水果的甘甜交融，尾段的涩感与回甘洗去鱼的油腻。浓郁奶油酱汁菜肴会掩埋花香。",
-        "短泡多泡。超过15~30秒花香就散了。"
+        "短泡多泡。超过15~30秒花香就散了。",
+        "香型是其灵魂，需密封存放在阴凉处；清香浓郁的茶宜冷藏，开封后尽快饮用。选购时确认香型名称与采摘季节。"
       ],
       "zh-TW": [
         "鳳凰單叢",
@@ -3215,7 +3282,8 @@ window.TEAFaiData = (function () {
         "鳳凰山的老樹一棵一棵單獨製作，所以叫「單叢」。",
         "白花香、梔子與蜂蜜香非常清晰，尾端帶澀與回甘。",
         "很適合搭配新鮮水果、軟質起司、脆皮烤魚,以及冰烏龍高球酒。鮮明的梔子花與蜂蜜花香與水果的甜味交融,尾韻的澀感與回甘能洗去魚的油膩。濃郁的奶油醬料理會埋沒花香。",
-        "短泡多泡。超過15~30秒花香就散了。"
+        "短泡多泡。超過15~30秒花香就散了。",
+        "香型是其靈魂，需密封存放在陰涼處；清香濃郁的茶宜冷藏，開封後盡快飲用。選購時確認香型名稱與採摘季節。"
       ]
     },
     {
@@ -3243,7 +3311,8 @@ window.TEAFaiData = (function () {
         "1855년 과거에 합격한 임봉지(林鳳池)가 푸젠 우이산에서 묘목 36주를 가져와 심었다는 이야기가 전합니다. ‘동정’은 발끝이 얼 만큼 추운 산길을 올라야 닿는 산꼭대기라는 민간 어원이 전합니다.",
         "구운 곡물과 밤, 난초 향, 부드러운 단맛.",
         "구운 채소와 삼겹살, 구운 파인애플, 숙성 치즈와 잘 어울립니다. 구운 곡물과 밤의 고소함이 고기의 풍미를 받쳐 주고, 부드러운 단맛이 삼겹살의 느끼함을 덜어 줍니다. 신맛이 도드라지는 피클류와는 단맛의 균형이 깨지기 쉽습니다.",
-        "95도에서 45초. 배화가 중간이라 2포부터 단맛이 올라옵니다."
+        "95도에서 45초. 배화가 중간이라 2포부터 단맛이 올라옵니다.",
+        "중배화라 밀봉하면 상온 보관이 가능하고 볶은 향이 몇 달에 걸쳐 부드러워집니다. 난초 향을 살린 차는 냉장하고, 배화 정도를 확인해 고르세요."
       ],
       en: [
         "Dong Ding",
@@ -3257,7 +3326,8 @@ window.TEAFaiData = (function () {
         "In 1855 the examination graduate Lin Fengchi is said to have brought 36 seedlings from Wuyi in Fujian and planted them here; folk etymology says dong ding, 'frozen peak', names a summit reached by a path cold enough to freeze your toes.",
         "Roasted grain and chestnut, orchid, a soft sweetness.",
         "It pairs well with roasted vegetables, pork belly, grilled pineapple and aged cheese. The roasted grain and chestnut richness supports the meat's flavor, and the soft sweetness eases the pork belly's greasiness. Strongly sour pickles can throw its sweet balance off.",
-        "95 °C for 45 seconds. With medium roast the sweetness rises from the second infusion."
+        "95 °C for 45 seconds. With medium roast the sweetness rises from the second infusion.",
+        "Medium roasting allows sealed room-temperature storage, and the roasted notes soften over a few months. Refrigerate styles that emphasize orchid aroma, and check the roast level when buying."
       ],
       "zh-CN": [
         "冻顶乌龙",
@@ -3271,7 +3341,8 @@ window.TEAFaiData = (function () {
         "相传1855年举人林凤池从福建武夷山带回36株茶苗种植。“冻顶”民间说法指上山路冷得冻脚的山顶。",
         "焙谷与栗子、兰花香，柔和的甜。",
         "与烤蔬菜、五花肉、烤菠萝和熟成奶酪都很搭配。烤谷物与栗子的丰润支撑肉的滋味，柔和的甘甜缓和五花肉的油腻。酸味强的泡菜可能打破它甘甜的平衡。",
-        "95度45秒。中焙火，第二泡起甜味上来。"
+        "95度45秒。中焙火，第二泡起甜味上来。",
+        "中度烘焙可密封常温保存，焙香会在数月间逐渐柔和。偏重兰花香的茶宜冷藏，选购时确认烘焙程度。"
       ],
       "zh-TW": [
         "凍頂烏龍",
@@ -3285,7 +3356,8 @@ window.TEAFaiData = (function () {
         "相傳1855年舉人林鳳池從福建武夷山帶回36株茶苗種植。「凍頂」民間說法指上山路冷得凍腳的山頂。",
         "焙穀與栗子、蘭花香，柔和的甜。",
         "很適合搭配烤蔬菜、五花肉、烤鳳梨和熟成起司。烘烤穀物與栗子的豐潤支撐肉的風味,柔和的甜味能緩和五花肉的油膩。酸味強的泡菜可能打亂它甜味的平衡。",
-        "95度45秒。中焙火，第二泡起甜味上來。"
+        "95度45秒。中焙火，第二泡起甜味上來。",
+        "中度烘焙可密封常溫保存，焙香會在數月間逐漸柔和。偏重蘭花香的茶宜冷藏，選購時確認烘焙程度。"
       ]
     },
     {
@@ -3314,7 +3386,8 @@ window.TEAFaiData = (function () {
         "1980년대 대만 고산차 붐과 함께 아리산 차밭이 넓어졌습니다. 고도가 높을수록 감칠맛이 강해 ‘고산차’라 부릅니다.",
         "난초·크림·청사과, 맑고 긴 단맛, 떫음이 거의 없습니다.",
         "제철 과일과 찐 흰살생선, 판나코타 같은 가벼운 디저트와 잘 어울립니다. 난초·크림·청사과의 맑은 향이 담백한 맛을 해치지 않고, 떫음이 거의 없어 섬세한 요리와도 조용히 어울립니다. 진한 양념의 볶음 요리는 맑은 단맛을 가려 버립니다.",
-        "95도에서 50초. 구형이라 첫 물에서 충분히 펴지게 하세요."
+        "95도에서 50초. 구형이라 첫 물에서 충분히 펴지게 하세요.",
+        "청향이 생명이라 진공 밀봉해 냉장 보관하고, 꺼낼 때는 밀봉한 채 상온에 두어 결로를 피합니다. 개봉 후 빨리 마시고, 구매 시 수확 계절과 제조일을 확인하세요."
       ],
       en: [
         "High Mountain Oolong (Alishan)",
@@ -3328,7 +3401,8 @@ window.TEAFaiData = (function () {
         "Alishan's gardens spread with Taiwan's high-mountain tea boom in the 1980s; the higher the garden, the stronger the umami.",
         "Orchid, cream and green apple, a clear long sweetness, almost no astringency.",
         "It pairs well with seasonal fruit, steamed white fish and light desserts such as panna cotta. The clear notes of orchid, cream and green apple never overpower delicate flavors, and with almost no astringency it sits quietly beside refined dishes. Heavily seasoned stir-fries will mask its clear sweetness.",
-        "95 °C for 50 seconds. The rolled leaf needs the full first pour to open."
+        "95 °C for 50 seconds. The rolled leaf needs the full first pour to open.",
+        "Its fresh floral aroma is key, so keep it vacuum-sealed in the fridge and let the sealed pack warm up before opening to avoid condensation. Drink it soon after opening, and check the harvest season and production date when buying."
       ],
       "zh-CN": [
         "阿里山高山乌龙",
@@ -3342,7 +3416,8 @@ window.TEAFaiData = (function () {
         "1980年代台湾高山茶热潮中阿里山茶园扩大。海拔越高鲜味越强，故称高山茶。",
         "兰花、奶油与青苹果，清亮的长甜，几乎没有涩。",
         "与时令水果、清蒸白肉鱼和意式奶冻等清淡甜点都很搭配。兰花、奶油与青苹果的清澈气息不会压过精致滋味，几乎没有涩感，能安静地陪伴精致菜肴。调味浓重的炒菜会掩盖它清澈的甘甜。",
-        "95度50秒。球形茶第一泡要让叶子充分展开。"
+        "95度50秒。球形茶第一泡要让叶子充分展开。",
+        "清香是关键，应真空密封冷藏，取出时保持密封回温以避免结露。开封后尽快饮用，购买时确认采摘季节和生产日期。"
       ],
       "zh-TW": [
         "阿里山高山烏龍",
@@ -3356,7 +3431,8 @@ window.TEAFaiData = (function () {
         "1980年代台灣高山茶熱潮中阿里山茶園擴大。海拔越高鮮味越強，故稱高山茶。",
         "蘭花、奶油與青蘋果，清亮的長甜，幾乎沒有澀。",
         "很適合搭配時令水果、清蒸白肉魚和奶酪等清淡甜點。蘭花、奶油與青蘋果的清澈香氣不會壓過細緻的味道,幾乎沒有澀感,能安靜地陪伴精緻的料理。調味濃重的炒菜會掩蓋它清澈的甜味。",
-        "95度50秒。球形茶第一泡要讓葉子充分展開。"
+        "95度50秒。球形茶第一泡要讓葉子充分展開。",
+        "清香是關鍵，應真空密封冷藏，取出時保持密封回溫以避免結露。開封後盡快飲用，購買時確認採摘季節和生產日期。"
       ]
     },
     {
@@ -3385,7 +3461,8 @@ window.TEAFaiData = (function () {
         "영국 빅토리아 여왕이 이 차를 맛보고 ‘동방의 미인’이라 불렀다는 이야기가 전합니다. 대만에서는 ‘팽풍차(膨風茶)’라고도 합니다.",
         "꿀·잘 익은 복숭아·장미, 둥글고 부드러운 단맛.",
         "과일 타르트와 브리 치즈, 훈제 연어, 꿀을 곁들인 디저트와 잘 어울립니다. 꿀과 잘 익은 복숭아의 단맛이 타르트의 과일 향과 겹치고, 둥근 질감이 연어의 기름기를 부드럽게 감쌉니다. 식초가 강한 드레싱과는 달콤한 향이 부딪힙니다.",
-        "90도에서 1분. 매미 물린 잎은 뜨거운 물에서 향이 더 열립니다."
+        "90도에서 1분. 매미 물린 잎은 뜨거운 물에서 향이 더 열립니다.",
+        "꿀·복숭아 향이 섬세해 밀봉해 서늘하고 어두운 곳에 두고, 여름엔 냉장 후 결로를 피해 꺼냅니다. 개봉 후 몇 달 안에 마시고 싹 섞인 잎과 향을 보고 고르세요."
       ],
       en: [
         "Oriental Beauty",
@@ -3399,7 +3476,8 @@ window.TEAFaiData = (function () {
         "Queen Victoria is said to have named it Oriental Beauty after tasting it; in Taiwan it is also called puff-fong tea.",
         "Honey, ripe peach and rose, with a round, soft sweetness.",
         "It pairs well with fruit tarts, brie, smoked salmon and desserts served with honey. The sweetness of honey and ripe peach overlaps with the tart's fruit, and the round texture softly wraps the salmon's oiliness. Its sweet aroma clashes with strongly vinegary dressings.",
-        "90 °C for 1 minute. The bitten leaf opens further in hotter water."
+        "90 °C for 1 minute. The bitten leaf opens further in hotter water.",
+        "Its honey and peach notes are delicate, so seal it away from light in a cool place, refrigerating in summer and avoiding condensation when taking it out. Finish it within a few months of opening, and choose by the bud-tipped leaves and fragrance."
       ],
       "zh-CN": [
         "东方美人",
@@ -3413,7 +3491,8 @@ window.TEAFaiData = (function () {
         "相传英国维多利亚女王尝后称之为“东方美人”；台湾也叫“膨风茶”。",
         "蜂蜜、熟桃与玫瑰，圆润柔和的甜。",
         "与水果塔、布里奶酪、烟熏三文鱼和配蜂蜜的甜点都很搭配。蜂蜜与熟桃的甘甜与塔的水果重叠，圆润的质地柔和地包裹三文鱼的油脂。它甜美的香气与醋味浓重的调味汁相冲突。",
-        "90度1分钟。被咬过的叶在热水中香气更开。"
+        "90度1分钟。被咬过的叶在热水中香气更开。",
+        "蜜桃香细腻，应密封避光置于阴凉处，夏季可冷藏并注意避免结露。开封后数月内饮完，挑选时看带芽叶片状态与香气。"
       ],
       "zh-TW": [
         "東方美人",
@@ -3427,7 +3506,8 @@ window.TEAFaiData = (function () {
         "相傳英國維多利亞女王嘗後稱之為「東方美人」；台灣也叫「膨風茶」。",
         "蜂蜜、熟桃與玫瑰，圓潤柔和的甜。",
         "很適合搭配水果塔、布里起司、煙燻鮭魚和淋蜂蜜的甜點。蜂蜜與熟桃的甜味與塔的水果重疊,圓潤的質地柔和地包裹鮭魚的油脂。它甜美的香氣與醋味強烈的醬汁衝突。",
-        "90度1分鐘。被咬過的葉在熱水中香氣更開。"
+        "90度1分鐘。被咬過的葉在熱水中香氣更開。",
+        "蜜桃香細膩，應密封避光置於陰涼處，夏季可冷藏並注意避免結露。開封後數月內飲完，挑選時看帶芽葉片狀態與香氣。"
       ]
     },
     {
@@ -3718,7 +3798,8 @@ window.TEAFaiData = (function () {
         "1835년 영국이 이 지역을 넘겨받은 뒤, 1841년 캠벨 박사가 중국 차나무를 처음 심으며 시작된 산지입니다. 상업 재배는 아쌈이 앞섰습니다. ‘차의 샴페인’이라는 별명은 머스캣 향에서 왔습니다.",
         "청포도·머스캣·흰 꽃, 가볍고 떫음이 적습니다.",
         "스콘과 과일 타르트, 흰살생선 구이, 레몬 마들렌이 잘 어울립니다. 청포도와 머스캣의 맑은 향이 가벼운 음식의 섬세한 맛을 가리지 않고 살려 줍니다. 진한 크림소스나 매운 양념은 섬세한 향을 덮으니 피하세요.",
-        "85~90도에서 2분 30초. 우유는 넣지 않습니다."
+        "85~90도에서 2분 30초. 우유는 넣지 않습니다.",
+        "첫물의 머스캣 향은 쉽게 날아가 밀봉해 서늘하고 건조한 곳에 두고 개봉 후 빨리 마십니다. 구매 시 수확 연도와 첫물 표기를 확인하고 소량씩 사세요."
       ],
       en: [
         "Darjeeling First Flush",
@@ -3732,7 +3813,8 @@ window.TEAFaiData = (function () {
         "The district began after Britain took over the area in 1835; Dr Campbell first planted Chinese bushes in 1841. Commercial tea growing began earlier in Assam. The champagne nickname comes from its muscatel note.",
         "Green grape, muscatel and white flowers, light with little astringency.",
         "Scones, fruit tarts, grilled white fish and lemon madeleines pair beautifully. Its clear green-grape and muscatel notes lift delicate flavours instead of covering them. Avoid heavy cream sauces or spicy seasonings, which would smother its fine aroma.",
-        "85–90 °C for 2½ minutes. No milk."
+        "85–90 °C for 2½ minutes. No milk.",
+        "The first flush's muscatel aroma fades easily, so keep it sealed in a cool, dry place and drink it soon after opening. Check the harvest year and first-flush marking when buying, and buy in small amounts."
       ],
       "zh-CN": [
         "大吉岭春摘",
@@ -3746,7 +3828,8 @@ window.TEAFaiData = (function () {
         "1835年英国接管此地后，1841年坎贝尔博士首次种下中国茶树。商业种茶则以阿萨姆更早。香槟之名来自麝香葡萄香。",
         "青葡萄、麝香葡萄与白花，轻盈、涩味少。",
         "司康饼、水果塔、烤白肉鱼和柠檬玛德琳搭配极佳。它清澈的青葡萄与麝香气息提升精致滋味而不是盖住它们。避免浓重奶油酱汁或辛辣调味，会闷住它精细的香气。",
-        "85~90度2分30秒。不加牛奶。"
+        "85~90度2分30秒。不加牛奶。",
+        "春摘的麝香葡萄香易散失，应密封置于阴凉干燥处，开封后尽快饮用。购买时确认采摘年份与春摘标识，并少量购买。"
       ],
       "zh-TW": [
         "大吉嶺春摘",
@@ -3760,7 +3843,8 @@ window.TEAFaiData = (function () {
         "1835年英國接管此地後，1841年坎貝爾博士首次種下中國茶樹。商業種茶則以阿薩姆更早。香檳之名來自麝香葡萄香。",
         "青葡萄、麝香葡萄與白花，輕盈、澀味少。",
         "司康、水果塔、烤白肉魚和檸檬瑪德蓮搭配起來非常美妙。它清澈的青葡萄與麝香香氣能提升細緻的味道,而不是蓋住它們。避免濃重的奶油醬或辛辣調味,以免悶住它精細的香氣。",
-        "85~90度2分30秒。不加牛奶。"
+        "85~90度2分30秒。不加牛奶。",
+        "春摘的麝香葡萄香易散失，應密封置於陰涼乾燥處，開封後盡快飲用。購買時確認採摘年份與春摘標識，並少量購買。"
       ]
     },
     {
@@ -3788,7 +3872,8 @@ window.TEAFaiData = (function () {
         "1823년 로버트 브루스가 아쌈의 야생 차나무(assamica)를 발견한 것이 시작입니다. 큰잎 변종이라 몰트 향이 강합니다.",
         "몰트·꿀·건포도, 두꺼운 바디. CTC는 더 진하고 떫습니다.",
         "크림치즈 베이글, 버터 토스트, 초콜릿 케이크, 구운 소시지가 잘 어울립니다. 몰트와 꿀의 진한 풍미와 두꺼운 바디가 버터·크림의 고소함을 받쳐 주고, 우유를 넣으면 마살라 차이 베이스로도 좋습니다. 담백한 생선회는 진한 맛에 묻히기 쉬워요.",
-        "98도에서 3분. 우유를 넣으면 5g에 150ml로 진하게."
+        "98도에서 3분. 우유를 넣으면 5g에 150ml로 진하게.",
+        "밀봉해 서늘하고 건조한 곳에 두면 1~2년은 몰트 향을 지킬 수 있고 다른 음식 냄새는 차단하세요. 구매 시 잎 등급과 제조일을 확인하세요."
       ],
       en: [
         "Assam Orthodox",
@@ -3802,7 +3887,8 @@ window.TEAFaiData = (function () {
         "It began in 1823 when Robert Bruce found wild assamica bushes; the large leaf is why the malt is so strong.",
         "Malt, honey and raisins with a thick body; CTC is stronger and more astringent.",
         "Cream-cheese bagels, buttered toast, chocolate cake and grilled sausages all work well. Its deep malt-and-honey richness and thick body stand up to butter and cream, and with milk it makes a fine masala chai base. Very delicate dishes like plain sashimi tend to be overwhelmed.",
-        "98 °C for 3 minutes. For milk, use 5 g to 150 ml."
+        "98 °C for 3 minutes. For milk, use 5 g to 150 ml.",
+        "Sealed in a cool, dry place it keeps its malty aroma for one to two years; keep it away from other food odours. Checking the leaf grade and production date helps you judge its body when buying."
       ],
       "zh-CN": [
         "传统阿萨姆",
@@ -3816,7 +3902,8 @@ window.TEAFaiData = (function () {
         "1823年罗伯特·布鲁斯在此发现野生阿萨姆茶树，由此开始。大叶种所以麦芽香强。",
         "麦芽、蜂蜜与葡萄干，汤体厚；CTC更浓更涩。",
         "奶油奶酪贝果、黄油吐司、巧克力蛋糕和烤香肠都很合适。它深厚的麦芽与蜂蜜丰润和厚实体感能站稳于黄油与奶油，加牛奶后是很好的玛萨拉茶基底。原味生鱼片等非常精致的菜肴容易被压倒。",
-        "98度3分钟。加奶则5克配150毫升。"
+        "98度3分钟。加奶则5克配150毫升。",
+        "密封置于阴凉干燥处，可在一至两年内保持麦芽香，并隔绝其他食物气味。购买时确认叶级与生产日期，有助于判断茶体厚度。"
       ],
       "zh-TW": [
         "傳統阿薩姆",
@@ -3830,7 +3917,8 @@ window.TEAFaiData = (function () {
         "1823年羅伯特·布魯斯在此發現野生阿薩姆茶樹，由此開始。大葉種所以麥芽香強。",
         "麥芽、蜂蜜與葡萄乾，湯體厚；CTC更濃更澀。",
         "奶油起司貝果、奶油吐司、巧克力蛋糕和烤香腸都很合適。它深沉的麥芽與蜂蜜豐潤加上厚實茶體,能站得住奶油與鮮奶油,加牛奶後是很好的瑪薩拉奶茶基底。原味生魚片等非常精緻的料理容易被壓過。",
-        "98度3分鐘。加奶則5公克配150毫升。"
+        "98度3分鐘。加奶則5公克配150毫升。",
+        "密封置於陰涼乾燥處，可在一至兩年內保持麥芽香，並隔絕其他食物氣味。購買時確認葉級與生產日期，有助於判斷茶體厚度。"
       ]
     },
     {
@@ -3846,10 +3934,10 @@ window.TEAFaiData = (function () {
       l: "3g",
       s: [120, 180],
       ox: 95,
-      ko: ["아쌈 CTC", "1930년 첫 CTC 기계가 돌던 아쌈의 홍차 — 과립 잎이 진한 붉은빛과 강한 몰트를 우유·향신료 속에서도 냅니다.", "95%", "150ml에 3g, 스트레이트는 200ml에 3g", "1~2회", "100도에서 2분. 길게 우리면 떫어집니다.", "인도 아쌈, 브라마푸트라강 유역의 평원 다원. 아쌈 생산량의 대부분이 CTC로 가공됩니다.", "위조 → CTC(부수고·찢고·말기) → 산화 → 건조. 롤러가 잎을 과립처럼 잘게 부숴 짧은 시간에 진하게 우러납니다.", "1930년 아쌈의 아뭉구리 다원에서 윌리엄 맥커처의 감독 아래 첫 CTC 기계가 가동된 것이 시작입니다. 지금은 인도·아프리카 홍차의 표준 방식입니다.", "강한 몰트와 산뜻한 떫음, 진한 붉은빛. 오서독스 아쌈보다 거칠지만 우유·설탕·향신료를 이겨 냅니다.", "마살라 차이, 밀크티, 클로티드 크림을 올린 스콘, 진한 초콜릿 디저트가 잘 어울립니다. 빠르고 진하게 우러나는 힘이 우유와 향신료 속에서도 중심을 잡아 줍니다. 아주 섬세한 디저트는 강한 떫음에 눌리기 쉬워요.", "100도에서 2분을 넘기지 마세요. 우유를 넣을 땐 150ml에 3g으로 진하게 우려야 우유에 지지 않습니다."],
-      en: ["Assam CTC", "CTC black tea, begun with the first machine at Amgoorie in 1930 — granule leaf brews deep red and bold malt that stands up to milk and spice.", "95%", "3 g to 150 ml; 3 g to 200 ml straight", "1–2 infusions", "100 °C for 2 minutes — longer turns bitter.", "The plains estates of Assam, India, along the Brahmaputra. Most of Assam's output is made as CTC.", "Withering → CTC (crush, tear, curl) → oxidation → drying. Rollers shred the leaf into granules that colour the cup in moments.", "The first CTC machine entered service in 1930 at the Amgoorie estate in Assam, under William McKercher. It is now the standard method for Indian and African black tea.", "Bold malt and brisk astringency with a deep red liquor; rougher than orthodox Assam, but it stands up to milk, sugar and spice.", "Masala chai, milk tea, scones with clotted cream and rich chocolate desserts all work well. Its fast, strong extraction holds its centre through milk and spice. Very delicate desserts are easily pressed down by its briskness.", "Keep it under 2 minutes at 100 °C. For milk, brew strong — 3 g to 150 ml — so it does not fade."],
-      "zh-CN": ["阿萨姆CTC", "1930年阿姆古里茶园第一台机器开启的CTC红茶——颗粒叶冲出深红色汤与浓烈麦芽香，牛奶香料也压不住。", "95%", "150毫升配3克，直饮200毫升配3克", "1~2泡", "100度泡2分钟，久泡会苦。", "印度阿萨姆，布拉马普特拉河流域的平原茶园。阿萨姆产量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·卷曲） → 发酵 → 干燥。滚筒把叶片碾成小颗粒，片刻就出浓色。", "1930年，阿萨姆Amgoorie茶园在William McKercher监督下让第一台CTC机投入使用。如今它已是印度与非洲红茶的标准工艺。", "强麦芽与爽利的涩，汤色深红。比传统阿萨姆粗犷，但顶得住牛奶、糖与香料。", "玛萨拉奶茶、奶茶、司康配凝脂奶油和浓郁巧克力甜点都很合适。它出汤快而有力，在牛奶与香料中也能站稳中心。味道细腻的甜点容易被它的爽涩压住。", "100度不要超过2分钟。加奶时用150毫升配3克，泡浓一些才不会被牛奶冲淡。"],
-      "zh-TW": ["阿薩姆CTC", "1930年阿姆古里茶園第一台機器開啟的CTC紅茶——顆粒葉沖出深紅色湯與濃烈麥芽香，牛奶香料也壓不住。", "95%", "150毫升配3公克，直飲200毫升配3公克", "1~2泡", "100度泡2分鐘，久泡會苦。", "印度阿薩姆，布拉馬普特拉河流域的平原茶園。阿薩姆產量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·捲曲） → 發酵 → 乾燥。滾筒把葉片碾成小顆粒，片刻就出濃色。", "1930年，阿薩姆Amgoorie茶園在William McKercher監督下讓第一台CTC機投入使用。如今它已是印度與非洲紅茶的標準工藝。", "強麥芽與爽利的澀，湯色深紅。比傳統阿薩姆粗獷，但頂得住牛奶、糖與香料。", "瑪薩拉奶茶、奶茶、司康配凝脂奶油和濃郁巧克力甜點都很合適。它出湯快而有力，在牛奶與香料中也能站穩中心。味道細膩的甜點容易被它的爽澀壓住。", "100度不要超過2分鐘。加奶時用150毫升配3公克，泡濃一些才不會被牛奶沖淡。"]
+      ko: ["아쌈 CTC", "1930년 첫 CTC 기계가 돌던 아쌈의 홍차 — 과립 잎이 진한 붉은빛과 강한 몰트를 우유·향신료 속에서도 냅니다.", "95%", "150ml에 3g, 스트레이트는 200ml에 3g", "1~2회", "100도에서 2분. 길게 우리면 떫어집니다.", "인도 아쌈, 브라마푸트라강 유역의 평원 다원. 아쌈 생산량의 대부분이 CTC로 가공됩니다.", "위조 → CTC(부수고·찢고·말기) → 산화 → 건조. 롤러가 잎을 과립처럼 잘게 부숴 짧은 시간에 진하게 우러납니다.", "1930년 아쌈의 아뭉구리 다원에서 윌리엄 맥커처의 감독 아래 첫 CTC 기계가 가동된 것이 시작입니다. 지금은 인도·아프리카 홍차의 표준 방식입니다.", "강한 몰트와 산뜻한 떫음, 진한 붉은빛. 오서독스 아쌈보다 거칠지만 우유·설탕·향신료를 이겨 냅니다.", "마살라 차이, 밀크티, 클로티드 크림을 올린 스콘, 진한 초콜릿 디저트가 잘 어울립니다. 빠르고 진하게 우러나는 힘이 우유와 향신료 속에서도 중심을 잡아 줍니다. 아주 섬세한 디저트는 강한 떫음에 눌리기 쉬워요.", "100도에서 2분을 넘기지 마세요. 우유를 넣을 땐 150ml에 3g으로 진하게 우려야 우유에 지지 않습니다.", "과립 잎은 습기와 냄새를 잘 빨아들여 밀봉해 건조한 곳에 두고, 개봉 후 몇 달 안에 쓰는 편이 좋습니다. 구매 시 포장일을 보고 소량 포장을 고르세요."],
+      en: ["Assam CTC", "CTC black tea, begun with the first machine at Amgoorie in 1930 — granule leaf brews deep red and bold malt that stands up to milk and spice.", "95%", "3 g to 150 ml; 3 g to 200 ml straight", "1–2 infusions", "100 °C for 2 minutes — longer turns bitter.", "The plains estates of Assam, India, along the Brahmaputra. Most of Assam's output is made as CTC.", "Withering → CTC (crush, tear, curl) → oxidation → drying. Rollers shred the leaf into granules that colour the cup in moments.", "The first CTC machine entered service in 1930 at the Amgoorie estate in Assam, under William McKercher. It is now the standard method for Indian and African black tea.", "Bold malt and brisk astringency with a deep red liquor; rougher than orthodox Assam, but it stands up to milk, sugar and spice.", "Masala chai, milk tea, scones with clotted cream and rich chocolate desserts all work well. Its fast, strong extraction holds its centre through milk and spice. Very delicate desserts are easily pressed down by its briskness.", "Keep it under 2 minutes at 100 °C. For milk, brew strong — 3 g to 150 ml — so it does not fade.", "The granular leaf absorbs moisture and odours readily, so keep it sealed and dry and use it within a few months of opening. Check the packing date when buying and choose small packs."],
+      "zh-CN": ["阿萨姆CTC", "1930年阿姆古里茶园第一台机器开启的CTC红茶——颗粒叶冲出深红色汤与浓烈麦芽香，牛奶香料也压不住。", "95%", "150毫升配3克，直饮200毫升配3克", "1~2泡", "100度泡2分钟，久泡会苦。", "印度阿萨姆，布拉马普特拉河流域的平原茶园。阿萨姆产量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·卷曲） → 发酵 → 干燥。滚筒把叶片碾成小颗粒，片刻就出浓色。", "1930年，阿萨姆Amgoorie茶园在William McKercher监督下让第一台CTC机投入使用。如今它已是印度与非洲红茶的标准工艺。", "强麦芽与爽利的涩，汤色深红。比传统阿萨姆粗犷，但顶得住牛奶、糖与香料。", "玛萨拉奶茶、奶茶、司康配凝脂奶油和浓郁巧克力甜点都很合适。它出汤快而有力，在牛奶与香料中也能站稳中心。味道细腻的甜点容易被它的爽涩压住。", "100度不要超过2分钟。加奶时用150毫升配3克，泡浓一些才不会被牛奶冲淡。", "颗粒茶易吸湿吸味，应密封置于干燥处，开封后数月内用完为好。购买时看包装日期，选小包装。"],
+      "zh-TW": ["阿薩姆CTC", "1930年阿姆古里茶園第一台機器開啟的CTC紅茶——顆粒葉沖出深紅色湯與濃烈麥芽香，牛奶香料也壓不住。", "95%", "150毫升配3公克，直飲200毫升配3公克", "1~2泡", "100度泡2分鐘，久泡會苦。", "印度阿薩姆，布拉馬普特拉河流域的平原茶園。阿薩姆產量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·捲曲） → 發酵 → 乾燥。滾筒把葉片碾成小顆粒，片刻就出濃色。", "1930年，阿薩姆Amgoorie茶園在William McKercher監督下讓第一台CTC機投入使用。如今它已是印度與非洲紅茶的標準工藝。", "強麥芽與爽利的澀，湯色深紅。比傳統阿薩姆粗獷，但頂得住牛奶、糖與香料。", "瑪薩拉奶茶、奶茶、司康配凝脂奶油和濃郁巧克力甜點都很合適。它出湯快而有力，在牛奶與香料中也能站穩中心。味道細膩的甜點容易被它的爽澀壓住。", "100度不要超過2分鐘。加奶時用150毫升配3公克，泡濃一些才不會被牛奶沖淡。", "顆粒茶易吸濕吸味，應密封置於乾燥處，開封後數月內用完為好。購買時看包裝日期，選小包裝。"]
     },
     {
       id: "black-nilgiri",
@@ -3875,7 +3963,8 @@ window.TEAFaiData = (function () {
         "1835년 처음 차를 심었고, 1859년 첫 상업 다원이 문을 열며 본격적으로 시작되었습니다. 고산의 청량함과 홍차의 힘을 함께 가진 차로 평가받습니다.",
         "시트러스·민트 같은 청량감, 부드러운 몰트.",
         "남인도 커리, 채소 샌드위치, 오렌지 같은 감귤 과일, 사모사가 어울립니다. 시트러스와 민트 같은 청량감이 매콤한 커리의 열기를 식혀 주고 입안을 산뜻하게 정리해 줍니다. 진한 크림 디저트는 청량감을 눌러 버리니 가볍게 드세요.",
-        "95도에서 3분. 아이스티로도 좋습니다."
+        "95도에서 3분. 아이스티로도 좋습니다.",
+        "시트러스 같은 청량감은 향이 빠지면 옅어져 밀봉해 서늘하고 건조한 곳에 냄새와 분리해 둡니다. 구매 시 제조일과 산지 표기가 분명한 것을 고르세요."
       ],
       en: [
         "Nilgiri",
@@ -3889,7 +3978,8 @@ window.TEAFaiData = (function () {
         "The British first planted tea here in 1835, and the first commercial gardens opened in 1859; it is prized for highland freshness with black-tea strength.",
         "Citrus and mint-like coolness over a soft malt.",
         "South Indian curry, vegetable sandwiches, citrus fruit like oranges and samosas pair nicely. Its citrusy, mint-like coolness takes the heat off spicy curry and leaves the palate fresh. Heavy cream desserts would flatten that brightness, so keep things light.",
-        "95 °C for 3 minutes. Good iced."
+        "95 °C for 3 minutes. Good iced.",
+        "Its citrus-like brightness dulls as aroma escapes, so keep it sealed in a cool, dry place away from odours. Choose packs with a clear production date and origin marking when buying."
       ],
       "zh-CN": [
         "尼尔吉里",
@@ -3903,7 +3993,8 @@ window.TEAFaiData = (function () {
         "1835年英国人首次在此种茶，1859年首个商业茶园开业，兼具高山清凉与红茶的力量。",
         "柑橘与薄荷般的清凉，柔和的麦芽。",
         "南印度咖喱、蔬菜三明治、橙子等柑橘水果和萨摩萨搭配得很好。它柑橘、薄荷般的清凉能缓和辛辣咖喱的热度，让口腔清爽。浓重奶油甜点会压平那份明亮，因此请保持清淡。",
-        "95度3分钟。做冰茶也好。"
+        "95度3分钟。做冰茶也好。",
+        "柑橘般的清爽感会随香气散失而变淡，应密封置于阴凉干燥处并隔绝异味。购买时选生产日期与产地标识清楚的。"
       ],
       "zh-TW": [
         "尼爾吉里",
@@ -3917,7 +4008,8 @@ window.TEAFaiData = (function () {
         "1835年英國人首次在此種茶，1859年首個商業茶園開業，兼具高山清涼與紅茶的力量。",
         "柑橘與薄荷般的清涼，柔和的麥芽。",
         "南印度咖哩、蔬菜三明治、柳橙等柑橘水果和薩摩薩餃搭配起來很不錯。它柑橘般、薄荷般的清涼能緩和辛辣咖哩的熱度,讓味蕾保持清新。濃重的奶油甜點會壓平那份明亮,因此請保持清淡。",
-        "95度3分鐘。做冰茶也好。"
+        "95度3分鐘。做冰茶也好。",
+        "柑橘般的清爽感會隨香氣散失而變淡，應密封置於陰涼乾燥處並隔絕異味。購買時選生產日期與產地標識清楚的。"
       ]
     },
     {
@@ -3944,7 +4036,8 @@ window.TEAFaiData = (function () {
         "19세기 커피 병해 이후 스리랑카 전역이 차로 바뀌었고, 누와라 엘리야는 ‘실론의 샴페인’이라 불립니다.",
         "시트러스·흰 꽃·옅은 민트, 가볍고 밝습니다.",
         "신선한 과일, 오이 샌드위치, 레몬 케이크, 마카롱 같은 가벼운 디저트가 어울립니다. 시트러스와 흰 꽃의 밝고 가벼운 향이 담백한 음식과 겹치지 않고 맑게 어우러집니다. 진한 초콜릿이나 훈제 향이 강한 음식은 이 차의 맑음을 덮어 버립니다.",
-        "90~95도에서 3분. 우유 없이 마십니다."
+        "90~95도에서 3분. 우유 없이 마십니다.",
+        "밝고 섬세한 향이라 빛과 습기를 피해 밀봉하고, 개봉 후에는 오래 두지 말고 빨리 마십니다. 구매 시 수확 시기와 신선도를 확인하세요."
       ],
       en: [
         "Nuwara Eliya",
@@ -3958,7 +4051,8 @@ window.TEAFaiData = (function () {
         "After coffee blight in the 19th century the island turned to tea; Nuwara Eliya is called the champagne of Ceylon.",
         "Citrus, white flowers and a touch of mint, light and bright.",
         "Fresh fruit, cucumber sandwiches, lemon cake and light desserts like macarons suit it well. Its bright, light citrus and white-flower notes blend cleanly with mild foods. Dark chocolate or strongly smoked dishes would cover up its clarity.",
-        "90–95 °C for 3 minutes. No milk."
+        "90–95 °C for 3 minutes. No milk.",
+        "Its bright, delicate aroma needs protection from light and moisture, so keep it sealed and drink it promptly after opening. Check the harvest timing and freshness when buying."
       ],
       "zh-CN": [
         "努沃勒埃利耶",
@@ -3972,7 +4066,8 @@ window.TEAFaiData = (function () {
         "19世纪咖啡病害后全岛改种茶，努沃勒埃利耶被称为“锡兰的香槟”。",
         "柑橘、白花与一点薄荷，轻盈明亮。",
         "新鲜水果、黄瓜三明治、柠檬蛋糕和马卡龙等清淡甜点都很适合。它明亮轻盈的柑橘与白花气息与清淡食物干净地融合。黑巧克力或烟熏浓重的菜肴会盖住它的清澈。",
-        "90~95度3分钟。不加牛奶。"
+        "90~95度3分钟。不加牛奶。",
+        "香气明亮细腻，应密封避光防潮，开封后不要久放、尽快饮用。购买时确认采摘时期与新鲜度。"
       ],
       "zh-TW": [
         "努沃勒埃利耶",
@@ -3986,7 +4081,8 @@ window.TEAFaiData = (function () {
         "19世紀咖啡病害後全島改種茶，努沃勒埃利耶被稱為「錫蘭的香檳」。",
         "柑橘、白花與一點薄荷，輕盈明亮。",
         "新鮮水果、小黃瓜三明治、檸檬蛋糕和馬卡龍等清淡甜點都很合適。它明亮輕盈的柑橘與白花香,能與清淡食物乾淨地融合。黑巧克力或煙燻味強的菜會蓋住它的清澈。",
-        "90~95度3分鐘。不加牛奶。"
+        "90~95度3分鐘。不加牛奶。",
+        "香氣明亮細膩，應密封避光防潮，開封後不要久放、盡快飲用。購買時確認採摘時期與新鮮度。"
       ]
     },
     {
@@ -4013,7 +4109,8 @@ window.TEAFaiData = (function () {
         "서늘한 품질 시즌에 만든 차에는 장미 향이 돈다고 알려져 있습니다.",
         "장미·옅은 시트러스, 중간 정도의 바디, 끝의 산뜻한 떫음.",
         "스콘, 딸기 같은 신선한 과일, 요거트 케이크, 잼 토스트가 어울립니다. 장미와 시트러스의 화사한 향이 달콤한 디저트와 조화를 이루고, 끝의 산뜻한 떫음이 단맛을 깔끔하게 끊어 줍니다. 매운 음식은 꽃향을 흐트러뜨리니 피하세요.",
-        "95도에서 3분. 우유 없이 마시면 장미 향이 살아 있습니다."
+        "95도에서 3분. 우유 없이 마시면 장미 향이 살아 있습니다.",
+        "은은한 장미 향을 지키려면 밀봉해 서늘하고 건조한 곳에 두고 강한 냄새와 분리하세요. 작은 산지라 구매 시 산지 표기가 분명한지 확인하는 것이 좋습니다."
       ],
       en: [
         "Uda Pussellawa",
@@ -4027,7 +4124,8 @@ window.TEAFaiData = (function () {
         "Tea made in the cool quality season is said to carry a hint of rose.",
         "Rose and light citrus, a medium body, a bright finish.",
         "Scones, fresh fruit like strawberries, yogurt cake and jam on toast pair well. Its rosy, citrusy brightness harmonises with sweet desserts, while the fresh astringent finish cuts the sweetness cleanly. Spicy food would scatter the floral aroma.",
-        "95 °C for 3 minutes; without milk the rose stays."
+        "95 °C for 3 minutes; without milk the rose stays.",
+        "To preserve its faint rose note, keep it sealed in a cool, dry place away from strong odours. As it comes from a small region, check that the origin is clearly marked when buying."
       ],
       "zh-CN": [
         "乌达普塞拉瓦",
@@ -4041,7 +4139,8 @@ window.TEAFaiData = (function () {
         "据说凉爽的品质季制成的茶带有玫瑰香。",
         "玫瑰与淡柑橘，中等汤体，尾端清爽的涩。",
         "司康饼、草莓等新鲜水果、酸奶蛋糕和果酱吐司搭配得很好。它玫瑰般、柑橘般的明亮与甜味甜点和谐，清新的涩感收尾干净地切断甜味。辛辣食物会打散花香。",
-        "95度3分钟。不加奶时玫瑰香更明显。"
+        "95度3分钟。不加奶时玫瑰香更明显。",
+        "为保留淡淡玫瑰香，应密封置于阴凉干燥处并远离浓烈气味。产区较小，购买时确认产地标识是否清楚。"
       ],
       "zh-TW": [
         "烏達普塞拉瓦",
@@ -4055,7 +4154,8 @@ window.TEAFaiData = (function () {
         "據說涼爽的品質季製成的茶帶有玫瑰香。",
         "玫瑰與淡柑橘，中等湯體，尾端清爽的澀。",
         "司康、草莓等新鮮水果、優格蛋糕和淋果醬的吐司搭配起來很好。它玫瑰般、柑橘般的明亮與甜的甜點和諧,清新的澀味尾韻能乾淨地切斷甜味。辛辣食物會打散花香。",
-        "95度3分鐘。不加奶時玫瑰香更明顯。"
+        "95度3分鐘。不加奶時玫瑰香更明顯。",
+        "為保留淡淡玫瑰香，應密封置於陰涼乾燥處並遠離濃烈氣味。產區較小，購買時確認產地標識是否清楚。"
       ]
     },
     {
@@ -4082,7 +4182,8 @@ window.TEAFaiData = (function () {
         "우바의 동풍 시기 차는 세계에서 가장 청량한 홍차로 꼽힙니다.",
         "멘톨·유칼립투스 같은 청량감, 끝의 떫음.",
         "신선한 과일, 부드러운 치즈, 레몬을 넣은 아이스티, 민트 샐러드가 어울립니다. 멘톨과 유칼립투스 같은 시원한 향이 느끼한 치즈 뒤에 입안을 개운하게 씻어 줍니다. 따뜻하고 진한 스튜와는 향의 결이 달라 따로 즐기는 편이 낫습니다.",
-        "95도에서 3분. 아이스티로 탁월합니다."
+        "95도에서 3분. 아이스티로 탁월합니다.",
+        "멘톨 같은 청량감은 건기 시즌 차에서 또렷해 밀봉해 서늘하고 건조한 곳에 보관합니다. 구매 시 7~9월 시즌 표기와 제조 연도를 확인하세요."
       ],
       en: [
         "Uva",
@@ -4096,7 +4197,8 @@ window.TEAFaiData = (function () {
         "Uva tea picked in the eastern-wind season is counted among the world's coolest black teas.",
         "Menthol and eucalyptus, with astringency at the end.",
         "Fresh fruit, soft cheese, lemon iced tea and mint salads go well. Its cool menthol and eucalyptus notes rinse the palate clean after rich cheese. Warm, heavy stews pull in a different direction, so it is better enjoyed apart from them.",
-        "95 °C for 3 minutes. Outstanding iced."
+        "95 °C for 3 minutes. Outstanding iced.",
+        "Its menthol-like freshness is clearest in dry-season tea, so keep it sealed in a cool, dry place. When buying, check for the July-to-September season marking and the production year."
       ],
       "zh-CN": [
         "乌伐",
@@ -4110,7 +4212,8 @@ window.TEAFaiData = (function () {
         "乌伐东风期的茶被认为世界上最清凉的红茶之一。",
         "薄荷、尤加利般的清凉，尾端带涩。",
         "新鲜水果、软奶酪、柠檬冰茶和薄荷沙拉都很合适。它清凉的薄荷醇与桉树气息在丰润奶酪之后干净地漱清口腔。温热厚重的炖菜走向不同方向，因此最好分开享用。",
-        "95度3分钟。做冰茶极好。"
+        "95度3分钟。做冰茶极好。",
+        "薄荷般的清凉感在干季茶中最明显，应密封置于阴凉干燥处。购买时确认7至9月季节标识与生产年份。"
       ],
       "zh-TW": [
         "烏伐",
@@ -4124,7 +4227,8 @@ window.TEAFaiData = (function () {
         "烏伐東風期的茶被認為世界上最清涼的紅茶之一。",
         "薄荷、尤加利般的清涼，尾端帶澀。",
         "新鮮水果、軟質起司、檸檬冰茶和薄荷沙拉都很合適。它清涼的薄荷醇與尤加利香能在豐潤的起司之後清新地洗淨味蕾。溫熱厚重的燉菜方向不同,因此最好分開享用。",
-        "95度3分鐘。做冰茶極好。"
+        "95度3分鐘。做冰茶極好。",
+        "薄荷般的清涼感在乾季茶中最明顯，應密封置於陰涼乾燥處。購買時確認7至9月季節標識與生產年份。"
       ]
     },
     {
@@ -4151,7 +4255,8 @@ window.TEAFaiData = (function () {
         "딤불라는 실론 홍차 수출의 중심지이며, 영국식 아침 홍차 블렌드의 기둥으로 쓰입니다.",
         "꽃·시트러스·몰트의 균형, 적당한 떫음.",
         "잉글리시 브렉퍼스트, 스콘, 버터 토스트, 오렌지 마멀레이드가 어울립니다. 꽃·시트러스·몰트의 균형 잡힌 맛과 적당한 떫음이 기름진 아침 식사의 느끼함을 정리해 줍니다. 섬세한 고급 생선 요리는 이 차의 힘에 눌릴 수 있습니다.",
-        "95도에서 3분. 우유를 넣어도 향이 살아 있습니다."
+        "95도에서 3분. 우유를 넣어도 향이 살아 있습니다.",
+        "꽃·시트러스·몰트의 균형은 밀봉해 서늘하고 건조한 곳에 두면 1~2년 유지하기 쉽습니다. 구매 시 시즌과 잎 등급을 확인하면 떫음의 정도를 가늠할 수 있습니다."
       ],
       en: [
         "Dimbula",
@@ -4165,7 +4270,8 @@ window.TEAFaiData = (function () {
         "Dimbula is the centre of Ceylon's tea trade and a pillar of English breakfast blends.",
         "Flower, citrus and malt in balance, with moderate astringency.",
         "A full English breakfast, scones, buttered toast and orange marmalade pair well. Its balanced flower, citrus and malt, with moderate astringency, tidies up a rich breakfast. Very delicate fish dishes can be overpowered by its strength.",
-        "95 °C for 3 minutes. Holds its aroma under milk."
+        "95 °C for 3 minutes. Holds its aroma under milk.",
+        "Sealed in a cool, dry place, its balance of floral, citrus and malt notes keeps well for one to two years. Checking the season and leaf grade when buying helps gauge its astringency."
       ],
       "zh-CN": [
         "丁布拉",
@@ -4179,7 +4285,8 @@ window.TEAFaiData = (function () {
         "丁布拉是锡兰红茶贸易的中心，也是英式早餐茶拼配的支柱。",
         "花香、柑橘与麦芽均衡，涩度适中。",
         "完整的英式早餐、司康饼、黄油吐司和橙子果酱搭配得很好。它花香、柑橘与麦芽的平衡加上适中的涩感，能收拾丰盛的早餐。非常精致的鱼类菜肴可能被它的力度压倒。",
-        "95度3分钟。加奶也留住香气。"
+        "95度3分钟。加奶也留住香气。",
+        "密封置于阴凉干燥处，花香、柑橘与麦芽的平衡可保持一至两年。购买时确认季节与叶级，有助于判断涩感程度。"
       ],
       "zh-TW": [
         "丁布拉",
@@ -4193,7 +4300,8 @@ window.TEAFaiData = (function () {
         "丁布拉是錫蘭紅茶貿易的中心，也是英式早餐茶拼配的支柱。",
         "花香、柑橘與麥芽均衡，澀度適中。",
         "完整的英式早餐、司康、奶油吐司和柳橙果醬搭配起來很好。它均衡的花香、柑橘與麥芽,加上適度的澀感,能收拾豐盛的早餐。非常精緻的魚類料理可能被它的強勁壓過。",
-        "95度3分鐘。加奶也留住香氣。"
+        "95度3分鐘。加奶也留住香氣。",
+        "密封置於陰涼乾燥處，花香、柑橘與麥芽的平衡可保持一至兩年。購買時確認季節與葉級，有助於判斷澀感程度。"
       ]
     },
     {
@@ -4220,7 +4328,8 @@ window.TEAFaiData = (function () {
         "사바라가무와는 실론 차 산지 가운데 하나로, 과일 향이 특징입니다.",
         "잘 익은 과일과 꿀, 부드러운 바디.",
         "잘 익은 과일, 캐러멜 푸딩, 꿀 케이크, 연유를 넣은 밀크티가 어울립니다. 익은 과일과 꿀의 부드러운 단맛이 디저트의 달콤함과 자연스럽게 이어지고, 우유와도 부드럽게 섞입니다. 신맛이 강한 과일은 단맛의 균형을 깨니 주의하세요.",
-        "95도에서 3분."
+        "95도에서 3분.",
+        "부드러운 잎이라 습기에 약하니 밀봉해 건조한 곳에 두고, 개봉 후에는 향이 빠지기 전에 마십니다. 구매 시 제조일이 오래되지 않은 것을 고르세요."
       ],
       en: [
         "Sabaragamuwa",
@@ -4234,7 +4343,8 @@ window.TEAFaiData = (function () {
         "One of Ceylon's tea regions, known for a fruity note.",
         "Ripe fruit and honey with a soft body.",
         "Ripe fruit, caramel pudding, honey cake and milk tea with condensed milk pair well. Its soft ripe-fruit and honey sweetness flows naturally into desserts and blends gently with milk. Very sour fruit can upset the sweet balance.",
-        "95 °C for 3 minutes."
+        "95 °C for 3 minutes.",
+        "The soft leaf is vulnerable to moisture, so keep it sealed in a dry place and drink it before the aroma fades after opening. Choose a recent production date when buying."
       ],
       "zh-CN": [
         "萨巴拉加穆瓦",
@@ -4248,7 +4358,8 @@ window.TEAFaiData = (function () {
         "萨巴拉加穆瓦是锡兰茶产区之一，以果香著称。",
         "熟果与蜂蜜，汤体柔和。",
         "熟果、焦糖布丁、蜂蜜蛋糕和加炼乳的奶茶搭配得很好。它柔和的熟果与蜂蜜甘甜自然流入甜点，并与牛奶温和融合。非常酸的水果可能打破甜味平衡。",
-        "95度3分钟。"
+        "95度3分钟。",
+        "叶片柔软怕潮，应密封置于干燥处，开封后趁香气未散尽快饮用。购买时选生产日期较近的。"
       ],
       "zh-TW": [
         "薩巴拉加穆瓦",
@@ -4262,7 +4373,8 @@ window.TEAFaiData = (function () {
         "薩巴拉加穆瓦是錫蘭茶產區之一，以果香著稱。",
         "熟果與蜂蜜，湯體柔和。",
         "熟果、焦糖布丁、蜂蜜蛋糕和加煉乳的奶茶搭配起來很好。它柔和的熟果與蜂蜜甜味自然流入甜點,並與牛奶溫和融合。非常酸的水果可能打亂甜味的平衡。",
-        "95度3分鐘。"
+        "95度3分鐘。",
+        "葉片柔軟怕潮，應密封置於乾燥處，開封後趁香氣未散盡快飲用。購買時選生產日期較近的。"
       ]
     },
     {
@@ -4289,7 +4401,8 @@ window.TEAFaiData = (function () {
         "스리랑카 차 산업은 1867년 캔디의 룰콘데라 농장에서 테일러가 차를 심은 데서 시작되었습니다.",
         "부드러운 몰트와 꽃, 떫음이 적습니다.",
         "우유를 넣은 홍차, 가벼운 카레, 달걀 요리, 버터 토스트가 어울립니다. 부드러운 몰트와 꽃 향, 적은 떫음 덕에 매콤한 카레 옆에서도 자극 없이 입안을 달래 줍니다. 아주 매운 음식은 섬세한 꽃향을 지워 버릴 수 있습니다.",
-        "95도에서 3분. 밀크티에 알맞습니다."
+        "95도에서 3분. 밀크티에 알맞습니다.",
+        "부드러운 몰트와 꽃 향은 냄새를 잘 흡수해 밀봉해 서늘하고 건조한 곳에 따로 둡니다. 구매 시 잎이 부서지지 않고 향이 맑은 것을 고르세요."
       ],
       en: [
         "Kandy",
@@ -4303,7 +4416,8 @@ window.TEAFaiData = (function () {
         "Sri Lanka's tea industry started in 1867 on Taylor's Loolecondera estate near Kandy.",
         "Soft malt and flowers, little astringency.",
         "Milk tea, mild curry, egg dishes and buttered toast pair well. Soft malt and flowers with little astringency let it soothe the palate beside spicy curry without clashing. Extremely hot dishes can erase its gentle floral notes.",
-        "95 °C for 3 minutes; suits milk."
+        "95 °C for 3 minutes; suits milk.",
+        "Its soft malt and floral notes absorb odours easily, so keep it sealed separately in a cool, dry place. When buying, look for unbroken leaves with a clean fragrance."
       ],
       "zh-CN": [
         "康提",
@@ -4317,7 +4431,8 @@ window.TEAFaiData = (function () {
         "斯里兰卡茶业始于1867年康提的卢尔孔德拉庄园。",
         "柔和的麦芽与花香，涩味少。",
         "奶茶、温和咖喱、蛋类菜肴和黄油吐司搭配得很好。柔和的麦芽与花香加上很少的涩感，让它在辛辣咖喱旁舒缓口腔而不冲突。极辣的菜肴可能抹去它温和的花香。",
-        "95度3分钟，适合加奶。"
+        "95度3分钟，适合加奶。",
+        "柔和的麦芽与花香易吸味，应单独密封置于阴凉干燥处。购买时选叶片完整、香气清净的。"
       ],
       "zh-TW": [
         "康提",
@@ -4331,7 +4446,8 @@ window.TEAFaiData = (function () {
         "斯里蘭卡茶業始於1867年康提的盧爾孔德拉莊園。",
         "柔和的麥芽與花香，澀味少。",
         "奶茶、溫和的咖哩、蛋料理和奶油吐司搭配起來很好。柔和的麥芽與花香加上低澀感,能在辛辣咖哩旁舒緩味蕾而不衝突。極燙的菜可能抹去它溫和的花香。",
-        "95度3分鐘，適合加奶。"
+        "95度3分鐘，適合加奶。",
+        "柔和的麥芽與花香易吸味，應單獨密封置於陰涼乾燥處。購買時選葉片完整、香氣清淨的。"
       ]
     },
     {
@@ -4358,7 +4474,8 @@ window.TEAFaiData = (function () {
         "루후나는 실론 차 가운데 수색이 가장 진해 밀크티용으로 많이 수출됩니다.",
         "진한 붉은 색, 굵은 몰트, 강한 떫음.",
         "연유 밀크티, 마살라 차이, 진한 아침 식사, 초콜릿 브라우니가 어울립니다. 굵은 몰트와 강한 떫음이 우유의 지방과 향신료의 힘을 받아 내며 진한 아침 한 잔으로 손색이 없습니다. 담백한 흰살생선은 강한 떫음에 눌리니 피하세요.",
-        "98도에서 3분 30초. 우유를 넣으면 부드러워집니다."
+        "98도에서 3분 30초. 우유를 넣으면 부드러워집니다.",
+        "진한 몰트 향도 습기와 냄새 앞에선 무뎌져 밀봉해 서늘하고 건조한 곳에 보관합니다. 밀크티용이면 구매 시 신선도와 잎 등급을 확인하세요."
       ],
       en: [
         "Ruhuna",
@@ -4372,7 +4489,8 @@ window.TEAFaiData = (function () {
         "Ruhuna gives Ceylon's darkest liquor and goes largely into milk tea.",
         "Deep red, broad malt, strong astringency.",
         "Milk tea with condensed milk, masala chai, a hearty breakfast and chocolate brownies suit it. Broad malt and strong astringency hold their own against milk fat and spices, making a powerful morning cup. Plain white fish would be crushed by its grip.",
-        "98 °C for 3½ minutes; milk softens it."
+        "98 °C for 3½ minutes; milk softens it.",
+        "Even its bold malt aroma dulls with moisture and odours, so keep it sealed in a cool, dry place. For milk tea, check freshness and leaf grade when buying."
       ],
       "zh-CN": [
         "鲁忽努",
@@ -4386,7 +4504,8 @@ window.TEAFaiData = (function () {
         "鲁忽努的汤色是锡兰茶中最深的，多用作奶茶。",
         "深红汤色，厚重的麦芽，涩味强。",
         "加炼乳的奶茶、玛萨拉茶、丰盛早餐和巧克力布朗尼都很适合。宽广的麦芽与强烈的涩感在牛奶脂肪与香料面前不落下风，成就一杯有力的晨间茶。原味白肉鱼会被它的抓力压碎。",
-        "98度3分30秒。加奶会变柔。"
+        "98度3分30秒。加奶会变柔。",
+        "浓厚的麦芽香遇潮与异味也会变钝，应密封置于阴凉干燥处。若用于奶茶，购买时确认新鲜度与叶级。"
       ],
       "zh-TW": [
         "魯忽努",
@@ -4400,7 +4519,8 @@ window.TEAFaiData = (function () {
         "魯忽努的湯色是錫蘭茶中最深的，多用作奶茶。",
         "深紅湯色，厚重的麥芽，澀味強。",
         "加煉乳的奶茶、瑪薩拉奶茶、扎實的早餐和巧克力布朗尼都很合適。寬廣的麥芽與強勁的澀感在牛奶脂肪與香料面前站得住,成就一杯有力的晨間茶。原味白肉魚會被它的力道壓碎。",
-        "98度3分30秒。加奶會變柔。"
+        "98度3分30秒。加奶會變柔。",
+        "濃厚的麥芽香遇潮與異味也會變鈍，應密封置於陰涼乾燥處。若用於奶茶，購買時確認新鮮度與葉級。"
       ]
     },
     {
@@ -4429,7 +4549,8 @@ window.TEAFaiData = (function () {
         "1875년 치먼의 여간신(余干臣)이 푸젠의 홍차 제법을 들여와 만들었다고 전합니다. ‘기문향’은 세계 3대 향으로 꼽힙니다.",
         "장미·난초·다크초콜릿, 부드러운 떫음과 긴 여운.",
         "다크초콜릿, 훈제 오리, 구운 버섯, 호밀빵 토스트가 어울립니다. 장미와 난초의 우아한 향에 다크초콜릿 같은 깊이가 더해져 훈제 요리의 풍미와 긴 여운으로 이어집니다. 신맛이 강한 피클류는 섬세한 향을 끊으니 곁들이지 마세요.",
-        "90~95도에서 2분 30초. 우유 없이 향을 즐깁니다."
+        "90~95도에서 2분 30초. 우유 없이 향을 즐깁니다.",
+        "장미·난초 향이 길게 피는 차라 빛과 냄새를 피해 밀봉해 서늘한 곳에 둡니다. 구매 시 가늘게 만 잎의 상태와 등급을 보고 고르세요."
       ],
       en: [
         "Keemun",
@@ -4443,7 +4564,8 @@ window.TEAFaiData = (function () {
         "Tradition says Yu Ganchen of Qimen brought the Fujian method here in 1875; the Keemun aroma is counted among the world's three great tea aromas.",
         "Rose, orchid and dark chocolate, soft astringency and a long finish.",
         "Dark chocolate, smoked duck, roasted mushrooms and rye toast pair beautifully. Rose and orchid elegance over a dark-chocolate depth carries into smoked dishes with a long finish. Sharp pickles would cut through its delicate aroma.",
-        "90–95 °C for 2½ minutes. No milk."
+        "90–95 °C for 2½ minutes. No milk.",
+        "Its long rose and orchid fragrance needs sealing away from light and odours in a cool place. When buying, judge by the condition and grade of the finely rolled leaves."
       ],
       "zh-CN": [
         "祁门红茶",
@@ -4457,7 +4579,8 @@ window.TEAFaiData = (function () {
         "相传1875年祁门人余干臣从福建引入红茶制法。“祁门香”被视为世界三大茶香之一。",
         "玫瑰、兰花与黑巧克力，涩味柔，余韵长。",
         "黑巧克力、烟熏鸭、烤蘑菇和黑麦吐司搭配极佳。玫瑰与兰花的优雅覆于黑巧克力的深度之上，延续到烟熏菜肴，尾韵悠长。尖锐的泡菜会穿透它细腻的香气。",
-        "90~95度2分30秒。不加奶。"
+        "90~95度2分30秒。不加奶。",
+        "玫瑰与兰花香悠长，应密封避光、隔绝异味，置于阴凉处。购买时看细卷叶片的状态与等级。"
       ],
       "zh-TW": [
         "祁門紅茶",
@@ -4471,7 +4594,8 @@ window.TEAFaiData = (function () {
         "相傳1875年祁門人余干臣從福建引入紅茶製法。「祁門香」被視為世界三大茶香之一。",
         "玫瑰、蘭花與黑巧克力，澀味柔，餘韻長。",
         "黑巧克力、煙燻鴨、烤蘑菇和裸麥吐司搭配起來非常美妙。玫瑰與蘭花的優雅覆在黑巧克力的深度之上,帶入煙燻料理並留下悠長尾韻。酸味尖銳的醃菜會切斷它細緻的香氣。",
-        "90~95度2分30秒。不加奶。"
+        "90~95度2分30秒。不加奶。",
+        "玫瑰與蘭花香悠長，應密封避光、隔絕異味，置於陰涼處。購買時看細捲葉片的狀態與等級。"
       ]
     },
     {
@@ -4498,7 +4622,8 @@ window.TEAFaiData = (function () {
         "명대 말 군대를 피해 자리를 뜬 사이 잎이 붉게 산화되었고, 급히 소나무로 건조한 데서 시작되었다는 이야기가 전합니다.",
         "소나무 연기·타르·말린 과일, 깊고 묵직합니다.",
         "훈제 고기, 바비큐, 숙성 치즈, 피트 위스키가 어울립니다. 소나무 연기의 묵직한 향이 훈제와 숯불 향을 같은 결로 이어 주고, 말린 과일의 단맛이 짠맛을 부드럽게 감쌉니다. 섬세한 디저트나 생선회는 연기 향에 완전히 덮이니 피하세요.",
-        "98도에서 3분. 연기가 강해 우유와도 어울립니다."
+        "98도에서 3분. 연기가 강해 우유와도 어울립니다.",
+        "소나무 연기 향이 강해 다른 차와 분리해 밀봉하고, 개봉 후에는 향이 빠지기 전에 마십니다. 구매 시 전통 훈연인지, 향만 입힌 것인지 확인하세요."
       ],
       en: [
         "Lapsang Souchong",
@@ -4512,7 +4637,8 @@ window.TEAFaiData = (function () {
         "A late-Ming story: soldiers forced the growers to flee, the leaf oxidised red, and they dried it hastily over pine.",
         "Pine smoke, tar and dried fruit, deep and heavy.",
         "Smoked meat, barbecue, aged cheese and peated whisky are natural partners. Its heavy pine smoke runs in the same line as char and smoke, while dried-fruit sweetness softens the salt. Delicate desserts and sashimi would be completely buried by the smoke.",
-        "98 °C for 3 minutes. Strong enough for milk."
+        "98 °C for 3 minutes. Strong enough for milk.",
+        "Its pine-smoke aroma is strong, so seal it separately from other teas and drink it before the smoke fades after opening. Check whether it is traditionally smoked or merely scented when buying."
       ],
       "zh-CN": [
         "正山小种",
@@ -4526,7 +4652,8 @@ window.TEAFaiData = (function () {
         "相传明末为避兵乱离开，叶子变红发酵，匆忙用松木烘干，由此开始。",
         "松烟、焦油与干果，深沉厚重。",
         "烟熏肉、烧烤、熟成奶酪和泥煤威士忌是天然伙伴。它浓重的松烟与炭火和烟熏同一脉络，干果的甘甜柔化咸味。精致甜点和生鱼片会被烟完全掩埋。",
-        "98度3分钟。烟味强，加奶也好。"
+        "98度3分钟。烟味强，加奶也好。",
+        "松烟香浓烈，应与其他茶分开密封，开封后趁烟香未散尽快饮用。购买时确认是传统烟熏还是仅加香。"
       ],
       "zh-TW": [
         "正山小種",
@@ -4540,7 +4667,8 @@ window.TEAFaiData = (function () {
         "相傳明末為避兵亂離開，葉子變紅發酵，匆忙用松木烘乾，由此開始。",
         "松煙、焦油與乾果，深沉厚重。",
         "煙燻肉、燒烤、熟成起司和泥煤威士忌是天生的夥伴。它厚重的松木煙燻與炭火、煙燻同一脈絡,果乾的甜味柔化鹹味。精緻的甜點和生魚片會被煙燻完全埋沒。",
-        "98度3分鐘。煙味強，加奶也好。"
+        "98度3分鐘。煙味強，加奶也好。",
+        "松煙香濃烈，應與其他茶分開密封，開封後趁煙香未散盡快飲用。購買時確認是傳統煙燻還是僅加香。"
       ]
     },
     {
@@ -4569,7 +4697,8 @@ window.TEAFaiData = (function () {
         "2005년 정산당(正山堂)의 강원훈(江元勳) 팀이 정산소종의 싹만으로 새 차를 만들며 이름을 붙였다고 전합니다.",
         "꿀·흰 꽃·말린 살구, 부드럽고 긴 단맛.",
         "신선한 과일, 말린 살구, 흰살생선 찜, 가벼운 쌀 케이크가 어울립니다. 꿀과 흰 꽃의 부드럽고 긴 단맛이 담백한 음식의 맛을 방해하지 않고 은은하게 받쳐 줍니다. 매운 양념이나 진한 소스는 이 차의 섬세함을 쉽게 덮어 버립니다.",
-        "85~90도에서 2분. 끓는 물은 싹을 상하게 합니다."
+        "85~90도에서 2분. 끓는 물은 싹을 상하게 합니다.",
+        "봄싹만 쓴 귀한 차라 소량씩 밀봉해 서늘하고 어두운 곳에 두고 개봉 후 빨리 마십니다. 구매 시 싹만으로 만들었는지와 제조일을 꼭 확인하세요."
       ],
       en: [
         "Jin Jun Mei",
@@ -4583,7 +4712,8 @@ window.TEAFaiData = (function () {
         "It was created in 2005 by Jiang Yuanxun's team at Zheng Shan Tang, using only buds of the lapsang bush.",
         "Honey, white flowers and dried apricot, with a soft, long sweetness.",
         "Fresh fruit, dried apricots, steamed white fish and light rice cakes pair well. Its soft, long honey-and-white-flower sweetness supports mild foods without intruding. Spicy seasonings and heavy sauces would easily cover its delicacy.",
-        "85–90 °C for 2 minutes; boiling water bruises the buds."
+        "85–90 °C for 2 minutes; boiling water bruises the buds.",
+        "Made only from spring buds, this prized tea is best bought in small amounts, sealed in a cool, dark place and drunk soon after opening. Always check that it is bud-only and note the production date when buying."
       ],
       "zh-CN": [
         "金骏眉",
@@ -4597,7 +4727,8 @@ window.TEAFaiData = (function () {
         "2005年正山堂江元勋团队只用小种的芽制成新茶，因而得名。",
         "蜂蜜、白花与杏干，柔和而长久的甜。",
         "新鲜水果、杏干、清蒸白肉鱼和清淡年糕搭配得很好。它柔和悠长的蜂蜜与白花甘甜支撑清淡食物而不侵扰。辛辣调味与浓重酱汁很容易盖住它的精致。",
-        "85~90度2分钟。沸水会伤到芽。"
+        "85~90度2分钟。沸水会伤到芽。",
+        "仅用春芽的珍贵茶，宜少量购买，密封置于阴凉避光处，开封后尽快饮用。购买时务必确认是否为纯芽及生产日期。"
       ],
       "zh-TW": [
         "金駿眉",
@@ -4611,7 +4742,8 @@ window.TEAFaiData = (function () {
         "2005年正山堂江元勳團隊只用小種的芽製成新茶，因而得名。",
         "蜂蜜、白花與杏乾，柔和而長久的甜。",
         "新鮮水果、杏桃乾、清蒸白肉魚和清淡米糕搭配起來很好。它柔和悠長的蜂蜜與白花甜味,能支撐清淡食物而不侵擾。辛辣調味和濃重醬汁很容易蓋住它的細緻。",
-        "85~90度2分鐘。沸水會傷到芽。"
+        "85~90度2分鐘。沸水會傷到芽。",
+        "僅用春芽的珍貴茶，宜少量購買，密封置於陰涼避光處，開封後盡快飲用。購買時務必確認是否為純芽及生產日期。"
       ]
     },
     {
@@ -4639,7 +4771,8 @@ window.TEAFaiData = (function () {
         "1939년 펑칭에서 처음 만들어진 비교적 젊은 홍차입니다.",
         "꿀·말린 자두·몰트, 두꺼운 바디.",
         "볶음 요리 같은 중식, 바비큐, 꿀을 넣은 밀크티, 월병이 어울립니다. 꿀과 말린 자두의 단맛, 두꺼운 바디가 기름진 중식과 숯불 향을 받아 내고 식후 입안을 든든히 정리해 줍니다. 맑은 회처럼 담백한 음식은 바디에 눌릴 수 있습니다.",
-        "95도에서 3분. 우유를 넣어도 힘이 남습니다."
+        "95도에서 3분. 우유를 넣어도 힘이 남습니다.",
+        "금싹의 꿀 향은 습기에 약해 밀봉해 서늘하고 건조한 곳에 두고 냄새를 차단합니다. 구매 시 금싹 비율과 제조일을 확인하면 품질을 가늠하기 좋습니다."
       ],
       en: [
         "Dianhong",
@@ -4653,7 +4786,8 @@ window.TEAFaiData = (function () {
         "First made in Fengqing in 1939 — a young black tea.",
         "Honey, dried plum and malt with a thick body.",
         "Stir-fried Chinese dishes, barbecue, honey milk tea and mooncakes pair well. Honey and dried-plum sweetness with a thick body stands up to oily food and char, settling the palate after a meal. Very plain dishes like sashimi can be overwhelmed.",
-        "95 °C for 3 minutes; still has strength under milk."
+        "95 °C for 3 minutes; still has strength under milk.",
+        "The honey aroma of its golden buds is sensitive to moisture, so keep it sealed in a cool, dry place away from odours. Checking the proportion of golden buds and the production date helps judge quality when buying."
       ],
       "zh-CN": [
         "滇红",
@@ -4667,7 +4801,8 @@ window.TEAFaiData = (function () {
         "1939年在凤庆首次制成，是较年轻的红茶。",
         "蜂蜜、干李与麦芽，汤体厚。",
         "中式炒菜、烧烤、蜂蜜奶茶和月饼搭配得很好。蜂蜜与干梅的甘甜加上厚实体感，能站稳于油腻食物与炭火，在餐后安定口腔。生鱼片等非常朴素的菜肴可能被压倒。",
-        "95度3分钟。加奶仍有力量。"
+        "95度3分钟。加奶仍有力量。",
+        "金芽的蜜香怕潮，应密封置于阴凉干燥处并隔绝异味。购买时确认金芽比例与生产日期，有助于判断品质。"
       ],
       "zh-TW": [
         "滇紅",
@@ -4681,7 +4816,8 @@ window.TEAFaiData = (function () {
         "1939年在鳳慶首次製成，是較年輕的紅茶。",
         "蜂蜜、乾李與麥芽，湯體厚。",
         "中式炒菜、燒烤、蜂蜜奶茶和月餅搭配起來很好。蜂蜜與梅乾的甜味加上厚實茶體,能站得住油膩食物與炭火,餐後讓味蕾安定。生魚片等非常清淡的料理可能被壓過。",
-        "95度3分鐘。加奶仍有力量。"
+        "95度3分鐘。加奶仍有力量。",
+        "金芽的蜜香怕潮，應密封置於陰涼乾燥處並隔絕異味。購買時確認金芽比例與生產日期，有助於判斷品質。"
       ]
     },
     {
@@ -4710,7 +4846,8 @@ window.TEAFaiData = (function () {
         "영국 식민지 시대 인도에서 차 재배가 늘며, 향신료와 우유를 넣어 마시는 방식이 자리 잡았습니다.",
         "향신료의 따뜻함, 우유의 둥근 단맛, 진한 홍차의 힘.",
         "사모사, 파라타, 구운 아침 빵, 카다멈 쿠키가 어울립니다. 향신료의 따뜻함과 우유의 둥근 단맛이 기름에 튀긴 인도의 간식과 같은 고향의 맛으로 자연스럽게 어울립니다. 섬세한 과일 디저트는 향신료 향에 묻히기 쉬우니 피하세요.",
-        "우유와 함께 끓여야 향신료가 열립니다. 설탕은 취향껏."
+        "우유와 함께 끓여야 향신료가 열립니다. 설탕은 취향껏.",
+        "향신료 향이 먼저 빠지므로 밀봉해 습기와 빛을 피하고, 개봉 후 몇 달 안에 쓰는 편이 좋습니다. 구매 시 조제일과 향신료가 통째인지 분말인지 확인하세요."
       ],
       en: [
         "Masala Chai",
@@ -4724,7 +4861,8 @@ window.TEAFaiData = (function () {
         "Tea growing spread in colonial India and the spiced, milky way of drinking it settled in with it.",
         "Warm spice, round milk sweetness and the strength of strong black tea.",
         "Samosas, parathas, toasted morning bread and cardamom cookies pair well. Warm spice and round milk sweetness meet fried Indian snacks in a natural hometown match. Delicate fruit desserts tend to disappear under the spice.",
-        "Boil with the milk so the spice opens. Sugar to taste."
+        "Boil with the milk so the spice opens. Sugar to taste.",
+        "The spice aroma fades first, so keep it sealed away from moisture and light and use it within a few months of opening. Check the blending date and whether the spices are whole or ground when buying."
       ],
       "zh-CN": [
         "马萨拉茶",
@@ -4738,7 +4876,8 @@ window.TEAFaiData = (function () {
         "殖民时期印度茶叶增产，加香料与牛奶的喝法也随之普及。",
         "香料的温暖、牛奶的圆润甜与浓红茶的力。",
         "萨摩萨、抛饼、烤晨间面包和豆蔻饼干搭配得很好。温暖的香料与圆润的牛奶甘甜与印度油炸小吃自然相遇，如家乡般相配。精致水果甜点容易在香料之下消失。",
-        "与牛奶同煮香气才开。糖按口味。"
+        "与牛奶同煮香气才开。糖按口味。",
+        "香料香气最先散失，应密封防潮避光，开封后数月内用完为好。购买时确认调配日期，以及香料是整粒还是粉末。"
       ],
       "zh-TW": [
         "馬薩拉茶",
@@ -4752,7 +4891,8 @@ window.TEAFaiData = (function () {
         "殖民時期印度茶葉增產，加香料與牛奶的喝法也隨之普及。",
         "香料的溫暖、牛奶的圓潤甜與濃紅茶的力。",
         "薩摩薩餃、印度烤餅、烤過的晨間麵包和豆蔻餅乾搭配起來很好。溫暖的香料與圓潤的牛奶甜味,與印度油炸小吃自然相遇,如同家鄉的搭配。精緻的水果甜點容易在香料之下消失。",
-        "與牛奶同煮香氣才開。糖按口味。"
+        "與牛奶同煮香氣才開。糖按口味。",
+        "香料香氣最先散失，應密封防潮避光，開封後數月內用完為好。購買時確認調配日期，以及香料是整粒還是粉末。"
       ]
     },
     {
@@ -4780,7 +4920,8 @@ window.TEAFaiData = (function () {
         "시킴은 인도에서 처음으로 전 지역 유기농 차 재배를 선언한 주입니다.",
         "꽃 향과 옅은 머스캣, 부드러운 바디.",
         "스콘, 구운 견과, 머랭, 가벼운 과일 디저트가 어울립니다. 꽃 향과 옅은 머스캣의 부드러운 바디가 고소한 견과와 달콤한 디저트 사이에서 향을 맑게 이어 줍니다. 진한 카레나 매운 음식은 이 부드러움을 깨뜨리니 피하세요.",
-        "95도에서 3분. 우유 없이 향을 살립니다."
+        "95도에서 3분. 우유 없이 향을 살립니다.",
+        "밀봉해 서늘하고 건조한 곳에 두고 강한 냄새와 떼어 놓습니다. 꽃 향이 섬세해 1년 안에 마시는 게 좋고, 수확 연도와 다원 표기를 확인하세요."
       ],
       en: [
         "Temi (Sikkim)",
@@ -4794,7 +4935,8 @@ window.TEAFaiData = (function () {
         "Sikkim was the first Indian state to declare all of its tea organic.",
         "Flowers and a light muscatel, with a soft body.",
         "Scones, roasted nuts, meringues and light fruit desserts pair well. Flowers and a light muscatel over a soft body carry the aroma cleanly between nutty and sweet bites. Strong curry or spicy food would break its gentleness.",
-        "95 °C for 3 minutes; no milk, to keep the aroma."
+        "95 °C for 3 minutes; no milk, to keep the aroma.",
+        "Keep sealed in a cool, dry place away from strong odors. Its floral notes are delicate, so drink within about a year and check the harvest year and estate name when buying."
       ],
       "zh-CN": [
         "锡金泰米",
@@ -4808,7 +4950,8 @@ window.TEAFaiData = (function () {
         "锡金是印度第一个宣布全境茶叶有机的邦。",
         "花香与淡麝香葡萄，汤体柔和。",
         "司康饼、烤坚果、蛋白霜和清淡水果甜点搭配得很好。花香与轻盈麝香覆于柔和体感之上，在坚果香与甜味的每一口之间干净地传递香气。浓重咖喱或辛辣食物会打破它的温和。",
-        "95度3分钟。不加奶以保留香气。"
+        "95度3分钟。不加奶以保留香气。",
+        "密封存放在阴凉干燥处，远离浓烈气味。其花香细腻，宜在一年左右饮用，购买时请确认采摘年份与茶园名称。"
       ],
       "zh-TW": [
         "錫金泰米",
@@ -4822,7 +4965,8 @@ window.TEAFaiData = (function () {
         "錫金是印度第一個宣布全境茶葉有機的邦。",
         "花香與淡麝香葡萄，湯體柔和。",
         "司康、烘烤堅果、蛋白霜和清淡水果甜點搭配起來很好。花香與輕盈的麝香覆在柔和的茶體上,能在堅果香與甜味的每一口之間乾淨地傳遞香氣。濃咖哩或辛辣食物會打破它的溫和。",
-        "95度3分鐘。不加奶以保留香氣。"
+        "95度3分鐘。不加奶以保留香氣。",
+        "密封存放在陰涼乾燥處，遠離濃烈氣味。其花香細膩，宜在一年左右飲用，購買時請確認採摘年份與茶園名稱。"
       ]
     },
     {
@@ -4850,7 +4994,8 @@ window.TEAFaiData = (function () {
         "네팔 차는 1863년 중국에서 종자를 들여와 시작되었고, 다즐링과 비슷한 향으로 알려졌습니다.",
         "꽃·청포도·옅은 머스캣, 가볍습니다.",
         "스콘, 청포도 같은 신선한 과일, 레몬 케이크, 요거트 디저트가 어울립니다. 꽃과 청포도의 가벼운 향이 다즐링처럼 섬세해서 담백한 디저트의 맛을 맑게 살려 줍니다. 진한 크림이나 초콜릿은 가벼운 향을 덮으니 곁들이지 마세요.",
-        "90~95도에서 3분. 우유 없이."
+        "90~95도에서 3분. 우유 없이.",
+        "밀봉해 서늘하고 건조한 곳에 보관하고 냄새가 밴 식품과 분리하세요. 청포도·꽃 향이 가벼워 개봉 후 몇 달 안에 마시고, 봄·가을 수확 표기를 확인하세요."
       ],
       en: [
         "Ilam (Nepal)",
@@ -4864,7 +5009,8 @@ window.TEAFaiData = (function () {
         "Nepali tea began with seed from China in 1863 and is known for a Darjeeling-like aroma.",
         "Flowers, green grape and a light muscatel.",
         "Scones, fresh fruit like green grapes, lemon cake and yogurt desserts pair well. Its light flowers and green grape are as delicate as Darjeeling, keeping mild desserts tasting clean. Heavy cream or chocolate would cover its lightness.",
-        "90–95 °C for 3 minutes, no milk."
+        "90–95 °C for 3 minutes, no milk.",
+        "Store sealed in a cool, dry place, apart from foods with strong smells. Its light grape and floral notes fade, so drink within a few months of opening and check the spring or autumn harvest label."
       ],
       "zh-CN": [
         "伊拉姆",
@@ -4878,7 +5024,8 @@ window.TEAFaiData = (function () {
         "尼泊尔茶始于1863年从中国引入茶种，香气近似大吉岭。",
         "花香、青葡萄与淡麝香葡萄。",
         "司康饼、青葡萄等新鲜水果、柠檬蛋糕和酸奶甜点搭配得很好。它轻盈的花香与青葡萄如大吉岭般精致，让清淡甜点保持干净滋味。浓重奶油或巧克力会盖住它的轻盈。",
-        "90~95度3分钟，不加奶。"
+        "90~95度3分钟，不加奶。",
+        "密封存放在阴凉干燥处，与气味浓烈的食物分开。其青葡萄与花香轻盈，开封后宜在几个月内饮用，并确认春摘或秋摘标识。"
       ],
       "zh-TW": [
         "伊拉姆",
@@ -4892,7 +5039,8 @@ window.TEAFaiData = (function () {
         "尼泊爾茶始於1863年從中國引入茶種，香氣近似大吉嶺。",
         "花香、青葡萄與淡麝香葡萄。",
         "司康、青葡萄等新鮮水果、檸檬蛋糕和優格甜點搭配起來很好。它輕盈的花香與青葡萄如同大吉嶺一樣細緻,讓清淡甜點保持乾淨的味道。濃重的鮮奶油或巧克力會蓋住它的輕盈。",
-        "90~95度3分鐘，不加奶。"
+        "90~95度3分鐘，不加奶。",
+        "密封存放在陰涼乾燥處，與氣味濃烈的食物分開。其青葡萄與花香輕盈，開封後宜在幾個月內飲用，並確認春摘或秋摘標示。"
       ]
     },
     {
@@ -4920,7 +5068,8 @@ window.TEAFaiData = (function () {
         "1903년 영국인이 차를 들여온 뒤 세계 3대 홍차 수출국이 되었습니다. 대부분 티백용입니다.",
         "진한 붉은 색, 강한 몰트와 떫음, 우유를 잘 견딥니다.",
         "밀크티, 마살라 차이, 진한 아침 식사, 버터 쿠키가 어울립니다. 강한 몰트와 떫음이 우유를 듬뿍 넣어도 무너지지 않아 아침 티백으로 든든합니다. 스트레이트로 섬세한 디저트와 맞추기에는 힘이 세니 우유와 함께 드세요.",
-        "98도에서 3분. 우유와 함께 마십니다."
+        "98도에서 3분. 우유와 함께 마십니다.",
+        "과립 잎은 습기와 냄새를 잘 빨아들이므로 밀봉해 건조한 곳에 두세요. 개봉 후 1년 안에 마시고, 먼지가 많거나 뭉친 제품은 피하는 게 좋습니다."
       ],
       en: [
         "CTC (Kenya)",
@@ -4934,7 +5083,8 @@ window.TEAFaiData = (function () {
         "Tea arrived in 1903 and Kenya became one of the world's three largest exporters, mostly for tea bags.",
         "Deep red, strong malt and astringency, stands up to milk.",
         "Milk tea, masala chai, a hearty breakfast and butter cookies pair well. Strong malt and astringency stay standing even under plenty of milk, making a sturdy morning cup. Straight, it is a bit forceful for delicate desserts — take it with milk.",
-        "98 °C for 3 minutes. Made for milk."
+        "98 °C for 3 minutes. Made for milk.",
+        "The granules readily absorb moisture and odors, so keep them sealed in a dry place. Drink within a year of opening, and avoid tea that looks dusty or clumped."
       ],
       "zh-CN": [
         "肯尼亚CTC",
@@ -4948,7 +5098,8 @@ window.TEAFaiData = (function () {
         "1903年英国人引入茶种，如今是世界三大红茶出口国之一，多用于茶包。",
         "深红汤色，强麦芽与涩，耐得住牛奶。",
         "奶茶、玛萨拉茶、丰盛早餐和黄油饼干搭配得很好。强烈的麦芽与涩感即使在大量牛奶之下依然站立，成就一杯结实的晨间茶。清饮时对精致甜点略显强势——请加牛奶饮用。",
-        "98度3分钟。适合加奶。"
+        "98度3分钟。适合加奶。",
+        "颗粒状茶叶容易吸收湿气和异味，应密封存放在干燥处。开封后宜在一年内饮用，避免选购粉尘多或结块的产品。"
       ],
       "zh-TW": [
         "肯亞CTC",
@@ -4962,7 +5113,8 @@ window.TEAFaiData = (function () {
         "1903年英國人引入茶種，如今是世界三大紅茶出口國之一，多用於茶包。",
         "深紅湯色，強麥芽與澀，耐得住牛奶。",
         "奶茶、瑪薩拉奶茶、扎實的早餐和奶油餅乾搭配起來很好。強勁的麥芽與澀感即使在大量牛奶之下也站得住,成就一杯扎實的晨間茶。直接喝對精緻甜點來說略顯強勢——請加牛奶享用。",
-        "98度3分鐘。適合加奶。"
+        "98度3分鐘。適合加奶。",
+        "顆粒狀茶葉容易吸收濕氣和異味，應密封存放在乾燥處。開封後宜在一年內飲用，避免選購粉塵多或結塊的產品。"
       ]
     },
     {
@@ -4992,7 +5144,8 @@ window.TEAFaiData = (function () {
         "‘잭살’은 작설(雀舌)의 경남 방언입니다. 하동 농가가 녹차 잎으로 홍차를 만들며 붙인 이름입니다.",
         "꿀·말린 과일·몰트, 부드러운 떫음.",
         "제철 과일, 구운 빵, 꿀을 넣은 밀크티, 약과가 어울립니다. 꿀과 말린 과일의 단맛에 부드러운 떫음이 더해져 한식 디저트와 빵의 고소함을 깔끔하게 받쳐 줍니다. 매운 찌개류와는 향의 결이 어긋나니 따로 즐기세요.",
-        "85~90도에서 3분. 향이 부드러워 우유 없이도 좋습니다."
+        "85~90도에서 3분. 향이 부드러워 우유 없이도 좋습니다.",
+        "밀봉해 서늘하고 건조한 곳에 두고 냄새 강한 식품과 떼어 놓으세요. 꿀 향이 살아 있을 때 마시는 게 좋으며, 하동 산지와 덖은 해를 확인하세요."
       ],
       en: [
         "Jaksal (Hadong)",
@@ -5006,7 +5159,8 @@ window.TEAFaiData = (function () {
         "Jaksal is the Gyeongsang dialect for jakseol, a young leaf; Hadong growers gave the name to their black tea.",
         "Honey, dried fruit and malt, with a soft astringency.",
         "Seasonal fruit, toasted bread, honey milk tea and yakgwa pair well. Honey and dried-fruit sweetness with soft astringency neatly supports Korean desserts and nutty breads. Spicy stews pull against its aroma, so enjoy it separately.",
-        "85–90 °C for 3 minutes. Soft enough without milk."
+        "85–90 °C for 3 minutes. Soft enough without milk.",
+        "Keep sealed in a cool, dry place away from strongly scented foods. Drink while its honey notes are fresh, and check the Hadong origin and production year when buying."
       ],
       "zh-CN": [
         "河东雀舌红茶",
@@ -5020,7 +5174,8 @@ window.TEAFaiData = (function () {
         "“잭살”是庆尚方言里的“雀舌”。河东茶农用绿茶鲜叶做红茶时取了这个名字。",
         "蜂蜜、干果与麦芽，涩味柔和。",
         "时令水果、烤面包、蜂蜜奶茶和药果搭配得很好。蜂蜜与干果的甘甜加上柔和涩感，整洁地支撑韩式甜点与坚果香面包。辛辣炖菜与它的香气相拉扯，因此请分开享用。",
-        "85~90度3分钟。不加奶也很好。"
+        "85~90度3分钟。不加奶也很好。",
+        "密封存放在阴凉干燥处，远离气味浓烈的食物。宜趁蜂蜜香气鲜活时饮用，购买时请确认河东产地与制茶年份。"
       ],
       "zh-TW": [
         "河東雀舌紅茶",
@@ -5034,7 +5189,8 @@ window.TEAFaiData = (function () {
         "「잭살」是慶尚方言裡的「雀舌」。河東茶農用綠茶鮮葉做紅茶時取了這個名字。",
         "蜂蜜、乾果與麥芽，澀味柔和。",
         "時令水果、烤麵包、蜂蜜奶茶和藥菓搭配起來很好。蜂蜜與果乾的甜味加上柔和的澀感,俐落地支撐韓式甜點與堅果香麵包。辛辣燉菜會與它的香氣相逆,因此請分開享用。",
-        "85~90度3分鐘。不加奶也很好。"
+        "85~90度3分鐘。不加奶也很好。",
+        "密封存放在陰涼乾燥處，遠離氣味濃烈的食物。宜趁蜂蜜香氣鮮活時飲用，購買時請確認河東產地與製茶年份。"
       ]
     },
     {
@@ -5062,7 +5218,8 @@ window.TEAFaiData = (function () {
         "1951년 타이완 차개량장 어지분장에서 미얀마 아쌈(B-729)과 타이완 야생 산차(B-607)를 교배해 만들었고, 1999년 대차18호로 명명, 2003년 ‘홍옥’이라는 이름이 붙었습니다.",
         "민트·계피·육두구 같은 향신료 향, 진한 색, 긴 여운.",
         "중식 볶음 요리, 훈제 요리, 밀크티, 계피 쿠키가 어울립니다. 민트와 계피, 육두구의 향신료 향이 기름진 요리의 느끼함을 상쾌하게 끊어 주고 긴 여운을 남깁니다. 담백한 생선회는 강한 향신료 향에 눌리니 피하세요.",
-        "95도에서 3분. 민트 향은 뜨거운 물에서 더 열립니다."
+        "95도에서 3분. 민트 향은 뜨거운 물에서 더 열립니다.",
+        "밀봉해 서늘하고 건조한 곳에 보관하면 민트·계피 향을 오래 지킬 수 있습니다. 개봉 후 1년 안을 권하고, 홍옥 품종 표기를 확인하세요."
       ],
       en: [
         "Sun Moon Lake",
@@ -5076,7 +5233,8 @@ window.TEAFaiData = (function () {
         "Crossed in 1951 at the Yuchi branch of Taiwan's tea improvement station from Burmese assamica (B-729) and Taiwanese wild mountain tea (B-607); named TTES No.18 in 1999 and given the name Hong Yu (Ruby) in 2003.",
         "Mint, cinnamon and nutmeg, a deep colour, a long finish.",
         "Chinese stir-fries, smoked dishes, milk tea and cinnamon cookies pair well. Mint, cinnamon and nutmeg spice cut through rich food refreshingly and leave a long finish. Plain sashimi would be overwhelmed by the spice.",
-        "95 °C for 3 minutes; hot water opens the mint."
+        "95 °C for 3 minutes; hot water opens the mint.",
+        "Storing it sealed in a cool, dry place helps preserve its mint and cinnamon notes. Drink within a year of opening, and check that it is labeled as the Ruby cultivar."
       ],
       "zh-CN": [
         "日月潭",
@@ -5090,7 +5248,8 @@ window.TEAFaiData = (function () {
         "1951年台湾茶改场鱼池分场以缅甸阿萨姆（B-729）与台湾野生山茶（B-607）杂交育成，1999年命名台茶18号，2003年定名“红玉”。",
         "薄荷、肉桂与肉豆蔻般的香料香，汤色深，余韵长。",
         "中式炒菜、烟熏菜肴、奶茶和肉桂饼干搭配得很好。薄荷、肉桂与肉豆蔻香料清爽地穿透丰盛食物，尾韵悠长。原味生鱼片会被香料压倒。",
-        "95度3分钟。热水使薄荷香更开。"
+        "95度3分钟。热水使薄荷香更开。",
+        "密封存放在阴凉干燥处，有助于保留其薄荷与肉桂香。建议开封后一年内饮用，并确认标有红玉品种。"
       ],
       "zh-TW": [
         "日月潭",
@@ -5104,7 +5263,8 @@ window.TEAFaiData = (function () {
         "1951年台灣茶改場魚池分場以緬甸阿薩姆（B-729）與台灣野生山茶（B-607）雜交育成，1999年命名台茶18號，2003年定名「紅玉」。",
         "薄荷、肉桂與肉豆蔻般的香料香，湯色深，餘韻長。",
         "中式炒菜、煙燻料理、奶茶和肉桂餅乾搭配起來很好。薄荷、肉桂與肉豆蔻的香料能清新地穿透豐盛食物,留下悠長尾韻。原味生魚片會被香料壓過。",
-        "95度3分鐘。熱水使薄荷香更開。"
+        "95度3分鐘。熱水使薄荷香更開。",
+        "密封存放在陰涼乾燥處，有助於保留其薄荷與肉桂香。建議開封後一年內飲用，並確認標有紅玉品種。"
       ]
     },
     {
@@ -5289,7 +5449,8 @@ window.TEAFaiData = (function () {
         "청나라 때 공차로 바쳐지고 티베트와 광동·홍콩 등지로 대량 유통되었습니다. 생차는 눌러 만든 뒤 오래 두며 익힙니다.",
         "5년에 말린 과일·꿀, 10년에 대추·약재, 20년이면 오래된 나무 서랍 같은 향.",
         "기름진 중식, 구운 육류, 월병, 말린 과일 디저트가 어울립니다. 숙성되며 깊어지는 과일·꿀·약재 향이 육류의 지방을 씻어 내고 식사를 개운하게 마무리해 줍니다. 섬세한 해산물 요리는 묵직한 숙성 향에 눌릴 수 있습니다.",
-        "100도 끓는 물. 첫 물은 세차로 버립니다."
+        "100도 끓는 물. 첫 물은 세차로 버립니다.",
+        "통풍이 되고 건조하며 냄새 없는 곳에서 숙성시키고, 직사광선과 습한 벽면을 피하세요. 구매 시 산지·연도·압착 형태를 확인하고 곰팡이 냄새가 나면 피하세요."
       ],
       en: [
         "Sheng Pu-erh",
@@ -5303,7 +5464,8 @@ window.TEAFaiData = (function () {
         "In Qing times the cakes went as tribute and in bulk to Tibet and to Guangdong and Hong Kong; sheng is left to mature for years.",
         "Dried fruit and honey at five years, dates and herbs at ten, an old wooden drawer by twenty.",
         "Rich Chinese dishes, grilled meats, mooncakes and dried-fruit desserts pair well. Its ageing fruit, honey and herbal depth rinses away meat fat for a clean finish. Delicate seafood can be pressed down by the weighty aged aroma.",
-        "Boiling water. Discard the first rinse."
+        "Boiling water. Discard the first rinse.",
+        "Age it in a dry, ventilated, odor-free place, away from direct sunlight and damp walls. When buying, check the origin, year, and pressed form, and avoid any moldy smell."
       ],
       "zh-CN": [
         "普洱生茶",
@@ -5317,7 +5479,8 @@ window.TEAFaiData = (function () {
         "清代作为贡茶，并大量销往西藏与广东、香港。生茶压成饼后要放多年才成熟。",
         "5年是干果与蜂蜜，10年是红枣与药材，20年像老木抽屉。",
         "丰盛中餐、烤肉、月饼和干果甜点搭配得很好。它陈化的果香、蜂蜜与草本深度洗去肉的油脂，收尾干净。精致海鲜可能被沉甸甸的陈香压住。",
-        "用沸水。第一泡洗茶倒掉。"
+        "用沸水。第一泡洗茶倒掉。",
+        "应在干燥、通风、无异味处陈放，避开直射阳光和潮湿墙面。购买时确认产地、年份与压制形态，如有霉味应避免选购。"
       ],
       "zh-TW": [
         "普洱生茶",
@@ -5331,7 +5494,8 @@ window.TEAFaiData = (function () {
         "清代作為貢茶，並大量銷往西藏與廣東、香港。生茶壓成餅後要放多年才成熟。",
         "5年是乾果與蜂蜜，10年是紅棗與藥材，20年像老木抽屜。",
         "豐盛的中菜、烤肉、月餅和果乾甜點搭配起來很好。它陳放的果香、蜂蜜與藥草深度能洗去肉的油脂,留下乾淨的尾韻。精緻的海鮮可能被沉穩的陳香壓住。",
-        "用沸水。第一泡洗茶倒掉。"
+        "用沸水。第一泡洗茶倒掉。",
+        "應在乾燥、通風、無異味處陳放，避開直射陽光和潮濕牆面。購買時確認產地、年份與壓製形態，如有霉味應避免選購。"
       ]
     },
     {
@@ -5355,7 +5519,8 @@ window.TEAFaiData = (function () {
         "1973년 쿤밍차창이 숙성 기간을 줄이려고 악퇴 기법을 개발했습니다.",
         "흙내음·대추·버섯, 부드러운 질감과 단맛.",
         "기름진 식후 한 잔, 매운 요리, 구운 고기, 대추 디저트가 어울립니다. 흙과 대추의 부드러운 단맛과 질감이 기름진 음식 뒤에 입안을 편안하게 감싸 줍니다. 신선한 과일의 산뜻함과는 결이 달라 따로 즐기는 편이 좋습니다.",
-        "100도에서 15초. 첫 두 번은 세차로 버립니다."
+        "100도에서 15초. 첫 두 번은 세차로 버립니다.",
+        "건조하고 통풍되는 곳에 두되 강한 냄새는 피하고, 새 차는 잠시 쉬게 한 뒤 마시면 좋습니다. 발효 냄새가 과하거나 곰팡이 흔적이 있는 제품은 피하세요."
       ],
       en: [
         "Shou Pu-erh",
@@ -5369,7 +5534,8 @@ window.TEAFaiData = (function () {
         "The Kunming tea factory developed wo dui in 1973 to shorten the wait.",
         "Earth, dates and mushroom, with a soft texture and sweetness.",
         "A cup after a rich meal, spicy dishes, grilled meat and jujube desserts pair well. Earth and date sweetness with a soft texture comfort the palate after oily food. It runs against the freshness of raw fruit, so enjoy those apart.",
-        "100 °C for 15 seconds. Discard the first two rinses."
+        "100 °C for 15 seconds. Discard the first two rinses.",
+        "Keep it dry and ventilated, away from strong odors, and let a newly bought tea rest briefly before drinking. Avoid tea with an excessive fermentation smell or signs of mold."
       ],
       "zh-CN": [
         "普洱熟茶",
@@ -5383,7 +5549,8 @@ window.TEAFaiData = (function () {
         "1973年昆明茶厂为缩短陈化时间而开发了渥堆工艺。",
         "陈土、红枣与菌菇，柔和的口感与甜。",
         "丰盛一餐之后的一杯、辛辣菜肴、烤肉和红枣甜点搭配得很好。大地与枣子的甘甜加上柔和质地，在油腻食物之后安慰口腔。它与生鲜水果的清新相违，因此请分开享用。",
-        "100度15秒。前两次洗茶倒掉。"
+        "100度15秒。前两次洗茶倒掉。",
+        "存放在干燥通风处，远离浓烈气味；新买的茶可先静置一段时间再饮用。避免选购发酵味过重或有霉迹的产品。"
       ],
       "zh-TW": [
         "普洱熟茶",
@@ -5397,7 +5564,8 @@ window.TEAFaiData = (function () {
         "1973年昆明茶廠為縮短陳化時間而開發了渥堆工藝。",
         "陳土、紅棗與菌菇，柔和的口感與甜。",
         "豐盛的一餐之後來一杯、辛辣料理、烤肉和棗子甜點搭配起來很好。泥土與棗子的甜味加上柔和的質地,能在油膩食物之後安撫味蕾。它與新鮮水果的清新相逆,因此請分開享用。",
-        "100度15秒。前兩次洗茶倒掉。"
+        "100度15秒。前兩次洗茶倒掉。",
+        "存放在乾燥通風處，遠離濃烈氣味；新買的茶可先靜置一段時間再飲用。避免選購發酵味過重或有霉跡的產品。"
       ]
     },
     {
@@ -5421,7 +5589,8 @@ window.TEAFaiData = (function () {
         "안화는 명·청 시대에 변방으로 가는 ‘변차’를 만들던 흑차의 본거지입니다.",
         "연기·대추·약재, 부드럽고 진합니다.",
         "구운 고기, 기름진 중식, 훈제 소시지, 대추차가 어울리고 차게 식혀 마셔도 좋습니다. 연기와 대추, 약재의 부드럽고 진한 맛이 육류의 기름기를 정리해 줍니다. 맑은 향의 섬세한 디저트는 묵직한 향에 가려지니 피하세요.",
-        "100도에서 20초, 여러 번 우립니다."
+        "100도에서 20초, 여러 번 우립니다.",
+        "통풍되고 건조한 곳에서 숙성시키고 냄새 없는 환경을 유지하세요. 덩어리가 커서 조금씩 떼어 쓰며, 구매 시 연기 향과 곰팡이 여부를 확인하세요."
       ],
       en: [
         "Anhua Dark Tea",
@@ -5435,7 +5604,8 @@ window.TEAFaiData = (function () {
         "Anhua was the home of the border tea sent to the frontiers in Ming and Qing times.",
         "Smoke, dates and herbs, soft but deep.",
         "Grilled meat, rich Chinese dishes, smoked sausage and jujube tea pair well, and it drinks nicely cold too. Smoke, dates and herbs in a soft, deep brew tidy up meat fat. Light, delicate desserts would be hidden by its weight.",
-        "100 °C for 20 seconds, many times."
+        "100 °C for 20 seconds, many times.",
+        "Age it in a dry, ventilated, odor-free place. The pieces are large, so break off a little at a time, and check the pine-smoke aroma and any mold when buying."
       ],
       "zh-CN": [
         "安化黑茶",
@@ -5449,7 +5619,8 @@ window.TEAFaiData = (function () {
         "明清时期安化是输往边疆的“边茶”之乡。",
         "烟熏、红枣与药材，柔和而深。",
         "烤肉、丰盛中餐、烟熏香肠和红枣茶搭配得很好，冷饮也不错。烟、枣与草本在柔和深厚的茶汤中收拾肉的油脂。清淡精致的甜点会被它的厚重藏住。",
-        "100度20秒，可多次冲泡。"
+        "100度20秒，可多次冲泡。",
+        "应在干燥、通风、无异味的环境中陈放。茶块较大，可每次掰取少量；购买时请确认松烟香与是否有霉变。"
       ],
       "zh-TW": [
         "安化黑茶",
@@ -5463,7 +5634,8 @@ window.TEAFaiData = (function () {
         "明清時期安化是輸往邊疆的「邊茶」之鄉。",
         "煙燻、紅棗與藥材，柔和而深。",
         "烤肉、豐盛的中菜、煙燻香腸和棗子茶搭配起來很好,冰著喝也不錯。煙燻、棗子與藥草在柔和深沉的茶湯中收拾肉的油脂。清淡精緻的甜點會被它的份量藏住。",
-        "100度20秒，可多次沖泡。"
+        "100度20秒，可多次沖泡。",
+        "應在乾燥、通風、無異味的環境中陳放。茶塊較大，可每次掰取少量；購買時請確認松煙香與是否有霉變。"
       ]
     },
     {
@@ -5487,7 +5659,8 @@ window.TEAFaiData = (function () {
         "청 가경 연간 중국 24대 명차에 들었고, 광저우를 거쳐 홍콩·동남아로 나가는 교소차로 이름을 알렸습니다. 1950년대에 냉수 악퇴 공법이 정립됐습니다.",
         "버섯·빈랑 향, 부드러운 단맛.",
         "기름진 중식, 딤섬, 구운 버섯 요리, 돼지고기 요리가 어울립니다. 버섯과 빈랑의 독특한 향과 부드러운 단맛이 딤섬과 육류의 기름기를 부드럽게 받아 냅니다. 신맛이 강한 음식은 이 차의 둥근 단맛과 부딪히니 주의하세요.",
-        "100도에서 20초. 오래 둘수록 부드러워집니다."
+        "100도에서 20초. 오래 둘수록 부드러워집니다.",
+        "대나무 광주리째 건조하고 통풍되는 곳에 두고 습기와 냄새를 피하세요. 빈랑 향이 맑게 남도록 곰팡이가 핀 제품은 피하고, 진화 연도를 확인하세요."
       ],
       en: [
         "Liu Bao",
@@ -5501,7 +5674,8 @@ window.TEAFaiData = (function () {
         "Listed among China's 24 famous teas in the Jiaqing era, it became known as an export tea shipped via Guangzhou to Hong Kong and Southeast Asia; the cold-water piling method was set in the 1950s.",
         "Mushroom and betel-nut notes with a soft sweetness.",
         "Rich Chinese food, dim sum, roasted mushroom dishes and pork pair well. Its distinctive mushroom and betel-nut notes with soft sweetness gently take on the fat of dim sum and meat. Strongly sour food clashes with its round sweetness.",
-        "100 °C for 20 seconds; it softens with age."
+        "100 °C for 20 seconds; it softens with age.",
+        "Keep it in its bamboo basket in a dry, ventilated place, away from moisture and odors. Avoid moldy tea so the betel-nut note stays clean, and check the aging year."
       ],
       "zh-CN": [
         "六堡茶",
@@ -5515,7 +5689,8 @@ window.TEAFaiData = (function () {
         "清嘉庆年间列入中国24种名茶，经广州销往香港与东南亚，为侨销茶。1950年代定型冷水渥堆工艺。",
         "菌菇与槟榔香，柔和的甜。",
         "丰盛中餐、点心、烤蘑菇菜肴和猪肉搭配得很好。它独特的蘑菇与槟榔气息加上柔和甘甜，温和地承接点心与肉的油脂。酸味强的食物与它圆润的甘甜冲突。",
-        "100度20秒，越存越柔。"
+        "100度20秒，越存越柔。",
+        "连同竹筐存放在干燥通风处，避开湿气与异味。避免选购发霉产品，以保留清爽的槟榔香，并确认陈化年份。"
       ],
       "zh-TW": [
         "六堡茶",
@@ -5529,7 +5704,8 @@ window.TEAFaiData = (function () {
         "清嘉慶年間列入中國24種名茶，經廣州銷往香港與東南亞，為僑銷茶。1950年代定型冷水渥堆工藝。",
         "菌菇與檳榔香，柔和的甜。",
         "豐盛的中菜、點心、烤蘑菇料理和豬肉搭配起來很好。它獨特的蘑菇與檳榔香加上柔和甜味,能溫和地承接點心與肉的油脂。酸味強的食物與它圓潤的甜味衝突。",
-        "100度20秒，越存越柔。"
+        "100度20秒，越存越柔。",
+        "連同竹筐存放在乾燥通風處，避開濕氣與異味。避免選購發霉產品，以保留清爽的檳榔香，並確認陳化年份。"
       ]
     },
     {
@@ -5557,7 +5733,8 @@ window.TEAFaiData = (function () {
         "조선 시대 장흥·강진에서 만들어진 동전 모양 차입니다. 일제강점기 이후 맥이 끊겼다가 2006~2008년 장흥에서 복원되었습니다.",
         "흙·약재·대추, 부드럽고 따뜻합니다.",
         "기름진 식후 한 잔, 겨울철 한식 상차림, 대추와 밤 디저트, 구운 고기가 어울립니다. 흙과 약재, 대추의 부드럽고 따뜻한 맛이 식사를 차분하게 마무리해 줍니다. 차갑고 상큼한 샐러드와는 온도의 결이 달라 어울리지 않습니다.",
-        "100도에서 1분, 또는 500ml에 넣고 5분 끓입니다."
+        "100도에서 1분, 또는 500ml에 넣고 5분 끓입니다.",
+        "건조하고 통풍되는 곳에 냄새 없이 보관하며, 습하면 곰팡이가 생길 수 있어 주의하세요. 엽전 모양이 단단하고 발효 연도가 표기된 제품을 고르세요."
       ],
       en: [
         "Cheongtaejeon",
@@ -5571,7 +5748,8 @@ window.TEAFaiData = (function () {
         "Made in Jangheung and Gangjin in Joseon times, it faded out after the Japanese colonial period and was revived in Jangheung in 2006–2008.",
         "Earth, herbs and dates, soft and warming.",
         "A cup after a rich meal, a winter Korean table, jujube-and-chestnut desserts and grilled meat pair well. Earth, herbs and dates in a soft, warming brew settle a meal calmly. Cold, zesty salads clash with its warmth.",
-        "100 °C for 1 minute, or simmer one coin in 500 ml for 5 minutes."
+        "100 °C for 1 minute, or simmer one coin in 500 ml for 5 minutes.",
+        "Store in a dry, ventilated, odor-free place, taking care that dampness can cause mold. Choose firm coin-shaped pieces with the fermentation year clearly labeled."
       ],
       "zh-CN": [
         "青苔钱",
@@ -5585,7 +5763,8 @@ window.TEAFaiData = (function () {
         "朝鲜时期长兴、康津一带的铜钱形茶，日据时期后失传，2006~2008年在长兴复原。",
         "泥土、药材与红枣，柔和温暖。",
         "丰盛一餐之后的一杯、冬日韩式餐桌、红枣栗子甜点和烤肉搭配得很好。大地、草本与枣子在柔和温暖的茶汤中，让一餐平静地落定。冰凉爽口的沙拉与它的温暖冲突。",
-        "100度1分钟，或500毫升水煮5分钟。"
+        "100度1分钟，或500毫升水煮5分钟。",
+        "存放在干燥、通风、无异味处，注意潮湿可能导致发霉。请选择钱币形状紧实、标明发酵年份的产品。"
       ],
       "zh-TW": [
         "青苔錢",
@@ -5599,7 +5778,8 @@ window.TEAFaiData = (function () {
         "朝鮮時期長興、康津一帶的銅錢形茶，日據時期後失傳，2006~2008年在長興復原。",
         "泥土、藥材與紅棗，柔和溫暖。",
         "豐盛的一餐之後來一杯、冬季韓式餐桌、棗子栗子甜點和烤肉搭配起來很好。泥土、藥草與棗子在柔和溫暖的茶湯中,讓一餐平靜地作結。冰涼酸爽的沙拉與它的溫暖衝突。",
-        "100度1分鐘，或500毫升水煮5分鐘。"
+        "100度1分鐘，或500毫升水煮5分鐘。",
+        "存放在乾燥、通風、無異味處，注意潮濕可能導致發霉。請選擇錢幣形狀緊實、標明發酵年份的產品。"
       ]
     },
     /* ── 가향 · 블렌딩 ── */
@@ -5629,7 +5809,8 @@ window.TEAFaiData = (function () {
         "1830년대 영국 총리 찰스 그레이 백작이 중국에서 받은 향차를 즐겼고, 런던의 차상 트와이닝이 상품화했다는 이야기가 전합니다. ‘얼그레이’는 상표가 아니라 차의 갈래가 되었습니다.",
         "시트러스와 꽃, 3분에 향과 맛이 균형을 이룹니다. 카페인은 한 잔 40~70mg.",
         "스콘과 클로티드 크림, 다크초콜릿, 레몬 타르트, 약과, 훈제 연어가 어울립니다. 베르가못의 시트러스 향이 크림의 느끼함을 산뜻하게 끊고 초콜릿의 쌉싸름함과도 향으로 조화를 이룹니다. 마늘 향이 강한 요리는 향을 덮으니 피하세요.",
-        "티백은 90~95도에 2분 30초~3분. 밀크티는 4~5분 진하게."
+        "티백은 90~95도에 2분 30초~3분. 밀크티는 4~5분 진하게.",
+        "베르가못 향이 쉽게 날아가므로 밀봉해 서늘하고 건조한 곳에 두세요. 개봉 후 몇 달 안에 마시고, 향이 약해진 오래된 재고는 피하는 게 좋습니다."
       ],
       en: [
         "Earl Grey",
@@ -5643,7 +5824,8 @@ window.TEAFaiData = (function () {
         "In the 1830s the British prime minister Charles Grey is said to have been given a scented tea from China, which Twinings turned into a product; Earl Grey became a family of tea, not a brand.",
         "Citrus and flowers, balanced at three minutes. A cup holds 40–70 mg of caffeine.",
         "Scones with clotted cream, dark chocolate, lemon tart, yakgwa and smoked salmon pair well. Bergamot citrus cuts refreshingly through cream, and its aroma harmonises with chocolate's bitterness. Strong garlic dishes would bury the fragrance.",
-        "A tea bag at 90–95 °C for 2½–3 minutes; for milk tea, 4–5 minutes strong."
+        "A tea bag at 90–95 °C for 2½–3 minutes; for milk tea, 4–5 minutes strong.",
+        "Bergamot aroma fades easily, so keep it sealed in a cool, dry place. Drink within a few months of opening, and avoid old stock whose scent has weakened."
       ],
       "zh-CN": [
         "伯爵茶",
@@ -5657,7 +5839,8 @@ window.TEAFaiData = (function () {
         "相传1830年代英国首相查尔斯·格雷伯爵收到来自中国的香茶，伦敦茶商川宁将其商品化。“伯爵茶”成了一个茶类。",
         "柑橘与花香，3分钟时香与味最平衡。一杯咖啡因约40~70毫克。",
         "配凝脂奶油的司康饼、黑巧克力、柠檬塔、药果和烟熏三文鱼搭配得很好。佛手柑柑橘清爽地穿透奶油，香气与巧克力的苦味和谐。浓重蒜味菜肴会掩埋芬芳。",
-        "茶包90~95度泡2分30秒~3分钟；奶茶泡4~5分钟。"
+        "茶包90~95度泡2分30秒~3分钟；奶茶泡4~5分钟。",
+        "佛手柑香气容易散失，应密封存放在阴凉干燥处。开封后宜在几个月内饮用，避免选购香气已变淡的陈旧库存。"
       ],
       "zh-TW": [
         "伯爵茶",
@@ -5671,7 +5854,8 @@ window.TEAFaiData = (function () {
         "相傳1830年代英國首相查爾斯·格雷伯爵收到來自中國的香茶，倫敦茶商川寧將其商品化。「伯爵茶」成了一個茶類。",
         "柑橘與花香，3分鐘時香與味最平衡。一杯咖啡因約40~70毫克。",
         "淋凝脂奶油的司康、黑巧克力、檸檬塔、藥菓和煙燻鮭魚搭配起來很好。佛手柑的柑橘能清新地穿透奶油,香氣與巧克力的苦味和諧。大蒜味重的菜會埋沒這份芬芳。",
-        "茶包90~95度泡2分30秒~3分鐘；奶茶泡4~5分鐘。"
+        "茶包90~95度泡2分30秒~3分鐘；奶茶泡4~5分鐘。",
+        "佛手柑香氣容易散失，應密封存放在陰涼乾燥處。開封後宜在幾個月內飲用，避免選購香氣已變淡的陳舊庫存。"
       ]
     },
     {
@@ -5698,7 +5882,8 @@ window.TEAFaiData = (function () {
         "그레이 백작 부인의 이름을 붙인 데서 출발했다는 이야기가 있습니다.",
         "베르가못보다 부드러운 시트러스, 꽃 향, 옅은 단맛.",
         "과일 타르트, 치즈케이크, 레몬 아이스티, 베리 머랭이 어울립니다. 얼그레이보다 부드러운 시트러스와 꽃 향이 치즈케이크의 산미와 달콤함을 가볍게 감싸 줍니다. 진한 훈제 요리나 매운 음식은 이 부드러운 향을 지워 버립니다.",
-        "3분. 아이스티로도 잘 어울립니다."
+        "3분. 아이스티로도 잘 어울립니다.",
+        "레몬·오렌지 껍질과 꽃 향이 빠지기 쉬워 밀봉해 빛과 습기를 피하세요. 개봉 후 몇 달 안에 마시고, 향료 표기와 유통기한을 확인하세요."
       ],
       en: [
         "Lady Grey",
@@ -5712,7 +5897,8 @@ window.TEAFaiData = (function () {
         "It is said to take its name from the Countess Grey.",
         "Softer citrus than Earl Grey, with flowers and a light sweetness.",
         "Fruit tarts, cheesecake, lemon iced tea and berry meringues pair well. Citrus softer than Earl Grey's, with flowers, lightly wraps cheesecake's tang and sweetness. Strong smoked or spicy dishes would erase its softness.",
-        "3 minutes; good iced."
+        "3 minutes; good iced.",
+        "Its lemon and orange peel and floral notes fade readily, so keep it sealed away from light and moisture. Drink within a few months of opening, and check the flavoring label and expiry date."
       ],
       "zh-CN": [
         "仕女伯爵茶",
@@ -5726,7 +5912,8 @@ window.TEAFaiData = (function () {
         "相传名字来自格雷伯爵夫人。",
         "比伯爵更柔和的柑橘、花香与淡甜。",
         "水果塔、芝士蛋糕、柠檬冰茶和浆果蛋白霜搭配得很好。比伯爵茶更柔和的柑橘加上花香，轻轻包裹芝士蛋糕的酸与甜。浓重烟熏或辛辣菜肴会抹去它的柔和。",
-        "3分钟。做冰茶也好。"
+        "3分钟。做冰茶也好。",
+        "其柠檬、橙皮与花香容易散失，应密封并避光防潮。开封后宜在几个月内饮用，并确认香料标识与保质期。"
       ],
       "zh-TW": [
         "仕女伯爵茶",
@@ -5740,7 +5927,8 @@ window.TEAFaiData = (function () {
         "相傳名字來自格雷伯爵夫人。",
         "比伯爵更柔和的柑橘、花香與淡甜。",
         "水果塔、起司蛋糕、檸檬冰茶和莓果蛋白霜搭配起來很好。比伯爵茶更柔和的柑橘加上花香,能輕輕包裹起司蛋糕的酸與甜。煙燻味強或辛辣的菜會抹去它的柔和。",
-        "3分鐘。做冰茶也好。"
+        "3分鐘。做冰茶也好。",
+        "其檸檬、橙皮與花香容易散失，應密封並避光防潮。開封後宜在幾個月內飲用，並確認香料標示與保存期限。"
       ]
     },
     {
@@ -5768,7 +5956,8 @@ window.TEAFaiData = (function () {
         "19세기 영국에서 아침 식사와 함께 마시던 진한 홍차 배합이 굳어진 것입니다.",
         "몰트·꿀·말린 과일, 우유를 잘 견딥니다.",
         "베이컨과 달걀, 버터 토스트, 구운 소시지, 오렌지 마멀레이드가 어울립니다. 몰트와 꿀의 진한 맛이 짭짤한 아침 식사를 든든히 받치고 우유를 넣어도 무너지지 않습니다. 섬세한 과일 샐러드만으로는 이 차의 힘이 남을 수 있습니다.",
-        "3~4분. 우유를 넣으면 5g·150ml로."
+        "3~4분. 우유를 넣으면 5g·150ml로.",
+        "밀봉해 서늘하고 건조한 곳에 두면 몰트 향이 오래 갑니다. 1~2년 안에 마시는 게 좋고, 아쌈·실론 등 블렌딩 구성 표기를 확인하세요."
       ],
       en: [
         "English Breakfast",
@@ -5782,7 +5971,8 @@ window.TEAFaiData = (function () {
         "The strong blend drunk with breakfast in 19th-century Britain settled into this.",
         "Malt, honey and dried fruit, stands up to milk.",
         "Bacon and eggs, buttered toast, grilled sausages and orange marmalade pair well. Deep malt and honey firmly support a salty breakfast and hold up under milk. A delicate fruit salad alone can leave this tea's strength unmatched.",
-        "3–4 minutes; with milk, 5 g to 150 ml."
+        "3–4 minutes; with milk, 5 g to 150 ml.",
+        "Kept sealed in a cool, dry place, its malty aroma lasts well. Drink within one to two years, and check the blend composition, such as Assam and Ceylon, when buying."
       ],
       "zh-CN": [
         "英式早餐茶",
@@ -5796,7 +5986,8 @@ window.TEAFaiData = (function () {
         "19世纪英国早餐配浓茶的喝法固定下来成为此拼配。",
         "麦芽、蜂蜜与干果，很耐牛奶。",
         "培根鸡蛋、黄油吐司、烤香肠和橙子果酱搭配得很好。深厚的麦芽与蜂蜜稳稳支撑咸味早餐，并在牛奶之下站得住。单独一份精致水果沙拉可能让这款茶的力度无处匹配。",
-        "3~4分钟。加奶则5克配150毫升。"
+        "3~4分钟。加奶则5克配150毫升。",
+        "密封存放在阴凉干燥处，可较好保留麦芽香。宜在一至两年内饮用，购买时请确认阿萨姆、锡兰等拼配成分标识。"
       ],
       "zh-TW": [
         "英式早餐茶",
@@ -5810,7 +6001,8 @@ window.TEAFaiData = (function () {
         "19世紀英國早餐配濃茶的喝法固定下來成為此拼配。",
         "麥芽、蜂蜜與乾果，很耐牛奶。",
         "培根蛋、奶油吐司、烤香腸和柳橙果醬搭配起來很好。深沉的麥芽與蜂蜜扎實地支撐鹹味早餐,並能站得住牛奶。單獨一份精緻的水果沙拉,可能讓這款茶的強勁無從相配。",
-        "3~4分鐘。加奶則5公克配150毫升。"
+        "3~4分鐘。加奶則5公克配150毫升。",
+        "密封存放在陰涼乾燥處，可較好保留麥芽香。宜在一至兩年內飲用，購買時請確認阿薩姆、錫蘭等拼配成分標示。"
       ]
     },    {
       id: "blend-jasmine",
@@ -5838,7 +6030,8 @@ window.TEAFaiData = (function () {
         "송대에 시작되어 청대에 푸젠에서 크게 발전했습니다. ‘모리화’는 자스민의 중국 이름입니다.",
         "달콤한 흰 꽃 향, 부드러운 녹차의 감칠맛.",
         "딤섬 같은 중식, 신선한 과일, 가벼운 젤리나 무스 디저트와 어울립니다. 달콤한 흰 꽃 향이 기름진 중식 사이사이 입안을 향기롭게 환기해 주고, 녹차의 부드러운 감칠맛이 음식 맛을 방해하지 않습니다. 마늘이나 향신료가 강한 요리는 꽃 향과 부딪힙니다.",
-        "85도에서 2분 30초. 향이 날아가지 않게 뚜껑을 덮습니다."
+        "85도에서 2분 30초. 향이 날아가지 않게 뚜껑을 덮습니다.",
+        "자스민 향과 녹차의 신선함을 지키려면 밀봉해 냉장 보관하세요. 꺼낼 때는 밀봉한 채 상온에 두어 결로를 피하고, 개봉 후 몇 달 안에 마시세요."
       ],
       en: [
         "Jasmine Tea",
@@ -5852,7 +6045,8 @@ window.TEAFaiData = (function () {
         "It began in the Song and grew greatly in Fujian under the Qing; molihua is the Chinese name for jasmine.",
         "Sweet white blossom over the soft umami of green tea.",
         "Chinese food such as dim sum, fresh fruit and light jelly or mousse desserts suit it. Its sweet white-blossom aroma refreshes the palate fragrantly between bites of rich Chinese dishes, while the green tea's soft umami never interferes. Dishes heavy in garlic or spice clash with the florals.",
-        "85 °C for 2½ minutes; keep the lid on so the aroma stays."
+        "85 °C for 2½ minutes; keep the lid on so the aroma stays.",
+        "To preserve the jasmine scent and green-tea freshness, keep it sealed and refrigerated. Let the sealed container return to room temperature before opening to avoid condensation, and drink within a few months."
       ],
       "zh-CN": [
         "茉莉花茶",
@@ -5866,7 +6060,8 @@ window.TEAFaiData = (function () {
         "始于宋代，清代在福建大发展。“茉莉”是它的中文名。",
         "甜润的白花香与绿茶柔和的鲜味。",
         "点心等中餐、新鲜水果和清淡果冻或慕斯甜点都很适合。它甜美的白花香在丰盛中餐的每一口之间芬芳地清新口腔，绿茶柔和的鲜味不会干扰。蒜味或香料重的菜肴与花香相冲突。",
-        "85度2分30秒。盖上盖子以免香气跑掉。"
+        "85度2分30秒。盖上盖子以免香气跑掉。",
+        "为保留茉莉香与绿茶的新鲜感，应密封冷藏。取出后先让密封容器回至室温再开封，以免凝结水汽，并宜在开封后几个月内饮用。"
       ],
       "zh-TW": [
         "茉莉花茶",
@@ -5880,7 +6075,8 @@ window.TEAFaiData = (function () {
         "始於宋代，清代在福建大發展。「茉莉」是它的中文名。",
         "甜潤的白花香與綠茶柔和的鮮味。",
         "點心等中菜、新鮮水果和清淡的果凍或慕斯甜點都很合適。甜美的白花香能在豐盛中菜的每一口之間清新味蕾,綠茶的柔和鮮味不會干擾。大蒜或香料重的菜會與花香衝突。",
-        "85度2分30秒。蓋上蓋子以免香氣跑掉。"
+        "85度2分30秒。蓋上蓋子以免香氣跑掉。",
+        "為保留茉莉香與綠茶的新鮮感，應密封冷藏。取出後先讓密封容器回至室溫再開封，以免凝結水氣，並宜在開封後幾個月內飲用。"
       ]
     },
     {
@@ -5910,7 +6106,8 @@ window.TEAFaiData = (function () {
         "영국의 밀크티가 홍콩 차찬텡에서 연유와 진한 농도로 자리 잡았습니다.",
         "진한 실론티의 노트와 연유의 둥근 단맛, 두꺼운 질감.",
         "파인애플 번, 버터 토스트, 달걀 타르트, 프렌치토스트가 어울립니다. 진한 실론티의 노트와 연유의 둥근 단맛, 두꺼운 질감이 차찬텡 빵들의 버터 향과 한 몸처럼 어울립니다. 담백한 샐러드와는 질감의 결이 달라 따로 즐기세요.",
-        "5분 진하게. 연유는 마지막에 넣고 저어 마십니다."
+        "5분 진하게. 연유는 마지막에 넣고 저어 마십니다.",
+        "밀봉해 서늘하고 건조한 곳에 두고 습기와 냄새를 차단하세요. 밀크티용으로 진하게 쓰이므로 개봉 후 1년 안에 마시고, 실론 함량 표기를 확인하세요."
       ],
       en: [
         "Hong Kong Blending",
@@ -5924,7 +6121,8 @@ window.TEAFaiData = (function () {
         "British milk tea settled in Hong Kong as a strong cup with evaporated milk.",
         "Notes of strong Ceylon tea and the round sweetness of milk, with a thick texture.",
         "Pineapple buns, buttered toast, egg tarts and French toast pair well. Notes of strong Ceylon tea, the round sweetness of condensed milk and a thick texture fit cha chaan teng breads like they were made together. Plain salads run on a different texture.",
-        "Five minutes, strong. Add the milk last and stir."
+        "Five minutes, strong. Add the milk last and stir.",
+        "Keep sealed in a cool, dry place, protected from moisture and odors. As it is brewed strong for milk tea, drink within a year of opening and check the Ceylon content on the label."
       ],
       "zh-CN": [
         "港式拼配茶",
@@ -5938,7 +6136,8 @@ window.TEAFaiData = (function () {
         "英式奶茶在香港茶餐厅演变成浓泡加淡奶的喝法。",
         "浓郁的锡兰茶风味与淡奶的圆润甜，质地厚。",
         "菠萝包、黄油吐司、蛋挞和法式吐司搭配得很好。浓郁的锡兰茶风味、炼乳圆润的甘甜与厚实质地，与茶餐厅面包像天生一对般契合。原味沙拉走向不同的质地。",
-        "5分钟泡浓。淡奶最后加再搅匀。"
+        "5分钟泡浓。淡奶最后加再搅匀。",
+        "密封存放在阴凉干燥处，隔绝湿气与异味。此茶用于冲泡浓郁奶茶，开封后宜在一年内饮用，并确认锡兰茶含量标识。"
       ],
       "zh-TW": [
         "港式拼配茶",
@@ -5952,7 +6151,8 @@ window.TEAFaiData = (function () {
         "英式奶茶在香港茶餐廳演變成濃泡加淡奶的喝法。",
         "濃郁的錫蘭茶風味與淡奶的圓潤甜，質地厚。",
         "鳳梨包、奶油吐司、蛋塔和法式吐司搭配起來很好。濃郁的錫蘭茶風味、煉乳圓潤的甜味與厚實質地,與茶餐廳的麵包如同天生一對。原味沙拉的質地走向不同。",
-        "5分鐘泡濃。淡奶最後加再攪勻。"
+        "5分鐘泡濃。淡奶最後加再攪勻。",
+        "密封存放在陰涼乾燥處，隔絕濕氣與異味。此茶用於沖泡濃郁奶茶，開封後宜在一年內飲用，並確認錫蘭茶含量標示。"
       ]
     },
     /* ── 허브 · 한국 전통차 ── */
@@ -5981,7 +6181,9 @@ window.TEAFaiData = (function () {
         "한국 전역. 경북 경산·보은 대추가 유명합니다.",
         "대추의 단맛과 살짝 탄 향, 부드러운 바디.",
         "한과, 밤, 겨울 간식.",
-        "대추를 반으로 갈라 우려야 단맛이 빨리 납니다.", "진한 단맛이 약과·인절미·호두과자와 잘 어울리고 밤양갱과도 결이 맞습니다. 기름진 명절 음식을 먹은 뒤 마시면 달콤함이 입안을 부드럽게 정리해 줍니다. 초콜릿케이크처럼 단 디저트와는 단맛이 겹쳐 피하는 게 좋습니다."
+        "대추를 반으로 갈라 우려야 단맛이 빨리 납니다.", "진한 단맛이 약과·인절미·호두과자와 잘 어울리고 밤양갱과도 결이 맞습니다. 기름진 명절 음식을 먹은 뒤 마시면 달콤함이 입안을 부드럽게 정리해 줍니다. 초콜릿케이크처럼 단 디저트와는 단맛이 겹쳐 피하는 게 좋습니다.",
+        null,
+        "말린 대추는 습기와 벌레를 피하도록 밀봉해 서늘한 곳에 두고, 여름에는 냉장하세요. 곰팡이·벌레 흔적이 없고 윤기가 도는 대추를 고르세요."
       ],
       en: [
         "Date Tea",
@@ -5993,7 +6195,9 @@ window.TEAFaiData = (function () {
         "Across Korea, with Gyeongsan and Boeun dates the best known.",
         "Date sweetness with a light scorched note and a soft body.",
         "Korean sweets, chestnuts, winter snacks.",
-        "Split the dates so the sweetness comes out faster.", "Its deep sweetness pairs well with yakgwa, injeolmi, and walnut cakes, and matches chestnut yanggaeng in character. After rich holiday food, the sweetness gently settles the palate. Avoid sweet desserts like chocolate cake, where the sweetness overlaps and cloys."
+        "Split the dates so the sweetness comes out faster.", "Its deep sweetness pairs well with yakgwa, injeolmi, and walnut cakes, and matches chestnut yanggaeng in character. After rich holiday food, the sweetness gently settles the palate. Avoid sweet desserts like chocolate cake, where the sweetness overlaps and cloys.",
+        null,
+        "Keep dried jujubes sealed in a cool place to avoid moisture and insects, and refrigerate them in summer. Choose glossy fruit with no signs of mold or insect damage."
       ],
       "zh-CN": [
         "红枣茶",
@@ -6005,7 +6209,9 @@ window.TEAFaiData = (function () {
         "韩国各地，庆山与报恩的红枣最有名。",
         "红枣的甜与微微的焙香，汤体柔和。",
         "韩式点心、栗子、冬季零食。",
-        "红枣剖开再泡，甜味出得快。", "它深厚的甘甜与药果、豆粉年糕和核桃糕很搭配，与栗子羊羹气质相合。丰盛的节日食物之后，这份甘甜能温和地安抚味觉。避免巧克力蛋糕这类甜点心，甜味叠加会变得腻人。"
+        "红枣剖开再泡，甜味出得快。", "它深厚的甘甜与药果、豆粉年糕和核桃糕很搭配，与栗子羊羹气质相合。丰盛的节日食物之后，这份甘甜能温和地安抚味觉。避免巧克力蛋糕这类甜点心，甜味叠加会变得腻人。",
+        null,
+        "干枣应密封存放在阴凉处，以防受潮和生虫，夏季宜冷藏。请选择表面有光泽、无霉变和虫蛀痕迹的枣。"
       ],
       "zh-TW": [
         "紅棗茶",
@@ -6017,7 +6223,9 @@ window.TEAFaiData = (function () {
         "韓國各地，慶山與報恩的紅棗最有名。",
         "紅棗的甜與微微的焙香，湯體柔和。",
         "韓式點心、栗子、冬季零食。",
-        "紅棗剖開再泡，甜味出得快。", "深沉的甜味與藥菓、黃豆粉年糕和核桃糕很搭，與栗子羊羹的風格也很合。豐盛的節慶料理之後，這份甜味能溫和地安頓味蕾。避免巧克力蛋糕這類甜膩的甜點，甜味重疊會變得膩口。"
+        "紅棗剖開再泡，甜味出得快。", "深沉的甜味與藥菓、黃豆粉年糕和核桃糕很搭，與栗子羊羹的風格也很合。豐盛的節慶料理之後，這份甜味能溫和地安頓味蕾。避免巧克力蛋糕這類甜膩的甜點，甜味重疊會變得膩口。",
+        null,
+        "乾棗應密封存放在陰涼處，以防受潮和生蟲，夏季宜冷藏。請選擇表面有光澤、無霉變和蟲蛀痕跡的棗。"
       ]
     },
     {
@@ -6039,7 +6247,9 @@ window.TEAFaiData = (function () {
         "한국·중국. 생강 뿌리를 얇게 썰어 꿀에 절입니다.",
         "알싸한 매운맛과 꿀의 단맛.",
         "감기 기운이 있을 때, 식후.",
-        "너무 오래 끓이면 매운맛만 남습니다.", "알싸한 매운맛과 단맛이 인절미·곶감·약식처럼 달고 쫀득한 간식과 균형을 이룹니다. 추운 날 구운 고구마와 함께하면 온기가 더해져 잘 어울립니다. 떡볶이 같은 매운 음식과는 매운맛이 겹쳐 피하세요."
+        "너무 오래 끓이면 매운맛만 남습니다.", "알싸한 매운맛과 단맛이 인절미·곶감·약식처럼 달고 쫀득한 간식과 균형을 이룹니다. 추운 날 구운 고구마와 함께하면 온기가 더해져 잘 어울립니다. 떡볶이 같은 매운 음식과는 매운맛이 겹쳐 피하세요.",
+        null,
+        "꿀에 절인 생강차는 개봉 후 냉장 보관하고 깨끗한 숟가락으로 덜어 쓰세요. 생강 함량과 제조일을 확인하고, 곰팡이나 이상한 신맛이 나면 피하세요."
       ],
       en: [
         "Ginger Tea",
@@ -6051,7 +6261,9 @@ window.TEAFaiData = (function () {
         "Korea and China; thin slices of root preserved in honey.",
         "A clean peppery heat with honey sweetness.",
         "When a cold is coming, or after a meal.",
-        "Boil it too long and only the heat is left.", "Its pungent heat and sweetness balance sweet, chewy snacks like injeolmi, dried persimmon, and yaksik. With roasted sweet potato on a cold day, the warmth adds up nicely. Avoid spicy food like tteokbokki, where the heat overlaps."
+        "Boil it too long and only the heat is left.", "Its pungent heat and sweetness balance sweet, chewy snacks like injeolmi, dried persimmon, and yaksik. With roasted sweet potato on a cold day, the warmth adds up nicely. Avoid spicy food like tteokbokki, where the heat overlaps.",
+        null,
+        "Refrigerate honey-preserved ginger tea after opening and use a clean spoon each time. Check the ginger content and production date, and avoid it if there is mold or an unusual sour taste."
       ],
       "zh-CN": [
         "生姜茶",
@@ -6063,7 +6275,9 @@ window.TEAFaiData = (function () {
         "韩国与中国，姜切薄片用蜜腌。",
         "清爽的辛香与蜂蜜的甜。",
         "快感冒时，或饭后。",
-        "煮太久只剩辣味。", "它辛辣的热感与甘甜能平衡豆粉年糕、柿饼和药食这类甜糯的小吃。寒冷的日子里配上烤红薯，暖意叠加得很舒服。避免辣炒年糕等辛辣食物，辣味会重叠。"
+        "煮太久只剩辣味。", "它辛辣的热感与甘甜能平衡豆粉年糕、柿饼和药食这类甜糯的小吃。寒冷的日子里配上烤红薯，暖意叠加得很舒服。避免辣炒年糕等辛辣食物，辣味会重叠。",
+        null,
+        "蜂蜜腌制姜茶开封后应冷藏，并用干净的勺子取用。请确认生姜含量与生产日期，如有霉变或异常酸味应避免食用。"
       ],
       "zh-TW": [
         "生薑茶",
@@ -6075,7 +6289,9 @@ window.TEAFaiData = (function () {
         "韓國與中國，薑切薄片用蜜醃。",
         "清爽的辛香與蜂蜜的甜。",
         "快感冒時，或飯後。",
-        "煮太久只剩辣味。", "辛辣的熱感與甜味，能平衡黃豆粉年糕、柿餅和藥食這類香甜有嚼勁的點心。冷天裡配上烤地瓜，暖意疊加起來特別舒服。避免辣炒年糕等辛辣食物，辣味會重疊。"
+        "煮太久只剩辣味。", "辛辣的熱感與甜味，能平衡黃豆粉年糕、柿餅和藥食這類香甜有嚼勁的點心。冷天裡配上烤地瓜，暖意疊加起來特別舒服。避免辣炒年糕等辛辣食物，辣味會重疊。",
+        null,
+        "蜂蜜醃製薑茶開封後應冷藏，並用乾淨的湯匙取用。請確認生薑含量與生產日期，如有霉變或異常酸味應避免食用。"
       ]
     },
     {
@@ -6103,7 +6319,9 @@ window.TEAFaiData = (function () {
         "전남 고흥·완도. 11~12월 유자를 껍질째 절입니다.",
         "감귤 껍질의 향과 산뜻한 산미.",
         "과일, 디저트, 목이 아플 때.",
-        "끓는 물보다 80도가 향을 살립니다.", "상큼한 유자 향과 새콤달콤함이 카스텔라·마들렌·치즈케이크의 버터 풍미를 산뜻하게 씻어 줍니다. 가벼운 샌드위치와도 잘 맞습니다. 진한 초콜릿 디저트와는 향이 부딪힐 수 있어 피하는 게 좋습니다."
+        "끓는 물보다 80도가 향을 살립니다.", "상큼한 유자 향과 새콤달콤함이 카스텔라·마들렌·치즈케이크의 버터 풍미를 산뜻하게 씻어 줍니다. 가벼운 샌드위치와도 잘 맞습니다. 진한 초콜릿 디저트와는 향이 부딪힐 수 있어 피하는 게 좋습니다.",
+        null,
+        "유자청은 개봉 후 냉장 보관하고 마른 숟가락으로 덜어 곰팡이를 막으세요. 껍질 비율과 제조일을 확인하고, 향이 살아 있을 때 몇 달 안에 드세요."
       ],
       en: [
         "Citron Tea",
@@ -6115,7 +6333,9 @@ window.TEAFaiData = (function () {
         "Goheung and Wando in Jeollanam-do; November–December citron preserved peel and all.",
         "Citrus peel aroma with a clean acidity.",
         "Fruit, desserts, a sore throat.",
-        "80 °C rather than boiling keeps the fragrance.", "The bright citron aroma and sweet-tart flavor refreshingly wash down the buttery richness of castella, madeleines, and cheesecake. It also suits a light sandwich. Avoid dark chocolate desserts, whose aroma can clash with the citron."
+        "80 °C rather than boiling keeps the fragrance.", "The bright citron aroma and sweet-tart flavor refreshingly wash down the buttery richness of castella, madeleines, and cheesecake. It also suits a light sandwich. Avoid dark chocolate desserts, whose aroma can clash with the citron.",
+        null,
+        "Refrigerate yuja preserve after opening and use a dry spoon to prevent mold. Check the peel ratio and production date, and enjoy it within a few months while the aroma is fresh."
       ],
       "zh-CN": [
         "柚子茶",
@@ -6127,7 +6347,9 @@ window.TEAFaiData = (function () {
         "全南高兴、莞岛，11~12月连皮腌制。",
         "柑橘皮的香与清爽的酸。",
         "水果、甜点、嗓子不舒服时。",
-        "80度比沸水更能留住香气。", "明亮的柚子香气与酸甜滋味能清爽地洗去卡斯特拉、玛德琳和芝士蛋糕的黄油浓郁感。配清淡的三明治也很合适。避免黑巧克力甜点，其香气可能与柚子相冲。"
+        "80度比沸水更能留住香气。", "明亮的柚子香气与酸甜滋味能清爽地洗去卡斯特拉、玛德琳和芝士蛋糕的黄油浓郁感。配清淡的三明治也很合适。避免黑巧克力甜点，其香气可能与柚子相冲。",
+        null,
+        "柚子茶酱开封后应冷藏，并用干燥的勺子取用以防发霉。请确认果皮比例与生产日期，宜趁香气鲜活时在几个月内食用。"
       ],
       "zh-TW": [
         "柚子茶",
@@ -6139,7 +6361,9 @@ window.TEAFaiData = (function () {
         "全南高興、莞島，11~12月連皮醃製。",
         "柑橘皮的香與清爽的酸。",
         "水果、甜點、嗓子不舒服時。",
-        "80度比沸水更能留住香氣。", "明亮的柚子香氣與酸甜滋味，能清爽地洗去卡斯特拉蛋糕、瑪德蓮和起司蛋糕的奶油濃郁感。也適合搭配清淡的三明治。避免黑巧克力甜點，其香氣可能與柚子相衝。"
+        "80度比沸水更能留住香氣。", "明亮的柚子香氣與酸甜滋味，能清爽地洗去卡斯特拉蛋糕、瑪德蓮和起司蛋糕的奶油濃郁感。也適合搭配清淡的三明治。避免黑巧克力甜點，其香氣可能與柚子相衝。",
+        null,
+        "柚子茶醬開封後應冷藏，並用乾燥的湯匙取用以防發霉。請確認果皮比例與生產日期，宜趁香氣鮮活時在幾個月內食用。"
       ]
     },
     {
@@ -6167,7 +6391,9 @@ window.TEAFaiData = (function () {
         "경북 문경·강원 정선. 9월 붉게 익은 오미자를 절입니다.",
         "신맛·단맛·쓴맛·짠맛·매운맛이 겹칩니다.",
         "여름 화채, 한과.",
-        "찬물이나 얼음물에 타야 신맛이 살아 있습니다.", "다섯 가지 맛 중에서도 또렷한 신맛이 삼겹살이나 전처럼 기름진 음식의 느끼함을 씻어 줍니다. 화전·인절미 같은 떡과도 새콤달콤하게 어울립니다. 레몬타르트처럼 신맛이 강한 디저트와는 신맛이 겹쳐 피하세요."
+        "찬물이나 얼음물에 타야 신맛이 살아 있습니다.", "다섯 가지 맛 중에서도 또렷한 신맛이 삼겹살이나 전처럼 기름진 음식의 느끼함을 씻어 줍니다. 화전·인절미 같은 떡과도 새콤달콤하게 어울립니다. 레몬타르트처럼 신맛이 강한 디저트와는 신맛이 겹쳐 피하세요.",
+        null,
+        "말린 열매는 습기를 먹으면 뭉치고 상하기 쉬우니 밀봉해 서늘하고 어두운 곳에 두고, 개봉 후에는 냉장 보관합니다. 알이 고르고 붉은빛이 선명한 것을 고르세요."
       ],
       en: [
         "Schisandra Tea",
@@ -6179,7 +6405,9 @@ window.TEAFaiData = (function () {
         "Mungyeong in North Gyeongsang and Jeongseon in Gangwon; berries preserved after ripening in September.",
         "Sour, sweet, bitter, salty and pungent at once.",
         "Summer fruit punch, Korean sweets.",
-        "Mix with cold or iced water so the sourness stays.", "Its clear sourness, foremost of the five flavors, washes away the greasiness of rich food like pork belly and jeon. It also goes sweetly and tartly with rice cakes like hwajeon and injeolmi. Avoid strongly sour desserts like lemon tart, where the sourness doubles up."
+        "Mix with cold or iced water so the sourness stays.", "Its clear sourness, foremost of the five flavors, washes away the greasiness of rich food like pork belly and jeon. It also goes sweetly and tartly with rice cakes like hwajeon and injeolmi. Avoid strongly sour desserts like lemon tart, where the sourness doubles up.",
+        null,
+        "Dried berries clump and spoil easily once they absorb moisture, so keep them sealed in a cool, dark place and refrigerate after opening. Choose evenly sized berries with a vivid red color."
       ],
       "zh-CN": [
         "五味子茶",
@@ -6191,7 +6419,9 @@ window.TEAFaiData = (function () {
         "庆北闻庆、江原旌善，9月红熟的果实腌制。",
         "酸、甜、苦、咸、辛层层叠叠。",
         "夏日花菜、韩式点心。",
-        "用冷水或冰水冲，酸味才在。", "五味之中最为突出的清亮酸味，能洗去五花肉、煎饼等丰盛食物的油腻。配花煎饼、豆粉年糕等米糕也酸甜相宜。避免柠檬塔等酸味强烈的甜点，酸味会叠加。"
+        "用冷水或冰水冲，酸味才在。", "五味之中最为突出的清亮酸味，能洗去五花肉、煎饼等丰盛食物的油腻。配花煎饼、豆粉年糕等米糕也酸甜相宜。避免柠檬塔等酸味强烈的甜点，酸味会叠加。",
+        null,
+        "干果吸潮后容易结块变质，应密封放在阴凉避光处，开封后冷藏保存。选购时挑颗粒均匀、红色鲜亮的。"
       ],
       "zh-TW": [
         "五味子茶",
@@ -6203,7 +6433,9 @@ window.TEAFaiData = (function () {
         "慶北聞慶、江原旌善，9月紅熟的果實醃製。",
         "酸、甜、苦、鹹、辛層層疊疊。",
         "夏日花菜、韓式點心。",
-        "用冷水或冰水沖，酸味才在。", "五味之中最突出的清澈酸味，能洗去五花肉、煎餅等豐盛食物的油膩。也與花煎、黃豆粉年糕等年糕類酸甜相配。避免檸檬塔等酸味強烈的甜點，酸味會加倍。"
+        "用冷水或冰水沖，酸味才在。", "五味之中最突出的清澈酸味，能洗去五花肉、煎餅等豐盛食物的油膩。也與花煎、黃豆粉年糕等年糕類酸甜相配。避免檸檬塔等酸味強烈的甜點，酸味會加倍。",
+        null,
+        "乾果吸潮後容易結塊變質，應密封放在陰涼避光處，開封後冷藏保存。選購時挑顆粒均勻、紅色鮮亮的。"
       ]
     },
     {
@@ -6225,7 +6457,9 @@ window.TEAFaiData = (function () {
         "한국 전통 한방차. 백작약·숙지황·황기·당귀·천궁·계피·감초에 생강·대추를 더합니다.",
         "약재의 쓴맛과 단맛, 깊고 묵직합니다.",
         "피로할 때, 겨울, 식후.",
-        "데워 마시고 꿀이나 대추청을 더하면 부드러워집니다.", "깊고 달콤한 약재 풍미가 약식·인절미·곶감 같은 겨울 간식과 잘 어울리고, 구운 밤과도 결이 맞습니다. 진한 바디가 든든한 간식의 무게를 받아 줍니다. 샐러드처럼 가벼운 음식과는 차의 풍미가 너무 강해 피하는 게 좋습니다."
+        "데워 마시고 꿀이나 대추청을 더하면 부드러워집니다.", "깊고 달콤한 약재 풍미가 약식·인절미·곶감 같은 겨울 간식과 잘 어울리고, 구운 밤과도 결이 맞습니다. 진한 바디가 든든한 간식의 무게를 받아 줍니다. 샐러드처럼 가벼운 음식과는 차의 풍미가 너무 강해 피하는 게 좋습니다.",
+        null,
+        "여러 약재의 향이 빠지고 습기에 벌레가 생기기 쉬우니 밀봉해 건조하고 서늘한 곳에 둡니다. 구성 약재와 유통기한이 또렷이 표시된 소포장을 고르세요."
       ],
       en: [
         "Ssanghwa Tea",
@@ -6237,7 +6471,9 @@ window.TEAFaiData = (function () {
         "A traditional Korean herbal tea of peony, rehmannia, astragalus, angelica, cnidium, cinnamon and licorice, with ginger and dates.",
         "Bitter and sweet herbs, deep and heavy.",
         "When tired, in winter, after meals.",
-        "Warm it and add honey or date syrup to soften.", "Its deep, sweet herbal flavor pairs well with winter snacks like yaksik, injeolmi, and dried persimmon, and matches roasted chestnuts too. The full body stands up to hearty snacks. Avoid light food like salads, where the tea's flavor overwhelms."
+        "Warm it and add honey or date syrup to soften.", "Its deep, sweet herbal flavor pairs well with winter snacks like yaksik, injeolmi, and dried persimmon, and matches roasted chestnuts too. The full body stands up to hearty snacks. Avoid light food like salads, where the tea's flavor overwhelms.",
+        null,
+        "The aroma of the mixed herbs fades and moisture can attract insects, so keep it sealed in a dry, cool place. Choose a small pack that clearly lists the ingredients and expiry date."
       ],
       "zh-CN": [
         "双和茶",
@@ -6249,7 +6485,9 @@ window.TEAFaiData = (function () {
         "韩国传统韩方茶，白芍、熟地、黄芪、当归、川芎、桂皮、甘草与生姜、红枣同煎。",
         "药材的苦与甜，深沉厚重。",
         "疲劳时、冬天、饭后。",
-        "温热后加蜂蜜或红枣蜜会更柔。", "它深厚甘甜的草本风味与药食、豆粉年糕、柿饼等冬日小吃很搭配，也配烤栗子。饱满的体感能站稳于扎实的小吃旁。避免沙拉等清淡食物，茶的风味会压过食物。"
+        "温热后加蜂蜜或红枣蜜会更柔。", "它深厚甘甜的草本风味与药食、豆粉年糕、柿饼等冬日小吃很搭配，也配烤栗子。饱满的体感能站稳于扎实的小吃旁。避免沙拉等清淡食物，茶的风味会压过食物。",
+        null,
+        "多种药材的香气容易散失，受潮还可能生虫，应密封放在干燥阴凉处。选购时挑清楚标明药材成分和保质期的小包装。"
       ],
       "zh-TW": [
         "雙和茶",
@@ -6261,7 +6499,9 @@ window.TEAFaiData = (function () {
         "韓國傳統韓方茶，白芍、熟地、黃芪、當歸、川芎、桂皮、甘草與生薑、紅棗同煎。",
         "藥材的苦與甜，深沉厚重。",
         "疲勞時、冬天、飯後。",
-        "溫熱後加蜂蜜或紅棗蜜會更柔。", "深沉香甜的藥草風味，與藥食、黃豆粉年糕、柿餅等冬季點心很搭，配烤栗子也不錯。厚實的茶身能駕馭扎實的點心。避免沙拉等清淡食物，茶的風味會壓過食物。"
+        "溫熱後加蜂蜜或紅棗蜜會更柔。", "深沉香甜的藥草風味，與藥食、黃豆粉年糕、柿餅等冬季點心很搭，配烤栗子也不錯。厚實的茶身能駕馭扎實的點心。避免沙拉等清淡食物，茶的風味會壓過食物。",
+        null,
+        "多種藥材的香氣容易散失，受潮還可能生蟲，應密封放在乾燥陰涼處。選購時挑清楚標明藥材成分和保存期限的小包裝。"
       ]
     },
     {
@@ -6283,7 +6523,9 @@ window.TEAFaiData = (function () {
         "한국 산지의 둥굴레 뿌리. 가을에 캐 말려 볶습니다.",
         "볶은 곡물 같은 고소함과 옅은 단맛.",
         "식후, 밤, 디저트.",
-        "볶은 뿌리는 5분 이상 우려야 맛이 납니다.", "볶은 뿌리의 구수함과 은은한 단맛이 김밥·주먹밥 같은 밥 요리와 자연스럽게 어울리고, 구운 고구마와도 잘 맞습니다. 자극이 적어 일상 식사 곁에 두기 좋습니다. 향신료가 강한 음식과는 구수한 맛이 묻혀 피하는 게 좋습니다."
+        "볶은 뿌리는 5분 이상 우려야 맛이 납니다.", "볶은 뿌리의 구수함과 은은한 단맛이 김밥·주먹밥 같은 밥 요리와 자연스럽게 어울리고, 구운 고구마와도 잘 맞습니다. 자극이 적어 일상 식사 곁에 두기 좋습니다. 향신료가 강한 음식과는 구수한 맛이 묻혀 피하는 게 좋습니다.",
+        null,
+        "볶은 뿌리의 구수한 향은 공기 중에 서서히 빠지니 밀봉해 습기 없는 곳에 둡니다. 조각이 고르고 지나치게 검게 타지 않은, 볶은 날짜가 최근인 것을 고르세요."
       ],
       en: [
         "Solomon's Seal Tea",
@@ -6295,7 +6537,9 @@ window.TEAFaiData = (function () {
         "Korean hillsides; the root is dug in autumn, dried and roasted.",
         "Roasted grain sweetness with a light finish.",
         "After meals, at night, with dessert.",
-        "Roasted root needs five minutes or more.", "The roasted root's toastiness and gentle sweetness go naturally with rice dishes like gimbap and rice balls, and with roasted sweet potato too. Mild and easy, it suits everyday meals. Avoid strongly spiced food, which buries its toasty flavor."
+        "Roasted root needs five minutes or more.", "The roasted root's toastiness and gentle sweetness go naturally with rice dishes like gimbap and rice balls, and with roasted sweet potato too. Mild and easy, it suits everyday meals. Avoid strongly spiced food, which buries its toasty flavor.",
+        null,
+        "The toasty aroma of the roasted root gradually fades in air, so keep it sealed away from moisture. Choose evenly cut pieces that are not overly blackened, with a recent roasting date."
       ],
       "zh-CN": [
         "玉竹茶",
@@ -6307,7 +6551,9 @@ window.TEAFaiData = (function () {
         "韩国山地，秋天挖根晒干后烘炒。",
         "焙谷般的香与淡甜。",
         "饭后、夜里、配甜点。",
-        "炒过的根要泡5分钟以上才出味。", "烤根茎的烘焙香与柔和甘甜自然地配紫菜包饭、饭团等米饭类食物，也配烤红薯。温和易饮，适合日常餐食。避免调味强烈的食物，会掩埋它的烘焙香。"
+        "炒过的根要泡5分钟以上才出味。", "烤根茎的烘焙香与柔和甘甜自然地配紫菜包饭、饭团等米饭类食物，也配烤红薯。温和易饮，适合日常餐食。避免调味强烈的食物，会掩埋它的烘焙香。",
+        null,
+        "炒制根部的焦香会在空气中慢慢散失，应密封放在无潮气的地方。选购时挑切块均匀、没有炒得过黑且炒制日期较新的。"
       ],
       "zh-TW": [
         "玉竹茶",
@@ -6319,7 +6565,9 @@ window.TEAFaiData = (function () {
         "韓國山地，秋天挖根晒乾後烘炒。",
         "焙穀般的香與淡甜。",
         "飯後、夜裡、配甜點。",
-        "炒過的根要泡5分鐘以上才出味。", "烤根的焦香與溫和甜味，與海苔飯捲、飯糰等米食自然相配，配烤地瓜也很好。味道溫和易飲，適合日常餐食。避免香料味重的食物，會掩蓋它的焦香。"
+        "炒過的根要泡5分鐘以上才出味。", "烤根的焦香與溫和甜味，與海苔飯捲、飯糰等米食自然相配，配烤地瓜也很好。味道溫和易飲，適合日常餐食。避免香料味重的食物，會掩蓋它的焦香。",
+        null,
+        "炒製根部的焦香會在空氣中慢慢散失，應密封放在無潮氣的地方。選購時挑切塊均勻、沒有炒得過黑且炒製日期較新的。"
       ]
     },
     {
@@ -6341,7 +6589,9 @@ window.TEAFaiData = (function () {
         "한국 전역. 겉보리를 볶아 씁니다.",
         "구수한 볶은 곡물 향, 깔끔한 뒷맛.",
         "모든 식사, 매운 음식.",
-        "끓인 뒤 식혀 두고 하루 동안 마십니다.", "구수하고 깔끔한 맛이 비빔밥·김치찌개·삼겹살 등 한식 전반과 두루 잘 어울립니다. 기름진 음식을 먹을 때 함께 마시면 입안이 개운해집니다. 향이 섬세한 꽃 디저트와는 구수한 향이 앞설 수 있어 따로 즐기는 게 좋습니다."
+        "끓인 뒤 식혀 두고 하루 동안 마십니다.", "구수하고 깔끔한 맛이 비빔밥·김치찌개·삼겹살 등 한식 전반과 두루 잘 어울립니다. 기름진 음식을 먹을 때 함께 마시면 입안이 개운해집니다. 향이 섬세한 꽃 디저트와는 구수한 향이 앞설 수 있어 따로 즐기는 게 좋습니다.",
+        null,
+        "대용량으로 두면 습기와 주방 냄새를 먹기 쉬우니 밀폐 용기에 나눠 담아 서늘한 곳에 둡니다. 알이 온전하고 볶은 향이 또렷한 최근 제조품을 고르세요."
       ],
       en: [
         "Barley Tea",
@@ -6353,7 +6603,9 @@ window.TEAFaiData = (function () {
         "Across Korea, using roasted unhulled barley.",
         "Toasted grain with a clean finish.",
         "Every meal, spicy food.",
-        "Boil, cool, and drink it through the day.", "Its toasty, clean taste goes with Korean food across the board — bibimbap, kimchi stew, pork belly. Drunk alongside rich food, it refreshes the palate. With delicately scented floral desserts, its toastiness can take over, so enjoy it separately."
+        "Boil, cool, and drink it through the day.", "Its toasty, clean taste goes with Korean food across the board — bibimbap, kimchi stew, pork belly. Drunk alongside rich food, it refreshes the palate. With delicately scented floral desserts, its toastiness can take over, so enjoy it separately.",
+        null,
+        "Kept in a large open bag, it easily absorbs moisture and kitchen odors, so divide it into airtight containers in a cool place. Choose a recently made batch with whole grains and a clear roasted aroma."
       ],
       "zh-CN": [
         "麦茶",
@@ -6365,7 +6617,9 @@ window.TEAFaiData = (function () {
         "韩国各地，用炒过的大麦。",
         "焙谷香，余味干净。",
         "所有餐食、辛辣料理。",
-        "煮好放凉，一整天慢慢喝。", "它烘焙而清爽的味道几乎能配所有韩餐——拌饭、泡菜汤、五花肉。随丰盛食物一起喝，能让口腔清爽。配香气精致的花香甜点时，它的烘焙香可能占据主导，那时请分开享用。"
+        "煮好放凉，一整天慢慢喝。", "它烘焙而清爽的味道几乎能配所有韩餐——拌饭、泡菜汤、五花肉。随丰盛食物一起喝，能让口腔清爽。配香气精致的花香甜点时，它的烘焙香可能占据主导，那时请分开享用。",
+        null,
+        "大包装敞放容易吸收潮气和厨房气味，应分装进密封容器，放在阴凉处。选购时挑颗粒完整、炒香明显且生产日期较新的。"
       ],
       "zh-TW": [
         "麥茶",
@@ -6377,7 +6631,9 @@ window.TEAFaiData = (function () {
         "韓國各地，用炒過的大麥。",
         "焙穀香，餘味乾淨。",
         "所有餐食、辛辣料理。",
-        "煮好放涼，一整天慢慢喝。", "焦香清爽的滋味，與拌飯、泡菜湯、五花肉等韓式料理幾乎全面相配。配豐盛食物一起喝，能讓味蕾清爽。與香氣細緻的花香甜點同席時，焦香可能喧賓奪主，建議分開享用。"
+        "煮好放涼，一整天慢慢喝。", "焦香清爽的滋味，與拌飯、泡菜湯、五花肉等韓式料理幾乎全面相配。配豐盛食物一起喝，能讓味蕾清爽。與香氣細緻的花香甜點同席時，焦香可能喧賓奪主，建議分開享用。",
+        null,
+        "大包裝敞放容易吸收潮氣和廚房氣味，應分裝進密封容器，放在陰涼處。選購時挑顆粒完整、炒香明顯且生產日期較新的。"
       ]
     },
     {
@@ -6399,7 +6655,9 @@ window.TEAFaiData = (function () {
         "한국 전역. 6~7월 감잎을 따 찌거나 말려 씁니다.",
         "옅은 풀 향과 단맛, 떫음이 적습니다.",
         "식후, 간식.",
-        "잎을 찌면 떫음이 줄고 보관이 쉬워집니다.", "은은한 풀 향과 옅은 떫음이 인절미·절편처럼 달고 쫀득한 떡의 단맛을 잡아 줍니다. 가벼운 샌드위치와도 무난하게 어울립니다. 신맛이 강한 음식과는 떫은맛이 도드라질 수 있어 피하는 게 좋습니다."
+        "잎을 찌면 떫음이 줄고 보관이 쉬워집니다.", "은은한 풀 향과 옅은 떫음이 인절미·절편처럼 달고 쫀득한 떡의 단맛을 잡아 줍니다. 가벼운 샌드위치와도 무난하게 어울립니다. 신맛이 강한 음식과는 떫은맛이 도드라질 수 있어 피하는 게 좋습니다.",
+        null,
+        "얇은 잎은 빛에 색과 향이 바래고 쉽게 부서지니 불투명한 용기에 밀봉해 눌리지 않게 둡니다. 잎이 온전하고 푸른 기운이 남은 것을 고르세요."
       ],
       en: [
         "Persimmon Leaf Tea",
@@ -6411,7 +6669,9 @@ window.TEAFaiData = (function () {
         "Across Korea; leaves picked in June and July, steamed or dried.",
         "Light grass and sweetness, little astringency.",
         "After meals, with snacks.",
-        "Steaming the leaf cuts the astringency and keeps better.", "Its soft green aroma and light astringency rein in the sweetness of chewy rice cakes like injeolmi and jeolpyeon. It also goes easily with a light sandwich. Avoid strongly sour food, which can make the astringency stand out."
+        "Steaming the leaf cuts the astringency and keeps better.", "Its soft green aroma and light astringency rein in the sweetness of chewy rice cakes like injeolmi and jeolpyeon. It also goes easily with a light sandwich. Avoid strongly sour food, which can make the astringency stand out.",
+        null,
+        "The thin leaves lose color and aroma in light and crumble easily, so seal them in an opaque container without crushing. Choose intact leaves that still retain a green tone."
       ],
       "zh-CN": [
         "柿叶茶",
@@ -6423,7 +6683,9 @@ window.TEAFaiData = (function () {
         "韩国各地，6~7月采叶蒸或晒干。",
         "淡青草香与甜，涩味少。",
         "饭后、配点心。",
-        "叶子蒸过涩感更少，也好保存。", "柔和的青绿香气与淡淡涩感能收住豆粉年糕、印花米糕等黏糯米糕的甜味。配清淡三明治也轻松。避免酸味强烈的食物，会让涩感更突出。"
+        "叶子蒸过涩感更少，也好保存。", "柔和的青绿香气与淡淡涩感能收住豆粉年糕、印花米糕等黏糯米糕的甜味。配清淡三明治也轻松。避免酸味强烈的食物，会让涩感更突出。",
+        null,
+        "薄叶见光容易褪色失香，也容易碎，应密封在不透光容器中，避免挤压。选购时挑叶片完整、仍带青绿色的。"
       ],
       "zh-TW": [
         "柿葉茶",
@@ -6435,7 +6697,9 @@ window.TEAFaiData = (function () {
         "韓國各地，6~7月採葉蒸或晒乾。",
         "淡青草香與甜，澀味少。",
         "飯後、配點心。",
-        "葉子蒸過澀感更少，也好保存。", "柔和的青綠香氣與淡淡澀味，能收住黃豆粉年糕、切片年糕等有嚼勁年糕的甜味。也容易搭配清淡的三明治。避免酸味強的食物，會讓澀味更突出。"
+        "葉子蒸過澀感更少，也好保存。", "柔和的青綠香氣與淡淡澀味，能收住黃豆粉年糕、切片年糕等有嚼勁年糕的甜味。也容易搭配清淡的三明治。避免酸味強的食物，會讓澀味更突出。",
+        null,
+        "薄葉見光容易褪色失香，也容易碎，應密封在不透光容器中，避免擠壓。選購時挑葉片完整、仍帶青綠色的。"
       ]
     },
     {
@@ -6457,7 +6721,9 @@ window.TEAFaiData = (function () {
         "한국·중국. 늦봄~여름 뽕잎을 말려 볶아 씁니다.",
         "볶은 잎의 고소함과 옅은 단맛.",
         "식후에 가볍게.",
-        "볶은 잎은 5분 우려야 맛이 납니다.", "담백한 풀 향과 옅은 단맛이 비빔밥·나물·두부 요리 같은 채소 중심 식사와 잘 어울립니다. 맛이 순해 식사 흐름을 방해하지 않습니다. 양념이 진한 고기 요리와는 차의 담백함이 묻혀 아쉬울 수 있습니다."
+        "볶은 잎은 5분 우려야 맛이 납니다.", "담백한 풀 향과 옅은 단맛이 비빔밥·나물·두부 요리 같은 채소 중심 식사와 잘 어울립니다. 맛이 순해 식사 흐름을 방해하지 않습니다. 양념이 진한 고기 요리와는 차의 담백함이 묻혀 아쉬울 수 있습니다.",
+        null,
+        "볶은 잎은 습기를 먹으면 눅눅해지고 고소함이 줄으니 밀봉해 건조한 곳에 둡니다. 잎 조각이 고르고 탄 냄새 없이 구수한 향이 나는 것을 고르세요."
       ],
       en: [
         "Mulberry Leaf Tea",
@@ -6469,7 +6735,9 @@ window.TEAFaiData = (function () {
         "Korea and China; late-spring and summer leaves dried and roasted.",
         "Roasted leaf with a light sweetness.",
         "Lightly, after meals.",
-        "Roasted leaf needs five minutes.", "Its plain green aroma and light sweetness suit vegetable-centered meals like bibimbap, seasoned greens, and tofu dishes. The gentle taste never interrupts the meal. With heavily seasoned meat dishes, its mildness gets buried."
+        "Roasted leaf needs five minutes.", "Its plain green aroma and light sweetness suit vegetable-centered meals like bibimbap, seasoned greens, and tofu dishes. The gentle taste never interrupts the meal. With heavily seasoned meat dishes, its mildness gets buried.",
+        null,
+        "Roasted leaves turn limp and lose their nuttiness when they absorb moisture, so keep them sealed in a dry place. Choose evenly cut pieces with a toasty aroma and no burnt smell."
       ],
       "zh-CN": [
         "桑叶茶",
@@ -6481,7 +6749,9 @@ window.TEAFaiData = (function () {
         "韩国与中国，晚春至夏天的桑叶晒干后炒制。",
         "炒叶的焙香与淡甜。",
         "饭后轻轻一杯。",
-        "炒过的叶要泡5分钟。", "朴素的青绿香气与淡淡甘甜适合拌饭、拌野菜、豆腐菜等以蔬菜为主的餐食。温和的味道不会打断用餐。配调味浓重的肉菜时，它的温和会被掩埋。"
+        "炒过的叶要泡5分钟。", "朴素的青绿香气与淡淡甘甜适合拌饭、拌野菜、豆腐菜等以蔬菜为主的餐食。温和的味道不会打断用餐。配调味浓重的肉菜时，它的温和会被掩埋。",
+        null,
+        "炒过的叶子吸潮后会变软，香气也会减弱，应密封放在干燥处。选购时挑叶块均匀、有烘炒香而无焦糊味的。"
       ],
       "zh-TW": [
         "桑葉茶",
@@ -6493,7 +6763,9 @@ window.TEAFaiData = (function () {
         "韓國與中國，晚春至夏天的桑葉晒乾後炒製。",
         "炒葉的焙香與淡甜。",
         "飯後輕輕一杯。",
-        "炒過的葉要泡5分鐘。", "樸實的青綠香氣與淡淡甜味，適合拌飯、涼拌野菜、豆腐料理等以蔬菜為主的餐食。溫和的滋味不會打擾一餐。配重口味的肉類料理時，它的清淡會被掩蓋。"
+        "炒過的葉要泡5分鐘。", "樸實的青綠香氣與淡淡甜味，適合拌飯、涼拌野菜、豆腐料理等以蔬菜為主的餐食。溫和的滋味不會打擾一餐。配重口味的肉類料理時，它的清淡會被掩蓋。",
+        null,
+        "炒過的葉子吸潮後會變軟，香氣也會減弱，應密封放在乾燥處。選購時挑葉塊均勻、有烘炒香而無焦糊味的。"
       ]
     },
     {
@@ -6515,7 +6787,9 @@ window.TEAFaiData = (function () {
         "한국·중국 연못. 여름 연잎을 말려 씁니다.",
         "풀 향과 옅은 쓴맛, 청량합니다.",
         "기름진 식사 뒤, 여름.",
-        "2g이면 충분합니다. 많으면 씁니다.", "깔끔하고 옅게 쌉쌀한 맛이 연잎밥·찹쌀떡처럼 담백한 음식과 잘 어울립니다. 기름기가 적은 찜 요리와도 결이 맞아 식후가 산뜻합니다. 양념이 강한 음식과는 섬세한 향이 묻혀 피하는 게 좋습니다."
+        "2g이면 충분합니다. 많으면 씁니다.", "깔끔하고 옅게 쌉쌀한 맛이 연잎밥·찹쌀떡처럼 담백한 음식과 잘 어울립니다. 기름기가 적은 찜 요리와도 결이 맞아 식후가 산뜻합니다. 양념이 강한 음식과는 섬세한 향이 묻혀 피하는 게 좋습니다.",
+        null,
+        "넓은 잎 조각은 빛과 습기에 향이 바래니 불투명한 용기에 밀봉해 접히거나 눌리지 않게 둡니다. 누렇게 변하지 않고 잎맥이 또렷한 것을 고르세요."
       ],
       en: [
         "Lotus Leaf Tea",
@@ -6527,7 +6801,9 @@ window.TEAFaiData = (function () {
         "Korean and Chinese ponds; summer leaves dried.",
         "Green and faintly bitter, cooling.",
         "After rich meals, in summer.",
-        "Two grams is enough; more is bitter.", "Its clean, faintly bitter taste pairs well with plain food like lotus-leaf rice and glutinous rice cakes. It also matches low-fat steamed dishes, leaving a fresh finish. Avoid strongly seasoned food, which buries its delicate aroma."
+        "Two grams is enough; more is bitter.", "Its clean, faintly bitter taste pairs well with plain food like lotus-leaf rice and glutinous rice cakes. It also matches low-fat steamed dishes, leaving a fresh finish. Avoid strongly seasoned food, which buries its delicate aroma.",
+        null,
+        "The broad leaf pieces lose aroma with light and moisture, so seal them in an opaque container without folding or crushing. Choose leaves that have not yellowed and show clear veins."
       ],
       "zh-CN": [
         "荷叶茶",
@@ -6539,7 +6815,9 @@ window.TEAFaiData = (function () {
         "韩国与中国的荷塘，夏天采叶晒干。",
         "青草香与微苦，清凉。",
         "油腻餐后、夏天。",
-        "2克就够，多了会苦。", "清净而微苦的味道与荷叶饭、糯米糕等朴素食物很搭配。也配低脂蒸菜，收尾清爽。避免调味强烈的食物，会掩埋它细腻的香气。"
+        "2克就够，多了会苦。", "清净而微苦的味道与荷叶饭、糯米糕等朴素食物很搭配。也配低脂蒸菜，收尾清爽。避免调味强烈的食物，会掩埋它细腻的香气。",
+        null,
+        "宽大的叶块遇光和潮气会失香，应密封在不透光容器中，避免折叠挤压。选购时挑没有发黄、叶脉清晰的。"
       ],
       "zh-TW": [
         "荷葉茶",
@@ -6551,7 +6829,9 @@ window.TEAFaiData = (function () {
         "韓國與中國的荷塘，夏天採葉晒乾。",
         "青草香與微苦，清涼。",
         "油膩餐後、夏天。",
-        "2公克就夠，多了會苦。", "乾淨、微苦的滋味，與荷葉飯、糯米年糕等樸實食物很搭。也適合低脂的蒸食，收尾清新。避免重口味的食物，會掩蓋它細緻的香氣。"
+        "2公克就夠，多了會苦。", "乾淨、微苦的滋味，與荷葉飯、糯米年糕等樸實食物很搭。也適合低脂的蒸食，收尾清新。避免重口味的食物，會掩蓋它細緻的香氣。",
+        null,
+        "寬大的葉塊遇光和潮氣會失香，應密封在不透光容器中，避免折疊擠壓。選購時挑沒有發黃、葉脈清晰的。"
       ]
     },
     {
@@ -6573,7 +6853,9 @@ window.TEAFaiData = (function () {
         "한국 산지. 가을 도라지 뿌리를 말려 씁니다.",
         "옅은 쓴맛과 단맛, 뿌리 특유의 향.",
         "목이 아플 때, 겨울.",
-        "말린 뿌리는 끓여야 맛이 납니다.", "쌉쌀한 뿌리 맛이 약식·곶감처럼 단맛이 있는 간식과 균형을 이루고, 구운 고구마와도 잘 어울립니다. 대추를 곁들여 달이면 쓴맛이 부드러워집니다. 매운 음식과는 쌉쌀함이 겹쳐 자극적으로 느껴질 수 있습니다."
+        "말린 뿌리는 끓여야 맛이 납니다.", "쌉쌀한 뿌리 맛이 약식·곶감처럼 단맛이 있는 간식과 균형을 이루고, 구운 고구마와도 잘 어울립니다. 대추를 곁들여 달이면 쓴맛이 부드러워집니다. 매운 음식과는 쌉쌀함이 겹쳐 자극적으로 느껴질 수 있습니다.",
+        null,
+        "말린 뿌리는 습기에 곰팡이가 생기기 쉬우니 밀봉해 건조한 곳에 두고, 개봉 후에는 냉장 보관합니다. 단단히 마르고 퀴퀴한 냄새가 없는 것을 고르세요."
       ],
       en: [
         "Balloon Flower Root Tea",
@@ -6585,7 +6867,9 @@ window.TEAFaiData = (function () {
         "Korean hills; autumn roots dried.",
         "A light bitterness and sweetness, with the aroma of the root.",
         "A sore throat, winter.",
-        "Dried root needs simmering.", "The bittersweet root flavor balances sweet snacks like yaksik and dried persimmon, and goes well with roasted sweet potato. Decocted with jujube, the bitterness softens. With spicy food, the bitterness can stack up and feel harsh."
+        "Dried root needs simmering.", "The bittersweet root flavor balances sweet snacks like yaksik and dried persimmon, and goes well with roasted sweet potato. Decocted with jujube, the bitterness softens. With spicy food, the bitterness can stack up and feel harsh.",
+        null,
+        "Dried root is prone to mold in humidity, so keep it sealed in a dry place and refrigerate after opening. Choose pieces that are firmly dried with no musty smell."
       ],
       "zh-CN": [
         "桔梗茶",
@@ -6597,7 +6881,9 @@ window.TEAFaiData = (function () {
         "韩国山地，秋天挖根晒干。",
         "微苦与甜，带根特有的香。",
         "嗓子疼时、冬天。",
-        "干根要煮才出味。", "苦甜的根茎风味能平衡药食、柿饼等甜味小吃，也配烤红薯。与红枣一起煎煮，苦味会柔和下来。配辛辣食物时，苦味叠加会显得刺口。"
+        "干根要煮才出味。", "苦甜的根茎风味能平衡药食、柿饼等甜味小吃，也配烤红薯。与红枣一起煎煮，苦味会柔和下来。配辛辣食物时，苦味叠加会显得刺口。",
+        null,
+        "干根受潮容易发霉，应密封放在干燥处，开封后冷藏保存。选购时挑干燥坚硬、没有霉味的。"
       ],
       "zh-TW": [
         "桔梗茶",
@@ -6609,7 +6895,9 @@ window.TEAFaiData = (function () {
         "韓國山地，秋天挖根晒乾。",
         "微苦與甜，帶根特有的香。",
         "嗓子疼時、冬天。",
-        "乾根要煮才出味。", "苦甜的根部風味能平衡藥食、柿餅等甜點心，配烤地瓜也很好。與大棗一起煎煮，苦味會變柔和。配辛辣食物時，苦味會疊加而顯得刺口。"
+        "乾根要煮才出味。", "苦甜的根部風味能平衡藥食、柿餅等甜點心，配烤地瓜也很好。與大棗一起煎煮，苦味會變柔和。配辛辣食物時，苦味會疊加而顯得刺口。",
+        null,
+        "乾根受潮容易發霉，應密封放在乾燥處，開封後冷藏保存。選購時挑乾燥堅硬、沒有霉味的。"
       ]
     },
     {
@@ -6631,7 +6919,9 @@ window.TEAFaiData = (function () {
         "한국 전역. 3~4월 어린 쑥을 말려 씁니다.",
         "풀 향과 옅은 쓴맛, 따뜻하게 마시는 봄의 차.",
         "봄, 식후.",
-        "말린 쑥은 2g이면 충분합니다.", "짙은 쑥 향과 쌉쌀함이 쑥떡·쑥버무리·인절미 같은 떡과 자연스럽게 어울립니다. 쌉쌀한 뒷맛이 떡의 단맛을 잡아 줘 물리지 않습니다. 향이 강한 커피나 향신료 음식과는 쑥 향이 부딪힐 수 있습니다."
+        "말린 쑥은 2g이면 충분합니다.", "짙은 쑥 향과 쌉쌀함이 쑥떡·쑥버무리·인절미 같은 떡과 자연스럽게 어울립니다. 쌉쌀한 뒷맛이 떡의 단맛을 잡아 줘 물리지 않습니다. 향이 강한 커피나 향신료 음식과는 쑥 향이 부딪힐 수 있습니다.",
+        null,
+        "어린 쑥의 풀 향은 공기 중에 빨리 빠지니 밀봉해 빛이 닿지 않는 서늘한 곳에 둡니다. 봄에 딴 어린잎으로 만든, 색이 선명한 것을 고르세요."
       ],
       en: [
         "Mugwort Tea",
@@ -6643,7 +6933,9 @@ window.TEAFaiData = (function () {
         "Across Korea; young leaves of March and April dried.",
         "Green and faintly bitter; a spring tea drunk warm.",
         "Spring, after meals.",
-        "Two grams of dried mugwort is plenty.", "Its deep mugwort aroma and bitterness go naturally with rice cakes like mugwort tteok, ssuk-beomuri, and injeolmi. The bitter finish reins in the cakes' sweetness so they never cloy. Strong coffee or spiced food can clash with the mugwort scent."
+        "Two grams of dried mugwort is plenty.", "Its deep mugwort aroma and bitterness go naturally with rice cakes like mugwort tteok, ssuk-beomuri, and injeolmi. The bitter finish reins in the cakes' sweetness so they never cloy. Strong coffee or spiced food can clash with the mugwort scent.",
+        null,
+        "The grassy aroma of young mugwort escapes quickly into the air, so keep it sealed in a cool place away from light. Choose a vividly colored batch made from young spring leaves."
       ],
       "zh-CN": [
         "艾草茶",
@@ -6655,7 +6947,9 @@ window.TEAFaiData = (function () {
         "韩国各地，3~4月的嫩艾晒干。",
         "青草香与微苦，温热着喝的春茶。",
         "春天、饭后。",
-        "干艾2克就够。", "深厚的艾草香气与苦味自然地配艾草年糕、艾草米糕和豆粉年糕。苦味的收尾收住米糕的甜味，不会腻人。浓咖啡或香料味食物可能与艾草香相冲。"
+        "干艾2克就够。", "深厚的艾草香气与苦味自然地配艾草年糕、艾草米糕和豆粉年糕。苦味的收尾收住米糕的甜味，不会腻人。浓咖啡或香料味食物可能与艾草香相冲。",
+        null,
+        "嫩艾草的草香在空气中散失很快，应密封放在避光阴凉处。选购时挑用春季嫩叶制成、颜色鲜明的。"
       ],
       "zh-TW": [
         "艾草茶",
@@ -6667,7 +6961,9 @@ window.TEAFaiData = (function () {
         "韓國各地，3~4月的嫩艾晒乾。",
         "青草香與微苦，溫熱著喝的春茶。",
         "春天、飯後。",
-        "乾艾2公克就夠。", "深沉的艾草香氣與苦味，與艾草年糕、艾草蒸糕、黃豆粉年糕等年糕自然相配。苦味的收尾能收住年糕的甜味，不易膩口。濃咖啡或香料食物可能與艾草香相衝。"
+        "乾艾2公克就夠。", "深沉的艾草香氣與苦味，與艾草年糕、艾草蒸糕、黃豆粉年糕等年糕自然相配。苦味的收尾能收住年糕的甜味，不易膩口。濃咖啡或香料食物可能與艾草香相衝。",
+        null,
+        "嫩艾草的草香在空氣中散失很快，應密封放在避光陰涼處。選購時挑用春季嫩葉製成、顏色鮮明的。"
       ]
     },
     {
@@ -6689,7 +6985,9 @@ window.TEAFaiData = (function () {
         "이집트·독일 등. 캐모마일 꽃을 말려 씁니다.",
         "사과·꿀·건초, 부드럽고 약간 달콤합니다.",
         "밤, 디저트, 꿀 한 스푼.",
-        "끓는 물에 5분, 뚜껑을 덮어 향을 잡습니다.", "사과를 닮은 부드러운 꽃향이 마들렌·스콘·비스킷 같은 구운 과자와 잘 어울립니다. 꿀을 곁들인 토스트와도 향의 결이 맞습니다. 마늘 향이 강한 음식과는 섬세한 꽃향이 묻혀 피하는 게 좋습니다."
+        "끓는 물에 5분, 뚜껑을 덮어 향을 잡습니다.", "사과를 닮은 부드러운 꽃향이 마들렌·스콘·비스킷 같은 구운 과자와 잘 어울립니다. 꿀을 곁들인 토스트와도 향의 결이 맞습니다. 마늘 향이 강한 음식과는 섬세한 꽃향이 묻혀 피하는 게 좋습니다.",
+        null,
+        "꽃송이는 빛과 습기에 향이 바라고 쉽게 부서지니 밀봉해 어두운 곳에 두고 눌러 담지 마세요. 가루가 적고 꽃송이가 온전한 것을 고르세요."
       ],
       en: [
         "Chamomile",
@@ -6701,7 +6999,9 @@ window.TEAFaiData = (function () {
         "Egypt, Germany and elsewhere; the flowers are dried.",
         "Apple, honey and hay, soft and faintly sweet.",
         "Night, desserts, a spoon of honey.",
-        "Five minutes in boiling water, lid on to keep the aroma.", "Its soft, apple-like floral aroma pairs well with baked goods like madeleines, scones, and biscuits. It also matches honey toast in character. Avoid garlicky food, which buries the delicate floral scent."
+        "Five minutes in boiling water, lid on to keep the aroma.", "Its soft, apple-like floral aroma pairs well with baked goods like madeleines, scones, and biscuits. It also matches honey toast in character. Avoid garlicky food, which buries the delicate floral scent.",
+        null,
+        "The flower heads lose aroma with light and moisture and break easily, so keep them sealed in the dark without packing them down. Choose whole heads with little powdery dust."
       ],
       "zh-CN": [
         "洋甘菊",
@@ -6713,7 +7013,9 @@ window.TEAFaiData = (function () {
         "埃及、德国等地，用干燥的洋甘菊花。",
         "苹果、蜂蜜与干草，柔和微甜。",
         "夜里、配甜点、加一勺蜂蜜。",
-        "沸水泡5分钟，盖住留住香气。", "柔和、苹果般的花香与玛德琳、司康饼、饼干等烘焙点心很搭配。与蜂蜜吐司气质也相合。避免蒜味食物，会掩埋细腻的花香。"
+        "沸水泡5分钟，盖住留住香气。", "柔和、苹果般的花香与玛德琳、司康饼、饼干等烘焙点心很搭配。与蜂蜜吐司气质也相合。避免蒜味食物，会掩埋细腻的花香。",
+        null,
+        "花头遇光和潮气会失香，也容易碎，应密封放在暗处，不要压实。选购时挑粉末少、花头完整的。"
       ],
       "zh-TW": [
         "洋甘菊",
@@ -6725,7 +7027,9 @@ window.TEAFaiData = (function () {
         "埃及、德國等地，用乾燥的洋甘菊花。",
         "蘋果、蜂蜜與乾草，柔和微甜。",
         "夜裡、配甜點、加一勺蜂蜜。",
-        "沸水泡5分鐘，蓋住留住香氣。", "柔和、近似蘋果的花香，與瑪德蓮、司康、餅乾等烘焙點心很搭。與蜂蜜吐司的風格也很合。避免大蒜味重的食物，會掩蓋細緻的花香。"
+        "沸水泡5分鐘，蓋住留住香氣。", "柔和、近似蘋果的花香，與瑪德蓮、司康、餅乾等烘焙點心很搭。與蜂蜜吐司的風格也很合。避免大蒜味重的食物，會掩蓋細緻的花香。",
+        null,
+        "花頭遇光和潮氣會失香，也容易碎，應密封放在暗處，不要壓實。選購時挑粉末少、花頭完整的。"
       ]
     },
     {
@@ -6747,7 +7051,9 @@ window.TEAFaiData = (function () {
         "유럽·미국. 박하 잎을 말려 씁니다.",
         "청량한 멘톨 향, 떫지 않습니다.",
         "식후, 기름진 음식 뒤.",
-        "5분이면 충분합니다. 너무 오래 우리면 씁니다.", "강한 청량감이 초콜릿·초코케이크와 잘 어울리고, 기름진 음식을 먹은 뒤 마시면 입안이 시원하게 정리됩니다. 바닐라 아이스크림과도 상쾌한 조합입니다. 향이 섬세한 떡이나 다과와는 민트 향이 앞설 수 있습니다."
+        "5분이면 충분합니다. 너무 오래 우리면 씁니다.", "강한 청량감이 초콜릿·초코케이크와 잘 어울리고, 기름진 음식을 먹은 뒤 마시면 입안이 시원하게 정리됩니다. 바닐라 아이스크림과도 상쾌한 조합입니다. 향이 섬세한 떡이나 다과와는 민트 향이 앞설 수 있습니다.",
+        null,
+        "멘톨 향은 빨리 날아가고 다른 차에 옮기도 하니 단단히 밀봉해 따로 보관합니다. 잎 조각이 크고 푸르며, 비볐을 때 청량한 향이 또렷한 것을 고르세요."
       ],
       en: [
         "Peppermint",
@@ -6759,7 +7065,9 @@ window.TEAFaiData = (function () {
         "Europe and America; dried mint leaf.",
         "Cool menthol, not astringent.",
         "After meals, after rich food.",
-        "Five minutes is enough; longer turns it bitter.", "Its strong coolness pairs well with chocolate and chocolate cake, and after rich food it refreshes the palate. It also makes a brisk match with vanilla ice cream. With delicately scented rice cakes or tea sweets, the mint can take over."
+        "Five minutes is enough; longer turns it bitter.", "Its strong coolness pairs well with chocolate and chocolate cake, and after rich food it refreshes the palate. It also makes a brisk match with vanilla ice cream. With delicately scented rice cakes or tea sweets, the mint can take over.",
+        null,
+        "The menthol aroma escapes quickly and can scent other teas, so seal it tightly and store it separately. Choose large, green leaf pieces with a clear cooling aroma when rubbed."
       ],
       "zh-CN": [
         "薄荷",
@@ -6771,7 +7079,9 @@ window.TEAFaiData = (function () {
         "欧美，用干燥的薄荷叶。",
         "清凉的薄荷脑香，不涩。",
         "饭后、油腻食物之后。",
-        "5分钟就够，久了会苦。", "强烈的清凉感与巧克力、巧克力蛋糕很搭配，丰盛食物之后能让口腔清爽。与香草冰淇淋也是利落的组合。配香气精致的米糕或茶点时，薄荷味可能占据主导。"
+        "5分钟就够，久了会苦。", "强烈的清凉感与巧克力、巧克力蛋糕很搭配，丰盛食物之后能让口腔清爽。与香草冰淇淋也是利落的组合。配香气精致的米糕或茶点时，薄荷味可能占据主导。",
+        null,
+        "薄荷的清凉香气散失很快，还会串到其他茶上，应严密密封并单独存放。选购时挑叶块较大、颜色青绿，揉搓时清凉香明显的。"
       ],
       "zh-TW": [
         "薄荷",
@@ -6783,7 +7093,9 @@ window.TEAFaiData = (function () {
         "歐美，用乾燥的薄荷葉。",
         "清涼的薄荷腦香，不澀。",
         "飯後、油膩食物之後。",
-        "5分鐘就夠，久了會苦。", "強烈的清涼感與巧克力和巧克力蛋糕很搭，豐盛餐食之後能讓味蕾清爽。與香草冰淇淋也是清爽的組合。配香氣細緻的年糕或茶點時，薄荷味可能喧賓奪主。"
+        "5分鐘就夠，久了會苦。", "強烈的清涼感與巧克力和巧克力蛋糕很搭，豐盛餐食之後能讓味蕾清爽。與香草冰淇淋也是清爽的組合。配香氣細緻的年糕或茶點時，薄荷味可能喧賓奪主。",
+        null,
+        "薄荷的清涼香氣散失很快，還會串到其他茶上，應嚴密密封並單獨存放。選購時挑葉塊較大、顏色青綠，揉搓時清涼香明顯的。"
       ]
     },
     {
@@ -6805,7 +7117,9 @@ window.TEAFaiData = (function () {
         "아프리카·중남미·동남아. 로젤(히비스커스) 꽃받침을 말립니다.",
         "새콤한 산미와 베리 향, 진한 붉은 색.",
         "아이스티, 디저트, 식후.",
-        "끓는 물 5분. 차갑게 해서 마시면 더 좋습니다.", "크랜베리를 닮은 또렷한 신맛이 치즈케이크 같은 진한 디저트의 느끼함을 씻어 주고, 요거트와도 새콤하게 어울립니다. 매운 음식 곁에 차갑게 마셔도 좋습니다. 레몬타르트와는 신맛이 겹쳐 피하세요."
+        "끓는 물 5분. 차갑게 해서 마시면 더 좋습니다.", "크랜베리를 닮은 또렷한 신맛이 치즈케이크 같은 진한 디저트의 느끼함을 씻어 주고, 요거트와도 새콤하게 어울립니다. 매운 음식 곁에 차갑게 마셔도 좋습니다. 레몬타르트와는 신맛이 겹쳐 피하세요.",
+        null,
+        "꽃받침은 습기를 먹으면 뭉치고 빛에 붉은빛이 바래니 밀봉해 어둡고 건조한 곳에 둡니다. 진한 붉은색에 조각이 온전한 것을 고르세요."
       ],
       en: [
         "Hibiscus",
@@ -6817,7 +7131,9 @@ window.TEAFaiData = (function () {
         "Africa, Latin America and South-East Asia; dried roselle calyces.",
         "Tart berry acidity and a deep red colour.",
         "Iced tea, desserts, after meals.",
-        "Five minutes in boiling water; even better cold.", "Its clear, cranberry-like tartness washes down rich desserts like cheesecake and goes tartly with yogurt. Served cold, it also suits spicy food. Avoid lemon tart, where the sourness overlaps."
+        "Five minutes in boiling water; even better cold.", "Its clear, cranberry-like tartness washes down rich desserts like cheesecake and goes tartly with yogurt. Served cold, it also suits spicy food. Avoid lemon tart, where the sourness overlaps.",
+        null,
+        "The calyces clump when they absorb moisture and their red color fades in light, so keep them sealed in a dark, dry place. Choose deep-red, intact pieces."
       ],
       "zh-CN": [
         "洛神花",
@@ -6829,7 +7145,9 @@ window.TEAFaiData = (function () {
         "非洲、中南美、东南亚，用干燥的洛神花萼。",
         "酸爽的莓果香，汤色深红。",
         "冰茶、甜点、饭后。",
-        "沸水5分钟，冰镇更好喝。", "清亮、类似蔓越莓的酸味能洗去芝士蛋糕等浓郁甜点的厚重感，与酸奶搭配酸甜可口。冰镇饮用时也适合辛辣食物。避免柠檬塔，酸味会重叠。"
+        "沸水5分钟，冰镇更好喝。", "清亮、类似蔓越莓的酸味能洗去芝士蛋糕等浓郁甜点的厚重感，与酸奶搭配酸甜可口。冰镇饮用时也适合辛辣食物。避免柠檬塔，酸味会重叠。",
+        null,
+        "花萼吸潮后容易结块，红色见光也会变淡，应密封放在避光干燥处。选购时挑颜色深红、块形完整的。"
       ],
       "zh-TW": [
         "洛神花",
@@ -6841,7 +7159,9 @@ window.TEAFaiData = (function () {
         "非洲、中南美、東南亞，用乾燥的洛神花萼。",
         "酸爽的莓果香，湯色深紅。",
         "冰茶、甜點、飯後。",
-        "沸水5分鐘，冰鎮更好喝。", "清澈、近似蔓越莓的酸味，能洗去起司蛋糕等濃郁甜點的厚重，與優格也酸爽相配。冷飲時也適合辛辣食物。避免檸檬塔，酸味會重疊。"
+        "沸水5分鐘，冰鎮更好喝。", "清澈、近似蔓越莓的酸味，能洗去起司蛋糕等濃郁甜點的厚重，與優格也酸爽相配。冷飲時也適合辛辣食物。避免檸檬塔，酸味會重疊。",
+        null,
+        "花萼吸潮後容易結塊，紅色見光也會變淡，應密封放在避光乾燥處。選購時挑顏色深紅、塊形完整的。"
       ]
     },
     {
@@ -6863,7 +7183,9 @@ window.TEAFaiData = (function () {
         "남아프리카 세데르버흐 산지. 침엽 모양의 잎을 발효·건조합니다.",
         "바닐라·무화과·꿀, 부드러운 단맛.",
         "우유를 넣은 차, 아이스티, 디저트.",
-        "5분 이상 우려도 됩니다. 우유를 넣으면 밀크티가 됩니다.", "은은한 단맛과 부드러운 나무 향이 쿠키·파운드케이크 같은 구운 과자와 잘 어울리고, 우유를 넣은 밀크티로는 초콜릿 디저트와도 맞습니다. 신맛이 강한 음식과는 단맛의 결이 어긋날 수 있습니다."
+        "5분 이상 우려도 됩니다. 우유를 넣으면 밀크티가 됩니다.", "은은한 단맛과 부드러운 나무 향이 쿠키·파운드케이크 같은 구운 과자와 잘 어울리고, 우유를 넣은 밀크티로는 초콜릿 디저트와도 맞습니다. 신맛이 강한 음식과는 단맛의 결이 어긋날 수 있습니다.",
+        null,
+        "가느다란 잎은 주변 냄새를 잘 흡수하니 밀봉해 건조하고 서늘한 곳에 둡니다. 붉은빛이 고르고 달콤한 향이 또렷한 최근 제조품을 고르세요."
       ],
       en: [
         "Rooibos",
@@ -6875,7 +7197,9 @@ window.TEAFaiData = (function () {
         "The Cederberg in South Africa; needle-like leaves fermented and dried.",
         "Vanilla, fig and honey with a soft sweetness.",
         "Milk tea, iced tea, desserts.",
-        "Steep five minutes or more; with milk it becomes a milk tea.", "Its gentle sweetness and soft woody aroma pair well with baked goods like cookies and pound cake, and as a milk tea it matches chocolate desserts too. Strongly sour food can sit at odds with its sweetness."
+        "Steep five minutes or more; with milk it becomes a milk tea.", "Its gentle sweetness and soft woody aroma pair well with baked goods like cookies and pound cake, and as a milk tea it matches chocolate desserts too. Strongly sour food can sit at odds with its sweetness.",
+        null,
+        "The fine needle-like leaves readily absorb surrounding odors, so keep them sealed in a dry, cool place. Choose a recently made batch with even red color and a clear sweet aroma."
       ],
       "zh-CN": [
         "路易波士",
@@ -6887,7 +7211,9 @@ window.TEAFaiData = (function () {
         "南非塞德堡山区，针状叶发酵后干燥。",
         "香草、无花果与蜂蜜，柔和的甜。",
         "奶茶、冰茶、甜点。",
-        "5分钟以上也行，加奶就是奶茶。", "温和的甘甜与柔和的木质香气与饼干、磅蛋糕等烘焙点心很搭配，做成奶茶时也配巧克力甜点。酸味强烈的食物可能与它的甘甜不协调。"
+        "5分钟以上也行，加奶就是奶茶。", "温和的甘甜与柔和的木质香气与饼干、磅蛋糕等烘焙点心很搭配，做成奶茶时也配巧克力甜点。酸味强烈的食物可能与它的甘甜不协调。",
+        null,
+        "细针状的叶子容易吸收周围气味，应密封放在干燥阴凉处。选购时挑红色均匀、甜香明显且生产日期较新的。"
       ],
       "zh-TW": [
         "路易波士",
@@ -6899,7 +7225,9 @@ window.TEAFaiData = (function () {
         "南非塞德堡山區，針狀葉發酵後乾燥。",
         "香草、無花果與蜂蜜，柔和的甜。",
         "奶茶、冰茶、甜點。",
-        "5分鐘以上也行，加奶就是奶茶。", "溫和的甜味與柔和的木質香氣，與餅乾、磅蛋糕等烘焙點心很搭；做成奶茶時也適合巧克力甜點。酸味強的食物可能與它的甜味不合。"
+        "5分鐘以上也行，加奶就是奶茶。", "溫和的甜味與柔和的木質香氣，與餅乾、磅蛋糕等烘焙點心很搭；做成奶茶時也適合巧克力甜點。酸味強的食物可能與它的甜味不合。",
+        null,
+        "細針狀的葉子容易吸收周圍氣味，應密封放在乾燥陰涼處。選購時挑紅色均勻、甜香明顯且生產日期較新的。"
       ]
     },
     {
@@ -6922,7 +7250,9 @@ window.TEAFaiData = (function () {
         "아르헨티나·브라질·파라과이. 마테 나무 잎을 말려 씁니다.",
         "풀·건초·옅은 연기, 쌉쌀한 여운.",
         "아침, 작업, 육류 요리.",
-        "80도가 적당합니다. 90도 이상이면 씁니다.", "쌉쌀한 풀 맛이 아사도 같은 구운 고기나 엠파나다와 잘 어울리고, 샌드위치 곁에도 무난합니다. 특유의 쓴맛이 기름기를 잡아 줍니다. 단맛이 섬세한 디저트와는 쓴맛이 도드라져 어울리기 어렵습니다."
+        "80도가 적당합니다. 90도 이상이면 씁니다.", "쌉쌀한 풀 맛이 아사도 같은 구운 고기나 엠파나다와 잘 어울리고, 샌드위치 곁에도 무난합니다. 특유의 쓴맛이 기름기를 잡아 줍니다. 단맛이 섬세한 디저트와는 쓴맛이 도드라져 어울리기 어렵습니다.",
+        null,
+        "푸른 잎의 향은 빛과 공기에 바래니 밀봉해 어둡고 냄새 없는 곳에 둡니다. 줄기 포함 여부와 볶음 정도를 확인해 취향에 맞는 스타일을 고르세요."
       ],
       en: [
         "Yerba Mate",
@@ -6934,7 +7264,9 @@ window.TEAFaiData = (function () {
         "Argentina, Brazil and Paraguay; dried leaves of the mate tree.",
         "Grass, hay and a light smoke, with a bitter finish.",
         "Morning, work, meat dishes.",
-        "80 °C is right; above 90 °C it turns bitter.", "Its bittersweet grassy flavor pairs well with grilled meat like asado and with empanadas, and sits easily beside a sandwich. The characteristic bitterness cuts through grease. Delicately sweet desserts are a hard match, as the bitterness stands out."
+        "80 °C is right; above 90 °C it turns bitter.", "Its bittersweet grassy flavor pairs well with grilled meat like asado and with empanadas, and sits easily beside a sandwich. The characteristic bitterness cuts through grease. Delicately sweet desserts are a hard match, as the bitterness stands out.",
+        null,
+        "The green leaf aroma fades with light and air, so keep it sealed in a dark, odor-free place. Check whether stems are included and how it is roasted to choose a style you like."
       ],
       "zh-CN": [
         "马黛茶",
@@ -6946,7 +7278,9 @@ window.TEAFaiData = (function () {
         "阿根廷、巴西、巴拉圭，用马黛树叶干燥制成。",
         "青草、干草与一丝烟熏，尾端带苦。",
         "早晨、工作时、肉类料理。",
-        "80度最合适，高于90度会苦。", "苦甜的青草风味与阿根廷烤肉、馅饼很搭配，放在三明治旁也轻松。标志性的苦味能穿透油脂。精致的甜味甜点很难搭配，苦味会显得突出。"
+        "80度最合适，高于90度会苦。", "苦甜的青草风味与阿根廷烤肉、馅饼很搭配，放在三明治旁也轻松。标志性的苦味能穿透油脂。精致的甜味甜点很难搭配，苦味会显得突出。",
+        null,
+        "青叶的香气遇光和空气会变淡，应密封放在避光、无异味的地方。选购时确认是否含茎以及烘烤程度，挑适合自己口味的风格。"
       ],
       "zh-TW": [
         "馬黛茶",
@@ -6958,7 +7292,9 @@ window.TEAFaiData = (function () {
         "阿根廷、巴西、巴拉圭，用馬黛樹葉乾燥製成。",
         "青草、乾草與一絲煙燻，尾端帶苦。",
         "早晨、工作時、肉類料理。",
-        "80度最合適，高於90度會苦。", "苦甜的草本風味，與阿根廷烤肉（asado）和餡餅（empanadas）很搭，配三明治也輕鬆。特有的苦味能化解油膩。香甜細緻的甜點較難搭配，苦味會顯得突出。"
+        "80度最合適，高於90度會苦。", "苦甜的草本風味，與阿根廷烤肉（asado）和餡餅（empanadas）很搭，配三明治也輕鬆。特有的苦味能化解油膩。香甜細緻的甜點較難搭配，苦味會顯得突出。",
+        null,
+        "青葉的香氣遇光和空氣會變淡，應密封放在避光、無異味的地方。選購時確認是否含莖以及烘烤程度，挑適合自己口味的風格。"
       ]
     },
     {
@@ -6980,7 +7316,9 @@ window.TEAFaiData = (function () {
         "프랑스 프로방스. 라벤더 꽃을 말립니다.",
         "라벤더·꿀·옅은 시트러스, 매우 향기롭습니다.",
         "디저트, 밤, 블렌딩.",
-        "1g이면 충분합니다. 홍차에 소량 섞어도 좋습니다.", "짙은 꽃향이 쇼트브레드·스콘처럼 버터 풍미의 과자와 잘 어울리고, 바닐라 아이스크림과도 향이 겹쳐 좋습니다. 소량만 우려야 향이 음식을 덮지 않습니다. 양념이 강한 음식과는 꽃향이 부딪힐 수 있습니다."
+        "1g이면 충분합니다. 홍차에 소량 섞어도 좋습니다.", "짙은 꽃향이 쇼트브레드·스콘처럼 버터 풍미의 과자와 잘 어울리고, 바닐라 아이스크림과도 향이 겹쳐 좋습니다. 소량만 우려야 향이 음식을 덮지 않습니다. 양념이 강한 음식과는 꽃향이 부딪힐 수 있습니다.",
+        null,
+        "향이 강해 다른 식품에 옮기 쉬우니 단단히 밀봉해 따로, 빛이 닿지 않는 곳에 둡니다. 장식용이 아닌 식용으로 표시된 꽃봉오리를 고르세요."
       ],
       en: [
         "Lavender",
@@ -6992,7 +7330,9 @@ window.TEAFaiData = (function () {
         "Provence in France; dried lavender flowers.",
         "Lavender, honey and a light citrus, very perfumed.",
         "Desserts, night, blending.",
-        "One gram is plenty; a pinch in black tea works too.", "Its deep floral aroma pairs well with buttery baked goods like shortbread and scones, and layers nicely with vanilla ice cream. Steep only a little so the aroma does not cover the food. Strongly seasoned food can clash with the floral scent."
+        "One gram is plenty; a pinch in black tea works too.", "Its deep floral aroma pairs well with buttery baked goods like shortbread and scones, and layers nicely with vanilla ice cream. Steep only a little so the aroma does not cover the food. Strongly seasoned food can clash with the floral scent.",
+        null,
+        "Its strong scent easily transfers to other foods, so seal it tightly, store it separately, and keep it away from light. Choose buds labeled for culinary use, not decoration."
       ],
       "zh-CN": [
         "薰衣草",
@@ -7004,7 +7344,9 @@ window.TEAFaiData = (function () {
         "法国普罗旺斯，用干燥的薰衣草花。",
         "薰衣草、蜂蜜与淡柑橘，香气极浓。",
         "甜点、夜里、调和用。",
-        "1克就够，加一点到红茶里也好。", "深厚的花香与黄油酥饼、司康饼等黄油烘焙点心很搭配，与香草冰淇淋叠加也很美妙。冲泡时只取少量，让香气不盖过食物。调味强烈的食物可能与花香相冲。"
+        "1克就够，加一点到红茶里也好。", "深厚的花香与黄油酥饼、司康饼等黄油烘焙点心很搭配，与香草冰淇淋叠加也很美妙。冲泡时只取少量，让香气不盖过食物。调味强烈的食物可能与花香相冲。",
+        null,
+        "它的香气很强，容易串到其他食物上，应严密密封、单独存放并避光。选购时挑标明可食用的花苞，不要选装饰用的。"
       ],
       "zh-TW": [
         "薰衣草",
@@ -7016,7 +7358,9 @@ window.TEAFaiData = (function () {
         "法國普羅旺斯，用乾燥的薰衣草花。",
         "薰衣草、蜂蜜與淡柑橘，香氣極濃。",
         "甜點、夜裡、調和用。",
-        "1公克就夠，加一點到紅茶裡也好。", "深沉的花香，與奶油酥餅、司康等奶油烘焙點心很搭，與香草冰淇淋疊加也很美妙。只泡一點點，免得香氣蓋過食物。重口味的食物可能與花香相衝。"
+        "1公克就夠，加一點到紅茶裡也好。", "深沉的花香，與奶油酥餅、司康等奶油烘焙點心很搭，與香草冰淇淋疊加也很美妙。只泡一點點，免得香氣蓋過食物。重口味的食物可能與花香相衝。",
+        null,
+        "它的香氣很強，容易串到其他食物上，應嚴密密封、單獨存放並避光。選購時挑標明可食用的花苞，不要選裝飾用的。"
       ]
     },
     {
@@ -7038,7 +7382,9 @@ window.TEAFaiData = (function () {
         "태국·베트남. 레몬그라스 줄기와 잎을 말립니다.",
         "레몬·시트러스·옅은 생강, 상쾌합니다.",
         "동남아 요리, 식후, 아이스티.",
-        "줄기를 잘게 썰어 5분 우립니다.", "레몬을 닮은 상큼한 향이 똠얌·팟타이·그린커리 같은 동남아 요리와 자연스럽게 어울립니다. 매운맛과 기름기를 산뜻하게 정리해 줍니다. 진한 크림 디저트와는 향의 결이 달라 따로 즐기는 게 좋습니다."
+        "줄기를 잘게 썰어 5분 우립니다.", "레몬을 닮은 상큼한 향이 똠얌·팟타이·그린커리 같은 동남아 요리와 자연스럽게 어울립니다. 매운맛과 기름기를 산뜻하게 정리해 줍니다. 진한 크림 디저트와는 향의 결이 달라 따로 즐기는 게 좋습니다.",
+        null,
+        "자른 줄기의 레몬 향은 공기 중에 빠지니 밀봉해 건조하고 어두운 곳에 둡니다. 갈변하지 않고 시트러스 향이 또렷한 조각을 고르세요."
       ],
       en: [
         "Lemongrass",
@@ -7050,7 +7396,9 @@ window.TEAFaiData = (function () {
         "Thailand and Vietnam; dried stalks and leaves.",
         "Lemon, citrus and a hint of ginger, refreshing.",
         "South-East Asian food, after meals, iced tea.",
-        "Slice the stalk fine and steep five minutes.", "Its fresh, lemon-like aroma goes naturally with Southeast Asian dishes like tom yum, pad thai, and green curry. It neatly tidies up spice and grease. Rich cream desserts run on a different track, so enjoy it separately."
+        "Slice the stalk fine and steep five minutes.", "Its fresh, lemon-like aroma goes naturally with Southeast Asian dishes like tom yum, pad thai, and green curry. It neatly tidies up spice and grease. Rich cream desserts run on a different track, so enjoy it separately.",
+        null,
+        "The lemon aroma of the cut stalks escapes into the air, so keep them sealed in a dry, dark place. Choose pieces that have not browned and smell clearly of citrus."
       ],
       "zh-CN": [
         "香茅",
@@ -7062,7 +7410,9 @@ window.TEAFaiData = (function () {
         "泰国、越南，用干燥的香茅茎叶。",
         "柠檬、柑橘与一点生姜，清爽。",
         "东南亚料理、饭后、冰茶。",
-        "茎切碎再泡5分钟。", "清新的柠檬般香气自然地配冬阴功、泰式炒河粉、绿咖喱等东南亚菜肴。能利落地收拾辣味与油脂。浓郁的奶油甜点走的是另一条路线，请分开享用。"
+        "茎切碎再泡5分钟。", "清新的柠檬般香气自然地配冬阴功、泰式炒河粉、绿咖喱等东南亚菜肴。能利落地收拾辣味与油脂。浓郁的奶油甜点走的是另一条路线，请分开享用。",
+        null,
+        "切段茎部的柠檬香会在空气中散失，应密封放在干燥避光处。选购时挑没有褐变、柑橘香明显的。"
       ],
       "zh-TW": [
         "香茅",
@@ -7074,7 +7424,9 @@ window.TEAFaiData = (function () {
         "泰國、越南，用乾燥的香茅莖葉。",
         "檸檬、柑橘與一點生薑，清爽。",
         "東南亞料理、飯後、冰茶。",
-        "莖切碎再泡5分鐘。", "清新的檸檬般香氣，與冬蔭功、泰式炒河粉、綠咖哩等東南亞料理自然相配。能俐落地收拾辛香與油膩。濃郁的奶油甜點路線不同，建議分開享用。"
+        "莖切碎再泡5分鐘。", "清新的檸檬般香氣，與冬蔭功、泰式炒河粉、綠咖哩等東南亞料理自然相配。能俐落地收拾辛香與油膩。濃郁的奶油甜點路線不同，建議分開享用。",
+        null,
+        "切段莖部的檸檬香會在空氣中散失，應密封放在乾燥避光處。選購時挑沒有褐變、柑橘香明顯的。"
       ]
     },
     {
@@ -7104,6 +7456,8 @@ window.TEAFaiData = (function () {
         "딤섬, 달콤한 디저트와 함께.",
         "빙당(얼음설탕)을 조금 넣어 단맛을 맞추면 홍콩식입니다. 오래 끓이면 향이 날아가니 우리는 정도로만 두세요.",
         "기름진 딤섬의 느끼함을 맑은 꽃향이 씻어 줘, 음차 자리에서는 보이차와 섞은 '국보(菊普)'로도 즐깁니다. 달콤한 에그타르트나 망고 디저트와도 결이 맞습니다. 향신료가 강한 음식과는 섬세한 꽃향이 묻히니 피하세요.",
+        null,
+        "꽃송이는 습기와 빛에 향과 색이 바라고 쉽게 부서지니 밀봉해 어두운 곳에 두고 눌러 담지 마세요. 식용 국화로, 꽃이 온전하고 색이 고운 것을 고르세요."
       ],
       en: [
         "Chrysanthemum Tea",
@@ -7117,6 +7471,8 @@ window.TEAFaiData = (function () {
         "With dim sum and sweet desserts.",
         "A little rock sugar makes it Hong Kong style. Do not boil it long — the scent escapes; steeping is enough.",
         "Its clean floral scent washes away the richness of dim sum, and at yum cha it is also blended with pu-erh as 'guk pou' (菊普). It matches sweet egg tarts and mango desserts too. Avoid strongly spiced food, which buries the delicate scent.",
+        null,
+        "The flower heads lose aroma and color with moisture and light and break easily, so keep them sealed in the dark without packing them down. Choose edible chrysanthemums with intact, evenly colored flowers."
       ],
       "zh-CN": [
         "菊花茶",
@@ -7130,6 +7486,8 @@ window.TEAFaiData = (function () {
         "配点心与甜品。",
         "加少许冰糖调甜就是香港式。不要久煮，香气会散，冲泡即可。",
         "清澈的花香能洗去点心的油腻，饮茶时也常与普洱混泡成'菊普'。与蛋挞、芒果甜品也很搭。避免香料味强的食物，会掩盖细腻花香。",
+        null,
+        "花头受潮和见光会失香褪色，也容易碎，应密封放在暗处，不要压实。选购时挑食用菊，花朵完整、颜色均匀的。"
       ],
       "zh-TW": [
         "菊花茶",
@@ -7143,6 +7501,8 @@ window.TEAFaiData = (function () {
         "配點心與甜品。",
         "加少許冰糖調甜就是香港式。不要久煮，香氣會散，沖泡即可。",
         "清澈的花香能洗去點心的油膩，飲茶時也常與普洱混泡成'菊普'。與蛋塔、芒果甜品也很搭。避免香料味強的食物，會掩蓋細緻花香。",
+        null,
+        "花頭受潮和見光會失香褪色，也容易碎，應密封放在暗處，不要壓實。選購時挑食用菊，花朵完整、顏色均勻的。"
       ],
     },
     /* ── 과일차 (블렌드 포함) ── */
