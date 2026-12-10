@@ -1352,18 +1352,32 @@
         osc.stop(start + dur + 0.05);
       }
 
-      function motif(base) {
-        bell(261.63, base, 1.65, 6.0);
-        bell(523.25, base + 0.02, 2.25, 5.2);
-        bell(659.25, base + 0.22, 1.65, 4.6);
-        bell(783.99, base + 0.42, 1.35, 4.0);
-        bell(1046.5, base + 0.42, 0.9, 3.2);
+      /* 완료음은 파헬벨 캐논(D장조) 첫 바이올린 선율을 직접 합성해 연주합니다.
+         작곡은 퍼블릭 도메인이고, 남의 연주 녹음이 아닌 자체 합성이라
+         저작권 문제가 없습니다 (2026-12-10 운영자 선택) */
+      var MELODY = [
+        739.99, 659.25, 587.33, 554.37, 493.88, 440.0, 493.88, 554.37,
+        587.33, 554.37, 493.88, 440.0, 392.0, 369.99, 392.0, 329.63
+      ];
+      /* 캐논의 베이스 진행: D-A-B-F#-G-D-G-A */
+      var BASS = [146.83, 110.0, 123.47, 92.5, 98.0, 146.83, 98.0, 110.0];
+      var STEP = 0.55;
+
+      function playPhrase(base, count) {
+        for (var i = 0; i < count; i++) {
+          var f = MELODY[i];
+          var t0 = base + i * STEP;
+          bell(f, t0, 1.5, 2.4);
+          bell(f * 2, t0, 0.35, 1.1);
+          if (i % 2 === 0) bell(BASS[(i / 2) % 8], t0, 0.55, 2.6);
+        }
       }
 
-      motif(now);
       if (long) {
-        motif(now + 4.8);
-        motif(now + 9.6);
+        playPhrase(now, 16);
+        playPhrase(now + 16 * STEP + 0.4, 16);
+      } else {
+        playPhrase(now, 8);
       }
     } catch (e) {}
   }
