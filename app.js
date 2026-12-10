@@ -1585,9 +1585,9 @@
     var wrap = $("#filterChips");
     if (!wrap) return;
     renderSortSelects();
-    var items = [{ id: "all", name: t("guide.all") }].concat(
+    var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }].concat(
       orderedGroups().map(function (g) {
-        return { id: g.id, name: g.name };
+        return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
       })
     );
     wrap.innerHTML = "";
@@ -1597,7 +1597,7 @@
       btn.className = "chip small";
       btn.setAttribute("aria-pressed", String(guideState.filter === item.id));
       btn.setAttribute("data-filter-chip", item.id);
-      btn.textContent = item.name;
+      btn.textContent = item.name + " (" + item.count + ")";
       btn.addEventListener("click", function () {
         guideState.filter = item.id;
         renderFilterChips();
@@ -1961,9 +1961,7 @@
         out.push(
           '<div class="group-head" data-group-head="' + g.id + '"><h2>' +
             esc(g.name) +
-            "</h2><span>" +
-            esc(t("unit.teas", { n: D.teasOf(g.id).length })) +
-            "</span></div>"
+            "</h2></div>"
         );
       }
       cards.forEach(function (item) {
