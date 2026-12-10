@@ -17,6 +17,62 @@
 
   var lang = L.detect();
 
+  /* ---------------- 추가 언어팩 지연 로딩 ----------------
+     기본 언어(ko·en·zh-CN·zh-TW·ja 본문)는 data.js에 있고, 나머지 언어팩은
+     그 언어를 고른 사람만 그때 내려받습니다. 언어팩 파일은 받는 즉시
+     TEAFaiData에 스스로 얹히므로, 받은 뒤 다시 그리면 번역이 나타납니다. */
+  var LANG_PACKS = {
+    yue: "data_yue.js",
+    hi: "data_hi.js",
+    th: "data_th.js",
+    vi: "data_vi.js",
+    ar: "data_ar.js",
+    ind: "data_id.js",
+    tur: "data_tur.js",
+    es: "data_es.js",
+    fr: "data_fr.js",
+    ms: "data_ms.js",
+    ru: "data_ru.js",
+    de: "data_de.js",
+    ja: "data_ja.js"
+  };
+  var packState = {};
+  var packWaiters = {};
+
+  function ensureLangPack(code, done) {
+    var file = LANG_PACKS[code];
+    if (!file || packState[code] === "done") {
+      if (done) done();
+      return;
+    }
+    if (packState[code] === "loading") {
+      (packWaiters[code] = packWaiters[code] || []).push(done);
+      return;
+    }
+    packState[code] = "loading";
+    packWaiters[code] = done ? [done] : [];
+    var s = document.createElement("script");
+    s.src = file;
+    s.onload = s.onerror = function () {
+      packState[code] = "done";
+      var ws = packWaiters[code] || [];
+      packWaiters[code] = [];
+      ws.forEach(function (fn) {
+        if (fn) fn();
+      });
+    };
+    document.head.appendChild(s);
+  }
+
+  function loadPackAndRefresh(code) {
+    ensureLangPack(code, function () {
+      if (lang !== code) return;
+      D.use(lang);
+      rerender();
+      renderBanners();
+    });
+  }
+
   /* ---------------- 공용 유틸 ---------------- */
   function t(key, vars) {
     return L.t(lang, key, vars);
@@ -5999,6 +6055,8 @@
     try { if (window.TeaFaiSupabase && window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); } catch (e) {}
     renderBanners();
     syncHeaderHeight();
+    /* 추가 언어팩이 필요한 언어면 받아온 뒤 번역으로 다시 그립니다 */
+    loadPackAndRefresh(lang);
   }
 
   function init() {
@@ -6007,6 +6065,8 @@
     D.use(lang);
     L.mountSwitcher($("#langSwitch"), lang, setLang);
     syncLangUI();
+    /* 저장된 언어가 추가 언어팩을 쓰면 받아서 다시 그립니다 */
+    loadPackAndRefresh(lang);
 
     var langOpenBtn = $("#langOpen");
     if (langOpenBtn)
