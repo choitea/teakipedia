@@ -1325,6 +1325,16 @@
       if (ctx.state === "suspended") ctx.resume();
       var now = ctx.currentTime + 0.03;
 
+      /* 종소리를 3배로 키우면서(2026-12-10) 여러 음이 겹칠 때 찢어지지 않도록
+         컴프레서(리미터)를 거쳐 내보냅니다 */
+      var out = ctx.createDynamicsCompressor();
+      out.threshold.value = -14;
+      out.knee.value = 18;
+      out.ratio.value = 12;
+      out.attack.value = 0.003;
+      out.release.value = 0.24;
+      out.connect(ctx.destination);
+
       function bell(freq, start, peak, dur) {
         var osc = ctx.createOscillator();
         var gain = ctx.createGain();
@@ -1334,16 +1344,16 @@
         gain.gain.exponentialRampToValueAtTime(peak, start + 0.09);
         gain.gain.exponentialRampToValueAtTime(0.0001, start + dur);
         osc.connect(gain);
-        gain.connect(ctx.destination);
+        gain.connect(out);
         osc.start(start);
         osc.stop(start + dur + 0.05);
       }
 
       function motif(base) {
-        bell(261.63, base, 0.22, 4.2);
-        bell(523.25, base + 0.02, 0.3, 3.4);
-        bell(659.25, base + 0.22, 0.22, 3.2);
-        bell(783.99, base + 0.42, 0.16, 2.8);
+        bell(261.63, base, 0.66, 4.2);
+        bell(523.25, base + 0.02, 0.9, 3.4);
+        bell(659.25, base + 0.22, 0.66, 3.2);
+        bell(783.99, base + 0.42, 0.48, 2.8);
       }
 
       motif(now);
