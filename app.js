@@ -1541,7 +1541,16 @@
   function syncHeaderHeight() {
     var header = $(".app-header");
     if (!header || typeof header.getBoundingClientRect !== "function") return;
-    var h = Math.round(header.getBoundingClientRect().height);
+    /* 글자 크기 확대(body zoom) 상태에서는 실측 높이에 확대 배율이 이미
+       포함돼 있습니다. 그 값을 그대로 CSS 변수에 넣으면 sticky top 과
+       본문 여백이 한 번 더 확대돼 헤더 아래에 빈 띠가 생기므로,
+       배율로 나눈 원래 높이로 되돌려 넣습니다. */
+    var zoom = 1;
+    if (document.body && document.body.style) {
+      var z = parseFloat(document.body.style.zoom);
+      if (z && z > 0) zoom = z;
+    }
+    var h = Math.round(header.getBoundingClientRect().height / zoom);
     if (!h || h <= 0) return;
     var root = document.documentElement;
     if (root && root.style && typeof root.style.setProperty === "function") {
@@ -6112,6 +6121,7 @@
     fontPref = next;
     storeSet(FONT_KEY, next);
     applyFont();
+    syncHeaderHeight();
     closeFontPicker();
   }
 

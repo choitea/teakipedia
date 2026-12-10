@@ -4912,9 +4912,10 @@ body.modal-open {
 
 /* 폰에서는 계열 칩을 조금 줄여 두 줄 안에 들어가게 합니다 */
 @media (max-width: 899px) {
-  /* 헤더가 두 줄이라 실제 높이에 맞춰 둡니다 (app.js 가 정확한 값으로 덮어씁니다) */
+  /* 헤더는 한 줄(54px)입니다. app.js 가 실측값으로 덮어쓰기 전에도
+     헤더 바로 아래에 붙도록 같은 높이로 둡니다 */
   :root {
-    --guide-top: calc(76px + var(--safe-top));
+    --guide-top: calc(54px + var(--safe-top));
   }
 
   .guide-sticky .chip-row.wrap {
@@ -5422,7 +5423,7 @@ body.modal-open {
 /* 모바일 헤더가 두 줄이 되므로 본문 상단 여백도 그에 맞춥니다 */
 @media (max-width: 899px) {
   .viewport {
-    padding-top: var(--header-live, calc(92px + var(--safe-top)));
+    padding-top: var(--header-live, calc(54px + var(--safe-top)));
   }
 
   /* 차 백과: 탭 블록이 처음부터 고정 위치에 있어 스크롤해도 움직이지 않습니다 */
