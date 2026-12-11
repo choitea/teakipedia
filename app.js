@@ -1719,14 +1719,36 @@
     );
   }
 
-  /* 품종별 읽을거리 — reading.js 의 한국어 본문. 다른 언어 본문이 준비될 때까지
-     한국어 화면에서만 보여 줍니다(없는 차는 기존 섹션만 나옵니다).
-     별도 카드로 띄우지 않고 원래 상세 섹션 흐름에 같은 폼으로 섞어 넣으며,
-     기존 필드(이름과 유래·향미 노트)와 겹치는 내용은 한곳으로 합칩니다. */
+  /* 품종별 읽을거리 — reading.js 의 본문. 한국어는 TEAFaiReading,
+     영어·중국어 간체는 TEAFaiReadingI18n 에 있습니다(대표 차종부터 채우는 중).
+     상세 화면에서는 해당 언어 본문이 없으면 영어 본문으로라도 보여 줍니다
+     (중국어권은 간체 본문 우선). 별도 카드로 띄우지 않고 원래 상세 섹션
+     흐름에 같은 폼으로 섞어 넣으며, 기존 필드(이름과 유래·향미 노트)와
+     겹치는 내용은 한곳으로 합칩니다. */
+  function readingBody(item, code) {
+    if (typeof window === "undefined" || !item || item.kind === "group") return null;
+    if (code === "ko") {
+      var ko = window.TEAFaiReading;
+      return (ko && ko[item.id]) || null;
+    }
+    var i18n = window.TEAFaiReadingI18n;
+    var byLang = i18n && i18n[code];
+    return (byLang && byLang[item.id]) || null;
+  }
   function readingFor(item) {
-    if (lang !== "ko" || item.kind === "group") return null;
-    var all = typeof window !== "undefined" ? window.TEAFaiReading : null;
-    return (all && all[item.id]) || null;
+    if (lang === "ko") return readingBody(item, "ko");
+    if (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") {
+      return readingBody(item, "zh-CN") || readingBody(item, "en");
+    }
+    return readingBody(item, "en");
+  }
+  /* 퀴즈 추출용 — 화면 언어와 같은 본문만 씁니다(영어 폴백 문장이
+     다른 언어 문제에 섞이지 않게). */
+  function readingExact(item) {
+    if (lang === "ko") return readingBody(item, "ko");
+    if (lang === "en") return readingBody(item, "en");
+    if (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") return readingBody(item, "zh-CN");
+    return null;
   }
 
   /* 두 문장이 얼마나 겹치는지 — 글자 두 개 단위 집합의 겹침 비율.
@@ -3314,15 +3336,15 @@
       return best;
     }
     function examTerroirVal(x) {
-      var rd = readingFor(x);
+      var rd = readingExact(x);
       return examPickSentence(x, [rd && rd.terroir, x.origin], EXAM_TERR_RE);
     }
     function examNameVal(x) {
-      var rd = readingFor(x);
+      var rd = readingExact(x);
       return examPickSentence(x, [x.story, rd && rd.history, rd && rd.story], EXAM_NAME_RE);
     }
     function examHistoryVal(x) {
-      var rd = readingFor(x);
+      var rd = readingExact(x);
       return examPickSentence(x, [rd && rd.history, x.story, rd && rd.story], null);
     }
     /* 잎차 전체에서 추출한 문장으로 출제. 후보가 없으면 false를 돌려

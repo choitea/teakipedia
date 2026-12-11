@@ -2414,3 +2414,854 @@ window.TEAFaiReading = {
     story: "갠지스가 시작되는 땅의 차라는 이야기가 이 항목의 명함입니다. 쇠퇴와 부활을 겪은 히말라야 산지의 한 자리입니다."
   }
 };
+
+/* ============================================================
+   품종별 읽을거리 — 영어·중국어 간체 본문 (대표 차종부터 채우는 중)
+   한국어 본문을 번역한 것으로, 없는 차는 영어 폴백/기존 섹션만 나옵니다.
+   ============================================================ */
+window.TEAFaiReadingI18n = {
+ "en": {
+  "green-longjing": {
+   "chemistry": "Because the heat of the wok quickly stops the enzymes and prevents oxidation, much of the catechins remain, and the balance between their astringency and umami forms the backbone of the flavor. The sweetness of the amino acids suppresses the astringency of the catechins, so it feels soft despite being astringent. The caffeine is moderate, so it is relatively light even in the afternoon.",
+   "history": "Longjing is a tea that grew up around West Lake in Hangzhou and has become synonymous with China's famous teas. As records accumulated of Qing emperors cherishing this tea whenever they visited West Lake, it gained the status of a tribute tea, and today it is still counted first among the names representing Chinese tea culture. It is a case of a single cup of tea becoming the symbol of a city.",
+   "sensory": "The dry leaves are flat and smooth, with a pale green hue. When brewed, the nutty aroma of roasted beans and chestnuts comes first, followed by a clear sweetness and a very light astringency that cleanses the mouth. The liquor is a pale green, and the aroma lasts longer when brewed lightly several times rather than brewed strong.",
+   "story": "It is said that Emperor Qianlong, captivated by the tea he drank at West Lake, designated eighteen tea trees by the lakeshore as the 'Eighteen Imperial Trees.' Those trees remain protected to this day, so drinking Longjing overlaps with imagining the emperor's teacup. Mingqian, made from the first buds before Qingming, is treasured so much that it goes up for auction every year.",
+   "terroir": "The low hills surrounding West Lake often have mist over the water and a moderate temperature difference between day and night, so the buds grow slowly. The sandy loam drains well, and the humid air created by the lake and forest keeps the leaves tender. The roasted, nutty flavor of Longjing is therefore not from heavy roasting, but is closer to the sweetness that arises when tender leaves are pressed in a wok."
+  },
+  "green-biluochun": {
+   "chemistry": "Pan-firing stops the enzymes and prevents oxidation, so the fresh astringency of the catechins stays alive. The young buds are rich in amino acids that produce umami, so the balance between astringency and sweetness is soft. The caffeine is moderate, giving a pleasant sense of alertness while enjoying the aroma.",
+   "history": "Biluochun is a famous tea known for the connection between tea trees growing among the orchards of Dongting Mountain and the fragrance of fruit. With the story that an emperor changed its name, its image as a palace tea became fixed, and it came to symbolize the elegance of Chinese green tea. The tradition of insisting only on early spring buds is still the standard by which this tea's value is judged today.",
+   "sensory": "The small rolled leaves slowly unfurl in water, producing a clear pale-green liquor. The first aroma is close to fresh fruit, and in the mouth the sweetness spreads roundly before a light refreshing sensation remains. In hot water the delicate aroma is easily masked, so slightly cooled water suits it.",
+   "story": "It is said that its original name meant that its aroma was so strong it startled people. The emperor is said to have considered that name inelegant and changed it to a name meaning green snail and spring. Even after the name changed, the assessment that its aroma is astonishing remained unchanged.",
+   "terroir": "Dongting Mountain, surrounded by Lake Tai, has mist over the water and gentle winds, so the buds emerge softly. Tea fields are interspersed beside plum and peach trees, and the orchard landscape of the producing area itself gave rise to metaphors about its aroma. The humidity created by the lake keeps the down on the young leaves abundant."
+  },
+  "green-maofeng": {
+   "chemistry": "As befits a green tea whose oxidation has been stopped by fixation, the clear astringency of catechins forms the base. Leaves grown slowly in fog accumulate amino acids, so the astringency feels rounded. The caffeine is moderate.",
+   "history": "Huangshan Maofeng is a relatively young famous tea produced by Huangshan, renowned for its famous mountain scenery. It became known along with the mountain's reputation and established itself as the name representing Anhui green tea. The custom of treasuring young leaves before Qingming created this tea's culture of grades.",
+   "sensory": "The liquor is a clear yellow-green, and the aroma rises gently without being showy. A flower-like freshness follows the nutty flavor, and the umami lingers long on the tip of the tongue. It is low in stimulation, so the texture of the flavor does not collapse greatly even after several infusions.",
+   "story": "It is said that the youngest leaves picked before Qingming are likened to the heart of a lotus flower. It means leaves that are that small and precious, containing the wish to capture Huangshan's spring in a single cup. It has also long been loved as a tea travelers visiting the mountain seek as a souvenir.",
+   "terroir": "Between the steep peaks of Huangshan, fog often lingers and the temperature difference between day and night is large. Under these conditions the leaves grow slowly and become thick, taking on a yellow-green color while retaining white down. The shade created by rocks and pine forests also plays a part in keeping the leaves tender."
+  },
+  "green-sencha": {
+   "chemistry": "Steaming quickly stops the enzymes and preserves the leaves' green color and catechins. Sunlight cultivation increases catechins, making the astringency distinct and balancing it with the umami of amino acids. The caffeine is moderate, suitable for everyday drinking.",
+   "history": "Sencha became central in the process by which tea established itself as an everyday drink in Japan. The method of steaming remained in Japan and created a distinctive green tea culture, developing as a tea of daily life different from the matcha of the tea ceremony. Even now it is the most familiar taste guarding Japanese family dining tables and office desks.",
+   "sensory": "An umami resembling sea breeze is layered over the green aroma characteristic of steamed leaves. The first sip is soft, and at the end a light astringency cleanses the mouth. Lowering the water temperature brings the umami forward, while raising it brings the fresh astringency forward.",
+   "story": "It is said that the name sencha came from referring to the method of infusing it, distinguishing it from tea that is decocted. The scene of putting tea leaves in a kyusu and pouring water to share has become a scene showing Japanese household hospitality. The custom of waiting for the season's first tea has also continued along with this tea.",
+   "terroir": "Sencha is produced throughout Japan, but the texture of its aroma differs by producing area depending on sunlight, soil, and the degree of sea breeze. Leaves grown with sufficient sunlight develop catechins and produce a fresh astringency. The first tea of early spring is considered to have a particularly bright aroma because it comes from buds that endured the winter."
+  },
+  "green-gyokuro": {
+   "chemistry": "Shading slows the production of catechins, which create astringency, and increases amino acids such as theanine. As a result, it has the distinctive balance of strong umami and weak astringency. The caffeine is on the high side, so the sense of alertness from one strong cup is clear.",
+   "history": "Gyokuro is the result of the idea of shaded cultivation raising Japanese green tea to another level. Developing centered on Uji, it became, together with matcha, one of the two great pillars of premium Japanese tea. The method of brewing it strong in a small cup and sharing it made this tea a drink for special hospitality.",
+   "sensory": "The liquor is a deep pale green, and its texture is substantial, like drinking broth. Umami resembling kelp covers the whole tongue, and astringency is hardly felt. When brewed slowly with cooled water, the sweetness and umami become even more concentrated.",
+   "story": "It is said that its name, meaning jade-like dew, came from the deep liquor and flavor, as if falling drop by drop. The story of the tea farmer who spread shaded cultivation remains a source of pride in Uji tea culture. The etiquette of squeezing out even the last drop also shows how precious this tea is.",
+   "terroir": "The Uji area often has river mist and is a producing area well suited to shaded cultivation. When light is blocked for a long time before harvest, the leaves take on a deeper green color and gather umami components. Leaves grown in shade are thin and soft and are rolled straight like needles."
+  },
+  "green-matcha": {
+   "chemistry": "Because the whole leaf is ground and drunk, caffeine and catechins are consumed more completely than with infused tea. Shaded cultivation increases theanine, which produces umami, and slows the production of components that create astringency, making a flavor that is rich yet soft. That is why people say matcha brings alertness and calm together.",
+   "history": "The roots of matcha lie in the diancha culture of Song-dynasty China, in which powdered tea was whisked and drunk. That method crossed to Japan and became central to the tea ceremony (sado), and the act of drinking tea itself became a language of etiquette and spiritual practice. Today, through lattes and desserts, it has spread into cafe culture around the world.",
+   "sensory": "Beneath the vivid green foam, a cream-like texture touches first, and deep umami spreads across the whole tongue. At the end, a bitterness remains briefly, forming a contrast with the sweetness. Depending on how finely the foam is made, the same powder can feel like an entirely different texture.",
+   "story": "It is known that the amount of matcha that can be ground in one hour with a single stone mill is only about 40 grams. This is because it must be ground slowly so heat does not rise and damage the aroma and color. Behind a single cup of matcha hides this slow rotation.",
+   "terroir": "Leaves for matcha are grown with sunlight blocked by shade cloth for several weeks before harvest. When light decreases, the leaves take on a deeper green color and draw up umami components. Producing areas with frequent river mist, such as Uji, suit this shaded cultivation well and became known as areas for soft, rich matcha."
+  },
+  "green-jeju": {
+   "chemistry": "It is a green tea whose oxidation has been stopped by pan-firing, with the fresh astringency of catechins as its base. Early spring buds have a high proportion of amino acids, so umami and sweetness come to the fore. The caffeine is moderate.",
+   "history": "Jeju Ujeon began relatively late among Korean tea-producing areas but quickly established itself. As cultivation making use of the island's climate succeeded, it became another green tea producing area following Hadong and Boseong. The name Ujeon, referring to the first leaves before Grain Rain, shows Korean tea culture's emphasis on the time of picking.",
+   "sensory": "A nutty flavor is layered over the fresh scent of spring leaves, and the liquor is a clear pale green. Astringency brushes past faintly, and sweetness remains softly. The cool impression characteristic of island tea lightly cleanses the mouth.",
+   "story": "It is said that after green tea cultivation began in Jeju, it became known that the volcanic island's soil suits tea well. The thickening of leaves grown on a windy island is spoken of as a result of adapting to the environment. Now Jeju Ujeon is counted among the Korean famous teas that announce spring.",
+   "terroir": "Jeju's volcanic soil drains well and is rich in minerals, growing thick leaves. Wind blowing from the sea and a large temperature difference between day and night regulate the buds' growth and concentrate the aroma. Thanks to the warm oceanic climate, spring leaves tend to emerge earlier than on the mainland."
+  },
+  "green-luanguapian": {
+   "chemistry": "Because only leaves are used, the astringency and body of catechins appear distinctly. Drying finished over charcoal adds nutty aroma components and reduces moisture, preserving the aroma for a long time. The caffeine is moderate.",
+   "history": "Lu'an Guapian is a rare green tea made only from leaves, with the buds and stems removed. It branched off from Lu'an tea, known as a tribute tea in the Ming dynasty, and took its form in the Qing dynasty. The bold choice to use only leaves became this tea's identity.",
+   "sensory": "The flat leaves unfurl in water, producing a deep yellowish pale-green liquor. A thick body rides on a nutty flavor resembling roasted chestnuts, and sweetness remains at the end. It is a flavor showing the power of the leaf, different from the delicacy given by bud teas.",
+   "story": "It is said that the name Guapian came from the shape of the leaves resembling sunflower seeds. The method of discarding the buds and leaving only the leaves may at first have seemed wasteful. However, it is said that that choice instead created a long-lasting aroma.",
+   "terroir": "The foggy tea fields on the northern foothills of the Dabie Mountains grow thick leaves. The cool air of the high-altitude producing area keeps the aroma clear. Leaves grown in fertile mountain soil tend to have a thick body."
+  },
+  "green-houkui": {
+   "chemistry": "In the process of stopping oxidation by fixation and pressing the leaves flat, the leaves' components are preserved evenly. Large leaves do not have excessive catechins, so astringency is soft and the umami of amino acids comes through. The caffeine is moderate.",
+   "history": "Taiping Houkui is a tea famous even among Chinese green teas for the size of its leaves. It took form relatively late in the Taiping area of Huangshan, but with its distinctive appearance it quickly rose to the ranks of famous teas. The technique of handling large leaves is itself this producing area's pride.",
+   "sensory": "It is impressive from the sight of palm-sized leaves slowly unfurling inside the cup. The aroma is clear like an orchid, the umami is gentle, and unlike its size, there is little astringency. The liquor is pale and transparent, forming a contrast with the presence of the large leaves.",
+   "story": "It is said that the name Houkui came from a mountain with many monkeys. The grid marks left from pressing in cloth became a sign by which this tea is recognized. The sight of brewing a cup with a single leaf is a scene good to show before guests.",
+   "terroir": "The valleys around Houkeng have fog and valley water harmonizing, an environment good for leaves to grow large. Shade and humidity make the leaves spread thin and wide. The cool air of the producing area helps prevent astringency from becoming excessive even in large leaves."
+  },
+  "green-maojian": {
+   "chemistry": "Pan-firing prevents oxidation, keeping the fresh astringency of catechins alive. The slender leaves are rolled, so components infuse evenly into the water. The caffeine is moderate.",
+   "history": "Xinyang Maojian is a famous tea representing Henan, showing the character of green tea from a northern producing area. Old records of the producing area and stories of awards at modern expositions are passed down together. Its needle-straight appearance became the standard for its name and quality.",
+   "sensory": "An aroma resembling grass leaves and chestnuts rises from the straight-standing leaves. The flavor is fresh, astringency brushes lightly, and sweetness remains afterward. The liquor is clear, giving the distinct impression characteristic of northern green tea.",
+   "story": "The story that it received a gold award at a world exposition is passed down as this tea's pride. It is said that after that award, the name Xinyang Maojian became widely known. Even now, the straight, slender shape of the leaves is the first standard for gauging quality.",
+   "terroir": "The area around Tongbai Mountain and Cheyun Mountain is at a point where northern and southern climates meet, so the temperature difference between day and night is large. Leaves grown in cool mountain wind become slender and firm. The humidity created by the producing area's forests and valleys keeps the buds tender."
+  },
+  "green-hojicha": {
+   "chemistry": "Strong roasting reduces the bitterness of catechins and drives off some of the caffeine. Heat creates new toasted aroma compounds, giving it the distinctive flavor of roasting. It is therefore relatively gentle in the evening.",
+   "history": "Hojicha is a Japanese everyday tea born from the idea of roasting sencha. It began in Kyoto and became a tea for after meals and evenings. Its character lies in the twist of being a green tea that brews a brown liquor.",
+   "sensory": "Aromas reminiscent of roasted grains, caramel, and wood spread warmly. With almost no bitterness or astringency, it is easy to drink with meals. Its reddish-brown liquor makes you forget that it is a green tea.",
+   "story": "It is said to have begun as an attempt to revive tea in distribution by roasting it. Leaves that might have been discarded were thus reborn with a new flavor. Today it is also becoming known worldwide as an ingredient in lattes and desserts.",
+   "terroir": "The material for hojicha comes from sencha leaves and stems from various producing regions. Because roasting technique determines the flavor more than origin, its terroir is closer to the tea maker's fire and timing. When stems are included, sweetness and toasted savoriness are added."
+  },
+  "green-hadong": {
+   "chemistry": "It follows the typical chemistry of green tea, in which pan-firing (fixation) stops enzymes and prevents oxidation. Early spring buds have a high proportion of amino acids, so umami and sweetness come before astringency. Caffeine is moderate, and many people enjoy it as their first cup in the morning.",
+   "history": "Hadong is regarded as the starting point of Korean tea, with records that tea was first brought in and planted there during the Silla period. Around Hwagae and Akyang, a way of life in which households pan-fired and drank their own tea continued for a long time. Ujeon is the name for the earliest spring leaves in that long history.",
+   "sensory": "The fresh scent of spring leaves is layered with toasted savoriness from pan-firing. Astringency is low and umami lingers, with sweetness remaining in the mouth after drinking. The leaves retain their wrinkles, and showing a slightly different face with each infusion is also a trait of leaves from wild tea fields.",
+   "story": "In Hadong, people say tea plants grow on their own among the rocks even without being planted. Indeed, Hwagae's tea fields are closer to clusters of tea plants scattered on mountain slopes than to fields. Ujeon picked before Grain Rain (Gogu) is the first harvest of the year, so with so little of it, it has been regarded as a tea shared among people who know it.",
+   "terroir": "Wild tea fields on the southern slopes of Jirisan grow scattered among rocks and in forest shade. Leaves grown without reliance on fertilizer or pesticides are uneven in size but are said to have a deep aroma. Mist from the Seomjin River and mountain winds create a daily temperature range, so the buds mature slowly and build up umami."
+  },
+  "white-silverneedle": {
+   "chemistry": "Because it is not pan-fired, enzymes act slowly, so its components change in a different direction from green tea. The astringency of catechins is weak, while the sweetness of amino acids stands out, and caffeine is on the low side. This slow chemistry is also why, with long storage, oxidation proceeds gradually and the flavor becomes rounder.",
+   "history": "Silver Needle is regarded as the pinnacle of white tea, developed in Fuding and Zhenghe, Fujian. Its simple method—neither pan-firing nor rolling, only drying—instead demanded the finest buds, and so it has been treasured even among white teas. It also represents the idea that white tea gains value the longer it is aged.",
+   "sensory": "The liquor is a very pale apricot color, and the aroma is delicate, like lily of the valley or lilac. With almost no astringency, it goes down smoothly like water, yet sweetness lingers long after drinking. Its sweetness becomes clearer when it has cooled slightly than when drunk hot.",
+   "story": "In Fujian, a saying about white tea goes: 'One year, tea; three years, medicine; seven years, a treasure.' The experience that its flavor deepens with the years became a proverb. Buying Silver Needle to age is thus buying both the pleasure of drinking and the pleasure of waiting.",
+   "terroir": "The tea fields of Fuding and Zhenghe lie in a climate where sea and mountains meet. Cool spring air and moderate humidity make the buds' silvery-white hairs (baihao) abundant. These hairs protect the young buds and also serve as a visible standard for grading Silver Needle."
+  },
+  "white-peony": {
+   "chemistry": "Because it undergoes only withering and drying, some of the enzymes' slow action remains and the components change gradually. With leaves mixed in, the basis of astringency is felt a little more than in white tea made only from buds. Caffeine is on the low side, making it easy to drink without burden.",
+   "history": "White Peony is a white tea that strikes a balance between Silver Needle, made only from buds, and Shou Mei, centered on leaves. Within Fujian white tea's grading system, it has occupied the middle ground between the everyday and the precious and has long been widely loved. Its simple method, completed by drying alone, instead reveals the quality of the material.",
+   "sensory": "The liquor is a deeper apricot color than Silver Needle, and the aroma moves between white flowers and dried grass. The body of the leaves is added to the sweetness of the buds, so it is not as light as water. As it cools, a jujube-like sweetness becomes clearer.",
+   "story": "It is said that it was named because the shape of the unfurled leaves and buds resembles a peony in full bloom. Despite bearing the name of a splendid flower, its flavor is calm and delicate. That contrast is what makes White Peony easy to remember.",
+   "terroir": "Fujian's climate, where producing areas meet the sea, is well suited to gently drying white tea leaves. The mild spring air in which buds and leaves grow together forms the basis of its floral aroma. The more broadly the leaves unfurl, the more sunlight and wind of the producing area they receive, widening the range of aroma."
+  },
+  "white-shoumei": {
+   "chemistry": "With a high proportion of leaves, the astringency of catechins remains a little more than in bud teas, but it softens through slow oxidation. Even in storage, the components change gradually and the sweetness deepens. Caffeine is on the low side.",
+   "history": "Shou Mei is a white tea made mainly from leaves, developed as a tea for everyday life kept over a long time. Unlike precious bud teas, it can be obtained in generous quantities, so it served as a household staple tea in Fujian homes. It is also deeply connected with the culture of aging tea over the years before drinking it.",
+   "sensory": "The liquor is a deep apricot color, on the strong side among white teas. Aromas of dried grass, jujube, and ripe fruit overlap, feeling round and warm. Even when boiled and brewed, its flavor does not collapse, so it is good drunk strong.",
+   "story": "It is said that Shou Mei was so named because the dried leaves resemble an old person's eyebrows. The association with a tea kept and drunk for a long time, like the eyebrows of a long-lived elder, also attached to it. In Fujian, aged Shou Mei was reportedly regarded like a household remedy kept on hand.",
+   "terroir": "Leaves grown in Fujian's warm, humid climate are thick and tend to hold sweetness. The later leaves are picked, the longer they have received sunlight and the deeper their aroma becomes. The process of drying slowly in the wind of the producing area creates a hay-like aroma."
+  },
+  "white-aged": {
+   "chemistry": "During storage, slow oxidation and microbial action gradually convert catechins into other components. This change reduces astringency and creates round sweetness and deep aroma. Caffeine is known to be on the low side.",
+   "history": "Aged white tea is a tea created by Fujian's long-standing habit of aging white tea before drinking it. As experience accumulated that its flavor deepens with the years, storage itself became part of the method. Today it also draws attention as an object of collecting in which vintage matters.",
+   "sensory": "The liquor is a deep amber color, showing a depth unlike the clarity of young white tea. Aromas of jujube, medicinal herbs, and dried fruit overlap, and sweetness continues for a long time. Astringency has almost disappeared, leaving a soft, warm impression.",
+   "story": "In Fujian, a saying about white tea goes that it becomes a treasure as the years pass. So some households reportedly bought good white tea and aged it until their children grew up. It is a tea for which waiting itself is an ingredient of flavor.",
+   "terroir": "The terroir of aged white tea includes, in addition to the producing area, the air of the room where it was stored and time itself. Leaves that matured slowly in Fujian's mild climate become rounder without abrupt change. Even the same leaves take different aromatic directions depending on the storage environment."
+  },
+  "yellow-junshan": {
+   "chemistry": "Menhuang is the process of wrapping pan-fired leaves while warm and letting them mature slowly through the action of enzymes and heat. In this process, the components that create astringency decrease, and sweetness and savory aroma arise. Caffeine is on the low side, so it is easy to drink even in the evening.",
+   "history": "Junshan Yinzhen became famous in the Tang dynasty and is said to have been presented as tribute tea after the Five Dynasties period. Yellow tea itself is the rarest of the six categories of tea, and among them Junshan Yinzhen is the representative made only from buds. The old saying that it is more precious than gold speaks to its rarity.",
+   "sensory": "In its pale yellow liquor there is a savory sweetness like corn and butter. With almost no astringency, it is soft, and watching the buds stand upright in the water is also part of the pleasure of brewing this tea. The aroma lasts calmly rather than showily.",
+   "story": "It is said that Junshan Yinzhen buds rise and fall three times in the water when brewed. In fact, the sight of upright buds slowly sinking is counted among this tea's celebrated scenes. Along with the saying that it is more precious than gold, it has been loved as a tea that also offers pleasure to watch.",
+   "terroir": "Junshan Island, in the middle of Dongting Lake, is surrounded by the lake's mist and humid air. Its low elevation and warmth bring the buds up early, and the humidity created by the lake suits the menhuang process of wrapping and maturing the tea in paper. The island location itself is this tea's terroir."
+  },
+  "yellow-mengding": {
+   "chemistry": "Menhuang is the process of piling pan-fired buds while warm and letting them mature slowly through the action of heat and enzymes. In this process, astringent components decrease, and sweetness and savory aroma arise. Caffeine is on the low side.",
+   "history": "Mengding Huangya is a yellow tea from Mengding Mountain, one of China's oldest famous tea-producing areas. Records that it was presented as tribute tea from the Tang dynasty speak to the area's standing. It is a name representing the rare category of yellow tea.",
+   "sensory": "In its pale yellow liquor there is a savory sweetness resembling corn and butter. With almost no astringency, it is soft, and the aroma lasts calmly. The sight of buds standing upright in the water is also a pleasure to watch.",
+   "story": "It is said to be a producing area with a tradition that tea was planted there in the Western Han period. The tea field nicknamed 'a roof touching the sky' symbolizes that long history. Mengding Mountain tea is often mentioned when speaking of the beginnings of Chinese tea culture.",
+   "terroir": "The high tea fields of Mengding Mountain are often submerged in clouds and fog, and rain is frequent. Humid air and cool temperatures grow the buds tender. The menhuang process of piling and maturing also suits this area's humidity well."
+  },
+  "yellow-huoshan": {
+   "chemistry": "In the menhuang process, the leaves mature while warm and astringent components decrease. The slow change after pan-firing creates a grain-like savory aroma. Caffeine is on the low side.",
+   "history": "Huoshan Huangya is a yellow tea from Huoshan, Anhui, with records that it was presented as tribute tea in the Ming dynasty. Made only in small quantities, it was long a tea hard to encounter outside its producing area. It is an example showing the softness of yellow tea through leaves.",
+   "sensory": "A soft grain aroma is layered with sweetness, and a faint astringency remains at the end. The liquor is pale yellow, showing yellow tea's characteristic warmth. With little stimulation, it is a tea good for drinking slowly.",
+   "story": "The record that it was presented as tribute tea means a tea from a small producing area reached the imperial court. Even after that, production remained small, and it stayed a tea shared among those who knew it. The scenery of tea fields among bamboo forests explains that rarity.",
+   "terroir": "Huoshan's tea fields sit among bamboo forests, where shade and humidity are moderate. The area's cool air keeps the leaves tender. The scenery of the bamboo forest itself forms this tea's image."
+  },
+  "oolong-tieguanyin": {
+   "chemistry": "During yaoqing, the leaf edges are bruised and oxidation begins, and floral aroma compounds are created at those spots. The point at which pan-firing stops oxidation determines the character of the aroma. Caffeine is moderate, suiting the gongfu tea method of brewing many infusions well.",
+   "history": "Tieguanyin was born in Anxi, Fujian, and became the face of Chinese oolong. The methods and cultivar that began in Anxi crossed to Taiwan and gave rise to another branch, such as Muzha Tieguanyin. It is a case of one region's tea crossing the sea to create a new culture.",
+   "sensory": "A floral aroma resembling orchid and lily rises first, and a creamy texture wraps the tongue. After swallowing, huigan—the sweetness that returns in the throat—continues for a long time. Leaves clustered into semi-spherical shapes unfurl with each infusion, changing the layers of aroma.",
+   "story": "It is said that in the 1720s, Wei Yin, a tea farmer in Anxi, discovered an exceptionally fine tea plant near Guanyin Rock. Combining leaves heavy as iron with the compassion of the Bodhisattva Guanyin, he named it Tieguanyin. It is a tea whose name holds both faith and weight.",
+   "terroir": "Anxi's high mountain areas, with red soil and frequent fog, grow leaves thick and firm. Thick leaves withstand the rough processes of yaoqing (shaking) and rolling while holding aroma. The higher the elevation, the clearer the aroma and the longer the returning sweetness, it is said."
+  },
+  "oolong-dahongpao": {
+   "chemistry": "Yaoqing (shaking the leaves) and oxidation build the foundation of the aroma, and charcoal roasting fixes the fragrance at the end. The heat of roasting softens astringent components and creates new roasted aroma compounds. Caffeine is moderate, so despite the rich flavor it is not especially heavy.",
+   "history": "Da Hong Pao is the symbol of Wuyi rock tea, a name that has come to represent the whole category of Wuyi yancha. Rumors that tea picked from the mother trees traded at astronomical prices spread widely, making it a story that illustrates the stature of Chinese tea. Today those mother trees are protected, and tea is made from successor trees.",
+   "sensory": "Roasted grain and cocoa aromas from charcoal roasting overlap with the smell of wet rock. The body is thick and the finish long, so fragrance remains in the throat and nose even after drinking. As infusions repeat, the roast aroma recedes and sweetness comes to the fore.",
+   "story": "Legend has it that a scholar on his way to the imperial examinations in the Ming dynasty was cured of illness by tea from Mount Wuyi, and in gratitude draped his red robe over the tea tree on the rock. The six mother trees on the cliff at Jiulongke are still protected today as the origin point of Da Hong Pao. It is a rare tea in which legend and physical reality both survive.",
+   "terroir": "The red sandstone gorges of Mount Wuyi hold a cool, humid microclimate created by rock shade and valley water. Minerals seeping from the rocks and slow growth create the distinctive lingering finish called yan yun (巖韻), or rock rhyme. 'Rock fragrance' is not a metaphor; it is a term that comes from the conditions of the growing region."
+  },
+  "oolong-dancong": {
+   "chemistry": "During yaoqing, the leaf edges are bruised, oxidation begins, and floral aroma compounds are created. Oxidation is stopped at a midway point and the tea is lightly roasted to fix the fragrance. Caffeine is moderate.",
+   "history": "Phoenix Dancong was born from the tradition in Guangdong's Phoenix Mountain of making tea separately from each old tree, one tree at a time. Because each tree's fragrance differs, a culture of naming teas by fragrance type developed. Among oolongs, it is regarded as the category with the most distinct aromatic character.",
+   "sensory": "Floral fragrance rises distinctly, supported from behind by honey-like sweetness. After a light astringency brushes past at the end comes hui gan, sweetness returning in the throat. Each fragrance type shows a different face, such as white flower or gardenia.",
+   "story": "The phrase 'one tree, one fragrance' best explains the Dancong method. Because each tree's fragrance differs, tea farmers memorize and handle each tree according to its character. A cup of Dancong is thus close to an encounter with one particular tree.",
+   "terroir": "The high growing areas of Phoenix Mountain, with fog and large diurnal temperature differences, grow thick leaves. Old tea trees are believed to have deep roots that draw up the minerals of the region. The old-tree groves around Wudong are the heart of this tea."
+  },
+  "oolong-dongding": {
+   "chemistry": "A medium level of oxidation plus roasting softens astringent components and creates roasted aroma. The floral aroma compounds formed during yaoqing remain even after roasting, resulting in a complex fragrance. Caffeine is moderate.",
+   "history": "Dong Ding oolong is regarded as the starting point of Taiwan oolong. Saplings that crossed over from Mount Wuyi gained a new character in Taiwan's mountains. The savory flavor of medium roasting remains a classic of Taiwan tea culture.",
+   "sensory": "Orchid fragrance overlaps with the savory notes of roasted grain and chestnut. The warmth of roasting and the clarity of floral fragrance are in balance, and sweetness lingers gently. Even after many infusions, the core of the flavor does not waver.",
+   "story": "It is said that someone who passed the imperial examinations brought saplings from Mount Wuyi and planted them. A folk etymology is also told that the name came from a mountain path so cold it froze one's toes. The two stories together speak of both Dong Ding oolong's origin and its growing region.",
+   "terroir": "The high growing areas of Lugu have much fog, so leaves grow thick and firm. The cool temperatures keep the fragrance clear. The cold of the road climbing to the mountaintop is told as the origin of the name."
+  },
+  "oolong-alishan": {
+   "chemistry": "Light oxidation creates floral aroma compounds, and roasting is kept gentle to preserve clarity. Slowly grown leaves are rich in amino acids, so umami is strong. Caffeine is moderate.",
+   "history": "Alishan high mountain oolong is a tea from a growing region that expanded along with Taiwan's high mountain tea boom. The clarity of tea grown on high mountains became established as a new standard for Taiwan oolong. It is also the prototype of marketing that puts altitude first.",
+   "sensory": "Fragrances resembling orchid, cream, and green apple bloom clearly. There is almost no astringency, and sweetness continues at length, showing the cleanliness characteristic of high mountain tea. As it cools, the sweetness becomes more distinct.",
+   "story": "The term 'high mountain tea' became a name referring to teas from Taiwan's high growing regions, including Alishan. The perception that higher altitude means greater preciousness spread along with this tea. The scenery of tea gardens above the clouds shows that value to the eye.",
+   "terroir": "Alishan's high tea gardens have low temperatures, so leaves grow slowly and thicken. Clouds and fog often linger, keeping the leaves soft. The large diurnal temperature difference creates the foundation for umami and sweetness."
+  },
+  "oolong-beauty": {
+   "chemistry": "The tea plant responds to the wounds bitten by the leafhopper by producing aroma compounds, and as oxidation proceeds that fragrance ripens into a honey aroma. Its degree of oxidation is high among oolongs, so the liquor also takes on a reddish hue. Caffeine is moderate.",
+   "history": "Oriental Beauty is a white-tipped oolong that developed in Hsinchu and Miaoli, Taiwan. Its paradoxical starting point — made from insect-bitten leaves — instead created world renown. It is a representative case of Taiwan tea gaining its own name on the international stage.",
+   "sensory": "It is characterized by a splendid fragrance where honey, ripe peach, and rose overlap. The sweetness is round and astringency low, so it is as rich as black tea yet does not lose oolong fragrance. As it cools, the honey fragrance becomes more distinct.",
+   "story": "It is said that Queen Victoria of Britain tasted this tea and called it 'Oriental Beauty.' In Taiwan it is also called 'Pengfeng tea,' meaning boastful tea, a name said to have attached when insect-bitten leaves sold at high prices. The two names show this tea's fate well.",
+   "terroir": "Summer heat and humidity are good conditions for the tea green leafhopper to be active, and this insect biting the leaves is a prerequisite for Oriental Beauty. Because this only happens in gardens where pesticides are not used, the ecosystem of the growing region itself is part of the method. Harvest volume varies greatly each year depending on the leafhoppers' level of activity."
+  },
+  "oolong-si-ji-chun": {
+   "chemistry": "Light oxidation brings out floral aroma compounds and keeps astringency low. The frequently emerging young leaves are rich in aroma compounds. Caffeine is moderate.",
+   "history": "Si Ji Chun is a relatively young cultivar that began from a single tree discovered by chance. Its vitality in putting out buds in all four seasons became its name, and because its fragrance is good it came to be widely cultivated. It is a case showing the vigor of Taiwan tea cultivar improvement.",
+   "sensory": "Floral fragrance resembling gardenia and jasmine blooms lightly and brightly. The sweetness is soft and astringency low, so anyone can drink it comfortably. Because its fragrance is good, it is also used as a base for scented teas.",
+   "story": "It is said that a tree discovered by chance put out buds throughout the four seasons and gained its name. A single tree's accident became a cultivar and spread widely. The name, suggesting spring comes four times, speaks well of this tea's character.",
+   "terroir": "After being discovered in Muzha, it now grows in large amounts in the low growing areas around Mingjian. In the warm climate it frequently puts out buds, so harvests are numerous. That vigorous growth becomes the foundation of its floral fragrance."
+  },
+  "oolong-jin-xuan": {
+   "chemistry": "During light oxidation, the cultivar's characteristic aroma compounds emerge. The milk-like impression is explained by a combination of aroma compounds. Caffeine is moderate.",
+   "history": "Jin Xuan is a cultivar developed and registered by Taiwan's Tea Research and Extension Station, an oolong created by cultivar improvement. It became known worldwide for the character of a milk-like fragrance arising from the leaf itself. The popularity of the name 'milky oolong' also originated from this cultivar.",
+   "sensory": "A soft fragrance resembling milk and cream overlaps with jasmine-like floral fragrance. Round sweetness envelops the mouth, and astringency is low. Unlike scented products, the natural milky fragrance is subtle and long-lasting.",
+   "story": "It is said that the name Jin Xuan comes from the name of the mother of a person involved in its development. A tea once called by a cultivar number thus gained a person's name. Among milky oolongs on the market there are also scented products, so it is good to check the ingredient labeling.",
+   "terroir": "Jin Xuan grown in the high mountain areas of Chiayi and Nantou has clear fragrance and deep sweetness. The cool mountain climate makes the cultivar's characteristic cream fragrance distinct. In lower areas, the texture of the fragrance differs slightly."
+  },
+  "oolong-pouchong": {
+   "chemistry": "Oxidation is stopped very lightly, so the freshness of catechins and floral aroma compounds remain together. The knack is to keep yaoqing short, creating only the foundation of fragrance. Caffeine is moderate.",
+   "history": "Wen Shan Pouchong is the lightest oolong, developed in the Wenshan area of northern Taiwan. The method of wrapping it in paper to preserve fragrance remained as its name. Standing on the boundary between green tea and oolong, it shows the diversity of Taiwan tea.",
+   "sensory": "Floral fragrance resembling orchid and gardenia rises clearly, leaving a fresh, green finish. Because oxidation is light, it has a freshness close to green tea. The liquor is a pale yellow-green and transparent.",
+   "story": "The story of wrapping tea in paper to protect its fragrance is contained in the name Pouchong. Unlike scented floral Pouchong, original Pouchong looks to the leaf's own floral fragrance. It is a rare case in which a packaging method became a tea's name.",
+   "terroir": "The low growing areas around Pinglin have frequent rain and high humidity, so leaves grow softly. Fog created by rivers and forests becomes the foundation of floral fragrance. Thanks to the warm climate, spring leaves' fragrance is bright."
+  },
+  "oolong-rougui": {
+   "chemistry": "Yaoqing and oxidation build the foundation of the aroma, and charcoal roasting fixes the fragrance. The heat of roasting softens astringent components and creates new roasted aroma compounds. Caffeine is on the high side, so along with the rich flavor the sense of alertness is also clear.",
+   "history": "Wuyi Rougui is, along with Da Hong Pao, the most widely planted cultivar among Wuyi rock teas. Its cinnamon fragrance became its name, and the intensity of that fragrance came to represent the impression of rock tea. It is one of the central cultivars of the Mount Wuyi tea industry.",
+   "sensory": "Spice fragrance like cinnamon and clove is distinct, as if pricking the nose. The roasted grain aroma of charcoal roasting supports it from below, and rich sweetness lingers long. As infusions repeat, the spice fragrance softens and sweetness comes to the fore.",
+   "story": "The name Rougui came from a fragrance resembling cinnamon bark. As befits a cultivar that gained its name from fragrance, good Rougui is judged by the clarity of its fragrance. In Mount Wuyi, tastings over this fragrance continue every year.",
+   "terroir": "The sandstone gorges of Mount Wuyi hold a cool, humid microclimate created by rock shade and valley water. Minerals seeping from the rocks become the foundation of the lingering finish called yan yun, or rock rhyme. The gorge conditions heighten the sharpness of the fragrance."
+  },
+  "black-darjeeling-first": {
+   "chemistry": "Because first flush oxidation is stopped early, relatively much catechin remains, so the fragrance is clear and astringency light. Muscatel fragrance is explained by a combination of aroma compounds formed during high-altitude growth and oxidation. Caffeine is on the high side, so it suits a morning tea.",
+   "history": "Darjeeling is a relatively young growing region that began in the British colonial era with planting Chinese tea trees at the foot of the Himalayas. Even so, it earned the nickname 'the champagne of teas' and rose to the pinnacle of world black tea. It is a case in which transplanted tea trees gained an entirely different character in new land.",
+   "sensory": "The first flush blooms lightly with green grape, muscatel, and white flower fragrances. Oxidation is stopped low, so although it is a black tea it has a clarity close to green tea. Astringency is low, so the fragrance comes alive best when drunk straight.",
+   "story": "It is said that after Britain took over the Darjeeling region in 1835, Dr. Campbell's experimental cultivation of Chinese tea trees was the beginning. A mountain village being developed as a sanatorium became a world-renowned tea region. Even today, the name Darjeeling is protected as a geographical indication.",
+   "terroir": "Steep slopes at around 2,000 meters above sea level, Himalayan fog, and large diurnal temperature differences slow the growth of buds. Slowly grown leaves concentrate aroma compounds, and the result appears as muscatel fragrance. It is said that growing the same cultivar on flat land does not produce this fragrance."
+  },
+  "black-assam": {
+   "chemistry": "With full oxidation, catechins are converted into theaflavins and other compounds, creating a red liquor and rounded astringency. The large-leaf variety is rich in constituents and produces a strong flavor. It is relatively high in caffeine.",
+   "history": "Assam is the world's largest black tea producing region and the center of India's black tea industry. It began with the discovery of wild large-leaf tea trees and became the tea that supports British-style milk tea culture. The orthodox method is a traditional way of making tea that preserves the shape of the leaves.",
+   "sensory": "A thick body carries aromas reminiscent of malt, honey, and raisins. Its astringency is firm, so the center of its flavor does not collapse even when milk is added. Drunk straight, a dried-fruit-like sweetness emerges.",
+   "story": "The story of the discovery of wild tea trees in Assam is told as the starting point of India's tea industry. It was a turning point at which a plan to bring in seedlings from China changed to using the local wild variety. Those large leaves have become the character of today's Assam black tea.",
+   "terroir": "The plains of the Brahmaputra River basin are hot and rainy, so the leaves grow large and quickly. The fertile soil carried by the river is the foundation of its thick body. The hot sunlight at low elevation develops its malt aroma."
+  },
+  "black-nilgiri": {
+   "chemistry": "Full oxidation produces a red liquor while the aromatic compounds of the high-altitude leaves remain. Catechins are transformed to form a rounded astringency, and the aroma stays clear. It is relatively high in caffeine.",
+   "history": "Nilgiri is a black tea from the highlands of southern India, with a character that stands between Assam and Darjeeling. It developed in a mountain range whose name means 'blue mountains' and became the center of the South Indian tea industry. It is also widely used for blends and iced tea.",
+   "sensory": "A refreshing quality reminiscent of citrus and mint rests on top of a soft maltiness. The astringency is moderate and the finish is clean, making it good to drink straight. Chilled, its refreshing quality becomes even clearer.",
+   "story": "The name Nilgiri is said to come from the trees that make the mountains look blue. A culture that especially values the aroma of tea plucked in winter is also characteristic of this producing region. In a sense, the highlands of South India completed the map of black tea.",
+   "terroir": "The cool air and strong sunlight of the high plateau make the leaves grow slowly. The landscape of these mountains, with their many eucalyptus forests, gave rise to metaphors for its refreshing aroma. It can be plucked even in winter, so different aromas emerge in each season."
+  },
+  "black-nuwaraeliya": {
+   "chemistry": "In a cool climate, oxidation proceeds slowly, so the aromatic compounds remain delicate. The transformation of catechins is gentle, making the astringency light. It is relatively high in caffeine.",
+   "history": "Nuwara Eliya is a black tea from the highest producing region in Ceylon and is synonymous with delicacy. Amid Sri Lanka's history of switching to tea after coffee disease, it established itself as the pinnacle of high-altitude tea. Its nickname, the 'Champagne of Ceylon,' speaks to its standing.",
+   "sensory": "Citrus, white flowers, and a faint mint aroma bloom brightly and delicately. The body is light, and the liquor is close to a clear golden color. Its aroma comes alive best when drunk straight, without milk.",
+   "story": "The nickname 'Champagne of Ceylon' is said to have come from this tea's bright, delicate aroma. The recognition that tea from high mountains is precious spread along with this nickname. It is regarded as the most elegant flavor among Sri Lanka's tea-producing regions.",
+   "terroir": "The cool climate at high elevation and frequent mist slow the growth of the buds. Leaves that grow slowly concentrate their aromatic compounds, and their astringency softens. The cold nights of this producing region are the foundation of its clear aroma."
+  },
+  "black-uva": {
+   "chemistry": "Leaves grown amid dry winds have concentrated aromatic compounds. Full oxidation makes the astringency firm, creating a contrast with the refreshing aroma. It is relatively high in caffeine.",
+   "history": "Uva is a black tea from the eastern slopes of Sri Lanka, known around the world for its refreshing aroma. Because it is a producing region affected by the monsoons, the season when its aroma is at its best is distinct. It is the producing region that shows the character of Ceylon black tea most strongly.",
+   "sensory": "A refreshing quality reminiscent of menthol and eucalyptus comes first. At the end, a distinct astringency remains and leaves the mouth feeling refreshed and clean. The liquor is a bright red, and the drier the season's tea, the stronger the aroma.",
+   "story": "Uva tea from the east-wind season is said to be regarded as the most refreshing black tea in the world. Few places fit the story that wind creates a tea's aroma as well as this producing region. It is a prime example of a tea chosen by season.",
+   "terroir": "The eastern slopes, where the two monsoons meet, receive dry winds during the dry season. Those winds slow the growth of the leaves and condense their aroma. The combination of high elevation and dry air is the foundation of Uva's aroma."
+  },
+  "black-dimbula": {
+   "chemistry": "Full oxidation creates a red liquor and rounded astringency. The aromatic compounds of the high-altitude leaves rest on a malt-like base. It is relatively high in caffeine, making it suited to morning alertness.",
+   "history": "Dimbula is a central producing region for Ceylon black tea exports and has been a pillar of British-style breakfast blends. Its balanced flavor has long been chosen by blenders. It is a representative name from Sri Lanka's central highlands.",
+   "sensory": "It is a balanced flavor in which flowers, citrus, and malt come together evenly. The astringency is moderate, so the aroma remains even when milk is added. It has both the firmness and clarity that make it good as a morning tea.",
+   "story": "The saying that Dimbula tea is a pillar of British-style breakfast blends describes its sense of balance. A flavor that does not lean to either side holds the center of a blend. A culture that especially values the aroma of dry-season tea has also continued.",
+   "terroir": "In this mid-to-high-altitude producing region, the difference between the dry and rainy seasons is distinct, so the season when the aroma is at its best is set. Cool nights and clear days refine the aroma of the leaves. The sloping tea fields of the region help with drainage."
+  },
+  "black-kandy": {
+   "chemistry": "Full oxidation creates rounded astringency and a red liquor. The aromatic compounds of the mid-to-high-altitude leaves rest faintly on a malt base. It is relatively high in caffeine.",
+   "history": "Kandy is the producing region where Sri Lanka's tea industry began. The island's transition from coffee to tea got into full swing here. It holds historical significance as the starting point of Ceylon black tea.",
+   "sensory": "A floral aroma layers over soft malt, and there is little astringency. The body is medium, so it is easy to drink in any style. The liquor is a clear red.",
+   "story": "It is told that tea cultivation, which began on a single estate, spread into an industry across the whole island. The name Kandy is a marker that remembers that beginning. It is the producing region mentioned first when telling the history of Sri Lankan tea.",
+   "terroir": "The mid-to-high-altitude producing region grows leaves gently with a mild climate and moderate rain. Its conditions lie between the delicacy of the highlands and the richness of the lowlands. That middle ground creates a balanced flavor."
+  },
+  "black-keemun": {
+   "chemistry": "Slowly progressing oxidation creates floral aromatic compounds and turns the astringency rounded. The finely rolled leaves release their constituents evenly, so the aroma lasts a long time. It is relatively high in caffeine.",
+   "history": "Keemun is a representative Chinese black tea and ranks among the world's renowned black teas. It is a relatively young black tea made in Anhui after bringing in techniques from Fujian. The distinctive aroma called the 'Keemun fragrance' is at the center of its fame.",
+   "sensory": "Aromas reminiscent of roses, orchids, and dark chocolate bloom at length. The astringency is soft and the aftertaste long, giving an elegant impression even as a black tea. The layers of aroma show best when drunk without milk.",
+   "story": "It is told that techniques from Fujian were brought in to make black tea in Keemun. That attempt created a new center for Chinese black tea. Its aromatic character is so distinct that the term 'Keemun fragrance' came into being.",
+   "terroir": "The low hills west of Mount Huang grow leaves gently with a mild climate and mist. The soil and humidity of the producing region form the foundation of its floral aroma. The finely rolled leaves capture the delicacy of the region."
+  },
+  "black-lapsang": {
+   "chemistry": "Full oxidation converts catechins into theaflavins and other compounds, creating a red liquor and rounded astringency. Compounds from the pine-branch smoke permeate the leaves, forming its distinctive smoked aroma. It is relatively high in caffeine.",
+   "history": "Lapsang Souchong is considered the world's first black tea. This tea, which began in Tongmu Pass in the Wuyi Mountains, crossed to Europe and became the seed of black tea culture. Tracing the roots of today's British-style black tea leads back to this mountain village.",
+   "sensory": "Aromas of pine smoke, tar, and dried fruit come deep and weighty. Behind the smoky aroma, a surprising sweetness is hidden, so even when brewed strong it is not coarse. That is why it has long been loved as a tea to warm the body on cold days.",
+   "story": "It is told that in the late Ming dynasty, while people had left to avoid an army, the leaves oxidized and turned red, and black tea began when they were hastily dried over pine. Chance and urgency changed the world's tea culture. The old tea-making facilities in Tongmu Pass still hold that story today.",
+   "terroir": "Tongmu Pass is at the northern end of the Wuyi Mountains, a high-elevation valley with deep forests. The surrounding pine forests provided the pine branches used for drying, and that smoke became this tea's identity. It is a case where the forests of the producing region determined both the method and the flavor."
+  },
+  "black-jinjunmei": {
+   "chemistry": "It is oxidized without smoking, preserving the aromatic compounds of the buds as they are. Young buds are rich in amino acids, so the sweetness is deep and the astringency weak. It is known to be relatively high in caffeine.",
+   "history": "Jin Jun Mei is a relatively new black tea made only from buds in the producing region of Lapsang Souchong. In a region famous for smoking, the reversal of preserving floral aroma without smoke drew attention. Despite its short history, it quickly rose to a place among high-end black teas.",
+   "sensory": "Aromas reminiscent of honey, white flowers, and dried apricots bloom subtly. The sweetness is soft and long-lasting, and astringency is barely felt. The liquor is close to a clear golden color.",
+   "story": "It is told that a new tea was made using only the buds of Lapsang Souchong and given a name. The 'jin' (gold) in the name Jin Jun Mei is said to refer to the golden down on the buds. It is a case of a new tea being born in an old producing region.",
+   "terroir": "The high mountains around Tongmu Pass have deep forests and frequent mist, so the buds grow softly. The near-wild environment of the tea fields is the foundation of its clear aroma. The standard of selecting only spring buds adds to the preciousness of the region."
+  },
+  "black-dianhong": {
+   "chemistry": "Long-progressing oxidation creates a red liquor and rounded astringency. The large-leaf varieties are rich in constituents and produce both a strong flavor and sweetness. It is relatively high in caffeine.",
+   "history": "Dianhong is a black tea made from Yunnan large-leaf varieties, a young black tea born in the producing region of Pu-erh tea. It established itself with a thick, sweet flavor that makes use of the power of the large leaves. It shows another face of Chinese black tea.",
+   "sensory": "Aromas reminiscent of honey, dried plums, and malt come thickly. A rich sweetness infuses from the leaves mixed with golden buds. The body is thick, so its character remains even when milk is added.",
+   "story": "It is told to be a relatively young black tea first made in Fengqing. It was a turning point at which Yunnan, famous for Pu-erh tea, also gained a name for black tea. The appearance of golden buds showing through is a marker for recognizing this tea.",
+   "terroir": "Yunnan's high mountains, with large daily temperature differences and strong sunlight, grow the leaves of the large-leaf varieties thick. The soil of this producing region, with its many old tea trees, is the foundation of its deep flavor. The coolness of the highlands keeps the aroma clear."
+  },
+  "black-nepal": {
+   "chemistry": "During oxidation, some of the catechins are converted into compounds that create the red color and astringency. Aromatic compounds formed during high-altitude growth remain as floral notes even through that oxidation. The caffeine level is relatively high, so it also works well as a morning tea.",
+   "history": "Tea in Nepal began when seeds brought from China were planted in the foothills of the Himalayas. Long overshadowed by Darjeeling, it has gradually made a name for itself through tea-making centered on small farmers. Ilam is the producing region at the heart of that change.",
+   "sensory": "Floral notes and the freshness of green grapes come first, followed by a faint muscatel character. The body is light, making it good to drink straight, and the finish is clean. Adding milk easily masks the aroma, so it is better suited to drinking as it is.",
+   "story": "Ilam tea often comes from the hands of small farming households rather than large estates. Because harvesting and tea-making are small in scale, the flavor can vary from year to year and from farm to farm. That very difference is part of the appeal for people who seek out small-farm teas.",
+   "terroir": "Ilam is a high mountain area bordering Darjeeling, where fog and large daily temperature swings slow the growth of the leaves. The humid air created by sloped fields and forest keeps the aroma clear. Even on the same Himalayan slopes, leaves from the Nepalese side tend to feel a little lighter and fresher."
+  },
+  "black-kenya": {
+   "chemistry": "Leaves finely crushed by the CTC process have a large surface area, so their components infuse quickly. Thearubigin-type compounds formed through oxidation create the deep color and body. The caffeine level is relatively high.",
+   "history": "Kenya's tea industry grew rapidly around export black tea after the British introduced tea plants. Conditions in the equatorial highlands made year-round harvesting possible, and the CTC method supported that pace. Today Kenya forms a major pillar of the world black tea market.",
+   "sensory": "A deep red liquor combines malty richness with strong astringency. The flavor does not collapse even when milk is added, so it is often used as a base for milk tea. Brewed briefly it is refreshing, and brewed longer its heavy strength comes to the fore.",
+   "story": "Most Kenyan tea is shipped around the world as material for tea bags and blends. It is often blended without its name being known, yet it is the hidden mainstay responsible for the color and strength of British-style blends. Kenyan leaf tea encountered under its origin name shows another face of that industry.",
+   "terroir": "The high elevation of the Rift Valley brings both strong equatorial sunlight and cool nights. Volcanic soil and regular rain grow thick, vigorous leaves. That vigor shows in a deep liquor color and distinct astringency."
+  },
+  "black-ruby18": {
+   "chemistry": "Large-leaf types tend to have a high polyphenol content, so the color and astringency deepen after oxidation. The cultivar's distinctive aromatic compounds meet oxidation to create impressions like cinnamon and nutmeg. The caffeine level is relatively high.",
+   "history": "Sun Moon Lake Ruby is a cultivar tea born of Taiwan's tea-breeding research. By crossing wild mountain tea with an Assam lineage, it kept the strength of a large-leaf type while gaining a distinctive aroma. It is a representative example of Taiwanese black tea becoming known worldwide by its cultivar name.",
+   "sensory": "Cool and warm aromas reminiscent of mint and cinnamon brush past at the same time. The liquor is deep, the body thick, and the finish lingers long. Even with milk added, its spice-like character does not easily disappear.",
+   "story": "The name Hongyu, or Ruby, carries both the red liquor and the sense of a precious cultivar. It reached the market only after being refined over a long period at research institutes and in the producing region. It is a tea that shows how long it can take for one cultivar to become the signboard of its region.",
+   "terroir": "The Sun Moon Lake area has humid air created by the lake and mountains, along with a moderate elevation. The large-leaf type has thick leaves rich in components, able to withstand long oxidation. Mist from the lakeshore helps keep the leaves tender."
+  },
+  "dark-sheng": {
+   "chemistry": "Even after fixing, the slow action of microorganisms and oxygen continues, and catechins gradually change into other compounds. This post-fermentation softens the astringency and deepens the aroma. The temperature and humidity of the storage environment determine the speed of the chemistry.",
+   "history": "Sheng Pu-erh was a trade tea made in Yunnan and shipped to Tibet and Southeast Asia. The form pressed into cakes was wisdom for transporting it over long distances, and in that process the flavor of aging was discovered. During the Qing dynasty, it was also presented as tribute tea.",
+   "sensory": "Young sheng is green and distinctly astringent, but as years pass it matures into aromas like dried fruit, honey, jujube, and medicinal herbs. Old sheng is said to smell like opening an old wooden drawer. Even the same cake shows a different face each year.",
+   "story": "Pu-erh has been traded both as a tea to drink and as an asset to keep and age. It is not uncommon for cakes from a good year to fetch high prices at auction. Yet tea people have long cautioned that that value must ultimately be proven by flavor.",
+   "terroir": "Yunnan's high mountains are a place where large daily temperature swings, strong sunlight, and old tea trees come together. Leaves from old trees, called gushu cha, are believed to draw up minerals because their roots run deep. The flavor differs from village to village, so the name of the place of origin itself becomes a language of quality."
+  },
+  "dark-shou": {
+   "chemistry": "During wo dui, microorganisms, heat, and moisture act together to change catechins into other compounds. That change reduces astringency and creates a deep liquor color and an earthy aroma. The caffeine level is moderate.",
+   "history": "Shou Pu-erh was born from an attempt to shorten the time sheng needs to mature through long aging. As the artificial post-fermentation method called wo dui was established, shou became a separate branch. It was a turning point that turned a tea of waiting into an everyday tea.",
+   "sensory": "Aromas reminiscent of wet earth, jujube, and mushrooms spread gently. There is almost no astringency, and the texture passes smoothly. The sweetness tends to continue for a long time even through many infusions.",
+   "story": "Shou was made from the start with the goal of an easy-to-drink flavor. It began as an imitation of sheng's years of aging, but now many people seek out the smoothness unique to shou. Its forms are also varied, including pressed cakes, loose tea, and small tuo cha.",
+   "terroir": "Yunnan's high mountains hold large daily temperature swings and old tea trees. Large-leaf type leaves are rich in components and can withstand the long post-fermentation process. The humidity and temperature of the producing region govern the speed and aroma of wo dui."
+  },
+  "dark-anhua": {
+   "chemistry": "During wo dui and slow drying, the action of microorganisms changes the components and reduces astringency. Smoke components seep into the leaves to form a smoked aroma. The caffeine level is moderate.",
+   "history": "Anhua dark tea is a tea that grew out of the tradition of border tea shipped to frontier regions. Anhua in Hunan, as a center of that trade, developed dark tea making. Large forms such as qianliang cha show the wisdom of transport and storage.",
+   "sensory": "Pine smoke and aromas like jujube and medicinal herbs overlap richly. The body is heavy, but the astringency is smoothed out. The longer it is brewed, the more the sweetness comes forward.",
+   "story": "Qianliang cha was made in a pillar shape so large that a person had to lift it to move it. That size shows the transport methods of the trade era just as they were. Now that form itself has become a symbol of Anhua dark tea.",
+   "terroir": "Anhua's mountainous producing region is deeply forested and humid, so the leaves grow thick. An environment with many pine trees led to the traditional drying with smoke. It is a case where the trees and climate of the producing region became part of the method."
+  },
+  "dark-liubao": {
+   "chemistry": "Through withering and wo dui, catechins change, reducing astringency and creating a deep color. Aging in bamboo baskets continues the action of microorganisms slowly. The caffeine level is moderate.",
+   "history": "Liu Bao is a trade tea made in Guangxi and sent via Guangzhou to Hong Kong and Southeast Asia. The method of transporting and storing it in bamboo baskets became part of its flavor. It spread together with the teahouse culture of overseas Chinese communities.",
+   "sensory": "Aromas reminiscent of mushrooms and betel nut overlap with a gentle sweetness. The liquor is deep and the texture passes roundly. In aged Liu Bao, a medicinal-herb-like depth is added.",
+   "story": "Liu Bao is familiar as a tea drunk with dim sum in Hong Kong teahouses. Its role as a deep tea placed beside oily food has continued for a long time. It is also a tea that became known first through the culture of the city where it is drunk, rather than its place of origin.",
+   "terroir": "The Liu Bao area has a hot, humid climate where leaves grow quickly. The humidity and air inside the bamboo basket allow post-fermentation to continue slowly. The storage environment itself is, in effect, an extension of the terroir."
+  },
+  "dark-cheongtaejeon": {
+   "chemistry": "While the steamed leaves are pressed and stored, the slow action of microorganisms and oxygen changes the components. That post-fermentation reduces astringency and creates a deep aroma. The caffeine level is moderate.",
+   "history": "Cheongtaejeon is a coin-shaped tea that used to be made around Jangheung and Gangjin. It was once discontinued, then came to be made again through local restoration efforts. It is spoken of as a case of reviving Korea's dark tea tradition.",
+   "sensory": "Warm aromas reminiscent of earth, medicinal herbs, and jujube spread out. There is little astringency, and the body continues smoothly. When boiled and drunk, the sweetness tends to deepen further.",
+   "story": "The coin shape resembles old currency and connects to the name Cheongtaejeon. The hole in the center was also a convenient form for threading and storing. The restored Cheongtaejeon has become a symbol that makes the region's tea culture known.",
+   "terroir": "Jangheung's low mountains and the humid air of the South Sea grow the leaves gently. The pressed cake slowly meets air during storage and matures. The local climate sets the speed of fermentation."
+  },
+  "dark-fuzhuan": {
+   "chemistry": "During wo dui and flowering, microorganisms slowly change leaf components such as catechins, reducing astringency and creating a round flavor. The yellow golden flowers are traces of the fungus involved in this fermentation and are connected with the smoothness of the aroma. Caffeine remains, so drinking it strong has a stimulating effect.",
+   "history": "Fu brick tea began in Jingyang, Shaanxi, and was a trade tea shipped to the northwestern frontier. Its brick-like hardened form was advantageous for long-distance transport and storage, and it was deeply intertwined with the diet of nomadic regions. Today it is also made in Anhua, Hunan, where its raw material originates, and is counted as a representative dark tea.",
+   "sensory": "Aromas reminiscent of mushrooms, grains, and dry earth settle calmly. With almost no astringency, a round sweetness lingers long, and it does not become coarse even when boiled for a long time. It is said that the more golden flowers a tea has, the milder its aroma and the clearer its sweetness.",
+   "story": "The character 'fu' in Fu brick tea is read as bringing good fortune, so it has also been loved as a gift. Breaking open a brick to check a cross-section densely bloomed with golden flowers is one of the pleasures of choosing this tea. A culture that prizes tea on which fungus has bloomed shows this tea's identity well.",
+   "terroir": "The raw leaves come from Anhua's producing region, but the flowering process in which golden flowers bloom is determined by the warm, humid environment of the drying room. In other words, this tea's terroir includes not only the field but also the temperature and humidity of the room where the fungus grows. Even with the same leaves, a brick that has flowered well has a noticeably smoother aroma."
+  },
+  "green-genmaicha": {
+   "chemistry": "Because roasted brown rice is mixed in, the proportion of tea leaves decreases, lowering the stimulation from caffeine and catechins. The starch in the brown rice changes with heat and gives off nutty aromatic compounds. That makes it good for drinking several cups lightly.",
+   "history": "Genmaicha is a common people's Japanese tea mixed with roasted brown rice. The everyday wisdom of making a small amount of tea last hardened into a distinctive flavor. Today it is loved as a tea for enjoying that very nuttiness.",
+   "sensory": "A nuttiness reminiscent of scorched rice and popcorn comes first, with a grassy aroma laid beneath it. The astringency is pressed down by the sweetness of the brown rice and feels gentle. Drunk with a meal, it connects naturally with the savory flavor of rice.",
+   "story": "It is said that common people in the Edo period mixed in brown rice to make their tea last. A blend that began as the wisdom of poverty instead created a distinctive flavor. The popped grains of brown rice looking like popcorn is also part of this tea's pleasure.",
+   "terroir": "Genmaicha's land is divided into two places: tea fields and rice paddies. The sencha leaves come from producing regions across Japan, and the brown rice carries the abundance of rice farming. The meeting of the two ingredients is this tea's terroir."
+  },
+  "blend-masala": {
+   "chemistry": "Milk proteins bind with the astringent compounds in black tea, reducing the puckering sensation in the mouth. The volatile compounds in the spices dissolve into the water and fat during boiling, creating layers of aroma. It is relatively high in caffeine, making it suited to waking up the morning or afternoon.",
+   "history": "Masala chai is a boiled tea that took root as black tea spread as an everyday drink in India. Chaiwallahs at street stalls and railway stations serve it in their own blends, and it has become a living culture whose flavor varies by region and shop. The practice of adding spices can be read as the meeting of India's older beverage traditions and black tea culture.",
+   "sensory": "The sharp heat of ginger and the fresh aroma of cardamom rise first, with the round texture of milk supporting them from below. Adding sugar softens the sharpness of the spices, and the astringency of the black tea recedes into the background. As it cools, the aroma grows heavier, so it is best drunk hot.",
+   "story": "In India, offering a cup of chai is much like greeting a guest. The sight of people standing and drinking it from small glasses or earthenware cups is familiar in every city. Even under the same name, each shop has its own secret recipe, and regulars are said to seek out the chaiwallah who matches their taste.",
+   "terroir": "The hot, humid lowlands of Assam, which provides the base, give the leaf a strong body and malty character. Onto this are layered spices grown in warm climates, such as ginger, cardamom, and cinnamon. In a single cup, ingredients from India's plains, hills, and dry lands come together."
+  },
+  "blend-earlgrey": {
+   "chemistry": "The essential oil obtained from bergamot peel is the core of the aroma, and its compounds meet the astringency of the black tea to create a refreshing impression. Because the base is black tea, its caffeine content is relatively high. The aroma dissipates over time, so it is best drunk while fresh.",
+   "history": "Earl Grey was commercialized in Britain in the 1830s and became the world's most famous scented black tea. Because it is named for a blend and a fragrance rather than a particular growing region, it is a new kind of tea created by the modern tea industry. It is also a flavor that symbolizes afternoon teatime culture.",
+   "sensory": "The citrus and floral notes of bergamot bloom first, with the body of the black tea supporting them from below. Its aroma is strong enough to retain its character even with milk, and adding lemon makes the fragrance clearer still. Blends differ by brand, so the same name can lead to entirely different cups.",
+   "story": "It is said that Charles Grey, Earl Grey, enjoyed a scented tea he had received from China, and that a London tea merchant recreated that flavor and made it into a product. That the earl's name became the name of a type of tea was the result not of a trademark but of taste. Even today, Earl Grey belongs to no one and yet is everyone's tea.",
+   "terroir": "Earl Grey's terroir is divided between two places. The base black tea comes from growing regions in India, Sri Lanka, and China, while bergamot, the star of its aroma, grows under the sun of Calabria in Italy. It is a tea in which ingredients that have crossed continents meet in a single cup."
+  },
+  "blend-englishbreakfast": {
+   "chemistry": "The compounds of fully oxidized leaves combine to create a deep liquor color and strong astringency. Milk proteins bind with the astringent compounds and soften the texture. It is relatively high in caffeine, making it suitable as a morning tea.",
+   "history": "English Breakfast is a strong blend that became established on the British breakfast table. The practice of mixing leaves from several regions, such as Assam, Ceylon, and Keemun, to maintain a consistent flavor took hold. It is a standard flavor created by the tea culture of the industrial age.",
+   "sensory": "Notes of malt, honey, and dried fruit are layered richly. Its flavor does not collapse even with milk, so it pairs well with breakfast. Adding sugar rounds out the astringency.",
+   "story": "In Britain, tastes often divide over how strong the morning tea should be. The debate over whether to add the milk first or afterward has also continued alongside this tea for a long time. It is a case of an everyday cup becoming a subject of cultural conversation.",
+   "terroir": "The lowlands of Assam contribute malt and body, the highlands of Ceylon freshness, and Keemun a honey-like aroma. Different terroirs are blended so that none dominates. Blending itself is an act of designing terroir."
+  },
+  "blend-jasmine": {
+   "chemistry": "During the scenting process, jasmine's volatile aromatic compounds are adsorbed onto the leaves. The catechins and amino acids of the green tea form the backbone of the flavor beneath the fragrance. Its caffeine content is moderate.",
+   "history": "Jasmine tea is a scented tea that became established as the scenting technique of transferring flower fragrance to tea developed. It developed greatly in Fujian and became known as a scented tea representing China. It is a tradition of delicate tea making that handles flowers and tea together.",
+   "sensory": "The sweet scent of white flowers spreads first, and the umami of the green tea supports it from behind. The astringency lies softly beneath, so the fragrance lingers. As it cools, the floral scent feels even clearer.",
+   "story": "Molihua is the Chinese word for jasmine, and it is also widely known as a song title. The work of transferring the flower's fragrance takes place when the flowers bloom at night, so it is also a race against time. Behind a cup's fragrance lies a night of continuous handwork.",
+   "terroir": "Jasmine is a flower whose fragrance is richest on summer nights, and it grows well in warm climates. Green tea leaves provide a clear base well suited to receiving that fragrance. It is a tea for which the flowering season and the tea harvest must align."
+  },
+  "blend-hongkong": {
+   "chemistry": "In the process of straining it repeatedly as it brews, the compounds become concentrated and the astringency and color deepen. The fat and protein in evaporated milk bind with the astringent compounds and soften the texture. Its caffeine content is relatively high.",
+   "history": "Hong Kong Blending is a tea that became established as British-style milk tea was transformed in Hong Kong's cha chaan teng. The method of brewing Ceylon black tea strong and adding unsweetened evaporated milk became standard. It is the result of Western tea culture meeting Hong Kong's restaurant culture.",
+   "sensory": "Over the astringency of strong black tea are layered the round sweetness and thick texture of evaporated milk. The aroma is weighty and the finish lingers long. Drunk cold, the contrast between sweetness and astringency becomes clearer.",
+   "story": "The nickname “silk stocking milk tea” is said to come from the shape of the strainer. The masters of the cha chaan teng have guarded their leaf blends and brewing times as their shops' secrets. It is a cup that symbolizes Hong Kong's everyday landscape.",
+   "terroir": "The base Ceylon black tea carries both the freshness and the body of Sri Lanka's highlands. Leaves of several grades are blended so that the aroma does not collapse even at a strong concentration. It is a case of leaves from a growing region being redesigned into a city flavor."
+  },
+  "fruit-yuja": {
+   "chemistry": "The essential oil compounds in yuja peel form the core of the aroma. While it is preserved in honey, the sugars and acids mingle and the flavor softens. It contains no caffeine.",
+   "history": "Citron tea is a winter tea made by preserving yuja from the southern coast in honey, peel and all. It came from the wisdom of storage, of keeping a strongly fragrant fruit to enjoy over a long time. Today it is known as a fruit tea representing Korea's winter.",
+   "sensory": "The fresh scent of citrus peel and a bright acidity come first. The sweetness of honey wraps the acidity roundly, and the finish lingers long. The slight bitterness of the peel tidies the end.",
+   "story": "Because yuja is so strongly fragrant, it is often enjoyed as tea or as a preserved syrup rather than as fruit itself. Making yuja syrup in winter was one of the household tasks of preparing for the season. A single jar of syrup fills the tea table all winter long.",
+   "terroir": "The sea breeze and mild climate of Goheung and Wando deepen the fragrance of the yuja peel. Fruit ripened in late autumn has a good balance of acidity and aroma. Because the peel is used as well, the conditions of the growing region show directly in the fragrance."
+  },
+  "fruit-omija": {
+   "chemistry": "Schisandra's acidity comes from organic acids, and its red color from anthocyanin compounds. In hot water the astringency can become strong, so a method of brewing in cold water is used. It contains no caffeine.",
+   "history": "Schisandra tea is a traditional Korean drink made by preserving the red berries or brewing them. As its name, which suggests five flavors, implies, it has long been known for the complexity of its taste. It has been enjoyed both as a summer hwachae fruit punch and as a winter tea.",
+   "sensory": "Sourness comes first, layered with sweetness and nuances of faint bitterness, saltiness, and spiciness. The liquor is red and clear, a pleasure to the eye as well. Drunk cold, the acidity becomes clearer.",
+   "story": "Omija is a name meaning that it possesses all five flavors. The fun of counting the flavors always accompanies introductions to this tea. It becomes an experience of finding layers of taste within a single cup.",
+   "terroir": "The mountain regions of Mungyeong and Jeongseon have a cool climate well suited to schisandra ripening red. The berries hanging on the vine build up acidity and sweetness amid the diurnal temperature range. The autumn-harvested berries are dried or preserved and kept for a long time."
+  },
+  "herb-ssanghwa": {
+   "chemistry": "As the ingredients are decocted, their compounds dissolve into the water and create a complex flavor. The sweet compound in licorice harmonizes the overall bitterness. Because it is not made from tea leaves, it contains no caffeine.",
+   "history": "Ssanghwa tea is a drink continuing the tradition of Korean herbal tea, made by decocting various medicinal ingredients. In dabang coffeehouse culture, it became widely known served with an egg yolk floated on top. It is a tea in which the combination of ingredients is itself the design of the flavor.",
+   "sensory": "The bitterness and sweetness of the medicinal ingredients are layered deeply and weightily. The warm aromas of cinnamon and ginger support them from behind. Adding honey or jujube syrup rounds out the bitterness.",
+   "story": "Ssanghwa tea has often been spoken of as a drink sought on tiring days. The scene of it being served with a yolk floated on top in a dabang shows the teahouse culture of an era. Today it is a flavor encountered again in herbal tea cafés.",
+   "terroir": "Ingredients such as white peony root, prepared rehmannia, astragalus, and angelica each grow in different lands and are processed in different ways. Ingredients that have been dried and steamed meet in a single pot. It has the character of a blend in which materials from several regions come together."
+  },
+  "herb-barley": {
+   "chemistry": "Aromatic compounds formed during roasting create the savory flavor. The starch and sugars in barley add a faint sweetness. It contains no caffeine.",
+   "history": "Barley tea is an everyday Korean drink made by boiling roasted hulled barley and drinking it like water. It continues a long habit of enjoying grains as a beverage. It is the most familiar tea on restaurant and home tables.",
+   "sensory": "The savory aroma of roasted grain comes first, and the aftertaste is clean. With little astringency or bitterness, it is good to drink with food. Cooled and drunk cold, it gains a refreshing quality.",
+   "story": "Barley tea was a drink boiled, cooled, and kept to drink throughout the day. The pitcher of barley tea in the refrigerator in summer is a familiar scene. It is a beverage that has occupied the place of water more than that of tea.",
+   "terroir": "Barley is a grain that grows well even in cool climates and has been cultivated across the country. The degree of roasting changes its color and nuttiness. Because the ingredient is common, the technique of roasting is what sets the flavor apart."
+  },
+  "herb-ginger": {
+   "chemistry": "Ginger's spiciness comes from compounds such as gingerol. When heated, those compounds change and the character of the spiciness shifts. Because it is not made from tea leaves, it contains no caffeine.",
+   "history": "Ginger tea is a traditional drink of Korea and China, made by preserving ginger in honey or decocting it. Ginger, used as a spice and as a medicinal ingredient, became established as an everyday tea. It is a flavor sought especially often in winter.",
+   "sensory": "The sharp spiciness stimulates the tongue, and the sweetness of honey wraps around it from behind. The aroma is warm, and a sense of heat remains in the finish. Adding lemon layers in a fresh brightness.",
+   "story": "Ginger tea is often spoken of as a drink sought when one feels a cold coming on. The thickness of the ginger slices and the proportion of honey differ from home to home, so the flavor varies. It is a tea connected with the familiar scenes of the winter kitchen.",
+   "terroir": "Ginger's rhizome grows thick in warm, humid soil. The intensity of its spiciness varies with the time of harvest. Preserved in honey, its aroma softens and it becomes easier to store."
+  }
+ },
+ "zh-CN": {
+  "green-longjing": {
+   "chemistry": "锅的热量迅速使酶停止作用并防止氧化，因此保留了大量儿茶素，其涩味与鲜味的平衡构成了滋味的骨架。氨基酸的甘甜抑制了儿茶素的涩味，因此虽有涩感却感觉柔和。咖啡因含量适中，下午饮用负担也较轻。",
+   "history": "龙井是生长于杭州西湖一带的茶，已成为中国名茶的代名词。随着清代皇帝每次到访西湖都珍爱此茶的记载不断积累，它获得了贡茶的地位，时至今日仍被列为代表中国茶文化的首选之名。这是一杯茶成为一座城市象征的例子。",
+   "sensory": "干叶扁平光滑，泛着淡绿色。冲泡后，先是炒豆与板栗的香气，随后是清澈的甘甜和极轻微的涩感，净化口腔。茶汤呈淡绿色，与其浓泡，不如淡泡多次，香气更持久。",
+   "story": "相传乾隆帝在西湖品茶后为之倾倒，将湖畔十八棵茶树封为“御前十八棵”。这些树木至今仍作为保护树保留，因此品饮龙井与想象皇帝的茶杯重叠在一起。用清明前第一批芽叶制成的明前茶珍贵到每年都会被拍卖。",
+   "terroir": "环绕西湖的低矮丘陵常有水雾，昼夜温差适中，因此芽叶生长缓慢。砂质壤土排水良好，湖泊与森林形成的湿润空气使叶片保持鲜嫩。因此，龙井的香气并非来自重炒，而是更接近鲜嫩叶片在锅中压制时产生的甘甜。"
+  },
+  "green-biluochun": {
+   "chemistry": "炒制使酶停止作用并防止氧化，因此儿茶素清新的涩味得以保留。嫩芽富含产生鲜味的氨基酸，因此涩味与甘甜的平衡柔和。咖啡因含量适中，在享受香气的同时带来宜人的提神感。",
+   "history": "碧螺春是因洞庭山果园间生长的茶树与果香的渊源而闻名的名茶。随着皇帝为其改名的故事流传，它作为宫廷茶的形象得以确立，并成为中国绿茶优雅的象征。坚持只采早春芽叶的传统，至今仍是衡量这款茶价值的标准。",
+   "sensory": "小而卷曲的叶片在水中慢慢舒展，呈现清澈的淡绿色茶汤。初香接近新鲜水果，入口后甘甜圆润地扩散，随后留下轻盈的清爽感。在热水中，细腻的香气容易被掩盖，因此稍稍冷却的水更适合它。",
+   "story": "相传它原来的名字意为香气浓烈到令人吃惊。据说皇帝认为那个名字不够高雅，便将其改为意为碧色螺与春天的名字。改名之后，香气令人惊叹的评价依然未变。",
+   "terroir": "被太湖环绕的洞庭山水雾弥漫、微风温和，因此芽叶柔和地萌发。茶园与梅树、桃树相间分布，产地的果园景色本身便催生了关于其香气的比喻。湖泊形成的湿度使嫩叶上的茸毛保持丰盈。"
+  },
+  "green-maofeng": {
+   "chemistry": "正如通过杀青停止氧化的绿茶一样，儿茶素清澈的涩味构成了基础。在雾中缓慢生长的叶片积累了氨基酸，因此涩味感觉圆润。咖啡因含量适中。",
+   "history": "黄山毛峰是由以著名山水风光闻名的黄山出产的相对年轻的名茶。它随山的名声而广为人知，并确立为代表安徽绿茶的名称。珍视清明前嫩叶的习俗，造就了这款茶的等级文化。",
+   "sensory": "茶汤呈清澈的黄绿色，香气不张扬地幽幽升起。香气之后是如花般的清爽感，鲜味在舌尖久久停留。刺激性较低，即使多次冲泡，滋味的质感也不会大幅崩塌。",
+   "story": "相传清明前采摘的最嫩叶片被比作莲花的心。这意味着叶片如此小而珍贵，寄托了将黄山的春天装入一杯的愿望。它也长期作为到访此山的旅行者寻找的纪念茶而受到喜爱。",
+   "terroir": "在黄山陡峭的山峰之间，雾气常停留，昼夜温差大。在这种条件下，叶片生长缓慢并变得厚实，在保留白色茸毛的同时呈现黄绿色。岩石与松林形成的阴影也有助于保持叶片鲜嫩。"
+  },
+  "green-sencha": {
+   "chemistry": "蒸制迅速使酶停止作用，保留叶片的绿色和儿茶素。阳光栽培增加了儿茶素，使涩味鲜明，并与氨基酸的鲜味形成平衡。咖啡因含量适中，适合日常饮用。",
+   "history": "煎茶在茶成为日本日常饮品的过程中占据了中心地位。蒸制的方法在日本保留下来，创造了独特的绿茶文化，发展为与茶道抹茶不同的生活之茶。时至今日，它仍是守护日本家庭餐桌与办公室桌面的最熟悉的味道。",
+   "sensory": "类似海风的鲜味叠加在蒸叶特有的青香之上。第一口柔和，尾段轻微的涩味净化口腔。降低水温会让鲜味凸显，提高水温则会让清新的涩味凸显。",
+   "story": "相传“煎茶”这一名称源于指代冲泡饮用的方式，以区别于煎煮的茶。将茶叶放入急须壶中注水分享的景象，已成为展现日本家庭待客之道的场景。等待当季第一批茶的习俗也随这款茶延续下来。",
+   "terroir": "煎茶产于日本各地，但各产地的阳光、土壤和海风程度不同，香气的质感也不同。在充足阳光下生长的叶片会发育儿茶素，产生清新的涩味。早春的第一批茶因来自熬过冬天的芽叶，被认为香气格外明亮。"
+  },
+  "green-gyokuro": {
+   "chemistry": "遮光减缓了产生涩味的儿茶素的生成，并增加了茶氨酸等氨基酸。因此形成了鲜味强、涩味弱的独特平衡。咖啡因含量偏高，因此一杯浓茶的提神感十分明显。",
+   "history": "玉露是遮光栽培这一构想将日本绿茶提升到另一层次的结果。它以宇治为中心发展，与抹茶一起成为日本高级茶的两大支柱。在小杯中浓泡并分享的方式，使这款茶成为特别款待的饮品。",
+   "sensory": "茶汤呈深淡绿色，质感厚重，如同饮用高汤。类似海带的鲜味覆盖整个舌头，几乎感觉不到涩味。用冷却的水慢慢冲泡，甘甜与鲜味会更加浓缩。",
+   "story": "相传其意为如玉之露的名字，来自仿佛一滴滴落下的浓郁茶汤与滋味。推广遮光栽培的茶农的故事，仍是宇治茶文化的骄傲。连最后一滴也要挤出来喝的礼法，也显示了这款茶的珍贵。",
+   "terroir": "宇治一带常有河雾，是非常适合遮光栽培的产地。采收前长时间遮挡光线，叶片会呈现更深的绿色，并聚集鲜味成分。在阴影中生长的叶片薄而柔软，被卷成针一样笔直。"
+  },
+  "green-matcha": {
+   "chemistry": "由于整片茶叶被磨碎饮用，摄入的咖啡因和儿茶素比冲泡茶更完整。遮光栽培增加了产生鲜味的茶氨酸，并减缓产生涩味成分的生成，形成浓郁却柔和的滋味。因此人们说抹茶同时带来提神感与平静感。",
+   "history": "抹茶的根源在于宋代中国将茶粉搅打饮用的点茶文化。这种方式传到日本，成为茶道（茶之汤）的中心，饮茶行为本身成为礼法与修行的语言。如今，通过拿铁和甜点，它已传播到世界各地的咖啡馆文化中。",
+   "sensory": "在鲜明的绿色泡沫之下，奶油般的质感先触及舌头，浓郁的鲜味扩散到整个舌头。尾段苦味短暂残留，与甘甜形成对比。根据泡沫打得多细腻，同样的茶粉也能呈现完全不同的质感。",
+   "story": "据知，一台石磨一小时能磨出的抹茶只有约40克。这是因为必须慢慢研磨，以免热量上升损害香气和颜色。一杯抹茶背后隐藏着这种缓慢的转动。",
+   "terroir": "用于抹茶的叶片在采收前数周用遮光布遮挡阳光栽培。光线减少时，叶片呈现更深的绿色，并提升鲜味成分。宇治等常有河雾的产地很适合这种遮光栽培，并以出产柔和浓郁的抹茶而闻名。"
+  },
+  "green-jeju": {
+   "chemistry": "这是通过炒制停止氧化的绿茶，以儿茶素清新的涩味为基础。早春芽叶的氨基酸比例高，因此鲜味与甘甜凸显。咖啡因含量适中。",
+   "history": "济州雨前在韩国茶产地中开始相对较晚，但迅速确立了地位。随着利用岛屿气候的栽培取得成功，它成为继河东和宝城之后的又一个绿茶产地。指谷雨前第一批叶片的“雨前”之名，展现了韩国茶文化对采摘时期的重视。",
+   "sensory": "香气叠加在春叶清新的气息之上，茶汤呈清澈的淡绿色。涩味淡淡掠过，甘甜柔和地残留。岛屿茶特有的清凉印象轻轻净化口腔。",
+   "story": "相传济州开始栽培绿茶后，人们得知火山岛的土壤非常适合茶。在多风岛屿上生长的叶片变厚，被认为是适应环境的结果。如今济州雨前被列为宣告春天到来的韩国名茶之一。",
+   "terroir": "济州的火山土排水良好且富含矿物质，使叶片长得厚实。来自海上的风和较大的昼夜温差调节芽叶的生长并浓缩香气。得益于温暖的海洋性气候，春叶往往比内陆更早萌发。"
+  },
+  "green-luanguapian": {
+   "chemistry": "由于只使用叶片，儿茶素的涩味与茶体鲜明呈现。用炭火收尾的干燥增加了香气成分并减少水分，使香气长久保持。咖啡因含量适中。",
+   "history": "六安瓜片是去除芽和茎、只用叶片制成的罕见绿茶。它从明代作为贡茶闻名的六安茶中分化出来，在清代形成其形态。只用叶片的大胆选择成为这款茶的身份特征。",
+   "sensory": "扁平的叶片在水中舒展，呈现深黄淡绿色茶汤。厚实的茶体承载着类似烤板栗的香气，尾段留有甘甜。这是展现叶片力量的滋味，不同于芽茶带来的细腻。",
+   "story": "相传“瓜片”之名来自叶片形状类似葵花籽。舍弃芽、只留叶片的方法起初可能显得浪费。然而据说正是这一选择反而创造了持久的香气。",
+   "terroir": "大别山北麓云雾缭绕的茶园使叶片长得厚实。有海拔的产地凉爽空气保持香气清澈。在肥沃山土中生长的叶片往往茶体厚实。"
+  },
+  "green-houkui": {
+   "chemistry": "在通过杀青停止氧化并压平叶片的过程中，叶片成分被均匀保留。大叶片的儿茶素不过量，因此涩味柔和，氨基酸的鲜味得以显现。咖啡因含量适中。",
+   "history": "太平猴魁是即使在中国绿茶中也以叶片之大闻名的茶。它在黄山太平一带形成形态相对较晚，但凭借独特的外形迅速跻身名茶行列。处理大叶片的技术本身就是这个产地的骄傲。",
+   "sensory": "从手掌大小的叶片在杯中慢慢舒展的景象起就令人印象深刻。香气如兰花般清澈，鲜味幽然，与其大小不同，涩味很少。茶汤淡而透明，与大叶片的存在感形成对比。",
+   "story": "相传“猴魁”之名来自一座多猴的山。用布压制留下的格纹成为识别这款茶的标志。用一片叶子泡一杯的景象，是适合在客人面前展示的场景。",
+   "terroir": "猴坑一带的山谷雾气与溪水相融，是叶片长大的良好环境。阴影与湿度使叶片薄而宽地舒展。产地的凉爽空气有助于防止大叶片的涩味过强。"
+  },
+  "green-maojian": {
+   "chemistry": "炒制防止氧化，使儿茶素清新的涩味得以保留。细长的叶片被揉卷，成分均匀地溶入水中。咖啡因含量适中。",
+   "history": "信阳毛尖是代表河南的名茶，展现了北方产地绿茶的个性。产地的古老记载与近代博览会获奖的故事一同流传。针一样笔直的外形成为其名称与品质的标准。",
+   "sensory": "笔直挺立的叶片散发出类似草叶与板栗的香气。滋味清新，涩味轻掠，随后留有甘甜。茶汤清澈，给人北方绿茶特有的鲜明印象。",
+   "story": "在万国博览会上获得金奖的故事作为这款茶的骄傲流传。据说获奖之后，信阳毛尖之名广为人知。时至今日，叶片笔直细长的形状仍是衡量品质的第一标准。",
+   "terroir": "桐柏山与车云山一带位于南北气候交汇之处，因此昼夜温差大。在凉爽山风中生长的叶片变得细长而坚实。产地的森林与山谷形成的湿度使芽叶保持鲜嫩。"
+  },
+  "green-hojicha": {
+   "chemistry": "强烈的焙炒能减少儿茶素的苦味，也会挥发掉一部分咖啡因。热量会产生新的烘烤香气成分，形成烘焙特有的风味。因此晚上喝也相对没有负担。",
+   "history": "焙茶是源于将煎茶焙炒这一想法的日本生活茶。它始于京都，成为餐后和晚间饮用的茶。身为绿茶却泡出褐色茶汤的反转，正是它的个性。",
+   "sensory": "烘烤谷物、焦糖和木头般的香气温暖地散开。几乎没有苦涩，很适合配餐饮用。红褐色的茶汤会让人忘记它是一款绿茶。",
+   "story": "据说它始于将流通中的茶叶焙炒以使其重获新生的尝试。险些被丢弃的叶子就这样以新的味道重生。如今它也作为拿铁和甜点的原料而闻名世界。",
+   "terroir": "焙茶的原料来自多个产地的煎茶叶和茶梗。由于决定味道的与其说是产地，不如说是焙炒技术，它的地风味更接近制茶者的火候与时间。掺入茶梗时，甜味和烘烤香会更浓。"
+  },
+  "green-hadong": {
+   "chemistry": "它遵循绿茶的典型化学过程：炒制（杀青）使酶失活，阻止氧化。早春芽叶的氨基酸比例较高，因此鲜味和甜味先于涩味。咖啡因含量适中，许多人喜欢把它作为清晨的第一杯。",
+   "history": "河东被视为韩国茶的起点，留有新罗时期茶叶首次被引进并种植于此的记录。在花开和岳阳一带，家家户户炒茶饮茶的生活文化延续了很久。雨前正是这段漫长历史中对最早春叶的称呼。",
+   "sensory": "清新的春叶香与炒制带来的烘烤香叠加在一起。涩味很少，鲜味悠长，饮后口中仍留有甜味。叶子的褶皱依然清晰，每次冲泡都呈现略有不同的面貌，这也是野生茶园叶子的特点。",
+   "story": "在河东，人们说即使不种植，茶树也会在岩石缝中自行生长。事实上，花开的茶园与其说是田地，不如说是散布在山坡上的茶树群。谷雨前采摘的雨前是一年中的第一次收获，产量很少，因此一直被视为在懂茶的人之间分享的茶。",
+   "terroir": "智异山南麓的野生茶园散布在岩石缝隙和林荫之间。不依赖化肥和农药生长的叶子大小不一，但据说香气深邃。蟾津江的水雾和山风造成昼夜温差，芽叶缓慢成熟，积蓄鲜味。"
+  },
+  "white-silverneedle": {
+   "chemistry": "由于不经杀青，酶会缓慢作用，成分朝着与绿茶不同的方向变化。儿茶素的涩味较弱，氨基酸的甜味突出，咖啡因含量偏低。长期存放时氧化缓慢进行、味道变得圆润，也得益于这种缓慢的化学变化。",
+   "history": "白毫银针被视为白茶的巅峰，发展于福建福鼎和政和。不炒不揉、只靠干燥的简单制法反而要求最好的芽头，因此它在白茶中也备受珍视。它也代表了白茶越陈越有价值的观念。",
+   "sensory": "茶汤是极淡的杏色，香气如铃兰或丁香般幽微。几乎没有涩味，像水一样顺滑，但饮后甜味久久不散。稍稍放凉时，甜味比热饮时更清晰。",
+   "story": "福建流传着关于白茶的说法：‘一年茶，三年药，七年宝。’味道随年月加深的经验成了谚语。因此，买白毫银针来陈放，是同时买下饮用的乐趣和等待的乐趣。",
+   "terroir": "福鼎和政和的茶园位于海与山相遇的气候中。春季凉爽的空气和适度的湿度使芽头的银白色茸毛（白毫）丰盛。这些茸毛既保护嫩芽，也是划分白毫银针等级的可见标准。"
+  },
+  "white-peony": {
+   "chemistry": "由于只经过萎凋和干燥，酶的缓慢作用仍部分保留，成分会逐渐变化。掺有叶子，因此比只用芽头的白茶稍多一点涩味的基础。咖啡因含量偏低，喝起来没有负担。",
+   "history": "白牡丹是一款在只用芽头制成的银针和以叶子为主的寿眉之间取得平衡的白茶。在福建白茶的等级体系中，它占据日常与珍贵之间的位置，长久以来广受喜爱。仅靠干燥便完成的简单制法，反而能显露原料的品质。",
+   "sensory": "茶汤是比银针更深的杏色，香气在白花与干草之间游走。芽的甜味加上叶子的醇厚感，不像水那样清淡。放凉后，类似红枣的甜味会更清晰。",
+   "story": "据说它因展开的叶子和芽头的形状像盛开的牡丹而得名。虽然拥有华丽花朵的名字，味道却沉静幽微。这种反差正是白牡丹令人难忘的魅力。",
+   "terroir": "福建产地与海相遇的气候很适合让白茶叶子柔和地干燥。芽与叶一同生长的春季温和空气，是花香的基础。叶子展开得越宽，接受产地的阳光和风越多，香气的幅度也越宽。"
+  },
+  "white-shoumei": {
+   "chemistry": "叶子比例高，儿茶素的涩味比芽茶稍多保留一些，但会通过缓慢氧化变得柔和。存放期间成分也会逐渐变化，甜味加深。咖啡因含量偏低。",
+   "history": "寿眉是以叶子为主制成的白茶，发展成为长期存放饮用的生活茶。与珍贵的芽茶不同，它产量充足，因此成为福建家庭的常备茶。它也与经年陈放后再饮用的文化深深相连。",
+   "sensory": "茶汤是深杏色，在白茶中属于较浓的一类。干草、红枣和熟果的香气叠加，感觉圆润温暖。即使煮着泡，味道也不会崩塌，适合浓饮。",
+   "story": "据说寿眉因干叶像老人的眉毛而得名。像长寿老人的眉毛一样长期存放饮用的联想也随之附着其上。据说在福建，陈放的寿眉曾被视为家中常备药一样。",
+   "terroir": "在福建温暖潮湿的气候中生长的叶子厚实，容易蕴含甜味。采摘越晚的叶子，接受阳光的时间越长，香气越浓。在产地的风中缓慢干燥的过程，造就了干草般的香气。"
+  },
+  "white-aged": {
+   "chemistry": "存放期间，缓慢氧化和微生物作用使儿茶素逐渐转化为其他成分。这一变化减少涩味，造就圆润的甜味和深邃的香气。咖啡因据知偏低。",
+   "history": "老白茶是福建将白茶陈放后再饮用的悠久习惯所造就的茶。随着味道随年月加深的经验积累，存放本身成了制法的一部分。如今它也作为讲究年份的收藏对象而受到关注。",
+   "sensory": "茶汤是深琥珀色，展现出与年轻白茶的清澈不同的深度。红枣、药材和干果的香气叠加，甜味绵长。涩味几乎消失，留下柔和温暖的印象。",
+   "story": "福建流传着白茶随年月流逝成为宝贝的说法。因此据说有些家庭会买好白茶，一直陈放到孩子长大。等待本身就是味道原料的一款茶。",
+   "terroir": "老白茶的地风味除产地外，还包括存放房间的空气和时间本身。在福建温和气候中缓慢陈化的叶子，不会发生剧烈变化，而是变得圆润。即使是同样的叶子，香气的方向也会因存放环境而不同。"
+  },
+  "yellow-junshan": {
+   "chemistry": "闷黄是将杀青后的叶子在温热状态下包裹起来，靠酶和热量的作用缓慢陈化的过程。在此过程中，产生涩味的成分减少，甜味和醇香随之产生。咖啡因含量偏低，晚上喝也轻松。",
+   "history": "君山银针在唐代便已闻名，据说五代以后被作为贡茶进献。黄茶本身是六大茶类中最稀有的一类，其中君山银针是只用芽头制成的代表。‘贵于黄金’的古话道出了它的稀有。",
+   "sensory": "淡黄色的茶汤带有玉米和黄油般的醇香甜味。几乎没有涩味，口感柔和，看着芽头在水中直立也是冲泡这款茶的乐趣之一。香气不张扬，而是沉静持久。",
+   "story": "据说君山银针的芽头冲泡时会在水中三起三落。事实上，直立的芽头缓缓下沉的景象被视为这款茶的名场面。连同‘贵于黄金’的说法，它一直作为一款兼具观赏乐趣的茶而备受喜爱。",
+   "terroir": "洞庭湖中央的君山岛被湖面水雾和潮湿空气环绕。海拔低、气候温暖，芽头萌发得早，湖泊带来的湿度也与用纸包裹陈化的闷黄过程很相合。岛屿这一位置本身就是这款茶的地风味。"
+  },
+  "yellow-mengding": {
+   "chemistry": "闷黄是将杀青后的芽头在温热状态下堆积起来，靠热量和酶的作用缓慢陈化的过程。在此过程中，涩味成分减少，甜味和醇香随之产生。咖啡因含量偏低。",
+   "history": "蒙顶黄芽产自中国最古老的著名产茶区之一蒙顶山，是一款黄茶。自唐代起作为贡茶进献的记录，说明了该产地的地位。它是代表黄茶这一稀有茶类的名字。",
+   "sensory": "淡黄色的茶汤带有类似玉米和黄油的醇香甜味。几乎没有涩味，口感柔和，香气沉静持久。芽头在水中直立的景象也颇具观赏乐趣。",
+   "story": "据说这是一个有着西汉时期便已种茶传说的产地。绰号‘触天之顶’的茶园象征着那段悠久的历史。谈到中国茶文化的起源时，蒙顶山茶常被提及。",
+   "terroir": "蒙顶山的高山茶园常被云雾笼罩，雨水频繁。潮湿的空气和凉爽的气温使芽头长得鲜嫩。堆积陈化的闷黄过程也与该产地的湿度很相合。"
+  },
+  "yellow-huoshan": {
+   "chemistry": "在闷黄过程中，叶子在温热状态下陈化，涩味成分减少。杀青后的缓慢变化造就谷物般的醇香。咖啡因含量偏低。",
+   "history": "霍山黄芽是产自安徽霍山的黄茶，有明代作为贡茶进献的记录。它产量很少，长期以来在产地之外难以遇到。它是以叶子展现黄茶柔和感的例子。",
+   "sensory": "柔和的谷物香与甜味叠加，末尾留有淡淡的涩味。茶汤是淡黄色，展现黄茶特有的温暖感。刺激很少，适合慢慢品饮。",
+   "story": "作为贡茶进献的记录，意味着一个小产地的茶抵达了宫廷。此后产量依然很少，它一直是懂茶之人之间分享的茶。竹林之间茶园的风景解释了它的稀有。",
+   "terroir": "霍山的茶园位于竹林之间，阴凉和湿度适中。产地的凉爽空气使叶子保持鲜嫩。竹林的风景本身构成了这款茶的形象。"
+  },
+  "oolong-tieguanyin": {
+   "chemistry": "摇青过程中，叶缘受损并开始氧化，花香成分就在那些部位产生。杀青停止氧化的时点决定香气的性格。咖啡因含量适中，很适合多次冲泡的功夫茶方式。",
+   "history": "铁观音诞生于福建安溪，成为中国乌龙茶的代表。始于安溪的制法和品种传到台湾，催生了木栅铁观音等另一分支。这是一个地区的茶跨越海洋、创造新文化的例子。",
+   "sensory": "类似兰花和百合的花香先升起，奶油般的质感包裹舌头。咽下后，喉中甜味回返的回甘久久持续。团成半球形的叶子在每次冲泡时展开，改变香气的层次。",
+   "story": "据说18世纪20年代，安溪茶农魏荫在观音岩附近发现了一株格外优良的茶树。他将如铁般沉重的叶子与观音菩萨的慈悲结合，命名为铁观音。这是一款名字中同时蕴含信仰与分量的茶。",
+   "terroir": "安溪的高山地区红土遍布、雾气频繁，使叶子长得厚实坚韧。厚实的叶子能经受摇青和揉捻的粗重工序，同时蕴含香气。据说海拔越高，香气越清澈，回甘越悠长。"
+  },
+  "oolong-dahongpao": {
+   "chemistry": "摇青和氧化奠定香气的基础，炭火焙火最后将香气固定。焙火的热量使涩味成分变得柔和，并新产生烘烤香气成分。咖啡因含量中等，尽管味道浓郁，负担并不算大。",
+   "history": "大红袍是武夷岩茶的象征，已成为代表整个武夷岩茶类别的名字。传说从母树采下的茶曾以天文数字般的价格交易，这一传闻广为流传，成为展现中国茶地位的故事。如今那些母树受到保护，茶叶则由后代树制成。",
+   "sensory": "炭火焙火带来的烤谷物和可可香气与湿润岩石的气息交叠。茶汤醇厚，余韵悠长，饮后喉咙和鼻腔仍留有香气。随着冲泡次数增加，焙火香逐渐退去，甜味浮现到前面。",
+   "story": "相传明代一位赴京赶考的秀才喝了武夷山的茶后病愈，便将红色长袍披在岩石上的茶树上以表感谢。九龙窠悬崖上的六棵母树至今仍作为大红袍的源头受到保护。这是一款传说与实物同时留存的罕见茶叶。",
+   "terroir": "武夷山的红色砂岩峡谷孕育着由岩石阴影和溪谷水流形成的凉爽湿润的微气候。从岩石中渗出的矿物质和缓慢的生长造就了被称为岩韵的独特余韵。“岩香”并非比喻，而是源自产地条件的说法。"
+  },
+  "oolong-dancong": {
+   "chemistry": "摇青过程中叶缘受损，氧化开始，花香成分随之形成。氧化在中途停止，再轻焙以固定香气。咖啡因含量中等。",
+   "history": "凤凰单丛源于广东凤凰山将古树逐棵单独制茶的传统。由于每棵树的香气各不相同，逐渐形成了以香型命名的文化。在乌龙茶中，它被认为香气个性最为鲜明的一类。",
+   "sensory": "花香鲜明地升起，蜂蜜般的甜味在后面承托。末尾轻微的涩感一闪而过，随后喉咙出现甜味回返的回甘。每种香型都展现不同的面貌，如白花、栀子等。",
+   "story": "“一树一香”这句话最能说明单丛的制法。由于每棵树香气不同，茶农会记住每棵树的性格并加以处理。因此，一杯单丛近似于与某一棵特定的树相遇。",
+   "terroir": "凤凰山的高山产区云雾缭绕、昼夜温差大，使叶片长得厚实。人们认为老茶树根系深，能汲取产地的矿物质。乌岽一带的古树群是这种茶的核心。"
+  },
+  "oolong-dongding": {
+   "chemistry": "中等程度的氧化加上焙火，使涩味成分变得柔和，并产生烘烤香气。摇青时形成的花香成分在焙火后依然保留，形成复合的香气。咖啡因含量中等。",
+   "history": "冻顶乌龙被视为台湾乌龙的起点。从武夷山渡海而来的茶苗在台湾的山中获得了新的个性。中焙火的醇香味道至今仍是台湾茶文化的经典。",
+   "sensory": "兰花香与烤谷物和栗子的醇香交叠。焙火的温暖与花香的清澈取得平衡，甜味柔和地留存。即使多次冲泡，味道的核心也不动摇。",
+   "story": "相传一位考中科举的人带来了武夷山的茶苗并种下。也有民间词源说，名称来自冷得脚趾发冻的山路。两个故事共同讲述了冻顶乌龙的起源与产地。",
+   "terroir": "鹿谷的高山产区多雾，叶片长得厚实坚韧。凉爽的气温使香气保持清澈。通往山顶道路的寒冷被讲述为名称的由来。"
+  },
+  "oolong-alishan": {
+   "chemistry": "轻氧化形成花香成分，焙火较轻以守护清澈感。缓慢生长的叶片富含氨基酸，鲜味较强。咖啡因含量中等。",
+   "history": "阿里山高山乌龙是随着台湾高山茶热潮而扩展的产区的茶。高山所产茶叶的清澈成为台湾乌龙的新标准。它也是以海拔为卖点的营销原型。",
+   "sensory": "类似兰花、奶油和青苹果的香气清澈地绽放。几乎没有涩味，甜味绵长，展现出高山茶特有的洁净感。放凉后甜味更加清晰。",
+   "story": "“高山茶”一词成为指代包括阿里山在内的台湾高山产区茶叶的名称。海拔越高越珍贵的观念随着这种茶传播开来。云端之上茶园的风景将这份价值呈现在眼前。",
+   "terroir": "阿里山的高山茶园气温低，叶片生长缓慢并变得厚实。云雾经常停留，使叶片保持柔软。较大的昼夜温差奠定了鲜味和甜味的基础。"
+  },
+  "oolong-beauty": {
+   "chemistry": "茶树对叶蝉咬出的伤口作出反应，产生香气成分，随着氧化进行，那香气成熟为蜂蜜香。它的氧化程度在乌龙中较高，因此茶汤也呈红色。咖啡因含量中等。",
+   "history": "东方美人是在台湾新竹和苗栗发展起来的白毫乌龙。用被虫咬过的叶子制茶这一悖论般的起点，反而造就了世界声誉。这是台湾茶在国际舞台上获得自己名字的代表性案例。",
+   "sensory": "其特点是蜂蜜、熟透的桃子和玫瑰香气交叠的华丽香气。甜味圆润，涩味较少，既如红茶般浓郁，又不失乌龙的香气。放凉后蜂蜜香更加清晰。",
+   "story": "相传英国维多利亚女王品尝这种茶后称其为“东方美人”。在台湾它也被称为意为吹牛的“膨风茶”，据说是在被虫咬的叶子卖出高价时得名的。两个名字很好地展现了这种茶的命运。",
+   "terroir": "夏季的炎热和潮湿是小绿叶蝉活动的良好条件，而这种昆虫咬食叶片是东方美人的前提。由于这只发生在不使用农药的茶园，产地的生态系统本身就是制法的一部分。每年收成量随叶蝉活动量而大幅变化。"
+  },
+  "oolong-si-ji-chun": {
+   "chemistry": "轻氧化凸显花香成分，并将涩味保持在低水平。频繁长出的嫩叶富含香气成分。咖啡因含量中等。",
+   "history": "四季春是一个相对年轻的品种，始于一棵偶然发现的茶树。四季都能萌芽的生命力成为它的名字，又因香气好而开始广泛栽培。这是展现台湾茶品种改良活力的案例。",
+   "sensory": "类似栀子和茉莉的花香轻盈华丽地绽放。甜味柔和，涩味较少，任何人都能轻松饮用。因香气好，也用作窨香茶的茶坯。",
+   "story": "相传一棵偶然发现的茶树四季不断萌芽，因而得名。一棵树的偶然成为品种并广泛传播。意为春天来四次的名字很好地说明了这种茶的性格。",
+   "terroir": "在木栅被发现后，如今在名间一带的低山产区大量生长。在温暖气候中频繁萌芽，采收次数多。那旺盛的生长成为花香的基础。"
+  },
+  "oolong-jin-xuan": {
+   "chemistry": "在轻氧化过程中，品种特有的香气成分显现出来。牛奶般的印象被解释为香气成分的组合。咖啡因含量中等。",
+   "history": "金萱是台湾茶业改良场开发并登记的品种，是品种改良造就的乌龙。它以叶片本身散发牛奶般香气的个性闻名世界。“奶香乌龙”这一名称的流行也源于这个品种。",
+   "sensory": "类似牛奶和奶油的柔和香气与茉莉般的花香交叠。圆润的甜味包裹口腔，涩味较少。与加香产品不同，天然的奶香含蓄而持久。",
+   "story": "相传金萱这个名字来自参与开发者的母亲的名字。曾以品种编号称呼的茶由此获得了人的名字。市面上的奶香乌龙中也有加香产品，因此最好确认原料标识。",
+   "terroir": "在嘉义和南投高山地区生长的金萱香气清澈、甜味深沉。凉爽的山地气候使品种特有的奶油香更加清晰。在低海拔地区，香气的质感略有不同。"
+  },
+  "oolong-pouchong": {
+   "chemistry": "氧化在很轻的程度停止，使儿茶素的清爽感与花香成分共同保留。诀窍是缩短摇青，只奠定香气的基础。咖啡因含量中等。",
+   "history": "文山包种是在台湾北部文山一带发展起来的最轻的乌龙。用纸包裹以保存香气的方法留作了它的名字。它站在绿茶与乌龙的边界上，展现了台湾茶的多样性。",
+   "sensory": "类似兰花和栀子的花香清澈升起，留下清新的余韵。由于氧化轻，具有接近绿茶的清爽感。茶汤呈浅黄绿色，透明。",
+   "story": "用纸包茶以守护香气的故事蕴含在“包种”这个名字中。与窨香的花香包种不同，原产包种看重叶片自身的花香。这是包装方式成为茶名的罕见案例。",
+   "terroir": "坪林一带的低山产区降雨频繁、湿度高，叶片生长柔软。河流和森林形成的雾成为花香的基础。得益于温暖气候，春叶的香气华丽。"
+  },
+  "oolong-rougui": {
+   "chemistry": "摇青和氧化奠定香气的基础，炭火焙火固定香气。焙火的热量使涩味成分变得柔和，并新产生烘烤香气成分。咖啡因含量偏高，因此浓郁味道之外，提神感也很明确。",
+   "history": "武夷肉桂是武夷岩茶中与大红袍一起种植最广的品种。肉桂香成为它的名字，那香气的强烈也成为岩茶印象的代表。它是武夷山茶产业的核心品种之一。",
+   "sensory": "如肉桂和丁香般的香料香气鲜明，仿佛刺入鼻腔。炭火焙火的烤谷物香在下方承托，浓郁的甜味长久留存。随着冲泡次数增加，香料香变得柔和，甜味浮现到前面。",
+   "story": "“肉桂”这个名字来自类似肉桂树皮的香气。正如以香气得名的品种，好的肉桂以香气的鲜明度来评价。在武夷山，围绕这种香气的品评每年都在进行。",
+   "terroir": "武夷山的砂岩峡谷孕育着由岩石阴影和溪谷水流形成的凉爽湿润的微气候。从岩石中渗出的矿物质成为被称为岩韵的余韵的基础。峡谷条件增强了香气的锐利度。"
+  },
+  "black-darjeeling-first": {
+   "chemistry": "由于春摘茶的氧化较早停止，儿茶素保留相对较多，因此香气清澈、涩味轻。麝香葡萄香被解释为高海拔生长和氧化过程中形成的香气成分的组合。咖啡因含量偏高，适合作为晨茶。",
+   "history": "大吉岭是一个相对年轻的产区，始于英国殖民时期在喜马拉雅山麓种植中国茶树。即便如此，它获得了“茶中香槟”的别名，登上了世界红茶的巅峰。这是移植的茶树在新土地上获得截然不同个性的案例。",
+   "sensory": "春摘茶（第一批采摘）轻盈地绽放青葡萄、麝香葡萄和白花的香气。氧化在低程度停止，因此虽是红茶，却有接近绿茶的清澈感。涩味较少，清饮时香气最能活现。",
+   "story": "相传1835年英国接管大吉岭地区后，坎贝尔博士试种中国茶树是其开端。一个作为疗养地开发的山村成为世界知名的茶产区。至今，大吉岭这个名字仍作为地理标志受到保护。",
+   "terroir": "海拔约2000米的陡坡、喜马拉雅的雾气和较大的昼夜温差减缓了芽的生长。缓慢生长的叶片浓缩香气成分，其结果表现为麝香葡萄香。据说在平地种植同一品种不会产生这种香气。"
+  },
+  "black-assam": {
+   "chemistry": "充分氧化使儿茶素转化为茶黄素等物质，形成红色的茶汤和圆润的涩感。大叶种成分丰富，味道浓郁。咖啡因含量偏高。",
+   "history": "阿萨姆是世界最大的红茶产区，也是印度红茶产业的中心。它始于野生大叶茶树的发现，后来成为支撑英式奶茶文化的茶。传统工艺（Orthodox）是保留叶片形态的传统制茶方法。",
+   "sensory": "麦芽、蜂蜜和葡萄干般的香气中，承载着厚重的茶体。涩感扎实，即使加入牛奶，味道的核心也不会散。清饮时，会显现出干果般的甜味。",
+   "story": "发现阿萨姆野生茶树的故事，被讲述为印度茶产业的起点。那是一个转折点：原本从中国引进茶苗的计划，转变为使用当地的野生种。那些大叶，成为了今天阿萨姆红茶的个性。",
+   "terroir": "布拉马普特拉河流域的平原炎热多雨，茶叶长得大而快。河流带来的肥沃土壤是其厚重茶体的基础。低海拔的炎热阳光孕育了麦芽香。"
+  },
+  "black-nilgiri": {
+   "chemistry": "充分氧化形成红色茶汤，同时高海拔茶叶的香气成分得以保留。儿茶素转化形成圆润的涩感，香气保持清澈。咖啡因含量偏高。",
+   "history": "尼尔吉里是印度南部高原的红茶，其个性介于阿萨姆和大吉岭之间。它在名为“蓝山”的山脉中发展起来，成为南印度茶产业的中心。它也被广泛用于拼配茶和冰茶。",
+   "sensory": "柑橘和薄荷般的清爽感，叠加在柔和的麦芽香之上。涩感适中，余味干净，适合清饮。冰镇后饮用，清爽感会更加鲜明。",
+   "story": "据说，尼尔吉里这个名字来自让山峦看起来呈蓝色的树木。特别珍视冬季采摘茶叶香气的文化，也是这一产区的特点。可以说，南印度的高原补全了红茶的版图。",
+   "terroir": "高原凉爽的空气和强烈的阳光使茶叶缓慢生长。这片多桉树林的山地风景，催生了对其清爽香气的种种比喻。即使在冬季也可以采摘，因此每个季节都会呈现不同的香气。"
+  },
+  "black-nuwaraeliya": {
+   "chemistry": "在凉爽的气候下，氧化缓慢进行，因此香气成分保持细腻。儿茶素的转化平缓，涩感轻柔。咖啡因含量偏高。",
+   "history": "努沃勒埃利耶是锡兰海拔最高产区的红茶，是精致细腻的代名词。在斯里兰卡因咖啡病害而转种茶叶的历史中，它确立了高海拔茶巅峰的地位。“锡兰的香槟”这一别名，说明了它的地位。",
+   "sensory": "柑橘、白花和淡淡的薄荷香明亮而细腻地绽放。茶体轻盈，茶汤接近清澈的金黄色。不加牛奶清饮时，香气最能展现出来。",
+   "story": "据说，“锡兰的香槟”这一别名来自这款茶明亮细腻的香气。高山茶珍贵的观念，也随着这个别名传播开来。它被认为是斯里兰卡各茶产区中最优雅的味道。",
+   "terroir": "高海拔凉爽的气候和频繁的雾气减缓了芽叶的生长。缓慢生长的茶叶浓缩了香气成分，涩感也变得柔和。产区寒冷的夜晚是其清澈香气的基础。"
+  },
+  "black-uva": {
+   "chemistry": "在干燥的风中生长的茶叶，香气成分得到浓缩。充分氧化使涩感变得扎实，与清爽的香气形成对比。咖啡因含量偏高。",
+   "history": "乌沃是斯里兰卡东部山坡的红茶，以清爽的香气闻名于世。由于该产区受季风影响，香气最佳的时期十分鲜明。它是最能强烈展现锡兰红茶个性的产区。",
+   "sensory": "首先到来的是薄荷醇和桉树般的清爽感。最后，鲜明的涩感留存下来，让口腔感到清爽洁净。茶汤呈明亮的红色，旱季的茶香气越强。",
+   "story": "据说，乌沃东风时节的茶被认为是世界上最清爽的红茶。很少有地方像这一产区那样，如此契合“风造就茶的香气”这一说法。它是按季节选茶的代表性例子。",
+   "terroir": "两种季风交汇的东部山坡，在旱季会受到干燥的风吹拂。那风减缓了茶叶的生长，并凝聚了香气。高海拔与干燥空气的结合，是乌沃香气的基础。"
+  },
+  "black-dimbula": {
+   "chemistry": "充分氧化形成红色茶汤和圆润的涩感。高海拔茶叶的香气成分，叠加在麦芽般的基底之上。咖啡因含量偏高，适合清晨提神。",
+   "history": "汀布拉是锡兰红茶出口的中心产区，一直是英式早餐拼配茶的支柱。其均衡的味道长期受到拼配师的青睐。它是斯里兰卡中部高原的代表性名字。",
+   "sensory": "花香、柑橘与麦芽均匀融合，味道均衡。涩感适中，即使加入牛奶，香气依然留存。它兼具适合作为早茶的扎实感与清澈感。",
+   "story": "说汀布拉茶是英式早餐拼配茶的支柱，正是在描述它的均衡感。不偏向任何一方的味道，稳住了拼配茶的核心。特别珍视旱季茶香气的文化也一直延续至今。",
+   "terroir": "这一中高海拔产区旱季与雨季的差异鲜明，因此香气最佳的时期是确定的。凉爽的夜晚和晴朗的白天，雕琢着茶叶的香气。产区的坡地茶园有助于排水。"
+  },
+  "black-kandy": {
+   "chemistry": "充分氧化形成圆润的涩感和红色茶汤。中高海拔茶叶的香气成分，淡淡地叠加在麦芽基底之上。咖啡因含量偏高。",
+   "history": "康提是斯里兰卡茶产业开始的产区。这座岛屿从咖啡转种茶叶的转变，正是在这里全面展开。它作为锡兰红茶的起点，具有历史意义。",
+   "sensory": "柔和的麦芽香上叠加着花香，涩感很少。茶体中等，无论以何种方式饮用都很适宜。茶汤呈清澈的红色。",
+   "story": "据说，始于一个庄园的茶叶种植，扩展成了全岛的产业。康提这个名字，是铭记那个起点的标志。讲述斯里兰卡茶的历史时，它是最先被提及的产区。",
+   "terroir": "这一中高海拔产区气候温和、雨量适中，茶叶生长柔和。其条件介于高地的细腻与低地的丰盛之间。这一中间地带造就了均衡的味道。"
+  },
+  "black-keemun": {
+   "chemistry": "缓慢进行的氧化产生花香成分，并使涩感变得圆润。细细揉捻的茶叶成分均匀释放，香气持久。咖啡因含量偏高。",
+   "history": "祁门是中国红茶的代表，跻身世界著名红茶之列。它是引进福建制茶工艺、在安徽制作的相对年轻的红茶。被称为“祁门香”的独特香气，是其名声的核心。",
+   "sensory": "玫瑰、兰花和黑巧克力般的香气悠长绽放。涩感柔和，余韵绵长，即使作为红茶也给人优雅的印象。不加牛奶饮用时，香气的层次展现得最好。",
+   "story": "据说，人们引进福建的制茶工艺，在祁门制作红茶。这一尝试造就了中国红茶的新中心。其香气个性鲜明到产生了“祁门香”这一说法。",
+   "terroir": "黄山西侧的低丘气候温和、多雾，茶叶生长柔和。产区的土壤和湿度是花香的基础。细细揉捻的茶叶，蕴含着产区的细腻。"
+  },
+  "black-lapsang": {
+   "chemistry": "完全氧化使儿茶素转化为茶黄素等物质，形成红色茶汤和圆润的涩感。松枝烟气的成分渗入茶叶，形成其特有的烟熏香气。咖啡因含量偏高。",
+   "history": "正山小种被认为是世界上最早的红茶。这种始于武夷山桐木关的茶传到欧洲，成为红茶文化的种子。追溯今天英式红茶的根源，就会到达这个山村。",
+   "sensory": "松烟、焦油和干果的香气深沉而厚重。烟香背后隐藏着出人意料的甜味，即使冲泡得浓也不粗糙。这正是它长期以来作为寒冷日子里暖身之茶而受喜爱的原因。",
+   "story": "据说，明末时，人们为躲避军队而离开，茶叶在此期间氧化变红，匆忙用松木烘干，由此红茶诞生了。偶然与紧迫改变了世界茶文化。桐木关古老的制茶设施至今仍承载着这个故事。",
+   "terroir": "桐木关位于武夷山北端，是海拔高、森林幽深的山谷。周围的松林提供了干燥用的松枝，那烟气成为了这种茶的身份标志。这是产区的森林决定了制法与味道的例子。"
+  },
+  "black-jinjunmei": {
+   "chemistry": "它不经烟熏而氧化，完整保留了芽头的香气成分。嫩芽富含氨基酸，因此甜味深厚、涩感微弱。据知其咖啡因含量偏高。",
+   "history": "金骏眉是在正山小种产区仅用芽头制作的相对较新的红茶。在以烟熏闻名的产区，不用烟熏而保留花香的反转引人注目。尽管历史短暂，它却迅速跻身高端红茶之列。",
+   "sensory": "蜂蜜、白花和杏干般的香气淡淡绽放。甜味柔和而持久，几乎感觉不到涩感。茶汤接近清澈的金黄色。",
+   "story": "据说，人们仅用正山小种的芽头制作了新茶，并为其命名。金骏眉之名中的“金”，据说指的是芽头上的金色茸毛。这是在古老产区诞生新茶的例子。",
+   "terroir": "桐木关一带的高山森林幽深、多雾，芽头生长柔软。近乎野生的茶园环境是其清澈香气的基础。只选取春芽的标准，更增添了产区的珍贵。"
+  },
+  "black-dianhong": {
+   "chemistry": "长时间进行的氧化形成红色茶汤和圆润的涩感。大叶种成分丰富，同时带来浓郁的味道和甜味。咖啡因含量偏高。",
+   "history": "滇红是用云南大叶种制作的红茶，是诞生于普洱茶产区的年轻红茶。它凭借大叶的力量，以厚重甘甜的味道确立了地位。它展现了中国红茶的另一面。",
+   "sensory": "蜂蜜、李子干和麦芽般的香气厚重地袭来。混有金色芽头的茶叶，泡出丰富的甜味。茶体厚重，即使加入牛奶，其个性依然留存。",
+   "story": "据说，它是最初在凤庆制作的相对年轻的红茶。那是一个转折点：以普洱茶闻名的云南，也因红茶而得名。金色芽头显露的外观，是辨认这款茶的标志。",
+   "terroir": "云南的高山昼夜温差大、阳光强烈，使大叶种的茶叶长得厚实。这一产区有许多老茶树，其土壤是深厚味道的基础。高地的凉爽保持了香气的清澈。"
+  },
+  "black-nepal": {
+   "chemistry": "在氧化过程中，部分儿茶素会转化为形成红色和涩感的成分。高海拔生长中形成的芳香成分，即使经过这种氧化，仍会保留为花香。咖啡因含量较高，因此也适合作为早茶。",
+   "history": "尼泊尔的茶始于将从中国引进的种子种在喜马拉雅山麓。长期以来，它一直笼罩在大吉岭的阴影之下，但凭借以小农为中心的制茶，逐渐赢得了自己的名声。伊拉姆正是这一变化中心产区。",
+   "sensory": "花香和青葡萄的清爽感先出现，随后是淡淡的麝香葡萄气息。茶汤轻盈，适合清饮，余韵干净。加入牛奶很容易掩盖香气，因此更适合直接饮用。",
+   "story": "伊拉姆茶往往出自小农户之手，而非大型茶园。由于采摘和制作规模较小，味道可能因年份和农户而有所差异。这种差异本身，正是喜爱小农茶的人眼中的魅力所在。",
+   "terroir": "伊拉姆是与大吉岭接壤的高山地带，雾气和较大的昼夜温差使茶叶生长缓慢。倾斜的茶园与森林形成的湿润空气使香气保持清澈。即使同在喜马拉雅山麓，尼泊尔一侧的茶叶也往往显得更轻盈、更清爽。"
+  },
+  "black-kenya": {
+   "chemistry": "经CTC工艺细碎碾压的茶叶表面积大，成分能迅速浸出。氧化形成的茶红素类成分带来深邃的色泽和茶体。咖啡因含量较高。",
+   "history": "英国人引入茶树后，肯尼亚茶业围绕出口红茶迅速发展。赤道高地的条件使全年采摘成为可能，CTC工艺也支撑了这种速度。如今，肯尼亚已成为世界红茶市场的重要支柱。",
+   "sensory": "深红色的茶汤中，麦芽的醇香与强烈的涩感交叠。即使加入牛奶，味道也不会垮掉，因此常被用作奶茶基底。短时间冲泡清爽，长时间冲泡则厚重的力量更为突出。",
+   "story": "肯尼亚茶大多作为茶包和拼配原料运往世界各地。它常常在不知名的情况下被拼配，却是负责英式拼配茶色泽与力量的幕后主角。以产地之名遇到的肯尼亚叶茶，则展现了这一产业的另一面。",
+   "terroir": "东非大裂谷的高海拔同时带来赤道强烈的阳光和凉爽的夜晚。火山土壤和规律的降雨使茶叶长得厚实有力。这种力量表现为浓郁的汤色和鲜明的涩感。"
+  },
+  "black-ruby18": {
+   "chemistry": "大叶种往往多酚含量较高，因此氧化后色泽和涩感会加深。该品种特有的芳香成分与氧化相遇，形成类似肉桂和肉豆蔻的印象。咖啡因含量较高。",
+   "history": "日月潭红玉是台湾茶叶改良研究孕育出的品种茶。它将野生山茶与阿萨姆系统杂交，在保留大叶种力量的同时获得了独特的香气。这是台湾红茶以品种名闻名世界的代表性例子。",
+   "sensory": "酷似薄荷与肉桂的清凉与温暖香气同时掠过。汤色浓郁，茶体厚实，余韵悠长。即使加入牛奶，其香料般的个性也不易消失。",
+   "story": "“红玉”之名既包含红色的汤色，也包含珍贵品种之意。它在研究所和产地经过长期打磨后才进入市场。这款茶展现了一个品种成为产地招牌所需的时间。",
+   "terroir": "日月潭一带拥有湖泊与群山形成的湿润空气和适中的海拔。大叶种叶片厚实、内含物丰富，能够承受长时间氧化。湖畔的雾气有助于保持叶片柔嫩。"
+  },
+  "dark-sheng": {
+   "chemistry": "杀青之后，微生物和氧气的缓慢作用仍在继续，儿茶素逐渐转化为其他成分。这种后发酵使涩感变得柔和，香气更加深邃。储存环境的温度和湿度决定了化学变化的速度。",
+   "history": "普洱生茶是产于云南、运往西藏和东南亚的贸易茶。压制成饼的形态是长途运输的智慧，人们也在这一过程中发现了陈化带来的滋味。清代时，它还曾作为贡茶进献。",
+   "sensory": "年轻的生茶青涩、涩感鲜明，但随着岁月流逝，会陈化出干果、蜂蜜、红枣和药材般的香气。据说老生茶有着打开旧木抽屉般的气息。即使是同一饼茶，每年也会呈现不同的面貌。",
+   "story": "普洱茶既是饮用的茶，也一直作为收藏陈化的资产进行交易。好年份的茶饼在拍卖会上拍出高价也并不罕见。然而茶人长期以来也告诫，这种价值最终必须由滋味来证明。",
+   "terroir": "云南的高山汇聚了较大的昼夜温差、强烈的阳光和古老的茶树。被称为古树茶的老树茶叶，人们认为因其根系深而能吸收矿物质。各村寨的味道各不相同，因此产地名称本身就成了品质的语言。"
+  },
+  "dark-shou": {
+   "chemistry": "在渥堆过程中，微生物、热量和水分共同作用，使儿茶素转化为其他成分。这种变化减少了涩感，形成深邃的汤色和泥土般的香气。咖啡因含量适中。",
+   "history": "普洱熟茶诞生于缩短生茶长期陈化所需时间的尝试。随着被称为渥堆的人工后发酵方法确立，熟茶成为一个独立的分支。这是将等待之茶转变为日常之茶的转折点。",
+   "sensory": "酷似湿土、红枣和蘑菇的香气柔和地散开。几乎没有涩感，口感顺滑。即使多次冲泡，甜味也往往能长时间延续。",
+   "story": "熟茶从一开始就以易于饮用的滋味为目标制作。它始于模仿生茶的岁月陈化，但如今许多人寻找的是熟茶独有的柔和。其形态也多种多样，包括压制的茶饼、散茶和小沱茶。",
+   "terroir": "云南的高山有着较大的昼夜温差和古老的茶树。大叶种茶叶内含物丰富，能够承受漫长的后发酵过程。产地的湿度和温度左右着渥堆的速度与香气。"
+  },
+  "dark-anhua": {
+   "chemistry": "在渥堆和缓慢干燥过程中，微生物的作用改变成分并减少涩感。烟的成分渗入茶叶，形成烟熏香气。咖啡因含量适中。",
+   "history": "安化黑茶是从运往边疆地区的边茶传统中成长起来的茶。湖南安化作为这一贸易的中心，发展了黑茶制作。千两茶等大型形态展现了运输与储存的智慧。",
+   "sensory": "松烟以及红枣、药材般的香气浓郁交叠。茶体厚重，但涩感被梳理得柔和。冲泡越久，甜味越向前显现。",
+   "story": "千两茶被做成大到需要人抬着搬运的柱状形态。这种尺寸原样展现了贸易时代的运输方式。如今，这种形态本身已成为安化黑茶的象征。",
+   "terroir": "安化的产茶山区森林茂密、潮湿，茶叶长得厚实。松树众多的环境与用烟熏干的传统干燥方式相连。这是产地的树木与气候成为制法一部分的例子。"
+  },
+  "dark-liubao": {
+   "chemistry": "经过摊晾和渥堆，儿茶素发生变化，涩感减少，深邃的色泽形成。在竹篓中的陈化使微生物的作用缓慢延续。咖啡因含量适中。",
+   "history": "六堡茶是产于广西、经广州运往香港和东南亚的贸易茶。用竹篓运输和储存的方式成为其滋味的一部分。它随着华人社会的茶楼文化一同传播开来。",
+   "sensory": "酷似蘑菇和槟榔的香气与柔和的甜味交叠。汤色深邃，口感圆润。陈年的六堡茶还会增添药材般的深度。",
+   "story": "六堡茶作为在香港茶楼配点心饮用的茶而为人熟悉。它作为放在油腻食物旁的浓茶这一角色长期延续。它也是一款先因饮用城市的文化、而非产地而为人所知的茶。",
+   "terroir": "六堡一带气候炎热潮湿，茶叶生长迅速。竹篓内的湿度和空气使后发酵缓慢延续。储存环境本身，可以说是风土的延伸。"
+  },
+  "dark-cheongtaejeon": {
+   "chemistry": "蒸过的茶叶被压制储存期间，微生物和氧气的缓慢作用改变其成分。这种后发酵减少涩感，形成深邃的香气。咖啡因含量适中。",
+   "history": "青苔钱是过去在长兴和康津一带制作的钱币形状的茶。它一度中断传承，后来通过当地的复原努力重新开始制作。它被视为复兴韩国黑茶传统的例子。",
+   "sensory": "酷似泥土、药材和红枣的温暖香气散开。涩感很少，茶体柔和延续。煮着喝时，甜味往往会进一步加深。",
+   "story": "钱币形状酷似古代货币，与青苔钱这一名称相连。中央的孔也是便于穿起来储存的形态。复原的青苔钱已成为宣传当地茶文化的象征。",
+   "terroir": "长兴的低山和南海的湿润空气使茶叶柔和生长。压制成的茶块在储存中缓慢接触空气并陈化。当地气候决定发酵的速度。"
+  },
+  "dark-fuzhuan": {
+   "chemistry": "在渥堆和发花过程中，微生物缓慢改变儿茶素等茶叶成分，减少涩感，形成圆润的滋味。黄色的金花是参与这种发酵的真菌留下的痕迹，与香气的柔和相连。咖啡因仍然存在，浓饮会有提神感。",
+   "history": "茯砖茶始于陕西泾阳，曾是运往西北边疆的贸易茶。砖块状的压制形态有利于长途运输和储存，并与游牧地区的饮食生活深深交织。如今，它也在原料产地湖南安化制作，被视为黑茶的代表。",
+   "sensory": "酷似蘑菇、谷物和干土的香气沉稳地铺展。几乎没有涩感，圆润的甜味久久留存，即使久煮也不会变得粗糙。据说金花越多的茶，香气越醇和，甜味越鲜明。",
+   "story": "茯砖茶的“茯”字被解读为招来福气，因此也一直深受喜爱，常用作礼品。掰开茶砖，查看金花密布的横截面，是挑选这款茶的乐趣之一。珍视长有真菌的茶的文化，很好地展现了这款茶的特性。",
+   "terroir": "原料叶来自安化产区，但金花绽放的发花过程由温暖潮湿的烘房环境决定。也就是说，这款茶的风土不仅包括茶园，还包括真菌生长房间的温度和湿度。即使是同样的茶叶，发花良好的茶砖香气也明显更柔和。"
+  },
+  "green-genmaicha": {
+   "chemistry": "由于混入了炒制糙米，茶叶比例减少，咖啡因和儿茶素的刺激也随之降低。糙米中的淀粉受热变化，散发出香脆的芳香成分。因此它适合轻松地喝上几杯。",
+   "history": "玄米茶是混入炒制糙米的日本平民茶。珍惜少量茶叶的生活智慧，凝固成了独特的滋味。如今，它作为享受这种香脆本身的茶而深受喜爱。",
+   "sensory": "酷似锅巴和爆米花的香脆感先出现，其下铺展着青草香。涩感被糙米的甜味压下，显得柔和。与餐食一同饮用时，能与米饭的香气自然相连。",
+   "story": "据说江户时代的平民为了节省茶叶而混入糙米。始于贫穷智慧的拼配，反而创造出了有个性的滋味。爆开的糙米粒看起来像爆米花，也是这款茶的乐趣之一。",
+   "terroir": "玄米茶的土地分为两处：茶园和稻田。煎茶叶来自日本各产区，糙米则承载着稻作的丰饶。两种原料的相遇，就是这款茶的风土。"
+  },
+  "blend-masala": {
+   "chemistry": "牛奶蛋白与红茶中的涩味成分结合，减轻口腔的收敛感。香料中的挥发性成分在煮制过程中溶入水和脂肪，形成香气的层次。它的咖啡因含量较高，适合用来唤醒清晨或午后的活力。",
+   "history": "马萨拉茶是一种煮制的茶，随着红茶在印度成为日常饮品而扎根下来。街头和火车站的茶贩（chaiwallah）以各自的配方供应它，它已成为一种因地区和店铺而味道各异的生活文化。加入香料的做法，可以看作印度古老的饮品传统与红茶文化的相遇。",
+   "sensory": "生姜的辛辣和小豆蔻的清新香气率先升起，牛奶圆润的质感在下方托底。加入糖后，香料的锋芒变得柔和，红茶的涩味退到背景之中。放凉后香气会变得沉重，因此趁热饮用为佳。",
+   "story": "在印度，递上一杯茶就如同迎接客人。用小玻璃杯或陶杯盛着站着喝的景象，是每个城市都熟悉的画面。即使同名，每家店也有自己的秘方，据说常客会寻找符合自己口味的茶贩。",
+   "terroir": "作为基底的阿萨姆炎热潮湿的低地，赋予茶叶强劲的茶体和麦芽感。在此之上，又叠加了生姜、小豆蔻、肉桂等生长于温暖气候的香料。一杯之中，汇聚了印度平原、山地和干燥土地的食材。"
+  },
+  "blend-earlgrey": {
+   "chemistry": "从佛手柑皮中提取的精油是香气的核心，其成分与红茶的涩味相遇，营造清爽的印象。由于基底是红茶，咖啡因含量较高。香气会随时间消散，因此趁新鲜时饮用为佳。",
+   "history": "伯爵茶于19世纪30年代在英国商品化，成为世界上最著名的加香红茶。它不是以某个产地命名，而是以拼配和香气命名的茶，因此是近代茶产业创造的新茶类。它也是象征下午茶文化的味道。",
+   "sensory": "佛手柑的柑橘与花香率先绽放，红茶的茶体在下方托底。它的香气浓郁，即使加入牛奶也能保持个性，加入柠檬则香气更加清晰。各品牌的拼配不同，同名之下可能遇见完全不同的茶汤。",
+   "story": "据说查尔斯·格雷伯爵喜爱他从中国收到的一款香茶，伦敦的一位茶商复刻了那种味道并将其做成商品。伯爵的名字成为一种茶的类别名称，不是商标的结果，而是品味的结果。时至今日，伯爵茶不属于任何人，却又是所有人的茶。",
+   "terroir": "伯爵茶的风土分属两地。基底红茶来自印度、斯里兰卡和中国的产区，而香气的主角佛手柑则生长在意大利卡拉布里亚的阳光下。这是一款跨越大陆的食材在一杯中相遇的茶。"
+  },
+  "blend-englishbreakfast": {
+   "chemistry": "完全氧化茶叶的成分混合在一起，形成深浓的茶汤色和强劲的涩味。牛奶蛋白与涩味成分结合，使质感柔和。它的咖啡因含量较高，适合作为晨茶。",
+   "history": "英式早餐茶是在英国早餐桌上确立地位的浓郁拼配茶。将阿萨姆、锡兰、祁门等多个产区的茶叶混合以保持味道稳定的做法逐渐定型。它是工业时代茶文化创造的标准味道。",
+   "sensory": "麦芽、蜂蜜和干果的香气浓郁地层叠。即使加入牛奶味道也不会垮掉，因此与早餐很相配。加入糖后，涩味会变得圆润。",
+   "story": "在英国，人们常因晨茶的浓淡而口味分歧。先加牛奶还是后加牛奶的争论，也与这款茶一起延续了很久。这是一杯日常茶成为文化话题的例子。",
+   "terroir": "阿萨姆的低地带来麦芽香和茶体，锡兰的高地带来清爽，祁门则添上蜂蜜般的香气。将不同的风土拼配在一起，使任何一方都不占主导。拼配本身就是设计风土的工作。"
+  },
+  "blend-jasmine": {
+   "chemistry": "在窨制过程中，茉莉的挥发性香气成分被吸附到茶叶上。绿茶的儿茶素和氨基酸在香气之下构成味道的骨架。咖啡因含量适中。",
+   "history": "茉莉花茶是随着将花香转移到茶叶上的窨制技法发展而确立的加香茶。它在福建得到很大发展，成为代表中国的香茶。这是同时处理花与茶的精细制茶传统。",
+   "sensory": "甜美的白花香率先散开，绿茶的鲜味在后面托底。涩味柔和地铺在下方，使香气久久留存。放凉后，花香感觉更加清晰。",
+   "story": "“茉莉花”是茉莉的中文名称，也作为歌名广为人知。转移花香的工作在夜间花开时进行，因此也是一场与时间的赛跑。一杯茶的香气背后，是彻夜不停的手工劳作。",
+   "terroir": "茉莉是在夏夜香气最为浓郁的花，适宜在温暖气候中生长。绿茶叶是善于承接这份香气的清澈基底。这是一款需要花期与茶叶采收相契合的茶。"
+  },
+  "blend-hongkong": {
+   "chemistry": "在反复过滤冲泡的过程中，成分被浓缩，涩味和颜色加深。淡奶中的脂肪和蛋白与涩味成分结合，使质感柔和。咖啡因含量较高。",
+   "history": "港式拼配茶是英式奶茶在香港茶餐厅中演变后确立的茶。将锡兰红茶浓泡并加入无糖淡奶的做法成为定式。这是西方茶文化与香港餐饮文化相遇的结果。",
+   "sensory": "在浓红茶的涩味之上，叠加了淡奶圆润的甜味和厚重的质感。香气沉稳，余韵悠长。冷饮时，甜味与涩味的对比更加清晰。",
+   "story": "“丝袜奶茶”的别名据说来自滤网的形状。茶餐厅的师傅一直将茶叶拼配和冲泡时间作为店铺的秘方守护着。这是一杯象征香港日常风景的茶。",
+   "terroir": "作为基底的锡兰红茶同时具备斯里兰卡高地的清爽与茶体。将多个等级的茶叶拼配，使香气即使在浓郁浓度下也不会垮掉。这是产区茶叶被重新设计为城市味道的例子。"
+  },
+  "fruit-yuja": {
+   "chemistry": "柚子皮中的精油成分构成香气的核心。在蜂蜜中腌制期间，糖分与酸混合，味道变得柔和。它不含咖啡因。",
+   "history": "柚子茶是将南海岸的柚子连皮用蜂蜜腌制而成的冬季茶。它源于保存的智慧——将香气浓郁的水果长久保存享用。如今它被称为代表韩国冬季的水果茶。",
+   "sensory": "柑橘皮的清新香气和明快的酸味率先到来。蜂蜜的甜味圆润地包裹酸味，余韵悠长。果皮的微苦为结尾收束。",
+   "story": "柚子香气浓郁，因此常以茶或柚子酱的形式享用，而非直接吃果实。冬季制作柚子酱是为季节做准备的家务之一。一罐柚子酱能陪伴整个冬天的茶桌。",
+   "terroir": "高兴和莞岛的海风与温和气候，使柚子皮的香气更加浓郁。晚秋成熟的果实酸度与香气平衡良好。由于连皮一起使用，产地的条件会直接体现在香气中。"
+  },
+  "fruit-omija": {
+   "chemistry": "五味子的酸味来自有机酸，红色来自花青素类成分。在热水中涩味可能变强，因此采用冷水冲泡的方法。它不含咖啡因。",
+   "history": "五味子茶是将红色果实腌制或冲泡饮用的韩国传统饮品。正如其“五种味道”的名字所示，它以味道的复杂性而闻名。它既作为夏季花菜（水果潘趣）享用，也作为冬季茶饮用。",
+   "sensory": "酸味率先到来，叠加着甜味以及淡淡的苦味、咸味和辛辣的韵味。茶汤红而清澈，赏心悦目。冷饮时酸味更加清晰。",
+   "story": "五味子这个名字意为兼具五种味道。数味道的乐趣总是伴随着对这款茶的介绍。它成为在一杯中寻找味道层次的体验。",
+   "terroir": "闻庆和旌善的山区气候凉爽，适宜五味子变红成熟。挂在藤上的果实在昼夜温差中积累酸味和甜味。秋季收获的果实经干燥或腌制后长久保存。"
+  },
+  "herb-ssanghwa": {
+   "chemistry": "各药材的成分在煎煮过程中溶入水中，形成复杂的味道。甘草的甜味成分调和整体的苦味。由于不是茶树叶，因此不含咖啡因。",
+   "history": "双和茶是延续韩方茶传统的饮品，由多种药材煎煮而成。在茶房文化中，它以浮着蛋黄的模样广为人知。这是一款药材组合本身就是味道设计的茶。",
+   "sensory": "药材的苦味和甜味深沉厚重地层叠。肉桂和生姜温暖的香气在后面托底。加入蜂蜜或枣酱，苦味会变得圆润。",
+   "story": "双和茶常被谈起为疲惫的日子里会寻找的饮品。在茶房中浮着蛋黄端上桌的景象，展现了一个时代的茶馆文化。如今它是在韩方茶咖啡馆中再次遇见的味道。",
+   "terroir": "白芍、熟地黄、黄芪、当归等各药材生长的土地和加工方式各不相同。经过干燥和蒸制的材料在一口锅中相遇。它具有汇聚多个产地材料的拼配性质。"
+  },
+  "herb-barley": {
+   "chemistry": "烘炒过程中形成的香气成分造就了香醇的味道。大麦的淀粉和糖分添上淡淡的甜味。它不含咖啡因。",
+   "history": "大麦茶是将炒过的带壳大麦煮制后像水一样饮用的韩国日常饮品。它延续了将谷物作为饮品享用的悠久习惯。它是餐馆和家庭餐桌上最熟悉的茶。",
+   "sensory": "炒谷物的香醇气息率先到来，回味干净。涩味和苦味很少，适合佐餐饮用。放凉冷饮时，更添清凉感。",
+   "story": "大麦茶曾是煮好放凉、存放着全天饮用的饮品。夏季冰箱里的大麦茶壶是熟悉的景象。它与其说是茶，不如说占据了水的位置。",
+   "terroir": "大麦是即使在凉爽气候中也能茁壮生长的谷物，在全国各地都有栽培。烘炒程度不同，颜色和香醇感也不同。由于材料常见，烘炒技术决定了味道的差异。"
+  },
+  "herb-ginger": {
+   "chemistry": "生姜的辛辣来自姜辣素等成分。加热后，这些成分发生变化，辛辣的性质也随之改变。由于不是茶树叶，因此不含咖啡因。",
+   "history": "生姜茶是将生姜用蜂蜜腌制或煎煮饮用的韩国和中国传统饮品。曾用作香料和药材的生姜，确立为日常茶。它是冬季尤其常被寻找的味道。",
+   "sensory": "辛辣刺激舌头，蜂蜜的甜味在后面将其包裹。香气温暖，余韵中留有热感。加入柠檬，会叠加清新的明快感。",
+   "story": "生姜茶常被谈起为感觉要感冒时寻找的饮品。每家切姜的厚度和蜂蜜比例不同，味道也各异。它是与冬季厨房熟悉景象相连的茶。",
+   "terroir": "生姜的根茎在温暖潮湿的土壤中长得粗壮。辛辣的强度随收获时期而不同。用蜂蜜腌制后，香气变得柔和，也更易保存。"
+  }
+ }
+};
