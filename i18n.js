@@ -11922,6 +11922,29 @@ window.TEAFaiI18N = (function () {
     "exam.qPairing": "以下邊項食物配搭啱{name}?",
     "exam.qCaffeine": "一杯{name}大約有幾多咖啡因?"
   };
+  /* ── 2026-12-11 V54: 떼루아·이름의 유래를 잎차 데이터에서 추출 출제 ── */
+  var V54 = {
+    "ko": {"exam.qTerroir": "{name}의 떼루아 설명으로 맞는 것은?", "exam.qNameOrigin": "{name} 이름의 유래로 맞는 것은?"},
+    "en": {"exam.qTerroir": "Which description fits the terroir of {name}?", "exam.qNameOrigin": "Which account explains the name of {name}?"},
+    "zh-CN": {"exam.qTerroir": "以下哪项是{name}的风土说明?", "exam.qNameOrigin": "以下哪项是{name}名字的由来?"},
+    "zh-TW": {"exam.qTerroir": "以下哪項是{name}的風土說明?", "exam.qNameOrigin": "以下哪項是{name}名字的由來?"},
+    "ja": {"exam.qTerroir": "{name}のテロワールの説明として正しいのは?", "exam.qNameOrigin": "{name}の名前の由来として正しいのは?"},
+    "hi": {"exam.qTerroir": "{name} के टेरोइर का सही विवरण कौन सा है?", "exam.qNameOrigin": "{name} के नाम की उत्पत्ति का सही विवरण कौन सा है?"},
+    "th": {"exam.qTerroir": "ข้อใดคือคำอธิบายเทอร์รัวร์ของ{name}?", "exam.qNameOrigin": "ข้อใดคือที่มาของชื่อ{name}?"},
+    "vi": {"exam.qTerroir": "Mô tả nào đúng về terroir của {name}?", "exam.qNameOrigin": "Giải thích nào đúng về nguồn gốc tên {name}?"},
+    "ar": {"exam.qTerroir": "أي وصف يناسب تربة {name} ومناخه؟", "exam.qNameOrigin": "أي شرح يفسر أصل اسم {name}؟"},
+    "ind": {"exam.qTerroir": "Deskripsi mana yang cocok untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana yang menerangkan asal nama {name}?"},
+    "tur": {"exam.qTerroir": "{name} için terroir açıklaması hangisidir?", "exam.qNameOrigin": "{name} adının kökenini açıklayan hangisidir?"},
+    "es": {"exam.qTerroir": "¿Qué descripción encaja con el terruño de {name}?", "exam.qNameOrigin": "¿Qué explicación da el origen del nombre de {name}?"},
+    "fr": {"exam.qTerroir": "Quelle description convient au terroir de {name} ?", "exam.qNameOrigin": "Quelle explication donne l'origine du nom de {name} ?"},
+    "ms": {"exam.qTerroir": "Penerangan mana sesuai untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana menerangkan asal nama {name}?"},
+    "ru": {"exam.qTerroir": "Какое описание подходит к терруару {name}?", "exam.qNameOrigin": "Какое объяснение раскрывает происхождение названия {name}?"},
+    "de": {"exam.qTerroir": "Welche Beschreibung passt zum Terroir von {name}?", "exam.qNameOrigin": "Welche Erklärung gibt die Herkunft des Namens {name} an?"}
+  };
+  var YUE27 = {
+    "exam.qTerroir": "以下邊項係{name}嘅風土說明?",
+    "exam.qNameOrigin": "以下邊項係{name}個名嘅由來?"
+  };
   var VDE = {
  "de": {
   "a11y.delete": "Notiz zu {name} löschen",
@@ -12685,7 +12708,7 @@ window.TEAFaiI18N = (function () {
   "weekday.wed": "Mi"
  }
 };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, VDE];
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -12725,6 +12748,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE24) merged[k] = YUE24[k];
       for (k in YUE25) merged[k] = YUE25[k];
       for (k in YUE26) merged[k] = YUE26[k];
+      for (k in YUE27) merged[k] = YUE27[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
