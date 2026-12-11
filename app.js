@@ -2405,7 +2405,7 @@
     renderQuiz();
   }
 
-  /* ───────── 차 지식 퀴즈 (문제집) — 차 백과·용어사전 데이터로 매번 새로 출제, 모두 이용 가능 ───────── */
+  /* ───────── 차 지식 퀴즈 (문제집) — 10개 카테고리 순서대로 한 문제씩, 모두 이용 가능 ───────── */
   var examState = { list: [], idx: 0, score: 0, picked: -1 };
 
   function examShuffle(a) {
@@ -2428,6 +2428,289 @@
     return { choices: opts, answer: opts.indexOf(correct) };
   }
 
+  /* 2026-12-11 CHOI 재편성: 아래 10개 카테고리 순서대로 한 문제씩, 총 10문제 */
+  var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat3", "exam.cat4", "exam.cat5",
+    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat9", "exam.cat10"];
+
+  /* 데이터로 만들 수 없는 카테고리(이름의 유래·입문 코스·차 상식)는 고정 문제은행에서
+     하나를 골라 출제합니다. 없는 언어는 영어 본문으로 내려갑니다. */
+  var EXAM_BANK = {
+    cat3: [
+      {
+        stem: { ko: "대홍포(大紅袍)라는 이름은 어떤 전설에서 왔을까요?",
+          en: "Where does the name Da Hong Pao (\u201cBig Red Robe\u201d) come from?",
+          "zh-CN": "大红袍这个名字来自什么传说?", "zh-TW": "大紅袍這個名字來自什麼傳說?",
+          ja: "大紅袍という名前はどんな伝説から来たでしょう?" },
+        choices: [
+          { ko: "차로 병이 나은 관리가 고마움으로 붉은 관복을 차나무에 걸었다는 이야기",
+            en: "An official cured by the tea draped his red robe over the tea bushes in thanks",
+            "zh-CN": "官员喝茶病愈后,感激地把红色官袍披在茶树上",
+            "zh-TW": "官員喝茶病癒後,感激地把紅色官袍披在茶樹上",
+            ja: "茶で病が治った役人が感謝に赤い官服を茶の木に掛けたという話" },
+          { ko: "찻잎이 가을이면 붉게 물든다는 데서",
+            en: "The leaves turn red in autumn",
+            "zh-CN": "茶叶到了秋天会变红", "zh-TW": "茶葉到了秋天會變紅",
+            ja: "茶葉が秋に赤く染まることから" },
+          { ko: "황제가 붉은 비단으로 포장해 하사했다는 데서",
+            en: "The emperor gifted it wrapped in red silk",
+            "zh-CN": "皇帝用红绸包装后赏赐", "zh-TW": "皇帝用紅綢包裝後賞賜",
+            ja: "皇帝が赤い絹で包んで下賜したことから" },
+          { ko: "탕색이 붉은 옷감처럼 진하다는 데서",
+            en: "Its liquor is as deep red as cloth",
+            "zh-CN": "茶汤红得像布料", "zh-TW": "茶湯紅得像布料",
+            ja: "水色が赤い布のように濃いことから" }
+        ],
+        answer: 0,
+        explain: { ko: "무이산 암차 대홍포의 이름은 붉은 관복 전설에서 왔습니다.",
+          en: "The Wuyi rock tea Da Hong Pao takes its name from the red-robe legend.",
+          "zh-CN": "武夷岩茶大红袍的名字来自红袍传说。", "zh-TW": "武夷岩茶大紅袍的名字來自紅袍傳說。",
+          ja: "武夷岩茶・大紅袍の名は赤い官服の伝説から来ています。" }
+      },
+      {
+        stem: { ko: "동방미인(東方美人)이라는 이름은 어떻게 붙었을까요?",
+          en: "How did Dong Fang Mei Ren (\u201cOriental Beauty\u201d) get its name?",
+          "zh-CN": "东方美人这个名字是怎么来的?", "zh-TW": "東方美人這個名字是怎麼來的?",
+          ja: "東方美人という名前はどう付いたでしょう?" },
+        choices: [
+          { ko: "영국 빅토리아 여왕이 맛보고 동방의 미인이라 칭찬했다는 이야기",
+            en: "Queen Victoria tasted it and praised it as an \u201cOriental Beauty\u201d",
+            "zh-CN": "英国维多利亚女王品尝后称赞它是\u201c东方美人\u201d",
+            "zh-TW": "英國維多利亞女王品嚐後稱讚它是\u201c東方美人\u201d",
+            ja: "英国ヴィクトリア女王が味わい「東方の美人」と称えたという話" },
+          { ko: "잎 모양이 미인의 눈썹을 닮아서",
+            en: "The leaf looks like a beauty\u2019s eyebrow",
+            "zh-CN": "茶叶形状像美人的眉毛", "zh-TW": "茶葉形狀像美人的眉毛",
+            ja: "葉の形が美人の眉に似ているから" },
+          { ko: "대만 미인 대회에서 우승한 사람이 만들던 차라서",
+            en: "It was made by a Taiwanese beauty-pageant winner",
+            "zh-CN": "它是台湾选美冠军做的茶", "zh-TW": "它是台灣選美冠軍做的茶",
+            ja: "台湾のミスコン優勝者が作っていた茶だから" },
+          { ko: "탕색이 화장한 얼굴처럼 붉어서",
+            en: "Its liquor is red like made-up cheeks",
+            "zh-CN": "茶汤红得像上了妆的脸", "zh-TW": "茶湯紅得像上了妝的臉",
+            ja: "水色が化粧した顔のように赤いから" }
+        ],
+        answer: 0,
+        explain: { ko: "소록엽선이 문 잎으로 만드는 대만 우롱, 동방미인의 이름 유래입니다.",
+          en: "The name story of the Taiwanese oolong made from leafhopper-bitten leaves.",
+          "zh-CN": "这是用小绿叶蝉咬过的叶子做的台湾乌龙的名字由来。",
+          "zh-TW": "這是用小綠葉蟬咬過的葉子做的台灣烏龍的名字由來。",
+          ja: "ウンカに噛まれた葉で作る台湾烏龍、東方美人の名の由来です。" }
+      },
+      {
+        stem: { ko: "철관음(鐵觀音) 이름 속 \u2018관음\u2019은 무엇을 가리킬까요?",
+          en: "In Tie Guan Yin (\u201cIron Goddess of Mercy\u201d), what does \u201cGuan Yin\u201d refer to?",
+          "zh-CN": "铁观音名字中的\u201c观音\u201d指什么?", "zh-TW": "鐵觀音名字中的\u201c觀音\u201d指什麼?",
+          ja: "鉄観音の名の「観音」は何を指すでしょう?" },
+        choices: [
+          { ko: "관음보살과 인연이 있다는 전설에서 온 이름",
+            en: "A legend linking the tea to Guanyin, the bodhisattva of compassion",
+            "zh-CN": "与观音菩萨有缘的传说", "zh-TW": "與觀音菩薩有緣的傳說",
+            ja: "観音菩薩と縁があるという伝説から" },
+          { ko: "잎을 말면 관음상 모양이 되어서",
+            en: "The rolled leaf looks like a Guanyin statue",
+            "zh-CN": "茶叶卷起来像观音像", "zh-TW": "茶葉捲起來像觀音像",
+            ja: "葉を丸めると観音像の形になるから" },
+          { ko: "관음이라는 마을에서 처음 만들어서",
+            en: "It was first made in a village called Guanyin",
+            "zh-CN": "它最初产于一个叫观音的村子", "zh-TW": "它最初產於一個叫觀音的村子",
+            ja: "観音という村で最初に作られたから" },
+          { ko: "차 상인이 관음이라는 법명을 써서",
+            en: "The tea merchant used Guanyin as a dharma name",
+            "zh-CN": "茶商用了观音这个法名", "zh-TW": "茶商用了觀音這個法名",
+            ja: "茶商が観音という法名を使っていたから" }
+        ],
+        answer: 0,
+        explain: { ko: "철처럼 무겁고 관음보살의 인연이 있다는 전설이 이름에 담겼습니다.",
+          en: "Heavy as iron, with a legend tying it to Guanyin.",
+          "zh-CN": "重如铁,又与观音菩萨有缘的传说,都藏在名字里。",
+          "zh-TW": "重如鐵,又與觀音菩薩有緣的傳說,都藏在名字裡。",
+          ja: "鉄のように重く、観音菩薩との縁の伝説が名に込められています。" }
+      }
+    ],
+    cat9: [
+      {
+        stem: { ko: "녹차를 우릴 때 물 온도는 어떻게 하는 게 좋을까요?",
+          en: "What water temperature suits green tea?",
+          "zh-CN": "泡绿茶的水温怎样好?", "zh-TW": "泡綠茶的水溫怎樣好?",
+          ja: "緑茶を淹れる湯温はどうするのがよいでしょう?" },
+        choices: [
+          { ko: "끓인 물을 조금 식혀 70~80℃ 안팎으로",
+            en: "Let boiled water cool to about 70\u201380\u00b0C",
+            "zh-CN": "把开水晾到70~80℃左右", "zh-TW": "把開水晾到70~80℃左右",
+            ja: "沸かした湯を少し冷まし70〜80℃ほどに" },
+          { ko: "팔팔 끓는 100℃ 물을 바로",
+            en: "Pour boiling 100\u00b0C water straight on",
+            "zh-CN": "直接用100℃沸水", "zh-TW": "直接用100℃沸水",
+            ja: "沸騰した100℃の湯をそのまま" },
+          { ko: "미지근한 40℃ 물로 오래",
+            en: "Use lukewarm 40\u00b0C water for a long time",
+            "zh-CN": "用40℃温水久泡", "zh-TW": "用40℃溫水久泡",
+            ja: "40℃のぬるま湯で長く" },
+          { ko: "얼음물에 잎을 넣어",
+            en: "Put the leaves in ice water",
+            "zh-CN": "把茶叶放进冰水", "zh-TW": "把茶葉放進冰水",
+            ja: "氷水に葉を入れて" }
+        ],
+        answer: 0,
+        explain: { ko: "녹차는 너무 뜨거운 물에서 쓴맛과 떫음이 강해집니다. 70~80℃가 기본입니다.",
+          en: "Water that is too hot makes green tea bitter; 70\u201380\u00b0C is the basics.",
+          "zh-CN": "水太烫绿茶会苦涩,70~80℃是基本。", "zh-TW": "水太燙綠茶會苦澀,70~80℃是基本。",
+          ja: "熱すぎる湯では緑茶の苦渋みが強くなります。70〜80℃が基本です。" }
+      },
+      {
+        stem: { ko: "차를 우리기 전에 다구를 뜨거운 물로 데우는 이유는?",
+          en: "Why warm the teaware with hot water before brewing?",
+          "zh-CN": "泡茶前为什么要用热水温茶具?", "zh-TW": "泡茶前為什麼要用熱水溫茶具?",
+          ja: "淹れる前に茶器を湯で温める理由は?" },
+        choices: [
+          { ko: "물의 온도가 갑자기 떨어지지 않게 하고 향을 열기 위해",
+            en: "So the water does not cool suddenly and the aroma opens up",
+            "zh-CN": "不让水温骤降,也让香气打开", "zh-TW": "不讓水溫驟降,也讓香氣打開",
+            ja: "湯温が急に下がらないようにし、香りを開くため" },
+          { ko: "다구를 소독해 균을 모두 없애기 위해",
+            en: "To sterilize the teaware completely",
+            "zh-CN": "给茶具消毒杀菌", "zh-TW": "給茶具消毒殺菌",
+            ja: "茶器を消毒して菌をなくすため" },
+          { ko: "찻잎을 미리 불리기 위해",
+            en: "To soak the leaves in advance",
+            "zh-CN": "提前把茶叶泡开", "zh-TW": "提前把茶葉泡開",
+            ja: "茶葉を先にふやかすため" },
+          { ko: "물의 양을 재기 위해",
+            en: "To measure the water",
+            "zh-CN": "为了量水", "zh-TW": "為了量水",
+            ja: "湯の量を量るため" }
+        ],
+        answer: 0,
+        explain: { ko: "데운 다구는 우림 온도를 지켜 주고 차향을 맑게 엽니다.",
+          en: "Warmed teaware holds the brewing temperature and opens the aroma.",
+          "zh-CN": "温过的茶具能守住水温,让茶香更清。", "zh-TW": "溫過的茶具能守住水溫,讓茶香更清。",
+          ja: "温めた茶器は湯温を守り、茶の香りを澄ませます。" }
+      },
+      {
+        stem: { ko: "입문자가 잎차 양을 잡을 때 기본 기준은?",
+          en: "A basic leaf amount for beginners?",
+          "zh-CN": "新手抓茶叶量的基本标准是?", "zh-TW": "新手抓茶葉量的基本標準是?",
+          ja: "入門者が茶葉の量を決める基本は?" },
+        choices: [
+          { ko: "물 150ml에 잎 3g 안팎에서 시작해 취향대로 조절",
+            en: "Start around 3g of leaf per 150ml of water, then adjust",
+            "zh-CN": "先按150ml水配3g茶叶,再按口味调整",
+            "zh-TW": "先按150ml水配3g茶葉,再按口味調整",
+            ja: "湯150mlに葉3gほどから始め、好みで調整" },
+          { ko: "컵 가득 잎을 채워야 향이 난다",
+            en: "Fill the cup with leaf or there is no aroma",
+            "zh-CN": "杯子装满茶叶才有香", "zh-TW": "杯子裝滿茶葉才有香",
+            ja: "カップ一杯に葉を詰めないと香らない" },
+          { ko: "잎 한 장이면 충분하다",
+            en: "A single leaf is enough",
+            "zh-CN": "一片叶子就够了", "zh-TW": "一片葉子就夠了",
+            ja: "葉一枚で十分" },
+          { ko: "양은 상관없고 시간만 길게",
+            en: "Amount does not matter, just steep longer",
+            "zh-CN": "量无所谓,时间泡长就行", "zh-TW": "量無所謂,時間泡長就行",
+            ja: "量は関係なく時間だけ長く" }
+        ],
+        answer: 0,
+        explain: { ko: "150ml에 3g 안팎이 티키피디아의 기본 기준입니다. 진하면 줄이고 연하면 늘리세요.",
+          en: "About 3g per 150ml is the baseline; adjust to taste.",
+          "zh-CN": "150ml配3g左右是基本,浓了减、淡了加。", "zh-TW": "150ml配3g左右是基本,濃了減、淡了加。",
+          ja: "150mlに3gほどが基本。濃ければ減らし、薄ければ増やしましょう。" }
+      }
+    ],
+    cat10: [
+      {
+        stem: { ko: "녹차·백차·황차·우롱차·홍차·흑차, 여섯 차류의 차이는 주로 어디서 올까요?",
+          en: "What mainly separates the six tea types \u2014 green, white, yellow, oolong, black and dark?",
+          "zh-CN": "绿茶、白茶、黄茶、乌龙茶、红茶、黑茶六大茶类的区别主要来自哪里?",
+          "zh-TW": "綠茶、白茶、黃茶、烏龍茶、紅茶、黑茶六大茶類的區別主要來自哪裡?",
+          ja: "緑茶・白茶・黄茶・烏龍茶・紅茶・黒茶、六大茶類の違いは主にどこから?" },
+        choices: [
+          { ko: "같은 차나무 잎을 어떻게 만드는가, 제다 방식의 차이",
+            en: "How the same tea leaves are processed",
+            "zh-CN": "同一茶树叶子的制茶方式不同", "zh-TW": "同一茶樹葉子的製茶方式不同",
+            ja: "同じ茶の葉をどう作るか、製茶方法の違い" },
+          { ko: "서로 다른 여섯 종의 나무에서 딴 잎",
+            en: "Leaves from six different tree species",
+            "zh-CN": "来自六种不同树木的叶子", "zh-TW": "來自六種不同樹木的葉子",
+            ja: "異なる六種の木から摘んだ葉" },
+          { ko: "잎에 넣는 색소의 차이",
+            en: "Different colorings added to the leaf",
+            "zh-CN": "茶叶里加的色素不同", "zh-TW": "茶葉裡加的色素不同",
+            ja: "葉に入れる色素の違い" },
+          { ko: "우리는 물의 종류 차이",
+            en: "The kind of water used to brew",
+            "zh-CN": "泡茶用水的种类不同", "zh-TW": "泡茶用水的種類不同",
+            ja: "淹れる水の種類の違い" }
+        ],
+        answer: 0,
+        explain: { ko: "여섯 차류는 모두 차나무 잎입니다. 산화와 제다 방식이 갈라놓습니다.",
+          en: "All six come from the tea plant; oxidation and processing divide them.",
+          "zh-CN": "六大茶类都是茶树叶子,氧化和制法把它们分开。",
+          "zh-TW": "六大茶類都是茶樹葉子,氧化和製法把它們分開。",
+          ja: "六大茶類はすべて茶の葉。酸化と製茶方法が分けています。" }
+      },
+      {
+        stem: { ko: "찻잎 보관할 때 피해야 할 다섯 가지는?",
+          en: "The five things to avoid when storing tea leaves?",
+          "zh-CN": "保存茶叶要避开的五样东西是?", "zh-TW": "保存茶葉要避開的五樣東西是?",
+          ja: "茶葉の保管で避ける五つは?" },
+        choices: [
+          { ko: "빛·습기·냄새·열·공기",
+            en: "Light, moisture, odors, heat and air",
+            "zh-CN": "光、潮气、异味、热、空气", "zh-TW": "光、潮氣、異味、熱、空氣",
+            ja: "光・湿気・におい・熱・空気" },
+          { ko: "어둠·건조·밀봉·서늘함·고요함",
+            en: "Darkness, dryness, sealing, coolness and quiet",
+            "zh-CN": "黑暗、干燥、密封、阴凉、安静", "zh-TW": "黑暗、乾燥、密封、陰涼、安靜",
+            ja: "暗さ・乾燥・密封・涼しさ・静けさ" },
+          { ko: "나무·종이·유리·도자기·금속",
+            en: "Wood, paper, glass, porcelain and metal",
+            "zh-CN": "木、纸、玻璃、陶瓷、金属", "zh-TW": "木、紙、玻璃、陶瓷、金屬",
+            ja: "木・紙・ガラス・陶磁器・金属" },
+          { ko: "봄·여름·가을·겨울·장마",
+            en: "Spring, summer, autumn, winter and the rainy season",
+            "zh-CN": "春、夏、秋、冬、梅雨", "zh-TW": "春、夏、秋、冬、梅雨",
+            ja: "春・夏・秋・冬・梅雨" }
+        ],
+        answer: 0,
+        explain: { ko: "빛·습기·냄새·열·공기를 피하고 밀봉해 서늘한 곳에 두세요.",
+          en: "Avoid light, moisture, odors, heat and air; seal and keep cool.",
+          "zh-CN": "避开光、潮气、异味、热、空气,密封放在阴凉处。",
+          "zh-TW": "避開光、潮氣、異味、熱、空氣,密封放在陰涼處。",
+          ja: "光・湿気・におい・熱・空気を避け、密封して涼しい所へ。" }
+      },
+      {
+        stem: { ko: "다음 중 카페인이 없는 것은?",
+          en: "Which of these has no caffeine?",
+          "zh-CN": "以下哪一款不含咖啡因?", "zh-TW": "以下哪一款不含咖啡因?",
+          ja: "次の中でカフェインがないのは?" },
+        choices: [
+          { ko: "루이보스", en: "Rooibos", "zh-CN": "路易波士", "zh-TW": "路易波士", ja: "ルイボス" },
+          { ko: "말차", en: "Matcha", "zh-CN": "抹茶", "zh-TW": "抹茶", ja: "抹茶" },
+          { ko: "다즐링", en: "Darjeeling", "zh-CN": "大吉岭", "zh-TW": "大吉嶺", ja: "ダージリン" },
+          { ko: "보이차", en: "Pu-erh", "zh-CN": "普洱茶", "zh-TW": "普洱茶", ja: "プーアル茶" }
+        ],
+        answer: 0,
+        explain: { ko: "루이보스는 차나무가 아닌 남아프리카 관목이라 카페인이 없습니다.",
+          en: "Rooibos is a South African shrub, not the tea plant, so it has no caffeine.",
+          "zh-CN": "路易波士是南非灌木,不是茶树,所以不含咖啡因。",
+          "zh-TW": "路易波士是南非灌木,不是茶樹,所以不含咖啡因。",
+          ja: "ルイボスは茶の木ではない南アフリカの低木で、カフェインがありません。" }
+      }
+    ]
+  };
+
+  function examBankQ(catKey) {
+    var bank = EXAM_BANK[catKey] || [];
+    if (!bank.length) return null;
+    var item = bank[Math.floor(Math.random() * bank.length)];
+    var correct = glossField(item.choices[item.answer]);
+    var made = examChoices(correct, item.choices.filter(function (c, ix) { return ix !== item.answer; })
+      .map(function (c) { return glossField(c); }));
+    return { stem: glossField(item.stem), choices: made.choices, answer: made.answer, explain: glossField(item.explain) };
+  }
+
   function buildExam() {
     var teas = D.teas.slice();
     var qs = [];
@@ -2439,32 +2722,80 @@
       used[tea.id] = 1;
       return tea;
     }
-    var i, tea, made;
-    /* ① 품종 → 제다 핵심 ×1 (원산지 문제는 제외 — 2026-12-04 CHOI 재편성) */
-    tea = freshTea();
-    if (tea && tea.process) {
-      var procPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.process; }), 12)
-        .map(function (x) { return x.process; })
-        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== tea.process; })
-        .slice(0, 3);
-      if (procPool.length === 3) {
-        made = examChoices(tea.process, procPool);
-        qs.push({ stem: t("exam.qProcess", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    function fieldQ(catIx, stemKey, field) {
+      /* 일부 언어 팩에 없는 필드(일본어 origin·flavor 등)는 가까운 필드로 대신 출제 */
+      var val = function (x) {
+        if (x[field]) return x[field];
+        if (field === "origin" && x.country) return x.country[lang] || x.country.en || "";
+        if (field === "flavor") return x.oneLine || "";
+        return "";
+      };
+      for (var attempt = 0; attempt < 8; attempt++) {
+        var tea = freshTea();
+        if (!tea) return;
+        if (!val(tea)) continue;
+        var pool = examSample(teas.filter(function (x) { return x.id !== tea.id && val(x); }), 16)
+          .map(val)
+          .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== val(tea); })
+          .slice(0, 3);
+        if (pool.length < 3) continue;
+        var made = examChoices(val(tea), pool);
+        qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
+          choices: made.choices, answer: made.answer, explain: tea.oneLine });
+        return;
       }
     }
-    /* ② 품종 → 향미 노트 ×1 */
-    tea = freshTea();
-    if (tea && tea.flavor) {
-      var flPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.flavor; }), 12)
-        .map(function (x) { return x.flavor; })
-        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== tea.flavor; })
-        .slice(0, 3);
-      if (flPool.length === 3) {
-        made = examChoices(tea.flavor, flPool);
-        qs.push({ stem: t("exam.qFlavor", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
+    function bankQ(catIx, catKey) {
+      var q = examBankQ(catKey);
+      if (q) { q.cat = EXAM_CATS[catIx]; qs.push(q); }
+    }
+    /* ① 산지·떼루아 */
+    fieldQ(0, "exam.qOrigin", "origin");
+    /* ② 역사와 문화 이야기 */
+    fieldQ(1, "exam.qStory", "story");
+    /* ③ 이름의 유래 */
+    bankQ(2, "cat3");
+    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아 */
+    if (Math.random() < 0.5) {
+      fieldQ(3, "exam.qProcess", "process");
+    } else {
+      var tea4 = freshTea();
+      if (tea4 && tea4.tempRange && tea4.steeps && tea4.steeps.length) {
+        var pairOf = function (x) { return x.tempRange + " · " + fmtDur(x.steeps[0]); };
+        var myPair = pairOf(tea4);
+        var pPool = examSample(teas.filter(function (x) { return x.id !== tea4.id && x.tempRange && x.steeps && x.steeps.length; }), 16)
+          .map(pairOf)
+          .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myPair; })
+          .slice(0, 3);
+        if (pPool.length === 3) {
+          var made4 = examChoices(myPair, pPool);
+          qs.push({ cat: EXAM_CATS[3], stem: t("exam.qTempTime", { name: tea4.name }),
+            choices: made4.choices, answer: made4.answer, explain: tea4.oneLine });
+        }
       }
     }
-    /* ② 용어사전: 설명 → 용어 ×2 (설명 안에 용어명이 들어 있으면 정답이 드러나므로 후보 용어명·한자는 가립니다) */
+    /* ⑤ 향미와 감각 */
+    fieldQ(4, "exam.qFlavor", "flavor");
+    /* ⑥ 성분과 화학·카페인 — 품종별 카페인 함량 범위 */
+    var tea6 = freshTea();
+    if (tea6 && tea6.caffeine) {
+      var cafOf = function (x) {
+        return x.caffeine[0] === "none" ? "0mg" : x.caffeine[1] + "~" + x.caffeine[2] + "mg";
+      };
+      var myCaf = cafOf(tea6);
+      var cPool = examSample(teas.filter(function (x) { return x.id !== tea6.id && x.caffeine; }), 24)
+        .map(cafOf)
+        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myCaf; })
+        .slice(0, 3);
+      if (cPool.length === 3) {
+        var made6 = examChoices(myCaf, cPool);
+        qs.push({ cat: EXAM_CATS[5], stem: t("exam.qCaffeine", { name: tea6.name }),
+          choices: made6.choices, answer: made6.answer, explain: tea6.oneLine });
+      }
+    }
+    /* ⑦ 음식 페어링 */
+    fieldQ(6, "exam.qPairing", "pairing");
+    /* ⑧ 용어사전 상식 — 설명 → 용어 (설명 속 용어명은 가립니다) */
     function examRedact(text, names) {
       var out = text;
       names.forEach(function (nm) {
@@ -2480,73 +2811,24 @@
       });
       return arr;
     }
-    var terms = examSample(glossTerms(), 10);
-    for (i = 0; i < Math.min(2, terms.length); i++) {
-      var term = terms[i];
+    var term = examSample(glossTerms(), 1)[0];
+    if (term) {
       var others = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3);
-      made = examChoices(glossName(term), others.map(function (x) { return glossName(x); }));
+      var made8 = examChoices(glossName(term), others.map(function (x) { return glossName(x); }));
       qs.push({
+        cat: EXAM_CATS[7],
         stem: t("exam.qTerm"),
         body: examRedact(glossField(term.def), termNames([term].concat(others))),
-        choices: made.choices,
-        answer: made.answer,
+        choices: made8.choices,
+        answer: made8.answer,
         explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
       });
     }
-    /* ③ 설명 → 품종 ×2 (맛·향 설명에서 차 이름을 가리고 출제) */
-    for (i = 0; i < 2; i++) {
-      tea = freshTea();
-      if (!tea) break;
-      var desc = "";
-      [tea.flavor, tea.origin, tea.story].forEach(function (tx) {
-        if (!desc && tx && tx.length >= 12) desc = tx;
-      });
-      if (!desc) continue;
-      var dPool = examSample(teas.filter(function (x) { return x.group === tea.group && x.id !== tea.id; }), 3);
-      if (dPool.length < 3)
-        dPool = dPool.concat(examSample(teas.filter(function (x) { return x.id !== tea.id && dPool.indexOf(x) < 0; }), 3 - dPool.length));
-      var hidden = desc;
-      [tea].concat(dPool).forEach(function (x) {
-        hidden = hidden.split(x.name).join("○○○");
-        if (x.name.indexOf(" ") >= 0) hidden = hidden.split(x.name.replace(/ /g, "")).join("○○○");
-        if (x.hz) hidden = hidden.split(x.hz).join("○○○");
-        if (x.hs && x.hs !== x.hz) hidden = hidden.split(x.hs).join("○○○");
-      });
-      made = examChoices(tea.name, dPool.map(function (x) { return x.name; }));
-      qs.push({ stem: t("exam.qDesc"), body: hidden, choices: made.choices, answer: made.answer, explain: tea.oneLine });
-    }
-    /* ④ 용어사전: 용어 → 설명 ×2 (선택지 설명에 용어명이 들어 있으면 정답이 드러나므로 전부 가립니다) */
-    for (i = 2; i < Math.min(4, terms.length); i++) {
-      var term2 = terms[i];
-      var others2 = examSample(glossTerms().filter(function (x) { return x.id !== term2.id; }), 3);
-      var hideNames = termNames([term2].concat(others2));
-      made = examChoices(
-        examRedact(glossField(term2.def), hideNames),
-        others2.map(function (x) { return examRedact(glossField(x.def), hideNames); })
-      );
-      qs.push({
-        stem: t("exam.qTermDef"),
-        body: glossName(term2) + (term2.script ? " (" + term2.script + ")" : ""),
-        choices: made.choices,
-        answer: made.answer,
-        explain: glossName(term2) + (term2.script ? " (" + term2.script + ")" : "")
-      });
-    }
-    /* ⑤ 품종 → 우림 온도와 시간 ×2 */
-    for (i = 0; i < 2; i++) {
-      tea = freshTea();
-      if (!tea || !tea.tempRange || !tea.steeps || !tea.steeps.length) break;
-      var pairOf = function (x) { return x.tempRange + " · " + fmtDur(x.steeps[0]); };
-      var myPair = pairOf(tea);
-      var pPool = examSample(teas.filter(function (x) { return x.id !== tea.id && x.tempRange && x.steeps && x.steeps.length; }), 12)
-        .map(pairOf)
-        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myPair; })
-        .slice(0, 3);
-      if (pPool.length < 3) break;
-      made = examChoices(myPair, pPool);
-      qs.push({ stem: t("exam.qTempTime", { name: tea.name }), choices: made.choices, answer: made.answer, explain: tea.oneLine });
-    }
-    return examShuffle(qs).slice(0, 10);
+    /* ⑨ 입문 코스 */
+    bankQ(8, "cat9");
+    /* ⑩ 차 상식 */
+    bankQ(9, "cat10");
+    return qs;
   }
 
   function openExam() {
@@ -2570,6 +2852,7 @@
     var q = examState.list[examState.idx];
     if (!q) return;
     var html = '<div class="exam-card">';
+    if (q.cat) html += '<p class="exam-cat">' + esc(t(q.cat)) + "</p>";
     html += '<h3 class="exam-stem"><span class="exam-qno">Q' + (examState.idx + 1) + ".</span> " + esc(q.stem) + "</h3>";
     if (q.photo) html += '<img class="exam-photo" src="' + esc(q.photo) + '" alt="" />';
     if (q.body) html += '<p class="exam-qbody">' + esc(q.body) + "</p>";
