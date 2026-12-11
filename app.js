@@ -2432,271 +2432,375 @@
   var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat3", "exam.cat4", "exam.cat5",
     "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat9", "exam.cat10"];
 
-  /* 데이터로 만들 수 없는 카테고리(이름의 유래·입문 코스·차 상식)는 고정 문제은행에서
+  /* 데이터로 만들 수 없는 카테고리(떼루아·이름의 유래·입문 코스·차 상식)는 고정 문제은행에서
      하나를 골라 출제합니다. 없는 언어는 영어 본문으로 내려갑니다. */
   var EXAM_BANK = {
+    cat1: [
+      {
+        stem: { ko: "고산지 차가 평지 차보다 감칠맛이 도드라지는 경향의 주된 이유는?",
+          en: "Why do high-mountain teas tend to taste more savory/umami than lowland teas?",
+          "zh-CN": "高山茶往往比平地茶更鲜爽,主要原因是什么?", "zh-TW": "高山茶往往比平地茶更鮮爽,主要原因是什麼?",
+          ja: "高山茶が平地の茶より旨みが際立つ傾向の主な理由は?" },
+        choices: [
+          { ko: "서늘한 기온과 큰 일교차로 잎이 천천히 자라 아미노산이 상대적으로 풍부해진다",
+            en: "Cool air and big day-night swings slow growth, so amino acids build up relatively more",
+            "zh-CN": "气温凉爽、昼夜温差大,叶子生长慢,氨基酸相对更丰富",
+            "zh-TW": "氣溫涼爽、晝夜溫差大,葉子生長慢,氨基酸相對更豐富",
+            ja: "涼しい気温と大きな寒暖差で葉がゆっくり育ち、アミノ酸が相対的に豊かになる" },
+          { ko: "고도가 높을수록 산소가 많아 잎이 저절로 산화된다",
+            en: "Higher altitude means more oxygen, so leaves oxidize by themselves",
+            "zh-CN": "海拔越高氧气越多,叶子会自行氧化", "zh-TW": "海拔越高氧氣越多,葉子會自行氧化",
+            ja: "標高が高いほど酸素が多く、葉が自然に酸化する" },
+          { ko: "강한 자외선이 아미노산을 모두 카테킨으로 바꾼다",
+            en: "Strong UV turns all amino acids into catechins",
+            "zh-CN": "强紫外线把氨基酸全部变成儿茶素", "zh-TW": "強紫外線把氨基酸全部變成兒茶素",
+            ja: "強い紫外線がアミノ酸をすべてカテキンに変える" },
+          { ko: "낮은 기압 때문에 잎 속 수분이 모두 증발한다",
+            en: "Low pressure makes all the water in the leaf evaporate",
+            "zh-CN": "气压低使叶中水分全部蒸发", "zh-TW": "氣壓低使葉中水分全部蒸發",
+            ja: "気圧が低く葉の水分がすべて蒸発する" }
+        ],
+        answer: 0,
+        explain: { ko: "고산의 서늘함과 일교차는 생장을 늦추고 아미노산을 상대적으로 늘려 감칠맛을 돕습니다.",
+          en: "Cool high-mountain air and diurnal swings slow growth and favor amino acids.",
+          "zh-CN": "高山的凉爽与温差使生长变慢,有利于氨基酸积累。", "zh-TW": "高山的涼爽與溫差使生長變慢,有利於氨基酸積累。",
+          ja: "高山の涼しさと寒暖差は生育を遅らせ、アミノ酸を相対的に増やします。" }
+      },
+      {
+        stem: { ko: "차나무가 잘 자라는 토양 조건으로 맞는 조합은?",
+          en: "Which soil combination suits tea plants?",
+          "zh-CN": "哪种土壤组合适合茶树生长?", "zh-TW": "哪種土壤組合適合茶樹生長?",
+          ja: "茶の木がよく育つ土壌条件の組み合わせは?" },
+        choices: [
+          { ko: "배수가 좋고 약산성(pH 4.5~5.5)인 토양",
+            en: "Well-drained, mildly acidic soil (pH 4.5-5.5)",
+            "zh-CN": "排水好、弱酸性(pH 4.5~5.5)的土壤", "zh-TW": "排水好、弱酸性(pH 4.5~5.5)的土壤",
+            ja: "排水がよく弱酸性(pH 4.5〜5.5)の土壌" },
+          { ko: "칼슘이 풍부한 석회암 토양이라야 철 흡수가 좋아진다",
+            en: "Calcium-rich limestone soil, which improves iron uptake",
+            "zh-CN": "富含钙的石灰岩土壤才能让铁吸收更好", "zh-TW": "富含鈣的石灰岩土壤才能讓鐵吸收更好",
+            ja: "カルシウム豊富な石灰岩土壌でこそ鉄の吸収がよくなる" },
+          { ko: "배수가 나빠 뿌리가 늘 젖어 있어야 향이 깊어진다",
+            en: "Poor drainage, so roots stay wet and aroma deepens",
+            "zh-CN": "排水差、根常泡在水里香气才深", "zh-TW": "排水差、根常泡在水裡香氣才深",
+            ja: "排水が悪く根が常に濡れていてこそ香りが深まる" },
+          { ko: "토양 산도는 잎 성분과 무관하고 고도만 작용한다",
+            en: "Soil acidity is irrelevant; only altitude matters",
+            "zh-CN": "土壤酸度与成分无关,只有海拔起作用", "zh-TW": "土壤酸度與成分無關,只有海拔起作用",
+            ja: "土壌の酸度は成分と無関係で、標高だけが作用する" }
+        ],
+        answer: 0,
+        explain: { ko: "차나무는 호산성 식물입니다. 알칼리성 토양에서는 철 흡수가 막혀 잎이 누래지기 쉽습니다.",
+          en: "Tea is acid-loving; alkaline soil blocks iron uptake and yellows leaves.",
+          "zh-CN": "茶树喜酸,碱性土壤会阻碍铁吸收使叶发黄。", "zh-TW": "茶樹喜酸,鹼性土壤會阻礙鐵吸收使葉發黃。",
+          ja: "茶の木は酸性土壌を好み、アルカリ性では鉄の吸収が妨げられ葉が黄ばみます。" }
+      },
+      {
+        stem: { ko: "안개와 산란광이 많은 산지 환경이 찻잎에 주는 영향으로 맞는 것은?",
+          en: "What effect do fog and diffused light in mountain gardens have on leaves?",
+          "zh-CN": "山地多雾和散射光对茶叶有什么影响?", "zh-TW": "山地多霧和散射光對茶葉有什麼影響?",
+          ja: "霧と散乱光が多い山地環境が茶葉に与える影響は?" },
+        choices: [
+          { ko: "직사광이 줄어 엽록소와 아미노산 형성에 유리하고 떫음이 부드러워지는 경향이 있다",
+            en: "Less direct sun favors chlorophyll and amino acids, softening astringency",
+            "zh-CN": "直射光减少,有利于叶绿素和氨基酸形成,涩味趋于柔和",
+            "zh-TW": "直射光減少,有利於葉綠素和氨基酸形成,澀味趨於柔和",
+            ja: "直射日光が減り、葉緑素とアミノ酸の形成に有利で渋みが柔らかくなる傾向がある" },
+          { ko: "광합성이 멈춰 잎에 카페인만 축적된다",
+            en: "Photosynthesis stops and only caffeine accumulates",
+            "zh-CN": "光合作用停止,叶中只积累咖啡因", "zh-TW": "光合作用停止,葉中只積累咖啡因",
+            ja: "光合成が止まり、カフェインだけが蓄積する" },
+          { ko: "습도가 높아 잎 표면에서 발효가 완성된다",
+            en: "Humidity completes fermentation on the leaf surface",
+            "zh-CN": "湿度高使发酵在叶面完成", "zh-TW": "濕度高使發酵在葉面完成",
+            ja: "湿度が高く葉の表面で発酵が完成する" },
+          { ko: "안개 속 미네랄이 직접 흡수돼 소금맛이 난다",
+            en: "Minerals in fog are absorbed directly, giving a salty taste",
+            "zh-CN": "雾中矿物质被直接吸收,带来咸味", "zh-TW": "霧中礦物質被直接吸收,帶來鹹味",
+            ja: "霧のミネラルが直接吸収され塩味がする" }
+        ],
+        answer: 0,
+        explain: { ko: "산란광은 차광과 비슷하게 작용해 감칠맛 성분을 돕고 떫음을 누그러뜨립니다.",
+          en: "Diffused light acts like shading, helping savory compounds and softening astringency.",
+          "zh-CN": "散射光类似遮阴,有助于鲜爽成分并柔和涩味。", "zh-TW": "散射光類似遮陰,有助於鮮爽成分並柔和澀味。",
+          ja: "散乱光は遮光に似て、旨み成分を助け渋みを和らげます。" }
+      }
+    ],
     cat3: [
       {
-        stem: { ko: "대홍포(大紅袍)라는 이름은 어떤 전설에서 왔을까요?",
-          en: "Where does the name Da Hong Pao (\u201cBig Red Robe\u201d) come from?",
-          "zh-CN": "大红袍这个名字来自什么传说?", "zh-TW": "大紅袍這個名字來自什麼傳說?",
-          ja: "大紅袍という名前はどんな伝説から来たでしょう?" },
+        stem: { ko: "벽라춘의 옛 이름과 개명 이야기로 맞는 것은?",
+          en: "Which story about Biluochun's old name and renaming is right?",
+          "zh-CN": "关于碧螺春旧名与改名的说法,哪项正确?", "zh-TW": "關於碧螺春舊名與改名的說法,哪項正確?",
+          ja: "碧螺春の旧名と改名の話として正しいのは?" },
         choices: [
-          { ko: "차로 병이 나은 관리가 고마움으로 붉은 관복을 차나무에 걸었다는 이야기",
-            en: "An official cured by the tea draped his red robe over the tea bushes in thanks",
-            "zh-CN": "官员喝茶病愈后,感激地把红色官袍披在茶树上",
-            "zh-TW": "官員喝茶病癒後,感激地把紅色官袍披在茶樹上",
-            ja: "茶で病が治った役人が感謝に赤い官服を茶の木に掛けたという話" },
-          { ko: "찻잎이 가을이면 붉게 물든다는 데서",
-            en: "The leaves turn red in autumn",
-            "zh-CN": "茶叶到了秋天会变红", "zh-TW": "茶葉到了秋天會變紅",
-            ja: "茶葉が秋に赤く染まることから" },
-          { ko: "황제가 붉은 비단으로 포장해 하사했다는 데서",
-            en: "The emperor gifted it wrapped in red silk",
-            "zh-CN": "皇帝用红绸包装后赏赐", "zh-TW": "皇帝用紅綢包裝後賞賜",
-            ja: "皇帝が赤い絹で包んで下賜したことから" },
-          { ko: "탕색이 붉은 옷감처럼 진하다는 데서",
-            en: "Its liquor is as deep red as cloth",
-            "zh-CN": "茶汤红得像布料", "zh-TW": "茶湯紅得像布料",
-            ja: "水色が赤い布のように濃いことから" }
+          { ko: "향이 너무 강해 '사람을 놀라게 하는 향'이라 불리다 강희제가 지금 이름으로 바꿨다는 이야기가 전한다",
+            en: "Its scent was so strong it was called 'frighteningly fragrant' until Emperor Kangxi renamed it",
+            "zh-CN": "因香气太盛被称为\u201c吓煞人香\u201d,后康熙帝改成现名",
+            "zh-TW": "因香氣太盛被稱為\u201c嚇煞人香\u201d,後康熙帝改成現名",
+            ja: "香りが強すぎて「人を驚かす香り」と呼ばれ、康熙帝が今の名に改めたという" },
+          { ko: "원래 '동정춘'이라 불리다 건륭제가 잎 모양을 보고 바꿨다",
+            en: "It was 'Dongting Chun' until Emperor Qianlong renamed it for the leaf shape",
+            "zh-CN": "原叫\u201c洞庭春\u201d,乾隆帝看叶形后改名", "zh-TW": "原叫\u201c洞庭春\u201d,乾隆帝看葉形後改名",
+            ja: "もとは「洞庭春」で、乾隆帝が葉の形を見て改名した" },
+          { ko: "송 휘종이 소라 모양을 보고 처음부터 지금 이름으로 지었다",
+            en: "Emperor Huizong of Song named it so from the start for its snail shape",
+            "zh-CN": "宋徽宗看其螺形,最初就起了现名", "zh-TW": "宋徽宗看其螺形,最初就起了現名",
+            ja: "宋の徽宗が巻貝の形を見て最初から今の名を付けた" },
+          { ko: "명 태조가 공차로 지정하며 옛 이름을 금지했다",
+            en: "The Ming founder banned its old name when making it tribute tea",
+            "zh-CN": "明太祖定为贡茶时禁用了旧名", "zh-TW": "明太祖定為貢茶時禁用了舊名",
+            ja: "明の太祖が貢茶に定める際、旧名を禁じた" }
         ],
         answer: 0,
-        explain: { ko: "무이산 암차 대홍포의 이름은 붉은 관복 전설에서 왔습니다.",
-          en: "The Wuyi rock tea Da Hong Pao takes its name from the red-robe legend.",
-          "zh-CN": "武夷岩茶大红袍的名字来自红袍传说。", "zh-TW": "武夷岩茶大紅袍的名字來自紅袍傳說。",
-          ja: "武夷岩茶・大紅袍の名は赤い官服の伝説から来ています。" }
+        explain: { ko: "동정 벽라춘의 옛 이름은 혁살인향(嚇煞人香), 강희제 개명 이야기가 전합니다.",
+          en: "Dongting Biluochun was once 'Xia Sha Ren Xiang'; Kangxi is said to have renamed it.",
+          "zh-CN": "洞庭碧螺春旧名\u201c吓煞人香\u201d,相传康熙改名。", "zh-TW": "洞庭碧螺春舊名\u201c嚇煞人香\u201d,相傳康熙改名。",
+          ja: "洞庭碧螺春の旧名は嚇煞人香で、康熙帝の改名話が伝わります。" }
       },
       {
-        stem: { ko: "동방미인(東方美人)이라는 이름은 어떻게 붙었을까요?",
-          en: "How did Dong Fang Mei Ren (\u201cOriental Beauty\u201d) get its name?",
-          "zh-CN": "东方美人这个名字是怎么来的?", "zh-TW": "東方美人這個名字是怎麼來的?",
-          ja: "東方美人という名前はどう付いたでしょう?" },
+        stem: { ko: "안길백차가 백차가 아니라 녹차인 까닭과 이름의 배경은?",
+          en: "Why is Anji Bai Cha a green tea, not a white tea, despite its name?",
+          "zh-CN": "安吉白茶为什么是绿茶而非白茶,名字背景是什么?", "zh-TW": "安吉白茶為什麼是綠茶而非白茶,名字背景是什麼?",
+          ja: "安吉白茶が白茶でなく緑茶である理由と名の背景は?" },
         choices: [
-          { ko: "영국 빅토리아 여왕이 맛보고 동방의 미인이라 칭찬했다는 이야기",
-            en: "Queen Victoria tasted it and praised it as an \u201cOriental Beauty\u201d",
-            "zh-CN": "英国维多利亚女王品尝后称赞它是\u201c东方美人\u201d",
-            "zh-TW": "英國維多利亞女王品嚐後稱讚它是\u201c東方美人\u201d",
-            ja: "英国ヴィクトリア女王が味わい「東方の美人」と称えたという話" },
-          { ko: "잎 모양이 미인의 눈썹을 닮아서",
-            en: "The leaf looks like a beauty\u2019s eyebrow",
-            "zh-CN": "茶叶形状像美人的眉毛", "zh-TW": "茶葉形狀像美人的眉毛",
-            ja: "葉の形が美人の眉に似ているから" },
-          { ko: "대만 미인 대회에서 우승한 사람이 만들던 차라서",
-            en: "It was made by a Taiwanese beauty-pageant winner",
-            "zh-CN": "它是台湾选美冠军做的茶", "zh-TW": "它是台灣選美冠軍做的茶",
-            ja: "台湾のミスコン優勝者が作っていた茶だから" },
-          { ko: "탕색이 화장한 얼굴처럼 붉어서",
-            en: "Its liquor is red like made-up cheeks",
-            "zh-CN": "茶汤红得像上了妆的脸", "zh-TW": "茶湯紅得像上了妝的臉",
-            ja: "水色が化粧した顔のように赤いから" }
+          { ko: "저온에서 잎이 일시적으로 희게 변하는 품종으로 만들지만 제다는 녹차 방식이다",
+            en: "The cultivar whitens temporarily in cool weather, but it is processed as green tea",
+            "zh-CN": "品种在低温时叶子暂时变白,但制法是绿茶工艺",
+            "zh-TW": "品種在低溫時葉子暫時變白,但製法是綠茶工藝",
+            ja: "低温で葉が一時的に白くなる品種で作るが、製茶は緑茶の方法である" },
+          { ko: "백호가 많아 백차로 분류되지만 수출용으로만 녹차라 부른다",
+            en: "It is classed as white tea for its white hairs, called green only for export",
+            "zh-CN": "因白毫多属白茶,只是出口时称绿茶", "zh-TW": "因白毫多屬白茶,只是出口時稱綠茶",
+            ja: "白毫が多く白茶に分類されるが、輸出用に緑茶と呼ぶ" },
+          { ko: "위조만 하고 살청을 하지 않아 이름과 달리 황차에 가깝다",
+            en: "It is only withered without fixing, closer to yellow tea",
+            "zh-CN": "只萎凋不杀青,更接近黄茶", "zh-TW": "只萎凋不殺青,更接近黃茶",
+            ja: "萎凋のみで殺青せず、黄茶に近い" },
+          { ko: "송대 백차(단차)의 제법을 그대로 이어받아서이다",
+            en: "It directly inherits Song-dynasty white tea cake methods",
+            "zh-CN": "它直接继承了宋代白茶团茶的制法", "zh-TW": "它直接繼承了宋代白茶團茶的製法",
+            ja: "宋代の白茶（団茶）の製法をそのまま受け継いだから" }
         ],
         answer: 0,
-        explain: { ko: "소록엽선이 문 잎으로 만드는 대만 우롱, 동방미인의 이름 유래입니다.",
-          en: "The name story of the Taiwanese oolong made from leafhopper-bitten leaves.",
-          "zh-CN": "这是用小绿叶蝉咬过的叶子做的台湾乌龙的名字由来。",
-          "zh-TW": "這是用小綠葉蟬咬過的葉子做的台灣烏龍的名字由來。",
-          ja: "ウンカに噛まれた葉で作る台湾烏龍、東方美人の名の由来です。" }
+        explain: { ko: "안길백차는 온도 민감형 백화 품종으로 만드는 녹차입니다. 이름의 '백'은 잎 색에서 왔습니다.",
+          en: "Anji Bai Cha is a green tea from a temperature-sensitive whitening cultivar.",
+          "zh-CN": "安吉白茶是用温度敏感型白化品种做的绿茶。", "zh-TW": "安吉白茶是用溫度敏感型白化品種做的綠茶。",
+          ja: "安吉白茶は温度感受性の白化品種で作る緑茶です。" }
       },
       {
-        stem: { ko: "철관음(鐵觀音) 이름 속 \u2018관음\u2019은 무엇을 가리킬까요?",
-          en: "In Tie Guan Yin (\u201cIron Goddess of Mercy\u201d), what does \u201cGuan Yin\u201d refer to?",
-          "zh-CN": "铁观音名字中的\u201c观音\u201d指什么?", "zh-TW": "鐵觀音名字中的\u201c觀音\u201d指什麼?",
-          ja: "鉄観音の名の「観音」は何を指すでしょう?" },
+        stem: { ko: "육안과편 이름의 '과편'은 무엇을 가리킬까?",
+          en: "In Lu'an Guapian, what does 'Guapian' refer to?",
+          "zh-CN": "六安瓜片名字中的\u201c瓜片\u201d指什么?", "zh-TW": "六安瓜片名字中的\u201c瓜片\u201d指什麼?",
+          ja: "六安瓜片の名の「瓜片」は何を指すでしょう?" },
         choices: [
-          { ko: "관음보살과 인연이 있다는 전설에서 온 이름",
-            en: "A legend linking the tea to Guanyin, the bodhisattva of compassion",
-            "zh-CN": "与观音菩萨有缘的传说", "zh-TW": "與觀音菩薩有緣的傳說",
-            ja: "観音菩薩と縁があるという伝説から" },
-          { ko: "잎을 말면 관음상 모양이 되어서",
-            en: "The rolled leaf looks like a Guanyin statue",
-            "zh-CN": "茶叶卷起来像观音像", "zh-TW": "茶葉捲起來像觀音像",
-            ja: "葉を丸めると観音像の形になるから" },
-          { ko: "관음이라는 마을에서 처음 만들어서",
-            en: "It was first made in a village called Guanyin",
-            "zh-CN": "它最初产于一个叫观音的村子", "zh-TW": "它最初產於一個叫觀音的村子",
-            ja: "観音という村で最初に作られたから" },
-          { ko: "차 상인이 관음이라는 법명을 써서",
-            en: "The tea merchant used Guanyin as a dharma name",
-            "zh-CN": "茶商用了观音这个法名", "zh-TW": "茶商用了觀音這個法名",
-            ja: "茶商が観音という法名を使っていたから" }
+          { ko: "줄기와 싹을 떼고 잎만 써서 해바라기씨처럼 생긴 잎 모양",
+            en: "Leaf-only tea, stems and buds removed, shaped like melon seeds",
+            "zh-CN": "去梗去芽只用叶片,形似瓜子的叶形", "zh-TW": "去梗去芽只用葉片,形似瓜子的葉形",
+            ja: "茎と芽を取り葉だけを使い、瓜の種のような葉の形" },
+          { ko: "과일 조각을 섞어 향을 입힌 제법",
+            en: "A method of scenting with fruit pieces",
+            "zh-CN": "混入果片熏香的制法", "zh-TW": "混入果片燻香的製法",
+            ja: "果物の欠片を混ぜて香りを付ける製法" },
+          { ko: "차씨를 볶아 잎과 함께 우리는 방식",
+            en: "Roasting tea seeds to brew with the leaves",
+            "zh-CN": "把茶籽炒后与叶同泡", "zh-TW": "把茶籽炒後與葉同泡",
+            ja: "茶の種を炒って葉と一緒に淹れる方式" },
+          { ko: "열매 껍질에 잎을 싸서 말리는 포장",
+            en: "Wrapping leaves in fruit rind to dry",
+            "zh-CN": "用果皮包叶晾干的包装", "zh-TW": "用果皮包葉晾乾的包裝",
+            ja: "果実の皮に葉を包んで乾かす包装" }
         ],
         answer: 0,
-        explain: { ko: "철처럼 무겁고 관음보살의 인연이 있다는 전설이 이름에 담겼습니다.",
-          en: "Heavy as iron, with a legend tying it to Guanyin.",
-          "zh-CN": "重如铁,又与观音菩萨有缘的传说,都藏在名字里。",
-          "zh-TW": "重如鐵,又與觀音菩薩有緣的傳說,都藏在名字裡。",
-          ja: "鉄のように重く、観音菩薩との縁の伝説が名に込められています。" }
+        explain: { ko: "육안과편은 싹과 줄기를 제거하고 잎만으로 만드는 드문 녹차로, 잎 모양이 이름이 됐습니다.",
+          en: "Lu'an Guapian is a rare leaf-only green tea; the seed-like leaf shape named it.",
+          "zh-CN": "六安瓜片是去芽去梗、只用叶片的绿茶,叶形给了它名字。",
+          "zh-TW": "六安瓜片是去芽去梗、只用葉片的綠茶,葉形給了它名字。",
+          ja: "六安瓜片は芽と茎を除き葉だけで作る珍しい緑茶で、葉の形が名になりました。" }
       }
     ],
     cat9: [
       {
-        stem: { ko: "녹차를 우릴 때 물 온도는 어떻게 하는 게 좋을까요?",
-          en: "What water temperature suits green tea?",
-          "zh-CN": "泡绿茶的水温怎样好?", "zh-TW": "泡綠茶的水溫怎樣好?",
-          ja: "緑茶を淹れる湯温はどうするのがよいでしょう?" },
+        stem: { ko: "세차(첫물을 버리는 우림)를 하지 않는 편이 나은 경우는?",
+          en: "When is it better NOT to rinse the leaves (discard the first infusion)?",
+          "zh-CN": "什么情况下最好不要洗茶(弃去第一泡)?", "zh-TW": "什麼情況下最好不要洗茶(棄去第一泡)?",
+          ja: "洗茶（最初の一煎を捨てる）をしない方がよい場合は?" },
         choices: [
-          { ko: "끓인 물을 조금 식혀 70~80℃ 안팎으로",
-            en: "Let boiled water cool to about 70\u201380\u00b0C",
-            "zh-CN": "把开水晾到70~80℃左右", "zh-TW": "把開水晾到70~80℃左右",
-            ja: "沸かした湯を少し冷まし70〜80℃ほどに" },
-          { ko: "팔팔 끓는 100℃ 물을 바로",
-            en: "Pour boiling 100\u00b0C water straight on",
-            "zh-CN": "直接用100℃沸水", "zh-TW": "直接用100℃沸水",
-            ja: "沸騰した100℃の湯をそのまま" },
-          { ko: "미지근한 40℃ 물로 오래",
-            en: "Use lukewarm 40\u00b0C water for a long time",
-            "zh-CN": "用40℃温水久泡", "zh-TW": "用40℃溫水久泡",
-            ja: "40℃のぬるま湯で長く" },
-          { ko: "얼음물에 잎을 넣어",
-            en: "Put the leaves in ice water",
-            "zh-CN": "把茶叶放进冰水", "zh-TW": "把茶葉放進冰水",
-            ja: "氷水に葉を入れて" }
+          { ko: "향이 섬세한 고급 녹차·백차는 첫 향을 잃을 수 있어 보통 세차하지 않는다",
+            en: "Delicate fine green or white teas can lose their first aroma, so they are usually not rinsed",
+            "zh-CN": "香气细腻的高级绿茶、白茶会失去头香,通常不洗茶",
+            "zh-TW": "香氣細膩的高級綠茶、白茶會失去頭香,通常不洗茶",
+            ja: "香りが繊細な高級緑茶・白茶は最初の香りを失うため通常洗茶しない" },
+          { ko: "보이 숙차는 세차하면 미생물 발효가 그 자리에서 멈춘다",
+            en: "Rinsing ripe pu-erh stops its microbial fermentation on the spot",
+            "zh-CN": "熟普洱一洗茶微生物发酵立刻停止", "zh-TW": "熟普洱一洗茶微生物發酵立刻停止",
+            ja: "熟プーアルは洗茶すると微生物発酵がその場で止まる" },
+          { ko: "우롱차는 세차하면 잎이 펴지지 않아 영영 우러나지 않는다",
+            en: "Rinsed oolong leaves never open and cannot brew",
+            "zh-CN": "乌龙茶洗后叶子展不开,再也泡不出", "zh-TW": "烏龍茶洗後葉子展不開,再也泡不出",
+            ja: "烏龍茶は洗茶すると葉が開かず二度と出ない" },
+          { ko: "홍차는 세차하는 순간 산화가 완성돼 쓴맛만 남는다",
+            en: "Rinsing black tea completes oxidation, leaving only bitterness",
+            "zh-CN": "红茶一洗茶氧化完成,只剩苦味", "zh-TW": "紅茶一洗茶氧化完成,只剩苦味",
+            ja: "紅茶は洗茶した瞬間に酸化が完成し苦みだけ残る" }
         ],
         answer: 0,
-        explain: { ko: "녹차는 너무 뜨거운 물에서 쓴맛과 떫음이 강해집니다. 70~80℃가 기본입니다.",
-          en: "Water that is too hot makes green tea bitter; 70\u201380\u00b0C is the basics.",
-          "zh-CN": "水太烫绿茶会苦涩,70~80℃是基本。", "zh-TW": "水太燙綠茶會苦澀,70~80℃是基本。",
-          ja: "熱すぎる湯では緑茶の苦渋みが強くなります。70〜80℃が基本です。" }
+        explain: { ko: "세차는 보이차·우롱 등에서 잎을 깨우는 용도입니다. 섬세한 녹차·백차는 첫물을 마시는 편이 좋습니다.",
+          en: "Rinsing wakes up pu-erh and oolong; delicate green/white teas are better drunk from the first infusion.",
+          "zh-CN": "洗茶多用于普洱、乌龙唤醒茶叶;细腻的绿茶白茶宜喝头泡。",
+          "zh-TW": "洗茶多用於普洱、烏龍喚醒茶葉;細膩的綠茶白茶宜喝頭泡。",
+          ja: "洗茶はプーアルや烏龍を目覚めさせるもの。繊細な緑茶・白茶は一煎目から飲む方がよいです。" }
       },
       {
-        stem: { ko: "차를 우리기 전에 다구를 뜨거운 물로 데우는 이유는?",
-          en: "Why warm the teaware with hot water before brewing?",
-          "zh-CN": "泡茶前为什么要用热水温茶具?", "zh-TW": "泡茶前為什麼要用熱水溫茶具?",
-          ja: "淹れる前に茶器を湯で温める理由は?" },
+        stem: { ko: "경도가 높은 물로 차를 우리면 나타날 수 있는 변화는?",
+          en: "What can happen when brewing with very hard water?",
+          "zh-CN": "用硬度高的水泡茶可能出现什么变化?", "zh-TW": "用硬度高的水泡茶可能出現什麼變化?",
+          ja: "硬度の高い水で淹れると起こりうる変化は?" },
         choices: [
-          { ko: "물의 온도가 갑자기 떨어지지 않게 하고 향을 열기 위해",
-            en: "So the water does not cool suddenly and the aroma opens up",
-            "zh-CN": "不让水温骤降,也让香气打开", "zh-TW": "不讓水溫驟降,也讓香氣打開",
-            ja: "湯温が急に下がらないようにし、香りを開くため" },
-          { ko: "다구를 소독해 균을 모두 없애기 위해",
-            en: "To sterilize the teaware completely",
-            "zh-CN": "给茶具消毒杀菌", "zh-TW": "給茶具消毒殺菌",
-            ja: "茶器を消毒して菌をなくすため" },
-          { ko: "찻잎을 미리 불리기 위해",
-            en: "To soak the leaves in advance",
-            "zh-CN": "提前把茶叶泡开", "zh-TW": "提前把茶葉泡開",
-            ja: "茶葉を先にふやかすため" },
-          { ko: "물의 양을 재기 위해",
-            en: "To measure the water",
-            "zh-CN": "为了量水", "zh-TW": "為了量水",
-            ja: "湯の量を量るため" }
+          { ko: "미네랄이 향을 둔하게 하고 탕색이 탁해지거나 침전이 생길 수 있다",
+            en: "Minerals can dull aroma, cloud the liquor, or form sediment",
+            "zh-CN": "矿物质会使香气变钝、茶汤浑浊或产生沉淀",
+            "zh-TW": "礦物質會使香氣變鈍、茶湯渾濁或產生沉澱",
+            ja: "ミネラルが香りを鈍らせ、水色が濁ったり沈殿が生じたりする" },
+          { ko: "칼슘이 카테킨을 모두 분해해 카페인이 사라진다",
+            en: "Calcium breaks down all catechins and caffeine disappears",
+            "zh-CN": "钙分解全部儿茶素,咖啡因消失", "zh-TW": "鈣分解全部兒茶素,咖啡因消失",
+            ja: "カルシウムがカテキンをすべて分解しカフェインが消える" },
+          { ko: "물이 알칼리성이 돼 녹차가 홍차로 변한다",
+            en: "The water turns alkaline and green tea becomes black tea",
+            "zh-CN": "水变碱性,绿茶变成红茶", "zh-TW": "水變鹼性,綠茶變成紅茶",
+            ja: "水がアルカリ性になり緑茶が紅茶に変わる" },
+          { ko: "미네랄이 잎을 코팅해 몇 번을 우려도 맛이 일정하다",
+            en: "Minerals coat leaves so every infusion tastes identical",
+            "zh-CN": "矿物质包裹叶子,每泡味道都一样", "zh-TW": "礦物質包裹葉子,每泡味道都一樣",
+            ja: "ミネラルが葉を覆い、何煎でも味が一定になる" }
         ],
         answer: 0,
-        explain: { ko: "데운 다구는 우림 온도를 지켜 주고 차향을 맑게 엽니다.",
-          en: "Warmed teaware holds the brewing temperature and opens the aroma.",
-          "zh-CN": "温过的茶具能守住水温,让茶香更清。", "zh-TW": "溫過的茶具能守住水溫,讓茶香更清。",
-          ja: "温めた茶器は湯温を守り、茶の香りを澄ませます。" }
+        explain: { ko: "경수는 차 향을 둔하게 하고 탁함·침전의 원인이 됩니다. 연수에 가까운 물이 무난합니다.",
+          en: "Hard water dulls aroma and can cloud the liquor; softer water is safer.",
+          "zh-CN": "硬水会钝化茶香并导致浑浊沉淀,软水更稳妥。", "zh-TW": "硬水會鈍化茶香並導致渾濁沉澱,軟水更穩妥。",
+          ja: "硬水は香りを鈍らせ濁りや沈殿の原因に。軟水寄りが無難です。" }
       },
       {
-        stem: { ko: "입문자가 잎차 양을 잡을 때 기본 기준은?",
-          en: "A basic leaf amount for beginners?",
-          "zh-CN": "新手抓茶叶量的基本标准是?", "zh-TW": "新手抓茶葉量的基本標準是?",
-          ja: "入門者が茶葉の量を決める基本は?" },
+        stem: { ko: "같은 잎으로 여러 번 우릴 때 시간 조절의 기본은?",
+          en: "How should steeping time change across multiple infusions of the same leaves?",
+          "zh-CN": "同一茶叶多次冲泡时,时间调节的基本原则是?", "zh-TW": "同一茶葉多次沖泡時,時間調節的基本原則是?",
+          ja: "同じ葉で何煎も淹れる時の時間調整の基本は?" },
         choices: [
-          { ko: "물 150ml에 잎 3g 안팎에서 시작해 취향대로 조절",
-            en: "Start around 3g of leaf per 150ml of water, then adjust",
-            "zh-CN": "先按150ml水配3g茶叶,再按口味调整",
-            "zh-TW": "先按150ml水配3g茶葉,再按口味調整",
-            ja: "湯150mlに葉3gほどから始め、好みで調整" },
-          { ko: "컵 가득 잎을 채워야 향이 난다",
-            en: "Fill the cup with leaf or there is no aroma",
-            "zh-CN": "杯子装满茶叶才有香", "zh-TW": "杯子裝滿茶葉才有香",
-            ja: "カップ一杯に葉を詰めないと香らない" },
-          { ko: "잎 한 장이면 충분하다",
-            en: "A single leaf is enough",
-            "zh-CN": "一片叶子就够了", "zh-TW": "一片葉子就夠了",
-            ja: "葉一枚で十分" },
-          { ko: "양은 상관없고 시간만 길게",
-            en: "Amount does not matter, just steep longer",
-            "zh-CN": "量无所谓,时间泡长就行", "zh-TW": "量無所謂,時間泡長就行",
-            ja: "量は関係なく時間だけ長く" }
+          { ko: "잎이 열린 두 번째 우림은 짧게, 이후 회차마다 조금씩 길게",
+            en: "Shorter for the second infusion once leaves open, then gradually longer each round",
+            "zh-CN": "叶子展开后的第二泡短些,之后每泡逐渐延长",
+            "zh-TW": "葉子展開後的第二泡短些,之後每泡逐漸延長",
+            ja: "葉が開いた二煎目は短く、その後は一煎ごとに少しずつ長く" },
+          { ko: "매 회차 물 온도를 10℃씩 낮춰야 한다",
+            en: "Lower the water temperature by 10C every round",
+            "zh-CN": "每泡水温降低10℃", "zh-TW": "每泡水溫降低10℃",
+            ja: "一煎ごとに湯温を10℃ずつ下げる" },
+          { ko: "회차가 늘수록 잎을 조금씩 더 넣어야 한다",
+            en: "Add a little more leaf each round",
+            "zh-CN": "泡数越多越要加茶叶", "zh-TW": "泡數越多越要加茶葉",
+            ja: "煎数が増えるほど葉を少しずつ足す" },
+          { ko: "첫 우림을 가장 길게 하면 뒤는 모두 같은 시간으로 충분하다",
+            en: "Make the first infusion longest; the rest can all be equal",
+            "zh-CN": "第一泡最长,后面每泡时间相同即可", "zh-TW": "第一泡最長,後面每泡時間相同即可",
+            ja: "一煎目を最長にすれば後はすべて同じ時間でよい" }
         ],
         answer: 0,
-        explain: { ko: "150ml에 3g 안팎이 티키피디아의 기본 기준입니다. 진하면 줄이고 연하면 늘리세요.",
-          en: "About 3g per 150ml is the baseline; adjust to taste.",
-          "zh-CN": "150ml配3g左右是基本,浓了减、淡了加。", "zh-TW": "150ml配3g左右是基本,濃了減、淡了加。",
-          ja: "150mlに3gほどが基本。濃ければ減らし、薄ければ増やしましょう。" }
+        explain: { ko: "열린 잎은 빨리 우러납니다. 두 번째를 짧게 잡고 이후 조금씩 늘리는 것이 기본입니다.",
+          en: "Opened leaves extract fast: keep the second infusion short, then lengthen gradually.",
+          "zh-CN": "展开的叶子出味快,第二泡宜短,之后逐渐延长。", "zh-TW": "展開的葉子出味快,第二泡宜短,之後逐漸延長。",
+          ja: "開いた葉は早く出ます。二煎目を短くし、その後少しずつ延ばすのが基本です。" }
       }
     ],
     cat10: [
       {
-        stem: { ko: "녹차·백차·황차·우롱차·홍차·흑차, 여섯 차류의 차이는 주로 어디서 올까요?",
-          en: "What mainly separates the six tea types \u2014 green, white, yellow, oolong, black and dark?",
-          "zh-CN": "绿茶、白茶、黄茶、乌龙茶、红茶、黑茶六大茶类的区别主要来自哪里?",
-          "zh-TW": "綠茶、白茶、黃茶、烏龍茶、紅茶、黑茶六大茶類的區別主要來自哪裡?",
-          ja: "緑茶・白茶・黄茶・烏龍茶・紅茶・黒茶、六大茶類の違いは主にどこから?" },
+        stem: { ko: "홍차와 흑차의 '발효'가 다른 점은?",
+          en: "How does 'fermentation' differ between black tea and dark tea?",
+          "zh-CN": "红茶与黑茶的\u201c发酵\u201d有何不同?", "zh-TW": "紅茶與黑茶的\u201c發酵\u201d有何不同?",
+          ja: "紅茶と黒茶の「発酵」の違いは?" },
         choices: [
-          { ko: "같은 차나무 잎을 어떻게 만드는가, 제다 방식의 차이",
-            en: "How the same tea leaves are processed",
-            "zh-CN": "同一茶树叶子的制茶方式不同", "zh-TW": "同一茶樹葉子的製茶方式不同",
-            ja: "同じ茶の葉をどう作るか、製茶方法の違い" },
-          { ko: "서로 다른 여섯 종의 나무에서 딴 잎",
-            en: "Leaves from six different tree species",
-            "zh-CN": "来自六种不同树木的叶子", "zh-TW": "來自六種不同樹木的葉子",
-            ja: "異なる六種の木から摘んだ葉" },
-          { ko: "잎에 넣는 색소의 차이",
-            en: "Different colorings added to the leaf",
-            "zh-CN": "茶叶里加的色素不同", "zh-TW": "茶葉裡加的色素不同",
-            ja: "葉に入れる色素の違い" },
-          { ko: "우리는 물의 종류 차이",
-            en: "The kind of water used to brew",
-            "zh-CN": "泡茶用水的种类不同", "zh-TW": "泡茶用水的種類不同",
-            ja: "淹れる水の種類の違い" }
+          { ko: "홍차는 잎 자체 효소에 의한 산화, 흑차는 미생물이 관여하는 후발효가 핵심이다",
+            en: "Black tea is enzymatic oxidation in the leaf; dark tea centers on microbial post-fermentation",
+            "zh-CN": "红茶是叶内酶促氧化,黑茶核心是微生物参与的后发酵",
+            "zh-TW": "紅茶是葉內酶促氧化,黑茶核心是微生物參與的後發酵",
+            ja: "紅茶は葉自体の酵素による酸化、黒茶は微生物が関わる後発酵が核心" },
+          { ko: "홍차는 미생물 발효, 흑차는 효소 산화만으로 만든다",
+            en: "Black tea is microbial; dark tea is only enzymatic oxidation",
+            "zh-CN": "红茶靠微生物,黑茶只靠酶促氧化", "zh-TW": "紅茶靠微生物,黑茶只靠酶促氧化",
+            ja: "紅茶は微生物発酵、黒茶は酵素酸化のみで作る" },
+          { ko: "둘 다 효모를 넣어 술처럼 발효시킨다",
+            en: "Both add yeast and ferment like alcohol",
+            "zh-CN": "两者都加酵母像酿酒一样发酵", "zh-TW": "兩者都加酵母像釀酒一樣發酵",
+            ja: "どちらも酵母を入れ酒のように発酵させる" },
+          { ko: "차이는 이름뿐이고 공정은 완전히 같다",
+            en: "Only the names differ; the process is identical",
+            "zh-CN": "只是名字不同,工艺完全相同", "zh-TW": "只是名字不同,工藝完全相同",
+            ja: "名前が違うだけで工程は完全に同じ" }
         ],
         answer: 0,
-        explain: { ko: "여섯 차류는 모두 차나무 잎입니다. 산화와 제다 방식이 갈라놓습니다.",
-          en: "All six come from the tea plant; oxidation and processing divide them.",
-          "zh-CN": "六大茶类都是茶树叶子,氧化和制法把它们分开。",
-          "zh-TW": "六大茶類都是茶樹葉子,氧化和製法把它們分開。",
-          ja: "六大茶類はすべて茶の葉。酸化と製茶方法が分けています。" }
+        explain: { ko: "홍차의 '완전발효'는 실은 효소 산화입니다. 흑차는 미생물 후발효가 차를 바꿉니다.",
+          en: "Black tea 'full fermentation' is really enzymatic oxidation; dark tea is changed by microbes.",
+          "zh-CN": "红茶的\u201c全发酵\u201d实为酶促氧化,黑茶由微生物后发酵改变。",
+          "zh-TW": "紅茶的\u201c全發酵\u201d實為酶促氧化,黑茶由微生物後發酵改變。",
+          ja: "紅茶の「完全発酵」は実は酵素酸化。黒茶は微生物の後発酵が茶を変えます。" }
       },
       {
-        stem: { ko: "찻잎 보관할 때 피해야 할 다섯 가지는?",
-          en: "The five things to avoid when storing tea leaves?",
-          "zh-CN": "保存茶叶要避开的五样东西是?", "zh-TW": "保存茶葉要避開的五樣東西是?",
-          ja: "茶葉の保管で避ける五つは?" },
+        stem: { ko: "황차를 녹차와 가르는 핵심 공정은?",
+          en: "Which key step separates yellow tea from green tea?",
+          "zh-CN": "把黄茶与绿茶分开的核心工序是?", "zh-TW": "把黃茶與綠茶分開的核心工序是?",
+          ja: "黄茶を緑茶と分ける核心の工程は?" },
         choices: [
-          { ko: "빛·습기·냄새·열·공기",
-            en: "Light, moisture, odors, heat and air",
-            "zh-CN": "光、潮气、异味、热、空气", "zh-TW": "光、潮氣、異味、熱、空氣",
-            ja: "光・湿気・におい・熱・空気" },
-          { ko: "어둠·건조·밀봉·서늘함·고요함",
-            en: "Darkness, dryness, sealing, coolness and quiet",
-            "zh-CN": "黑暗、干燥、密封、阴凉、安静", "zh-TW": "黑暗、乾燥、密封、陰涼、安靜",
-            ja: "暗さ・乾燥・密封・涼しさ・静けさ" },
-          { ko: "나무·종이·유리·도자기·금속",
-            en: "Wood, paper, glass, porcelain and metal",
-            "zh-CN": "木、纸、玻璃、陶瓷、金属", "zh-TW": "木、紙、玻璃、陶瓷、金屬",
-            ja: "木・紙・ガラス・陶磁器・金属" },
-          { ko: "봄·여름·가을·겨울·장마",
-            en: "Spring, summer, autumn, winter and the rainy season",
-            "zh-CN": "春、夏、秋、冬、梅雨", "zh-TW": "春、夏、秋、冬、梅雨",
-            ja: "春・夏・秋・冬・梅雨" }
+          { ko: "살청 뒤 따뜻하고 습한 상태로 쌓아 두는 민황으로 떫음을 누그러뜨린다",
+            en: "Menhuang: piling warm and damp after fixing to soften astringency",
+            "zh-CN": "杀青后趁热潮湿堆积闷黄,柔和涩味", "zh-TW": "殺青後趁熱潮濕堆積悶黃,柔和澀味",
+            ja: "殺青後、温かく湿った状態で積む悶黄で渋みを和らげる" },
+          { ko: "잎을 완전히 산화시켜 탕색을 붉게 만든다",
+            en: "Fully oxidizing leaves to redden the liquor",
+            "zh-CN": "让叶子完全氧化使茶汤变红", "zh-TW": "讓葉子完全氧化使茶湯變紅",
+            ja: "葉を完全に酸化させ水色を赤くする" },
+          { ko: "소나무 연기로 훈연해 향을 입힌다",
+            en: "Smoking over pine to scent the leaves",
+            "zh-CN": "用松烟熏香", "zh-TW": "用松煙燻香",
+            ja: "松の煙で燻して香りを付ける" },
+          { ko: "미생물 발효를 몇 년간 이어 간다",
+            en: "Continuing microbial fermentation for years",
+            "zh-CN": "让微生物发酵持续数年", "zh-TW": "讓微生物發酵持續數年",
+            ja: "微生物発酵を何年も続ける" }
         ],
         answer: 0,
-        explain: { ko: "빛·습기·냄새·열·공기를 피하고 밀봉해 서늘한 곳에 두세요.",
-          en: "Avoid light, moisture, odors, heat and air; seal and keep cool.",
-          "zh-CN": "避开光、潮气、异味、热、空气,密封放在阴凉处。",
-          "zh-TW": "避開光、潮氣、異味、熱、空氣,密封放在陰涼處。",
-          ja: "光・湿気・におい・熱・空気を避け、密封して涼しい所へ。" }
+        explain: { ko: "민황(闷黄)은 황차만의 공정으로, 엽록소가 변하며 황색 탕과 부드러운 맛이 됩니다.",
+          en: "Menhuang is unique to yellow tea, turning liquor yellow and taste mellow.",
+          "zh-CN": "闷黄是黄茶独有工序,使茶汤黄、滋味柔和。", "zh-TW": "悶黃是黃茶獨有工序,使茶湯黃、滋味柔和。",
+          ja: "悶黄は黄茶だけの工程で、水色が黄に、味がまろやかになります。" }
       },
       {
-        stem: { ko: "다음 중 카페인이 없는 것은?",
-          en: "Which of these has no caffeine?",
-          "zh-CN": "以下哪一款不含咖啡因?", "zh-TW": "以下哪一款不含咖啡因?",
-          ja: "次の中でカフェインがないのは?" },
+        stem: { ko: "차광 재배한 잎(말차·옥로 등)의 성분 변화로 맞는 것은?",
+          en: "What changes in shade-grown leaves (matcha, gyokuro)?",
+          "zh-CN": "遮阴栽培的茶叶(抹茶、玉露等)成分变化哪项正确?", "zh-TW": "遮陰栽培的茶葉(抹茶、玉露等)成分變化哪項正確?",
+          ja: "遮光栽培の葉（抹茶・玉露など）の成分変化として正しいのは?" },
         choices: [
-          { ko: "루이보스", en: "Rooibos", "zh-CN": "路易波士", "zh-TW": "路易波士", ja: "ルイボス" },
-          { ko: "말차", en: "Matcha", "zh-CN": "抹茶", "zh-TW": "抹茶", ja: "抹茶" },
-          { ko: "다즐링", en: "Darjeeling", "zh-CN": "大吉岭", "zh-TW": "大吉嶺", ja: "ダージリン" },
-          { ko: "보이차", en: "Pu-erh", "zh-CN": "普洱茶", "zh-TW": "普洱茶", ja: "プーアル茶" }
+          { ko: "빛을 줄이면 아미노산(테아닌)이 늘고 카테킨의 떫음이 상대적으로 부드러워진다",
+            en: "Less light raises amino acids (theanine) and softens catechin astringency relatively",
+            "zh-CN": "减少光照使氨基酸(茶氨酸)增加,儿茶素涩味相对柔和",
+            "zh-TW": "減少光照使氨基酸(茶氨酸)增加,兒茶素澀味相對柔和",
+            ja: "光を減らすとアミノ酸（テアニン）が増え、カテキンの渋みが相対的に柔らかくなる" },
+          { ko: "차광하면 카페인이 완전히 사라진다",
+            en: "Shading removes caffeine completely",
+            "zh-CN": "遮阴后咖啡因完全消失", "zh-TW": "遮陰後咖啡因完全消失",
+            ja: "遮光するとカフェインが完全になくなる" },
+          { ko: "엽록소가 줄어 잎이 누렇게 변한다",
+            en: "Chlorophyll drops and leaves turn yellow",
+            "zh-CN": "叶绿素减少,叶子变黄", "zh-TW": "葉綠素減少,葉子變黃",
+            ja: "葉緑素が減り葉が黄ばむ" },
+          { ko: "당분이 발효돼 알코올이 생긴다",
+            en: "Sugars ferment and produce alcohol",
+            "zh-CN": "糖分发酵产生酒精", "zh-TW": "糖分發酵產生酒精",
+            ja: "糖分が発酵してアルコールが生じる" }
         ],
         answer: 0,
-        explain: { ko: "루이보스는 차나무가 아닌 남아프리카 관목이라 카페인이 없습니다.",
-          en: "Rooibos is a South African shrub, not the tea plant, so it has no caffeine.",
-          "zh-CN": "路易波士是南非灌木,不是茶树,所以不含咖啡因。",
-          "zh-TW": "路易波士是南非灌木,不是茶樹,所以不含咖啡因。",
-          ja: "ルイボスは茶の木ではない南アフリカの低木で、カフェインがありません。" }
+        explain: { ko: "차광은 테아닌을 지키고 엽록소를 늘려 진한 녹색과 감칠맛을 만듭니다. 카페인은 오히려 많은 편입니다.",
+          en: "Shading preserves theanine and boosts chlorophyll; caffeine tends to be high, not gone.",
+          "zh-CN": "遮阴保留茶氨酸、增加叶绿素,咖啡因反而偏高。", "zh-TW": "遮陰保留茶氨酸、增加葉綠素,咖啡因反而偏高。",
+          ja: "遮光はテアニンを守り葉緑素を増やします。カフェインはむしろ多めです。" }
       }
     ]
   };
@@ -2722,24 +2826,70 @@
       used[tea.id] = 1;
       return tea;
     }
+    /* 정답 글자가 문제·선택지에 드러나지 않게 품종명·별칭·원어 표기와
+       이름의 두 글자 조각까지 모두 가립니다(모든 선택지에 똑같이 적용). */
+    function examFragments(names) {
+      var frags = [];
+      (names || []).forEach(function (nm) {
+        if (!nm) return;
+        var clean = String(nm).replace(/[\s()·・\-_/]/g, "");
+        if (clean.length >= 2 || (clean.length === 1 && /[가-힣一-鿿ぁ-んァ-ヶ]/.test(clean))) frags.push(clean);
+        if (/[가-힣一-鿿ぁ-んァ-ヶ]/.test(clean) && clean.length >= 3) {
+          for (var i = 0; i + 2 <= clean.length; i++) frags.push(clean.slice(i, i + 2));
+        }
+        String(nm).split(/[^A-Za-zÀ-ÿ]+/).forEach(function (w) {
+          if (w.length >= 4) frags.push(w);
+        });
+      });
+      return frags.filter(function (v, ix, arr) { return arr.indexOf(v) === ix; })
+        .sort(function (a, b) { return b.length - a.length; });
+    }
+    function examRedactNames(text, names) {
+      var out = String(text || "");
+      examFragments(names).forEach(function (fr) {
+        var escRe = fr.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        out = out.replace(new RegExp(escRe, "gi"), "○○");
+      });
+      return out.replace(/(○○\s*){3,}/g, "○○ ");
+    }
+    function teaNames(x) {
+      return [x.name, x.hz, x.hs, x.rom, x.sub].concat(x.alias || []);
+    }
     function fieldQ(catIx, stemKey, field) {
-      /* 일부 언어 팩에 없는 필드(일본어 origin·flavor 등)는 가까운 필드로 대신 출제 */
       var val = function (x) {
         if (x[field]) return x[field];
-        if (field === "origin" && x.country) return x.country[lang] || x.country.en || "";
         if (field === "flavor") return x.oneLine || "";
         return "";
       };
-      for (var attempt = 0; attempt < 8; attempt++) {
+      for (var attempt = 0; attempt < 14; attempt++) {
         var tea = freshTea();
         if (!tea) return;
         if (!val(tea)) continue;
-        var pool = examSample(teas.filter(function (x) { return x.id !== tea.id && val(x); }), 16)
-          .map(val)
-          .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== val(tea); })
-          .slice(0, 3);
-        if (pool.length < 3) continue;
-        var made = examChoices(val(tea), pool);
+        /* 난이도: 같은 차류·같은 나라권에서, 길이가 비슷한 설명을 오답으로 */
+        var cands = teas.filter(function (x) {
+          return x.id !== tea.id && val(x) && val(x) !== val(tea);
+        }).sort(function (a, b) {
+          function score(x) {
+            var sc = Math.abs(val(x).length - val(tea).length);
+            if (x.group !== tea.group) sc += 1000;
+            var ca = x.country && (x.country.code || x.country.en);
+            var cb = tea.country && (tea.country.code || tea.country.en);
+            if (ca !== cb) sc += 200;
+            return sc;
+          }
+          return score(a) - score(b);
+        }).slice(0, 14);
+        var picked = examSample(cands, Math.min(8, cands.length));
+        var names = teaNames(tea);
+        picked.forEach(function (x) { names = names.concat(teaNames(x)); });
+        var correct = examRedactNames(val(tea), names);
+        var distractors = [];
+        picked.forEach(function (x) {
+          var tx = examRedactNames(val(x), names);
+          if (tx.length >= 4 && tx !== correct && distractors.indexOf(tx) < 0) distractors.push(tx);
+        });
+        if (correct.length < 4 || distractors.length < 3) continue;
+        var made = examChoices(correct, distractors.slice(0, 3));
         qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
           choices: made.choices, answer: made.answer, explain: tea.oneLine });
         return;
@@ -2749,76 +2899,86 @@
       var q = examBankQ(catKey);
       if (q) { q.cat = EXAM_CATS[catIx]; qs.push(q); }
     }
-    /* ① 산지·떼루아 */
-    fieldQ(0, "exam.qOrigin", "origin");
+    /* ① 떼루아 — 산지가 아니라 토양·기후·고도·환경의 영향만 출제 */
+    bankQ(0, "cat1");
     /* ② 역사와 문화 이야기 */
     fieldQ(1, "exam.qStory", "story");
     /* ③ 이름의 유래 */
     bankQ(2, "cat3");
-    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아 */
+    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아.
+       온도·시간 오답은 정답과 가까운 수치로 만듭니다. */
     if (Math.random() < 0.5) {
       fieldQ(3, "exam.qProcess", "process");
     } else {
       var tea4 = freshTea();
       if (tea4 && tea4.tempRange && tea4.steeps && tea4.steeps.length) {
-        var pairOf = function (x) { return x.tempRange + " · " + fmtDur(x.steeps[0]); };
-        var myPair = pairOf(tea4);
-        var pPool = examSample(teas.filter(function (x) { return x.id !== tea4.id && x.tempRange && x.steeps && x.steeps.length; }), 16)
-          .map(pairOf)
-          .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myPair; })
-          .slice(0, 3);
-        if (pPool.length === 3) {
-          var made4 = examChoices(myPair, pPool);
+        var nums = String(tea4.tempRange).match(/\d+/g) || [];
+        var lo = parseInt(nums[0], 10), hi = parseInt(nums[1] || nums[0], 10);
+        var steep0 = tea4.steeps[0];
+        function pairText(dTemp, mul) {
+          var a = Math.max(40, Math.min(100, lo + dTemp));
+          var b = Math.max(a, Math.min(100, hi + dTemp));
+          var range = a === b ? a + "℃" : a + "~" + b + "℃";
+          return range + " · " + fmtDur(Math.max(5, Math.round(steep0 * mul)));
+        }
+        var myPair = pairText(0, 1);
+        var variants = [pairText(-10, 1), pairText(10, 1), pairText(-5, 2),
+          pairText(5, 0.5), pairText(0, 2), pairText(0, 0.5), pairText(-10, 0.5), pairText(10, 2)]
+          .filter(function (v, ix, arr) { return v !== myPair && arr.indexOf(v) === ix; });
+        if (variants.length >= 3) {
+          var made4 = examChoices(myPair, examSample(variants, 3));
           qs.push({ cat: EXAM_CATS[3], stem: t("exam.qTempTime", { name: tea4.name }),
             choices: made4.choices, answer: made4.answer, explain: tea4.oneLine });
+        } else {
+          fieldQ(3, "exam.qProcess", "process");
         }
+      } else {
+        fieldQ(3, "exam.qProcess", "process");
       }
     }
     /* ⑤ 향미와 감각 */
     fieldQ(4, "exam.qFlavor", "flavor");
-    /* ⑥ 성분과 화학·카페인 — 품종별 카페인 함량 범위 */
+    /* ⑥ 성분과 화학·카페인 — 오답은 정답과 가까운 수치 범위 */
     var tea6 = freshTea();
     if (tea6 && tea6.caffeine) {
-      var cafOf = function (x) {
-        return x.caffeine[0] === "none" ? "0mg" : x.caffeine[1] + "~" + x.caffeine[2] + "mg";
-      };
-      var myCaf = cafOf(tea6);
-      var cPool = examSample(teas.filter(function (x) { return x.id !== tea6.id && x.caffeine; }), 24)
-        .map(cafOf)
-        .filter(function (v, ix, arr) { return arr.indexOf(v) === ix && v !== myCaf; })
-        .slice(0, 3);
-      if (cPool.length === 3) {
-        var made6 = examChoices(myCaf, cPool);
+      var cLo = tea6.caffeine[0] === "none" ? 0 : tea6.caffeine[1];
+      var cHi = tea6.caffeine[0] === "none" ? 0 : tea6.caffeine[2];
+      function cafText(a, b) { return a === 0 && b === 0 ? "0mg" : a + "~" + b + "mg"; }
+      var myCaf = cafText(cLo, cHi);
+      var cVars = [];
+      [10, -10, 20, -20, 15].forEach(function (d) {
+        var a = Math.max(0, cLo + d), b = Math.max(a, cHi + d);
+        var tx = cafText(a, b);
+        if (tx !== myCaf && cVars.indexOf(tx) < 0) cVars.push(tx);
+      });
+      if (cLo === 0 && cHi === 0) cVars = ["5~15mg", "10~20mg", "20~30mg"];
+      if (cVars.length >= 3) {
+        var made6 = examChoices(myCaf, examSample(cVars, 3));
         qs.push({ cat: EXAM_CATS[5], stem: t("exam.qCaffeine", { name: tea6.name }),
           choices: made6.choices, answer: made6.answer, explain: tea6.oneLine });
       }
     }
     /* ⑦ 음식 페어링 */
     fieldQ(6, "exam.qPairing", "pairing");
-    /* ⑧ 용어사전 상식 — 설명 → 용어 (설명 속 용어명은 가립니다) */
-    function examRedact(text, names) {
-      var out = text;
-      names.forEach(function (nm) {
-        if (nm) out = out.split(nm).join("○○");
-      });
-      return out;
-    }
-    function termNames(ts) {
-      var arr = [];
-      ts.forEach(function (x) {
-        arr.push(glossName(x));
-        if (x.script) arr.push(x.script);
-      });
-      return arr;
-    }
+    /* ⑧ 용어사전 상식 — 설명 → 용어. 오답은 같은 분류 용어에서,
+       설명 속 용어명·원어·두 글자 조각은 모두 가립니다. */
     var term = examSample(glossTerms(), 1)[0];
     if (term) {
-      var others = examSample(glossTerms().filter(function (x) { return x.id !== term.id; }), 3);
+      var sameCat = glossTerms().filter(function (x) { return x.id !== term.id && x.cat === term.cat; });
+      var otherPool = sameCat.length >= 3 ? sameCat
+        : glossTerms().filter(function (x) { return x.id !== term.id; });
+      var others = examSample(otherPool, 3);
       var made8 = examChoices(glossName(term), others.map(function (x) { return glossName(x); }));
+      var names8 = [];
+      [term].concat(others).forEach(function (x) {
+        names8.push(glossName(x));
+        if (x.script) names8.push(x.script);
+        if (x.name) { names8.push(x.name.ko); names8.push(x.name.en); }
+      });
       qs.push({
         cat: EXAM_CATS[7],
         stem: t("exam.qTerm"),
-        body: examRedact(glossField(term.def), termNames([term].concat(others))),
+        body: examRedactNames(glossField(term.def), names8),
         choices: made8.choices,
         answer: made8.answer,
         explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
@@ -2852,7 +3012,6 @@
     var q = examState.list[examState.idx];
     if (!q) return;
     var html = '<div class="exam-card">';
-    if (q.cat) html += '<p class="exam-cat">' + esc(t(q.cat)) + "</p>";
     html += '<h3 class="exam-stem"><span class="exam-qno">Q' + (examState.idx + 1) + ".</span> " + esc(q.stem) + "</h3>";
     if (q.photo) html += '<img class="exam-photo" src="' + esc(q.photo) + '" alt="" />';
     if (q.body) html += '<p class="exam-qbody">' + esc(q.body) + "</p>";
