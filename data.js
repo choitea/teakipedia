@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 495종을 17개 언어로 수록
+   · 계열 9종 · 품종 507종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28867,6 +28867,18 @@ window.TEAFaiData = (function () {
     "herb-fenugreek": ["none", 0, 0],
     "herb-rose": ["none", 0, 0],
     "herb-butterflypea": ["none", 0, 0],
+    "black-azores": ["mid", 30, 50],
+    "black-krasnodar": ["mid", 30, 50],
+    "black-lankaran": ["high", 40, 65],
+    "black-charleston": ["mid", 30, 50],
+    "etc-cascara": ["low", 5, 15],
+    "herb-dandelion": ["none", 0, 0],
+    "herb-mogwa": ["none", 0, 0],
+    "herb-pine": ["none", 0, 0],
+    "green-karigane": ["low", 10, 25],
+    "dark-batabata": ["low", 15, 30],
+    "green-sayama": ["mid", 25, 45],
+    "black-misiones": ["high", 40, 65],
   };
 
   /* ── BEGIN generated: research ── */
@@ -46527,6 +46539,1382 @@ window.TEAFaiData = (function () {
     "originCountryCode": "th"
   },
 
+  {
+    "id": "black-azores",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "島",
+    "sub": "Azores Tea",
+    "alias": [
+      "아조레스",
+      "고레아나차",
+      "포르투갈 홍차"
+    ],
+    "hz": "亞速爾紅茶",
+    "hs": "亚速尔红茶",
+    "rom": "Chá dos Açores",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-calm",
+    "originCountry": {
+      "ko": "포르투갈",
+      "en": "Portugal",
+      "zh-CN": "葡萄牙",
+      "zh-TW": "葡萄牙"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만들며, 녹차도 함께 생산합니다.",
+        "아조레스 차는 1883년 고레아나 차밭에서 시작돼 유럽에서 가장 오래된 차 생산지로 꼽힙니다. 대서양 한가운데 화산섬의 온화한 기후와 바닷바람, 산성 화산토가 차나무를 키웠고, 지금도 기계보다 손으로 따는 전통이 이어집니다."
+      ],
+      "en": [
+        "Orthodox black-tea making: withering, rolling, oxidation, drying. Green tea is made alongside.",
+        "Azores tea began at the Gorreana estate in 1883 and is counted as Europe's oldest tea production. The mild climate, sea air and acidic volcanic soil of a mid-Atlantic island grew the bushes, and hand plucking is still the tradition."
+      ],
+      "zh-CN": [
+        "萎凋→揉捻→氧化→干燥的正统红茶制法，也生产绿茶。",
+        "亚速尔茶始于1883年的戈雷亚纳茶园，是欧洲最古老的产茶地。大西洋中央火山岛的温和气候、海风与酸性火山土养育了茶树，至今仍以手工采摘为主。"
+      ],
+      "zh-TW": [
+        "萎凋→揉捻→氧化→乾燥的正統紅茶製法，也生產綠茶。",
+        "亞速爾茶始於1883年的戈雷亞納茶園，是歐洲最古老的產茶地。大西洋中央火山島的溫和氣候、海風與酸性火山土養育了茶樹，至今仍以手工採摘為主。"
+      ]
+    },
+    "ko": {
+      "name": "아조레스 홍차",
+      "oneLine": "1883년부터 이어진 유럽에서 가장 오래된 차밭의 홍차 — 대서양 한가운데 섬의 바닷바람이 만든 부드럽고 맑은 맛입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 3분, 두 번째도 3분.",
+      "origin": "포르투갈 아조레스 제도 상미겔섬. 고레아나 차밭이 대표 산지입니다.",
+      "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만들며, 녹차도 함께 생산합니다.",
+      "story": "아조레스 차는 1883년 고레아나 차밭에서 시작돼 유럽에서 가장 오래된 차 생산지로 꼽힙니다. 대서양 한가운데 화산섬의 온화한 기후와 바닷바람, 산성 화산토가 차나무를 키웠고, 지금도 기계보다 손으로 따는 전통이 이어집니다.",
+      "flavor": "붉은 수색에 맥아의 단맛과 옅은 꽃 향. 떫음은 부드럽고 끝맛이 맑습니다.",
+      "pairing": "버터 쿠키, 스콘, 카스텔라 같은 구운 과자와 잘 맞습니다. 부드러운 맥아 단맛이 버터의 고소함을 받쳐 주고, 맑은 끝맛이 입안을 정리합니다. 진한 초콜릿 옆에서는 향이 묻히니 가벼운 디저트와 함께하세요.",
+      "brewTip": "95도에서 3분. 오래 우리면 떫음이 오르니 시간을 지키고, 우유를 넣을 때는 4분까지 늘려도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+      "keywords": "아조레스 홍차 포르투갈 고레아나 유럽 차밭"
+    },
+    "en": {
+      "name": "Azores Black Tea",
+      "oneLine": "Black tea from Europe's oldest tea garden, planted in 1883 — soft and clean, shaped by Atlantic island air.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+      "origin": "São Miguel Island in Portugal's Azores; the Gorreana estate is the best-known garden.",
+      "process": "Orthodox black-tea making: withering, rolling, oxidation, drying. Green tea is made alongside.",
+      "story": "Azores tea began at the Gorreana estate in 1883 and is counted as Europe's oldest tea production. The mild climate, sea air and acidic volcanic soil of a mid-Atlantic island grew the bushes, and hand plucking is still the tradition.",
+      "flavor": "A red liquor with malt sweetness and a light floral note; gentle astringency and a clean finish.",
+      "pairing": "Baked goods such as butter cookies, scones and castella suit it well. Its soft malt sweetness supports the butter, and the clean finish tidies the palate. Beside dark chocolate the aroma fades, so keep to lighter desserts.",
+      "brewTip": "95 °C for 3 minutes. Longer steeping brings up astringency; stretch to 4 minutes only if adding milk.",
+      "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+      "keywords": "azores black tea portugal gorreana europe oldest tea garden"
+    },
+    "zh-CN": {
+      "name": "亚速尔红茶",
+      "oneLine": "1883年延续至今的欧洲最古老茶园的红茶——大西洋岛屿海风造就的柔和清爽。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+      "origin": "葡萄牙亚速尔群岛圣米格尔岛，以戈雷亚纳茶园最有名。",
+      "process": "萎凋→揉捻→氧化→干燥的正统红茶制法，也生产绿茶。",
+      "story": "亚速尔茶始于1883年的戈雷亚纳茶园，是欧洲最古老的产茶地。大西洋中央火山岛的温和气候、海风与酸性火山土养育了茶树，至今仍以手工采摘为主。",
+      "flavor": "汤色红亮，麦芽甜中带淡淡花香，涩感柔和，尾韵干净。",
+      "pairing": "配黄油饼干、司康、卡斯特拉等烘焙点心很合适。柔和的麦芽甜托住黄油香，干净的尾韵收拾口腔。浓巧克力旁香气会被盖住，配清淡甜点更好。",
+      "brewTip": "95度泡3分钟。泡久涩感上升；加牛奶时可延至4分钟。",
+      "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+      "keywords": "亚速尔红茶 葡萄牙 戈雷亚纳 欧洲茶园"
+    },
+    "zh-TW": {
+      "name": "亞速爾紅茶",
+      "oneLine": "1883年延續至今的歐洲最古老茶園的紅茶——大西洋島嶼海風造就的柔和清爽。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+      "origin": "葡萄牙亞速爾群島聖米格爾島，以戈雷亞納茶園最有名。",
+      "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法，也生產綠茶。",
+      "story": "亞速爾茶始於1883年的戈雷亞納茶園，是歐洲最古老的產茶地。大西洋中央火山島的溫和氣候、海風與酸性火山土養育了茶樹，至今仍以手工採摘為主。",
+      "flavor": "湯色紅亮，麥芽甜中帶淡淡花香，澀感柔和，尾韻乾淨。",
+      "pairing": "配奶油餅乾、司康、卡斯特拉等烘焙點心很合適。柔和的麥芽甜托住奶油香，乾淨的尾韻收拾口腔。濃巧克力旁香氣會被蓋住，配清淡甜點更好。",
+      "brewTip": "95度泡3分鐘。泡久澀感上升；加牛奶時可延至4分鐘。",
+      "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+      "keywords": "亞速爾紅茶 葡萄牙 戈雷亞納 歐洲茶園"
+    },
+    "originCountryCode": "pt"
+  },
+  {
+    "id": "black-krasnodar",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "北",
+    "sub": "Krasnodar Tea",
+    "alias": [
+      "크라스노다르",
+      "러시아 홍차",
+      "소치차"
+    ],
+    "hz": "克拉斯諾達爾紅茶",
+    "hs": "克拉斯诺达尔红茶",
+    "rom": "Краснодарский чай",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-herb b-medium k-sweet r-clean s-hot s-milk p-meal c-mid m-cozy",
+    "originCountry": {
+      "ko": "러시아",
+      "en": "Russia",
+      "zh-CN": "俄罗斯",
+      "zh-TW": "俄羅斯"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+        "크라스노다르 차는 세계 최북단 차 산지로 알려져 있습니다. 20세기 초 소치 인근에 처음 심은 차나무가 추운 겨울을 견디며 살아남았고, 러시아에서 나는 유일한 차로 자리 잡았습니다. 차 소비 대국 러시아에서 자국산 차는 이 하나뿐입니다."
+      ],
+      "en": [
+        "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+        "Krasnodar is known as the world's northernmost tea region. Bushes first planted near Sochi in the early 20th century survived the cold winters, and it became Russia's only home-grown tea — in a country that drinks a great deal of tea, this is the sole domestic one."
+      ],
+      "zh-CN": [
+        "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+        "克拉斯诺达尔以世界最北产茶地闻名。20世纪初种在索契附近的茶树熬过了寒冬，成为俄罗斯唯一的国产茶——在喝茶大国俄罗斯，自产茶只有这一种。"
+      ],
+      "zh-TW": [
+        "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+        "克拉斯諾達爾以世界最北產茶地聞名。20世紀初種在索契附近的茶樹熬過了寒冬，成為俄羅斯唯一的國產茶——在喝茶大國俄羅斯，自產茶只有這一種。"
+      ]
+    },
+    "ko": {
+      "name": "크라스노다르 홍차",
+      "oneLine": "북위 43도, 세계에서 가장 북쪽에서 자라는 차 — 겨울을 견딘 잎의 단단하고 구수한 맛입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 3분, 두 번째도 3분.",
+      "origin": "러시아 소치 인근 다곰이스·솔로하울·마체스타 일대. 흑해 연안의 산자락입니다.",
+      "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "story": "크라스노다르 차는 세계 최북단 차 산지로 알려져 있습니다. 20세기 초 소치 인근에 처음 심은 차나무가 추운 겨울을 견디며 살아남았고, 러시아에서 나는 유일한 차로 자리 잡았습니다. 차 소비 대국 러시아에서 자국산 차는 이 하나뿐입니다.",
+      "flavor": "진한 붉은 수색에 맥아와 구운 빵의 구수함, 단단한 바디와 또렷한 떫음.",
+      "pairing": "버터 바른 빵, 잼, 치즈케이크와 잘 맞습니다. 구수한 맥아 향이 버터와 잼의 단맛을 받쳐 주고, 또렷한 떫음이 기름기를 씻어 줍니다. 담백한 생선 요리 옆에서는 차가 세니 피하세요.",
+      "brewTip": "95도에서 3분. 사모바르식으로 진하게 우려 뜨거운 물로 희석해 마셔도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+      "keywords": "크라스노다르 홍차 러시아 소치 최북단"
+    },
+    "en": {
+      "name": "Krasnodar Black Tea",
+      "oneLine": "Tea grown at 43° north, the northernmost tea in the world — firm and toasty, from leaves that endure winter.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+      "origin": "Around Dagomys, Solokhaul and Matsesta near Sochi, Russia, in the foothills by the Black Sea.",
+      "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "story": "Krasnodar is known as the world's northernmost tea region. Bushes first planted near Sochi in the early 20th century survived the cold winters, and it became Russia's only home-grown tea — in a country that drinks a great deal of tea, this is the sole domestic one.",
+      "flavor": "A deep red liquor with malt and toasted-bread warmth, a firm body and clear astringency.",
+      "pairing": "Buttered bread, jam and cheesecake suit it well. Its toasty malt supports butter and jam, and the clear astringency cuts the fat. Beside plain fish dishes the tea is too strong, so keep them apart.",
+      "brewTip": "95 °C for 3 minutes. It also works samovar-style: brew strong and dilute with hot water.",
+      "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+      "keywords": "krasnodar black tea russia sochi northernmost"
+    },
+    "zh-CN": {
+      "name": "克拉斯诺达尔红茶",
+      "oneLine": "北纬43度，世界最北的茶——熬过冬天的叶子，味道扎实而香醇。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+      "origin": "俄罗斯索契附近的达戈梅斯、索洛哈乌尔、马采斯塔一带，黑海沿岸山麓。",
+      "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "story": "克拉斯诺达尔以世界最北产茶地闻名。20世纪初种在索契附近的茶树熬过了寒冬，成为俄罗斯唯一的国产茶——在喝茶大国俄罗斯，自产茶只有这一种。",
+      "flavor": "汤色深红，麦芽与烤面包的香醇，汤体扎实，涩感清晰。",
+      "pairing": "配涂黄油的面包、果酱、芝士蛋糕很合适。香醇的麦芽托住黄油与果酱的甜，清晰的涩感解油腻。清淡鱼菜旁它太强，最好避开。",
+      "brewTip": "95度泡3分钟。也可以茶炊式浓泡再加热水稀释。",
+      "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+      "keywords": "克拉斯诺达尔红茶 俄罗斯 索契 最北"
+    },
+    "zh-TW": {
+      "name": "克拉斯諾達爾紅茶",
+      "oneLine": "北緯43度，世界最北的茶——熬過冬天的葉子，味道紮實而香醇。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+      "origin": "俄羅斯索契附近的達戈梅斯、索洛哈烏爾、馬采斯塔一帶，黑海沿岸山麓。",
+      "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "story": "克拉斯諾達爾以世界最北產茶地聞名。20世紀初種在索契附近的茶樹熬過了寒冬，成為俄羅斯唯一的國產茶——在喝茶大國俄羅斯，自產茶只有這一種。",
+      "flavor": "湯色深紅，麥芽與烤麵包的香醇，湯體紮實，澀感清晰。",
+      "pairing": "配塗奶油的麵包、果醬、起司蛋糕很合適。香醇的麥芽托住奶油與果醬的甜，清晰的澀感解油膩。清淡魚菜旁它太強，最好避開。",
+      "brewTip": "95度泡3分鐘。也可以茶炊式濃泡再加熱水稀釋。",
+      "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+      "keywords": "克拉斯諾達爾紅茶 俄羅斯 索契 最北"
+    },
+    "originCountryCode": "ru"
+  },
+  {
+    "id": "black-lankaran",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "裏",
+    "sub": "Lankaran Tea",
+    "alias": [
+      "렝케란",
+      "아제르바이잔 홍차",
+      "렌케란차"
+    ],
+    "hz": "連科蘭紅茶",
+    "hs": "连科兰红茶",
+    "rom": "Lənkəran çayı",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-floral b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "아제르바이잔",
+      "en": "Azerbaijan",
+      "zh-CN": "阿塞拜疆",
+      "zh-TW": "亞塞拜然"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+        "아제르바이잔 차의 대부분은 렝케란 지역에서 납니다. 카스피해의 습한 공기와 탈리시 산맥이 만드는 아열대 기후가 차나무를 키웠고, 이 나라에서는 차를 아르무두 잔에 따라 잼과 함께 마시는 문화가 깊습니다."
+      ],
+      "en": [
+        "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+        "Most Azerbaijani tea comes from the Lankaran region. Humid Caspian air and the Talysh mountains make a subtropical climate for the bushes, and the country has a deep culture of drinking tea from armudu glasses, often with jam."
+      ],
+      "zh-CN": [
+        "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+        "阿塞拜疆的茶大多产自连科兰地区。里海的湿润空气与塔利什山脉形成亚热带气候养育茶树；这个国家用梨形杯喝茶、配果酱的文化很深。"
+      ],
+      "zh-TW": [
+        "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+        "亞塞拜然的茶大多產自連科蘭地區。裏海的濕潤空氣與塔利什山脈形成亞熱帶氣候養育茶樹；這個國家用梨形杯喝茶、配果醬的文化很深。"
+      ]
+    },
+    "ko": {
+      "name": "렝케란 홍차",
+      "oneLine": "카스피해와 탈리시 산맥 사이 아열대 저지대의 홍차 — 진한 수색과 맥아의 단맛이 또렷합니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 3분, 두 번째도 3분.",
+      "origin": "아제르바이잔 남부 렝케란·아스타라 일대. 카스피해 연안의 아열대 저지대입니다.",
+      "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "story": "아제르바이잔 차의 대부분은 렝케란 지역에서 납니다. 카스피해의 습한 공기와 탈리시 산맥이 만드는 아열대 기후가 차나무를 키웠고, 이 나라에서는 차를 아르무두 잔에 따라 잼과 함께 마시는 문화가 깊습니다.",
+      "flavor": "진한 붉은 수색에 맥아의 단맛과 옅은 꽃 향, 단단한 바디.",
+      "pairing": "잼, 꿀, 버터 과자와 잘 맞습니다. 현지처럼 잼을 곁들이면 맥아의 단맛이 한층 살아나고, 떫음이 단맛을 정리합니다. 담백한 채소 요리 옆에서는 차가 세니 피하세요.",
+      "brewTip": "95도에서 3분. 진하게 우려 아르무두 잔에 따르면 수색이 더 아름답게 보입니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+      "keywords": "렝케란 홍차 아제르바이잔 카스피해 아르무두"
+    },
+    "en": {
+      "name": "Lankaran Black Tea",
+      "oneLine": "Black tea from the subtropical lowlands between the Caspian Sea and the Talysh mountains — deep colour, clear malt sweetness.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+      "origin": "The Lankaran and Astara districts of southern Azerbaijan, subtropical lowland on the Caspian coast.",
+      "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "story": "Most Azerbaijani tea comes from the Lankaran region. Humid Caspian air and the Talysh mountains make a subtropical climate for the bushes, and the country has a deep culture of drinking tea from armudu glasses, often with jam.",
+      "flavor": "A deep red liquor with malt sweetness, a light floral note and a firm body.",
+      "pairing": "Jam, honey and butter biscuits suit it well. Served with jam in the local way, its malt sweetness lifts further while the astringency tidies the sweetness. Beside plain vegetable dishes the tea is too strong.",
+      "brewTip": "95 °C for 3 minutes. Brewed strong and poured into an armudu glass, the colour shows at its best.",
+      "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+      "keywords": "lankaran black tea azerbaijan caspian armudu"
+    },
+    "zh-CN": {
+      "name": "连科兰红茶",
+      "oneLine": "里海与塔利什山脉之间亚热带低地的红茶——汤色深，麦芽甜清晰。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+      "origin": "阿塞拜疆南部连科兰、阿斯塔拉一带，里海沿岸的亚热带低地。",
+      "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "story": "阿塞拜疆的茶大多产自连科兰地区。里海的湿润空气与塔利什山脉形成亚热带气候养育茶树；这个国家用梨形杯喝茶、配果酱的文化很深。",
+      "flavor": "汤色深红，麦芽甜中带淡淡花香，汤体扎实。",
+      "pairing": "配果酱、蜂蜜、黄油饼干很合适。按当地方式配果酱，麦芽甜更突出，涩感收拾甜味。清淡蔬菜菜旁它太强，最好避开。",
+      "brewTip": "95度泡3分钟。浓泡倒入梨形杯，汤色最美。",
+      "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+      "keywords": "连科兰红茶 阿塞拜疆 里海 梨形杯"
+    },
+    "zh-TW": {
+      "name": "連科蘭紅茶",
+      "oneLine": "裏海與塔利什山脈之間亞熱帶低地的紅茶——湯色深，麥芽甜清晰。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+      "origin": "亞塞拜然南部連科蘭、阿斯塔拉一帶，裏海沿岸的亞熱帶低地。",
+      "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "story": "亞塞拜然的茶大多產自連科蘭地區。裏海的濕潤空氣與塔利什山脈形成亞熱帶氣候養育茶樹；這個國家用梨形杯喝茶、配果醬的文化很深。",
+      "flavor": "湯色深紅，麥芽甜中帶淡淡花香，湯體紮實。",
+      "pairing": "配果醬、蜂蜜、奶油餅乾很合適。按當地方式配果醬，麥芽甜更突出，澀感收拾甜味。清淡蔬菜菜旁它太強，最好避開。",
+      "brewTip": "95度泡3分鐘。濃泡倒入梨形杯，湯色最美。",
+      "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+      "keywords": "連科蘭紅茶 亞塞拜然 裏海 梨形杯"
+    },
+    "originCountryCode": "az"
+  },
+  {
+    "id": "black-charleston",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "美",
+    "sub": "Charleston Tea",
+    "alias": [
+      "찰스턴",
+      "미국 홍차",
+      "아메리칸 클래식"
+    ],
+    "hz": "查爾斯頓紅茶",
+    "hs": "查尔斯顿红茶",
+    "rom": "Charleston Tea",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-fruit b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-calm",
+    "originCountry": {
+      "ko": "미국",
+      "en": "United States",
+      "zh-CN": "美国",
+      "zh-TW": "美國"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만들며, 기계 수확을 씁니다.",
+        "찰스턴 차밭은 북미에서 가장 오래된 차 생산지로 알려져 있습니다. 19세기에 심은 차나무의 후손이 지금도 자라며, 미국에서 상업적으로 나는 차의 중심입니다. 아메리칸 클래식이라는 이름으로도 팔립니다."
+      ],
+      "en": [
+        "Orthodox black-tea making — withering, rolling, oxidation, drying — with mechanical harvesting.",
+        "The Charleston tea garden is known as North America's oldest tea producer. Descendants of bushes planted in the 19th century still grow there, at the centre of commercial American tea, also sold as American Classic."
+      ],
+      "zh-CN": [
+        "萎凋→揉捻→氧化→干燥的正统红茶制法，采用机械采摘。",
+        "查尔斯顿茶园以北美最古老的产茶地闻名。19世纪种下的茶树后代至今仍在生长，是美国商业茶的中心，也以“美国经典”之名出售。"
+      ],
+      "zh-TW": [
+        "萎凋→揉捻→氧化→乾燥的正統紅茶製法，採用機械採摘。",
+        "查爾斯頓茶園以北美最古老的產茶地聞名。19世紀種下的茶樹後代至今仍在生長，是美國商業茶的中心，也以「美國經典」之名出售。"
+      ]
+    },
+    "ko": {
+      "name": "찰스턴 홍차",
+      "oneLine": "북미에서 가장 오래된 차밭에서 나는 미국산 홍차 — 부드러운 맥아 단맛의 일상차입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 3분, 두 번째도 3분.",
+      "origin": "미국 사우스캐롤라이나주 와드말로섬, 찰스턴 인근의 차밭입니다.",
+      "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만들며, 기계 수확을 씁니다.",
+      "story": "찰스턴 차밭은 북미에서 가장 오래된 차 생산지로 알려져 있습니다. 19세기에 심은 차나무의 후손이 지금도 자라며, 미국에서 상업적으로 나는 차의 중심입니다. 아메리칸 클래식이라는 이름으로도 팔립니다.",
+      "flavor": "맑은 붉은 수색에 부드러운 맥아 단맛과 옅은 과일 향, 가벼운 떫음.",
+      "pairing": "레몬 케이크, 버터 쿠키, 과일 타르트와 잘 맞습니다. 부드러운 단맛이 디저트의 결을 해치지 않고, 가벼운 떫음이 입안을 정리합니다. 아이스티로 만들어 레몬을 더해도 좋습니다.",
+      "brewTip": "95도에서 3분. 아이스티는 두 배로 진하게 우려 얼음에 부으세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+      "keywords": "찰스턴 홍차 미국 사우스캐롤라이나 아메리칸 클래식"
+    },
+    "en": {
+      "name": "Charleston Black Tea",
+      "oneLine": "American black tea from North America's oldest tea garden — an everyday cup with soft malt sweetness.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+      "origin": "Wadmalaw Island, South Carolina, near Charleston in the United States.",
+      "process": "Orthodox black-tea making — withering, rolling, oxidation, drying — with mechanical harvesting.",
+      "story": "The Charleston tea garden is known as North America's oldest tea producer. Descendants of bushes planted in the 19th century still grow there, at the centre of commercial American tea, also sold as American Classic.",
+      "flavor": "A clear red liquor with soft malt sweetness, a light fruit note and gentle astringency.",
+      "pairing": "Lemon cake, butter cookies and fruit tarts suit it well. Its soft sweetness does not disturb the dessert, and the gentle astringency tidies the palate. It also makes a fine iced tea with lemon.",
+      "brewTip": "95 °C for 3 minutes. For iced tea, brew double strength and pour over ice.",
+      "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+      "keywords": "charleston black tea america south carolina american classic"
+    },
+    "zh-CN": {
+      "name": "查尔斯顿红茶",
+      "oneLine": "北美最古老茶园出产的美国红茶——柔和麦芽甜的日常茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+      "origin": "美国南卡罗来纳州瓦德马洛岛，查尔斯顿附近的茶园。",
+      "process": "萎凋→揉捻→氧化→干燥的正统红茶制法，采用机械采摘。",
+      "story": "查尔斯顿茶园以北美最古老的产茶地闻名。19世纪种下的茶树后代至今仍在生长，是美国商业茶的中心，也以“美国经典”之名出售。",
+      "flavor": "汤色清澈红亮，柔和的麦芽甜与淡淡果香，涩感轻。",
+      "pairing": "配柠檬蛋糕、黄油饼干、水果塔很合适。柔和的甜不扰甜点，轻涩收拾口腔。做成冰茶加柠檬也很好。",
+      "brewTip": "95度泡3分钟。冰茶可双倍浓泡后浇在冰上。",
+      "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+      "keywords": "查尔斯顿红茶 美国 南卡罗来纳 美国经典"
+    },
+    "zh-TW": {
+      "name": "查爾斯頓紅茶",
+      "oneLine": "北美最古老茶園出產的美國紅茶——柔和麥芽甜的日常茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+      "origin": "美國南卡羅來納州瓦德馬洛島，查爾斯頓附近的茶園。",
+      "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法，採用機械採摘。",
+      "story": "查爾斯頓茶園以北美最古老的產茶地聞名。19世紀種下的茶樹後代至今仍在生長，是美國商業茶的中心，也以「美國經典」之名出售。",
+      "flavor": "湯色清澈紅亮，柔和的麥芽甜與淡淡果香，澀感輕。",
+      "pairing": "配檸檬蛋糕、奶油餅乾、水果塔很合適。柔和的甜不擾甜點，輕澀收拾口腔。做成冰茶加檸檬也很好。",
+      "brewTip": "95度泡3分鐘。冰茶可雙倍濃泡後澆在冰上。",
+      "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+      "keywords": "查爾斯頓紅茶 美國 南卡羅來納 美國經典"
+    },
+    "originCountryCode": "us"
+  },
+  {
+    "id": "etc-cascara",
+    "group": "etc",
+    "kind": "tea",
+    "hanja": "咖",
+    "sub": "Cascara",
+    "alias": [
+      "카스카라차",
+      "커피체리차",
+      "키슈르"
+    ],
+    "hz": "咖啡果皮茶",
+    "hs": "咖啡果皮茶",
+    "rom": "Cáscara",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "5g",
+    "water": "200ml",
+    "steeps": [
+      240,
+      240
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-low m-refresh",
+    "originCountry": {
+      "ko": "예멘·에티오피아",
+      "en": "Yemen · Ethiopia",
+      "zh-CN": "也门·埃塞俄比亚",
+      "zh-TW": "葉門·衣索比亞"
+    },
+    "x": {
+      "ko": [
+        "커피 열매에서 씨앗(커피콩)을 빼고 남은 껍질을 햇볕에 말려 씁니다.",
+        "카스카라는 스페인어로 껍질이라는 뜻입니다. 예멘에서는 키슈르라 불러 커피콩보다 먼저 마셔 온 음료로 전해지며, 커피의 고향 에티오피아에서도 오래 마셨습니다. 버려지던 껍질을 살리는 차로 스페셜티 커피 쪽에서 다시 주목받고 있습니다."
+      ],
+      "en": [
+        "The skins left after the coffee seed is removed are dried in the sun.",
+        "Cascara means 'husk' in Spanish. In Yemen it is called qishr and is said to have been drunk before the coffee bean itself; Ethiopia, coffee's homeland, has long drunk it too. As a way of rescuing discarded skins, it is drawing fresh attention in specialty coffee."
+      ],
+      "zh-CN": [
+        "咖啡果实去掉种子（咖啡豆）后剩下的果皮，晒干使用。",
+        "卡斯卡拉在西班牙语中是“果皮”的意思。在也门叫基什尔，据说比咖啡豆本身更早被饮用；咖啡故乡埃塞俄比亚也久有此饮。作为利用废弃果皮的茶，它在精品咖啡界重新受到关注。"
+      ],
+      "zh-TW": [
+        "咖啡果實去掉種子（咖啡豆）後剩下的果皮，曬乾使用。",
+        "卡斯卡拉在西班牙語中是「果皮」的意思。在葉門叫基什爾，據說比咖啡豆本身更早被飲用；咖啡故鄉衣索比亞也久有此飲。作為利用廢棄果皮的茶，它在精品咖啡界重新受到關注。"
+      ]
+    },
+    "ko": {
+      "name": "카스카라",
+      "oneLine": "커피 열매 껍질을 말려 우려 마시는 차 — 커피보다 오래된 음료로, 건포도와 히비스커스 같은 새콤한 단맛입니다.",
+      "oxidation": "무산화 · 카페인 적음",
+      "ratioNote": "200ml에 5g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 4분, 두 번째도 4분.",
+      "origin": "예멘과 에티오피아에서 시작됐고, 지금은 중남미 커피 산지에서도 만듭니다.",
+      "process": "커피 열매에서 씨앗(커피콩)을 빼고 남은 껍질을 햇볕에 말려 씁니다.",
+      "story": "카스카라는 스페인어로 껍질이라는 뜻입니다. 예멘에서는 키슈르라 불러 커피콩보다 먼저 마셔 온 음료로 전해지며, 커피의 고향 에티오피아에서도 오래 마셨습니다. 버려지던 껍질을 살리는 차로 스페셜티 커피 쪽에서 다시 주목받고 있습니다.",
+      "flavor": "붉은 수색에 건포도, 체리, 히비스커스 같은 새콤한 단맛. 커피 맛은 거의 없습니다.",
+      "pairing": "다크 초콜릿, 견과류, 치즈케이크와 잘 맞습니다. 새콤한 단맛이 초콜릿의 쌉쌀함을 받쳐 주고, 가벼운 바디가 입안을 정리합니다. 아이스로 만들어 탄산수를 더해도 좋습니다.",
+      "brewTip": "95도에서 4분. 오래 우리면 새콤함이 강해지니 맛을 보며 시간을 조절하세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 향이 옅으니 개봉 후 몇 달 안에 마세요.",
+      "keywords": "카스카라 커피체리 키슈르 예멘 에티오피아"
+    },
+    "en": {
+      "name": "Cascara",
+      "oneLine": "Tea from dried coffee-cherry skins — older than coffee itself, with raisin and hibiscus-like tart sweetness.",
+      "oxidation": "No oxidation · low caffeine",
+      "ratioNote": "5 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 4 minutes, then 4 minutes again.",
+      "origin": "It began in Yemen and Ethiopia; today coffee regions of Central and South America make it too.",
+      "process": "The skins left after the coffee seed is removed are dried in the sun.",
+      "story": "Cascara means 'husk' in Spanish. In Yemen it is called qishr and is said to have been drunk before the coffee bean itself; Ethiopia, coffee's homeland, has long drunk it too. As a way of rescuing discarded skins, it is drawing fresh attention in specialty coffee.",
+      "flavor": "A red liquor with raisin, cherry and hibiscus-like tart sweetness; almost no coffee flavour.",
+      "pairing": "Dark chocolate, nuts and cheesecake suit it well. Its tart sweetness supports the chocolate's bitterness, and the light body tidies the palate. Iced with sparkling water is also good.",
+      "brewTip": "95 °C for 4 minutes. Longer steeping sharpens the tartness, so adjust to taste.",
+      "keep": "Seal and keep cool and dry; the aroma is quiet, so finish within a few months of opening.",
+      "keywords": "cascara coffee cherry qishr yemen ethiopia"
+    },
+    "zh-CN": {
+      "name": "咖啡果皮茶",
+      "oneLine": "用咖啡果皮晒干冲泡的茶——比咖啡更古老的饮料，葡萄干与洛神花般的酸甜。",
+      "oxidation": "无氧化 · 咖啡因少",
+      "ratioNote": "200毫升配5克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡4分钟，第二泡也4分钟。",
+      "origin": "始于也门与埃塞俄比亚，如今中南美咖啡产区也生产。",
+      "process": "咖啡果实去掉种子（咖啡豆）后剩下的果皮，晒干使用。",
+      "story": "卡斯卡拉在西班牙语中是“果皮”的意思。在也门叫基什尔，据说比咖啡豆本身更早被饮用；咖啡故乡埃塞俄比亚也久有此饮。作为利用废弃果皮的茶，它在精品咖啡界重新受到关注。",
+      "flavor": "汤色红，葡萄干、樱桃、洛神花般的酸甜，几乎没有咖啡味。",
+      "pairing": "配黑巧克力、坚果、芝士蛋糕很合适。酸甜托住巧克力的苦，轻盈汤体收拾口腔。冰饮加气泡水也很好。",
+      "brewTip": "95度泡4分钟。泡久酸味变强，按口味调节时间。",
+      "keep": "密封阴凉干燥保存，香气清淡，开封后几个月内喝完。",
+      "keywords": "咖啡果皮茶 卡斯卡拉 基什尔 也门 埃塞俄比亚"
+    },
+    "zh-TW": {
+      "name": "咖啡果皮茶",
+      "oneLine": "用咖啡果皮曬乾沖泡的茶——比咖啡更古老的飲料，葡萄乾與洛神花般的酸甜。",
+      "oxidation": "無氧化 · 咖啡因少",
+      "ratioNote": "200毫升配5公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡4分鐘，第二泡也4分鐘。",
+      "origin": "始於葉門與衣索比亞，如今中南美咖啡產區也生產。",
+      "process": "咖啡果實去掉種子（咖啡豆）後剩下的果皮，曬乾使用。",
+      "story": "卡斯卡拉在西班牙語中是「果皮」的意思。在葉門叫基什爾，據說比咖啡豆本身更早被飲用；咖啡故鄉衣索比亞也久有此飲。作為利用廢棄果皮的茶，它在精品咖啡界重新受到關注。",
+      "flavor": "湯色紅，葡萄乾、櫻桃、洛神花般的酸甜，幾乎沒有咖啡味。",
+      "pairing": "配黑巧克力、堅果、起司蛋糕很合適。酸甜托住巧克力的苦，輕盈湯體收拾口腔。冰飲加氣泡水也很好。",
+      "brewTip": "95度泡4分鐘。泡久酸味變強，按口味調節時間。",
+      "keep": "密封陰涼乾燥保存，香氣清淡，開封後幾個月內喝完。",
+      "keywords": "咖啡果皮茶 卡斯卡拉 基什爾 葉門 衣索比亞"
+    },
+    "originCountryCode": "ye"
+  },
+  {
+    "id": "herb-dandelion",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "蒲",
+    "sub": "Dandelion Tea",
+    "alias": [
+      "민들레 뿌리차",
+      "포공영차"
+    ],
+    "hz": "蒲公英茶",
+    "hs": "蒲公英茶",
+    "rom": "Dandelion Tea",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      300,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon t-night a-roast a-herb b-medium k-sweet r-clean s-hot p-meal c-none m-calm",
+    "originCountry": {
+      "ko": "유럽·한국 등 전 세계",
+      "en": "Europe, Korea and worldwide",
+      "zh-CN": "欧洲·韩国等世界各地",
+      "zh-TW": "歐洲·韓國等世界各地"
+    },
+    "x": {
+      "ko": [
+        "뿌리를 캐서 씻어 말린 뒤 볶거나, 잎을 말려 우립니다. 뿌리차는 끓여 마시기도 합니다.",
+        "민들레는 유럽에서 오래전부터 약초와 식재료로 써 온 식물입니다. 볶은 뿌리로 만든 차는 커피 대용으로 마셔 왔고, 한국에서도 봄나물과 함께 차로 즐깁니다. 흔한 풀이라 오히려 차로 대접받지 못했던 재료입니다."
+      ],
+      "en": [
+        "Roots are dug, washed, dried and roasted, or leaves are dried and steeped. Root tea is often simmered.",
+        "Dandelion has long been used in Europe as a herb and food. Tea from the roasted root has served as a coffee substitute, and in Korea it is enjoyed alongside spring greens. A plant so common it was rarely treated as tea material."
+      ],
+      "zh-CN": [
+        "根挖出洗净晒干后炒制，或叶子晒干冲泡。根茶常煮着喝。",
+        "蒲公英在欧洲自古就是药草与食材。炒根茶曾作咖啡替代品，在韩国也与春菜一起作茶饮。太常见的草，反而很少被当作茶料。"
+      ],
+      "zh-TW": [
+        "根挖出洗淨曬乾後炒製，或葉子曬乾沖泡。根茶常煮著喝。",
+        "蒲公英在歐洲自古就是藥草與食材。炒根茶曾作咖啡替代品，在韓國也與春菜一起作茶飲。太常見的草，反而很少被當作茶料。"
+      ]
+    },
+    "ko": {
+      "name": "민들레차",
+      "oneLine": "민들레 뿌리를 볶거나 잎을 말려 마시는 구수한 대용차 — 카페인 없이 커피 같은 쌉쌀함을 즐깁니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 5분, 두 번째도 5분.",
+      "origin": "유럽과 한국을 비롯한 전 세계. 들과 길가에 흔한 민들레를 씁니다.",
+      "process": "뿌리를 캐서 씻어 말린 뒤 볶거나, 잎을 말려 우립니다. 뿌리차는 끓여 마시기도 합니다.",
+      "story": "민들레는 유럽에서 오래전부터 약초와 식재료로 써 온 식물입니다. 볶은 뿌리로 만든 차는 커피 대용으로 마셔 왔고, 한국에서도 봄나물과 함께 차로 즐깁니다. 흔한 풀이라 오히려 차로 대접받지 못했던 재료입니다.",
+      "flavor": "진한 갈색 수색에 구수한 볶음 향과 쌉쌀한 끝맛. 잎차는 더 가볍고 풀 향이 납니다.",
+      "pairing": "견과류, 구운 빵, 다크 초콜릿과 잘 맞습니다. 구수한 볶음 향이 견과의 고소함을 이어 주고, 쌉쌀함이 단맛을 정리합니다. 우유를 더하면 라떼처럼 부드러워집니다.",
+      "brewTip": "95도에서 5분. 뿌리차는 약불에 10분 끓이면 구수함이 더 진해집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 볶은 향이 옅어지기 전에 몇 달 안에 마세요.",
+      "keywords": "민들레차 포공영 뿌리차 대용차 무카페인"
+    },
+    "en": {
+      "name": "Dandelion Tea",
+      "oneLine": "A toasty caffeine-free cup from roasted dandelion root or dried leaves — coffee-like bitterness without the caffeine.",
+      "oxidation": "No oxidation · caffeine-free",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 5 minutes, then 5 minutes again.",
+      "origin": "Europe, Korea and worldwide; the common dandelion of fields and roadsides.",
+      "process": "Roots are dug, washed, dried and roasted, or leaves are dried and steeped. Root tea is often simmered.",
+      "story": "Dandelion has long been used in Europe as a herb and food. Tea from the roasted root has served as a coffee substitute, and in Korea it is enjoyed alongside spring greens. A plant so common it was rarely treated as tea material.",
+      "flavor": "A deep brown liquor with toasty roast aroma and a bitter finish; leaf tea is lighter and greener.",
+      "pairing": "Nuts, toasted bread and dark chocolate suit it well. Its toasty aroma carries on from the nuts, and the bitterness tidies sweetness. With milk it turns soft, like a latte.",
+      "brewTip": "95 °C for 5 minutes. Simmering the root for 10 minutes deepens the toastiness.",
+      "keep": "Seal and keep cool and dry; finish within a few months, before the roast aroma fades.",
+      "keywords": "dandelion tea root tea caffeine free substitute"
+    },
+    "zh-CN": {
+      "name": "蒲公英茶",
+      "oneLine": "蒲公英根炒制或叶子晒干的香醇代用茶——无咖啡因也能享受咖啡般的微苦。",
+      "oxidation": "无氧化 · 无咖啡因",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分钟，第二泡也5分钟。",
+      "origin": "欧洲、韩国等世界各地，用田野路边常见的蒲公英。",
+      "process": "根挖出洗净晒干后炒制，或叶子晒干冲泡。根茶常煮着喝。",
+      "story": "蒲公英在欧洲自古就是药草与食材。炒根茶曾作咖啡替代品，在韩国也与春菜一起作茶饮。太常见的草，反而很少被当作茶料。",
+      "flavor": "汤色深褐，炒香醇厚，尾段微苦；叶茶更轻，带青草香。",
+      "pairing": "配坚果、烤面包、黑巧克力很合适。炒香延续坚果的香，微苦收拾甜味。加牛奶则柔和如拿铁。",
+      "brewTip": "95度泡5分钟。根茶小火煮10分钟，香醇更浓。",
+      "keep": "密封阴凉干燥保存，炒香变淡前几个月内喝完。",
+      "keywords": "蒲公英茶 根茶 代用茶 无咖啡因"
+    },
+    "zh-TW": {
+      "name": "蒲公英茶",
+      "oneLine": "蒲公英根炒製或葉子曬乾的香醇代用茶——無咖啡因也能享受咖啡般的微苦。",
+      "oxidation": "無氧化 · 無咖啡因",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡5分鐘，第二泡也5分鐘。",
+      "origin": "歐洲、韓國等世界各地，用田野路邊常見的蒲公英。",
+      "process": "根挖出洗淨曬乾後炒製，或葉子曬乾沖泡。根茶常煮著喝。",
+      "story": "蒲公英在歐洲自古就是藥草與食材。炒根茶曾作咖啡替代品，在韓國也與春菜一起作茶飲。太常見的草，反而很少被當作茶料。",
+      "flavor": "湯色深褐，炒香醇厚，尾段微苦；葉茶更輕，帶青草香。",
+      "pairing": "配堅果、烤麵包、黑巧克力很合適。炒香延續堅果的香，微苦收拾甜味。加牛奶則柔和如拿鐵。",
+      "brewTip": "95度泡5分鐘。根茶小火煮10分鐘，香醇更濃。",
+      "keep": "密封陰涼乾燥保存，炒香變淡前幾個月內喝完。",
+      "keywords": "蒲公英茶 根茶 代用茶 無咖啡因"
+    },
+    "originCountryCode": "eu"
+  },
+  {
+    "id": "herb-mogwa",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "木",
+    "sub": "Quince Tea",
+    "alias": [
+      "모과청차",
+      "목과차"
+    ],
+    "hz": "木瓜茶",
+    "hs": "木瓜茶",
+    "rom": "Mogwa-cha",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "청 2큰술",
+    "water": "200ml",
+    "steeps": [
+      180
+    ],
+    "maxSteep": 1,
+    "oxidationValue": 0,
+    "traits": "t-afternoon t-night a-fruit b-medium k-sweet r-clean s-hot p-dessert c-none m-cozy",
+    "originCountry": {
+      "ko": "한국",
+      "en": "Korea",
+      "zh-CN": "韩国",
+      "zh-TW": "韓國"
+    },
+    "x": {
+      "ko": [
+        "모과를 얇게 썰어 꿀이나 설탕에 재워 청으로 만든 뒤 뜨거운 물에 풉니다. 말린 모과를 끓여 마시기도 합니다.",
+        "모과는 생으로 먹기 어려울 만큼 단단하고 떫지만, 향만큼은 과일 중에서도 손꼽힙니다. 그래서 한국에서는 차로 만들어 그 향을 즐겨 왔고, 유자차·대추차와 함께 겨울 전통차의 한 자리를 차지합니다."
+      ],
+      "en": [
+        "Quince is sliced thin and preserved in honey or sugar as a syrup, then dissolved in hot water. Dried quince is also simmered.",
+        "Quince is too hard and astringent to eat raw, but its fragrance is among the finest of fruits. In Korea it has long been made into tea to enjoy that scent, taking its place among winter traditional teas beside yuja and jujube."
+      ],
+      "zh-CN": [
+        "木瓜切薄片，用蜂蜜或糖腌成糖浆，再用热水冲开。干木瓜也可煮着喝。",
+        "木瓜硬而涩，难以生吃，但香气在水果中首屈一指。韩国人自古做成茶来享受这香气，与柚子茶、红枣茶同为冬季传统茶。"
+      ],
+      "zh-TW": [
+        "木瓜切薄片，用蜂蜜或糖醃成糖漿，再用熱水沖開。乾木瓜也可煮著喝。",
+        "木瓜硬而澀，難以生吃，但香氣在水果中首屈一指。韓國人自古做成茶來享受這香氣，與柚子茶、紅棗茶同為冬季傳統茶。"
+      ]
+    },
+    "ko": {
+      "name": "모과차",
+      "oneLine": "모과를 꿀·설탕에 재워 뜨겁게 마시는 한국 전통차 — 향은 진하고 맛은 새콤달콤합니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 청 2큰술",
+      "rounds": "1회",
+      "steepBasis": "90도 물에 청을 풀어 마십니다.",
+      "origin": "한국 전역. 가을에 익는 모과를 씁니다.",
+      "process": "모과를 얇게 썰어 꿀이나 설탕에 재워 청으로 만든 뒤 뜨거운 물에 풉니다. 말린 모과를 끓여 마시기도 합니다.",
+      "story": "모과는 생으로 먹기 어려울 만큼 단단하고 떫지만, 향만큼은 과일 중에서도 손꼽힙니다. 그래서 한국에서는 차로 만들어 그 향을 즐겨 왔고, 유자차·대추차와 함께 겨울 전통차의 한 자리를 차지합니다.",
+      "flavor": "노란 수색에 진한 모과 향, 새콤달콤한 맛과 옅은 떫음.",
+      "pairing": "약과, 한과, 쌀과자와 잘 맞습니다. 진한 과일 향이 한과의 단맛과 겹쳐도 서로 묻히지 않고, 새콤함이 입안을 정리합니다. 진한 초콜릿 옆에서는 향이 다투니 피하세요.",
+      "brewTip": "90도 물에 청 2큰술. 너무 뜨거우면 향이 날아가니 한 김 식혀 마세요.",
+      "keep": "청은 냉장 보관해 몇 달 안에, 말린 모과는 밀봉해 건조하게 보관하세요.",
+      "keywords": "모과차 모과청 한국 전통차 겨울차"
+    },
+    "en": {
+      "name": "Quince Tea",
+      "oneLine": "A Korean traditional tea of quince preserved in honey or sugar — intensely fragrant, sweet and tart.",
+      "oxidation": "No oxidation · caffeine-free",
+      "ratioNote": "2 tbsp syrup to 200 ml",
+      "rounds": "1 serving",
+      "steepBasis": "Dissolve the syrup in 90 °C water.",
+      "origin": "Across Korea, using quince ripened in autumn.",
+      "process": "Quince is sliced thin and preserved in honey or sugar as a syrup, then dissolved in hot water. Dried quince is also simmered.",
+      "story": "Quince is too hard and astringent to eat raw, but its fragrance is among the finest of fruits. In Korea it has long been made into tea to enjoy that scent, taking its place among winter traditional teas beside yuja and jujube.",
+      "flavor": "A yellow liquor with intense quince fragrance, sweet-tart flavour and light astringency.",
+      "pairing": "Yakgwa, hangwa and rice crackers suit it well. Its strong fruit scent stands beside the sweets without either fading, and the tartness tidies the palate. Beside dark chocolate the aromas clash, so keep them apart.",
+      "brewTip": "2 tablespoons of syrup in 90 °C water. If too hot the fragrance flies off, so let it cool a breath first.",
+      "keep": "Keep syrup refrigerated and use within a few months; keep dried quince sealed and dry.",
+      "keywords": "quince tea mogwa korean traditional winter tea"
+    },
+    "zh-CN": {
+      "name": "木瓜茶",
+      "oneLine": "木瓜用蜂蜜或糖腌制后热水冲饮的韩国传统茶——香气浓，酸甜可口。",
+      "oxidation": "无氧化 · 无咖啡因",
+      "ratioNote": "200毫升配2大勺糖浆",
+      "rounds": "1次",
+      "steepBasis": "90度水冲开糖浆饮用。",
+      "origin": "韩国各地，用秋天成熟的木瓜。",
+      "process": "木瓜切薄片，用蜂蜜或糖腌成糖浆，再用热水冲开。干木瓜也可煮着喝。",
+      "story": "木瓜硬而涩，难以生吃，但香气在水果中首屈一指。韩国人自古做成茶来享受这香气，与柚子茶、红枣茶同为冬季传统茶。",
+      "flavor": "汤色金黄，木瓜香浓，酸甜中带淡淡涩感。",
+      "pairing": "配药果、韩果、米果很合适。浓郁果香与韩果的甜相叠而不互相掩盖，酸味收拾口腔。浓巧克力旁香气相争，最好避开。",
+      "brewTip": "90度水配2大勺糖浆。太烫香气会散，稍凉再喝。",
+      "keep": "糖浆冷藏，几个月内用完；干木瓜密封干燥保存。",
+      "keywords": "木瓜茶 木瓜糖浆 韩国传统茶 冬茶"
+    },
+    "zh-TW": {
+      "name": "木瓜茶",
+      "oneLine": "木瓜用蜂蜜或糖醃製後熱水沖飲的韓國傳統茶——香氣濃，酸甜可口。",
+      "oxidation": "無氧化 · 無咖啡因",
+      "ratioNote": "200毫升配2大勺糖漿",
+      "rounds": "1次",
+      "steepBasis": "90度水沖開糖漿飲用。",
+      "origin": "韓國各地，用秋天成熟的木瓜。",
+      "process": "木瓜切薄片，用蜂蜜或糖醃成糖漿，再用熱水沖開。乾木瓜也可煮著喝。",
+      "story": "木瓜硬而澀，難以生吃，但香氣在水果中首屈一指。韓國人自古做成茶來享受這香氣，與柚子茶、紅棗茶同為冬季傳統茶。",
+      "flavor": "湯色金黃，木瓜香濃，酸甜中帶淡淡澀感。",
+      "pairing": "配藥果、韓果、米果很合適。濃郁果香與韓果的甜相疊而不互相掩蓋，酸味收拾口腔。濃巧克力旁香氣相爭，最好避開。",
+      "brewTip": "90度水配2大勺糖漿。太燙香氣會散，稍涼再喝。",
+      "keep": "糖漿冷藏，幾個月內用完；乾木瓜密封乾燥保存。",
+      "keywords": "木瓜茶 木瓜糖漿 韓國傳統茶 冬茶"
+    },
+    "originCountryCode": "kr"
+  },
+  {
+    "id": "herb-pine",
+    "group": "everyday",
+    "kind": "tea",
+    "hanja": "松",
+    "sub": "Pine Needle Tea",
+    "alias": [
+      "솔잎차",
+      "송엽차"
+    ],
+    "hz": "松葉茶",
+    "hs": "松叶茶",
+    "rom": "Solip-cha",
+    "temp": 90,
+    "tempRange": "85~95℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-afternoon t-night a-herb a-grass b-light k-crisp r-clean s-hot p-solo c-none m-calm",
+    "originCountry": {
+      "ko": "한국",
+      "en": "Korea",
+      "zh-CN": "韩国",
+      "zh-TW": "韓國"
+    },
+    "x": {
+      "ko": [
+        "새순을 따서 씻어 말린 뒤 뜨거운 물에 우립니다. 발효시켜 마시기도 합니다.",
+        "소나무는 한국에서 오래 사랑받아 온 나무이고, 솔잎은 떡을 찌고 술을 빚는 데도 써 왔습니다. 솔잎차는 그 향을 잔에 담은 차로, 산에서 얻는 재료로 마시는 전통 대용차의 하나입니다."
+      ],
+      "en": [
+        "The shoots are picked, washed and dried, then steeped in hot water; sometimes fermented.",
+        "The pine is a long-loved tree in Korea, and its needles have been used for steaming rice cakes and brewing wine. Pine needle tea puts that scent in a cup, one of the traditional substitute teas gathered from the mountains."
+      ],
+      "zh-CN": [
+        "嫩芽摘下洗净晒干，热水冲泡；也有发酵后饮用的。",
+        "松树在韩国是久受喜爱的树，松叶也用于蒸糕、酿酒。松叶茶把这香气装进杯中，是取自山野的传统代用茶之一。"
+      ],
+      "zh-TW": [
+        "嫩芽摘下洗淨曬乾，熱水沖泡；也有發酵後飲用的。",
+        "松樹在韓國是久受喜愛的樹，松葉也用於蒸糕、釀酒。松葉茶把這香氣裝進杯中，是取自山野的傳統代用茶之一。"
+      ]
+    },
+    "ko": {
+      "name": "솔잎차",
+      "oneLine": "소나무 새순을 말려 우려 마시는 한국 전통차 — 솔향이 맑고 맛은 담백합니다.",
+      "oxidation": "무산화 · 카페인 없음",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "90도에서 3분, 두 번째도 3분.",
+      "origin": "한국 전역. 봄에 돋는 소나무 새순을 씁니다.",
+      "process": "새순을 따서 씻어 말린 뒤 뜨거운 물에 우립니다. 발효시켜 마시기도 합니다.",
+      "story": "소나무는 한국에서 오래 사랑받아 온 나무이고, 솔잎은 떡을 찌고 술을 빚는 데도 써 왔습니다. 솔잎차는 그 향을 잔에 담은 차로, 산에서 얻는 재료로 마시는 전통 대용차의 하나입니다.",
+      "flavor": "옅은 황록색 수색에 맑은 솔향과 담백한 맛, 끝에 옅은 쌉쌀함.",
+      "pairing": "송편, 쌀과자, 담백한 한과와 잘 맞습니다. 맑은 솔향이 쌀의 단맛을 해치지 않고, 담백한 맛이 입안을 정리합니다. 진한 양념 음식 옆에서는 향이 묻히니 피하세요.",
+      "brewTip": "90도에서 3분. 오래 우리면 쌉쌀함이 오르니 시간을 지키세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 향이 옅으니 개봉 후 몇 달 안에 마세요.",
+      "keywords": "솔잎차 송엽 한국 전통차 솔향"
+    },
+    "en": {
+      "name": "Pine Needle Tea",
+      "oneLine": "A Korean traditional tea from dried young pine shoots — clear pine scent, plain and clean taste.",
+      "oxidation": "No oxidation · caffeine-free",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "90 °C for 3 minutes, then 3 minutes again.",
+      "origin": "Across Korea, using young pine shoots picked in spring.",
+      "process": "The shoots are picked, washed and dried, then steeped in hot water; sometimes fermented.",
+      "story": "The pine is a long-loved tree in Korea, and its needles have been used for steaming rice cakes and brewing wine. Pine needle tea puts that scent in a cup, one of the traditional substitute teas gathered from the mountains.",
+      "flavor": "A pale yellow-green liquor with clear pine scent, a plain taste and light bitterness at the end.",
+      "pairing": "Songpyeon, rice crackers and plain hangwa suit it well. Its clear pine scent leaves the rice sweetness intact, and the plain taste tidies the palate. Beside heavily seasoned food the scent vanishes, so keep them apart.",
+      "brewTip": "90 °C for 3 minutes. Longer steeping raises the bitterness, so watch the time.",
+      "keep": "Seal and keep cool and dry; the scent is quiet, so finish within a few months of opening.",
+      "keywords": "pine needle tea korean traditional pine scent"
+    },
+    "zh-CN": {
+      "name": "松叶茶",
+      "oneLine": "松树嫩芽晒干冲泡的韩国传统茶——松香清冽，味道淡雅。",
+      "oxidation": "无氧化 · 无咖啡因",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分钟，第二泡也3分钟。",
+      "origin": "韩国各地，用春天新发的松树嫩芽。",
+      "process": "嫩芽摘下洗净晒干，热水冲泡；也有发酵后饮用的。",
+      "story": "松树在韩国是久受喜爱的树，松叶也用于蒸糕、酿酒。松叶茶把这香气装进杯中，是取自山野的传统代用茶之一。",
+      "flavor": "汤色浅黄绿，松香清冽，味道淡雅，尾段微苦。",
+      "pairing": "配松饼、米果、清淡韩果很合适。清冽松香不扰米的甜，淡雅味道收拾口腔。浓调味食物旁香气会被盖住，最好避开。",
+      "brewTip": "90度泡3分钟。泡久苦味上升，要守时间。",
+      "keep": "密封阴凉干燥保存，香气清淡，开封后几个月内喝完。",
+      "keywords": "松叶茶 韩国传统茶 松香"
+    },
+    "zh-TW": {
+      "name": "松葉茶",
+      "oneLine": "松樹嫩芽曬乾沖泡的韓國傳統茶——松香清冽，味道淡雅。",
+      "oxidation": "無氧化 · 無咖啡因",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "90度泡3分鐘，第二泡也3分鐘。",
+      "origin": "韓國各地，用春天新發的松樹嫩芽。",
+      "process": "嫩芽摘下洗淨曬乾，熱水沖泡；也有發酵後飲用的。",
+      "story": "松樹在韓國是久受喜愛的樹，松葉也用於蒸糕、釀酒。松葉茶把這香氣裝進杯中，是取自山野的傳統代用茶之一。",
+      "flavor": "湯色淺黃綠，松香清冽，味道淡雅，尾段微苦。",
+      "pairing": "配松餅、米果、清淡韓果很合適。清冽松香不擾米的甜，淡雅味道收拾口腔。濃調味食物旁香氣會被蓋住，最好避開。",
+      "brewTip": "90度泡3分鐘。泡久苦味上升，要守時間。",
+      "keep": "密封陰涼乾燥保存，香氣清淡，開封後幾個月內喝完。",
+      "keywords": "松葉茶 韓國傳統茶 松香"
+    },
+    "originCountryCode": "kr"
+  },
+  {
+    "id": "green-karigane",
+    "group": "green",
+    "kind": "tea",
+    "hanja": "雁",
+    "sub": "Karigane",
+    "alias": [
+      "카리가네",
+      "교쿠로 줄기차",
+      "안음차"
+    ],
+    "hz": "雁が音茶",
+    "hs": "雁音茶",
+    "rom": "Karigane",
+    "temp": 80,
+    "tempRange": "75~85℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      60,
+      30,
+      30
+    ],
+    "maxSteep": 3,
+    "oxidationValue": 0,
+    "traits": "t-afternoon t-night a-grass a-herb b-light k-sweet r-clean s-hot p-dessert c-low m-calm",
+    "originCountry": {
+      "ko": "일본",
+      "en": "Japan",
+      "zh-CN": "日本",
+      "zh-TW": "日本"
+    },
+    "x": {
+      "ko": [
+        "교쿠로와 고급 센차를 만들 때 분리한 줄기를 증청·건조합니다. 잎보다 카페인이 적습니다.",
+        "카리가네는 기러기 울음소리라는 뜻으로, 교토 찻집에서 고급차의 줄기를 모아 마시던 데서 이름이 알려졌습니다. 일반 줄기차인 쿠키차와 원료 등급이 달라, 단맛과 감칠맛이 한층 깊어 별미로 대접받습니다."
+      ],
+      "en": [
+        "Stems separated when gyokuro and fine sencha are made are steamed and dried; less caffeine than leaf.",
+        "Karigane means 'cry of the wild goose'; the name spread from Kyoto teahouses that gathered the stems of fine teas to drink. The raw material is a grade above ordinary kukicha stem tea, so the sweetness and savouriness run deeper — a treat in its own right."
+      ],
+      "zh-CN": [
+        "制作玉露与高级煎茶时分出的茶茎，经蒸青、干燥。咖啡因比叶茶少。",
+        "“雁音”是大雁鸣声之意，名字源于京都茶馆收集高级茶茶茎饮用的习惯。原料等级高于普通茎茶，甘甜与鲜味更深一层，被当作别有风味的茶。"
+      ],
+      "zh-TW": [
+        "製作玉露與高級煎茶時分出的茶莖，經蒸菁、乾燥。咖啡因比葉茶少。",
+        "「雁音」是大雁鳴聲之意，名字源於京都茶館收集高級茶茶莖飲用的習慣。原料等級高於普通莖茶，甘甜與鮮味更深一層，被當作別有風味的茶。"
+      ]
+    },
+    "ko": {
+      "name": "카리가네차",
+      "oneLine": "교쿠로·고급 센차의 줄기만 모아 만든 줄기차 — 쓴맛 없이 달고 감칠맛이 깊습니다.",
+      "oxidation": "0%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "80도에서 1분, 두 번째부터 30초씩.",
+      "origin": "일본 교토·우지 일대. 고급차 제조 과정에서 선별한 줄기를 씁니다.",
+      "process": "교쿠로와 고급 센차를 만들 때 분리한 줄기를 증청·건조합니다. 잎보다 카페인이 적습니다.",
+      "story": "카리가네는 기러기 울음소리라는 뜻으로, 교토 찻집에서 고급차의 줄기를 모아 마시던 데서 이름이 알려졌습니다. 일반 줄기차인 쿠키차와 원료 등급이 달라, 단맛과 감칠맛이 한층 깊어 별미로 대접받습니다.",
+      "flavor": "연한 황록색 수색에 크림 같은 단맛과 감칠맛, 떫음은 거의 없습니다.",
+      "pairing": "카스텔라, 푸딩, 화과자와 잘 맞습니다. 크림 같은 단맛이 디저트의 결을 해치지 않고 이어 주며, 감칠맛이 단맛을 정리합니다. 매운 음식 옆에서는 맛이 묻히니 피하세요.",
+      "brewTip": "80도에서 1분. 줄기가 뜨기 쉬우니 가볍게 눌러 적셔 주세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 향이 옅으니 개봉 후 몇 달 안에 마세요.",
+      "keywords": "카리가네차 교토 우지 줄기차 교쿠로 감칠맛"
+    },
+    "en": {
+      "name": "Karigane",
+      "oneLine": "Stem tea gathered only from gyokuro and fine sencha — sweet and deeply savoury, without bitterness.",
+      "oxidation": "0%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "80 °C for 1 minute, then 30 seconds each.",
+      "origin": "Kyoto and Uji in Japan, using stems sorted out in making fine teas.",
+      "process": "Stems separated when gyokuro and fine sencha are made are steamed and dried; less caffeine than leaf.",
+      "story": "Karigane means 'cry of the wild goose'; the name spread from Kyoto teahouses that gathered the stems of fine teas to drink. The raw material is a grade above ordinary kukicha stem tea, so the sweetness and savouriness run deeper — a treat in its own right.",
+      "flavor": "A pale yellow-green liquor with cream-like sweetness and savouriness, almost no astringency.",
+      "pairing": "Castella, pudding and wagashi suit it well. Its creamy sweetness carries on from the dessert, and the savouriness tidies the sweetness. Beside spicy food its flavour vanishes, so keep them apart.",
+      "brewTip": "80 °C for 1 minute. Stems float easily, so press them gently under the water.",
+      "keep": "Seal and keep cool and dry; the aroma is quiet, so finish within a few months of opening.",
+      "keywords": "karigane kyoto uji stem tea gyokuro umami"
+    },
+    "zh-CN": {
+      "name": "雁音茶",
+      "oneLine": "只用玉露与高级煎茶的茶茎做的茎茶——无苦味，甘甜而鲜味深。",
+      "oxidation": "0%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "80度泡1分钟，第二泡起各30秒。",
+      "origin": "日本京都、宇治一带，用高级茶制作时筛出的茶茎。",
+      "process": "制作玉露与高级煎茶时分出的茶茎，经蒸青、干燥。咖啡因比叶茶少。",
+      "story": "“雁音”是大雁鸣声之意，名字源于京都茶馆收集高级茶茶茎饮用的习惯。原料等级高于普通茎茶，甘甜与鲜味更深一层，被当作别有风味的茶。",
+      "flavor": "汤色浅黄绿，奶油般的甘甜与鲜味，几乎不涩。",
+      "pairing": "配卡斯特拉蛋糕、布丁、和果子很合适。奶油般的甜顺着甜点延续，鲜味收拾甜味。辛辣食物旁味道会被盖住，最好避开。",
+      "brewTip": "80度泡1分钟。茶茎易浮，轻轻压入水中。",
+      "keep": "密封阴凉干燥保存，香气清淡，开封后几个月内喝完。",
+      "keywords": "雁音茶 京都 宇治 茎茶 玉露 鲜味"
+    },
+    "zh-TW": {
+      "name": "雁音茶",
+      "oneLine": "只用玉露與高級煎茶的茶莖做的莖茶——無苦味，甘甜而鮮味深。",
+      "oxidation": "0%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "80度泡1分鐘，第二泡起各30秒。",
+      "origin": "日本京都、宇治一帶，用高級茶製作時篩出的茶莖。",
+      "process": "製作玉露與高級煎茶時分出的茶莖，經蒸菁、乾燥。咖啡因比葉茶少。",
+      "story": "「雁音」是大雁鳴聲之意，名字源於京都茶館收集高級茶茶莖飲用的習慣。原料等級高於普通莖茶，甘甜與鮮味更深一層，被當作別有風味的茶。",
+      "flavor": "湯色淺黃綠，奶油般的甘甜與鮮味，幾乎不澀。",
+      "pairing": "配卡斯特拉蛋糕、布丁、和果子很合適。奶油般的甜順著甜點延續，鮮味收拾甜味。辛辣食物旁味道會被蓋住，最好避開。",
+      "brewTip": "80度泡1分鐘。茶莖易浮，輕輕壓入水中。",
+      "keep": "密封陰涼乾燥保存，香氣清淡，開封後幾個月內喝完。",
+      "keywords": "雁音茶 京都 宇治 莖茶 玉露 鮮味"
+    },
+    "originCountryCode": "jp"
+  },
+  {
+    "id": "dark-batabata",
+    "group": "dark",
+    "kind": "tea",
+    "hanja": "泡",
+    "sub": "Batabatacha",
+    "alias": [
+      "바타바타",
+      "일본 후발효차",
+      "도야마차"
+    ],
+    "hz": "バタバタ茶",
+    "hs": "巴塔巴塔茶",
+    "rom": "Batabatacha",
+    "temp": 100,
+    "tempRange": "95~100℃",
+    "leaf": "5g",
+    "water": "300ml",
+    "steeps": [
+      300,
+      300
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-herb a-roast b-medium k-sweet k-grain r-clean s-hot p-meal c-low m-cozy",
+    "originCountry": {
+      "ko": "일본",
+      "en": "Japan",
+      "zh-CN": "日本",
+      "zh-TW": "日本"
+    },
+    "x": {
+      "ko": [
+        "여름 잎을 찌고 쌓아 곰팡이로 한 달 넘게 후발효시킨 뒤 말립니다. 끓여서 차선으로 거품을 내어 마십니다.",
+        "바타바타차는 일본에 단 네 종뿐인 후발효차 중 하나입니다. 끓인 차를 대나무 차선으로 휘저어 거품을 내는 소리와 모습에서 이름이 왔다고 전해지며, 아사히마치에서는 손님을 맞는 차로 이어져 왔습니다."
+      ],
+      "en": [
+        "Summer leaves are steamed, piled and post-fermented with mould for over a month, then dried. The tea is boiled and whisked with a bamboo whisk to raise foam.",
+        "Batabatacha is one of only four post-fermented teas in Japan. Its name is said to come from the sound and sight of whisking the boiled tea to foam, and in Asahi it has long been the tea offered to guests."
+      ],
+      "zh-CN": [
+        "夏叶蒸后堆积，以霉菌后发酵一个多月再晒干。煮茶后用竹茶筅打出泡沫饮用。",
+        "巴塔巴塔茶是日本仅有的四种后发酵茶之一。名字据说来自把煮好的茶打成泡沫的声响与样子，在朝日町一直是待客之茶。"
+      ],
+      "zh-TW": [
+        "夏葉蒸後堆積，以黴菌後發酵一個多月再曬乾。煮茶後用竹茶筅打出泡沫飲用。",
+        "巴塔巴塔茶是日本僅有的四種後發酵茶之一。名字據說來自把煮好的茶打成泡沫的聲響與樣子，在朝日町一直是待客之茶。"
+      ]
+    },
+    "ko": {
+      "name": "바타바타차",
+      "oneLine": "여름 잎을 곰팡이로 후발효시켜 끓여 거품 내어 마시는 일본 흑차 — 마시는 방식 자체가 콘텐츠입니다.",
+      "oxidation": "후발효",
+      "ratioNote": "300ml에 5g",
+      "rounds": "2회",
+      "steepBasis": "끓는 물에 5분 끓여 거품을 냅니다.",
+      "origin": "일본 도야마현 아사히마치 일대. 일본 후발효차 산지 중 하나입니다.",
+      "process": "여름 잎을 찌고 쌓아 곰팡이로 한 달 넘게 후발효시킨 뒤 말립니다. 끓여서 차선으로 거품을 내어 마십니다.",
+      "story": "바타바타차는 일본에 단 네 종뿐인 후발효차 중 하나입니다. 끓인 차를 대나무 차선으로 휘저어 거품을 내는 소리와 모습에서 이름이 왔다고 전해지며, 아사히마치에서는 손님을 맞는 차로 이어져 왔습니다.",
+      "flavor": "진한 갈색 수색에 구수하고 부드러운 맛, 발효 특유의 은은한 향. 거품이 입안을 부드럽게 감쌉니다.",
+      "pairing": "구운 생선, 쌀밥, 된장국 같은 일상 음식과 잘 맞습니다. 구수한 맛이 음식의 기름기를 정리하고, 거품의 부드러움이 식사와 이어집니다. 달콤한 디저트 옆에서는 맛이 묻히니 피하세요.",
+      "brewTip": "잎을 끓는 물에 넣고 5분 끓인 뒤, 차선으로 거품을 내어 마세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 발효차라 비교적 오래 두어도 됩니다.",
+      "keywords": "바타바타차 도야마 후발효 흑차 거품"
+    },
+    "en": {
+      "name": "Batabatacha",
+      "oneLine": "Japanese dark tea post-fermented with mould, boiled and whisked to a foam — the way of drinking is the story.",
+      "oxidation": "Post-fermented",
+      "ratioNote": "5 g to 300 ml",
+      "rounds": "2 servings",
+      "steepBasis": "Boil 5 minutes in boiling water and whisk to foam.",
+      "origin": "Asahi town in Toyama prefecture, Japan, one of the homes of Japanese post-fermented tea.",
+      "process": "Summer leaves are steamed, piled and post-fermented with mould for over a month, then dried. The tea is boiled and whisked with a bamboo whisk to raise foam.",
+      "story": "Batabatacha is one of only four post-fermented teas in Japan. Its name is said to come from the sound and sight of whisking the boiled tea to foam, and in Asahi it has long been the tea offered to guests.",
+      "flavor": "A deep brown liquor, toasty and soft, with the quiet scent of fermentation; the foam wraps the palate gently.",
+      "pairing": "Grilled fish, rice and miso soup suit it well. Its toasty flavour tidies the fat of the meal, and the soft foam carries on from the food. Beside sweet desserts its flavour fades, so keep them apart.",
+      "brewTip": "Boil the leaves in boiling water for 5 minutes, then whisk to foam before drinking.",
+      "keep": "Seal and keep cool and dry; as a fermented tea it keeps relatively well.",
+      "keywords": "batabatacha toyama post fermented dark tea foam"
+    },
+    "zh-CN": {
+      "name": "巴塔巴塔茶",
+      "oneLine": "夏叶以霉菌后发酵，煮出泡沫饮用的日本黑茶——喝法本身就是故事。",
+      "oxidation": "后发酵",
+      "ratioNote": "300毫升配5克",
+      "rounds": "2次",
+      "steepBasis": "沸水煮5分钟，打出泡沫。",
+      "origin": "日本富山县朝日町一带，日本后发酵茶产地之一。",
+      "process": "夏叶蒸后堆积，以霉菌后发酵一个多月再晒干。煮茶后用竹茶筅打出泡沫饮用。",
+      "story": "巴塔巴塔茶是日本仅有的四种后发酵茶之一。名字据说来自把煮好的茶打成泡沫的声响与样子，在朝日町一直是待客之茶。",
+      "flavor": "汤色深褐，香醇柔和，带发酵特有的淡淡香气；泡沫轻轻包裹口腔。",
+      "pairing": "配烤鱼、米饭、味噌汤等日常食物很合适。香醇味道收拾食物的油腻，泡沫的柔和与餐食相连。甜点旁味道会被盖住，最好避开。",
+      "brewTip": "叶子入沸水煮5分钟，再用茶筅打出泡沫饮用。",
+      "keep": "密封阴凉干燥保存；发酵茶相对耐放。",
+      "keywords": "巴塔巴塔茶 富山 后发酵 黑茶 泡沫"
+    },
+    "zh-TW": {
+      "name": "巴塔巴塔茶",
+      "oneLine": "夏葉以黴菌後發酵，煮出泡沫飲用的日本黑茶——喝法本身就是故事。",
+      "oxidation": "後發酵",
+      "ratioNote": "300毫升配5公克",
+      "rounds": "2次",
+      "steepBasis": "沸水煮5分鐘，打出泡沫。",
+      "origin": "日本富山縣朝日町一帶，日本後發酵茶產地之一。",
+      "process": "夏葉蒸後堆積，以黴菌後發酵一個多月再曬乾。煮茶後用竹茶筅打出泡沫飲用。",
+      "story": "巴塔巴塔茶是日本僅有的四種後發酵茶之一。名字據說來自把煮好的茶打成泡沫的聲響與樣子，在朝日町一直是待客之茶。",
+      "flavor": "湯色深褐，香醇柔和，帶發酵特有的淡淡香氣；泡沫輕輕包裹口腔。",
+      "pairing": "配烤魚、米飯、味噌湯等日常食物很合適。香醇味道收拾食物的油膩，泡沫的柔和與餐食相連。甜點旁味道會被蓋住，最好避開。",
+      "brewTip": "葉子入沸水煮5分鐘，再用茶筅打出泡沫飲用。",
+      "keep": "密封陰涼乾燥保存；發酵茶相對耐放。",
+      "keywords": "巴塔巴塔茶 富山 後發酵 黑茶 泡沫"
+    },
+    "originCountryCode": "jp"
+  },
+  {
+    "id": "green-sayama",
+    "group": "green",
+    "kind": "tea",
+    "hanja": "狭",
+    "sub": "Sayama Tea",
+    "alias": [
+      "사야마",
+      "일본 3대 명차"
+    ],
+    "hz": "狭山茶",
+    "hs": "狭山茶",
+    "rom": "Sayama-cha",
+    "temp": 80,
+    "tempRange": "75~85℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      60,
+      30,
+      30
+    ],
+    "maxSteep": 3,
+    "oxidationValue": 0,
+    "traits": "t-morning t-afternoon a-grass a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+    "originCountry": {
+      "ko": "일본",
+      "en": "Japan",
+      "zh-CN": "日本",
+      "zh-TW": "日本"
+    },
+    "x": {
+      "ko": [
+        "증청 → 유념 → 건조의 센차 제법에, 마지막에 강한 화입(볶음)으로 향을 세우는 것이 특징입니다.",
+        "사야마차는 우지차, 시즈오카차와 함께 일본 3대 명차로 꼽힙니다. 추운 북쪽 한계지에서 자란 두꺼운 잎은 성분이 진해, 강한 화입을 견디며 구수한 향을 냅니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말이 전해집니다."
+      ],
+      "en": [
+        "Sencha making — steaming, rolling, drying — finished with a strong final firing that raises the aroma.",
+        "Sayama tea is counted with Uji and Shizuoka among Japan's three great teas. Thick leaves grown in the cold northern limit are rich in compounds and withstand strong firing, giving a toasty aroma. The saying goes: colour Shizuoka, aroma Uji, taste Sayama."
+      ],
+      "zh-CN": [
+        "蒸青→揉捻→干燥的煎茶制法，最后强火焙香是其特点。",
+        "狭山茶与宇治茶、静冈茶并称日本三大名茶。寒冷北限长出的厚叶内含物丰富，经得起强火，带出香醇火香。有“色在静冈、香在宇治、味在狭山”之说。"
+      ],
+      "zh-TW": [
+        "蒸菁→揉捻→乾燥的煎茶製法，最後強火焙香是其特點。",
+        "狹山茶與宇治茶、靜岡茶並稱日本三大名茶。寒冷北限長出的厚葉內含物豐富，經得起強火，帶出香醇火香。有「色在靜岡、香在宇治、味在狹山」之說。"
+      ]
+    },
+    "ko": {
+      "name": "사야마차",
+      "oneLine": "일본 차 재배 북쪽 한계지에서 두꺼운 잎으로 만드는 센차 — '맛은 사야마'로 불립니다.",
+      "oxidation": "0%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "80도에서 1분, 두 번째부터 30초씩.",
+      "origin": "일본 사이타마현 이루마 일대. 일본 차 재배의 북쪽 한계에 가깝습니다.",
+      "process": "증청 → 유념 → 건조의 센차 제법에, 마지막에 강한 화입(볶음)으로 향을 세우는 것이 특징입니다.",
+      "story": "사야마차는 우지차, 시즈오카차와 함께 일본 3대 명차로 꼽힙니다. 추운 북쪽 한계지에서 자란 두꺼운 잎은 성분이 진해, 강한 화입을 견디며 구수한 향을 냅니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말이 전해집니다.",
+      "flavor": "진한 황록색 수색에 구수한 화입 향과 두툼한 감칠맛, 또렷한 떫음.",
+      "pairing": "구운 생선, 쌀밥, 김밥 같은 일상 음식과 잘 맞습니다. 구수한 향과 두툼한 맛이 음식의 기름기를 정리하고, 떫음이 입안을 씻어 줍니다. 섬세한 디저트 옆에서는 차가 세니 피하세요.",
+      "brewTip": "80도에서 1분. 진하게 느껴지면 물 온도를 낮추고 시간을 줄이세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 몇 달 안에 마시는 것이 좋습니다.",
+      "keywords": "사야마차 사이타마 이루마 센차 일본 3대 명차"
+    },
+    "en": {
+      "name": "Sayama Tea",
+      "oneLine": "Sencha from thick leaves grown at Japan's northern limit of tea — famed with the saying 'taste is Sayama'.",
+      "oxidation": "0%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "80 °C for 1 minute, then 30 seconds each.",
+      "origin": "Around Iruma in Saitama prefecture, Japan, near the northern limit of Japanese tea growing.",
+      "process": "Sencha making — steaming, rolling, drying — finished with a strong final firing that raises the aroma.",
+      "story": "Sayama tea is counted with Uji and Shizuoka among Japan's three great teas. Thick leaves grown in the cold northern limit are rich in compounds and withstand strong firing, giving a toasty aroma. The saying goes: colour Shizuoka, aroma Uji, taste Sayama.",
+      "flavor": "A deep yellow-green liquor with toasty fired aroma, thick savouriness and clear astringency.",
+      "pairing": "Grilled fish, rice and gimbap suit it well. Its toasty aroma and thick taste tidy the fat of the meal, and the astringency rinses the palate. Beside delicate desserts the tea is too strong, so keep them apart.",
+      "brewTip": "80 °C for 1 minute. If it tastes strong, lower the temperature and shorten the time.",
+      "keep": "Seal and keep cool and dry; finish within a few months of opening.",
+      "keywords": "sayama tea saitama iruma sencha three great teas"
+    },
+    "zh-CN": {
+      "name": "狭山茶",
+      "oneLine": "在日本茶栽培北限用厚叶做的煎茶——以“味在狭山”闻名。",
+      "oxidation": "0%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "80度泡1分钟，第二泡起各30秒。",
+      "origin": "日本埼玉县入间一带，接近日本茶栽培的北限。",
+      "process": "蒸青→揉捻→干燥的煎茶制法，最后强火焙香是其特点。",
+      "story": "狭山茶与宇治茶、静冈茶并称日本三大名茶。寒冷北限长出的厚叶内含物丰富，经得起强火，带出香醇火香。有“色在静冈、香在宇治、味在狭山”之说。",
+      "flavor": "汤色深黄绿，火香醇厚，鲜味厚实，涩感清晰。",
+      "pairing": "配烤鱼、米饭、紫菜包饭等日常食物很合适。火香与厚实味道收拾食物油腻，涩感清口。精致甜点旁它太强，最好避开。",
+      "brewTip": "80度泡1分钟。觉得浓就降低水温、缩短时间。",
+      "keep": "密封阴凉干燥保存，开封后几个月内喝完为好。",
+      "keywords": "狭山茶 埼玉 入间 煎茶 日本三大名茶"
+    },
+    "zh-TW": {
+      "name": "狹山茶",
+      "oneLine": "在日本茶栽培北限用厚葉做的煎茶——以「味在狹山」聞名。",
+      "oxidation": "0%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "80度泡1分鐘，第二泡起各30秒。",
+      "origin": "日本埼玉縣入間一帶，接近日本茶栽培的北限。",
+      "process": "蒸菁→揉捻→乾燥的煎茶製法，最後強火焙香是其特點。",
+      "story": "狹山茶與宇治茶、靜岡茶並稱日本三大名茶。寒冷北限長出的厚葉內含物豐富，經得起強火，帶出香醇火香。有「色在靜岡、香在宇治、味在狹山」之說。",
+      "flavor": "湯色深黃綠，火香醇厚，鮮味厚實，澀感清晰。",
+      "pairing": "配烤魚、米飯、紫菜包飯等日常食物很合適。火香與厚實味道收拾食物油膩，澀感清口。精緻甜點旁它太強，最好避開。",
+      "brewTip": "80度泡1分鐘。覺得濃就降低水溫、縮短時間。",
+      "keep": "密封陰涼乾燥保存，開封後幾個月內喝完為好。",
+      "keywords": "狹山茶 埼玉 入間 煎茶 日本三大名茶"
+    },
+    "originCountryCode": "jp"
+  },
+  {
+    "id": "black-misiones",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "南",
+    "sub": "Misiones Tea",
+    "alias": [
+      "미시오네스",
+      "아르헨티나 홍차"
+    ],
+    "hz": "米西奧內斯紅茶",
+    "hs": "米西奥内斯红茶",
+    "rom": "Té de Misiones",
+    "temp": 95,
+    "tempRange": "90~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt b-full k-sweet r-clean s-hot s-milk s-iced p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "아르헨티나",
+      "en": "Argentina",
+      "zh-CN": "阿根廷",
+      "zh-TW": "阿根廷"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조의 홍차 제법으로 만들며, 기계 수확과 CTC 가공도 많습니다.",
+        "아르헨티나는 세계 9위권의 차 생산국이고, 그 중심이 미시오네스입니다. 마테의 나라로 알려졌지만 잎차 생산도 커서, 북미 아이스티 원료의 상당 부분을 공급해 왔습니다. 남미 잎차를 대표하는 산지입니다."
+      ],
+      "en": [
+        "Black-tea making — withering, rolling, oxidation, drying — often with mechanical harvesting and CTC processing.",
+        "Argentina ranks among the world's top tea producers, centred on Misiones. Known as the land of mate, it also grows leaf tea at scale and has supplied much of North America's iced-tea material. It is the representative leaf-tea region of South America."
+      ],
+      "zh-CN": [
+        "萎凋→揉捻→氧化→干燥的红茶制法，机械采摘与CTC加工也多。",
+        "阿根廷是世界前九位的产茶国，中心在米西奥内斯。虽以马黛茶闻名，叶茶产量也大，长期供应北美冰茶原料，是南美叶茶的代表产区。"
+      ],
+      "zh-TW": [
+        "萎凋→揉捻→氧化→乾燥的紅茶製法，機械採摘與CTC加工也多。",
+        "阿根廷是世界前九位的產茶國，中心在米西奧內斯。雖以馬黛茶聞名，葉茶產量也大，長期供應北美冰茶原料，是南美葉茶的代表產區。"
+      ]
+    },
+    "ko": {
+      "name": "미시오네스 홍차",
+      "oneLine": "붉은 흙의 아열대 산지에서 나는 아메리카 최대 차 생산국의 홍차 — 진하고 단단한 일상차입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2회",
+      "steepBasis": "95도에서 3분, 두 번째도 3분.",
+      "origin": "아르헨티나 북동부 미시오네스주. 붉은 흙과 아열대 기후의 산지입니다.",
+      "process": "위조 → 유념 → 산화 → 건조의 홍차 제법으로 만들며, 기계 수확과 CTC 가공도 많습니다.",
+      "story": "아르헨티나는 세계 9위권의 차 생산국이고, 그 중심이 미시오네스입니다. 마테의 나라로 알려졌지만 잎차 생산도 커서, 북미 아이스티 원료의 상당 부분을 공급해 왔습니다. 남미 잎차를 대표하는 산지입니다.",
+      "flavor": "진한 붉은 수색에 맥아의 단맛과 단단한 바디, 또렷한 떫음.",
+      "pairing": "고기 요리, 버터 빵, 치즈와 잘 맞습니다. 단단한 바디와 떫음이 고기의 기름기를 씻어 주고, 맥아 단맛이 빵과 이어집니다. 아이스티로 만들어 레몬을 더해도 좋습니다.",
+      "brewTip": "95도에서 3분. 우유를 넣거나 아이스티로 만들 때 진하게 우려도 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+      "keywords": "미시오네스 홍차 아르헨티나 남미 아이스티"
+    },
+    "en": {
+      "name": "Misiones Black Tea",
+      "oneLine": "Black tea from the red-soil subtropical gardens of the Americas' largest tea producer — strong and firm, an everyday cup.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2 infusions",
+      "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+      "origin": "Misiones province in north-eastern Argentina, red soil and subtropical climate.",
+      "process": "Black-tea making — withering, rolling, oxidation, drying — often with mechanical harvesting and CTC processing.",
+      "story": "Argentina ranks among the world's top tea producers, centred on Misiones. Known as the land of mate, it also grows leaf tea at scale and has supplied much of North America's iced-tea material. It is the representative leaf-tea region of South America.",
+      "flavor": "A deep red liquor with malt sweetness, a firm body and clear astringency.",
+      "pairing": "Meat dishes, buttered bread and cheese suit it well. Its firm body and astringency cut through the fat of meat, and the malt sweetness carries on from the bread. Iced with lemon is also good.",
+      "brewTip": "95 °C for 3 minutes. Brew strong for milk or iced tea.",
+      "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+      "keywords": "misiones black tea argentina south america iced tea"
+    },
+    "zh-CN": {
+      "name": "米西奥内斯红茶",
+      "oneLine": "红土亚热带产区出产的美洲最大产茶国红茶——浓而扎实的日常茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+      "origin": "阿根廷东北部米西奥内斯省，红土与亚热带气候的产区。",
+      "process": "萎凋→揉捻→氧化→干燥的红茶制法，机械采摘与CTC加工也多。",
+      "story": "阿根廷是世界前九位的产茶国，中心在米西奥内斯。虽以马黛茶闻名，叶茶产量也大，长期供应北美冰茶原料，是南美叶茶的代表产区。",
+      "flavor": "汤色深红，麦芽甜，汤体扎实，涩感清晰。",
+      "pairing": "配肉类料理、黄油面包、奶酪很合适。扎实汤体与涩感解肉的油腻，麦芽甜与面包相连。做成冰茶加柠檬也很好。",
+      "brewTip": "95度泡3分钟。加牛奶或做冰茶时可浓泡。",
+      "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+      "keywords": "米西奥内斯红茶 阿根廷 南美 冰茶"
+    },
+    "zh-TW": {
+      "name": "米西奧內斯紅茶",
+      "oneLine": "紅土亞熱帶產區出產的美洲最大產茶國紅茶——濃而紮實的日常茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2泡",
+      "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+      "origin": "阿根廷東北部米西奧內斯省，紅土與亞熱帶氣候的產區。",
+      "process": "萎凋→揉捻→氧化→乾燥的紅茶製法，機械採摘與CTC加工也多。",
+      "story": "阿根廷是世界前九位的產茶國，中心在米西奧內斯。雖以馬黛茶聞名，葉茶產量也大，長期供應北美冰茶原料，是南美葉茶的代表產區。",
+      "flavor": "湯色深紅，麥芽甜，湯體紮實，澀感清晰。",
+      "pairing": "配肉類料理、奶油麵包、起司很合適。紮實湯體與澀感解肉的油膩，麥芽甜與麵包相連。做成冰茶加檸檬也很好。",
+      "brewTip": "95度泡3分鐘。加牛奶或做冰茶時可濃泡。",
+      "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+      "keywords": "米西奧內斯紅茶 阿根廷 南美 冰茶"
+    },
+    "originCountryCode": "ar"
+  },
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
@@ -46686,6 +48074,18 @@ window.TEAFaiData = (function () {
   "herb-fenugreek": "t-morning t-afternoon a-roast a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-none m-cozy",
   "herb-rose": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-calm",
   "herb-butterflypea": "t-afternoon a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-refresh",
+  "black-azores": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-calm",
+  "black-krasnodar": "t-morning t-afternoon a-malt a-herb b-medium k-sweet r-clean s-hot s-milk p-meal c-mid m-cozy",
+  "black-lankaran": "t-morning t-afternoon a-malt a-floral b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+  "black-charleston": "t-morning t-afternoon a-malt a-fruit b-medium k-sweet r-clean s-hot s-iced p-dessert c-mid m-calm",
+  "etc-cascara": "t-morning t-afternoon a-fruit b-light k-sweet r-clean s-hot s-iced p-dessert c-low m-refresh",
+  "herb-dandelion": "t-afternoon t-night a-roast a-herb b-medium k-sweet r-clean s-hot p-meal c-none m-calm",
+  "herb-mogwa": "t-afternoon t-night a-fruit b-medium k-sweet r-clean s-hot p-dessert c-none m-cozy",
+  "herb-pine": "t-afternoon t-night a-herb a-grass b-light k-crisp r-clean s-hot p-solo c-none m-calm",
+  "green-karigane": "t-afternoon t-night a-grass a-herb b-light k-sweet r-clean s-hot p-dessert c-low m-calm",
+  "dark-batabata": "t-morning t-afternoon a-herb a-roast b-medium k-sweet k-grain r-clean s-hot p-meal c-low m-cozy",
+  "green-sayama": "t-morning t-afternoon a-grass a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+  "black-misiones": "t-morning t-afternoon a-malt b-full k-sweet r-clean s-hot s-milk s-iced p-meal c-high m-energy",
 });
 
   /* ── 301종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
@@ -53564,6 +54964,114 @@ window.TEAFaiData = (function () {
       "code": "th"
   },
 
+  "black-azores": {
+    "ko": "포르투갈",
+    "en": "Portugal",
+    "zh-CN": "葡萄牙",
+    "zh-TW": "葡萄牙",
+    "yue": "葡萄牙",
+    "ja": "ポルトガル",
+    "code": "pt"
+  },
+  "black-krasnodar": {
+    "ko": "러시아",
+    "en": "Russia",
+    "zh-CN": "俄罗斯",
+    "zh-TW": "俄羅斯",
+    "yue": "俄羅斯",
+    "ja": "ロシア",
+    "code": "ru"
+  },
+  "black-lankaran": {
+    "ko": "아제르바이잔",
+    "en": "Azerbaijan",
+    "zh-CN": "阿塞拜疆",
+    "zh-TW": "亞塞拜然",
+    "yue": "阿塞拜疆",
+    "ja": "アゼルバイジャン",
+    "code": "az"
+  },
+  "black-charleston": {
+    "ko": "미국",
+    "en": "United States",
+    "zh-CN": "美国",
+    "zh-TW": "美國",
+    "yue": "美國",
+    "ja": "アメリカ",
+    "code": "us"
+  },
+  "etc-cascara": {
+    "ko": "예멘·에티오피아",
+    "en": "Yemen · Ethiopia",
+    "zh-CN": "也门·埃塞俄比亚",
+    "zh-TW": "葉門·衣索比亞",
+    "yue": "也門·埃塞俄比亞",
+    "ja": "イエメン・エチオピア",
+    "code": "ye"
+  },
+  "herb-dandelion": {
+    "ko": "유럽·한국 등 전 세계",
+    "en": "Europe, Korea and worldwide",
+    "zh-CN": "欧洲·韩国等世界各地",
+    "zh-TW": "歐洲·韓國等世界各地",
+    "yue": "歐洲·韓國等世界各地",
+    "ja": "ヨーロッパ・韓国など世界各地",
+    "code": "eu"
+  },
+  "herb-mogwa": {
+    "ko": "한국",
+    "en": "Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國",
+    "yue": "韓國",
+    "ja": "韓国",
+    "code": "kr"
+  },
+  "herb-pine": {
+    "ko": "한국",
+    "en": "Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國",
+    "yue": "韓國",
+    "ja": "韓国",
+    "code": "kr"
+  },
+  "green-karigane": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
+  },
+  "dark-batabata": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
+  },
+  "green-sayama": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
+  },
+  "black-misiones": {
+    "ko": "아르헨티나",
+    "en": "Argentina",
+    "zh-CN": "阿根廷",
+    "zh-TW": "阿根廷",
+    "yue": "阿根廷",
+    "ja": "アルゼンチン",
+    "code": "ar"
+  },
 };
   /* ── END generated: research ── */
 
