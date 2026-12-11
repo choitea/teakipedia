@@ -13002,7 +13002,27 @@ window.TEAFaiI18N = (function () {
     "de": {"member.billingMonthly": "Monatlich", "member.billingAnnual": "Jährlich", "member.annualSave": "2 Monate gratis bei jährlicher Zahlung", "member.personalPriceAnnual": "₩19.000 pro Jahr", "member.teahousePriceAnnual": "₩119.000 pro Jahr", "member.makerPriceAnnual": "₩219.000 pro Jahr"}
   };
   var YUE30 = {"member.billingMonthly": "按月", "member.billingAnnual": "按年", "member.annualSave": "年付送2個月", "member.personalPriceAnnual": "每年 19,000 韓圜", "member.teahousePriceAnnual": "每年 119,000 韓圜", "member.makerPriceAnnual": "每年 219,000 韓圜"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57];
+  /* ── 2026-12-11 V58: 헤더 버전 배지 "(최신)" ── */
+  var V58 = {
+    "ko": {"brand.latest": "최신"},
+    "en": {"brand.latest": "latest"},
+    "zh-CN": {"brand.latest": "最新"},
+    "zh-TW": {"brand.latest": "最新"},
+    "ja": {"brand.latest": "最新"},
+    "hi": {"brand.latest": "नवीनतम"},
+    "th": {"brand.latest": "ล่าสุด"},
+    "vi": {"brand.latest": "mới nhất"},
+    "ar": {"brand.latest": "الأحدث"},
+    "ind": {"brand.latest": "terbaru"},
+    "tur": {"brand.latest": "en son"},
+    "es": {"brand.latest": "última"},
+    "fr": {"brand.latest": "dernière"},
+    "ms": {"brand.latest": "terkini"},
+    "ru": {"brand.latest": "последняя"},
+    "de": {"brand.latest": "neueste"}
+  };
+  var YUE31 = {"brand.latest": "最新"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -13046,6 +13066,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE28) merged[k] = YUE28[k];
       for (k in YUE29) merged[k] = YUE29[k];
       for (k in YUE30) merged[k] = YUE30[k];
+      for (k in YUE31) merged[k] = YUE31[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

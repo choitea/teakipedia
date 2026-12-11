@@ -916,6 +916,30 @@
     }
   }
 
+  /* 헤더 버전 배지 — 웹에서 앱 버전을 직접 읽을 수 없어 결제 서비스
+     사용 가능 여부로 판정합니다.
+       결제 서비스 가능 = Play Billing이 들어간 1.2.6 이상
+       결제 서비스 불가 = 1.2.3 이하 구버전 앱 또는 일반 브라우저
+     새 빌드가 나오면 아래 두 숫자만 바꾸면 됩니다. */
+  var VERSION_WITH_BILLING = "1.2.6";
+  var VERSION_WITHOUT_BILLING = "1.2.3";
+  var versionIsLatest = null; /* null = 판정 전(배지 숨김), true = 최신, false = 구버전 */
+  function paintVersionBadge() {
+    var el = document.getElementById("brandVersion");
+    if (!el || versionIsLatest === null) return;
+    var version = versionIsLatest ? VERSION_WITH_BILLING : VERSION_WITHOUT_BILLING;
+    var label = versionIsLatest ? version + " (" + t("brand.latest") + ")" : version;
+    el.textContent = label;
+    el.setAttribute("aria-label", label);
+    el.hidden = false;
+  }
+  function renderVersionBadge() {
+    playService().then(function (service) {
+      versionIsLatest = !!service;
+      paintVersionBadge();
+    });
+  }
+
   function savePlan(plan, sku, source) {
     storeSet(MEMBER_KEY, { plan: plan, sku: sku, since: Date.now(), source: source });
   }
@@ -1155,6 +1179,7 @@
   }
 
   function renderMemberPanel() {
+    paintVersionBadge(); /* 언어 전환 시 rerender가 이 함수를 부르므로 배지 문구도 새 언어로 */
     var box = $("#memberPanel");
     var main = $("#partnerMain");
     if (main) main.hidden = MEMBERSHIP_LIVE && !unlocked();
@@ -1929,6 +1954,7 @@
   /* ---------------- 시작 ---------------- */
   function init() {
     bridge();
+    renderVersionBadge();
     applyGradeTestDefault();
     var storeInput = $("#storeSearchInput");
     if (storeInput) {
