@@ -2397,8 +2397,33 @@
     );
   }
 
+  /* 개인 회원(rank>=1)부터 열리는 기능 잠금 — 커뮤니티·내 기록 공용 */
+  function memberLocked() {
+    var X = window.TeaFaiExtra;
+    return !!(X && X.membershipLive && X.membershipLive() && X.unlocked && !X.unlocked());
+  }
+  function memberLockHtml(titleKey, bodyKey) {
+    return (
+      '<div class="lock-card"><h3>' + esc(t(titleKey)) + "</h3><p>" +
+      esc(t(bodyKey)) + "</p>" +
+      '<button class="btn btn-dark" type="button" data-member-plans>' +
+      esc(t("member.commPlansBtn")) + "</button></div>"
+    );
+  }
+  document.addEventListener("click", function (e) {
+    if (e.target && e.target.closest && e.target.closest("[data-member-plans]")) go("partner");
+  });
+
   /* 차 상세 안의 내 기록 섹션 — 기존 .detail 폼 그대로 */
   function myRecordInnerHtml(item) {
+    if (memberLocked()) {
+      return (
+        "<h4>" + esc(t("records.title")) + "</h4>" +
+        "<p>" + esc(t("member.recordsLockBody")) + "</p>" +
+        '<button class="btn btn-outline btn-block" type="button" data-member-plans>' +
+        esc(t("member.commPlansBtn")) + "</button>"
+      );
+    }
     var recs = recordsOfTea(item.id);
     return (
       "<h4>" + esc(t("records.title")) +
@@ -2439,6 +2464,8 @@
   function renderCommRecordsEntry() {
     var box = $("#commRecordsEntry");
     if (!box) return;
+    if (memberLocked()) { box.innerHTML = ""; box.hidden = true; return; }
+    box.hidden = false;
     box.innerHTML = recordsEntryHtml();
     bindRecordsEntry(box);
   }
@@ -2447,6 +2474,12 @@
   function renderRecords() {
     var body = $("#recordsBody");
     if (!body) return;
+    if (memberLocked()) {
+      body.innerHTML =
+        '<div class="records-head"><h1>' + esc(t("records.title")) + "</h1></div>" +
+        memberLockHtml("member.recordsLockTitle", "member.recordsLockBody");
+      return;
+    }
     var notes = loadNotes();
     var count = notes.length;
     var avg = count
@@ -6033,8 +6066,7 @@
 
 
   function communityLocked() {
-    var X = window.TeaFaiExtra;
-    return !!(X && X.membershipLive && X.membershipLive() && X.unlocked && !X.unlocked());
+    return memberLocked();
   }
 
   /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
@@ -6056,21 +6088,7 @@
       return false;
     }
     mount.hidden = false;
-    mount.innerHTML =
-      '<div class="lock-card"><h3>' +
-      esc(t("member.commLockTitle")) +
-      "</h3><p>" +
-      esc(t("member.commLockBody")) +
-      "</p>" +
-      '<button class="btn btn-dark" type="button" id="commPlansBtn">' +
-      esc(t("member.commPlansBtn")) +
-      "</button></div>";
-    var btn = $("#commPlansBtn");
-    if (btn) {
-      btn.addEventListener("click", function () {
-        go("partner");
-      });
-    }
+    mount.innerHTML = memberLockHtml("member.commLockTitle", "member.commLockBody");
     return true;
   }
 

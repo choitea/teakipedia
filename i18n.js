@@ -12956,7 +12956,33 @@ window.TEAFaiI18N = (function () {
     "records.count": "{n}條",
     "records.empty": "仲未有記錄。<br />喺茶嘅詳細頁留低評分同備註啦。"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55];
+  /* ── 2026-12-11 V56: 커뮤니티·내 기록 개인 회원부터, 무료 범위 문구 현행화 ── */
+  var V56 = {
+    "ko": {"member.commLockBody": "커뮤니티와 내 기록은 개인 회원(월 1,900원)부터 읽고 쓸 수 있습니다.", "member.recordsLockTitle": "내 기록은 회원에게 열립니다", "member.recordsLockBody": "개인 시음 기록은 개인 회원(월 1,900원)부터 사용할 수 있습니다. 이미 남긴 기록은 구독하면 그대로 보입니다.", "member.freeF2": "우림 타이머·차 퀴즈 이용 가능", "member.personalF1": "커뮤니티 글 읽기와 쓰기·내 기록"},
+    "en": {"member.commLockBody": "The community and your tasting records open from the Personal plan (\u20a91,900/month).", "member.recordsLockTitle": "Your records are open to members", "member.recordsLockBody": "Personal tasting records are available from the Personal plan (\u20a91,900/month). Records you already saved will be there when you subscribe.", "member.freeF2": "Steeping timer & tea quiz", "member.personalF1": "Community posting & your tasting records"},
+    "zh-CN": {"member.commLockBody": "社区和我的记录从个人会员（每月 1,900 韩元）起可使用。", "member.recordsLockTitle": "我的记录向会员开放", "member.recordsLockBody": "个人品茶记录从个人会员（每月 1,900 韩元）起可使用。已保存的记录在订阅后会原样显示。", "member.freeF2": "可使用冲泡计时器和茶知识问答", "member.personalF1": "阅读和发布社区帖子·我的记录"},
+    "zh-TW": {"member.commLockBody": "社群和我的記錄從個人會員（每月 1,900 韓元）起可使用。", "member.recordsLockTitle": "我的記錄向會員開放", "member.recordsLockBody": "個人品茶記錄從個人會員（每月 1,900 韓元）起可使用。已保存的記錄在訂閱後會原樣顯示。", "member.freeF2": "可使用沖泡計時器和茶知識問答", "member.personalF1": "閱讀和發布社群帖子·我的記錄"},
+    "ja": {"member.commLockBody": "コミュニティとマイ記録は個人会員（月1,900ウォン）から利用できます。", "member.recordsLockTitle": "マイ記録は会員向けです", "member.recordsLockBody": "個人のテイスティング記録は個人会員（月1,900ウォン）から利用できます。保存済みの記録は購読後にそのまま表示されます。", "member.freeF2": "抽出タイマーとお茶クイズ", "member.personalF1": "コミュニティの閲覧と投稿・マイ記録"},
+    "hi": {"member.commLockBody": "समुदाय और मेरे रिकॉर्ड व्यक्तिगत सदस्यता (\u20a91,900/माह) से उपलब्ध हैं।", "member.freeF2": "स्टीपिंग टाइमर और चाय क्विज़"},
+    "th": {"member.commLockBody": "ชุมชนและบันทึกของฉันใช้ได้ตั้งแต่สมาชิกส่วนบุคคล (\u20a91,900/เดือน)", "member.freeF2": "ตัวจับเวลาชงชาและควิซชา"},
+    "vi": {"member.commLockBody": "Cộng đồng và ghi chép của tôi có từ gói cá nhân (\u20a91.900/tháng).", "member.freeF2": "Hẹn giờ pha trà và đố vui trà"},
+    "ar": {"member.commLockBody": "المجتمع وسجلاتي متاحان من العضوية الشخصية (\u20a91,900/شهر).", "member.freeF2": "مؤقت النقع ومسابقة الشاي"},
+    "ind": {"member.commLockBody": "Komunitas dan catatan saya tersedia mulai keanggotaan Personal (\u20a91.900/bulan).", "member.freeF2": "Timer seduh & kuis teh"},
+    "tur": {"member.commLockBody": "Topluluk ve kayıtlarım Kişisel üyelikten (\u20a91.900/ay) itibaren kullanılabilir.", "member.freeF2": "Demleme zamanlayıcı ve çay quizi"},
+    "es": {"member.commLockBody": "La comunidad y mis registros están disponibles desde el plan Personal (\u20a91.900/mes).", "member.freeF2": "Temporizador de infusión y quiz de té"},
+    "fr": {"member.commLockBody": "La communauté et mes notes sont disponibles dès l'offre Personnel (\u20a91 900/mois).", "member.freeF2": "Minuteur d'infusion et quiz de thé"},
+    "ms": {"member.commLockBody": "Komuniti dan catatan saya tersedia mulai keahlian Peribadi (\u20a91,900/bulan).", "member.freeF2": "Pemasa bancuhan & kuiz teh"},
+    "ru": {"member.commLockBody": "Сообщество и мои записи доступны с тарифа «Личный» (\u20a91 900/мес).", "member.freeF2": "Таймер заваривания и чайная викторина"},
+    "de": {"member.commLockBody": "Community und meine Aufzeichnungen gibt es ab dem Personal-Plan (\u20a91.900/Monat).", "member.freeF2": "Zieh-Timer & Tee-Quiz"}
+  };
+  var YUE29 = {
+    "member.commLockBody": "社群同我嘅記錄，要個人會員（每月 1,900 韓圜）先可以用。",
+    "member.recordsLockTitle": "我嘅記錄係畀會員用嘅",
+    "member.recordsLockBody": "個人試茶記錄要個人會員（每月 1,900 韓圜）先可以用。之前留低嘅記錄，訂閱之後會原樣顯示。",
+    "member.freeF2": "沖茶計時器同茶知識問答",
+    "member.personalF1": "睇同寫社群帖子·我嘅記錄"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -12998,6 +13024,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE26) merged[k] = YUE26[k];
       for (k in YUE27) merged[k] = YUE27[k];
       for (k in YUE28) merged[k] = YUE28[k];
+      for (k in YUE29) merged[k] = YUE29[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
