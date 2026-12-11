@@ -1068,6 +1068,71 @@
 
   /* MEMBERSHIP_LIVE가 꺼져 있는 동안은 오픈 무료 기간 — 잠금 없이 무료 안내를
      보여 줍니다. 켜지면 파트너 목록이 잠기고 요금제에 구독 버튼이 붙습니다. */
+
+  /* 소유자 전용 등급 테스트: 관리자 코드 인증된 기기에서만 회원 패널에
+     버튼이 보이고, 누를 때마다 무료 → 개인 → 찻집 → 제조사 순으로
+     로컬 등급이 바뀝니다. 결제 창·잠금 동작 테스트용이며, 제조사로
+     돌아오면 소유자 고정 상태로 복원됩니다. 일반 사용자에게는 안 보입니다. */
+  function isOwnerDevice() {
+    try {
+      var raw = window.localStorage.getItem("teafai.owner.v1");
+      if (raw && JSON.parse(raw).code) return true;
+    } catch (e) {}
+    var st = memberState();
+    return st.source === "owner" || st.source === "owner-test";
+  }
+  var GRADE_TEST_ORDER = ["none", "personal", "teahouse", "maker"];
+  var GRADE_TEST_LABEL = { none: "무료", personal: "개인 회원", teahouse: "찻집 회원", maker: "제조사(다원) 회원" };
+  function gradeTestHtml() {
+    if (!isOwnerDevice()) return "";
+    var cur = memberState().plan;
+    var next = GRADE_TEST_ORDER[(GRADE_TEST_ORDER.indexOf(cur) + 1) % GRADE_TEST_ORDER.length];
+    return (
+      '<div class="lock-card" style="margin-top:12px"><h3>등급 테스트 (소유자 전용)</h3>' +
+      "<p>현재 등급: <b>" + GRADE_TEST_LABEL[cur] + "</b>. 버튼을 누르면 다음 등급으로 바뀝니다. " +
+      "무료로 내리면 커뮤니티·내 기록 잠금과 구독 버튼이 보여 결제 창을 테스트할 수 있습니다.</p>" +
+      '<button class="btn btn-dark btn-block" type="button" id="gradeTestBtn">' +
+      GRADE_TEST_LABEL[next] + "(으)로 바꾸기</button></div>"
+    );
+  }
+  function bindGradeTest(box) {
+    var btn = box.querySelector("#gradeTestBtn");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var cur = memberState().plan;
+      var next = GRADE_TEST_ORDER[(GRADE_TEST_ORDER.indexOf(cur) + 1) % GRADE_TEST_ORDER.length];
+      storeSet(MEMBER_KEY, {
+        plan: next,
+        sku: null,
+        since: Date.now(),
+        source: next === "maker" ? "owner" : "owner-test"
+      });
+      try {
+        window.localStorage.setItem("teafai.gradeTest.v1", JSON.stringify({ plan: next }));
+      } catch (e) {}
+      if (typeof toast === "function") toast("등급 테스트: " + GRADE_TEST_LABEL[next] + " 상태입니다.");
+      renderMemberPanel();
+      if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+    });
+  }
+
+
+  /* 소유자 기기는 처음 한 번 비구독(무료) 상태로 시작해 잠금·구독 버튼·
+     결제 창을 바로 테스트할 수 있게 합니다. 등급 테스트 버튼으로 바꾼
+     등급은 그대로 유지되며, 제조사로 되돌리면 소유자 고정으로 복원됩니다. */
+  function applyGradeTestDefault() {
+    if (!isOwnerDevice()) return;
+    var flag = null;
+    try {
+      flag = JSON.parse(window.localStorage.getItem("teafai.gradeTest.v1") || "null");
+    } catch (e) {}
+    if (flag && GRADE_TEST_ORDER.indexOf(flag.plan) >= 0) return;
+    storeSet(MEMBER_KEY, { plan: "none", sku: null, since: Date.now(), source: "owner-test" });
+    try {
+      window.localStorage.setItem("teafai.gradeTest.v1", JSON.stringify({ plan: "none" }));
+    } catch (e) {}
+  }
+
   function renderMemberPanel() {
     var box = $("#memberPanel");
     var main = $("#partnerMain");
@@ -1083,7 +1148,9 @@
         "</span>" +
         '<p class="member-note">' +
         esc(t("member.upgrade")) +
-        "</p>";
+        "</p>" +
+        gradeTestHtml();
+      bindGradeTest(box);
       renderUploads();
       renderPartnerMap();
       return;
@@ -1126,7 +1193,9 @@
         : "") +
       '<p class="member-note">' +
       esc(t("member.priceNote")) +
-      "</p>";
+      "</p>" +
+      gradeTestHtml();
+    bindGradeTest(box);
 
     var subs = box.querySelectorAll("[data-subscribe]");
     for (var i = 0; i < subs.length; i++) {
@@ -1808,6 +1877,7 @@
   /* ---------------- 시작 ---------------- */
   function init() {
     bridge();
+    applyGradeTestDefault();
     var storeInput = $("#storeSearchInput");
     if (storeInput) {
       storeInput.addEventListener("input", function () {
@@ -1819,10 +1889,13 @@
     renderStore();
     renderLens();
     renderMemberPanel();
-    /* 이미 구독 중인 사용자는 앱을 열 때 등급을 복원합니다 */
-    checkPurchases().then(function (res) {
-      if (res.ok) renderMemberPanel();
-    });
+    /* 이미 구독 중인 사용자는 앱을 열 때 등급을 복원합니다.
+       소유자 등급 테스트 중에는 테스트 등급을 덮지 않습니다. */
+    if (!isOwnerDevice()) {
+      checkPurchases().then(function (res) {
+        if (res.ok) renderMemberPanel();
+      });
+    }
   }
 
   window.TeaFaiExtra = {
