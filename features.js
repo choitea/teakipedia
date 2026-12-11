@@ -894,7 +894,7 @@
   function playService() {
     if (!("getDigitalGoodsService" in window)) return Promise.resolve(null);
     try {
-      return Promise.resolve(window.getDigitalGoodsService("https://play.google.com/store")).catch(function () {
+      return Promise.resolve(window.getDigitalGoodsService("https://play.google.com/billing")).catch(function () {
         return null;
       });
     } catch (e) {
