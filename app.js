@@ -690,16 +690,24 @@
   /* ============================================================
      입문 동선 · 기록 기반 추천
      ============================================================ */
+  /* 입문 추천 12종 — 계열이 고루 섞이고 구하기 쉬운 대표 차로 구성 (2026-12-12) */
   var STARTER_IDS = [
-    "green-longjing", "green-sencha", "green-sejak", "green-matcha",
+    "green-longjing", "green-sejak", "green-matcha", "blend-jasmine",
     "white-silverneedle", "oolong-tieguanyin", "oolong-beauty",
-    "black-darjeeling-first", "black-keemun", "blend-earlgrey"
+    "black-darjeeling-first", "black-assam", "blend-earlgrey",
+    "dark-shou", "herb-rooibos"
   ];
   var COLLECTIONS = [
     { id: "starter", key: "begin.col.starter", ids: STARTER_IDS },
     { id: "morning", key: "begin.col.morning", trait: "t-morning" },
+    { id: "evening", key: "begin.col.evening", trait: "t-night", anyTrait: ["c-none", "c-low"] },
     { id: "nocaf", key: "begin.col.nocaf", trait: "c-none" },
-    { id: "floral", key: "begin.col.floral", trait: "a-floral" }
+    { id: "floral", key: "begin.col.floral", trait: "a-floral" },
+    { id: "meal", key: "begin.col.meal", trait: "p-meal" },
+    { id: "grain", key: "begin.col.grain", trait: "k-grain" },
+    { id: "milk", key: "begin.col.milk", trait: "s-milk" },
+    { id: "fruit", key: "begin.col.fruit", trait: "a-fruit" },
+    { id: "iced", key: "begin.col.iced", trait: "s-iced" }
   ];
   var beginnerState = { col: "starter" };
 
@@ -730,7 +738,15 @@
         .map(function (id) { return D.byId(id); })
         .filter(function (x) { return !!x; });
     } else {
-      list = D.teas.filter(function (tea) { return hasTrait(tea.id, col.trait); });
+      list = D.teas.filter(function (tea) {
+        if (!hasTrait(tea.id, col.trait)) return false;
+        if (!col.anyTrait) return true;
+        return col.anyTrait.some(function (tag) { return hasTrait(tea.id, tag); });
+      });
+      /* 태그에 맞는 차 중 널리 알려진 차부터 보여 줍니다 */
+      list.sort(function (a, b) {
+        return popularRank(POPULAR_TEA_RANK, a.id) - popularRank(POPULAR_TEA_RANK, b.id);
+      });
     }
     return list.slice(0, 12);
   }
