@@ -2826,8 +2826,9 @@
       used[tea.id] = 1;
       return tea;
     }
-    /* 정답 글자가 문제·선택지에 드러나지 않게 품종명·별칭·원어 표기와
-       이름의 두 글자 조각까지 모두 가립니다(모든 선택지에 똑같이 적용). */
+    /* 2026-12-11 CHOI: 품종명을 가리지 않습니다. 대신 출제 방향을 바꿔
+       품종명·용어명을 문제에 제시하고 속성·설명을 고르게 하며, 설명 안에
+       그 차/용어 이름이 들어간 항목은 가리지 않고 출제 후보에서 제외합니다. */
     function examFragments(names) {
       var frags = [];
       (names || []).forEach(function (nm) {
@@ -2841,16 +2842,13 @@
           if (w.length >= 4) frags.push(w);
         });
       });
-      return frags.filter(function (v, ix, arr) { return arr.indexOf(v) === ix; })
-        .sort(function (a, b) { return b.length - a.length; });
+      return frags.filter(function (v, ix, arr) { return arr.indexOf(v) === ix; });
     }
-    function examRedactNames(text, names) {
-      var out = String(text || "");
-      examFragments(names).forEach(function (fr) {
-        var escRe = fr.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        out = out.replace(new RegExp(escRe, "gi"), "○○");
+    function examMentionsName(text, names) {
+      var hay = String(text || "").toLowerCase();
+      return examFragments(names).some(function (fr) {
+        return hay.indexOf(fr.toLowerCase()) >= 0;
       });
-      return out.replace(/(○○\s*){3,}/g, "○○ ");
     }
     function teaNames(x) {
       return [x.name, x.hz, x.hs, x.rom, x.sub].concat(x.alias || []);
@@ -2861,10 +2859,12 @@
         if (field === "flavor") return x.oneLine || "";
         return "";
       };
-      for (var attempt = 0; attempt < 14; attempt++) {
+      for (var attempt = 0; attempt < 80; attempt++) {
         var tea = freshTea();
         if (!tea) return;
         if (!val(tea)) continue;
+        /* 정답 설명에 품종명이 들어가면 가리지 않고 다른 차로 바꿉니다 */
+        if (examMentionsName(val(tea), teaNames(tea))) continue;
         /* 난이도: 같은 차류·같은 나라권에서, 길이가 비슷한 설명을 오답으로 */
         var cands = teas.filter(function (x) {
           return x.id !== tea.id && val(x) && val(x) !== val(tea);
@@ -2878,14 +2878,14 @@
             return sc;
           }
           return score(a) - score(b);
-        }).slice(0, 14);
-        var picked = examSample(cands, Math.min(8, cands.length));
-        var names = teaNames(tea);
-        picked.forEach(function (x) { names = names.concat(teaNames(x)); });
-        var correct = examRedactNames(val(tea), names);
+        }).slice(0, 40);
+        var picked = examSample(cands, Math.min(14, cands.length));
+        var correct = val(tea);
         var distractors = [];
         picked.forEach(function (x) {
-          var tx = examRedactNames(val(x), names);
+          var tx = val(x);
+          /* 오답 설명에 그 차 이름이나 정답 차 이름이 들어가면 제외합니다 */
+          if (examMentionsName(tx, teaNames(x).concat(teaNames(tea)))) return;
           if (tx.length >= 4 && tx !== correct && distractors.indexOf(tx) < 0) distractors.push(tx);
         });
         if (correct.length < 4 || distractors.length < 3) continue;
@@ -2960,30 +2960,44 @@
     }
     /* ⑦ 음식 페어링 */
     fieldQ(6, "exam.qPairing", "pairing");
-    /* ⑧ 용어사전 상식 — 설명 → 용어. 오답은 같은 분류 용어에서,
-       설명 속 용어명·원어·두 글자 조각은 모두 가립니다. */
-    var term = examSample(glossTerms(), 1)[0];
-    if (term) {
-      var sameCat = glossTerms().filter(function (x) { return x.id !== term.id && x.cat === term.cat; });
-      var otherPool = sameCat.length >= 3 ? sameCat
-        : glossTerms().filter(function (x) { return x.id !== term.id; });
-      var others = examSample(otherPool, 3);
-      var made8 = examChoices(glossName(term), others.map(function (x) { return glossName(x); }));
-      var names8 = [];
-      [term].concat(others).forEach(function (x) {
-        names8.push(glossName(x));
-        if (x.script) names8.push(x.script);
-        if (x.name) { names8.push(x.name.ko); names8.push(x.name.en); }
-      });
-      qs.push({
-        cat: EXAM_CATS[7],
-        stem: t("exam.qTerm"),
-        body: examRedactNames(glossField(term.def), names8),
-        choices: made8.choices,
-        answer: made8.answer,
-        explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
-      });
-    }
+    /* ⑧ 용어사전 상식 — 용어명을 제시하고 맞는 설명을 고르기.
+       오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다. */
+    (function () {
+      var allTerms = examShuffle(glossTerms());
+      for (var ti = 0; ti < allTerms.length; ti++) {
+        var term = allTerms[ti];
+        function termNames(x) {
+          var arr = [glossName(x)];
+          if (x.script) arr.push(x.script);
+          if (x.name) { arr.push(x.name.ko); arr.push(x.name.en); }
+          return arr;
+        }
+        var correctDef = glossField(term.def);
+        if (!correctDef || examMentionsName(correctDef, termNames(term))) continue;
+        var sameCat = glossTerms().filter(function (x) { return x.id !== term.id && x.cat === term.cat; });
+        var otherPool = sameCat.length >= 3 ? sameCat
+          : glossTerms().filter(function (x) { return x.id !== term.id; });
+        var distractors = [];
+        examShuffle(otherPool).forEach(function (x) {
+          if (distractors.length >= 3) return;
+          var def = glossField(x.def);
+          if (!def || def === correctDef || distractors.indexOf(def) >= 0) return;
+          if (examMentionsName(def, termNames(x).concat(termNames(term)))) return;
+          distractors.push(def);
+        });
+        if (distractors.length < 3) continue;
+        var made8 = examChoices(correctDef, distractors);
+        qs.push({
+          cat: EXAM_CATS[7],
+          stem: t("exam.qTermDef"),
+          body: glossName(term) + (term.script ? " (" + term.script + ")" : ""),
+          choices: made8.choices,
+          answer: made8.answer,
+          explain: glossName(term) + (term.script ? " (" + term.script + ")" : "")
+        });
+        return;
+      }
+    })();
     /* ⑨ 입문 코스 */
     bankQ(8, "cat9");
     /* ⑩ 차 상식 */
