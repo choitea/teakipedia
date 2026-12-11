@@ -858,6 +858,20 @@
     teahouse: "teakipedia_teahouse_monthly",
     maker: "teakipedia_maker_monthly"
   };
+  /* 연간 구독 — 월간의 10개월 값(2개월 무료). 등급은 월간과 동일합니다. */
+  var SKU_ANNUAL = {
+    personal: "teakipedia_personal_annual",
+    teahouse: "teakipedia_teahouse_annual",
+    maker: "teakipedia_maker_annual"
+  };
+  var billingPeriod = "monthly";
+  try {
+    if (window.localStorage.getItem("teafai.billingPeriod.v1") === "annual") billingPeriod = "annual";
+  } catch (e) {}
+  function skuFor(plan) {
+    var table = billingPeriod === "annual" ? SKU_ANNUAL : SKU;
+    return table[plan] || table.personal;
+  }
   var PLAN_ORDER = ["personal", "teahouse", "maker"];
   var RANK = { none: 0, personal: 1, teahouse: 2, maker: 3 };
   var LEGACY = { member: "personal", partner: "teahouse" };
@@ -914,16 +928,20 @@
         .then(function (purchases) {
           var list = purchases || [];
           var best = null;
+          var bestSku = null;
           for (var i = 0; i < list.length; i++) {
             var sku = list[i].itemId || list[i].sku || "";
             for (var k = 0; k < PLAN_ORDER.length; k++) {
-              if (sku === SKU[PLAN_ORDER[k]]) {
-                if (!best || RANK[PLAN_ORDER[k]] > RANK[best]) best = PLAN_ORDER[k];
+              if (sku === SKU[PLAN_ORDER[k]] || sku === SKU_ANNUAL[PLAN_ORDER[k]]) {
+                if (!best || RANK[PLAN_ORDER[k]] > RANK[best]) {
+                  best = PLAN_ORDER[k];
+                  bestSku = sku;
+                }
               }
             }
           }
           if (best) {
-            savePlan(best, SKU[best], "play");
+            savePlan(best, bestSku, "play");
             return { ok: true, plan: best };
           }
           return { ok: false, reason: "none" };
@@ -950,7 +968,7 @@
         }
         /* Digital Goods API + PaymentRequest로 Play 구독 결제 창을 엽니다.
            웹에서는 이 창이 열리지 않아 webNote 안내로 떨어집니다. */
-        var sku = SKU[plan] || SKU.personal;
+        var sku = skuFor(plan);
         try {
           var req = new PaymentRequest(
             [
@@ -1005,10 +1023,13 @@
       '"><div class="pb-top"><b>' +
       esc(t("member." + plan)) +
       '</b><span class="pb-price">' +
-      esc(t("member." + plan + "Price")) +
+      esc(t("member." + plan + (billingPeriod === "annual" ? "PriceAnnual" : "Price"))) +
       '</span></div><span class="pb-claim">' +
       esc(t("member.claimNow")) +
       "</span>" +
+      (billingPeriod === "annual"
+        ? '<span class="pb-save">' + esc(t("member.annualSave")) + "</span>"
+        : "") +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-dark btn-block plan-sub" type="button" data-subscribe="' +
           plan +
@@ -1183,6 +1204,27 @@
       "</li><li>" +
       esc(t("member.freeF3")) +
       "</li></ul></div>" +
+      '<div class="billing-toggle" role="group" aria-label="' +
+      esc(t("member.billingMonthly")) +
+      " / " +
+      esc(t("member.billingAnnual")) +
+      '">' +
+      '<button type="button" data-billing="monthly" class="' +
+      (billingPeriod === "monthly" ? "on" : "") +
+      '" aria-pressed="' +
+      (billingPeriod === "monthly") +
+      '">' +
+      esc(t("member.billingMonthly")) +
+      "</button>" +
+      '<button type="button" data-billing="annual" class="' +
+      (billingPeriod === "annual" ? "on" : "") +
+      '" aria-pressed="' +
+      (billingPeriod === "annual") +
+      '">' +
+      esc(t("member.billingAnnual")) +
+      ' <span class="bt-save">' +
+      esc(t("member.annualSave")) +
+      "</span></button></div>" +
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
@@ -1197,6 +1239,16 @@
       gradeTestHtml();
     bindGradeTest(box);
 
+    var btoggles = box.querySelectorAll("[data-billing]");
+    for (var b = 0; b < btoggles.length; b++) {
+      btoggles[b].addEventListener("click", function () {
+        billingPeriod = this.getAttribute("data-billing") === "annual" ? "annual" : "monthly";
+        try {
+          window.localStorage.setItem("teafai.billingPeriod.v1", billingPeriod);
+        } catch (e) {}
+        renderMemberPanel();
+      });
+    }
     var subs = box.querySelectorAll("[data-subscribe]");
     for (var i = 0; i < subs.length; i++) {
       subs[i].addEventListener("click", function () {

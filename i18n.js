@@ -12982,7 +12982,27 @@ window.TEAFaiI18N = (function () {
     "member.freeF2": "沖茶計時器同茶知識問答",
     "member.personalF1": "睇同寫社群帖子·我嘅記錄"
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56];
+  /* ── 2026-12-11 V57: 연간 구독(월간의 10개월 값, 2개월 무료) ── */
+  var V57 = {
+    "ko": {"member.billingMonthly": "월간", "member.billingAnnual": "연간", "member.annualSave": "2개월 무료", "member.personalPriceAnnual": "연 19,000원", "member.teahousePriceAnnual": "연 119,000원", "member.makerPriceAnnual": "연 219,000원"},
+    "en": {"member.billingMonthly": "Monthly", "member.billingAnnual": "Annual", "member.annualSave": "2 months free", "member.personalPriceAnnual": "₩19,000 a year", "member.teahousePriceAnnual": "₩119,000 a year", "member.makerPriceAnnual": "₩219,000 a year"},
+    "zh-CN": {"member.billingMonthly": "按月", "member.billingAnnual": "按年", "member.annualSave": "年付享2个月免费", "member.personalPriceAnnual": "每年 19,000 韩元", "member.teahousePriceAnnual": "每年 119,000 韩元", "member.makerPriceAnnual": "每年 219,000 韩元"},
+    "zh-TW": {"member.billingMonthly": "按月", "member.billingAnnual": "按年", "member.annualSave": "年付享2個月免費", "member.personalPriceAnnual": "每年 19,000 韓元", "member.teahousePriceAnnual": "每年 119,000 韓元", "member.makerPriceAnnual": "每年 219,000 韓元"},
+    "ja": {"member.billingMonthly": "月額", "member.billingAnnual": "年額", "member.annualSave": "年額なら2か月無料", "member.personalPriceAnnual": "年 19,000ウォン", "member.teahousePriceAnnual": "年 119,000ウォン", "member.makerPriceAnnual": "年 219,000ウォン"},
+    "hi": {"member.billingMonthly": "मासिक", "member.billingAnnual": "वार्षिक", "member.annualSave": "वार्षिक पर 2 महीने मुफ़्त", "member.personalPriceAnnual": "₩19,000 प्रति वर्ष", "member.teahousePriceAnnual": "₩119,000 प्रति वर्ष", "member.makerPriceAnnual": "₩219,000 प्रति वर्ष"},
+    "th": {"member.billingMonthly": "รายเดือน", "member.billingAnnual": "รายปี", "member.annualSave": "รายปี ฟรี 2 เดือน", "member.personalPriceAnnual": "₩19,000 ต่อปี", "member.teahousePriceAnnual": "₩119,000 ต่อปี", "member.makerPriceAnnual": "₩219,000 ต่อปี"},
+    "vi": {"member.billingMonthly": "Hàng tháng", "member.billingAnnual": "Hàng năm", "member.annualSave": "Gói năm: miễn phí 2 tháng", "member.personalPriceAnnual": "₩19,000 một năm", "member.teahousePriceAnnual": "₩119,000 một năm", "member.makerPriceAnnual": "₩219,000 một năm"},
+    "ar": {"member.billingMonthly": "شهري", "member.billingAnnual": "سنوي", "member.annualSave": "شهران مجانًا مع السنوي", "member.personalPriceAnnual": "₩19,000 سنويًا", "member.teahousePriceAnnual": "₩119,000 سنويًا", "member.makerPriceAnnual": "₩219,000 سنويًا"},
+    "ind": {"member.billingMonthly": "Bulanan", "member.billingAnnual": "Tahunan", "member.annualSave": "2 bulan gratis dengan tahunan", "member.personalPriceAnnual": "₩19,000 per tahun", "member.teahousePriceAnnual": "₩119,000 per tahun", "member.makerPriceAnnual": "₩219,000 per tahun"},
+    "tur": {"member.billingMonthly": "Aylık", "member.billingAnnual": "Yıllık", "member.annualSave": "Yıllıkta 2 ay ücretsiz", "member.personalPriceAnnual": "Yılda ₩19.000", "member.teahousePriceAnnual": "Yılda ₩119.000", "member.makerPriceAnnual": "Yılda ₩219.000"},
+    "es": {"member.billingMonthly": "Mensual", "member.billingAnnual": "Anual", "member.annualSave": "2 meses gratis con el plan anual", "member.personalPriceAnnual": "₩19.000 al año", "member.teahousePriceAnnual": "₩119.000 al año", "member.makerPriceAnnual": "₩219.000 al año"},
+    "fr": {"member.billingMonthly": "Mensuel", "member.billingAnnual": "Annuel", "member.annualSave": "2 mois offerts avec l'annuel", "member.personalPriceAnnual": "₩19 000 par an", "member.teahousePriceAnnual": "₩119 000 par an", "member.makerPriceAnnual": "₩219 000 par an"},
+    "ms": {"member.billingMonthly": "Bulanan", "member.billingAnnual": "Tahunan", "member.annualSave": "2 bulan percuma dengan tahunan", "member.personalPriceAnnual": "₩19,000 setahun", "member.teahousePriceAnnual": "₩119,000 setahun", "member.makerPriceAnnual": "₩219,000 setahun"},
+    "ru": {"member.billingMonthly": "Ежемесячно", "member.billingAnnual": "Ежегодно", "member.annualSave": "2 месяца бесплатно при годовом", "member.personalPriceAnnual": "₩19 000 в год", "member.teahousePriceAnnual": "₩119 000 в год", "member.makerPriceAnnual": "₩219 000 в год"},
+    "de": {"member.billingMonthly": "Monatlich", "member.billingAnnual": "Jährlich", "member.annualSave": "2 Monate gratis bei jährlicher Zahlung", "member.personalPriceAnnual": "₩19.000 pro Jahr", "member.teahousePriceAnnual": "₩119.000 pro Jahr", "member.makerPriceAnnual": "₩219.000 pro Jahr"}
+  };
+  var YUE30 = {"member.billingMonthly": "按月", "member.billingAnnual": "按年", "member.annualSave": "年付送2個月", "member.personalPriceAnnual": "每年 19,000 韓圜", "member.teahousePriceAnnual": "每年 119,000 韓圜", "member.makerPriceAnnual": "每年 219,000 韓圜"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -13025,6 +13045,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE27) merged[k] = YUE27[k];
       for (k in YUE28) merged[k] = YUE28[k];
       for (k in YUE29) merged[k] = YUE29[k];
+      for (k in YUE30) merged[k] = YUE30[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
