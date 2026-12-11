@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 516종을 17개 언어로 수록
+   · 계열 9종 · 품종 515종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28885,7 +28885,6 @@ window.TEAFaiData = (function () {
     "black-meghalaya": ["mid", 30, 50],
     "black-mizoram": ["mid", 30, 50],
     "black-nagaland": ["mid", 30, 50],
-    "black-sikkim-state": ["mid", 30, 50],
     "black-tripura": ["high", 40, 65],
     "black-uttarakhand": ["mid", 30, 50],
   };
@@ -48615,121 +48614,6 @@ window.TEAFaiData = (function () {
   "originCountryCode": "in"
 },
 {
-  "id": "black-sikkim-state",
-  "group": "black",
-  "kind": "tea",
-  "hanja": "峰",
-  "sub": "Sikkim Tea",
-  "alias": [
-    "시킴",
-    "테미차",
-    "인도 시킴 홍차"
-  ],
-  "hz": "錫金紅茶",
-  "hs": "锡金红茶",
-  "rom": "Sikkim Tea",
-  "temp": 95,
-  "tempRange": "90~100℃",
-  "leaf": "3g",
-  "water": "200ml",
-  "steeps": [
-    180,
-    180
-  ],
-  "maxSteep": 2,
-  "oxidationValue": 100,
-  "traits": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
-  "originCountry": {
-    "ko": "인도",
-    "en": "India",
-    "zh-CN": "印度",
-    "zh-TW": "印度"
-  },
-  "x": {
-    "ko": [
-      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
-      "시킴은 인도에서 처음으로 전 지역 유기농을 선언한 주입니다. 테미 다원을 중심으로 한 차는 다즐링과 닮은 꽃 향과 머스캣을 보이면서도 더 부드럽고, 소농 재배가 함께 자라고 있습니다."
-    ],
-    "en": [
-      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
-      "Sikkim was the first Indian state to declare itself fully organic. Its tea, centred on the Temi garden, shows Darjeeling-like flowers and muscatel in a softer frame, with smallholder growing alongside."
-    ],
-    "zh-CN": [
-      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
-      "锡金是印度第一个宣布全境有机的邦。以特米茶园为中心的茶带有与大吉岭相似的花香与麝香葡萄香，却更柔和，小农种植也在同步发展。"
-    ],
-    "zh-TW": [
-      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
-      "錫金是印度第一個宣布全境有機的邦。以特米茶園為中心的茶帶有與大吉嶺相似的花香與麝香葡萄香，卻更柔和，小農種植也在同步發展。"
-    ]
-  },
-  "ko": {
-    "name": "시킴 홍차",
-    "oneLine": "인도 최초의 전 지역 유기농 주 시킴의 홍차 — 히말라야 고지에서 꽃 향과 옅은 머스캣이 피어납니다.",
-    "oxidation": "100%",
-    "ratioNote": "200ml에 3g",
-    "rounds": "2회",
-    "steepBasis": "95도에서 3분, 두 번째도 3분.",
-    "origin": "인도 시킴주 테미 다원과 소농 산지, 해발 1,400~2,000m입니다.",
-    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
-    "story": "시킴은 인도에서 처음으로 전 지역 유기농을 선언한 주입니다. 테미 다원을 중심으로 한 차는 다즐링과 닮은 꽃 향과 머스캣을 보이면서도 더 부드럽고, 소농 재배가 함께 자라고 있습니다.",
-    "flavor": "꽃 향과 옅은 머스캣, 부드러운 바디와 달콤한 여운.",
-    "pairing": "스콘, 과일 타르트, 담백한 케이크와 잘 맞습니다. 꽃·머스캣 향이 과일의 산미를 맑게 받쳐 줍니다. 향이 센 매운 양념은 섬세한 향을 덮으니 피하세요.",
-    "brewTip": "95도에서 3분. 첫물의 향이 가장 맑으니 시간을 지키세요.",
-    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
-    "keywords": "시킴 홍차 인도 테미 유기농 히말라야 머스캣"
-  },
-  "en": {
-    "name": "Sikkim Black Tea",
-    "oneLine": "Black tea from Sikkim, India's first fully organic state — flowers and light muscatel from Himalayan heights.",
-    "oxidation": "100%",
-    "ratioNote": "3 g to 200 ml",
-    "rounds": "2 infusions",
-    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
-    "origin": "The Temi garden and smallholder plots of Sikkim, India, at 1,400–2,000 m.",
-    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
-    "story": "Sikkim was the first Indian state to declare itself fully organic. Its tea, centred on the Temi garden, shows Darjeeling-like flowers and muscatel in a softer frame, with smallholder growing alongside.",
-    "flavor": "Flowers and light muscatel over a soft body with a sweet finish.",
-    "pairing": "Scones, fruit tart and plain cake suit it well; the floral-muscatel note lifts fruit acidity cleanly. Strong spicy seasoning would cover the delicate aroma, so keep it away.",
-    "brewTip": "95 °C for 3 minutes. The first infusion is the clearest, so keep the time.",
-    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
-    "keywords": "sikkim black tea india temi organic himalaya muscatel"
-  },
-  "zh-CN": {
-    "name": "锡金红茶",
-    "oneLine": "印度首个全境有机邦锡金的红茶——喜马拉雅高地绽放花香与淡淡麝香葡萄香。",
-    "oxidation": "100%",
-    "ratioNote": "200毫升配3克",
-    "rounds": "2泡",
-    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
-    "origin": "印度锡金邦特米茶园与小农产区，海拔1,400–2,000米。",
-    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
-    "story": "锡金是印度第一个宣布全境有机的邦。以特米茶园为中心的茶带有与大吉岭相似的花香与麝香葡萄香，却更柔和，小农种植也在同步发展。",
-    "flavor": "花香与淡淡麝香葡萄香，汤体柔和，尾韵甘甜。",
-    "pairing": "配司康、水果塔、清淡蛋糕很合适，花香与麝香葡萄香清爽地衬托果酸。浓辣调味会盖住细腻香气，最好避开。",
-    "brewTip": "95度泡3分钟。第一泡香气最清，请守时。",
-    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
-    "keywords": "锡金红茶 印度 特米 有机 喜马拉雅"
-  },
-  "zh-TW": {
-    "name": "錫金紅茶",
-    "oneLine": "印度首個全境有機邦錫金的紅茶——喜馬拉雅高地綻放花香與淡淡麝香葡萄香。",
-    "oxidation": "100%",
-    "ratioNote": "200毫升配3公克",
-    "rounds": "2泡",
-    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
-    "origin": "印度錫金邦特米茶園與小農產區，海拔1,400–2,000公尺。",
-    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
-    "story": "錫金是印度第一個宣布全境有機的邦。以特米茶園為中心的茶帶有與大吉嶺相似的花香與麝香葡萄香，卻更柔和，小農種植也在同步發展。",
-    "flavor": "花香與淡淡麝香葡萄香，湯體柔和，尾韻甘甜。",
-    "pairing": "配司康、水果塔、清淡蛋糕很合適，花香與麝香葡萄香清爽地襯托果酸。濃辣調味會蓋住細膩香氣，最好避開。",
-    "brewTip": "95度泡3分鐘。第一泡香氣最清，請守時。",
-    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
-    "keywords": "錫金紅茶 印度 特米 有機 喜馬拉雅"
-  },
-  "originCountryCode": "in"
-},
-{
   "id": "black-tripura",
   "group": "black",
   "kind": "tea",
@@ -49136,7 +49020,6 @@ window.TEAFaiData = (function () {
   "black-meghalaya": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
   "black-mizoram": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
   "black-nagaland": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
-  "black-sikkim-state": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
   "black-tripura": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
   "black-uttarakhand": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
 });
@@ -56170,15 +56053,6 @@ window.TEAFaiData = (function () {
     "code": "in"
   },
   "black-nagaland": {
-    "ko": "인도",
-    "en": "India",
-    "zh-CN": "印度",
-    "zh-TW": "印度",
-    "yue": "印度",
-    "ja": "インド",
-    "code": "in"
-  },
-  "black-sikkim-state": {
     "ko": "인도",
     "en": "India",
     "zh-CN": "印度",
