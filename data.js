@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 507종을 17개 언어로 수록
+   · 계열 9종 · 품종 516종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28879,6 +28879,15 @@ window.TEAFaiData = (function () {
     "dark-batabata": ["low", 15, 30],
     "green-sayama": ["mid", 25, 45],
     "black-misiones": ["high", 40, 65],
+    "black-arunachal": ["mid", 30, 50],
+    "black-bihar": ["high", 40, 65],
+    "black-himachal": ["mid", 30, 50],
+    "black-meghalaya": ["mid", 30, 50],
+    "black-mizoram": ["mid", 30, 50],
+    "black-nagaland": ["mid", 30, 50],
+    "black-sikkim-state": ["mid", 30, 50],
+    "black-tripura": ["high", 40, 65],
+    "black-uttarakhand": ["mid", 30, 50],
   };
 
   /* ── BEGIN generated: research ── */
@@ -47915,6 +47924,1041 @@ window.TEAFaiData = (function () {
     },
     "originCountryCode": "ar"
   },
+{
+  "id": "black-arunachal",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "晨",
+  "sub": "Arunachal Pradesh Tea",
+  "alias": [
+    "아루나찰프라데시",
+    "아루나찰",
+    "인도 동북부 홍차"
+  ],
+  "hz": "阿魯納恰爾紅茶",
+  "hs": "阿鲁纳恰尔红茶",
+  "rom": "Arunachal Pradesh Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "아루나찰프라데시는 인도에서 가장 동쪽, 해가 가장 먼저 뜨는 주입니다. 아삼과 국경을 맞대고 있지만 차 산업은 소규모 유기농 다원 중심으로 늦게 자랐고, 고지대 언덕의 잎은 아삼보다 부드럽고 맑은 맛으로 알려지고 있습니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Arunachal Pradesh is India's easternmost state, where the sun rises first. It borders Assam, but its tea industry grew late around small organic gardens, and its hill leaf is becoming known for a softer, cleaner cup than Assam's."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "阿鲁纳恰尔邦是印度最东边、太阳最先升起的邦。它与阿萨姆接壤，但茶产业起步较晚，以小型有机茶园为主，高地山丘的叶子以比阿萨姆更柔和清爽的味道逐渐为人所知。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "阿魯納恰爾邦是印度最東邊、太陽最先升起的邦。它與阿薩姆接壤，但茶產業起步較晚，以小型有機茶園為主，高地山丘的葉子以比阿薩姆更柔和清爽的味道逐漸為人所知。"
+    ]
+  },
+  "ko": {
+    "name": "아루나찰프라데시 홍차",
+    "oneLine": "인도 최동단, 해 뜨는 산지의 홍차 — 아삼과 맞닿은 언덕에서 자란 맑고 부드러운 잎입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 동북부 아루나찰프라데시. 이타나가르 인근 도니폴로 차밭 등 언덕 산지입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "아루나찰프라데시는 인도에서 가장 동쪽, 해가 가장 먼저 뜨는 주입니다. 아삼과 국경을 맞대고 있지만 차 산업은 소규모 유기농 다원 중심으로 늦게 자랐고, 고지대 언덕의 잎은 아삼보다 부드럽고 맑은 맛으로 알려지고 있습니다.",
+    "flavor": "붉은 수색에 맥아의 단맛과 옅은 꽃 향, 떫음은 부드럽습니다.",
+    "pairing": "버터 쿠키, 스콘, 구운 과자와 잘 맞습니다. 부드러운 맥아 단맛이 버터의 고소함을 받쳐 주고 맑은 끝맛이 입안을 정리합니다. 진한 초콜릿 옆에서는 향이 묻히니 가벼운 디저트와 함께하세요.",
+    "brewTip": "95도에서 3분. 오래 우리면 떫음이 오르니 시간을 지키세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "아루나찰프라데시 홍차 인도 동북부 도니폴로 유기농"
+  },
+  "en": {
+    "name": "Arunachal Pradesh Black Tea",
+    "oneLine": "Black tea from India's easternmost, first-sunrise state — clean, soft leaf from hills beside Assam.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "Arunachal Pradesh in north-east India; hill gardens such as Donyi Polo near Itanagar.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Arunachal Pradesh is India's easternmost state, where the sun rises first. It borders Assam, but its tea industry grew late around small organic gardens, and its hill leaf is becoming known for a softer, cleaner cup than Assam's.",
+    "flavor": "A red liquor with malt sweetness and a light floral note; gentle astringency.",
+    "pairing": "Butter cookies, scones and baked goods suit it well. Its soft malt sweetness supports the butter and the clean finish tidies the palate. Beside dark chocolate the aroma fades, so keep to lighter desserts.",
+    "brewTip": "95 °C for 3 minutes. Longer steeping brings up astringency, so keep the time.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "arunachal pradesh black tea india north east donyi polo organic"
+  },
+  "zh-CN": {
+    "name": "阿鲁纳恰尔红茶",
+    "oneLine": "印度最东端、日出之邦的红茶——与阿萨姆相邻的山丘上长出的清爽柔和的叶子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度东北部阿鲁纳恰尔邦，伊塔那噶附近的多尼波洛茶园等山丘产区。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "阿鲁纳恰尔邦是印度最东边、太阳最先升起的邦。它与阿萨姆接壤，但茶产业起步较晚，以小型有机茶园为主，高地山丘的叶子以比阿萨姆更柔和清爽的味道逐渐为人所知。",
+    "flavor": "汤色红亮，麦芽甜中带淡淡花香，涩感柔和。",
+    "pairing": "配黄油饼干、司康等烘焙点心很合适。柔和的麦芽甜托住黄油香，干净的尾韵收拾口腔。浓巧克力旁香气会被盖住，配清淡甜点更好。",
+    "brewTip": "95度泡3分钟。泡久涩感上升，请守时。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "阿鲁纳恰尔红茶 印度 东北部 有机"
+  },
+  "zh-TW": {
+    "name": "阿魯納恰爾紅茶",
+    "oneLine": "印度最東端、日出之邦的紅茶——與阿薩姆相鄰的山丘上長出的清爽柔和的葉子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度東北部阿魯納恰爾邦，伊塔那噶附近的多尼波洛茶園等山丘產區。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "阿魯納恰爾邦是印度最東邊、太陽最先升起的邦。它與阿薩姆接壤，但茶產業起步較晚，以小型有機茶園為主，高地山丘的葉子以比阿薩姆更柔和清爽的味道逐漸為人所知。",
+    "flavor": "湯色紅亮，麥芽甜中帶淡淡花香，澀感柔和。",
+    "pairing": "配奶油餅乾、司康等烘焙點心很合適。柔和的麥芽甜托住奶油香，乾淨的尾韻收拾口腔。濃巧克力旁香氣會被蓋住，配清淡甜點更好。",
+    "brewTip": "95度泡3分鐘。泡久澀感上升，請守時。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "阿魯納恰爾紅茶 印度 東北部 有機"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-bihar",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "平",
+  "sub": "Bihar Tea",
+  "alias": [
+    "비하르",
+    "키샨간지차",
+    "인도 비하르 홍차"
+  ],
+  "hz": "比哈爾紅茶",
+  "hs": "比哈尔红茶",
+  "rom": "Bihar Tea",
+  "temp": 100,
+  "tempRange": "95~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    240
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "CTC 가공이 중심이라 잎을 잘게 부수어 진하게 우러나는 홍차로 만듭니다.",
+      "비하르 차는 키샨간지 지역을 중심으로 자랐습니다. 아삼계 품종을 평야에서 길러 CTC로 가공하는 방식이 중심이라, 인도 일상차인 짜이와 밀크티에 맞는 진한 수색과 단단한 바디가 특징입니다."
+    ],
+    "en": [
+      "Mostly CTC manufacture: the leaf is cut small so the liquor brews strong and fast.",
+      "Bihar tea grew around Kishanganj. Assam-type bushes on the plain are made mostly as CTC, giving the deep colour and firm body that India's everyday chai and milk tea ask for."
+    ],
+    "zh-CN": [
+      "以CTC加工为主，茶叶切碎，茶汤浓而出味快。",
+      "比哈尔茶以基尚甘杰地区为中心发展。平原上种植阿萨姆系茶树，多加工成CTC，汤色浓、汤体扎实，正合印度日常的香料奶茶。"
+    ],
+    "zh-TW": [
+      "以CTC加工為主，茶葉切碎，茶湯濃而出味快。",
+      "比哈爾茶以基尚甘傑地區為中心發展。平原上種植阿薩姆系茶樹，多加工成CTC，湯色濃、湯體紮實，正合印度日常的香料奶茶。"
+    ]
+  },
+  "ko": {
+    "name": "비하르 홍차",
+    "oneLine": "갠지스 평야 키샨간지의 CTC 홍차 — 우유와 향신료를 이기는 진하고 단단한 맛입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "100도에서 3분, 두 번째는 4분.",
+    "origin": "인도 비하르주 키샨간지 일대. 서벵골과 맞닿은 평야 산지입니다.",
+    "process": "CTC 가공이 중심이라 잎을 잘게 부수어 진하게 우러나는 홍차로 만듭니다.",
+    "story": "비하르 차는 키샨간지 지역을 중심으로 자랐습니다. 아삼계 품종을 평야에서 길러 CTC로 가공하는 방식이 중심이라, 인도 일상차인 짜이와 밀크티에 맞는 진한 수색과 단단한 바디가 특징입니다.",
+    "flavor": "진한 붉은 수색에 맥아의 단맛과 또렷한 떫음, 우유를 넣어도 무너지지 않는 힘.",
+    "pairing": "짜이처럼 우유와 향신료를 더하거나, 버터 토스트·잼 빵과 잘 맞습니다. 단단한 바디가 우유와 단맛을 받쳐 주고 떫음이 기름기를 씻어 줍니다. 담백한 음식 옆에서는 차가 세니 피하세요.",
+    "brewTip": "100도에서 3분. 우유를 넣을 때는 진하게 우려 섞으세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "비하르 홍차 인도 키샨간지 CTC 짜이 밀크티"
+  },
+  "en": {
+    "name": "Bihar Black Tea",
+    "oneLine": "CTC black tea from Kishanganj on the Ganges plain — strong and firm enough to stand up to milk and spice.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "100 °C for 3 minutes, then 4 minutes.",
+    "origin": "The Kishanganj district of Bihar, India, on the plain beside West Bengal.",
+    "process": "Mostly CTC manufacture: the leaf is cut small so the liquor brews strong and fast.",
+    "story": "Bihar tea grew around Kishanganj. Assam-type bushes on the plain are made mostly as CTC, giving the deep colour and firm body that India's everyday chai and milk tea ask for.",
+    "flavor": "A deep red liquor with malt sweetness and clear astringency; it holds its strength in milk.",
+    "pairing": "Take it as chai with milk and spices, or beside buttered toast and jam. Its firm body supports milk and sweetness while the astringency cuts the fat. Beside plain food the tea is too strong.",
+    "brewTip": "100 °C for 3 minutes. Brew it strong when adding milk.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "bihar black tea india kishanganj ctc chai milk tea"
+  },
+  "zh-CN": {
+    "name": "比哈尔红茶",
+    "oneLine": "恒河平原基尚甘杰的CTC红茶——浓而扎实，足以承住牛奶与香料。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "100度泡3分钟，第二泡4分钟。",
+    "origin": "印度比哈尔邦基尚甘杰一带，与西孟加拉相邻的平原产区。",
+    "process": "以CTC加工为主，茶叶切碎，茶汤浓而出味快。",
+    "story": "比哈尔茶以基尚甘杰地区为中心发展。平原上种植阿萨姆系茶树，多加工成CTC，汤色浓、汤体扎实，正合印度日常的香料奶茶。",
+    "flavor": "汤色深红，麦芽甜，涩感清晰，加牛奶也不失力道。",
+    "pairing": "做成加牛奶香料的柴茶，或配黄油吐司、果酱面包都很合适。扎实汤体托住牛奶与甜味，涩感解油腻。清淡食物旁它太强，最好避开。",
+    "brewTip": "100度泡3分钟。加牛奶时请浓泡。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "比哈尔红茶 印度 基尚甘杰 CTC 奶茶"
+  },
+  "zh-TW": {
+    "name": "比哈爾紅茶",
+    "oneLine": "恆河平原基尚甘傑的CTC紅茶——濃而紮實，足以承住牛奶與香料。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "100度泡3分鐘，第二泡4分鐘。",
+    "origin": "印度比哈爾邦基尚甘傑一帶，與西孟加拉相鄰的平原產區。",
+    "process": "以CTC加工為主，茶葉切碎，茶湯濃而出味快。",
+    "story": "比哈爾茶以基尚甘傑地區為中心發展。平原上種植阿薩姆系茶樹，多加工成CTC，湯色濃、湯體紮實，正合印度日常的香料奶茶。",
+    "flavor": "湯色深紅，麥芽甜，澀感清晰，加牛奶也不失力道。",
+    "pairing": "做成加牛奶香料的柴茶，或配奶油吐司、果醬麵包都很合適。紮實湯體托住牛奶與甜味，澀感解油膩。清淡食物旁它太強，最好避開。",
+    "brewTip": "100度泡3分鐘。加牛奶時請濃泡。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "比哈爾紅茶 印度 基尚甘傑 CTC 奶茶"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-himachal",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "雪",
+  "sub": "Himachal Pradesh Tea",
+  "alias": [
+    "히마찰프라데시",
+    "히마찰",
+    "강그라 계곡차"
+  ],
+  "hz": "喜馬偕爾紅茶",
+  "hs": "喜马偕尔红茶",
+  "rom": "Himachal Pradesh Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "히마찰프라데시 차의 중심은 강그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 강그라를 비롯한 주 전체 산지를 묶은 것입니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Himachal Pradesh tea centres on the Kangra valley. Planted by the British in the 19th century, it survived earthquake and decline to win back its name as fully orthodox leaf tea. This entry gathers the whole state's gardens, Kangra first among them."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "喜马偕尔邦的茶以康格拉河谷为中心。19世纪英国人种茶后历经地震与衰落，如今以全程正统制法的叶茶重新赢得名声。本条目汇集全邦产区，以康格拉为首。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "喜馬偕爾邦的茶以康格拉河谷為中心。19世紀英國人種茶後歷經地震與衰落，如今以全程正統製法的葉茶重新贏得名聲。本條目匯集全邦產區，以康格拉為首。"
+    ]
+  },
+  "ko": {
+    "name": "히마찰프라데시 홍차",
+    "oneLine": "눈 산맥 아래 강그라 계곡을 중심으로 한 히말라야 서쪽의 홍차 — 꽃 향과 부드러운 단맛입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 히마찰프라데시 강그라 계곡과 만디 일대, 다울라다르 산맥 남쪽 기슭입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "히마찰프라데시 차의 중심은 강그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 강그라를 비롯한 주 전체 산지를 묶은 것입니다.",
+    "flavor": "꽃과 마른 나무 향, 맥아의 단맛과 달콤한 여운. 다즐링보다 온순한 향.",
+    "pairing": "스콘, 살구·복숭아 타르트, 견과 쿠키와 잘 맞습니다. 꽃 향과 달콤한 여운이 버터 풍미를 부드럽게 받쳐 줍니다. 향이 센 매운 양념은 섬세한 꽃향을 덮으니 피하세요.",
+    "brewTip": "95도에서 3분. 첫물은 향이 가장 맑으니 시간을 지키세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "히마찰프라데시 홍차 인도 강그라 히말라야 정통 제다"
+  },
+  "en": {
+    "name": "Himachal Pradesh Black Tea",
+    "oneLine": "Black tea from the western Himalayas, centred on the Kangra valley below the snow range — floral and softly sweet.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Kangra valley and Mandi districts of Himachal Pradesh, India, on the southern slopes of the Dhauladhar range.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Himachal Pradesh tea centres on the Kangra valley. Planted by the British in the 19th century, it survived earthquake and decline to win back its name as fully orthodox leaf tea. This entry gathers the whole state's gardens, Kangra first among them.",
+    "flavor": "Flowers and dry wood, malt sweetness and a sweet finish; gentler in aroma than Darjeeling.",
+    "pairing": "Scones, apricot or peach tart and nut cookies suit it well; the floral note and sweet finish support the butter gently. Strong spicy seasoning would cover the delicate flowers, so keep it away.",
+    "brewTip": "95 °C for 3 minutes. The first infusion is the clearest, so keep the time.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "himachal pradesh black tea india kangra himalaya orthodox"
+  },
+  "zh-CN": {
+    "name": "喜马偕尔红茶",
+    "oneLine": "雪山之下、以康格拉河谷为中心的喜马拉雅西部红茶——花香与柔和的甜。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度喜马偕尔邦康格拉河谷与曼迪一带，道拉达尔山脉南麓。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "喜马偕尔邦的茶以康格拉河谷为中心。19世纪英国人种茶后历经地震与衰落，如今以全程正统制法的叶茶重新赢得名声。本条目汇集全邦产区，以康格拉为首。",
+    "flavor": "花香与干木香，麦芽甜，尾韵甘甜；香气比大吉岭更温顺。",
+    "pairing": "配司康、杏桃塔、坚果饼干很合适，花香与甘甜尾韵柔和地托住黄油香。浓辣调味会盖住细腻花香，最好避开。",
+    "brewTip": "95度泡3分钟。第一泡香气最清，请守时。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "喜马偕尔红茶 印度 康格拉 喜马拉雅"
+  },
+  "zh-TW": {
+    "name": "喜馬偕爾紅茶",
+    "oneLine": "雪山之下、以康格拉河谷為中心的喜馬拉雅西部紅茶——花香與柔和的甜。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度喜馬偕爾邦康格拉河谷與曼迪一帶，道拉達爾山脈南麓。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "喜馬偕爾邦的茶以康格拉河谷為中心。19世紀英國人種茶後歷經地震與衰落，如今以全程正統製法的葉茶重新贏得名聲。本條目匯集全邦產區，以康格拉為首。",
+    "flavor": "花香與乾木香，麥芽甜，尾韻甘甜；香氣比大吉嶺更溫順。",
+    "pairing": "配司康、杏桃塔、堅果餅乾很合適，花香與甘甜尾韻柔和地托住奶油香。濃辣調味會蓋住細膩花香，最好避開。",
+    "brewTip": "95度泡3分鐘。第一泡香氣最清，請守時。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "喜馬偕爾紅茶 印度 康格拉 喜馬拉雅"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-meghalaya",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "雲",
+  "sub": "Meghalaya Tea",
+  "alias": [
+    "메갈라야",
+    "움스닝차",
+    "인도 메갈라야 홍차"
+  ],
+  "hz": "梅加拉亞紅茶",
+  "hs": "梅加拉亚红茶",
+  "rom": "Meghalaya Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "메갈라야는 '구름의 거처'라는 이름처럼 비가 많은 언덕 주입니다. 소농과 유기농 다원이 중심이라 생산량은 적지만, 고지대 잎의 꽃 향과 맑은 맛으로 동북부 차의 새 이름으로 떠오르고 있습니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Meghalaya, 'abode of clouds', is a rainy hill state. Small growers and organic gardens keep production small, but the floral, clean taste of its highland leaf is making it a new name among north-east teas."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "梅加拉亚意为“云的居所”，是多雨的山丘邦。小农与有机茶园为主，产量不大，但高地叶子的花香与清爽味道正让它成为东北部茶的新名字。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "梅加拉亞意為「雲的居所」，是多雨的山丘邦。小農與有機茶園為主，產量不大，但高地葉子的花香與清爽味道正讓它成為東北部茶的新名字。"
+    ]
+  },
+  "ko": {
+    "name": "메갈라야 홍차",
+    "oneLine": "구름의 고향 메갈라야 언덕의 홍차 — 세계에서 비가 가장 많이 오는 땅의 맑은 잎입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 메갈라야주 리보이·움스닝 일대 언덕 산지입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "메갈라야는 '구름의 거처'라는 이름처럼 비가 많은 언덕 주입니다. 소농과 유기농 다원이 중심이라 생산량은 적지만, 고지대 잎의 꽃 향과 맑은 맛으로 동북부 차의 새 이름으로 떠오르고 있습니다.",
+    "flavor": "맑은 붉은 수색에 꽃 향과 맥아의 단맛, 떫음은 부드럽습니다.",
+    "pairing": "스콘, 버터 쿠키, 과일 타르트와 잘 맞습니다. 꽃 향이 과일의 산미를 맑게 받쳐 주고 부드러운 떫음이 입안을 정리합니다. 진한 초콜릿 옆에서는 향이 묻히니 피하세요.",
+    "brewTip": "95도에서 3분. 향이 섬세하니 오래 우리지 마세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "메갈라야 홍차 인도 동북부 움스닝 유기농 구름"
+  },
+  "en": {
+    "name": "Meghalaya Black Tea",
+    "oneLine": "Black tea from the hills of Meghalaya, abode of clouds — clean leaf from some of the rainiest land on earth.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Ri-Bhoi and Umsning hills of Meghalaya, India.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Meghalaya, 'abode of clouds', is a rainy hill state. Small growers and organic gardens keep production small, but the floral, clean taste of its highland leaf is making it a new name among north-east teas.",
+    "flavor": "A clear red liquor with flowers and malt sweetness; gentle astringency.",
+    "pairing": "Scones, butter cookies and fruit tart suit it well; the floral note lifts fruit acidity and the soft astringency tidies the palate. Beside dark chocolate the aroma fades, so keep them apart.",
+    "brewTip": "95 °C for 3 minutes. The aroma is delicate, so do not over-steep.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "meghalaya black tea india north east umsning organic clouds"
+  },
+  "zh-CN": {
+    "name": "梅加拉亚红茶",
+    "oneLine": "云之故乡梅加拉亚山丘的红茶——世界降雨最多之地长出的清爽叶子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度梅加拉亚邦里博伊、乌姆斯宁一带山丘产区。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "梅加拉亚意为“云的居所”，是多雨的山丘邦。小农与有机茶园为主，产量不大，但高地叶子的花香与清爽味道正让它成为东北部茶的新名字。",
+    "flavor": "汤色红而清，花香与麦芽甜，涩感柔和。",
+    "pairing": "配司康、黄油饼干、水果塔很合适，花香衬托果酸，柔和涩感收拾口腔。浓巧克力旁香气会被盖住，最好避开。",
+    "brewTip": "95度泡3分钟。香气细腻，不要久泡。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "梅加拉亚红茶 印度 东北部 有机 云"
+  },
+  "zh-TW": {
+    "name": "梅加拉亞紅茶",
+    "oneLine": "雲之故鄉梅加拉亞山丘的紅茶——世界降雨最多之地長出的清爽葉子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度梅加拉亞邦里博伊、烏姆斯寧一帶山丘產區。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "梅加拉亞意為「雲的居所」，是多雨的山丘邦。小農與有機茶園為主，產量不大，但高地葉子的花香與清爽味道正讓它成為東北部茶的新名字。",
+    "flavor": "湯色紅而清，花香與麥芽甜，澀感柔和。",
+    "pairing": "配司康、奶油餅乾、水果塔很合適，花香襯托果酸，柔和澀感收拾口腔。濃巧克力旁香氣會被蓋住，最好避開。",
+    "brewTip": "95度泡3分鐘。香氣細膩，不要久泡。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "梅加拉亞紅茶 印度 東北部 有機 雲"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-mizoram",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "山",
+  "sub": "Mizoram Tea",
+  "alias": [
+    "미조람",
+    "참파이차",
+    "인도 미조람 홍차"
+  ],
+  "hz": "米佐拉姆紅茶",
+  "hs": "米佐拉姆红茶",
+  "rom": "Mizoram Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "미조람은 인도 동북부 끝, 미얀마와 국경을 맞댄 산악 주입니다. 차는 소농 재배가 중심이라 양이 적고, 유기농 정통 홍차로 조금씩 알려지고 있습니다. 녹차도 함께 만듭니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Mizoram is a mountainous state at India's north-eastern edge, bordering Myanmar. Tea there is smallholder-grown and scarce, slowly becoming known as organic orthodox black tea; green tea is made alongside."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "米佐拉姆是印度东北部边缘与缅甸接壤的山地邦。茶叶以小农种植为主，产量稀少，正以有机正统红茶逐渐为人所知，也生产绿茶。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "米佐拉姆是印度東北部邊緣與緬甸接壤的山地邦。茶葉以小農種植為主，產量稀少，正以有機正統紅茶逐漸為人所知，也生產綠茶。"
+    ]
+  },
+  "ko": {
+    "name": "미조람 홍차",
+    "oneLine": "미얀마 국경 산악 지대 미조람의 홍차 — 소농의 손으로 만든 맑고 꽃 향 나는 잎입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 미조람주 참파이·응고파 일대 산악 산지입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "미조람은 인도 동북부 끝, 미얀마와 국경을 맞댄 산악 주입니다. 차는 소농 재배가 중심이라 양이 적고, 유기농 정통 홍차로 조금씩 알려지고 있습니다. 녹차도 함께 만듭니다.",
+    "flavor": "맑은 붉은 수색에 꽃 향과 풀 향, 부드러운 단맛.",
+    "pairing": "담백한 구운 과자, 스콘, 과일과 잘 맞습니다. 꽃·풀 향이 과일의 신선함을 살려 주고 부드러운 떫음이 입안을 정리합니다. 향이 센 음식 옆에서는 묻히니 피하세요.",
+    "brewTip": "95도에서 3분. 향이 맑으니 시간을 지키세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "미조람 홍차 인도 동북부 참파이 소농 유기농"
+  },
+  "en": {
+    "name": "Mizoram Black Tea",
+    "oneLine": "Black tea from Mizoram's mountains on the Myanmar border — clean, floral leaf made by small growers.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Champhai and Ngopa hills of Mizoram, India.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Mizoram is a mountainous state at India's north-eastern edge, bordering Myanmar. Tea there is smallholder-grown and scarce, slowly becoming known as organic orthodox black tea; green tea is made alongside.",
+    "flavor": "A clear red liquor with floral and green notes and soft sweetness.",
+    "pairing": "Plain baked goods, scones and fruit suit it well; its floral-green note lifts fresh fruit and the soft astringency tidies the palate. Beside strongly flavoured food it fades, so keep them apart.",
+    "brewTip": "95 °C for 3 minutes. The aroma is clear, so keep the time.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "mizoram black tea india north east champhai smallholder organic"
+  },
+  "zh-CN": {
+    "name": "米佐拉姆红茶",
+    "oneLine": "缅甸边境山区米佐拉姆的红茶——小农手工制成的清爽花香叶子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度米佐拉姆邦占派、恩戈帕一带山区产区。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "米佐拉姆是印度东北部边缘与缅甸接壤的山地邦。茶叶以小农种植为主，产量稀少，正以有机正统红茶逐渐为人所知，也生产绿茶。",
+    "flavor": "汤色红而清，花香与青草香，甜味柔和。",
+    "pairing": "配清淡烘焙点心、司康、水果很合适，花草香衬托水果的新鲜，柔和涩感收拾口腔。味道浓重的食物旁它会被盖住，最好避开。",
+    "brewTip": "95度泡3分钟。香气清爽，请守时。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "米佐拉姆红茶 印度 东北部 小农 有机"
+  },
+  "zh-TW": {
+    "name": "米佐拉姆紅茶",
+    "oneLine": "緬甸邊境山區米佐拉姆的紅茶——小農手工製成的清爽花香葉子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度米佐拉姆邦占派、恩戈帕一帶山區產區。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "米佐拉姆是印度東北部邊緣與緬甸接壤的山地邦。茶葉以小農種植為主，產量稀少，正以有機正統紅茶逐漸為人所知，也生產綠茶。",
+    "flavor": "湯色紅而清，花香與青草香，甜味柔和。",
+    "pairing": "配清淡烘焙點心、司康、水果很合適，花草香襯托水果的新鮮，柔和澀感收拾口腔。味道濃重的食物旁它會被蓋住，最好避開。",
+    "brewTip": "95度泡3分鐘。香氣清爽，請守時。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "米佐拉姆紅茶 印度 東北部 小農 有機"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-nagaland",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "丘",
+  "sub": "Nagaland Tea",
+  "alias": [
+    "나갈랜드",
+    "모콕청차",
+    "인도 나갈랜드 홍차"
+  ],
+  "hz": "那加蘭紅茶",
+  "hs": "那加兰红茶",
+  "rom": "Nagaland Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "나갈랜드는 아삼과 미얀마 사이의 언덕 주입니다. 차는 소농이 유기농으로 기르는 방식이 중심이라 양이 적고, 정통 홍차의 꽃 향과 맑은 맛으로 동북부 차의 새 이름이 되고 있습니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Nagaland is a hill state between Assam and Myanmar. Its tea is mostly smallholder and organic, so quantities are small, and its floral, clean orthodox leaf is becoming a new name among north-east teas."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "那加兰是阿萨姆与缅甸之间的山丘邦。茶叶以小农有机种植为主，产量不大，正统红茶的花香与清爽味道正让它成为东北部茶的新名字。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "那加蘭是阿薩姆與緬甸之間的山丘邦。茶葉以小農有機種植為主，產量不大，正統紅茶的花香與清爽味道正讓它成為東北部茶的新名字。"
+    ]
+  },
+  "ko": {
+    "name": "나갈랜드 홍차",
+    "oneLine": "나가 언덕의 홍차 — 소농 유기농 재배로 만든 꽃 향 맑은 잎입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 나갈랜드주 모콕청·워카 일대 언덕 산지입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "나갈랜드는 아삼과 미얀마 사이의 언덕 주입니다. 차는 소농이 유기농으로 기르는 방식이 중심이라 양이 적고, 정통 홍차의 꽃 향과 맑은 맛으로 동북부 차의 새 이름이 되고 있습니다.",
+    "flavor": "맑은 붉은 수색에 꽃 향과 맥아의 단맛, 부드러운 떫음.",
+    "pairing": "스콘, 버터 쿠키, 과일 타르트와 잘 맞습니다. 꽃 향이 과일의 산미를 맑게 받쳐 주고 부드러운 떫음이 입안을 정리합니다. 진한 초콜릿 옆에서는 향이 묻히니 피하세요.",
+    "brewTip": "95도에서 3분. 향이 섬세하니 오래 우리지 마세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "나갈랜드 홍차 인도 동북부 모콕청 소농 유기농"
+  },
+  "en": {
+    "name": "Nagaland Black Tea",
+    "oneLine": "Black tea from the Naga hills — clean, floral leaf grown organically by smallholders.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Mokokchung and Wokha hills of Nagaland, India.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Nagaland is a hill state between Assam and Myanmar. Its tea is mostly smallholder and organic, so quantities are small, and its floral, clean orthodox leaf is becoming a new name among north-east teas.",
+    "flavor": "A clear red liquor with flowers and malt sweetness; gentle astringency.",
+    "pairing": "Scones, butter cookies and fruit tart suit it well; the floral note lifts fruit acidity and the soft astringency tidies the palate. Beside dark chocolate the aroma fades, so keep them apart.",
+    "brewTip": "95 °C for 3 minutes. The aroma is delicate, so do not over-steep.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "nagaland black tea india north east mokokchung smallholder organic"
+  },
+  "zh-CN": {
+    "name": "那加兰红茶",
+    "oneLine": "那加山丘的红茶——小农有机种植的花香清爽叶子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度那加兰邦莫科春、沃卡一带山丘产区。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "那加兰是阿萨姆与缅甸之间的山丘邦。茶叶以小农有机种植为主，产量不大，正统红茶的花香与清爽味道正让它成为东北部茶的新名字。",
+    "flavor": "汤色红而清，花香与麦芽甜，涩感柔和。",
+    "pairing": "配司康、黄油饼干、水果塔很合适，花香衬托果酸，柔和涩感收拾口腔。浓巧克力旁香气会被盖住，最好避开。",
+    "brewTip": "95度泡3分钟。香气细腻，不要久泡。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "那加兰红茶 印度 东北部 小农 有机"
+  },
+  "zh-TW": {
+    "name": "那加蘭紅茶",
+    "oneLine": "那加山丘的紅茶——小農有機種植的花香清爽葉子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度那加蘭邦莫科春、沃卡一帶山丘產區。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "那加蘭是阿薩姆與緬甸之間的山丘邦。茶葉以小農有機種植為主，產量不大，正統紅茶的花香與清爽味道正讓它成為東北部茶的新名字。",
+    "flavor": "湯色紅而清，花香與麥芽甜，澀感柔和。",
+    "pairing": "配司康、奶油餅乾、水果塔很合適，花香襯托果酸，柔和澀感收拾口腔。濃巧克力旁香氣會被蓋住，最好避開。",
+    "brewTip": "95度泡3分鐘。香氣細膩，不要久泡。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "那加蘭紅茶 印度 東北部 小農 有機"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-sikkim-state",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "峰",
+  "sub": "Sikkim Tea",
+  "alias": [
+    "시킴",
+    "테미차",
+    "인도 시킴 홍차"
+  ],
+  "hz": "錫金紅茶",
+  "hs": "锡金红茶",
+  "rom": "Sikkim Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "시킴은 인도에서 처음으로 전 지역 유기농을 선언한 주입니다. 테미 다원을 중심으로 한 차는 다즐링과 닮은 꽃 향과 머스캣을 보이면서도 더 부드럽고, 소농 재배가 함께 자라고 있습니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Sikkim was the first Indian state to declare itself fully organic. Its tea, centred on the Temi garden, shows Darjeeling-like flowers and muscatel in a softer frame, with smallholder growing alongside."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "锡金是印度第一个宣布全境有机的邦。以特米茶园为中心的茶带有与大吉岭相似的花香与麝香葡萄香，却更柔和，小农种植也在同步发展。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "錫金是印度第一個宣布全境有機的邦。以特米茶園為中心的茶帶有與大吉嶺相似的花香與麝香葡萄香，卻更柔和，小農種植也在同步發展。"
+    ]
+  },
+  "ko": {
+    "name": "시킴 홍차",
+    "oneLine": "인도 최초의 전 지역 유기농 주 시킴의 홍차 — 히말라야 고지에서 꽃 향과 옅은 머스캣이 피어납니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 시킴주 테미 다원과 소농 산지, 해발 1,400~2,000m입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "시킴은 인도에서 처음으로 전 지역 유기농을 선언한 주입니다. 테미 다원을 중심으로 한 차는 다즐링과 닮은 꽃 향과 머스캣을 보이면서도 더 부드럽고, 소농 재배가 함께 자라고 있습니다.",
+    "flavor": "꽃 향과 옅은 머스캣, 부드러운 바디와 달콤한 여운.",
+    "pairing": "스콘, 과일 타르트, 담백한 케이크와 잘 맞습니다. 꽃·머스캣 향이 과일의 산미를 맑게 받쳐 줍니다. 향이 센 매운 양념은 섬세한 향을 덮으니 피하세요.",
+    "brewTip": "95도에서 3분. 첫물의 향이 가장 맑으니 시간을 지키세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "시킴 홍차 인도 테미 유기농 히말라야 머스캣"
+  },
+  "en": {
+    "name": "Sikkim Black Tea",
+    "oneLine": "Black tea from Sikkim, India's first fully organic state — flowers and light muscatel from Himalayan heights.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Temi garden and smallholder plots of Sikkim, India, at 1,400–2,000 m.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Sikkim was the first Indian state to declare itself fully organic. Its tea, centred on the Temi garden, shows Darjeeling-like flowers and muscatel in a softer frame, with smallholder growing alongside.",
+    "flavor": "Flowers and light muscatel over a soft body with a sweet finish.",
+    "pairing": "Scones, fruit tart and plain cake suit it well; the floral-muscatel note lifts fruit acidity cleanly. Strong spicy seasoning would cover the delicate aroma, so keep it away.",
+    "brewTip": "95 °C for 3 minutes. The first infusion is the clearest, so keep the time.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "sikkim black tea india temi organic himalaya muscatel"
+  },
+  "zh-CN": {
+    "name": "锡金红茶",
+    "oneLine": "印度首个全境有机邦锡金的红茶——喜马拉雅高地绽放花香与淡淡麝香葡萄香。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度锡金邦特米茶园与小农产区，海拔1,400–2,000米。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "锡金是印度第一个宣布全境有机的邦。以特米茶园为中心的茶带有与大吉岭相似的花香与麝香葡萄香，却更柔和，小农种植也在同步发展。",
+    "flavor": "花香与淡淡麝香葡萄香，汤体柔和，尾韵甘甜。",
+    "pairing": "配司康、水果塔、清淡蛋糕很合适，花香与麝香葡萄香清爽地衬托果酸。浓辣调味会盖住细腻香气，最好避开。",
+    "brewTip": "95度泡3分钟。第一泡香气最清，请守时。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "锡金红茶 印度 特米 有机 喜马拉雅"
+  },
+  "zh-TW": {
+    "name": "錫金紅茶",
+    "oneLine": "印度首個全境有機邦錫金的紅茶——喜馬拉雅高地綻放花香與淡淡麝香葡萄香。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度錫金邦特米茶園與小農產區，海拔1,400–2,000公尺。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "錫金是印度第一個宣布全境有機的邦。以特米茶園為中心的茶帶有與大吉嶺相似的花香與麝香葡萄香，卻更柔和，小農種植也在同步發展。",
+    "flavor": "花香與淡淡麝香葡萄香，湯體柔和，尾韻甘甜。",
+    "pairing": "配司康、水果塔、清淡蛋糕很合適，花香與麝香葡萄香清爽地襯托果酸。濃辣調味會蓋住細膩香氣，最好避開。",
+    "brewTip": "95度泡3分鐘。第一泡香氣最清，請守時。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "錫金紅茶 印度 特米 有機 喜馬拉雅"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-tripura",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "林",
+  "sub": "Tripura Tea",
+  "alias": [
+    "트리푸라",
+    "두르가바리차",
+    "인도 트리푸라 홍차"
+  ],
+  "hz": "特里普拉紅茶",
+  "hs": "特里普拉红茶",
+  "rom": "Tripura Tea",
+  "temp": 100,
+  "tempRange": "95~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    240
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "CTC 가공이 중심이라 잎을 잘게 부수어 진하게 우러나는 홍차로 만듭니다.",
+      "트리푸라 차는 1916년 무렵 시작돼 백 년이 넘는 역사를 가졌습니다. 방글라데시와 맞닿은 저지대 언덕에서 CTC 차를 중심으로 만들며, 인도 일상차에 맞는 진한 수색과 단단한 바디가 특징입니다."
+    ],
+    "en": [
+      "Mostly CTC manufacture: the leaf is cut small so the liquor brews strong and fast.",
+      "Tripura tea began around 1916 and carries more than a century of history. On low hills beside Bangladesh it is made mostly as CTC, with the deep colour and firm body India's everyday tea asks for."
+    ],
+    "zh-CN": [
+      "以CTC加工为主，茶叶切碎，茶汤浓而出味快。",
+      "特里普拉茶始于1916年前后，已有百年以上历史。在与孟加拉国相邻的低丘上以CTC茶为主，汤色浓、汤体扎实，正合印度日常茶。"
+    ],
+    "zh-TW": [
+      "以CTC加工為主，茶葉切碎，茶湯濃而出味快。",
+      "特里普拉茶始於1916年前後，已有百年以上歷史。在與孟加拉國相鄰的低丘上以CTC茶為主，湯色濃、湯體紮實，正合印度日常茶。"
+    ]
+  },
+  "ko": {
+    "name": "트리푸라 홍차",
+    "oneLine": "방글라데시 국경 저지대 언덕의 CTC 홍차 — 백 년 넘은 산지의 진하고 단단한 맛입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "100도에서 3분, 두 번째는 4분.",
+    "origin": "인도 트리푸라주 두르가바리 등 저지대 언덕 산지입니다.",
+    "process": "CTC 가공이 중심이라 잎을 잘게 부수어 진하게 우러나는 홍차로 만듭니다.",
+    "story": "트리푸라 차는 1916년 무렵 시작돼 백 년이 넘는 역사를 가졌습니다. 방글라데시와 맞닿은 저지대 언덕에서 CTC 차를 중심으로 만들며, 인도 일상차에 맞는 진한 수색과 단단한 바디가 특징입니다.",
+    "flavor": "진한 붉은 수색에 맥아의 단맛과 또렷한 떫음, 우유를 넣어도 무너지지 않는 힘.",
+    "pairing": "짜이처럼 우유와 향신료를 더하거나 버터 토스트·잼 빵과 잘 맞습니다. 단단한 바디가 우유와 단맛을 받쳐 주고 떫음이 기름기를 씻어 줍니다. 담백한 음식 옆에서는 차가 세니 피하세요.",
+    "brewTip": "100도에서 3분. 우유를 넣을 때는 진하게 우려 섞으세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "트리푸라 홍차 인도 CTC 두르가바리 짜이"
+  },
+  "en": {
+    "name": "Tripura Black Tea",
+    "oneLine": "CTC black tea from the low hills on the Bangladesh border — deep and firm, from a century-old tea land.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "100 °C for 3 minutes, then 4 minutes.",
+    "origin": "Low-hill gardens such as Durgabari in Tripura, India.",
+    "process": "Mostly CTC manufacture: the leaf is cut small so the liquor brews strong and fast.",
+    "story": "Tripura tea began around 1916 and carries more than a century of history. On low hills beside Bangladesh it is made mostly as CTC, with the deep colour and firm body India's everyday tea asks for.",
+    "flavor": "A deep red liquor with malt sweetness and clear astringency; it holds its strength in milk.",
+    "pairing": "Take it as chai with milk and spices, or beside buttered toast and jam. Its firm body supports milk and sweetness while the astringency cuts the fat. Beside plain food the tea is too strong.",
+    "brewTip": "100 °C for 3 minutes. Brew it strong when adding milk.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "tripura black tea india ctc durgabari chai"
+  },
+  "zh-CN": {
+    "name": "特里普拉红茶",
+    "oneLine": "孟加拉国边境低丘的CTC红茶——百年产区的浓而扎实。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "100度泡3分钟，第二泡4分钟。",
+    "origin": "印度特里普拉邦杜尔加巴里等低丘产区。",
+    "process": "以CTC加工为主，茶叶切碎，茶汤浓而出味快。",
+    "story": "特里普拉茶始于1916年前后，已有百年以上历史。在与孟加拉国相邻的低丘上以CTC茶为主，汤色浓、汤体扎实，正合印度日常茶。",
+    "flavor": "汤色深红，麦芽甜，涩感清晰，加牛奶也不失力道。",
+    "pairing": "做成加牛奶香料的柴茶，或配黄油吐司、果酱面包都很合适。扎实汤体托住牛奶与甜味，涩感解油腻。清淡食物旁它太强，最好避开。",
+    "brewTip": "100度泡3分钟。加牛奶时请浓泡。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "特里普拉红茶 印度 CTC 奶茶"
+  },
+  "zh-TW": {
+    "name": "特里普拉紅茶",
+    "oneLine": "孟加拉國邊境低丘的CTC紅茶——百年產區的濃而紮實。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "100度泡3分鐘，第二泡4分鐘。",
+    "origin": "印度特里普拉邦杜爾加巴里等低丘產區。",
+    "process": "以CTC加工為主，茶葉切碎，茶湯濃而出味快。",
+    "story": "特里普拉茶始於1916年前後，已有百年以上歷史。在與孟加拉國相鄰的低丘上以CTC茶為主，湯色濃、湯體紮實，正合印度日常茶。",
+    "flavor": "湯色深紅，麥芽甜，澀感清晰，加牛奶也不失力道。",
+    "pairing": "做成加牛奶香料的柴茶，或配奶油吐司、果醬麵包都很合適。紮實湯體托住牛奶與甜味，澀感解油膩。清淡食物旁它太強，最好避開。",
+    "brewTip": "100度泡3分鐘。加牛奶時請濃泡。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "特里普拉紅茶 印度 CTC 奶茶"
+  },
+  "originCountryCode": "in"
+},
+{
+  "id": "black-uttarakhand",
+  "group": "black",
+  "kind": "tea",
+  "hanja": "源",
+  "sub": "Uttarakhand Tea",
+  "alias": [
+    "우타라칸",
+    "카우사니차",
+    "인도 우타라칸 홍차"
+  ],
+  "hz": "北阿坎德紅茶",
+  "hs": "北阿坎德红茶",
+  "rom": "Uttarakhand Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    180,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 100,
+  "traits": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "x": {
+    "ko": [
+      "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+      "우타라칸은 갠지스가 시작되는 히말라야의 주입니다. 19세기 영국인이 심은 차밭이 쇠퇴했다가 유기농 정통차로 되살아나고 있으며, 고산 잎의 꽃 향과 맑은 맛이 특징입니다."
+    ],
+    "en": [
+      "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+      "Uttarakhand is the Himalayan state where the Ganges begins. Gardens planted by the British in the 19th century declined and are now reviving as organic orthodox tea, with the floral, clean taste of high-mountain leaf."
+    ],
+    "zh-CN": [
+      "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+      "北阿坎德是恒河发源的喜马拉雅邦。19世纪英国人种下的茶园曾衰落，如今以有机正统茶复苏，高山叶子的花香与清爽味道是其特点。"
+    ],
+    "zh-TW": [
+      "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+      "北阿坎德是恆河發源的喜馬拉雅邦。19世紀英國人種下的茶園曾衰落，如今以有機正統茶復甦，高山葉子的花香與清爽味道是其特點。"
+    ]
+  },
+  "ko": {
+    "name": "우타라칸 홍차",
+    "oneLine": "갠지스의 발원지 우타라칸 히말라야의 홍차 — 되살아난 고산 다원의 꽃 향 맑은 잎입니다.",
+    "oxidation": "100%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 3분, 두 번째도 3분.",
+    "origin": "인도 우타라칸주 카우사니·참파와트·피토라가르 일대 히말라야 산지입니다.",
+    "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
+    "story": "우타라칸은 갠지스가 시작되는 히말라야의 주입니다. 19세기 영국인이 심은 차밭이 쇠퇴했다가 유기농 정통차로 되살아나고 있으며, 고산 잎의 꽃 향과 맑은 맛이 특징입니다.",
+    "flavor": "맑은 붉은 수색에 꽃 향과 풀 향, 부드러운 단맛과 여운.",
+    "pairing": "스콘, 담백한 케이크, 과일과 잘 맞습니다. 꽃·풀 향이 과일의 신선함을 살려 주고 부드러운 떫음이 입안을 정리합니다. 향이 센 음식 옆에서는 묻히니 피하세요.",
+    "brewTip": "95도에서 3분. 향이 맑으니 시간을 지키세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 반년 안에 마시는 것이 좋습니다.",
+    "keywords": "우타라칸 홍차 인도 히말라야 카우사니 유기농 갠지스"
+  },
+  "en": {
+    "name": "Uttarakhand Black Tea",
+    "oneLine": "Black tea from Uttarakhand, where the Ganges begins — clean, floral leaf from revived high Himalayan gardens.",
+    "oxidation": "100%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
+    "origin": "The Kausani, Champawat and Pithoragarh hills of Uttarakhand, India.",
+    "process": "Orthodox black-tea making: withering, rolling, oxidation, drying.",
+    "story": "Uttarakhand is the Himalayan state where the Ganges begins. Gardens planted by the British in the 19th century declined and are now reviving as organic orthodox tea, with the floral, clean taste of high-mountain leaf.",
+    "flavor": "A clear red liquor with floral and green notes, soft sweetness and a gentle finish.",
+    "pairing": "Scones, plain cake and fruit suit it well; its floral-green note lifts fresh fruit and the soft astringency tidies the palate. Beside strongly flavoured food it fades, so keep them apart.",
+    "brewTip": "95 °C for 3 minutes. The aroma is clear, so keep the time.",
+    "keep": "Seal and keep cool and dry; finish within about six months of opening.",
+    "keywords": "uttarakhand black tea india himalaya kausani organic ganges"
+  },
+  "zh-CN": {
+    "name": "北阿坎德红茶",
+    "oneLine": "恒河发源地北阿坎德喜马拉雅的红茶——复苏的高山茶园的花香清爽叶子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分钟，第二泡也3分钟。",
+    "origin": "印度北阿坎德邦考萨尼、占巴瓦特、皮托拉加尔一带喜马拉雅产区。",
+    "process": "萎凋→揉捻→氧化→干燥的正统红茶制法。",
+    "story": "北阿坎德是恒河发源的喜马拉雅邦。19世纪英国人种下的茶园曾衰落，如今以有机正统茶复苏，高山叶子的花香与清爽味道是其特点。",
+    "flavor": "汤色红而清，花香与青草香，甜味柔和，尾韵温和。",
+    "pairing": "配司康、清淡蛋糕、水果很合适，花草香衬托水果的新鲜，柔和涩感收拾口腔。味道浓重的食物旁它会被盖住，最好避开。",
+    "brewTip": "95度泡3分钟。香气清爽，请守时。",
+    "keep": "密封阴凉干燥保存，开封后半年内喝完为好。",
+    "keywords": "北阿坎德红茶 印度 喜马拉雅 有机 恒河"
+  },
+  "zh-TW": {
+    "name": "北阿坎德紅茶",
+    "oneLine": "恆河發源地北阿坎德喜馬拉雅的紅茶——復甦的高山茶園的花香清爽葉子。",
+    "oxidation": "100%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
+    "origin": "印度北阿坎德邦考薩尼、占巴瓦特、皮托拉加爾一帶喜馬拉雅產區。",
+    "process": "萎凋→揉捻→氧化→乾燥的正統紅茶製法。",
+    "story": "北阿坎德是恆河發源的喜馬拉雅邦。19世紀英國人種下的茶園曾衰落，如今以有機正統茶復甦，高山葉子的花香與清爽味道是其特點。",
+    "flavor": "湯色紅而清，花香與青草香，甜味柔和，尾韻溫和。",
+    "pairing": "配司康、清淡蛋糕、水果很合適，花草香襯托水果的新鮮，柔和澀感收拾口腔。味道濃重的食物旁它會被蓋住，最好避開。",
+    "brewTip": "95度泡3分鐘。香氣清爽，請守時。",
+    "keep": "密封陰涼乾燥保存，開封後半年內喝完為好。",
+    "keywords": "北阿坎德紅茶 印度 喜馬拉雅 有機 恆河"
+  },
+  "originCountryCode": "in"
+},
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
@@ -48086,6 +49130,15 @@ window.TEAFaiData = (function () {
   "dark-batabata": "t-morning t-afternoon a-herb a-roast b-medium k-sweet k-grain r-clean s-hot p-meal c-low m-cozy",
   "green-sayama": "t-morning t-afternoon a-grass a-herb b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
   "black-misiones": "t-morning t-afternoon a-malt b-full k-sweet r-clean s-hot s-milk s-iced p-meal c-high m-energy",
+  "black-arunachal": "t-morning t-afternoon a-malt a-floral b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-bihar": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+  "black-himachal": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-meghalaya": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-mizoram": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-nagaland": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-sikkim-state": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "black-tripura": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
+  "black-uttarakhand": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
 });
 
   /* ── 301종 실물 사진 (tea_fai_research/tea_photos_map.json) ──
@@ -55071,6 +56124,86 @@ window.TEAFaiData = (function () {
     "yue": "阿根廷",
     "ja": "アルゼンチン",
     "code": "ar"
+  },  "black-arunachal": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-bihar": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-himachal": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-meghalaya": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-mizoram": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-nagaland": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-sikkim-state": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-tripura": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "black-uttarakhand": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
   },
 };
   /* ── END generated: research ── */
