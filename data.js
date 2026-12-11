@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 498종을 17개 언어로 수록
+   · 계열 9종 · 품종 495종을 17개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -2391,7 +2391,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "green-genmaicha",
-      group: "green",
+      group: "blend",
       alias: ["겐마이차", "겐마이"],
       h: "玄",
       hz: "玄米茶",
@@ -4822,7 +4822,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "blend-masala",
-      group: "black",
+      group: "blend",
       h: "香",
       hz: "馬薩拉茶",
       hs: "马萨拉茶",
@@ -5785,7 +5785,7 @@ window.TEAFaiData = (function () {
     /* ── 가향 · 블렌딩 ── */
     {
       id: "blend-earlgrey",
-      group: "black",
+      group: "blend",
       h: "伯",
       hz: "伯爵茶",
       hs: "伯爵茶",
@@ -5933,7 +5933,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "blend-englishbreakfast",
-      group: "black",
+      group: "blend",
       h: "晨",
       hz: "英式早餐茶",
       hs: "英式早餐茶",
@@ -6006,7 +6006,7 @@ window.TEAFaiData = (function () {
       ]
     },    {
       id: "blend-jasmine",
-      group: "green",
+      group: "blend",
       h: "茉",
       hz: "茉莉花茶",
       hs: "茉莉花茶",
@@ -6081,7 +6081,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "blend-hongkong",
-      group: "black",
+      group: "blend",
       alias: ["홍콩식 밀크티"],
       h: "港",
       hz: "港式拼配茶",
@@ -7908,7 +7908,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "oolong-yulan",
-      group: "oolong",
+      group: "blend",
       alias: ["옥란 우롱", "백옥란 우롱", "위란 우롱", "玉蘭烏龍"],
       h: "蘭",
       hz: "玉蘭",
@@ -8388,7 +8388,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "green-bitan",
-      group: "green",
+      group: "blend",
       alias: ["벽담표설", "벽담표설 자스민", "碧潭飘雪", "碧潭飄雪"],
       h: "雪",
       hz: "碧潭飄雪",
@@ -10869,7 +10869,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "green-trasen",
-      group: "green",
+      group: "blend",
       alias: ["짜센", "연꽃차", "베트남 연꽃차", "떠이호 연꽃차", "트라센", "서호 연꽃차"],
       h: "蓮",
       hz: "西湖蓮花茶",
@@ -12148,86 +12148,6 @@ window.TEAFaiData = (function () {
       ]
     },
     {
-      id: "blend-scented-white",
-      group: "blend",
-      alias: ["화향백차", "가향 백차", "꽃향 백차", "자스민 백차"],
-      h: "花",
-      hz: "花香白茶",
-      hs: "花香白茶",
-      rom: "Hua Xiang Bai Cha",
-      sub: "Scented White Tea",
-      t: 82,
-      tr: "80~85℃",
-      l: "3g",
-      w: "200ml",
-      s: [120, 60, 120],
-      ox: 5,
-      ko: [
-        "화향 백차",
-        "백차에 꽃향을 입힌 가향차 — 자스민·목서 같은 꽃과 백차를 겹쳐 향을 옮긴, 맑은 단맛 위에 꽃향이 피는 차입니다.",
-        "5%",
-        "200ml에 3g",
-        "3~4회",
-        "80~85도에서 2분, 2포 1분, 3포 2분.",
-        "중국 복건 등 백차 산지와 꽃 산지. 백차 바탕에 신선한 꽃을 겹쳐 만듭니다.",
-        "백차(주로 백모란·수미)에 신선한 자스민·목서 등의 꽃을 겹쳐 두어 향을 옮기는 훈화(窨花) 제법입니다. 꽃을 걷어내고 말리기를 거듭할수록 향이 깊어집니다.",
-        "꽃향을 차에 입히는 훈화는 중국에서 오래된 가향 방식으로, 자스민 녹차가 대표적입니다. 백차는 맛이 맑고 떫음이 적어 꽃향을 가리지 않으므로, 가향 바탕으로는 오히려 섬세한 편입니다. 요즘은 자스민·목서·장미 등 여러 꽃으로 만듭니다.",
-        "연한 금빛 수색. 꽃향이 먼저 피어나고 백차의 맑은 단맛이 뒤를 받치며, 떫음은 거의 없습니다.",
-        "연한 케이크, 과일 디저트, 담백한 떡과 어울립니다. 꽃향과 맑은 단맛이 가벼운 디저트와 잘 맞고, 떫음이 없어 과일의 신선함을 해치지 않습니다. 향이 강한 치즈나 향신료 음식은 꽃향을 덮으니 피하세요.",
-        "80~85도의 낮은 온도로 우리세요. 물이 뜨거우면 꽃향이 날아가고 쓴맛이 올라옵니다. 유리잔에 우리면 향과 색을 함께 즐길 수 있습니다.",
-        "밀봉해 빛과 냄새를 피해 보관하세요. 꽃향은 시간이 지나면 옅어지므로 개봉 후 6개월 안에 마시는 편이 좋습니다.",
-        "화향백차 가향백차 자스민 목서 꽃차"
-      ],
-      en: [
-        "Scented White Tea",
-        "White tea scented with flowers — jasmine or osmanthus layered with the leaf so the scent transfers, florals over a clear sweetness.",
-        "5%",
-        "3 g to 200 ml",
-        "3–4 infusions",
-        "80–85 °C for 2 minutes, then 1 minute, then 2.",
-        "White-tea country such as Fujian in China, where fresh flowers are layered with the tea.",
-        "Fresh jasmine, osmanthus or other flowers are layered with white tea, often bai mudan or shou mei, so the leaf takes up the scent. The flowers are removed and the process repeated for a deeper scent.",
-        "Scenting tea with flowers is an old Chinese craft, jasmine green tea being the classic. White tea, clear and low in astringency, does not mask the flowers, which makes it a delicate base. Jasmine, osmanthus and rose versions are all made today.",
-        "A pale golden liquor. Flowers first, then the clear sweetness of white tea underneath, with almost no astringency.",
-        "Light cake, fruit desserts and plain rice cakes suit it. Florals and clear sweetness fit light desserts, and with almost no astringency it leaves fresh fruit alone. Avoid strong cheese or spiced food, which cover the flowers.",
-        "Brew cool, at 80–85 °C. Hot water drives off the florals and brings up bitterness. A glass lets you enjoy scent and colour together.",
-        "Seal away from light and odours. The floral scent fades with time, so finish within six months of opening.",
-        "scented white tea jasmine osmanthus flower tea"
-      ],
-      "zh-CN": [
-        "花香白茶",
-        "给白茶熏上花香的茶——茉莉、桂花等鲜花与白茶层叠移香，清甜之上花香绽放。",
-        "5%",
-        "200毫升配3克",
-        "3~4泡",
-        "80~85度泡2分钟，第二泡1分钟，第三泡2分钟。",
-        "中国福建等白茶产区与花产区，用鲜花与白茶茶坯层叠制作。",
-        "把新鲜茉莉、桂花等花与白茶（多为白牡丹、寿眉）层叠窨制，让茶吸香。筛去花再干燥，反复窨制香更深。",
-        "以花窨茶是中国古老的加香方式，茉莉绿茶是代表。白茶味清、涩感少，不掩花香，反而是细腻的茶坯。如今茉莉、桂花、玫瑰等多种花都有制作。",
-        "汤色浅金。花香先起，白茶的清甜在后托住，几乎没有涩味。",
-        "清淡蛋糕、水果甜点和清淡年糕都很合适。花香与清甜配轻甜点正好，几乎没有涩感，不扰水果的新鲜。避免浓味奶酪或香料食物，会盖住花香。",
-        "用80~85度低温冲泡。水太烫花香散、苦味起。用玻璃杯能同赏香与色。",
-        "密封避光避异味。花香随时间变淡，开封后六个月内喝完为好。",
-        "花香白茶 窨花白茶 茉莉 桂花"
-      ],
-      "zh-TW": [
-        "花香白茶",
-        "給白茶燻上花香的茶——茉莉、桂花等鮮花與白茶層疊移香，清甜之上花香綻放。",
-        "5%",
-        "200毫升配3公克",
-        "3~4泡",
-        "80~85度泡2分鐘，第二泡1分鐘，第三泡2分鐘。",
-        "中國福建等白茶產區與花產區，用鮮花與白茶茶坯層疊製作。",
-        "把新鮮茉莉、桂花等花與白茶（多為白牡丹、壽眉）層疊窨製，讓茶吸香。篩去花再乾燥，反覆窨製香更深。",
-        "以花窨茶是中國古老的加香方式，茉莉綠茶是代表。白茶味清、澀感少，不掩花香，反而是細膩的茶坯。如今茉莉、桂花、玫瑰等多種花都有製作。",
-        "湯色淺金。花香先起，白茶的清甜在後托住，幾乎沒有澀味。",
-        "清淡蛋糕、水果甜點和清淡年糕都很合適。花香與清甜配輕甜點正好，幾乎沒有澀感，不擾水果的新鮮。避免濃味起司或香料食物，會蓋住花香。",
-        "用80~85度低溫沖泡。水太燙花香散、苦味起。用玻璃杯能同賞香與色。",
-        "密封避光避異味。花香隨時間變淡，開封後六個月內喝完為好。",
-        "花香白茶 窨花白茶 茉莉 桂花"
-      ]
-    },
-    {
       id: "yellow-hadong",
       group: "yellow",
       alias: ["하동황차", "하동차", "한국 황차", "지리산 황차"],
@@ -12385,86 +12305,6 @@ window.TEAFaiData = (function () {
         "用80~85度低溫沖泡。芽嫩，水太燙澀感起。用玻璃杯能看黃色湯。",
         "密封置於陰涼乾燥處。香氣細膩，開封後六個月內喝完為好。",
         "莫干黃芽 黃茶 浙江 德清 莫干山"
-      ]
-    },
-    {
-      id: "blend-scented-yellow",
-      group: "blend",
-      alias: ["화향황차", "가향 황차", "꽃향 황차", "자스민 황차"],
-      h: "黃",
-      hz: "花香黃茶",
-      hs: "花香黄茶",
-      rom: "Hua Xiang Huang Cha",
-      sub: "Scented Yellow Tea",
-      t: 85,
-      tr: "80~85℃",
-      l: "3g",
-      w: "200ml",
-      s: [90, 60, 90],
-      ox: 10,
-      ko: [
-        "화향 황차",
-        "황차에 꽃향을 입힌 가향차 — 민황한 황차의 고소한 단맛 위에 자스민·치자 같은 꽃향이 겹치는, 드물고 부드러운 차입니다.",
-        "10%",
-        "200ml에 3g",
-        "3~4회",
-        "80~85도에서 1분 30초, 2포 1분, 3포 1분 30초.",
-        "중국 황차 산지와 꽃 산지. 황차 바탕에 신선한 꽃을 겹쳐 만듭니다.",
-        "민황을 거친 황차에 신선한 자스민·치자 등의 꽃을 겹쳐 향을 옮기는 훈화(窨花) 제법입니다. 꽃을 걷어내고 말리기를 거듭해 향을 입힙니다.",
-        "꽃 훈화는 자스민 녹차가 대표적이지만, 황차 바탕의 가향차는 생산량이 적어 드문 편입니다. 황차 특유의 떫음 없는 고소한 단맛이 꽃향을 받쳐 주어, 녹차 가향보다 부드럽고 둥근 맛이 납니다.",
-        "맑은 노란 수색. 꽃향이 먼저 피어나고 황차의 고소한 단맛이 뒤를 받치며, 떫음은 거의 없습니다.",
-        "연한 케이크, 밤 디저트, 담백한 떡과 어울립니다. 꽃향과 고소한 단맛이 가벼운 디저트와 잘 맞고, 떫음이 없어 음식 맛을 가리지 않습니다. 향이 강한 치즈나 향신료 음식은 꽃향을 덮으니 피하세요.",
-        "80~85도의 낮은 온도로 우리세요. 물이 뜨거우면 꽃향이 날아갑니다. 유리잔에 우리면 노란 수색과 향을 함께 즐길 수 있습니다.",
-        "밀봉해 빛과 냄새를 피해 보관하세요. 꽃향은 시간이 지나면 옅어지므로 개봉 후 6개월 안에 마시는 편이 좋습니다.",
-        "화향황차 가향황차 자스민 치자 꽃차"
-      ],
-      en: [
-        "Scented Yellow Tea",
-        "Yellow tea scented with flowers — jasmine or gardenia over the nutty sweetness of yellowed leaf, a rare and mellow cup.",
-        "10%",
-        "3 g to 200 ml",
-        "3–4 infusions",
-        "80–85 °C for 1½ minutes, then 1 minute, then 1½.",
-        "Yellow-tea country in China, where fresh flowers are layered with the tea.",
-        "Fresh jasmine, gardenia or other flowers are layered with yellowed tea so the leaf takes up the scent, then removed and the tea dried, repeated for depth.",
-        "Flower scenting is best known from jasmine green tea; a yellow-tea base is made in small amounts and is comparatively rare. The nutty, astringency-free sweetness of yellow tea carries the flowers, giving a softer, rounder cup than scented green tea.",
-        "A clear yellow liquor. Flowers first, then the nutty sweetness of yellow tea underneath, with almost no astringency.",
-        "Light cake, chestnut desserts and plain rice cakes suit it. Florals and nutty sweetness fit light desserts, and with almost no astringency it never masks food. Avoid strong cheese or spiced food, which cover the flowers.",
-        "Brew cool, at 80–85 °C. Hot water drives off the florals. A glass lets you enjoy the yellow liquor and scent together.",
-        "Seal away from light and odours. The floral scent fades with time, so finish within six months of opening.",
-        "scented yellow tea jasmine gardenia flower tea"
-      ],
-      "zh-CN": [
-        "花香黄茶",
-        "给黄茶熏上花香的茶——闷黄黄茶的香甜之上叠茉莉、栀子等花香，少见而柔和。",
-        "10%",
-        "200毫升配3克",
-        "3~4泡",
-        "80~85度泡1分30秒，第二泡1分钟，第三泡1分30秒。",
-        "中国黄茶产区与花产区，用鲜花与黄茶茶坯层叠制作。",
-        "把新鲜茉莉、栀子等花与闷黄后的黄茶层叠窨制移香，筛去花再干燥，反复窨制。",
-        "花窨以茉莉绿茶为代表，黄茶茶坯的窨花茶产量少、比较少见。黄茶特有无涩的香甜托住花香，比窨花绿茶更柔和圆润。",
-        "汤色清黄。花香先起，黄茶的香甜在后托住，几乎没有涩味。",
-        "清淡蛋糕、栗子甜点和清淡年糕都很合适。花香与香甜配轻甜点正好，几乎没有涩感，不掩食物。避免浓味奶酪或香料食物，会盖住花香。",
-        "用80~85度低温冲泡。水太烫花香散。用玻璃杯能同赏黄色汤与香气。",
-        "密封避光避异味。花香随时间变淡，开封后六个月内喝完为好。",
-        "花香黄茶 窨花黄茶 茉莉 栀子"
-      ],
-      "zh-TW": [
-        "花香黃茶",
-        "給黃茶燻上花香的茶——悶黃黃茶的香甜之上疊茉莉、梔子等花香，少見而柔和。",
-        "10%",
-        "200毫升配3公克",
-        "3~4泡",
-        "80~85度泡1分30秒，第二泡1分鐘，第三泡1分30秒。",
-        "中國黃茶產區與花產區，用鮮花與黃茶茶坯層疊製作。",
-        "把新鮮茉莉、梔子等花與悶黃後的黃茶層疊窨製移香，篩去花再乾燥，反覆窨製。",
-        "花窨以茉莉綠茶為代表，黃茶茶坯的窨花茶產量少、比較少見。黃茶特有無澀的香甜托住花香，比窨花綠茶更柔和圓潤。",
-        "湯色清黃。花香先起，黃茶的香甜在後托住，幾乎沒有澀味。",
-        "清淡蛋糕、栗子甜點和清淡年糕都很合適。花香與香甜配輕甜點正好，幾乎沒有澀感，不掩食物。避免濃味起司或香料食物，會蓋住花香。",
-        "用80~85度低溫沖泡。水太燙花香散。用玻璃杯能同賞黃色湯與香氣。",
-        "密封避光避異味。花香隨時間變淡，開封後六個月內喝完為好。",
-        "花香黃茶 窨花黃茶 茉莉 梔子"
       ]
     },
     {
@@ -13028,86 +12868,6 @@ window.TEAFaiData = (function () {
       ],
     },
     {
-      id: "blend-scented-black",
-      group: "blend",
-      alias: ["화향 홍차", "꽃향 홍차", "가향 홍차", "장미 홍차"],
-      h: "花",
-      hz: "花香紅茶",
-      hs: "花香红茶",
-      rom: "Hua Xiang Hong Cha",
-      sub: "Scented Black Tea",
-      t: 88,
-      tr: "85~90℃",
-      l: "3g",
-      w: "200ml",
-      s: [150, 180, 240],
-      ox: 100,
-      ko: [
-        "화향 홍차",
-        "홍차에 꽃향을 입힌 차 — 장미·재스민·계화 같은 꽃향과 홍차의 단맛이 함께 도는 가향차입니다.",
-        "100%",
-        "200ml에 3g",
-        "2~3회",
-        "85~90도에서 2~3분 우립니다.",
-        "중국 각지. 홍차를 베이스로 꽃을 겹쳐 향을 입히거나 꽃잎을 섞어 만듭니다.",
-        "완성된 홍차에 신선한 꽃을 겹쳐 향을 옮기는 음화 방식, 또는 말린 꽃잎을 섞는 방식으로 만듭니다.",
-        "꽃향을 입히는 음화는 중국 화차의 오랜 기법으로, 재스민차가 대표적입니다. 이를 홍차에 적용하면 홍차의 단맛 위에 장미·계화·재스민 같은 꽃향이 얹혀, 향을 즐기는 홍차로 사랑받습니다.",
-        "붉은 수색에 꽃향이 먼저 피어오르고, 홍차의 꿀 같은 단맛이 뒤를 받칩니다. 꽃 종류에 따라 향의 결이 달라집니다.",
-        "레몬 타르트나 가벼운 과일 디저트, 담백한 쿠키와 잘 맞습니다. 꽃향이 디저트의 단맛을 산뜻하게 정리합니다. 진한 초콜릿이나 매운 음식은 꽃향을 덮어 버리니 피하세요.",
-        "85~90도에서 2~3분. 너무 뜨거우면 꽃향이 날아가니 한 김 식힌 물로 우리세요.",
-        "밀봉해 빛과 습기를 피하세요. 꽃향은 시간이 지나면 옅어지니 개봉 후 빨리 마시는 편이 좋습니다.",
-        "화향 홍차 꽃향 가향 장미 재스민 계화",
-      ],
-      en: [
-        "Scented Black Tea",
-        "Black tea scented with flowers — rose, jasmine or osmanthus over the sweetness of black tea.",
-        "100%",
-        "3 g to 200 ml",
-        "2–3 infusions",
-        "85–90 °C for 2–3 minutes.",
-        "Made across China, scenting a black tea base with flowers or blending in petals.",
-        "Finished black tea is layered with fresh flowers so the scent transfers, or dried petals are blended in.",
-        "Scenting tea with flowers is an old Chinese craft, with jasmine tea as its best-known example. Applied to black tea, rose, osmanthus or jasmine settles over the tea's sweetness, making a black tea drunk for its aroma.",
-        "A red liquor where the flower scent rises first and the honeyed sweetness of black tea follows. The character changes with the flower.",
-        "Lemon tart, light fruit desserts or plain cookies. The floral scent freshens the sweetness of dessert. Strong chocolate or spicy food will cover the flowers, so keep them away.",
-        "85–90 °C for 2–3 minutes. Water that is too hot drives off the scent, so let it cool a touch.",
-        "Seal away from light and moisture. The flower scent fades with time, so drink soon after opening.",
-        "scented black tea flower rose jasmine osmanthus",
-      ],
-      "zh-CN": [
-        "花香红茶",
-        "给红茶窨入花香的茶——玫瑰、茉莉、桂花等花香与红茶的甜一起展开。",
-        "100%",
-        "200毫升配3克",
-        "2~3泡",
-        "85~90度泡2~3分钟。",
-        "中国各地。以红茶为底，窨花或拌入花瓣制成。",
-        "把做好的红茶与鲜花层叠窨制让香气转移，或直接拌入干花瓣。",
-        "窨花是中国花茶的古老技艺，茉莉花茶是代表。用在红茶上，玫瑰、桂花、茉莉的花香叠在红茶的甜之上，成为以香取胜的红茶，深受喜爱。",
-        "汤色红润，花香先起，红茶蜂蜜般的甜随后托住。花种不同，香的性格也不同。",
-        "配柠檬塔、清淡水果甜点或素饼干都好，花香能让甜点的甜变得清爽。浓巧克力或辛辣食物会盖住花香，应避开。",
-        "85~90度泡2~3分钟。水太烫花香会散，先稍晾一下。",
-        "密封避光防潮。花香随时间变淡，开封后尽快喝。",
-        "花香红茶 窨花 玫瑰 茉莉 桂花",
-      ],
-      "zh-TW": [
-        "花香紅茶",
-        "給紅茶窨入花香的茶——玫瑰、茉莉、桂花等花香與紅茶的甜一起展開。",
-        "100%",
-        "200毫升配3公克",
-        "2~3泡",
-        "85~90度泡2~3分鐘。",
-        "中國各地。以紅茶為底，窨花或拌入花瓣製成。",
-        "把做好的紅茶與鮮花層疊窨製讓香氣轉移，或直接拌入乾花瓣。",
-        "窨花是中國花茶的古老技藝，茉莉花茶是代表。用在紅茶上，玫瑰、桂花、茉莉的花香疊在紅茶的甜之上，成為以香取勝的紅茶，深受喜愛。",
-        "湯色紅潤，花香先起，紅茶蜂蜜般的甜隨後托住。花種不同，香的性格也不同。",
-        "配檸檬塔、清淡水果甜點或素餅乾都好，花香能讓甜點的甜變得清爽。濃巧克力或辛辣食物會蓋住花香，應避開。",
-        "85~90度泡2~3分鐘。水太燙花香會散，先稍晾一下。",
-        "密封避光防潮。花香隨時間變淡，開封後盡快喝。",
-        "花香紅茶 窨花 玫瑰 茉莉 桂花",
-      ],
-    },
-    {
       id: "black-shaanxi",
       group: "black",
       alias: ["섬서 홍차", "한중 홍차", "진령 홍차", "섬남 홍차"],
@@ -13269,7 +13029,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "dark-nuomixiang",
-      group: "dark",
+      group: "blend",
       alias: ["나미향", "찹쌀향 보이", "나미향 숙차", "찹쌀 보이차", "나미향 보이차"],
       h: "糯",
       hz: "糯米香普洱",
@@ -23512,7 +23272,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "oolong-zhangzhou-sezhong",
-      group: "oolong",
+      group: "blend",
       alias: ["장주색종", "색종 우롱", "장저우 색종", "민남 색종"],
       h: "種",
       hz: "漳州色種",
@@ -28464,10 +28224,8 @@ window.TEAFaiData = (function () {
     "white-suoi-giang": "t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert w-gongfu c-low m-calm",
     "white-chenpi": "t-afternoon t-night a-fruit a-herb b-medium k-blend r-clean s-hot p-meal w-quick c-low m-cozy",
     "white-dongpian": "t-afternoon t-night a-grass b-light k-sweet r-clean s-hot p-solo w-quick c-low m-cozy",
-    "blend-scented-white": "t-afternoon a-floral b-light k-blend r-clean s-hot s-iced p-dessert w-gongfu c-low m-refresh",
     "yellow-hadong": "t-morning t-afternoon a-malt b-medium k-grain r-clean s-hot p-meal w-gongfu c-low m-cozy",
     "yellow-mogan-huangya": "t-afternoon a-malt a-floral b-light k-grain r-clean s-hot p-solo w-gongfu c-low m-calm",
-    "blend-scented-yellow": "t-afternoon a-floral b-light k-blend r-clean s-hot s-iced p-dessert w-gongfu c-low m-refresh",
     "black-zijuan": "t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert w-gongfu c-high m-refresh",
     "black-ye-sheng-hong-yabao": "t-afternoon t-night a-floral a-herb b-light k-sweet r-clean s-hot p-solo w-gongfu c-mid m-calm",
     "black-tongmu-yecha": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-solo w-gongfu c-high m-refresh",
@@ -28475,7 +28233,6 @@ window.TEAFaiData = (function () {
     "black-shan-state": "t-morning a-malt a-fruit b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
     "black-wakocha": "t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert p-solo c-mid m-calm",
     "black-huhong": "t-morning a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
-    "blend-scented-black": "t-afternoon a-floral b-medium k-blend k-sweet r-clean s-hot p-dessert p-solo c-mid m-refresh",
     "black-shaanxi": "t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-high m-cozy",
     "black-yihong": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert w-gongfu c-high m-cozy",
     "dark-nuomixiang": "t-afternoon t-night a-herb b-full k-sweet k-grain r-clean s-hot p-dessert w-gongfu c-mid m-cozy",
@@ -28830,10 +28587,8 @@ window.TEAFaiData = (function () {
     "white-suoi-giang": ["low", 15, 30],
     "white-chenpi": ["low", 15, 30],
     "white-dongpian": ["low", 15, 30],
-    "blend-scented-white": ["low", 15, 30],
     "yellow-hadong": ["low", 15, 30],
     "yellow-mogan-huangya": ["low", 15, 30],
-    "blend-scented-yellow": ["low", 15, 30],
     "black-zijuan": ["high", 40, 70],
     "black-ye-sheng-hong-yabao": ["mid", 30, 50],
     "black-tongmu-yecha": ["high", 40, 70],
@@ -28841,7 +28596,6 @@ window.TEAFaiData = (function () {
     "black-shan-state": ["high", 40, 70],
     "black-wakocha": ["mid", 30, 50],
     "black-huhong": ["high", 40, 70],
-    "blend-scented-black": ["mid", 20, 40],
     "black-shaanxi": ["high", 40, 70],
     "black-yihong": ["high", 40, 70],
     "dark-nuomixiang": ["mid", 30, 50],
@@ -34306,7 +34060,7 @@ window.TEAFaiData = (function () {
   },
   {
     "id": "dark-tibetan",
-    "group": "dark",
+    "group": "blend",
     "kind": "tea",
     "hanja": "酥",
     "sub": "Tibetan Butter Tea",
@@ -34652,7 +34406,7 @@ window.TEAFaiData = (function () {
   },
   {
     "id": "blend-guihua",
-    "group": "oolong",
+    "group": "blend",
     "kind": "tea",
     "hanja": "桂",
     "sub": "Osmanthus Tea",
@@ -34767,7 +34521,7 @@ window.TEAFaiData = (function () {
   },
   {
     "id": "blend-thaitea",
-    "group": "black",
+    "group": "blend",
     "kind": "tea",
     "hanja": "泰",
     "sub": "Thai Tea (Cha Yen)",
@@ -34880,7 +34634,7 @@ window.TEAFaiData = (function () {
   },
   {
     "id": "blend-moroccan-mint",
-    "group": "green",
+    "group": "blend",
     "kind": "tea",
     "hanja": "薄",
     "sub": "Maghrebi Mint Tea",
@@ -34996,7 +34750,7 @@ window.TEAFaiData = (function () {
     "originCountryCode": "ma"
   },  {
     "id": "blend-irish-breakfast",
-    "group": "black",
+    "group": "blend",
     "kind": "tea",
     "hanja": "愛",
     "sub": "Irish Breakfast",
@@ -39670,7 +39424,7 @@ window.TEAFaiData = (function () {
       "steepBasis": "85–90 °C: 2 minutes, then 1½, then 2. The pearls open slowly and the scent blooms with them.",
       "story": "Jasmine dragon pearls made their name in Fujian on a green-tea base; the Taiwanese kind is made on a lightly oxidised oolong base, so a soft oolong body carries the jasmine."
     },
-    "group": "oolong",
+    "group": "blend",
     "hanja": "珠",
     "hs": "茉莉龍珠",
     "hz": "茉莉龙珠",
@@ -49350,7 +49104,7 @@ window.TEAFaiData = (function () {
 
 };
 
-  /* ── 498종 원산지 국가 ── */
+  /* ── 495종 원산지 국가 ── */
   var ORIGIN = {
   "white-baijian": {
     "ko": "중국",
@@ -51296,15 +51050,6 @@ window.TEAFaiData = (function () {
     "ja": "中国",
     "code": "cn"
   },
-  "blend-scented-white": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
   "yellow-hadong": {
     "ko": "한국",
     "en": "Korea",
@@ -51315,15 +51060,6 @@ window.TEAFaiData = (function () {
     "code": "kr"
   },
   "yellow-mogan-huangya": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "blend-scented-yellow": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
@@ -51387,15 +51123,6 @@ window.TEAFaiData = (function () {
     "code": "jp"
   },
   "black-huhong": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "blend-scented-black": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
