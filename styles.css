@@ -7286,3 +7286,109 @@ h3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* ---------- 내 기록 (개인 시음 기록) ---------- */
+.my-record .rec-item {
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.my-record .rec-item:last-of-type {
+  border-bottom: 0;
+}
+.rec-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.rec-stars {
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  color: var(--amber);
+}
+.rec-date {
+  font-size: 11px;
+  color: var(--muted);
+}
+.rec-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 2px;
+}
+.rec-act {
+  font-size: 11.5px;
+  color: var(--muted);
+  padding: 4px 7px;
+  border-radius: 8px;
+}
+.rec-act:active {
+  background: var(--paper-3);
+}
+.rec-memo {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.rec-form {
+  margin-top: 10px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-2);
+}
+.rec-form .field input[type="date"] {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 12px;
+  padding: 11px 12px;
+  font-size: 14px;
+  outline: none;
+  font: inherit;
+}
+.rec-form .field input[type="date"]:focus {
+  border-color: var(--ink);
+  background: #fff;
+}
+.rec-form-btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 13px;
+}
+.rec-form-btns .btn {
+  flex: 1;
+  height: 42px;
+  margin-top: 0;
+}
+.tea-more .my-record .btn {
+  height: 42px;
+}
+.begin-records {
+  margin-top: 0;
+}
+.records-head h1 {
+  margin: 2px 0 4px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.records-head p {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+.records-list .note-item {
+  padding-right: 15px;
+}
+.records-list .note-tea-btn {
+  cursor: pointer;
+  font: inherit;
+}
+.records-list .rec-actions {
+  margin-left: auto;
+}

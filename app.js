@@ -160,7 +160,7 @@
   /* ---------------- 화면 전환 ---------------- */
   /* 차 백과가 1번 탭이자 기본 첫 화면입니다. */
   var currentView = "guide";
-  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "quiz", "exam"];
+  var VIEWS = ["guide", "culture", "timer", "store", "partner", "community", "quiz", "exam", "records"];
 
   /* 계열 버튼·백과 목록 순서 — 녹차·우롱차·홍차·흑차(보이차)·백차·황차 다음에
      블렌딩차·대용차·전통차·허브차·과일차가 옵니다. */
@@ -241,7 +241,7 @@
     });
     $$(".tab").forEach(function (tab) {
       /* 취향 테스트는 차 백과에서 열리므로 백과 탭을 켜 둡니다 */
-      var on = tab.getAttribute("data-view") === (view === "quiz" ? "guide" : view === "exam" ? "guide" : view);
+      var on = tab.getAttribute("data-view") === (view === "quiz" || view === "exam" || view === "records" ? "guide" : view);
       tab.classList.toggle("active", on);
       if (on) tab.setAttribute("aria-current", "page");
       else tab.removeAttribute("aria-current");
@@ -259,6 +259,7 @@
       renderTeaList();
       renderBagList();
     }
+    if (view === "records") renderRecords();
   }
 
   $$(".tab").forEach(function (tab) {
@@ -888,11 +889,13 @@
         '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
         esc(t("begin.examCta")) +
         '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-        "</div>";
+        "</div>" +
+        recordsEntryHtml();
       var qSolo = $("#beginQuiz", box);
       if (qSolo) qSolo.addEventListener("click", openQuiz);
       var qeSolo = $("#beginExam", box);
       if (qeSolo) qeSolo.addEventListener("click", openExam);
+      bindRecordsEntry(box);
       return;
     }
     box.hidden = false;
@@ -920,6 +923,7 @@
       "</b></span>" +
       '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
       "</div>" +
+      recordsEntryHtml() +
       '<div class="chip-row wrap begin-chips">';
     COLLECTIONS.forEach(function (c) {
       html +=
@@ -938,6 +942,7 @@
     if (q) q.addEventListener("click", openQuiz);
     var qe = $("#beginExam", box);
     if (qe) qe.addEventListener("click", openExam);
+    bindRecordsEntry(box);
     $$("[data-col]", box).forEach(function (btn) {
       btn.addEventListener("click", function () {
         beginnerState.col = btn.getAttribute("data-col");
@@ -1928,6 +1933,7 @@
       '<div class="tea-more"><div><div class="tea-more-inner">' +
       (isGroup ? "" : teaPhotoHtml(item)) +
       detailHtml +
+      (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
       (isGroup
         ? ""
@@ -2035,6 +2041,7 @@
         openStoreFor(id);
       });
     });
+    bindRecordControls(list);
     /* 이 차의 시음 리뷰 → 커뮤니티에서 그 차 리뷰만 모아 보여 줍니다 */
     $$("[data-tea-reviews]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -2113,7 +2120,7 @@
         return !!(n.customTea && String(n.customTea).trim()) || !!D.byId(n.teaId);
       })
       .sort(function (a, b) {
-        return b.createdAt - a.createdAt;
+        return recordTs(b) - recordTs(a) || b.createdAt - a.createdAt;
       });
   }
   function saveNotes(list) {
@@ -2313,6 +2320,258 @@
     renderStarRow();
     renderNotes();
     toast(t("toast.saved"));
+  }
+
+  /* ============================================================
+     4-1. 내 기록 — 개인 시음 기록 (기기 로컬 저장)
+     예전 시음 노트와 같은 저장소(teafai.notes.v1)를 써서, 기기에
+     남아 있던 옛 노트도 그대로 이어서 보입니다. 같은 차에 여러 번
+     기록할 수 있고, 별점·마신 날짜·메모를 남깁니다.
+     ============================================================ */
+  function recordTs(n) {
+    if (n && n.drankAt) {
+      var ts = Date.parse(n.drankAt + "T12:00:00");
+      if (!isNaN(ts)) return ts;
+    }
+    return (n && n.createdAt) || 0;
+  }
+  function recordDateLabel(n) {
+    var ts = recordTs(n);
+    return ts ? L.fmtDate(lang, new Date(ts)) : noteDate(n);
+  }
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
+  }
+  function recordsOfTea(teaId) {
+    return loadNotes().filter(function (n) {
+      return n.teaId === teaId;
+    });
+  }
+
+  function recordFormHtml(teaId, rec) {
+    var rating = rec ? Number(rec.rating) || 0 : 0;
+    var stars = "";
+    for (var i = 1; i <= 5; i++) {
+      stars +=
+        '<button type="button" class="star' + (i <= rating ? " on" : "") +
+        '" data-rec-star="' + i + '" aria-label="' + esc(t("a11y.star", { n: i })) +
+        '" aria-pressed="' + String(i <= rating) + '">★</button>';
+    }
+    return (
+      '<div class="rec-form" data-rec-form data-tea-id="' + esc(teaId || "") +
+      '" data-rec-id="' + esc(rec ? rec.id : "") + '" data-rating="' + rating + '">' +
+      '<div class="field"><label>' + esc(t("notes.formRating")) + '</label>' +
+      '<div class="stars">' + stars +
+      '<span class="stars-num">' + (rating ? rating + ".0" : t("notes.starNone")) + "</span></div></div>" +
+      '<div class="field"><label>' + esc(t("records.date")) + '</label>' +
+      '<input type="date" data-rec-date value="' + esc(rec && rec.drankAt ? rec.drankAt : todayStr()) + '" /></div>' +
+      '<div class="field"><label>' + esc(t("records.memo")) + '</label>' +
+      '<textarea data-rec-memo placeholder="' + esc(t("records.memoPh")) + '">' +
+      esc(rec ? rec.note || "" : "") + "</textarea></div>" +
+      '<div class="rec-form-btns">' +
+      '<button type="button" class="btn btn-outline" data-rec-cancel>' + esc(t("records.cancel")) + "</button>" +
+      '<button type="button" class="btn btn-dark" data-rec-save>' + esc(t("records.save")) + "</button>" +
+      "</div></div>"
+    );
+  }
+
+  function recordItemHtml(n, showTea) {
+    var tea = noteTeaOf(n);
+    var chip = "";
+    if (showTea) {
+      chip = tea.custom
+        ? '<span class="note-tea note-tea-custom">' + esc(tea.name) + "</span>"
+        : '<button type="button" class="note-tea note-tea-btn" data-rec-open="' + esc(n.teaId) +
+          '" style="background:' + tea.accentSoft + ";color:" + tea.accent + '">' + esc(tea.name) + "</button>";
+    }
+    return (
+      '<div class="rec-item" data-rec-item="' + esc(n.id) + '">' +
+      '<div class="rec-top">' + chip +
+      '<span class="rec-stars">' + starsMark(Number(n.rating)) + "</span>" +
+      '<span class="rec-date">' + esc(recordDateLabel(n)) + "</span>" +
+      '<span class="rec-actions">' +
+      '<button type="button" class="rec-act" data-rec-edit="' + esc(n.id) + '">' + esc(t("records.edit")) + "</button>" +
+      '<button type="button" class="rec-act" data-rec-del="' + esc(n.id) +
+      '" aria-label="' + esc(t("a11y.delete", { name: tea.name || n.name || "" })) + '">' +
+      '<svg width="14" height="14"><use href="#ic-trash"/></svg></button>' +
+      "</span></div>" +
+      (n.note ? '<p class="rec-memo">' + esc(n.note) + "</p>" : "") +
+      "</div>"
+    );
+  }
+
+  /* 차 상세 안의 내 기록 섹션 — 기존 .detail 폼 그대로 */
+  function myRecordInnerHtml(item) {
+    var recs = recordsOfTea(item.id);
+    return (
+      "<h4>" + esc(t("records.title")) +
+      (recs.length ? " · " + esc(t("records.count", { n: recs.length })) : "") + "</h4>" +
+      recs.map(function (n) { return recordItemHtml(n, false); }).join("") +
+      '<button class="btn btn-outline btn-block" type="button" data-rec-add="' + esc(item.id) + '">' +
+      esc(t("records.add")) + "</button>" +
+      '<div data-rec-form-slot></div>'
+    );
+  }
+  function myRecordHtml(item) {
+    return '<div class="detail my-record" data-my-record="' + esc(item.id) + '">' +
+      myRecordInnerHtml(item) + "</div>";
+  }
+  function refreshMyRecord(teaId) {
+    var sec = $('[data-my-record="' + teaId + '"]');
+    var tea = D.byId(teaId);
+    if (!sec || !tea || tea.id !== teaId) return;
+    sec.innerHTML = myRecordInnerHtml(tea);
+    bindRecordControls(sec);
+  }
+
+  function recordsEntryHtml() {
+    var count = loadNotes().length;
+    return (
+      '<button type="button" class="begin-quiz begin-records" id="beginRecords">' +
+      '<span class="qs-spark" aria-hidden="true">★</span><span class="qs-text"><b>' +
+      esc(t("records.title")) +
+      (count ? " · " + esc(t("records.count", { n: count })) : "") +
+      '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>'
+    );
+  }
+  function bindRecordsEntry(box) {
+    var b = $("#beginRecords", box);
+    if (b) b.addEventListener("click", function () { go("records"); });
+  }
+
+  /* 내 기록 목록 화면 — 날짜순, 눌러서 차 상세로 */
+  function renderRecords() {
+    var body = $("#recordsBody");
+    if (!body) return;
+    var notes = loadNotes();
+    var count = notes.length;
+    var avg = count
+      ? (notes.reduce(function (acc, n) { return acc + (Number(n.rating) || 0); }, 0) / count).toFixed(1)
+      : "—";
+    var html =
+      '<div class="records-head"><h1>' + esc(t("records.title")) + "</h1>" +
+      "<p>" + esc(t("records.lead")) + "</p></div>" +
+      '<div class="note-stats">' +
+      '<div class="note-stat"><span>' + esc(t("notes.statCups")) + "</span><b>" + count +
+      "<small>" + esc(t("unit.cup")) + "</small></b></div>" +
+      '<div class="note-stat"><span>' + esc(t("notes.statAvg")) + "</span><b>" + avg +
+      (count ? "<small>" + esc(t("unit.point")) + "</small>" : "") + "</b></div>" +
+      "</div>";
+    if (!count) {
+      html += '<div class="empty">' + t("records.empty") + "</div>";
+    } else {
+      html += '<div class="records-list">' + notes.map(function (n) {
+        return '<article class="note-item">' + recordItemHtml(n, true) + "</article>";
+      }).join("") + "</div>";
+    }
+    body.innerHTML = html;
+    bindRecordControls(body);
+  }
+
+  function bindRecordControls(root) {
+    if (!root) return;
+    $$("[data-rec-add]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var sec = btn.closest("[data-my-record]");
+        var slot = sec ? $("[data-rec-form-slot]", sec) : null;
+        if (!slot) return;
+        if (slot.innerHTML) { slot.innerHTML = ""; return; }
+        slot.innerHTML = recordFormHtml(btn.getAttribute("data-rec-add"), null);
+        bindRecordControls(slot);
+      });
+    });
+    $$("[data-rec-star]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var form = btn.closest("[data-rec-form]");
+        if (!form) return;
+        var v = Number(btn.getAttribute("data-rec-star"));
+        form.setAttribute("data-rating", String(v));
+        $$("[data-rec-star]", form).forEach(function (b) {
+          var on = Number(b.getAttribute("data-rec-star")) <= v;
+          b.classList.toggle("on", on);
+          b.setAttribute("aria-pressed", String(on));
+        });
+        var num = $(".stars-num", form);
+        if (num) num.textContent = v + ".0";
+      });
+    });
+    $$("[data-rec-cancel]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var form = btn.closest("[data-rec-form]");
+        if (!form) return;
+        if (form.closest("#view-records")) renderRecords();
+        else refreshMyRecord(form.getAttribute("data-tea-id"));
+      });
+    });
+    $$("[data-rec-save]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var form = btn.closest("[data-rec-form]");
+        if (!form) return;
+        var rating = Number(form.getAttribute("data-rating")) || 0;
+        if (!rating) { toast(t("toast.ratingNeeded")); return; }
+        var teaId = form.getAttribute("data-tea-id") || null;
+        var recId = form.getAttribute("data-rec-id") || "";
+        var dateEl = $("[data-rec-date]", form);
+        var memoEl = $("[data-rec-memo]", form);
+        var drankAt = dateEl && dateEl.value ? dateEl.value : todayStr();
+        var memo = memoEl ? memoEl.value.trim() : "";
+        var notes = loadNotes();
+        var now = Date.now();
+        if (recId) {
+          notes.forEach(function (n) {
+            if (n.id === recId) {
+              n.rating = rating;
+              n.note = memo;
+              n.drankAt = drankAt;
+            }
+          });
+        } else {
+          var tea = teaId ? D.byId(teaId) : null;
+          notes.push({
+            id: "n" + now + Math.random().toString(36).slice(2, 6),
+            teaId: teaId,
+            customTea: null,
+            name: tea && tea.name ? tea.name : "",
+            rating: rating,
+            note: memo,
+            drankAt: drankAt,
+            createdAt: now,
+            dateLabel: L.fmtDateTime(lang, now)
+          });
+        }
+        saveNotes(notes);
+        toast(t("toast.saved"));
+        if (form.closest("#view-records")) renderRecords();
+        else refreshMyRecord(teaId);
+      });
+    });
+    $$("[data-rec-edit]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-rec-edit");
+        var rec = loadNotes().filter(function (n) { return n.id === id; })[0];
+        var itemEl = btn.closest("[data-rec-item]");
+        if (!rec || !itemEl) return;
+        itemEl.innerHTML = recordFormHtml(rec.teaId, rec);
+        bindRecordControls(itemEl);
+      });
+    });
+    $$("[data-rec-del]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-rec-del");
+        var rec = loadNotes().filter(function (n) { return n.id === id; })[0];
+        saveNotes(loadNotes().filter(function (n) { return n.id !== id; }));
+        toast(t("toast.deleted"));
+        if (btn.closest("#view-records")) renderRecords();
+        else if (rec) refreshMyRecord(rec.teaId);
+      });
+    });
+    $$("[data-rec-open]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        go("guide");
+        openTeaInGuide(btn.getAttribute("data-rec-open"));
+      });
+    });
   }
 
   /* ============================================================
@@ -7220,6 +7479,11 @@
     bindReportSheet();
     bindApply();
     bindQuiz();
+    var recordsBackBtn = $("#recordsBack");
+    if (recordsBackBtn)
+      recordsBackBtn.addEventListener("click", function () {
+        go("guide");
+      });
     var noteFormEl = $("#noteForm");
     if (noteFormEl) noteFormEl.addEventListener("submit", submitNote);
     bindNoteCustom();
