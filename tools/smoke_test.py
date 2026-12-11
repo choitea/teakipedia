@@ -310,7 +310,7 @@ def main():
     ok = (
         not result["errors"]
         and result["teas"] == 515
-        and result["teaWithPhoto"] == 301
+        and result["teaWithPhoto"] == 515
         and result["teaWithCountry"] == 515
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000

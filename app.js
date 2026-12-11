@@ -363,7 +363,6 @@
       detailEl.hidden = false;
       var glossEl0 = $("#glossaryPanel");
       if (glossEl0) glossEl0.hidden = true;
-      markCultureRead(art.id);
       var body =
         art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || art.body.ko) || [];
       var html =
@@ -396,30 +395,6 @@
         });
         html += "</div>";
       });
-      var courseIdx = COURSE_IDS.indexOf(art.id);
-      if (courseIdx >= 0) {
-        html +=
-          '<div class="course-nav"><span class="course-pos">' +
-          esc(t("course.title")) +
-          " · " +
-          esc(t("course.step", { n: courseIdx + 1 })) +
-          '</span><div class="course-nav-btns">';
-        if (courseIdx > 0)
-          html +=
-            '<button type="button" class="chip small" data-course="' +
-            esc(COURSE_IDS[courseIdx - 1]) +
-            '">' +
-            esc(t("course.prev")) +
-            "</button>";
-        if (courseIdx < COURSE_IDS.length - 1)
-          html +=
-            '<button type="button" class="chip small" data-course="' +
-            esc(COURSE_IDS[courseIdx + 1]) +
-            '">' +
-            esc(t("course.next")) +
-            "</button>";
-        html += "</div></div>";
-      }
       var rel = (art.related || []).filter(function (id) {
         return !!D.byId(id);
       });
@@ -444,13 +419,6 @@
           renderCulture();
           window.scrollTo(0, 0);
         });
-      $$("[data-course]", detailEl).forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          cultureOpenId = btn.getAttribute("data-course");
-          renderCulture();
-          window.scrollTo(0, 0);
-        });
-      });
       $$("[data-reltea]", detailEl).forEach(function (btn) {
         btn.addEventListener("click", function () {
           openTeaInGuide(btn.getAttribute("data-reltea"));
@@ -492,47 +460,6 @@
       "</b><span>" +
       esc(t("gloss.count", { n: glossTerms().length })) +
       "</span></span></button></div>";
-    var readSet = cultureReadSet();
-    var courseArts = COURSE_IDS.map(function (id) {
-      return (
-        arts.filter(function (x) {
-          return x.id === id;
-        })[0] || null
-      );
-    }).filter(function (x) {
-      return !!x;
-    });
-    if (courseArts.length) {
-      var readCount = courseArts.filter(function (x) {
-        return readSet.indexOf(x.id) >= 0;
-      }).length;
-      out +=
-        '<h2 class="culture-cat">' +
-        esc(t("course.title")) +
-        '</h2><p class="course-sub">' +
-        esc(t("course.sub")) +
-        " · " +
-        esc(t("course.progress", { n: readCount, total: courseArts.length })) +
-        '</p><div class="course-list">';
-      courseArts.forEach(function (x, i) {
-        var read = readSet.indexOf(x.id) >= 0;
-        out +=
-          '<button type="button" class="course-item" data-culture="' +
-          esc(x.id) +
-          '"><span class="course-num">' +
-          (i + 1) +
-          '</span><span class="course-txt"><b>' +
-          esc(cultureField(x.title)) +
-          "</b><span>" +
-          esc(cultureField(x.summary)) +
-          "</span></span>" +
-          (read
-            ? '<span class="course-badge">' + esc(t("course.read")) + "</span>"
-            : "") +
-          "</button>";
-      });
-      out += "</div>";
-    }
     var merged = [];
     cats.forEach(function (pair) {
       arts
@@ -761,9 +688,8 @@
      ============================================================ */
 
   /* ============================================================
-     입문 동선 · 기록 기반 추천 · 차 문화 입문 코스
+     입문 동선 · 기록 기반 추천
      ============================================================ */
-  var CULTURE_READ_KEY = "teafai.cultureRead.v1";
   var STARTER_IDS = [
     "green-longjing", "green-sencha", "green-sejak", "green-matcha",
     "white-silverneedle", "oolong-tieguanyin", "oolong-beauty",
@@ -774,10 +700,6 @@
     { id: "morning", key: "begin.col.morning", trait: "t-morning" },
     { id: "nocaf", key: "begin.col.nocaf", trait: "c-none" },
     { id: "floral", key: "begin.col.floral", trait: "a-floral" }
-  ];
-  var COURSE_IDS = [
-    "basics-six-types", "basics-temp-time", "basics-caffeine", "basics-storage",
-    "ware-types", "culture-korea", "culture-china-gongfu"
   ];
   var beginnerState = { col: "starter" };
 
@@ -1003,20 +925,6 @@
     if (hasTeaNotes) html += '<p class="reco-hint">' + esc(t("reco.hint")) + "</p>";
     box.innerHTML = html;
     bindMiniCards(box);
-  }
-
-  /* 차 문화 입문 코스 — 읽은 글을 기기에 기억합니다 */
-  function cultureReadSet() {
-    var raw = storeGet(CULTURE_READ_KEY, []);
-    return Array.isArray(raw) ? raw : [];
-  }
-  function markCultureRead(id) {
-    if (!id) return;
-    var set = cultureReadSet();
-    if (set.indexOf(id) < 0) {
-      set.push(id);
-      storeSet(CULTURE_READ_KEY, set);
-    }
   }
 
   /* 취향 태그 비교의 기준 차 — 퀴즈 결과가 있으면 그 차 */
@@ -1694,7 +1602,7 @@
   function teaPhotoHtml(item) {
     var p = item.photo;
     if (!p) return "";
-    var tag = p.m === "exact" ? t("photo.exact") : t("photo.family");
+    var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
     var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "—");
     var lic = p.lu
       ? '<a href="' + esc(p.lu) + '" target="_blank" rel="noopener">' + esc(p.lic || "") + "</a>"
@@ -2747,9 +2655,9 @@
 
   /* 2026-12-11 CHOI 재편성: 아래 10개 카테고리 순서대로 한 문제씩, 총 10문제 */
   var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat3", "exam.cat4", "exam.cat5",
-    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat9", "exam.cat10"];
+    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat10", "exam.cat10"];
 
-  /* 데이터로 만들 수 없는 카테고리(떼루아·이름의 유래·입문 코스·차 상식)는 고정 문제은행에서
+  /* 데이터로 만들 수 없는 카테고리(떼루아·이름의 유래·차 상식)는 고정 문제은행에서
      하나를 골라 출제합니다. 없는 언어는 영어 본문으로 내려갑니다. */
   var EXAM_BANK = {
     cat1: [
@@ -3133,7 +3041,7 @@
         explain: { ko: "용정은 항저우 서호 서쪽의 지명입니다.", en: "Longjing is a place name west of West Lake in Hangzhou.", "zh-CN": "龙井是杭州西湖西侧的地名。", "zh-TW": "龍井是杭州西湖西側的地名。", ja: "龍井は杭州西湖の西側の地名です。" }
       }
     ],
-    cat9: [
+    cat10: [
       {
         stem: { ko: "세차(첫물을 버리는 우림)를 하지 않는 편이 나은 경우는?",
           en: "When is it better NOT to rinse the leaves (discard the first infusion)?",
@@ -3323,9 +3231,7 @@
         ],
         answer: 0,
         explain: { ko: "작은 잔은 향 감상과 회차 비교에 유리합니다.", en: "Small cups aid aroma appreciation and comparing infusions.", "zh-CN": "小杯利于品香和比较各泡。", "zh-TW": "小杯利於品香和比較各泡。", ja: "小さい杯は香りの鑑賞と比較に有利です。" }
-      }
-    ],
-    cat10: [
+      },
       {
         stem: { ko: "홍차와 흑차의 '발효'가 다른 점은?",
           en: "How does 'fermentation' differ between black tea and dark tea?",
@@ -3547,13 +3453,14 @@
     try { localStorage.setItem(EXAM_RECENT_KEY, JSON.stringify(recent)); } catch (e) { /* 무시 */ }
   }
 
-  function examBankQ(catKey, recent) {
+  function examBankQ(catKey, recent, excludeIx) {
     var bank = EXAM_BANK[catKey] || [];
     if (!bank.length) return null;
     var seen = (recent && recent.bank[catKey]) || [];
     var pool = bank.map(function (_, ix) { return ix; })
-      .filter(function (ix) { return seen.indexOf(ix) < 0; });
-    if (!pool.length) pool = bank.map(function (_, ix) { return ix; });
+      .filter(function (ix) { return seen.indexOf(ix) < 0 && (!excludeIx || excludeIx.indexOf(ix) < 0); });
+    if (!pool.length) pool = bank.map(function (_, ix) { return ix; })
+      .filter(function (ix) { return !excludeIx || excludeIx.indexOf(ix) < 0; });
     var bankIx = pool[Math.floor(Math.random() * pool.length)];
     var item = bank[bankIx];
     var correct = glossField(item.choices[item.answer]);
@@ -3727,9 +3634,14 @@
         return;
       }
     }
+    var usedBankIx = {};
     function bankQ(catIx, catKey) {
-      var q = examBankQ(catKey, recent);
-      if (q) { q.cat = EXAM_CATS[catIx]; qs.push(q); }
+      var q = examBankQ(catKey, recent, usedBankIx[catKey]);
+      if (q) {
+        q.cat = EXAM_CATS[catIx];
+        qs.push(q);
+        (usedBankIx[catKey] = usedBankIx[catKey] || []).push(q.bankIx);
+      }
     }
     /* ① 떼루아 — 모든 잎차의 떼루아 데이터에서 추출 (안 되면 문제은행) */
     if (!extractQ(0, "exam.qTerroir", examTerroirVal)) bankQ(0, "cat1");
@@ -3837,9 +3749,8 @@
         return;
       }
     })();
-    /* ⑨ 입문 코스 */
-    bankQ(8, "cat9");
-    /* ⑩ 차 상식 */
+    /* ⑨⑩ 차 상식 — 입문 코스 문제은행을 합쳐 두 문제 출제 */
+    bankQ(8, "cat10");
     bankQ(9, "cat10");
     examRecentSave(recent, qs);
     return qs;
