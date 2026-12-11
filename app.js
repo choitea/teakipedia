@@ -699,6 +699,7 @@
   ];
   var COLLECTIONS = [
     { id: "starter", key: "begin.col.starter", ids: STARTER_IDS },
+    { id: "season", season: true },
     { id: "morning", key: "begin.col.morning", trait: "t-morning" },
     { id: "evening", key: "begin.col.evening", trait: "t-night", anyTrait: ["c-none", "c-low"] },
     { id: "nocaf", key: "begin.col.nocaf", trait: "c-none" },
@@ -731,8 +732,89 @@
     });
   }
 
+  /* 계절 추천 — 한국 기준 계절에 어울리는 향미 태그로 고릅니다 */
+  function seasonInfo() {
+    var m = new Date().getMonth() + 1;
+    if (m >= 3 && m <= 5) return { key: "begin.col.seasonSpring", traits: ["a-floral", "a-grass"], groups: ["green", "white", "yellow"] };
+    if (m >= 6 && m <= 8) return { key: "begin.col.seasonSummer", traits: ["s-iced"], groups: null };
+    if (m >= 9 && m <= 11) return { key: "begin.col.seasonAutumn", traits: ["a-roast", "a-fruit"], groups: ["oolong", "black"] };
+    return { key: "begin.col.seasonWinter", traits: ["m-cozy"], groups: null };
+  }
+  function seasonTeas() {
+    var info = seasonInfo();
+    var list = D.teas.filter(function (tea) {
+      var hit = info.traits.some(function (tag) { return hasTrait(tea.id, tag); });
+      if (!hit) return false;
+      if (info.groups && info.groups.indexOf(tea.group) < 0) return false;
+      return true;
+    });
+    list.sort(function (a, b) {
+      return popularRank(POPULAR_TEA_RANK, a.id) - popularRank(POPULAR_TEA_RANK, b.id);
+    });
+    return list.slice(0, 12);
+  }
+
+  /* 오늘의 차 — 날짜 시드로 매일 같은 차, "다른 차 보기"로 랜덤 교체 */
+  var todayOverrideId = null;
+  function todayTea() {
+    if (todayOverrideId) {
+      var picked = D.byId(todayOverrideId);
+      if (picked) return picked;
+    }
+    var d = new Date();
+    var seed = d.getFullYear() * 372 + (d.getMonth() + 1) * 31 + d.getDate();
+    var x = seed;
+    x = (x * 1103515245 + 12345) % 2147483648;
+    x = (x * 1103515245 + 12345) % 2147483648;
+    return D.teas[x % D.teas.length];
+  }
+  function todayCardHtml() {
+    var tea = todayTea();
+    if (!tea) return "";
+    var src = tea.photo ? photoSrc(tea.photo) : "";
+    return (
+      '<div class="today-card">' +
+      '<button type="button" class="today-main" data-today-open="' + esc(tea.id) + '">' +
+      (src ? '<img src="' + esc(src) + '" alt="" loading="lazy">' : "") +
+      '<span class="today-text"><small>' + esc(t("today.title")) + "</small><b>" +
+      esc(tea.name) + "</b><span>" + esc(tea.oneLine || "") + "</span></span></button>" +
+      '<button type="button" class="btn btn-outline today-another" data-today-random>' +
+      esc(t("today.another")) + "</button></div>"
+    );
+  }
+  function bindTodayCard(box) {
+    var open = $("[data-today-open]", box);
+    if (open) open.addEventListener("click", function () {
+      openTeaInGuide(open.getAttribute("data-today-open"));
+    });
+    var rnd = $("[data-today-random]", box);
+    if (rnd) rnd.addEventListener("click", function () {
+      var cur = todayTea();
+      var next = cur;
+      var guard = 0;
+      while (next && cur && next.id === cur.id && guard++ < 20) {
+        next = D.teas[Math.floor(Math.random() * D.teas.length)];
+      }
+      if (next) todayOverrideId = next.id;
+      renderBeginner();
+    });
+  }
+
+  /* 없는 차 요청 — 메일 작성 링크로 실제 전달됩니다 */
+  function teaRequestHtml(q) {
+    var subject = encodeURIComponent(t("req.subject"));
+    var body = encodeURIComponent(t("req.mailBody", { q: q || "" }));
+    return (
+      '<div class="req-card"><b>' + esc(t("req.title")) + "</b><p>" +
+      esc(t("req.body")) + "</p>" +
+      '<a class="btn btn-outline" href="mailto:teakipedia@gmail.com?subject=' +
+      subject + "&body=" + body + '">' + esc(t("req.btn")) + "</a></div>"
+    );
+  }
+
   function collectionTeas(col) {
     var list;
+    if (col.season) return seasonTeas();
     if (col.ids) {
       list = col.ids
         .map(function (id) { return D.byId(id); })
@@ -840,6 +922,7 @@
       COLLECTIONS[0];
     var teas = collectionTeas(col);
     var html =
+      todayCardHtml() +
       '<div class="begin-heads"><div class="begin-head"><h2>' +
       esc(t("begin.title")) +
       "</h2><p>" +
@@ -867,12 +950,13 @@
         '" aria-pressed="' +
         String(c.id === col.id) +
         '">' +
-        esc(t(c.key)) +
+        esc(c.season ? t(seasonInfo().key) : t(c.key)) +
         "</button>";
     });
     html +=
       '</div><div class="mini-strip">' + teas.map(miniCardHtml).join("") + "</div>";
     box.innerHTML = html;
+    bindTodayCard(box);
     var q = $("#beginQuiz", box);
     if (q) q.addEventListener("click", openQuiz);
     var qe = $("#beginExam", box);
@@ -964,6 +1048,7 @@
     endAt: 0,
     interval: null,
     muted: storeGet(MUTE_KEY, false),
+    autoInc: storeGet("teafai.autoinc.v1", false),
     wakeLock: null,
     audio: null,
     /* 티백 제품을 골랐을 때만 채워집니다(제품별 온도·시간으로 우리기) */
@@ -1114,12 +1199,15 @@
 
     $("#adjustLabel").textContent =
       timer.adjust === 0
-        ? t("adjust.zero")
+        ? "±5/10"
         : timer.adjust > 0
         ? t("adjust.plus", { n: timer.adjust })
         : t("adjust.minus", { n: timer.adjust });
     $("#minus10").disabled = timer.total <= 10;
     $("#plus10").disabled = timer.total >= 1200;
+    var m5 = $("#minus5"), p5 = $("#plus5");
+    if (m5) m5.disabled = timer.total <= 10;
+    if (p5) p5.disabled = timer.total >= 1200;
 
     var note = view.isBag ? t("bag.timerNote") : view.steepBasis || "";
     if (!view.isBag && timer.steep > maxSteep() && view.steepBasis) {
@@ -1230,11 +1318,12 @@
     if (timer.done) {
       timer.done = false;
       if (timer.steep < maxSteep()) timer.steep += 1;
-      timer.adjust = 0;
+      /* 자동 증가 옵션: 다음 포마다 10초씩 더해 우립니다 */
+      timer.adjust = timer.autoInc ? (timer.steep - 1) * 10 : 0;
       renderSteepRow();
       renderBrewInfo();
       renderDoneExtra();
-      timer.total = clamp(baseSeconds(), 10, 1200);
+      timer.total = clamp(baseSeconds() + timer.adjust, 10, 1200);
       timer.remaining = timer.total;
     }
     if (timer.remaining <= 0) timer.remaining = timer.total;
@@ -1407,6 +1496,21 @@
     $("#plus10").addEventListener("click", function () {
       adjustTimer(10);
     });
+    var minus5 = $("#minus5"), plus5 = $("#plus5");
+    if (minus5) minus5.addEventListener("click", function () { adjustTimer(-5); });
+    if (plus5) plus5.addEventListener("click", function () { adjustTimer(5); });
+    var autoToggle = $("#autoIncToggle");
+    if (autoToggle) {
+      var renderAutoInc = function () {
+        autoToggle.setAttribute("aria-checked", String(timer.autoInc));
+      };
+      renderAutoInc();
+      autoToggle.addEventListener("click", function () {
+        timer.autoInc = !timer.autoInc;
+        storeSet("teafai.autoinc.v1", timer.autoInc);
+        renderAutoInc();
+      });
+    }
     $("#muteToggle").addEventListener("click", function () {
       timer.muted = !timer.muted;
       storeSet(MUTE_KEY, timer.muted);
@@ -1415,7 +1519,11 @@
     });
 
     document.addEventListener("visibilitychange", function () {
-      if (!document.hidden && timer.running) tick();
+      if (!document.hidden && timer.running) {
+        tick();
+        /* 화면이 다시 켜지면 Wake Lock을 다시 잡아 타이머 중 화면 꺼짐을 막습니다 */
+        requestWakeLock();
+      }
     });
   }
 
@@ -1918,9 +2026,11 @@
       list.innerHTML =
         '<div class="empty">' +
         t("guide.empty", { q: esc(guideState.q) }) +
-        "</div>";
+        "</div>" +
+        teaRequestHtml(guideState.q.trim());
       return;
     }
+    out.push(teaRequestHtml(guideState.q.trim()));
     list.innerHTML = out.join("");
     renderBanners();
 
@@ -2248,6 +2358,7 @@
      남아 있던 옛 노트도 그대로 이어서 보입니다. 같은 차에 여러 번
      기록할 수 있고, 별점·마신 날짜·메모를 남깁니다.
      ============================================================ */
+  var FLAVOR_TAGS = ["floral", "fruit", "roast", "sweet", "bitter", "astringent", "smoke", "herb"];
   function recordTs(n) {
     if (n && n.drankAt) {
       var ts = Date.parse(n.drankAt + "T12:00:00");
@@ -2286,6 +2397,15 @@
       '<span class="stars-num">' + (rating ? rating + ".0" : t("notes.starNone")) + "</span></div></div>" +
       '<div class="field"><label>' + esc(t("records.date")) + '</label>' +
       '<input type="date" data-rec-date value="' + esc(rec && rec.drankAt ? rec.drankAt : todayStr()) + '" /></div>' +
+      '<div class="field"><label>' + esc(t("records.flavor")) + '</label>' +
+      '<div class="flavor-chips">' +
+      FLAVOR_TAGS.map(function (f) {
+        var on = rec && rec.flavors && rec.flavors.indexOf(f) >= 0;
+        return '<button type="button" class="chip small flavor-chip' + (on ? " on" : "") +
+          '" data-rec-flavor="' + f + '" aria-pressed="' + String(!!on) + '">' +
+          esc(t("flavor." + f)) + "</button>";
+      }).join("") +
+      "</div></div>" +
       '<div class="field"><label>' + esc(t("records.memo")) + '</label>' +
       '<textarea data-rec-memo placeholder="' + esc(t("records.memoPh")) + '">' +
       esc(rec ? rec.note || "" : "") + "</textarea></div>" +
@@ -2316,6 +2436,11 @@
       '" aria-label="' + esc(t("a11y.delete", { name: tea.name || n.name || "" })) + '">' +
       '<svg width="14" height="14"><use href="#ic-trash"/></svg></button>' +
       "</span></div>" +
+      (n.flavors && n.flavors.length
+        ? '<div class="rec-tags">' + n.flavors.map(function (f) {
+            return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
+          }).join("") + "</div>"
+        : "") +
       (n.note ? '<p class="rec-memo">' + esc(n.note) + "</p>" : "") +
       "</div>"
     );
@@ -2394,6 +2519,77 @@
     bindRecordsEntry(box);
   }
 
+  /* 내 기록 통계 · 월간 리캡 · 향미 분포 */
+  function recordsStatsHtml(notes) {
+    if (!notes.length) return "";
+    var now = new Date();
+    var monthNotes = notes.filter(function (n) {
+      var d = new Date(recordTs(n));
+      return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth();
+    });
+    function topOf(list, keyFn) {
+      var counts = {};
+      var best = null;
+      list.forEach(function (n) {
+        var k = keyFn(n);
+        if (!k) return;
+        counts[k] = (counts[k] || 0) + 1;
+        if (!best || counts[k] > counts[best]) best = k;
+      });
+      return best ? { key: best, n: counts[best] } : null;
+    }
+    function teaName(id) {
+      var tea = id ? D.byId(id) : null;
+      return tea ? tea.name : "";
+    }
+    var monthTop = topOf(monthNotes, function (n) { return n.teaId; });
+    var topTea = topOf(notes, function (n) { return n.teaId; });
+    var topGroup = topOf(notes, function (n) {
+      var g = n.teaId ? D.groupOf(n.teaId) : null;
+      return g ? g.id : null;
+    });
+    var groupName = "";
+    if (topGroup) {
+      var gObj = orderedGroups().filter(function (g) { return g.id === topGroup.key; })[0];
+      groupName = gObj ? gObj.name : topGroup.key;
+    }
+    var bestRec = notes.slice().sort(function (a, b) {
+      return (Number(b.rating) || 0) - (Number(a.rating) || 0) || recordTs(b) - recordTs(a);
+    })[0];
+    var flavorCounts = {};
+    var flavorTotal = 0;
+    notes.forEach(function (n) {
+      (n.flavors || []).forEach(function (f) {
+        if (FLAVOR_TAGS.indexOf(f) < 0) return;
+        flavorCounts[f] = (flavorCounts[f] || 0) + 1;
+        flavorTotal++;
+      });
+    });
+    var flavorMax = Math.max.apply(null, FLAVOR_TAGS.map(function (f) { return flavorCounts[f] || 0; }).concat([1]));
+    function row(label, value) {
+      return '<div class="stat-row"><span>' + esc(label) + "</span><b>" + esc(value) + "</b></div>";
+    }
+    var html = '<div class="records-stats"><h2>' + esc(t("stats.title")) + "</h2>";
+    html += row(t("stats.month"), t("records.count", { n: monthNotes.length }));
+    html += row(t("stats.monthTop"), monthTop ? teaName(monthTop.key) + " · " + t("stats.times", { n: monthTop.n }) : t("stats.none"));
+    html += row(t("stats.topTea"), topTea ? teaName(topTea.key) + " · " + t("stats.times", { n: topTea.n }) : t("stats.none"));
+    html += row(t("stats.topGroup"), topGroup ? groupName + " · " + t("stats.times", { n: topGroup.n }) : t("stats.none"));
+    html += row(t("stats.best"), bestRec ? (teaName(bestRec.teaId) || bestRec.name || "") + " · " + starsMark(Number(bestRec.rating)) : t("stats.none"));
+    html += '<div class="stat-flavor"><span class="stat-flavor-title">' + esc(t("stats.flavorDist")) + "</span>";
+    if (!flavorTotal) {
+      html += '<p class="stat-none">' + esc(t("stats.none")) + "</p>";
+    } else {
+      FLAVOR_TAGS.forEach(function (f) {
+        var c = flavorCounts[f] || 0;
+        html += '<div class="flavor-bar"><span>' + esc(t("flavor." + f)) + '</span>' +
+          '<div class="flavor-track"><div class="flavor-fill" style="width:' +
+          Math.round((c / flavorMax) * 100) + '%"></div></div><b>' + c + "</b></div>";
+      });
+    }
+    html += "</div></div>";
+    return html;
+  }
+
   /* 내 기록 목록 화면 — 날짜순, 눌러서 차 상세로 */
   function renderRecords() {
     var body = $("#recordsBody");
@@ -2417,7 +2613,8 @@
       "<small>" + esc(t("unit.cup")) + "</small></b></div>" +
       '<div class="note-stat"><span>' + esc(t("notes.statAvg")) + "</span><b>" + avg +
       (count ? "<small>" + esc(t("unit.point")) + "</small>" : "") + "</b></div>" +
-      "</div>";
+      "</div>" +
+      recordsStatsHtml(notes);
     if (!count) {
       html += '<div class="empty">' + t("records.empty") + "</div>";
     } else {
@@ -2456,6 +2653,12 @@
         if (num) num.textContent = v + ".0";
       });
     });
+    $$("[data-rec-flavor]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var on = btn.classList.toggle("on");
+        btn.setAttribute("aria-pressed", String(on));
+      });
+    });
     $$("[data-rec-cancel]", root).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var form = btn.closest("[data-rec-form]");
@@ -2476,6 +2679,9 @@
         var memoEl = $("[data-rec-memo]", form);
         var drankAt = dateEl && dateEl.value ? dateEl.value : todayStr();
         var memo = memoEl ? memoEl.value.trim() : "";
+        var flavors = $$("[data-rec-flavor].on", form).map(function (b) {
+          return b.getAttribute("data-rec-flavor");
+        });
         var notes = loadNotes();
         var now = Date.now();
         if (recId) {
@@ -2484,6 +2690,7 @@
               n.rating = rating;
               n.note = memo;
               n.drankAt = drankAt;
+              n.flavors = flavors;
             }
           });
         } else {
@@ -2495,6 +2702,7 @@
             name: tea && tea.name ? tea.name : "",
             rating: rating,
             note: memo,
+            flavors: flavors,
             drankAt: drankAt,
             createdAt: now,
             dateLabel: L.fmtDateTime(lang, now)
