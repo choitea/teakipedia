@@ -7369,6 +7369,9 @@ h3 {
 .begin-records {
   margin-top: 0;
 }
+#commRecordsEntry .begin-records {
+  margin-bottom: 12px;
+}
 .records-head h1 {
   margin: 2px 0 4px;
   font-family: var(--serif);

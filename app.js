@@ -241,7 +241,7 @@
     });
     $$(".tab").forEach(function (tab) {
       /* 취향 테스트는 차 백과에서 열리므로 백과 탭을 켜 둡니다 */
-      var on = tab.getAttribute("data-view") === (view === "quiz" || view === "exam" || view === "records" ? "guide" : view);
+      var on = tab.getAttribute("data-view") === (view === "quiz" || view === "exam" ? "guide" : view === "records" ? "community" : view);
       tab.classList.toggle("active", on);
       if (on) tab.setAttribute("aria-current", "page");
       else tab.removeAttribute("aria-current");
@@ -252,7 +252,7 @@
       renderMemberPanel();
       renderPartnerShops();
     }
-    if (view === "community") renderPostList();
+    if (view === "community") { renderCommRecordsEntry(); renderPostList(); }
     if (view === "store") renderStore();
     if (view === "culture") renderCulture();
     if (view === "guide") {
@@ -889,13 +889,11 @@
         '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
         esc(t("begin.examCta")) +
         '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-        "</div>" +
-        recordsEntryHtml();
+        "</div>";
       var qSolo = $("#beginQuiz", box);
       if (qSolo) qSolo.addEventListener("click", openQuiz);
       var qeSolo = $("#beginExam", box);
       if (qeSolo) qeSolo.addEventListener("click", openExam);
-      bindRecordsEntry(box);
       return;
     }
     box.hidden = false;
@@ -923,7 +921,6 @@
       "</b></span>" +
       '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
       "</div>" +
-      recordsEntryHtml() +
       '<div class="chip-row wrap begin-chips">';
     COLLECTIONS.forEach(function (c) {
       html +=
@@ -942,7 +939,6 @@
     if (q) q.addEventListener("click", openQuiz);
     var qe = $("#beginExam", box);
     if (qe) qe.addEventListener("click", openExam);
-    bindRecordsEntry(box);
     $$("[data-col]", box).forEach(function (btn) {
       btn.addEventListener("click", function () {
         beginnerState.col = btn.getAttribute("data-col");
@@ -2438,6 +2434,13 @@
   function bindRecordsEntry(box) {
     var b = $("#beginRecords", box);
     if (b) b.addEventListener("click", function () { go("records"); });
+  }
+  /* 커뮤니티 탭 상단의 내 기록 진입 버튼 */
+  function renderCommRecordsEntry() {
+    var box = $("#commRecordsEntry");
+    if (!box) return;
+    box.innerHTML = recordsEntryHtml();
+    bindRecordsEntry(box);
   }
 
   /* 내 기록 목록 화면 — 날짜순, 눌러서 차 상세로 */
@@ -6106,6 +6109,7 @@
     commState.teaId = id;
     go("community");
     renderCommFilters();
+    renderCommRecordsEntry();
     renderPostForm();
     var sel = $("#postSubject");
     if (sel) sel.value = "tea:" + id;
@@ -7482,7 +7486,7 @@
     var recordsBackBtn = $("#recordsBack");
     if (recordsBackBtn)
       recordsBackBtn.addEventListener("click", function () {
-        go("guide");
+        go("community");
       });
     var noteFormEl = $("#noteForm");
     if (noteFormEl) noteFormEl.addEventListener("submit", submitNote);
