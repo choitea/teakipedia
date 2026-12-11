@@ -12773,7 +12773,190 @@ window.TEAFaiI18N = (function () {
   "weekday.wed": "Mi"
  }
 };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE];
+  /* ── 2026-12-11 V55: 개인 시음 기록(내 기록) 문구 12개 언어 보강 ── */
+  var V55 = {
+    "hi": {
+      "title.records": "मेरे रिकॉर्ड — टीकीपीडिया",
+      "records.title": "मेरे रिकॉर्ड",
+      "records.toCommunity": "समुदाय पर वापस",
+      "records.lead": "पी हुई चाय की रेटिंग, तारीख़ और नोट — केवल इस डिवाइस पर सहेजे जाते हैं।",
+      "records.add": "रिकॉर्ड जोड़ें",
+      "records.date": "पीने की तारीख़",
+      "records.memo": "नोट",
+      "records.memoPh": "उदा.: 85°C पर एक मिनट — मिठास देर तक रही।",
+      "records.save": "रिकॉर्ड सहेजें",
+      "records.edit": "बदलें",
+      "records.cancel": "रद्द करें",
+      "records.count": "{n} रिकॉर्ड",
+      "records.empty": "अभी कोई रिकॉर्ड नहीं है।<br />किसी चाय के विवरण से रेटिंग और नोट छोड़ें।"
+    },
+    "es": {
+      "title.records": "Mis registros — Teakipedia",
+      "records.title": "Mis registros",
+      "records.toCommunity": "Volver a la comunidad",
+      "records.lead": "Puntuaciones, fechas y notas de los tés que tomaste, guardados solo en este dispositivo.",
+      "records.add": "Añadir registro",
+      "records.date": "Fecha en que lo tomaste",
+      "records.memo": "Nota",
+      "records.memoPh": "Ej.: 85 °C durante un minuto; dulzor prolongado.",
+      "records.save": "Guardar registro",
+      "records.edit": "Editar",
+      "records.cancel": "Cancelar",
+      "records.count": "{n} registros",
+      "records.empty": "Aún no hay registros.<br />Deja una puntuación y una nota desde el detalle de un té."
+    },
+    "ar": {
+      "title.records": "سجلاتي — تيكيبيديا",
+      "records.title": "سجلاتي",
+      "records.toCommunity": "العودة إلى المجتمع",
+      "records.lead": "تقييمات وتواريخ وملاحظات الشاي الذي شربته — تُحفظ على هذا الجهاز فقط.",
+      "records.add": "إضافة سجل",
+      "records.date": "تاريخ الشرب",
+      "records.memo": "ملاحظة",
+      "records.memoPh": "مثال: 85 درجة لمدة دقيقة — حلاوة تدوم طويلًا.",
+      "records.save": "حفظ السجل",
+      "records.edit": "تعديل",
+      "records.cancel": "إلغاء",
+      "records.count": "{n} سجل",
+      "records.empty": "لا توجد سجلات بعد.<br />اترك تقييمًا وملاحظة من صفحة تفاصيل الشاي."
+    },
+    "fr": {
+      "title.records": "Mes notes — Teakipedia",
+      "records.title": "Mes notes",
+      "records.toCommunity": "Retour à la communauté",
+      "records.lead": "Notes, dates et mémos des thés bus — enregistrés uniquement sur cet appareil.",
+      "records.add": "Ajouter une note",
+      "records.date": "Date de dégustation",
+      "records.memo": "Mémo",
+      "records.memoPh": "Ex. : 85 °C pendant une minute — douceur persistante.",
+      "records.save": "Enregistrer",
+      "records.edit": "Modifier",
+      "records.cancel": "Annuler",
+      "records.count": "{n} notes",
+      "records.empty": "Aucune note pour le moment.<br />Laissez une note et un mémo depuis la fiche d'un thé."
+    },
+    "ru": {
+      "title.records": "Мои записи — Teakipedia",
+      "records.title": "Мои записи",
+      "records.toCommunity": "Назад в сообщество",
+      "records.lead": "Оценки, даты и заметки о выпитом чае — хранятся только на этом устройстве.",
+      "records.add": "Добавить запись",
+      "records.date": "Дата чаепития",
+      "records.memo": "Заметка",
+      "records.memoPh": "Напр.: 85 °C, одна минута — сладость держится долго.",
+      "records.save": "Сохранить запись",
+      "records.edit": "Изменить",
+      "records.cancel": "Отмена",
+      "records.count": "{n} записей",
+      "records.empty": "Записей пока нет.<br />Оставьте оценку и заметку на странице чая."
+    },
+    "ind": {
+      "title.records": "Catatan saya — Teakipedia",
+      "records.title": "Catatan saya",
+      "records.toCommunity": "Kembali ke komunitas",
+      "records.lead": "Nilai, tanggal, dan memo teh yang Anda minum — hanya tersimpan di perangkat ini.",
+      "records.add": "Tambah catatan",
+      "records.date": "Tanggal minum",
+      "records.memo": "Memo",
+      "records.memoPh": "Mis.: 85 °C selama satu menit — manisnya tahan lama.",
+      "records.save": "Simpan catatan",
+      "records.edit": "Ubah",
+      "records.cancel": "Batal",
+      "records.count": "{n} catatan",
+      "records.empty": "Belum ada catatan.<br />Tinggalkan nilai dan memo dari detail teh."
+    },
+    "de": {
+      "title.records": "Meine Notizen — Teakipedia",
+      "records.title": "Meine Notizen",
+      "records.toCommunity": "Zurück zur Community",
+      "records.lead": "Bewertungen, Daten und Notizen zu getrunkenen Tees — nur auf diesem Gerät gespeichert.",
+      "records.add": "Notiz hinzufügen",
+      "records.date": "Datum",
+      "records.memo": "Notiz",
+      "records.memoPh": "Z. B. 85 °C, eine Minute — lange anhaltende Süße.",
+      "records.save": "Notiz speichern",
+      "records.edit": "Bearbeiten",
+      "records.cancel": "Abbrechen",
+      "records.count": "{n} Notizen",
+      "records.empty": "Noch keine Notizen.<br />Hinterlassen Sie Bewertung und Notiz auf der Detailseite eines Tees."
+    },
+    "tur": {
+      "title.records": "Kayıtlarım — Teakipedia",
+      "records.title": "Kayıtlarım",
+      "records.toCommunity": "Topluluğa dön",
+      "records.lead": "İçtiğiniz çayların puanları, tarihleri ve notları — yalnızca bu cihazda saklanır.",
+      "records.add": "Kayıt ekle",
+      "records.date": "İçme tarihi",
+      "records.memo": "Not",
+      "records.memoPh": "Örn.: 85 °C'de bir dakika — tatlılık uzun sürdü.",
+      "records.save": "Kaydı kaydet",
+      "records.edit": "Düzenle",
+      "records.cancel": "Vazgeç",
+      "records.count": "{n} kayıt",
+      "records.empty": "Henüz kayıt yok.<br />Bir çayın detayından puan ve not bırakın."
+    },
+    "vi": {
+      "title.records": "Ghi chép của tôi — Teakipedia",
+      "records.title": "Ghi chép của tôi",
+      "records.toCommunity": "Quay lại cộng đồng",
+      "records.lead": "Điểm, ngày và ghi chú về trà bạn đã uống — chỉ lưu trên thiết bị này.",
+      "records.add": "Thêm ghi chép",
+      "records.date": "Ngày uống",
+      "records.memo": "Ghi chú",
+      "records.memoPh": "VD: 85 °C trong một phút — vị ngọt kéo dài.",
+      "records.save": "Lưu ghi chép",
+      "records.edit": "Sửa",
+      "records.cancel": "Hủy",
+      "records.count": "{n} ghi chép",
+      "records.empty": "Chưa có ghi chép nào.<br />Để lại điểm và ghi chú từ trang chi tiết trà."
+    },
+    "th": {
+      "title.records": "บันทึกของฉัน — Teakipedia",
+      "records.title": "บันทึกของฉัน",
+      "records.toCommunity": "กลับไปชุมชน",
+      "records.lead": "คะแนน วันที่ และโน้ตของชาที่ดื่ม — เก็บไว้ในอุปกรณ์นี้เท่านั้น",
+      "records.add": "เพิ่มบันทึก",
+      "records.date": "วันที่ดื่ม",
+      "records.memo": "โน้ต",
+      "records.memoPh": "เช่น 85 °C หนึ่งนาที — ความหวานอยู่นาน",
+      "records.save": "บันทึก",
+      "records.edit": "แก้ไข",
+      "records.cancel": "ยกเลิก",
+      "records.count": "{n} รายการ",
+      "records.empty": "ยังไม่มีบันทึก<br />ให้คะแนนและโน้ตจากหน้ารายละเอียดชา"
+    },
+    "ms": {
+      "title.records": "Rekod saya — Teakipedia",
+      "records.title": "Rekod saya",
+      "records.toCommunity": "Kembali ke komuniti",
+      "records.lead": "Penilaian, tarikh dan nota teh yang anda minum — disimpan pada peranti ini sahaja.",
+      "records.add": "Tambah rekod",
+      "records.date": "Tarikh minum",
+      "records.memo": "Nota",
+      "records.memoPh": "Cth: 85 °C selama seminit — manisnya berpanjangan.",
+      "records.save": "Simpan rekod",
+      "records.edit": "Edit",
+      "records.cancel": "Batal",
+      "records.count": "{n} rekod",
+      "records.empty": "Belum ada rekod.<br />Tinggalkan penilaian dan nota dari butiran teh."
+    }
+  };
+  var YUE28 = {
+    "title.records": "我嘅記錄 — 茶基百科",
+    "records.title": "我嘅記錄",
+    "records.toCommunity": "返去社群",
+    "records.lead": "飲過嘅茶嘅評分、日期同備註，只會保存喺呢部裝置。",
+    "records.add": "加記錄",
+    "records.date": "飲茶日期",
+    "records.memo": "備註",
+    "records.memoPh": "例：85度泡1分鐘，甜味好持久。",
+    "records.save": "保存記錄",
+    "records.edit": "修改",
+    "records.cancel": "取消",
+    "records.count": "{n}條",
+    "records.empty": "仲未有記錄。<br />喺茶嘅詳細頁留低評分同備註啦。"
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -12814,6 +12997,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE25) merged[k] = YUE25[k];
       for (k in YUE26) merged[k] = YUE26[k];
       for (k in YUE27) merged[k] = YUE27[k];
+      for (k in YUE28) merged[k] = YUE28[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
