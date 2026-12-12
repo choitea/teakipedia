@@ -11,7 +11,9 @@
    "photos": [
     "images/shops/hongkongtea-front2.jpg",
     "images/shops/hongkongtea-milktea.jpg",
-    "images/shops/hongkongtea-cup.jpg"
+    "images/shops/hongkongtea-cup.jpg",
+    "images/shops/hongkongtea-drink.svg",
+    "images/shops/hongkongtea-shrimp.svg"
    ],
    "menuPhoto": "images/shops/hongkongtea-menu.jpg",
    "name": {
