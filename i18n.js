@@ -20782,7 +20782,36 @@ window.TEAFaiI18N = (function () {
     "tl": {"flavor.fresh": "Presko", "flavor.gosap": "Mapait at mapakla"}
   };
   var YUE34 = {"flavor.fresh": "清爽", "flavor.gosap": "苦澀味"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61];
+  /* ── 2026-12-12 V62: 향미 태그 이름 변경(구수함→곡물향, 단맛→달콤함) 26개 언어. 내부 키(roast·sweet)는 기존 기록 호환을 위해 유지 ── */
+  var V62 = {
+    "ko": {"flavor.roast": "곡물향", "flavor.sweet": "달콤함"},
+    "en": {"flavor.roast": "Grain aroma", "flavor.sweet": "Sweetness"},
+    "zh-CN": {"flavor.roast": "谷物香", "flavor.sweet": "甘甜"},
+    "zh-TW": {"flavor.roast": "穀物香", "flavor.sweet": "甘甜"},
+    "ja": {"flavor.roast": "穀物の香り", "flavor.sweet": "甘さ"},
+    "hi": {"flavor.roast": "अनाज की खुशबू", "flavor.sweet": "मिठास"},
+    "es": {"flavor.roast": "Aroma a cereal", "flavor.sweet": "Dulzura"},
+    "ar": {"flavor.roast": "رائحة الحبوب", "flavor.sweet": "حلاوة"},
+    "fr": {"flavor.roast": "Arôme de céréales", "flavor.sweet": "Douceur sucrée"},
+    "ru": {"flavor.roast": "Зерновой аромат", "flavor.sweet": "Сладость"},
+    "ind": {"flavor.roast": "Aroma biji-bijian", "flavor.sweet": "Kemanisan"},
+    "de": {"flavor.roast": "Getreidearoma", "flavor.sweet": "Süße"},
+    "tur": {"flavor.roast": "Tahıl aroması", "flavor.sweet": "Tatlılık"},
+    "vi": {"flavor.roast": "Hương ngũ cốc", "flavor.sweet": "Ngọt ngào"},
+    "th": {"flavor.roast": "กลิ่นธัญพืช", "flavor.sweet": "ความหวาน"},
+    "ms": {"flavor.roast": "Aroma bijirin", "flavor.sweet": "Kemanisan"},
+    "pt": {"flavor.roast": "Aroma de grãos", "flavor.sweet": "Doçura"},
+    "pl": {"flavor.roast": "Aromat zbóż", "flavor.sweet": "Słodycz"},
+    "nl": {"flavor.roast": "Graanaroma", "flavor.sweet": "Zoetheid"},
+    "mn": {"flavor.roast": "Үр тарианы үнэр", "flavor.sweet": "Чихэрлэг амт"},
+    "fa": {"flavor.roast": "رایحه غلات", "flavor.sweet": "شیرینی"},
+    "my": {"flavor.roast": "အစေ့အဆန်ရနံ့", "flavor.sweet": "အချို"},
+    "km": {"flavor.roast": "ក្លិនធញ្ញជាតិ", "flavor.sweet": "ភាពផ្អែម"},
+    "he": {"flavor.roast": "ניחוח דגנים", "flavor.sweet": "מתיקות"},
+    "tl": {"flavor.roast": "Aroma ng butil", "flavor.sweet": "Tamis"}
+  };
+  var YUE35 = {"flavor.roast": "穀物香", "flavor.sweet": "甘甜"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20830,6 +20859,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE32) merged[k] = YUE32[k];
       for (k in YUE33) merged[k] = YUE33[k];
       for (k in YUE34) merged[k] = YUE34[k];
+      for (k in YUE35) merged[k] = YUE35[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
