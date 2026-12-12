@@ -866,39 +866,78 @@
      키가 아직 없으면 함수가 not_configured를 돌려주고 "준비 중" 안내가
      나오며, 바코드 인식은 그대로 동작합니다. */
   var CAM_I18N = {
-    ko:{prep:"사진 인식은 준비 중이에요. 바코드가 있는 제품은 지금도 찾을 수 있어요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 무료 하루 3회, 개인 회원 이상 하루 100회까지 쓸 수 있어요.",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
-    en:{prep:"Photo recognition is being prepared. Products with a barcode can still be found now.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Free: 3/day. Personal members and above: up to 100/day.",ocr:"Text read from the photo",cand:"Is this the tea?"},
-    "zh-CN":{prep:"照片识别正在准备中。带条形码的产品现在也可以查找。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。免费每天3次，个人会员以上每天最多100次。",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
-    "zh-TW":{prep:"照片辨識正在準備中。帶條碼的產品現在也可以查找。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。免費每天3次，個人會員以上每天最多100次。",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
-    ja:{prep:"写真認識は準備中です。バーコードのある商品は今でも探せます。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。無料は1日3回、個人会員以上は1日100回まで使えます。",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
-    yue:{prep:"相片辨識準備緊。有條碼嘅產品而家都搵到。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。免費每日3次，個人會員以上每日最多100次。",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
-    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है। बारकोड वाले उत्पाद अभी भी खोजे जा सकते हैं।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। मुफ़्त: दिन में 3 बार, व्यक्तिगत सदस्य: दिन में 100 बार तक।",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
-    th:{prep:"การจดจำภาพกำลังเตรียมอยู่ สินค้าที่มีบาร์โค้ดยังค้นหาได้ตอนนี้",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ ฟรีวันละ 3 ครั้ง สมาชิกส่วนบุคคลขึ้นไปวันละไม่เกิน 100 ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
-    vi:{prep:"Nhận diện ảnh đang được chuẩn bị. Sản phẩm có mã vạch vẫn tìm được ngay bây giờ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Miễn phí 3 lần/ngày, thành viên cá nhân trở lên tối đa 100 lần/ngày.",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
-    ar:{prep:"التعرف على الصور قيد التحضير. يمكن العثور على المنتجات ذات الرمز الشريطي الآن.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. مجانًا 3 مرات يوميًا، وللأعضاء الشخصيين حتى 100 مرة يوميًا.",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
-    ind:{prep:"Pengenalan foto sedang disiapkan. Produk dengan kode batang tetap bisa ditemukan sekarang.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Gratis 3 kali/hari, anggota personal ke atas hingga 100 kali/hari.",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
-    tur:{prep:"Fotoğraf tanıma hazırlanıyor. Barkodlu ürünler şimdiden bulunabilir.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Ücretsiz günde 3, kişisel üyeler günde 100'e kadar kullanabilir.",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
-    es:{prep:"El reconocimiento de fotos se está preparando. Los productos con código de barras ya se pueden encontrar.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Gratis: 3 al día. Miembros personales: hasta 100 al día.",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
-    fr:{prep:"La reconnaissance photo est en préparation. Les produits avec code-barres sont déjà trouvables.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Gratuit : 3/jour. Membres personnels : jusqu'à 100/jour.",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
-    ms:{prep:"Pengecaman foto sedang disediakan. Produk dengan kod bar masih boleh dicari sekarang.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Percuma 3 kali/hari, ahli peribadi ke atas sehingga 100 kali/hari.",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
-    de:{prep:"Die Fotoerkennung wird vorbereitet. Produkte mit Barcode lassen sich schon jetzt finden.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Kostenlos 3×/Tag, persönliche Mitglieder bis 100×/Tag.",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
-    ru:{prep:"Распознавание по фото готовится. Товары со штрихкодом уже можно найти.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Бесплатно 3 раза в день, личным участникам — до 100 раз в день.",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
-    pt:{prep:"O reconhecimento de fotos está sendo preparado. Produtos com código de barras já podem ser encontrados.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Grátis: 3/dia. Membros pessoais: até 100/dia.",ocr:"Texto lido da foto",cand:"É este chá?"},
-    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Za darmo 3 dziennie, członkowie osobiści do 100 dziennie.",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
-    nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Gratis 3 per dag, persoonlijke leden tot 100 per dag.",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
-    mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Үнэгүй өдөрт 3 удаа, хувийн гишүүд өдөрт 100 хүртэл.",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
-    fa:{prep:"تشخیص عکس در حال آماده‌سازی است. محصولات دارای بارکد همین حالا هم قابل یافتن‌اند.",limit:"سهمیه تشخیص عکس امروز تمام شده است. فردا دوباره تلاش کنید.",privacy:"عکس فقط برای تشخیص استفاده می‌شود و ذخیره نمی‌شود. رایگان روزی ۳ بار، اعضای شخصی تا روزی ۱۰۰ بار.",ocr:"متن خوانده‌شده از عکس",cand:"آیا این همان چای است؟"},
-    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ အခမဲ့ တစ်နေ့ ၃ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင်များ တစ်နေ့ ၁၀၀ ကြိမ်အထိ။",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
-    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ឥតគិតថ្លៃ ៣ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួនរហូតដល់ ១០០ ដង/ថ្ងៃ។",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
-    he:{prep:"זיהוי התמונות בהכנה. מוצרים עם ברקוד אפשר למצוא כבר עכשיו.",limit:"ניצלת את מכסת זיהוי התמונות להיום. נסה שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. חינם 3 ביום, חברים אישיים עד 100 ביום.",ocr:"טקסט שנקרא מהתמונה",cand:"האם זה התה?"},
-    tl:{prep:"Inihahanda pa ang pagkilala sa larawan. Mahahanap na ngayon ang mga produktong may barcode.",limit:"Naubos mo na ang limit ng pagkilala sa larawan ngayon. Subukan ulit bukas.",privacy:"Ang larawan ay para lang sa pagkilala at hindi iniimbak. Libre 3 bawat araw, personal na miyembro hanggang 100 bawat araw.",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"}
+    ko:{prep:"사진 인식은 준비 중이에요. 바코드가 있는 제품은 지금도 찾을 수 있어요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 개인 회원 이상 하루 100회까지 쓸 수 있어요.",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
+    en:{prep:"Photo recognition is being prepared. Products with a barcode can still be found now.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition is for Personal members and above, up to 100/day.",ocr:"Text read from the photo",cand:"Is this the tea?"},
+    "zh-CN":{prep:"照片识别正在准备中。带条形码的产品现在也可以查找。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别供个人会员以上使用，每天最多100次。",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
+    "zh-TW":{prep:"照片辨識正在準備中。帶條碼的產品現在也可以查找。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識供個人會員以上使用，每天最多100次。",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
+    ja:{prep:"写真認識は準備中です。バーコードのある商品は今でも探せます。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は個人会員以上が1日100回まで使えます。",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
+    yue:{prep:"相片辨識準備緊。有條碼嘅產品而家都搵到。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識係個人會員以上每日最多100次。",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
+    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है। बारकोड वाले उत्पाद अभी भी खोजे जा सकते हैं।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान व्यक्तिगत सदस्य और उससे ऊपर के लिए दिन में 100 बार तक है।",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
+    th:{prep:"การจดจำภาพกำลังเตรียมอยู่ สินค้าที่มีบาร์โค้ดยังค้นหาได้ตอนนี้",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ การจดจำภาพสำหรับสมาชิกส่วนบุคคลขึ้นไป วันละไม่เกิน 100 ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
+    vi:{prep:"Nhận diện ảnh đang được chuẩn bị. Sản phẩm có mã vạch vẫn tìm được ngay bây giờ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Nhận diện ảnh dành cho thành viên cá nhân trở lên, tối đa 100 lần/ngày.",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
+    ar:{prep:"التعرف على الصور قيد التحضير. يمكن العثور على المنتجات ذات الرمز الشريطي الآن.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. التعرف على الصور للأعضاء الشخصيين فأعلى، حتى 100 مرة يوميًا.",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
+    ind:{prep:"Pengenalan foto sedang disiapkan. Produk dengan kode batang tetap bisa ditemukan sekarang.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Pengenalan foto untuk anggota personal ke atas, hingga 100 kali/hari.",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
+    tur:{prep:"Fotoğraf tanıma hazırlanıyor. Barkodlu ürünler şimdiden bulunabilir.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma kişisel üyeler ve üzeri için günde 100'e kadardır.",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
+    es:{prep:"El reconocimiento de fotos se está preparando. Los productos con código de barras ya se pueden encontrar.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. El reconocimiento de fotos es para miembros personales o superiores, hasta 100 al día.",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
+    fr:{prep:"La reconnaissance photo est en préparation. Les produits avec code-barres sont déjà trouvables.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. La reconnaissance photo est réservée aux membres personnels et supérieurs, jusqu'à 100/jour.",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
+    ms:{prep:"Pengecaman foto sedang disediakan. Produk dengan kod bar masih boleh dicari sekarang.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Pengecaman foto untuk ahli peribadi ke atas, sehingga 100 kali/hari.",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
+    de:{prep:"Die Fotoerkennung wird vorbereitet. Produkte mit Barcode lassen sich schon jetzt finden.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Fotoerkennung für persönliche Mitglieder und höher, bis 100×/Tag.",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
+    ru:{prep:"Распознавание по фото готовится. Товары со штрихкодом уже можно найти.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Распознавание по фото — для личных участников и выше, до 100 раз в день.",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
+    pt:{prep:"O reconhecimento de fotos está sendo preparado. Produtos com código de barras já podem ser encontrados.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. O reconhecimento de fotos é para membros pessoais ou superiores, até 100/dia.",ocr:"Texto lido da foto",cand:"É este chá?"},
+    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Rozpoznawanie zdjęć dla członków osobistych i wyższych, do 100 dziennie.",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
+    nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Fotoherkenning is voor persoonlijke leden en hoger, tot 100 per dag.",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
+    mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних нь хувийн гишүүдээс дээш, өдөрт 100 хүртэл.",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
+    fa:{prep:"تشخیص عکس در حال آماده‌سازی است. محصولات دارای بارکد همین حالا هم قابل یافتن‌اند.",limit:"سهمیه تشخیص عکس امروز تمام شده است. فردا دوباره تلاش کنید.",privacy:"عکس فقط برای تشخیص استفاده می‌شود و ذخیره نمی‌شود. تشخیص عکس برای اعضای شخصی و بالاتر، تا روزی ۱۰۰ بار است.",ocr:"متن خوانده‌شده از عکس",cand:"آیا این همان چای است؟"},
+    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိခြင်းသည် ကိုယ်ပိုင်အသင်းဝင်နှင့်အထက်အတွက် တစ်နေ့ ၁၀၀ ကြိမ်အထိ ဖြစ်သည်။",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
+    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ការស្គាល់រូបថតសម្រាប់សមាជិកផ្ទាល់ខ្លួនឡើងទៅ រហូតដល់ ១០០ ដង/ថ្ងៃ។",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
+    he:{prep:"זיהוי התמונות בהכנה. מוצרים עם ברקוד אפשר למצוא כבר עכשיו.",limit:"ניצלת את מכסת זיהוי התמונות להיום. נסה שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. זיהוי תמונות לחברים אישיים ומעלה, עד 100 ביום.",ocr:"טקסט שנקרא מהתמונה",cand:"האם זה התה?"},
+    tl:{prep:"Inihahanda pa ang pagkilala sa larawan. Mahahanap na ngayon ang mga produktong may barcode.",limit:"Naubos mo na ang limit ng pagkilala sa larawan ngayon. Subukan ulit bukas.",privacy:"Ang larawan ay para lang sa pagkilala at hindi iniimbak. Ang pagkilala sa larawan ay para sa personal na miyembro pataas, hanggang 100 bawat araw.",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"}
   };
+  /* 사진 인식 잠금 안내 — 개인 회원(다우)부터, 바코드는 무료 유지 */
+  var CAM_LOCK_I18N = {
+    ko:{title:"사진 인식은 다우 회원부터 열립니다",body:"차 포장·라벨 사진 인식은 개인 회원(다우, 월 1,900원)부터 이용할 수 있어요. 바코드 인식은 무료로 그대로 쓸 수 있어요."},
+    en:{title:"Photo recognition is for Tea Friend members",body:"Recognizing tea packaging and labels from a photo is available from the Personal (Tea Friend, ₩1,900/month) plan. Barcode scanning stays free."},
+    "zh-CN":{title:"照片识别向个人会员开放",body:"通过照片识别茶包装和标签，自个人会员（每月1,900韩元）起可用。条形码扫描仍可免费使用。"},
+    "zh-TW":{title:"照片辨識向個人會員開放",body:"透過照片辨識茶包裝和標籤，自個人會員（每月1,900韓元）起可用。條碼掃描仍可免費使用。"},
+    ja:{title:"写真認識は個人会員から使えます",body:"お茶のパッケージやラベルの写真認識は、個人会員（月1,900ウォン）から利用できます。バーコード読み取りは無料のままです。"},
+    yue:{title:"相片辨識係個人會員先用到",body:"用相片辨識茶包裝同標籤，要個人會員（每月1,900韓元）先用到。條碼掃描繼續免費。"},
+    hi:{title:"फ़ोटो पहचान व्यक्तिगत सदस्यों के लिए है",body:"फ़ोटो से चाय की पैकेजिंग और लेबल पहचानना व्यक्तिगत सदस्यता (महीने के ₩1,900) से उपलब्ध है। बारकोड स्कैन मुफ़्त रहेगा।"},
+    th:{title:"การจดจำภาพสำหรับสมาชิกส่วนบุคคล",body:"การจดจำบรรจุภัณฑ์และฉลากชาจากภาพ ใช้ได้ตั้งแต่สมาชิกส่วนบุคคล (₩1,900/เดือน) การสแกนบาร์โค้ดยังฟรี"},
+    vi:{title:"Nhận diện ảnh dành cho thành viên cá nhân",body:"Nhận diện bao bì và nhãn trà qua ảnh có từ gói thành viên cá nhân (₩1.900/tháng). Quét mã vạch vẫn miễn phí."},
+    ar:{title:"التعرف على الصور للأعضاء الشخصيين",body:"التعرف على عبوات الشاي وملصقاته من صورة متاح من العضوية الشخصية (₩1,900 شهريًا). مسح الرمز الشريطي يبقى مجانًا."},
+    ind:{title:"Pengenalan foto untuk anggota personal",body:"Mengenali kemasan dan label teh dari foto tersedia mulai anggota personal (₩1.900/bulan). Pemindaian kode batang tetap gratis."},
+    tur:{title:"Fotoğraf tanıma kişisel üyeler için",body:"Fotoğraftan çay ambalajı ve etiketi tanıma, kişisel üyelikten (₩1.900/ay) itibaren kullanılabilir. Barkod tarama ücretsiz kalır."},
+    es:{title:"El reconocimiento de fotos es para miembros personales",body:"Reconocer envases y etiquetas de té desde una foto está disponible desde el plan personal (₩1.900/mes). El escaneo de códigos de barras sigue siendo gratis."},
+    fr:{title:"La reconnaissance photo est pour les membres personnels",body:"Reconnaître les emballages et étiquettes de thé depuis une photo est disponible dès le plan personnel (₩1 900/mois). Le scan de codes-barres reste gratuit."},
+    ms:{title:"Pengecaman foto untuk ahli peribadi",body:"Mengecam pembungkusan dan label teh daripada foto tersedia mulai ahli peribadi (₩1,900/bulan). Imbasan kod bar kekal percuma."},
+    de:{title:"Fotoerkennung für persönliche Mitglieder",body:"Tee-Verpackungen und Etiketten per Foto zu erkennen, ist ab dem persönlichen Plan (₩1.900/Monat) verfügbar. Barcode-Scannen bleibt kostenlos."},
+    ru:{title:"Распознавание по фото — для личных участников",body:"Распознавание упаковки и этикеток чая по фото доступно с личного плана (₩1 900/мес.). Сканирование штрихкодов остаётся бесплатным."},
+    pt:{title:"Reconhecimento de fotos para membros pessoais",body:"Reconhecer embalagens e rótulos de chá por foto está disponível a partir do plano pessoal (₩1.900/mês). A leitura de código de barras continua grátis."},
+    pl:{title:"Rozpoznawanie zdjęć dla członków osobistych",body:"Rozpoznawanie opakowań i etykiet herbaty ze zdjęcia jest dostępne od planu osobistego (₩1 900/mies.). Skanowanie kodów kreskowych pozostaje darmowe."},
+    nl:{title:"Fotoherkenning voor persoonlijke leden",body:"Theeverpakkingen en etiketten herkennen via een foto kan vanaf het persoonlijke plan (₩1.900/maand). Barcodes scannen blijft gratis."},
+    mn:{title:"Зураг таних нь хувийн гишүүдэд зориулагдсан",body:"Зургаас цайны сав баглаа, шошгыг таних нь хувийн гишүүнчлэлээс (₩1,900/сар) боломжтой. Баркод унших үнэгүй хэвээр."},
+    fa:{title:"تشخیص عکس برای اعضای شخصی است",body:"تشخیص بسته‌بندی و برچسب چای از روی عکس از عضویت شخصی (₩1,900 در ماه) در دسترس است. اسکن بارکد رایگان می‌ماند."},
+    my:{title:"ဓာတ်ပုံမှတ်မိခြင်းသည် ကိုယ်ပိုင်အသင်းဝင်များအတွက်ဖြစ်သည်",body:"ဓာတ်ပုံမှ လက်ဖက်ရည်ထုပ်ပိုးမှုနှင့် တံဆိပ်ကို မှတ်မိခြင်းကို ကိုယ်ပိုင်အသင်းဝင် (₩1,900/လ) မှစ၍ သုံးနိုင်ပါသည်။ ဘားကုဒ်ဖတ်ခြင်းမှာ အခမဲ့အတိုင်း ရှိပါသည်။"},
+    km:{title:"ការស្គាល់រូបថតសម្រាប់សមាជិកផ្ទាល់ខ្លួន",body:"ការស្គាល់ការវេចខ្ចប់ និងស្លាកតែពីរូបថត អាចប្រើបានចាប់ពីសមាជិកផ្ទាល់ខ្លួន (₩1,900/ខែ)។ ការស្កេនបាកូដនៅតែឥតគិតថ្លៃ។"},
+    he:{title:"זיהוי תמונות לחברים אישיים",body:"זיהוי אריזות ותוויות תה מתמונה זמין מהחברות האישית (₩1,900 לחודש). סריקת ברקוד נשארת חינם."},
+    tl:{title:"Ang pagkilala sa larawan ay para sa personal na miyembro",body:"Ang pagkilala sa packaging at label ng tsaa mula sa larawan ay available mula sa personal na plano (₩1,900/buwan). Libre pa rin ang pag-scan ng barcode."}
+  };
+  function camLockT(key) {
+    var pack = CAM_LOCK_I18N[lang()] || CAM_LOCK_I18N.en;
+    return pack[key] || CAM_LOCK_I18N.en[key] || key;
+  }
+  function camLockHtml() {
+    return '<div class="lock-card" style="margin:10px 0"><h3>' + esc(camLockT("title")) + "</h3><p>" +
+      esc(camLockT("body")) + "</p>" +
+      '<button class="btn btn-dark" type="button" data-member-plans>' +
+      esc(t("member.commPlansBtn")) + "</button></div>";
+  }
   function camT(key) {
     var pack = CAM_I18N[lang()] || CAM_I18N.en;
     return pack[key] || CAM_I18N.en[key] || key;
   }
   var CAM_USAGE_KEY = "teafai.camUsage.v1";
-  function camLimit() { return rank() >= 1 ? 100 : 3; }
+  function camLimit() { return 100; } /* 개인 회원 이상 하루 100회 */
   function camUsage() {
     var today = new Date().toISOString().slice(0, 10);
     var u = storeGet(CAM_USAGE_KEY, null);
@@ -968,6 +1007,8 @@
     });
   }
   function camRecognize(file) {
+    /* 사진 인식은 개인 회원(다우)부터 — 무료는 잠금 안내가 준비 중 안내보다 먼저 */
+    if (rank() < 1) return Promise.resolve({ state: "locked" });
     if (camUsage().count >= camLimit()) {
       return Promise.resolve({ state: "limit" });
     }
@@ -1071,7 +1112,8 @@
     }
     if (lensState.cam) {
       var cam = lensState.cam;
-      if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>";
+      if (cam.state === "locked") html += "";
+      else if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>";
       else if (cam.state === "limit") html += '<p class="lens-empty">' + esc(camT("limit")) + "</p>";
       else if (cam.state === "ok") {
         if (cam.texts && cam.texts.length) {
@@ -1157,6 +1199,7 @@
       '<p class="lens-lead">' +
       esc(t("lens.lead")) +
       "</p>" +
+      (rank() < 1 ? camLockHtml() : "") +
       '<div class="lens-actions">' +
       '<label class="lens-btn primary"><svg width="14" height="14"><use href="#ic-camera"/></svg>' +
       esc(t("lens.shoot")) +
