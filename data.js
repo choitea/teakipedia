@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 515종을 26개 언어로 수록
+   · 계열 9종 · 품종 517종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -6020,15 +6020,15 @@ window.TEAFaiData = (function () {
       hz: "茉莉花茶",
       hs: "茉莉花茶",
       rom: "Jasmine",
-      sub: "Jasmine Tea",
-      alias: ["모리화차", "자스민차"],
+      sub: "Jasmine Green Tea",
+      alias: ["모리화차", "자스민차", "자스민"],
       t: 85,
       tr: "80~90℃",
       l: "4g",
       s: [150, 180, 210],
       ox: 90,
       ko: [
-        "자스민",
+        "자스민 녹차",
         "송대에 시작해 청대 푸젠에서 꽃 핀 자스민차 — 밤꽃을 여러 번 겹쳐 달콤한 흰 꽃 향과 녹차 감칠맛이 어우러집니다.",
         "90% (녹차 베이스)",
         "200ml에 4g",
@@ -6043,7 +6043,7 @@ window.TEAFaiData = (function () {
         "자스민 향과 녹차의 신선함을 지키려면 밀봉해 냉장 보관하세요. 꺼낼 때는 밀봉한 채 상온에 두어 결로를 피하고, 개봉 후 몇 달 안에 마시세요."
       ],
       en: [
-        "Jasmine Tea",
+        "Jasmine Green Tea",
         "Jasmine tea, begun in the Song and perfected in Qing Fujian — summer-night blossoms layered again and again over green tea's soft umami.",
         "90% (green base)",
         "4 g to 200 ml",
@@ -6058,7 +6058,7 @@ window.TEAFaiData = (function () {
         "To preserve the jasmine scent and green-tea freshness, keep it sealed and refrigerated. Let the sealed container return to room temperature before opening to avoid condensation, and drink within a few months."
       ],
       "zh-CN": [
-        "茉莉花茶",
+        "茉莉绿茶",
         "始于宋代、盛于清代福建的茉莉花茶——夏夜花香层层窨入，甜润白花香融绿茶鲜味。",
         "90%（绿茶基底）",
         "200毫升配4克",
@@ -6073,7 +6073,7 @@ window.TEAFaiData = (function () {
         "为保留茉莉香与绿茶的新鲜感，应密封冷藏。取出后先让密封容器回至室温再开封，以免凝结水汽，并宜在开封后几个月内饮用。"
       ],
       "zh-TW": [
-        "茉莉花茶",
+        "茉莉綠茶",
         "始於宋代、盛於清代福建的茉莉花茶——夏夜花香層層窨入，甜潤白花香融綠茶鮮味。",
         "90%（綠茶基底）",
         "200毫升配4公克",
@@ -11140,12 +11140,12 @@ window.TEAFaiData = (function () {
         "75~85도에서 1분 30초, 두 번째 45초, 세 번째 1분.",
         "중국 귀주성 북부 봉강현의 고원 산지. 토양에 아연과 셀레늄이 풍부한 것으로 알려져 차 이름에 그 점을 내세웁니다.",
         "봄 어린잎을 살청 → 유념 → 건조해 곧고 가느다란 잎으로 만듭니다. 고원 잎의 맑은 향을 살리는 가벼운 제법이 일반적입니다.",
-        "봉강은 귀주 북부의 차 산지로, 아연·셀레늄 토양이라는 특징을 앞세워 지역 대표 차로 키워 왔습니다. 산지의 개성을 이름에 담은 차로, 건강 효능보다는 고원 녹차의 맑은 맛으로 즐기는 것이 좋습니다.",
+        "봉강은 귀주 북부의 차 산지로, 아연·셀레늄 토양이라는 특징을 앞세워 지역 대표 차로 키워 왔습니다. 산지의 개성을 이름에 담은 차로, 건강 효능보다는 고원 녹차의 맑은 맛으로 즐기는 것이 좋습니다. 두균모첨·미담취아와 함께 귀주 3대 명차로 꼽힙니다.",
         "맑은 연녹색 수색에 싱그러운 풀향과 가벼운 밤 향, 떫음이 적고 단맛이 부드럽습니다.",
         "채소 볶음, 담백한 닭고기, 가벼운 면 요리와 어울립니다. 맑은 향이 기름기 적은 음식의 맛을 가리지 않고 입안을 산뜻하게 정리합니다. 매운 양념은 부드러운 향을 가립니다.",
         "75~85도에서 1분 30초, 두 번째부터는 짧게 우리세요.",
         "밀봉해 서늘하고 건조한 곳에 두고 개봉 후 6개월 안에 마시세요.",
-        "봉강 녹차 봉강 아연 셀레늄 귀주 녹차 고원 봉강 아연·셀레늄차",
+        "봉강 녹차 봉강 아연 셀레늄 귀주 녹차 고원 봉강 아연·셀레늄차 귀주 3대 명차",
       ],
       en: [
         "Fenggang Zinc-Selenium Tea",
@@ -11172,12 +11172,12 @@ window.TEAFaiData = (function () {
         "75~85度泡1分30秒，第二泡45秒，第三泡1分钟。",
         "中国贵州北部凤冈县高原山区。当地土壤富含锌与硒，茶名正突出这一点。",
         "春采嫩叶杀青、揉捻、干燥，制成细直条索，多用轻手法保留高原叶的清香。",
-        "凤冈是贵州北部的产茶县，以锌硒土壤为特色打造地方代表茶。茶名说的是产地特色，更宜欣赏高原绿茶的清爽滋味，而非功效。",
+        "凤冈是贵州北部的产茶县，以锌硒土壤为特色打造地方代表茶。茶名说的是产地特色，更宜欣赏高原绿茶的清爽滋味，而非功效。与都匀毛尖、湄潭翠芽并称贵州三大名茶。",
         "汤色清澈浅绿，草香清新带轻板栗香，涩少而甜柔。",
         "清炒蔬菜、清淡鸡肉与清淡面食都很合适。清香不掩盖清淡食物，又能清口。辛辣调味会掩盖它的柔和。",
         "75~85度泡1分30秒，之后缩短。",
         "密封置于阴凉干燥处，开封后六个月内喝完。",
-        "凤冈锌硒茶 贵州 绿茶 高原",
+        "凤冈锌硒茶 贵州 绿茶 高原 贵州三大名茶",
       ],
       "zh-TW": [
         "鳳岡鋅硒茶",
@@ -17141,12 +17141,12 @@ window.TEAFaiData = (function () {
         "80도에서 1분 30초, 두 번째 45초, 세 번째 1분.",
         "귀주성 북부 미담 일대에서 납니다. 차밭이 넓게 펼쳐진 차 고장으로, 온화하고 습한 기후에서 싹이 두툼하게 자랍니다.",
         "어린 싹을 솥에서 눌러 가며 볶아 납작하고 곧은 모양으로 만듭니다. 잎이 타지 않도록 손놀림과 불 조절이 중요합니다.",
-        "취아는 '비취빛 싹'이라는 뜻으로, 납작하고 곧게 편 잎의 색과 모양에서 온 이름입니다. 미담은 근대에 차 연구와 재배가 활발했던 고장으로, 미담취아는 그곳을 대표하는 명차로 자리 잡았습니다. 귀주 녹차 가운데서도 고소한 향이 또렷한 차로 알려져 있습니다.",
+        "취아는 '비취빛 싹'이라는 뜻으로, 납작하고 곧게 편 잎의 색과 모양에서 온 이름입니다. 미담은 근대에 차 연구와 재배가 활발했던 고장으로, 미담취아는 그곳을 대표하는 명차로 자리 잡았습니다. 귀주 녹차 가운데서도 고소한 향이 또렷한 차로 알려져 있습니다. 두균모첨·봉강 아연·셀레늄차와 함께 귀주 3대 명차로 꼽힙니다.",
         "밝은 황록색 수색. 밤을 닮은 고소한 향이 또렷하고, 감칠맛과 단맛이 함께 길게 남습니다.",
         "견과류, 담백한 과자, 제철 과일과 잘 맞습니다. 고소한 간식의 기름기를 맑은 향이 정리해 주고, 단맛이 서로를 돋웁니다. 진한 초콜릿처럼 맛이 강한 디저트는 차의 향을 덮어 버립니다.",
         "첫 포는 향을, 두 번째 포부터는 단맛을 즐기세요. 80도를 넘기지 않는 것이 맑은 맛의 비결입니다.",
         "밀봉해 서늘하고 건조한 곳에 보관하고, 개봉 후에는 몇 달 안에 마시는 것이 좋습니다.",
-        "미담취아 귀주 미담 녹차",
+        "미담취아 귀주 미담 녹차 귀주 3대 명차",
       ],
       en: [
         "Meitan Cuiya",
@@ -17173,12 +17173,12 @@ window.TEAFaiData = (function () {
         "80度泡1分30秒，第二泡45秒，第三泡1分钟。",
         "产于贵州北部湄潭一带。当地茶园广布，气候温和湿润，芽叶肥厚。",
         "嫩芽在锅中边压边炒，做成扁直的形状。手法与火候的掌握很重要，以免芽叶焦糊。",
-        "翠芽意为翡翠色的芽叶，得名于扁直芽叶的色泽与形状。湄潭近代茶业研究与栽培活跃，湄潭翠芽成为当地代表名茶。在贵州绿茶中，它以炒香鲜明著称。",
+        "翠芽意为翡翠色的芽叶，得名于扁直芽叶的色泽与形状。湄潭近代茶业研究与栽培活跃，湄潭翠芽成为当地代表名茶。在贵州绿茶中，它以炒香鲜明著称。与都匀毛尖、凤冈锌硒茶并称贵州三大名茶。",
         "汤色明亮黄绿，板栗般的炒香鲜明，鲜味与甘甜一同悠长。",
         "坚果、清淡的点心和时令水果都很搭配。清爽香气能收束坚果的油脂感，彼此的甘甜互相衬托。黑巧克力等味道浓烈的甜点会盖住茶香。",
         "第一泡品香，第二泡起品甘甜。不超过80度，是保持清爽滋味的诀窍。",
         "密封存放在阴凉干燥处，开封后几个月内喝完为好。",
-        "湄潭翠芽 贵州 湄潭 绿茶",
+        "湄潭翠芽 贵州 湄潭 绿茶 贵州三大名茶",
       ],
       "zh-TW": [
         "湄潭翠芽",
@@ -17189,12 +17189,12 @@ window.TEAFaiData = (function () {
         "80度泡1分30秒，第二泡45秒，第三泡1分钟。",
         "產於貴州北部湄潭一帶。當地茶園廣布，氣候溫和濕潤，芽葉肥厚。",
         "嫩芽在鍋中邊壓邊炒，做成扁直的形狀。手法與火候的掌握很重要，以免芽葉焦糊。",
-        "翠芽意為翡翠色的芽葉，得名於扁直芽葉的色澤與形狀。湄潭近代茶業研究與栽培活躍，湄潭翠芽成為當地代表名茶。在貴州綠茶中，它以炒香鮮明著稱。",
+        "翠芽意為翡翠色的芽葉，得名於扁直芽葉的色澤與形狀。湄潭近代茶業研究與栽培活躍，湄潭翠芽成為當地代表名茶。在貴州綠茶中，它以炒香鮮明著稱。與都勻毛尖、鳳岡鋅硒茶並稱貴州三大名茶。",
         "湯色明亮黃綠，板栗般的炒香鮮明，鮮味與甘甜一同悠長。",
         "堅果、清淡的點心和時令水果都很搭配。清爽香氣能收束堅果的油脂感，彼此的甘甜互相襯托。黑巧克力等味道濃烈的甜點會蓋住茶香。",
         "第一泡品香，第二泡起品甘甜。不超過80度，是保持清爽滋味的訣竅。",
         "密封存放在陰涼乾燥處，開封後幾個月內喝完為好。",
-        "湄潭翠芽 貴州 湄潭 綠茶",
+        "湄潭翠芽 貴州 湄潭 綠茶 貴州三大名茶",
       ],
     },
     {
@@ -28896,6 +28896,8 @@ window.TEAFaiData = (function () {
     "black-nagaland": ["mid", 30, 50],
     "black-tripura": ["high", 40, 65],
     "black-uttarakhand": ["mid", 30, 50],
+    "green-uji": ["mid", 20, 40],
+    "green-shizuoka": ["mid", 20, 40],
   };
 
   /* ── BEGIN generated: research ── */
@@ -44264,7 +44266,7 @@ window.TEAFaiData = (function () {
     "sub": "Jasmine Flower",
     "alias": [
       "자스민꽃",
-      "자스민차",
+      "자스민",
       "Jasmine",
       "茉莉花"
     ],
@@ -44307,7 +44309,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "자스민",
+      "name": "자스민꽃",
       "oneLine": "밤에 향이 깊어지는 하얀 꽃 — 녹차에 향을 입히는 꽃으로 유명하지만, 꽃만 우리면 맑고 달콤한 향이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
@@ -44320,10 +44322,10 @@ window.TEAFaiData = (function () {
       "pairing": "딤섬이나 가벼운 디저트와 잘 어울립니다. 맑은 꽃향이 기름진 음식의 느끼함을 정리합니다. 강한 향신료 음식과는 피하세요.",
       "brewTip": "85도 안팎에서 짧게 우려야 향이 쓰고 진해지지 않습니다.",
       "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
-      "keywords": "자스민 몰리화 jasmine 茉莉花 꽃차"
+      "keywords": "자스민꽃 자스민 몰리화 jasmine 茉莉花 꽃차"
     },
     "en": {
-      "name": "Jasmine",
+      "name": "Jasmine Flower",
       "oneLine": "The white flower whose scent deepens at night — famous for scenting green tea, and steeped alone it gives a clear, sweet fragrance with no caffeine.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
@@ -44339,7 +44341,7 @@ window.TEAFaiData = (function () {
       "keywords": "jasmine flower tea fuzhou caffeine free"
     },
     "zh-CN": {
-      "name": "茉莉花茶",
+      "name": "茉莉花",
       "oneLine": "夜里香气渐浓的白花——以窨制绿茶闻名，只泡花本身则清澈甘香，且无咖啡因。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
@@ -44355,7 +44357,7 @@ window.TEAFaiData = (function () {
       "keywords": "茉莉花 jasmine 福州 无咖啡因"
     },
     "zh-TW": {
-      "name": "茉莉花茶",
+      "name": "茉莉花",
       "oneLine": "夜裡香氣漸濃的白花——以窨製綠茶聞名，只泡花本身則清澈甘香，且無咖啡因。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
@@ -48852,6 +48854,238 @@ window.TEAFaiData = (function () {
   },
   "originCountryCode": "in"
 },
+{
+  "id": "green-uji",
+  "group": "green",
+  "kind": "tea",
+  "hanja": "宇",
+  "sub": "Uji Tea",
+  "alias": [
+    "우지",
+    "일본 3대 명차",
+    "宇治茶"
+  ],
+  "hz": "宇治茶",
+  "hs": "宇治茶",
+  "rom": "Uji-cha",
+  "temp": 75,
+  "tempRange": "70~80℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    60,
+    30,
+    30
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-morning t-afternoon a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+  "originCountry": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本"
+  },
+  "originCountryCode": "jp",
+  "x": {
+    "ko": [
+      "증청 → 유념 → 건조의 센차 제법을 기본으로, 산지에서는 말차·교쿠로 같은 차광 재배 차도 함께 만듭니다.",
+      "우지차는 시즈오카차, 사야마차와 함께 일본 3대 명차로 꼽힙니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말에서 향을 맡는 산지입니다. 교토 남쪽 우지강 안개와 오랜 차 문화가 향의 바탕입니다."
+    ],
+    "en": [
+      "Sencha making — steaming, rolling, drying — is the base, and the district also makes shaded teas such as matcha and gyokuro.",
+      "Uji tea is counted with Shizuoka and Sayama among Japan's three great teas. In the saying 'colour Shizuoka, aroma Uji, taste Sayama', Uji carries the aroma. Mist off the Uji River south of Kyoto and a long tea culture underpin that fragrance."
+    ],
+    "zh-CN": [
+      "以蒸青→揉捻→干燥的煎茶制法为基础，当地也制作抹茶、玉露等遮阴栽培茶。",
+      "宇治茶与静冈茶、狭山茶并称日本三大名茶。“色在静冈、香在宇治、味在狭山”一语中，宇治主香。京都以南宇治川的雾气与悠久茶文化是其香气底蕴。"
+    ],
+    "zh-TW": [
+      "以蒸菁→揉捻→乾燥的煎茶製法為基礎，當地也製作抹茶、玉露等遮陰栽培茶。",
+      "宇治茶與靜岡茶、狹山茶並稱日本三大名茶。「色在靜岡、香在宇治、味在狹山」一語中，宇治主香。京都以南宇治川的霧氣與悠久茶文化是其香氣底蘊。"
+    ]
+  },
+  "ko": {
+    "name": "우지차",
+    "oneLine": "교토 남쪽 우지강 안개가 키우는 향의 명차 — 일본 3대 명차로, '향은 우지'로 불립니다.",
+    "oxidation": "0%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2~3회",
+    "steepBasis": "75도에서 1분, 두 번째부터 30초씩.",
+    "origin": "일본 교토부 우지 일대. 우지강을 끼고 안개가 잦은 산지입니다.",
+    "process": "증청 → 유념 → 건조의 센차 제법을 기본으로, 산지에서는 말차·교쿠로 같은 차광 재배 차도 함께 만듭니다.",
+    "story": "우지차는 시즈오카차, 사야마차와 함께 일본 3대 명차로 꼽힙니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말에서 향을 맡는 산지입니다. 에도 시대부터 고급차 산지로 이름이 났습니다.",
+    "flavor": "맑은 연둣빛 수색에 우아한 풀향과 부드러운 감칠맛, 은은한 단맛이 돕니다.",
+    "pairing": "회, 초밥, 담백한 생선 구이, 화과자와 잘 맞습니다. 우아한 향이 음식의 섬세한 맛을 가리지 않고, 감칠맛이 서로를 받쳐 줍니다. 진한 양념 음식 옆에서는 향이 묻히니 피하세요.",
+    "brewTip": "75도 안팎에서 짧게 우리면 향이 살아납니다. 뜨거운 물은 떫음을 키웁니다.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 몇 달 안에 마시는 것이 좋습니다.",
+    "keywords": "우지차 우지 교토 센차 일본 3대 명차"
+  },
+  "en": {
+    "name": "Uji Tea",
+    "oneLine": "The aromatic great tea raised by mist off the Uji River south of Kyoto — one of Japan's three great teas, famed as 'aroma is Uji'.",
+    "oxidation": "0%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "75 °C for 1 minute, then 30 seconds each.",
+    "origin": "Around Uji in Kyoto prefecture, Japan, a misty district along the Uji River.",
+    "process": "Sencha making — steaming, rolling, drying — is the base, and the district also makes shaded teas such as matcha and gyokuro.",
+    "story": "Uji tea is counted with Shizuoka and Sayama among Japan's three great teas. In the saying 'colour Shizuoka, aroma Uji, taste Sayama', Uji carries the aroma. It has been famed as a fine-tea district since the Edo period.",
+    "flavor": "A clear pale-green liquor with elegant grassy aroma, soft savouriness and a gentle sweetness.",
+    "pairing": "Sashimi, sushi, lightly grilled fish and wagashi suit it well. Its elegant aroma never covers delicate flavours, and the savouriness supports the food. Beside heavily seasoned dishes the aroma is lost, so keep them apart.",
+    "brewTip": "Brew briefly around 75 °C to keep the aroma alive. Hotter water brings out astringency.",
+    "keep": "Seal and keep cool and dry; finish within a few months of opening.",
+    "keywords": "uji tea kyoto sencha three great teas"
+  },
+  "zh-CN": {
+    "name": "宇治茶",
+    "oneLine": "京都以南宇治川雾气养出的香气名茶——日本三大名茶之一，以“香在宇治”闻名。",
+    "oxidation": "0%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2~3泡",
+    "steepBasis": "75度泡1分钟，第二泡起各30秒。",
+    "origin": "日本京都府宇治一带，临宇治川、多雾的产区。",
+    "process": "以蒸青→揉捻→干燥的煎茶制法为基础，当地也制作抹茶、玉露等遮阴栽培茶。",
+    "story": "宇治茶与静冈茶、狭山茶并称日本三大名茶。“色在静冈、香在宇治、味在狭山”一语中，宇治主香。自江户时代起便是高级茶产地。",
+    "flavor": "汤色清澈浅绿，草香优雅，鲜味柔和，带淡淡甜味。",
+    "pairing": "配刺身、寿司、清淡烤鱼与和果子都很合适。优雅香气不掩食物的细致味道，鲜味彼此衬托。浓重调味食物旁香气会被淹没，最好避开。",
+    "brewTip": "75度左右短泡，香气最鲜活。水太烫会加重涩感。",
+    "keep": "密封阴凉干燥保存，开封后几个月内喝完为好。",
+    "keywords": "宇治茶 京都 煎茶 日本三大名茶"
+  },
+  "zh-TW": {
+    "name": "宇治茶",
+    "oneLine": "京都以南宇治川霧氣養出的香氣名茶——日本三大名茶之一，以「香在宇治」聞名。",
+    "oxidation": "0%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2~3泡",
+    "steepBasis": "75度泡1分鐘，第二泡起各30秒。",
+    "origin": "日本京都府宇治一帶，臨宇治川、多霧的產區。",
+    "process": "以蒸菁→揉捻→乾燥的煎茶製法為基礎，當地也製作抹茶、玉露等遮陰栽培茶。",
+    "story": "宇治茶與靜岡茶、狹山茶並稱日本三大名茶。「色在靜岡、香在宇治、味在狹山」一語中，宇治主香。自江戶時代起便是高級茶產地。",
+    "flavor": "湯色清澈淺綠，草香優雅，鮮味柔和，帶淡淡甜味。",
+    "pairing": "配刺身、壽司、清淡烤魚與和果子都很合適。優雅香氣不掩食物的細緻味道，鮮味彼此襯托。濃重調味食物旁香氣會被淹沒，最好避開。",
+    "brewTip": "75度左右短泡，香氣最鮮活。水太燙會加重澀感。",
+    "keep": "密封陰涼乾燥保存，開封後幾個月內喝完為好。",
+    "keywords": "宇治茶 京都 煎茶 日本三大名茶"
+  }
+},
+{
+  "id": "green-shizuoka",
+  "group": "green",
+  "kind": "tea",
+  "hanja": "静",
+  "sub": "Shizuoka Tea",
+  "alias": [
+    "시즈오카",
+    "일본 3대 명차",
+    "静岡茶"
+  ],
+  "hz": "静岡茶",
+  "hs": "静岡茶",
+  "rom": "Shizuoka-cha",
+  "temp": 80,
+  "tempRange": "75~85℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    60,
+    30,
+    30
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-morning t-afternoon a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+  "originCountry": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本"
+  },
+  "originCountryCode": "jp",
+  "x": {
+    "ko": [
+      "증청 → 유념 → 건조의 센차 제법. 산지 블렌딩과 화입으로 색과 맛을 고르게 맞추는 기술이 발달했습니다.",
+      "시즈오카차는 우지차, 사야마차와 함께 일본 3대 명차로 꼽힙니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말에서 색을 맡는 산지입니다. 일본 차 생산의 중심지로, 후지산 자락부터 해안까지 넓은 차밭이 이어집니다."
+    ],
+    "en": [
+      "Sencha making — steaming, rolling, drying. Blending across districts and final firing are highly developed to even out colour and taste.",
+      "Shizuoka tea is counted with Uji and Sayama among Japan's three great teas. In the saying 'colour Shizuoka, aroma Uji, taste Sayama', Shizuoka carries the colour. It is the centre of Japanese tea production, with gardens stretching from the foot of Mt Fuji to the coast."
+    ],
+    "zh-CN": [
+      "蒸青→揉捻→干燥的煎茶制法。产地拼配与焙火技术发达，用以调匀色泽与味道。",
+      "静冈茶与宇治茶、狭山茶并称日本三大名茶。“色在静冈、香在宇治、味在狭山”一语中，静冈主色。它是日本茶生产中心，茶园从富士山麓延展到海岸。"
+    ],
+    "zh-TW": [
+      "蒸菁→揉捻→乾燥的煎茶製法。產地拼配與焙火技術發達，用以調勻色澤與味道。",
+      "靜岡茶與宇治茶、狹山茶並稱日本三大名茶。「色在靜岡、香在宇治、味在狹山」一語中，靜岡主色。它是日本茶生產中心，茶園從富士山麓延展到海岸。"
+    ]
+  },
+  "ko": {
+    "name": "시즈오카차",
+    "oneLine": "일본 차 생산의 중심지에서 나오는 선명한 색의 센차 — 일본 3대 명차로, '색은 시즈오카'로 불립니다.",
+    "oxidation": "0%",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2~3회",
+    "steepBasis": "80도에서 1분, 두 번째부터 30초씩.",
+    "origin": "일본 시즈오카현. 후지산 자락부터 해안까지 차밭이 넓게 이어지는 일본 최대 차 산지입니다.",
+    "process": "증청 → 유념 → 건조의 센차 제법. 산지 블렌딩과 화입으로 색과 맛을 고르게 맞추는 기술이 발달했습니다.",
+    "story": "시즈오카차는 우지차, 사야마차와 함께 일본 3대 명차로 꼽힙니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말에서 색을 맡는 산지입니다.",
+    "flavor": "선명한 연둣빛 수색에 싱그러운 풀향, 산뜻한 떫음과 단맛의 균형이 좋습니다.",
+    "pairing": "초밥, 구운 생선, 쌀밥 같은 일상 음식과 잘 맞습니다. 산뜻한 떫음이 기름기를 정리하고 선명한 향이 식사를 가볍게 합니다. 섬세한 디저트 옆에서는 떫음이 도드라지니 피하세요.",
+    "brewTip": "80도에서 1분. 색을 살리려면 오래 담가 두지 마세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 몇 달 안에 마시는 것이 좋습니다.",
+    "keywords": "시즈오카차 시즈오카 후지 센차 일본 3대 명차"
+  },
+  "en": {
+    "name": "Shizuoka Tea",
+    "oneLine": "Bright-coloured sencha from the centre of Japanese tea production — one of Japan's three great teas, famed as 'colour is Shizuoka'.",
+    "oxidation": "0%",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "80 °C for 1 minute, then 30 seconds each.",
+    "origin": "Shizuoka prefecture, Japan — the country's largest tea district, with gardens from the foot of Mt Fuji to the coast.",
+    "process": "Sencha making — steaming, rolling, drying. Blending across districts and final firing are highly developed to even out colour and taste.",
+    "story": "Shizuoka tea is counted with Uji and Sayama among Japan's three great teas. In the saying 'colour Shizuoka, aroma Uji, taste Sayama', Shizuoka carries the colour.",
+    "flavor": "A vivid pale-green liquor with fresh grassy aroma and a fine balance of brisk astringency and sweetness.",
+    "pairing": "Sushi, grilled fish and rice suit it well. Its brisk astringency tidies fat and the bright aroma lightens the meal. Beside delicate desserts the astringency stands out, so keep them apart.",
+    "brewTip": "80 °C for 1 minute. Don't leave the leaves sitting if you want to keep the colour.",
+    "keep": "Seal and keep cool and dry; finish within a few months of opening.",
+    "keywords": "shizuoka tea fuji sencha three great teas"
+  },
+  "zh-CN": {
+    "name": "静冈茶",
+    "oneLine": "日本茶生产中心出产的色泽鲜明的煎茶——日本三大名茶之一，以“色在静冈”闻名。",
+    "oxidation": "0%",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2~3泡",
+    "steepBasis": "80度泡1分钟，第二泡起各30秒。",
+    "origin": "日本静冈县，茶园从富士山麓延展到海岸，是日本最大的茶产区。",
+    "process": "蒸青→揉捻→干燥的煎茶制法。产地拼配与焙火技术发达，用以调匀色泽与味道。",
+    "story": "静冈茶与宇治茶、狭山茶并称日本三大名茶。“色在静冈、香在宇治、味在狭山”一语中，静冈主色。",
+    "flavor": "汤色鲜明浅绿，青草香清新，爽利涩感与甜味平衡良好。",
+    "pairing": "配寿司、烤鱼、米饭等日常食物很合适。爽利涩感收拾油腻，鲜明香气让餐食轻盈。精致甜点旁涩感突出，最好避开。",
+    "brewTip": "80度泡1分钟。想保色泽就不要久浸。",
+    "keep": "密封阴凉干燥保存，开封后几个月内喝完为好。",
+    "keywords": "静冈茶 富士 煎茶 日本三大名茶"
+  },
+  "zh-TW": {
+    "name": "靜岡茶",
+    "oneLine": "日本茶生產中心出產的色澤鮮明的煎茶——日本三大名茶之一，以「色在靜岡」聞名。",
+    "oxidation": "0%",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2~3泡",
+    "steepBasis": "80度泡1分鐘，第二泡起各30秒。",
+    "origin": "日本靜岡縣，茶園從富士山麓延展到海岸，是日本最大的茶產區。",
+    "process": "蒸菁→揉捻→乾燥的煎茶製法。產地拼配與焙火技術發達，用以調勻色澤與味道。",
+    "story": "靜岡茶與宇治茶、狹山茶並稱日本三大名茶。「色在靜岡、香在宇治、味在狹山」一語中，靜岡主色。",
+    "flavor": "湯色鮮明淺綠，青草香清新，爽利澀感與甜味平衡良好。",
+    "pairing": "配壽司、烤魚、米飯等日常食物很合適。爽利澀感收拾油膩，鮮明香氣讓餐食輕盈。精緻甜點旁澀感突出，最好避開。",
+    "brewTip": "80度泡1分鐘。想保色澤就不要久浸。",
+    "keep": "密封陰涼乾燥保存，開封後幾個月內喝完為好。",
+    "keywords": "靜岡茶 富士 煎茶 日本三大名茶"
+  }
+}
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
@@ -49050,9 +49284,11 @@ window.TEAFaiData = (function () {
   "black-nagaland": "t-morning t-afternoon a-floral a-malt b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
   "black-tripura": "t-morning a-malt b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
   "black-uttarakhand": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
+  "green-uji": "t-morning t-afternoon a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
+  "green-shizuoka": "t-morning t-afternoon a-grass b-light k-sweet k-crisp r-clean s-hot w-quick p-meal c-mid m-refresh",
 });
 
-  /* ── 515종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 517종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -49269,6 +49505,8 @@ window.TEAFaiData = (function () {
   "black-nagaland": {"f": "black-nagaland.jpg", "m": "family", "cr": "Shankar m1", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_garden1.jpg"},
   "black-tripura": {"f": "black-tripura.jpg", "m": "similar", "cr": "Ankur Jyoti Dewri", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_Garden_in_Tinsukia.jpg"},
   "black-uttarakhand": {"f": "black-uttarakhand.jpg", "m": "family", "cr": "ArmouredCyborg", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_Gardens,_Vijaypur.jpg"},
+  "green-uji": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
+  "green-shizuoka": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
   "green-meitan-cuiya": {
     "f": "green-meitan-cuiya.jpg",
     "m": "family",
@@ -56320,6 +56558,24 @@ window.TEAFaiData = (function () {
     "yue": "印度",
     "ja": "インド",
     "code": "in"
+  },
+  "green-uji": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
+  },
+  "green-shizuoka": {
+    "ko": "일본",
+    "en": "Japan",
+    "zh-CN": "日本",
+    "zh-TW": "日本",
+    "yue": "日本",
+    "ja": "日本",
+    "code": "jp"
   },
 };
   /* ── END generated: research ── */
