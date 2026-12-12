@@ -3706,7 +3706,8 @@
       if (q.teaId && recent.teas.indexOf(q.teaId) < 0) recent.teas.push(q.teaId);
       if (q.termId && recent.terms.indexOf(q.termId) < 0) recent.terms.push(q.termId);
     });
-    if (recent.teas.length > 80) recent.teas.splice(0, recent.teas.length - 80);
+    /* 품종이 515종으로 늘어 최근 회피 범위도 넓힙니다 */
+    if (recent.teas.length > 120) recent.teas.splice(0, recent.teas.length - 120);
     if (recent.terms.length > 60) recent.terms.splice(0, recent.terms.length - 60);
     try { localStorage.setItem(EXAM_RECENT_KEY, JSON.stringify(recent)); } catch (e) { /* 무시 */ }
   }
@@ -3795,13 +3796,17 @@
       });
       return best;
     }
+    /* 2026-12-12 CHOI: 잎차가 515종으로 늘었으니 출제 데이터 범위도 넓힙니다.
+       떼루아·이름의 유래는 키워드 문장만 골라내므로, 읽을거리의 다른 섹션과
+       품종 필드까지 출처를 넓혀도 카테고리 성격은 그대로 유지됩니다.
+       (한국어 기준 후보: 떼루아 306→346종, 이름의 유래 104→122종) */
     function examTerroirVal(x) {
       var rd = readingExact(x);
-      return examPickSentence(x, [rd && rd.terroir, x.origin], EXAM_TERR_RE);
+      return examPickSentence(x, [rd && rd.terroir, x.origin, rd && rd.history, rd && rd.story, x.story], EXAM_TERR_RE);
     }
     function examNameVal(x) {
       var rd = readingExact(x);
-      return examPickSentence(x, [x.story, rd && rd.history, rd && rd.story], EXAM_NAME_RE);
+      return examPickSentence(x, [x.story, rd && rd.history, rd && rd.story, x.oneLine, x.origin, rd && rd.terroir], EXAM_NAME_RE);
     }
     function examHistoryVal(x) {
       var rd = readingExact(x);
@@ -3835,9 +3840,9 @@
             return sc;
           }
           return score(a) - score(b);
-        }).slice(0, 70);
+        }).slice(0, 90);
         var distractors = [];
-        examSample(cands, Math.min(24, cands.length)).forEach(function (c) {
+        examSample(cands, Math.min(30, cands.length)).forEach(function (c) {
           if (examMentionsName(c.val, teaNames(c.tea).concat(teaNames(tea)))) return;
           if (distractors.indexOf(c.val) < 0) distractors.push(c.val);
         });
@@ -3856,12 +3861,20 @@
         if (field === "flavor") return x.oneLine || "";
         return "";
       };
-      for (var attempt = 0; attempt < 140; attempt++) {
-        var tea = freshTea();
-        if (!tea) return;
-        if (!val(tea)) continue;
-        /* 정답 설명에 품종명이 들어가면 가리지 않고 다른 차로 바꿉니다 */
-        if (examMentionsName(val(tea), teaNames(tea))) continue;
+      /* 전체 품종에서 후보를 추려 섞은 뒤 차례로 시도합니다.
+         무작위 재시도 횟수 제한 때문에 후보 일부가 영영 안 뽑히는 일이 없습니다.
+         최근 회차에 나온 품종은 뒤로 미룹니다. */
+      var pool = examShuffle(teas.filter(function (x) {
+        return !used[x.id] && val(x) && val(x).length >= 4 &&
+          !examMentionsName(val(x), teaNames(x));
+      }));
+      pool.sort(function (a, b) {
+        var ra = recent.teas.indexOf(a.id) < 0 ? 0 : 1;
+        var rb = recent.teas.indexOf(b.id) < 0 ? 0 : 1;
+        return ra - rb;
+      });
+      for (var attempt = 0; attempt < pool.length; attempt++) {
+        var tea = pool[attempt];
         /* 난이도: 같은 차류·같은 나라권에서, 길이가 비슷한 설명을 오답으로 */
         var cands = teas.filter(function (x) {
           return x.id !== tea.id && val(x) && val(x) !== val(tea);
@@ -3875,8 +3888,8 @@
             return sc;
           }
           return score(a) - score(b);
-        }).slice(0, 70);
-        var picked = examSample(cands, Math.min(24, cands.length));
+        }).slice(0, 90);
+        var picked = examSample(cands, Math.min(30, cands.length));
         var correct = val(tea);
         var distractors = [];
         picked.forEach(function (x) {
@@ -3887,6 +3900,7 @@
         });
         if (correct.length < 4 || distractors.length < 3) continue;
         var made = examChoices(correct, distractors.slice(0, 3));
+        used[tea.id] = 1;
         qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
           choices: made.choices, answer: made.answer, explain: tea.oneLine, teaId: tea.id });
         return;
