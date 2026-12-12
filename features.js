@@ -614,6 +614,15 @@
     return obj.en || obj.ko || normTitle(obj);
   }
 
+  /* 상품명의 모든 언어 표기를 한 줄로 — 스마트렌즈가 영문 포장(Carnation 등)을
+     읽어도 한글 상품명과 대조할 수 있게 합니다 */
+  function allText(obj) {
+    if (obj == null) return "";
+    if (typeof obj === "string") return obj;
+    if (typeof obj === "object") return Object.keys(obj).map(function (k) { return allText(obj[k]); }).join(" ");
+    return String(obj);
+  }
+
   function storeItems() {
     var cok = coupangOK();
     var out = [];
@@ -627,6 +636,7 @@
         paid: it.paid !== false,
         badge: normTitle(it.badge) || (it.kind === "teaware" ? t("store.catTeaware") : t("store.catLeaf")),
         title: normTitle(it.title) || normTitle(it.name),
+        match: allText(it.title) + " " + allText(it.name) + " " + allText(it.badge),
         sub: "",
         price: it.price_krw || null,
         url: cok ? String(it.url) : googleShopUrl(enTitle(it.title)),
@@ -646,6 +656,7 @@
         paid: true,
         badge: t("store.catBag"),
         title: (brand ? brand + " · " : "") + name,
+        match: brand + " " + allText(bag.brand) + " " + allText(bag.name),
         sub: t("bag.brew", { temp: bag.temp, dur: fmtDur(bag.seconds) }),
         price: (aff && aff.price) || null,
         url: cok
@@ -665,6 +676,7 @@
         paid: false,
         badge: normTitle(f.badge),
         title: normTitle(f.title),
+        match: (f.q || "") + " " + allText(f.title),
         sub: "",
         price: null,
         url: cok ? SEARCH + encodeURIComponent(f.q) : googleShopUrl(enTitle(f.title)),
@@ -680,6 +692,7 @@
         paid: true,
         badge: t("store.catMilk"),
         title: normTitle(f.title),
+        match: (f.q || "") + " " + allText(f.title) + " " + allText(f.note),
         sub: normTitle(f.note),
         price: f.price || null,
         url: cok
@@ -1003,10 +1016,23 @@
   function camMatch(texts) {
     var hay = camNorm(texts.join(" "));
     if (!hay) return { teas: [], items: [] };
+    /* 브랜드 영문↔한글 대응 — 영문 포장을 읽어도 한글 상품명과 이어집니다 */
+    var CAM_BRANDS = [
+      ["carnation", "카네이션"], ["tavalon", "타바론"], ["twinings", "트와이닝"],
+      ["taylors", "테일러스"], ["ahmad", "아마드"], ["dilmah", "딜마"],
+      ["lipton", "립톤"], ["osulloc", "오설록"], ["mariage", "마리아주"],
+      ["harney", "하니"], ["lupicia", "루피시아"], ["eilles", "아일레스"],
+      ["yorkshire", "요크셔"], ["nestle", "네슬레"], ["aman", "아만"],
+      ["damtuh", "담터"], ["ssanggye", "쌍계"]
+    ];
+    CAM_BRANDS.forEach(function (pair) {
+      if (hay.indexOf(pair[0]) >= 0 && hay.indexOf(pair[1]) < 0) hay += pair[1];
+      if (hay.indexOf(pair[1]) >= 0 && hay.indexOf(pair[0]) < 0) hay += pair[0];
+    });
     var teaScored = [];
     (D.teas || []).forEach(function (tea) {
       var score = 0;
-      [tea.name, tea.sub].concat(tea.alias || []).forEach(function (n) {
+      [tea.name, tea.sub, tea.rom].concat(tea.alias || []).forEach(function (n) {
         var nn = camNorm(n);
         if (nn.length >= 2 && hay.indexOf(nn) >= 0) score += nn.length >= 4 ? 10 : 6;
       });
@@ -1018,11 +1044,18 @@
     });
     teaScored.sort(function (a, b) { return b.score - a.score; });
     var itemScored = [];
+    /* 흔한 낱말은 단독으로 후보가 되지 않게 제외합니다 */
+    var CAM_STOP = { tea: 1, teas: 1, milk: 1, green: 1, black: 1, organic: 1, premium: 1, bag: 1, bags: 1, the: 1, and: 1, with: 1, for: 1 };
     storeItems().forEach(function (item) {
       var score = 0;
-      String(item.title || "").split(/[\s·]+/).forEach(function (w) {
+      var seen = {};
+      /* 현재 언어 상품명만이 아니라 모든 언어 표기(item.match)와 대조합니다.
+         영문 포장 "Carnation" → 한글 "카네이션 무가당 연유"도 찾아냅니다 */
+      String((item.title || "") + " " + (item.match || "")).split(/[\s·,()\/-]+/).forEach(function (w) {
         var ww = camNorm(w);
-        if (ww.length >= 3 && hay.indexOf(ww) >= 0) score += ww.length >= 5 ? 5 : 3;
+        if (ww.length < 2 || seen[ww] || CAM_STOP[ww] || /^\d+$/.test(ww)) return;
+        seen[ww] = 1;
+        if (hay.indexOf(ww) >= 0) score += ww.length >= 7 ? 6 : ww.length >= 5 ? 5 : ww.length >= 3 ? 3 : 2;
       });
       if (score >= 5) itemScored.push({ item: item, score: score });
     });
@@ -1195,7 +1228,13 @@
         '<button class="lens-btn" type="button" data-lens-register style="margin-top:8px">' +
         esc(t("lens.register")) +
         "</button>";
-    } else {
+    } else if (lensState.cam && lensState.cam.state !== "locked") {
+      /* 사진 인식 결과에서 이미 안내했으므로 문장은 반복하지 않고 등록 버튼만 둡니다 */
+      html +=
+        '<button class="lens-btn primary" type="button" data-lens-register style="margin-top:8px">' +
+        esc(t("lens.register")) +
+        "</button>";
+    } else if (!lensState.cam) {
       html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>";
       html +=
         '<button class="lens-btn primary" type="button" data-lens-register style="margin-top:8px">' +
@@ -1288,9 +1327,10 @@
         ? '<div class="lens-preview"><img src="' +
           esc(lensState.preview) +
           '" alt="" />' +
-          '<span class="lens-empty">' +
-          esc(lensState.busy ? t("lens.reading") : t("lens.result")) +
-          "</span></div>"
+          (lensState.busy
+            ? '<span class="lens-empty">' + esc(t("lens.reading")) + "</span>"
+            : "") +
+          "</div>"
         : "") +
       lensResultHtml() +
       '<p class="lens-note">' +
