@@ -4,12 +4,12 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 539종을 26개 언어로 수록
+   · 계열 9종 · 품종 538종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
 
-  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "vi", "th", "ms", "pt", "pl", "nl", "mn", "fa", "my", "km", "he", "tl"];
+  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "vi", "th", "ms", "pt", "pl", "nl", "mn", "my", "km", "da", "fi", "sv"];
 
   /* 광동어(yue)는 아직 차별 문구를 따로 쓰지 않았습니다. 번체 중국어 문구를 그대로 쓰고,
      없는 항목은 영어까지 내려갑니다(화면이 비지 않게). */
@@ -35,11 +35,11 @@ window.TEAFaiData = (function () {
     pl: ["pl", "en"],
     nl: ["nl", "en"],
     mn: ["mn", "en"],
-    fa: ["fa", "en"],
     my: ["my", "en"],
     km: ["km", "en"],
-    he: ["he", "en"],
-    tl: ["tl", "en"]
+    da: ["da", "en"],
+    fi: ["fi", "en"],
+    sv: ["sv", "en"]
   };
 
   /* 계열 이름은 일본어를 따로 적어 둡니다(차별 설명은 영어로 내려갑니다) */
@@ -3460,17 +3460,17 @@ window.TEAFaiData = (function () {
       ox: 60,
       ko: [
         "동방미인",
-        "빅토리아 여왕이 '동방의 미인'이라 불렀다는 백호우롱 — 매미가 문 잎에서 꿀·복숭아·장미 향과 둥근 단맛이 납니다.",
+        "빅토리아 여왕이 '동방의 미인'이라 불렀다는 백호우롱 — 소록엽선이 문 잎에서 꿀·복숭아·장미 향과 둥근 단맛이 납니다.",
         "60%",
         "150ml에 6g",
         "5~6회",
         "90도에서 1분, 2포 30초, 3포 45초.",
-        "신주·먀오리, 해발 300~800m. 여름에 차잎매미가 물은 잎만 씁니다.",
-        "위조 → 요청 → 살청 → 유념 → 건조. 매미가 물어 상처 난 잎이 산화되며 꿀 향이 생깁니다.",
+        "신주·먀오리, 해발 300~800m. 여름에 소록엽선이 문 잎만 씁니다.",
+        "위조 → 요청 → 살청 → 유념 → 건조. 소록엽선이 물어 상처 난 잎이 산화되며 꿀 향이 생깁니다.",
         "영국 빅토리아 여왕이 이 차를 맛보고 ‘동방의 미인’이라 불렀다는 이야기가 전합니다. 대만에서는 ‘팽풍차(膨風茶)’라고도 합니다.",
         "꿀·잘 익은 복숭아·장미, 둥글고 부드러운 단맛.",
         "과일 타르트와 브리 치즈, 훈제 연어, 꿀을 곁들인 디저트와 잘 어울립니다. 꿀과 잘 익은 복숭아의 단맛이 타르트의 과일 향과 겹치고, 둥근 질감이 연어의 기름기를 부드럽게 감쌉니다. 식초가 강한 드레싱과는 달콤한 향이 부딪힙니다.",
-        "90도에서 1분. 매미 물린 잎은 뜨거운 물에서 향이 더 열립니다.",
+        "90도에서 1분. 소록엽선이 문 잎은 뜨거운 물에서 향이 더 열립니다.",
         "꿀·복숭아 향이 섬세해 밀봉해 서늘하고 어두운 곳에 두고, 여름엔 냉장 후 결로를 피해 꺼냅니다. 개봉 후 몇 달 안에 마시고 싹 섞인 잎과 향을 보고 고르세요."
       ],
       en: [
@@ -10726,86 +10726,6 @@ window.TEAFaiData = (function () {
         "80度泡1分30秒。嫩芽遇熱水容易澀，溫度放低些。",
         "密封放在陰涼乾燥處。香氣清雅，開封後幾個月內喝完。",
         "天尊貢芽 湄潭 貴州 貢茶 嫩芽綠茶",
-      ],
-    },
-    {
-      id: "green-ethiopian-wild",
-      group: "green",
-      alias: ["에티오피아 야생차", "카파 차", "카파 숲 차", "야생림 차"],
-      h: "野",
-      hz: "衣索比亞野生林茶",
-      hs: "埃塞俄比亚野生林茶",
-      rom: "Ethiopian Wild Forest Tea",
-      sub: "Ethiopian Wild Forest Tea",
-      t: 80,
-      tr: "75~85℃",
-      l: "3g",
-      w: "150ml",
-      s: [90, 45, 60],
-      ox: 0,
-      ko: [
-        "에티오피아 야생림 차",
-        "커피의 고향 카파 숲에 자생하는 차나무 잎으로 만든 녹차 — 숲의 풀향과 은은한 단맛이 살아 있는 드문 차입니다.",
-        "0%",
-        "150ml에 3g",
-        "3~4회",
-        "75~85도에서 1분 30초, 두 번째 45초, 세 번째 1분.",
-        "에티오피아 남서부 카파 일대의 산지 숲. 커피나무와 큰 나무들이 우거진 그늘 아래 차나무가 자생하며, 현지 사람들이 잎을 거둬 차로 만듭니다.",
-        "수확한 잎을 빠르게 살청해 산화를 멈추고 가볍게 유념한 뒤 건조합니다. 소규모 생산자마다 덖는 정도가 달라 잎 모양이 고르지 않은 편입니다.",
-        "카파는 야생 커피의 고향으로 알려진 숲이지만, 그 숲에는 차나무도 함께 자라고 있습니다. 오랫동안 현지에서만 마시던 잎이 최근 들어 숲 보전과 지역 소득을 잇는 특산 차로 조금씩 알려지기 시작했습니다. 재배 차밭이 아닌 숲에서 거둔다는 점이 이 차의 정체성입니다.",
-        "맑은 연녹색 수색에 숲 풀과 허브 향, 감귤 껍질 같은 산뜻함이 스칩니다. 떫음은 부드럽고 뒤에 은은한 단맛이 남습니다.",
-        "담백한 빵과 치즈, 가벼운 샐러드, 꿀을 살짝 곁들인 과일과 어울립니다. 숲의 풀향과 부드러운 단맛이 기름기 적은 음식의 맛을 가리지 않고 입안을 정리해 줍니다. 향신료가 강한 음식이나 우유는 이 차의 섬세한 향을 덮어 버립니다.",
-        "75~85도에서 짧게 우리고 잎을 오래 담가 두지 마세요. 물이 너무 뜨거우면 숲 향보다 떫음이 먼저 나옵니다.",
-        "밀봉해 서늘하고 건조한 곳에 두고, 향이 옅어지기 전에 개봉 후 6개월 안에 마시세요.",
-        "에티오피아 야생림 카파 숲 야생차 녹차",
-      ],
-      en: [
-        "Ethiopian Wild Forest Tea",
-        "Green tea from tea trees growing wild in the Kaffa forest, coffee's homeland — a rare cup of forest herbs and quiet sweetness.",
-        "0%",
-        "3 g to 150 ml",
-        "3–4 infusions",
-        "75–85 °C: 1½ minutes, then 45 seconds, then 1 minute.",
-        "The montane forests of Kaffa in south-western Ethiopia, where tea trees grow wild in the shade of coffee and tall canopy trees and local people gather the leaf.",
-        "The picked leaf is quickly heat-fixed to stop oxidation, lightly rolled and dried. Small producers fire it to different degrees, so the leaf is uneven in shape.",
-        "Kaffa is famous as the home of wild coffee, yet tea trees grow in the same forest. Long drunk only locally, the leaf has lately begun to be known as a specialty tea linking forest conservation with local income. Being gathered from forest rather than planted gardens is its identity.",
-        "A clear pale-green liquor with forest herbs and a hint of citrus peel. Astringency is soft, with a gentle sweetness behind it.",
-        "Plain bread and cheese, light salads and fruit with a little honey suit it. Its forest-herb aroma and soft sweetness clear the palate without covering mild food. Strong spices or milk would bury its delicate scent.",
-        "Brew briefly at 75–85 °C and do not leave the leaf soaking. Water that is too hot brings out astringency before the forest aroma.",
-        "Seal and keep cool and dry, and finish within six months of opening before the aroma fades.",
-        "ethiopian wild forest tea kaffa green",
-      ],
-      "zh-CN": [
-        "埃塞俄比亚野生林茶",
-        "用咖啡故乡卡法森林中野生茶树的叶子制成的绿茶——带着森林草香与淡淡甜味的稀有茶。",
-        "0%",
-        "150毫升配3克",
-        "3~4泡",
-        "75~85度泡1分30秒，第二泡45秒，第三泡1分钟。",
-        "埃塞俄比亚西南部卡法一带的山地森林。茶树野生于咖啡树与高大乔木的树荫下，当地人采叶制茶。",
-        "采下的叶子迅速杀青以停止氧化，轻揉后干燥。各小生产者炒制程度不同，叶形不太整齐。",
-        "卡法以野生咖啡的故乡闻名，而同一片森林里也生长着茶树。长期只在当地饮用的叶子，近来开始作为连接森林保护与地方收入的特色茶为人所知。采自森林而非茶园，正是它的身份。",
-        "汤色清澈浅绿，有森林草木与柑橘皮般的清新。涩感柔和，尾后留淡淡甜味。",
-        "清淡的面包与奶酪、轻沙拉、配少许蜂蜜的水果都很合适。森林草香与柔和甜味能清口，又不掩盖清淡食物的味道。香料重的食物或牛奶会盖住它细腻的香气。",
-        "75~85度短泡，不要让叶子久浸。水太烫时涩味会先于森林香出现。",
-        "密封置于阴凉干燥处，开封后六个月内喝完，以免香气变淡。",
-        "埃塞俄比亚 野生林 卡法 森林 野生茶 绿茶",
-      ],
-      "zh-TW": [
-        "衣索比亞野生林茶",
-        "用咖啡故鄉卡法森林中野生茶樹的葉子製成的綠茶——帶著森林草香與淡淡甜味的稀有茶。",
-        "0%",
-        "150毫升配3公克",
-        "3~4泡",
-        "75~85度泡1分30秒，第二泡45秒，第三泡1分钟。",
-        "衣索比亞西南部卡法一帶的山地森林。茶樹野生於咖啡樹與高大喬木的樹蔭下，當地人採葉製茶。",
-        "採下的葉子迅速殺菁以停止氧化，輕揉後乾燥。各小生產者炒製程度不同，葉形不太整齊。",
-        "卡法以野生咖啡的故鄉聞名，而同一片森林裡也生長著茶樹。長期只在當地飲用的葉子，近來開始作為連結森林保護與地方收入的特色茶為人所知。採自森林而非茶園，正是它的身分。",
-        "湯色清澈淺綠，有森林草木與柑橘皮般的清新。澀感柔和，尾後留淡淡甜味。",
-        "清淡的麵包與起司、輕沙拉、配少許蜂蜜的水果都很合適。森林草香與柔和甜味能清口，又不掩蓋清淡食物的味道。香料重的食物或牛奶會蓋住它細膩的香氣。",
-        "75~85度短泡，不要讓葉子久浸。水太燙時澀味會先於森林香出現。",
-        "密封置於陰涼乾燥處，開封後六個月內喝完，以免香氣變淡。",
-        "衣索比亞 野生林 卡法 森林 野生茶 綠茶",
       ],
     },
     {
@@ -28227,7 +28147,6 @@ window.TEAFaiData = (function () {
     "green-kaga-boucha": "t-afternoon t-night a-roast b-light k-grain k-sweet r-clean s-hot s-iced p-meal c-low m-cozy",
     "green-jingshan": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot p-solo w-gongfu c-mid m-calm",
     "green-tianzun-gongya": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot p-dessert p-solo c-mid m-refresh",
-    "green-ethiopian-wild": "t-afternoon a-grass a-herb b-light k-sweet r-clean s-hot p-solo c-mid m-refresh",
     "green-kolkhida": "t-afternoon a-grass a-fruit b-light k-crisp r-clean s-hot p-meal c-mid m-refresh",
     "green-trasen": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert p-solo c-mid m-calm",
     "green-ankang": "t-morning t-afternoon a-grass b-light k-sweet k-crisp r-clean s-hot p-meal c-mid m-refresh",
@@ -28590,7 +28509,6 @@ window.TEAFaiData = (function () {
     "green-kaga-boucha": ["low", 10, 20],
     "green-jingshan": ["mid", 20, 40],
     "green-tianzun-gongya": ["mid", 20, 40],
-    "green-ethiopian-wild": ["mid", 20, 40],
     "green-kolkhida": ["mid", 20, 40],
     "green-trasen": ["mid", 20, 40],
     "green-ankang": ["mid", 20, 40],
@@ -51934,7 +51852,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 539종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 538종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -51955,7 +51873,6 @@ window.TEAFaiData = (function () {
   "green-zijuan-taiwan": {"f": "green-zijuan-taiwan.jpg", "m": "similar", "cr": "Naplee12", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_plantation_Alishan.jpg"},
   "green-zijuan-yunnan": {"f": "green-zijuan-yunnan.jpg", "m": "similar", "cr": "Difference engine", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Kukicha.jpg"},
   "green-tianzun-gongya": {"f": "green-tianzun-gongya.jpg", "m": "similar", "cr": "Gisling", "lic": "CC BY 3.0", "lu": "https://creativecommons.org/licenses/by/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Bihuochun_green_tea.JPG"},
-  "green-ethiopian-wild": {"f": "green-ethiopian-wild.jpg", "m": "similar", "cr": "Rod Waddington", "lic": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_Fields,_Ethiopia_(13306763123).jpg"},
   "green-ankang": {"f": "green-ankang.jpg", "m": "similar", "cr": "Difference engine", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Kukicha.jpg"},
   "green-baojing-huangjin": {"f": "green-baojing-huangjin.jpg", "m": "similar", "cr": "Marie-Lan Nguyen", "lic": "CC BY 2.5", "lu": "https://creativecommons.org/licenses/by/2.5", "pg": "https://commons.wikimedia.org/wiki/File:Maofeng_green_tea.jpg"},
   "green-fenggang": {"f": "green-fenggang.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
@@ -56371,15 +56288,6 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
-  },
-  "green-ethiopian-wild": {
-    "ko": "에티오피아",
-    "en": "Ethiopia",
-    "zh-CN": "埃塞俄比亚",
-    "zh-TW": "衣索比亞",
-    "yue": "衣索比亞",
-    "ja": "エチオピア",
-    "code": "et"
   },
   "green-kolkhida": {
     "ko": "조지아",
