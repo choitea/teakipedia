@@ -1676,7 +1676,10 @@
     uk: "영국 United Kingdom England Britain UK",
     de: "독일 Germany",
     fr: "프랑스 France",
-    bg: "불가리아 Bulgaria 카잔루크 Kazanlak"
+    bg: "불가리아 Bulgaria 카잔루크 Kazanlak",
+    co: "콜롬비아 Colombia 보고타 Bogota",
+    it: "이탈리아 Italy 시칠리아 Sicily 제노바 Genoa",
+    us: "미국 United States America"
   };
 
   function originText(item) {
