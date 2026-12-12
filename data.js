@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 533종을 26개 언어로 수록
+   · 계열 9종 · 품종 534종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28926,6 +28926,7 @@ window.TEAFaiData = (function () {
     "herb-marjoram": ["none", 0, 0],
     "herb-acacia": ["none", 0, 0],
     "herb-edelweiss": ["none", 0, 0],
+    "herb-osmanthus": ["none", 0, 0],
   };
 
   /* ── BEGIN generated: research ── */
@@ -50993,6 +50994,126 @@ window.TEAFaiData = (function () {
     "keep": "密封乾燥保存。務必選栽培且標明食用的花，不要用野生採摘品。",
     "keywords": "雪絨花 雪絨花茶 阿爾卑斯 花茶"
   }
+},
+{
+  "id": "herb-osmanthus",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "桂",
+  "sub": "Osmanthus",
+  "alias": [
+    "목서",
+    "계화",
+    "금목서",
+    "오스만투스차",
+    "계화꽃",
+    "桂花",
+    "Osmanthus"
+  ],
+  "hz": "桂花",
+  "hs": "桂花",
+  "rom": "Osmanthus",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "2g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "originCountryCode": "cn",
+  "x": {
+    "ko": [
+      "가을에 핀 작은 꽃을 따서 그늘에 말리거나 약한 열로 건조합니다. 차잎 없이 꽃만 우려 마시며, 꿀에 절인 계화꿀(桂花蜜)로도 씁니다.",
+      "계화는 중국에서 가을과 풍요를 상징하는 꽃으로, 중추절 무렵의 풍경과 겹쳐집니다. 차잎에 향을 옮긴 계화 우롱과 달리, 이 항목은 꽃 자체를 우려 마시는 대용차입니다."
+    ],
+    "en": [
+      "The tiny autumn flowers are picked and shade-dried or gently heat-dried. They are steeped alone, without tea leaf, and are also preserved in honey as guihua mi.",
+      "In China osmanthus symbolises autumn and abundance, tied to the Mid-Autumn season. Unlike osmanthus oolong, where the scent is transferred to tea leaf, this entry is the blossom itself steeped as a tisane."
+    ],
+    "zh-CN": [
+      "秋季采下细小花朵，阴干或低温烘干。不加茶叶，只泡花本身，也可做成桂花蜜。",
+      "桂花在中国象征秋天与丰饶，与中秋时节相连。不同于把香气窨入茶叶的桂花乌龙，本条目是花本身冲泡的代用茶。"
+    ],
+    "zh-TW": [
+      "秋季採下細小花朵，陰乾或低溫烘乾。不加茶葉，只泡花本身，也可做成桂花蜜。",
+      "桂花在中國象徵秋天與豐饒，與中秋時節相連。不同於把香氣窨入茶葉的桂花烏龍，本條目是花本身沖泡的代用茶。"
+    ]
+  },
+  "ko": {
+    "name": "오스만투스",
+    "oneLine": "금목서(계화) 꽃만 말려 우린 차 — 살구와 복숭아를 닮은 달콤한 꽃 향이 잔에 가득 번집니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 2g (작은술 2개)",
+    "rounds": "3회",
+    "steepBasis": "90도에서 3분 우립니다.",
+    "origin": "중국 남부가 원산인 목서나무의 꽃입니다. 광시 구이린과 저장·후난 등에서 가을에 꽃을 거두며, 한국 남부에서도 금목서가 자랍니다.",
+    "process": "가을에 핀 작은 꽃을 따서 그늘에 말리거나 약한 열로 건조합니다. 차잎 없이 꽃만 우려 마시며, 꿀에 절인 계화꿀(桂花蜜)로도 씁니다.",
+    "story": "계화는 중국에서 가을과 풍요를 상징하는 꽃으로, 중추절 무렵의 풍경과 겹쳐집니다. 차잎에 향을 옮긴 계화 우롱과 달리, 이 항목은 꽃 자체를 우려 마시는 대용차입니다.",
+    "flavor": "살구·복숭아를 닮은 달콤한 꽃 향이 앞에 서고, 맛은 맑고 가볍습니다. 수색은 옅은 황금빛입니다.",
+    "pairing": "담백한 떡, 계화 떡 같은 꽃 디저트, 가벼운 과일과 잘 어울립니다. 꿀을 조금 더하면 향이 둥글어집니다. 향이 진한 음식과는 꽃 향이 묻히니 피하세요.",
+    "brewTip": "물이 너무 뜨거우면 쓴맛이 날 수 있어 90도 안팎이 좋습니다. 꽃이 물에 뜨니 뚜껑을 덮어 향을 가두세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 보관하세요. 식용으로 가공된 꽃만 쓰세요. 관상용 나무의 꽃은 농약이 있을 수 있으니 직접 따서 마시지 마세요. 임신·수유 중이거나 꽃가루 알레르기가 있으면 전문가와 상담하세요.",
+    "keywords": "오스만투스 목서 계화 금목서 계화꽃 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Osmanthus",
+    "oneLine": "Dried osmanthus (guihua) blossom steeped on its own — a sweet apricot-and-peach floral scent fills the cup.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g blossom (2 tsp) to 300 ml",
+    "rounds": "3 infusions",
+    "steepBasis": "Steep at 90 °C for 3 minutes.",
+    "origin": "The blossom of the osmanthus tree, native to southern China. Flowers are gathered in autumn around Guilin in Guangxi and in Zhejiang and Hunan; golden osmanthus also grows in southern Korea.",
+    "process": "The tiny autumn flowers are picked and shade-dried or gently heat-dried. They are steeped alone, without tea leaf, and are also preserved in honey as guihua mi.",
+    "story": "In China osmanthus symbolises autumn and abundance, tied to the Mid-Autumn season. Unlike osmanthus oolong, where the scent is transferred to tea leaf, this entry is the blossom itself steeped as a tisane.",
+    "flavor": "A sweet blossom scent like apricot and peach leads, with a clean, light taste. The liquor is pale gold.",
+    "pairing": "Plain rice cakes, floral desserts such as osmanthus cake, and light fruit suit it well. A little honey rounds the scent. Strongly flavoured food buries the blossom, so avoid it.",
+    "brewTip": "Water that is too hot can bring bitterness, so stay near 90 °C. The blossoms float, so cover the cup to hold the scent.",
+    "keep": "Seal and keep cool and dry. Use only blossom processed for food. Flowers from ornamental trees may carry pesticide, so do not pick and drink them yourself. If pregnant, breastfeeding or allergic to pollen, consult a professional.",
+    "keywords": "osmanthus guihua golden osmanthus flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "桂花",
+    "oneLine": "只用桂花干冲泡的茶——杏子与桃子般的甜美花香盈满杯中。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花2克（约2小勺）",
+    "rounds": "3泡",
+    "steepBasis": "90度冲泡3分钟。",
+    "origin": "桂花树原产于中国南方。广西桂林及浙江、湖南等地在秋季采花，韩国南部也种有金桂。",
+    "process": "秋季采下细小花朵，阴干或低温烘干。不加茶叶，只泡花本身，也可做成桂花蜜。",
+    "story": "桂花在中国象征秋天与丰饶，与中秋时节相连。不同于把香气窨入茶叶的桂花乌龙，本条目是花本身冲泡的代用茶。",
+    "flavor": "杏子、桃子般的甜美花香在前，滋味清爽轻盈，汤色淡金。",
+    "pairing": "与原味年糕、桂花糕等花香甜点和清淡水果很搭配。加一点蜂蜜香气更圆润。浓味食物会掩盖花香，最好避开。",
+    "brewTip": "水太烫会带苦味，90度左右为宜。花会浮在水面，盖上盖子留住香气。",
+    "keep": "密封放阴凉干燥处。只用食用加工的花。观赏树上的花可能有农药，不要自行采摘饮用。怀孕、哺乳或花粉过敏者请咨询专业人士。",
+    "keywords": "桂花 金桂 木樨 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "桂花",
+    "oneLine": "只用桂花乾沖泡的茶——杏子與桃子般的甜美花香盈滿杯中。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花2公克（約2小匙）",
+    "rounds": "3泡",
+    "steepBasis": "90度沖泡3分鐘。",
+    "origin": "桂花樹原產於中國南方。廣西桂林及浙江、湖南等地在秋季採花，韓國南部也種有金桂。",
+    "process": "秋季採下細小花朵，陰乾或低溫烘乾。不加茶葉，只泡花本身，也可做成桂花蜜。",
+    "story": "桂花在中國象徵秋天與豐饒，與中秋時節相連。不同於把香氣窨入茶葉的桂花烏龍，本條目是花本身沖泡的代用茶。",
+    "flavor": "杏子、桃子般的甜美花香在前，滋味清爽輕盈，湯色淡金。",
+    "pairing": "與原味年糕、桂花糕等花香甜點和清淡水果很搭配。加一點蜂蜜香氣更圓潤。濃味食物會掩蓋花香，最好避開。",
+    "brewTip": "水太燙會帶苦味，90度左右為宜。花會浮在水面，蓋上蓋子留住香氣。",
+    "keep": "密封放陰涼乾燥處。只用食用加工的花。觀賞樹上的花可能有農藥，不要自行採摘飲用。懷孕、哺乳或花粉過敏者請諮詢專業人士。",
+    "keywords": "桂花 金桂 木樨 花茶 無咖啡因"
+  }
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -51210,9 +51331,10 @@ window.TEAFaiData = (function () {
   "herb-marjoram": "t-afternoon t-night a-herb a-floral b-light k-sweet r-clean s-hot p-meal c-none m-calm",
   "herb-acacia": "t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
   "herb-edelweiss": "t-afternoon a-floral a-herb b-light k-crisp r-clean s-hot p-solo c-none m-calm",
+  "herb-osmanthus": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 533종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 534종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -51447,6 +51569,7 @@ window.TEAFaiData = (function () {
   "herb-marjoram": {"f": "herb-marjoram.jpg", "m": "exact", "cr": "H. Zell", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Origanum_majorana_001.JPG"},
   "herb-acacia": {"f": "herb-acacia.jpg", "m": "exact", "cr": "Andrey Butko", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Flowers_of_Robinia_pseudoacacia.jpg"},
   "herb-edelweiss": {"f": "herb-edelweiss.jpg", "m": "exact", "cr": "Daniel Schwen", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:CH_Leontopodium_alpinum_1.jpg"},
+  "herb-osmanthus": {"f": "herb-osmanthus.jpg", "m": "exact", "cr": "Laitr Keiows", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans_(orange_flowers).jpg"},
   "green-meitan-cuiya": {
     "f": "green-meitan-cuiya.jpg",
     "m": "family",
@@ -58660,6 +58783,15 @@ window.TEAFaiData = (function () {
     "yue": "瑞士",
     "ja": "スイス",
     "code": "ch"
+  },
+  "herb-osmanthus": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
   },
 };
   /* ── END generated: research ── */
