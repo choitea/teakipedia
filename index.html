@@ -337,6 +337,9 @@
                   aria-label="차 백과 검색"
                   data-i18n-aria="a11y.search"
                 />
+                <button class="guide-lens-btn" type="button" id="guideLensBtn" aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false">
+                  <svg width="20" height="20" aria-hidden="true"><use href="#ic-camera" /></svg>
+                </button>
               </div>
               <label class="field-inline sort-inline">
                 <span data-i18n="sort.label">정렬</span>
@@ -347,6 +350,7 @@
                 <svg class="ic-grid3" width="19" height="19" aria-hidden="true"><use href="#ic-grid3" /></svg>
               </button>
             </div>
+            <div id="guideLensMount"></div>
             <!-- 계열 버튼은 가로 스크롤 없이 여러 줄로 한눈에 보입니다 -->
             <div class="chip-row wrap" id="filterChips" role="group" aria-label="차류 필터" data-i18n-aria="a11y.filter"></div>
           </div>

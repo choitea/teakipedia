@@ -866,32 +866,32 @@
      키가 아직 없으면 함수가 not_configured를 돌려주고 "준비 중" 안내가
      나오며, 바코드 인식은 그대로 동작합니다. */
   var CAM_I18N = {
-    ko:{prep:"사진 인식은 준비 중이에요. 바코드가 있는 제품은 지금도 찾을 수 있어요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 다우 회원 하루 10회, 다실 회원 20회, 다원 회원 30회까지 쓸 수 있어요.",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
-    en:{prep:"Photo recognition is being prepared. Products with a barcode can still be found now.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Tea Friend 10/day, Tea House 20/day, Maker 30/day.",ocr:"Text read from the photo",cand:"Is this the tea?"},
-    "zh-CN":{prep:"照片识别正在准备中。带条形码的产品现在也可以查找。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：个人会员每天10次，茶馆会员20次，制茶会员30次。",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
-    "zh-TW":{prep:"照片辨識正在準備中。帶條碼的產品現在也可以查找。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：個人會員每天10次，茶館會員20次，製茶會員30次。",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
-    ja:{prep:"写真認識は準備中です。バーコードのある商品は今でも探せます。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は個人会員1日10回、茶館会員20回、メーカー会員30回まで使えます。",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
-    yue:{prep:"相片辨識準備緊。有條碼嘅產品而家都搵到。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：個人會員每日10次，茶館會員20次，製茶會員30次。",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
-    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है। बारकोड वाले उत्पाद अभी भी खोजे जा सकते हैं।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: व्यक्तिगत सदस्य 10/दिन, चायघर सदस्य 20/दिन, निर्माता सदस्य 30/दिन।",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
-    th:{prep:"การจดจำภาพกำลังเตรียมอยู่ สินค้าที่มีบาร์โค้ดยังค้นหาได้ตอนนี้",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกส่วนบุคคล 10 ครั้ง/วัน สมาชิกร้านชา 20 ครั้ง/วัน สมาชิกผู้ผลิต 30 ครั้ง/วัน",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
-    vi:{prep:"Nhận diện ảnh đang được chuẩn bị. Sản phẩm có mã vạch vẫn tìm được ngay bây giờ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên cá nhân 10 lần/ngày, thành viên quán trà 20 lần/ngày, thành viên nhà sản xuất 30 lần/ngày.",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
-    ar:{prep:"التعرف على الصور قيد التحضير. يمكن العثور على المنتجات ذات الرمز الشريطي الآن.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو الشخصي 10 مرات يوميًا، عضو بيت الشاي 20 مرة، عضو الصانع 30 مرة.",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
-    ind:{prep:"Pengenalan foto sedang disiapkan. Produk dengan kode batang tetap bisa ditemukan sekarang.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota personal 10 kali/hari, anggota kedai teh 20 kali/hari, anggota produsen 30 kali/hari.",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
-    tur:{prep:"Fotoğraf tanıma hazırlanıyor. Barkodlu ürünler şimdiden bulunabilir.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: kişisel üye günde 10, çay evi üyesi 20, üretici üye 30.",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
-    es:{prep:"El reconocimiento de fotos se está preparando. Los productos con código de barras ya se pueden encontrar.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro personal 10/día, casa de té 20/día, productor 30/día.",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
-    fr:{prep:"La reconnaissance photo est en préparation. Les produits avec code-barres sont déjà trouvables.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre personnel 10/jour, maison de thé 20/jour, producteur 30/jour.",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
-    ms:{prep:"Pengecaman foto sedang disediakan. Produk dengan kod bar masih boleh dicari sekarang.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli peribadi 10 kali/hari, ahli rumah teh 20 kali/hari, ahli pengeluar 30 kali/hari.",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
-    de:{prep:"Die Fotoerkennung wird vorbereitet. Produkte mit Barcode lassen sich schon jetzt finden.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: persönliches Mitglied 10/Tag, Teehaus-Mitglied 20/Tag, Hersteller-Mitglied 30/Tag.",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
-    ru:{prep:"Распознавание по фото готовится. Товары со штрихкодом уже можно найти.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: личный участник — 10 раз в день, чайный дом — 20, производитель — 30.",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
-    pt:{prep:"O reconhecimento de fotos está sendo preparado. Produtos com código de barras já podem ser encontrados.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro pessoal 10/dia, casa de chá 20/dia, produtor 30/dia.",ocr:"Texto lido da foto",cand:"É este chá?"},
-    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek osobisty 10 dziennie, herbaciarnia 20 dziennie, producent 30 dziennie.",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
-    nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: persoonlijk lid 10 per dag, theehuis-lid 20 per dag, producent-lid 30 per dag.",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
-    mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: хувийн гишүүн өдөрт 10, цайны газар 20, үйлдвэрлэгч 30.",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
-    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- ကိုယ်ပိုင်အသင်းဝင် တစ်နေ့ ၁၀ ကြိမ်၊ လက်ဖက်ရည်ဆိုင် အသင်းဝင် ၂၀ ကြိမ်၊ ထုတ်လုပ်သူ အသင်းဝင် ၃၀ ကြိမ်။",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
-    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកផ្ទាល់ខ្លួន ១០ ដង/ថ្ងៃ ហាងតែ ២០ ដង/ថ្ងៃ អ្នកផលិត ៣០ ដង/ថ្ងៃ។",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
-    da:{prep:"Fotogenkendelse er under forberedelse. Produkter med stregkode kan stadig findes nu.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: personligt medlem 10/dag, tehus-medlem 20/dag, producent-medlem 30/dag.",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
-    fi:{prep:"Kuvantunnistus on valmisteilla. Viivakoodilliset tuotteet löytyvät jo nyt.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: henkilöjäsen 10/päivä, teehuonejäsen 20/päivä, valmistajajäsen 30/päivä.",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
-    sv:{prep:"Fotigenkänning förbereds. Produkter med streckkod kan fortfarande hittas nu.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: personlig medlem 10/dag, tehusmedlem 20/dag, tillverkarmedlem 30/dag.",ocr:"Text läst från fotot",cand:"Är det detta te?"}
+    ko:{prep:"사진 인식은 준비 중이에요. 바코드가 있는 제품은 지금도 찾을 수 있어요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 다우 회원 하루 10회, 다실 회원 20회, 다원 회원 30회까지 쓸 수 있어요.",remain:"오늘 남은 횟수: {n}회",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
+    en:{prep:"Photo recognition is being prepared. Products with a barcode can still be found now.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Tea Friend 10/day, Tea House 20/day, Maker 30/day.",remain:"Remaining today: {n}",ocr:"Text read from the photo",cand:"Is this the tea?"},
+    "zh-CN":{prep:"照片识别正在准备中。带条形码的产品现在也可以查找。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：个人会员每天10次，茶馆会员20次，制茶会员30次。",remain:"今天剩余次数：{n}次",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
+    "zh-TW":{prep:"照片辨識正在準備中。帶條碼的產品現在也可以查找。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：個人會員每天10次，茶館會員20次，製茶會員30次。",remain:"今天剩餘次數：{n}次",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
+    ja:{prep:"写真認識は準備中です。バーコードのある商品は今でも探せます。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は個人会員1日10回、茶館会員20回、メーカー会員30回まで使えます。",remain:"本日の残り回数：{n}回",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
+    yue:{prep:"相片辨識準備緊。有條碼嘅產品而家都搵到。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：個人會員每日10次，茶館會員20次，製茶會員30次。",remain:"今日剩餘次數：{n}次",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
+    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है। बारकोड वाले उत्पाद अभी भी खोजे जा सकते हैं।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: व्यक्तिगत सदस्य 10/दिन, चायघर सदस्य 20/दिन, निर्माता सदस्य 30/दिन।",remain:"आज शेष: {n} बार",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
+    th:{prep:"การจดจำภาพกำลังเตรียมอยู่ สินค้าที่มีบาร์โค้ดยังค้นหาได้ตอนนี้",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกส่วนบุคคล 10 ครั้ง/วัน สมาชิกร้านชา 20 ครั้ง/วัน สมาชิกผู้ผลิต 30 ครั้ง/วัน",remain:"เหลือวันนี้: {n} ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
+    vi:{prep:"Nhận diện ảnh đang được chuẩn bị. Sản phẩm có mã vạch vẫn tìm được ngay bây giờ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên cá nhân 10 lần/ngày, thành viên quán trà 20 lần/ngày, thành viên nhà sản xuất 30 lần/ngày.",remain:"Còn lại hôm nay: {n} lần",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
+    ar:{prep:"التعرف على الصور قيد التحضير. يمكن العثور على المنتجات ذات الرمز الشريطي الآن.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو الشخصي 10 مرات يوميًا، عضو بيت الشاي 20 مرة، عضو الصانع 30 مرة.",remain:"المتبقي اليوم: {n} مرة",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
+    ind:{prep:"Pengenalan foto sedang disiapkan. Produk dengan kode batang tetap bisa ditemukan sekarang.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota personal 10 kali/hari, anggota kedai teh 20 kali/hari, anggota produsen 30 kali/hari.",remain:"Sisa hari ini: {n} kali",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
+    tur:{prep:"Fotoğraf tanıma hazırlanıyor. Barkodlu ürünler şimdiden bulunabilir.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: kişisel üye günde 10, çay evi üyesi 20, üretici üye 30.",remain:"Bugün kalan: {n} hak",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
+    es:{prep:"El reconocimiento de fotos se está preparando. Los productos con código de barras ya se pueden encontrar.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro personal 10/día, casa de té 20/día, productor 30/día.",remain:"Restantes hoy: {n}",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
+    fr:{prep:"La reconnaissance photo est en préparation. Les produits avec code-barres sont déjà trouvables.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre personnel 10/jour, maison de thé 20/jour, producteur 30/jour.",remain:"Restant aujourd'hui : {n}",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
+    ms:{prep:"Pengecaman foto sedang disediakan. Produk dengan kod bar masih boleh dicari sekarang.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli peribadi 10 kali/hari, ahli rumah teh 20 kali/hari, ahli pengeluar 30 kali/hari.",remain:"Baki hari ini: {n} kali",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
+    de:{prep:"Die Fotoerkennung wird vorbereitet. Produkte mit Barcode lassen sich schon jetzt finden.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: persönliches Mitglied 10/Tag, Teehaus-Mitglied 20/Tag, Hersteller-Mitglied 30/Tag.",remain:"Heute übrig: {n}",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
+    ru:{prep:"Распознавание по фото готовится. Товары со штрихкодом уже можно найти.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: личный участник — 10 раз в день, чайный дом — 20, производитель — 30.",remain:"Осталось сегодня: {n}",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
+    pt:{prep:"O reconhecimento de fotos está sendo preparado. Produtos com código de barras já podem ser encontrados.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro pessoal 10/dia, casa de chá 20/dia, produtor 30/dia.",remain:"Restantes hoje: {n}",ocr:"Texto lido da foto",cand:"É este chá?"},
+    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek osobisty 10 dziennie, herbaciarnia 20 dziennie, producent 30 dziennie.",remain:"Pozostało dziś: {n}",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
+    nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: persoonlijk lid 10 per dag, theehuis-lid 20 per dag, producent-lid 30 per dag.",remain:"Vandaag over: {n}",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
+    mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: хувийн гишүүн өдөрт 10, цайны газар 20, үйлдвэрлэгч 30.",remain:"Өнөөдөр үлдсэн: {n}",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
+    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- ကိုယ်ပိုင်အသင်းဝင် တစ်နေ့ ၁၀ ကြိမ်၊ လက်ဖက်ရည်ဆိုင် အသင်းဝင် ၂၀ ကြိမ်၊ ထုတ်လုပ်သူ အသင်းဝင် ၃၀ ကြိမ်။",remain:"ယနေ့ ကျန်ရှိသည်: {n} ကြိမ်",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
+    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកផ្ទាល់ខ្លួន ១០ ដង/ថ្ងៃ ហាងតែ ២០ ដង/ថ្ងៃ អ្នកផលិត ៣០ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
+    da:{prep:"Fotogenkendelse er under forberedelse. Produkter med stregkode kan stadig findes nu.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: personligt medlem 10/dag, tehus-medlem 20/dag, producent-medlem 30/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
+    fi:{prep:"Kuvantunnistus on valmisteilla. Viivakoodilliset tuotteet löytyvät jo nyt.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: henkilöjäsen 10/päivä, teehuonejäsen 20/päivä, valmistajajäsen 30/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
+    sv:{prep:"Fotigenkänning förbereds. Produkter med streckkod kan fortfarande hittas nu.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: personlig medlem 10/dag, tehusmedlem 20/dag, tillverkarmedlem 30/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"}
   };
   /* 사진 인식 잠금 안내 — 개인 회원(다우)부터, 바코드는 무료 유지 */
   var CAM_LOCK_I18N = {
@@ -967,9 +967,18 @@
       '<button class="btn btn-dark" type="button" data-member-plans>' +
       esc(t("member.commPlansBtn")) + "</button></div>";
   }
-  function camT(key) {
+  function camT(key, vars) {
     var pack = CAM_I18N[lang()] || CAM_I18N.en;
-    return pack[key] || CAM_I18N.en[key] || key;
+    var text = pack[key] || CAM_I18N.en[key] || key;
+    if (vars) {
+      Object.keys(vars).forEach(function (k) {
+        text = text.replace("{" + k + "}", String(vars[k]));
+      });
+    }
+    return text;
+  }
+  function camRemaining() {
+    return Math.max(0, camLimit() - camUsage().count);
   }
   var CAM_USAGE_KEY = "teafai.camUsage.v1";
   function camLimit() { /* 등급별 하루 제한 — 다우 10회·다실 20회·다원 30회 */
@@ -1082,7 +1091,7 @@
   }
 
   /* ---------------- 스마트렌즈 ---------------- */
-  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false, cam: null };
+  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false, cam: null, guideOpen: false };
 
   function bagHits(q) {
     var needle = String(q || "").trim().toLowerCase();
@@ -1205,21 +1214,21 @@
       })
       .join("");
     return (
-      '<form class="lens-form" id="lensForm" autocomplete="off">' +
-      '<div class="field"><label for="lensName">' +
+      '<form class="lens-form" autocomplete="off">' +
+      '<div class="field"><label>' +
       esc(t("lens.regName")) +
-      '</label><input id="lensName" type="text" maxlength="60" required /></div>' +
-      '<div class="field"><label for="lensBrand">' +
+      '</label><input class="lens-name" type="text" maxlength="60" required /></div>' +
+      '<div class="field"><label>' +
       esc(t("lens.regBrand")) +
-      '</label><input id="lensBrand" type="text" maxlength="40" /></div>' +
-      '<div class="field"><label for="lensType">' +
+      '</label><input class="lens-brand" type="text" maxlength="40" /></div>' +
+      '<div class="field"><label>' +
       esc(t("lens.regType")) +
-      '</label><select id="lensType">' +
+      '</label><select class="lens-type">' +
       opts +
       "</select></div>" +
-      '<div class="field"><label for="lensNote">' +
+      '<div class="field"><label>' +
       esc(t("lens.regNote")) +
-      '</label><textarea id="lensNote" maxlength="200"></textarea></div>' +
+      '</label><textarea class="lens-note-input" maxlength="200"></textarea></div>' +
       '<button class="lens-btn primary" type="submit">' +
       esc(t("lens.regSubmit")) +
       "</button></form>"
@@ -1227,7 +1236,20 @@
   }
 
   function renderLens() {
-    var mount = $("#lensMount");
+    var btn = $("#guideLensBtn");
+    if (btn) {
+      btn.title = t("lens.title");
+      btn.setAttribute("aria-expanded", lensState.guideOpen ? "true" : "false");
+    }
+    renderLensInto($("#lensMount"));
+    var guideMount = $("#guideLensMount");
+    if (guideMount) {
+      if (lensState.guideOpen) renderLensInto(guideMount);
+      else guideMount.innerHTML = "";
+    }
+  }
+
+  function renderLensInto(mount) {
     if (!mount) return;
     mount.innerHTML =
       '<div class="lens-card">' +
@@ -1241,11 +1263,16 @@
       '<div class="lens-actions">' +
       '<label class="lens-btn primary"><svg width="14" height="14"><use href="#ic-camera"/></svg>' +
       esc(t("lens.shoot")) +
-      '<input type="file" accept="image/*" capture="environment" id="lensCamera" /></label>' +
+      '<input type="file" accept="image/*" capture="environment" class="lens-camera-input" /></label>' +
       '<label class="lens-btn"><svg width="14" height="14"><use href="#ic-bag"/></svg>' +
       esc(t("lens.pick")) +
-      '<input type="file" accept="image/*" id="lensFile" /></label>' +
+      '<input type="file" accept="image/*" class="lens-file-input" /></label>' +
       "</div>" +
+      (rank() >= 1
+        ? '<p class="lens-note lens-remaining">' +
+          esc(camT("remain", { n: camRemaining() })) +
+          "</p>"
+        : "") +
       (lensState.preview
         ? '<div class="lens-preview"><img src="' +
           esc(lensState.preview) +
@@ -1263,8 +1290,8 @@
       "</p>" +
       "</div>";
 
-    ["#lensCamera", "#lensFile"].forEach(function (sel) {
-      var input = $(sel);
+    [".lens-camera-input", ".lens-file-input"].forEach(function (sel) {
+      var input = $(sel, mount);
       if (input) {
         input.addEventListener("change", function () {
           var file = input.files && input.files[0];
@@ -1284,7 +1311,7 @@
         if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"));
       });
     });
-    var form = $("#lensForm");
+    var form = $(".lens-form", mount);
     if (form) form.addEventListener("submit", submitLensProduct);
   }
 
@@ -1344,15 +1371,16 @@
 
   function submitLensProduct(e) {
     e.preventDefault();
-    var nameEl = $("#lensName");
+    var formEl = e.target;
+    var nameEl = $(".lens-name", formEl);
     var name = nameEl ? nameEl.value.trim() : "";
     if (!name) {
       if (nameEl) nameEl.focus();
       return;
     }
-    var brandEl = $("#lensBrand");
-    var typeEl = $("#lensType");
-    var noteEl = $("#lensNote");
+    var brandEl = $(".lens-brand", formEl);
+    var typeEl = $(".lens-type", formEl);
+    var noteEl = $(".lens-note-input", formEl);
     var entry = {
       id: "tb" + Date.now().toString(36),
       name: name.slice(0, 60),
@@ -2505,6 +2533,13 @@
         storeState.q = storeInput.value;
         storeState.bagId = null;
         renderStore();
+      });
+    }
+    var guideLensBtn = $("#guideLensBtn");
+    if (guideLensBtn) {
+      guideLensBtn.addEventListener("click", function () {
+        lensState.guideOpen = !lensState.guideOpen;
+        renderLens();
       });
     }
     renderStore();

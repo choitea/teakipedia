@@ -7713,3 +7713,24 @@ h3 {
   flex: 1 1 100%;
   box-sizing: border-box;
 }
+
+/* 차 백과 검색창 안 스마트렌즈 버튼 (2026-12-12) */
+.guide-lens-btn {
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  margin-right: -6px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-soft);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.guide-lens-btn svg { width: 20px; height: 20px; }
+.guide-lens-btn:hover { color: var(--ink); background: var(--paper); }
+.guide-lens-btn:active { transform: scale(0.96); }
+.guide-lens-btn[aria-expanded="true"] { color: var(--ink); background: var(--paper); }
+#guideLensMount .lens-card { margin-bottom: 12px; }
+.lens-remaining { font-weight: 700; color: var(--ink-soft); }
