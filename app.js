@@ -2540,7 +2540,6 @@
 
   /* 내 기록 통계 · 월간 리캡 · 향미 분포 */
   function recordsStatsHtml(notes) {
-    if (!notes.length) return "";
     var now = new Date();
     var monthNotes = notes.filter(function (n) {
       var d = new Date(recordTs(n));
@@ -2588,21 +2587,24 @@
       return '<div class="stat-row"><span>' + esc(label) + "</span><b>" + esc(value) + "</b></div>";
     }
     var html = '<div class="records-stats"><h2>' + esc(t("stats.title")) + "</h2>";
-    html += row(t("stats.month"), t("records.count", { n: monthNotes.length }));
-    html += row(t("stats.monthTop"), monthTop ? teaName(monthTop.key) + " · " + t("stats.times", { n: monthTop.n }) : t("stats.none"));
-    html += row(t("stats.topTea"), topTea ? teaName(topTea.key) + " · " + t("stats.times", { n: topTea.n }) : t("stats.none"));
-    html += row(t("stats.topGroup"), topGroup ? groupName + " · " + t("stats.times", { n: topGroup.n }) : t("stats.none"));
-    html += row(t("stats.best"), bestRec ? (teaName(bestRec.teaId) || bestRec.name || "") + " · " + starsMark(Number(bestRec.rating)) : t("stats.none"));
+    if (notes.length) {
+      html += row(t("stats.month"), t("records.count", { n: monthNotes.length }));
+      html += row(t("stats.monthTop"), monthTop ? teaName(monthTop.key) + " · " + t("stats.times", { n: monthTop.n }) : t("stats.none"));
+      html += row(t("stats.topTea"), topTea ? teaName(topTea.key) + " · " + t("stats.times", { n: topTea.n }) : t("stats.none"));
+      html += row(t("stats.topGroup"), topGroup ? groupName + " · " + t("stats.times", { n: topGroup.n }) : t("stats.none"));
+      html += row(t("stats.best"), bestRec ? (teaName(bestRec.teaId) || bestRec.name || "") + " · " + starsMark(Number(bestRec.rating)) : t("stats.none"));
+    }
+    /* 향미 태그 8개는 고른 기록이 없어도 항상 보여 줍니다.
+       안 그러면 태그 자체가 없는 것처럼 보입니다. */
     html += '<div class="stat-flavor"><span class="stat-flavor-title">' + esc(t("stats.flavorDist")) + "</span>";
+    FLAVOR_TAGS.forEach(function (f) {
+      var c = flavorCounts[f] || 0;
+      html += '<div class="flavor-bar"><span>' + esc(t("flavor." + f)) + '</span>' +
+        '<div class="flavor-track"><div class="flavor-fill" style="width:' +
+        Math.round((c / flavorMax) * 100) + '%"></div></div><b>' + c + "</b></div>";
+    });
     if (!flavorTotal) {
-      html += '<p class="stat-none">' + esc(t("stats.none")) + "</p>";
-    } else {
-      FLAVOR_TAGS.forEach(function (f) {
-        var c = flavorCounts[f] || 0;
-        html += '<div class="flavor-bar"><span>' + esc(t("flavor." + f)) + '</span>' +
-          '<div class="flavor-track"><div class="flavor-fill" style="width:' +
-          Math.round((c / flavorMax) * 100) + '%"></div></div><b>' + c + "</b></div>";
-      });
+      html += '<p class="stat-none">' + esc(t("stats.flavorHint")) + "</p>";
     }
     html += "</div></div>";
     return html;

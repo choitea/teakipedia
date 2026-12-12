@@ -20811,7 +20811,36 @@ window.TEAFaiI18N = (function () {
     "tl": {"flavor.roast": "Aroma ng butil", "flavor.sweet": "Tamis"}
   };
   var YUE35 = {"flavor.roast": "穀物香", "flavor.sweet": "甘甜"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62];
+  /* ── 2026-12-12 V63: 향미 분포 빈 상태 안내 26개 언어. 태그 8개는 기록이 없어도 항상 표시 ── */
+  var V63 = {
+    "ko": {"stats.flavorHint": "기록할 때 향미 태그를 골라 보세요. 고른 태그가 여기에 모입니다."},
+    "en": {"stats.flavorHint": "Pick flavor tags when you record a tea. Your picks will gather here."},
+    "zh-CN": {"stats.flavorHint": "记录时选一选风味标签，选过的标签会汇集到这里。"},
+    "zh-TW": {"stats.flavorHint": "記錄時選一選風味標籤，選過的標籤會匯集到這裡。"},
+    "ja": {"stats.flavorHint": "記録するときに風味タグを選んでみてください。選んだタグがここに集まります。"},
+    "hi": {"stats.flavorHint": "रिकॉर्ड करते समय स्वाद टैग चुनिए। चुने गए टैग यहाँ इकट्ठा होंगे।"},
+    "es": {"stats.flavorHint": "Elige etiquetas de sabor al registrar. Tus elecciones se reunirán aquí."},
+    "ar": {"stats.flavorHint": "اختر وسوم النكهة عند التسجيل. ستتجمع اختياراتك هنا."},
+    "fr": {"stats.flavorHint": "Choisissez des étiquettes de saveur en enregistrant. Vos choix se rassembleront ici."},
+    "ru": {"stats.flavorHint": "Выбирайте теги вкуса при записи. Выбранные теги соберутся здесь."},
+    "ind": {"stats.flavorHint": "Pilih tag rasa saat mencatat. Pilihanmu akan terkumpul di sini."},
+    "de": {"stats.flavorHint": "Wählen Sie beim Eintragen Geschmacks-Tags. Ihre Auswahl sammelt sich hier."},
+    "tur": {"stats.flavorHint": "Kaydederken lezzet etiketleri seçin. Seçimleriniz burada toplanır."},
+    "vi": {"stats.flavorHint": "Hãy chọn thẻ hương vị khi ghi chép. Lựa chọn của bạn sẽ tụ lại ở đây."},
+    "th": {"stats.flavorHint": "เลือกแท็กรสชาติเมื่อบันทึก แท็กที่เลือกจะมารวมกันที่นี่"},
+    "ms": {"stats.flavorHint": "Pilih tag perisa semasa merekod. Pilihan anda akan terkumpul di sini."},
+    "pt": {"stats.flavorHint": "Escolha etiquetas de sabor ao registrar. Suas escolhas se reunirão aqui."},
+    "pl": {"stats.flavorHint": "Wybieraj tagi smaku podczas zapisywania. Twoje wybory zbiorą się tutaj."},
+    "nl": {"stats.flavorHint": "Kies smaaktags bij het vastleggen. Je keuzes verzamelen zich hier."},
+    "mn": {"stats.flavorHint": "Тэмдэглэхдээ амтны шошго сонгоорой. Сонгосон шошго энд цугларна."},
+    "fa": {"stats.flavorHint": "هنگام ثبت، برچسب‌های طعم را انتخاب کنید. انتخاب‌های شما اینجا جمع می‌شود."},
+    "my": {"stats.flavorHint": "မှတ်တမ်းတင်တဲ့အခါ အရသာ tag တွေ ရွေးပါ။ ရွေးထားတာတွေ ဒီမှာ စုလာပါလိမ့်မယ်။"},
+    "km": {"stats.flavorHint": "ជ្រើសរើសស្លាករសជាតិនៅពេលកត់ត្រា។ ជម្រើសរបស់អ្នកនឹងប្រមូលនៅទីនេះ។"},
+    "he": {"stats.flavorHint": "בחרו תגיות טעם בעת הרישום. הבחירות שלכם יתאספו כאן."},
+    "tl": {"stats.flavorHint": "Pumili ng mga tag ng lasa kapag nagtatala. Maiipon dito ang mga pinili mo."}
+  };
+  var YUE36 = {"stats.flavorHint": "記錄嗰陣揀下風味標籤，揀過嘅標籤會匯集喺呢度。"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20860,6 +20889,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE33) merged[k] = YUE33[k];
       for (k in YUE34) merged[k] = YUE34[k];
       for (k in YUE35) merged[k] = YUE35[k];
+      for (k in YUE36) merged[k] = YUE36[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
