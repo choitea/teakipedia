@@ -6454,7 +6454,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-ssanghwa",
       group: "everyday",
-      alias: ["쌍화차"],
+      alias: ["쌍화"],
       h: "雙",
       hz: "雙和茶",
       hs: "双和茶",
@@ -6462,7 +6462,7 @@ window.TEAFaiData = (function () {
       sub: "Ssanghwa Tea",
       ox: 0,
       ko: [
-        "쌍화",
+        "쌍화차",
         "백작약·숙지황·황기·당귀 등 아홉 약재를 달인 전통 한방차 — 약재의 쓴맛과 단맛이 깊고 묵직하게 어우러집니다.",
         "무산화 · 카페인 없음",
         "한 팩(200ml)을 그대로",
@@ -50118,7 +50118,7 @@ window.TEAFaiData = (function () {
   "etc-cascara": {"f": "etc-cascara.jpg", "m": "exact", "cr": "Raimond Spekking", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Cascara,_Coffee_cherry_tea-6447.jpg"},
   "herb-dandelion": {"f": "herb-dandelion.jpg", "m": "exact", "cr": "Fumikas Sagisavas", "lic": "CC0", "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "pg": "https://commons.wikimedia.org/wiki/File:Dandelion_leaf_tea.jpg"},
   "herb-mogwa": {"f": "herb-mogwa.jpg", "m": "exact", "cr": "abex", "lic": "CC BY-SA 2.0", "lu": "https://creativecommons.org/licenses/by-sa/2.0", "pg": "https://commons.wikimedia.org/wiki/File:Korean.tea-Mogwacha-01.jpg"},
-  "herb-pine": {"f": "herb-pine.jpg", "m": "exact", "cr": "진득한 치즈케익 한입에 행복해하는 단순한 mukdori mukdori", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Sollip-cha.jpg"},
+  "herb-pine": {"f": "herb-pine.jpg", "m": "exact", "cr": "Z3lvs", "lic": "CC0 1.0", "lu": "https://creativecommons.org/publicdomain/zero/1.0", "pg": "https://commons.wikimedia.org/wiki/File:Pine_needles_and_branch_close-up,_Lan_Su_Chinese_Garden.jpg"},
   "green-karigane": {"f": "green-karigane.jpg", "m": "exact", "cr": "Rama", "lic": "CC BY-SA 2.0 fr", "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en", "pg": "https://commons.wikimedia.org/wiki/File:The-IMG_0016.jpg"},
   "dark-batabata": {"f": "dark-batabata.jpg", "m": "exact", "cr": "百姓天国", "lic": "CC0", "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "pg": "https://commons.wikimedia.org/wiki/File:%E3%83%90%E3%82%BF%E3%83%90%E3%82%BF%E8%8C%B6%EF%BC%88%E7%B3%B8%E9%AD%9A%E5%B7%9D%EF%BC%89.jpg"},
   "green-sayama": {"f": "green-sayama.jpg", "m": "family", "cr": "Tokorokoko", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Sayama-cha_Tokorozawa_tea_field_09.jpg"},
