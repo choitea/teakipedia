@@ -2001,7 +2001,9 @@
           '</label><input id="upShopHours" type="text" maxlength="120" placeholder="11:00-21:00" /></div>' +
           '<div class="field"><label for="upShopMenu">' +
           esc(t("upload.shopMenu")) +
-          '</label><textarea id="upShopMenu" maxlength="600"></textarea></div>' +
+          '</label><textarea id="upShopMenu" maxlength="600"></textarea><p class="field-hint">' +
+          esc(t("upload.shopMenuHint")) +
+          "</p></div>" +
           '<div class="field"><label for="upShopContact">' +
           esc(t("upload.shopContact")) +
           '</label><input id="upShopContact" type="text" maxlength="80" /></div>' +
@@ -2268,7 +2270,13 @@
       address: ($("#upShopAddress") ? $("#upShopAddress").value.trim() : "").slice(0, 200),
       place: ($("#upShopPlace") ? $("#upShopPlace").value.trim() : "").slice(0, 200),
       hours: ($("#upShopHours") ? $("#upShopHours").value.trim() : "").slice(0, 120),
-      menu: ($("#upShopMenu") ? $("#upShopMenu").value.trim() : "").slice(0, 600),
+      menu: ($("#upShopMenu") ? $("#upShopMenu").value.trim() : "")
+        .split(/\r?\n/)
+        .map(function (line) { return line.trim(); })
+        .filter(Boolean)
+        .slice(0, 10)
+        .join("\n")
+        .slice(0, 600),
       contact: ($("#upShopContact") ? $("#upShopContact").value.trim() : "").slice(0, 80),
       photos: [],
       plan: memberState().plan,

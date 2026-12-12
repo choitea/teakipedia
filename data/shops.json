@@ -232,6 +232,30 @@
     },
     {
      "name": {
+      "ko": "마카오 레몬 커피",
+      "en": "Macau lemon coffee",
+      "zh-CN": "澳门柠檬咖啡",
+      "zh-TW": "澳門檸檬咖啡",
+      "ja": "マカオレモンコーヒー",
+      "yue": "澳門檸檬咖啡",
+      "hi": "मकाऊ लेमन कॉफ़ी",
+      "th": "กาแฟมะนาวมาเก๊า",
+      "vi": "Cà phê chanh Ma Cao",
+      "ar": "قهوة الليمون على طريقة ماكاو",
+      "ind": "Kopi lemon Makau",
+      "tur": "Makao limonlu kahvesi",
+      "es": "Café con limón de Macao",
+      "fr": "Café citron de Macao",
+      "ms": "Kopi lemon Makau",
+      "ru": "Лимонный кофе по-макаоскому",
+      "de": "Macao-Zitronenkaffee"
+     },
+     "price": 4500,
+     "signature": false,
+     "teaId": null
+    },
+    {
+     "name": {
       "ko": "동방미인",
       "en": "Oriental Beauty",
       "zh-CN": "东方美人",
@@ -273,6 +297,30 @@
       "ms": "Puding badam Kantonis",
       "ru": "Кантонский миндальный пудинг",
       "de": "Kantonesischer Mandelpudding"
+     },
+     "price": 5000,
+     "signature": false,
+     "teaId": null
+    },
+    {
+     "name": {
+      "ko": "생강푸딩",
+      "en": "Ginger milk pudding",
+      "zh-CN": "姜汁撞奶",
+      "zh-TW": "薑汁撞奶",
+      "ja": "生姜ミルクプリン",
+      "yue": "薑汁撞奶",
+      "hi": "अदरक दूध पुडिंग",
+      "th": "พุดดิ้งนมขิง",
+      "vi": "Pudding sữa gừng",
+      "ar": "بودنغ حليب الزنجبيل",
+      "ind": "Puding susu jahe",
+      "tur": "Zencefilli süt pudingi",
+      "es": "Pudín de leche y jengibre",
+      "fr": "Pudding au lait et gingembre",
+      "ms": "Puding susu halia",
+      "ru": "Имбирный молочный пудинг",
+      "de": "Ingwer-Milchpudding"
      },
      "price": 5000,
      "signature": false,

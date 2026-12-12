@@ -4928,7 +4928,7 @@
       linkify(esc(l10n(shop.desc))) +
       "</p>" +
       (menu.length
-        ? '<div class="sc-signature"><h4 class="sc-menu-title">' + esc(t("shop.menu")) + "</h4>"
+        ? '<div class="sc-signature" style="grid-template-rows:auto repeat(' + Math.ceil(menu.length / 2) + ',auto)"><h4 class="sc-menu-title">' + esc(t("shop.menu")) + "</h4>"
         : '<div class="sc-signature">') +
       menu
         .map(function (m) {
