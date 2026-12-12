@@ -21014,7 +21014,36 @@ window.TEAFaiI18N = (function () {
     "sv": {"lens.lead":"Ta en bild på förpackningen till löst bladte eller en tepåseprodukt så slår vi upp den i bladte-databasen och i butiken."}
   };
   var YUE43 = {"lens.lead":"影低散葉茶或者茶包產品嘅包裝，我哋會喺葉茶資料庫同商店幫你搵。"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70];
+  /* ── 2026-12-12 V71: 스마트렌즈 후보 없음 — 직접 등록 또는 추가 요청 (CHOI) ── */
+  var V71 = {
+    "ko": {"lens.noMatch":"앱에 없는 제품입니다. 아래에서 직접 등록, 또는 추가 요청을 해주세요"},
+    "en": {"lens.noMatch":"This product is not in the app. Please register it yourself below, or request that it be added."},
+    "zh-CN": {"lens.noMatch":"应用里还没有这件产品。请在下面自行登记，或申请添加。"},
+    "zh-TW": {"lens.noMatch":"應用裡還沒有這件產品。請在下面自行登記，或申請新增。"},
+    "ja": {"lens.noMatch":"アプリにない製品です。下から直接登録するか、追加をリクエストしてください。"},
+    "hi": {"lens.noMatch":"यह उत्पाद ऐप में नहीं है। कृपया नीचे इसे स्वयं पंजीकृत करें या इसे जोड़ने का अनुरोध करें।"},
+    "es": {"lens.noMatch":"Este producto no está en la app. Regístralo directamente abajo o solicita que se añada."},
+    "ar": {"lens.noMatch":"هذا المنتج غير موجود في التطبيق. يرجى تسجيله بنفسك أدناه أو طلب إضافته."},
+    "fr": {"lens.noMatch":"Ce produit n’est pas dans l’application. Enregistrez-le directement ci-dessous ou demandez son ajout."},
+    "ru": {"lens.noMatch":"Этого продукта нет в приложении. Зарегистрируйте его самостоятельно ниже или запросите его добавление."},
+    "ind": {"lens.noMatch":"Produk ini tidak ada di aplikasi. Silakan daftarkan sendiri di bawah atau minta untuk ditambahkan."},
+    "de": {"lens.noMatch":"Dieses Produkt ist nicht in der App. Registrieren Sie es unten selbst oder fordern Sie seine Aufnahme an."},
+    "tur": {"lens.noMatch":"Bu ürün uygulamada yok. Lütfen aşağıda kendiniz kaydedin veya eklenmesini isteyin."},
+    "vi": {"lens.noMatch":"Sản phẩm này không có trong ứng dụng. Vui lòng tự đăng ký bên dưới hoặc yêu cầu thêm vào."},
+    "th": {"lens.noMatch":"ผลิตภัณฑ์นี้ไม่มีในแอป โปรดลงทะเบียนด้วยตนเองด้านล่าง หรือขอให้เพิ่มเข้าไป"},
+    "ms": {"lens.noMatch":"Produk ini tiada dalam apl. Sila daftarkannya sendiri di bawah atau minta ia ditambah."},
+    "pt": {"lens.noMatch":"Este produto não está no aplicativo. Cadastre-o você mesmo abaixo ou solicite sua inclusão."},
+    "pl": {"lens.noMatch":"Tego produktu nie ma w aplikacji. Zarejestruj go samodzielnie poniżej lub poproś o jego dodanie."},
+    "nl": {"lens.noMatch":"Dit product staat niet in de app. Registreer het hieronder zelf of vraag om het toe te voegen."},
+    "mn": {"lens.noMatch":"Энэ бүтээгдэхүүн аппад алга. Доор өөрөө бүртгүүлэх эсвэл нэмэхийг хүснэ үү."},
+    "my": {"lens.noMatch":"ဤထုတ်ကုန်သည် အက်ပ်တွင် မရှိပါ။ အောက်တွင် ကိုယ်တိုင် မှတ်ပုံတင်ပါ သို့မဟုတ် ထည့်သွင်းရန် တောင်းဆိုပါ။"},
+    "km": {"lens.noMatch":"ផលិតផលនេះមិនមាននៅក្នុងកម្មវិធីទេ។ សូមចុះឈ្មោះដោយខ្លួនឯងខាងក្រោម ឬស្នើឱ្យបន្ថែមវា។"},
+    "da": {"lens.noMatch":"Dette produkt er ikke i appen. Registrér det selv nedenfor, eller anmod om at få det tilføjet."},
+    "fi": {"lens.noMatch":"Tätä tuotetta ei ole sovelluksessa. Rekisteröi se itse alla tai pyydä sen lisäämistä."},
+    "sv": {"lens.noMatch":"Den här produkten finns inte i appen. Registrera den själv nedan eller begär att den läggs till."}
+  };
+  var YUE44 = {"lens.noMatch":"應用未有呢件產品。喺下面自己登記，或者申請加落去啦。"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -21071,6 +21100,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE41) merged[k] = YUE41[k];
       for (k in YUE42) merged[k] = YUE42[k];
       for (k in YUE43) merged[k] = YUE43[k];
+      for (k in YUE44) merged[k] = YUE44[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
