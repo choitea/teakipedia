@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 534종을 26개 언어로 수록
+   · 계열 9종 · 품종 539종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28927,6 +28927,11 @@ window.TEAFaiData = (function () {
     "herb-acacia": ["none", 0, 0],
     "herb-edelweiss": ["none", 0, 0],
     "herb-osmanthus": ["none", 0, 0],
+    "herb-celosia": ["none", 0, 0],
+    "herb-violet": ["none", 0, 0],
+    "herb-iris": ["none", 0, 0],
+    "herb-pansy": ["none", 0, 0],
+    "herb-freesia": ["none", 0, 0],
   };
 
   /* ── BEGIN generated: research ── */
@@ -51114,6 +51119,596 @@ window.TEAFaiData = (function () {
     "keep": "密封放陰涼乾燥處。只用食用加工的花。觀賞樹上的花可能有農藥，不要自行採摘飲用。懷孕、哺乳或花粉過敏者請諮詢專業人士。",
     "keywords": "桂花 金桂 木樨 花茶 無咖啡因"
   }
+},
+{
+  "id": "herb-celosia",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "鷄",
+  "sub": "Celosia",
+  "alias": [
+    "맨드라비",
+    "계관화",
+    "鷄冠花",
+    "鸡冠花",
+    "Celosia",
+    "맨드라미꽃"
+  ],
+  "hz": "鸡冠花",
+  "hs": "雞冠花",
+  "rom": "Celosia",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "3g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度"
+  },
+  "originCountryCode": "in",
+  "x": {
+    "ko": [
+      "꽃이 한창일 때 따서 그늘에서 말립니다. 차잎 없이 꽃만 우려 마시며, 씨앗은 청상자(靑葙子)라 하여 약재로도 쓰여 왔습니다.",
+      "꽃 모양이 닭의 벼슬을 닮아 계관화(鷄冠花)라고도 부릅니다. 중국에서는 관직과 출세를 상징하는 길한 꽃으로 그림에 자주 그려졌습니다."
+    ],
+    "en": [
+      "The blossoms are picked at their peak and shade-dried. They are steeped alone without tea leaf; the seeds, called qingxiangzi, have also been used in herbal medicine.",
+      "The flower resembles a rooster's comb, hence its Chinese name jiguan hua. In China it symbolised rank and advancement and was often painted as an auspicious motif."
+    ],
+    "zh-CN": [
+      "盛花时采下阴干。不加茶叶，只泡花本身；种子称青葙子，也曾作药材使用。",
+      "花形似鸡冠，故名鸡冠花。在中国象征官职与升迁，常作为吉祥图案入画。"
+    ],
+    "zh-TW": [
+      "盛花時採下陰乾。不加茶葉，只泡花本身；種子稱青葙子，也曾作藥材使用。",
+      "花形似雞冠，故名雞冠花。在中國象徵官職與升遷，常作為吉祥圖案入畫。"
+    ]
+  },
+  "ko": {
+    "name": "맨드라미",
+    "oneLine": "닭 벼슬을 닮은 붉은 꽃을 말려 우린 차 — 수색은 옅은 분홍빛, 맛은 맑고 담백합니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 3g",
+    "rounds": "3회",
+    "steepBasis": "90도에서 3분 우립니다.",
+    "origin": "열대 아시아와 아프리카가 원산으로 여겨지는 비름과 한해살이풀입니다. 한국에서는 여름부터 가을까지 화단과 밭에서 붉은 꽃을 피웁니다.",
+    "process": "꽃이 한창일 때 따서 그늘에서 말립니다. 차잎 없이 꽃만 우려 마시며, 씨앗은 청상자(靑葙子)라 하여 약재로도 쓰여 왔습니다.",
+    "story": "꽃 모양이 닭의 벼슬을 닮아 계관화(鷄冠花)라고도 부릅니다. 중국에서는 관직과 출세를 상징하는 길한 꽃으로 그림에 자주 그려졌습니다.",
+    "flavor": "향은 은은하고 맛은 맑고 담백합니다. 수색은 옅은 분홍빛으로, 꽃의 붉은 색이 그대로 우러나오지는 않습니다.",
+    "pairing": "담백한 떡이나 가벼운 과일과 잘 어울립니다. 꿀을 조금 더하면 부드러워집니다. 향이 진한 음식과는 어울리지 않습니다.",
+    "brewTip": "90도 안팎의 물에 뚜껑을 덮어 우리세요. 오래 우리면 풀 향이 강해질 수 있습니다.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 보관하세요. 식용으로 재배된 꽃만 쓰세요. 관상용 꽃은 농약이 있을 수 있으니 직접 따서 마시지 마세요. 임신·수유 중이거나 약을 복용 중이면 전문가와 상담하세요.",
+    "keywords": "맨드라미 맨드라비 계관화 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Celosia",
+    "oneLine": "Dried cockscomb blossom steeped on its own — pale pink liquor with a clean, mild taste.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "3 g blossom to 300 ml",
+    "rounds": "3 infusions",
+    "steepBasis": "Steep at 90 °C for 3 minutes.",
+    "origin": "An amaranth-family annual thought to come from tropical Asia and Africa. In Korea it flowers red from summer into autumn in gardens and fields.",
+    "process": "The blossoms are picked at their peak and shade-dried. They are steeped alone without tea leaf; the seeds, called qingxiangzi, have also been used in herbal medicine.",
+    "story": "The flower resembles a rooster's comb, hence its Chinese name jiguan hua. In China it symbolised rank and advancement and was often painted as an auspicious motif.",
+    "flavor": "The scent is gentle and the taste clean and mild. The liquor is pale pink; the deep red of the flower does not fully carry into the cup.",
+    "pairing": "Plain rice cakes and light fruit suit it well. A little honey softens it. Strongly flavoured food does not pair well.",
+    "brewTip": "Steep covered in water near 90 °C. Steeping too long can bring out a grassy note.",
+    "keep": "Seal and keep cool and dry. Use only blossom grown for food. Ornamental flowers may carry pesticide, so do not pick and drink them yourself. If pregnant, breastfeeding or taking medication, consult a professional.",
+    "keywords": "celosia cockscomb flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "鸡冠花",
+    "oneLine": "只用鸡冠花干冲泡的茶——汤色淡粉，滋味清淡。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花3克",
+    "rounds": "3泡",
+    "steepBasis": "90度冲泡3分钟。",
+    "origin": "苋科一年生草本，一般认为原产于热带亚洲和非洲。在韩国从夏到秋在花坛和田间开红花。",
+    "process": "盛花时采下阴干。不加茶叶，只泡花本身；种子称青葙子，也曾作药材使用。",
+    "story": "花形似鸡冠，故名鸡冠花。在中国象征官职与升迁，常作为吉祥图案入画。",
+    "flavor": "香气清淡，滋味清爽。汤色淡粉，花的深红不会完全进入茶汤。",
+    "pairing": "与原味年糕和清淡水果很搭配。加一点蜂蜜更柔和。不宜配浓味食物。",
+    "brewTip": "用90度左右的水加盖冲泡。泡太久会有青草气。",
+    "keep": "密封放阴凉干燥处。只用食用栽培的花。观赏花可能有农药，不要自行采摘饮用。怀孕、哺乳或服药者请咨询专业人士。",
+    "keywords": "鸡冠花 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "雞冠花",
+    "oneLine": "只用雞冠花乾沖泡的茶——湯色淡粉，滋味清淡。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花3公克",
+    "rounds": "3泡",
+    "steepBasis": "90度沖泡3分鐘。",
+    "origin": "莧科一年生草本，一般認為原產於熱帶亞洲和非洲。在韓國從夏到秋在花壇和田間開紅花。",
+    "process": "盛花時採下陰乾。不加茶葉，只泡花本身；種子稱青葙子，也曾作藥材使用。",
+    "story": "花形似雞冠，故名雞冠花。在中國象徵官職與升遷，常作為吉祥圖案入畫。",
+    "flavor": "香氣清淡，滋味清爽。湯色淡粉，花的深紅不會完全進入茶湯。",
+    "pairing": "與原味年糕和清淡水果很搭配。加一點蜂蜜更柔和。不宜配濃味食物。",
+    "brewTip": "用90度左右的水加蓋沖泡。泡太久會有青草氣。",
+    "keep": "密封放陰涼乾燥處。只用食用栽培的花。觀賞花可能有農藥，不要自行採摘飲用。懷孕、哺乳或服藥者請諮詢專業人士。",
+    "keywords": "雞冠花 花茶 無咖啡因"
+  }
+},
+{
+  "id": "herb-violet",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "菫",
+  "sub": "Violet",
+  "alias": [
+    "제비꽃차",
+    "오랑캐꽃",
+    "바이올렛",
+    "紫花地丁",
+    "Violet"
+  ],
+  "hz": "紫花地丁",
+  "hs": "紫花地丁",
+  "rom": "Violet",
+  "temp": 85,
+  "tempRange": "80~90℃",
+  "leaf": "2g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "한국",
+    "en": "South Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國"
+  },
+  "originCountryCode": "kr",
+  "x": {
+    "ko": [
+      "봄에 핀 꽃을 따서 그늘에서 말립니다. 차잎 없이 꽃만 우려 마시며, 유럽에서는 향제비꽃(스위트 바이올렛)을 설탕에 절이거나 차로 마셔 온 전통이 있습니다.",
+      "제비가 돌아오는 봄에 핀다고 제비꽃, 북쪽에서 왔다고 오랑캐꽃이라고도 불렸습니다. 유럽에서는 겸손과 순결을 상징하는 꽃으로 시와 그림에 자주 등장합니다."
+    ],
+    "en": [
+      "Spring blossoms are picked and shade-dried, then steeped alone without tea leaf. In Europe, sweet violet has a long tradition of being candied and drunk as tea.",
+      "In Korea it is called jebikkot, the swallow flower, for blooming when swallows return in spring. In Europe the violet symbolised humility and purity in poetry and painting."
+    ],
+    "zh-CN": [
+      "采下春花阴干，不加茶叶，只泡花本身。欧洲有把香堇菜糖渍或泡茶饮用的传统。",
+      "在韩国因燕子归来的春天开放而称燕子花。在欧洲，堇菜象征谦逊与纯洁，常出现在诗歌和绘画中。"
+    ],
+    "zh-TW": [
+      "採下春花陰乾，不加茶葉，只泡花本身。歐洲有把香堇菜糖漬或泡茶飲用的傳統。",
+      "在韓國因燕子歸來的春天開放而稱燕子花。在歐洲，堇菜象徵謙遜與純潔，常出現在詩歌和繪畫中。"
+    ]
+  },
+  "ko": {
+    "name": "제비꽃",
+    "oneLine": "봄에 피는 보라색 작은 꽃을 말려 우린 차 — 수색이 보랏빛으로 물들고 레몬을 넣으면 색이 변합니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 2g",
+    "rounds": "3회",
+    "steepBasis": "85도에서 3분 우립니다.",
+    "origin": "한국과 일본, 중국 등 동아시아에 널리 자라는 제비꽃과 여러해살이풀입니다. 이른 봄 양지바른 풀밭과 길가에서 보라색 꽃을 피웁니다.",
+    "process": "봄에 핀 꽃을 따서 그늘에서 말립니다. 차잎 없이 꽃만 우려 마시며, 유럽에서는 향제비꽃(스위트 바이올렛)을 설탕에 절이거나 차로 마셔 온 전통이 있습니다.",
+    "story": "제비가 돌아오는 봄에 핀다고 제비꽃, 북쪽에서 왔다고 오랑캐꽃이라고도 불렸습니다. 유럽에서는 겸손과 순결을 상징하는 꽃으로 시와 그림에 자주 등장합니다.",
+    "flavor": "향은 은은한 꽃 향이고 맛은 맑고 가볍습니다. 수색은 보랏빛으로, 레몬즙을 넣으면 분홍빛으로 변하는 재미가 있습니다.",
+    "pairing": "담백한 떡이나 가벼운 디저트와 잘 어울립니다. 레몬 한 조각을 더하면 색과 맛이 함께 산뜻해집니다.",
+    "brewTip": "물이 너무 뜨거우면 색이 탁해질 수 있어 85도 안팎이 좋습니다. 뚜껑을 덮어 향을 가두세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 보관하세요. 식용으로 재배된 꽃만 쓰세요. 길가의 꽃은 농약과 오염이 있을 수 있으니 직접 따서 마시지 마세요. 임신·수유 중이거나 꽃가루 알레르기가 있으면 전문가와 상담하세요.",
+    "keywords": "제비꽃 오랑캐꽃 바이올렛 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Violet",
+    "oneLine": "Dried spring violet blossom steeped on its own — the liquor turns violet and shifts colour with lemon.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g blossom to 300 ml",
+    "rounds": "3 infusions",
+    "steepBasis": "Steep at 85 °C for 3 minutes.",
+    "origin": "A perennial of the violet family widespread in East Asia, including Korea, Japan and China. It flowers purple in early spring on sunny grass and roadsides.",
+    "process": "Spring blossoms are picked and shade-dried, then steeped alone without tea leaf. In Europe, sweet violet has a long tradition of being candied and drunk as tea.",
+    "story": "In Korea it is called jebikkot, the swallow flower, for blooming when swallows return in spring. In Europe the violet symbolised humility and purity in poetry and painting.",
+    "flavor": "A gentle floral scent with a clean, light taste. The liquor is violet, and a squeeze of lemon turns it pink.",
+    "pairing": "Plain rice cakes and light desserts suit it well. A slice of lemon brightens both colour and taste.",
+    "brewTip": "Water that is too hot can dull the colour, so stay near 85 °C and steep covered to hold the scent.",
+    "keep": "Seal and keep cool and dry. Use only blossom grown for food. Roadside flowers may carry pesticide and pollution, so do not pick and drink them yourself. If pregnant, breastfeeding or allergic to pollen, consult a professional.",
+    "keywords": "violet flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "紫花地丁",
+    "oneLine": "只用春季紫色小花干冲泡的茶——汤色泛紫，加柠檬会变色。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花2克",
+    "rounds": "3泡",
+    "steepBasis": "85度冲泡3分钟。",
+    "origin": "堇菜科多年生草本，广泛分布于韩国、日本、中国等东亚地区。早春在向阳草地和路边开紫色花。",
+    "process": "采下春花阴干，不加茶叶，只泡花本身。欧洲有把香堇菜糖渍或泡茶饮用的传统。",
+    "story": "在韩国因燕子归来的春天开放而称燕子花。在欧洲，堇菜象征谦逊与纯洁，常出现在诗歌和绘画中。",
+    "flavor": "花香清淡，滋味清爽轻盈。汤色泛紫，挤入柠檬汁会变粉红。",
+    "pairing": "与原味年糕和清淡甜点很搭配。加一片柠檬，颜色和滋味都更清爽。",
+    "brewTip": "水太烫颜色会变浊，85度左右为宜。盖上盖子留住香气。",
+    "keep": "密封放阴凉干燥处。只用食用栽培的花。路边花可能有农药和污染，不要自行采摘饮用。怀孕、哺乳或花粉过敏者请咨询专业人士。",
+    "keywords": "紫花地丁 堇菜 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "紫花地丁",
+    "oneLine": "只用春季紫色小花乾沖泡的茶——湯色泛紫，加檸檬會變色。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花2公克",
+    "rounds": "3泡",
+    "steepBasis": "85度沖泡3分鐘。",
+    "origin": "堇菜科多年生草本，廣泛分布於韓國、日本、中國等東亞地區。早春在向陽草地和路邊開紫色花。",
+    "process": "採下春花陰乾，不加茶葉，只泡花本身。歐洲有把香堇菜糖漬或泡茶飲用的傳統。",
+    "story": "在韓國因燕子歸來的春天開放而稱燕子花。在歐洲，堇菜象徵謙遜與純潔，常出現在詩歌和繪畫中。",
+    "flavor": "花香清淡，滋味清爽輕盈。湯色泛紫，擠入檸檬汁會變粉紅。",
+    "pairing": "與原味年糕和清淡甜點很搭配。加一片檸檬，顏色和滋味都更清爽。",
+    "brewTip": "水太燙顏色會變濁，85度左右為宜。蓋上蓋子留住香氣。",
+    "keep": "密封放陰涼乾燥處。只用食用栽培的花。路邊花可能有農藥和污染，不要自行採摘飲用。懷孕、哺乳或花粉過敏者請諮詢專業人士。",
+    "keywords": "紫花地丁 堇菜 花茶 無咖啡因"
+  }
+},
+{
+  "id": "herb-iris",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "鳶",
+  "sub": "Iris",
+  "alias": [
+    "아이리스",
+    "연미",
+    "鳶尾",
+    "鸢尾",
+    "Iris",
+    "붓꽃차"
+  ],
+  "hz": "鸢尾",
+  "hs": "鳶尾",
+  "rom": "Iris",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "2g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon a-floral b-light r-clean s-hot p-solo c-none m-calm",
+  "originCountry": {
+    "ko": "한국",
+    "en": "South Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國"
+  },
+  "originCountryCode": "kr",
+  "x": {
+    "ko": [
+      "붓꽃은 차로 흔히 마시는 꽃이 아닙니다. 이 항목은 사전적 기록을 위해 실었으며, 마실 경우 식용으로 가공되어 판매되는 제품만 써야 합니다.",
+      "꽃봉오리가 먹을 묻힌 붓을 닮아 붓꽃이라 부릅니다. 영문명 아이리스는 붓꽃속 전체의 이름으로, 그리스 신화의 무지개 여신 이리스에서 왔습니다. 제비꽃의 영문명은 바이올렛으로 서로 다른 꽃입니다."
+    ],
+    "en": [
+      "Iris is not a flower commonly drunk as tea. This entry is kept for encyclopaedic record; if drunk at all, only products processed and sold for food should be used.",
+      "The Korean name butkkot comes from the bud resembling a brush dipped in ink. Iris is the name of the whole genus, from the Greek rainbow goddess; the violet is a different flower."
+    ],
+    "zh-CN": [
+      "鸢尾并不常作茶饮。本条目为百科记录；如要饮用，只能用食用加工出售的产品。",
+      "韩语名源于花苞似蘸墨的毛笔。Iris是整个鸢尾属的名字，源自希腊彩虹女神；堇菜是另一种花。"
+    ],
+    "zh-TW": [
+      "鳶尾並不常作茶飲。本條目為百科記錄；如要飲用，只能用食用加工出售的產品。",
+      "韓語名源於花苞似蘸墨的毛筆。Iris是整個鳶尾屬的名字，源自希臘彩虹女神；堇菜是另一種花。"
+    ]
+  },
+  "ko": {
+    "name": "붓꽃",
+    "oneLine": "붓 모양 꽃봉오리에서 이름이 온 보라색 꽃 — 차로 흔히 마시지는 않으며, 식용으로 가공된 제품만 써야 합니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 2g",
+    "rounds": "2회",
+    "steepBasis": "90도에서 3분 우립니다.",
+    "origin": "한국과 일본, 중국, 시베리아 등 동아시아의 습한 풀밭에 자라는 붓꽃과 여러해살이풀입니다. 5~6월에 보라색 꽃을 피웁니다.",
+    "process": "붓꽃은 차로 흔히 마시는 꽃이 아닙니다. 이 항목은 사전적 기록을 위해 실었으며, 마실 경우 식용으로 가공되어 판매되는 제품만 써야 합니다.",
+    "story": "꽃봉오리가 먹을 묻힌 붓을 닮아 붓꽃이라 부릅니다. 영문명 아이리스는 붓꽃속 전체의 이름으로, 그리스 신화의 무지개 여신 이리스에서 왔습니다. 제비꽃의 영문명은 바이올렛으로 서로 다른 꽃입니다.",
+    "flavor": "향과 맛은 옅고 담백한 편으로 알려져 있으나, 식용 제품이 아니면 맛을 보아서는 안 됩니다.",
+    "pairing": "특별히 어울리는 음식보다, 식용 가공품인지 확인하는 것이 먼저입니다.",
+    "brewTip": "식용으로 가공된 제품의 안내를 따르세요. 생꽃이나 뿌리줄기를 직접 우려 마시지 마세요.",
+    "keep": "붓꽃과 아이리스는 뿌리줄기 등에 독성이 있어 생으로 먹으면 안 됩니다. 식용으로 가공되어 판매되는 제품만 쓰고, 관상용 꽃을 직접 따서 마시지 마세요. 임신·수유 중이거나 약을 복용 중이면 마시지 마세요.",
+    "keywords": "붓꽃 아이리스 연미 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Iris",
+    "oneLine": "The purple flower named for its brush-shaped bud — not commonly drunk as tea; use only products processed for food.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g blossom to 300 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "Steep at 90 °C for 3 minutes.",
+    "origin": "A perennial of the iris family growing in damp grassland across East Asia, including Korea, Japan, China and Siberia. It flowers purple in May and June.",
+    "process": "Iris is not a flower commonly drunk as tea. This entry is kept for encyclopaedic record; if drunk at all, only products processed and sold for food should be used.",
+    "story": "The Korean name butkkot comes from the bud resembling a brush dipped in ink. Iris is the name of the whole genus, from the Greek rainbow goddess; the violet is a different flower.",
+    "flavor": "The scent and taste are said to be faint and mild, but nothing should be tasted unless it is a food product.",
+    "pairing": "Before any pairing, first confirm that the product is processed for food.",
+    "brewTip": "Follow the instructions of a food-processed product. Never steep fresh flowers or rhizomes yourself.",
+    "keep": "Iris rhizomes and other parts are toxic and must not be eaten raw. Use only products processed and sold for food, and never pick ornamental flowers to drink. Do not drink if pregnant, breastfeeding or taking medication.",
+    "keywords": "iris flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "鸢尾",
+    "oneLine": "因花苞似毛笔而得名的紫色花——并不常作茶饮，只能用食用加工产品。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花2克",
+    "rounds": "2泡",
+    "steepBasis": "90度冲泡3分钟。",
+    "origin": "鸢尾科多年生草本，生长于韩国、日本、中国、西伯利亚等东亚潮湿草地。5至6月开紫色花。",
+    "process": "鸢尾并不常作茶饮。本条目为百科记录；如要饮用，只能用食用加工出售的产品。",
+    "story": "韩语名源于花苞似蘸墨的毛笔。Iris是整个鸢尾属的名字，源自希腊彩虹女神；堇菜是另一种花。",
+    "flavor": "据说香气和滋味都很淡，但非食用产品不可品尝。",
+    "pairing": "谈搭配之前，先确认是食用加工产品。",
+    "brewTip": "按食用加工产品的说明冲泡。不要自行泡鲜花或根茎。",
+    "keep": "鸢尾根茎等部位有毒，不可生食。只用食用加工出售的产品，不要采摘观赏花饮用。怀孕、哺乳或服药者不要饮用。",
+    "keywords": "鸢尾 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "鳶尾",
+    "oneLine": "因花苞似毛筆而得名的紫色花——並不常作茶飲，只能用食用加工產品。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花2公克",
+    "rounds": "2泡",
+    "steepBasis": "90度沖泡3分鐘。",
+    "origin": "鳶尾科多年生草本，生長於韓國、日本、中國、西伯利亞等東亞潮濕草地。5至6月開紫色花。",
+    "process": "鳶尾並不常作茶飲。本條目為百科記錄；如要飲用，只能用食用加工出售的產品。",
+    "story": "韓語名源於花苞似蘸墨的毛筆。Iris是整個鳶尾屬的名字，源自希臘彩虹女神；堇菜是另一種花。",
+    "flavor": "據說香氣和滋味都很淡，但非食用產品不可品嚐。",
+    "pairing": "談搭配之前，先確認是食用加工產品。",
+    "brewTip": "按食用加工產品的說明沖泡。不要自行泡鮮花或根莖。",
+    "keep": "鳶尾根莖等部位有毒，不可生食。只用食用加工出售的產品，不要採摘觀賞花飲用。懷孕、哺乳或服藥者不要飲用。",
+    "keywords": "鳶尾 花茶 無咖啡因"
+  }
+},
+{
+  "id": "herb-pansy",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "菫",
+  "sub": "Pansy",
+  "alias": [
+    "삼색제비꽃",
+    "팬지꽃",
+    "三色堇",
+    "Pansy"
+  ],
+  "hz": "三色堇",
+  "hs": "三色堇",
+  "rom": "Pansy",
+  "temp": 85,
+  "tempRange": "80~90℃",
+  "leaf": "2g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "영국",
+    "en": "United Kingdom",
+    "zh-CN": "英国",
+    "zh-TW": "英國"
+  },
+  "originCountryCode": "gb",
+  "x": {
+    "ko": [
+      "꽃을 따서 그늘에서 말리거나 생꽃을 그대로 씁니다. 차잎 없이 꽃만 우려 마시며, 샐러드와 디저트 장식에도 올립니다.",
+      "팬지라는 이름은 프랑스어로 '생각'을 뜻하는 팡세(pensée)에서 왔습니다. 꽃이 얼굴을 닮아 사람을 떠올리게 한다는 데서 붙은 이름입니다. 삼색제비꽃이라고도 부릅니다."
+    ],
+    "en": [
+      "Blossoms are shade-dried or used fresh, steeped alone without tea leaf, and also placed on salads and desserts.",
+      "The name pansy comes from the French pensée, meaning thought, because the face-like flower seems to be thinking. In Korean it is also called the three-coloured violet."
+    ],
+    "zh-CN": [
+      "采花阴干或用鲜花，不加茶叶，只泡花本身，也用于沙拉和甜点装饰。",
+      "Pansy源自法语pensée，意为思考，因花似脸庞仿佛在沉思。韩语也称三色紫罗兰。"
+    ],
+    "zh-TW": [
+      "採花陰乾或用鮮花，不加茶葉，只泡花本身，也用於沙拉和甜點裝飾。",
+      "Pansy源自法語pensée，意為思考，因花似臉龐彷彿在沉思。韓語也稱三色紫羅蘭。"
+    ]
+  },
+  "ko": {
+    "name": "팬지",
+    "oneLine": "얼굴을 닮은 알록달록한 꽃을 말려 우린 차 — 식용 꽃으로 쓰이는 대표적인 꽃입니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 2g",
+    "rounds": "3회",
+    "steepBasis": "85도에서 3분 우립니다.",
+    "origin": "유럽에서 제비꽃속 식물들을 교배해 만든 원예종입니다. 봄과 가을 화단을 장식하며, 식용 꽃으로도 널리 쓰입니다.",
+    "process": "꽃을 따서 그늘에서 말리거나 생꽃을 그대로 씁니다. 차잎 없이 꽃만 우려 마시며, 샐러드와 디저트 장식에도 올립니다.",
+    "story": "팬지라는 이름은 프랑스어로 '생각'을 뜻하는 팡세(pensée)에서 왔습니다. 꽃이 얼굴을 닮아 사람을 떠올리게 한다는 데서 붙은 이름입니다. 삼색제비꽃이라고도 부릅니다.",
+    "flavor": "향은 은은하고 맛은 맑고 가볍습니다. 수색은 꽃 색에 따라 옅은 노랑에서 보랏빛까지 다양합니다.",
+    "pairing": "가벼운 디저트나 과일과 잘 어울립니다. 꿀을 조금 더하면 부드러워집니다.",
+    "brewTip": "85도 안팎의 물에 뚜껑을 덮어 우리세요. 색을 살리고 싶으면 오래 우리지 마세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 보관하세요. 식용으로 재배된 꽃만 쓰세요. 관상용 꽃은 농약이 있을 수 있으니 직접 따서 마시지 마세요. 임신·수유 중이거나 꽃가루 알레르기가 있으면 전문가와 상담하세요.",
+    "keywords": "팬지 삼색제비꽃 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Pansy",
+    "oneLine": "Dried face-like blossoms steeped on their own — a classic edible flower.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g blossom to 300 ml",
+    "rounds": "3 infusions",
+    "steepBasis": "Steep at 85 °C for 3 minutes.",
+    "origin": "A garden hybrid bred in Europe from viola species. It decorates spring and autumn beds and is widely used as an edible flower.",
+    "process": "Blossoms are shade-dried or used fresh, steeped alone without tea leaf, and also placed on salads and desserts.",
+    "story": "The name pansy comes from the French pensée, meaning thought, because the face-like flower seems to be thinking. In Korean it is also called the three-coloured violet.",
+    "flavor": "A gentle scent with a clean, light taste. The liquor ranges from pale yellow to violet depending on the flower colour.",
+    "pairing": "Light desserts and fruit suit it well. A little honey softens it.",
+    "brewTip": "Steep covered in water near 85 °C, and do not steep long if you want to keep the colour.",
+    "keep": "Seal and keep cool and dry. Use only blossom grown for food. Ornamental flowers may carry pesticide, so do not pick and drink them yourself. If pregnant, breastfeeding or allergic to pollen, consult a professional.",
+    "keywords": "pansy flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "三色堇",
+    "oneLine": "只用似脸庞的彩色花干冲泡的茶——经典的食用花。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花2克",
+    "rounds": "3泡",
+    "steepBasis": "85度冲泡3分钟。",
+    "origin": "欧洲用堇菜属植物杂交育成的园艺种。装点春秋花坛，也广泛用作食用花。",
+    "process": "采花阴干或用鲜花，不加茶叶，只泡花本身，也用于沙拉和甜点装饰。",
+    "story": "Pansy源自法语pensée，意为思考，因花似脸庞仿佛在沉思。韩语也称三色紫罗兰。",
+    "flavor": "香气清淡，滋味清爽轻盈。汤色随花色从淡黄到泛紫不等。",
+    "pairing": "与清淡甜点和水果很搭配。加一点蜂蜜更柔和。",
+    "brewTip": "用85度左右的水加盖冲泡。想留住颜色不要泡太久。",
+    "keep": "密封放阴凉干燥处。只用食用栽培的花。观赏花可能有农药，不要自行采摘饮用。怀孕、哺乳或花粉过敏者请咨询专业人士。",
+    "keywords": "三色堇 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "三色堇",
+    "oneLine": "只用似臉龐的彩色花乾沖泡的茶——經典的食用花。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花2公克",
+    "rounds": "3泡",
+    "steepBasis": "85度沖泡3分鐘。",
+    "origin": "歐洲用堇菜屬植物雜交育成的園藝種。裝點春秋花壇，也廣泛用作食用花。",
+    "process": "採花陰乾或用鮮花，不加茶葉，只泡花本身，也用於沙拉和甜點裝飾。",
+    "story": "Pansy源自法語pensée，意為思考，因花似臉龐彷彿在沉思。韓語也稱三色紫羅蘭。",
+    "flavor": "香氣清淡，滋味清爽輕盈。湯色隨花色從淡黃到泛紫不等。",
+    "pairing": "與清淡甜點和水果很搭配。加一點蜂蜜更柔和。",
+    "brewTip": "用85度左右的水加蓋沖泡。想留住顏色不要泡太久。",
+    "keep": "密封放陰涼乾燥處。只用食用栽培的花。觀賞花可能有農藥，不要自行採摘飲用。懷孕、哺乳或花粉過敏者請諮詢專業人士。",
+    "keywords": "三色堇 花茶 無咖啡因"
+  }
+},
+{
+  "id": "herb-freesia",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "香",
+  "sub": "Freesia",
+  "alias": [
+    "프리지어",
+    "향설란",
+    "香雪兰",
+    "Freesia"
+  ],
+  "hz": "香雪兰",
+  "hs": "香雪蘭",
+  "rom": "Freesia",
+  "temp": 85,
+  "tempRange": "80~90℃",
+  "leaf": "2g",
+  "water": "300ml",
+  "steeps": [
+    180,
+    180,
+    240
+  ],
+  "maxSteep": 3,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非"
+  },
+  "originCountryCode": "za",
+  "x": {
+    "ko": [
+      "프리지아는 차로 흔히 마시는 꽃이 아닙니다. 이 항목은 사전적 기록을 위해 실었으며, 마실 경우 식용으로 표시되어 판매되는 제품만 써야 합니다.",
+      "프리지아라는 이름은 덴마크 식물학자 프리제의 이름에서 왔습니다. 향이 좋아 향수와 꽃다발에 사랑받으며, 한국에서는 졸업과 입학 시즌의 꽃으로 자리 잡았습니다."
+    ],
+    "en": [
+      "Freesia is not a flower commonly drunk as tea. This entry is kept for encyclopaedic record; if drunk at all, only products labelled and sold for food should be used.",
+      "The name freesia honours the Danish botanist Freese. Loved for its scent in perfume and bouquets, in Korea it became the flower of graduation and school entrance season."
+    ],
+    "zh-CN": [
+      "香雪兰并不常作茶饮。本条目为百科记录；如要饮用，只能用标明食用出售的产品。",
+      "Freesia之名源自丹麦植物学家弗里泽。因香气受香水和花束喜爱，在韩国成为毕业与入学季的花。"
+    ],
+    "zh-TW": [
+      "香雪蘭並不常作茶飲。本條目為百科記錄；如要飲用，只能用標明食用出售的產品。",
+      "Freesia之名源自丹麥植物學家弗里澤。因香氣受香水和花束喜愛，在韓國成為畢業與入學季的花。"
+    ]
+  },
+  "ko": {
+    "name": "프리지아",
+    "oneLine": "달콤한 향으로 유명한 봄꽃 — 차로 흔히 마시지는 않으며, 식용으로 표시된 제품만 써야 합니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "300ml에 꽃 2g",
+    "rounds": "2회",
+    "steepBasis": "85도에서 3분 우립니다.",
+    "origin": "남아프리카가 원산인 붓꽃과 알뿌리식물입니다. 한국에서는 겨울부터 봄까지 꽃집에서 노란 꽃다발로 만나는 대표적인 봄꽃입니다.",
+    "process": "프리지아는 차로 흔히 마시는 꽃이 아닙니다. 이 항목은 사전적 기록을 위해 실었으며, 마실 경우 식용으로 표시되어 판매되는 제품만 써야 합니다.",
+    "story": "프리지아라는 이름은 덴마크 식물학자 프리제의 이름에서 왔습니다. 향이 좋아 향수와 꽃다발에 사랑받으며, 한국에서는 졸업과 입학 시즌의 꽃으로 자리 잡았습니다.",
+    "flavor": "꽃 향은 달콤하고 과일을 닮았으나, 식용 제품이 아니면 맛을 보아서는 안 됩니다.",
+    "pairing": "특별히 어울리는 음식보다, 식용 표시 제품인지 확인하는 것이 먼저입니다.",
+    "brewTip": "식용으로 표시된 제품의 안내를 따르세요. 꽃집의 관상용 꽃을 우려 마시지 마세요.",
+    "keep": "관상용 프리지아는 농약이 있을 수 있어 섭취해서는 안 됩니다. 식용으로 표시되어 판매되는 제품만 쓰고, 임신·수유 중이거나 꽃가루 알레르기가 있으면 마시지 마세요.",
+    "keywords": "프리지아 향설란 꽃차 카페인없음"
+  },
+  "en": {
+    "name": "Freesia",
+    "oneLine": "The sweetly scented spring flower — not commonly drunk as tea; use only products labelled for food.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g blossom to 300 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "Steep at 85 °C for 3 minutes.",
+    "origin": "A bulbous plant of the iris family native to South Africa. In Korea it is a signature spring flower, sold as yellow bouquets from winter into spring.",
+    "process": "Freesia is not a flower commonly drunk as tea. This entry is kept for encyclopaedic record; if drunk at all, only products labelled and sold for food should be used.",
+    "story": "The name freesia honours the Danish botanist Freese. Loved for its scent in perfume and bouquets, in Korea it became the flower of graduation and school entrance season.",
+    "flavor": "The blossom scent is sweet and fruity, but nothing should be tasted unless it is a food product.",
+    "pairing": "Before any pairing, first confirm that the product is labelled for food.",
+    "brewTip": "Follow the instructions of a food-labelled product. Never steep ornamental florist flowers.",
+    "keep": "Ornamental freesia may carry pesticide and must not be eaten. Use only products labelled and sold for food, and do not drink if pregnant, breastfeeding or allergic to pollen.",
+    "keywords": "freesia flower tea caffeine free"
+  },
+  "zh-CN": {
+    "name": "香雪兰",
+    "oneLine": "以甜香闻名的春花——并不常作茶饮，只能用标明食用的产品。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "300毫升配花2克",
+    "rounds": "2泡",
+    "steepBasis": "85度冲泡3分钟。",
+    "origin": "鸢尾科球根植物，原产于南非。在韩国是冬春花店里黄色花束的代表性春花。",
+    "process": "香雪兰并不常作茶饮。本条目为百科记录；如要饮用，只能用标明食用出售的产品。",
+    "story": "Freesia之名源自丹麦植物学家弗里泽。因香气受香水和花束喜爱，在韩国成为毕业与入学季的花。",
+    "flavor": "花香甜美似水果，但非食用产品不可品尝。",
+    "pairing": "谈搭配之前，先确认是标明食用的产品。",
+    "brewTip": "按食用标示产品的说明冲泡。不要泡花店的观赏花。",
+    "keep": "观赏香雪兰可能有农药，不可食用。只用标明食用出售的产品，怀孕、哺乳或花粉过敏者不要饮用。",
+    "keywords": "香雪兰 花茶 无咖啡因"
+  },
+  "zh-TW": {
+    "name": "香雪蘭",
+    "oneLine": "以甜香聞名的春花——並不常作茶飲，只能用標明食用的產品。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "300毫升配花2公克",
+    "rounds": "2泡",
+    "steepBasis": "85度沖泡3分鐘。",
+    "origin": "鳶尾科球根植物，原產於南非。在韓國是冬春花店裡黃色花束的代表性春花。",
+    "process": "香雪蘭並不常作茶飲。本條目為百科記錄；如要飲用，只能用標明食用出售的產品。",
+    "story": "Freesia之名源自丹麥植物學家弗里澤。因香氣受香水和花束喜愛，在韓國成為畢業與入學季的花。",
+    "flavor": "花香甜美似水果，但非食用產品不可品嚐。",
+    "pairing": "談搭配之前，先確認是標明食用的產品。",
+    "brewTip": "按食用標示產品的說明沖泡。不要泡花店的觀賞花。",
+    "keep": "觀賞香雪蘭可能有農藥，不可食用。只用標明食用出售的產品，懷孕、哺乳或花粉過敏者不要飲用。",
+    "keywords": "香雪蘭 花茶 無咖啡因"
+  }
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -51332,9 +51927,14 @@ window.TEAFaiData = (function () {
   "herb-acacia": "t-afternoon a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
   "herb-edelweiss": "t-afternoon a-floral a-herb b-light k-crisp r-clean s-hot p-solo c-none m-calm",
   "herb-osmanthus": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "herb-celosia": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "herb-violet": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "herb-iris": "t-afternoon a-floral b-light r-clean s-hot p-solo c-none m-calm",
+  "herb-pansy": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 534종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 539종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -51570,6 +52170,11 @@ window.TEAFaiData = (function () {
   "herb-acacia": {"f": "herb-acacia.jpg", "m": "exact", "cr": "Andrey Butko", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Flowers_of_Robinia_pseudoacacia.jpg"},
   "herb-edelweiss": {"f": "herb-edelweiss.jpg", "m": "exact", "cr": "Daniel Schwen", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:CH_Leontopodium_alpinum_1.jpg"},
   "herb-osmanthus": {"f": "herb-osmanthus.jpg", "m": "exact", "cr": "Laitr Keiows", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans_(orange_flowers).jpg"},
+  "herb-celosia": {"f": "herb-celosia.jpg", "m": "exact", "cr": "Gnoeee", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Celosia_argentea_flower_01.jpg"},
+  "herb-violet": {"f": "herb-violet.jpg", "m": "exact", "cr": "Greg Peterson", "lic": "CC BY-SA 3.0", "lu": "https://creativecommons.org/licenses/by-sa/3.0", "pg": "https://commons.wikimedia.org/wiki/File:Manchurian_Violets_Viola_Mandshurica_%E3%82%B9%E3%83%9F%E3%83%AC_%28252045449%29.jpeg"},
+  "herb-iris": {"f": "herb-iris.jpg", "m": "exact", "cr": "David J. Stang", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Iris_sanguinea_6zz.jpg"},
+  "herb-pansy": {"f": "herb-pansy.jpg", "m": "exact", "cr": "Timothy A. Gonsalves", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Yellow_Pansy_Flower_Raindrops_Ooty_Sep26_A7CR_13132-57_zsp.jpg"},
+  "herb-freesia": {"f": "herb-freesia.jpg", "m": "exact", "cr": "Zaher.Kadour", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Freesia_flowers.jpg"},
   "green-meitan-cuiya": {
     "f": "green-meitan-cuiya.jpg",
     "m": "family",
@@ -58792,6 +59397,51 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
+  },
+  "herb-celosia": {
+    "ko": "인도",
+    "en": "India",
+    "zh-CN": "印度",
+    "zh-TW": "印度",
+    "yue": "印度",
+    "ja": "インド",
+    "code": "in"
+  },
+  "herb-violet": {
+    "ko": "한국",
+    "en": "South Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國",
+    "yue": "韓國",
+    "ja": "韓国",
+    "code": "kr"
+  },
+  "herb-iris": {
+    "ko": "한국",
+    "en": "South Korea",
+    "zh-CN": "韩国",
+    "zh-TW": "韓國",
+    "yue": "韓國",
+    "ja": "韓国",
+    "code": "kr"
+  },
+  "herb-pansy": {
+    "ko": "영국",
+    "en": "United Kingdom",
+    "zh-CN": "英国",
+    "zh-TW": "英國",
+    "yue": "英國",
+    "ja": "イギリス",
+    "code": "gb"
+  },
+  "herb-freesia": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非",
+    "yue": "南非",
+    "ja": "南アフリカ",
+    "code": "za"
   },
 };
   /* ── END generated: research ── */
