@@ -1091,7 +1091,7 @@
   }
 
   /* ---------------- 스마트렌즈 ---------------- */
-  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false, cam: null, guideOpen: false };
+  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false, cam: null, guideOpen: false, file: null };
 
   function bagHits(q) {
     var needle = String(q || "").trim().toLowerCase();
@@ -1160,7 +1160,9 @@
     if (lensState.cam) {
       var cam = lensState.cam;
       if (cam.state === "locked") html += "";
-      else if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>";
+      else if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>" +
+        '<button class="lens-btn" type="button" data-cam-request style="margin-top:8px">' +
+        esc(t("req.btn")) + "</button>";
       else if (cam.state === "limit") html += '<p class="lens-empty">' + esc(camT("limit")) + "</p>";
       else if (cam.state === "ok") {
         if (cam.texts && cam.texts.length) {
@@ -1182,10 +1184,8 @@
           }).join("");
         } else {
           html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>" +
-            '<a class="lens-btn" href="mailto:teakipedia@gmail.com?subject=' +
-            encodeURIComponent(t("req.subject")) + "&body=" +
-            encodeURIComponent(t("req.mailBody", { q: (cam.texts || []).join(" ") })) +
-            '" style="margin-top:8px">' + esc(t("req.btn")) + "</a>";
+            '<button class="lens-btn" type="button" data-cam-request style="margin-top:8px">' +
+            esc(t("req.btn")) + "</button>";
         }
       }
     }
@@ -1311,6 +1311,30 @@
         if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"));
       });
     });
+    var reqBtn = $("[data-cam-request]", mount);
+    if (reqBtn) {
+      reqBtn.addEventListener("click", function () {
+        var cam = lensState.cam || {};
+        var texts = cam.texts || [];
+        var name = "";
+        for (var i = 0; i < texts.length; i++) {
+          var line = String(texts[i] || "").trim();
+          if (line.length >= 2 && !/^[0-9\s.,-]+$/.test(line)) { name = line; break; }
+        }
+        var send = function (dataUrl) {
+          if (bridge() && A.requestMissingTea) {
+            A.requestMissingTea({ name: name, texts: texts, photoDataUrl: dataUrl || null });
+          }
+        };
+        if (lensState.file) {
+          camShrink(lensState.file).then(function (b64) {
+            send(b64 ? "data:image/jpeg;base64," + b64 : null);
+          }).catch(function () { send(null); });
+        } else {
+          send(null);
+        }
+      });
+    }
     var form = $(".lens-form", mount);
     if (form) form.addEventListener("submit", submitLensProduct);
   }
@@ -1318,6 +1342,7 @@
   /* 사진에서 읽을 수 있는 것(바코드)은 읽고, 나머지는 제품명으로 찾습니다.
      실제 이미지 인식(Vision API)은 아직 연결하지 않았고 화면에 그렇게 적습니다. */
   function readLensImage(file) {
+    lensState.file = file;
     lensState.busy = true;
     lensState.done = false;
     lensState.hits = [];

@@ -809,16 +809,119 @@
     });
   }
 
-  /* 없는 차 요청 — 메일 작성 링크로 실제 전달됩니다 */
+  /* 없는 차 요청 — 커뮤니티에 요청 글로 올립니다 (2026-12-12 CHOI 승인,
+     메일 흐름 폐기). 스마트렌즈 인식 실패 시에도 같은 함수를 씁니다. */
+  var pendingReqPhoto = null; /* 닉네임이 없어 글쓰기 폼으로 넘길 때의 첨부 사진 */
   function teaRequestHtml(q) {
-    var subject = encodeURIComponent(t("req.subject"));
-    var body = encodeURIComponent(t("req.mailBody", { q: q || "" }));
     return (
       '<div class="req-card"><b>' + esc(t("req.title")) + "</b><p>" +
       esc(t("req.body")) + "</p>" +
-      '<a class="btn btn-outline" href="mailto:teakipedia@gmail.com?subject=' +
-      subject + "&body=" + body + '">' + esc(t("req.btn")) + "</a></div>"
+      '<button type="button" class="btn btn-outline" data-req-tea data-q="' +
+      esc(q || "") + '">' + esc(t("req.btn")) + "</button></div>"
     );
+  }
+  function bindTeaRequest(rootEl) {
+    $$("[data-req-tea]", rootEl).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        requestMissingTea({ name: btn.getAttribute("data-q") || "" });
+      });
+    });
+  }
+  /* opts: { name, texts:[읽어낸 글자], photoDataUrl } */
+  function requestMissingTea(opts) {
+    var o = opts || {};
+    var name = String(o.name || "").trim().slice(0, 80);
+    var texts = (o.texts || []).filter(Boolean).join(" / ").slice(0, 200);
+    if (memberLocked()) {
+      toast(t("member.commLockTitle"));
+      go("community");
+      renderPostList();
+      return;
+    }
+    var title = t("req.prefix") + (name ? " " + name : "");
+    var lines = [t("req.ask", { name: name || title })];
+    if (texts) lines.push(t("req.ocr", { texts: texts }));
+    var body = lines.join("\n").slice(0, 300);
+    var nick = effectiveNickname();
+    if (!nick) {
+      /* 닉네임이 아직 없으면 글쓰기 폼에 내용을 채워 넘깁니다
+         (첫 닉네임 고정 규칙은 기존 폼이 처리합니다). */
+      commState.type = "question";
+      commState.teaId = null;
+      commState.filter = "all";
+      pendingReqPhoto = o.photoDataUrl
+        ? { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl }
+        : null;
+      go("community");
+      renderCommFilters();
+      renderPostForm();
+      renderPostList();
+      var form = $("#postForm");
+      if (form) form.hidden = false;
+      var bodyEl = $("#postBody");
+      if (bodyEl) bodyEl.value = (title + "\n" + body).slice(0, 300);
+      var prev = $("#postPhotoPreview");
+      if (pendingReqPhoto && prev) {
+        prev.hidden = false;
+        var im = $("#postPhotoImg");
+        if (im) im.src = pendingReqPhoto.dataUrl;
+        var nm = $("#postPhotoName");
+        if (nm) nm.textContent = pendingReqPhoto.name;
+      }
+      if (form) form.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      var nickEl = $("#postNick");
+      if (nickEl) nickEl.focus();
+      toast(t("req.draft"));
+      return;
+    }
+    var post = {
+      id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      type: "question",
+      rating: 0,
+      teaId: null,
+      bagId: null,
+      teaName: title.slice(0, 120),
+      nickname: nick.slice(0, 20),
+      body: body,
+      flavors: [],
+      likes: 0,
+      helpful: 0,
+      createdAt: Date.now(),
+      lang: lang
+    };
+    var finish = function (photoFailed) {
+      var list = loadPosts();
+      list.push(post);
+      savePosts(list);
+      rememberMyPostId(post.id);
+      if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
+        window.TeaFaiSupabase.submitPost(post).then(function (res) {
+          if (res && res.ok) renderPostList();
+        });
+      }
+      commState.teaId = null;
+      commState.filter = "all";
+      go("community");
+      renderCommFilters();
+      renderPostList();
+      toast(photoFailed ? t("comm.photoFail") : t("req.posted"));
+    };
+    if (o.photoDataUrl) post.imageData = o.photoDataUrl;
+    if (o.photoDataUrl && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
+      window.TeaFaiSupabase.uploadPostPhoto(
+        { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl },
+        o.photoDataUrl
+      ).then(function (up) {
+        if (up && up.ok) {
+          post.imagePath = up.path;
+          finish(false);
+        } else {
+          finish(true);
+        }
+      }).catch(function () { finish(true); });
+    } else {
+      finish(false);
+    }
   }
 
   function collectionTeas(col) {
@@ -2051,10 +2154,12 @@
         t("guide.empty", { q: esc(guideState.q) }) +
         "</div>" +
         teaRequestHtml(guideState.q.trim());
+      bindTeaRequest(list);
       return;
     }
     out.push(teaRequestHtml(guideState.q.trim()));
     list.innerHTML = out.join("");
+    bindTeaRequest(list);
     renderBanners();
 
     $$("[data-toggle]", list).forEach(function (btn) {
@@ -6846,11 +6951,13 @@
           renderPostForm();
           renderPostList();
           clearPostPhoto();
+          pendingReqPhoto = null;
           toast(photoFailed ? t("comm.photoFail") : t("comm.posted"));
         };
-        if (postPhoto) post.imageData = postPhoto.dataUrl;
-        if (postPhoto && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
-          window.TeaFaiSupabase.uploadPostPhoto(postPhoto, postPhoto.dataUrl).then(function (up) {
+        var photoToSend = postPhoto || pendingReqPhoto;
+        if (photoToSend) post.imageData = photoToSend.dataUrl;
+        if (photoToSend && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
+          window.TeaFaiSupabase.uploadPostPhoto(photoToSend, photoToSend.dataUrl).then(function (up) {
             if (up && up.ok) {
               post.imagePath = up.path;
               finishPost(false);
@@ -7518,6 +7625,7 @@
     renderPartnerShops: function () {
       renderPartnerShops();
     },
+    requestMissingTea: requestMissingTea,
     partner: PARTNER,
     feature: FEATURE
   };
