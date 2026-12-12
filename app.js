@@ -4831,7 +4831,6 @@
     var stateCls = st.key === "open" ? " is-open" : "";
     var name = l10n(shop.name);
     var menu = shop.menus || [];
-    var match = tasteMatch(shop);
     var phone = shop.phone || null;
     var secondBtn = phone
       ? '<a class="sc-btn" href="tel:' +
@@ -4943,7 +4942,6 @@
         })
         .join("") +
       "</div>" +
-      (match ? '<span class="sc-match">' + esc(t("shop.match", { n: match })) + "</span>" : "") +
       /* 고정 매장은 카드 앞면에 지도 핀 링크(네이버·카카오·구글)를 바로 보여 줍니다 */
       (shop.pinned && mapLinks ? '<div class="sc-maps sc-maps-top">' + mapLinks + "</div>" : "") +
       '<div class="sc-actions">' +
