@@ -20985,7 +20985,36 @@ window.TEAFaiI18N = (function () {
     "sv": {"lens.lead":"Ta en bild på en tepåse eller teask så slår vi upp den i bladte-databasen och i butiken."}
   };
   var YUE42 = {"lens.lead":"影低茶包或者茶盒，我哋會喺葉茶資料庫同商店幫你搵。"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69];
+  /* ── 2026-12-12 V70: 스마트렌즈 안내 시작 문구 — 잎차 또는 티백 제품 포장지 (CHOI) ── */
+  var V70 = {
+    "ko": {"lens.lead":"잎차 또는 티백 제품 포장지를 찍으면 잎차 데이터베이스와 스토어에서 찾아드려요."},
+    "en": {"lens.lead":"Take a photo of loose-leaf tea or tea-bag product packaging and we will look it up in the leaf-tea database and the store."},
+    "zh-CN": {"lens.lead":"拍下散叶茶或茶包产品的包装照片，我们会在叶茶数据库和商店中为您查找。"},
+    "zh-TW": {"lens.lead":"拍下散葉茶或茶包產品的包裝照片，我們會在葉茶資料庫和商店中為您查找。"},
+    "ja": {"lens.lead":"リーフティーやティーバッグ製品のパッケージを撮影すると、葉茶データベースとストアから探します。"},
+    "hi": {"lens.lead":"पत्ती-चाय या टी बैग उत्पाद की पैकेजिंग की फ़ोटो लें, हम पत्ती-चाय डेटाबेस और स्टोर में खोजेंगे।"},
+    "es": {"lens.lead":"Haz una foto del envase de un té en hoja o de un producto de bolsitas y lo buscaremos en la base de datos de té en hoja y en la tienda."},
+    "ar": {"lens.lead":"التقط صورة لعبوة شاي الأوراق أو منتج أكياس الشاي وسنبحث عنه في قاعدة بيانات شاي الأوراق وفي المتجر."},
+    "fr": {"lens.lead":"Photographiez l'emballage d'un thé en feuilles ou d'un produit en sachets et nous le chercherons dans la base de données des thés en feuilles et dans la boutique."},
+    "ru": {"lens.lead":"Сфотографируйте упаковку листового чая или чайных пакетиков — мы найдём его в базе листового чая и в магазине."},
+    "ind": {"lens.lead":"Foto kemasan teh daun atau produk kantong teh, kami akan mencarinya di database teh daun dan di toko."},
+    "de": {"lens.lead":"Fotografieren Sie die Verpackung eines Blatttees oder Teebeutelprodukts – wir suchen in der Blatttee-Datenbank und im Shop."},
+    "tur": {"lens.lead":"Yaprak çay veya çay poşeti ürününün ambalajının fotoğrafını çekin, yaprak çay veritabanında ve mağazada arayalım."},
+    "vi": {"lens.lead":"Chụp ảnh bao bì trà lá hoặc sản phẩm túi trà, chúng tôi sẽ tìm trong cơ sở dữ liệu trà lá và cửa hàng."},
+    "th": {"lens.lead":"ถ่ายภาพบรรจุภัณฑ์ชาใบหรือผลิตภัณฑ์ถุงชา เราจะค้นหาในฐานข้อมูลชาใบและในร้านค้า"},
+    "ms": {"lens.lead":"Ambil foto pembungkusan teh daun atau produk uncang teh dan kami akan mencarinya dalam pangkalan data teh daun dan di kedai."},
+    "pt": {"lens.lead":"Fotografe a embalagem de um chá de folha ou produto em sachês e procuraremos no banco de dados de chás de folha e na loja."},
+    "pl": {"lens.lead":"Zrób zdjęcie opakowania herbaty liściastej lub produktu w torebkach, a poszukamy jej w bazie herbat liściastych i w sklepie."},
+    "nl": {"lens.lead":"Maak een foto van de verpakking van bladthee of een theezakjesproduct en wij zoeken het op in de bladthee-database en in de winkel."},
+    "mn": {"lens.lead":"Навчин цай эсвэл цайны ууттай бүтээгдэхүүний савлагааны зураг аваарай, навчин цайны мэдээллийн сан болон дэлгүүрээс хайна."},
+    "my": {"lens.lead":"အရွက်လက်ဖက်ရည် သို့မဟုတ် လက်ဖက်ရည်အိတ်ထုတ်ကုန်၏ ထုပ်ပိုးမှုကို ဓာတ်ပုံရိုက်ပါ၊ အရွက်လက်ဖက်ရည် ဒေတာဘေ့စ်နှင့် ဆိုင်တွင် ရှာပေးပါမည်။"},
+    "km": {"lens.lead":"ថតរូបការវេចខ្ចប់តែស្លឹក ឬផលិតផលកញ្ចប់តែ ហើយយើងនឹងស្វែងរកក្នុងមូលដ្ឋានទិន្នន័យតែស្លឹក និងក្នុងហាង។"},
+    "da": {"lens.lead":"Tag et billede af emballagen til løs bladte eller et teposeprodukt, så slår vi den op i bladte-databasen og i butikken."},
+    "fi": {"lens.lead":"Ota kuva irtolehtiteen tai teepussituotteen pakkauksesta, etsimme sen lehtiteetietokannasta ja kaupasta."},
+    "sv": {"lens.lead":"Ta en bild på förpackningen till löst bladte eller en tepåseprodukt så slår vi upp den i bladte-databasen och i butiken."}
+  };
+  var YUE43 = {"lens.lead":"影低散葉茶或者茶包產品嘅包裝，我哋會喺葉茶資料庫同商店幫你搵。"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -21041,6 +21070,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE40) merged[k] = YUE40[k];
       for (k in YUE41) merged[k] = YUE41[k];
       for (k in YUE42) merged[k] = YUE42[k];
+      for (k in YUE43) merged[k] = YUE43[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
