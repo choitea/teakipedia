@@ -20840,7 +20840,36 @@ window.TEAFaiI18N = (function () {
     "tl": {"stats.flavorHint": "Pumili ng mga tag ng lasa kapag nagtatala. Maiipon dito ang mga pinili mo."}
   };
   var YUE36 = {"stats.flavorHint": "記錄嗰陣揀下風味標籤，揀過嘅標籤會匯集喺呢度。"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63];
+  /* ── 2026-12-12 V64: 차 상세 버튼 문구 "이 차의 시음 기록 추가" 26개 언어. records.add와 분리해 차 상세에서만 사용 ── */
+  var V64 = {
+    "ko": {"records.addTea": "이 차의 시음 기록 추가"},
+    "en": {"records.addTea": "Add a tasting record for this tea"},
+    "zh-CN": {"records.addTea": "添加这款茶的品茶记录"},
+    "zh-TW": {"records.addTea": "添加這款茶的品茶記錄"},
+    "ja": {"records.addTea": "このお茶の試飲記録を追加"},
+    "hi": {"records.addTea": "इस चाय का स्वाद रिकॉर्ड जोड़ें"},
+    "es": {"records.addTea": "Añadir registro de cata de este té"},
+    "ar": {"records.addTea": "إضافة سجل تذوق هذا الشاي"},
+    "fr": {"records.addTea": "Ajouter une note de dégustation pour ce thé"},
+    "ru": {"records.addTea": "Добавить запись дегустации этого чая"},
+    "ind": {"records.addTea": "Tambah catatan cicip teh ini"},
+    "de": {"records.addTea": "Verkostungsnotiz für diesen Tee hinzufügen"},
+    "tur": {"records.addTea": "Bu çayın tadım kaydını ekle"},
+    "vi": {"records.addTea": "Thêm ghi chép nếm trà này"},
+    "th": {"records.addTea": "เพิ่มบันทึกการชิมชานี้"},
+    "ms": {"records.addTea": "Tambah rekod rasa teh ini"},
+    "pt": {"records.addTea": "Adicionar registro de degustação deste chá"},
+    "pl": {"records.addTea": "Dodaj zapis degustacji tej herbaty"},
+    "nl": {"records.addTea": "Proefnotitie voor deze thee toevoegen"},
+    "mn": {"records.addTea": "Энэ цайны амталгааны бүртгэл нэмэх"},
+    "fa": {"records.addTea": "افزودن سابقه چشیدن این چای"},
+    "my": {"records.addTea": "ဒီလက်ဖက်ရည် မြည်းစမ်းမှတ်တမ်း ထည့်ရန်"},
+    "km": {"records.addTea": "បន្ថែមកំណត់ត្រាភ្លក់តែនេះ"},
+    "he": {"records.addTea": "הוספת רישום טעימה לתה זה"},
+    "tl": {"records.addTea": "Magdagdag ng tala ng pagtikim ng tsaa na ito"}
+  };
+  var YUE37 = {"records.addTea": "加呢款茶嘅試茶記錄"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20890,6 +20919,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE34) merged[k] = YUE34[k];
       for (k in YUE35) merged[k] = YUE35[k];
       for (k in YUE36) merged[k] = YUE36[k];
+      for (k in YUE37) merged[k] = YUE37[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

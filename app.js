@@ -1993,7 +1993,7 @@
         : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
           item.id +
           '">' +
-          esc(t("records.add")) +
+          esc(t("records.addTea")) +
           "</button>" +
           '<div data-rec-form-slot></div>') +
       '<button class="btn btn-dark btn-block" type="button" data-timer="' +
