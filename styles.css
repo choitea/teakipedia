@@ -2361,9 +2361,9 @@ html[lang="zh-TW"] .quiz-q {
   align-items: center;
   justify-content: center;
   gap: 4px;
-  height: 34px;
+  height: 48px;
   padding: 0 10px;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid var(--line);
   background: var(--paper);
   color: var(--ink-soft);
@@ -2379,7 +2379,7 @@ html[lang="zh-TW"] .quiz-q {
   opacity: 0.8;
 }
 
-/* 지도·플레이스는 보조 버튼으로 작게 */
+/* 지도·플레이스는 보조 버튼(높이는 자세히와 동일하게 48px) */
 .sc-btn.primary {
   background: var(--paper);
   border-color: var(--line);
