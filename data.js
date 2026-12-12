@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 515종을 17개 언어로 수록
+   · 계열 9종 · 품종 515종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -3169,7 +3169,7 @@ window.TEAFaiData = (function () {
         "98도에서 30초, 2포 20초, 3포 25초.",
         "푸젠성 우이산, 해발 300~600m의 붉은 사암 협곡. 바위 그늘과 계곡 물이 향을 만듭니다.",
         "위조 → 요청 → 살청 → 유념 → 건조 → 배화(숯불에 3~6회).",
-        "철라한·백계관·수금귀와 함께 무이 4대 명총으로 꼽힙니다. 명나라 때 과거길의 수재 정현(丁顯)이 우이산의 차로 병이 나은 뒤 붉은 도포를 바위에 걸었다는 전설이 있습니다. 모수는 구룡과(九龍窠) 절벽의 여섯 그루로 전합니다.",
+        "철라한·백계관·수금귀와 함께 무이 4대 명총으로 꼽히며, 반천요를 더해 무이 5대 명총으로도 꼽힙니다. 명나라 때 과거길의 수재 정현(丁顯)이 우이산의 차로 병이 나은 뒤 붉은 도포를 바위에 걸었다는 전설이 있습니다. 모수는 구룡과(九龍窠) 절벽의 여섯 그루로 전합니다.",
         "구운 곡물·코코아·젖은 바위 냄새, 두꺼운 바디, 긴 여운.",
         "양고기 구이, 훈제 오리, 된장찌개 같은 된장 요리, 카카오 함량이 높은 다크초콜릿과 잘 맞습니다. 구운 곡물과 코코아 향이 훈연 향·된장의 구수함과 겹치고, 두꺼운 바디가 진한 맛에 밀리지 않습니다. 신맛이 강한 샐러드나 초절임과는 향이 부딪힙니다.",
         "끓는 물 98~100도. 첫 물은 세차. 배화한 차는 3포부터 향이 열립니다.",
@@ -3184,7 +3184,7 @@ window.TEAFaiData = (function () {
         "98 °C: 30 seconds, then 20, then 25.",
         "The red sandstone gorges of Mount Wuyi in Fujian, 300–600 m; rock shade and stream water make the aroma.",
         "Withering → bruising → firing → rolling → drying → charcoal roasting, three to six times.",
-        "It is counted, with Tie Luo Han, Bai Ji Guan and Shui Jin Gui, among the four famous Wuyi mingcong. Legend has it that Ding Xian, a scholar on his way to the examinations, was cured by Wuyi tea and hung his red robe on the rock in thanks; the mother bushes are the six on the Jiulongke cliff.",
+        "It is counted, with Tie Luo Han, Bai Ji Guan and Shui Jin Gui, among the four famous Wuyi mingcong, and with Ban Tian Yao among the five great Wuyi mingcong. Legend has it that Ding Xian, a scholar on his way to the examinations, was cured by Wuyi tea and hung his red robe on the rock in thanks; the mother bushes are the six on the Jiulongke cliff.",
         "Roasted grain, cocoa and wet rock, a thick body and a long finish.",
         "It goes well with grilled lamb, smoked duck, soybean-paste dishes such as doenjang stew, and high-cacao dark chocolate. The roasted grain and cocoa notes overlap with smoky flavors and the savoriness of fermented paste, and the thick body stands up to rich food. Its aroma clashes with sharply sour salads or pickles.",
         "98–100 °C. Rinse first. A roasted tea opens from the third infusion.",
@@ -3199,7 +3199,7 @@ window.TEAFaiData = (function () {
         "98度泡30秒，第二泡20秒，第三泡25秒。",
         "福建武夷山，海拔300~600米的红色砂岩峡谷，岩荫与溪水造就香气。",
         "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 炭焙（3~6次）。",
-        "与铁罗汉、白鸡冠、水金龟同列武夷四大名丛。相传明代赴考的书生丁显因武夷茶治愈顽疾，把红袍披在岩上以示感恩；母树为九龙窠岩壁上的六株。",
+        "与铁罗汉、白鸡冠、水金龟同列武夷四大名丛，加上半天腰又称武夷五大名丛。相传明代赴考的书生丁显因武夷茶治愈顽疾，把红袍披在岩上以示感恩；母树为九龙窠岩壁上的六株。",
         "焙谷、可可与湿岩气息，汤体厚，余韵长。",
         "与烤羊肉、烟熏鸭、大酱炖菜等豆酱菜肴和高可可含量黑巧克力都很搭配。烤谷物与可可香气与烟熏味和发酵酱的咸鲜重叠，厚实的体感能站稳于丰盛食物。它的香气与尖锐酸味的沙拉或泡菜相冲突。",
         "98~100度沸水。第一泡洗茶。焙火车从第三泡开始展开。",
@@ -3214,7 +3214,7 @@ window.TEAFaiData = (function () {
         "98度泡30秒，第二泡20秒，第三泡25秒。",
         "福建武夷山，海拔300~600米的紅色砂岩峽谷，岩蔭與溪水造就香氣。",
         "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 炭焙（3~6次）。",
-        "與鐵羅漢、白雞冠、水金龜同列武夷四大名欉。相傳明代赴考的書生丁顯因武夷茶治癒頑疾，把紅袍披在岩上以示感恩；母樹為九龍窠岩壁上的六株。",
+        "與鐵羅漢、白雞冠、水金龜同列武夷四大名欉，加上半天腰又稱武夷五大名欉。相傳明代赴考的書生丁顯因武夷茶治癒頑疾，把紅袍披在岩上以示感恩；母樹為九龍窠岩壁上的六株。",
         "焙穀、可可與濕岩氣息，湯體厚，餘韻長。",
         "很適合搭配烤羊肉、煙燻鴨、大醬鍋等豆瓣醬類料理,以及高可可含量的黑巧克力。烘烤穀物與可可的香氣與煙燻味、發酵醬料的鮮鹹重疊,厚實的茶體能站得住豐盛的食物。它的香氣與酸味尖銳的沙拉或泡菜衝突。",
         "98~100度沸水。第一泡洗茶。焙火茶從第三泡開始展開。",
@@ -3804,7 +3804,7 @@ window.TEAFaiData = (function () {
         "85~90도에서 2분 30초, 2포 3분.",
         "인도 서벵골 다즐링, 히말라야 남쪽 기슭 해발 2,000m 안팎의 안개 차밭.",
         "위조 → 유념 → 짧은 산화 → 건조. 퍼스트 플러시는 산화를 30% 아래로 멈춰 푸른 잎을 남깁니다.",
-        "1835년 영국이 이 지역을 넘겨받은 뒤, 1841년 캠벨 박사가 중국 차나무를 처음 심으며 시작된 산지입니다. 상업 재배는 아쌈이 앞섰습니다. ‘차의 샴페인’이라는 별명은 머스캣 향에서 왔습니다.",
+        "1835년 영국이 이 지역을 넘겨받은 뒤, 1841년 캠벨 박사가 중국 차나무를 처음 심으며 시작된 산지입니다. 상업 재배는 아쌈이 앞섰습니다. ‘차의 샴페인’이라는 별명은 머스캣 향에서 왔습니다. 다즐링·우바·기문은 세계 3대 홍차로 꼽힙니다.",
         "청포도·머스캣·흰 꽃, 가볍고 떫음이 적습니다.",
         "스콘과 과일 타르트, 흰살생선 구이, 레몬 마들렌이 잘 어울립니다. 청포도와 머스캣의 맑은 향이 가벼운 음식의 섬세한 맛을 가리지 않고 살려 줍니다. 진한 크림소스나 매운 양념은 섬세한 향을 덮으니 피하세요.",
         "85~90도에서 2분 30초. 우유는 넣지 않습니다.",
@@ -3819,7 +3819,7 @@ window.TEAFaiData = (function () {
         "85–90 °C for 2½ minutes, then 3.",
         "Darjeeling in West Bengal, on the southern Himalaya at around 2,000 m, in misty gardens.",
         "Withering → rolling → a short oxidation → drying. First flush stops oxidation below 30%, leaving green leaf.",
-        "The district began after Britain took over the area in 1835; Dr Campbell first planted Chinese bushes in 1841. Commercial tea growing began earlier in Assam. The champagne nickname comes from its muscatel note.",
+        "The district began after Britain took over the area in 1835; Dr Campbell first planted Chinese bushes in 1841. Commercial tea growing began earlier in Assam. The champagne nickname comes from its muscatel note. Darjeeling, Uva and Keemun are counted among the world's three great black teas.",
         "Green grape, muscatel and white flowers, light with little astringency.",
         "Scones, fruit tarts, grilled white fish and lemon madeleines pair beautifully. Its clear green-grape and muscatel notes lift delicate flavours instead of covering them. Avoid heavy cream sauces or spicy seasonings, which would smother its fine aroma.",
         "85–90 °C for 2½ minutes. No milk.",
@@ -3834,7 +3834,7 @@ window.TEAFaiData = (function () {
         "85~90度泡2分30秒，第二泡3分钟。",
         "印度西孟加拉大吉岭，喜马拉雅南麓海拔2000米上下的云雾茶园。",
         "萎凋 → 揉捻 → 短时间发酵 → 干燥。春摘把发酵停在30%以下，留下青绿的叶。",
-        "1835年英国接管此地后，1841年坎贝尔博士首次种下中国茶树。商业种茶则以阿萨姆更早。香槟之名来自麝香葡萄香。",
+        "1835年英国接管此地后，1841年坎贝尔博士首次种下中国茶树。商业种茶则以阿萨姆更早。香槟之名来自麝香葡萄香。大吉岭、乌伐与祁门并称世界三大红茶。",
         "青葡萄、麝香葡萄与白花，轻盈、涩味少。",
         "司康饼、水果塔、烤白肉鱼和柠檬玛德琳搭配极佳。它清澈的青葡萄与麝香气息提升精致滋味而不是盖住它们。避免浓重奶油酱汁或辛辣调味，会闷住它精细的香气。",
         "85~90度2分30秒。不加牛奶。",
@@ -3849,7 +3849,7 @@ window.TEAFaiData = (function () {
         "85~90度泡2分30秒，第二泡3分鐘。",
         "印度西孟加拉大吉嶺，喜馬拉雅南麓海拔2000米上下的雲霧茶園。",
         "萎凋 → 揉捻 → 短時間發酵 → 乾燥。春摘把發酵停在30%以下，留下青綠的葉。",
-        "1835年英國接管此地後，1841年坎貝爾博士首次種下中國茶樹。商業種茶則以阿薩姆更早。香檳之名來自麝香葡萄香。",
+        "1835年英國接管此地後，1841年坎貝爾博士首次種下中國茶樹。商業種茶則以阿薩姆更早。香檳之名來自麝香葡萄香。大吉嶺、烏伐與祁門並稱世界三大紅茶。",
         "青葡萄、麝香葡萄與白花，輕盈、澀味少。",
         "司康、水果塔、烤白肉魚和檸檬瑪德蓮搭配起來非常美妙。它清澈的青葡萄與麝香香氣能提升細緻的味道,而不是蓋住它們。避免濃重的奶油醬或辛辣調味,以免悶住它精細的香氣。",
         "85~90度2分30秒。不加牛奶。",
@@ -4040,7 +4040,7 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "1~2회",
         "90~95도에서 3분, 2포 3분 30초.",
-        "스리랑카 누와라 엘리야, 해발 1,800m 이상(평균 2,000m). 실론에서 가장 높은 산지.",
+        "스리랑카 누와라 엘리야, 해발 1,800m 이상(평균 2,000m). 실론에서 가장 높은 산지. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 서늘한 기후라 산화가 느려 섬세한 향이 남습니다.",
         "19세기 커피 병해 이후 스리랑카 전역이 차로 바뀌었고, 누와라 엘리야는 ‘실론의 샴페인’이라 불립니다.",
         "시트러스·흰 꽃·옅은 민트, 가볍고 밝습니다.",
@@ -4055,7 +4055,7 @@ window.TEAFaiData = (function () {
         "3 g to 200 ml",
         "1–2 infusions",
         "90–95 °C for 3 minutes, then 3½.",
-        "Nuwara Eliya in Sri Lanka, above 1,800 m (average 2,000 m), the island's highest district.",
+        "Nuwara Eliya in Sri Lanka, above 1,800 m (average 2,000 m), the island's highest district. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying. Cool air slows oxidation, so the aroma stays fine.",
         "After coffee blight in the 19th century the island turned to tea; Nuwara Eliya is called the champagne of Ceylon.",
         "Citrus, white flowers and a touch of mint, light and bright.",
@@ -4070,7 +4070,7 @@ window.TEAFaiData = (function () {
         "200毫升配3克",
         "1~2泡",
         "90~95度泡3分钟，第二泡3分30秒。",
-        "斯里兰卡努沃勒埃利耶，海拔1800米以上（平均2000米），锡兰最高的产区。",
+        "斯里兰卡努沃勒埃利耶，海拔1800米以上（平均2000米），锡兰最高的产区，锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。气候凉爽发酵慢，香气细腻。",
         "19世纪咖啡病害后全岛改种茶，努沃勒埃利耶被称为“锡兰的香槟”。",
         "柑橘、白花与一点薄荷，轻盈明亮。",
@@ -4085,7 +4085,7 @@ window.TEAFaiData = (function () {
         "200毫升配3公克",
         "1~2泡",
         "90~95度泡3分鐘，第二泡3分30秒。",
-        "斯里蘭卡努沃勒埃利耶，海拔1800米以上（平均2000米），錫蘭最高的產區。",
+        "斯里蘭卡努沃勒埃利耶，海拔1800米以上（平均2000米），錫蘭最高的產區，錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。氣候涼爽發酵慢，香氣細膩。",
         "19世紀咖啡病害後全島改種茶，努沃勒埃利耶被稱為「錫蘭的香檳」。",
         "柑橘、白花與一點薄荷，輕盈明亮。",
@@ -4186,9 +4186,9 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "1~2회",
         "95도에서 3분.",
-        "스리랑카 우바, 해발 1,000~1,600m. 두 계절풍이 만나는 동쪽 사면으로, 7~9월 건기에 향이 가장 좋습니다.",
+        "스리랑카 우바, 해발 1,000~1,600m. 두 계절풍이 만나는 동쪽 사면으로, 7~9월 건기에 향이 가장 좋습니다. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 건기의 잎은 향이 강하고 수색이 밝습니다.",
-        "우바의 동풍 시기 차는 세계에서 가장 청량한 홍차로 꼽힙니다.",
+        "우바의 동풍 시기 차는 세계에서 가장 청량한 홍차로 꼽힙니다. 다즐링·우바·기문은 세계 3대 홍차로 꼽힙니다.",
         "멘톨·유칼립투스 같은 청량감, 끝의 떫음.",
         "신선한 과일, 부드러운 치즈, 레몬을 넣은 아이스티, 민트 샐러드가 어울립니다. 멘톨과 유칼립투스 같은 시원한 향이 느끼한 치즈 뒤에 입안을 개운하게 씻어 줍니다. 따뜻하고 진한 스튜와는 향의 결이 달라 따로 즐기는 편이 낫습니다.",
         "95도에서 3분. 아이스티로 탁월합니다.",
@@ -4201,9 +4201,9 @@ window.TEAFaiData = (function () {
         "3 g to 200 ml",
         "1–2 infusions",
         "95 °C for 3 minutes.",
-        "Uva in Sri Lanka, 1,000–1,600 m on the eastern slopes, where both monsoons meet; the July–September dry season is the finest.",
+        "Uva in Sri Lanka, 1,000–1,600 m on the eastern slopes, where both monsoons meet; the July–September dry season is the finest. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying. Dry-season leaf is aromatic and bright.",
-        "Uva tea picked in the eastern-wind season is counted among the world's coolest black teas.",
+        "Uva tea picked in the eastern-wind season is counted among the world's coolest black teas. Darjeeling, Uva and Keemun are counted among the world's three great black teas.",
         "Menthol and eucalyptus, with astringency at the end.",
         "Fresh fruit, soft cheese, lemon iced tea and mint salads go well. Its cool menthol and eucalyptus notes rinse the palate clean after rich cheese. Warm, heavy stews pull in a different direction, so it is better enjoyed apart from them.",
         "95 °C for 3 minutes. Outstanding iced.",
@@ -4216,9 +4216,9 @@ window.TEAFaiData = (function () {
         "200毫升配3克",
         "1~2泡",
         "95度泡3分钟。",
-        "斯里兰卡乌伐，海拔1000~1600米，位于两季风交汇的东坡，7~9月干季香气最好。",
+        "斯里兰卡乌伐，海拔1000~1600米，位于两季风交汇的东坡，7~9月干季香气最好。锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。干季的叶子香强、汤色亮。",
-        "乌伐东风期的茶被认为世界上最清凉的红茶之一。",
+        "乌伐东风期的茶被认为世界上最清凉的红茶之一。大吉岭、乌伐与祁门并称世界三大红茶。",
         "薄荷、尤加利般的清凉，尾端带涩。",
         "新鲜水果、软奶酪、柠檬冰茶和薄荷沙拉都很合适。它清凉的薄荷醇与桉树气息在丰润奶酪之后干净地漱清口腔。温热厚重的炖菜走向不同方向，因此最好分开享用。",
         "95度3分钟。做冰茶极好。",
@@ -4231,9 +4231,9 @@ window.TEAFaiData = (function () {
         "200毫升配3公克",
         "1~2泡",
         "95度泡3分鐘。",
-        "斯里蘭卡烏伐，海拔1000~1600米，位於兩季風交匯的東坡，7~9月乾季香氣最好。",
+        "斯里蘭卡烏伐，海拔1000~1600米，位於兩季風交匯的東坡，7~9月乾季香氣最好。錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。乾季的葉子香強、湯色亮。",
-        "烏伐東風期的茶被認為世界上最清涼的紅茶之一。",
+        "烏伐東風期的茶被認為世界上最清涼的紅茶之一。大吉嶺、烏伐與祁門並稱世界三大紅茶。",
         "薄荷、尤加利般的清涼，尾端帶澀。",
         "新鮮水果、軟質起司、檸檬冰茶和薄荷沙拉都很合適。它清涼的薄荷醇與尤加利香能在豐潤的起司之後清新地洗淨味蕾。溫熱厚重的燉菜方向不同,因此最好分開享用。",
         "95度3分鐘。做冰茶極好。",
@@ -4259,7 +4259,7 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "1~2회",
         "95도에서 3분.",
-        "스리랑카 딤불라, 해발 1,100~1,600m.",
+        "스리랑카 딤불라, 해발 1,100~1,600m. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 1~3월 건기 차가 향이 가장 좋습니다.",
         "딤불라는 실론 홍차 수출의 중심지이며, 영국식 아침 홍차 블렌드의 기둥으로 쓰입니다.",
         "꽃·시트러스·몰트의 균형, 적당한 떫음.",
@@ -4274,7 +4274,7 @@ window.TEAFaiData = (function () {
         "3 g to 200 ml",
         "1–2 infusions",
         "95 °C for 3 minutes.",
-        "Dimbula, Sri Lanka, at 1,100–1,600 m.",
+        "Dimbula, Sri Lanka, at 1,100–1,600 m. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying; the January–March dry season is the most fragrant.",
         "Dimbula is the centre of Ceylon's tea trade and a pillar of English breakfast blends.",
         "Flower, citrus and malt in balance, with moderate astringency.",
@@ -4289,7 +4289,7 @@ window.TEAFaiData = (function () {
         "200毫升配3克",
         "1~2泡",
         "95度泡3分钟。",
-        "斯里兰卡丁布拉，海拔1100~1600米。",
+        "斯里兰卡丁布拉，海拔1100~1600米，锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。1~3月干季的茶香气最好。",
         "丁布拉是锡兰红茶贸易的中心，也是英式早餐茶拼配的支柱。",
         "花香、柑橘与麦芽均衡，涩度适中。",
@@ -4304,7 +4304,7 @@ window.TEAFaiData = (function () {
         "200毫升配3公克",
         "1~2泡",
         "95度泡3分鐘。",
-        "斯里蘭卡丁布拉，海拔1100~1600米。",
+        "斯里蘭卡丁布拉，海拔1100~1600米，錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。1~3月乾季的茶香氣最好。",
         "丁布拉是錫蘭紅茶貿易的中心，也是英式早餐茶拼配的支柱。",
         "花香、柑橘與麥芽均衡，澀度適中。",
@@ -4332,7 +4332,7 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "1~2회",
         "95도에서 3분.",
-        "스리랑카 사바라가무와, 해발 0~610m.",
+        "스리랑카 사바라가무와, 해발 0~610m. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 습한 기후로 잎이 부드럽습니다.",
         "사바라가무와는 실론 차 산지 가운데 하나로, 과일 향이 특징입니다.",
         "잘 익은 과일과 꿀, 부드러운 바디.",
@@ -4347,7 +4347,7 @@ window.TEAFaiData = (function () {
         "3 g to 200 ml",
         "1–2 infusions",
         "95 °C for 3 minutes.",
-        "Sabaragamuwa, Sri Lanka, from sea level to 610 m.",
+        "Sabaragamuwa, Sri Lanka, from sea level to 610 m. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying; the humid climate keeps the leaf soft.",
         "One of Ceylon's tea regions, known for a fruity note.",
         "Ripe fruit and honey with a soft body.",
@@ -4362,7 +4362,7 @@ window.TEAFaiData = (function () {
         "200毫升配3克",
         "1~2泡",
         "95度泡3分钟。",
-        "斯里兰卡萨巴拉加穆瓦，海拔0~610米。",
+        "斯里兰卡萨巴拉加穆瓦，海拔0~610米，锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。气候潮湿，叶片柔软。",
         "萨巴拉加穆瓦是锡兰茶产区之一，以果香著称。",
         "熟果与蜂蜜，汤体柔和。",
@@ -4377,7 +4377,7 @@ window.TEAFaiData = (function () {
         "200毫升配3公克",
         "1~2泡",
         "95度泡3分鐘。",
-        "斯里蘭卡薩巴拉加穆瓦，海拔0~610米。",
+        "斯里蘭卡薩巴拉加穆瓦，海拔0~610米，錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。氣候潮濕，葉片柔軟。",
         "薩巴拉加穆瓦是錫蘭茶產區之一，以果香著稱。",
         "熟果與蜂蜜，湯體柔和。",
@@ -4405,7 +4405,7 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "1~2회",
         "95도에서 3분.",
-        "스리랑카 캔디, 해발 600~1,300m.",
+        "스리랑카 캔디, 해발 600~1,300m. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 1867년 제임스 테일러가 룰콘데라에서 상업 재배를 시작했습니다.",
         "스리랑카 차 산업은 1867년 캔디의 룰콘데라 농장에서 테일러가 차를 심은 데서 시작되었습니다.",
         "부드러운 몰트와 꽃, 떫음이 적습니다.",
@@ -4420,7 +4420,7 @@ window.TEAFaiData = (function () {
         "3 g to 200 ml",
         "1–2 infusions",
         "95 °C for 3 minutes.",
-        "Kandy, Sri Lanka, at 600–1,300 m.",
+        "Kandy, Sri Lanka, at 600–1,300 m. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying. James Taylor planted the first commercial garden at Loolecondera in 1867.",
         "Sri Lanka's tea industry started in 1867 on Taylor's Loolecondera estate near Kandy.",
         "Soft malt and flowers, little astringency.",
@@ -4435,7 +4435,7 @@ window.TEAFaiData = (function () {
         "200毫升配3克",
         "1~2泡",
         "95度泡3分钟。",
-        "斯里兰卡康提，海拔600~1300米。",
+        "斯里兰卡康提，海拔600~1300米，锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。1867年詹姆斯·泰勒在卢尔孔德拉种下第一批商业茶树。",
         "斯里兰卡茶业始于1867年康提的卢尔孔德拉庄园。",
         "柔和的麦芽与花香，涩味少。",
@@ -4450,7 +4450,7 @@ window.TEAFaiData = (function () {
         "200毫升配3公克",
         "1~2泡",
         "95度泡3分鐘。",
-        "斯里蘭卡康提，海拔600~1300米。",
+        "斯里蘭卡康提，海拔600~1300米，錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。1867年詹姆斯·泰勒在盧爾孔德拉種下第一批商業茶樹。",
         "斯里蘭卡茶業始於1867年康提的盧爾孔德拉莊園。",
         "柔和的麥芽與花香，澀味少。",
@@ -4478,7 +4478,7 @@ window.TEAFaiData = (function () {
         "200ml에 4g",
         "1~2회",
         "98도에서 3분 30초.",
-        "스리랑카 루후나, 해발 0~600m 남부 저지.",
+        "스리랑카 루후나, 해발 0~600m 남부 저지. 실론 7대 산지 중 하나입니다.",
         "위조 → 유념 → 산화 → 건조. 더운 기후로 산화가 빨라 색이 진합니다.",
         "루후나는 실론 차 가운데 수색이 가장 진해 밀크티용으로 많이 수출됩니다.",
         "진한 붉은 색, 굵은 몰트, 강한 떫음.",
@@ -4493,7 +4493,7 @@ window.TEAFaiData = (function () {
         "4 g to 200 ml",
         "1–2 infusions",
         "98 °C for 3½ minutes.",
-        "Ruhuna in southern Sri Lanka, 0–600 m.",
+        "Ruhuna in southern Sri Lanka, 0–600 m. One of Ceylon's seven tea regions.",
         "Withering → rolling → oxidation → drying; the heat speeds oxidation and deepens the colour.",
         "Ruhuna gives Ceylon's darkest liquor and goes largely into milk tea.",
         "Deep red, broad malt, strong astringency.",
@@ -4508,7 +4508,7 @@ window.TEAFaiData = (function () {
         "200毫升配4克",
         "1~2泡",
         "98度泡3分30秒。",
-        "斯里兰卡鲁忽努，海拔0~600米南部低地。",
+        "斯里兰卡鲁忽努，海拔0~600米南部低地，锡兰七大产区之一。",
         "萎凋 → 揉捻 → 发酵 → 干燥。天气热发酵快，汤色更深。",
         "鲁忽努的汤色是锡兰茶中最深的，多用作奶茶。",
         "深红汤色，厚重的麦芽，涩味强。",
@@ -4523,7 +4523,7 @@ window.TEAFaiData = (function () {
         "200毫升配4公克",
         "1~2泡",
         "98度泡3分30秒。",
-        "斯里蘭卡魯忽努，海拔0~600米南部低地。",
+        "斯里蘭卡魯忽努，海拔0~600米南部低地，錫蘭七大產區之一。",
         "萎凋 → 揉捻 → 發酵 → 乾燥。天氣熱發酵快，湯色更深。",
         "魯忽努的湯色是錫蘭茶中最深的，多用作奶茶。",
         "深紅湯色，厚重的麥芽，澀味強。",
@@ -4555,7 +4555,7 @@ window.TEAFaiData = (function () {
         "90~95도에서 2분 30초.",
         "안후이성 치먼, 황산 서쪽. 차밭의 대부분이 해발 100~350m에 있습니다.",
         "위조 → 유념 → 산화 → 건조 → 정형. 잎을 가늘게 말아 천천히 산화시킵니다.",
-        "1875년 치먼의 여간신(余干臣)이 푸젠의 홍차 제법을 들여와 만들었다고 전합니다. ‘기문향’은 세계 3대 향으로 꼽힙니다.",
+        "1875년 치먼의 여간신(余干臣)이 푸젠의 홍차 제법을 들여와 만들었다고 전합니다. ‘기문향’은 세계 3대 향으로 꼽힙니다. 기문·전홍·천홍은 중국 3대 공부홍차로 꼽힙니다.",
         "장미·난초·다크초콜릿, 부드러운 떫음과 긴 여운.",
         "다크초콜릿, 훈제 오리, 구운 버섯, 호밀빵 토스트가 어울립니다. 장미와 난초의 우아한 향에 다크초콜릿 같은 깊이가 더해져 훈제 요리의 풍미와 긴 여운으로 이어집니다. 신맛이 강한 피클류는 섬세한 향을 끊으니 곁들이지 마세요.",
         "90~95도에서 2분 30초. 우유 없이 향을 즐깁니다.",
@@ -4570,7 +4570,7 @@ window.TEAFaiData = (function () {
         "90–95 °C for 2½ minutes.",
         "Qimen in Anhui, west of Huangshan; most gardens lie at 100–350 m.",
         "Withering → rolling → oxidation → drying → sorting, with the leaf rolled fine and oxidised slowly.",
-        "Tradition says Yu Ganchen of Qimen brought the Fujian method here in 1875; the Keemun aroma is counted among the world's three great tea aromas.",
+        "Tradition says Yu Ganchen of Qimen brought the Fujian method here in 1875; the Keemun aroma is counted among the world's three great tea aromas. Keemun, Dianhong and Chuanhong are counted among China's three great gongfu black teas.",
         "Rose, orchid and dark chocolate, soft astringency and a long finish.",
         "Dark chocolate, smoked duck, roasted mushrooms and rye toast pair beautifully. Rose and orchid elegance over a dark-chocolate depth carries into smoked dishes with a long finish. Sharp pickles would cut through its delicate aroma.",
         "90–95 °C for 2½ minutes. No milk.",
@@ -4585,7 +4585,7 @@ window.TEAFaiData = (function () {
         "90~95度泡2分30秒。",
         "安徽祁门，黄山以西，茶园多在海拔100~350米。",
         "萎凋 → 揉捻 → 发酵 → 干燥 → 筛分。叶子揉细、慢慢发酵。",
-        "相传1875年祁门人余干臣从福建引入红茶制法。“祁门香”被视为世界三大茶香之一。",
+        "相传1875年祁门人余干臣从福建引入红茶制法。“祁门香”被视为世界三大茶香之一。祁红、滇红与川红并称中国三大工夫红茶。",
         "玫瑰、兰花与黑巧克力，涩味柔，余韵长。",
         "黑巧克力、烟熏鸭、烤蘑菇和黑麦吐司搭配极佳。玫瑰与兰花的优雅覆于黑巧克力的深度之上，延续到烟熏菜肴，尾韵悠长。尖锐的泡菜会穿透它细腻的香气。",
         "90~95度2分30秒。不加奶。",
@@ -4600,7 +4600,7 @@ window.TEAFaiData = (function () {
         "90~95度泡2分30秒。",
         "安徽祁門，黃山以西，茶園多在海拔100~350米。",
         "萎凋 → 揉捻 → 發酵 → 乾燥 → 篩分。葉子揉細、慢慢發酵。",
-        "相傳1875年祁門人余干臣從福建引入紅茶製法。「祁門香」被視為世界三大茶香之一。",
+        "相傳1875年祁門人余干臣從福建引入紅茶製法。「祁門香」被視為世界三大茶香之一。祁紅、滇紅與川紅並稱中國三大工夫紅茶。",
         "玫瑰、蘭花與黑巧克力，澀味柔，餘韻長。",
         "黑巧克力、煙燻鴨、烤蘑菇和裸麥吐司搭配起來非常美妙。玫瑰與蘭花的優雅覆在黑巧克力的深度之上,帶入煙燻料理並留下悠長尾韻。酸味尖銳的醃菜會切斷它細緻的香氣。",
         "90~95度2分30秒。不加奶。",
@@ -4777,7 +4777,7 @@ window.TEAFaiData = (function () {
         "95도에서 3분.",
         "윈난성 린창·펑칭, 해발 1,500~2,000m의 대엽종 차밭.",
         "위조 → 유념 → 산화 → 건조. 큰잎을 오래 산화해 금색 싹이 드러납니다.",
-        "1939년 펑칭에서 처음 만들어진 비교적 젊은 홍차입니다.",
+        "1939년 펑칭에서 처음 만들어진 비교적 젊은 홍차입니다. 기문·전홍·천홍은 중국 3대 공부홍차로 꼽힙니다.",
         "꿀·말린 자두·몰트, 두꺼운 바디.",
         "볶음 요리 같은 중식, 바비큐, 꿀을 넣은 밀크티, 월병이 어울립니다. 꿀과 말린 자두의 단맛, 두꺼운 바디가 기름진 중식과 숯불 향을 받아 내고 식후 입안을 든든히 정리해 줍니다. 맑은 회처럼 담백한 음식은 바디에 눌릴 수 있습니다.",
         "95도에서 3분. 우유를 넣어도 힘이 남습니다.",
@@ -4792,7 +4792,7 @@ window.TEAFaiData = (function () {
         "95 °C for 3 minutes.",
         "Lincang and Fengqing in Yunnan, 1,500–2,000 m, large-leaf gardens.",
         "Withering → rolling → long oxidation → drying, which brings out golden buds.",
-        "First made in Fengqing in 1939 — a young black tea.",
+        "First made in Fengqing in 1939 — a young black tea. Keemun, Dianhong and Chuanhong are counted among China's three great gongfu black teas.",
         "Honey, dried plum and malt with a thick body.",
         "Stir-fried Chinese dishes, barbecue, honey milk tea and mooncakes pair well. Honey and dried-plum sweetness with a thick body stands up to oily food and char, settling the palate after a meal. Very plain dishes like sashimi can be overwhelmed.",
         "95 °C for 3 minutes; still has strength under milk.",
@@ -4807,7 +4807,7 @@ window.TEAFaiData = (function () {
         "95度泡3分钟。",
         "云南临沧、凤庆，海拔1500~2000米的大叶种茶园。",
         "萎凋 → 揉捻 → 长发酵 → 干燥。大叶久发酵，显出金色芽头。",
-        "1939年在凤庆首次制成，是较年轻的红茶。",
+        "1939年在凤庆首次制成，是较年轻的红茶。祁红、滇红与川红并称中国三大工夫红茶。",
         "蜂蜜、干李与麦芽，汤体厚。",
         "中式炒菜、烧烤、蜂蜜奶茶和月饼搭配得很好。蜂蜜与干梅的甘甜加上厚实体感，能站稳于油腻食物与炭火，在餐后安定口腔。生鱼片等非常朴素的菜肴可能被压倒。",
         "95度3分钟。加奶仍有力量。",
@@ -4822,7 +4822,7 @@ window.TEAFaiData = (function () {
         "95度泡3分鐘。",
         "雲南臨滄、鳳慶，海拔1500~2000米的大葉種茶園。",
         "萎凋 → 揉捻 → 長發酵 → 乾燥。大葉久發酵，顯出金色芽頭。",
-        "1939年在鳳慶首次製成，是較年輕的紅茶。",
+        "1939年在鳳慶首次製成，是較年輕的紅茶。祁紅、滇紅與川紅並稱中國三大工夫紅茶。",
         "蜂蜜、乾李與麥芽，湯體厚。",
         "中式炒菜、燒烤、蜂蜜奶茶和月餅搭配起來很好。蜂蜜與梅乾的甜味加上厚實茶體,能站得住油膩食物與炭火,餐後讓味蕾安定。生魚片等非常清淡的料理可能被壓過。",
         "95度3分鐘。加奶仍有力量。",
@@ -36546,19 +36546,19 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "무이 4대 명총(대홍포·철라한·백계관·수금귀) 중 하나로, 명총 가운데서도 오래된 품종으로 꼽힙니다."
+        "무이 4대 명총(대홍포·철라한·백계관·수금귀) 중 하나로, 반천요를 더한 무이 5대 명총에도 듭니다. 명총 가운데서도 오래된 품종으로 꼽힙니다."
       ],
       "en": [
         "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
-        "One of the four great Wuyi mingcong — Da Hong Pao, Tie Luo Han, Bai Ji Guan, Shui Jin Gui — and among the oldest of them."
+        "One of the four great Wuyi mingcong — Da Hong Pao, Tie Luo Han, Bai Ji Guan, Shui Jin Gui — and, with Ban Tian Yao, one of the five great Wuyi mingcong; among the oldest of them."
       ],
       "zh-CN": [
         "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "武夷四大名丛（大红袍、铁罗汉、白鸡冠、水金龟）之一，也是名丛中历史最久的品种之一。"
+        "武夷四大名丛（大红袍、铁罗汉、白鸡冠、水金龟）之一，加上半天腰又称武夷五大名丛，也是名丛中历史最久的品种之一。"
       ],
       "zh-TW": [
         "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "武夷四大名欉（大紅袍、鐵羅漢、白雞冠、水金龜）之一，也是名欉中歷史最久的品種之一。"
+        "武夷四大名欉（大紅袍、鐵羅漢、白雞冠、水金龜）之一，加上半天腰又稱武夷五大名欉，也是名欉中歷史最久的品種之一。"
       ]
     },
     "ko": {
@@ -36662,19 +36662,19 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조 → 약한 배화. 연한 잎색을 살리려고 배화를 가볍게 합니다.",
-        "새싹이 연한 황백색으로 돋아 다른 차나무들 사이에서 한눈에 띄는 품종입니다."
+        "새싹이 연한 황백색으로 돋아 다른 차나무들 사이에서 한눈에 띄는 품종입니다. 반천요를 더해 무이 5대 명총으로도 꼽힙니다."
       ],
       "en": [
         "Withering → bruising → firing → rolling → drying → light roasting, kept gentle to preserve the pale leaf.",
-        "Its buds flush pale yellow-white, standing out at a glance among the other bushes."
+        "Its buds flush pale yellow-white, standing out at a glance among the other bushes. With Ban Tian Yao added, it is also counted among the five great Wuyi mingcong."
       ],
       "zh-CN": [
         "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 轻焙火，为保留淡色叶而焙得轻。",
-        "新芽呈淡黄白色，在其他茶树中一眼就能认出。"
+        "新芽呈淡黄白色，在其他茶树中一眼就能认出。加上半天腰，又称武夷五大名丛。"
       ],
       "zh-TW": [
         "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 輕焙火，為保留淡色葉而焙得輕。",
-        "新芽呈淡黃白色，在其他茶樹中一眼就能認出。"
+        "新芽呈淡黃白色，在其他茶樹中一眼就能認出。加上半天腰，又稱武夷五大名欉。"
       ]
     },
     "ko": {
@@ -36778,19 +36778,19 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "홍수에 떠내려간 차나무의 잎이 거북 등껍질을 닮았다는 전설에서 이름이 왔습니다."
+        "홍수에 떠내려간 차나무의 잎이 거북 등껍질을 닮았다는 전설에서 이름이 왔습니다. 반천요를 더해 무이 5대 명총으로도 꼽힙니다."
       ],
       "en": [
         "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
-        "The name comes from a legend: a flood-washed bush whose leaves were patterned like a tortoise shell."
+        "The name comes from a legend: a flood-washed bush whose leaves were patterned like a tortoise shell. With Ban Tian Yao added, it is also counted among the five great Wuyi mingcong."
       ],
       "zh-CN": [
         "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "名字源于传说：被洪水冲走的茶树，叶纹像龟背。"
+        "名字源于传说：被洪水冲走的茶树，叶纹像龟背。加上半天腰，又称武夷五大名丛。"
       ],
       "zh-TW": [
         "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "名字源於傳說：被洪水沖走的茶樹，葉紋像龜背。"
+        "名字源於傳說：被洪水沖走的茶樹，葉紋像龜背。加上半天腰，又稱武夷五大名欉。"
       ]
     },
     "ko": {
@@ -36894,7 +36894,7 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "절벽 중간, 하늘과 땅 사이의 '허리'에 자라는 나무에서 왔다는 이름입니다. 암운(바위 맛)이 뚜렷한 편입니다."
+        "절벽 중간, 하늘과 땅 사이의 '허리'에 자라는 나무에서 왔다는 이름입니다. 대홍포·철라한·백계관·수금귀와 함께 무이 5대 명총으로 꼽힙니다. 암운(바위 맛)이 뚜렷한 편입니다."
       ],
       "en": [
         "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
@@ -36902,11 +36902,11 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "名字源于茶树长在悬崖中间、天与地之间的“腰”上，岩韵特别分明。"
+        "名字源于茶树长在悬崖中间、天与地之间的“腰”上，与大红袍、铁罗汉、白鸡冠、水金龟并称武夷五大名丛，岩韵特别分明。"
       ],
       "zh-TW": [
         "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "名字源於茶樹長在懸崖中間、天與地之間的「腰」上，岩韻特別分明。"
+        "名字源於茶樹長在懸崖中間、天與地之間的「腰」上，與大紅袍、鐵羅漢、白雞冠、水金龜並稱武夷五大名欉，岩韻特別分明。"
       ]
     },
     "ko": {
@@ -38880,19 +38880,19 @@ window.TEAFaiData = (function () {
     "x": {
       "ko": [
         "위조 → 유념 → 산화 → 건조. 기문·전홍과 나란히 서는 쓰촨의 공부홍차입니다.",
-        "이빈에서 1950년대에 정리된 비교적 젊은 홍차로, 싹만 모은 사천금아가 대표 등급입니다."
+        "이빈에서 1950년대에 정리된 비교적 젊은 홍차로, 싹만 모은 사천금아가 대표 등급입니다. 기문·전홍·천홍은 중국 3대 공부홍차로 꼽힙니다."
       ],
       "en": [
         "Withering → rolling → oxidation → drying — Sichuan's gongfu black tea, standing with Keemun and Dianhong.",
-        "Settled in Yibin in the 1950s, a relatively young black tea; its all-bud Sichuan Jinya is the flagship grade."
+        "Settled in Yibin in the 1950s, a relatively young black tea; its all-bud Sichuan Jinya is the flagship grade. Keemun, Dianhong and Chuanhong are counted among China's three great gongfu black teas."
       ],
       "zh-CN": [
         "萎凋 → 揉捻 → 发酵 → 干燥。与祁红、滇红并列的四川工夫红茶。",
-        "1950年代在宜宾定型，较年轻的红茶，只采芽头的四川金芽是代表等级。"
+        "1950年代在宜宾定型，较年轻的红茶，只采芽头的四川金芽是代表等级。祁红、滇红与川红并称中国三大工夫红茶。"
       ],
       "zh-TW": [
         "萎凋 → 揉捻 → 發酵 → 乾燥。與祁紅、滇紅並列的四川工夫紅茶。",
-        "1950年代在宜賓定型，較年輕的紅茶，只採芽頭的四川金芽是代表等級。"
+        "1950年代在宜賓定型，較年輕的紅茶，只採芽頭的四川金芽是代表等級。祁紅、滇紅與川紅並稱中國三大工夫紅茶。"
       ]
     },
     "ko": {
@@ -48855,6 +48855,25 @@ window.TEAFaiData = (function () {
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
+  /* ── 2026-12-12 정합성 점검: 전통차·허브 20종은 배열 순서가
+     [이름,한줄,산화,비율,회차,우림기준,산지,향미,페어링짧게,우림팁,페어링,null,보관]으로
+     적혀 있어 FIELDS 순서와 어긋났습니다. 향미·우림 팁이 제자리에 오도록 객체로 바꿉니다.
+     제다·이야기는 읽을거리 5섹션이 맡습니다. ── */
+  (function () {
+    var FIX_IDS = ["fruit-daechu","herb-ginger","fruit-yuja","fruit-omija","herb-ssanghwa","herb-dunggulle","herb-barley","herb-persimmon","herb-mulberry","herb-lotus","herb-balloonflower","herb-mugwort","herb-chamomile","herb-peppermint","herb-hibiscus","herb-rooibos","herb-mate","herb-lavender","herb-lemongrass","herb-chrysanthemum"];
+    TEAS.forEach(function (t) {
+      if (FIX_IDS.indexOf(t.id) < 0) return;
+      ["ko", "en", "zh-CN", "zh-TW"].forEach(function (lang) {
+        var a = t[lang];
+        if (!a || !isArray(a) || a.length !== 13 || a[11] !== null) return;
+        t[lang] = {
+          name: a[0], oneLine: a[1], oxidation: a[2], ratioNote: a[3], rounds: a[4],
+          steepBasis: a[5], origin: a[6], flavor: a[7], pairing: a[10], brewTip: a[9], keep: a[12]
+        };
+      });
+    });
+  })();
+
   /* ── 신규 65종 취향 태그 ── */
   Object.assign(TRAITS, {
   "green-zhuyeqing": "t-morning t-afternoon a-grass a-floral b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
@@ -56694,6 +56713,11 @@ window.TEAFaiData = (function () {
       if (all[n].id !== id) continue;
       parts.push(all[n].hz || "", all[n].hs || "", all[n].rom || "", all[n].sub || "");
       for (var l = 0; l < LANGS.length; l++) push(all[n][LANGS[l]]);
+      /* 추가 문구(x)의 제다·이야기도 검색에 포함합니다 (2026-12-12 정합성 점검) */
+      if (all[n].x) for (var l2 = 0; l2 < LANGS.length; l2++) {
+        var ex = normExtra(all[n].x[LANGS[l2]]);
+        parts.push(ex.process || "", ex.story || "");
+      }
     }
     return parts.join(" ").toLowerCase();
   }
