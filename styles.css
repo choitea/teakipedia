@@ -2351,6 +2351,7 @@ html[lang="zh-TW"] .quiz-q {
 
 .sc-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   margin-top: 10px;
 }
@@ -2378,21 +2379,31 @@ html[lang="zh-TW"] .quiz-q {
   opacity: 0.8;
 }
 
+/* 지도·플레이스는 보조 버튼으로 작게 */
 .sc-btn.primary {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--paper);
+  border-color: var(--line);
+  color: var(--ink-soft);
 }
 
 .sc-btn.primary svg {
-  color: var(--amber-light);
-  opacity: 1;
+  color: var(--amber);
+  opacity: 0.9;
 }
 
+/* 자세히: 전체 너비·크고 진하게, 가장 먼저 눈에 띄게 */
 .sc-btn.ghost {
-  background: transparent;
-  color: var(--muted);
-  flex: 0 0 auto;
+  order: -1;
+  flex: 1 0 100%;
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
 }
 
 .sc-btn:active {
