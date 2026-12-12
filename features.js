@@ -1285,9 +1285,6 @@
       '<p class="lens-note">' +
       esc(camT("privacy")) +
       "</p>" +
-      '<p class="lens-note">' +
-      esc(t("lens.notice")) +
-      "</p>" +
       "</div>";
 
     [".lens-camera-input", ".lens-file-input"].forEach(function (sel) {

@@ -7736,3 +7736,13 @@ h3 {
 .guide-lens-btn[aria-expanded="true"] { background: var(--amber); color: #fffdf8; }
 #guideLensMount .lens-card { margin-bottom: 12px; }
 .lens-remaining { font-weight: 700; color: var(--ink-soft); }
+
+/* 스토어 스마트렌즈 안내 문장 전체 표시 (2026-12-12 CHOI)
+   고정 영역 카드의 한 줄 말줄임 때문에 안내가 잘려, 차 백과처럼 줄바꿈해 전부 보이게 합니다. */
+.store-sticky .lens-note {
+  display: block;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: visible;
+  white-space: normal;
+}
