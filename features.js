@@ -922,6 +922,41 @@
     he:{title:"זיהוי תמונות לחברים אישיים",body:"זיהוי אריזות ותוויות תה מתמונה זמין מהחברות האישית (₩1,900 לחודש). סריקת ברקוד נשארת חינם."},
     tl:{title:"Ang pagkilala sa larawan ay para sa personal na miyembro",body:"Ang pagkilala sa packaging at label ng tsaa mula sa larawan ay available mula sa personal na plano (₩1,900/buwan). Libre pa rin ang pag-scan ng barcode."}
   };
+
+  /* 출시 기념 가격 선점 안내 (2026-12-12 CHOI 승인) — 인상 전 가입자는
+     구독 유지 동안 지금 가격 유지. 가격 자체는 바꾸지 않음. */
+  var EARLY_PRICE_I18N = {
+    ko:{claim:"먼저 선점하세요",body:"지금의 가격은 출시 기념 가격입니다. 정식 요금으로 오르기 전에 가입하시면, 구독을 유지하는 동안 지금 가격 그대로 이용하실 수 있어요. 먼저 선점하세요."},
+    en:{claim:"Lock in this price",body:"These are launch prices. Join before the regular prices take effect and keep today's price for as long as your subscription stays active. Lock it in early."},
+    "zh-CN":{claim:"先锁定价格",body:"现在的价格是上市纪念价。在正式价格上调前加入，只要保持订阅，就能一直按现在的价格使用。请先锁定。"},
+    "zh-TW":{claim:"先鎖定價格",body:"現在的價格是上市紀念價。在正式價格上調前加入，只要保持訂閱，就能一直按現在的價格使用。請先鎖定。"},
+    ja:{claim:"今の価格を確保",body:"現在の価格はリリース記念価格です。通常料金に上がる前に加入すれば、購読を続ける間、今の価格のまま利用できます。お早めに確保してください。"},
+    yue:{claim:"先鎖定價錢",body:"而家嘅價錢係上市紀念價。喺正式價錢上調之前加入，只要保持訂閱，就可以一直用而家嘅價錢。快啲先鎖定啦。"},
+    hi:{claim:"कीमत पहले लॉक करें",body:"ये लॉन्च कीमतें हैं। नियमित कीमतें लागू होने से पहले जुड़ें और जब तक आपकी सदस्यता चालू रहे, आज की कीमत बनाए रखें। पहले ही लॉक कर लें।"},
+    th:{claim:"ล็อกราคานี้ไว้ก่อน",body:"นี่คือราคาฉลองเปิดตัว สมัครก่อนราคาปกติจะมีผล และใช้ราคาเดิมต่อไปตราบใดที่ยังสมัครสมาชิกอยู่ ล็อกไว้ก่อนเลย"},
+    vi:{claim:"Giữ giá này ngay",body:"Đây là giá ra mắt. Đăng ký trước khi giá chính thức áp dụng và giữ nguyên giá hôm nay chừng nào bạn còn duy trì gói đăng ký. Hãy giữ chỗ sớm."},
+    ar:{claim:"احجز هذا السعر",body:"هذه أسعار الإطلاق. اشترك قبل أن تسري الأسعار العادية واحتفظ بسعر اليوم طوال فترة استمرار اشتراكك. احجزه مبكرًا."},
+    ind:{claim:"Kunci harga ini",body:"Ini harga peluncuran. Bergabunglah sebelum harga reguler berlaku dan pertahankan harga hari ini selama langganan Anda tetap aktif. Kunci lebih awal."},
+    tur:{claim:"Bu fiyatı sabitleyin",body:"Bunlar lansman fiyatlarıdır. Normal fiyatlar yürürlüğe girmeden katılın ve aboneliğiniz sürdükçe bugünkü fiyatı koruyun. Erken sabitleyin."},
+    es:{claim:"Asegura este precio",body:"Estos son precios de lanzamiento. Únete antes de que entren en vigor los precios regulares y mantén el precio de hoy mientras tu suscripción siga activa. Asegúralo pronto."},
+    fr:{claim:"Bloquez ce prix",body:"Ce sont les prix de lancement. Rejoignez-nous avant l'entrée en vigueur des prix réguliers et gardez le prix d'aujourd'hui tant que votre abonnement reste actif. Bloquez-le tôt."},
+    ms:{claim:"Kunci harga ini",body:"Ini harga pelancaran. Sertai sebelum harga biasa berkuat kuasa dan kekalkan harga hari ini selagi langganan anda aktif. Kuncinya awal-awal."},
+    de:{claim:"Preis jetzt sichern",body:"Dies sind Einführungspreise. Treten Sie bei, bevor die regulären Preise gelten, und behalten Sie den heutigen Preis, solange Ihr Abonnement aktiv bleibt. Sichern Sie ihn sich früh."},
+    ru:{claim:"Зафиксируйте цену",body:"Это стартовые цены. Подключитесь до вступления в силу обычных цен и сохраняйте сегодняшнюю цену, пока подписка активна. Зафиксируйте её заранее."},
+    pt:{claim:"Garanta este preço",body:"Estes são preços de lançamento. Assine antes que os preços regulares entrem em vigor e mantenha o preço de hoje enquanto sua assinatura estiver ativa. Garanta cedo."},
+    pl:{claim:"Zablokuj tę cenę",body:"To ceny na start. Dołącz, zanim zaczną obowiązywać ceny regularne, i zachowaj dzisiejszą cenę, dopóki subskrypcja jest aktywna. Zablokuj ją wcześniej."},
+    nl:{claim:"Leg deze prijs vast",body:"Dit zijn introductieprijzen. Word lid voordat de reguliere prijzen ingaan en behoud de prijs van vandaag zolang je abonnement actief blijft. Leg hem vroeg vast."},
+    mn:{claim:"Энэ үнийг баталгаажуул",body:"Эдгээр нь нээлтийн үнэ юм. Ердийн үнэ хүчин төгөлдөр болохоос өмнө нэгдэж, захиалга идэвхтэй байх хугацаанд өнөөдрийн үнийг хадгална уу. Эрт баталгаажуулаарай."},
+    fa:{claim:"این قیمت را قفل کنید",body:"این‌ها قیمت‌های عرضه اولیه‌اند. پیش از اعمال قیمت‌های عادی بپیوندید و تا زمانی که اشتراک‌تان فعال است، قیمت امروز را نگه دارید. زود قفلش کنید."},
+    my:{claim:"ဤစျေးနှုန်းကို ကြိုတင်သော့ခတ်ပါ",body:"ဒါတွေက စတင်မိတ်ဆက်စျေးနှုန်းတွေပါ။ ပုံမှန်စျေးနှုန်းများ အသက်မဝင်ခင် ပါဝင်ပြီး စာရင်းသွင်းမှု ဆက်လက်တည်ရှိနေသမျှ ယနေ့စျေးနှုန်းကို ထိန်းထားပါ။ ကြိုတင်သော့ခတ်ပါ။"},
+    km:{claim:"ចាក់សោតម្លៃនេះ",body:"នេះជាតម្លៃបើកដំណើរការ។ ចូលរួមមុនពេលតម្លៃធម្មតាមានប្រសិទ្ធភាព ហើយរក្សាតម្លៃថ្ងៃនេះដរាបណាការជាវរបស់អ្នកនៅសកម្ម។ ចាក់សោវាឱ្យបានឆាប់។"},
+    he:{claim:"נעלו את המחיר הזה",body:"אלה מחירי השקה. הצטרפו לפני שהמחירים הרגילים נכנסים לתוקף ושמרו על המחיר של היום כל עוד המנוי פעיל. נעלו אותו מוקדם."},
+    tl:{claim:"I-lock ang presyong ito",body:"Ito ay mga presyo sa paglulunsad. Sumali bago magkabisa ang regular na presyo at panatilihin ang presyo ngayon habang aktibo ang iyong subscription. I-lock ito nang maaga."}
+  };
+  function earlyPriceT(key) {
+    var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;
+    return pack[key] || EARLY_PRICE_I18N.en[key] || key;
+  }
   function camLockT(key) {
     var pack = CAM_LOCK_I18N[lang()] || CAM_LOCK_I18N.en;
     return pack[key] || CAM_LOCK_I18N.en[key] || key;
@@ -1551,7 +1586,7 @@
       '</b><span class="pb-price">' +
       esc(t("member." + plan + (billingPeriod === "annual" ? "PriceAnnual" : "Price"))) +
       '</span></div><span class="pb-claim">' +
-      esc(t("member.claimNow")) +
+      esc(earlyPriceT("claim")) +
       "</span>" +
       (billingPeriod === "annual"
         ? '<span class="pb-save">' + esc(t("member.annualSave")) + "</span>"
@@ -1755,6 +1790,9 @@
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
+      '<div class="lock-card" style="margin-top:12px"><p>' +
+      esc(earlyPriceT("body")) +
+      "</p></div>" +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-ghost btn-block" type="button" id="memberRestore">' +
           esc(t("member.restore")) +
