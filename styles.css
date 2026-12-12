@@ -2325,6 +2325,16 @@ html[lang="zh-TW"] .quiz-q {
   border-top: 1px dashed var(--line);
 }
 
+.sc-menu-title {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 9.8px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--amber);
+  text-transform: uppercase;
+}
+
 .sc-menu-item {
   display: flex;
   align-items: baseline;

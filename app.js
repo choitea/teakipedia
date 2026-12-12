@@ -4830,11 +4830,7 @@
     var stateText = st.key ? t("shop." + st.key, st.time ? { time: st.time } : null) : "";
     var stateCls = st.key === "open" ? " is-open" : "";
     var name = l10n(shop.name);
-    var menu = (shop.menus || [])
-      .filter(function (m) {
-        return m.signature;
-      })
-      .slice(0, 2);
+    var menu = shop.menus || [];
     var match = tasteMatch(shop);
     var phone = shop.phone || null;
     var secondBtn = phone
@@ -4864,18 +4860,6 @@
         "</b></li>"
       );
     }).join("");
-
-    var menuRows = (shop.menus || [])
-      .map(function (m) {
-        return (
-          '<li><span>' +
-          esc(l10n(m.name)) +
-          "</span><b>" +
-          esc(m.price == null ? t("shop.priceUnknown") : won(m.price)) +
-          "</b></li>"
-        );
-      })
-      .join("");
 
     var maps = shop.maps || {};
     var mapLinks = [
@@ -4944,7 +4928,9 @@
       '<p class="sc-desc">' +
       linkify(esc(l10n(shop.desc))) +
       "</p>" +
-      '<div class="sc-signature">' +
+      (menu.length
+        ? '<div class="sc-signature"><h4 class="sc-menu-title">' + esc(t("shop.menu")) + "</h4>"
+        : '<div class="sc-signature">') +
       menu
         .map(function (m) {
           return (
@@ -4984,11 +4970,6 @@
       hoursRows +
       "</ul>" +
       (shop.hoursNote ? '<p class="sc-note">' + esc(l10n(shop.hoursNote)) + "</p>" : "") +
-      "<h4>" +
-      esc(t("shop.menu")) +
-      "</h4><ul class=\"sc-hours\">" +
-      menuRows +
-      "</ul>" +
       (shop.menuPhoto
         ? "<h4>" +
           esc(t("shop.menuBoard")) +
