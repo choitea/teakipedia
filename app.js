@@ -5906,11 +5906,10 @@
     var othersCount = $("#partnerOthersCount");
     if (!row) return;
 
-    var pinned = pinnedShops().filter(function (shop) {
-      return cafeState.region === "all" || shopRegionKey(shop) === cafeState.region;
-    });
+    /* 홍콩티 고정 카드는 전체에서만 최상단. 지역 선택 시에는 그 지역 매장 목록만 보입니다 */
+    var pinned = cafeState.region === "all" ? pinnedShops() : [];
     var rest = (PARTNER.shops || []).filter(function (shop) {
-      return !shop.pinned;
+      return cafeState.region !== "all" || !shop.pinned;
     });
     var others = rest.filter(partnerMatches).sort(function (a, b) {
       return (b.sponsor ? 1 : 0) - (a.sponsor ? 1 : 0) || (b.tier || 0) - (a.tier || 0);
@@ -5929,11 +5928,6 @@
     if (othersCount) othersCount.textContent = others.length ? t("cafe.count", { n: others.length }) : "";
 
     if (!others.length) {
-      if (pinned.length && cafeState.region !== "all") {
-        row.innerHTML = "";
-        partnerAfterRender();
-        return;
-      }
       /* 아직 다른 입점 매장이 없으면 안내 문구로 다음 자리를 채웁니다 */
       row.innerHTML = '<div class="empty">' + esc(t(rest.length || cafeState.region !== "all" ? "cafe.empty" : "partner.othersEmpty")) + "</div>";
       partnerAfterRender();
