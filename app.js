@@ -4897,7 +4897,7 @@
       })
       .join("");
 
-    var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 3);
+    var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 5);
     return (
       '<article class="shop-card" data-slug="' +
       esc(shop.slug) +
