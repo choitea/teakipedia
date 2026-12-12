@@ -20753,7 +20753,36 @@ window.TEAFaiI18N = (function () {
   }
 };
   var YUE33 = {"meta.desc": "九大茶類500幾款茶——實物茶葉相、產地、沖泡溫度同時間、商店、合作茶室同試茶筆記，一共26種語言。"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60];
+  /* ── 2026-12-12 V61: 향미 태그 변경(상큼함·고삽미 추가, 쓴맛·떫음 제거) 26개 언어 ── */
+  var V61 = {
+    "ko": {"flavor.fresh": "상큼함", "flavor.gosap": "고삽미"},
+    "en": {"flavor.fresh": "Bright & fresh", "flavor.gosap": "Bitter & astringent"},
+    "zh-CN": {"flavor.fresh": "清爽", "flavor.gosap": "苦涩味"},
+    "zh-TW": {"flavor.fresh": "清爽", "flavor.gosap": "苦澀味"},
+    "ja": {"flavor.fresh": "爽やかさ", "flavor.gosap": "苦渋み"},
+    "hi": {"flavor.fresh": "ताज़गी", "flavor.gosap": "कड़वा-कसैला"},
+    "es": {"flavor.fresh": "Refrescante", "flavor.gosap": "Amargo-astringente"},
+    "ar": {"flavor.fresh": "منعش", "flavor.gosap": "مرّ قابض"},
+    "fr": {"flavor.fresh": "Frais", "flavor.gosap": "Amer-astringent"},
+    "ru": {"flavor.fresh": "Свежий", "flavor.gosap": "Горько-вяжущий"},
+    "ind": {"flavor.fresh": "Segar", "flavor.gosap": "Pahit-sepat"},
+    "de": {"flavor.fresh": "Frisch", "flavor.gosap": "Bitter-adstringierend"},
+    "tur": {"flavor.fresh": "Ferah", "flavor.gosap": "Acı-buruk"},
+    "vi": {"flavor.fresh": "Thanh mát", "flavor.gosap": "Đắng chát"},
+    "th": {"flavor.fresh": "สดชื่น", "flavor.gosap": "ขมฝาด"},
+    "ms": {"flavor.fresh": "Segar", "flavor.gosap": "Pahit-kelat"},
+    "pt": {"flavor.fresh": "Refrescante", "flavor.gosap": "Amargo-adstringente"},
+    "pl": {"flavor.fresh": "Orzeźwiający", "flavor.gosap": "Gorzko-cierpki"},
+    "nl": {"flavor.fresh": "Fris", "flavor.gosap": "Bitter-astringerend"},
+    "mn": {"flavor.fresh": "Сэрүүн", "flavor.gosap": "Гашуун-агшаагч"},
+    "fa": {"flavor.fresh": "طراوت", "flavor.gosap": "تلخ و گس"},
+    "my": {"flavor.fresh": "လန်းဆန်း", "flavor.gosap": "ခါးဖန်"},
+    "km": {"flavor.fresh": "ស្រស់ស្រាយ", "flavor.gosap": "ល្វីងចត់"},
+    "he": {"flavor.fresh": "מרענן", "flavor.gosap": "מריר־עפיץ"},
+    "tl": {"flavor.fresh": "Presko", "flavor.gosap": "Mapait at mapakla"}
+  };
+  var YUE34 = {"flavor.fresh": "清爽", "flavor.gosap": "苦澀味"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20800,6 +20829,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE31) merged[k] = YUE31[k];
       for (k in YUE32) merged[k] = YUE32[k];
       for (k in YUE33) merged[k] = YUE33[k];
+      for (k in YUE34) merged[k] = YUE34[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

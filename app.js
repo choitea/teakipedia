@@ -2367,7 +2367,17 @@
      남아 있던 옛 노트도 그대로 이어서 보입니다. 같은 차에 여러 번
      기록할 수 있고, 별점·마신 날짜·메모를 남깁니다.
      ============================================================ */
-  var FLAVOR_TAGS = ["floral", "fruit", "roast", "sweet", "bitter", "astringent", "smoke", "herb"];
+  var FLAVOR_TAGS = ["floral", "fruit", "roast", "sweet", "smoke", "herb", "fresh", "gosap"];
+  /* 옛 태그(쓴맛·떫음)는 고삽미로 합쳐 표시·집계합니다. 저장값은 그대로 두고
+     화면에서만 바꾸며, 기록을 수정해 저장하면 고삽미로 옮겨집니다. */
+  function normFlavors(list) {
+    var out = [];
+    (list || []).forEach(function (f) {
+      if (f === "bitter" || f === "astringent") f = "gosap";
+      if (FLAVOR_TAGS.indexOf(f) >= 0 && out.indexOf(f) < 0) out.push(f);
+    });
+    return out;
+  }
   function recordTs(n) {
     if (n && n.drankAt) {
       var ts = Date.parse(n.drankAt + "T12:00:00");
@@ -2409,7 +2419,7 @@
       '<div class="field"><label>' + esc(t("records.flavor")) + '</label>' +
       '<div class="flavor-chips">' +
       FLAVOR_TAGS.map(function (f) {
-        var on = rec && rec.flavors && rec.flavors.indexOf(f) >= 0;
+        var on = rec && normFlavors(rec.flavors).indexOf(f) >= 0;
         return '<button type="button" class="chip small flavor-chip' + (on ? " on" : "") +
           '" data-rec-flavor="' + f + '" aria-pressed="' + String(!!on) + '">' +
           esc(t("flavor." + f)) + "</button>";
@@ -2445,8 +2455,8 @@
       '" aria-label="' + esc(t("a11y.delete", { name: tea.name || n.name || "" })) + '">' +
       '<svg width="14" height="14"><use href="#ic-trash"/></svg></button>' +
       "</span></div>" +
-      (n.flavors && n.flavors.length
-        ? '<div class="rec-tags">' + n.flavors.map(function (f) {
+      (normFlavors(n.flavors).length
+        ? '<div class="rec-tags">' + normFlavors(n.flavors).map(function (f) {
             return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
           }).join("") + "</div>"
         : "") +
@@ -2568,8 +2578,7 @@
     var flavorCounts = {};
     var flavorTotal = 0;
     notes.forEach(function (n) {
-      (n.flavors || []).forEach(function (f) {
-        if (FLAVOR_TAGS.indexOf(f) < 0) return;
+      normFlavors(n.flavors).forEach(function (f) {
         flavorCounts[f] = (flavorCounts[f] || 0) + 1;
         flavorTotal++;
       });
