@@ -7800,3 +7800,40 @@ h3 {
 /* 스마트렌즈 시트 안 카드: 바깥 카드 테두리와 겹치지 않게 */
 #lensModal .lens-card { margin: 0; }
 #lensModal .lens-head { display: none; }
+
+/* 멤버십 파트너 매장: 가로 스크롤 카드(85%)가 아니라 전체 너비 세로 목록 */
+#partnerPinned.shop-row,
+#partnerShops.shop-row {
+  flex-direction: column;
+  overflow: visible;
+  margin-inline: 0;
+  padding: 2px 0 6px;
+  scroll-snap-type: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+#partnerPinned .shop-card,
+#partnerShops .shop-card {
+  flex: none;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+#partnerPinned .sc-photo,
+#partnerShops .sc-photo {
+  aspect-ratio: 16 / 10;
+}
+#partnerPinned .sc-photo-thumb,
+#partnerShops .sc-photo-thumb {
+  aspect-ratio: 4 / 3;
+}
+@media (min-width: 900px) {
+  #partnerPinned.shop-row,
+  #partnerShops.shop-row {
+    display: grid;
+  }
+  #partnerPinned .shop-card:only-child,
+  #partnerShops .shop-card:only-child {
+    grid-column: 1 / -1;
+  }
+}
