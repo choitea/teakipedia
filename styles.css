@@ -7585,3 +7585,80 @@ h3 {
   overflow: hidden;
 }
 .flavor-fill { height: 100%; border-radius: 999px; background: var(--amber); }
+
+/* ============================================================
+   차 목록 카드 높이 고정 (2026-12-12 CHOI)
+   설명이 길어도 칸이 길어지지 않고, 짧아도 작아지지 않게
+   수레국화 카드(설명 3줄) 기준으로 모든 카드 높이를 맞춥니다.
+   ============================================================ */
+.tea-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.tea-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 제목 영역 고정 높이: 긴 이름·외국어 표기는 한 줄 말줄임 */
+.tea-head {
+  height: 72px;
+  flex: 0 0 auto;
+}
+
+.tea-title b {
+  line-height: 1.15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tea-title span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tea-country {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 설명은 항상 3줄 높이: 길면 말줄임, 짧으면 빈 공간 유지 */
+.tea-oneline {
+  height: calc(12.8px * 1.6 * 3);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+/* 산화도·하단 수치는 카드 아래쪽에 같은 위치로 정렬 */
+.tea-main .ox {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.ox-top b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.tea-fact span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 넓은 화면 그리드에서도 같은 줄 카드 높이를 맞춥니다 */
+@media (min-width: 900px) {
+  #teaList {
+    align-items: stretch;
+  }
+}
