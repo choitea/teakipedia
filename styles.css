@@ -7683,3 +7683,33 @@ h3 {
     font-size: 16px;
   }
 }
+
+/* 스마트렌즈 버튼 확대 (2026-12-12 CHOI)
+   사진 찍기·이미지 고르기 버튼이 카드 오른쪽에 작게 붙어 있어,
+   카드 너비를 꽉 채우는 큰 버튼으로 키웁니다. */
+.lens-actions .lens-btn {
+  flex: 1 1 0;
+  justify-content: center;
+  min-height: 46px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.store-sticky .lens-actions {
+  flex: 1 1 100%;
+  margin-left: 0;
+  margin-top: 2px;
+}
+
+.store-sticky .lens-actions .lens-btn {
+  padding: 12px 14px;
+  font-size: 13.5px;
+}
+
+/* 무료 회원 잠금 카드도 같은 카드 안에서 전체 너비로 */
+.store-sticky .lens-card .lock-card {
+  flex: 1 1 100%;
+  box-sizing: border-box;
+}
