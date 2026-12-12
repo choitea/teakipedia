@@ -5856,6 +5856,7 @@
           cafeState.region = r.id;
           renderRegionChips();
           renderPartnerShops();
+          if (window.TeaFaiExtra && window.TeaFaiExtra.renderPartnerMap) window.TeaFaiExtra.renderPartnerMap();
         });
         wrap.appendChild(btn);
       });
@@ -7624,6 +7625,9 @@
     },
     requestMissingTea: requestMissingTea,
     partner: PARTNER,
+    partnerRegion: function () {
+      return cafeState.region;
+    },
     feature: FEATURE
   };
   try {

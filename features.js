@@ -2434,6 +2434,9 @@
      Leaflet은 CDN에서 동적으로 불러오고, 실패하면 지도만 숨깁니다. */
   var partnerMap = null;
   var partnerMapMarkers = [];
+  var partnerRegionLayer = null;
+  var partnerRegionCache = {};
+  var partnerRegionToken = 0;
   var partnerMeMarker = null;
   var partnerLocateBound = false;
 
@@ -2535,6 +2538,55 @@
     });
   }
 
+  /* 선택한 지역의 행정구역 경계를 OpenStreetMap(Nominatim)에서 받아
+     대비되는 색으로 채워 강조합니다. 전체 지역이면 강조를 지웁니다.
+     경계를 못 받으면 지도만 그대로 두고 조용히 넘어갑니다. */
+  function highlightPartnerRegion(A) {
+    var region = A && A.partnerRegion ? A.partnerRegion() : "all";
+    var token = ++partnerRegionToken;
+    function clear() {
+      if (partnerRegionLayer && partnerMap) partnerMap.removeLayer(partnerRegionLayer);
+      partnerRegionLayer = null;
+    }
+    if (!region || region === "all" || !partnerMap || !window.L) {
+      clear();
+      return;
+    }
+    function draw(geo) {
+      if (token !== partnerRegionToken || !partnerMap) return;
+      clear();
+      partnerRegionLayer = L.geoJSON(geo, {
+        style: {
+          color: "#d32f2f",
+          weight: 3,
+          opacity: 0.95,
+          fillColor: "#ff5722",
+          fillOpacity: 0.28
+        },
+        interactive: false
+      }).addTo(partnerMap);
+      try {
+        partnerMap.fitBounds(partnerRegionLayer.getBounds(), { padding: [20, 20] });
+      } catch (e) {}
+    }
+    if (partnerRegionCache[region]) {
+      draw(partnerRegionCache[region]);
+      return;
+    }
+    var url =
+      "https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&limit=1&q=" +
+      encodeURIComponent(region);
+    fetch(url, { headers: { Accept: "application/json" } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rows) {
+        var geo = rows && rows[0] && rows[0].geojson;
+        if (!geo || (geo.type !== "Polygon" && geo.type !== "MultiPolygon")) return;
+        partnerRegionCache[region] = geo;
+        draw(geo);
+      })
+      .catch(function () {});
+  }
+
   function renderPartnerMap() {
     try {
       var el = document.getElementById("partnerMap");
@@ -2593,6 +2645,7 @@
           : pts;
         if (focus.length === 1) partnerMap.setView(focus[0], 13);
         else if (focus.length > 1) partnerMap.fitBounds(focus, { padding: [24, 24] });
+        highlightPartnerRegion(A);
         setTimeout(function () {
           if (partnerMap) partnerMap.invalidateSize();
         }, 80);
