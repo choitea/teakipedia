@@ -5063,7 +5063,7 @@
   var FEATURE = { bags: null, cafes: null, plans: null };
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
-  var commState = { filter: "all", type: "review", rating: 0, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
+  var commState = { filter: "all", type: "review", rating: 0, flavors: [], reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
@@ -6049,6 +6049,15 @@
   function rowToPost(row) {
     var type = row.post_type;
     if (["review", "bag", "question", "notice"].indexOf(type) < 0) type = "review";
+    /* 향미 태그는 전용 컬럼이 없어 본문 끝 표시([flavors:...])로 오갑니다.
+       화면에서는 표시를 떼어 내고 태그로만 보여 줍니다. */
+    var body = row.body || "";
+    var flavors = [];
+    var m = body.match(/\n\[flavors:([a-z,]+)\]\s*$/);
+    if (m) {
+      flavors = normFlavors(m[1].split(","));
+      body = body.slice(0, m.index);
+    }
     return {
       id: String(row.client_id || ""),
       type: type,
@@ -6057,7 +6066,8 @@
       bagId: row.teabag_id || null,
       teaName: row.tea_name || "",
       nickname: row.nickname || "",
-      body: row.body || "",
+      body: body,
+      flavors: flavors,
       likes: row.likes || 0,
       helpful: row.helpful || 0,
       createdAt: row.created_at ? Date.parse(row.created_at) : 0,
@@ -6151,6 +6161,11 @@
       '<p class="post-body">' +
       esc(pv("body", p.body)).replace(/\n/g, "<br />") +
       "</p>" +
+      (normFlavors(p.flavors).length
+        ? '<div class="rec-tags">' + normFlavors(p.flavors).map(function (f) {
+            return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
+          }).join("") + "</div>"
+        : "") +
       (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
       '<div class="post-foot"><span class="post-nick">' +
       esc(pv("nickname", p.nickname)) +
@@ -6380,6 +6395,29 @@
 
     var ratingField = $("#postRatingField");
     if (ratingField) ratingField.hidden = commState.type === "question" || commState.type === "notice";
+
+    /* 향미 태그 — 내 기록과 같은 8개, 시음 리뷰·티백 글에서만 */
+    var flavorField = $("#postFlavorField");
+    if (flavorField) flavorField.hidden = commState.type === "question" || commState.type === "notice";
+    var flavorWrap = $("#postFlavorChips");
+    if (flavorWrap) {
+      flavorWrap.innerHTML = "";
+      FLAVOR_TAGS.forEach(function (f) {
+        var on = commState.flavors.indexOf(f) >= 0;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip small flavor-chip" + (on ? " on" : "");
+        b.setAttribute("aria-pressed", String(on));
+        b.textContent = t("flavor." + f);
+        b.addEventListener("click", function () {
+          var i = commState.flavors.indexOf(f);
+          if (i >= 0) commState.flavors.splice(i, 1);
+          else commState.flavors.push(f);
+          renderPostForm();
+        });
+        flavorWrap.appendChild(b);
+      });
+    }
 
     var row = $("#postStarRow");
     if (row) {
@@ -6667,6 +6705,7 @@
           teaName: teaName,
           nickname: nick.slice(0, 20),
           body: body.slice(0, 300),
+          flavors: isQ ? [] : normFlavors(commState.flavors),
           likes: 0,
           helpful: 0,
           createdAt: Date.now(),
@@ -6685,6 +6724,7 @@
           $("#postBody").value = "";
           $("#postSubject").value = "";
           commState.rating = 0;
+          commState.flavors = [];
           form.hidden = true;
           renderPostForm();
           renderPostList();

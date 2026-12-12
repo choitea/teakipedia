@@ -115,6 +115,13 @@ window.TeaFaiSupabase = (function () {
   function postRow(post) {
     var p = post || {};
     var rating = Number(p.rating);
+    /* 향미 태그는 community_posts에 전용 컬럼이 없어(2026-12-12 확인)
+       본문 끝에 [flavors:...] 표시를 붙여 보냅니다. 앱이 읽을 때 떼어 냅니다. */
+    var flavors = (p.flavors || []).filter(function (f) {
+      return ["floral", "fruit", "roast", "sweet", "smoke", "herb", "fresh", "gosap"].indexOf(f) >= 0;
+    });
+    var body = String(p.body || "").slice(0, 300);
+    if (flavors.length) body += "\n[flavors:" + flavors.join(",") + "]";
     return {
       client_id: String(p.id || ""),
       post_type: p.type === "bag" ? "bag" : p.type === "question" ? "question" : p.type === "notice" ? "notice" : "review",
@@ -123,7 +130,7 @@ window.TeaFaiSupabase = (function () {
       teabag_id: p.bagId || null,
       tea_name: String(p.teaName || "").slice(0, 120) || null,
       nickname: String(p.nickname || "").slice(0, 20),
-      body: String(p.body || "").slice(0, 1000),
+      body: body.slice(0, 1000),
       image_path: p.imagePath || null,
       lang: p.lang === "yue" ? "zh-TW" : p.lang || "ko",
       status: "published"
