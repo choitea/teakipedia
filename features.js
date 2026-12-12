@@ -887,11 +887,11 @@
     pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Rozpoznawanie zdjęć dla członków osobistych i wyższych, do 100 dziennie.",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
     nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Fotoherkenning is voor persoonlijke leden en hoger, tot 100 per dag.",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
     mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних нь хувийн гишүүдээс дээш, өдөрт 100 хүртэл.",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
-    fa:{prep:"تشخیص عکس در حال آماده‌سازی است. محصولات دارای بارکد همین حالا هم قابل یافتن‌اند.",limit:"سهمیه تشخیص عکس امروز تمام شده است. فردا دوباره تلاش کنید.",privacy:"عکس فقط برای تشخیص استفاده می‌شود و ذخیره نمی‌شود. تشخیص عکس برای اعضای شخصی و بالاتر، تا روزی ۱۰۰ بار است.",ocr:"متن خوانده‌شده از عکس",cand:"آیا این همان چای است؟"},
     my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိခြင်းသည် ကိုယ်ပိုင်အသင်းဝင်နှင့်အထက်အတွက် တစ်နေ့ ၁၀၀ ကြိမ်အထိ ဖြစ်သည်။",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
     km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ការស្គាល់រូបថតសម្រាប់សមាជិកផ្ទាល់ខ្លួនឡើងទៅ រហូតដល់ ១០០ ដង/ថ្ងៃ។",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
-    he:{prep:"זיהוי התמונות בהכנה. מוצרים עם ברקוד אפשר למצוא כבר עכשיו.",limit:"ניצלת את מכסת זיהוי התמונות להיום. נסה שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. זיהוי תמונות לחברים אישיים ומעלה, עד 100 ביום.",ocr:"טקסט שנקרא מהתמונה",cand:"האם זה התה?"},
-    tl:{prep:"Inihahanda pa ang pagkilala sa larawan. Mahahanap na ngayon ang mga produktong may barcode.",limit:"Naubos mo na ang limit ng pagkilala sa larawan ngayon. Subukan ulit bukas.",privacy:"Ang larawan ay para lang sa pagkilala at hindi iniimbak. Ang pagkilala sa larawan ay para sa personal na miyembro pataas, hanggang 100 bawat araw.",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"}
+    da:{prep:"Fotogenkendelse er under forberedelse. Produkter med stregkode kan stadig findes nu.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Fotogenkendelse er for personlige medlemmer og derover, op til 100/dag.",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
+    fi:{prep:"Kuvantunnistus on valmisteilla. Viivakoodilliset tuotteet löytyvät jo nyt.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistus on henkilöjäsenille ja sitä ylemmille, enintään 100/päivä.",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
+    sv:{prep:"Fotigenkänning förbereds. Produkter med streckkod kan fortfarande hittas nu.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Fotigenkänning är för personliga medlemmar och uppåt, upp till 100/dag.",ocr:"Text läst från fotot",cand:"Är det detta te?"}
   };
   /* 사진 인식 잠금 안내 — 개인 회원(다우)부터, 바코드는 무료 유지 */
   var CAM_LOCK_I18N = {
@@ -916,11 +916,11 @@
     pl:{title:"Rozpoznawanie zdjęć dla członków osobistych",body:"Rozpoznawanie opakowań i etykiet herbaty ze zdjęcia jest dostępne od planu osobistego (₩1 900/mies.). Skanowanie kodów kreskowych pozostaje darmowe."},
     nl:{title:"Fotoherkenning voor persoonlijke leden",body:"Theeverpakkingen en etiketten herkennen via een foto kan vanaf het persoonlijke plan (₩1.900/maand). Barcodes scannen blijft gratis."},
     mn:{title:"Зураг таних нь хувийн гишүүдэд зориулагдсан",body:"Зургаас цайны сав баглаа, шошгыг таних нь хувийн гишүүнчлэлээс (₩1,900/сар) боломжтой. Баркод унших үнэгүй хэвээр."},
-    fa:{title:"تشخیص عکس برای اعضای شخصی است",body:"تشخیص بسته‌بندی و برچسب چای از روی عکس از عضویت شخصی (₩1,900 در ماه) در دسترس است. اسکن بارکد رایگان می‌ماند."},
     my:{title:"ဓာတ်ပုံမှတ်မိခြင်းသည် ကိုယ်ပိုင်အသင်းဝင်များအတွက်ဖြစ်သည်",body:"ဓာတ်ပုံမှ လက်ဖက်ရည်ထုပ်ပိုးမှုနှင့် တံဆိပ်ကို မှတ်မိခြင်းကို ကိုယ်ပိုင်အသင်းဝင် (₩1,900/လ) မှစ၍ သုံးနိုင်ပါသည်။ ဘားကုဒ်ဖတ်ခြင်းမှာ အခမဲ့အတိုင်း ရှိပါသည်။"},
     km:{title:"ការស្គាល់រូបថតសម្រាប់សមាជិកផ្ទាល់ខ្លួន",body:"ការស្គាល់ការវេចខ្ចប់ និងស្លាកតែពីរូបថត អាចប្រើបានចាប់ពីសមាជិកផ្ទាល់ខ្លួន (₩1,900/ខែ)។ ការស្កេនបាកូដនៅតែឥតគិតថ្លៃ។"},
-    he:{title:"זיהוי תמונות לחברים אישיים",body:"זיהוי אריזות ותוויות תה מתמונה זמין מהחברות האישית (₩1,900 לחודש). סריקת ברקוד נשארת חינם."},
-    tl:{title:"Ang pagkilala sa larawan ay para sa personal na miyembro",body:"Ang pagkilala sa packaging at label ng tsaa mula sa larawan ay available mula sa personal na plano (₩1,900/buwan). Libre pa rin ang pag-scan ng barcode."}
+    da:{title:"Fotogenkendelse er for personlige medlemmer",body:"Genkendelse af teemballage og etiketter fra et foto er tilgængelig fra det personlige medlemskab (₩1.900/måned). Stregkodescanning forbliver gratis."},
+    fi:{title:"Kuvantunnistus on henkilöjäsenille",body:"Teepakettien ja etikettien tunnistaminen kuvasta on käytettävissä henkilöjäsenyydestä (₩1 900/kk) alkaen. Viivakoodin skannaus pysyy ilmaisena."},
+    sv:{title:"Fotigenkänning är för personliga medlemmar",body:"Att känna igen teförpackningar och etiketter från ett foto finns från det personliga medlemskapet (₩1 900/månad). Streckkodsskanning förblir gratis."}
   };
 
   /* 출시 기념 가격 선점 안내 (2026-12-12 CHOI 승인) — 인상 전 가입자는
@@ -947,11 +947,11 @@
     pl:{claim:"Zablokuj tę cenę",body:"To ceny na start. Dołącz, zanim zaczną obowiązywać ceny regularne, i zachowaj dzisiejszą cenę, dopóki subskrypcja jest aktywna. Zablokuj ją wcześniej."},
     nl:{claim:"Leg deze prijs vast",body:"Dit zijn introductieprijzen. Word lid voordat de reguliere prijzen ingaan en behoud de prijs van vandaag zolang je abonnement actief blijft. Leg hem vroeg vast."},
     mn:{claim:"Энэ үнийг баталгаажуул",body:"Эдгээр нь нээлтийн үнэ юм. Ердийн үнэ хүчин төгөлдөр болохоос өмнө нэгдэж, захиалга идэвхтэй байх хугацаанд өнөөдрийн үнийг хадгална уу. Эрт баталгаажуулаарай."},
-    fa:{claim:"این قیمت را قفل کنید",body:"این‌ها قیمت‌های عرضه اولیه‌اند. پیش از اعمال قیمت‌های عادی بپیوندید و تا زمانی که اشتراک‌تان فعال است، قیمت امروز را نگه دارید. زود قفلش کنید."},
     my:{claim:"ဤစျေးနှုန်းကို ကြိုတင်သော့ခတ်ပါ",body:"ဒါတွေက စတင်မိတ်ဆက်စျေးနှုန်းတွေပါ။ ပုံမှန်စျေးနှုန်းများ အသက်မဝင်ခင် ပါဝင်ပြီး စာရင်းသွင်းမှု ဆက်လက်တည်ရှိနေသမျှ ယနေ့စျေးနှုန်းကို ထိန်းထားပါ။ ကြိုတင်သော့ခတ်ပါ။"},
     km:{claim:"ចាក់សោតម្លៃនេះ",body:"នេះជាតម្លៃបើកដំណើរការ។ ចូលរួមមុនពេលតម្លៃធម្មតាមានប្រសិទ្ធភាព ហើយរក្សាតម្លៃថ្ងៃនេះដរាបណាការជាវរបស់អ្នកនៅសកម្ម។ ចាក់សោវាឱ្យបានឆាប់។"},
-    he:{claim:"נעלו את המחיר הזה",body:"אלה מחירי השקה. הצטרפו לפני שהמחירים הרגילים נכנסים לתוקף ושמרו על המחיר של היום כל עוד המנוי פעיל. נעלו אותו מוקדם."},
-    tl:{claim:"I-lock ang presyong ito",body:"Ito ay mga presyo sa paglulunsad. Sumali bago magkabisa ang regular na presyo at panatilihin ang presyo ngayon habang aktibo ang iyong subscription. I-lock ito nang maaga."}
+    da:{claim:"Lås denne pris fast",body:"Dette er lanceringpriser. Bliv medlem, før de almindelige priser træder i kraft, og behold dagens pris, så længe dit abonnement er aktivt. Lås den fast tidligt."},
+    fi:{claim:"Lukitse tämä hinta",body:"Nämä ovat lanseeraushintoja. Liity ennen kuin normaalihinnat tulevat voimaan ja pidä tämän päivän hinta niin kauan kuin tilauksesi on voimassa. Lukitse se ajoissa."},
+    sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."}
   };
   function earlyPriceT(key) {
     var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;

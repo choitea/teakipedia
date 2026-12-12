@@ -2,7 +2,7 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v402";
+var CACHE = "teafai-v403";
 var DATA_PREFIX = "data/";
 var ASSETS = [
   "./",
@@ -45,11 +45,11 @@ var ASSETS = [
   "./icons/flags/pl.svg",
   "./icons/flags/nl.svg",
   "./icons/flags/mn.svg",
-  "./icons/flags/fa.svg",
   "./icons/flags/my.svg",
   "./icons/flags/km.svg",
-  "./icons/flags/he.svg",
-  "./icons/flags/tl.svg",
+  "./icons/flags/da.svg",
+  "./icons/flags/fi.svg",
+  "./icons/flags/sv.svg",
 ];
 
 self.addEventListener("install", function (event) {

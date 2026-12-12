@@ -39,11 +39,11 @@
     pl: "data_pl.js",
     nl: "data_nl.js",
     mn: "data_mn.js",
-    fa: "data_fa.js",
     my: "data_my.js",
     km: "data_km.js",
-    he: "data_he.js",
-    tl: "data_tl.js"
+    da: "data_da.js",
+    fi: "data_fi.js",
+    sv: "data_sv.js"
   };
   var packState = {};
   var packWaiters = {};
