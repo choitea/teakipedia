@@ -7662,3 +7662,24 @@ h3 {
     align-items: stretch;
   }
 }
+
+/* 모바일 그리드 카드 이름 표시 복구 (2026-12-12 CHOI)
+   위 카드 높이 고정의 .tea-head 72px가 모바일 그리드(사진 위·이름 아래)에도
+   적용돼 사진이 이름 영역을 덮고 카드 밖으로 잘렸습니다.
+   그리드에서는 머리 높이를 내용대로 풀고, 이름은 한 줄 말줄임으로 보여 줍니다. */
+@media (max-width: 899px) {
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+    height: auto;
+  }
+
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-title b {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mode-grid3 #teaList .tea-card:not(.is-group):not(.open) .tea-title b {
+    font-size: 16px;
+  }
+}
