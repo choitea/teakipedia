@@ -4755,6 +4755,8 @@
   }
 
   function renderPartnerSections() {
+    renderRegionChips();
+    renderPartnerShops();
     renderHomeShops();
     renderTeaList();
     renderDoneExtra();
@@ -5793,7 +5795,7 @@
   function partnerMatches(shop) {
     var q = cafeQuery();
     if (cafeState.tag !== "all" && (shop.tasteTags || []).indexOf(cafeState.tag) < 0) return false;
-    if (cafeState.region !== "all" && l10n(shop.region) !== cafeState.region) return false;
+    if (cafeState.region !== "all" && shopRegionKey(shop) !== cafeState.region) return false;
     if (!q) return true;
     var hay = [anyText(shop.name), anyText(shop.region), anyText(shop.near), anyText(shop.address), anyText(shop.desc)]
       .concat(
@@ -5808,11 +5810,25 @@
 
   /* 지역 칩 — 입점 파트너 매장의 지역 표기에서 그대로 만듭니다
      (서울 주요 찻집 14곳의 무료 데이터는 삭제했습니다) */
+  /* 지역 키는 언어와 무관하게 고정합니다(region.ko 우선, 없으면 주소 앞부분) */
+  function shopRegionKey(shop) {
+    var r = shop.region;
+    if (typeof r === "string" && r) return r;
+    if (r && (r.ko || r.en)) return r.ko || r.en;
+    var addr = shop.address && (shop.address.ko || shop.address.en);
+    if (addr) return addr.split(/[ ,]/).filter(Boolean).slice(0, 2).join(" ");
+    return "";
+  }
+
   function partnerRegions() {
     var out = [];
+    var seen = {};
     (PARTNER.shops || []).forEach(function (shop) {
-      var name = l10n(shop.region);
-      if (name && out.indexOf(name) < 0) out.push(name);
+      var key = shopRegionKey(shop);
+      if (key && !seen[key]) {
+        seen[key] = true;
+        out.push({ id: key, name: l10n(shop.region) || key });
+      }
     });
     return out;
   }
@@ -5821,14 +5837,15 @@
     var wrap = $("#regionChips");
     if (!wrap) return;
     var regions = partnerRegions();
-    if (cafeState.region !== "all" && regions.indexOf(cafeState.region) < 0) cafeState.region = "all";
+    if (
+      cafeState.region !== "all" &&
+      !regions.some(function (r) {
+        return r.id === cafeState.region;
+      })
+    )
+      cafeState.region = "all";
     wrap.innerHTML = "";
-    [{ id: "all", name: t("cafe.regionAll") }]
-      .concat(
-        regions.map(function (name) {
-          return { id: name, name: name };
-        })
-      )
+    [{ id: "all", name: t("cafe.regionAll") }].concat(regions)
       .forEach(function (r) {
         var btn = document.createElement("button");
         btn.type = "button";
@@ -5864,7 +5881,7 @@
     var sb = $("#partnerSearchBox");
     if (sb) sb.hidden = few;
     var rc = $("#regionChips");
-    if (rc) rc.hidden = few;
+    if (rc) rc.hidden = !(PARTNER.shops || []).length;
     /* 딥링크(#partner/<slug>)로 들어오면 해당 매장 카드를 펼쳐 보여 줍니다 */
     if (!pendingShopSlug) return;
     var slug = pendingShopSlug;
@@ -5889,7 +5906,9 @@
     var othersCount = $("#partnerOthersCount");
     if (!row) return;
 
-    var pinned = pinnedShops();
+    var pinned = pinnedShops().filter(function (shop) {
+      return cafeState.region === "all" || shopRegionKey(shop) === cafeState.region;
+    });
     var rest = (PARTNER.shops || []).filter(function (shop) {
       return !shop.pinned;
     });
@@ -5910,8 +5929,13 @@
     if (othersCount) othersCount.textContent = others.length ? t("cafe.count", { n: others.length }) : "";
 
     if (!others.length) {
+      if (pinned.length && cafeState.region !== "all") {
+        row.innerHTML = "";
+        partnerAfterRender();
+        return;
+      }
       /* 아직 다른 입점 매장이 없으면 안내 문구로 다음 자리를 채웁니다 */
-      row.innerHTML = '<div class="empty">' + esc(t(rest.length ? "cafe.empty" : "partner.othersEmpty")) + "</div>";
+      row.innerHTML = '<div class="empty">' + esc(t(rest.length || cafeState.region !== "all" ? "cafe.empty" : "partner.othersEmpty")) + "</div>";
       partnerAfterRender();
       return;
     }
