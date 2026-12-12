@@ -2548,7 +2548,13 @@
   }
 
   /* ---------------- 시작 ---------------- */
+  /* init은 app.js와 이 파일 양쪽에서 불릴 수 있어 한 번만 실행합니다.
+     두 번 실행되면 카메라 버튼 클릭 핸들러가 두 개 붙어 한 번 눌러도
+     열렸다 바로 닫혀 반응이 없어 보입니다. */
+  var inited = false;
   function init() {
+    if (inited) return;
+    inited = true;
     bridge();
     renderVersionBadge();
     applyGradeTestDefault();
