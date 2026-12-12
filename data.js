@@ -46324,94 +46324,94 @@ window.TEAFaiData = (function () {
     "oxidationValue": 0,
     "traits": "t-afternoon t-night a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-none m-calm",
     "originCountry": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國"
+      "ko": "불가리아",
+      "en": "Bulgaria",
+      "zh-CN": "保加利亚",
+      "zh-TW": "保加利亞"
     },
     "x": {
       "ko": [
         "말린 장미 꽃봉오리를 우려 마시는 꽃차입니다.",
-        "중국 산둥성 평음현은 봉오리가 크고 향이 진한 장미 산지로 유명합니다."
+        "불가리아 카잔루크 장미 계곡은 세계에서 가장 유명한 장미 산지입니다."
       ],
       "en": [
         "Dried rose buds, steeped as a flower tea.",
-        "Pingyin in Shandong, China is famed for its large, fragrant rose buds."
+        "Kazanlak in Bulgaria's Rose Valley is the world's most famed rose-growing region."
       ],
       "zh-CN": [
         "晒干的玫瑰花苞冲泡的花茶。",
-        "中国山东平阴以花苞大、香气浓的玫瑰闻名。"
+        "保加利亚卡赞勒克玫瑰谷是世界最著名的玫瑰产地。"
       ],
       "zh-TW": [
         "曬乾的玫瑰花苞沖泡的花茶。",
-        "中國山東平陰以花苞大、香氣濃的玫瑰聞名。"
+        "保加利亞卡贊勒克玫瑰谷是世界最著名的玫瑰產地。"
       ]
     },
     "ko": {
       "name": "장미",
-      "oneLine": "중국 산둥 평음이 산지로 유명한 장미 봉오리차 — 말린 봉오리를 우리면 진한 장미 향과 옅은 단맛이 화사하게 피어납니다.",
+      "oneLine": "불가리아 카잔루크 장미 계곡의 장미 봉오리차 — 말린 봉오리를 우리면 진한 장미 향과 옅은 단맛이 화사하게 피어납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 4g",
       "rounds": "2회",
       "steepBasis": "90도에서 2~3분.",
-      "origin": "중국 산둥성 평음현이 장미 산지로 유명합니다. 꽃봉오리를 말려 씁니다.",
+      "origin": "불가리아 카잔루크 일대 장미 계곡이 세계에서 가장 유명한 장미 산지입니다. 꽃봉오리를 말려 씁니다.",
       "process": "꽃봉오리를 따서 말린 뒤 뜨거운 물에 우립니다.",
-      "story": "중국에서는 오래전부터 장미 봉오리를 말려 차로 마셔 왔습니다. 평음의 장미는 봉오리가 크고 향이 진해 으뜸으로 꼽힙니다.",
+      "story": "카잔루크 장미 계곡은 다마스크 장미로 세계에 이름난 산지입니다. 봉오리를 말려 차로 우리면 진한 장미 향을 그대로 즐길 수 있습니다.",
       "flavor": "진한 장미 꽃향과 옅은 단맛, 부드러운 꽃잎의 여운.",
       "pairing": "딸기 디저트·마카롱·가벼운 케이크와 잘 어울립니다. 화사한 꽃향이 달콤한 디저트의 향과 같은 결로 이어지고, 옅은 단맛이 크림의 무거움을 가볍게 정리합니다. 짭짤하고 진한 음식과는 꽃향이 묻히니 따로 즐기세요.",
       "brewTip": "유리 다관에 우리면 봉오리가 천천히 펼쳐지는 모습까지 즐길 수 있습니다.",
       "keep": "밀봉해 서늘하고 건조하게.",
-      "keywords": "장미차 장미꽃차 매괴화 꽃차 평음"
+      "keywords": "장미차 장미꽃차 매괴화 꽃차 카잔루크 불가리아"
     },
     "en": {
       "name": "Rose Bud Tea",
-      "oneLine": "Rose buds from Pingyin, Shandong — steep the dried buds and a rich rose aroma blooms, with a light sweetness.",
+      "oneLine": "Rose buds from Kazanlak, Bulgaria — steep the dried buds and a rich rose aroma blooms, with a light sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "4 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 2–3 minutes.",
-      "origin": "Pingyin County in Shandong, China is a famed rose-growing area; the buds are dried.",
+      "origin": "The Rose Valley around Kazanlak, Bulgaria is the world's most famed rose-growing region; the buds are dried.",
       "process": "Buds picked, dried, then steeped in hot water.",
-      "story": "China has long dried rose buds for tea. Pingyin roses, large-budded and deeply fragrant, are counted the finest.",
+      "story": "The Kazanlak Rose Valley is world-renowned for its Damask roses. Dried and steeped, the buds give their rich rose aroma just as it is.",
       "flavor": "A rich rose aroma, light sweetness and a soft petal finish.",
       "pairing": "Strawberry desserts, macarons and light cakes suit it. Its bright floral scent runs in the same direction as sweet desserts, and the light sweetness lifts the weight of cream. Salty, heavy food buries the rose aroma, so enjoy it apart.",
       "brewTip": "Steep in a glass pot to watch the buds slowly unfold.",
       "keep": "Sealed, cool and dry.",
-      "keywords": "rose bud tea meigui flower tea Pingyin"
+      "keywords": "rose bud tea meigui flower tea Kazanlak Bulgaria"
     },
     "zh-CN": {
       "name": "玫瑰花茶",
-      "oneLine": "产自中国山东平阴的玫瑰花苞茶——干花苞冲泡后，浓郁的玫瑰香与淡淡甘甜华丽绽放。",
+      "oneLine": "产自保加利亚卡赞勒克玫瑰谷的玫瑰花苞茶——干花苞冲泡后，浓郁的玫瑰香与淡淡甘甜华丽绽放。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配4克",
       "rounds": "2泡",
       "steepBasis": "90度泡2~3分钟。",
-      "origin": "中国山东省平阴县是著名的玫瑰产地，花苞晒干使用。",
+      "origin": "保加利亚卡赞勒克一带的玫瑰谷是世界最著名的玫瑰产地，花苞晒干使用。",
       "process": "采下花苞晒干后用热水冲泡。",
-      "story": "中国自古就把玫瑰花苞晒干泡茶，平阴玫瑰花苞大、香气浓，被列为上品。",
+      "story": "卡赞勒克玫瑰谷以大马士革玫瑰闻名世界。花苞晒干泡茶，浓郁的玫瑰香原样可享。",
       "flavor": "浓郁的玫瑰花香、淡淡甘甜与柔和的花瓣余韵。",
       "pairing": "适合草莓甜点、马卡龙和轻盈的蛋糕。明亮的花香与甜点的香气同向而行，淡淡甘甜把奶油的厚重轻轻收拾。咸而浓重的食物会掩埋玫瑰香，请分开享用。",
       "brewTip": "用玻璃壶冲泡，还能欣赏花苞慢慢舒展的样子。",
       "keep": "密封、阴凉干燥。",
-      "keywords": "玫瑰花茶 玫瑰 花茶 平阴"
+      "keywords": "玫瑰花茶 玫瑰 花茶 卡赞勒克 保加利亚"
     },
     "zh-TW": {
       "name": "玫瑰花茶",
-      "oneLine": "產自中國山東平陰的玫瑰花苞茶——乾花苞沖泡後，濃郁的玫瑰香與淡淡甘甜華麗綻放。",
+      "oneLine": "產自保加利亞卡贊勒克玫瑰谷的玫瑰花苞茶——乾花苞沖泡後，濃郁的玫瑰香與淡淡甘甜華麗綻放。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配4公克",
       "rounds": "2泡",
       "steepBasis": "90度泡2~3分鐘。",
-      "origin": "中國山東省平陰縣是著名的玫瑰產地，花苞曬乾使用。",
+      "origin": "保加利亞卡贊勒克一帶的玫瑰谷是世界最著名的玫瑰產地，花苞曬乾使用。",
       "process": "採下花苞曬乾後用熱水沖泡。",
-      "story": "中國自古就把玫瑰花苞曬乾泡茶，平陰玫瑰花苞大、香氣濃，被列為上品。",
+      "story": "卡贊勒克玫瑰谷以大馬士革玫瑰聞名世界。花苞曬乾泡茶，濃郁的玫瑰香原樣可享。",
       "flavor": "濃郁的玫瑰花香、淡淡甘甜與柔和的花瓣餘韻。",
       "pairing": "適合草莓甜點、馬卡龍和輕盈的蛋糕。明亮的花香與甜點的香氣同向而行，淡淡甘甜把奶油的厚重輕輕收拾。鹹而濃重的食物會掩埋玫瑰香，請分開享用。",
       "brewTip": "用玻璃壺沖泡，還能欣賞花苞慢慢舒展的樣子。",
       "keep": "密封、陰涼乾燥。",
-      "keywords": "玫瑰花茶 玫瑰 花茶 平陰"
+      "keywords": "玫瑰花茶 玫瑰 花茶 卡贊勒克 保加利亞"
     },
-    "originCountryCode": "cn"
+    "originCountryCode": "bg"
   },
   {
     "id": "herb-butterflypea",
@@ -58938,13 +58938,13 @@ window.TEAFaiData = (function () {
       "code": "in"
   },
   "herb-rose": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國",
-      "yue": "中國",
-      "ja": "中国",
-      "code": "cn"
+      "ko": "불가리아",
+      "en": "Bulgaria",
+      "zh-CN": "保加利亚",
+      "zh-TW": "保加利亞",
+      "yue": "保加利亞",
+      "ja": "ブルガリア",
+      "code": "bg"
   },
   "herb-butterflypea": {
       "ko": "태국",

@@ -1675,7 +1675,8 @@
     ie: "아일랜드 Ireland",
     uk: "영국 United Kingdom England Britain UK",
     de: "독일 Germany",
-    fr: "프랑스 France"
+    fr: "프랑스 France",
+    bg: "불가리아 Bulgaria 카잔루크 Kazanlak"
   };
 
   function originText(item) {
