@@ -5076,17 +5076,17 @@ window.TEAFaiDataId = (function () {
     "brewTip": "Seduh dalam teko kaca untuk menyaksikan kuncupnya perlahan membuka.",
     "flavor": "Aroma mawar yang kaya, rasa manis ringan, dan akhir kelopak yang lembut.",
     "keep": "Tertutup rapat, sejuk dan kering.",
-    "keywords": "teh kuncup mawar teh mawar Pingyin teh bunga",
+    "keywords": "teh kuncup mawar teh mawar Kazanlak Bulgaria teh bunga",
     "name": "Teh Mawar",
-    "oneLine": "Kuncup mawar dari Pingyin, Shandong — seduh kuncup keringnya dan aroma mawar yang kaya mekar dengan rasa manis ringan.",
-    "origin": "Kabupaten Pingyin di Shandong, Tiongkok adalah daerah penanaman mawar yang terkenal; kuncupnya dikeringkan.",
+    "oneLine": "Kuncup mawar dari Kazanlak, Bulgaria — seduh kuncup keringnya dan aroma mawar yang kaya mekar dengan rasa manis ringan.",
+    "origin": "Lembah Mawar di sekitar Kazanlak, Bulgaria adalah daerah penanaman mawar paling terkenal di dunia; kuncupnya dikeringkan.",
     "oxidation": "tanpa oksidasi · bebas kafein",
     "pairing": "Cocok dengan hidangan penutup stroberi, makaron, dan kue ringan. Aroma bunganya yang cerah mengalir searah dengan hidangan penutup yang manis, dan rasa manisnya yang ringan mengangkat beratnya krim. Makanan asin dan berat mengubur aroma mawar, jadi nikmati secara terpisah.",
     "process": "Kuncup dipetik, dikeringkan, lalu diseduh dalam air panas.",
     "ratioNote": "4 g untuk 200 ml",
     "rounds": "2 kali seduh",
     "steepBasis": "90 °C selama 2–3 menit.",
-    "story": "Tiongkok telah lama mengeringkan kuncup mawar untuk teh. Mawar Pingyin, berkuncup besar dan beraroma dalam, dianggap yang terbaik."
+    "story": "Lembah Mawar Kazanlak terkenal di dunia karena mawar Damaskusnya. Dikeringkan lalu diseduh, kuncupnya memberi aroma mawar yang kaya apa adanya."
   },
   "herb-butterflypea": {
     "brewTip": "Beberapa tetes jus lemon mengubah warna biru menjadi ungu. Seduhan kedua lebih pucat.",

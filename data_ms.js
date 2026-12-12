@@ -5060,17 +5060,17 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "Bancuh dalam teko kaca untuk menyaksikan kuntumnya perlahan-lahan terbuka.",
     "flavor": "Aroma mawar yang kaya, kemanisan ringan, dan penamat kelopak yang lembut.",
     "keep": "Tertutup rapat, sejuk dan kering.",
-    "keywords": "teh kuntum mawar teh mawar Pingyin teh bunga",
+    "keywords": "teh kuntum mawar teh mawar Kazanlak Bulgaria teh bunga",
     "name": "Teh Mawar",
-    "oneLine": "Kuntum mawar dari Pingyin, Shandong — bancuh kuntum keringnya dan aroma mawar yang kaya mekar bersama kemanisan ringan.",
-    "origin": "Daerah Pingyin di Shandong, China ialah kawasan penanaman mawar yang terkenal; kuntumnya dikeringkan.",
+    "oneLine": "Kuntum mawar dari Kazanlak, Bulgaria — bancuh kuntum keringnya dan aroma mawar yang kaya mekar bersama kemanisan ringan.",
+    "origin": "Lembah Mawar di sekitar Kazanlak, Bulgaria ialah kawasan penanaman mawar paling terkenal di dunia; kuntumnya dikeringkan.",
     "oxidation": "tanpa pengoksidaan · bebas kafein",
     "pairing": "Sesuai dengan pencuci mulut strawberi, makaron, dan kek ringan. Aroma bunganya yang cerah mengalir searah dengan pencuci mulut manis, dan kemanisan ringannya mengangkat keberatan krim. Makanan masin dan berat menenggelamkan aroma mawar, jadi nikmatilah secara berasingan.",
     "process": "Kuntum dipetik, dikeringkan, kemudian dibancuh dalam air panas.",
     "ratioNote": "4 g untuk 200 ml",
     "rounds": "2 kali bancuhan",
     "steepBasis": "90 °C selama 2–3 minit.",
-    "story": "China telah lama mengeringkan kuntum mawar untuk teh. Mawar Pingyin, berkuntum besar dan beraroma mendalam, dianggap yang terbaik."
+    "story": "Lembah Mawar Kazanlak terkenal di dunia kerana mawar Damsyiknya. Dikeringkan lalu dibancuh, kuntumnya memberi aroma mawar yang kaya seadanya."
   },
   "herb-butterflypea": {
     "brewTip": "Beberapa titis jus lemon menukar warna biru menjadi ungu. Bancuhan kedua lebih pucat.",
