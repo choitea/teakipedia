@@ -1235,18 +1235,26 @@
     );
   }
 
+  function lensModalOpen() {
+    var m = $("#lensModal");
+    return !!(m && !m.hidden);
+  }
+  function setLensModal(open) {
+    var m = $("#lensModal");
+    if (!m) return;
+    m.hidden = !open;
+    if (open) renderLens();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lens-open]"), function (btn) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
   function renderLens() {
-    var btn = $("#guideLensBtn");
-    if (btn) {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lens-open]"), function (btn) {
       btn.title = t("lens.title");
-      btn.setAttribute("aria-expanded", lensState.guideOpen ? "true" : "false");
-    }
+      btn.setAttribute("aria-label", t("lens.title"));
+      btn.setAttribute("aria-expanded", lensModalOpen() ? "true" : "false");
+    });
     renderLensInto($("#lensMount"));
-    var guideMount = $("#guideLensMount");
-    if (guideMount) {
-      if (lensState.guideOpen) renderLensInto(guideMount);
-      else guideMount.innerHTML = "";
-    }
   }
 
   function renderLensInto(mount) {
@@ -1308,6 +1316,7 @@
     }
     Array.prototype.forEach.call(mount.querySelectorAll("[data-cam-tea]"), function (btn) {
       btn.addEventListener("click", function () {
+        setLensModal(false);
         if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"));
       });
     });
@@ -1322,6 +1331,7 @@
           if (line.length >= 2 && !/^[0-9\s.,-]+$/.test(line)) { name = line; break; }
         }
         var send = function (dataUrl) {
+          setLensModal(false);
           if (bridge() && A.requestMissingTea) {
             A.requestMissingTea({ name: name, texts: texts, photoDataUrl: dataUrl || null });
           }
@@ -2566,13 +2576,18 @@
         renderStore();
       });
     }
-    var guideLensBtn = $("#guideLensBtn");
-    if (guideLensBtn) {
-      guideLensBtn.addEventListener("click", function () {
-        lensState.guideOpen = !lensState.guideOpen;
-        renderLens();
-      });
-    }
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lens-open]"), function (btn) {
+      btn.addEventListener("click", function () { setLensModal(true); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-lens-close]"), function (btn) {
+      btn.addEventListener("click", function () { setLensModal(false); });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && lensModalOpen()) setLensModal(false);
+    });
+    document.addEventListener("click", function (e) {
+      if (e.target && e.target.closest && e.target.closest("[data-member-plans]") && lensModalOpen()) setLensModal(false);
+    });
     renderStore();
     renderLens();
     renderMemberPanel();

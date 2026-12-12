@@ -264,6 +264,7 @@
         <button class="tab" type="button" data-view="guide" aria-current="page"><span data-i18n="tab.guide">차 백과</span></button>
         <button class="tab" type="button" data-view="culture"><span data-i18n="tab.culture">차 문화</span></button>
         <button class="tab" type="button" data-view="timer"><span data-i18n="tab.timer">타이머</span></button>
+        <button class="tab lens-nav-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false"><svg width="22" height="22" aria-hidden="true"><use href="#ic-camera" /></svg></button>
         <button class="tab" type="button" data-view="store"><span data-i18n="tab.store">스토어</span></button>
         <button class="tab" type="button" data-view="community"><span data-i18n="tab.community">커뮤니티</span></button>
         <button class="tab" type="button" data-view="partner"><span data-i18n="tab.partner">파트너</span></button>
@@ -337,9 +338,6 @@
                   aria-label="차 백과 검색"
                   data-i18n-aria="a11y.search"
                 />
-                <button class="guide-lens-btn" type="button" id="guideLensBtn" aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false">
-                  <svg width="20" height="20" aria-hidden="true"><use href="#ic-camera" /></svg>
-                </button>
               </div>
               <label class="field-inline sort-inline">
                 <span data-i18n="sort.label">정렬</span>
@@ -350,7 +348,6 @@
                 <svg class="ic-grid3" width="19" height="19" aria-hidden="true"><use href="#ic-grid3" /></svg>
               </button>
             </div>
-            <div id="guideLensMount"></div>
             <!-- 계열 버튼은 가로 스크롤 없이 여러 줄로 한눈에 보입니다 -->
             <div class="chip-row wrap" id="filterChips" role="group" aria-label="차류 필터" data-i18n-aria="a11y.filter"></div>
           </div>
@@ -507,7 +504,6 @@
 
         <!-- 스마트렌즈 바·검색창·분류 칩은 스크롤해도 헤더 아래에 붙어 있습니다 -->
         <div class="store-sticky" id="storeSticky">
-          <div id="lensMount"></div>
 
           <div class="search-row">
             <div class="search-box">
@@ -726,6 +722,9 @@
       <button class="tab" type="button" data-view="timer">
         <svg><use href="#ic-timer" /></svg><span data-i18n="tab.timer">타이머</span>
       </button>
+      <button class="lens-center-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false">
+        <span class="lens-center-circle"><svg aria-hidden="true"><use href="#ic-camera" /></svg></span>
+      </button>
       <button class="tab" type="button" data-view="store">
         <svg><use href="#ic-store" /></svg><span data-i18n="tab.store">스토어</span>
       </button>
@@ -736,6 +735,22 @@
         <svg><use href="#ic-people" /></svg><span data-i18n="tab.partner">파트너</span>
       </button>
     </nav>
+
+    <!-- 스마트렌즈 시트: 하단 메뉴 가운데 카메라 버튼으로 엽니다 -->
+    <div class="modal" id="lensModal" hidden>
+      <div class="modal-back" data-lens-close></div>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="lensModalTitle">
+        <div class="sheet-head">
+          <h2 id="lensModalTitle" data-i18n="lens.title">스마트렌즈</h2>
+          <button class="sheet-close" type="button" data-lens-close aria-label="닫기" data-i18n-aria="apply.close">
+            <svg width="18" height="18"><use href="#ic-close" /></svg>
+          </button>
+        </div>
+        <div class="sheet-body">
+          <div id="lensMount"></div>
+        </div>
+      </div>
+    </div>
 
     <!-- 입점 신청 시트 -->
     <div class="modal" id="applyModal" hidden>

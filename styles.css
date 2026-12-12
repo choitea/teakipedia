@@ -7746,3 +7746,58 @@ h3 {
   overflow: visible;
   white-space: normal;
 }
+
+/* ---------- 하단 메뉴 가운데 스마트렌즈 카메라 버튼 (2026-12-12 CHOI) ----------
+   메뉴 6개를 3개/3개로 나누고 가운데에 카메라 아이콘만 크게 띄웁니다. */
+.tabbar { grid-template-columns: repeat(3, 1fr) 64px repeat(3, 1fr); }
+.lens-center-btn {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.lens-center-circle {
+  position: absolute;
+  top: -22px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--paper-2);
+  box-shadow: 0 8px 20px -6px rgba(24, 34, 28, 0.55);
+  transition: transform 0.15s, background 0.2s;
+}
+.lens-center-circle svg { width: 30px; height: 30px; }
+.lens-center-btn:hover .lens-center-circle,
+.lens-center-btn[aria-expanded="true"] .lens-center-circle { background: var(--amber); color: #fffdf8; }
+.lens-center-btn:active .lens-center-circle { transform: scale(0.94); }
+/* PC 상단 메뉴 가운데 카메라 버튼 */
+.topnav .lens-nav-btn {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  align-self: center;
+}
+.topnav .lens-nav-btn:hover,
+.topnav .lens-nav-btn[aria-expanded="true"] { background: var(--amber); color: #fffdf8; }
+.topnav .lens-nav-btn svg { width: 22px; height: 22px; }
+@media (max-width: 374px) {
+  .tabbar { grid-template-columns: repeat(3, 1fr) 58px repeat(3, 1fr); }
+  .lens-center-circle { width: 54px; height: 54px; top: -20px; }
+  .lens-center-circle svg { width: 28px; height: 28px; }
+}
+/* 스마트렌즈 시트 안 카드: 바깥 카드 테두리와 겹치지 않게 */
+#lensModal .lens-card { margin: 0; }
+#lensModal .lens-head { display: none; }
