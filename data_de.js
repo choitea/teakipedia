@@ -3848,19 +3848,19 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-rose": {
     "name": "Rosenknospen-Tee",
-    "oneLine": "Rosenknospen aus Pingyin, Shandong — brüht man die getrockneten Knospen auf, blüht ein reiches Rosenaroma auf, mit leichter Süße.",
+    "oneLine": "Rosenknospen aus Kasanlak, Bulgarien — brüht man die getrockneten Knospen auf, blüht ein reiches Rosenaroma auf, mit leichter Süße.",
     "oxidation": "keine · koffeinfrei",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "2 Aufgüsse",
     "steepBasis": "90 °C für 2–3 Minuten.",
-    "origin": "Der Kreis Pingyin in Shandong, China ist ein berühmtes Rosenanbaugebiet; die Knospen werden getrocknet.",
+    "origin": "Das Rosental rund um Kasanlak in Bulgarien ist das berühmteste Rosenanbaugebiet der Welt; die Knospen werden getrocknet.",
     "process": "Getrocknete Rosenknospen, als Blumentee aufgebrüht.",
-    "story": "Pingyin in Shandong, China ist berühmt für seine großen, duftenden Rosenknospen.",
+    "story": "Das Rosental von Kasanlak ist weltberühmt für seine Damaszenerrosen. Getrocknet und aufgebrüht geben die Knospen ihr reiches Rosenaroma unverfälscht preis.",
     "flavor": "Ein reiches Rosenaroma, leichte Süße und ein weicher Blütenausklang.",
     "pairing": "Erdbeer-Desserts, Macarons und leichte Kuchen passen dazu. Sein heller Blumenduft läuft in dieselbe Richtung wie süße Desserts, und die leichte Süße hebt das Gewicht von Sahne. Salziges, schweres Essen begräbt das Rosenaroma — also getrennt genießen.",
     "brewTip": "In einer Glaskanne aufbrühen, um zuzusehen, wie sich die Knospen langsam entfalten.",
     "keep": "Verschlossen, kühl und trocken aufbewahren.",
-    "keywords": "Rosenknospen-Tee Meigui Blumentee Pingyin"
+    "keywords": "Rosenknospen-Tee Meigui Blumentee Kasanlak Bulgarien"
   },
   "herb-butterflypea": {
     "name": "Schmetterlingserbse",

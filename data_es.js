@@ -5060,17 +5060,17 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "Infusiónalo en una tetera de cristal para ver cómo se abren lentamente los capullos.",
     "flavor": "Un rico aroma a rosa, dulzor ligero y un final suave de pétalos.",
     "keep": "Sellado, fresco y seco.",
-    "keywords": "té de capullos de rosa té de rosas Pingyin té de flores",
+    "keywords": "té de capullos de rosa té de rosas Kazanlak Bulgaria té de flores",
     "name": "Té de rosas",
-    "oneLine": "Capullos de rosa de Pingyin, Shandong: infusiona los capullos secos y un rico aroma a rosa florece con un dulzor ligero.",
-    "origin": "El condado de Pingyin, en Shandong (China), es una famosa zona de cultivo de rosas; los capullos se secan.",
+    "oneLine": "Capullos de rosa de Kazanlak, Bulgaria: infusiona los capullos secos y un rico aroma a rosa florece con un dulzor ligero.",
+    "origin": "El Valle de las Rosas, en torno a Kazanlak (Bulgaria), es la zona de cultivo de rosas más famosa del mundo; los capullos se secan.",
     "oxidation": "sin oxidación · sin cafeína",
     "pairing": "Combina con postres de fresa, macarons y pasteles ligeros. Su brillante aroma floral corre en la misma dirección que los postres dulces, y su ligero dulzor aligera el peso de la crema. La comida salada y pesada entierra el aroma a rosa, así que disfrútalo aparte.",
     "process": "Los capullos se recogen, se secan y luego se infusionan en agua caliente.",
     "ratioNote": "4 g por 200 ml",
     "rounds": "2 infusiones",
     "steepBasis": "90 °C durante 2–3 minutos.",
-    "story": "China lleva mucho tiempo secando capullos de rosa para el té. Las rosas de Pingyin, de capullos grandes y fragancia profunda, se consideran las mejores."
+    "story": "El Valle de las Rosas de Kazanlak es mundialmente famoso por sus rosas de Damasco. Secos e infusionados, los capullos ofrecen su rico aroma a rosa tal cual."
   },
   "herb-butterflypea": {
     "brewTip": "Unas gotas de zumo de limón convierten el azul en morado. La segunda infusión sale más pálida.",
