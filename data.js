@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 518종을 26개 언어로 수록
+   · 계열 9종 · 품종 522종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28899,6 +28899,10 @@ window.TEAFaiData = (function () {
     "black-uttarakhand": ["mid", 30, 50],
     "green-uji": ["mid", 20, 40],
     "green-shizuoka": ["mid", 20, 40],
+    "etc-yaupon": ["mid", 25, 50],
+    "etc-guayusa": ["high", 40, 65],
+    "etc-coffee-leaf": ["low", 10, 25],
+    "etc-cacao": ["low", 5, 15],
   };
 
   /* ── BEGIN generated: research ── */
@@ -49203,6 +49207,472 @@ window.TEAFaiData = (function () {
     "keep": "香氣易散，應密封避光陰涼保存。務必選標明可食用的葉子，不要飲用精油。懷孕、哺乳或服藥期間請諮詢專業人士。",
     "keywords": "香葉天竺葵 天竺葵 玫瑰天竺葵 花草茶 玫瑰香"
   }
+},
+{
+  "id": "etc-yaupon",
+  "group": "etc",
+  "kind": "tea",
+  "hanja": "冬",
+  "sub": "Yaupon",
+  "alias": [
+    "야우폰차",
+    "야우폰 홀리",
+    "Yaupon",
+    "Ilex vomitoria"
+  ],
+  "hz": "代茶冬青",
+  "hs": "代茶冬青",
+  "rom": "Yaupon",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    240,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 0,
+  "traits": "t-morning t-afternoon a-herb a-roast b-medium k-crisp r-clean s-hot s-iced p-meal c-mid m-energy",
+  "originCountry": {
+    "ko": "미국 남동부",
+    "en": "Southeastern United States",
+    "zh-CN": "美国东南部",
+    "zh-TW": "美國東南部"
+  },
+  "originCountryCode": "us",
+  "x": {
+    "ko": [
+      "잎을 따 말린 뒤 가볍게 볶기도 합니다. 볶은 잎은 구수함이, 말린 잎은 풀향이 앞섭니다.",
+      "북미에서 카페인을 가진 몇 안 되는 자생 식물로, 남동부 원주민 공동체가 모임과 의례에서 오래 마셔 왔습니다. 학명의 'vomitoria'는 의례 음료를 토하는 관습에서 붙은 이름으로, 차 자체가 구토를 일으킨다는 뜻은 아닙니다. 한동안 잊혔다가 최근 미국 남부에서 다시 재배·판매되고 있습니다."
+    ],
+    "en": [
+      "Leaves are picked and dried, sometimes lightly roasted. Roasted leaf tastes toasty; plain dried leaf is grassier.",
+      "One of the few caffeine-bearing plants native to North America, yaupon was long drunk by Indigenous communities of the Southeast at gatherings and ceremonies. The species name 'vomitoria' comes from ritual vomiting customs, not from the tea itself causing vomiting. Long forgotten, it is being grown and sold again in the American South."
+    ],
+    "zh-CN": [
+      "采叶干燥，有时轻炒。炒过的叶子带烘烤香，只干燥的叶子草香更明显。",
+      "它是北美少数自带咖啡因的原生植物之一，东南部原住民社区在聚会与仪式中久饮。学名中的“vomitoria”源于仪式性催吐习俗，并非茶本身会引起呕吐。它曾被遗忘，近年在美国南方重新栽培销售。"
+    ],
+    "zh-TW": [
+      "採葉乾燥，有時輕炒。炒過的葉子帶烘烤香，只乾燥的葉子草香更明顯。",
+      "它是北美少數自帶咖啡因的原生植物之一，東南部原住民社區在聚會與儀式中久飲。學名中的「vomitoria」源於儀式性催吐習俗，並非茶本身會引起嘔吐。它曾被遺忘，近年在美國南方重新栽培銷售。"
+    ]
+  },
+  "ko": {
+    "name": "야우폰",
+    "oneLine": "북미 원주민이 오래 마셔 온 카페인 감탕나무잎차 — 마테의 친척으로, 풀향과 은은한 단맛에 떫음이 적습니다.",
+    "oxidation": "무산화 · 카페인 있음",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "90도에서 4분, 두 번째는 3분.",
+    "origin": "미국 남동부 해안 평야가 원산인 감탕나무(Ilex vomitoria)의 잎을 말려 씁니다.",
+    "process": "잎을 따 말린 뒤 가볍게 볶기도 합니다. 볶은 잎은 구수함이, 말린 잎은 풀향이 앞섭니다.",
+    "story": "북미에서 카페인을 가진 몇 안 되는 자생 식물로, 남동부 원주민 공동체가 모임과 의례에서 오래 마셔 왔습니다. 학명의 'vomitoria'는 의례 음료를 토하는 관습에서 붙은 이름으로, 차 자체가 구토를 일으킨다는 뜻은 아닙니다. 한동안 잊혔다가 최근 미국 남부에서 다시 재배·판매되고 있습니다.",
+    "flavor": "옅은 풀향과 건초의 단맛, 가벼운 흙 향. 떫음과 쓴맛이 적어 마테보다 부드럽습니다.",
+    "pairing": "아침 식사, 샌드위치, 구운 채소 요리와 무난히 어울립니다. 맛이 담백해 음식의 향을 가리지 않습니다. 섬세한 디저트 곁에서는 풀향이 도드라질 수 있습니다.",
+    "brewTip": "90도에서 4분. 오래 우리면 풀 향이 강해지니 맛을 보며 조절하세요. 아이스로도 좋습니다.",
+    "keep": "밀봉해 빛이 닿지 않는 서늘한 곳에 둡니다. 카페인이 있으니 저녁에는 양을 줄이고, 임신·수유 중이거나 카페인에 민감하면 전문가와 상담하세요.",
+    "keywords": "야우폰 야우폰차 감탕나무 북미 카페인 마테 친척"
+  },
+  "en": {
+    "name": "Yaupon",
+    "oneLine": "A caffeinated holly-leaf tea long drunk by Native peoples of North America — a relative of mate, grassy and gently sweet with little astringency.",
+    "oxidation": "None · contains caffeine",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "90 °C for 4 minutes, then 3 minutes.",
+    "origin": "Leaves of yaupon holly (Ilex vomitoria), native to the coastal plain of the southeastern United States, are dried for use.",
+    "process": "Leaves are picked and dried, sometimes lightly roasted. Roasted leaf tastes toasty; plain dried leaf is grassier.",
+    "story": "One of the few caffeine-bearing plants native to North America, yaupon was long drunk by Indigenous communities of the Southeast at gatherings and ceremonies. The species name 'vomitoria' comes from ritual vomiting customs, not from the tea itself causing vomiting. Long forgotten, it is being grown and sold again in the American South.",
+    "flavor": "Light grass and hay sweetness with a faint earthiness. Low in bitterness and astringency, softer than mate.",
+    "pairing": "Easy beside breakfast, sandwiches and roasted vegetables; its mild taste does not cover food. Beside delicate desserts the grassy note can stand out.",
+    "brewTip": "90 °C for 4 minutes; longer steeping strengthens the green note. Also good iced.",
+    "keep": "Keep sealed in a cool, dark place. It contains caffeine, so drink less in the evening; if pregnant, breastfeeding or caffeine-sensitive, consult a professional.",
+    "keywords": "yaupon holly ilex vomitoria north america caffeine mate relative"
+  },
+  "zh-CN": {
+    "name": "代茶冬青茶",
+    "oneLine": "北美原住民久饮的含咖啡因冬青叶茶——马黛茶的亲戚，草香与淡淡甜味，涩感少。",
+    "oxidation": "不发酵 · 含咖啡因",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "90度泡4分钟，第二泡3分钟。",
+    "origin": "用原产美国东南部沿海平原的代茶冬青（Ilex vomitoria）叶子干燥制成。",
+    "process": "采叶干燥，有时轻炒。炒过的叶子带烘烤香，只干燥的叶子草香更明显。",
+    "story": "它是北美少数自带咖啡因的原生植物之一，东南部原住民社区在聚会与仪式中久饮。学名中的“vomitoria”源于仪式性催吐习俗，并非茶本身会引起呕吐。它曾被遗忘，近年在美国南方重新栽培销售。",
+    "flavor": "淡淡草香与干草甜味，带一丝土香。苦涩少，比马黛茶柔和。",
+    "pairing": "配早餐、三明治、烤蔬菜都很合适，味道清淡不掩盖食物。配精致甜点时草香可能突出。",
+    "brewTip": "90度泡4分钟，泡久草香变强，按口味调节。冰饮也好。",
+    "keep": "密封避光阴凉保存。含咖啡因，晚间少饮；怀孕、哺乳或对咖啡因敏感者请咨询专业人士。",
+    "keywords": "代茶冬青 冬青茶 北美 咖啡因 马黛亲戚"
+  },
+  "zh-TW": {
+    "name": "代茶冬青茶",
+    "oneLine": "北美原住民久飲的含咖啡因冬青葉茶——馬黛茶的親戚，草香與淡淡甜味，澀感少。",
+    "oxidation": "不發酵 · 含咖啡因",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "90度泡4分鐘，第二泡3分鐘。",
+    "origin": "用原產美國東南部沿海平原的代茶冬青（Ilex vomitoria）葉子乾燥製成。",
+    "process": "採葉乾燥，有時輕炒。炒過的葉子帶烘烤香，只乾燥的葉子草香更明顯。",
+    "story": "它是北美少數自帶咖啡因的原生植物之一，東南部原住民社區在聚會與儀式中久飲。學名中的「vomitoria」源於儀式性催吐習俗，並非茶本身會引起嘔吐。它曾被遺忘，近年在美國南方重新栽培銷售。",
+    "flavor": "淡淡草香與乾草甜味，帶一絲土香。苦澀少，比馬黛茶柔和。",
+    "pairing": "配早餐、三明治、烤蔬菜都很合適，味道清淡不掩蓋食物。配精緻甜點時草香可能突出。",
+    "brewTip": "90度泡4分鐘，泡久草香變強，按口味調節。冰飲也好。",
+    "keep": "密封避光陰涼保存。含咖啡因，晚間少飲；懷孕、哺乳或對咖啡因敏感者請諮詢專業人士。",
+    "keywords": "代茶冬青 冬青茶 北美 咖啡因 馬黛親戚"
+  }
+},
+{
+  "id": "etc-guayusa",
+  "group": "etc",
+  "kind": "tea",
+  "hanja": "瓜",
+  "sub": "Guayusa",
+  "alias": [
+    "구아유사차",
+    "Guayusa",
+    "Ilex guayusa"
+  ],
+  "hz": "瓜尤薩茶",
+  "hs": "瓜尤萨茶",
+  "rom": "Guayusa",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    300,
+    240
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 0,
+  "traits": "t-morning a-herb a-fruit b-medium k-sweet r-clean s-hot s-iced p-meal c-high m-energy",
+  "originCountry": {
+    "ko": "에콰도르 아마존",
+    "en": "Ecuadorian Amazon",
+    "zh-CN": "厄瓜多尔亚马孙",
+    "zh-TW": "厄瓜多亞馬遜"
+  },
+  "originCountryCode": "ec",
+  "x": {
+    "ko": [
+      "잎을 따 그늘에서 말립니다. 발효나 볶음 없이 말리는 것이 일반적입니다.",
+      "에콰도르 아마존의 키추아 공동체에서는 새벽에 가족이 모여 구아유사를 마시며 하루를 여는 관습이 전해집니다. 마테, 야우폰과 같은 감탕나무속으로, 세 대륙의 카페인 잎차를 나란히 비교할 수 있는 항목입니다."
+    ],
+    "en": [
+      "Leaves are picked and shade-dried, generally without fermentation or roasting.",
+      "In Kichwa communities of the Ecuadorian Amazon, families are said to gather before dawn over guayusa to open the day. It is in the same holly genus as mate and yaupon, letting the three caffeinated leaf teas be compared side by side."
+    ],
+    "zh-CN": [
+      "采叶阴干，一般不发酵、不烘炒。",
+      "据说厄瓜多尔亚马孙的基奇瓦社区有黎明前家人围坐喝瓜尤萨开启一天的习俗。它与马黛、代茶冬青同属冬青属，三种含咖啡因叶茶可并排比较。"
+    ],
+    "zh-TW": [
+      "採葉陰乾，一般不發酵、不烘炒。",
+      "據說厄瓜多亞馬遜的基奇瓦社區有黎明前家人圍坐喝瓜尤薩開啟一天的習俗。它與馬黛、代茶冬青同屬冬青屬，三種含咖啡因葉茶可並排比較。"
+    ]
+  },
+  "ko": {
+    "name": "구아유사",
+    "oneLine": "에콰도르 아마존의 카페인 잎차 — 마테·야우폰의 친척으로, 떫음 없이 부드럽고 은은히 달콤합니다.",
+    "oxidation": "무산화 · 카페인 많음",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 5분, 두 번째는 4분.",
+    "origin": "에콰도르 아마존 우림이 원산인 감탕나무(Ilex guayusa)의 잎을 말려 씁니다.",
+    "process": "잎을 따 그늘에서 말립니다. 발효나 볶음 없이 말리는 것이 일반적입니다.",
+    "story": "에콰도르 아마존의 키추아 공동체에서는 새벽에 가족이 모여 구아유사를 마시며 하루를 여는 관습이 전해집니다. 마테, 야우폰과 같은 감탕나무속으로, 세 대륙의 카페인 잎차를 나란히 비교할 수 있는 항목입니다.",
+    "flavor": "부드러운 풀향에 은은한 단맛, 옅은 과일 향. 떫음과 쓴맛이 거의 없습니다.",
+    "pairing": "아침 식사와 가벼운 브런치에 잘 어울립니다. 단맛이 부드러워 과일, 요거트와도 겹치지 않습니다. 진한 양념 음식 곁에서는 맛이 묻힐 수 있습니다.",
+    "brewTip": "95도에서 5분. 오래 우려도 떫어지지 않아 진하게 마시기 좋습니다.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 둡니다. 카페인이 많은 편이니 저녁에는 피하고, 임신·수유 중이거나 카페인에 민감하면 전문가와 상담하세요.",
+    "keywords": "구아유사 아마존 에콰도르 카페인 감탕나무 마테 친척"
+  },
+  "en": {
+    "name": "Guayusa",
+    "oneLine": "A caffeinated leaf tea from the Ecuadorian Amazon — a relative of mate and yaupon, smooth and gently sweet without astringency.",
+    "oxidation": "None · high caffeine",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 5 minutes, then 4 minutes.",
+    "origin": "Leaves of guayusa (Ilex guayusa), a holly native to the Ecuadorian Amazon rainforest, are dried for use.",
+    "process": "Leaves are picked and shade-dried, generally without fermentation or roasting.",
+    "story": "In Kichwa communities of the Ecuadorian Amazon, families are said to gather before dawn over guayusa to open the day. It is in the same holly genus as mate and yaupon, letting the three caffeinated leaf teas be compared side by side.",
+    "flavor": "Soft grass with gentle sweetness and a faint fruit note; almost no bitterness or astringency.",
+    "pairing": "Suits breakfast and light brunch. Its soft sweetness sits well with fruit and yogurt; beside heavily seasoned food its flavour can be lost.",
+    "brewTip": "95 °C for 5 minutes. It does not turn astringent when steeped long, so a strong cup is easy.",
+    "keep": "Keep sealed, cool and dry. It is fairly high in caffeine, so avoid it in the evening; if pregnant, breastfeeding or caffeine-sensitive, consult a professional.",
+    "keywords": "guayusa amazon ecuador caffeine holly mate relative"
+  },
+  "zh-CN": {
+    "name": "瓜尤萨茶",
+    "oneLine": "厄瓜多尔亚马孙的含咖啡因叶茶——马黛与代茶冬青的亲戚，柔和微甜，无涩感。",
+    "oxidation": "不发酵 · 咖啡因多",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡5分钟，第二泡4分钟。",
+    "origin": "用原产厄瓜多尔亚马孙雨林的瓜尤萨（Ilex guayusa）叶子干燥制成。",
+    "process": "采叶阴干，一般不发酵、不烘炒。",
+    "story": "据说厄瓜多尔亚马孙的基奇瓦社区有黎明前家人围坐喝瓜尤萨开启一天的习俗。它与马黛、代茶冬青同属冬青属，三种含咖啡因叶茶可并排比较。",
+    "flavor": "柔和草香，淡淡甜味与一丝果香，几乎无苦涩。",
+    "pairing": "适合早餐与清淡早午餐。柔和甜味与水果、酸奶相合；配重口味食物时味道容易被盖住。",
+    "brewTip": "95度泡5分钟。久泡也不涩，容易泡得浓郁。",
+    "keep": "密封阴凉干燥保存。咖啡因较多，晚间避免；怀孕、哺乳或对咖啡因敏感者请咨询专业人士。",
+    "keywords": "瓜尤萨 亚马孙 厄瓜多尔 咖啡因 冬青 马黛亲戚"
+  },
+  "zh-TW": {
+    "name": "瓜尤薩茶",
+    "oneLine": "厄瓜多亞馬遜的含咖啡因葉茶——馬黛與代茶冬青的親戚，柔和微甜，無澀感。",
+    "oxidation": "不發酵 · 咖啡因多",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡5分鐘，第二泡4分鐘。",
+    "origin": "用原產厄瓜多亞馬遜雨林的瓜尤薩（Ilex guayusa）葉子乾燥製成。",
+    "process": "採葉陰乾，一般不發酵、不烘炒。",
+    "story": "據說厄瓜多亞馬遜的基奇瓦社區有黎明前家人圍坐喝瓜尤薩開啟一天的習俗。它與馬黛、代茶冬青同屬冬青屬，三種含咖啡因葉茶可並排比較。",
+    "flavor": "柔和草香，淡淡甜味與一絲果香，幾乎無苦澀。",
+    "pairing": "適合早餐與清淡早午餐。柔和甜味與水果、優格相合；配重口味食物時味道容易被蓋住。",
+    "brewTip": "95度泡5分鐘。久泡也不澀，容易泡得濃郁。",
+    "keep": "密封陰涼乾燥保存。咖啡因較多，晚間避免；懷孕、哺乳或對咖啡因敏感者請諮詢專業人士。",
+    "keywords": "瓜尤薩 亞馬遜 厄瓜多 咖啡因 冬青 馬黛親戚"
+  }
+},
+{
+  "id": "etc-coffee-leaf",
+  "group": "etc",
+  "kind": "tea",
+  "hanja": "咖",
+  "sub": "Coffee Leaf Tea",
+  "alias": [
+    "커피잎차",
+    "커피리프티",
+    "쿠티",
+    "카와다운",
+    "Coffee Leaf Tea",
+    "Kuti"
+  ],
+  "hz": "咖啡葉茶",
+  "hs": "咖啡叶茶",
+  "rom": "Coffee Leaf Tea",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "3g",
+  "water": "200ml",
+  "steeps": [
+    300,
+    240
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 0,
+  "traits": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-meal c-low m-calm",
+  "originCountry": {
+    "ko": "에티오피아·인도네시아",
+    "en": "Ethiopia · Indonesia",
+    "zh-CN": "埃塞俄比亚·印度尼西亚",
+    "zh-TW": "衣索比亞·印尼"
+  },
+  "originCountryCode": "et",
+  "x": {
+    "ko": [
+      "커피나무 잎을 따 말리고, 지역에 따라 가볍게 볶거나 훈연하기도 합니다.",
+      "커피의 고향 에티오피아에서는 콩을 볶는 커피 의식과 별개로 잎을 끓여 마시는 일상 음료가 이어져 왔습니다. 버려지던 잎을 살리는 차로, 열매 껍질의 카스카라와 짝을 이루는 항목입니다."
+    ],
+    "en": [
+      "Coffee leaves are picked and dried; in some regions they are lightly roasted or smoked.",
+      "In Ethiopia, coffee's homeland, an everyday drink of boiled leaves has continued alongside the roasted-bean coffee ceremony. As a way of rescuing discarded leaves, it pairs with cascara, the tea of the fruit skin."
+    ],
+    "zh-CN": [
+      "采咖啡叶干燥，有些地区轻炒或烟熏。",
+      "在咖啡故乡埃塞俄比亚，煮叶日常饮与烘豆咖啡仪式并行至今。作为利用废弃叶子的茶，它与果皮茶卡斯卡拉成对。"
+    ],
+    "zh-TW": [
+      "採咖啡葉乾燥，有些地區輕炒或煙燻。",
+      "在咖啡故鄉衣索比亞，煮葉日常飲與烘豆咖啡儀式並行至今。作為利用廢棄葉子的茶，它與果皮茶卡斯卡拉成對。"
+    ]
+  },
+  "ko": {
+    "name": "커피잎차",
+    "oneLine": "커피콩이 아니라 커피나무 잎을 우려 마시는 차 — 커피 맛은 거의 없고, 녹차를 닮은 맑은 풀향과 단맛입니다.",
+    "oxidation": "무산화 · 카페인 적음",
+    "ratioNote": "200ml에 3g",
+    "rounds": "2회",
+    "steepBasis": "90도에서 5분, 두 번째는 4분.",
+    "origin": "에티오피아 하라르에서는 쿠티, 인도네시아 서수마트라에서는 카와다운이라 부르며 오래 마셔 왔습니다.",
+    "process": "커피나무 잎을 따 말리고, 지역에 따라 가볍게 볶거나 훈연하기도 합니다.",
+    "story": "커피의 고향 에티오피아에서는 콩을 볶는 커피 의식과 별개로 잎을 끓여 마시는 일상 음료가 이어져 왔습니다. 버려지던 잎을 살리는 차로, 열매 껍질의 카스카라와 짝을 이루는 항목입니다.",
+    "flavor": "맑은 풀향에 은은한 단맛, 옅은 흙 향. 커피의 쓴맛과 향은 거의 없습니다.",
+    "pairing": "담백한 식사와 과일, 가벼운 디저트에 잘 어울립니다. 맛이 순해 음식의 향을 가리지 않습니다. 진한 초콜릿 디저트 곁에서는 맛이 묻힐 수 있습니다.",
+    "brewTip": "90도에서 5분. 잎이 두꺼워 천천히 우러나니 시간을 충분히 주세요.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 둡니다. 카페인은 적지만 들어 있으니, 임신·수유 중이거나 카페인에 민감하면 전문가와 상담하세요.",
+    "keywords": "커피잎차 커피리프 쿠티 카와다운 에티오피아 인도네시아 카스카라 짝"
+  },
+  "en": {
+    "name": "Coffee Leaf Tea",
+    "oneLine": "Tea brewed from coffee leaves, not beans — almost no coffee flavour, but a clear grassy sweetness like green tea.",
+    "oxidation": "None · low caffeine",
+    "ratioNote": "3 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "90 °C for 5 minutes, then 4 minutes.",
+    "origin": "Long drunk as kuti around Harar in Ethiopia and as kawa daun in West Sumatra, Indonesia.",
+    "process": "Coffee leaves are picked and dried; in some regions they are lightly roasted or smoked.",
+    "story": "In Ethiopia, coffee's homeland, an everyday drink of boiled leaves has continued alongside the roasted-bean coffee ceremony. As a way of rescuing discarded leaves, it pairs with cascara, the tea of the fruit skin.",
+    "flavor": "Clear grass with gentle sweetness and faint earthiness; almost none of coffee's bitterness or aroma.",
+    "pairing": "Suits plain meals, fruit and light desserts; its mild taste does not cover food. Beside rich chocolate desserts its flavour can be lost.",
+    "brewTip": "90 °C for 5 minutes. The leaves are thick and extract slowly, so give them time.",
+    "keep": "Keep sealed, cool and dry. Caffeine is low but present; if pregnant, breastfeeding or caffeine-sensitive, consult a professional.",
+    "keywords": "coffee leaf tea kuti kawa daun ethiopia indonesia cascara pair"
+  },
+  "zh-CN": {
+    "name": "咖啡叶茶",
+    "oneLine": "用咖啡树叶而非咖啡豆冲泡的茶——几乎没有咖啡味，是近似绿茶的清澈草香与甜味。",
+    "oxidation": "不发酵 · 咖啡因少",
+    "ratioNote": "200毫升配3克",
+    "rounds": "2泡",
+    "steepBasis": "90度泡5分钟，第二泡4分钟。",
+    "origin": "在埃塞俄比亚哈拉尔称库提，在印度尼西亚西苏门答腊称卡哇道恩，久有饮用。",
+    "process": "采咖啡叶干燥，有些地区轻炒或烟熏。",
+    "story": "在咖啡故乡埃塞俄比亚，煮叶日常饮与烘豆咖啡仪式并行至今。作为利用废弃叶子的茶，它与果皮茶卡斯卡拉成对。",
+    "flavor": "清澈草香，淡淡甜味与一丝土香，几乎没有咖啡的苦味与香气。",
+    "pairing": "适合清淡餐食、水果与轻甜点，味道温和不掩盖食物。配浓郁巧克力甜点时味道容易被盖住。",
+    "brewTip": "90度泡5分钟。叶子厚、浸出慢，要给足时间。",
+    "keep": "密封阴凉干燥保存。咖啡因少但仍有；怀孕、哺乳或对咖啡因敏感者请咨询专业人士。",
+    "keywords": "咖啡叶茶 库提 埃塞俄比亚 印度尼西亚 卡斯卡拉"
+  },
+  "zh-TW": {
+    "name": "咖啡葉茶",
+    "oneLine": "用咖啡樹葉而非咖啡豆沖泡的茶——幾乎沒有咖啡味，是近似綠茶的清澈草香與甜味。",
+    "oxidation": "不發酵 · 咖啡因少",
+    "ratioNote": "200毫升配3公克",
+    "rounds": "2泡",
+    "steepBasis": "90度泡5分鐘，第二泡4分鐘。",
+    "origin": "在衣索比亞哈拉爾稱庫提，在印尼西蘇門答臘稱卡哇道恩，久有飲用。",
+    "process": "採咖啡葉乾燥，有些地區輕炒或煙燻。",
+    "story": "在咖啡故鄉衣索比亞，煮葉日常飲與烘豆咖啡儀式並行至今。作為利用廢棄葉子的茶，它與果皮茶卡斯卡拉成對。",
+    "flavor": "清澈草香，淡淡甜味與一絲土香，幾乎沒有咖啡的苦味與香氣。",
+    "pairing": "適合清淡餐食、水果與輕甜點，味道溫和不掩蓋食物。配濃郁巧克力甜點時味道容易被蓋住。",
+    "brewTip": "90度泡5分鐘。葉子厚、浸出慢，要給足時間。",
+    "keep": "密封陰涼乾燥保存。咖啡因少但仍有；懷孕、哺乳或對咖啡因敏感者請諮詢專業人士。",
+    "keywords": "咖啡葉茶 庫提 衣索比亞 印尼 卡斯卡拉"
+  }
+},
+{
+  "id": "etc-cacao",
+  "group": "etc",
+  "kind": "tea",
+  "hanja": "可",
+  "sub": "Cacao Tea",
+  "alias": [
+    "카카오차",
+    "카카오 껍질차",
+    "카카오 닙스차",
+    "Cacao Tea",
+    "Cocoa Shell Tea"
+  ],
+  "hz": "可可茶",
+  "hs": "可可茶",
+  "rom": "Cacao Tea",
+  "temp": 95,
+  "tempRange": "90~100℃",
+  "leaf": "5g",
+  "water": "200ml",
+  "steeps": [
+    300,
+    240
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-roast b-medium k-sweet r-clean s-hot s-milk p-dessert c-low m-cozy",
+  "originCountry": {
+    "ko": "중남미·서아프리카",
+    "en": "Latin America · West Africa",
+    "zh-CN": "拉丁美洲·西非",
+    "zh-TW": "拉丁美洲·西非"
+  },
+  "originCountryCode": "mx",
+  "x": {
+    "ko": [
+      "카카오 콩을 볶아 껍질을 벗긴 뒤, 껍질이나 잘게 부순 닙스를 말려 우립니다.",
+      "카카오는 메소아메리카에서 오래 재배돼 음료로 마셔 온 작물입니다. 껍질은 한때 버려졌지만, 초콜릿 향을 가볍게 즐기는 차로 다시 주목받고 있습니다. 각성의 중심은 카페인보다 테오브로민 쪽입니다."
+    ],
+    "en": [
+      "Cacao beans are roasted and winnowed; the husks, or crushed nibs, are dried and brewed.",
+      "Cacao has long been grown in Mesoamerica and drunk as a beverage. The husks were once discarded, but are drawing fresh attention as a light way to enjoy chocolate aroma. The lift comes more from theobromine than caffeine."
+    ],
+    "zh-CN": [
+      "可可豆烘烤去壳后，壳或敲碎的可可碎干燥冲泡。",
+      "可可在中美洲久有栽培并作为饮料饮用。可可壳曾被丢弃，如今作为轻享巧克力香气的茶重新受关注。提神主要来自可可碱而非咖啡因。"
+    ],
+    "zh-TW": [
+      "可可豆烘烤去殼後，殼或敲碎的可可碎乾燥沖泡。",
+      "可可在中美洲久有栽培並作為飲料飲用。可可殼曾被丟棄，如今作為輕享巧克力香氣的茶重新受關注。提神主要來自可可鹼而非咖啡因。"
+    ]
+  },
+  "ko": {
+    "name": "카카오차",
+    "oneLine": "카카오 껍질이나 닙스를 우려 마시는 차 — 초콜릿을 닮은 고소한 향에 단맛은 거의 없고, 카페인은 적습니다.",
+    "oxidation": "무산화 · 카페인 적음",
+    "ratioNote": "200ml에 5g",
+    "rounds": "2회",
+    "steepBasis": "95도에서 5분, 두 번째는 4분.",
+    "origin": "카카오는 중남미가 원산으로 지금은 서아프리카가 큰 산지입니다. 초콜릿을 만들고 남은 껍질을 말려 씁니다.",
+    "process": "카카오 콩을 볶아 껍질을 벗긴 뒤, 껍질이나 잘게 부순 닙스를 말려 우립니다.",
+    "story": "카카오는 메소아메리카에서 오래 재배돼 음료로 마셔 온 작물입니다. 껍질은 한때 버려졌지만, 초콜릿 향을 가볍게 즐기는 차로 다시 주목받고 있습니다. 각성의 중심은 카페인보다 테오브로민 쪽입니다.",
+    "flavor": "초콜릿과 코코아를 닮은 고소한 향, 옅은 단맛과 가벼운 바디. 단맛은 거의 없습니다.",
+    "pairing": "우유를 더하면 코코아를 닮은 잔이 되고, 견과류·비스킷과 잘 어울립니다. 단 디저트와 함께하면 향이 겹쳐 좋습니다. 신맛 강한 음식과는 향이 부딪힙니다.",
+    "brewTip": "95도에서 5분. 진하게 우려 우유를 더하면 디저트 같은 잔이 됩니다.",
+    "keep": "밀봉해 서늘하고 건조한 곳에 둡니다. 카페인은 적지만 테오브로민이 있어, 반려동물에게는 주지 마세요. 임신·수유 중이면 전문가와 상담하세요.",
+    "keywords": "카카오차 카카오 껍질 닙스 초콜릿 테오브로민 코코아"
+  },
+  "en": {
+    "name": "Cacao Tea",
+    "oneLine": "Tea brewed from cacao husks or nibs — a toasty chocolate-like aroma with almost no sweetness and little caffeine.",
+    "oxidation": "None · low caffeine",
+    "ratioNote": "5 g to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "95 °C for 5 minutes, then 4 minutes.",
+    "origin": "Cacao is native to Latin America and now grown largely in West Africa. Husks left from chocolate making are dried for use.",
+    "process": "Cacao beans are roasted and winnowed; the husks, or crushed nibs, are dried and brewed.",
+    "story": "Cacao has long been grown in Mesoamerica and drunk as a beverage. The husks were once discarded, but are drawing fresh attention as a light way to enjoy chocolate aroma. The lift comes more from theobromine than caffeine.",
+    "flavor": "Toasty chocolate and cocoa aroma, faint sweetness and a light body; almost no sweetness of its own.",
+    "pairing": "With milk it becomes a cocoa-like cup, and it suits nuts and biscuits. Beside sweet desserts the aroma overlaps pleasantly; sharp sour food clashes.",
+    "brewTip": "95 °C for 5 minutes. Brewed strong with milk, it makes a dessert-like cup.",
+    "keep": "Keep sealed, cool and dry. Caffeine is low but theobromine is present, so never give it to pets. If pregnant or breastfeeding, consult a professional.",
+    "keywords": "cacao tea husk nibs chocolate theobromine cocoa"
+  },
+  "zh-CN": {
+    "name": "可可茶",
+    "oneLine": "用可可壳或可可碎冲泡的茶——近似巧克力的烘烤香，几乎无甜味，咖啡因少。",
+    "oxidation": "不发酵 · 咖啡因少",
+    "ratioNote": "200毫升配5克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡5分钟，第二泡4分钟。",
+    "origin": "可可原产拉丁美洲，如今西非是主要产区。用制作巧克力剩下的可可壳干燥制成。",
+    "process": "可可豆烘烤去壳后，壳或敲碎的可可碎干燥冲泡。",
+    "story": "可可在中美洲久有栽培并作为饮料饮用。可可壳曾被丢弃，如今作为轻享巧克力香气的茶重新受关注。提神主要来自可可碱而非咖啡因。",
+    "flavor": "巧克力与可可般的烘烤香，淡淡甜味，汤体轻盈，本身几乎不甜。",
+    "pairing": "加奶像可可饮，配坚果、饼干很合适。与甜点同食香气叠加愉快；与酸味强的食物相冲。",
+    "brewTip": "95度泡5分钟。泡浓加奶，像甜点般的一杯。",
+    "keep": "密封阴凉干燥保存。咖啡因少但含可可碱，切勿喂宠物。怀孕、哺乳期间请咨询专业人士。",
+    "keywords": "可可茶 可可壳 可可碎 巧克力 可可碱"
+  },
+  "zh-TW": {
+    "name": "可可茶",
+    "oneLine": "用可可殼或可可碎沖泡的茶——近似巧克力的烘烤香，幾乎無甜味，咖啡因少。",
+    "oxidation": "不發酵 · 咖啡因少",
+    "ratioNote": "200毫升配5公克",
+    "rounds": "2泡",
+    "steepBasis": "95度泡5分鐘，第二泡4分鐘。",
+    "origin": "可可原產拉丁美洲，如今西非是主要產區。用製作巧克力剩下的可可殼乾燥製成。",
+    "process": "可可豆烘烤去殼後，殼或敲碎的可可碎乾燥沖泡。",
+    "story": "可可在中美洲久有栽培並作為飲料飲用。可可殼曾被丟棄，如今作為輕享巧克力香氣的茶重新受關注。提神主要來自可可鹼而非咖啡因。",
+    "flavor": "巧克力與可可般的烘烤香，淡淡甜味，湯體輕盈，本身幾乎不甜。",
+    "pairing": "加奶像可可飲，配堅果、餅乾很合適。與甜點同食香氣疊加愉快；與酸味強的食物相衝。",
+    "brewTip": "95度泡5分鐘。泡濃加奶，像甜點般的一杯。",
+    "keep": "密封陰涼乾燥保存。咖啡因少但含可可鹼，切勿餵寵物。懷孕、哺乳期間請諮詢專業人士。",
+    "keywords": "可可茶 可可殼 可可碎 巧克力 可可鹼"
+  }
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -49405,9 +49875,13 @@ window.TEAFaiData = (function () {
   "green-uji": "t-morning t-afternoon a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
   "green-shizuoka": "t-morning t-afternoon a-grass b-light k-sweet k-crisp r-clean s-hot w-quick p-meal c-mid m-refresh",
   "herb-geranium": "t-afternoon t-night a-floral a-herb b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "etc-yaupon": "t-morning t-afternoon a-herb a-roast b-medium k-crisp r-clean s-hot s-iced p-meal c-mid m-energy",
+  "etc-guayusa": "t-morning a-herb a-fruit b-medium k-sweet r-clean s-hot s-iced p-meal c-high m-energy",
+  "etc-coffee-leaf": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-meal c-low m-calm",
+  "etc-cacao": "t-afternoon t-night a-roast b-medium k-sweet r-clean s-hot s-milk p-dessert c-low m-cozy",
 });
 
-  /* ── 518종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 522종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -49627,6 +50101,10 @@ window.TEAFaiData = (function () {
   "green-uji": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
   "green-shizuoka": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
   "herb-geranium": {"f": "herb-basil.jpg", "m": "similar", "cr": "etsy.com", "lic": "", "lu": "", "pg": "https://www.etsy.com/listing/1170102291/dried-basil-05oz-sweet-basil-dried-herbs"},
+  "etc-yaupon": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
+  "etc-guayusa": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
+  "etc-coffee-leaf": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
+  "etc-cacao": {"f": "etc-cascara.jpg", "m": "similar", "cr": "Raimond Spekking", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Cascara,_Coffee_cherry_tea-6447.jpg"},
   "green-meitan-cuiya": {
     "f": "green-meitan-cuiya.jpg",
     "m": "family",
@@ -56705,6 +57183,42 @@ window.TEAFaiData = (function () {
     "yue": "南非",
     "ja": "南アフリカ",
     "code": "za"
+  },
+  "etc-yaupon": {
+    "ko": "미국 남동부",
+    "en": "Southeastern United States",
+    "zh-CN": "美国东南部",
+    "zh-TW": "美國東南部",
+    "yue": "美國東南部",
+    "ja": "アメリカ南東部",
+    "code": "us"
+  },
+  "etc-guayusa": {
+    "ko": "에콰도르 아마존",
+    "en": "Ecuadorian Amazon",
+    "zh-CN": "厄瓜多尔亚马孙",
+    "zh-TW": "厄瓜多亞馬遜",
+    "yue": "厄瓜多亞馬遜",
+    "ja": "エクアドル・アマゾン",
+    "code": "ec"
+  },
+  "etc-coffee-leaf": {
+    "ko": "에티오피아·인도네시아",
+    "en": "Ethiopia · Indonesia",
+    "zh-CN": "埃塞俄比亚·印度尼西亚",
+    "zh-TW": "衣索比亞·印尼",
+    "yue": "衣索比亞·印尼",
+    "ja": "エチオピア・インドネシア",
+    "code": "et"
+  },
+  "etc-cacao": {
+    "ko": "중남미·서아프리카",
+    "en": "Latin America · West Africa",
+    "zh-CN": "拉丁美洲·西非",
+    "zh-TW": "拉丁美洲·西非",
+    "yue": "拉丁美洲·西非",
+    "ja": "中南米・西アフリカ",
+    "code": "mx"
   },
 };
   /* ── END generated: research ── */
