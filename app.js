@@ -34,7 +34,16 @@
     ms: "data_ms.js",
     ru: "data_ru.js",
     de: "data_de.js",
-    ja: "data_ja.js"
+    ja: "data_ja.js",
+    pt: "data_pt.js",
+    pl: "data_pl.js",
+    nl: "data_nl.js",
+    mn: "data_mn.js",
+    fa: "data_fa.js",
+    my: "data_my.js",
+    km: "data_km.js",
+    he: "data_he.js",
+    tl: "data_tl.js"
   };
   var packState = {};
   var packWaiters = {};
