@@ -29,6 +29,7 @@
     ar: "data_ar.js",
     ind: "data_id.js",
     tur: "data_tur.js",
+    it: "data_it.js",
     es: "data_es.js",
     fr: "data_fr.js",
     ms: "data_ms.js",
@@ -196,7 +197,8 @@
     "zh-CN": "zh-Hans-CN",
     "zh-TW": "zh-Hant-TW",
     ja: "ja",
-    yue: "zh-Hant-HK"
+    yue: "zh-Hant-HK",
+    it: "it"
   };
 
   var cnNameMap = null;
@@ -287,7 +289,7 @@
     if (!obj) return "";
     if (obj[lang]) return obj[lang];
     if (lang === "yue" && obj["zh-TW"]) return obj["zh-TW"];
-    return obj.ko || obj.en || "";
+    return lang === "ko" ? obj.ko || obj.en || "" : obj.en || obj.ko || "";
   }
 
   /* 차 뉴스 (data/news.json) — 게시판 목록 스타일: [출처] 제목 한 줄 + 페이지네이션.
@@ -373,7 +375,7 @@
       var glossEl0 = $("#glossaryPanel");
       if (glossEl0) glossEl0.hidden = true;
       var body =
-        art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || art.body.ko) || [];
+        art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || (lang === "ko" ? art.body.ko : art.body.en || art.body.ko)) || [];
       var html =
         '<button type="button" class="culture-back" id="cultureBack">' +
         esc(t("culture.back")) +
@@ -1831,7 +1833,7 @@
   function countryName(item) {
     var c = item.country;
     if (!c) return "";
-    return c[lang] || c["zh-TW"] || c.en || c.ko || "";
+    return c[lang] || c.en || c["zh-TW"] || c.ko || "";
   }
 
   function photoSrc(photo) {
@@ -5354,7 +5356,7 @@
      starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
   var BANNERS_KEY = "teafai.banners.v1";
   var BANNERS = null;
-  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама" };
+  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità" };
 
   var RECRUIT_TEXT = {
     ko: { title: "광고사 모집 중", sub: "이 자리에 광고를 게재할 수 있습니다", size: "배너 이미지 1200 × 628 px" },
@@ -5372,7 +5374,8 @@
     es: { title: "Se buscan anunciantes", sub: "Su anuncio puede aparecer aquí", size: "Imagen del banner 1200 × 628 px" },
     fr: { title: "Annonceurs recherchés", sub: "Votre publicité peut apparaître ici", size: "Image de la bannière 1200 × 628 px" },
     ms: { title: "Pengiklan Diperlukan", sub: "Iklan anda boleh dipaparkan di sini", size: "Imej banner 1200 × 628 px" },
-    ru: { title: "Приглашаем рекламодателей", sub: "Ваша реклама может быть размещена здесь", size: "Изображение баннера 1200 × 628 px" }
+    ru: { title: "Приглашаем рекламодателей", sub: "Ваша реклама может быть размещена здесь", size: "Изображение баннера 1200 × 628 px" },
+    it: { title: "Cercasi inserzionisti", sub: "La tua pubblicità può apparire qui", size: "Immagine banner 1200 × 628 px" }
   };
 
   function loadBanners() {

@@ -904,6 +904,7 @@
     km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។",tip:"សូមថតរូបឱ្យអក្សរ ស្លាក និងនិមិត្តសញ្ញានៅលើកញ្ចប់មើលឃើញច្បាស់។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ ហាងតែ ១០ ដង/ថ្ងៃ អ្នកផលិត ១៥ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
     da:{prep:"Fotogenkendelse er under forberedelse.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag, tehus-medlem 10/dag, producent-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
     fi:{prep:"Kuvantunnistus on valmisteilla.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä, teehuonejäsen 10/päivä, valmistajajäsen 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
+    it:{prep:"Il riconoscimento fotografico è in preparazione.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno, sala da tè 10/giorno, produttore 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?"},
     sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"}
   };
   /* 사진 인식 무료 안내 — 무료 하루 1회, 다우부터 하루 5회 */
@@ -933,6 +934,7 @@
     km:{title:"សមាជិកឥតគិតថ្លៃប្រើបាន ១ ដងក្នុងមួយថ្ងៃ",body:"ការស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ។"},
     da:{title:"Gratis medlemmer får 1 brug om dagen",body:"Fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag."},
     fi:{title:"Ilmaisjäsenet saavat 1 käyttökerran päivässä",body:"Kuvantunnistus: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä."},
+    it:{title:"I membri gratuiti hanno 1 utilizzo al giorno",body:"Riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno."},
     sv:{title:"Gratismedlemmar får 1 användning per dag",body:"Fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag."},
   };
 
@@ -964,6 +966,7 @@
     km:{claim:"ចាក់សោតម្លៃនេះ",body:"នេះជាតម្លៃបើកដំណើរការ។ ចូលរួមមុនពេលតម្លៃធម្មតាមានប្រសិទ្ធភាព ហើយរក្សាតម្លៃថ្ងៃនេះដរាបណាការជាវរបស់អ្នកនៅសកម្ម។ ចាក់សោវាឱ្យបានឆាប់។"},
     da:{claim:"Lås denne pris fast",body:"Dette er lanceringpriser. Bliv medlem, før de almindelige priser træder i kraft, og behold dagens pris, så længe dit abonnement er aktivt. Lås den fast tidligt."},
     fi:{claim:"Lukitse tämä hinta",body:"Nämä ovat lanseeraushintoja. Liity ennen kuin normaalihinnat tulevat voimaan ja pidä tämän päivän hinta niin kauan kuin tilauksesi on voimassa. Lukitse se ajoissa."},
+    it:{claim:"Blocca questo prezzo",body:"Questi sono prezzi di lancio. Iscriviti prima che entrino in vigore i prezzi regolari e mantieni il prezzo di oggi finché il tuo abbonamento resta attivo. Bloccalo in anticipo."},
     sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."}
   };
   function earlyPriceT(key) {
