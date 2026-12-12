@@ -7505,6 +7505,9 @@
     fmtDur: fmtDur,
     storeGet: storeGet,
     storeSet: storeSet,
+    openTea: function (id) {
+      openTeaInGuide(id);
+    },
     bagBrandName: function (bag) {
       return bagBrandName(bag);
     },

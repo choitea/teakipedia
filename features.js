@@ -859,8 +859,151 @@
     toast(t("bag.buy"));
   }
 
+
+  /* ---------------- 사진으로 차 찾기 (Google Vision) ----------------
+     사진은 기기에서 축소·EXIF 제거 후 Supabase Edge Function 프록시로만
+     보내고 저장하지 않습니다. API 키는 서버 비밀값에만 있습니다.
+     키가 아직 없으면 함수가 not_configured를 돌려주고 "준비 중" 안내가
+     나오며, 바코드 인식은 그대로 동작합니다. */
+  var CAM_I18N = {
+    ko:{prep:"사진 인식은 준비 중이에요. 바코드가 있는 제품은 지금도 찾을 수 있어요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 무료 하루 3회, 개인 회원 이상 하루 100회까지 쓸 수 있어요.",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
+    en:{prep:"Photo recognition is being prepared. Products with a barcode can still be found now.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Free: 3/day. Personal members and above: up to 100/day.",ocr:"Text read from the photo",cand:"Is this the tea?"},
+    "zh-CN":{prep:"照片识别正在准备中。带条形码的产品现在也可以查找。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。免费每天3次，个人会员以上每天最多100次。",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
+    "zh-TW":{prep:"照片辨識正在準備中。帶條碼的產品現在也可以查找。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。免費每天3次，個人會員以上每天最多100次。",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
+    ja:{prep:"写真認識は準備中です。バーコードのある商品は今でも探せます。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。無料は1日3回、個人会員以上は1日100回まで使えます。",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
+    yue:{prep:"相片辨識準備緊。有條碼嘅產品而家都搵到。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。免費每日3次，個人會員以上每日最多100次。",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
+    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है। बारकोड वाले उत्पाद अभी भी खोजे जा सकते हैं।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। मुफ़्त: दिन में 3 बार, व्यक्तिगत सदस्य: दिन में 100 बार तक।",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
+    th:{prep:"การจดจำภาพกำลังเตรียมอยู่ สินค้าที่มีบาร์โค้ดยังค้นหาได้ตอนนี้",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ ฟรีวันละ 3 ครั้ง สมาชิกส่วนบุคคลขึ้นไปวันละไม่เกิน 100 ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
+    vi:{prep:"Nhận diện ảnh đang được chuẩn bị. Sản phẩm có mã vạch vẫn tìm được ngay bây giờ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Miễn phí 3 lần/ngày, thành viên cá nhân trở lên tối đa 100 lần/ngày.",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
+    ar:{prep:"التعرف على الصور قيد التحضير. يمكن العثور على المنتجات ذات الرمز الشريطي الآن.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. مجانًا 3 مرات يوميًا، وللأعضاء الشخصيين حتى 100 مرة يوميًا.",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
+    ind:{prep:"Pengenalan foto sedang disiapkan. Produk dengan kode batang tetap bisa ditemukan sekarang.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Gratis 3 kali/hari, anggota personal ke atas hingga 100 kali/hari.",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
+    tur:{prep:"Fotoğraf tanıma hazırlanıyor. Barkodlu ürünler şimdiden bulunabilir.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Ücretsiz günde 3, kişisel üyeler günde 100'e kadar kullanabilir.",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
+    es:{prep:"El reconocimiento de fotos se está preparando. Los productos con código de barras ya se pueden encontrar.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Gratis: 3 al día. Miembros personales: hasta 100 al día.",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
+    fr:{prep:"La reconnaissance photo est en préparation. Les produits avec code-barres sont déjà trouvables.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Gratuit : 3/jour. Membres personnels : jusqu'à 100/jour.",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
+    ms:{prep:"Pengecaman foto sedang disediakan. Produk dengan kod bar masih boleh dicari sekarang.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Percuma 3 kali/hari, ahli peribadi ke atas sehingga 100 kali/hari.",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
+    de:{prep:"Die Fotoerkennung wird vorbereitet. Produkte mit Barcode lassen sich schon jetzt finden.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Kostenlos 3×/Tag, persönliche Mitglieder bis 100×/Tag.",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
+    ru:{prep:"Распознавание по фото готовится. Товары со штрихкодом уже можно найти.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Бесплатно 3 раза в день, личным участникам — до 100 раз в день.",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
+    pt:{prep:"O reconhecimento de fotos está sendo preparado. Produtos com código de barras já podem ser encontrados.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Grátis: 3/dia. Membros pessoais: até 100/dia.",ocr:"Texto lido da foto",cand:"É este chá?"},
+    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu. Produkty z kodem kreskowym można znaleźć już teraz.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Za darmo 3 dziennie, członkowie osobiści do 100 dziennie.",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
+    nl:{prep:"Fotoherkenning wordt voorbereid. Producten met een barcode zijn nu al te vinden.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Gratis 3 per dag, persoonlijke leden tot 100 per dag.",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
+    mn:{prep:"Зураг таних функц бэлтгэгдэж байна. Баркодтой бүтээгдэхүүнийг одоо ч олж болно.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Үнэгүй өдөрт 3 удаа, хувийн гишүүд өдөрт 100 хүртэл.",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
+    fa:{prep:"تشخیص عکس در حال آماده‌سازی است. محصولات دارای بارکد همین حالا هم قابل یافتن‌اند.",limit:"سهمیه تشخیص عکس امروز تمام شده است. فردا دوباره تلاش کنید.",privacy:"عکس فقط برای تشخیص استفاده می‌شود و ذخیره نمی‌شود. رایگان روزی ۳ بار، اعضای شخصی تا روزی ۱۰۰ بار.",ocr:"متن خوانده‌شده از عکس",cand:"آیا این همان چای است؟"},
+    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။ ဘားကုဒ်ပါသော ပစ္စည်းများကို ယခုပင် ရှာနိုင်ပါသည်။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ အခမဲ့ တစ်နေ့ ၃ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင်များ တစ်နေ့ ၁၀၀ ကြိမ်အထိ။",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
+    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។ ផលិតផលដែលមានបាកូដអាចរកឃើញបានឥឡូវនេះ។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ឥតគិតថ្លៃ ៣ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួនរហូតដល់ ១០០ ដង/ថ្ងៃ។",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
+    he:{prep:"זיהוי התמונות בהכנה. מוצרים עם ברקוד אפשר למצוא כבר עכשיו.",limit:"ניצלת את מכסת זיהוי התמונות להיום. נסה שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. חינם 3 ביום, חברים אישיים עד 100 ביום.",ocr:"טקסט שנקרא מהתמונה",cand:"האם זה התה?"},
+    tl:{prep:"Inihahanda pa ang pagkilala sa larawan. Mahahanap na ngayon ang mga produktong may barcode.",limit:"Naubos mo na ang limit ng pagkilala sa larawan ngayon. Subukan ulit bukas.",privacy:"Ang larawan ay para lang sa pagkilala at hindi iniimbak. Libre 3 bawat araw, personal na miyembro hanggang 100 bawat araw.",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"}
+  };
+  function camT(key) {
+    var pack = CAM_I18N[lang()] || CAM_I18N.en;
+    return pack[key] || CAM_I18N.en[key] || key;
+  }
+  var CAM_USAGE_KEY = "teafai.camUsage.v1";
+  function camLimit() { return rank() >= 1 ? 100 : 3; }
+  function camUsage() {
+    var today = new Date().toISOString().slice(0, 10);
+    var u = storeGet(CAM_USAGE_KEY, null);
+    if (!u || u.date !== today) u = { date: today, count: 0 };
+    return u;
+  }
+  function camCountUp() {
+    var u = camUsage();
+    u.count += 1;
+    storeSet(CAM_USAGE_KEY, u);
+  }
+  function camNorm(s) {
+    return String(s || "").toLowerCase().replace(/[\s\-_·.,/()\[\]'"]/g, "");
+  }
+  /* OCR 글자·로고·라벨로 517종 DB와 스토어 260개를 대조해 후보를 뽑습니다 */
+  function camMatch(texts) {
+    var hay = camNorm(texts.join(" "));
+    if (!hay) return { teas: [], items: [] };
+    var teaScored = [];
+    (D.teas || []).forEach(function (tea) {
+      var score = 0;
+      [tea.name, tea.sub].concat(tea.alias || []).forEach(function (n) {
+        var nn = camNorm(n);
+        if (nn.length >= 2 && hay.indexOf(nn) >= 0) score += nn.length >= 4 ? 10 : 6;
+      });
+      String(tea.keywords || "").split(/\s+/).forEach(function (kw) {
+        var kk = camNorm(kw);
+        if (kk.length >= 3 && hay.indexOf(kk) >= 0) score += 2;
+      });
+      if (score >= 6) teaScored.push({ tea: tea, score: score });
+    });
+    teaScored.sort(function (a, b) { return b.score - a.score; });
+    var itemScored = [];
+    storeItems().forEach(function (item) {
+      var score = 0;
+      String(item.title || "").split(/[\s·]+/).forEach(function (w) {
+        var ww = camNorm(w);
+        if (ww.length >= 3 && hay.indexOf(ww) >= 0) score += ww.length >= 5 ? 5 : 3;
+      });
+      if (score >= 5) itemScored.push({ item: item, score: score });
+    });
+    itemScored.sort(function (a, b) { return b.score - a.score; });
+    return {
+      teas: teaScored.slice(0, 3).map(function (x) { return x.tea; }),
+      items: itemScored.slice(0, 3).map(function (x) { return x.item; })
+    };
+  }
+  /* 기기에서 축소·재인코딩해 EXIF(위치 등)를 제거한 base64를 만듭니다 */
+  function camShrink(file) {
+    return new Promise(function (resolve) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var max = 1024;
+          var scale = Math.min(1, max / Math.max(img.width, img.height));
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.max(1, Math.round(img.width * scale));
+          canvas.height = Math.max(1, Math.round(img.height * scale));
+          canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+          URL.revokeObjectURL(url);
+          resolve(canvas.toDataURL("image/jpeg", 0.82).split(",")[1] || null);
+        } catch (e) { resolve(null); }
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(null); };
+      img.src = url;
+    });
+  }
+  function camRecognize(file) {
+    if (camUsage().count >= camLimit()) {
+      return Promise.resolve({ state: "limit" });
+    }
+    var cfg = window.SUPABASE_CONFIG;
+    if (!cfg || !cfg.url || !cfg.anonKey) return Promise.resolve({ state: "prep" });
+    return camShrink(file).then(function (b64) {
+      if (!b64) return { state: "prep" };
+      var ctrl = ("AbortController" in window) ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
+      return fetch(String(cfg.url).replace(/\/+$/, "") + "/functions/v1/recognize-tea", {
+        method: "POST",
+        headers: {
+          apikey: cfg.anonKey,
+          Authorization: "Bearer " + cfg.anonKey,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({ image: b64 }),
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (res) {
+        if (timer) clearTimeout(timer);
+        if (!res.ok) return { state: "prep" };
+        return res.json().then(function (data) {
+          if (!data || !data.ok) return { state: "prep" };
+          camCountUp();
+          var texts = (data.texts || []).concat(data.logos || [], data.labels || []);
+          return { state: "ok", texts: data.texts || [], match: camMatch(texts) };
+        });
+      }).catch(function () {
+        if (timer) clearTimeout(timer);
+        return { state: "prep" };
+      });
+    });
+  }
+
   /* ---------------- 스마트렌즈 ---------------- */
-  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false };
+  var lensState = { busy: false, preview: null, barcode: null, hits: [], done: false, register: false, cam: null };
 
   function bagHits(q) {
     var needle = String(q || "").trim().toLowerCase();
@@ -925,6 +1068,37 @@
     var html = '<div class="lens-result"><h4>' + esc(t("lens.result")) + "</h4>";
     if (lensState.barcode) {
       html += '<p class="lens-note">' + esc(t("lens.barcode", { code: lensState.barcode })) + "</p>";
+    }
+    if (lensState.cam) {
+      var cam = lensState.cam;
+      if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>";
+      else if (cam.state === "limit") html += '<p class="lens-empty">' + esc(camT("limit")) + "</p>";
+      else if (cam.state === "ok") {
+        if (cam.texts && cam.texts.length) {
+          html += '<p class="lens-note"><b>' + esc(camT("ocr")) + "</b><br>" +
+            esc(cam.texts.slice(0, 6).join(" · ")) + "</p>";
+        }
+        var m = cam.match || { teas: [], items: [] };
+        if (m.teas.length || m.items.length) {
+          html += '<p class="lens-note"><b>' + esc(camT("cand")) + "</b></p>";
+          html += m.teas.map(function (tea) {
+            return '<button type="button" class="lens-hit" data-cam-tea="' + esc(tea.id) +
+              '" style="width:100%;text-align:left;cursor:pointer">' +
+              '<span class="store-thumb" aria-hidden="true">' + esc(tea.hanja || "茶") + "</span>" +
+              '<span class="lh-text"><b>' + esc(tea.name) + "</b><em>" +
+              esc(tea.groupName || "") + "</em></span></button>";
+          }).join("");
+          html += m.items.map(function (item) {
+            return lensHitHtml({ url: item.url, title: item.title, sub: item.badge, glyph: "店" });
+          }).join("");
+        } else {
+          html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>" +
+            '<a class="lens-btn" href="mailto:teakipedia@gmail.com?subject=' +
+            encodeURIComponent(t("req.subject")) + "&body=" +
+            encodeURIComponent(t("req.mailBody", { q: (cam.texts || []).join(" ") })) +
+            '" style="margin-top:8px">' + esc(t("req.btn")) + "</a>";
+        }
+      }
     }
     if (lensState.hits.length) {
       html += lensState.hits.map(lensHitHtml).join("");
@@ -1001,6 +1175,9 @@
         : "") +
       lensResultHtml() +
       '<p class="lens-note">' +
+      esc(camT("privacy")) +
+      "</p>" +
+      '<p class="lens-note">' +
       esc(t("lens.notice")) +
       "</p>" +
       "</div>";
@@ -1021,6 +1198,11 @@
         renderLens();
       });
     }
+    Array.prototype.forEach.call(mount.querySelectorAll("[data-cam-tea]"), function (btn) {
+      btn.addEventListener("click", function () {
+        if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"));
+      });
+    });
     var form = $("#lensForm");
     if (form) form.addEventListener("submit", submitLensProduct);
   }
@@ -1032,6 +1214,7 @@
     lensState.done = false;
     lensState.hits = [];
     lensState.barcode = null;
+    lensState.cam = null;
     try {
       lensState.preview = URL.createObjectURL(file);
     } catch (e) {
@@ -1064,15 +1247,18 @@
         });
     };
 
-    detect()
-      .then(function (code) {
-        if (code) {
-          lensState.barcode = code;
-          lensState.hits = bagHits(code);
-        }
-        finish();
-      })
-      .catch(finish);
+    Promise.all([
+      detect().catch(function () { return null; }),
+      camRecognize(file).catch(function () { return { state: "prep" }; })
+    ]).then(function (res) {
+      var code = res[0];
+      if (code) {
+        lensState.barcode = code;
+        lensState.hits = bagHits(code);
+      }
+      lensState.cam = res[1];
+      finish();
+    }).catch(finish);
   }
 
   function submitLensProduct(e) {
