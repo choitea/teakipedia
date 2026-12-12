@@ -9,7 +9,7 @@
 window.TEAFaiData = (function () {
   "use strict";
 
-  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "vi", "th", "ms"];
+  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "vi", "th", "ms", "pt", "pl", "nl", "mn", "fa", "my", "km", "he", "tl"];
 
   /* 광동어(yue)는 아직 차별 문구를 따로 쓰지 않았습니다. 번체 중국어 문구를 그대로 쓰고,
      없는 항목은 영어까지 내려갑니다(화면이 비지 않게). */
@@ -30,7 +30,16 @@ window.TEAFaiData = (function () {
     es: ["es", "en"],
     fr: ["fr", "en"],
     ms: ["ms", "en"],
-    ru: ["ru", "en"]
+    ru: ["ru", "en"],
+    pt: ["pt", "en"],
+    pl: ["pl", "en"],
+    nl: ["nl", "en"],
+    mn: ["mn", "en"],
+    fa: ["fa", "en"],
+    my: ["my", "en"],
+    km: ["km", "en"],
+    he: ["he", "en"],
+    tl: ["tl", "en"]
   };
 
   /* 계열 이름은 일본어를 따로 적어 둡니다(차별 설명은 영어로 내려갑니다) */
