@@ -3747,14 +3747,21 @@
     /* 2026-12-11 CHOI: 품종명을 가리지 않습니다. 대신 출제 방향을 바꿔
        품종명·용어명을 문제에 제시하고 속성·설명을 고르게 하며, 설명 안에
        그 차/용어 이름이 들어간 항목은 가리지 않고 출제 후보에서 제외합니다. */
+    /* 이름 조각: 전체 이름은 모두, 두 글자 조각은 대표 이름에서만 뽑습니다.
+       별칭의 조각(운남·녹차 같은 일반어)까지 막으면 설명 문장이 거의 다
+       제외돼 후보가 크게 줄기 때문입니다. 차 종류 같은 일반어는 조각에서 뺍니다. */
+    var EXAM_GENERIC = { "녹차": 1, "홍차": 1, "백차": 1, "황차": 1, "흑차": 1, "우롱": 1, "보이": 1, "차잎": 1, "잎차": 1, "명차": 1, "산지": 1, "고향": 1, "지방": 1, "지역": 1, "중국": 1, "일본": 1, "대만": 1, "한국": 1, "인도": 1, "나무": 1, "꽃차": 1, "허브": 1, "블렌": 1, "딩차": 1, "가향": 1, "향차": 1, "전통": 1, "수제": 1, "야생": 1, "고산": 1, "특급": 1, "대표": 1, "유명": 1, "단총": 1, "공부": 1, "토루": 1 };
     function examFragments(names) {
       var frags = [];
-      (names || []).forEach(function (nm) {
+      (names || []).forEach(function (nm, ix) {
         if (!nm) return;
         var clean = String(nm).replace(/[\s()·・\-_/]/g, "");
         if (clean.length >= 2 || (clean.length === 1 && /[가-힣一-鿿ぁ-んァ-ヶ]/.test(clean))) frags.push(clean);
-        if (/[가-힣一-鿿ぁ-んァ-ヶ]/.test(clean) && clean.length >= 3) {
-          for (var i = 0; i + 2 <= clean.length; i++) frags.push(clean.slice(i, i + 2));
+        if (ix === 0 && /[가-힣一-鿿ぁ-んァ-ヶ]/.test(clean) && clean.length >= 3) {
+          for (var i = 0; i + 2 <= clean.length; i++) {
+            var frag = clean.slice(i, i + 2);
+            if (!EXAM_GENERIC[frag]) frags.push(frag);
+          }
         }
         String(nm).split(/[^A-Za-zÀ-ÿ]+/).forEach(function (w) {
           if (w.length >= 4) frags.push(w);
@@ -3776,7 +3783,7 @@
        출제합니다. 읽을거리(한국어)와 품종 필드에서 해당 문장을 골라내며,
        추출이 안 되는 언어·품종만 고정 문제은행으로 내려갑니다. */
     var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1 };
-    var EXAM_TERR_RE = /토양|기후|고도|해발|안개|일교차|바람|습|강우|햇|일조|골짜기|산지|고산|호수|강가|바닷|섬|숲|soil|climate|altitude|elevation|fog|mist|rain|wind|humid|valley|mountain|highland|lake|river|coast|island|forest|slope|土壤|气候|氣候|海拔|雾|霧|山|湖|河|土壌|気候|標高|霧|山/;
+    var EXAM_TERR_RE = /차밭|자락|일대|고장|재배|북방|남방|서늘|추운|따뜻|계곡|평야|고원|해안|내륙|위도|경사|바위|모래|점토|황토|화산|계절|토양|기후|고도|해발|안개|일교차|바람|습도|습한|습기|강우|햇|일조|골짜기|산지|고산|호수|강가|바닷|섬|숲|soil|climate|altitude|elevation|fog|mist|rain|wind|humid|valley|mountain|highland|lake|river|coast|island|forest|slope|土壤|气候|氣候|海拔|雾|霧|山|湖|河|土壌|気候|標高|霧|山/;
     var EXAM_NAME_RE = /이름(은|이|의|을| 붙)|유래|불리|명명|뜻(하|을|이|은)|에서 (왔다|온 이름)|따서|named|called|means|meaning|name (comes|derives)|得名|由来|由來|称为|稱為|呼ばれる|由来は/;
     function examSentences(text) {
       var parts = String(text || "").match(/[^.!?。！？]+[.!?。！？]+["'’”)]?|[^.!?。！？]+$/g) || [];
@@ -3796,30 +3803,79 @@
       });
       return best;
     }
+    /* 문장 단위로 이름이 걸리면 쉼표·주어 뒤에서 끊어 이름 없는 절만 씁니다.
+       가리거나 지어내지 않고, 있는 설명의 일부를 그대로 고르는 방식입니다. */
+    function examClauses(text) {
+      var out = [];
+      String(text || "").split(/[.!?。！？;；\n]+/).forEach(function (part) {
+        part.split(/[,，、]|—|–/).forEach(function (seg) {
+          seg.replace(/([은는이가])\s+/g, "$1\u0001").split("\u0001").forEach(function (cl) {
+            cl = cl.trim();
+            if (cl.length >= 8 && cl.length <= 200) out.push(cl);
+          });
+        });
+      });
+      return out;
+    }
+    function examPickClause(x, texts, re) {
+      var best = "", bestScore = -1;
+      (texts || []).forEach(function (tx) {
+        examClauses(tx).forEach(function (cl) {
+          if (re && !re.test(cl)) return;
+          if (examMentionsName(cl, teaNames(x))) return;
+          var score = 100 - Math.abs(cl.length - 70) / 2;
+          if (score > bestScore) { bestScore = score; best = cl; }
+        });
+      });
+      return best;
+    }
+    var EXAM_NAME_BROAD_RE = /이름|유래|불리|명명|뜻|따서|지명|별명|호칭|표기|한자|원어|닮았|모양에서|향에서|색에서|named|called|means|meaning|name|resembl|shape|得名|由来|由來|称为|稱為|名字|名稱|名称|含义|含義|形似|香气|香氣/;
     /* 2026-12-12 CHOI: 잎차가 515종으로 늘었으니 출제 데이터 범위도 넓힙니다.
        떼루아·이름의 유래는 키워드 문장만 골라내므로, 읽을거리의 다른 섹션과
        품종 필드까지 출처를 넓혀도 카테고리 성격은 그대로 유지됩니다.
        (한국어 기준 후보: 떼루아 306→346종, 이름의 유래 104→122종) */
+    /* 2026-12-12 CHOI: 문제은행 범위를 전체 잎차로. 문장 → 절 → 산지 절
+       순으로 내려가며, 한국어 기준 떼루아·역사·이름 모두 잎차 410종 전부가
+       후보가 됩니다(이름은 아래 원산지 표기 문제로 보완). */
     function examTerroirVal(x) {
       var rd = readingExact(x);
-      return examPickSentence(x, [rd && rd.terroir, x.origin, rd && rd.history, rd && rd.story, x.story], EXAM_TERR_RE);
+      return examPickSentence(x, [rd && rd.terroir, x.origin, rd && rd.history, rd && rd.story, x.story], EXAM_TERR_RE) ||
+        examPickClause(x, [rd && rd.terroir, x.origin, rd && rd.history, rd && rd.story, x.story, x.oneLine], EXAM_TERR_RE) ||
+        examPickClause(x, [rd && rd.terroir, x.origin], null);
     }
     function examNameVal(x) {
       var rd = readingExact(x);
-      return examPickSentence(x, [x.story, rd && rd.history, rd && rd.story, x.oneLine, x.origin, rd && rd.terroir], EXAM_NAME_RE);
+      return examPickSentence(x, [x.story, rd && rd.history, rd && rd.story, x.oneLine, x.origin, rd && rd.terroir], EXAM_NAME_RE) ||
+        examPickClause(x, [x.story, rd && rd.history, rd && rd.story, x.oneLine, x.origin, rd && rd.terroir, rd && rd.sensory, x.flavor, x.process], EXAM_NAME_BROAD_RE);
     }
     function examHistoryVal(x) {
       var rd = readingExact(x);
-      return examPickSentence(x, [rd && rd.history, x.story, rd && rd.story], null);
+      return examPickSentence(x, [rd && rd.history, x.story, rd && rd.story], null) ||
+        examPickClause(x, [rd && rd.history, x.story, rd && rd.story, x.oneLine], null);
+    }
+    /* 이름 유래 문장이 없는 차는 원산지 언어 표기(한자·원어 이름)로 출제합니다.
+       제시한 이름과 같은 표기는 정답이 될 수 없습니다. */
+    function examNotationVal(x) {
+      var fields = ["hz", "hs", "rom", "sub"];
+      for (var i = 0; i < fields.length; i++) {
+        var v = x[fields[i]];
+        if (v && v.length >= 2 && v !== x.name && v.indexOf(x.name) < 0)
+          return { val: v, field: fields[i] };
+      }
+      return null;
     }
     /* 잎차 전체에서 추출한 문장으로 출제. 후보가 없으면 false를 돌려
        고정 문제은행으로 내려가게 합니다. */
-    function extractQ(catIx, stemKey, valFn) {
+    function extractQ(catIx, stemKey, valFn, notationStemKey) {
       var pool = [];
       teas.forEach(function (x) {
         if (!EXAM_LEAF[x.group] || used[x.id]) return;
         var v = valFn(x);
-        if (v && v.length >= 12) pool.push({ tea: x, val: v });
+        if (v && v.length >= 8) { pool.push({ tea: x, val: v }); return; }
+        if (notationStemKey) {
+          var nv = examNotationVal(x);
+          if (nv) pool.push({ tea: x, val: nv.val, notationField: nv.field });
+        }
       });
       if (pool.length < 4) return false;
       var fresh = pool.filter(function (c) { return recent.teas.indexOf(c.tea.id) < 0; });
@@ -3827,9 +3883,38 @@
       for (var attempt = 0; attempt < 30; attempt++) {
         var cand = pickFrom[Math.floor(Math.random() * pickFrom.length)];
         var tea = cand.tea, correct = cand.val;
+        if (cand.notationField) {
+          /* 표기 문제: 같은 표기 칸의 다른 차 표기를 오답으로 */
+          var nCands = teas.filter(function (x) {
+            return EXAM_LEAF[x.group] && x.id !== tea.id && x[cand.notationField] &&
+              x[cand.notationField] !== correct &&
+              teaNames(tea).indexOf(x[cand.notationField]) < 0;
+          }).sort(function (a, b) {
+            function nScore(x) {
+              var sc = Math.abs(x[cand.notationField].length - correct.length);
+              if (x.group !== tea.group) sc += 1000;
+              var ca = x.country && (x.country.code || x.country.en);
+              var cb = tea.country && (tea.country.code || tea.country.en);
+              if (ca !== cb) sc += 200;
+              return sc;
+            }
+            return nScore(a) - nScore(b);
+          }).slice(0, 90);
+          var nDistractors = [];
+          examSample(nCands, Math.min(30, nCands.length)).forEach(function (x) {
+            var tx = x[cand.notationField];
+            if (nDistractors.indexOf(tx) < 0) nDistractors.push(tx);
+          });
+          if (nDistractors.length < 3) continue;
+          var nMade = examChoices(correct, nDistractors.slice(0, 3));
+          used[tea.id] = 1;
+          qs.push({ cat: EXAM_CATS[catIx], stem: t(notationStemKey, { name: tea.name }),
+            choices: nMade.choices, answer: nMade.answer, explain: tea.oneLine, teaId: tea.id });
+          return true;
+        }
         /* 난이도: 같은 차류·같은 나라권에서 길이가 비슷한 문장을 오답으로 */
         var cands = pool.filter(function (c) {
-          return c.tea.id !== tea.id && c.val !== correct;
+          return !c.notationField && c.tea.id !== tea.id && c.val !== correct;
         }).sort(function (a, b) {
           function score(c) {
             var sc = Math.abs(c.val.length - correct.length);
@@ -3920,7 +4005,7 @@
     /* ② 역사와 문화 이야기 — 모든 잎차의 역사·이야기 데이터에서 추출 */
     if (!extractQ(1, "exam.qStory", examHistoryVal)) fieldQ(1, "exam.qStory", "story");
     /* ③ 이름의 유래 — 모든 잎차의 이름 유래 문장에서 추출 (안 되면 문제은행) */
-    if (!extractQ(2, "exam.qNameOrigin", examNameVal)) bankQ(2, "cat3");
+    if (!extractQ(2, "exam.qNameOrigin", examNameVal, "exam.qNameNotation")) bankQ(2, "cat3");
     /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아.
        온도·시간 오답은 정답과 가까운 수치로 만듭니다. */
     if (Math.random() < 0.5) {

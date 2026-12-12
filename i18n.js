@@ -20869,7 +20869,36 @@ window.TEAFaiI18N = (function () {
     "tl": {"records.addTea": "Magdagdag ng tala ng pagtikim ng tsaa na ito"}
   };
   var YUE37 = {"records.addTea": "加呢款茶嘅試茶記錄"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64];
+  /* ── 2026-12-12 V65: 이름 유래 문장이 없는 차의 원산지 표기 문제 26개 언어 ── */
+  var V65 = {
+    "ko": {"exam.qNameNotation": "{name}의 원산지 언어 표기로 맞는 것은?"},
+    "en": {"exam.qNameNotation": "Which is the original-language notation for {name}?"},
+    "zh-CN": {"exam.qNameNotation": "以下哪项是{name}的原产地语言表记?"},
+    "zh-TW": {"exam.qNameNotation": "以下哪項是{name}的原產地語言表記?"},
+    "ja": {"exam.qNameNotation": "{name}の原産地言語表記として正しいのは?"},
+    "hi": {"exam.qNameNotation": "{name} का मूल भाषा संकेत कौन सा है?"},
+    "es": {"exam.qNameNotation": "¿Cuál es la notación en la lengua de origen de {name}?"},
+    "ar": {"exam.qNameNotation": "ما هي كتابة {name} بلغة موطنه الأصلي؟"},
+    "fr": {"exam.qNameNotation": "Quelle est la notation en langue d'origine de {name} ?"},
+    "ru": {"exam.qNameNotation": "Как записывается {name} на языке происхождения?"},
+    "ind": {"exam.qNameNotation": "Apa notasi bahasa asal {name}?"},
+    "de": {"exam.qNameNotation": "Wie lautet die Schreibweise von {name} in der Herkunftssprache?"},
+    "tur": {"exam.qNameNotation": "{name} adının köken dilindeki yazımı hangisidir?"},
+    "vi": {"exam.qNameNotation": "Cách viết bằng ngôn ngữ gốc của {name} là gì?"},
+    "th": {"exam.qNameNotation": "การเขียนชื่อ{name}ในภาษาต้นกำเนิดคือข้อใด?"},
+    "ms": {"exam.qNameNotation": "Apakah notasi bahasa asal bagi {name}?"},
+    "pt": {"exam.qNameNotation": "Qual é a notação na língua de origem de {name}?"},
+    "pl": {"exam.qNameNotation": "Jaki jest zapis nazwy {name} w języku pochodzenia?"},
+    "nl": {"exam.qNameNotation": "Wat is de notatie van {name} in de taal van herkomst?"},
+    "mn": {"exam.qNameNotation": "{name}-ийн гарал үүслийн хэлээрх бичлэг аль нь вэ?"},
+    "fa": {"exam.qNameNotation": "نگارش {name} به زبان خاستگاهش کدام است؟"},
+    "my": {"exam.qNameNotation": "{name} ရဲ့ မူရင်းဘာသာစကား အရေးအသားက ဘာလဲ?"},
+    "km": {"exam.qNameNotation": "តើការសរសេរឈ្មោះ {name} ជាភាសាដើមគឺមួយណា?"},
+    "he": {"exam.qNameNotation": "מהי הכתיבה של {name} בשפת המקור?"},
+    "tl": {"exam.qNameNotation": "Ano ang notasyon ng {name} sa wikang pinagmulan?"}
+  };
+  var YUE38 = {"exam.qNameNotation": "以下邊項係{name}嘅原產地語言表記?"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20920,6 +20949,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE35) merged[k] = YUE35[k];
       for (k in YUE36) merged[k] = YUE36[k];
       for (k in YUE37) merged[k] = YUE37[k];
+      for (k in YUE38) merged[k] = YUE38[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
