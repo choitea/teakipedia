@@ -1986,6 +1986,16 @@
           '">' +
           esc(t("detail.reviews")) +
           "</button>") +
+      /* 기록 추가는 아래쪽 내 기록 섹션에 묻히지 않게 버튼 묶음에 둡니다.
+         무료 회원은 내 기록 섹션의 잠금 카드가 그대로 안내합니다. */
+      (isGroup || memberLocked()
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
+          item.id +
+          '">' +
+          esc(t("records.add")) +
+          "</button>" +
+          '<div data-rec-form-slot></div>') +
       '<button class="btn btn-dark btn-block" type="button" data-timer="' +
       item.id +
       '">' +
@@ -2496,10 +2506,7 @@
     return (
       "<h4>" + esc(t("records.title")) +
       (recs.length ? " · " + esc(t("records.count", { n: recs.length })) : "") + "</h4>" +
-      recs.map(function (n) { return recordItemHtml(n, false); }).join("") +
-      '<button class="btn btn-outline btn-block" type="button" data-rec-add="' + esc(item.id) + '">' +
-      esc(t("records.add")) + "</button>" +
-      '<div data-rec-form-slot></div>'
+      recs.map(function (n) { return recordItemHtml(n, false); }).join("")
     );
   }
   function myRecordHtml(item) {
@@ -2652,10 +2659,13 @@
       btn.addEventListener("click", function () {
         var sec = btn.closest("[data-my-record]");
         var slot = sec ? $("[data-rec-form-slot]", sec) : null;
+        if (!slot && btn.nextElementSibling && btn.nextElementSibling.hasAttribute("data-rec-form-slot"))
+          slot = btn.nextElementSibling;
         if (!slot) return;
         if (slot.innerHTML) { slot.innerHTML = ""; return; }
         slot.innerHTML = recordFormHtml(btn.getAttribute("data-rec-add"), null);
         bindRecordControls(slot);
+        slot.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
     });
     $$("[data-rec-star]", root).forEach(function (btn) {
@@ -2683,8 +2693,10 @@
       btn.addEventListener("click", function () {
         var form = btn.closest("[data-rec-form]");
         if (!form) return;
+        var slot = form.closest("[data-rec-form-slot]");
         if (form.closest("#view-records")) renderRecords();
         else refreshMyRecord(form.getAttribute("data-tea-id"));
+        if (slot) slot.innerHTML = "";
       });
     });
     $$("[data-rec-save]", root).forEach(function (btn) {
@@ -2730,8 +2742,10 @@
         }
         saveNotes(notes);
         toast(t("toast.saved"));
+        var slot = form.closest("[data-rec-form-slot]");
         if (form.closest("#view-records")) renderRecords();
         else refreshMyRecord(teaId);
+        if (slot) slot.innerHTML = "";
       });
     });
     $$("[data-rec-edit]", root).forEach(function (btn) {
