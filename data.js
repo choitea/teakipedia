@@ -6168,6 +6168,7 @@ window.TEAFaiData = (function () {
     {
       id: "fruit-daechu",
       group: "everyday",
+      alias: ["대추차"],
       h: "棗",
       hz: "紅棗茶",
       hs: "红枣茶",
@@ -6181,7 +6182,7 @@ window.TEAFaiData = (function () {
       m: 2,
       ox: 0,
       ko: [
-        "대추차",
+        "대추",
         "경산·보은으로 유명한 말린 대추를 졸여 만든 한국의 겨울 차 — 대추의 단맛과 살짝 탄 향, 부드러운 바디가 감쌉니다.",
         "무산화 · 카페인 없음",
         "대추 5~6개 또는 청 2큰술에 200ml",
@@ -6240,6 +6241,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-ginger",
       group: "everyday",
+      alias: ["생강차"],
       h: "薑",
       hz: "生薑茶",
       hs: "生姜茶",
@@ -6247,7 +6249,7 @@ window.TEAFaiData = (function () {
       sub: "Ginger Tea",
       ox: 0,
       ko: [
-        "생강차",
+        "생강",
         "생강을 얇게 썰어 꿀에 절인 한국·중국의 전통 절임차 — 알싸한 매운맛을 꿀의 단맛이 부드럽게 감쌉니다.",
         "무산화 · 카페인 없음",
         "청 2큰술에 200ml",
@@ -6306,6 +6308,7 @@ window.TEAFaiData = (function () {
     {
       id: "fruit-yuja",
       group: "everyday",
+      alias: ["유자차"],
       h: "柚",
       hz: "柚子茶",
       hs: "柚子茶",
@@ -6319,7 +6322,7 @@ window.TEAFaiData = (function () {
       m: 1,
       ox: 0,
       ko: [
-        "유자차",
+        "유자",
         "고흥·완도의 늦가을 유자를 껍질째 꿀에 절인 겨울 차 — 감귤 껍질의 향과 산뜻한 산미가 입안을 깨웁니다.",
         "무산화 · 카페인 없음",
         "청 2큰술에 200ml",
@@ -6378,6 +6381,7 @@ window.TEAFaiData = (function () {
     {
       id: "fruit-omija",
       group: "everyday",
+      alias: ["오미자차"],
       h: "五",
       hz: "五味子茶",
       hs: "五味子茶",
@@ -6391,7 +6395,7 @@ window.TEAFaiData = (function () {
       m: 1,
       ox: 0,
       ko: [
-        "오미자차",
+        "오미자",
         "문경·정선의 9월 붉은 열매 오미자차 — 신맛·단맛·쓴맛·짠맛·매운맛 다섯 맛이 한 잔에 겹쳐집니다.",
         "무산화 · 카페인 없음",
         "청 2큰술에 200ml, 냉수도 좋습니다",
@@ -6450,6 +6454,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-ssanghwa",
       group: "everyday",
+      alias: ["쌍화차"],
       h: "雙",
       hz: "雙和茶",
       hs: "双和茶",
@@ -6457,7 +6462,7 @@ window.TEAFaiData = (function () {
       sub: "Ssanghwa Tea",
       ox: 0,
       ko: [
-        "쌍화차",
+        "쌍화",
         "백작약·숙지황·황기·당귀 등 아홉 약재를 달인 전통 한방차 — 약재의 쓴맛과 단맛이 깊고 묵직하게 어우러집니다.",
         "무산화 · 카페인 없음",
         "한 팩(200ml)을 그대로",
@@ -6516,6 +6521,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-dunggulle",
       group: "everyday",
+      alias: ["둥굴레차"],
       h: "玉",
       hz: "玉竹茶",
       hs: "玉竹茶",
@@ -6523,7 +6529,7 @@ window.TEAFaiData = (function () {
       sub: "Solomon's Seal Tea",
       ox: 0,
       ko: [
-        "둥굴레차",
+        "둥굴레",
         "가을에 캔 둥굴레 뿌리를 말려 볶은 구수한 뿌리차 — 볶은 곡물 같은 고소함과 옅은 단맛이 커피 대신 자리합니다.",
         "무산화 · 카페인 없음",
         "200ml에 3g",
@@ -6582,6 +6588,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-barley",
       group: "everyday",
+      alias: ["보리차"],
       h: "麥",
       hz: "麥茶",
       hs: "麦茶",
@@ -6589,7 +6596,7 @@ window.TEAFaiData = (function () {
       sub: "Barley Tea",
       ox: 0,
       ko: [
-        "보리차",
+        "보리",
         "겉보리를 볶아 끓여 물처럼 마시는 한국의 일상차 — 구수한 볶은 곡물 향과 깔끔한 뒷맛이 하루를 함께합니다.",
         "무산화 · 카페인 없음",
         "1L에 볶은 보리 20g",
@@ -6648,6 +6655,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-persimmon",
       group: "everyday",
+      alias: ["감잎차"],
       h: "柿",
       hz: "柿葉茶",
       hs: "柿叶茶",
@@ -6655,7 +6663,7 @@ window.TEAFaiData = (function () {
       sub: "Persimmon Leaf Tea",
       ox: 0,
       ko: [
-        "감잎차",
+        "감잎",
         "초여름 감잎을 따 찌거나 말려 만든 한국의 잎차 — 옅은 풀 향과 단맛이 나고 떫음이 적어 부드럽게 넘어갑니다.",
         "무산화 · 카페인 없음",
         "200ml에 3g",
@@ -6714,6 +6722,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-mulberry",
       group: "everyday",
+      alias: ["뽕잎차"],
       h: "桑",
       hz: "桑葉茶",
       hs: "桑叶茶",
@@ -6721,7 +6730,7 @@ window.TEAFaiData = (function () {
       sub: "Mulberry Leaf Tea",
       ox: 0,
       ko: [
-        "뽕잎차",
+        "뽕잎",
         "늦봄·여름 뽕잎을 말려 볶은 한국·중국의 잎차 — 볶은 잎의 고소함과 옅은 단맛이 부드럽게 이어집니다.",
         "무산화 · 카페인 없음",
         "200ml에 3g",
@@ -6780,6 +6789,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-lotus",
       group: "everyday",
+      alias: ["연잎차"],
       h: "荷",
       hz: "荷葉茶",
       hs: "荷叶茶",
@@ -6787,7 +6797,7 @@ window.TEAFaiData = (function () {
       sub: "Lotus Leaf Tea",
       ox: 0,
       ko: [
-        "연잎차",
+        "연잎",
         "여름 연못의 연잎을 말려 우린 향긋한 잎차 — 풀 향과 옅은 쓴맛이 청량하게 입안을 정리합니다.",
         "무산화 · 카페인 없음",
         "200ml에 2g",
@@ -6846,6 +6856,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-balloonflower",
       group: "everyday",
+      alias: ["도라지차"],
       h: "梗",
       hz: "桔梗茶",
       hs: "桔梗茶",
@@ -6853,7 +6864,7 @@ window.TEAFaiData = (function () {
       sub: "Balloon Flower Root Tea",
       ox: 0,
       ko: [
-        "도라지차",
+        "도라지",
         "가을 도라지 뿌리를 말려 달인 전통 뿌리차 — 옅은 쓴맛과 단맛, 뿌리 특유의 향이 깊게 우러납니다.",
         "무산화 · 카페인 없음",
         "200ml에 5g",
@@ -6912,6 +6923,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-mugwort",
       group: "everyday",
+      alias: ["쑥차"],
       h: "艾",
       hz: "艾草茶",
       hs: "艾草茶",
@@ -6919,7 +6931,7 @@ window.TEAFaiData = (function () {
       sub: "Mugwort Tea",
       ox: 0,
       ko: [
-        "쑥차",
+        "쑥",
         "3~4월 어린 쑥을 말려 우린 봄의 차 — 풀 향과 옅은 쓴맛이 따뜻하게 마실 때 향긋하게 피어납니다.",
         "무산화 · 카페인 없음",
         "200ml에 2g",
@@ -7441,7 +7453,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-chrysanthemum",
       group: "everyday",
-      alias: ["국화", "菊花", "국화꽃차"],
+      alias: ["국화차", "국화", "菊花", "국화꽃차"],
       h: "菊",
       hz: "菊花茶",
       hs: "菊花茶",
@@ -7454,7 +7466,7 @@ window.TEAFaiData = (function () {
       s: [240, 180],
       ox: 0,
       ko: [
-        "국화차",
+        "국화",
         "홍콩의 찻집과 양차 가게에서 사랑받는 꽃차 — 말린 항국 꽃을 우리고, 빙당으로 은은하게 단맛을 더해 마십니다.",
         "무산화 · 카페인 없음",
         "200ml에 3g(꽃 6~8송이)",
@@ -13852,7 +13864,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "메밀차",
+        "메밀",
         "타타리메밀(고메밀) 씨앗을 볶아 우려내는 대용차 — 고소한 곡물 향과 옅은 쓴맛 뒤의 단맛이 나며 카페인이 없습니다.",
         "무산화 · 카페인 없음",
         "300ml에 5g",
@@ -13932,7 +13944,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "노응차",
+        "노응",
         "사천·귀주 일대에서 녹나무과 나무 잎으로 만드는 대용차 — 장뇌 같은 시원한 향과 단맛이 나며 카페인이 없습니다.",
         "무산화 · 카페인 없음",
         "300ml에 3g",
@@ -26016,7 +26028,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "백합꽃차",
+        "백합꽃",
         "말린 백합꽃잎을 우려 마시는 대용차 — 은은한 꽃향과 부드러운 단맛이 나는, 카페인 없는 연한 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26176,7 +26188,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "진달래꽃차",
+        "진달래꽃",
         "말린 진달래꽃을 우려 마시는 대용차 — 연분홍빛 수색에 은은한 꽃향과 가벼운 단맛이 나는 봄의 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26336,7 +26348,7 @@ window.TEAFaiData = (function () {
       s: [300, 300, 360],
       ox: 0,
       ko: [
-        "홍교매차",
+        "홍교매",
         "작은 분홍 꽃송이를 말려 우려 마시는 대용차 — 연한 분홍빛 수색과 담담한 단맛으로 색을 즐기는 꽃차입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26416,7 +26428,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "교고람차",
+        "교고람",
         "돌외 잎과 줄기를 말려 우려 마시는 대용차 — 처음엔 은은히 쓰다가 뒤에 단맛이 도는, 카페인 없는 잎차입니다.",
         "해당 없음 (대용차)",
         "200ml에 3g",
@@ -26496,7 +26508,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "금은화차",
+        "금은화",
         "인동꽃 봉오리를 말려 우려 마시는 대용차 — 꿀 같은 은은한 꽃향에 가벼운 쓴맛이 겹치는 맑은 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26576,7 +26588,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "금잔화차",
+        "금잔화",
         "주황빛 금잔화 꽃잎을 말려 우려 마시는 대용차 — 황금빛 수색에 풀 향과 가벼운 쓴맛이 도는 개운한 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26656,7 +26668,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "카네이션차",
+        "카네이션",
         "말린 카네이션 꽃잎을 우려 마시는 대용차 — 은은한 꽃향과 가벼운 단맛이 나는, 색이 고운 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 2g",
@@ -26736,7 +26748,7 @@ window.TEAFaiData = (function () {
       s: [60, 90, 120],
       ox: 0,
       ko: [
-        "고딩차",
+        "고딩",
         "쓴맛이 강하고 뒤에 단맛이 도는 잎 대용차 — 적은 양으로 짧게 우려야 쓴맛과 단맛의 흐름을 즐길 수 있습니다.",
         "해당 없음 (대용차)",
         "250ml에 2g",
@@ -26816,7 +26828,7 @@ window.TEAFaiData = (function () {
       s: [180, 180, 240],
       ox: 0,
       ko: [
-        "연자심차",
+        "연자심",
         "연꽃 씨앗 속의 푸른 심을 말려 우려 마시는 대용차 — 또렷한 쓴맛 뒤에 은은한 단맛이 도는 조용한 한 잔입니다.",
         "해당 없음 (대용차)",
         "200ml에 1g",
@@ -26883,7 +26895,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-luobuma",
       group: "everyday",
-      alias: ["나포마", "나포마잎차", "로부마차", "신장 대용차"],
+      alias: ["나포마차", "나포마", "나포마잎차", "로부마차", "신장 대용차"],
       h: "麻",
       hz: "羅布麻茶",
       hs: "罗布麻茶",
@@ -26896,7 +26908,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "나포마차",
+        "나포마",
         "신장 일대에서 오래 마셔 온 나포마 잎 대용차 — 풀 향에 은은한 단맛이 뒤따르는 담백한 맛입니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
@@ -26963,7 +26975,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-peony-flower",
       group: "everyday",
-      alias: ["모란차", "모란꽃", "목단화차", "모란 대용차"],
+      alias: ["모란꽃차", "모란차", "모란꽃", "목단화차", "모란 대용차"],
       h: "牡",
       hz: "牡丹花茶",
       hs: "牡丹花茶",
@@ -26976,7 +26988,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "모란꽃차",
+        "모란꽃",
         "화려한 모란꽃을 통째로 말린 대용차 — 꿀 같은 꽃향과 맑은 단맛이 유리잔 속에서 피어납니다.",
         "해당 없음 (대용차)",
         "300ml에 2g",
@@ -27043,7 +27055,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-lemon-slice",
       group: "everyday",
-      alias: ["레몬차", "말린 레몬", "건조 레몬", "레몬편차"],
+      alias: ["건조 레몬차", "레몬차", "말린 레몬", "건조 레몬", "레몬편차"],
       h: "檸",
       hz: "檸檬片",
       hs: "柠檬片",
@@ -27056,7 +27068,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "건조 레몬차",
+        "건조 레몬",
         "레몬을 얇게 썰어 말린 편을 우려 마시는 대용차 — 상큼한 신맛과 껍질의 쌉싸름함이 또렷합니다.",
         "해당 없음 (대용차)",
         "300ml에 5g(약 2조각)",
@@ -27123,7 +27135,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-apple-blossom",
       group: "everyday",
-      alias: ["사과꽃", "사과꽃 대용차", "핑궈화차"],
+      alias: ["사과꽃차", "사과꽃", "사과꽃 대용차", "핑궈화차"],
       h: "蘋",
       hz: "蘋果花茶",
       hs: "苹果花茶",
@@ -27136,7 +27148,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "사과꽃차",
+        "사과꽃",
         "봄 사과꽃 봉오리를 말린 대용차 — 연한 꽃향 끝에 사과를 닮은 은은한 단맛이 남습니다.",
         "해당 없음 (대용차)",
         "300ml에 2g",
@@ -27203,7 +27215,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-hawthorn",
       group: "everyday",
-      alias: ["산사", "산사열매차", "산자차", "탕후루 열매차"],
+      alias: ["산사차", "산사", "산사열매차", "산자차", "탕후루 열매차"],
       h: "楂",
       hz: "山楂乾",
       hs: "山楂干",
@@ -27216,7 +27228,7 @@ window.TEAFaiData = (function () {
       s: [600, 600, 600],
       ox: 0,
       ko: [
-        "산사차",
+        "산사",
         "말린 산사 열매를 끓여 마시는 대용차 — 새콤달콤한 붉은 맛이 기름진 음식 뒤에 잘 어울립니다.",
         "해당 없음 (대용차)",
         "500ml에 10g",
@@ -27363,7 +27375,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-sanqi-flower",
       group: "everyday",
-      alias: ["삼칠꽃", "삼칠화", "전칠꽃차", "운남 삼칠화"],
+      alias: ["삼칠화차", "삼칠꽃", "삼칠화", "전칠꽃차", "운남 삼칠화"],
       h: "七",
       hz: "三七花茶",
       hs: "三七花茶",
@@ -27376,7 +27388,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "삼칠화차",
+        "삼칠화",
         "운남 삼칠의 꽃봉오리를 말린 대용차 — 인삼을 닮은 약초 향과 쌉싸름한 뒤 단맛이 특징입니다.",
         "해당 없음 (대용차)",
         "300ml에 2g",
@@ -27443,7 +27455,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-peach-blossom",
       group: "everyday",
-      alias: ["복숭아꽃", "도화차", "도화 대용차"],
+      alias: ["복숭아꽃차", "복숭아꽃", "도화차", "도화 대용차"],
       h: "桃",
       hz: "桃花茶",
       hs: "桃花茶",
@@ -27456,7 +27468,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "복숭아꽃차",
+        "복숭아꽃",
         "연분홍 복숭아꽃을 말린 대용차 — 봄꽃 향이 은은하고 맛은 담백하며 살짝 쌉싸름합니다.",
         "해당 없음 (대용차)",
         "300ml에 2g",
@@ -27603,7 +27615,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-china-rose",
       group: "everyday",
-      alias: ["월계화", "중국장미차", "월계꽃차", "장미꽃 대용차"],
+      alias: ["월계화차", "월계화", "중국장미차", "월계꽃차", "장미꽃 대용차"],
       h: "月",
       hz: "月季花茶",
       hs: "月季花茶",
@@ -27616,7 +27628,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "월계화차",
+        "월계화",
         "사계절 피는 중국장미 월계화의 꽃봉오리를 말린 대용차 — 장미 향이 또렷하고 맛은 은은하게 달고 쌉싸름합니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
@@ -27683,7 +27695,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-bamboo-leaf",
       group: "everyday",
-      alias: ["죽엽", "대나무잎차", "죽엽 대용차"],
+      alias: ["죽엽차", "죽엽", "대나무잎차", "죽엽 대용차"],
       h: "竹",
       hz: "竹葉茶",
       hs: "竹叶茶",
@@ -27696,7 +27708,7 @@ window.TEAFaiData = (function () {
       s: [180, 240, 300],
       ox: 0,
       ko: [
-        "죽엽차",
+        "죽엽",
         "어린 대나무잎을 말린 대용차 — 푸른 풀 향과 맑고 담백한 단맛이 여름에 잘 어울립니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
@@ -34948,7 +34960,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "결명자차",
+      "name": "결명자",
       "oneLine": "볶은 결명자 씨를 우린 카페인 없는 밤의 차 — 볶은 곡물의 고소함과 옅은 쌉쌀함 끝에 약간의 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -35062,7 +35074,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "우엉차",
+      "name": "우엉",
       "oneLine": "우엉 뿌리를 말려 볶아 우린 카페인 없는 차 — 볶은 뿌리의 고소함과 은은한 단맛 끝에 약한 쌉쌀함이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -35176,7 +35188,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "구기자차",
+      "name": "구기자",
       "oneLine": "청양과 닝샤가 이름난 말린 구기자를 우린 차 — 옅은 단맛과 말린 과일 향이 연한 노랑 수색으로 부드럽게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -35290,7 +35302,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "옥수수수염차",
+      "name": "옥수수수염",
       "oneLine": "옥수수 수염을 말려 볶아 우린 여름의 차 — 옥수수 삶은 물 같은 구수한 곡물 향과 옅은 단맛이 깔끔하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
@@ -39561,6 +39573,7 @@ window.TEAFaiData = (function () {
     "hanja": "甘",
     "sub": "Licorice Root Tea",
     "alias": [
+      "감초차",
       "甘草",
       "감초뿌리차",
       "甘草茶"
@@ -39603,7 +39616,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "감초차",
+      "name": "감초",
       "oneLine": "한방에 두루 쓰인 감초 뿌리를 달여 설탕 없이도 단맛이 또렷한 차 — 자연 단맛과 은은한 흙 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
@@ -39676,6 +39689,7 @@ window.TEAFaiData = (function () {
     "hanja": "蔘",
     "sub": "Deodeok Root Tea",
     "alias": [
+      "더덕차",
       "사삼차",
       "沙蔘",
       "沙蔘茶"
@@ -39718,7 +39732,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "더덕차",
+      "name": "더덕",
       "oneLine": "산에서 나는 뿌리나물 더덕을 말려 두었다 달인 차 — 도라지 닮은 쌉쌀한 향에 구수한 단맛과 따뜻한 바디가 겹칩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
@@ -39790,6 +39804,7 @@ window.TEAFaiData = (function () {
     "hanja": "薯",
     "sub": "Jerusalem Artichoke Tea",
     "alias": [
+      "돼지감자차",
       "뚱딴지차",
       "돼지감자"
     ],
@@ -39832,7 +39847,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "돼지감자차",
+      "name": "돼지감자",
       "oneLine": "볶을수록 구수해 물처럼 마시기 좋은 가을 뿌리차 — 말리고 볶은 돼지감자에서 구수한 향과 옅은 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -39904,6 +39919,7 @@ window.TEAFaiData = (function () {
     "hanja": "仲",
     "sub": "Eucommia Bark Tea",
     "alias": [
+      "두충차",
       "두충나무껍질차"
     ],
     "hz": "杜仲茶",
@@ -39944,7 +39960,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "두충차",
+      "name": "두충",
       "oneLine": "껍질을 벗기면 고무 같은 실이 엉기는 두충나무의 약차 — 달인 껍질에서 쌉싸름하고 묵직한 맛과 나무 향이 납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
@@ -40016,6 +40032,7 @@ window.TEAFaiData = (function () {
     "hanja": "梅",
     "sub": "Green Plum Tea",
     "alias": [
+      "매실차",
       "매실청차",
       "청매차"
     ],
@@ -40057,7 +40074,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "매실차",
+      "name": "매실",
       "oneLine": "초여름 청매를 설탕에 재어 만든 청을 물에 타는 차 — 새콤한 첫맛이 달콤한 끝맛으로 이어지는 황금빛 수색입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 20g",
@@ -40129,6 +40146,7 @@ window.TEAFaiData = (function () {
     "hanja": "苦",
     "sub": "Bitter Melon Tea",
     "alias": [
+      "여주차",
       "여주열매차",
       "쓴오이차"
     ],
@@ -40171,7 +40189,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "여주차",
+      "name": "여주",
       "oneLine": "남부와 제주에서 얇게 썰어 말린 여름 여주의 차 — 또렷한 쓴맛 뒤에 구수함이 남고, 볶으면 쓴맛이 부드러워집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
@@ -40243,6 +40261,7 @@ window.TEAFaiData = (function () {
     "hanja": "芝",
     "sub": "Reishi Mushroom Tea",
     "alias": [
+      "영지차",
       "영지버섯차",
       "靈芝茶"
     ],
@@ -40285,7 +40304,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "영지차",
+      "name": "영지",
       "oneLine": "예부터 불로초로 귀하게 여긴 영지를 얇게 썰어 달인 차 — 진한 갈색 수색에 강한 쓴맛과 나무·흙 내음이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 10g",
@@ -40357,6 +40376,7 @@ window.TEAFaiData = (function () {
     "hanja": "薏",
     "sub": "Job's Tears Tea",
     "alias": [
+      "율무차",
       "의이인차",
       "율무쌀차",
       "薏苡仁"
@@ -40400,7 +40420,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "율무차",
+      "name": "율무",
       "oneLine": "자판기 율무차로 널리 알려진, 곡물처럼 든든한 볶은 율무의 차 — 고소한 곡물 향과 옅은 단맛이 걸쭉하게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 10g",
@@ -40472,6 +40492,7 @@ window.TEAFaiData = (function () {
     "hanja": "蔘",
     "sub": "Ginseng Tea",
     "alias": [
+      "인삼차",
       "수삼차",
       "인삼뿌리차",
       "人蔘茶"
@@ -40515,7 +40536,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "인삼차",
+      "name": "인삼",
       "oneLine": "금산·풍기 산지의 인삼을 얇게 썰어 말려 달인 차 — 옅은 황갈색 수색에 쌉쌀한 단맛과 흙 내음이 깊게 어우러집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -40587,6 +40608,7 @@ window.TEAFaiData = (function () {
     "hanja": "柚",
     "sub": "Grapefruit Tea",
     "alias": [
+      "자몽차",
       "자몽청차",
       "그레이프프루트차"
     ],
@@ -40628,7 +40650,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "자몽차",
+      "name": "자몽",
       "oneLine": "유자차 방식을 자몽에 응용한 한국 카페식 과일청 차 — 연한 분홍빛 수색에 상큼한 신맛과 쌉쌀한 끝맛이 또렷합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 2큰술",
@@ -40700,6 +40722,7 @@ window.TEAFaiData = (function () {
     "hanja": "刀",
     "sub": "Sword Bean Tea",
     "alias": [
+      "작두콩차",
       "도두차",
       "작두콩깍지차",
       "刀豆"
@@ -40743,7 +40766,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "작두콩차",
+      "name": "작두콩",
       "oneLine": "칼처럼 긴 꼬투리를 맺는 작두콩을 썰어 볶아 끓인 차 — 맑은 수색에 구수한 콩 향과 옅은 단맛이 맑게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -40815,6 +40838,7 @@ window.TEAFaiData = (function () {
     "hanja": "橘",
     "sub": "Green Tangerine Tea",
     "alias": [
+      "청귤차",
       "청귤",
       "청귤청",
       "풋귤"
@@ -40857,7 +40881,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "청귤차",
+      "name": "청귤",
       "oneLine": "익은 귤차보다 신맛이 또렷한, 덜 익은 제주 청귤을 재운 청의 차 — 또렷한 신맛과 껍질 향 뒤에 단맛이 옵니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 청귤청 2~3큰술",
@@ -40929,6 +40953,7 @@ window.TEAFaiData = (function () {
     "hanja": "菊",
     "sub": "Chicory Root Tea",
     "alias": [
+      "치커리차",
       "치커리",
       "치커리뿌리",
       "菊苣"
@@ -40972,7 +40997,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "치커리차",
+      "name": "치커리",
       "oneLine": "프랑스를 비롯한 유럽에서 커피 대용으로 마셔 온 치커리 뿌리를 볶은 차 — 볶은 쓴맛과 흙 향, 커피 같은 여운이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -41044,6 +41069,7 @@ window.TEAFaiData = (function () {
     "hanja": "豆",
     "sub": "Red Bean Tea",
     "alias": [
+      "팥차",
       "팥",
       "小豆",
       "볶은팥차"
@@ -41087,7 +41113,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "팥차",
+      "name": "팥",
       "oneLine": "팥을 볶아 우린 곡물차, 끓이면 색이 진하고 맛이 깊어지는 차 — 볶은 곡물의 구수함과 담백함, 옅은 단맛이 차분합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
@@ -41159,6 +41185,7 @@ window.TEAFaiData = (function () {
     "hanja": "椇",
     "sub": "Oriental Raisin Tree Tea",
     "alias": [
+      "헛개나무차",
       "헛개나무",
       "헛개차",
       "枳椇子",
@@ -41202,7 +41229,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "헛개나무차",
+      "name": "헛개나무",
       "oneLine": "오래전부터 집에서 달여 마시고 술 마신 다음 날 찾던 헛개나무 열매의 차 — 은은한 단맛과 나무 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 300ml에 헛개 열매 10g",
@@ -41274,6 +41301,7 @@ window.TEAFaiData = (function () {
     "hanja": "蔘",
     "sub": "Red Ginseng Tea",
     "alias": [
+      "홍삼차",
       "홍삼",
       "紅蔘",
       "홍삼청"
@@ -41316,7 +41344,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "홍삼차",
+      "name": "홍삼",
       "oneLine": "인삼을 증기로 찌고 말려 붉어진 홍삼을 달인 차 — 쌉쌀함 뒤에 오는 단맛과 흙 향이 진한 여운으로 길게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 홍삼 절편 5g",
@@ -41388,6 +41416,7 @@ window.TEAFaiData = (function () {
     "hanja": "芪",
     "sub": "Astragalus Tea",
     "alias": [
+      "황기차",
       "황기",
       "黃芪",
       "단너삼"
@@ -41430,7 +41459,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "황기차",
+      "name": "황기",
       "oneLine": "삼계탕에 넣던 그 황기의 뿌리만 말려 달인 약초차 — 은은한 단맛과 콩 같은 구수함, 부드러운 흙 향이 차분히 돕니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 황기 5g",
@@ -45199,6 +45228,7 @@ window.TEAFaiData = (function () {
     "hanja": "瓜",
     "sub": "Winter Melon Tea",
     "alias": [
+      "동아차",
       "겨울멜론차",
       "冬瓜茶",
       "Winter Melon Tea",
@@ -45242,7 +45272,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "동아차",
+      "name": "동아",
       "oneLine": "대만의 여름을 대표하는 옛날 맛 — 동아를 설탕에 오래 졸여 만든 당전을 물에 풀어 차갑게 마시는, 카라멜 향이 도는 달콤한 음료입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 500ml에 동아당전 60g",
@@ -46339,6 +46369,7 @@ window.TEAFaiData = (function () {
     "hanja": "玫",
     "sub": "Rose Bud Tea",
     "alias": [
+      "장미차",
       "장미꽃차",
       "매괴화",
       "玫瑰花"
@@ -46382,7 +46413,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "장미차",
+      "name": "장미",
       "oneLine": "중국 산둥 평음이 산지로 유명한 장미 봉오리차 — 말린 봉오리를 우리면 진한 장미 향과 옅은 단맛이 화사하게 피어납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 4g",
@@ -47145,6 +47176,7 @@ window.TEAFaiData = (function () {
     "hanja": "蒲",
     "sub": "Dandelion Tea",
     "alias": [
+      "민들레차",
       "민들레 뿌리차",
       "포공영차"
     ],
@@ -47187,7 +47219,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "민들레차",
+      "name": "민들레",
       "oneLine": "민들레 뿌리를 볶거나 잎을 말려 마시는 구수한 대용차 — 카페인 없이 커피 같은 쌉쌀함을 즐깁니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
@@ -47259,6 +47291,7 @@ window.TEAFaiData = (function () {
     "hanja": "木",
     "sub": "Quince Tea",
     "alias": [
+      "모과차",
       "모과청차",
       "목과차"
     ],
@@ -47300,7 +47333,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "모과차",
+      "name": "모과",
       "oneLine": "모과를 꿀·설탕에 재워 뜨겁게 마시는 한국 전통차 — 향은 진하고 맛은 새콤달콤합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 2큰술",
@@ -47414,7 +47447,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "솔잎차",
+      "name": "솔잎",
       "oneLine": "소나무 새순을 말려 우려 마시는 한국 전통차 — 솔향이 맑고 맛은 담백합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
