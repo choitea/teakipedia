@@ -5060,17 +5060,17 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "Goncaların yavaşça açılışını izlemek için cam demlikte demleyin.",
     "flavor": "Zengin bir gül kokusu, hafif tatlılık ve yumuşak bir taç yaprak bitişi.",
     "keep": "Ağzı kapalı, serin ve kuru yerde saklayın.",
-    "keywords": "gül goncası çayı gül çayı Pingyin çiçek çayı",
+    "keywords": "gül goncası çayı gül çayı Kazanlık Bulgaristan çiçek çayı",
     "name": "Gül Çayı",
-    "oneLine": "Shandong Pingyin'den gül goncaları — kuru goncaları demleyin, zengin gül kokusu hafif bir tatlılıkla açsın.",
-    "origin": "Çin'in Shandong bölgesindeki Pingyin ilçesi ünlü bir gül yetiştirme alanıdır; goncalar kurutulur.",
+    "oneLine": "Bulgaristan Kazanlık'tan gül goncaları — kuru goncaları demleyin, zengin gül kokusu hafif bir tatlılıkla açsın.",
+    "origin": "Bulgaristan'da Kazanlık çevresindeki Güller Vadisi, dünyanın en ünlü gül yetiştirme alanıdır; goncalar kurutulur.",
     "oxidation": "oksidasyonsuz · kafeinsiz",
     "pairing": "Çilekli tatlılar, makaronlar ve hafif kekler için uygundur. Parlak çiçek kokusu tatlı tatlılarla aynı yönde akar, hafif tatlılığı kremanın ağırlığını kaldırır. Tuzlu ve ağır yiyecekler gül kokusunu gömer, bu yüzden ayrı tadın.",
     "process": "Goncalar toplanır, kurutulur, sonra sıcak suda demlenir.",
     "ratioNote": "200 ml için 4 g",
     "rounds": "2 demleme",
     "steepBasis": "90 °C'de 2–3 dakika.",
-    "story": "Çin, çay için gül goncalarını uzun zamandır kurutur. Büyük goncalı ve derin kokulu Pingyin gülleri en iyisi sayılır."
+    "story": "Kazanlık Güller Vadisi, Şam gülleriyle dünya çapında ünlüdür. Kurutulup demlenen goncalar, zengin gül kokusunu olduğu gibi verir."
   },
   "herb-butterflypea": {
     "brewTip": "Birkaç damla limon suyu maviyi mora çevirir. İkinci demleme daha soluk olur.",

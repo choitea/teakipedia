@@ -5076,17 +5076,17 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "Pha trong ấm thủy tinh để ngắm những nụ hoa từ từ nở ra.",
     "flavor": "Hương hoa hồng đậm, vị ngọt nhẹ và dư vị cánh hoa mềm mại.",
     "keep": "Đậy kín, để nơi mát và khô.",
-    "keywords": "trà nụ hồng trà hoa hồng Bình Âm trà hoa",
+    "keywords": "trà nụ hồng trà hoa hồng Kazanlak Bulgaria trà hoa",
     "name": "Trà hoa hồng",
-    "oneLine": "Nụ hồng từ Bình Âm, Sơn Đông — pha những nụ hoa khô và hương hồng đậm sẽ nở ra cùng vị ngọt nhẹ.",
-    "origin": "Huyện Bình Âm ở Sơn Đông, Trung Quốc là vùng trồng hồng nổi tiếng; nụ hoa được phơi khô.",
+    "oneLine": "Nụ hồng từ Kazanlak, Bulgaria — pha những nụ hoa khô và hương hồng đậm sẽ nở ra cùng vị ngọt nhẹ.",
+    "origin": "Thung lũng Hoa Hồng quanh Kazanlak ở Bulgaria là vùng trồng hồng nổi tiếng nhất thế giới; nụ hoa được phơi khô.",
     "oxidation": "không lên men · không caffeine",
     "pairing": "Món tráng miệng dâu tây, bánh macaron và bánh nhẹ rất hợp. Hương hoa tươi sáng của nó chảy cùng hướng với các món tráng miệng ngọt, và vị ngọt nhẹ nâng đi sự nặng nề của kem. Món ăn mặn, nặng sẽ che mất hương hồng, nên hãy thưởng thức riêng.",
     "process": "Nụ hoa được hái, phơi khô, rồi ngâm trong nước nóng.",
     "ratioNote": "4 g cho 200 ml",
     "rounds": "2 lần pha",
     "steepBasis": "90 °C trong 2–3 phút.",
-    "story": "Trung Quốc từ lâu đã phơi khô nụ hồng để làm trà. Hồng Bình Âm, nụ to và hương đậm, được xem là loại thượng hạng nhất."
+    "story": "Thung lũng Hoa Hồng Kazanlak nổi tiếng thế giới với hoa hồng Damascus. Phơi khô rồi pha, nụ hoa cho hương hồng đậm nguyên vẹn."
   },
   "herb-butterflypea": {
     "brewTip": "Vài giọt nước cốt chanh sẽ biến màu xanh thành màu tím. Nước thứ hai sẽ nhạt hơn.",
