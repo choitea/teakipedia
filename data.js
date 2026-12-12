@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 517종을 26개 언어로 수록
+   · 계열 9종 · 품종 518종을 26개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28747,6 +28747,7 @@ window.TEAFaiData = (function () {
     "herb-grapefruit": ["none", 0, 0],
     "herb-greentangerine": ["none", 0, 0],
     "herb-gugija": ["none", 0, 0],
+    "herb-geranium": ["none", 0, 0],
     "herb-hibiscus": ["none", 0, 0],
     "herb-jerusalemartichoke": ["none", 0, 0],
     "herb-lavender": ["none", 0, 0],
@@ -44902,7 +44903,7 @@ window.TEAFaiData = (function () {
       "flavor": "머스캣·리치를 닮은 달콤한 꽃향과 맑은 단맛.",
       "pairing": "레몬 타르트나 과일 샐러드 같은 가벼운 디저트와 잘 어울립니다. 달콤한 꽃향이 상큼한 맛을 받쳐 주고, 스파클링 워터에 띄워도 좋습니다. 진한 크림 디저트와는 맑은 향이 묻히니 피하세요.",
       "brewTip": "끓는 물을 한 김 식혀 부으면 섬세한 향이 덜 날아갑니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "keep": "꽃은 빛과 습기에 향이 바라고 쉽게 부서지니 밀봉해 어두운 곳에 두고 눌러 담지 마세요. 식용으로 표시된 꽃만 쓰고, 잎·줄기와 익지 않은 열매는 먹지 마세요. 임신·수유 중이거나 약을 복용 중이면 전문가와 상담하세요.",
       "keywords": "엘더플라워 코디얼 elderflower 유럽 꽃차"
     },
     "en": {
@@ -44918,7 +44919,7 @@ window.TEAFaiData = (function () {
       "flavor": "Sweet floral notes like muscat grape and lychee over a clean sweetness.",
       "pairing": "Lovely with lemon tarts and fruit salads. Its sweet blossom lifts bright flavours, and it floats well in sparkling water. Avoid heavy cream desserts, which bury its clarity.",
       "brewTip": "Let boiling water sit a moment before pouring, to keep the delicate scent.",
-      "keep": "Sealed, in a cool, dry place.",
+      "keep": "The blossoms lose scent with light and moisture and crumble easily, so keep them sealed in the dark without packing them down. Use only flowers labeled for culinary use, and do not eat the leaves, stems or unripe berries. If pregnant, breastfeeding or taking medication, consult a professional.",
       "keywords": "elderflower cordial european flower tea caffeine free"
     },
     "zh-CN": {
@@ -44934,7 +44935,7 @@ window.TEAFaiData = (function () {
       "flavor": "麝香葡萄与荔枝般的甜花香，清澈的甜味。",
       "pairing": "与柠檬挞和水果沙拉等轻盈甜点很搭。甜花香托住清新味道，也可漂在气泡水上。避免浓奶油甜点，会掩盖它的清澈。",
       "brewTip": "沸水稍放一会儿再冲，细腻的香气不易散。",
-      "keep": "密封置于阴凉干燥处。",
+      "keep": "花朵遇光和潮气会失香，也容易碎，应密封放在暗处，不要压实。只用标明可食用的花，不要吃叶子、茎和未成熟的果实。怀孕、哺乳或服药期间请咨询专业人士。",
       "keywords": "接骨木花 elderflower 欧洲花茶 无咖啡因"
     },
     "zh-TW": {
@@ -44950,7 +44951,7 @@ window.TEAFaiData = (function () {
       "flavor": "麝香葡萄與荔枝般的甜花香，清澈的甜味。",
       "pairing": "與檸檬塔和水果沙拉等輕盈甜點很搭。甜花香托住清新味道，也可漂在氣泡水上。避免濃奶油甜點，會掩蓋它的清澈。",
       "brewTip": "沸水稍放一會兒再沖，細緻的香氣不易散。",
-      "keep": "密封置於陰涼乾燥處。",
+      "keep": "花朵遇光和潮氣會失香，也容易碎，應密封放在暗處，不要壓實。只用標明可食用的花，不要吃葉子、莖和未成熟的果實。懷孕、哺乳或服藥期間請諮詢專業人士。",
       "keywords": "接骨木花 elderflower 歐洲花茶 無咖啡因"
     },
     "originCountryCode": "uk"
@@ -49085,6 +49086,123 @@ window.TEAFaiData = (function () {
     "keep": "密封陰涼乾燥保存，開封後幾個月內喝完為好。",
     "keywords": "靜岡茶 富士 煎茶 日本三大名茶"
   }
+},
+{
+  "id": "herb-geranium",
+  "group": "everyday",
+  "kind": "tea",
+  "hanja": "香",
+  "sub": "Rose Geranium",
+  "alias": [
+    "제라늄잎차",
+    "로즈제라늄",
+    "향기제라늄",
+    "Geranium",
+    "香叶天竺葵"
+  ],
+  "hz": "香葉天竺葵",
+  "hs": "香叶天竺葵",
+  "rom": "Geranium",
+  "temp": 90,
+  "tempRange": "85~95℃",
+  "leaf": "2g",
+  "water": "200ml",
+  "steeps": [
+    300,
+    180
+  ],
+  "maxSteep": 2,
+  "oxidationValue": 0,
+  "traits": "t-afternoon t-night a-floral a-herb b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
+  "originCountry": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非"
+  },
+  "originCountryCode": "za",
+  "x": {
+    "ko": [
+      "식용으로 재배한 향기 제라늄(로즈제라늄 등)의 잎을 따 그늘에서 말려 씁니다. 잎을 비비면 장미를 닮은 향이 올라옵니다.",
+      "남아프리카가 원산인 향기 제라늄은 유럽으로 건너가 정원과 부엌의 허브가 됐습니다. 잎을 케이크 틀에 깔아 향을 입히거나, 설탕과 잼에 향을 더하는 데 써 왔습니다."
+    ],
+    "en": [
+      "Leaves of culinary scented geraniums, such as rose geranium, are picked and shade-dried. Rub a leaf and a rose-like scent rises.",
+      "Native to South Africa, scented geraniums travelled to Europe and became garden and kitchen herbs. The leaves line cake tins to perfume the crumb and scent sugar and jam."
+    ],
+    "zh-CN": [
+      "采摘食用香叶天竺葵（如玫瑰天竺葵）的叶子，阴干使用。揉搓叶子会散发玫瑰般的香气。",
+      "香叶天竺葵原产南非，传入欧洲后成为庭院与厨房的香草。叶子可垫在蛋糕模具里添香，也用来给糖和果酱增香。"
+    ],
+    "zh-TW": [
+      "採摘食用香葉天竺葵（如玫瑰天竺葵）的葉子，陰乾使用。揉搓葉子會散發玫瑰般的香氣。",
+      "香葉天竺葵原產南非，傳入歐洲後成為庭院與廚房的香草。葉子可墊在蛋糕模具裡添香，也用來給糖和果醬增香。"
+    ]
+  },
+  "ko": {
+    "name": "제라늄",
+    "oneLine": "잎을 비비면 장미 향이 오르는 향기 제라늄 잎차 — 장미·레몬·허브 향이 맑고 우아하게 번집니다.",
+    "oxidation": "무산화 · 카페인 없음",
+    "ratioNote": "200ml에 2g (잎 2~3장)",
+    "rounds": "2회",
+    "steepBasis": "90도에서 5분.",
+    "origin": "남아프리카 원산의 향기 제라늄(로즈제라늄 등)을 유럽 등지에서 재배합니다. 식용 잎을 말려 씁니다.",
+    "process": "식용으로 재배한 향기 제라늄(로즈제라늄 등)의 잎을 따 그늘에서 말려 씁니다. 잎을 비비면 장미를 닮은 향이 올라옵니다.",
+    "story": "남아프리카가 원산인 향기 제라늄은 유럽으로 건너가 정원과 부엌의 허브가 됐습니다. 잎을 케이크 틀에 깔아 향을 입히거나, 설탕과 잼에 향을 더하는 데 써 왔습니다.",
+    "flavor": "장미를 닮은 꽃향에 레몬과 허브의 청량함, 은은한 단맛.",
+    "pairing": "레몬 케이크, 스콘, 과일 타르트 같은 가벼운 디저트와 잘 어울립니다. 장미 향이 디저트의 단맛을 우아하게 받쳐 줍니다. 향신료가 강한 음식과는 섬세한 향이 부딪히니 피하세요.",
+    "brewTip": "너무 오래 우리면 풀 향이 강해지니 5분 안팎에서 건져 내세요. 홍차에 잎 한 장을 곁들이면 장미 향 홍차가 됩니다.",
+    "keep": "향이 날아가기 쉬우니 밀봉해 빛이 닿지 않는 서늘한 곳에 둡니다. 반드시 식용으로 표시된 잎을 고르고, 에센셜 오일은 마시지 마세요. 임신·수유 중이거나 약을 복용 중이면 전문가와 상담하세요.",
+    "keywords": "제라늄 제라늄잎차 로즈제라늄 향기제라늄 허브차 장미향"
+  },
+  "en": {
+    "name": "Geranium",
+    "oneLine": "A scented-geranium leaf tea whose rubbed leaves smell of roses — rose, lemon and herbs, clear and elegant.",
+    "oxidation": "None · caffeine-free",
+    "ratioNote": "2 g (2–3 leaves) to 200 ml",
+    "rounds": "2 infusions",
+    "steepBasis": "90 °C for 5 minutes.",
+    "origin": "Scented geraniums such as rose geranium, native to South Africa and grown in Europe and elsewhere. The edible leaves are dried.",
+    "process": "Leaves of culinary scented geraniums, such as rose geranium, are picked and shade-dried. Rub a leaf and a rose-like scent rises.",
+    "story": "Native to South Africa, scented geraniums travelled to Europe and became garden and kitchen herbs. The leaves line cake tins to perfume the crumb and scent sugar and jam.",
+    "flavor": "Rose-like floral notes with lemon and herbal freshness over a gentle sweetness.",
+    "pairing": "Lovely with lemon cake, scones and fruit tarts. The rose scent lifts sweet desserts elegantly. Avoid heavily spiced food, which clashes with its delicacy.",
+    "brewTip": "Take the leaves out after about 5 minutes or the green note grows. One leaf in black tea makes a rose-scented cup.",
+    "keep": "Seal away from light in a cool place, as the scent fades easily. Choose leaves labeled for culinary use, and never drink the essential oil. If pregnant, breastfeeding or taking medication, consult a professional.",
+    "keywords": "geranium rose geranium scented geranium herbal tea rose scent"
+  },
+  "zh-CN": {
+    "name": "香叶天竺葵茶",
+    "oneLine": "揉搓叶子便有玫瑰香的香叶天竺葵叶茶——玫瑰、柠檬与香草香清澈优雅。",
+    "oxidation": "不发酵 · 无咖啡因",
+    "ratioNote": "200毫升配2克（2~3片叶）",
+    "rounds": "2泡",
+    "steepBasis": "90度泡5分钟。",
+    "origin": "原产南非的香叶天竺葵（如玫瑰天竺葵）在欧洲等地栽培。用干燥的食用叶子。",
+    "process": "采摘食用香叶天竺葵（如玫瑰天竺葵）的叶子，阴干使用。揉搓叶子会散发玫瑰般的香气。",
+    "story": "香叶天竺葵原产南非，传入欧洲后成为庭院与厨房的香草。叶子可垫在蛋糕模具里添香，也用来给糖和果酱增香。",
+    "flavor": "玫瑰般的花香，带柠檬与香草的清新和淡淡甜味。",
+    "pairing": "与柠檬蛋糕、司康饼、水果挞等轻盈甜点很搭。玫瑰香优雅地托住甜味。避免香料味强的食物，会与细腻香气相冲。",
+    "brewTip": "泡太久草香会变重，5分钟左右取出。在红茶中加一片叶，就是玫瑰香红茶。",
+    "keep": "香气易散，应密封避光阴凉保存。务必选标明可食用的叶子，不要饮用精油。怀孕、哺乳或服药期间请咨询专业人士。",
+    "keywords": "香叶天竺葵 天竺葵 玫瑰天竺葵 花草茶 玫瑰香"
+  },
+  "zh-TW": {
+    "name": "香葉天竺葵茶",
+    "oneLine": "揉搓葉子便有玫瑰香的香葉天竺葵葉茶——玫瑰、檸檬與香草香清澈優雅。",
+    "oxidation": "不發酵 · 無咖啡因",
+    "ratioNote": "200毫升配2公克（2~3片葉）",
+    "rounds": "2泡",
+    "steepBasis": "90度泡5分鐘。",
+    "origin": "原產南非的香葉天竺葵（如玫瑰天竺葵）在歐洲等地栽培。用乾燥的食用葉子。",
+    "process": "採摘食用香葉天竺葵（如玫瑰天竺葵）的葉子，陰乾使用。揉搓葉子會散發玫瑰般的香氣。",
+    "story": "香葉天竺葵原產南非，傳入歐洲後成為庭院與廚房的香草。葉子可墊在蛋糕模具裡添香，也用來給糖和果醬增香。",
+    "flavor": "玫瑰般的花香，帶檸檬與香草的清新和淡淡甜味。",
+    "pairing": "與檸檬蛋糕、司康、水果塔等輕盈甜點很搭。玫瑰香優雅地托住甜味。避免香料味強的食物，會與細膩香氣相衝。",
+    "brewTip": "泡太久草香會變重，5分鐘左右取出。在紅茶中加一片葉，就是玫瑰香紅茶。",
+    "keep": "香氣易散，應密封避光陰涼保存。務必選標明可食用的葉子，不要飲用精油。懷孕、哺乳或服藥期間請諮詢專業人士。",
+    "keywords": "香葉天竺葵 天竺葵 玫瑰天竺葵 花草茶 玫瑰香"
+  }
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -49286,9 +49404,10 @@ window.TEAFaiData = (function () {
   "black-uttarakhand": "t-morning t-afternoon a-floral a-herb b-medium k-sweet r-clean s-hot p-dessert c-mid m-calm",
   "green-uji": "t-morning t-afternoon a-grass b-light k-sweet r-clean s-hot w-quick p-meal c-mid m-refresh",
   "green-shizuoka": "t-morning t-afternoon a-grass b-light k-sweet k-crisp r-clean s-hot w-quick p-meal c-mid m-refresh",
+  "herb-geranium": "t-afternoon t-night a-floral a-herb b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 517종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 518종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -49507,6 +49626,7 @@ window.TEAFaiData = (function () {
   "black-uttarakhand": {"f": "black-uttarakhand.jpg", "m": "family", "cr": "ArmouredCyborg", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Tea_Gardens,_Vijaypur.jpg"},
   "green-uji": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
   "green-shizuoka": {"f": "green-sencha.jpg", "m": "similar", "cr": "El mosati", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg"},
+  "herb-geranium": {"f": "herb-basil.jpg", "m": "similar", "cr": "etsy.com", "lic": "", "lu": "", "pg": "https://www.etsy.com/listing/1170102291/dried-basil-05oz-sweet-basil-dried-herbs"},
   "green-meitan-cuiya": {
     "f": "green-meitan-cuiya.jpg",
     "m": "family",
@@ -56576,6 +56696,15 @@ window.TEAFaiData = (function () {
     "yue": "日本",
     "ja": "日本",
     "code": "jp"
+  },
+  "herb-geranium": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非",
+    "yue": "南非",
+    "ja": "南アフリカ",
+    "code": "za"
   },
 };
   /* ── END generated: research ── */
