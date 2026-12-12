@@ -20927,7 +20927,36 @@ window.TEAFaiI18N = (function () {
     "sv": {"member.teahouseF3":"Ladda upp din butiks kartlistning, information och meny (3 profilfoto)","member.makerF3":"Upp till 5 profilfoton för din butik","upload.shopPhotosHint":"Lägg till upp till {n} foton på din butik","upload.shopPhotosMax":"Du kan välja upp till {n} foton","upload.shopPhotosHintOne":"Lägg till upp till {n} foton på din butik","upload.shopPhotosMaxOne":"Du kan välja upp till {n} foton"}
   };
   var YUE40 = {"member.teahouseF3":"上載自己舖頭地圖、資訊同菜單（代表相 3 張）","member.makerF3":"自己舖頭代表相最多 5 張","upload.shopPhotosHint":"舖頭相最多可以上傳{n}張","upload.shopPhotosMax":"相最多揀{n}張","upload.shopPhotosHintOne":"舖頭相最多可以上傳{n}張","upload.shopPhotosMaxOne":"相最多揀{n}張"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67];
+  /* ── 2026-12-12 V68: 파트너 메뉴 이름 → 멤버십 (CHOI). 메뉴·화면 제목·문서 제목 통일, 파트너 매장 목록 제목은 유지 ── */
+  var V68 = {
+    "ko": {"tab.partner":"멤버십","partner.title":"멤버십","partner.kicker":"Membership","title.partner":"멤버십 — 티키피디아"},
+    "en": {"tab.partner":"Membership","partner.title":"Membership","partner.kicker":"Membership","title.partner":"Membership — Teakipedia"},
+    "zh-CN": {"tab.partner":"会员","partner.title":"会员","partner.kicker":"Membership","title.partner":"会员 — 茶百科应用"},
+    "zh-TW": {"tab.partner":"會員","partner.title":"會員","partner.kicker":"Membership","title.partner":"會員 — 茶百科應用"},
+    "ja": {"tab.partner":"メンバーシップ","partner.title":"メンバーシップ","partner.kicker":"Membership","title.partner":"メンバーシップ — ティーキペディア"},
+    "hi": {"tab.partner":"सदस्यता","partner.title":"सदस्यता","partner.kicker":"Membership","title.partner":"सदस्यता — Teakipedia"},
+    "es": {"tab.partner":"Membresía","partner.title":"Membresía","partner.kicker":"Membership","title.partner":"Membresía — Teakipedia"},
+    "ar": {"tab.partner":"العضوية","partner.title":"العضوية","partner.kicker":"Membership","title.partner":"العضوية — Teakipedia"},
+    "fr": {"tab.partner":"Adhésion","partner.title":"Adhésion","partner.kicker":"Membership","title.partner":"Adhésion — Teakipedia"},
+    "ru": {"tab.partner":"Членство","partner.title":"Членство","partner.kicker":"Membership","title.partner":"Членство — Teakipedia"},
+    "ind": {"tab.partner":"Keanggotaan","partner.title":"Keanggotaan","partner.kicker":"Membership","title.partner":"Keanggotaan — Teakipedia"},
+    "de": {"tab.partner":"Mitgliedschaft","partner.title":"Mitgliedschaft","partner.kicker":"Membership","title.partner":"Mitgliedschaft — Teakipedia"},
+    "tur": {"tab.partner":"Üyelik","partner.title":"Üyelik","partner.kicker":"Membership","title.partner":"Üyelik — Teakipedia"},
+    "vi": {"tab.partner":"Hội viên","partner.title":"Hội viên","partner.kicker":"Membership","title.partner":"Hội viên — Teakipedia"},
+    "th": {"tab.partner":"สมาชิก","partner.title":"สมาชิก","partner.kicker":"Membership","title.partner":"สมาชิก — Teakipedia"},
+    "ms": {"tab.partner":"Keahlian","partner.title":"Keahlian","partner.kicker":"Membership","title.partner":"Keahlian — Teakipedia"},
+    "pt": {"tab.partner":"Assinatura","partner.title":"Assinatura","partner.kicker":"Membership","title.partner":"Assinatura — Teakipedia"},
+    "pl": {"tab.partner":"Członkostwo","partner.title":"Członkostwo","partner.kicker":"Membership","title.partner":"Członkostwo — Teakipedia"},
+    "nl": {"tab.partner":"Lidmaatschap","partner.title":"Lidmaatschap","partner.kicker":"Membership","title.partner":"Lidmaatschap — Teakipedia"},
+    "mn": {"tab.partner":"Гишүүнчлэл","partner.title":"Гишүүнчлэл","partner.kicker":"Membership","title.partner":"Гишүүнчлэл — Teakipedia"},
+    "my": {"tab.partner":"အဖွဲ့ဝင်ခြင်း","partner.title":"အဖွဲ့ဝင်ခြင်း","partner.kicker":"Membership","title.partner":"အဖွဲ့ဝင်ခြင်း — Teakipedia"},
+    "km": {"tab.partner":"សមាជិកភាព","partner.title":"សមាជិកភាព","partner.kicker":"Membership","title.partner":"សមាជិកភាព — Teakipedia"},
+    "da": {"tab.partner":"Medlemskab","partner.title":"Medlemskab","partner.kicker":"Membership","title.partner":"Medlemskab — Teakipedia"},
+    "fi": {"tab.partner":"Jäsenyys","partner.title":"Jäsenyys","partner.kicker":"Membership","title.partner":"Jäsenyys — Teakipedia"},
+    "sv": {"tab.partner":"Medlemskap","partner.title":"Medlemskap","partner.kicker":"Membership","title.partner":"Medlemskap — Teakipedia"}
+  };
+  var YUE41 = {"tab.partner":"會員","partner.title":"會員","partner.kicker":"Membership","title.partner":"會員 — 茶基百科"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -20981,6 +21010,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE38) merged[k] = YUE38[k];
       for (k in YUE39) merged[k] = YUE39[k];
       for (k in YUE40) merged[k] = YUE40[k];
+      for (k in YUE41) merged[k] = YUE41[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
