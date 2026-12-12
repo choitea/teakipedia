@@ -20956,7 +20956,36 @@ window.TEAFaiI18N = (function () {
     "sv": {"tab.partner":"Medlemskap","partner.title":"Medlemskap","partner.kicker":"Membership","title.partner":"Medlemskap — Teakipedia"}
   };
   var YUE41 = {"tab.partner":"會員","partner.title":"會員","partner.kicker":"Membership","title.partner":"會員 — 茶基百科"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68];
+  /* ── 2026-12-12 V69: 스마트렌즈 안내 — 잎차 데이터베이스와 스토어 양쪽에서 찾기 (CHOI) ── */
+  var V69 = {
+    "ko": {"lens.lead":"티백이나 차 상자를 찍으면 잎차 데이터베이스와 스토어에서 찾아드려요."},
+    "en": {"lens.lead":"Take a photo of a tea bag or tea box and we will look it up in the leaf-tea database and the store."},
+    "zh-CN": {"lens.lead":"拍下茶包或茶盒照片，我们会在叶茶数据库和商店中为您查找。"},
+    "zh-TW": {"lens.lead":"拍下茶包或茶盒照片，我們會在葉茶資料庫和商店中為您查找。"},
+    "ja": {"lens.lead":"ティーバッグやお茶の箱を撮影すると、葉茶データベースとストアから探します。"},
+    "hi": {"lens.lead":"टी बैग या चाय के डिब्बे की फ़ोटो लें, हम पत्ती-चाय डेटाबेस और स्टोर में खोजेंगे।"},
+    "es": {"lens.lead":"Haz una foto de una bolsita o caja de té y lo buscaremos en la base de datos de té en hoja y en la tienda."},
+    "ar": {"lens.lead":"التقط صورة لكيس الشاي أو علبة الشاي وسنبحث عنه في قاعدة بيانات شاي الأوراق وفي المتجر."},
+    "fr": {"lens.lead":"Photographiez un sachet ou une boîte de thé et nous le chercherons dans la base de données des thés en feuilles et dans la boutique."},
+    "ru": {"lens.lead":"Сфотографируйте чайный пакетик или коробку чая — мы найдём его в базе листового чая и в магазине."},
+    "ind": {"lens.lead":"Foto kantong teh atau kotak teh, kami akan mencarinya di database teh daun dan di toko."},
+    "de": {"lens.lead":"Fotografieren Sie einen Teebeutel oder eine Teeschachtel – wir suchen in der Blatttee-Datenbank und im Shop."},
+    "tur": {"lens.lead":"Bir çay poşeti veya çay kutusunun fotoğrafını çekin, yaprak çay veritabanında ve mağazada arayalım."},
+    "vi": {"lens.lead":"Chụp ảnh túi trà hoặc hộp trà, chúng tôi sẽ tìm trong cơ sở dữ liệu trà lá và cửa hàng."},
+    "th": {"lens.lead":"ถ่ายภาพถุงชาหรือกล่องชา เราจะค้นหาในฐานข้อมูลชาใบและในร้านค้า"},
+    "ms": {"lens.lead":"Ambil foto uncang teh atau kotak teh dan kami akan mencarinya dalam pangkalan data teh daun dan di kedai."},
+    "pt": {"lens.lead":"Fotografe um sachê ou caixa de chá e procuraremos no banco de dados de chás de folha e na loja."},
+    "pl": {"lens.lead":"Zrób zdjęcie torebki lub pudełka herbaty, a poszukamy jej w bazie herbat liściastych i w sklepie."},
+    "nl": {"lens.lead":"Maak een foto van een theezakje of theedoos en wij zoeken het op in de bladthee-database en in de winkel."},
+    "mn": {"lens.lead":"Цайны уут эсвэл цайны хайрцагны зураг аваарай, навчин цайны мэдээллийн сан болон дэлгүүрээс хайна."},
+    "my": {"lens.lead":"လက်ဖက်ရည်အိတ် သို့မဟုတ် လက်ဖက်ရည်ဘူးကို ဓာတ်ပုံရိုက်ပါ၊ အရွက်လက်ဖက်ရည် ဒေတာဘေ့စ်နှင့် ဆိုင်တွင် ရှာပေးပါမည်။"},
+    "km": {"lens.lead":"ថតរូបកញ្ចប់តែ ឬប្រអប់តែ ហើយយើងនឹងស្វែងរកក្នុងមូលដ្ឋានទិន្នន័យតែស្លឹក និងក្នុងហាង។"},
+    "da": {"lens.lead":"Tag et billede af en tepose eller teæske, så slår vi den op i bladte-databasen og i butikken."},
+    "fi": {"lens.lead":"Ota kuva teepussista tai teerasiasta, etsimme sen lehtiteetietokannasta ja kaupasta."},
+    "sv": {"lens.lead":"Ta en bild på en tepåse eller teask så slår vi upp den i bladte-databasen och i butiken."}
+  };
+  var YUE42 = {"lens.lead":"影低茶包或者茶盒，我哋會喺葉茶資料庫同商店幫你搵。"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -21011,6 +21040,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE39) merged[k] = YUE39[k];
       for (k in YUE40) merged[k] = YUE40[k];
       for (k in YUE41) merged[k] = YUE41[k];
+      for (k in YUE42) merged[k] = YUE42[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;
