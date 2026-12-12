@@ -7715,22 +7715,24 @@ h3 {
 }
 
 /* 차 백과 검색창 안 스마트렌즈 버튼 (2026-12-12) */
+/* 검색 입력칸이 최소 너비를 고집해 카메라 버튼을 밀어내지 않게 */
+.search-box input { min-width: 0; }
 .guide-lens-btn {
   flex: 0 0 auto;
-  width: 36px;
-  height: 36px;
-  margin-right: -6px;
+  width: 40px;
+  height: 40px;
+  margin-right: -8px;
   border: 0;
-  border-radius: 10px;
-  background: transparent;
-  color: var(--ink-soft);
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--paper);
   display: grid;
   place-items: center;
   cursor: pointer;
 }
-.guide-lens-btn svg { width: 20px; height: 20px; }
-.guide-lens-btn:hover { color: var(--ink); background: var(--paper); }
+.guide-lens-btn svg { width: 22px; height: 22px; }
+.guide-lens-btn:hover { background: var(--amber); color: #fffdf8; }
 .guide-lens-btn:active { transform: scale(0.96); }
-.guide-lens-btn[aria-expanded="true"] { color: var(--ink); background: var(--paper); }
+.guide-lens-btn[aria-expanded="true"] { background: var(--amber); color: #fffdf8; }
 #guideLensMount .lens-card { margin-bottom: 12px; }
 .lens-remaining { font-weight: 700; color: var(--ink-soft); }
