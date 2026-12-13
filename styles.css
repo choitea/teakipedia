@@ -7920,3 +7920,5 @@ h3 {
   gap: 6px;
 }
 .marks-count b { color: var(--ink); }
+.mark-n { font-size: 12px; font-weight: 700; opacity: 0.75; }
+.mark-n[hidden] { display: none; }

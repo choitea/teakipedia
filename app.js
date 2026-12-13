@@ -2205,6 +2205,8 @@
     });
     bindRecordControls(list);
     bindMarkControls(list);
+    if (markCountsLoaded) Object.keys(markCounts).forEach(paintMarkCounts);
+    else loadMarkCounts();
     /* 이 차의 시음 리뷰 → 커뮤니티에서 그 차 리뷰만 모아 보여 줍니다 */
     $$("[data-tea-reviews]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -2300,7 +2302,9 @@
       return '<button class="mark-btn' + (on ? " on" : "") + '" type="button" data-mark="' + kind +
         '" data-mark-tea="' + item.id + '" aria-pressed="' + on + '">' +
         '<span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
-        esc(t("marks." + kind)) + "</button>";
+        esc(t("marks." + kind)) +
+        '<span class="mark-n" data-mark-n="' + kind + '"' + (markCount(item.id, kind) ? "" : " hidden") + ">" +
+        (markCount(item.id, kind) || "") + "</span></button>";
     }).join("") + "</div>";
   }
   function markDotsHtml(item) {
@@ -2322,12 +2326,117 @@
         esc(t("marks." + kind)) + " <b>" + counts[kind] + "</b></span>";
     }).join("") + "</div>";
   }
+  /* 서버 익명 집계 — 다른 사람도 개수를 볼 수 있게 (2026-12-13).
+     기기 임의 ID만 보내고 개인 정보는 보내지 않습니다. 서버가 없거나
+     실패하면 기기 표시는 그대로 두고 다음 접속 때 다시 동기화합니다. */
+  var markCounts = {}; /* teaId -> {owned:n, wish:n, tried:n} */
+  var markCountsLoaded = false;
+  function deviceKey() {
+    var k = storeGet("teafai.device.v1", "");
+    if (!k || typeof k !== "string" || k.length < 16) {
+      k = "d" + Date.now().toString(36) + Math.random().toString(36).slice(2) +
+          Math.random().toString(36).slice(2);
+      storeSet("teafai.device.v1", k);
+    }
+    return k;
+  }
+  function markCount(id, kind) {
+    var c = markCounts[id];
+    return c && c[kind] ? c[kind] : 0;
+  }
+  function paintMarkCounts(id) {
+    $$('[data-mark-tea="' + id + '"]').forEach(function (btn) {
+      var kind = btn.getAttribute("data-mark");
+      var span = btn.querySelector("[data-mark-n]");
+      if (!span) return;
+      var n = markCount(id, kind);
+      span.textContent = n ? String(n) : "";
+      span.hidden = !n;
+    });
+  }
+  function supaMarks() {
+    var S = window.TeaFaiSupabase;
+    return S && S.isConfigured && S.isConfigured() && S.setTeaMark ? S : null;
+  }
+  function queueMarkSync(id, kind, on) {
+    var q = storeGet("teafai.marksSync.v1", []);
+    if (!Array.isArray(q)) q = [];
+    q = q.filter(function (e) { return !(e.id === id && e.kind === kind); });
+    q.push({ id: id, kind: kind, on: !!on });
+    storeSet("teafai.marksSync.v1", q.slice(-200));
+  }
+  function syncMark(id, kind, on) {
+    var S = supaMarks();
+    if (!S) { queueMarkSync(id, kind, on); return; }
+    S.setTeaMark(id, kind, deviceKey(), on).then(function (res) {
+      if (res && res.ok && res.data) {
+        markCounts[id] = res.data;
+        markCountsLoaded = true;
+        paintMarkCounts(id);
+        var q = storeGet("teafai.marksSync.v1", []);
+        if (Array.isArray(q)) {
+          storeSet("teafai.marksSync.v1", q.filter(function (e) {
+            return !(e.id === id && e.kind === kind && !!e.on === !!on);
+          }));
+        }
+      } else {
+        queueMarkSync(id, kind, on);
+      }
+    }).catch(function () { queueMarkSync(id, kind, on); });
+  }
+  function loadMarkCounts() {
+    var S = supaMarks();
+    if (!S || !S.fetchTeaMarkCounts) return;
+    S.fetchTeaMarkCounts().then(function (res) {
+      if (!res || !res.ok || !Array.isArray(res.data)) return;
+      markCounts = {};
+      res.data.forEach(function (row) {
+        if (!row || !row.tea_id) return;
+        if (!markCounts[row.tea_id]) markCounts[row.tea_id] = {};
+        markCounts[row.tea_id][row.mark] = Number(row.n || 0);
+      });
+      markCountsLoaded = true;
+      Object.keys(markCounts).forEach(paintMarkCounts);
+      flushMarkSync();
+    }).catch(function () {});
+  }
+  /* 못 보낸 토글과, 기능 도입 전에 기기에만 있던 표시를 서버에 올립니다 */
+  function flushMarkSync() {
+    var q = storeGet("teafai.marksSync.v1", []);
+    if (Array.isArray(q)) q.forEach(function (e) { syncMark(e.id, e.kind, e.on); });
+    if (!storeGet("teafai.marksSynced.v1", false)) {
+      var all = loadMarks();
+      var jobs = [];
+      Object.keys(all).forEach(function (id) {
+        MARK_KINDS.forEach(function (k) { if (all[id] && all[id][k]) jobs.push([id, k]); });
+      });
+      if (!jobs.length) { storeSet("teafai.marksSynced.v1", true); return; }
+      var S = supaMarks();
+      if (!S) return;
+      var left = jobs.length, failed = false;
+      jobs.forEach(function (job) {
+        S.setTeaMark(job[0], job[1], deviceKey(), true).then(function (res) {
+          if (res && res.ok && res.data) { markCounts[job[0]] = res.data; paintMarkCounts(job[0]); }
+          else failed = true;
+          if (--left === 0 && !failed) storeSet("teafai.marksSynced.v1", true);
+        }).catch(function () { failed = true; --left; });
+      });
+    }
+  }
+
   function bindMarkControls(root) {
     if (!root) return;
     $$("[data-mark]", root).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-mark-tea");
-        var on = toggleMark(id, btn.getAttribute("data-mark"));
+        var kind = btn.getAttribute("data-mark");
+        var on = toggleMark(id, kind);
+        if (markCountsLoaded) {
+          if (!markCounts[id]) markCounts[id] = {};
+          markCounts[id][kind] = Math.max(0, (markCounts[id][kind] || 0) + (on ? 1 : -1));
+          paintMarkCounts(id);
+        }
+        syncMark(id, kind, on);
         btn.classList.toggle("on", on);
         btn.setAttribute("aria-pressed", String(on));
         var card = btn.closest("[data-tea]");

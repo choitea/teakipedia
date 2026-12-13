@@ -536,6 +536,22 @@ window.TeaFaiSupabase = (function () {
     });
   }
 
+  /* ---------- 보유·위시리스트·마셔봄 익명 집계 ----------
+     기기 임의 ID만 보내고 서버는 해시로 저장합니다(supabase/tea_marks.sql).
+     표·함수가 아직 없으면 실패를 돌려주고 앱은 기기 기록으로 계속 동작합니다. */
+  function setTeaMark(teaId, mark, device, on) {
+    return request(
+      "POST",
+      "rpc/set_tea_mark",
+      { p_tea_id: String(teaId || ""), p_mark: String(mark || ""), p_device: String(device || ""), p_on: !!on },
+      null,
+      "return=representation"
+    );
+  }
+  function fetchTeaMarkCounts() {
+    return request("POST", "rpc/tea_mark_counts", {}, null, "return=representation");
+  }
+
   /* 화면에 현재 저장 위치를 알려 줄 문구용 */
   function mode() {
     return isConfigured() ? "server" : "local";
@@ -563,6 +579,8 @@ window.TeaFaiSupabase = (function () {
     uploadProductPhoto: uploadProductPhoto,
     uploadPostPhoto: uploadPostPhoto,
     postPhotoUrl: postPhotoUrl,
+    setTeaMark: setTeaMark,
+    fetchTeaMarkCounts: fetchTeaMarkCounts,
     checkAdminCode: checkAdminCode,
     adminDeletePost: adminDeletePost,
     postRow: postRow,
