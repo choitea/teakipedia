@@ -1466,6 +1466,8 @@ window.TEAFaiI18N = (function () {
       "shop.match": "내 취향 {n}개 일치",
       "shop.atTea": "이 차를 내는 찻집",
       "shop.atTeaSub": "파트너 티룸",
+      "shop.soldAt": "{name}에서 판매 중",
+      "shop.viewPartner": "파트너 카드 보기",
       "buy.title": "이 차, 집에서 마시려면",
       "buy.sub": "추천 찻잎·다구",
       "buy.priceNote": "판매처 기준가"
@@ -1499,6 +1501,8 @@ window.TEAFaiI18N = (function () {
       "shop.match": "{n} of your taste tags",
       "shop.atTea": "Tea rooms serving this tea",
       "shop.atTeaSub": "Partner tea rooms",
+      "shop.soldAt": "Sold at {name}",
+      "shop.viewPartner": "View partner card",
       "buy.title": "To brew this at home",
       "buy.sub": "Leaves & teaware",
       "buy.priceNote": "Seller's listed price"
@@ -1532,6 +1536,8 @@ window.TEAFaiI18N = (function () {
       "shop.match": "契合你的 {n} 个口味标签",
       "shop.atTea": "供应这款茶的茶室",
       "shop.atTeaSub": "合作茶室",
+      "shop.soldAt": "{name}有售",
+      "shop.viewPartner": "查看合作茶室",
       "buy.title": "想在家泡这一杯",
       "buy.sub": "推荐茶叶与茶具",
       "buy.priceNote": "卖家标价"
@@ -1565,6 +1571,8 @@ window.TEAFaiI18N = (function () {
       "shop.match": "契合你的 {n} 個口味標籤",
       "shop.atTea": "供應這款茶的茶室",
       "shop.atTeaSub": "合作茶室",
+      "shop.soldAt": "{name}有售",
+      "shop.viewPartner": "查看合作茶室",
       "buy.title": "想在家泡這一杯",
       "buy.sub": "推薦茶葉與茶具",
       "buy.priceNote": "賣家標價"
@@ -3925,6 +3933,8 @@ window.TEAFaiI18N = (function () {
     "shop.sub": "{n}店のパートナー",
     "shop.atTea": "このお茶が飲める店",
     "shop.atTeaSub": "パートナー茶館",
+    "shop.soldAt": "{name}で販売中",
+    "shop.viewPartner": "パートナーカードを見る",
     "shop.priceUnknown": "店頭表示",
     "shop.mapAria": "{name} の地図を開く",
     "shop.place": "店舗情報",

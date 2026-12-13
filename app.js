@@ -5968,17 +5968,25 @@
     bindShop(row);
   }
 
-  /* 이 차를 메뉴에 두는 파트너 티룸 */
+  /* 이 차를 메뉴에 두거나 판매하는 파트너 티룸.
+     대표메뉴 10종에 다 담기지 않는 판매 차종은 shops.json 의 teaIds 로 잇습니다. */
   function shopsForTea(teaId) {
     return (PARTNER.shops || []).filter(function (shop) {
-      return (shop.menus || []).some(function (m) {
-        return m.teaId === teaId;
-      });
+      return (
+        (shop.teaIds || []).indexOf(teaId) >= 0 ||
+        (shop.menus || []).some(function (m) {
+          return m.teaId === teaId;
+        })
+      );
     });
   }
 
+  function shopShortName(shop) {
+    return String(l10n(shop.name) || "").split(/\s*[(（]/)[0];
+  }
+
   function teaShopBlockHtml(teaId) {
-    /* 파트너 목록·지도는 로그인·결제 없이 누구나 봅니다(오픈 무료 기간) */
+    /* 대표 파트너 카드는 로그인·결제 없이 누구나 봅니다 */
     var list = shopsForTea(teaId);
     if (!list.length) return "";
     return (
@@ -5991,21 +5999,33 @@
       list
         .map(function (shop) {
           return (
-            '<a class="qrs-item" href="' +
-            esc(mapHref(shop)) +
-            '" target="_blank" rel="noopener"><b>' +
-            esc(l10n(shop.name)) +
+            '<button class="qrs-item" type="button" data-shop-open="' +
+            esc(shop.slug) +
+            '"><b>' +
+            esc(t("shop.soldAt", { name: shopShortName(shop) })) +
             "</b><span>" +
             esc(l10n(shop.region)) +
             " · " +
-            esc(t("shop.map")) +
-            "</span></a>"
+            esc(t("shop.viewPartner")) +
+            "</span></button>"
           );
         })
         .join("") +
       "</div>"
     );
   }
+
+  /* 차 상세의 판매 표시를 누르면 파트너 화면의 해당 매장 카드를 펼쳐 보여 줍니다 */
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest && e.target.closest("[data-shop-open]");
+    if (!btn) return;
+    cafeState.region = "all";
+    cafeState.q = "";
+    var input = $("#cafeSearchInput");
+    if (input) input.value = "";
+    pendingShopSlug = btn.getAttribute("data-shop-open");
+    go("partner");
+  });
 
   /* 제휴 상품 항목은 4개 언어 문구를 갖고 오므로 현재 언어로 풀어 씁니다 */
   function affItem(it) {

@@ -2577,11 +2577,15 @@ html[lang="zh-TW"] .quiz-q {
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
+  width: 100%;
   margin-top: 7px;
   padding: 9px 11px;
   border-radius: 12px;
   border: 1px solid var(--line);
   background: rgba(255, 253, 248, 0.9);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
 .qrs-item b {

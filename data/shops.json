@@ -7,6 +7,19 @@
    "slug": "hongkongtea-bulgwang",
    "country": "KR",
    "pinned": 2,
+   "teaIds": [
+    "oolong-tieguanyin",
+    "oolong-si-ji-chun",
+    "oolong-jasmine",
+    "oolong-jin-xuan",
+    "oolong-fenghuang-gaoshan",
+    "blend-peach-oolong",
+    "oolong-beauty",
+    "oolong-pouchong",
+    "white-shoumei",
+    "green-longjing",
+    "black-lapsang"
+   ],
    "photo": "images/shops/hongkongtea-front2.jpg",
    "photos": [
     "images/shops/hongkongtea-front2.jpg",
