@@ -2128,6 +2128,13 @@
       { id: "blend-jasmine", reason: "rel.family" },
       { id: "oolong-jin-xuan", reason: "rel.family" }
     ],
+    /* 봉황고산(대만 녹곡 봉황산) — 같은 봉황촌의 동정우롱, 대만 고산차 아리산·삼림계·리산 */
+    "oolong-fenghuang-gaoshan": [
+      { id: "oolong-dongding", reason: "rel.origin" },
+      { id: "oolong-alishan", reason: "rel.family" },
+      { id: "oolong-shanlinxi", reason: "rel.family" },
+      { id: "oolong-lishan", reason: "rel.family" }
+    ],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
     "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
   };
