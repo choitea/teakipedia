@@ -2189,7 +2189,7 @@
     /* 소청감·대홍감 — 귤 껍질 원료인 진피 */
     "dark-xiaoqinggan": [{ id: "herb-xinhui-chenpi", reason: "rel.ingredient" }],
     "dark-dahonggan": [{ id: "herb-xinhui-chenpi", reason: "rel.ingredient" }],
-    /* 얼그레이 — 블렌드의 상징 꽃잎 수레국화 */
+    /* 얼 그레이 — 블렌드의 상징 꽃잎 수레국화 */
     "blend-earlgrey": [{ id: "herb-cornflower", reason: "rel.ingredient" }],
     /* 센차 — 센차로 만드는 대표 산품 겐마이차 */
     "green-sencha": [{ id: "green-genmaicha", reason: "rel.family" }],
@@ -2264,7 +2264,7 @@
     { key: "rock", w: 55, test: function (x, s) { return x.group === "oolong" && /암차|岩茶|rock tea/i.test(s); } },
     { key: "anxi", w: 55, test: function (x, s) { return x.group === "oolong" && /안계|安溪|Anxi/.test(s); } },
     { key: "puer", w: 50, test: function (x, s) { return x.group === "dark" && /보이|普洱|pu-?er/i.test(s); } },
-    /* 흑차끼리 — 육보차·안화흑차도 보이차와 같은 후발효 계열로 잇습니다 */
+    /* 흑차끼리 — 육보차·안화 흑차도 보이차와 같은 후발효 계열로 잇습니다 */
     { key: "dark", w: 45, test: function (x, s) { return x.group === "dark"; } },
     { key: "smoked", w: 45, test: function (x, s) { return /훈연|연기 향|smoked|smoky/i.test(s); } },
     { key: "scented", w: 40, test: function (x, s) { return /가향|인향|착향|窨制|향 입히|scented/i.test(s); } },
@@ -2381,7 +2381,7 @@
       var s = [x.name, x.oneLine, x.origin, x.story, x.process].filter(Boolean).join(" ");
       methods[x.id] = REL_METHODS.filter(function (m) { return m.test(x, s); });
     });
-    /* 같은 가향·혼합 재료 — 얼그레이·레이디 그레이의 베르가못처럼
+    /* 같은 가향·혼합 재료 — 얼 그레이·레이디 그레이의 베르가못처럼
        제다 설명에 같은 재료가 나오면 친척으로 잇습니다. 향 비유가
        섞이지 않게 소개·제다 문장만 봅니다. */
     var REL_INGREDIENTS = ["베르가못", "자스민", "백란", "주란", "대대화", "계화",
@@ -2408,7 +2408,7 @@
       }
       sets[x.id] = Object.keys(found);
     });
-    /* 이름 속 낱말 — 레이디 그레이의 "그레이"가 얼그레이 안에 있는
+    /* 이름 속 낱말 — 레이디 그레이의 "그레이"가 얼 그레이 안에 있는
        것처럼, 이름 어느 자리에든 같은 낱말이 있으면 계열로 봅니다. */
     var nameWords = {};
     var wordFreq = {};
@@ -2478,7 +2478,7 @@
       else if (tokB && tokB.length >= 2 && !REL_GENERIC[tokB] && (idx.tokenFreq[tokB] || 0) <= 20 &&
                baseA.indexOf(tokB) === 0) add(45, "rel.family");
       if (!everyday) {
-        /* 이름 속 같은 낱말 — 얼그레이↔레이디 그레이의 "그레이" */
+        /* 이름 속 같은 낱말 — 얼 그레이↔레이디 그레이의 "그레이" */
         var sharedWord = (idx.nameWords[item.id] || []).some(function (w) {
           return (idx.wordFreq[w] || 0) <= 10 && baseB.indexOf(w) >= 0 && w !== baseA;
         }) || (idx.nameWords[x.id] || []).some(function (w) {
@@ -4263,7 +4263,7 @@
           ja: "洞庭碧螺春の旧名は嚇煞人香で、康熙帝の改名話が伝わります。" }
       },
       {
-        stem: { ko: "안길백차가 백차가 아니라 녹차인 까닭과 이름의 배경은?",
+        stem: { ko: "안길 백차가 백차가 아니라 녹차인 까닭과 이름의 배경은?",
           en: "Why is Anji Bai Cha a green tea, not a white tea, despite its name?",
           "zh-CN": "安吉白茶为什么是绿茶而非白茶,名字背景是什么?", "zh-TW": "安吉白茶為什麼是綠茶而非白茶,名字背景是什麼?",
           ja: "安吉白茶が白茶でなく緑茶である理由と名の背景は?" },
@@ -4287,7 +4287,7 @@
             ja: "宋代の白茶（団茶）の製法をそのまま受け継いだから" }
         ],
         answer: 0,
-        explain: { ko: "안길백차는 온도 민감형 백화 품종으로 만드는 녹차입니다. 이름의 '백'은 잎 색에서 왔습니다.",
+        explain: { ko: "안길 백차는 온도 민감형 백화 품종으로 만드는 녹차입니다. 이름의 '백'은 잎 색에서 왔습니다.",
           en: "Anji Bai Cha is a green tea from a temperature-sensitive whitening cultivar.",
           "zh-CN": "安吉白茶是用温度敏感型白化品种做的绿茶。", "zh-TW": "安吉白茶是用溫度敏感型白化品種做的綠茶。",
           ja: "安吉白茶は温度感受性の白化品種で作る緑茶です。" }
@@ -7180,7 +7180,7 @@
       type: "review",
       rating: 5,
       teaId: "blend-earlgrey",
-      teaName: "얼그레이",
+      teaName: "얼 그레이",
       nickname: "베르가못",
       yue: { teaName: "伯爵茶", nickname: "佛手柑", body: "96度沖3分鐘。加奶之前先飲一啖，佛手柑香即刻標上嚟。第二泡沖4分鐘就啱啱好。" },
       body: "96도에서 3분. 우유를 넣기 전에 한 모금 마셔 보니 베르가못이 확 올라옵니다. 두 번째 우리는 4분이 딱이었어요.",
@@ -7195,7 +7195,7 @@
       type: "bag",
       rating: 4,
       bagId: "twinings-earl-grey",
-      teaName: "트와이닝스 얼그레이",
+      teaName: "트와이닝스 얼 그레이",
       nickname: "주전자",
       yue: { teaName: "Twinings 伯爵茶", nickname: "茶壺", body: "公司茶水房日日飲嘅茶包。95度飲水機水沖3分鐘，香已經夠。加奶會有啲淋，我多數淨飲。" },
       body: "회사 탕비실에서 늘 마시는 티백. 95도 정수기 물에 3분 두면 향이 충분합니다. 우유를 넣으면 조금 눅눅해져서 저는 맨잔으로 마십니다.",

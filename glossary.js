@@ -811,7 +811,7 @@ window.TEAFaiGlossary = {
     "de": "Beduften"
    },
    "def": {
-    "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼그레이는 베르가못 향을 더합니다.",
+    "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼 그레이는 베르가못 향을 더합니다.",
     "en": "Giving tea the scent of flowers or fruit. Jasmine tea is layered with blossoms so the scent sinks in; Earl Grey is flavoured with bergamot.",
     "zh-CN": "给茶增添花香或果香。茉莉花茶是把花和叶层层相叠让香气渗入；伯爵茶则加入佛手柑调味。",
     "zh-TW": "為茶增添花香或果香。茉莉花茶是將茶葉與花朵層層交疊使香氣滲入；伯爵茶則是添加佛手柑香氣。",
@@ -2041,7 +2041,7 @@ window.TEAFaiGlossary = {
     "de": "Sieben-Sterne-Ofen"
    },
    "def": {
-    "ko": "안화흑차를 소나무 연기로 건조할 때 쓰는 전통 화로. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
+    "ko": "안화 흑차를 소나무 연기로 건조할 때 쓰는 전통 화로. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
     "en": "The traditional stove used to dry Anhua dark tea with pine smoke. Seven openings control the fire and smoke so the leaves take on a pine-smoke aroma (song yan xiang).",
     "zh-CN": "安化黑茶用松烟干燥时的传统灶。七个孔洞调节火与烟，让叶子带上松烟香。",
     "zh-TW": "安化黑茶用松煙乾燥時的傳統灶。七個孔洞調節火與煙，讓葉子帶上松煙香。",
