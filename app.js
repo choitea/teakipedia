@@ -2075,8 +2075,9 @@
      연관 차종 — 설명 밑에 이어서 읽을 차를 열거합니다.
      연결고리는 점수로 매깁니다: 설명 언급(교배 부모·자손, 재료·원료는
      문맥으로 가중) > 같은 제다 방식(CTC·무이 암차·안계 우롱·보이 등)
-     > 이름 계열 > 같은 산지 > 비슷한 향미. 무카페인은 실제 언급·이름
-     계열이 있을 때만 잇고, 기타(마테 계열 등)는 서로 이어 줍니다.
+     > 이름 계열 > 같은 산지 > 비슷한 향미. 잎차·블렌딩·기타는 가장
+     연관 깊은 딱 4개만 보여주고, 무카페인은 실제 언급·이름 계열이
+     있을 때만 잇습니다. 기타(마테 계열 등)는 서로 이어 줍니다.
      펼친 카드에서만 계산해 목록 렌더링을 무겁게 하지 않습니다.
      ============================================================ */
   var REL_GENERIC = {
@@ -2307,7 +2308,7 @@
     out.sort(function (a, b) {
       return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
     });
-    out = out.slice(0, 8);
+    out = out.slice(0, 4);
     /* 잎차·블렌딩은 파도타기가 끊기지 않게 최소 4개까지 잇습니다.
        산지 토큰이 겹치는 차(잭살↔하동 차들)를 먼저, 그다음 같은 계열
        (육보차↔보이차 같은 흑차)·같은 나라·비슷한 향미 순으로 채웁니다.
@@ -2355,6 +2356,20 @@
         return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
       });
       while (out.length < 4 && fill.length) out.push(fill.shift());
+      /* 그래도 모자라면 같은 분류, 그다음 전체에서 채워 딱 4개를 맞춥니다. */
+      if (out.length < 4) {
+        var rest = (D.teas || []).filter(function (x) {
+          return x.id !== item.id && !have[x.id] && x.group !== "everyday" &&
+            !out.some(function (r) { return r.tea.id === x.id; });
+        }).sort(function (a, b) {
+          var ga = a.group === item.group ? 0 : 1;
+          var gb = b.group === item.group ? 0 : 1;
+          return ga - gb || String(a.name).localeCompare(String(b.name));
+        });
+        while (out.length < 4 && rest.length) {
+          out.push({ tea: rest.shift(), score: 0, reason: "rel.family" });
+        }
+      }
     }
     return out;
   }

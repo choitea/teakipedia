@@ -1138,9 +1138,7 @@ a {
   gap: 8px;
   margin-top: 6px;
 }
-@media (min-width: 560px) {
-  .rel-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
+/* 딱 4개를 왼쪽 2개·오른쪽 2개로 */
 .rel-card {
   display: grid;
   grid-template-columns: 44px minmax(0, 1fr);
