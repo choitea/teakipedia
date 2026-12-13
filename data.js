@@ -13212,7 +13212,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "dark-xiaoqinggan",
-      group: "dark",
+      group: "blend",
       alias: ["소청감", "청귤 보이", "신회 소청감", "귤피 보이차"],
       h: "柑",
       hz: "小青柑",
@@ -25616,7 +25616,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "dark-dahonggan",
-      group: "dark",
+      group: "blend",
       alias: ["대홍감", "홍귤 보이차", "진피 보이", "감귤 숙차"],
       h: "柑",
       hz: "大紅柑",
