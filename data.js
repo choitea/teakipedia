@@ -33589,14 +33589,16 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "杜",
-    "sub": "Black Tea (Dooars)",
+    "sub": "Dooars Black Tea",
     "alias": [
       "두아르 홍차",
-      "두아르"
+      "두아르",
+      "Black Tea (Dooars)",
+      "Dooars Black Tea"
     ],
     "hz": "杜阿爾斯紅茶",
     "hs": "杜阿尔斯红茶",
-    "rom": "Black Tea (Dooars)",
+    "rom": "Dooars Black Tea",
     "temp": 95,
     "tempRange": "90~100℃",
     "leaf": "3g",
