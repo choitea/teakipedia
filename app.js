@@ -3605,21 +3605,26 @@
       );
     }
     var recs = recordsOfTea(item.id);
+    /* 기록이 없으면 제목만 홀로 남지 않게 섹션 자체를 비웁니다.
+       기록 추가는 버튼 묶음의 "이 차의 시음 기록 추가"로 그대로 들어갑니다. */
+    if (!recs.length) return "";
     return (
       "<h4>" + esc(t("records.title")) +
-      (recs.length ? " · " + esc(t("records.count", { n: recs.length })) : "") + "</h4>" +
+      " · " + esc(t("records.count", { n: recs.length })) + "</h4>" +
       recs.map(function (n) { return recordItemHtml(n, false); }).join("")
     );
   }
   function myRecordHtml(item) {
-    return '<div class="detail my-record" data-my-record="' + esc(item.id) + '">' +
-      myRecordInnerHtml(item) + "</div>";
+    var inner = myRecordInnerHtml(item);
+    return '<div class="detail my-record" data-my-record="' + esc(item.id) + '"' +
+      (inner ? "" : " hidden") + ">" + inner + "</div>";
   }
   function refreshMyRecord(teaId) {
     var sec = $('[data-my-record="' + teaId + '"]');
     var tea = D.byId(teaId);
     if (!sec || !tea || tea.id !== teaId) return;
     sec.innerHTML = myRecordInnerHtml(tea);
+    sec.hidden = !sec.innerHTML;
     bindRecordControls(sec);
   }
 
