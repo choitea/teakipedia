@@ -2132,7 +2132,7 @@
     /* 흑차끼리 — 육보차·안화흑차도 보이차와 같은 후발효 계열로 잇습니다 */
     { key: "dark", w: 45, test: function (x, s) { return x.group === "dark"; } },
     { key: "smoked", w: 45, test: function (x, s) { return /훈연|연기 향|smoked|smoky/i.test(s); } },
-    { key: "scented", w: 40, test: function (x, s) { return /가향|인향|窨制|향 입히|scented/i.test(s); } },
+    { key: "scented", w: 40, test: function (x, s) { return /가향|인향|착향|窨制|향 입히|scented/i.test(s); } },
     { key: "powder", w: 40, test: function (x, s) { return /말차|분말|가루차|matcha|powder/i.test(x.name + " " + (x.process || "")); } },
     { key: "pressed", w: 35, test: function (x, s) { return /병차|압착|긴압|pressed/i.test(s); } }
   ];
@@ -2246,9 +2246,47 @@
       var s = [x.name, x.oneLine, x.origin, x.story, x.process].filter(Boolean).join(" ");
       methods[x.id] = REL_METHODS.filter(function (m) { return m.test(x, s); });
     });
+    /* 같은 가향·혼합 재료 — 얼그레이·레이디 그레이의 베르가못처럼
+       제다 설명에 같은 재료가 나오면 친척으로 잇습니다. 향 비유가
+       섞이지 않게 소개·제다 문장만 봅니다. */
+    var REL_INGREDIENTS = ["베르가못", "자스민", "백란", "주란", "대대화", "계화",
+      "연꽃", "진피", "청귤", "홍귤", "찹쌀향", "나미향", "현미", "버터", "연유",
+      "수레국화", "장미꽃잎", "계피", "생강", "카다멈", "정향"];
+    var ingredients = {};
+    teas.forEach(function (x) {
+      var s = [x.oneLine, x.process].filter(Boolean).join(" ");
+      ingredients[x.id] = REL_INGREDIENTS.filter(function (w) { return s.indexOf(w) >= 0; });
+    });
+    /* 명차 묶음 — "안계 4대 명차", "무이 4대 명총", "세계 3대 홍차"처럼
+       설명에 같은 묶음 표현이 나오면 그 묶음끼리 잇습니다.
+       "세계 3대 홍차 수출국" 같은 우연한 표현은 제외합니다. */
+    var sets = {};
+    teas.forEach(function (x) {
+      var text = relText(x);
+      var found = {};
+      var re = /([가-힣]{2,4})\s*(3|4|10)대\s*(명차|명총|공부홍차|공부|홍차)(?!\s*수출)/g;
+      var m;
+      while ((m = re.exec(text))) {
+        if (/[0-9]/.test(text.charAt(m.index - 1))) continue;
+        found[m[1] + m[2] + "대" + m[3]] = 1;
+      }
+      sets[x.id] = Object.keys(found);
+    });
+    /* 이름 속 낱말 — 레이디 그레이의 "그레이"가 얼그레이 안에 있는
+       것처럼, 이름 어느 자리에든 같은 낱말이 있으면 계열로 봅니다. */
+    var nameWords = {};
+    var wordFreq = {};
+    teas.forEach(function (x) {
+      var words = relBaseName(x.name).split(/\s+/).filter(function (w) {
+        return w.length >= 2 && !REL_GENERIC[w];
+      });
+      nameWords[x.id] = words;
+      words.forEach(function (w) { wordFreq[w] = (wordFreq[w] || 0) + 1; });
+    });
     var index = {
       mentions: mentions, firstToken: firstToken, tokenFreq: tokenFreq,
-      originTokens: originTokens, originFreq: originFreq, methods: methods
+      originTokens: originTokens, originFreq: originFreq, methods: methods,
+      ingredients: ingredients, sets: sets, nameWords: nameWords, wordFreq: wordFreq
     };
     relIndexCache = { lang: lang, index: index };
     return index;
@@ -2298,6 +2336,23 @@
       else if (tokB && tokB.length >= 2 && !REL_GENERIC[tokB] && (idx.tokenFreq[tokB] || 0) <= 20 &&
                baseA.indexOf(tokB) === 0) add(45, "rel.family");
       if (!everyday) {
+        /* 이름 속 같은 낱말 — 얼그레이↔레이디 그레이의 "그레이" */
+        var sharedWord = (idx.nameWords[item.id] || []).some(function (w) {
+          return (idx.wordFreq[w] || 0) <= 10 && baseB.indexOf(w) >= 0 && w !== baseA;
+        }) || (idx.nameWords[x.id] || []).some(function (w) {
+          return (idx.wordFreq[w] || 0) <= 10 && baseA.indexOf(w) >= 0 && w !== baseB;
+        });
+        if (sharedWord) add(50, "rel.family");
+        /* 같은 가향·혼합 재료 — 베르가못, 자스민, 진피 등 */
+        var sharedIng = (idx.ingredients[item.id] || []).filter(function (w) {
+          return (idx.ingredients[x.id] || []).indexOf(w) >= 0;
+        });
+        if (sharedIng.length) add(45, "rel.ingredient");
+        /* 명차 묶음 — 안계 4대 명차, 무이 4대 명총 등 */
+        var sharedSet = (idx.sets[item.id] || []).some(function (k) {
+          return (idx.sets[x.id] || []).indexOf(k) >= 0;
+        });
+        if (sharedSet) add(80, "rel.set");
         /* 같은 제다 방식 — CTC끼리, 무이 암차끼리, 안계 우롱끼리 */
         var mine = idx.methods[item.id] || [];
         var theirs = idx.methods[x.id] || [];
