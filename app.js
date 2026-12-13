@@ -8908,7 +8908,7 @@
       var ic = document.createElement("span");
       ic.className = "font-row-ic";
       ic.style.fontSize = mode.glyph + "px";
-      ic.textContent = "가";
+      ic.textContent = "A";
       ic.setAttribute("aria-hidden", "true");
       var span = document.createElement("span");
       span.textContent = t(mode.key);
