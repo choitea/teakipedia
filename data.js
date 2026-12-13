@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 540종을 27개 언어로 수록
+   · 계열 9종 · 품종 541종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28621,6 +28621,7 @@ window.TEAFaiData = (function () {
     "dark-shou": ["mid", 30, 50],
     "dark-tianjian": ["high", 35, 60],
     "dark-tibetan": ["high", 35, 60],
+    "blend-suutei": ["high", 35, 60],
     "fruit-daechu": ["none", 0, 0],
     "fruit-omija": ["none", 0, 0],
     "fruit-yuja": ["none", 0, 0],
@@ -34316,12 +34317,12 @@ window.TEAFaiData = (function () {
       "steepBasis": "100도에서 10분 이상 끓여 농축한 뒤 버터와 소금을 넣고 섞습니다.",
       "origin": "티베트·청해·사천 서부. 압착 흑차(강전차 등)를 씁니다.",
       "process": "압착 흑차를 오래 끓여 농축 → 버터·소금과 함께 젓기.",
-      "story": "고지대에서 수분·열량·염분을 한 번에 얻기 위한 방식으로 자리 잡았습니다.",
+      "story": "고지대에서 수분·열량·염분을 한 번에 얻기 위한 방식으로 자리 잡았습니다. 몽골의 수테차와 닮았지만, 수유차는 티베트에서 야크 버터와 소금을 젓는 쪽이고 수테차는 몽골에서 우유와 소금을 끓이는 쪽입니다.",
       "flavor": "버터의 고소함과 소금기, 흑차의 흙 향. 처음엔 낯설지만 몸이 데워집니다.",
       "pairing": "참파(볶은 보릿가루), 말린 육류, 아침 식사, 짭짤한 치즈가 어울립니다. 버터의 고소함과 소금기, 흑차의 흙 향이 고소한 보릿가루와 육류의 풍미를 한 끼 식사처럼 든든하게 이어 줍니다. 단 디저트와는 짠맛의 결이 맞지 않습니다.",
       "brewTip": "차를 진하게 끓이는 것이 핵심입니다. 버터는 무염을 씁니다.",
       "keep": "농축액은 냉장 보관하고 데워 마십니다.",
-      "keywords": "수유차 쑤유차 버터차 티베트 장차 흑차"
+      "keywords": "수유차 쑤유차 버터차 티베트 장차 흑차 수테차"
     },
     "en": {
       "name": "Tibetan Butter Tea",
@@ -34372,6 +34373,121 @@ window.TEAFaiData = (function () {
       "keywords": "酥油茶 藏茶 磚茶 西藏"
     },
     "originCountryCode": "cn"
+  },
+  {
+    "id": "blend-suutei",
+    "group": "blend",
+    "kind": "tea",
+    "hanja": "蒙",
+    "sub": "Suutei Tsai · сүүтэй цай",
+    "alias": [
+      "몽골 우유차",
+      "몽골 밀크차",
+      "소금 우유차",
+      "수테 차이"
+    ],
+    "hz": "蒙古奶茶",
+    "hs": "蒙古奶茶",
+    "rom": "Suutei Tsai",
+    "temp": 100,
+    "tempRange": "100℃",
+    "leaf": "8g",
+    "water": "1000ml",
+    "steeps": [
+      600
+    ],
+    "maxSteep": 1,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot s-milk p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "몽골",
+      "en": "Mongolia",
+      "zh-CN": "蒙古",
+      "zh-TW": "蒙古"
+    },
+    "x": {
+      "ko": [
+        "몽골의 일상 차입니다. 굵게 부순 벽돌차(복전차·청전차 같은 압축 흑차)를 물과 우유에 끓이고 소금으로 간을 하며, 때로 버터나 볶은 기장을 더합니다.",
+        "티베트의 수유차와 닮았지만 다릅니다. 수유차는 야크 버터를 젓는 쪽이고, 수테차는 우유를 끓이는 쪽입니다."
+      ],
+      "en": [
+        "Mongolia's everyday tea: coarsely broken brick tea (pressed dark tea such as fu zhuan or qing zhuan) boiled with water and milk, seasoned with salt, sometimes with butter or toasted millet.",
+        "It resembles Tibet's butter tea but differs: Tibetan tea is churned with yak butter, while suutei tsai is boiled with milk."
+      ],
+      "zh-CN": [
+        "蒙古日常茶：将粗碎的砖茶（茯砖、青砖等紧压黑茶）与水和牛奶同煮，加盐调味，有时再加黄油或炒小米。",
+        "与西藏酥油茶相似却不同：酥油茶以牦牛酥油打制，蒙古奶茶则以牛奶煮制。"
+      ],
+      "zh-TW": [
+        "蒙古日常茶：將粗碎的磚茶（茯磚、青磚等緊壓黑茶）與水和牛奶同煮，加鹽調味，有時再加奶油或炒小米。",
+        "與西藏酥油茶相似卻不同：酥油茶以氂牛酥油打製，蒙古奶茶則以牛奶煮製。"
+      ]
+    },
+    "ko": {
+      "name": "수테차",
+      "oneLine": "벽돌차를 우유와 소금에 끓이는 몽골의 일상 차 — 짭짤한 우유의 고소함과 흑차의 흙 향이 초원의 한 끼처럼 든든합니다.",
+      "oxidation": "후발효",
+      "ratioNote": "물·우유 1L에 벽돌차 8g, 소금은 취향껏",
+      "rounds": "1회 (냄비로 끓여 나눠 마심)",
+      "steepBasis": "100도에서 벽돌차를 먼저 끓여 진하게 우린 뒤 우유를 붓고 소금으로 간해 다시 끓입니다. 국자를 들어 올렸다 부으며 거품을 내는 것이 몽골식입니다.",
+      "origin": "몽골 초원 전역. 차 재료는 전통적으로 복전차·청전차 같은 압축 흑차(벽돌차)입니다.",
+      "process": "벽돌차를 굵게 부수어 끓이기 → 우유와 소금 넣고 끓이기 → 국자로 퍼 올리며 거품 내기. 때로 버터·볶은 기장을 더합니다.",
+      "story": "차가 귀하던 시절 벽돌차는 몽골에서 화폐로도 통용됐고, 19세기에는 벽돌차 한 장이 양 한 마리 값에 이르렀다고 전합니다. 손님에게 수테차를 내는 일은 게르의 환대 그 자체입니다.",
+      "flavor": "소금기가 도는 우유의 고소함, 벽돌차의 흙·곡물 향. 달지 않고 짭짤해 처음엔 수프처럼 느껴집니다.",
+      "pairing": "호쇼르(튀김 만두), 보르츠그(튀긴 빵), 말린 유제품 아롤, 삶은 고기가 어울립니다. 짭짤한 우유의 고소함이 기름진 음식과 만나 초원의 식사를 완성합니다. 단 디저트와는 짠맛의 결이 맞지 않습니다.",
+      "brewTip": "차를 먼저 진하게 끓이는 것이 핵심입니다. 우유는 끓어오르기 직전까지만 데우고, 소금은 조금씩 넣어 간을 봅니다.",
+      "keep": "벽돌차는 건조하게 보관합니다. 끓인 수테차는 그날 안에 마시는 것이 좋습니다. 구매할 때는 복전차·청전차 같은 압축 흑차를 고르세요.",
+      "keywords": "수테차 몽골 우유차 소금차 벽돌차 복전차 청전차 수유차 Suutei Tsai"
+    },
+    "en": {
+      "name": "Suutei Tsai",
+      "oneLine": "Mongolia's everyday salted milk tea, brick tea boiled with milk and salt — savoury dairy richness over dark earth, as filling as a meal on the steppe.",
+      "oxidation": "post-fermented",
+      "ratioNote": "8 g brick tea to 1 L water and milk; salt to taste",
+      "rounds": "1 pot, shared",
+      "steepBasis": "Boil the brick tea strong first, then add milk, season with salt and bring back to the boil, ladling it up and pouring it back to raise a foam, Mongolian style.",
+      "origin": "The Mongolian steppe; the tea is traditionally pressed dark brick tea such as fu zhuan or qing zhuan.",
+      "process": "Brick tea broken coarse and boiled, then milk and salt added and boiled again, ladled to foam; sometimes butter or toasted millet is added.",
+      "story": "When tea was precious, brick tea circulated as currency in Mongolia; in the 19th century a single brick could be worth a sheep. Serving suutei tsai to a guest is the ger's hospitality itself.",
+      "flavor": "Salty milk richness over the earth and grain of brick tea; unsweetened and savoury, soup-like at first.",
+      "pairing": "Khuushuur (fried meat pastries), boortsog (fried bread), dried curds (aaruul) and boiled meat pair well; salty dairy richness meets fatty food to complete a steppe meal. Sweet desserts clash with its saltiness.",
+      "brewTip": "Boil the tea strong first; heat the milk just short of boiling over, and add salt little by little.",
+      "keep": "Keep brick tea dry; drink the brewed tea the same day. Buy pressed dark tea such as fu zhuan or qing zhuan.",
+      "keywords": "suutei tsai Mongolian milk tea salted brick tea fu zhuan qing zhuan"
+    },
+    "zh-CN": {
+      "name": "蒙古奶茶",
+      "oneLine": "砖茶与牛奶、盐同煮的蒙古日常茶——咸香的奶味压着黑茶的土香，如草原上的一餐般扎实。",
+      "oxidation": "后发酵",
+      "ratioNote": "水与牛奶1升配砖茶8克，盐随口味",
+      "rounds": "煮1锅，分饮",
+      "steepBasis": "先把砖茶煮浓，再倒入牛奶、加盐调味重新煮开，用勺扬起再倒回打出泡沫，这是蒙古式做法。",
+      "origin": "蒙古草原各地；茶料传统上用茯砖、青砖等紧压黑茶（砖茶）。",
+      "process": "砖茶粗碎煮制 → 加牛奶与盐同煮 → 扬勺起沫；有时加黄油或炒小米。",
+      "story": "茶贵之时，砖茶在蒙古曾作货币流通，19世纪一块砖茶可值一只羊。以奶茶待客，是蒙古包里迎客的礼数本身。",
+      "flavor": "咸香的奶味与砖茶的土香、谷香；不甜而咸，初尝如汤。",
+      "pairing": "蒙古炸肉饼、炸面食、奶干与煮肉相配；咸香奶味与油脂食物相遇，成全草原的一餐。甜点与它的咸味冲突。",
+      "brewTip": "关键在先把茶煮浓；牛奶加热至将沸未沸，盐要少量多次。",
+      "keep": "砖茶干燥保存；煮好的奶茶当天饮用。选购茯砖、青砖等紧压黑茶。",
+      "keywords": "蒙古奶茶 咸奶茶 砖茶 茯砖 青砖 酥油茶"
+    },
+    "zh-TW": {
+      "name": "蒙古奶茶",
+      "oneLine": "磚茶與牛奶、鹽同煮的蒙古日常茶——鹹香的奶味壓著黑茶的土香，如草原上的一餐般扎實。",
+      "oxidation": "後發酵",
+      "ratioNote": "水與牛奶1公升配磚茶8克，鹽隨口味",
+      "rounds": "煮1鍋，分飲",
+      "steepBasis": "先把磚茶煮濃，再倒入牛奶、加鹽調味重新煮開，用勺揚起再倒回打出泡沫，這是蒙古式做法。",
+      "origin": "蒙古草原各地；茶料傳統上用茯磚、青磚等緊壓黑茶（磚茶）。",
+      "process": "磚茶粗碎煮製 → 加牛奶與鹽同煮 → 揚勺起沫；有時加奶油或炒小米。",
+      "story": "茶貴之時，磚茶在蒙古曾作貨幣流通，19世紀一塊磚茶可值一隻羊。以奶茶待客，是蒙古包裡迎客的禮數本身。",
+      "flavor": "鹹香的奶味與磚茶的土香、穀香；不甜而鹹，初嘗如湯。",
+      "pairing": "蒙古炸肉餅、炸麵食、奶乾與煮肉相配；鹹香奶味與油脂食物相遇，成全草原的一餐。甜點與它的鹹味衝突。",
+      "brewTip": "關鍵在先把茶煮濃；牛奶加熱至將沸未沸，鹽要少量多次。",
+      "keep": "磚茶乾燥保存；煮好的奶茶當天飲用。選購茯磚、青磚等緊壓黑茶。",
+      "keywords": "蒙古奶茶 鹹奶茶 磚茶 茯磚 青磚 酥油茶"
+    },
+    "originCountryCode": "mn"
   },
   {
     "id": "dark-laoqingzhuan",
@@ -51973,6 +52089,7 @@ window.TEAFaiData = (function () {
   "dark-qianliang": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-kangzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot s-milk w-gongfu p-meal c-high m-cozy",
   "dark-tibetan": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot p-meal c-high m-energy",
+  "blend-suutei": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot s-milk p-meal c-high m-energy",
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
@@ -52072,7 +52189,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 540종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 541종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -54253,6 +54370,14 @@ window.TEAFaiData = (function () {
   "dark-tibetan": {
     "f": "dark-tibetan.jpg",
     "m": "family",
+    "cr": "Jason Fasi.",
+    "lic": "CC BY-SA 2.5",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+    "pg": "https://commons.wikimedia.org/wiki/File:Fang_cha.jpg"
+  },
+  "blend-suutei": {
+    "f": "dark-tibetan.jpg",
+    "m": "similar",
     "cr": "Jason Fasi.",
     "lic": "CC BY-SA 2.5",
     "lu": "https://creativecommons.org/licenses/by-sa/2.5",
@@ -58675,6 +58800,15 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
+  },
+  "blend-suutei": {
+    "ko": "몽골",
+    "en": "Mongolia",
+    "zh-CN": "蒙古",
+    "zh-TW": "蒙古",
+    "yue": "蒙古",
+    "ja": "モンゴル",
+    "code": "mn"
   },
   "dark-laoqingzhuan": {
     "ko": "중국",
