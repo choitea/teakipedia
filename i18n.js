@@ -22514,6 +22514,7 @@ window.TEAFaiI18N = (function () {
     setDocumentLang: setDocumentLang,
     mountSwitcher: mountSwitcher,
     mountPicker: mountPicker,
+    flagSrc: flagSrc,
     fmtDate: fmtDate,
     fmtDateTime: fmtDateTime,
     fmtDuration: fmtDuration

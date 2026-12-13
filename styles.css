@@ -6432,22 +6432,25 @@ h3 {
   display: inline-flex;
   margin-left: auto;
   align-items: center;
-  gap: 6px;
-  padding: 7px 11px;
+  justify-content: center;
+  width: 42px;
+  height: 34px;
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.65);
   color: var(--ink);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
   cursor: pointer;
   flex: none;
 }
 
-.lang-open svg {
+.lang-open-flag {
   display: block;
-  color: var(--ink-soft);
+  width: 24px;
+  height: 16px;
+  border-radius: 3px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
 }
 
 /* 화면 모드 버튼 (언어 버튼 왼쪽의 해·달 아이콘) */

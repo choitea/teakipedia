@@ -8946,8 +8946,16 @@
     L.mountPicker($("#langPickerList"), lang, pickLang);
     renderThemeRows();
     renderFontRows();
-    var lbl = $("#langOpenLabel");
-    if (lbl) lbl.textContent = L.LABEL[lang] || lang;
+    /* 상단 언어 버튼은 글자 대신 현재 언어의 국기만 보여 줍니다.
+       언어명은 접근성 라벨과 title 에 남깁니다. */
+    var flagImg = $("#langOpenFlag");
+    if (flagImg && L.flagSrc) flagImg.src = L.flagSrc(lang);
+    var langBtn = $("#langOpen");
+    if (langBtn) {
+      var langName = (L.FULL_LABEL && L.FULL_LABEL[lang]) || L.LABEL[lang] || lang;
+      langBtn.setAttribute("aria-label", t("a11y.lang") + ": " + langName);
+      langBtn.title = langName;
+    }
   }
 
   function setLang(next) {
