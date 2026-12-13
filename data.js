@@ -3615,7 +3615,7 @@ window.TEAFaiData = (function () {
       hs: "金萱",
       rom: "Jin Xuan",
       sub: "Jin Xuan",
-      alias: ["밀키 우롱"],
+      alias: ["밀키 우롱", "금백합", "金百合", "대차 12호", "台茶12號"],
       temp: 90,
       tempRange: "85~95℃",
       leaf: "4g",
