@@ -593,6 +593,10 @@
     var key = lang() === "yue" ? "yue" : lang();
     var out = obj[key];
     if (!out && key === "yue") out = obj["zh-TW"];
+    if (out && window.TEAFaiI18N) {
+      if (lang() === "yue") return window.TEAFaiI18N.toCantonese(out);
+      if (lang() === "zh-TW") return window.TEAFaiI18N.toTraditional(out);
+    }
     return out || obj.en || obj.ko || "";
   }
 

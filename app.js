@@ -360,10 +360,25 @@
      ============================================================ */
   var cultureOpenId = null;
 
+  /* 번체·광동어 화면에서 간체/번체 문어체로 내려온 문구를 맞춥니다.
+     광동어는 구어체(嘅·唔·係·冇·啲·咗 등)까지 바꿉니다. */
+  function hanConv(str) {
+    if (typeof str !== "string" || !str || !L) return str;
+    if (lang === "yue") return L.toCantonese(str);
+    if (lang === "zh-TW") return L.toTraditional(str);
+    return str;
+  }
+  function hanConvBody(body) {
+    if (!body || (lang !== "yue" && lang !== "zh-TW")) return body;
+    var out = {};
+    for (var k in body) out[k] = hanConv(body[k]);
+    return out;
+  }
+
   function cultureField(obj) {
     if (!obj) return "";
-    if (obj[lang]) return obj[lang];
-    if (lang === "yue" && obj["zh-TW"]) return obj["zh-TW"];
+    if (obj[lang]) return hanConv(obj[lang]);
+    if (lang === "yue" && obj["zh-TW"]) return hanConv(obj["zh-TW"]);
     return lang === "ko" ? obj.ko || obj.en || "" : obj.en || obj.ko || "";
   }
 
@@ -483,7 +498,7 @@
         "</p>";
       var photos = art.photos || {};
       body.forEach(function (sec, idx) {
-        html += '<div class="culture-sec"><h3>' + esc(sec.h || "") + "</h3>";
+        html += '<div class="culture-sec"><h3>' + esc(hanConv(sec.h || "")) + "</h3>";
         var ph = photos[idx];
         if (ph) {
           html +=
@@ -494,7 +509,7 @@
         }
         var ps = Array.isArray(sec.p) ? sec.p : [sec.p];
         ps.forEach(function (p) {
-          html += "<p>" + esc(p || "") + "</p>";
+          html += "<p>" + esc(hanConv(p || "")) + "</p>";
         });
         html += "</div>";
       });
@@ -634,7 +649,10 @@
   }
   function glossField(obj) {
     if (!obj) return "";
-    return obj[lang] || (lang === "yue" ? obj["zh-TW"] : null) || obj.en || obj.ko || "";
+    var out = obj[lang] || (lang === "yue" ? obj["zh-TW"] : null) || obj.en || obj.ko || "";
+    /* 용어명·퀴즈 문구도 광동어 구어체/번체로 맞춥니다(간체 폴백 방지) */
+    if (obj[lang] || (lang === "yue" && obj["zh-TW"])) return hanConv(out);
+    return out;
   }
   function glossName(term) {
     return glossField(term.name);
@@ -2108,8 +2126,10 @@
   }
   function readingFor(item) {
     if (lang === "ko") return readingBody(item, "ko");
-    if (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") {
-      return readingBody(item, "zh-CN") || readingBody(item, "en");
+    if (lang === "zh-CN") return readingBody(item, "zh-CN") || readingBody(item, "en");
+    /* 번체·광동어는 간체 읽을거리를 번체/광동어 구어체로 바꿔 보여 줍니다 */
+    if (lang === "zh-TW" || lang === "yue") {
+      return hanConvBody(readingBody(item, "zh-CN")) || readingBody(item, "en");
     }
     return readingBody(item, "en");
   }
@@ -2118,7 +2138,8 @@
   function readingExact(item) {
     if (lang === "ko") return readingBody(item, "ko");
     if (lang === "en") return readingBody(item, "en");
-    if (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") return readingBody(item, "zh-CN");
+    if (lang === "zh-CN") return readingBody(item, "zh-CN");
+    if (lang === "zh-TW" || lang === "yue") return hanConvBody(readingBody(item, "zh-CN"));
     return null;
   }
 
@@ -5049,7 +5070,7 @@
       for (var i = 0; i < fields.length; i++) {
         var v = x[fields[i]];
         if (v && v.length >= 2 && v !== x.name && v.indexOf(x.name) < 0)
-          return { val: v, field: fields[i] };
+          return { val: (lang === "yue" || lang === "zh-TW") && L ? L.toTraditional(v) : v, field: fields[i] };
       }
       return null;
     }
@@ -5790,6 +5811,7 @@
     var key = lang === "yue" ? "yue" : lang;
     var out = obj[key];
     if (!out && key === "yue") out = obj["zh-TW"];
+    if (out && (lang === "yue" || lang === "zh-TW")) return hanConv(out);
     return out || obj.en || obj.ko || "";
   }
 
