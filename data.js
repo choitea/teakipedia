@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 542종을 27개 언어로 수록
+   · 계열 9종 · 품종 543종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28744,6 +28744,7 @@ window.TEAFaiData = (function () {
     "oolong-red": ["mid", 25, 45],
     "oolong-rougui": ["high", 35, 55],
     "oolong-shanlinxi": ["mid", 25, 45],
+    "oolong-fenghuang-gaoshan": ["mid", 25, 45],
     "oolong-shuijingui": ["mid", 25, 45],
     "oolong-shuixian": ["high", 35, 55],
     "oolong-si-ji-chun": ["mid", 25, 45],
@@ -31856,6 +31857,123 @@ window.TEAFaiData = (function () {
       "brewTip": "90~95度短泡多道。",
       "keep": "密封冷藏或冷凍。",
       "keywords": "杉林溪 高山烏龍 臺灣 竹山"
+    },
+    "originCountryCode": "tw"
+  },
+  {
+    "id": "oolong-fenghuang-gaoshan",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "鳳",
+    "sub": "Fenghuang High Mountain Oolong · 鳳凰高山烏龍",
+    "alias": [
+      "봉황산 고산차",
+      "봉황 고산 우롱",
+      "鳳凰高山烏龍",
+      "鳳凰山高山茶"
+    ],
+    "hz": "鳳凰高山烏龍",
+    "hs": "凤凰高山乌龙",
+    "rom": "Fenghuang Gaoshan",
+    "temp": 95,
+    "tempRange": "90~98℃",
+    "leaf": "6g",
+    "water": "150ml",
+    "steeps": [
+      50,
+      25,
+      35
+    ],
+    "maxSteep": 7,
+    "oxidationValue": 20,
+    "traits": "t-morning t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
+    "originCountry": {
+      "ko": "대만",
+      "en": "Taiwan",
+      "zh-CN": "台湾",
+      "zh-TW": "台灣"
+    },
+    "x": {
+      "ko": [
+        "대만 난터우 녹곡향 봉황촌 봉황산 일대에서 만드는 고산 우롱차입니다. 동정우롱의 발원지인 봉황촌과 같은 동네의 산지입니다.",
+        "광동 조주의 봉황산에서 나는 봉황단총과는 다른 차입니다. 대만 봉황산의 고산 우롱으로, 맑은 꽃향과 부드러운 단맛을 살리는 가벼운 산화와 구형 유념이 특징입니다."
+      ],
+      "en": [
+        "A high-mountain oolong from the Fenghuang Mountain area of Fenghuang Village, Lugu Township, Nantou, Taiwan — the same village country that gave rise to Dong Ding oolong.",
+        "It is not Guangdong's Fenghuang Dancong. This Taiwan high-mountain oolong is lightly oxidised and ball-rolled to keep clear florals and a soft sweetness."
+      ],
+      "zh-CN": [
+        "台湾南投鹿谷乡凤凰村凤凰山一带的高山乌龙，与冻顶乌龙发源地凤凰村同属一地。",
+        "它不同于广东潮州凤凰山的凤凰单丛；这是台湾凤凰山的高山乌龙，轻发酵、揉成球形，以清澈花香与柔和甘甜见长。"
+      ],
+      "zh-TW": [
+        "台灣南投鹿谷鄉鳳凰村鳳凰山一帶的高山烏龍，與凍頂烏龍發源地鳳凰村同屬一地。",
+        "它不同於廣東潮州鳳凰山的鳳凰單叢；這是台灣鳳凰山的高山烏龍，輕發酵、揉成球形，以清澈花香與柔和甘甜見長。"
+      ]
+    },
+    "ko": {
+      "name": "봉황고산",
+      "oneLine": "대만 녹곡 봉황산 일대의 고산 우롱 — 동정우롱의 고장 봉황촌에서 맑은 꽃향과 부드러운 단맛을 살린 차입니다.",
+      "oxidation": "약 20%",
+      "ratioNote": "150ml에 6g",
+      "rounds": "6~7회",
+      "steepBasis": "95도에서 50초, 2포 25초, 3포 35초.",
+      "origin": "대만 난터우 녹곡 봉황촌 봉황산 일대.",
+      "process": "위조 → 요청 → 살청 → 구형 유념 → 건조 → 가벼운 배화 또는 무배화.",
+      "story": "봉황촌은 동정우롱이 시작된 마을로 알려져 있고, 마을 안의 봉황산 일대에서도 고산 우롱을 만듭니다. 이름이 같은 광동 봉황산의 봉황단총과는 산지도 제법도 다른 대만 고산차입니다.",
+      "flavor": "맑은 난초·흰꽃 향, 은은한 과일향과 부드러운 단맛. 떫음은 적고 여운이 깨끗합니다.",
+      "pairing": "신선한 과일, 가벼운 치즈케이크, 담백한 찐 요리와 잘 어울립니다. 맑은 꽃향이 섬세한 맛을 해치지 않고, 부드러운 단맛이 디저트의 단맛과 자연스럽게 이어집니다. 진한 양념이나 훈연 음식은 꽃향을 덮습니다.",
+      "brewTip": "95도 안팎에서 짧게 여러 번 우리세요. 구형 잎이 첫 우림에서 충분히 펴지도록 시간을 주면 향이 고르게 열립니다.",
+      "keep": "청향을 지키려면 밀봉해 냉장 보관하고, 꺼낼 때는 밀봉한 채 상온에 두어 결로를 피하세요. 구매할 때는 대만 녹곡 봉황산 산지인지, 수확 계절과 배화 정도를 확인하세요.",
+      "keywords": "봉황고산 봉황산 고산차 대만 난터우 녹곡 봉황촌 고산 우롱 동정우롱"
+    },
+    "en": {
+      "name": "Fenghuang High Mountain Oolong",
+      "oneLine": "High-mountain oolong from Fenghuang Mountain in Lugu, Taiwan — clear florals and soft sweetness from the home village country of Dong Ding.",
+      "oxidation": "about 20%",
+      "ratioNote": "6 g to 150 ml",
+      "rounds": "6–7 infusions",
+      "steepBasis": "95 °C: 50 seconds, then 25, then 35.",
+      "origin": "Fenghuang Village, Lugu Township, Nantou, Taiwan, around Fenghuang Mountain.",
+      "process": "Withering → bruising → firing → ball rolling → drying → light or no roasting.",
+      "story": "Fenghuang Village is known as the birthplace country of Dong Ding oolong, and high-mountain oolong is also made around Fenghuang Mountain there. Despite the shared mountain name, it is a Taiwan high-mountain tea, distinct in origin and making from Guangdong Fenghuang Dancong.",
+      "flavor": "Clear orchid and white-flower notes, gentle fruit and soft sweetness, with little astringency and a clean finish.",
+      "pairing": "Fresh fruit, light cheesecake and delicate steamed dishes pair well; the clear florals leave fine flavours intact and the soft sweetness meets dessert naturally. Heavy seasoning or smoked food covers the flowers.",
+      "brewTip": "Use short infusions around 95 °C and give the rolled leaf time to open fully in the first pour.",
+      "keep": "Keep sealed and refrigerated to protect the fresh florals; let the sealed pack warm before opening to avoid condensation. Check the Lugu Fenghuang origin, harvest season and roast level when buying.",
+      "keywords": "Fenghuang high mountain oolong Taiwan Nantou Lugu Dong Ding gaoshan"
+    },
+    "zh-CN": {
+      "name": "凤凰高山乌龙",
+      "oneLine": "台湾鹿谷凤凰山一带的高山乌龙——在冻顶乌龙故乡凤凰村，以清澈花香与柔和甘甜见长。",
+      "oxidation": "约20%",
+      "ratioNote": "150毫升配6克",
+      "rounds": "6~7泡",
+      "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。",
+      "origin": "台湾南投鹿谷凤凰村凤凰山一带。",
+      "process": "萎凋 → 摇青 → 杀青 → 揉球 → 干燥 → 轻焙火或不焙火。",
+      "story": "凤凰村是冻顶乌龙的发源地，村内凤凰山一带也制作高山乌龙。它与广东凤凰山的凤凰单丛同名不同地，是台湾高山茶，产地与制法都不同。",
+      "flavor": "清澈的兰花与白花香，淡淡果香和柔和甘甜，涩感低，余韵干净。",
+      "pairing": "与新鲜水果、清淡芝士蛋糕和清蒸料理搭配很好；清澈花香不压细致滋味，柔和甘甜与甜点自然相连。浓重调味或烟熏食物会盖住花香。",
+      "brewTip": "95度左右短泡多道，第一泡让球形叶充分展开，香气更均匀。",
+      "keep": "密封冷藏以保存清香，取出时保持密封回温，避免结露。购买时确认鹿谷凤凰山产地、采摘季节与焙火程度。",
+      "keywords": "凤凰高山乌龙 凤凰山高山茶 台湾 南投 鹿谷 凤凰村 冻顶乌龙"
+    },
+    "zh-TW": {
+      "name": "鳳凰高山烏龍",
+      "oneLine": "台灣鹿谷鳳凰山一帶的高山烏龍——在凍頂烏龍故鄉鳳凰村，以清澈花香與柔和甘甜見長。",
+      "oxidation": "約20%",
+      "ratioNote": "150毫升配6克",
+      "rounds": "6~7泡",
+      "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。",
+      "origin": "台灣南投鹿谷鳳凰村鳳凰山一帶。",
+      "process": "萎凋 → 搖菁 → 殺菁 → 揉球 → 乾燥 → 輕焙火或不焙火。",
+      "story": "鳳凰村是凍頂烏龍的發源地，村內鳳凰山一帶也製作高山烏龍。它與廣東鳳凰山的鳳凰單叢同名不同地，是台灣高山茶，產地與製法都不同。",
+      "flavor": "清澈的蘭花與白花香，淡淡果香和柔和甘甜，澀感低，餘韻乾淨。",
+      "pairing": "與新鮮水果、清淡起司蛋糕和清蒸料理搭配很好；清澈花香不壓細緻滋味，柔和甘甜與甜點自然相連。濃重調味或煙燻食物會蓋住花香。",
+      "brewTip": "95度左右短泡多道，第一泡讓球形葉充分展開，香氣更均勻。",
+      "keep": "密封冷藏以保存清香，取出時保持密封回溫，避免結露。購買時確認鹿谷鳳凰山產地、採摘季節與焙火程度。",
+      "keywords": "鳳凰高山烏龍 鳳凰山高山茶 台灣 南投 鹿谷 鳳凰村 凍頂烏龍"
     },
     "originCountryCode": "tw"
   },
@@ -52190,6 +52308,7 @@ window.TEAFaiData = (function () {
   "oolong-shuixian": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "oolong-dayuling": "t-morning t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
   "oolong-shanlinxi": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
+  "oolong-fenghuang-gaoshan": "t-morning t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
   "oolong-lishan": "t-morning t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
   "oolong-huangjingui": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
   "oolong-huangdan": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
@@ -52314,7 +52433,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 542종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 543종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -54322,6 +54441,14 @@ window.TEAFaiData = (function () {
     "lic": "CC BY-SA 4.0",
     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
     "pg": "https://commons.wikimedia.org/wiki/File:Tieguanyin3.jpg"
+  },
+  "oolong-fenghuang-gaoshan": {
+    "f": "oolong-si-ji-chun.jpg",
+    "m": "similar",
+    "cr": "Peaceeverywhere",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Huang_Jin_Gui_Tea.jpeg"
   },
   "oolong-lishan": {
     "f": "oolong-lishan.jpg",
@@ -58736,6 +58863,15 @@ window.TEAFaiData = (function () {
     "code": "tw"
   },
   "oolong-shanlinxi": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
+  },
+  "oolong-fenghuang-gaoshan": {
     "ko": "대만",
     "en": "Taiwan",
     "zh-CN": "台湾",
