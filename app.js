@@ -2121,6 +2121,13 @@
     ],
     /* 수유차(티베트) — 몽골 수테차와 서로 이어 읽게 합니다 */
     "dark-tibetan": [{ id: "blend-suutei", reason: "rel.family" }],
+    /* 피치 우롱(대만) — 베이스인 사계춘 우롱, 같은 가향차 계화 우롱·자스민 녹차, 대만 우롱 금훤 */
+    "blend-peach-oolong": [
+      { id: "oolong-si-ji-chun", reason: "rel.ingredient" },
+      { id: "blend-guihua", reason: "rel.family" },
+      { id: "blend-jasmine", reason: "rel.family" },
+      { id: "oolong-jin-xuan", reason: "rel.family" }
+    ],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
     "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
   };
