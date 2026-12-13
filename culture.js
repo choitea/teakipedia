@@ -1,4 +1,4 @@
-/* 차 문화 글 18편 — 나라별 다례 · 다구 입문 · 차 상식 (16개 언어) */
+/* 차 문화 글 28편 — 나라별 다례 · 다구 입문 · 차 상식 */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -18,6 +18,10 @@ window.TEAFaiCulture = [
     {
      "h": "Everyday darye today",
      "p": "Today, a simplified everyday darye is widely practiced. With one teapot and a few cups at home or in a teahouse, people share tea as a time for calm and conversation. If you are starting out, simply minding the water temperature and steeping time is enough to serve a good cup."
+    },
+    {
+     "h": "Korean tea by region",
+     "p": "Boseong, Hadong and Jeju are Korea's best-known tea areas. Boseong accounts for a large share of domestic green tea, Hadong is known for wild tea fields along the Seomjin River and hand-roasted tea, and Jeju for volcanic-ash soil and a maritime climate. Even within green tea, origin and processing change the aroma, so naming the region when serving tea enriches the conversation."
     }
    ],
    "ja": [
@@ -54,6 +58,10 @@ window.TEAFaiCulture = [
     {
      "h": "오늘날의 생활 다례",
      "p": "오늘날에는 격식을 줄인 생활 다례가 널리 행해집니다. 가정이나 찻집에서 다관 하나와 잔 몇 개만으로 차를 나누며, 명상과 대화의 시간으로 삼습니다. 처음 시작한다면 물 온도와 우림 시간만 지켜도 충분히 좋은 차를 낼 수 있습니다."
+    },
+    {
+     "h": "숫자로 보는 한국 차",
+     "p": "한국 차 재배는 보성·하동·제주가 대표 산지입니다. 보성은 국내 녹차 생산의 큰 비중을 차지하는 것으로 알려져 있고, 하동은 섬진강변 야생 차밭과 수제 덖음차 전통으로, 제주는 화산재 토양과 해양성 기후로 각각 개성이 다릅니다. 같은 녹차라도 산지와 제다(덖음·증제)에 따라 향이 달라지니, 다례 자리에서는 차 이름과 함께 산지를 소개하면 대화가 풍성해집니다."
     }
    ],
    "yue": [
@@ -409,6 +417,10 @@ window.TEAFaiCulture = [
     {
      "h": "Small vessels, strong tea, many rounds",
      "p": "Gongfu brewing uses a palm-sized teapot or gaiwan filled generously with leaves, steeped briefly and repeated five or more times. Each infusion shifts slightly in aroma and flavor, and tasting that change round by round is the pleasure of the style."
+    },
+    {
+     "h": "Gongfu tea in numbers",
+     "p": "Gongfu brewing typically uses a small pot or gaiwan of about 100 ml, plenty of leaf, and short infusions of 10-30 seconds shared over many rounds. Leaves often fill a third to half the vessel, and a good oolong keeps its aroma through five or six infusions or more. The first infusion is often discarded as a rinse to wake the leaves, though delicate teas may be drunk from the first pour."
     }
    ],
    "ja": [
@@ -437,6 +449,10 @@ window.TEAFaiCulture = [
     {
      "h": "작은 다구로 진하게, 여러 번",
      "p": "공부차에서는 손바닥만 한 작은 다관이나 개완에 찻잎을 넉넉히 넣고, 짧은 시간에 우려내는 과정을 대여섯 번 이상 반복합니다. 한 번 우려낼 때마다 향과 맛이 조금씩 달라지며, 그 변화를 차례로 음미하는 것이 공부차의 즐거움입니다."
+    },
+    {
+     "h": "숫자로 보는 공부차",
+     "p": "공부차는 보통 100ml 안팎의 작은 다관이나 개완에 잎을 넉넉히 넣고 10~30초씩 짧게 우려 여러 번 나눕니다. 잎 양은 다관 부피의 3분의 1에서 절반까지 채우는 경우가 많고, 좋은 우롱은 대여섯 번 이상 우려도 향이 이어집니다. 첫물은 잎을 깨우는 세차로 버리는 경우가 많지만, 섬세한 차는 첫물부터 마시기도 합니다."
     }
    ],
    "yue": [
@@ -732,6 +748,10 @@ window.TEAFaiCulture = [
     {
      "h": "Basic manners for guests",
      "p": "On receiving the bowl, a guest bows lightly, then turns the bowl slightly on the palm so as not to drink from its decorated front. After finishing, the guest wipes the rim, admires the bowl, and thanks the host. Knowing this simple flow is plenty for a first experience."
+    },
+    {
+     "h": "How much matcha in a bowl",
+     "p": "A bowl of matcha in sadō usually whisks 1.5-2 g of powder in 60-80 ml of water at 70-80°C. Thick koicha uses less water and turns almost porridge-like, while thin usucha is whisked to a light foam. The chasen is split bamboo; rinse it and dry it on a stand after use so it keeps its shape."
     }
    ],
    "ja": [
@@ -768,6 +788,10 @@ window.TEAFaiCulture = [
     {
      "h": "손님의 기본 예절",
      "p": "손님은 다완을 받으면 가볍게 인사를 하고, 다완을 손바닥 위에서 살짝 돌려 그림이나 정면을 피해서 마시는 것이 예의로 알려져 있습니다. 다 마신 뒤에는 다완의 가장자리를 닦고 감상하며 주인에게 감사를 전합니다. 처음이라면 이 정도의 흐름만 알아도 충분합니다."
+    },
+    {
+     "h": "말차 한 잔의 양",
+     "p": "다도에서 내는 말차는 보통 1.5~2g을 60~80ml의 물(70~80℃)에 개어 거품을 냅니다. 진하게 개는 고이차는 물을 더 적게 써서 죽처럼 걸쭉하게 만들고, 가볍게 개는 우스차는 거품을 풍성하게 냅니다. 차센은 대나무를 쪼개 만든 거품기로, 사용 후에는 물에 헹궈 모양을 잡아 말려야 오래 씁니다."
     }
    ],
    "yue": [
@@ -1126,6 +1150,10 @@ window.TEAFaiCulture = [
     {
      "h": "Small zisha pot, concentrated sips",
      "p": "Both laoren cha and tea art use a small zisha clay pot generously filled with leaves, brewed in short repeated infusions. The cups are tiny but each sip is concentrated, and sharing how the flavor changes across infusions is the joy of Taiwanese oolong."
+    },
+    {
+     "h": "What counts as high-mountain tea",
+     "p": "Taiwanese high-mountain oolong usually means tea grown above about 1,000 m, from areas such as Alishan, Lishan and Dayuling. Higher, cooler gardens with big day-night swings slow growth and tend to favor savory depth and floral aroma. Altitude alone does not decide quality, though; cultivar, processing and roasting matter just as much."
     }
    ],
    "ja": [
@@ -1162,6 +1190,10 @@ window.TEAFaiCulture = [
     {
      "h": "작은 자사호, 진한 한 모금",
      "p": "노인차와 다예 모두 작은 자사호(紫砂壺)에 찻잎을 넉넉히 넣고 짧게 여러 번 우리는 방식을 씁니다. 잔은 작지만 한 모금의 향과 맛은 진하며, 여러 번 우려낼수록 달라지는 맛을 나누는 것이 대만 우롱차의 즐거움입니다."
+    },
+    {
+     "h": "고산차의 기준",
+     "p": "대만 고산 우롱은 해발 1,000m 이상에서 자란 차를 가리키는 경우가 많고, 아리산·리산·대우령 같은 산지가 유명합니다. 고도가 높을수록 기온이 낮아 잎이 천천히 자라고, 일교차가 커 감칠맛과 꽃향이 도드라지는 경향이 있습니다. 다만 고도만으로 품질이 결정되지는 않으며, 품종과 제다, 배화 정도가 함께 작용합니다."
     }
    ],
    "yue": [
@@ -1521,6 +1553,10 @@ window.TEAFaiCulture = [
     {
      "h": "The everyday tea break",
      "p": "Separate from formal afternoon tea, the short tea break is woven into everyday British life. Pausing work for a mug of bagged tea with milk is a small signal that it is time to rest. Offering a visitor a cup of tea first is also a basic gesture of British hospitality."
+    },
+    {
+     "h": "British tea in numbers",
+     "p": "A widely cited figure puts British tea drinking at around 100 million cups a day. Afternoon tea is said to have begun in the 1840s with the Duchess of Bedford, who wanted something to tide her over before dinner. Black tea is typically brewed strong with boiling water for 3-5 minutes, and milk softens its astringency."
     }
    ],
    "ja": [
@@ -1557,6 +1593,10 @@ window.TEAFaiCulture = [
     {
      "h": "일상의 티 브레이크",
      "p": "격식 있는 애프터눈 티와 별개로, 영국인의 일상에는 짧은 티 브레이크가 깊이 자리 잡고 있습니다. 일하다가 잠시 멈춰 머그잔에 티백 홍차를 우려 우유를 넣어 마시는 한 잔은 휴식의 신호와도 같습니다. 손님이 오면 먼저 차를 권하는 것도 영국식 환대의 기본입니다."
+    },
+    {
+     "h": "숫자로 보는 영국 차",
+     "p": "영국에서는 하루에 1억 잔 안팎의 차가 마셔진다는 통계가 널리 인용됩니다. 애프터눈 티는 1840년대 베드퍼드 공작부인이 저녁 식사 전 허기를 달래려 시작한 풍습으로 알려져 있습니다. 홍차는 보통 100℃ 물에 3~5분 우려 진하게 내고, 우유를 넣으면 떫음이 부드러워집니다."
     }
    ],
    "yue": [
@@ -1916,6 +1956,10 @@ window.TEAFaiCulture = [
     {
      "h": "A symbol of hospitality",
      "p": "Whether you are buying something in a shop, visiting an office, or arriving at someone's home for the first time, a glass of tea appears first. Offering tea is the most basic welcome and the signal for conversation to begin — a small, hot glass that connects people."
+    },
+    {
+     "h": "Turkish tea in numbers",
+     "p": "Türkiye is often ranked first in per-capita tea consumption, with figures above 3 kg per person a year. Production centers on Rize on the Black Sea coast. Because strong tea is diluted with hot water to taste, each guest's glass can be adjusted to their preferred strength."
     }
    ],
    "ja": [
@@ -1952,6 +1996,10 @@ window.TEAFaiCulture = [
     {
      "h": "환대의 상징",
      "p": "가게에서 물건을 사든, 관공서를 방문하든, 처음 만난 사람의 집에 가든, 튀르키예에서는 먼저 차 한 잔이 나옵니다. 차를 권하는 것은 손님을 반기는 가장 기본적인 인사이며, 대화를 시작하는 신호이기도 합니다. 작은 잔에 담긴 뜨거운 차 한 잔이 사람과 사람 사이를 이어 주는 문화입니다."
+    },
+    {
+     "h": "숫자로 보는 튀르키예 차",
+     "p": "튀르키예는 1인당 차 소비량이 세계에서 가장 많은 나라로 자주 꼽히며, 연간 1인당 3kg을 넘는다는 통계가 인용됩니다. 차 생산지는 흑해 연안 리제 일대가 중심입니다. 진하게 우린 차를 뜨거운 물로 희석해 농도를 맞추는 방식이라, 손님마다 원하는 진하기를 조절할 수 있습니다."
     }
    ],
    "yue": [
@@ -2310,6 +2358,10 @@ window.TEAFaiCulture = [
     {
      "h": "Hospitality all day long",
      "p": "Atay appears not only for guests but at family meals, during bargaining in shops, and over long conversations with friends. The tea is usually prepared and poured by the head of the household or the host, because making it yourself is a mark of respect. In Morocco, a pot of tea is an invitation to come in and rest."
+    },
+    {
+     "h": "What goes into atay",
+     "p": "Moroccan atay brews Chinese green tea, often gunpowder style, with fresh mint and plenty of sugar. It is notably sweet, and pouring from a height raises foam, cools the tea slightly and spreads the aroma. The three glasses offered to a guest carry proverbial meanings of life, love and death."
     }
    ],
    "ja": [
@@ -2346,6 +2398,10 @@ window.TEAFaiCulture = [
     {
      "h": "하루 종일 이어지는 환대",
      "p": "아타이는 손님이 올 때뿐 아니라 가족의 식사, 가게에서의 흥정, 친구들과의 수다 자리에서도 빠지지 않습니다. 차를 준비하고 따르는 사람은 대개 집안의 가장이나 주인으로, 직접 차를 내는 것이 손님에 대한 예우입니다. 모로코에서 차 한 주전자는 '어서 와서 쉬다 가라'는 초대와 같습니다."
+    },
+    {
+     "h": "아타이의 재료 비율",
+     "p": "모로코 아타이는 중국산 녹차(주로 건파우더 계열)에 신선한 민트와 설탕을 넉넉히 넣어 끓이듯 우려냅니다. 설탕 양이 많아 단맛이 강한 것이 특징이며, 높이 들어 따르는 동작은 거품을 내고 차를 식히며 향을 퍼뜨리는 역할을 합니다. 세 잔의 차에는 삶·사랑·죽음 같은 비유가 붙어 전해집니다."
     }
    ],
    "yue": [
@@ -2704,6 +2760,10 @@ window.TEAFaiCulture = [
     {
      "h": "The samovar on the rails",
      "p": "In a country as vast as Russia, long-distance trains were part of life, and tea was their companion. On trains, tea was served in glasses set in metal holders called podstakannik, so the drink would not spill as the carriage rocked — an image that became iconic. Even today, a hot glass of tea comforts passengers on Russia's long rail journeys."
+    },
+    {
+     "h": "Inside a samovar",
+     "p": "A traditional samovar heats water with charcoal in a central chimney, with a pot of strong tea concentrate kept warm on top. To serve, a little concentrate goes into the glass and is diluted with hot water from the samovar. Electric samovars are common today, and the hot-water boiler in a train carriage is its descendant."
     }
    ],
    "ja": [
@@ -2740,6 +2800,10 @@ window.TEAFaiCulture = [
     {
      "h": "기차 여행과 사모바르",
      "p": "넓은 나라 러시아에서 장거리 기차는 생활의 일부였고, 차는 그 여행의 동반자였습니다. 기차에서는 잔이 흔들려도 쏟아지지 않도록 금속 받침 '포드스타칸니크'에 유리잔을 끼워 차를 내는 모습이 상징처럼 남았습니다. 오늘날에도 러시아의 장거리 열차에서는 뜨거운 차 한 잔이 긴 여정을 위로합니다."
+    },
+    {
+     "h": "사모바르의 구조",
+     "p": "전통 사모바르는 가운데 굴뚝에 숯을 넣어 물을 끓이는 구조로, 위쪽에 진한 농축차 주전자를 올려 따뜻하게 유지했습니다. 마실 때는 농축차를 잔에 조금 따르고 사모바르의 뜨거운 물로 희석합니다. 오늘날에는 전기 사모바르도 널리 쓰이며, 기차 객차의 온수기도 사모바르의 후손이라 할 수 있습니다."
     }
    ],
    "yue": [
@@ -3191,6 +3255,10 @@ window.TEAFaiCulture = [
     {
      "h": "입문용 첫 다구 고르는 법",
      "p": "처음에는 100~150ml 정도의 자기 개완이나 작은 자기 다관에 잔 두 개를 갖추는 것부터 시작해 보세요. 재질이 중립적이라 어떤 차든 맛을 그대로 보여 주고, 관리도 쉽습니다. 잎과 물을 분리하는 정확함이 필요하면 표일배, 한 잔의 간편함이 우선이면 바스켓 인퓨저가 좋은 첫 선택입니다. 차의 세계가 넓어지면 그때 자사호처럼 계열 전용 다구를 하나씩 늘려 가는 재미가 있습니다."
+    },
+    {
+     "h": "용량으로 고르는 다구",
+     "p": "다구는 용량이 맛을 좌우합니다. 혼자 마시는 공부차는 100~150ml, 둘이 나누면 150~200ml, 티백 홍차용 티팟은 400~600ml 정도가 무난합니다. 잎 양은 물 100ml당 2~3g을 기준으로 잡고, 다관이 크면 잎도 비례해 늘려야 농도가 맞습니다. 처음에는 개완이나 작은 티팟 하나로 시작해 자주 마시는 차에 맞춰 늘려 가는 편이 실패가 적습니다."
     }
    ],
    "en": [
@@ -3261,6 +3329,10 @@ window.TEAFaiCulture = [
     {
      "h": "Choosing your first teaware",
      "p": "Start with a porcelain gaiwan or a small porcelain pot of about 100–150 ml and two cups. The neutral material shows every tea as it is, and care is easy. If separating leaf and water precisely matters most, a piao yi bei is a fine first choice; if one-cup simplicity wins, make it a basket infuser. Later, as your tea world widens, adding a dedicated vessel like a zisha pot for one family of tea is one of the hobby's quiet pleasures."
+    },
+    {
+     "h": "Choosing teaware by volume",
+     "p": "Volume shapes flavor. For solo gongfu brewing, 100-150 ml works well; for two people, 150-200 ml; a teapot for bagged black tea is comfortable at 400-600 ml. Use about 2-3 g of leaf per 100 ml of water and scale leaf with vessel size to keep strength even. Starting with one gaiwan or small pot and adding pieces for the teas you drink most avoids costly mistakes."
     }
    ],
    "zh-CN": [
@@ -4433,6 +4505,10 @@ window.TEAFaiCulture = [
     {
      "h": "잎을 다루는 도구들",
      "p": "차하(茶荷)는 찻잎을 덜어 손님에게 보여 주거나 다구에 넣을 때 쓰는 작은 접시 모양의 도구이고, 차칙(茶則)은 잎을 떠서 옮기는 숟가락 같은 도구입니다. 차침(茶針)은 다관 주둥이가 잎으로 막혔을 때 뚫는 바늘이고, 찻잎을 집는 차협(茶夾)과 잔을 집는 집게도 자주 함께 씁니다."
+    },
+    {
+     "h": "간이 세트 갖추기",
+     "p": "공부차 세트를 한 번에 다 갖출 필요는 없습니다. 개완이나 작은 다관, 공도배 대신 작은 유리 피처, 찻잔 두세 개, 그리고 물을 받을 그릇이면 시작할 수 있습니다. 다반은 물이 흘러도 되는 받침이라 있으면 편하지만, 깊은 쟁반으로 대신해도 됩니다. 차칙·차침 같은 잎 도구는 잎이 부서지지 않게 옮기는 용도입니다."
     }
    ],
    "en": [
@@ -4447,6 +4523,10 @@ window.TEAFaiCulture = [
     {
      "h": "Tools for handling the leaves",
      "p": "A tea holder (chahe) is a small scoop-shaped dish for presenting the dry leaves to guests and guiding them into the pot, while a tea spoon (chaze) measures and moves the leaves. A tea needle clears leaves stuck in a spout, and tongs are used for handling leaves and hot cups. Each tool is small, but together they keep the table tidy and unhurried."
+    },
+    {
+     "h": "A minimal starter set",
+     "p": "You do not need a full gongfu set at once. A gaiwan or small pot, a small glass pitcher in place of a fairness cup, two or three cups, and a bowl to catch water are enough to start. A tea tray is convenient but a deep tray substitutes well. Leaf tools such as a tea scoop move leaves without crushing them."
     }
    ],
    "zh-CN": [
@@ -4808,6 +4888,10 @@ window.TEAFaiCulture = [
       "차나무 대신 곡물·뿌리·열매를 볶거나 말려 우린 대용차와, 꽃과 잎을 그대로 우린 허브차 — 카페인 없이 하루 곁에.",
       "산화도 무산화 · 카페인 없음 · 물 온도 90~100℃ · 잎 · 물 3g / 200ml · 포다 5분"
      ]
+    },
+    {
+     "h": "산화도의 대략적인 범위",
+     "p": "산화 정도는 대략 녹차 0%, 백차 5~10%, 황차 10~20%, 우롱차 10~70%, 홍차 80~100%로 설명하는 경우가 많습니다. 다만 이 수치는 제다 방식과 산지에 따라 달라지는 대략적인 감각이며, 흑차는 산화가 아니라 미생물 발효(후발효)로 분류됩니다. 같은 우롱이라도 청향 계열은 산화가 낮고, 동방미인처럼 산화가 높은 것도 있습니다."
     }
    ],
    "en": [
@@ -4879,6 +4963,10 @@ window.TEAFaiCulture = [
       "Grains, roots and fruit roasted or dried instead of the tea bush, and flowers and leaves steeped as they are — caffeine-free, always at hand.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "Rough oxidation ranges",
+     "p": "Oxidation is often described roughly as green tea 0%, white 5-10%, yellow 10-20%, oolong 10-70%, and black 80-100%. These are approximate guides that vary by maker and region, and dark tea is classified by microbial post-fermentation rather than oxidation. Within oolong, fresh fragrant styles oxidize lightly while Oriental Beauty oxidizes much more."
     }
    ],
    "zh-CN": [
@@ -6154,6 +6242,10 @@ window.TEAFaiCulture = [
     {
      "h": "우림 시간의 원칙",
      "p": "우림 시간은 짧게 시작하는 것이 안전합니다. 너무 오래 우리면 어떤 차든 떫고 쓰게 되기 때문입니다. 여러 번 우려 마시는 차는 횟수가 늘어날수록 잎의 성분이 옅어지므로, 한 번 우릴 때마다 시간을 조금씩(10~20초 정도) 늘려 주는 것이 원칙입니다. 진하면 시간을 줄이고, 연하면 늘리는 식으로 내 입맛의 기준을 찾아 보세요."
+    },
+    {
+     "h": "잎 양의 기준",
+     "p": "온도와 시간만큼 잎 양도 중요합니다. 일반적인 기준은 물 200ml에 잎 2~3g, 티백 1개가 대략 2g 안팎입니다. 공부차처럼 짧게 여러 번 우릴 때는 물 100ml에 5g 안팎까지 늘립니다. 맛이 싱거우면 시간을 늘리기보다 잎을 조금 더 넣는 편이 떫음을 덜 키우면서 진해지는 경우가 많습니다."
     }
    ],
    "en": [
@@ -6172,6 +6264,10 @@ window.TEAFaiCulture = [
     {
      "h": "The rule for steeping time",
      "p": "Start short — any tea turns bitter and harsh if it steeps too long. For teas brewed several times, each infusion extracts less than the one before, so lengthen the time a little with every round, by about ten to twenty seconds. If a cup tastes too strong, shorten the time; too weak, lengthen it, and you will find your own standard."
+    },
+    {
+     "h": "How much leaf",
+     "p": "Leaf amount matters as much as temperature and time. A common baseline is 2-3 g per 200 ml of water; one tea bag is roughly 2 g. For short, repeated gongfu infusions, leaf can rise to about 5 g per 100 ml. If a tea tastes weak, adding a little more leaf often deepens it with less extra bitterness than steeping longer."
     }
    ],
    "zh-CN": [
@@ -6550,6 +6646,10 @@ window.TEAFaiCulture = [
     {
      "h": "첫 우림에 대한 오해",
      "p": "'첫 우림을 버리면 카페인이 대부분 사라진다'는 말은 과장입니다. 카페인은 첫 우림 일부만으로 빠져나가지 않고 여러 번 우릴 때까지 계속 녹아 나옵니다. 첫물을 버리는 세차(洗茶)는 먼지를 씻고 잎을 깨우는 의미가 크지, 카페인을 제거하는 확실한 방법은 아닙니다."
+    },
+    {
+     "h": "숫자로 보는 카페인",
+     "p": "카페인은 차 종류와 우림에 따라 크게 다르지만, 대략 홍차 한 잔(240ml)에 40~70mg, 녹차에 20~45mg, 커피 한 잔에 80~120mg 정도로 인용되는 경우가 많습니다. 말차는 잎을 통째로 먹기 때문에 한 잔에 60~70mg 안팎으로 커피에 가까울 수 있습니다. 개인차와 우림 조건이 크므로 절대 수치로 받아들이기보다 상대 비교로 보는 편이 좋습니다."
     }
    ],
    "en": [
@@ -6572,6 +6672,10 @@ window.TEAFaiCulture = [
     {
      "h": "The myth of the first infusion",
      "p": "The claim that discarding the first infusion removes most of the caffeine is an exaggeration. Caffeine does not wash out in a single rinse; it keeps dissolving across many infusions. Rinsing the leaves is mainly about washing off dust and waking the leaves up — not a reliable way to decaffeinate your tea."
+    },
+    {
+     "h": "Caffeine in numbers",
+     "p": "Caffeine varies widely by tea and brewing, but commonly cited ranges are about 40-70 mg for a 240 ml cup of black tea, 20-45 mg for green tea, and 80-120 mg for coffee. Matcha can reach roughly 60-70 mg a bowl because the whole leaf is consumed. Treat these as relative comparisons, not absolute values, since brewing and individual response vary."
     }
    ],
    "zh-CN": [
@@ -7016,6 +7120,10 @@ window.TEAFaiCulture = [
     {
      "h": "종류별 보관 기간의 감각",
      "p": "녹차는 향이 빨리 변하므로 개봉 후 몇 달 안에 마시는 것이 좋고, 홍차는 비교적 오래가 1~2년 정도까지 무난합니다. 우롱차는 볶은 정도가 강할수록 오래 보관할 수 있습니다. 보이차 같은 흑차는 예외적으로 통풍이 되는 상온에서 세월과 함께 맛이 변해 가는 것을 즐기는 차라, 밀폐보다는 적절한 통풍이 중요합니다."
+    },
+    {
+     "h": "습도와 온도 감각",
+     "p": "차 보관은 습도 50% 이하의 건조한 곳이 무난하고, 개봉한 녹차·말차는 한두 달 안에 마시는 편이 향을 지킵니다. 말차는 개봉 후 냉장 보관이 흔하지만, 꺼낼 때 실온에 두어 결로를 피한 뒤 열어야 습기가 차지 않습니다. 보이차처럼 숙성을 노리는 차는 냄새 없는 공간에서 공기 흐름을 완전히 막지 않는 보관법이 쓰입니다."
     }
    ],
    "en": [
@@ -7034,6 +7142,10 @@ window.TEAFaiCulture = [
     {
      "h": "How long each type keeps",
      "p": "Green tea changes quickly, so it is best finished within a few months of opening; black tea is sturdier and keeps well for a year or two. More heavily roasted oolongs store longer than greener ones. Dark teas such as pu'er are the exception: they are enjoyed for how they change over the years at room temperature with some air flow, so ventilation matters more than an airtight seal."
+    },
+    {
+     "h": "Humidity and temperature sense",
+     "p": "Tea keeps best in dry conditions, roughly below 50% humidity, and opened green tea or matcha is best finished within a month or two. Matcha is often refrigerated after opening, but let the tin reach room temperature before opening to avoid condensation. Teas meant to age, like pu-erh, are stored away from odors without sealing off airflow completely."
     }
    ],
    "zh-CN": [
@@ -7404,6 +7516,10 @@ window.TEAFaiCulture = [
     {
      "h": "오래된 차를 버리기 전에",
      "p": "향이 빠진 잎차는 프라이팬에 약한 불로 살짝 볶으면 고소한 풍미가 살아납니다. 일본의 호지차가 바로 센차를 볶아 만든 차입니다. 볶은 차는 그대로 마셔도 좋고, 진하게 우려 요리에 쓰거나, 마른 잎을 작은 주머니에 담아 신발장과 냉장고의 탈취제로 쓰는 등 생활 속에서 활용할 수 있습니다. 목욕물에 우려 넣는 방법도 있습니다. 단, 곰팡이가 핀 차는 어떤 용도로도 쓰지 말고 그대로 버리세요."
+    },
+    {
+     "h": "향으로 판단하는 법",
+     "p": "날짜보다 향이 먼저입니다. 마른 잎에서 본래 향이 나고 곰팡이 냄새·퀴퀴한 냄새가 없으면, 우려서 소량 맛보는 것으로 상태를 가늠할 수 있습니다. 다만 습기를 먹어 뭉쳤거나 곰팡이가 보이면 날짜와 무관하게 버리는 것이 안전합니다. 식품 표시의 날짜는 제조사 기준이므로, 보관 상태가 나빴다면 날짜 안이라도 품질이 떨어질 수 있습니다."
     }
    ],
    "en": [
@@ -7422,6 +7538,10 @@ window.TEAFaiCulture = [
     {
      "h": "Before you throw old tea away",
      "p": "Leaves that have lost their aroma can regain a toasty depth if you warm them gently in a dry frying pan — Japan's hōjicha is made exactly this way, by roasting sencha. The revived leaves can be drunk as they are, brewed strong for cooking, or put dry into small cloth bags as a deodorizer for shoe cabinets and the fridge; you can also steep them into bath water. But tea with mold should never be used for anything — throw it straight away."
+    },
+    {
+     "h": "Judging by aroma",
+     "p": "Aroma comes before the date. If dry leaves still smell like themselves with no moldy or musty note, brewing a small amount tells you the condition. But leaves that clumped from moisture or show mold should be discarded regardless of date. Printed dates assume proper storage, so poor storage can spoil tea before its date."
     }
    ],
    "zh-CN": [
@@ -7718,6 +7838,10 @@ window.TEAFaiCulture = [
     {
      "h": "Other categories, and the ceremony ahead",
      "p": "Best of Matcha went to Furukawa Seicha's organic SAMIDORI powdered tea from Japan, and Best of Botanicals to the Orchid Frost yellow tea from Seven Teahouse in the USA. The awards ceremony takes place on 22 January 2027 at Fortnum & Mason's flagship store in London, followed the next day by a tasting of the gold-medal teas."
+    },
+    {
+     "h": "How to read award teas",
+     "p": "A competition award is one judging panel's verdict on the day, not a ranking for every palate. Winning teas are a useful reference for origin, cultivar and craft, but price also carries scarcity and award premium. Check which category and which year's tea won to avoid overstating the result."
     }
    ],
    "ja": [
@@ -7754,6 +7878,10 @@ window.TEAFaiCulture = [
     {
      "h": "다른 부문과 시상식",
      "p": "말차 부문 최고상은 일본 후루카와 세이차의 유기농 SAMIDORI 가루차, 보태니컬 부문 최고상은 미국 Seven Teahouse의 Orchid Frost 황차가 받았습니다. 시상식은 2027년 1월 22일 런던 Fortnum & Mason 본점에서 열리고, 다음 날에는 금메달 수상 차들을 맛볼 수 있는 시음회가 이어집니다."
+    },
+    {
+     "h": "수상차를 읽는 법",
+     "p": "대회 수상은 심사위원단의 그날 평가이지, 모든 사람 입맛의 순위는 아닙니다. 수상차는 산지·품종·제다 수준을 가늠하는 참고가 되지만, 가격에는 희소성과 대회 프리미엄이 함께 붙습니다. 수상 이력을 볼 때는 어느 부문에서, 몇 년도 차로 받았는지까지 확인하면 과장을 피할 수 있습니다."
     }
    ],
    "yue": [
@@ -8158,6 +8286,10 @@ window.TEAFaiCulture = [
     {
      "h": "다이어트와 해독, 어디까지 믿을까",
      "p": "보이차가 다이어트나 해독에 특별한 효과가 있다는 소문이 있지만, 보이차도 결국 카페인이 들어 있는 차 한 종류일 뿐 약이 아닙니다. 식후에 따뜻하게 한 잔 마시는 습관은 좋지만, 차 한 잔에 특별한 약효를 기대하기는 어렵습니다. 또 첫 우림을 버리는 '세차'는 독을 빼는 과정이 아니라, 먼지를 헹구고 단단히 뭉친 잎을 풀어 깨우는 준비 과정입니다."
+    },
+    {
+     "h": "긴압 형태 읽는 법",
+     "p": "보이차는 둥근 병차(357g이 전통 규격으로 흔합니다), 벽돌 모양 전차, 둥근 둥지 모양 타차 등 여러 형태로 압축됩니다. 357g 병차 일곱 장을 묶은 것을 한 통이라 부르는 전통이 있습니다. 형태 자체가 품질을 보장하지는 않으며, 원료와 보관 상태가 맛을 더 크게 좌우합니다."
     }
    ],
    "en": [
@@ -8180,6 +8312,10 @@ window.TEAFaiCulture = [
     {
      "h": "Diet and detox claims — how far to trust them",
      "p": "You may hear that pu-erh is especially effective for dieting or detoxing, but in the end it is one more tea with caffeine in it, not a medicine. A warm cup after a meal is a fine habit, but no cup of tea should be expected to work like a drug. And the first rinse, called 'washing the tea', is not about removing poison — it rinses off dust and wakes up tightly pressed leaves so they can open."
+    },
+    {
+     "h": "Reading compressed shapes",
+     "p": "Pu-erh is compressed into round cakes (357 g is a traditional common size), bricks, and nest-shaped tuocha. Seven 357 g cakes bundled together form a traditional tong. Shape alone does not guarantee quality; raw material and storage condition shape flavor far more."
     }
    ],
    "zh-CN": [
@@ -8597,6 +8733,10 @@ window.TEAFaiCulture = [
     {
      "h": "집에서 만드는 법 — 위키 레시피 세 가지",
      "p": "홍콩식으로 만들려면 블렌드한 잎차를 평소보다 두 배쯤 진하게 끓여 천이나 고운 체로 여러 번 걸러 붓고, 잔에 무가당 연유를 먼저 넣은 뒤 뜨거운 차를 부어 설탕으로 단맛을 맞춥니다. 두 잔 기준으로 잎차 12g에 물 500ml, 연유는 잔마다 60~70ml가 적당합니다. 로열 밀크티는 위키백과와 나무위키에 실린 레시피가 널리 알려져 있습니다. 작은 팬에 물 80~100ml를 끓여 찻잎 4~6g을 넣고 2~3분 우린 뒤 우유 80~200ml를 넣어 약불로 천천히 데우고, 우유가 끓기 전에 불을 꺼 걸러 냅니다. 우유가 눌어붙지 않도록 데우는 동안 계속 젓는 것이 요령입니다. 가장 간단한 영국식은 끓는 물 200~300ml에 티백 한 개(찻잎 3g)를 3~4분 우린 뒤 우유를 붓고 설탕을 넣는 것으로, 영국식은 홍차와 우유가 9 대 1 안팎이지만 한국에서는 1 대 1에서 4 대 1까지 우유를 넉넉히 넣는 편입니다. 만든 밀크티는 냉장 보관해 하루 안에 마시고, 카페인에 민감하다면 늦은 오후에는 피하는 편이 좋습니다."
+    },
+    {
+     "h": "우유가 맛을 바꾸는 이유",
+     "p": "우유 속 단백질과 지방은 차의 떫은 성분(타닌)과 결합해 떫음을 부드럽게 하고, 향을 둥글게 감쌉니다. 그래서 진하고 떫은 홍차일수록 우유와 잘 어울리고, 섬세한 녹차·백차는 우유에 향이 가려지기 쉽습니다. 설탕은 단맛뿐 아니라 떫음의 인지를 낮추는 역할도 합니다."
     }
    ],
    "en": [
@@ -8635,6 +8775,10 @@ window.TEAFaiCulture = [
     {
      "h": "Making it at home — three wiki recipes",
      "p": "For the Hong Kong way, brew blended leaves about twice as strong as usual, strain them back and forth through cloth or a fine sieve, put unsweetened evaporated milk in the cup first, pour the hot tea over it, and sweeten with sugar. For two cups, 12g of leaves in 500ml of water with 60–70ml of evaporated milk per cup works well. Royal milk tea follows the recipe carried in Wikipedia and Namu Wiki: bring 80–100ml of water to a boil in a small pan, add 4–6g of leaves for 2–3 minutes, pour in 80–200ml of milk, warm it slowly over low heat, and take it off and strain before the milk boils — keep stirring so the milk does not catch and scorch. The simplest British version steeps one tea bag (3g of leaves) in 200–300ml of boiling water for 3–4 minutes, then adds milk and sugar; Britain runs about nine parts tea to one part milk, while Korean tastes go from 1:1 to 4:1. Keep homemade milk tea refrigerated and drink it the same day, and if caffeine bothers you, keep it to the earlier hours."
+    },
+    {
+     "h": "Why milk changes tea",
+     "p": "Milk proteins and fat bind with tea tannins, softening astringency and rounding aroma. That is why strong, tannic black teas pair well with milk, while delicate green or white teas lose their aroma under it. Sugar not only sweetens but also lowers how astringent the tea feels."
     }
    ],
    "zh-CN": [
@@ -9277,6 +9421,10 @@ window.TEAFaiCulture = [
     {
      "h": "등급표 똑똑하게 읽는 법",
      "p": "포장에서 등급을 볼 때는 세 가지를 함께 보세요. 첫째, 등급은 잎의 형태일 뿐 맛의 보증이 아닙니다. 둘째, 같은 OP라도 산지와 수확 시즌(퍼스트 플러시, 세컨드 플러시)에 따라 맛이 크게 갈려요. 셋째, 우릴 방식에 맞는 크기를 고르는 것이 핵심입니다 — 천천히 우리는 잎차는 온잎 등급, 빠르고 진하게 마실 차는 브로큰·패닝 등급이 어울려요."
+    },
+    {
+     "h": "등급과 가격의 관계",
+     "p": "등급 표기는 잎 크기와 싹 비율의 표기라, 같은 등급이라도 산지와 수확 시기에 따라 가격 차이가 큽니다. 싹이 많은 등급은 원료가 귀해 비싼 경향이 있지만, 진한 맛을 원하면 부순 잎 등급이 더 맞을 수도 있습니다. 등급 글자만 보지 말고 산지, 수확 시기, 제다 방식을 함께 읽는 것이 좋습니다."
     }
    ],
    "en": [
@@ -9299,6 +9447,10 @@ window.TEAFaiCulture = [
     {
      "h": "How to read a grade mark wisely",
      "p": "When you meet a grade on a packet, keep three things in mind. First, a grade describes the leaf's form, not a promise of flavour. Second, two OPs can taste very different depending on origin and picking season (first flush, second flush). Third, match the size to how you brew: whole-leaf grades for slow loose-leaf brewing, broken and fannings grades for a fast, strong cup."
+    },
+    {
+     "h": "Grades and price",
+     "p": "Grade letters record leaf size and bud share, so the same grade can vary greatly in price by origin and harvest time. Bud-heavy grades tend to cost more because the material is scarce, but broken-leaf grades may suit drinkers who want a stronger cup. Read origin, harvest season and processing alongside the grade."
     }
    ],
    "zh-CN": [
@@ -9638,5 +9790,431 @@ window.TEAFaiCulture = [
    "black-darjeeling-first",
    "black-kenya"
   ]
+ },
+ {
+  "id": "basics-water",
+  "cat": "basics",
+  "img": "images/culture/basics-temp-time.jpg",
+  "related": [
+   "green-sejak"
+  ],
+  "title": {
+   "ko": "물이 차 맛을 정한다 — 경도와 염소",
+   "en": "Water Decides the Taste — Hardness and Chlorine"
+  },
+  "summary": {
+   "ko": "같은 잎도 물에 따라 향이 둔해지거나 탁해집니다. 경도, 염소, 끓인 물 재가열까지 물 고르는 법을 정리했습니다.",
+   "en": "The same leaf can turn dull or cloudy depending on water. Hardness, chlorine, and reheating boiled water, explained."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "경도가 높으면 향이 둔해진다",
+     "p": "물 속 칼슘·마그네슘이 많은 경수는 차 향을 둔하게 하고, 탕색을 탁하게 하거나 침전을 만들 수 있습니다. 반대로 미네랄이 거의 없는 증류수는 맛이 밋밋하게 느껴질 수 있어, 적당한 미네랄이 있는 연수에 가까운 물이 무난합니다. 수돗물이 경수 지역이라면 정수 필터나 생수 한 병으로 비교해 보는 것이 가장 빠른 확인법입니다."
+    },
+    {
+     "h": "염소 냄새 없애기",
+     "p": "수돗물의 염소 냄새는 차 향을 가립니다. 물을 받아 30분쯤 두거나, 끓이는 과정에서 상당 부분 날아가므로 갓 끓인 물을 쓰는 것만으로도 줄어듭니다. 정수 필터는 염소 제거에 효과적입니다."
+    },
+    {
+     "h": "끓인 물, 다시 끓여도 될까",
+     "p": "물을 오래 끓이거나 반복해 끓이면 용존 산소가 줄고 미네랄이 농축돼 맛이 무겁게 느껴질 수 있습니다. 차를 우릴 때는 필요한 만큼만 끓이고, 식은 물은 다시 끓이기보다 새로 받는 편이 향이 맑습니다."
+    },
+    {
+     "h": "물 온도보다 먼저 볼 것",
+     "p": "온도 조절에 신경 쓰기 전에 물 자체를 바꿔 비교해 보세요. 같은 차를 수돗물과 생수로 나란히 우리면, 어느 쪽이 향이 맑은지 바로 드러나는 경우가 많습니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "Hard water dulls aroma",
+     "p": "Hard water, rich in calcium and magnesium, can dull tea aroma, cloud the liquor, or leave sediment. Distilled water with almost no minerals can taste flat, so moderately soft water is a safe middle ground. If your tap water is hard, comparing it with filtered or bottled water is the quickest test."
+    },
+    {
+     "h": "Removing chlorine smell",
+     "p": "Chlorine in tap water masks tea aroma. Letting water stand for about 30 minutes, or simply bringing it to a boil, removes much of it. A filter pitcher also works well."
+    },
+    {
+     "h": "Reboiling water",
+     "p": "Boiling water for a long time or repeatedly reduces dissolved oxygen and concentrates minerals, making tea taste heavier. Boil only what you need, and start with fresh water rather than reboiling cooled water for a clearer aroma."
+    },
+    {
+     "h": "Check water before temperature",
+     "p": "Before fussing over exact temperature, brew the same tea side by side with tap water and bottled water. Which one gives clearer aroma usually shows itself at once."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-matcha-grades",
+  "cat": "basics",
+  "img": "images/culture/ware-photo-matcha.jpg",
+  "related": [
+   "green-matcha"
+  ],
+  "title": {
+   "ko": "말차 등급 읽는 법 — 세레모니얼의 진실",
+   "en": "Reading Matcha Grades — The Truth About Ceremonial"
+  },
+  "summary": {
+   "ko": "세레모니얼·컬리너리 표기는 공식 등급이 아닙니다. 차광, 석구 제분, 색과 향으로 말차 고르는 법을 정리했습니다.",
+   "en": "Ceremonial and culinary are not official grades. How to choose matcha by shading, stone-milling, color and aroma."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "공식 등급은 없다",
+     "p": "일본에는 말차의 공식 등급 제도가 없습니다. 세레모니얼, 프리미엄, 컬리너리 같은 표기는 판매자가 붙이는 마케팅 구분이라, 같은 표기라도 품질 차이가 큽니다. 표기보다 산지, 품종, 수확 시기, 제분 방식을 보는 편이 정확합니다."
+    },
+    {
+     "h": "차광이 감칠맛을 만든다",
+     "p": "말차 원료인 텐차는 수확 전 20일 안팎 차광 재배합니다. 빛을 가리면 잎이 엽록소를 늘리고 아미노산이 풍부해져 짙은 녹색과 감칠맛이 나옵니다. 차광 기간이 길수록 색이 짙고 쓴맛이 적은 경향이 있습니다."
+    },
+    {
+     "h": "석구 제분과 색",
+     "p": "전통적인 석구(맷돌) 제분은 열이 적어 향이 잘 보존되지만 시간이 오래 걸립니다. 좋은 말차는 선명한 녹색에 향이 달고, 오래되거나 품질이 낮으면 누런 기가 돌고 쓴맛이 강해집니다. 개봉 후에는 냉장 보관하고 한두 달 안에 마시는 편이 좋습니다."
+    },
+    {
+     "h": "용도에 맞게 고르기",
+     "p": "그대로 개어 마실 말차는 색과 향이 좋은 것을, 라테나 베이킹용은 쓴맛이 있어도 우유·설탕에 묻히는 중간 등급이면 충분합니다. 비싼 말차를 라테에 쓰면 향의 섬세함이 가려져 아까운 경우가 많습니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "There is no official grade",
+     "p": "Japan has no official matcha grading system. Ceremonial, premium and culinary are marketing labels from sellers, and quality varies widely under the same label. Origin, cultivar, harvest time and milling method tell you more."
+    },
+    {
+     "h": "Shading builds umami",
+     "p": "Tencha, the raw material for matcha, is shade-grown for roughly 20 days before harvest. Blocking light raises chlorophyll and amino acids, giving deep green color and savory taste. Longer shading tends to mean deeper color and less bitterness."
+    },
+    {
+     "h": "Stone milling and color",
+     "p": "Traditional stone milling generates little heat and preserves aroma, but it is slow. Good matcha is vivid green and sweet-smelling; old or lower-quality powder turns yellowish and bitter. After opening, refrigerate it and finish within a month or two."
+    },
+    {
+     "h": "Match the grade to the use",
+     "p": "For whisking straight, choose vivid color and fine aroma. For lattes and baking, a mid-level powder is enough because milk and sugar cover bitterness. Using expensive matcha in a latte often wastes its delicacy."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-oolong-oxidation",
+  "cat": "basics",
+  "img": "images/culture/culture-taiwan.jpg",
+  "related": [
+   "oolong-tieguanyin",
+   "oolong-dongding"
+  ],
+  "title": {
+   "ko": "우롱차의 산화와 배화 — 청향에서 농향까지",
+   "en": "Oolong Oxidation and Roasting — From Fresh to Rich"
+  },
+  "summary": {
+   "ko": "우롱차는 산화도와 배화 정도에 따라 꽃향의 청향부터 구수한 농향까지 폭이 가장 넓습니다. 그 스펙트럼을 읽는 법입니다.",
+   "en": "Oolong spans the widest spectrum, from floral fresh styles to roasted richness, by oxidation and roast level."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "산화도가 향의 방향을 정한다",
+     "p": "우롱차는 산화를 중간에서 멈춘 차로, 산화도가 낮으면 녹차에 가까운 꽃향·풀향(청향), 높으면 홍차에 가까운 과일향·꿀향이 납니다. 동방미인은 산화가 높아 꿀향이 도드라지고, 문산포종은 산화가 낮아 꽃향이 맑습니다."
+    },
+    {
+     "h": "배화는 또 다른 축",
+     "p": "산화와 별개로, 완성된 차를 다시 볶는 배화(홍배) 정도가 맛을 바꿉니다. 배화가 약하면 향이 맑고, 강하면 구수하고 묵직해지며 보관성도 좋아집니다. 무이암차와 전통 동정우롱은 배화의 개성이 강한 대표例입니다."
+    },
+    {
+     "h": "라벨에서 읽는 법",
+     "p": "청향, 농향, 탄배 같은 표기가 있으면 산화·배화의 방향을 짐작할 수 있습니다. 처음에는 청향 계열로 시작해, 구수한 맛이 좋으면 배화가 있는 차로 넓혀 가는 순서가 무난합니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "Oxidation sets the direction",
+     "p": "Oolong oxidation stops partway: light oxidation gives floral, green freshness, while heavier oxidation brings fruity, honeyed notes closer to black tea. Oriental Beauty oxidizes heavily and tastes of honey; Wenshan Baozhong oxidizes lightly and stays floral and clear."
+    },
+    {
+     "h": "Roasting is a second axis",
+     "p": "Separate from oxidation, roasting the finished tea changes flavor again. Light roast keeps aroma clear; heavier roast turns toasty and weighty and improves keeping quality. Wuyi rock tea and traditional Dongding oolong show strong roast character."
+    },
+    {
+     "h": "Reading the label",
+     "p": "Terms like fresh-fragrant, rich-fragrant, or charcoal-roasted hint at oxidation and roast direction. Starting with fresh styles and moving toward roasted ones if you like toasty flavors is a safe path."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-blending",
+  "cat": "basics",
+  "img": "images/culture/basics-world-milk-tea.jpg",
+  "related": [
+   "blend-englishbreakfast",
+   "blend-earlgrey"
+  ],
+  "title": {
+   "ko": "블렌딩의 기초 — 베이스와 향의 설계",
+   "en": "Blending Basics — Designing Base and Aroma"
+  },
+  "summary": {
+   "ko": "잉글리시 브렉퍼스트부터 얼그레이까지, 블렌딩은 베이스·미들·향의 설계입니다. 가향차와의 차이도 정리했습니다.",
+   "en": "From English Breakfast to Earl Grey, blending designs base, middle and aroma. How it differs from scented tea."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "왜 섞는가",
+     "p": "블렌딩의 목적은 맛의 균일함과 설계입니다. 산지마다 다른 개성을 섞어 해마다 비슷한 맛을 유지하고, 진함·향·색의 균형을 맞춥니다. 잉글리시 브렉퍼스트는 아쌈의 진함, 실론의 맑음 등을 섞어 우유와 어울리게 설계된 대표例입니다."
+    },
+    {
+     "h": "베이스·미들·탑",
+     "p": "블렌딩은 보통 바탕이 되는 베이스(진함과 바디), 중간을 채우는 미들(단맛과 둥글함), 향을 얹는 탑(꽃향·과일향)으로 나눠 생각합니다. 얼그레이는 홍차 베이스에 베르가못 향을 입힌 가향차로, 잎 자체를 섞는 블렌딩과는 구분됩니다."
+    },
+    {
+     "h": "가향차와 블렌딩차",
+     "p": "자스민 녹차처럼 꽃향으로 향을 입힌 차, 과일·허브를 섞은 차도 넓은 의미의 블렌딩으로 봅니다. 티키피디아에서는 차 외의 재료가 들어간 차를 블렌딩차로 분류합니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "Why blend",
+     "p": "Blending aims at consistency and design: mixing origins keeps flavor steady year to year and balances strength, aroma and color. English Breakfast, for example, combines Assam body with Ceylon brightness so it stands up to milk."
+    },
+    {
+     "h": "Base, middle, top",
+     "p": "Blends are often thought of as a base for body, a middle for sweetness and roundness, and a top for floral or fruity aroma. Earl Grey is a scented tea, black tea flavored with bergamot, which differs from blending leaves themselves."
+    },
+    {
+     "h": "Scented and blended teas",
+     "p": "Teas scented with flowers, like jasmine green tea, and teas mixed with fruit or herbs also count as blends in the broad sense. Teakipedia classifies teas containing ingredients beyond tea leaf as blended teas."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-coldbrew",
+  "cat": "basics",
+  "img": "images/culture/ware-photo-coldbrew.jpg",
+  "related": [
+   "green-sencha"
+  ],
+  "title": {
+   "ko": "냉침의 과학 — 찬물로 우리면 달라지는 것",
+   "en": "The Science of Cold Brew Tea"
+  },
+  "summary": {
+   "ko": "찬물로 오래 우리면 떫음이 적고 단맛이 도드라집니다. 시간·비율·위생까지 냉침의 기본을 정리했습니다.",
+   "en": "Cold water extracts less astringency and more sweetness. Time, ratios and hygiene for cold brewing."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "왜 부드러운가",
+     "p": "찬물에서는 떫음과 쓴맛 성분이 천천히, 적게 우러나고 단맛과 감칠맛이 상대적으로 도드라집니다. 그래서 뜨겁게 우리면 떫은 녹차도 냉침하면 부드럽게 마실 수 있습니다. 카페인도 뜨거운 우림보다 적게 우러나는 경향이 있습니다."
+    },
+    {
+     "h": "비율과 시간",
+     "p": "기준은 물 1리터에 잎 10g 안팎, 냉장고에서 6~12시간입니다. 녹차는 6시간, 우롱·홍차는 8~12시간 정도가 무난하고, 너무 오래 두면 향이 무거워질 수 있습니다. 잎을 걸러낸 뒤에는 이틀 안에 마시는 편이 좋습니다."
+    },
+    {
+     "h": "위생 주의",
+     "p": "찬물 우림은 끓이는 과정이 없어 위생 관리가 중요합니다. 깨끗한 용기와 물을 쓰고 반드시 냉장 보관하세요. 상온에 오래 둔 냉침차는 버리는 것이 안전합니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "Why it tastes smoother",
+     "p": "Cold water extracts bitter and astringent compounds slowly and sparingly, so sweetness and umami stand out. A green tea that is harsh hot can taste gentle cold-brewed, and caffeine extraction also tends to be lower than with hot water."
+    },
+    {
+     "h": "Ratio and time",
+     "p": "A baseline is about 10 g of leaf per liter of water, refrigerated 6-12 hours. Green tea suits about 6 hours, oolong and black tea 8-12; much longer can turn heavy. After straining, drink within about two days."
+    },
+    {
+     "h": "Hygiene",
+     "p": "Cold brewing has no boiling step, so hygiene matters. Use clean vessels and water, and always refrigerate. Discard cold-brew tea left at room temperature for long."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-terroir",
+  "cat": "basics",
+  "img": "images/culture/basics-six-types.jpg",
+  "related": [
+   "black-darjeeling-first"
+  ],
+  "title": {
+   "ko": "산지 읽는 법 — 고도, 플러시, 단일 원산지",
+   "en": "Reading Origin — Altitude, Flush, Single Origin"
+  },
+  "summary": {
+   "ko": "포장의 산지 표기를 읽으면 맛을 짐작할 수 있습니다. 고도, 수확 시기(플러시), 단일 원산지의 의미를 정리했습니다.",
+   "en": "Origin labels let you predict flavor. Altitude, harvest flush, and single origin explained."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "고도가 말해주는 것",
+     "p": "고도가 높은 산지는 기온이 낮고 일교차가 커 잎이 천천히 자라며, 감칠맛과 향이 섬세해지는 경향이 있습니다. 다즐링과 대만 고산차가 대표例입니다. 다만 고도는 경향일 뿐, 제다 수준이 낮으면 고산차라도 맛이 떨어집니다."
+    },
+    {
+     "h": "플러시, 수확의 계절",
+     "p": "플러시는 수확 시기를 뜻합니다. 다즐링 퍼스트 플러시(봄)는 가볍고 꽃향이, 세컨드 플러시(초여름)는 머스캣 향이 특징입니다. 일본의 신차, 중국의 명전차처럼 첫물차는 희소하고 향이 맑은 대신 가격이 높습니다."
+    },
+    {
+     "h": "단일 원산지와 블렌딩",
+     "p": "단일 원산지(싱글 오리진)는 한 산지·한 다원의 개성을 그대로 보여주고, 블렌딩은 균일한 맛을 설계합니다. 개성을 즐기려면 단일 원산지, 매일 같은 맛을 원하면 블렌딩이 맞습니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "What altitude tells you",
+     "p": "High gardens are cooler with bigger day-night swings, so leaves grow slowly and tend toward savory depth and delicate aroma. Darjeeling and Taiwan high-mountain teas are classic examples. Altitude is only a tendency, though; poor processing can still spoil a high-grown tea."
+    },
+    {
+     "h": "Flush, the harvest season",
+     "p": "Flush means harvest timing. Darjeeling first flush in spring is light and floral; second flush in early summer shows muscatel notes. First pickings like Japanese shincha and Chinese pre-Qingming tea are scarce, clear in aroma, and priced accordingly."
+    },
+    {
+     "h": "Single origin vs blend",
+     "p": "Single-origin tea shows one place and garden as it is, while blends design a consistent flavor. Choose single origin for character, blends for everyday reliability."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-pairing",
+  "cat": "basics",
+  "img": "images/culture/culture-britain.jpg",
+  "related": [],
+  "title": {
+   "ko": "차와 음식 페어링의 원칙",
+   "en": "Principles of Tea and Food Pairing"
+  },
+  "summary": {
+   "ko": "기름진 음식에는 떫은 차, 단 디저트에는 진한 홍차처럼, 페어링의 기본 원칙과 피해야 할 조합을 정리했습니다.",
+   "en": "Astringent tea for rich food, strong black tea for sweet desserts: pairing principles and combinations to avoid."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "떫음은 기름을 씻는다",
+     "p": "차의 떫은 성분은 입안의 기름기를 정리해 줍니다. 그래서 기름진 고기 요리나 튀김에는 보이차, 우롱차처럼 바디가 있는 차가 잘 맞고, 중국에서 딤섬과 차를 함께 내는 문화도 여기서 이어집니다."
+    },
+    {
+     "h": "단맛에는 진한 차",
+     "p": "달콤한 디저트와 함께라면 진한 홍차나 배화 우롱이 균형을 잡아줍니다. 반대로 섬세한 백차·녹차는 강한 양념 음식에 향이 가려지기 쉬우니, 담백한 음식이나 차만 따로 즐기는 편이 좋습니다."
+    },
+    {
+     "h": "향의 방향 맞추기",
+     "p": "꽃향 차는 가벼운 샐러드나 과일 디저트, 훈연향 차는 구운 음식, 허브향 차는 향신료 음식과 방향이 맞습니다. 정답은 없으니, 음식보다 차 향이 한 단계 가볍거나 비슷하게 맞추는 감각으로 시작해 보세요."
+    }
+   ],
+   "en": [
+    {
+     "h": "Astringency cuts fat",
+     "p": "Tea tannins clear fat from the palate, so full-bodied teas like pu-erh and oolong suit rich meat and fried food. The Chinese custom of serving tea with dim sum follows the same logic."
+    },
+    {
+     "h": "Strong tea for sweetness",
+     "p": "With sweet desserts, strong black tea or roasted oolong restores balance. Delicate white and green teas, by contrast, disappear under heavily seasoned food; pair them with light dishes or enjoy them alone."
+    },
+    {
+     "h": "Matching aroma direction",
+     "p": "Floral teas suit light salads and fruit desserts, smoky teas suit grilled food, and herbal teas suit spiced dishes. There is no single answer; start by keeping the tea aroma a step lighter than, or similar to, the food."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-health",
+  "cat": "basics",
+  "img": "images/culture/basics-caffeine.jpg",
+  "related": [],
+  "title": {
+   "ko": "차와 건강 — 과장 없이 읽는 법",
+   "en": "Tea and Health — Reading Claims Without Hype"
+  },
+  "summary": {
+   "ko": "차는 건강 음료로 과장되기 쉽습니다. 카페인, 철분 흡수, 임신 중 섭취까지 근거 수준을 구분해 정리했습니다.",
+   "en": "Tea is easily oversold as a health drink. Caffeine, iron absorption and pregnancy, sorted by evidence level."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "확실한 것과 아닌 것",
+     "p": "차의 카테킨 등 폴리페놀에 대한 연구는 많지만, 특정 질병을 예방·치료한다는 주장은 대부분 근거가 부족합니다. 차는 수분 섭취와 카페인 각성, 식후 입가심 같은 일상적 역할로 보는 것이 정확합니다. 건강 효능을 내세워 비싸게 파는 차는 한 번 의심해 보세요."
+    },
+    {
+     "h": "철분 흡수와 식사 시간",
+     "p": "차의 타닌은 식물성 철분 흡수를 방해할 수 있어, 빈혈이 걱정되면 식사 중이나 직후의 진한 차를 피하고 시간을 두는 편이 좋습니다. 비타민 C가 있는 음식과 함께하면 흡수 방해가 줄어듭니다."
+    },
+    {
+     "h": "임신·수유와 카페인",
+     "p": "임신 중 카페인 섭취 상한은 하루 200mg 안팎으로 안내하는 기관이 많습니다. 홍차 두세 잔이면 이 범위에 닿을 수 있으니, 임신·수유 중에는 양을 줄이고 담당 의사와 상담하는 것이 안전합니다. 허브차도 종류에 따라 임신 중 피해야 하는 것이 있어 확인이 필요합니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "What is certain and what is not",
+     "p": "Tea polyphenols such as catechins are widely studied, but claims that tea prevents or treats specific diseases mostly lack solid evidence. Tea is best understood for everyday roles: hydration, caffeine alertness, and refreshing the palate after meals. Be skeptical of expensive teas sold on health claims."
+    },
+    {
+     "h": "Iron absorption and meal timing",
+     "p": "Tea tannins can hinder absorption of plant-based iron, so if anemia is a concern, avoid strong tea during or right after meals and leave a gap. Vitamin C foods reduce this interference."
+    },
+    {
+     "h": "Pregnancy and caffeine",
+     "p": "Many health bodies advise keeping caffeine under about 200 mg a day during pregnancy. Two or three cups of black tea can reach that range, so reduce intake and consult your doctor during pregnancy and breastfeeding. Some herbal teas should also be avoided in pregnancy, so check each kind."
+    }
+   ]
+  }
+ },
+ {
+  "id": "basics-buying",
+  "cat": "basics",
+  "img": "images/culture/basics-grades.jpg",
+  "related": [],
+  "title": {
+   "ko": "포장 읽고 차 사기 — 수확일과 원산지",
+   "en": "Buying Tea by the Label — Harvest Date and Origin"
+  },
+  "summary": {
+   "ko": "수확 시기, 원산지, 등급, 가향 여부까지 포장에서 확인할 것과, 가격이 비싼 이유를 구분하는 법입니다.",
+   "en": "Harvest time, origin, grade and flavoring: what to check on the label and why prices differ."
+  },
+  "body": {
+   "ko": [
+    {
+     "h": "수확 시기를 보라",
+     "p": "녹차·말차처럼 향이 생명인 차는 수확 연도와 시기가 중요합니다. 올해 봄차인지, 작년 차인지에 따라 향 차이가 큽니다. 포장에 수확 시기가 적힌 차는 그만큼 신선도에 자신이 있다는 신호이기도 합니다."
+    },
+    {
+     "h": "원산지와 등급 함께 읽기",
+     "p": "등급 글자는 잎 모양 표기이므로 산지와 함께 읽어야 합니다. 같은 OP라도 다즐링과 아쌈은 맛이 전혀 다릅니다. 원산지가 뭉뚱그려져 있고 가향 표기가 많은 차는 원료보다 향으로 승부하는 경우가 많습니다."
+    },
+    {
+     "h": "가격이 비싼 이유 구분하기",
+     "p": "차 가격이 비싼 이유는 희소한 원료, 수제 제다, 단일 다원, 대회 수상, 포장·브랜드 등 여러 가지입니다. 마셔 보고 맛으로 납득되는 가격인지, 이야기 값인지 구분하면 후회가 줄어듭니다. 처음에는 소포장으로 여러 산지를 비교해 보는 편이 좋습니다."
+    }
+   ],
+   "en": [
+    {
+     "h": "Check the harvest time",
+     "p": "For aroma-driven teas like green tea and matcha, harvest year and season matter. This spring’s tea and last year’s differ greatly in aroma. A label that states harvest time also signals confidence in freshness."
+    },
+    {
+     "h": "Read origin with grade",
+     "p": "Grade letters describe leaf shape, so read them with origin: an OP from Darjeeling and one from Assam taste entirely different. Teas with vague origin and heavy flavoring often compete on aroma rather than raw material."
+    },
+    {
+     "h": "Why prices differ",
+     "p": "High prices can come from scarce material, hand processing, single gardens, awards, or packaging and brand. Ask whether the price makes sense in the cup or only in the story. Starting with small packs across origins is the surest comparison."
+    }
+   ]
+  }
  }
 ];
