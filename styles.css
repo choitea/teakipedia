@@ -8107,17 +8107,21 @@ h3 {
   color: var(--muted);
 }
 
-/* 차 카드 오른쪽 위 저장 버튼 (2026-12-14 CHOI) */
+/* 차 카드 저장(사진 왼쪽 위)·공유(오른쪽 위) 버튼 (2026-12-14 CHOI) */
 .tea-card {
   position: relative;
 }
-.tea-card-actions {
+.tea-save {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+}
+.tea-share {
   position: absolute;
   top: 12px;
   right: 12px;
   z-index: 3;
-  display: flex;
-  gap: 6px;
 }
 .tea-save,
 .tea-share {
@@ -8139,12 +8143,16 @@ h3 {
   background: var(--paper-3);
 }
 .tea-head {
-  padding-right: 152px;
+  padding-right: 84px;
 }
 .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
   padding-right: 0;
 }
-.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-card-actions {
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+  top: 8px;
+  left: 8px;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-share {
   top: 8px;
   right: 8px;
 }
