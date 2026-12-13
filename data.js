@@ -34848,6 +34848,8 @@ window.TEAFaiData = (function () {
           "복숭아 우롱",
           "백도 우롱",
           "피치 오룡",
+          "무릉도원",
+          "武陵桃源",
           "蜜桃烏龍"
       ],
       "hz": "蜜桃烏龍",
@@ -34874,7 +34876,8 @@ window.TEAFaiData = (function () {
       "x": {
           "ko": [
               "대만 우롱차에 복숭아 향을 입힌 가향차입니다. 사계춘이나 금훤 같은 가볍게 산화한 대만 우롱을 베이스로, 복숭아 과즙·천연 향을 더하고 때로 마리골드 꽃잎을 섞습니다.",
-              "백도 우롱이라고도 부르며, 따뜻하게도 차갑게도 마시는 대만식 가향 우롱의 대표격입니다."
+              "백도 우롱이라고도 부르며, 따뜻하게도 차갑게도 마시는 대만식 가향 우롱의 대표격입니다.",
+              "별명은 무릉도원(武陵桃源)으로, 복숭아꽃 만발한 이상향을 뜻합니다."
           ],
           "en": [
               "A scented tea: Taiwanese oolong given a peach aroma. Lightly oxidised Taiwan oolong such as Si Ji Chun or Jin Xuan forms the base, with peach juice or natural peach flavour added and sometimes marigold petals.",
@@ -34903,7 +34906,7 @@ window.TEAFaiData = (function () {
           "pairing": "복숭아 타르트, 치즈케이크, 요거트, 신선한 과일과 잘 어울립니다. 복숭아 향이 디저트의 단맛과 겹쳐 풍미가 풍성해지고, 가벼운 우롱이 입안을 산뜻하게 정리합니다. 향이 강한 치즈나 매운 음식은 복숭아 향을 덮습니다.",
           "brewTip": "90도 안팎. 끓는 물이면 복숭아 향이 날아가고 떫음만 남습니다. 냉침하면 향이 더 맑게 살아납니다.",
           "keep": "밀봉해 서늘하고 건조하게. 복숭아 향은 개봉 후 서서히 줄어드니 몇 달 안에 마시는 것이 좋습니다. 구매할 때는 대만 우롱 베이스인지, 천연 향인지 확인하세요.",
-          "keywords": "피치 우롱 복숭아 우롱 백도 우롱 대만 가향차 사계춘 금훤 Peach Oolong"
+          "keywords": "피치 우롱 복숭아 우롱 백도 우롱 무릉도원 武陵桃源 대만 가향차 사계춘 금훤 Peach Oolong"
       },
       "en": {
           "name": "Peach Oolong",
