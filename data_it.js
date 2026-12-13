@@ -3810,7 +3810,7 @@ window.TEAFaiDataIt = (function () {
     "flavor": "Il tè di base dà la struttura; bergamotto, fiori o frutta vi si stratificano sopra. Le miscele mirano a equilibrio e costanza piuttosto che al carattere di un singolo giardino.",
     "keep": "L'aroma è il punto: sigillalo ermeticamente in un luogo buio e senza odori, e bevi le miscele aromatizzate entro 3–6 mesi dall'apertura.",
     "keywords": "blend blended earl grey breakfast scented flavoured milk tea base miscela aromatizzato tè al latte base",
-    "name": "Tè miscelato",
+    "name": "Tè aromatizzato · miscelato",
     "oneLine": "Foglie di giardini diversi mescolate — o aromatizzate — per costruire un unico sapore finito.",
     "oxidation": "Varia in base alla base",
     "pairing": "Funziona ampiamente con tè al latte e dolci. Le miscele fortemente aromatizzate sono complete da sole, senza cibo.",
