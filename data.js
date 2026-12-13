@@ -60184,11 +60184,33 @@ window.TEAFaiData = (function () {
     return fallback;
   }
 
+
+  /* 번체·광동어 화면에서는 간체로 내려온 문구를 번체/광동어 구어체로
+     바꿔 보여 줍니다(2026-12-14 테스터 지적). 이름·키워드는 고유명사라
+     번체 변환만 하고 구어체 치환은 하지 않습니다. */
+  function hanConvertText(text, lang) {
+    if (!text || (lang !== "yue" && lang !== "zh-TW")) return text;
+    var conv = typeof window !== "undefined" && window.TEAFaiI18N;
+    if (!conv) return text;
+    var out = {};
+    for (var k in text) {
+      var v = text[k];
+      if (typeof v === "string") {
+        out[k] = (lang === "yue" && k !== "name" && k !== "keywords")
+          ? conv.toCantonese(v)
+          : conv.toTraditional(v);
+      } else {
+        out[k] = v;
+      }
+    }
+    return out;
+  }
+
   function textFor(entry, lang) {
     if (!entry) return {};
     var chain = LANG_CHAIN[lang] || [lang, "ko"];
     for (var i = 0; i < chain.length; i++) {
-      if (entry[chain[i]]) return normText(entry[chain[i]]);
+      if (entry[chain[i]]) return hanConvertText(normText(entry[chain[i]]), lang);
     }
     return {};
   }
@@ -60197,7 +60219,7 @@ window.TEAFaiData = (function () {
     if (!entry || !entry.x) return {};
     var chain = LANG_CHAIN[lang] || [lang, "ko"];
     for (var i = 0; i < chain.length; i++) {
-      if (entry.x[chain[i]]) return normExtra(entry.x[chain[i]]);
+      if (entry.x[chain[i]]) return hanConvertText(normExtra(entry.x[chain[i]]), lang);
     }
     return {};
   }
@@ -60274,8 +60296,9 @@ window.TEAFaiData = (function () {
        x에 그 언어가 없을 때만 문구 객체 쪽을 우선합니다 (기본 언어는 x가 기준) */
     var ownText = entry[lang];
     if (ownText && !isArray(ownText) && !(entry.x && entry.x[lang])) {
-      if (ownText.process) o.process = ownText.process;
-      if (ownText.story) o.story = ownText.story;
+      var ownConv = hanConvertText({ process: ownText.process, story: ownText.story }, lang);
+      if (ownText.process) o.process = ownConv.process;
+      if (ownText.story) o.story = ownConv.story;
     }
     return o;
   }
@@ -60349,7 +60372,7 @@ window.TEAFaiData = (function () {
     api.teas = b.teas;
     api.items = b.items;
     api.moods = MOODS.map(function (m) {
-      var text = normText(m[key] || m.ko);
+      var text = hanConvertText(normText(m[key] || m.ko), key);
       var o = { id: m.id, icon: m.icon, teaId: m.teaId, alt: m.alt };
       for (var k in text) o[k] = text[k];
       return o;
@@ -60481,7 +60504,11 @@ window.TEAFaiData = (function () {
       "dark-tibetan": "ཇ་སྲུབ་མ"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
-    if (code === "cn") return tea.hs || tea.hz || tea.rom || "";
+    if (code === "cn") {
+      var cnName = (lang === "zh-TW" || lang === "yue") ? (tea.hz || tea.hs || tea.rom || "") : (tea.hs || tea.hz || tea.rom || "");
+      if ((lang === "zh-TW" || lang === "yue") && typeof window !== "undefined" && window.TEAFaiI18N) return window.TEAFaiI18N.toTraditional(cnName);
+      return cnName;
+    }
     if (code === "tw" || code === "hk") return tea.hz || tea.hs || tea.rom || "";
     if (code === "jp") return tea.hz || tea.rom || "";
     /* 중국·대만·홍콩·일본이 아닌 원산지는 중국어 표기로 떨어지지 않게 영문 표기를 씁니다 */
