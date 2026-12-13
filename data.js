@@ -63,7 +63,7 @@ window.TEAFaiData = (function () {
     oolong: "烏龍茶",
     black: "紅茶",
     dark: "黒茶・プーアル茶",
-    blend: "ブレンド茶",
+    blend: "着香茶・ブレンド茶",
     everyday: "代用茶・ハーブティー",
     etc: "その他",
   };
@@ -714,7 +714,7 @@ window.TEAFaiData = (function () {
       maxSteep: 2,
       oxidationValue: 85,
       ko: {
-          name: "블렌딩차",
+          name: "가향차 · 블렌딩차",
           oneLine: "여러 산지의 잎을 섞거나 향을 입혀, 하나의 완성된 맛으로 만드는 차.",
           oxidation: "베이스 차에 따라 다름",
           ratioNote: "200ml에 2~3g — 티백 하나 분량",
@@ -729,7 +729,7 @@ window.TEAFaiData = (function () {
           keywords: "블렌딩 블렌드 얼그레이 브렉퍼스트 가향 홍차 밀크티 베이스"
       },
       en: {
-          name: "Blended tea",
+          name: "Scented · Blended tea",
           oneLine: "Leaves from different gardens mixed — or scented — to build one finished flavour.",
           oxidation: "Varies by base",
           ratioNote: "2–3 g to 200 ml — about one tea bag",
@@ -744,7 +744,7 @@ window.TEAFaiData = (function () {
           keywords: "blend blended earl grey breakfast scented flavoured milk tea base"
       },
       "zh-CN": {
-          name: "拼配茶",
+          name: "窨制茶 · 拼配茶",
           oneLine: "把不同产地的叶片拼配，或加以熏香，做成一种完整风味的茶。",
           oxidation: "视基底而定",
           ratioNote: "200毫升配2~3克——约一个茶包",
@@ -759,7 +759,7 @@ window.TEAFaiData = (function () {
           keywords: "拼配 伯爵 早餐茶 加香 奶茶 基底"
       },
       "zh-TW": {
-          name: "拼配茶",
+          name: "窨製茶 · 拼配茶",
           oneLine: "把不同產地的葉片拼配，或加以薰香，做成一種完整風味的茶。",
           oxidation: "視基底而定",
           ratioNote: "200毫升配2~3克——約一個茶包",
