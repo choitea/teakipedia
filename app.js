@@ -3250,29 +3250,76 @@
   }
 
   var cardSaveBusy = false;
-  function saveTeaCardImage(item) {
+  function saveTeaCardImage(item, readingReady) {
     if (!item || cardSaveBusy) return;
+    /* 읽을거리가 아직 안 받아졌으면 먼저 받아 상세와 같은 내용으로 저장합니다 */
+    if (!readingReady && item.kind !== "group" && !lazyLoaded("reading")) {
+      ensureLazy("reading", function () { saveTeaCardImage(item, true); },
+        function () { saveTeaCardImage(item, true); });
+      return;
+    }
     cardSaveBusy = true;
     var finish = function () { cardSaveBusy = false; };
 
-    var photoPromise = new Promise(function (resolve) {
-      if (!item.photo) { resolve(null); return; }
-      var img = new Image();
-      img.onload = function () { resolve(img); };
-      img.onerror = function () { resolve(null); };
-      img.src = photoSrc(item.photo);
-    });
+    var rel = item.kind === "group" ? [] : relatedTeas(item);
+    var loadPhoto = function (photo) {
+      return new Promise(function (resolve) {
+        if (!photo) { resolve(null); return; }
+        var img = new Image();
+        img.onload = function () { resolve(img); };
+        img.onerror = function () { resolve(null); };
+        img.src = photoSrc(photo);
+      });
+    };
     var fontsPromise = (document.fonts && document.fonts.ready)
       ? document.fonts.ready.catch(function () {})
       : Promise.resolve();
 
-    Promise.all([photoPromise, fontsPromise]).then(function (res) {
+    Promise.all([loadPhoto(item.photo), fontsPromise].concat(
+      rel.map(function (r) { return loadPhoto(r.tea.photo); })
+    )).then(function (res) {
       var img = res[0];
-      var W = 1080, H = 1350, PAD = 64;
+      var relImgs = res.slice(2);
+      var W = 1080, PAD = 64, CW = W - PAD * 2;
       var canvas = document.createElement("canvas");
       canvas.width = W;
-      canvas.height = H;
+      canvas.height = 10;
       var ctx = canvas.getContext("2d");
+      var fontStack = '"Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans CJK KR", sans-serif';
+      var rtl = lang === "ar";
+
+      /* 먼저 줄바꿈을 재서 전체 높이를 정합니다 — 품종명부터 연관 차종까지
+         세로로 길게 이어지는 이미지입니다 (2026-12-14 CHOI) */
+      var native = D.nativeOf(item, lang);
+      var nativeLine = [];
+      var enName = item.sub || "";
+      var nameLow = (item.name || "").toLowerCase();
+      if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(enName);
+      if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(native);
+
+      ctx.font = "400 32px " + fontStack;
+      var nativeLines = nativeLine.length ? canvasWrap(ctx, nativeLine.join(" · "), CW, 2) : [];
+      ctx.font = "400 36px " + fontStack;
+      var oneLines = canvasWrap(ctx, item.oneLine, CW, 10);
+      var sections = teaDetailSections(item).map(function (d) {
+        ctx.font = "400 34px " + fontStack;
+        return { title: d[0], lines: canvasWrap(ctx, d[1], CW, 200) };
+      });
+
+      var photoH = img ? 560 : 360;
+      var H = 64 + 44 + 54 + 96 + nativeLines.length * 46 + 18 +
+        oneLines.length * 54 + 36 + 44 + 30 + 84 + 36 +
+        photoH + 44;
+      sections.forEach(function (sec) {
+        H += (sec.title ? 58 : 0) + sec.lines.length * 52 + 44;
+      });
+      if (rel.length) {
+        H += 58 + Math.ceil(rel.length / 2) * 170 - 20 + 44;
+      }
+      H += 70 + 64;
+      canvas.height = H;
+      ctx = canvas.getContext("2d");
+
       var cs = getComputedStyle(document.documentElement);
       var col = function (name, fallback) {
         var v = cs.getPropertyValue(name);
@@ -3285,9 +3332,8 @@
       var inkSoft = col("--ink-soft", "#42584c");
       var muted = col("--muted", "#8b8371");
       var lineCol = col("--line", "#e5ddcb");
-      var rtl = lang === "ar";
+      var amber = col("--amber", "#b97a3d");
       var textX = rtl ? W - PAD : PAD;
-      var fontStack = '"Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans CJK KR", sans-serif';
 
       ctx.fillStyle = paper;
       ctx.fillRect(0, 0, W, H);
@@ -3298,96 +3344,65 @@
       ctx.lineWidth = 2;
       ctx.stroke();
 
-      /* 사진 — 위쪽을 꽉 채우고, 없으면 한자 배지로 대신합니다 */
-      var phX = PAD, phY = PAD, phW = W - PAD * 2, phH = 500;
-      ctx.save();
-      canvasRoundRect(ctx, phX, phY, phW, phH, 36);
-      ctx.clip();
-      if (img && img.naturalWidth) {
-        var scale = Math.max(phW / img.naturalWidth, phH / img.naturalHeight);
-        var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
-        try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
-        ctx.drawImage(img, phX + (phW - dw) / 2, phY + (phH - dh) / 2, dw, dh);
-        try { ctx.filter = "none"; } catch (e) {}
-      } else {
-        ctx.fillStyle = item.accentSoft || paper3;
-        ctx.fillRect(phX, phY, phW, phH);
-        ctx.fillStyle = item.accent || ink;
-        ctx.font = "700 220px " + fontStack;
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText(item.hanja || "茶", W / 2, phY + phH / 2 + 8);
-      }
-      ctx.restore();
-
-      /* 사진 위 브랜드 칩 */
-      var brand = "茶  티키피디아";
-      ctx.font = "700 30px " + fontStack;
-      var bw = ctx.measureText(brand).width + 44;
-      canvasRoundRect(ctx, phX + 24, phY + 24, bw, 56, 28);
-      ctx.fillStyle = "rgba(22, 32, 26, 0.72)";
-      ctx.fill();
-      ctx.fillStyle = "#f3ecdc";
-      ctx.textAlign = "left";
-      ctx.textBaseline = "middle";
-      ctx.fillText(brand, phX + 46, phY + 54);
-
+      var y = 64;
       ctx.textBaseline = "alphabetic";
       ctx.textAlign = rtl ? "right" : "left";
+
+      /* 브랜드 */
+      ctx.fillStyle = muted;
+      ctx.font = "600 28px " + fontStack;
+      ctx.fillText("茶  티키피디아  TEAKIPEDIA", textX, y + 32);
+      y += 44;
 
       /* 분류 · 원산지 */
       var metaBits = [];
       if (item.groupName) metaBits.push(item.groupName);
       var country = item.kind === "group" ? "" : countryName(item);
       if (country) metaBits.push(country);
-      ctx.fillStyle = muted;
       ctx.font = "600 30px " + fontStack;
-      ctx.fillText(metaBits.join("  ·  "), textX, 648);
+      ctx.fillText(metaBits.join("  ·  "), textX, y + 36);
+      y += 54;
 
-      /* 이름 */
+      /* 품종명 */
       ctx.fillStyle = ink;
-      canvasFitFont(ctx, item.name, "700", 78, 42, W - PAD * 2);
-      ctx.fillText(item.name, textX, 732);
+      canvasFitFont(ctx, item.name, "700", 80, 42, CW);
+      ctx.fillText(item.name, textX, y + 78);
+      y += 96;
 
-      /* 외국어 표기 */
-      var native = D.nativeOf(item, lang);
-      var nativeLine = [];
-      var enName = item.sub || "";
-      var nameLow = (item.name || "").toLowerCase();
-      if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(enName);
-      if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(native);
-      if (nativeLine.length) {
+      if (nativeLines.length) {
         ctx.fillStyle = muted;
         ctx.font = "400 32px " + fontStack;
-        var nl = canvasWrap(ctx, nativeLine.join(" · "), W - PAD * 2, 1);
-        if (nl.length) ctx.fillText(nl[0], textX, 786);
+        nativeLines.forEach(function (ln, i) { ctx.fillText(ln, textX, y + 34 + i * 46); });
+        y += nativeLines.length * 46;
       }
+      y += 18;
 
       /* 한 줄 설명 */
       ctx.fillStyle = inkSoft;
       ctx.font = "400 36px " + fontStack;
-      canvasWrap(ctx, item.oneLine, W - PAD * 2, 3).forEach(function (ln, i) {
-        ctx.fillText(ln, textX, 856 + i * 54);
-      });
+      oneLines.forEach(function (ln, i) { ctx.fillText(ln, textX, y + 38 + i * 54); });
+      y += oneLines.length * 54 + 36;
 
       /* 산화도 */
       ctx.font = "400 30px " + fontStack;
       ctx.fillStyle = muted;
       ctx.textAlign = rtl ? "right" : "left";
-      ctx.fillText(t("guide.ox"), textX, 1058);
+      ctx.fillText(t("guide.ox"), textX, y + 32);
       ctx.fillStyle = ink;
       ctx.font = "700 32px " + fontStack;
       ctx.textAlign = rtl ? "left" : "right";
-      ctx.fillText(item.oxidation || "", rtl ? PAD : W - PAD, 1058);
-      canvasRoundRect(ctx, PAD, 1080, W - PAD * 2, 14, 7);
+      ctx.fillText(item.oxidation || "", rtl ? PAD : W - PAD, y + 32);
+      y += 44;
+      canvasRoundRect(ctx, PAD, y, CW, 14, 7);
       ctx.fillStyle = paper3;
       ctx.fill();
-      var oxW = Math.max(0, Math.min(100, item.oxidationValue || 0)) / 100 * (W - PAD * 2);
+      var oxW = Math.max(0, Math.min(100, item.oxidationValue || 0)) / 100 * CW;
       if (oxW > 0) {
-        canvasRoundRect(ctx, rtl ? W - PAD - oxW : PAD, 1080, oxW, 14, 7);
-        ctx.fillStyle = item.accent || col("--amber", "#b97a3d");
+        canvasRoundRect(ctx, rtl ? W - PAD - oxW : PAD, y, oxW, 14, 7);
+        ctx.fillStyle = item.accent || amber;
         ctx.fill();
       }
+      y += 30;
 
       /* 수치 네 칸 */
       var facts = [
@@ -3399,33 +3414,144 @@
         var cf = item.caffeine;
         facts.push([t("caf.label"), cf[0] === "none" ? t("caf.none") : t("caf." + cf[0]) + " " + cf[1] + "~" + cf[2] + "mg"]);
       }
-      var colW = (W - PAD * 2) / facts.length;
+      var colW = CW / facts.length;
       facts.forEach(function (f, i) {
         var x = PAD + colW * i;
         ctx.textAlign = "left";
         ctx.fillStyle = muted;
         ctx.font = "400 27px " + fontStack;
         var lab = canvasWrap(ctx, f[0], colW - 16, 1);
-        if (lab.length) ctx.fillText(lab[0], x, 1158);
+        if (lab.length) ctx.fillText(lab[0], x, y + 28);
         ctx.fillStyle = ink;
         canvasFitFont(ctx, String(f[1] || ""), "700", 34, 24, colW - 16);
-        ctx.fillText(String(f[1] || ""), x, 1208);
+        ctx.fillText(String(f[1] || ""), x, y + 78);
       });
+      y += 84 + 36;
 
-      /* 아래쪽 — 브랜드와 사진 출처 */
-      ctx.fillStyle = muted;
-      ctx.font = "600 26px " + fontStack;
-      ctx.textAlign = "left";
-      ctx.fillText("티키피디아  TEAKIPEDIA", PAD, 1288);
+      /* 사진 */
+      ctx.save();
+      canvasRoundRect(ctx, PAD, y, CW, photoH, 36);
+      ctx.clip();
+      if (img && img.naturalWidth) {
+        var scale = Math.max(CW / img.naturalWidth, photoH / img.naturalHeight);
+        var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
+        try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
+        ctx.drawImage(img, PAD + (CW - dw) / 2, y + (photoH - dh) / 2, dw, dh);
+        try { ctx.filter = "none"; } catch (e) {}
+      } else {
+        ctx.fillStyle = item.accentSoft || paper3;
+        ctx.fillRect(PAD, y, CW, photoH);
+        ctx.fillStyle = item.accent || ink;
+        ctx.font = "700 200px " + fontStack;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(item.hanja || "茶", W / 2, y + photoH / 2 + 8);
+        ctx.textBaseline = "alphabetic";
+      }
+      ctx.restore();
+      y += photoH;
+
+      /* 사진 출처 */
       if (item.photo) {
         var p = item.photo;
         var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
         var credit = [tag, p.cr, p.lic].filter(Boolean).join(" · ");
-        ctx.font = "400 22px " + fontStack;
-        var creditLines = canvasWrap(ctx, credit, 520, 1);
+        ctx.fillStyle = muted;
+        ctx.font = "400 24px " + fontStack;
         ctx.textAlign = "right";
-        if (creditLines.length) ctx.fillText(creditLines[0], W - PAD, 1288);
+        var creditLines = canvasWrap(ctx, credit, CW, 1);
+        if (creditLines.length) ctx.fillText(creditLines[0], W - PAD, y + 34);
       }
+      y += 44;
+
+      /* 상세 섹션 전부 */
+      sections.forEach(function (sec) {
+        ctx.strokeStyle = lineCol;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(PAD, y);
+        ctx.lineTo(W - PAD, y);
+        ctx.stroke();
+        y += 14;
+        if (sec.title) {
+          ctx.fillStyle = amber;
+          ctx.font = "700 32px " + fontStack;
+          ctx.textAlign = rtl ? "right" : "left";
+          ctx.fillText(sec.title, textX, y + 36);
+          y += 58;
+        }
+        ctx.fillStyle = inkSoft;
+        ctx.font = "400 34px " + fontStack;
+        ctx.textAlign = rtl ? "right" : "left";
+        sec.lines.forEach(function (ln, i) { ctx.fillText(ln, textX, y + 38 + i * 52); });
+        y += sec.lines.length * 52 + 30;
+      });
+
+      /* 연관 차종 */
+      if (rel.length) {
+        ctx.strokeStyle = lineCol;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(PAD, y);
+        ctx.lineTo(W - PAD, y);
+        ctx.stroke();
+        y += 14;
+        ctx.fillStyle = amber;
+        ctx.font = "700 32px " + fontStack;
+        ctx.textAlign = rtl ? "right" : "left";
+        ctx.fillText(t("rel.title"), textX, y + 36);
+        y += 58;
+        var relW = (CW - 20) / 2;
+        rel.forEach(function (r, i) {
+          var x = PAD + (i % 2) * (relW + 20);
+          var ry = y + Math.floor(i / 2) * 170;
+          canvasRoundRect(ctx, x, ry, relW, 150, 28);
+          ctx.fillStyle = paper;
+          ctx.fill();
+          ctx.strokeStyle = lineCol;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          var rimg = relImgs[i];
+          ctx.save();
+          canvasRoundRect(ctx, x + 20, ry + 20, 110, 110, 24);
+          ctx.clip();
+          if (rimg && rimg.naturalWidth) {
+            var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight);
+            try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
+            ctx.drawImage(rimg, x + 20 + (110 - rimg.naturalWidth * rs) / 2,
+              ry + 20 + (110 - rimg.naturalHeight * rs) / 2,
+              rimg.naturalWidth * rs, rimg.naturalHeight * rs);
+            try { ctx.filter = "none"; } catch (e) {}
+          } else {
+            ctx.fillStyle = r.tea.accentSoft || paper3;
+            ctx.fillRect(x + 20, ry + 20, 110, 110);
+            ctx.fillStyle = r.tea.accent || ink;
+            ctx.font = "700 56px " + fontStack;
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(r.tea.hanja || "茶", x + 75, ry + 78);
+            ctx.textBaseline = "alphabetic";
+          }
+          ctx.restore();
+          ctx.textAlign = "left";
+          ctx.fillStyle = ink;
+          ctx.font = "700 34px " + fontStack;
+          canvasWrap(ctx, r.tea.name, relW - 166, 2).forEach(function (ln, j) {
+            ctx.fillText(ln, x + 150, ry + 58 + j * 42);
+          });
+          ctx.fillStyle = amber;
+          ctx.font = "400 28px " + fontStack;
+          var why = canvasWrap(ctx, r.reasonLabel || t(r.reason), relW - 166, 1);
+          if (why.length) ctx.fillText(why[0], x + 150, ry + 122);
+        });
+        y += Math.ceil(rel.length / 2) * 170 - 20 + 30;
+      }
+
+      /* 아래쪽 브랜드 */
+      ctx.fillStyle = muted;
+      ctx.font = "600 26px " + fontStack;
+      ctx.textAlign = "left";
+      ctx.fillText("티키피디아  TEAKIPEDIA", PAD, y + 40);
 
       var fileName = "티키피디아-" + String(item.name || item.id).replace(/[\\/:*?"<>|]/g, "") + ".png";
       var download = function (href) {
@@ -3500,32 +3626,12 @@
     card.addEventListener("pointerleave", cancel);
   }
 
-  function cardHtml(item) {
-    var open = guideState.open === item.id;
-    var isGroup = item.kind === "group";
-    var native = D.nativeOf(item, lang);
-    var nativeLine = [];
-    var enName = item.sub || "";
-    var nameLow = (item.name || "").toLowerCase();
-    if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(esc(enName));
-    if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(esc(native));
-
-    var facts = [
-      [t("fact.temp"), item.tempRange],
-      [t("fact.leaf"), item.leaf + " / " + item.water],
-      [t("fact.first"), fmtDur(item.steeps[0]) + (!isGroup && item.rounds ? " · " + item.rounds : "")]
-    ];
-    if (!isGroup && item.caffeine) {
-      var cf2 = item.caffeine;
-      facts.push([t("caf.label"), cf2[0] === "none" ? t("caf.none") : t("caf." + cf2[0]) + " " + cf2[1] + "~" + cf2[2] + "mg"]);
-    }
-
+  /* 차 상세 섹션 — 화면 카드와 이미지 저장이 같은 순서·내용을 씁니다 */
+  function teaDetailSections(item) {
     var details = [];
-    if (isGroup) {
+    if (item.kind === "group") {
       details.push([t("detail.process"), item.process]);
-      details.push(["", (item.varieties || []).map(function (v) {
-        return '<span class="tag">' + esc(v) + "</span>";
-      }).join("")]);
+      details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
       if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
       if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
       if (item.keep) details.push([t("detail.keep"), item.keep]);
@@ -3565,11 +3671,37 @@
       if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
       if (item.keep) details.push([t("detail.keep"), item.keep]);
     }
+    return details.filter(function (d) { return !!d[1]; });
+  }
+
+  function cardHtml(item) {
+    var open = guideState.open === item.id;
+    var isGroup = item.kind === "group";
+    var native = D.nativeOf(item, lang);
+    var nativeLine = [];
+    var enName = item.sub || "";
+    var nameLow = (item.name || "").toLowerCase();
+    if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(esc(enName));
+    if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(esc(native));
+
+    var facts = [
+      [t("fact.temp"), item.tempRange],
+      [t("fact.leaf"), item.leaf + " / " + item.water],
+      [t("fact.first"), fmtDur(item.steeps[0]) + (!isGroup && item.rounds ? " · " + item.rounds : "")]
+    ];
+    if (!isGroup && item.caffeine) {
+      var cf2 = item.caffeine;
+      facts.push([t("caf.label"), cf2[0] === "none" ? t("caf.none") : t("caf." + cf2[0]) + " " + cf2[1] + "~" + cf2[2] + "mg"]);
+    }
+
+    var details = teaDetailSections(item);
 
     var detailHtml = details
       .map(function (d) {
         if (!d[1]) return "";
-        if (!d[0]) return '<div class="detail"><div class="tags">' + d[1] + "</div></div>";
+        if (!d[0]) return '<div class="detail"><div class="tags">' + (d[2] || []).map(function (v) {
+          return '<span class="tag">' + esc(v) + "</span>";
+        }).join("") + "</div></div>";
         return '<div class="detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
       })
       .join("");
