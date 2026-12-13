@@ -52432,22 +52432,8 @@ window.TEAFaiData = (function () {
     "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "pg": "https://commons.wikimedia.org/wiki/File:Dried_lemon_slices.jpg"
   },
-  "black-sylhet": {
-    "f": "black-sylhet.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
-  "black-lahijan": {
-    "f": "black-lahijan.jpg",
-    "m": "family",
-    "cr": "Teakipedia AI image",
-    "lic": "",
-    "lu": "",
-    "pg": ""
-  },
+  "black-sylhet": {"f": "black-dooars.jpg", "m": "similar", "cr": "Oraola", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Assam-hajua.jpg"},
+  "black-lahijan": {"f": "black-keemun.jpg", "m": "similar", "cr": "Whiteness", "lic": "CC BY-SA 4.0", "lu": "https://creativecommons.org/licenses/by-sa/4.0", "pg": "https://commons.wikimedia.org/wiki/File:Keemun_FOP_(2).JPG"},
   "green-tamaryokucha": {
     "f": "green-tamaryokucha.jpg",
     "m": "exact",
