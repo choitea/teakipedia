@@ -4124,6 +4124,18 @@ body.modal-open {
 
 
 
+/* 찻잎·차 상식 사진 색감 — 마른 잎의 바랜 색과 밝게 날아간 사진을
+   싱그럽고 생동감 있게. 스토어 상품 사진은 실제 색 유지 위해 제외. */
+.tea-thumb img,
+.tea-photo img,
+.today-main img,
+.mini-card img,
+.culture-thumb,
+.culture-hero,
+.culture-photo {
+  filter: saturate(1.18) contrast(1.07) brightness(1.01);
+}
+
 .tea-photo {
   margin: 0 0 12px;
 }
