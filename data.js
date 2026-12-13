@@ -33925,7 +33925,7 @@ window.TEAFaiData = (function () {
     "hanja": "盧",
     "sub": "Rwanda Black Tea",
     "alias": [
-      "르완다 홍차",
+      "홍차 (르완다)",
       "루케리",
       "Black Tea (Rwanda)",
       "Rwanda Black Tea"
@@ -33969,7 +33969,7 @@ window.TEAFaiData = (function () {
       ]
     },
     "ko": {
-      "name": "홍차 (르완다)",
+      "name": "르완다 홍차",
       "oneLine": "안개 낀 해발 1,600m 고지대에서 천천히 자란 르완다 홍차 — 몰트에 밝은 산미가 겹치고 케냐 차보다 부드럽게 남습니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g",
