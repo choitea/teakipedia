@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 538종을 27개 언어로 수록
+   · 계열 9종 · 품종 540종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -3626,11 +3626,11 @@ window.TEAFaiData = (function () {
       x: {
         ko: [
           "위조 → 살청 → 유념 → 건조. 산화 15~20%의 경발효 우롱으로 만듭니다.",
-          "대만 차업개량장이 1981년에 12호로 등록한 품종입니다. 우유 같은 향은 품종 자체에서 나는 천연 유향이고, 시중의 밀키 우롱 가운데에는 같은 이름을 쓰면서 향을 따로 입힌 가향 제품도 있어 라벨의 원료 표기를 보는 것이 좋습니다."
+          "대만 차업개량장이 1981년에 12호로 등록한 품종입니다. 타이농 8호를 어미로, 대만 지방 품종 경지홍심을 아비로 교배한 품종으로, 우유 같은 향은 품종 자체에서 나는 천연 유향이고, 시중의 밀키 우롱 가운데에는 같은 이름을 쓰면서 향을 따로 입힌 가향 제품도 있어 라벨의 원료 표기를 보는 것이 좋습니다."
         ],
         en: [
           "Withering → firing → rolling → drying, as a lightly oxidised oolong of 15–20 per cent.",
-          "Registered by Taiwan's Tea Research and Extension Station as No. 12 in 1981. The milky note is natural to the cultivar; some products sold as milk oolong are the same leaf with flavour added, so the ingredient list is worth reading."
+          "Crossed from Tainong No. 8 and the Taiwanese landrace Yingzhi Hongxin, and registered by Taiwan's Tea Research and Extension Station as No. 12 in 1981. The milky note is natural to the cultivar; some products sold as milk oolong are the same leaf with flavour added, so the ingredient list is worth reading."
         ],
         "zh-CN": [
           "萎凋 → 杀青 → 揉捻 → 干燥，做成发酵15~20%的轻发酵乌龙。",
@@ -28729,6 +28729,8 @@ window.TEAFaiData = (function () {
     "oolong-honey": ["mid", 25, 45],
     "oolong-hongshui": ["high", 35, 55],
     "oolong-huangjingui": ["mid", 25, 45],
+    "oolong-huangdan": ["mid", 25, 45],
+    "oolong-yingzhi-hongxin": ["mid", 25, 45],
     "oolong-jasmine": ["mid", 25, 45],
     "oolong-jin-xuan": ["mid", 25, 45],
     "oolong-lishan": ["mid", 25, 45],
@@ -31979,7 +31981,9 @@ window.TEAFaiData = (function () {
     "sub": "Huang Jin Gui",
     "alias": [
       "황금계",
-      "황단"
+      "황금계 우롱",
+      "黃金桂",
+      "黄金桂"
     ],
     "hz": "黃金桂",
     "hs": "黄金桂",
@@ -32029,7 +32033,7 @@ window.TEAFaiData = (function () {
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
       "origin": "복건성 안계, 해발 400~800m.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조.",
-      "story": "황단 품종의 누런 잎에서 ‘황단’이라는 이름이 왔고, ‘황금계’는 황금빛 찻물과 계화 같은 향에서 붙은 이름이라고 전합니다.",
+      "story": "황단은 품종 이름이고 황금계는 그 품종으로 만든 차의 이름입니다. 처음에는 차 이름도 황염(黃棪)이었으나 동남아로 수출해 인기가 높아지면서, 탕색이 황금색이고 계화향이 난다는 뜻으로 황금계로 바꿨다고 전합니다. 싹이 일찍 돋아 철관음보다 약 20일 빨리 수확하고 난화향과 계화향이 함께 나 ‘일조이향(一早二香)’이라 불렸으며, 1985년 중국 명차로 선정됐습니다.",
       "flavor": "밀크티 같은 크림 향과 꽃 향, 가벼운 단맛. 철관음보다 산화가 가볍습니다.",
       "pairing": "가벼운 디저트와 제철 과일, 단독 음용과 잘 어울립니다. 밀크티 같은 크림 향과 꽃향이 담백한 과자의 버터 향과 어울리고, 가벼운 단맛이 입안을 산뜻하게 마무리합니다. 철관음보다 힘이 약하니 진한 양념 요리에는 향이 밀립니다.",
       "brewTip": "95도에서 짧게. 향이 세므로 2포부터 마시면 좋습니다.",
@@ -32045,7 +32049,7 @@ window.TEAFaiData = (function () {
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
       "origin": "Anxi, Fujian, 400–800 m.",
       "process": "Withered, shaken, fired, rolled, dried.",
-      "story": "The bush's yellowish leaf gives the name Huangdan; 'golden cassia' is said to name the golden liquor and osmanthus-like scent.",
+      "story": "Huangdan is the cultivar; Huang Jin Gui is the tea made from it. The tea was first called Huangyan, but as exports to Southeast Asia made it popular it was renamed 'golden cassia' for its golden liquor and osmanthus-like scent. It buds early, is picked about 20 days before Tieguanyin, and carries orchid and osmanthus fragrance together — hence 'one early, two fragrances'. It was named a famous Chinese tea in 1985.",
       "flavor": "Creamy, milk-tea-like aroma with flowers and light sweetness; lighter than Tieguanyin.",
       "pairing": "It suits light desserts, seasonal fruit and drinking alone. The milk-tea-like cream aroma and florals meet the butteriness of plain baked goods, and the light sweetness leaves a fresh finish. It is gentler than Tieguanyin, so heavily seasoned dishes will push its aroma aside.",
       "brewTip": "Short at 95 °C; start from the second infusion to let the aroma settle.",
@@ -32061,7 +32065,7 @@ window.TEAFaiData = (function () {
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
       "origin": "福建安溪，海拔400~800米。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。",
-      "story": "黄旦之名源于叶色偏黄；“黄金桂”则指汤色金黄、香气如桂。",
+      "story": "黄旦是品种名，黄金桂是用该品种制成的茶名。起初茶名也叫黄棪，后因出口东南亚而受欢迎，取汤色金黄、香气如桂之意改名为黄金桂。其芽萌发早，比铁观音约早20天采摘，兼具兰花香与桂花香，称“一早二香”，1985年被评为中国名茶。",
       "flavor": "奶香与花香，轻甜，比铁观音氧化更轻。",
       "pairing": "适合清淡甜点、时令水果和单独饮用。如奶茶般的奶油香与花香遇上原味烘焙点心的黄油感，轻盈的甘甜留下清新收尾。它比铁观音更温和，调味浓重的菜肴会把它的香气推到一边。",
       "brewTip": "95度短泡，从第二泡喝起。",
@@ -32085,6 +32089,206 @@ window.TEAFaiData = (function () {
       "keywords": "黃金桂 黃旦 安溪 烏龍 透天香"
     },
     "originCountryCode": "cn"
+  },
+  {
+    "id": "oolong-huangdan",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "旦",
+    "sub": "Huang Dan",
+    "alias": [
+      "황단 우롱",
+      "황염",
+      "黃旦",
+      "黄旦",
+      "黃棪",
+      "Huang Dan",
+      "Huangdan"
+    ],
+    "hz": "黃旦",
+    "hs": "黄旦",
+    "rom": "Huang Dan",
+    "temp": 95,
+    "tempRange": "90~98℃",
+    "leaf": "7g",
+    "water": "110ml",
+    "steeps": [
+      30,
+      20,
+      25
+    ],
+    "maxSteep": 6,
+    "oxidationValue": 35,
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "ko": {
+      "name": "황단",
+      "oneLine": "복건 안계 나암 원산의 우롱 품종 — 이 품종으로 만든 차가 황금계이며, 계화향과 난화향, 황금빛 탕색으로 이름났습니다.",
+      "oxidation": "약 35%",
+      "ratioNote": "개완 110ml에 7g",
+      "rounds": "6회",
+      "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
+      "origin": "중국 복건성 안계현 나암 일대. 안계 우롱의 대표 산지입니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조. 황금계로 만들 때는 산화를 가볍게 해 꽃향을 앞세웁니다.",
+      "story": "황단은 품종 이름이고, 황금계(黃金桂)는 그 품종으로 만든 차의 이름입니다. 처음에는 차 이름도 황염(黃棪)이었으나 동남아로 수출해 인기가 높아지면서, 탕색이 황금색이고 계화향이 난다는 뜻으로 황금계로 바꿨다고 전합니다. 싹이 일찍 돋아 철관음보다 약 20일 빨리 수확하고 난화향과 계화향이 함께 나 ‘일조이향(一早二香)’이라 불렸으며, 황금계는 1985년 중국 명차로 선정됐습니다. 황단은 철관음과 교배한 황관음·금관음 등 현대 교배 품종의 부모 품종이기도 합니다.",
+      "flavor": "계화향과 난화향이 겹치는 화사한 꽃향, 황금빛 탕색, 맑고 달콤한 단맛. 철관음보다 가볍고 향이 먼저 퍼집니다.",
+      "pairing": "가벼운 디저트와 제철 과일, 단독 음용과 잘 어울립니다. 계화·난화의 꽃향이 담백한 과자의 버터 향과 어울리고, 맑은 단맛이 입안을 산뜻하게 마무리합니다. 진한 양념 요리에는 향이 밀리니 피하는 편이 좋습니다.",
+      "brewTip": "95도에서 짧게. 향이 세므로 첫 물은 가볍게 버리고 2포부터 마시면 좋습니다.",
+      "keep": "밀봉 냉장. 향이 날아가기 쉬워 개봉 후 빨리 마십니다. 구매할 때는 품종명 황단과 차 이름 황금계를 함께 확인하세요.",
+      "keywords": "황단 황금계 황염 안계 나암 우롱 계화향 난화향 일조이향 황관음 금관음 Huang Dan"
+    },
+    "en": {
+      "name": "Huang Dan",
+      "oneLine": "An oolong cultivar from Luoyan, Anxi, Fujian — the tea made from it is Huang Jin Gui, famed for osmanthus and orchid fragrance and a golden liquor.",
+      "oxidation": "about 35%",
+      "ratioNote": "7 g in a 110 ml gaiwan",
+      "rounds": "6 infusions",
+      "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
+      "origin": "Luoyan, Anxi County, Fujian, China — a classic Anxi oolong district.",
+      "process": "Withered, shaken, fired, rolled, dried; as Huang Jin Gui the oxidation is kept light so the flowers lead.",
+      "story": "Huangdan is the cultivar name; Huang Jin Gui (golden cassia) is the tea made from it. The tea was first called Huangyan, but as exports to Southeast Asia made it popular it was renamed for its golden liquor and osmanthus-like scent. It buds early and is picked about 20 days before Tieguanyin, carrying orchid and osmanthus fragrance together — 'one early, two fragrances' — and Huang Jin Gui was named a famous Chinese tea in 1985. Huangdan is also a parent of modern crosses with Tieguanyin such as Huang Guanyin and Jin Guanyin.",
+      "flavor": "Bright osmanthus and orchid florals over a golden liquor, clear and sweet; lighter than Tieguanyin, with the aroma arriving first.",
+      "pairing": "It suits light desserts, seasonal fruit and drinking alone. The osmanthus-orchid florals meet the butteriness of plain baked goods, and the clear sweetness leaves a fresh finish. Heavily seasoned dishes will push its aroma aside.",
+      "brewTip": "Short at 95 °C; rinse lightly and start from the second infusion.",
+      "keep": "Sealed and cold; the aroma fades fast once opened. When buying, check both the cultivar name Huangdan and the tea name Huang Jin Gui.",
+      "keywords": "Huang Dan Huangdan Huang Jin Gui Anxi Luoyan oolong osmanthus orchid Huang Guanyin Jin Guanyin"
+    },
+    "zh-CN": {
+      "name": "黄旦",
+      "oneLine": "福建安溪罗岩原产的乌龙品种——用它制成的茶叫黄金桂，以桂花香、兰花香和金黄汤色闻名。",
+      "oxidation": "约35%",
+      "ratioNote": "110毫升盖碗配7克",
+      "rounds": "6泡",
+      "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
+      "origin": "中国福建省安溪县罗岩一带，安溪乌龙的代表产区。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。制成黄金桂时氧化较轻，以花香为先。",
+      "story": "黄旦是品种名，黄金桂是用该品种制成的茶名。起初茶名也叫黄棪，后因出口东南亚而受欢迎，取汤色金黄、香气如桂之意改名为黄金桂。其芽萌发早，比铁观音约早20天采摘，兼具兰花香与桂花香，称“一早二香”；黄金桂于1985年被评为中国名茶。黄旦也是与铁观音杂交的黄观音、金观音等现代品种的亲本。",
+      "flavor": "桂花香与兰花香交叠的明亮花香，金黄汤色，清甜爽口。比铁观音更轻，香气先行。",
+      "pairing": "适合清淡甜点、时令水果和单独饮用。桂花与兰花的花香遇上原味烘焙点心的黄油感，清甜留下清新收尾。调味浓重的菜肴会盖住它的香气。",
+      "brewTip": "95度短泡，轻洗茶后从第二泡喝起。",
+      "keep": "密封冷藏，开封后尽快喝完。购买时请同时确认品种名黄旦与茶名黄金桂。",
+      "keywords": "黄旦 黄金桂 黄棪 安溪 罗岩 乌龙 桂花香 兰花香 一早二香 黄观音 金观音"
+    },
+    "zh-TW": {
+      "name": "黃旦",
+      "oneLine": "福建安溪羅岩原產的烏龍品種——用它製成的茶叫黃金桂，以桂花香、蘭花香和金黃湯色聞名。",
+      "oxidation": "約35%",
+      "ratioNote": "110毫升蓋碗配7克",
+      "rounds": "6泡",
+      "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
+      "origin": "中國福建省安溪縣羅岩一帶，安溪烏龍的代表產區。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。製成黃金桂時氧化較輕，以花香為先。",
+      "story": "黃旦是品種名，黃金桂是用該品種製成的茶名。起初茶名也叫黃棪，後因出口東南亞而受歡迎，取湯色金黃、香氣如桂之意改名為黃金桂。其芽萌發早，比鐵觀音約早20天採摘，兼具蘭花香與桂花香，稱「一早二香」；黃金桂於1985年被評為中國名茶。黃旦也是與鐵觀音雜交的黃觀音、金觀音等現代品種的親本。",
+      "flavor": "桂花香與蘭花香交疊的明亮花香，金黃湯色，清甜爽口。比鐵觀音更輕，香氣先行。",
+      "pairing": "適合清淡甜點、時令水果和單獨飲用。桂花與蘭花的花香遇上原味烘焙點心的奶油感，清甜留下清新收尾。調味濃重的菜會蓋住它的香氣。",
+      "brewTip": "95度短泡，輕洗茶後從第二泡喝起。",
+      "keep": "密封冷藏，開封後儘快喝完。購買時請同時確認品種名黃旦與茶名黃金桂。",
+      "keywords": "黃旦 黃金桂 黃棪 安溪 羅岩 烏龍 桂花香 蘭花香 一早二香 黃觀音 金觀音"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "oolong-yingzhi-hongxin",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "紅",
+    "sub": "Yingzhi Hongxin",
+    "alias": [
+      "경지홍심 우롱",
+      "硬枝紅心",
+      "硬枝红心",
+      "Yingzhi Hongxin",
+      "Hard-stem Red Heart"
+    ],
+    "hz": "硬枝紅心",
+    "hs": "硬枝红心",
+    "rom": "Yingzhi Hongxin",
+    "temp": 92,
+    "tempRange": "88~95℃",
+    "leaf": "5g",
+    "water": "150ml",
+    "steeps": [
+      50,
+      35,
+      45
+    ],
+    "maxSteep": 5,
+    "oxidationValue": 25,
+    "originCountry": {
+      "ko": "대만",
+      "en": "Taiwan",
+      "zh-CN": "台湾",
+      "zh-TW": "台灣"
+    },
+    "ko": {
+      "name": "경지홍심",
+      "oneLine": "대만의 오래된 지방 품종 — 금훤의 아비, 취옥의 어미가 된 대만 우롱 육종의 뿌리입니다.",
+      "oxidation": "약 25%",
+      "ratioNote": "150ml에 5g",
+      "rounds": "5회",
+      "steepBasis": "92도에서 50초, 2포 35초, 3포 45초.",
+      "origin": "대만 북부 스먼·평림 일대에서 오래 재배해 온 지방 품종입니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조. 포종차와 우롱, 홍차로도 만듭니다.",
+      "story": "경지홍심은 대차 번호가 없는 대만 지방 품종으로, 가지가 단단하고 싹에 붉은 기운이 돌아 이름이 붙었습니다. 1938년 교배에서 타이농 8호와 만나 금훤(대차 12호)의 부본이 됐고, 타이농 80호와 만나 취옥(대차 13호)의 모본이 됐습니다. 두 품종 모두 1981년 명명돼 대만 우롱의 얼굴이 됐으니, 경지홍심은 그 뿌리에 있는 품종입니다.",
+      "flavor": "맑은 꽃향과 은은한 단맛, 단단한 몸통. 금훤의 둥근 단맛과 취옥의 치솟는 꽃향이 이 품종에서 갈라져 나왔습니다.",
+      "pairing": "담백한 과자와 견과류, 가벼운 중식과 잘 어울립니다. 맑은 꽃향이 기름진 맛을 끊어 주고 단단한 몸통이 음식의 풍미를 받칩니다. 향이 강한 디저트와는 서로 겹쳐 무거워질 수 있습니다.",
+      "brewTip": "92도 전후에서 짧게. 산화가 가벼운 포종식으로 만들면 꽃향이 먼저 옵니다.",
+      "keep": "밀봉해 서늘하고 건조하게. 개봉 후 3~6개월 안에 마시는 편이 좋습니다. 구매할 때는 금훤·취옥과 품종이 다른지 확인하세요.",
+      "keywords": "경지홍심 대만 지방품종 금훤 취옥 대차12호 대차13호 포종 우롱 Yingzhi Hongxin"
+    },
+    "en": {
+      "name": "Yingzhi Hongxin",
+      "oneLine": "An old Taiwanese landrace cultivar — father of Jin Xuan and mother of Cuiyu, a root of Taiwan oolong breeding.",
+      "oxidation": "about 25%",
+      "ratioNote": "5 g in 150 ml",
+      "rounds": "5 infusions",
+      "steepBasis": "92 °C: 50 seconds, then 35, then 45.",
+      "origin": "Long grown around Shimen and Pinglin in northern Taiwan.",
+      "process": "Withered, shaken, fired, rolled, dried; made as baozhong, oolong and black tea.",
+      "story": "Yingzhi Hongxin is a Taiwanese landrace with no TTES number, named for its hard stems and reddish buds. In the 1938 crosses it became the pollen parent of Jin Xuan (TTES No. 12) with Tainong No. 8, and the seed parent of Cuiyu (TTES No. 13) with Tainong No. 80. Both were named in 1981 and became faces of Taiwan oolong, so this cultivar sits at their root.",
+      "flavor": "Clear florals, gentle sweetness and a firm body — the source from which Jin Xuan's round sweetness and Cuiyu's soaring floral aroma diverged.",
+      "pairing": "It suits plain baked goods, nuts and light Chinese dishes. The clear florals cut richness while the firm body carries the food. Strongly scented desserts can make the pairing heavy.",
+      "brewTip": "Short around 92 °C; made baozhong-style, the florals arrive first.",
+      "keep": "Sealed, cool and dry; best within 3–6 months of opening. When buying, check it is not Jin Xuan or Cuiyu.",
+      "keywords": "Yingzhi Hongxin Taiwan landrace Jin Xuan Cuiyu TTES 12 TTES 13 baozhong oolong"
+    },
+    "zh-CN": {
+      "name": "硬枝红心",
+      "oneLine": "台湾古老的地方品种——金萱之父、翠玉之母，是台湾乌龙育种的根。",
+      "oxidation": "约25%",
+      "ratioNote": "150毫升配5克",
+      "rounds": "5泡",
+      "steepBasis": "92度泡50秒，第二泡35秒，第三泡45秒。",
+      "origin": "台湾北部石门、坪林一带长期栽培的地方品种。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。可制包种茶、乌龙茶与红茶。",
+      "story": "硬枝红心是没有台茶编号的台湾地方品种，因枝条坚硬、芽带红色而得名。1938年的杂交中，它与台农8号育成金萱（台茶12号）并为父本，又与台农80号育成翠玉（台茶13号）并为母本。两品种均于1981年命名，成为台湾乌龙的代表，硬枝红心正是其根源。",
+      "flavor": "清朗花香与淡淡甘甜，茶体扎实。金萱的圆润甘甜与翠玉高扬的花香都源于此品种。",
+      "pairing": "适合原味点心、坚果与清淡中餐。清朗花香能切开油腻，扎实茶体承得住食物风味。香气浓重的甜点会使搭配显得沉重。",
+      "brewTip": "92度左右短泡；制成包种茶式时花香先行。",
+      "keep": "密封置于阴凉干燥处，开封后3~6个月内饮用较佳。购买时请确认不是金萱或翠玉。",
+      "keywords": "硬枝红心 台湾 地方品种 金萱 翠玉 台茶12号 台茶13号 包种 乌龙"
+    },
+    "zh-TW": {
+      "name": "硬枝紅心",
+      "oneLine": "臺灣古老的地方品種——金萱之父、翠玉之母，是臺灣烏龍育種的根。",
+      "oxidation": "約25%",
+      "ratioNote": "150毫升配5克",
+      "rounds": "5泡",
+      "steepBasis": "92度泡50秒，第二泡35秒，第三泡45秒。",
+      "origin": "臺灣北部石門、坪林一帶長期栽培的地方品種。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。可製包種茶、烏龍茶與紅茶。",
+      "story": "硬枝紅心是沒有臺茶編號的臺灣地方品種，因枝條堅硬、芽帶紅色而得名。1938年的雜交中，它與臺農8號育成金萱（臺茶12號）並為父本，又與臺農80號育成翠玉（臺茶13號）並為母本。兩品種均於1981年命名，成為臺灣烏龍的代表，硬枝紅心正是其根源。",
+      "flavor": "清朗花香與淡淡甘甜，茶體扎實。金萱的圓潤甘甜與翠玉高揚的花香都源於此品種。",
+      "pairing": "適合原味點心、堅果與清淡中餐。清朗花香能切開油膩，扎實茶體承得住食物風味。香氣濃重的甜點會使搭配顯得沉重。",
+      "brewTip": "92度左右短泡；製成包種茶式時花香先行。",
+      "keep": "密封置於陰涼乾燥處，開封後3~6個月內飲用較佳。購買時請確認不是金萱或翠玉。",
+      "keywords": "硬枝紅心 臺灣 地方品種 金萱 翠玉 臺茶12號 臺茶13號 包種 烏龍"
+    },
+    "originCountryCode": "tw"
   },
   {
     "id": "oolong-benshan",
@@ -51748,6 +51952,8 @@ window.TEAFaiData = (function () {
   "oolong-shanlinxi": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
   "oolong-lishan": "t-morning t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
   "oolong-huangjingui": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
+  "oolong-huangdan": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
+  "oolong-yingzhi-hongxin": "t-morning t-afternoon a-floral b-medium k-sweet r-clean s-hot w-gongfu p-meal c-mid m-calm",
   "oolong-benshan": "t-morning t-afternoon a-floral a-grass b-medium k-sweet r-clean s-hot w-gongfu p-meal c-mid m-calm",
   "oolong-foshou": "t-afternoon t-night a-fruit a-floral b-full k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-cozy",
   "oolong-muzha-tieguanyin": "t-afternoon t-night a-roast a-fruit b-full k-sweet r-clean s-hot w-gongfu p-dessert c-high m-cozy",
@@ -51866,7 +52072,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 538종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 540종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -53890,6 +54096,22 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "https://www.curioustea.com/tea/oolong-tea/huang-jin-gui-golden-osmanthus-oolong/"
+  },
+  "oolong-huangdan": {
+    "f": "oolong-si-ji-chun.jpg",
+    "m": "family",
+    "cr": "Peaceeverywhere",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Huang_Jin_Gui_Tea.jpeg"
+  },
+  "oolong-yingzhi-hongxin": {
+    "f": "oolong-cuiyu.jpg",
+    "m": "similar",
+    "cr": "curioustea.com",
+    "lic": "",
+    "lu": "",
+    "pg": "https://www.curioustea.com/tea/oolong-tea/jade-oolong/"
   },
   "oolong-benshan": {
     "f": "oolong-benshan.jpg",
@@ -58272,6 +58494,24 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
+  },
+  "oolong-huangdan": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "oolong-yingzhi-hongxin": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
   },
   "oolong-benshan": {
     "ko": "중국",
