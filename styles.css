@@ -8086,3 +8086,23 @@ h3 {
   /* 메이슨리에서는 절대 배치라 height:100%가 목록 전체 높이가 됩니다 */
   #teaList.masonry .req-card { height: auto; }
 }
+
+/* 카드 길게 눌러 이미지로 저장 (2026-12-14 CHOI)
+   길게 누를 때 브라우저 기본 메뉴·글자 선택이 끼어들지 않게 합니다 */
+.tea-card {
+  -webkit-touch-callout: none;
+}
+.tea-card .tea-main {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.tea-photo img {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+}
+.card-save-hint {
+  margin: 12px 0 2px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
