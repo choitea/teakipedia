@@ -1012,7 +1012,7 @@
     var box = $("#beginnerBox");
     if (!box) return;
     var show =
-      guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all";
+      guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all" && !guideState.mark;
     if (!show) {
       /* 필터·검색 중에도 퀴즈 버튼만은 항상 보이게 (2026-12-04 CHOI: 퀴즈가 안 보인다는 지적) */
       box.hidden = false;
@@ -1645,7 +1645,7 @@
   /* ============================================================
      3. 차 백과
      ============================================================ */
-  var guideState = { q: "", filter: "all", open: null, sort: "name" };
+  var guideState = { q: "", filter: "all", open: null, sort: "name", mark: null };
 
   /* ---------- 보기 방식: 1열 리스트 ↔ 2열 그리드 ---------- */
   var VIEW_KEY = "teafai.viewmode.v1";
@@ -1821,10 +1821,40 @@
 
   /* 계열 버튼: 전체 → 녹차·우롱차·홍차·흑차(보이차)·백차·황차 → 화차·대용차·허브차·과일차
      가로 스크롤 없이 한눈에 보이도록 CSS(.chip-row.wrap)에서 줄바꿈합니다. */
+  /* 내 보유·위시리스트·마셔봄만 보기 (2026-12-13 CHOI).
+     계열 칩 아래 한 줄, 다시 누르면 해제되어 전체로 돌아갑니다. */
+  function renderMarkChips() {
+    var wrap = $("#markChips");
+    if (!wrap || typeof MARK_KINDS === "undefined") return;
+    var all = loadMarks();
+    var counts = { owned: 0, wish: 0, tried: 0 };
+    Object.keys(all).forEach(function (id) {
+      if (!D.byId(id)) return;
+      MARK_KINDS.forEach(function (k) { if (all[id] && all[id][k]) counts[k]++; });
+    });
+    wrap.innerHTML = "";
+    MARK_KINDS.forEach(function (kind) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip small mark-chip";
+      btn.setAttribute("aria-pressed", String(guideState.mark === kind));
+      btn.setAttribute("data-mark-chip", kind);
+      btn.innerHTML = '<span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
+        esc(t("marks." + kind)) + " (" + counts[kind] + ")";
+      btn.addEventListener("click", function () {
+        guideState.mark = guideState.mark === kind ? null : kind;
+        renderMarkChips();
+        renderTeaList();
+      });
+      wrap.appendChild(btn);
+    });
+  }
+
   function renderFilterChips() {
     var wrap = $("#filterChips");
     if (!wrap) return;
     renderSortSelects();
+    renderMarkChips();
     var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }].concat(
       orderedGroups().map(function (g) {
         return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
@@ -2219,6 +2249,7 @@
     orderedGroups().forEach(function (g) {
       if (guideState.filter !== "all" && guideState.filter !== g.id) return;
       var cards = sortedTeas(g.id).filter(function (item) {
+        if (guideState.mark && !markOf(item.id)[guideState.mark]) return false;
         if (!q) return true;
         return haystack(item).indexOf(q) >= 0;
       });
@@ -2238,7 +2269,7 @@
       cards.forEach(function (item) {
         out.push(cardHtml(item));
       });
-      if (guideState.filter === "all" && !q) {
+      if (guideState.filter === "all" && !q && !guideState.mark) {
         var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", fruit: "adSlotGuide8" }[g.id];
         if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
       }
@@ -2247,14 +2278,16 @@
     if (!out.length) {
       list.innerHTML =
         '<div class="empty">' +
-        t("guide.empty", { q: esc(guideState.q) }) +
+        (guideState.mark && !q
+          ? esc(t("marks.empty", { mark: t("marks." + guideState.mark) }))
+          : t("guide.empty", { q: esc(guideState.q) })) +
         "</div>" +
-        teaRequestHtml(guideState.q.trim());
+        (guideState.mark && !q ? "" : teaRequestHtml(guideState.q.trim()));
       bindTeaRequest(list);
       watchTeaMasonry(list);
       return;
     }
-    out.push(teaRequestHtml(guideState.q.trim()));
+    if (!guideState.mark || q) out.push(teaRequestHtml(guideState.q.trim()));
     list.innerHTML = out.join("");
     bindTeaRequest(list);
     renderBanners();
@@ -2342,6 +2375,7 @@
   function openTeaInGuide(id) {
     guideState.q = "";
     guideState.filter = "all";
+    guideState.mark = null;
     guideState.open = id;
     var input = $("#searchInput");
     if (input) input.value = "";
@@ -2535,6 +2569,8 @@
         syncMark(id, kind, on);
         btn.classList.toggle("on", on);
         btn.setAttribute("aria-pressed", String(on));
+        renderMarkChips();
+        if (guideState.mark === kind && !on) { renderTeaList(); return; }
         var card = btn.closest("[data-tea]");
         var dots = card ? card.querySelector("[data-mark-dots]") : null;
         if (dots) {

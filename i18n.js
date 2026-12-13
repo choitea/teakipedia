@@ -22040,7 +22040,38 @@ window.TEAFaiI18N = (function () {
     "fi": {"marks.owned": "Omistan", "marks.wish": "Toivelista", "marks.tried": "Maistettu"}
   };
   var YUE46 = {"marks.owned": "有", "marks.wish": "心願清單", "marks.tried": "飲過"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73];
+  /* ── 2026-12-13 V74: 내 표시 목록 빈 상태 27개 언어 ── */
+  var V74 = {
+    "ko": {"marks.empty": "아직 {mark} 표시한 차가 없어요. 차 상세에서 {mark} 버튼을 눌러보세요."},
+    "en": {"marks.empty": "No teas marked as {mark} yet. Tap the {mark} button on a tea's detail page."},
+    "zh-CN": {"marks.empty": "还没有标记为{mark}的茶。在茶的详情页点一下{mark}按钮吧。"},
+    "zh-TW": {"marks.empty": "還沒有標記為{mark}的茶。在茶的詳情頁點一下{mark}按鈕吧。"},
+    "ja": {"marks.empty": "まだ{mark}に付けたお茶がありません。お茶の詳細で{mark}ボタンを押してみてください。"},
+    "hi": {"marks.empty": "अभी {mark} के रूप में चिह्नित कोई चाय नहीं है। किसी चाय के विवरण में {mark} बटन दबाएँ।"},
+    "vi": {"marks.empty": "Chưa có trà nào được đánh dấu {mark}. Hãy nhấn nút {mark} trong trang chi tiết của một loại trà."},
+    "ar": {"marks.empty": "لا يوجد شاي موسوم بـ{mark} بعد. اضغط زر {mark} في صفحة تفاصيل أحد أنواع الشاي."},
+    "fr": {"marks.empty": "Aucun thé marqué {mark} pour l'instant. Touchez le bouton {mark} sur la fiche d'un thé."},
+    "th": {"marks.empty": "ยังไม่มีชาที่ทำเครื่องหมาย {mark} ลองกดปุ่ม {mark} ในหน้ารายละเอียดชาดู"},
+    "es": {"marks.empty": "Aún no hay tés marcados como {mark}. Toca el botón {mark} en el detalle de un té."},
+    "ru": {"marks.empty": "Пока нет чая с отметкой {mark}. Нажмите кнопку {mark} на странице чая."},
+    "tur": {"marks.empty": "Henüz {mark} olarak işaretlenmiş çay yok. Bir çayın detayında {mark} düğmesine dokunun."},
+    "it": {"marks.empty": "Nessun tè contrassegnato come {mark}. Tocca il pulsante {mark} nella scheda di un tè."},
+    "ms": {"marks.empty": "Belum ada teh ditanda {mark}. Ketik butang {mark} pada halaman butiran teh."},
+    "my": {"marks.empty": "{mark} အဖြစ် မှတ်သားထားသော လက်ဖက်ရည် မရှိသေးပါ။ လက်ဖက်ရည်အသေးစိတ်တွင် {mark} ခလုတ်ကို နှိပ်ပါ။"},
+    "km": {"marks.empty": "មិនទាន់មានតែដែលបានសម្គាល់ {mark} ទេ។ ចុចប៊ូតុង {mark} នៅក្នុងទំព័រលម្អិតរបស់តែ។"},
+    "mn": {"marks.empty": "{mark} гэж тэмдэглэсэн цай одоогоор алга. Цайны дэлгэрэнгүйд {mark} товчийг дарна уу."},
+    "ind": {"marks.empty": "Belum ada teh yang ditandai {mark}. Ketuk tombol {mark} di detail teh."},
+    "pt": {"marks.empty": "Ainda não há chás marcados como {mark}. Toque no botão {mark} no detalhe de um chá."},
+    "de": {"marks.empty": "Noch kein Tee als {mark} markiert. Tippe auf die Schaltfläche {mark} in der Tee-Detailansicht."},
+    "sv": {"marks.empty": "Inget te markerat som {mark} ännu. Tryck på knappen {mark} på ett tes detaljsida."},
+    "da": {"marks.empty": "Ingen te markeret som {mark} endnu. Tryk på knappen {mark} på en tes detaljeside."},
+    "nl": {"marks.empty": "Nog geen thee gemarkeerd als {mark}. Tik op de knop {mark} in het theedetail."},
+    "pl": {"marks.empty": "Nie ma jeszcze herbaty oznaczonej jako {mark}. Dotknij przycisku {mark} w szczegółach herbaty."},
+    "fi": {"marks.empty": "Yhtään teetä ei ole vielä merkitty {mark}. Napauta {mark}-painiketta teen tiedoissa."}
+  };
+  var YUE47 = {"marks.empty": "仲未有茶標記做{mark}。喺茶嘅詳情頁撳{mark}掣試下。"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -22100,6 +22131,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE44) merged[k] = YUE44[k];
       for (k in YUE45) merged[k] = YUE45[k];
       for (k in YUE46) merged[k] = YUE46[k];
+      for (k in YUE47) merged[k] = YUE47[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

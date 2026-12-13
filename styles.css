@@ -7958,3 +7958,7 @@ h3 {
     transition: none;
   }
 }
+
+/* 내 보유·위시리스트·마셔봄 필터 칩 (2026-12-13) */
+.guide-sticky .chip-row.wrap.mark-chips { margin-top: 6px; }
+.mark-chip .mark-dot { display: inline-block; vertical-align: -1px; margin-right: 5px; }
