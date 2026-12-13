@@ -6023,7 +6023,7 @@ window.TEAFaiData = (function () {
       hs: "茉莉花茶",
       rom: "Jasmine",
       sub: "Jasmine Green Tea",
-      alias: ["모리화차", "자스민차", "자스민"],
+      alias: ["모리화차", "자스민차", "자스민", "香片"],
       t: 85,
       tr: "80~90℃",
       l: "4g",
