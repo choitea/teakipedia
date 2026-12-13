@@ -48030,6 +48030,7 @@ window.TEAFaiData = (function () {
   "hanja": "平",
   "sub": "Bihar Tea",
   "alias": [
+    "비하르 홍차",
     "비하르",
     "키샨간지차",
     "인도 비하르 홍차"
@@ -48073,7 +48074,7 @@ window.TEAFaiData = (function () {
     ]
   },
   "ko": {
-    "name": "비하르 홍차",
+    "name": "비하르 CTC",
     "oneLine": "갠지스 평야 키샨간지의 CTC 홍차 — 우유와 향신료를 이기는 진하고 단단한 맛입니다.",
     "oxidation": "100%",
     "ratioNote": "200ml에 3g",
