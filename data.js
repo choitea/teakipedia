@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 541종을 27개 언어로 수록
+   · 계열 9종 · 품종 542종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28603,6 +28603,7 @@ window.TEAFaiData = (function () {
     "blend-earlgrey": ["high", 40, 70],
     "blend-englishbreakfast": ["high", 40, 70],
     "blend-guihua": ["mid", 25, 45],
+    "blend-peach-oolong": ["mid", 25, 45],
     "blend-hongkong": ["high", 40, 70],
     "blend-irish-breakfast": ["high", 40, 70],
     "blend-jasmine": ["mid", 20, 40],
@@ -34836,6 +34837,123 @@ window.TEAFaiData = (function () {
       "keywords": "桂花茶 桂林 窨制 花茶"
     },
     "originCountryCode": "cn"
+  },
+  {
+      "id": "blend-peach-oolong",
+      "group": "blend",
+      "kind": "tea",
+      "hanja": "桃",
+      "sub": "Peach Oolong",
+      "alias": [
+          "복숭아 우롱",
+          "백도 우롱",
+          "피치 오룡",
+          "蜜桃烏龍"
+      ],
+      "hz": "蜜桃烏龍",
+      "hs": "蜜桃乌龙",
+      "rom": "Peach Oolong",
+      "temp": 90,
+      "tempRange": "85~95℃",
+      "leaf": "3g",
+      "water": "200ml",
+      "steeps": [
+          180,
+          120,
+          150
+      ],
+      "maxSteep": 4,
+      "oxidationValue": 30,
+      "traits": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
+      "originCountry": {
+          "ko": "대만",
+          "en": "Taiwan",
+          "zh-CN": "台湾",
+          "zh-TW": "台灣"
+      },
+      "x": {
+          "ko": [
+              "대만 우롱차에 복숭아 향을 입힌 가향차입니다. 사계춘이나 금훤 같은 가볍게 산화한 대만 우롱을 베이스로, 복숭아 과즙·천연 향을 더하고 때로 마리골드 꽃잎을 섞습니다.",
+              "백도 우롱이라고도 부르며, 따뜻하게도 차갑게도 마시는 대만식 가향 우롱의 대표격입니다."
+          ],
+          "en": [
+              "A scented tea: Taiwanese oolong given a peach aroma. Lightly oxidised Taiwan oolong such as Si Ji Chun or Jin Xuan forms the base, with peach juice or natural peach flavour added and sometimes marigold petals.",
+              "Also called white peach oolong, it is a classic Taiwan-style scented oolong, drunk hot or iced."
+          ],
+          "zh-CN": [
+              "以台湾乌龙为茶坯、赋予蜜桃香的窨制茶。多用四季春、金萱等轻发酵台湾乌龙，加蜜桃汁或天然桃香，有时再配万寿菊花瓣。",
+              "也称白桃乌龙，是台湾风味花果乌龙的代表，冷热皆宜。"
+          ],
+          "zh-TW": [
+              "以台灣烏龍為茶坯、賦予蜜桃香的窨製茶。多用四季春、金萱等輕發酵台灣烏龍，加蜜桃汁或天然桃香，有時再配萬壽菊花瓣。",
+              "也稱白桃烏龍，是台灣風味花果烏龍的代表，冷熱皆宜。"
+          ]
+      },
+      "ko": {
+          "name": "피치 우롱",
+          "oneLine": "대만 우롱에 복숭아 향을 입힌 가향차 — 잘 익은 백도의 달콤한 향이 가벼운 우롱의 꽃향 위에 부드럽게 번집니다.",
+          "oxidation": "약 20~40% (베이스 우롱에 따름)",
+          "ratioNote": "200ml에 3g",
+          "rounds": "3~4회",
+          "steepBasis": "90도에서 3분, 2포 2분, 3포 2분 30초. 차갑게 마실 때는 진하게 우려 얼음에 붓습니다.",
+          "origin": "대만. 베이스는 사계춘·금훤 같은 가볍게 산화한 대만 우롱입니다.",
+          "process": "대만 우롱차에 복숭아 과즙·천연 복숭아 향을 입히고, 때로 마리골드 꽃잎을 섞어 색과 향을 더합니다.",
+          "story": "대만은 가향차와 과일차 문화가 발달한 곳으로, 백도 우롱은 찻집과 음료 가게에서 꾸준히 사랑받는 메뉴입니다. 복숭아는 동아시아에서 장수와 행운을 상징해 선물용 차로도 자주 오릅니다.",
+          "flavor": "잘 익은 복숭아의 달콤한 향, 베이스 우롱의 은은한 꽃향과 부드러운 단맛. 떫음이 적어 차갑게 마셔도 향이 또렷합니다.",
+          "pairing": "복숭아 타르트, 치즈케이크, 요거트, 신선한 과일과 잘 어울립니다. 복숭아 향이 디저트의 단맛과 겹쳐 풍미가 풍성해지고, 가벼운 우롱이 입안을 산뜻하게 정리합니다. 향이 강한 치즈나 매운 음식은 복숭아 향을 덮습니다.",
+          "brewTip": "90도 안팎. 끓는 물이면 복숭아 향이 날아가고 떫음만 남습니다. 냉침하면 향이 더 맑게 살아납니다.",
+          "keep": "밀봉해 서늘하고 건조하게. 복숭아 향은 개봉 후 서서히 줄어드니 몇 달 안에 마시는 것이 좋습니다. 구매할 때는 대만 우롱 베이스인지, 천연 향인지 확인하세요.",
+          "keywords": "피치 우롱 복숭아 우롱 백도 우롱 대만 가향차 사계춘 금훤 Peach Oolong"
+      },
+      "en": {
+          "name": "Peach Oolong",
+          "oneLine": "Taiwanese oolong scented with peach — ripe white-peach sweetness spreading softly over the light florals of the base oolong.",
+          "oxidation": "about 20–40% (depends on base)",
+          "ratioNote": "3 g to 200 ml",
+          "rounds": "3–4 infusions",
+          "steepBasis": "90 °C for 3 minutes, then 2, then 2½. For iced tea, brew strong and pour over ice.",
+          "origin": "Taiwan; the base is lightly oxidised Taiwan oolong such as Si Ji Chun or Jin Xuan.",
+          "process": "Taiwan oolong is scented with peach juice or natural peach flavour, sometimes blended with marigold petals for colour and aroma.",
+          "story": "Taiwan has a rich scented- and fruit-tea culture, and white peach oolong is a perennial favourite in teahouses and drink shops. The peach symbolises longevity and good luck in East Asia, so the tea is often given as a gift.",
+          "flavor": "Ripe peach sweetness over the gentle florals and soft sweetness of the base oolong; low in astringency, so the aroma stays clear even iced.",
+          "pairing": "Peach tart, cheesecake, yoghurt and fresh fruit pair well; the peach aroma layers over dessert sweetness while the light oolong refreshes the palate. Strong cheese or spicy food covers the peach scent.",
+          "brewTip": "Around 90 °C; boiling water drives off the peach aroma and leaves tannin. Cold-brewing keeps the scent especially clear.",
+          "keep": "Sealed, cool and dry; the peach scent fades after opening, so finish within a few months. Check that the base is Taiwan oolong and the flavouring natural.",
+          "keywords": "peach oolong white peach Taiwan scented tea si ji chun jin xuan"
+      },
+      "zh-CN": {
+          "name": "蜜桃乌龙",
+          "oneLine": "台湾乌龙赋予蜜桃香的窨制茶——熟透白桃的甜香，柔和地漫过轻乌龙的花香。",
+          "oxidation": "约20~40%（随茶坯）",
+          "ratioNote": "200毫升配3克",
+          "rounds": "3~4泡",
+          "steepBasis": "90度泡3分钟，第二泡2分钟，第三泡2分30秒。冷饮时泡浓后倒入冰块。",
+          "origin": "台湾，茶坯多为四季春、金萱等轻发酵台湾乌龙。",
+          "process": "在台湾乌龙中加入蜜桃汁或天然桃香，有时配万寿菊花瓣增色添香。",
+          "story": "台湾的花果茶文化发达，白桃乌龙是茶馆与饮品店长年受欢迎的品项。桃在东亚象征长寿与吉祥，因此也常作礼茶。",
+          "flavor": "熟桃的甜香，衬着茶坯乌龙淡淡的花香与柔甜；涩感低，冷饮香气依然清晰。",
+          "pairing": "与蜜桃塔、芝士蛋糕、酸奶和新鲜水果搭配很好；桃香与甜点的甜味叠加更显丰润，轻乌龙让口腔清爽。浓味奶酪或辛辣食物会盖住桃香。",
+          "brewTip": "90度左右，沸水会冲散桃香只剩涩。冷泡香气更清透。",
+          "keep": "密封阴凉干燥；桃香开封后渐散，数月内饮完。选购时确认是台湾乌龙茶坯、天然香料。",
+          "keywords": "蜜桃乌龙 白桃乌龙 台湾 窨制茶 四季春 金萱"
+      },
+      "zh-TW": {
+          "name": "蜜桃烏龍",
+          "oneLine": "台灣烏龍賦予蜜桃香的窨製茶——熟透白桃的甜香，柔和地漫過輕烏龍的花香。",
+          "oxidation": "約20~40%（隨茶坯）",
+          "ratioNote": "200毫升配3克",
+          "rounds": "3~4泡",
+          "steepBasis": "90度泡3分鐘，第二泡2分鐘，第三泡2分30秒。冷飲時泡濃後倒入冰塊。",
+          "origin": "台灣，茶坯多為四季春、金萱等輕發酵台灣烏龍。",
+          "process": "在台灣烏龍中加入蜜桃汁或天然桃香，有時配萬壽菊花瓣增色添香。",
+          "story": "台灣的花果茶文化發達，白桃烏龍是茶館與飲品店長年受歡迎的品項。桃在東亞象徵長壽與吉祥，因此也常作禮茶。",
+          "flavor": "熟桃的甜香，襯著茶坯烏龍淡淡的花香與柔甜；澀感低，冷飲香氣依然清晰。",
+          "pairing": "與蜜桃塔、起司蛋糕、優格和新鮮水果搭配很好；桃香與甜點的甜味疊加更顯豐潤，輕烏龍讓口腔清爽。濃味起司或辛辣食物會蓋住桃香。",
+          "brewTip": "90度左右，沸水會衝散桃香只剩澀。冷泡香氣更清透。",
+          "keep": "密封陰涼乾燥；桃香開封後漸散，數月內飲完。選購時確認是台灣烏龍茶坯、天然香料。",
+          "keywords": "蜜桃烏龍 白桃烏龍 台灣 窨製茶 四季春 金萱"
+      },
+      "originCountryCode": "tw"
   },
   {
     "id": "blend-thaitea",
@@ -52096,6 +52214,7 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
+  "blend-peach-oolong": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
   "blend-thaitea": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-iced s-milk p-dessert c-high m-energy",
   "blend-moroccan-mint": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
     "blend-irish-breakfast": "t-morning a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
@@ -52192,7 +52311,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 541종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 542종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -54401,6 +54520,14 @@ window.TEAFaiData = (function () {
     "lic": "",
     "lu": "",
     "pg": "https://www.chayepu.com/chinatea/darktea/211.html"
+  },
+  "blend-peach-oolong": {
+    "f": "oolong-si-ji-chun.jpg",
+    "m": "similar",
+    "cr": "Peaceeverywhere",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pg": "https://commons.wikimedia.org/wiki/File:Huang_Jin_Gui_Tea.jpeg"
   },
   "blend-guihua": {
     "f": "blend-guihua.jpg",
@@ -57390,6 +57517,15 @@ window.TEAFaiData = (function () {
     "code": "tw"
   },
   "oolong-beauty": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
+  },
+  "blend-peach-oolong": {
     "ko": "대만",
     "en": "Taiwan",
     "zh-CN": "台湾",
