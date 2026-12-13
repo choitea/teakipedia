@@ -356,7 +356,7 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-korea",
   "img": "images/culture/culture-korea.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Photo: Mai-Linh Doan · Wikimedia Commons (CC BY-SA 1.0)",
   "related": [
    "green-sejak",
    "green-hadong"
