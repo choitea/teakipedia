@@ -3191,12 +3191,12 @@
      이미지 아래에 함께 적습니다. */
   function cardSaveText(kind) {
     var map = {
-      ko: { hint: "카드를 길게 누르면 이미지로 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
-      en: { hint: "Long-press the card to save it as an image", saved: "Card image saved", failed: "Could not create the image" },
-      "zh-CN": { hint: "长按卡片可保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
-      "zh-TW": { hint: "長按卡片可儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
-      yue: { hint: "長撳卡片可以儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
-      ja: { hint: "カードを長押しすると画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
+      ko: { save: "저장", hint: "저장 버튼을 누르거나 카드를 길게 누르면 이미지로 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
+      en: { save: "Save", hint: "Tap Save or long-press the card to save it as an image", saved: "Card image saved", failed: "Could not create the image" },
+      "zh-CN": { save: "保存", hint: "点保存或长按卡片可保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
+      "zh-TW": { save: "儲存", hint: "點儲存或長按卡片可儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
+      yue: { save: "儲存", hint: "撳儲存或者長撳卡片可以儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
+      ja: { save: "保存", hint: "保存ボタンかカードの長押しで画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -3723,6 +3723,15 @@
       '" data-tea="' +
       item.id +
       '">' +
+      '<button class="tea-save" type="button" data-save-card="' +
+      item.id +
+      '" aria-label="' +
+      esc(cardSaveText("save")) +
+      '" title="' +
+      esc(cardSaveText("hint")) +
+      '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg><span>' +
+      esc(cardSaveText("save")) +
+      "</span></button>" +
       '<button class="tea-main" type="button" data-toggle="' +
       item.id +
       '" aria-expanded="' +
@@ -3916,6 +3925,12 @@
       });
     });
     $$(".tea-card", list).forEach(bindCardLongPress);
+    $$("[data-save-card]", list).forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        saveTeaCardImage(D.byId(btn.getAttribute("data-save-card")));
+      });
+    });
     $$("[data-timer]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-timer");
