@@ -2219,7 +2219,7 @@
             /(향|단맛|고소함|같은|닮은|닮아|처럼)/.test(after) &&
             !/넣고|넣어|섞어|섞은|함께|채워|채운|겹쳐|겹친|입힌|입혀|옮긴|옮겨|블렌드|재료로|재료가|쓰이는|쓰입니다|향을 더해/.test(after);
           if (!simile && !found[hit.id]) {
-            found[hit.id] = text.slice(Math.max(0, i - 40), i + hit.term.length + 40);
+            found[hit.id] = text.slice(Math.max(0, i - 80), i + hit.term.length + 80);
           }
           i += hit.term.length;
         } else i++;
@@ -2250,11 +2250,12 @@
        제다 설명에 같은 재료가 나오면 친척으로 잇습니다. 향 비유가
        섞이지 않게 소개·제다 문장만 봅니다. */
     var REL_INGREDIENTS = ["베르가못", "자스민", "백란", "주란", "대대화", "계화",
-      "연꽃", "진피", "청귤", "홍귤", "찹쌀향", "나미향", "현미", "버터", "연유",
-      "수레국화", "장미꽃잎", "계피", "생강", "카다멈", "정향"];
+      "연꽃", "진피", "청귤", "홍귤", "찹쌀향", "나미향", "현미", "연유",
+      "수레국화", "장미꽃잎"];
     var ingredients = {};
     teas.forEach(function (x) {
-      var s = [x.oneLine, x.process].filter(Boolean).join(" ");
+      /* 소개 문장의 향 비유("자스민 같은 꽃향")가 끼지 않게 제다만 봅니다 */
+      var s = x.process || "";
       ingredients[x.id] = REL_INGREDIENTS.filter(function (w) { return s.indexOf(w) >= 0; });
     });
     /* 명차 묶음 — "안계 4대 명차", "무이 4대 명총", "세계 3대 홍차"처럼
@@ -2268,7 +2269,7 @@
       var m;
       while ((m = re.exec(text))) {
         if (/[0-9]/.test(text.charAt(m.index - 1))) continue;
-        found[m[1] + m[2] + "대" + m[3]] = 1;
+        found[m[1] + " " + m[2] + "대 " + m[3]] = 1;
       }
       sets[x.id] = Object.keys(found);
     });
@@ -2300,10 +2301,10 @@
       if (x.id === item.id) return;
       var score = 0;
       var reasons = [];
-      function add(points, key) {
+      function add(points, key, label) {
         if (points <= 0) return;
         score += points;
-        reasons.push({ points: points, key: key });
+        reasons.push({ points: points, key: key, label: label || null });
       }
       var everyday = item.group === "everyday" || x.group === "everyday";
       /* 설명 언급 — 교배·재료 문맥이면 이유를 그렇게 적습니다.
@@ -2324,6 +2325,12 @@
           : /재료|원료|베이스|가향|인향|향(을|를)?\s*입히|향을 입힌|ingredient|base leaf/i.test(ctx) ? "rel.ingredient"
           : "rel.mention";
         add((fwd ? 55 : 0) + (rev ? 50 : 0) + (fwd && rev ? 15 : 0), key);
+        /* 블렌딩차의 재료 차 — 잉글리쉬 브렉퍼스트의 아쌈·기문처럼
+           배합 재료로 언급된 차는 재료 차로 앞세웁니다 */
+        if ((item.group === "blend" || x.group === "blend") &&
+            /섞|베이스|바탕|비중|중심|주 재료|앞세워|배합/.test(ctx)) {
+          add(70, "rel.ingredient", "재료 차");
+        }
       }
       /* 이름 계열 — 자스민 녹차·자스민꽃·자스민 용주, 우전 (제주)·우전 (하동) */
       var baseA = relBaseName(item.name);
@@ -2347,12 +2354,16 @@
         var sharedIng = (idx.ingredients[item.id] || []).filter(function (w) {
           return (idx.ingredients[x.id] || []).indexOf(w) >= 0;
         });
-        if (sharedIng.length) add(45, "rel.ingredient");
+        if (sharedIng.length) {
+          var scentWords = { "베르가못": 1, "자스민": 1, "백란": 1, "주란": 1, "대대화": 1, "계화": 1, "연꽃": 1 };
+          add(45, "rel.ingredient",
+            sharedIng[0] + (scentWords[sharedIng[0]] ? " 가향" : " 재료"));
+        }
         /* 명차 묶음 — 안계 4대 명차, 무이 4대 명총 등 */
-        var sharedSet = (idx.sets[item.id] || []).some(function (k) {
+        var sharedSet = (idx.sets[item.id] || []).filter(function (k) {
           return (idx.sets[x.id] || []).indexOf(k) >= 0;
-        });
-        if (sharedSet) add(80, "rel.set");
+        })[0];
+        if (sharedSet) add(80, "rel.set", sharedSet);
         /* 같은 제다 방식 — CTC끼리, 무이 암차끼리, 안계 우롱끼리 */
         var mine = idx.methods[item.id] || [];
         var theirs = idx.methods[x.id] || [];
@@ -2389,7 +2400,14 @@
       if (score >= 40) {
         reasons.sort(function (a, b) { return b.points - a.points; });
         var mateReason = reasons.filter(function (r) { return r.key === "rel.mate"; })[0];
-        out.push({ tea: x, score: score, reason: mateReason ? "rel.mate" : reasons[0] ? reasons[0].key : "rel.mention" });
+        var labeled = reasons.filter(function (r) { return r.label && r.label !== "재료 차"; })[0] ||
+          reasons.filter(function (r) { return r.label; })[0];
+        var topReason = mateReason || labeled || reasons[0];
+        out.push({
+          tea: x, score: score,
+          reason: topReason ? topReason.key : "rel.mention",
+          reasonLabel: lang === "ko" && topReason ? topReason.label : null
+        });
       }
     });
     out.sort(function (a, b) {
@@ -2493,7 +2511,7 @@
           '<button type="button" class="rel-card" data-rel-open="' + esc(x.id) + '">' +
           '<span class="rel-thumb">' + thumb + "</span>" +
           '<span class="rel-name">' + esc(x.name) + "</span>" +
-          '<span class="rel-why">' + esc(t(r.reason)) + "</span>" +
+          '<span class="rel-why">' + esc(r.reasonLabel || t(r.reason)) + "</span>" +
           "</button>"
         );
       }).join("") +
