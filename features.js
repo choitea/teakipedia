@@ -1328,7 +1328,9 @@
     lensReturnView = bridge() && A.view ? A.view : null;
     try { history.pushState({ teafaiLens: 1 }, ""); } catch (e) {}
   }
-  function lensHandleBack() {
+  function lensHandleBack(e) {
+    /* 연관 차종에서 원래 차로 돌아오는 뒤로 가기는 렌즈 복귀로 처리하지 않습니다 */
+    if (e && e.state && (e.state.teafaiTeaBack || e.state.teafaiTea)) return;
     if (!lensReturnView && lensReturnView !== "") return;
     var view = lensReturnView;
     lensReturnView = null;

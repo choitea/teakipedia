@@ -2071,6 +2071,288 @@
     return body;
   }
 
+  /* ============================================================
+     연관 차종 — 설명 밑에 이어서 읽을 차를 열거합니다.
+     연결고리는 점수로 매깁니다: 설명 언급(교배 부모·자손, 재료·원료는
+     문맥으로 가중) > 같은 제다 방식(CTC·무이 암차·안계 우롱·보이 등)
+     > 이름 계열 > 같은 산지 > 비슷한 향미. 무카페인은 실제 언급·이름
+     계열이 있을 때만 잇고, 기타(마테 계열 등)는 서로 이어 줍니다.
+     펼친 카드에서만 계산해 목록 렌더링을 무겁게 하지 않습니다.
+     ============================================================ */
+  var REL_GENERIC = {
+    "홍차": 1, "녹차": 1, "우롱차": 1, "백차": 1, "황차": 1, "흑차": 1, "보이차": 1,
+    "블렌딩차": 1, "무카페인": 1, "차": 1, "잎차": 1, "허브차": 1, "꽃차": 1, "대용차": 1,
+    "암차": 1, "무이암차": 1, "안계 우롱": 1, "고산 우롱": 1, "우롱": 1, "중국 홍차": 1,
+    "산차": 1, "계화향": 1, "먹는 차": 1, "대만 홍차": 1, "호남 홍차": 1, "하이난 홍차": 1,
+    "아미산 녹차": 1, "고산 녹차": 1, "기문계 홍차": 1, "일본 3대 명차": 1,
+    "중국": 1, "대만": 1, "일본": 1, "한국": 1, "인도": 1, "스리랑카": 1
+  };
+  var REL_METHODS = [
+    { key: "ctc", w: 65, test: function (x, s) {
+        return x.group === "black" && !/오서독스|Orthodox/i.test(x.name) && /(^|[^A-Za-z])CTC([^A-Za-z]|$)/.test(s) &&
+          !/CTC\s*(없이|가 아닌|와 달리)/.test(s) &&
+          (/CTC/.test(x.name) || /(대부분|주류|가공|방식|분쇄|기계)[^。]{0,14}CTC|CTC[^。]{0,14}(방식|가공|분쇄|기계|홍차|잎|주류)/.test(s));
+      } },
+    { key: "rock", w: 55, test: function (x, s) { return x.group === "oolong" && /암차|岩茶|rock tea/i.test(s); } },
+    { key: "anxi", w: 55, test: function (x, s) { return x.group === "oolong" && /안계|安溪|Anxi/.test(s); } },
+    { key: "puer", w: 50, test: function (x, s) { return x.group === "dark" && /보이|普洱|pu-?er/i.test(s); } },
+    { key: "smoked", w: 45, test: function (x, s) { return /훈연|연기 향|smoked|smoky/i.test(s); } },
+    { key: "scented", w: 40, test: function (x, s) { return /가향|인향|窨制|향 입히|scented/i.test(s); } },
+    { key: "powder", w: 40, test: function (x, s) { return /말차|분말|가루차|matcha|powder/i.test(x.name + " " + (x.process || "")); } },
+    { key: "pressed", w: 35, test: function (x, s) { return /병차|압착|긴압|pressed/i.test(s); } }
+  ];
+  var relIndexCache = { lang: null, index: null };
+
+  function relText(item) {
+    var rd = readingFor(item) || {};
+    return [item.oneLine, item.origin, item.story, item.process, rd.history, rd.terroir, rd.story]
+      .filter(function (v) { return !!v; }).join("\n");
+  }
+  function relBaseName(name) {
+    return String(name || "").replace(/\s*\([^)]*\)\s*$/, "").trim();
+  }
+  function relIsLetter(c) {
+    return !!c && /[0-9A-Za-z\u3130-\uD7A3\u4E00-\u9FFF\u3040-\u30FF]/.test(c);
+  }
+  function relOriginTokens(item) {
+    var out = {};
+    String(item.origin || "").split(/[^0-9A-Za-z\u3130-\uD7A3\u4E00-\u9FFF]+/).forEach(function (tok) {
+      if (!tok || tok.length < 2 || REL_GENERIC[tok]) return;
+      if (/^(해발|일대|지역|산지|고원|차밭|중심|대표|유명|곳|곳입니다|입니다)$/.test(tok)) return;
+      out[tok] = 1;
+      var stripped = tok.replace(/(성|현|시|군|구|섬)$/, "");
+      if (stripped.length >= 2 && stripped !== tok) out[stripped] = 1;
+    });
+    return out;
+  }
+
+  function buildRelIndex() {
+    if (relIndexCache.lang === lang && relIndexCache.index) return relIndexCache.index;
+    var teas = D.teas || [];
+    /* 이름·별칭 → 차. 이름이 겹치면 이름 > 별칭 > 괄호 뺀 이름 순으로
+       한 차만 남기고, 같은 등급에서 겹치면 어느 쪽인지 알 수 없어 버립니다.
+       (철관음은 안계 철관음의 별칭이라 그쪽으로 이어집니다) */
+    var termMap = {};
+    function addTerm(term, id, kind) {
+      term = String(term || "").trim();
+      if (term.length < 2 || REL_GENERIC[term]) return;
+      if (/^[A-Za-z][A-Za-z ]*$/.test(term) && term.length < 4) return;
+      var cur = termMap[term];
+      if (!cur || kind < cur.kind) termMap[term] = { ids: [id], kind: kind };
+      else if (kind === cur.kind && cur.ids.indexOf(id) < 0) cur.ids.push(id);
+    }
+    teas.forEach(function (x) {
+      addTerm(x.name, x.id, 0);
+      (x.alias || []).forEach(function (a) { addTerm(a, x.id, 1); });
+      if (x.sub && x.sub.length >= 5) addTerm(x.sub, x.id, 1);
+      var base = relBaseName(x.name);
+      if (base !== x.name) addTerm(base, x.id, 2);
+    });
+    var byFirst = {};
+    Object.keys(termMap).forEach(function (term) {
+      var v = termMap[term];
+      if (v.ids.length !== 1) return;
+      var k = term.charAt(0).toLowerCase();
+      (byFirst[k] = byFirst[k] || []).push({ term: term, id: v.ids[0] });
+    });
+    Object.keys(byFirst).forEach(function (k) {
+      byFirst[k].sort(function (a, b) { return b.term.length - a.term.length; });
+    });
+    /* 설명 언급 그래프 — 긴 이름 우선, 앞 글자가 이어진 말(무이산의 이산)은 제외 */
+    var mentions = {};
+    teas.forEach(function (x) {
+      var text = relText(x);
+      var found = {};
+      var i = 0;
+      while (i < text.length) {
+        var arr = byFirst[text.charAt(i).toLowerCase()];
+        var hit = null;
+        if (arr && !relIsLetter(text.charAt(i - 1))) {
+          for (var n = 0; n < arr.length; n++) {
+            if (arr[n].id === x.id) continue;
+            var seg = text.substr(i, arr[n].term.length);
+            if (seg === arr[n].term || seg.toLowerCase() === arr[n].term.toLowerCase()) { hit = arr[n]; break; }
+          }
+        }
+        if (hit) {
+          if (!found[hit.id]) found[hit.id] = text.slice(Math.max(0, i - 40), i + hit.term.length + 40);
+          i += hit.term.length;
+        } else i++;
+      }
+      mentions[x.id] = found;
+    });
+    var tokenFreq = {};
+    var firstToken = {};
+    teas.forEach(function (x) {
+      var tok = relBaseName(x.name).split(/\s+/)[0];
+      firstToken[x.id] = tok;
+      if (tok && tok.length >= 2) tokenFreq[tok] = (tokenFreq[tok] || 0) + 1;
+    });
+    var originTokens = {};
+    var originFreq = {};
+    teas.forEach(function (x) {
+      originTokens[x.id] = relOriginTokens(x);
+      Object.keys(originTokens[x.id]).forEach(function (tok) {
+        originFreq[tok] = (originFreq[tok] || 0) + 1;
+      });
+    });
+    var methods = {};
+    teas.forEach(function (x) {
+      var s = [x.name, x.oneLine, x.origin, x.story, x.process].filter(Boolean).join(" ");
+      methods[x.id] = REL_METHODS.filter(function (m) { return m.test(x, s); });
+    });
+    var index = {
+      mentions: mentions, firstToken: firstToken, tokenFreq: tokenFreq,
+      originTokens: originTokens, originFreq: originFreq, methods: methods
+    };
+    relIndexCache = { lang: lang, index: index };
+    return index;
+  }
+
+  function relatedTeas(item) {
+    if (!item || item.kind === "group") return [];
+    var idx = buildRelIndex();
+    var out = [];
+    (D.teas || []).forEach(function (x) {
+      if (x.id === item.id) return;
+      var score = 0;
+      var reasons = [];
+      function add(points, key) {
+        if (points <= 0) return;
+        score += points;
+        reasons.push({ points: points, key: key });
+      }
+      var everyday = item.group === "everyday" || x.group === "everyday";
+      /* 설명 언급 — 교배·재료 문맥이면 이유를 그렇게 적습니다 */
+      var fwd = idx.mentions[item.id] && idx.mentions[item.id][x.id];
+      var rev = idx.mentions[x.id] && idx.mentions[x.id][item.id];
+      if (fwd || rev) {
+        var ctx = (fwd || "") + " " + (rev || "");
+        var key = /교배|부모|모본|부본|자손|품종|cross|parent|cultivar/i.test(ctx) ? "rel.lineage"
+          : /재료|원료|베이스|가향|인향|향(을|를)?\s*입히|향을 입힌|ingredient|base leaf/i.test(ctx) ? "rel.ingredient"
+          : "rel.mention";
+        add((fwd ? 55 : 0) + (rev ? 50 : 0) + (fwd && rev ? 15 : 0), key);
+      }
+      /* 이름 계열 — 자스민 녹차·자스민꽃·자스민 용주, 우전 (제주)·우전 (하동) */
+      var baseA = relBaseName(item.name);
+      var baseB = relBaseName(x.name);
+      var tokA = idx.firstToken[item.id];
+      var tokB = idx.firstToken[x.id];
+      if (baseA && baseA === baseB) add(60, "rel.family");
+      else if (tokA && tokA.length >= 2 && !REL_GENERIC[tokA] && (idx.tokenFreq[tokA] || 0) <= 20 &&
+               (tokA === tokB || baseB.indexOf(tokA) === 0)) add(45, "rel.family");
+      else if (tokB && tokB.length >= 2 && !REL_GENERIC[tokB] && (idx.tokenFreq[tokB] || 0) <= 20 &&
+               baseA.indexOf(tokB) === 0) add(45, "rel.family");
+      if (!everyday) {
+        /* 같은 제다 방식 — CTC끼리, 무이 암차끼리, 안계 우롱끼리 */
+        var mine = idx.methods[item.id] || [];
+        var theirs = idx.methods[x.id] || [];
+        mine.forEach(function (m) {
+          if (theirs.indexOf(m) >= 0) add(m.w, "rel." + m.key);
+        });
+        /* 기타는 서로 이어 줍니다. 마테·야우폰·구아유사는 감탕나무 계열 */
+        if (item.group === "etc" && x.group === "etc") {
+          var ilex = { "herb-mate": 1, "etc-yaupon": 1, "etc-guayusa": 1 };
+          add(45, ilex[item.id] && ilex[x.id] ? "rel.mate" : "rel.etc");
+          if (ilex[item.id] && ilex[x.id]) add(45, "rel.mate");
+        }
+        /* 같은 산지 — 산지 토큰이 겹치고 같은 계열이면 */
+        var sharedOrigin = 0;
+        Object.keys(idx.originTokens[item.id] || {}).forEach(function (tok) {
+          if (idx.originTokens[x.id] && idx.originTokens[x.id][tok]) {
+            var f = idx.originFreq[tok] || 0;
+            if (f >= 2 && f <= 25) sharedOrigin++;
+          }
+        });
+        if (sharedOrigin) add(item.group === x.group ? 30 : 15, "rel.origin");
+        /* 비슷한 향미 — 같은 계열 안에서 향 태그가 겹치는 만큼 */
+        if (item.group === x.group) {
+          var aromaA = {};
+          String(item.traits || "").split(/\s+/).forEach(function (c) { if (c.indexOf("a-") === 0) aromaA[c] = 1; });
+          var sharedAroma = 0;
+          String(x.traits || "").split(/\s+/).forEach(function (c) { if (aromaA[c]) sharedAroma++; });
+          if (sharedAroma) add(Math.min(24, sharedAroma * 8), "rel.flavor");
+          if (item.country && x.country && item.country.code === x.country.code) add(10, "rel.origin");
+        }
+      }
+      if (score >= 40) {
+        reasons.sort(function (a, b) { return b.points - a.points; });
+        var mateReason = reasons.filter(function (r) { return r.key === "rel.mate"; })[0];
+        out.push({ tea: x, score: score, reason: mateReason ? "rel.mate" : reasons[0] ? reasons[0].key : "rel.mention" });
+      }
+    });
+    out.sort(function (a, b) {
+      return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
+    });
+    return out.slice(0, 8);
+  }
+
+  function relatedHtml(item) {
+    var rel = relatedTeas(item);
+    if (!rel.length) return "";
+    return (
+      '<div class="detail rel-teas"><h4>' + esc(t("rel.title")) + '</h4><div class="rel-grid">' +
+      rel.map(function (r) {
+        var x = r.tea;
+        var thumb = x.photo
+          ? '<img src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44" />'
+          : '<span class="rel-glyph" style="background:' + x.accentSoft + ";color:" + x.accent + '">' + esc(x.hanja) + "</span>";
+        return (
+          '<button type="button" class="rel-card" data-rel-open="' + esc(x.id) + '">' +
+          '<span class="rel-thumb">' + thumb + "</span>" +
+          '<span class="rel-name">' + esc(x.name) + "</span>" +
+          '<span class="rel-why">' + esc(t(r.reason)) + "</span>" +
+          "</button>"
+        );
+      }).join("") +
+      "</div></div>"
+    );
+  }
+
+  /* 펼친 카드에만 연관 차종을 채우고, 누르면 그 차 상세가 바로 열립니다.
+     뒤로 가면 원래 차로 돌아오도록 지금 상태를 히스토리에 남깁니다. */
+  function fillRelated(card) {
+    if (!card) return;
+    var slot = card.querySelector("[data-related-slot]");
+    if (!slot || slot.getAttribute("data-filled")) return;
+    slot.setAttribute("data-filled", "1");
+    var item = D.byId(slot.getAttribute("data-related-slot"));
+    if (!item || item.kind === "group") return;
+    slot.innerHTML = relatedHtml(item);
+    $$("[data-rel-open]", slot).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var back = {
+          open: guideState.open, focus: guideState.focus, filter: guideState.filter,
+          q: guideState.q, mark: guideState.mark, scrollY: window.scrollY || 0
+        };
+        try {
+          history.replaceState({ teafaiTeaBack: back }, "");
+          history.pushState({ teafaiTea: btn.getAttribute("data-rel-open") }, "");
+        } catch (e) {}
+        openTeaInGuide(btn.getAttribute("data-rel-open"), true);
+      });
+    });
+  }
+  window.addEventListener("popstate", function (e) {
+    var st = e.state || {};
+    if (st.teafaiTeaBack) {
+      var back = st.teafaiTeaBack;
+      guideState.open = back.open;
+      guideState.focus = back.focus;
+      guideState.filter = back.filter || "all";
+      guideState.q = back.q || "";
+      guideState.mark = back.mark || null;
+      var input = $("#searchInput");
+      if (input) input.value = guideState.q;
+      renderFilterChips();
+      openGuideTab("leaf");
+      window.scrollTo(0, back.scrollY || 0);
+    } else if (st.teafaiTea) {
+      openTeaInGuide(st.teafaiTea, true);
+    }
+  });
+
+
   function cardHtml(item) {
     var open = guideState.open === item.id;
     var isGroup = item.kind === "group";
@@ -2207,6 +2489,7 @@
       (isGroup ? "" : teaPhotoHtml(item)) +
       (isGroup ? "" : marksHtml(item)) +
       detailHtml +
+      (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
       (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
       (isGroup
@@ -2327,6 +2610,7 @@
           return;
         }
         guideState.open = id;
+        fillRelated(card);
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
         scheduleTeaMasonry();
@@ -2361,6 +2645,7 @@
       });
     });
 
+    if (guideState.open) fillRelated(list.querySelector('[data-tea="' + guideState.open + '"]'));
     watchTeaMasonry(list);
     updateChipSpy();
   }
