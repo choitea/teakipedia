@@ -9852,7 +9852,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-water",
-  "img": "images/culture/basics-temp-time.jpg",
+  "img": "images/culture/basics-water.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [
    "green-sejak"
   ],
@@ -9988,7 +9989,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-oolong-oxidation",
-  "img": "images/culture/culture-taiwan.jpg",
+  "img": "images/culture/basics-oolong-oxidation.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [
    "oolong-tieguanyin",
    "oolong-dongding"
@@ -10051,7 +10053,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-blending",
-  "img": "images/culture/basics-world-milk-tea.jpg",
+  "img": "images/culture/basics-blending.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [
    "blend-englishbreakfast",
    "blend-earlgrey"
@@ -10239,7 +10242,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-pairing",
-  "img": "images/culture/culture-britain.jpg",
+  "img": "images/culture/basics-pairing.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
    "en": "Astringent tea for rich food, strong black tea for sweet desserts: pairing principles and combinations to avoid.",
@@ -10299,7 +10303,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-health",
-  "img": "images/culture/basics-caffeine.jpg",
+  "img": "images/culture/basics-health.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
    "en": "Tea is easily oversold as a health drink. Caffeine, iron absorption and pregnancy, sorted by evidence level.",
@@ -10359,7 +10364,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-buying",
-  "img": "images/culture/basics-grades.jpg",
+  "img": "images/culture/basics-buying.svg",
+  "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
    "en": "Harvest time, origin, grade and flavoring: what to check on the label and why prices differ.",
