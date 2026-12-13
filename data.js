@@ -49462,7 +49462,7 @@ window.TEAFaiData = (function () {
     ]
   },
   "ko": {
-    "name": "커피잎차",
+    "name": "커피잎",
     "oneLine": "커피콩이 아니라 커피나무 잎을 우려 마시는 차 — 커피 맛은 거의 없고, 녹차를 닮은 맑은 풀향과 단맛입니다.",
     "oxidation": "무산화 · 카페인 적음",
     "ratioNote": "200ml에 3g",
@@ -49579,7 +49579,7 @@ window.TEAFaiData = (function () {
     ]
   },
   "ko": {
-    "name": "카카오차",
+    "name": "카카오",
     "oneLine": "카카오 껍질이나 닙스를 우려 마시는 차 — 초콜릿을 닮은 고소한 향에 단맛은 거의 없고, 카페인은 적습니다.",
     "oxidation": "무산화 · 카페인 적음",
     "ratioNote": "200ml에 5g",
