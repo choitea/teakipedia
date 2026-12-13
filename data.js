@@ -8572,7 +8572,7 @@ window.TEAFaiData = (function () {
     {
       id: "black-lahijan",
       group: "black",
-      alias: ["라히잔 홍차", "이란 홍차", "길란 홍차", "카스피 홍차"],
+      alias: ["라히잔 홍차", "이란 홍차", "길란 홍차", "카스피 홍차", "لاهیجان", "چای لاهیجان"],
       h: "海",
       hz: "拉希詹",
       hs: "拉希詹",
@@ -32782,15 +32782,16 @@ window.TEAFaiData = (function () {
     "group": "oolong",
     "kind": "tea",
     "hanja": "泰",
-    "sub": "Oolong (Doi Mae Salong)",
+    "sub": "Doi Mae Salong Oolong",
     "alias": [
       "도이매살롱 우롱",
       "도이매살롱",
-      "태국 우롱"
+      "태국 우롱",
+      "Oolong (Doi Mae Salong)"
     ],
     "hz": "泰北烏龍",
     "hs": "泰北乌龙",
-    "rom": "Oolong (Doi Mae Salong)",
+    "rom": "Doi Mae Salong Oolong",
     "temp": 95,
     "tempRange": "90~95℃",
     "leaf": "6g",
@@ -32898,15 +32899,16 @@ window.TEAFaiData = (function () {
     "group": "oolong",
     "kind": "tea",
     "hanja": "越",
-    "sub": "Oolong (Moc Chau)",
+    "sub": "Moc Chau Oolong",
     "alias": [
       "목쩌우 우롱",
       "목쩌우",
-      "베트남 우롱"
+      "베트남 우롱",
+      "Oolong (Moc Chau)"
     ],
     "hz": "木州烏龍",
     "hs": "木州乌龙",
-    "rom": "Oolong (Moc Chau)",
+    "rom": "Moc Chau Oolong",
     "temp": 90,
     "tempRange": "85~95℃",
     "leaf": "6g",
@@ -33129,12 +33131,14 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "英",
-    "sub": "Black Tea (Yingde)",
+    "sub": "Yingde Black Tea",
     "alias": [
       "잉더",
       "잉더 홍차",
       "영덕홍차(광둥)",
-      "잉더홍차"
+      "잉더홍차",
+      "Black Tea (Yingde)",
+      "Yingde Black Tea"
     ],
     "hz": "英德紅茶",
     "hs": "英德红茶",
@@ -33246,7 +33250,7 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "茶",
-    "sub": "Rize Cay",
+    "sub": "Rize Tea",
     "alias": [
       "리제 차",
       "터키 홍차"
@@ -33360,15 +33364,16 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "金",
-    "sub": "Black Tea (Cameron Highlands)",
+    "sub": "Cameron Highlands Black Tea",
     "alias": [
       "캐머런 하이랜드 홍차",
       "캐머런 하이랜드",
-      "말레이시아 홍차"
+      "말레이시아 홍차",
+      "Black Tea (Cameron Highlands)"
     ],
     "hz": "金馬倫高原紅茶",
     "hs": "金马伦高原红茶",
-    "rom": "Black Tea (Cameron Highlands)",
+    "rom": "Cameron Highlands Black Tea",
     "temp": 95,
     "tempRange": "90~100℃",
     "leaf": "3g",
@@ -33475,10 +33480,12 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "盧",
-    "sub": "Black Tea (Rwanda)",
+    "sub": "Rwanda Black Tea",
     "alias": [
       "르완다 홍차",
-      "루케리"
+      "루케리",
+      "Black Tea (Rwanda)",
+      "Rwanda Black Tea"
     ],
     "hz": "盧旺達紅茶",
     "hs": "卢旺达红茶",
@@ -59659,7 +59666,7 @@ window.TEAFaiData = (function () {
       "black-new-vithanakande": "නිව් විතානකන්දේ",
       "black-nepal": "इलाम",
       "herb-saffron": "زعفران",
-      "black-sylhet": "실렛",
+      "black-sylhet": "সিলেট",
       "oolong-ceylon": "ලංකා ඌලොං",
       "black-darjeeling-first": "दार्जिलिंग फ़र्स्ट फ़्लश",
       "black-assam": "असम ऑर्थोडॉक्स",
@@ -59674,7 +59681,7 @@ window.TEAFaiData = (function () {
       "herb-mate": "Yerba mate",
       "herb-lavender": "Lavande",
       "herb-lemongrass": "ชาตะไคร้",
-      "green-thainguyen": "Thai Nguyen",
+      "green-thainguyen": "Trà Thái Nguyên",
       "oolong-thai-doi": "ดอยแม่สลองอู่หลง",
       "oolong-vietnam-mocchau": "Mộc Châu Ô long",
       "black-rize": "Rize Çayı",
@@ -59715,6 +59722,18 @@ window.TEAFaiData = (function () {
       "oolong-guranse": "गुराँसे",
       "oolong-georgian-amber": "ქარვის ჩაი",
       "green-kolkhida": "კოლხიდა",
+      "black-lahijan": "لاهیجان",
+      "black-arunachal": "अरुणाचल प्रदेश",
+      "black-bihar": "बिहार",
+      "black-himachal": "हिमाचल प्रदेश",
+      "black-meghalaya": "मेघालय",
+      "black-mizoram": "मिज़ोरम",
+      "black-nagaland": "नागालैंड",
+      "black-tripura": "त्रिपुरा",
+      "black-uttarakhand": "उत्तराखंड",
+      "herb-safflower": "कुसुम",
+      "herb-celosia": "सेलोसिया",
+      "herb-blackberryleaf": "Brombeerblatt",
       "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
