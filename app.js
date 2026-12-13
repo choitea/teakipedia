@@ -3187,18 +3187,18 @@
   });
 
 
-  /* ---------------- 카드 길게 눌러 이미지로 저장 (2026-12-14 CHOI) ----------------
-     차 카드를 길게 누르면 지금 언어·테마 그대로 카드 이미지를 그려
+  /* ---------------- 카드 이미지 저장·공유 (2026-12-14 CHOI) ----------------
+     저장·공유 버튼을 누르면 지금 언어·테마 그대로 카드 이미지를 그려
      PNG로 내려받습니다. 사진은 자유 라이선스라 출처·라이선스를
      이미지 아래에 함께 적습니다. */
   function cardSaveText(kind) {
     var map = {
-      ko: { save: "저장", share: "공유", copied: "링크를 복사했어요", hint: "저장 버튼을 누르거나 카드를 길게 누르면 이미지로 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
-      en: { save: "Save", share: "Share", copied: "Link copied", hint: "Tap Save or long-press the card to save it as an image", saved: "Card image saved", failed: "Could not create the image" },
-      "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存或长按卡片可保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
-      "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存或長按卡片可儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
-      yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存或者長撳卡片可以儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
-      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンかカードの長押しで画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
+      ko: { save: "저장", share: "공유", copied: "링크를 복사했어요", hint: "저장 버튼을 누르면 카드 이미지를 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
+      en: { save: "Save", share: "Share", copied: "Link copied", hint: "Tap the Save button to save the card as an image", saved: "Card image saved", failed: "Could not create the image" },
+      "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存按钮可将卡片保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
+      "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存按鈕可將卡片儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
+      yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存掣可以將卡片儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
+      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンを押すとカードを画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -3444,7 +3444,7 @@
       ctx.arc(W / 2, y + photoH / 2, pd / 2, 0, Math.PI * 2);
       ctx.clip();
       if (img && img.naturalWidth) {
-        var scale = Math.max(pd / img.naturalWidth, pd / img.naturalHeight);
+        var scale = Math.max(pd / img.naturalWidth, pd / img.naturalHeight) * 1.35;
         var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
         try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
         ctx.drawImage(img, W / 2 - dw / 2, y + photoH / 2 - dh / 2, dw, dh);
@@ -3532,7 +3532,7 @@
           ctx.arc(x + 75, ry + 75, 55, 0, Math.PI * 2);
           ctx.clip();
           if (rimg && rimg.naturalWidth) {
-            var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight);
+            var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight) * 1.35;
             try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
             ctx.drawImage(rimg, x + 20 + (110 - rimg.naturalWidth * rs) / 2,
               ry + 20 + (110 - rimg.naturalHeight * rs) / 2,
@@ -3628,52 +3628,6 @@
       toast(cardSaveText("failed"));
       finish();
     });
-  }
-
-  function bindCardLongPress(card) {
-    if (!card || card.getAttribute("data-longpress")) return;
-    card.setAttribute("data-longpress", "1");
-    var timer = null;
-    var startX = 0, startY = 0, fired = false;
-    var cancel = function () {
-      if (timer) { window.clearTimeout(timer); timer = null; }
-    };
-    card.addEventListener("contextmenu", function (e) {
-      if (!e.target.closest("a, input, textarea, select")) e.preventDefault();
-    });
-    card.addEventListener("pointerdown", function (e) {
-      if (e.button !== undefined && e.button !== 0) return;
-      if (e.target.closest("a, input, textarea, select, .rel-card, [data-mark]")) return;
-      var btn = e.target.closest("button");
-      if (btn && !btn.classList.contains("tea-main")) return;
-      fired = false;
-      startX = e.clientX;
-      startY = e.clientY;
-      cancel();
-      timer = window.setTimeout(function () {
-        timer = null;
-        fired = true;
-        if (navigator.vibrate) navigator.vibrate(30);
-        /* 길게 누른 뒤 손을 떼며 생기는 클릭이 카드를 접지 않게 막습니다 */
-        var suppress = function (ev) {
-          ev.preventDefault();
-          ev.stopPropagation();
-          card.removeEventListener("click", suppress, true);
-        };
-        card.addEventListener("click", suppress, true);
-        window.setTimeout(function () {
-          card.removeEventListener("click", suppress, true);
-        }, 600);
-        saveTeaCardImage(D.byId(card.getAttribute("data-tea")));
-      }, 550);
-    });
-    card.addEventListener("pointermove", function (e) {
-      if (!timer) return;
-      if (Math.abs(e.clientX - startX) > 14 || Math.abs(e.clientY - startY) > 14) cancel();
-    });
-    card.addEventListener("pointerup", cancel);
-    card.addEventListener("pointercancel", cancel);
-    card.addEventListener("pointerleave", cancel);
   }
 
   /* 차 상세 섹션 — 화면 카드와 이미지 저장이 같은 순서·내용을 씁니다 */
@@ -3780,18 +3734,14 @@
       esc(cardSaveText("save")) +
       '" title="' +
       esc(cardSaveText("hint")) +
-      '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg><span>' +
-      esc(cardSaveText("save")) +
-      "</span></button>" +
+      '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg></button>' +
       '<button class="tea-share" type="button" data-share-card="' +
       item.id +
       '" aria-label="' +
       esc(cardSaveText("share")) +
       '" title="' +
       esc(cardSaveText("share")) +
-      '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6"/><path d="m8.2 13.2 7.6 3.6"/></svg><span>' +
-      esc(cardSaveText("share")) +
-      "</span></button></span>" +
+      '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6"/><path d="m8.2 13.2 7.6 3.6"/></svg></button></span>' +
       '<button class="tea-main" type="button" data-toggle="' +
       item.id +
       '" aria-expanded="' +
@@ -3984,7 +3934,6 @@
         }, 160);
       });
     });
-    $$(".tea-card", list).forEach(bindCardLongPress);
     $$("[data-save-card]", list).forEach(function (btn) {
       btn.addEventListener("click", function (e) {
         e.stopPropagation();
