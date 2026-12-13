@@ -2078,8 +2078,40 @@
      > 이름 계열 > 같은 산지 > 비슷한 향미. 잎차·블렌딩·기타는 가장
      연관 깊은 딱 4개만 보여주고, 무카페인은 실제 언급·이름 계열이
      있을 때만 잇습니다. 기타(마테 계열 등)는 서로 이어 줍니다.
+     대표 산품·원료·부모 품종처럼 핵심 연관이 점수에서 밀려 빠지는
+     차는 REL_PINNED에 고정해 무조건 먼저 넣고, 나머지는 로직대로
+     채웁니다. 새 고정이 필요하면 이 표에 차 id와 이유만 더하면 됩니다.
      펼친 카드에서만 계산해 목록 렌더링을 무겁게 하지 않습니다.
      ============================================================ */
+  var REL_PINNED = {
+    /* 자스민 녹차 — 대표 산품 벽담표설, 원료 자스민꽃, 자스민 용주는
+       무조건, 네 번째는 백란화차 같은 꽃 가향차가 로직대로 채웁니다 */
+    "blend-jasmine": [
+      { id: "green-bitan", reason: "rel.mention" },
+      { id: "herb-jasmine", reason: "rel.ingredient" },
+      { id: "oolong-jasmine", reason: "rel.family" }
+    ],
+    /* 옥란 — 베이스인 사계춘 우롱 */
+    "oolong-yulan": [{ id: "oolong-si-ji-chun", reason: "rel.ingredient" }],
+    /* 소청감·대홍감 — 귤 껍질 원료인 진피 */
+    "dark-xiaoqinggan": [{ id: "herb-xinhui-chenpi", reason: "rel.ingredient" }],
+    "dark-dahonggan": [{ id: "herb-xinhui-chenpi", reason: "rel.ingredient" }],
+    /* 얼그레이 — 블렌드의 상징 꽃잎 수레국화 */
+    "blend-earlgrey": [{ id: "herb-cornflower", reason: "rel.ingredient" }],
+    /* 센차 — 센차로 만드는 대표 산품 겐마이차 */
+    "green-sencha": [{ id: "green-genmaicha", reason: "rel.family" }],
+    /* 철관음 (안계) — 같은 품종의 목책 철관음, 자손 품종 황관음 */
+    "oolong-tieguanyin": [
+      { id: "oolong-muzha-tieguanyin", reason: "rel.family" },
+      { id: "oolong-huangguanyin", reason: "rel.lineage" }
+    ],
+    /* 가바 우롱 — 같은 가바 처리의 가바 녹차 */
+    "oolong-gaba": [{ id: "green-gaba", reason: "rel.family" }],
+    /* 황매괴 — 대홍포·육계와 함께 전통 품종으로 꼽히는 무이수선 */
+    "oolong-huangmeigui": [{ id: "oolong-shuixian", reason: "rel.rock" }],
+    /* 십전대보탕 — 열 가지 재료 중 황기 */
+    "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
+  };
   var REL_GENERIC = {
     "홍차": 1, "녹차": 1, "우롱차": 1, "백차": 1, "황차": 1, "흑차": 1, "보이차": 1,
     "블렌딩차": 1, "무카페인": 1, "차": 1, "잎차": 1, "허브차": 1, "꽃차": 1, "대용차": 1,
@@ -2308,6 +2340,24 @@
     out.sort(function (a, b) {
       return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
     });
+    /* 고정 연관은 점수와 상관없이 먼저 넣고, 나머지는 로직 순으로 채웁니다 */
+    var pinned = (REL_PINNED[item.id] || []).map(function (p) {
+      var pid = typeof p === "string" ? p : p.id;
+      var tea = null;
+      (D.teas || []).forEach(function (x) { if (x.id === pid) tea = x; });
+      if (!tea || tea.id === item.id) return null;
+      var scored = out.filter(function (r) { return r.tea.id === pid; })[0];
+      return {
+        tea: tea,
+        score: scored ? scored.score : 0,
+        reason: (typeof p === "object" && p.reason) || (scored && scored.reason) || "rel.mention"
+      };
+    }).filter(Boolean);
+    if (pinned.length) {
+      var pinnedIds = {};
+      pinned.forEach(function (r) { pinnedIds[r.tea.id] = 1; });
+      out = pinned.concat(out.filter(function (r) { return !pinnedIds[r.tea.id]; }));
+    }
     out = out.slice(0, 4);
     /* 잎차·블렌딩은 파도타기가 끊기지 않게 최소 4개까지 잇습니다.
        산지 토큰이 겹치는 차(잭살↔하동 차들)를 먼저, 그다음 같은 계열
