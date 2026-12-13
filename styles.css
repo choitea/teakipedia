@@ -4507,14 +4507,24 @@ body.modal-open {
 
 .lens-hit b {
   display: block;
-  font-size: 12.5px;
+  font-size: 14.5px;
+  line-height: 1.35;
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .lens-hit em {
+  display: block;
+  margin-top: 2px;
   font-style: normal;
-  font-size: 10.5px;
+  font-size: 12px;
+  line-height: 1.45;
   color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.lens-hit .store-cta {
+  font-size: 12px;
 }
 
 .lens-empty {
