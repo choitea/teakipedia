@@ -2831,7 +2831,6 @@
       "</span>" +
       (isGroup ? '<span class="tea-meta">' + meta + "</span>" : "") +
       "</span>" +
-      '<span class="tea-caret"><svg width="17" height="17"><use href="#ic-caret"/></svg></span>' +
       "</div>" +
       '<p class="tea-oneline">' +
       esc(item.oneLine) +
