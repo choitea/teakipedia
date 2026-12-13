@@ -2,7 +2,7 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v488";
+var CACHE = "teafai-v489";
 var DATA_PREFIX = "data/";
 var ASSETS = [
   "./",
@@ -11,9 +11,6 @@ var ASSETS = [
   "./i18n.js",
   "./supabase-adapter.js",
   "./data.js",
-  "./reading.js",
-  "./culture.js",
-  "./glossary.js",
   "./app.js",
   "./features.js",
   "./manifest.webmanifest",
@@ -124,7 +121,9 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
-  // 화면 이동과 앱 파일은 네트워크 먼저, 실패하면 캐시
+  // 화면 이동과 앱 파일은 네트워크 먼저, 실패하면 캐시.
+  // 지연 로딩 파일(culture·glossary·reading·언어팩)도 여기서 캐시되어
+  // 한 번 받은 뒤에는 오프라인·재방문에서 그대로 동작합니다.
   event.respondWith(
     fetch(req, { cache: "no-cache" })
       .then(function (res) {

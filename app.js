@@ -86,6 +86,80 @@
     });
   }
 
+  /* ---------------- 큰 데이터 파일 지연 로딩 ----------------
+     차 문화(culture.js)·용어사전(glossary.js)·읽을거리(reading.js)는
+     첫 화면에서 받지 않고, 해당 화면·기능에 처음 들어갈 때 불러옵니다.
+     한 번 받으면 서비스 워커가 캐시해 재방문·오프라인에서도 동작합니다. */
+  var LAZY_FILES = {
+    culture: { file: "culture.js", global: "TEAFaiCulture" },
+    glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
+    reading: { file: "reading.js", global: "TEAFaiReading" }
+  };
+  var lazyState = {};
+  var lazyWaiters = {};
+
+  function lazyLoaded(name) {
+    return !!window[LAZY_FILES[name].global];
+  }
+  function ensureLazy(name, done, fail) {
+    if (lazyLoaded(name)) {
+      if (done) done();
+      return;
+    }
+    var w = lazyWaiters[name] || (lazyWaiters[name] = []);
+    w.push({ done: done, fail: fail });
+    if (lazyState[name] === "loading") return;
+    lazyState[name] = "loading";
+    var sc = document.createElement("script");
+    sc.src = LAZY_FILES[name].file;
+    sc.onload = function () {
+      var ok = lazyLoaded(name);
+      lazyState[name] = ok ? "done" : "error";
+      var ws = lazyWaiters[name] || [];
+      lazyWaiters[name] = [];
+      ws.forEach(function (x) {
+        if (ok) { if (x.done) x.done(); }
+        else if (x.fail) x.fail();
+      });
+    };
+    sc.onerror = function () {
+      lazyState[name] = "error";
+      var ws = lazyWaiters[name] || [];
+      lazyWaiters[name] = [];
+      ws.forEach(function (x) { if (x.fail) x.fail(); });
+    };
+    document.head.appendChild(sc);
+  }
+  function ensureLazyAll(names, done, fail) {
+    var left = names.length, failed = false;
+    if (!left) { if (done) done(); return; }
+    names.forEach(function (name) {
+      ensureLazy(name, function () {
+        if (--left === 0 && !failed && done) done();
+      }, function () {
+        if (!failed) { failed = true; if (fail) fail(); }
+      });
+    });
+  }
+  function lazyText(kind) {
+    if (lang === "ko")
+      return kind === "loading" ? "불러오는 중이에요…" :
+        kind === "failed" ? "내용을 불러오지 못했어요. 연결을 확인해 주세요." : "다시 시도";
+    return kind === "loading" ? "Loading…" :
+      kind === "failed" ? "Could not load this content. Please check your connection." : "Try again";
+  }
+  /* 지연 로딩 자리 표시 — 기존 빈 상태(.empty) 폼을 그대로 씁니다 */
+  function lazyPlaceholderHtml(failed) {
+    if (!failed) return '<div class="empty">' + esc(lazyText("loading")) + "</div>";
+    return '<div class="empty">' + esc(lazyText("failed")) +
+      '<br><button type="button" class="btn btn-outline" data-lazy-retry style="margin-top:10px">' +
+      esc(lazyText("retry")) + "</button></div>";
+  }
+  function bindLazyRetry(root, retry) {
+    var btn = root && root.querySelector("[data-lazy-retry]");
+    if (btn) btn.addEventListener("click", retry);
+  }
+
   /* ---------------- 공용 유틸 ---------------- */
   function t(key, vars) {
     return L.t(lang, key, vars);
@@ -362,6 +436,23 @@
     var listEl = $("#cultureList");
     var detailEl = $("#cultureDetail");
     if (!listEl || !detailEl) return;
+    if (!lazyLoaded("culture") || !lazyLoaded("glossary")) {
+      /* 차 문화 화면에 처음 들어올 때 문화 글과 용어사전을 함께 받습니다
+         (목록에 용어 개수가 함께 보이기 때문입니다) */
+      listEl.hidden = false;
+      detailEl.hidden = true;
+      var glossElL = $("#glossaryPanel");
+      if (glossElL) glossElL.hidden = true;
+      listEl.innerHTML = lazyPlaceholderHtml(false);
+      ensureLazyAll(["culture", "glossary"], function () {
+        if (currentView === "culture") renderCulture();
+      }, function () {
+        if (currentView !== "culture") return;
+        listEl.innerHTML = lazyPlaceholderHtml(true);
+        bindLazyRetry(listEl, renderCulture);
+      });
+      return;
+    }
     var arts = window.TEAFaiCulture || [];
     var art = null;
     if (cultureOpenId) {
@@ -2865,6 +2956,7 @@
           return;
         }
         guideState.open = id;
+        ensureReadingForGuide();
         fillRelated(card);
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
@@ -2930,12 +3022,33 @@
     window.requestAnimationFrame(updateChipSpy);
   }
 
+  /* 읽을거리(reading.js)는 카드를 처음 펼치거나 검색을 시작할 때 받습니다.
+     받은 뒤에는 펼친 카드·검색어를 유지한 채 목록만 다시 그려 본문을 채웁니다. */
+  var readingRefreshQueued = false;
+  function ensureReadingForGuide() {
+    if (lazyLoaded("reading") || readingRefreshQueued) return;
+    readingRefreshQueued = true;
+    ensureLazy("reading", function () {
+      readingRefreshQueued = false;
+      if (currentView !== "guide") return;
+      if (!guideState.open && !guideState.q) return;
+      var y = window.scrollY || window.pageYOffset || 0;
+      /* 읽을거리 없이 만든 연관 차종 색인은 버리고 다시 만듭니다 */
+      relIndexCache = { lang: null, index: null };
+      renderTeaList();
+      window.scrollTo(0, y);
+    }, function () {
+      readingRefreshQueued = false;
+    });
+  }
+
   /* 백과의 해당 카드를 펼쳐 보여 줍니다 (퀴즈 결과 연결) */
   function openTeaInGuide(id, instant) {
     guideState.q = "";
     guideState.filter = "all";
     guideState.mark = null;
     guideState.open = id;
+    ensureReadingForGuide();
     /* 스마트렌즈 후보는 목록을 스크롤해 찾아가지 않고 그 차만 펼쳐 바로 보여 줍니다 */
     guideState.focus = instant ? id : null;
     var input = $("#searchInput");
@@ -5176,6 +5289,19 @@
   }
 
   function startExam() {
+    if (!lazyLoaded("reading") || !lazyLoaded("glossary")) {
+      /* 퀴즈는 읽을거리와 용어사전에서 출제하므로 시작할 때 먼저 받습니다 */
+      var body = $("#examBody");
+      if (body) body.innerHTML = lazyPlaceholderHtml(false);
+      ensureLazyAll(["reading", "glossary"], function () {
+        if (currentView === "exam") startExam();
+      }, function () {
+        if (currentView !== "exam" || !body) return;
+        body.innerHTML = lazyPlaceholderHtml(true);
+        bindLazyRetry(body, startExam);
+      });
+      return;
+    }
     examState = { list: buildExam(), idx: 0, score: 0, picked: -1 };
     renderExamQ();
   }
@@ -8884,6 +9010,7 @@
       input.addEventListener("input", function () {
         guideState.focus = null;
         guideState.q = input.value;
+        if (guideState.q) ensureReadingForGuide();
         renderTeaList();
       });
     }
