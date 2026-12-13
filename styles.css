@@ -8044,3 +8044,67 @@ h3 {
 /* 내 보유·위시리스트·마셔봄 필터 칩 (2026-12-13) */
 .guide-sticky .chip-row.wrap.mark-chips { margin-top: 6px; }
 .mark-chip .mark-dot { display: inline-block; vertical-align: -1px; margin-right: 5px; }
+
+/* 없는 차 요청 카드 — 분류마다 마지막 칸 (2026-12-13 CHOI)
+   다른 차 카드와 같은 크기로 맞추고 색을 반전시켜 목록 끝에서
+   눈에 띄게 합니다. --ink/--paper를 맞바꿔 다크·라이트 모두
+   자연스럽게 반전됩니다. */
+.req-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.req-card p { color: var(--paper); opacity: 0.82; }
+.req-card .btn-outline {
+  background: transparent;
+  border-color: var(--paper);
+  color: var(--paper);
+}
+
+/* 그리드에서는 옆 차 카드와 같은 칸 크기(너비·높이)로 */
+.mode-grid #teaList .req-card {
+  margin: 0;
+  align-self: stretch;
+  box-sizing: border-box;
+}
+@media (max-width: 899px) {
+  .mode-grid #teaList .req-card {
+    padding: 12px 8px;
+    border-radius: 16px;
+  }
+  /* 혼자 마지막 줄에 놓여도 차 카드와 같은 높이가 되도록 비율 고정
+     (같은 줄에서는 align-self:stretch로 행 높이에 정확히 맞춤) */
+  .mode-grid3 #teaList .req-card { aspect-ratio: 20 / 31; }
+  .mode-grid2 #teaList .req-card { aspect-ratio: 7 / 10; }
+  .mode-grid #teaList .req-card b { font-size: 15px; line-height: 1.35; }
+  .mode-grid #teaList .req-card p {
+    margin: 5px 0 10px;
+    font-size: 11.5px;
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+  .mode-grid #teaList .req-card .btn {
+    width: 100%;
+    height: auto;
+    min-height: 38px;
+    padding: 6px 8px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    white-space: normal;
+    text-align: center;
+  }
+}
+/* 넓은 화면 그리드·메이슨리에서는 차 카드 고정 높이와 맞춤 */
+@media (min-width: 900px) {
+  .mode-grid #teaList .req-card { min-height: 259px; }
+  /* 메이슨리에서는 절대 배치라 height:100%가 목록 전체 높이가 됩니다 */
+  #teaList.masonry .req-card { height: auto; }
+}

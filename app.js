@@ -2917,6 +2917,13 @@
       cards.forEach(function (item) {
         out.push(cardHtml(item));
       });
+      /* 분류마다 마지막 칸에 없는 차 요청 카드 (2026-12-13 CHOI).
+         전체 보기에서는 분류별로 하나씩 두고, 분류를 골랐을 때는
+         목록 끝의 카드가 그 역할을 합니다. 검색 중에는 결과 맨 끝에
+         한 번만 둡니다. */
+      if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
+        out.push(teaRequestHtml(""));
+      }
       if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
         var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", fruit: "adSlotGuide8" }[g.id];
         if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
@@ -2935,7 +2942,10 @@
       watchTeaMasonry(list);
       return;
     }
-    if (!guideState.focus && (!guideState.mark || q)) out.push(teaRequestHtml(guideState.q.trim()));
+    if (!guideState.focus && (!guideState.mark || q) &&
+        !(guideState.filter === "all" && !q && !guideState.mark)) {
+      out.push(teaRequestHtml(guideState.q.trim()));
+    }
     list.innerHTML = out.join("");
     bindTeaRequest(list);
     renderBanners();
