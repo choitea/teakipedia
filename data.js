@@ -1854,10 +1854,11 @@ window.TEAFaiData = (function () {
       group: "white",
       kind: "tea",
       hanja: "老",
-      sub: "Aged White",
+      alias: ["Lao Bai Cha", "LAO BAI CHA", "Aged White Tea", "노백차"],
+      sub: "Lao Bai Cha",
       hz: "老白茶",
       hs: "老白茶",
-      rom: "Aged White",
+      rom: "Lao Bai Cha",
       x: {
         ko: [
           "백차를 상온에서 3년 이상 숙성. 저장 중에도 느린 산화와 미생물 작용이 이어집니다.",

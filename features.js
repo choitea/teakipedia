@@ -1035,14 +1035,22 @@
     var teaScored = [];
     (D.teas || []).forEach(function (tea) {
       var score = 0;
-      [tea.name, tea.sub, tea.rom].concat(tea.alias || []).forEach(function (n) {
+      /* 이름·영문·병음·한자(정체/간체)·별칭을 모두 대조합니다.
+         노백차 포장의 LAO BAI CHA·老白茶가 백호은침으로 새지 않게,
+         이름 정확 일치는 키워드보다 확실히 높게 칩니다 (2026-12-13). */
+      var seenName = {};
+      [tea.name, tea.sub, tea.rom, tea.hz, tea.hs].concat(tea.alias || []).forEach(function (n) {
         var nn = camNorm(n);
-        if (nn.length >= 2 && hay.indexOf(nn) >= 0) score += nn.length >= 4 ? 10 : 6;
+        if (nn.length < 2 || seenName[nn]) return;
+        seenName[nn] = 1;
+        if (hay.indexOf(nn) >= 0) score += nn.length >= 4 ? 20 : 12;
       });
+      var kwScore = 0;
       String(tea.keywords || "").split(/\s+/).forEach(function (kw) {
         var kk = camNorm(kw);
-        if (kk.length >= 3 && hay.indexOf(kk) >= 0) score += 2;
+        if (kk.length >= 3 && hay.indexOf(kk) >= 0) kwScore += 2;
       });
+      score += Math.min(kwScore, 8);
       if (score >= 6) teaScored.push({ tea: tea, score: score });
     });
     teaScored.sort(function (a, b) { return b.score - a.score; });
