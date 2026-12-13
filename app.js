@@ -2145,6 +2145,14 @@
       { id: "oolong-huangmeigui", reason: "rel.rock" }
     ],
     "oolong-shuixian": [{ id: "oolong-laocong-shuixian", reason: "rel.family" }],
+    /* 몽정감로·몽정석화 — 같은 몽정산 명차 계열이라 양쪽 상세에서
+       서로를 첫 번째 연관 차종으로 고정합니다 */
+    "green-mengding-ganlu": [
+      { id: "green-mengding-shihua", reason: "rel.origin", label: "같은 몽정산 명차" }
+    ],
+    "green-mengding-shihua": [
+      { id: "green-mengding-ganlu", reason: "rel.origin", label: "같은 몽정산 명차" }
+    ],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
     "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
   };
@@ -2459,7 +2467,8 @@
       return {
         tea: tea,
         score: scored ? scored.score : 0,
-        reason: (typeof p === "object" && p.reason) || (scored && scored.reason) || "rel.mention"
+        reason: (typeof p === "object" && p.reason) || (scored && scored.reason) || "rel.mention",
+        reasonLabel: lang === "ko" && typeof p === "object" ? p.label || null : null
       };
     }).filter(Boolean);
     if (pinned.length) {
