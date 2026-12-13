@@ -5265,7 +5265,7 @@ window.TEAFaiDataVi = (function () {
     "keywords": "khác mate"
   },
   "blend": {
-    "name": "Trà phối trộn",
+    "name": "Trà ướp hương · phối trộn",
     "oneLine": "Lá trà từ nhiều vùng được trộn lại — hoặc ướp hương — để tạo thành một hương vị hoàn chỉnh.",
     "oxidation": "Tùy trà nền",
     "ratioNote": "2–3 g cho 200 ml — khoảng một túi trà",
