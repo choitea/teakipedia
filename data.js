@@ -34269,7 +34269,9 @@ window.TEAFaiData = (function () {
       "티베트 버터차",
       "장차",
       "버터차",
-      "포차"
+      "포차",
+      "ཇ་སྲུབ་མ",
+      "བོད་ཇ"
     ],
     "hz": "酥油茶",
     "hs": "酥油茶",
@@ -34285,10 +34287,10 @@ window.TEAFaiData = (function () {
     "oxidationValue": 100,
     "traits": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot p-meal c-high m-energy",
     "originCountry": {
-      "ko": "중국",
-      "en": "China",
-      "zh-CN": "中国",
-      "zh-TW": "中國"
+      "ko": "티베트",
+      "en": "Tibet",
+      "zh-CN": "西藏",
+      "zh-TW": "西藏"
     },
     "x": {
       "ko": [
@@ -34372,19 +34374,20 @@ window.TEAFaiData = (function () {
       "keep": "濃汁冷藏，飲前加熱。",
       "keywords": "酥油茶 藏茶 磚茶 西藏"
     },
-    "originCountryCode": "cn"
+    "originCountryCode": "bo"
   },
   {
     "id": "blend-suutei",
     "group": "blend",
     "kind": "tea",
     "hanja": "蒙",
-    "sub": "Suutei Tsai · сүүтэй цай",
+    "sub": "Suutei Tsai",
     "alias": [
       "몽골 우유차",
       "몽골 밀크차",
       "소금 우유차",
-      "수테 차이"
+      "수테 차이",
+      "сүүтэй цай"
     ],
     "hz": "蒙古奶茶",
     "hs": "蒙古奶茶",
@@ -58793,13 +58796,13 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "dark-tibetan": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
+    "ko": "티베트",
+    "en": "Tibet",
+    "zh-CN": "西藏",
+    "zh-TW": "西藏",
+    "yue": "西藏",
+    "ja": "チベット",
+    "code": "bo"
   },
   "blend-suutei": {
     "ko": "몽골",
@@ -60052,7 +60055,9 @@ window.TEAFaiData = (function () {
       "herb-safflower": "कुसुम",
       "herb-celosia": "सेलोसिया",
       "herb-blackberryleaf": "Brombeerblatt",
-      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
+      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်",
+      "blend-suutei": "сүүтэй цай",
+      "dark-tibetan": "ཇ་སྲུབ་མ"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") return tea.hs || tea.hz || tea.rom || "";

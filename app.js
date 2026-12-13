@@ -1911,7 +1911,9 @@
     bg: "불가리아 Bulgaria 카잔루크 Kazanlak",
     co: "콜롬비아 Colombia 보고타 Bogota",
     it: "이탈리아 Italy 시칠리아 Sicily 제노바 Genoa",
-    us: "미국 United States America"
+    us: "미국 United States America",
+    bo: "티베트 Tibet བོད",
+    mn: "몽골 Mongolia Монгол"
   };
 
   function originText(item) {
