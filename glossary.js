@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 141개 용어, 16개 언어 (광둥어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 141개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -2164,7 +2164,7 @@ window.TEAFaiGlossary = {
     "de": "Großblättrige Sorte"
    },
    "def": {
-    "ko": "잎이 큰 차나무 품종군. 윈난과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
+    "ko": "잎이 큰 차나무 품종군. 운남과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
     "en": "Tea varieties with large leaves, common in Yunnan and Assam. They brew strong, full-bodied teas.",
     "zh-CN": "叶片较大的茶树品种，常见于云南和阿萨姆。泡出的茶浓烈而醇厚。",
     "zh-TW": "葉片較大的茶樹品種群，常見於雲南與阿薩姆。沖泡出的茶滋味濃強、厚實。",
@@ -2246,7 +2246,7 @@ window.TEAFaiGlossary = {
     "de": "Assamica"
    },
    "def": {
-    "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카). 인도 아쌈과 윈난 차의 뿌리입니다.",
+    "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카). 인도 아쌈과 운남 차의 뿌리입니다.",
     "en": "The large-leaf variety of the tea plant, Camellia sinensis var. assamica. It is the root of Assam and Yunnan teas.",
     "zh-CN": "茶树的大叶变种，即阿萨姆变种。它是阿萨姆茶和云南茶的源头。",
     "zh-TW": "茶樹的大葉變種，學名 Camellia sinensis var. assamica。是阿薩姆茶與雲南茶的源頭。",
@@ -2492,7 +2492,7 @@ window.TEAFaiGlossary = {
     "de": "Baumtyp"
    },
    "def": {
-    "ko": "크게 자라는 키 큰 차나무 형태. 윈난 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
+    "ko": "크게 자라는 키 큰 차나무 형태. 운남 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
     "en": "Tea trees grown tall like trees, common among Yunnan large-leaf stock. Deep roots give a thick, weighty liquor.",
     "zh-CN": "长得像大树一样高大的茶树，常见于云南大叶种。根扎得深，茶汤厚重有分量。",
     "zh-TW": "長成高大樹形的茶樹，常見於雲南大葉種。根系深，茶湯厚重有分量。",

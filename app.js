@@ -1882,7 +1882,7 @@
   var ORIGIN_ALIAS = {
     kr: "대한민국 코리아 Korea Republic of Korea",
     cn: "중국 China",
-    tw: "대만 타이완 Taiwan",
+    tw: "대만 대만 Taiwan",
     jp: "일본 Japan",
     in: "인도 India",
     lk: "스리랑카 실론 Ceylon Sri Lanka",
@@ -2244,6 +2244,19 @@
     if (!list) return;
     renderBeginner();
     var q = guideState.q.trim().toLowerCase();
+    /* 중국·대만 지명은 한자음으로 표기하되, 옛 병음 음차로 검색해도 찾도록 바꿔 줍니다 */
+    [["쓰촨", "사천"], ["푸젠", "복건"], ["윈난", "운남"], ["광둥", "광동"], ["광시", "광서"],
+     ["장쑤", "강소"], ["안후이", "안휘"], ["후난", "호남"], ["후베이", "호북"], ["구이저우", "귀주"],
+     ["산둥", "산동"], ["허난", "하남"], ["허베이", "하북"], ["간쑤", "감숙"], ["칭하이", "청해"],
+     ["신장", "신강"], ["하이난", "해남"], ["장시", "강서"], ["닝샤", "영하"], ["타이완", "대만"],
+     ["베이징", "북경"], ["상하이", "상해"], ["톈진", "천진"], ["충칭", "중경"], ["광저우", "광주"],
+     ["선전", "심천"], ["항저우", "항주"], ["쑤저우", "소주"], ["난징", "남경"], ["청두", "성도"],
+     ["쿤밍", "곤명"], ["푸저우", "복주"], ["샤먼", "하문"], ["우이산", "무이산"], ["타이베이", "대북"],
+     ["타이중", "대중"], ["타이난", "대남"], ["타이둥", "대동"], ["가오슝", "고웅"], ["난터우", "남투"],
+     ["핑린", "평림"], ["루구", "녹곡"], ["둥딩", "동정"], ["화롄", "화련"], ["먀오리", "묘율"],
+     ["핑둥", "병동"], ["차오저우", "조주"], ["저장성", "절강성"]].forEach(function (pair) {
+      if (q.indexOf(pair[0]) >= 0) q = q.split(pair[0]).join(pair[1]);
+    });
     var out = [];
 
     orderedGroups().forEach(function (g) {
@@ -3716,13 +3729,13 @@
       {
         stem: { ko: "서호용정의 '용정'이 가리키는 것은?", en: "What does 'Longjing' in West Lake Longjing refer to?", "zh-CN": "西湖龙井的“龙井”指什么?", "zh-TW": "西湖龍井的「龍井」指什麼?", ja: "西湖龍井茶の「龍井」が指すのは?" },
         choices: [
-          { ko: "항저우 서호 서쪽 용정촌·용정 우물 일대의 지명", en: "The Longjing village and well area west of West Lake, Hangzhou", "zh-CN": "杭州西湖西侧龙井村、龙井一带地名", "zh-TW": "杭州西湖西側龍井村、龍井一帶地名", ja: "杭州西湖の西側、龍井村・龍井の井戸一帯の地名" },
+          { ko: "항주 서호 서쪽 용정촌·용정 우물 일대의 지명", en: "The Longjing village and well area west of West Lake, Hangzhou", "zh-CN": "杭州西湖西侧龙井村、龙井一带地名", "zh-TW": "杭州西湖西側龍井村、龍井一帶地名", ja: "杭州西湖の西側、龍井村・龍井の井戸一帯の地名" },
           { ko: "용 모양으로 잎을 말았다는 뜻", en: "Leaves rolled into dragon shapes", "zh-CN": "叶子卷成龙形", "zh-TW": "葉子捲成龍形", ja: "葉を龍の形に巻いた意" },
           { ko: "용의 우물물로만 우려야 한다는 뜻", en: "Must be brewed only with dragon-well water", "zh-CN": "只能用龙井水冲泡", "zh-TW": "只能用龍井水沖泡", ja: "龍の井戸水でしか淹れられない意" },
           { ko: "황제가 용포를 입고 마셨다는 뜻", en: "The emperor drank it in a dragon robe", "zh-CN": "皇帝穿龙袍饮用", "zh-TW": "皇帝穿龍袍飲用", ja: "皇帝が龍袍で飲んだ意" }
         ],
         answer: 0,
-        explain: { ko: "용정은 항저우 서호 서쪽의 지명입니다.", en: "Longjing is a place name west of West Lake in Hangzhou.", "zh-CN": "龙井是杭州西湖西侧的地名。", "zh-TW": "龍井是杭州西湖西側的地名。", ja: "龍井は杭州西湖の西側の地名です。" }
+        explain: { ko: "용정은 항주 서호 서쪽의 지명입니다.", en: "Longjing is a place name west of West Lake in Hangzhou.", "zh-CN": "龙井是杭州西湖西侧的地名。", "zh-TW": "龍井是杭州西湖西側的地名。", ja: "龍井は杭州西湖の西側の地名です。" }
       }
     ],
     cat10: [
