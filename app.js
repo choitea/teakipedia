@@ -4118,6 +4118,72 @@
         ],
         answer: 0,
         explain: { ko: "명전차는 청명 전 첫 수확이라 희소합니다.", en: "Pre-Qingming first pickings are scarce and delicate.", "zh-CN": "明前茶是清明前头采,稀少细腻。", "zh-TW": "明前茶是清明前頭採,稀少細膩。", ja: "明前茶は清明前の一番摘みで希少です。" }
+      },
+      {
+        stem: { ko: "말차의 '세레모니얼' 표기에 대한 설명으로 맞는 것은?", en: "Which statement about the 'ceremonial' label on matcha is correct?", "zh-CN": "关于抹茶“仪式级”标识,哪项正确?", "zh-TW": "關於抹茶「儀式級」標識,哪項正確?", ja: "抹茶の「セレモニアル」表記について正しいのは?" },
+        choices: [
+          { ko: "일본 공식 등급이 아니라 판매자가 붙이는 마케팅 구분이다", en: "It is a marketing label from sellers, not an official Japanese grade", "zh-CN": "不是日本官方等级,而是卖家的营销区分", "zh-TW": "不是日本官方等級,而是賣家的營銷區分", ja: "日本の公式等級ではなく販売者のマーケティング区分" },
+          { ko: "일본 정부가 매년 심사해 부여하는 최고 등급이다", en: "It is the top grade awarded yearly by the Japanese government", "zh-CN": "是日本政府每年审查授予的最高等级", "zh-TW": "是日本政府每年審查授予的最高等級", ja: "日本政府が毎年審査して与える最高等級" },
+          { ko: "석구로 갈았다는 국가 인증 표시이다", en: "It is a national certification for stone milling", "zh-CN": "是石磨研磨的国家认证标志", "zh-TW": "是石磨研磨的國家認證標誌", ja: "石臼挽きの国家認証表示" },
+          { ko: "카페인이 없다는 뜻의 표기이다", en: "It means the matcha contains no caffeine", "zh-CN": "表示不含咖啡因", "zh-TW": "表示不含咖啡因", ja: "カフェインがないという意味の表記" }
+        ],
+        answer: 0,
+        explain: { ko: "말차에는 공식 등급 제도가 없어 표기보다 산지·품종·제분 방식을 보는 편이 정확합니다.", en: "Matcha has no official grading; origin, cultivar and milling tell you more than the label.", "zh-CN": "抹茶没有官方等级制度,产地、品种、研磨方式比标识更可靠。", "zh-TW": "抹茶沒有官方等級制度,產地、品種、研磨方式比標識更可靠。", ja: "抹茶に公式等級はなく、産地・品種・製粉方法を見る方が正確です。" }
+      },
+      {
+        stem: { ko: "찬물로 오래 우린 냉침차가 뜨거운 우림보다 부드럽게 느껴지는 이유는?", en: "Why does cold-brewed tea taste smoother than hot-brewed tea?", "zh-CN": "冷泡茶比热泡更柔和的原因是?", "zh-TW": "冷泡茶比熱泡更柔和的原因是?", ja: "水出し茶が熱い抽出より柔らかく感じられる理由は?" },
+        choices: [
+          { ko: "떫음·쓴맛 성분이 천천히 적게 우러나 단맛이 상대적으로 도드라진다", en: "Bitter and astringent compounds extract slowly and sparingly, so sweetness stands out", "zh-CN": "苦涩成分溶出慢而少,甜味相对突出", "zh-TW": "苦澀成分溶出慢而少,甜味相對突出", ja: "苦み・渋み成分がゆっくり少なく溶け、甘みが相対的に際立つ" },
+          { ko: "찬물이 카페인을 모두 분해한다", en: "Cold water breaks down all caffeine", "zh-CN": "冷水分解全部咖啡因", "zh-TW": "冷水分解全部咖啡因", ja: "冷水がカフェインをすべて分解する" },
+          { ko: "잎 속 당분이 찬물에서 새로 생성된다", en: "Sugar is newly created in cold water", "zh-CN": "冷水中会新生成糖分", "zh-TW": "冷水中會新生成糖分", ja: "冷水で糖分が新たに生成される" },
+          { ko: "떫은 성분이 얼어붙어 입에 닿지 않는다", en: "Astringent compounds freeze and never reach the palate", "zh-CN": "涩味成分冻住,接触不到口腔", "zh-TW": "澀味成分凍住,接觸不到口腔", ja: "渋み成分が凍って口に触れない" }
+        ],
+        answer: 0,
+        explain: { ko: "냉침은 떫음·쓴맛 추출이 적어 단맛과 감칠맛이 도드라집니다.", en: "Cold brewing extracts less bitterness and astringency, letting sweetness and umami stand out.", "zh-CN": "冷泡苦涩溶出少,甜味与鲜味更突出。", "zh-TW": "冷泡苦澀溶出少,甜味與鮮味更突出。", ja: "水出しは苦み・渋みの抽出が少なく甘みと旨みが際立ちます。" }
+      },
+      {
+        stem: { ko: "우롱차에서 산화도가 높을수록 나타나는 경향은?", en: "As oolong oxidation increases, what tendency appears?", "zh-CN": "乌龙茶氧化程度越高,会出现什么倾向?", "zh-TW": "烏龍茶氧化程度越高,會出現什麼傾向?", ja: "烏龍茶で酸化度が高いほど現れる傾向は?" },
+        choices: [
+          { ko: "꽃향·풀향에서 과일향·꿀향 쪽으로 향이 이동한다", en: "Aroma shifts from floral and green toward fruity and honeyed", "zh-CN": "香气从花香、青草香转向果香、蜜香", "zh-TW": "香氣從花香、青草香轉向果香、蜜香", ja: "花の香り・青い香りから果実香・蜂蜜香へ移る" },
+          { ko: "카페인이 완전히 사라진다", en: "Caffeine disappears completely", "zh-CN": "咖啡因完全消失", "zh-TW": "咖啡因完全消失", ja: "カフェインが完全になくなる" },
+          { ko: "잎이 백차처럼 하얘진다", en: "Leaves turn white like white tea", "zh-CN": "叶子变白如白茶", "zh-TW": "葉子變白如白茶", ja: "葉が白茶のように白くなる" },
+          { ko: "우릴 수 있는 횟수가 한 번으로 줄어든다", en: "It can only be infused once", "zh-CN": "只能泡一次", "zh-TW": "只能泡一次", ja: "一煎しか淹れられなくなる" }
+        ],
+        answer: 0,
+        explain: { ko: "산화도가 높은 우롱은 동방미인처럼 꿀향·과일향이 도드라집니다.", en: "Heavily oxidized oolong, like Oriental Beauty, shows honeyed, fruity aroma.", "zh-CN": "氧化度高的乌龙如东方美人,蜜香果香突出。", "zh-TW": "氧化度高的烏龍如東方美人,蜜香果香突出。", ja: "酸化度の高い烏龍は東方美人のように蜂蜜香・果実香が際立ちます。" }
+      },
+      {
+        stem: { ko: "식사 중 진한 차가 철분 흡수와 관련해 주의되는 이유는?", en: "Why is strong tea with meals a concern for iron absorption?", "zh-CN": "用餐时喝浓茶为何要注意铁吸收?", "zh-TW": "用餐時喝濃茶為何要注意鐵吸收?", ja: "食事中の濃い茶が鉄吸収で注意される理由は?" },
+        choices: [
+          { ko: "타닌이 식물성 철분 흡수를 방해할 수 있다", en: "Tannins can hinder absorption of plant-based iron", "zh-CN": "单宁可能妨碍植物性铁的吸收", "zh-TW": "單寧可能妨礙植物性鐵的吸收", ja: "タンニンが植物性鉄の吸収を妨げることがある" },
+          { ko: "카페인이 철분을 모두 배출시킨다", en: "Caffeine expels all iron from the body", "zh-CN": "咖啡因把铁全部排出体外", "zh-TW": "咖啡因把鐵全部排出體外", ja: "カフェインが鉄をすべて排出させる" },
+          { ko: "차의 산성이 위산을 없앤다", en: "Tea acidity eliminates stomach acid", "zh-CN": "茶的酸性消除胃酸", "zh-TW": "茶的酸性消除胃酸", ja: "茶の酸性が胃酸をなくす" },
+          { ko: "뜨거운 차가 혈액을 묽게 만든다", en: "Hot tea thins the blood", "zh-CN": "热茶使血液变稀", "zh-TW": "熱茶使血液變稀", ja: "熱い茶が血液を薄める" }
+        ],
+        answer: 0,
+        explain: { ko: "빈혈이 걱정되면 식사와 진한 차 사이에 시간을 두는 편이 좋습니다.", en: "If anemia is a concern, leave a gap between meals and strong tea.", "zh-CN": "担心贫血时,正餐与浓茶之间留间隔较好。", "zh-TW": "擔心貧血時,正餐與濃茶之間留間隔較好。", ja: "貧血が心配なら食事と濃い茶の間に時間を置く方がよいです。" }
+      },
+      {
+        stem: { ko: "블렌딩에서 베이스·미들·탑으로 나누는 설계의 의미는?", en: "In blending, what does the base-middle-top design mean?", "zh-CN": "拼配中基底、中段、顶香的设计意味着什么?", "zh-TW": "拼配中基底、中段、頂香的設計意味著什麼?", ja: "ブレンドでベース・ミドル・トップに分ける設計の意味は?" },
+        choices: [
+          { ko: "바디를 맡는 바탕, 단맛의 중간, 향을 얹는 상층을 나눠 균형을 맞춘다", en: "Balancing a body-giving base, a sweet middle, and an aromatic top layer", "zh-CN": "以基底撑醇厚度、中段补甜、顶香提香来平衡", "zh-TW": "以基底撐醇厚度、中段補甜、頂香提香來平衡", ja: "ボディの土台、甘みの中間、香りの上層に分けて均衡を取る" },
+          { ko: "잎을 크기순으로 세 층 쌓아 포장한다는 뜻이다", en: "Packing leaves in three layers by size", "zh-CN": "按大小把茶叶分三层包装", "zh-TW": "按大小把茶葉分三層包裝", ja: "葉を大きさ順に三層積んで包装する意" },
+          { ko: "세 번 우려야 완성되는 차라는 뜻이다", en: "Tea completed only after three infusions", "zh-CN": "泡三次才完成的茶", "zh-TW": "泡三次才完成的茶", ja: "三煎淹れて完成する茶の意" },
+          { ko: "가격을 세 단계로 나눈다는 뜻이다", en: "Pricing in three tiers", "zh-CN": "价格分三档", "zh-TW": "價格分三檔", ja: "価格を三段階に分ける意" }
+        ],
+        answer: 0,
+        explain: { ko: "블렌딩은 바디·단맛·향의 역할을 나눠 설계합니다.", en: "Blending assigns roles for body, sweetness and aroma.", "zh-CN": "拼配按醇厚度、甜味、香气分工设计。", "zh-TW": "拼配按醇厚度、甜味、香氣分工設計。", ja: "ブレンドはボディ・甘み・香りの役割を分けて設計します。" }
+      },
+      {
+        stem: { ko: "물을 반복해 오래 끓여 차를 우리면 나타날 수 있는 변화는?", en: "What can happen if you brew tea with water boiled repeatedly for a long time?", "zh-CN": "反复久煮的水泡茶可能出现什么变化?", "zh-TW": "反覆久煮的水泡茶可能出現什麼變化?", ja: "繰り返し長く沸かした水で淹れると起こりうる変化は?" },
+        choices: [
+          { ko: "용존 산소가 줄고 미네랄이 농축돼 맛이 무겁게 느껴질 수 있다", en: "Dissolved oxygen drops and minerals concentrate, making tea taste heavier", "zh-CN": "溶解氧减少、矿物质浓缩,茶味可能变重", "zh-TW": "溶解氧減少、礦物質濃縮,茶味可能變重", ja: "溶存酸素が減りミネラルが濃縮して味が重く感じられる" },
+          { ko: "물이 증류수가 돼 향이 두 배가 된다", en: "Water becomes distilled and aroma doubles", "zh-CN": "水变成蒸馏水,香气翻倍", "zh-TW": "水變成蒸餾水,香氣翻倍", ja: "水が蒸留水になり香りが倍になる" },
+          { ko: "카페인이 물에 녹지 않게 된다", en: "Caffeine stops dissolving in water", "zh-CN": "咖啡因不再溶于水", "zh-TW": "咖啡因不再溶於水", ja: "カフェインが水に溶けなくなる" },
+          { ko: "잎이 저절로 발효된다", en: "Leaves ferment by themselves", "zh-CN": "叶子自行发酵", "zh-TW": "葉子自行發酵", ja: "葉が自然に発酵する" }
+        ],
+        answer: 0,
+        explain: { ko: "필요한 만큼만 끓이고 새 물을 쓰는 편이 향이 맑습니다.", en: "Boiling only what you need and using fresh water keeps aroma clearer.", "zh-CN": "只烧所需水量、用新水,香气更清。", "zh-TW": "只燒所需水量、用新水,香氣更清。", ja: "必要な分だけ沸かし新しい水を使う方が香りが澄みます。" }
       }
     ]
   };
