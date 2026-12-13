@@ -3191,12 +3191,12 @@
      이미지 아래에 함께 적습니다. */
   function cardSaveText(kind) {
     var map = {
-      ko: { save: "저장", hint: "저장 버튼을 누르거나 카드를 길게 누르면 이미지로 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
-      en: { save: "Save", hint: "Tap Save or long-press the card to save it as an image", saved: "Card image saved", failed: "Could not create the image" },
-      "zh-CN": { save: "保存", hint: "点保存或长按卡片可保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
-      "zh-TW": { save: "儲存", hint: "點儲存或長按卡片可儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
-      yue: { save: "儲存", hint: "撳儲存或者長撳卡片可以儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
-      ja: { save: "保存", hint: "保存ボタンかカードの長押しで画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
+      ko: { save: "저장", share: "공유", copied: "링크를 복사했어요", hint: "저장 버튼을 누르거나 카드를 길게 누르면 이미지로 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
+      en: { save: "Save", share: "Share", copied: "Link copied", hint: "Tap Save or long-press the card to save it as an image", saved: "Card image saved", failed: "Could not create the image" },
+      "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存或长按卡片可保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
+      "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存或長按卡片可儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
+      yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存或者長撳卡片可以儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
+      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンかカードの長押しで画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -3250,12 +3250,12 @@
   }
 
   var cardSaveBusy = false;
-  function saveTeaCardImage(item, readingReady) {
+  function saveTeaCardImage(item, readingReady, mode) {
     if (!item || cardSaveBusy) return;
     /* 읽을거리가 아직 안 받아졌으면 먼저 받아 상세와 같은 내용으로 저장합니다 */
     if (!readingReady && item.kind !== "group" && !lazyLoaded("reading")) {
-      ensureLazy("reading", function () { saveTeaCardImage(item, true); },
-        function () { saveTeaCardImage(item, true); });
+      ensureLazy("reading", function () { saveTeaCardImage(item, true, mode); },
+        function () { saveTeaCardImage(item, true, mode); });
       return;
     }
     cardSaveBusy = true;
@@ -3564,12 +3564,46 @@
         toast(cardSaveText("saved"));
         finish();
       };
+      var shareUrl = "https://choitea.github.io/teakipedia/#tea/" + item.id;
+      var shareText = item.name + " — " + (item.oneLine || "");
+      var doDownload = function (blob) {
+        var url = URL.createObjectURL(blob);
+        download(url);
+        window.setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+      };
+      var shareFallback = function (blob) {
+        if (navigator.share) {
+          navigator.share({ title: item.name, text: shareText, url: shareUrl })
+            .then(finish)
+            .catch(function (err) {
+              if (err && err.name === "AbortError") { finish(); return; }
+              doDownload(blob);
+            });
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl).then(function () {
+            toast(cardSaveText("copied"));
+            finish();
+          }).catch(function () { doDownload(blob); });
+        } else {
+          doDownload(blob);
+        }
+      };
       if (canvas.toBlob) {
         canvas.toBlob(function (blob) {
           if (!blob) { toast(cardSaveText("failed")); finish(); return; }
-          var url = URL.createObjectURL(blob);
-          download(url);
-          window.setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+          if (mode !== "share") { doDownload(blob); return; }
+          var file = null;
+          try { file = new File([blob], fileName, { type: "image/png" }); } catch (e) {}
+          if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+            navigator.share({ files: [file], title: item.name, text: shareText, url: shareUrl })
+              .then(finish)
+              .catch(function (err) {
+                if (err && err.name === "AbortError") { finish(); return; }
+                shareFallback(blob);
+              });
+          } else {
+            shareFallback(blob);
+          }
         }, "image/png");
       } else {
         download(canvas.toDataURL("image/png"));
@@ -3723,6 +3757,7 @@
       '" data-tea="' +
       item.id +
       '">' +
+      '<span class="tea-card-actions">' +
       '<button class="tea-save" type="button" data-save-card="' +
       item.id +
       '" aria-label="' +
@@ -3732,6 +3767,15 @@
       '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg><span>' +
       esc(cardSaveText("save")) +
       "</span></button>" +
+      '<button class="tea-share" type="button" data-share-card="' +
+      item.id +
+      '" aria-label="' +
+      esc(cardSaveText("share")) +
+      '" title="' +
+      esc(cardSaveText("share")) +
+      '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6"/><path d="m8.2 13.2 7.6 3.6"/></svg><span>' +
+      esc(cardSaveText("share")) +
+      "</span></button></span>" +
       '<button class="tea-main" type="button" data-toggle="' +
       item.id +
       '" aria-expanded="' +
@@ -3929,6 +3973,12 @@
       btn.addEventListener("click", function (e) {
         e.stopPropagation();
         saveTeaCardImage(D.byId(btn.getAttribute("data-save-card")));
+      });
+    });
+    $$("[data-share-card]", list).forEach(function (btn) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        saveTeaCardImage(D.byId(btn.getAttribute("data-share-card")), false, "share");
       });
     });
     $$("[data-timer]", list).forEach(function (btn) {
@@ -10028,6 +10078,14 @@
       if (h === "quiz") {
         openQuiz();
         return true;
+      }
+      if (h.indexOf("tea/") === 0) {
+        var teaId = h.slice("tea/".length);
+        if (teaId && D.byId(teaId)) {
+          openTeaInGuide(teaId, true);
+          return true;
+        }
+        return false;
       }
       if (h.indexOf("partner/") === 0) {
         pendingShopSlug = h.slice("partner/".length) || null;

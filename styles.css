@@ -8111,11 +8111,16 @@ h3 {
 .tea-card {
   position: relative;
 }
-.tea-save {
+.tea-card-actions {
   position: absolute;
   top: 12px;
   right: 12px;
   z-index: 3;
+  display: flex;
+  gap: 6px;
+}
+.tea-save,
+.tea-share {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -8129,21 +8134,26 @@ h3 {
   line-height: 1;
   box-shadow: var(--shadow);
 }
-.tea-save:active {
+.tea-save:active,
+.tea-share:active {
   background: var(--paper-3);
 }
 .tea-head {
-  padding-right: 84px;
+  padding-right: 152px;
 }
 .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
   padding-right: 0;
 }
-.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-card-actions {
   top: 8px;
   right: 8px;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save,
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-share {
   padding: 6px 9px;
   font-size: 11.5px;
 }
-.mode-grid3 #teaList .tea-card:not(.is-group):not(.open) .tea-save span {
+.mode-grid3 #teaList .tea-card:not(.is-group):not(.open) .tea-save span,
+.mode-grid3 #teaList .tea-card:not(.is-group):not(.open) .tea-share span {
   display: none;
 }
