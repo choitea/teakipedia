@@ -493,6 +493,7 @@ window.TeaFaiSupabase = (function () {
   };
   function countryName(code) {
     if (code === "XX") return UNKNOWN_LABEL[currentLang()] || UNKNOWN_LABEL.en;
+    if (code === "AU" && currentLang() === "ko") return "호주";
     try {
       return new Intl.DisplayNames([currentLang()], { type: "region" }).of(code) || code;
     } catch (e) { return code; }
