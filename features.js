@@ -581,7 +581,7 @@
   ];
 
   /* ---------------- 스토어 상태 ---------------- */
-  var storeState = { cat: "all", q: "", bagId: null };
+  var storeState = { cat: "all", q: "", bagId: null, itemId: null };
 
   function affiliate() {
     return (bridge() && A.partner && A.partner.affiliate) || null;
@@ -715,6 +715,7 @@
     var q = storeState.q.trim().toLowerCase();
     return storeItems().filter(function (it) {
       if (storeState.bagId && it.id !== "bag-" + storeState.bagId) return false;
+      if (storeState.itemId && it.id !== storeState.itemId) return false;
       if (storeState.cat !== "all" && it.cat !== storeState.cat) return false;
       if (q && storeHaystack(it).indexOf(q) < 0) return false;
       return true;
@@ -755,6 +756,7 @@
       btn.addEventListener("click", function () {
         storeState.cat = c.id;
         storeState.bagId = null;
+        storeState.itemId = null;
         renderStore();
       });
       wrap.appendChild(btn);
@@ -850,6 +852,7 @@
     var tea = D.byId(teaId);
     storeState.cat = "all";
     storeState.bagId = null;
+    storeState.itemId = null;
     storeState.q = tea ? tea.name : "";
     renderStore();
     if (bridge()) A.go("store");
@@ -866,10 +869,22 @@
     if (!found) return;
     storeState.cat = "all";
     storeState.q = "";
+    storeState.itemId = null;
     storeState.bagId = bagId;
     renderStore();
     if (bridge()) A.go("store");
     toast(t("bag.buy"));
+  }
+
+  /* 스마트렌즈 스토어 후보 → 그 제품 카드만 스토어 맨 위에 바로 보여 줍니다 */
+  function openStoreItem(itemId) {
+    storeState.cat = "all";
+    storeState.q = "";
+    storeState.bagId = null;
+    storeState.itemId = itemId;
+    renderStore();
+    if (bridge()) A.go("store");
+    window.scrollTo(0, 0);
   }
 
 
@@ -1216,14 +1231,24 @@
         if (m.teas.length || m.items.length) {
           html += '<p class="lens-note"><b>' + esc(camT("cand")) + "</b></p>";
           html += m.teas.map(function (tea) {
+            var teaImg = tea.photo && tea.photo.f ? "images/teas/" + tea.photo.f : "";
             return '<button type="button" class="lens-hit" data-cam-tea="' + esc(tea.id) +
               '" style="width:100%;text-align:left;cursor:pointer">' +
-              '<span class="store-thumb" aria-hidden="true">' + esc(tea.hanja || "茶") + "</span>" +
+              '<span class="store-thumb' + (teaImg ? " has-photo" : "") + '" aria-hidden="true">' +
+              esc(tea.hanja || "茶") +
+              (teaImg ? '<img src="' + esc(teaImg) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
+              "</span>" +
               '<span class="lh-text"><b>' + esc(tea.name) + "</b><em>" +
               esc(tea.groupName || "") + "</em></span></button>";
           }).join("");
           html += m.items.map(function (item) {
-            return lensHitHtml({ url: item.url, title: item.title, sub: item.badge, glyph: "店" });
+            return '<button type="button" class="lens-hit" data-cam-item="' + esc(item.id) +
+              '" style="width:100%;text-align:left;cursor:pointer">' +
+              '<span class="store-thumb' + (item.thumb ? " has-photo" : "") + '" aria-hidden="true">店' +
+              (item.thumb ? '<img src="' + esc(item.thumb) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
+              "</span>" +
+              '<span class="lh-text"><b>' + esc(item.title) + "</b><em>" +
+              esc(item.badge || "") + "</em></span></button>";
           }).join("");
         } else {
           html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>" +
@@ -1297,6 +1322,20 @@
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
+  /* 후보를 눌러 상세로 간 뒤 뒤로 가면 원래 화면과 스마트렌즈 결과로 돌아옵니다 */
+  var lensReturnView = null;
+  function lensPushBack() {
+    lensReturnView = bridge() && A.view ? A.view : null;
+    try { history.pushState({ teafaiLens: 1 }, ""); } catch (e) {}
+  }
+  function lensHandleBack() {
+    if (!lensReturnView && lensReturnView !== "") return;
+    var view = lensReturnView;
+    lensReturnView = null;
+    if (view && bridge()) A.go(view);
+    setLensModal(true);
+  }
+
   function renderLens() {
     Array.prototype.forEach.call(document.querySelectorAll("[data-lens-open]"), function (btn) {
       btn.title = t("lens.title");
@@ -1364,8 +1403,16 @@
     }
     Array.prototype.forEach.call(mount.querySelectorAll("[data-cam-tea]"), function (btn) {
       btn.addEventListener("click", function () {
+        lensPushBack();
         setLensModal(false);
-        if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"));
+        if (bridge() && A.openTea) A.openTea(btn.getAttribute("data-cam-tea"), true);
+      });
+    });
+    Array.prototype.forEach.call(mount.querySelectorAll("[data-cam-item]"), function (btn) {
+      btn.addEventListener("click", function () {
+        lensPushBack();
+        setLensModal(false);
+        openStoreItem(btn.getAttribute("data-cam-item"));
       });
     });
     var reqBtn = $("[data-cam-request]", mount);
@@ -2682,6 +2729,7 @@
       storeInput.addEventListener("input", function () {
         storeState.q = storeInput.value;
         storeState.bagId = null;
+        storeState.itemId = null;
         renderStore();
       });
     }
@@ -2690,6 +2738,10 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll("[data-lens-close]"), function (btn) {
       btn.addEventListener("click", function () { setLensModal(false); });
+    });
+    window.addEventListener("popstate", lensHandleBack);
+    document.addEventListener("click", function (e) {
+      if (e.target && e.target.closest && e.target.closest(".tab")) lensReturnView = null;
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && lensModalOpen()) setLensModal(false);

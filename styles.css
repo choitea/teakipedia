@@ -2905,7 +2905,7 @@ html[lang="zh-TW"] .quiz-q {
 
 .bag-line b {
   font-family: var(--serif);
-  font-size: 17.5px;
+  font-size: 19.5px;
   font-weight: 600;
   letter-spacing: -0.02em;
 }
@@ -4494,8 +4494,8 @@ body.modal-open {
 }
 
 .lens-hit .store-thumb {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
   font-size: 15px;
   border-radius: 10px;
 }

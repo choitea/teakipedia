@@ -1011,6 +1011,8 @@
   function renderBeginner() {
     var box = $("#beginnerBox");
     if (!box) return;
+    /* 스마트렌즈에서 바로 연 차는 추천 영역 없이 그 차부터 보여 줍니다 */
+    if (guideState.focus) { box.hidden = true; box.innerHTML = ""; return; }
     var show =
       guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all" && !guideState.mark;
     if (!show) {
@@ -1645,7 +1647,7 @@
   /* ============================================================
      3. 차 백과
      ============================================================ */
-  var guideState = { q: "", filter: "all", open: null, sort: "name", mark: null };
+  var guideState = { q: "", filter: "all", open: null, sort: "name", mark: null, focus: null };
 
   /* ---------- 보기 방식: 1열 리스트 ↔ 2열 그리드 ---------- */
   var VIEW_KEY = "teafai.viewmode.v1";
@@ -1842,6 +1844,7 @@
       btn.innerHTML = '<span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
         esc(t("marks." + kind)) + " (" + counts[kind] + ")";
       btn.addEventListener("click", function () {
+        guideState.focus = null;
         guideState.mark = guideState.mark === kind ? null : kind;
         renderMarkChips();
         renderTeaList();
@@ -1869,6 +1872,7 @@
       btn.setAttribute("data-filter-chip", item.id);
       btn.textContent = item.name + " (" + item.count + ")";
       btn.addEventListener("click", function () {
+        guideState.focus = null;
         guideState.filter = item.id;
         renderFilterChips();
         renderTeaList();
@@ -2263,6 +2267,7 @@
     orderedGroups().forEach(function (g) {
       if (guideState.filter !== "all" && guideState.filter !== g.id) return;
       var cards = sortedTeas(g.id).filter(function (item) {
+        if (guideState.focus && item.id !== guideState.focus) return false;
         if (guideState.mark && !markOf(item.id)[guideState.mark]) return false;
         if (!q) return true;
         return haystack(item).indexOf(q) >= 0;
@@ -2273,7 +2278,7 @@
         });
       }
       if (!cards.length) return;
-      if (guideState.filter === "all") {
+      if (guideState.filter === "all" && !guideState.focus) {
         out.push(
           '<div class="group-head" data-group-head="' + g.id + '"><h2>' +
             esc(g.name) +
@@ -2283,7 +2288,7 @@
       cards.forEach(function (item) {
         out.push(cardHtml(item));
       });
-      if (guideState.filter === "all" && !q && !guideState.mark) {
+      if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
         var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", fruit: "adSlotGuide8" }[g.id];
         if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
       }
@@ -2301,7 +2306,7 @@
       watchTeaMasonry(list);
       return;
     }
-    if (!guideState.mark || q) out.push(teaRequestHtml(guideState.q.trim()));
+    if (!guideState.focus && (!guideState.mark || q)) out.push(teaRequestHtml(guideState.q.trim()));
     list.innerHTML = out.join("");
     bindTeaRequest(list);
     renderBanners();
@@ -2386,15 +2391,21 @@
   }
 
   /* 백과의 해당 카드를 펼쳐 보여 줍니다 (퀴즈 결과 연결) */
-  function openTeaInGuide(id) {
+  function openTeaInGuide(id, instant) {
     guideState.q = "";
     guideState.filter = "all";
     guideState.mark = null;
     guideState.open = id;
+    /* 스마트렌즈 후보는 목록을 스크롤해 찾아가지 않고 그 차만 펼쳐 바로 보여 줍니다 */
+    guideState.focus = instant ? id : null;
     var input = $("#searchInput");
     if (input) input.value = "";
     renderFilterChips();
     openGuideTab("leaf");
+    if (instant) {
+      window.scrollTo(0, 0);
+      return;
+    }
     window.setTimeout(function () {
       var card = $('#teaList [data-tea="' + id + '"]');
       if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -8012,8 +8023,8 @@
     fmtDur: fmtDur,
     storeGet: storeGet,
     storeSet: storeSet,
-    openTea: function (id) {
-      openTeaInGuide(id);
+    openTea: function (id, instant) {
+      openTeaInGuide(id, instant);
     },
     bagBrandName: function (bag) {
       return bagBrandName(bag);
@@ -8029,6 +8040,11 @@
     feature: FEATURE
   };
   try {
+    Object.defineProperty(window.TeaFaiApp, "view", {
+      get: function () {
+        return currentView;
+      }
+    });
     Object.defineProperty(window.TeaFaiApp, "lang", {
       get: function () {
         return lang;
@@ -8306,6 +8322,7 @@
     var input = $("#searchInput");
     if (input) {
       input.addEventListener("input", function () {
+        guideState.focus = null;
         guideState.q = input.value;
         renderTeaList();
       });
