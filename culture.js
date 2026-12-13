@@ -10176,7 +10176,8 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-terroir",
-  "img": "images/culture/basics-six-types.jpg",
+  "img": "images/culture/basics-terroir.svg",
+  "imgCredit": "Photo: shankar s. · Wikimedia Commons (CC BY 2.0)",
   "related": [
    "black-darjeeling-first"
   ],

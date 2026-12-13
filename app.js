@@ -493,6 +493,9 @@
         '<img class="culture-hero" src="' +
         esc(art.img || "images/culture/" + art.id + ".jpg") +
         '" alt="" loading="lazy">' +
+        (art.imgCredit
+          ? '<p class="culture-cap">' + esc(art.imgCredit) + "</p>"
+          : "") +
         '<p class="culture-summary">' +
         esc(cultureField(art.summary)) +
         "</p>";
