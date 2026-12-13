@@ -2136,6 +2136,468 @@
     }
     return readingBody(item, "en");
   }
+  /* 성분·화학 보완 — 다섯 섹션 읽을거리가 없는 차(2026-12-14 기준 한국어 193종,
+     영어·중국어 본문은 대표 60종만 있어 그 외 전부)는 상세의 "성분과 화학·카페인"
+     칸에 카페인 수치만 나왔습니다(CHOI 지적, 예: 구화 불차). 읽을거리 본문이
+     없는 차에는 분류·산화도·제다·향미 특성에 맞는 성분·화학 설명을 여기서
+     채워 넣습니다. 새 차가 추가돼도 칸이 비지 않습니다. 건강 효능은 단정하지
+     않고 성분 사실만 적습니다. 번체·광동어는 간체 문장을 변환해 보여 줍니다. */
+  var CHEM_SPECIFIC = {
+    "green-jiuhua-focha": [
+      "구화산의 어린 잎을 가볍게 덖어 살청한 녹차라, 효소가 멈춰 산화가 막히고 카테킨이 많이 남아 맑은 떫음이 맛의 뼈대를 이룹니다. 아미노산의 감칠맛과 단맛이 그 떫음을 눌러, 청향과 옅은 꽃향이 차분하게 이어지는 균형이 됩니다.",
+      "Young leaves from Mount Jiuhua are lightly pan-fired to stop the enzymes, so oxidation is prevented and much of the catechins remain, giving a clear astringency that forms the backbone of the flavor. Amino acids add umami and sweetness that soften that astringency, leaving the calm balance of green aroma and faint flowers.",
+      "九华山的嫩叶轻炒杀青，酶被止住、氧化被阻断，儿茶素保留较多，清爽的涩味成为滋味的骨架。氨基酸的鲜味与甜味压住涩感，形成青香带淡花香的沉静平衡。"
+    ],
+    "etc-yaupon": [
+      "감탕나무과 식물의 잎이라 차의 카테킨·테아닌 대신 카페인과 소량의 테오브로민이 각성 성분입니다. 폴리페놀의 떫음은 차보다 약해 부드럽게 마실 수 있습니다.",
+      "As a holly leaf rather than tea, its stimulants are caffeine with a little theobromine instead of tea catechins and theanine. Its polyphenol astringency is milder than tea, so it drinks softly.",
+      "它是冬青科植物的叶，提神成分是咖啡因和少量可可碱，而不是茶的儿茶素与茶氨酸。多酚的涩感比茶弱，口感柔和。"
+    ],
+    "etc-guayusa": [
+      "감탕나무과 식물의 잎으로, 카페인과 소량의 테오브로민이 들어 있고 테아닌도 보고돼 있습니다. 차의 카테킨 중심 구성과는 달라 떫음이 적고 단맛이 둥글게 느껴집니다.",
+      "A holly leaf containing caffeine with a little theobromine, and theanine has also been reported in it. Unlike catechin-centered tea, it is low in astringency and roundly sweet.",
+      "它是冬青科植物的叶，含咖啡因和少量可可碱，也有茶氨酸的报道。与以儿茶素为中心的茶不同，它涩感低、甜味圆润。"
+    ],
+    "etc-coffee-leaf": [
+      "커피나무 잎에는 카페인과 클로로겐산, 망기페린 같은 폴리페놀이 들어 있습니다. 커피콩보다 카페인은 적고, 떫음과 풀향이 차에 가까운 인상을 줍니다.",
+      "Coffee leaves contain caffeine and polyphenols such as chlorogenic acid and mangiferin. They carry less caffeine than coffee beans, with an astringency and green aroma closer to tea.",
+      "咖啡叶含咖啡因，以及绿原酸、芒果苷等多酚。咖啡因比咖啡豆少，涩感与青草香更接近茶。"
+    ],
+    "etc-cacao": [
+      "카카오의 각성 성분은 카페인보다 테오브로민이 중심이고, 플라바놀 같은 폴리페놀이 쌉싸름한 맛을 만듭니다. 볶는 과정에서 피라진류가 생겨 초콜릿 같은 고소한 향이 납니다.",
+      "Cacao's main stimulant is theobromine rather than caffeine, and polyphenols such as flavanols give its bitterness. Roasting creates pyrazines, the source of its chocolate-like roasted aroma.",
+      "可可的主要提神成分是可可碱而非咖啡因，黄烷醇等多酚带来苦味。烘焙产生的吡嗪类是巧克力般香气的来源。"
+    ],
+    "blend-dahonggan": [
+      "숙보이차의 후발효 성분 위에 홍귤 껍질의 헤스페리딘과 리모넨 등 감귤 정유 성분이 겹쳐집니다. 껍질과 차가 함께 익으며 향기 성분이 서로 스며들어, 떫음은 줄고 감귤 향이 남습니다.",
+      "Over the post-fermented compounds of ripe pu-erh sit hesperidin and citrus oils such as limonene from the tangerine peel. As peel and tea age together their aromatics mingle, softening astringency and leaving a citrus scent.",
+      "熟普洱的后发酵成分之上，叠加了红橘皮的橙皮苷与柠檬烯等柑橘精油。皮与茶一同陈化，香气互相渗透，涩感减弱而柑橘香留下。"
+    ],
+    "herb-lily": [
+      "백합 꽃잎의 플라보노이드와 다당류가 은은한 단맛과 매끄러운 질감을 만듭니다. 수술의 꽃가루를 떼어 내고 말리면 쓴맛이 줄고 꽃향만 남습니다.",
+      "Flavonoids and polysaccharides in the lily petals give a gentle sweetness and smooth texture. Removing the pollen-bearing stamens before drying reduces bitterness and leaves the floral scent.",
+      "百合花瓣的黄酮类与多糖带来淡淡的甜味和顺滑质感。去掉带花粉的雄蕊再干燥，苦味减少，只留花香。"
+    ],
+    "herb-azalea": [
+      "진달래 꽃잎의 안토시아닌이 연분홍 수색을, 플라보노이드가 은은한 꽃향과 가벼운 단맛을 만듭니다. 꽃받침과 수술을 정리하고 꽃잎만 쓰는 것이 보통입니다.",
+      "Anthocyanins in the azalea petals give the pale pink liquor, and flavonoids the gentle floral scent and light sweetness. Only the petals are used, with calyx and stamens removed.",
+      "杜鹃花瓣的花青素带来浅粉汤色，黄酮类带来淡淡花香与轻甜。通常只用花瓣，去掉花萼与雄蕊。"
+    ],
+    "herb-senna": [
+      "번사엽의 센노사이드 성분은 장 운동에 영향을 주는 것으로 알려져 있어, 양과 빈도를 조심해야 하는 재료입니다. 맛은 담담하고 쓴맛이 조금 남습니다.",
+      "Senna leaf contains sennosides, known to affect bowel movement, so amount and frequency need care. The taste is plain with a little bitterness.",
+      "番泻叶含番泻苷，已知会影响肠道蠕动，用量与频率需谨慎。滋味平淡，带一点苦味。"
+    ],
+    "herb-hongqiaomei": [
+      "작은 꽃송이의 안토시아닌 색소가 연한 분홍빛 수색을 만듭니다. 향기 성분은 많지 않아 향보다 색과 모양을 즐기는 꽃차입니다.",
+      "Anthocyanin pigments in the small blossoms give the pale pink liquor. Aromatic compounds are few, so this is a flower tea enjoyed for color and shape more than scent.",
+      "小花朵的花青素色素带来浅粉汤色。香气成分不多，是重在欣赏颜色与形态的花茶。"
+    ],
+    "herb-jiaogulan": [
+      "교고람에는 지페노사이드라 불리는 사포닌 성분이 들어 있어 쌉싸름하면서도 단맛이 뒤에 남습니다. 차나무 잎이 아니라 덩굴식물의 잎입니다.",
+      "Jiaogulan contains saponins called gypenosides, giving a bittersweet taste with sweetness in the finish. It is a vine leaf, not tea leaf.",
+      "绞股蓝含称为绞股蓝皂苷的皂苷成分，微苦而回甘。它是藤本植物的叶，不是茶树叶。"
+    ],
+    "herb-honeysuckle": [
+      "금은화에는 클로로겐산과 루테올린 같은 폴리페놀이 들어 있습니다. 꽃봉오리를 말려 우린 수색은 연하고, 향은 맑은 꽃향에 가깝습니다.",
+      "Honeysuckle contains polyphenols such as chlorogenic acid and luteolin. The dried buds brew a pale liquor with a clear floral scent.",
+      "金银花含绿原酸、木犀草素等多酚。干花蕾泡出的汤色浅淡，香气清雅如花香。"
+    ],
+    "herb-calendula": [
+      "금잔화 꽃잎의 카로티노이드(루테인 등)가 노란 수색을, 플라보노이드가 은은한 쓴맛과 향을 만듭니다.",
+      "Carotenoids such as lutein in the calendula petals give the yellow liquor, and flavonoids its gentle bitterness and scent.",
+      "金盏花瓣的类胡萝卜素（如叶黄素）带来黄色汤色，黄酮类带来淡淡的苦味与香气。"
+    ],
+    "herb-carnation": [
+      "카네이션 꽃잎의 안토시아닌이 분홍빛 수색을 만들고, 소량의 유제놀 같은 향기 성분이 정향에 가까운 향을 냅니다.",
+      "Anthocyanins in the carnation petals give the pink liquor, and aromatic compounds such as a little eugenol give a clove-like scent.",
+      "康乃馨花瓣的花青素带来粉色汤色，少量丁香酚等香气成分带来近似丁香的香气。"
+    ],
+    "herb-kuding": [
+      "고정은 트리테르페노이드 사포닌과 클로로겐산이 강한 쓴맛을 만드는 재료입니다. 쓴맛 뒤에 단맛이 남는 것이 특징입니다.",
+      "Kuding's strong bitterness comes from triterpenoid saponins and chlorogenic acid, with sweetness returning after the bitterness.",
+      "苦丁的强苦味来自三萜皂苷与绿原酸，苦后回甘是其特点。"
+    ],
+    "herb-lotus-seed-heart": [
+      "연자심에는 리엔시닌 같은 알칼로이드가 들어 있어 또렷한 쓴맛이 납니다. 적은 양으로도 맛이 강해 양 조절이 중요합니다.",
+      "Lotus plumule contains alkaloids such as liensinine, giving a clear bitterness. A little goes a long way, so amount matters.",
+      "莲子心含莲心碱等生物碱，苦味明显。用量虽少味道却强，需注意分量。"
+    ],
+    "herb-luobuma": [
+      "나포마 잎에는 루틴·퀘르세틴 같은 플라보노이드가 들어 있습니다. 떫음은 약하고 담담한 풀향이 남습니다.",
+      "Luobuma leaves contain flavonoids such as rutin and quercetin, with mild astringency and a plain green scent.",
+      "罗布麻叶含芦丁、槲皮素等黄酮类，涩感弱，留有平淡的青草香。"
+    ],
+    "herb-peony-flower": [
+      "모란 꽃잎의 안토시아닌과 플라보노이드가 분홍빛 수색과 은은한 꽃향을 만듭니다.",
+      "Anthocyanins and flavonoids in the peony petals give the pink liquor and gentle floral scent.",
+      "牡丹花瓣的花青素与黄酮类带来粉色汤色与淡淡花香。"
+    ],
+    "herb-lemon-slice": [
+      "레몬의 구연산이 새콤한 맛을, 껍질의 헤스페리딘과 리모넨이 감귤 향과 쌉싸름함을 만듭니다. 말리는 과정에서 비타민 C는 줄어듭니다.",
+      "Citric acid gives the tartness, while hesperidin and limonene in the peel give citrus scent and bitterness. Vitamin C decreases during drying.",
+      "柠檬酸带来酸味，皮中的橙皮苷与柠檬烯带来柑橘香与微苦。干燥过程中维生素C会减少。"
+    ],
+    "herb-apple-blossom": [
+      "사과꽃의 플라보노이드와 폴리페놀이 연한 수색과 은은한 꽃향을 만듭니다. 향은 옅고 단맛이 가볍게 남습니다.",
+      "Flavonoids and polyphenols in apple blossom give a pale liquor and gentle floral scent, with light sweetness.",
+      "苹果花的黄酮类与多酚带来浅淡汤色与淡淡花香，甜味轻盈。"
+    ],
+    "herb-hawthorn": [
+      "산사 열매의 유기산이 새콤한 맛을, 플라보노이드와 프로시아니딘이 쌉싸름한 떫음을 만듭니다.",
+      "Organic acids in hawthorn fruit give tartness, and flavonoids and procyanidins a bittersweet astringency.",
+      "山楂果的有机酸带来酸味，黄酮类与原花青素带来微苦的涩感。"
+    ],
+    "herb-sanbaozha": [
+      "진피의 헤스페리딘과 감귤 정유, 절인 올리브의 소금과 유기산이 겹쳐 짭조름하고 새콤한 맛이 됩니다. 오래 숙성하며 향이 서로 스며듭니다.",
+      "Hesperidin and citrus oils from the aged peel meet salt and organic acids from the pickled olive, giving a salty-tart taste. Long aging lets the aromatics mingle.",
+      "陈皮的橙皮苷与柑橘精油，遇上腌橄榄的盐与有机酸，形成咸酸滋味。久藏使香气互相渗透。"
+    ],
+    "herb-sanqi-flower": [
+      "삼칠화에는 진세노사이드류 사포닌이 들어 있어 쌉싸름한 맛 뒤에 단맛이 남습니다. 뿌리가 아닌 꽃을 쓰는 재료입니다.",
+      "Sanqi flowers contain ginsenoside-type saponins, leaving sweetness after a bittersweet taste. The flower, not the root, is used.",
+      "三七花含人参皂苷类皂苷，微苦而回甘。用的是花，不是根。"
+    ],
+    "herb-peach-blossom": [
+      "복숭아꽃의 플라보노이드가 연분홍 수색과 은은한 꽃향을 만듭니다. 향은 옅고 맛은 담담합니다.",
+      "Flavonoids in peach blossom give a pale pink liquor and gentle floral scent; the taste is plain and light.",
+      "桃花黄酮类带来浅粉汤色与淡淡花香，滋味平淡轻盈。"
+    ],
+    "herb-xinhui-chenpi": [
+      "진피의 헤스페리딘과 리모넨 등 감귤 정유 성분이 향과 쌉싸름함을 만듭니다. 오래 말리고 숙성할수록 정유의 자극은 줄고 향이 둥글어집니다.",
+      "Hesperidin and citrus oils such as limonene give chenpi its scent and bitterness. Longer aging softens the sharpness of the oils and rounds the aroma.",
+      "陈皮的橙皮苷与柠檬烯等柑橘精油带来香气与微苦。陈放越久，精油的刺激越弱，香气越圆润。"
+    ],
+    "herb-china-rose": [
+      "월계화 꽃잎의 안토시아닌이 붉은 수색을, 탄닌 성분이 가벼운 떫음을 만듭니다.",
+      "Anthocyanins in the China rose petals give the red liquor, and tannins a light astringency.",
+      "月季花瓣的花青素带来红色汤色，单宁带来轻微涩感。"
+    ],
+    "herb-bamboo-leaf": [
+      "죽엽에는 플라보노이드가 들어 있어 연한 수색과 맑은 풀향을 만듭니다. 떫음은 약한 편입니다.",
+      "Bamboo leaves contain flavonoids, giving a pale liquor and clear green scent with mild astringency.",
+      "竹叶含黄酮类，汤色浅淡，青草香清雅，涩感弱。"
+    ],
+    "herb-nurungji": [
+      "누룽지는 쌀 전분이 열에 덱스트린으로 변하고 마이야르 반응으로 피라진류가 생겨 구수한 향이 납니다. 차 성분은 들어 있지 않습니다.",
+      "In nurungji, rice starch turns to dextrins under heat and the Maillard reaction creates pyrazines for its roasted scent. It contains no tea compounds.",
+      "锅巴中米淀粉受热变为糊精，美拉德反应产生吡嗪类，带来焦香。不含茶成分。"
+    ],
+    "herb-angelica": [
+      "당귀 뿌리에는 쿠마린·페룰산과 정유 성분이 들어 있어 특유의 알싸하고 달큰한 향이 납니다. 향이 강해 적은 양으로도 또렷합니다.",
+      "Angelica root contains coumarins, ferulic acid and essential oils, giving its distinctive pungent-sweet scent. A little is clearly noticeable.",
+      "当归根含香豆素、阿魏酸与精油成分，带来特有的辛香甘甜。少量即很明显。"
+    ],
+    "herb-camellia": [
+      "동백꽃 꽃잎의 안토시아닌이 연분홍 수색을, 플라보노이드가 은은한 단맛을 만듭니다. 꽃잎이 두꺼워 성분이 천천히 우러납니다.",
+      "Anthocyanins in the camellia petals give a pale pink liquor and flavonoids a gentle sweetness. The thick petals release their compounds slowly.",
+      "山茶花瓣的花青素带来浅粉汤色，黄酮类带来淡淡甜味。花瓣厚，成分浸出缓慢。"
+    ],
+    "herb-magnolia": [
+      "목련 봉오리의 정유와 리그난 성분이 알싸하고 시원한 꽃향을 만듭니다. 가벼운 쓴맛이 함께 남습니다.",
+      "Essential oils and lignans in magnolia buds give a pungent, cool floral scent with light bitterness.",
+      "木兰花蕾的精油与木脂素带来辛凉花香，并留有轻微苦味。"
+    ],
+    "herb-cherryblossom": [
+      "벚꽃의 쿠마린 성분이 특유의 은은한 향을, 플라보노이드가 연한 수색을 만듭니다. 소금에 절인 꽃은 짠맛이 함께 우러납니다.",
+      "Coumarin in cherry blossom gives its distinctive gentle scent, and flavonoids the pale liquor. Salt-pickled blossoms also release saltiness.",
+      "樱花的香豆素带来特有的淡淡香气，黄酮类带来浅淡汤色。盐渍樱花还会泡出咸味。"
+    ],
+    "herb-loquat": [
+      "비파잎에는 우르솔산 같은 트리테르페노이드와 플라보노이드가 들어 있습니다. 떫음은 약하고 담담한 맛입니다.",
+      "Loquat leaves contain triterpenoids such as ursolic acid and flavonoids, with mild astringency and a plain taste.",
+      "枇杷叶含熊果酸等三萜类与黄酮类，涩感弱，滋味平淡。"
+    ],
+    "herb-cinnamon": [
+      "계피의 신남알데하이드가 따뜻하고 달큰한 향의 중심입니다. 종류에 따라 쿠마린 함량이 달라, 많이 쓰는 재료는 종류를 확인하는 것이 좋습니다.",
+      "Cinnamaldehyde is the center of cinnamon's warm, sweet scent. Coumarin content varies by species, so the type is worth checking for frequent use.",
+      "肉桂醛是肉桂温暖甘甜香气的核心。香豆素含量因种类而异，常用时值得确认种类。"
+    ],
+    "herb-tamarind": [
+      "타마린드 과육의 주석산 등 유기산이 새콤한 맛을, 당류가 단맛을 만듭니다. 새콤달콤한 균형이 특징입니다.",
+      "Organic acids such as tartaric acid in tamarind pulp give tartness and sugars give sweetness, in a sweet-sour balance.",
+      "罗望子果肉的酒石酸等有机酸带来酸味，糖类带来甜味，形成酸甜平衡。"
+    ],
+    "herb-marjoram": [
+      "마조람 잎의 정유(테르피넨-4-올 등)가 달큰한 허브향을 만듭니다. 말리면 향이 농축돼 적은 양으로도 또렷합니다.",
+      "Essential oils in marjoram leaves, such as terpinen-4-ol, give its sweet herbal scent. Drying concentrates the aroma.",
+      "马郁兰叶的精油（如松油烯-4-醇）带来甘甜的香草香。干燥使香气浓缩。"
+    ],
+    "herb-acacia": [
+      "아카시아꽃의 플라보노이드와 향기 성분이 달콤한 꽃향과 연한 수색을 만듭니다.",
+      "Flavonoids and aromatic compounds in acacia flowers give a sweet floral scent and pale liquor.",
+      "洋槐花的黄酮类与香气成分带来甜花香与浅淡汤色。"
+    ],
+    "herb-edelweiss": [
+      "에델바이스 꽃에는 클로로겐산과 플라보노이드가 들어 있어 담백한 맛과 옅은 꽃향을 만듭니다. 재배한 꽃을 쓰는 재료입니다.",
+      "Edelweiss flowers contain chlorogenic acid and flavonoids, giving a plain taste and faint floral scent. Cultivated flowers are used.",
+      "雪绒花含绿原酸与黄酮类，滋味平淡，花香清淡。用的是栽培花。"
+    ],
+    "herb-osmanthus": [
+      "오스만투스 꽃의 카로티노이드가 노란 수색을, 리날룰과 베타-이오논 같은 향기 성분이 살구·복숭아를 닮은 달콤한 향을 만듭니다.",
+      "Carotenoids in osmanthus flowers give the yellow liquor, and aromatics such as linalool and beta-ionone a sweet apricot-peach scent.",
+      "桂花的类胡萝卜素带来黄色汤色，芳樟醇与β-紫罗兰酮等香气成分带来杏桃般的甜香。"
+    ],
+    "herb-celosia": [
+      "맨드라미 꽃의 베타레인 색소가 붉은 색을 만들지만, 우린 수색은 옅은 분홍빛에 그칩니다. 맛은 담백하고 향은 은은합니다.",
+      "Betalain pigments make the celosia flower red, though the brewed liquor stays pale pink. The taste is plain with a gentle scent.",
+      "鸡冠花的甜菜红素使花呈红色，但泡出的汤色只是浅粉。滋味平淡，香气清淡。"
+    ],
+    "herb-violet": [
+      "제비꽃 꽃잎의 안토시아닌이 보랏빛 수색을 만듭니다. 산을 더하면 색이 붉게 변하는 안토시아닌 특유의 반응을 볼 수 있습니다.",
+      "Anthocyanins in violet petals give the purple liquor, which turns redder with acid — the characteristic anthocyanin reaction.",
+      "紫罗兰花瓣的花青素带来紫色汤色，加酸会变红，是花青素特有的反应。"
+    ],
+    "herb-iris": [
+      "붓꽃은 차로 흔히 마시는 꽃이 아니어서 성분보다 안전이 먼저입니다. 식용으로 가공되어 판매되는 제품만 써야 합니다.",
+      "Iris is not a flower commonly drunk as tea, so safety comes before compounds. Only products processed and sold as food should be used.",
+      "鸢尾不是常作茶饮的花，安全比成分更重要。只能使用加工成食品出售的产品。"
+    ],
+    "herb-pansy": [
+      "팬지 꽃잎의 안토시아닌이 보랏빛 수색을, 루틴 같은 플라보노이드가 은은한 맛을 만듭니다.",
+      "Anthocyanins in pansy petals give the purple liquor, and flavonoids such as rutin a gentle taste.",
+      "三色堇花瓣的花青素带来紫色汤色，芦丁等黄酮类带来淡淡滋味。"
+    ],
+    "herb-freesia": [
+      "프리지아 꽃의 리날룰 등 휘발성 향기 성분이 달콤한 꽃향을 만듭니다. 향에 비해 맛은 담담한 편입니다.",
+      "Volatile aromatics such as linalool in freesia flowers give the sweet floral scent, while the taste stays plain.",
+      "小苍兰花的芳樟醇等挥发性香气成分带来甜花香，滋味则平淡。"
+    ]
+  };
+  var CHEM_BASE = {
+    ko: {
+      green: [
+        "살청으로 효소를 멈춰 산화를 막은 녹차라 카테킨이 많이 남아, 맑은 떫음이 맛의 뼈대를 이룹니다. 테아닌을 비롯한 아미노산의 감칠맛과 단맛이 그 떫음을 눌러 균형을 잡습니다.",
+        "산화를 막고 만든 녹차답게 카테킨의 산뜻한 떫음이 살아 있습니다. 어린 잎에 많은 아미노산이 감칠맛을 더해 떫음만 도드라지지 않습니다.",
+        "열로 효소를 빠르게 멈춰 잎의 녹색과 카테킨을 보존한 차입니다. 폴리페놀의 떫음과 아미노산의 단맛이 맞물려 깔끔한 여운을 만듭니다."
+      ],
+      white: [
+        "위조와 건조만으로 만들어 산화가 최소에 그치므로, 카테킨이 일부만 변하고 아미노산의 단맛이 그대로 남습니다. 떫음이 약하고 부드러운 질감이 여기서 나옵니다.",
+        "덖거나 비비지 않아 잎 속 성분이 천천히 변하는 백차입니다. 폴리페놀의 떫음은 옅고, 아미노산과 당류의 은은한 단맛이 앞섭니다."
+      ],
+      yellow: [
+        "살청 뒤 따뜻하게 쌓아 두는 민황 과정에서 카테킨 일부가 변해 떫음이 줄고 단맛이 둥글어집니다. 산화는 가볍게만 진행돼 녹차와 우롱차 사이의 성격을 보입니다.",
+        "민황으로 잎 속 폴리페놀이 부드럽게 바뀌어, 녹차보다 떫음이 적고 익힌 곡물 같은 단맛이 살아납니다. 아미노산의 감칠맛도 함께 남습니다."
+      ],
+      oolong: [
+        "잎 가장자리부터 {ox}만큼 산화시킨 우롱차라, 카테킨 일부가 테아플라빈 등으로 바뀌어 떫음과 단맛이 함께 있습니다. 요청과 배화 과정에서 리날룰·네롤리돌 같은 향기 성분이 만들어져 꽃향과 과일향의 바탕이 됩니다.",
+        "부분 산화로 카테킨의 떫음이 한결 부드러워지고, 산화 과정에서 생긴 향기 성분이 향의 중심을 이룹니다. 산화도가 {ox}인 만큼 녹차의 맑음과 홍차의 깊이 사이에 자리합니다.",
+        "위조와 요청으로 잎 속 효소가 향기 성분을 만들고, 살청으로 그 변화를 멈춘 차입니다. 남은 카테킨의 떫음과 아미노산의 단맛, 향기 성분이 겹쳐 입체적인 맛이 됩니다."
+      ],
+      black: [
+        "완전히 산화시킨 홍차라 카테킨이 테아플라빈과 테아루비긴으로 바뀌어 붉은 수색과 둥근 떫음을 만듭니다. 산화 과정에서 생긴 향기 성분이 과일향과 꽃향의 바탕입니다.",
+        "산화(발효)를 끝까지 진행해 폴리페놀의 떫음이 부드러운 수렴성으로 바뀌었습니다. 테아플라빈이 수색의 밝기를, 테아루비긴이 깊이를 맡습니다."
+      ],
+      dark: [
+        "쌓아 발효시키는 후발효 과정에서 미생물이 카테킨을 분해해 떫음과 쓴맛이 줄고, 테아브라운 같은 갈색 성분이 늘어 수색이 짙어집니다. 시간이 지날수록 성분 변화가 이어져 맛이 익어 갑니다.",
+        "후발효로 폴리페놀이 부드럽게 바뀌어 떫음보다 구수함과 단맛이 앞섭니다. 미생물 발효가 만든 향기 성분이 흙·나무 같은 향의 바탕입니다."
+      ],
+      blend: [
+        "베이스 차의 카테킨과 아미노산 위에, 향을 입힌 재료의 휘발성 향기 성분이 겹쳐진 차입니다. 향은 찻잎이 향기 성분을 흡착해 머금는 성질을 이용한 것입니다.",
+        "여러 재료의 성분이 한 잔에 섞이는 블렌딩차로, 베이스 차의 폴리페놀 떫음과 더해진 재료의 향기 성분이 균형을 이룹니다."
+      ],
+      everyday: [
+        "차나무 잎이 아니므로 카테킨과 테아닌 대신, 원료 자체의 폴리페놀과 향기 성분이 맛과 향을 만듭니다.",
+        "대용차라 차의 카테킨·테아닌은 없고, 재료에 든 플라보노이드와 휘발성 향기 성분이 수색과 향을 결정합니다."
+      ],
+      etc: [
+        "차나무가 아닌 식물의 잎이라 카테킨·테아닌 중심의 차와 성분 구성이 다릅니다. 폴리페놀과 향기 성분이 맛의 바탕입니다."
+      ]
+    },
+    en: {
+      green: [
+        "Fixation stops the enzymes and prevents oxidation, so much of the catechins remain and a clear astringency forms the backbone of the flavor. Amino acids such as theanine add umami and sweetness that balance that astringency.",
+        "As a green tea made without oxidation, the fresh astringency of catechins stays alive. Amino acids abundant in young leaves add umami, so the astringency does not stand alone.",
+        "Heat quickly stops the enzymes, preserving the leaf's green color and catechins. Polyphenol astringency and amino-acid sweetness meet to leave a clean finish."
+      ],
+      white: [
+        "Made only by withering and drying, oxidation stays minimal, so catechins change only slightly and amino-acid sweetness remains. That is where the low astringency and soft texture come from.",
+        "A white tea whose leaf compounds change slowly because it is neither fired nor rolled. Polyphenol astringency is faint, and the gentle sweetness of amino acids and sugars leads."
+      ],
+      yellow: [
+        "During the warm piling of menhuang after fixation, some catechins change, reducing astringency and rounding the sweetness. Oxidation proceeds only lightly, between green tea and oolong in character.",
+        "Menhuang softens the leaf polyphenols, so astringency is lower than in green tea and a cooked-grain sweetness emerges, with amino-acid umami remaining."
+      ],
+      oolong: [
+        "Oxidized about {ox} from the leaf edges, some catechins turn into theaflavins and similar compounds, so astringency and sweetness coexist. Shaking and roasting create aromatics such as linalool and nerolidol, the base of its floral and fruity scent.",
+        "Partial oxidation softens catechin astringency, and aromatics formed during oxidation take the center of the scent. At {ox} oxidation it sits between green tea clarity and black tea depth.",
+        "Withering and shaking let leaf enzymes create aromatic compounds, and fixation stops the change. Remaining catechin astringency, amino-acid sweetness and aromatics layer into a dimensional flavor."
+      ],
+      black: [
+        "Fully oxidized, its catechins turn into theaflavins and thearubigins, giving a red liquor and rounded astringency. Aromatics formed during oxidation underlie its fruity and floral scent.",
+        "Oxidation carried to the end turns polyphenol astringency into a soft briskness. Theaflavins give the liquor its brightness and thearubigins its depth."
+      ],
+      dark: [
+        "In pile fermentation, microbes break down catechins, reducing astringency and bitterness, while brown compounds such as theabrownins deepen the liquor. The compounds keep changing over time as the flavor matures.",
+        "Post-fermentation softens the polyphenols, so roasted depth and sweetness lead over astringency. Aromatics from microbial fermentation underlie its earthy, woody scent."
+      ],
+      blend: [
+        "Over the catechins and amino acids of the base tea sit the volatile aromatics of the scenting ingredient, using the leaf's ability to absorb and hold aroma compounds.",
+        "A blend where several ingredients meet in one cup: the base tea's polyphenol astringency balances the aromatics of the added ingredients."
+      ],
+      everyday: [
+        "Not made from tea leaves, so instead of catechins and theanine, the ingredient's own polyphenols and aromatic compounds make the flavor and scent.",
+        "As a caffeine-free infusion it has no tea catechins or theanine; flavonoids and volatile aromatics in the ingredient decide liquor color and scent."
+      ],
+      etc: [
+        "A leaf other than tea, so its compound makeup differs from catechin- and theanine-centered tea. Polyphenols and aromatics form the base of its flavor."
+      ]
+    },
+    zh: {
+      green: [
+        "杀青止住酶、阻断氧化，儿茶素保留较多，清爽的涩味成为滋味的骨架。茶氨酸等氨基酸的鲜味与甜味压住涩感，形成平衡。",
+        "作为不经氧化制成的绿茶，儿茶素的清新涩感鲜活。嫩叶中丰富的氨基酸增添鲜味，使涩感不显突兀。",
+        "热量迅速止住酶，保住叶的绿色与儿茶素。多酚的涩感与氨基酸的甜味相扣，留下干净的余韵。"
+      ],
+      white: [
+        "只经萎凋与干燥，氧化极轻，儿茶素只少量变化，氨基酸的甜味得以保留。涩感弱、质地柔和正源于此。",
+        "不炒不揉，叶内成分变化缓慢的白茶。多酚涩感清淡，氨基酸与糖类的淡淡甜味占先。"
+      ],
+      yellow: [
+        "杀青后闷黄的温热堆积中，部分儿茶素发生变化，涩感减少、甜味变圆。氧化只轻微进行，性格在绿茶与乌龙茶之间。",
+        "闷黄使叶中多酚变得柔和，涩感低于绿茶，熟谷物般的甜味显现，氨基酸的鲜味也得以保留。"
+      ],
+      oolong: [
+        "自叶缘氧化约{ox}，部分儿茶素转化为茶黄素等成分，涩感与甜味并存。摇青与焙火产生芳樟醇、橙花叔醇等香气成分，是花香果香的基础。",
+        "部分氧化使儿茶素涩感柔和，氧化中生成的香气成分成为香气中心。氧化度{ox}，位于绿茶的清爽与红茶的深厚之间。",
+        "萎凋与摇青使叶中酶生成香气成分，杀青止住变化。残留的儿茶素涩感、氨基酸甜味与香气成分叠加，滋味立体。"
+      ],
+      black: [
+        "完全氧化，儿茶素转化为茶黄素与茶红素，带来红色汤色与圆润涩感。氧化中生成的香气成分是果香花香的基础。",
+        "氧化进行到底，多酚涩感变为柔和的收敛感。茶黄素决定汤色明亮，茶红素决定深度。"
+      ],
+      dark: [
+        "渥堆后发酵中，微生物分解儿茶素，涩味苦味减少，茶褐素等褐色成分增多使汤色变深。成分随时间继续变化，滋味逐渐醇化。",
+        "后发酵使多酚变得柔和，醇厚与甜味胜过涩感。微生物发酵生成的香气成分是土木香气的基础。"
+      ],
+      blend: [
+        "基底茶的儿茶素与氨基酸之上，叠加窨香材料的挥发性香气成分，利用的是茶叶吸附并留住香气成分的性质。",
+        "多种材料在一杯中相汇的拼配茶，基底茶的多酚涩感与添加材料的香气成分形成平衡。"
+      ],
+      everyday: [
+        "不是茶树叶，因此代替儿茶素与茶氨酸的，是原料本身的多酚与香气成分在塑造滋味与香气。",
+        "作为代用茶，没有茶的儿茶素与茶氨酸，材料中的黄酮类与挥发性香气成分决定汤色与香气。"
+      ],
+      etc: [
+        "不是茶树的叶，成分构成与以儿茶素、茶氨酸为中心的茶不同。多酚与香气成分是滋味的基础。"
+      ]
+    }
+  };
+
+  /* 같은 분류 차끼리 문장이 겹치지 않게 변형을 더합니다 */
+  CHEM_BASE.ko.green.push(
+    "살청으로 산화를 막아 카테킨과 엽록소가 함께 남은 녹차입니다. 아미노산의 감칠맛이 떫음을 감싸, 맑고 산뜻한 인상이 됩니다.",
+    "효소를 멈춰 만든 녹차라 폴리페놀의 떫음이 또렷하지만, 어린 잎의 아미노산과 당류가 단맛으로 균형을 잡습니다."
+  );
+  CHEM_BASE.ko.oolong.push("부분 산화와 배화로 카테킨 일부가 바뀌고 향기 성분이 늘어난 우롱차입니다. 산화도가 {ox}라 떫음은 부드럽고 향의 층이 두텁습니다.");
+  CHEM_BASE.ko.black.push("완전 산화로 카테킨이 테아루비긴 등으로 바뀌어 붉은 수색과 둥근 수렴성을 갖는 홍차입니다. 아미노산의 단맛이 그 위에 겹칩니다.");
+  CHEM_BASE.ko.dark.push("후발효로 카테킨이 분해되고 갈색 성분이 늘어난 흑차입니다. 떫음은 줄고 구수함과 단맛이 앞서는 성분 구성이 됩니다.");
+  CHEM_BASE.ko.yellow.push("민황 과정에서 카테킨 일부가 변해 떫음이 부드러워진 황차입니다. 가벼운 산화로 단맛과 감칠맛이 둥글게 남습니다.");
+  CHEM_BASE.ko.white.push("위조·건조만 거친 백차라 성분 변화가 적어, 카테킨의 떫음은 옅고 아미노산의 단맛이 맑게 남습니다.");
+  CHEM_BASE.ko.blend.push("베이스 차의 폴리페놀과 아미노산에 더해진 재료의 향기 성분이 겹치는 블렌딩차입니다. 향과 맛의 균형이 배합으로 정해집니다.");
+  CHEM_BASE.ko.everyday.push("원료 자체의 플라보노이드와 향기 성분이 수색·향·맛을 만드는 대용차입니다. 차의 카테킨과 테아닌은 들어 있지 않습니다.");
+  CHEM_BASE.en.green.push(
+    "Fixation prevents oxidation, so catechins and chlorophyll remain together in this green tea. Amino-acid umami wraps the astringency into a clear, fresh impression.",
+    "With enzymes stopped, polyphenol astringency is clear, but amino acids and sugars in the young leaf balance it with sweetness."
+  );
+  CHEM_BASE.en.oolong.push("Partial oxidation and roasting change some catechins and increase aromatics in this oolong. At {ox} oxidation, astringency is soft and the layers of scent are thick.");
+  CHEM_BASE.en.black.push("Fully oxidized, catechins turn into thearubigins and similar compounds, giving a red liquor and rounded briskness, with amino-acid sweetness layered over it.");
+  CHEM_BASE.en.dark.push("Post-fermentation breaks down catechins and increases brown compounds in this dark tea, reducing astringency and bringing roasted depth and sweetness forward.");
+  CHEM_BASE.en.yellow.push("During menhuang some catechins change and astringency softens in this yellow tea. Light oxidation leaves sweetness and umami rounded.");
+  CHEM_BASE.en.white.push("Withered and dried only, this white tea changes little in compounds: catechin astringency is faint and amino-acid sweetness stays clear.");
+  CHEM_BASE.en.blend.push("A blend where aromatics from the added ingredients layer over the base tea's polyphenols and amino acids; the balance of scent and flavor is set by the recipe.");
+  CHEM_BASE.en.everyday.push("A caffeine-free infusion whose color, scent and flavor come from the ingredient's own flavonoids and aromatics, with no tea catechins or theanine.");
+  CHEM_BASE.zh.green.push(
+    "杀青阻断氧化，儿茶素与叶绿素一同保留的绿茶。氨基酸的鲜味包裹涩感，印象清爽。",
+    "酶被止住，多酚涩感清晰，但嫩叶的氨基酸与糖类以甜味形成平衡。"
+  );
+  CHEM_BASE.zh.oolong.push("部分氧化与焙火使部分儿茶素变化、香气成分增多的乌龙茶。氧化度{ox}，涩感柔和，香气层次厚。");
+  CHEM_BASE.zh.black.push("完全氧化，儿茶素转化为茶红素等成分，汤色红、收敛感圆润的红茶，氨基酸的甜味叠加其上。");
+  CHEM_BASE.zh.dark.push("后发酵分解儿茶素、增多褐色成分的黑茶，涩感减少，醇厚与甜味占先。");
+  CHEM_BASE.zh.yellow.push("闷黄中部分儿茶素变化、涩感变柔的黄茶。轻微氧化使甜味与鲜味圆润保留。");
+  CHEM_BASE.zh.white.push("只经萎凋干燥的白茶，成分变化少，儿茶素涩感清淡，氨基酸甜味清澈保留。");
+  CHEM_BASE.zh.blend.push("添加材料的香气成分叠加在基底茶多酚与氨基酸之上的拼配茶，香气与滋味的平衡由配方决定。");
+  CHEM_BASE.zh.everyday.push("由原料本身的黄酮类与香气成分塑造汤色、香气与滋味的代用茶，不含茶的儿茶素与茶氨酸。");
+  var CHEM_AROMA = {
+    ko: {
+      "a-floral": "꽃향은 리날룰·게라니올 같은 휘발성 향기 성분에서 옵니다.",
+      "a-fruit": "과일향은 에스터류를 비롯한 향기 성분이 만듭니다.",
+      "a-grass": "풀향은 헥세날 등 청엽 향기 성분이 맡습니다.",
+      "a-roast": "고소한 향은 열을 가할 때 생기는 피라진류 등 마이야르 반응 산물에서 옵니다.",
+      "a-malt": "맥아 같은 향은 볶는 과정의 마이야르 반응이 만듭니다.",
+      "a-herb": "허브향은 정유 성분이 맡습니다.",
+      "a-grain": "곡물향은 볶을 때 생기는 피라진류가 만듭니다.",
+      "r-smoke": "훈연향은 연기의 페놀류 성분이 잎에 배어 생깁니다."
+    },
+    en: {
+      "a-floral": "The floral scent comes from volatile aromatics such as linalool and geraniol.",
+      "a-fruit": "The fruity scent is made by aromatic compounds including esters.",
+      "a-grass": "The green scent is carried by leaf aromatics such as hexenal.",
+      "a-roast": "The roasted scent comes from Maillard products such as pyrazines formed under heat.",
+      "a-malt": "The malty scent is created by the Maillard reaction during roasting.",
+      "a-herb": "The herbal scent is carried by essential-oil compounds.",
+      "a-grain": "The grain scent is made by pyrazines formed when roasting.",
+      "r-smoke": "The smoky scent comes from phenols in the smoke absorbed into the leaf."
+    },
+    zh: {
+      "a-floral": "花香来自芳樟醇、香叶醇等挥发性香气成分。",
+      "a-fruit": "果香由酯类等香气成分形成。",
+      "a-grass": "青草香由己烯醛等青叶香气成分承担。",
+      "a-roast": "焦香来自加热时生成的吡嗪类等美拉德反应产物。",
+      "a-malt": "麦芽般的香气由烘焙中的美拉德反应形成。",
+      "a-herb": "香草香由精油成分承担。",
+      "a-grain": "谷物香由烘炒时生成的吡嗪类形成。",
+      "r-smoke": "烟熏香来自烟中酚类成分渗入叶片。"
+    }
+  };
+  var CHEM_CAF = {
+    ko: { low: "카페인은 낮은 편입니다.", mid: "카페인은 중간 정도입니다.", high: "카페인은 높은 편이라 각성감이 분명합니다.", none: "카페인은 없습니다." },
+    en: { low: "Caffeine is on the low side.", mid: "Caffeine is moderate.", high: "Caffeine is high, with a clear sense of alertness.", none: "There is no caffeine." },
+    zh: { low: "咖啡因偏低。", mid: "咖啡因适中。", high: "咖啡因偏高，提神感明显。", none: "不含咖啡因。" }
+  };
+  function chemistryFallback(item) {
+    if (!item || item.kind === "group") return "";
+    var code = lang === "ko" ? "ko" : (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") ? "zh" : "en";
+    var ix = code === "ko" ? 0 : code === "en" ? 1 : 2;
+    var parts = [];
+    var spec = CHEM_SPECIFIC[item.id];
+    if (spec) {
+      parts.push(spec[ix]);
+    } else {
+      var base = (CHEM_BASE[code] && CHEM_BASE[code][item.group]) || CHEM_BASE[code].etc;
+      var h = 0;
+      for (var i = 0; i < item.id.length; i++) h = (h * 31 + item.id.charCodeAt(i)) >>> 0;
+      var ox = item.oxidationValue ? item.oxidationValue + "%" : (item.oxidation || "");
+      parts.push(base[h % base.length].replace("{ox}", ox));
+      var proc = item.process || "";
+      var extra = "";
+      if (item.group === "green" && /증청|찌|steam|蒸/.test(proc)) {
+        extra = code === "ko" ? "증청은 효소를 빠르게 멈춰 잎의 녹색과 카테킨을 잘 보존합니다."
+          : code === "en" ? "Steaming stops the enzymes quickly, preserving the leaf's green color and catechins well."
+          : "蒸青能迅速止住酶，很好地保住叶的绿色与儿茶素。";
+      } else if (item.group === "oolong" && /배전|배화|焙|roast/.test(proc)) {
+        extra = code === "ko" ? "배전이 강할수록 피라진류의 고소한 향이 늘고 꽃향은 가라앉습니다."
+          : code === "en" ? "Heavier roasting increases pyrazine roasted notes and settles the floral scent."
+          : "焙火越重，吡嗪类的焦香越浓，花香越沉稳。";
+      } else if (/CTC/.test(proc) || /CTC/.test(item.name || "")) {
+        extra = code === "ko" ? "잘게 부순 잎은 물과 닿는 면이 넓어 카테킨과 카페인이 빠르게 우러납니다."
+          : code === "en" ? "The finely cut leaf has a wide surface in water, so catechins and caffeine extract quickly."
+          : "切碎的叶与水接触面大，儿茶素与咖啡因浸出迅速。";
+      }
+      if (!extra) {
+        var traits = (item.traits || "").split(" ");
+        var aromas = [];
+        for (var j = 0; j < traits.length && aromas.length < 2; j++) {
+          if (CHEM_AROMA[code][traits[j]]) aromas.push(CHEM_AROMA[code][traits[j]]);
+        }
+        extra = aromas.join(" ");
+      }
+      if (extra) parts.push(extra);
+    }
+    if (item.caffeine && CHEM_CAF[code][item.caffeine[0]]) parts.push(CHEM_CAF[code][item.caffeine[0]]);
+    var out = parts.join(" ");
+    return code === "zh" ? hanConv(out) : out;
+  }
   /* 퀴즈 추출용 — 화면 언어와 같은 본문만 씁니다(영어 폴백 문장이
      다른 언어 문제에 섞이지 않게). */
   function readingExact(item) {
@@ -2782,7 +3244,7 @@
         caffeineText = t("caf.label") + ": " + t("caf." + cf[0]) +
           (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
-      var chemistryCaffeine = joinParts([rd && rd.chemistry, caffeineText]);
+      var chemistryCaffeine = joinParts([(rd && rd.chemistry) || chemistryFallback(item), caffeineText]);
       if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
 
       if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
