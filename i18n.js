@@ -22010,7 +22010,37 @@ window.TEAFaiI18N = (function () {
     }
   };
   var YUE45 = {"meta.desc": "九大茶類500幾款茶——實物茶葉相、產地、沖泡溫度同時間、商店、合作茶室同試茶筆記，一共27種語言。"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72];
+  /* ── 2026-12-13 V73: 보유·위시리스트·마셔봄 표시 27개 언어 ── */
+  var V73 = {
+    "ko": {"marks.owned": "보유", "marks.wish": "위시리스트", "marks.tried": "마셔봄"},
+    "en": {"marks.owned": "Owned", "marks.wish": "Wishlist", "marks.tried": "Tried"},
+    "zh-CN": {"marks.owned": "拥有", "marks.wish": "心愿单", "marks.tried": "喝过"},
+    "zh-TW": {"marks.owned": "擁有", "marks.wish": "願望清單", "marks.tried": "喝過"},
+    "ja": {"marks.owned": "保有", "marks.wish": "ウィッシュリスト", "marks.tried": "飲んだ"},
+    "hi": {"marks.owned": "मेरे पास", "marks.wish": "विशलिस्ट", "marks.tried": "चखा"},
+    "vi": {"marks.owned": "Sở hữu", "marks.wish": "Mong muốn", "marks.tried": "Đã thử"},
+    "ar": {"marks.owned": "أملكه", "marks.wish": "قائمة الأمنيات", "marks.tried": "جرّبته"},
+    "fr": {"marks.owned": "Possédé", "marks.wish": "Liste de souhaits", "marks.tried": "Goûté"},
+    "th": {"marks.owned": "มีอยู่", "marks.wish": "รายการที่อยากได้", "marks.tried": "เคยชิม"},
+    "es": {"marks.owned": "Lo tengo", "marks.wish": "Lista de deseos", "marks.tried": "Probado"},
+    "ru": {"marks.owned": "Есть", "marks.wish": "Вишлист", "marks.tried": "Пробовал"},
+    "tur": {"marks.owned": "Sahibim", "marks.wish": "İstek listesi", "marks.tried": "Tattım"},
+    "it": {"marks.owned": "Posseduto", "marks.wish": "Lista dei desideri", "marks.tried": "Provato"},
+    "ms": {"marks.owned": "Dimiliki", "marks.wish": "Senarai hajat", "marks.tried": "Pernah rasa"},
+    "my": {"marks.owned": "ရှိတယ်", "marks.wish": "လိုချင်စာရင်း", "marks.tried": "မြည်းဖူးတယ်"},
+    "km": {"marks.owned": "មាន", "marks.wish": "បញ្ជីប្រាថ្នា", "marks.tried": "ធ្លាប់ភ្លក់"},
+    "mn": {"marks.owned": "Байгаа", "marks.wish": "Хүслийн жагсаалт", "marks.tried": "Амталсан"},
+    "ind": {"marks.owned": "Dimiliki", "marks.wish": "Wishlist", "marks.tried": "Sudah coba"},
+    "pt": {"marks.owned": "Tenho", "marks.wish": "Lista de desejos", "marks.tried": "Já provei"},
+    "de": {"marks.owned": "Besitze", "marks.wish": "Wunschliste", "marks.tried": "Probiert"},
+    "sv": {"marks.owned": "Äger", "marks.wish": "Önskelista", "marks.tried": "Smakat"},
+    "da": {"marks.owned": "Ejer", "marks.wish": "Ønskeliste", "marks.tried": "Smagt"},
+    "nl": {"marks.owned": "In bezit", "marks.wish": "Verlanglijst", "marks.tried": "Geproefd"},
+    "pl": {"marks.owned": "Posiadam", "marks.wish": "Lista życzeń", "marks.tried": "Próbowane"},
+    "fi": {"marks.owned": "Omistan", "marks.wish": "Toivelista", "marks.tried": "Maistettu"}
+  };
+  var YUE46 = {"marks.owned": "有", "marks.wish": "心願清單", "marks.tried": "飲過"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73];
 
   function dict(lang) {
     if (dictFor[lang]) return dictFor[lang];
@@ -22069,6 +22099,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE43) merged[k] = YUE43[k];
       for (k in YUE44) merged[k] = YUE44[k];
       for (k in YUE45) merged[k] = YUE45[k];
+      for (k in YUE46) merged[k] = YUE46[k];
       merged["lang.name"] = "粵語";
     }
     dictFor[lang] = merged;

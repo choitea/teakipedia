@@ -9,6 +9,7 @@
   var L = window.TEAFaiI18N;
 
   var NOTES_KEY = "teafai.notes.v1";
+  var MARKS_KEY = "teafai.marks.v1";
   var MUTE_KEY = "teafai.muted.v1";
   var LAST_TEA_KEY = "teafai.lastTea.v1";
 
@@ -2022,7 +2023,7 @@
     var lead = isGroup
       ? '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>"
       : item.photo
-        ? '<span class="tea-thumb"><img src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54" /></span>'
+        ? '<span class="tea-thumb"><img src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54" />' + markDotsHtml(item) + "</span>"
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
@@ -2078,6 +2079,7 @@
       "</button>" +
       '<div class="tea-more"><div><div class="tea-more-inner">' +
       (isGroup ? "" : teaPhotoHtml(item)) +
+      (isGroup ? "" : marksHtml(item)) +
       detailHtml +
       (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
@@ -2202,6 +2204,7 @@
       });
     });
     bindRecordControls(list);
+    bindMarkControls(list);
     /* 이 차의 시음 리뷰 → 커뮤니티에서 그 차 리뷰만 모아 보여 줍니다 */
     $$("[data-tea-reviews]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -2269,6 +2272,75 @@
     if (custom) return { name: custom, accent: "", accentSoft: "", custom: true };
     var tea = D.byId(n && n.teaId);
     return tea || { name: "", accent: "", accentSoft: "", custom: true };
+  }
+
+
+  /* 보유·위시리스트·마셔봄 표시 — 기기 로컬 저장, 무료 회원도 사용 가능 */
+  var MARK_KINDS = ["owned", "wish", "tried"];
+  function loadMarks() {
+    var raw = storeGet(MARKS_KEY, {});
+    return raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
+  }
+  function markOf(id) {
+    var m = loadMarks()[id];
+    return m && typeof m === "object" ? m : {};
+  }
+  function toggleMark(id, kind) {
+    var all = loadMarks();
+    var m = all[id] && typeof all[id] === "object" ? all[id] : {};
+    if (m[kind]) delete m[kind]; else m[kind] = true;
+    if (Object.keys(m).length) all[id] = m; else delete all[id];
+    storeSet(MARKS_KEY, all);
+    return !!m[kind];
+  }
+  function marksHtml(item) {
+    var m = markOf(item.id);
+    return '<div class="tea-marks" role="group">' + MARK_KINDS.map(function (kind) {
+      var on = !!m[kind];
+      return '<button class="mark-btn' + (on ? " on" : "") + '" type="button" data-mark="' + kind +
+        '" data-mark-tea="' + item.id + '" aria-pressed="' + on + '">' +
+        '<span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
+        esc(t("marks." + kind)) + "</button>";
+    }).join("") + "</div>";
+  }
+  function markDotsHtml(item) {
+    var m = markOf(item.id);
+    var dots = MARK_KINDS.filter(function (k) { return m[k]; }).map(function (k) {
+      return '<i class="mark-dot mark-' + k + '"></i>';
+    }).join("");
+    return '<span class="mark-dots" data-mark-dots="' + item.id + '"' + (dots ? "" : " hidden") + ">" + dots + "</span>";
+  }
+  function marksCountsHtml() {
+    var all = loadMarks();
+    var counts = { owned: 0, wish: 0, tried: 0 };
+    Object.keys(all).forEach(function (id) {
+      if (!D.byId(id)) return;
+      MARK_KINDS.forEach(function (k) { if (all[id] && all[id][k]) counts[k]++; });
+    });
+    return '<div class="marks-counts">' + MARK_KINDS.map(function (kind) {
+      return '<span class="marks-count"><span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
+        esc(t("marks." + kind)) + " <b>" + counts[kind] + "</b></span>";
+    }).join("") + "</div>";
+  }
+  function bindMarkControls(root) {
+    if (!root) return;
+    $$("[data-mark]", root).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-mark-tea");
+        var on = toggleMark(id, btn.getAttribute("data-mark"));
+        btn.classList.toggle("on", on);
+        btn.setAttribute("aria-pressed", String(on));
+        var card = btn.closest("[data-tea]");
+        var dots = card ? card.querySelector("[data-mark-dots]") : null;
+        if (dots) {
+          var m = markOf(id);
+          dots.innerHTML = MARK_KINDS.filter(function (k) { return m[k]; }).map(function (k) {
+            return '<i class="mark-dot mark-' + k + '"></i>';
+          }).join("");
+          dots.hidden = !dots.innerHTML;
+        }
+      });
+    });
   }
 
   function loadNotes() {
@@ -2735,6 +2807,7 @@
     if (memberLocked()) {
       body.innerHTML =
         '<div class="records-head"><h1>' + esc(t("records.title")) + "</h1></div>" +
+        marksCountsHtml() +
         memberLockHtml("member.recordsLockTitle", "member.recordsLockBody");
       return;
     }
@@ -2752,6 +2825,7 @@
       '<div class="note-stat"><span>' + esc(t("notes.statAvg")) + "</span><b>" + avg +
       (count ? "<small>" + esc(t("unit.point")) + "</small>" : "") + "</b></div>" +
       "</div>" +
+      marksCountsHtml() +
       recordsStatsHtml(notes);
     if (!count) {
       html += '<div class="empty">' + t("records.empty") + "</div>";
