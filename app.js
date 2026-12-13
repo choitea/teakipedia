@@ -2135,6 +2135,16 @@
       { id: "oolong-shanlinxi", reason: "rel.family" },
       { id: "oolong-lishan", reason: "rel.family" }
     ],
+    /* 노총수선 — 같은 수선 품종의 무이수선을 첫 번째로, 무이암차
+       무이육계·대홍포·황매괴로 이어 읽게 합니다. 무이수선 쪽에서도
+       노총수선이 연관에 보이도록 함께 고정합니다 */
+    "oolong-laocong-shuixian": [
+      { id: "oolong-shuixian", reason: "rel.family" },
+      { id: "oolong-rougui", reason: "rel.rock" },
+      { id: "oolong-dahongpao", reason: "rel.rock" },
+      { id: "oolong-huangmeigui", reason: "rel.rock" }
+    ],
+    "oolong-shuixian": [{ id: "oolong-laocong-shuixian", reason: "rel.family" }],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
     "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
   };

@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 543종을 27개 언어로 수록
+   · 계열 9종 · 품종 544종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28747,6 +28747,7 @@ window.TEAFaiData = (function () {
     "oolong-fenghuang-gaoshan": ["mid", 25, 45],
     "oolong-shuijingui": ["mid", 25, 45],
     "oolong-shuixian": ["high", 35, 55],
+    "oolong-laocong-shuixian": ["high", 35, 55],
     "oolong-si-ji-chun": ["mid", 25, 45],
     "oolong-thai-doi": ["mid", 25, 45],
     "oolong-tieguanyin": ["mid", 25, 45],
@@ -31513,6 +31514,125 @@ window.TEAFaiData = (function () {
     "originCountryCode": "cn"
   },
   {
+    "id": "oolong-laocong-shuixian",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "叢",
+    "sub": "Lao Cong Shuixian · 老叢水仙",
+    "alias": [
+      "노총수선",
+      "무이 노총수선",
+      "老叢水仙",
+      "老丛水仙",
+      "Lao Cong Shuixian",
+      "노총"
+    ],
+    "hz": "老叢水仙",
+    "hs": "老丛水仙",
+    "rom": "Lao Cong Shuixian",
+    "temp": 98,
+    "tempRange": "95~100℃",
+    "leaf": "7g",
+    "water": "110ml",
+    "steeps": [
+      30,
+      20,
+      25
+    ],
+    "maxSteep": 10,
+    "oxidationValue": 50,
+    "traits": "t-afternoon t-night a-roast a-floral a-herb b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이수선과 같은 제다를 따르되, 오래된 나무 잎의 총미를 살리는 배화가 관건입니다.",
+        "노총은 오래된 수선 나무를 뜻하며, 연수 기준은 산지·판매자마다 달라 하나로 단정하지 않습니다. 일반 수선보다 이끼·목질향과 수감이 두터운 것으로 구분합니다."
+      ],
+      "en": [
+        "Withered, shaken, fired, rolled, dried, baked — the same making as Wuyi Shuixian, with the roast tuned to keep the old-bush character (cong wei).",
+        "'Lao cong' means old Shuixian bushes; there is no single agreed age threshold, so it is distinguished by the mossy, woody depth and thicker liquor rather than a fixed number of years."
+      ],
+      "zh-CN": [
+        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，与武夷水仙同法，关键在焙火保留老丛的丛味。",
+        "“老丛”指树龄较老的水仙茶树，年限标准因产地与商家而异，并无统一说法；以苔藓、木质香与更厚的水感与普通水仙区分。"
+      ],
+      "zh-TW": [
+        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，與武夷水仙同法，關鍵在焙火保留老叢的叢味。",
+        "「老叢」指樹齡較老的水仙茶樹，年限標準因產地與商家而異，並無統一說法；以苔蘚、木質香與更厚的水感與普通水仙區分。"
+      ]
+    },
+    "ko": {
+      "name": "노총수선",
+      "oneLine": "오래된 수선 나무에서 딴 잎으로 만드는 무이암차 — 난초향 아래 이끼·목질의 총미가 깔리고, 두터운 수감과 긴 여운이 여러 우림까지 이어집니다.",
+      "oxidation": "약 50%",
+      "ratioNote": "개완 110ml에 7g",
+      "rounds": "10회 이상",
+      "steepBasis": "98도에서 30초, 2포 20초, 3포 25초. 이후 5초씩 늘립니다.",
+      "origin": "복건성 무이산 일대, 해발 300~700m의 암차 산지. 수선 품종 중 수령이 오래된 나무의 잎을 씁니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 큰 잎의 총미를 해치지 않도록 배화 정도를 조절합니다.",
+      "story": "노총은 품종 이름이 아니라 오래된 차나무를 가리키는 말로, 무이수선 가운데 노총에서 만든 차를 노총수선으로 따로 구분합니다. 몇 년부터 노총인지는 산지와 판매자마다 표기 기준이 달라 하나의 연수로 단정하기 어렵고, 나무의 나이와 상태, 그에서 오는 총미로 구분하는 이름입니다.",
+      "flavor": "난초향에 이끼·목질·젖은 바위를 닮은 총미가 겹치고, 수감이 두텁고 단맛과 회감이 길게 이어집니다. 일반 무이수선보다 향의 결이 깊고 우림 횟수에도 잘 버팁니다.",
+      "pairing": "버섯 볶음, 노릇하게 구운 생선, 오리고기, 볶음밥처럼 맛이 분명한 음식과 잘 어울립니다. 이끼·목질의 총미가 버섯의 흙 향과 만나고 두터운 수감이 기름진 음식의 느끼함을 눌러 줍니다. 단맛이 강한 디저트는 총미의 결을 가리니 피하세요.",
+      "brewTip": "98도 개완에서 짧게 여러 번 우리세요. 총미는 2포부터 또렷해지고, 오래 우리면 목질의 떫음이 앞설 수 있습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관하세요. 배화 향은 시간이 지나며 부드러워집니다. 구매할 때는 무이산 산지인지, 노총 표기의 근거(나무 나이·상태)와 배화 정도를 확인하세요.",
+      "keywords": "노총수선 老叢水仙 老丛水仙 Lao Cong Shuixian 무이암차 수선 총미 이끼향 목질향"
+    },
+    "en": {
+      "name": "Lao Cong Shuixian",
+      "oneLine": "Wuyi rock oolong from old Shuixian bushes — orchid over a mossy, woody cong wei, with a thick liquor and a finish that holds through many infusions.",
+      "oxidation": "about 50%",
+      "ratioNote": "7 g in a 110 ml gaiwan",
+      "rounds": "10+ infusions",
+      "steepBasis": "98 °C: 30 seconds, then 20, then 25; add 5 seconds after that.",
+      "origin": "The Wuyi Mountains of Fujian, rock-tea country at 300–700 m, picked from older Shuixian bushes.",
+      "process": "Withered, shaken, fired, rolled, dried, baked, with the roast adjusted so the old-bush character is not covered.",
+      "story": "'Lao cong' is not a cultivar name but a word for old tea bushes; within Wuyi Shuixian, tea from such bushes is distinguished as lao cong shuixian. There is no single agreed age threshold — the label varies by origin and seller — so it is judged by the age and condition of the bushes and the cong wei that comes from them.",
+      "flavor": "Orchid layered with moss, wood and wet stone — the cong wei — over a thick liquor with long sweetness and returning flavor. Deeper in grain than ordinary Wuyi Shuixian, and it holds up well over many infusions.",
+      "pairing": "Stir-fried mushrooms, well-browned grilled fish, duck and fried rice suit it. The mossy, woody cong wei meets the mushrooms' earthiness and the thick liquor cuts richness. Very sweet desserts cover the cong wei, so keep them apart.",
+      "brewTip": "Short infusions in a gaiwan at 98 °C. The cong wei shows clearly from the second infusion; steeping too long brings woody astringency forward.",
+      "keep": "Sealed, cool and dry; the roast softens with time. When buying, check the Wuyi origin, the basis for the lao cong label (bush age and condition) and the roast level.",
+      "keywords": "Lao Cong Shuixian old bush Wuyi rock oolong cong wei mossy woody"
+    },
+    "zh-CN": {
+      "name": "老丛水仙",
+      "oneLine": "以老水仙茶树鲜叶制成的武夷岩茶——兰香之下是苔藓与木质的丛味，水感厚，余韵长，耐泡。",
+      "oxidation": "约50%",
+      "ratioNote": "110毫升盖碗配7克",
+      "rounds": "10泡以上",
+      "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒，其后每泡加5秒。",
+      "origin": "福建武夷山一带，海拔300~700米的岩茶产区，采自树龄较老的水仙茶树。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，焙火程度以不掩盖丛味为准。",
+      "story": "“老丛”不是品种名，而是对老茶树的称呼；武夷水仙之中，老丛所制单称老丛水仙。多少年算老丛，产地与商家标准不一，难以用一个年限断定，而是以树龄、树况以及由此而来的丛味来区分。",
+      "flavor": "兰花香叠着苔藓、木质与湿石般的丛味，水感厚，甘甜与回甘绵长。比普通武夷水仙香气层次更深，也更耐泡。",
+      "pairing": "与炒蘑菇、煎烤的鱼、鸭肉和炒饭等味道明确的食物搭配很好。苔藓与木质的丛味与蘑菇的土香相遇，厚重的水感能压住油腻。很甜的甜点会掩盖丛味，应避开。",
+      "brewTip": "98度盖碗短泡多道。丛味从第二泡起更清晰，泡得太久木质涩感会上前。",
+      "keep": "密封、阴凉干燥保存，焙火香随年份转柔。购买时确认武夷产地、老丛标注的依据（树龄与树况）和焙火程度。",
+      "keywords": "老丛水仙 老叢水仙 武夷岩茶 水仙 丛味 苔藓 木质香"
+    },
+    "zh-TW": {
+      "name": "老叢水仙",
+      "oneLine": "以老水仙茶樹鮮葉製成的武夷巖茶——蘭香之下是苔蘚與木質的叢味，水感厚，餘韻長，耐泡。",
+      "oxidation": "約50%",
+      "ratioNote": "110毫升蓋碗配7克",
+      "rounds": "10泡以上",
+      "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒，其後每泡加5秒。",
+      "origin": "福建武夷山一帶，海拔300~700米的巖茶產區，採自樹齡較老的水仙茶樹。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，焙火程度以不掩蓋叢味為準。",
+      "story": "「老叢」不是品種名，而是對老茶樹的稱呼；武夷水仙之中，老叢所制單稱老叢水仙。多少年算老叢，產地與商家標準不一，難以用一個年限斷定，而是以樹齡、樹況以及由此而來的叢味來區分。",
+      "flavor": "蘭花香疊著苔蘚、木質與濕石般的叢味，水感厚，甘甜與回甘綿長。比普通武夷水仙香氣層次更深，也更耐泡。",
+      "pairing": "與炒蘑菇、煎烤的魚、鴨肉和炒飯等味道明確的食物搭配很好。苔蘚與木質的叢味與蘑菇的土香相遇，厚重的水感能壓住油膩。很甜的甜點會掩蓋叢味，應避開。",
+      "brewTip": "98度蓋碗短泡多道。叢味從第二泡起更清晰，泡得太久木質澀感會上前。",
+      "keep": "密封、陰涼乾燥保存，焙火香隨年份轉柔。購買時確認武夷產地、老叢標註的依據（樹齡與樹況）和焙火程度。",
+      "keywords": "老叢水仙 老丛水仙 武夷巖茶 水仙 叢味 苔蘚 木質香"
+    },
+    "originCountryCode": "cn"
+  },
+  {
     "id": "oolong-shuixian",
     "group": "oolong",
     "kind": "tea",
@@ -31520,8 +31640,7 @@ window.TEAFaiData = (function () {
     "sub": "Wuyi Shuixian",
     "alias": [
       "수선",
-      "무이수선",
-      "노총수선"
+      "무이수선"
     ],
     "hz": "武夷水仙",
     "hs": "武夷水仙",
@@ -31576,7 +31695,7 @@ window.TEAFaiData = (function () {
       "pairing": "노릇하게 구운 생선과 버섯 볶음, 볶음밥처럼 진한 차 자리 음식과 잘 어울립니다. 난초 향 아래 깔린 목질·이끼 향이 버섯의 흙 향과 어울리고, 배화한 차의 긴 단맛이 구운 생선의 고소함을 받쳐 줍니다. 단맛이 강한 디저트와는 향의 결이 다릅니다.",
       "brewTip": "98도. 노총은 2포부터 이끼 향이 열립니다.",
       "keep": "밀봉해 서늘하게. 배화 향은 시간이 지나며 부드러워집니다.",
-      "keywords": "무이수선 노총수선 우롱 암차 목질향"
+      "keywords": "무이수선 수선 우롱 암차 목질향 총미"
     },
     "en": {
       "name": "Wuyi Shuixian",
@@ -31592,7 +31711,7 @@ window.TEAFaiData = (function () {
       "pairing": "It pairs well with well-browned grilled fish, stir-fried mushrooms and hearty tea-table food such as fried rice. The wood and moss notes under the orchid meet the mushrooms' earthiness, and the baked version's long sweetness supports the fish's savoriness. Very sweet desserts run against its grain.",
       "brewTip": "98 °C. The mossy side of an old bush opens from the second infusion.",
       "keep": "Sealed and cool; the bake softens with time.",
-      "keywords": "Wuyi Shuixian lao cong old bush rock oolong"
+      "keywords": "Wuyi Shuixian old bush rock oolong"
     },
     "zh-CN": {
       "name": "武夷水仙",
@@ -31608,7 +31727,7 @@ window.TEAFaiData = (function () {
       "pairing": "与煎烤得恰到好处的烤鱼、炒蘑菇和炒饭等扎实的茶桌食物都很搭配。兰花之下木质与苔藓气息与蘑菇的土香相遇，烘焙版悠长的甘甜支撑鱼的咸鲜。非常甜的甜点与它的气质相违。",
       "brewTip": "98度，老丛从第二泡起出苔藓气。",
       "keep": "密封阴凉，焙火香随年份转柔。",
-      "keywords": "武夷水仙 老丛 岩茶 乌龙"
+      "keywords": "武夷水仙 岩茶 乌龙 木质香"
     },
     "zh-TW": {
       "name": "武夷水仙",
@@ -31624,7 +31743,7 @@ window.TEAFaiData = (function () {
       "pairing": "很適合搭配烤得金黃的烤魚、炒蘑菇和炒飯等扎實的茶桌食物。蘭花之下的木質與苔蘚香與蘑菇的土香相遇,烘焙版悠長的甜味支撐魚的鮮鹹。非常甜的甜點與它的氣質相逆。",
       "brewTip": "98度，老叢從第二泡起出苔蘚氣。",
       "keep": "密封陰涼，焙火香隨年份轉柔。",
-      "keywords": "武夷水仙 老叢 巖茶 烏龍"
+      "keywords": "武夷水仙 巖茶 烏龍 木質香"
     },
     "originCountryCode": "cn"
   },
@@ -52306,6 +52425,7 @@ window.TEAFaiData = (function () {
   "yellow-yuanan-luyuan": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
   "oolong-rougui": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-energy",
   "oolong-shuixian": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
+  "oolong-laocong-shuixian": "t-afternoon t-night a-roast a-floral a-herb b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "oolong-dayuling": "t-morning t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
   "oolong-shanlinxi": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
   "oolong-fenghuang-gaoshan": "t-morning t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
@@ -52433,7 +52553,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 543종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 544종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "oolong-gaba": {"f": "oolong-gaba.jpg", "m": "similar", "cr": "Pannet", "lic": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0", "pg": "https://commons.wikimedia.org/wiki/File:GABA_tea_01.jpg"},
@@ -54421,6 +54541,14 @@ window.TEAFaiData = (function () {
   "oolong-shuixian": {
     "f": "oolong-shuixian.jpg",
     "m": "family",
+    "cr": "User Iateasquirrel on en.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "pg": "https://commons.wikimedia.org/wiki/File:Ban_Tian_Yao_Oolong_tea_leaf.jpg"
+  },
+  "oolong-laocong-shuixian": {
+    "f": "oolong-shuixian.jpg",
+    "m": "similar",
     "cr": "User Iateasquirrel on en.wikipedia",
     "lic": "CC BY-SA 3.0",
     "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
@@ -58845,6 +58973,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "oolong-shuixian": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "oolong-laocong-shuixian": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
