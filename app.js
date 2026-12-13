@@ -2096,6 +2096,8 @@
     { key: "rock", w: 55, test: function (x, s) { return x.group === "oolong" && /암차|岩茶|rock tea/i.test(s); } },
     { key: "anxi", w: 55, test: function (x, s) { return x.group === "oolong" && /안계|安溪|Anxi/.test(s); } },
     { key: "puer", w: 50, test: function (x, s) { return x.group === "dark" && /보이|普洱|pu-?er/i.test(s); } },
+    /* 흑차끼리 — 육보차·안화흑차도 보이차와 같은 후발효 계열로 잇습니다 */
+    { key: "dark", w: 45, test: function (x, s) { return x.group === "dark"; } },
     { key: "smoked", w: 45, test: function (x, s) { return /훈연|연기 향|smoked|smoky/i.test(s); } },
     { key: "scented", w: 40, test: function (x, s) { return /가향|인향|窨制|향 입히|scented/i.test(s); } },
     { key: "powder", w: 40, test: function (x, s) { return /말차|분말|가루차|matcha|powder/i.test(x.name + " " + (x.process || "")); } },
@@ -2118,7 +2120,7 @@
     var out = {};
     String(item.origin || "").split(/[^0-9A-Za-z\u3130-\uD7A3\u4E00-\u9FFF]+/).forEach(function (tok) {
       if (!tok || tok.length < 2 || REL_GENERIC[tok]) return;
-      if (/^(해발|일대|지역|산지|고원|차밭|중심|대표|유명|곳|곳입니다|입니다)$/.test(tok)) return;
+      if (/^(해발|일대|지역|산지|고원|차밭|차나무|야생|오래된|자락|고산|지대|언덕|계곡|숲속|중심|대표|유명|곳|입니다|만듭니다|흩어져|있습니다|모인|자라는|자랍니다)/.test(tok)) return;
       out[tok] = 1;
       var stripped = tok.replace(/(성|현|시|군|구|섬)$/, "");
       if (stripped.length >= 2 && stripped !== tok) out[stripped] = 1;
@@ -2160,6 +2162,8 @@
     });
     /* 설명 언급 그래프 — 긴 이름 우선, 앞 글자가 이어진 말(무이산의 이산)은 제외 */
     var mentions = {};
+    var groupById = {};
+    teas.forEach(function (x) { groupById[x.id] = x.group; });
     teas.forEach(function (x) {
       var text = relText(x);
       var found = {};
@@ -2175,7 +2179,15 @@
           }
         }
         if (hit) {
-          if (!found[hit.id]) found[hit.id] = text.slice(Math.max(0, i - 40), i + hit.term.length + 40);
+          /* 무카페인이 끼는 언급은 향 비유("누룽지 고소함", "장미 향")를
+             빼고 재료 문맥만 남깁니다. */
+          var after = text.slice(i + hit.term.length, i + hit.term.length + 30);
+          var simile = (x.group === "everyday" || groupById[hit.id] === "everyday") &&
+            /(향|단맛|고소함|같은|닮은|닮아|처럼)/.test(after) &&
+            !/넣고|넣어|섞어|섞은|함께|채워|채운|겹쳐|겹친|입힌|입혀|옮긴|옮겨|블렌드|재료로|재료가|쓰이는|쓰입니다|향을 더해/.test(after);
+          if (!simile && !found[hit.id]) {
+            found[hit.id] = text.slice(Math.max(0, i - 40), i + hit.term.length + 40);
+          }
           i += hit.term.length;
         } else i++;
       }
@@ -2223,9 +2235,18 @@
         reasons.push({ points: points, key: key });
       }
       var everyday = item.group === "everyday" || x.group === "everyday";
-      /* 설명 언급 — 교배·재료 문맥이면 이유를 그렇게 적습니다 */
+      /* 설명 언급 — 교배·재료 문맥이면 이유를 그렇게 적습니다.
+         무카페인이 끼면 재료 문맥일 때만 셉니다. "대추 단맛"·"장미 향" 같은
+         향 비유나 "동아시아"의 동아 같은 우연한 글자는 연관이 아닙니다. */
       var fwd = idx.mentions[item.id] && idx.mentions[item.id][x.id];
       var rev = idx.mentions[x.id] && idx.mentions[x.id][item.id];
+      if (everyday && (fwd || rev)) {
+        var ectx = (fwd || "") + " " + (rev || "");
+        if (!/넣고|넣어|섞어|섞은|함께|채워|채운|겹쳐|겹친|입힌|입혀|옮긴|옮겨|블렌드|재료로|재료가|쓰이는|쓰입니다|향으로 유명|향을 더해|향신료|ingredient|blended with/i.test(ectx)) {
+          fwd = null;
+          rev = null;
+        }
+      }
       if (fwd || rev) {
         var ctx = (fwd || "") + " " + (rev || "");
         var key = /교배|부모|모본|부본|자손|품종|cross|parent|cultivar/i.test(ctx) ? "rel.lineage"
@@ -2250,6 +2271,8 @@
         mine.forEach(function (m) {
           if (theirs.indexOf(m) >= 0) add(m.w, "rel." + m.key);
         });
+        /* 흑차는 대표인 보이차로 먼저 이어 줍니다 (육보차↔보이차) */
+        if (item.group === "dark" && /보이/.test(x.name)) add(12, "rel.puer");
         /* 기타는 서로 이어 줍니다. 마테·야우폰·구아유사는 감탕나무 계열 */
         if (item.group === "etc" && x.group === "etc") {
           var ilex = { "herb-mate": 1, "etc-yaupon": 1, "etc-guayusa": 1 };
@@ -2284,7 +2307,56 @@
     out.sort(function (a, b) {
       return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
     });
-    return out.slice(0, 8);
+    out = out.slice(0, 8);
+    /* 잎차·블렌딩은 파도타기가 끊기지 않게 최소 4개까지 잇습니다.
+       산지 토큰이 겹치는 차(잭살↔하동 차들)를 먼저, 그다음 같은 계열
+       (육보차↔보이차 같은 흑차)·같은 나라·비슷한 향미 순으로 채웁니다.
+       무카페인은 실제 관계가 있을 때만 보여주므로 채움 대상에서 뺍니다. */
+    if (item.group !== "everyday" && out.length < 4) {
+      var have = {};
+      out.forEach(function (r) { have[r.tea.id] = 1; });
+      var aromaMine = {};
+      String(item.traits || "").split(/\s+/).forEach(function (c) {
+        if (c.indexOf("a-") === 0) aromaMine[c] = 1;
+      });
+      var fill = [];
+      (D.teas || []).forEach(function (x) {
+        if (x.id === item.id || have[x.id] || x.group === "everyday") return;
+        if (item.group !== "etc" && x.group === "etc") return;
+        var s = 0;
+        var originScore = 0;
+        Object.keys(idx.originTokens[item.id] || {}).forEach(function (tok) {
+          if (idx.originTokens[x.id] && idx.originTokens[x.id][tok]) {
+            var f = idx.originFreq[tok] || 0;
+            originScore += f <= 25 ? 30 : f <= 60 ? 15 : 5;
+          }
+        });
+        originScore = Math.min(60, originScore);
+        s += originScore;
+        if (item.group === x.group) s += 25;
+        if (item.country && x.country && item.country.code === x.country.code) s += 10;
+        var sharedAroma = 0;
+        String(x.traits || "").split(/\s+/).forEach(function (c) {
+          if (aromaMine[c]) sharedAroma++;
+        });
+        s += Math.min(18, sharedAroma * 6);
+        var mineM = idx.methods[item.id] || [];
+        var theirsM = idx.methods[x.id] || [];
+        mineM.forEach(function (m) { if (theirsM.indexOf(m) >= 0) s += 20; });
+        if (s > 0) {
+          fill.push({
+            tea: x, score: s,
+            reason: originScore >= 30 ? "rel.origin"
+              : item.group === x.group ? "rel.family" : "rel.flavor"
+          });
+        }
+      });
+      fill.sort(function (a, b) {
+        return b.score - a.score || String(a.tea.name).localeCompare(String(b.tea.name));
+      });
+      while (out.length < 4 && fill.length) out.push(fill.shift());
+    }
+    return out;
   }
 
   function relatedHtml(item) {
