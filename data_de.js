@@ -1399,7 +1399,7 @@ window.TEAFaiDataDe = (function () {
     "keywords": "bitan piaoxue jasmin sichuan emei aromatisierter grüner tee zhuyeqing"
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, 1964 am Berg Emei begonnen — Knospen vor Qingming, flach wie Bambusblätter geröstet, mit leichtem Grasaroma und reiner Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataDe = (function () {
     "keywords": "tamaryokucha ureshino guricha saga grüntee japan gedämpft",
   },
   "oolong-maoxie": {
-    "name": "Maoxie Oolong (Anxi)",
+    "name": "Maoxie",
     "oneLine": "Einer der vier berühmten Tees von Anxi: eine Sorte mit behaarten Trieben und gezähnten Blatträndern, die sich wie Krebszangen krümmen — daher „behaarter Krebs“. Jasminartiges Aroma und klare Süße.",
     "oxidation": "etwa 20%",
     "ratioNote": "4 g auf 150 ml",

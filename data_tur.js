@@ -558,7 +558,7 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "85 °C'de 2½ dakika; aroma içinde kalsın diye kapağı kapalı tutun."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "1964'te Emei Dağı'nda başlayan Zhu Ye Qing — Qingming öncesi tomurcuklar bambu yaprakları gibi düz kavrulur, hafif ot aroması ve temiz bir tatlılıkla.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
@@ -5073,7 +5073,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "tamaryokucha ureshino guricha saga japon yeşil çay buharlı",
   },
   "oolong-maoxie": {
-    "name": "Maoxie Oolong (Anxi)",
+    "name": "Maoxie",
     "oneLine": "Anxi'nin dört ünlü çayından biri: tüylü tomurcukları ve yengeç kıskacı gibi kıvrılan testere kenarları olan kültivar, bu yüzden 'tüylü yengeç' denir. Yasemin benzeri çiçek kokusu ve berrak bir tatlılık.",
     "oxidation": "yaklaşık %20",
     "ratioNote": "150 ml'ye 4 g",

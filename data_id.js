@@ -558,7 +558,7 @@ window.TEAFaiDataId = (function () {
     "brewTip": "85 °C selama 2½ menit; tutup rapat agar aromanya tetap tinggal."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, dimulai di Gunung Emei pada 1964 — pucuk sebelum Qingming disangrai pipih seperti daun bambu, dengan aroma rumput ringan dan manis yang bersih.",
     "oxidation": "0%",
     "ratioNote": "3 g untuk 150 ml",

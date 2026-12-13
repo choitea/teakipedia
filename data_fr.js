@@ -558,7 +558,7 @@ window.TEAFaiDataFr = (function () {
     "brewTip": "85 °C pendant 2½ minutes ; gardez le couvercle pour que le parfum reste."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, né sur le mont Emei en 1964 — bourgeons d'avant Qingming torréfiés à plat comme des feuilles de bambou, avec un arôme léger d'herbe et une douceur nette.",
     "oxidation": "0%",
     "ratioNote": "3 g pour 150 ml",

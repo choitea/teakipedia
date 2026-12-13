@@ -1458,7 +1458,7 @@ window.TEAFaiDataPt = (function () {
     "keep": "Sele hermeticamente em lugar escuro e seco. Perfume de jasmim some com tempo — melhor dentro de 6 meses da abertura."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, começado no Monte Emei em 1964 — brotos pré-Qingming fixados planos como folhas de bambu, com aroma leve de grama e doçura limpa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",

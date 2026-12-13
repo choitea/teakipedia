@@ -1458,7 +1458,7 @@ window.TEAFaiDataPl = (function () {
     "keep": "Zamknij szczelnie w ciemnym, suchym miejscu. Zapach jaśminu blaknie z czasem — najlepiej w ciągu 6 miesięcy od otwarcia."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, rozpoczęta na górze Emei w 1964 roku — pąki przed Qingming prażone płasko jak liście bambusa, z lekkim aromatem trawy i czystą słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
@@ -3768,7 +3768,7 @@ window.TEAFaiDataPl = (function () {
     "keep": "Trzymaj zamkniętą w lodówce. Jako zielona herbata najlepsza do miesiąca od otwarcia; pozwól dojść do temperatury pokojowej przed otwarciem torby, aby kondensacja się nie utworzyła."
   },
   "oolong-maoxie": {
-    "name": "Maoxie Oolong (Anxi)",
+    "name": "Maoxie",
     "oneLine": "Jedna z czterech słynnych herbat Anxi: odmiana z meszkowatymi pędami i krawędziami liści ząbkowanymi w krzywe pazura kraba, stąd „włochaty krab”. Kwiat podobny jaśminowi i czysta słodycz.",
     "oxidation": "około 20%",
     "ratioNote": "4 g na 150 ml",

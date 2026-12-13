@@ -1458,7 +1458,7 @@ window.TEAFaiDataTl = (function () {
     "keep": "I-seal ang mahigpit na sarado sa isang madilim, tuyo na lugar. Ang amoy ng Hasmin ay kumukupas sa paglipas ng panahon — pinakamainam sa loob ng 6 na buwan ng pagbubukas."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, nagsimula sa Bundok Emei noong 1964 — ang mga bago ang Qingming mga usbong ay nagpaputok ng patag na parang dahon ng kawayan, na may banayad na amoy ng damo at malinis na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",

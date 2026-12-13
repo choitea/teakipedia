@@ -558,7 +558,7 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "85 °C por 2½ minutos; mantén la tapa puesta para que el aroma se quede."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, iniciado en el monte Emei en 1964: brotes previos al Qingming tostados planos como hojas de bambú, con un aroma ligero a hierba y un dulzor limpio.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",

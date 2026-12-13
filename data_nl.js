@@ -1458,7 +1458,7 @@ window.TEAFaiDataNl = (function () {
     "keep": "Afdichten luchtdicht op een donkere, droge plaats. Jasmijn geur vervaagt met de tijd en beste binnen 6 maanden na opening."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, begonnen op de Emei Berg in 1964 —. pre-Qingming knoppen gefixeerd plat als bamboe bladeren, met licht gras aroma en schone zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",

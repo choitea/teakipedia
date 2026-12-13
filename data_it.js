@@ -1457,7 +1457,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "Sigillare ermeticamente in un luogo buio e asciutto. Il profumo di gelsomino svanisce con il tempo: al meglio entro 6 mesi dall'apertura."
   },
   "green-zhuyeqing": {
-    "name": "Zhu Ye Qing (Emei)",
+    "name": "Zhu Ye Qing",
     "oneLine": "Zhu Ye Qing, iniziato sul monte Emei nel 1964: boccioli pre-Qingming fissati piatti come foglie di bambù, con leggero aroma d'erba e dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
