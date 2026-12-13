@@ -2924,8 +2924,12 @@
       if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
         out.push(teaRequestHtml(""));
       }
-      if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
-        var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", fruit: "adSlotGuide8" }[g.id];
+      /* 광고칸은 분류마다 목록 하단에 둡니다 (2026-12-13 CHOI).
+         전체 보기에서는 분류 섹션 끝마다, 분류를 골랐을 때는 그 목록
+         하단(요청 카드 앞)에 같은 슬롯이 나옵니다. 검색·보유 등
+         필터에서는 광고를 끼우지 않습니다. */
+      if (!q && !guideState.mark && !guideState.focus) {
+        var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", blend: "adSlotGuide7", everyday: "adSlotGuide9", etc: "adSlotGuide10" }[g.id];
         if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
       }
     });
@@ -6516,7 +6520,7 @@
   }
 
   function renderBanners() {
-    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotGuide3", "guide3"], ["#adSlotGuide4", "guide4"], ["#adSlotGuide5", "guide5"], ["#adSlotGuide6", "guide6"], ["#adSlotGuide8", "guide8"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotGuide3", "guide3"], ["#adSlotGuide4", "guide4"], ["#adSlotGuide5", "guide5"], ["#adSlotGuide6", "guide6"], ["#adSlotGuide7", "guide7"], ["#adSlotGuide9", "guide9"], ["#adSlotGuide10", "guide10"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);
