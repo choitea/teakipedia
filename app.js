@@ -1681,6 +1681,98 @@
       btn.setAttribute("aria-label", label);
       btn.setAttribute("title", label);
     });
+    scheduleTeaMasonry();
+  }
+
+  /* ---------- 차 백과 메이슨리 (넓은 화면 2열/3열) ----------
+     그리드 행 높이는 가장 긴 카드에 맞춰져서, 카드를 펼치면 같은 줄
+     옆 카드 아래가 텅 비어 보입니다 (2026-12-13 CHOI).
+     넓은 화면에서는 카드를 가장 짧은 열에 차례로 쌓아, 펼친 카드
+     옆 빈 공간을 다음 카드가 채우고 같은 줄 카드가 다 보이게 합니다.
+     계열 제목·광고는 전체 폭으로 열을 다시 맞춥니다. */
+  var masonryRaf = 0;
+  var masonryRO = null;
+  var masonryListW = 0;
+  function layoutTeaMasonry() {
+    masonryRaf = 0;
+    var list = $("#teaList");
+    if (!list) return;
+    var kids = Array.prototype.slice.call(list.children);
+    if (narrowScreen() || !kids.length) {
+      list.classList.remove("masonry");
+      list.style.height = "";
+      kids.forEach(function (el) {
+        el.style.position = "";
+        el.style.width = "";
+        el.style.transform = "";
+      });
+      return;
+    }
+    var W = list.clientWidth;
+    if (!W) return;
+    masonryListW = W;
+    var cols = viewMode() === "grid2" ? 2 : 3;
+    var gap = 16;
+    var colW = Math.floor((W - gap * (cols - 1)) / cols);
+    list.classList.add("masonry");
+    /* 먼저 폭을 정해야 높이를 제대로 잽니다 */
+    kids.forEach(function (el) {
+      if (el.hidden) return;
+      var full = el.classList.contains("group-head") ||
+        el.classList.contains("ad-slot") || el.classList.contains("empty");
+      el.style.position = "absolute";
+      el.style.width = (full ? W : colW) + "px";
+    });
+    var colY = [];
+    for (var i = 0; i < cols; i++) colY.push(0);
+    kids.forEach(function (el) {
+      if (el.hidden) return;
+      var full = el.classList.contains("group-head") ||
+        el.classList.contains("ad-slot") || el.classList.contains("empty");
+      var h = el.offsetHeight;
+      var cs = window.getComputedStyle ? window.getComputedStyle(el) : null;
+      var mt = cs ? parseFloat(cs.marginTop) || 0 : 0;
+      var mb = cs ? parseFloat(cs.marginBottom) || 0 : 0;
+      if (full) {
+        var y = Math.max.apply(null, colY);
+        if (y > 0) y += mt;
+        el.style.transform = "translate(0px," + y + "px)";
+        var ny = y + h + Math.max(mb, gap);
+        for (var j = 0; j < cols; j++) colY[j] = ny;
+      } else {
+        var c = 0;
+        for (var k = 1; k < cols; k++) if (colY[k] < colY[c]) c = k;
+        el.style.transform =
+          "translate(" + (c * (colW + gap)) + "px," + colY[c] + "px)";
+        colY[c] += h + gap;
+      }
+    });
+    list.style.height = Math.max(0, Math.max.apply(null, colY) - gap) + "px";
+  }
+  function scheduleTeaMasonry() {
+    if (masonryRaf) return;
+    if (window.requestAnimationFrame)
+      masonryRaf = window.requestAnimationFrame(layoutTeaMasonry);
+    else layoutTeaMasonry();
+  }
+  /* 카드 높이가 바뀌면(펼침 애니메이션·사진 로딩·기록 폼) 다시 쌓습니다 */
+  function watchTeaMasonry(list) {
+    if (typeof ResizeObserver === "undefined") { scheduleTeaMasonry(); return; }
+    if (masonryRO) masonryRO.disconnect();
+    masonryRO = new ResizeObserver(function (entries) {
+      var need = false;
+      entries.forEach(function (e) {
+        if (e.target === list) {
+          if (Math.abs(list.clientWidth - masonryListW) > 1) need = true;
+        } else need = true;
+      });
+      if (need) scheduleTeaMasonry();
+    });
+    masonryRO.observe(list);
+    Array.prototype.forEach.call(list.children, function (el) {
+      masonryRO.observe(el);
+    });
+    scheduleTeaMasonry();
   }
 
   /* 상단 고정 영역이 브랜드 헤더 바로 아래에 붙도록 헤더 높이를 재서
@@ -2159,6 +2251,7 @@
         "</div>" +
         teaRequestHtml(guideState.q.trim());
       bindTeaRequest(list);
+      watchTeaMasonry(list);
       return;
     }
     out.push(teaRequestHtml(guideState.q.trim()));
@@ -2178,11 +2271,13 @@
         });
         if (wasOpen) {
           guideState.open = null;
+          scheduleTeaMasonry();
           return;
         }
         guideState.open = id;
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
+        scheduleTeaMasonry();
         window.setTimeout(function () {
           card.scrollIntoView({ behavior: "smooth", block: "nearest" });
         }, 160);
@@ -2214,6 +2309,7 @@
       });
     });
 
+    watchTeaMasonry(list);
     updateChipSpy();
   }
 

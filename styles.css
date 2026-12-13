@@ -7922,3 +7922,39 @@ h3 {
 .marks-count b { color: var(--ink); }
 .mark-n { font-size: 12px; font-weight: 700; opacity: 0.75; }
 .mark-n[hidden] { display: none; }
+
+/* 차 백과 메이슨리 (2026-12-13 CHOI)
+   넓은 화면 2열/3열에서 카드를 펼치면 같은 줄 옆 카드가 행 높이에
+   맞춰 늘어나 아래가 텅 비어 보였습니다. JS가 카드를 가장 짧은 열에
+   쌓아 빈 공간을 다음 카드가 채우게 하고, 옆 카드는 제 높이로
+   그대로 보이게 합니다. 모바일 그리드는 기존 방식 그대로입니다. */
+@media (min-width: 900px) {
+  #teaList.masonry {
+    display: block;
+    position: relative;
+    align-items: start;
+  }
+
+  #teaList.masonry > * {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 0;
+    transition: transform 0.35s cubic-bezier(0.25, 0.7, 0.35, 1);
+  }
+
+  #teaList.masonry > .group-head {
+    margin-bottom: 4px;
+  }
+
+  #teaList.masonry > .ad-slot {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #teaList.masonry > * {
+    transition: none;
+  }
+}
