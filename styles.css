@@ -8165,3 +8165,68 @@ h3 {
 .mode-grid3 #teaList .tea-card:not(.is-group):not(.open) .tea-share span {
   display: none;
 }
+
+/* 잎차 사진 표시 규칙 (2026-12-14 CHOI): 흰 바탕에 둥근 원 안에 찻잎 */
+.tea-thumb {
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+.tea-thumb img {
+  border-radius: 50%;
+  background: #fff;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
+  width: calc(100% - 20px);
+  margin: 10px auto 0;
+  border-radius: 50%;
+  background: #fff;
+}
+.tea-photo {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 20px 12px;
+  box-sizing: border-box;
+}
+.tea-photo img {
+  width: min(430px, 100%);
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+.tea-photo figcaption {
+  text-align: center;
+  color: #6b6f66;
+}
+.rel-thumb img {
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+.mini-card img {
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+.today-main img {
+  border-radius: 50%;
+  background: #fff;
+}
+.qr-photo img {
+  border-radius: 50%;
+  background: #fff;
+  object-fit: cover;
+}
+.today-main img {
+  object-fit: cover;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}

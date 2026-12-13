@@ -2078,6 +2078,8 @@
   }
 
   function photoSrc(photo) {
+    /* f가 http(s) 주소면 자유 라이선스 원본(Wikimedia 등)을 그대로 씁니다 */
+    if (/^https?:\/\//.test(photo.f)) return photo.f;
     return "images/teas/" + photo.f;
   }
 
@@ -3266,6 +3268,7 @@
       return new Promise(function (resolve) {
         if (!photo) { resolve(null); return; }
         var img = new Image();
+        img.crossOrigin = "anonymous";
         img.onload = function () { resolve(img); };
         img.onerror = function () { resolve(null); };
         img.src = photoSrc(photo);
@@ -3428,15 +3431,23 @@
       });
       y += 84 + 36;
 
-      /* 사진 */
-      ctx.save();
+      /* 사진 — 흰 바탕에 둥근 원 안에 찻잎 (2026-12-14 CHOI) */
       canvasRoundRect(ctx, PAD, y, CW, photoH, 36);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      ctx.strokeStyle = lineCol;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      var pd = photoH - 72;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(W / 2, y + photoH / 2, pd / 2, 0, Math.PI * 2);
       ctx.clip();
       if (img && img.naturalWidth) {
-        var scale = Math.max(CW / img.naturalWidth, photoH / img.naturalHeight);
+        var scale = Math.max(pd / img.naturalWidth, pd / img.naturalHeight);
         var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
         try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
-        ctx.drawImage(img, PAD + (CW - dw) / 2, y + (photoH - dh) / 2, dw, dh);
+        ctx.drawImage(img, W / 2 - dw / 2, y + photoH / 2 - dh / 2, dw, dh);
         try { ctx.filter = "none"; } catch (e) {}
       } else {
         ctx.fillStyle = item.accentSoft || paper3;
@@ -3512,8 +3523,13 @@
           ctx.lineWidth = 1.5;
           ctx.stroke();
           var rimg = relImgs[i];
+          ctx.beginPath();
+          ctx.arc(x + 75, ry + 75, 55, 0, Math.PI * 2);
+          ctx.fillStyle = "#ffffff";
+          ctx.fill();
           ctx.save();
-          canvasRoundRect(ctx, x + 20, ry + 20, 110, 110, 24);
+          ctx.beginPath();
+          ctx.arc(x + 75, ry + 75, 55, 0, Math.PI * 2);
           ctx.clip();
           if (rimg && rimg.naturalWidth) {
             var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight);
