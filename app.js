@@ -379,6 +379,7 @@
     if (!obj) return "";
     if (obj[lang]) return hanConv(obj[lang]);
     if (lang === "yue" && obj["zh-TW"]) return hanConv(obj["zh-TW"]);
+    if ((lang === "yue" || lang === "zh-TW") && obj["zh-CN"]) return hanConv(obj["zh-CN"]);
     return lang === "ko" ? obj.ko || obj.en || "" : obj.en || obj.ko || "";
   }
 
@@ -482,7 +483,7 @@
       var glossEl0 = $("#glossaryPanel");
       if (glossEl0) glossEl0.hidden = true;
       var body =
-        art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || (lang === "ko" ? art.body.ko : art.body.en || art.body.ko)) || [];
+        art.body && (art.body[lang] || (lang === "yue" ? art.body["zh-TW"] : null) || ((lang === "yue" || lang === "zh-TW") ? art.body["zh-CN"] : null) || (lang === "ko" ? art.body.ko : art.body.en || art.body.ko)) || [];
       var html =
         '<button type="button" class="culture-back" id="cultureBack">' +
         esc(t("culture.back")) +
