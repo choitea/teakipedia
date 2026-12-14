@@ -647,7 +647,7 @@ window.TEAFaiGlossary = {
     "de": "Pfannenröstung"
    },
    "def": {
-    "ko": "뜨거운 솥에서 잎을 볶아 살청하는 방식. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
+    "ko": "뜨거운 솥에서 잎을 덖어 살청하는 방식. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
     "en": "Kill-green by tossing leaves in a hot wok. It makes green teas with a savoury, chestnut-like aroma, such as Longjing.",
     "zh-CN": "在热锅里翻炒叶子来杀青。能做出带醇香、栗子般香气的绿茶，比如龙井。",
     "zh-TW": "在熱鍋中翻炒茶葉來殺青的方式。能做出帶有堅果般香氣的綠茶，例如龍井。",
@@ -688,7 +688,7 @@ window.TEAFaiGlossary = {
     "de": "Deokeum (koreanische Pfannenröstung)"
    },
    "def": {
-    "ko": "솥에서 차를 볶아 익히는 한국의 전통 제다법. 하동 잭살과 보성의 덖음차가 대표적입니다.",
+    "ko": "솥에서 차를 덖어 익히는 한국의 전통 제다법. 하동 잭살과 보성의 덖음차가 대표적입니다.",
     "en": "Korea's traditional way of roasting tea in a cauldron. Hadong's Jaksal and Boseong's roasted teas are the best-known examples.",
     "zh-CN": "韩国在锅里炒制茶叶的传统方法。河东的雀舌茶和宝城的炒制茶是最有名的例子。",
     "zh-TW": "韓國在鍋中炒製茶葉的傳統製茶法。河東的雀舌茶與寶城的鍋炒茶是最有名的例子。",
@@ -4419,7 +4419,7 @@ window.TEAFaiGlossary = {
     "de": "Pfannenröstaroma"
    },
    "def": {
-    "ko": "솥에서 볶을 때 생기는 고소한 향. 초청 녹차에서 두드러집니다.",
+    "ko": "솥에서 덖을 때 생기는 고소한 향. 초청 녹차에서 두드러집니다.",
     "en": "The savoury scent born in the wok during pan-firing. It stands out in pan-fired green teas.",
     "zh-CN": "在锅中炒制时产生的醇香。在炒青绿茶中尤为突出。",
     "zh-TW": "鍋炒殺青時在鍋中產生的香氣，帶有烘烤般的香味。在炒青綠茶中特別明顯。",

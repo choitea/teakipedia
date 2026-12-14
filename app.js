@@ -5328,7 +5328,7 @@
             en: "A method of scenting with fruit pieces",
             "zh-CN": "混入果片熏香的制法", "zh-TW": "混入果片燻香的製法",
             ja: "果物の欠片を混ぜて香りを付ける製法" },
-          { ko: "차씨를 볶아 잎과 함께 우리는 방식",
+          { ko: "차씨를 덖어 잎과 함께 우리는 방식",
             en: "Roasting tea seeds to brew with the leaves",
             "zh-CN": "把茶籽炒后与叶同泡", "zh-TW": "把茶籽炒後與葉同泡",
             ja: "茶の種を炒って葉と一緒に淹れる方式" },
@@ -5370,7 +5370,7 @@
         stem: { ko: "철관음 이름의 '철'과 '관음'이 각각 가리키는 것으로 전하는 것은?", en: "In Tieguanyin, what do 'tie' (iron) and 'guanyin' refer to?", "zh-CN": "铁观音的“铁”和“观音”分别指什么?", "zh-TW": "鐵觀音的「鐵」和「觀音」分別指什麼?", ja: "鉄観音の「鉄」と「観音」が指すと伝わるのは?" },
         choices: [
           { ko: "철처럼 무겁고 단단한 잎, 관음상 아래에서 얻었다는 전설", en: "Iron-heavy dense leaves, and a legend of finding it beneath a Guanyin statue", "zh-CN": "如铁沉重的叶片,以及在观音像下得茶的传说", "zh-TW": "如鐵沉重的葉片,以及在觀音像下得茶的傳說", ja: "鉄のように重く堅い葉と、観音像の下で得たという伝説" },
-          { ko: "철제 솥에서 볶고 관음사에서 팔아서", en: "Roasted in iron pans and sold at Guanyin temple", "zh-CN": "在铁锅炒制、在观音寺售卖", "zh-TW": "在鐵鍋炒製、在觀音寺售賣", ja: "鉄鍋で炒り観音寺で売ったから" },
+          { ko: "철제 솥에서 덖고 관음사에서 팔아서", en: "Roasted in iron pans and sold at Guanyin temple", "zh-CN": "在铁锅炒制、在观音寺售卖", "zh-TW": "在鐵鍋炒製、在觀音寺售賣", ja: "鉄鍋で炒り観音寺で売ったから" },
           { ko: "철분이 많아 관절에 좋아서", en: "Rich in iron, good for joints", "zh-CN": "含铁多,对关节好", "zh-TW": "含鐵多,對關節好", ja: "鉄分が多く関節に良いから" },
           { ko: "철로 만든 관음상 모양 다구로 우려서", en: "Brewed in an iron Guanyin-shaped pot", "zh-CN": "用铁制观音形茶具冲泡", "zh-TW": "用鐵製觀音形茶具沖泡", ja: "鉄製の観音形茶器で淹れるから" }
         ],
@@ -5426,7 +5426,7 @@
         choices: [
           { ko: "운남 보이(普洱) 일대에서 거래·집산되던 차라는 지명에서 왔다", en: "The place name Pu'er in Yunnan, where the tea was traded and collected", "zh-CN": "来自云南普洱地名,那里是茶叶集散地", "zh-TW": "來自雲南普洱地名,那裡是茶葉集散地", ja: "雲南の普洱という地名で、茶の集散地だったことから" },
           { ko: "보이차를 만든 사람 이름이다", en: "The name of its inventor", "zh-CN": "发明者的名字", "zh-TW": "發明者的名字", ja: "作った人の名前" },
-          { ko: "보리처럼 볶았다는 뜻이다", en: "Roasted like barley", "zh-CN": "像大麦一样炒制之意", "zh-TW": "像大麥一樣炒製之意", ja: "大麦のように炒った意" },
+          { ko: "보리처럼 덖었다는 뜻이다", en: "Roasted like barley", "zh-CN": "像大麦一样炒制之意", "zh-TW": "像大麥一樣炒製之意", ja: "大麦のように炒った意" },
           { ko: "보석처럼 귀하다는 뜻의 옛말이다", en: "An old word meaning precious as a jewel", "zh-CN": "古语中如宝石珍贵之意", "zh-TW": "古語中如寶石珍貴之意", ja: "宝石のように貴いという古語" }
         ],
         answer: 0,
@@ -5552,7 +5552,7 @@
         choices: [
           { ko: "차가운 다구가 물 온도를 떨어뜨리는 것을 막아 우림 온도를 지키는 것", en: "Preventing cold vessels from dropping brew temperature", "zh-CN": "防止冷茶具拉低水温,保持冲泡温度", "zh-TW": "防止冷茶具拉低水溫,保持沖泡溫度", ja: "冷たい茶器が湯温を下げるのを防ぎ、淹れる温度を守ること" },
           { ko: "다구의 세균을 완전히 멸균하는 것", en: "Fully sterilizing the ware", "zh-CN": "完全灭菌茶具", "zh-TW": "完全滅菌茶具", ja: "茶器を完全に滅菌すること" },
-          { ko: "잎을 다구 안에서 볶기 위해서", en: "Roasting leaves inside the pot", "zh-CN": "在茶具里炒茶叶", "zh-TW": "在茶具裡炒茶葉", ja: "茶器の中で葉を炒るため" },
+          { ko: "잎을 다구 안에서 덖기 위해서", en: "Roasting leaves inside the pot", "zh-CN": "在茶具里炒茶叶", "zh-TW": "在茶具裡炒茶葉", ja: "茶器の中で葉を炒るため" },
           { ko: "찻잔 색을 바꾸기 위해서", en: "Changing the cup color", "zh-CN": "改变茶杯颜色", "zh-TW": "改變茶杯顏色", ja: "茶碗の色を変えるため" }
         ],
         answer: 0,
