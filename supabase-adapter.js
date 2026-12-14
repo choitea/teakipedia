@@ -638,7 +638,7 @@ window.TeaFaiSupabase = (function () {
     KR: "ko", CN: "zh-CN", TW: "zh-TW", JP: "ja", DE: "de", FR: "fr", IT: "it",
     ES: "es", RU: "ru", NL: "nl", PL: "pl", DK: "da", SE: "sv", FI: "fi",
     TR: "tur", IR: "fa", IL: "he", TH: "th", VN: "vi", ID: "ind", MY: "ms",
-    MM: "my", KH: "km", MN: "mn", NP: "ne", LK: "si", IN: "hi", PH: "tl"
+    MM: "my", KH: "km", MN: "mn", NP: "ne", LK: "si", IN: "hi", PH: "tl", HK: "yue"
   };
   function fh3(a, b, c) { return '<rect width="30" height="6.7" fill="' + a + '"/><rect y="6.7" width="30" height="6.7" fill="' + b + '"/><rect y="13.3" width="30" height="6.7" fill="' + c + '"/>'; }
   function fv3(a, b, c) { return '<rect width="10" height="20" fill="' + a + '"/><rect x="10" width="10" height="20" fill="' + b + '"/><rect x="20" width="10" height="20" fill="' + c + '"/>'; }
