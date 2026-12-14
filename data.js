@@ -29208,84 +29208,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "살청(솥 덖음) → 유념 → 건조. 솥에서 덖어 잎을 대나무 잎처럼 곧고 납작하게 만듭니다.",
-        "1964년 아미산에서 만들어지기 시작한 것으로 전해지며, 이름은 잎 모양에서 왔습니다."
-      ],
+          "청명 전후의 여린 싹을 솥에서 덖어 살청하며 눌러 펴고 건조해 대나무 잎처럼 납작하고 곧게 만듭니다.",
+          "1964년 진의가 아미산 만년사에서 현지 차를 마시고 대나무 잎을 닮았다며 붙였다고 전해지는 이름입니다."
+        ],
       "en": [
-        "Pan-fired in a wok, rolled, dried. The firing keeps the blade straight and flat, like a bamboo leaf.",
-        "It is said to have begun on Mount Emei in 1964; the name simply describes the shape of the leaf."
-      ],
+          "Tender buds picked around Qingming are pan-fired, pressed flat and dried into straight blades like bamboo leaves.",
+          "The name is said to have been given by Chen Yi at Wannian Temple on Mount Emei in 1964, for the leaf's resemblance to bamboo."
+        ],
       "zh-CN": [
-        "锅里炒青 → 揉捻 → 干燥。炒制把芽叶压成竹叶般的扁平直条。",
-        "相传1964年创制于峨眉山，名字就来自叶形。"
-      ],
+          "清明前后的嫩芽经锅炒杀青、压扁理条并干燥，成竹叶般扁平直条。",
+          "相传1964年陈毅在峨眉山万年寺品当地茶后，以其形似竹叶而命名。"
+        ],
       "zh-TW": [
-        "鍋裡炒青 → 揉捻 → 乾燥。炒制把芽葉壓成竹葉般的扁平直條。",
-        "相傳1964年創製於峨眉山，名字就來自葉形。"
-      ]
+          "清明前後的嫩芽經鍋炒殺青、壓扁理條並乾燥，成竹葉般扁平直條。",
+          "相傳1964年陳毅在峨眉山萬年寺品當地茶後，以其形似竹葉而命名。"
+        ]
     },
     "ko": {
       "name": "죽엽청",
-      "oneLine": "1964년 아미산에서 시작된 죽엽청 — 청명 전 싹을 덖어 대나무 잎처럼 곧게 펴면 옅은 풀 향과 맑은 단맛이 납니다.",
+      "oneLine": "아미산의 여린 싹을 덖어 대나무 잎처럼 납작하고 곧게 만든 녹차로, 밤의 고소함과 맑은 회감이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
       "steepBasis": "80도에서 1분, 2포 30초, 3포 45초.",
-      "origin": "사천성 아미산 일대, 해발 800~1,200m. 청명 전에 딴 어린 싹을 씁니다.",
+      "origin": "사천성 낙산시 아미산 일대입니다. 차밭은 해발 600~1,500m에 분포하고 핵심 산지는 800~1,200m 부근입니다.",
       "process": "살청 → 유념 → 건조. 솥에서 덖어 잎을 곧고 납작하게 만듭니다.",
       "story": "1964년 아미산에서 처음 만들었다고 전합니다. 이름은 대나무 잎을 닮은 모양에서 왔습니다.",
-      "flavor": "옅은 풀 향과 단맛, 끝에 아주 가벼운 떫음. 수색은 연한 청록입니다.",
+      "flavor": "밤의 고소함에 맑은 풀 향이 겹치고, 단맛과 긴 회감 뒤에 가벼운 떫음이 남습니다.",
       "pairing": "담백한 생선찜, 연두부, 맑은 죽과 어울립니다. 옅은 풀 향과 맑은 단맛은 양념이 적은 음식 옆에서 청록빛처럼 깨끗하게 드러나고, 가벼운 떫음이 입안을 산뜻하게 해 줍니다. 기름진 볶음 요리는 맑은 향을 눌러 버리니 피하세요.",
-      "brewTip": "유리잔이면 물을 먼저 붓고 잎을 얹으세요. 잎이 서서히 가라앉으며 향이 열립니다.",
-      "keep": "개봉 후 한 달 안. 밀봉해 냉장 보관합니다.",
+      "brewTip": "유리잔에 75~80℃ 물을 먼저 붓고 잎을 얹으시면 싹이 곧게 서며 가라앉는 모습을 보실 수 있습니다.",
+      "keep": "납작한 여린 잎은 부러지기 쉽고 향이 빨리 옅어지므로 밀봉해 서늘하고 건조한 곳에 보관하십시오.",
       "keywords": "죽엽청 아미산 쓰촨 덖음 녹차 볶음 녹차 명전"
     },
     "en": {
       "name": "Zhu Ye Qing",
-      "oneLine": "Zhu Ye Qing, begun on Mount Emei in 1964 — pre-Qingming buds fired flat as bamboo leaves, with light grass aroma and clean sweetness.",
+      "oneLine": "A green tea from Mount Emei, fired flat and straight like bamboo leaves, with chestnut nuttiness and a clean returning sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
       "steepBasis": "80 °C: 1 minute, then 30 seconds, then 45.",
-      "origin": "The Emei Mountain area of Sichuan, 800–1,200 m, picked before Qingming.",
+      "origin": "The Mount Emei area of Leshan, Sichuan; gardens range from 600 to 1,500 m, with the core around 800–1,200 m.",
       "process": "Firing, rolling, drying. The wok keeps the blade straight and flat.",
       "story": "Said to have begun on Mount Emei in 1964; the name comes from the shape of the leaf.",
-      "flavor": "Light green-grass aroma, sweetness, a faint astringency at the end. Pale blue-green liquor.",
+      "flavor": "Chestnut nuttiness layered with clear green aroma, sweetness and a long returning sweetness, finished by light astringency.",
       "pairing": "Lightly steamed fish, soft tofu and clear congee suit it. Its light grass aroma and clean sweetness show as purely as its blue-green liquor beside lightly seasoned food, and the gentle astringency freshens the palate. Avoid oily stir-fries, which press down its clean aroma.",
-      "brewTip": "In a glass, pour the water first and drop the leaf in; it sinks slowly and opens as it goes.",
-      "keep": "Within a month of opening, sealed in the fridge.",
+      "brewTip": "Pour 75–80 °C water into a glass first, then add the leaf to watch the buds stand upright as they sink.",
+      "keep": "The flat tender leaves break easily and lose aroma quickly, so keep them sealed in a cool, dry place.",
       "keywords": "Zhu Ye Qing Emei Sichuan pan-fired green tea pre-Qingming"
     },
     "zh-CN": {
       "name": "竹叶青",
-      "oneLine": "1964年始于峨眉山的竹叶青——清明前嫩芽炒成竹叶般扁直，淡淡草香与清甜。",
+      "oneLine": "峨眉山嫩芽炒成竹叶般扁平直条的绿茶，具栗香与清净回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分钟，第二泡30秒，第三泡45秒。",
-      "origin": "四川峨眉山一带，海拔800~1200米，清明前采嫩芽。",
+      "origin": "四川乐山峨眉山一带，茶园海拔600~1500米，核心产区约800~1200米。",
       "process": "炒青 → 揉捻 → 干燥，锅里炒成扁平直条。",
       "story": "相传1964年创制于峨眉山，名字来自叶形。",
-      "flavor": "清草香与回甘，尾端极轻的涩，汤色浅青绿。",
+      "flavor": "栗香叠加清鲜青草香，甘甜回甘绵长，尾端轻涩。",
       "pairing": "清淡蒸鱼、嫩豆腐和清粥都很适合。它轻盈的青草香与干净甘甜，如其蓝绿色茶汤般纯净地呈现在清淡调味食物旁，温和的涩感清新口腔。避免油腻炒菜，会压住它干净的香气。",
-      "brewTip": "玻璃杯先注水再投茶，芽叶缓缓下沉，香气随之打开。",
-      "keep": "开封后一个月内，密封冷藏。",
+      "brewTip": "玻璃杯先注75~80℃水再投茶，可观芽叶直立下沉。",
+      "keep": "扁平嫩叶易碎、香气易散，应密封置于阴凉干燥处。",
       "keywords": "竹叶青 峨眉 四川 炒青绿茶 明前"
     },
     "zh-TW": {
       "name": "竹葉青",
-      "oneLine": "1964年始於峨眉山的竹葉青——清明前嫩芽炒成竹葉般扁直，淡淡草香與清甜。",
+      "oneLine": "峨眉山嫩芽炒成竹葉般扁平直條的綠茶，具栗香與清淨回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分鐘，第二泡30秒，第三泡45秒。",
-      "origin": "四川峨眉山一帶，海拔800~1200米，清明前採嫩芽。",
+      "origin": "四川樂山峨眉山一帶，茶園海拔600~1500米，核心產區約800~1200米。",
       "process": "炒青 → 揉捻 → 乾燥，鍋裡炒成扁平直條。",
       "story": "相傳1964年創製於峨眉山，名字來自葉形。",
-      "flavor": "清草香與回甘，尾端極輕的澀，湯色淺青綠。",
+      "flavor": "栗香疊加清鮮青草香，甘甜回甘綿長，尾端輕澀。",
       "pairing": "清蒸魚、嫩豆腐和清粥都很合適。輕盈的青草香與乾淨的甜味,如同它藍綠色的茶湯一樣純粹地展現在清淡調味的食物旁,溫和的澀感讓口腔清新。避免油膩的炒菜,以免壓住它乾淨的香氣。",
-      "brewTip": "玻璃杯先注水再投茶，芽葉緩緩下沉，香氣隨之打開。",
-      "keep": "開封後一個月內，密封冷藏。",
+      "brewTip": "玻璃杯先注75~80℃水再投茶，可觀芽葉直立下沉。",
+      "keep": "扁平嫩葉易碎、香氣易散，應密封置於陰涼乾燥處。",
       "keywords": "竹葉青 峨眉 四川 炒青綠茶 明前"
     },
     "originCountryCode": "cn"
@@ -29670,84 +29670,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "1958년에 만들어져 전국 명차 평가에서 이름을 얻었다고 전합니다.",
-        "눈썹 모양으로 비튼 잎 — 이름의 ‘미(眉)’가 여기서 왔습니다."
-      ],
+          "펴 말린 봄 싹을 살청하고 유념한 뒤 두 차례 덖어 눈썹 모양을 잡고 굽거나 덖어 건조합니다.",
+          "‘명’은 차, ‘미’는 눈썹이라는 뜻으로, 가늘고 살짝 휜 잎 모양 자체가 이름이 됐습니다."
+        ],
       "en": [
-        "Created in 1958 and later listed among China's famous teas, by the usual account.",
-        "The leaf is rolled into an eyebrow shape — hence 'mei' (eyebrow) in the name."
-      ],
+          "Spread spring buds are fired, rolled, fired twice more to set the eyebrow shape, then baked or fired dry.",
+          "'Ming' means tea and 'mei' means eyebrow: the fine, slightly curved leaf shape is the name."
+        ],
       "zh-CN": [
-        "1958年创制，后被评为全国名茶。",
-        "揉成眉状，名字里的“眉”即由此而来。"
-      ],
+          "春芽摊青后杀青、揉捻，再经两次炒制塑成眉形，最后烘或炒至足干。",
+          "“茗”为茶、“眉”为眉毛，细而微弯的叶形本身即是名字。"
+        ],
       "zh-TW": [
-        "1958年創製，後被評為全國名茶。",
-        "揉成眉狀，名字裡的「眉」即由此而來。"
-      ]
+          "春芽攤青後殺青、揉捻，再經兩次炒制塑成眉形，最後烘或炒至足乾。",
+          "「茗」為茶、「眉」為眉毛，細而微彎的葉形本身即是名字。"
+        ]
     },
     "ko": {
       "name": "무원명미",
-      "oneLine": "1958년 탄생해 전국 명차에 오른 무원명미 — 눈썹처럼 비튼 잎에서 부드러운 풀 향과 밤 같은 단맛이 납니다.",
+      "oneLine": "1958년 무원에서 만들어진 눈썹 모양 덖음 녹차로, 여린 풀 향과 부드러운 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
       "steepBasis": "80도에서 1분 15초, 2포 30초, 3포 45초.",
-      "origin": "강서성 무원현, 해발 300~800m. 안휘·강서 경계의 산간.",
+      "origin": "강서성 상요시 무원현입니다. 무원녹차 지리표지 범위 안에서 공품과 진품 등급으로 나뉩니다.",
       "process": "살청 → 유념 → 건조. 잎을 눈썹 모양으로 비벼 말립니다.",
       "story": "1958년 만들어졌고 이후 전국 명차로 꼽혔다고 전합니다.",
-      "flavor": "부드러운 풀 향과 밤 같은 단맛, 떫음이 적습니다.",
+      "flavor": "여린 풀 향과 옅은 꽃향, 신선하고 부드러운 단맛, 가볍게 정리하는 떫음이 이어집니다.",
       "pairing": "시금치·콩나물 같은 나물, 두부 반찬, 평범한 밥상 반찬 전반과 잘 어울립니다. 부드러운 풀 향과 밤 같은 단맛이 자극 없는 집밥과 자연스럽게 겹치고, 떫음이 적어 매일 마시기에도 부담이 없습니다. 향신료가 강한 요리와는 풀 향이 묻힙니다.",
-      "brewTip": "80도에서 짧게. 잎이 얇아 두 번이면 충분합니다.",
-      "keep": "개봉 후 한 달 안, 밀봉 냉장.",
+      "brewTip": "75~85℃ 물로 우리시면 꽃향과 단맛이 잘 드러나고, 너무 뜨거우면 떫음이 앞설 수 있습니다.",
+      "keep": "솜털 많은 여린 싹은 수분과 냄새를 쉽게 흡수하므로 밀봉해 서늘하고 건조한 곳에 보관하십시오.",
       "keywords": "무원명미 우위안 장시 눈썹 모양 녹차"
     },
     "en": {
       "name": "Wuyuan Mingmei",
-      "oneLine": "Wuyuan Mingmei, created in 1958 and ranked among China's famous teas — eyebrow-curled leaves with soft grass and chestnut sweetness.",
+      "oneLine": "An eyebrow-shaped pan-fired green tea created in Wuyuan in 1958, with delicate green aroma and soft sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
       "steepBasis": "80 °C: 1¼ minutes, then 30 seconds, then 45.",
-      "origin": "Wuyuan county, Jiangxi, 300–800 m, in the hills on the Anhui border.",
+      "origin": "Wuyuan County, Shangrao, Jiangxi, graded as Gongpin and Zhenpin within the Wuyuan green-tea geographical indication.",
       "process": "Fired, rolled into an eyebrow shape, dried.",
       "story": "Created in 1958 and later counted among the national famous teas.",
-      "flavor": "Soft grass, chestnut sweetness, little astringency.",
+      "flavor": "Delicate green aroma with a faint floral note, fresh soft sweetness and a light tidying astringency.",
       "pairing": "Greens such as spinach and bean sprouts, tofu side dishes and everyday rice-table food in general suit it well. Its soft grass aroma and chestnut sweetness blend naturally with unstimulating home cooking, and low astringency makes it easy to drink daily. Beside strongly spiced dishes, the grass note gets buried.",
-      "brewTip": "Brief at 80 °C; two infusions are plenty for this thin leaf.",
-      "keep": "Within a month of opening, sealed and cold.",
+      "brewTip": "Brew at 75–85 °C to show the floral note and sweetness; hotter water brings astringency forward.",
+      "keep": "The downy tender buds readily absorb moisture and odours, so keep them sealed in a cool, dry place.",
       "keywords": "Wuyuan Mingmei Jiangxi eyebrow green tea"
     },
     "zh-CN": {
       "name": "婺源茗眉",
-      "oneLine": "1958年创制、入选全国名茶的婺源茗眉——眉形卷叶，柔和草香与栗子甜味。",
+      "oneLine": "1958年创制于婺源的眉形炒青绿茶，具嫩香与柔和甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分15秒，第二泡30秒，第三泡45秒。",
-      "origin": "江西婺源，海拔300~800米，皖赣交界的山区。",
+      "origin": "江西上饶婺源县，在婺源绿茶地理标志内分贡品与珍品两级。",
       "process": "炒青 → 揉捻 → 干燥，揉成眉形。",
       "story": "1958年创制，后被评为全国名茶。",
-      "flavor": "柔和的青草香与栗子般的甘甜，涩味轻。",
+      "flavor": "嫩香带淡花香，甘甜鲜爽柔和，涩感轻微收束。",
       "pairing": "菠菜、豆芽等青菜、豆腐小菜和日常米饭桌食物都很适合。它柔和的青草香与栗子甘甜自然融入无刺激的家常菜，低涩感让它适合每天饮用。在香料浓重的菜肴旁，青草气息会被掩埋。",
-      "brewTip": "80度快出，叶薄两泡足够。",
-      "keep": "开封后一个月内，密封冷藏。",
+      "brewTip": "以75~85℃水冲泡，花香与甘甜较显；水过热则涩感居前。",
+      "keep": "多毫嫩芽易吸潮吸味，应密封置于阴凉干燥处。",
       "keywords": "婺源茗眉 江西 眉形 绿茶"
     },
     "zh-TW": {
       "name": "婺源茗眉",
-      "oneLine": "1958年創製、入選全國名茶的婺源茗眉——眉形捲葉，柔和草香與栗子甜味。",
+      "oneLine": "1958年創製於婺源的眉形炒青綠茶，具嫩香與柔和甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分15秒，第二泡30秒，第三泡45秒。",
-      "origin": "江西婺源，海拔300~800米，皖贛交界的山區。",
+      "origin": "江西上饒婺源縣，在婺源綠茶地理標誌內分貢品與珍品兩級。",
       "process": "炒青 → 揉捻 → 乾燥，揉成眉形。",
       "story": "1958年創製，後被評為全國名茶。",
-      "flavor": "柔和的青草香與慄子般的甘甜，澀味輕。",
+      "flavor": "嫩香帶淡花香，甘甜鮮爽柔和，澀感輕微收束。",
       "pairing": "菠菜、豆芽等青菜、豆腐小菜和日常飯桌食物都很合適。柔和的青草香與栗子甜味自然融入不刺激的家常菜,低澀感讓它適合天天喝。在香料濃重的菜旁,青草香會被埋沒。",
-      "brewTip": "80度快出，葉薄兩泡足夠。",
-      "keep": "開封後一個月內，密封冷藏。",
+      "brewTip": "以75~85℃水沖泡，花香與甘甜較顯；水過熱則澀感居前。",
+      "keep": "多毫嫩芽易吸潮吸味，應密封置於陰涼乾燥處。",
       "keywords": "婺源茗眉 江西 眉形 綠茶"
     },
     "originCountryCode": "cn"
@@ -29785,84 +29785,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "살청 → 유념 → 삼초(三炒) → 삼유(三揉)로 잎을 곱게 비벼 말립니다.",
-        "당대부터 몽정산 차가 공차로 올라갔다는 기록이 있어, 이름난 차 가운데서도 유서가 깊습니다."
-      ],
+          "봄 싹을 솥에서 덖어 살청한 뒤 덖음과 유념을 세 번씩 번갈아 반복하고 건조해 가늘게 말린 잎으로 완성합니다.",
+          "‘감로’는 달콤한 이슬이라는 뜻과 함께 오리진의 전승이 놓인 서한 감로 연호, 그에게 내려진 칭호와도 겹치는 이름입니다."
+        ],
       "en": [
-        "Fired, rolled, then fired and rolled twice more, which gives the fine curl.",
-        "Mengding tea was already sent to the Tang court as tribute — one of the longest records in Chinese tea."
-      ],
+          "Spring buds are pan-fired to halt oxidation, then fired and rolled three times in alternation and dried into fine curls.",
+          "'Ganlu' means sweet dew, and also echoes the Han reign era of the Wu Lizhen tradition and the title later conferred on him."
+        ],
       "zh-CN": [
-        "炒青 → 揉捻 → 三炒三揉，揉成细卷。",
-        "唐代蒙顶茶即为贡茶，渊源在名茶中数一数二。"
-      ],
+          "春芽经锅炒杀青后，三炒三揉交替进行，再干燥成细紧卷曲的条索。",
+          "“甘露”意为甘甜的露水，也与吴理真传说所在的西汉甘露年号及其封号相重叠。"
+        ],
       "zh-TW": [
-        "炒青 → 揉捻 → 三炒三揉，揉成細卷。",
-        "唐代蒙頂茶即為貢茶，淵源在名茶中數一數二。"
-      ]
+          "春芽經鍋炒殺青後，三炒三揉交替進行，再乾燥成細緊捲曲的條索。",
+          "「甘露」意為甘甜的露水，也與吳理真傳說所在的西漢甘露年號及其封號相重疊。"
+        ]
     },
     "ko": {
       "name": "몽정감로",
-      "oneLine": "당대부터 공차로 오른 몽정산의 유서 깊은 명차 — 세 번 덖고 세 번 비벼 곱게 말면 밤·콩의 고소함이 납니다.",
+      "oneLine": "몽정산의 봄 싹을 세 번 덖고 세 번 비벼 말린 덖음 녹차로, 밤·콩의 고소함과 맑은 회감이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
       "steepBasis": "80도에서 1분 15초, 2포 30초, 3포 45초.",
-      "origin": "사천성 아안 몽정산, 해발 1,000~1,400m.",
+      "origin": "사천성 아안시 명산구 몽정산 일대입니다. 산정은 해발 1,456m이며 차밭은 산기슭과 구릉 경사면에 분포합니다.",
       "process": "살청 → 유념 → 세 번 덖고 세 번 비비는 삼초삼유로 잎을 곱게 꼬아 말립니다.",
       "story": "몽정차는 당대에 이미 공차로 올라갔고, ‘감로’라는 이름의 차는 명대에 만들어졌다는 설이 전합니다.",
-      "flavor": "밤과 콩의 고소함, 부드러운 단맛, 끝이 깨끗합니다.",
+      "flavor": "밤과 콩의 고소한 향에 맑은 풀 향이 겹치고, 부드러운 단맛 뒤로 가벼운 떫음과 회감이 이어집니다.",
       "pairing": "갓 지은 쌀밥, 나물 반찬, 담백한 콩나물국과 어울립니다. 밤과 콩의 고소함이 밥의 단맛과 이어지고, 끝이 깨끗해 슴슴한 반찬의 맛을 가리지 않고 받쳐 줍니다. 진한 크림 요리나 매운 양념은 깨끗한 뒷맛과 부딪힙니다.",
-      "brewTip": "80도. 잎이 곱게 꼬여 있어 1분이면 충분합니다.",
-      "keep": "개봉 후 한 달 안, 밀봉 냉장.",
+      "brewTip": "75~85℃ 물로 짧게 우리시면 고소함과 단맛의 균형이 좋습니다. 잎이 단단히 말려 있어 두 번째 우림부터 향이 더 열립니다.",
+      "keep": "솜털 많은 어린 싹은 수분과 냄새를 쉽게 흡수하므로 밀봉해 서늘하고 건조한 곳에 두시고, 개봉 후에는 향이 살아 있을 때 드시는 편이 좋습니다.",
       "keywords": "몽정감로 야안 쓰촨 공차 삼초삼유"
     },
     "en": {
       "name": "Mengding Ganlu",
-      "oneLine": "Mengding Ganlu, tribute tea since the Tang — fired and rolled three times into a fine curl of chestnut and soy roastiness.",
+      "oneLine": "A pan-fired green tea from Mount Mengding, fired and rolled three times, with chestnut-and-bean nuttiness and a clean returning sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
       "steepBasis": "80 °C: 1¼ minutes, then 30 seconds, then 45.",
-      "origin": "Mount Mengding, Ya'an, Sichuan, 1,000–1,400 m.",
+      "origin": "The Mount Mengding area of Mingshan District, Ya'an, Sichuan; the summit is 1,456 m, with gardens on the lower slopes and hills.",
       "process": "Fired, rolled, then fired and rolled twice more — the 'three fires, three rolls' that make the fine curl.",
       "story": "Records already list Mengding tea as Tang-dynasty tribute.",
-      "flavor": "Chestnut and soy roastiness, soft sweetness, a clean finish.",
+      "flavor": "Chestnut and bean nuttiness layered with clear green aroma, soft sweetness, light astringency and a returning sweet finish.",
       "pairing": "Freshly cooked rice, vegetable side dishes and a light bean-sprout soup suit it. Its chestnut-and-soy roastiness flows into the rice's sweetness, and the clean finish supports plain side dishes without masking them. Rich cream dishes or spicy seasoning clash with that clean finish.",
-      "brewTip": "80 °C; the tight curl gives everything up in a minute.",
-      "keep": "Within a month of opening, sealed and cold.",
+      "brewTip": "Brew briefly at 75–85 °C for the best balance of nuttiness and sweetness; the tight curl opens further from the second infusion.",
+      "keep": "The downy young buds readily absorb moisture and odours, so keep them sealed in a cool, dry place and drink while the aroma is fresh after opening.",
       "keywords": "Mengding Ganlu Ya'an Sichuan tribute tea"
     },
     "zh-CN": {
       "name": "蒙顶甘露",
-      "oneLine": "唐代已为贡茶的蒙顶甘露——三炒三揉卷成细条，栗子与豆香的焙香甜润。",
+      "oneLine": "蒙顶山春芽经三炒三揉制成的炒青绿茶，具栗豆香与清净回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分15秒，第二泡30秒，第三泡45秒。",
-      "origin": "四川雅安蒙顶山，海拔1000~1400米。",
+      "origin": "四川雅安名山区蒙顶山一带，山顶海拔1456米，茶园分布于山麓与丘陵坡地。",
       "process": "炒青 → 揉捻 → 三炒三揉，揉成细卷后干燥。",
       "story": "蒙顶茶唐代已列为贡茶，“甘露”之名相传创于明代。",
-      "flavor": "栗子与豆香，回甘柔和，收尾干净。",
+      "flavor": "栗豆香与清鲜青草香交叠，甘甜柔和，尾端轻涩并有回甘。",
       "pairing": "刚煮好的米饭、蔬菜小菜和清淡豆芽汤都很适合。它栗子与大豆的焙香流入米饭的甘甜，干净的收尾支撑原味小菜而不掩盖它们。浓郁奶油菜肴或辛辣调味与这份干净收尾相冲突。",
-      "brewTip": "80度，卷曲紧，一分钟即可。",
-      "keep": "开封后一个月内，密封冷藏。",
+      "brewTip": "以75~85℃水短时冲泡，栗香与甘甜较均衡；条索紧卷，第二泡香气更展开。",
+      "keep": "多毫嫩芽易吸潮吸味，应密封置于阴凉干燥处，开封后趁香气新鲜时饮用。",
       "keywords": "蒙顶甘露 雅安 四川 贡茶"
     },
     "zh-TW": {
       "name": "蒙頂甘露",
-      "oneLine": "唐代已為貢茶的蒙頂甘露——三炒三揉捲成細條，栗子與豆香的焙香甜潤。",
+      "oneLine": "蒙頂山春芽經三炒三揉製成的炒青綠茶，具栗豆香與清淨回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "80度泡1分15秒，第二泡30秒，第三泡45秒。",
-      "origin": "四川雅安蒙頂山，海拔1000~1400米。",
+      "origin": "四川雅安名山區蒙頂山一帶，山頂海拔1456米，茶園分布於山麓與丘陵坡地。",
       "process": "炒青 → 揉捻 → 三炒三揉，揉成細卷後乾燥。",
       "story": "蒙頂茶唐代已列為貢茶，「甘露」之名相傳創於明代。",
-      "flavor": "慄子與豆香，回甘柔和，收尾乾淨。",
+      "flavor": "栗豆香與清鮮青草香交疊，甘甜柔和，尾端輕澀並有回甘。",
       "pairing": "剛煮好的白飯、蔬菜小菜和清淡的豆芽湯都很合適。栗子與黃豆的烘烤香融入米飯的甜味,乾淨的尾韻能襯托清淡小菜而不掩蓋。濃郁的奶油料理或辛辣調味會與這份乾淨的尾韻衝突。",
-      "brewTip": "80度，捲曲緊，一分鐘即可。",
-      "keep": "開封後一個月內，密封冷藏。",
+      "brewTip": "以75~85℃水短時沖泡，栗香與甘甜較均衡；條索緊捲，第二泡香氣更展開。",
+      "keep": "多毫嫩芽易吸潮吸味，應密封置於陰涼乾燥處，開封後趁香氣新鮮時飲用。",
       "keywords": "蒙頂甘露 雅安 四川 貢茶"
     },
     "originCountryCode": "cn"
@@ -30247,84 +30247,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "살청 → 유념 → 건조. 나선형으로 곱게 꼬아 말립니다.",
-        "대만 신베이 삼협 지역은 1940년대 이후 중국식 녹차를 만들어 온 곳입니다. 이름은 강소 둥팅의 벽라춘에서 왔습니다."
-      ],
+          "봄 싹을 솥에서 덖어 살청한 뒤 유념해 가는 나선으로 말고 건조해 솜털이 보이는 잎으로 완성합니다.",
+          "이름은 강소성 동정산 벽라춘에서 빌렸고, 삼협이라는 산지명을 앞에 붙여 1998년 지역 이름으로 정착했습니다."
+        ],
       "en": [
-        "Fired, rolled into fine spirals, dried.",
-        "Sanxia, in New Taipei, has made Chinese-style green tea since the 1940s; the name comes from Biluochun of Dongting, Jiangsu."
-      ],
+          "Spring shoots are pan-fired, rolled into fine spirals and dried, keeping their visible white down.",
+          "The name was borrowed from Dongting Biluochun in Jiangsu, with Sanxia added as the origin name and formalised in 1998."
+        ],
       "zh-CN": [
-        "炒青 → 揉捻 → 干燥，揉成细螺状。",
-        "新北三峡自1940年代起制作中国式绿茶，名字源自江苏洞庭碧螺春。"
-      ],
+          "春芽经锅炒杀青、揉捻成细螺，再干燥成白毫显露的条索。",
+          "名字借自江苏洞庭碧螺春，前加产地三峡，1998年确立为地方品牌名。"
+        ],
       "zh-TW": [
-        "炒青 → 揉捻 → 乾燥，揉成細螺狀。",
-        "新北三峽自1940年代起製作中國式綠茶，名字源自江蘇洞庭碧螺春。"
-      ]
+          "春芽經鍋炒殺青、揉捻成細螺，再乾燥成白毫顯露的條索。",
+          "名字借自江蘇洞庭碧螺春，前加產地三峽，1998年確立為地方品牌名。"
+        ]
     },
     "ko": {
       "name": "벽라춘 (삼협)",
-      "oneLine": "강소 둥팅 벽라춘의 이름을 이어 대만 삼협이 지켜온 녹차 — 나선으로 만 잎에서 풋풀 향과 옅은 과일 단맛이 납니다.",
+      "oneLine": "대만 삼협의 청심간자이 품종으로 만든 나선형 덖음 녹차로, 맑은 풀 향과 녹두 같은 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
       "steepBasis": "75도에서 1분, 2포 30초, 3포 45초.",
-      "origin": "신베이시 삼협구 일대, 해발 200~600m의 구릉.",
+      "origin": "대만 신베이시 삼협구의 낮은 구릉입니다. 강소성 동정산 벽라춘과는 품종과 산지가 다릅니다.",
       "process": "살청 → 유념 → 건조. 잎을 가는 나선으로 꼬아 말립니다.",
       "story": "1940년대 이후 삼협 지역에서 중국식 녹차 제법이 자리 잡았고, ‘벽라춘’이라는 이름은 1998년에 붙었습니다.",
-      "flavor": "풋풀 향과 옅은 과일 단맛, 떫음이 적고 수색이 맑습니다.",
+      "flavor": "갓 돋은 풀과 녹두를 닮은 맑은 향, 가벼운 단맛과 감칠맛, 끝의 약한 떫음이 이어집니다.",
       "pairing": "담백한 중식 볶음, 흰살생선찜, 가벼운 과일 디저트와 어울립니다. 풋풋한 풀 향과 옅은 과일 단맛이 맑은 수색처럼 가볍게 겹쳐, 자극 없는 음식의 맛을 상큼하게 받쳐 줍니다. 매운 요리는 맑은 과일 향을 지워 버리니 피하세요.",
-      "brewTip": "75도. 잎이 곱게 꼬여 1분이면 충분합니다.",
-      "keep": "개봉 후 한 달 안, 밀봉 냉장.",
+      "brewTip": "70~80℃ 물로 짧게 우리시면 풋향이 거칠어지지 않고 단맛이 잘 드러납니다.",
+      "keep": "나선으로 말린 어린 잎은 향이 빨리 옅어지므로 밀봉해 서늘하고 건조한 곳에 두시고 개봉 후 일찍 드시는 편이 좋습니다.",
       "keywords": "삼협 벽라춘 대만 신베이 녹차 나선"
     },
     "en": {
       "name": "Biluochun (Sanxia)",
-      "oneLine": "Sanxia's green tea, carrying Jiangsu Dongting Biluochun's name in Taiwan since the 1940s — spiral leaves with green-grass and faint fruit sweetness.",
+      "oneLine": "A spiral-rolled pan-fired green tea from Taiwan's Sanxia, made from Qingxin Ganzai, with clear green aroma and mung-bean sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
       "steepBasis": "75 °C: 1 minute, then 30 seconds, then 45.",
-      "origin": "Sanxia district, New Taipei, hills at 200–600 m.",
+      "origin": "The low hills of Sanxia District, New Taipei, Taiwan; its cultivar and origin differ from Dongting Biluochun in Jiangsu.",
       "process": "Fired, rolled into fine spirals, dried.",
       "story": "Chinese green-tea methods took root in Sanxia from the 1940s; the name Biluochun was adopted in 1998.",
-      "flavor": "Green-grass aroma, faint fruit sweetness, low astringency, clear liquor.",
+      "flavor": "Fresh green-leaf and mung-bean aroma, light sweetness and umami, finished by gentle astringency.",
       "pairing": "Light Chinese stir-fries, steamed white fish and simple fruit desserts suit it. Its green-grass aroma and faint fruit sweetness layer as lightly as its clear liquor, freshly supporting unstimulating food. Avoid spicy dishes, which erase the clean fruit note.",
-      "brewTip": "75 °C; the fine spiral gives up its flavour in a minute.",
-      "keep": "Within a month of opening, sealed and cold.",
+      "brewTip": "Brew briefly at 70–80 °C so the green aroma stays fine and the sweetness shows clearly.",
+      "keep": "The spiral-rolled young leaf loses aroma quickly, so keep it sealed in a cool, dry place and drink soon after opening.",
       "keywords": "Sanxia Biluochun Taiwan New Taipei green tea spiral"
     },
     "zh-CN": {
       "name": "三峡碧螺春",
-      "oneLine": "承江苏洞庭碧螺春之名、台湾三峡自1940年代延续的绿茶——螺旋叶带青草香与淡淡果甜。",
+      "oneLine": "以台湾三峡青心柑仔制成的螺形炒青绿茶，具清鲜青草香与绿豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "75度泡1分钟，第二泡30秒，第三泡45秒。",
-      "origin": "新北市三峡区，海拔200~600米丘陵。",
+      "origin": "台湾新北市三峡区低丘地带，品种与产地皆不同于江苏洞庭碧螺春。",
       "process": "炒青 → 揉捻 → 干燥，揉成细螺状。",
       "story": "1940年代起三峡引入中国式绿茶制法，“碧螺春”之名于1998年采用。",
-      "flavor": "清草香与淡果甜，涩味轻，汤色清亮。",
+      "flavor": "清鲜青草与绿豆香，轻甘鲜爽，尾端微涩。",
       "pairing": "清淡中式小炒、清蒸白肉鱼和简单水果甜点都很适合。它青草香气与淡淡果甜，如其清澈茶汤般轻盈地叠加，新鲜地支撑无刺激食物。避免辛辣菜肴，会抹去干净的果香。",
-      "brewTip": "75度，一分钟即可。",
-      "keep": "开封后一个月内，密封冷藏。",
+      "brewTip": "以70~80℃水短时冲泡，青香不粗、甘甜更显。",
+      "keep": "螺形嫩叶香气易散，应密封置于阴凉干燥处，开封后尽早饮用。",
       "keywords": "三峡碧螺春 台湾 新北 绿茶 螺形"
     },
     "zh-TW": {
       "name": "三峽碧螺春",
-      "oneLine": "承江蘇洞庭碧螺春之名、臺灣三峽自1940年代延續的綠茶——螺旋葉帶青草香與淡淡果甜。",
+      "oneLine": "以台灣三峽青心柑仔製成的螺形炒青綠茶，具清鮮青草香與綠豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
       "steepBasis": "75度泡1分鐘，第二泡30秒，第三泡45秒。",
-      "origin": "新北市三峽區，海拔200~600米丘陵。",
+      "origin": "台灣新北市三峽區低丘地帶，品種與產地皆不同於江蘇洞庭碧螺春。",
       "process": "炒青 → 揉捻 → 乾燥，揉成細螺狀。",
       "story": "1940年代起三峽引入中國式綠茶製法，「碧螺春」之名於1998年採用。",
-      "flavor": "清草香與淡果甜，澀味輕，湯色清亮。",
+      "flavor": "清鮮青草與綠豆香，輕甘鮮爽，尾端微澀。",
       "pairing": "清淡的中式炒菜、清蒸白肉魚和簡單的水果甜點都很合適。青草香與淡淡的果甜,如同它清澈的茶湯一樣輕盈地疊加,新鮮地襯托不刺激的食物。避免辛辣的菜,以免抹去乾淨的果香。",
-      "brewTip": "75度，一分鐘即可。",
-      "keep": "開封後一個月內，密封冷藏。",
+      "brewTip": "以70~80℃水短時沖泡，青香不粗、甘甜更顯。",
+      "keep": "螺形嫩葉香氣易散，應密封置於陰涼乾燥處，開封後盡早飲用。",
       "keywords": "三峽碧螺春 臺灣 新北 綠茶 螺形"
     },
     "originCountryCode": "tw"
@@ -36615,84 +36615,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "차광 재배 → 증청 → 건조 → 줄기·잎맥 제거. 비비지 않고 말린 말차의 원료 잎입니다.",
-        "이 잎을 석구로 곱게 갈면 말차가 됩니다. 원료 상태 그대로 우려 마시기도 합니다."
-      ],
+          "수확 전 약 20일 이상 차광 재배한 잎을 증청하고 비비지 않은 채 말린 뒤 줄기와 잎맥을 제거합니다.",
+          "‘텐’은 맷돌로 간다는 뜻으로, 텐차는 갈아 말차가 되기를 기다리는 원료 잎이라는 이름입니다."
+        ],
       "en": [
-        "Shaded → steamed → dried → stems and veins removed. The unrolled leaf that becomes matcha.",
-        "Ground slowly on a stone mill, it turns into matcha; the leaf itself is also brewed as is."
-      ],
+          "Leaves shaded for about twenty days or more are steamed, dried without rolling, then stripped of stems and veins.",
+          "'Ten' means to grind in a mill: tencha is the leaf awaiting grinding into matcha."
+        ],
       "zh-CN": [
-        "遮光栽培 → 蒸青 → 干燥 → 去茎去叶脉。不揉捻、直接干燥的抹茶原料叶。",
-        "用石磨磨细即成抹茶，原料叶本身也可直接冲泡。"
-      ],
+          "采摘前遮光约20天以上的茶叶经蒸青、不揉捻干燥，再去除茎与叶脉。",
+          "“碾”意为以石磨研磨，碾茶即等待研磨成抹茶的原料叶。"
+        ],
       "zh-TW": [
-        "遮光栽培 → 蒸青 → 乾燥 → 去莖去葉脈。不揉捻、直接乾燥的抹茶原料葉。",
-        "用石磨磨細即成抹茶，原料葉本身也可直接沖泡。"
-      ]
+          "採摘前遮光約20天以上的茶葉經蒸青、不揉捻乾燥，再去除莖與葉脈。",
+          "「碾」意為以石磨研磨，碾茶即等待研磨成抹茶的原料葉。"
+        ]
     },
     "ko": {
       "name": "텐차",
-      "oneLine": "말차로 갈기 전, 차광 재배해 증청한 원료 잎 — 진한 해조 향과 짙은 녹색 속에 깊은 감칠맛이 응축돼 있습니다.",
+      "oneLine": "차광 재배해 증청하고 비비지 않고 말린 말차의 원료 잎으로, 짙은 녹색과 두꺼운 감칠맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "100ml에 3g",
       "rounds": "3회",
       "steepBasis": "70도에서 1분, 이후 30초, 45초. 말차의 원료라 감칠맛이 진합니다.",
-      "origin": "일본 교토부 우지 등지의 차밭.",
+      "origin": "일본 우지를 비롯한 교토·나라·시가·미에 일대와 아이치 니시오 등지에서 만듭니다.",
       "process": "차광 재배(수확 전 2~3주) → 증청 → 건조 → 줄기와 잎맥 제거. 비비지 않고 말립니다.",
       "story": "이 잎을 맷돌(석구)로 곱게 갈면 말차가 됩니다. 원료 상태 그대로 우려 마시기도 합니다.",
-      "flavor": "차광 재배 특유의 진한 감칠맛과 해조류 같은 향, 짙은 녹색.",
+      "flavor": "해조류와 갓 벤 풀의 향, 두꺼운 감칠맛과 단맛, 뒤로 물러난 떫음이 특징입니다.",
       "pairing": "화과자, 초밥, 흰살생선 회와 어울립니다. 차광 재배로 진해진 감칠맛과 해조류 향이 생선과 밥의 맛을 깊게 받쳐 주고, 화과자의 단맛과는 쌉싸름한 균형이 좋습니다. 기름진 고기 요리는 진한 감칠맛과 부딪혀 서로를 무디게 합니다.",
-      "brewTip": "60~70도. 뜨거우면 쓴맛이 도드라집니다.",
-      "keep": "개봉 후 한 달 안, 밀봉 냉장. 빛과 다른 향을 피합니다.",
+      "brewTip": "잎으로 우려 드실 때는 60~70℃ 물로 짧게 우리시면 쓴맛이 덜 도드라집니다. 본래 용도는 갈아 말차로 드시는 것입니다.",
+      "keep": "빛과 습기, 다른 냄새에 약하므로 밀봉해 서늘한 곳에 두시고, 갈아 만든 말차보다 잎 상태일 때 향이 오래갑니다.",
       "keywords": "텐차 말차 원료 차광재배 증청 우지"
     },
     "en": {
       "name": "Tencha",
-      "oneLine": "Shaded, steamed leaf before it is stone-milled into matcha — deep umami condensed in a vivid green leaf with a seaweed edge.",
+      "oneLine": "The unground leaf for matcha, shade-grown, steamed and dried without rolling, with deep green colour and thick umami.",
       "oxidation": "0%",
       "ratioNote": "3 g to 100 ml",
       "rounds": "3 infusions",
       "steepBasis": "70 °C: 60 seconds, then 30 and 45. As matcha's base leaf it is rich in umami.",
-      "origin": "Tea fields around Uji, Kyoto, and other Japanese tea regions.",
+      "origin": "Made in Uji and across Kyoto, Nara, Shiga and Mie, and in places such as Nishio, Aichi, Japan.",
       "process": "Shaded for about two to three weeks before picking, steamed, dried without rolling, then destemmed and deveined.",
       "story": "Ground on a stone mill, this leaf becomes matcha. It is also brewed as a leaf tea in its own right.",
-      "flavor": "Deep umami from shading, a seaweed edge, vivid green color.",
+      "flavor": "Seaweed and fresh-cut grass aroma, thick umami and sweetness, with astringency in the background.",
       "pairing": "Wagashi, sushi and white-fish sashimi suit it. Umami deepened by shading and its seaweed edge support fish and rice richly, and it strikes a bittersweet balance with wagashi's sweetness. Oily meat clashes with the deep umami and dulls both.",
-      "brewTip": "60–70 °C; hotter water brings out bitterness.",
-      "keep": "Within a month of opening, sealed and refrigerated, away from light and odors.",
+      "brewTip": "If brewing the leaf, use 60–70 °C water briefly to keep bitterness down; its intended use is grinding into matcha.",
+      "keep": "Sensitive to light, moisture and odours; keep sealed and cool. As leaf it holds its aroma longer than ground matcha.",
       "keywords": "Tencha matcha base shaded steamed Uji"
     },
     "zh-CN": {
       "name": "碾茶",
-      "oneLine": "遮光栽培蓄足鲜味、蒸青后磨成抹茶之前的原料茶——浓郁的海藻香与深绿色中凝聚着深厚的鲜味。",
+      "oneLine": "遮光栽培、蒸青后不揉捻干燥的抹茶原料叶，色泽浓绿、鲜味厚重。",
       "oxidation": "0%",
       "ratioNote": "100毫升配3克",
       "rounds": "3泡",
       "steepBasis": "70度泡1分钟，其后30秒、45秒。作为抹茶原料，鲜味浓厚。",
-      "origin": "日本京都府宇治等地的茶园。",
+      "origin": "产于日本宇治及京都、奈良、滋贺、三重一带，以及爱知西尾等地。",
       "process": "采摘前遮光2~3周 → 蒸青 → 干燥 → 去除茎与叶脉，不揉捻。",
       "story": "此叶用石磨磨细即成抹茶，原料叶本身也可直接冲泡饮用。",
-      "flavor": "遮光带来的浓厚鲜味与海藻香，叶色深绿。",
+      "flavor": "海藻与新割青草香，鲜味与甘甜厚重，涩感退居其后。",
       "pairing": "和果子、寿司和白肉鱼生鱼片都很适合。遮阴加深的鲜味与海苔气息丰厚地支撑鱼与米饭，与和果子的甜味形成苦甜平衡。油腻肉类与深厚鲜味冲突，会让两者都变钝。",
-      "brewTip": "60~70度，水太烫会突出苦味。",
-      "keep": "开封后一个月内，密封冷藏，避光避异味。",
+      "brewTip": "直接冲泡时以60~70℃水短时浸泡，苦味较不突出；其本用途是研磨成抹茶。",
+      "keep": "忌光、潮与异味，应密封置于阴凉处；叶状保存比抹茶粉更耐香。",
       "keywords": "碾茶 抹茶原料 遮光 蒸青 宇治"
     },
     "zh-TW": {
       "name": "碾茶",
-      "oneLine": "遮光栽培蓄足鮮味、蒸青後磨成抹茶之前的原料茶——濃郁的海藻香與深綠色中凝聚著深厚的鮮味。",
+      "oneLine": "遮光栽培、蒸青後不揉捻乾燥的抹茶原料葉，色澤濃綠、鮮味厚重。",
       "oxidation": "0%",
       "ratioNote": "100毫升配3克",
       "rounds": "3泡",
       "steepBasis": "70度泡1分鐘，其後30秒、45秒。作為抹茶原料，鮮味濃厚。",
-      "origin": "日本京都府宇治等地的茶園。",
+      "origin": "產於日本宇治及京都、奈良、滋賀、三重一帶，以及愛知西尾等地。",
       "process": "採摘前遮光2~3週 → 蒸青 → 乾燥 → 去除莖與葉脈，不揉捻。",
       "story": "此葉用石磨磨細即成抹茶，原料葉本身也可直接沖泡飲用。",
-      "flavor": "遮光帶來的濃厚鮮味與海藻香，葉色深綠。",
+      "flavor": "海藻與新割青草香，鮮味與甘甜厚重，澀感退居其後。",
       "pairing": "和菓子、壽司和白肉魚生魚片都很合適。遮蔭加深的鮮味與海苔氣息豐厚地支撐魚與米飯,並與和菓子的甜味形成苦甜平衡。油膩的肉類會與深沉的鮮味衝突,讓兩者都變鈍。",
-      "brewTip": "60~70度，水太燙會突出苦味。",
-      "keep": "開封後一個月內，密封冷藏，避光避異味。",
+      "brewTip": "直接沖泡時以60~70℃水短時浸泡，苦味較不突出；其本用途是研磨成抹茶。",
+      "keep": "忌光、潮與異味，應密封置於陰涼處；葉狀保存比抹茶粉更耐香。",
       "keywords": "碾茶 抹茶原料 遮光 蒸青 宇治"
     },
     "originCountryCode": "jp"
@@ -43115,84 +43115,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "어린 잎을 덖은 뒤 비비면서 둥근 알갱이 모양으로 말아 건조합니다.",
-        "알갱이 모양이 옛 화약 가루를 닮아 영어권에서 'Gunpowder'라는 이름이 붙었습니다. 중국 수출 녹차의 대표 품목으로, 북아프리카로 대량 수출되어 마그레브 민트차의 베이스가 됐습니다."
-      ],
+          "덖음으로 효소를 멈춘 잎을 비비고 말아 단단한 둥근 알갱이로 만든 뒤, 체로 나누고 선별해 등급별로 건조합니다.",
+          "중국 이름 주차(珠茶)는 구슬을 닮은 모양에서 왔고, 영어 이름 건파우더는 알갱이가 옛 화약 가루를 닮았다는 데서 붙었습니다."
+        ],
       "en": [
-        "Young leaves are pan-fired, then rolled into round pellets as they dry.",
-        "Its pellet shape resembled old gunpowder grains, hence the English name. A flagship Chinese export green tea, shipped in volume to North Africa, where it became the base of Maghreb mint tea."
-      ],
+          "Leaves are pan-fired to stop oxidation, rolled into tight round pellets, then sieved, sorted and dried by grade.",
+          "The Chinese name zhucha means pearl tea for the bead-like shape, while gunpowder likens the pellets to old gunpowder grains."
+        ],
       "zh-CN": [
-        "嫩叶炒青后，边揉边卷成圆颗粒状干燥。",
-        "颗粒形状像旧时火药，英语世界称其为'Gunpowder'。它是中国出口绿茶的代表，大量销往北非，成为马格里布薄荷茶的基底。"
-      ],
+          "杀青后的叶片揉卷成紧实圆颗粒，再过筛分选，按等级干燥。",
+          "中文名珠茶源于形似珍珠，英文名gunpowder则因颗粒像旧时火药。"
+        ],
       "zh-TW": [
-        "嫩葉炒青後，邊揉邊捲成圓顆粒狀乾燥。",
-        "顆粒形狀像舊時火藥，英語世界稱其為'Gunpowder'。它是中國出口綠茶的代表，大量銷往北非，成為馬格里布薄荷茶的基底。"
-      ]
+          "殺青後的葉片揉捲成緊實圓顆粒，再過篩分選，按等級乾燥。",
+          "中文名珠茶源於形似珍珠，英文名gunpowder則因顆粒像舊時火藥。"
+        ]
     },
     "ko": {
       "name": "화약차",
-      "oneLine": "잎을 작은 알갱이로 둥글게 만 중국 녹차 — 모양이 화약 알갱이를 닮아 화약차라 불리며, 마그레브 민트차의 베이스가 되는 수출형 녹차입니다.",
+      "oneLine": "잎을 단단한 둥근 알갱이로 만 중국 덖음 녹차로, 진한 풀향과 또렷한 쓴맛이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
       "steepBasis": "85도에서 2분.",
-      "origin": "중국 절강성 소흥 평수 일대에서 주로 만듭니다.",
+      "origin": "절강성 소흥 평수를 중심으로 한 둥근 덖음 녹차이며, 승주 등 절강 구릉 산지의 모차를 정제해 왔습니다. 같은 형태는 다른 성에서도 생산됩니다.",
       "process": "어린 잎을 덖은 뒤 비비면서 둥근 알갱이 모양으로 말아 건조합니다.",
       "story": "알갱이 모양이 옛 화약 가루를 닮아 영어권에서 'Gunpowder'라는 이름이 붙었습니다. 중국 수출 녹차의 대표 품목으로, 북아프리카로 대량 수출되어 마그레브 민트차의 베이스가 됐습니다.",
-      "flavor": "진한 풀 향과 약간의 연기 향, 단단한 바디와 또렷한 쓴맛.",
+      "flavor": "황록색 수색에 진한 풀향과 덖음의 고소함, 단단한 바디와 선명한 쓴맛·떫음이 겹칩니다.",
       "pairing": "박하와 설탕을 더한 마그레브식 민트차로 마시면 가장 잘 어울립니다. 진한 맛이 기름진 식사와도 맞습니다. 섬세한 디저트와는 피하세요.",
-      "brewTip": "물이 너무 뜨거우면 쓴맛이 강해지니 85도를 지키세요. 알이 작고 단단할수록 좋은 차입니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "80~85℃에서 2분 안팎으로 우리시면 쓴맛이 과해지지 않으며, 알이 작고 단단하며 균일한 것을 고르십시오.",
+      "keep": "알갱이 형태가 향을 지키지만 개봉 뒤에는 수분과 산소에 약하므로 밀봉해 서늘하고 건조한 곳에 보관하십시오.",
       "keywords": "화약차 주차 珠茶 gunpowder 녹차 저장성"
     },
     "en": {
       "name": "Gunpowder",
-      "oneLine": "A Chinese green tea rolled into small pellets — named for its resemblance to gunpowder grains, and the export green tea that became the base of Maghreb mint tea.",
+      "oneLine": "A Chinese pan-fired green tea rolled into tight round pellets, with full grassy aroma and clear bitterness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
       "steepBasis": "85 °C for 2 minutes.",
-      "origin": "Made mainly around Pingshui, Shaoxing, in Zhejiang, China.",
+      "origin": "A round pan-fired green centred on Pingshui, Shaoxing, Zhejiang, refined from rough tea of the Zhejiang hills; the style is also made in other provinces.",
       "process": "Young leaves are pan-fired, then rolled into round pellets as they dry.",
       "story": "Its pellet shape resembled old gunpowder grains, hence the English name. A flagship Chinese export green tea, shipped in volume to North Africa, where it became the base of Maghreb mint tea.",
-      "flavor": "A deep green aroma with a hint of smoke, a firm body and a clear bitterness.",
+      "flavor": "Yellow-green liquor with full grassy aroma, pan-fired toastiness, firm body and vivid bitterness and astringency.",
       "pairing": "Best as Maghreb-style mint tea with spearmint and sugar. Its strength also suits rich food. Keep it from delicate desserts.",
-      "brewTip": "Water too hot turns it harsh — hold 85 °C. Smaller, tighter pellets mean better tea.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Brew at 80-85°C for about two minutes to keep bitterness in check, and choose small, tight, uniform pellets.",
+      "keep": "The pellet form protects aroma, but after opening it is vulnerable to moisture and oxygen; seal and keep cool and dry.",
       "keywords": "gunpowder green tea zhu cha zhejiang pellets"
     },
     "zh-CN": {
       "name": "珠茶",
-      "oneLine": "把叶片卷成小颗粒的中国绿茶——形似火药颗粒而得英文名Gunpowder，是马格里布薄荷茶的基底出口绿茶。",
+      "oneLine": "将叶片揉卷成紧实圆颗粒的中国炒青绿茶，草香浓郁，苦味清晰。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分钟。",
-      "origin": "主要产于中国浙江绍兴平水一带。",
+      "origin": "以浙江绍兴平水为中心的圆形炒青绿茶，由浙江丘陵毛茶精制而成；其他省份也有同样形态的产品。",
       "process": "嫩叶炒青后，边揉边卷成圆颗粒状干燥。",
       "story": "颗粒形状像旧时火药，英语世界称其为'Gunpowder'。它是中国出口绿茶的代表，大量销往北非，成为马格里布薄荷茶的基底。",
-      "flavor": "青草香浓，略带烟香，茶体扎实，苦味鲜明。",
+      "flavor": "汤色黄绿，草香浓郁，带炒青香气，茶体醇厚，苦涩鲜明。",
       "pairing": "加薄荷与糖做成马格里布薄荷茶最合适。避免精致甜点。",
-      "brewTip": "水温过高苦味会重，守住85度。颗粒越小越紧实越好。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以80~85℃冲泡约两分钟可避免苦味过重，宜选细小、紧实、均匀的颗粒。",
+      "keep": "颗粒形态有助于保香，但开封后怕潮气与氧气，应密封置于阴凉干燥处。",
       "keywords": "珠茶 gunpowder 绿茶 浙江 平水"
     },
     "zh-TW": {
       "name": "珠茶",
-      "oneLine": "把葉片捲成小顆粒的中國綠茶——形似火藥顆粒而得英文名Gunpowder，是馬格里布薄荷茶的基底出口綠茶。",
+      "oneLine": "將葉片揉捲成緊實圓顆粒的中國炒青綠茶，草香濃郁，苦味清晰。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分鐘。",
-      "origin": "主要產於中國浙江紹興平水一帶。",
+      "origin": "以浙江紹興平水為中心的圓形炒青綠茶，由浙江丘陵毛茶精製而成；其他省份也有同樣形態的產品。",
       "process": "嫩葉炒青後，邊揉邊捲成圓顆粒狀乾燥。",
       "story": "顆粒形狀像舊時火藥，英語世界稱其為'Gunpowder'。它是中國出口綠茶的代表，大量銷往北非，成為馬格里布薄荷茶的基底。",
-      "flavor": "青草香濃，略帶煙香，茶體紮實，苦味鮮明。",
+      "flavor": "湯色黃綠，草香濃郁，帶炒青香氣，茶體醇厚，苦澀鮮明。",
       "pairing": "加薄荷與糖做成馬格里布薄荷茶最合適。避免精緻甜點。",
-      "brewTip": "水溫過高苦味會重，守住85度。顆粒越小越緊實越好。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以80~85℃沖泡約兩分鐘可避免苦味過重，宜選細小、緊實、均勻的顆粒。",
+      "keep": "顆粒形態有助於保香，但開封後怕潮氣與氧氣，應密封置於陰涼乾燥處。",
       "keywords": "珠茶 gunpowder 綠茶 浙江 平水"
     },
     "originCountryCode": "cn"
@@ -43349,84 +43349,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "오래된 차나무(고수차)의 어린 싹을 따 덖어 만듭니다. 싹의 흰 털(백호)이 그대로 남습니다.",
-        "'산 투옛'은 베트남어로 '산의 눈(山雪)'이라는 뜻으로, 싹을 덮은 흰 털이 눈처럼 보여 붙은 이름입니다. 다오족 등 소수민족이 수백 년 된 차나무에서 손으로 따며, 베트남을 대표하는 고급 차로 꼽힙니다."
-      ],
+          "고산의 오래된 차나무에서 딴 어린 싹과 잎을 덖음으로 효소를 멈추고 비벼 말아 건조하되, 싹의 흰 솜털을 남깁니다.",
+          "샨투예트는 베트남어로 산의 눈이라는 뜻으로, 어린 싹을 덮은 흰 솜털이 눈처럼 보여 붙은 이름입니다."
+        ],
       "en": [
-        "Young buds from old (ancient) tea trees are pan-fired, keeping their white down (bai hao).",
-        "'Shan Tuyet' means 'mountain snow' in Vietnamese, for the snow-like white down covering the buds. Ethnic minorities such as the Dao pick them by hand from trees centuries old; it is counted among Vietnam's finest teas."
-      ],
+          "Young shoots from old highland trees are pan-fired to stop oxidation, rolled and dried, keeping the white down on the buds.",
+          "Shan Tuyet means mountain snow in Vietnamese, named for the snow-like white down covering the young buds."
+        ],
       "zh-CN": [
-        "采古树嫩芽炒制，白毫保留。",
-        "'Shan Tuyet'在越南语中意为'山雪'，因芽头白毫如雪得名。瑶族等少数民族从数百年的茶树上手工采摘，是越南代表性的高级茶。"
-      ],
+          "采高山老茶树的嫩芽叶，炒制杀青后揉卷干燥，保留芽上白毫。",
+          "山雪茶在越南语中意为山之雪，因嫩芽白毫如雪而得名。"
+        ],
       "zh-TW": [
-        "採古樹嫩芽炒製，白毫保留。",
-        "'Shan Tuyet'在越南語中意為'山雪'，因芽頭白毫如雪得名。瑤族等少數民族從數百年的茶樹上手工採摘，是越南代表性的高級茶。"
-      ]
+          "採高山老茶樹的嫩芽葉，炒製殺青後揉捲乾燥，保留芽上白毫。",
+          "山雪茶在越南語中意為山之雪，因嫩芽白毫如雪而得名。"
+        ]
     },
     "ko": {
       "name": "산 투옛",
-      "oneLine": "베트남 하장 고산의 고수차 — 수백 년 된 차나무의 싹에 눈처럼 흰 털이 덮인, 진하고 달콤한 산의 녹차입니다.",
+      "oneLine": "베트남 북부 고산의 오래된 차나무에서 따는 덖음 녹차로, 흰 솜털과 긴 회감이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
       "steepBasis": "85도에서 2분.",
-      "origin": "베트남 북부 하장성 해발 1,000m 이상의 고산에서 납니다.",
+      "origin": "하장 일대를 비롯해 옌바이 수오이장, 손라 타쑤아 등 베트남 북부 고산 산지에서 나며, 자오족·몽족 등 고산 공동체가 채엽해 왔습니다.",
       "process": "오래된 차나무(고수차)의 어린 싹을 따 덖어 만듭니다. 싹의 흰 털(백호)이 그대로 남습니다.",
       "story": "'산 투옛'은 베트남어로 '산의 눈(山雪)'이라는 뜻으로, 싹을 덮은 흰 털이 눈처럼 보여 붙은 이름입니다. 다오족 등 소수민족이 수백 년 된 차나무에서 손으로 따며, 베트남을 대표하는 고급 차로 꼽힙니다.",
-      "flavor": "진한 풀 향과 꿀 같은 단맛, 산차 특유의 묵직한 여운.",
+      "flavor": "진한 풀향과 꽃향에 꿀 같은 단맛이 겹치고, 힘 있는 떫음 뒤에 단맛이 길게 되돌아옵니다.",
       "pairing": "담백한 식사와 잘 어울립니다. 진한 향이 가벼운 음식의 맛을 살려 줍니다. 기름진 음식과는 피하세요.",
-      "brewTip": "고수차는 향이 진하니 처음에는 짧게 우려 보세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "80~85℃에서 짧게 우려 떫음을 조절하시고, 산지와 제다 방식 표기를 함께 확인하십시오.",
+      "keep": "흰 솜털과 향이 습기에 약하므로 밀봉해 서늘하고 건조한 곳에 보관하고, 개봉 뒤에는 향이 옅어지기 전에 드십시오.",
       "keywords": "산 투옛 베트남 하장 고수차 녹차 shan tuyet"
     },
     "en": {
       "name": "Shan Tuyet",
-      "oneLine": "Ancient-tree tea from Vietnam's Ha Giang highlands — buds from centuries-old trees covered in snow-white down; a rich, sweet mountain green tea.",
+      "oneLine": "A pan-fired green tea from old trees in Vietnam's northern highlands, marked by white down and a long returning sweetness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
       "steepBasis": "85 °C for 2 minutes.",
-      "origin": "From high mountains above 1,000 m in Ha Giang province, northern Vietnam.",
+      "origin": "From northern highland districts including Ha Giang, Suoi Giang in Yen Bai and Ta Xua in Son La, picked by Dao, Hmong and other highland communities.",
       "process": "Young buds from old (ancient) tea trees are pan-fired, keeping their white down (bai hao).",
       "story": "'Shan Tuyet' means 'mountain snow' in Vietnamese, for the snow-like white down covering the buds. Ethnic minorities such as the Dao pick them by hand from trees centuries old; it is counted among Vietnam's finest teas.",
-      "flavor": "A deep green aroma with honey sweetness and the weighty finish of mountain tea.",
+      "flavor": "Full grassy and floral aroma with honey-like sweetness; firm astringency followed by a long returning sweetness.",
       "pairing": "Good with plain, light food. Its rich aroma lifts simple dishes. Avoid greasy food.",
-      "brewTip": "Ancient-tree tea is intense — start with a shorter steep.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Brew briefly at 80-85°C to manage astringency, and check the stated district and manufacturing style.",
+      "keep": "Down and aroma are sensitive to humidity; seal, keep cool and dry, and drink before the aroma fades after opening.",
       "keywords": "shan tuyet vietnam ha giang ancient tree green tea"
     },
     "zh-CN": {
       "name": "山雪茶",
-      "oneLine": "越南河江高山的古树茶——数百年茶树的芽头覆满雪白绒毛，滋味浓醇甘甜的山地绿茶。",
+      "oneLine": "采自越南北部高山老茶树的炒制绿茶，以白毫与绵长回甘为特征。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分钟。",
-      "origin": "产于越南北部河江省海拔1000米以上的高山。",
+      "origin": "产于河江、安沛绥江、山罗塔须等越南北部高山产区，由瑶族、苗族等高山社群采摘。",
       "process": "采古树嫩芽炒制，白毫保留。",
       "story": "'Shan Tuyet'在越南语中意为'山雪'，因芽头白毫如雪得名。瑶族等少数民族从数百年的茶树上手工采摘，是越南代表性的高级茶。",
-      "flavor": "青草香浓郁，带蜜甜，山茶特有的厚重余韵。",
+      "flavor": "草香与花香浓郁，带蜂蜜般甜味；有力涩感之后甜味绵长回转。",
       "pairing": "适合清淡餐食。避免油腻食物。",
-      "brewTip": "古树茶香浓，初泡宜短。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以80~85℃短时冲泡以调节涩感，并核对产地与制法标识。",
+      "keep": "白毫与香气怕潮，应密封置于阴凉干燥处，开封后趁香气未散饮用。",
       "keywords": "山雪茶 越南 河江 古树茶 绿茶 shan tuyet"
     },
     "zh-TW": {
       "name": "山雪茶",
-      "oneLine": "越南河江高山的古樹茶——數百年茶樹的芽頭覆滿雪白絨毛，滋味濃醇甘甜的山地綠茶。",
+      "oneLine": "採自越南北部高山老茶樹的炒製綠茶，以白毫與綿長回甘為特徵。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分鐘。",
-      "origin": "產於越南北部河江省海拔1000米以上的高山。",
+      "origin": "產於河江、安沛綏江、山羅塔須等越南北部高山產區，由瑤族、苗族等高山社群採摘。",
       "process": "採古樹嫩芽炒製，白毫保留。",
       "story": "'Shan Tuyet'在越南語中意為'山雪'，因芽頭白毫如雪得名。瑤族等少數民族從數百年的茶樹上手工採摘，是越南代表性的高級茶。",
-      "flavor": "青草香濃郁，帶蜜甜，山茶特有的厚重餘韻。",
+      "flavor": "草香與花香濃郁，帶蜂蜜般甜味；有力澀感之後甜味綿長回轉。",
       "pairing": "適合清淡餐食。避免油膩食物。",
-      "brewTip": "古樹茶香濃，初泡宜短。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以80~85℃短時沖泡以調節澀感，並核對產地與製法標識。",
+      "keep": "白毫與香氣怕潮，應密封置於陰涼乾燥處，開封後趁香氣未散飲用。",
       "keywords": "山雪茶 越南 河江 古樹茶 綠茶 shan tuyet"
     },
     "originCountryCode": "vn"
@@ -43926,84 +43926,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "청명 전후의 어린 싹을 따 솥에서 덖고, 손으로 비벼 말아 구부러진 바늘 모양으로 만듭니다.",
-        "귀주 3대 명차의 하나로 중국 10대 명차에 꼽힙니다. 1956년 마오쩌둥이 이 차를 맛보고 '모첨(毛尖)'이라는 이름을 붙였다고 전해집니다. 옛 이름은 어구차(魚鉤茶)였습니다."
-      ],
+          "청명 전후의 어린 싹을 솥에서 덖어 효소를 멈추고, 손으로 비벼 말아 낚싯바늘처럼 구부러진 모양으로 건조합니다.",
+          "모첨은 털이 많은 뾰족한 싹이라는 뜻이며, 옛 이름 어구차는 말린 잎이 낚싯바늘을 닮은 데서 왔습니다."
+        ],
       "en": [
-        "Young buds picked around Qingming are pan-fired and hand-rolled into curved, hook-like needles.",
-        "One of Guizhou's three great teas and counted among China's ten famous teas. In 1956 Mao Zedong is said to have tasted it and given it the name Maojian ('hairy tips'). Its old name was Yugou ('fishhook') tea."
-      ],
+          "Young buds picked around Qingming are pan-fired to stop oxidation and hand-rolled into curved, fishhook-like shapes before drying.",
+          "Maojian means downy tips, while the older name fishhook tea came from the curled leaf's resemblance to a hook."
+        ],
       "zh-CN": [
-        "清明前后采嫩芽，锅炒杀青，手揉卷曲成弯钩状。",
-        "贵州三大名茶之一，位列中国十大名茶。相传1956年毛泽东品尝后为其定名'毛尖'。旧称鱼钩茶。"
-      ],
+          "清明前后采嫩芽，锅炒杀青后手揉卷曲成鱼钩状并干燥。",
+          "毛尖意为多毫的尖芽，旧名鱼钩茶源于卷曲叶片形似鱼钩。"
+        ],
       "zh-TW": [
-        "清明前後的嫩芽，鍋炒殺青，手揉捲曲成彎鉤狀。",
-        "貴州三大名茶之一，位列中國十大名茶。相傳1956年毛澤東品嚐後為其定名'毛尖'。舊稱魚鉤茶。"
-      ]
+          "清明前後採嫩芽，鍋炒殺青後手揉捲曲成魚鉤狀並乾燥。",
+          "毛尖意為多毫的尖芽，舊名魚鉤茶源於捲曲葉片形似魚鉤。"
+        ]
     },
     "ko": {
       "name": "두균모첨",
-      "oneLine": "귀주 두균의 명차 — 낚싯바늘처럼 말린 어린 싹에서 진한 향과 달콤한 뒷맛이 나는, 중국 10대 명차입니다.",
+      "oneLine": "귀주 도균의 덖음 녹차로, 낚싯바늘처럼 말린 어린 싹과 긴 회감이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
       "steepBasis": "85도에서 2분.",
-      "origin": "중국 귀주성 두균시, 첸난(黔南) 산지에서 납니다.",
+      "origin": "귀주성 검남 도균의 단산·초각·대조 일대가 핵심 산지이며, 지리표지 범위는 검남의 여러 현시로 넓어집니다.",
       "process": "청명 전후의 어린 싹을 따 솥에서 덖고, 손으로 비벼 말아 구부러진 바늘 모양으로 만듭니다.",
       "story": "귀주 3대 명차의 하나로 중국 10대 명차에 꼽힙니다. 1956년 마오쩌둥이 이 차를 맛보고 '모첨(毛尖)'이라는 이름을 붙였다고 전해집니다. 옛 이름은 어구차(魚鉤茶)였습니다.",
-      "flavor": "진한 숙향과 밤·풀 내음, 삼킨 뒤에 길게 남는 단맛(회감).",
+      "flavor": "밤향과 풋잎향, 덖음의 고소함이 겹치고 진한 맛 뒤에 단맛이 길게 되돌아옵니다.",
       "pairing": "담백한 식사와 잘 어울립니다. 진한 향이 가벼운 음식의 맛을 살려 줍니다. 기름진 음식과는 피하세요.",
-      "brewTip": "물이 너무 뜨거우면 싹이 익어 향이 죽으니 85도를 지키세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "80~85℃에서 짧게 우리시면 어린 싹의 향이 살아나고 떫음이 과해지지 않습니다.",
+      "keep": "엽록소와 향이 열·빛·산소에 약하므로 밀봉해 서늘하고 어두운 곳에 보관하십시오.",
       "keywords": "두균모첨 귀주 중국10대명차 모첨 녹차"
     },
     "en": {
       "name": "Duyun Maojian",
-      "oneLine": "Guizhou's famous tea from Duyun — young buds curled like fishhooks, with a rich aroma and sweet finish; one of China's ten great teas.",
+      "oneLine": "A pan-fired green tea from Duyun, Guizhou, with fishhook-curled young buds and a long returning sweetness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
       "steepBasis": "85 °C for 2 minutes.",
-      "origin": "From Duyun in Guizhou's Qiannan mountains, China.",
+      "origin": "Core districts are Tuanshan, Shaojiao and Dacao around Duyun in Qiannan, Guizhou, with a wider protected zone across several counties.",
       "process": "Young buds picked around Qingming are pan-fired and hand-rolled into curved, hook-like needles.",
       "story": "One of Guizhou's three great teas and counted among China's ten famous teas. In 1956 Mao Zedong is said to have tasted it and given it the name Maojian ('hairy tips'). Its old name was Yugou ('fishhook') tea.",
-      "flavor": "A rich, ripe aroma with chestnut and grass notes, and a long sweet return (huigan).",
+      "flavor": "Chestnut, fresh-leaf and pan-fired aromas over a full taste, followed by a long returning sweetness.",
       "pairing": "Good with plain, light food. Its rich aroma lifts simple dishes. Avoid greasy food.",
-      "brewTip": "Water that is too hot cooks the buds and kills the aroma — keep to 85 °C.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Brew briefly at 80-85°C to preserve the young buds' aroma without excess astringency.",
+      "keep": "Chlorophyll and aroma are vulnerable to heat, light and oxygen; seal and keep cool and dark.",
       "keywords": "duyun maojian guizhou famous tea green"
     },
     "zh-CN": {
       "name": "都匀毛尖",
-      "oneLine": "贵州都匀名茶——嫩芽卷曲如鱼钩，香气浓郁、回甘悠长，是中国十大名茶之一。",
+      "oneLine": "贵州都匀的炒青绿茶，以鱼钩状卷曲嫩芽与绵长回甘为特征。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分钟。",
-      "origin": "产于中国贵州省都匀市黔南山区。",
+      "origin": "核心产区为贵州黔南都匀团山、哨脚、大槽一带，地理标志范围扩展至多个县市。",
       "process": "清明前后采嫩芽，锅炒杀青，手揉卷曲成弯钩状。",
       "story": "贵州三大名茶之一，位列中国十大名茶。相传1956年毛泽东品尝后为其定名'毛尖'。旧称鱼钩茶。",
-      "flavor": "熟香浓郁，带栗香与青草气，咽下后回甘悠长。",
+      "flavor": "栗香、鲜叶香与炒青香气交叠，滋味浓醇，其后回甘绵长。",
       "pairing": "适合清淡餐食。避免油腻食物。",
-      "brewTip": "水温过高会烫熟嫩芽、损香气，请守85度。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以80~85℃短时冲泡，可保留嫩芽香气而不致涩感过重。",
+      "keep": "叶绿素与香气怕热、光与氧气，应密封置于阴凉避光处。",
       "keywords": "都匀毛尖 贵州 十大名茶 绿茶"
     },
     "zh-TW": {
       "name": "都勻毛尖",
-      "oneLine": "貴州都勻名茶——嫩芽捲曲如魚鉤，香氣濃郁、回甘悠長，是中國十大名茶之一。",
+      "oneLine": "貴州都勻的炒青綠茶，以魚鉤狀捲曲嫩芽與綿長回甘為特徵。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
       "steepBasis": "85度泡2分鐘。",
-      "origin": "產於中國貴州省都勻市黔南山區。",
+      "origin": "核心產區為貴州黔南都勻團山、哨腳、大槽一帶，地理標誌範圍擴展至多個縣市。",
       "process": "清明前後的嫩芽，鍋炒殺青，手揉捲曲成彎鉤狀。",
       "story": "貴州三大名茶之一，位列中國十大名茶。相傳1956年毛澤東品嚐後為其定名'毛尖'。舊稱魚鉤茶。",
-      "flavor": "熟香濃郁，帶栗香與青草氣，嚥下後回甘悠長。",
+      "flavor": "栗香、鮮葉香與炒青香氣交疊，滋味濃醇，其後回甘綿長。",
       "pairing": "適合清淡餐食。避免油膩食物。",
-      "brewTip": "水溫過高會燙熟嫩芽、損香氣，請守85度。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以80~85℃短時沖泡，可保留嫩芽香氣而不致澀感過重。",
+      "keep": "葉綠素與香氣怕熱、光與氧氣，應密封置於陰涼避光處。",
       "keywords": "都勻毛尖 貴州 十大名茶 綠茶"
     },
     "originCountryCode": "cn"
@@ -48666,84 +48666,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "교쿠로와 고급 센차를 만들 때 분리한 줄기를 증청·건조합니다. 잎보다 카페인이 적습니다.",
-        "카리가네는 기러기 울음소리라는 뜻으로, 교토 찻집에서 고급차의 줄기를 모아 마시던 데서 이름이 알려졌습니다. 일반 줄기차인 쿠키차와 원료 등급이 달라, 단맛과 감칠맛이 한층 깊어 별미로 대접받습니다."
-      ],
+          "교쿠로와 가부세차, 고급 센차를 선별할 때 분리한 줄기와 잎자루를 증청해 건조합니다.",
+          "카리가네는 기러기의 울음소리를 뜻하는 옛 시어로, 물에 뜬 줄기가 나뭇가지에 앉은 기러기를 닮았다는 데서 이름이 전해집니다."
+        ],
       "en": [
-        "Stems separated when gyokuro and fine sencha are made are steamed and dried; less caffeine than leaf.",
-        "Karigane means 'cry of the wild goose'; the name spread from Kyoto teahouses that gathered the stems of fine teas to drink. The raw material is a grade above ordinary kukicha stem tea, so the sweetness and savouriness run deeper — a treat in its own right."
-      ],
+          "Stems and stalks sorted from gyokuro, kabusecha and fine sencha are steamed and dried.",
+          "Karigane is an old poetic word for the cry of wild geese, said to liken floating stems to geese resting on branches."
+        ],
       "zh-CN": [
-        "制作玉露与高级煎茶时分出的茶茎，经蒸青、干燥。咖啡因比叶茶少。",
-        "“雁音”是大雁鸣声之意，名字源于京都茶馆收集高级茶茶茎饮用的习惯。原料等级高于普通茎茶，甘甜与鲜味更深一层，被当作别有风味的茶。"
-      ],
+          "将玉露、被覆茶与高级煎茶分选时分出的茶茎与叶柄蒸青干燥。",
+          "雁音是表示大雁鸣声的古诗语，据说因浮在水面的茶茎形似栖于枝头的大雁而得名。"
+        ],
       "zh-TW": [
-        "製作玉露與高級煎茶時分出的茶莖，經蒸菁、乾燥。咖啡因比葉茶少。",
-        "「雁音」是大雁鳴聲之意，名字源於京都茶館收集高級茶茶莖飲用的習慣。原料等級高於普通莖茶，甘甜與鮮味更深一層，被當作別有風味的茶。"
-      ]
+          "將玉露、被覆茶與高級煎茶分選時分出的茶莖與葉柄蒸菁乾燥。",
+          "雁音是表示大雁鳴聲的古詩語，據說因浮在水面的茶莖形似棲於枝頭的大雁而得名。"
+        ]
     },
     "ko": {
       "name": "카리가네차",
-      "oneLine": "교쿠로·고급 센차의 줄기만 모아 만든 줄기차 — 쓴맛 없이 달고 감칠맛이 깊습니다.",
+      "oneLine": "교쿠로와 고급 센차의 줄기를 모아 만든 일본 줄기차로, 쓴맛 없이 달고 감칠맛이 부드럽습니다.",
       "oxidation": "0%",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
       "steepBasis": "80도에서 1분, 두 번째부터 30초씩.",
-      "origin": "일본 교토·우지 일대. 고급차 제조 과정에서 선별한 줄기를 씁니다.",
+      "origin": "주로 교토 우지 일대의 교쿠로·가부세차 선별 줄기를 쓰며, 규슈에서는 비슷한 차를 시라오레라 부릅니다.",
       "process": "교쿠로와 고급 센차를 만들 때 분리한 줄기를 증청·건조합니다. 잎보다 카페인이 적습니다.",
       "story": "카리가네는 기러기 울음소리라는 뜻으로, 교토 찻집에서 고급차의 줄기를 모아 마시던 데서 이름이 알려졌습니다. 일반 줄기차인 쿠키차와 원료 등급이 달라, 단맛과 감칠맛이 한층 깊어 별미로 대접받습니다.",
-      "flavor": "연한 황록색 수색에 크림 같은 단맛과 감칠맛, 떫음은 거의 없습니다.",
+      "flavor": "연한 황록색 수색에 크림 같은 단맛과 부드러운 감칠맛이 중심이고 떫음은 거의 없습니다.",
       "pairing": "카스텔라, 복정, 화과자와 잘 맞습니다. 크림 같은 단맛이 디저트의 결을 해치지 않고 이어 주며, 감칠맛이 단맛을 정리합니다. 매운 음식 옆에서는 맛이 묻히니 피하세요.",
-      "brewTip": "80도에서 1분. 줄기가 뜨기 쉬우니 가볍게 눌러 적셔 주세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에. 향이 옅으니 개봉 후 몇 달 안에 마세요.",
+      "brewTip": "75~80℃에서 1분 안팎으로 우리시면 단맛이 살아나며, 줄기가 뜨면 가볍게 눌러 적셔 주십시오.",
+      "keep": "향이 섬세해 산화와 습기에 약하므로 밀봉해 서늘하고 건조한 곳에 두고 개봉 뒤 몇 달 안에 드십시오.",
       "keywords": "카리가네차 교토 우지 줄기차 교쿠로 감칠맛"
     },
     "en": {
       "name": "Karigane",
-      "oneLine": "Stem tea gathered only from gyokuro and fine sencha — sweet and deeply savoury, without bitterness.",
+      "oneLine": "A Japanese stem tea from gyokuro and fine sencha stems, sweet and softly savoury with little bitterness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
       "steepBasis": "80 °C for 1 minute, then 30 seconds each.",
-      "origin": "Kyoto and Uji in Japan, using stems sorted out in making fine teas.",
+      "origin": "Mainly stems sorted from gyokuro and kabusecha around Uji, Kyoto; similar tea is called shiraore in Kyushu.",
       "process": "Stems separated when gyokuro and fine sencha are made are steamed and dried; less caffeine than leaf.",
       "story": "Karigane means 'cry of the wild goose'; the name spread from Kyoto teahouses that gathered the stems of fine teas to drink. The raw material is a grade above ordinary kukicha stem tea, so the sweetness and savouriness run deeper — a treat in its own right.",
-      "flavor": "A pale yellow-green liquor with cream-like sweetness and savouriness, almost no astringency.",
+      "flavor": "Pale yellow-green liquor centred on cream-like sweetness and soft savouriness, with almost no astringency.",
       "pairing": "Castella, pudding and wagashi suit it well. Its creamy sweetness carries on from the dessert, and the savouriness tidies the sweetness. Beside spicy food its flavour vanishes, so keep them apart.",
-      "brewTip": "80 °C for 1 minute. Stems float easily, so press them gently under the water.",
-      "keep": "Seal and keep cool and dry; the aroma is quiet, so finish within a few months of opening.",
+      "brewTip": "Brew at 75-80°C for about a minute for sweetness, pressing floating stems gently under the water.",
+      "keep": "The delicate aroma is vulnerable to oxidation and humidity; seal, keep cool and dry, and drink within months of opening.",
       "keywords": "karigane kyoto uji stem tea gyokuro umami"
     },
     "zh-CN": {
       "name": "雁音茶",
-      "oneLine": "只用玉露与高级煎茶的茶茎做的茎茶——无苦味，甘甜而鲜味深。",
+      "oneLine": "收集玉露与高级煎茶茶茎制成的日本茎茶，无苦味，甘甜而鲜味柔和。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
       "steepBasis": "80度泡1分钟，第二泡起各30秒。",
-      "origin": "日本京都、宇治一带，用高级茶制作时筛出的茶茎。",
+      "origin": "主要使用京都宇治一带玉露、被覆茶的分选茶茎，九州称类似茶为白折。",
       "process": "制作玉露与高级煎茶时分出的茶茎，经蒸青、干燥。咖啡因比叶茶少。",
       "story": "“雁音”是大雁鸣声之意，名字源于京都茶馆收集高级茶茶茎饮用的习惯。原料等级高于普通茎茶，甘甜与鲜味更深一层，被当作别有风味的茶。",
-      "flavor": "汤色浅黄绿，奶油般的甘甜与鲜味，几乎不涩。",
+      "flavor": "汤色淡黄绿，以奶油般甜味与柔和鲜味为中心，几乎无涩感。",
       "pairing": "配卡斯特拉蛋糕、布丁、和果子很合适。奶油般的甜顺着甜点延续，鲜味收拾甜味。辛辣食物旁味道会被盖住，最好避开。",
-      "brewTip": "80度泡1分钟。茶茎易浮，轻轻压入水中。",
-      "keep": "密封阴凉干燥保存，香气清淡，开封后几个月内喝完。",
+      "brewTip": "以75~80℃冲泡约一分钟可突出甜味，茶茎浮起时轻轻压入水中。",
+      "keep": "香气纤细，怕氧化与潮气，应密封置于阴凉干燥处，开封后数月内饮用。",
       "keywords": "雁音茶 京都 宇治 茎茶 玉露 鲜味"
     },
     "zh-TW": {
       "name": "雁音茶",
-      "oneLine": "只用玉露與高級煎茶的茶莖做的莖茶——無苦味，甘甜而鮮味深。",
+      "oneLine": "收集玉露與高級煎茶茶莖製成的日本莖茶，無苦味，甘甜而鮮味柔和。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
       "steepBasis": "80度泡1分鐘，第二泡起各30秒。",
-      "origin": "日本京都、宇治一帶，用高級茶製作時篩出的茶莖。",
+      "origin": "主要使用京都宇治一帶玉露、被覆茶的分選茶莖，九州稱類似茶為白折。",
       "process": "製作玉露與高級煎茶時分出的茶莖，經蒸菁、乾燥。咖啡因比葉茶少。",
       "story": "「雁音」是大雁鳴聲之意，名字源於京都茶館收集高級茶茶莖飲用的習慣。原料等級高於普通莖茶，甘甜與鮮味更深一層，被當作別有風味的茶。",
-      "flavor": "湯色淺黃綠，奶油般的甘甜與鮮味，幾乎不澀。",
+      "flavor": "湯色淡黃綠，以奶油般甜味與柔和鮮味為中心，幾乎無澀感。",
       "pairing": "配卡斯特拉蛋糕、布丁、和果子很合適。奶油般的甜順著甜點延續，鮮味收拾甜味。辛辣食物旁味道會被蓋住，最好避開。",
-      "brewTip": "80度泡1分鐘。茶莖易浮，輕輕壓入水中。",
-      "keep": "密封陰涼乾燥保存，香氣清淡，開封後幾個月內喝完。",
+      "brewTip": "以75~80℃沖泡約一分鐘可突出甜味，茶莖浮起時輕輕壓入水中。",
+      "keep": "香氣纖細，怕氧化與潮氣，應密封置於陰涼乾燥處，開封後數月內飲用。",
       "keywords": "雁音茶 京都 宇治 莖茶 玉露 鮮味"
     },
     "originCountryCode": "jp"
@@ -48896,84 +48896,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "증청 → 유념 → 건조의 센차 제법에, 마지막에 강한 화입(덖음)으로 향을 세우는 것이 특징입니다.",
-        "사야마차는 우지차, 시즈오카차와 함께 일본 3대 명차로 꼽힙니다. 추운 북쪽 한계지에서 자란 두꺼운 잎은 성분이 진해, 강한 화입을 견디며 구수한 향을 냅니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말이 전해집니다."
-      ],
+          "증청과 유념, 건조의 센차 제법 뒤에 마지막으로 강한 화입을 가해 구수한 향을 세우고 수분을 낮춥니다.",
+          "사야마라는 이름은 사야마 구릉 일대에서 왔으며, 색은 시즈오카, 향은 우지, 맛은 사야마라는 말이 전해집니다."
+        ],
       "en": [
-        "Sencha making — steaming, rolling, drying — finished with a strong final firing that raises the aroma.",
-        "Sayama tea is counted with Uji and Shizuoka among Japan's three great teas. Thick leaves grown in the cold northern limit are rich in compounds and withstand strong firing, giving a toasty aroma. The saying goes: colour Shizuoka, aroma Uji, taste Sayama."
-      ],
+          "After steaming, rolling and drying as sencha, a strong final firing raises the toasty aroma and lowers moisture.",
+          "The name comes from the Sayama hills, and a saying gives colour to Shizuoka, aroma to Uji and taste to Sayama."
+        ],
       "zh-CN": [
-        "蒸青→揉捻→干燥的煎茶制法，最后强火焙香是其特点。",
-        "狭山茶与宇治茶、静冈茶并称日本三大名茶。寒冷北限长出的厚叶内含物丰富，经得起强火，带出香醇火香。有“色在静冈、香在宇治、味在狭山”之说。"
-      ],
+          "按煎茶制法蒸青、揉捻、干燥后，最后强火焙香并降低水分。",
+          "狭山之名源于狭山丘陵一带，有色在静冈、香在宇治、味在狭山之说。"
+        ],
       "zh-TW": [
-        "蒸菁→揉捻→乾燥的煎茶製法，最後強火焙香是其特點。",
-        "狹山茶與宇治茶、靜岡茶並稱日本三大名茶。寒冷北限長出的厚葉內含物豐富，經得起強火，帶出香醇火香。有「色在靜岡、香在宇治、味在狹山」之說。"
-      ]
+          "按煎茶製法蒸菁、揉捻、乾燥後，最後強火焙香並降低水分。",
+          "狹山之名源於狹山丘陵一帶，有色在靜岡、香在宇治、味在狹山之說。"
+        ]
     },
     "ko": {
       "name": "사야마차",
-      "oneLine": "일본 차 재배 북쪽 한계지에서 두꺼운 잎으로 만드는 센차 — '맛은 사야마'로 불립니다.",
+      "oneLine": "사이타마 서남부의 두꺼운 잎으로 만드는 센차로, 강한 화입의 구수함과 힘 있는 맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
       "steepBasis": "80도에서 1분, 두 번째부터 30초씩.",
-      "origin": "일본 사이타마현 이루마 일대. 일본 차 재배의 북쪽 한계에 가깝습니다.",
+      "origin": "사이타마현 이루마를 중심으로 도코로자와·사야마 일대와 도쿄 서부 일부에서 나며, 대규모 상업 산지의 북쪽 한계에 가깝습니다.",
       "process": "증청 → 유념 → 건조의 센차 제법에, 마지막에 강한 화입(덖음)으로 향을 세우는 것이 특징입니다.",
       "story": "사야마차는 우지차, 시즈오카차와 함께 일본 3대 명차로 꼽힙니다. 추운 북쪽 한계지에서 자란 두꺼운 잎은 성분이 진해, 강한 화입을 견디며 구수한 향을 냅니다. '색은 시즈오카, 향은 우지, 맛은 사야마'라는 말이 전해집니다.",
-      "flavor": "진한 황록색 수색에 구수한 화입 향과 두툼한 감칠맛, 또렷한 떫음.",
+      "flavor": "진한 황록색 수색에 화입의 구수한 향과 두툼한 감칠맛, 또렷한 떫음이 겹칩니다.",
       "pairing": "구운 생선, 쌀밥, 김밥 같은 일상 음식과 잘 맞습니다. 구수한 향과 두툼한 맛이 음식의 기름기를 정리하고, 떫음이 입안을 씻어 줍니다. 섬세한 디저트 옆에서는 차가 세니 피하세요.",
-      "brewTip": "80도에서 1분. 진하게 느껴지면 물 온도를 낮추고 시간을 줄이세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에. 개봉 후 몇 달 안에 마시는 것이 좋습니다.",
+      "brewTip": "75~80℃에서 1분 안팎으로 우리시면 구수함과 감칠맛의 균형이 살아납니다.",
+      "keep": "화입으로 수분을 낮췄으나 향은 산화에 약하므로 밀봉해 서늘하고 건조한 곳에 보관하십시오.",
       "keywords": "사야마차 사이타마 이루마 센차 일본 3대 명차"
     },
     "en": {
       "name": "Sayama Tea",
-      "oneLine": "Sencha from thick leaves grown at Japan's northern limit of tea — famed with the saying 'taste is Sayama'.",
+      "oneLine": "Sencha from thick leaves in southwestern Saitama, marked by strong final firing and a forceful taste.",
       "oxidation": "0%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
       "steepBasis": "80 °C for 1 minute, then 30 seconds each.",
-      "origin": "Around Iruma in Saitama prefecture, Japan, near the northern limit of Japanese tea growing.",
+      "origin": "Centred on Iruma in Saitama, with Tokorozawa, Sayama and part of western Tokyo, near the northern edge of large commercial districts.",
       "process": "Sencha making — steaming, rolling, drying — finished with a strong final firing that raises the aroma.",
       "story": "Sayama tea is counted with Uji and Shizuoka among Japan's three great teas. Thick leaves grown in the cold northern limit are rich in compounds and withstand strong firing, giving a toasty aroma. The saying goes: colour Shizuoka, aroma Uji, taste Sayama.",
-      "flavor": "A deep yellow-green liquor with toasty fired aroma, thick savouriness and clear astringency.",
+      "flavor": "Deep yellow-green liquor with toasty fired aroma, thick savouriness and clear astringency.",
       "pairing": "Grilled fish, rice and gimbap suit it well. Its toasty aroma and thick taste tidy the fat of the meal, and the astringency rinses the palate. Beside delicate desserts the tea is too strong, so keep them apart.",
-      "brewTip": "80 °C for 1 minute. If it tastes strong, lower the temperature and shorten the time.",
-      "keep": "Seal and keep cool and dry; finish within a few months of opening.",
+      "brewTip": "Brew at 75-80°C for about a minute to balance toastiness and savouriness.",
+      "keep": "Firing lowers moisture, but aroma oxidises readily; seal and keep cool and dry.",
       "keywords": "sayama tea saitama iruma sencha three great teas"
     },
     "zh-CN": {
       "name": "狭山茶",
-      "oneLine": "在日本茶栽培北限用厚叶做的煎茶——以“味在狭山”闻名。",
+      "oneLine": "以埼玉西南部厚叶制作的煎茶，以强火焙香与有力滋味为特征。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
       "steepBasis": "80度泡1分钟，第二泡起各30秒。",
-      "origin": "日本埼玉县入间一带，接近日本茶栽培的北限。",
+      "origin": "以埼玉县入间为中心，包括所泽、狭山一带及东京西部部分地区，接近大规模商业产区的北缘。",
       "process": "蒸青→揉捻→干燥的煎茶制法，最后强火焙香是其特点。",
       "story": "狭山茶与宇治茶、静冈茶并称日本三大名茶。寒冷北限长出的厚叶内含物丰富，经得起强火，带出香醇火香。有“色在静冈、香在宇治、味在狭山”之说。",
-      "flavor": "汤色深黄绿，火香醇厚，鲜味厚实，涩感清晰。",
+      "flavor": "汤色深黄绿，带火入的香醇气息、厚重鲜味与清晰涩感。",
       "pairing": "配烤鱼、米饭、紫菜包饭等日常食物很合适。火香与厚实味道收拾食物油腻，涩感清口。精致甜点旁它太强，最好避开。",
-      "brewTip": "80度泡1分钟。觉得浓就降低水温、缩短时间。",
-      "keep": "密封阴凉干燥保存，开封后几个月内喝完为好。",
+      "brewTip": "以75~80℃冲泡约一分钟，可平衡香醇与鲜味。",
+      "keep": "火入降低了水分，但香气易氧化，应密封置于阴凉干燥处。",
       "keywords": "狭山茶 埼玉 入间 煎茶 日本三大名茶"
     },
     "zh-TW": {
       "name": "狹山茶",
-      "oneLine": "在日本茶栽培北限用厚葉做的煎茶——以「味在狹山」聞名。",
+      "oneLine": "以埼玉西南部厚葉製作的煎茶，以強火焙香與有力滋味為特徵。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
       "steepBasis": "80度泡1分鐘，第二泡起各30秒。",
-      "origin": "日本埼玉縣入間一帶，接近日本茶栽培的北限。",
+      "origin": "以埼玉縣入間為中心，包括所澤、狹山一帶及東京西部部分地區，接近大規模商業產區的北緣。",
       "process": "蒸菁→揉捻→乾燥的煎茶製法，最後強火焙香是其特點。",
       "story": "狹山茶與宇治茶、靜岡茶並稱日本三大名茶。寒冷北限長出的厚葉內含物豐富，經得起強火，帶出香醇火香。有「色在靜岡、香在宇治、味在狹山」之說。",
-      "flavor": "湯色深黃綠，火香醇厚，鮮味厚實，澀感清晰。",
+      "flavor": "湯色深黃綠，帶火入的香醇氣息、厚重鮮味與清晰澀感。",
       "pairing": "配烤魚、米飯、紫菜包飯等日常食物很合適。火香與厚實味道收拾食物油膩，澀感清口。精緻甜點旁它太強，最好避開。",
-      "brewTip": "80度泡1分鐘。覺得濃就降低水溫、縮短時間。",
-      "keep": "密封陰涼乾燥保存，開封後幾個月內喝完為好。",
+      "brewTip": "以75~80℃沖泡約一分鐘，可平衡香醇與鮮味。",
+      "keep": "火入降低了水分，但香氣易氧化，應密封置於陰涼乾燥處。",
       "keywords": "狹山茶 埼玉 入間 煎茶 日本三大名茶"
     },
     "originCountryCode": "jp"
@@ -49010,84 +49010,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-          "위조 → 유념 → 산화 → 건조의 정통 홍차 제법이 기준입니다. 고산 잎의 향을 지키도록 위조와 산화의 정도를 고르게 맞추고 건조로 멈추는 판단이 핵심입니다.",
-          "1835년 도입, 독립 이후 쇠퇴, 2004년 차 개발 위원회 이후 복원으로 이어지는 산지입니다. 지역명과 제법, 유기농 인증 여부를 함께 확인하셔야 합니다."
+          "증청 시간으로 성격을 나누는 센차 제법이 중심이며, 마키노하라에서는 잎을 오래 찌는 후카무시로 진한 수색과 맛을 만듭니다.",
+          "시즈오카차라는 이름은 시즈오카현에서 생산되는 녹차 전반을 가리키며, 마키노하라·혼야마·가와네 같은 세부 산지명을 함께 쓰는 경우가 많습니다."
         ],
       "en": [
-          "The reference method is orthodox black-tea making: withering, rolling, oxidation and drying. Matching the degree of withering and oxidation evenly to protect the high-hill aroma, then stopping it by drying, is the key judgement.",
-          "A region of introduction in 1835, decline after independence, and revival after the tea development board of 2004. The district, the method and any organic certification should be checked together."
+          "Sencha manufacture distinguished by steaming time is central, and on the Makinohara Plateau deep steaming creates a darker liquor and richer taste.",
+          "The name Shizuoka tea refers to green tea produced across Shizuoka Prefecture, often used together with sub-district names such as Makinohara, Honyama and Kawane."
         ],
       "zh-CN": [
-          "以萎凋→揉捻→氧化→干燥的正统红茶制法为基准。均匀把握萎凋与氧化程度以守护高山香气，再以干燥停止，是关键判断。",
-          "这是1835年引入、独立后衰落、2004年茶叶发展委员会成立后恢复的产区。应同时确认地区、制法与有机认证情况。"
+          "以蒸青时间区分性格的煎茶制法为中心，牧之原则以长时间蒸青的深蒸制法造就深汤色与浓滋味。",
+          "静冈茶之名指静冈县所产绿茶整体，常与牧之原、本山、川根等细分产地名一并使用。"
         ],
       "zh-TW": [
-          "以萎凋→揉捻→氧化→乾燥的正統紅茶製法為基準。均勻把握萎凋與氧化程度以守護高山香氣，再以乾燥停止，是關鍵判斷。",
-          "這是1835年引入、獨立後衰落、2004年茶葉發展委員會成立後恢復的產區。應同時確認地區、製法與有機認證情況。"
+          "以蒸菁時間區分性格的煎茶製法為中心，牧之原則以長時間蒸菁的深蒸製法造就深湯色與濃滋味。",
+          "靜岡茶之名指靜岡縣所產綠茶整體，常與牧之原、本山、川根等細分產地名一併使用。"
         ]
     },
     "ko": {
       "name": "미시오네스",
-      "oneLine": "우타라칸 히말라야 산지 다원의 정통 홍차로, 꽃 향과 맑은 수색이 특징입니다.",
+      "oneLine": "일본 최대 재배 면적을 가진 현의 증청 녹차로, 대지의 후카무시와 산간지의 맑은 센차가 함께 있습니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "95도에서 3분, 두 번째도 3분.",
-      "origin": "인도 우타라칸주 쿠마온·가르왈 지역의 카우사니·참파와트·피토라가르 일대 산지입니다. 범위가 넓어 지역명과 다원명을 함께 확인하셔야 합니다.",
+      "origin": "시즈오카현 전체가 산지이며 마키노하라 대지와 혼야마·가와네 산간지로 나뉘어 성격이 크게 다릅니다.",
       "process": "위조 → 유념 → 산화 → 건조의 홍차 제법으로 만들며, 기계 수확과 CTC 가공도 많습니다.",
       "story": "아르헨티나는 세계 9위권의 차 생산국이고, 그 중심이 미시오네스입니다. 마테의 나라로 알려졌지만 잎차 생산도 커서, 북미 아이스티 원료의 상당 부분을 공급해 왔습니다. 남미 잎차를 대표하는 산지입니다.",
-      "flavor": "맑은 붉은 수색에 꽃 향과 풀 향이 겹치고 단맛이 부드럽게 이어집니다. 힘보다 향의 맑음과 여운으로 평가하셔야 합니다.",
+      "flavor": "아사무시는 맑은 황록빛과 산뜻한 떫음, 후카무시는 진한 녹색 수색과 두터운 감칠맛·단맛이 특징입니다.",
       "pairing": "고기 요리, 버터 빵, 치즈와 잘 맞습니다. 단단한 바디와 떫음이 고기의 기름기를 씻어 주고, 맥아 단맛이 빵과 이어집니다. 아이스티로 만들어 레몬을 더해도 좋습니다.",
-      "brewTip": "95도에서 3분을 기준으로 우리시고, 우유를 넣기 전에 스트레이트로 향을 먼저 확인하시기 바랍니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관하시고, 개봉 후에는 꽃 향이 빠지기 전에 드시는 편이 좋습니다.",
+      "brewTip": "75~85℃에서 1분 안팎으로 우리시고, 후카무시는 잎이 잘게 우러나므로 거름망이 촘촘한 다구를 쓰십시오.",
+      "keep": "증청차는 산소와 습기에 약하므로 밀봉해 서늘하고 건조한 곳에 두고, 개봉 뒤에는 향이 옅어지기 전에 드십시오.",
       "keywords": "미시오네스 홍차 아르헨티나 남미 아이스티"
     },
     "en": {
       "name": "Misiones Black Tea",
-      "oneLine": "Orthodox black tea from hill gardens in Uttarakhand, marked by floral aroma and a clear liquor.",
+      "oneLine": "Steamed green tea from Japan's largest tea-growing prefecture by area, spanning plateau fukamushi and clear mountain sencha.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
-      "origin": "The Kausani, Champawat and Pithoragarh areas of the Kumaon and Garhwal regions in Uttarakhand, India. The region is broad, so the district and garden should be checked together.",
+      "origin": "The whole of Shizuoka Prefecture is the district, divided between the Makinohara Plateau and mountain areas such as Honyama and Kawane.",
       "process": "Black-tea making — withering, rolling, oxidation, drying — often with mechanical harvesting and CTC processing.",
       "story": "Argentina ranks among the world's top tea producers, centred on Misiones. Known as the land of mate, it also grows leaf tea at scale and has supplied much of North America's iced-tea material. It is the representative leaf-tea region of South America.",
-      "flavor": "A clear red liquor with floral and green notes and soft, continuing sweetness. Judge it by clarity of aroma and finish rather than strength.",
+      "flavor": "Asamushi shows clear yellow-green liquor and brisk astringency, while fukamushi gives deep green colour with thick savouriness and sweetness.",
       "pairing": "Meat dishes, buttered bread and cheese suit it well. Its firm body and astringency cut through the fat of meat, and the malt sweetness carries on from the bread. Iced with lemon is also good.",
-      "brewTip": "Brew at 95 °C for 3 minutes as a starting point, and check the aroma straight before adding milk.",
-      "keep": "Keep sealed in a cool, dry place and drink it before the floral aroma fades after opening.",
+      "brewTip": "Brew at 75-85 °C for about one minute, and use a fine-meshed strainer for fukamushi, whose leaf particles enter the liquor.",
+      "keep": "Steamed tea is vulnerable to oxygen and moisture, so seal it, keep it cool and dry, and drink it before the aroma fades after opening.",
       "keywords": "misiones black tea argentina south america iced tea"
     },
     "zh-CN": {
       "name": "米西奥内斯红茶",
-      "oneLine": "北阿坎德喜马拉雅山地茶园的正统红茶，以花香与清澈汤色为特征。",
+      "oneLine": "日本茶园面积最大县的蒸青绿茶，兼有台地深蒸茶与山区清澈煎茶。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡3分钟，第二泡也3分钟。",
-      "origin": "印度北阿坎德邦库毛恩、加尔瓦尔地区的考萨尼、占巴瓦特、皮托拉加尔一带产区。范围较宽，应同时确认地区与茶园。",
+      "origin": "静冈县全境为产区，分为牧之原台地与本山、川根等山区，性格差异很大。",
       "process": "萎凋→揉捻→氧化→干燥的红茶制法，机械采摘与CTC加工也多。",
       "story": "阿根廷是世界前九位的产茶国，中心在米西奥内斯。虽以马黛茶闻名，叶茶产量也大，长期供应北美冰茶原料，是南美叶茶的代表产区。",
-      "flavor": "汤色红而清，花香与青草香交叠，甜感柔和延续。宜以香气清爽与余韵评价，而非力道。",
+      "flavor": "浅蒸茶汤色清澈黄绿、涩感爽利，深蒸茶汤色深绿，鲜味与甜味厚实。",
       "pairing": "配肉类料理、黄油面包、奶酪很合适。扎实汤体与涩感解肉的油腻，麦芽甜与面包相连。做成冰茶加柠檬也很好。",
-      "brewTip": "以95度泡3分钟为基准，加奶前先清饮确认香气。",
-      "keep": "密封置于阴凉干燥处，开封后宜在花香消散前饮用。",
+      "brewTip": "以75~85℃冲泡约1分钟；深蒸茶叶粒细小，请使用滤网细密的茶具。",
+      "keep": "蒸青茶怕氧气与潮气，请密封置于阴凉干燥处，开封后在香气变淡前饮用。",
       "keywords": "米西奥内斯红茶 阿根廷 南美 冰茶"
     },
     "zh-TW": {
       "name": "米西奧內斯紅茶",
-      "oneLine": "北阿坎德喜馬拉雅山地茶園的正統紅茶，以花香與清澈湯色為特徵。",
+      "oneLine": "日本茶園面積最大縣的蒸菁綠茶，兼有台地深蒸茶與山區清澈煎茶。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
       "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
-      "origin": "印度北阿坎德邦庫毛恩、加爾瓦爾地區的考薩尼、占巴瓦特、皮托拉加爾一帶產區。範圍較寬，應同時確認地區與茶園。",
+      "origin": "靜岡縣全境為產區，分為牧之原台地與本山、川根等山區，性格差異很大。",
       "process": "萎凋→揉捻→氧化→乾燥的紅茶製法，機械採摘與CTC加工也多。",
       "story": "阿根廷是世界前九位的產茶國，中心在米西奧內斯。雖以馬黛茶聞名，葉茶產量也大，長期供應北美冰茶原料，是南美葉茶的代表產區。",
-      "flavor": "湯色紅而清，花香與青草香交疊，甜感柔和延續。宜以香氣清爽與餘韻評價，而非力道。",
+      "flavor": "淺蒸茶湯色清澈黃綠、澀感爽利，深蒸茶湯色深綠，鮮味與甜味厚實。",
       "pairing": "配肉類料理、奶油麵包、起司很合適。紮實湯體與澀感解肉的油膩，麥芽甜與麵包相連。做成冰茶加檸檬也很好。",
-      "brewTip": "以95度泡3分鐘為基準，加奶前先清飲確認香氣。",
-      "keep": "密封置於陰涼乾燥處，開封後宜在花香消散前飲用。",
+      "brewTip": "以75~85℃沖泡約1分鐘；深蒸茶葉粒細小，請使用濾網細密的茶具。",
+      "keep": "蒸菁茶怕氧氣與潮氣，請密封置於陰涼乾燥處，開封後在香氣變淡前飲用。",
       "keywords": "米西奧內斯紅茶 阿根廷 南美 冰茶"
     },
     "originCountryCode": "ar"
