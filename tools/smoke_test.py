@@ -309,28 +309,28 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     ok = (
         not result["errors"]
-        and result["teas"] == 538
-        and result["teaWithPhoto"] == 538
-        and result["teaWithCountry"] == 538
+        and result["teas"] == 547
+        and result["teaWithPhoto"] == 547
+        and result["teaWithCountry"] == 547
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000
         and result["memberHtml"] > 100
         and result["lensHtml"] > 100
-        and result["leafCount"] == "538"
-        and result["teaIdsOk"] == 538
-        and result["cafTeas"] == 538
-        and result["yueCantonese"] == 256
-        and result["hiTeas"] == 538
-        and result["thTeas"] == 538
-        and result["viTeas"] == 538
-        and result["arTeas"] == 538
-        and result["indTeas"] == 538
-        and result["turTeas"] == 538
-        and result["esTeas"] == 538
-        and result["frTeas"] == 538
-        and result["msTeas"] == 538
-        and result["ruTeas"] == 538
-        and result["deTeas"] == 538
+        and result["leafCount"] == "1094"
+        and result["teaIdsOk"] == 547
+        and result["cafTeas"] == 547
+        and result["yueCantonese"] == 540
+        and result["hiTeas"] == 547
+        and result["thTeas"] == 547
+        and result["viTeas"] == 547
+        and result["arTeas"] == 547
+        and result["indTeas"] == 547
+        and result["turTeas"] == 547
+        and result["esTeas"] == 547
+        and result["frTeas"] == 547
+        and result["msTeas"] == 547
+        and result["ruTeas"] == 547
+        and result["deTeas"] == 547
         and result["hiGroups"] == 9
         and result["thGroups"] == 9
         and result["viGroups"] == 9
@@ -345,7 +345,7 @@ def main():
         and result["deGroups"] == 9
         and result["pinnedOrder"] == "hongkong-first"
         and result["pinnedHtml"] > 200
-        and result["pinnedThumbs"] == 2
+        and result["pinnedThumbs"] == 4
         and result["partnerShopsText"] is True
         and shop_ok
     )
