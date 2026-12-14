@@ -2095,19 +2095,26 @@
     return ' style="transform:scale(' + photoZoom(photo) + ");transform-origin:" + fx + "% " + fy + '%"';
   }
 
-  /* 상세 안의 실물 사진 — 찍은 사람과 라이선스를 정확히 적습니다(CC BY-SA 등) */
+  /* 사진 출처는 라이선스 의무인 경우(CC BY·CC BY-SA)에만 최소로 적습니다.
+     CC0·Public domain·본인 제공 사진은 표기하지 않습니다(2026-12-14 CHOI). */
+  function photoNeedsCredit(p) {
+    return /^CC BY/.test((p && p.lic) || "");
+  }
   function teaPhotoHtml(item) {
     var p = item.photo;
     if (!p) return "";
     var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
-    var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "—");
-    var lic = p.lu
-      ? '<a href="' + esc(p.lu) + '" target="_blank" rel="noopener">' + esc(p.lic || "") + "</a>"
-      : esc(p.lic || "");
-    var licBit = lic ? " \u00b7 " + lic : "";
-    var src = p.pg
-      ? ' · <a href="' + esc(p.pg) + '" target="_blank" rel="noopener">' + esc(t("photo.source")) + "</a>"
-      : "";
+    var credit = "";
+    if (photoNeedsCredit(p)) {
+      var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "—");
+      var lic = p.lu
+        ? '<a href="' + esc(p.lu) + '" target="_blank" rel="noopener">' + esc(p.lic || "") + "</a>"
+        : esc(p.lic || "");
+      var src = p.pg
+        ? ' · <a href="' + esc(p.pg) + '" target="_blank" rel="noopener">' + esc(t("photo.source")) + "</a>"
+        : "";
+      credit = '<span class="ph-credit">' + esc(artist) + (lic ? " \u00b7 " + lic : "") + src + "</span>";
+    }
     return (
       '<figure class="tea-photo">' +
       '<span class="photo-circle detail-circle"><img src="' +
@@ -2118,9 +2125,7 @@
       '<figcaption><span class="ph-tag">' +
       esc(tag) +
       "</span>" +
-      esc(artist) +
-      licBit +
-      src +
+      credit +
       "</figcaption></figure>"
     );
   }
@@ -3498,9 +3503,9 @@
       if (item.photo) {
         var p = item.photo;
         var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
-        var credit = [tag, p.cr, p.lic].filter(Boolean).join(" · ");
+        var credit = (photoNeedsCredit(p) ? [tag, p.cr, p.lic] : [tag]).filter(Boolean).join(" · ");
         ctx.fillStyle = muted;
-        ctx.font = "400 24px " + fontStack;
+        ctx.font = "400 20px " + fontStack;
         ctx.textAlign = "right";
         var creditLines = canvasWrap(ctx, credit, CW, 1);
         if (creditLines.length) ctx.fillText(creditLines[0], W - PAD, y + 34);

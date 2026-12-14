@@ -4200,6 +4200,11 @@ body.modal-open {
   color: var(--muted);
 }
 
+.tea-photo .ph-credit {
+  font-size: 9px;
+  opacity: 0.75;
+}
+
 .tea-photo .ph-tag {
   display: inline-block;
   margin-right: 4px;
