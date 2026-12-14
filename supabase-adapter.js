@@ -561,16 +561,27 @@ window.TeaFaiSupabase = (function () {
     return { key: "unknown", host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
   }
   /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 아이콘으로 표시 */
-  function fillReferrerLine(rpc, selector, label) {
+  function fillReferrerLine(rpc, selector, label, expectedTotal) {
     return request("POST", rpc, {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) return;
       var rows = Array.isArray(res.data) ? res.data : [];
-      var merged = {}, order = [];
+      var merged = {}, order = [], sum = 0;
       for (var i = 0; i < rows.length; i++) {
         var p = refPlatform(rows[i].referrer);
         var mk = p.key + "|" + (p.host || "");
         if (!merged[mk]) { merged[mk] = { p: p, n: 0 }; order.push(mk); }
-        merged[mk].n += Number(rows[i].n || 0);
+        /* 오늘 유입 RPC는 개수를 cnt로, 누적 RPC는 n으로 줍니다. 둘 다 읽습니다.
+           (cnt를 못 읽어 오늘 유입이 전부 0으로 보이던 문제, 2026-12-15 CHOI 지적) */
+        var cnt = Number(rows[i].n != null ? rows[i].n : rows[i].cnt || 0);
+        merged[mk].n += cnt;
+        sum += cnt;
+      }
+      /* 방문 1건마다 유입도 1건이어야 합니다. 유입 경로가 비어 집계에서 빠진
+         방문(referrer 없음)은 직접 접속으로 보고 티키피디아 아이콘에 더해
+         오늘 방문 합계와 오늘 유입 합계를 1:1로 맞춥니다. */
+      if (expectedTotal != null && sum < expectedTotal) {
+        if (!merged["teakipedia|"]) { merged["teakipedia|"] = { p: { key: "teakipedia" }, n: 0 }; order.push("teakipedia|"); }
+        merged["teakipedia|"].n += expectedTotal - sum;
       }
       order.sort(function (a, b) { return merged[b].n - merged[a].n; });
       var parts = [];
@@ -586,11 +597,22 @@ window.TeaFaiSupabase = (function () {
   }
   function fillReferrerStats() {
     if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
-    /* 누적 RPC가 아직 없으면(SQL 미실행) 누적 줄만 숨긴 채 오늘 줄은 그대로 표시 */
-    return Promise.all([
-      fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입"),
-      fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
-    ]);
+    /* 누적 RPC가 아직 없으면(SQL 미실행) 누적 줄만 숨긴 채 오늘 줄은 그대로 표시.
+       오늘 유입은 오늘 방문 합계(국가 표시 합계)와 1:1로 맞추기 위해
+       방문 통계를 함께 읽어 기대 합계를 넘깁니다. */
+    return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
+      var expected = null;
+      if (res && res.ok && res.data) expected = sumKnown(res.data.today_by_country, res.data.today);
+      return Promise.all([
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입", expected),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
+      ]);
+    }).catch(function () {
+      return Promise.all([
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입"),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
+      ]);
+    });
   }
 
   function recordVisit() {
