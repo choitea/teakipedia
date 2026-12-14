@@ -22116,10 +22116,10 @@ window.TEAFaiI18N = (function () {
 
   /* ── 2026-12-14 V76: 다원 제품 상세 정보 칸 (모든 제품 종류, 선택 입력) ── */
   var V76 = {
-    "ko": {"upload.detailSection": "제품 상세 정보", "upload.detailSectionBody": "제품 종류에 맞는 항목만 적어 주세요. 잎차가 아닌 제품은 산화도·우림 온도 같은 잎차 항목을 비워 두면 됩니다. 모두 선택 입력입니다.", "upload.fDesc": "상세 설명", "upload.fIngredients": "성분·재료", "upload.fProdPhoto": "제품 사진"},
-    "en": {"upload.detailSection": "Product details", "upload.detailSectionBody": "Fill in only what fits your product. For non-leaf products, leave leaf-tea fields like oxidation and water temperature blank. Everything here is optional.", "upload.fDesc": "Detailed description", "upload.fIngredients": "Ingredients / materials", "upload.fProdPhoto": "Product photo"},
-    "zh-CN": {"upload.detailSection": "产品详细信息", "upload.detailSectionBody": "只填适合产品类型的项目。非散茶产品可留空发酵度、冲泡水温等散茶项目。均为选填。", "upload.fDesc": "详细说明", "upload.fIngredients": "成分・原料", "upload.fProdPhoto": "产品照片"},
-    "zh-TW": {"upload.detailSection": "產品詳細資訊", "upload.detailSectionBody": "只填適合產品類型的項目。非散茶產品可留空發酵度、沖泡水溫等散茶項目。均為選填。", "upload.fDesc": "詳細說明", "upload.fIngredients": "成分・原料", "upload.fProdPhoto": "產品照片"}
+    "ko": {"upload.detailSection": "제품 상세 정보", "upload.detailSectionBody": "제품 종류에 맞는 항목만 적어 주세요. 잎차가 아닌 제품은 산화도·우림 온도 같은 잎차 항목을 비워 두면 됩니다. 모두 선택 입력입니다.", "upload.fDesc": "상세 설명", "upload.fIngredients": "성분·재료", "upload.fProdPhoto": "제품 사진", "upload.prodNote": "제품 소개"},
+    "en": {"upload.detailSection": "Product details", "upload.detailSectionBody": "Fill in only what fits your product. For non-leaf products, leave leaf-tea fields like oxidation and water temperature blank. Everything here is optional.", "upload.fDesc": "Detailed description", "upload.fIngredients": "Ingredients / materials", "upload.fProdPhoto": "Product photo", "upload.prodNote": "Product introduction"},
+    "zh-CN": {"upload.detailSection": "产品详细信息", "upload.detailSectionBody": "只填适合产品类型的项目。非散茶产品可留空发酵度、冲泡水温等散茶项目。均为选填。", "upload.fDesc": "详细说明", "upload.fIngredients": "成分・原料", "upload.fProdPhoto": "产品照片", "upload.prodNote": "产品介绍"},
+    "zh-TW": {"upload.detailSection": "產品詳細資訊", "upload.detailSectionBody": "只填適合產品類型的項目。非散茶產品可留空發酵度、沖泡水溫等散茶項目。均為選填。", "upload.fDesc": "詳細說明", "upload.fIngredients": "成分・原料", "upload.fProdPhoto": "產品照片", "upload.prodNote": "產品介紹"}
   };
 
   var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76];
