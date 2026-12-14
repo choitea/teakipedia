@@ -2079,7 +2079,7 @@
 
   function photoSrc(photo) {
     /* f가 http(s) 주소면 자유 라이선스 원본(Wikimedia 등)을 그대로 씁니다 */
-    if (/^https?:\/\//.test(photo.f)) return photo.f;
+    if (/^(https?:\/\/|data:)/.test(photo.f)) return photo.f;
     return "images/teas/" + photo.f;
   }
 
