@@ -9814,6 +9814,60 @@ window.TEAFaiCulture = [
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "الماء العسر يُضعف الرائحة",
+     "p": "الماء العسر الغني بالكالسيوم والمغنيسيوم قد يُضعف رائحة الشاي ويعكّر منقوعه أو يترك رواسب. أما الماء المقطّر الخالي تقريباً من المعادن فقد يكون طعمه باهتاً، لذا يُعدّ الماء الليّن باعتدال خياراً آمناً في المنتصف. إذا كان ماء الصنبور لديك عسراً، فمقارنته بالماء المرشّح أو المعبّأ هي أسرع اختبار."
+    },
+    {
+     "h": "إزالة رائحة الكلور",
+     "p": "الكلور في ماء الصنبور يحجب رائحة الشاي. ترك الماء نحو 30 دقيقة، أو مجرد غليه، يزيل معظمه. كما يعمل إبريق الترشيح جيداً."
+    },
+    {
+     "h": "إعادة غلي الماء",
+     "p": "غلي الماء لمدة طويلة أو مراراً يقلّل الأكسجين المذاب ويركّز المعادن، فيجعل طعم الشاي أثقل. اغلِ ما تحتاجه فقط، وابدأ بماء طازج بدلاً من إعادة غلي ماء برد، لتحصل على رائحة أوضح."
+    },
+    {
+     "h": "تحقّق من الماء قبل درجة الحرارة",
+     "p": "قبل الانشغال بدرجة الحرارة الدقيقة، حضّر الشاي نفسه جنباً إلى جنب بماء الصنبور وبالماء المعبّأ. أيّهما يعطي رائحة أوضح يظهر عادة على الفور."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hårdt vand dæmper aromaen",
+     "p": "Hårdt vand, rigt på calcium og magnesium, kan dæmpe tearomaen, gøre brygget grumset eller efterlade bundfald. Destilleret vand med næsten ingen mineraler kan smage fladt, så moderat blødt vand er en sikker mellemvej. Hvis dit postevand er hårdt, er en sammenligning med filtreret vand eller flaskevand den hurtigste test."
+    },
+    {
+     "h": "Fjern klorlugten",
+     "p": "Klor i postevand maskerer tearomaen. At lade vandet stå i omkring 30 minutter, eller blot bringe det i kog, fjerner meget af det. En filterkande virker også godt."
+    },
+    {
+     "h": "Koge vand igen",
+     "p": "At koge vand længe eller gentagne gange reducerer det opløste ilt og koncentrerer mineralerne, så teen smager tungere. Kog kun det, du har brug for, og begynd med frisk vand i stedet for at koge afkølet vand op igen, for en klarere aroma."
+    },
+    {
+     "h": "Kontrollér vandet før temperaturen",
+     "p": "Før du bekymrer dig om den nøjagtige temperatur, bryg den samme te side om side med postevand og flaskevand. Hvilket der giver klarere aroma, viser sig som regel med det samme."
+    }
+   ],
+   "de": [
+    {
+     "h": "Hartes Wasser dämpft das Aroma",
+     "p": "Hartes Wasser, reich an Kalzium und Magnesium, kann das Teearoma dämpfen, den Aufguss trüben oder Sediment hinterlassen. Destilliertes Wasser mit fast keinen Mineralien kann flach schmecken, daher ist mäßig weiches Wasser ein sicherer Mittelweg. Wenn Ihr Leitungswasser hart ist, ist der Vergleich mit gefiltertem Wasser oder Mineralwasser der schnellste Test."
+    },
+    {
+     "h": "Chlorgeruch entfernen",
+     "p": "Chlor im Leitungswasser verdeckt das Teearoma. Wasser etwa 30 Minuten stehen zu lassen oder es einfach zum Kochen zu bringen, entfernt einen Großteil davon. Ein Filterkrug funktioniert ebenfalls gut."
+    },
+    {
+     "h": "Wasser erneut aufkochen",
+     "p": "Wasser lange oder wiederholt zu kochen verringert den gelösten Sauerstoff und konzentriert die Mineralien, sodass der Tee schwerer schmeckt. Kochen Sie nur die benötigte Menge und beginnen Sie mit frischem Wasser, statt abgekühltes Wasser erneut aufzukochen, für ein klareres Aroma."
+    },
+    {
+     "h": "Prüfen Sie das Wasser vor der Temperatur",
+     "p": "Bevor Sie sich um die genaue Temperatur sorgen, brühen Sie denselben Tee nebeneinander mit Leitungswasser und Mineralwasser. Welches ein klareres Aroma ergibt, zeigt sich meist sofort."
+    }
+   ],
    "en": [
     {
      "h": "Hard water dulls aroma",
@@ -9832,6 +9886,150 @@ window.TEAFaiCulture = [
      "p": "Before fussing over exact temperature, brew the same tea side by side with tap water and bottled water. Which one gives clearer aroma usually shows itself at once."
     }
    ],
+   "es": [
+    {
+     "h": "El agua dura apaga el aroma",
+     "p": "El agua dura, rica en calcio y magnesio, puede apagar el aroma del té, enturbiar la infusión o dejar sedimentos. El agua destilada, casi sin minerales, puede saber plana, así que un agua moderadamente blanda es un término medio seguro. Si el agua del grifo es dura, compararla con agua filtrada o embotellada es la prueba más rápida."
+    },
+    {
+     "h": "Eliminar el olor a cloro",
+     "p": "El cloro del agua del grifo enmascara el aroma del té. Dejar reposar el agua unos 30 minutos, o simplemente llevarla a ebullición, elimina gran parte. Una jarra con filtro también funciona bien."
+    },
+    {
+     "h": "Rehervir el agua",
+     "p": "Hervir el agua durante mucho tiempo o repetidamente reduce el oxígeno disuelto y concentra los minerales, haciendo el té más pesado. Hierva solo lo que necesite y parta de agua fresca en lugar de rehervir agua enfriada, para un aroma más claro."
+    },
+    {
+     "h": "Revise el agua antes que la temperatura",
+     "p": "Antes de preocuparse por la temperatura exacta, prepare el mismo té lado a lado con agua del grifo y agua embotellada. Cuál da un aroma más claro suele verse de inmediato."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Kova vesi latistaa aromin",
+     "p": "Kova vesi, jossa on runsaasti kalsiumia ja magnesiumia, voi latistaa teen aromin, samentaa uutteen tai jättää sakkaa. Tislatulla vedellä, jossa ei ole juuri lainkaan mineraaleja, voi olla lattea maku, joten kohtalaisen pehmeä vesi on turvallinen keskitie. Jos hanavetesi on kovaa, sen vertaaminen suodatettuun tai pullotettuun veteen on nopein testi."
+    },
+    {
+     "h": "Kloorin hajun poistaminen",
+     "p": "Hanaveden kloori peittää teen aromin. Veden seisottaminen noin 30 minuuttia tai yksinkertaisesti sen kiehauttaminen poistaa suuren osan siitä. Suodatinkannu toimii myös hyvin."
+    },
+    {
+     "h": "Veden uudelleen keittäminen",
+     "p": "Veden pitkä tai toistuva keittäminen vähentää liuennutta happea ja väkevöi mineraaleja, jolloin tee maistuu raskaammalta. Keitä vain tarvitsemasi määrä ja aloita raikkaalla vedellä jäähtyneen veden uudelleen keittämisen sijaan kirkkaamman aromin saamiseksi."
+    },
+    {
+     "h": "Tarkista vesi ennen lämpötilaa",
+     "p": "Ennen kuin huolehdit tarkasta lämpötilasta, hauduta samaa teetä vierekkäin hanavedellä ja pullovedellä. Se, kumpi antaa kirkkaamman aromin, näkyy yleensä heti."
+    }
+   ],
+   "fr": [
+    {
+     "h": "L'eau dure éteint l'arôme",
+     "p": "L'eau dure, riche en calcium et en magnésium, peut éteindre l'arôme du thé, troubler la liqueur ou laisser des dépôts. L'eau distillée, presque sans minéraux, peut paraître plate ; une eau modérément douce est donc un juste milieu sûr. Si votre eau du robinet est dure, la comparer à une eau filtrée ou en bouteille est le test le plus rapide."
+    },
+    {
+     "h": "Éliminer l'odeur de chlore",
+     "p": "Le chlore de l'eau du robinet masque l'arôme du thé. Laisser reposer l'eau environ 30 minutes, ou simplement la porter à ébullition, en élimine une grande partie. Une carafe filtrante fonctionne aussi très bien."
+    },
+    {
+     "h": "Rebouillir l'eau",
+     "p": "Faire bouillir l'eau longtemps ou à plusieurs reprises réduit l'oxygène dissous et concentre les minéraux, ce qui alourdit le goût du thé. Ne faites bouillir que la quantité nécessaire et partez d'une eau fraîche plutôt que de rebouillir une eau refroidie, pour un arôme plus clair."
+    },
+    {
+     "h": "Vérifiez l'eau avant la température",
+     "p": "Avant de vous soucier d'une température exacte, infusez le même thé côte à côte avec l'eau du robinet et une eau en bouteille. Celle qui donne l'arôme le plus clair se révèle en général aussitôt."
+    }
+   ],
+   "hi": [
+    {
+     "h": "कठोर पानी सुगंध को फीका करता है",
+     "p": "कैल्शियम और मैग्नीशियम से भरपूर कठोर पानी चाय की सुगंध को फीका कर सकता है, शराब को धुंधला कर सकता है या तलछट छोड़ सकता है। लगभग खनिज-रहित आसुत जल का स्वाद सपाट हो सकता है, इसलिए मध्यम रूप से नरम पानी एक सुरक्षित मध्य मार्ग है। यदि आपके नल का पानी कठोर है, तो उसकी तुलना फ़िल्टर किए गए या बोतलबंद पानी से करना सबसे तेज़ परीक्षण है।"
+    },
+    {
+     "h": "क्लोरीन की गंध हटाना",
+     "p": "नल के पानी में क्लोरीन चाय की सुगंध को ढक देता है। पानी को लगभग 30 मिनट रखने या केवल उबालने से इसका अधिकांश भाग निकल जाता है। फ़िल्टर जग भी अच्छी तरह काम करता है।"
+    },
+    {
+     "h": "पानी को फिर उबालना",
+     "p": "पानी को लंबे समय तक या बार-बार उबालने से घुली हुई ऑक्सीजन कम होती है और खनिज गाढ़े हो जाते हैं, जिससे चाय का स्वाद भारी हो जाता है। केवल उतना ही उबालें जितना चाहिए, और ठंडे हुए पानी को फिर उबालने के बजाय ताज़े पानी से शुरुआत करें, ताकि सुगंध अधिक स्पष्ट रहे।"
+    },
+    {
+     "h": "तापमान से पहले पानी जाँचें",
+     "p": "सटीक तापमान की चिंता करने से पहले, एक ही चाय को नल के पानी और बोतलबंद पानी से साथ-साथ बनाकर देखें। किससे अधिक स्पष्ट सुगंध मिलती है, यह आमतौर पर तुरंत पता चल जाता है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Air sadah menumpulkan aroma",
+     "p": "Air sadah, yang kaya kalsium dan magnesium, dapat menumpulkan aroma teh, mengeruhkan seduhan, atau meninggalkan endapan. Air suling yang hampir tanpa mineral dapat terasa hambar, jadi air yang cukup lunak adalah jalan tengah yang aman. Jika air keran Anda sadah, membandingkannya dengan air saringan atau air botol adalah pengujian tercepat."
+    },
+    {
+     "h": "Menghilangkan bau klorin",
+     "p": "Klorin dalam air keran menutupi aroma teh. Membiarkan air selama sekitar 30 menit, atau sekadar mendidihkannya, menghilangkan sebagian besar darinya. Teko filter juga bekerja dengan baik."
+    },
+    {
+     "h": "Merebus ulang air",
+     "p": "Mendidihkan air dalam waktu lama atau berulang kali mengurangi oksigen terlarut dan memekatkan mineral, membuat rasa teh lebih berat. Didihkan hanya sebanyak yang Anda perlukan, dan mulailah dengan air segar alih-alih merebus ulang air yang telah dingin untuk aroma yang lebih jernih."
+    },
+    {
+     "h": "Periksa air sebelum suhu",
+     "p": "Sebelum terlalu memusingkan suhu yang tepat, seduh teh yang sama berdampingan dengan air keran dan air botol. Mana yang memberikan aroma lebih jernih biasanya langsung terlihat."
+    }
+   ],
+   "it": [
+    {
+     "h": "L'acqua dura smorza l'aroma",
+     "p": "L'acqua dura, ricca di calcio e magnesio, può smorzare l'aroma del tè, rendere torbido il liquore o lasciare sedimenti. L'acqua distillata, quasi priva di minerali, può risultare piatta, quindi un'acqua moderatamente dolce è una via di mezzo sicura. Se l'acqua del rubinetto è dura, confrontarla con acqua filtrata o in bottiglia è il test più rapido."
+    },
+    {
+     "h": "Eliminare l'odore di cloro",
+     "p": "Il cloro nell'acqua del rubinetto maschera l'aroma del tè. Lasciare riposare l'acqua per circa 30 minuti, o semplicemente portarla a ebollizione, ne elimina gran parte. Anche una caraffa filtrante funziona bene."
+    },
+    {
+     "h": "Ribollire l'acqua",
+     "p": "Bollire l'acqua a lungo o ripetutamente riduce l'ossigeno disciolto e concentra i minerali, rendendo il tè più pesante al gusto. Bollite solo ciò che serve e partite da acqua fresca invece di ribollire acqua raffreddata, per un aroma più limpido."
+    },
+    {
+     "h": "Controllare l'acqua prima della temperatura",
+     "p": "Prima di preoccuparvi della temperatura esatta, preparate lo stesso tè fianco a fianco con acqua del rubinetto e acqua in bottiglia. Quale dia l'aroma più limpido di solito si vede subito."
+    }
+   ],
+   "ja": [
+    {
+     "h": "硬水は香りを鈍らせる",
+     "p": "カルシウムやマグネシウムを多く含む硬水は、お茶の香りを鈍らせ、水色を濁らせたり、沈殿物を生じさせたりすることがあります。ミネラルがほとんどない蒸留水は味が平坦になりやすいため、適度に軟らかい水が無難な中間点です。水道水が硬い場合は、ろ過水や市販の水と比べるのが最も早い確認方法です。"
+    },
+    {
+     "h": "塩素臭を取り除く",
+     "p": "水道水の塩素はお茶の香りを覆い隠します。水を約30分置くか、沸騰させるだけで、その多くを取り除けます。浄水ポットも有効です。"
+    },
+    {
+     "h": "水の沸かし直し",
+     "p": "水を長く沸かしたり繰り返し沸かしたりすると、溶存酸素が減り、ミネラルが濃縮されて、お茶の味が重くなります。必要な分だけを沸かし、冷めた水を沸かし直すのではなく新しい水から始めることで、より澄んだ香りが得られます。"
+    },
+    {
+     "h": "温度の前に水を確認する",
+     "p": "正確な温度にこだわる前に、同じお茶を水道水と市販の水で並べて淹れてみましょう。どちらがより澄んだ香りになるかは、たいていすぐに分かります。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ទឹករឹងធ្វើឱ្យក្លិនចុះខ្សោយ",
+     "p": "ទឹករឹងដែលសម្បូរកាល់ស្យូម និងម៉ាញេស្យូម អាចធ្វើឱ្យក្លិនតែចុះខ្សោយ ទឹកតែប្រែជាល្អក់ ឬបន្សល់កំណក។ ទឹកចម្រោះដែលស្ទើរគ្មានសារធាតុរ៉ែអាចមានរសជាតិសាប ដូច្នេះទឹកទន់កម្រិតមធ្យមជាជម្រើសកណ្តាលដ៏មានសុវត្ថិភាព។ ប្រសិនបើទឹកម៉ាស៊ីននៅផ្ទះរឹង ការយកវាមកប្រៀបធៀបជាមួយទឹកចម្រោះ ឬទឹកដប គឺជាវិធីសាកល្បងលឿនបំផុត។"
+    },
+    {
+     "h": "ការបំបាត់ក្លិនក្លរ",
+     "p": "ក្លរក្នុងទឹកម៉ាស៊ីនបាំងក្លិនតែ។ ការទុកទឹកឱ្យនៅស្ងៀមប្រហែល 30 នាទី ឬគ្រាន់តែដាំឱ្យពុះ នឹងបំបាត់ក្លិននោះបានច្រើន។ ធុងចម្រោះទឹកក៏មានប្រសិទ្ធភាពល្អដែរ។"
+    },
+    {
+     "h": "ការដាំទឹកឡើងវិញ",
+     "p": "ការដាំទឹកយូរ ឬដាំម្តងហើយម្តងទៀតធ្វើឱ្យអុកស៊ីហ្សែនរលាយក្នុងទឹកថយចុះ និងសារធាតុរ៉ែកាន់តែខាប់ ធ្វើឱ្យតែមានរសជាតិធ្ងន់។ ចូរដាំតែបរិមាណដែលត្រូវការ ហើយចាប់ផ្តើមដោយទឹកថ្មី ជាជាងដាំទឹកដែលត្រជាក់ហើយឡើងវិញ ដើម្បីឱ្យក្លិនកាន់តែច្បាស់។"
+    },
+    {
+     "h": "ពិនិត្យទឹកមុនសីតុណ្ហភាព",
+     "p": "មុននឹងខ្វល់ពីសីតុណ្ហភាពឱ្យបានជាក់លាក់ ចូរឆុងតែដដែលដោយទឹកម៉ាស៊ីន និងទឹកដបដាក់ក្បែរគ្នា។ ទឹកមួយណាផ្តល់ក្លិនច្បាស់ជាង ជាធម្មតានឹងឃើញភ្លាមៗ។"
+    }
+   ],
    "ko": [
     {
      "h": "경도가 높으면 향이 둔해진다",
@@ -9848,6 +10046,204 @@ window.TEAFaiCulture = [
     {
      "h": "물 온도보다 먼저 볼 것",
      "p": "온도 조절에 신경 쓰기 전에 물 자체를 바꿔 비교해 보세요. 같은 차를 수돗물과 생수로 나란히 우리면, 어느 쪽이 향이 맑은지 바로 드러나는 경우가 많습니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Хатуу ус үнэртийг бүдгэрүүлдэг",
+     "p": "Кальци, магнигаар баялаг хатуу ус цайны үнэртийг бүдгэрүүлж, цайг булингартуулж эсвэл тунадас үлдээж болно. Эрдэс бараг байхгүй нэрмэл ус амтгүй санагдаж болох тул дунд зэргийн зөөлөн ус нь аюулгүй дундын сонголт юм. Гэрийн цоргоны ус хатуу бол шүүсэн эсвэл савласан устай харьцуулах нь хамгийн хурдан шалгалт болно."
+    },
+    {
+     "h": "Хлорын үнэрийг арилгах",
+     "p": "Цоргоны усан дахь хлор цайны үнэртийг дардаг. Усыг ойролцоогоор 30 минут байлгах, эсвэл зүгээр л буцалгах нь ихэнхийг нь арилгана. Шүүлтүүртэй сав ч мөн сайн ажилладаг."
+    },
+    {
+     "h": "Усыг дахин буцалгах",
+     "p": "Усыг удаан эсвэл дахин дахин буцалгах нь ууссан хүчилтөрөгчийг бууруулж, эрдсийг өтгөрүүлэн цайг хүнд амттай болгодог. Зөвхөн хэрэгцээтэй хэмжээгээ буцалгаж, илүү тод үнэртийн тулд хөрсөн усыг дахин буцалгахын оронд шинэ усаар эхэл."
+    },
+    {
+     "h": "Температураас өмнө усыг шалга",
+     "p": "Яг температурын талаар санаа зовохоос өмнө ижил цайг цоргоны ус болон савласан усаар зэрэгцүүлэн нэр. Аль нь илүү тод үнэрт өгч байгаа нь ихэвчлэн шууд харагддаг."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Air keras menumpulkan aroma",
+     "p": "Air keras, yang kaya dengan kalsium dan magnesium, boleh menumpulkan aroma teh, mengeruhkan air teh, atau meninggalkan mendapan. Air suling yang hampir tiada mineral boleh terasa tawar, jadi air yang sederhana lembut ialah jalan tengah yang selamat. Jika air paip anda keras, membandingkannya dengan air tapisan atau air botol ialah ujian terpantas."
+    },
+    {
+     "h": "Menghilangkan bau klorin",
+     "p": "Klorin dalam air paip menutupi aroma teh. Membiarkan air selama kira-kira 30 minit, atau sekadar mendidihkannya, menghilangkan sebahagian besar daripadanya. Jag penapis juga berkesan dengan baik."
+    },
+    {
+     "h": "Merebus semula air",
+     "p": "Mendidihkan air untuk masa yang lama atau berulang kali mengurangkan oksigen terlarut dan memekatkan mineral, menjadikan rasa teh lebih berat. Didihkan hanya sebanyak yang anda perlukan, dan mulakan dengan air segar dan bukannya merebus semula air yang telah sejuk untuk aroma yang lebih jernih."
+    },
+    {
+     "h": "Periksa air sebelum suhu",
+     "p": "Sebelum terlalu mengambil berat tentang suhu yang tepat, bancuh teh yang sama bersebelahan dengan air paip dan air botol. Yang mana memberikan aroma yang lebih jernih biasanya dapat dilihat serta-merta."
+    }
+   ],
+   "my": [
+    {
+     "h": "ရေမာခြင်းက အနံ့ကို မှိန်စေသည်",
+     "p": "ကယ်လ်စီယမ်နှင့် မဂ္ဂနီဆီယမ် ကြွယ်ဝသော ရေမာသည် လက်ဖက်ရည်၏ အနံ့ကို မှိန်စေခြင်း၊ အရည်ကို နောက်ကျိစေခြင်း သို့မဟုတ် အနည်ကျစေခြင်း ဖြစ်စေနိုင်သည်။ သတ္တုဓာတ် လုံးဝနီးပါး မပါသော ပေါင်းခံရေက အရသာပေါ့နိုင်သဖြင့် အတော်အသင့် ပျော့သောရေသည် စိတ်ချရသော အလယ်အလတ်ဖြစ်သည်။ သင်၏ ပိုက်ရေသည် မာပါက စစ်ထားသောရေ သို့မဟုတ် ဘူးရေနှင့် နှိုင်းယှဉ်ခြင်းသည် အမြန်ဆုံးစမ်းသပ်မှုဖြစ်သည်။"
+    },
+    {
+     "h": "ကလိုရင်းအနံ့ ဖယ်ရှားခြင်း",
+     "p": "ပိုက်ရေထဲက ကလိုရင်းသည် လက်ဖက်ရည်၏ အနံ့ကို ဖုံးကွယ်ထားသည်။ ရေကို 30 မိနစ်ခန့် ထားခြင်း သို့မဟုတ် ဆူအောင် ကျိုလိုက်ခြင်းဖြင့် အများစုကို ဖယ်ရှားနိုင်သည်။ ရေစစ်ဘူးသည်လည်း ကောင်းစွာ အလုပ်လုပ်သည်။"
+    },
+    {
+     "h": "ရေကို ထပ်ကျိုခြင်း",
+     "p": "ရေကို ကြာရှည်စွာ သို့မဟုတ် ထပ်ခါထပ်ခါ ကျိုခြင်းသည် ပျော်ဝင်နေသော အောက်ဆီဂျင်ကို လျော့နည်းစေပြီး သတ္တုဓာတ်များကို စုစည်းစေသဖြင့် လက်ဖက်ရည်အရသာ လေးလံလာသည်။ လိုအပ်သလောက်သာ ကျိုပြီး အနံ့ ပိုကြည်လင်စေရန် အေးသွားသောရေကို ထပ်မကျိုဘဲ ရေအသစ်ဖြင့် စတင်ပါ။"
+    },
+    {
+     "h": "အပူချိန်မတိုင်မီ ရေကို စစ်ဆေးပါ",
+     "p": "အပူချိန်အတိအကျကို မပူပန်မီ တူညီသောလက်ဖက်ကို ပိုက်ရေနှင့် ဘူးရေဖြင့် ဘေးချင်းယှဉ်၍ ဖျော်ပါ။ မည်သည်က အနံ့ ပိုကြည်လင်သည်မှာ ပုံမှန်အားဖြင့် ချက်ချင်း ပေါ်လွင်သည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Hard water maakt het aroma dof",
+     "p": "Hard water, rijk aan calcium en magnesium, kan het theearoma dof maken, het aftreksel troebel maken of sediment achterlaten. Gedestilleerd water met bijna geen mineralen kan vlak smaken, dus matig zacht water is een veilige middenweg. Als uw kraanwater hard is, is een vergelijking met gefilterd water of flessenwater de snelste test."
+    },
+    {
+     "h": "Chloorgeur verwijderen",
+     "p": "Chloor in kraanwater maskeert het theearoma. Water ongeveer 30 minuten laten staan, of het eenvoudigweg aan de kook brengen, verwijdert het grootste deel ervan. Een filterkan werkt ook goed."
+    },
+    {
+     "h": "Water opnieuw koken",
+     "p": "Water lang of herhaaldelijk koken vermindert de opgeloste zuurstof en concentreert de mineralen, waardoor thee zwaarder smaakt. Kook alleen wat u nodig hebt en begin met vers water in plaats van afgekoeld water opnieuw te koken, voor een helderder aroma."
+    },
+    {
+     "h": "Controleer het water vóór de temperatuur",
+     "p": "Zet, voordat u zich druk maakt over de exacte temperatuur, dezelfde thee naast elkaar met kraanwater en flessenwater. Welke het helderste aroma geeft, blijkt meestal meteen."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Twarda woda przytępia aromat",
+     "p": "Twarda woda, bogata w wapń i magnez, może przytępić aromat herbaty, zmętniać napar lub pozostawiać osad. Woda destylowana z niemal zerową zawartością minerałów może smakować płasko, więc umiarkowanie miękka woda jest bezpiecznym środkiem. Jeśli woda z kranu jest twarda, porównanie jej z wodą filtrowaną lub butelkowaną jest najszybszym testem."
+    },
+    {
+     "h": "Usuwanie zapachu chloru",
+     "p": "Chlor w wodzie z kranu maskuje aromat herbaty. Pozostawienie wody na około 30 minut lub po prostu doprowadzenie jej do wrzenia usuwa większość chloru. Dzbanek filtrujący również dobrze się sprawdza."
+    },
+    {
+     "h": "Ponowne gotowanie wody",
+     "p": "Długie lub wielokrotne gotowanie wody zmniejsza ilość rozpuszczonego tlenu i zagęszcza minerały, przez co herbata smakuje ciężej. Gotuj tylko tyle, ile potrzebujesz, i zaczynaj od świeżej wody zamiast ponownie gotować ostudzoną, dla wyraźniejszego aromatu."
+    },
+    {
+     "h": "Sprawdź wodę przed temperaturą",
+     "p": "Zanim zaczniesz martwić się dokładną temperaturą, zaparz tę samą herbatę obok siebie na wodzie z kranu i butelkowanej. To, która daje wyraźniejszy aromat, zwykle widać od razu."
+    }
+   ],
+   "pt": [
+    {
+     "h": "A água dura apaga o aroma",
+     "p": "A água dura, rica em cálcio e magnésio, pode apagar o aroma do chá, turvar a infusão ou deixar sedimento. A água destilada, quase sem minerais, pode ter sabor vazio, por isso a água moderadamente macia é um meio-termo seguro. Se a água da torneira for dura, compará-la com água filtrada ou mineral é o teste mais rápido."
+    },
+    {
+     "h": "Remover o cheiro de cloro",
+     "p": "O cloro da água da torneira mascara o aroma do chá. Deixar a água descansar por cerca de 30 minutos, ou simplesmente levá-la à fervura, remove grande parte dele. Um filtro de jarra também funciona bem."
+    },
+    {
+     "h": "Ferver a água de novo",
+     "p": "Ferver a água por muito tempo ou repetidamente reduz o oxigênio dissolvido e concentra os minerais, deixando o chá com sabor mais pesado. Ferva apenas o necessário e comece com água fresca, em vez de ferver de novo a água já esfriada, para obter um aroma mais limpo."
+    },
+    {
+     "h": "Verifique a água antes da temperatura",
+     "p": "Antes de se preocupar com a temperatura exata, prepare o mesmo chá lado a lado com água da torneira e água mineral. Qual delas dá um aroma mais limpo geralmente se percebe de imediato."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Жёсткая вода глушит аромат",
+     "p": "Жёсткая вода, богатая кальцием и магнием, может глушить аромат чая, делать настой мутным или оставлять осадок. Дистиллированная вода почти без минералов может казаться плоской, поэтому умеренно мягкая вода — безопасная середина. Если водопроводная вода у вас жёсткая, сравнить её с фильтрованной или бутилированной — самый быстрый тест."
+    },
+    {
+     "h": "Удаление запаха хлора",
+     "p": "Хлор в водопроводной воде маскирует аромат чая. Если дать воде постоять около 30 минут или просто довести её до кипения, большая часть хлора уходит. Фильтр-кувшин тоже хорошо работает."
+    },
+    {
+     "h": "Повторное кипячение воды",
+     "p": "Долгое или повторное кипячение воды уменьшает растворённый кислород и концентрирует минералы, отчего вкус чая становится тяжелее. Кипятите только нужное количество и начинайте со свежей воды, а не перекипячивайте остывшую, чтобы аромат был чище."
+    },
+    {
+     "h": "Проверьте воду раньше температуры",
+     "p": "Прежде чем беспокоиться о точной температуре, заварите один и тот же чай рядом на водопроводной и бутилированной воде. Какая даёт более чистый аромат, обычно видно сразу."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Hårt vatten dämpar aromen",
+     "p": "Hårt vatten, rikt på kalcium och magnesium, kan dämpa teets arom, grumla brygden eller lämna sediment. Destillerat vatten med nästan inga mineraler kan smaka platt, så måttligt mjukt vatten är en säker medelväg. Om ditt kranvatten är hårt är en jämförelse med filtrerat vatten eller flaskvatten det snabbaste testet."
+    },
+    {
+     "h": "Ta bort klorlukten",
+     "p": "Klor i kranvatten maskerar teets arom. Att låta vattnet stå i omkring 30 minuter, eller helt enkelt koka upp det, tar bort mycket av det. En filterkanna fungerar också bra."
+    },
+    {
+     "h": "Koka vattnet igen",
+     "p": "Att koka vatten länge eller upprepade gånger minskar det lösta syret och koncentrerar mineralerna, vilket får teet att smaka tyngre. Koka bara det du behöver och börja med färskt vatten i stället för att koka upp avsvalnat vatten, för en klarare arom."
+    },
+    {
+     "h": "Kontrollera vattnet före temperaturen",
+     "p": "Innan du oroar dig för exakt temperatur, brygg samma te sida vid sida med kranvatten och flaskvatten. Vilket som ger klarare arom brukar visa sig genast."
+    }
+   ],
+   "th": [
+    {
+     "h": "น้ำกระด้างทำให้กลิ่นหอมจางลง",
+     "p": "น้ำกระด้างซึ่งอุดมด้วยแคลเซียมและแมกนีเซียม อาจทำให้กลิ่นหอมของชาจางลง ทำให้น้ำชาขุ่น หรือทิ้งตะกอนไว้ น้ำกลั่นที่แทบไม่มีแร่ธาตุอาจมีรสแบน ดังนั้นน้ำอ่อนปานกลางจึงเป็นทางสายกลางที่ปลอดภัย หากน้ำประปาของคุณกระด้าง การเปรียบเทียบกับน้ำกรองหรือน้ำบรรจุขวดคือการทดสอบที่เร็วที่สุด"
+    },
+    {
+     "h": "การขจัดกลิ่นคลอรีน",
+     "p": "คลอรีนในน้ำประปาบดบังกลิ่นหอมของชา การพักน้ำไว้ประมาณ 30 นาที หรือเพียงต้มให้เดือด จะขจัดคลอรีนออกได้มาก เหยือกกรองน้ำก็ใช้ได้ดีเช่นกัน"
+    },
+    {
+     "h": "การต้มน้ำซ้ำ",
+     "p": "การต้มน้ำเป็นเวลานานหรือต้มซ้ำหลายครั้งทำให้ออกซิเจนที่ละลายอยู่ลดลงและแร่ธาตุเข้มข้นขึ้น ทำให้ชามีรสหนักขึ้น ต้มเฉพาะปริมาณที่ต้องการ และเริ่มด้วยน้ำใหม่แทนการต้มน้ำที่เย็นแล้วซ้ำ เพื่อกลิ่นหอมที่ใสสะอาดกว่า"
+    },
+    {
+     "h": "ตรวจน้ำก่อนอุณหภูมิ",
+     "p": "ก่อนจะกังวลเรื่องอุณหภูมิที่แม่นยำ ให้ชงชาเดียวกันเคียงข้างกันด้วยน้ำประปาและน้ำบรรจุขวด แบบใดให้กลิ่นหอมใสสะอาดกว่า มักเห็นได้ทันที"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Sert su aromayı donuklaştırır",
+     "p": "Kalsiyum ve magnezyum açısından zengin sert su, çayın aromasını donuklaştırabilir, demliği bulanıklaştırabilir veya tortu bırakabilir. Neredeyse hiç mineral içermeyen damıtılmış su yavan gelebilir; bu yüzden orta derecede yumuşak su güvenli bir orta yoldur. Musluk suyunuz sertse, onu filtrelenmiş veya şişelenmiş suyla karşılaştırmak en hızlı testtir."
+    },
+    {
+     "h": "Klor kokusunu gidermek",
+     "p": "Musluk suyundaki klor, çayın aromasını maskeler. Suyu yaklaşık 30 dakika bekletmek veya sadece kaynatmak bunun çoğunu giderir. Filtreli sürahi de iyi sonuç verir."
+    },
+    {
+     "h": "Suyu yeniden kaynatmak",
+     "p": "Suyu uzun süre veya tekrar tekrar kaynatmak, çözünmüş oksijeni azaltır ve mineralleri yoğunlaştırarak çayın tadını ağırlaştırır. Yalnızca ihtiyacınız kadarını kaynatın ve daha berrak bir aroma için soğumuş suyu yeniden kaynatmak yerine taze suyla başlayın."
+    },
+    {
+     "h": "Sıcaklıktan önce suyu kontrol edin",
+     "p": "Tam sıcaklıkla uğraşmadan önce aynı çayı musluk suyu ve şişelenmiş suyla yan yana demleyin. Hangisinin daha berrak aroma verdiği genellikle hemen belli olur."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Nước cứng làm nhạt hương thơm",
+     "p": "Nước cứng, giàu canxi và magiê, có thể làm nhạt hương trà, làm đục nước trà hoặc để lại cặn. Nước cất gần như không có khoáng chất có thể có vị nhạt, vì vậy nước mềm vừa phải là lựa chọn trung gian an toàn. Nếu nước máy của bạn cứng, so sánh nó với nước lọc hoặc nước đóng chai là cách thử nhanh nhất."
+    },
+    {
+     "h": "Khử mùi clo",
+     "p": "Clo trong nước máy che lấp hương trà. Để nước lắng khoảng 30 phút, hoặc đơn giản là đun sôi, sẽ loại bỏ phần lớn clo. Bình lọc nước cũng hiệu quả."
+    },
+    {
+     "h": "Đun lại nước",
+     "p": "Đun nước lâu hoặc đun đi đun lại làm giảm oxy hòa tan và cô đặc khoáng chất, khiến trà có vị nặng hơn. Chỉ đun lượng nước cần dùng, và bắt đầu bằng nước mới thay vì đun lại nước đã nguội để hương thơm trong trẻo hơn."
+    },
+    {
+     "h": "Kiểm tra nước trước nhiệt độ",
+     "p": "Trước khi bận tâm về nhiệt độ chính xác, hãy pha cùng một loại trà cạnh nhau bằng nước máy và nước đóng chai. Loại nào cho hương thơm trong trẻo hơn thường sẽ thấy ngay."
     }
    ],
    "zh-CN": [
@@ -9877,18 +10273,116 @@ window.TEAFaiCulture = [
    "green-sejak"
   ],
   "summary": {
+   "ar": "قد تصبح الأوراق نفسها باهتة النكهة أو عكرة تبعاً للماء. شرح لعسر الماء والكلور وإعادة غلي الماء المغلي.",
+   "da": "Det samme blad kan blive mat eller grumset alt efter vandet. Hårdhed, klor og genopkogning af vand, forklaret.",
+   "de": "Dasselbe Blatt kann je nach Wasser stumpf oder trüb werden. Wasserhärte, Chlor und das Wiederaufkochen von Wasser, erklärt.",
    "en": "The same leaf can turn dull or cloudy depending on water. Hardness, chlorine, and reheating boiled water, explained.",
+   "es": "La misma hoja puede volverse apagada o turbia según el agua. Dureza, cloro y agua rehervida, explicados.",
+   "fi": "Sama lehti voi muuttua veden mukaan latteaksi tai sameaksi. Kovuus, kloori ja kiehuneen veden uudelleen keittäminen selitettyinä.",
+   "fr": "La même feuille peut devenir fade ou trouble selon l'eau. Dureté, chlore et eau rebouillie, expliqués.",
+   "hi": "एक ही पत्ती पानी के अनुसार फीकी या धुंधली हो सकती है। कठोरता, क्लोरीन और उबले पानी को फिर उबालने के प्रभाव की व्याख्या।",
+   "ind": "Daun yang sama dapat menjadi hambar atau keruh bergantung pada air. Kesadahan, klorin, dan merebus ulang air yang telah mendidih, dijelaskan.",
+   "it": "La stessa foglia può diventare spenta o torbida a seconda dell'acqua. Durezza, cloro e ribollitura dell'acqua, spiegati.",
+   "ja": "同じ茶葉でも水によって香りが鈍くなったり、濁ったりします。硬度、塩素、沸かし直しの影響を解説します。",
+   "km": "ស្លឹកតែដដែលអាចប្រែជាសាប ឬល្អក់ អាស្រ័យលើទឹក។ ពន្យល់អំពីភាពរឹងរបស់ទឹក ក្លរ និងការដាំទឹកឡើងវិញ។",
    "ko": "같은 잎도 물에 따라 향이 둔해지거나 탁해집니다. 경도, 염소, 끓인 물 재가열까지 물 고르는 법을 정리했습니다.",
+   "mn": "Ижил навч усаас шалтгаалан бүдэг эсвэл булингартай болж болно. Усны хатуулаг, хлор, буцалгасан усыг дахин буцалгах тухай тайлбар.",
+   "ms": "Daun yang sama boleh menjadi hambar atau keruh bergantung pada air. Kekerasan, klorin dan merebus semula air yang telah mendidih, diterangkan.",
+   "my": "တူညီသော အရွက်ပင် ရေအပေါ်မူတည်၍ အနံ့မှိန်ခြင်း သို့မဟုတ် နောက်ကျိခြင်း ဖြစ်နိုင်သည်။ ရေမာမှု၊ ကလိုရင်းနှင့် ကျိုပြီးသားရေကို ထပ်ကျိုခြင်းတို့ကို ရှင်းပြထားသည်။",
+   "nl": "Hetzelfde blad kan door het water dof of troebel worden. Hardheid, chloor en opnieuw koken van water uitgelegd.",
+   "pl": "Ten sam liść może stać się mdły lub mętny w zależności od wody. Twardość, chlor i ponowne gotowanie wody wyjaśnione.",
+   "pt": "A mesma folha pode ficar sem graça ou turva conforme a água. Dureza, cloro e o reaquecimento da água fervida, explicados.",
+   "ru": "Один и тот же лист может стать тусклым или мутным в зависимости от воды. Жёсткость, хлор и повторное кипячение воды.",
+   "sv": "Samma blad kan bli matt eller grumligt beroende på vattnet. Hårdhet, klor och återkokning av vatten, förklarat.",
+   "th": "ใบชาเดียวกันอาจจืดชืดหรือขุ่นได้ขึ้นอยู่กับน้ำ อธิบายความกระด้าง คลอรีน และการต้มน้ำที่เดือดแล้วซ้ำ",
+   "tur": "Aynı yaprak, suya bağlı olarak donuklaşabilir veya bulanıklaşabilir. Sertlik, klor ve kaynamış suyu yeniden kaynatma anlatılıyor.",
+   "vi": "Cùng một lá trà có thể trở nên nhạt hương hoặc đục tùy theo nước. Giải thích về độ cứng, clo và việc đun lại nước đã sôi.",
    "zh-CN": "同一片叶子，依水不同香气会变钝或汤色浑浊。从硬度、氯到煮开的水再加热，整理选水的方法。"
   },
   "title": {
+   "ar": "الماء يحدّد الطعم — العسر والكلور",
+   "da": "Vandet afgør smagen — hårdhed og klor",
+   "de": "Wasser entscheidet über den Geschmack — Härte und Chlor",
    "en": "Water Decides the Taste — Hardness and Chlorine",
+   "es": "El agua decide el sabor — dureza y cloro",
+   "fi": "Vesi ratkaisee maun — kovuus ja kloori",
+   "fr": "L'eau décide du goût — dureté et chlore",
+   "hi": "पानी स्वाद तय करता है — कठोरता और क्लोरीन",
+   "ind": "Air Menentukan Rasa — Kesadahan dan Klorin",
+   "it": "È l'acqua a decidere il gusto — Durezza e cloro",
+   "ja": "水が味を決める ― 硬度と塩素",
+   "km": "ទឹកកំណត់រសជាតិ — ភាពរឹង និងក្លរ",
    "ko": "물이 차 맛을 정한다 — 경도와 염소",
+   "mn": "Ус амтыг шийднэ — хатуулаг ба хлор",
+   "ms": "Air Menentukan Rasa — Kekerasan dan Klorin",
+   "my": "ရေက အရသာကို ဆုံးဖြတ်သည် — ရေမာမှုနှင့် ကလိုရင်း",
+   "nl": "Water bepaalt de smaak — hardheid en chloor",
+   "pl": "Woda decyduje o smaku — twardość i chlor",
+   "pt": "A água decide o sabor — dureza e cloro",
+   "ru": "Вода определяет вкус — жёсткость и хлор",
+   "sv": "Vattnet avgör smaken — hårdhet och klor",
+   "th": "น้ำกำหนดรสชาติ — ความกระด้างและคลอรีน",
+   "tur": "Tadı Su Belirler — Sertlik ve Klor",
+   "vi": "Nước quyết định hương vị — Độ cứng và clo",
    "zh-CN": "水决定茶味 — 硬度与氯"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "لا توجد درجة رسمية",
+     "p": "ليس في اليابان نظام رسمي لتصنيف الماتشا. فمسميات مثل درجة الاحتفالات والفاخرة ودرجة الطهي هي تسميات تسويقية من البائعين، وتتفاوت الجودة كثيراً تحت التسمية نفسها. المنشأ والصنف ووقت الحصاد وطريقة الطحن تخبرك أكثر."
+    },
+    {
+     "h": "التظليل يبني الأومامي",
+     "p": "التينتشا، وهي المادة الخام للماتشا، تُزرع في الظل نحو 20 يوماً قبل الحصاد. حجب الضوء يرفع الكلوروفيل والأحماض الأمينية، فيمنح لوناً أخضر عميقاً وطعماً غنياً مستساغاً. وكلما طال التظليل مال اللون إلى العمق وقلّت المرارة."
+    },
+    {
+     "h": "الطحن بالحجر واللون",
+     "p": "الطحن التقليدي بالحجر يولّد حرارة قليلة ويحافظ على الرائحة، لكنه بطيء. الماتشا الجيدة خضراء زاهية وحلوة الرائحة؛ أما المسحوق القديم أو الأقل جودة فيميل إلى الاصفرار والمرارة. بعد الفتح، احفظها في الثلاجة وأنهِها خلال شهر أو شهرين."
+    },
+    {
+     "h": "اختر الدرجة بحسب الاستعمال",
+     "p": "للخفق وشربها كما هي، اختر لوناً زاهياً ورائحة رقيقة. وللّاتيه والخبز يكفي مسحوق متوسط المستوى، لأن الحليب والسكر يغطيان المرارة. استخدام ماتشا غالية في اللاتيه غالباً ما يُهدر رقّتها."
+    }
+   ],
+   "da": [
+    {
+     "h": "Der findes ingen officiel grad",
+     "p": "Japan har intet officielt system til gradering af matcha. Ceremonial, premium og culinary er marketingetiketter fra sælgere, og kvaliteten varierer meget under den samme etiket. Oprindelse, sort, høsttid og formalingsmetode siger mere."
+    },
+    {
+     "h": "Skygning opbygger umami",
+     "p": "Tencha, råmaterialet til matcha, dyrkes i skygge i omtrent 20 dage før høst. At blokere lyset øger klorofyl og aminosyrer og giver dybgrøn farve og fyldig, salt smag. Længere skygning tenderer mod dybere farve og mindre bitterhed."
+    },
+    {
+     "h": "Stenformaling og farve",
+     "p": "Traditionel stenformaling udvikler lidt varme og bevarer aromaen, men den er langsom. God matcha er levende grøn og dufter sødt; gammelt eller ringere pulver bliver gulligt og bittert. Efter åbning, opbevar i køleskab og brug inden for en måned eller to."
+    },
+    {
+     "h": "Tilpas graden til brugen",
+     "p": "Til at piske og drikke ren, vælg levende farve og fin aroma. Til latte og bagning er et pulver på mellemniveau nok, fordi mælk og sukker dækker bitterheden. At bruge dyr matcha i en latte spilder ofte dens finhed."
+    }
+   ],
+   "de": [
+    {
+     "h": "Es gibt keine offizielle Qualitätsstufe",
+     "p": "Japan hat kein offizielles System zur Einstufung von Matcha. Ceremonial, Premium und Culinary sind Marketingbezeichnungen der Verkäufer, und die Qualität variiert unter derselben Bezeichnung stark. Herkunft, Sorte, Erntezeit und Mahlverfahren sagen mehr aus."
+    },
+    {
+     "h": "Beschattung baut Umami auf",
+     "p": "Tencha, der Rohstoff für Matcha, wird etwa 20 Tage vor der Ernte im Schatten angebaut. Das Blockieren des Lichts erhöht Chlorophyll und Aminosäuren und gibt eine tiefgrüne Farbe und einen herzhaften Geschmack. Längere Beschattung bedeutet in der Regel tiefere Farbe und weniger Bitterkeit."
+    },
+    {
+     "h": "Steinmahlung und Farbe",
+     "p": "Traditionelle Steinmahlung erzeugt wenig Hitze und bewahrt das Aroma, ist aber langsam. Guter Matcha ist leuchtend grün und riecht süßlich; altes oder minderwertiges Pulver wird gelblich und bitter. Bewahren Sie ihn nach dem Öffnen im Kühlschrank auf und verbrauchen Sie ihn innerhalb von ein bis zwei Monaten."
+    },
+    {
+     "h": "Die Stufe an die Verwendung anpassen",
+     "p": "Zum Aufschlagen und puren Trinken wählen Sie leuchtende Farbe und feines Aroma. Für Lattes und Gebäck genügt ein mittleres Pulver, weil Milch und Zucker die Bitterkeit überdecken. Teuren Matcha in einem Latte zu verwenden, verschwendet oft seine Feinheit."
+    }
+   ],
    "en": [
     {
      "h": "There is no official grade",
@@ -9907,6 +10401,150 @@ window.TEAFaiCulture = [
      "p": "For whisking straight, choose vivid color and fine aroma. For lattes and baking, a mid-level powder is enough because milk and sugar cover bitterness. Using expensive matcha in a latte often wastes its delicacy."
     }
    ],
+   "es": [
+    {
+     "h": "No existe un grado oficial",
+     "p": "Japón no tiene un sistema oficial de clasificación del matcha. Ceremonial, premium y culinario son etiquetas comerciales de los vendedores, y la calidad varía mucho bajo la misma etiqueta. El origen, el cultivar, el momento de cosecha y el método de molienda dicen más."
+    },
+    {
+     "h": "El sombreado crea el umami",
+     "p": "El tencha, materia prima del matcha, se cultiva a la sombra unos 20 días antes de la cosecha. Bloquear la luz eleva la clorofila y los aminoácidos, dando un color verde profundo y un sabor sabroso. Un sombreado más largo tiende a un color más profundo y menos amargor."
+    },
+    {
+     "h": "Molienda en piedra y color",
+     "p": "La molienda tradicional en piedra genera poco calor y preserva el aroma, pero es lenta. El buen matcha es de un verde vivo y huele dulce; el polvo viejo o de menor calidad se amarillea y amarga. Tras abrirlo, refrigérelo y termínelo en uno o dos meses."
+    },
+    {
+     "h": "Ajuste el grado al uso",
+     "p": "Para batirlo y beberlo solo, elija color vivo y aroma fino. Para lattes y repostería basta un polvo de nivel medio, porque la leche y el azúcar cubren el amargor. Usar matcha caro en un latte a menudo desperdicia su delicadeza."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Virallista luokkaa ei ole",
+     "p": "Japanissa ei ole virallista matchan luokitusjärjestelmää. Seremoniallinen, premium ja kulinaarinen ovat myyjien markkinointinimikkeitä, ja laatu vaihtelee suuresti saman nimikkeen alla. Alkuperä, lajike, sadonkorjuuaika ja jauhatusmenetelmä kertovat enemmän."
+    },
+    {
+     "h": "Varjostus rakentaa umamin",
+     "p": "Tencha, matchan raaka-aine, kasvatetaan varjossa noin 20 päivää ennen sadonkorjuuta. Valon estäminen lisää klorofylliä ja aminohappoja, mikä antaa syvän vihreän värin ja suolaisen maun. Pidempi varjostus tarkoittaa yleensä syvemmän värin ja vähemmän karvautta."
+    },
+    {
+     "h": "Kivijauhatus ja väri",
+     "p": "Perinteinen kivijauhatus tuottaa vähän lämpöä ja säilyttää aromin, mutta se on hidasta. Hyvä matcha on elävästi vihreää ja makeantuoksuista; vanha tai heikompilaatuinen jauhe muuttuu kellertäväksi ja karvaaksi. Avaamisen jälkeen säilytä se jääkaapissa ja käytä kuukauden tai kahden kuluessa."
+    },
+    {
+     "h": "Sovita luokka käyttöön",
+     "p": "Pelkkään vatkaamiseen valitse elävä väri ja hieno aromi. Latteihin ja leivontaan keskitason jauhe riittää, koska maito ja sokeri peittävät karvauden. Kalliin matchan käyttäminen latessa tuhlaa usein sen hienostuneisuuden."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Il n'existe pas de grade officiel",
+     "p": "Le Japon n'a pas de système officiel de classement du matcha. Cérémonial, premium et culinaire sont des étiquettes marketing des vendeurs, et la qualité varie beaucoup sous la même étiquette. L'origine, le cultivar, le moment de la récolte et la méthode de mouture en disent davantage."
+    },
+    {
+     "h": "L'ombrage construit l'umami",
+     "p": "Le tencha, matière première du matcha, est cultivé à l'ombre pendant environ 20 jours avant la récolte. Bloquer la lumière augmente la chlorophylle et les acides aminés, donnant une couleur vert profond et un goût savoureux. Un ombrage plus long tend vers une couleur plus profonde et moins d'amertume."
+    },
+    {
+     "h": "Mouture sur pierre et couleur",
+     "p": "La mouture traditionnelle sur pierre génère peu de chaleur et préserve l'arôme, mais elle est lente. Un bon matcha est d'un vert vif et sent bon le sucré ; une poudre ancienne ou de moindre qualité jaunit et devient amère. Après ouverture, conservez-le au réfrigérateur et terminez-le en un mois ou deux."
+    },
+    {
+     "h": "Adapter le grade à l'usage",
+     "p": "Pour le fouetter et le boire nature, choisissez une couleur vive et un arôme fin. Pour les lattes et la pâtisserie, une poudre de niveau moyen suffit, car le lait et le sucre couvrent l'amertume. Utiliser un matcha coûteux dans un latte gaspille souvent sa délicatesse."
+    }
+   ],
+   "hi": [
+    {
+     "h": "कोई आधिकारिक ग्रेड नहीं है",
+     "p": "जापान में माचा की कोई आधिकारिक ग्रेडिंग प्रणाली नहीं है। सेरेमोनियल, प्रीमियम और कुलिनरी विक्रेताओं के विपणन लेबल हैं, और एक ही लेबल के अंतर्गत गुणवत्ता में बहुत अंतर होता है। मूल स्थान, किस्म, कटाई का समय और पीसने की विधि आपको अधिक बताते हैं।"
+    },
+    {
+     "h": "छाया उमामी बनाती है",
+     "p": "माचा का कच्चा माल तेंचा कटाई से पहले लगभग 20 दिनों तक छाया में उगाया जाता है। प्रकाश रोकने से क्लोरोफ़िल और अमीनो एसिड बढ़ते हैं, जिससे गहरा हरा रंग और नमकीन-सा स्वाद मिलता है। अधिक समय तक छाया में रखने से आमतौर पर रंग गहरा और कड़वाहट कम होती है।"
+    },
+    {
+     "h": "पत्थर की चक्की में पीसना और रंग",
+     "p": "पारंपरिक पत्थर की चक्की में पीसने से कम गर्मी पैदा होती है और सुगंध बनी रहती है, लेकिन यह धीमी प्रक्रिया है। अच्छा माचा चमकीला हरा और मीठी सुगंध वाला होता है; पुराना या निम्न गुणवत्ता वाला पाउडर पीला-सा और कड़वा हो जाता है। खोलने के बाद इसे फ्रिज में रखें और एक-दो महीने के भीतर समाप्त करें।"
+    },
+    {
+     "h": "ग्रेड को उपयोग से मिलाएँ",
+     "p": "सीधे फेंटकर पीने के लिए चमकीला रंग और महीन सुगंध चुनें। लाटे और बेकिंग के लिए मध्यम स्तर का पाउडर पर्याप्त है, क्योंकि दूध और चीनी कड़वाहट को ढक देते हैं। लाटे में महँगे माचा का उपयोग अक्सर उसकी नाज़ुकता को व्यर्थ कर देता है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Tidak ada grade resmi",
+     "p": "Jepang tidak memiliki sistem pemeringkatan matcha resmi. Ceremonial, premium, dan culinary adalah label pemasaran dari penjual, dan kualitasnya sangat bervariasi di bawah label yang sama. Asal, kultivar, waktu panen, dan metode penggilingan memberi tahu Anda lebih banyak."
+    },
+    {
+     "h": "Penaungan membangun umami",
+     "p": "Tencha, bahan baku matcha, ditanam dalam naungan selama kira-kira 20 hari sebelum panen. Menghalangi cahaya meningkatkan klorofil dan asam amino, memberikan warna hijau tua dan rasa gurih. Penaungan yang lebih lama cenderung berarti warna lebih tua dan kurang pahit."
+    },
+    {
+     "h": "Penggilingan batu dan warna",
+     "p": "Penggilingan batu tradisional menghasilkan sedikit panas dan menjaga aroma, tetapi lambat. Matcha yang baik berwarna hijau cerah dan beraroma manis; bubuk lama atau berkualitas lebih rendah menjadi kekuningan dan pahit. Setelah dibuka, simpan di lemari es dan habiskan dalam satu atau dua bulan."
+    },
+    {
+     "h": "Sesuaikan grade dengan penggunaan",
+     "p": "Untuk dikocok begitu saja, pilih warna cerah dan aroma halus. Untuk latte dan kue, bubuk tingkat menengah sudah cukup karena susu dan gula menutupi kepahitan. Menggunakan matcha mahal dalam latte sering membuang kehalusannya."
+    }
+   ],
+   "it": [
+    {
+     "h": "Non esiste un grado ufficiale",
+     "p": "Il Giappone non ha un sistema ufficiale di classificazione del matcha. Ceremonial, premium e culinary sono etichette di marketing dei venditori, e la qualità varia molto sotto la stessa etichetta. Origine, cultivar, periodo di raccolta e metodo di macinazione dicono di più."
+    },
+    {
+     "h": "L'ombreggiatura crea l'umami",
+     "p": "Il tencha, la materia prima del matcha, è coltivato in ombra per circa 20 giorni prima della raccolta. Bloccare la luce aumenta clorofilla e aminoacidi, dando un verde profondo e un sapore saporito. Un'ombreggiatura più lunga tende a significare colore più profondo e meno amarezza."
+    },
+    {
+     "h": "Macinazione a pietra e colore",
+     "p": "La tradizionale macinazione a pietra genera poco calore e preserva l'aroma, ma è lenta. Un buon matcha è verde vivace e profuma di dolce; la polvere vecchia o di qualità inferiore diventa giallastra e amara. Dopo l'apertura, conservatelo in frigorifero e finitelo entro un mese o due."
+    },
+    {
+     "h": "Adattare il grado all'uso",
+     "p": "Per montarlo da solo, scegliete colore vivace e aroma fine. Per latte e pasticceria, una polvere di livello medio è sufficiente perché latte e zucchero coprono l'amarezza. Usare matcha costoso in un latte spesso ne spreca la delicatezza."
+    }
+   ],
+   "ja": [
+    {
+     "h": "公式な等級はない",
+     "p": "日本には抹茶の公式な等級制度がありません。セレモニアル、プレミアム、カリナリーは販売者によるマーケティング上の表示であり、同じ表示でも品質には大きな差があります。産地、品種、収穫時期、挽き方のほうが多くのことを教えてくれます。"
+    },
+    {
+     "h": "被覆が旨味を育てる",
+     "p": "抹茶の原料である碾茶は、収穫前のおよそ20日間、被覆栽培されます。光を遮ることでクロロフィルとアミノ酸が増え、深い緑色と旨味のある味わいが生まれます。被覆期間が長いほど、色は濃く、苦みは少なくなる傾向があります。"
+    },
+    {
+     "h": "石臼挽きと色",
+     "p": "伝統的な石臼挽きは発熱が少なく香りを保ちますが、時間がかかります。良い抹茶は鮮やかな緑色で甘い香りがし、古いものや品質の低い粉は黄みがかって苦くなります。開封後は冷蔵し、1〜2か月以内に使い切りましょう。"
+    },
+    {
+     "h": "用途に等級を合わせる",
+     "p": "そのまま点てる場合は、鮮やかな色と繊細な香りのものを選びましょう。ラテや製菓には、牛乳や砂糖が苦みを覆うため、中程度の粉で十分です。高価な抹茶をラテに使うと、その繊細さが無駄になることがよくあります。"
+    }
+   ],
+   "km": [
+    {
+     "h": "គ្មានថ្នាក់ផ្លូវការទេ",
+     "p": "ប្រទេសជប៉ុនគ្មានប្រព័ន្ធចាត់ថ្នាក់ម៉ាតឆាជាផ្លូវការទេ។ ពាក្យសម្រាប់ពិធីតែ លំដាប់ខ្ពស់ និងសម្រាប់ធ្វើម្ហូប គឺជាស្លាកទីផ្សាររបស់អ្នកលក់ ហើយគុណភាពខុសគ្នាច្រើនក្រោមស្លាកតែមួយ។ ប្រភពដើម ពូជ ពេលប្រមូលផល និងវិធីកិន ប្រាប់យើងបានច្រើនជាង។"
+    },
+    {
+     "h": "ការបាំងម្លប់បង្កើតរសជាតិអ៊ូម៉ាមី",
+     "p": "តែនឆា ដែលជាវត្ថុធាតុដើមសម្រាប់ធ្វើម៉ាតឆា ត្រូវបានដាំក្រោមម្លប់ប្រហែល 20 ថ្ងៃមុនប្រមូលផល។ ការបាំងពន្លឺបង្កើនក្លរ៉ូហ្វីល និងអាស៊ីតអាមីណូ ផ្តល់ពណ៌បៃតងជ្រៅ និងរសជាតិឆ្ងាញ់។ ការបាំងម្លប់យូរជាងជាធម្មតាមានន័យថាពណ៌កាន់តែជ្រៅ និងភាពល្វីងកាន់តែតិច។"
+    },
+    {
+     "h": "ការកិនដោយថ្ម និងពណ៌",
+     "p": "ការកិនដោយថ្មតាមបែបប្រពៃណីបង្កើតកំដៅតិច និងរក្សាក្លិនបានល្អ ប៉ុន្តែយឺត។ ម៉ាតឆាល្អមានពណ៌បៃតងស្រស់ និងក្លិនផ្អែម ចំណែកម្សៅចាស់ ឬគុណភាពទាបនឹងប្រែជាលឿង និងល្វីង។ ក្រោយបើកប្រើ ចូរទុកក្នុងទូទឹកកក ហើយប្រើឱ្យអស់ក្នុងរយៈពេលមួយទៅពីរខែ។"
+    },
+    {
+     "h": "ជ្រើសរើសថ្នាក់ឱ្យសមនឹងការប្រើប្រាស់",
+     "p": "សម្រាប់វាយជាមួយទឹកផឹកផ្ទាល់ ចូរជ្រើសរើសពណ៌ស្រស់ និងក្លិនល្អិត។ សម្រាប់ឡាតេ និងការដុតនំ ម្សៅកម្រិតមធ្យមគឺគ្រប់គ្រាន់ ព្រោះទឹកដោះគោ និងស្ករបាំងភាពល្វីង។ ការប្រើម៉ាតឆាថ្លៃក្នុងឡាតេ ជារឿយៗខ្ជះខ្ជាយភាពល្អិតរបស់វា។"
+    }
+   ],
    "ko": [
     {
      "h": "공식 등급은 없다",
@@ -9923,6 +10561,204 @@ window.TEAFaiCulture = [
     {
      "h": "용도에 맞게 고르기",
      "p": "그대로 개어 마실 말차는 색과 향이 좋은 것을, 라테나 베이킹용은 쓴맛이 있어도 우유·설탕에 묻히는 중간 등급이면 충분합니다. 비싼 말차를 라테에 쓰면 향의 섬세함이 가려져 아까운 경우가 많습니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Албан ёсны зэрэг байхгүй",
+     "p": "Японд матчаг албан ёсоор зэрэглэх систем байхгүй. Ёслолын, дээд зэрэг, хоолны гэсэн нь худалдагчийн маркетингийн шошго бөгөөд ижил шошгон дор чанар ихээхэн ялгаатай байдаг. Гарал үүсэл, сорт, хураалтын хугацаа, нунтаглах арга илүү ихийг хэлж өгдөг."
+    },
+    {
+     "h": "Сүүдэрлэх нь умами үүсгэдэг",
+     "p": "Матчагийн түүхий эд болох тэнчаг хураахаас өмнө ойролцоогоор 20 хоног сүүдэрт ургуулдаг. Гэрлийг хаах нь хлорофилл, амин хүчлийг нэмэгдүүлж, гүн ногоон өнгө, тааламжтай амтыг өгдөг. Илүү удаан сүүдэрлэх нь ихэвчлэн илүү гүн өнгө, бага гашуун гэсэн үг юм."
+    },
+    {
+     "h": "Чулуугаар нунтаглах ба өнгө",
+     "p": "Уламжлалт чулуугаар нунтаглах нь дулаан бага үүсгэж үнэртийг хадгалдаг ч удаан байдаг. Сайн матча тод ногоон, чихэрлэг үнэртэй байдаг; хуучин эсвэл чанар муутай нунтаг шарлаж гашуун болдог. Нээсний дараа хөргөгчинд хадгалж, нэгээс хоёр сарын дотор дуусга."
+    },
+    {
+     "h": "Зэргийг хэрэглээнд тааруулах",
+     "p": "Шууд хутгаж уухад тод өнгө, нарийн үнэртийг сонго. Латте, жигнэмэгт сүү, сахар гашууныг дардаг тул дунд зэргийн нунтаг хангалттай. Үнэтэй матчаг латтед хэрэглэх нь ихэвчлэн түүний нарийн чанарыг дэмий үрж байдаг."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Tiada gred rasmi",
+     "p": "Jepun tiada sistem penggredan matcha rasmi. Ceremonial, premium dan culinary ialah label pemasaran daripada penjual, dan kualitinya sangat berbeza di bawah label yang sama. Asal, kultivar, masa penuaian dan kaedah pengisaran memberitahu anda lebih banyak."
+    },
+    {
+     "h": "Peneduhan membina umami",
+     "p": "Tencha, bahan mentah untuk matcha, ditanam di bawah teduhan selama kira-kira 20 hari sebelum penuaian. Menghalang cahaya meningkatkan klorofil dan asid amino, memberikan warna hijau tua dan rasa yang gurih. Peneduhan yang lebih lama cenderung bermakna warna lebih tua dan kurang pahit."
+    },
+    {
+     "h": "Pengisaran batu dan warna",
+     "p": "Pengisaran batu tradisional menghasilkan sedikit haba dan memelihara aroma, tetapi ia perlahan. Matcha yang baik berwarna hijau terang dan berbau manis; serbuk lama atau berkualiti rendah menjadi kekuningan dan pahit. Selepas dibuka, simpan di dalam peti sejuk dan habiskan dalam masa sebulan atau dua."
+    },
+    {
+     "h": "Sesuaikan gred dengan penggunaan",
+     "p": "Untuk dikocok begitu sahaja, pilih warna yang terang dan aroma yang halus. Untuk latte dan pembakaran, serbuk peringkat pertengahan sudah mencukupi kerana susu dan gula menutupi kepahitan. Menggunakan matcha yang mahal dalam latte selalunya membazirkan kehalusannya."
+    }
+   ],
+   "my": [
+    {
+     "h": "တရားဝင် အဆင့် မရှိပါ",
+     "p": "ဂျပန်တွင် မာချာအတွက် တရားဝင် အဆင့်သတ်မှတ်စနစ် မရှိပါ။ Ceremonial၊ premium နှင့် culinary တို့သည် ရောင်းချသူများ၏ စျေးကွက်ရှာဖွေရေး အမည်များဖြစ်ပြီး တူညီသော အမည်အောက်တွင်ပင် အရည်အသွေး အလွန်ကွာခြားသည်။ မူလဒေသ၊ မျိုးစိတ်၊ ခူးဆွတ်ချိန်နှင့် ကြိတ်သည့်နည်းလမ်းတို့က ပို၍ ပြောပြနိုင်သည်။"
+    },
+    {
+     "h": "အရိပ်ပေးခြင်းက umami ကို တည်ဆောက်သည်",
+     "p": "မာချာ၏ ကုန်ကြမ်းဖြစ်သော tencha ကို ခူးဆွတ်မီ 20 ရက်ခန့် အရိပ်တွင် စိုက်ပျိုးသည်။ အလင်းကို ပိတ်ဆို့ခြင်းသည် ကလိုရိုဖီးလ်နှင့် အမိုင်နိုအက်ဆစ်များကို တိုးစေပြီး နက်စိမ်းသောအရောင်နှင့် အရသာပြည့်ဝမှုကို ပေးသည်။ အရိပ်ကြာရှည်လေလေ အရောင် ပိုနက်ပြီး ခါးသက်မှု နည်းလေလေ ဖြစ်သည်။"
+    },
+    {
+     "h": "ကျောက်ကြိတ်ခြင်းနှင့် အရောင်",
+     "p": "ရိုးရာ ကျောက်ကြိတ်ခြင်းသည် အပူနည်းနည်းသာ ထုတ်ပြီး အနံ့ကို ထိန်းသိမ်းသော်လည်း နှေးကွေးသည်။ ကောင်းသော မာချာသည် တောက်ပစိမ်းပြီး ချိုသောအနံ့ ရှိသည်။ ဟောင်းသော သို့မဟုတ် အရည်အသွေးနိမ့်သော အမှုန့်သည် ဝါကြန့်ကြန့်ဖြစ်ပြီး ခါးလာသည်။ ဖွင့်ပြီးနောက် ရေခဲသေတ္တာတွင် သိမ်းပြီး တစ်လ သို့မဟုတ် နှစ်လအတွင်း ကုန်အောင် သုံးပါ။"
+    },
+    {
+     "h": "အဆင့်ကို အသုံးပြုမှုနှင့် ကိုက်ညီစေပါ",
+     "p": "သက်သက် မွှေ၍သောက်ရန်အတွက် တောက်ပသောအရောင်နှင့် နူးညံ့သောအနံ့ကို ရွေးပါ။ Latte နှင့် မုန့်ဖုတ်ခြင်းအတွက် အလယ်အလတ်အဆင့် အမှုန့်ပင် လုံလောက်သည်၊ အကြောင်းမှာ နို့နှင့် သကြားက ခါးသက်မှုကို ဖုံးကွယ်ပေးသောကြောင့်ဖြစ်သည်။ စျေးကြီးသော မာချာကို latte တွင် သုံးခြင်းသည် ၎င်း၏ နူးညံ့မှုကို မကြာခဏ အလဟဿ ဖြစ်စေသည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Er is geen officiële kwaliteit",
+     "p": "Japan heeft geen officieel kwaliteitssysteem voor matcha. Ceremonieel, premium en culinair zijn marketinglabels van verkopers, en de kwaliteit varieert sterk onder hetzelfde label. Herkomst, cultivar, oogsttijd en maalmethode zeggen u meer."
+    },
+    {
+     "h": "Beschaduwing bouwt umami op",
+     "p": "Tencha, de grondstof voor matcha, wordt ongeveer 20 dagen vóór de oogst in de schaduw geteeld. Het blokkeren van licht verhoogt het chlorofyl en de aminozuren, wat een diepgroene kleur en een hartige smaak geeft. Langere beschaduwing betekent doorgaans een diepere kleur en minder bitterheid."
+    },
+    {
+     "h": "Steenmalen en kleur",
+     "p": "Traditioneel steenmalen genereert weinig warmte en behoudt het aroma, maar het is langzaam. Goede matcha is levendig groen en zoet geurend; oud of minderwaardig poeder wordt gelig en bitter. Bewaar het na opening in de koelkast en gebruik het binnen een maand of twee op."
+    },
+    {
+     "h": "Stem de kwaliteit af op het gebruik",
+     "p": "Kies voor puur opkloppen een levendige kleur en een fijn aroma. Voor latte's en bakken volstaat een poeder van gemiddelde kwaliteit, omdat melk en suiker de bitterheid bedekken. Dure matcha in een latte gebruiken verspilt vaak de verfijning ervan."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Nie ma oficjalnej klasy",
+     "p": "Japonia nie ma oficjalnego systemu klasyfikacji matchy. Ceremonialna, premium i kulinarna to etykiety marketingowe sprzedawców, a jakość pod tą samą etykietą bardzo się różni. Pochodzenie, odmiana, czas zbioru i metoda mielenia mówią więcej."
+    },
+    {
+     "h": "Zacienianie buduje umami",
+     "p": "Tencha, surowiec matchy, jest uprawiana w cieniu przez około 20 dni przed zbiorem. Blokowanie światła zwiększa chlorofil i aminokwasy, dając głęboką zieleń i wytrawny smak. Dłuższe zacienianie zwykle oznacza głębszy kolor i mniejszą gorycz."
+    },
+    {
+     "h": "Mielenie kamienne i kolor",
+     "p": "Tradycyjne mielenie kamienne generuje mało ciepła i zachowuje aromat, ale jest powolne. Dobra matcha jest żywiołowo zielona i słodko pachnąca; stary lub gorszej jakości proszek staje się żółtawy i gorzki. Po otwarciu przechowuj ją w lodówce i zużyj w ciągu miesiąca lub dwóch."
+    },
+    {
+     "h": "Dopasuj klasę do zastosowania",
+     "p": "Do ubijania na czysto wybierz żywy kolor i delikatny aromat. Do latte i wypieków wystarczy proszek średniej klasy, ponieważ mleko i cukier zakrywają gorycz. Używanie drogiej matchy w latte często marnuje jej delikatność."
+    }
+   ],
+   "pt": [
+    {
+     "h": "Não existe classificação oficial",
+     "p": "O Japão não tem um sistema oficial de classificação do matcha. Cerimonial, premium e culinário são rótulos de marketing dos vendedores, e a qualidade varia muito sob o mesmo rótulo. Origem, cultivar, época de colheita e método de moagem dizem muito mais."
+    },
+    {
+     "h": "O sombreamento constrói o umami",
+     "p": "O tencha, matéria-prima do matcha, é cultivado à sombra por cerca de 20 dias antes da colheita. Bloquear a luz aumenta a clorofila e os aminoácidos, dando cor verde profunda e sabor salgado e encorpado. Em geral, quanto mais longo o sombreamento, mais profunda a cor e menor o amargor."
+    },
+    {
+     "h": "Moagem em pedra e cor",
+     "p": "A moagem tradicional em pedra gera pouco calor e preserva o aroma, mas é lenta. Um bom matcha é verde vibrante e tem cheiro adocicado; o pó velho ou de qualidade inferior fica amarelado e amargo. Depois de aberto, guarde na geladeira e consuma em um ou dois meses."
+    },
+    {
+     "h": "Combine a classificação com o uso",
+     "p": "Para bater e beber puro, escolha cor vibrante e aroma delicado. Para lattes e confeitaria, um pó intermediário é suficiente, porque o leite e o açúcar cobrem o amargor. Usar matcha caro em um latte muitas vezes desperdiça sua delicadeza."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Официального сорта нет",
+     "p": "В Японии нет официальной системы классификации матчи. Церемониальная, премиальная и кулинарная — маркетинговые обозначения продавцов, и качество под одной и той же надписью сильно различается. Происхождение, культивар, время сбора и способ помола говорят больше."
+    },
+    {
+     "h": "Затенение создаёт умами",
+     "p": "Тэнтя, сырьё для матчи, выращивают в тени примерно 20 дней перед сбором. Блокировка света повышает хлорофилл и аминокислоты, давая глубокий зелёный цвет и насыщенный вкус. Более долгое затенение обычно означает более глубокий цвет и меньше горечи."
+    },
+    {
+     "h": "Каменный помол и цвет",
+     "p": "Традиционный каменный помол даёт мало тепла и сохраняет аромат, но он медленный. Хорошая матча ярко-зелёная и сладко пахнет; старый или менее качественный порошок желтеет и горчит. После вскрытия храните её в холодильнике и используйте за месяц-два."
+    },
+    {
+     "h": "Подбирайте сорт под задачу",
+     "p": "Чтобы взбивать и пить в чистом виде, выбирайте яркий цвет и тонкий аромат. Для латте и выпечки достаточно порошка среднего уровня, потому что молоко и сахар перекрывают горечь. Использовать дорогую матчу в латте — часто значит растратить её тонкость."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Det finns ingen officiell grad",
+     "p": "Japan har inget officiellt system för gradering av matcha. Ceremonial, premium och culinary är marknadsföringsetiketter från säljare, och kvaliteten varierar kraftigt under samma etikett. Ursprung, sort, skördetid och malningsmetod säger mer."
+    },
+    {
+     "h": "Skuggning bygger umami",
+     "p": "Tencha, råvaran till matcha, odlas i skugga i ungefär 20 dagar före skörd. Att blockera ljuset höjer klorofyll och aminosyror, vilket ger djupgrön färg och smakrik, saltig smak. Längre skuggning tenderar att betyda djupare färg och mindre bitterhet."
+    },
+    {
+     "h": "Stenmalning och färg",
+     "p": "Traditionell stenmalning alstrar lite värme och bevarar aromen, men den är långsam. Bra matcha är livligt grön och doftar sött; gammalt eller sämre pulver blir gulaktigt och bittert. Efter öppning, förvara i kylskåp och använd inom en månad eller två."
+    },
+    {
+     "h": "Anpassa graden till användningen",
+     "p": "För att vispa och dricka rent, välj livlig färg och fin arom. För latte och bakning räcker ett pulver på mellannivå, eftersom mjölk och socker täcker bitterheten. Att använda dyr matcha i en latte slösar ofta bort dess finhet."
+    }
+   ],
+   "th": [
+    {
+     "h": "ไม่มีเกรดอย่างเป็นทางการ",
+     "p": "ญี่ปุ่นไม่มีระบบจัดเกรดมัทฉะอย่างเป็นทางการ เซเรโมเนียล พรีเมียม และคูลินารีเป็นฉลากการตลาดของผู้ขาย และคุณภาพแตกต่างกันมากภายใต้ฉลากเดียวกัน แหล่งกำเนิด สายพันธุ์ เวลาเก็บเกี่ยว และวิธีการโม่บอกคุณได้มากกว่า"
+    },
+    {
+     "h": "การพรางแสงสร้างอูมามิ",
+     "p": "เท็นฉะ ซึ่งเป็นวัตถุดิบของมัทฉะ ปลูกแบบพรางแสงประมาณ 20 วันก่อนเก็บเกี่ยว การบังแสงเพิ่มคลอโรฟิลล์และกรดอะมิโน ให้สีเขียวเข้มและรสกลมกล่อม การพรางแสงนานกว่ามักหมายถึงสีเข้มกว่าและความขมน้อยกว่า"
+    },
+    {
+     "h": "การโม่ด้วยหินและสี",
+     "p": "การโม่ด้วยหินแบบดั้งเดิมเกิดความร้อนน้อยและรักษากลิ่นหอมไว้ แต่ช้า มัทฉะที่ดีมีสีเขียวสดและกลิ่นหอมหวาน ผงเก่าหรือคุณภาพต่ำจะออกเหลืองและขม หลังเปิดแล้วให้แช่เย็นและใช้ให้หมดภายในหนึ่งถึงสองเดือน"
+    },
+    {
+     "h": "จับคู่เกรดกับการใช้งาน",
+     "p": "สำหรับการตีดื่มโดยตรง ให้เลือกสีสดและกลิ่นหอมละเอียด สำหรับลาเต้และการอบ ผงระดับกลางก็เพียงพอ เพราะนมและน้ำตาลกลบความขม การใช้มัทฉะราคาแพงในลาเต้มักทำให้ความละเอียดอ่อนของมันสูญเปล่า"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Resmi bir sınıf yok",
+     "p": "Japonya'da resmi bir matcha sınıflandırma sistemi yoktur. Ceremonial, premium ve culinary, satıcıların pazarlama etiketleridir ve aynı etiket altında kalite büyük ölçüde değişir. Köken, çeşit, hasat zamanı ve öğütme yöntemi size daha fazlasını söyler."
+    },
+    {
+     "h": "Gölgelendirme umami oluşturur",
+     "p": "Matchanın ham maddesi olan tencha, hasattan önce yaklaşık 20 gün gölgede yetiştirilir. Işığın engellenmesi klorofil ve amino asitleri artırarak koyu yeşil renk ve lezzetli bir tat verir. Daha uzun gölgelendirme genellikle daha koyu renk ve daha az acılık anlamına gelir."
+    },
+    {
+     "h": "Taş değirmende öğütme ve renk",
+     "p": "Geleneksel taş değirmende öğütme az ısı üretir ve aromayı korur, ancak yavaştır. İyi matcha canlı yeşildir ve tatlı kokar; eski veya düşük kaliteli toz sarımsı ve acı olur. Açtıktan sonra buzdolabında saklayın ve bir iki ay içinde bitirin."
+    },
+    {
+     "h": "Sınıfı kullanıma göre seçin",
+     "p": "Sade çırpmak için canlı renk ve ince aroma seçin. Latte ve fırın işleri için orta düzey bir toz yeterlidir, çünkü süt ve şeker acılığı örter. Pahalı matchayı lattede kullanmak çoğu zaman inceliğini boşa harcar."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Không có cấp độ chính thức",
+     "p": "Nhật Bản không có hệ thống phân cấp matcha chính thức. Ceremonial, premium và culinary là nhãn tiếp thị của người bán, và chất lượng thay đổi rất nhiều dưới cùng một nhãn. Nguồn gốc, giống trà, thời điểm thu hái và phương pháp xay cho bạn biết nhiều hơn."
+    },
+    {
+     "h": "Che bóng tạo vị umami",
+     "p": "Tencha, nguyên liệu thô của matcha, được trồng che bóng khoảng 20 ngày trước khi thu hái. Ngăn ánh sáng làm tăng diệp lục và axit amin, tạo màu xanh đậm và vị đậm đà. Che bóng lâu hơn thường có nghĩa là màu đậm hơn và ít đắng hơn."
+    },
+    {
+     "h": "Xay bằng cối đá và màu sắc",
+     "p": "Xay bằng cối đá truyền thống tạo ít nhiệt và giữ hương thơm, nhưng chậm. Matcha tốt có màu xanh tươi và hương ngọt; bột cũ hoặc chất lượng thấp chuyển sang vàng và đắng. Sau khi mở, hãy để trong tủ lạnh và dùng hết trong một hoặc hai tháng."
+    },
+    {
+     "h": "Chọn cấp độ theo mục đích sử dụng",
+     "p": "Để đánh trực tiếp, hãy chọn màu tươi và hương thơm tinh tế. Đối với latte và làm bánh, bột ở mức trung bình là đủ vì sữa và đường che đi vị đắng. Dùng matcha đắt tiền trong latte thường lãng phí sự tinh tế của nó."
     }
    ],
    "zh-CN": [
@@ -9951,18 +10787,104 @@ window.TEAFaiCulture = [
    "green-matcha"
   ],
   "summary": {
+   "ar": "«درجة الاحتفالات» و«درجة الطهي» ليستا درجتين رسميتين. كيف تختار الماتشا بحسب التظليل والطحن بالحجر واللون والرائحة.",
+   "da": "Ceremonial og culinary er ikke officielle grader. Hvordan man vælger matcha efter skygning, stenformaling, farve og aroma.",
+   "de": "Ceremonial und Culinary sind keine offiziellen Qualitätsstufen. Wie man Matcha nach Beschattung, Steinmahlung, Farbe und Aroma auswählt.",
    "en": "Ceremonial and culinary are not official grades. How to choose matcha by shading, stone-milling, color and aroma.",
+   "es": "«Ceremonial» y «culinario» no son grados oficiales. Cómo elegir matcha por el sombreado, la molienda en piedra, el color y el aroma.",
+   "fi": "Seremoniallinen ja kulinaarinen eivät ole virallisia luokkia. Miten matcha valitaan varjostuksen, kivijauhatuksen, värin ja aromin perusteella.",
+   "fr": "« Cérémonial » et « culinaire » ne sont pas des grades officiels. Choisir un matcha selon l'ombrage, la mouture sur pierre, la couleur et l'arôme.",
+   "hi": "सेरेमोनियल और कुलिनरी आधिकारिक ग्रेड नहीं हैं। छाया में उगाने, पत्थर की चक्की में पीसने, रंग और सुगंध से माचा कैसे चुनें।",
+   "ind": "Ceremonial dan culinary bukanlah grade resmi. Cara memilih matcha berdasarkan penaungan, penggilingan batu, warna, dan aroma.",
+   "it": "Ceremonial e culinary non sono gradi ufficiali. Come scegliere il matcha in base a ombreggiatura, macinazione a pietra, colore e aroma.",
+   "ja": "セレモニアルやカリナリーは公式な等級ではありません。被覆、石臼挽き、色と香りで抹茶を選ぶ方法を解説します。",
+   "km": "ថ្នាក់សម្រាប់ពិធីតែ និងថ្នាក់សម្រាប់ធ្វើម្ហូប មិនមែនជាថ្នាក់ផ្លូវការទេ។ វិធីជ្រើសរើសម៉ាតឆាតាមការបាំងម្លប់ ការកិនដោយថ្ម ពណ៌ និងក្លិន។",
    "ko": "세레모니얼·컬리너리 표기는 공식 등급이 아닙니다. 차광, 석구 제분, 색과 향으로 말차 고르는 법을 정리했습니다.",
+   "mn": "Ёслолын болон хоолны зэрэг нь албан ёсны зэрэг биш юм. Сүүдэрлэх, чулуугаар нунтаглах, өнгө, үнэртээр матча сонгох арга.",
+   "ms": "Ceremonial dan culinary bukanlah gred rasmi. Cara memilih matcha berdasarkan peneduhan, pengisaran batu, warna dan aroma.",
+   "my": "Ceremonial နှင့် culinary တို့သည် တရားဝင် အဆင့်များ မဟုတ်ပါ။ အရိပ်ပေးခြင်း၊ ကျောက်ကြိတ်ခြင်း၊ အရောင်နှင့် အနံ့တို့ဖြင့် မာချာကို မည်သို့ရွေးချယ်ရမည်နည်း။",
+   "nl": "Ceremonieel en culinair zijn geen officiële kwaliteiten. Hoe u matcha kiest op basis van beschaduwing, steenmalen, kleur en aroma.",
+   "pl": "Ceremonialna i kulinarna nie są oficjalnymi klasami. Jak wybierać matchę według zacieniania, mielenia kamiennego, koloru i aromatu.",
+   "pt": "Cerimonial e culinário não são classificações oficiais. Como escolher o matcha pelo sombreamento, pela moagem em pedra, pela cor e pelo aroma.",
+   "ru": "«Церемониальная» и «кулинарная» — не официальные сорта. Как выбирать матчу по затенению, каменному помолу, цвету и аромату.",
+   "sv": "Ceremonial och culinary är inte officiella grader. Hur man väljer matcha efter skuggning, stenmalning, färg och arom.",
+   "th": "เซเรโมเนียลและคูลินารีไม่ใช่เกรดอย่างเป็นทางการ วิธีเลือกมัทฉะจากการพรางแสง การโม่ด้วยหิน สี และกลิ่นหอม",
+   "tur": "Ceremonial ve culinary resmi sınıflar değildir. Gölgelendirme, taş değirmende öğütme, renk ve aromaya göre matcha nasıl seçilir.",
+   "vi": "Ceremonial và culinary không phải là cấp độ chính thức. Cách chọn matcha theo che bóng, xay bằng cối đá, màu sắc và hương thơm.",
    "zh-CN": "仪式级、烹饪级并不是官方等级。整理如何从遮光、石磨、颜色与香气挑选抹茶。"
   },
   "title": {
+   "ar": "قراءة درجات الماتشا — حقيقة «درجة الاحتفالات»",
+   "da": "At læse matcha-grader — sandheden om ceremonial",
+   "de": "Matcha-Qualitätsstufen lesen — die Wahrheit über Ceremonial",
    "en": "Reading Matcha Grades — The Truth About Ceremonial",
+   "es": "Leer los grados del matcha — la verdad sobre el «ceremonial»",
+   "fi": "Matchan luokkien lukeminen — totuus seremoniallisesta",
+   "fr": "Lire les grades de matcha — la vérité sur le « cérémonial »",
+   "hi": "माचा के ग्रेड पढ़ना — सेरेमोनियल का सच",
+   "ind": "Membaca Grade Matcha — Kebenaran tentang Ceremonial",
+   "it": "Leggere i gradi del matcha — La verità sul ceremonial",
+   "ja": "抹茶の等級を読む ― セレモニアルの真実",
+   "km": "ការអានថ្នាក់ម៉ាតឆា — ការពិតអំពីថ្នាក់សម្រាប់ពិធីតែ",
    "ko": "말차 등급 읽는 법 — 세레모니얼의 진실",
+   "mn": "Матчагийн зэргийг унших — ёслолын гэх үгийн үнэн",
+   "ms": "Membaca Gred Matcha — Kebenaran tentang Ceremonial",
+   "my": "မာချာ အဆင့်များကို ဖတ်ခြင်း — Ceremonial အကြောင်း အမှန်တရား",
+   "nl": "Matchakwaliteiten lezen — de waarheid over ceremonieel",
+   "pl": "Czytanie klas matchy — prawda o ceremonialnej",
+   "pt": "Como ler as classificações do matcha — a verdade sobre o cerimonial",
+   "ru": "Как читать сорта матчи — правда о «церемониальной»",
+   "sv": "Att läsa matcha-grader — sanningen om ceremonial",
+   "th": "อ่านเกรดมัทฉะ — ความจริงเกี่ยวกับเซเรโมเนียล",
+   "tur": "Matcha Sınıflarını Okumak — Ceremonial Hakkındaki Gerçek",
+   "vi": "Đọc cấp độ matcha — Sự thật về ceremonial",
    "zh-CN": "读懂抹茶等级 — “仪式级”的真相"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "الأكسدة تحدّد الاتجاه",
+     "p": "تتوقف أكسدة الأولونغ في المنتصف: الأكسدة الخفيفة تمنح انتعاشاً زهرياً أخضر، بينما تجلب الأكسدة الأقوى نكهات فاكهية وعسلية أقرب إلى الشاي الأسود. «الجمال الشرقي» يتأكسد بشدة وطعمه كالعسل؛ أما وينشان باوتشونغ فيتأكسد بخفة ويبقى زهرياً صافياً."
+    },
+    {
+     "h": "التحميص محور ثانٍ",
+     "p": "بمعزل عن الأكسدة، تحميص الشاي الجاهز يغيّر النكهة من جديد. التحميص الخفيف يحافظ على صفاء الرائحة؛ والتحميص الأقوى يجعلها محمّصة وثقيلة ويحسّن قابلية الحفظ. يُظهر شاي وويي الصخري وأولونغ دونغدينغ التقليدي طابع تحميص قوياً."
+    },
+    {
+     "h": "قراءة الملصق",
+     "p": "مصطلحات مثل العطر الطازج أو العطر الغني أو المحمّص على الفحم تلمّح إلى اتجاه الأكسدة والتحميص. البدء بالأساليب الطازجة والانتقال نحو المحمّصة إن كنت تحب النكهات المحمّصة مسار آمن."
+    }
+   ],
+   "da": [
+    {
+     "h": "Oxidationen sætter retningen",
+     "p": "Oolongens oxidation stopper halvvejs: let oxidation giver blomstret, grøn friskhed, mens tungere oxidation giver frugtige, honningagtige noter tættere på sort te. Oriental Beauty oxiderer kraftigt og smager af honning; Wenshan Baozhong oxiderer let og forbliver blomstret og klar."
+    },
+    {
+     "h": "Ristning er en anden akse",
+     "p": "Adskilt fra oxidationen ændrer ristning af den færdige te smagen igen. Let ristning holder aromaen klar; tungere ristning bliver ristet og tung og forbedrer holdbarheden. Wuyi klippete og traditionel Dongding-oolong viser stærk ristningskarakter."
+    },
+    {
+     "h": "At læse etiketten",
+     "p": "Udtryk som friskduftende, fyldigt duftende eller kulristet antyder oxidationens og ristningens retning. At begynde med friske stilarter og bevæge sig mod ristede, hvis du kan lide ristede smage, er en sikker vej."
+    }
+   ],
+   "de": [
+    {
+     "h": "Die Oxidation setzt die Richtung",
+     "p": "Die Oxidation des Oolong stoppt auf halbem Weg: leichte Oxidation gibt blumige, grüne Frische, während stärkere Oxidation fruchtige, honigartige Noten näher am Schwarztee bringt. Oriental Beauty oxidiert stark und schmeckt nach Honig; Wenshan Baozhong oxidiert leicht und bleibt blumig und klar."
+    },
+    {
+     "h": "Röstung ist eine zweite Achse",
+     "p": "Unabhängig von der Oxidation verändert das Rösten des fertigen Tees den Geschmack erneut. Leichte Röstung hält das Aroma klar; stärkere Röstung wird röstig und gewichtig und verbessert die Haltbarkeit. Wuyi-Felsentee und traditioneller Dongding-Oolong zeigen einen starken Röstcharakter."
+    },
+    {
+     "h": "Das Etikett lesen",
+     "p": "Begriffe wie frisch-duftend, reich-duftend oder über Holzkohle geröstet deuten auf die Richtung von Oxidation und Röstung hin. Mit frischen Stilen zu beginnen und zu gerösteten überzugehen, wenn Sie röstige Aromen mögen, ist ein sicherer Weg."
+    }
+   ],
    "en": [
     {
      "h": "Oxidation sets the direction",
@@ -9977,6 +10899,118 @@ window.TEAFaiCulture = [
      "p": "Terms like fresh-fragrant, rich-fragrant, or charcoal-roasted hint at oxidation and roast direction. Starting with fresh styles and moving toward roasted ones if you like toasty flavors is a safe path."
     }
    ],
+   "es": [
+    {
+     "h": "La oxidación marca la dirección",
+     "p": "La oxidación del oolong se detiene a mitad de camino: la oxidación ligera da frescura floral y verde, mientras que una oxidación mayor aporta notas frutales y de miel, más cercanas al té negro. El Oriental Beauty se oxida mucho y sabe a miel; el Wenshan Baozhong se oxida ligeramente y se mantiene floral y claro."
+    },
+    {
+     "h": "El tueste es un segundo eje",
+     "p": "Aparte de la oxidación, tostar el té terminado cambia de nuevo el sabor. El tueste ligero mantiene claro el aroma; el tueste mayor se vuelve tostado y pesado y mejora la conservación. El té de roca de Wuyi y el oolong Dongding tradicional muestran un fuerte carácter de tueste."
+    },
+    {
+     "h": "Leer la etiqueta",
+     "p": "Términos como fragancia fresca, fragancia rica o tostado al carbón insinúan la dirección de oxidación y tueste. Empezar con estilos frescos y avanzar hacia los tostados si le gustan los sabores tostados es un camino seguro."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Hapettuminen määrää suunnan",
+     "p": "Oolongin hapettuminen pysähtyy puoliväliin: kevyt hapettuminen antaa kukkaista, vihreää raikkautta, kun taas voimakkaampi hapettuminen tuo hedelmäisiä, hunajaisia sävyjä lähemmäs mustaa teetä. Oriental Beauty hapettuu voimakkaasti ja maistuu hunajalle; Wenshan Baozhong hapettuu kevyesti ja pysyy kukkaisena ja kirkkaana."
+    },
+    {
+     "h": "Paahtaminen on toinen akseli",
+     "p": "Hapettumisesta erillään valmiin teen paahtaminen muuttaa makua uudelleen. Kevyt paahto pitää aromin kirkkaana; voimakkaampi paahto muuttuu paahteiseksi ja painavaksi ja parantaa säilyvyyttä. Wuyin kalliotee ja perinteinen Dongding-oolong osoittavat vahvaa paahtoluonnetta."
+    },
+    {
+     "h": "Etiketin lukeminen",
+     "p": "Termit kuten raikkaan tuoksuinen, täyteläisen tuoksuinen tai hiilipaahdettu vihjaavat hapettumisen ja paahdon suunnasta. Aloittaminen raikkaista tyyleistä ja siirtyminen paahdettuihin, jos pidät paahteisista mauista, on turvallinen polku."
+    }
+   ],
+   "fr": [
+    {
+     "h": "L'oxydation donne la direction",
+     "p": "L'oxydation de l'oolong s'arrête à mi-chemin : une oxydation légère donne une fraîcheur florale et verte, tandis qu'une oxydation plus poussée apporte des notes fruitées et miellées, plus proches du thé noir. L'Oriental Beauty s'oxyde fortement et a un goût de miel ; le Wenshan Baozhong s'oxyde légèrement et reste floral et clair."
+    },
+    {
+     "h": "La torréfaction, un second axe",
+     "p": "Indépendamment de l'oxydation, torréfier le thé fini change encore la saveur. Une torréfaction légère garde l'arôme clair ; une torréfaction plus forte devient grillée et pesante et améliore la conservation. Le thé de roche de Wuyi et l'oolong Dongding traditionnel montrent un fort caractère torréfié."
+    },
+    {
+     "h": "Lire l'étiquette",
+     "p": "Des termes comme parfum frais, parfum riche ou torréfié au charbon indiquent la direction de l'oxydation et de la torréfaction. Commencer par les styles frais et aller vers les torréfiés si vous aimez les saveurs grillées est un chemin sûr."
+    }
+   ],
+   "hi": [
+    {
+     "h": "ऑक्सीकरण दिशा तय करता है",
+     "p": "ऊलोंग का ऑक्सीकरण बीच में रुक जाता है: हल्का ऑक्सीकरण फूलों जैसी, हरी ताज़गी देता है, जबकि अधिक ऑक्सीकरण काली चाय के करीब फल और शहद जैसे स्वर लाता है। ओरिएंटल ब्यूटी का ऑक्सीकरण अधिक होता है और उसका स्वाद शहद जैसा होता है; वेनशान बाओझोंग का ऑक्सीकरण हल्का होता है और वह फूलों जैसा और स्पष्ट रहता है।"
+    },
+    {
+     "h": "भूनना दूसरा अक्ष है",
+     "p": "ऑक्सीकरण से अलग, तैयार चाय को भूनने से स्वाद फिर बदल जाता है। हल्का भूनना सुगंध को स्पष्ट रखता है; अधिक भूनना उसे भुना हुआ और भारी बना देता है और रखने की गुणवत्ता सुधारता है। वुई रॉक टी और पारंपरिक डोंगडिंग ऊलोंग में भूनने का प्रबल चरित्र दिखता है।"
+    },
+    {
+     "h": "लेबल पढ़ना",
+     "p": "ताज़ा-सुगंधित, समृद्ध-सुगंधित या चारकोल-भुना जैसे शब्द ऑक्सीकरण और भूनने की दिशा का संकेत देते हैं। ताज़ी शैली से शुरुआत करना और यदि आपको भुना हुआ स्वाद पसंद है तो भुनी हुई शैली की ओर बढ़ना एक सुरक्षित मार्ग है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Oksidasi menentukan arah",
+     "p": "Oksidasi teh oolong berhenti di tengah: oksidasi ringan memberikan kesegaran floral dan hijau, sedangkan oksidasi yang lebih berat membawa nuansa buah dan madu yang lebih dekat ke teh hitam. Oriental Beauty teroksidasi berat dan berasa madu; Wenshan Baozhong teroksidasi ringan dan tetap floral dan jernih."
+    },
+    {
+     "h": "Pemanggangan adalah sumbu kedua",
+     "p": "Terpisah dari oksidasi, memanggang teh jadi mengubah rasa lagi. Pemanggangan ringan menjaga aroma tetap jernih; pemanggangan yang lebih berat menjadi berasa panggang dan berat serta meningkatkan kualitas penyimpanan. Teh batu Wuyi dan teh oolong Dongding tradisional menunjukkan karakter pemanggangan yang kuat."
+    },
+    {
+     "h": "Membaca label",
+     "p": "Istilah seperti harum-segar, harum-kaya, atau dipanggang arang memberi petunjuk arah oksidasi dan pemanggangan. Memulai dengan gaya segar dan beralih ke yang dipanggang jika Anda menyukai rasa panggang adalah jalan yang aman."
+    }
+   ],
+   "it": [
+    {
+     "h": "L'ossidazione stabilisce la direzione",
+     "p": "L'ossidazione dell'oolong si ferma a metà: una leggera ossidazione dà freschezza floreale e verde, mentre un'ossidazione più intensa porta note fruttate e mielate, più vicine al tè nero. L'Oriental Beauty si ossida molto e sa di miele; il Wenshan Baozhong si ossida leggermente e resta floreale e limpido."
+    },
+    {
+     "h": "La tostatura è un secondo asse",
+     "p": "Separata dall'ossidazione, la tostatura del tè finito cambia di nuovo il sapore. Una tostatura leggera mantiene l'aroma limpido; una tostatura più intensa diventa tostata e corposa e migliora la conservabilità. Il tè di roccia di Wuyi e il tradizionale oolong Dongding mostrano un forte carattere tostato."
+    },
+    {
+     "h": "Leggere l'etichetta",
+     "p": "Termini come fragrante-fresco, fragrante-ricco o tostato al carbone suggeriscono la direzione di ossidazione e tostatura. Partire dagli stili freschi e passare a quelli tostati se vi piacciono i sapori tostati è una strada sicura."
+    }
+   ],
+   "ja": [
+    {
+     "h": "酸化が方向性を決める",
+     "p": "烏龍茶の酸化は途中で止められます。軽い酸化では花の香りと緑の爽やかさが得られ、強い酸化では紅茶に近い果実や蜂蜜のような風味が生まれます。東方美人は酸化が強く蜂蜜の味がし、文山包種は酸化が軽く、花の香りがして澄んでいます。"
+    },
+    {
+     "h": "焙煎は第二の軸",
+     "p": "酸化とは別に、仕上がったお茶を焙煎することで風味がさらに変わります。軽い焙煎は香りの澄みを保ち、強い焙煎は香ばしく重厚になり、保存性も高まります。武夷岩茶や伝統的な凍頂烏龍茶には、強い焙煎の特徴が見られます。"
+    },
+    {
+     "h": "ラベルを読む",
+     "p": "清香、濃香、炭焙といった言葉は、酸化と焙煎の方向性を示しています。爽やかなものから始め、香ばしい風味が好みであれば焙煎の強いものへ進むのが無難な選び方です。"
+    }
+   ],
+   "km": [
+    {
+     "h": "អុកស៊ីតកម្មកំណត់ទិសដៅ",
+     "p": "អុកស៊ីតកម្មរបស់តែអូលុងឈប់នៅពាក់កណ្តាល៖ អុកស៊ីតកម្មស្រាលផ្តល់ភាពស្រស់បែបផ្កា និងបៃតង ចំណែកអុកស៊ីតកម្មខ្លាំងជាងនាំមកនូវក្លិនផ្លែឈើ និងទឹកឃ្មុំ ដែលជិតនឹងតែខ្មៅ។ តែអូរីយ៉ង់ថលប៊ីយូធីមានអុកស៊ីតកម្មខ្លាំង និងរសជាតិទឹកឃ្មុំ ចំណែកតែវិនសានប៉ាវចុងមានអុកស៊ីតកម្មស្រាល ហើយនៅតែក្លិនផ្កា និងច្បាស់។"
+    },
+    {
+     "h": "ការលីងជាអ័ក្សទីពីរ",
+     "p": "ដាច់ដោយឡែកពីអុកស៊ីតកម្ម ការលីងតែដែលធ្វើរួចនឹងផ្លាស់ប្តូររសជាតិម្តងទៀត។ ការលីងស្រាលរក្សាក្លិនឱ្យច្បាស់ ការលីងខ្លាំងជាងប្រែជាឈ្ងុយ និងធ្ងន់ ហើយជួយឱ្យទុកបានយូរ។ តែថ្មវូយី និងតែអូលុងតុងទីងបែបប្រពៃណី បង្ហាញលក្ខណៈលីងយ៉ាងច្បាស់។"
+    },
+    {
+     "h": "ការអានស្លាក",
+     "p": "ពាក្យដូចជាក្លិនស្រស់ ក្លិនជ្រៅ ឬលីងដោយធ្យូង ផ្តល់តម្រុយអំពីទិសដៅអុកស៊ីតកម្ម និងការលីង។ ការចាប់ផ្តើមពីបែបស្រស់ ហើយឈានទៅបែបលីង ប្រសិនបើអ្នកចូលចិត្តរសជាតិឈ្ងុយ គឺជាផ្លូវដ៏មានសុវត្ថិភាព។"
+    }
+   ],
    "ko": [
     {
      "h": "산화도가 향의 방향을 정한다",
@@ -9989,6 +11023,160 @@ window.TEAFaiCulture = [
     {
      "h": "라벨에서 읽는 법",
      "p": "청향, 농향, 탄배 같은 표기가 있으면 산화·배화의 방향을 짐작할 수 있습니다. 처음에는 청향 계열로 시작해, 구수한 맛이 좋으면 배화가 있는 차로 넓혀 가는 순서가 무난합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Исэлдэлт чиглэлийг тогтоодог",
+     "p": "Улонг цайны исэлдэлт дундаа зогсдог: хөнгөн исэлдэлт цэцэглэг, ногоон шинэлэг байдлыг өгдөг бол хүнд исэлдэлт хар цайнд ойр жимслэг, зөгийн бал шиг ноотуудыг авчирдаг. Ориентал Бьюти хүчтэй исэлдэж зөгийн бал амтагддаг; Вэньшань Баочжун хөнгөн исэлдэж цэцэглэг, цэвэр хэвээр байдаг."
+    },
+    {
+     "h": "Хуураах нь хоёр дахь тэнхлэг",
+     "p": "Исэлдэлтээс тусдаа, бэлэн цайг хуураах нь амтыг дахин өөрчилдөг. Хөнгөн хуураах үнэртийг цэвэр байлгадаг; илүү хүнд хуураах шарсан, жинтэй болгож хадгалалтыг сайжруулдаг. Үи хадны цай, уламжлалт Дундин улонг хүчтэй хуурсан шинж чанарыг харуулдаг."
+    },
+    {
+     "h": "Шошгыг унших",
+     "p": "Шинэхэн үнэрт, баялаг үнэрт эсвэл нүүрсээр хуурсан зэрэг нэр томьёо исэлдэлт, хуураах чиглэлийг илтгэнэ. Шинэхэн хэв маягаас эхэлж, шарсан амтанд дуртай бол хуурсан руу шилжих нь аюулгүй зам юм."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Pengoksidaan menentukan arah",
+     "p": "Pengoksidaan teh oolong berhenti separuh jalan: pengoksidaan ringan memberikan kesegaran berbunga dan hijau, manakala pengoksidaan yang lebih berat membawa nota buah dan madu yang lebih dekat dengan teh hitam. Oriental Beauty teroksida dengan berat dan berasa madu; Wenshan Baozhong teroksida dengan ringan dan kekal berbunga dan jernih."
+    },
+    {
+     "h": "Pemanggangan ialah paksi kedua",
+     "p": "Berasingan daripada pengoksidaan, memanggang teh yang siap mengubah rasa sekali lagi. Pemanggangan ringan mengekalkan aroma yang jernih; pemanggangan yang lebih berat menjadi berasa panggang dan berat serta meningkatkan kualiti penyimpanan. Teh batu Wuyi dan teh oolong Dongding tradisional menunjukkan ciri pemanggangan yang kuat."
+    },
+    {
+     "h": "Membaca label",
+     "p": "Istilah seperti wangi-segar, wangi-kaya, atau dipanggang arang memberi petunjuk arah pengoksidaan dan pemanggangan. Bermula dengan gaya segar dan beralih kepada yang dipanggang jika anda menyukai rasa panggang ialah jalan yang selamat."
+    }
+   ],
+   "my": [
+    {
+     "h": "ဓာတ်တိုးခြင်းက ဦးတည်ချက်ကို သတ်မှတ်သည်",
+     "p": "အူလောင်လက်ဖက်၏ ဓာတ်တိုးခြင်းသည် တစ်ဝက်တွင် ရပ်တန့်သည်။ ဓာတ်တိုးမှု နည်းလျှင် ပန်းနံ့၊ စိမ်းလန်းလတ်ဆတ်မှုကို ပေးပြီး ဓာတ်တိုးမှု များလျှင် လက်ဖက်ခြောက်နှင့် ပိုနီးသော သစ်သီး၊ ပျားရည်ဆန်သော အရသာများကို ယူဆောင်လာသည်။ Oriental Beauty သည် ဓာတ်တိုးမှု များပြီး ပျားရည်အရသာ ရှိသည်။ Wenshan Baozhong သည် ဓာတ်တိုးမှု နည်းပြီး ပန်းနံ့ကြည်လင်စွာ ကျန်ရစ်သည်။"
+    },
+    {
+     "h": "လှော်ခြင်းသည် ဒုတိယ ဝင်ရိုးဖြစ်သည်",
+     "p": "ဓာတ်တိုးခြင်းနှင့် သီးခြား၊ ပြီးစီးသော လက်ဖက်ကို လှော်ခြင်းသည် အရသာကို ထပ်မံ ပြောင်းလဲစေသည်။ အလင်းလှော်ခြင်းသည် အနံ့ကို ကြည်လင်စွာ ထိန်းထားသည်။ ပိုလှော်လျှင် မီးလှော်နံ့ရပြီး လေးလံလာကာ သိမ်းဆည်းနိုင်မှု ကောင်းလာသည်။ Wuyi ကျောက်လက်ဖက်နှင့် ရိုးရာ Dongding အူလောင်လက်ဖက်တို့သည် လှော်မှု လက္ခဏာ ပြင်းထန်စွာ ပြသသည်။"
+    },
+    {
+     "h": "အညွှန်းကို ဖတ်ခြင်း",
+     "p": "လတ်ဆတ်မွှေးသော၊ ပြည့်ဝမွှေးသော သို့မဟုတ် မီးသွေးလှော်ထားသော ကဲ့သို့သော ဝေါဟာရများသည် ဓာတ်တိုးမှုနှင့် လှော်မှု ဦးတည်ချက်ကို အရိပ်အမြွက် ပေးသည်။ လတ်ဆတ်သော ပုံစံများဖြင့် စတင်ပြီး မီးလှော်အရသာများကို ကြိုက်လျှင် လှော်ထားသောပုံစံများသို့ ရွှေ့ခြင်းသည် စိတ်ချရသော လမ်းဖြစ်သည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Oxidatie bepaalt de richting",
+     "p": "De oxidatie van oolong stopt halverwege: lichte oxidatie geeft bloemige, groene frisheid, terwijl zwaardere oxidatie fruitige, honingachtige tonen dichter bij zwarte thee brengt. Oriental Beauty oxideert zwaar en smaakt naar honing; Wenshan Baozhong oxideert licht en blijft bloemig en helder."
+    },
+    {
+     "h": "Roosteren is een tweede as",
+     "p": "Los van de oxidatie verandert het roosteren van de afgewerkte thee de smaak opnieuw. Lichte roostering houdt het aroma helder; zwaardere roostering wordt geroosterd en zwaar en verbetert de houdbaarheid. Wuyi-rotsthee en traditionele Dongding-oolong tonen een sterk roosterkarakter."
+    },
+    {
+     "h": "Het label lezen",
+     "p": "Termen als fris-geurig, rijk-geurig of houtskoolgeroosterd geven een hint over de oxidatie- en roosterrichting. Beginnen met frisse stijlen en overstappen naar geroosterde als u van geroosterde smaken houdt, is een veilige weg."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Utlenianie wyznacza kierunek",
+     "p": "Utlenianie oolonga zatrzymuje się w połowie: lekkie utlenianie daje kwiatową, zieloną świeżość, a silniejsze przynosi owocowe, miodowe nuty bliższe czarnej herbacie. Oriental Beauty utlenia się silnie i smakuje miodem; Wenshan Baozhong utlenia się lekko i pozostaje kwiatowy i czysty."
+    },
+    {
+     "h": "Prażenie to druga oś",
+     "p": "Niezależnie od utleniania, prażenie gotowej herbaty ponownie zmienia smak. Lekkie prażenie zachowuje czysty aromat; silniejsze staje się przypieczone i ciężkie oraz poprawia trwałość. Herbata skalna Wuyi i tradycyjny oolong Dongding pokazują silny charakter prażenia."
+    },
+    {
+     "h": "Czytanie etykiety",
+     "p": "Określenia takie jak świeżo-pachnący, bogato-pachnący czy prażony na węglu drzewnym wskazują kierunek utleniania i prażenia. Zaczynanie od stylów świeżych i przechodzenie do prażonych, jeśli lubisz przypieczone smaki, to bezpieczna droga."
+    }
+   ],
+   "pt": [
+    {
+     "h": "A oxidação define a direção",
+     "p": "A oxidação do oolong para no meio do caminho: a oxidação leve dá frescor floral e verde, enquanto a oxidação mais intensa traz notas frutadas e de mel, mais próximas do chá preto. O Oriental Beauty oxida bastante e tem sabor de mel; o Wenshan Baozhong oxida pouco e permanece floral e limpo."
+    },
+    {
+     "h": "A torra é um segundo eixo",
+     "p": "Separada da oxidação, a torra do chá já pronto muda o sabor outra vez. A torra leve mantém o aroma limpo; a torra mais intensa torna o chá tostado e encorpado e melhora sua conservação. O chá de rocha de Wuyi e o oolong Dongding tradicional mostram um caráter de torra marcante."
+    },
+    {
+     "h": "Como ler o rótulo",
+     "p": "Termos como fragrância fresca, fragrância encorpada ou torrado no carvão indicam a direção da oxidação e da torra. Começar pelos estilos frescos e avançar para os torrados, se você gosta de sabores tostados, é um caminho seguro."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Окисление задаёт направление",
+     "p": "Окисление улуна останавливают на полпути: лёгкое окисление даёт цветочную, зелёную свежесть, а более сильное приносит фруктовые, медовые ноты, ближе к чёрному чаю. «Восточная красавица» окисляется сильно и имеет вкус мёда; Вэньшань Баочжун окисляется слабо и остаётся цветочным и чистым."
+    },
+    {
+     "h": "Прожарка — вторая ось",
+     "p": "Отдельно от окисления прожарка готового чая снова меняет вкус. Лёгкая прожарка сохраняет чистоту аромата; более сильная становится поджаренной и весомой и улучшает хранение. Утёсный чай из Уи и традиционный улун Дундин показывают сильный характер прожарки."
+    },
+    {
+     "h": "Как читать этикетку",
+     "p": "Термины вроде «свежий аромат», «насыщенный аромат» или «прожарка на угле» намекают на направление окисления и прожарки. Начать со свежих стилей и двигаться к прожаренным, если нравятся поджаренные вкусы, — безопасный путь."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Oxidationen sätter riktningen",
+     "p": "Oolongens oxidation stannar halvvägs: lätt oxidation ger blommig, grön friskhet, medan tyngre oxidation ger fruktiga, honungslika toner närmare svart te. Oriental Beauty oxiderar kraftigt och smakar honung; Wenshan Baozhong oxiderar lätt och förblir blommig och klar."
+    },
+    {
+     "h": "Rostning är en andra axel",
+     "p": "Skilt från oxidationen förändrar rostning av det färdiga teet smaken igen. Lätt rostning håller aromen klar; tyngre rostning blir rostad och tyngre och förbättrar hållbarheten. Wuyi klippte och traditionell Dongding-oolong visar stark rostningskaraktär."
+    },
+    {
+     "h": "Att läsa etiketten",
+     "p": "Termer som friskt doftande, fylligt doftande eller kolrostad antyder oxidationens och rostningens riktning. Att börja med friska stilar och gå mot rostade om du gillar rostade smaker är en säker väg."
+    }
+   ],
+   "th": [
+    {
+     "h": "การออกซิไดซ์กำหนดทิศทาง",
+     "p": "การออกซิไดซ์ของชาอู่หลงหยุดกลางทาง การออกซิไดซ์น้อยให้กลิ่นดอกไม้และความสดชื่นสีเขียว ขณะที่การออกซิไดซ์มากกว่านำกลิ่นผลไม้และน้ำผึ้งที่ใกล้ชาดำ โอเรียนทัลบิวตี้ออกซิไดซ์มากและมีรสน้ำผึ้ง เหวินซานเป่าจ้งออกซิไดซ์น้อยและคงกลิ่นดอกไม้และใสสะอาด"
+    },
+    {
+     "h": "การคั่วเป็นแกนที่สอง",
+     "p": "แยกจากการออกซิไดซ์ การคั่วชาที่สำเร็จแล้วเปลี่ยนรสชาติอีกครั้ง การคั่วอ่อนรักษากลิ่นหอมให้ใสสะอาด การคั่วมากกว่ากลายเป็นกลิ่นคั่วและหนักแน่น และช่วยเรื่องการเก็บรักษา ชาหินอู่ยี่และชาอู่หลงต้งติ่งแบบดั้งเดิมแสดงลักษณะการคั่วที่ชัดเจน"
+    },
+    {
+     "h": "อ่านฉลาก",
+     "p": "คำอย่างหอมสด หอมเข้ม หรือคั่วถ่าน บอกทิศทางการออกซิไดซ์และการคั่ว การเริ่มด้วยสไตล์สดชื่นและขยับไปสู่สไตล์คั่วหากคุณชอบรสคั่ว เป็นเส้นทางที่ปลอดภัย"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Oksidasyon yönü belirler",
+     "p": "Ulong oksidasyonu yarıda durur: hafif oksidasyon çiçeksi, yeşil bir tazelik verir; daha ağır oksidasyon ise siyah çaya daha yakın meyvemsi, ballı notalar getirir. Oriental Beauty yoğun okside olur ve bal tadı verir; Wenshan Baozhong hafif okside olur ve çiçeksi, berrak kalır."
+    },
+    {
+     "h": "Kavurma ikinci bir eksendir",
+     "p": "Oksidasyondan ayrı olarak, bitmiş çayı kavurmak tadı yeniden değiştirir. Hafif kavurma aromayı berrak tutar; daha ağır kavurma kızarmış ve tok bir tada dönüşür ve saklama kalitesini iyileştirir. Wuyi kaya çayı ve geleneksel Dongding ulong çayı güçlü kavurma karakteri gösterir."
+    },
+    {
+     "h": "Etiketi okumak",
+     "p": "Taze kokulu, yoğun kokulu veya kömürde kavrulmuş gibi terimler oksidasyon ve kavurma yönüne işaret eder. Taze tarzlarla başlayıp kızarmış tatları seviyorsanız kavrulmuş olanlara ilerlemek güvenli bir yoldur."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Oxy hóa quyết định hướng đi",
+     "p": "Oxy hóa của trà ô long dừng lại ở giữa chừng: oxy hóa nhẹ cho hương hoa, vị xanh tươi mát, trong khi oxy hóa mạnh hơn mang lại hương trái cây, mật ong gần với trà đen. Đông Phương Mỹ Nhân oxy hóa mạnh và có vị mật ong; Văn Sơn Bao Chủng oxy hóa nhẹ và giữ hương hoa, trong trẻo."
+    },
+    {
+     "h": "Rang là trục thứ hai",
+     "p": "Tách biệt với oxy hóa, rang trà thành phẩm lại thay đổi hương vị. Rang nhẹ giữ hương thơm trong trẻo; rang mạnh hơn trở nên thơm nướng và nặng vị, đồng thời cải thiện khả năng bảo quản. Trà đá Vũ Di và trà ô long Đông Đỉnh truyền thống thể hiện đặc tính rang mạnh."
+    },
+    {
+     "h": "Đọc nhãn",
+     "p": "Các thuật ngữ như thanh hương, nồng hương, hoặc rang than gợi ý hướng oxy hóa và rang. Bắt đầu với phong cách tươi mát và chuyển sang phong cách rang nếu bạn thích hương vị nướng là con đường an toàn."
     }
    ],
    "zh-CN": [
@@ -10015,18 +11203,104 @@ window.TEAFaiCulture = [
    "oolong-dongding"
   ],
   "summary": {
+   "ar": "يمتد الأولونغ على أوسع طيف، من الأساليب الطازجة الزهرية إلى غنى التحميص، بحسب مستوى الأكسدة والتحميص.",
+   "da": "Oolong spænder over det bredeste spektrum, fra blomstret friske stilarter til ristet fyldighed, efter oxidations- og ristningsgrad.",
+   "de": "Oolong spannt das breiteste Spektrum auf, von blumig-frischen Stilen bis zur Röstfülle, nach Oxidations- und Röstgrad.",
    "en": "Oolong spans the widest spectrum, from floral fresh styles to roasted richness, by oxidation and roast level.",
+   "es": "El oolong abarca el espectro más amplio, de estilos frescos florales a riqueza tostada, según la oxidación y el nivel de tueste.",
+   "fi": "Oolong kattaa laajimman kirjon kukkaisista raikkaista tyyleistä paahdettuun täyteläisyyteen hapettumis- ja paahtoasteen mukaan.",
+   "fr": "L'oolong couvre le spectre le plus large, des styles frais et floraux à la richesse torréfiée, selon l'oxydation et le degré de torréfaction.",
+   "hi": "ऊलोंग ऑक्सीकरण और भूनने के स्तर के अनुसार फूलों जैसी ताज़ी शैली से लेकर भुनी हुई समृद्धि तक, सबसे विस्तृत वर्णक्रम में फैला है।",
+   "ind": "Teh oolong mencakup spektrum terluas, dari gaya segar floral hingga kekayaan panggang, berdasarkan oksidasi dan tingkat pemanggangan.",
+   "it": "L'oolong copre lo spettro più ampio, dagli stili freschi e floreali alla ricchezza tostata, in base a ossidazione e livello di tostatura.",
+   "ja": "烏龍茶は酸化と焙煎の度合いにより、花の香りがする爽やかなものから焙煎の濃厚なものまで、最も幅広い範囲に広がります。",
+   "km": "តែអូលុងមានវិសាលភាពធំទូលាយបំផុត ពីបែបស្រស់ក្លិនផ្កា ទៅរសជាតិជ្រៅពីការលីង តាមកម្រិតអុកស៊ីតកម្ម និងការលីង។",
    "ko": "우롱차는 산화도와 배화 정도에 따라 꽃향의 청향부터 구수한 농향까지 폭이 가장 넓습니다. 그 스펙트럼을 읽는 법입니다.",
+   "mn": "Улонг цай исэлдэлт, хуураах түвшнээрээ цэцэглэг шинэхэн хэв маягаас хуурсан баялаг хүртэл хамгийн өргөн хүрээг хамардаг.",
+   "ms": "Teh oolong merangkumi spektrum terluas, daripada gaya segar berbunga kepada kekayaan panggang, berdasarkan pengoksidaan dan tahap pemanggangan.",
+   "my": "အူလောင်လက်ဖက်သည် ဓာတ်တိုးမှုနှင့် လှော်မှုအဆင့်အရ ပန်းနံ့လတ်ဆတ်သော ပုံစံများမှ လှော်ထားသော ပြည့်ဝမှုအထိ အကျယ်ပြန့်ဆုံး အတိုင်းအတာကို လွှမ်းခြုံထားသည်။",
+   "nl": "Oolong beslaat het breedste spectrum, van bloemige frisse stijlen tot geroosterde rijkdom, door oxidatie- en roosterniveau.",
+   "pl": "Oolong obejmuje najszersze spektrum, od kwiatowych świeżych stylów po prażone bogactwo, dzięki poziomowi utleniania i prażenia.",
+   "pt": "O oolong abrange o espectro mais amplo, dos estilos frescos e florais à riqueza da torra, conforme o nível de oxidação e de torra.",
+   "ru": "Улун охватывает самый широкий спектр — от цветочных свежих стилей до прожаренной насыщенности — в зависимости от окисления и степени прожарки.",
+   "sv": "Oolong spänner över det bredaste spektrumet, från blommigt friska stilar till rostad fyllighet, efter oxidations- och rostningsgrad.",
+   "th": "ชาอู่หลงครอบคลุมสเปกตรัมกว้างที่สุด ตั้งแต่สไตล์สดชื่นกลิ่นดอกไม้ถึงความเข้มข้นจากการคั่ว ตามระดับการออกซิไดซ์และการคั่ว",
+   "tur": "Ulong çayı, oksidasyon ve kavurma düzeyine göre çiçeksi taze tarzlarından kavrulmuş yoğunluğa kadar en geniş yelpazeyi kapsar.",
+   "vi": "Trà ô long trải rộng phổ rộng nhất, từ phong cách tươi mát hương hoa đến vị rang đậm đà, theo mức độ oxy hóa và rang.",
    "zh-CN": "乌龙茶依氧化程度与焙火程度，从花香的清香到醇厚的浓香，幅度最宽。这是读懂这个谱系的方法。"
   },
   "title": {
+   "ar": "أكسدة الأولونغ وتحميصه — من الانتعاش إلى الغنى",
+   "da": "Oolongens oxidation og ristning — fra frisk til fyldig",
+   "de": "Oolong-Oxidation und Röstung — von frisch bis reichhaltig",
    "en": "Oolong Oxidation and Roasting — From Fresh to Rich",
+   "es": "Oxidación y tueste del oolong — de lo fresco a lo rico",
+   "fi": "Oolongin hapettuminen ja paahtaminen — raikkaasta täyteläiseen",
+   "fr": "Oxydation et torréfaction de l'oolong — du frais au riche",
+   "hi": "ऊलोंग का ऑक्सीकरण और भूनना — ताज़गी से समृद्धि तक",
+   "ind": "Oksidasi dan Pemanggangan Teh Oolong — Dari Segar hingga Kaya",
+   "it": "Ossidazione e tostatura dell'oolong — Dal fresco al ricco",
+   "ja": "烏龍茶の酸化と焙煎 ― 爽やかさから濃厚さまで",
+   "km": "អុកស៊ីតកម្ម និងការលីងតែអូលុង — ពីស្រស់ទៅរសជាតិជ្រៅ",
    "ko": "우롱차의 산화와 배화 — 청향에서 농향까지",
+   "mn": "Улонг цайны исэлдэлт ба хуураах — шинэхнээс баялаг руу",
+   "ms": "Pengoksidaan dan Pemanggangan Teh Oolong — Daripada Segar kepada Kaya",
+   "my": "အူလောင်လက်ဖက်၏ ဓာတ်တိုးခြင်းနှင့် လှော်ခြင်း — လတ်ဆတ်မှုမှ ပြည့်ဝမှုသို့",
+   "nl": "Oxidatie en roostering van oolong — van fris tot rijk",
+   "pl": "Utlenianie i prażenie oolonga — od świeżości do bogactwa",
+   "pt": "Oxidação e torra do oolong — do fresco ao encorpado",
+   "ru": "Окисление и прожарка улуна — от свежести к насыщенности",
+   "sv": "Oolongens oxidation och rostning — från frisk till fyllig",
+   "th": "การออกซิไดซ์และการคั่วชาอู่หลง — จากสดชื่นถึงเข้มข้น",
+   "tur": "Ulong Çayında Oksidasyon ve Kavurma — Tazeden Yoğuna",
+   "vi": "Oxy hóa và rang trà ô long — Từ tươi mát đến đậm đà",
    "zh-CN": "乌龙茶的氧化与焙火 — 从清香到浓香"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "لماذا نخلط",
+     "p": "يهدف الخلط إلى الثبات والتصميم: مزج المناشئ يبقي النكهة ثابتة من سنة إلى أخرى ويوازن القوة والرائحة واللون. «إفطار إنجليزي» مثلاً يجمع قوام آسام مع إشراق سيلان ليثبت أمام الحليب."
+    },
+    {
+     "h": "القاعدة والوسط والقمة",
+     "p": "غالباً ما يُنظر إلى الخلطات بوصفها قاعدة للقوام، ووسطاً للحلاوة والاستدارة، وقمة للرائحة الزهرية أو الفاكهية. «إيرل غراي» شاي معطّر، أي شاي أسود منكّه بالبرغموت، وهو يختلف عن خلط الأوراق نفسها."
+    },
+    {
+     "h": "الشاي المعطّر والمخلوط",
+     "p": "الشاي المعطّر بالزهور، مثل الشاي الأخضر بالياسمين، والشاي الممزوج بالفواكه أو الأعشاب يُعدّان أيضاً خلطات بالمعنى الواسع. وتصنّف تيكيبيديا الشاي المحتوي على مكوّنات تتجاوز ورقة الشاي ضمن الشاي المخلوط."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvorfor blande",
+     "p": "Blending sigter mod ensartethed og design: at blande oprindelser holder smagen stabil år efter år og afbalancerer styrke, aroma og farve. English Breakfast kombinerer for eksempel Assams krop med Ceylons lyshed, så den står sig mod mælk."
+    },
+    {
+     "h": "Base, midte, top",
+     "p": "Blends tænkes ofte som en base til krop, en midte til sødme og rundhed og en top til blomstret eller frugtig aroma. Earl Grey er en aromatiseret te, sort te smagsat med bergamotte, hvilket adskiller sig fra at blande selve bladene."
+    },
+    {
+     "h": "Aromatiserede teer og blends",
+     "p": "Teer duftsatte med blomster, som jasmingrøn te, og teer blandet med frugt eller urter tæller også som blends i bred forstand. Teakipedia klassificerer teer, der indeholder ingredienser ud over teblad, som blandede teer."
+    }
+   ],
+   "de": [
+    {
+     "h": "Warum blenden",
+     "p": "Blenden zielt auf Beständigkeit und Gestaltung: Das Mischen von Herkünften hält den Geschmack von Jahr zu Jahr stabil und balanciert Stärke, Aroma und Farbe aus. English Breakfast zum Beispiel verbindet Assam-Körper mit Ceylon-Helligkeit, sodass er sich gegen Milch behauptet."
+    },
+    {
+     "h": "Basis, Mitte, Spitze",
+     "p": "Blends werden oft als Basis für den Körper, Mitte für Süße und Rundheit und Spitze für blumiges oder fruchtiges Aroma gedacht. Earl Grey ist ein aromatisierter Tee, Schwarztee mit Bergamotte aromatisiert, was sich vom Mischen der Blätter selbst unterscheidet."
+    },
+    {
+     "h": "Aromatisierte und geblendete Tees",
+     "p": "Mit Blüten aromatisierte Tees, wie Jasmin-Grüntee, und mit Früchten oder Kräutern gemischte Tees zählen im weiteren Sinne ebenfalls als Blends. Teakipedia klassifiziert Tees, die Zutaten über das Teeblatt hinaus enthalten, als geblendete Tees."
+    }
+   ],
    "en": [
     {
      "h": "Why blend",
@@ -10041,6 +11315,118 @@ window.TEAFaiCulture = [
      "p": "Teas scented with flowers, like jasmine green tea, and teas mixed with fruit or herbs also count as blends in the broad sense. Teakipedia classifies teas containing ingredients beyond tea leaf as blended teas."
     }
    ],
+   "es": [
+    {
+     "h": "Por qué mezclar",
+     "p": "La mezcla busca constancia y diseño: combinar orígenes mantiene estable el sabor año tras año y equilibra fuerza, aroma y color. El English Breakfast, por ejemplo, combina el cuerpo del Assam con el brillo del Ceilán para resistir la leche."
+    },
+    {
+     "h": "Base, medio, cima",
+     "p": "Las mezclas suelen pensarse como una base para el cuerpo, un medio para el dulzor y la redondez, y una cima para el aroma floral o frutal. El Earl Grey es un té aromatizado, té negro con bergamota, lo que difiere de mezclar las hojas en sí."
+    },
+    {
+     "h": "Tés aromatizados y mezclados",
+     "p": "Los tés perfumados con flores, como el té verde de jazmín, y los tés mezclados con fruta o hierbas también cuentan como mezclas en sentido amplio. Teakipedia clasifica los tés que contienen ingredientes más allá de la hoja de té como tés mezclados."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Miksi sekoittaa",
+     "p": "Sekoittaminen tähtää johdonmukaisuuteen ja suunnitteluun: alkuperien sekoittaminen pitää maun vakaana vuodesta toiseen ja tasapainottaa voimakkuuden, aromin ja värin. English Breakfast esimerkiksi yhdistää Assamin täyteläisyyden Ceylonin kirkkauteen, jotta se kestää maidon."
+    },
+    {
+     "h": "Pohja, keskiosa, huippu",
+     "p": "Sekoitetut teet ajatellaan usein pohjana täyteläisyydelle, keskiosana makeudelle ja pyöreydelle ja huippuna kukkaiselle tai hedelmäiselle aromille. Earl Grey on maustettu tee, bergamotilla maustettu musta tee, mikä eroaa itse lehtien sekoittamisesta."
+    },
+    {
+     "h": "Maustetut ja sekoitetut teet",
+     "p": "Kukilla maustetut teet, kuten jasmiinivihreä tee, ja hedelmillä tai yrteillä sekoitetut teet lasketaan myös laajassa merkityksessä sekoituksiksi. Teakipedia luokittelee teet, jotka sisältävät teelehden ulkopuolisia aineksia, sekoitetuiksi teiksi."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Pourquoi assembler",
+     "p": "L'assemblage vise la constance et la conception : mélanger les origines maintient la saveur stable d'année en année et équilibre force, arôme et couleur. L'English Breakfast, par exemple, combine le corps de l'Assam à l'éclat du Ceylan pour tenir face au lait."
+    },
+    {
+     "h": "Base, milieu, sommet",
+     "p": "On pense souvent les assemblages comme une base pour le corps, un milieu pour la douceur et la rondeur, et un sommet pour l'arôme floral ou fruité. L'Earl Grey est un thé parfumé, un thé noir aromatisé à la bergamote, ce qui diffère de l'assemblage des feuilles elles-mêmes."
+    },
+    {
+     "h": "Thés parfumés et assemblés",
+     "p": "Les thés parfumés aux fleurs, comme le thé vert au jasmin, et les thés mêlés de fruits ou de plantes comptent aussi comme des assemblages au sens large. Teakipedia classe les thés contenant des ingrédients au-delà de la feuille de thé comme thés assemblés."
+    }
+   ],
+   "hi": [
+    {
+     "h": "ब्लेंड क्यों करें",
+     "p": "ब्लेंडिंग का उद्देश्य निरंतरता और रचना है: मूल स्थानों को मिलाने से स्वाद साल-दर-साल स्थिर रहता है और ताक़त, सुगंध और रंग संतुलित होते हैं। उदाहरण के लिए, इंग्लिश ब्रेकफ़ास्ट असम के शरीर को सीलोन की चमक से जोड़ता है, ताकि वह दूध के साथ भी टिक सके।"
+    },
+    {
+     "h": "बेस, मध्य, टॉप",
+     "p": "ब्लेंड को अक्सर शरीर के लिए बेस, मिठास और गोलाई के लिए मध्य, और फूलों या फल की सुगंध के लिए टॉप के रूप में सोचा जाता है। अर्ल ग्रे एक सुगंधित चाय है, बर्गामोट से सुगंधित काली चाय, जो पत्तियों को स्वयं मिलाने से भिन्न है।"
+    },
+    {
+     "h": "सुगंधित और ब्लेंडेड चाय",
+     "p": "जैस्मीन ग्रीन टी जैसी फूलों से सुगंधित चाय, और फल या जड़ी-बूटियों के साथ मिली चाय भी व्यापक अर्थ में ब्लेंड मानी जाती हैं। टीकीपीडिया चाय की पत्ती से परे सामग्री वाली चायों को ब्लेंडेड चाय के रूप में वर्गीकृत करता है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Mengapa mencampur",
+     "p": "Pencampuran bertujuan pada konsistensi dan rancangan: mencampur asal menjaga rasa tetap stabil dari tahun ke tahun dan menyeimbangkan kekuatan, aroma, dan warna. English Breakfast, misalnya, menggabungkan badan Assam dengan kecerahan Ceylon sehingga tahan terhadap susu."
+    },
+    {
+     "h": "Basis, tengah, atas",
+     "p": "Campuran sering dipikirkan sebagai basis untuk badan, tengah untuk kemanisan dan kebulatan, dan atas untuk aroma floral atau buah. Earl Grey adalah teh berperisa, teh hitam yang diberi rasa bergamot, yang berbeda dari mencampur daun itu sendiri."
+    },
+    {
+     "h": "Teh berperisa dan teh campuran",
+     "p": "Teh yang diharumkan dengan bunga, seperti teh hijau melati, dan teh yang dicampur dengan buah atau herba juga termasuk campuran dalam arti luas. Teakipedia mengklasifikasikan teh yang mengandung bahan selain daun teh sebagai teh campuran."
+    }
+   ],
+   "it": [
+    {
+     "h": "Perché miscelare",
+     "p": "La miscelazione mira a costanza e progettazione: mescolare le origini mantiene il sapore stabile anno dopo anno ed equilibra forza, aroma e colore. L'English Breakfast, ad esempio, combina il corpo dell'Assam con la brillantezza del Ceylon, così regge il latte."
+    },
+    {
+     "h": "Base, centro, testa",
+     "p": "Le miscele sono spesso pensate come una base per il corpo, un centro per dolcezza e rotondità, e una testa per l'aroma floreale o fruttato. L'Earl Grey è un tè aromatizzato, tè nero aromatizzato al bergamotto, che differisce dalla miscelazione delle foglie stesse."
+    },
+    {
+     "h": "Tè aromatizzati e miscelati",
+     "p": "I tè profumati con fiori, come il tè verde al gelsomino, e i tè mescolati con frutta o erbe contano anch'essi come miscele in senso lato. Teakipedia classifica i tè contenenti ingredienti oltre la foglia di tè come tè miscelati."
+    }
+   ],
+   "ja": [
+    {
+     "h": "なぜブレンドするのか",
+     "p": "ブレンドの目的は一貫性と設計にあります。産地を混ぜることで年ごとの風味を安定させ、強さ、香り、色のバランスを取ります。例えばイングリッシュ・ブレックファストは、アッサムのコクとセイロンの明るさを組み合わせ、牛乳にも負けない味わいにしています。"
+    },
+    {
+     "h": "ベース、ミドル、トップ",
+     "p": "ブレンドは、コクのためのベース、甘みとまろやかさのためのミドル、花や果実の香りのためのトップとして考えられることがよくあります。アールグレイはベルガモットで香り付けした紅茶である着香茶で、茶葉そのものを混ぜるブレンドとは異なります。"
+    },
+    {
+     "h": "着香茶とブレンド茶",
+     "p": "ジャスミン緑茶のように花で香り付けしたお茶や、果実やハーブを混ぜたお茶も、広い意味ではブレンドに数えられます。ティキペディアでは、茶葉以外の原料を含むお茶をブレンド茶に分類しています。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ហេតុអ្វីត្រូវលាយ",
+     "p": "ការលាយតែមានគោលបំណងរក្សាភាពថេរ និងរចនារសជាតិ៖ ការលាយប្រភពដើមផ្សេងៗធ្វើឱ្យរសជាតិនៅថេរពីឆ្នាំមួយទៅឆ្នាំមួយ និងធ្វើឱ្យកម្លាំង ក្លិន និងពណ៌មានតុល្យភាព។ ឧទាហរណ៍ តែអង់គ្លេសសម្រាប់អាហារពេលព្រឹក រួមបញ្ចូលភាពធ្ងន់របស់តែអាសាម ជាមួយភាពភ្លឺរបស់តែស៊ីឡុង ដូច្នេះវាអាចទប់ទល់នឹងទឹកដោះគោបាន។"
+    },
+    {
+     "h": "មូលដ្ឋាន កណ្តាល និងកំពូល",
+     "p": "តែដែលលាយជាញឹកញាប់ត្រូវបានគិតជាមូលដ្ឋានសម្រាប់ភាពធ្ងន់ កណ្តាលសម្រាប់ភាពផ្អែម និងមូល និងកំពូលសម្រាប់ក្លិនផ្កា ឬផ្លែឈើ។ តែអាលហ្គ្រេគឺជាតែមានក្លិនបន្ថែម គឺតែខ្មៅដែលដាក់ក្លិនបឺហ្គាម៉ុត ដែលខុសពីការលាយស្លឹកតែខ្លួនឯង។"
+    },
+    {
+     "h": "តែមានក្លិនបន្ថែម និងតែដែលលាយ",
+     "p": "តែដែលដាក់ក្លិនផ្កា ដូចជាតែបៃតងផ្កាម្លិះ និងតែដែលលាយជាមួយផ្លែឈើ ឬឱសថ ក៏រាប់ជាតែលាយក្នុងន័យទូលាយដែរ។ ទីគីពីឌៀចាត់ថ្នាក់តែដែលមានគ្រឿងផ្សំលើសពីស្លឹកតែ ជាតែលាយ។"
+    }
+   ],
    "ko": [
     {
      "h": "왜 섞는가",
@@ -10053,6 +11439,160 @@ window.TEAFaiCulture = [
     {
      "h": "가향차와 블렌딩차",
      "p": "자스민 녹차처럼 꽃향으로 향을 입힌 차, 과일·허브를 섞은 차도 넓은 의미의 블렌딩으로 봅니다. 티키피디아에서는 차 외의 재료가 들어간 차를 가향차·블렌딩차로 분류합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Яагаад хольдог вэ",
+     "p": "Холих нь тогтвортой байдал, зохиомжийг зорьдог: гарал үүслийг холих нь амтыг жилээс жилд тогтвортой байлгаж, хүч, үнэрт, өнгийг тэнцвэржүүлдэг. Жишээлбэл, Англи өглөөний цай Ассамын биеийг Цейлоны тод байдлаар хослуулдаг тул сүүг тэсвэрлэдэг."
+    },
+    {
+     "h": "Суурь, дунд, дээд",
+     "p": "Холимгийг ихэвчлэн биеийн суурь, чихэрлэг, зөөлөн байдлын дунд, цэцэглэг эсвэл жимслэг үнэртийн дээд гэж боддог. Эрл Грэй бол бергамотаар амталсан хар цай буюу үнэртүүлсэн цай бөгөөд навчийг өөрсдийг нь холихоос ялгаатай юм."
+    },
+    {
+     "h": "Үнэртүүлсэн ба холимог цай",
+     "p": "Мэлрэг ногоон цай шиг цэцгээр үнэртүүлсэн цай, жимс, ургамлаар хольсон цай ч өргөн утгаараа холимогт тооцогддог. Теакипедиа цайны навчнаас гадна орц агуулсан цайг холимог цай гэж ангилдаг."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Mengapa mengadun",
+     "p": "Pengadunan bertujuan untuk ketekalan dan reka bentuk: mencampurkan asal mengekalkan rasa yang stabil dari tahun ke tahun dan mengimbangi kekuatan, aroma dan warna. English Breakfast, sebagai contoh, menggabungkan badan Assam dengan kecerahan Ceylon supaya ia tahan dengan susu."
+    },
+    {
+     "h": "Asas, tengah, atas",
+     "p": "Adunan selalunya dianggap sebagai asas untuk badan, tengah untuk kemanisan dan kebulatan, dan atas untuk aroma bunga atau buah. Earl Grey ialah teh berperisa, teh hitam yang berperisa bergamot, yang berbeza daripada mengadun daun itu sendiri."
+    },
+    {
+     "h": "Teh berperisa dan teh adunan",
+     "p": "Teh yang diwangikan dengan bunga, seperti teh hijau melur, dan teh yang dicampur dengan buah atau herba juga dikira sebagai adunan dalam erti kata luas. Teakipedia mengklasifikasikan teh yang mengandungi bahan selain daun teh sebagai teh adunan."
+    }
+   ],
+   "my": [
+    {
+     "h": "ဘာကြောင့် ရောစပ်ရသနည်း",
+     "p": "ရောစပ်ခြင်းသည် တသမတ်တည်းဖြစ်မှုနှင့် ဒီဇိုင်းကို ရည်ရွယ်သည်။ မူလဒေသများကို ရောစပ်ခြင်းသည် အရသာကို နှစ်စဉ် တည်ငြိမ်စေပြီး ပြင်းအား၊ အနံ့နှင့် အရောင်ကို ဟန်ချက်ညီစေသည်။ ဥပမာ English Breakfast သည် Assam ၏ ပြည့်ဝမှုကို Ceylon ၏ တောက်ပမှုနှင့် ပေါင်းစပ်ထားသဖြင့် နို့နှင့်တွဲ၍ပင် အရသာ မပျက်ပါ။"
+    },
+    {
+     "h": "အခြေခံ၊ အလယ်၊ ထိပ်",
+     "p": "ရောစပ်မှုများကို ပြည့်ဝမှုအတွက် အခြေခံ၊ ချိုမြိန်မှုနှင့် ပြည့်စုံမှုအတွက် အလယ်၊ ပန်း သို့မဟုတ် သစ်သီးအနံ့အတွက် ထိပ်ဟု မကြာခဏ စဉ်းစားကြသည်။ Earl Grey သည် အနံ့သွင်းလက်ဖက်ဖြစ်ပြီး bergamot ဖြင့် အရသာသွင်းထားသော လက်ဖက်ခြောက်ဖြစ်ကာ အရွက်များကိုယ်တိုင် ရောစပ်ခြင်းနှင့် ကွာခြားသည်။"
+    },
+    {
+     "h": "အနံ့သွင်းနှင့် ရောစပ်လက်ဖက်များ",
+     "p": "စံပယ်စိမ်းလက်ဖက်ကဲ့သို့ ပန်းများဖြင့် အနံ့သွင်းထားသော လက်ဖက်များနှင့် သစ်သီး သို့မဟုတ် ဆေးဖက်ဝင်အပင်များနှင့် ရောစပ်ထားသော လက်ဖက်များသည်လည်း ကျယ်ပြန့်သော အဓိပ္ပာယ်ဖြင့် ရောစပ်မှုများအဖြစ် သတ်မှတ်သည်။ Teakipedia သည် လက်ဖက်ရွက်အပြင် ပါဝင်ပစ္စည်းများ ပါဝင်သော လက်ဖက်များကို ရောစပ်လက်ဖက်များအဖြစ် အမျိုးအစားခွဲခြားသည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Waarom mengen",
+     "p": "Mengen is gericht op consistentie en ontwerp: het mengen van herkomsten houdt de smaak jaar na jaar stabiel en brengt kracht, aroma en kleur in balans. English Breakfast combineert bijvoorbeeld de body van Assam met de helderheid van Ceylon, zodat het standhoudt tegen melk."
+    },
+    {
+     "h": "Basis, midden, top",
+     "p": "Melanges worden vaak gezien als een basis voor body, een midden voor zoetheid en rondheid, en een top voor bloemig of fruitig aroma. Earl Grey is een gearomatiseerde thee, zwarte thee op smaak gebracht met bergamot, wat verschilt van het mengen van de bladeren zelf."
+    },
+    {
+     "h": "Gearomatiseerde en gemengde theeën",
+     "p": "Theeën gearomatiseerd met bloemen, zoals jasmijn groene thee, en theeën gemengd met fruit of kruiden tellen in brede zin ook als melanges. Teakipedia classificeert theeën met ingrediënten buiten het theeblad als gemengde theeën."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Dlaczego mieszać",
+     "p": "Mieszanie ma na celu spójność i projekt: mieszanie pochodzeń utrzymuje smak stabilny rok po roku i równoważy moc, aromat i kolor. English Breakfast na przykład łączy ciało Assamu z jasnością Cejlonu, tak aby wytrzymywał mleko."
+    },
+    {
+     "h": "Baza, środek, wierzch",
+     "p": "Mieszanki często postrzega się jako bazę dla ciała, środek dla słodyczy i okrągłości oraz wierzch dla kwiatowego lub owocowego aromatu. Earl Grey to herbata aromatyzowana, czarna herbata aromatyzowana bergamotką, co różni się od mieszania samych liści."
+    },
+    {
+     "h": "Herbaty aromatyzowane i mieszane",
+     "p": "Herbaty aromatyzowane kwiatami, jak zielona herbata jaśminowa, oraz herbaty mieszane z owocami lub ziołami również liczą się jako mieszanki w szerokim sensie. Teakipedia klasyfikuje herbaty zawierające składniki spoza liścia herbaty jako herbaty mieszane."
+    }
+   ],
+   "pt": [
+    {
+     "h": "Por que fazer blends",
+     "p": "O blend busca consistência e projeto: misturar origens mantém o sabor estável ano após ano e equilibra força, aroma e cor. O English Breakfast, por exemplo, combina o corpo do Assam com o brilho do Ceilão, para se sustentar com leite."
+    },
+    {
+     "h": "Base, meio e topo",
+     "p": "Os blends costumam ser pensados como uma base para o corpo, um meio para a doçura e a redondeza e um topo para o aroma floral ou frutado. O Earl Grey é um chá aromatizado, chá preto perfumado com bergamota, o que difere de misturar as folhas em si."
+    },
+    {
+     "h": "Chás aromatizados e blends",
+     "p": "Chás perfumados com flores, como o chá verde de jasmim, e chás misturados com frutas ou ervas também contam como blends em sentido amplo. O Teakipedia classifica como chás blended aqueles que contêm ingredientes além da folha de chá."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Зачем купажировать",
+     "p": "Купажирование нацелено на постоянство и замысел: смешивание происхождений сохраняет вкус стабильным из года в год и уравновешивает крепость, аромат и цвет. English Breakfast, например, сочетает тело Ассама с яркостью Цейлона, чтобы выдерживать молоко."
+    },
+    {
+     "h": "Основа, середина, верх",
+     "p": "Купажи часто представляют как основу для тела, середину для сладости и округлости и верх для цветочного или фруктового аромата. Earl Grey — ароматизированный чай, чёрный чай с бергамотом, что отличается от смешивания самих листьев."
+    },
+    {
+     "h": "Ароматизированные и купажированные чаи",
+     "p": "Чаи, ароматизированные цветами, как зелёный чай с жасмином, и чаи, смешанные с фруктами или травами, тоже считаются купажами в широком смысле. Teakipedia относит чаи с ингредиентами помимо чайного листа к купажированным чаям."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Varför blanda",
+     "p": "Blending syftar till jämnhet och design: att blanda ursprung håller smaken stabil år efter år och balanserar styrka, arom och färg. English Breakfast kombinerar till exempel Assams kropp med Ceylons ljushet så att det står sig mot mjölk."
+    },
+    {
+     "h": "Bas, mitt, topp",
+     "p": "Blends tänks ofta som en bas för kropp, en mitt för sötma och rundhet och en topp för blommig eller fruktig arom. Earl Grey är ett aromatiserat te, svart te smaksatt med bergamott, vilket skiljer sig från att blanda själva bladen."
+    },
+    {
+     "h": "Aromatiserade teer och blends",
+     "p": "Teer doftsatta med blommor, som jasmingrönt te, och teer blandade med frukt eller örter räknas också som blends i vid mening. Teakipedia klassificerar teer som innehåller ingredienser utöver teblad som blandade teer."
+    }
+   ],
+   "th": [
+    {
+     "h": "ทำไมต้องเบลนด์",
+     "p": "การเบลนด์มุ่งความสม่ำเสมอและการออกแบบ การผสมแหล่งกำเนิดทำให้รสชาติคงที่ปีต่อปี และสมดุลความเข้ม กลิ่นหอม และสี ตัวอย่างเช่น อิงลิชเบรกฟาสต์ผสมเนื้อสัมผัสของอัสสัมกับความสดใสของซีลอน เพื่อให้ทนต่อนมได้"
+    },
+    {
+     "h": "ฐาน ชั้นกลาง ชั้นบน",
+     "p": "เบลนด์มักถูกคิดเป็นฐานสำหรับเนื้อสัมผัส ชั้นกลางสำหรับความหวานและความกลม และชั้นบนสำหรับกลิ่นดอกไม้หรือผลไม้ เอิร์ลเกรย์เป็นชาแต่งกลิ่น คือชาดำแต่งกลิ่นเบอร์กาม็อต ซึ่งต่างจากการผสมใบชาเอง"
+    },
+    {
+     "h": "ชาแต่งกลิ่นและชาเบลนด์",
+     "p": "ชาที่อบกลิ่นดอกไม้ เช่น ชาเขียวมะลิ และชาที่ผสมผลไม้หรือสมุนไพร ก็ถือเป็นเบลนด์ในความหมายกว้าง ทีคิพีเดียจัดชาที่มีส่วนผสมนอกเหนือจากใบชาเป็นชาเบลนด์"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Neden harmanlanır",
+     "p": "Harmanlama tutarlılık ve tasarım amaçlar: kökenleri karıştırmak tadı yıldan yıla sabit tutar ve güç, aroma ve rengi dengeler. Örneğin English Breakfast, Assam gövdesini Seylan parlaklığıyla birleştirir, böylece süte dayanır."
+    },
+    {
+     "h": "Baz, orta, üst",
+     "p": "Harmanlar çoğu zaman gövde için bir baz, tatlılık ve yuvarlaklık için bir orta ve çiçeksi veya meyvemsi aroma için bir üst olarak düşünülür. Earl Grey aromalandırılmış bir çaydır, bergamotla tatlandırılmış siyah çaydır; bu, yaprakların kendisini harmanlamaktan farklıdır."
+    },
+    {
+     "h": "Aromalandırılmış ve harmanlanmış çaylar",
+     "p": "Yaseminli yeşil çay gibi çiçeklerle aromalandırılmış çaylar ve meyve veya otlarla karıştırılmış çaylar da geniş anlamda harman sayılır. Teakipedia, çay yaprağının ötesinde içerik içeren çayları harmanlanmış çaylar olarak sınıflandırır."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Vì sao pha trộn",
+     "p": "Pha trộn nhằm vào tính nhất quán và thiết kế: trộn các nguồn gốc giữ hương vị ổn định năm này qua năm khác và cân bằng độ mạnh, hương thơm và màu sắc. Ví dụ, English Breakfast kết hợp độ đậm của Assam với độ sáng của Ceylon để đứng vững với sữa."
+    },
+    {
+     "h": "Nền, tầng giữa, tầng hương",
+     "p": "Hỗn hợp thường được nghĩ là nền cho độ đậm, tầng giữa cho vị ngọt và tròn vị, và tầng hương cho hương hoa hoặc trái cây. Earl Grey là trà ướp hương, trà đen được tạo hương bằng bergamot, khác với việc trộn chính các lá trà."
+    },
+    {
+     "h": "Trà ướp hương và trà pha trộn",
+     "p": "Trà ướp hoa, như trà xanh hoa nhài, và trà trộn với trái cây hoặc thảo mộc cũng được tính là hỗn hợp theo nghĩa rộng. Teakipedia phân loại trà chứa nguyên liệu ngoài lá trà là trà pha trộn."
     }
    ],
    "zh-CN": [
@@ -10079,18 +11619,104 @@ window.TEAFaiCulture = [
    "blend-earlgrey"
   ],
   "summary": {
+   "ar": "من «إفطار إنجليزي» إلى «إيرل غراي»، يصمّم الخلط القاعدة والوسط والرائحة. وكيف يختلف عن الشاي المعطّر.",
+   "da": "Fra English Breakfast til Earl Grey designer blending base, midte og aroma. Hvordan det adskiller sig fra aromatiseret te.",
+   "de": "Vom English Breakfast bis zum Earl Grey entwirft das Blenden Basis, Mitte und Aroma. Wie es sich von aromatisiertem Tee unterscheidet.",
    "en": "From English Breakfast to Earl Grey, blending designs base, middle and aroma. How it differs from scented tea.",
+   "es": "Del English Breakfast al Earl Grey, la mezcla diseña base, medio y aroma. Y en qué difiere del té aromatizado.",
+   "fi": "English Breakfastista Earl Greyhyn sekoittaminen suunnittelee pohjan, keskiosan ja aromin. Miten se eroaa maustetusta teestä.",
+   "fr": "De l'English Breakfast à l'Earl Grey, l'assemblage conçoit base, milieu et arôme. Et sa différence avec le thé parfumé.",
+   "hi": "इंग्लिश ब्रेकफ़ास्ट से अर्ल ग्रे तक, ब्लेंडिंग बेस, मध्य और सुगंध की रचना करती है। यह सुगंधित चाय से कैसे भिन्न है।",
+   "ind": "Dari English Breakfast hingga Earl Grey, pencampuran merancang basis, tengah, dan aroma. Bagaimana bedanya dari teh berperisa.",
+   "it": "Dall'English Breakfast all'Earl Grey, la miscelazione progetta base, centro e aroma. Come differisce dal tè aromatizzato.",
+   "ja": "イングリッシュ・ブレックファストからアールグレイまで、ブレンドはベース、ミドル、香りを設計します。着香茶との違いも解説します。",
+   "km": "ពីតែអង់គ្លេសសម្រាប់អាហារពេលព្រឹក ដល់តែអាលហ្គ្រេ ការលាយតែរចនាមូលដ្ឋាន កណ្តាល និងក្លិន។ ភាពខុសគ្នាពីតែមានក្លិនបន្ថែម។",
    "ko": "잉글리시 브렉퍼스트부터 얼 그레이까지, 블렌딩은 베이스·미들·향의 설계입니다. 가향차와의 차이도 정리했습니다.",
+   "mn": "Англи өглөөний цайнаас Эрл Грэй хүртэл холих нь суурь, дунд, үнэртийг зохиодог. Үнэртүүлсэн цайнаас ялгаатай нь.",
+   "ms": "Daripada English Breakfast kepada Earl Grey, pengadunan mereka bentuk asas, tengah dan aroma. Bagaimana ia berbeza daripada teh berperisa.",
+   "my": "English Breakfast မှ Earl Grey အထိ ရောစပ်ခြင်းသည် အခြေခံ၊ အလယ်နှင့် အနံ့ကို ဒီဇိုင်းဆွဲသည်။ အနံ့သွင်းလက်ဖက်နှင့် မည်သို့ ကွာခြားသနည်း။",
+   "nl": "Van English Breakfast tot Earl Grey ontwerpt een melange basis, midden en aroma. Hoe het verschilt van gearomatiseerde thee.",
+   "pl": "Od English Breakfast po Earl Grey, mieszanie projektuje bazę, środek i aromat. Czym różni się od herbaty aromatyzowanej.",
+   "pt": "Do English Breakfast ao Earl Grey, o blend projeta base, meio e aroma. Como ele difere do chá aromatizado.",
+   "ru": "От English Breakfast до Earl Grey купажирование проектирует основу, середину и аромат. И чем оно отличается от ароматизированного чая.",
+   "sv": "Från English Breakfast till Earl Grey designar blending bas, mitt och arom. Hur det skiljer sig från aromatiserat te.",
+   "th": "ตั้งแต่อิงลิชเบรกฟาสต์ถึงเอิร์ลเกรย์ การเบลนด์ออกแบบฐาน ชั้นกลาง และกลิ่นหอม ต่างจากชาแต่งกลิ่นอย่างไร",
+   "tur": "English Breakfast'tan Earl Grey'e, harmanlama baz, orta ve aromayı tasarlar. Aromalandırılmış çaydan farkı.",
+   "vi": "Từ English Breakfast đến Earl Grey, pha trộn thiết kế nền, tầng giữa và hương thơm. Nó khác với trà ướp hương như thế nào.",
    "zh-CN": "从英式早餐茶到伯爵茶，拼配是基底、中段与香气的设计。也整理它与加香茶的区别。"
   },
   "title": {
+   "ar": "أساسيات الخلط — تصميم القاعدة والرائحة",
+   "da": "Grundlæggende om blending — at designe base og aroma",
+   "de": "Grundlagen des Blendens — Basis und Aroma entwerfen",
    "en": "Blending Basics — Designing Base and Aroma",
+   "es": "Fundamentos de la mezcla — diseñar base y aroma",
+   "fi": "Sekoittamisen perusteet — pohjan ja aromin suunnittelu",
+   "fr": "Bases de l'assemblage — concevoir base et arôme",
+   "hi": "ब्लेंडिंग की मूल बातें — बेस और सुगंध की रचना",
+   "ind": "Dasar Pencampuran — Merancang Basis dan Aroma",
+   "it": "Basi della miscelazione — Progettare base e aroma",
+   "ja": "ブレンドの基礎 ― ベースと香りを設計する",
+   "km": "មូលដ្ឋានគ្រឹះនៃការលាយតែ — ការរចនាមូលដ្ឋាន និងក្លិន",
    "ko": "블렌딩의 기초 — 베이스와 향의 설계",
+   "mn": "Холих үндэс — суурь ба үнэртийг зохиох",
+   "ms": "Asas Pengadunan — Mereka Bentuk Asas dan Aroma",
+   "my": "ရောစပ်ခြင်း အခြေခံ — အခြေခံနှင့် အနံ့ကို ဒီဇိုင်းဆွဲခြင်း",
+   "nl": "Basis van melanges — basis en aroma ontwerpen",
+   "pl": "Podstawy mieszania — projektowanie bazy i aromatu",
+   "pt": "Fundamentos dos blends — projetando base e aroma",
+   "ru": "Основы купажирования — проектирование основы и аромата",
+   "sv": "Grunderna i blending — att designa bas och arom",
+   "th": "พื้นฐานการเบลนด์ — ออกแบบฐานและกลิ่นหอม",
+   "tur": "Harmanlamanın Temelleri — Baz ve Aroma Tasarlamak",
+   "vi": "Cơ bản về pha trộn — Thiết kế nền và hương thơm",
    "zh-CN": "拼配基础 — 基底与香气的设计"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "لماذا طعمه أنعم",
+     "p": "الماء البارد يستخلص المركّبات المرة والقابضة ببطء وبمقدار ضئيل، فتبرز الحلاوة والأومامي. الشاي الأخضر القاسي وهو ساخن قد يصبح لطيفاً بالنقع البارد، كما يميل استخلاص الكافيين إلى أن يكون أقل منه بالماء الساخن."
+    },
+    {
+     "h": "النسبة والوقت",
+     "p": "الأساس نحو 10 g من الأوراق لكل لتر من الماء، يُحفظ في الثلاجة 6-12 ساعة. يناسب الشاي الأخضر نحو 6 ساعات، والأولونغ والشاي الأسود 8-12؛ والأطول بكثير قد يصبح ثقيلاً. بعد التصفية، اشربه خلال يومين تقريباً."
+    },
+    {
+     "h": "النظافة",
+     "p": "النقع البارد بلا خطوة غلي، لذا تهمّ النظافة. استخدم أوعية وماء نظيفين، واحفظه دائماً في الثلاجة. تخلّص من الشاي المنقوع على البارد المتروك في حرارة الغرفة مدة طويلة."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvorfor det smager mildere",
+     "p": "Koldt vand udtrækker bitre og sammensnerpende stoffer langsomt og sparsomt, så sødme og umami træder frem. En grøn te, der er hård varm, kan smage mild koldbrygget, og koffeinudtrækningen tenderer også mod at være lavere end med varmt vand."
+    },
+    {
+     "h": "Proportion og tid",
+     "p": "En base er omkring 10 g blad pr. liter vand, i køleskab 6-12 timer. Grøn te passer til omkring 6 timer, oolong og sort te til 8-12; meget længere kan blive tungt. Efter siing, drik inden for omkring to dage."
+    },
+    {
+     "h": "Hygiejne",
+     "p": "Koldbrygning har intet kogetrin, så hygiejnen betyder noget. Brug rene kar og rent vand og opbevar altid i køleskab. Kassér koldbrygget te, der har stået længe ved stuetemperatur."
+    }
+   ],
+   "de": [
+    {
+     "h": "Warum er milder schmeckt",
+     "p": "Kaltes Wasser extrahiert bittere und adstringierende Verbindungen langsam und sparsam, sodass Süße und Umami hervortreten. Ein Grüntee, der heiß hart ist, kann kalt aufgegossen sanft schmecken, und die Koffeinextraktion ist tendenziell ebenfalls geringer als mit heißem Wasser."
+    },
+    {
+     "h": "Verhältnis und Zeit",
+     "p": "Eine Grundlage sind etwa 10 g Blatt pro Liter Wasser, 6-12 Stunden im Kühlschrank. Grüntee passt zu etwa 6 Stunden, Oolong und Schwarztee zu 8-12; viel länger kann schwer werden. Nach dem Abseihen innerhalb von etwa zwei Tagen trinken."
+    },
+    {
+     "h": "Hygiene",
+     "p": "Der Kaltaufguss hat keinen Kochschritt, daher zählt Hygiene. Verwenden Sie saubere Gefäße und sauberes Wasser und stellen Sie ihn immer in den Kühlschrank. Entsorgen Sie Kaltaufguss-Tee, der lange bei Raumtemperatur stand."
+    }
+   ],
    "en": [
     {
      "h": "Why it tastes smoother",
@@ -10105,6 +11731,118 @@ window.TEAFaiCulture = [
      "p": "Cold brewing has no boiling step, so hygiene matters. Use clean vessels and water, and always refrigerate. Discard cold-brew tea left at room temperature for long."
     }
    ],
+   "es": [
+    {
+     "h": "Por qué sabe más suave",
+     "p": "El agua fría extrae los compuestos amargos y astringentes lenta y escasamente, así que destacan el dulzor y el umami. Un té verde áspero en caliente puede saber suave en frío, y la extracción de cafeína también tiende a ser menor que con agua caliente."
+    },
+    {
+     "h": "Proporción y tiempo",
+     "p": "Una base es unos 10 g de hoja por litro de agua, refrigerada 6-12 horas. El té verde se adapta a unas 6 horas, el oolong y el té negro a 8-12; mucho más puede volverse pesado. Tras colarlo, bébalo en unos dos días."
+    },
+    {
+     "h": "Higiene",
+     "p": "La infusión en frío no tiene paso de ebullición, así que la higiene importa. Use recipientes y agua limpios, y refrigere siempre. Deseche el té en frío dejado mucho tiempo a temperatura ambiente."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Miksi se maistuu pehmeämmältä",
+     "p": "Kylmä vesi uuttaa karvaita ja supistavia yhdisteitä hitaasti ja niukasti, joten makeus ja umami korostuvat. Vihreä tee, joka on kuumana ankara, voi maistua kylmähaudutettuna lempeältä, ja kofeiinin uuttuminen on yleensä myös vähäisempää kuin kuumalla vedellä."
+    },
+    {
+     "h": "Suhde ja aika",
+     "p": "Perustaso on noin 10 g lehteä litraa vettä kohti, jääkaapissa 6-12 tuntia. Vihreälle teelle sopii noin 6 tuntia, oolongille ja mustalle teelle 8-12; paljon pidempi voi muuttua raskaaksi. Siivilöinnin jälkeen juo noin kahden päivän kuluessa."
+    },
+    {
+     "h": "Hygienia",
+     "p": "Kylmähaudutuksessa ei ole keittovaihetta, joten hygienia on tärkeää. Käytä puhtaita astioita ja vettä ja säilytä aina jääkaapissa. Hävitä kylmähaudutettu tee, joka on jätetty pitkäksi aikaa huoneenlämpöön."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Pourquoi le goût est plus doux",
+     "p": "L'eau froide extrait lentement et faiblement les composés amers et astringents, si bien que la douceur et l'umami ressortent. Un thé vert âpre à chaud peut paraître doux infusé à froid, et l'extraction de la caféine tend aussi à être plus faible qu'à l'eau chaude."
+    },
+    {
+     "h": "Proportion et temps",
+     "p": "Une base est d'environ 10 g de feuilles par litre d'eau, au réfrigérateur 6-12 heures. Le thé vert convient à environ 6 heures, l'oolong et le thé noir à 8-12 ; beaucoup plus longtemps peut alourdir. Après filtrage, buvez-le en environ deux jours."
+    },
+    {
+     "h": "Hygiène",
+     "p": "L'infusion à froid n'a pas d'étape d'ébullition, l'hygiène compte donc. Utilisez des récipients et une eau propres, et réfrigérez toujours. Jetez un thé infusé à froid laissé longtemps à température ambiante."
+    }
+   ],
+   "hi": [
+    {
+     "h": "यह अधिक मुलायम क्यों लगता है",
+     "p": "ठंडा पानी कड़वे और कसैले यौगिकों को धीरे-धीरे और कम मात्रा में निकालता है, इसलिए मिठास और उमामी उभरकर आते हैं। जो हरी चाय गर्म में कठोर लगती है, वह कोल्ड-ब्रू में कोमल लग सकती है, और कैफ़ीन का निष्कर्षण भी गर्म पानी की तुलना में कम होता है।"
+    },
+    {
+     "h": "अनुपात और समय",
+     "p": "आधार प्रति लीटर पानी में लगभग 10 g पत्ती है, जिसे 6-12 घंटे फ्रिज में रखा जाता है। हरी चाय के लिए लगभग 6 घंटे, ऊलोंग और काली चाय के लिए 8-12 घंटे उपयुक्त हैं; बहुत अधिक समय भारी बना सकता है। छानने के बाद लगभग दो दिनों के भीतर पिएँ।"
+    },
+    {
+     "h": "स्वच्छता",
+     "p": "कोल्ड ब्रूइंग में उबालने का चरण नहीं होता, इसलिए स्वच्छता महत्वपूर्ण है। साफ़ बर्तनों और पानी का उपयोग करें, और हमेशा फ्रिज में रखें। लंबे समय तक कमरे के तापमान पर रखी कोल्ड-ब्रू चाय को फेंक दें।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Mengapa rasanya lebih lembut",
+     "p": "Air dingin mengekstrak senyawa pahit dan sepat secara perlahan dan sedikit, sehingga kemanisan dan umami menonjol. Teh hijau yang kasar saat panas dapat terasa lembut saat diseduh dingin, dan ekstraksi kafein juga cenderung lebih rendah dibandingkan air panas."
+    },
+    {
+     "h": "Rasio dan waktu",
+     "p": "Dasarnya adalah sekitar 10 g daun per liter air, didinginkan 6-12 jam. Teh hijau cocok sekitar 6 jam, teh oolong dan teh hitam 8-12; jauh lebih lama dapat menjadi berat. Setelah disaring, minum dalam waktu sekitar dua hari."
+    },
+    {
+     "h": "Kebersihan",
+     "p": "Penyeduhan dingin tidak memiliki tahap pendidihan, jadi kebersihan penting. Gunakan wadah dan air bersih, dan selalu dinginkan. Buang teh seduh dingin yang dibiarkan pada suhu ruang dalam waktu lama."
+    }
+   ],
+   "it": [
+    {
+     "h": "Perché è più morbido",
+     "p": "L'acqua fredda estrae i composti amari e astringenti lentamente e in scarsa misura, così dolcezza e umami risaltano. Un tè verde aspro da caldo può risultare delicato in infusione a freddo, e anche l'estrazione di caffeina tende a essere inferiore rispetto all'acqua calda."
+    },
+    {
+     "h": "Proporzione e tempo",
+     "p": "Una base è circa 10 g di foglie per litro d'acqua, in frigorifero per 6-12 ore. Il tè verde si adatta a circa 6 ore, oolong e tè nero a 8-12; molto più a lungo può diventare pesante. Dopo aver filtrato, bevete entro circa due giorni."
+    },
+    {
+     "h": "Igiene",
+     "p": "L'infusione a freddo non ha una fase di ebollizione, quindi l'igiene conta. Usate recipienti e acqua puliti e conservate sempre in frigorifero. Gettate il tè in infusione a freddo lasciato a lungo a temperatura ambiente."
+    }
+   ],
+   "ja": [
+    {
+     "h": "なぜまろやかになるのか",
+     "p": "冷水は苦みや渋みの成分をゆっくり、少量だけ抽出するため、甘みと旨味が際立ちます。温かいと厳しく感じる緑茶も水出しでは穏やかになり、カフェインの抽出もお湯の場合より少なくなる傾向があります。"
+    },
+    {
+     "h": "比率と時間",
+     "p": "目安は水1リットルに対して茶葉約10 gで、冷蔵庫で6-12時間置きます。緑茶は約6時間、烏龍茶と紅茶は8-12時間が適し、長すぎると重くなります。濾した後は約2日以内に飲み切りましょう。"
+    },
+    {
+     "h": "衛生",
+     "p": "水出しには沸騰させる工程がないため、衛生が重要です。清潔な容器と水を使い、必ず冷蔵しましょう。常温に長く置いた水出し茶は捨ててください。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ហេតុអ្វីរសជាតិទន់ជាង",
+     "p": "ទឹកត្រជាក់ទាញសារធាតុល្វីង និងចត់យឺតៗ និងតិច ដូច្នេះភាពផ្អែម និងអ៊ូម៉ាមីលេចធ្លោ។ តែបៃតងដែលខ្លាំងនៅពេលក្តៅ អាចមានរសជាតិទន់នៅពេលឆុងត្រជាក់ ហើយការទាញជាតិកាហ្វេអ៊ីនក៏មានទំនោរទាបជាងទឹកក្តៅដែរ។"
+    },
+    {
+     "h": "សមាមាត្រ និងពេលវេលា",
+     "p": "មូលដ្ឋានគឺស្លឹកតែប្រហែល 10 g ក្នុងទឹកមួយលីត្រ ដាក់ក្នុងទូទឹកកក 6-12 ម៉ោង។ តែបៃតងសមប្រហែល 6 ម៉ោង តែអូលុង និងតែខ្មៅ 8-12 ម៉ោង យូរជាងនេះច្រើនអាចប្រែជាធ្ងន់។ ក្រោយច្រោះរួច ចូរផឹកក្នុងរយៈពេលប្រហែលពីរថ្ងៃ។"
+    },
+    {
+     "h": "អនាម័យ",
+     "p": "ការឆុងត្រជាក់គ្មានជំហានដាំពុះ ដូច្នេះអនាម័យមានសារៈសំខាន់។ ចូរប្រើធុង និងទឹកស្អាត ហើយដាក់ក្នុងទូទឹកកកជានិច្ច។ ចូរបោះចោលតែឆុងត្រជាក់ដែលទុកនៅសីតុណ្ហភាពបន្ទប់យូរ។"
+    }
+   ],
    "ko": [
     {
      "h": "왜 부드러운가",
@@ -10117,6 +11855,160 @@ window.TEAFaiCulture = [
     {
      "h": "위생 주의",
      "p": "찬물 우림은 끓이는 과정이 없어 위생 관리가 중요합니다. 깨끗한 용기와 물을 쓰고 반드시 냉장 보관하세요. 상온에 오래 둔 냉침차는 버리는 것이 안전합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Яагаад илүү зөөлөн амтагддаг вэ",
+     "p": "Хүйтэн ус гашуун, агшаагч нэгдлүүдийг удаан, бага гаргадаг тул чихэрлэг, умами тодордог. Халуун үед ширүүн ногоон цай хүйтэн нэрэхэд зөөлөн амтагдаж болох бөгөөд кофеины гаргалт ч халуун уснаас бага байх хандлагатай."
+    },
+    {
+     "h": "Харьцаа ба хугацаа",
+     "p": "Үндсэн хэмжээ нь нэг литр усанд ойролцоогоор 10 g навч, хөргөгчинд 6-12 цаг байлгах явдал юм. Ногоон цай ойролцоогоор 6 цаг, улонг, хар цай 8-12 цаг тохиромжтой; хамаагүй удаан бол хүнд болж болно. Шүүсний дараа ойролцоогоор хоёр хоногийн дотор уу."
+    },
+    {
+     "h": "Эрүүл ахуй",
+     "p": "Хүйтэн нэрэхэд буцалгах шат байхгүй тул эрүүл ахуй чухал юм. Цэвэр сав, ус хэрэглэж, үргэлж хөргөгчинд хадгал. Өрөөний температурт удаан үлдээсэн хүйтэн нэрсэн цайг хая."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Mengapa rasanya lebih lembut",
+     "p": "Air sejuk mengekstrak sebatian pahit dan kelat secara perlahan dan sedikit, jadi kemanisan dan umami terserlah. Teh hijau yang kasar apabila panas boleh terasa lembut apabila direndam sejuk, dan pengekstrakan kafein juga cenderung lebih rendah berbanding air panas."
+    },
+    {
+     "h": "Nisbah dan masa",
+     "p": "Asasnya ialah kira-kira 10 g daun setiap liter air, disimpan di dalam peti sejuk selama 6-12 jam. Teh hijau sesuai kira-kira 6 jam, teh oolong dan teh hitam 8-12; jauh lebih lama boleh menjadi berat. Selepas ditapis, minum dalam masa kira-kira dua hari."
+    },
+    {
+     "h": "Kebersihan",
+     "p": "Rendaman sejuk tiada langkah pendidihan, jadi kebersihan penting. Gunakan bekas dan air yang bersih, dan sentiasa simpan di dalam peti sejuk. Buang teh rendaman sejuk yang ditinggalkan pada suhu bilik untuk masa yang lama."
+    }
+   ],
+   "my": [
+    {
+     "h": "ဘာကြောင့် ပိုနူးညံ့စွာ အရသာရှိသနည်း",
+     "p": "ရေအေးသည် ခါးသက်ပြီး ဖန်သက်သော ဓာတ်ပေါင်းများကို နှေးကွေးပြီး နည်းပါးစွာ ထုတ်ယူသဖြင့် ချိုမြိန်မှုနှင့် umami တို့ ပေါ်လွင်လာသည်။ ပူလျှင် ပြင်းသော လက်ဖက်စိမ်းသည် အအေးစိမ်လျှင် နူးညံ့စွာ အရသာရှိနိုင်ပြီး ကဖင်းထုတ်ယူမှုသည်လည်း ရေပူနှင့်ထက် နည်းလေ့ရှိသည်။"
+    },
+    {
+     "h": "အချိုးအစားနှင့် အချိန်",
+     "p": "အခြေခံမှာ ရေ 1 လီတာလျှင် အရွက် 10 g ခန့်ဖြစ်ပြီး ရေခဲသေတ္တာတွင် 6-12 နာရီ ထားရသည်။ လက်ဖက်စိမ်းအတွက် 6 နာရီခန့်၊ အူလောင်လက်ဖက်နှင့် လက်ဖက်ခြောက်အတွက် 8-12 နာရီ သင့်တော်သည်။ အများကြီး ကြာလျှင် လေးလံလာနိုင်သည်။ စစ်ပြီးနောက် နှစ်ရက်ခန့်အတွင်း သောက်ပါ။"
+    },
+    {
+     "h": "သန့်ရှင်းရေး",
+     "p": "အအေးစိမ်ခြင်းတွင် ကျိုသည့်အဆင့် မပါသဖြင့် သန့်ရှင်းရေး အရေးကြီးသည်။ သန့်ရှင်းသော အိုးခွက်နှင့် ရေကို သုံးပြီး အမြဲတမ်း ရေခဲသေတ္တာတွင် သိမ်းပါ။ အခန်းအပူချိန်တွင် ကြာရှည်စွာ ထားခဲ့သော အအေးစိမ်လက်ဖက်ရည်ကို စွန့်ပစ်ပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Waarom het zachter smaakt",
+     "p": "Koud water extraheert bittere en astringente stoffen langzaam en spaarzaam, zodat zoetheid en umami naar voren komen. Een groene thee die heet scherp is, kan koud gezet zacht smaken, en de cafeïne-extractie is doorgaans ook lager dan met heet water."
+    },
+    {
+     "h": "Verhouding en tijd",
+     "p": "Een basislijn is ongeveer 10 g blad per liter water, 6-12 uur in de koelkast. Groene thee past bij ongeveer 6 uur, oolong en zwarte thee bij 8-12; veel langer kan zwaar worden. Drink het na het zeven binnen ongeveer twee dagen op."
+    },
+    {
+     "h": "Hygiëne",
+     "p": "Koud zetten heeft geen kookstap, dus hygiëne is belangrijk. Gebruik schone vaten en schoon water, en bewaar het altijd in de koelkast. Gooi koud gezette thee die lang op kamertemperatuur heeft gestaan weg."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Dlaczego smakuje łagodniej",
+     "p": "Zimna woda ekstrahuje gorzkie i cierpkie związki powoli i oszczędnie, więc słodycz i umami wysuwają się na pierwszy plan. Zielona herbata ostra na gorąco może smakować delikatnie parzona na zimno, a ekstrakcja kofeiny również zwykle jest niższa niż w gorącej wodzie."
+    },
+    {
+     "h": "Proporcje i czas",
+     "p": "Punkt wyjścia to około 10 g liści na litr wody, w lodówce 6-12 godzin. Zielonej herbacie odpowiada około 6 godzin, oolongowi i czarnej herbacie 8-12; znacznie dłużej może stać się ciężka. Po odcedzeniu wypij w ciągu około dwóch dni."
+    },
+    {
+     "h": "Higiena",
+     "p": "Parzenie na zimno nie ma etapu gotowania, więc higiena ma znaczenie. Używaj czystych naczyń i wody i zawsze przechowuj w lodówce. Wyrzuć herbatę parzoną na zimno pozostawioną długo w temperaturze pokojowej."
+    }
+   ],
+   "pt": [
+    {
+     "h": "Por que o sabor fica mais suave",
+     "p": "A água fria extrai os compostos amargos e adstringentes de forma lenta e em pouca quantidade, de modo que a doçura e o umami se destacam. Um chá verde áspero quando quente pode ficar delicado na infusão a frio, e a extração de cafeína também tende a ser menor do que com água quente."
+    },
+    {
+     "h": "Proporção e tempo",
+     "p": "Uma base é cerca de 10 g de folha por litro de água, na geladeira por 6-12 horas. O chá verde combina com cerca de 6 horas, o oolong e o chá preto com 8-12; muito mais tempo pode deixar o chá pesado. Depois de coar, beba em cerca de dois dias."
+    },
+    {
+     "h": "Higiene",
+     "p": "A infusão a frio não tem etapa de fervura, por isso a higiene importa. Use recipientes e água limpos e sempre mantenha na geladeira. Descarte o chá de infusão a frio deixado por muito tempo em temperatura ambiente."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Почему вкус мягче",
+     "p": "Холодная вода извлекает горькие и терпкие соединения медленно и скупо, поэтому сладость и умами выходят на первый план. Зелёный чай, резкий в горячем виде, при холодном заваривании может быть мягким, а извлечение кофеина тоже обычно ниже, чем горячей водой."
+    },
+    {
+     "h": "Пропорция и время",
+     "p": "База — около 10 g листа на литр воды, в холодильнике 6-12 часов. Зелёному чаю подходит около 6 часов, улуну и чёрному чаю — 8-12; намного дольше может стать тяжело. После процеживания выпейте примерно за два дня."
+    },
+    {
+     "h": "Гигиена",
+     "p": "При холодном заваривании нет этапа кипячения, поэтому гигиена важна. Используйте чистую посуду и воду и всегда храните в холодильнике. Выбрасывайте чай холодного заваривания, долго простоявший при комнатной температуре."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Varför det smakar mildare",
+     "p": "Kallt vatten extraherar bittra och sträva ämnen långsamt och sparsamt, så sötma och umami framträder. Ett grönt te som är hårt varmt kan smaka milt kallbryggt, och koffeinextraktionen tenderar också att vara lägre än med varmt vatten."
+    },
+    {
+     "h": "Proportion och tid",
+     "p": "En bas är omkring 10 g blad per liter vatten, i kylskåp 6-12 timmar. Grönt te passar omkring 6 timmar, oolong och svart te 8-12; mycket längre kan bli tungt. Efter silning, drick inom omkring två dagar."
+    },
+    {
+     "h": "Hygien",
+     "p": "Kallbryggning har inget koksteg, så hygienen spelar roll. Använd rena kärl och rent vatten och förvara alltid i kylskåp. Kasta kallbryggt te som stått länge i rumstemperatur."
+    }
+   ],
+   "th": [
+    {
+     "h": "ทำไมรสจึงนุ่มกว่า",
+     "p": "น้ำเย็นสกัดสารขมและฝาดช้าและน้อย ดังนั้นความหวานและอูมามิจึงโดดเด่น ชาเขียวที่รุนแรงเมื่อร้อนอาจมีรสอ่อนโยนเมื่อสกัดเย็น และการสกัดคาเฟอีนก็มักต่ำกว่าเมื่อใช้น้ำร้อน"
+    },
+    {
+     "h": "อัตราส่วนและเวลา",
+     "p": "เกณฑ์พื้นฐานคือใบชาประมาณ 10 g ต่อน้ำหนึ่งลิตร แช่เย็น 6-12 ชั่วโมง ชาเขียวเหมาะประมาณ 6 ชั่วโมง ชาอู่หลงและชาดำ 8-12 ชั่วโมง นานกว่ามากอาจหนักเกินไป หลังกรองแล้ว ดื่มภายในประมาณสองวัน"
+    },
+    {
+     "h": "สุขอนามัย",
+     "p": "การสกัดเย็นไม่มีขั้นตอนต้ม สุขอนามัยจึงสำคัญ ใช้ภาชนะและน้ำที่สะอาด และแช่เย็นเสมอ ทิ้งชาสกัดเย็นที่วางไว้อุณหภูมิห้องนาน"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Neden daha yumuşak tadı var",
+     "p": "Soğuk su, acı ve buruk bileşikleri yavaş ve az miktarda çıkarır, böylece tatlılık ve umami öne çıkar. Sıcakken sert olan bir yeşil çay, soğuk demlendiğinde yumuşak gelebilir ve kafein çıkarımı da sıcak suya göre daha düşük olma eğilimindedir."
+    },
+    {
+     "h": "Oran ve süre",
+     "p": "Temel ölçü, litre su başına yaklaşık 10 g yaprak, buzdolabında 6-12 saattir. Yeşil çay yaklaşık 6 saate, ulong ve siyah çay 8-12 saate uygundur; çok daha uzunu ağırlaşabilir. Süzdükten sonra yaklaşık iki gün içinde için."
+    },
+    {
+     "h": "Hijyen",
+     "p": "Soğuk demlemede kaynatma aşaması yoktur, bu yüzden hijyen önemlidir. Temiz kaplar ve su kullanın ve her zaman buzdolabında saklayın. Uzun süre oda sıcaklığında bırakılmış soğuk demlenmiş çayı atın."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Vì sao vị êm hơn",
+     "p": "Nước lạnh chiết xuất các hợp chất đắng và chát chậm và ít, vì vậy vị ngọt và umami nổi bật. Trà xanh gắt khi nóng có thể có vị nhẹ nhàng khi ủ lạnh, và chiết xuất caffeine cũng thường thấp hơn so với nước nóng."
+    },
+    {
+     "h": "Tỷ lệ và thời gian",
+     "p": "Mốc cơ bản là khoảng 10 g lá cho mỗi lít nước, để tủ lạnh 6-12 giờ. Trà xanh phù hợp khoảng 6 giờ, trà ô long và trà đen 8-12 giờ; lâu hơn nhiều có thể trở nên nặng vị. Sau khi lọc, uống trong khoảng hai ngày."
+    },
+    {
+     "h": "Vệ sinh",
+     "p": "Ủ lạnh không có bước đun sôi, vì vậy vệ sinh quan trọng. Dùng dụng cụ và nước sạch, và luôn để tủ lạnh. Bỏ trà ủ lạnh để ở nhiệt độ phòng lâu."
     }
    ],
    "zh-CN": [
@@ -10141,18 +12033,104 @@ window.TEAFaiCulture = [
    "green-sencha"
   ],
   "summary": {
+   "ar": "الماء البارد يستخلص قبضاً أقل وحلاوة أكثر. الوقت والنسب والنظافة في النقع البارد.",
+   "da": "Koldt vand udtrækker mindre sammensnerpning og mere sødme. Tid, proportioner og hygiejne til koldbrygning.",
+   "de": "Kaltes Wasser extrahiert weniger Adstringenz und mehr Süße. Zeit, Verhältnisse und Hygiene für den Kaltaufguss.",
    "en": "Cold water extracts less astringency and more sweetness. Time, ratios and hygiene for cold brewing.",
+   "es": "El agua fría extrae menos astringencia y más dulzor. Tiempo, proporciones e higiene para la infusión en frío.",
+   "fi": "Kylmä vesi uuttaa vähemmän karvautta ja enemmän makeutta. Kylmähaudutuksen aika, suhteet ja hygienia.",
+   "fr": "L'eau froide extrait moins d'astringence et plus de douceur. Temps, proportions et hygiène de l'infusion à froid.",
+   "hi": "ठंडा पानी कम कसैलापन और अधिक मिठास निकालता है। कोल्ड ब्रूइंग के लिए समय, अनुपात और स्वच्छता।",
+   "ind": "Air dingin mengekstrak lebih sedikit sepat dan lebih banyak kemanisan. Waktu, rasio, dan kebersihan untuk penyeduhan dingin.",
+   "it": "L'acqua fredda estrae meno astringenza e più dolcezza. Tempi, proporzioni e igiene per l'infusione a freddo.",
+   "ja": "冷水は渋みを少なく、甘みを多く引き出します。水出しの時間、比率、衛生について解説します。",
+   "km": "ទឹកត្រជាក់ទាញភាពចត់តិច និងភាពផ្អែមច្រើនជាង។ ពេលវេលា សមាមាត្រ និងអនាម័យសម្រាប់ការឆុងត្រជាក់។",
    "ko": "찬물로 오래 우리면 떫음이 적고 단맛이 도드라집니다. 시간·비율·위생까지 냉침의 기본을 정리했습니다.",
+   "mn": "Хүйтэн ус бага гашуун, илүү их чихэрлэгийг гаргадаг. Хүйтэнд нэрэх хугацаа, харьцаа, эрүүл ахуй.",
+   "ms": "Air sejuk mengekstrak kurang kekelatan dan lebih kemanisan. Masa, nisbah dan kebersihan untuk rendaman sejuk.",
+   "my": "ရေအေးသည် ဖန်သက်မှုကို နည်းနည်းသာ ထုတ်ယူပြီး ချိုမြိန်မှုကို ပိုထုတ်ယူသည်။ အအေးစိမ်ခြင်းအတွက် အချိန်၊ အချိုးအစားနှင့် သန့်ရှင်းရေး။",
+   "nl": "Koud water extraheert minder astringentie en meer zoetheid. Tijd, verhoudingen en hygiëne voor koud zetten (cold brew).",
+   "pl": "Zimna woda ekstrahuje mniej cierpkości i więcej słodyczy. Czas, proporcje i higiena parzenia na zimno.",
+   "pt": "A água fria extrai menos adstringência e mais doçura. Tempo, proporções e higiene para a infusão a frio.",
+   "ru": "Холодная вода извлекает меньше терпкости и больше сладости. Время, пропорции и гигиена холодного заваривания.",
+   "sv": "Kallt vatten extraherar mindre strävhet och mer sötma. Tid, proportioner och hygien för kallbryggning.",
+   "th": "น้ำเย็นสกัดความฝาดน้อยกว่าและความหวานมากกว่า เวลา อัตราส่วน และสุขอนามัยสำหรับการสกัดเย็น",
+   "tur": "Soğuk su daha az burukluk ve daha fazla tatlılık çıkarır. Soğuk demleme için süre, oranlar ve hijyen.",
+   "vi": "Nước lạnh chiết xuất ít vị chát hơn và nhiều vị ngọt hơn. Thời gian, tỷ lệ và vệ sinh cho ủ lạnh.",
    "zh-CN": "用冷水长时间浸泡，涩味少、甜味突出。整理时间、比例到卫生等冷泡的基本。"
   },
   "title": {
+   "ar": "علم النقع البارد للشاي",
+   "da": "Videnskaben bag koldbrygget te",
+   "de": "Die Wissenschaft des Cold-Brew-Tees",
    "en": "The Science of Cold Brew Tea",
+   "es": "La ciencia del té en frío",
+   "fi": "Kylmähaudutetun teen tiede",
+   "fr": "La science du thé infusé à froid",
+   "hi": "कोल्ड ब्रू चाय का विज्ञान",
+   "ind": "Sains Teh Seduh Dingin",
+   "it": "La scienza del tè in infusione a freddo",
+   "ja": "水出し茶の科学",
+   "km": "វិទ្យាសាស្ត្រនៃតែឆុងត្រជាក់",
    "ko": "냉침의 과학 — 찬물로 우리면 달라지는 것",
+   "mn": "Хүйтэн нэрсэн цайны шинжлэх ухаан",
+   "ms": "Sains Teh Rendaman Sejuk",
+   "my": "အအေးစိမ် လက်ဖက်ရည်၏ သိပ္ပံ",
+   "nl": "De wetenschap van koud gezette thee",
+   "pl": "Nauka parzenia herbaty na zimno (cold brew)",
+   "pt": "A ciência do chá de infusão a frio",
+   "ru": "Наука холодного заваривания чая",
+   "sv": "Vetenskapen bakom kallbryggt te",
+   "th": "วิทยาศาสตร์ของชาสกัดเย็น",
+   "tur": "Soğuk Demleme Çayın Bilimi",
+   "vi": "Khoa học của trà ủ lạnh",
    "zh-CN": "冷泡的科学 — 用冷水泡有什么不同"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "ماذا يخبرك الارتفاع",
+     "p": "الحدائق المرتفعة أبرد مع فروق أكبر بين الليل والنهار، فتنمو الأوراق ببطء وتميل إلى عمق مستساغ ورائحة رقيقة. دارجيلنغ وشاي جبال تايوان العالية أمثلة كلاسيكية. غير أن الارتفاع مجرد ميل؛ فالمعالجة الرديئة قد تفسد حتى شاياً مزروعاً في المرتفعات."
+    },
+    {
+     "h": "الفلاش، موسم الحصاد",
+     "p": "الفلاش يعني توقيت الحصاد. القطف الأول لدارجيلنغ في الربيع خفيف وزهري؛ والقطف الثاني في مطلع الصيف يُظهر نكهات المسكاتيل. القطفات الأولى مثل الشينتشا الياباني وشاي ما قبل تشينغمينغ الصيني نادرة وصافية الرائحة، وتُسعّر وفقاً لذلك."
+    },
+    {
+     "h": "المنشأ الأحادي مقابل الخليط",
+     "p": "شاي المنشأ الأحادي يُظهر مكاناً وحديقة واحدة كما هما، بينما تصمّم الخلطات نكهة ثابتة. اختر المنشأ الأحادي للطابع المميز، والخلطات لموثوقية الاستعمال اليومي."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad højden fortæller",
+     "p": "Høje haver er køligere med større udsving mellem dag og nat, så bladene vokser langsomt og tenderer mod fyldig dybde og delikat aroma. Darjeeling og Taiwans højbjergsteer er klassiske eksempler. Højde er dog kun en tendens; dårlig forarbejdning kan stadig ødelægge en te dyrket i højden."
+    },
+    {
+     "h": "Flush, høstsæsonen",
+     "p": "Flush betyder høsttidspunktet. Darjeelings første flush om foråret er let og blomstret; anden flush i den tidlige sommer viser muskatnoter. Første plukninger som japansk shincha og kinesisk te før Qingming er knappe, klare i aromaen og prissat derefter."
+    },
+    {
+     "h": "Single origin mod blend",
+     "p": "Te med single origin, én enkelt oprindelse, viser et sted og en have, som de er, mens blends designer en ensartet smag. Vælg single origin for karakter, blends for daglig pålidelighed."
+    }
+   ],
+   "de": [
+    {
+     "h": "Was die Höhe verrät",
+     "p": "Hohe Gärten sind kühler mit größeren Schwankungen zwischen Tag und Nacht, sodass die Blätter langsam wachsen und zu herzhafter Tiefe und feinem Aroma neigen. Darjeeling und taiwanische Hochgebirgstees sind klassische Beispiele. Höhe ist jedoch nur eine Tendenz; schlechte Verarbeitung kann einen hoch angebauten Tee dennoch verderben."
+    },
+    {
+     "h": "Flush, die Erntezeit",
+     "p": "Flush bedeutet den Erntezeitpunkt. Der erste Flush von Darjeeling im Frühling ist leicht und blumig; der zweite Flush im Frühsommer zeigt Muskatellernoten. Erste Pflückungen wie japanischer Shincha und chinesischer Tee vor Qingming sind knapp, klar im Aroma und entsprechend bepreist."
+    },
+    {
+     "h": "Single Origin gegen Blend",
+     "p": "Tee aus einem einzigen Ursprung (Single Origin) zeigt einen Ort und einen Garten, wie sie sind, während Blends einen beständigen Geschmack entwerfen. Wählen Sie Single Origin für Charakter, Blends für alltägliche Verlässlichkeit."
+    }
+   ],
    "en": [
     {
      "h": "What altitude tells you",
@@ -10167,6 +12145,118 @@ window.TEAFaiCulture = [
      "p": "Single-origin tea shows one place and garden as it is, while blends design a consistent flavor. Choose single origin for character, blends for everyday reliability."
     }
    ],
+   "es": [
+    {
+     "h": "Qué dice la altitud",
+     "p": "Los jardines altos son más frescos, con mayores oscilaciones entre el día y la noche, así que las hojas crecen despacio y tienden a una profundidad sabrosa y un aroma delicado. El Darjeeling y los tés de alta montaña de Taiwán son ejemplos clásicos. La altitud, sin embargo, es solo una tendencia; un mal procesado puede arruinar incluso un té de altura."
+    },
+    {
+     "h": "Flush, la temporada de cosecha",
+     "p": "Flush significa el momento de la cosecha. La primera cosecha del Darjeeling en primavera es ligera y floral; la segunda, a principios del verano, muestra notas de moscatel. Las primeras recolecciones, como el shincha japonés y el té chino anterior a Qingming, son escasas, claras en aroma y con precios acordes."
+    },
+    {
+     "h": "Origen único frente a mezcla",
+     "p": "El té de origen único muestra un lugar y un jardín tal cual son, mientras que las mezclas diseñan un sabor constante. Elija origen único por el carácter, mezclas por la fiabilidad diaria."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mitä korkeus kertoo",
+     "p": "Korkeat puutarhat ovat viileämpiä ja päivän ja yön vaihtelut suurempia, joten lehdet kasvavat hitaasti ja pyrkivät suolaiseen syvyyteen ja hienoon aromiin. Darjeeling ja Taiwanin korkeavuoristoteet ovat klassisia esimerkkejä. Korkeus on kuitenkin vain taipumus; huono käsittely voi silti pilata korkealla kasvatetun teen."
+    },
+    {
+     "h": "Flush, sadonkorjuukausi",
+     "p": "Flush tarkoittaa sadonkorjuun ajankohtaa. Darjeelingin first flush keväällä on kevyt ja kukkainen; second flush alkukesällä näyttää muscatel-sävyjä. Ensimmäiset poiminnat, kuten japanilainen shincha ja kiinalainen Qingmingiä edeltävä tee, ovat niukkoja, aromiltaan kirkkaita ja sen mukaisesti hinnoiteltuja."
+    },
+    {
+     "h": "Single origin vastaan sekoitus",
+     "p": "Yhden alkuperän tee (single origin) näyttää yhden paikan ja puutarhan sellaisenaan, kun taas sekoitukset suunnittelevat johdonmukaisen maun. Valitse single origin luonteen vuoksi, sekoitukset arjen luotettavuuden vuoksi."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce que dit l'altitude",
+     "p": "Les jardins d'altitude sont plus frais, avec de plus grands écarts jour-nuit, si bien que les feuilles poussent lentement et tendent vers une profondeur savoureuse et un arôme délicat. Le Darjeeling et les thés de haute montagne de Taïwan en sont des exemples classiques. L'altitude n'est toutefois qu'une tendance ; une mauvaise fabrication peut encore gâcher un thé de haute altitude."
+    },
+    {
+     "h": "Le flush, la saison de récolte",
+     "p": "Le flush désigne le moment de la récolte. La première récolte du Darjeeling, au printemps, est légère et florale ; la deuxième, au début de l'été, montre des notes de muscat. Les premières cueillettes comme le shincha japonais et le thé chinois d'avant Qingming sont rares, claires en arôme, et tarifées en conséquence."
+    },
+    {
+     "h": "Origine unique ou assemblage",
+     "p": "Le thé d'origine unique montre un lieu et un jardin tels quels, tandis que les assemblages conçoivent une saveur constante. Choisissez l'origine unique pour le caractère, les assemblages pour la fiabilité quotidienne."
+    }
+   ],
+   "hi": [
+    {
+     "h": "ऊँचाई क्या बताती है",
+     "p": "ऊँचे बाग ठंडे होते हैं और दिन-रात का अंतर अधिक होता है, इसलिए पत्तियाँ धीरे-धीरे बढ़ती हैं और नमकीन गहराई तथा नाज़ुक सुगंध की ओर झुकती हैं। दार्जिलिंग और ताइवान की ऊँचे पहाड़ों की चाय इसके उत्कृष्ट उदाहरण हैं। हालाँकि ऊँचाई केवल एक प्रवृत्ति है; खराब प्रसंस्करण ऊँचाई पर उगी चाय को भी बिगाड़ सकता है।"
+    },
+    {
+     "h": "फ़्लश, कटाई का मौसम",
+     "p": "फ़्लश का अर्थ कटाई का समय है। वसंत में दार्जिलिंग फ़र्स्ट फ़्लश हल्का और फूलों जैसा होता है; गर्मियों की शुरुआत में सेकंड फ़्लश में मस्काटेल स्वर दिखते हैं। जापानी शिंचा और चीनी प्री-किंगमिंग चाय जैसी पहली चुनाइयाँ दुर्लभ होती हैं, सुगंध में स्पष्ट होती हैं, और उसी के अनुसार कीमत रखती हैं।"
+    },
+    {
+     "h": "सिंगल ओरिजिन बनाम ब्लेंड",
+     "p": "सिंगल-ओरिजिन चाय एक स्थान और बाग को जैसा है वैसा दिखाती है, जबकि ब्लेंड एक निरंतर स्वाद की रचना करते हैं। चरित्र के लिए सिंगल ओरिजिन, रोज़मर्रा की विश्वसनीयता के लिए ब्लेंड चुनें।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa yang dikatakan ketinggian",
+     "p": "Kebun tinggi lebih sejuk dengan perbedaan siang-malam yang lebih besar, sehingga daun tumbuh lambat dan cenderung ke kedalaman gurih dan aroma halus. Darjeeling dan teh pegunungan tinggi Taiwan adalah contoh klasik. Namun, ketinggian hanyalah kecenderungan; pengolahan yang buruk tetap dapat merusak teh yang ditanam tinggi."
+    },
+    {
+     "h": "Flush, musim panen",
+     "p": "Flush berarti waktu panen. Flush pertama Darjeeling pada musim semi ringan dan floral; flush kedua pada awal musim panas menunjukkan nuansa muscatel. Petikan pertama seperti shincha Jepang dan teh pra-Qingming Tiongkok langka, jernih aromanya, dan dihargai sesuai itu."
+    },
+    {
+     "h": "Asal tunggal vs campuran",
+     "p": "Teh asal tunggal menunjukkan satu tempat dan kebun apa adanya, sedangkan campuran merancang rasa yang konsisten. Pilih asal tunggal untuk karakter, campuran untuk keandalan sehari-hari."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cosa dice l'altitudine",
+     "p": "I giardini alti sono più freschi, con maggiori escursioni tra giorno e notte, quindi le foglie crescono lentamente e tendono a profondità saporita e aroma delicato. Darjeeling e tè d'alta montagna di Taiwan sono esempi classici. L'altitudine è però solo una tendenza; una lavorazione scadente può comunque rovinare un tè coltivato in alto."
+    },
+    {
+     "h": "Flush, la stagione di raccolta",
+     "p": "Flush significa periodo di raccolta. Il first flush del Darjeeling in primavera è leggero e floreale; il second flush all'inizio dell'estate mostra note muscat. Le prime raccolte come lo shincha giapponese e il tè cinese pre-Qingming sono scarse, limpide nell'aroma e prezzate di conseguenza."
+    },
+    {
+     "h": "Singola origine contro miscela",
+     "p": "Il tè a singola origine mostra un luogo e un giardino così com'è, mentre le miscele progettano un sapore costante. Scegliete la singola origine per il carattere, le miscele per l'affidabilità quotidiana."
+    }
+   ],
+   "ja": [
+    {
+     "h": "標高が教えてくれること",
+     "p": "標高の高い茶園は涼しく昼夜の寒暖差が大きいため、茶葉はゆっくり育ち、旨味の深さと繊細な香りを持つ傾向があります。ダージリンや台湾の高山茶が代表例です。ただし標高はあくまで傾向であり、製茶が悪ければ高地のお茶でも台無しになります。"
+    },
+    {
+     "h": "フラッシュ、収穫時期",
+     "p": "フラッシュとは収穫の時期を意味します。春のダージリン・ファーストフラッシュは軽やかで花の香りがし、初夏のセカンドフラッシュにはマスカテルの風味が見られます。日本の新茶や中国の明前茶のような一番摘みは希少で香りが澄んでおり、それに見合った価格が付けられます。"
+    },
+    {
+     "h": "シングルオリジンとブレンド",
+     "p": "シングルオリジンのお茶は一つの土地と茶園をそのまま表し、ブレンドは一貫した風味を設計します。個性を求めるならシングルオリジン、日常の安定感を求めるならブレンドを選びましょう。"
+    }
+   ],
+   "km": [
+    {
+     "h": "រយៈកម្ពស់ប្រាប់អ្វីខ្លះ",
+     "p": "ចម្ការនៅទីខ្ពស់ត្រជាក់ជាង និងមានភាពខុសគ្នារវាងថ្ងៃនិងយប់ធំជាង ដូច្នេះស្លឹកលូតលាស់យឺត និងមានទំនោរទៅរកជម្រៅឆ្ងាញ់ និងក្លិនល្អិត។ តែដាជីលីង និងតែភ្នំខ្ពស់តៃវ៉ាន់ជាឧទាហរណ៍បុរាណ។ ទោះយ៉ាងណា រយៈកម្ពស់គ្រាន់តែជាទំនោរប៉ុណ្ណោះ ការកែច្នៃមិនល្អនៅតែអាចធ្វើឱ្យតែដាំនៅទីខ្ពស់ខូចបាន។"
+    },
+    {
+     "h": "ហ្វ្លាស់ គឺរដូវប្រមូលផល",
+     "p": "ហ្វ្លាស់មានន័យថាពេលប្រមូលផល។ ហ្វ្លាស់ទីមួយនៃតែដាជីលីងនៅនិទាឃរដូវស្រាល និងក្លិនផ្កា ហ្វ្លាស់ទីពីរនៅដើមរដូវក្តៅបង្ហាញក្លិនម៉ាស្កាថេល។ ការរើសដំបូងដូចជាស៊ីនឆាជប៉ុន និងតែមុនឈីងមីងចិន មានតិច ក្លិនច្បាស់ និងមានតម្លៃសមនឹងនោះ។"
+    },
+    {
+     "h": "ប្រភពតែមួយទល់នឹងតែដែលលាយ",
+     "p": "តែប្រភពតែមួយបង្ហាញកន្លែង និងចម្ការមួយតាមសភាពដើម ចំណែកតែដែលលាយរចនារសជាតិថេរ។ ចូរជ្រើសរើសប្រភពតែមួយសម្រាប់លក្ខណៈពិសេស និងតែដែលលាយសម្រាប់ភាពទុកចិត្តបានប្រចាំថ្ងៃ។"
+    }
+   ],
    "ko": [
     {
      "h": "고도가 말해주는 것",
@@ -10179,6 +12269,160 @@ window.TEAFaiCulture = [
     {
      "h": "단일 원산지와 블렌딩",
      "p": "단일 원산지(싱글 오리진)는 한 산지·한 다원의 개성을 그대로 보여주고, 블렌딩은 균일한 맛을 설계합니다. 개성을 즐기려면 단일 원산지, 매일 같은 맛을 원하면 블렌딩이 맞습니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Өндөр юу хэлдэг вэ",
+     "p": "Өндөр цэцэрлэгүүд сэрүүн, өдөр шөнийн зөрүү их байдаг тул навч удаан ургаж, тааламжтай гүн, нарийн үнэрт рүү хандах хандлагатай. Даржилинг, Тайванийн өндөр уулын цай сонгодог жишээ юм. Гэхдээ өндөр бол зөвхөн хандлага юм; муу боловсруулалт өндөрт ургасан цайг ч муутгаж болно."
+    },
+    {
+     "h": "Флаш, ургац хураалтын улирал",
+     "p": "Флаш нь хураалтын хугацааг хэлнэ. Даржилингийн хаврын эхний флаш хөнгөн, цэцэглэг; зуны эхний хоёр дахь флаш маскател ноотыг харуулдаг. Японы шинча, Хятадын Чинмингийн өмнөх цай шиг эхний түүвэр ховор, үнэрт нь цэвэр, үнэ нь ч тэр дагуу байдаг."
+    },
+    {
+     "h": "Нэг гарал үүсэл ба холимог",
+     "p": "Нэг гарал үүслийн цай нэг газар, цэцэрлэгийг байгаагаар нь харуулдаг бол холимог тогтвортой амтыг зохиодог. Онцлогт нь нэг гарал үүслийг, өдөр тутмын найдвартай байдалд холимгийг сонго."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Apa yang diberitahu oleh ketinggian",
+     "p": "Ladang tinggi lebih sejuk dengan perbezaan siang-malam yang lebih besar, jadi daun tumbuh perlahan dan cenderung ke arah kedalaman gurih dan aroma halus. Darjeeling dan teh gunung tinggi Taiwan ialah contoh klasik. Walau bagaimanapun, ketinggian hanyalah kecenderungan; pemprosesan yang lemah masih boleh merosakkan teh yang ditanam tinggi."
+    },
+    {
+     "h": "Flush, musim penuaian",
+     "p": "Flush bermakna masa penuaian. Flush pertama Darjeeling pada musim bunga adalah ringan dan berbunga; flush kedua pada awal musim panas menunjukkan nota muscatel. Petikan pertama seperti shincha Jepun dan teh pra-Qingming China adalah terhad, jernih aromanya, dan berharga sewajarnya."
+    },
+    {
+     "h": "Asal tunggal berbanding adunan",
+     "p": "Teh asal tunggal menunjukkan satu tempat dan ladang seadanya, manakala adunan mereka bentuk rasa yang tekal. Pilih asal tunggal untuk watak, adunan untuk kebolehpercayaan harian."
+    }
+   ],
+   "my": [
+    {
+     "h": "အမြင့်က ဘာပြောပြသနည်း",
+     "p": "မြင့်သော ဥယျာဉ်များသည် ပိုအေးပြီး နေ့နှင့်ည ကွာခြားမှု ပိုကြီးသဖြင့် အရွက်များ နှေးကွေးစွာ ကြီးထွားပြီး အရသာနက်ရှိုင်းမှုနှင့် နူးညံ့သောအနံ့သို့ ဦးတည်လေ့ရှိသည်။ Darjeeling နှင့် ထိုင်ဝမ် တောင်မြင့်လက်ဖက်များသည် ဂန္ထဝင် ဥပမာများဖြစ်သည်။ သို့သော် အမြင့်သည် သဘောထားတစ်ခုသာဖြစ်သည်။ စီမံဆောင်ရွက်မှု ညံ့လျှင် မြင့်မားစွာ စိုက်ပျိုးထားသော လက်ဖက်ကိုပင် ပျက်စီးစေနိုင်သည်။"
+    },
+    {
+     "h": "Flush၊ ခူးဆွတ်ရာသီ",
+     "p": "Flush ဆိုသည်မှာ ခူးဆွတ်ချိန်ကို ဆိုလိုသည်။ နွေဦးတွင် Darjeeling first flush သည် ပေါ့ပါးပြီး ပန်းနံ့ရသည်။ နွေရာသီအစောပိုင်းတွင် second flush သည် muscatel အရသာများကို ပြသသည်။ ဂျပန် shincha နှင့် တရုတ် Qingming မတိုင်မီ လက်ဖက်ကဲ့သို့သော ပထမခူးဆွတ်မှုများသည် ရှားပါးပြီး အနံ့ကြည်လင်ကာ ထိုအတိုင်း စျေးနှုန်းသတ်မှတ်ထားသည်။"
+    },
+    {
+     "h": "ဒေသတစ်ခုတည်းထွက်နှင့် ရောစပ်မှု",
+     "p": "ဒေသတစ်ခုတည်းထွက် လက်ဖက် (single origin) သည် နေရာတစ်ခုနှင့် ဥယျာဉ်တစ်ခုကို ရှိသည့်အတိုင်း ပြသပြီး ရောစပ်မှုများသည် တသမတ်တည်း အရသာကို ဒီဇိုင်းဆွဲသည်။ ထူးခြားမှုအတွက် ဒေသတစ်ခုတည်းထွက်ကို၊ နေ့စဉ် စိတ်ချရမှုအတွက် ရောစပ်မှုများကို ရွေးပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Wat hoogte u vertelt",
+     "p": "Hoge tuinen zijn koeler met grotere schommelingen tussen dag en nacht, dus groeien de bladeren langzaam en neigen ze naar hartige diepte en verfijnd aroma. Darjeeling en Taiwanese hooggebergte-theeën zijn klassieke voorbeelden. Hoogte is echter slechts een tendens; slechte verwerking kan een hoog geteelde thee nog steeds bederven."
+    },
+    {
+     "h": "Flush, het oogstseizoen",
+     "p": "Flush betekent de oogsttijd. Darjeeling first flush in de lente is licht en bloemig; second flush in de vroege zomer toont muscateltonen. Eerste plukken zoals Japanse shincha en Chinese thee van vóór Qingming zijn schaars, helder van aroma en dienovereenkomstig geprijsd."
+    },
+    {
+     "h": "Single origin versus melange",
+     "p": "Thee van één herkomst (single origin) toont één plaats en tuin zoals die is, terwijl melanges een consistente smaak ontwerpen. Kies single origin voor karakter, melanges voor dagelijkse betrouwbaarheid."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Co mówi wysokość",
+     "p": "Wysokie ogrody są chłodniejsze, z większymi wahaniami dzień-noc, więc liście rosną powoli i skłaniają się ku wytrawnej głębi i delikatnemu aromatowi. Darjeeling i tajwańskie herbaty wysokogórskie to klasyczne przykłady. Wysokość to jednak tylko tendencja; złe przetwarzanie może nadal zepsuć herbatę z wysoka."
+    },
+    {
+     "h": "Flush, sezon zbiorów",
+     "p": "Flush oznacza czas zbioru. Darjeeling first flush wiosną jest lekki i kwiatowy; second flush wczesnym latem pokazuje nuty muszkatelowe. Pierwsze zbiory, jak japońska shincha i chińska herbata sprzed Qingming, są rzadkie, czyste w aromacie i odpowiednio wycenione."
+    },
+    {
+     "h": "Single origin a mieszanka",
+     "p": "Herbata single origin, z jednego pochodzenia, pokazuje jedno miejsce i ogród takimi, jakie są, a mieszanki projektują spójny smak. Wybieraj single origin dla charakteru, mieszanki dla codziennej niezawodności."
+    }
+   ],
+   "pt": [
+    {
+     "h": "O que a altitude revela",
+     "p": "Os jardins altos são mais frios, com maior variação entre dia e noite, por isso as folhas crescem devagar e tendem à profundidade salgada e ao aroma delicado. Os chás de Darjeeling e os chás de alta montanha de Taiwan são exemplos clássicos. A altitude é apenas uma tendência, porém; um processamento ruim ainda pode estragar um chá cultivado em altitude."
+    },
+    {
+     "h": "Flush, a estação de colheita",
+     "p": "Flush significa a época da colheita. O primeiro flush de Darjeeling, na primavera, é leve e floral; o segundo flush, no início do verão, mostra notas de moscatel. As primeiras colheitas, como o shincha japonês e o chá chinês pré-Qingming, são escassas, limpas no aroma e têm preço correspondente."
+    },
+    {
+     "h": "Origem única versus blend",
+     "p": "O chá de origem única mostra um lugar e um jardim como eles são, enquanto os blends projetam um sabor consistente. Escolha a origem única pelo caráter, os blends pela confiabilidade do dia a dia."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что говорит высота",
+     "p": "Высокие сады прохладнее, с большими перепадами между днём и ночью, поэтому листья растут медленно и тяготеют к насыщенной глубине и деликатному аромату. Дарджилинг и высокогорные чаи Тайваня — классические примеры. Однако высота — лишь тенденция; плохая обработка может испортить даже высокогорный чай."
+    },
+    {
+     "h": "Флаш — сезон сбора",
+     "p": "Флаш означает время сбора. Первый сбор Дарджилинга весной лёгкий и цветочный; второй, в начале лета, показывает мускатные ноты. Первые сборы, такие как японский синтя и китайский чай до Цинмина, редки, чисты по аромату и соответственно стоят."
+    },
+    {
+     "h": "Одно происхождение против купажа",
+     "p": "Чай одного происхождения показывает одно место и сад как они есть, а купажи проектируют постоянный вкус. Выбирайте одно происхождение ради характера, купажи — ради повседневной надёжности."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad höjden berättar",
+     "p": "Höga trädgårdar är svalare med större svängningar mellan dag och natt, så bladen växer långsamt och tenderar mot smakrikt djup och delikat arom. Darjeeling och Taiwans högbergs-teer är klassiska exempel. Höjd är dock bara en tendens; dålig bearbetning kan ändå förstöra ett te odlat på hög höjd."
+    },
+    {
+     "h": "Flush, skördesäsongen",
+     "p": "Flush betyder skördetidpunkten. Darjeelings första flush på våren är lätt och blommig; andra flush på försommaren visar muskattoner. Första plockningar som japansk shincha och kinesiskt te före Qingming är knappa, klara i aromen och prissatta därefter."
+    },
+    {
+     "h": "Single origin mot blend",
+     "p": "Te med single origin, ett enda ursprung, visar en plats och en trädgård som de är, medan blends designar en jämn smak. Välj single origin för karaktär, blends för vardaglig pålitlighet."
+    }
+   ],
+   "th": [
+    {
+     "h": "ความสูงบอกอะไร",
+     "p": "สวนที่สูงเย็นกว่าและอุณหภูมิกลางวันกลางคืนต่างกันมาก ใบจึงเติบโตช้าและมีแนวโน้มสู่ความลึกกลมกล่อมและกลิ่นหอมละเอียดอ่อน ดาร์จีลิงและชาภูเขาสูงไต้หวันเป็นตัวอย่างคลาสสิก อย่างไรก็ตามความสูงเป็นเพียงแนวโน้ม การแปรรูปที่ไม่ดียังทำให้ชาที่ปลูกบนที่สูงเสียได้"
+    },
+    {
+     "h": "ฟลัช ฤดูเก็บเกี่ยว",
+     "p": "ฟลัชหมายถึงเวลาเก็บเกี่ยว ดาร์จีลิงเฟิร์สต์ฟลัชในฤดูใบไม้ผลิเบาและมีกลิ่นดอกไม้ เซคันด์ฟลัชต้นฤดูร้อนแสดงกลิ่นมัสคาเทล การเก็บครั้งแรกอย่างชินฉะญี่ปุ่นและชาก่อนชิงหมิงของจีนหายาก กลิ่นหอมใสสะอาด และมีราคาตามนั้น"
+    },
+    {
+     "h": "ซิงเกิลออริจินกับเบลนด์",
+     "p": "ชาซิงเกิลออริจินแสดงสถานที่และสวนเดียวอย่างที่เป็น ขณะที่เบลนด์ออกแบบรสชาติที่สม่ำเสมอ เลือกซิงเกิลออริจินเพื่อเอกลักษณ์ เลือกเบลนด์เพื่อความเชื่อถือได้ในทุกวัน"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Rakım size ne söyler",
+     "p": "Yüksek bahçeler daha serindir ve gece-gündüz farkı daha büyüktür, bu yüzden yapraklar yavaş büyür ve lezzetli derinliğe ve narin aromaya eğilim gösterir. Darjeeling ve Tayvan yüksek dağ çayları klasik örneklerdir. Yine de rakım yalnızca bir eğilimdir; kötü işleme yüksekte yetişen bir çayı yine de bozabilir."
+    },
+    {
+     "h": "Flush, hasat mevsimi",
+     "p": "Flush, hasat zamanlaması anlamına gelir. İlkbaharda Darjeeling birinci hasadı (first flush) hafif ve çiçeksidir; yaz başında ikinci hasat (second flush) misket notaları gösterir. Japon shincha ve Çin Qingming öncesi çay gibi ilk toplamalar kıt, aroma açısından berrak ve buna göre fiyatlandırılmıştır."
+    },
+    {
+     "h": "Tek köken ve harman karşılaştırması",
+     "p": "Tek kökenli çay, bir yeri ve bahçeyi olduğu gibi gösterir; harmanlar ise tutarlı bir tat tasarlar. Karakter için tek kökeni, günlük güvenilirlik için harmanları seçin."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Độ cao cho bạn biết điều gì",
+     "p": "Vườn trà cao mát hơn với chênh lệch ngày đêm lớn hơn, vì vậy lá mọc chậm và có xu hướng đậm đà, hương thơm tinh tế. Darjeeling và trà núi cao Đài Loan là ví dụ điển hình. Tuy nhiên độ cao chỉ là xu hướng; chế biến kém vẫn có thể làm hỏng trà trồng trên cao."
+    },
+    {
+     "h": "Flush, mùa thu hái",
+     "p": "Flush nghĩa là thời điểm thu hái. Darjeeling first flush vào mùa xuân nhẹ và hương hoa; second flush vào đầu mùa hè thể hiện hương muscatel. Những đợt hái đầu như shincha Nhật Bản và trà tiền Thanh Minh của Trung Quốc khan hiếm, hương thơm trong trẻo, và có giá tương xứng."
+    },
+    {
+     "h": "Đơn nguồn gốc và pha trộn",
+     "p": "Trà đơn nguồn gốc thể hiện một nơi và một vườn như chính nó, trong khi hỗn hợp thiết kế hương vị nhất quán. Chọn đơn nguồn gốc cho cá tính, hỗn hợp cho độ tin cậy hằng ngày."
     }
    ],
    "zh-CN": [
@@ -10204,18 +12448,104 @@ window.TEAFaiCulture = [
    "black-darjeeling-first"
   ],
   "summary": {
+   "ar": "ملصقات المنشأ تتيح التنبؤ بالنكهة. شرح للارتفاع وموسم الحصاد (الفلاش) والمنشأ الأحادي.",
+   "da": "Oprindelsesetiketter lader dig forudsige smagen. Højde, høst-flush og single origin, forklaret.",
+   "de": "Herkunftsangaben lassen den Geschmack vorhersagen. Höhe, Ernte-Flush und Single Origin, erklärt.",
    "en": "Origin labels let you predict flavor. Altitude, harvest flush, and single origin explained.",
+   "es": "Las etiquetas de origen permiten predecir el sabor. Altitud, temporada de cosecha (flush) y origen único explicados.",
+   "fi": "Alkuperämerkinnät antavat ennustaa makua. Korkeus, sadonkorjuun flush ja single origin selitettyinä.",
+   "fr": "Les étiquettes d'origine permettent de prévoir la saveur. Altitude, récolte (flush) et origine unique expliqués.",
+   "hi": "मूल स्थान के लेबल से स्वाद का अनुमान लगाया जा सकता है। ऊँचाई, कटाई का फ़्लश और सिंगल ओरिजिन की व्याख्या।",
+   "ind": "Label asal memungkinkan Anda memprediksi rasa. Ketinggian, flush panen, dan asal tunggal dijelaskan.",
+   "it": "Le etichette di origine permettono di prevedere il sapore. Altitudine, flush di raccolta e singola origine, spiegati.",
+   "ja": "産地表示から風味を予測できます。標高、収穫時期を表すフラッシュ、シングルオリジンを解説します。",
+   "km": "ស្លាកប្រភពដើមជួយឱ្យទាយរសជាតិបាន។ ពន្យល់អំពីរយៈកម្ពស់ រដូវប្រមូលផល (ហ្វ្លាស់) និងប្រភពតែមួយ។",
    "ko": "포장의 산지 표기를 읽으면 맛을 짐작할 수 있습니다. 고도, 수확 시기(플러시), 단일 원산지의 의미를 정리했습니다.",
+   "mn": "Гарал үүслийн шошго амтыг таамаглах боломжийг олгодог. Өндөр, ургац хураалтын үе (флаш), нэг гарал үүслийг тайлбарлав.",
+   "ms": "Label asal membolehkan anda meramalkan rasa. Ketinggian, flush penuaian dan asal tunggal diterangkan.",
+   "my": "မူလဒေသ အညွှန်းများသည် အရသာကို ခန့်မှန်းနိုင်စေသည်။ အမြင့်၊ ခူးဆွတ်ရာသီ flush နှင့် single origin တို့ကို ရှင်းပြထားသည်။",
+   "nl": "Herkomstlabels laten u de smaak voorspellen. Hoogte, oogstpluk (flush) en single origin uitgelegd.",
+   "pl": "Etykiety pochodzenia pozwalają przewidzieć smak. Wysokość, zbiór sezonowy (flush) i single origin wyjaśnione.",
+   "pt": "Os rótulos de origem permitem prever o sabor. Altitude, flush de colheita e origem única, explicados.",
+   "ru": "Надписи о происхождении позволяют предсказать вкус. Высота, сезон сбора (флаш) и одно происхождение.",
+   "sv": "Ursprungsetiketter låter dig förutse smaken. Höjd, skörde-flush och single origin, förklarat.",
+   "th": "ฉลากแหล่งกำเนิดช่วยให้คาดเดารสชาติได้ อธิบายความสูง ฟลัชการเก็บเกี่ยว และซิงเกิลออริจิน (single origin)",
+   "tur": "Köken etiketleri tadı tahmin etmenizi sağlar. Rakım, hasat dönemi (flush) ve tek köken anlatılıyor.",
+   "vi": "Nhãn nguồn gốc giúp bạn dự đoán hương vị. Giải thích độ cao, vụ hái và đơn nguồn gốc (single origin).",
    "zh-CN": "读懂包装上的产地标注，就能推测味道。整理海拔、采摘时期（flush）、单一产地的含义。"
   },
   "title": {
+   "ar": "قراءة المنشأ — الارتفاع وموسم القطف والمنشأ الأحادي",
+   "da": "At læse oprindelse — højde, flush, single origin",
+   "de": "Herkunft lesen — Höhe, Flush, Single Origin",
    "en": "Reading Origin — Altitude, Flush, Single Origin",
+   "es": "Leer el origen — altitud, cosecha, origen único",
+   "fi": "Alkuperän lukeminen — korkeus, sadonkorjuukausi (flush), yhden alkuperän tee",
+   "fr": "Lire l'origine — altitude, récolte, origine unique",
+   "hi": "मूल स्थान पढ़ना — ऊँचाई, फ़्लश, सिंगल ओरिजिन",
+   "ind": "Membaca Asal — Ketinggian, Flush, Asal Tunggal",
+   "it": "Leggere l'origine — Altitudine, flush, singola origine",
+   "ja": "産地を読む ― 標高、フラッシュ、シングルオリジン",
+   "km": "ការអានប្រភពដើម — រយៈកម្ពស់ រដូវប្រមូលផល និងប្រភពតែមួយ",
    "ko": "산지 읽는 법 — 고도, 플러시, 단일 원산지",
+   "mn": "Гарал үүслийг унших — өндөр, ургац хураалтын үе, нэг гарал үүсэл",
+   "ms": "Membaca Asal — Ketinggian, Flush, Asal Tunggal",
+   "my": "မူလဒေသကို ဖတ်ခြင်း — အမြင့်၊ ခူးဆွတ်ရာသီ (flush)၊ ဒေသတစ်ခုတည်းထွက်",
+   "nl": "Herkomst lezen — hoogte, plukperiode (flush), single origin",
+   "pl": "Czytanie pochodzenia — wysokość, zbiór (flush), single origin",
+   "pt": "Como ler a origem — altitude, flush, origem única",
+   "ru": "Как читать происхождение — высота, сбор, одно происхождение",
+   "sv": "Att läsa ursprung — höjd, flush, single origin",
+   "th": "อ่านแหล่งกำเนิด — ความสูง ฟลัช ซิงเกิลออริจิน",
+   "tur": "Kökeni Okumak — Rakım, Hasat Dönemi, Tek Köken",
+   "vi": "Đọc nguồn gốc — Độ cao, vụ hái, đơn nguồn gốc",
    "zh-CN": "读懂产地 — 海拔、采摘季、单一产地"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "القبض يقطع الدهن",
+     "p": "تانينات الشاي تنظّف الدهن من الحنك، لذا تناسب الشايات كاملة القوام مثل البو-إر والأولونغ اللحوم الدسمة والمقليات. وعادة تقديم الشاي مع الديم سم في الصين تتبع المنطق نفسه."
+    },
+    {
+     "h": "شاي قوي للحلاوة",
+     "p": "مع الحلويات، يعيد الشاي الأسود القوي أو الأولونغ المحمّص التوازن. أما الشاي الأبيض والأخضر الرقيقان فيختفيان، على العكس، تحت الطعام كثير التوابل؛ رافقهما بأطباق خفيفة أو استمتع بهما وحدهما."
+    },
+    {
+     "h": "مواءمة اتجاه الرائحة",
+     "p": "الشاي الزهري يناسب السلطات الخفيفة وحلويات الفاكهة، والشاي المدخّن يناسب المشويات، وشاي الأعشاب يناسب الأطباق المتبلة. لا توجد إجابة واحدة؛ ابدأ بجعل رائحة الشاي أخف بدرجة من الطعام أو مشابهة له."
+    }
+   ],
+   "da": [
+    {
+     "h": "Sammensnerpning skærer igennem fedt",
+     "p": "Teens tanniner renser fedt fra ganen, så fyldige teer som pu-erh og oolong passer til fedt kød og stegt mad. Den kinesiske skik at servere te til dim sum følger samme logik."
+    },
+    {
+     "h": "Stærk te til sødme",
+     "p": "Til søde desserter genopretter stærk sort te eller ristet oolong balancen. Delikate hvide og grønne teer forsvinder derimod under kraftigt krydret mad; par dem med lette retter eller nyd dem alene."
+    },
+    {
+     "h": "At matche aromaens retning",
+     "p": "Blomstrede teer passer til lette salater og frugtdesserter, røgede teer passer til grillet mad, og urteteer passer til krydrede retter. Der findes ikke ét svar; begynd med at holde teens aroma et trin lettere end maden eller lignende den."
+    }
+   ],
+   "de": [
+    {
+     "h": "Adstringenz schneidet Fett",
+     "p": "Teetannine reinigen den Gaumen von Fett, daher passen vollmundige Tees wie Pu-Erh und Oolong zu fettem Fleisch und frittiertem Essen. Der chinesische Brauch, Tee zu Dim Sum zu servieren, folgt derselben Logik."
+    },
+    {
+     "h": "Starker Tee zu Süße",
+     "p": "Zu süßen Desserts stellt starker Schwarztee oder gerösteter Oolong das Gleichgewicht wieder her. Feine Weiß- und Grüntees hingegen verschwinden unter stark gewürztem Essen; paaren Sie sie mit leichten Gerichten oder genießen Sie sie allein."
+    },
+    {
+     "h": "Die Aromarichtung abstimmen",
+     "p": "Blumige Tees passen zu leichten Salaten und Fruchtdesserts, rauchige Tees zu gegrilltem Essen und Kräutertees zu gewürzten Gerichten. Es gibt keine einzige Antwort; beginnen Sie damit, das Teearoma einen Schritt leichter als das Essen oder ihm ähnlich zu halten."
+    }
+   ],
    "en": [
     {
      "h": "Astringency cuts fat",
@@ -10230,6 +12560,118 @@ window.TEAFaiCulture = [
      "p": "Floral teas suit light salads and fruit desserts, smoky teas suit grilled food, and herbal teas suit spiced dishes. There is no single answer; start by keeping the tea aroma a step lighter than, or similar to, the food."
     }
    ],
+   "es": [
+    {
+     "h": "La astringencia corta la grasa",
+     "p": "Los taninos del té limpian la grasa del paladar, así que los tés con cuerpo como el pu-erh y el oolong convienen a carnes grasas y frituras. La costumbre china de servir té con dim sum sigue la misma lógica."
+    },
+    {
+     "h": "Té fuerte para el dulzor",
+     "p": "Con postres dulces, el té negro fuerte o el oolong tostado restablecen el equilibrio. Los tés blancos y verdes delicados, en cambio, desaparecen bajo comida muy condimentada; marídelos con platos ligeros o disfrútelos solos."
+    },
+    {
+     "h": "Ajustar la dirección del aroma",
+     "p": "Los tés florales convienen a ensaladas ligeras y postres de fruta, los tés ahumados a la parrilla y las infusiones de hierbas a platos especiados. No hay una única respuesta; empiece manteniendo el aroma del té un paso más ligero que la comida, o similar a ella."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Supistavuus leikkaa rasvan",
+     "p": "Teen tanniinit puhdistavat rasvan suulaesta, joten täyteläiset teet, kuten pu-erh ja oolong, sopivat rikkaaseen lihaan ja paistettuun ruokaan. Kiinalainen tapa tarjota teetä dim sumin kanssa noudattaa samaa logiikkaa."
+    },
+    {
+     "h": "Vahva tee makeudelle",
+     "p": "Makeiden jälkiruokien kanssa vahva musta tee tai paahdettu oolong palauttaa tasapainon. Hienostuneet valkoiset ja vihreät teet sen sijaan katoavat voimakkaasti maustetun ruoan alle; yhdistä ne kevyisiin ruokiin tai nauti niistä yksinään."
+    },
+    {
+     "h": "Aromin suunnan sovittaminen",
+     "p": "Kukkaiset teet sopivat kevyisiin salaatteihin ja hedelmäjälkiruokiin, savuiset teet grillattuun ruokaan ja yrttiteet maustettuihin ruokiin. Yhtä vastausta ei ole; aloita pitämällä teen aromi askeleen kevyempänä kuin ruoka tai sen kaltaisena."
+    }
+   ],
+   "fr": [
+    {
+     "h": "L'astringence coupe le gras",
+     "p": "Les tanins du thé nettoient le gras du palais, si bien que les thés corsés comme le pu-erh et l'oolong conviennent aux viandes riches et aux fritures. La coutume chinoise de servir du thé avec les dim sum suit la même logique."
+    },
+    {
+     "h": "Un thé fort pour le sucré",
+     "p": "Avec les desserts sucrés, un thé noir fort ou un oolong torréfié rétablit l'équilibre. Les thés blancs et verts délicats, en revanche, disparaissent sous les plats très assaisonnés ; associez-les à des plats légers ou dégustez-les seuls."
+    },
+    {
+     "h": "Accorder la direction aromatique",
+     "p": "Les thés floraux conviennent aux salades légères et aux desserts aux fruits, les thés fumés aux grillades, et les tisanes aux plats épicés. Il n'y a pas de réponse unique ; commencez par garder l'arôme du thé un cran plus léger que le plat, ou semblable à lui."
+    }
+   ],
+   "hi": [
+    {
+     "h": "कसैलापन वसा को काटता है",
+     "p": "चाय के टैनिन तालू से वसा साफ़ करते हैं, इसलिए पुएर और ऊलोंग जैसी भरपूर शरीर वाली चाय समृद्ध मांस और तले हुए भोजन के लिए उपयुक्त हैं। डिम सम के साथ चाय परोसने की चीनी परंपरा भी उसी तर्क का पालन करती है।"
+    },
+    {
+     "h": "मिठास के लिए तेज़ चाय",
+     "p": "मीठे डेज़र्ट के साथ तेज़ काली चाय या भुना हुआ ऊलोंग संतुलन बहाल करता है। इसके विपरीत, नाज़ुक सफ़ेद और हरी चाय भारी मसालेदार भोजन के नीचे गायब हो जाती हैं; उन्हें हल्के व्यंजनों के साथ मिलाएँ या अकेले आनंद लें।"
+    },
+    {
+     "h": "सुगंध की दिशा मिलाना",
+     "p": "फूलों जैसी चाय हल्के सलाद और फल के डेज़र्ट के लिए, धुएँ जैसी चाय ग्रिल किए भोजन के लिए, और हर्बल चाय मसालेदार व्यंजनों के लिए उपयुक्त हैं। कोई एक उत्तर नहीं है; चाय की सुगंध को भोजन से एक कदम हल्का या उसके समान रखकर शुरुआत करें।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Kesepatan memotong lemak",
+     "p": "Tanin teh membersihkan lemak dari langit-langit mulut, sehingga teh berbadan penuh seperti pu-erh dan teh oolong cocok dengan daging kaya dan makanan gorengan. Kebiasaan Tiongkok menyajikan teh dengan dim sum mengikuti logika yang sama."
+    },
+    {
+     "h": "Teh kuat untuk kemanisan",
+     "p": "Dengan hidangan penutup manis, teh hitam kuat atau teh oolong panggang memulihkan keseimbangan. Sebaliknya, teh putih dan teh hijau yang halus hilang di bawah makanan berbumbu kuat; padankan dengan hidangan ringan atau nikmati sendiri."
+    },
+    {
+     "h": "Menyesuaikan arah aroma",
+     "p": "Teh floral cocok dengan salad ringan dan hidangan penutup buah, teh berasap cocok dengan makanan panggang, dan teh herbal cocok dengan hidangan berbumbu. Tidak ada satu jawaban; mulailah dengan menjaga aroma teh selangkah lebih ringan dari makanan, atau mirip dengannya."
+    }
+   ],
+   "it": [
+    {
+     "h": "L'astringenza taglia il grasso",
+     "p": "I tannini del tè ripuliscono il palato dal grasso, quindi tè corposi come pu-erh e oolong si adattano a carni ricche e fritti. L'usanza cinese di servire il tè con i dim sum segue la stessa logica."
+    },
+    {
+     "h": "Tè forte per la dolcezza",
+     "p": "Con i dolci zuccherati, un tè nero forte o un oolong tostato ristabilisce l'equilibrio. I delicati tè bianchi e verdi, al contrario, scompaiono sotto cibi molto conditi; abbinateli a piatti leggeri o gustateli da soli."
+    },
+    {
+     "h": "Abbinare la direzione dell'aroma",
+     "p": "I tè floreali si adattano a insalate leggere e dolci alla frutta, i tè affumicati ai cibi alla griglia e le tisane alle pietanze speziate. Non c'è un'unica risposta; iniziate mantenendo l'aroma del tè un passo più leggero di quello del cibo, o simile a esso."
+    }
+   ],
+   "ja": [
+    {
+     "h": "渋みが脂肪を切る",
+     "p": "お茶のタンニンは口の中の脂肪をすっきりさせるため、プーアル茶や烏龍茶のようなコクのあるお茶は、濃厚な肉料理や揚げ物に合います。飲茶にお茶を添える中国の習慣も、同じ理屈によるものです。"
+    },
+    {
+     "h": "甘さには強いお茶を",
+     "p": "甘いデザートには、強い紅茶や焙煎した烏龍茶がバランスを取り戻します。反対に繊細な白茶や緑茶は、味付けの濃い料理の下では消えてしまいます。軽い料理と合わせるか、そのまま楽しみましょう。"
+    },
+    {
+     "h": "香りの方向性を合わせる",
+     "p": "花の香りのお茶は軽いサラダや果物のデザートに、スモーキーなお茶は焼き料理に、ハーブティーはスパイスの効いた料理に合います。正解は一つではありません。まず、お茶の香りを料理より一段軽くするか、似た方向にすることから始めましょう。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ភាពចត់កាត់ខ្លាញ់",
+     "p": "សារធាតុតានីនក្នុងតែលាងខ្លាញ់ចេញពីអណ្តាត ដូច្នេះតែដែលមានភាពធ្ងន់ពេញលេញដូចជាតែពូអឺ និងតែអូលុង សមនឹងសាច់ខ្លាញ់ និងអាហារចៀន។ ទំនៀមចិននៃការផ្តល់តែជាមួយឌីមសាំ ក៏ធ្វើតាមហេតុផលដូចគ្នា។"
+    },
+    {
+     "h": "តែខ្លាំងសម្រាប់ភាពផ្អែម",
+     "p": "ជាមួយបង្អែមផ្អែម តែខ្មៅខ្លាំង ឬតែអូលុងលីង ស្តារតុល្យភាពឡើងវិញ។ ផ្ទុយទៅវិញ តែស និងតែបៃតងល្អិត នឹងបាត់ទៅក្រោមអាហារគ្រឿងខ្លាំង ចូរផ្គូផ្គងវាជាមួយម្ហូបស្រាល ឬរីករាយនឹងវាតែម្នាក់ឯង។"
+    },
+    {
+     "h": "ការផ្គូផ្គងទិសដៅក្លិន",
+     "p": "តែក្លិនផ្កាសមនឹងសាឡាត់ស្រាល និងបង្អែមផ្លែឈើ តែមានក្លិនផ្សែងសមនឹងអាហារដុត និងតែឱសថសមនឹងម្ហូបគ្រឿងទេស។ គ្មានចម្លើយតែមួយទេ ចូរចាប់ផ្តើមដោយរក្សាក្លិនតែឱ្យស្រាលជាងអាហារមួយកម្រិត ឬស្រដៀងនឹងអាហារ។"
+    }
+   ],
    "ko": [
     {
      "h": "떫음은 기름을 씻는다",
@@ -10242,6 +12684,160 @@ window.TEAFaiCulture = [
     {
      "h": "향의 방향 맞추기",
      "p": "꽃향 차는 가벼운 샐러드나 과일 디저트, 훈연향 차는 구운 음식, 허브향 차는 향신료 음식과 방향이 맞습니다. 정답은 없으니, 음식보다 차 향이 한 단계 가볍거나 비슷하게 맞추는 감각으로 시작해 보세요."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Агшаагч чанар өөх тосыг арилгадаг",
+     "p": "Цайны таннин амнаас өөх тосыг цэвэрлэдэг тул пуэр, улонг шиг бүрэн биетэй цай өөх тостой мах, шарсан хоолонд тохирдог. Хятадын дим сумтай цай өгөх заншил ч ижил логикийг дагадаг."
+    },
+    {
+     "h": "Чихэрлэгт хүчтэй цай",
+     "p": "Чихэрлэг амттантай хүчтэй хар цай эсвэл хуурсан улонг тэнцвэрийг сэргээдэг. Харин нарийн цагаан, ногоон цай хүчтэй амталсан хоолны дор алга болдог; тэдгээрийг хөнгөн хоолтой хослуул эсвэл дангаар нь таашаа."
+    },
+    {
+     "h": "Үнэртийн чиглэлийг тааруулах",
+     "p": "Цэцэглэг цай хөнгөн салат, жимсний амттанда, утаалаг цай шарсан хоолонд, ургамлын цай халуун ногоотой хоолонд тохирдог. Ганц хариулт байхгүй; цайны үнэртийг хоолноос нэг шат хөнгөн эсвэл төстэй байлгахаас эхэл."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Kekelatan memotong lemak",
+     "p": "Tanin teh membersihkan lemak dari lelangit, jadi teh berbadan penuh seperti pu-erh dan teh oolong sesuai dengan daging kaya dan makanan bergoreng. Adat Cina menghidangkan teh dengan dim sum mengikut logik yang sama."
+    },
+    {
+     "h": "Teh kuat untuk kemanisan",
+     "p": "Dengan pencuci mulut manis, teh hitam kuat atau teh oolong panggang memulihkan keseimbangan. Sebaliknya, teh putih dan teh hijau yang halus hilang di bawah makanan yang berperisa kuat; padankannya dengan hidangan ringan atau nikmatinya bersendirian."
+    },
+    {
+     "h": "Memadankan arah aroma",
+     "p": "Teh berbunga sesuai dengan salad ringan dan pencuci mulut buah, teh berasap sesuai dengan makanan panggang, dan teh herba sesuai dengan hidangan berempah. Tiada satu jawapan; mulakan dengan mengekalkan aroma teh selangkah lebih ringan daripada makanan, atau serupa dengannya."
+    }
+   ],
+   "my": [
+    {
+     "h": "ဖန်သက်မှုက အဆီကို ဖြတ်သည်",
+     "p": "လက်ဖက် tannin များသည် အာခေါင်မှ အဆီကို သန့်စင်ပေးသဖြင့် pu-erh နှင့် အူလောင်လက်ဖက်ကဲ့သို့သော ပြည့်ဝသော လက်ဖက်များသည် ပြည့်ဝသော အသားနှင့် ကြော်ထားသော အစားအစာနှင့် သင့်တော်သည်။ Dim sum နှင့် လက်ဖက်ရည် တွဲဖက်တည်ခင်းသော တရုတ် ဓလေ့သည် တူညီသော ယုတ္တိကို လိုက်နာသည်။"
+    },
+    {
+     "h": "ချိုမြိန်မှုအတွက် ပြင်းသောလက်ဖက်",
+     "p": "ချိုသော အချိုပွဲများနှင့်အတူ ပြင်းသော လက်ဖက်ခြောက် သို့မဟုတ် လှော်ထားသော အူလောင်လက်ဖက်သည် ဟန်ချက်ကို ပြန်လည်ရရှိစေသည်။ ဆန့်ကျင်ဘက်အနေဖြင့် နူးညံ့သော လက်ဖက်ဖြူနှင့် လက်ဖက်စိမ်းတို့သည် အရသာပြင်းစွာ ချက်ထားသော အစားအစာအောက်တွင် ပျောက်ကွယ်သွားသည်။ ၎င်းတို့ကို ပေါ့ပါးသော ဟင်းလျာများနှင့် တွဲဖက်ပါ သို့မဟုတ် သက်သက် ခံစားပါ။"
+    },
+    {
+     "h": "အနံ့ ဦးတည်ချက်ကို ကိုက်ညီစေခြင်း",
+     "p": "ပန်းနံ့လက်ဖက်များသည် ပေါ့ပါးသော အသုပ်များနှင့် သစ်သီးအချိုပွဲများနှင့် သင့်တော်သည်။ မီးခိုးနံ့လက်ဖက်များသည် ကင်ထားသော အစားအစာနှင့် သင့်တော်ပြီး ဆေးဖက်ဝင်အပင် လက်ဖက်များသည် အမွှေးအကြိုင်ပါသော ဟင်းလျာများနှင့် သင့်တော်သည်။ တစ်ခုတည်းသော အဖြေ မရှိပါ။ လက်ဖက်အနံ့ကို အစားအစာထက် တစ်ဆင့် ပေါ့ပါးအောင် သို့မဟုတ် ဆင်တူအောင် ထားခြင်းဖြင့် စတင်ပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Astringentie snijdt door vet",
+     "p": "Theetannines verwijderen vet van het gehemelte, dus volle theeën zoals pu-erh en oolong passen bij rijk vlees en gefrituurd voedsel. De Chinese gewoonte om thee bij dimsum te serveren volgt dezelfde logica."
+    },
+    {
+     "h": "Sterke thee bij zoetheid",
+     "p": "Bij zoete desserts herstelt sterke zwarte thee of geroosterde oolong de balans. Verfijnde witte en groene theeën verdwijnen daarentegen onder zwaar gekruid voedsel; combineer ze met lichte gerechten of geniet ervan op zichzelf."
+    },
+    {
+     "h": "De aromarichting afstemmen",
+     "p": "Bloemige theeën passen bij lichte salades en fruitdesserts, rokerige theeën bij gegrild voedsel, en kruidentheeën bij gekruide gerechten. Er is geen enkel antwoord; begin ermee het theearoma een stap lichter dan, of vergelijkbaar met, het voedsel te houden."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Cierpkość przecina tłuszcz",
+     "p": "Taniny herbaciane oczyszczają podniebienie z tłuszczu, więc pełne herbaty, jak pu-erh i oolong, pasują do bogatego mięsa i smażonego jedzenia. Chiński zwyczaj podawania herbaty do dim sum podąża za tą samą logiką."
+    },
+    {
+     "h": "Mocna herbata do słodyczy",
+     "p": "Przy słodkich deserach mocna czarna herbata lub prażony oolong przywraca równowagę. Delikatne białe i zielone herbaty natomiast znikają pod mocno przyprawionym jedzeniem; łącz je z lekkimi daniami lub ciesz się nimi samymi."
+    },
+    {
+     "h": "Dopasowanie kierunku aromatu",
+     "p": "Kwiatowe herbaty pasują do lekkich sałatek i deserów owocowych, dymne herbaty do grillowanego jedzenia, a ziołowe do przyprawionych dań. Nie ma jednej odpowiedzi; zacznij od utrzymywania aromatu herbaty o krok lżejszego niż jedzenie lub podobnego do niego."
+    }
+   ],
+   "pt": [
+    {
+     "h": "A adstringência corta a gordura",
+     "p": "Os taninos do chá limpam a gordura do paladar, por isso chás encorpados como o pu-erh e o oolong combinam com carnes gordurosas e frituras. O costume chinês de servir chá com dim sum segue a mesma lógica."
+    },
+    {
+     "h": "Chá forte para a doçura",
+     "p": "Com sobremesas doces, o chá preto forte ou o oolong torrado restabelece o equilíbrio. Os chás brancos e verdes delicados, ao contrário, desaparecem sob comida muito temperada; harmonize-os com pratos leves ou desfrute-os sozinhos."
+    },
+    {
+     "h": "Combinar a direção do aroma",
+     "p": "Chás florais combinam com saladas leves e sobremesas de frutas, chás defumados combinam com comida grelhada e chás de ervas combinam com pratos condimentados. Não há uma única resposta; comece mantendo o aroma do chá um passo mais leve do que o da comida, ou semelhante a ele."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Терпкость режет жир",
+     "p": "Танины чая очищают нёбо от жира, поэтому плотные чаи, такие как пуэр и улун, подходят к жирному мясу и жареной еде. Китайский обычай подавать чай с димсамами следует той же логике."
+    },
+    {
+     "h": "Крепкий чай к сладости",
+     "p": "Со сладкими десертами крепкий чёрный чай или прожаренный улун восстанавливает баланс. Деликатные белые и зелёные чаи, напротив, исчезают под сильно приправленной едой; сочетайте их с лёгкими блюдами или наслаждайтесь ими отдельно."
+    },
+    {
+     "h": "Согласование направления аромата",
+     "p": "Цветочные чаи подходят к лёгким салатам и фруктовым десертам, дымные чаи — к еде на гриле, а травяные чаи — к пряным блюдам. Единственного ответа нет; начните с того, чтобы аромат чая был на шаг легче еды или похож на неё."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Strävhet skär igenom fett",
+     "p": "Teets tanniner rensar fett från gommen, så fylliga teer som pu-erh och oolong passar fet köttmat och friterad mat. Den kinesiska seden att servera te till dim sum följer samma logik."
+    },
+    {
+     "h": "Starkt te till sötma",
+     "p": "Till söta desserter återställer starkt svart te eller rostad oolong balansen. Delikata vita och gröna teer försvinner däremot under kraftigt kryddad mat; para dem med lätta rätter eller njut dem ensamma."
+    },
+    {
+     "h": "Att matcha aromens riktning",
+     "p": "Blommiga teer passar lätta sallader och fruktdesserter, rökiga teer passar grillad mat och örtteer passar kryddade rätter. Det finns inget enda svar; börja med att hålla teets arom ett steg lättare än maten, eller liknande den."
+    }
+   ],
+   "th": [
+    {
+     "h": "ความฝาดตัดไขมัน",
+     "p": "แทนนินในชาชำระไขมันจากเพดานปาก ชาเนื้อแน่นอย่างผู่เอ๋อร์และอู่หลงจึงเหมาะกับเนื้อเข้มข้นและอาหารทอด ประเพณีจีนที่เสิร์ฟชากับติ่มซำก็เป็นไปตามตรรกะเดียวกัน"
+    },
+    {
+     "h": "ชาเข้มสำหรับความหวาน",
+     "p": "กับของหวาน ชาดำเข้มหรืออู่หลงคั่วคืนสมดุล ในทางกลับกัน ชาขาวและชาเขียวละเอียดอ่อนจะหายไปใต้อาหารปรุงรสจัด จับคู่กับอาหารเบา ๆ หรือเพลิดเพลินเพียงอย่างเดียว"
+    },
+    {
+     "h": "จับคู่ทิศทางกลิ่นหอม",
+     "p": "ชากลิ่นดอกไม้เหมาะกับสลัดเบาและของหวานผลไม้ ชากลิ่นควันเหมาะกับอาหารย่าง และชาสมุนไพรเหมาะกับอาหารใส่เครื่องเทศ ไม่มีคำตอบเดียว เริ่มด้วยการให้กลิ่นชาเบากว่าอาหารหนึ่งระดับ หรือคล้ายกับอาหาร"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Burukluk yağı keser",
+     "p": "Çay tanenleri damaktan yağı temizler, bu yüzden pu-erh ve ulong gibi dolgun gövdeli çaylar zengin et ve kızarmış yiyeceklere uygundur. Çinlilerin dim sum ile çay servis etme geleneği aynı mantığı izler."
+    },
+    {
+     "h": "Tatlılık için güçlü çay",
+     "p": "Tatlı tatlılarla güçlü siyah çay veya kavrulmuş ulong dengeyi yeniden sağlar. Narin beyaz ve yeşil çaylar ise yoğun baharatlı yiyeceğin altında kaybolur; onları hafif yemeklerle eşleştirin veya tek başına keyfini çıkarın."
+    },
+    {
+     "h": "Aroma yönünü eşleştirmek",
+     "p": "Çiçeksi çaylar hafif salatalara ve meyveli tatlılara, isli çaylar ızgara yiyeceklere, bitkisel çaylar baharatlı yemeklere uygundur. Tek bir cevap yoktur; çay aromasını yemeğinkinden bir adım daha hafif veya ona benzer tutarak başlayın."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Vị chát cắt chất béo",
+     "p": "Tanin trong trà làm sạch chất béo khỏi vòm miệng, vì vậy trà đậm vị như trà phổ nhĩ và trà ô long phù hợp với thịt béo và món chiên. Phong tục Trung Quốc phục vụ trà với dim sum cũng theo cùng logic."
+    },
+    {
+     "h": "Trà mạnh cho vị ngọt",
+     "p": "Với món tráng miệng ngọt, trà đen mạnh hoặc trà ô long rang khôi phục cân bằng. Ngược lại, trà trắng và trà xanh tinh tế biến mất dưới món ăn nêm nếm đậm; hãy kết hợp chúng với món nhẹ hoặc thưởng thức riêng."
+    },
+    {
+     "h": "Kết hợp hướng hương thơm",
+     "p": "Trà hương hoa phù hợp với salad nhẹ và món tráng miệng trái cây, trà khói phù hợp với món nướng, và trà thảo mộc phù hợp với món cay gia vị. Không có một đáp án duy nhất; hãy bắt đầu bằng cách giữ hương trà nhẹ hơn món ăn một bậc, hoặc tương tự món ăn."
     }
    ],
    "zh-CN": [
@@ -10265,18 +12861,104 @@ window.TEAFaiCulture = [
   "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
+   "ar": "شاي قابض للطعام الدسم، وشاي أسود قوي للحلويات: مبادئ المرافقة وتركيبات يُفضّل تجنّبها.",
+   "da": "Sammensnerpende te til fed mad, stærk sort te til søde desserter: parringsprincipper og kombinationer at undgå.",
+   "de": "Adstringierender Tee zu fettem Essen, starker Schwarztee zu süßen Desserts: Paarungsprinzipien und zu vermeidende Kombinationen.",
    "en": "Astringent tea for rich food, strong black tea for sweet desserts: pairing principles and combinations to avoid.",
+   "es": "Té astringente para comida grasa, té negro fuerte para postres dulces: principios de maridaje y combinaciones a evitar.",
+   "fi": "Supistava tee rikkaalle ruoalle, vahva musta tee makeille jälkiruoille: yhdistämisen periaatteet ja vältettävät yhdistelmät.",
+   "fr": "Un thé astringent pour les plats riches, un thé noir fort pour les desserts sucrés : principes d'accord et associations à éviter.",
+   "hi": "समृद्ध भोजन के लिए कसैली चाय, मीठे डेज़र्ट के लिए तेज़ काली चाय: पेयरिंग के सिद्धांत और बचने वाले संयोजन।",
+   "ind": "Teh sepat untuk makanan kaya, teh hitam kuat untuk hidangan penutup manis: prinsip padanan dan kombinasi yang harus dihindari.",
+   "it": "Tè astringente per cibi ricchi, tè nero forte per dolci zuccherati: principi di abbinamento e combinazioni da evitare.",
+   "ja": "濃厚な料理には渋みのあるお茶、甘いデザートには強い紅茶。ペアリングの原則と避けるべき組み合わせを解説します。",
+   "km": "តែចត់សម្រាប់អាហារខ្លាញ់ តែខ្មៅខ្លាំងសម្រាប់បង្អែមផ្អែម៖ គោលការណ៍ផ្គូផ្គង និងការរួមបញ្ចូលដែលគួរជៀសវាង។",
    "ko": "기름진 음식에는 떫은 차, 단 디저트에는 진한 홍차처럼, 페어링의 기본 원칙과 피해야 할 조합을 정리했습니다.",
+   "mn": "Өөх тостой хоолонд агшаагч цай, чихэрлэг амттанда хүчтэй хар цай: хослуулах зарчим, зайлсхийх хослол.",
+   "ms": "Teh kelat untuk makanan kaya, teh hitam kuat untuk pencuci mulut manis: prinsip padanan dan gabungan yang perlu dielakkan.",
+   "my": "ပြည့်ဝသော အစားအစာအတွက် ဖန်သက်သောလက်ဖက်၊ ချိုသော အချိုပွဲများအတွက် ပြင်းသော လက်ဖက်ခြောက် — တွဲဖက်မှု မူများနှင့် ရှောင်ရမည့် ပေါင်းစပ်မှုများ။",
+   "nl": "Astringente thee bij rijk voedsel, sterke zwarte thee bij zoete desserts: combinatieprincipes en te vermijden combinaties.",
+   "pl": "Cierpka herbata do bogatego jedzenia, mocna czarna herbata do słodkich deserów: zasady łączenia i kombinacje, których należy unikać.",
+   "pt": "Chá adstringente para comida gordurosa, chá preto forte para sobremesas doces: princípios de harmonização e combinações a evitar.",
+   "ru": "Терпкий чай к жирной еде, крепкий чёрный чай к сладким десертам: принципы сочетания и комбинации, которых стоит избегать.",
+   "sv": "Strävt te till fet mat, starkt svart te till söta desserter: parningsprinciper och kombinationer att undvika.",
+   "th": "ชาฝาดสำหรับอาหารมันเข้มข้น ชาดำเข้มสำหรับของหวาน หลักการจับคู่และชุดผสมที่ควรหลีกเลี่ยง",
+   "tur": "Zengin yemek için buruk çay, tatlı tatlılar için güçlü siyah çay: eşleştirme ilkeleri ve kaçınılması gereken kombinasyonlar.",
+   "vi": "Trà chát cho món ăn béo, trà đen mạnh cho món tráng miệng ngọt: nguyên tắc kết hợp và những kết hợp cần tránh.",
    "zh-CN": "油腻食物配涩味的茶，甜点配浓红茶：整理搭配的基本原则与应避免的组合。"
   },
   "title": {
+   "ar": "مبادئ مرافقة الشاي للطعام",
+   "da": "Principper for at parre te og mad",
+   "de": "Prinzipien der Tee- und Essenspaarung",
    "en": "Principles of Tea and Food Pairing",
+   "es": "Principios del maridaje de té y comida",
+   "fi": "Teen ja ruoan yhdistämisen periaatteet",
+   "fr": "Principes de l'accord thé et nourriture",
+   "hi": "चाय और भोजन के पेयरिंग के सिद्धांत",
+   "ind": "Prinsip Padanan Teh dan Makanan",
+   "it": "Principi dell'abbinamento tra tè e cibo",
+   "ja": "お茶と料理のペアリングの原則",
+   "km": "គោលការណ៍នៃការផ្គូផ្គងតែជាមួយអាហារ",
    "ko": "차와 음식 페어링의 원칙",
+   "mn": "Цай ба хоолны хослолын зарчим",
+   "ms": "Prinsip Padanan Teh dan Makanan",
+   "my": "လက်ဖက်ရည်နှင့် အစားအစာ တွဲဖက်ခြင်း၏ မူများ",
+   "nl": "Principes van thee- en voedselcombinaties",
+   "pl": "Zasady łączenia herbaty z jedzeniem",
+   "pt": "Princípios da harmonização de chá e comida",
+   "ru": "Принципы сочетания чая и еды",
+   "sv": "Principer för att para te och mat",
+   "th": "หลักการจับคู่ชากับอาหาร",
+   "tur": "Çay ve Yemek Eşleştirmesinin İlkeleri",
+   "vi": "Nguyên tắc kết hợp trà và món ăn",
    "zh-CN": "茶与食物搭配的原则"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "ما هو مؤكد وما ليس كذلك",
+     "p": "بوليفينولات الشاي مثل الكاتيكينات مدروسة على نطاق واسع، لكن ادعاءات أن الشاي يقي من أمراض محددة أو يعالجها تفتقر في الغالب إلى دليل راسخ. يُفهم الشاي على أفضل وجه في أدواره اليومية: الترطيب، ويقظة الكافيين، وإنعاش الحنك بعد الوجبات. كن متشككاً في الشاي الغالي المباع بادعاءات صحية."
+    },
+    {
+     "h": "امتصاص الحديد وتوقيت الوجبات",
+     "p": "تانينات الشاي قد تعيق امتصاص الحديد النباتي، فإذا كان فقر الدم موضع قلق، تجنّب الشاي القوي أثناء الوجبات أو بعدها مباشرة واترك فاصلاً. أطعمة فيتامين C تقلّل هذا التداخل."
+    },
+    {
+     "h": "الحمل والكافيين",
+     "p": "تنصح هيئات صحية كثيرة بإبقاء الكافيين دون نحو 200 mg في اليوم أثناء الحمل. كوبان أو ثلاثة من الشاي الأسود قد تبلغ هذا النطاق، لذا قلّل الاستهلاك واستشر طبيبك أثناء الحمل والرضاعة. بعض شايات الأعشاب ينبغي تجنّبها أيضاً في الحمل، فتحقّق من كل نوع."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad der er sikkert, og hvad der ikke er",
+     "p": "Tepolyfenoler som katekiner studeres bredt, men påstande om, at te forebygger eller behandler specifikke sygdomme, mangler for det meste solid evidens. Te forstås bedst gennem sine daglige roller: væske, vågenhed fra koffein og at friske ganen op efter måltider. Vær skeptisk over for dyre teer, der sælges med sundhedspåstande."
+    },
+    {
+     "h": "Jernoptagelse og måltidstider",
+     "p": "Teens tanniner kan hæmme optagelsen af vegetabilsk jern, så hvis anæmi er en bekymring, undgå stærk te under eller lige efter måltider og lad der være et mellemrum. Fødevarer med C-vitamin reducerer denne forstyrrelse."
+    },
+    {
+     "h": "Graviditet og koffein",
+     "p": "Mange sundhedsmyndigheder råder til at holde koffeinet under omkring 200 mg om dagen under graviditet. To eller tre kopper sort te kan nå det interval, så reducer indtaget og rådfør dig med din læge under graviditet og amning. Nogle urteteer bør også undgås under graviditet, så kontrollér hver slags."
+    }
+   ],
+   "de": [
+    {
+     "h": "Was sicher ist und was nicht",
+     "p": "Teepolyphenole wie Catechine werden breit erforscht, aber Behauptungen, Tee verhindere oder behandle bestimmte Krankheiten, fehlt meist eine solide Evidenz. Tee wird am besten über seine alltäglichen Rollen verstanden: Flüssigkeitszufuhr, Wachheit durch Koffein und das Erfrischen des Gaumens nach Mahlzeiten. Seien Sie skeptisch gegenüber teuren Tees, die mit Gesundheitsbehauptungen verkauft werden."
+    },
+    {
+     "h": "Eisenaufnahme und Mahlzeitenzeitpunkt",
+     "p": "Teetannine können die Aufnahme von pflanzlichem Eisen behindern; wenn Anämie ein Anliegen ist, vermeiden Sie starken Tee während oder direkt nach Mahlzeiten und lassen Sie einen Abstand. Vitamin-C-haltige Lebensmittel verringern diese Beeinträchtigung."
+    },
+    {
+     "h": "Schwangerschaft und Koffein",
+     "p": "Viele Gesundheitsbehörden raten, Koffein während der Schwangerschaft unter etwa 200 mg pro Tag zu halten. Zwei oder drei Tassen Schwarztee können diesen Bereich erreichen, reduzieren Sie daher die Aufnahme und konsultieren Sie während Schwangerschaft und Stillzeit Ihren Arzt. Einige Kräutertees sollten in der Schwangerschaft ebenfalls vermieden werden, prüfen Sie daher jede Sorte."
+    }
+   ],
    "en": [
     {
      "h": "What is certain and what is not",
@@ -10291,6 +12973,118 @@ window.TEAFaiCulture = [
      "p": "Many health bodies advise keeping caffeine under about 200 mg a day during pregnancy. Two or three cups of black tea can reach that range, so reduce intake and consult your doctor during pregnancy and breastfeeding. Some herbal teas should also be avoided in pregnancy, so check each kind."
     }
    ],
+   "es": [
+    {
+     "h": "Qué es seguro y qué no",
+     "p": "Los polifenoles del té, como las catequinas, están muy estudiados, pero las afirmaciones de que el té previene o trata enfermedades concretas suelen carecer de evidencia sólida. El té se entiende mejor por sus papeles cotidianos: hidratación, alerta por la cafeína y refrescar el paladar tras las comidas. Desconfíe de tés caros vendidos con afirmaciones de salud."
+    },
+    {
+     "h": "Absorción de hierro y horario de comidas",
+     "p": "Los taninos del té pueden dificultar la absorción del hierro de origen vegetal, así que si preocupa la anemia, evite el té fuerte durante o justo después de las comidas y deje un intervalo. Los alimentos con vitamina C reducen esta interferencia."
+    },
+    {
+     "h": "Embarazo y cafeína",
+     "p": "Muchos organismos de salud aconsejan mantener la cafeína por debajo de unos 200 mg al día durante el embarazo. Dos o tres tazas de té negro pueden alcanzar ese rango, así que reduzca el consumo y consulte a su médico durante el embarazo y la lactancia. Algunas infusiones de hierbas también deben evitarse en el embarazo, así que revise cada tipo."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mikä on varmaa ja mikä ei",
+     "p": "Teen polyfenoleja, kuten katekiineja, tutkitaan laajasti, mutta väitteiltä, että tee ehkäisee tai hoitaa tiettyjä sairauksia, puuttuu enimmäkseen vankka näyttö. Tee ymmärretään parhaiten arjen roolien kautta: nesteytys, kofeiinin virkeys ja suulaen raikastaminen aterioiden jälkeen. Suhtaudu epäilevästi kalliisiin teeihin, joita myydään terveysväitteillä."
+    },
+    {
+     "h": "Raudan imeytyminen ja aterian ajoitus",
+     "p": "Teen tanniinit voivat haitata kasviperäisen raudan imeytymistä, joten jos anemia huolettaa, vältä vahvaa teetä aterioiden aikana tai heti niiden jälkeen ja jätä väli. C-vitamiinipitoiset ruoat vähentävät tätä haittaa."
+    },
+    {
+     "h": "Raskaus ja kofeiini",
+     "p": "Monet terveysviranomaiset neuvovat pitämään kofeiinin raskauden aikana alle noin 200 mg päivässä. Kaksi tai kolme kupillista mustaa teetä voi saavuttaa tuon alueen, joten vähennä saantia ja neuvottele lääkärisi kanssa raskauden ja imetyksen aikana. Joitakin yrttiteitä tulisi myös välttää raskaudessa, joten tarkista jokainen laji."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce qui est certain et ce qui ne l'est pas",
+     "p": "Les polyphénols du thé, comme les catéchines, sont largement étudiés, mais les affirmations selon lesquelles le thé prévient ou traite des maladies précises manquent le plus souvent de preuves solides. Le thé se comprend mieux dans ses rôles quotidiens : hydratation, vigilance liée à la caféine et rafraîchissement du palais après les repas. Méfiez-vous des thés coûteux vendus sur des allégations de santé."
+    },
+    {
+     "h": "Absorption du fer et moment des repas",
+     "p": "Les tanins du thé peuvent gêner l'absorption du fer d'origine végétale ; si l'anémie est un souci, évitez le thé fort pendant ou juste après les repas et laissez un intervalle. Les aliments riches en vitamine C réduisent cette interférence."
+    },
+    {
+     "h": "Grossesse et caféine",
+     "p": "De nombreux organismes de santé conseillent de garder la caféine sous environ 200 mg par jour pendant la grossesse. Deux ou trois tasses de thé noir peuvent atteindre cette fourchette ; réduisez donc la consommation et consultez votre médecin pendant la grossesse et l'allaitement. Certaines tisanes doivent aussi être évitées pendant la grossesse, vérifiez donc chaque sorte."
+    }
+   ],
+   "hi": [
+    {
+     "h": "क्या निश्चित है और क्या नहीं",
+     "p": "कैटेचिन जैसे चाय के पॉलीफ़ेनॉल पर व्यापक अध्ययन हुआ है, लेकिन चाय विशिष्ट बीमारियों को रोकती या उनका इलाज करती है, ऐसे दावों में अधिकांशतः ठोस प्रमाण का अभाव है। चाय को रोज़मर्रा की भूमिकाओं के लिए समझना सबसे अच्छा है: जलयोजन, कैफ़ीन की सतर्कता, और भोजन के बाद तालू को तरोताज़ा करना। स्वास्थ्य दावों पर बेची जाने वाली महँगी चायों के प्रति संशय रखें।"
+    },
+    {
+     "h": "आयरन अवशोषण और भोजन का समय",
+     "p": "चाय के टैनिन पौध-आधारित आयरन के अवशोषण में बाधा डाल सकते हैं, इसलिए यदि एनीमिया चिंता का विषय है, तो भोजन के दौरान या ठीक बाद तेज़ चाय से बचें और अंतर रखें। विटामिन C वाले खाद्य पदार्थ इस बाधा को कम करते हैं।"
+    },
+    {
+     "h": "गर्भावस्था और कैफ़ीन",
+     "p": "कई स्वास्थ्य निकाय गर्भावस्था के दौरान कैफ़ीन को प्रतिदिन लगभग 200 mg से कम रखने की सलाह देते हैं। काली चाय के दो या तीन कप उस सीमा तक पहुँच सकते हैं, इसलिए गर्भावस्था और स्तनपान के दौरान सेवन कम करें और अपने डॉक्टर से परामर्श करें। कुछ हर्बल चायों से भी गर्भावस्था में बचना चाहिए, इसलिए प्रत्येक प्रकार की जाँच करें।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa yang pasti dan apa yang tidak",
+     "p": "Polifenol teh seperti katekin diteliti secara luas, tetapi klaim bahwa teh mencegah atau mengobati penyakit tertentu sebagian besar kekurangan bukti kuat. Teh paling baik dipahami untuk peran sehari-hari: hidrasi, kewaspadaan kafein, dan menyegarkan langit-langit mulut setelah makan. Waspadalah terhadap teh mahal yang dijual berdasarkan klaim kesehatan."
+    },
+    {
+     "h": "Penyerapan zat besi dan waktu makan",
+     "p": "Tanin teh dapat menghambat penyerapan zat besi nabati, jadi jika anemia menjadi kekhawatiran, hindari teh kuat selama atau segera setelah makan dan beri jeda. Makanan vitamin C mengurangi gangguan ini."
+    },
+    {
+     "h": "Kehamilan dan kafein",
+     "p": "Banyak badan kesehatan menyarankan menjaga kafein di bawah sekitar 200 mg sehari selama kehamilan. Dua atau tiga cangkir teh hitam dapat mencapai kisaran itu, jadi kurangi asupan dan konsultasikan dengan dokter Anda selama kehamilan dan menyusui. Beberapa teh herbal juga harus dihindari dalam kehamilan, jadi periksa setiap jenisnya."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cosa è certo e che cosa no",
+     "p": "I polifenoli del tè come le catechine sono ampiamente studiati, ma le affermazioni che il tè prevenga o curi malattie specifiche mancano per lo più di solide evidenze. Il tè si comprende meglio per i ruoli quotidiani: idratazione, vigilanza da caffeina e rinfrescare il palato dopo i pasti. Siate scettici sui tè costosi venduti con affermazioni salutistiche."
+    },
+    {
+     "h": "Assorbimento del ferro e tempi dei pasti",
+     "p": "I tannini del tè possono ostacolare l'assorbimento del ferro di origine vegetale, quindi se l'anemia è una preoccupazione, evitate tè forte durante o subito dopo i pasti e lasciate un intervallo. Gli alimenti con vitamina C riducono questa interferenza."
+    },
+    {
+     "h": "Gravidanza e caffeina",
+     "p": "Molti enti sanitari consigliano di mantenere la caffeina sotto circa 200 mg al giorno durante la gravidanza. Due o tre tazze di tè nero possono raggiungere questo intervallo, quindi riducete l'assunzione e consultate il medico durante gravidanza e allattamento. Anche alcune tisane vanno evitate in gravidanza, quindi controllate ogni tipo."
+    }
+   ],
+   "ja": [
+    {
+     "h": "確かなことと確かでないこと",
+     "p": "カテキンのようなお茶のポリフェノールは広く研究されていますが、お茶が特定の病気を予防・治療するという主張の多くには、確かな証拠がありません。お茶は、水分補給、カフェインによる覚醒、食後の口直しといった日常的な役割で理解するのが最善です。健康効果を売りにする高価なお茶には懐疑的になりましょう。"
+    },
+    {
+     "h": "鉄の吸収と食事のタイミング",
+     "p": "お茶のタンニンは植物性鉄の吸収を妨げることがあるため、貧血が気になる場合は、食事中や食後すぐの濃いお茶を避け、間隔を空けましょう。ビタミンCを含む食品はこの妨げを減らします。"
+    },
+    {
+     "h": "妊娠とカフェイン",
+     "p": "多くの保健機関は、妊娠中のカフェインを1日約200 mg未満に抑えるよう勧めています。紅茶2〜3杯でその範囲に達することがあるため、妊娠中や授乳中は摂取量を減らし、医師に相談しましょう。妊娠中に避けるべきハーブティーもあるため、種類ごとに確認してください。"
+    }
+   ],
+   "km": [
+    {
+     "h": "អ្វីដែលប្រាកដ និងអ្វីដែលមិនប្រាកដ",
+     "p": "សារធាតុប៉ូលីហ្វេណុលក្នុងតែ ដូចជាកាតេឈីន ត្រូវបានសិក្សាយ៉ាងទូលំទូលាយ ប៉ុន្តែការអះអាងថាតែការពារ ឬព្យាបាលជំងឺជាក់លាក់ ភាគច្រើនខ្វះភស្តុតាងរឹងមាំ។ តែត្រូវបានយល់ល្អបំផុតតាមតួនាទីប្រចាំថ្ងៃ៖ ការផ្តល់ជាតិទឹក ភាពស្វាហាប់ពីកាហ្វេអ៊ីន និងការធ្វើឱ្យអណ្តាតស្រស់ក្រោយអាហារ។ ចូរប្រុងប្រយ័ត្នចំពោះតែថ្លៃដែលលក់ដោយការអះអាងសុខភាព។"
+    },
+    {
+     "h": "ការស្រូបជាតិដែក និងពេលវេលាអាហារ",
+     "p": "សារធាតុតានីនក្នុងតែអាចរារាំងការស្រូបជាតិដែកពីរុក្ខជាតិ ដូច្នេះប្រសិនបើការខ្វះឈាមជាក្តីបារម្ភ ចូរជៀសវាងតែខ្លាំងក្នុងពេល ឬភ្លាមៗក្រោយអាហារ ហើយទុកចន្លោះពេល។ អាហារវីតាមីន C កាត់បន្ថយការរារាំងនេះ។"
+    },
+    {
+     "h": "ការមានផ្ទៃពោះ និងកាហ្វេអ៊ីន",
+     "p": "អង្គការសុខភាពជាច្រើនណែនាំឱ្យរក្សាកាហ្វេអ៊ីនក្រោមប្រហែល 200 mg ក្នុងមួយថ្ងៃអំឡុងពេលមានផ្ទៃពោះ។ តែខ្មៅពីរទៅបីពែងអាចដល់កម្រិតនោះ ដូច្នេះចូរកាត់បន្ថយការទទួលទាន និងពិគ្រោះជាមួយគ្រូពេទ្យអំឡុងពេលមានផ្ទៃពោះ និងបំបៅកូន។ តែឱសថខ្លះក៏គួរជៀសវាងអំឡុងពេលមានផ្ទៃពោះដែរ ដូច្នេះចូរពិនិត្យប្រភេទនីមួយៗ។"
+    }
+   ],
    "ko": [
     {
      "h": "확실한 것과 아닌 것",
@@ -10303,6 +13097,160 @@ window.TEAFaiCulture = [
     {
      "h": "임신·수유와 카페인",
      "p": "임신 중 카페인 섭취 상한은 하루 200mg 안팎으로 안내하는 기관이 많습니다. 홍차 두세 잔이면 이 범위에 닿을 수 있으니, 임신·수유 중에는 양을 줄이고 담당 의사와 상담하는 것이 안전합니다. 허브차도 종류에 따라 임신 중 피해야 하는 것이 있어 확인이 필요합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Юу нь тодорхой, юу нь тодорхойгүй вэ",
+     "p": "Катехин зэрэг цайны полифенолуудыг өргөн судалсан боловч цай тодорхой өвчнөөс сэргийлдэг эсвэл эмчилдэг гэсэн мэдэгдэл ихэвчлэн баттай нотолгоо дутдаг. Цайг өдөр тутмын үүргээр нь ойлгох нь хамгийн сайн: шингэн нөхөх, кофеины сэргэлэн байдал, хоолны дараа амыг сэргээх. Эрүүл мэндийн мэдэгдлээр зардаг үнэтэй цайнд эргэлз."
+    },
+    {
+     "h": "Төмрийн шингээлт ба хоолны хугацаа",
+     "p": "Цайны таннин ургамлын гаралтай төмрийн шингээлтийг саатуулж болох тул цус багадалт санаа зовоож байвал хоолны үеэр эсвэл хоолны дараахан хүчтэй цайнаас зайлсхийж завсарлага гарга. Витамин C агуулсан хоол энэ саадыг бууруулдаг."
+    },
+    {
+     "h": "Жирэмслэлт ба кофеин",
+     "p": "Олон эрүүл мэндийн байгууллага жирэмсэн үед кофеиныг өдөрт ойролцоогоор 200 mg-аас доош байлгахыг зөвлөдөг. Хоёр, гурван аяга хар цай тэр хүрээнд хүрч болох тул жирэмсэн, хөхүүл үед хэрэглээгээ бууруулж эмчтэйгээ зөвлөлд. Зарим ургамлын цайг ч жирэмсэн үед зайлсхийх ёстой тул төрөл бүрийг шалга."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Apa yang pasti dan apa yang tidak",
+     "p": "Polifenol teh seperti katekin dikaji secara meluas, tetapi dakwaan bahawa teh mencegah atau merawat penyakit tertentu kebanyakannya kekurangan bukti kukuh. Teh paling baik difahami untuk peranan harian: penghidratan, kewaspadaan kafein, dan menyegarkan lelangit selepas makan. Berwaspadalah terhadap teh mahal yang dijual berdasarkan dakwaan kesihatan."
+    },
+    {
+     "h": "Penyerapan zat besi dan masa makan",
+     "p": "Tanin teh boleh menghalang penyerapan zat besi berasaskan tumbuhan, jadi jika anemia membimbangkan, elakkan teh kuat semasa atau sejurus selepas makan dan tinggalkan jurang. Makanan vitamin C mengurangkan gangguan ini."
+    },
+    {
+     "h": "Kehamilan dan kafein",
+     "p": "Banyak badan kesihatan menasihatkan supaya mengekalkan kafein di bawah kira-kira 200 mg sehari semasa kehamilan. Dua atau tiga cawan teh hitam boleh mencapai julat itu, jadi kurangkan pengambilan dan berunding dengan doktor anda semasa kehamilan dan penyusuan. Sesetengah teh herba juga harus dielakkan semasa kehamilan, jadi periksa setiap jenis."
+    }
+   ],
+   "my": [
+    {
+     "h": "မည်သည်က သေချာပြီး မည်သည်က မသေချာသနည်း",
+     "p": "Catechin ကဲ့သို့သော လက်ဖက် polyphenol များကို ကျယ်ကျယ်ပြန့်ပြန့် လေ့လာထားသော်လည်း လက်ဖက်ရည်သည် သီးခြားရောဂါများကို ကာကွယ်သည် သို့မဟုတ် ကုသသည်ဟူသော ဆိုချက်များသည် အများအားဖြင့် ခိုင်မာသော သက်သေ ကင်းမဲ့သည်။ လက်ဖက်ရည်ကို နေ့စဉ် အခန်းကဏ္ဍများဖြင့် အကောင်းဆုံး နားလည်ရသည် — ရေဓာတ်ဖြည့်တင်းခြင်း၊ ကဖင်းကြောင့် နိုးကြားခြင်း နှင့် အစားအစာပြီးနောက် အာခေါင်ကို လန်းဆန်းစေခြင်း တို့ဖြစ်သည်။ ကျန်းမာရေး ဆိုချက်များဖြင့် ရောင်းချသော စျေးကြီးသော လက်ဖက်များကို သံသယဖြင့် ကြည့်ပါ။"
+    },
+    {
+     "h": "သံဓာတ်စုပ်ယူမှုနှင့် အစားအစာအချိန်",
+     "p": "လက်ဖက် tannin များသည် အပင်အခြေခံ သံဓာတ် စုပ်ယူမှုကို အနှောင့်အယှက် ဖြစ်စေနိုင်သဖြင့် သွေးအားနည်းရောဂါကို စိုးရိမ်ပါက အစားအစာစားနေစဉ် သို့မဟုတ် စားပြီးချက်ချင်း ပြင်းသောလက်ဖက်ရည်ကို ရှောင်ပြီး အချိန်ခြားထားပါ။ ဗီတာမင် C ပါသော အစားအစာများသည် ဤအနှောင့်အယှက်ကို လျော့နည်းစေသည်။"
+    },
+    {
+     "h": "ကိုယ်ဝန်ဆောင်ခြင်းနှင့် ကဖင်း",
+     "p": "ကျန်းမာရေး အဖွဲ့အစည်း အများအပြားသည် ကိုယ်ဝန်ဆောင်စဉ် ကဖင်းကို တစ်နေ့လျှင် 200 mg ခန့်အောက် ထားရန် အကြံပြုသည်။ လက်ဖက်ခြောက် နှစ်ခွက် သို့မဟုတ် သုံးခွက်သည် ထိုအတိုင်းအတာသို့ ရောက်နိုင်သဖြင့် သောက်သုံးမှုကို လျှော့ချပြီး ကိုယ်ဝန်ဆောင်ခြင်းနှင့် နို့တိုက်ခြင်းအတွင်း သင့်ဆရာဝန်နှင့် တိုင်ပင်ပါ။ ဆေးဖက်ဝင်အပင် လက်ဖက်အချို့ကိုလည်း ကိုယ်ဝန်ဆောင်စဉ် ရှောင်သင့်သဖြင့် အမျိုးအစားတစ်ခုချင်းစီကို စစ်ဆေးပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Wat zeker is en wat niet",
+     "p": "Theepolyfenolen zoals catechines worden veel bestudeerd, maar claims dat thee specifieke ziekten voorkomt of behandelt, missen meestal solide bewijs. Thee wordt het best begrepen om alledaagse rollen: hydratatie, alertheid door cafeïne en het verfrissen van het gehemelte na maaltijden. Wees sceptisch over dure theeën die op gezondheidsclaims worden verkocht."
+    },
+    {
+     "h": "IJzeropname en maaltijdtiming",
+     "p": "Theetannines kunnen de opname van plantaardig ijzer belemmeren, dus als bloedarmoede een zorg is, vermijd dan sterke thee tijdens of direct na maaltijden en laat een pauze. Voedingsmiddelen met vitamine C verminderen deze belemmering."
+    },
+    {
+     "h": "Zwangerschap en cafeïne",
+     "p": "Veel gezondheidsinstanties adviseren de cafeïne tijdens de zwangerschap onder ongeveer 200 mg per dag te houden. Twee of drie kopjes zwarte thee kunnen dat bereik bereiken, dus verminder de inname en raadpleeg uw arts tijdens zwangerschap en borstvoeding. Sommige kruidentheeën moeten tijdens de zwangerschap ook worden vermeden, dus controleer elke soort."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Co jest pewne, a co nie",
+     "p": "Polifenole herbaciane, takie jak katechiny, są szeroko badane, ale twierdzeniom, że herbata zapobiega określonym chorobom lub je leczy, zwykle brakuje solidnych dowodów. Herbatę najlepiej rozumieć przez codzienne role: nawodnienie, czujność dzięki kofeinie i odświeżanie podniebienia po posiłkach. Bądź sceptyczny wobec drogich herbat sprzedawanych na podstawie twierdzeń zdrowotnych."
+    },
+    {
+     "h": "Wchłanianie żelaza i pora posiłków",
+     "p": "Taniny herbaciane mogą utrudniać wchłanianie żelaza roślinnego, więc jeśli martwi cię anemia, unikaj mocnej herbaty podczas posiłków lub tuż po nich i zostaw przerwę. Produkty z witaminą C zmniejszają tę przeszkodę."
+    },
+    {
+     "h": "Ciąża i kofeina",
+     "p": "Wiele instytucji zdrowotnych radzi utrzymywać kofeinę w ciąży poniżej około 200 mg dziennie. Dwie lub trzy filiżanki czarnej herbaty mogą osiągnąć ten zakres, więc ogranicz spożycie i skonsultuj się z lekarzem w ciąży i podczas karmienia piersią. Niektórych herbat ziołowych należy też unikać w ciąży, więc sprawdzaj każdy rodzaj."
+    }
+   ],
+   "pt": [
+    {
+     "h": "O que é certo e o que não é",
+     "p": "Os polifenóis do chá, como as catequinas, são amplamente estudados, mas as alegações de que o chá previne ou trata doenças específicas, em sua maioria, carecem de evidências sólidas. O chá é mais bem compreendido por seus papéis cotidianos: hidratação, estado de alerta pela cafeína e refrescar o paladar após as refeições. Desconfie de chás caros vendidos com alegações de saúde."
+    },
+    {
+     "h": "Absorção de ferro e horário das refeições",
+     "p": "Os taninos do chá podem dificultar a absorção do ferro de origem vegetal, por isso, se a anemia for uma preocupação, evite chá forte durante ou logo após as refeições e deixe um intervalo. Alimentos com vitamina C reduzem essa interferência."
+    },
+    {
+     "h": "Gravidez e cafeína",
+     "p": "Muitos órgãos de saúde recomendam manter a cafeína abaixo de cerca de 200 mg por dia durante a gravidez. Duas ou três xícaras de chá preto podem alcançar essa faixa, por isso reduza o consumo e consulte seu médico durante a gravidez e a amamentação. Alguns chás de ervas também devem ser evitados na gravidez, por isso verifique cada tipo."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что точно, а что нет",
+     "p": "Полифенолы чая, такие как катехины, широко изучаются, но заявления, что чай предотвращает или лечит конкретные болезни, в основном не имеют надёжных доказательств. Чай лучше понимать по его повседневным ролям: гидратация, бодрость от кофеина и освежение нёба после еды. Относитесь скептически к дорогим чаям, продаваемым на заявлениях о здоровье."
+    },
+    {
+     "h": "Усвоение железа и время еды",
+     "p": "Танины чая могут мешать усвоению растительного железа, поэтому при беспокойстве об анемии избегайте крепкого чая во время еды или сразу после неё и оставляйте промежуток. Продукты с витамином C уменьшают это вмешательство."
+    },
+    {
+     "h": "Беременность и кофеин",
+     "p": "Многие органы здравоохранения советуют держать кофеин ниже примерно 200 mg в день во время беременности. Две-три чашки чёрного чая могут достичь этого диапазона, поэтому сократите потребление и проконсультируйтесь с врачом во время беременности и кормления грудью. Некоторых травяных чаёв тоже следует избегать при беременности, поэтому проверяйте каждый вид."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad som är säkert och vad som inte är det",
+     "p": "Tepolyfenoler som katekiner studeras brett, men påståenden att te förebygger eller behandlar specifika sjukdomar saknar mestadels solid evidens. Te förstås bäst genom sina vardagliga roller: vätska, pigghet av koffein och att friska upp gommen efter måltider. Var skeptisk mot dyra teer som säljs med hälsopåståenden."
+    },
+    {
+     "h": "Järnupptag och måltidstider",
+     "p": "Teets tanniner kan hindra upptaget av vegetabiliskt järn, så om anemi är en oro, undvik starkt te under eller strax efter måltider och lämna ett mellanrum. Livsmedel med C-vitamin minskar denna störning."
+    },
+    {
+     "h": "Graviditet och koffein",
+     "p": "Många hälsoorgan råder att hålla koffeinet under omkring 200 mg om dagen under graviditet. Två eller tre koppar svart te kan nå det intervallet, så minska intaget och rådfråga din läkare under graviditet och amning. Vissa örtteer bör också undvikas under graviditet, så kontrollera varje sort."
+    }
+   ],
+   "th": [
+    {
+     "h": "อะไรแน่นอนและอะไรไม่",
+     "p": "โพลีฟีนอลในชาอย่างคาเทชินมีการศึกษาอย่างกว้างขวาง แต่คำกล่าวอ้างว่าชาป้องกันหรือรักษาโรคเฉพาะส่วนใหญ่ขาดหลักฐานที่มั่นคง ชาเข้าใจได้ดีที่สุดจากบทบาทประจำวัน การเติมน้ำ ความตื่นตัวจากคาเฟอีน และการทำให้เพดานปากสดชื่นหลังอาหาร จงสงสัยชาราคาแพงที่ขายด้วยคำกล่าวอ้างด้านสุขภาพ"
+    },
+    {
+     "h": "การดูดซึมธาตุเหล็กและเวลาอาหาร",
+     "p": "แทนนินในชาอาจขัดขวางการดูดซึมธาตุเหล็กจากพืช ดังนั้นหากกังวลเรื่องโลหิตจาง ให้หลีกเลี่ยงชาเข้มระหว่างหรือหลังอาหารทันทีและเว้นระยะ อาหารที่มีวิตามิน C ลดการขัดขวางนี้"
+    },
+    {
+     "h": "การตั้งครรภ์และคาเฟอีน",
+     "p": "หน่วยงานสุขภาพหลายแห่งแนะนำให้คาเฟอีนต่ำกว่าประมาณ 200 mg ต่อวันระหว่างตั้งครรภ์ ชาดำสองหรือสามถ้วยอาจถึงระดับนั้น ดังนั้นลดปริมาณและปรึกษาแพทย์ระหว่างตั้งครรภ์และให้นมบุตร ชาสมุนไพรบางชนิดก็ควรหลีกเลี่ยงระหว่างตั้งครรภ์ จึงตรวจแต่ละชนิด"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Kesin olan ve olmayan",
+     "p": "Kateşinler gibi çay polifenolleri yaygın olarak incelenmektedir, ancak çayın belirli hastalıkları önlediği veya tedavi ettiği iddialarının çoğu sağlam kanıttan yoksundur. Çay en iyi günlük rolleriyle anlaşılır: sıvı alımı, kafein uyanıklığı ve yemeklerden sonra damağı ferahlatma. Sağlık iddialarıyla satılan pahalı çaylara şüpheyle yaklaşın."
+    },
+    {
+     "h": "Demir emilimi ve yemek zamanlaması",
+     "p": "Çay tanenleri bitkisel demirin emilimini engelleyebilir, bu yüzden anemi endişesi varsa yemek sırasında veya hemen sonrasında güçlü çaydan kaçının ve ara bırakın. C vitamini içeren yiyecekler bu engellemeyi azaltır."
+    },
+    {
+     "h": "Gebelik ve kafein",
+     "p": "Birçok sağlık kuruluşu gebelikte kafeini günde yaklaşık 200 mg altında tutmayı tavsiye eder. İki veya üç fincan siyah çay bu aralığa ulaşabilir, bu yüzden gebelik ve emzirme sırasında alımı azaltın ve doktorunuza danışın. Bazı bitkisel çaylardan da gebelikte kaçınılmalıdır, bu yüzden her türü kontrol edin."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Điều gì chắc chắn và điều gì không",
+     "p": "Polyphenol trong trà như catechin được nghiên cứu rộng rãi, nhưng tuyên bố trà ngăn ngừa hoặc điều trị bệnh cụ thể phần lớn thiếu bằng chứng vững chắc. Trà được hiểu tốt nhất qua vai trò hằng ngày: bù nước, tỉnh táo nhờ caffeine, và làm sạch vòm miệng sau bữa ăn. Hãy hoài nghi những loại trà đắt tiền bán dựa trên tuyên bố sức khỏe."
+    },
+    {
+     "h": "Hấp thụ sắt và thời điểm bữa ăn",
+     "p": "Tanin trong trà có thể cản trở hấp thụ sắt từ thực vật, vì vậy nếu lo ngại thiếu máu, hãy tránh trà đậm trong hoặc ngay sau bữa ăn và để khoảng cách. Thực phẩm giàu vitamin C làm giảm sự cản trở này."
+    },
+    {
+     "h": "Thai kỳ và caffeine",
+     "p": "Nhiều cơ quan y tế khuyên giữ caffeine dưới khoảng 200 mg mỗi ngày trong thai kỳ. Hai hoặc ba tách trà đen có thể đạt mức đó, vì vậy hãy giảm lượng dùng và tham khảo bác sĩ trong thai kỳ và cho con bú. Một số trà thảo mộc cũng nên tránh trong thai kỳ, vì vậy hãy kiểm tra từng loại."
     }
    ],
    "zh-CN": [
@@ -10326,18 +13274,104 @@ window.TEAFaiCulture = [
   "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
+   "ar": "يسهل تسويق الشاي مبالغاً فيه كمشروب صحي. الكافيين وامتصاص الحديد والحمل، مرتبة بحسب مستوى الدليل.",
+   "da": "Te oversælges let som sundhedsdrik. Koffein, jernoptagelse og graviditet, sorteret efter evidensniveau.",
+   "de": "Tee wird leicht als Gesundheitsgetränk überverkauft. Koffein, Eisenaufnahme und Schwangerschaft, nach Evidenzstufe sortiert.",
    "en": "Tea is easily oversold as a health drink. Caffeine, iron absorption and pregnancy, sorted by evidence level.",
+   "es": "El té se vende fácilmente como bebida saludable exagerada. Cafeína, absorción de hierro y embarazo, ordenados por nivel de evidencia.",
+   "fi": "Teetä myydään helposti liikaa terveysjuomana. Kofeiini, raudan imeytyminen ja raskaus järjestettynä näytön tason mukaan.",
+   "fr": "Le thé est facilement survendu comme boisson santé. Caféine, absorption du fer et grossesse, triés par niveau de preuve.",
+   "hi": "चाय को स्वास्थ्य पेय के रूप में आसानी से बढ़ा-चढ़ाकर बेचा जाता है। कैफ़ीन, आयरन अवशोषण और गर्भावस्था, प्रमाण के स्तर के अनुसार व्यवस्थित।",
+   "ind": "Teh mudah dijual berlebihan sebagai minuman kesehatan. Kafein, penyerapan zat besi, dan kehamilan, diurutkan berdasarkan tingkat bukti.",
+   "it": "Il tè viene facilmente sopravvalutato come bevanda salutare. Caffeina, assorbimento del ferro e gravidanza, ordinati per livello di evidenza.",
+   "ja": "お茶は健康飲料として過大に売られがちです。カフェイン、鉄の吸収、妊娠について、証拠の水準ごとに整理します。",
+   "km": "តែត្រូវបានលក់បំផ្លើសជាភេសជ្ជៈសុខភាពយ៉ាងងាយ។ កាហ្វេអ៊ីន ការស្រូបជាតិដែក និងការមានផ្ទៃពោះ បែងចែកតាមកម្រិតភស្តុតាង។",
    "ko": "차는 건강 음료로 과장되기 쉽습니다. 카페인, 철분 흡수, 임신 중 섭취까지 근거 수준을 구분해 정리했습니다.",
+   "mn": "Цайг эрүүл мэндийн ундаа гэж хэт худалдахад хялбар. Кофеин, төмрийн шингээлт, жирэмслэлтийг нотолгооны түвшнээр ангилав.",
+   "ms": "Teh mudah dijual secara berlebihan sebagai minuman kesihatan. Kafein, penyerapan zat besi dan kehamilan, disusun mengikut tahap bukti.",
+   "my": "လက်ဖက်ရည်ကို ကျန်းမာရေးအဖျော်ယမကာအဖြစ် အလွယ်တကူ ပိုရောင်းကြသည်။ ကဖင်း၊ သံဓာတ်စုပ်ယူမှုနှင့် ကိုယ်ဝန်ဆောင်ခြင်းတို့ကို သက်သေအဆင့်အရ စီထားသည်။",
+   "nl": "Thee wordt gemakkelijk oververkocht als gezondheidsdrank. Cafeïne, ijzeropname en zwangerschap, gesorteerd op bewijsniveau.",
+   "pl": "Herbata jest łatwo nadmiernie sprzedawana jako napój zdrowotny. Kofeina, wchłanianie żelaza i ciąża, posortowane według poziomu dowodów.",
+   "pt": "O chá é facilmente supervendido como bebida saudável. Cafeína, absorção de ferro e gravidez, organizados por nível de evidência.",
+   "ru": "Чай легко перепродают как оздоровительный напиток. Кофеин, усвоение железа и беременность — по уровню доказательств.",
+   "sv": "Te säljs lätt över som hälsodryck. Koffein, järnupptag och graviditet, sorterat efter evidensnivå.",
+   "th": "ชาถูกขายเกินจริงเป็นเครื่องดื่มสุขภาพได้ง่าย คาเฟอีน การดูดซึมธาตุเหล็ก และการตั้งครรภ์ จัดเรียงตามระดับหลักฐาน",
+   "tur": "Çay, sağlık içeceği olarak kolayca aşırı pazarlanır. Kafein, demir emilimi ve gebelik, kanıt düzeyine göre sıralanıyor.",
+   "vi": "Trà dễ bị bán quá mức như thức uống sức khỏe. Caffeine, hấp thụ sắt và thai kỳ, sắp xếp theo mức độ bằng chứng.",
    "zh-CN": "茶容易被夸大为健康饮品。从咖啡因、铁吸收到孕期摄入，按证据等级整理。"
   },
   "title": {
+   "ar": "الشاي والصحة — قراءة الادعاءات دون مبالغة",
+   "da": "Te og sundhed — at læse påstande uden overdrivelse",
+   "de": "Tee und Gesundheit — Behauptungen ohne Übertreibung lesen",
    "en": "Tea and Health — Reading Claims Without Hype",
+   "es": "Té y salud — leer afirmaciones sin exagerar",
+   "fi": "Tee ja terveys — väitteiden lukeminen ilman liioittelua",
+   "fr": "Thé et santé — lire les allégations sans exagération",
+   "hi": "चाय और स्वास्थ्य — बिना अतिशयोक्ति के दावे पढ़ना",
+   "ind": "Teh dan Kesehatan — Membaca Klaim Tanpa Berlebihan",
+   "it": "Tè e salute — Leggere le affermazioni senza esagerazioni",
+   "ja": "お茶と健康 ― 誇張なく主張を読む",
+   "km": "តែ និងសុខភាព — ការអានការអះអាងដោយមិនបំផ្លើស",
    "ko": "차와 건강 — 과장 없이 읽는 법",
+   "mn": "Цай ба эрүүл мэнд — хэтрүүлэггүйгээр мэдэгдлийг унших",
+   "ms": "Teh dan Kesihatan — Membaca Dakwaan Tanpa Berlebihan",
+   "my": "လက်ဖက်ရည်နှင့် ကျန်းမာရေး — အလွန်အကျွံမပါဘဲ ဆိုချက်များကို ဖတ်ခြင်း",
+   "nl": "Thee en gezondheid — claims lezen zonder hype",
+   "pl": "Herbata i zdrowie — czytanie twierdzeń bez przesady",
+   "pt": "Chá e saúde — como ler alegações sem exagero",
+   "ru": "Чай и здоровье — как читать заявления без преувеличений",
+   "sv": "Te och hälsa — att läsa påståenden utan överdrift",
+   "th": "ชากับสุขภาพ — อ่านคำกล่าวอ้างโดยไม่เกินจริง",
+   "tur": "Çay ve Sağlık — İddiaları Abartısız Okumak",
+   "vi": "Trà và sức khỏe — Đọc các tuyên bố không cường điệu",
    "zh-CN": "茶与健康 — 不夸张地读懂"
   }
  },
  {
   "body": {
+   "ar": [
+    {
+     "h": "تحقّق من وقت الحصاد",
+     "p": "للشايات المعتمدة على الرائحة مثل الشاي الأخضر والماتشا، تهمّ سنة الحصاد وموسمه. شاي ربيع هذا العام وشاي العام الماضي يختلفان كثيراً في الرائحة. والملصق الذي يذكر وقت الحصاد يدل أيضاً على الثقة بالطزاجة."
+    },
+    {
+     "h": "اقرأ المنشأ مع الدرجة",
+     "p": "حروف الدرجة تصف شكل الورقة، فاقرأها مع المنشأ: OP من دارجيلنغ وآخر من آسام يختلفان تماماً في الطعم. الشايات غامضة المنشأ وكثيرة التنكيه تنافس غالباً بالرائحة لا بالمادة الخام."
+    },
+    {
+     "h": "لماذا تختلف الأسعار",
+     "p": "قد تأتي الأسعار المرتفعة من ندرة المادة أو المعالجة اليدوية أو الحدائق الأحادية أو الجوائز أو التغليف والعلامة. اسأل هل للسعر معنى في الكوب أم في القصة فقط. البدء بعبوات صغيرة من مناشئ مختلفة هو المقارنة الأضمن."
+    }
+   ],
+   "da": [
+    {
+     "h": "Kontrollér høsttiden",
+     "p": "For aromadrevne teer som grøn te og matcha betyder høstår og sæson noget. Denne forårs te og sidste års adskiller sig meget i aroma. En etiket, der angiver høsttid, signalerer også tillid til friskheden."
+    },
+    {
+     "h": "Læs oprindelse med grad",
+     "p": "Gradbogstaver beskriver bladets form, så læs dem med oprindelsen: en OP fra Darjeeling og en fra Assam smager helt forskelligt. Teer med vag oprindelse og kraftig smagsætning konkurrerer ofte på aroma snarere end råmateriale."
+    },
+    {
+     "h": "Hvorfor priserne adskiller sig",
+     "p": "Høje priser kan komme fra knapt materiale, håndforarbejdning, enkelte haver, priser eller emballage og mærke. Spørg, om prisen giver mening i koppen eller kun i historien. At begynde med små pakker på tværs af oprindelser er den sikreste sammenligning."
+    }
+   ],
+   "de": [
+    {
+     "h": "Prüfen Sie die Erntezeit",
+     "p": "Für aromaorientierte Tees wie Grüntee und Matcha zählen Erntejahr und -saison. Der Tee dieses Frühlings und der des letzten Jahres unterscheiden sich stark im Aroma. Ein Etikett, das die Erntezeit angibt, signalisiert auch Vertrauen in die Frische."
+    },
+    {
+     "h": "Herkunft mit der Stufe lesen",
+     "p": "Stufenbuchstaben beschreiben die Blattform, lesen Sie sie daher mit der Herkunft: Ein OP aus Darjeeling und eines aus Assam schmecken völlig verschieden. Tees mit vager Herkunft und starker Aromatisierung konkurrieren oft über das Aroma statt über den Rohstoff."
+    },
+    {
+     "h": "Warum die Preise differieren",
+     "p": "Hohe Preise können von knappem Material, Handverarbeitung, einzelnen Gärten, Auszeichnungen oder Verpackung und Marke kommen. Fragen Sie, ob der Preis in der Tasse oder nur in der Geschichte Sinn ergibt. Mit kleinen Packungen über Herkünfte hinweg zu beginnen, ist der sicherste Vergleich."
+    }
+   ],
    "en": [
     {
      "h": "Check the harvest time",
@@ -10352,6 +13386,118 @@ window.TEAFaiCulture = [
      "p": "High prices can come from scarce material, hand processing, single gardens, awards, or packaging and brand. Ask whether the price makes sense in the cup or only in the story. Starting with small packs across origins is the surest comparison."
     }
    ],
+   "es": [
+    {
+     "h": "Revise el momento de cosecha",
+     "p": "Para tés centrados en el aroma, como el té verde y el matcha, importan el año y la temporada de cosecha. El té de esta primavera y el del año pasado difieren mucho en aroma. Una etiqueta que indica el momento de cosecha también señala confianza en la frescura."
+    },
+    {
+     "h": "Lea el origen con el grado",
+     "p": "Las letras de grado describen la forma de la hoja, así que léalas con el origen: un OP de Darjeeling y uno de Assam saben totalmente distinto. Los tés de origen vago y mucha aromatización suelen competir en aroma más que en materia prima."
+    },
+    {
+     "h": "Por qué difieren los precios",
+     "p": "Los precios altos pueden venir de material escaso, procesado manual, jardines únicos, premios, o envase y marca. Pregúntese si el precio tiene sentido en la taza o solo en la historia. Empezar con paquetes pequeños de varios orígenes es la comparación más segura."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Tarkista sadonkorjuuaika",
+     "p": "Aromivetoisille teeille, kuten vihreälle teelle ja matchalle, sadonkorjuuvuosi ja -kausi ovat tärkeitä. Tämän kevään tee ja viime vuoden tee eroavat suuresti aromiltaan. Etiketti, joka ilmoittaa sadonkorjuuajan, viestii myös luottamusta tuoreuteen."
+    },
+    {
+     "h": "Lue alkuperä luokan kanssa",
+     "p": "Luokkakirjaimet kuvaavat lehden muotoa, joten lue ne alkuperän kanssa: Darjeelingin OP ja Assamin OP maistuvat täysin erilaisilta. Teet, joilla on epämääräinen alkuperä ja voimakas maustaminen, kilpailevat usein aromilla raaka-aineen sijaan."
+    },
+    {
+     "h": "Miksi hinnat eroavat",
+     "p": "Korkeat hinnat voivat johtua niukasta raaka-aineesta, käsityöstä, yksittäisistä puutarhoista, palkinnoista tai pakkauksesta ja brändistä. Kysy, onko hinta järkevä kupissa vai vain tarinassa. Aloittaminen pienillä pakkauksilla eri alkuperistä on varmin vertailu."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Vérifiez le moment de récolte",
+     "p": "Pour les thés axés sur l'arôme, comme le thé vert et le matcha, l'année et la saison de récolte comptent. Le thé de ce printemps et celui de l'an dernier diffèrent grandement en arôme. Une étiquette qui indique le moment de récolte signale aussi une confiance dans la fraîcheur."
+    },
+    {
+     "h": "Lisez l'origine avec le grade",
+     "p": "Les lettres de grade décrivent la forme de la feuille ; lisez-les donc avec l'origine : un OP du Darjeeling et un OP d'Assam ont un goût entièrement différent. Les thés d'origine vague et fortement aromatisés rivalisent souvent sur l'arôme plutôt que sur la matière première."
+    },
+    {
+     "h": "Pourquoi les prix diffèrent",
+     "p": "Les prix élevés peuvent venir d'une matière rare, d'une fabrication manuelle, de jardins uniques, de récompenses, ou de l'emballage et de la marque. Demandez-vous si le prix a un sens dans la tasse ou seulement dans l'histoire. Commencer par de petits sachets de diverses origines est la comparaison la plus sûre."
+    }
+   ],
+   "hi": [
+    {
+     "h": "कटाई का समय जाँचें",
+     "p": "हरी चाय और माचा जैसी सुगंध-प्रधान चायों के लिए कटाई का वर्ष और मौसम महत्वपूर्ण हैं। इस वसंत की चाय और पिछले साल की चाय सुगंध में बहुत भिन्न होती हैं। कटाई का समय बताने वाला लेबल ताज़गी में विश्वास का संकेत भी देता है।"
+    },
+    {
+     "h": "मूल स्थान को ग्रेड के साथ पढ़ें",
+     "p": "ग्रेड के अक्षर पत्ती के आकार का वर्णन करते हैं, इसलिए उन्हें मूल स्थान के साथ पढ़ें: दार्जिलिंग की OP और असम की OP का स्वाद पूरी तरह भिन्न होता है। अस्पष्ट मूल स्थान और भारी सुगंधीकरण वाली चाय अक्सर कच्चे माल के बजाय सुगंध पर प्रतिस्पर्धा करती हैं।"
+    },
+    {
+     "h": "कीमतें क्यों भिन्न होती हैं",
+     "p": "ऊँची कीमतें दुर्लभ सामग्री, हाथ से प्रसंस्करण, एकल बाग, पुरस्कार, या पैकेजिंग और ब्रांड से आ सकती हैं। पूछें कि कीमत कप में सार्थक है या केवल कहानी में। मूल स्थानों में छोटे पैक से शुरुआत करना सबसे निश्चित तुलना है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Periksa waktu panen",
+     "p": "Untuk teh yang digerakkan aroma seperti teh hijau dan matcha, tahun dan musim panen penting. Teh musim semi ini dan teh tahun lalu sangat berbeda aromanya. Label yang menyatakan waktu panen juga menandakan kepercayaan pada kesegaran."
+    },
+    {
+     "h": "Baca asal bersama grade",
+     "p": "Huruf grade menggambarkan bentuk daun, jadi baca bersama asal: OP dari Darjeeling dan OP dari Assam rasanya sama sekali berbeda. Teh dengan asal samar dan perisa kuat sering bersaing berdasarkan aroma, bukan bahan baku."
+    },
+    {
+     "h": "Mengapa harga berbeda",
+     "p": "Harga tinggi dapat berasal dari bahan langka, pengolahan tangan, kebun tunggal, penghargaan, atau kemasan dan merek. Tanyakan apakah harga itu masuk akal dalam cangkir atau hanya dalam cerita. Memulai dengan kemasan kecil lintas asal adalah perbandingan paling pasti."
+    }
+   ],
+   "it": [
+    {
+     "h": "Controllare il periodo di raccolta",
+     "p": "Per i tè guidati dall'aroma come tè verde e matcha, anno e stagione di raccolta contano. Il tè di questa primavera e quello dell'anno scorso differiscono molto nell'aroma. Un'etichetta che indica il periodo di raccolta segnala anche fiducia nella freschezza."
+    },
+    {
+     "h": "Leggere l'origine con il grado",
+     "p": "Le lettere di grado descrivono la forma della foglia, quindi leggetele con l'origine: un OP del Darjeeling e uno dell'Assam hanno sapori completamente diversi. I tè con origine vaga e forte aromatizzazione spesso competono sull'aroma piuttosto che sulla materia prima."
+    },
+    {
+     "h": "Perché i prezzi differiscono",
+     "p": "Prezzi alti possono derivare da materiale scarso, lavorazione a mano, singoli giardini, premi, o confezione e marchio. Chiedetevi se il prezzo ha senso in tazza o solo nella storia. Partire con piccole confezioni tra diverse origini è il confronto più sicuro."
+    }
+   ],
+   "ja": [
+    {
+     "h": "収穫時期を確認する",
+     "p": "緑茶や抹茶のように香りが決め手のお茶では、収穫年と季節が重要です。今年の春のお茶と昨年のものでは、香りが大きく異なります。収穫時期を表示するラベルは、鮮度への自信の表れでもあります。"
+    },
+    {
+     "h": "産地と等級を合わせて読む",
+     "p": "等級の文字は茶葉の形を表すため、産地と合わせて読みましょう。ダージリンのOPとアッサムのOPでは味がまったく異なります。産地が曖昧で香り付けの強いお茶は、原料よりも香りで競っていることがよくあります。"
+    },
+    {
+     "h": "価格が異なる理由",
+     "p": "高価格の理由には、希少な原料、手作業の製茶、単一茶園、受賞、あるいは包装やブランドがあります。その価格がカップの中で納得できるものか、物語の中だけのものかを考えましょう。産地ごとに小さいパックから始めるのが、最も確実な比較方法です。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ពិនិត្យពេលប្រមូលផល",
+     "p": "សម្រាប់តែដែលផ្តោតលើក្លិនដូចជាតែបៃតង និងម៉ាតឆា ឆ្នាំ និងរដូវប្រមូលផលមានសារៈសំខាន់។ តែនិទាឃរដូវនេះ និងតែឆ្នាំមុនខុសគ្នាច្រើនក្នុងក្លិន។ ស្លាកដែលបញ្ជាក់ពេលប្រមូលផល ក៏បង្ហាញពីទំនុកចិត្តលើភាពស្រស់ដែរ។"
+    },
+    {
+     "h": "អានប្រភពដើមជាមួយថ្នាក់",
+     "p": "អក្សរថ្នាក់ពិពណ៌នារូបរាងស្លឹក ដូច្នេះចូរអានវាជាមួយប្រភពដើម៖ តែ OP ពីដាជីលីង និងតែ OP ពីអាសាម មានរសជាតិខុសគ្នាទាំងស្រុង។ តែដែលប្រភពដើមមិនច្បាស់ និងបន្ថែមក្លិនខ្លាំង ជារឿយៗប្រកួតប្រជែងលើក្លិន ជាជាងវត្ថុធាតុដើម។"
+    },
+    {
+     "h": "ហេតុអ្វីតម្លៃខុសគ្នា",
+     "p": "តម្លៃខ្ពស់អាចមកពីវត្ថុធាតុដើមកម្រ ការកែច្នៃដោយដៃ ចម្ការតែមួយ រង្វាន់ ឬការវេចខ្ចប់ និងម៉ាក។ ចូរសួរថាតើតម្លៃនោះសមហេតុផលក្នុងពែង ឬតែក្នុងរឿងរ៉ាវ។ ការចាប់ផ្តើមដោយកញ្ចប់តូចៗពីប្រភពដើមផ្សេងៗ គឺជាការប្រៀបធៀបដែលប្រាកដបំផុត។"
+    }
+   ],
    "ko": [
     {
      "h": "수확 시기를 보라",
@@ -10364,6 +13510,160 @@ window.TEAFaiCulture = [
     {
      "h": "가격이 비싼 이유 구분하기",
      "p": "차 가격이 비싼 이유는 희소한 원료, 수제 제다, 단일 다원, 대회 수상, 포장·브랜드 등 여러 가지입니다. 마셔 보고 맛으로 납득되는 가격인지, 이야기 값인지 구분하면 후회가 줄어듭니다. 처음에는 소포장으로 여러 산지를 비교해 보는 편이 좋습니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Хураалтын хугацааг шалга",
+     "p": "Ногоон цай, матча шиг үнэртэд тулгуурласан цайнд хураалтын он, улирал чухал. Энэ хаврын цай, өнгөрсөн жилийнх үнэртээрээ ихээхэн ялгаатай. Хураалтын хугацааг заасан шошго шинэлэг байдалд итгэлтэй байгааг ч илтгэнэ."
+    },
+    {
+     "h": "Гарал үүслийг зэрэгтэй унш",
+     "p": "Зэргийн үсэг навчны хэлбэрийг дүрсэлдэг тул гарал үүсэлтэй нь хамт унш: Даржилингийн OP, Ассамын OP бүрэн өөр амттай. Гарал үүсэл нь тодорхойгүй, хүчтэй амталсан цай ихэвчлэн түүхий эдээрээ биш үнэртээрээ өрсөлддөг."
+    },
+    {
+     "h": "Үнэ яагаад ялгаатай вэ",
+     "p": "Өндөр үнэ ховор түүхий эд, гараар боловсруулалт, нэг цэцэрлэг, шагнал эсвэл сав баглаа, брэндээс үүсч болно. Үнэ нь аяганд утга учиртай юу, зөвхөн түүхэндээ юу гэж асуу. Гарал үүсэл бүрийн жижиг савлагаанаас эхлэх нь хамгийн найдвартай харьцуулалт юм."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Periksa masa penuaian",
+     "p": "Untuk teh yang didorong aroma seperti teh hijau dan matcha, tahun dan musim penuaian penting. Teh musim bunga ini dan teh tahun lepas sangat berbeza dari segi aroma. Label yang menyatakan masa penuaian juga menandakan keyakinan terhadap kesegaran."
+    },
+    {
+     "h": "Baca asal bersama gred",
+     "p": "Huruf gred menerangkan bentuk daun, jadi bacanya bersama asal: OP dari Darjeeling dan OP dari Assam rasanya sama sekali berbeza. Teh dengan asal yang kabur dan perisa yang kuat selalunya bersaing berdasarkan aroma dan bukannya bahan mentah."
+    },
+    {
+     "h": "Mengapa harga berbeza",
+     "p": "Harga tinggi boleh datang daripada bahan yang terhad, pemprosesan tangan, ladang tunggal, anugerah, atau pembungkusan dan jenama. Tanya sama ada harga itu masuk akal dalam cawan atau hanya dalam cerita. Bermula dengan pek kecil merentas asal ialah perbandingan yang paling pasti."
+    }
+   ],
+   "my": [
+    {
+     "h": "ခူးဆွတ်ချိန်ကို စစ်ဆေးပါ",
+     "p": "လက်ဖက်စိမ်းနှင့် မာချာကဲ့သို့သော အနံ့အဓိက လက်ဖက်များအတွက် ခူးဆွတ်နှစ်နှင့် ရာသီသည် အရေးကြီးသည်။ ယခုနွေဦး လက်ဖက်နှင့် မနှစ်က လက်ဖက်သည် အနံ့တွင် အလွန် ကွာခြားသည်။ ခူးဆွတ်ချိန်ကို ဖော်ပြထားသော အညွှန်းသည်လည်း လတ်ဆတ်မှုအပေါ် ယုံကြည်မှုကို ပြသသည်။"
+    },
+    {
+     "h": "မူလဒေသကို အဆင့်နှင့် တွဲ၍ ဖတ်ပါ",
+     "p": "အဆင့်အက္ခရာများသည် အရွက်ပုံသဏ္ဌာန်ကို ဖော်ပြသဖြင့် ၎င်းတို့ကို မူလဒေသနှင့် တွဲ၍ ဖတ်ပါ။ Darjeeling မှ OP နှင့် Assam မှ OP သည် လုံးဝ ကွာခြားစွာ အရသာရှိသည်။ မူလဒေသ မရှင်းလင်းပြီး အနံ့သွင်းမှု ပြင်းထန်သော လက်ဖက်များသည် ကုန်ကြမ်းထက် အနံ့ဖြင့် မကြာခဏ ယှဉ်ပြိုင်ကြသည်။"
+    },
+    {
+     "h": "စျေးနှုန်းများ ဘာကြောင့် ကွာခြားသနည်း",
+     "p": "စျေးနှုန်းမြင့်မားခြင်းသည် ရှားပါးသော ကုန်ကြမ်း၊ လက်ဖြင့် စီမံဆောင်ရွက်ခြင်း၊ ဥယျာဉ်တစ်ခုတည်း၊ ဆုများ သို့မဟုတ် ထုပ်ပိုးမှုနှင့် အမှတ်တံဆိပ်တို့ကြောင့် ဖြစ်နိုင်သည်။ စျေးနှုန်းသည် ခွက်ထဲတွင် အဓိပ္ပာယ်ရှိသလား သို့မဟုတ် ပုံပြင်ထဲတွင်သာ ရှိသလား မေးပါ။ မူလဒေသ အမျိုးမျိုးမှ အထုပ်ငယ်များဖြင့် စတင်ခြင်းသည် အသေချာဆုံး နှိုင်းယှဉ်မှုဖြစ်သည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Controleer de oogsttijd",
+     "p": "Voor aroma-gedreven theeën zoals groene thee en matcha zijn oogstjaar en -seizoen belangrijk. De thee van deze lente en die van vorig jaar verschillen sterk in aroma. Een label dat de oogsttijd vermeldt, signaleert ook vertrouwen in de versheid."
+    },
+    {
+     "h": "Lees herkomst met kwaliteit",
+     "p": "Kwaliteitsletters beschrijven de bladvorm, dus lees ze met de herkomst: een OP uit Darjeeling en een uit Assam smaken totaal verschillend. Theeën met vage herkomst en zware aromatisering concurreren vaak op aroma in plaats van op grondstof."
+    },
+    {
+     "h": "Waarom prijzen verschillen",
+     "p": "Hoge prijzen kunnen voortkomen uit schaarse grondstof, handmatige verwerking, enkele tuinen, prijzen, of verpakking en merk. Vraag of de prijs zinvol is in het kopje of alleen in het verhaal. Beginnen met kleine pakjes van verschillende herkomsten is de zekerste vergelijking."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Sprawdź czas zbioru",
+     "p": "W przypadku herbat napędzanych aromatem, jak zielona herbata i matcha, rok i sezon zbioru mają znaczenie. Herbata z tej wiosny i z zeszłego roku bardzo różnią się aromatem. Etykieta podająca czas zbioru sygnalizuje też pewność co do świeżości."
+    },
+    {
+     "h": "Czytaj pochodzenie z klasą",
+     "p": "Litery klasy opisują kształt liścia, więc czytaj je z pochodzeniem: OP z Darjeelingu i OP z Assamu smakują zupełnie inaczej. Herbaty o niejasnym pochodzeniu i silnym aromatyzowaniu często konkurują aromatem, a nie surowcem."
+    },
+    {
+     "h": "Dlaczego ceny się różnią",
+     "p": "Wysokie ceny mogą wynikać z rzadkiego surowca, ręcznego przetwarzania, pojedynczych ogrodów, nagród lub opakowania i marki. Zapytaj, czy cena ma sens w filiżance, czy tylko w opowieści. Zaczynanie od małych paczek z różnych pochodzeń to najpewniejsze porównanie."
+    }
+   ],
+   "pt": [
+    {
+     "h": "Verifique a época de colheita",
+     "p": "Para chás guiados pelo aroma, como o chá verde e o matcha, o ano e a estação da colheita importam. O chá desta primavera e o do ano passado diferem muito no aroma. Um rótulo que indica a época de colheita também sinaliza confiança no frescor."
+    },
+    {
+     "h": "Leia a origem junto com a classificação",
+     "p": "As letras de classificação descrevem o formato da folha, por isso leia-as junto com a origem: um OP de Darjeeling e um de Assam têm sabores totalmente diferentes. Chás com origem vaga e aromatização intensa muitas vezes competem pelo aroma, e não pela matéria-prima."
+    },
+    {
+     "h": "Por que os preços diferem",
+     "p": "Preços altos podem vir de matéria-prima escassa, processamento manual, jardins únicos, prêmios, ou embalagem e marca. Pergunte se o preço faz sentido na xícara ou apenas na história. Começar com pacotes pequenos de várias origens é a comparação mais segura."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Проверьте время сбора",
+     "p": "Для чаёв, где важен аромат, таких как зелёный чай и матча, имеют значение год и сезон сбора. Чай этой весны и чай прошлого года сильно различаются по аромату. Этикетка с указанием времени сбора также говорит об уверенности в свежести."
+    },
+    {
+     "h": "Читайте происхождение вместе с сортом",
+     "p": "Буквы сорта описывают форму листа, поэтому читайте их вместе с происхождением: OP из Дарджилинга и OP из Ассама имеют совершенно разный вкус. Чаи с неясным происхождением и сильной ароматизацией часто соревнуются ароматом, а не сырьём."
+    },
+    {
+     "h": "Почему цены различаются",
+     "p": "Высокие цены могут происходить от редкого сырья, ручной обработки, отдельных садов, наград, либо упаковки и бренда. Спросите, имеет ли цена смысл в чашке или только в истории. Начать с небольших упаковок разных происхождений — самое надёжное сравнение."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Kontrollera skördetiden",
+     "p": "För aromdrivna teer som grönt te och matcha spelar skördeår och säsong roll. Denna vårens te och förra årets skiljer sig mycket i arom. En etikett som anger skördetid signalerar också förtroende för färskheten."
+    },
+    {
+     "h": "Läs ursprung med grad",
+     "p": "Gradbokstäver beskriver bladets form, så läs dem med ursprunget: en OP från Darjeeling och en från Assam smakar helt olika. Teer med vagt ursprung och kraftig smaksättning konkurrerar ofta med arom snarare än råvara."
+    },
+    {
+     "h": "Varför priserna skiljer sig",
+     "p": "Höga priser kan komma från knapp råvara, handbearbetning, enskilda trädgårdar, utmärkelser eller förpackning och varumärke. Fråga om priset är rimligt i koppen eller bara i berättelsen. Att börja med små förpackningar över ursprung är den säkraste jämförelsen."
+    }
+   ],
+   "th": [
+    {
+     "h": "ตรวจเวลาเก็บเกี่ยว",
+     "p": "สำหรับชาที่เน้นกลิ่นหอมอย่างชาเขียวและมัทฉะ ปีและฤดูเก็บเกี่ยวสำคัญ ชาฤดูใบไม้ผลินี้กับชาปีที่แล้วต่างกันมากในกลิ่นหอม ฉลากที่ระบุเวลาเก็บเกี่ยวยังแสดงความมั่นใจในความสด"
+    },
+    {
+     "h": "อ่านแหล่งกำเนิดพร้อมเกรด",
+     "p": "ตัวอักษรเกรดอธิบายรูปทรงใบ จึงอ่านพร้อมแหล่งกำเนิด OP จากดาร์จีลิงกับ OP จากอัสสัมมีรสต่างกันโดยสิ้นเชิง ชาที่แหล่งกำเนิดคลุมเครือและแต่งกลิ่นหนักมักแข่งขันด้วยกลิ่นหอมมากกว่าวัตถุดิบ"
+    },
+    {
+     "h": "เหตุที่ราคาต่างกัน",
+     "p": "ราคาสูงอาจมาจากวัตถุดิบหายาก การแปรรูปด้วยมือ สวนเดียว รางวัล หรือบรรจุภัณฑ์และแบรนด์ ถามว่าราคาสมเหตุสมผลในถ้วยหรือเพียงในเรื่องเล่า การเริ่มด้วยแพ็กเล็กข้ามแหล่งกำเนิดคือการเปรียบเทียบที่แน่นอนที่สุด"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Hasat zamanını kontrol edin",
+     "p": "Yeşil çay ve matcha gibi aroma odaklı çaylar için hasat yılı ve mevsimi önemlidir. Bu ilkbaharın çayı ile geçen yılınki aroma açısından büyük ölçüde farklıdır. Hasat zamanını belirten bir etiket, tazeliğe olan güveni de gösterir."
+    },
+    {
+     "h": "Kökeni sınıfla birlikte okuyun",
+     "p": "Sınıf harfleri yaprak şeklini tanımlar, bu yüzden onları kökenle birlikte okuyun: Darjeeling'den bir OP ile Assam'dan biri tamamen farklı tat verir. Belirsiz kökenli ve yoğun tatlandırmalı çaylar çoğu zaman ham maddeden çok aromayla rekabet eder."
+    },
+    {
+     "h": "Fiyatlar neden farklı",
+     "p": "Yüksek fiyatlar kıt malzemeden, elle işlemeden, tek bahçelerden, ödüllerden veya ambalaj ve markadan kaynaklanabilir. Fiyatın fincanda mı yoksa yalnızca hikayede mi anlamlı olduğunu sorun. Kökenler arasında küçük paketlerle başlamak en kesin karşılaştırmadır."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Kiểm tra thời điểm thu hái",
+     "p": "Đối với trà thiên về hương thơm như trà xanh và matcha, năm và mùa thu hái quan trọng. Trà mùa xuân này và trà năm ngoái khác nhau rất nhiều về hương thơm. Nhãn ghi thời điểm thu hái cũng thể hiện sự tự tin về độ tươi."
+    },
+    {
+     "h": "Đọc nguồn gốc cùng cấp độ",
+     "p": "Chữ cấp độ mô tả hình dạng lá, vì vậy hãy đọc chúng cùng nguồn gốc: OP từ Darjeeling và OP từ Assam có vị hoàn toàn khác nhau. Trà có nguồn gốc mơ hồ và hương liệu nặng thường cạnh tranh bằng hương thơm hơn là nguyên liệu thô."
+    },
+    {
+     "h": "Vì sao giá khác nhau",
+     "p": "Giá cao có thể đến từ nguyên liệu khan hiếm, chế biến thủ công, vườn đơn lẻ, giải thưởng, hoặc bao bì và thương hiệu. Hãy hỏi giá có hợp lý trong tách trà hay chỉ trong câu chuyện. Bắt đầu bằng gói nhỏ ở các nguồn gốc khác nhau là cách so sánh chắc chắn nhất."
     }
    ],
    "zh-CN": [
@@ -10387,13 +13687,57 @@ window.TEAFaiCulture = [
   "imgCredit": "Photo: Pexels",
   "related": [],
   "summary": {
+   "ar": "وقت الحصاد والمنشأ والدرجة والتنكيه: ما يجب التحقق منه على الملصق ولماذا تختلف الأسعار.",
+   "da": "Høsttid, oprindelse, grad og smagsætning: hvad du skal kontrollere på etiketten, og hvorfor priserne adskiller sig.",
+   "de": "Erntezeit, Herkunft, Qualitätsstufe und Aromatisierung: was auf dem Etikett zu prüfen ist und warum die Preise differieren.",
    "en": "Harvest time, origin, grade and flavoring: what to check on the label and why prices differ.",
+   "es": "Momento de cosecha, origen, grado y aromatización: qué revisar en la etiqueta y por qué difieren los precios.",
+   "fi": "Sadonkorjuuaika, alkuperä, luokka ja maustaminen: mitä etiketistä tarkistetaan ja miksi hinnat eroavat.",
+   "fr": "Moment de récolte, origine, grade et aromatisation : ce qu'il faut vérifier sur l'étiquette et pourquoi les prix diffèrent.",
+   "hi": "कटाई का समय, मूल स्थान, ग्रेड और सुगंधीकरण: लेबल पर क्या जाँचें और कीमतें क्यों भिन्न होती हैं।",
+   "ind": "Waktu panen, asal, grade, dan perisa: apa yang harus diperiksa pada label dan mengapa harga berbeda.",
+   "it": "Periodo di raccolta, origine, grado e aromatizzazione: che cosa controllare sull'etichetta e perché i prezzi differiscono.",
+   "ja": "収穫時期、産地、等級、香り付け。ラベルで確認すべき点と価格が異なる理由を解説します。",
+   "km": "ពេលប្រមូលផល ប្រភពដើម ថ្នាក់ និងការបន្ថែមក្លិន៖ អ្វីដែលត្រូវពិនិត្យលើស្លាក និងហេតុអ្វីតម្លៃខុសគ្នា។",
    "ko": "수확 시기, 원산지, 등급, 가향 여부까지 포장에서 확인할 것과, 가격이 비싼 이유를 구분하는 법입니다.",
+   "mn": "Хураалтын хугацаа, гарал үүсэл, зэрэг, амтлагч: шошгон дээр юу шалгах, үнэ яагаад ялгаатай вэ.",
+   "ms": "Masa penuaian, asal, gred dan perisa: apa yang perlu diperiksa pada label dan mengapa harga berbeza.",
+   "my": "ခူးဆွတ်ချိန်၊ မူလဒေသ၊ အဆင့်နှင့် အနံ့သွင်းခြင်း — အညွှန်းတွင် ဘာစစ်ဆေးရမည်နှင့် စျေးနှုန်းများ ဘာကြောင့် ကွာခြားသနည်း။",
+   "nl": "Oogsttijd, herkomst, kwaliteit en aromatisering: wat u op het label moet controleren en waarom prijzen verschillen.",
+   "pl": "Czas zbioru, pochodzenie, klasa i aromatyzowanie: co sprawdzać na etykiecie i dlaczego ceny się różnią.",
+   "pt": "Época de colheita, origem, classificação e aromatização: o que verificar no rótulo e por que os preços diferem.",
+   "ru": "Время сбора, происхождение, сорт и ароматизация: что проверять на этикетке и почему цены различаются.",
+   "sv": "Skördetid, ursprung, grad och smaksättning: vad du ska kontrollera på etiketten och varför priserna skiljer sig.",
+   "th": "เวลาเก็บเกี่ยว แหล่งกำเนิด เกรด และการแต่งกลิ่น สิ่งที่ควรตรวจบนฉลากและเหตุที่ราคาต่างกัน",
+   "tur": "Hasat zamanı, köken, sınıf ve tatlandırma: etikette ne kontrol edilmeli ve fiyatlar neden farklı.",
+   "vi": "Thời điểm thu hái, nguồn gốc, cấp độ và hương liệu: những gì cần kiểm tra trên nhãn và vì sao giá khác nhau.",
    "zh-CN": "从采摘时期、产地、等级到是否加香：包装上要确认什么，以及如何分辨价格贵的原因。"
   },
   "title": {
+   "ar": "شراء الشاي بحسب الملصق — تاريخ الحصاد والمنشأ",
+   "da": "At købe te efter etiketten — høstdato og oprindelse",
+   "de": "Tee nach dem Etikett kaufen — Erntedatum und Herkunft",
    "en": "Buying Tea by the Label — Harvest Date and Origin",
+   "es": "Comprar té por la etiqueta — fecha de cosecha y origen",
+   "fi": "Teen ostaminen etiketin perusteella — sadonkorjuupäivä ja alkuperä",
+   "fr": "Acheter du thé à l'étiquette — date de récolte et origine",
+   "hi": "लेबल से चाय खरीदना — कटाई की तारीख़ और मूल स्थान",
+   "ind": "Membeli Teh Berdasarkan Label — Tanggal Panen dan Asal",
+   "it": "Comprare il tè dall'etichetta — Data di raccolta e origine",
+   "ja": "ラベルでお茶を買う ― 収穫日と産地",
+   "km": "ការទិញតែតាមស្លាក — កាលបរិច្ឆេទប្រមូលផល និងប្រភពដើម",
    "ko": "포장 읽고 차 사기 — 수확일과 원산지",
+   "mn": "Шошгоор цай худалдаж авах — хураалтын огноо ба гарал үүсэл",
+   "ms": "Membeli Teh Mengikut Label — Tarikh Penuaian dan Asal",
+   "my": "အညွှန်းဖြင့် လက်ဖက်ဝယ်ခြင်း — ခူးဆွတ်ရက်နှင့် မူလဒေသ",
+   "nl": "Thee kopen op het label — oogstdatum en herkomst",
+   "pl": "Kupowanie herbaty według etykiety — data zbioru i pochodzenie",
+   "pt": "Comprar chá pelo rótulo — data de colheita e origem",
+   "ru": "Покупка чая по этикетке — дата сбора и происхождение",
+   "sv": "Att köpa te efter etiketten — skördedatum och ursprung",
+   "th": "ซื้อชาจากฉลาก — วันเก็บเกี่ยวและแหล่งกำเนิด",
+   "tur": "Etikete Göre Çay Satın Almak — Hasat Tarihi ve Köken",
+   "vi": "Mua trà theo nhãn — Ngày thu hái và nguồn gốc",
    "zh-CN": "看包装买茶 — 采摘日期与产地"
   }
  }
