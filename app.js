@@ -7814,11 +7814,15 @@
       '">' +
       esc(t("bag.toGuide")) +
       "</button>" +
-      '<button class="btn btn-outline btn-block" type="button" data-bag-store="' +
-      esc(bag.id) +
-      '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
-      esc(t("bag.buy")) +
-      "</button>" +
+      /* 스토어에는 직접 링크가 있는 티백만 있으므로, 링크 없는 티백은
+         구매 버튼을 숨깁니다 (2026-12-14 검색 링크 제품 삭제) */
+      (bag.affiliate && bag.affiliate.url
+        ? '<button class="btn btn-outline btn-block" type="button" data-bag-store="' +
+          esc(bag.id) +
+          '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
+          esc(t("bag.buy")) +
+          "</button>"
+        : "") +
       "</div></div></div></div>" +
       "</article>"
     );
