@@ -53,7 +53,6 @@
   /* ---------------- 기타 — 밀크티·홍차 완제품 (쿠팡파트너스 직접 링크) ----------------
      직접 링크가 있는 품목만 스토어에 올립니다 (2026-12-14 CHOI 지시로
      검색 링크 제품은 삭제). */
-  var SEARCH = "https://www.coupang.com/np/search?lptag=AF2343239&q=";
   var FINISHED = [
     {
       id: "milk-hongkong",
@@ -131,7 +130,7 @@
 
 
   /* ---------------- 스토어 상태 ---------------- */
-  var storeState = { cat: "all", q: "", bagId: null, itemId: null };
+  var storeState = { cat: "all", q: "", bagId: null, itemId: null, teaId: null };
 
   function affiliate() {
     return (bridge() && A.partner && A.partner.affiliate) || null;
@@ -253,6 +252,7 @@
     return storeItems().filter(function (it) {
       if (storeState.bagId && it.id !== "bag-" + storeState.bagId) return false;
       if (storeState.itemId && it.id !== storeState.itemId) return false;
+      if (storeState.teaId && !(it.teaIds && it.teaIds.indexOf(storeState.teaId) >= 0)) return false;
       if (storeState.cat !== "all" && it.cat !== storeState.cat) return false;
       if (q && storeHaystack(it).indexOf(q) < 0) return false;
       return true;
@@ -294,6 +294,7 @@
         storeState.cat = c.id;
         storeState.bagId = null;
         storeState.itemId = null;
+        storeState.teaId = null;
         renderStore();
       });
       wrap.appendChild(btn);
@@ -384,13 +385,13 @@
     renderLens();
   }
 
-  /* 백과의 "이 차 사기" → 스토어에서 그 차 이름으로 찾습니다 */
+  /* 백과의 "이 차 사기" → 스토어에서 이 차에 직접 연결된 상품만 보여 줍니다 */
   function openStoreFor(teaId) {
-    var tea = D.byId(teaId);
     storeState.cat = "all";
     storeState.bagId = null;
     storeState.itemId = null;
-    storeState.q = tea ? tea.name : "";
+    storeState.teaId = teaId;
+    storeState.q = "";
     renderStore();
     if (bridge()) A.go("store");
     toast(t("store.forTea"));
@@ -407,6 +408,7 @@
     storeState.cat = "all";
     storeState.q = "";
     storeState.itemId = null;
+    storeState.teaId = null;
     storeState.bagId = bagId;
     renderStore();
     if (bridge()) A.go("store");
@@ -418,6 +420,7 @@
     storeState.cat = "all";
     storeState.q = "";
     storeState.bagId = null;
+    storeState.teaId = null;
     storeState.itemId = itemId;
     renderStore();
     if (bridge()) A.go("store");
@@ -771,16 +774,14 @@
       var brand = A.bagBrandName ? A.bagBrandName(bag) : bag.brand || "";
       var hay = [brand, normTitle(bag.name), normTitle(bag.note), bag.bag, (bag.tags || []).join(" ")].join(" ").toLowerCase();
       if (hay.indexOf(needle) < 0) return;
+      /* 직접 링크가 있는 티백만 후보로 보여 줍니다 (검색 링크 제거) */
+      if (!(bag.affiliate && bag.affiliate.url)) return;
       out.push({
         id: bag.id,
         title: (brand ? brand + " · " : "") + normTitle(bag.name),
         sub: t("bag.brew", { temp: bag.temp, dur: fmtDur(bag.seconds) }),
         glyph: "包",
-        url: coupangOK()
-          ? bag.affiliate && bag.affiliate.url
-            ? String(bag.affiliate.url)
-            : SEARCH + encodeURIComponent((brand ? brand + " " : "") + normTitle(bag.name) + " 티백")
-          : googleShopUrl((brand ? brand + " " : "") + enTitle(bag.name) + " tea bags")
+        url: String(bag.affiliate.url)
       });
     });
     if (!out.length) {
@@ -789,14 +790,20 @@
         if (hay.indexOf(needle) < 0) return;
         var g = null;
         for (var i = 0; i < D.groups.length; i++) if (D.groups[i].id === tea.group) g = D.groups[i];
+        /* 이 차에 직접 연결된 잎차 상품이 있을 때만 후보로 보여 줍니다 */
+        var aff = affiliate();
+        var direct = null;
+        ((aff && aff.items) || []).forEach(function (it) {
+          if (direct || it.kind !== "leaf" || !it.url) return;
+          if (it.tea_id === tea.id || (it.tea_ids && it.tea_ids.indexOf(tea.id) >= 0)) direct = it;
+        });
+        if (!direct) return;
         out.push({
           id: tea.id,
           title: tea.name,
           sub: tea.groupName || "",
           glyph: tea.hanja || "茶",
-          url: coupangOK()
-            ? SEARCH + encodeURIComponent(tea.name + " 찻잎")
-            : googleShopUrl(tea.name + " tea"),
+          url: String(direct.url),
           accent: g ? g.accent : null
         });
       });
@@ -2378,6 +2385,7 @@
         storeState.q = storeInput.value;
         storeState.bagId = null;
         storeState.itemId = null;
+        storeState.teaId = null;
         renderStore();
       });
     }

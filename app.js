@@ -3845,7 +3845,7 @@
       (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
       (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
-      (isGroup
+      (isGroup || !hasDirectStore(item)
         ? ""
         : '<button class="btn btn-outline btn-block" type="button" data-store-tea="' +
           item.id +
@@ -7227,7 +7227,7 @@
     };
   }
 
-  /* 추천 찻잎·다구 — 실제 제휴 링크가 오면 items 로, 그 전에는 둘러보기(검색) 링크 */
+  /* 추천 찻잎·다구 — 직접 링크 상품만 보여 줍니다 (2026-12-14 CHOI 지시: 검색 둘러보기 제거). 전기 포트는 모든 차 공통 다구로 연결합니다. */
   function buyPack(tea) {
     var aff = PARTNER.affiliate;
     if (!aff) return null;
@@ -7250,27 +7250,9 @@
       })
       .forEach(function (it) {
         if (it.kind === "leaf" && !leaf) leaf = affItem(it);
-        else if (it.kind === "teaware" && !teaware) teaware = affItem(it);
+        else if (it.kind === "teaware" && (!teaware || it.id === "coupang-kettle-temp-1.5l"))
+          teaware = affItem(it);
       });
-
-    var koName = koNameOf(tea.id);
-    (aff.browse || []).forEach(function (b) {
-      if (b.kind !== "leaf" && b.kind !== "teaware") return;
-      if (b.kind === "leaf" && leaf) return;
-      if (b.kind === "teaware" && teaware) return;
-      var query = String(b.query || "").replace("{koName}", koName);
-      var entry = {
-        kind: b.kind,
-        url: String(b.url || "").replace("{q}", encodeURIComponent(query)),
-        paid: !!b.paid,
-        badge: l10n(b.badge),
-        label: l10n(b.label),
-        title: b.kind === "leaf" ? tea.name : l10n(b.title) || l10n(b.label),
-        price_krw: null
-      };
-      if (b.kind === "leaf") leaf = entry;
-      else teaware = entry;
-    });
 
     var items = [leaf, teaware].filter(Boolean);
     if (!items.length && !aff.books) return null;
@@ -7279,6 +7261,18 @@
       book: (aff.books || [])[0] || null,
       disclosure: aff.disclosure
     };
+  }
+
+  /* 이 차에 직접 연결된 스토어 상품(잎차·다원)이 있는지 — 없으면 구매 버튼을 숨깁니다 */
+  function hasDirectStore(tea) {
+    var aff = PARTNER.affiliate;
+    if (!aff) return false;
+    return (aff.items || []).some(function (it) {
+      if (it.active === false || it.is_active === false || !it.url) return false;
+      if (it.kind !== "leaf" && it.vendor !== "maker") return false;
+      if (it.tea_id === tea.id) return true;
+      return !!(it.tea_ids && it.tea_ids.indexOf(tea.id) >= 0);
+    });
   }
 
   function buyBlockHtml(tea) {
