@@ -3233,12 +3233,12 @@
      이미지 아래에 함께 적습니다. */
   function cardSaveText(kind) {
     var map = {
-      ko: { save: "저장", share: "공유", copied: "링크를 복사했어요", hint: "저장 버튼을 누르면 카드 이미지를 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요" },
-      en: { save: "Save", share: "Share", copied: "Link copied", hint: "Tap the Save button to save the card as an image", saved: "Card image saved", failed: "Could not create the image" },
-      "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存按钮可将卡片保存为图片", saved: "卡片图片已保存", failed: "无法生成图片" },
-      "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存按鈕可將卡片儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片" },
-      yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存掣可以將卡片儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片" },
-      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンを押すとカードを画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした" }
+      ko: { save: "저장", share: "공유", copied: "링크를 복사했어요", hint: "저장 버튼을 누르면 카드 이미지를 저장할 수 있어요", saved: "카드 이미지를 저장했어요", failed: "이미지를 만들지 못했어요", locked: "다우 회원부터 이용 가능합니다" },
+      en: { save: "Save", share: "Share", copied: "Link copied", hint: "Tap the Save button to save the card as an image", saved: "Card image saved", failed: "Could not create the image", locked: "Available from the Tea Friend plan" },
+      "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存按钮可将卡片保存为图片", saved: "卡片图片已保存", failed: "无法生成图片", locked: "茶友会员起可使用" },
+      "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存按鈕可將卡片儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片", locked: "茶友會員起可使用" },
+      yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存掣可以將卡片儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片", locked: "茶友會員先可以用" },
+      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンを押すとカードを画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした", locked: "茶友会員から利用できます" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -3294,6 +3294,9 @@
   var cardSaveBusy = false;
   function saveTeaCardImage(item, readingReady, mode) {
     if (!item || cardSaveBusy) return;
+    /* 카드 저장·공유는 다우 회원부터 (2026-12-15 CHOI) — 무료 회원은
+       아이콘이 보이지만 누르면 안내만 나옵니다 */
+    if (memberLocked()) { toast(cardSaveText("locked")); return; }
     /* 읽을거리가 아직 안 받아졌으면 먼저 받아 상세와 같은 내용으로 저장합니다 */
     if (!readingReady && item.kind !== "group" && !lazyLoaded("reading")) {
       ensureLazy("reading", function () { saveTeaCardImage(item, true, mode); },
