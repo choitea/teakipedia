@@ -631,10 +631,127 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     return lang ? String(lang).replace(/"/g, "") : "ko";
   }
-  /* 방문 국가는 국기만 표시하고 국명은 쓰지 않습니다(2026-12-14 CHOI 지시) */
-  function flagEmoji(code) {
+  /* 방문 국가는 국기 아이콘만 표시하고 국명·코드는 쓰지 않습니다(2026-12-14 CHOI 지시).
+     국기 이모지는 윈도우 크롬에서 KR·CN 같은 글자로 보여서, 앱 국기 자산과
+     인라인 SVG 국기로 표시합니다. */
+  var FLAG_FILE = {
+    KR: "ko", CN: "zh-CN", TW: "zh-TW", JP: "ja", DE: "de", FR: "fr", IT: "it",
+    ES: "es", RU: "ru", NL: "nl", PL: "pl", DK: "da", SE: "sv", FI: "fi",
+    TR: "tur", IR: "fa", IL: "he", TH: "th", VN: "vi", ID: "ind", MY: "ms",
+    MM: "my", KH: "km", MN: "mn", NP: "ne", LK: "si", IN: "hi", PH: "tl"
+  };
+  function fh3(a, b, c) { return '<rect width="30" height="6.7" fill="' + a + '"/><rect y="6.7" width="30" height="6.7" fill="' + b + '"/><rect y="13.3" width="30" height="6.7" fill="' + c + '"/>'; }
+  function fv3(a, b, c) { return '<rect width="10" height="20" fill="' + a + '"/><rect x="10" width="10" height="20" fill="' + b + '"/><rect x="20" width="10" height="20" fill="' + c + '"/>'; }
+  function fh2(a, b) { return '<rect width="30" height="10" fill="' + a + '"/><rect y="10" width="30" height="10" fill="' + b + '"/>'; }
+  function fDisc(bg, disc) { return '<rect width="30" height="20" fill="' + bg + '"/><circle cx="15" cy="10" r="5" fill="' + disc + '"/>'; }
+  function fNordic(bg, outer, inner) {
+    return '<rect width="30" height="20" fill="' + bg + '"/><path d="M9 0h6v20H9zM0 7h30v6H0z" fill="' + outer + '"/><path d="M10.5 0h3v20h-3zM0 8.5h30v3H0z" fill="' + inner + '"/>';
+  }
+  function fCanton(bg) {
+    return '<rect width="30" height="20" fill="' + bg + '"/><rect width="15" height="10" fill="#012169"/><path d="M0 0l15 10M15 0L0 10" stroke="#fff" stroke-width="2"/><path d="M6 0h3v10H6zM0 3.5h15v3H0z" fill="#fff"/><path d="M6.7 0h1.6v10H6.7zM0 4.2h15v1.6H0z" fill="#C8102E"/>';
+  }
+  function fStars(color, pts) {
+    var s = "";
+    for (var i = 0; i < pts.length; i++) s += '<circle cx="' + pts[i][0] + '" cy="' + pts[i][1] + '" r="1.1" fill="' + color + '"/>';
+    return s;
+  }
+  var FLAG_INLINE = {
+    US: '<rect width="30" height="20" fill="#fff"/><path d="M0 0h30v1.6H0zM0 3.1h30v1.6H0zM0 6.2h30v1.6H0zM0 9.3h30v1.6H0zM0 12.4h30v1.6H0zM0 15.5h30v1.6H0zM0 18.6h30V20H0z" fill="#B22234"/><rect width="13" height="10.9" fill="#3C3B6E"/>' + fStars("#fff", [[2.5, 2.5], [6.5, 2.5], [10.5, 2.5], [2.5, 5.5], [6.5, 5.5], [10.5, 5.5], [2.5, 8.5], [6.5, 8.5], [10.5, 8.5]]),
+    HK: '<rect width="30" height="20" fill="#DE2910"/><g fill="#fff"><ellipse cx="15" cy="6.2" rx="2.1" ry="3.8"/><ellipse cx="15" cy="6.2" rx="2.1" ry="3.8" transform="rotate(72 15 10)"/><ellipse cx="15" cy="6.2" rx="2.1" ry="3.8" transform="rotate(144 15 10)"/><ellipse cx="15" cy="6.2" rx="2.1" ry="3.8" transform="rotate(216 15 10)"/><ellipse cx="15" cy="6.2" rx="2.1" ry="3.8" transform="rotate(288 15 10)"/></g>',
+    MO: '<rect width="30" height="20" fill="#067662"/><g fill="#fff"><ellipse cx="15" cy="7" rx="1.8" ry="3.2"/><ellipse cx="11.5" cy="9" rx="1.8" ry="3.2" transform="rotate(-40 11.5 9)"/><ellipse cx="18.5" cy="9" rx="1.8" ry="3.2" transform="rotate(40 18.5 9)"/><path d="M8 15h14l-2 2H10z"/></g>',
+    CA: '<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D80621"/><rect x="22.5" width="7.5" height="20" fill="#D80621"/><path d="M15 3l1.6 3.4 2.9-1.2-1 3.1 3 .4-2.4 2.2 1.4 2.6-3.2-.8-.6 3.3h-1.4l-.6-3.3-3.2.8 1.4-2.6L10.5 8.7l3-.4-1-3.1 2.9 1.2z" fill="#D80621"/>',
+    SG: fh2("#EF3340", "#fff") + '<circle cx="7" cy="5" r="3" fill="#fff"/><circle cx="8.4" cy="5" r="2.6" fill="#EF3340"/>' + fStars("#fff", [[12, 3], [14.5, 4.5], [13.5, 7], [10.5, 7], [9.8, 4.5]]),
+    GB: fCanton("#012169").replace('width="15" height="10"', 'width="30" height="20"').replace('M0 0l15 10M15 0L0 10', 'M0 0l30 20M30 0L0 20').replace('M6 0h3v10H6zM0 3.5h15v3H0z', 'M12.5 0h5v20h-5zM0 7.5h30v5H0z').replace('M6.7 0h1.6v10H6.7zM0 4.2h15v1.6H0z', 'M13.5 0h3v20h-3zM0 8.5h30v3H0z'),
+    AU: fCanton("#00247D") + fStars("#fff", [[7.5, 15], [22, 4], [25, 8], [22, 12], [25.5, 15.5], [20, 16.5]]),
+    NZ: fCanton("#00247D") + fStars("#CC142B", [[22, 4], [25, 8], [22, 12], [24, 16]]),
+    FJ: fCanton("#68BFE5") + '<rect x="19" y="4" width="7" height="9" fill="#fff"/>',
+    BR: '<rect width="30" height="20" fill="#009739"/><path d="M15 2.5L27 10 15 17.5 3 10z" fill="#FEDD00"/><circle cx="15" cy="10" r="4" fill="#012169"/><path d="M11.5 8.5c2.5 1.8 5 2 7.5.8" stroke="#fff" fill="none"/>',
+    PT: '<rect width="12" height="20" fill="#046A38"/><rect x="12" width="18" height="20" fill="#DA291C"/><circle cx="12" cy="10" r="4" fill="#FFE900"/><circle cx="12" cy="10" r="2.2" fill="#DA291C"/>',
+    CH: '<rect width="30" height="20" fill="#DA291C"/><path d="M13 4h4v4h4v4h-4v4h-4v-4H9V8h4z" fill="#fff"/>',
+    AT: fh3("#ED2939", "#fff", "#ED2939"),
+    BE: fv3("#000", "#FDDA24", "#EF3340"),
+    IE: fv3("#169B62", "#fff", "#FF883E"),
+    NO: fNordic("#BA0C2F", "#fff", "#00205B"),
+    IS: fNordic("#02529C", "#fff", "#DC1E35"),
+    FO: fNordic("#fff", "#ED2939", "#005EB8"),
+    UA: fh2("#005BBB", "#FFD500"),
+    AE: fh3("#00732F", "#fff", "#000") + '<path d="M0 0h9l-3 10 3 10H0z" fill="#FF0000"/>',
+    EG: fh3("#CE1126", "#fff", "#000") + '<rect x="13.5" y="8" width="3" height="4" fill="#C09300"/>',
+    ZA: fh3("#E03C31", "#fff", "#001489") + '<path d="M0 0l11 10L0 20z" fill="#007749"/><path d="M0 2.5L8.5 10 0 17.5" stroke="#FFB81C" stroke-width="1.6" fill="none"/>',
+    MX: fv3("#006847", "#fff", "#CE1126") + '<circle cx="15" cy="10" r="2.4" fill="#8C6A3F"/>',
+    AR: fh3("#74ACDF", "#fff", "#74ACDF") + '<circle cx="15" cy="10" r="2" fill="#F6B40E"/>',
+    PK: '<rect width="30" height="20" fill="#01411C"/><rect width="7.5" height="20" fill="#fff"/><circle cx="19" cy="10" r="5" fill="#fff"/><circle cx="20.8" cy="8.8" r="4.3" fill="#01411C"/><circle cx="23" cy="6" r="1.2" fill="#fff"/>',
+    BD: fDisc("#006A4E", "#F42A41"),
+    LA: '<rect width="30" height="5" fill="#CE1126"/><rect y="5" width="30" height="10" fill="#002868"/><rect y="15" width="30" height="5" fill="#CE1126"/><circle cx="15" cy="10" r="3.4" fill="#fff"/>',
+    KZ: '<rect width="30" height="20" fill="#00AFCA"/><circle cx="16" cy="8" r="3.4" fill="#FEC50C"/><path d="M9 15c4-2.4 10-2.4 14 0l-2 2H11z" fill="#FEC50C"/><rect width="4" height="20" fill="#FEC50C" opacity="0.55"/>',
+    UZ: '<rect width="30" height="6.4" fill="#0099B5"/><rect y="6.4" width="30" height="1" fill="#CE1126"/><rect y="7.4" width="30" height="5.2" fill="#fff"/><rect y="12.6" width="30" height="1" fill="#CE1126"/><rect y="13.6" width="30" height="6.4" fill="#1EB53A"/><circle cx="6" cy="3.2" r="2" fill="#fff"/><circle cx="6.8" cy="3.2" r="1.7" fill="#0099B5"/>',
+    GR: '<rect width="30" height="20" fill="#0D5EAF"/><path d="M0 2.2h30v2.2H0zM0 6.7h30v2.2H0zM0 11.1h30v2.2H0zM0 15.6h30v2.2H0z" fill="#fff"/><rect width="11.1" height="11.1" fill="#0D5EAF"/><path d="M4.4 0h2.2v11.1H4.4zM0 4.4h11.1v2.2H0z" fill="#fff"/>',
+    CZ: fh2("#fff", "#D7141A") + '<path d="M0 0l15 10L0 20z" fill="#11457E"/>',
+    HU: fh3("#CE2939", "#fff", "#477050"),
+    RO: fv3("#002B7F", "#FCD116", "#CE1126"),
+    MD: fv3("#0046AE", "#FFD200", "#CC092F"),
+    AD: fv3("#0018A8", "#FEDF00", "#D50032"),
+    BG: fh3("#fff", "#00966E", "#D62612"),
+    HR: fh3("#E8112D", "#fff", "#003087") + '<rect x="13" y="7.5" width="4" height="5" fill="#E8112D"/>',
+    RS: fh3("#C6363C", "#0C4076", "#fff"),
+    SK: fh3("#fff", "#0B4EA2", "#EE1C25"),
+    SI: fh3("#fff", "#005DA4", "#ED1C24"),
+    LT: fh3("#FDB913", "#006A44", "#C1272D"),
+    LV: '<rect width="30" height="8" fill="#9E3039"/><rect y="8" width="30" height="4" fill="#fff"/><rect y="12" width="30" height="8" fill="#9E3039"/>',
+    EE: fh3("#0072CE", "#000", "#fff"),
+    MT: '<rect width="15" height="20" fill="#fff"/><rect x="15" width="15" height="20" fill="#CF142B"/><rect x="2" y="2" width="4" height="4" fill="#A7A9AC"/>',
+    CY: '<rect width="30" height="20" fill="#fff"/><path d="M10 5l7-1 4 4-2 5-6 2-4-4z" fill="#D57800"/>',
+    QA: '<rect width="30" height="20" fill="#8A1538"/><path d="M0 0h9l2 2-2 2 2 2-2 2 2 2-2 2 2 2-2 2 2 2H0z" fill="#fff"/>',
+    BH: '<rect width="30" height="20" fill="#CE1126"/><path d="M0 0h9l2 2.5-2 2.5 2 2.5-2 2.5 2 2.5-2 2.5 2 2.5H0z" fill="#fff"/>',
+    KW: fh3("#007A3D", "#fff", "#CE1126") + '<path d="M0 0h8L4 10l4 10H0z" fill="#000"/>',
+    OM: fh3("#fff", "#EF3340", "#009639") + '<rect width="7.5" height="20" fill="#EF3340"/>',
+    JO: fh3("#000", "#fff", "#007A3D") + '<path d="M0 0l12 10L0 20z" fill="#CE1126"/>',
+    PS: fh3("#000", "#fff", "#007A3D") + '<path d="M0 0l12 10L0 20z" fill="#EE1C25"/>',
+    LB: '<rect width="30" height="5" fill="#ED1C24"/><rect y="5" width="30" height="10" fill="#fff"/><rect y="15" width="30" height="5" fill="#ED1C24"/><path d="M15 6l3 5h-2l2.5 3h-7L14 11h-2z" fill="#00A651"/>',
+    IQ: fh3("#CE1126", "#fff", "#000") + '<rect x="11" y="8.6" width="8" height="2.8" fill="#007A3D"/>',
+    YE: fh3("#CE1126", "#fff", "#000"),
+    SY: fh3("#CE1126", "#fff", "#000") + fStars("#007A3D", [[12, 10], [18, 10]]),
+    MA: '<rect width="30" height="20" fill="#C1272D"/><path d="M15 6l1.2 3.7H20l-3 2.2 1.1 3.6-3.1-2.2-3.1 2.2L13 11.9 10 9.7h3.8z" fill="none" stroke="#006233" stroke-width="1"/>',
+    DZ: '<rect width="15" height="20" fill="#006233"/><rect x="15" width="15" height="20" fill="#fff"/><circle cx="15" cy="10" r="4.6" fill="#D21034"/><circle cx="16.6" cy="10" r="3.9" fill="#fff"/><circle cx="16.6" cy="10" r="3.9" fill="#006233" opacity="0.25"/>',
+    TN: '<rect width="30" height="20" fill="#E70013"/><circle cx="15" cy="10" r="5.4" fill="#fff"/><circle cx="15" cy="10" r="4.2" fill="#E70013"/><circle cx="16.6" cy="10" r="3.5" fill="#fff"/>',
+    KE: fh3("#000", "#BB0000", "#006600") + '<ellipse cx="15" cy="10" rx="3" ry="6" fill="#BB0000" stroke="#fff"/>',
+    NG: fv3("#008751", "#fff", "#008751"),
+    GH: fh3("#CE1126", "#FCD116", "#006B3F") + '<path d="M15 7l.9 2.8h2.9l-2.4 1.7.9 2.8-2.3-1.7-2.3 1.7.9-2.8-2.4-1.7h2.9z" fill="#000"/>',
+    ET: fh3("#078930", "#FCDD09", "#DA121A") + '<circle cx="15" cy="10" r="3.6" fill="#0F47AF"/>',
+    CL: '<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><circle cx="5" cy="5" r="1.8" fill="#fff"/>',
+    PE: fv3("#D91023", "#fff", "#D91023"),
+    CO: '<rect width="30" height="10" fill="#FCD116"/><rect y="10" width="30" height="5" fill="#003893"/><rect y="15" width="30" height="5" fill="#CE1126"/>',
+    VE: fh3("#FCD116", "#00247D", "#CF142B") + fStars("#fff", [[11, 10], [15, 8.6], [19, 10]]),
+    CU: '<rect width="30" height="20" fill="#002A8F"/><path d="M0 4h30v4H0zM0 12h30v4H0z" fill="#fff"/><path d="M0 0l13 10L0 20z" fill="#CF142B"/><circle cx="4.5" cy="10" r="1.6" fill="#fff"/>',
+    PR: '<rect width="30" height="20" fill="#EF3340"/><path d="M0 4h30v4H0zM0 12h30v4H0z" fill="#fff"/><path d="M0 0l13 10L0 20z" fill="#0050F0"/><circle cx="4.5" cy="10" r="1.6" fill="#fff"/>',
+    DO: '<rect width="30" height="20" fill="#002D62"/><path d="M13 0h4v20h-4zM0 8h30v4H0z" fill="#fff"/><rect x="17" width="13" height="8" fill="#CE1126"/><rect y="12" width="13" height="8" fill="#CE1126"/>',
+    JM: '<rect width="30" height="20" fill="#009B3A"/><path d="M0 0l30 20M30 0L0 20" stroke="#FED100" stroke-width="3.4"/><path d="M0 0l11 10L0 20zM30 0L19 10l11 10z" fill="#000"/>',
+    PG: '<path d="M0 20L30 0v20z" fill="#CE1126"/><path d="M0 0h30L0 20z" fill="#000"/>' + fStars("#fff", [[7, 5], [11, 8], [6, 11]]) + '<path d="M19 13c2-3 5-4 8-3-1 3-4 5-8 3z" fill="#FCD116"/>',
+    BN: '<rect width="30" height="20" fill="#F7E017"/><path d="M0 5L30 15v5L0 10z" fill="#000"/><path d="M0 10L30 20h-6L0 14z" fill="#fff"/><circle cx="15" cy="10" r="2.6" fill="#CF1126"/>',
+    BT: '<path d="M0 0h30L0 20z" fill="#FFD520"/><path d="M30 0v20H0z" fill="#FF4E12"/><path d="M11 12c3-4 7-5 10-3-2 3-6 5-10 3z" fill="#fff"/>',
+    MV: '<rect width="30" height="20" fill="#D21034"/><rect x="6" y="4" width="18" height="12" fill="#007E3A"/><circle cx="15" cy="10" r="3.4" fill="#fff"/><circle cx="16.4" cy="10" r="2.9" fill="#007E3A"/>',
+    AF: fv3("#000", "#D32011", "#007A36") + '<circle cx="15" cy="10" r="3" fill="#fff"/>',
+    GE: '<rect width="30" height="20" fill="#fff"/><path d="M13 0h4v20h-4zM0 8h30v4H0z" fill="#FF0000"/>' + fStars("#FF0000", [[6, 4], [24, 4], [6, 16], [24, 16]]),
+    AM: fh3("#D90012", "#0033A0", "#F2A800"),
+    AZ: fh3("#00B5E2", "#EF3340", "#509E2F") + '<circle cx="14" cy="10" r="2.8" fill="#fff"/><circle cx="15.2" cy="10" r="2.4" fill="#EF3340"/>',
+    BY: '<rect width="30" height="13.3" fill="#D22730"/><rect y="13.3" width="30" height="6.7" fill="#007C30"/><rect width="4" height="20" fill="#fff"/>',
+    AL: '<rect width="30" height="20" fill="#E41E20"/><path d="M15 4l2 3 4-2-1.5 4L23 8l-2.5 3.5L24 14l-4.5-.5L18 17l-3-2.5L12 17l-1.5-3.5L6 14l3.5-2.5L7 8l3.5 1L9 5l4 2z" fill="#000"/>',
+    MK: '<rect width="30" height="20" fill="#D20000"/><circle cx="15" cy="10" r="3.4" fill="#FFE600"/><path d="M15 0l1.6 6.5h-3.2zM15 20l-1.6-6.5h3.2zM0 10l6.5-1.6v3.2zM30 10l-6.5 1.6v-3.2z" fill="#FFE600"/>',
+    BA: '<rect width="30" height="20" fill="#002395"/><path d="M11 0h13L11 20z" fill="#FECB00"/>' + fStars("#fff", [[8, 3], [8, 8], [8, 13], [8, 18]]),
+    ME: '<rect width="30" height="20" fill="#C40308"/><rect x="1.4" y="1.4" width="27.2" height="17.2" fill="none" stroke="#D3AE3B" stroke-width="1.4"/><circle cx="15" cy="10" r="3.6" fill="#D3AE3B"/>',
+    XK: '<rect width="30" height="20" fill="#244AA5"/><path d="M12 6l7 2-1 7-5 1-3-4z" fill="#D0A650"/>' + fStars("#fff", [[9, 4], [13, 3.4], [17, 3.4], [21, 4]]),
+    MC: fh2("#CE1126", "#fff"),
+    LI: fh2("#002B7F", "#CE1126") + '<rect x="3.5" y="2.5" width="4.5" height="3.4" fill="#FFD83D"/>',
+    SM: fh2("#fff", "#5EB6E4") + '<circle cx="15" cy="10" r="2.6" fill="#D4A017"/>',
+    VA: '<rect width="15" height="20" fill="#fff"/><rect x="15" width="15" height="20" fill="#FFE000"/>',
+    GL: fh2("#fff", "#D00C33") + '<path d="M4 10a4.5 4.5 0 0 1 9 0z" fill="#D00C33"/><path d="M4 10a4.5 4.5 0 0 0 9 0z" fill="#fff"/>',
+    LK: '<rect width="30" height="20" fill="#8D153A"/><rect width="5" height="20" fill="#00534E"/><rect x="5" width="5" height="20" fill="#EB7400"/><rect x="10" width="1.6" height="20" fill="#FFBE29"/><circle cx="20.5" cy="10" r="3.6" fill="#FFBE29"/>'
+  };
+  function flagIcon(code) {
     if (!/^[A-Z]{2}$/.test(code || "")) return "";
-    return String.fromCodePoint(0x1F1E6 + code.charCodeAt(0) - 65, 0x1F1E6 + code.charCodeAt(1) - 65);
+    if (FLAG_FILE[code]) return '<img class="visit-flag-img" src="icons/flags/' + FLAG_FILE[code] + '.svg" alt="" aria-hidden="true">';
+    if (FLAG_INLINE[code]) return '<svg class="visit-flag-img" viewBox="0 0 30 20" aria-hidden="true">' + FLAG_INLINE[code] + "</svg>";
+    return '<svg class="visit-flag-img" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#8a8f98"/><path d="M7 3v14" stroke="#5c6068" stroke-width="2"/><path d="M7 3.5h13l-3 3.5 3 3.5H7z" fill="#c9ccd1"/></svg>';
   }
   function countrySuffix(list) {
     var rows = (list || []).slice();
@@ -643,8 +760,8 @@ window.TeaFaiSupabase = (function () {
       if (rows[i].country === "KR") { kr = Number(rows[i].n || 0); rows.splice(i, 1); }
       else if (!rows[i].country || rows[i].country === "XX") { rows.splice(i, 1); }
     }
-    var parts = ['<span class="visit-flag">' + flagEmoji("KR") + "</span> " + kr.toLocaleString()];
-    for (var j = 0; j < rows.length; j++) parts.push('<span class="visit-flag">' + flagEmoji(rows[j].country) + "</span> " + Number(rows[j].n || 0).toLocaleString());
+    var parts = [flagIcon("KR") + " " + kr.toLocaleString()];
+    for (var j = 0; j < rows.length; j++) parts.push(flagIcon(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
     return " (" + parts.join(" · ") + ")";
   }
   function sumKnown(list, fallback) {

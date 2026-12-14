@@ -1540,7 +1540,8 @@ a {
 }
 
 /* 유입 경로(관리자 기기에서만 채워짐) — 방문 통계 바로 밑 */
-.referrer-stats {
+.referrer-stats,
+.referrer-stats-total {
   margin-top: 2px;
   font-size: 11px;
   color: var(--muted);
@@ -1548,13 +1549,14 @@ a {
   word-break: break-all;
 }
 
-.global-footer .referrer-stats {
+.global-footer .referrer-stats,
+.global-footer .referrer-stats-total {
   font-size: 13.5px;
   opacity: 0.85;
 }
 
 /* 방문 국가 국기 · 유입 플랫폼 아이콘(2026-12-14 CHOI 지시) */
-.visit-flag { font-size: 1.15em; vertical-align: -0.08em; }
+.visit-flag-img { width: 1.35em; height: 0.9em; vertical-align: -0.12em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.35); }
 .ref-item { white-space: nowrap; }
 .ref-ico { width: 1.15em; height: 1.15em; vertical-align: -0.22em; }
 .ref-ico-img { border-radius: 3px; }
