@@ -2110,11 +2110,11 @@
           esc(t("upload.kindOther")) +
           "</option></select></div>" +
           "</div>" +
-          '<div id="bizLeafFields">' +
+          '<div id="bizDetailFields">' +
           '<div class="section-head"><h3>' +
-          esc(t("upload.leafSection")) +
+          esc(t("upload.detailSection")) +
           '</h3></div><p class="member-note" style="margin-top:-6px">' +
-          esc(t("upload.leafSectionBody")) +
+          esc(t("upload.detailSectionBody")) +
           "</p>" +
           '<div class="form-grid">' +
           '<div class="field"><label for="bizGroup">' +
@@ -2134,6 +2134,12 @@
           esc(t("upload.fOneLine")) +
           '</label><input id="bizOneLine" type="text" maxlength="160" /></div>' +
           "</div>" +
+          '<div class="field"><label for="bizDesc">' +
+          esc(t("upload.fDesc")) +
+          '</label><textarea id="bizDesc" maxlength="600"></textarea></div>' +
+          '<div class="field"><label for="bizIngredients">' +
+          esc(t("upload.fIngredients")) +
+          '</label><textarea id="bizIngredients" maxlength="300"></textarea></div>' +
           '<div class="form-grid">' +
           '<div class="field"><label for="bizOx">' +
           esc(t("upload.fOxidation")) +
@@ -2187,7 +2193,7 @@
           esc(t("detail.brew")) +
           '</label><textarea id="bizBrew" maxlength="300"></textarea></div>' +
           '<div class="field"><label for="bizPhoto">' +
-          esc(t("upload.fPhoto")) +
+          esc(t("upload.fProdPhoto")) +
           '</label><input id="bizPhoto" type="file" accept="image/*" /><div class="cert-preview" id="bizPhotoPreview" hidden></div></div>' +
           "</div>" +
           '<div class="form-grid">' +
@@ -2223,11 +2229,8 @@
     if (shopPhotosInput) shopPhotosInput.addEventListener("change", onShopPhotosChange);
     var prodForm = $("#bizForm");
     if (prodForm) prodForm.addEventListener("submit", submitProduct);
-    var kindSel = $("#bizKind");
-    if (kindSel) kindSel.addEventListener("change", toggleLeafFields);
     var prodPhoto = $("#bizPhoto");
     if (prodPhoto) prodPhoto.addEventListener("change", onBizPhotoChange);
-    toggleLeafFields();
     var openShopBtn = $("#bizOpenShop");
     if (openShopBtn)
       openShopBtn.addEventListener("click", function () {
@@ -2249,19 +2252,6 @@
   }
 
   var productPhotoItem = null;
-  function toggleLeafFields() {
-    var wrap = $("#bizLeafFields");
-    if (!wrap) return;
-    var storeUrlEl = $("#bizStoreUrl");
-    var storeUrl = storeUrlEl ? storeUrlEl.value.trim() : "";
-    if (!storeUrl || !/^https?:\/\//i.test(storeUrl)) {
-      toast(t("upload.storeUrlRequired"));
-      if (storeUrlEl) storeUrlEl.focus();
-      return;
-    }
-    var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
-    wrap.hidden = kind !== "leaf";
-  }
   function onBizPhotoChange() {
     var input = $("#bizPhoto");
     productPhotoItem = null;
@@ -2438,6 +2428,13 @@
       return;
     }
     var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
+    var storeUrlEl = $("#bizStoreUrl");
+    var storeUrl = storeUrlEl ? storeUrlEl.value.trim() : "";
+    if (!storeUrl || !/^https?:\/\//i.test(storeUrl)) {
+      toast(t("upload.storeUrlRequired"));
+      if (storeUrlEl) storeUrlEl.focus();
+      return;
+    }
     var entry = {
       id: "pz" + Date.now().toString(36),
       maker: maker.slice(0, 60),
@@ -2452,7 +2449,7 @@
       createdAt: Date.now(),
       lang: lang()
     };
-    if (kind === "leaf") {
+    {
       var gv = function (sel, max) {
         var el = $(sel);
         return el ? el.value.trim().slice(0, max) : "";
@@ -2475,8 +2472,11 @@
         flavor: gv("#bizFlavor", 300),
         pairing: gv("#bizPairing", 300),
         keep: gv("#bizKeep", 300),
-        brewTip: gv("#bizBrew", 300)
+        brewTip: gv("#bizBrew", 300),
+        desc: gv("#bizDesc", 600),
+        ingredients: gv("#bizIngredients", 300)
       };
+      entry.detail = entry.tea;
     }
     var form = e.target;
     var btn = form.querySelector('button[type="submit"]');
@@ -2500,12 +2500,10 @@
         prev.innerHTML = "";
         prev.hidden = true;
       }
-      toggleLeafFields();
       if (btn) btn.disabled = false;
     };
-    /* 잎차 사진이 있으면 먼저 Storage에 올리고 경로를 신청에 남깁니다(실패해도 신청은 진행) */
+    /* 제품 사진이 있으면 먼저 Storage에 올리고 경로를 신청에 남깁니다(실패해도 신청은 진행) */
     if (
-      kind === "leaf" &&
       productPhotoItem &&
       window.TeaFaiSupabase &&
       window.TeaFaiSupabase.uploadProductPhoto &&

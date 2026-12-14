@@ -384,6 +384,8 @@ window.TeaFaiSupabase = (function () {
     if (tea.country) lines.push("원산지 국가: " + tea.country);
     if (tea.sub) lines.push("영어 이름: " + tea.sub);
     if (tea.oneLine) lines.push("한 줄 설명: " + tea.oneLine);
+    if (tea.desc) lines.push("상세 설명: " + tea.desc);
+    if (tea.ingredients) lines.push("성분·재료: " + tea.ingredients);
     if (tea.oxidation) lines.push("산화도: " + tea.oxidation);
     if (tea.temp) lines.push("우림 온도: " + tea.temp);
     if (tea.leaf || tea.water) lines.push("찻잎·물: " + [tea.leaf, tea.water].filter(Boolean).join(" / "));
