@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 141개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 151개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -5789,6 +5789,176 @@ window.TEAFaiGlossary = {
     "ru": "Хранение чая вдали от света, влаги и запахов, чтобы вкус сохранялся. Зелёный чай герметично закрывают и держат в прохладе, а пуэр медленно выдерживают с некоторым доступом воздуха; у каждого чая свои правильное хранение и срок годности.",
     "de": "Tee vor Licht, Feuchtigkeit und Gerüchen zu bewahren, damit sein Geschmack anhält. Grüntee wird versiegelt und kühl gehalten, während Pu-Erh mit etwas Luftzufuhr langsam reift; jeder Tee hat seine eigene richtige Lagerung und Haltbarkeit."
    }
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "Spreading freshly picked leaves thinly to even out moisture and let them cool before firing. In West Lake Longjing this step settles the green edge so the aroma opens cleanly at fixation.",
+    "ko": "갓 딴 잎을 얇게 널어 수분을 고르게 빼고 온도를 식히는 공정입니다. 서호용정처럼 덖기 전에 탄방을 거치면 잎의 수분이 고르게 줄고 풋내가 가라앉아, 다음 살청에서 향이 맑게 열립니다.",
+    "zh-CN": "将鲜叶薄摊，均匀散失水分并降温的工序。西湖龙井在炒制前经摊放，叶中水分均匀减少，青气收敛，随后杀青时香气更清纯。",
+    "zh-TW": "將鮮葉薄攤，均勻散失水分並降溫的工序。西湖龍井在炒製前經攤放，葉中水分均勻減少，青氣收斂，隨後殺青時香氣更清純。"
+   },
+   "id": "tanfang",
+   "name": {
+    "en": "Tanfang (spreading)",
+    "ko": "탄방",
+    "zh-CN": "摊放",
+    "zh-TW": "攤放"
+   },
+   "script": "攤放"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "The first pan-firing in West Lake Longjing making, where wok heat stops the enzymes. The leaf is shaken and pressed flat here, and the temperature and handwork set the base of colour and roasted aroma.",
+    "ko": "서호용정 제다에서 솥의 열로 효소를 멈추는 첫 덖음 공정입니다. 잎을 떨고 눌러 납작하게 펴기 시작하며, 이 단계의 온도와 손놀림이 잎의 빛깔과 고소한 향의 바탕을 정합니다.",
+    "zh-CN": "西湖龙井制作中以锅的热量使酶失活的第一道炒制工序。在此抖叶、压叶使之扁平，温度与手法的分寸决定叶色与炒香的基础。",
+    "zh-TW": "西湖龍井製作中以鍋的熱量使酵素失活的第一道炒製工序。在此抖葉、壓葉使之扁平，溫度與手法的分寸決定葉色與炒香的基礎。"
+   },
+   "id": "qingguo",
+   "name": {
+    "en": "Qingguo (first pan-firing)",
+    "ko": "청과",
+    "zh-CN": "青锅",
+    "zh-TW": "青鍋"
+   },
+   "script": "靑鍋"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "Resting fired leaves so moisture redistributes evenly through each leaf. Longjing rests after qingguo before huiguo; even moisture keeps the leaf from breaking and lets the flat shape set smoothly.",
+    "ko": "덖은 잎을 잠시 두어 잎 속 수분이 겉과 속으로 고르게 퍼지게 하는 공정입니다. 서호용정은 청과 뒤 회조를 거쳐 휘과로 넘어가며, 수분이 고르게 돌아야 잎이 부서지지 않고 모양이 매끈하게 잡힙니다.",
+    "zh-CN": "将炒过的叶子静置，使叶内水分内外均匀分布的工序。西湖龙井青锅后经回潮再进入辉锅，水分均匀，叶片才不易碎，扁平的形状也更光滑。",
+    "zh-TW": "將炒過的葉子靜置，使葉內水分內外均勻分布的工序。西湖龍井青鍋後經回潮再進入輝鍋，水分均勻，葉片才不易碎，扁平的形狀也更光滑。"
+   },
+   "id": "huichao",
+   "name": {
+    "en": "Huichao (moisture equalising)",
+    "ko": "회조",
+    "zh-CN": "回潮",
+    "zh-TW": "回潮"
+   },
+   "script": "回潮"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "The final firing in West Lake Longjing making. Over low wok heat, ten named hand movements — shaking, laying, pressing and more — flatten the leaf smooth, drive off the last moisture and complete the roasted soybean-and-chestnut aroma.",
+    "ko": "서호용정 제다의 마지막 덖음 공정입니다. 낮은 불의 솥에서 떨기·얹기·누르기 등 열 가지 손놀림으로 잎을 납작하고 매끈하게 펴면서 수분을 마저 빼고, 덖은 콩·밤 같은 고소한 향을 완성합니다.",
+    "zh-CN": "西湖龙井制作的最后一道炒制工序。在低温锅中以抖、搭、捺等十大手法将叶片压得扁平光滑，炒干余下的水分，完成炒豆与板栗般的香气。",
+    "zh-TW": "西湖龍井製作的最後一道炒製工序。在低溫鍋中以抖、搭、捺等十大手法將葉片壓得扁平光滑，炒乾餘下的水分，完成炒豆與板栗般的香氣。"
+   },
+   "id": "huiguo",
+   "name": {
+    "en": "Huiguo (shaping and final firing)",
+    "ko": "휘과",
+    "zh-CN": "辉锅",
+    "zh-TW": "輝鍋"
+   },
+   "script": "輝鍋"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "Wrapping oolong leaves in cloth and repeatedly kneading them into a ball, then loosening them. This forms the half-ball shape of Tieguanyin and Taiwan high-mountain oolong; the tighter the roll, the longer the aroma lasts over infusions.",
+    "ko": "우롱차 잎을 천에 싸서 공처럼 뭉쳐 비비고 풀기를 반복하는 공정입니다. 철관음과 대만 고산우롱의 반구형 잎 모양이 여기서 만들어지며, 잎이 단단히 말릴수록 향이 안에 갇혀 여러 번 우려도 오래갑니다.",
+    "zh-CN": "将乌龙茶叶包入布中，反复揉成球状再松开的工序。铁观音与台湾高山乌龙的半球形叶底由此形成，卷得越紧，香气越能封存，耐泡度也越高。",
+    "zh-TW": "將烏龍茶葉包入布中，反覆揉成球狀再鬆開的工序。鐵觀音與台灣高山烏龍的半球形葉底由此形成，捲得越緊，香氣越能封存，耐泡度也越高。"
+   },
+   "id": "baorou",
+   "name": {
+    "en": "Baorou (cloth-ball rolling)",
+    "ko": "포유",
+    "zh-CN": "包揉",
+    "zh-TW": "包揉"
+   },
+   "script": "包揉"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "The leaf tea that becomes matcha. Shade-grown leaves are steamed and dried, stems and veins removed, and the result is ground fine — traditionally on a stone mill — into matcha.",
+    "ko": "말차의 원료가 되는 잎차입니다. 차광 재배한 잎을 쪄서 말린 뒤 줄기와 잎맥을 제거한 상태로, 이것을 돌맷돌 등으로 곱게 갈면 말차가 됩니다. 덴차라고도 읽습니다.",
+    "zh-CN": "抹茶的原料叶茶。将遮光栽培的叶子蒸后干燥，去除茎与叶脉，再以石磨等磨细，便成为抹茶。",
+    "zh-TW": "抹茶的原料葉茶。將遮光栽培的葉子蒸後乾燥，去除莖與葉脈，再以石磨等磨細，便成為抹茶。"
+   },
+   "id": "tencha",
+   "name": {
+    "en": "Tencha",
+    "ko": "텐차",
+    "zh-CN": "碾茶",
+    "zh-TW": "碾茶"
+   },
+   "script": "碾茶"
+  },
+  {
+   "cat": "leaf",
+   "def": {
+    "en": "The silvery-white down on young buds and leaf undersides. It gives Silver Needle and Oriental Beauty (Baihao oolong) their names, and abundant down signals tea made from young buds.",
+    "ko": "어린 싹과 잎 뒷면에 난 은백색 솜털입니다. 백호은침과 동방미인(백호우롱)의 이름에 들어가며, 솜털이 풍성할수록 어린 싹으로 만든 차로 봅니다. 우릴 때 수면에 뜨는 가는 털도 백호입니다.",
+    "zh-CN": "嫩芽与叶背上的银白色茸毛。白毫银针与东方美人（白毫乌龙）之名即源于此，茸毛越丰盛，越说明以嫩芽制茶。",
+    "zh-TW": "嫩芽與葉背上的銀白色茸毛。白毫銀針與東方美人（白毫烏龍）之名即源於此，茸毛越豐盛，越說明以嫩芽製茶。"
+   },
+   "id": "baihao",
+   "name": {
+    "en": "Baihao (white down)",
+    "ko": "백호",
+    "zh-CN": "白毫",
+    "zh-TW": "白毫"
+   },
+   "script": "白毫"
+  },
+  {
+   "cat": "taste",
+   "def": {
+    "en": "The distinctive lingering finish of Wuyi rock teas. The mineral depth and long aroma from red sandstone ravines, rock shade and stream water are called the 'rhyme of the rock' — a core standard for judging Da Hong Pao.",
+    "ko": "무이암차 특유의 여운을 가리키는 말입니다. 붉은 사암 협곡의 바위 그늘과 계곡물, 느린 생장이 만드는 미네랄감 있는 뒷맛과 길게 남는 향을 '바위의 운치'라 부릅니다. 대홍포를 판단하는 핵심 기준입니다.",
+    "zh-CN": "武夷岩茶特有的余韵。红色砂岩峡谷的岩荫与溪水、缓慢生长带来的矿物感回味与悠长香气，被称为“岩骨花香”式的岩韵，是判断大红袍的核心标准。",
+    "zh-TW": "武夷巖茶特有的餘韻。紅色砂岩峽谷的巖蔭與溪水、緩慢生長帶來的礦物感回味與悠長香氣，被稱為巖韻，是判斷大紅袍的核心標準。"
+   },
+   "id": "yanyun",
+   "name": {
+    "en": "Yanyun (rock rhyme)",
+    "ko": "암운",
+    "zh-CN": "岩韵",
+    "zh-TW": "巖韻"
+   },
+   "script": "巖韻"
+  },
+  {
+   "cat": "leaf",
+   "def": {
+    "en": "Leaves bitten by small insects such as tea leafhoppers. Oriental Beauty needs these bitten leaves for its honey aroma, so it is picked in summer from unsprayed fields where the leafhoppers are active.",
+    "ko": "차잎매미 같은 작은 벌레가 잎을 물어 상처가 난 잎입니다. 동방미인은 이 착엽으로 만들어야 꿀 향이 생기므로, 농약을 쓰지 않는 밭에서 매미가 활동하는 여름에 수확합니다.",
+    "zh-CN": "被茶小绿叶蝉等小虫叮咬而受伤的叶子。东方美人须以这种着叶制作才有蜜香，因此在不施农药的茶园里于叶蝉活动的夏季采收。",
+    "zh-TW": "被茶小綠葉蟬等小蟲叮咬而受傷的葉子。東方美人須以這種著葉製作才有蜜香，因此在不施農藥的茶園裡於葉蟬活動的夏季採收。"
+   },
+   "id": "zhuoye",
+   "name": {
+    "en": "Leafhopper-bitten leaf",
+    "ko": "착엽",
+    "zh-CN": "着叶",
+    "zh-TW": "著葉"
+   },
+   "script": "着葉"
+  },
+  {
+   "cat": "etc",
+   "def": {
+    "en": "The five zones of the legally defined West Lake Longjing area: Shifeng, Longjing Village, Yunqi, Hupao and Meijiawu. Only tea made inside this area may be called West Lake Longjing.",
+    "ko": "서호용정 법정 산지의 다섯 구역을 줄여 부르는 말입니다. 사자봉(사)·용정촌(용)·운서(운)·호포(호)·매가오(매)를 가리키며, 이 범위 안에서 만든 차만 서호용정으로 부를 수 있습니다.",
+    "zh-CN": "西湖龙井法定产区五大区域的简称：狮峰（狮）、龙井村（龙）、云栖（云）、虎跑（虎）、梅家坞（梅）。只有在这一范围内制作的茶才能称为西湖龙井。",
+    "zh-TW": "西湖龍井法定產區五大區域的簡稱：獅峰（獅）、龍井村（龍）、雲棲（雲）、虎跑（虎）、梅家塢（梅）。只有在這一範圍內製作的茶才能稱為西湖龍井。"
+   },
+   "id": "shilongyunhumei",
+   "name": {
+    "en": "Shilongyunhumei (five Longjing zones)",
+    "ko": "사룡운호매",
+    "zh-CN": "狮龙云虎梅",
+    "zh-TW": "獅龍雲虎梅"
+   },
+   "script": "獅龍雲虎梅"
   }
  ]
 };
