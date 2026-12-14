@@ -8363,4 +8363,4 @@ h3 {
 
 /* 다원 제공 표시 (2026-12-14) */
 .tea-maker{margin:6px 0 2px;font-size:13px;font-weight:600;color:var(--accent,#7a5c2e);text-align:center}
-.tea-maker a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.tea-maker a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:500;word-break:break-all}

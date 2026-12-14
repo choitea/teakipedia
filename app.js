@@ -3728,7 +3728,7 @@
     var label = esc(t("detail.makerProvided", { name: name.trim() }));
     var url = maker && maker.url ? String(maker.url).trim() : "";
     if (/^https?:\/\//i.test(url)) {
-      return '<p class="tea-maker"><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + label + "</a></p>";
+      return '<p class="tea-maker">' + label + '<br><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(url) + "</a></p>";
     }
     return '<p class="tea-maker">' + label + "</p>";
   }
