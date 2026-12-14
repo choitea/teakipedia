@@ -449,6 +449,52 @@ window.TeaFaiSupabase = (function () {
     }
   }
 
+  /* 유입 경로 도메인만 뽑습니다. 전체 URL·검색어는 기록하지 않습니다. */
+  function referrerHost() {
+    try {
+      var r = document.referrer;
+      if (!r) return "direct";
+      var h = new URL(r).hostname.toLowerCase();
+      if (!h || h === window.location.hostname) return "direct";
+      return h.slice(0, 100);
+    } catch (e) {
+      return "direct";
+    }
+  }
+
+  /* 관리자 기기인지 — features.js isOwnerDevice 와 같은 기준 */
+  function isOwnerDeviceLocal() {
+    try {
+      var raw = window.localStorage.getItem("teafai.owner.v1");
+      if (raw && JSON.parse(raw).code) return true;
+    } catch (e) {}
+    try {
+      var m = window.localStorage.getItem("teafai.member.v1");
+      if (m) {
+        var s = JSON.parse(m);
+        return s.source === "owner" || s.source === "owner-test";
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  /* 오늘 유입 경로별 개수 — 관리자 기기에서만, 방문 통계 바로 밑에 표시 */
+  function fillReferrerStats() {
+    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
+    return request("POST", "rpc/referrer_stats", {}, null, "return=representation").then(function (res) {
+      if (!res || !res.ok || !res.data) return;
+      var rows = Array.isArray(res.data) ? res.data : [];
+      var parts = [];
+      for (var i = 0; i < rows.length; i++) {
+        var name = String(rows[i].referrer || "direct").replace(/[<>&"]/g, "");
+        parts.push(name + " " + Number(rows[i].n || 0).toLocaleString());
+      }
+      var html = "오늘 유입" + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
+      var els = document.querySelectorAll(".referrer-stats");
+      for (var j = 0; j < els.length; j++) { els[j].textContent = html; els[j].hidden = false; }
+    }).catch(function () {});
+  }
+
   function recordVisit() {
     if (trackOptOut()) return Promise.resolve({ ok: true, skipped: "notrack" });
     /* 자동화 브라우저(점검 도구 등) 접속은 방문 통계에서 제외합니다 — 2026-12-09 CHOI 지시 */
@@ -463,10 +509,16 @@ window.TeaFaiSupabase = (function () {
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
     return lookupCountry().then(function (country) {
       if (!country) return { ok: true, skipped: "nocountry" };
-      var row = { lang: lang, country: country };
+      /* 유입 경로는 도메인만 익명으로 기록합니다(2026-12-14 CHOI 지시).
+         직접 접속·앱 실행·같은 사이트 안에서 온 경우는 direct. */
+      var row = { lang: lang, country: country, referrer: referrerHost() };
       return request("POST", "visits", row, null, "return=minimal").then(function (res) {
-        if (res && res.ok === false) return request("POST", "visits", { lang: lang }, null, "return=minimal");
-        return res;
+        if (res && res.ok !== false) return res;
+        /* referrer 컬럼이 아직 없으면(SQL 미실행) 국가 기록은 살려서 재시도 */
+        return request("POST", "visits", { lang: lang, country: country }, null, "return=minimal").then(function (res2) {
+          if (res2 && res2.ok === false) return request("POST", "visits", { lang: lang }, null, "return=minimal");
+          return res2;
+        });
       });
     });
   }
@@ -562,7 +614,7 @@ window.TeaFaiSupabase = (function () {
   }
 
   try {
-    recordVisit().then(function () { fillVisitStats(); });
+    recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); });
   } catch (e) {}
 
   return {

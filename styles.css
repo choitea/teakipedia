@@ -1539,6 +1539,20 @@ a {
   opacity: 0.85;
 }
 
+/* 유입 경로(관리자 기기에서만 채워짐) — 방문 통계 바로 밑 */
+.referrer-stats {
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.75;
+  word-break: break-all;
+}
+
+.global-footer .referrer-stats {
+  font-size: 13.5px;
+  opacity: 0.85;
+}
+
 .global-footer .biz-contact {
   font-size: 14px;
 }
