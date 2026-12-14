@@ -8295,3 +8295,21 @@ h3 {
 .qr-photo {
   border-radius: 50%;
 }
+
+/* 펼친 카드 원산지 잘림 수정 (2026-12-14 CHOI): 머리 영역 고정 높이(72px)
+   때문에 사진 아래 원산지가 설명과 겹쳐 반쯤 잘려 보였습니다.
+   최소 높이만 두고 내용이 크면 머리 영역이 함께 늘어나게 합니다. */
+.tea-head {
+  height: auto;
+  min-height: 72px;
+}
+.tea-lead {
+  justify-content: flex-start;
+}
+.tea-country {
+  line-height: 1.4;
+  padding-bottom: 1px;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+  min-height: 0;
+}
