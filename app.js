@@ -2752,6 +2752,14 @@
     "green-mengding-shihua": [
       { id: "green-mengding-ganlu", reason: "rel.origin", label: "같은 몽정산 명차" }
     ],
+    /* 홍콩 블렌딩 — 재료가 되는 실론 산지 우바·캔디·딤불라,
+       같은 블렌딩 홍차 잉글리쉬 브렉퍼스트로 이어 읽게 합니다 (CHOI 지정) */
+    "blend-hongkong": [
+      { id: "black-uva", reason: "rel.ingredient" },
+      { id: "black-kandy", reason: "rel.ingredient" },
+      { id: "black-dimbula", reason: "rel.ingredient" },
+      { id: "blend-englishbreakfast", reason: "rel.family" }
+    ],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
     "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
   };
