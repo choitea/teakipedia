@@ -455,7 +455,7 @@ window.TeaFaiSupabase = (function () {
     try {
       var q = new URLSearchParams(window.location.search);
       var src = String(q.get("utm_source") || "").toLowerCase();
-      var sources = ["blog", "youtube", "instagram", "threads", "x"];
+      var sources = ["blog", "youtube", "instagram", "threads", "x", "tiktok", "xiaohongshu", "facebook", "naver", "google", "kakao", "whatsapp", "telegram", "pinterest", "reddit", "linkedin", "douyin", "bilibili", "wechat", "line", "discord", "baidu", "weibo", "snapchat", "twitch"];
       if (sources.indexOf(src) < 0) return null;
       var content = String(q.get("utm_content") || "");
       var contents = ["ko", "zh-TW", "zh-CN", "en"];
