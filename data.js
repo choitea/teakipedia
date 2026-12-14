@@ -25386,66 +25386,66 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "월계화",
-        "사계절 피는 중국장미 월계화의 꽃봉오리를 말린 대용차 — 장미 향이 또렷하고 맛은 은은하게 달고 쌉싸름합니다.",
+        "사계절 피는 중국장미 월계화(Rosa chinensis)의 꽃봉오리를 말린 대용차로, 또렷한 장미 향과 은은한 단맛·쌉싸름함이 특징입니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
         "2~3회",
         "85도에서 3분, 꽃봉오리가 열리면 마십니다.",
-        "산동 평음 등 장미 재배지와 화동·화북 일대에서 만듭니다. 월계화는 중국이 원산인 장미의 한 종류입니다.",
-        "꽃봉오리 상태로 따서 그늘에서 말리거나 저온 건조합니다. 붉은빛과 향을 지키는 것이 상품의 기준입니다.",
-        "월계화는 '달마다 피는 꽃'이라는 이름처럼 오래 피는 장미로, 중국의 정원과 시에서 사랑받아 왔습니다. 꽃봉오리를 차로 마시는 풍습은 꽃차 문화 속에서 이어졌고, 장미차와 비슷하지만 향이 조금 더 은은한 편입니다.",
-        "또렷한 장미 향, 은은한 단맛과 가벼운 쌉싸름함. 수색은 연한 붉은빛이 돕니다.",
+        "중국이 원산이며 산동 평음 등 장미 재배지와 화동·화북 일대에서 꽃봉오리를 거둡니다. 서양 장미(Rosa × damascena 등)와는 종이 다릅니다.",
+        "꽃봉오리 상태로 따서 그늘에서 말리거나 저온으로 건조합니다. 붉은빛과 향을 함께 지키는 것이 상품을 가르는 기준이며, 활짝 핀 꽃보다 봉오리가 향과 형태를 오래 유지합니다.",
+        "월계화는 달마다 핀다는 이름처럼 오래 피는 장미로 중국의 정원과 시에서 사랑받아 왔습니다. 꽃봉오리를 차로 마시는 풍습은 꽃차 문화 속에서 이어졌고, 서양 장미차와 닮았으나 향의 결이 조금 다릅니다.",
+        "마른 꽃봉오리에서 장미 향이 먼저 오르고, 옅은 붉은 수색에 은은한 단맛과 가벼운 쌉싸름함이 이어집니다.",
         "꿀을 넣은 월계화차는 담백한 케이크나 떡과 잘 맞습니다. 꽃향이 단맛과 겹쳐 서로를 살립니다. 향신료가 강한 음식이나 커피 향 디저트는 꽃향을 가리니 피하세요.",
-        "끓는 물보다 한 김 식힌 물이 향을 잘 살립니다. 다른 꽃차나 홍차와 섞어 향을 겹쳐 마셔도 좋습니다.",
-        "밀봉해 서늘하고 건조한 곳에. 향이 날아가기 쉬우니 개봉 후 빨리 마시세요.",
+        "85도 안팎의 물에 3분 우려 꽃봉오리가 천천히 열리게 하십시오. 끓는 물에 오래 두면 향이 날아가고 떫음이 앞섭니다.",
+        "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃향 재료는 향이 쉽게 날아가므로 개봉 후에는 빨리 드시는 편이 좋습니다.",
         "월계화 중국장미 장미꽃 꽃차 대용차 카페인없음",
       ],
       en: [
         "China Rose Tea",
-        "Dried buds of the China rose, yueji — clear rose scent, gently sweet with light bitterness.",
+        "Dried buds of the China rose (Rosa chinensis), a repeat-flowering rose, giving a clear rose aroma with gentle sweetness and light bitterness.",
         "Not applicable (herbal infusion)",
         "3 g to 300 ml",
         "2–3 infusions",
         "85 °C for 3 minutes, drinking once the buds open.",
-        "Made around rose-growing areas such as Pingyin in Shandong and across eastern and northern China. The China rose is native to China.",
-        "Buds are picked before opening and shade-dried or dried at low temperature. Keeping the red colour and scent is the mark of quality.",
-        "Yueji means 'monthly flower', a rose that blooms over a long season, long loved in Chinese gardens and poetry. Drinking the buds follows flower-tea culture; it resembles rose tea, with a slightly softer scent.",
-        "Clear rose aroma, gentle sweetness and light bitterness, with a pale red liquor.",
+        "Native to China; buds are gathered in rose-growing districts such as Pingyin in Shandong and across east and north China. It is a different species from Western roses such as Rosa × damascena.",
+        "Buds are picked before opening and shade-dried or dried at low temperature. Keeping both the red colour and the fragrance is the mark of quality, and buds hold aroma and shape longer than open flowers.",
+        "Yueji, 'the flower that blooms every month', is a long-flowering rose long loved in Chinese gardens and poetry. Drinking the buds grew within flower-tea culture; it resembles Western rose tea but with a somewhat different aromatic grain.",
+        "Rose fragrance rises first from the dry buds, followed by a pale red liquor, soft sweetness and a light bitter edge.",
         "With honey it pairs well with plain cake or rice cakes, the floral scent echoing the sweetness. Heavily spiced food or coffee desserts mask the flowers, so avoid them.",
-        "Water just off the boil preserves the scent better than a rolling boil. It also blends well with other flower teas or black tea.",
-        "Seal and keep cool and dry. The scent fades easily, so drink soon after opening.",
+        "Steep about 3 minutes in water near 85 °C so the buds open slowly. Long steeping in boiling water drives off aroma and brings out astringency.",
+        "Keep sealed, cool, dry and dark. Floral material loses fragrance readily, so use it soon after opening.",
         "china rose yueji rose buds flower tea caffeine-free",
       ],
       "zh-CN": [
         "月季花茶",
-        "月季花蕾干制的代用茶——玫瑰香鲜明，味道清甜微苦。",
+        "以四季开花的中国月季（Rosa chinensis）花苞干制而成的代用茶，玫瑰香清晰，带淡淡甜味与微苦。",
         "不适用（代用茶）",
         "300毫升配3克",
         "2~3泡",
         "85度泡3分钟，花蕾展开后饮用。",
-        "产于山东平阴等玫瑰产区及华东、华北一带。月季原产于中国。",
-        "花蕾状态采摘，阴干或低温干燥。保住红色与香气是品质标准。",
-        "月季之名意为月月开花，花期长，深受中国园林与诗词喜爱。饮用花蕾源于花茶文化，与玫瑰茶相似，香气稍柔和。",
-        "鲜明的玫瑰香，清甜带轻微苦味，汤色泛淡淡红色。",
+        "原产中国，花苞多采自山东平阴等玫瑰产区及华东、华北一带。与西洋玫瑰（Rosa × damascena等）并非同一物种。",
+        "在花苞状态采摘，阴干或低温干燥。兼保红润色泽与香气是品级关键，花苞比盛开花朵更能长久保持香气与形态。",
+        "月季如其名花期绵长，久受中国园林与诗歌喜爱。以花苞入茶源于花茶文化，与西洋玫瑰茶相近而香气肌理略有不同。",
+        "干花苞先透出玫瑰香，汤色淡红，甜味柔和，尾端带轻微苦涩。",
         "加蜂蜜后与清淡蛋糕、米糕很搭，花香与甜味相互衬托。香料重的食物或咖啡味甜点会盖住花香，最好避开。",
-        "稍晾凉的水比沸水更能保香。也可与其他花茶或红茶拼配。",
-        "密封置于阴凉干燥处。香气易散，开封后宜尽快喝完。",
+        "以85度左右热水泡约3分钟，让花苞缓缓展开。沸水久泡会使香气散失、涩味突出。",
+        "密封置于阴凉干燥避光处。花香原料易散香，开封后宜尽快饮用。",
         "月季花 中国玫瑰 花茶 代用茶 无咖啡因",
       ],
       "zh-TW": [
         "月季花茶",
-        "月季花蕾乾製的代用茶——玫瑰香鮮明，味道清甜微苦。",
+        "以四季開花的中國月季（Rosa chinensis）花苞乾制而成的代用茶，玫瑰香清晰，帶淡淡甜味與微苦。",
         "不適用（代用茶）",
         "300毫升配3公克",
         "2~3泡",
         "85度泡3分鐘，花蕾展開後飲用。",
-        "產於山東平陰等玫瑰產區及華東、華北一帶。月季原產於中國。",
-        "花蕾狀態採摘，陰乾或低溫乾燥。保住紅色與香氣是品質標準。",
-        "月季之名意為月月開花，花期長，深受中國園林與詩詞喜愛。飲用花蕾源於花茶文化，與玫瑰茶相似，香氣稍柔和。",
-        "鮮明的玫瑰香，清甜帶輕微苦味，湯色泛淡淡紅色。",
+        "原產中國，花苞多採自山東平陰等玫瑰產區及華東、華北一帶。與西洋玫瑰（Rosa × damascena等）並非同一物種。",
+        "在花苞狀態採摘，陰乾或低溫乾燥。兼保紅潤色澤與香氣是品級關鍵，花苞比盛開花朵更能長久保持香氣與形態。",
+        "月季如其名花期綿長，久受中國園林與詩歌喜愛。以花苞入茶源於花茶文化，與西洋玫瑰茶相近而香氣肌理略有不同。",
+        "乾花苞先透出玫瑰香，湯色淡紅，甜味柔和，尾端帶輕微苦澀。",
         "加蜂蜜後與清淡蛋糕、米糕很搭，花香與甜味相互襯托。香料重的食物或咖啡味甜點會蓋住花香，最好避開。",
-        "稍晾涼的水比沸水更能保香。也可與其他花茶或紅茶拼配。",
-        "密封置於陰涼乾燥處。香氣易散，開封後宜盡快喝完。",
+        "以85度左右熱水泡約3分鐘，讓花苞緩緩展開。沸水久泡會使香氣散失、澀味突出。",
+        "密封置於陰涼乾燥避光處。花香原料易散香，開封後宜盡快飲用。",
         "月季花 中國玫瑰 花茶 代用茶 無咖啡因",
       ],
     },
@@ -25466,66 +25466,66 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "죽엽",
-        "어린 대나무잎을 말린 대용차 — 푸른 풀 향과 맑고 담백한 단맛이 여름에 잘 어울립니다.",
+        "어린 대나무잎을 말린 대용차로, 푸른 풀 향과 맑고 담백한 단맛이 특징입니다. 약재 담죽엽과는 다른 식물입니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
         "2~3회",
         "90도에서 3분, 잎이 펼쳐지면 마십니다.",
-        "사천·절강·복건 등 대나무가 많은 남방 지역에서 만듭니다. 어린 대나무의 잎을 씁니다.",
-        "봄에 어린잎을 따서 살청하거나 쪄서 푸른빛을 고정한 뒤 말립니다. 약재로 쓰는 담죽엽과는 다른 식물입니다.",
-        "대나무는 중국 문화에서 절개와 청렴의 상징으로, 잎을 달여 마시는 풍습도 오래됐습니다. 여름철 더위를 식히는 일상 음료로 마셔 왔고, 요즘은 카페인 없는 담백한 대용차로 다시 주목받습니다.",
-        "푸른 풀과 대나무 숲을 닮은 맑은 향, 담백한 단맛, 떫은맛은 거의 없습니다. 차갑게 마시면 더 산뜻합니다.",
+        "사천·절강·복건 등 대나무가 많은 중국 남방 지역에서 만들며, 한국 남부에서도 어린잎을 거둘 수 있습니다. 쓰는 종과 채취 시기가 향을 좌우합니다.",
+        "봄에 어린잎을 따서 살청하거나 쪄서 푸른빛을 고정한 뒤 말립니다. 열처리가 지나치면 향이 죽고, 부족하면 풀 비린내가 남으므로 온도와 시간 조절이 핵심입니다.",
+        "대나무는 중국 문화에서 절개와 청렴의 상징으로 여겨져 왔고, 잎을 달여 마시는 풍습도 오래됐습니다. 여름철 일상 음료로 마셔 왔으며, 요즘은 카페인 없는 담백한 대용차로 다시 주목받습니다.",
+        "대나무 숲을 닮은 푸른 풀 향에 담백한 단맛이 겹치고 떫음은 거의 없습니다. 차갑게 드시면 청량감이 또렷해집니다.",
         "담백한 한식 반찬이나 가벼운 면 요리와 잘 맞습니다. 맑은 맛이 음식의 맛을 방해하지 않습니다. 향이 강한 디저트 옆에서는 존재감이 사라지니 피하세요.",
-        "잎이 단단해 뜨거운 물이 필요합니다. 오래 우리면 풀 비린내가 날 수 있으니 3분 안팎에서 건져 내세요.",
-        "밀봉해 건조한 곳에. 습기를 먹으면 푸른 향이 탁해집니다.",
+        "잎이 단단하므로 90도 안팎의 물에 3분 우려 잎이 펼쳐지게 하십시오. 오래 우리면 풀 비린내가 날 수 있어 시간을 넘기지 않으시는 편이 좋습니다.",
+        "밀봉해 건조하고 빛이 닿지 않는 곳에 두십시오. 습기를 먹으면 푸른 향이 탁해지고 곰팡이가 생길 수 있습니다.",
         "죽엽 대나무잎 풀향 대용차 카페인없음",
       ],
       en: [
         "Bamboo Leaf Tea",
-        "Dried young bamboo leaves — green, grassy scent and clean, mild sweetness, made for summer.",
+        "Dried young bamboo leaves, a caffeine-free infusion of green, grassy fragrance and clear, mild sweetness. It is a different plant from medicinal danzhuye (Lophatherum).",
         "Not applicable (herbal infusion)",
         "3 g to 300 ml",
         "2–3 infusions",
         "90 °C for 3 minutes, drinking once the leaves unfold.",
-        "Made in bamboo-rich southern regions such as Sichuan, Zhejiang and Fujian, from young bamboo leaves.",
-        "Young leaves picked in spring are steamed or pan-fired to fix the green colour, then dried. It is a different plant from danzhuye, the herb used in folk medicine.",
-        "Bamboo symbolises integrity in Chinese culture, and boiling its leaves as a drink is an old habit. Long taken as an everyday summer cooler, it is now noticed again as a mild caffeine-free infusion.",
-        "Clear scent of green grass and bamboo grove, mild sweetness, almost no astringency. Even fresher served cold.",
+        "Made in bamboo-rich southern China such as Sichuan, Zhejiang and Fujian; young leaves can also be gathered in southern Korea. Species and picking time govern the aroma.",
+        "Young spring leaves are picked, fixed by pan-heating or steaming to hold the green colour, then dried. Too much heat kills the aroma and too little leaves a raw grassiness, so temperature and timing are the crux.",
+        "Bamboo has long symbolised integrity and uprightness in Chinese culture, and simmering its leaves is an old custom. Long drunk as a summer everyday beverage, it is drawing fresh attention as a mild caffeine-free infusion.",
+        "A green, bamboo-grove fragrance layered with mild sweetness and almost no astringency. Served cold, its freshness stands out.",
         "Light side dishes and mild noodle dishes suit it; its clean taste does not fight the food. Beside strongly scented desserts it disappears, so avoid those.",
-        "The firm leaves need hot water. Steeping too long brings a raw grassy note, so strain at about 3 minutes.",
-        "Seal and keep dry; moisture dulls the green scent.",
+        "The leaf is firm, so steep about 3 minutes in water near 90 °C until it unfurls. Over-steeping can bring a raw grassy note, so keep to the time.",
+        "Keep sealed, dry and dark. Absorbed moisture dulls the green aroma and can invite mould.",
         "bamboo leaf grassy summer caffeine-free",
       ],
       "zh-CN": [
         "竹叶茶",
-        "嫩竹叶干制的代用茶——青草香与清淡甘甜，很适合夏天。",
+        "以嫩竹叶干制而成的代用茶，青草香清新，甜味清淡。与药材淡竹叶并非同一种植物。",
         "不适用（代用茶）",
         "300毫升配3克",
         "2~3泡",
         "90度泡3分钟，叶子展开后饮用。",
-        "产于四川、浙江、福建等竹子多的南方地区，用嫩竹叶制成。",
-        "春季采摘嫩叶，杀青或蒸制固定青色后干燥。它与药用的淡竹叶是不同植物。",
-        "竹子在中国文化中象征气节与清廉，煮竹叶饮用的习惯由来已久。过去是夏季日常消暑饮品，如今作为无咖啡因的清淡代用茶再受关注。",
-        "青草与竹林般的清香，清淡甘甜，几乎无涩感。冷饮更清爽。",
+        "多产于四川、浙江、福建等竹子繁盛的中国南方，韩国南部亦可采嫩叶。竹种与采摘时期决定香气。",
+        "春季采嫩叶，经杀青或蒸制固定青色后干燥。加热过度则香气消散，不足则留青腥气，温度与时间是关键。",
+        "竹在中国文化中象征节操与清廉，煎叶而饮的习俗由来已久。它长期作为夏季日常饮品，近来又作为无咖啡因的清淡代用茶受到关注。",
+        "如竹林般的青草香叠加清淡甜味，几乎无涩。冷饮时清爽感更鲜明。",
         "与清淡小菜、淡味面食很搭，清爽味道不抢食物风头。香气浓的甜点旁它会被盖住，最好避开。",
-        "叶子较硬，需要热水。泡太久会有青草气，约3分钟滤出。",
-        "密封置于干燥处，受潮后青香会变浊。",
+        "叶片较硬，宜以90度左右热水泡约3分钟至叶片展开。久泡易生青腥气，不宜超时。",
+        "密封置于干燥避光处。受潮会使青香变浊，并可能生霉。",
         "竹叶 竹林 青草香 代用茶 无咖啡因",
       ],
       "zh-TW": [
         "竹葉茶",
-        "嫩竹葉乾製的代用茶——青草香與清淡甘甜，很適合夏天。",
+        "以嫩竹葉乾制而成的代用茶，青草香清新，甜味清淡。與藥材淡竹葉並非同一種植物。",
         "不適用（代用茶）",
         "300毫升配3公克",
         "2~3泡",
         "90度泡3分鐘，葉子展開後飲用。",
-        "產於四川、浙江、福建等竹子多的南方地區，用嫩竹葉製成。",
-        "春季採摘嫩葉，殺菁或蒸製固定青色後乾燥。它與藥用的淡竹葉是不同植物。",
-        "竹子在中國文化中象徵氣節與清廉，煮竹葉飲用的習慣由來已久。過去是夏季日常消暑飲品，如今作為無咖啡因的清淡代用茶再受關注。",
-        "青草與竹林般的清香，清淡甘甜，幾乎無澀感。冷飲更清爽。",
+        "多產於四川、浙江、福建等竹子繁盛的中國南方，韓國南部亦可採嫩葉。竹種與採摘時期決定香氣。",
+        "春季採嫩葉，經殺青或蒸制固定青色後乾燥。加熱過度則香氣消散，不足則留青腥氣，溫度與時間是關鍵。",
+        "竹在中國文化中象徵節操與清廉，煎葉而飲的習俗由來已久。它長期作為夏季日常飲品，近來又作為無咖啡因的清淡代用茶受到關注。",
+        "如竹林般的青草香疊加清淡甜味，幾乎無澀。冷飲時清爽感更鮮明。",
         "與清淡小菜、淡味麵食很搭，清爽味道不搶食物風頭。香氣濃的甜點旁它會被蓋住，最好避開。",
-        "葉子較硬，需要熱水。泡太久會有青草氣，約3分鐘濾出。",
-        "密封置於乾燥處，受潮後青香會變濁。",
+        "葉片較硬，宜以90度左右熱水泡約3分鐘至葉片展開。久泡易生青腥氣，不宜超時。",
+        "密封置於乾燥避光處。受潮會使青香變濁，並可能生霉。",
         "竹葉 竹林 青草香 代用茶 無咖啡因",
       ],
     },
@@ -33807,84 +33807,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "결명자(決明子) 씨를 덖어 우린 차입니다. 카페인이 없어 밤에도 마십니다.",
-        "씨를 덖어 향을 낸 뒤 5분 이상 우립니다. 덖은 정도에 따라 고소함과 쌉쌀함이 달라집니다."
+        "씨를 골라 덖어 향을 낸 뒤 뜨거운 물에 우리거나 끓입니다. 덖음의 정도가 고소함과 쌉싸름함의 균형을 정하므로, 색이 고르게 갈색으로 돌 때까지 저어 가며 덖는 것이 핵심입니다.",
+        "한국에서는 오래전부터 덖은 결명자를 물처럼 달여 마셔 왔고, 식당과 가정의 일상 음료로 자리 잡았습니다. 눈과 관련된 이름의 유래가 전해지나, 이는 명칭의 전승으로 읽으셔야 합니다."
       ],
       "en": [
-        "Roasted cassia seed, brewed without caffeine, so it suits the evening.",
-        "The seed is roasted for aroma, then steeped five minutes or more; roast level sets the balance of nutty and bitter."
+        "Selected seed is roasted for aroma, then steeped or boiled in hot water. Roast level sets the balance of toastiness and bitterness, so stirring until the colour turns evenly brown is the crux.",
+        "In Korea roasted cassia seed has long been boiled and drunk like water, taking its place as an everyday drink at home and in restaurants. A name origin linked to the eyes is handed down, but it should be read as a tradition about the name."
       ],
       "zh-CN": [
-        "炒决明子冲泡，不含咖啡因，晚上也能喝。",
-        "炒香后冲泡五分钟以上，焙炒程度决定香与苦的比例。"
+        "精选种子炒香后以热水冲泡或煎煮。炒制程度决定焦香与苦味的平衡，翻炒至色泽均匀呈褐色是关键。",
+        "在韩国，炒决明子长期被当作日常饮水煎煮饮用，成为家庭与餐馆的常备饮品。其名与眼睛相关的由来虽有流传，应理解为名称的传说。"
       ],
       "zh-TW": [
-        "炒決明子衝泡，不含咖啡因，晚上也能喝。",
-        "炒香後衝泡五分鐘以上，焙炒程度決定香與苦的比例。"
+        "精選種子炒香後以熱水沖泡或煎煮。炒制程度決定焦香與苦味的平衡，翻炒至色澤均勻呈褐色是關鍵。",
+        "在韓國，炒決明子長期被當作日常飲水煎煮飲用，成為家庭與餐館的常備飲品。其名與眼睛相關的由來雖有流傳，應理解為名稱的傳說。"
       ]
     },
     "ko": {
       "name": "결명자",
-      "oneLine": "덖은 결명자 씨를 우린 카페인 없는 밤의 차 — 볶은 곡물의 고소함과 옅은 쌉쌀함 끝에 약간의 단맛이 남습니다.",
+      "oneLine": "덖은 결명자 씨를 우린 카페인 없는 음료로, 덖은 곡물의 고소함과 옅은 쌉싸름함 끝에 약간의 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 끓이면 더 구수해집니다.",
-      "origin": "한국 전역. 결명자 씨를 덖어 씁니다.",
+      "origin": "한국 전역에서 일상 음료로 마셔 왔으며, 원료 씨는 중국·인도 등에서 재배되는 결명(Senna obtusifolia 등)에서 옵니다. 종 표기를 확인하시면 좋습니다.",
       "process": "씨를 덖어 향을 낸 뒤 뜨거운 물에 우립니다.",
       "story": "한국에서는 오래전부터 덖은 결명자를 물처럼 달여 마셨습니다.",
-      "flavor": "볶은 곡물의 고소함과 옅은 쌉쌀함, 끝에 약간의 단맛.",
+      "flavor": "덖은 곡물을 닮은 고소한 향이 먼저 오르고, 옅은 쌉싸름함 뒤에 약간의 단맛이 남습니다. 수색은 갈색을 띱니다.",
       "pairing": "볶은 곡물의 고소함과 옅은 쌉쌀함이 삼겹살·튀김 같은 기름진 음식과 잘 어울리고, 일반 식사 곁의 물처럼 두기 좋습니다. 구수한 뒷맛이 느끼함을 정리해 줍니다. 섬세한 꽃향 디저트와는 고소함이 앞설 수 있습니다.",
-      "brewTip": "5분 이상. 씨가 단단해 끓이면 맛이 더 납니다.",
-      "keep": "밀봉해 서늘하고 건조하게. 덖은 씨는 냄새를 잘 흡수합니다.",
+      "brewTip": "씨가 단단하므로 95도 안팎의 물에 5분 이상 우리거나 약하게 끓이십시오. 덖음이 진할수록 고소함이 강해지고 쓴맛도 함께 오릅니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 덖은 씨는 냄새를 잘 흡수하고 습기에 약하므로 향이 강한 식품과 떨어뜨려 보관하십시오.",
       "keywords": "결명자차 결명자 볶은차 무카페인"
     },
     "en": {
       "name": "Cassia Seed Tea",
-      "oneLine": "A caffeine-free evening cup of roasted cassia seed — roasted-grain toastiness and a faint bitterness, closing with a little sweetness.",
+      "oneLine": "Roasted cassia seed brewed as a caffeine-free drink, with roasted-grain toastiness, faint bitterness and a little sweetness at the end.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; boiling makes it rounder.",
-      "origin": "Korea; the seed is sold roasted.",
+      "origin": "Long drunk as an everyday beverage across Korea; the seed comes from Senna species such as Senna obtusifolia grown in China, India and elsewhere. Checking the species on the label is worthwhile.",
       "process": "The seed is roasted, then brewed.",
       "story": "Roasted cassia seed has long been boiled as an everyday drink in Korea.",
-      "flavor": "Roasted grain, a faint bitterness, a little sweetness at the end.",
+      "flavor": "A roasted-grain aroma comes first, then faint bitterness with a little sweetness behind it. The liquor is brown.",
       "pairing": "The roasted grain toastiness and faint bitterness suit rich food like pork belly and fritters, and it works as an everyday table tea with regular meals. The savory finish tidies up greasiness. With delicate floral desserts, its toastiness can take over.",
-      "brewTip": "Five minutes or more; the hard seed benefits from boiling.",
-      "keep": "Sealed, cool and dry — roasted seed takes on smells.",
+      "brewTip": "The seed is hard, so steep at least 5 minutes near 95 °C or simmer gently. A deeper roast strengthens both toastiness and bitterness.",
+      "keep": "Keep sealed, cool and dry. Roasted seed absorbs odours and is sensitive to moisture, so store it away from strongly scented foods.",
       "keywords": "cassia seed tea gyeolmyeongja Korea caffeine free"
     },
     "zh-CN": {
       "name": "决明子茶",
-      "oneLine": "炒决明子泡出的无咖啡因夜茶——炒谷物的焦香与淡淡的苦，末尾回一点甜。",
+      "oneLine": "以炒决明子冲泡的无咖啡因饮品，有炒谷物的焦香与淡淡苦味，尾端回一点甜。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煮后更醇。",
-      "origin": "韩国全境，用炒决明子。",
+      "origin": "在韩国各地长期作日常饮品，原料种子来自中国、印度等地栽培的决明（Senna obtusifolia等）。选购时可确认物种标注。",
       "process": "炒香后热水冲泡。",
       "story": "韩国自古把炒决明子当日常饮品熬煮。",
-      "flavor": "炒谷香、微苦，尾端略甜。",
+      "flavor": "先呈炒谷物般的焦香，其后淡淡苦味，尾端略甜。汤色呈褐色。",
       "pairing": "烤谷物的烘焙香与淡淡苦味适合五花肉、炸物等丰盛食物，也可作为日常餐桌茶随正餐饮用。醇和的收尾收拾油腻。配精致的花香甜点时，它的烘焙香可能占据主导。",
-      "brewTip": "五分钟以上，煮更出味。",
-      "keep": "密封阴凉干燥，易吸味。",
+      "brewTip": "种子坚硬，宜以95度左右热水泡5分钟以上或小火煮。炒得越深，焦香与苦味越强。",
+      "keep": "密封置于阴凉干燥处。炒种子易吸味、怕潮，应远离气味浓烈的食品存放。",
       "keywords": "决明子茶 韩国 无咖啡因 炒制"
     },
     "zh-TW": {
       "name": "決明子茶",
-      "oneLine": "炒決明子泡出的無咖啡因夜茶——炒穀物的焦香與淡淡的苦，末尾回一點甜。",
+      "oneLine": "以炒決明子沖泡的無咖啡因飲品，有炒谷物的焦香與淡淡苦味，尾端回一點甜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煮後更醇。",
-      "origin": "韓國全境，用炒決明子。",
+      "origin": "在韓國各地長期作日常飲品，原料種子來自中國、印度等地栽培的決明（Senna obtusifolia等）。選購時可確認物種標注。",
       "process": "炒香後熱水衝泡。",
       "story": "韓國自古把炒決明子當日常飲品熬煮。",
-      "flavor": "炒谷香、微苦，尾端略甜。",
+      "flavor": "先呈炒谷物般的焦香，其後淡淡苦味，尾端略甜。湯色呈褐色。",
       "pairing": "烤穀物的焦香與淡淡苦味，適合五花肉、炸物等豐盛食物，也能作為日常佐餐茶配一般餐食。醇香的收尾能收拾油膩。配香氣細緻的花香甜點時，焦香可能喧賓奪主。",
-      "brewTip": "五分鐘以上，煮更出味。",
-      "keep": "密封陰涼乾燥，易吸味。",
+      "brewTip": "種子堅硬，宜以95度左右熱水泡5分鐘以上或小火煮。炒得越深，焦香與苦味越強。",
+      "keep": "密封置於陰涼乾燥處。炒種子易吸味、怕潮，應遠離氣味濃烈的食品存放。",
       "keywords": "決明子茶 韓國 無咖啡因 炒制"
     },
     "originCountryCode": "kr"
@@ -33921,84 +33921,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "우엉 뿌리를 얇게 썰어 말린 뒤 덖어 우린 차입니다. 카페인이 없습니다.",
-        "말린 우엉을 덖어 갈색이 돌면 뜨거운 물에 5분 이상 우립니다."
+        "우엉 뿌리를 얇게 썰어 말린 뒤 덖어 갈색이 돌게 합니다. 덖음의 정도가 고소함과 쓴맛의 균형을 정하며, 얇게 썰수록 향이 고르게 오릅니다.",
+        "우엉은 일본에서 채소로 오래 재배됐고, 뿌리를 덖어 차로 마시는 방식이 한국과 일본에서 일상 음료로 이어졌습니다. 산에서 캐는 뿌리나물 문화와도 맞닿아 있습니다."
       ],
       "en": [
-        "Sliced burdock root, dried and roasted; caffeine-free.",
-        "Dried root is roasted until brown, then steeped five minutes or more."
+        "Burdock root is sliced thin, dried, then roasted until brown. Roast level sets the balance of toastiness and bitterness, and thinner slices roast more evenly.",
+        "Burdock has long been grown as a vegetable in Japan, and roasting the root for tea continued as an everyday drink in Japan and Korea. It also touches the culture of gathered mountain roots."
       ],
       "zh-CN": [
-        "牛蒡根切片晾干后炒制，不含咖啡因。",
-        "干根炒至褐色后冲泡五分钟以上。"
+        "牛蒡根切薄片晾干后炒至褐色。炒制程度决定焦香与苦味的平衡，切得越薄香气越均匀。",
+        "牛蒡在日本长期作蔬菜栽培，炒根为茶的方式在日本与韩国延续为日常饮品，也与采集山野根菜的文化相接。"
       ],
       "zh-TW": [
-        "牛蒡根切片晾乾後炒制，不含咖啡因。",
-        "幹根炒至褐色後衝泡五分鐘以上。"
+        "牛蒡根切薄片晾乾後炒至褐色。炒制程度決定焦香與苦味的平衡，切得越薄香氣越均勻。",
+        "牛蒡在日本長期作蔬菜栽培，炒根為茶的方式在日本與韓國延續為日常飲品，也與採集山野根菜的文化相接。"
       ]
     },
     "ko": {
       "name": "우엉",
-      "oneLine": "우엉 뿌리를 말려 덖어 우린 카페인 없는 차 — 덖은 뿌리의 고소함과 은은한 단맛 끝에 약한 쌉쌀함이 남습니다.",
+      "oneLine": "우엉 뿌리를 얇게 썰어 말린 뒤 덖어 우린 카페인 없는 음료로, 덖은 뿌리의 고소함과 은은한 단맛, 약한 쌉싸름함이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 끓이면 단맛이 올라옵니다.",
-      "origin": "일본이 우엉 재배와 우엉차로 가장 유명합니다. 한국에서도 재배하며, 우엉 뿌리를 말려 덖어 씁니다.",
+      "origin": "일본이 우엉 재배와 우엉차로 가장 유명하고 한국에서도 재배합니다. 원산지는 유럽에서 아시아에 걸친 온대 지역으로 봅니다.",
       "process": "우엉을 얇게 썰어 말린 뒤 덖어 우립니다.",
       "story": "한국에서는 우엉을 차로 덖어 마시는 방식이 오래 이어졌습니다.",
-      "flavor": "덖은 뿌리의 고소함과 은은한 단맛, 끝에 약한 쌉쌀함.",
+      "flavor": "덖은 뿌리의 흙 향과 고소함이 먼저 오르고 은은한 단맛 뒤에 약한 쌉싸름함이 남습니다. 수색은 갈색을 띱니다.",
       "pairing": "덖은 뿌리의 고소함과 은은한 단맛이 제육볶음·튀김 같은 기름진 음식과 잘 어울리고, 한식 식사 곁에도 무난합니다. 쌉쌀한 끝맛이 느끼함을 씻어 줍니다. 단맛이 강한 디저트와는 흙 향이 어긋날 수 있습니다.",
-      "brewTip": "5분 이상. 끓이면 단맛이 더 살아납니다.",
-      "keep": "밀봉해 건조하게. 습기를 먹으면 곰팡이가 생깁니다.",
+      "brewTip": "95도 안팎의 물에 5분 이상 우리거나 약하게 끓이십시오. 끓이면 단맛이 올라오고, 덖음이 진하면 쓴맛이 함께 강해집니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 습기를 먹으면 곰팡이가 생기기 쉬우므로 개봉 후에는 빨리 드시고 냄새가 변하면 드시지 마십시오.",
       "keywords": "우엉차 우엉 뿌리 볶은차 무카페인"
     },
     "en": {
       "name": "Burdock Tea",
-      "oneLine": "Caffeine-free tea of burdock root, sliced, dried and roasted — roasted earthiness and quiet sweetness with a mild bitter end.",
+      "oneLine": "Burdock root sliced thin, dried and roasted, brewed caffeine-free with roasted earthiness, quiet sweetness and a mild bitter end.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; boiling brings out sweetness.",
-      "origin": "Japan is most famous for burdock cultivation and burdock tea; it is also grown in Korea, and the root is dried and roasted.",
+      "origin": "Japan is most famous for burdock cultivation and burdock tea, and Korea grows it too. The species ranges across temperate Europe to Asia.",
       "process": "Thin-sliced root is dried, roasted and brewed.",
       "story": "Roasted burdock has long been drunk as a tea in Korea.",
-      "flavor": "Roasted earthiness with quiet sweetness and a mild bitter end.",
+      "flavor": "Roasted root earthiness and toastiness come first, quiet sweetness behind, and a mild bitterness at the end. The liquor is brown.",
       "pairing": "The roasted root's earthiness and quiet sweetness pair well with rich food like stir-fried pork and fritters, and sit easily beside a Korean meal. The mildly bitter end washes away greasiness. Very sweet desserts can sit at odds with its earthy note.",
-      "brewTip": "Five minutes or more; boiling lifts the sweetness.",
-      "keep": "Sealed and dry — damp root moulds.",
+      "brewTip": "Steep at least 5 minutes near 95 °C or simmer gently. Boiling brings out sweetness; a deeper roast strengthens bitterness as well.",
+      "keep": "Keep sealed and dry. It moulds readily if it absorbs moisture, so use it soon after opening and discard it if the smell changes.",
       "keywords": "burdock tea ueong Korea caffeine free roasted root"
     },
     "zh-CN": {
       "name": "牛蒡茶",
-      "oneLine": "牛蒡根切片晒干炒制的不含咖啡因茶——炒根的焦香与隐隐的甜，末尾带一点苦。",
+      "oneLine": "牛蒡根切片晾干后炒制冲泡的无咖啡因饮品，有炒根的焦香、淡淡甜味与轻微苦尾。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煮后更甜。",
-      "origin": "日本以牛蒡栽培和牛蒡茶最为著名，韩国也有栽培，将牛蒡根晒干烘烤使用。",
+      "origin": "日本以牛蒡栽培与牛蒡茶最著名，韩国亦有栽培。其分布遍及欧洲至亚洲温带地区。",
       "process": "切薄片晾干后炒制冲泡。",
       "story": "韩国长期把牛蒡炒后当茶喝。",
-      "flavor": "烤根香、微甜，尾端轻苦。",
+      "flavor": "先呈炒根的土香与焦香，其后淡淡甜味，尾端轻微苦。汤色呈褐色。",
       "pairing": "烤根茎的泥土气息与安静的甘甜与炒猪肉、炸物等丰盛食物很搭配，放在韩餐旁也轻松。微苦的尾段洗去油腻。非常甜的甜点可能与它的泥土气息不协调。",
-      "brewTip": "五分钟以上，煮饮更甜。",
-      "keep": "密封干燥，受潮易霉。",
+      "brewTip": "以95度左右热水泡5分钟以上或小火煮。煮后甜味上升，炒得越深苦味越强。",
+      "keep": "密封置于干燥处。受潮易生霉，开封后宜尽快饮用，气味变化则勿饮。",
       "keywords": "牛蒡茶 韩国 无咖啡因 炒根"
     },
     "zh-TW": {
       "name": "牛蒡茶",
-      "oneLine": "牛蒡根切片曬乾炒製的不含咖啡因茶——炒根的焦香與隱隱的甜，末尾帶一點苦。",
+      "oneLine": "牛蒡根切片晾乾後炒制沖泡的無咖啡因飲品，有炒根的焦香、淡淡甜味與輕微苦尾。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煮後更甜。",
-      "origin": "日本以牛蒡栽培和牛蒡茶最為著名，韓國也有栽培，將牛蒡根曬乾烘烤使用。",
+      "origin": "日本以牛蒡栽培與牛蒡茶最著名，韓國亦有栽培。其分布遍及歐洲至亞洲溫帶地區。",
       "process": "切薄片晾乾後炒制衝泡。",
       "story": "韓國長期把牛蒡炒後當茶喝。",
-      "flavor": "烤根香、微甜，尾端輕苦。",
+      "flavor": "先呈炒根的土香與焦香，其後淡淡甜味，尾端輕微苦。湯色呈褐色。",
       "pairing": "烤根的泥土氣息與安靜的甜味，與炒豬肉、炸物等豐盛食物很搭，配一頓韓式餐食也輕鬆。微苦的收尾能洗去油膩。太甜的甜點可能與它的泥土調不合。",
-      "brewTip": "五分鐘以上，煮飲更甜。",
-      "keep": "密封乾燥，受潮易黴。",
+      "brewTip": "以95度左右熱水泡5分鐘以上或小火煮。煮後甜味上升，炒得越深苦味越強。",
+      "keep": "密封置於乾燥處。受潮易生霉，開封後宜盡快飲用，氣味變化則勿飲。",
       "keywords": "牛蒡茶 韓國 無咖啡因 炒根"
     },
     "originCountryCode": "kr"
@@ -34035,84 +34035,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "말린 구기자 열매를 우린 차입니다. 한국에서는 청양, 중국에서는 영하의 구기자가 유명합니다.",
-        "말린 열매를 5분 이상 우리거나, 대추·감초와 함께 끓이기도 합니다."
+        "붉게 익은 열매를 따서 말린 뒤 뜨거운 물에 우려 마십니다. 건조 방식에 따라 색과 단맛의 농도가 달라지며, 열매가 부풀어 오르는 정도가 우림의 기준이 됩니다.",
+        "구기자는 동아시아 본초서에 오래 기록된 열매로, 한국에서는 청양 구기자가 지역 특산물로 자리 잡았습니다. 차로 마시는 풍습은 약재와 식품의 경계에서 이어져 왔습니다."
       ],
       "en": [
-        "Dried goji berries steeped in hot water; Cheongyang in Korea and Ningxia in China are the noted sources.",
-        "Dried berries steeped five minutes or more, or boiled with jujube and licorice."
+        "Ripe red berries are picked, dried, then steeped in hot water. Drying method changes colour and concentration of sweetness, and how far the berries plump is the guide to steeping.",
+        "Goji is a fruit long recorded in East Asian materia medica, and in Korea Cheongyang goji settled as a regional speciality. Drinking it as tea has continued on the border between medicine and food."
       ],
       "zh-CN": [
-        "干枸杞冲泡，韩国青阳与中国宁夏所产著名。",
-        "干果冲泡五分钟以上，或与红枣、甘草同煮。"
+        "采摘红熟果实晾干后以热水冲泡。干燥方式改变色泽与甜味浓度，果实胀起程度是冲泡的参照。",
+        "枸杞是东亚本草久载之果，在韩国，青阳枸杞成为地方特产。泡茶而饮的习俗在药材与食品的边界上延续至今。"
       ],
       "zh-TW": [
-        "幹枸杞衝泡，韓國青陽與中國寧夏所產著名。",
-        "乾果衝泡五分鐘以上，或與紅棗、甘草同煮。"
+        "採摘紅熟果實晾乾後以熱水沖泡。乾燥方式改變色澤與甜味濃度，果實脹起程度是沖泡的參照。",
+        "枸杞是東亞本草久載之果，在韓國，青陽枸杞成為地方特產。泡茶而飲的習俗在藥材與食品的邊界上延續至今。"
       ]
     },
     "ko": {
       "name": "구기자",
-      "oneLine": "청양과 영하가 이름난 말린 구기자를 우린 차 — 옅은 단맛과 말린 과일 향이 연한 노랑 수색으로 부드럽게 우러납니다.",
+      "oneLine": "말린 구기자 열매를 우린 카페인 없는 음료로, 옅은 단맛과 말린 과일 향이 연한 노랑 수색으로 부드럽게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분. 씨를 터뜨리듯 끓이면 더 진해집니다.",
-      "origin": "중국 영하 중닝이 세계에서 가장 유명한 구기자 산지입니다. 한국 충남 청양에서도 나며, 말린 열매를 씁니다.",
+      "origin": "중국 영하 중닝이 세계적으로 이름난 구기자 산지이며, 한국 충남 청양에서도 재배합니다. 주로 Lycium barbarum의 열매를 씁니다.",
       "process": "말린 열매를 그대로 우리거나 대추·감초와 함께 끓입니다.",
       "story": "구기자는 한국과 중국에서 오래 약재 겸 차 재료로 쓰였습니다.",
-      "flavor": "옅은 단맛과 약간의 쌉쌀함, 말린 과일 향. 수색은 연한 노랑입니다.",
+      "flavor": "옅은 단맛에 약간의 쌉싸름함과 말린 과일 향이 겹치고, 수색은 연한 노랑을 띱니다.",
       "pairing": "옅은 단맛과 말린 과일 향이 호두·잣 같은 견과와 잘 어울리고, 대추나 감초와 함께 달이면 단맛이 깊어집니다. 약식 같은 떡 간식과도 무난합니다. 신맛이 강한 음식과는 은은한 단맛이 묻힐 수 있습니다.",
-      "brewTip": "90도에서 5분 이상. 열매를 씹어 먹어도 됩니다.",
-      "keep": "밀봉해 냉장. 당분이 있어 습기에 약합니다.",
+      "brewTip": "85도 안팎의 물에 5분 우려 열매가 부풀게 하십시오. 오래 끓이면 신맛과 떫음이 강해지므로 시간을 넘기지 않으시는 편이 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 열매는 습기를 먹으면 끈적해지고 곰팡이가 생길 수 있어 여름에는 냉장 보관하십시오.",
       "keywords": "구기자차 구기자 청양 열매차"
     },
     "en": {
       "name": "Goji Berry Tea",
-      "oneLine": "Dried goji berries from noted sources like Cheongyang and Ningxia, steeped plain — light sweetness and dried-fruit aroma in a pale yellow liquor.",
+      "oneLine": "Dried goji berries steeped caffeine-free, with mild sweetness and dried-fruit aroma in a pale yellow liquor.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes; boiling makes it stronger.",
-      "origin": "Zhongning in Ningxia, China, is the world's most famous goji origin; it also grows in Cheongyang, Korea. The dried berries are used.",
+      "origin": "Zhongning in Ningxia, China, is the world-renowned goji origin, and Cheongyang in Chungnam, Korea, grows it too. The fruit is mainly Lycium barbarum.",
       "process": "Dried berries steeped as they are, or boiled with jujube and licorice.",
       "story": "Goji has long been used as both medicine and tea material in Korea and China.",
-      "flavor": "Light sweetness, a little bitterness, dried-fruit aroma; pale yellow liquor.",
+      "flavor": "Mild sweetness layered with slight bitterness and dried-fruit aroma; the liquor is pale yellow.",
       "pairing": "Its light sweetness and dried-fruit aroma pair well with nuts like walnuts and pine nuts, and decocting it with jujube or licorice deepens the sweetness. It also goes easily with rice-cake snacks like yaksik. Strongly sour food can bury its gentle sweetness.",
-      "brewTip": "Five minutes or more at 90 °C; the berries can be eaten after.",
-      "keep": "Sealed and refrigerated — the sugar makes them sensitive to damp.",
+      "brewTip": "Steep about 5 minutes near 85 °C until the berries plump up. Long boiling strengthens acidity and astringency, so keep to the time.",
+      "keep": "Keep sealed, cool and dry. Dried berries turn sticky and can mould if they absorb moisture, so refrigerate in summer.",
       "keywords": "goji berry tea gugija Korea Ningxia"
     },
     "zh-CN": {
       "name": "枸杞茶",
-      "oneLine": "用清阳与宁夏等名产地干枸杞泡的茶——浅甜与干果香，柔和地浸出淡黄汤色。",
+      "oneLine": "以干枸杞冲泡的无咖啡因饮品，甜味清淡，带干果香，汤色淡黄柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟，煮后更浓。",
-      "origin": "中国宁夏中宁是世界最著名的枸杞产地，韩国忠南青阳也有出产，使用干燥的果实。",
+      "origin": "中国宁夏中宁是世界著名的枸杞产地，韩国忠南青阳亦有栽培。主要使用 Lycium barbarum 的果实。",
       "process": "干果直接冲泡，或与红枣、甘草同煮。",
       "story": "枸杞在韩中两地长期兼作药材与茶料。",
-      "flavor": "淡甜微苦，带果干香，汤色浅黄。",
+      "flavor": "清淡甜味叠加微苦与干果香，汤色淡黄。",
       "pairing": "淡淡的甘甜与干果香气与核桃、松子等坚果很搭配，与红枣或甘草一起煎煮，甘甜更深。也轻松配药食等米糕小吃。酸味强烈的食物可能掩埋它温和的甘甜。",
-      "brewTip": "90度五分钟以上，果可嚼食。",
-      "keep": "密封冷藏，含糖易受潮。",
+      "brewTip": "以85度左右热水泡约5分钟至果实胀起。久煮酸味与涩味增强，不宜超时。",
+      "keep": "密封置于阴凉干燥处。干果受潮会发黏生霉，夏季宜冷藏。",
       "keywords": "枸杞茶 青阳 宁夏 果茶"
     },
     "zh-TW": {
       "name": "枸杞茶",
-      "oneLine": "用清陽與寧夏等名產地乾枸杞泡的茶——淺甜與乾果香，柔和地浸出淡黃湯色。",
+      "oneLine": "以乾枸杞沖泡的無咖啡因飲品，甜味清淡，帶乾果香，湯色淡黃柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘，煮後更濃。",
-      "origin": "中國寧夏中寧是世界最著名的枸杞產地，韓國忠南青陽也有出產，使用乾燥的果實。",
+      "origin": "中國寧夏中寧是世界著名的枸杞產地，韓國忠南青陽亦有栽培。主要使用 Lycium barbarum 的果實。",
       "process": "乾果直接衝泡，或與紅棗、甘草同煮。",
       "story": "枸杞在韓中兩地長期兼作藥材與茶料。",
-      "flavor": "淡甜微苦，帶果乾香，湯色淺黃。",
+      "flavor": "清淡甜味疊加微苦與乾果香，湯色淡黃。",
       "pairing": "淡淡的甜味與果乾香氣，與核桃、松子等堅果很搭；與大棗或甘草一起煎煮，甜味更深。也容易搭配藥食等年糕點心。酸味強的食物可能掩蓋它溫和的甜味。",
-      "brewTip": "90度五分鐘以上，果可嚼食。",
-      "keep": "密封冷藏，含糖易受潮。",
+      "brewTip": "以85度左右熱水泡約5分鐘至果實脹起。久煮酸味與澀味增強，不宜超時。",
+      "keep": "密封置於陰涼乾燥處。乾果受潮會發黏生霉，夏季宜冷藏。",
       "keywords": "枸杞茶 青陽 寧夏 果茶"
     },
     "originCountryCode": "kr"
@@ -34149,84 +34149,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "옥수수 수염을 말려 덖어 우린 차입니다. 여름에 옥수수를 삶은 물과 비슷한 구수한 맛이 납니다.",
-        "수염을 말려 덖은 뒤 5분 이상 우립니다. 끓이면 더 구수합니다."
+        "옥수수가 여물 무렵 수염을 거두어 말리고, 덖어 고소한 향을 더하기도 합니다. 갈변한 수염과 이물질을 골라내는 선별이 맛의 맑음을 정합니다.",
+        "한국에서는 여름 옥수수를 삶은 물의 구수함을 닮은 음료로 마셔 왔고, 중국 본초서에는 옥미수라는 약재 기록이 남아 있습니다. 일상 음료와 약재의 경계에 있는 재료입니다."
       ],
       "en": [
-        "Dried corn silk, roasted and steeped — much like the water corn has been boiled in.",
-        "Silk dried and roasted, then steeped five minutes or more; boiling makes it rounder."
+        "Silk is gathered as the corn ripens, dried, and sometimes roasted for toastiness. Sorting out browned silk and foreign matter decides the clarity of taste.",
+        "In Korea it has been drunk as a beverage resembling the savoury water from boiling summer corn, while Chinese materia medica records it as the medicinal yumixu. It is a material on the border of everyday drink and medicine."
       ],
       "zh-CN": [
-        "玉米须晒干炒制后冲泡，味道近似煮玉米的水。",
-        "须晒干炒后泡五分钟以上，煮更香。"
+        "玉米成熟时采收玉米须晾干，有时炒制增添焦香。挑除褐变须与杂质决定滋味的清透。",
+        "在韩国，它被当作类似煮夏玉米之水的饮品饮用，中国本草则载“玉米须”为药材。它是介于日常饮品与药材之间的原料。"
       ],
       "zh-TW": [
-        "玉米須曬乾炒制後衝泡，味道近似煮玉米的水。",
-        "須曬乾炒後泡五分鐘以上，煮更香。"
+        "玉米成熟時採收玉米須晾乾，有時炒制增添焦香。挑除褐變須與雜質決定滋味的清透。",
+        "在韓國，它被當作類似煮夏玉米之水的飲品飲用，中國本草則載「玉米須」為藥材。它是介於日常飲品與藥材之間的原料。"
       ]
     },
     "ko": {
       "name": "옥수수수염",
-      "oneLine": "옥수수 수염을 말려 덖어 우린 여름의 차 — 옥수수 삶은 물 같은 구수한 곡물 향과 옅은 단맛이 깔끔하게 남습니다.",
+      "oneLine": "옥수수 수염을 말려 덖어 우린 카페인 없는 여름 음료로, 옥수수 삶은 물 같은 구수한 곡물 향과 옅은 단맛이 깔끔하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 끓이면 구수함이 올라옵니다.",
-      "origin": "한국 전역. 옥수수 수염을 말려 덖어 씁니다.",
+      "origin": "한국 전역에서 옥수수 재배와 함께 거두는 부산물로 쓰여 왔으며, 중국에서도 옥미수라는 이름으로 약재 기록이 있습니다.",
       "process": "수염을 말려 덖은 뒤 뜨거운 물에 우립니다.",
       "story": "한국에서는 옥수수를 삶은 물을 마시던 습관이 차로 정리되었습니다.",
-      "flavor": "구수한 곡물 향과 옅은 단맛, 깔끔한 뒷맛.",
+      "flavor": "구수한 곡물 향과 옅은 단맛이 먼저 오르고 뒷맛이 깔끔합니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "구수한 곡물 향과 깔끔한 뒷맛이 김밥·비빔밥 같은 일상 식사와 두루 잘 어울립니다. 여름에 차갑게 마시면 매운 음식 곁에서도 부담이 없습니다. 향이 섬세한 디저트와는 구수함이 앞설 수 있어 따로 즐기세요.",
-      "brewTip": "5분 이상. 차갑게 우려도 구수합니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "95도 안팎의 물에 5분 우리거나 약하게 끓이십시오. 덖은 제품은 고소함이, 말리기만 한 제품은 풀 향이 더 또렷합니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 가는 수염은 습기를 빨리 먹어 곰팡이가 생기기 쉬우므로 개봉 후에는 빨리 드십시오.",
       "keywords": "옥수수수염차 옥수수 수염 구수한차"
     },
     "en": {
       "name": "Corn Silk Tea",
-      "oneLine": "A summer cup of corn silk, dried and roasted — toasty grain like corn-boiling water, light sweetness and a clean finish.",
+      "oneLine": "Corn silk dried and roasted, brewed caffeine-free as a summer drink with the savoury grain aroma of corn-boiling water and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; boiling deepens it.",
-      "origin": "Korea; corn silk dried and roasted.",
+      "origin": "Used across Korea as a by-product of corn growing; in China it also has a medicinal record under the name yumixu.",
       "process": "Silk dried, roasted, then brewed.",
       "story": "The Korean habit of drinking the water corn was boiled in became a tea of its own.",
-      "flavor": "Toasty grain, light sweetness, a clean finish.",
+      "flavor": "Savoury grain aroma and mild sweetness come first with a clean finish. The liquor is pale yellow.",
       "pairing": "Its toasty grain aroma and clean finish go broadly with everyday meals like gimbap and bibimbap. Served cold in summer, it sits easily beside spicy food. With delicately scented desserts its toastiness can take over, so enjoy it separately.",
-      "brewTip": "Five minutes or more; it cold-brews well too.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Steep 5 minutes near 95 °C or simmer gently. Roasted products taste toastier; merely dried ones keep a clearer grassy note.",
+      "keep": "Keep sealed and dry. The fine silk absorbs moisture quickly and moulds easily, so use it soon after opening.",
       "keywords": "corn silk tea oksusu Korea summer"
     },
     "zh-CN": {
       "name": "玉米须茶",
-      "oneLine": "玉米须晒干炒制的夏日茶——像煮玉米水一样的谷物焦香与浅甜，收尾干净。",
+      "oneLine": "以玉米须晾干炒制冲泡的无咖啡因夏季饮品，有煮玉米水般的谷物香与清淡甜味，收尾干净。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煮后更香。",
-      "origin": "韩国全境，用晒干炒制的玉米须。",
+      "origin": "在韩国各地作为玉米栽培的副产物使用，中国亦以“玉米须”之名有药材记录。",
       "process": "玉米须晒干炒后冲泡。",
       "story": "韩国原本喝煮玉米的水，后来整理成玉米须茶。",
-      "flavor": "谷香、微甜，收尾干净。",
+      "flavor": "先呈谷物香与清淡甜味，收尾干净。汤色淡黄。",
       "pairing": "烘焙的谷物香气与清爽收尾广泛地配紫菜包饭、拌饭等日常餐食。夏天冰镇饮用，放在辛辣食物旁也轻松。配香气精致的甜点时，它的烘焙香可能占据主导，请分开享用。",
-      "brewTip": "五分钟以上，冷泡亦香。",
-      "keep": "密封干燥。",
+      "brewTip": "以95度左右热水泡5分钟或小火煮。炒制者焦香更显，仅晾干者青草香更清晰。",
+      "keep": "密封置于干燥处。细须吸潮快、易生霉，开封后宜尽快饮用。",
       "keywords": "玉米须茶 韩国 夏季"
     },
     "zh-TW": {
       "name": "玉米須茶",
-      "oneLine": "玉米鬚曬乾炒製的夏日茶——像煮玉米水一樣的穀物焦香與淺甜，收尾乾淨。",
+      "oneLine": "以玉米須晾乾炒制沖泡的無咖啡因夏季飲品，有煮玉米水般的谷物香與清淡甜味，收尾乾淨。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煮後更香。",
-      "origin": "韓國全境，用曬乾炒制的玉米須。",
+      "origin": "在韓國各地作為玉米栽培的副產物使用，中國亦以「玉米須」之名有藥材記錄。",
       "process": "玉米須曬乾炒後衝泡。",
       "story": "韓國原本喝煮玉米的水，後來整理成玉米須茶。",
-      "flavor": "谷香、微甜，收尾乾淨。",
+      "flavor": "先呈谷物香與清淡甜味，收尾乾淨。湯色淡黃。",
       "pairing": "焦香的穀物香氣與乾淨的收尾，與海苔飯捲、拌飯等日常餐食廣泛相配。夏天冷飲時，配辛辣食物也輕鬆。配香氣細緻的甜點時，焦香可能喧賓奪主，建議分開享用。",
-      "brewTip": "五分鐘以上，冷泡亦香。",
-      "keep": "密封乾燥。",
+      "brewTip": "以95度左右熱水泡5分鐘或小火煮。炒制者焦香更顯，僅晾乾者青草香更清晰。",
+      "keep": "密封置於乾燥處。細須吸潮快、易生霉，開封後宜盡快飲用。",
       "keywords": "玉米須茶 韓國 夏季"
     },
     "originCountryCode": "kr"
@@ -38465,84 +38465,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "감초 뿌리를 말려 달인 차로, 설탕 없이도 단맛이 또렷합니다.",
-        "한방 처방에 두루 쓰여 온 재료로, 가정에서는 달여 차로 마셨습니다."
+        "뿌리와 뿌리줄기를 캐어 말린 뒤 얇게 썰어 달입니다. 단맛 성분이 물에 잘 우러나므로 적은 양으로도 맛이 또렷해지며, 다른 약재의 쓴맛을 조율하는 역할도 합니다.",
+        "감초는 동아시아 본초서에서 수많은 처방에 들어가는 재료로 기록돼 왔고, 서양에서도 과자와 음료의 감미료로 오래 쓰였습니다. 단맛의 재료로서 동서양을 오간 이력이 있습니다."
       ],
       "en": [
-        "Dried licorice root decocted — distinctly sweet with no sugar added.",
-        "A staple of herbal prescriptions, also decocted at home as a tea."
+        "Roots and rhizomes are dug, dried, sliced thin and simmered. The sweet compounds extract readily, so even a small amount tastes clear, and it also tempers the bitterness of other medicinal materials.",
+        "Licorice is recorded in East Asian materia medica as an ingredient in countless prescriptions, and in the West it long served as a sweetener for confectionery and drinks. As a sweet material it travelled between East and West."
       ],
       "zh-CN": [
-        "甘草根晒干煎煮，不加糖也有明显的甜味。",
-        "是中药方剂里常见的药材，家里也煎来当茶喝。"
+        "挖取根与根茎晾干后切薄片煎煮。甜味成分易溶于水，少量即滋味鲜明，亦能调和他药的苦味。",
+        "甘草在东亚本草中是众多方剂的组成药材，在西方亦长期作糖果与饮料的甜味剂。作为甜味原料，它往来于东西方之间。"
       ],
       "zh-TW": [
-        "甘草根曬乾煎煮，不加糖也有明顯的甜味。",
-        "是中藥方劑裡常見的藥材，家裡也煎來當茶喝。"
+        "挖取根與根莖晾乾後切薄片煎煮。甜味成分易溶於水，少量即滋味鮮明，亦能調和他藥的苦味。",
+        "甘草在東亞本草中是衆多方劑的組成藥材，在西方亦長期作糖果與飲料的甜味劑。作為甜味原料，它往來於東西方之間。"
       ]
     },
     "ko": {
       "name": "감초",
-      "oneLine": "한방에 두루 쓰인 감초 뿌리를 달여 설탕 없이도 단맛이 또렷한 차 — 자연 단맛과 은은한 흙 향이 부드럽게 남습니다.",
+      "oneLine": "감초 뿌리와 뿌리줄기를 달여 설탕 없이도 단맛이 또렷한 카페인 없는 음료로, 자연 단맛과 은은한 흙 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회 (달임)",
       "steepBasis": "100도에서 10분 달입니다. 단맛이 강해 양을 조금 줄여도 됩니다.",
-      "origin": "중국 신강·내몽골 일대가 세계적으로 유명한 감초 산지입니다. 감초의 뿌리와 뿌리줄기를 말려 씁니다.",
+      "origin": "중국 신강·내몽골 일대가 세계적으로 이름난 감초 산지이며, 건조한 초원과 사막 가장자리에서 자랍니다. 종은 주로 Glycyrrhiza uralensis입니다.",
       "process": "말린 감초를 물에 넣고 달여 우립니다.",
       "story": "한방에서 오래 써 온 재료로, 가정에서는 달여서 차처럼 마셨습니다.",
-      "flavor": "또렷한 자연 단맛과 은은한 흙 향, 부드러운 뒷맛.",
+      "flavor": "또렷한 자연 단맛이 먼저 오르고 은은한 흙 향과 부드러운 뒷맛이 이어집니다. 단맛이 오래 남는 것이 특징입니다.",
       "pairing": "또렷한 자연 단맛이 고삼차처럼 쓴 차와 번갈아 마실 때 입안을 부드럽게 달래 줍니다. 식후에 한 잔 마시면 단 디저트 없이도 단맛이 채워집니다. 단맛 나는 간식과 함께하면 단맛이 겹쳐 물릴 수 있습니다.",
-      "brewTip": "단맛이 강하니 처음에는 적게 넣고 맞추세요.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "얇게 썬 감초를 95도 안팎의 물에 5분 우리거나 약하게 달이십시오. 양이 많으면 단맛이 과해지므로 적은 양부터 시작하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 습기를 먹으면 곰팡이가 생길 수 있고, 단 향이 다른 식품에 옮을 수 있어 따로 보관하십시오.",
       "keywords": "감초차 감초뿌리 단맛 약재차"
     },
     "en": {
       "name": "Licorice Root Tea",
-      "oneLine": "Licorice root, a staple of herbal prescriptions, decocted at home — distinctly sweet with no sugar, its natural sweetness and faint earthiness finishing soft.",
+      "oneLine": "Licorice root and rhizome simmered into a caffeine-free drink whose sweetness is clear without sugar, with natural sweetness and a faint earthy note.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 decoction",
       "steepBasis": "Simmer 10 minutes at 100 °C; it is sweet, so a little goes far.",
-      "origin": "Xinjiang and Inner Mongolia in China are the world-famous licorice origins; the dried root and rhizome are used.",
+      "origin": "Xinjiang and Inner Mongolia in China are world-renowned licorice origins, where it grows in dry grassland and desert margins. The species is mainly Glycyrrhiza uralensis.",
       "process": "Dried licorice simmered in water and strained.",
       "story": "Long used in herbal medicine, and decocted at home as an everyday tea.",
-      "flavor": "Clear natural sweetness, a faint earthy note, soft finish.",
+      "flavor": "Clear natural sweetness comes first, followed by a faint earthy note and a soft finish. The sweetness lingers long.",
       "pairing": "Its clear natural sweetness soothes the palate when alternated with a bitter tea like sophora root tea. A cup after a meal satisfies the sweet tooth without dessert. Paired with sweet snacks, the sweetness overlaps and can cloy.",
-      "brewTip": "Start with less than you think — the sweetness builds.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Steep sliced licorice 5 minutes near 95 °C or simmer gently. Too much makes the sweetness excessive, so start with a small amount.",
+      "keep": "Keep sealed, cool and dry. Moisture can bring mould, and the sweet scent can transfer to other foods, so store it separately.",
       "keywords": "licorice root tea gamcho sweet herbal"
     },
     "zh-CN": {
       "name": "甘草茶",
-      "oneLine": "煎煮广泛用于中药处方的甘草根，不加糖也甜味分明——天然甘甜与淡淡土香柔和留存。",
+      "oneLine": "以甘草根与根茎煎煮的无咖啡因饮品，无糖亦甜味鲜明，有自然甜味与淡淡土香，收尾柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
       "steepBasis": "100度煎10分钟。甜味浓，用量可略减。",
-      "origin": "中国新疆、内蒙古一带是世界著名的甘草产地，使用干燥的根和根茎。",
+      "origin": "中国新疆、内蒙古一带是世界著名的甘草产地，生长于干燥草原与沙漠边缘。物种主要为 Glycyrrhiza uralensis。",
       "process": "干甘草入水煎煮后饮用。",
       "story": "是韩方里久用的药材，家里也煎来当茶。",
-      "flavor": "自然甜味明显，带淡淡土香，收尾柔和。",
+      "flavor": "先呈鲜明的自然甜味，其后淡淡土香与柔和收尾。甜味绵长是其特征。",
       "pairing": "清亮的天然甘甜与苦参茶等苦味茶交替饮用时，能安抚味觉。饭后一杯，不用甜点也能满足想吃甜的念头。与甜味小吃搭配时，甜味叠加可能腻人。",
-      "brewTip": "甜味强，初次少放一些再调整。",
-      "keep": "密封干燥。",
+      "brewTip": "甘草切片以95度左右热水泡5分钟或小火煎。量多则甜味过甚，宜从少量开始。",
+      "keep": "密封置于阴凉干燥处。受潮可能生霉，甜香亦会串味，宜单独存放。",
       "keywords": "甘草茶 甘草根 甜味 药材茶"
     },
     "zh-TW": {
       "name": "甘草茶",
-      "oneLine": "煎煮廣泛用於中藥處方的甘草根，不加糖也甜味分明——天然甘甜與淡淡土香柔和留存。",
+      "oneLine": "以甘草根與根莖煎煮的無咖啡因飲品，無糖亦甜味鮮明，有自然甜味與淡淡土香，收尾柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
       "steepBasis": "100度煎10分鐘。甜味濃，用量可略減。",
-      "origin": "中國新疆、內蒙古一帶是世界著名的甘草產地，使用乾燥的根和根莖。",
+      "origin": "中國新疆、內蒙古一帶是世界著名的甘草產地，生長於乾燥草原與沙漠邊緣。物種主要為 Glycyrrhiza uralensis。",
       "process": "乾甘草入水煎煮後飲用。",
       "story": "是韓方裡久用的藥材，家裡也煎來當茶。",
-      "flavor": "自然甜味明顯，帶淡淡土香，收尾柔和。",
+      "flavor": "先呈鮮明的自然甜味，其後淡淡土香與柔和收尾。甜味綿長是其特徵。",
       "pairing": "清澈的天然甜味，與苦參茶等苦味茶交替飲用時，能安撫味蕾。餐後一杯，不吃甜點也能滿足想吃甜的嘴。與甜點心同配時，甜味重疊可能膩口。",
-      "brewTip": "甜味強，初次少放一些再調整。",
-      "keep": "密封乾燥。",
+      "brewTip": "甘草切片以95度左右熱水泡5分鐘或小火煎。量多則甜味過甚，宜從少量開始。",
+      "keep": "密封置於陰涼乾燥處。受潮可能生霉，甜香亦會串味，宜單獨存放。",
       "keywords": "甘草茶 甘草根 甜味 藥材茶"
     },
     "originCountryCode": "kr"
@@ -38581,84 +38581,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "더덕 뿌리를 말려 달인 차로, 도라지와 비슷한 쌉쌀한 향이 납니다.",
-        "산에서 나는 뿌리 나물인 더덕을 말려 두었다 달여 마셨습니다."
+        "가을에 캔 뿌리를 씻어 말린 뒤 달여 마십니다. 껍질을 벗기는 정도와 말리는 방식이 쓴맛과 단맛의 균형을 정합니다.",
+        "더덕은 산에서 캐는 뿌리나물로 한국의 식문화에 깊이 자리 잡았고, 구이와 무침 같은 음식과 함께 차로 달여 마시는 풍습도 이어졌습니다."
       ],
       "en": [
-        "Dried deodeok root decocted — a bittersweet aroma akin to balloon-flower root.",
-        "The mountain root vegetable, dried and kept for decocting."
+        "Roots dug in autumn are washed, dried, then simmered. How much peel is removed and how it is dried set the balance of bitterness and sweetness.",
+        "Deodeok is deeply rooted in Korean food culture as a gathered mountain root, and simmering it as tea continued alongside dishes such as grilled and seasoned preparations."
       ],
       "zh-CN": [
-        "沙参根晒干煎煮，带与桔梗相近的微苦香气。",
-        "把山里的根菜沙参晒干存着、煎来喝的茶。"
+        "秋季挖根洗净晾干后煎煮。去皮程度与干燥方式决定苦甜平衡。",
+        "沙参作为山野根菜深植于韩国饮食文化，在烤制、凉拌等菜肴之外，煎茶而饮的习俗亦延续至今。"
       ],
       "zh-TW": [
-        "沙參根曬乾煎煮，帶與桔梗相近的微苦香氣。",
-        "把山裡的根菜沙參曬乾存著、煎來喝的茶。"
+        "秋季挖根洗淨晾乾後煎煮。去皮程度與乾燥方式決定苦甜平衡。",
+        "沙參作為山野根菜深植於韓國飲食文化，在烤制、涼拌等菜餚之外，煎茶而飲的習俗亦延續至今。"
       ]
     },
     "ko": {
       "name": "더덕",
-      "oneLine": "산에서 나는 뿌리나물 더덕을 말려 두었다 달인 차 — 도라지 닮은 쌉쌀한 향에 구수한 단맛과 따뜻한 바디가 겹칩니다.",
+      "oneLine": "산에서 나는 뿌리나물 더덕을 말려 달인 카페인 없는 음료로, 도라지를 닮은 쌉쌀한 향에 구수한 단맛과 따뜻한 바디가 겹칩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회 (달임)",
       "steepBasis": "100도에서 10분 달입니다. 오래 달이면 쌉쌀함이 진해집니다.",
-      "origin": "한국 전역의 산지. 더덕의 뿌리를 말려 씁니다.",
+      "origin": "한국 전역의 산지에서 나며 강원 횡성 등이 재배지로 이름이 높습니다. 더덕(Codonopsis lanceolata)의 뿌리를 말려 씁니다.",
       "process": "말린 더덕 뿌리를 물에 넣고 달여 우립니다.",
       "story": "산나물인 더덕을 말려 두었다가 달여 마시던 민간 차입니다.",
-      "flavor": "쌉쌀한 뿌리 향과 구수한 단맛, 따뜻한 바디.",
+      "flavor": "쌉쌀한 뿌리 향이 먼저 오르고 구수한 단맛과 따뜻한 바디가 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "쌉쌀한 뿌리 향과 구수한 단맛이 더덕구이 같은 식사와 결이 맞고, 식후 한 잔으로도 좋습니다. 대추와 함께 달이면 쓴맛이 부드러워집니다. 단맛이 강한 디저트와는 쌉쌀함이 겹칠 수 있습니다.",
-      "brewTip": "대추를 넣으면 쌉쌀함이 부드러워집니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "말린 더덕을 95도 안팎의 물에 5분 우리거나 약하게 달이십시오. 오래 달이면 쓴맛이 강해지므로 시간을 조절하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 뿌리는 습기를 먹으면 곰팡이가 생길 수 있어 여름에는 냉장 보관하십시오.",
       "keywords": "더덕차 사삼 뿌리차 산나물"
     },
     "en": {
       "name": "Deodeok Root Tea",
-      "oneLine": "Mountain deodeok root, dried and kept for decocting — a bittersweet aroma like balloon-flower root, layered with toasty sweetness and a warm body.",
+      "oneLine": "Deodeok, a mountain root vegetable, dried and simmered caffeine-free, with bellflower-like bitter fragrance, savoury sweetness and a warm body.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 decoction",
       "steepBasis": "Simmer 10 minutes at 100 °C; longer simmering deepens the bitterness.",
-      "origin": "Mountain areas across Korea; dried deodeok root.",
+      "origin": "Found in mountains across Korea, with Hoengseong in Gangwon a noted growing district. The root of Codonopsis lanceolata is dried for use.",
       "process": "Dried root simmered in water and strained.",
       "story": "The mountain green deodeok, dried and kept for decocting as tea.",
-      "flavor": "Bittersweet root aroma, toasty sweetness, warm body.",
+      "flavor": "Bitter root fragrance comes first, followed by savoury sweetness and a warm body. The liquor is pale brown.",
       "pairing": "Its bittersweet root aroma and toasty sweetness match meals like grilled deodeok, and it works as an after-meal cup too. Decocted with jujube, the bitterness softens. With very sweet desserts, the bitterness can clash.",
-      "brewTip": "Jujube softens the bittersweet edge.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Steep dried deodeok 5 minutes near 95 °C or simmer gently. Long simmering strengthens bitterness, so control the time.",
+      "keep": "Keep sealed, cool and dry. Dried root can mould if it absorbs moisture, so refrigerate in summer.",
       "keywords": "deodeok root tea codonopsis Korea root"
     },
     "zh-CN": {
       "name": "沙参茶",
-      "oneLine": "把山中根菜沙参晒干留存煎煮的茶——近似桔梗的微苦香气，叠加焦香甜味与温暖醇厚感。",
+      "oneLine": "以山野根菜沙参（更德）晾干煎煮的无咖啡因饮品，有桔梗般的苦香、醇和甜味与温暖醇厚度。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
       "steepBasis": "100度煎10分钟。久煎苦味更重。",
-      "origin": "韩国各地山区，用晒干的沙参根。",
+      "origin": "产于韩国各地山区，江原横城等为著名栽培地。使用 Codonopsis lanceolata 的根晾干。",
       "process": "干沙参根入水煎煮后饮用。",
       "story": "把山野菜沙参晒干存着、煎来喝的民间茶。",
-      "flavor": "微苦的根香与焦甜，口感温暖。",
+      "flavor": "先呈苦香根气，其后醇和甜味与温暖醇厚度。汤色淡褐。",
       "pairing": "苦甜的根茎香气与烘焙甘甜与烤沙参等餐食相合，也可作饭后一杯。与红枣一起煎煮，苦味柔和。配非常甜的甜点时，苦味可能相冲。",
-      "brewTip": "加大枣能柔和苦味。",
-      "keep": "密封干燥。",
+      "brewTip": "干沙参以95度左右热水泡5分钟或小火煎。久煎苦味增强，宜控制时间。",
+      "keep": "密封置于阴凉干燥处。干根受潮可能生霉，夏季宜冷藏。",
       "keywords": "沙参茶 根茶 山野菜"
     },
     "zh-TW": {
       "name": "沙參茶",
-      "oneLine": "把山中根菜沙參曬乾留存煎煮的茶——近似桔梗的微苦香氣，疊加焦香甜味與溫暖醇厚感。",
+      "oneLine": "以山野根菜沙參（更德）晾乾煎煮的無咖啡因飲品，有桔梗般的苦香、醇和甜味與溫暖醇厚度。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
       "steepBasis": "100度煎10分鐘。久煎苦味更重。",
-      "origin": "韓國各地山區，用曬乾的沙參根。",
+      "origin": "產於韓國各地山區，江原橫城等為著名栽培地。使用 Codonopsis lanceolata 的根晾乾。",
       "process": "乾沙參根入水煎煮後飲用。",
       "story": "把山野菜沙參曬乾存著、煎來喝的民間茶。",
-      "flavor": "微苦的根香與焦甜，口感溫暖。",
+      "flavor": "先呈苦香根氣，其後醇和甜味與溫暖醇厚度。湯色淡褐。",
       "pairing": "苦甜的根部香氣與焦香甜味，與烤沙參等餐食相合，也適合作為餐後一杯。與大棗一起煎煮，苦味變柔和。配很甜的甜點時，苦味可能相衝。",
-      "brewTip": "加大棗能柔和苦味。",
-      "keep": "密封乾燥。",
+      "brewTip": "乾沙參以95度左右熱水泡5分鐘或小火煎。久煎苦味增強，宜控制時間。",
+      "keep": "密封置於陰涼乾燥處。乾根受潮可能生霉，夏季宜冷藏。",
       "keywords": "沙參茶 根茶 山野菜"
     },
     "originCountryCode": "kr"
@@ -38696,84 +38696,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "돼지감자를 얇게 썰어 말리고 덖어 우린 차입니다.",
-        "덖을수록 구수해져 물처럼 마시기 좋습니다."
+        "가을에 캔 덩이줄기를 씻어 얇게 썰고 말린 뒤 덖어 구수한 향을 냅니다. 덖음의 정도가 고소함과 쓴맛의 균형을 정합니다.",
+        "돼지감자는 아메리카 원산 작물로 한국에 들어와 텃밭 작물로 퍼졌고, 말려 덖은 차는 근대 이후 일상 음료로 자리 잡았습니다."
       ],
       "en": [
-        "Jerusalem artichoke sliced, dried, roasted and steeped.",
-        "The deeper the roast, the toastier — easy to drink like water."
+        "Tubers dug in autumn are washed, sliced thin, dried, then roasted for savoury aroma. Roast level sets the balance of toastiness and bitterness.",
+        "Jerusalem artichoke is an American crop that reached Korea and spread as a kitchen-garden plant; the dried, roasted tea settled as an everyday drink in modern times."
       ],
       "zh-CN": [
-        "菊芋切薄晒干炒制后冲泡。",
-        "炒得越深越香，当水喝也顺口。"
+        "秋季挖取块茎洗净切薄片晾干后炒制，增添醇和香气。炒制程度决定焦香与苦味的平衡。",
+        "菊芋是美洲作物，传入韩国后作为庭院作物流传，干炒为茶在近代成为日常饮品。"
       ],
       "zh-TW": [
-        "菊芋切薄曬乾炒製後沖泡。",
-        "炒得越深越香，當水喝也順口。"
+        "秋季挖取塊莖洗淨切薄片晾乾後炒制，增添醇和香氣。炒制程度決定焦香與苦味的平衡。",
+        "菊芋是美洲作物，傳入韓國後作為庭院作物流傳，乾炒為茶在近代成為日常飲品。"
       ]
     },
     "ko": {
       "name": "돼지감자",
-      "oneLine": "덖을수록 구수해 물처럼 마시기 좋은 가을 뿌리차 — 말리고 덖은 돼지감자에서 구수한 향과 옅은 단맛이 남습니다.",
+      "oneLine": "돼지감자를 얇게 썰어 말리고 덖어 우린 카페인 없는 뿌리 음료로, 구수한 덖은 향과 옅은 단맛이 깔끔하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분씩 두 번. 끓이면 구수함이 진해집니다.",
-      "origin": "한국 전역. 가을에 캔 돼지감자를 얇게 썰어 말려 씁니다.",
+      "origin": "북아메리카가 원산이며 한국 전역에서 재배합니다. 가을에 캔 덩이줄기를 얇게 썰어 말려 씁니다.",
       "process": "감자를 얇게 썰어 말린 뒤 덖어 뜨거운 물에 우립니다.",
       "story": "돼지감자는 '뚱딴지'라고도 불리며, 덖어 차로 마시는 집이 늘고 있습니다.",
-      "flavor": "구수한 덖은 향과 옅은 단맛, 깔끔한 뒷맛.",
+      "flavor": "덖은 뿌리의 구수한 향이 먼저 오르고 옅은 단맛과 깔끔한 뒷맛이 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "구수한 덖은 향과 깔끔한 뒷맛이 밥 위주의 식사와 잘 어울리고, 식후 한 잔으로도 부담이 없습니다. 고구마 같은 구운 간식과도 결이 맞습니다. 향이 섬세한 디저트와는 구수함이 앞설 수 있습니다.",
-      "brewTip": "5분 이상. 끓이면 구수함이 진해집니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "95도 안팎의 물에 5분 우리거나 약하게 끓이십시오. 덖음이 진하면 고소함이 강해지고 쓴맛도 함께 오릅니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 말린 조각은 습기를 먹으면 곰팡이가 생기기 쉬우므로 개봉 후에는 빨리 드십시오.",
       "keywords": "돼지감자차 뚱딴지 구수한차"
     },
     "en": {
       "name": "Jerusalem Artichoke Tea",
-      "oneLine": "An autumn tuber tea that grows toastier the deeper it roasts, easy to drink like water — sliced, dried and roasted, it leaves a toasty scent, light sweetness and a clean finish.",
+      "oneLine": "Jerusalem artichoke sliced thin, dried and roasted, brewed caffeine-free with savoury roasted aroma, mild sweetness and a clean finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C, five minutes each, twice; boiling makes it rounder.",
-      "origin": "Across Korea; autumn tubers sliced thin and dried.",
+      "origin": "Native to North America and grown across Korea. Tubers dug in autumn are sliced thin and dried for use.",
       "process": "Tubers sliced, dried, roasted, then steeped in hot water.",
       "story": "Nicknamed ttungttanji in Korea, it is increasingly roasted for tea at home.",
-      "flavor": "Toasty roasted scent, light sweetness, a clean finish.",
+      "flavor": "Savoury roasted-root aroma comes first, followed by mild sweetness and a clean finish. The liquor is pale brown.",
       "pairing": "Its toasty roasted scent and clean finish pair well with rice-based meals, and a cup after eating is never a burden. It also matches roasted snacks like sweet potato. With delicately scented desserts, its toastiness can take over.",
-      "brewTip": "Five minutes or more; boiling deepens the toastiness.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Steep 5 minutes near 95 °C or simmer gently. A deeper roast strengthens toastiness and bitterness together.",
+      "keep": "Keep sealed and dry. Dried slices mould readily if they absorb moisture, so use them soon after opening.",
       "keywords": "Jerusalem artichoke tea dwaeji-gamja Korea"
     },
     "zh-CN": {
       "name": "菊芋茶",
-      "oneLine": "越炒越香、可像水一样饮用的秋日根茶——切薄晒干炒制的菊芋，留下焦香、淡淡甜味与干净余韵。",
+      "oneLine": "以菊芋切薄片晾干炒制冲泡的无咖啡因根茎饮品，有醇和炒香、清淡甜味与干净收尾。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，共两泡。煮更香。",
-      "origin": "韩国各地，秋天挖的菊芋切薄晒干。",
+      "origin": "原产北美洲，韩国各地均有栽培。秋季挖取块茎切薄片晾干使用。",
       "process": "切薄晒干炒制后用热水冲泡。",
       "story": "菊芋在韩国俗称“뚱딴지”，炒来泡茶的家庭越来越多。",
-      "flavor": "焙香与淡淡甜味，余味干净。",
+      "flavor": "先呈炒根的醇和香气，其后清淡甜味与干净收尾。汤色淡褐。",
       "pairing": "烘焙香与清爽收尾与米饭类餐食很搭配，饭后一杯毫无负担。也配烤红薯等烤制小吃。配香气精致的甜点时，它的烘焙香可能占据主导。",
-      "brewTip": "泡五分钟以上，煮更香。",
-      "keep": "密封阴凉干燥。",
+      "brewTip": "以95度左右热水泡5分钟或小火煮。炒得越深，焦香与苦味越强。",
+      "keep": "密封置于干燥处。干片受潮易生霉，开封后宜尽快饮用。",
       "keywords": "菊芋茶 猪甘薯 韩国"
     },
     "zh-TW": {
       "name": "菊芋茶",
-      "oneLine": "越炒越香、可像水一樣飲用的秋日根茶——切薄曬乾炒製的菊芋，留下焦香、淡淡甜味與乾淨餘韻。",
+      "oneLine": "以菊芋切薄片晾乾炒制沖泡的無咖啡因根莖飲品，有醇和炒香、清淡甜味與乾淨收尾。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，共兩泡。煮更香。",
-      "origin": "韓國各地，秋天挖的菊芋切薄曬乾。",
+      "origin": "原產北美洲，韓國各地均有栽培。秋季挖取塊莖切薄片晾乾使用。",
       "process": "切薄曬乾炒製後用熱水沖泡。",
       "story": "菊芋在韓國俗稱「뚱딴지」，炒來泡茶的家庭越來越多。",
-      "flavor": "焙香與淡淡甜味，餘味乾淨。",
+      "flavor": "先呈炒根的醇和香氣，其後清淡甜味與乾淨收尾。湯色淡褐。",
       "pairing": "焦香的烘烤香氣與乾淨收尾，與米飯類餐食很搭，餐後一杯也毫不負擔。也適合烤地瓜等烘烤點心。配香氣細緻的甜點時，焦香可能喧賓奪主。",
-      "brewTip": "泡五分鐘以上，煮更香。",
-      "keep": "密封陰涼乾燥。",
+      "brewTip": "以95度左右熱水泡5分鐘或小火煮。炒得越深，焦香與苦味越強。",
+      "keep": "密封置於乾燥處。乾片受潮易生霉，開封後宜盡快飲用。",
       "keywords": "菊芋茶 豬甘薯 韓國"
     },
     "originCountryCode": "kr"
@@ -38809,84 +38809,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "두충나무 껍질을 잘게 잘라 달인 약차입니다.",
-        "껍질을 벗기면 고무 같은 실이 엉기는 것이 두충의 특징입니다."
+        "껍질을 벗겨 말린 뒤 잘게 잘라 물에 달입니다. 껍질을 찢으면 고무 같은 실이 엉기는 것이 두충의 특징이며, 달이는 시간이 맛의 진함을 정합니다.",
+        "두충은 동아시아 본초서에 오래 기록된 약재로, 껍질의 실 같은 성질이 이름과 이야기의 소재가 돼 왔습니다. 차로 달여 마시는 방식은 약재 사용의 연장선에 있습니다."
       ],
       "en": [
-        "Eucommia bark cut small and simmered.",
-        "Peeled bark stretches into rubbery threads — the tree’s signature."
+        "Bark is stripped, dried, cut small and simmered in water. The rubber-like threads that appear when the bark is torn are eucommia's hallmark, and simmering time sets the strength of taste.",
+        "Eucommia is a medicinal material long recorded in East Asian materia medica, and the thread-like quality of its bark has furnished names and stories. Simmering it as tea lies on the extension of medicinal use."
       ],
       "zh-CN": [
-        "杜仲树皮切小煮成的药茶。",
-        "剥皮时拉出胶丝，是杜仲的特点。"
+        "剥取树皮晾干后切碎煎煮。撕开树皮时出现的橡胶状丝是杜仲的特征，煎煮时间决定滋味浓淡。",
+        "杜仲是东亚本草久载的药材，树皮的丝状性质成为名称与故事的素材。煎茶而饮是药材用途的延伸。"
       ],
       "zh-TW": [
-        "杜仲樹皮切小煮成的藥茶。",
-        "剝皮時拉出膠絲，是杜仲的特點。"
+        "剝取樹皮晾乾後切碎煎煮。撕開樹皮時出現的橡膠狀絲是杜仲的特徵，煎煮時間決定滋味濃淡。",
+        "杜仲是東亞本草久載的藥材，樹皮的絲狀性質成為名稱與故事的素材。煎茶而飲是藥材用途的延伸。"
       ]
     },
     "ko": {
       "name": "두충",
-      "oneLine": "껍질을 벗기면 고무 같은 실이 엉기는 두충나무의 약차 — 달인 껍질에서 쌉싸름하고 묵직한 맛과 나무 향이 납니다.",
+      "oneLine": "두충나무 껍질을 잘게 잘라 달인 카페인 없는 약차로, 쌉싸름하고 묵직한 맛과 은은한 나무 향이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회",
       "steepBasis": "끓는 물에 20분쯤 달입니다.",
-      "origin": "중국이 원산이자 대표 산지인 두충나무의 껍질을 벗겨 말려 씁니다. 한국에서도 재배합니다.",
+      "origin": "중국이 원산이자 대표 산지이며 한국에서도 재배합니다. 두충(Eucommia ulmoides)의 껍질을 벗겨 말려 씁니다.",
       "process": "껍질을 잘게 잘라 물에 넣고 20분쯤 달입니다.",
       "story": "두충은 오래전부터 한방에서 써 온 약재로, 차로 달여 마셔 왔습니다.",
-      "flavor": "쌉싸름하고 묵직한 맛, 은은한 나무 향.",
+      "flavor": "쌉싸름하고 묵직한 맛이 먼저 오르고 은은한 나무 향이 이어집니다. 수색은 갈색을 띱니다.",
       "pairing": "쌉싸름하고 묵직한 맛이 보쌈·족발 같은 기름진 음식을 먹은 뒤 입안을 정리해 줍니다. 은은한 나무 향이 진한 음식과도 밀리지 않습니다. 단맛 없는 가벼운 간식만 곁들이면 쓴맛이 도드라질 수 있습니다.",
-      "brewTip": "약불에 충분히 달여야 맛이 우러납니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "잘게 자른 껍질을 95도 안팎의 물에 10분 달이십시오. 껍질이 단단해 우리는 것만으로는 맛이 충분히 나지 않습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 껍질은 습기를 먹으면 곰팡이가 생길 수 있어 여름에는 냉장 보관하십시오.",
       "keywords": "두충차 두충나무 껍질 약차"
     },
     "en": {
       "name": "Eucommia Bark Tea",
-      "oneLine": "Tea of the eucommia tree, whose peeled bark stretches into rubbery threads — cut and simmered, it tastes bitter-edged and weighty, with a quiet woody scent.",
+      "oneLine": "Eucommia bark cut small and simmered as a caffeine-free medicinal tea, with bitter, weighty taste and a faint woody aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 infusion",
       "steepBasis": "Simmer about twenty minutes in boiling water.",
-      "origin": "China is the native and representative origin of eucommia; the bark is stripped and dried. It is also grown in Korea.",
+      "origin": "China is both origin and representative source, and Korea cultivates it too. The bark of Eucommia ulmoides is stripped and dried for use.",
       "process": "Bark cut small and simmered in water for about twenty minutes.",
       "story": "Eucommia has long been used in herbal medicine and simmered as a tea.",
-      "flavor": "Bitter-edged, weighty, with a quiet woody scent.",
+      "flavor": "Bitter, weighty taste comes first, followed by a faint woody aroma. The liquor is brown.",
       "pairing": "Its bitter-edged, weighty taste tidies the palate after rich food like boiled pork and braised pig's trotters. The quiet woody scent holds its own against strong dishes. Paired only with light, unsweetened snacks, the bitterness can stand out.",
-      "brewTip": "Simmer long enough on low heat for the flavor to come out.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Simmer the cut bark about 10 minutes near 95 °C. The bark is hard, so steeping alone does not draw out enough flavour.",
+      "keep": "Keep sealed, cool and dry. Dried bark can mould if it absorbs moisture, so refrigerate in summer.",
       "keywords": "eucommia bark tea duzhong herbal"
     },
     "zh-CN": {
       "name": "杜仲茶",
-      "oneLine": "剥皮时会拉出橡胶般丝线的杜仲树药茶——切碎煎煮的树皮，带微苦厚重之味与淡淡木香。",
+      "oneLine": "以杜仲树皮切碎煎煮的无咖啡因药茶，苦味醇厚，带淡淡木香。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1泡",
       "steepBasis": "沸水煮20分钟左右。",
-      "origin": "杜仲原产于中国，也是其代表产地，剥取树皮晒干使用，韩国也有栽培。",
+      "origin": "中国是原产地亦为代表产地，韩国亦有栽培。剥取杜仲（Eucommia ulmoides）树皮晾干使用。",
       "process": "树皮切小，加水煮20分钟左右。",
       "story": "杜仲自古用于中药，也煮来当茶喝。",
-      "flavor": "微苦厚重，带淡淡木香。",
+      "flavor": "先呈醇厚苦味，其后淡淡木香。汤色呈褐色。",
       "pairing": "带苦边、有分量的味道能在白切猪肉、红烧猪蹄等丰盛食物之后收拾味觉。安静的木质香气在浓重菜肴旁不落下风。只配清淡无糖的小吃时，苦味可能显得突出。",
-      "brewTip": "小火煮够时间味道才出得来。",
-      "keep": "密封阴凉干燥。",
+      "brewTip": "碎树皮以95度左右热水煎约10分钟。树皮坚硬，仅冲泡难以出味。",
+      "keep": "密封置于阴凉干燥处。干树皮受潮可能生霉，夏季宜冷藏。",
       "keywords": "杜仲茶 树皮 药茶"
     },
     "zh-TW": {
       "name": "杜仲茶",
-      "oneLine": "剝皮時會拉出橡膠般絲線的杜仲樹藥茶——切碎煎煮的樹皮，帶微苦厚重之味與淡淡木香。",
+      "oneLine": "以杜仲樹皮切碎煎煮的無咖啡因藥茶，苦味醇厚，帶淡淡木香。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配5公克",
       "rounds": "1泡",
       "steepBasis": "沸水煮20分鐘左右。",
-      "origin": "杜仲原產於中國，也是其代表產地，剝取樹皮曬乾使用，韓國也有栽培。",
+      "origin": "中國是原產地亦為代表產地，韓國亦有栽培。剝取杜仲（Eucommia ulmoides）樹皮晾乾使用。",
       "process": "樹皮切小，加水煮20分鐘左右。",
       "story": "杜仲自古用於中藥，也煮來當茶喝。",
-      "flavor": "微苦厚重，帶淡淡木香。",
+      "flavor": "先呈醇厚苦味，其後淡淡木香。湯色呈褐色。",
       "pairing": "帶苦邊、厚重的滋味，能在水煮豬肉、滷豬腳等豐盛食物後收拾味蕾。安靜的木質香氣在強味料理面前也站得住。只配清淡無糖的點心時，苦味可能顯得突出。",
-      "brewTip": "小火煮夠時間味道才出得來。",
-      "keep": "密封陰涼乾燥。",
+      "brewTip": "碎樹皮以95度左右熱水煎約10分鐘。樹皮堅硬，僅沖泡難以出味。",
+      "keep": "密封置於陰涼乾燥處。乾樹皮受潮可能生霉，夏季宜冷藏。",
       "keywords": "杜仲茶 樹皮 藥茶"
     },
     "originCountryCode": "kr"
@@ -38923,84 +38923,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "청매를 설탕에 재어 만든 매실청을 물에 타 마시는 차입니다.",
-        "여름에는 찬물에 타 시원하게 마십니다."
+        "초여름 청매를 씻어 물기를 말리고 설탕과 켜켜이 재어 청을 만든 뒤, 숙성시켜 물에 타서 마십니다. 매실과 설탕의 비율과 숙성 기간이 신맛과 단맛의 균형을 정합니다.",
+        "매실은 한국과 중국, 일본에서 오래 재배돼 온 열매로, 청으로 만들어 음료로 마시는 풍습은 한국의 가정 문화에 깊이 자리 잡았습니다."
       ],
       "en": [
-        "Green-plum cheong stirred into water.",
-        "In summer, stirred into cold water and drunk chilled."
+        "Early-summer green plums are washed, dried of surface water, layered with sugar to make cheong, matured, then dissolved in water. The plum-to-sugar ratio and maturation period set the balance of acidity and sweetness.",
+        "The plum has long been grown in Korea, China and Japan, and making cheong to drink is deeply rooted in Korean home culture."
       ],
       "zh-CN": [
-        "青梅糖腌成的梅青兑水喝的茶。",
-        "夏天兑凉水冰凉着喝。"
+        "初夏青梅洗净晾干表面水分，与糖层层腌制成酱，熟成后冲水饮用。梅糖比例与熟成期决定酸甜平衡。",
+        "梅子在韩国、中国、日本栽培已久，制酱冲饮的习俗深植于韩国家庭文化。"
       ],
       "zh-TW": [
-        "青梅糖醃成的梅青兌水喝的茶。",
-        "夏天兌涼水冰涼著喝。"
+        "初夏青梅洗淨晾乾表面水分，與糖層層醃制成醬，熟成後沖水飲用。梅糖比例與熟成期決定酸甜平衡。",
+        "梅子在韓國、中國、日本栽培已久，制醬沖飲的習俗深植於韓國家庭文化。"
       ]
     },
     "ko": {
       "name": "매실",
-      "oneLine": "초여름 청매를 설탕에 재어 만든 청을 물에 타는 차 — 새콤한 첫맛이 달콤한 끝맛으로 이어지는 황금빛 수색입니다.",
+      "oneLine": "초여름 청매를 설탕에 재어 만든 매실청을 물에 타는 카페인 없는 음료로, 새콤한 첫맛이 달콤한 끝맛으로 이어집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 20g",
       "rounds": "1회",
       "steepBasis": "80도 안팎의 물이나 찬물에 청을 풀어 젓습니다.",
-      "origin": "한국 전역. 초여름의 청매를 설탕에 재어 청으로 만듭니다.",
+      "origin": "한국 전역에서 만들며 전남 광양 등이 매실 산지로 이름이 높습니다. 초여름의 청매를 설탕에 재어 청으로 만듭니다.",
       "process": "청매를 설탕에 재어 매실청을 만들고, 물에 타 마십니다.",
       "story": "매실청은 한국 가정에서 여름 음료와 요리 양념으로 두루 써 왔습니다.",
-      "flavor": "새콤한 첫맛과 달콤한 끝맛. 수색은 옅은 황금빛입니다.",
+      "flavor": "새콤한 첫맛이 먼저 오르고 달콤한 끝맛이 이어지며, 수색은 옅은 황금빛을 띱니다.",
       "pairing": "새콤한 첫맛이 삼겹살·튀김 같은 기름진 음식의 느끼함을 씻어 주고, 여름에 차갑게 마시면 한결 산뜻합니다. 달콤한 끝맛 덕에 약과 같은 디저트와도 어울립니다. 신 과일과는 신맛이 겹쳐 피하세요.",
-      "brewTip": "찬물에 타면 여름 음료로 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "매실청을 뜨거운 물이나 찬물에 타서 드십시오. 농도가 진하면 신맛과 단맛이 함께 강해지므로 물의 양으로 조절하십시오.",
+      "keep": "청은 개봉 후 냉장하고 마른 숟가락으로 덜어 쓰십시오. 곰팡이나 이상한 발효 냄새가 나면 드시지 마십시오.",
       "keywords": "매실차 매실청 청매 여름"
     },
     "en": {
       "name": "Green Plum Tea",
-      "oneLine": "A Korean classic of early-summer green-plum cheong stirred into water — a tart first note runs into a sweet finish, in a pale gold liquor.",
+      "oneLine": "Maesil-cheong, green plums preserved in sugar in early summer, dissolved in water as a caffeine-free drink where tartness leads into sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "20 g cheong to 200 ml",
       "rounds": "1 infusion",
       "steepBasis": "Stir the cheong into water near 80 °C, or into cold water.",
-      "origin": "Across Korea; early-summer green plums macerated in sugar.",
+      "origin": "Made across Korea, with Gwangyang in Jeonnam a noted plum district. Early-summer green plums are preserved in sugar as cheong.",
       "process": "Green plums macerated in sugar into cheong, then stirred into water.",
       "story": "Maesil cheong has long served Korean homes as a summer drink and a seasoning.",
-      "flavor": "A tart first note and a sweet finish; a pale gold liquor.",
+      "flavor": "Tartness comes first, followed by a sweet finish; the liquor is pale gold.",
       "pairing": "Its tart first note washes away the greasiness of rich food like pork belly and fritters, and served cold in summer it feels fresher. The sweet finish also suits desserts like yakgwa. Avoid sour fruit, where the sourness overlaps.",
-      "brewTip": "In cold water it makes a fine summer drink.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Dissolve the cheong in hot or cold water. A strong concentration intensifies both acidity and sweetness, so adjust with the amount of water.",
+      "keep": "Refrigerate cheong after opening and use a dry spoon. Do not drink it if mould or an abnormal fermented smell appears.",
       "keywords": "maesil green plum tea cheong Korea"
     },
     "zh-CN": {
       "name": "青梅茶",
-      "oneLine": "把初夏青梅用糖腌成的青兑入水中的韩国茶——酸爽初味接续甘甜收尾，汤色呈淡金色。",
+      "oneLine": "以初夏青梅以糖腌制的梅子酱冲水而成的无咖啡因饮品，酸味在前，甜味收尾。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配青20克",
       "rounds": "1泡",
       "steepBasis": "80度左右的水或凉水化开果青搅匀。",
-      "origin": "韩国各地，初夏青梅用糖腌成青。",
+      "origin": "韩国各地均有制作，全南光阳等为著名梅子产地。初夏青梅以糖腌制成酱。",
       "process": "青梅用糖腌成梅青，兑水喝。",
       "story": "梅青在韩国家庭里既是夏日饮品也是调味料。",
-      "flavor": "先酸后甜，汤色浅金。",
+      "flavor": "先呈酸味，其后甜味收尾，汤色淡金黄。",
       "pairing": "酸味的前调洗去五花肉、炸物等丰盛食物的油腻，夏天冰镇更清爽。甘甜的收尾也适合药果等甜点。避免酸味水果，酸味会重叠。",
-      "brewTip": "兑凉水就是夏日饮品。",
-      "keep": "密封阴凉干燥。",
+      "brewTip": "梅子酱以热水或冷水冲开。浓度高则酸甜俱强，宜以水量调节。",
+      "keep": "梅子酱开封后冷藏，以干勺取用。出现霉菌或异常发酵气味则勿饮。",
       "keywords": "青梅茶 梅青 韩国"
     },
     "zh-TW": {
       "name": "青梅茶",
-      "oneLine": "把初夏青梅用糖醃成的青兌入水中的韓國茶——酸爽初味接續甘甜收尾，湯色呈淡金色。",
+      "oneLine": "以初夏青梅以糖醃制的梅子醬沖水而成的無咖啡因飲品，酸味在前，甜味收尾。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配青20公克",
       "rounds": "1泡",
       "steepBasis": "80度左右的水或涼水化開果青攪勻。",
-      "origin": "韓國各地，初夏青梅用糖醃成青。",
+      "origin": "韓國各地均有制作，全南光陽等為著名梅子產地。初夏青梅以糖醃制成醬。",
       "process": "青梅用糖醃成梅青，兌水喝。",
       "story": "梅青在韓國家庭裡既是夏日飲品也是調味料。",
-      "flavor": "先酸後甜，湯色淺金。",
+      "flavor": "先呈酸味，其後甜味收尾，湯色淡金黃。",
       "pairing": "酸味的前調能洗去五花肉、炸物等豐盛食物的油膩，夏天冷飲更新鮮。甘甜的收尾也適合藥菓等甜點。避免酸味水果，酸味會重疊。",
-      "brewTip": "兌涼水就是夏日飲品。",
-      "keep": "密封陰涼乾燥。",
+      "brewTip": "梅子醬以熱水或冷水沖開。濃度高則酸甜俱強，宜以水量調節。",
+      "keep": "梅子醬開封後冷藏，以乾勺取用。出現霉菌或異常發酵氣味則勿飲。",
       "keywords": "青梅茶 梅青 韓國"
     },
     "originCountryCode": "kr"
@@ -39038,84 +39038,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "여주 열매를 썰어 말려 우린 차입니다. 덖으면 쓴맛이 한결 부드러워집니다.",
-        "여주가 여름 채소로 흔해지면서 말린 여주차도 가정에서 퍼졌습니다."
+        "여름 여주를 얇게 썰어 씨를 정리하고 말린 뒤, 덖어 쓴맛을 부드럽게 하기도 합니다. 썰기 두께와 덖음 정도가 쓴맛의 세기를 정합니다.",
+        "여주는 아시아 열대 지역에서 채소로 오래 재배됐고, 한국 남부와 제주에서는 여름 채소와 차 재료로 자리 잡았습니다. 쓴맛이 특징인 재료로 이야기됩니다."
       ],
       "en": [
-        "Bitter melon slices, dried and steeped; roasting takes the edge off the bitterness.",
-        "As the gourd became a common summer vegetable, its dried tea followed."
+        "Summer bitter melon is sliced thin, seeds removed, dried, and sometimes roasted to soften bitterness. Slice thickness and roast level set the strength of bitterness.",
+        "Bitter melon has long been grown as a vegetable in tropical Asia, and in southern Korea and Jeju it settled as a summer vegetable and tea material, told of as an ingredient defined by bitterness."
       ],
       "zh-CN": [
-        "苦瓜切片晒干冲泡，炒后苦味较柔和。",
-        "苦瓜成为常见夏菜后，干茶随之流传。"
+        "夏季苦瓜切薄片去籽晾干，有时炒制使苦味柔和。切片厚度与炒制程度决定苦味强弱。",
+        "苦瓜在亚洲热带地区长期作蔬菜栽培，在韩国南部与济州成为夏季蔬菜与茶原料，以苦味为特征被讲述。"
       ],
       "zh-TW": [
-        "苦瓜切片曬乾沖泡，炒後苦味較柔和。",
-        "苦瓜成為常見夏菜後，乾茶隨之流傳。"
+        "夏季苦瓜切薄片去籽晾乾，有時炒制使苦味柔和。切片厚度與炒制程度決定苦味強弱。",
+        "苦瓜在亞洲熱帶地區長期作蔬菜栽培，在韓國南部與濟州成為夏季蔬菜與茶原料，以苦味為特徵被講述。"
       ]
     },
     "ko": {
       "name": "여주",
-      "oneLine": "남부와 제주에서 얇게 썰어 말린 여름 여주의 차 — 또렷한 쓴맛 뒤에 구수함이 남고, 덖으면 쓴맛이 부드러워집니다.",
+      "oneLine": "여주 열매를 얇게 썰어 말려 우린 카페인 없는 음료로, 또렷한 쓴맛 뒤에 구수함이 남고 덖으면 쓴맛이 부드러워집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "95도에서 3~5분. 진하면 물을 더합니다.",
-      "origin": "한국 남부와 제주. 여주 열매를 얇게 썰어 말려 씁니다.",
+      "origin": "열대 아시아가 원산으로 한국 남부와 제주에서 재배합니다. 여름 여주 열매를 얇게 썰어 말려 씁니다.",
       "process": "여주를 썰어 말리고 살짝 덖은 뒤 우립니다.",
       "story": "여주는 여름 채소로 흔해졌고, 말려 덖은 차도 가정에서 마셔 왔습니다.",
-      "flavor": "또렷한 쓴맛과 구수한 뒷맛. 덖으면 쓴맛이 부드러워집니다.",
+      "flavor": "또렷한 쓴맛이 먼저 오르고 구수한 뒷맛이 이어집니다. 덖은 제품은 쓴맛이 부드럽고 고소함이 더해집니다.",
       "pairing": "기름진 고기 요리나 볶음 요리와 함께 마시거나 식사 뒤에 마시면 잘 어울립니다. 또렷한 쓴맛이 기름기를 끊어 주고 덖은 여주의 구수한 뒷맛이 음식의 풍미와 이어지지만, 단 디저트와 함께 마시면 쓴맛과 단맛이 따로 놀아 아쉽습니다.",
-      "brewTip": "쓴맛이 강하면 우리는 시간을 줄이고, 덖은 것을 고릅니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "95도 안팎의 물에 5분 우리십시오. 오래 우리면 쓴맛이 강해지므로 시간을 조절하고, 양으로 진함을 맞추십시오.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 말린 조각은 습기를 먹으면 곰팡이가 생기기 쉬우므로 개봉 후에는 빨리 드십시오.",
       "keywords": "여주차 여주 쓴오이 볶은여주"
     },
     "en": {
       "name": "Bitter Melon Tea",
-      "oneLine": "Summer bitter melon from the south and Jeju, sliced thin and dried — a clear bitterness with a toasty tail, softened when roasted.",
+      "oneLine": "Bitter melon fruit sliced thin and dried, brewed caffeine-free with clear bitterness and a savoury finish; roasting softens the bitterness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 3–5 minutes; dilute if too strong.",
-      "origin": "Southern Korea and Jeju; bitter melon sliced thin and dried.",
+      "origin": "Native to tropical Asia and grown in southern Korea and Jeju. Summer fruit is sliced thin and dried for use.",
       "process": "Melon sliced, dried, lightly roasted, then steeped.",
       "story": "As bitter melon became a common summer vegetable, the dried tea spread at home.",
-      "flavor": "A clear bitterness with a toasty tail; roasting softens it.",
+      "flavor": "Clear bitterness comes first, followed by a savoury finish. Roasted products are softer in bitterness with added toastiness.",
       "pairing": "Drink it with rich meat or stir-fried dishes, or right after them. Its clear bitterness cuts through grease while the roasted melon's toasty tail connects with the food's flavor, but with a sweet dessert the bitterness and sweetness go their separate ways.",
-      "brewTip": "If too bitter, steep shorter and choose roasted slices.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Steep 5 minutes near 95 °C. Long steeping strengthens bitterness, so control the time and adjust strength with the amount.",
+      "keep": "Keep sealed and dry. Dried slices mould readily if they absorb moisture, so use them soon after opening.",
       "keywords": "bitter melon tea yeoju roasted"
     },
     "zh-CN": {
       "name": "苦瓜茶",
-      "oneLine": "南部与济州的夏日苦瓜切薄晒干而成——苦味分明，后有焦香余味，炒过后苦味更为柔和。",
+      "oneLine": "以苦瓜果实切薄片晾干冲泡的无咖啡因饮品，苦味鲜明，收尾醇和，炒制后苦味更柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡3至5分钟，太浓可加水。",
-      "origin": "韩国南部与济州，苦瓜切片晒干。",
+      "origin": "原产热带亚洲，韩国南部与济州有栽培。夏季果实切薄片晾干使用。",
       "process": "苦瓜切片晒干、轻炒后冲泡。",
       "story": "苦瓜成为常见夏菜后，干苦瓜茶亦在家庭流传。",
-      "flavor": "苦味分明，尾带焦香，炒后较柔和。",
+      "flavor": "先呈鲜明苦味，其后醇和收尾。炒制者苦味柔和并增添焦香。",
       "pairing": "与丰盛的肉菜或炒菜同饮，或在餐后立即饮用。清亮的苦味穿透油脂，烤苦瓜的烘焙尾段与食物风味相连，但与甜味甜点同享时，苦与甜会各走各路。",
-      "brewTip": "太苦可缩短时间，选炒过的。",
-      "keep": "密封干燥。",
+      "brewTip": "以95度左右热水泡5分钟。久泡苦味增强，宜控制时间并以量调浓淡。",
+      "keep": "密封置于干燥处。干片受潮易生霉，开封后宜尽快饮用。",
       "keywords": "苦瓜茶 苦瓜 炒苦瓜"
     },
     "zh-TW": {
       "name": "苦瓜茶",
-      "oneLine": "南部與濟州的夏日苦瓜切薄曬乾而成——苦味分明，後有焦香餘味，炒過後苦味更為柔和。",
+      "oneLine": "以苦瓜果實切薄片晾乾沖泡的無咖啡因飲品，苦味鮮明，收尾醇和，炒制後苦味更柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡3至5分鐘，太濃可加水。",
-      "origin": "韓國南部與濟州，苦瓜切片曬乾。",
+      "origin": "原產熱帶亞洲，韓國南部與濟州有栽培。夏季果實切薄片晾乾使用。",
       "process": "苦瓜切片曬乾、輕炒後沖泡。",
       "story": "苦瓜成為常見夏菜後，乾苦瓜茶亦在家庭流傳。",
-      "flavor": "苦味分明，尾帶焦香，炒後較柔和。",
+      "flavor": "先呈鮮明苦味，其後醇和收尾。炒制者苦味柔和並增添焦香。",
       "pairing": "與豐盛的肉類或熱炒料理一起喝，或餐後立刻喝。清澈的苦味能切開油膩，烤苦瓜的焦香尾韻與食物的風味相連；但配甜的甜點時，苦與甜各走各路。",
-      "brewTip": "太苦可縮短時間，選炒過的。",
-      "keep": "密封乾燥。",
+      "brewTip": "以95度左右熱水泡5分鐘。久泡苦味增強，宜控制時間並以量調濃淡。",
+      "keep": "密封置於乾燥處。乾片受潮易生霉，開封後宜盡快飲用。",
       "keywords": "苦瓜茶 苦瓜 炒苦瓜"
     },
     "originCountryCode": "kr"
@@ -39153,84 +39153,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "영지버섯을 얇게 썰어 말린 뒤 물에 달여 마시는 차입니다.",
-        "예부터 불로초로 불리며 귀하게 여긴 버섯으로, 한방에서는 달인 물을 차처럼 마셨습니다."
+        "영지를 얇게 썰어 말린 뒤 물에 달여 마십니다. 절편 두께와 달이는 시간이 쓴맛의 세기를 정하며, 오래 달일수록 수색이 진해집니다.",
+        "영지는 동아시아에서 불로초로 귀하게 여겨져 온 버섯으로, 본초서와 민간 전승에 오래 기록됐습니다. 차로 달여 마시는 방식은 약재 사용의 연장선에 있습니다."
       ],
       "en": [
-        "Thin-sliced, dried reishi mushroom simmered in water.",
-        "Long prized as a herb of longevity, reishi was decocted and drunk like tea in herbal practice."
+        "Reishi is sliced thin, dried, then simmered in water. Slice thickness and simmering time set the strength of bitterness, and longer simmering deepens the liquor.",
+        "Reishi is a mushroom long prized in East Asia as an elixir of immortality, recorded in materia medica and folk tradition. Simmering it as tea lies on the extension of medicinal use."
       ],
       "zh-CN": [
-        "灵芝切片晒干后加水煎煮的茶。",
-        "灵芝自古被视为不老草，在韩方中常煎水代茶饮用。"
+        "灵芝切薄片晾干后煎煮。切片厚度与煎煮时间决定苦味强弱，煎得越久汤色越深。",
+        "灵芝在东亚历来被珍视为不老草，久载于本草与民间传说。煎茶而饮是药材用途的延伸。"
       ],
       "zh-TW": [
-        "靈芝切片曬乾後加水煎煮的茶。",
-        "靈芝自古被視為不老草，在韓方中常煎水代茶飲用。"
+        "靈芝切薄片晾乾後煎煮。切片厚度與煎煮時間決定苦味強弱，煎得越久湯色越深。",
+        "靈芝在東亞歷來被珍視為不老草，久載於本草與民間傳說。煎茶而飲是藥材用途的延伸。"
       ]
     },
     "ko": {
       "name": "영지",
-      "oneLine": "예부터 불로초로 귀하게 여긴 영지를 얇게 썰어 달인 차 — 진한 갈색 수색에 강한 쓴맛과 나무·흙 내음이 남습니다.",
+      "oneLine": "영지버섯을 얇게 썰어 말려 달인 카페인 없는 음료로, 진한 갈색 수색에 강한 쓴맛과 나무·흙 내음이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 10g",
       "rounds": "2회",
       "steepBasis": "끓는 물에 20분 달입니다. 두 번째는 물을 보태 다시 달입니다.",
-      "origin": "한국 각지에서 재배한 영지버섯을 얇게 썰어 말려 씁니다.",
+      "origin": "한국 각지에서 재배한 영지를 쓰며, 중국 등 동아시아에서 오래 재배돼 왔습니다. 주로 Ganoderma lucidum 계열을 씁니다.",
       "process": "버섯을 얇게 썰어 말린 뒤 물에 달여 우립니다.",
       "story": "불로초로 불리며 귀하게 여긴 버섯으로, 예부터 달인 물을 차로 마셨습니다.",
-      "flavor": "강한 쓴맛과 나무·흙 내음, 진한 갈색 수색.",
+      "flavor": "강한 쓴맛이 먼저 오르고 나무·흙 내음이 이어지며, 수색은 진한 갈색을 띱니다.",
       "pairing": "단독으로 천천히 마시는 차로, 곁들인다면 곶감·대추·꿀떡 같은 단 간식이나 꿀 한 숟가락이 어울립니다. 강한 쓴맛과 나무 향을 단맛이 눌러 주어 한결 마시기 편해지지만, 일반적인 식사와 함께 마시면 쓴맛이 음식 맛을 모두 덮어 버립니다.",
-      "brewTip": "얇게 썬 영지일수록 잘 우러납니다. 약불에 오래 달이세요.",
-      "keep": "밀봉해 건조하게. 습기를 먹으면 곰팡이가 생기기 쉽습니다.",
+      "brewTip": "얇게 썬 영지를 95도 안팎의 물에 10분 달이십시오. 조직이 단단해 우리는 것만으로는 맛이 충분히 나지 않습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 버섯은 습기를 먹으면 곰팡이가 생길 수 있어 여름에는 냉장 보관하십시오.",
       "keywords": "영지차 영지버섯 달인차 불로초"
     },
     "en": {
       "name": "Reishi Mushroom Tea",
-      "oneLine": "Reishi, long prized as a herb of longevity, thin-sliced and simmered — deep brown liquor, strong bitterness and woody, earthy notes.",
+      "oneLine": "Reishi mushroom sliced thin, dried and simmered caffeine-free, with deep brown liquor, strong bitterness and woody, earthy notes.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g to 500 ml",
       "rounds": "2 decoctions",
       "steepBasis": "Simmer 20 minutes in boiling water; top up and simmer again for the second.",
-      "origin": "Reishi grown in Korea, thin-sliced and dried.",
+      "origin": "Cultivated reishi from across Korea is used, with long cultivation in China and elsewhere in East Asia. Mainly the Ganoderma lucidum group is used.",
       "process": "The mushroom is sliced thin, dried, then simmered.",
       "story": "Prized for ages as a herb of longevity, its decoction was drunk as tea.",
-      "flavor": "Strong bitterness with woody, earthy notes; deep brown liquor.",
+      "flavor": "Strong bitterness comes first, followed by woody, earthy notes; the liquor is deep brown.",
       "pairing": "A tea to drink slowly on its own; if you pair it, choose a sweet snack like dried persimmon, jujubes or honey rice cakes, or a spoon of honey. The sweetness presses down the strong bitterness and woody scent, but with an ordinary meal the bitterness covers every other flavor.",
-      "brewTip": "Thinner slices extract better. Keep it at a gentle simmer.",
-      "keep": "Sealed and dry — it molds easily once damp.",
+      "brewTip": "Simmer sliced reishi about 10 minutes near 95 °C. The tissue is hard, so steeping alone does not draw out enough flavour.",
+      "keep": "Keep sealed, cool and dry. Dried mushroom can mould if it absorbs moisture, so refrigerate in summer.",
       "keywords": "reishi mushroom tea lingzhi decoction bitter"
     },
     "zh-CN": {
       "name": "灵芝茶",
-      "oneLine": "自古被珍视如不老草的灵芝切薄煎煮——深褐汤色中，浓烈苦味与木香、土香沉稳留存。",
+      "oneLine": "以灵芝切薄片晾干煎煮的无咖啡因饮品，汤色深褐，苦味强，带木香与土香。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "500毫升配10克",
       "rounds": "2煎",
       "steepBasis": "沸水煎20分钟，第二煎加水再煎。",
-      "origin": "韩国各地栽培的灵芝，切片晒干使用。",
+      "origin": "使用韩国各地栽培的灵芝，中国等东亚地区栽培已久。主要使用 Ganoderma lucidum 类群。",
       "process": "灵芝切片晒干，加水煎煮。",
       "story": "灵芝被视为不老草，自古煎水代茶。",
-      "flavor": "苦味浓，带木香与土香，汤色深褐。",
+      "flavor": "先呈强苦味，其后木香与土香，汤色深褐。",
       "pairing": "一款单独慢慢喝的茶；若要搭配，选柿饼、红枣、蜂蜜年糕等甜味小吃，或一勺蜂蜜。甜味压住强烈的苦味与木质香气，但配普通餐食时，苦味会盖住其他所有风味。",
-      "brewTip": "切得越薄越易出味，小火慢煎。",
-      "keep": "密封干燥，受潮易发霉。",
+      "brewTip": "灵芝片以95度左右热水煎约10分钟。组织坚硬，仅冲泡难以出味。",
+      "keep": "密封置于阴凉干燥处。干菌受潮可能生霉，夏季宜冷藏。",
       "keywords": "灵芝茶 灵芝 煎茶"
     },
     "zh-TW": {
       "name": "靈芝茶",
-      "oneLine": "自古被珍視如不老草的靈芝切薄煎煮——深褐湯色中，濃烈苦味與木香、土香沉穩留存。",
+      "oneLine": "以靈芝切薄片晾乾煎煮的無咖啡因飲品，湯色深褐，苦味強，帶木香與土香。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "500毫升配10公克",
       "rounds": "2煎",
       "steepBasis": "沸水煎20分鐘，第二煎加水再煎。",
-      "origin": "韓國各地栽培的靈芝，切片曬乾使用。",
+      "origin": "使用韓國各地栽培的靈芝，中國等東亞地區栽培已久。主要使用 Ganoderma lucidum 類羣。",
       "process": "靈芝切片曬乾，加水煎煮。",
       "story": "靈芝被視為不老草，自古煎水代茶。",
-      "flavor": "苦味濃，帶木香與土香，湯色深褐。",
+      "flavor": "先呈強苦味，其後木香與土香，湯色深褐。",
       "pairing": "一款單獨慢慢喝的茶；若要搭配，選柿餅、大棗或蜂蜜年糕等甜點心，或一匙蜂蜜。甜味能壓住強烈的苦味與木質香氣，但配普通餐食時，苦味會蓋過所有其他風味。",
-      "brewTip": "切得越薄越易出味，小火慢煎。",
-      "keep": "密封乾燥，受潮易發霉。",
+      "brewTip": "靈芝片以95度左右熱水煎約10分鐘。組織堅硬，僅沖泡難以出味。",
+      "keep": "密封置於陰涼乾燥處。乾菌受潮可能生霉，夏季宜冷藏。",
       "keywords": "靈芝茶 靈芝 煎茶"
     },
     "originCountryCode": "kr"
@@ -39269,84 +39269,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "율무를 덖어 끓이거나, 덖은 율무 가루를 물에 타 마시는 차입니다.",
-        "곡물처럼 먹는 씨앗이라 한 잔이 든든하고, 자판기 율무차로도 널리 알려졌습니다."
+        "가을에 거둔 율무를 덖어 끓이거나, 덖은 율무를 가루 내어 물에 타서 마십니다. 덖음 정도가 고소함의 세기를, 가루의 곱기가 질감을 정합니다.",
+        "율무는 동아시아에서 오래 재배돼 온 곡물로 본초서에 의이인이라는 이름으로 기록됐고, 한국에서는 자판기 율무차로 널리 알려졌습니다."
       ],
       "en": [
-        "Roasted Job's tears simmered, or the roasted powder stirred into hot water.",
-        "A grain-like seed that makes a filling cup; famous in Korea as vending-machine yulmu tea."
+        "Autumn-harvested grain is roasted and boiled, or roasted grain is ground and stirred into water. Roast level sets the toastiness and grind fineness the texture.",
+        "Job's tears is a grain long grown in East Asia, recorded in materia medica as yiyiren, and in Korea it became widely known through vending-machine yulmu tea."
       ],
       "zh-CN": [
-        "炒薏苡煮水，或把炒薏苡粉冲入热水的茶。",
-        "是像谷物一样吃的种子，一杯很顶饱，韩国自动贩卖机薏苡茶很有名。"
+        "秋季收获的薏米炒制煎煮，或炒薏米磨粉冲水饮用。炒制程度决定焦香强弱，粉的细度决定质感。",
+        "薏米是东亚久栽的谷物，本草以“薏苡仁”之名记载，在韩国因自动售货机的薏米茶广为人知。"
       ],
       "zh-TW": [
-        "炒薏苡煮水，或把炒薏苡粉沖入熱水的茶。",
-        "是像穀物一樣吃的種子，一杯很頂飽，韓國自動販賣機薏苡茶很有名。"
+        "秋季收獲的薏米炒制煎煮，或炒薏米磨粉沖水飲用。炒制程度決定焦香強弱，粉的細度決定質感。",
+        "薏米是東亞久栽的谷物，本草以「薏苡仁」之名記載，在韓國因自動售貨機的薏米茶廣為人知。"
       ]
     },
     "ko": {
       "name": "율무",
-      "oneLine": "자판기 율무차로 널리 알려진, 곡물처럼 든든한 덖은 율무의 차 — 고소한 곡물 향과 옅은 단맛이 걸쭉하게 우러납니다.",
+      "oneLine": "율무를 덖어 끓이거나 덖은 율무 가루를 물에 타는 카페인 없는 곡물 음료로, 고소한 곡물 향과 옅은 단맛이 걸쭉하게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 10g",
       "rounds": "2회",
       "steepBasis": "95도에서 10분 끓입니다. 가루는 뜨거운 물에 풀어 마십니다.",
-      "origin": "한국 전역. 가을에 거둔 율무를 덖어 씁니다.",
+      "origin": "한국 전역에서 재배하며 가을에 거둔 율무를 덖어 씁니다. 동아시아가 원산으로 중국 등에서도 재배합니다.",
       "process": "율무를 덖어 끓이거나, 곱게 갈아 가루로 탑니다.",
       "story": "곡물 대용으로 먹던 씨앗이 차가 되었고, 견과를 더한 자판기 율무차로 널리 알려졌습니다.",
-      "flavor": "고소한 곡물 향과 옅은 단맛, 걸쭉한 질감.",
+      "flavor": "고소한 곡물 향이 먼저 오르고 옅은 단맛과 걸쭉한 질감이 이어집니다. 수색은 연한 베이지색을 띱니다.",
       "pairing": "아침 대용으로 토스트·삶은 달걀·바나나와 곁들이면 든든하고, 간식으로 떡이나 견과류와도 잘 어울립니다. 고소한 곡물 향과 걸쭉한 질감이 포만감을 주어 우유를 타면 한층 부드러워지지만, 맑은 국물 요리와는 질감이 겹쳐 무겁게 느껴집니다.",
-      "brewTip": "가루는 덩어리지기 쉬워 조금씩 풀어 저으세요.",
-      "keep": "밀봉해 건조하게. 가루는 산패가 빠릅니다.",
+      "brewTip": "덖은 율무를 95도 안팎의 물에 10분 끓이거나, 가루 제품은 뜨거운 물에 잘 저어 타십시오. 가루는 뭉치기 쉬우니 조금씩 넣으십시오.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 곡물 가루는 습기와 벌레에 약하므로 개봉 후에는 빨리 드시고 여름에는 냉장 보관하십시오.",
       "keywords": "율무차 의이인 薏苡 곡물차 자판기"
     },
     "en": {
       "name": "Job's Tears Tea",
-      "oneLine": "Roasted Job's tears, famous as vending-machine yulmu tea and filling as a grain — nutty scent and light sweetness in a thick cup.",
+      "oneLine": "Job's tears roasted and boiled, or roasted powder stirred into water, a caffeine-free grain drink with toasty aroma, mild sweetness and a thick texture.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "Simmer 10 minutes at 95 °C; powder is stirred into hot water.",
-      "origin": "Across Korea; autumn-harvested seeds, roasted.",
+      "origin": "Grown across Korea, with autumn-harvested grain roasted for use. Native to East Asia and also grown in China and elsewhere.",
       "process": "Seeds roasted and simmered, or ground to powder.",
       "story": "A seed eaten like a grain that became a tea — and a vending-machine staple with nuts added.",
-      "flavor": "Nutty grain scent, light sweetness, a thick body.",
+      "flavor": "Toasty grain aroma comes first, followed by mild sweetness and a thick texture. The liquor is pale beige.",
       "pairing": "As a light breakfast with toast, a boiled egg and banana it is filling, and as a snack it goes well with rice cakes or nuts. Its nutty grain scent and thick body satisfy, and milk makes it softer still, but beside a clear broth dish the textures pile up and feel heavy.",
-      "brewTip": "Add powder little by little, stirring, to avoid lumps.",
-      "keep": "Sealed and dry; the powder turns rancid fast.",
+      "brewTip": "Boil roasted grain about 10 minutes near 95 °C, or stir powder well into hot water. Powder clumps easily, so add it little by little.",
+      "keep": "Keep sealed and dry. Grain powder is sensitive to moisture and insects, so use it soon after opening and refrigerate in summer.",
       "keywords": "job's tears yulmu coix grain tea"
     },
     "zh-CN": {
       "name": "薏苡茶",
-      "oneLine": "以自动贩卖机薏米茶闻名、如谷物般饱足的炒薏苡茶——醇香谷物香与微甜浓稠溶出。",
+      "oneLine": "以薏米炒制煎煮或炒薏米粉冲水而成的无咖啡因谷物饮品，有谷物焦香、清淡甜味与浓稠质感。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配10克",
       "rounds": "2泡",
       "steepBasis": "95度煮10分钟，粉末则冲入热水搅匀。",
-      "origin": "韩国全境，秋季收获的薏苡炒制。",
+      "origin": "韩国各地均有栽培，秋季收获的薏米炒制使用。原产东亚，中国等地亦有栽培。",
       "process": "薏苡炒后煮，或磨成粉冲泡。",
       "story": "本是代粮的种子，后来成茶，加坚果的贩卖机薏苡茶广为人知。",
-      "flavor": "谷物焦香、微甜，质地浓稠。",
+      "flavor": "先呈谷物焦香，其后清淡甜味与浓稠质感。汤色淡米色。",
       "pairing": "作为配吐司、水煮蛋和香蕉的清淡早餐很饱腹，作为小吃与米糕或坚果很搭配。坚果般的谷物香气与厚实体感令人满足，加牛奶更柔和，但放在清汤菜旁，质地叠加会显得厚重。",
-      "brewTip": "粉容易结块，要少量多次搅。",
-      "keep": "密封干燥，粉易变质。",
+      "brewTip": "炒薏米以95度左右热水煮约10分钟，粉末产品以热水搅匀冲开。粉易结块，宜少量渐加。",
+      "keep": "密封置于干燥处。谷物粉怕潮怕虫，开封后宜尽快饮用，夏季冷藏。",
       "keywords": "薏苡茶 薏苡仁 谷物茶"
     },
     "zh-TW": {
       "name": "薏苡茶",
-      "oneLine": "以自動販賣機薏米茶聞名、如穀物般飽足的炒薏苡茶——醇香穀物香與微甜濃稠溶出。",
+      "oneLine": "以薏米炒制煎煮或炒薏米粉沖水而成的無咖啡因谷物飲品，有谷物焦香、清淡甜味與濃稠質感。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配10公克",
       "rounds": "2泡",
       "steepBasis": "95度煮10分鐘，粉末則沖入熱水攪勻。",
-      "origin": "韓國全境，秋季收穫的薏苡炒製。",
+      "origin": "韓國各地均有栽培，秋季收獲的薏米炒制使用。原產東亞，中國等地亦有栽培。",
       "process": "薏苡炒後煮，或磨成粉沖泡。",
       "story": "本是代糧的種子，後來成茶，加堅果的販賣機薏苡茶廣為人知。",
-      "flavor": "穀物焦香、微甜，質地濃稠。",
+      "flavor": "先呈谷物焦香，其後清淡甜味與濃稠質感。湯色淡米色。",
       "pairing": "作為清淡早餐，配吐司、水煮蛋和香蕉很有飽足感；作為點心，與年糕或堅果很搭。堅果般的穀物香氣與厚實茶身令人滿足，加牛奶更柔和；但配清澈的湯水料理時，質地疊加會顯得沉重。",
-      "brewTip": "粉容易結塊，要少量多次攪。",
-      "keep": "密封乾燥，粉易變質。",
+      "brewTip": "炒薏米以95度左右熱水煮約10分鐘，粉末產品以熱水攪勻沖開。粉易結塊，宜少量漸加。",
+      "keep": "密封置於乾燥處。谷物粉怕潮怕蟲，開封後宜盡快飲用，夏季冷藏。",
       "keywords": "薏苡茶 薏苡仁 穀物茶"
     },
     "originCountryCode": "kr"
@@ -39385,84 +39385,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "인삼을 얇게 썰어 말린 뒤 달여 마시는 차입니다.",
-        "금산과 풍기가 인삼 산지로 이름났고, 꿀이나 대추를 곁들여 쓴맛을 누그러뜨립니다."
+        "인삼 뿌리를 얇게 썰어 말린 뒤 물에 달여 마십니다. 재배 연수와 절편 두께, 달이는 시간이 맛의 진함을 정합니다.",
+        "인삼은 동아시아 본초서에 오래 기록된 약재로, 한국에서는 금산·풍기 산지와 함께 지역 문화로 자리 잡았습니다. 차로 달여 마시는 방식은 약재 사용의 연장선에 있습니다."
       ],
       "en": [
-        "Ginseng sliced thin, dried and decocted.",
-        "Geumsan and Punggi are famed ginseng regions; honey or jujube softens the bitterness."
+        "Ginseng root is sliced thin, dried, then simmered in water. Years of cultivation, slice thickness and simmering time set the strength of taste.",
+        "Ginseng is a medicinal material long recorded in East Asian materia medica, and in Korea it settled as regional culture with the Geumsan and Punggi districts. Simmering it as tea lies on the extension of medicinal use."
       ],
       "zh-CN": [
-        "人参切片晒干后煎煮的茶。",
-        "锦山与丰基是著名人参产地，加蜂蜜或大枣可缓和苦味。"
+        "人参根切薄片晾干后煎煮。栽培年数、切片厚度与煎煮时间决定滋味浓淡。",
+        "人参是东亚本草久载的药材，在韩国与锦山、丰基产地一同成为地方文化。煎茶而饮是药材用途的延伸。"
       ],
       "zh-TW": [
-        "人參切片曬乾後煎煮的茶。",
-        "錦山與豐基是著名人參產地，加蜂蜜或大棗可緩和苦味。"
+        "人參根切薄片晾乾後煎煮。栽培年數、切片厚度與煎煮時間決定滋味濃淡。",
+        "人參是東亞本草久載的藥材，在韓國與錦山、豐基產地一同成為地方文化。煎茶而飲是藥材用途的延伸。"
       ]
     },
     "ko": {
       "name": "인삼",
-      "oneLine": "금산·풍기 산지의 인삼을 얇게 썰어 말려 달인 차 — 옅은 황갈색 수색에 쌉쌀한 단맛과 흙 내음이 깊게 어우러집니다.",
+      "oneLine": "인삼을 얇게 썰어 말려 달인 카페인 없는 음료로, 옅은 황갈색 수색에 쌉싸름한 단맛과 흙 내음이 깊게 어우러집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 달이면 더 진해집니다.",
-      "origin": "충남 금산, 경북 풍기 등 인삼 산지. 말린 인삼을 썰어 씁니다.",
+      "origin": "충남 금산, 경북 풍기 등 한국 인삼 산지가 이름이 높으며, 중국 동북 지역에서도 재배합니다. 고려인삼(Panax ginseng)의 뿌리를 씁니다.",
       "process": "인삼을 썰어 말린 뒤 물에 달입니다.",
       "story": "귀한 약재이던 인삼을 차로 마시는 방식이 자리 잡았고, 손님 접대에도 내던 차입니다.",
-      "flavor": "쌉쌀한 단맛과 흙 내음, 옅은 황갈색 수색.",
+      "flavor": "쌉싸름한 단맛이 먼저 오르고 흙 내음이 깊게 이어지며, 수색은 옅은 황갈색을 띱니다.",
       "pairing": "단독으로 천천히 마시거나 꿀·대추·곶감 같은 단맛을 곁들이면 잘 어울립니다. 쌉쌀한 단맛과 흙 내음을 단 재료가 눌러 주어 맛이 둥글어지지만, 일반적인 식사와 함께 마시면 인삼 향이 음식 맛을 덮어 버려 따로 마시는 편이 좋습니다.",
-      "brewTip": "얇게 썬 편일수록 잘 우러납니다.",
-      "keep": "밀봉해 건조하고 서늘하게.",
+      "brewTip": "얇게 썬 인삼을 95도 안팎의 물에 10분 달이십시오. 오래 달이면 쓴맛이 강해지므로 양과 시간을 조절하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 인삼은 습기와 벌레에 약하므로 여름에는 냉장 보관하십시오.",
       "keywords": "인삼차 수삼 금산인삼 人蔘"
     },
     "en": {
       "name": "Ginseng Tea",
-      "oneLine": "Ginseng from Geumsan and Punggi, sliced thin, dried and decocted — pale amber liquor with bittersweet taste and earthy depth.",
+      "oneLine": "Ginseng sliced thin, dried and simmered caffeine-free, with pale yellow-brown liquor, bitter sweetness and deep earthy notes.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; simmering deepens it.",
-      "origin": "Ginseng regions such as Geumsan and Punggi; dried root, sliced.",
+      "origin": "Korean ginseng districts such as Geumsan in Chungnam and Punggi in Gyeongbuk are renowned, and it is also grown in northeast China. The root of Panax ginseng is used.",
       "process": "Root sliced, dried, then simmered.",
       "story": "A precious herbal root turned everyday tea — long served to guests as well.",
-      "flavor": "Bittersweet taste, earthy scent, pale amber liquor.",
+      "flavor": "Bitter sweetness comes first, followed by deep earthy notes; the liquor is pale yellow-brown.",
       "pairing": "Sip it slowly on its own, or with something sweet alongside — honey, jujubes or dried persimmon. The sweetness rounds off its bittersweet taste and earthy scent, but with an ordinary meal the ginseng aroma covers the food, so it is better kept separate.",
-      "brewTip": "Thinner slices extract better.",
-      "keep": "Sealed, dry and cool.",
+      "brewTip": "Simmer sliced ginseng about 10 minutes near 95 °C. Long simmering strengthens bitterness, so control amount and time.",
+      "keep": "Keep sealed, cool and dry. Dried ginseng is sensitive to moisture and insects, so refrigerate in summer.",
       "keywords": "ginseng tea insam korean ginseng root"
     },
     "zh-CN": {
       "name": "人参茶",
-      "oneLine": "金山、丰基产地的人参切薄晒干煎煮——淡黄褐汤色中，苦甜与土香深深交融。",
+      "oneLine": "以人参切薄片晾干煎煮的无咖啡因饮品，汤色淡黄褐，苦甜与土香深相交融。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煎煮更浓。",
-      "origin": "锦山、丰基等人参产地，干人参切片使用。",
+      "origin": "忠南锦山、庆北丰基等韩国人参产地著名，中国东北亦有栽培。使用高丽参（Panax ginseng）的根。",
       "process": "人参切片晒干后煎煮。",
       "story": "贵重药材人参成为日常茶饮，也用于待客。",
-      "flavor": "苦甜、土香，汤色浅黄褐。",
+      "flavor": "先呈苦甜，其后深沉土香，汤色淡黄褐。",
       "pairing": "单独慢慢品，或配蜂蜜、红枣、柿饼等甜味食物。甜味圆润它苦甜的味道与大地香气，但配普通餐食时，人参香气会盖住食物，最好分开享用。",
-      "brewTip": "切得越薄越易出味。",
-      "keep": "密封干燥阴凉。",
+      "brewTip": "人参片以95度左右热水煎约10分钟。久煎苦味增强，宜控制量与时间。",
+      "keep": "密封置于阴凉干燥处。干人参怕潮怕虫，夏季宜冷藏。",
       "keywords": "人参茶 人参 锦山"
     },
     "zh-TW": {
       "name": "人參茶",
-      "oneLine": "金山、豐基產地的人參切薄曬乾煎煮——淡黃褐湯色中，苦甜與土香深深交融。",
+      "oneLine": "以人參切薄片晾乾煎煮的無咖啡因飲品，湯色淡黃褐，苦甜與土香深相交融。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煎煮更濃。",
-      "origin": "錦山、豐基等人參產地，乾人參切片使用。",
+      "origin": "忠南錦山、慶北豐基等韓國人參產地著名，中國東北亦有栽培。使用高麗參（Panax ginseng）的根。",
       "process": "人參切片曬乾後煎煮。",
       "story": "貴重藥材人參成為日常茶飲，也用於待客。",
-      "flavor": "苦甜、土香，湯色淺黃褐。",
+      "flavor": "先呈苦甜，其後深沉土香，湯色淡黃褐。",
       "pairing": "單獨慢慢啜飲，或配蜂蜜、大棗、柿餅等甜食。甜味圓潤化它苦甜的滋味與大地香氣；但配普通餐食時，人蔘香氣會蓋過食物，建議分開享用。",
-      "brewTip": "切得越薄越易出味。",
-      "keep": "密封乾燥陰涼。",
+      "brewTip": "人參片以95度左右熱水煎約10分鐘。久煎苦味增強，宜控制量與時間。",
+      "keep": "密封置於陰涼乾燥處。乾人參怕潮怕蟲，夏季宜冷藏。",
       "keywords": "人參茶 人參 錦山"
     },
     "originCountryCode": "kr"
@@ -39499,84 +39499,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "자몽을 설탕에 절인 청을 물에 타 마시는 차입니다.",
-        "유자차처럼 청으로 만드는 한국식 과일차로, 자몽 특유의 쌉쌀함이 남습니다."
+        "자몽 과육과 껍질을 설탕에 재어 청을 만든 뒤 물에 타서 마십니다. 껍질과 속껍질의 비율이 쓴맛의 세기를 정합니다.",
+        "자몽청은 유자차의 청 문화를 다른 감귤류에 응용한 한국 카페식 음료로, 과일청 메뉴가 퍼지면서 자리 잡았습니다."
       ],
       "en": [
-        "Grapefruit preserved in sugar, the syrup stirred into water.",
-        "A Korean-style cheong fruit tea like yuja tea, keeping grapefruit's bitter edge."
+        "Grapefruit flesh and peel are preserved in sugar as cheong, then dissolved in water. The ratio of peel and pith sets the strength of bitterness.",
+        "Grapefruit cheong is a Korean café-style drink applying yuja tea's cheong culture to another citrus, settling as fruit-cheong menus spread."
       ],
       "zh-CN": [
-        "葡萄柚用糖渍成青冲水的茶。",
-        "像柚子茶一样的韩式青果茶，保留葡萄柚的微苦。"
+        "葡萄柚果肉与果皮以糖腌制成酱后冲水饮用。果皮与内皮比例决定苦味强弱。",
+        "葡萄柚酱是把柚子茶的果酱文化应用于另一种柑橘的韩国咖啡馆式饮品，随水果酱菜单流传而占有一席之地。"
       ],
       "zh-TW": [
-        "葡萄柚用糖漬成青沖水的茶。",
-        "像柚子茶一樣的韓式青果茶，保留葡萄柚的微苦。"
+        "葡萄柚果肉與果皮以糖醃制成醬後沖水飲用。果皮與內皮比例決定苦味強弱。",
+        "葡萄柚醬是把柚子茶的果醬文化應用於另一種柑橘的韓國咖啡館式飲品，隨水果醬菜單流傳而占有一席之地。"
       ]
     },
     "ko": {
       "name": "자몽",
-      "oneLine": "유자차 방식을 자몽에 응용한 한국 카페식 과일청 차 — 연한 분홍빛 수색에 상큼한 신맛과 쌉쌀한 끝맛이 또렷합니다.",
+      "oneLine": "자몽을 설탕에 절인 청을 물에 타는 카페인 없는 과일 음료로, 연한 분홍빛 수색에 상큼한 신맛과 쌉싸름한 끝맛이 또렷합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 2큰술",
       "rounds": "1회",
       "steepBasis": "따뜻한 물에 청을 풀어 마십니다. 차갑게 타도 좋습니다.",
-      "origin": "한국의 카페에서 유자차 방식을 자몽에 응용한 과일차입니다.",
+      "origin": "자몽은 서인도 제도가 원산으로 알려져 있으며, 한국에서는 카페 과일청 문화 속에서 유자차 방식을 응용한 음료로 자리 잡았습니다.",
       "process": "자몽 과육과 껍질을 설탕에 절여 청을 낸 뒤 물에 탑니다.",
       "story": "유자청의 방식을 수입 과일 자몽에 적용하면서 널리 퍼졌습니다.",
-      "flavor": "상큼한 신맛과 쌉쌀한 끝맛, 연한 분홍빛 수색.",
+      "flavor": "상큼한 신맛이 먼저 오르고 쌉싸름한 끝맛이 이어지며, 수색은 연한 분홍빛을 띱니다.",
       "pairing": "브런치의 팬케이크·프렌치토스트·과일 샐러드와 잘 어울리고, 탄산수에 타면 에이드로도 즐길 수 있습니다. 상큼한 신맛과 쌉쌀한 끝맛이 버터 풍미의 브런치를 가볍게 정리해 주지만, 우유를 넣은 진한 디저트와는 산미가 겉돌아 아쉽습니다.",
-      "brewTip": "껍질의 흰 부분이 많으면 쓴맛이 강해집니다.",
-      "keep": "청은 냉장 보관하세요.",
+      "brewTip": "자몽청을 뜨거운 물이나 탄산수에 타서 드십시오. 껍질 비율이 높으면 쓴맛이 강해지므로 농도를 물의 양으로 조절하십시오.",
+      "keep": "청은 개봉 후 냉장하고 마른 숟가락으로 덜어 쓰십시오. 곰팡이나 이상한 발효 냄새가 나면 드시지 마십시오.",
       "keywords": "자몽차 자몽청 과일차 카페"
     },
     "en": {
       "name": "Grapefruit Tea",
-      "oneLine": "The yuja-cheong method applied to grapefruit in Korean cafés — pale pink liquor, bright tartness and a distinctly bitter finish.",
+      "oneLine": "Grapefruit preserved in sugar as cheong and dissolved in water, a caffeine-free fruit drink with pale pink liquor, bright acidity and a bitter finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 tbsp syrup to 200 ml",
       "rounds": "1 serving",
       "steepBasis": "Stir the syrup into warm water; also good cold.",
-      "origin": "Korean cafés applied the yuja-cheong method to grapefruit.",
+      "origin": "Grapefruit is said to originate in the West Indies; in Korea it settled as a drink applying the yuja-cheong method within café fruit-cheong culture.",
       "process": "Flesh and peel sugared into syrup, then diluted.",
       "story": "Spread as the yuja syrup method met the imported grapefruit.",
-      "flavor": "Bright tartness, a bitter finish, pale pink liquor.",
+      "flavor": "Bright acidity comes first, followed by a bitter finish; the liquor is pale pink.",
       "pairing": "It suits a brunch of pancakes, French toast and fruit salad, and mixed with sparkling water it becomes an ade. Its bright tartness and bitter finish tidy up buttery brunch dishes, but with rich milky desserts the acidity floats apart.",
-      "brewTip": "Too much white pith makes it harshly bitter.",
-      "keep": "Refrigerate the syrup.",
+      "brewTip": "Dissolve grapefruit cheong in hot water or sparkling water. A high peel ratio strengthens bitterness, so adjust concentration with the amount of water.",
+      "keep": "Refrigerate cheong after opening and use a dry spoon. Do not drink it if mould or an abnormal fermented smell appears.",
       "keywords": "grapefruit tea jamong cheong citrus"
     },
     "zh-CN": {
       "name": "葡萄柚茶",
-      "oneLine": "将柚子茶做法用于葡萄柚的韩国咖啡馆式果酱茶——淡粉汤色中，清爽酸味与微苦尾韵分明。",
+      "oneLine": "以葡萄柚以糖腌制的果酱冲水而成的无咖啡因水果饮品，汤色淡粉，酸味清爽，尾端微苦。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配青2勺",
       "rounds": "1次",
       "steepBasis": "把青溶入温水，也可冷饮。",
-      "origin": "韩国咖啡馆把柚子青的做法用到葡萄柚上。",
+      "origin": "葡萄柚据传原产西印度群岛，在韩国作为应用柚子酱方式的饮品，在咖啡馆水果酱文化中占有一席之地。",
       "process": "果肉与皮用糖渍成青后冲水。",
       "story": "柚子青的做法遇上进口葡萄柚后流行开来。",
-      "flavor": "清爽酸味、微苦收尾，汤色浅粉。",
+      "flavor": "先呈清爽酸味，其后微苦收尾，汤色淡粉。",
       "pairing": "适合美式松饼、法式吐司和水果沙拉的早午餐，与苏打水混合就成了气泡饮。明亮的酸味与苦味收尾收拾黄油早午餐菜肴，但与浓郁的牛奶甜点同享时，酸味会飘散开来。",
-      "brewTip": "白色内皮太多会过苦。",
-      "keep": "青要冷藏。",
+      "brewTip": "葡萄柚酱以热水或气泡水冲开。果皮比例高则苦味强，宜以水量调节浓度。",
+      "keep": "果酱开封后冷藏，以干勺取用。出现霉菌或异常发酵气味则勿饮。",
       "keywords": "葡萄柚茶 葡萄柚青 果茶"
     },
     "zh-TW": {
       "name": "葡萄柚茶",
-      "oneLine": "將柚子茶做法用於葡萄柚的韓國咖啡館式果醬茶——淡粉湯色中，清爽酸味與微苦尾韻分明。",
+      "oneLine": "以葡萄柚以糖醃制的果醬沖水而成的無咖啡因水果飲品，湯色淡粉，酸味清爽，尾端微苦。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配青2匙",
       "rounds": "1次",
       "steepBasis": "把青溶入溫水，也可冷飲。",
-      "origin": "韓國咖啡館把柚子青的做法用到葡萄柚上。",
+      "origin": "葡萄柚據傳原產西印度羣島，在韓國作為應用柚子醬方式的飲品，在咖啡館水果醬文化中占有一席之地。",
       "process": "果肉與皮用糖漬成青後沖水。",
       "story": "柚子青的做法遇上進口葡萄柚後流行開來。",
-      "flavor": "清爽酸味、微苦收尾，湯色淺粉。",
+      "flavor": "先呈清爽酸味，其後微苦收尾，湯色淡粉。",
       "pairing": "適合鬆餅、法式吐司和水果沙拉的早午餐，與氣泡水混合便成氣泡飲。明亮的酸味與苦味收尾能收拾奶油早午餐料理；但配濃郁的牛奶甜點時，酸味會飄散分離。",
-      "brewTip": "白色內皮太多會過苦。",
-      "keep": "青要冷藏。",
+      "brewTip": "葡萄柚醬以熱水或氣泡水沖開。果皮比例高則苦味強，宜以水量調節濃度。",
+      "keep": "果醬開封後冷藏，以乾勺取用。出現霉菌或異常發酵氣味則勿飲。",
       "keywords": "葡萄柚茶 葡萄柚青 果茶"
     },
     "originCountryCode": "kr"
@@ -39615,84 +39615,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "작두콩을 썰어 덖어 끓인 차입니다.",
-        "칼처럼 긴 꼬투리를 맺는 콩으로, 어린 꼬투리와 콩을 말려 덖어 씁니다."
+        "긴 꼬투리와 콩을 썰어 말린 뒤 덖어 끓입니다. 덖음과 끓이는 시간이 고소함과 비린내의 균형을 정하므로 충분히 가열하는 것이 핵심입니다.",
+        "작두콩은 칼처럼 긴 꼬투리 모양에서 이름이 붙은 콩으로, 한국 남부에서 재배되며 차로 끓여 마시는 풍습이 이어졌습니다."
       ],
       "en": [
-        "Sword beans sliced, roasted and brewed.",
-        "A bean with long knife-like pods; young pods and beans are dried and roasted."
+        "Long pods and beans are sliced, dried, roasted and boiled. Roasting and boiling time set the balance of toastiness and raw bean note, so thorough heating is the crux.",
+        "Sword bean takes its name from the sword-like long pod, is grown in southern Korea, and the custom of boiling it as tea has continued."
       ],
       "zh-CN": [
-        "刀豆切片炒后煮成的茶。",
-        "结刀形长荚的豆，嫩荚与豆晒干炒制。"
+        "长豆荚与豆粒切片晾干后炒制煎煮。炒制与煎煮时间决定焦香与豆腥气的平衡，充分加热是关键。",
+        "刀豆因刀状长荚得名，在韩国南部栽培，煎茶而饮的习俗延续至今。"
       ],
       "zh-TW": [
-        "刀豆切片炒後煮成的茶。",
-        "結刀形長莢的豆，嫩莢與豆曬乾炒製。"
+        "長豆莢與豆粒切片晾乾後炒制煎煮。炒制與煎煮時間決定焦香與豆腥氣的平衡，充分加熱是關鍵。",
+        "刀豆因刀狀長莢得名，在韓國南部栽培，煎茶而飲的習俗延續至今。"
       ]
     },
     "ko": {
       "name": "작두콩",
-      "oneLine": "칼처럼 긴 꼬투리를 맺는 작두콩을 썰어 덖어 끓인 차 — 맑은 수색에 구수한 콩 향과 옅은 단맛이 맑게 우러납니다.",
+      "oneLine": "작두콩을 썰어 덖어 끓인 카페인 없는 음료로, 맑은 수색에 구수한 콩 향과 옅은 단맛이 맑게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 끓이면 구수함이 진해집니다.",
-      "origin": "한국 남부를 비롯한 재배지. 꼬투리와 콩을 말려 덖습니다.",
+      "origin": "열대 아시아가 원산으로 한국 남부를 비롯한 재배지에서 기릅니다. 꼬투리와 콩을 말려 덖어 씁니다.",
       "process": "콩과 꼬투리를 썰어 말린 뒤 덖어 우립니다.",
       "story": "작두처럼 생긴 꼬투리에서 이름이 왔고, 덖어 물처럼 마시는 차로 알려졌습니다.",
-      "flavor": "구수한 콩 향과 옅은 단맛, 맑은 수색.",
+      "flavor": "구수한 콩 향이 먼저 오르고 옅은 단맛이 이어지며, 수색은 맑은 연갈색을 띱니다.",
       "pairing": "밥과 국 위주의 평범한 식사에 물 대신 곁들이기 좋고, 차갑게 마셔도 구수함이 살아 있습니다. 구수한 콩 향과 옅은 단맛이 한식 반찬 어느 것과도 무난하게 어울리지만, 새콤한 과일 디저트와는 구수함이 묻혀 따로 마시는 편이 낫습니다.",
-      "brewTip": "덖은 정도가 약하면 비린 향이 날 수 있어 충분히 덖은 것을 쓰세요.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "덖은 작두콩을 95도 안팎의 물에 10분 끓이십시오. 충분히 가열해야 콩 특유의 비린내가 줄고 고소함이 살아납니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 말린 콩은 습기와 벌레에 약하므로 개봉 후에는 빨리 드시고 여름에는 냉장 보관하십시오.",
       "keywords": "작두콩차 도두 刀豆 볶은콩차"
     },
     "en": {
       "name": "Sword Bean Tea",
-      "oneLine": "Sword beans from long knife-like pods, sliced, roasted and brewed — clear liquor with a nutty bean scent and light sweetness.",
+      "oneLine": "Sword bean sliced, roasted and boiled caffeine-free, with clear liquor, savoury bean aroma and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; boiling deepens the roast.",
-      "origin": "Grown in southern Korea and beyond; pods and beans dried and roasted.",
+      "origin": "Native to tropical Asia and grown in southern Korea and other districts. Pods and beans are dried and roasted for use.",
       "process": "Beans and pods sliced, dried, roasted, then brewed.",
       "story": "Named for pods shaped like a fodder knife, it spread as an everyday roasted tea.",
-      "flavor": "Nutty bean scent, light sweetness, clear liquor.",
+      "flavor": "Savoury bean aroma comes first, followed by mild sweetness; the liquor is clear pale brown.",
       "pairing": "It can replace water beside an ordinary meal of rice and soup, and stays nutty even when iced. Its roasted bean scent and light sweetness sit comfortably with any Korean side dish, but next to tart fruit desserts the nuttiness is buried, so drink it apart.",
-      "brewTip": "Under-roasted beans can taste beany — choose well-roasted ones.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Boil roasted sword bean about 10 minutes near 95 °C. Thorough heating reduces the raw bean note and brings out toastiness.",
+      "keep": "Keep sealed and dry. Dried beans are sensitive to moisture and insects, so use them soon after opening and refrigerate in summer.",
       "keywords": "sword bean tea jakdu kong roasted bean"
     },
     "zh-CN": {
       "name": "刀豆茶",
-      "oneLine": "结着刀般长豆荚的刀豆切片炒后煮成——清澈汤色中，醇厚豆香与微甜清亮溶出。",
+      "oneLine": "以刀豆切片炒制煎煮的无咖啡因饮品，汤色清透，有醇和豆香与清淡甜味。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煮更香。",
-      "origin": "韩国南部等产地，荚与豆晒干炒制。",
+      "origin": "原产热带亚洲，韩国南部等栽培地有种植。豆荚与豆粒晾干炒制使用。",
       "process": "豆与荚切片晒干炒后冲泡。",
       "story": "因荚形似铡刀得名，成为当水喝的炒豆茶。",
-      "flavor": "豆香、微甜，汤色清亮。",
+      "flavor": "先呈醇和豆香，其后清淡甜味，汤色清透淡褐。",
       "pairing": "可以代替水放在米饭和汤的普通餐食旁，冰镇后依然有坚果香。烤豆香气与淡淡甘甜与任何韩式配菜都舒适相配，但在酸味水果甜点旁，坚果香会被掩埋，请分开饮用。",
-      "brewTip": "炒得不够会有豆腥味，要选炒透的。",
-      "keep": "密封干燥。",
+      "brewTip": "炒刀豆以95度左右热水煮约10分钟。充分加热可减少豆腥气并显出焦香。",
+      "keep": "密封置于干燥处。干豆怕潮怕虫，开封后宜尽快饮用，夏季冷藏。",
       "keywords": "刀豆茶 刀豆 炒豆茶"
     },
     "zh-TW": {
       "name": "刀豆茶",
-      "oneLine": "結著刀般長豆莢的刀豆切片炒後煮成——清澈湯色中，醇厚豆香與微甜清亮溶出。",
+      "oneLine": "以刀豆切片炒制煎煮的無咖啡因飲品，湯色清透，有醇和豆香與清淡甜味。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煮更香。",
-      "origin": "韓國南部等產地，莢與豆曬乾炒製。",
+      "origin": "原產熱帶亞洲，韓國南部等栽培地有種植。豆莢與豆粒晾乾炒制使用。",
       "process": "豆與莢切片曬乾炒後沖泡。",
       "story": "因莢形似鍘刀得名，成為當水喝的炒豆茶。",
-      "flavor": "豆香、微甜，湯色清亮。",
+      "flavor": "先呈醇和豆香，其後清淡甜味，湯色清透淡褐。",
       "pairing": "可以代替水，配一頓有飯有湯的普通餐食，冰飲也依然有堅果香。烤豆香氣與淡淡甜味與任何韓式配菜都自在相配；但配酸味水果甜點時，堅果香會被掩蓋，建議分開喝。",
-      "brewTip": "炒得不夠會有豆腥味，要選炒透的。",
-      "keep": "密封乾燥。",
+      "brewTip": "炒刀豆以95度左右熱水煮約10分鐘。充分加熱可減少豆腥氣並顯出焦香。",
+      "keep": "密封置於乾燥處。乾豆怕潮怕蟲，開封後宜盡快飲用，夏季冷藏。",
       "keywords": "刀豆茶 刀豆 炒豆茶"
     },
     "originCountryCode": "kr"
@@ -39730,84 +39730,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "덜 익은 제주 청귤을 설탕에 재워 만든 청을 타 마시는 차입니다.",
-        "익은 귤차보다 신맛이 또렷하고 껍질 향이 강합니다."
+        "덜 익은 청귤을 썰어 설탕에 재어 청을 만든 뒤 물에 타서 마십니다. 수확 시기와 껍질 비율이 신맛과 쓴맛의 균형을 정합니다.",
+        "청귤청은 제주 감귤 문화와 청 문화가 만나 만들어진 음료로, 익은 귤차와 다른 신맛의 개성으로 자리 잡았습니다."
       ],
       "en": [
-        "Unripe Jeju tangerines sliced and sugared into a preserve for tea.",
-        "Greener than ripe-tangerine tea, with a sharper citrus bite."
+        "Unripe green tangerines are sliced, preserved in sugar as cheong, then dissolved in water. Harvest timing and peel ratio set the balance of acidity and bitterness.",
+        "Green-tangerine cheong is a drink born where Jeju citrus culture met cheong culture, settling with an acidity distinct from ripe tangerine tea."
       ],
       "zh-CN": [
-        "未熟的济州青橘切片加糖腌成蜜饯，冲水调饮。",
-        "比熟橘茶更酸，橘皮香更突出。"
+        "未熟青橘切片以糖腌制成酱后冲水饮用。收获时期与果皮比例决定酸苦平衡。",
+        "青橘酱是济州柑橘文化与果酱文化相遇造就的饮品，以不同于熟橘茶的酸味个性占有一席之地。"
       ],
       "zh-TW": [
-        "未熟的濟州青橘切片加糖醃成蜜餞，沖水調飲。",
-        "比熟橘茶更酸，橘皮香更突出。"
+        "未熟青橘切片以糖醃制成醬後沖水飲用。收獲時期與果皮比例決定酸苦平衡。",
+        "青橘醬是濟州柑橘文化與果醬文化相遇造就的飲品，以不同於熟橘茶的酸味個性占有一席之地。"
       ]
     },
     "ko": {
       "name": "청귤",
-      "oneLine": "익은 귤차보다 신맛이 또렷한, 덜 익은 제주 청귤을 재운 청의 차 — 또렷한 신맛과 껍질 향 뒤에 단맛이 옵니다.",
+      "oneLine": "덜 익은 제주 청귤을 설탕에 재어 만든 청을 타는 카페인 없는 음료로, 또렷한 신맛과 껍질 향 뒤에 단맛이 옵니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 청귤청 2~3큰술",
       "rounds": "1회",
       "steepBasis": "90도 물에 청을 풀어 약 3분. 청의 양으로 신맛을 조절합니다.",
-      "origin": "제주. 익기 전의 청귤을 설탕에 재워 청으로 만듭니다.",
+      "origin": "제주가 대표 산지이며, 익기 전의 청귤을 설탕에 재어 청으로 만듭니다. 감귤류 재배 문화와 청 문화가 만난 음료입니다.",
       "process": "청귤을 얇게 썰어 설탕에 재운 청을 뜨거운 물에 탑니다.",
       "story": "풋귤을 버리지 않고 청으로 만들어 마시는 법이 제주 가정에서 이어졌습니다.",
-      "flavor": "또렷한 신맛과 귤 껍질의 향, 뒤에 오는 단맛.",
+      "flavor": "또렷한 신맛과 귤 껍질의 향이 먼저 오르고 단맛이 뒤를 받칩니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "겨울철 식후에 치즈케이크·요거트·귤 디저트와 곁들이면 상큼하고, 따뜻하게 마시면 몸이 데워지는 느낌입니다. 또렷한 신맛과 껍질 향이 크림 디저트의 느끼함을 끊어 주고 뒤에 오는 단맛이 균형을 잡지만, 담백한 죽과는 산미가 튀어 아쉽습니다.",
-      "brewTip": "탄산수에 타면 청귤 에이드가 됩니다.",
-      "keep": "청은 냉장 보관하고 깨끗한 수저로 덜어 씁니다.",
+      "brewTip": "청귤청을 뜨거운 물이나 탄산수에 타서 드십시오. 껍질 비율이 높으면 쓴맛이 강해지므로 농도를 물의 양으로 조절하십시오.",
+      "keep": "청은 개봉 후 냉장하고 마른 숟가락으로 덜어 쓰십시오. 곰팡이나 이상한 발효 냄새가 나면 드시지 마십시오.",
       "keywords": "청귤차 청귤 제주 풋귤 과일청"
     },
     "en": {
       "name": "Green Tangerine Tea",
-      "oneLine": "Unripe Jeju green tangerines sugared into a preserve, sharper than ripe-tangerine tea — bright acidity and peel aroma, then sweetness.",
+      "oneLine": "Unripe Jeju green tangerines preserved in sugar as cheong and dissolved in water, a caffeine-free drink with clear acidity and peel aroma before sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2–3 tbsp preserve to 200 ml",
       "rounds": "1 cup",
       "steepBasis": "Stir the preserve into 90 °C water; ready in about 3 minutes.",
-      "origin": "Jeju; unripe green tangerines preserved in sugar.",
+      "origin": "Jeju is the representative origin; tangerines before ripening are preserved in sugar as cheong. It is a drink where citrus-growing culture met cheong culture.",
       "process": "Green tangerines sliced and sugared into a preserve, stirred into hot water.",
       "story": "Jeju households turned unripe tangerines into a sweet preserve rather than wasting them.",
-      "flavor": "Bright acidity, peel aroma, then sweetness.",
+      "flavor": "Clear acidity and tangerine-peel aroma come first, with sweetness behind. The liquor is pale yellow-green.",
       "pairing": "After a winter meal it is bright beside cheesecake, yogurt or tangerine desserts, and served warm it feels cozy. Its clear acidity and peel aroma cut the richness of creamy desserts while the sweetness that follows restores balance, but against plain porridge the acidity sticks out.",
-      "brewTip": "In sparkling water it becomes a green-tangerine ade.",
-      "keep": "Refrigerate the preserve; use a clean spoon.",
+      "brewTip": "Dissolve green-tangerine cheong in hot water or sparkling water. A high peel ratio strengthens bitterness, so adjust concentration with the amount of water.",
+      "keep": "Refrigerate cheong after opening and use a dry spoon. Do not drink it if mould or an abnormal fermented smell appears.",
       "keywords": "green tangerine tea cheonggyul Jeju citrus"
     },
     "zh-CN": {
       "name": "青橘茶",
-      "oneLine": "比熟橘茶酸味更分明、未熟济州青橘以糖腌制的果酱茶——鲜明酸味与橘皮香之后，甜味随之而来。",
+      "oneLine": "以未熟济州青橘以糖腌制的果酱冲水而成的无咖啡因饮品，酸味鲜明，橘皮香在前，甜味随后。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配2~3勺蜜饯",
       "rounds": "1杯",
       "steepBasis": "90度热水冲调，约3分钟即可。",
-      "origin": "济州，用未成熟的青橘加糖腌制。",
+      "origin": "济州为代表产地，未熟青橘以糖腌制成酱。是柑橘栽培文化与果酱文化相遇的饮品。",
       "process": "青橘切片加糖腌成蜜饯，冲热水调饮。",
       "story": "济州人家把未熟的橘子做成蜜饯泡茶，不浪费果子。",
-      "flavor": "酸味明亮、橘皮香，之后回甜。",
+      "flavor": "先呈鲜明酸味与橘皮香，甜味在后衬托。汤色淡黄绿。",
       "pairing": "冬日餐后放在芝士蛋糕、酸奶或橘子甜点旁很明亮，温热饮用也舒适。清亮的酸味与果皮香气削减奶油甜点的浓郁，随后的甘甜恢复平衡，但在朴素的粥面前，酸味会突出。",
-      "brewTip": "加苏打水就是青橘气泡饮。",
-      "keep": "蜜饯冷藏，用干净勺子取用。",
+      "brewTip": "青橘酱以热水或气泡水冲开。果皮比例高则苦味强，宜以水量调节浓度。",
+      "keep": "果酱开封后冷藏，以干勺取用。出现霉菌或异常发酵气味则勿饮。",
       "keywords": "青橘茶 济州 柑橘"
     },
     "zh-TW": {
       "name": "青橘茶",
-      "oneLine": "比熟橘茶酸味更分明、未熟濟州青橘以糖醃製的果醬茶——鮮明酸味與橘皮香之後，甜味隨之而來。",
+      "oneLine": "以未熟濟州青橘以糖醃制的果醬沖水而成的無咖啡因飲品，酸味鮮明，橘皮香在前，甜味隨後。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配2~3勺蜜餞",
       "rounds": "1杯",
       "steepBasis": "90度熱水沖調，約3分鐘即可。",
-      "origin": "濟州，用未成熟的青橘加糖醃製。",
+      "origin": "濟州為代表產地，未熟青橘以糖醃制成醬。是柑橘栽培文化與果醬文化相遇的飲品。",
       "process": "青橘切片加糖醃成蜜餞，沖熱水調飲。",
       "story": "濟州人家把未熟的橘子做成蜜餞泡茶，不浪費果子。",
-      "flavor": "酸味明亮、橘皮香，之後回甜。",
+      "flavor": "先呈鮮明酸味與橘皮香，甜味在後襯托。湯色淡黃綠。",
       "pairing": "冬季餐後，配起司蛋糕、優格或柑橘甜點明亮可口，溫熱飲用也溫馨。清澈的酸味與果皮香氣切開奶油甜點的濃郁，隨後的甜味恢復平衡；但對上樸實的粥時，酸味會顯得突出。",
-      "brewTip": "加蘇打水就是青橘氣泡飲。",
-      "keep": "蜜餞冷藏，用乾淨勺子取用。",
+      "brewTip": "青橘醬以熱水或氣泡水沖開。果皮比例高則苦味強，宜以水量調節濃度。",
+      "keep": "果醬開封後冷藏，以乾勺取用。出現霉菌或異常發酵氣味則勿飲。",
       "keywords": "青橘茶 濟州 柑橘"
     },
     "originCountryCode": "kr"
@@ -39846,84 +39846,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "치커리 뿌리를 덖어 우린 차로, 커피처럼 쓰고 구수합니다.",
-        "프랑스를 비롯한 유럽에서 커피 대용으로 마셔 온 뿌리차입니다."
+        "치커리 뿌리를 썰어 말린 뒤 덖어 갈색이 돌게 합니다. 덖음 정도가 쓴맛과 커피 같은 여운의 세기를 정합니다.",
+        "치커리는 유럽에서 커피 대용으로 마셔 온 재료로, 프랑스와 뉴올리언스 커피 문화에 깊이 자리 잡았습니다."
       ],
       "en": [
-        "Roasted chicory root steeped in hot water; bitter and earthy like coffee.",
-        "A European coffee substitute with a long history in France."
+        "Chicory root is sliced, dried, then roasted until brown. Roast level sets the strength of bitterness and coffee-like finish.",
+        "Chicory is a material long drunk in Europe as a coffee substitute, deeply rooted in French and New Orleans coffee culture."
       ],
       "zh-CN": [
-        "菊苣根炒制后冲泡，苦香像咖啡。",
-        "法国等欧洲地方历来用作咖啡代用品的根茶。"
+        "菊苣根切片晾干后炒至褐色。炒制程度决定苦味与咖啡般余韵的强弱。",
+        "菊苣是欧洲长期作咖啡代用品饮用的原料，深植于法国与新奥尔良咖啡文化。"
       ],
       "zh-TW": [
-        "菊苣根炒製後沖泡，苦香像咖啡。",
-        "法國等歐洲地方歷來用作咖啡代用品的根茶。"
+        "菊苣根切片晾乾後炒至褐色。炒制程度決定苦味與咖啡般餘韻的強弱。",
+        "菊苣是歐洲長期作咖啡代用品飲用的原料，深植於法國與新奧爾良咖啡文化。"
       ]
     },
     "ko": {
       "name": "치커리",
-      "oneLine": "프랑스를 비롯한 유럽에서 커피 대용으로 마셔 온 치커리 뿌리를 덖은 차 — 볶은 쓴맛과 흙 향, 커피 같은 여운이 남습니다.",
+      "oneLine": "치커리 뿌리를 덖어 우린 카페인 없는 음료로, 덖은 쓴맛과 흙 향, 커피 같은 여운이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 우유를 더하면 부드러워집니다.",
-      "origin": "유럽. 치커리 뿌리를 덖어 커피 대용으로 마셔 왔습니다.",
+      "origin": "유럽이 원산으로 프랑스를 비롯한 유럽에서 커피 대용으로 마셔 왔습니다. 뿌리를 덖어 씁니다.",
       "process": "치커리 뿌리를 말려 덖은 뒤 뜨거운 물에 우립니다.",
       "story": "유럽에서는 커피가 귀하던 시절 덖은 치커리 뿌리를 커피에 섞거나 대신 마셨습니다.",
-      "flavor": "덖은 뿌리의 쓴맛과 흙 향, 커피 같은 여운.",
+      "flavor": "덖은 뿌리의 쓴맛과 흙 향이 먼저 오르고 커피 같은 여운이 이어집니다. 수색은 진한 갈색을 띱니다.",
       "pairing": "아침에 토스트·달걀 요리·베이컨과 곁들이면 커피 대용으로 좋고, 우유를 타면 부드러워집니다. 덖은 뿌리의 쓴맛과 커피 같은 여운이 아침 식사의 고소함과 결이 맞지만, 섬세한 꽃차 다과와는 쓴맛이 앞서 따로 즐기는 게 좋습니다.",
-      "brewTip": "우유를 더하면 카페 라테 같은 분위기가 납니다.",
-      "keep": "밀봉해 건조하게. 덖은 뿌리는 냄새를 흡수합니다.",
+      "brewTip": "95도 안팎의 물에 5분 우리거나 약하게 끓이십시오. 커피와 섞으면 쓴맛과 바디가 더해지고, 단독으로 드시면 흙 향이 또렷합니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 덖은 뿌리는 냄새를 잘 흡수하고 습기에 약하므로 향이 강한 식품과 떨어뜨려 보관하십시오.",
       "keywords": "치커리차 치커리 뿌리 커피대용 무카페인"
     },
     "en": {
       "name": "Chicory Root Tea",
-      "oneLine": "Chicory root roasted, long drunk in France and Europe as a coffee substitute — roasted bitterness, earthiness and a coffee-like finish.",
+      "oneLine": "Chicory root roasted and brewed caffeine-free, with roasted bitterness, earthy aroma and a coffee-like finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; milk softens it.",
-      "origin": "Europe; the root has long been roasted as a coffee substitute.",
+      "origin": "Native to Europe and long drunk as a coffee substitute in France and elsewhere in Europe. The root is roasted for use.",
       "process": "Chicory root dried, roasted, then steeped.",
       "story": "When coffee was scarce in Europe, roasted chicory root was blended into coffee or drunk on its own.",
-      "flavor": "Roasted bitterness, earthiness, a coffee-like finish.",
+      "flavor": "Roasted-root bitterness and earthy aroma come first, followed by a coffee-like finish. The liquor is deep brown.",
       "pairing": "In the morning with toast, eggs and bacon it stands in well for coffee, and milk softens it. The roasted root's bitterness and coffee-like finish match the savoriness of breakfast, but beside delicate floral sweets the bitterness leads, so enjoy it apart.",
-      "brewTip": "With milk it drinks like a café latte.",
-      "keep": "Sealed and dry; roasted root absorbs smells.",
+      "brewTip": "Steep 5 minutes near 95 °C or simmer gently. Blended with coffee it adds bitterness and body; alone, the earthiness is clear.",
+      "keep": "Keep sealed and dry. Roasted root absorbs odours and is sensitive to moisture, so store it away from strongly scented foods.",
       "keywords": "chicory root tea coffee substitute caffeine free"
     },
     "zh-CN": {
       "name": "菊苣茶",
-      "oneLine": "在法国等欧洲作咖啡代用品饮用的菊苣根炒制而成——炒根的苦味与土香，留下咖啡般的余韵。",
+      "oneLine": "以菊苣根炒制冲泡的无咖啡因饮品，有炒制苦味、土香与咖啡般的余韵。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，加牛奶更柔和。",
-      "origin": "欧洲，菊苣根历来炒制后作咖啡代用品。",
+      "origin": "原产欧洲，在法国等欧洲地区长期作咖啡代用品饮用。根部炒制使用。",
       "process": "菊苣根晒干炒制后冲泡。",
       "story": "咖啡稀缺的年代，欧洲人把炒菊苣根掺入咖啡或单独饮用。",
-      "flavor": "焙炒苦味与泥土香，余韵像咖啡。",
+      "flavor": "先呈炒根苦味与土香，其后咖啡般余韵。汤色深褐。",
       "pairing": "清晨配吐司、鸡蛋和培根，能很好地代替咖啡，加牛奶会更柔和。烤根茎的苦味与咖啡般的收尾与早餐的咸鲜相配，但在精致的花香甜点旁，苦味会主导，请分开享用。",
-      "brewTip": "加牛奶像拿铁。",
-      "keep": "密封干燥，易吸味。",
+      "brewTip": "以95度左右热水泡5分钟或小火煮。与咖啡拼配增添苦味与醇厚度，单饮土香鲜明。",
+      "keep": "密封置于干燥处。炒根易吸味怕潮，应远离气味浓烈的食品存放。",
       "keywords": "菊苣茶 菊苣根 咖啡代用"
     },
     "zh-TW": {
       "name": "菊苣茶",
-      "oneLine": "在法國等歐洲作咖啡代用品飲用的菊苣根炒製而成——炒根的苦味與土香，留下咖啡般的餘韻。",
+      "oneLine": "以菊苣根炒制沖泡的無咖啡因飲品，有炒制苦味、土香與咖啡般的餘韻。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，加牛奶更柔和。",
-      "origin": "歐洲，菊苣根歷來炒製後作咖啡代用品。",
+      "origin": "原產歐洲，在法國等歐洲地區長期作咖啡代用品飲用。根部炒制使用。",
       "process": "菊苣根曬乾炒製後沖泡。",
       "story": "咖啡稀缺的年代，歐洲人把炒菊苣根摻入咖啡或單獨飲用。",
-      "flavor": "焙炒苦味與泥土香，餘韻像咖啡。",
+      "flavor": "先呈炒根苦味與土香，其後咖啡般餘韻。湯色深褐。",
       "pairing": "早晨配吐司、蛋和培根，能很好地代替咖啡，加牛奶會更柔和。烤根的苦味與近似咖啡的收尾，與早餐的鹹香相配；但配精緻的花香甜點時苦味會主導，建議分開享用。",
-      "brewTip": "加牛奶像拿鐵。",
-      "keep": "密封乾燥，易吸味。",
+      "brewTip": "以95度左右熱水泡5分鐘或小火煮。與咖啡拼配增添苦味與醇厚度，單飲土香鮮明。",
+      "keep": "密封置於乾燥處。炒根易吸味怕潮，應遠離氣味濃烈的食品存放。",
       "keywords": "菊苣茶 菊苣根 咖啡代用"
     },
     "originCountryCode": "fr"
@@ -39962,84 +39962,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "팥을 덖어 우린 곡물차입니다. 구수하고 담백합니다.",
-        "우리기보다 끓이면 색이 진하고 맛이 깊어집니다."
+        "가을에 거둔 팥을 덖어 끓입니다. 덖음 정도가 구수함의 세기를, 끓이는 시간이 색과 맛의 진함을 정합니다.",
+        "팥은 한국 식문화에서 팥죽과 떡의 재료로 깊이 자리 잡았고, 덖어 끓인 차는 곡물차 문화의 한 갈래로 이어졌습니다."
       ],
       "en": [
-        "Roasted azuki beans brewed like a grain tea; nutty and plain.",
-        "Boil rather than steep for a deeper, darker cup."
+        "Autumn-harvested beans are roasted and boiled. Roast level sets the savouriness and boiling time the depth of colour and taste.",
+        "Adzuki is deeply rooted in Korean food culture as material for porridge and rice cakes, and the roasted, boiled tea continued as a branch of grain-tea culture."
       ],
       "zh-CN": [
-        "炒红豆冲泡的谷物茶，焦香朴实。",
-        "煮比泡颜色更深、味道更浓。"
+        "秋季收获的红豆炒制煎煮。炒制程度决定醇和强弱，煎煮时间决定色泽与滋味深浅。",
+        "红豆作为红豆粥与年糕的原料深植于韩国饮食文化，炒制煎煮的茶作为谷物茶文化的一支延续至今。"
       ],
       "zh-TW": [
-        "炒紅豆沖泡的穀物茶，焦香樸實。",
-        "煮比泡顏色更深、味道更濃。"
+        "秋季收獲的紅豆炒制煎煮。炒制程度決定醇和強弱，煎煮時間決定色澤與滋味深淺。",
+        "紅豆作為紅豆粥與年糕的原料深植於韓國飲食文化，炒制煎煮的茶作為谷物茶文化的一支延續至今。"
       ]
     },
     "ko": {
       "name": "팥",
-      "oneLine": "팥을 덖어 우린 곡물차, 끓이면 색이 진하고 맛이 깊어지는 차 — 볶은 곡물의 구수함과 담백함, 옅은 단맛이 차분합니다.",
+      "oneLine": "팥을 덖어 우린 카페인 없는 곡물 음료로, 덖은 곡물의 구수함과 담백함, 옅은 단맛이 차분하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분. 끓이면 색과 맛이 진해집니다.",
-      "origin": "한국 전역. 팥을 덖어 씁니다.",
+      "origin": "한국 전역에서 재배하며 동아시아가 원산입니다. 가을에 거둔 팥을 덖어 씁니다.",
       "process": "팥을 덖은 뒤 달이거나 뜨거운 물에 우립니다.",
       "story": "팥은 팥죽과 떡 고물로 먹어 왔고, 덖은 팥을 차로 우려 마시기도 합니다.",
-      "flavor": "볶은 곡물의 구수함과 담백함, 옅은 단맛.",
+      "flavor": "덖은 곡물의 구수함이 먼저 오르고 담백함과 옅은 단맛이 이어집니다. 수색은 연한 적갈색을 띱니다.",
       "pairing": "팥죽·팥떡·단팥 디저트와 잘 어울리고 겨울철 식사에 곁들이면 구수함이 이어집니다. 볶은 곡물의 구수함과 담백함이 팥 음식의 맛과 결이 같아 자연스럽게 어우러지지만, 새콤한 과일과는 구수함이 묻혀 따로 마시는 편이 낫습니다.",
-      "brewTip": "끓이면 색과 맛이 진해집니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "덖은 팥을 95도 안팎의 물에 10분 끓이십시오. 끓이면 색이 진해지고 맛이 깊어지며, 우리는 것만으로는 맛이 옅습니다.",
+      "keep": "밀봉해 건조한 곳에 두십시오. 말린 콩은 습기와 벌레에 약하므로 개봉 후에는 빨리 드시고 여름에는 냉장 보관하십시오.",
       "keywords": "팥차 팥 볶은팥 곡물차"
     },
     "en": {
       "name": "Red Bean Tea",
-      "oneLine": "Roasted azuki beans brewed as a grain tea, deeper and darker when boiled — roasted nuttiness, a plain body and light sweetness.",
+      "oneLine": "Adzuki beans roasted and brewed caffeine-free, with roasted-grain savouriness, plainness and mild sweetness in a calm finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes; boiling deepens the colour and flavour.",
-      "origin": "Across Korea; azuki beans roasted.",
+      "origin": "Grown across Korea and native to East Asia. Autumn-harvested beans are roasted for use.",
       "process": "Beans roasted, then decocted or steeped.",
       "story": "Azuki fills porridge and rice cakes in Korea; roasted, it also brews as tea.",
-      "flavor": "Roasted grain nuttiness, plain body, light sweetness.",
+      "flavor": "Roasted-grain savouriness comes first, followed by plainness and mild sweetness. The liquor is pale reddish brown.",
       "pairing": "It pairs well with red-bean porridge, red-bean rice cakes and sweet red-bean desserts, and beside a winter meal its toastiness carries through. The roasted grain's plain nuttiness shares the character of red-bean dishes, but next to tart fruit it is buried, so drink it apart.",
-      "brewTip": "Boiling deepens the colour and flavour.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Boil roasted beans about 10 minutes near 95 °C. Boiling deepens colour and taste; steeping alone leaves the flavour thin.",
+      "keep": "Keep sealed and dry. Dried beans are sensitive to moisture and insects, so use them soon after opening and refrigerate in summer.",
       "keywords": "red bean tea azuki pat Korea grain"
     },
     "zh-CN": {
       "name": "小豆茶",
-      "oneLine": "红豆炒后冲泡的谷物茶，煮则色浓味深——炒谷物的醇香与朴实、微甜沉稳怡人。",
+      "oneLine": "以红豆炒制冲泡的无咖啡因谷物饮品，有炒谷物的醇和、清淡与清淡甜味，收尾沉静。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟，煮后更浓。",
-      "origin": "韩国全境，用炒红豆。",
+      "origin": "韩国各地均有栽培，原产东亚。秋季收获的红豆炒制使用。",
       "process": "红豆炒后煎煮或冲泡。",
       "story": "红豆在韩国做粥和年糕馅，炒后也泡茶。",
-      "flavor": "炒谷焦香、朴实，微甜。",
+      "flavor": "先呈炒谷物醇和，其后清淡与清淡甜味。汤色淡红褐。",
       "pairing": "与红豆粥、红豆米糕和甜红豆甜点很搭配，在冬日餐食旁烘焙香贯穿始终。烤谷物朴素的坚果香与红豆菜肴气质相合，但在酸味水果旁会被掩埋，请分开饮用。",
-      "brewTip": "煮后颜色和味道更浓。",
-      "keep": "密封干燥。",
+      "brewTip": "炒红豆以95度左右热水煮约10分钟。煎煮色泽变深、滋味加深，仅冲泡滋味淡。",
+      "keep": "密封置于干燥处。干豆怕潮怕虫，开封后宜尽快饮用，夏季冷藏。",
       "keywords": "小豆茶 红豆 韩国"
     },
     "zh-TW": {
       "name": "小豆茶",
-      "oneLine": "紅豆炒後沖泡的穀物茶，煮則色濃味深——炒穀物的醇香與樸實、微甜沉穩怡人。",
+      "oneLine": "以紅豆炒制沖泡的無咖啡因谷物飲品，有炒谷物的醇和、清淡與清淡甜味，收尾沉靜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘，煮後更濃。",
-      "origin": "韓國全境，用炒紅豆。",
+      "origin": "韓國各地均有栽培，原產東亞。秋季收獲的紅豆炒制使用。",
       "process": "紅豆炒後煎煮或沖泡。",
       "story": "紅豆在韓國做粥和年糕餡，炒後也泡茶。",
-      "flavor": "炒穀焦香、樸實，微甜。",
+      "flavor": "先呈炒谷物醇和，其後清淡與清淡甜味。湯色淡紅褐。",
       "pairing": "與紅豆粥、紅豆年糕和紅豆甜點很搭，配冬季餐食時焦香貫穿。烤穀物樸實的堅果香與紅豆料理共享性格；但配酸味水果時會被掩蓋，建議分開喝。",
-      "brewTip": "煮後顏色和味道更濃。",
-      "keep": "密封乾燥。",
+      "brewTip": "炒紅豆以95度左右熱水煮約10分鐘。煎煮色澤變深、滋味加深，僅沖泡滋味淡。",
+      "keep": "密封置於乾燥處。乾豆怕潮怕蟲，開封後宜盡快飲用，夏季冷藏。",
       "keywords": "小豆茶 紅豆 韓國"
     },
     "originCountryCode": "kr"
@@ -40078,84 +40078,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "헛개나무 열매를 말려 달인 차입니다. 은은한 단맛과 나무 향이 납니다.",
-        "한국에서는 오래전부터 집에서 달여 마셨고, 술 마신 다음 날 아침에 찾는 풍습이 있었습니다."
+        "가을에 익은 열매자루와 열매를 거두어 말린 뒤 달여 마십니다. 열매자루의 비율이 단맛의 세기를 정합니다.",
+        "헛개나무는 한국에서 술 마신 다음 날 찾는 음료 재료로 이야기돼 왔고, 본초서에는 지구자라는 이름으로 기록됐습니다."
       ],
       "en": [
-        "Raisin-tree fruit dried and decocted in water; the cup is mildly sweet and woody.",
-        "In Korea it has long been decocted at home, often for the morning after drinking."
+        "Ripe fruit stalks and fruit are gathered in autumn, dried, then simmered. The proportion of fruit stalk sets the strength of sweetness.",
+        "Hovenia has been told in Korea as a drink material sought the day after drinking alcohol, and materia medica records it under the name zhijuzi."
       ],
       "zh-CN": [
-        "枳椇果晒干加水煎煮，微甜带木香。",
-        "韩国历来在家煎煮，酒后次日早晨常饮。"
+        "秋季采收成熟果柄与果实晾干后煎煮。果柄比例决定甜味强弱。",
+        "枳椇在韩国被讲述为酒后次日寻找的饮品原料，本草以“枳椇子”之名记载。"
       ],
       "zh-TW": [
-        "枳椇果曬乾加水煎煮，微甜帶木香。",
-        "韓國歷來在家煎煮，酒後次日早晨常飲。"
+        "秋季採收成熟果柄與果實晾乾後煎煮。果柄比例決定甜味強弱。",
+        "枳椇在韓國被講述為酒後次日尋找的飲品原料，本草以「枳椇子」之名記載。"
       ]
     },
     "ko": {
       "name": "헛개나무",
-      "oneLine": "오래전부터 집에서 달여 마시고 술 마신 다음 날 찾던 헛개나무 열매의 차 — 은은한 단맛과 나무 향이 부드럽게 남습니다.",
+      "oneLine": "헛개나무 열매자루와 열매를 말려 달인 카페인 없는 음료로, 은은한 단맛과 나무 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 300ml에 헛개 열매 10g",
       "rounds": "1회 (달여서)",
       "steepBasis": "끓는 물에 10분 달입니다. 달일수록 단맛이 우러납니다.",
-      "origin": "한국 전역. 헛개나무의 열매자루와 열매를 말려 씁니다.",
+      "origin": "한국 전역의 산지에서 나며 동아시아가 원산입니다. 헛개나무(Hovenia dulcis)의 열매자루와 열매를 말려 씁니다.",
       "process": "말린 헛개 열매를 물에 넣고 달입니다.",
       "story": "민간에서는 술을 마신 다음 날 헛개를 달여 마시던 풍습이 있었습니다.",
-      "flavor": "은은한 단맛과 나무 향, 부드러운 뒷맛.",
+      "flavor": "은은한 단맛이 먼저 오르고 나무 향이 부드럽게 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "술자리 다음 날 아침에 죽·해장국과 곁들이는 전통이 있고, 평범한 식사에도 무난히 어울립니다. 은은한 단맛과 나무 향이 자극 없는 아침 음식과 결이 같아 부드럽게 넘어가지만, 단 디저트와는 단맛이 겹쳐 따로 마시는 게 좋습니다.",
-      "brewTip": "식혀 마셔도 좋습니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "말린 헛개를 95도 안팎의 물에 10분 달이십시오. 오래 달이면 단맛이 진해지고 쓴맛도 함께 올라올 수 있습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 열매는 습기를 먹으면 곰팡이가 생길 수 있어 여름에는 냉장 보관하십시오.",
       "keywords": "헛개나무차 헛개 지구자 전통차"
     },
     "en": {
       "name": "Oriental Raisin Tree Tea",
-      "oneLine": "Raisin-tree fruit long decocted at home in Korea, often sought the morning after drinking — gentle sweetness, a woody note and a soft finish.",
+      "oneLine": "Oriental raisin tree fruit stalks and fruit dried and simmered caffeine-free, with quiet sweetness and soft woody aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g fruit to 300 ml",
       "rounds": "1 decoction",
       "steepBasis": "Boil 10 minutes; longer decoction draws more sweetness.",
-      "origin": "Across Korea; the fruit stalks and fruit of the raisin tree, dried.",
+      "origin": "Found in mountains across Korea and native to East Asia. The fruit stalks and fruit of Hovenia dulcis are dried for use.",
       "process": "Dried fruit decocted in water.",
       "story": "In Korean folk custom, raisin-tree fruit was decocted the morning after drinking.",
-      "flavor": "Gentle sweetness, a woody note, a soft finish.",
+      "flavor": "Quiet sweetness comes first, followed by soft woody aroma. The liquor is pale brown.",
       "pairing": "It is traditionally taken the morning after drinks, with porridge or a hangover soup, and it also fits an ordinary meal. Its gentle sweetness and woody note share the mild character of morning food and go down softly, but with a sweet dessert the sweetness doubles, so keep it separate.",
-      "brewTip": "Also good cooled.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Simmer dried hovenia about 10 minutes near 95 °C. Long simmering deepens sweetness and can bring bitterness as well.",
+      "keep": "Keep sealed, cool and dry. Dried fruit can mould if it absorbs moisture, so refrigerate in summer.",
       "keywords": "raisin tree tea heotgae Korea decoction"
     },
     "zh-CN": {
       "name": "枳椇茶",
-      "oneLine": "自古在家煎煮、饮酒次日清晨常饮的枳椇果茶——淡淡甜味与木香，余味柔和留存。",
+      "oneLine": "以枳椇果柄与果实晾干煎煮的无咖啡因饮品，甜味清淡，木香柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升水配枳椇果10克",
       "rounds": "1次（煎煮）",
       "steepBasis": "沸水煎10分钟，煮久甜味更出。",
-      "origin": "韩国全境，用晒干的枳椇果与果柄。",
+      "origin": "产于韩国各地山区，原产东亚。使用枳椇（Hovenia dulcis）的果柄与果实晾干。",
       "process": "干枳椇果加水煎煮。",
       "story": "韩国民间有酒后次日煎枳椇饮用的习俗。",
-      "flavor": "微甜、木香，收尾柔和。",
+      "flavor": "先呈清淡甜味，其后柔和木香。汤色淡褐。",
       "pairing": "传统上在饮酒后的清晨，与粥或解酒汤一起喝，也适合普通餐食。温和的甘甜与木质气息共享晨间食物的温和气质，柔和下咽，但与甜味甜点同享时，甜味会叠加，请分开享用。",
-      "brewTip": "放凉也好喝。",
-      "keep": "密封干燥。",
+      "brewTip": "干枳椇以95度左右热水煎约10分钟。久煎甜味变浓，亦可能带出苦味。",
+      "keep": "密封置于阴凉干燥处。干果受潮可能生霉，夏季宜冷藏。",
       "keywords": "枳椇茶 枳椇 韩国"
     },
     "zh-TW": {
       "name": "枳椇茶",
-      "oneLine": "自古在家煎煮、飲酒次日清晨常飲的枳椇果茶——淡淡甜味與木香，餘味柔和留存。",
+      "oneLine": "以枳椇果柄與果實晾乾煎煮的無咖啡因飲品，甜味清淡，木香柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升水配枳椇果10克",
       "rounds": "1次（煎煮）",
       "steepBasis": "沸水煎10分鐘，煮久甜味更出。",
-      "origin": "韓國全境，用曬乾的枳椇果與果柄。",
+      "origin": "產於韓國各地山區，原產東亞。使用枳椇（Hovenia dulcis）的果柄與果實晾乾。",
       "process": "乾枳椇果加水煎煮。",
       "story": "韓國民間有酒後次日煎枳椇飲用的習俗。",
-      "flavor": "微甜、木香，收尾柔和。",
+      "flavor": "先呈清淡甜味，其後柔和木香。湯色淡褐。",
       "pairing": "傳統上在飲酒後的隔天早晨，配粥或解酒湯飲用，也適合普通餐食。溫和的甜味與木質調，與晨間食物共享溫和性格，順口柔和；但配甜的甜點時甜味加倍，建議分開。",
-      "brewTip": "放涼也好喝。",
-      "keep": "密封乾燥。",
+      "brewTip": "乾枳椇以95度左右熱水煎約10分鐘。久煎甜味變濃，亦可能帶出苦味。",
+      "keep": "密封置於陰涼乾燥處。乾果受潮可能生霉，夏季宜冷藏。",
       "keywords": "枳椇茶 枳椇 韓國"
     },
     "originCountryCode": "kr"
@@ -40193,84 +40193,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "인삼을 찌고 말린 홍삼을 달이거나 농축액으로 타 마시는 차입니다.",
-        "찜과 건조를 거치며 뿌리가 붉어지고 쌉쌀한 맛이 깊어집니다."
+        "인삼을 증기로 찌고 말리는 과정을 거쳐 홍삼으로 만든 뒤, 얇게 썰어 달여 마십니다. 찌는 시간과 건조 방식이 색과 맛의 진함을 정합니다.",
+        "홍삼은 인삼의 저장성을 높이기 위한 가공에서 발전한 형태로, 한국 인삼 산업의 중심 제품이 됐습니다."
       ],
       "en": [
-        "Red ginseng — ginseng steamed and dried — decocted or taken as extract in hot water.",
-        "The steaming turns the root reddish-brown and deepens its bittersweet taste."
+        "Ginseng is steamed and dried to make red ginseng, then sliced thin and simmered. Steaming time and drying method set the depth of colour and taste.",
+        "Red ginseng developed from processing to improve ginseng's storability and became a central product of Korea's ginseng industry."
       ],
       "zh-CN": [
-        "人参蒸制晒干成红参，煎煮或以浓缩液冲调。",
-        "蒸与晒让根变红，苦甘味更深。"
+        "人参经蒸制晾干制成红参后，切薄片煎煮。蒸制时间与干燥方式决定色泽与滋味深浅。",
+        "红参源于提高人参贮藏性的加工，成为韩国人参产业的中心产品。"
       ],
       "zh-TW": [
-        "人蔘蒸製曬乾成紅蔘，煎煮或以濃縮液沖調。",
-        "蒸與曬讓根變紅，苦甘味更深。"
+        "人參經蒸制晾乾制成紅參後，切薄片煎煮。蒸制時間與乾燥方式決定色澤與滋味深淺。",
+        "紅參源於提高人參貯藏性的加工，成為韓國人參產業的中心產品。"
       ]
     },
     "ko": {
       "name": "홍삼",
-      "oneLine": "인삼을 증기로 찌고 말려 붉어진 홍삼을 달인 차 — 쌉쌀함 뒤에 오는 단맛과 흙 향이 진한 여운으로 길게 남습니다.",
+      "oneLine": "인삼을 증기로 찌고 말려 붉어진 홍삼을 달인 카페인 없는 음료로, 쌉싸름함 뒤에 오는 단맛과 흙 향이 진한 여운으로 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 홍삼 절편 5g",
       "rounds": "1회 (달여서)",
       "steepBasis": "95도에서 10분 달이듯 우립니다.",
-      "origin": "한국. 인삼을 증기로 찌고 말려 홍삼으로 만듭니다.",
+      "origin": "한국이 대표 산지이며, 인삼을 증기로 찌고 말려 홍삼으로 만듭니다. 금산·풍기 등 인삼 산지의 원료가 쓰입니다.",
       "process": "홍삼 절편을 달이거나, 농축액을 뜨거운 물에 탑니다.",
       "story": "인삼을 찌고 말리는 홍삼 가공법은 고려 시대부터 이어진 한국의 방식입니다.",
-      "flavor": "쌉쌀함 뒤에 오는 단맛과 흙 향, 진한 여운.",
+      "flavor": "쌉싸름함이 먼저 오르고 단맛과 흙 향이 진한 여운으로 이어집니다. 수색은 붉은 갈색을 띱니다.",
       "pairing": "아침이나 겨울철에 꿀을 조금 타서 마시면 잘 어울리고, 곁들인다면 곶감·대추 같은 단 간식이 좋습니다. 쌉쌀함을 꿀의 단맛이 눌러 주고 흙 향과 진한 여운이 천천히 이어지지만, 일반적인 식사와 함께 마시면 홍삼 향이 음식 맛을 덮어 버립니다.",
-      "brewTip": "꿀을 조금 더하면 쌉쌀함이 부드러워집니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "얇게 썬 홍삼을 95도 안팎의 물에 10분 달이십시오. 오래 달이면 쓴맛이 강해지므로 양과 시간을 조절하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 홍삼은 습기와 벌레에 약하므로 여름에는 냉장 보관하십시오.",
       "keywords": "홍삼차 홍삼 인삼 전통차"
     },
     "en": {
       "name": "Red Ginseng Tea",
-      "oneLine": "Red ginseng — ginseng steamed and dried until reddish — decocted: bitterness first, then sweetness and earth in a long, deep finish.",
+      "oneLine": "Red ginseng, ginseng steamed and dried until red, simmered caffeine-free with bitterness followed by sweetness and earthy aroma in a deep finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g slices to 200 ml",
       "rounds": "1 decoction",
       "steepBasis": "95 °C, steeped like a decoction for 10 minutes.",
-      "origin": "Korea; ginseng steamed and dried into red ginseng.",
+      "origin": "Korea is the representative origin; ginseng is steamed and dried to make red ginseng. Material from ginseng districts such as Geumsan and Punggi is used.",
       "process": "Red ginseng slices decocted, or extract stirred into hot water.",
       "story": "Steaming and drying ginseng into red ginseng is a Korean method dating to the Goryeo era.",
-      "flavor": "Bitterness first, then sweetness and earth, a long finish.",
+      "flavor": "Bitterness comes first, followed by sweetness and earthy aroma in a deep finish. The liquor is reddish brown.",
       "pairing": "In the morning or in winter, take it with a little honey; a sweet snack like dried persimmon or jujubes also suits it. The honey presses down the bitterness while the earthy scent and long finish unfold slowly, but with an ordinary meal the red ginseng aroma covers the food.",
-      "brewTip": "A little honey softens the bitterness.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Simmer sliced red ginseng about 10 minutes near 95 °C. Long simmering strengthens bitterness, so control amount and time.",
+      "keep": "Keep sealed, cool and dry. Dried red ginseng is sensitive to moisture and insects, so refrigerate in summer.",
       "keywords": "red ginseng tea hongsam Korea"
     },
     "zh-CN": {
       "name": "红参茶",
-      "oneLine": "人参蒸制晒干至发红的红参煎煮而成——微苦之后，甜味与土香以浓厚余韵长长留存。",
+      "oneLine": "以人参蒸制晾干变红的红参煎煮的无咖啡因饮品，苦味在前，甜味与土香以浓郁余韵收尾。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配红参片5克",
       "rounds": "1次（煎煮）",
       "steepBasis": "95度如煎煮般泡10分钟。",
-      "origin": "韩国，人参蒸后晒干制成红参。",
+      "origin": "韩国为代表产地，人参经蒸制晾干制成红参。使用锦山、丰基等人参产地的原料。",
       "process": "红参片煎煮，或浓缩液冲热水调饮。",
       "story": "把人参蒸干制成红参，是高丽时代延续下来的韩国做法。",
-      "flavor": "先苦后甜、泥土香，余韵深长。",
+      "flavor": "先呈苦味，其后甜味与土香以浓郁余韵延续。汤色红褐。",
       "pairing": "清晨或冬天，加一点蜂蜜饮用；柿饼、红枣等甜味小吃也适合。蜂蜜压住苦味，大地香气与悠长收尾缓缓展开，但配普通餐食时，红参香气会盖住食物。",
-      "brewTip": "加少许蜂蜜可缓和苦味。",
-      "keep": "密封阴凉干燥。",
+      "brewTip": "红参片以95度左右热水煎约10分钟。久煎苦味增强，宜控制量与时间。",
+      "keep": "密封置于阴凉干燥处。干红参怕潮怕虫，夏季宜冷藏。",
       "keywords": "红参茶 红参 人参 韩国"
     },
     "zh-TW": {
       "name": "紅蔘茶",
-      "oneLine": "人蔘蒸製曬乾至發紅的紅蔘煎煮而成——微苦之後，甜味與土香以濃厚餘韻長長留存。",
+      "oneLine": "以人參蒸制晾乾變紅的紅參煎煮的無咖啡因飲品，苦味在前，甜味與土香以濃郁餘韻收尾。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配紅蔘片5克",
       "rounds": "1次（煎煮）",
       "steepBasis": "95度如煎煮般泡10分鐘。",
-      "origin": "韓國，人蔘蒸後曬乾製成紅蔘。",
+      "origin": "韓國為代表產地，人參經蒸制晾乾制成紅參。使用錦山、豐基等人參產地的原料。",
       "process": "紅蔘片煎煮，或濃縮液沖熱水調飲。",
       "story": "把人蔘蒸乾製成紅蔘，是高麗時代延續下來的韓國做法。",
-      "flavor": "先苦後甜、泥土香，餘韻深長。",
+      "flavor": "先呈苦味，其後甜味與土香以濃郁餘韻延續。湯色紅褐。",
       "pairing": "早晨或冬季，加一點蜂蜜飲用；配柿餅或大棗等甜點心也合適。蜂蜜壓住苦味，大地香氣與悠長收尾緩緩展開；但配普通餐食時，紅蔘香氣會蓋過食物。",
-      "brewTip": "加少許蜂蜜可緩和苦味。",
-      "keep": "密封陰涼乾燥。",
+      "brewTip": "紅參片以95度左右熱水煎約10分鐘。久煎苦味增強，宜控制量與時間。",
+      "keep": "密封置於陰涼乾燥處。乾紅參怕潮怕蟲，夏季宜冷藏。",
       "keywords": "紅蔘茶 紅蔘 人蔘 韓國"
     },
     "originCountryCode": "kr"
@@ -40308,84 +40308,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "황기 뿌리를 말려 달인 차입니다. 은은한 단맛이 납니다.",
-        "삼계탕에 넣던 황기를 뿌리만 달여 차로 마십니다."
+        "황기 뿌리를 말려 얇게 썬 뒤 물에 달여 마십니다. 재배 연수와 절편 두께, 달이는 시간이 맛의 진함을 정합니다.",
+        "황기는 동아시아 본초서에 오래 기록된 약재로, 한국에서는 삼계탕 재료로도 널리 알려져 있습니다. 차로 달여 마시는 방식은 약재 사용의 연장선에 있습니다."
       ],
       "en": [
-        "Dried astragalus root decocted in water; mildly sweet and earthy.",
-        "Familiar from samgyetang, the root also stands alone as a tea."
+        "Astragalus root is dried, sliced thin, then simmered in water. Cultivation years, slice thickness and simmering time set the strength of taste.",
+        "Astragalus is a medicinal material long recorded in East Asian materia medica, and in Korea it is also widely known as an ingredient in samgyetang. Simmering it as tea lies on the extension of medicinal use."
       ],
       "zh-CN": [
-        "黄芪根晒干煎煮，微甜带泥土香。",
-        "参鸡汤里的黄芪，单独煎煮也是茶。"
+        "黄芪根晾干切薄片后煎煮。栽培年数、切片厚度与煎煮时间决定滋味浓淡。",
+        "黄芪是东亚本草久载的药材，在韩国亦广为人知为参鸡汤原料。煎茶而饮是药材用途的延伸。"
       ],
       "zh-TW": [
-        "黃芪根曬乾煎煮，微甜帶泥土香。",
-        "蔘雞湯裡的黃芪，單獨煎煮也是茶。"
+        "黃芪根晾乾切薄片後煎煮。栽培年數、切片厚度與煎煮時間決定滋味濃淡。",
+        "黃芪是東亞本草久載的藥材，在韓國亦廣為人知為參雞湯原料。煎茶而飲是藥材用途的延伸。"
       ]
     },
     "ko": {
       "name": "황기",
-      "oneLine": "삼계탕에 넣던 그 황기의 뿌리만 말려 달인 약초차 — 은은한 단맛과 콩 같은 구수함, 부드러운 흙 향이 차분히 돕니다.",
+      "oneLine": "황기 뿌리를 말려 달인 카페인 없는 약초 음료로, 은은한 단맛과 콩 같은 구수함, 부드러운 흙 향이 차분히 돕니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 황기 5g",
       "rounds": "1회 (달여서)",
       "steepBasis": "95도에서 10분 달이듯 우립니다.",
-      "origin": "중국 내몽골·산서 일대가 유명한 황기 산지입니다. 황기의 뿌리를 말려 씁니다.",
+      "origin": "중국 내몽골·산서 일대가 유명한 황기 산지이며 한국에서도 재배합니다. 황기(Astragalus mongholicus 등)의 뿌리를 말려 씁니다.",
       "process": "말린 황기 뿌리를 물에 넣고 달입니다.",
       "story": "황기는 삼계탕에 대추와 함께 넣는 약재로, 뿌리만 달여 차로도 마십니다.",
-      "flavor": "은은한 단맛과 콩 같은 구수함, 부드러운 흙 향.",
+      "flavor": "은은한 단맛이 먼저 오르고 콩 같은 구수함과 부드러운 흙 향이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "삼계탕과 함께 내는 전통이 있고, 여름철 식사나 평범한 한 끼에 곁들이기 좋습니다. 은은한 단맛과 콩 같은 구수함이 닭고기의 담백함과 결이 같아 자연스럽게 어울리지만, 단 디저트와는 구수함이 가려져 따로 마시는 게 좋습니다.",
-      "brewTip": "대추를 함께 달이면 단맛이 더해집니다.",
-      "keep": "밀봉해 건조하게.",
+      "brewTip": "얇게 썬 황기를 95도 안팎의 물에 10분 달이십시오. 오래 달이면 단맛이 진해지고 쓴맛도 함께 올라올 수 있습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 뿌리는 습기와 벌레에 약하므로 여름에는 냉장 보관하십시오.",
       "keywords": "황기차 황기 약초차 달인차"
     },
     "en": {
       "name": "Astragalus Tea",
-      "oneLine": "Astragalus root, familiar from samgyetang, dried and decocted on its own — mild sweetness, bean-like nuttiness and soft earthiness.",
+      "oneLine": "Astragalus root dried and simmered caffeine-free, with quiet sweetness, bean-like savouriness and soft earthy aroma in a calm cup.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g root to 200 ml",
       "rounds": "1 decoction",
       "steepBasis": "95 °C, steeped like a decoction for 10 minutes.",
-      "origin": "Inner Mongolia and Shanxi in China are the famous astragalus origins; the dried root is used.",
+      "origin": "Inner Mongolia and Shanxi in China are renowned astragalus origins, and Korea cultivates it too. The root of Astragalus mongholicus and relatives is dried for use.",
       "process": "Dried root decocted in water.",
       "story": "Astragalus goes into samgyetang with jujube; the root alone is also decocted as tea.",
-      "flavor": "Mild sweetness, a bean-like nuttiness, soft earthiness.",
+      "flavor": "Quiet sweetness comes first, followed by bean-like savouriness and soft earthy aroma. The liquor is pale yellow.",
       "pairing": "It is traditionally served with samgyetang and suits a summer meal or an ordinary one. Its mild sweetness and bean-like nuttiness share the plain character of chicken dishes, but beside a sweet dessert the nuttiness is masked, so drink it apart.",
-      "brewTip": "Decoct with jujube for extra sweetness.",
-      "keep": "Sealed and dry.",
+      "brewTip": "Simmer sliced astragalus about 10 minutes near 95 °C. Long simmering deepens sweetness and can bring bitterness as well.",
+      "keep": "Keep sealed, cool and dry. Dried root is sensitive to moisture and insects, so refrigerate in summer.",
       "keywords": "astragalus tea hwanggi Korea root"
     },
     "zh-CN": {
       "name": "黄芪茶",
-      "oneLine": "参鸡汤中那味黄芪，只取其根晒干煎煮的药草茶——淡淡甜味、豆般醇香与柔和土香沉稳浮动。",
+      "oneLine": "以黄芪根晾干煎煮的无咖啡因药草饮品，甜味清淡，有豆类醇和与柔和土香，滋味沉静。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配黄芪5克",
       "rounds": "1次（煎煮）",
       "steepBasis": "95度如煎煮般泡10分钟。",
-      "origin": "中国内蒙古、山西一带是著名的黄芪产地，使用干燥的根。",
+      "origin": "中国内蒙古、山西一带是著名黄芪产地，韩国亦有栽培。使用黄芪（Astragalus mongholicus等）的根晾干。",
       "process": "干黄芪根加水煎煮。",
       "story": "黄芪与大枣同入参鸡汤，根也单独煎茶。",
-      "flavor": "微甜、豆香，柔和泥土气。",
+      "flavor": "先呈清淡甜味，其后豆类醇和与柔和土香。汤色淡黄。",
       "pairing": "传统上与参鸡汤一起上桌，适合夏日餐食或普通餐食。温和的甘甜与豆般的坚果香共享鸡肉菜肴朴素的气质，但在甜味甜点旁，坚果香会被掩盖，请分开饮用。",
-      "brewTip": "与大枣同煎更甜。",
-      "keep": "密封干燥。",
+      "brewTip": "黄芪片以95度左右热水煎约10分钟。久煎甜味变浓，亦可能带出苦味。",
+      "keep": "密封置于阴凉干燥处。干根怕潮怕虫，夏季宜冷藏。",
       "keywords": "黄芪茶 黄芪 韩国"
     },
     "zh-TW": {
       "name": "黃芪茶",
-      "oneLine": "蔘雞湯中那味黃芪，只取其根曬乾煎煮的藥草茶——淡淡甜味、豆般醇香與柔和土香沉穩浮動。",
+      "oneLine": "以黃芪根晾乾煎煮的無咖啡因藥草飲品，甜味清淡，有豆類醇和與柔和土香，滋味沉靜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配黃芪5克",
       "rounds": "1次（煎煮）",
       "steepBasis": "95度如煎煮般泡10分鐘。",
-      "origin": "中國內蒙古、山西一帶是著名的黃耆產地，使用乾燥的根。",
+      "origin": "中國內蒙古、山西一帶是著名黃芪產地，韓國亦有栽培。使用黃芪（Astragalus mongholicus等）的根晾乾。",
       "process": "乾黃芪根加水煎煮。",
       "story": "黃芪與大棗同入蔘雞湯，根也單獨煎茶。",
-      "flavor": "微甜、豆香，柔和泥土氣。",
+      "flavor": "先呈清淡甜味，其後豆類醇和與柔和土香。湯色淡黃。",
       "pairing": "傳統上與蔘雞湯一起供應，適合夏季餐食或普通餐食。溫和的甜味與豆般的堅果香，與雞肉料理共享樸實性格；但配甜的甜點時堅果香會被掩蓋，建議分開喝。",
-      "brewTip": "與大棗同煎更甜。",
-      "keep": "密封乾燥。",
+      "brewTip": "黃芪片以95度左右熱水煎約10分鐘。久煎甜味變濃，亦可能帶出苦味。",
+      "keep": "密封置於陰涼乾燥處。乾根怕潮怕蟲，夏季宜冷藏。",
       "keywords": "黃芪茶 黃芪 韓國"
     },
     "originCountryCode": "kr"
@@ -40534,84 +40534,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "레몬밤 잎을 말려 우린 차입니다.",
-        "이름 멜리사는 그리스어로 꿀벌이라는 뜻으로, 꽃이 꿀벌을 부르는 풀이라 붙었습니다."
+        "꽃이 피기 전 잎을 따서 그늘에서 말립니다. 잎을 비비면 레몬 향이 터지며, 건조 온도가 높으면 향이 줄어듭니다.",
+        "레몬밤은 유럽 수도원 정원과 가정 허브 문화에서 오래 재배돼 온 식물로, 차와 향료 재료로 이어졌습니다."
       ],
       "en": [
-        "Dried lemon balm leaves, steeped.",
-        "Melissa is Greek for honeybee — the flowers draw bees, and the name stuck."
+        "Leaves are picked before flowering and shade-dried. Rubbing a leaf releases lemon fragrance, and high drying temperature reduces aroma.",
+        "Lemon balm is a plant long grown in European monastery gardens and home herb culture, continuing as tea and fragrance material."
       ],
       "zh-CN": [
-        "柠檬香蜂草叶晒干冲泡。",
-        "Melissa在希腊语里是蜜蜂的意思，因花朵招蜂而得名。"
+        "开花前采叶阴干。揉搓叶片散发柠檬香，干燥温度高则香气减少。",
+        "柠檬香蜂草是欧洲修道院花园与家庭香草文化中久栽的植物，作为茶与香料原料延续至今。"
       ],
       "zh-TW": [
-        "檸檬香蜂草葉曬乾沖泡。",
-        "Melissa在希臘語裡是蜜蜂的意思，因花朵招蜂而得名。"
+        "開花前採葉陰乾。揉搓葉片散發檸檬香，乾燥溫度高則香氣減少。",
+        "檸檬香蜂草是歐洲修道院花園與家庭香草文化中久栽的植物，作為茶與香料原料延續至今。"
       ]
     },
     "ko": {
       "name": "레몬밤",
-      "oneLine": "지중해 연안이 고향인 꿀풀과 허브 레몬밤 — 잎을 비비면 레몬 향이 터지고, 잔에서는 부드러운 시트러스와 단맛이 번집니다.",
+      "oneLine": "지중해 연안이 고향인 꿀풀과 허브 레몬밤 잎을 말려 우린 카페인 없는 음료로, 레몬을 닮은 시트러스 향과 옅은 단맛이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "지중해 연안 원산, 프랑스 등 유럽에서 널리 재배합니다. 잎을 말려 씁니다.",
+      "origin": "지중해 연안 원산으로 프랑스 등 유럽에서 널리 재배합니다. 레몬밤(Melissa officinalis)의 잎을 말려 씁니다.",
       "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
       "story": "학명 멜리사는 그리스어로 꿀벌이라는 뜻입니다. 유럽에서는 오래전부터 정원 허브이자 차로 길러 왔습니다.",
-      "flavor": "레몬을 닮은 시트러스 향과 옅은 단맛, 부드러운 풀 내음.",
+      "flavor": "레몬을 닮은 시트러스 향이 먼저 오르고 옅은 단맛과 부드러운 풀 내음이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "레몬 타르트·허브 샐러드·가벼운 생선 요리와 잘 어울립니다. 부드러운 시트러스 향이 산뜻한 음식의 향을 해치지 않고 받쳐 주고, 옅은 단맛이 신맛의 끝을 둥글게 감쌉니다. 진한 초콜릿 디저트와는 섬세한 향이 묻히니 따로 즐기세요.",
-      "brewTip": "말린 잎은 손으로 살짝 비벼 넣으면 향이 더 잘 우러납니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "85도 안팎의 물에 5분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 오래 우리면 풀 향과 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 잎 허브는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
       "keywords": "레몬밤 멜리사 허브차 레몬향"
     },
     "en": {
       "name": "Lemon Balm",
-      "oneLine": "Lemon balm, a mint-family herb from the Mediterranean shore — rub a leaf and lemon bursts out; in the cup, soft citrus and light sweetness.",
+      "oneLine": "Lemon balm, a mint-family herb from the Mediterranean coast, leaves dried and brewed caffeine-free with lemon-like citrus aroma and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "Native to the Mediterranean shore, widely grown in France and across Europe; the leaves are dried.",
+      "origin": "Native to the Mediterranean coast and widely grown in France and elsewhere in Europe. Leaves of Melissa officinalis are dried for use.",
       "process": "Leaves picked, shade-dried, then steeped in hot water.",
       "story": "Its Latin name Melissa is Greek for honeybee. European gardens have grown it for tea for centuries.",
-      "flavor": "Lemon-like citrus, light sweetness and a soft green note.",
+      "flavor": "Lemon-like citrus aroma comes first, followed by mild sweetness and soft grassy notes. The liquor is pale yellow.",
       "pairing": "Lemon tarts, herb salads and light fish dishes suit it. Its soft citrus lifts fresh food without crowding it, and the light sweetness rounds off sharp edges. With rich chocolate desserts the delicate aroma gets buried, so enjoy it separately.",
-      "brewTip": "Crumble dried leaves lightly between your fingers to release more aroma.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Steep 5 minutes near 85 °C with a lid on so aroma does not escape. Long steeping strengthens grassiness and bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Leaf herbs lose fragrance readily, so use soon after opening.",
       "keywords": "lemon balm melissa herbal tea citrus"
     },
     "zh-CN": {
       "name": "香蜂草",
-      "oneLine": "来自地中海沿岸的唇形科香草柠檬香蜂草——揉一揉叶子柠檬香迸发，杯中是柔和的柑橘与淡淡甘甜。",
+      "oneLine": "以地中海沿岸为故乡的唇形科香草柠檬香蜂草叶晾干冲泡的无咖啡因饮品，有柠檬般柑橘香与清淡甜味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "原产地中海沿岸，在法国等欧洲各地广泛栽培，叶片晒干使用。",
+      "origin": "原产地中海沿岸，在法国等欧洲地区广为栽培。使用柠檬香蜂草（Melissa officinalis）的叶晾干。",
       "process": "采叶阴干后用热水冲泡。",
       "story": "学名Melissa在希腊语中是蜜蜂的意思，欧洲庭院种它泡茶已有数百年。",
-      "flavor": "柠檬般的柑橘香、淡淡甘甜与柔和的青草气。",
+      "flavor": "先呈柠檬般柑橘香，其后清淡甜味与柔和青草气。汤色淡黄。",
       "pairing": "适合柠檬塔、香草沙拉和清淡的鱼料理。柔和的柑橘香能衬托清爽食物而不喧宾夺主，淡淡甘甜把酸味的收尾裹得圆润。浓郁的巧克力甜点会盖住它细腻的香气，请分开享用。",
-      "brewTip": "干叶用手指轻轻揉碎再泡，香气更足。",
-      "keep": "密封、阴凉干燥。",
+      "brewTip": "以85度左右热水泡5分钟并加盖以免香气散失。久泡青草气与苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。叶类香草易散香，开封后宜尽快饮用。",
       "keywords": "香蜂草 柠檬香蜂草 花草茶"
     },
     "zh-TW": {
       "name": "香蜂草",
-      "oneLine": "來自地中海沿岸的唇形科香草檸檬香蜂草——揉一揉葉子檸檬香迸發，杯中是柔和的柑橘與淡淡甘甜。",
+      "oneLine": "以地中海沿岸為故鄉的脣形科香草檸檬香蜂草葉晾乾沖泡的無咖啡因飲品，有檸檬般柑橘香與清淡甜味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "原產地中海沿岸，在法國等歐洲各地廣泛栽培，葉片曬乾使用。",
+      "origin": "原產地中海沿岸，在法國等歐洲地區廣為栽培。使用檸檬香蜂草（Melissa officinalis）的葉晾乾。",
       "process": "採葉陰乾後用熱水沖泡。",
       "story": "學名Melissa在希臘語中是蜜蜂的意思，歐洲庭院種它泡茶已有數百年。",
-      "flavor": "檸檬般的柑橘香、淡淡甘甜與柔和的青草氣。",
+      "flavor": "先呈檸檬般柑橘香，其後清淡甜味與柔和青草氣。湯色淡黃。",
       "pairing": "適合檸檬塔、香草沙拉和清淡的魚料理。柔和的柑橘香能襯托清爽食物而不喧賓奪主，淡淡甘甜把酸味的收尾裹得圓潤。濃郁的巧克力甜點會蓋住它細膩的香氣，請分開享用。",
-      "brewTip": "乾葉用手指輕輕揉碎再泡，香氣更足。",
-      "keep": "密封、陰涼乾燥。",
+      "brewTip": "以85度左右熱水泡5分鐘並加蓋以免香氣散失。久泡青草氣與苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。葉類香草易散香，開封後宜盡快飲用。",
       "keywords": "香蜂草 檸檬香蜂草 花草茶"
     },
     "originCountryCode": "fr"
@@ -40649,84 +40649,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "로즈마리 바늘잎을 말려 우린 차입니다.",
-        "이름은 라틴어 로스 마리누스, '바다의 이슬'에서 왔습니다."
+        "잔가지에서 바늘잎을 따서 그늘에서 말립니다. 잎을 비비면 솔잎 닮은 향이 터지며, 건조 온도가 높으면 향이 줄어듭니다.",
+        "로즈마리는 지중해 요리와 정원 문화에서 오래 재배돼 온 허브로, 차와 향료 재료로 이어졌습니다."
       ],
       "en": [
-        "Dried rosemary needles, steeped.",
-        "The name comes from Latin ros marinus — dew of the sea."
+        "Needle leaves are stripped from sprigs and shade-dried. Rubbing a leaf releases pine-like fragrance, and high drying temperature reduces aroma.",
+        "Rosemary is a herb long grown in Mediterranean cooking and garden culture, continuing as tea and fragrance material."
       ],
       "zh-CN": [
-        "迷迭香针叶晒干冲泡。",
-        "名字来自拉丁语ros marinus，意为海之露水。"
+        "从枝条上摘取针叶阴干。揉搓叶片散发松针般香气，干燥温度高则香气减少。",
+        "迷迭香是地中海料理与园艺文化中久栽的香草，作为茶与香料原料延续至今。"
       ],
       "zh-TW": [
-        "迷迭香針葉曬乾沖泡。",
-        "名字來自拉丁語ros marinus，意為海之露水。"
+        "從枝條上摘取針葉陰乾。揉搓葉片散發松針般香氣，乾燥溫度高則香氣減少。",
+        "迷迭香是地中海料理與園藝文化中久栽的香草，作為茶與香料原料延續至今。"
       ]
     },
     "ko": {
       "name": "로즈마리",
-      "oneLine": "지중해 바닷가 절벽에서 자라는 로즈마리 — 바늘잎을 우리면 솔잎 닮은 청량한 향과 쌉싸래한 여운이 또렷하게 살아납니다.",
+      "oneLine": "지중해 연안이 고향인 로즈마리 바늘잎을 말려 우린 카페인 없는 음료로, 솔잎을 닮은 청량한 향과 쌉싸래한 여운이 또렷합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "지중해 연안 원산, 프랑스 프로방스 등에서 재배합니다. 바늘잎을 말려 씁니다.",
+      "origin": "지중해 연안 원산으로 프랑스 프로방스 등에서 재배합니다. 로즈마리(Salvia rosmarinus)의 바늘잎을 말려 씁니다.",
       "process": "잎을 따 말린 뒤 뜨거운 물에 우립니다.",
       "story": "이름은 라틴어로 '바다의 이슬'이라는 뜻입니다. 지중해 요리에서 고기와 감자를 받쳐 온 허브입니다.",
-      "flavor": "솔잎·유칼립투스를 닮은 청량한 향과 쌉싸래한 끝맛.",
+      "flavor": "솔잎·유칼립투스를 닮은 청량한 향이 먼저 오르고 쌉싸래한 끝맛이 이어집니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "구운 닭고기·로스트 포테이토·포카치아 같은 지중해 요리와 잘 어울립니다. 청량한 향이 기름진 음식의 느끼함을 또렷하게 끊어 주고, 쌉싸래한 여운이 입안을 개운하게 합니다. 달콤한 디저트와는 향의 결이 달라 따로 즐기는 게 좋습니다.",
-      "brewTip": "향이 강하니 처음에는 짧게 우리고 농도를 맞추세요.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "85도 안팎의 물에 5분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 양이 많으면 쓴맛과 약 향이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 잎 허브는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
       "keywords": "로즈마리 미질향 허브차 프로방스"
     },
     "en": {
       "name": "Rosemary",
-      "oneLine": "Rosemary from Mediterranean sea cliffs — steep the needles and a pine-like freshness rises, with a bracing bitter edge.",
+      "oneLine": "Rosemary needle leaves from the Mediterranean coast, dried and brewed caffeine-free with pine-like refreshing aroma and a bitter finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "Native to the Mediterranean coast, grown in Provence, France and beyond; the needle leaves are dried.",
+      "origin": "Native to the Mediterranean coast and grown in Provence, France, and elsewhere. Needle leaves of Salvia rosmarinus are dried for use.",
       "process": "Leaves picked, dried, then steeped in hot water.",
       "story": "The name means dew of the sea in Latin. It has backed meat and potatoes across Mediterranean kitchens for centuries.",
-      "flavor": "Pine and eucalyptus freshness with a bracing bitter finish.",
+      "flavor": "Pine- and eucalyptus-like refreshing aroma comes first, followed by a bitter finish. The liquor is pale yellow-green.",
       "pairing": "Roast chicken, roast potatoes and focaccia suit it. Its freshness cuts cleanly through rich food, and the bitter edge leaves the palate clean. Sweet desserts run on a different track, so enjoy it separately.",
-      "brewTip": "It is strong — start with a short steep and adjust.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Steep 5 minutes near 85 °C with a lid on so aroma does not escape. Too much strengthens bitterness and medicinal notes.",
+      "keep": "Keep sealed, cool, dry and dark. Leaf herbs lose fragrance readily, so use soon after opening.",
       "keywords": "rosemary provence herbal tea pine"
     },
     "zh-CN": {
       "name": "迷迭香",
-      "oneLine": "生长在地中海海边悬崖的迷迭香——针叶冲泡后，松针般的清凉香与微苦的余韵鲜明地浮现。",
+      "oneLine": "以地中海沿岸为故乡的迷迭香针叶晾干冲泡的无咖啡因饮品，有松针般清凉香气与微苦余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "原产地中海沿岸，在法国普罗旺斯等地栽培，针叶晒干使用。",
+      "origin": "原产地中海沿岸，在法国普罗旺斯等地栽培。使用迷迭香（Salvia rosmarinus）的针叶晾干。",
       "process": "采叶晒干后用热水冲泡。",
       "story": "名字在拉丁语中意为海之露水，几个世纪以来是地中海厨房里肉类与土豆的搭档。",
-      "flavor": "松针与桉叶般的清凉香，收尾微苦。",
+      "flavor": "先呈松针、桉树般清凉香气，其后微苦收尾。汤色淡黄绿。",
       "pairing": "适合烤鸡、烤土豆和佛卡夏等地中海料理。清凉的香气利落地切开油腻，微苦的余韵让口腔清爽。甜味甜点走的是另一条路线，请分开享用。",
-      "brewTip": "香气浓，先短泡再调整浓度。",
-      "keep": "密封、阴凉干燥。",
+      "brewTip": "以85度左右热水泡5分钟并加盖以免香气散失。量多则苦味与药香增强。",
+      "keep": "密封置于阴凉干燥避光处。叶类香草易散香，开封后宜尽快饮用。",
       "keywords": "迷迭香 普罗旺斯 花草茶"
     },
     "zh-TW": {
       "name": "迷迭香",
-      "oneLine": "生長在地中海海邊懸崖的迷迭香——針葉沖泡後，松針般的清涼香與微苦的餘韻鮮明地浮現。",
+      "oneLine": "以地中海沿岸為故鄉的迷迭香針葉晾乾沖泡的無咖啡因飲品，有松針般清涼香氣與微苦餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "原產地中海沿岸，在法國普羅旺斯等地栽培，針葉曬乾使用。",
+      "origin": "原產地中海沿岸，在法國普羅旺斯等地栽培。使用迷迭香（Salvia rosmarinus）的針葉晾乾。",
       "process": "採葉曬乾後用熱水沖泡。",
       "story": "名字在拉丁語中意為海之露水，幾個世紀以來是地中海廚房裡肉類與土豆的搭檔。",
-      "flavor": "松針與桉葉般的清涼香，收尾微苦。",
+      "flavor": "先呈松針、桉樹般清涼香氣，其後微苦收尾。湯色淡黃綠。",
       "pairing": "適合烤雞、烤土豆和佛卡夏等地中海料理。清涼的香氣俐落地切開油膩，微苦的餘韻讓口腔清爽。甜味甜點走的是另一條路線，請分開享用。",
-      "brewTip": "香氣濃，先短泡再調整濃度。",
-      "keep": "密封、陰涼乾燥。",
+      "brewTip": "以85度左右熱水泡5分鐘並加蓋以免香氣散失。量多則苦味與藥香增強。",
+      "keep": "密封置於陰涼乾燥避光處。葉類香草易散香，開封後宜盡快飲用。",
       "keywords": "迷迭香 普羅旺斯 花草茶"
     },
     "originCountryCode": "fr"
@@ -40765,84 +40765,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "스위트바질 잎을 말려 우린 차입니다.",
-        "이탈리아 요리의 바질과 같은 종으로, 차로는 잎을 말려 향을 가둡니다."
+        "꽃이 피기 전 잎을 따서 그늘에서 말립니다. 잎이 여려 건조 온도가 높으면 향과 색이 함께 줄어듭니다.",
+        "바질은 이탈리아 요리와 지중해 허브 문화에서 오래 재배돼 온 식물로, 차와 향료 재료로 이어졌습니다. 성스러운 바질인 툴시와는 종이 다릅니다."
       ],
       "en": [
-        "Dried sweet basil leaves, steeped.",
-        "The same species as Italian cooking basil; for tea the leaves are dried to hold the aroma."
+        "Leaves are picked before flowering and shade-dried. The tender leaf loses aroma and colour together at high drying temperature.",
+        "Basil is a plant long grown in Italian cooking and Mediterranean herb culture, continuing as tea and fragrance material. It is a different species from holy basil, tulsi."
       ],
       "zh-CN": [
-        "甜罗勒叶晒干冲泡。",
-        "与意大利料理的罗勒同种，做茶时晒干以留住香气。"
+        "开花前采叶阴干。叶质柔嫩，干燥温度高则香气与色泽一同减少。",
+        "罗勒是意大利料理与地中海香草文化中久栽的植物，作为茶与香料原料延续至今。与圣罗勒（图尔西）并非同种。"
       ],
       "zh-TW": [
-        "甜羅勒葉曬乾沖泡。",
-        "與義大利料理的羅勒同種，做茶時曬乾以留住香氣。"
+        "開花前採葉陰乾。葉質柔嫩，乾燥溫度高則香氣與色澤一同減少。",
+        "羅勒是意大利料理與地中海香草文化中久栽的植物，作為茶與香料原料延續至今。與聖羅勒（圖爾西）並非同種。"
       ]
     },
     "ko": {
       "name": "스위트 바질",
-      "oneLine": "인도가 고향인 스위트바질 — 정향을 닮은 달콤한 향신 향이 따뜻한 물에서 피어나고, 끝에는 옅은 단맛이 남는 잎차입니다.",
+      "oneLine": "스위트바질 잎을 말려 우린 카페인 없는 음료로, 정향을 닮은 달콤한 향신 향이 따뜻한 물에서 피어나고 옅은 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 4분.",
-      "origin": "인도 원산이지만 스위트 바질은 이탈리아 리구리아 제노바 산지가 가장 유명합니다. 잎을 말려 씁니다.",
+      "origin": "인도가 원산으로 알려져 있으며, 스위트바질은 이탈리아 리구리아 제노바 산지가 가장 유명합니다. 잎을 말려 씁니다.",
       "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
       "story": "이탈리아 요리의 페스토로 익숙한 바로 그 바질입니다. 잎을 말리면 향이 차용으로도 잘 살아납니다.",
-      "flavor": "정향·아니스를 닮은 달콤한 향신 향과 옅은 단맛.",
+      "flavor": "정향·아니스를 닮은 달콤한 향신 향이 먼저 오르고 옅은 단맛이 이어집니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "토마토 샐러드·카프레제·파스타 같은 이탈리아 요리와 잘 어울립니다. 달콤한 향신 향이 토마토의 산미와 자연스럽게 이어지고, 옅은 단맛이 입맛을 부드럽게 정리합니다. 강한 훈연 향의 음식과는 섬세한 향이 묻히니 피하세요.",
-      "brewTip": "끓는 물을 한 김 식혀 부으면 향이 덜 날아갑니다.",
-      "keep": "밀봉해 서늘하고 건조하게.",
+      "brewTip": "85도 안팎의 물에 5분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 오래 우리면 풀 향과 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 잎 허브는 향이 쉽게 날아가고 색이 변하므로 개봉 후에는 빨리 드십시오.",
       "keywords": "바질 스위트바질 나륵 허브차"
     },
     "en": {
       "name": "Sweet Basil",
-      "oneLine": "Sweet basil, born in India — a clove-like sweet spice aroma blooms in hot water, leaving a light sweetness.",
+      "oneLine": "Sweet basil leaves dried and brewed caffeine-free, with clove-like sweet spice aroma blooming in hot water and mild sweetness remaining.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 4 minutes.",
-      "origin": "Though native to India, sweet basil is most famous from Genoa in Liguria, Italy; the dried leaves are used.",
+      "origin": "Said to originate in India, while sweet basil is most famous from Genoa in Liguria, Italy. Leaves are dried for use.",
       "process": "Leaves picked, shade-dried, then steeped in hot water.",
       "story": "This is the very basil of Italian pesto. Dried, its aroma survives well enough for the teapot.",
-      "flavor": "A sweet spice note like clove and anise, with light sweetness.",
+      "flavor": "Clove- and anise-like sweet spice aroma comes first, followed by mild sweetness. The liquor is pale yellow-green.",
       "pairing": "Tomato salad, caprese and pasta suit it. Its sweet spice note flows naturally into tomato acidity, and the light sweetness settles the palate. Strongly smoked food buries its delicate aroma, so keep them apart.",
-      "brewTip": "Let boiling water rest a moment before pouring so the aroma stays.",
-      "keep": "Sealed, cool and dry.",
+      "brewTip": "Steep 5 minutes near 85 °C with a lid on so aroma does not escape. Long steeping strengthens grassiness and bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Leaf herbs lose fragrance and change colour readily, so use soon after opening.",
       "keywords": "basil sweet basil herbal tea pesto"
     },
     "zh-CN": {
       "name": "甜罗勒",
-      "oneLine": "原产印度的甜罗勒——丁香般的甜香料气息在热水中绽放，收尾留下一丝甘甜的叶茶。",
+      "oneLine": "以甜罗勒叶晾干冲泡的无咖啡因饮品，有丁香般甜香料香气在热水中绽放，留清淡甜味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡4分钟。",
-      "origin": "罗勒原产于印度，但甜罗勒以意大利利古里亚热那亚产地最为著名，使用干燥的叶片。",
+      "origin": "据传原产印度，甜罗勒以意大利利古里亚热那亚产地最著名。叶晾干使用。",
       "process": "采叶阴干后用热水冲泡。",
       "story": "这正是意大利青酱用的罗勒，晒干后香气也足够泡茶。",
-      "flavor": "丁香与茴香般的甜香料气息，带淡淡甘甜。",
+      "flavor": "先呈丁香、茴香般甜香料香气，其后清淡甜味。汤色淡黄绿。",
       "pairing": "适合番茄沙拉、卡普雷塞和意面等意大利料理。甜香料气息与番茄的酸味自然衔接，淡淡甘甜柔和地收尾。烟熏味重的食物会盖住它细腻的香气，请避开。",
-      "brewTip": "沸水稍放一会儿再冲，香气不易散。",
-      "keep": "密封、阴凉干燥。",
+      "brewTip": "以85度左右热水泡5分钟并加盖以免香气散失。久泡青草气与苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。叶类香草易散香变色，开封后宜尽快饮用。",
       "keywords": "罗勒 甜罗勒 花草茶"
     },
     "zh-TW": {
       "name": "甜羅勒",
-      "oneLine": "原產印度的甜羅勒——丁香般的甜香料氣息在熱水中綻放，收尾留下一絲甘甜的葉茶。",
+      "oneLine": "以甜羅勒葉晾乾沖泡的無咖啡因飲品，有丁香般甜香料香氣在熱水中綻放，留清淡甜味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡4分鐘。",
-      "origin": "羅勒原產於印度，但甜羅勒以意大利利古里亞熱那亞產地最為著名，使用乾燥的葉片。",
+      "origin": "據傳原產印度，甜羅勒以意大利利古里亞熱那亞產地最著名。葉晾乾使用。",
       "process": "採葉陰乾後用熱水沖泡。",
       "story": "這正是義大利青醬用的羅勒，曬乾後香氣也足夠泡茶。",
-      "flavor": "丁香與茴香般的甜香料氣息，帶淡淡甘甜。",
+      "flavor": "先呈丁香、茴香般甜香料香氣，其後清淡甜味。湯色淡黃綠。",
       "pairing": "適合番茄沙拉、卡普雷塞和義大利麵等義大利料理。甜香料氣息與番茄的酸味自然銜接，淡淡甘甜柔和地收尾。煙燻味重的食物會蓋住它細膩的香氣，請避開。",
-      "brewTip": "沸水稍放一會兒再沖，香氣不易散。",
-      "keep": "密封、陰涼乾燥。",
+      "brewTip": "以85度左右熱水泡5分鐘並加蓋以免香氣散失。久泡青草氣與苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。葉類香草易散香變色，開封後宜盡快飲用。",
       "keywords": "羅勒 甜羅勒 花草茶"
     },
     "originCountryCode": "in"
@@ -41808,84 +41808,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "뿌리를 캐어 씻고 썰어 말린 뒤, 물이나 우유에 넣고 달입니다.",
-        "푸카와 요기티가 앞세우는 아답토젠(적응) 허브로, 아유르베다에서는 수천 년 동안 밤의 휴식과 기력의 뿌리로 써 왔습니다. 이름은 산스크리트어로 '말(馬)의 냄새'라는 뜻입니다."
+        "뿌리를 캐어 씻고 썰어 말린 뒤 물이나 우유에 넣고 달입니다. 뿌리의 나이와 절편 두께, 달이는 시간이 맛의 진함을 정합니다.",
+        "아슈와간다는 아유르베다 전통에서 오래 기록된 뿌리로, 현대에는 전 세계 웰니스 블렌드의 재료로 퍼졌습니다."
       ],
       "en": [
-        "Roots are dug, washed, cut and dried, then simmered in water or milk.",
-        "The adaptogen headlined by Pukka and Yogi, used in Ayurveda for thousands of years as a root of night-time rest and strength. Its name is Sanskrit for 'smell of a horse'."
+        "Roots are dug, washed, sliced, dried, then simmered in water or milk. Root age, slice thickness and simmering time set the strength of taste.",
+        "Ashwagandha is a root long recorded in Ayurvedic tradition, spreading in modern times as a material in wellness blends worldwide."
       ],
       "zh-CN": [
-        "根挖出洗净切段晒干，入水或牛奶熬煮。",
-        "Pukka与Yogi主推的适应原草本，阿育吠陀数千年来把它当作夜间休息与体力之根。其名在梵语中意为'马的气味'。"
+        "挖根洗净切片晾干后，以水或牛奶煎煮。根龄、切片厚度与煎煮时间决定滋味浓淡。",
+        "南非醉茄是阿育吠陀传统久载的根，近代作为全球养生拼配原料流传。"
       ],
       "zh-TW": [
-        "根挖出洗淨切段曬乾，入水或牛奶熬煮。",
-        "Pukka與Yogi主推的適應原草本，阿育吠陀數千年來把它當作夜間休息與體力之根。其名在梵語中意為'馬的氣味'。"
+        "挖根洗淨切片晾乾後，以水或牛奶煎煮。根齡、切片厚度與煎煮時間決定滋味濃淡。",
+        "南非醉茄是阿育吠陀傳統久載的根，近代作為全球養生拼配原料流傳。"
       ]
     },
     "ko": {
       "name": "아슈와간다",
-      "oneLine": "아유르베다의 대표 뿌리를 달인 차 — 전 세계 웰니스 블렌드의 간판 재료로, 우유와 함께 달여 마시기도 합니다.",
+      "oneLine": "아슈와간다 뿌리를 말려 달인 카페인 없는 음료로, 흙 내음과 쌉싸름함이 중심이며 우유와 함께 달이면 부드럽고 구수해집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "끓는 물에서 10분 달이기.",
-      "origin": "인도가 원산으로, 뿌리를 캐어 말려 씁니다.",
+      "origin": "인도가 원산으로 아유르베다 전통에서 오래 쓰여 왔습니다. 아슈와간다(Withania somnifera)의 뿌리를 캐어 말려 씁니다.",
       "process": "뿌리를 캐어 씻고 썰어 말린 뒤, 물이나 우유에 넣고 달입니다.",
       "story": "푸카와 요기티가 앞세우는 아답토젠(적응) 허브로, 아유르베다에서는 수천 년 동안 밤의 휴식과 기력의 뿌리로 써 왔습니다. 이름은 산스크리트어로 '말(馬)의 냄새'라는 뜻입니다.",
-      "flavor": "흙 내음과 쌉싸름함, 우유와 달이면 부드럽고 구수해집니다.",
+      "flavor": "흙 내음과 쌉싸름함이 먼저 오르고, 우유와 달이면 부드럽고 구수한 맛이 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "잠들기 전 우유에 달여 마시는 것이 인도식입니다. 꿀이나 계피를 살짝 넣으면 흙 향이 부드러워집니다.",
-      "brewTip": "뿌리라 달여야 합니다. 우유에 달이면 맛이 한결 둥글어집니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "말린 뿌리를 95도 안팎의 물이나 우유에 10분 달이십시오. 쓴맛이 강하면 양을 줄이고 꿀 등으로 조절하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 뿌리는 습기와 벌레에 약하므로 여름에는 냉장 보관하십시오.",
       "keywords": "아슈와간다 아유르베다 아답토젠 ashwagandha"
     },
     "en": {
       "name": "Ashwagandha",
-      "oneLine": "The signature root of Ayurveda, simmered into a tea — the headline adaptogen of wellness blends worldwide, often decocted in milk.",
+      "oneLine": "Ashwagandha root dried and simmered caffeine-free, centred on earthy bitterness, turning soft and savoury when simmered with milk.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "Simmer 10 minutes in boiling water.",
-      "origin": "Native to India. The roots are dug and dried for tea.",
+      "origin": "Native to India and long used in Ayurvedic tradition. The root of Withania somnifera is dug and dried for use.",
       "process": "Roots are dug, washed, cut and dried, then simmered in water or milk.",
       "story": "The adaptogen headlined by Pukka and Yogi, used in Ayurveda for thousands of years as a root of night-time rest and strength. Its name is Sanskrit for 'smell of a horse'.",
-      "flavor": "Earthy and bitter; simmered in milk it turns soft and savoury.",
+      "flavor": "Earthy bitterness comes first; simmered with milk, soft savouriness follows. The liquor is pale brown.",
       "pairing": "The Indian way is to simmer it in milk before bed. A little honey or cinnamon softens the earthiness.",
-      "brewTip": "As a root it must be decocted. Milk makes it much rounder.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Simmer dried root about 10 minutes near 95 °C in water or milk. If bitterness is strong, reduce the amount and adjust with honey.",
+      "keep": "Keep sealed, cool and dry. Dried root is sensitive to moisture and insects, so refrigerate in summer.",
       "keywords": "ashwagandha ayurveda adaptogen root tea"
     },
     "zh-CN": {
       "name": "南非醉茄茶",
-      "oneLine": "阿育吠陀的代表根熬成的茶——世界健康拼配的招牌适应原，也常与牛奶同煮饮用。",
+      "oneLine": "以南非醉茄根晾干煎煮的无咖啡因饮品，以土香苦味为中心，与牛奶同煮则柔和醇和。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "沸水中熬10分钟。",
-      "origin": "原产印度。根挖出晒干使用。",
+      "origin": "原产印度，在阿育吠陀传统中久用。挖取南非醉茄（Withania somnifera）的根晾干使用。",
       "process": "根挖出洗净切段晒干，入水或牛奶熬煮。",
       "story": "Pukka与Yogi主推的适应原草本，阿育吠陀数千年来把它当作夜间休息与体力之根。其名在梵语中意为'马的气味'。",
-      "flavor": "泥土气与微苦；与牛奶同煮则柔和醇香。",
+      "flavor": "先呈土香苦味，与牛奶同煮则柔和醇和随后。汤色淡褐。",
       "pairing": "印度式是睡前与牛奶同煮。加少许蜂蜜或肉桂可柔和泥土气。",
-      "brewTip": "根类需熬煮。与牛奶同煮味道更圆润。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "干根以95度左右热水或牛奶煎约10分钟。苦味强可减量并以蜜调节。",
+      "keep": "密封置于阴凉干燥处。干根怕潮怕虫，夏季宜冷藏。",
       "keywords": "南非醉茄 ashwagandha 阿育吠陀 适应原"
     },
     "zh-TW": {
       "name": "南非醉茄茶",
-      "oneLine": "阿育吠陀的代表根熬成的茶——世界健康拼配的招牌適應原，也常與牛奶同煮飲用。",
+      "oneLine": "以南非醉茄根晾乾煎煮的無咖啡因飲品，以土香苦味為中心，與牛奶同煮則柔和醇和。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
       "steepBasis": "沸水中熬10分鐘。",
-      "origin": "原產印度。根挖出曬乾使用。",
+      "origin": "原產印度，在阿育吠陀傳統中久用。挖取南非醉茄（Withania somnifera）的根晾乾使用。",
       "process": "根挖出洗淨切段曬乾，入水或牛奶熬煮。",
       "story": "Pukka與Yogi主推的適應原草本，阿育吠陀數千年來把它當作夜間休息與體力之根。其名在梵語中意為'馬的氣味'。",
-      "flavor": "泥土氣與微苦；與牛奶同煮則柔和醇香。",
+      "flavor": "先呈土香苦味，與牛奶同煮則柔和醇和隨後。湯色淡褐。",
       "pairing": "印度式是睡前與牛奶同煮。加少許蜂蜜或肉桂可柔和泥土氣。",
-      "brewTip": "根類需熬煮。與牛奶同煮味道更圓潤。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "乾根以95度左右熱水或牛奶煎約10分鐘。苦味強可減量並以蜜調節。",
+      "keep": "密封置於陰涼乾燥處。乾根怕潮怕蟲，夏季宜冷藏。",
       "keywords": "南非醉茄 ashwagandha 阿育吠陀 適應原"
     },
     "originCountryCode": "in"
@@ -41923,84 +41923,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 영양 성분이 열에 약해 너무 오래 달이지 않습니다.",
-        "아유르베다에서 오래 써 온 나무로, 잎의 영양이 풍부해 세계 각지의 웰니스 블렌드와 단일 재료 티로 널리 팔립니다."
+        "잎을 따서 그늘에서 말린 뒤 뜨거운 물에 우려 마십니다. 잎이 여려 건조 온도가 높으면 색과 향이 함께 줄어듭니다.",
+        "모링가는 기적의 나무라는 이름으로 이야기돼 온 식물로, 잎과 씨, 꼬투리가 식문화와 생활에 두루 쓰였습니다."
       ],
       "en": [
-        "Leaves are picked and shade-dried, then steeped in hot water. Its nutrients are heat-sensitive, so it is not boiled long.",
-        "A tree long used in Ayurveda, its nutrient-rich leaves are sold worldwide as single-herb teas and in wellness blends."
+        "Leaves are picked, shade-dried, then steeped in hot water. The tender leaf loses colour and aroma together at high drying temperature.",
+        "Moringa is a plant told of as the 'miracle tree', its leaves, seeds and pods used widely in food culture and daily life."
       ],
       "zh-CN": [
-        "采叶阴干后用热水冲泡。营养成分怕热，不宜久煮。",
-        "阿育吠陀历来使用的树木，叶子营养丰富，作为单一原料茶与健康拼配畅销世界各地。"
+        "采叶阴干后以热水冲泡。叶质柔嫩，干燥温度高则色泽与香气一同减少。",
+        "辣木被讲述为“奇迹之树”，叶、籽、荚广泛用于饮食文化与生活。"
       ],
       "zh-TW": [
-        "採葉陰乾後用熱水沖泡。營養成分怕熱，不宜久煮。",
-        "阿育吠陀歷來使用的樹木，葉子營養豐富，作為單一原料茶與健康拼配暢銷世界各地。"
+        "採葉陰乾後以熱水沖泡。葉質柔嫩，乾燥溫度高則色澤與香氣一同減少。",
+        "辣木被講述為「奇跡之樹」，葉、籽、莢廣泛用於飲食文化與生活。"
       ]
     },
     "ko": {
       "name": "모링가",
-      "oneLine": "'기적의 나무'의 잎을 말린 차 — 녹차처럼 푸른 맛에 겨자 같은 알싸함이 살짝 도는, 세계가 주목하는 잎차입니다.",
+      "oneLine": "모링가 잎을 말려 우린 카페인 없는 음료로, 녹차처럼 푸른 맛에 겨자 같은 알싸함이 살짝 돕니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "인도 북부 히말라야 기슭이 원산으로, 지금은 열대 전역에서 재배합니다.",
+      "origin": "인도 북부 히말라야 기슭이 원산으로 지금은 열대 전역에서 재배합니다. 모링가(Moringa oleifera)의 잎을 말려 씁니다.",
       "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 영양 성분이 열에 약해 너무 오래 달이지 않습니다.",
       "story": "아유르베다에서 오래 써 온 나무로, 잎의 영양이 풍부해 세계 각지의 웰니스 블렌드와 단일 재료 티로 널리 팔립니다.",
-      "flavor": "녹차처럼 푸른 맛과 겨자·무를 닮은 살짝 알싸한 여운.",
+      "flavor": "녹차처럼 푸른 맛이 먼저 오르고 겨자·무를 닮은 알싸한 여운이 이어집니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "샐러드나 가벼운 식사와 잘 어울립니다. 푸른 맛이 담백한 음식을 살려 줍니다. 진한 크림 요리와는 피하세요.",
-      "brewTip": "너무 오래 우리면 알싸함이 강해지니 5분 안팎이 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 3분 우리십시오. 오래 우리면 풀 향과 쓴맛이 강해지므로 시간을 넘기지 않으시는 편이 좋습니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 잎 가루와 말린 잎은 향과 색이 쉽게 변하므로 개봉 후에는 빨리 드십시오.",
       "keywords": "모링가 기적의 나무 moringa 웰니스"
     },
     "en": {
       "name": "Moringa",
-      "oneLine": "The dried leaves of the 'miracle tree' — a green, green-tea-like cup with a slight mustardy bite, now a worldwide wellness leaf.",
+      "oneLine": "Moringa leaves dried and brewed caffeine-free, with green-tea-like verdant taste and a slight mustard-like pungency.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "Native to the Himalayan foothills of northern India, now grown across the tropics.",
+      "origin": "Native to the Himalayan foothills of northern India and now grown across the tropics. Leaves of Moringa oleifera are dried for use.",
       "process": "Leaves are picked and shade-dried, then steeped in hot water. Its nutrients are heat-sensitive, so it is not boiled long.",
       "story": "A tree long used in Ayurveda, its nutrient-rich leaves are sold worldwide as single-herb teas and in wellness blends.",
-      "flavor": "A green taste like green tea with a slight mustard-radish bite at the finish.",
+      "flavor": "Green-tea-like verdant taste comes first, followed by a mustard- and radish-like pungent finish. The liquor is pale yellow-green.",
       "pairing": "Good with salads and light meals. Its green note lifts plain food. Avoid heavy cream dishes.",
-      "brewTip": "Over-steeping sharpens the bite — around 5 minutes is best.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 3 minutes near 85 °C. Long steeping strengthens grassiness and bitterness, so keep to the time.",
+      "keep": "Keep sealed, cool, dry and dark. Leaf powder and dried leaves change aroma and colour readily, so use soon after opening.",
       "keywords": "moringa miracle tree wellness tea"
     },
     "zh-CN": {
       "name": "辣木茶",
-      "oneLine": "'奇迹之树'的叶子晒干的茶——绿茶般的清绿味道带一丝芥末辛香，是世界瞩目的叶茶。",
+      "oneLine": "以辣木叶晾干冲泡的无咖啡因饮品，有绿茶般青绿滋味，带芥末般微辛。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "原产印度北部喜马拉雅山麓，现热带各地栽培。",
+      "origin": "原产印度北部喜马拉雅山麓，现热带各地均有栽培。使用辣木（Moringa oleifera）的叶晾干。",
       "process": "采叶阴干后用热水冲泡。营养成分怕热，不宜久煮。",
       "story": "阿育吠陀历来使用的树木，叶子营养丰富，作为单一原料茶与健康拼配畅销世界各地。",
-      "flavor": "绿茶般的清绿味与芥末、白萝卜般的一丝辛香。",
+      "flavor": "先呈绿茶般青绿滋味，其后芥末、萝卜般辛辣余韵。汤色淡黄绿。",
       "pairing": "与沙拉和轻盈餐食很搭。避免浓奶油菜肴。",
-      "brewTip": "久泡辛味会重，5分钟左右最好。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡3分钟。久泡青草气与苦味增强，不宜超时。",
+      "keep": "密封置于阴凉干燥避光处。叶粉与干叶香气色泽易变，开封后宜尽快饮用。",
       "keywords": "辣木 moringa 奇迹之树 无咖啡因"
     },
     "zh-TW": {
       "name": "辣木茶",
-      "oneLine": "'奇蹟之樹'的葉子曬乾的茶——綠茶般的清綠味道帶一絲芥末辛香，是世界矚目的葉茶。",
+      "oneLine": "以辣木葉晾乾沖泡的無咖啡因飲品，有綠茶般青綠滋味，帶芥末般微辛。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "原產印度北部喜馬拉雅山麓，現熱帶各地栽培。",
+      "origin": "原產印度北部喜馬拉雅山麓，現熱帶各地均有栽培。使用辣木（Moringa oleifera）的葉晾乾。",
       "process": "採葉陰乾後用熱水沖泡。營養成分怕熱，不宜久煮。",
       "story": "阿育吠陀歷來使用的樹木，葉子營養豐富，作為單一原料茶與健康拼配暢銷世界各地。",
-      "flavor": "綠茶般的清綠味與芥末、白蘿蔔般的一絲辛香。",
+      "flavor": "先呈綠茶般青綠滋味，其後芥末、蘿卜般辛辣餘韻。湯色淡黃綠。",
       "pairing": "與沙拉和輕盈餐食很搭。避免濃奶油菜餚。",
-      "brewTip": "久泡辛味會重，5分鐘左右最好。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡3分鐘。久泡青草氣與苦味增強，不宜超時。",
+      "keep": "密封置於陰涼乾燥避光處。葉粉與乾葉香氣色澤易變，開封後宜盡快飲用。",
       "keywords": "辣木 moringa 奇蹟之樹 無咖啡因"
     },
     "originCountryCode": "in"
@@ -42038,84 +42038,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "줄기와 잎을 잘게 썰어 쌓아 두고 발효(산화)시킨 뒤 햇볕에 말립니다. 루이보스와 같은 방식입니다.",
-        "꽃이 필 때 꿀 냄새가 난다고 허니부시라 불립니다. 루이보스보다 단맛이 부드럽고 떫은맛이 적어, 세계 각지의 허브 블렌드에 널리 쓰입니다."
+        "줄기와 잎을 잘게 썰어 쌓아 두고 발효(산화)시킨 뒤 햇볕에 말립니다. 발효 정도가 꿀 같은 단 향과 수색의 진함을 정합니다.",
+        "허니부쉬는 남아프리카 핀보스 지대의 식물로, 루이보스와 함께 지역 음료 문화와 원산지 보호 논의의 중심에 있습니다."
       ],
       "en": [
-        "Stems and leaves are cut fine, heaped to ferment (oxidise) and sun-dried — the same way as rooibos.",
-        "It is named for the honey scent of its flowers. Softer and less astringent than rooibos, it is used in herbal blends around the world."
+        "Stems and leaves are cut small, heaped to ferment (oxidise), then sun-dried. Fermentation level sets the honey-like sweet aroma and liquor depth.",
+        "Honeybush is a plant of South Africa's fynbos, at the centre of regional drink culture and origin-protection discussion together with rooibos."
       ],
       "zh-CN": [
-        "茎叶切碎堆置发酵（氧化）后晒干，与路易波士同法。",
-        "因花开时有蜜香而得名。比路易波士更柔和、涩味更少，广泛用于世界各地的草本拼配。"
+        "茎叶切碎堆积发酵（氧化）后晒干。发酵程度决定蜂蜜般甜香与汤色深浅。",
+        "蜜树茶是南非芬博斯地带植物，与路易波士一同处于地方饮品文化与产地保护讨论的中心。"
       ],
       "zh-TW": [
-        "莖葉切碎堆置發酵（氧化）後曬乾，與路易波士同法。",
-        "因花開時有蜜香而得名。比路易波士更柔和、澀味更少，廣泛用於世界各地的草本拼配。"
+        "莖葉切碎堆積發酵（氧化）後曬乾。發酵程度決定蜂蜜般甜香與湯色深淺。",
+        "蜜樹茶是南非芬博斯地帶植物，與路易波士一同處於地方飲品文化與產地保護討論的中心。"
       ]
     },
     "ko": {
       "name": "허니부쉬",
-      "oneLine": "루이보스의 자매차 — 남아프리카 핀보스 지대의 관목으로, 꿀처럼 달콤한 향과 부드러운 맛이 납니다.",
+      "oneLine": "남아프리카 핀보스 지대의 관목 허니부쉬를 발효시켜 말린 카페인 없는 음료로, 꿀처럼 달콤한 향과 부드러운 맛이 특징입니다.",
       "oxidation": "산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "끓는 물에서 5분.",
-      "origin": "남아프리카 웨스턴케이프의 핀보스 지대에서 자랍니다.",
+      "origin": "남아프리카 웨스턴케이프의 핀보스 지대에서 자라며, 루이보스와 같은 지역의 자매차로 거론됩니다. Cyclopia 속 식물을 씁니다.",
       "process": "줄기와 잎을 잘게 썰어 쌓아 두고 발효(산화)시킨 뒤 햇볕에 말립니다. 루이보스와 같은 방식입니다.",
       "story": "꽃이 필 때 꿀 냄새가 난다고 허니부시라 불립니다. 루이보스보다 단맛이 부드럽고 떫은맛이 적어, 세계 각지의 허브 블렌드에 널리 쓰입니다.",
-      "flavor": "꿀과 살구를 닮은 달콤한 향, 부드럽고 둥근 맛.",
+      "flavor": "꿀과 살구를 닮은 달콤한 향이 먼저 오르고 부드럽고 둥근 맛이 이어집니다. 수색은 붉은 갈색을 띱니다.",
       "pairing": "그 자체로도, 우유를 넣어도 잘 어울립니다. 달콤한 향이 가벼운 케이크와 결이 맞고, 차갑게 마셔도 좋습니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "오래 우리거나 달여도 떫어지지 않으니 진하게 우려도 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "95도 안팎의 물에 5분 우리십시오. 오래 우리면 단맛이 진해지고 떫음이 함께 올라올 수 있습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 발효 재료는 냄새를 잘 흡수하므로 향이 강한 식품과 떨어뜨려 보관하십시오.",
       "keywords": "허니부쉬 남아프리카 루이보스 honeybush"
     },
     "en": {
       "name": "Honeybush",
-      "oneLine": "Rooibos's sister tea — a shrub of South Africa's fynbos, with a honey-sweet scent and a soft, round taste.",
+      "oneLine": "Honeybush, a shrub of South Africa's fynbos, fermented and dried caffeine-free with honey-like sweet aroma and soft taste.",
       "oxidation": "Oxidised · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "5 minutes in boiling water.",
-      "origin": "It grows in the fynbos of South Africa's Western Cape.",
+      "origin": "Grown in the fynbos of the Western Cape, South Africa, cited as a sister tea of rooibos from the same region. Cyclopia species are used.",
       "process": "Stems and leaves are cut fine, heaped to ferment (oxidise) and sun-dried — the same way as rooibos.",
       "story": "It is named for the honey scent of its flowers. Softer and less astringent than rooibos, it is used in herbal blends around the world.",
-      "flavor": "A sweet scent like honey and apricot, with a soft, round taste.",
+      "flavor": "Honey- and apricot-like sweet aroma comes first, followed by soft, round taste. The liquor is reddish brown.",
       "pairing": "Good on its own or with milk. Its sweetness matches light cakes, and it is lovely iced. Avoid strongly spiced food.",
-      "brewTip": "It never turns bitter, so you can steep or simmer it long and strong.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 95 °C. Long steeping deepens sweetness and can bring astringency as well.",
+      "keep": "Keep sealed, cool and dry. Fermented material absorbs odours, so store it away from strongly scented foods.",
       "keywords": "honeybush south africa rooibos herbal tea"
     },
     "zh-CN": {
       "name": "蜜树茶",
-      "oneLine": "路易波士的姐妹茶——南非凡波斯地带的灌木，带蜂蜜般的甜香，味道柔和圆润。",
+      "oneLine": "以南非芬博斯地带灌木蜜树茶发酵晾干的无咖啡因饮品，有蜂蜜般甜香与柔和滋味。",
       "oxidation": "氧化 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "沸水中泡5分钟。",
-      "origin": "生长于南非西开普的凡波斯地带。",
+      "origin": "生长于南非西开普芬博斯地带，被视为同地区路易波士的姐妹茶。使用 Cyclopia 属植物。",
       "process": "茎叶切碎堆置发酵（氧化）后晒干，与路易波士同法。",
       "story": "因花开时有蜜香而得名。比路易波士更柔和、涩味更少，广泛用于世界各地的草本拼配。",
-      "flavor": "蜂蜜与杏子般的甜香，柔和圆润。",
+      "flavor": "先呈蜂蜜与杏般甜香，其后柔和圆润滋味。汤色红褐。",
       "pairing": "独饮或加奶皆可。甜香与轻盈蛋糕很搭，也适合冷饮。避免香料味强的食物。",
-      "brewTip": "久泡久煮也不苦，可放心浓泡。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以95度左右热水泡5分钟。久泡甜味变浓，亦可能带出涩味。",
+      "keep": "密封置于阴凉干燥处。发酵原料易吸味，应远离气味浓烈的食品存放。",
       "keywords": "蜜树茶 honeybush 南非 路易波士"
     },
     "zh-TW": {
       "name": "蜜樹茶",
-      "oneLine": "路易波士的姐妹茶——南非凡波斯地帶的灌木，帶蜂蜜般的甜香，味道柔和圓潤。",
+      "oneLine": "以南非芬博斯地帶灌木蜜樹茶發酵晾乾的無咖啡因飲品，有蜂蜜般甜香與柔和滋味。",
       "oxidation": "氧化 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
       "steepBasis": "沸水中泡5分鐘。",
-      "origin": "生長於南非西開普的凡波斯地帶。",
+      "origin": "生長於南非西開普芬博斯地帶，被視為同地區路易波士的姐妹茶。使用 Cyclopia 屬植物。",
       "process": "莖葉切碎堆置發酵（氧化）後曬乾，與路易波士同法。",
       "story": "因花開時有蜜香而得名。比路易波士更柔和、澀味更少，廣泛用於世界各地的草本拼配。",
-      "flavor": "蜂蜜與杏子般的甜香，柔和圓潤。",
+      "flavor": "先呈蜂蜜與杏般甜香，其後柔和圓潤滋味。湯色紅褐。",
       "pairing": "獨飲或加奶皆可。甜香與輕盈蛋糕很搭，也適合冷飲。避免香料味強的食物。",
-      "brewTip": "久泡久煮也不苦，可放心濃泡。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以95度左右熱水泡5分鐘。久泡甜味變濃，亦可能帶出澀味。",
+      "keep": "密封置於陰涼乾燥處。發酵原料易吸味，應遠離氣味濃烈的食品存放。",
       "keywords": "蜜樹茶 honeybush 南非 路易波士"
     },
     "originCountryCode": "za"
@@ -42153,84 +42153,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "잎을 따 그늘에서 말리고, 단맛을 위해 살짝 발효시키기도 합니다.",
-        "셀레스티얼 슬리피타임과 트와이닝의 밤·면역 블렌드에 들어가는 유럽의 전통 베이스 잎으로, 홍차처럼 부드러운 바디를 더합니다."
+        "잎을 따서 그늘에서 말리고, 단맛을 위해 살짝 발효시키기도 합니다. 발효 여부가 단맛과 풀 향의 균형을 정합니다.",
+        "블랙베리잎은 유럽 허브차 문화에서 밤 블렌드의 바탕 재료로 쓰여 왔고, 독일의 발효 잎차 전통이 거론됩니다."
       ],
       "en": [
-        "Leaves are picked, shade-dried, and sometimes lightly fermented to draw out sweetness.",
-        "A traditional European base leaf found in Celestial's Sleepytime and in night and immune blends at Twinings, adding a black-tea-like soft body."
+        "Leaves are picked and shade-dried, sometimes lightly fermented for sweetness. Whether fermented sets the balance of sweetness and grassiness.",
+        "Blackberry leaf has been used in European herbal-tea culture as a base material for evening blends, with Germany's fermented leaf-tea tradition cited."
       ],
       "zh-CN": [
-        "采叶阴干，也可轻发酵以引出甜味。",
-        "欧洲传统基底叶，见于Celestial的Sleepytime与Twinings的夜间、免疫拼配，添上红茶般的柔和醇感。"
+        "采叶阴干，有时轻微发酵以增甜味。是否发酵决定甜味与青草气的平衡。",
+        "黑莓叶在欧洲草本茶文化中作夜间拼配的基底原料，德国发酵叶茶传统被提及。"
       ],
       "zh-TW": [
-        "採葉陰乾，也可輕發酵以引出甜味。",
-        "歐洲傳統基底葉，見於Celestial的Sleepytime與Twinings的夜間、免疫拼配，添上紅茶般的柔和醇感。"
+        "採葉陰乾，有時輕微發酵以增甜味。是否發酵決定甜味與青草氣的平衡。",
+        "黑莓葉在歐洲草本茶文化中作夜間拼配的基底原料，德國發酵葉茶傳統被提及。"
       ]
     },
     "ko": {
       "name": "블랙베리잎",
-      "oneLine": "유럽 티잔의 바탕이 되는 잎 — 은은한 단맛과 부드러운 바디로, 밤 블렌드의 베이스를 맡습니다.",
+      "oneLine": "블랙베리 잎을 말려 우린 카페인 없는 음료로, 은은한 단맛과 부드러운 바디, 가벼운 떫은맛이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "95도에서 5분.",
-      "origin": "독일에서 발효 블랙베리잎 차로 오래 마셔 온 전통이 유명합니다. 유럽 전역의 블랙베리 덤불에서 잎을 따 말립니다.",
+      "origin": "독일에서 발효 블랙베리잎 차로 오래 마셔 온 전통이 유명하며, 유럽 전역의 블랙베리 덤불에서 잎을 따 말립니다.",
       "process": "잎을 따 그늘에서 말리고, 단맛을 위해 살짝 발효시키기도 합니다.",
       "story": "셀레스티얼 슬리피타임과 트와이닝의 밤·면역 블렌드에 들어가는 유럽의 전통 베이스 잎으로, 홍차처럼 부드러운 바디를 더합니다.",
-      "flavor": "은은한 단맛과 부드러운 풀 향, 가벼운 떫은맛.",
+      "flavor": "은은한 단맛과 부드러운 풀 향이 먼저 오르고 가벼운 떫은맛이 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "잠들기 전 그 자체로 마시기 좋습니다. 다른 밤 허브와 섞으면 바디가 잡힙니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "발효한 잎은 단맛이 더 둥글고, 일반 잎은 더 맑습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "95도 안팎의 물에 5분 우리십시오. 발효 제품은 단맛이, 말리기만 한 제품은 풀 향이 더 또렷합니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 잎 재료는 습기를 먹으면 곰팡이가 생길 수 있어 개봉 후에는 빨리 드십시오.",
       "keywords": "블랙베리잎 유럽 티잔 베이스 blackberry leaf"
     },
     "en": {
       "name": "Blackberry Leaf",
-      "oneLine": "The base leaf of European tisanes — a gentle sweetness and soft body that carries night blends.",
+      "oneLine": "Blackberry leaves dried and brewed caffeine-free, with quiet sweetness, soft body and light astringency.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 5 minutes.",
-      "origin": "Germany is famous for its long tradition of fermented blackberry-leaf tea; leaves are picked from blackberry bushes across Europe and dried.",
+      "origin": "Germany has a famous long tradition of fermented blackberry-leaf tea; leaves are picked from blackberry bushes across Europe and dried.",
       "process": "Leaves are picked, shade-dried, and sometimes lightly fermented to draw out sweetness.",
       "story": "A traditional European base leaf found in Celestial's Sleepytime and in night and immune blends at Twinings, adding a black-tea-like soft body.",
-      "flavor": "A gentle sweetness, a soft green note and a light astringency.",
+      "flavor": "Quiet sweetness and soft grassy aroma come first, followed by light astringency. The liquor is pale brown.",
       "pairing": "Good on its own before bed. It gives body to other night herbs in a blend. Avoid strongly spiced food.",
-      "brewTip": "Fermented leaves taste rounder and sweeter; plain leaves are clearer.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 95 °C. Fermented products taste sweeter; merely dried ones keep a clearer grassy note.",
+      "keep": "Keep sealed, cool and dry. Leaf material can mould if it absorbs moisture, so use it soon after opening.",
       "keywords": "blackberry leaf european tisane base blend"
     },
     "zh-CN": {
       "name": "黑莓叶茶",
-      "oneLine": "欧洲花草茶的基底叶——淡淡的甜味与柔和的醇感，撑起夜间拼配。",
+      "oneLine": "以黑莓叶晾干冲泡的无咖啡因饮品，有清淡甜味、柔和醇厚度与轻微涩味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分钟。",
-      "origin": "德国以发酵黑莓叶茶的悠久传统著称，采摘欧洲各地黑莓丛的叶片晒干使用。",
+      "origin": "德国久饮发酵黑莓叶茶的传统著名，欧洲各地黑莓丛采叶晾干。",
       "process": "采叶阴干，也可轻发酵以引出甜味。",
       "story": "欧洲传统基底叶，见于Celestial的Sleepytime与Twinings的夜间、免疫拼配，添上红茶般的柔和醇感。",
-      "flavor": "淡淡的甜味、柔和的青香与轻微涩感。",
+      "flavor": "先呈清淡甜味与柔和青草香，其后轻微涩味。汤色淡褐。",
       "pairing": "适合睡前独饮。与其他夜间草本拼配可撑起醇感。避免香料味强的食物。",
-      "brewTip": "发酵叶更圆润甘甜，普通叶更清澈。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以95度左右热水泡5分钟。发酵者甜味更显，仅晾干者青草香更清晰。",
+      "keep": "密封置于阴凉干燥处。叶原料受潮可能生霉，开封后宜尽快饮用。",
       "keywords": "黑莓叶 blackberry leaf 欧洲花草茶"
     },
     "zh-TW": {
       "name": "黑莓葉茶",
-      "oneLine": "歐洲花草茶的基底葉——淡淡的甜味與柔和的醇感，撐起夜間拼配。",
+      "oneLine": "以黑莓葉晾乾沖泡的無咖啡因飲品，有清淡甜味、柔和醇厚度與輕微澀味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "95度泡5分鐘。",
-      "origin": "德國以發酵黑莓葉茶的悠久傳統著稱，採摘歐洲各地黑莓叢的葉片曬乾使用。",
+      "origin": "德國久飲發酵黑莓葉茶的傳統著名，歐洲各地黑莓叢採葉晾乾。",
       "process": "採葉陰乾，也可輕發酵以引出甜味。",
       "story": "歐洲傳統基底葉，見於Celestial的Sleepytime與Twinings的夜間、免疫拼配，添上紅茶般的柔和醇感。",
-      "flavor": "淡淡的甜味、柔和的青香與輕微澀感。",
+      "flavor": "先呈清淡甜味與柔和青草香，其後輕微澀味。湯色淡褐。",
       "pairing": "適合睡前獨飲。與其他夜間草本拼配可撐起醇感。避免香料味強的食物。",
-      "brewTip": "發酵葉更圓潤甘甜，普通葉更清澈。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以95度左右熱水泡5分鐘。發酵者甜味更顯，僅晾乾者青草香更清晰。",
+      "keep": "密封置於陰涼乾燥處。葉原料受潮可能生霉，開封後宜盡快飲用。",
       "keywords": "黑莓葉 blackberry leaf 歐洲花草茶"
     },
     "originCountryCode": "uk"
@@ -42268,84 +42268,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
-        "호주 원주민이 오래 써 온 잎으로, 지금은 T2가 단일 재료 티로 내고 푸카·포트넘앤메이슨의 레몬 블렌드에 들어갑니다. 향 성분 시트랄의 비율이 레몬그라스보다도 높습니다."
+        "잎을 따서 그늘에서 말린 뒤 뜨거운 물에 우려 마십니다. 잎을 비비면 레몬 향이 터지며, 건조 온도가 높으면 향이 줄어듭니다.",
+        "레몬머틀은 호주 원주민 식문화에서 오래 쓰여 온 식물로, 현대에는 허브차와 향료 재료로 퍼졌습니다."
       ],
       "en": [
-        "Leaves are picked, shade-dried and steeped in hot water.",
-        "Long used by Aboriginal Australians, it is now sold as a single-herb tea by T2 and goes into lemon blends at Pukka and Fortnum & Mason. Its citral content runs even higher than lemongrass."
+        "Leaves are picked, shade-dried, then steeped in hot water. Rubbing a leaf releases lemon fragrance, and high drying temperature reduces aroma.",
+        "Lemon myrtle is a plant long used in Australian Indigenous food culture, spreading in modern times as herbal-tea and fragrance material."
       ],
       "zh-CN": [
-        "采叶阴干后用热水冲泡。",
-        "澳大利亚原住民历来使用这种叶；如今T2推出单一原料茶，Pukka与福南梅森的柠檬拼配也用它。它的柠檬醛含量比柠檬草还高。"
+        "采叶阴干后以热水冲泡。揉搓叶片散发柠檬香，干燥温度高则香气减少。",
+        "柠檬香桃木是澳大利亚原住民饮食文化中久用的植物，近代作为草本茶与香料原料流传。"
       ],
       "zh-TW": [
-        "採葉陰乾後用熱水沖泡。",
-        "澳大利亞原住民歷來使用這種葉；如今T2推出單一原料茶，Pukka與福南梅森的檸檬拼配也用它。它的檸檬醛含量比檸檬草還高。"
+        "採葉陰乾後以熱水沖泡。揉搓葉片散發檸檬香，乾燥溫度高則香氣減少。",
+        "檸檬香桃木是澳大利亞原住民飲食文化中久用的植物，近代作為草本茶與香料原料流傳。"
       ]
     },
     "ko": {
       "name": "레몬머틀",
-      "oneLine": "레몬보다 진한 레몬 향의 잎 — 호주의 열대우림 나무 잎을 말린, 시트랄 향이 맑게 터지는 허브차입니다.",
+      "oneLine": "호주 열대우림 나무 레몬머틀 잎을 말려 우린 카페인 없는 음료로, 레몬 껍질처럼 맑고 진한 시트러스 향이 터집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "호주 퀸즐랜드 열대우림이 원산입니다. 잎을 말려 씁니다.",
+      "origin": "호주 퀸즐랜드 열대우림이 원산이며, 원주민 식문화에서 오래 쓰여 왔습니다. 레몬머틀(Backhousia citriodora)의 잎을 말려 씁니다.",
       "process": "잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
       "story": "호주 원주민이 오래 써 온 잎으로, 지금은 T2가 단일 재료 티로 내고 푸카·포트넘앤메이슨의 레몬 블렌드에 들어갑니다. 향 성분 시트랄의 비율이 레몬그라스보다도 높습니다.",
-      "flavor": "레몬 껍질처럼 맑고 진한 시트러스 향과 깨끗한 맛.",
+      "flavor": "레몬 껍질처럼 맑고 진한 시트러스 향이 먼저 오르고 깨끗한 맛이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "생선 요리나 샐러드처럼 가벼운 음식과 잘 어울립니다. 맑은 레몬 향이 담백한 맛을 살려 줍니다. 진한 크림 소스와는 피하세요.",
-      "brewTip": "향이 강하니 양을 조금 줄여 시작하세요. 차갑게 마셔도 향이 선명합니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 5분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 양이 많으면 향이 강해져 쓴맛이 함께 오릅니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 잎 허브는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
       "keywords": "레몬머틀 호주 시트랄 lemon myrtle"
     },
     "en": {
       "name": "Lemon Myrtle",
-      "oneLine": "A leaf more lemony than lemon — the dried leaves of an Australian rainforest tree, bursting with clear citral scent.",
+      "oneLine": "Lemon myrtle, an Australian rainforest tree, leaves dried and brewed caffeine-free with clear, intense citrus aroma like lemon peel.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "Native to the Queensland rainforests of Australia. The leaves are dried for tea.",
+      "origin": "Native to Queensland rainforest in Australia and long used in Indigenous food culture. Leaves of Backhousia citriodora are dried for use.",
       "process": "Leaves are picked, shade-dried and steeped in hot water.",
       "story": "Long used by Aboriginal Australians, it is now sold as a single-herb tea by T2 and goes into lemon blends at Pukka and Fortnum & Mason. Its citral content runs even higher than lemongrass.",
-      "flavor": "A clear, intense citrus scent like lemon zest with a clean taste.",
+      "flavor": "Clear, intense citrus aroma like lemon peel comes first, followed by a clean taste. The liquor is pale yellow.",
       "pairing": "Good with light food like fish and salads. Its clear lemon lifts plain flavours. Avoid heavy cream sauces.",
-      "brewTip": "It is strong — start with a little less leaf. The scent stays vivid iced.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 85 °C with a lid on so aroma does not escape. Too much strengthens aroma and bitterness together.",
+      "keep": "Keep sealed, cool, dry and dark. Leaf herbs lose fragrance readily, so use soon after opening.",
       "keywords": "lemon myrtle australia citral herbal tea"
     },
     "zh-CN": {
       "name": "柠檬香桃茶",
-      "oneLine": "比柠檬更柠檬的叶子——澳大利亚雨林树木的干叶，柠檬醛香气清澈迸发。",
+      "oneLine": "以澳大利亚雨林树木柠檬香桃木叶晾干冲泡的无咖啡因饮品，有柠檬皮般清透浓郁的柑橘香。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "原产澳大利亚昆士兰雨林。叶子晒干使用。",
+      "origin": "原产澳大利亚昆士兰雨林，在原住民饮食文化中久用。使用柠檬香桃木（Backhousia citriodora）的叶晾干。",
       "process": "采叶阴干后用热水冲泡。",
       "story": "澳大利亚原住民历来使用这种叶；如今T2推出单一原料茶，Pukka与福南梅森的柠檬拼配也用它。它的柠檬醛含量比柠檬草还高。",
-      "flavor": "柠檬皮般清澈浓烈的柑橘香与干净的味道。",
+      "flavor": "先呈柠檬皮般清透浓郁柑橘香，其后干净滋味。汤色淡黄。",
       "pairing": "与鱼类、沙拉等轻盈食物很搭。避免浓奶油酱汁。",
-      "brewTip": "香气强，先少放些。也适合冷饮，香气依然鲜明。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡5分钟并加盖以免香气散失。量多则香气与苦味俱强。",
+      "keep": "密封置于阴凉干燥避光处。叶类香草易散香，开封后宜尽快饮用。",
       "keywords": "柠檬香桃 lemon myrtle 澳大利亚 无咖啡因"
     },
     "zh-TW": {
       "name": "檸檬香桃茶",
-      "oneLine": "比檸檬更檸檬的葉子——澳大利亞雨林樹木的乾葉，檸檬醛香氣清澈迸發。",
+      "oneLine": "以澳大利亞雨林樹木檸檬香桃木葉晾乾沖泡的無咖啡因飲品，有檸檬皮般清透濃郁的柑橘香。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "原產澳大利亞昆士蘭雨林。葉子曬乾使用。",
+      "origin": "原產澳大利亞昆士蘭雨林，在原住民飲食文化中久用。使用檸檬香桃木（Backhousia citriodora）的葉晾乾。",
       "process": "採葉陰乾後用熱水沖泡。",
       "story": "澳大利亞原住民歷來使用這種葉；如今T2推出單一原料茶，Pukka與福南梅森的檸檬拼配也用它。它的檸檬醛含量比檸檬草還高。",
-      "flavor": "檸檬皮般清澈濃烈的柑橘香與乾淨的味道。",
+      "flavor": "先呈檸檬皮般清透濃郁柑橘香，其後乾淨滋味。湯色淡黃。",
       "pairing": "與魚類、沙拉等輕盈食物很搭。避免濃奶油醬汁。",
-      "brewTip": "香氣強，先少放些。也適合冷飲，香氣依然鮮明。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡5分鐘並加蓋以免香氣散失。量多則香氣與苦味俱強。",
+      "keep": "密封置於陰涼乾燥避光處。葉類香草易散香，開封後宜盡快飲用。",
       "keywords": "檸檬香桃 lemon myrtle 澳大利亞 無咖啡因"
     },
     "originCountryCode": "au"
@@ -42384,84 +42384,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "어린 잎을 따 그늘에서 말립니다. 말리는 동안 찌르는 성분이 사라집니다.",
-        "트래디셔널 메디시널스의 단일 재료 티로 나올 만큼 유럽 티잔의 기본 잎이고, 트와이닝·푸카의 그린·디톡스 블렌드에 공통으로 들어갑니다."
+        "어린 잎을 따서 그늘에서 말립니다. 말리는 동안 찌르는 성분이 사라지며, 건조 상태가 향의 맑음을 정합니다.",
+        "쐐기풀은 유럽에서 봄나물과 허브차 재료로 오래 쓰여 온 식물로, 찌르는 털의 개성이 이름과 이야기의 소재가 됐습니다."
       ],
       "en": [
-        "Young leaves are picked and shade-dried; the sting disappears as they dry.",
-        "A staple leaf of European tisanes — sold as a single herb by Traditional Medicinals — and a shared ingredient of green and detox blends at Twinings and Pukka."
+        "Young leaves are picked and shade-dried. The stinging compounds disappear during drying, and drying state sets the clarity of aroma.",
+        "Nettle is a plant long used in Europe as spring greens and herbal-tea material, its stinging hairs furnishing name and stories."
       ],
       "zh-CN": [
-        "采嫩叶阴干，干燥过程中刺性消失。",
-        "它是欧洲花草茶的基本叶材，Traditional Medicinals有单一原料产品，也进入Twinings与Pukka的绿色排毒拼配。"
+        "采嫩叶阴干。晾干中刺人成分消失，干燥状态决定香气清透。",
+        "荨麻是欧洲久作春菜与草本茶原料的植物，刺毛个性成为名称与故事的素材。"
       ],
       "zh-TW": [
-        "採嫩葉陰乾，乾燥過程中刺性消失。",
-        "它是歐洲花草茶的基本葉材，Traditional Medicinals有單一原料產品，也進入Twinings與Pukka的綠色排毒拼配。"
+        "採嫩葉陰乾。晾乾中刺人成分消失，乾燥狀態決定香氣清透。",
+        "蕁麻是歐洲久作春菜與草本茶原料的植物，刺毛個性成為名稱與故事的素材。"
       ]
     },
     "ko": {
       "name": "쐐기풀",
-      "oneLine": "찌르는 털로 유명한 풀의 잎을 말린 차 — 말리면 가시가 사라지고, 시금치처럼 푸른 맛의 그린 티잔이 됩니다.",
+      "oneLine": "쐐기풀 어린 잎을 말려 우린 카페인 없는 음료로, 말리면 찌르는 성분이 사라지고 시금치처럼 푸른 맛이 납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "95도에서 7분.",
-      "origin": "유럽·아시아 온대 지역 전역에서 자랍니다. 어린 잎을 말려 씁니다.",
+      "origin": "유럽·아시아 온대 지역 전역에서 자라며, 어린 잎을 말려 씁니다. 쐐기풀(Urtica dioica 등)의 잎이 재료입니다.",
       "process": "어린 잎을 따 그늘에서 말립니다. 말리는 동안 찌르는 성분이 사라집니다.",
       "story": "트래디셔널 메디시널스의 단일 재료 티로 나올 만큼 유럽 티잔의 기본 잎이고, 트와이닝·푸카의 그린·디톡스 블렌드에 공통으로 들어갑니다.",
-      "flavor": "시금치와 녹차를 닮은 푸르고 구수한 맛.",
+      "flavor": "시금치와 녹차를 닮은 푸르고 구수한 맛이 먼저 오르고 뒷맛이 깨끗합니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "아침에 그 자체로 마시기 좋습니다. 레몬즙을 살짝 넣으면 푸른 맛이 맑아집니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "길게 우리면 푸른 맛이 진해집니다. 뚜껑을 덮어 우리세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 5분 우리십시오. 생잎은 찌르는 성분이 있으니 말린 제품만 쓰시고, 오래 우리면 풀 향이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 잎 재료는 습기를 먹으면 곰팡이가 생길 수 있어 개봉 후에는 빨리 드십시오.",
       "keywords": "쐐기풀 네틀 그린 티잔 nettle leaf"
     },
     "en": {
       "name": "Nettle",
-      "oneLine": "The leaves of the stinging nettle, dried — drying takes the sting away and leaves a green, spinach-like tisane.",
+      "oneLine": "Young nettle leaves dried and brewed caffeine-free; drying removes the sting, giving a spinach-like green taste.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 7 minutes.",
-      "origin": "It grows across temperate Europe and Asia. The young leaves are dried for tea.",
+      "origin": "Grown across temperate Europe and Asia, with young leaves dried for use. Leaves of Urtica dioica and relatives are the material.",
       "process": "Young leaves are picked and shade-dried; the sting disappears as they dry.",
       "story": "A staple leaf of European tisanes — sold as a single herb by Traditional Medicinals — and a shared ingredient of green and detox blends at Twinings and Pukka.",
-      "flavor": "A green, savoury taste like spinach and green tea.",
+      "flavor": "Spinach- and green-tea-like verdant savouriness comes first with a clean finish. The liquor is pale yellow-green.",
       "pairing": "Good on its own in the morning. A squeeze of lemon clears the green note. Avoid strongly spiced food.",
-      "brewTip": "A long, covered steep deepens the green flavour.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 85 °C. Fresh leaves sting, so use only dried products; long steeping strengthens grassiness.",
+      "keep": "Keep sealed, cool and dry. Leaf material can mould if it absorbs moisture, so use it soon after opening.",
       "keywords": "nettle leaf green tisane detox blend"
     },
     "zh-CN": {
       "name": "荨麻茶",
-      "oneLine": "以刺毛闻名的荨麻叶晒干的茶——晒干后刺性消失，成为菠菜般清绿的花草茶。",
+      "oneLine": "以荨麻嫩叶晾干冲泡的无咖啡因饮品，晾干后刺人成分消失，有菠菜般青绿滋味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "95度泡7分钟。",
-      "origin": "生长于欧洲与亚洲温带各地。嫩叶晒干使用。",
+      "origin": "生长于欧洲、亚洲温带各地，嫩叶晾干使用。以荨麻（Urtica dioica等）的叶为原料。",
       "process": "采嫩叶阴干，干燥过程中刺性消失。",
       "story": "它是欧洲花草茶的基本叶材，Traditional Medicinals有单一原料产品，也进入Twinings与Pukka的绿色排毒拼配。",
-      "flavor": "菠菜与绿茶般的清绿醇香。",
+      "flavor": "先呈菠菜与绿茶般青绿醇和，收尾干净。汤色淡黄绿。",
       "pairing": "适合早晨独饮。加少许柠檬汁，清绿更明快。避免香料味强的食物。",
-      "brewTip": "加盖久泡，清绿味更浓。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡5分钟。生叶有刺人成分，仅用干制品；久泡青草气增强。",
+      "keep": "密封置于阴凉干燥处。叶原料受潮可能生霉，开封后宜尽快饮用。",
       "keywords": "荨麻 nettle 绿色花草茶 无咖啡因"
     },
     "zh-TW": {
       "name": "蕁麻茶",
-      "oneLine": "以刺毛聞名的蕁麻葉曬乾的茶——曬乾後刺性消失，成為菠菜般清綠的花草茶。",
+      "oneLine": "以蕁麻嫩葉晾乾沖泡的無咖啡因飲品，晾乾後刺人成分消失，有菠菜般青綠滋味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "95度泡7分鐘。",
-      "origin": "生長於歐洲與亞洲溫帶各地。嫩葉曬乾使用。",
+      "origin": "生長於歐洲、亞洲溫帶各地，嫩葉晾乾使用。以蕁麻（Urtica dioica等）的葉為原料。",
       "process": "採嫩葉陰乾，乾燥過程中刺性消失。",
       "story": "它是歐洲花草茶的基本葉材，Traditional Medicinals有單一原料產品，也進入Twinings與Pukka的綠色排毒拼配。",
-      "flavor": "菠菜與綠茶般的清綠醇香。",
+      "flavor": "先呈菠菜與綠茶般青綠醇和，收尾乾淨。湯色淡黃綠。",
       "pairing": "適合早晨獨飲。加少許檸檬汁，清綠更明快。避免香料味強的食物。",
-      "brewTip": "加蓋久泡，清綠味更濃。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡5分鐘。生葉有刺人成分，僅用乾制品；久泡青草氣增強。",
+      "keep": "密封置於陰涼乾燥處。葉原料受潮可能生霉，開封後宜盡快飲用。",
       "keywords": "蕁麻 nettle 綠色花草茶 無咖啡因"
     },
     "originCountryCode": "uk"
@@ -42500,84 +42500,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃과 잎, 뿌리를 말린 뒤 물에 넣고 달이듯 우립니다.",
-        "트래디셔널 메디시널스의 에키네시아 플러스를 비롯해 푸카·요기티·트와이닝의 환절기·면역 블렌드에 공통으로 들어가는 허브입니다. 대만에서는 자추이화(紫錐花)로 널리 재배합니다."
+        "꽃과 잎, 뿌리를 말린 뒤 물에 넣고 달이듯 우려 마십니다. 부위 비율이 쓴맛과 얼얼한 여운의 세기를 정합니다.",
+        "에키네시아는 북아메리카 원주민 식문화와 약초 전통에서 쓰여 온 식물로, 현대에는 허브차 블렌드 재료로 퍼졌습니다."
       ],
       "en": [
-        "Flowers, leaves and roots are dried, then simmered rather than merely steeped.",
-        "It is the shared herb of seasonal and immune blends at Traditional Medicinals (Echinacea Plus), Pukka, Yogi and Twinings, and is widely grown in Taiwan as zi zhui hua."
+        "Flower, leaf and root are dried, then simmered in water. The ratio of parts sets the strength of bitterness and tingling finish.",
+        "Echinacea is a plant used in North American Indigenous food culture and medicinal-herb tradition, spreading in modern times as herbal-tea blending material."
       ],
       "zh-CN": [
-        "花、叶与根晒干后入水熬煮，而非仅冲泡。",
-        "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings换季拼配的共同草本；台湾也广泛栽培紫锥花。"
+        "花、叶、根晾干后煎煮。部位比例决定苦味与微麻余韵强弱。",
+        "紫锥菊是北美原住民饮食文化与药草传统中使用的植物，近代作为草本茶拼配原料流传。"
       ],
       "zh-TW": [
-        "花、葉與根曬乾後入水熬煮，而非僅沖泡。",
-        "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings換季拼配的共同草本；臺灣也廣泛栽培紫錐花。"
+        "花、葉、根晾乾後煎煮。部位比例決定苦味與微麻餘韻強弱。",
+        "紫錐菊是北美原住民飲食文化與藥草傳統中使用的植物，近代作為草本茶拼配原料流傳。"
       ]
     },
     "ko": {
       "name": "에키네시아",
-      "oneLine": "북아메리카 초원의 보라 꽃 — 환절기 블렌드의 대표 허브로, 뿌리와 꽃을 함께 달여 마십니다.",
+      "oneLine": "북아메리카 초원의 에키네시아 꽃·잎·뿌리를 말려 달인 카페인 없는 음료로, 흙 내음 도는 풀 향과 쌉싸름함, 혀끝이 살짝 얼얼한 여운이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "95도에서 10분.",
-      "origin": "북아메리카 대초원이 원산입니다. 꽃·잎·뿌리를 말려 씁니다.",
+      "origin": "북아메리카 대초원이 원산이며, 꽃·잎·뿌리를 말려 씁니다. Echinacea purpurea 등이 주로 재배됩니다.",
       "process": "꽃과 잎, 뿌리를 말린 뒤 물에 넣고 달이듯 우립니다.",
       "story": "트래디셔널 메디시널스의 에키네시아 플러스를 비롯해 푸카·요기티·트와이닝의 환절기·면역 블렌드에 공통으로 들어가는 허브입니다. 대만에서는 자추이화(紫錐花)로 널리 재배합니다.",
-      "flavor": "흙 내음 도는 풀 향과 쌉싸름한 맛, 혀끝이 살짝 얼얼한 여운.",
+      "flavor": "흙 내음 도는 풀 향과 쌉싸름한 맛이 먼저 오르고 혀끝이 살짝 얼얼한 여운이 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "환절기에 그 자체로 마시는 차입니다. 엘더플라워나 꿀과 섞으면 맛이 부드러워집니다.",
-      "brewTip": "뿌리가 섞여 있어 짧게 우리면 옅습니다. 뚜껑을 덮고 충분히 달이세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "95도 안팎의 물에 10분 달이십시오. 뿌리가 섞인 제품은 우리는 것만으로는 맛이 충분히 나지 않습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 말린 재료는 습기를 먹으면 곰팡이가 생길 수 있어 개봉 후에는 빨리 드십시오.",
       "keywords": "에키네시아 자주천인국 환절기 echinacea"
     },
     "en": {
       "name": "Echinacea",
-      "oneLine": "The purple coneflower of the North American prairie — the headline herb of seasonal blends, roots and flowers simmered together.",
+      "oneLine": "Echinacea flower, leaf and root from the North American prairie, dried and simmered caffeine-free with earthy grassiness, bitterness and a slight tingling finish.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 10 minutes.",
-      "origin": "Native to the North American prairies. Flowers, leaves and roots are dried for tea.",
+      "origin": "Native to the North American prairie, with flower, leaf and root dried for use. Echinacea purpurea and relatives are mainly cultivated.",
       "process": "Flowers, leaves and roots are dried, then simmered rather than merely steeped.",
       "story": "It is the shared herb of seasonal and immune blends at Traditional Medicinals (Echinacea Plus), Pukka, Yogi and Twinings, and is widely grown in Taiwan as zi zhui hua.",
-      "flavor": "An earthy grassy note, a bitter edge, and a faint tingle left on the tongue.",
+      "flavor": "Earthy grassy aroma and bitterness come first, followed by a slight tingling finish. The liquor is pale brown.",
       "pairing": "A seasonal cup on its own. Blended with elderflower or honey it softens.",
-      "brewTip": "Roots are in the mix, so a short steep stays thin — simmer it covered.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Simmer about 10 minutes near 95 °C. Products containing root do not draw out enough flavour by steeping alone.",
+      "keep": "Keep sealed, cool and dry. Dried material can mould if it absorbs moisture, so use it soon after opening.",
       "keywords": "echinacea coneflower seasonal blend"
     },
     "zh-CN": {
       "name": "紫锥花茶",
-      "oneLine": "北美大草原的紫色花——换季拼配的代表草本，根与花一起熬煮饮用。",
+      "oneLine": "以北美草原紫锥菊花、叶、根晾干煎煮的无咖啡因饮品，有土香青草气、苦味与舌尖微麻余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "95度泡10分钟。",
-      "origin": "原产北美大草原。花、叶、根晒干使用。",
+      "origin": "原产北美大草原，花、叶、根晾干使用。主要栽培 Echinacea purpurea 等。",
       "process": "花、叶与根晒干后入水熬煮，而非仅冲泡。",
       "story": "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings换季拼配的共同草本；台湾也广泛栽培紫锥花。",
-      "flavor": "带泥土气的草香与微苦，舌尖留一丝麻感。",
+      "flavor": "先呈土香青草气与苦味，其后舌尖微麻余韵。汤色淡褐。",
       "pairing": "换季时独饮。与接骨木花或蜂蜜拼配更柔和。",
-      "brewTip": "含根，短泡会淡。加盖充分熬煮。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以95度左右热水煎约10分钟。含根产品仅冲泡难以出味。",
+      "keep": "密封置于阴凉干燥处。干原料受潮可能生霉，开封后宜尽快饮用。",
       "keywords": "紫锥花 echinacea 换季 拼配"
     },
     "zh-TW": {
       "name": "紫錐花茶",
-      "oneLine": "北美大草原的紫色花——換季拼配的代表草本，根與花一起熬煮飲用。",
+      "oneLine": "以北美草原紫錐菊花、葉、根晾乾煎煮的無咖啡因飲品，有土香青草氣、苦味與舌尖微麻餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "95度泡10分鐘。",
-      "origin": "原產北美大草原。花、葉、根曬乾使用。",
+      "origin": "原產北美大草原，花、葉、根晾乾使用。主要栽培 Echinacea purpurea 等。",
       "process": "花、葉與根曬乾後入水熬煮，而非僅沖泡。",
       "story": "它是Traditional Medicinals的Echinacea Plus以及Pukka、Yogi、Twinings換季拼配的共同草本；臺灣也廣泛栽培紫錐花。",
-      "flavor": "帶泥土氣的草香與微苦，舌尖留一絲麻感。",
+      "flavor": "先呈土香青草氣與苦味，其後舌尖微麻餘韻。湯色淡褐。",
       "pairing": "換季時獨飲。與接骨木花或蜂蜜拼配更柔和。",
-      "brewTip": "含根，短泡會淡。加蓋充分熬煮。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以95度左右熱水煎約10分鐘。含根產品僅沖泡難以出味。",
+      "keep": "密封置於陰涼乾燥處。乾原料受潮可能生霉，開封後宜盡快飲用。",
       "keywords": "紫錐花 echinacea 換季 拼配"
     },
     "originCountryCode": "us"
@@ -42616,84 +42616,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃이 필 무렵 지상부를 베어 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
-        "트와이닝 슈퍼블렌드 슬립에서는 이 허브가 성분의 절반 안팎을 차지하고, 트래디셔널 메디시널스와 요기티의 밤 블렌드에도 들어갑니다. 꽃 모양이 시계를 닮아 시계꽃이라 불립니다."
+        "꽃이 필 무렵 지상부를 베어 그늘에서 말린 뒤 뜨거운 물에 우려 마십니다. 수확 시기가 향과 쓴맛의 균형을 정합니다.",
+        "시계꽃은 꽃의 모양에서 이름이 붙은 덩굴식물로, 현대에는 밤 블렌드의 허브 재료로 퍼졌습니다."
       ],
       "en": [
-        "The aerial parts are cut around flowering, shade-dried and steeped in hot water.",
-        "In Twinings Superblends Sleep this herb makes up around half the blend, and it also goes into night blends at Traditional Medicinals and Yogi."
+        "Aerial parts are cut around flowering, shade-dried, then steeped in hot water. Harvest timing sets the balance of aroma and bitterness.",
+        "Passionflower is a vine named for its flower shape, spreading in modern times as a herbal material for evening blends."
       ],
       "zh-CN": [
-        "开花前后割取地上部分，阴干后用热水冲泡。",
-        "在Twinings Superblends Sleep中它占拼配近半，也进入Traditional Medicinals与Yogi的夜间拼配。"
+        "花期前后割取地上部阴干后以热水冲泡。收获时期决定香气与苦味平衡。",
+        "西番莲是因花形得名的藤本植物，近代作为夜间拼配草本原料流传。"
       ],
       "zh-TW": [
-        "開花前後割取地上部分，陰乾後用熱水沖泡。",
-        "在Twinings Superblends Sleep中它佔拼配近半，也進入Traditional Medicinals與Yogi的夜間拼配。"
+        "花期前後割取地上部陰乾後以熱水沖泡。收獲時期決定香氣與苦味平衡。",
+        "西番蓮是因花形得名的藤本植物，近代作為夜間拼配草本原料流傳。"
       ]
     },
     "ko": {
       "name": "시계꽃",
-      "oneLine": "패션플라워의 잎과 덩굴을 말린 차 — 트와이닝 수면 블렌드의 주원료로 쓰이는, 밤을 위한 허브입니다.",
+      "oneLine": "시계꽃 잎과 덩굴을 말려 우린 카페인 없는 음료로, 옅은 풀 향과 쌉싸름하고 흙 같은 여운이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 7분.",
-      "origin": "북아메리카 원산의 덩굴식물로, 잎과 줄기를 말려 씁니다.",
+      "origin": "북아메리카 원산의 덩굴식물로, 잎과 줄기를 말려 씁니다. Passiflora incarnata 등이 주로 쓰입니다.",
       "process": "꽃이 필 무렵 지상부를 베어 그늘에서 말린 뒤 뜨거운 물에 우립니다.",
       "story": "트와이닝 슈퍼블렌드 슬립에서는 이 허브가 성분의 절반 안팎을 차지하고, 트래디셔널 메디시널스와 요기티의 밤 블렌드에도 들어갑니다. 꽃 모양이 시계를 닮아 시계꽃이라 불립니다.",
-      "flavor": "옅은 풀 향과 쌉싸름하고 흙 같은 여운.",
+      "flavor": "옅은 풀 향이 먼저 오르고 쌉싸름하고 흙 같은 여운이 이어집니다. 수색은 연한 황록색을 띱니다.",
       "pairing": "잠들기 전 단독으로 마시는 차입니다. 캐모마일이나 린든과 섞으면 맛이 부드러워집니다.",
-      "brewTip": "뚜껑을 덮어 길게 우리세요. 맛이 옅은 편이라 다른 밤 허브와 섞기 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 5분 우리십시오. 오래 우리면 쓴맛이 강해지므로 시간을 조절하고, 늦은 시간 음용에 어울립니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 잎 재료는 습기를 먹으면 곰팡이가 생길 수 있어 개봉 후에는 빨리 드십시오.",
       "keywords": "시계꽃 패션플라워 수면 블렌드 passionflower"
     },
     "en": {
       "name": "Passionflower",
-      "oneLine": "The dried leaves and vines of the passionflower — a night-time herb that headlines Twinings' sleep blends.",
+      "oneLine": "Passionflower leaves and vine dried and brewed caffeine-free, with mild grassy aroma and bitter, earthy finish.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 7 minutes.",
-      "origin": "A vine native to North America; its dried leaves and stems are used.",
+      "origin": "A vine native to North America, with leaves and stems dried for use. Passiflora incarnata and relatives are mainly used.",
       "process": "The aerial parts are cut around flowering, shade-dried and steeped in hot water.",
       "story": "In Twinings Superblends Sleep this herb makes up around half the blend, and it also goes into night blends at Traditional Medicinals and Yogi.",
-      "flavor": "A light grassy note with a bitter, earthy finish.",
+      "flavor": "Mild grassy aroma comes first, followed by bitter, earthy finish. The liquor is pale yellow-green.",
       "pairing": "A bedtime cup on its own. Blended with chamomile or linden it tastes softer.",
-      "brewTip": "Steep long under a lid. Its taste is mild, so it blends well with other night herbs.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 85 °C. Long steeping strengthens bitterness, so control the time; it suits late-evening drinking.",
+      "keep": "Keep sealed, cool and dry. Leaf material can mould if it absorbs moisture, so use it soon after opening.",
       "keywords": "passionflower sleep blend night herb"
     },
     "zh-CN": {
       "name": "西番莲茶",
-      "oneLine": "西番莲的叶与藤晒干的茶——Twinings助眠拼配的主原料，是为夜晚而备的草本。",
+      "oneLine": "以西番莲叶与藤晾干冲泡的无咖啡因饮品，有清淡青草香与苦味土香余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡7分钟。",
-      "origin": "西番莲是原产于北美洲的藤本植物，使用干燥的叶和茎。",
+      "origin": "原产北美的藤本植物，叶与茎晾干使用。主要使用 Passiflora incarnata 等。",
       "process": "开花前后割取地上部分，阴干后用热水冲泡。",
       "story": "在Twinings Superblends Sleep中它占拼配近半，也进入Traditional Medicinals与Yogi的夜间拼配。",
-      "flavor": "淡淡的青草香与微苦的泥土余韵。",
+      "flavor": "先呈清淡青草香，其后苦味土香余韵。汤色淡黄绿。",
       "pairing": "睡前独饮。与甘菊或椴树花拼配味道更柔和。",
-      "brewTip": "加盖久泡。味道偏淡，适合与其他夜间草本拼配。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡5分钟。久泡苦味增强，宜控制时间；适合晚间饮用。",
+      "keep": "密封置于阴凉干燥处。叶原料受潮可能生霉，开封后宜尽快饮用。",
       "keywords": "西番莲 passionflower 助眠 拼配"
     },
     "zh-TW": {
       "name": "西番蓮茶",
-      "oneLine": "西番蓮的葉與藤曬乾的茶——Twinings助眠拼配的主原料，是為夜晚而備的草本。",
+      "oneLine": "以西番蓮葉與藤晾乾沖泡的無咖啡因飲品，有清淡青草香與苦味土香餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡7分鐘。",
-      "origin": "西番蓮是原產於北美洲的藤本植物，使用乾燥的葉和莖。",
+      "origin": "原產北美的藤本植物，葉與莖晾乾使用。主要使用 Passiflora incarnata 等。",
       "process": "開花前後割取地上部分，陰乾後用熱水沖泡。",
       "story": "在Twinings Superblends Sleep中它佔拼配近半，也進入Traditional Medicinals與Yogi的夜間拼配。",
-      "flavor": "淡淡的青草香與微苦的泥土餘韻。",
+      "flavor": "先呈清淡青草香，其後苦味土香餘韻。湯色淡黃綠。",
       "pairing": "睡前獨飲。與甘菊或椴樹花拼配味道更柔和。",
-      "brewTip": "加蓋久泡。味道偏淡，適合與其他夜間草本拼配。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡5分鐘。久泡苦味增強，宜控制時間；適合晚間飲用。",
+      "keep": "密封置於陰涼乾燥處。葉原料受潮可能生霉，開封後宜盡快飲用。",
       "keywords": "西番蓮 passionflower 助眠 拼配"
     },
     "originCountryCode": "us"
@@ -42732,84 +42732,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "뿌리를 캐어 씻고 잘게 썰어 말린 뒤, 물에 넣고 달이듯 우립니다.",
-        "트래디셔널 메디시널스·트와이닝·푸카·요기티의 밤 블렌드에 공통으로 들어가는 재료로, 유럽에서는 고대부터 밤의 휴식과 함께해 온 뿌리입니다."
+        "뿌리를 캐어 씻고 잘게 썰어 말린 뒤 물에 넣고 달이듯 우려 마십니다. 뿌리의 나이와 절편 두께가 향의 세기를 정합니다.",
+        "길초근은 유럽 약초 전통에서 오래 쓰여 온 뿌리로, 현대에는 수면 블렌드의 허브 재료로 퍼졌습니다."
       ],
       "en": [
-        "Roots are dug, washed, chopped and dried, then simmered rather than merely steeped.",
-        "It is the shared ingredient of night blends at Traditional Medicinals, Twinings, Pukka and Yogi, and in Europe the root has accompanied night-time rest since ancient days."
+        "Roots are dug, washed, cut small, dried, then steeped in water. Root age and slice thickness set the strength of aroma.",
+        "Valerian is a root long used in European medicinal-herb tradition, spreading in modern times as a herbal material for sleep blends."
       ],
       "zh-CN": [
-        "根挖出洗净切碎晒干，入水熬煮而非仅冲泡。",
-        "它是Traditional Medicinals、Twinings、Pukka、Yogi夜间拼配的共同原料；在欧洲，这味根自古与夜间休息相伴。"
+        "挖根洗净切碎晾干后冲泡。根龄与切片厚度决定香气强弱。",
+        "缬草是欧洲药草传统久用的根，近代作为睡眠拼配草本原料流传。"
       ],
       "zh-TW": [
-        "根挖出洗淨切碎曬乾，入水熬煮而非僅沖泡。",
-        "它是Traditional Medicinals、Twinings、Pukka、Yogi夜間拼配的共同原料；在歐洲，這味根自古與夜間休息相伴。"
+        "挖根洗淨切碎晾乾後沖泡。根齡與切片厚度決定香氣強弱。",
+        "纈草是歐洲藥草傳統久用的根，近代作為睡眠拼配草本原料流傳。"
       ]
     },
     "ko": {
       "name": "길초근",
-      "oneLine": "발레리안의 뿌리를 말려 달이는 차 — 세계 브랜드들의 수면 블렌드 한가운데에 있는, 흙 내음 도는 진한 뿌리차입니다.",
+      "oneLine": "길초근 뿌리를 말려 달인 카페인 없는 음료로, 흙과 나무를 닮은 진한 향과 쌉싸름한 맛이 특징이며 다른 허브와 섞어 마시는 경우가 많습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "끓는 물에서 10분 달이기.",
-      "origin": "유럽 원산으로, 뿌리를 캐어 말려 씁니다.",
+      "origin": "유럽 원산으로 뿌리를 캐어 말려 씁니다. 길초근(Valeriana officinalis)의 뿌리가 재료입니다.",
       "process": "뿌리를 캐어 씻고 잘게 썰어 말린 뒤, 물에 넣고 달이듯 우립니다.",
       "story": "트래디셔널 메디시널스·트와이닝·푸카·요기티의 밤 블렌드에 공통으로 들어가는 재료로, 유럽에서는 고대부터 밤의 휴식과 함께해 온 뿌리입니다.",
-      "flavor": "흙과 나무를 닮은 진한 향과 쌉싸름한 맛. 향이 강해 다른 허브와 섞어 마시는 경우가 많습니다.",
+      "flavor": "흙과 나무를 닮은 진한 향이 먼저 오르고 쌉싸름한 맛이 이어집니다. 수색은 연한 갈색을 띱니다.",
       "pairing": "잠들기 전 단독으로 마시는 차입니다. 꿀을 살짝 넣으면 흙 향이 부드러워집니다. 강한 향의 음식과는 피하세요.",
-      "brewTip": "뿌리라 짧게 우리면 맛이 안 나옵니다. 뚜껑을 덮고 충분히 달이세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "말린 뿌리를 85도 안팎의 물에 10분 우리십시오. 향이 강하므로 적은 양부터 시작하고 다른 허브와 섞어 조절하십시오.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두십시오. 강한 향이 다른 식품에 옮을 수 있어 따로 보관하고 개봉 후에는 빨리 드십시오.",
       "keywords": "길초근 발레리안 수면 블렌드 valerian root"
     },
     "en": {
       "name": "Valerian Root",
-      "oneLine": "The dried root of valerian, simmered into a tea — the deep, earthy root at the centre of the world's sleep blends.",
+      "oneLine": "Valerian root dried and simmered caffeine-free, with deep earthy, woody aroma and bitter taste, often blended with other herbs.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "Simmer 10 minutes in boiling water.",
-      "origin": "Native to Europe. The roots are dug, and dried for tea.",
+      "origin": "Native to Europe, with roots dug and dried for use. The root of Valeriana officinalis is the material.",
       "process": "Roots are dug, washed, chopped and dried, then simmered rather than merely steeped.",
       "story": "It is the shared ingredient of night blends at Traditional Medicinals, Twinings, Pukka and Yogi, and in Europe the root has accompanied night-time rest since ancient days.",
-      "flavor": "A deep earthy, woody scent with a bitter edge; strong, so it is often blended with other herbs.",
+      "flavor": "Deep earthy, woody aroma comes first, followed by bitter taste. The liquor is pale brown.",
       "pairing": "A bedtime cup on its own. A little honey softens the earthiness. Avoid strong-flavoured food.",
-      "brewTip": "As a root it needs time — simmer it covered to draw the flavour out.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep dried root 10 minutes near 85 °C. The aroma is strong, so start with a small amount and adjust by blending other herbs.",
+      "keep": "Keep sealed, cool and dry. The strong scent can transfer to other foods, so store separately and use soon after opening.",
       "keywords": "valerian root sleep blend night tea"
     },
     "zh-CN": {
       "name": "缬草根茶",
-      "oneLine": "缬草的根晒干熬煮的茶——世界品牌助眠拼配的核心，带泥土气息的浓郁根茶。",
+      "oneLine": "以缬草根晾干煎煮的无咖啡因饮品，有土木般浓郁香气与苦味，常与他草拼配饮用。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "沸水中熬10分钟。",
-      "origin": "原产欧洲。根挖出晒干使用。",
+      "origin": "原产欧洲，挖根晾干使用。以缬草（Valeriana officinalis）的根为原料。",
       "process": "根挖出洗净切碎晒干，入水熬煮而非仅冲泡。",
       "story": "它是Traditional Medicinals、Twinings、Pukka、Yogi夜间拼配的共同原料；在欧洲，这味根自古与夜间休息相伴。",
-      "flavor": "泥土与木质的浓郁气息，略带苦味；气味强，常与其他草本拼配。",
+      "flavor": "先呈土木般浓郁香气，其后苦味。汤色淡褐。",
       "pairing": "睡前独饮。加少许蜂蜜可柔和泥土气。避免味道强的食物。",
-      "brewTip": "根类需久熬，加盖充分熬煮才出味。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "干根以85度左右热水泡10分钟。香气强，宜从少量开始并与他草拼配调节。",
+      "keep": "密封置于阴凉干燥处。浓烈气味会串味，宜单独存放，开封后尽快饮用。",
       "keywords": "缬草根 valerian 助眠 拼配"
     },
     "zh-TW": {
       "name": "纈草根茶",
-      "oneLine": "纈草的根曬乾熬煮的茶——世界品牌助眠拼配的核心，帶泥土氣息的濃郁根茶。",
+      "oneLine": "以纈草根晾乾煎煮的無咖啡因飲品，有土木般濃郁香氣與苦味，常與他草拼配飲用。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "沸水中熬10分鐘。",
-      "origin": "原產歐洲。根挖出曬乾使用。",
+      "origin": "原產歐洲，挖根晾乾使用。以纈草（Valeriana officinalis）的根為原料。",
       "process": "根挖出洗淨切碎曬乾，入水熬煮而非僅沖泡。",
       "story": "它是Traditional Medicinals、Twinings、Pukka、Yogi夜間拼配的共同原料；在歐洲，這味根自古與夜間休息相伴。",
-      "flavor": "泥土與木質的濃郁氣息，略帶苦味；氣味強，常與其他草本拼配。",
+      "flavor": "先呈土木般濃郁香氣，其後苦味。湯色淡褐。",
       "pairing": "睡前獨飲。加少許蜂蜜可柔和泥土氣。避免味道強的食物。",
-      "brewTip": "根類需久熬，加蓋充分熬煮才出味。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "乾根以85度左右熱水泡10分鐘。香氣強，宜從少量開始並與他草拼配調節。",
+      "keep": "密封置於陰涼乾燥處。濃烈氣味會串味，宜單獨存放，開封後盡快飲用。",
       "keywords": "纈草根 valerian 助眠 拼配"
     },
     "originCountryCode": "fr"
@@ -42849,84 +42849,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃에서 꽃잎만 골라 말린 뒤 뜨거운 물에 우립니다.",
-        "T2의 프렌치 얼 그레이, 위타드의 망고 베르가못처럼 세계적인 블렌드에서 노란 꽃잎으로 쓰이며, 파란 수레국화와 보색을 이룹니다."
+        "꽃에서 꽃잎만 골라 말린 뒤 뜨거운 물에 우려 마십니다. 꽃잎이 여려 그늘 건조가 색을 지키는 방법입니다.",
+        "해바라기는 북아메리카 원주민 식문화에서 씨가 식량으로 쓰여 온 식물로, 꽃잎차는 블렌드의 색 재료로 이어졌습니다."
       ],
       "en": [
-        "Petals are separated from the flower heads, dried and steeped in hot water.",
-        "They appear as yellow petals in world blends such as T2's French Earl Grey and Whittard's Mango Bergamot, forming a complementary pair with blue cornflower."
+        "Only petals are picked from the flower, dried, then steeped in hot water. The tender petals are shade-dried to protect colour.",
+        "Sunflower is a plant whose seeds were used as food in North American Indigenous food culture, with petal tea continuing as a colour material for blends."
       ],
       "zh-CN": [
-        "从花盘取下花瓣晒干，用热水冲泡。",
-        "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黄色花瓣出现，与蓝色矢车菊成互补色。"
+        "从花中只挑花瓣晾干后以热水冲泡。花瓣柔嫩，阴干用于保护色泽。",
+        "向日葵是北美原住民饮食文化中籽作食粮的植物，花瓣茶作为拼配色彩原料延续至今。"
       ],
       "zh-TW": [
-        "從花盤取下花瓣曬乾，用熱水沖泡。",
-        "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黃色花瓣出現，與藍色矢車菊成互補色。"
+        "從花中只挑花瓣晾乾後以熱水沖泡。花瓣柔嫩，陰乾用於保護色澤。",
+        "向日葵是北美原住民飲食文化中籽作食糧的植物，花瓣茶作為拼配色彩原料延續至今。"
       ]
     },
     "ko": {
       "name": "해바라기 꽃잎",
-      "oneLine": "블렌드에 노란 햇살을 더하는 꽃잎 — 수레국화의 파랑과 짝을 이루는 색 재료로, 맛은 맑고 가볍습니다.",
+      "oneLine": "해바라기 꽃잎을 말려 우린 카페인 없는 음료로, 맑고 가벼운 풀 향과 옅은 단맛이 특징이며 블렌드에 노란 색을 더합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "북아메리카 원산으로 지금은 전 세계에서 재배합니다. 꽃잎을 말려 씁니다.",
+      "origin": "북아메리카 원산으로 지금은 전 세계에서 재배합니다. 해바라기(Helianthus annuus)의 꽃잎을 말려 씁니다.",
       "process": "꽃에서 꽃잎만 골라 말린 뒤 뜨거운 물에 우립니다.",
       "story": "T2의 프렌치 얼 그레이, 위타드의 망고 베르가못처럼 세계적인 블렌드에서 노란 꽃잎으로 쓰이며, 파란 수레국화와 보색을 이룹니다.",
-      "flavor": "맑고 가벼운 풀 향과 옅은 단맛.",
+      "flavor": "맑고 가벼운 풀 향이 먼저 오르고 옅은 단맛이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "가벼운 샌드위치나 과일 디저트와 잘 어울립니다. 맑은 맛이 담백한 음식을 방해하지 않습니다. 강한 훈연 향과는 피하세요.",
-      "brewTip": "색 재료로 쓰는 꽃잎이라 오래 우리면 풀 냄새가 나니 시간을 지키세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 3분 우리십시오. 꽃잎이 여려 오래 우리면 풀 향과 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃잎은 색과 향이 쉽게 변하므로 개봉 후에는 빨리 드십시오.",
       "keywords": "해바라기 꽃잎 sunflower petals 얼 그레이 블렌드"
     },
     "en": {
       "name": "Sunflower Petals",
-      "oneLine": "Petals that pour yellow sunshine into blends — the colour partner of blue cornflower, with a clear, light taste of their own.",
+      "oneLine": "Sunflower petals dried and brewed caffeine-free, with clear, light grassy aroma and mild sweetness, adding yellow colour to blends.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "Native to North America, now grown worldwide. The petals are dried for tea.",
+      "origin": "Native to North America and now grown worldwide. Petals of Helianthus annuus are dried for use.",
       "process": "Petals are separated from the flower heads, dried and steeped in hot water.",
       "story": "They appear as yellow petals in world blends such as T2's French Earl Grey and Whittard's Mango Bergamot, forming a complementary pair with blue cornflower.",
-      "flavor": "A clear, light grassy note with a faint sweetness.",
+      "flavor": "Clear, light grassy aroma comes first, followed by mild sweetness. The liquor is pale yellow.",
       "pairing": "Good with light sandwiches and fruit desserts. Its clear taste never crowds plain food. Avoid strong smoke flavours.",
-      "brewTip": "A colour petal — over-steeping turns it grassy, so mind the time.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 3 minutes near 85 °C. The petals are tender, and long steeping strengthens grassiness and bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Petals change colour and aroma readily, so use soon after opening.",
       "keywords": "sunflower petals earl grey blending colour"
     },
     "zh-CN": {
       "name": "向日葵花瓣茶",
-      "oneLine": "为拼配添上黄色阳光的花瓣——与蓝色矢车菊成互补色，味道清澈轻盈。",
+      "oneLine": "以向日葵花瓣晾干冲泡的无咖啡因饮品，有清透轻盈青草香与清淡甜味，为拼配增添黄色。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "原产北美，现世界各地栽培。花瓣晒干使用。",
+      "origin": "原产北美洲，现世界各地均有栽培。使用向日葵（Helianthus annuus）的花瓣晾干。",
       "process": "从花盘取下花瓣晒干，用热水冲泡。",
       "story": "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黄色花瓣出现，与蓝色矢车菊成互补色。",
-      "flavor": "清澈轻盈的青草香与淡淡甜味。",
+      "flavor": "先呈清透轻盈青草香，其后清淡甜味。汤色淡黄。",
       "pairing": "与轻盈三明治和水果甜点很搭。避免烟熏味重的食物。",
-      "brewTip": "它是点缀色花瓣，久泡会出青草味，请守时。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡3分钟。花瓣柔嫩，久泡青草气与苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。花瓣色泽香气易变，开封后宜尽快饮用。",
       "keywords": "向日葵花瓣 sunflower petals 伯爵茶"
     },
     "zh-TW": {
       "name": "向日葵花瓣茶",
-      "oneLine": "為拼配添上黃色陽光的花瓣——與藍色矢車菊成互補色，味道清澈輕盈。",
+      "oneLine": "以向日葵花瓣晾乾沖泡的無咖啡因飲品，有清透輕盈青草香與清淡甜味，為拼配增添黃色。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "原產北美，現世界各地栽培。花瓣曬乾使用。",
+      "origin": "原產北美洲，現世界各地均有栽培。使用向日葵（Helianthus annuus）的花瓣晾乾。",
       "process": "從花盤取下花瓣曬乾，用熱水沖泡。",
       "story": "在T2的法式伯爵茶、Whittard的芒果佛手柑等世界拼配中以黃色花瓣出現，與藍色矢車菊成互補色。",
-      "flavor": "清澈輕盈的青草香與淡淡甜味。",
+      "flavor": "先呈清透輕盈青草香，其後清淡甜味。湯色淡黃。",
       "pairing": "與輕盈三明治和水果甜點很搭。避免煙燻味重的食物。",
-      "brewTip": "它是點綴色花瓣，久泡會出青草味，請守時。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡3分鐘。花瓣柔嫩，久泡青草氣與苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。花瓣色澤香氣易變，開封後宜盡快飲用。",
       "keywords": "向日葵花瓣 sunflower petals 伯爵茶"
     },
     "originCountryCode": "us"
@@ -42965,84 +42965,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃을 따 꽃잎을 골라 말린 뒤 뜨거운 물에 우립니다.",
-        "옛부터 염료와 약재로 귀하게 쓰인 꽃으로, 마리아주 프레르·위타드·포트넘앤메이슨의 블렌드에 주황빛 꽃잎으로 들어갑니다. 한국에서도 홍화로 익숙한 재료입니다."
+        "꽃을 따서 꽃잎만 골라 말린 뒤 뜨거운 물에 우려 마십니다. 꽃잎이 여려 그늘 건조가 색을 지키는 방법입니다.",
+        "잇꽃은 염료와 기름, 약재로 오래 쓰여 온 식물로, 꽃잎차는 블렌드의 색 재료로 이어졌습니다."
       ],
       "en": [
-        "Flowers are picked, the petals separated and dried, then steeped in hot water.",
-        "Long prized as a dye and a herb, it enters blends at Mariage Frères, Whittard and Fortnum & Mason as orange petals. In Korea it is familiar as honghwa."
+        "Flowers are picked, only petals selected and dried, then steeped in hot water. The tender petals are shade-dried to protect colour.",
+        "Safflower is a plant long used for dye, oil and medicine, with petal tea continuing as a colour material for blends."
       ],
       "zh-CN": [
-        "采花后取花瓣晒干，用热水冲泡。",
-        "它自古是珍贵的染料与药材，在玛丽亚热兄弟、Whittard、福南梅森的拼配中以橙色花瓣出现。"
+        "采花只挑花瓣晾干后以热水冲泡。花瓣柔嫩，阴干用于保护色泽。",
+        "红花是久作染料、油料与药材的植物，花瓣茶作为拼配色彩原料延续至今。"
       ],
       "zh-TW": [
-        "採花後取花瓣曬乾，用熱水沖泡。",
-        "它自古是珍貴的染料與藥材，在瑪麗亞熱兄弟、Whittard、福南梅森的拼配中以橙色花瓣出現。"
+        "採花只挑花瓣晾乾後以熱水沖泡。花瓣柔嫩，陰乾用於保護色澤。",
+        "紅花是久作染料、油料與藥材的植物，花瓣茶作為拼配色彩原料延續至今。"
       ]
     },
     "ko": {
       "name": "잇꽃",
-      "oneLine": "홍화로도 불리는 주황빛 꽃 — 블렌드에 노란·주황색을 더하는 꽃잎으로, 그 자체로는 맑고 은은한 맛이 납니다.",
+      "oneLine": "홍화로도 불리는 잇꽃 꽃잎을 말려 우린 카페인 없는 음료로, 맑고 은은한 풀·꽃 향과 옅은 단맛이 나며 블렌드에 노란·주황색을 더합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 5분.",
-      "origin": "인도가 세계 최대의 잇꽃 산지이며, 중국 등에서도 오래 재배해 왔습니다. 꽃잎을 말려 씁니다.",
+      "origin": "인도가 세계 최대의 잇꽃 산지이며 중국 등에서도 오래 재배해 왔습니다. 잇꽃(Carthamus tinctorius)의 꽃잎을 말려 씁니다.",
       "process": "꽃을 따 꽃잎을 골라 말린 뒤 뜨거운 물에 우립니다.",
       "story": "옛부터 염료와 약재로 귀하게 쓰인 꽃으로, 마리아주 프레르·위타드·포트넘앤메이슨의 블렌드에 주황빛 꽃잎으로 들어갑니다. 한국에서도 홍화로 익숙한 재료입니다.",
-      "flavor": "맑고 은은한 풀·꽃 향과 옅은 단맛.",
+      "flavor": "맑고 은은한 풀·꽃 향이 먼저 오르고 옅은 단맛이 이어집니다. 수색은 연한 노랑에서 주황빛을 띱니다.",
       "pairing": "가벼운 떡이나 비스킷과 잘 어울립니다. 맑은 맛이 담백한 음식을 방해하지 않습니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "꽃잎이 얇으니 너무 오래 우리지 마세요.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 3분 우리십시오. 꽃잎이 여려 오래 우리면 풀 향과 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃잎은 색과 향이 쉽게 변하므로 개봉 후에는 빨리 드십시오.",
       "keywords": "잇꽃 홍화 safflower 꽃잎 블렌드"
     },
     "en": {
       "name": "Safflower",
-      "oneLine": "The orange flower also called honghwa — a petal that lends yellow-orange colour to blends, and on its own a clear, gentle cup.",
+      "oneLine": "Safflower petals, also called honghwa, dried and brewed caffeine-free with clear, mild grassy-floral aroma and mild sweetness, adding yellow-orange colour to blends.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 5 minutes.",
-      "origin": "India is the world's largest safflower producer, with a long history in China as well; the dried petals are used.",
+      "origin": "India is the world's largest safflower origin, with long cultivation in China and elsewhere. Petals of Carthamus tinctorius are dried for use.",
       "process": "Flowers are picked, the petals separated and dried, then steeped in hot water.",
       "story": "Long prized as a dye and a herb, it enters blends at Mariage Frères, Whittard and Fortnum & Mason as orange petals. In Korea it is familiar as honghwa.",
-      "flavor": "A clear, gentle grassy-floral note with a light sweetness.",
+      "flavor": "Clear, mild grassy-floral aroma comes first, followed by mild sweetness. The liquor is pale yellow to orange.",
       "pairing": "Good with light rice cakes and biscuits. Its clear taste never crowds plain food. Avoid strongly spiced dishes.",
-      "brewTip": "The petals are thin — do not over-steep.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 3 minutes near 85 °C. The petals are tender, and long steeping strengthens grassiness and bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Petals change colour and aroma readily, so use soon after opening.",
       "keywords": "safflower honghwa petals blending"
     },
     "zh-CN": {
       "name": "红花茶",
-      "oneLine": "橙色的红花——为拼配添上黄橙色彩的花瓣，单独冲泡清澈淡雅。",
+      "oneLine": "以又称红花的红花花瓣晾干冲泡的无咖啡因饮品，有清透柔和青草花香与清淡甜味，为拼配增添黄橙色。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分钟。",
-      "origin": "印度是世界最大的红花产地，中国等地也有悠久的栽培历史，使用干燥的花瓣。",
+      "origin": "印度是世界最大红花产地，中国等地亦久有栽培。使用红花（Carthamus tinctorius）的花瓣晾干。",
       "process": "采花后取花瓣晒干，用热水冲泡。",
       "story": "它自古是珍贵的染料与药材，在玛丽亚热兄弟、Whittard、福南梅森的拼配中以橙色花瓣出现。",
-      "flavor": "清澈淡雅的草花香与淡淡甜味。",
+      "flavor": "先呈清透柔和青草花香，其后清淡甜味。汤色淡黄至橙色。",
       "pairing": "与轻盈糕点和饼干很搭。避免香料味强的食物。",
-      "brewTip": "花瓣薄，不要久泡。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡3分钟。花瓣柔嫩，久泡青草气与苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。花瓣色泽香气易变，开封后宜尽快饮用。",
       "keywords": "红花 safflower 花瓣 拼配"
     },
     "zh-TW": {
       "name": "紅花茶",
-      "oneLine": "橙色的紅花——為拼配添上黃橙色彩的花瓣，單獨沖泡清澈淡雅。",
+      "oneLine": "以又稱紅花的紅花花瓣晾乾沖泡的無咖啡因飲品，有清透柔和青草花香與清淡甜味，為拼配增添黃橙色。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡5分鐘。",
-      "origin": "印度是世界最大的紅花產地，中國等地也有悠久的栽培歷史，使用乾燥的花瓣。",
+      "origin": "印度是世界最大紅花產地，中國等地亦久有栽培。使用紅花（Carthamus tinctorius）的花瓣晾乾。",
       "process": "採花後取花瓣曬乾，用熱水沖泡。",
       "story": "它自古是珍貴的染料與藥材，在瑪麗亞熱兄弟、Whittard、福南梅森的拼配中以橙色花瓣出現。",
-      "flavor": "清澈淡雅的草花香與淡淡甜味。",
+      "flavor": "先呈清透柔和青草花香，其後清淡甜味。湯色淡黃至橙色。",
       "pairing": "與輕盈糕點和餅乾很搭。避免香料味強的食物。",
-      "brewTip": "花瓣薄，不要久泡。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡3分鐘。花瓣柔嫩，久泡青草氣與苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。花瓣色澤香氣易變，開封後宜盡快飲用。",
       "keywords": "紅花 safflower 花瓣 拼配"
     },
     "originCountryCode": "cn"
@@ -43082,84 +43082,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃과 잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 차갑게 식힌 물에 오래 담그는 냉침으로도 마십니다.",
-        "마리아주 프레르와 다만의 블렌드에서 수레국화와 짝을 이뤄 보라·청색을 내는 꽃으로, 유럽에서는 오래전부터 목을 달래는 티잔으로 마셔 왔습니다."
+        "꽃과 잎을 따서 그늘에서 말린 뒤 뜨거운 물에 우려 마십니다. 꽃잎이 여려 그늘 건조가 색을 지키는 방법입니다.",
+        "당아욱은 유럽 허브 문화에서 오래 쓰여 온 식물로, 프랑스 꽃차 모브의 재료로 이어졌습니다."
       ],
       "en": [
-        "Flowers and leaves are picked, shade-dried and steeped in hot water; it is also drunk as a long cold infusion.",
-        "At Mariage Frères and Dammann it partners cornflower to give violet-blue colour, and in Europe it has long been a tisane for soothing the throat."
+        "Flowers and leaves are picked, shade-dried, then steeped in hot water. The tender petals are shade-dried to protect colour.",
+        "Mallow is a plant long used in European herb culture, continuing as material for French mauve flower tea."
       ],
       "zh-CN": [
-        "采花叶阴干后用热水冲泡，也可冷水久浸后饮用。",
-        "在玛丽亚热兄弟与达曼的拼配中，它与矢车菊搭配出紫蓝色；欧洲人历来把它当作润喉花草茶。"
+        "采花与叶阴干后以热水冲泡。花瓣柔嫩，阴干用于保护色泽。",
+        "锦葵是欧洲香草文化中久用的植物，作为法国锦葵花茶原料延续至今。"
       ],
       "zh-TW": [
-        "採花葉陰乾後用熱水沖泡，也可冷水久浸後飲用。",
-        "在瑪麗亞熱兄弟與達曼的拼配中，它與矢車菊搭配出紫藍色；歐洲人歷來把它當作潤喉花草茶。"
+        "採花與葉陰乾後以熱水沖泡。花瓣柔嫩，陰乾用於保護色澤。",
+        "錦葵是歐洲香草文化中久用的植物，作為法國錦葵花茶原料延續至今。"
       ]
     },
     "ko": {
       "name": "당아욱",
-      "oneLine": "보랏빛 꽃잎이 블렌드의 색을 물들이는 유럽의 꽃 — 점액질이 우러나 목이 부드럽고, 맛은 맑고 은은합니다.",
+      "oneLine": "당아욱 꽃과 잎을 말려 우린 카페인 없는 음료로, 보랏빛 꽃잎이 수색을 물들이고 점액질이 부드러운 질감을 만듭니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "90도에서 7분.",
-      "origin": "프랑스에서 당아욱 꽃차(모브)가 유명합니다. 유럽·서아시아 원산으로, 꽃과 잎을 말려 씁니다.",
+      "origin": "유럽·서아시아 원산으로 프랑스에서 당아욱 꽃차(모브)가 유명합니다. 당아욱(Malva sylvestris)의 꽃과 잎을 말려 씁니다.",
       "process": "꽃과 잎을 따 그늘에서 말린 뒤 뜨거운 물에 우립니다. 차갑게 식힌 물에 오래 담그는 냉침으로도 마십니다.",
       "story": "마리아주 프레르와 다만의 블렌드에서 수레국화와 짝을 이뤄 보라·청색을 내는 꽃으로, 유럽에서는 오래전부터 목을 달래는 티잔으로 마셔 왔습니다.",
-      "flavor": "맑고 은은한 꽃 향과 부드러운 질감.",
+      "flavor": "맑고 은은한 꽃 향이 먼저 오르고 부드러운 질감이 이어집니다. 수색은 보랏빛에서 청록빛으로 변할 수 있습니다.",
       "pairing": "그 자체로 조용히 마시는 차라 가벼운 비스킷 정도와 어울립니다. 강한 향의 음식은 은은한 맛을 덮으니 피하세요.",
-      "brewTip": "냉수에 1~2시간 담그는 냉침으로 하면 점액질이 부드럽게 우러납니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 5분 우리거나 차갑게 식힌 물에 오래 담그는 냉침으로 드십시오. 레몬을 더하면 수색이 붉은 쪽으로 변합니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃잎은 색과 향이 쉽게 변하므로 개봉 후에는 빨리 드십시오.",
       "keywords": "당아욱 머로우 mallow 유럽 꽃차"
     },
     "en": {
       "name": "Mallow",
-      "oneLine": "The violet-petalled flower that colours European blends — its mucilage steeps into a soft, soothing cup with a clear, gentle taste.",
+      "oneLine": "Mallow flowers and leaves dried and brewed caffeine-free, purple petals colouring the liquor and mucilage giving a soft texture.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "90 °C for 7 minutes.",
-      "origin": "Mallow flower tea (mauve) is famous in France; native to Europe and western Asia, its dried flowers and leaves are used.",
+      "origin": "Native to Europe and western Asia, with mallow flower tea (mauve) famous in France. Flowers and leaves of Malva sylvestris are dried for use.",
       "process": "Flowers and leaves are picked, shade-dried and steeped in hot water; it is also drunk as a long cold infusion.",
       "story": "At Mariage Frères and Dammann it partners cornflower to give violet-blue colour, and in Europe it has long been a tisane for soothing the throat.",
-      "flavor": "A clear, gentle floral note with a soft texture.",
+      "flavor": "Clear, mild floral aroma comes first, followed by soft texture. The liquor can shift from violet to blue-green.",
       "pairing": "A quiet cup on its own, with a plain biscuit at most. Avoid strong-flavoured food, which covers its subtlety.",
-      "brewTip": "A cold infusion of 1–2 hours draws out the mucilage most softly.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 5 minutes near 85 °C or cold-brew long in chilled water. Adding lemon shifts the liquor toward red.",
+      "keep": "Keep sealed, cool, dry and dark. Petals change colour and aroma readily, so use soon after opening.",
       "keywords": "mallow malva european flower tea"
     },
     "zh-CN": {
       "name": "锦葵茶",
-      "oneLine": "为欧洲拼配染上紫色的花瓣——黏液质溶出后口感柔和，味道清澈淡雅。",
+      "oneLine": "以锦葵花与叶晾干冲泡的无咖啡因饮品，紫色花瓣染汤色，黏液质带来柔和质感。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "90度泡7分钟。",
-      "origin": "锦葵花茶在法国很有名，原产于欧洲和西亚，使用干燥的花和叶。",
+      "origin": "原产欧洲、西亚，法国锦葵花茶（mauve）著名。使用锦葵（Malva sylvestris）的花与叶晾干。",
       "process": "采花叶阴干后用热水冲泡，也可冷水久浸后饮用。",
       "story": "在玛丽亚热兄弟与达曼的拼配中，它与矢车菊搭配出紫蓝色；欧洲人历来把它当作润喉花草茶。",
-      "flavor": "清澈淡雅的花香与柔和质感。",
+      "flavor": "先呈清透柔和花香，其后柔和质感。汤色可由紫色变为青绿色。",
       "pairing": "适合独自静饮，至多配一块清淡饼干。避免味道强的食物，会掩盖它的淡雅。",
-      "brewTip": "冷水浸1~2小时，黏液质最柔和地溶出。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡5分钟，或冷水久浸冷泡。加柠檬汤色向红色变化。",
+      "keep": "密封置于阴凉干燥避光处。花瓣色泽香气易变，开封后宜尽快饮用。",
       "keywords": "锦葵 mallow 欧洲花茶 无咖啡因"
     },
     "zh-TW": {
       "name": "錦葵茶",
-      "oneLine": "為歐洲拼配染上紫色的花瓣——黏液質溶出後口感柔和，味道清澈淡雅。",
+      "oneLine": "以錦葵花與葉晾乾沖泡的無咖啡因飲品，紫色花瓣染湯色，黏液質帶來柔和質感。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "90度泡7分鐘。",
-      "origin": "錦葵花茶在法國很有名，原產於歐洲和西亞，使用乾燥的花和葉。",
+      "origin": "原產歐洲、西亞，法國錦葵花茶（mauve）著名。使用錦葵（Malva sylvestris）的花與葉晾乾。",
       "process": "採花葉陰乾後用熱水沖泡，也可冷水久浸後飲用。",
       "story": "在瑪麗亞熱兄弟與達曼的拼配中，它與矢車菊搭配出紫藍色；歐洲人歷來把它當作潤喉花草茶。",
-      "flavor": "清澈淡雅的花香與柔和質感。",
+      "flavor": "先呈清透柔和花香，其後柔和質感。湯色可由紫色變為青綠色。",
       "pairing": "適合獨自靜飲，至多配一塊清淡餅乾。避免味道強的食物，會掩蓋它的淡雅。",
-      "brewTip": "冷水浸1~2小時，黏液質最柔和地溶出。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡5分鐘，或冷水久浸冷泡。加檸檬湯色向紅色變化。",
+      "keep": "密封置於陰涼乾燥避光處。花瓣色澤香氣易變，開封後宜盡快飲用。",
       "keywords": "錦葵 mallow 歐洲花茶 無咖啡因"
     },
     "originCountryCode": "fr"
@@ -43199,84 +43199,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "해 질 무렵 꽃봉오리를 따 말린 뒤, 너무 뜨겁지 않은 물에 짧게 우립니다.",
-        "복건성 복주의 자스민차는 찻잎에 꽃 향을 입힌 것으로 세계적으로 유명하고, T2·티 포르테·마리아주 프레르 등도 자스민 꽃을 블렌드 재료로 씁니다. 꽃만 우린 차는 카페인이 없습니다."
+        "해 질 무렵 꽃봉오리를 따서 말린 뒤 너무 뜨겁지 않은 물에 짧게 우려 마십니다. 수확 시간과 건조 온도가 향의 맑음을 정합니다.",
+        "자스민은 녹차에 향을 입히는 꽃으로 유명하지만, 꽃만 우려 마시는 방식도 꽃차 문화 속에서 이어졌습니다."
       ],
       "en": [
-        "Buds are picked toward evening, dried, and steeped briefly in water that is hot but not boiling.",
-        "Fuzhou's jasmine tea — leaves scented with the flowers — is world-famous, and T2, Tea Forté and Mariage Frères also use jasmine flowers as a blending ingredient. The flowers alone are caffeine-free."
+        "Buds are picked around dusk, dried, then steeped briefly in water that is not too hot. Harvest time and drying temperature set the clarity of aroma.",
+        "Jasmine is famous as the flower scenting green tea, but drinking the flowers alone also continued within flower-tea culture."
       ],
       "zh-CN": [
-        "傍晚采花蕾晒干，用不太烫的水短时间冲泡。",
-        "福建福州的茉莉花茶以茶坯窨花闻名世界，T2、Tea Forté、玛丽亚热兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。"
+        "黄昏前后采花苞晾干后，以不太热的水短泡饮用。采收时间与干燥温度决定香气清透。",
+        "茉莉以熏香绿茶闻名，仅泡花饮用的方式亦在花茶文化中延续。"
       ],
       "zh-TW": [
-        "傍晚採花蕾曬乾，用不太燙的水短時間沖泡。",
-        "福建福州的茉莉花茶以茶坯窨花聞名世界，T2、Tea Forté、瑪麗亞熱兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。"
+        "黃昏前後採花苞晾乾後，以不太熱的水短泡飲用。採收時間與乾燥溫度決定香氣清透。",
+        "茉莉以燻香綠茶聞名，僅泡花飲用的方式亦在花茶文化中延續。"
       ]
     },
     "ko": {
       "name": "자스민꽃",
-      "oneLine": "밤에 향이 깊어지는 하얀 꽃 — 녹차에 향을 입히는 꽃으로 유명하지만, 꽃만 우리면 맑고 달콤한 향이 번집니다.",
+      "oneLine": "자스민 꽃봉오리를 말려 우린 카페인 없는 음료로, 맑고 달콤한 흰 꽃 향이 번집니다. 녹차에 향을 입힌 자스민 녹차와는 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "85도에서 3분.",
-      "origin": "중국 복건성 복주가 유명한 자스민 산지입니다. 꽃봉오리를 말려 씁니다.",
+      "origin": "중국 복건성 복주가 유명한 자스민 산지이며, 꽃봉오리를 말려 씁니다. Jasminum sambac 등이 주로 재배됩니다.",
       "process": "해 질 무렵 꽃봉오리를 따 말린 뒤, 너무 뜨겁지 않은 물에 짧게 우립니다.",
       "story": "복건성 복주의 자스민차는 찻잎에 꽃 향을 입힌 것으로 세계적으로 유명하고, T2·티 포르테·마리아주 프레르 등도 자스민 꽃을 블렌드 재료로 씁니다. 꽃만 우린 차는 카페인이 없습니다.",
-      "flavor": "맑고 달콤한 흰 꽃 향, 부드러운 여운.",
+      "flavor": "맑고 달콤한 흰 꽃 향이 먼저 오르고 부드러운 여운이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "딤섬이나 가벼운 디저트와 잘 어울립니다. 맑은 꽃향이 기름진 음식의 느끼함을 정리합니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "85도 안팎에서 짧게 우려야 향이 쓰고 진해지지 않습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 3분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 오래 우리면 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃향 재료는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
       "keywords": "자스민꽃 자스민 몰리화 jasmine 茉莉花 꽃차"
     },
     "en": {
       "name": "Jasmine Flower",
-      "oneLine": "The white flower whose scent deepens at night — famous for scenting green tea, and steeped alone it gives a clear, sweet fragrance with no caffeine.",
+      "oneLine": "Jasmine buds dried and brewed caffeine-free, with clear, sweet white-flower aroma. It differs from jasmine green tea scented with jasmine.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "85 °C for 3 minutes.",
-      "origin": "Fuzhou in Fujian, China, is a famous jasmine origin; the dried buds are used.",
+      "origin": "Fuzhou in Fujian, China, is a famous jasmine origin, with buds dried for use. Jasminum sambac and relatives are mainly cultivated.",
       "process": "Buds are picked toward evening, dried, and steeped briefly in water that is hot but not boiling.",
       "story": "Fuzhou's jasmine tea — leaves scented with the flowers — is world-famous, and T2, Tea Forté and Mariage Frères also use jasmine flowers as a blending ingredient. The flowers alone are caffeine-free.",
-      "flavor": "A clear, sweet white-floral scent with a soft finish.",
+      "flavor": "Clear, sweet white-flower aroma comes first, followed by a soft finish. The liquor is pale yellow.",
       "pairing": "Good with dim sum and light desserts. Its clean floral scent cuts richness. Avoid strongly spiced food.",
-      "brewTip": "Keep it around 85 °C and short, so the scent stays sweet, not heavy.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 3 minutes near 85 °C with a lid on so aroma does not escape. Long steeping strengthens bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Floral material loses fragrance readily, so use soon after opening.",
       "keywords": "jasmine flower tea fuzhou caffeine free"
     },
     "zh-CN": {
       "name": "茉莉花",
-      "oneLine": "夜里香气渐浓的白花——以窨制绿茶闻名，只泡花本身则清澈甘香，且无咖啡因。",
+      "oneLine": "以茉莉花苞晾干冲泡的无咖啡因饮品，有清透甜美的白花香。与茉莉熏香的茉莉绿茶不同。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "85度泡3分钟。",
-      "origin": "中国福建福州是著名的茉莉花产地，使用干燥的花蕾。",
+      "origin": "中国福建福州是著名茉莉产地，花苞晾干使用。主要栽培 Jasminum sambac 等。",
       "process": "傍晚采花蕾晒干，用不太烫的水短时间冲泡。",
       "story": "福建福州的茉莉花茶以茶坯窨花闻名世界，T2、Tea Forté、玛丽亚热兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。",
-      "flavor": "清澈甘甜的白花香，余韵柔和。",
+      "flavor": "先呈清透甜美白花香，其后柔和余韵。汤色淡黄。",
       "pairing": "与点心和轻盈甜点很搭。清澈花香能解油腻。避免香料味强的食物。",
-      "brewTip": "85度左右短泡，香气才不苦不腻。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡3分钟并加盖以免香气散失。久泡苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。花香原料易散香，开封后宜尽快饮用。",
       "keywords": "茉莉花 jasmine 福州 无咖啡因"
     },
     "zh-TW": {
       "name": "茉莉花",
-      "oneLine": "夜裡香氣漸濃的白花——以窨製綠茶聞名，只泡花本身則清澈甘香，且無咖啡因。",
+      "oneLine": "以茉莉花苞晾乾沖泡的無咖啡因飲品，有清透甜美的白花香。與茉莉燻香的茉莉綠茶不同。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "85度泡3分鐘。",
-      "origin": "中國福建福州是著名的茉莉花產地，使用乾燥的花蕾。",
+      "origin": "中國福建福州是著名茉莉產地，花苞晾乾使用。主要栽培 Jasminum sambac 等。",
       "process": "傍晚採花蕾曬乾，用不太燙的水短時間沖泡。",
       "story": "福建福州的茉莉花茶以茶坯窨花聞名世界，T2、Tea Forté、瑪麗亞熱兄弟也把茉莉花用作拼配原料。只泡花本身不含咖啡因。",
-      "flavor": "清澈甘甜的白花香，餘韻柔和。",
+      "flavor": "先呈清透甜美白花香，其後柔和餘韻。湯色淡黃。",
       "pairing": "與點心和輕盈甜點很搭。清澈花香能解油膩。避免香料味強的食物。",
-      "brewTip": "85度左右短泡，香氣才不苦不膩。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡3分鐘並加蓋以免香氣散失。久泡苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。花香原料易散香，開封後宜盡快飲用。",
       "keywords": "茉莉花 jasmine 福州 無咖啡因"
     },
     "originCountryCode": "cn"
@@ -43315,84 +43315,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "꽃을 따 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우립니다.",
-        "다만·마리아주 프레르의 진정 블렌드와 셀레스티얼 슬리피타임에 들어가는 꽃으로, 지중해와 중동에서는 오렌지꽃 물을 음료와 디저트에 넣어 온 전통이 있습니다."
+        "봄에 핀 꽃을 따서 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우려 마십니다. 수확 시기와 건조 온도가 향의 맑음을 정합니다.",
+        "오렌지꽃은 지중해 향료 문화에서 네롤리와 오렌지꽃수의 재료로 오래 쓰여 온 꽃으로, 차로 마시는 방식도 이어졌습니다."
       ],
       "en": [
-        "Flowers are picked, shade-dried and steeped in water that is hot but not boiling.",
-        "It goes into calming blends at Dammann and Mariage Frères and into Celestial's Sleepytime, and across the Mediterranean and Middle East orange-blossom water has long flavoured drinks and desserts."
+        "Spring flowers are picked, shade-dried, then steeped in water that is not too hot. Harvest timing and drying temperature set the clarity of aroma.",
+        "Orange blossom is a flower long used in Mediterranean fragrance culture as material for neroli and orange-flower water, with drinking it as tea also continuing."
       ],
       "zh-CN": [
-        "采花阴干后用不太烫的水冲泡。",
-        "它出现在达曼、玛丽亚热兄弟的舒缓拼配和Celestial的Sleepytime里；地中海与中东则历来把橙花水加入饮品和甜点。"
+        "采春季花阴干后以不太热的水冲泡。收获时期与干燥温度决定香气清透。",
+        "橙花是地中海香料文化中久作橙花油与橙花水原料的花，泡茶饮用亦延续至今。"
       ],
       "zh-TW": [
-        "採花陰乾後用不太燙的水沖泡。",
-        "它出現在達曼、瑪麗亞熱兄弟的舒緩拼配和Celestial的Sleepytime裡；地中海與中東則歷來把橙花水加入飲品和甜點。"
+        "採春季花陰乾後以不太熱的水沖泡。收獲時期與乾燥溫度決定香氣清透。",
+        "橙花是地中海香料文化中久作橙花油與橙花水原料的花，泡茶飲用亦延續至今。"
       ]
     },
     "ko": {
       "name": "오렌지꽃",
-      "oneLine": "비터 오렌지 나무의 하얀 꽃 — 네롤리를 닮은 우아한 화이트 플로럴 향이 번지는 지중해의 꽃차입니다.",
+      "oneLine": "비터 오렌지 나무의 하얀 꽃을 말려 우린 카페인 없는 음료로, 네롤리를 닮은 우아한 화이트 플로럴 향이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
       "steepBasis": "85도에서 4분.",
-      "origin": "프랑스 남부 그라스·발로리스 일대가 유명한 오렌지꽃 산지입니다. 지중해 연안의 비터 오렌지 나무에서 봄에 핀 꽃을 말려 씁니다.",
+      "origin": "프랑스 남부 그라스·발로리스 일대가 유명한 오렌지꽃 산지이며, 지중해 연안의 비터 오렌지 나무에서 봄에 핀 꽃을 말려 씁니다.",
       "process": "꽃을 따 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우립니다.",
       "story": "다만·마리아주 프레르의 진정 블렌드와 셀레스티얼 슬리피타임에 들어가는 꽃으로, 지중해와 중동에서는 오렌지꽃 물을 음료와 디저트에 넣어 온 전통이 있습니다.",
-      "flavor": "네롤리 같은 우아한 흰 꽃 향과 옅은 꿀 단맛.",
+      "flavor": "네롤리 같은 우아한 흰 꽃 향이 먼저 오르고 옅은 꿀 단맛이 이어집니다. 수색은 연한 노랑을 띱니다.",
       "pairing": "마들렌이나 아몬드 과자 같은 가벼운 구움 과자와 잘 어울립니다. 우아한 꽃향이 담백한 단맛을 받쳐 줍니다. 진한 커피 향과는 부딪히니 피하세요.",
-      "brewTip": "물이 너무 뜨거우면 향이 쓰고 약해지니 85도 안팎이 좋습니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "85도 안팎의 물에 3분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 오래 우리면 쓴맛이 강해집니다.",
+      "keep": "밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃향 재료는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
       "keywords": "오렌지꽃 네롤리 orange blossom 지중해 꽃차"
     },
     "en": {
       "name": "Orange Blossom",
-      "oneLine": "The white flower of the bitter orange tree — a Mediterranean flower tea with an elegant neroli-like white-floral scent.",
+      "oneLine": "White flowers of the bitter orange tree dried and brewed caffeine-free, with elegant neroli-like white-floral aroma spreading through the cup.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "85 °C for 4 minutes.",
-      "origin": "Grasse and Vallauris in southern France are the famous orange-blossom origins; spring flowers of the Mediterranean bitter orange are dried and used.",
+      "origin": "Grasse and Vallauris in southern France are famous orange-blossom districts; spring flowers of Mediterranean bitter orange trees are dried for use.",
       "process": "Flowers are picked, shade-dried and steeped in water that is hot but not boiling.",
       "story": "It goes into calming blends at Dammann and Mariage Frères and into Celestial's Sleepytime, and across the Mediterranean and Middle East orange-blossom water has long flavoured drinks and desserts.",
-      "flavor": "An elegant white-floral scent like neroli with a faint honey sweetness.",
+      "flavor": "Elegant neroli-like white-flower aroma comes first, followed by mild honey sweetness. The liquor is pale yellow.",
       "pairing": "Good with madeleines and almond biscuits. The refined floral note lifts plain sweetness. Avoid strong coffee flavours, which clash.",
-      "brewTip": "Water too hot makes it bitter and faint — around 85 °C is best.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Steep 3 minutes near 85 °C with a lid on so aroma does not escape. Long steeping strengthens bitterness.",
+      "keep": "Keep sealed, cool, dry and dark. Floral material loses fragrance readily, so use soon after opening.",
       "keywords": "orange blossom neroli mediterranean flower tea"
     },
     "zh-CN": {
       "name": "橙花茶",
-      "oneLine": "苦橙树的白花——带有橙花油般优雅白花香的地中海花茶。",
+      "oneLine": "以苦橙树白花晾干冲泡的无咖啡因饮品，有橙花油般优雅白花香扩散。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
       "steepBasis": "85度泡4分钟。",
-      "origin": "法国南部格拉斯、瓦洛里斯一带是著名的橙花产地，使用地中海沿岸苦橙树春季开放后干燥的花朵。",
+      "origin": "法国南部格拉斯、瓦洛里斯一带是著名橙花产地，地中海沿岸苦橙树春季花晾干使用。",
       "process": "采花阴干后用不太烫的水冲泡。",
       "story": "它出现在达曼、玛丽亚热兄弟的舒缓拼配和Celestial的Sleepytime里；地中海与中东则历来把橙花水加入饮品和甜点。",
-      "flavor": "橙花油般优雅的白花香与淡淡蜜甜。",
+      "flavor": "先呈橙花油般优雅白花香，其后清淡蜂蜜甜味。汤色淡黄。",
       "pairing": "与玛德琳、杏仁饼干等轻盈烤点很搭。避免浓咖啡味，会冲突。",
-      "brewTip": "水太烫会苦而香淡，85度左右最好。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "以85度左右热水泡3分钟并加盖以免香气散失。久泡苦味增强。",
+      "keep": "密封置于阴凉干燥避光处。花香原料易散香，开封后宜尽快饮用。",
       "keywords": "橙花 橙花油 orange blossom 地中海"
     },
     "zh-TW": {
       "name": "橙花茶",
-      "oneLine": "苦橙樹的白花——帶有橙花油般優雅白花香的地中海花茶。",
+      "oneLine": "以苦橙樹白花晾乾沖泡的無咖啡因飲品，有橙花油般優雅白花香擴散。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
       "steepBasis": "85度泡4分鐘。",
-      "origin": "法國南部格拉斯、瓦洛里斯一帶是著名的橙花產地，使用地中海沿岸苦橙樹春季開放後乾燥的花朵。",
+      "origin": "法國南部格拉斯、瓦洛里斯一帶是著名橙花產地，地中海沿岸苦橙樹春季花晾乾使用。",
       "process": "採花陰乾後用不太燙的水沖泡。",
       "story": "它出現在達曼、瑪麗亞熱兄弟的舒緩拼配和Celestial的Sleepytime裡；地中海與中東則歷來把橙花水加入飲品和甜點。",
-      "flavor": "橙花油般優雅的白花香與淡淡蜜甜。",
+      "flavor": "先呈橙花油般優雅白花香，其後清淡蜂蜜甜味。湯色淡黃。",
       "pairing": "與瑪德琳、杏仁餅乾等輕盈烤點很搭。避免濃咖啡味，會衝突。",
-      "brewTip": "水太燙會苦而香淡，85度左右最好。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "以85度左右熱水泡3分鐘並加蓋以免香氣散失。久泡苦味增強。",
+      "keep": "密封置於陰涼乾燥避光處。花香原料易散香，開封後宜盡快飲用。",
       "keywords": "橙花 橙花油 orange blossom 地中海"
     },
     "originCountryCode": "fr"
@@ -50868,29 +50868,29 @@ window.TEAFaiData = (function () {
   "black-nuwaraeliya": {"f":"black-nuwaraeliya.svg","m":"exact"},
   "black-udapussellawa": {"f":"black-udapussellawa.svg","m":"exact"},
   "black-uva": {"f":"black-uva.svg","m":"exact"},
-  "black-dimbula": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yunnan_Black_TGFOP.JPG/1280px-Yunnan_Black_TGFOP.JPG","m":"similar","cr":"Whiteness","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Yunnan_Black_TGFOP.JPG"},
-  "black-sabaragamuwa": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Assam_tea_%282%29.jpg/1280px-Assam_tea_%282%29.jpg","m":"family","cr":"Gogerr","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Assam_tea_(2).jpg"},
-  "black-kandy": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ceylon-lumbini.jpg/1280px-Ceylon-lumbini.jpg","m":"family","cr":"Oraola","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Ceylon-lumbini.jpg"},
-  "black-ruhuna": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ceylon_black_tea_leaves.jpg/1280px-Ceylon_black_tea_leaves.jpg","m":"family","cr":"Patrick Kolencherry","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Ceylon_black_tea_leaves.jpg"},
+  "black-dimbula": {"f":"black-dimbula.svg","m":"exact"},
+  "black-sabaragamuwa": {"f":"black-sabaragamuwa.svg","m":"exact"},
+  "black-kandy": {"f":"black-kandy.svg","m":"exact"},
+  "black-ruhuna": {"f":"black-ruhuna.svg","m":"exact"},
     "black-keemun": {"f":"black-keemun.svg","m":"exact"},
     "black-lapsang": {"f":"black-lapsang.svg","m":"exact"},
-  "black-jinjunmei": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jin_Jun_Mei.jpg/1280px-Jin_Jun_Mei.jpg","m":"exact","cr":"<a href=\"//commons.wikimedia.org/wiki/User:Difference_engine\" title=\"User:Difference engine\">Difference engine</a>","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/","pg":"https://commons.wikimedia.org/wiki/File:Jin_Jun_Mei.jpg"},
+  "black-jinjunmei": {"f":"black-jinjunmei.svg","m":"exact"},
   "black-dianhong": {"f":"black-dianhong.svg","m":"exact"},
-  "blend-masala": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Blood_Orange_tea.jpg/1280px-Blood_Orange_tea.jpg","m":"similar","cr":"Selena N. B. H. from Fayetteville, USA","lic":"CC BY 2.0","lu":"https://creativecommons.org/licenses/by/2.0","pg":"https://commons.wikimedia.org/wiki/File:Blood_Orange_tea.jpg"},
-  "black-sikkim": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nepal-dhankuta.jpg/1280px-Nepal-dhankuta.jpg","m":"family","cr":"Oraola","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Nepal-dhankuta.jpg"},
-  "black-nepal": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Nepal-kanchanjangha.jpg/1280px-Nepal-kanchanjangha.jpg","m":"family","cr":"Oraola","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Nepal-kanchanjangha.jpg"},
-  "black-kenya": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pure_Assam_tea_OF1-RP.jpg/1280px-Pure_Assam_tea_OF1-RP.jpg","m":"similar","cr":"Nilanjan44","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Pure_Assam_tea_OF1-RP.jpg"},
-  "black-jaksal": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Yunnan_Black_SFTGFOP_%283%29.JPG/1280px-Yunnan_Black_SFTGFOP_%283%29.JPG","m":"similar","cr":"Whiteness","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Yunnan_Black_SFTGFOP_(3).JPG"},
-  "black-ruby18": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Assam_tea_%281%29.jpg/1280px-Assam_tea_%281%29.jpg","m":"similar","cr":"Gogerr","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Assam_tea_(1).jpg"},
-  "black-kangra": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/China_Black_Tea.jpg/1280px-China_Black_Tea.jpg","m":"similar","cr":"Veganlover1993","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:China_Black_Tea.jpg"},
-  "black-munnar": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/India_assam_bukhial.jpg/1280px-India_assam_bukhial.jpg","m":"similar","cr":"Martijn Alblas at nl.wikipedia","lic":"CC BY-SA 2.5","lu":"https://creativecommons.org/licenses/by-sa/2.5","pg":"https://commons.wikimedia.org/wiki/File:India_assam_bukhial.jpg"},
+  "blend-masala": {"f":"blend-masala.svg","m":"exact"},
+  "black-sikkim": {"f":"black-sikkim.svg","m":"exact"},
+  "black-nepal": {"f":"black-nepal.svg","m":"exact"},
+  "black-kenya": {"f":"black-kenya.svg","m":"exact"},
+  "black-jaksal": {"f":"black-jaksal.svg","m":"exact"},
+  "black-ruby18": {"f":"black-ruby18.svg","m":"exact"},
+  "black-kangra": {"f":"black-kangra.svg","m":"exact"},
+  "black-munnar": {"f":"black-munnar.svg","m":"exact"},
   "dark-sheng": {"f":"dark-sheng.svg","m":"exact"},
   "dark-shou": {"f":"dark-shou.svg","m":"exact"},
-  "dark-anhua": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pu-erh_tea_2.jpg/1280px-Pu-erh_tea_2.jpg","m":"family","cr":"ubahnverleih","lic":"CC0","lu":"https://creativecommons.org/publicdomain/zero/1.0","pg":"https://commons.wikimedia.org/wiki/File:Pu-erh_tea_2.jpg"},
+  "dark-anhua": {"f":"dark-anhua.svg","m":"exact"},
   "dark-liubao": {"f":"dark-liubao.svg","m":"exact"},
-  "dark-cheongtaejeon": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pu-erh_tea_-_July_2023_-_Sarah_Stierch_02.jpg/1280px-Pu-erh_tea_-_July_2023_-_Sarah_Stierch_02.jpg","m":"family","cr":"Missvain","lic":"CC BY 4.0","lu":"https://creativecommons.org/licenses/by/4.0","pg":"https://commons.wikimedia.org/wiki/File:Pu-erh_tea_-_July_2023_-_Sarah_Stierch_02.jpg"},
+  "dark-cheongtaejeon": {"f":"dark-cheongtaejeon.svg","m":"exact"},
   "blend-earlgrey": {"f":"blend-earlgrey.svg","m":"exact"},
-  "blend-ladygrey": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TwiningsLadyGrey_low.jpg/1280px-TwiningsLadyGrey_low.jpg","m":"exact","cr":"Sjhan81","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0/","pg":"https://commons.wikimedia.org/wiki/File:TwiningsLadyGrey_low.jpg"},
+  "blend-ladygrey": {"f":"blend-ladygrey.svg","m":"exact"},
   "blend-englishbreakfast": {"f":"blend-englishbreakfast.svg","m":"exact"},
   "blend-jasmine": {"f":"blend-jasmine.svg","m":"exact"},
   "blend-hongkong": {"f": "data:image/jpeg;base64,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", "m": "exact", "z": 1.35, "fx": 0.5, "fy": 0.5},
