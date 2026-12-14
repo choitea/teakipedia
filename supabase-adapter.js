@@ -449,6 +449,22 @@ window.TeaFaiSupabase = (function () {
     }
   }
 
+  /* 게시 링크 꼬리표(utm_source·utm_content)를 referrer보다 먼저 읽습니다.
+     우리가 붙인 값만 허용 목록으로 검증해 instagram/ko처럼 기록합니다(2026-12-14 CHOI 지시). */
+  function utmTag() {
+    try {
+      var q = new URLSearchParams(window.location.search);
+      var src = String(q.get("utm_source") || "").toLowerCase();
+      var sources = ["blog", "youtube", "instagram", "threads", "x"];
+      if (sources.indexOf(src) < 0) return null;
+      var content = String(q.get("utm_content") || "");
+      var contents = ["ko", "zh-TW", "zh-CN", "en"];
+      return contents.indexOf(content) >= 0 ? src + "/" + content : src;
+    } catch (e) {
+      return null;
+    }
+  }
+
   /* 유입 경로 도메인만 뽑습니다. 전체 URL·검색어는 기록하지 않습니다. */
   function referrerHost() {
     try {
@@ -518,7 +534,7 @@ window.TeaFaiSupabase = (function () {
       if (!country) return { ok: true, skipped: "nocountry" };
       /* 유입 경로는 도메인만 익명으로 기록합니다(2026-12-14 CHOI 지시).
          직접 접속·앱 실행·같은 사이트 안에서 온 경우는 direct. */
-      var row = { lang: lang, country: country, referrer: referrerHost() };
+      var row = { lang: lang, country: country, referrer: utmTag() || referrerHost() };
       return request("POST", "visits", row, null, "return=minimal").then(function (res) {
         if (res && res.ok !== false) return res;
         /* referrer 컬럼이 아직 없으면(SQL 미실행) 국가 기록은 살려서 재시도 */
