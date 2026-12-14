@@ -3552,6 +3552,286 @@ window.TEAFaiReadingI18n = {
    "sensory": "Good safflower tea has evenly orange dried petals, clear mild grassy-floral aroma, and no musty smells. The liquor is pale yellow to orange with mild sweetness centred and a clean finish. Long steeping strengthens grassiness and bitterness over its light character, so time control is needed. Alone the taste is mild; blended with other herbs its colour-adding role stands out. With strongly flavoured food its presence disappears. Blended with other herbs the orange colour changes the blend's impression, highlighting its colour-material role. Watch liquor shift from yellow to orange with flower amount.",
    "chemistry": "The petal colour comes from pigment compounds such as carthamin, sensitive to light and oxygen and fading with drying and storage. Flavonoids are known to be present, but levels vary with growing and processing and do not justify asserting specific effects. Sugars and organic acids underlie the mild sweetness. Being a different plant from tea, it has no caffeine. People who are pregnant and those allergic to aster-family plants should consult a professional before drinking it. Carthamin pigment extracts slowly into water, so liquor depth becomes an indicator of steeping time. Safflower yellow is water-soluble and contributes directly to liquor colour.",
    "story": "Safflower is told as a flower making red dye, handed down with the daily culture of dyeing cloth. It also has a history of being cited as a saffron substitute for its similar colour. Such traditions are better read as evidence of how the plant entered daily life than as factual records. A cup of safflower tea conveys the history of a dye flower becoming blend colour. A dye flower becoming blend colour is safflower's modern position. Its history as red dye material is this flower's other face."
+  },
+  "herb-cornflower": {
+   "chemistry": "The blue comes from an anthocyanin pigment complex called protocyanin, whose colour can shift with acidity. Flavonoids are present but do not justify specific efficacy claims. There is no caffeine. People allergic to the daisy family should take care. Protocyanin colour is explained as varying with metal ions, acidity and other conditions.",
+   "history": "Cornflower (Centaurea cyanus) is an annual once common in European grain fields; wild populations fell in many regions after herbicides spread. In France the bleuet is a remembrance emblem for fallen soldiers, a status distinct from a national flower. In tea, the blue petals have served as a visual marker in blends, with drinking them alone a later use. Wild population decline is discussed as an indicator of changing farming, separate from cultivated flower spread.",
+   "sensory": "Steeped alone, the liquor is pale yellow-green, with light grassy flavour, mild sweetness and slight bitterness. The blue of the petals does not transfer directly to the cup, so the blue flecks in a blend and the liquor colour should not be confused. Long steeping strengthens grassiness and bitterness; faded petals and musty smells signal poor storage. In blends the blue flecks create visual contrast without leading cup aroma.",
+   "story": "The cornflower moved from blue flower of the cornfields to remembrance emblem and colour marker in tea blends. Its petals in Earl Grey-style blends are widely recognised, though not every Earl Grey contains them. The story shows a landscape flower becoming a product's sign. The bleuet as remembrance emblem is another case of a flower become a marker of memory.",
+   "terroir": "It grows in sunny, well-drained soil, and petals must be picked just after opening and dried away from light to keep their blue. The anthocyanin pigments are sensitive to heat, light and moisture, and slow drying fades them grey. Harvest timing and storage matter more than district; food-grown flowers with known pesticide history are important. Separated petals have high value as colour markers but slight presence as flavour material."
+  },
+  "herb-elderflower": {
+   "chemistry": "Aroma relates to volatile compounds including linalool, and flavonoids are present. There is no caffeine. Unripe berries, seeds, leaves and bark, however, contain cyanogenic glycosides and must not be eaten raw; flower tea and berry products should be kept distinct. People with pollen allergy should take care. Flower and berry composition differ, so berry-product safety conditions do not transfer directly to flower tea.",
+   "history": "Elderflower is the late-spring blossom of European elder (Sambucus nigra). In Britain and northern Europe it has long been made with sugar and lemon into cordials and syrups for summer drinks, while dried-flower infusions continued alongside that seasonal preserving. Uses of berries, leaves and bark have separate histories and different safety conditions. Cordial making stores a brief bloom with sugar and carries more sugar than flower tea.",
+   "sensory": "The liquor is pale gold, with sweet floral aroma recalling muscat grape and lychee. The taste is light and round; long steeping raises bitterness and grassiness. Musty smells or browned flowers signal drying failure. It is more distinctly fruity than orange blossom and more sharply outlined than linden. Lemon sharpens fruit aroma but can mask the flower's round profile.",
+   "story": "European tradition speaks of elder as a tree that guards the house, and its flowering season is remembered as summer's start. Making cordial shows a household wisdom for bottling a brief bloom. Tradition is best read as evidence of how a plant entered daily life. Guardian-tree tradition shows a plant's relation to dwelling space.",
+   "terroir": "Elder grows in damp soil at woodland edges and roadsides, flowering all at once in a short season. Heads picked just as they open keep a clear scent; browning dulls it. Whole heads are shaken clean and shade-dried. Timing, drying and food-grade sourcing matter more than district. Picking before tiny florets fall preserves aroma and form together."
+  },
+  "herb-linden": {
+   "chemistry": "The flowers contain flavonoids, mucilage polysaccharides and volatile aromatics including farnesol. Mucilage gives the liquor its smooth texture, while aroma compounds fade with heat and light in storage. There is no caffeine. People with pollen allergy should take care, and concentrated extracts should not be confused with the flower infusion. Mucilage swells in water, so longer steeping physically heavies the texture.",
+   "history": "Linden is the dried flower of Tilia species brewed as a European tisane; in France, as tilleul, it became an evening drink. Village-square and avenue lindens were communal symbols, and gathering and drying the flowers was part of household herb keeping. The drinking custom overlaps with perfumery and herbal history, but should be separated from claims of specific effects. Linden flower is also discussed in European pharmacopoeial tradition, though that standing does not guarantee beverage effects.",
+   "sensory": "The liquor is pale gold, with honeyed floral sweetness and a soft green note. The taste is light and round with little astringency; long steeping adds a mucilaginous smoothness and slight bitterness. Musty smells or browned flowers signal poor drying or storage. It is rounder than chamomile and calmer than orange blossom. As it cools, honeyed scent shows more clearly and mucilage smoothness lingers.",
+   "story": "European tradition speaks of the linden as a village guardian tree, with gatherings held beneath its shade. A cup of tilleul can be read as that communal landscape reduced to a household evening. Such tradition is best read as evidence of how a plant entered daily life. Gatherings beneath village lindens show this flower as part of a communal landscape.",
+   "terroir": "Small-leaved lime (Tilia cordata), large-leaved lime (T. platyphyllos) and their hybrid are the usual sources, typically sold as flowers with their wing-like bracts attached. Harvest just as the early-summer flowers open keeps aroma clear; late picking loses flowers and scent. Timing, shade drying and moisture control matter more than district, and food-grade material matters because bees crowd the blossom. Flowers sold with bracts are easier to identify than flowers alone, and bract proportion affects aroma strength."
+  },
+  "herb-pandanus": {
+   "chemistry": "The signature aroma compound is 2-acetyl-1-pyrroline, also discussed in fragrant rice and popcorn. It is volatile and diminishes with drying, storage and heating, while chlorophyll supplies the green background. There is no caffeine. Concentrated flavouring and leaf infusion differ in intake and should not be confused. 2-Acetyl-1-pyrroline is discussed as perceptible at low concentrations.",
+   "history": "Pandan leaf (Pandanus amaryllifolius) has flavoured and coloured rice, desserts and drinks across Southeast Asian kitchens. In Malaysia, Indonesia and Thailand it is bound up with kaya, kuih and pandan rice. Brewing the dried leaf extends that culinary use into a drink, distinct from the history of true tea. Pandan green also serves as dessert colour marker, a material remembered for scent and colour together.",
+   "sensory": "The aroma centres on vanilla, coconut and freshly cooked rice, over a pale yellow-green liquor. The taste itself is light with mild sweetness; aroma is the point. Long boiling raises grassy bitterness, and old dried leaves retain almost no scent. Mouldy smells signal storage failure. With coconut milk aroma rounds; alone, the rice scent shows more clearly.",
+   "story": "Pandan is often likened to vanilla in Southeast Asia, but the comparison describes an impression of scent, not botanical kinship. A knotted leaf in the rice pot shows how ordinary a kitchen tool it was. A cup of pandan drink carries that kitchen culture into the glass. The vanilla comparison is scent impression only; constituents and lineage differ.",
+   "terroir": "It thrives in hot, humid tropics, and the cultivated plant is generally sterile, propagated by cuttings. Long leaves can be cut repeatedly as new growth replaces them, making home cultivation easy. Fresh leaves smell strongest and drying fades the aroma, so drying degree and storage time decide quality more than district. Knotting leaves for cooking transfers aroma while making leaves easy to remove."
+  },
+  "herb-sipjeondaebotang": {
+   "chemistry": "Ginsenosides, astragalus saponins and polysaccharides, glycyrrhizin from liquorice and cinnamaldehyde from cinnamon all extract together. The formula contains no caffeine, but excess glycyrrhizin is associated with raised blood pressure and potassium loss, and angelica and cnidium may interact with anticoagulants. Anyone pregnant, hypertensive, living with kidney disease or taking medication should consult a professional first. Extraction ratios of water-soluble compounds change with decoction time, so prescription dosage must not be equated with beverage strength.",
+   "history": "Sipjeon Daebotang (Shiquan Dabu Tang) is a ten-herb formula traced to Song-dynasty official formularies such as the Taiping Huimin Hejiju Fang. It combines Sijunzi Tang (ginseng, atractylodes, poria, liquorice) with Siwu Tang (prepared rehmannia, peony, cnidium, angelica) and adds astragalus and cinnamon bark. In Korea it continued both as a clinical prescription and, in herb packets and pouches, as a household winter drink — two histories that should be read separately. The combined formula is explained within a pattern-differentiation framework addressing qi and blood deficiency together; modern products carry that framework into daily drinks.",
+   "sensory": "The liquor is deep brown. Liquorice sweetness arrives first, followed by the bitterness of ginseng and astragalus and the warm spice of cinnamon. Prepared rehmannia deepens body and sweetness, while cnidium and angelica add a pungent herbal edge. Over-decoction strengthens bitterness and astringency, and musty or mouldy notes signal damp or aged herbs. Honey overlaps liquorice sweetness and rounds the herbal aroma, though it can mask the original bitter balance.",
+   "story": "The name is said to mean that the ten ingredients are complete, compressing the formula's logic of supporting qi and blood together. In Korea it is remembered as a winter decoction shared by the family, yet familiarity does not mean it suits everyone. It is best understood not as a tea but as a decoction carrying a prescription's history. The winter-tonic memory is a seasonal custom and does not judge individual constitution or medication.",
+   "terroir": "This is not a single-origin ingredient but roots, rhizomes, bark and fungal sclerotium from different regions. Ginseng and astragalus are graded by cultivation years, prepared rehmannia by repeated steaming and drying, and cinnamon by bark thickness and aroma. Species identification, processing and storage therefore matter more than origin alone; Korean Angelica gigas and Chinese A. sinensis, for example, share a name but are different species, so labels should be checked. Because each herb differs in origin and processing, products with the same name but different ingredient labels differ in taste and safety conditions."
+  },
+  "herb-rosehip": {
+   "chemistry": "Rosehips are known for vitamin C, carotenoids and organic acids, but vitamin C declines with heat and storage, so the amount in the cup cannot be asserted. Red colour comes from carotenoid and anthocyanin pigments. There is no caffeine. The strong acidity makes an empty stomach unwise for sensitive drinkers. Carotenoids are fat-soluble, so transfer into water infusion is limited.",
+   "history": "Rosehip is the dried fruit left after the rose flower fades, long used in Europe for teas, soups and syrups. During the Second World War, Britain organised rosehip syrup production as a vitamin C source when imported fruit grew scarce, and Sweden's rosehip soup (nyponsoppa) remains an everyday food. It is a different plant part from rose-petal tea. Wartime syrup production is recorded as wild-fruit gathering organised into a national campaign.",
+   "sensory": "The liquor is red-orange, tart acidity first, with mild sweetness and dried-fruit aroma behind. The hard fruit needs a long steep, and coarse pieces give a paler cup. Mouldy smells or blackened hips signal storage failure. Its acidity is rounder and body lighter than hibiscus. Honey rounds acidity and brings dried-fruit aroma forward.",
+   "story": "As the fruit after the flower, rosehip is said to show the rose's second season. Wartime British syrup is remembered as this fruit organised into emergency food. A cup of rosehip tea carries the history of an edible fruit behind an ornamental flower. The fruit-after-flower turn shows the rose's season does not end with bloom.",
+   "terroir": "Fruit of wild roses such as Rosa canina is usual, with Chile cited as a major source of dried hips. Hips are picked red-ripe, halved, and dried after seeds and fine hairs are removed. Remaining hairs can irritate throat and skin, so processing matters. Ripeness, seed and hair removal, and drying decide quality more than district. Whole dried hips and ground product differ in extraction speed and liquor colour."
+  },
+  "herb-spearmint": {
+   "chemistry": "Carvone is the central aroma compound, giving a different profile from menthol-rich peppermint. Volatiles fade with heat and light in drying and storage. The leaf itself contains no caffeine. Concentrated oil and leaf tea differ in intake, and mint can trouble people with reflux. Carvone enantiomer ratios are explained as dividing scent impressions.",
+   "history": "Spearmint (Mentha spicata) spread from Mediterranean shores into kitchens and gardens worldwide. Familiar now from gum and toothpaste, its roots lie in long use of the leaf in infusions and food. Morocco is famous for mint tea of green tea, fresh spearmint and sugar — but that drink contains caffeine from the tea and must be distinguished from spearmint leaf alone. Mint hybridisation history complicates product identification and shows why botanical names matter.",
+   "sensory": "The liquor is pale yellow-green, with sweet, soft mint aroma and no harsh bite. Unlike peppermint's strong cooling, its freshness is round and sweetness leads. Long steeping raises grassiness and bitterness; browned leaves and musty smells signal poor storage. Chilled, freshness sharpens and sweetness impression fades.",
+   "story": "The name is said to come from the pointed flower spike. Morocco's high-poured mint tea shows this leaf become a drink of hospitality. A cup of spearmint tea carries the kitchen history of a leaf now familiar as an everyday flavouring. Morocco's high pour is told as technique making foam and aroma together.",
+   "terroir": "It spreads vigorously by creeping stems in moist soil and partial shade. Leaves picked before flowering keep the clearest aroma, and shade drying protects colour and scent. Mints hybridise readily, making identification difficult, so botanical names on products matter. Timing and storage decide quality more than district. Creeping growth means gardens often contain it with barriers."
+  },
+  "herb-thyme": {
+   "chemistry": "Thymol, carvacrol and related phenolic volatiles centre the aroma, their ratios varying by chemotype. There is no caffeine. Concentrated oil can irritate mucous membranes and must be distinguished from leaf tea; in pregnancy, strong intake should be avoided and professional advice sought. Thymol is phenolic and strongly irritating when concentrated.",
+   "history": "Two plants must be distinguished here. Culinary thyme is Thymus vulgaris, while Korea's native baekrihyang is Thymus quinquecostatus in the same genus. The Mediterranean culinary and fragrance history of thyme and the naming story of the Korean plant are different layers. Botanical names on products show which species is meant. Thyme's culinary history in bouquet garni should be read alongside leaf-tea spread.",
+   "sensory": "The liquor is pale yellow-brown, with pungent warm herbal aroma and a faint freshness. The taste is dry with slight bitterness behind; long steeping strengthens bitterness. Musty smells and faded leaves signal poor storage. It is stronger and drier than marjoram. Honey rounds pungency and lengthens herbal aroma.",
+   "story": "Baekrihyang is said to mean a scent travelling a hundred ri. That tradition concerns the Korean species' name and should be read apart from European thyme's culinary history. A cup shows where two species of one genus share a name. The hundred-ri tradition is best read as a naming metaphor for scent strength.",
+   "terroir": "Thyme grows most aromatic in sunny, well-drained Mediterranean conditions, with Provence often cited. Sprigs and leaves are usually cut before flowering and dried. Cultivar and chemotype change thymol levels and thus strength considerably. Species, chemotype and drying decide quality more than district. Leaves grown in dry conditions are discussed as concentrating aroma."
+  },
+  "herb-tulsi": {
+   "chemistry": "Eugenol and other volatiles shape the aroma, composition varying by strain. There is no caffeine. Traditional use does not justify efficacy claims, and anyone pregnant or taking anticoagulants should seek professional advice before strong intake. Concentrated extracts differ from leaf tea. Eugenol also centres clove aroma, so the two materials smell overlapping.",
+   "history": "Tulsi, or holy basil (Ocimum tenuiflorum, syn. O. sanctum), carries religious and household significance in India, grown at homes and temples over a long continuity. It is long discussed in Ayurvedic texts, but its place in traditional medicine and its spread as a modern drink should be read separately. Brewing the dried leaf extends that history into a beverage. Growing at homes and temples has also affected plant conservation and seed sharing.",
+   "sensory": "The liquor is pale yellow-brown, with clove- and pepper-like pungency, mild sweetness and warm green notes. It is deeper and drier than sweet basil; long steeping raises bitterness. Musty smells and blackened leaves signal poor storage. Honey rounds pungency and leaves warm green aroma.",
+   "story": "Hindu tradition speaks of tulsi as a sacred plant, showing how it entered faith and daily life together. Tradition is best read as evidence of cultural standing rather than factual record. A cup of tulsi tea carries that culture into a drink. Sacred standing also shapes attitudes to growing and harvest.",
+   "terroir": "It is grown across warm India, in strains differing in leaf colour and aroma. Leaves picked before flowering and shade-dried keep scent best. It shares a genus with sweet basil but smells different, so botanical names matter. Strain, timing and drying decide quality more than district. Strains differing in leaf colour differ in aroma composition and need label distinction."
+  },
+  "herb-wintermelon": {
+   "chemistry": "Water and sugars from the flesh, with caramelisation and Maillard products from simmering, form the background of aroma and colour. There is no caffeine, but sugar is a main ingredient, so caffeine-free does not mean low-sugar. Anyone moderating sugar should check brick weight and dilution. Caramelisation is thermal decomposition of sugar itself, distinct from Maillard reaction.",
+   "history": "Winter melon tea is a Taiwanese old-fashioned drink, typically made by dissolving a brick of winter melon simmered down with sugar. It is cited with sugarcane juice and herbal tea among Taiwan's guzaowei (old-time flavour) drinks. Stories of old Tainan winter-melon factories accompany it, but a firm's history and the drink's history should be read separately. No tea leaf is involved; it is a sugared drink. Brick form eases measuring and storage, supporting shop and household drinks alike.",
+   "sensory": "The liquor is light brown, centred on caramel-like sweet aroma and mellow sweetness. Served cold the sweetness tightens; warm, the simmered aroma shows more clearly. Over-simmering brings burnt notes, under-simmering leaves a green melon taste. A brick that has absorbed moisture turns sticky and dull, a defect signal. Ice tightens sweetness but also fades simmered aroma.",
+   "story": "Winter melon tea is said to have grown from summer drink culture before refrigeration. Dissolving a brick to share overlaps with Taiwan's memory of old-time flavour. A cup shows a vegetable become a drink through sugar and time. Old-time flavour memory recalls shop scenes with the taste.",
+   "terroir": "Winter melon (Benincasa hispida) is a large cucurbit of warm climates, its flesh mild and watery. Quality depends less on where the melon grew than on simmering time, sugar ratio and degree of caramelisation. Setting the syrup into bricks connects to pre-refrigeration storage. Labels should be checked for additives beyond melon and sugar. High flesh moisture means most simmering is driving off water."
+  },
+  "herb-anise": {
+   "chemistry": "Anethole centres the aroma, which is why star anise smells similar. Other constituents differ, however, and the two must not be treated as one ingredient. There is no caffeine. People with Apiaceae allergy, and anyone pregnant, should seek advice before strong intake. Shared anethole is the chemical background to star-anise confusion.",
+   "history": "Anise (Pimpinella anisum) is the seed of an Apiaceae plant used in cooking and fragrance from the eastern Mediterranean to western Asia. In Egypt, anise drink called yansoon continues as an everyday beverage. Star anise is a different plant in the magnolia alliance; similar aroma chemistry does not make them the same ingredient. Yansoon's everyday standing shows a regional case of spice become drink.",
+   "sensory": "The liquor is pale gold, with liquorice-like sweet aroma spreading soft and warm. It is rounder than fennel, sweetness leading. Light crushing clarifies aroma; long steeping raises bitterness. Musty smells signal poor storage. Beside fennel, sweetness-impression differences can be compared.",
+   "story": "Anise was spoken of as a spice of the ancient Mediterranean, and Egypt's yansoon shows that use surviving in daily life. Confusion with star anise itself shows how similar chemistry tangles names. A cup of anise tea also teaches that distinction. Naming confusion shows scent similarity recognised before classification.",
+   "terroir": "It is grown in warm, sunny conditions, seeds harvested ripe and dried. Early picking weakens aroma; slow drying raises mould risk. Ripeness, drying and crushing decide scent more than district. Confusion with fennel, caraway and other family seeds is possible, so botanical names matter. Small seed size makes aroma strength vary greatly with grinding."
+  },
+  "herb-fennel": {
+   "chemistry": "Anethole centres the aroma, with fenchone and other volatiles shaping its profile. Estragole is also discussed, so concentrated oil and seed tea differ in intake and must be distinguished. There is no caffeine. People with Apiaceae allergy, and anyone pregnant, should seek advice before strong intake. Anethole is discussed as creating sweetness impression.",
+   "history": "Fennel (Foeniculum vulgare) is an Apiaceae plant used around the Mediterranean in cooking and fragrance, its Chinese name huixiang travelling into East Asia. Brewing the seed overlaps with European herbal-tea culture and India's custom of chewing seeds after meals. Bulb fennel grown as a vegetable and seed strains should be distinguished. The Chinese name huixiang shows this plant's path into East Asian materia medica and spice texts.",
+   "sensory": "The liquor is pale gold, with sweet anise- and liquorice-like aroma spreading softly. Lightly crushed seed smells clearer; whole seed gives a paler, cleaner cup. Long steeping raises bitterness and grassiness. Musty smells and insect-damaged seed signal poor storage. After meals, sweet aroma gives an impression of clearing the mouth.",
+   "story": "Fennel was spoken of in the ancient Mediterranean as food and herb, record and tradition travelling together. Chewing seeds after meals in India shows this aroma as a tool for refreshing the mouth. A cup of fennel tea carries spice history into a drink. Chewing seeds is the most direct way to meet this aroma.",
+   "terroir": "It grows well in strong sun and drained soil, with dry districts such as Egypt cited. Seeds are harvested brown-ripe and dried; early picking gives weak aroma, late picking heavy shedding. Ripeness, drying and crushing decide strength more than district. As an Apiaceae seed it can be confused with relatives. Green remaining in seed can signal unripe admixture."
+  },
+  "herb-lemonverbena": {
+   "chemistry": "Citral, a mixture of neral and geranial, centres the lemon aroma. Volatiles fade with heat and light in drying and storage. There is no caffeine. Concentrated oil relates to skin irritation and must be distinguished from leaf tea; in pregnancy, seek advice before strong intake. Citral is sensitive to light and oxygen and can change in storage.",
+   "history": "Lemon verbena (Aloysia citrodora) is a verbena-family plant from South America, carried to Europe in the eighteenth century and settled in France as verveine, an after-dinner tisane. Its origin-region uses and European herbal-tea spread should be read separately. The dried leaf keeps lemon scent comparatively well, hence its wide use. Verveine after dinner is one scene of French herbal-tea custom.",
+   "sensory": "The liquor is pale yellow-green, with strong lemon-drop citrus aroma first and mild sweetness behind. The taste is light, clear and low in astringency. Long steeping raises grassiness and bitterness. Nearly scentless leaves and musty smells signal old material. Chilled, lemon aroma sharpens and sweetness impression fades.",
+   "story": "Lemon verbena is told as a South American plant that passed through European gardens to become an after-dinner drink. French verveine is one scene of that spread. A cup carries the history of a herb that crossed continents. Its continental journey shows plant movement and garden culture history.",
+   "terroir": "Native to warm South America including Argentina, it is frost-sensitive and grown in mild regions. Leaves shade-dried keep aroma best. Timing, drying and storage age decide strength more than district. It is a different species from lemon balm and lemon myrtle, so botanical names matter. Frost sensitivity limits growing regions to mild climates."
+  },
+  "herb-marigold": {
+   "chemistry": "Golden colour comes from carotenoids such as lutein, and volatile composition varies by species. There is no caffeine. People with daisy-family allergy should take care, and anyone pregnant should seek advice before strong intake. Concentrated extracts differ from flower tea. Lutein is fat-soluble, so transfer into water infusion is limited.",
+   "history": "Species distinction is the core of this entry. Mexico's Day of the Dead flower, cempasúchil, is Tagetes (such as T. erecta), while European herbal calendula is Calendula officinalis — different plants. Products sold as marigold tea should be checked by botanical name, and the two use histories must not be merged. Cempasúchil cultural history and calendula herbal history are two plants on different continents.",
+   "sensory": "The liquor is golden, with honey-like floral sweetness and light fruit notes. Aroma differs by species; Tagetes tends stronger with green notes. Long steeping raises bitterness. Faded flowers and musty smells signal poor storage. In glass, golden liquor makes an impression before aroma.",
+   "story": "Cempasúchil is spoken of as the flower decorating altars and graves for Mexico's Day of the Dead, a flower become a marker of memory. That is Tagetes cultural history, distinct from calendula herbal tea. A cup of marigold tea prompts checking the species behind the name. Distinguishing memory-marker flower from herbal-tea flower is this entry's core.",
+   "terroir": "Tagetes comes from the Americas including Mexico and grows in warm climates; calendula is Mediterranean in background and grown in milder conditions. Flowers picked in full bloom and shade-dried keep their colour. Identification, timing and drying decide quality more than district, and ornamental flowers of unknown pesticide history are not food material. Petal-only and whole-flower products differ in liquor colour and aroma strength."
+  },
+  "herb-sage": {
+   "chemistry": "Thujone, camphor and 1,8-cineole shape the aroma. Thujone in excess can affect the nervous system, so strong, prolonged drinking should be avoided. There is no caffeine. Anyone pregnant or living with epilepsy or other neurological conditions should consult a professional, and concentrated oil must be distinguished from leaf tea. Thujone content varies by cultivar and season, so equal amounts differ in condition.",
+   "history": "Sage (Salvia officinalis) is a mint-family plant used around the Mediterranean in cooking and fragrance. In Türkiye, sage drink called adaçayı continues daily in small glasses, though whether each product is this species or another Salvia should be checked. Culinary history and drinking spread are best read separately. Adaçayı scenes show herbal drinks continuing beside black-tea culture.",
+   "sensory": "The liquor is pale yellow-brown, with earthy aroma, eucalyptus-like freshness and slight bitterness. The taste is dry and light-bodied; long steeping strengthens bitterness. Musty smells and blackened leaves signal poor storage. Its outline is softer and rounder than thyme. Honey and lemon sharpen freshness and round bitterness.",
+   "story": "The name sage is often explained from a Latin word for health, but etymology is not evidence of effect. Türkiye's adaçayı shows this leaf become a drink of hospitality. A cup of sage tea carries a culinary herb's move into the glass. Etymology explains name history, not cup properties.",
+   "terroir": "Strong sun and drained Mediterranean conditions concentrate leaf aroma. Silver-haired leaves are picked and shade-dried. Cultivars differ in strength, so species, cultivar and drying decide quality more than district. Salvia is a large genus, making botanical names important. Silver hairs are explained as adaptation to strong sun and dry conditions."
+  },
+  "herb-saffron": {
+   "chemistry": "Crocin gives the gold, picrocrocin the bitterness, safranal the aroma. There is no caffeine. Saffron is a small-quantity spice, however; excess intake is associated with toxicity, and high doses in pregnancy must be avoided. Even in tea, a few threads is the safe scale. Crocin is water-soluble and transfers readily to liquor colour.",
+   "history": "Saffron is the dried red stigma of Crocus sativus, long used in cooking and drinks in Iran and the Mediterranean world. Each flower yields only three stigmas, and harvest and separation remain largely hand work. Its high price by weight reflects that labour and low yield, and adulteration is a long-discussed problem. Adulteration is a long-standing quality-control task of precious-spice markets.",
+   "sensory": "A few threads turn the liquor golden, with honey- and hay-like aroma over slight bitterness. The scent spreads gently; excess brings a medicinal bitterness. Colour releasing too fast and too strong, or uneven thread shapes, can hint at dyeing or mixing. Musty smells signal poor storage. Steeping first in warm water to draw colour spreads it evenly in drinks.",
+   "story": "Saffron is spoken of as the emblem of precious spice, its story overlapping labour-intensive harvest. The gold of Persian rice and tea shows this ingredient carrying colour and aroma together. A cup carries the history of a material that changes a scene in tiny amounts. Changing a scene in tiny amounts made this material's fame.",
+   "terroir": "Iran is cited as the largest producer, with Mediterranean districts such as La Mancha in Spain also famous. Autumn flowers are picked in the morning and stigmas separated and dried. Stigma proportion, drying and foreign matter decide quality more than district; grade and origin labelling matter. Proportion of non-stigma flower parts is one grading criterion."
+  },
+  "herb-fenugreek": {
+   "chemistry": "Sotolon relates to the maple-like aroma; seeds contain mucilage polysaccharides and saponins. There is no caffeine. It may interact with glucose-lowering medication, high doses in pregnancy should be avoided, and legume allergy calls for care. Concentrated extracts differ from seed tea. Mucilage swells in water and heavies texture.",
+   "history": "Fenugreek (Trigonella foenum-graecum) is a legume seed: in India, methi as spice and leaf vegetable; in Egypt, helba as a seed drink. East Asian materia medica also discusses it as huluoba, but medicinal standing and beverage spread should be read separately. Methi leaf vegetable and seed spice show different uses of one plant.",
+   "sensory": "The liquor is yellow-brown; roasted seed gives maple-syrup-like sweet aroma, bitterness first and a nutty finish. Unroasted and boiled, it is more bitter and less aromatic. Long boiling thickens texture with mucilage. Musty smells and insect-damaged seed signal poor storage. Honey sharpens maple aroma and rounds bitterness.",
+   "story": "Fenugreek is told through two scenes: India's kitchen methi and Egypt's helba. One seed divided into spice and drink shows how uses differ by culture. A cup of fenugreek tea carries that fork. Two continents remember the same seed differently.",
+   "terroir": "India is cited as a major producer, grown in warm, dry conditions. Small hard seeds are harvested ripe and dried, and roasting degree decides aroma and bitterness. Ripeness, roasting and storage age govern quality more than district. As a legume, cross-reaction with peanut allergy is possible. Light roasting leaves bitterness, strong roasting burnt notes; balance is the material."
+  },
+  "herb-rose": {
+   "chemistry": "Geraniol, citronellol and phenethyl alcohol shape the aroma, fading with heat, light and oxygen in storage. Petal colour comes from anthocyanin pigments. There is no caffeine. People with pollen allergy should take care, and rose oil differs in intake from bud tea. Phenethyl alcohol is comparatively water-soluble and contributes to cup aroma.",
+   "history": "Rose bud tea is dried Rosa buds infused; Bulgaria's Kazanlak Valley of Roses and its Damask rose cultivation are cited worldwide. Kazanlak's fame, however, comes mainly from rose oil, and bud-tea origin and species must be checked separately. In China, rose growing around Pingyin and flower-tea culture have their own continuity. Rose-oil industry and bud-tea market are separate markets of part and processing.",
+   "sensory": "Liquor ranges pale pink to yellow-brown, rose aroma rising clear over mild sweetness and soft astringency. Buds slowly opening in water are part of the appreciation. Long steeping strengthens bitterness and astringency. Faded buds and musty smells signal poor storage. As it cools, rose aroma sharpens and astringency fades.",
+   "story": "The rose is spoken of as a symbol of love and beauty, and Kazanlak's landscape shows that symbol become industry. Symbolism does not guarantee cup quality, however. A cup of rose bud tea asks fame and material conditions to be read together. Reading symbolic fame with material conditions is this entry's core.",
+   "terroir": "Kazanlak is renowned for rose growing, and buds picked just before opening and dried keep aroma and colour. Species and cultivar change the scent, so a district name alone cannot assert quality. Drying and storage age decide strength. Confirm food-grown flowers. Bud size and firmness with drying state clue quality judgement."
+  },
+  "herb-butterflypea": {
+   "chemistry": "Blue comes from anthocyanin pigments called ternatins, whose colour changes with acidity. There is no caffeine. Its legume identity and differing national food regulations should be known, and anyone pregnant should seek advice before strong intake. Anthocyanin colour change is also used as acidity indicator property.",
+   "history": "Butterfly pea (Clitoria ternatea) is the flower of a legume vine used in Southeast Asia to colour drinks, desserts and rice blue. It continues widely as a drink in Thailand and elsewhere, spreading worldwide as a colour-changing beverage. Food-ingredient regulatory status can differ by country, so local labelling should be checked. Colour-changing drink spread introduced this flower through visual experience over flavour.",
+   "sensory": "The liquor is vivid blue, taste light with mild green notes and soft sweetness. Adding lemon or other acid shifts colour toward purple and pink. Colour, not flavour, is the point; long steeping strengthens grassiness. Faded flowers and musty smells signal poor storage. With sparkling water, freshness joins colour change.",
+   "story": "Butterfly pea is told through the scene of a colour-changing glass, which introduced the flower to world drink culture. Colour fun does not mean flavour depth, however. A cup shows pigment become a drink's protagonist. A case of drink culture where visual experience is protagonist.",
+   "terroir": "A vine of warm tropics, its blue flowers are picked and dried. Pigment content varies with cultivar, harvest timing and drying. Drying and storage age decide colour depth more than district. Confirm food-grown flowers. Whole dried and ground products differ in colour extraction speed."
+  },
+  "herb-dandelion": {
+   "chemistry": "Roots contain inulin and other polysaccharides and bitter compounds; Maillard products from roasting create the savoury aroma. There is no caffeine. People with daisy-family allergy should take care, and anyone taking diuretics or similar medication should seek advice before strong intake. Inulin is a water-soluble polysaccharide contributing to texture.",
+   "history": "Dandelion (Taraxacum species) has been eaten as leaf greens and used as a root substitute drink in Europe and East Asia. Roasted-root drinks are told as coffee substitutes, and in Korea it is enjoyed as tea alongside spring-greens culture. The genus is taxonomically complex, and products often do not clearly distinguish introduced and native species. Coffee-substitute stories also connect to scarcity-era substitution culture.",
+   "sensory": "Root tea is deep brown, centred on roasted aroma and bitter finish; leaf tea is lighter, grassy and bitter first. Strong roasting brings burnt notes, weak roasting leaves earthiness. Mouldy smells signal poor storage. Its bitterness is lighter in profile than chicory root. Milk rounds bitterness and leaves savouriness.",
+   "story": "Dandelion is said to have been too common to be honoured as tea. Blowing its seed heads and spring-greens memories made it a plant of daily life. A cup shows commonness become an ingredient's value. Commonness value must be read with gathering-environment checking.",
+   "terroir": "Common in sunny fields and roadsides, tea material must come from uncontaminated ground. Roots are dug when thick, washed, dried and roasted; young leaves are picked and dried. Gathering environment, plant part and roast decide quality more than district. Roadside plants should not be gathered for drinking. Root thickness governs evenness of roasting."
+  },
+  "herb-mogwa": {
+   "chemistry": "Ester volatiles relate to quince aroma; organic acids and tannins make acidity and astringency. There is no caffeine, but sugar or honey is a main ingredient of the preserve, so anyone moderating sugar should check quantity. Seeds are not normally eaten. Tannins are explained as binding proteins to create astringency.",
+   "history": "Quince (Chaenomeles sinensis) is known in East Asia for its strongly scented fruit; in Korea, thin slices preserved in honey or sugar are dissolved in hot water as a winter drink. Enjoying by aroma a fruit too hard and astringent to eat raw is the drink's core. The Chinese name mugua is also used for other plants, so botanical names matter. Preserving as cheong extends the season of a strongly scented fruit.",
+   "sensory": "The liquor is yellow, strong quince aroma first, sweet-tart taste and light astringency behind. High sugar covers aroma; low sugar sharpens acidity and astringency. Fermented smells or mould signal preserve storage failure. Its aroma is heavier and drier than yuja tea. As it cools, aroma sharpens and sweetness impression tightens.",
+   "story": "Quince is said to be a fruit enjoyed for scent rather than eating, remembered placed in rooms for fragrance. Storing that scent as preserve for winter is household wisdom for keeping a season. A cup carries the history of a fruit whose aroma is the protagonist. Memory of room fragrance continues into cup aroma.",
+   "terroir": "Grown across Korea, fruit is picked ripe in autumn. Aroma must have risen for a fragrant preserve; underripe fruit is strongly astringent. Ripeness, slicing, preserving time and sugar ratio decide quality more than district. Boiling dried quince and dissolving preserve give different profiles. Aroma rising and astringency falling may not coincide, so harvest judgement matters."
+  },
+  "herb-pine": {
+   "chemistry": "Alpha-pinene and other terpenes give the pine scent, fading with heat and light in storage. There is no caffeine. In pregnancy, strong intake should be avoided and professional advice sought; concentrated oil differs from needle tea. Terpenes are highly volatile and aroma diminishes during steeping.",
+   "history": "Pine needle tea is told as a Korean traditional substitute drink of dried pine shoots or needles. Pine needles have also steamed rice cakes and flavoured liquor, connecting to a culture of carrying mountain aroma into food. Pinus is a large genus, however, and confusion with unconfirmed conifer leaves can be dangerous; identification matters. Carrying pine scent into cakes and liquor stored aroma in food.",
+   "sensory": "The liquor is pale yellow-green, clear pine aroma, plain taste and slight bitterness at the end. Long steeping strengthens resin and bitterness. Musty smells and browned needles signal poor storage. Its aroma is mild and easily buried after strong food. As it cools, pine scent sharpens and plainness leads.",
+   "story": "The pine is spoken of in Korea as a symbol of integrity and longevity, and needle aroma is remembered as carrying that landscape into the cup. Symbolism does not guarantee material safety, so identification comes first. A cup carries a household history of storing mountain scent. Symbolic stories must be read with identification as premise.",
+   "terroir": "Spring shoots of Korean pines such as Pinus densiflora are cited. New shoots smell clear with little astringency; older needles are resinous and bitter. Species, picking season and drying decide quality more than district. Toxic conifers such as yew must never be confused, and food-processed material should be chosen. Shoot tenderness divides aroma clarity and bitterness balance."
+  },
+  "herb-geranium": {
+   "chemistry": "Citronellol, geraniol and other volatiles shape aroma, composition varying by strain. There is no caffeine. Concentrated oil must not be drunk, and anyone pregnant, breastfeeding or medicated should seek professional advice. Citronellol-to-geraniol ratio divides scent profile.",
+   "history": "Scented geranium is a South African Pelargonium carried to Europe to become a garden and kitchen herb. Leaves have lined cake tins and scented sugar and jam. Despite the name, it is a different genus from true Geranium, so botanical names matter. Scenting sugar stored leaf aroma as kitchen technique.",
+   "sensory": "The liquor is pale yellow-green, rose-like floral aroma layered with lemon and herbal freshness. Rubbing leaves sharpens scent; long steeping raises grassiness and bitterness. Musty smells and blackened leaves signal poor storage. It is lighter and more herbal than rose bud tea. A leaf with black tea layers rose scent, but this entry is the leaf drink itself.",
+   "story": "Scented geranium appears in gardeners' stories for the discovery of rose scent in a leaf. Carrying that scent into sugar and cake shows a kitchen herb at work. A cup also teaches the naming confusion. Learning the naming confusion is part of this material's record.",
+   "terroir": "It grows in warm, sunny conditions, in strains such as rose geranium with differing scents. Food-grown leaves shade-dried keep aroma best. Strain and drying decide scent profile more than district. Ornamental pot leaves of unknown pesticide history are not food material. Strains differ toward rose, lemon or mint, so labels need checking."
+  },
+  "herb-nurungji": {
+   "chemistry": "Savoury aroma comes from Maillard and caramelisation products as rice sugars and amino acids heat. There is no caffeine. Eating large amounts of blackened parts should be avoided, and anyone moderating carbohydrate should know it is a rice-based drink. Starch heat changes form the background of sweetness impression.",
+   "history": "Nurungji is rice scorched onto the pot bottom and dried; sungnyung, made by adding water and boiling, was the palate-clearing finish to Korean meals. The iron-pot habit continues into the electric rice-cooker age as nurungji products and drinks. No tea leaf is involved; it is a drink born from cooking rice. Sungnyung scenes are products of pot-rice cooking culture.",
+   "sensory": "The liquor is pale yellow-brown, centred on toasted-rice savouriness, mild sweetness and a clear light body. Longer boiling deepens colour and savouriness; much blackened rice brings bitterness forward. Musty smells signal poor storage. Its sweetness is softer and rounder than barley tea. As it cools, sweetness impression sharpens and savouriness remains.",
+   "story": "Sungnyung is remembered as water added to the pot at meal's end and shared, showing household wisdom that wastes no rice. Nurungji tea carries that scene into a product. A cup transmits the history of pot-rice culture. Wisdom wasting no rice continues in product form.",
+   "terroir": "Rice variety, degree of scorching and drying decide flavour more than district. Golden scorched parts smell savoury; blackened parts are bitter and burnt. Moisture makes it limp and raises mould risk. Labels should be checked for rice origin and additives. Wider scorched area means more savoury-aroma material."
+  },
+  "herb-angelica": {
+   "chemistry": "Coumarin-type compounds are discussed in angelica roots, composition varying by species. There is no caffeine. It should be avoided in pregnancy, and anyone taking anticoagulants should consult a professional. Photosensitivity is also discussed, and concentrated extracts differ from decoctions. Coumarin-type content varies by species and part.",
+   "history": "Species distinction is the core here. Korean cham-danggui is Angelica gigas, Chinese danggui A. sinensis, Japanese toki A. acutiloba — different plants under one name. It is discussed as an ingredient in formulas such as ssanghwa-tang and Sipjeon Daebotang, but medicinal standing and beverage spread should be read separately. Without species distinction, prescription history mixes records of different plants.",
+   "sensory": "The liquor is yellow-brown, sweet pungent herbal aroma with slight bitterness behind. Long decoction strengthens bitterness and heaviness. Mouldy smells and insect-damaged roots signal poor storage. Aroma differs by species, so labels should be checked. Honey rounds herbal aroma but can mask bitter balance.",
+   "story": "The name danggui is said to carry the meaning of duly returning. That is a naming tradition, to be read apart from evidence of effect. A cup shows a prescription ingredient moved into household decoction. Naming tradition is best read as cultural interpretation.",
+   "terroir": "Angelica gigas is grown in Korean mountain districts, roots dug in autumn, washed and dried. Root thickness, drying and storage age decide aroma and taste. Identification and processing labels matter more than district. As an Apiaceae root it can be confused with relatives. Root aroma strength varies with drying and storage age."
+  },
+  "herb-camellia": {
+   "chemistry": "Red petal colour comes from anthocyanin pigments, and flavonoids are discussed. There is no caffeine. Seed and oil uses are separate from flower tea, and ornamental flowers of unknown pesticide history must not be consumed. Anthocyanin colour can vary with acidity.",
+   "history": "Camellia flower tea is dried Camellia japonica blossom infused, with stories of flower use in food and drink in Jeju and Korea's south coast. It shares a genus with the tea plant (C. sinensis) but is a flower drink, not leaf tea. With many ornamental cultivars, confirming food-grown, food-processed flowers matters. Sharing a genus with tea plant creates naming confusion, but part and use differ.",
+   "sensory": "The liquor is clear pale pink, gentle floral aroma, mild sweetness and almost no astringency. Petals opening in a glass are part of the appreciation. Long steeping raises bitterness. Browned petals and musty smells signal poor storage. As it cools, floral aroma sharpens and sweetness impression remains.",
+   "story": "Camellia is spoken of as a winter-flower symbol, the whole bloom falling at the story's centre. Symbolism does not guarantee edibility. A cup carries a winter landscape into the glass. Winter-landscape symbolism must be read with edibility checking.",
+   "terroir": "It grows on warm coasts of southern Korea, Jeju, Japan and southern China, flowering winter to spring. Freshly opened flowers shade-dried keep their red. Thick petals dry slowly and fear moisture. Cultivar, drying and food sourcing decide quality more than district. Thick petals make moisture control during drying key to colour keeping."
+  },
+  "herb-cherryblossom": {
+   "chemistry": "Coumarin-type compounds are discussed in cherry blossom aroma, while leaves and seeds contain cyanogenic glycosides; plant parts must be distinguished. There is no caffeine, but salt pickling means anyone moderating sodium should check quantity. Follow food-product instructions. Coumarin scent comparatively survives pickling and drying.",
+   "history": "Cherry blossom tea is typically sakurayu: salt-pickled blossoms opened with hot water. In Japan, double-flowered yaezakura pickled in salt and plum vinegar continues as a celebratory drink, and food-processed blossom products also appear in Korea. Gathering roadside blossom is a different matter; food-processed product is the premise. Pickling preservation carried a brief bloom to celebrations year-round.",
+   "sensory": "The liquor is clear, petals opening pale pink, gentle floral aroma layered with light saltiness and tartness. The opening flower is part of the hospitality. Over-rinsing makes it bland; under-rinsing lets salt lead. Browned petals signal poor storage. Rinsing degree divides saltiness and floral aroma balance.",
+   "story": "Sakurayu is told as a drink conveying celebration through the opening flower. The scene overlaps wisdom storing cherry blossom's brief season by pickling. A cup recreates a spring scene in the glass. The opening flower scene itself stages celebration.",
+   "terroir": "Pickling in salt at full bloom, then drying, creates aroma, colour and keeping quality. Cultivar changes petal count and scent, so cultivar and pickling-drying state decide quality more than district. Salt content governs taste, so rinsing must be adjusted. Double blossoms have many petals and open richly."
+  },
+  "herb-cinnamon": {
+   "chemistry": "Cinnamaldehyde centres the aroma. There is no caffeine. Cassia types are high in coumarin, however, and excess long-term intake can burden the liver, so drinking large amounts at once should be avoided. Anyone pregnant or living with liver disease should consult a professional. Cinnamaldehyde is volatile and aroma changes during decoction.",
+   "history": "Species distinction is the core here. Cinnamon in Korean sujeonggwa and herbal drinks is mainly cassia (Cinnamomum cassia and relatives), while Ceylon cinnamon (C. verum), centred on Sri Lanka, is a different species. Long prized as a spice East and West, bark decoction carries that use into the cup. Sujeonggwa scenes show spice carrying festive-drink aroma.",
+   "sensory": "The liquor is red-brown, sweet pungent aroma with slight heat behind. Cassia is stronger and spicier; Ceylon is compared as softer and finer. Long decoction strengthens heat and bitterness. Musty smells signal poor storage. As it cools, sweetness impression sharpens and heat tightens.",
+   "story": "Cinnamon is spoken of as an emblem of precious spice, and Korean sujeonggwa shows that aroma become a festive drink. Species distinction prompts checking the material behind the name. A cup carries spice history into the glass. Species distinction builds a habit of checking material behind names.",
+   "terroir": "In warm regions including Vietnam and China, laurel-family bark is peeled and dried into curled sticks. Bark thickness, aroma and coumarin content vary greatly by species. Identification and processing decide quality more than district; labels should show cassia or Ceylon. Stick curl and thickness can also clue species judgement."
+  },
+  "herb-loquat": {
+   "chemistry": "Triterpenes such as ursolic acid are discussed in loquat leaf. There is no caffeine. Seeds and young leaves, however, are discussed for cyanogenic glycosides; parts must be distinguished, and anyone pregnant should consult a professional. Concentrated extracts differ from decoction. Triterpenes dissolve poorly in water, limiting transfer into decoction.",
+   "history": "Loquat leaf tea is dried Eriobotrya japonica leaf decocted, told in Japan as a household folk tea. Native to China, loquat is grown in Japan and southern Korea; fruit is an early-summer crop, leaves a tea material. Folk use and efficacy claims should be read separately. Folk household-tea stories are best read as home-storage culture records.",
+   "sensory": "The liquor is pale brown, plain clear taste with slight bitterness and green notes behind. Long decoction strengthens bitterness. Mouldy smells and blackened leaves signal poor storage. Its aroma is mild and easily buried after strong food. As it cools, bitterness sharpens and green notes fade.",
+   "story": "One loquat tree is said to serve two seasons with fruit and leaf. The story shows how a plant entered daily life. A cup carries a fruit tree leaf's drinking history. Two-season tree stories record plants in daily life.",
+   "terroir": "It grows in warm climates, and removing the down from thick leaf undersides before drying is key processing. Remaining down can irritate the throat, so processing decides quality. Leaf maturity, down removal and drying matter more than district. Choose food-processed leaves. Leaf thickness and down removal divide decoction texture."
+  },
+  "herb-magnolia": {
+   "chemistry": "Lignan-type compounds are discussed in magnolia buds and bark, composition varying by part and species. There is no caffeine. In pregnancy, strong intake should be avoided and professional advice sought; concentrated extracts differ from flower tea. Lignan composition varies by species and part and cannot be asserted.",
+   "history": "Magnolia flower tea is dried buds infused; in Korean medicine the buds are discussed as sini. Korean wild magnolias such as Magnolia sieboldii and cultivated M. denudata are different species, so labels should be checked. Medicinal standing and flower-tea spread are best read separately. Sini discussion records bud materia medica, a different layer from flower-tea spread.",
+   "sensory": "The liquor is clear pale yellow, pungent cool floral aroma with mild sweetness and light bitterness. Buds slowly opening in water are part of the appreciation. Long steeping strengthens bitterness. Browned buds and musty smells signal poor storage. As it cools, pungent aroma sharpens and bitterness tightens.",
+   "story": "Magnolia is often said to face north, spoken of as a symbol of early spring flowers. The story shows a plant become a season's marker. A cup carries spring's beginning into the glass. Spring-marker stories record seasonal sensibility.",
+   "terroir": "Early spring, flowers before leaves, is picking season; buds just before opening, shade-dried, keep colour and aroma. Petals are delicate and fear sun and moisture. Species, timing and drying decide quality more than district. Roadside ornamental flowers risk pollution and pesticides and are not food material. Bud down and firmness clue harvest-timing judgement."
+  },
+  "herb-acacia": {
+   "chemistry": "Floral aroma comes from volatiles sensitive to heat and light. There is no caffeine. Bark, seeds and other parts besides flowers, however, are discussed for toxic compounds, so only food-processed flower products should be used. Eating large amounts of raw flowers should also be avoided. Toxicity discussion of non-flower parts grounds part distinction.",
+   "history": "Name distinction is the core here. Korea's so-called acacia, akkasi-namu, is Robinia pseudoacacia from North America, a different plant from true Acacia. Its early-summer white flower clusters and role as acacia-honey nectar source are familiar, with habits of frying flowers or drinking them as tea told alongside. Acacia honey's name shows nectar-plant naming confusion as-is.",
+   "sensory": "The liquor is pale yellow, honey-like sweet floral aroma and plain clear taste at the centre. Long steeping strengthens grassiness. Browned flowers and musty smells signal poor storage. Its aroma is light and easily buried after strong food. As it cools, honey scent sharpens and grassiness fades.",
+   "story": "Acacia flower is remembered as early-summer mountain-path scent, familiar also through honey's name. The story must be read with the naming confusion. A cup shows an introduced tree become everyday landscape. Introduced-tree landscape must be read with name checking.",
+   "terroir": "Widely spread in Korean hills, white clustered flowers are gathered in early summer. Delicate flowers fear moisture and light, so shade drying and storage decide quality. Roadside flowers risk pollution and pesticides and are not food-processed material. Timing and drying matter more than district. Cluster flowering degree divides aroma strength and drying result."
+  },
+  "herb-edelweiss": {
+   "chemistry": "Flavonoids and other compounds are discussed in edelweiss, but they do not justify efficacy claims for a cup. There is no caffeine. People with daisy-family allergy should take care, and concentrated extracts differ from flower tea. Compound discussion does not lead to cup efficacy.",
+   "history": "Edelweiss (Leontopodium alpinum) is a daisy-family plant spoken of as a symbol of the Alps and European high mountains. Stories of alpine villages using it as tea material exist, but the spread of a traditional drink should not be exaggerated. Wild plants are protected in many regions, so cultivated flowers are the premise. Symbol spread and drink spread follow different diffusion paths.",
+   "sensory": "The liquor is pale yellow-green, plain clear taste with light floral and green notes. It is not a strongly flavoured material, so expectations should be modest. Long steeping raises bitterness. Musty smells signal poor storage. Honey layers sweetness behind plainness.",
+   "story": "Edelweiss appears in songs and emblems as a symbol of the Alps and Switzerland. Symbolism does not replace drinking history. A cup shows a symbolic flower become a product. Symbolic flower becoming product is itself a record subject.",
+   "terroir": "It grows in high-mountain rock crevices and meadows, white woolly flower heads its mark. Tea material must be cultivated dried flowers; wild-collected material must not be used. Cultivation and food labelling and drying matter more than district. Its daisy-family identity should also be known. Cultivation differing from alpine conditions can change flower form and aroma."
+  },
+  "herb-marjoram": {
+   "chemistry": "Terpinen-4-ol and other volatiles shape aroma, differing from oregano's carvacrol-centred profile. There is no caffeine. In pregnancy, strong intake should be avoided and professional advice sought; concentrated oil differs from leaf tea. Terpinen-4-ol-centred profile grounds distinction from oregano.",
+   "history": "Marjoram (Origanum majorana) is a mint-family plant from Mediterranean shores, discussed in ancient Greece and Rome for fragrance and herbs, and scenting sausages and soups in European cooking. It shares a genus with oregano (O. vulgare) but smells softer and must be distinguished. Brewing the leaf extends culinary use into a drink. European kitchen use shows herbs moving from food to drink.",
+   "sensory": "The liquor is pale yellow-brown, sweet warm herbal aroma layered with floral notes. Softer and less dry than oregano; long steeping raises bitterness. Musty smells and faded leaves signal poor storage. Its outline is rounder than thyme. As it cools, floral aroma sharpens and bitterness tightens.",
+   "story": "Marjoram is told as a fragrance material of the ancient world, European kitchens showing that use surviving daily. The softer-cousin comparison only explains scent difference. A cup carries a culinary herb's move into the glass. Softer-cousin comparison is language for scent comparison.",
+   "terroir": "Grown in warm, sunny conditions, leaves and sprigs picked before flowering and dried keep aroma best. Timing and drying decide quality more than district. Confusion with oregano is possible, so botanical names matter. Small leaves can lose aroma quickly in drying, so storage age matters."
+  },
+  "herb-osmanthus": {
+   "chemistry": "Ionone-type and other volatiles shape the aroma, fading with heat and light in storage. There is no caffeine. People with pollen allergy should take care, and concentrated fragrance differs from flower tea. Ionone compounds are discussed as creating fruit-aroma impressions.",
+   "history": "Osmanthus, or guihua, is the flower of Osmanthus fragrans, told in China alongside autumn and Mid-Autumn scenes. Unlike osmanthus oolong or black tea scented with the flower, this entry is the flower itself infused. It is also preserved in honey as guihua mi. Honey preservation stores a brief bloom's aroma.",
+   "sensory": "The liquor is pale gold, apricot- and peach-like sweet floral aroma first, taste clear and light. Water too hot or long steeping raises bitterness. Flowers float, so steeping covered holds aroma. Faded flowers and musty smells signal poor storage. As it cools, apricot aroma sharpens and sweetness impression remains.",
+   "story": "Guihua is transmitted with tales of a cassia tree in the moon, settled as a symbol of autumn scent. Tradition shows a plant become a season's marker. A cup carries an autumn landscape into the glass. Moon cassia tales are seasonal-symbol tradition.",
+   "terroir": "Native to southern China, flowers are gathered in autumn in Guilin in Guangxi, Zhejiang, Hunan and elsewhere; golden osmanthus also grows in southern Korea. Small flowers shade-dried or gently heated keep aroma. Timing and drying decide quality more than district. Ornamental tree flowers risk pesticides and are not food material. Deeper-coloured strains tend toward deeper liquor colour."
+  },
+  "herb-tamarind": {
+   "chemistry": "Tartaric and other organic acids give the tartness, with sugars also present. There is no caffeine. Strong acidity makes an empty stomach unwise for sensitive drinkers, and sweetened products require checking sugar quantity. Tartaric acid is an organic acid also discussed in grapes.",
+   "history": "Tamarind (Tamarindus indica) is a legume tree fruit from Africa, spread to India, Southeast Asia and Latin America. Used for culinary acidity and drinks, it connects to thirst-quenching culture in hot countries. Pulp from the pod dissolved in water is the typical form. Serving cooking and drinks together shows the fruit's migration range.",
+   "sensory": "The liquor is pale brown, tartness first and sweetness behind. Served cold acidity tightens; warm, fruit aroma shows clearly. Standing strengthens acidity. Mouldy smells signal poor storage. Ice tightens acidity and leaves fruit aroma.",
+   "story": "Tamarind is told as a fruit that crossed continents into many kitchens. Serving both drink and culinary acidity shows a material's wide uses. A cup carries a tropical fruit's migration history. Thirst-quenching scenes centre this fruit's memory.",
+   "terroir": "India is cited as a major producer, with cultivation in Thailand and Southeast Asia. Ripe brown pods yield pulp with seeds removed, dried or compressed. Ripeness, seed removal and added sugar decide taste more than district; labels should be checked for sugar. Pulp moisture and sugar ratio divide compressed-product texture."
+  },
+  "herb-celosia": {
+   "chemistry": "Red colour comes from betalain pigments, a different system from anthocyanins. There is no caffeine. Seed discussion in materia medica and flower tea are different parts; anyone pregnant or medicated should consult a professional. Betalains are water-soluble pigments contributing to liquor colour.",
+   "history": "Celosia (Celosia argentea group) is known for red flower heads like a rooster's comb, appearing in painting and daily culture as jigwanhwa. Seeds are discussed in materia medica as qingxiangzi, but flower-tea spread and medicinal standing should be read separately. Ornamental growing is common, so food sourcing matters. Auspicious-flower symbolism in painting records ornamental culture.",
+   "sensory": "The liquor is pale pink, aroma gentle, taste clear and plain. The flower's red does not extract strongly as-is. Long steeping strengthens grassiness. Faded flowers and musty smells signal poor storage. As it cools, pink liquor sharpens and taste remains plain.",
+   "story": "Celosia is told as an auspicious flower symbolising office and advancement in painting. That symbolism is cultural interpretation from its shape. A cup shows an ornamental flower moved into a drink. Ornamental flower drink-making must be read with food checking as premise.",
+   "terroir": "An amaranth-family annual thought native to tropical Asia and Africa, flowering summer to autumn in Korean gardens and fields. Heads picked in full bloom and shade-dried keep colour. Cultivar, drying and food growing decide quality more than district. Flower-head form varies by cultivar, so product forms vary."
+  },
+  "herb-freesia": {
+   "chemistry": "Evidence for freesia food safety is insufficient, and ornamental flowers may carry pesticides. Caffeine-free classification does not mean safe. Anyone pregnant, breastfeeding or pollen-allergic must not drink it. Insufficient safety evidence is itself core information.",
+   "history": "Freesia (Freesia hybrida and relatives) is a South African iris-family bulb plant, a spring flower settled in bouquet and fragrance culture for its sweet scent. It is not commonly drunk as tea; this entry is for encyclopaedic record. Unless sold labelled as food, it must not be used as a drink. Encyclopaedic record aims at distinction, not drinking method.",
+   "sensory": "Unless a food product, aroma and taste must not be sampled. Sweet fruity floral scent is an ornamental and fragrance indicator, not beverage quality. Sensory description here cannot replace safety guidance. Scent sweetness is not a beverage-quality indicator.",
+   "story": "The name freesia is said to come from Danish botanist Freese. In Korea it is remembered as a graduation and school-entrance season flower. This entry should be read as a record for distinction, not as a drink. Season-flower memory records ornamental culture.",
+   "terroir": "In Korea it is a representative spring flower met in florists from winter to spring, grown mainly for ornament. District or scent strength does not imply edibility. Flowers without confirmed food growing and pesticide labelling must not be judged as ingredients. Ornamental growing conditions differ from food growing conditions."
+  },
+  "herb-iris": {
+   "chemistry": "Toxic compounds are discussed in iris rhizomes and other parts, and raw consumption can cause gastrointestinal disturbance. Caffeine-free classification does not mean safe. Anyone pregnant, breastfeeding or medicated must not drink it. Toxicity discussion is this entry's core information.",
+   "history": "Iris is not a flower commonly drunk as tea; this entry is included for encyclopaedic record. The English name iris covers the whole genus and is explained from Iris, Greek goddess of the rainbow. It is a different flower from violet and must not be confused. Encyclopaedic record aims at distinction, not drinking method.",
+   "sensory": "Unless a product is food-processed and sold as such, its aroma and taste must not be sampled. Ornamental colour and scent are not beverage quality indicators. Sensory description here cannot replace safety guidance. Ornamental value is unrelated to beverage quality.",
+   "story": "The Korean name is said to come from buds resembling an inked brush. That explains naming only, not edibility. This entry should be read as a record for distinction, not as a drink. Naming stories must be separated from edibility judgement.",
+   "terroir": "Species flowering purple in May and June in damp grasslands of Korea, Japan, China and Siberia are cited. Iris is a large genus and edibility differs by species, so drinkable material must never be judged by district or appearance. In a large genus, appearance judgement is especially dangerous."
+  },
+  "herb-pansy": {
+   "chemistry": "Flower colour comes from anthocyanin and other pigments and can shift with acidity. There is no caffeine. People with pollen allergy should take care, and flowers without food labelling must not be eaten. Pigment acidity response can change cup colour.",
+   "history": "Pansy is a European garden hybrid of Viola species (Viola × wittrockiana and relatives), a representative edible flower. Its name overlaps with wild pansy (V. tricolor), so botanical names should be checked. Ornamental bedding plants and food-grown flowers must be distinguished. Edible-flower culture is a modern use moving garden hybrids into ingredients.",
+   "sensory": "Liquor ranges pale yellow to violet by flower colour, aroma gentle, taste clear and light. Long steeping dulls colour and raises grassiness. Faded flowers signal poor storage. Colour interest leads flavour here. Floating fresh flowers lets colour and form be enjoyed together.",
+   "story": "The name pansy is said to come from French pensée, thought. A face-like flower recalling a person is told alongside. A cup shows a garden hybrid become an edible flower. Thought naming stories come from face-like flower impressions.",
+   "terroir": "Flowering in cool seasons, food-grown flowers are picked and shade-dried or used fresh. Growing method, pesticide history and drying decide quality more than district. Roadside and bedding flowers risk contamination and must not be gathered for drinking. Flower colour combinations divide product visual value."
+  },
+  "herb-violet": {
+   "chemistry": "Violet colour comes from anthocyanin pigments and changes with acidity. There is no caffeine. Violet roots are discussed in relation to vomiting, so parts must be distinguished; people with pollen allergy should take care. Anthocyanin change is an acidity-indicator property.",
+   "history": "Species distinction is needed here. Sweet violet used in Europe for candied flowers and tea is Viola odorata, while Korean wild violets and plants discussed as Chinese zihua diding may be different species. Toulouse violet is cited, but botanical names on products are the accurate check. Candied-flower culture stored small blossoms in European fashion.",
+   "sensory": "The liquor is violet, gentle floral aroma and clear light taste at the centre. Lemon or other acid shifts colour toward pink. Water too hot or long steeping dulls colour and raises grassiness. Faded flowers signal poor storage. Colour change is clearest the moment acid is added.",
+   "story": "The Korean name is told from flowering when swallows return, and in Europe violets are spoken of as symbols of modesty and purity. Tradition shows a plant become a season's marker. A cup carries a small spring flower into the glass. Spring-marker stories transmit small-flower seasonal sensibility.",
+   "terroir": "Purple flowers bloom in early spring; picked and shade-dried, they keep colour. Identification, timing and drying decide quality more than district. Roadside flowers risk pollution and pesticides and are not food-grown material. Petal violet depth governs liquor depth."
   }
  },
 "zh-CN": {
@@ -7103,6 +7383,286 @@ window.TEAFaiReadingI18n = {
    "sensory": "优质红花茶干花瓣橙色均匀，清透柔和青草花香，无霉闷气。汤色淡黄至橙色，滋味以清淡甜味为中心，收尾干净。久泡青草气与苦味掩盖轻盈个性，宜控制时间。单饮滋味清淡，与他草拼配增添色彩作用突出。配重味食物存在感消失。与他草拼配橙色改变拼配印象，色彩原料角色突出。可观察汤色随花量由黄转橙。",
    "chemistry": "红花花瓣色泽源于红花素等色素成分，怕光怕氧，随干燥与贮藏褪色。含黄酮类，但含量随栽培与加工而异，不足以断言特定功效。糖与有机酸构成清淡甜味背景。因与茶树为不同植物，不含咖啡因。孕期人士与菊科植物过敏者饮用前宜咨询专业人士。红花素色素在水中释放缓慢，汤色深浅成为冲泡时间指标。红花黄色素水溶性，直接贡献汤色。",
    "story": "红花被讲述为制红色染料的花，与染布生活文化一同流传。亦有因色似藏红花被视为代用品的历史。这类传说与其说是事实记录，不如说是植物进入生活的资料。一杯红花茶，传递染料之花成为拼配色彩的历程。染料之花成为拼配色彩，是红花的现代位置。曾为红色染料原料是其另一面。"
+  },
+  "herb-cornflower": {
+   "chemistry": "蓝色源于称作原花青素复合体的花青素色素，颜色可随酸度变化。含黄酮类，但不足以断言特定功效。不含咖啡因。菊科过敏者须注意。原花青素复合体颜色随金属离子、酸度等条件变化。",
+   "history": "矢车菊（Centaurea cyanus）是曾常见于欧洲谷物田的一年生草本，除草剂普及后多地野生种群减少。在法国，bleuet 是阵亡者追思象征，与国花地位不同。在茶中，蓝色花瓣用作拼配的视觉标记，单独冲饮是较晚的用法。野生种群减少被论及为农耕方式变化指标，与栽培花普及是另一问题。",
+   "sensory": "单独冲泡汤色近淡黄绿，滋味以轻盈青草气、淡甜与微苦为主。花瓣的蓝色不会直接转入汤色，拼配中的蓝点与杯中颜色应加区分。久泡青草气与苦味增强；花瓣褪色、霉闷气是贮藏失败信号。拼配中蓝点造就视觉对比，不主导杯中香气。",
+   "story": "矢车菊由麦田蓝花转为追思象征与茶拼配的色彩标记。伯爵茶式拼配中的蓝瓣广为人知，但并非每款伯爵茶都含它。其故事显示风景之花成为商品标记的过程。bleuet 作追思象征，是花成为记忆标记的又一例。",
+   "terroir": "喜阳光充足、排水良好的土壤，花瓣须刚开花时采收并避光晾干才能留住蓝色。花青素色素怕热、光与潮，干燥迟缓则褪为灰色。采收时机与贮藏比产地更重要，须用可确认农药情况的食用栽培花。分离花瓣作色彩标记价值高，作风味原料存在感淡。"
+  },
+  "herb-elderflower": {
+   "chemistry": "香气与芳樟醇等挥发成分相关，亦含黄酮类。不含咖啡因。但未熟果、籽、叶与皮含氰苷，不可生食；花茶与果制品应加区分。花粉过敏者须注意。花果成分组成不同，果制品安全条件不可直接用于花茶。",
+   "history": "接骨木花是欧洲接骨木（Sambucus nigra）的晚春花，英国与北欧久以糖、柠檬制成糖浆作夏日饮品，干花冲饮与这种季节保存文化并行。果、叶、皮的用途史与花不同，各部位安全条件亦异，须加区分。制糖浆以糖保存短暂花期，含糖高于花茶。",
+   "sensory": "汤色淡金，麝香葡萄与荔枝般的甜花香清透展开。滋味轻盈圆润，久泡苦味与青草气上升。霉闷气或花色褐变是干燥失败信号。其果香较橙花鲜明，轮廓较椴树花清晰。加柠檬果香更清，但可能掩盖花香圆润肌理。",
+   "story": "欧洲传说中接骨木是守护家宅的树，花期被记作夏日之始。制糖浆的景象显示把短暂花期装瓶保存的生活智慧。传说宜读作植物进入生活的资料。守护家宅之树传说显示植物与居住空间的关系。",
+   "terroir": "生于潮湿土壤、林缘与路边，花期短而集中。刚开花时采收香气清透，褐变则香气浑浊。整簇采下抖净阴干。采收时机、干燥状态与食用级来源比产地更重要。小花脱落前采收可同护香气形态。"
+  },
+  "herb-linden": {
+   "chemistry": "花含黄酮、黏液质多糖及法呢醇等挥发香气成分。黏液质赋予汤体滑感，香气成分怕热怕光，贮藏中渐减。不含咖啡因。花粉过敏者须注意，浓缩提取物与花茶摄入量不同，应加区分。黏液质遇水溶胀，久泡质感在物理上变厚。",
+   "history": "椴树花是椴属（Tilia）花朵晾干冲泡的欧洲花草茶，在法国称 tilleul，成为晚间饮品。村庄广场与行道旁的椴树是共同体象征，采花晾干是家庭保存香草的一部分。饮用习俗与香料、药草史重叠，但应与特定功效说法区分。欧洲药典传统亦论及椴树花，但该地位不保证饮品功效。",
+   "sensory": "汤色淡金，蜜般甜花香与淡淡青草气柔和展开。滋味轻盈圆润、涩感少，久泡黏液质带来滑感并微增苦味。霉闷气或花色褐变是干燥贮藏失败的信号。其香较洋甘菊圆润，较橙花沉静。放凉后蜜香更清，黏液质滑感留于口中。",
+   "story": "欧洲传说中椴树是村庄守护木，树荫下聚会的故事与记录并传。一杯 tilleul 可视为共同体风景缩入家庭夜晚的形态。传说宜读作植物进入生活的资料。村庄椴树下聚会记忆显示此花是共同体风景的一部分。",
+   "terroir": "常用小叶椴（Tilia cordata）、大叶椴（T. platyphyllos）及其杂交种，商品多为连着翼状苞片的花。初夏刚开花时采收香气最清，迟采则落花散香。采收时机、阴干与防潮比产地更重要；此花招蜂，须确认食用级原料。连苞片形态较单花易鉴定，苞片比例影响香气强度。"
+  },
+  "herb-pandanus": {
+   "chemistry": "代表香气成分是2-乙酰基-1-吡咯啉，亦见于香米与爆米花的讨论。它易挥发，随干燥、贮藏与加热减少，叶绿素构成绿色背景。不含咖啡因。浓缩香精与叶茶摄入量不同，应加区分。2-乙酰基-1-吡咯啉被论及为低浓度即可感知的成分。",
+   "history": "班兰叶（Pandanus amaryllifolius）久用于东南亚厨房，为米饭、甜点与饮品添香增绿。在马来西亚、印度尼西亚与泰国，它与咖椰、糕点、班兰饭文化深连。干叶冲饮是食材用途向饮品的扩展，与真茶历史应加区分。班兰绿色亦作甜点色彩标记，是香色同被记起的原料。",
+   "sensory": "香气以香草、椰子与新煮米饭般的甜香为中心，汤色淡黄绿。滋味本身清淡微甜，香气是主角。久煮青草苦味上升，陈旧干叶几乎无香。霉气是贮藏失败信号。遇椰奶香气圆润，单独冲泡米饭香更清。",
+   "story": "班兰常被比作香草，但那只是香气印象，并非植物学亲缘。把叶打结放入饭锅的景象，显示它曾是厨房日常工具。一杯班兰饮，是该厨房文化移入杯中的例子。香草之喻仅是香气印象，两植物成分谱系不同。",
+   "terroir": "喜湿热热带气候，栽培种多不结实，以扦插繁殖。长叶可反复剪取、新叶续生，家庭栽培容易。鲜叶香气最浓，晾干后变淡，干燥程度与贮藏时间比产地更决定品质。打结煮叶可移香入馔又便于捞出。"
+  },
+  "herb-sipjeondaebotang": {
+   "chemistry": "人参皂苷、黄芪皂苷与多糖、甘草酸、肉桂醛等成分共同溶出。此方不含咖啡因，但甘草酸过量长期摄入与血压升高、低钾相关，当归、川芎可能与抗凝药相互作用。孕期、高血压、肾病或服药者应先咨询专业人士。水溶性成分溶出比例随煎煮时间变化，处方剂量不可等同饮品浓度。",
+   "history": "十全大补汤源于宋代官修方书《太平惠民和剂局方》一系，由四君子汤（人参、白术、茯苓、甘草）与四物汤（熟地黄、芍药、川芎、当归）再加黄芪、肉桂共十味组成。在韩国，它既延续为临床处方，也以药材包与汤包形式成为家庭冬季饮品，处方史与饮品普及史应分开看。合方逻辑在气血两虚同治的辨证体系中解释，现代商品化把该体系移入日常饮品。",
+   "sensory": "汤色深褐，甘草甜味先至，其后人参、黄芪的微苦与肉桂暖香相随。熟地黄使汤体厚重、甜味加深，川芎、当归添辛香药气。久煎苦涩加重，药材受潮或陈旧则有霉闷气，是品质缺陷信号。加蜂蜜与甘草甜重叠可圆润药香，但可能掩盖原有苦味平衡。",
+   "story": "“十全”意为十味齐全，浓缩了气血双补的组方逻辑。在韩国，它是冬季家人共饮的汤，但熟悉并不等于人人适宜。十全大补汤与其说是茶，不如理解为承载处方历史的汤剂。冬季滋补记忆是季节习俗产物，不能替代个人体质与用药判断。",
+   "terroir": "它并非单一产地原料，而是根、根茎、树皮与菌核等不同部位与产地药材的集合。人参、黄芪以栽培年数与等级分，熟地黄看蒸晒加工，肉桂看皮厚与香气。种的鉴定、加工与贮藏比产地更决定品质与安全；韩国参当归与中国当归同名而异种，须核对原料标示。各药材产地加工不同，同名产品原料标示不同则滋味与安全条件亦异。"
+  },
+  "herb-rosehip": {
+   "chemistry": "玫瑰果以维生素C、类胡萝卜素与有机酸著称，但维生素C随加热与贮藏减少，杯中含量不可断言。红色源于类胡萝卜素与花青素色素。不含咖啡因。酸味强，胃弱者宜避空腹饮用。类胡萝卜素脂溶性，移入水泡的量有限。",
+   "history": "玫瑰果是玫瑰花谢后所结果实晒干的原料，欧洲久用于茶、汤与糖浆。二战期间英国进口水果短缺，曾组织生产玫瑰果糖浆作为维生素C来源；瑞典玫瑰果汤（nyponsoppa）至今仍是日常食物。它与玫瑰花瓣茶部位不同。战时糖浆生产被记录为野生果采集组织成全国运动的例子。",
+   "sensory": "汤色红橙，酸味在前，淡甜与干果香在后。果实坚硬须久泡，粗块则汤色较淡。霉气或果实发黑是贮藏失败信号。其酸味较洛神花圆润，汤体较轻。加蜂蜜酸味圆润，干果香向前。",
+   "story": "作为花后之果，玫瑰果被讲述为玫瑰的第二个季节。战时英国糖浆是此果被组织为应急食品的例子。一杯玫瑰果茶，传递观赏花背后食用果的历史。花后之果的转折显示玫瑰季节不止于花。",
+   "terroir": "多用犬蔷薇（Rosa canina）等野玫瑰果，智利被举为干玫瑰果大产地。果实红熟后采收，对半切开去籽去细毛后晒干。残毛可刺激喉咙与皮肤，加工状态重要。成熟度、去籽去毛与干燥比产地更决定品质。整果干品与粉碎品溶出速度汤色不同。"
+  },
+  "herb-spearmint": {
+   "chemistry": "香芹酮是香气核心，与富薄荷醇的胡椒薄荷肌理不同。挥发成分怕热怕光，干燥贮藏中减少。叶片本身不含咖啡因。浓缩精油与叶茶摄入量不同，反流者用薄荷类可能不适。香芹酮对映体比例被解释为区分香气印象。",
+   "history": "留兰香（Mentha spicata）由地中海沿岸传至世界各地厨房与庭园。今以口香糖、牙膏香气为人熟知，其根源在久用叶片冲饮入馔。摩洛哥以绿茶、鲜留兰香与糖制薄荷茶著名，但该饮含茶之咖啡因，须与单用留兰香叶区分。薄荷属杂交史使商品鉴定困难，显示学名重要性。",
+   "sensory": "汤色淡黄绿，甜润柔和的薄荷香无刺激展开。与胡椒薄荷强冷感不同，其清凉圆润、甜感在前。久泡青草气与苦味上升；叶褐变、霉闷气是贮藏失败信号。冰镇后清凉更清，甜感印象变淡。",
+   "story": "其名据传源于尖形花序。摩洛哥高冲薄荷茶的景象显示此叶成为待客之饮。一杯留兰香茶，传递今作日常香料之叶原有的厨房史。摩洛哥高冲被讲述为同造泡沫香气的技术。",
+   "terroir": "在潮湿土壤与半阴处以匍匐茎迅速蔓延。开花前采叶香气最清，阴干护色护香。薄荷属易杂交、鉴定不易，商品学名标示重要。采收时机与贮藏比产地更决定品质。匍匐蔓延使庭园常设界栽培。"
+  },
+  "herb-thyme": {
+   "chemistry": "百里香酚、香芹酚等酚类挥发成分是香气核心，比例随化学型而异。不含咖啡因。浓缩精油可刺激黏膜，须与叶茶区分；孕期宜避浓饮并咨询专业人士。百里香酚是酚类，浓缩时刺激性强。",
+   "history": "此处须区分两种植物。欧洲烹饪百里香是 Thymus vulgaris，韩国自生百里香是同属的 Thymus quinquecostatus。地中海百里香的烹饪香料史与韩国植物的命名故事是不同层面。商品学名可显示所指物种。百里香作香草束的烹饪史应与叶茶普及并读。",
+   "sensory": "汤色淡黄褐，辛暖草本香叠加淡淡清凉。滋味干爽，微苦在后，久泡苦味增强。霉闷气与叶色褪淡是贮藏失败信号。其香较马郁兰强而干。加蜂蜜辛味圆润，草本香久留。",
+   "story": "“百里香”据传意为香气远达百里。该传说关乎韩国物种之名，应与欧洲百里香烹饪史分开读。一杯百里香茶，显示同属两种植物同名交叠之处。百里传说宜读作香气强度的命名比喻。",
+   "terroir": "百里香在阳光强、排水好的地中海环境香气最浓，法国普罗旺斯常被提及。多在开花前剪枝叶晾干。品种与化学型改变百里香酚含量，强度差异大。物种、化学型与干燥比产地更决定品质。干燥环境生长的叶被论及香气浓缩。"
+  },
+  "herb-tulsi": {
+   "chemistry": "丁香酚等挥发成分塑造香气，组成随品系而异。不含咖啡因。传统使用不足以断言功效，孕期或服抗凝药者浓饮前宜咨询专业人士。浓缩提取物与叶茶须区分。丁香酚亦是丁香香气核心，两原料气味交叠。",
+   "history": "图尔西即圣罗勒（Ocimum tenuiflorum，异名 O. sanctum），在印度具宗教与生活意义，久植于家宅与寺庙。阿育吠陀文献久有论述，但其传统医学地位与现代饮品普及应分开读。干叶冲饮是该使用史向饮品的扩展。植于家宅寺庙的文化亦影响植物保存与种子分享。",
+   "sensory": "汤色淡黄褐，丁香与胡椒般辛香叠加淡甜与暖青草气。较甜罗勒深而干，久泡苦味上升。霉闷气与叶发黑是贮藏失败信号。加蜂蜜辛味圆润，暖青草香留存。",
+   "story": "印度教传说中图尔西是神圣植物，显示它同时进入信仰与日常。传说宜读作文化地位的资料而非事实记录。一杯图尔西茶，是该文化移入饮品的例子。神圣地位亦影响栽培采收态度。",
+   "terroir": "栽培于印度各地温暖气候，品系叶色香气各异。开花前采叶阴干最护香。与甜罗勒同属而香气不同，学名标示重要。品系、采收时机与干燥比产地更决定品质。叶色不同的品系香气组成亦异，标示须区分。"
+  },
+  "herb-wintermelon": {
+   "chemistry": "果肉水分与糖，以及熬煮产生的焦糖化、美拉德反应产物，构成香气与颜色背景。不含咖啡因，但糖是主成分之一，无咖啡因不等于低糖。控糖者须核对糖砖用量与稀释比例。焦糖化是糖本身热分解，与美拉德反应不同。",
+   "history": "冬瓜茶是台湾古早味饮品，典型做法是把冬瓜与糖熬成的糖砖冲水溶解。它与甘蔗汁、青草茶并列为台湾古早味饮品。台南老冬瓜工厂的故事常与之并传，但厂商沿革与饮品本身历史应分开看。此饮不含茶叶，是含糖饮品。砖形便于计量保存，支撑店铺与家庭饮品。",
+   "sensory": "汤色浅褐，以焦糖般甜香与醇和甜味为中心。冰饮甜味收紧，热饮熬香更鲜明。熬过头有焦味，不足则留冬瓜青气。糖砖受潮发黏、香气浑浊是缺陷信号。加冰甜味收紧，熬香亦变淡。",
+   "story": "冬瓜茶据传源于无冰箱时代消夏的饮品文化。溶解糖砖分享的景象与台湾古早味记忆重叠。一杯冬瓜茶，显示蔬菜经糖与时间成为饮品的例子。古早味记忆连同滋味唤起店铺景象。",
+   "terroir": "冬瓜（Benincasa hispida）是温暖气候的大型葫芦科蔬菜，果肉味淡多水。品质较少取决于产地，更多取决于熬煮时间、糖比例与焦糖化程度。凝固成砖与冷藏之前的保存智慧相连。须核对标示中冬瓜、糖以外的添加物。果肉含水高，熬煮大半是蒸发水分。"
+  },
+  "herb-anise": {
+   "chemistry": "茴香脑是香气核心，故与八角气味相近。但其他成分组成不同，不可视为同一原料。不含咖啡因。伞形科过敏者与孕期者浓饮前宜咨询专业人士。共享茴香脑是与八角混淆的化学背景。",
+   "history": "茴芹（Pimpinella anisum）是地中海东部至西亚用于烹饪香料的伞形科植物种子。埃及称 yansoon 的茴芹饮至今日常。八角是木兰类另一植物，香气成分相近并不等于同一原料，须区分。yansoon 的日常地位显示香料成为饮品的地域例子。",
+   "sensory": "汤色淡金，甘草般甜香柔和温暖展开。较茴香圆润，甜感在前。轻碾香气更清，久泡苦味上升。霉闷气是贮藏失败信号。与茴香并饮可比较甜感印象差异。",
+   "story": "茴芹被讲述为古代地中海香料，埃及 yansoon 显示该用途存于日常。与八角的混淆本身显示相近化学如何纠缠名称。一杯茴芹茶亦是学习此区分的原料。名称混淆显示香气相似先于分类被认识。",
+   "terroir": "栽培于温暖阳光充足环境，种子成熟后采收晾干。早采香淡，干燥迟缓霉变风险大。成熟度、干燥与碾碎程度比产地更决定香气。同科茴香、葛缕子易混，学名标示重要。种子细小，香气强度随碾碎程度差异大。"
+  },
+  "herb-fennel": {
+   "chemistry": "茴香脑是香气核心，葑酮等挥发成分塑造肌理。草蒿脑亦被论及，浓缩精油与籽茶摄入量不同，须区分。不含咖啡因。伞形科过敏者与孕期者浓饮前宜咨询专业人士。茴香脑被论及造就甜感印象。",
+   "history": "茴香（Foeniculum vulgare）是地中海沿岸用于烹饪香料的伞形科植物，汉名“茴香”传入东亚。种子冲饮与欧洲花草茶文化、印度餐后嚼籽习俗等不同使用史重叠。作蔬菜的球茎茴香与籽用品系须区分。汉名茴香显示此植物进入东亚本草香料文献的路径。",
+   "sensory": "汤色淡金，八角与甘草般甜香柔和展开。轻碾种子香气更清，整籽冲泡则淡而净。久泡苦味与青草气上升。霉闷气与虫蛀籽是贮藏失败信号。餐后饮用，甜香给清口印象。",
+   "story": "茴香在古代地中海世界被讲述为食物与药草，记录与传说并传。印度餐后嚼籽的景象显示此香曾是清口工具。一杯茴香茶，是香料史移入饮品的例子。嚼籽是遇见此香最直接的方式。",
+   "terroir": "喜强光与排水好的环境，埃及等干燥产地常被提及。种子褐熟后采收晾干，早采香淡，迟采落粒损失大。成熟度、干燥与碾碎程度比产地更决定强度。同科种子易混淆，须注意。种子残绿可提示未熟混入。"
+  },
+  "herb-lemonverbena": {
+   "chemistry": "柠檬醛（橙花醛与香叶醛混合）是柠檬香核心。挥发成分怕热怕光，干燥贮藏中减少。不含咖啡因。浓缩精油与皮肤刺激相关，须与叶茶区分；孕期浓饮前宜咨询专业人士。柠檬醛怕光氧，贮藏中香气可变。",
+   "history": "柠檬马鞭草（Aloysia citrodora）是源于南美洲的马鞭草科植物，18世纪传入欧洲，在法国以 verveine 成为餐后花草茶。原产地用途与欧洲花草茶普及应分开读。干叶较能保留柠檬香，故广泛用作原料。餐后 verveine 是法国花草茶习俗的一幕。",
+   "sensory": "汤色淡黄绿，柠檬糖般浓郁柑橘香在前，淡甜在后。滋味清淡明净、涩感少。久泡青草气与苦味上升。几乎无香的叶与霉闷气是陈旧原料信号。冰镇后柠檬香更清，甜感印象变淡。",
+   "story": "柠檬马鞭草被讲述为南美植物经欧洲庭园成为餐后饮品的旅程。法国 verveine 是该传播的一幕。一杯柠檬马鞭草茶，传递跨洲香草的历史。跨洲旅程显示植物迁徙与庭园文化史。",
+   "terroir": "原产阿根廷等南美洲温暖气候，怕寒，栽培于温和地区。采叶阴干最护香。时机、干燥与贮藏年限比产地更决定强度。它与柠檬香蜂草、柠檬香桃木异种，学名标示重要。怕寒性使栽培地区限于温和气候。"
+  },
+  "herb-marigold": {
+   "chemistry": "金黄色源于叶黄素等类胡萝卜素，挥发成分组成随物种而异。不含咖啡因。菊科过敏者须注意，孕期者浓饮前宜咨询专业人士。浓缩提取物与花茶须区分。叶黄素脂溶性，移入水泡的量有限。",
+   "history": "此条核心是物种区分。墨西哥亡灵节之花 cempasúchil 是万寿菊属（Tagetes，如 T. erecta），欧洲草本金盏花是 Calendula officinalis，是不同植物。市售“万寿菊茶”须以学名核对，两种使用史不可混读。cempasúchil 文化史与金盏花草本史是不同洲两植物的历史。",
+   "sensory": "汤色金黄，蜜样花香与淡淡果香展开。香气随物种而异，万寿菊属较强带青草气。久泡苦味上升。花色褪淡、霉闷气是贮藏失败信号。玻璃杯中金色汤先于香气形成印象。",
+   "story": "cempasúchil 被讲述为墨西哥亡灵节装饰祭坛墓地的花，是花成为记忆标记的例子。那是万寿菊属文化史，与金盏花草本茶不同。一杯万寿菊茶，促使人核对名称背后的物种。区分记忆标记之花与草本茶之花是此条核心。",
+   "terroir": "万寿菊属源于墨西哥等美洲，喜温暖气候；金盏花具地中海背景，栽培于温和气候。盛花期采收阴干才能留色。鉴定、时机与干燥比产地更决定品质，农药情况不明的观赏花非食用原料。单瓣与整花产品汤色香气强度不同。"
+  },
+  "herb-sage": {
+   "chemistry": "侧柏酮、樟脑与1,8-桉叶素塑造香气。侧柏酮过量可影响神经系统，应避浓饮久饮。不含咖啡因。孕期或癫痫等神经系统疾病者请咨询专业人士，浓缩精油须与叶茶区分。侧柏酮含量随品种季节而异，同量条件不同。",
+   "history": "鼠尾草（Salvia officinalis）是地中海沿岸用于烹饪香料的唇形科植物。土耳其称 adaçayı 的鼠尾草饮以小杯日常延续，但各产品是否为此种或同属他种须核对。烹饪史与饮用普及宜分开读。adaçayı 景象显示草本饮与红茶文化并行。",
+   "sensory": "汤色淡黄褐，土香、桉叶般清凉与微苦交叠。滋味干爽汤体轻，久泡苦味增强。霉闷气与叶发黑是贮藏失败信号。其轮廓较百里香柔和圆润。加蜂蜜柠檬清凉更清，苦味圆润。",
+   "story": "sage 之名常由拉丁语“健康”解释，但词源不是功效证据。土耳其 adaçayı 显示此叶成为待客之饮。一杯鼠尾草茶，传递烹饪香草移入杯中的历史。词源解释名称史，不保证杯中性质。",
+   "terroir": "强光、排水好的地中海环境使叶香浓缩。采银毛叶阴干。品种强度各异，物种、品种与干燥比产地更决定品质。鼠尾草属物种众多，学名标示重要。银毛被解释为对强光干燥环境的适应。"
+  },
+  "herb-saffron": {
+   "chemistry": "藏红花素呈金色，苦藏红花素呈苦味，藏红花醛呈香气。不含咖啡因。但它是少量使用的香料，过量摄入与毒性相关，孕期高剂量须避免。泡茶亦以数根为安全尺度。藏红花素水溶性，易移入汤色。",
+   "history": "藏红花是番红花（Crocus sativus）红色柱头晒干的香料，在伊朗与地中海世界久用于烹饪饮品。每朵花仅三根柱头，采收分离多为手工。按重量价格高源于劳动与低产，掺假是久被论及的问题。掺假是珍贵香料市场久存的品质管理课题。",
+   "sensory": "数根即可使汤色金黄，蜂蜜与干草般香气叠加微苦。香气柔和展开，过量则药味苦重。出色过快过浓或丝形不匀，可能提示染色掺混。霉闷气是贮藏失败信号。先温水泡出色再加入饮品，颜色均匀展开。",
+   "story": "藏红花被讲述为珍贵香料的象征，其故事与劳动密集采收重叠。波斯饭与茶的金色显示此原料兼任色香。一杯藏红花饮，传递微量改变景象的原料史。微量改变景象的性质造就此原料名声。",
+   "terroir": "伊朗被举为最大产地，西班牙拉曼恰等地中海产地亦著名。秋季清晨采花，分离柱头晾干。柱头比例、干燥与杂质比产地更决定品质，等级与原产地标示重要。非柱头花部比例是分级标准之一。"
+  },
+  "herb-fenugreek": {
+   "chemistry": "葫芦巴内酯与枫糖般香气相关，种子含黏液质多糖与皂苷。不含咖啡因。可能与降糖药相互作用，孕期高剂量须避免，豆科过敏者须注意。浓缩提取物与籽茶须区分。黏液质遇水溶胀使质感厚重。",
+   "history": "胡芦巴（Trigonella foenum-graecum）是豆科植物种子，在印度称 methi 作香料与叶菜，在埃及称 helba 作种子饮。东亚本草亦论及胡芦巴，但药材地位与饮品普及应分开读。methi 叶菜与籽香料显示同一植物不同用途。",
+   "sensory": "汤色黄褐，烘焙种子有枫糖浆般甜香，苦味在前，坚果余韵在后。未烘煮饮苦更重香更淡。久煮黏液质使质感厚重。霉闷气与虫蛀籽是贮藏失败信号。加蜂蜜枫香更清，苦味圆润。",
+   "story": "胡芦巴以印度厨房 methi 与埃及 helba 两景被讲述。同一一种子分作香料与饮品，显示用途随文化而异。一杯胡芦巴茶，传递该分岔。两洲以不同方式记起同一一种子。",
+   "terroir": "印度被举为大产地，栽培于温暖干燥环境。细小坚硬种子成熟后采收晾干，烘焙程度决定香气与苦味。成熟度、烘焙与贮藏年限比产地更决定品质。豆科植物与花生过敏可能交叉反应。轻烘留苦、重烘焦味，平衡是此原料关键。"
+  },
+  "herb-rose": {
+   "chemistry": "香叶醇、香茅醇、苯乙醇等挥发成分塑造香气，随热、光、氧在贮藏中减少。花瓣颜色源于花青素色素。不含咖啡因。花粉过敏者须注意，玫瑰油与花蕾茶摄入量不同。苯乙醇较易溶于水，贡献杯中香气。",
+   "history": "玫瑰花蕾茶是蔷薇属花蕾晾干冲饮，保加利亚卡赞勒克玫瑰谷的大马士革玫瑰栽培举世闻名。但卡赞勒克名声主要源于玫瑰油，花蕾茶产地与物种须另行核对。中国平阴等地玫瑰栽培与花茶文化自有延续。玫瑰油产业与花蕾茶市场是部位加工不同的独立市场。",
+   "sensory": "汤色由淡粉至黄褐，玫瑰香清透上升，淡甜与柔涩交叠。花蕾在水中缓缓绽开亦是欣赏的一部分。久泡苦涩增强。花蕾褪色、霉闷气是贮藏失败信号。放凉后玫瑰香更清，涩感变淡。",
+   "story": "玫瑰被讲述为爱与美的象征，卡赞勒克风景显示象征成为产业。但象征不保证杯中品质。一杯玫瑰花蕾茶，促使人同读花的名声与原料条件。同读象征名声与原料条件是此条核心。",
+   "terroir": "卡赞勒克以玫瑰栽培著名，花蕾须绽放前采收晾干才能留香留色。物种品种改变香气肌理，仅凭产地名不可断言品质。干燥与贮藏年限决定强度。须确认食用栽培花。花蕾大小硬度与干燥状态是品质判断线索。"
+  },
+  "herb-butterflypea": {
+   "chemistry": "蓝色源于称作 ternatins 的花青素色素，颜色随酸度变化。不含咖啡因。须知其豆科身份与各国食品监管差异，孕期者浓饮前宜咨询专业人士。花青素变色亦用作酸度指示性质。",
+   "history": "蝶豆（Clitoria ternatea）是豆科藤本植物的花，东南亚久用于为饮品、甜点、米饭染蓝。在泰国等地广作饮品，并以变色饮品传遍世界。但各国食品原料监管地位可能不同，须核对销售地标示。变色饮普及以视觉体验而非风味介绍此花。",
+   "sensory": "汤色鲜明蓝色，滋味清淡，淡淡青草气与柔甜。加柠檬等酸则色向紫、粉变化。色彩而非风味是主角，久泡青草气增强。花色褪淡、霉闷气是贮藏失败信号。遇气泡水，变色之外添清凉。",
+   "story": "蝶豆以变色杯的景象被讲述，该场面使此花进入世界饮品文化。但色彩趣味不等于风味深度。一杯蝶豆茶，显示色素成为饮品主角的例子。视觉体验为主角的饮品文化例子。",
+   "terroir": "温暖热带藤本，采蓝花晾干。色素含量随品种、采收时机与干燥而异。干燥与贮藏年限比产地更决定色泽深浅。须确认食用栽培花。整花干品与粉碎品出色速度不同。"
+  },
+  "herb-dandelion": {
+   "chemistry": "根含菊粉等多糖与苦味成分，烘焙美拉德产物造就醇香。不含咖啡因。菊科过敏者须注意，服利尿剂等药物者浓饮前宜咨询专业人士。菊粉是水溶性多糖，贡献质感。",
+   "history": "蒲公英（Taraxacum 属）在欧洲与东亚作叶菜食用、根作代用饮。烘焙根饮被讲述为咖啡代用品，在韩国亦与春野菜文化同作茶饮。但该属分类复杂，产品常未清楚区分外来种与本土种。咖啡代用故事亦与匮乏时代代用文化相连。",
+   "sensory": "根茶汤色深褐，以烘焙香与苦味余韵为中心；叶茶较轻，青草气与苦味在前。烘过头有焦味，不足留土气。霉气是贮藏失败信号。其苦味肌理较菊苣根轻。加牛奶苦味圆润，醇香留存。",
+   "story": "蒲公英据传因太常见而不被当作茶礼遇。吹绒球与春野菜记忆使它成为日常植物。一杯蒲公英茶，显示常见成为原料价值的例子。常见价值须与采集环境确认同读。",
+   "terroir": "常见于阳光充足的田野路边，茶原料须来自无污染地。根粗壮后挖取洗净晾干烘焙，嫩叶采收晾干。采集环境、部位与烘焙程度比产地更决定品质。勿采路边植物饮用。根粗细主导烘焙均匀程度。"
+  },
+  "herb-mogwa": {
+   "chemistry": "酯类挥发成分与木瓜香相关，有机酸与单宁造就酸涩。不含咖啡因，但糖或蜂蜜是糖渍主成分之一，控糖者须核对用量。种子通常不食。单宁被解释为与蛋白质结合造就涩感。",
+   "history": "木瓜（Chaenomeles sinensis）在东亚以香气浓郁的果实著称，韩国将其薄切以蜂蜜或糖腌成糖渍，热水冲开作冬季饮品。生食过硬过涩的果实以香享用，是此饮核心。中文“木瓜”亦用于其他植物，须以学名区分。腌渍保存延长浓香果实的季节。",
+   "sensory": "汤色黄色，浓郁木瓜香在前，酸甜与淡涩在后。糖比例高则甜盖香，低则酸涩鲜明。发酵气或霉变是糖渍保存失败信号。其香较柚子茶厚重干爽。放凉后香气更清，甜感印象收紧。",
+   "story": "木瓜据传是赏香而非食用的果实，置于室内闻香的景象被记起。把香气腌存至冬季，是保存季节的生活智慧。一杯木瓜茶，传递香气为主角的果实史。室内闻香记忆延续为杯中香气。",
+   "terroir": "栽培于韩国各地，秋季采收成熟果。香气上升后采收糖渍才香，未熟则涩重。成熟度、切片、腌制时间与糖比例比产地更决定品质。干木瓜煮饮与糖渍冲开肌理不同，须区分。香气上升与涩感下降时点可能错开，采收判断重要。"
+  },
+  "herb-pine": {
+   "chemistry": "α-蒎烯等萜类赋予松香，随热光在贮藏中减少。不含咖啡因。孕期宜避浓饮并咨询专业人士，浓缩精油与针叶茶须区分。萜类挥发性强，冲泡中香气减少。",
+   "history": "松叶茶被讲述为以松树新梢或针叶晾干冲泡的韩国传统代用茶。松叶亦用于蒸年糕、酿酒，与把山间香气移入食物的文化相连。但松属物种众多，与未经确认的针叶树叶混淆可能危险，鉴定重要。把松香移入年糕与酒，是把香气存入食物的方式。",
+   "sensory": "汤色淡黄绿，清透松香、清淡滋味与末尾微苦相随。久泡树脂气与苦味增强。霉闷气与针叶褐变是贮藏失败信号。香气清淡，易被浓烈食物掩盖。放凉后松香更清，清淡在前。",
+   "story": "松树在韩国被讲述为节操与长寿象征，松叶香被记作把该风景移入杯中。象征不保证原料安全，鉴定须在先。一杯松叶茶，传递保存山间香气的生活史。象征故事须与鉴定前提同读。",
+   "terroir": "韩国松树如赤松（Pinus densiflora）的春季新梢常被提及。新梢香清涩少，老叶树脂气与苦味强。物种、采收季节与干燥比产地更决定品质。绝不可与红豆杉等有毒针叶树混淆，须选食用加工原料。新梢嫩度区分香气清透与苦味平衡。"
+  },
+  "herb-geranium": {
+   "chemistry": "香茅醇、香叶醇等挥发成分塑造香气，组成随品系而异。不含咖啡因。浓缩精油不可饮用，孕期、哺乳或服药者请咨询专业人士。香茅醇与香叶醇比例区分香气肌理。",
+   "history": "香叶天竺葵是南非原产天竺葵属（Pelargonium）植物，传入欧洲成为庭园与厨房香草。叶曾垫蛋糕模、为糖与果酱添香。虽名天竺葵，与真正老鹳草属（Geranium）不同属，须以学名区分。为糖添香是保存叶香的厨房技术。",
+   "sensory": "汤色淡黄绿，玫瑰样花香叠加柠檬与草本清凉。揉叶香气更清，久泡青草气与苦味上升。霉闷气与叶发黑是贮藏失败信号。较玫瑰花蕾茶轻盈、草本感在前。叶配红茶叠加玫瑰香，但此条是叶本身饮品。",
+   "story": "香叶天竺葵常以叶中发现玫瑰香的故事出现在园艺讲述中。把香气移入糖与蛋糕，显示厨房香草的用途。一杯天竺葵茶亦让人学习名称混淆。学习名称混淆亦是此原料记录的一部分。",
+   "terroir": "生于温暖阳光充足环境，有玫瑰天竺葵等香气各异的品系。食用栽培叶阴干最护香。品系与干燥比产地更决定香气肌理。农药情况不明的观赏盆栽叶非食用原料。品系香气方向分玫瑰、柠檬、薄荷，须核对标示。"
+  },
+  "herb-nurungji": {
+   "chemistry": "醇香源于米中糖与氨基酸加热产生的美拉德、焦糖化产物。不含咖啡因。但应避大量食用发黑部分，控碳水者须知这是米制饮品。淀粉加热变化构成甜感印象背景。",
+   "history": "锅巴是粘在锅底的饭晒干而成，加水煮成的锅巴水（숭늉）是韩国餐食清口收尾的饮品。铁锅时代习惯延续至电饭煲时代，成为锅巴产品与饮品。不含茶叶，是源于煮饭方式的饮品。锅巴水景象是锅饭烹饪文化的产物。",
+   "sensory": "汤色淡黄褐，以烘米醇香、淡甜与清透轻盈汤体为中心。久煮色与醇香加深，焦黑多则苦味在前。霉闷气是贮藏失败信号。其甜感较麦茶柔和圆润。放凉后甜感印象更清，醇香留存。",
+   "story": "锅巴水被记作餐末向锅中加水分享的景象，显示不浪费剩饭的生活智慧。锅巴茶是该景象移入商品的形态。一杯锅巴饮，传递锅饭文化史。不浪费剩饭的智慧以商品形态延续。",
+   "terroir": "米种、焦香程度与干燥状态比产地更决定滋味。金黄焦香部分醇香，发黑部分苦焦。受潮则软塌霉变风险大。须核对产品大米原产地与添加物标示。焦香面积越大，醇香原料越多。"
+  },
+  "herb-angelica": {
+   "chemistry": "当归根中香豆素类成分被论及，组成随物种而异。不含咖啡因。孕期应避免，服抗凝药者请咨询专业人士。光敏反应亦被论及，浓缩提取物与煎饮须区分。香豆素类含量随物种部位而异。",
+   "history": "此条核心是物种区分。韩国参当归是 Angelica gigas，中国当归 A. sinensis，日本当归 A. acutiloba，同名之下是不同植物。它被论及为双和汤、十全大补汤等处方原料，但药材地位与饮品普及应分开读。不区分物种读处方史，会混杂不同植物记录。",
+   "sensory": "汤色黄褐，甜辛药草香与微苦在后。久煎苦味增强、香气厚重。霉气与虫蛀根是贮藏失败信号。香气随物种而异，须核对标示。加蜂蜜药草香圆润，但可能掩盖苦味平衡。",
+   "story": "“当归”之名据传含应当归来之意。那是命名传说，应与功效证据分开读。一杯当归饮，显示处方原料移入家庭煎饮的例子。命名传说宜读作文化解读。",
+   "terroir": "参当归栽培于韩国山间，秋季挖根洗净晾干。根粗细、干燥与贮藏年限决定香气滋味。鉴定与加工标示比产地重要。伞形科根易与同科混淆，须注意。根香强度随干燥贮藏年限而异。"
+  },
+  "herb-camellia": {
+   "chemistry": "花瓣红色源于花青素色素，黄酮类被论及。不含咖啡因。籽与油的用途与花茶不同，农药情况不明的观赏花不可食用。花青素颜色可随酸度变化。",
+   "history": "山茶花茶是山茶（Camellia japonica）花晾干冲饮，济州与韩国南海岸有花用于食物饮品的讲述。它与茶树（C. sinensis）同属，但为花饮而非叶茶。观赏品种众多，须确认食用栽培加工花。与茶树同属造就名称混淆，但部位用途不同。",
+   "sensory": "汤色清透淡粉，淡淡花香、微甜、几乎无涩。花瓣在玻璃杯中绽开亦是欣赏的一部分。久泡苦味上升。花瓣褐变、霉闷气是贮藏失败信号。放凉后花香更清，甜感印象留存。",
+   "story": "山茶被讲述为冬花象征，整朵坠落是故事中心。象征不保证可食。一杯山茶花茶，传递冬日风景移入杯中的例子。冬景象征须与可食确认同读。",
+   "terroir": "生于韩国南海岸、济州、日本与中国南部的温暖海岸，冬春开花。刚绽放时采收阴干才能留红。花瓣厚干燥慢怕潮。品种、干燥与食用来源比产地更决定品质。花瓣厚，干燥中防潮是留色关键。"
+  },
+  "herb-cherryblossom": {
+   "chemistry": "樱花香气中香豆素类成分被论及，叶与籽含氰苷，须区分部位。不含咖啡因，但盐渍使控钠者须核对用量。宜遵循食用加工品说明。香豆素香气在腌渍干燥中较能留存。",
+   "history": "樱花茶典型是盐渍樱花以热水冲开的樱汤。日本以盐与梅醋腌渍重瓣八重樱，作庆贺场合饮品延续至今，韩国亦有食用樱花加工品。采路边樱花是另一回事，食用加工品是前提。腌渍保存把短暂花期移至全年庆贺场合。",
+   "sensory": "汤色清透，花瓣淡粉绽开，淡淡花香叠加微咸与酸意。花开之姿本身是待客的一部分。洗过头则淡而无味，不足则咸味在前。花瓣褐变是贮藏失败信号。冲洗程度区分咸味与花香平衡。",
+   "story": "樱汤被讲述为以花开之姿传递庆贺的饮品。该景象与以腌渍保存樱花短暂季节的智慧重叠。一杯樱花茶，传递在杯中重现春景的例子。花开场面本身即庆贺演出。",
+   "terroir": "盛花期采收盐渍后晾干，造就香气、颜色与保存性。品种改变花瓣数与香气，品种与腌渍干燥状态比产地更决定品质。盐含量主导滋味，须调节冲洗程度。重瓣樱花瓣多，绽开丰盛。"
+  },
+  "herb-cinnamon": {
+   "chemistry": "肉桂醛是香气核心。不含咖啡因。但桂皮一系香豆素含量高，过量长期摄入可负担肝脏，应避一次多饮。孕期或肝病者请咨询专业人士。肉桂醛挥发性使煎煮中香气变化。",
+   "history": "此条核心是物种区分。韩国水正果与韩方饮所用肉桂多为桂皮（Cinnamomum cassia 等）一系，锡兰肉桂（C. verum）以斯里兰卡为中心，是不同物种。东西方久作珍贵香料，树皮煎饮是该用途移入杯中的形态。水正果景象显示香料承担节庆饮品香气。",
+   "sensory": "汤色红褐，甜辛香气与微辣在后。桂皮强而辣，锡兰肉桂被比作柔和细腻。久煎辣苦增强。霉闷气是贮藏失败信号。放凉后甜感印象更清，辣味收紧。",
+   "story": "肉桂被讲述为珍贵香料象征，韩国水正果景象显示该香成为节庆饮品。物种区分促使人核对名称背后的原料。一杯肉桂茶，传递香料史移入杯中的例子。物种区分养成核对名称背后原料的习惯。",
+   "terroir": "越南、中国等温暖地区剥樟科树皮晾干成卷曲棒。皮厚、香气与香豆素含量随物种差异大。鉴定与加工状态比产地更决定品质，标示应显示桂皮或锡兰肉桂。棒卷曲形态厚度亦可作物种判断线索。"
+  },
+  "herb-loquat": {
+   "chemistry": "枇杷叶中熊果酸等三萜类成分被论及。不含咖啡因。但籽与嫩叶等氰苷被论及，须区分部位，孕期者请咨询专业人士。浓缩提取物与煎饮须区分。三萜类难溶于水，移入煎饮的量有限。",
+   "history": "枇杷叶茶是枇杷（Eriobotrya japonica）叶晾干煎饮，日本有作民间常备茶的讲述。枇杷原产中国，栽培于日本与韩国南部，果为初夏水果，叶为茶原料。民间使用与功效主张应分开读。民间常备茶故事宜读作家庭保存文化记录。",
+   "sensory": "汤色浅褐，清淡明净滋味与微苦、青草气在后。久煎苦味增强。霉气与叶发黑是贮藏失败信号。香气清淡，易被浓烈食物掩盖。放凉后苦味更清，青草气变淡。",
+   "story": "一棵枇杷树据传以果与叶承担两个季节。该故事显示植物进入生活的方式。一杯枇杷叶茶，传递果树叶的饮用史。承担两季之树故事是生活植物记录。",
+   "terroir": "生于温暖气候，去除厚叶背面绒毛后晾干是关键加工。残毛可刺激喉咙，加工状态决定品质。叶成熟度、去毛与干燥比产地重要。须选食用加工叶。叶厚与去毛程度区分煎饮质感。"
+  },
+  "herb-magnolia": {
+   "chemistry": "木兰花蕾与皮中木脂素类成分被论及，组成随部位物种而异。不含咖啡因。孕期宜避浓饮并咨询专业人士，浓缩提取物与花茶须区分。木脂素组成随物种部位而异，不可断言。",
+   "history": "玉兰花茶是木兰科花蕾晾干冲饮，韩方以辛夷之名论及花蕾。韩国山野木兰如 Magnolia sieboldii 与栽培玉兰 M. denudata 异种，须核对标示。药材地位与花茶普及宜分开读。辛夷论述是花蕾药材记录，与花茶普及层面不同。",
+   "sensory": "汤色清透淡黄，辛凉花香叠加淡甜与轻苦。花蕾在水中缓缓绽开亦是欣赏的一部分。久泡苦味增强。花蕾褐变、霉闷气是贮藏失败信号。放凉后辛香更清，苦味收紧。",
+   "story": "玉兰常被讲述为朝北开花，是早春花象征。该故事显示植物成为季节标记。一杯玉兰花茶，传递春之始移入杯中的例子。春日标记故事是季节感官记录。",
+   "terroir": "叶前开花的早春是采收期，绽放前花蕾阴干才能留色留香。花瓣娇嫩怕晒怕潮。物种、时机与干燥比产地更决定品质。路边观赏木花有污染农药可能，非食用原料。花蕾绒毛硬度是采收时点判断线索。"
+  },
+  "herb-acacia": {
+   "chemistry": "花香源于怕热怕光的挥发成分。不含咖啡因。但刺槐皮、籽等花外部位毒性成分被论及，须只用食用加工花产品。亦应避大量生食鲜花。花外部位毒性论述是部位区分依据。",
+   "history": "此条核心是名称区分。韩国称“阿卡西亚”的刺槐是 Robinia pseudoacacia，源于北美，与真金合欢属（Acacia）是不同植物。初夏白色花簇香气与刺槐蜜蜜源为人熟知，炸花食用或泡茶习惯并传。刺槐蜜之名原样显示蜜源植物名称混淆。",
+   "sensory": "汤色淡黄，蜜样甜花香与清淡明净滋味为中心。久泡青草气增强。花褐变、霉闷气是贮藏失败信号。香气清淡，易被浓烈食物掩盖。放凉后蜜香更清，青草气变淡。",
+   "story": "刺槐花被记作初夏山路香气，亦以蜂蜜之名熟知。该故事须与名称混淆同读。一杯刺槐花茶，显示外来树成为日常风景的例子。外来树成风景须与名称核对同读。",
+   "terroir": "广布韩国山野，初夏采收成簇白花。花娇嫩怕潮怕光，阴干与贮藏决定品质。路边花有污染农药可能，非食用加工原料。时机与干燥比产地重要。花簇开放程度区分香气强度干燥结果。"
+  },
+  "herb-edelweiss": {
+   "chemistry": "雪绒花中黄酮等成分被论及，但不足以断言一杯功效。不含咖啡因。菊科过敏者须注意，浓缩提取物与花茶须区分。成分论述不通向杯中功效。",
+   "history": "雪绒花（Leontopodium alpinum）是菊科植物，被讲述为阿尔卑斯与欧洲高山的象征。高山村落用作茶原料的故事存在，但传统饮品普及范围不宜夸大。野生种多地受保护，栽培花是前提。象征传播与饮品传播路径不同。",
+   "sensory": "汤色淡黄绿，清淡明净滋味与淡淡花香青草气。并非风味浓烈的原料，期待宜适度。久泡苦味上升。霉闷气是贮藏失败信号。加蜂蜜清淡之后叠加甜味。",
+   "story": "雪绒花以阿尔卑斯与瑞士象征出现在歌曲纹章中。象征不替代饮用史。一杯雪绒花茶，显示象征之花成为商品的例子。象征之花成为商品过程本身是记录对象。",
+   "terroir": "生于高山岩隙与草甸，白色绒毛花序为特征。茶原料须为栽培干花，勿用野生采集品。栽培食用标示与干燥比产地重要。亦须知其菊科身份。栽培环境异于高山条件可改变花形香气。"
+  },
+  "herb-marjoram": {
+   "chemistry": "松油烯-4-醇等挥发成分塑造香气，与牛至以香芹酚为核心的组成不同。不含咖啡因。孕期宜避浓饮并咨询专业人士，浓缩精油与叶茶须区分。松油烯-4-醇为核心的组成是与牛至区分依据。",
+   "history": "马郁兰（Origanum majorana）是地中海沿岸唇形科植物，古希腊罗马论及为香料药草，欧洲烹饪中为香肠与汤添香。与牛至（O. vulgare）同属而香气柔和，须区分。叶冲饮是烹饪用途向饮品的扩展。欧洲厨房用途显示香草由食物移入饮品的路径。",
+   "sensory": "汤色淡黄褐，甜暖草本香叠加花香。较牛至柔和少干，久泡苦味上升。霉闷气与叶色褪淡是贮藏失败信号。轮廓较百里香圆润。放凉后花香更清，苦味收紧。",
+   "story": "马郁兰被讲述为古代世界的香料，欧洲厨房显示该用途存于日常。柔和亲戚之喻仅解释香气差异。一杯马郁兰茶，传递烹饪香草移入杯中的历史。柔和亲戚之喻是香气比较语言。",
+   "terroir": "栽培于温暖阳光充足环境，开花前采叶枝晾干最护香。时机与干燥比产地更决定品质。易与牛至混淆，学名标示重要。叶小干燥中香气损失快，贮藏年限重要。"
+  },
+  "herb-osmanthus": {
+   "chemistry": "紫罗兰酮类等挥发成分塑造香气，随热光在贮藏中减少。不含咖啡因。花粉过敏者须注意，浓缩香料与花茶须区分。紫罗兰酮类被论及造就果香印象。",
+   "history": "桂花是木樨（Osmanthus fragrans）的花，在中国与秋日、中秋景象并传。与以花窨香的桂花乌龙、桂花红茶不同，此条是花本身冲饮。亦作蜜渍桂花蜜。蜜渍保存短暂花期香气。",
+   "sensory": "汤色淡金，杏与桃般甜花香在前，滋味清透轻盈。水过烫或久泡苦味上升。花浮水面，加盖冲泡可留香。花色褪淡、霉闷气是贮藏失败信号。放凉后杏香更清，甜感印象留存。",
+   "story": "桂花与月宫桂树故事并传，成为秋香象征。传说显示植物成为季节标记。一杯桂花茶，传递秋景移入杯中的例子。月宫桂树故事是季节象征传说。",
+   "terroir": "原产中国南部，广西桂林、浙江、湖南等地秋季采花，韩国南部亦生金桂。小花阴干或微热干燥才能留香。时机与干燥比产地更决定品质。观赏木花有农药可能，非食用原料。花色深的品系汤色亦倾向深。"
+  },
+  "herb-tamarind": {
+   "chemistry": "酒石酸等有机酸赋予酸味，亦含糖。不含咖啡因。酸味强，胃弱者宜避空腹，加糖产品须核对糖量。酒石酸亦在葡萄中被论及。",
+   "history": "罗望子（Tamarindus indica）是源于非洲的豆科乔木果实，传至印度、东南亚与拉丁美洲。久用于烹饪酸味与饮品，与炎热国度解渴文化相连。荚中果肉冲水溶解是典型形态。兼任烹饪饮品显示果实迁徙范围。",
+   "sensory": "汤色浅褐，酸味在前甜味在后。冰饮酸味收紧，热饮果香鲜明。久置酸味增强。霉气是贮藏失败信号。加冰酸味收紧，果香留存。",
+   "story": "罗望子被讲述为跨洲进入各地厨房的果实。兼任饮品与烹饪酸味，显示原料用途之广。一杯罗望子饮，传递热带果实的迁徙史。解渴景象是此果记忆中心。",
+   "terroir": "印度被举为大产地，泰国等东南亚亦栽培。褐色荚成熟后取果肉去籽，晾干或压块。成熟度、去籽与加糖与否比产地更决定滋味，须核对加糖标示。果肉水分糖比例区分压块产品质感。"
+  },
+  "herb-celosia": {
+   "chemistry": "红色源于甜菜色素类色素，与花青素是不同体系。不含咖啡因。本草种子论述与花茶部位不同，孕期或服药者请咨询专业人士。甜菜色素水溶性，贡献汤色。",
+   "history": "鸡冠花（Celosia argentea 一系）以似鸡冠的红色花序著称，以鸡冠花之名出现在绘画与生活文化中。种子以青葙子之名在本草中被论及，但花茶普及与药材地位应分开读。观赏栽培多，食用来源重要。绘画中吉祥花象征是观赏文化记录。",
+   "sensory": "汤色淡粉，香气淡淡，滋味清透清淡。花的红色不会原样浓烈溶出。久泡青草气增强。花色褪淡、霉闷气是贮藏失败信号。放凉后粉色汤更清，滋味清淡留存。",
+   "story": "鸡冠花被讲述为绘画中象征官职晋升的吉祥花。该象征源于花形的文化解读。一杯鸡冠花茶，显示观赏花移入饮品的例子。观赏花饮品化须以食用确认作前提读。",
+   "terroir": "苋科一年生草本，被认为原产热带亚洲与非洲，韩国夏至秋在花坛田野开花。盛花期采收阴干才能留色。品种、干燥与食用栽培比产地更决定品质。花序形态随品种而异，产品形态多样。"
+  },
+  "herb-freesia": {
+   "chemistry": "香雪兰食用安全性证据不足，观赏花可能有农药。无咖啡因分类不等于安全。孕期、哺乳或花粉过敏者不可饮用。安全性证据不足本身是核心信息。",
+   "history": "香雪兰（Freesia hybrida 等）是南非原产鸢尾科球根植物，以甜香进入花束与香水文化，是春花。并非通常泡茶之花，此条为百科记录。除非标示食用销售，不可作饮品。百科记录目的是区分，非饮用方法。",
+   "sensory": "非食用产品不可品尝香气滋味。甜润果香花气是观赏香料指标，非饮品品质。此处感官说明不能替代安全指引。香气甜润不是饮品品质指标。",
+   "story": "香雪兰之名据传源于丹麦植物学家弗里泽。在韩国被记作毕业入学季之花。此条应读作区分记录，而非饮品。季节花记忆是观赏文化记录。",
+   "terroir": "在韩国是冬至春花店常见的代表春花，栽培以观赏为主。产地或香气强度不意味可食。未经确认食用栽培与农药标示的花，不可判断为原料。观赏栽培条件与食用栽培条件不同。"
+  },
+  "herb-iris": {
+   "chemistry": "鸢尾根茎等毒性成分被论及，生食可致胃肠不适。无咖啡因分类不等于安全。孕期、哺乳或服药者不可饮用。毒性论述是此条核心信息。",
+   "history": "鸢尾（Iris 属）并非通常泡茶饮用的花，此条为百科记录而收。英文 iris 涵盖全属，据释源于希腊神话彩虹女神伊里斯。与堇菜英文 violet 是不同花，勿混淆。百科记录目的是区分，非饮用方法。",
+   "sensory": "除非是食用加工销售产品，不可品尝其香气滋味。观赏色香不是饮品品质指标。此处感官说明不能替代安全指引。观赏价值与饮品品质无关。",
+   "story": "韩名据传源于花蕾似蘸墨之笔。那仅解释命名，不意味可食。此条应读作区分记录，而非饮品。名称故事须与可食判断分离。",
+   "terroir": "韩国、日本、中国、西伯利亚等东亚潮湿草地5至6月开紫花的物种被提及。鸢尾属物种众多，可食性随种而异，绝不可凭产地外观判断可饮原料。大属中外形判断尤其危险。"
+  },
+  "herb-pansy": {
+   "chemistry": "花色源于花青素等色素，可随酸度变化。不含咖啡因。花粉过敏者须注意，无食用标示的花不可食用。色素酸度反应可改变杯色。",
+   "history": "三色堇是欧洲堇菜属植物杂交的园艺种（Viola × wittrockiana 等），是代表性食用花。名称与野生三色堇（V. tricolor）重叠，须核对学名。观赏花坛种与食用栽培品须区分。食用花文化是园艺种移入食材的现代用途。",
+   "sensory": "汤色随花色由淡黄至紫色，香气淡淡，滋味清透轻盈。久泡色浑青草气上升。花色褪淡是贮藏失败信号。色彩趣味在风味之前。漂浮鲜花可同赏色彩形态。",
+   "story": "pansy 之名据传源于法语 pensée（思想）。似脸之花令人想起人的故事并传。一杯三色堇茶，显示园艺种成为食用花的例子。思想命名故事源于似脸花印象。",
+   "terroir": "凉季开花，食用栽培花采收阴干或鲜用。栽培方式、农药情况与干燥比产地更决定品质。路边花坛花有污染可能，不可采来饮用。花色组合区分产品视觉价值。"
+  },
+  "herb-violet": {
+   "chemistry": "紫色源于花青素色素，随酸度变化。不含咖啡因。堇菜类根与呕吐相关被论及，须区分部位；花粉过敏者须注意。花青素变色是酸度指示性质。",
+   "history": "此条须区分物种。欧洲作糖渍与茶用的香堇菜是 Viola odorata，韩国山野堇菜类与中国紫花地丁所论植物可能异种。法国图卢兹堇菜常被提及，但产品学名是准确核对。糖渍文化是保存小花的欧洲方式。",
+   "sensory": "汤色紫色，淡淡花香与清透轻盈滋味为中心。加柠檬等酸色向粉变化。水过烫或久泡色浑青草气上升。花色褪淡是贮藏失败信号。加酸瞬间变色最鲜明。",
+   "story": "韩名据传源于燕子归来时开花，欧洲堇菜被讲述为谦逊纯洁象征。传说显示植物成为季节标记。一杯堇菜茶，传递春日小花移入杯中的例子。春日标记故事传递小花季节感官。",
+   "terroir": "早春开紫花，采收阴干才能留色。鉴定、时机与干燥比产地更决定品质。路边花有污染农药可能，非食用栽培原料。花瓣紫色深浅主导汤色深浅。"
   }
  }
 };
