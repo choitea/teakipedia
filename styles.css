@@ -8182,11 +8182,17 @@ h3 {
   border-radius: 50%;
   background: #fff;
 }
-.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
-  width: calc(100% - 20px);
-  margin: 10px auto 0;
-  border-radius: 50%;
-  background: #fff;
+/* 모바일 그리드(사진 위·이름 아래)에서만 큰 원으로 키웁니다.
+   이 규칙이 넓은 화면에도 적용되면 사진 왼쪽 열 너비 기준으로
+   calc(100% - 20px)가 계산돼 너비만 눌리고 높이는 54px로 남아
+   세로 타원으로 찌그러져 보입니다 (2026-12-14 CHOI, 굴향사면). */
+@media (max-width: 899px) {
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
+    width: calc(100% - 20px);
+    margin: 10px auto 0;
+    border-radius: 50%;
+    background: #fff;
+  }
 }
 .tea-photo {
   background: #fff;
@@ -8312,4 +8318,22 @@ h3 {
 }
 .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
   min-height: 0;
+}
+
+/* 차 사진 찌그러짐 방지 (2026-12-14 CHOI): 모든 원형 사진은
+   정사각형 상자 안에서 비율 유지로만 표시합니다. 넓은 화면
+   그리드 카드 썸네일은 왼쪽 열의 54px 원으로 고정합니다. */
+.tea-thumb,
+.rel-thumb,
+.qr-photo,
+.today-circle {
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+}
+@media (min-width: 900px) {
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
+    width: 54px;
+    height: 54px;
+    margin: 0;
+  }
 }
