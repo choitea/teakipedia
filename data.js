@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 545종을 27개 언어로 수록
+   · 계열 9종 · 품종 547종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -27948,6 +27948,8 @@ window.TEAFaiData = (function () {
      시간 t- / 향 a- / 바디 b- / 방식 s- / 카페인 c- / 맛 k- / 배전 r- /
      페어링 p- / 우림 w- / 기분 m-  */
   var TRAITS = {
+    "black-malawi": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "black-java": "t-morning t-afternoon a-malt a-fruit b-medium k-crisp r-clean s-hot p-meal w-quick c-mid m-calm",
     /* 2026-12-10 thetea 대조 신규 41종 (m1+h1+h2) */
     "white-baijian": "t-afternoon a-floral a-grass b-light k-sweet k-crisp r-clean s-hot p-dessert w-quick c-low m-calm",
     "yellow-dayeqing": "t-afternoon a-herb b-medium k-sweet k-grain r-clean s-hot p-meal w-quick c-low m-calm m-cozy",
@@ -28315,6 +28317,8 @@ window.TEAFaiData = (function () {
      기존 카페인 특성 태그(c-none/c-low/c-mid/c-high)를 단계로 삼고, 말차·옥로·분말차처럼
      잎째 섭취하거나 농축해 마시는 차는 실제 섭취량에 맞게 단계를 조정했다. */
   var CAFFEINE = {
+    "black-malawi": ["high", 40, 70],
+    "black-java": ["high", 40, 70],
     "white-baijian": ["low", 15, 30],
     "yellow-dayeqing": ["low", 15, 30],
     "yellow-haimagong": ["low", 15, 30],
@@ -28866,6 +28870,244 @@ window.TEAFaiData = (function () {
   /* ── BEGIN generated: research ── */
   /* ── 신규 65종 (tea_fai_research/extra_teas.json) ── */
   var EXTRA_TEAS = [
+  {
+    "id": "black-malawi",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "馬",
+    "sub": "Malawi Black Tea",
+    "alias": [
+      "말라위",
+      "틸로",
+      "물란제",
+      "말라위 CTC",
+      "Malawi",
+      "Thyolo",
+      "Mulanje"
+    ],
+    "hz": "馬拉威紅茶",
+    "hs": "马拉维红茶",
+    "rom": "Malawi",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "말라위",
+      "en": "Malawi",
+      "zh-CN": "马拉维",
+      "zh-TW": "馬拉威"
+    },
+    "x": {
+      "ko": [
+        "위조 → CTC 분쇄 → 산화 → 건조 → 등급 분류. 잎을 잘게 부수는 CTC가 나라 생산의 대부분을 차지합니다.",
+        "말라위 차는 19세기 후반 블랜타이어 선교부의 시험 재배에서 시작됐고 1890년대 물란제 일대에서 상업 재배로 이어졌습니다. 지금도 생산은 틸로·물란제 두 지역에 거의 모여 있습니다."
+      ],
+      "en": [
+        "Withering → CTC crushing → oxidation → drying → sorting. CTC, which breaks the leaf into small particles, makes up most of the national crop.",
+        "Malawian tea began with experiments at the Blantyre Mission in the late nineteenth century and moved to commercial planting around Mulanje in the 1890s; production is still concentrated almost entirely in Thyolo and Mulanje."
+      ],
+      "zh-CN": [
+        "萎凋 → CTC 破碎 → 发酵 → 干燥 → 分级。把叶片切碎的 CTC 占全国产量的大部分。",
+        "马拉维的茶始于19世纪后期布兰太尔传教站的试种,1890年代在穆兰杰一带转入商业栽培;至今产量仍几乎集中在蒂约洛与穆兰杰两地。"
+      ],
+      "zh-TW": [
+        "萎凋 → CTC 破碎 → 發酵 → 乾燥 → 分級。把葉片切碎的 CTC 占全國產量的大部分。",
+        "馬拉威的茶始於19世紀後期布蘭太爾傳教站的試種,1890年代在穆蘭傑一帶轉入商業栽培;至今產量仍幾乎集中在蒂約洛與穆蘭傑兩地。"
+      ]
+    },
+    "ko": {
+      "name": "말라위 홍차",
+      "oneLine": "아프리카에서 가장 오래 이어진 상업 차 산업을 가진 나라의 홍차 — 틸로·물란제 언덕의 잎이 내는 진한 붉은 수색과 또렷한 힘으로 아침 블렌드의 뼈대를 이룹니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "1~2회",
+      "steepBasis": "95~100도에서 2~3분. 우유를 넣을 때는 4g으로 4분.",
+      "origin": "말라위 남부 틸로·물란제의 시레 고원. 블랜타이어 남동쪽 언덕의 차밭이 생산의 대부분을 차지하고, 북부 은카타베이에 작은 차밭이 하나 더 있습니다.",
+      "process": "위조 → CTC 분쇄(또는 정통 유념) → 산화 → 건조 → 등급 분류. 나라 생산의 대부분이 CTC 홍차이며, 틸로의 사템와 같은 농장이 소량의 정통 홍차·녹차·백차를 함께 만듭니다.",
+      "story": "말라위는 아프리카에서 가장 오래 이어진 상업 차 산업을 가진 나라입니다. 19세기 후반 블랜타이어 선교부에서 차나무를 시험 재배했고 1890년대에 물란제 일대에서 상업 재배가 시작됐습니다. 지금은 틸로·물란제에 약 1만 9,000ha의 차밭과 21개 가공 공장이 있고, 2021년 기후 위험 연구는 상업 농장이 생산의 약 93%, 1만 8,500여 소농이 나머지 7%를 맡는다고 봤습니다. 차협회 집계로 2024년 4,970만 kg을 생산해 2023년 4,330만 kg보다 늘었고, 같은 해 4,170만 kg을 수출했습니다. 물량은 대부분 림베 경매와 직거래로 나가 영국·남아프리카의 블렌드에 섞입니다.",
+      "flavor": "진한 적갈색 수색. 맥아와 구운 곡물, 옅은 나무 향, 혀를 조이는 떫음과 두툼한 바디. 우유를 넣어도 색과 힘이 남습니다.",
+      "pairing": "우유를 넣은 아침 홍차, 스콘과 토스트, 바나나 케이크, 매콤한 고기 요리와 잘 맞습니다. 떫음과 바디가 우유의 기름기와 빵의 단맛을 받쳐 주고 진한 수색이 음식과 어울립니다. 섬세한 꽃향 디저트는 진한 맛에 묻히니 피하세요.",
+      "brewTip": "95~100도에서 2~3분. 우유를 넣으려면 200ml에 4g으로 4분 진하게 우린 뒤 우유를 3분의 1쯤 넣습니다.",
+      "keep": "밀봉해 건조한 곳에. CTC는 잎이 잘아 향이 빨리 날아가므로 개봉 후 6개월 안에 마시고 습기와 냄새를 피하세요.",
+      "keywords": "말라위 홍차 틸로 물란제 CTC 림베 사템와 아프리카 홍차 블렌드"
+    },
+    "en": {
+      "name": "Malawi Black Tea",
+      "oneLine": "Black tea from Africa's oldest continuously operating commercial tea industry — the leaves of Thyolo and Mulanje give a deep red liquor and a brisk strength that forms the backbone of breakfast blends.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "1–2 infusions",
+      "steepBasis": "95–100 °C for 2–3 minutes; with milk use 4 g and 4 minutes.",
+      "origin": "The Shire Highlands of Thyolo and Mulanje in southern Malawi. The gardens south-east of Blantyre supply most of the crop, with one small estate in Nkhata Bay in the north.",
+      "process": "Withering → CTC crushing (or orthodox rolling) → oxidation → drying → sorting. CTC black tea is the bulk of the crop; estates such as Satemwa in Thyolo also make small lots of orthodox black, green and white tea.",
+      "story": "Malawi has Africa's oldest continuously operating commercial tea industry. Bushes were grown experimentally at the Blantyre Mission in the late nineteenth century, and commercial planting developed around Mulanje in the 1890s. Today about 19,000 hectares and 21 factories sit in Thyolo and Mulanje; a 2021 climate-risk study put estate production at about 93 per cent, with some 18,500 smallholders supplying the other 7 per cent. The Tea Association of Malawi recorded 49.7 million kg in 2024, up from 43.3 million kg in 2023, and 41.7 million kg of exports that year. Most lots go through the Limbe auction in Blantyre or direct contracts and end up blended in the UK and South Africa.",
+      "flavor": "A deep coppery red liquor. Malt and toasted grain, a little wood, a grip of astringency and a full body; it keeps its colour and strength with milk.",
+      "pairing": "Milky morning tea, scones and toast, banana cake and spicy meat dishes suit it. Its astringency and body stand up to milk fat and bread sweetness, and the deep colour carries through the cup. Delicate floral desserts are lost behind it.",
+      "brewTip": "95–100 °C for 2–3 minutes. For milk, brew 4 g to 200 ml for 4 minutes, then add about a third milk.",
+      "keep": "Sealed and dry. CTC leaf is broken and loses aroma quickly, so drink it within six months of opening and keep it away from moisture and smells.",
+      "keywords": "Malawi black tea Thyolo Mulanje CTC Limbe Satemwa African black tea blend"
+    },
+    "zh-CN": {
+      "name": "马拉维红茶",
+      "oneLine": "非洲历史最悠久的商业茶产业出产的红茶——蒂约洛与穆兰杰山地的叶片带来深红汤色和明亮力度,是早餐拼配茶的骨架。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "1~2泡",
+      "steepBasis": "95~100度泡2~3分钟;加奶时用4克泡4分钟。",
+      "origin": "马拉维南部蒂约洛(Thyolo)与穆兰杰(Mulanje)的希雷高地。布兰太尔东南方的茶园占全国产量的大部分,北部恩卡塔贝另有一处小茶园。",
+      "process": "萎凋 → CTC 破碎(或正统揉捻) → 发酵 → 干燥 → 分级。全国产量大部分是 CTC 红茶,蒂约洛的萨特姆瓦(Satemwa)等庄园也少量制作正统红茶、绿茶和白茶。",
+      "story": "马拉维拥有非洲延续最久的商业茶产业。19世纪后期布兰太尔传教站开始试种茶树,1890年代穆兰杰一带转入商业栽培。如今蒂约洛与穆兰杰约有1.9万公顷茶园和21座加工厂;2021年一项气候风险研究估计商业庄园约占产量的93%,约1.85万户小农占其余7%。马拉维茶叶协会统计,2024年产量4,970万公斤,高于2023年的4,330万公斤,同年出口4,170万公斤。大部分茶叶经布兰太尔的林贝(Limbe)拍卖或直接合同出口,进入英国和南非的拼配茶。",
+      "flavor": "深铜红色汤色。麦芽与烤谷物香,一点木质气息,涩感明显,茶体厚实;加奶后颜色与力度依然保留。",
+      "pairing": "加奶的早餐茶、司康与吐司、香蕉蛋糕、香辣肉类菜肴都合适。明显的涩感和厚实茶体能压住奶的油脂与面包的甜,深色汤也不被冲淡。细致的花香甜点会被它盖住。",
+      "brewTip": "95~100度泡2~3分钟。要加奶时,200毫升放4克泡4分钟,再倒入约三分之一的牛奶。",
+      "keep": "密封置于干燥处。CTC 叶片细碎,香气散得快,开封后六个月内喝完,避免受潮和串味。",
+      "keywords": "马拉维红茶 蒂约洛 穆兰杰 CTC 林贝 萨特姆瓦 非洲红茶 拼配"
+    },
+    "zh-TW": {
+      "name": "馬拉威紅茶",
+      "oneLine": "非洲歷史最悠久的商業茶產業所產紅茶——蒂約洛與穆蘭傑山地的葉片帶來深紅湯色與明亮力度,是早餐拼配茶的骨架。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "1~2泡",
+      "steepBasis": "95~100度泡2~3分鐘;加奶時用4公克泡4分鐘。",
+      "origin": "馬拉威南部蒂約洛(Thyolo)與穆蘭傑(Mulanje)的希雷高地。布蘭太爾東南方的茶園占全國產量的大部分,北部恩卡塔貝另有一處小茶園。",
+      "process": "萎凋 → CTC 破碎(或正統揉捻) → 發酵 → 乾燥 → 分級。全國產量大部分是 CTC 紅茶,蒂約洛的薩特姆瓦(Satemwa)等莊園也少量製作正統紅茶、綠茶與白茶。",
+      "story": "馬拉威擁有非洲延續最久的商業茶產業。19世紀後期布蘭太爾傳教站開始試種茶樹,1890年代穆蘭傑一帶轉入商業栽培。如今蒂約洛與穆蘭傑約有1.9萬公頃茶園與21座加工廠;2021年一項氣候風險研究估計商業莊園約占產量的93%,約1.85萬戶小農占其餘7%。馬拉威茶葉協會統計,2024年產量4,970萬公斤,高於2023年的4,330萬公斤,同年出口4,170萬公斤。大部分茶葉經布蘭太爾的林貝(Limbe)拍賣或直接合約出口,進入英國與南非的拼配茶。",
+      "flavor": "深銅紅色湯色。麥芽與烤穀物香,一點木質氣息,澀感明顯,茶體厚實;加奶後顏色與力度依然保留。",
+      "pairing": "加奶的早餐茶、司康與吐司、香蕉蛋糕、香辣肉類菜餚都合適。明顯的澀感與厚實茶體能撐住奶的油脂與麵包的甜,深色湯也不被沖淡。細緻的花香甜點會被它蓋住。",
+      "brewTip": "95~100度泡2~3分鐘。要加奶時,200毫升放4公克泡4分鐘,再倒入約三分之一的牛奶。",
+      "keep": "密封置於乾燥處。CTC 葉片細碎,香氣散得快,開封後六個月內喝完,避免受潮與串味。",
+      "keywords": "馬拉威紅茶 蒂約洛 穆蘭傑 CTC 林貝 薩特姆瓦 非洲紅茶 拼配"
+    },
+    "originCountryCode": "mw"
+  },
+  {
+    "id": "black-java",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "爪",
+    "sub": "Java Black Tea",
+    "alias": [
+      "자바",
+      "프리앙안",
+      "프리앙게르",
+      "인도네시아 홍차",
+      "Teh Java Preanger",
+      "Java Preanger"
+    ],
+    "hz": "爪哇紅茶",
+    "hs": "爪哇红茶",
+    "rom": "Teh Java Preanger",
+    "temp": 92,
+    "tempRange": "90~96℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      210,
+      240,
+      240
+    ],
+    "maxSteep": 3,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-fruit b-medium k-crisp r-clean s-hot p-meal w-quick c-mid m-calm",
+    "originCountry": {
+      "ko": "인도네시아",
+      "en": "Indonesia",
+      "zh-CN": "印度尼西亚",
+      "zh-TW": "印尼"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조 → 등급 분류. 인도네시아는 정통(오서독스) 홍차가 중심이고 CTC는 일부입니다.",
+        "자바 차는 1684년 일본에서 온 씨앗에서 시작해 1828년 상업 재배로 이어졌고, 1877년 스리랑카 아사미카 씨앗이 감붕에 심기며 지금의 차밭이 만들어졌습니다."
+      ],
+      "en": [
+        "Withering → rolling → oxidation → drying → sorting. Indonesia is orthodox-led, with CTC only a small share.",
+        "Java's tea began with Japanese seed in 1684 and commercial planting in 1828; Assamica seed from Ceylon, planted at Gambung in 1877, shaped the gardens that remain."
+      ],
+      "zh-CN": [
+        "萎凋 → 揉捻 → 发酵 → 干燥 → 分级。印尼以正统(orthodox)红茶为主,CTC 只占小部分。",
+        "爪哇茶从1684年的日本茶种开始,1828年转入商业栽培;1877年种在甘邦的锡兰阿萨姆变种,塑造了今天的茶园。"
+      ],
+      "zh-TW": [
+        "萎凋 → 揉捻 → 發酵 → 乾燥 → 分級。印尼以正統(orthodox)紅茶為主,CTC 只占小部分。",
+        "爪哇茶從1684年的日本茶種開始,1828年轉入商業栽培;1877年種在甘邦的錫蘭阿薩姆變種,塑造了今天的茶園。"
+      ]
+    },
+    "ko": {
+      "name": "자바 홍차",
+      "oneLine": "네덜란드가 처음 심은 자바 고원의 홍차 — 맑고 산뜻하며 살짝 미네랄이 도는 맛으로 오랫동안 세계의 블렌드 속에 조용히 섞여 온 차입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "92도에서 3분 30초, 2포 4분. 잎이 고우면 2분으로 줄입니다.",
+      "origin": "인도네시아 서자바 프리앙안 고원 — 감붕·판갈렝안·말라바르·치위데이·치안주르 일대, 해발 800~1,500m.",
+      "process": "위조 → 유념(또는 CTC) → 산화 → 건조 → 등급 분류. 인도네시아 생산의 약 72%가 정통(오서독스) 홍차입니다.",
+      "story": "차는 1684년 일본에서 온 씨앗이 바타비아에 심기며 처음 들어왔고, 1826년 보고르 식물원과 1827년 가루트 치수루판 시험원을 거쳐 1828년부터 자바에서 상업 재배가 시작됐습니다. 1830년 강제 재배(탄암 파크사)에 편입됐고 1835년 자바의 차가 암스테르담에 도착했습니다. 1877년 스리랑카에서 온 아사미카 씨앗을 케르크호벤이 감붕에 심으면서 지금의 차밭 구조가 만들어졌습니다. 2015년 12월 23일 'Teh Java Preanger'가 인도네시아 지리적 표시(IG.00.2015.000001)로 등록됐습니다. 2024년 인도네시아는 9만 7,539ha에서 11만 8,895t을 생산했고 서자바가 67.5%를 차지했으며, 정통 홍차가 71.9%, 녹차 21.5%, CTC 6.6%였습니다.",
+      "flavor": "맑은 적갈색 수색. 맥아와 마른 과일, 살짝 미네랄 같은 결, 부드러운 떫음. 진하게 우려도 거칠지 않습니다.",
+      "pairing": "버터 바른 토스트, 스콘, 담백한 닭 요리, 사과 타르트와 잘 맞습니다. 맑은 맥아 향과 가벼운 떫음이 빵과 과일의 단맛을 정리해 주고 우유를 넣어도 향이 남습니다. 진한 초콜릿 디저트에는 힘이 모자랄 수 있습니다.",
+      "brewTip": "92도 안팎에서 3~4분. 고운 등급이면 2분으로 줄이고, 우유를 넣을 때는 95도에서 진하게.",
+      "keep": "밀봉해 서늘하고 건조한 곳에. 정통 잎차는 개봉 후 6개월~1년 안에 향이 살아 있을 때 마시는 것이 좋습니다.",
+      "keywords": "자바 홍차 인도네시아 프리앙안 프리앙게르 감붕 서자바 정통 홍차"
+    },
+    "en": {
+      "name": "Java Black Tea",
+      "oneLine": "The black tea of Java's highlands, first planted under the Dutch — clean, brisk and faintly mineral, long blended quietly into cups around the world.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "92 °C for 3½ minutes, then 4. Reduce to 2 minutes for fine grades.",
+      "origin": "The Priangan highlands of West Java — Gambung, Pangalengan, Malabar, Ciwidey and Cianjur, at 800–1,500 m.",
+      "process": "Withering → rolling (or CTC) → oxidation → drying → sorting. About 72 per cent of Indonesia's output is orthodox black tea.",
+      "story": "Tea first reached Batavia as Japanese seed in 1684, passed through the Bogor Botanical Gardens in 1826 and the Cisurupan trial garden at Garut in 1827, and commercial planting on Java began in 1828. It was folded into the Dutch forced-cultivation system from 1830, and Java tea reached Amsterdam in 1835. The modern garden structure took shape in 1877, when R. E. Kerkhoven planted Assamica seed from Ceylon at Gambung. On 23 December 2015 'Teh Java Preanger' was registered as an Indonesian geographical indication (IG.00.2015.000001). In 2024 Indonesia grew 118,895 tonnes on 97,539 hectares, 67.5 per cent of it in West Java; orthodox black tea was 71.9 per cent of output, green tea 21.5 per cent and CTC 6.6 per cent.",
+      "flavor": "A clear reddish-brown liquor. Malt and dried fruit, a faint mineral edge and a soft astringency; it stays clean even when brewed strong.",
+      "pairing": "Buttered toast, scones, simply cooked chicken and apple tart suit it. Its clear malt and light astringency cut through bread and fruit sweetness and survive a splash of milk; heavy chocolate desserts can overwhelm it.",
+      "brewTip": "Around 92 °C for 3–4 minutes; two minutes for fine grades, and brew stronger at 95 °C when adding milk.",
+      "keep": "Sealed, cool and dry. Orthodox leaf is best within six months to a year of opening, while the aroma is still alive.",
+      "keywords": "Java black tea Indonesia Priangan Preanger Gambung West Java orthodox black tea"
+    },
+    "zh-CN": {
+      "name": "爪哇红茶",
+      "oneLine": "荷兰人最早种下的爪哇高地红茶——清亮爽利,带一点矿物感,长久以来安静地混在世界各地的拼配茶里。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "92度泡3分30秒,第二泡4分钟。细嫩等级减到2分钟。",
+      "origin": "印度尼西亚西爪哇普里昂安高地——甘邦、庞加连安、马拉巴尔、奇维代与展玉一带,海拔800~1500米。",
+      "process": "萎凋 → 揉捻(或 CTC) → 发酵 → 干燥 → 分级。印度尼西亚产量约72%是正统红茶。",
+      "story": "1684年日本人带来的茶种在巴达维亚种下,茶由此进入印尼;1826年茂物植物园、1827年加鲁特奇苏鲁潘试验园之后,1828年起爪哇开始商业栽培。1830年被纳入荷兰强迫种植制度,1835年爪哇茶运抵阿姆斯特丹。1877年克尔克霍芬在甘邦种下从锡兰带来的阿萨姆变种,今天的茶园格局由此形成。2015年12月23日'Teh Java Preanger'注册为印度尼西亚地理标志(IG.00.2015.000001)。2024年印尼在9万7,539公顷上生产11万8,895吨,西爪哇占67.5%;其中正统红茶71.9%、绿茶21.5%、CTC 6.6%。",
+      "flavor": "清亮的红褐色汤色。麦芽与干果香,淡淡的矿物感,涩味柔和;泡浓了也不粗糙。",
+      "pairing": "黄油吐司、司康、清淡的鸡肉菜和苹果塔都合适。清亮的麦芽香与轻涩能理清面包和水果的甜味,加一点牛奶香气仍在;厚重的巧克力甜点会压过它。",
+      "brewTip": "92度左右泡3~4分钟;细嫩等级泡2分钟,加奶时用95度泡浓一些。",
+      "keep": "密封置于阴凉干燥处。正统叶片在开封后半年到一年内、香气尚存时喝完最好。",
+      "keywords": "爪哇红茶 印度尼西亚 普里昂安 普里安格 甘邦 西爪哇 正统红茶"
+    },
+    "zh-TW": {
+      "name": "爪哇紅茶",
+      "oneLine": "荷蘭人最早種下的爪哇高地紅茶——清亮爽利,帶一點礦物感,長久以來安靜地混在世界各地的拼配茶裡。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "92度泡3分30秒,第二泡4分鐘。細嫩等級減到2分鐘。",
+      "origin": "印尼西爪哇普里昂安高地——甘邦、龐加連安、馬拉巴爾、奇維代與展玉一帶,海拔800~1500公尺。",
+      "process": "萎凋 → 揉捻(或 CTC) → 發酵 → 乾燥 → 分級。印尼產量約72%是正統紅茶。",
+      "story": "1684年日本人帶來的茶種在巴達維亞種下,茶由此進入印尼;1826年茂物植物園、1827年加魯特奇蘇魯潘試驗園之後,1828年起爪哇開始商業栽培。1830年被納入荷蘭強迫種植制度,1835年爪哇茶運抵阿姆斯特丹。1877年克爾克霍芬在甘邦種下從錫蘭帶來的阿薩姆變種,今天的茶園格局由此形成。2015年12月23日「Teh Java Preanger」註冊為印尼地理標示(IG.00.2015.000001)。2024年印尼在9萬7,539公頃上生產11萬8,895噸,西爪哇占67.5%;其中正統紅茶71.9%、綠茶21.5%、CTC 6.6%。",
+      "flavor": "清亮的紅褐色湯色。麥芽與乾果香,淡淡的礦物感,澀味柔和;泡濃了也不粗糙。",
+      "pairing": "奶油吐司、司康、清淡的雞肉菜與蘋果塔都合適。清亮的麥芽香與輕澀能理清麵包與水果的甜味,加一點牛奶香氣仍在;厚重的巧克力甜點會壓過它。",
+      "brewTip": "92度左右泡3~4分鐘;細嫩等級泡2分鐘,加奶時用95度泡濃一些。",
+      "keep": "密封置於陰涼乾燥處。正統葉片在開封後半年到一年內、香氣尚存時喝完最好。",
+      "keywords": "爪哇紅茶 印尼 普里昂安 普里安格 甘邦 西爪哇 正統紅茶"
+    },
+    "originCountryCode": "idn"
+  },
   {
     "id": "green-zhuyeqing",
     "group": "green",
@@ -52687,9 +52929,11 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 545종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 547종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "black-malawi": {"f":"https://upload.wikimedia.org/wikipedia/commons/c/cc/Assam_black_tea.jpg","m":"similar","cr":"Paweł Więcek (evilcoven)","lic":"CC BY 2.5","lu":"https://creativecommons.org/licenses/by/2.5","pg":"https://commons.wikimedia.org/wiki/File:Assam_black_tea.jpg"},
+  "black-java": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Yingde_Black_Tea_2026.jpg/960px-Yingde_Black_Tea_2026.jpg","m":"similar","cr":"Yongjaerim","lic":"CC BY 4.0","lu":"https://creativecommons.org/licenses/by/4.0","pg":"https://commons.wikimedia.org/wiki/File:Yingde_Black_Tea_2026.jpg"},
   "green-longjing": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Longjing_tea_4.jpg/960px-Longjing_tea_4.jpg","m":"exact","cr":"Joriz De Guzman","lic":"CC BY 2.0","lu":"https://creativecommons.org/licenses/by/2.0","pg":"https://commons.wikimedia.org/wiki/File:Longjing_tea_4.jpg"},
   "green-biluochun": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hand-rolled_green_tea_scented_with_jasmine.jpg/960px-Hand-rolled_green_tea_scented_with_jasmine.jpg","m":"similar","cr":"Selena N. B. H. from Fayetteville, USA","lic":"CC BY 2.0","lu":"https://creativecommons.org/licenses/by/2.0","pg":"https://commons.wikimedia.org/wiki/File:Hand-rolled_green_tea_scented_with_jasmine.jpg"},
   "green-maofeng": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Maofeng_Tea_02.jpg/960px-Maofeng_Tea_02.jpg","m":"exact","cr":"Pannet","lic":"CC BY 4.0","lu":"https://creativecommons.org/licenses/by/4.0","pg":"https://commons.wikimedia.org/wiki/File:Maofeng_Tea_02.jpg"},
@@ -53238,6 +53482,24 @@ window.TEAFaiData = (function () {
   };
 
   var ORIGIN = {
+  "black-malawi": {
+    "ko": "말라위",
+    "en": "Malawi",
+    "zh-CN": "马拉维",
+    "zh-TW": "馬拉威",
+    "yue": "馬拉威",
+    "ja": "マラウイ",
+    "code": "mw"
+  },
+  "black-java": {
+    "ko": "인도네시아",
+    "en": "Indonesia",
+    "zh-CN": "印度尼西亚",
+    "zh-TW": "印尼",
+    "yue": "印尼",
+    "ja": "インドネシア",
+    "code": "idn"
+  },
   "white-baijian": {
     "ko": "중국",
     "en": "China",
@@ -58537,6 +58799,7 @@ window.TEAFaiData = (function () {
       "herb-safflower": "कुसुम",
       "herb-celosia": "सेलोसिया",
       "herb-blackberryleaf": "Brombeerblatt",
+      "black-malawi": "Tiyi",
       "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်",
       "blend-suutei": "сүүтэй цай",
       "dark-tibetan": "ཇ་སྲུབ་མ"
