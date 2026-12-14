@@ -2204,7 +2204,7 @@
           '</label><input id="bizPrice" type="text" inputmode="numeric" maxlength="20" placeholder="30000" /></div>' +
           '<div class="field"><label for="bizStoreUrl">' +
           esc(t("upload.storeUrl")) +
-          '</label><input id="bizStoreUrl" type="url" maxlength="300" placeholder="https://" /></div>' +
+          '</label><input id="bizStoreUrl" type="url" maxlength="300" placeholder="https://" required /></div>' +
           "</div>" +
           '<p class="member-note" style="margin-top:-6px">' +
           esc(t("upload.storeUrlHint")) +
@@ -2252,6 +2252,13 @@
   function toggleLeafFields() {
     var wrap = $("#bizLeafFields");
     if (!wrap) return;
+    var storeUrlEl = $("#bizStoreUrl");
+    var storeUrl = storeUrlEl ? storeUrlEl.value.trim() : "";
+    if (!storeUrl || !/^https?:\/\//i.test(storeUrl)) {
+      toast(t("upload.storeUrlRequired"));
+      if (storeUrlEl) storeUrlEl.focus();
+      return;
+    }
     var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
     wrap.hidden = kind !== "leaf";
   }
@@ -2436,7 +2443,7 @@
       maker: maker.slice(0, 60),
       target: "db+store",
       price: $("#bizPrice") ? $("#bizPrice").value.trim().slice(0, 20) : "",
-      storeUrl: $("#bizStoreUrl") ? $("#bizStoreUrl").value.trim().slice(0, 300) : "",
+      storeUrl: storeUrl.slice(0, 300),
       name: name.slice(0, 80),
       kind: kind,
       weight: $("#bizWeight") ? $("#bizWeight").value.trim().slice(0, 30) : "",
