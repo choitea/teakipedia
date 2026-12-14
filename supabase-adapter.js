@@ -478,10 +478,9 @@ window.TeaFaiSupabase = (function () {
     return false;
   }
 
-  /* 오늘 유입 경로별 개수 — 관리자 기기에서만, 방문 통계 바로 밑에 표시 */
-  function fillReferrerStats() {
-    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
-    return request("POST", "rpc/referrer_stats", {}, null, "return=representation").then(function (res) {
+  /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 표시 */
+  function fillReferrerLine(rpc, selector, label) {
+    return request("POST", rpc, {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) return;
       var rows = Array.isArray(res.data) ? res.data : [];
       var parts = [];
@@ -489,10 +488,18 @@ window.TeaFaiSupabase = (function () {
         var name = String(rows[i].referrer || "direct").replace(/[<>&"]/g, "");
         parts.push(name + " " + Number(rows[i].n || 0).toLocaleString());
       }
-      var html = "오늘 유입" + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
-      var els = document.querySelectorAll(".referrer-stats");
+      var html = label + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
+      var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].textContent = html; els[j].hidden = false; }
     }).catch(function () {});
+  }
+  function fillReferrerStats() {
+    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
+    /* 누적 RPC가 아직 없으면(SQL 미실행) 누적 줄만 숨긴 채 오늘 줄은 그대로 표시 */
+    return Promise.all([
+      fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입"),
+      fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
+    ]);
   }
 
   function recordVisit() {
