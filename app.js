@@ -842,7 +842,7 @@
       '<button type="button" class="mini-card" data-minitea="' +
       esc(tea.id) +
       '">' +
-      (src ? '<img src="' + esc(src) + '" alt="" loading="lazy">' : "") +
+      (src ? '<span class="photo-circle mini-circle"><img src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
       "<span>" +
       esc(tea.name) +
       "</span></button>"
@@ -899,7 +899,7 @@
     return (
       '<div class="today-card">' +
       '<button type="button" class="today-main" data-today-open="' + esc(tea.id) + '">' +
-      (src ? '<img src="' + esc(src) + '" alt="" loading="lazy">' : "") +
+      (src ? '<span class="photo-circle today-circle"><img src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
       '<span class="today-text"><small>' + esc(t("today.title")) + "</small><b>" +
       esc(tea.name) + "</b><span>" + esc(tea.oneLine || "") + "</span></span></button>" +
       '<button type="button" class="btn btn-outline today-another" data-today-random>' +
@@ -2083,6 +2083,18 @@
     return "images/teas/" + photo.f;
   }
 
+  /* 사진별 맞춤 확대 — 흰 여백이 많은 사진은 PHOTOS의 z(배율)와
+     fx/fy(초점, 0~1)를 적어 원 안에 잎이 꽉 차게 합니다. 기본 1.35배 */
+  function photoZoom(photo) {
+    return photo && photo.z ? photo.z : 1.35;
+  }
+  function photoStyle(photo) {
+    if (!photo || (!photo.z && photo.fx == null && photo.fy == null)) return "";
+    var fx = photo.fx == null ? 50 : Math.round(photo.fx * 100);
+    var fy = photo.fy == null ? 50 : Math.round(photo.fy * 100);
+    return ' style="transform:scale(' + photoZoom(photo) + ");transform-origin:" + fx + "% " + fy + '%"';
+  }
+
   /* 상세 안의 실물 사진 — 찍은 사람과 라이선스를 정확히 적습니다(CC BY-SA 등) */
   function teaPhotoHtml(item) {
     var p = item.photo;
@@ -2098,11 +2110,11 @@
       : "";
     return (
       '<figure class="tea-photo">' +
-      '<img src="' +
+      '<span class="photo-circle detail-circle"><img src="' +
       esc(photoSrc(p)) +
       '" alt="' +
       esc(item.name) +
-      '" loading="lazy" width="560" height="560" onerror="this.style.display=\'none\'" />' +
+      '" loading="lazy" width="560" height="560"' + photoStyle(p) + ' onerror="this.parentNode.style.display=\'none\'" /></span>' +
       '<figcaption><span class="ph-tag">' +
       esc(tag) +
       "</span>" +
@@ -3137,7 +3149,7 @@
       rel.map(function (r) {
         var x = r.tea;
         var thumb = x.photo
-          ? '<img src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44" />'
+          ? '<img src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44"' + photoStyle(x.photo) + ' />'
           : '<span class="rel-glyph" style="background:' + x.accentSoft + ";color:" + x.accent + '">' + esc(x.hanja) + "</span>";
         return (
           '<button type="button" class="rel-card" data-rel-open="' + esc(x.id) + '">' +
@@ -3452,10 +3464,14 @@
       ctx.arc(W / 2, y + photoH / 2, pd / 2, 0, Math.PI * 2);
       ctx.clip();
       if (img && img.naturalWidth) {
-        var scale = Math.max(pd / img.naturalWidth, pd / img.naturalHeight) * 1.35;
+        var pz = photoZoom(item.photo);
+        var scale = Math.max(pd / img.naturalWidth, pd / img.naturalHeight) * pz;
         var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
+        var sq = Math.min(img.naturalWidth, img.naturalHeight);
+        var fpx = ((img.naturalWidth - sq) / 2 + (item.photo && item.photo.fx != null ? item.photo.fx : 0.5) * sq) * scale;
+        var fpy = ((img.naturalHeight - sq) / 2 + (item.photo && item.photo.fy != null ? item.photo.fy : 0.5) * sq) * scale;
         try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
-        ctx.drawImage(img, W / 2 - dw / 2, y + photoH / 2 - dh / 2, dw, dh);
+        ctx.drawImage(img, W / 2 - fpx, y + photoH / 2 - fpy, dw, dh);
         try { ctx.filter = "none"; } catch (e) {}
       } else {
         ctx.fillStyle = item.accentSoft || paper3;
@@ -3540,10 +3556,12 @@
           ctx.arc(x + 75, ry + 75, 55, 0, Math.PI * 2);
           ctx.clip();
           if (rimg && rimg.naturalWidth) {
-            var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight) * 1.35;
+            var rs = Math.max(110 / rimg.naturalWidth, 110 / rimg.naturalHeight) * photoZoom(r.tea.photo);
+            var rsq = Math.min(rimg.naturalWidth, rimg.naturalHeight);
+            var rfx = ((rimg.naturalWidth - rsq) / 2 + (r.tea.photo && r.tea.photo.fx != null ? r.tea.photo.fx : 0.5) * rsq) * rs;
+            var rfy = ((rimg.naturalHeight - rsq) / 2 + (r.tea.photo && r.tea.photo.fy != null ? r.tea.photo.fy : 0.5) * rsq) * rs;
             try { ctx.filter = "saturate(1.18) contrast(1.06)"; } catch (e) {}
-            ctx.drawImage(rimg, x + 20 + (110 - rimg.naturalWidth * rs) / 2,
-              ry + 20 + (110 - rimg.naturalHeight * rs) / 2,
+            ctx.drawImage(rimg, x + 75 - rfx, ry + 75 - rfy,
               rimg.naturalWidth * rs, rimg.naturalHeight * rs);
             try { ctx.filter = "none"; } catch (e) {}
           } else {
@@ -3722,7 +3740,7 @@
     var lead = isGroup
       ? '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>"
       : item.photo
-        ? '<span class="tea-thumb"><img src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54" />' + markDotsHtml(item) + "</span>"
+        ? '<span class="tea-thumb"><img src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
@@ -6537,7 +6555,7 @@
     var headMedia = tea.photo
       ? '<span class="qr-photo"><img src="' +
         esc(photoSrc(tea.photo)) +
-        '" alt="" loading="lazy" width="46" height="46" /></span>'
+        '" alt="" loading="lazy" width="46" height="46"' + photoStyle(tea.photo) + ' /></span>'
       : '<span class="qr-glyph" style="background:' +
         tea.accent +
         "1f;color:" +
