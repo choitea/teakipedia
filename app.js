@@ -2101,10 +2101,16 @@
   function photoNeedsCredit(p) {
     return /^CC BY/.test((p && p.lic) || "");
   }
+  /* 생성 이미지처럼 별도 출처·라이선스 정보가 없는 exact 사진은
+     티키피디아 출처로 표시합니다. 유사·계열 사진과 CC BY 의무 표기는 그대로 둡니다. */
+  function photoTag(p) {
+    if (p && p.m === "exact" && !p.lic && !p.cr && !p.pg) return t("photo.teakipediaSource");
+    return p && p.m === "exact" ? t("photo.exact") : p && p.m === "similar" ? t("photo.similar") : t("photo.family");
+  }
   function teaPhotoHtml(item) {
     var p = item.photo;
     if (!p) return "";
-    var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
+    var tag = photoTag(p);
     var credit = "";
     if (photoNeedsCredit(p)) {
       var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "—");
@@ -3503,7 +3509,7 @@
       /* 사진 출처 */
       if (item.photo) {
         var p = item.photo;
-        var tag = p.m === "exact" ? t("photo.exact") : p.m === "similar" ? t("photo.similar") : t("photo.family");
+        var tag = photoTag(p);
         var credit = (photoNeedsCredit(p) ? [tag, p.cr, p.lic] : [tag]).filter(Boolean).join(" · ");
         ctx.fillStyle = muted;
         ctx.font = "400 20px " + fontStack;
