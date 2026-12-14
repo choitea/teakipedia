@@ -3945,10 +3945,66 @@ window.TEAFaiData = (function () {
       l: "3g",
       s: [120, 180],
       ox: 95,
-      ko: ["아쌈 CTC", "1930년 첫 CTC 기계가 돌던 아쌈의 홍차 — 과립 잎이 진한 붉은빛과 강한 몰트를 우유·향신료 속에서도 냅니다.", "95%", "150ml에 3g, 스트레이트는 200ml에 3g", "1~2회", "100도에서 2분. 길게 우리면 떫어집니다.", "인도 아쌈, 브라마푸트라강 유역의 평원 다원. 아쌈 생산량의 대부분이 CTC로 가공됩니다.", "위조 → CTC(부수고·찢고·말기) → 산화 → 건조. 롤러가 잎을 과립처럼 잘게 부숴 짧은 시간에 진하게 우러납니다.", "1930년 아쌈의 아뭉구리 다원에서 윌리엄 맥커처의 감독 아래 첫 CTC 기계가 가동된 것이 시작입니다. 지금은 인도·아프리카 홍차의 표준 방식입니다.", "강한 몰트와 산뜻한 떫음, 진한 붉은빛. 오서독스 아쌈보다 거칠지만 우유·설탕·향신료를 이겨 냅니다.", "마살라 차이, 밀크티, 클로티드 크림을 올린 스콘, 진한 초콜릿 디저트가 잘 어울립니다. 빠르고 진하게 우러나는 힘이 우유와 향신료 속에서도 중심을 잡아 줍니다. 아주 섬세한 디저트는 강한 떫음에 눌리기 쉬워요.", "100도에서 2분을 넘기지 마세요. 우유를 넣을 땐 150ml에 3g으로 진하게 우려야 우유에 지지 않습니다.", "과립 잎은 습기와 냄새를 잘 빨아들여 밀봉해 건조한 곳에 두고, 개봉 후 몇 달 안에 쓰는 편이 좋습니다. 구매 시 포장일을 보고 소량 포장을 고르세요."],
-      en: ["Assam CTC", "CTC black tea, begun with the first machine at Amgoorie in 1930 — granule leaf brews deep red and bold malt that stands up to milk and spice.", "95%", "3 g to 150 ml; 3 g to 200 ml straight", "1–2 infusions", "100 °C for 2 minutes — longer turns bitter.", "The plains estates of Assam, India, along the Brahmaputra. Most of Assam's output is made as CTC.", "Withering → CTC (crush, tear, curl) → oxidation → drying. Rollers shred the leaf into granules that colour the cup in moments.", "The first CTC machine entered service in 1930 at the Amgoorie estate in Assam, under William McKercher. It is now the standard method for Indian and African black tea.", "Bold malt and brisk astringency with a deep red liquor; rougher than orthodox Assam, but it stands up to milk, sugar and spice.", "Masala chai, milk tea, scones with clotted cream and rich chocolate desserts all work well. Its fast, strong extraction holds its centre through milk and spice. Very delicate desserts are easily pressed down by its briskness.", "Keep it under 2 minutes at 100 °C. For milk, brew strong — 3 g to 150 ml — so it does not fade.", "The granular leaf absorbs moisture and odours readily, so keep it sealed and dry and use it within a few months of opening. Check the packing date when buying and choose small packs."],
-      "zh-CN": ["阿萨姆CTC", "1930年阿姆古里茶园第一台机器开启的CTC红茶——颗粒叶冲出深红色汤与浓烈麦芽香，牛奶香料也压不住。", "95%", "150毫升配3克，直饮200毫升配3克", "1~2泡", "100度泡2分钟，久泡会苦。", "印度阿萨姆，布拉马普特拉河流域的平原茶园。阿萨姆产量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·卷曲） → 发酵 → 干燥。滚筒把叶片碾成小颗粒，片刻就出浓色。", "1930年，阿萨姆Amgoorie茶园在William McKercher监督下让第一台CTC机投入使用。如今它已是印度与非洲红茶的标准工艺。", "强麦芽与爽利的涩，汤色深红。比传统阿萨姆粗犷，但顶得住牛奶、糖与香料。", "玛萨拉奶茶、奶茶、司康配凝脂奶油和浓郁巧克力甜点都很合适。它出汤快而有力，在牛奶与香料中也能站稳中心。味道细腻的甜点容易被它的爽涩压住。", "100度不要超过2分钟。加奶时用150毫升配3克，泡浓一些才不会被牛奶冲淡。", "颗粒茶易吸湿吸味，应密封置于干燥处，开封后数月内用完为好。购买时看包装日期，选小包装。"],
-      "zh-TW": ["阿薩姆CTC", "1930年阿姆古里茶園第一台機器開啟的CTC紅茶——顆粒葉沖出深紅色湯與濃烈麥芽香，牛奶香料也壓不住。", "95%", "150毫升配3公克，直飲200毫升配3公克", "1~2泡", "100度泡2分鐘，久泡會苦。", "印度阿薩姆，布拉馬普特拉河流域的平原茶園。阿薩姆產量的大部分都做成CTC。", "萎凋 → CTC（碾碎·撕裂·捲曲） → 發酵 → 乾燥。滾筒把葉片碾成小顆粒，片刻就出濃色。", "1930年，阿薩姆Amgoorie茶園在William McKercher監督下讓第一台CTC機投入使用。如今它已是印度與非洲紅茶的標準工藝。", "強麥芽與爽利的澀，湯色深紅。比傳統阿薩姆粗獷，但頂得住牛奶、糖與香料。", "瑪薩拉奶茶、奶茶、司康配凝脂奶油和濃郁巧克力甜點都很合適。它出湯快而有力，在牛奶與香料中也能站穩中心。味道細膩的甜點容易被它的爽澀壓住。", "100度不要超過2分鐘。加奶時用150毫升配3公克，泡濃一些才不會被牛奶沖淡。", "顆粒茶易吸濕吸味，應密封置於乾燥處，開封後數月內用完為好。購買時看包裝日期，選小包裝。"]
+      ko: [
+        "아쌈 CTC",
+        "과립 잎이 진한 붉은빛과 강한 몰트를 내는 아쌈 홍차로, 우유·향신료 속에서도 중심이 유지됩니다.",
+        "95%",
+        "150ml에 3g, 스트레이트는 200ml에 3g",
+        "1~2회",
+        "100도에서 2분. 길게 우리면 떫어집니다.",
+        "인도 아쌈, 브라마푸트라강 유역의 평원 다원입니다. 아쌈 생산의 대부분이 CTC로 가공됩니다.",
+        "위조 → CTC(부수고·찢고·말기) → 산화 → 건조의 순서로 만듭니다. 이가 난 롤러가 잎을 과립으로 부숴 짧은 시간에 진하게 우러납니다.",
+        "1930년 아뭉구리 다원에서 첫 CTC 기계가 가동된 것이 시작입니다. 지금은 인도·아프리카 홍차의 표준 방식입니다.",
+        "강한 몰트와 산뜻한 떫음, 진한 붉은빛 수색이 특징입니다. 오서독스 아쌈보다 거칠지만 우유와 향신료를 이겨 냅니다.",
+        "마살라 차이, 밀크티, 클로티드 크림을 올린 스콘, 진한 초콜릿 디저트가 잘 어울립니다. 빠르고 진하게 우러나는 힘이 우유와 향신료 속에서도 중심을 잡아 줍니다. 아주 섬세한 디저트는 강한 떫음에 눌리기 쉬워요.",
+        "100도에서 2분을 넘기지 마세요. 우유를 넣을 때는 진하게 우려야 우유에 지지 않고, 길게 우리면 떫어집니다.",
+        "과립 잎은 습기와 냄새를 잘 빨아들입니다. 밀봉해 건조한 곳에 두고 개봉 후 몇 달 안에 쓰시며, 구매 시 포장일을 확인하세요."
+      ],
+      en: [
+        "Assam CTC",
+        "Assam black tea whose granule leaf brews deep red and bold malt that holds its centre through milk and spice.",
+        "95%",
+        "3 g to 150 ml; 3 g to 200 ml straight",
+        "1–2 infusions",
+        "100 °C for 2 minutes — longer turns bitter.",
+        "The plains estates of Assam, India, along the Brahmaputra. Most of Assam's output is made as CTC.",
+        "Withering, CTC (crush, tear, curl), oxidation and drying, in that order. Toothed rollers break the leaf into granules that brew strong in moments.",
+        "It began with the first CTC machine at the Amgoorie garden in 1930 and is now the standard method for Indian and African black tea.",
+        "Bold malt and brisk astringency with a deep red liquor; rougher than orthodox Assam, but it stands up to milk and spice.",
+        "Masala chai, milk tea, scones with clotted cream and rich chocolate desserts all work well. Its fast, strong extraction holds its centre through milk and spice. Very delicate desserts are easily pressed down by its briskness.",
+        "Keep it under 2 minutes at 100 °C. For milk, brew strong so it does not fade; longer steeping turns it bitter.",
+        "The granular leaf absorbs moisture and odours readily. Keep sealed and dry, use within a few months of opening, and check the packing date when buying."
+      ],
+      "zh-CN": [
+        "阿萨姆CTC",
+        "颗粒叶冲出深红色汤与浓烈麦芽香的阿萨姆红茶，在牛奶与香料中也能守住中心。",
+        "95%",
+        "150毫升配3克，直饮200毫升配3克",
+        "1~2泡",
+        "100度泡2分钟，久泡会苦。",
+        "印度阿萨姆，布拉马普特拉河流域的平原茶园。阿萨姆产量的大部分都制成CTC。",
+        "萎凋 → CTC（碾碎·撕裂·卷曲） → 氧化 → 干燥。带齿滚筒将叶片碾成颗粒，片刻即出浓汤。",
+        "始于1930年阿姆古里茶园第一台CTC机器，如今是印度与非洲红茶的标准制法。",
+        "浓烈麦芽香与清爽涩感、深红色汤为特征。比传统制法阿萨姆粗糙，但能压住牛奶与香料。",
+        "玛萨拉奶茶、奶茶、司康配凝脂奶油和浓郁巧克力甜点都很合适。它出汤快而有力，在牛奶与香料中也能站稳中心。味道细腻的甜点容易被它的爽涩压住。",
+        "100度泡不超过2分钟。加奶时须泡浓才不被牛奶压住，久泡会苦涩。",
+        "颗粒叶易吸潮吸味。应密封置于干燥处，开封后数月内用完，购买时确认包装日期。"
+      ],
+      "zh-TW": [
+        "阿薩姆CTC",
+        "顆粒葉沖出深紅色湯與濃烈麥芽香的阿薩姆紅茶，在牛奶與香料中也能守住中心。",
+        "95%",
+        "150毫升配3公克，直飲200毫升配3公克",
+        "1~2泡",
+        "100度泡2分鐘，久泡會苦。",
+        "印度阿薩姆，布拉馬普特拉河流域的平原茶園。阿薩姆產量的大部分都製成CTC。",
+        "萎凋 → CTC（碾碎·撕裂·捲曲） → 氧化 → 乾燥。帶齒滾筒將葉片碾成顆粒，片刻即出濃湯。",
+        "始於1930年阿姆古里茶園第一台CTC機器，如今是印度與非洲紅茶的標準製法。",
+        "濃烈麥芽香與清爽澀感、深紅色湯為特徵。比傳統製法阿薩姆粗糙，但能壓住牛奶與香料。",
+        "瑪薩拉奶茶、奶茶、司康配凝脂奶油和濃郁巧克力甜點都很合適。它出湯快而有力，在牛奶與香料中也能站穩中心。味道細膩的甜點容易被它的爽澀壓住。",
+        "100度泡不超過2分鐘。加奶時須泡濃才不被牛奶壓住，久泡會苦澀。",
+        "顆粒葉易吸潮吸味。應密封置於乾燥處，開封後數月內用完，購買時確認包裝日期。"
+      ]
     },
     {
       id: "black-nilgiri",
@@ -4110,63 +4166,63 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "우다 푸셀라와",
-        "실론 7대 산지 중 가장 작은 산지의 차 — 서늘한 시즌의 장미 향과 옅은 시트러스가 산뜻한 끝맛을 냅니다.",
+        "실론 7대 산지 중 가장 작은 산지의 홍차로, 분홍빛 수색과 옅은 장미 향, 중간 바디가 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
         "95도에서 3분.",
-        "스리랑카 우다 푸셀라와, 해발 950~1,600m. 실론 7대 산지 가운데 가장 작습니다.",
-        "위조 → 유념 → 산화 → 건조. 누와라 엘리야보다 진하고 우바보다 부드럽습니다.",
-        "서늘한 품질 시즌에 만든 차에는 장미 향이 돈다고 알려져 있습니다.",
-        "장미·옅은 시트러스, 중간 정도의 바디, 끝의 산뜻한 떫음.",
+        "스리랑카 우다 푸셀라와, 해발 950~1,600m의 동쪽 사면입니다. 두 번의 품질 시즌이 있어 시즌 표기를 함께 확인하세요.",
+        "위조 → 유념 → 산화 → 건조의 오서독스 방식으로 만듭니다. 누와라 엘리야보다 진하고 우바보다 부드러운 인상이 기준입니다.",
+        "실론 7대 산지 중 가장 작으며, 두 번의 품질 시즌을 갖습니다. 다원명과 시즌 표기로 구분하시는 편이 정확합니다.",
+        "옅은 장미 향과 시트러스, 중간 바디, 산뜻한 떫음의 끝맛이 이어집니다. 누와라 엘리야보다 진하고 우바보다 부드럽습니다.",
         "스콘, 딸기 같은 신선한 과일, 요거트 케이크, 잼 토스트가 어울립니다. 장미와 시트러스의 화사한 향이 달콤한 디저트와 조화를 이루고, 끝의 산뜻한 떫음이 단맛을 깔끔하게 끊어 줍니다. 매운 음식은 꽃향을 흐트러뜨리니 피하세요.",
-        "95도에서 3분. 우유 없이 마시면 장미 향이 살아 있습니다.",
-        "은은한 장미 향을 지키려면 밀봉해 서늘하고 건조한 곳에 두고 강한 냄새와 분리하세요. 작은 산지라 구매 시 산지 표기가 분명한지 확인하는 것이 좋습니다."
+        "90~95도에서 3분 안팎 우리세요. 우유 없이 마시면 장미 향이 살아나고, 오래 우리면 떫음이 향보다 앞설 수 있습니다.",
+        "은은한 장미 향은 빛과 습기, 흡착성 냄새에 약합니다. 밀봉해 서늘하고 건조한 곳에 보관하시고, 구매 시 산지와 시즌 표기를 확인하세요."
       ],
       en: [
         "Uda Pussellawa",
-        "Tea from the smallest of Ceylon's seven districts — cool-season rose and light citrus over a medium body with a bright finish.",
+        "Black tea from the smallest of Ceylon's seven districts — pinkish liquor, a hint of rose and a medium body.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
         "95 °C for 3 minutes.",
-        "Uda Pussellawa in Sri Lanka, 950–1,600 m — the smallest of the seven Ceylon districts.",
-        "Withering → rolling → oxidation → drying; darker than Nuwara Eliya, softer than Uva.",
-        "Tea made in the cool quality season is said to carry a hint of rose.",
-        "Rose and light citrus, a medium body, a bright finish.",
+        "Uda Pussellawa in Sri Lanka, on eastern slopes at 950–1,600 m. It has two quality seasons, so check the stated season.",
+        "Made by the orthodox method of withering, rolling, oxidation and drying; darker than Nuwara Eliya and softer than Uva is the reference impression.",
+        "The smallest of Ceylon's seven districts, with two quality seasons. It is best distinguished by estate name and stated season.",
+        "Light rose and citrus, a medium body and a brisk, refreshing finish; darker than Nuwara Eliya, softer than Uva.",
         "Scones, fresh fruit like strawberries, yogurt cake and jam on toast pair well. Its rosy, citrusy brightness harmonises with sweet desserts, while the fresh astringent finish cuts the sweetness cleanly. Spicy food would scatter the floral aroma.",
-        "95 °C for 3 minutes; without milk the rose stays.",
-        "To preserve its faint rose note, keep it sealed in a cool, dry place away from strong odours. As it comes from a small region, check that the origin is clearly marked when buying."
+        "Around 3 minutes at 90–95 °C. Without milk the rose stays; steeping too long puts astringency ahead of aroma.",
+        "The faint rose aroma is weak against light, moisture and absorbed odours. Keep sealed, cool and dry, and check the origin and season when buying."
       ],
       "zh-CN": [
         "乌达普塞拉瓦",
-        "锡兰七大产区中最小的乌达普塞尔拉瓦茶——凉季的玫瑰香与淡淡柑橘浮在中等汤体上，收尾清爽。",
+        "锡兰七大产区中最小产区的红茶，汤色带粉红、淡淡玫瑰香、中等汤体为特征。",
         "90%",
         "200毫升配3克",
         "1~2泡",
         "95度泡3分钟。",
-        "斯里兰卡乌达普塞拉瓦，海拔950~1600米，是锡兰七大产区中最小的一处。",
-        "萎凋 → 揉捻 → 发酵 → 干燥。比努沃勒埃利耶浓，比乌伐柔。",
-        "据说凉爽的品质季制成的茶带有玫瑰香。",
-        "玫瑰与淡柑橘，中等汤体，尾端清爽的涩。",
+        "斯里兰卡乌达普塞拉瓦，海拔950~1600米的东坡。拥有两个品质季，宜确认季节标注。",
+        "以萎凋 → 揉捻 → 氧化 → 干燥的传统制法制作。比努沃勒埃利耶浓、比乌伐柔是其基准印象。",
+        "它是锡兰七大产区中最小的一处，拥有两个品质季，宜以茶园名与季节标注区分。",
+        "淡淡玫瑰香与柑橘、中等汤体、清爽涩感的收尾相连。比努沃勒埃利耶浓，比乌伐柔。",
         "司康饼、草莓等新鲜水果、酸奶蛋糕和果酱吐司搭配得很好。它玫瑰般、柑橘般的明亮与甜味甜点和谐，清新的涩感收尾干净地切断甜味。辛辣食物会打散花香。",
-        "95度3分钟。不加奶时玫瑰香更明显。",
-        "为保留淡淡玫瑰香，应密封置于阴凉干燥处并远离浓烈气味。产区较小，购买时确认产地标识是否清楚。"
+        "90~95度泡约3分钟。不加奶玫瑰香更明显，泡得太久涩感会压过香气。",
+        "淡淡玫瑰香怕光、潮气与吸味。应密封置于阴凉干燥处，购买时确认产地与季节标注。"
       ],
       "zh-TW": [
         "烏達普塞拉瓦",
-        "錫蘭七大產區中最小的烏達普塞爾拉瓦茶——涼季的玫瑰香與淡淡柑橘浮在中等湯體上，收尾清爽。",
+        "錫蘭七大產區中最小產區的紅茶，湯色帶粉紅、淡淡玫瑰香、中等湯體為特徵。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
         "95度泡3分鐘。",
-        "斯里蘭卡烏達普塞拉瓦，海拔950~1600米，是錫蘭七大產區中最小的一處。",
-        "萎凋 → 揉捻 → 發酵 → 乾燥。比努沃勒埃利耶濃，比烏伐柔。",
-        "據說涼爽的品質季製成的茶帶有玫瑰香。",
-        "玫瑰與淡柑橘，中等湯體，尾端清爽的澀。",
+        "斯里蘭卡烏達普塞拉瓦，海拔950~1600米的東坡。擁有兩個品質季，宜確認季節標註。",
+        "以萎凋 → 揉捻 → 氧化 → 乾燥的傳統製法製作。比努沃勒埃利耶濃、比烏伐柔是其基準印象。",
+        "它是錫蘭七大產區中最小的一處，擁有兩個品質季，宜以茶園名與季節標註區分。",
+        "淡淡玫瑰香與柑橘、中等湯體、清爽澀感的收尾相連。比努沃勒埃利耶濃，比烏伐柔。",
         "司康、草莓等新鮮水果、優格蛋糕和淋果醬的吐司搭配起來很好。它玫瑰般、柑橘般的明亮與甜的甜點和諧,清新的澀味尾韻能乾淨地切斷甜味。辛辣食物會打散花香。",
-        "95度3分鐘。不加奶時玫瑰香更明顯。",
-        "為保留淡淡玫瑰香，應密封置於陰涼乾燥處並遠離濃烈氣味。產區較小，購買時確認產地標識是否清楚。"
+        "90~95度泡約3分鐘。不加奶玫瑰香更明顯，泡得太久澀感會壓過香氣。",
+        "淡淡玫瑰香怕光、潮氣與吸味。應密封置於陰涼乾燥處，購買時確認產地與季節標註。"
       ]
     },
     {
@@ -32389,84 +32445,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 구형 유념 → 건조. 밤낮 온도차가 커 잎이 두껍습니다.",
-        "대중 화평 일대, 해발 2,000m 안팎의 과수원 사이에서 자라는 고산차입니다."
-      ],
+          "위조와 일광·실내 위조로 수분을 고르게 줄인 뒤, 요청을 가볍게 반복해 잎 가장자리에만 산화를 일으킵니다.",
+          "살청 덖음으로 효소를 멈추고 포유·구형 유념과 건조를 거쳐 반구형으로 완성하며, 배화는 없거나 가볍게만 합니다."
+        ],
       "en": [
-        "Withered, shaken, fired, ball-rolled, dried; wide day-night swings thicken the leaf.",
-        "Grown among orchards near Heping, Taichung, at around 2,000 m."
-      ],
+          "Wither evenly in sun and indoors, then shake lightly and repeatedly so oxidation begins mainly at the leaf edges.",
+          "Pan-fire to stop enzymes, cloth-roll into semi-balls and dry, with no roast or only a very light finish."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉球 → 干燥，日夜温差大，叶质厚。",
-        "台中和平一带，海拔约2000米的果园之间。"
-      ],
+          "日光与室内萎凋均匀失水后，轻摇青多次，使氧化主要发生在叶缘。",
+          "杀青炒制停止酶作用，经布揉成半球形并干燥，不焙火或仅轻焙。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥，日夜溫差大，葉質厚。",
-        "臺中和平一帶，海拔約2000米的果園之間。"
-      ]
+          "日光與室內萎凋均勻失水後，輕搖青多次，使氧化主要發生在葉緣。",
+          "殺青炒製停止酵素作用，經布揉成半球形並乾燥，不焙火或僅輕焙。"
+        ]
     },
     "ko": {
       "name": "고산 우롱 (리산)",
-      "oneLine": "밤낮 온도차가 큰 해발 2,000m 과수원 사이의 고산차 — 잘 익은 과일·꽃 향과 부드러운 단맛이 우러납니다.",
+      "oneLine": "타이중 허핑 리산의 청심우롱 고산차로, 가벼운 산화에서 꽃향과 과일향, 맑은 단맛이 납니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
       "rounds": "8회",
       "steepBasis": "95도에서 50초, 2포 25초, 3포 35초.",
-      "origin": "대중시 화평구 이산 일대, 해발 1,800~2,600m.",
+      "origin": "대만 타이중시 허핑구 리산 일대, 대체로 해발 1,800~2,600m이며 세부 구역 확인이 필요합니다.",
       "process": "위조 → 요청 → 살청 → 구형 유념 → 건조.",
       "story": "이산은 배·사과 과수원으로도 이름난 고산 지대이며, 차밭이 그 사이에 있습니다.",
-      "flavor": "잘 익은 과일 향과 꽃 향, 부드러운 단맛.",
+      "flavor": "꽃향과 잘 익은 과일을 닮은 향, 부드러운 단맛과 긴 여운이 특징입니다.",
       "pairing": "배와 사과, 구운 견과, 가벼운 디저트와 잘 어울립니다. 잘 익은 과일 향이 실제 과일의 단맛과 겹쳐 풍성해지고, 부드러운 단맛이 견과의 고소함과도 조화를 이룹니다. 신맛이 강한 감귤류는 부드러운 단맛의 균형을 깨기 쉽습니다.",
-      "brewTip": "90~95도에서 짧게. 3포부터 과일 향이 올라옵니다.",
-      "keep": "밀봉 냉장. 개봉 후 한 달 안.",
+      "brewTip": "90~95℃에서 짧게 우리며, 반구형 잎이 풀리는 중간 포에서 단맛이 두터워집니다.",
+      "keep": "수분과 산소에 약하므로 밀봉해 냉장하고, 개봉 뒤에는 향이 줄기 전에 드시는 편이 좋습니다. 구매 시 해발·구역·수확 계절을 확인하세요.",
       "keywords": "이산 고산차 대만 우롱 허핑 과수원"
     },
     "en": {
       "name": "High Mountain Oolong (Lishan)",
-      "oneLine": "High-mountain tea grown among orchards at 2,000 m, where wide day-night swings thicken the leaf — ripe fruit, flowers and soft sweetness.",
+      "oneLine": "A Qingxin Oolong high-mountain tea from Lishan, Heping, Taichung, with floral and fruity aroma and clear sweetness from light oxidation.",
       "oxidation": "about 20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "8 infusions",
       "steepBasis": "95 °C: 50 seconds, then 25, then 35.",
-      "origin": "Lishan, Heping district, Taichung, 1,800–2,600 m.",
+      "origin": "Lishan, Heping District, Taichung, Taiwan, generally 1,800-2,600 m; the sub-area should be checked.",
       "process": "Withered, shaken, fired, ball-rolled, dried.",
       "story": "Lishan is orchard country — pears and apples — with tea plots in between.",
-      "flavor": "Ripe fruit and flowers, soft sweetness.",
+      "flavor": "Flowers and ripe-fruit-like aroma, soft sweetness and a long finish.",
       "pairing": "It pairs well with pear, apple, roasted nuts and light desserts. Its ripe-fruit aroma overlaps with real fruit to feel fuller, and the soft sweetness harmonizes with the nuts' richness. Strongly sour citrus can break that soft sweet balance.",
-      "brewTip": "Short infusions at 90–95 °C; fruit arrives in the third.",
-      "keep": "Sealed and refrigerated; use within a month of opening.",
+      "brewTip": "Brew briefly at 90-95 °C; sweetness thickens in the middle infusions as the semi-balls open.",
+      "keep": "Sensitive to moisture and oxygen; keep sealed and refrigerated and drink before the aroma fades after opening. Check altitude, sub-area and harvest season when buying.",
       "keywords": "Lishan oolong Taiwan Taichung Heping fruit"
     },
     "zh-CN": {
       "name": "梨山高山乌龙",
-      "oneLine": "昼夜温差大的海拔2000米果园间高山茶——熟果香与花香、柔和的甜，从厚叶里透出。",
+      "oneLine": "台中和平梨山的青心乌龙高山茶，轻氧化带来花香、果香与清甜。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。",
-      "origin": "台中和平梨山一带，海拔1800~2600米。",
+      "origin": "台湾台中市和平区梨山一带，多为海拔1800至2600米，须确认小区。",
       "process": "萎凋 → 摇青 → 炒青 → 揉球 → 干燥。",
       "story": "梨山以梨、苹果果园闻名，茶园散布其间。",
-      "flavor": "熟果香与花香，甜柔。",
+      "flavor": "花香与熟果般香气，甘甜柔和，余韵长。",
       "pairing": "与梨、苹果、烤坚果和清淡甜点都很搭配。它熟果的香气与真实水果重叠而更显丰满，柔和的甘甜与坚果的丰润和谐。酸味强的柑橘可能打破这份柔和的甜味平衡。",
-      "brewTip": "90~95度短泡，第三泡起出果香。",
-      "keep": "密封冷藏，开封后一个月内用完。",
+      "brewTip": "90至95℃短泡，半球形叶展开后的中段甘甜更厚。",
+      "keep": "怕潮与氧化，密封冷藏，开封后趁香气未减饮用。购买时确认海拔、小区与采摘季节。",
       "keywords": "梨山 高山乌龙 台湾 和平 果园"
     },
     "zh-TW": {
       "name": "梨山高山烏龍",
-      "oneLine": "晝夜溫差大的海拔2000米果園間高山茶——熟果香與花香、柔和的甜，從厚葉裡透出。",
+      "oneLine": "臺中和平梨山的青心烏龍高山茶，輕氧化帶來花香、果香與清甜。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。",
-      "origin": "臺中和平梨山一帶，海拔1800~2600米。",
+      "origin": "臺灣臺中市和平區梨山一帶，多為海拔1800至2600米，須確認小區。",
       "process": "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥。",
       "story": "梨山以梨、蘋果果園聞名，茶園散布其間。",
-      "flavor": "熟果香與花香，甜柔。",
+      "flavor": "花香與熟果般香氣，甘甜柔和，餘韻長。",
       "pairing": "很適合搭配梨子、蘋果、烘烤堅果和清淡甜點。它熟果的香氣與真正的水果重疊,感覺更豐滿,柔和的甜味與堅果的豐潤和諧。酸味強的柑橘可能打破這份柔和的甜味平衡。",
-      "brewTip": "90~95度短泡，第三泡起出果香。",
-      "keep": "密封冷藏，開封後一個月內用完。",
+      "brewTip": "90至95℃短泡，半球形葉展開後的中段甘甜更厚。",
+      "keep": "怕潮與氧化，密封冷藏，開封後趁香氣未減飲用。購買時確認海拔、小區與採摘季節。",
       "keywords": "梨山 高山烏龍 臺灣 和平 果園"
     },
     "originCountryCode": "tw"
@@ -32506,84 +32562,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 산화가 가벼워 꽃 향이 앞섭니다.",
-        "안계의 황단(黃旦) 품종으로 만드는 차입니다. 향이 세차게 퍼져 ‘투천향(透天香)’이라는 별명이 있습니다."
-      ],
+          "일광 위조와 실내 위조 뒤 요청을 반복해 잎 가장자리를 산화시키되, 얇은 잎이 상하지 않게 가볍게 다룹니다.",
+          "살청 덖음으로 산화를 멈추고 유념·건조해 황금빛 수색과 계화향을 남기며, 배화는 향을 누르지 않게 절제합니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried; light oxidation keeps the flowers up front.",
-        "Made from the Huangdan cultivar of Anxi; its aroma is so forward the tea is nicknamed 'heaven-piercing fragrance'."
-      ],
+          "After sun and indoor withering, shake repeatedly to oxidise the edges while handling the thin leaf gently.",
+          "Pan-fire to stop oxidation, roll and dry for a golden liquor and osmanthus aroma, keeping any roast restrained."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥，氧化轻，花香突出。",
-        "用安溪黄旦品种制成，香气高扬，俗称“透天香”。"
-      ],
+          "日光与室内萎凋后多次摇青，使叶缘氧化，同时轻柔处理薄叶。",
+          "杀青炒制停止氧化，揉捻干燥，保留金黄汤色与桂花香，焙火须节制。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥，氧化輕，花香突出。",
-        "用安溪黃旦品種製成，香氣高揚，俗稱「透天香」。"
-      ]
+          "日光與室內萎凋後多次搖青，使葉緣氧化，同時輕柔處理薄葉。",
+          "殺青炒製停止氧化，揉捻乾燥，保留金黃湯色與桂花香，焙火須節制。"
+        ]
     },
     "ko": {
       "name": "황금계",
-      "oneLine": "안계 4대 명차 중 하나. 향이 하늘을 뚫는다는 별명의 안계 황단 우롱 — 가볍게 산화한 잎에서 크림 같은 향과 꽃 향, 가벼운 단맛이 퍼집니다.",
+      "oneLine": "안계 황단 품종으로 만든 우롱으로, 황금빛 수색과 계화를 닮은 강한 꽃향이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "6회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "복건성 안계, 해발 400~800m.",
+      "origin": "중국 복건성 안계현 호구진 나암·미장 일대가 원산지로 알려져 있습니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조.",
       "story": "황단은 품종 이름이고 황금계는 그 품종으로 만든 차의 이름입니다. 처음에는 차 이름도 황염(黃棪)이었으나 동남아로 수출해 인기가 높아지면서, 탕색이 황금색이고 계화향이 난다는 뜻으로 황금계로 바꿨다고 전합니다. 싹이 일찍 돋아 철관음보다 약 20일 빨리 수확하고 난화향과 계화향이 함께 나 ‘일조이향(一早二香)’이라 불렸으며, 1985년 중국 명차로 선정됐습니다.",
-      "flavor": "밀크티 같은 크림 향과 꽃 향, 가벼운 단맛. 철관음보다 산화가 가볍습니다.",
+      "flavor": "계화·치자꽃을 닮은 꽃향과 맑은 단맛, 철관음보다 가벼운 몸통을 지닙니다.",
       "pairing": "가벼운 디저트와 제철 과일, 단독 음용과 잘 어울립니다. 밀크티 같은 크림 향과 꽃향이 담백한 과자의 버터 향과 어울리고, 가벼운 단맛이 입안을 산뜻하게 마무리합니다. 철관음보다 힘이 약하니 진한 양념 요리에는 향이 밀립니다.",
-      "brewTip": "95도에서 짧게. 향이 세므로 2포부터 마시면 좋습니다.",
-      "keep": "밀봉 냉장. 향이 날아가기 쉬워 개봉 후 빨리 마십니다.",
+      "brewTip": "95℃ 안팎에서 짧게 우리며, 첫 향이 강한 만큼 짧은 포를 이어 가며 단맛의 지속을 보세요.",
+      "keep": "향기 성분이 산소와 열에 약하므로 밀봉 냉장하고 개봉 뒤 빨리 드세요. 황단 품종차인지 산지 황금계인지 확인하세요.",
       "keywords": "황금계 황단 안시 안계 우롱 투천향"
     },
     "en": {
       "name": "Huang Jin Gui",
-      "oneLine": "One of the four famous teas of Anxi. Anxi's Huangdan oolong, nicknamed 'heaven-piercing fragrance' — lightly oxidised leaf spreading a creamy aroma, flowers and light sweetness.",
+      "oneLine": "An Anxi oolong made from the Huangdan cultivar, marked by golden liquor and strong osmanthus-like florals.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "6 infusions",
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
-      "origin": "Anxi, Fujian, 400–800 m.",
+      "origin": "Luoyan and Meizhuang, Huqiu Township, Anxi County, Fujian, China.",
       "process": "Withered, shaken, fired, rolled, dried.",
       "story": "Huangdan is the cultivar; Huang Jin Gui is the tea made from it. The tea was first called Huangyan, but as exports to Southeast Asia made it popular it was renamed 'golden cassia' for its golden liquor and osmanthus-like scent. It buds early, is picked about 20 days before Tieguanyin, and carries orchid and osmanthus fragrance together — hence 'one early, two fragrances'. It was named a famous Chinese tea in 1985.",
-      "flavor": "Creamy, milk-tea-like aroma with flowers and light sweetness; lighter than Tieguanyin.",
+      "flavor": "Osmanthus- and gardenia-like florals, clear sweetness and a lighter body than Tieguanyin.",
       "pairing": "It suits light desserts, seasonal fruit and drinking alone. The milk-tea-like cream aroma and florals meet the butteriness of plain baked goods, and the light sweetness leaves a fresh finish. It is gentler than Tieguanyin, so heavily seasoned dishes will push its aroma aside.",
-      "brewTip": "Short at 95 °C; start from the second infusion to let the aroma settle.",
-      "keep": "Sealed and cold; the aroma fades fast once opened.",
+      "brewTip": "Brew briefly around 95 °C and follow whether sweetness persists through short infusions.",
+      "keep": "Aroma is vulnerable to oxygen and heat; keep sealed and cold and drink soon after opening. Check whether it is Huangdan cultivar tea or Anxi Huang Jin Gui.",
       "keywords": "Huang Jin Gui Huangdan Anxi oolong fragrant"
     },
     "zh-CN": {
       "name": "黄金桂",
-      "oneLine": "安溪四大名茶之一。号称“透天香”的安溪黄旦乌龙——轻发酵的叶片散出奶油般的香、花香与轻甜。",
+      "oneLine": "以安溪黄旦品种制成的乌龙，金黄汤色与浓郁桂花般花香为特征。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "6泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "福建安溪，海拔400~800米。",
+      "origin": "中国福建省安溪县湖邱镇罗岩、美庄一带。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。",
       "story": "黄旦是品种名，黄金桂是用该品种制成的茶名。起初茶名也叫黄棪，后因出口东南亚而受欢迎，取汤色金黄、香气如桂之意改名为黄金桂。其芽萌发早，比铁观音约早20天采摘，兼具兰花香与桂花香，称“一早二香”，1985年被评为中国名茶。",
-      "flavor": "奶香与花香，轻甜，比铁观音氧化更轻。",
+      "flavor": "桂花、栀子花般花香，清甜，茶体比铁观音轻。",
       "pairing": "适合清淡甜点、时令水果和单独饮用。如奶茶般的奶油香与花香遇上原味烘焙点心的黄油感，轻盈的甘甜留下清新收尾。它比铁观音更温和，调味浓重的菜肴会把它的香气推到一边。",
-      "brewTip": "95度短泡，从第二泡喝起。",
-      "keep": "密封冷藏，开封后尽快喝完。",
+      "brewTip": "95℃左右短泡，观察短泡间甘甜是否延续。",
+      "keep": "香气怕氧气与热，密封冷藏，开封后尽快饮用。确认是黄旦品种茶还是安溪黄金桂。",
       "keywords": "黄金桂 黄旦 安溪 乌龙 透天香"
     },
     "zh-TW": {
       "name": "黃金桂",
-      "oneLine": "安溪四大名茶之一。號稱「透天香」的安溪黃旦烏龍——輕發酵的葉片散出奶油般的香、花香與輕甜。",
+      "oneLine": "以安溪黃旦品種製成的烏龍，金黃湯色與濃郁桂花般花香為特徵。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "6泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "福建安溪，海拔400~800米。",
+      "origin": "中國福建省安溪縣湖邱鎮羅岩、美庄一帶。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。",
       "story": "黃旦之名源於葉色偏黃；「黃金桂」則指湯色金黃、香氣如桂。",
-      "flavor": "奶香與花香，輕甜，比鐵觀音氧化更輕。",
+      "flavor": "桂花、梔子花般花香，清甜，茶體比鐵觀音輕。",
       "pairing": "適合清淡甜點、時令水果,也適合獨自飲用。像奶茶般的奶油香與花香,遇上原味烘焙點心的奶油感,輕盈的甜味留下清新的尾韻。它比鐵觀音更溫和,調味濃重的菜會把它的香氣推到一邊。",
-      "brewTip": "95度短泡，從第二泡喝起。",
-      "keep": "密封冷藏，開封後儘快喝完。",
+      "brewTip": "95℃左右短泡，觀察短泡間甘甜是否延續。",
+      "keep": "香氣怕氧氣與熱，密封冷藏，開封後儘快飲用。確認是黃旦品種茶還是安溪黃金桂。",
       "keywords": "黃金桂 黃旦 安溪 烏龍 透天香"
     },
     "originCountryCode": "cn"
@@ -32625,69 +32681,87 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "황단",
-      "oneLine": "복건 안계 나암 원산의 우롱 품종 — 이 품종으로 만든 차가 황금계이며, 계화향과 난화향, 황금빛 탕색으로 이름났습니다.",
+      "oneLine": "안계 나암 원산의 우롱 품종으로, 이 품종으로 만든 대표 차가 황금계입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "6회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "중국 복건성 안계현 나암 일대. 안계 우롱의 대표 산지입니다.",
+      "origin": "중국 복건성 안계현 호구진 나암·미장 일대가 원산지이며, 다른 산지에도 도입돼 재배됩니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조. 황금계로 만들 때는 산화를 가볍게 해 꽃향을 앞세웁니다.",
       "story": "황단은 품종 이름이고, 황금계(黃金桂)는 그 품종으로 만든 차의 이름입니다. 처음에는 차 이름도 황염(黃棪)이었으나 동남아로 수출해 인기가 높아지면서, 탕색이 황금색이고 계화향이 난다는 뜻으로 황금계로 바꿨다고 전합니다. 싹이 일찍 돋아 철관음보다 약 20일 빨리 수확하고 난화향과 계화향이 함께 나 ‘일조이향(一早二香)’이라 불렸으며, 황금계는 1985년 중국 명차로 선정됐습니다. 황단은 철관음과 교배한 황관음·금관음 등 현대 교배 품종의 부모 품종이기도 합니다.",
-      "flavor": "계화향과 난화향이 겹치는 화사한 꽃향, 황금빛 탕색, 맑고 달콤한 단맛. 철관음보다 가볍고 향이 먼저 퍼집니다.",
+      "flavor": "계화·난꽃을 닮은 꽃향과 황금빛 수색, 맑은 단맛이 품종 특징입니다.",
       "pairing": "가벼운 디저트와 제철 과일, 단독 음용과 잘 어울립니다. 계화·난화의 꽃향이 담백한 과자의 버터 향과 어울리고, 맑은 단맛이 입안을 산뜻하게 마무리합니다. 진한 양념 요리에는 향이 밀리니 피하는 편이 좋습니다.",
-      "brewTip": "95도에서 짧게. 향이 세므로 첫 물은 가볍게 버리고 2포부터 마시면 좋습니다.",
-      "keep": "밀봉 냉장. 향이 날아가기 쉬워 개봉 후 빨리 마십니다. 구매할 때는 품종명 황단과 차 이름 황금계를 함께 확인하세요.",
+      "brewTip": "95℃ 안팎에서 짧게 우리며, 향이 먼저 퍼지므로 짧은 포로 단맛의 지속을 확인하세요.",
+      "keep": "향이 산소와 열에 약하므로 밀봉 냉장하세요. 구매 시 품종명 황단과 차 이름 황금계를 함께 확인하세요.",
       "keywords": "황단 황금계 황염 안계 나암 우롱 계화향 난화향 일조이향 황관음 금관음 Huang Dan"
     },
     "en": {
       "name": "Huang Dan",
-      "oneLine": "An oolong cultivar from Luoyan, Anxi, Fujian — the tea made from it is Huang Jin Gui, famed for osmanthus and orchid fragrance and a golden liquor.",
+      "oneLine": "An oolong cultivar from Luoyan, Anxi; the representative tea made from it is Huang Jin Gui.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "6 infusions",
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
-      "origin": "Luoyan, Anxi County, Fujian, China — a classic Anxi oolong district.",
+      "origin": "Luoyan and Meizhuang, Huqiu Township, Anxi County, Fujian, China; also introduced to other districts.",
       "process": "Withered, shaken, fired, rolled, dried; as Huang Jin Gui the oxidation is kept light so the flowers lead.",
       "story": "Huangdan is the cultivar name; Huang Jin Gui (golden cassia) is the tea made from it. The tea was first called Huangyan, but as exports to Southeast Asia made it popular it was renamed for its golden liquor and osmanthus-like scent. It buds early and is picked about 20 days before Tieguanyin, carrying orchid and osmanthus fragrance together — 'one early, two fragrances' — and Huang Jin Gui was named a famous Chinese tea in 1985. Huangdan is also a parent of modern crosses with Tieguanyin such as Huang Guanyin and Jin Guanyin.",
-      "flavor": "Bright osmanthus and orchid florals over a golden liquor, clear and sweet; lighter than Tieguanyin, with the aroma arriving first.",
+      "flavor": "Osmanthus- and orchid-like florals, golden liquor and clear sweetness mark the cultivar.",
       "pairing": "It suits light desserts, seasonal fruit and drinking alone. The osmanthus-orchid florals meet the butteriness of plain baked goods, and the clear sweetness leaves a fresh finish. Heavily seasoned dishes will push its aroma aside.",
-      "brewTip": "Short at 95 °C; rinse lightly and start from the second infusion.",
-      "keep": "Sealed and cold; the aroma fades fast once opened. When buying, check both the cultivar name Huangdan and the tea name Huang Jin Gui.",
+      "brewTip": "Brew briefly around 95 °C; aroma arrives first, so use short infusions to test lasting sweetness.",
+      "keep": "Aroma is vulnerable to oxygen and heat; keep sealed and cold. Check both cultivar name Huangdan and tea name Huang Jin Gui when buying.",
       "keywords": "Huang Dan Huangdan Huang Jin Gui Anxi Luoyan oolong osmanthus orchid Huang Guanyin Jin Guanyin"
     },
     "zh-CN": {
       "name": "黄旦",
-      "oneLine": "福建安溪罗岩原产的乌龙品种——用它制成的茶叫黄金桂，以桂花香、兰花香和金黄汤色闻名。",
+      "oneLine": "安溪罗岩原产乌龙品种，以它制成的代表茶是黄金桂。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "6泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中国福建省安溪县罗岩一带，安溪乌龙的代表产区。",
+      "origin": "中国福建省安溪县湖邱镇罗岩、美庄一带，也引种至其他产地。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。制成黄金桂时氧化较轻，以花香为先。",
       "story": "黄旦是品种名，黄金桂是用该品种制成的茶名。起初茶名也叫黄棪，后因出口东南亚而受欢迎，取汤色金黄、香气如桂之意改名为黄金桂。其芽萌发早，比铁观音约早20天采摘，兼具兰花香与桂花香，称“一早二香”；黄金桂于1985年被评为中国名茶。黄旦也是与铁观音杂交的黄观音、金观音等现代品种的亲本。",
-      "flavor": "桂花香与兰花香交叠的明亮花香，金黄汤色，清甜爽口。比铁观音更轻，香气先行。",
+      "flavor": "桂花、兰花般花香，金黄汤色与清甜为品种特征。",
       "pairing": "适合清淡甜点、时令水果和单独饮用。桂花与兰花的花香遇上原味烘焙点心的黄油感，清甜留下清新收尾。调味浓重的菜肴会盖住它的香气。",
-      "brewTip": "95度短泡，轻洗茶后从第二泡喝起。",
-      "keep": "密封冷藏，开封后尽快喝完。购买时请同时确认品种名黄旦与茶名黄金桂。",
+      "brewTip": "95℃左右短泡，香气先行，以短泡观察甘甜延续。",
+      "keep": "香气怕氧气与热，密封冷藏。购买时同时确认品种名黄旦与茶名黄金桂。",
       "keywords": "黄旦 黄金桂 黄棪 安溪 罗岩 乌龙 桂花香 兰花香 一早二香 黄观音 金观音"
     },
     "zh-TW": {
       "name": "黃旦",
-      "oneLine": "福建安溪羅岩原產的烏龍品種——用它製成的茶叫黃金桂，以桂花香、蘭花香和金黃湯色聞名。",
+      "oneLine": "安溪羅岩原產烏龍品種，以它製成的代表茶是黃金桂。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "6泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中國福建省安溪縣羅岩一帶，安溪烏龍的代表產區。",
+      "origin": "中國福建省安溪縣湖邱鎮羅岩、美庄一帶，也引種至其他產地。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。製成黃金桂時氧化較輕，以花香為先。",
       "story": "黃旦是品種名，黃金桂是用該品種製成的茶名。起初茶名也叫黃棪，後因出口東南亞而受歡迎，取湯色金黃、香氣如桂之意改名為黃金桂。其芽萌發早，比鐵觀音約早20天採摘，兼具蘭花香與桂花香，稱「一早二香」；黃金桂於1985年被評為中國名茶。黃旦也是與鐵觀音雜交的黃觀音、金觀音等現代品種的親本。",
-      "flavor": "桂花香與蘭花香交疊的明亮花香，金黃湯色，清甜爽口。比鐵觀音更輕，香氣先行。",
+      "flavor": "桂花、蘭花般花香，金黃湯色與清甜為品種特徵。",
       "pairing": "適合清淡甜點、時令水果和單獨飲用。桂花與蘭花的花香遇上原味烘焙點心的奶油感，清甜留下清新收尾。調味濃重的菜會蓋住它的香氣。",
-      "brewTip": "95度短泡，輕洗茶後從第二泡喝起。",
-      "keep": "密封冷藏，開封後儘快喝完。購買時請同時確認品種名黃旦與茶名黃金桂。",
+      "brewTip": "95℃左右短泡，香氣先行，以短泡觀察甘甜延續。",
+      "keep": "香氣怕氧氣與熱，密封冷藏。購買時同時確認品種名黃旦與茶名黃金桂。",
       "keywords": "黃旦 黃金桂 黃棪 安溪 羅岩 烏龍 桂花香 蘭花香 一早二香 黃觀音 金觀音"
     },
-    "originCountryCode": "cn"
+    "originCountryCode": "cn",
+    "x": {
+          "ko": [
+          "품종 원료로서 위조·요청·살청 덖음·유념·건조의 안계 우롱 공정을 따르며, 얇은 잎의 산화를 가볍게 조절합니다.",
+          "황금계로 만들 때는 꽃향을 앞세우고, 다른 산지에서는 배화와 산화 정도에 따라 인상이 달라집니다."
+        ],
+          "en": [
+          "As cultivar material it follows Anxi oolong making: withering, shaking, pan-firing, rolling and drying, with light control of oxidation in the thin leaf.",
+          "As Huang Jin Gui the florals lead; in other districts roast and oxidation change the impression."
+        ],
+          "zh-CN": [
+          "作为品种原料，遵循安溪乌龙萎凋、摇青、杀青炒制、揉捻、干燥，轻控薄叶氧化。",
+          "制黄金桂时花香居前；在其他产地，焙火与氧化程度会改变风味。"
+        ],
+          "zh-TW": [
+          "作為品種原料，遵循安溪烏龍萎凋、搖青、殺青炒製、揉捻、乾燥，輕控薄葉氧化。",
+          "製黃金桂時花香居前；在其他產地，焙火與氧化程度會改變風味。"
+        ]
+    }
   },
   {
     "id": "oolong-yingzhi-hongxin",
@@ -32724,69 +32798,87 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "경지홍심",
-      "oneLine": "대만의 오래된 지방 품종 — 금훤의 아비, 취옥의 어미가 된 대만 우롱 육종의 뿌리입니다.",
+      "oneLine": "대만 지방 품종으로 금훤의 부본, 취옥의 모본이 된 대만 우롱 육종의 뿌리입니다.",
       "oxidation": "약 25%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
       "steepBasis": "92도에서 50초, 2포 35초, 3포 45초.",
-      "origin": "대만 북부 스먼·평림 일대에서 오래 재배해 온 지방 품종입니다.",
+      "origin": "대만 북부 스먼·평림 일대를 비롯한 구릉 차밭에서 오래 재배돼 왔습니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조. 포종차와 우롱, 홍차로도 만듭니다.",
       "story": "경지홍심은 대차 번호가 없는 대만 지방 품종으로, 가지가 단단하고 싹에 붉은 기운이 돌아 이름이 붙었습니다. 1938년 교배에서 타이농 8호와 만나 금훤(대차 12호)의 부본이 됐고, 타이농 80호와 만나 취옥(대차 13호)의 모본이 됐습니다. 두 품종 모두 1981년 명명돼 대만 우롱의 얼굴이 됐으니, 경지홍심은 그 뿌리에 있는 품종입니다.",
-      "flavor": "맑은 꽃향과 은은한 단맛, 단단한 몸통. 금훤의 둥근 단맛과 취옥의 치솟는 꽃향이 이 품종에서 갈라져 나왔습니다.",
+      "flavor": "맑은 꽃향과 은은한 단맛, 단단한 몸통이 특징입니다.",
       "pairing": "담백한 과자와 견과류, 가벼운 중식과 잘 어울립니다. 맑은 꽃향이 기름진 맛을 끊어 주고 단단한 몸통이 음식의 풍미를 받칩니다. 향이 강한 디저트와는 서로 겹쳐 무거워질 수 있습니다.",
-      "brewTip": "92도 전후에서 짧게. 산화가 가벼운 포종식으로 만들면 꽃향이 먼저 옵니다.",
-      "keep": "밀봉해 서늘하고 건조하게. 개봉 후 3~6개월 안에 마시는 편이 좋습니다. 구매할 때는 금훤·취옥과 품종이 다른지 확인하세요.",
+      "brewTip": "92℃ 안팎에서 짧게 우리며, 포종식이면 꽃향이 먼저 열립니다.",
+      "keep": "밀봉해 서늘하고 건조하게 보관하세요. 구매 시 금훤·취옥과 품종이 다른지 확인하세요.",
       "keywords": "경지홍심 대만 지방품종 금훤 취옥 대차12호 대차13호 포종 우롱 Yingzhi Hongxin"
     },
     "en": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "An old Taiwanese landrace cultivar — father of Jin Xuan and mother of Cuiyu, a root of Taiwan oolong breeding.",
+      "oneLine": "A Taiwanese landrace cultivar, pollen parent of Jin Xuan and seed parent of Cuiyu, at the root of Taiwan oolong breeding.",
       "oxidation": "about 25%",
       "ratioNote": "5 g in 150 ml",
       "rounds": "5 infusions",
       "steepBasis": "92 °C: 50 seconds, then 35, then 45.",
-      "origin": "Long grown around Shimen and Pinglin in northern Taiwan.",
+      "origin": "Long grown in hill gardens including Shimen and Pinglin in northern Taiwan.",
       "process": "Withered, shaken, fired, rolled, dried; made as baozhong, oolong and black tea.",
       "story": "Yingzhi Hongxin is a Taiwanese landrace with no TTES number, named for its hard stems and reddish buds. In the 1938 crosses it became the pollen parent of Jin Xuan (TTES No. 12) with Tainong No. 8, and the seed parent of Cuiyu (TTES No. 13) with Tainong No. 80. Both were named in 1981 and became faces of Taiwan oolong, so this cultivar sits at their root.",
-      "flavor": "Clear florals, gentle sweetness and a firm body — the source from which Jin Xuan's round sweetness and Cuiyu's soaring floral aroma diverged.",
+      "flavor": "Clear florals, gentle sweetness and a firm body.",
       "pairing": "It suits plain baked goods, nuts and light Chinese dishes. The clear florals cut richness while the firm body carries the food. Strongly scented desserts can make the pairing heavy.",
-      "brewTip": "Short around 92 °C; made baozhong-style, the florals arrive first.",
-      "keep": "Sealed, cool and dry; best within 3–6 months of opening. When buying, check it is not Jin Xuan or Cuiyu.",
+      "brewTip": "Brew briefly around 92 °C; in baozhong style the florals open first.",
+      "keep": "Keep sealed, cool and dry. Check it is not Jin Xuan or Cuiyu when buying.",
       "keywords": "Yingzhi Hongxin Taiwan landrace Jin Xuan Cuiyu TTES 12 TTES 13 baozhong oolong"
     },
     "zh-CN": {
       "name": "硬枝红心",
-      "oneLine": "台湾古老的地方品种——金萱之父、翠玉之母，是台湾乌龙育种的根。",
+      "oneLine": "台湾地方品种，金萱父本、翠玉母本，是台湾乌龙育种的根。",
       "oxidation": "约25%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
       "steepBasis": "92度泡50秒，第二泡35秒，第三泡45秒。",
-      "origin": "台湾北部石门、坪林一带长期栽培的地方品种。",
+      "origin": "长期栽培于台湾北部石门、坪林等丘陵茶园。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。可制包种茶、乌龙茶与红茶。",
       "story": "硬枝红心是没有台茶编号的台湾地方品种，因枝条坚硬、芽带红色而得名。1938年的杂交中，它与台农8号育成金萱（台茶12号）并为父本，又与台农80号育成翠玉（台茶13号）并为母本。两品种均于1981年命名，成为台湾乌龙的代表，硬枝红心正是其根源。",
-      "flavor": "清朗花香与淡淡甘甜，茶体扎实。金萱的圆润甘甜与翠玉高扬的花香都源于此品种。",
+      "flavor": "清朗花香、淡淡甘甜与扎实茶体。",
       "pairing": "适合原味点心、坚果与清淡中餐。清朗花香能切开油腻，扎实茶体承得住食物风味。香气浓重的甜点会使搭配显得沉重。",
-      "brewTip": "92度左右短泡；制成包种茶式时花香先行。",
-      "keep": "密封置于阴凉干燥处，开封后3~6个月内饮用较佳。购买时请确认不是金萱或翠玉。",
+      "brewTip": "92℃左右短泡，包种式花香先开。",
+      "keep": "密封置阴凉干燥处。购买时确认不是金萱或翠玉。",
       "keywords": "硬枝红心 台湾 地方品种 金萱 翠玉 台茶12号 台茶13号 包种 乌龙"
     },
     "zh-TW": {
       "name": "硬枝紅心",
-      "oneLine": "臺灣古老的地方品種——金萱之父、翠玉之母，是臺灣烏龍育種的根。",
+      "oneLine": "臺灣地方品種，金萱父本、翠玉母本，是臺灣烏龍育種的根。",
       "oxidation": "約25%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
       "steepBasis": "92度泡50秒，第二泡35秒，第三泡45秒。",
-      "origin": "臺灣北部石門、坪林一帶長期栽培的地方品種。",
+      "origin": "長期栽培於臺灣北部石門、坪林等丘陵茶園。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。可製包種茶、烏龍茶與紅茶。",
       "story": "硬枝紅心是沒有臺茶編號的臺灣地方品種，因枝條堅硬、芽帶紅色而得名。1938年的雜交中，它與臺農8號育成金萱（臺茶12號）並為父本，又與臺農80號育成翠玉（臺茶13號）並為母本。兩品種均於1981年命名，成為臺灣烏龍的代表，硬枝紅心正是其根源。",
-      "flavor": "清朗花香與淡淡甘甜，茶體扎實。金萱的圓潤甘甜與翠玉高揚的花香都源於此品種。",
+      "flavor": "清朗花香、淡淡甘甜與扎實茶體。",
       "pairing": "適合原味點心、堅果與清淡中餐。清朗花香能切開油膩，扎實茶體承得住食物風味。香氣濃重的甜點會使搭配顯得沉重。",
-      "brewTip": "92度左右短泡；製成包種茶式時花香先行。",
-      "keep": "密封置於陰涼乾燥處，開封後3~6個月內飲用較佳。購買時請確認不是金萱或翠玉。",
+      "brewTip": "92℃左右短泡，包種式花香先開。",
+      "keep": "密封置陰涼乾燥處。購買時確認不是金萱或翠玉。",
       "keywords": "硬枝紅心 臺灣 地方品種 金萱 翠玉 臺茶12號 臺茶13號 包種 烏龍"
     },
-    "originCountryCode": "tw"
+    "originCountryCode": "tw",
+    "x": {
+          "ko": [
+          "위조와 요청으로 가볍게 산화시킨 뒤 살청 덖음·유념·건조하며, 포종식과 우롱식의 산화 정도를 구분합니다.",
+          "단단한 잎 조직을 살려 꽃향을 맑게 남기는 것이 판단 지점이며, 배화는 제작 방식에 따라 절제합니다."
+        ],
+          "en": [
+          "Wither and shake for light oxidation, then pan-fire, roll and dry, distinguishing baozhong and oolong oxidation levels.",
+          "Keep the firm leaf's clear florals; restrain any roast according to the intended style."
+        ],
+          "zh-CN": [
+          "萎凋摇青轻氧化后杀青炒制、揉捻、干燥，区分包种式与乌龙式氧化程度。",
+          "保留坚实叶片的清朗花香，焙火依制作风格节制。"
+        ],
+          "zh-TW": [
+          "萎凋搖青輕氧化後殺青炒製、揉捻、乾燥，區分包種式與烏龍式氧化程度。",
+          "保留堅實葉片的清朗花香，焙火依製作風格節制。"
+        ]
+    }
   },
   {
     "id": "oolong-benshan",
@@ -32822,84 +32914,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 잎을 덜 비벼 향을 가볍게 남깁니다.",
-        "철관음과 같은 안계 지역에서 나지만 향이 가볍고 값이 낮아 ‘철관음의 동생’으로 불립니다."
-      ],
+          "위조·요청·살청 덖음·유념·건조의 안계 우롱 공정을 따르며, 청향형은 산화를 가볍게 하고 농향형은 배화를 더합니다.",
+          "잎을 지나치게 비비지 않아 난꽃 향을 가볍게 남기되 몸통이 비지 않게 균형을 잡습니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled less, dried, which keeps the aroma light.",
-        "From the same Anxi area as Tieguanyin but lighter and cheaper — often called Tieguanyin's younger sibling."
-      ],
+          "Follow Anxi oolong making: withering, shaking, pan-firing, rolling and drying; fragrant style keeps oxidation light, rich style adds roast.",
+          "Avoid over-rolling so orchid aroma stays delicate without leaving the body empty."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 轻揉 → 干燥。",
-        "与铁观音同产安溪，香气较轻、价格更低，俗称“铁观音的弟弟”。"
-      ],
+          "遵循安溪乌龙萎凋、摇青、杀青炒制、揉捻、干燥；清香型轻氧化，浓香型加焙火。",
+          "不过度揉捻，保留淡兰香，同时避免茶体空薄。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 輕揉 → 乾燥。",
-        "與鐵觀音同產安溪，香氣較輕、價格更低，俗稱「鐵觀音的弟弟」。"
-      ]
+          "遵循安溪烏龍萎凋、搖青、殺青炒製、揉捻、乾燥；清香型輕氧化，濃香型加焙火。",
+          "不過度揉捻，保留淡蘭香，同時避免茶體空薄。"
+        ]
     },
     "ko": {
       "name": "본산",
-      "oneLine": "안계 4대 명차 중 하나. 철관음의 동생이라 불리는 가볍고 깨끗한 안계 우롱 — 옅은 난초 향과 풀 향, 가벼운 단맛이 부담 없이 이어집니다.",
+      "oneLine": "안계 본산 품종으로 만든 가벼운 우롱으로, 옅은 난꽃 향과 맑은 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "7회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "복건성 안계, 해발 500~900m.",
+      "origin": "중국 복건성 안계현 서평 일대가 원산지이며 안계 내륙 산지에서 재배됩니다.",
       "process": "위조 → 요청 → 살청 → 가벼운 유념 → 건조.",
       "story": "안계의 옛 재배 품종으로, 철관음보다 향이 얇고 값이 낮아 일상차로 많이 마십니다.",
-      "flavor": "옅은 난초 향과 풀 향, 가벼운 단맛. 철관음보다 힘이 적습니다.",
+      "flavor": "옅은 난꽃 향과 풀 향, 가벼운 단맛을 지니며 철관음보다 몸통이 가볍습니다.",
       "pairing": "밥과 함께 먹는 반찬, 가벼운 중식 볶음 요리와 잘 어울립니다. 옅은 난초 향과 풀 향이 식사의 맛을 방해하지 않고, 가벼운 단맛이 반찬의 간을 부드럽게 받아 줍니다. 철관음보다 힘이 적어 훈제·양념이 진한 요리와는 존재감이 약합니다.",
-      "brewTip": "95도에서 짧게. 잎이 얇아 5포를 넘기면 힘이 빠집니다.",
-      "keep": "밀봉 냉장.",
+      "brewTip": "95℃ 안팎에서 짧게 우리며, 청향형은 향의 맑기를, 농향형은 단향의 지속을 보세요.",
+      "keep": "향이 산소와 습기에 약하므로 밀봉 냉장하세요. 구매 시 철관음과 품종 표기가 다른지 확인하세요.",
       "keywords": "본산 안시 안계 우롱 철관음 동생"
     },
     "en": {
       "name": "Benshan Oolong",
-      "oneLine": "One of the four famous teas of Anxi. The lighter Anxi oolong called Tieguanyin's younger sibling — faint orchid and grass with light sweetness, easy from first sip to last.",
+      "oneLine": "A light Anxi oolong from the Benshan cultivar, with faint orchid aroma and clear sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "7 infusions",
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
-      "origin": "Anxi, Fujian, 500–900 m.",
+      "origin": "Xiping, Anxi County, Fujian, China, with cultivation in inland Anxi districts.",
       "process": "Withered, shaken, fired, lightly rolled, dried.",
       "story": "An old Anxi cultivar, thinner in aroma than Tieguanyin and priced for everyday drinking.",
-      "flavor": "Faint orchid and grass, light sweetness; less body than Tieguanyin.",
+      "flavor": "Faint orchid and grassy notes, light sweetness and a lighter body than Tieguanyin.",
       "pairing": "It pairs well with rice-and-side-dish meals and light Chinese stir-fries. The faint orchid and grass notes never interrupt the food, and the light sweetness softly takes on the sides' seasoning. It has less body than Tieguanyin, so it fades next to smoked or heavily seasoned dishes.",
-      "brewTip": "Short at 95 °C; it thins out past the fifth infusion.",
-      "keep": "Sealed and cold.",
+      "brewTip": "Brew briefly around 95 °C; judge fragrant style by clarity and rich style by lasting sweet heat.",
+      "keep": "Aroma is vulnerable to oxygen and moisture; keep sealed and cold. Check the cultivar statement differs from Tieguanyin when buying.",
       "keywords": "Benshan oolong Anxi lighter Tieguanyin"
     },
     "zh-CN": {
       "name": "本山",
-      "oneLine": "安溪四大名茶之一。被称为铁观音“弟弟”的清爽安溪乌龙——淡淡的兰香与青草气、轻甜，轻松绵长。",
+      "oneLine": "安溪本山品种制成的清淡乌龙，淡兰香与清甜为特征。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "福建安溪，海拔500~900米。",
+      "origin": "中国福建省安溪县西坪一带，内安溪地区亦有栽培。",
       "process": "萎凋 → 摇青 → 炒青 → 轻揉 → 干燥。",
       "story": "安溪传统品种，香薄价低，多做日常口粮茶。",
-      "flavor": "淡兰香与草气，轻甜，力道弱于铁观音。",
+      "flavor": "淡兰香、草气与轻甜，茶体比铁观音轻。",
       "pairing": "与米饭配小菜的餐食和清淡中式小炒都很搭配。淡淡的兰花与青草气息不会打扰食物，轻盈的甘甜柔和地承接小菜的调味。它的体感比铁观音轻，在烟熏或调味浓重的菜肴旁会显得淡薄。",
-      "brewTip": "95度短泡，五泡后转淡。",
-      "keep": "密封冷藏。",
+      "brewTip": "95℃左右短泡，清香型看清澈度，浓香型看热甜延续。",
+      "keep": "香气怕氧气与潮气，密封冷藏。购买时确认品种标注不同于铁观音。",
       "keywords": "本山 安溪 乌龙 铁观音"
     },
     "zh-TW": {
       "name": "本山",
-      "oneLine": "安溪四大名茶之一。被稱為鐵觀音「弟弟」的清爽安溪烏龍——淡淡的蘭香與青草氣、輕甜，輕鬆綿長。",
+      "oneLine": "安溪本山品種製成的清淡烏龍，淡蘭香與清甜為特徵。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "福建安溪，海拔500~900米。",
+      "origin": "中國福建省安溪縣西坪一帶，內安溪地區亦有栽培。",
       "process": "萎凋 → 搖青 → 炒青 → 輕揉 → 乾燥。",
       "story": "安溪傳統品種，香薄價低，多做日常口糧茶。",
-      "flavor": "淡蘭香與草氣，輕甜，力道弱於鐵觀音。",
+      "flavor": "淡蘭香、草氣與輕甜，茶體比鐵觀音輕。",
       "pairing": "很適合搭配白飯配小菜的餐食和清淡的中式炒菜。淡淡的蘭花與青草香不會打斷食物,輕盈的甜味柔和地承接小菜的調味。它的茶體比鐵觀音輕,在煙燻或調味濃重的菜旁會顯得淡薄。",
-      "brewTip": "95度短泡，五泡後轉淡。",
-      "keep": "密封冷藏。",
+      "brewTip": "95℃左右短泡，清香型看清澈度，濃香型看熱甜延續。",
+      "keep": "香氣怕氧氣與潮氣，密封冷藏。購買時確認品種標註不同於鐵觀音。",
       "keywords": "本山 安溪 烏龍 鐵觀音"
     },
     "originCountryCode": "cn"
@@ -32937,84 +33029,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 잎이 두꺼워 향이 진하고 7포까지 갑니다.",
-        "잎이 커서 부처손(佛手)을 닮았다고 해서 이름이 붙었습니다. 복건 영춘 지역의 차입니다."
-      ],
+          "위조 → 요청(주청) → 살청 → 유념·포유 반복 → 건조·배화. 잎이 크고 두꺼워 포유를 여러 차례 반복해 단단히 마는 것이 핵심입니다.",
+          "잎이 불수감을 닮아 이름이 붙었으며, 품종의 뿌리는 안계, 대표 산지는 복건 영춘입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried; the thick leaf holds aroma through many infusions.",
-        "Named for leaves as big as a Buddha's-hand citron; it comes from Yongchun, Fujian."
-      ],
+          "Withering → shaking (zuoqing) → fixation → repeated wrap-rolling → drying and baking. The large, thick leaf needs several rounds of wrap-rolling to tighten.",
+          "Named for a leaf resembling a Buddha's-hand citron; the cultivar comes from Anxi, its defining origin Yongchun, Fujian."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥，叶厚耐泡。",
-        "叶片大如佛手，故名，产自福建永春。"
-      ],
+          "萎凋 → 摇青（做青）→ 杀青 → 反复包揉 → 干燥焙火。叶大而厚，须多次包揉收紧，是关键所在。",
+          "叶形似佛手柑而得名，品种源于安溪，代表产地为福建永春。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥，葉厚耐泡。",
-        "葉片大如佛手，故名，產自福建永春。"
-      ]
+          "萎凋 → 搖青（做青）→ 殺青 → 反覆包揉 → 乾燥焙火。葉大而厚，須多次包揉收緊，是關鍵所在。",
+          "葉形似佛手柑而得名，品種源於安溪，代表產地為福建永春。"
+        ]
     },
     "ko": {
       "name": "영춘불수",
-      "oneLine": "부처손을 닮은 큰 잎으로 만드는 복건 영춘의 우롱 — 배와 감 같은 달콤한 과일 향이 부드럽게 번지고 떫음은 적습니다.",
+      "oneLine": "손바닥만 한 큰 잎으로 만드는 복건 영춘의 우롱으로, 불수감을 닮은 감귤 향에 배와 감의 달콤한 과일 향이 겹칩니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "7회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "복건성 영춘현이 주산지, 해발 500~900m. 품종 원산은 안계입니다.",
+      "origin": "복건성 영춘현 소갱·옥두 일대가 핵심 산지이며 해발 500~900m입니다. 품종의 뿌리는 안계이고, 지리표지 보호를 받는 영춘산이 기준입니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조.",
       "story": "잎이 불수감(佛手柑)을 닮아 이름이 붙었고, 안계에서 영춘으로 전해져 민국 시기에 이미 이름이 알려졌습니다.",
-      "flavor": "배·감 같은 달콤한 과일 향, 부드러운 몸통, 떫음이 적습니다.",
+      "flavor": "감귤 껍질 향 뒤로 배·감 같은 달콤한 과일 향이 이어지고, 둥글고 부드러운 몸통에 떫음이 적습니다. 두세 번째 우림에서 향이 가장 또렷합니다.",
       "pairing": "배와 버터 향 구운 과자, 구운 견과와 잘 어울립니다. 배·감 같은 달콤한 과일 향이 과일의 단맛과 겹치고, 부드러운 몸통과 적은 떫음이 고소한 간식을 편안하게 받쳐 줍니다. 매운 양념 과자는 달콤한 과일 향을 가려 버립니다.",
-      "brewTip": "95도. 잎이 두꺼워 2포부터 향이 열리고 7포까지 갑니다.",
-      "keep": "밀봉 냉장, 개봉 후 한 달 안.",
+      "brewTip": "95℃ 안팎에서 우리세요. 잎이 두꺼워 첫 우림보다 두 번째 우림부터 과일 향이 열리므로, 짧게 여러 번 우려 향의 전개를 보세요.",
+      "keep": "향이 생명이라 습기와 냄새, 산소가 약점입니다. 밀봉해 서늘한 곳에 두고 청향이 강한 차는 냉장해 개봉 후 한 달 안에 마시세요. 구매할 때는 영춘산 표기와 배화 정도를 확인하세요.",
       "keywords": "영춘불수 불수 우롱 푸젠 배향"
     },
     "en": {
       "name": "Yongchun Foshou",
-      "oneLine": "Yongchun's oolong, made from leaves as broad as a Buddha's-hand citron — sweet pear and persimmon fruit, soft-bodied with little astringency.",
+      "oneLine": "Yongchun's oolong, made from palm-sized leaves — citron fragrance layered with the sweet fruit of pear and persimmon.",
       "oxidation": "about 40%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "7 infusions",
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
-      "origin": "Chiefly Yongchun, Fujian, 500–900 m; the cultivar itself comes from Anxi.",
+      "origin": "Sukeng and Yudou in Yongchun, Fujian, at 500–900 m form the core origin. The cultivar comes from Anxi; GI-protected Yongchun lots set the standard.",
       "process": "Withered, shaken, fired, rolled, dried.",
       "story": "Named for a leaf shaped like a Buddha's-hand citron; carried from Anxi to Yongchun and already noted in the Republican era.",
-      "flavor": "Sweet pear and persimmon fruit, soft body, little astringency.",
+      "flavor": "Citron peel followed by sweet pear and persimmon fruit, a round soft body and little astringency; the aroma is clearest in the second and third infusions.",
       "pairing": "It pairs well with pear, buttery baked sweets and roasted nuts. The sweet pear-and-persimmon fruit notes overlap with the fruit's own sweetness, and the soft body and low astringency comfortably carry savory snacks. Spicy seasoned snacks will mask its sweet fruit aroma.",
-      "brewTip": "95 °C; the thick leaf opens from the second infusion and lasts to the seventh.",
-      "keep": "Sealed and cold; use within a month of opening.",
+      "brewTip": "Brew around 95 °C. The thick leaf opens from the second infusion rather than the first, so use short repeated steepings to follow the aroma.",
+      "keep": "Aroma is its life, so moisture, odours and oxygen are the weaknesses. Keep sealed and cool, refrigerate fragrant lots, and drink within a month of opening. Check the Yongchun origin and roast level when buying.",
       "keywords": "Yongchun Foshou oolong Fujian pear aroma"
     },
     "zh-CN": {
       "name": "永春佛手",
-      "oneLine": "用佛手般大叶做的福建永春乌龙——梨与柿子般的甜果香柔和散开，几乎不涩。",
+      "oneLine": "以掌大叶片制成的福建永春乌龙，佛手柑般的柑橘香叠着梨与柿子的甜果香。",
       "oxidation": "约40%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "主产福建永春，海拔500~900米，品种原产安溪。",
+      "origin": "福建永春苏坑、玉斗一带为核心产区，海拔500~900米。品种源于安溪，以受地理标志保护的永春茶为基准。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。",
       "story": "叶形似佛手柑而得名，由安溪传入永春，民国时期已见名气。",
-      "flavor": "梨、柿般的熟果甜，汤体柔，涩轻。",
+      "flavor": "柑橘皮香之后是梨、柿般的甜果香，汤体圆润柔和，涩感轻，第二、三泡香气最明晰。",
       "pairing": "与梨、黄油烘焙甜点和烤坚果都很搭配。梨与柿子般的甜美果香与水果自身的甘甜重叠，柔和的体感与低涩感舒适地承载咸香小吃。辛辣调味小吃会掩盖它甜美的水果香。",
-      "brewTip": "95度，叶厚，第二泡起香，可到七泡。",
-      "keep": "密封冷藏，开封后一个月内用完。",
+      "brewTip": "以95℃左右冲泡。叶厚，第一泡不如第二泡果香舒展，宜短泡多次，看香气展开。",
+      "keep": "香气是其生命，受潮、异味与氧气是弱点。密封阴凉存放，清香型宜冷藏，开封后一个月内饮完。购买时确认永春产地与焙火程度。",
       "keywords": "永春佛手 佛手 乌龙 福建 梨香"
     },
     "zh-TW": {
       "name": "永春佛手",
-      "oneLine": "用佛手般大葉做的福建永春烏龍——梨與柿子般的甜果香柔和散開，幾乎不澀。",
+      "oneLine": "以掌大葉片製成的福建永春烏龍，佛手柑般的柑橘香疊著梨與柿子的甜果香。",
       "oxidation": "約40%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "主產福建永春，海拔500~900米，品種原產安溪。",
+      "origin": "福建永春蘇坑、玉斗一帶為核心產區，海拔500~900米。品種源於安溪，以受地理標誌保護的永春茶為基準。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。",
       "story": "葉形似佛手柑而得名，由安溪傳入永春，民國時期已見名氣。",
-      "flavor": "梨、柿般的熟果甜，湯體柔，澀輕。",
+      "flavor": "柑橘皮香之後是梨、柿般的甜果香，湯體圓潤柔和，澀感輕，第二、三泡香氣最明晰。",
       "pairing": "很適合搭配梨子、奶油烘焙甜點和烘烤堅果。梨子與柿子般的甜美果香與水果本身的甜味重疊,柔和的茶體與低澀感能從容承接鹹香小吃。辛辣調味的小吃會掩蓋它甜美的果香。",
-      "brewTip": "95度，葉厚，第二泡起香，可到七泡。",
-      "keep": "密封冷藏，開封後一個月內用完。",
+      "brewTip": "以95℃左右沖泡。葉厚，第一泡不如第二泡果香舒展，宜短泡多次，看香氣展開。",
+      "keep": "香氣是其生命，受潮、異味與氧氣是弱點。密封陰涼存放，清香型宜冷藏，開封後一個月內飲完。購買時確認永春產地與焙火程度。",
       "keywords": "永春佛手 佛手 烏龍 福建 梨香"
     },
     "originCountryCode": "cn"
@@ -33052,84 +33144,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념(구형) → 건조 → 숯불 배화. 배화를 여러 번 반복합니다.",
-        "타이베이 무자 지역에서 19세기 말부터 만들어진 철관음입니다. 오랫동안 숯불에 배화해 두는 방식이 특징입니다."
-      ],
+          "위조 → 요청(주청) → 살청 → 포유(구형) → 건조 → 숯불 배화 반복. 열을 나누어 여러 번 배화하며 탄 향 없이 단맛을 끌어내는 판단이 핵심입니다.",
+          "1895년 장내묘가 안계에서 묘목을 들여온 데서 시작됐으며, 1919년 3천 주를 보급해 무자에 뿌리내렸습니다."
+        ],
       "en": [
-        "Withered, shaken, fired, ball-rolled, dried, then baked over charcoal in repeated rounds.",
-        "Tieguanyin made in Muzha, Taipei since the late 19th century, and known for long charcoal baking."
-      ],
+          "Withering → shaking → fixation → wrap-rolling into balls → drying → repeated charcoal baking. Dividing the heat across rounds to draw out sweetness without char is the key judgement.",
+          "It began with Zhang Naimiao's 1895 importation of saplings from Anxi; three thousand more were distributed in 1919, rooting the cultivar in Muzha."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉球 → 干燥 → 炭焙，多次复焙。",
-        "台北木栅自清末制作铁观音，以长时间炭焙著称。"
-      ],
+          "萎凋 → 摇青 → 杀青 → 包揉成球 → 干燥 → 反复炭焙。将火力分多次进行、引出甘甜而不焦，是关键判断。",
+          "始于1895年张迺妙自安溪引苗，1919年再分发三千株，品种由此扎根木栅。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥 → 炭焙，多次復焙。",
-        "臺北木柵自清末製作鐵觀音，以長時間炭焙著稱。"
-      ]
+          "萎凋 → 搖青 → 殺青 → 包揉成球 → 乾燥 → 反覆炭焙。將火力分多次進行、引出甘甜而不焦，是關鍵判斷。",
+          "始於1895年張迺妙自安溪引苗，1919年再分發三千株，品種由此扎根木柵。"
+        ]
     },
     "ko": {
       "name": "철관음 (목책)",
-      "oneLine": "19세기 말부터 타이베이 무자에서 숯불에 오래 배화한 철관음 — 구운 과일과 캐러멜의 진한 단맛 끝에 옅은 탄 향이 남습니다.",
+      "oneLine": "타이베이 무자에서 숯불 배화를 반복해 만드는 철관음으로, 구운 과일과 캐러멜의 진한 단맛에 후운이 길게 남습니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "8회",
       "steepBasis": "98도에서 35초, 2포 20초, 3포 25초.",
-      "origin": "타이베이시 원산·무자 일대, 해발 300~500m.",
+      "origin": "타이베이시 원산·무자 일대 해발 300~500m의 낮은 구릉이 산지입니다. 안계에서 들여온 철관음 품종을 쓰며, 고도보다 배화 기술이 개성을 결정합니다.",
       "process": "위조 → 요청 → 살청 → 구형 유념 → 건조 → 숯불 배화.",
       "story": "1919년 장내묘·장내건 형제가 복건 안계에서 철관음 묘목을 들여와 무자에 심은 것이 시작으로, 총독부 공진회에서 1등을 받으며 이름이 알려졌습니다. 지금도 소규모 농가가 숯불 배화를 이어갑니다.",
-      "flavor": "구운 과일과 캐러멜, 진한 단맛, 끝에 옅은 탄 향.",
+      "flavor": "구운 과일과 캐러멜, 견과 향 뒤로 묵직한 단맛이 깔리고 목 넘김 뒤 후운이 깁니다. 끝에 옅은 탄 향이 남되 쓴맛이 앞에 서면 과배화입니다.",
       "pairing": "구운 견과와 캐러멜 디저트, 진한 중식 요리와 잘 어울립니다. 구운 과일과 캐러멜의 향이 디저트의 단맛과 겹치고, 진한 단맛이 기름진 중식의 풍미에도 밀리지 않습니다. 끝에 남는 옅은 탄 향 때문에 섬세한 생과일과는 결이 맞지 않습니다.",
-      "brewTip": "98도에서 세차 후 마십니다. 배화한 차는 2포부터 단맛이 살아납니다.",
-      "keep": "밀봉해 서늘하게. 배화 향은 몇 해 두면 더 둥글어집니다.",
+      "brewTip": "98℃ 안팎의 뜨거운 물로 세차한 뒤 우리세요. 단단히 말린 잎이라 두 번째 우림부터 단맛이 본격적으로 열립니다.",
+      "keep": "배화한 차는 습기와 냄새가 약점입니다. 밀봉해 서늘한 곳에 두면 몇 해에 걸쳐 배화 향이 둥글어집니다. 구매할 때는 무자산 표기와 배화 정도를 확인하세요.",
       "keywords": "목책 철관음 무자 타이베이 숯불배화"
     },
     "en": {
       "name": "Tieguanyin (Muzha)",
-      "oneLine": "Muzha's Tieguanyin, charcoal-baked long and often since the late 19th century — roasted fruit and caramel sweetness with a light char at the end.",
+      "oneLine": "Muzha's Tieguanyin, baked repeatedly over charcoal — roasted fruit and caramel over a deep sweetness with a long throat finish.",
       "oxidation": "about 45%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "8 infusions",
       "steepBasis": "98 °C: 35 seconds, then 20, then 25.",
-      "origin": "Wenshan and Muzha, Taipei, 300–500 m.",
+      "origin": "The low hills of Wenshan and Muzha, Taipei, at 300–500 m. It uses the Tieguanyin cultivar brought from Anxi; baking skill, not altitude, decides its character.",
       "process": "Withered, shaken, fired, ball-rolled, dried, charcoal-baked.",
       "story": "In 1919 the Zhang brothers brought Tieguanyin cuttings from Anxi in Fujian and planted them in Muzha; the tea took first prize at a governor-general's exhibition and made its name. Small farms still bake over charcoal.",
-      "flavor": "Roasted fruit, caramel, deep sweetness, a light char at the end.",
+      "flavor": "Roasted fruit, caramel and nuts over a heavy sweetness, with a long finish after swallowing. A faint char may remain, but bitterness in front means over-baking.",
       "pairing": "It pairs well with roasted nuts, caramel desserts and rich Chinese food. The roasted-fruit and caramel notes overlap with the desserts' sweetness, and the deep sweetness holds its own against greasy dishes. The light char at the end runs against delicate fresh fruit.",
-      "brewTip": "98 °C, rinse first; sweetness comes from the second infusion.",
-      "keep": "Sealed and cool; the bake rounds out over a few years.",
+      "brewTip": "Rinse first, then brew with water around 98 °C. The tightly rolled leaf opens properly from the second infusion.",
+      "keep": "Moisture and odours are the weaknesses of a baked tea. Sealed and cool, its roast rounds out over a few years. Check the Muzha origin and roast level when buying.",
       "keywords": "Muzha Tieguanyin Taipei charcoal baked oolong"
     },
     "zh-CN": {
       "name": "木栅铁观音",
-      "oneLine": "19世纪末以来在台北木栅长时间炭焙的铁观音——烤果与焦糖的浓甜，末尾留一点炭香。",
+      "oneLine": "台北木栅反复炭焙的铁观音，烤果与焦糖的浓甜之后喉韵悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "8泡",
       "steepBasis": "98度泡35秒，第二泡20秒，第三泡25秒。",
-      "origin": "台北文山、木栅一带，海拔300~500米。",
+      "origin": "台北文山、木栅一带海拔300~500米低丘为产区。用自安溪引入的铁观音品种，个性由焙火技术而非海拔决定。",
       "process": "萎凋 → 摇青 → 炒青 → 揉球 → 干燥 → 炭焙。",
       "story": "1919年张乃妙、张乃干兄弟从福建安溪引入铁观音苗木种于木栅，在总督府共进会获一等奖而成名；如今仍有小农以炭火慢焙。",
-      "flavor": "烤果与焦糖，甜厚，尾端微带焙火气。",
+      "flavor": "烤果、焦糖与坚果香下铺醇厚甘甜，咽后喉韵长。尾端可微带炭香，苦味居前则为过焙。",
       "pairing": "与烤坚果、焦糖甜点和丰盛中餐都很搭配。烤果与焦糖香气与甜点的甜味重叠，深厚的甘甜在油腻菜肴旁不落下风。尾段轻微的焦香与精致新鲜水果相违。",
-      "brewTip": "98度洗茶后饮用，第二泡起出甜。",
-      "keep": "密封阴凉，焙火香随年份转圆。",
+      "brewTip": "先洗茶，再以98℃左右热水冲泡。紧结茶球第二泡起甘甜才充分展开。",
+      "keep": "焙火茶怕潮与异味。密封阴凉存放，焙火香随年份转圆。购买时确认木栅产地与焙火程度。",
       "keywords": "木栅铁观音 台北 炭焙 乌龙"
     },
     "zh-TW": {
       "name": "木柵鐵觀音",
-      "oneLine": "19世紀末以來在臺北木柵長時間炭焙的鐵觀音——烤果與焦糖的濃甜，末尾留一點炭香。",
+      "oneLine": "臺北木柵反覆炭焙的鐵觀音，烤果與焦糖的濃甜之後喉韻悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "8泡",
       "steepBasis": "98度泡35秒，第二泡20秒，第三泡25秒。",
-      "origin": "臺北文山、木柵一帶，海拔300~500米。",
+      "origin": "臺北文山、木柵一帶海拔300~500米低丘為產區。用自安溪引入的鐵觀音品種，個性由焙火技術而非海拔決定。",
       "process": "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥 → 炭焙。",
       "story": "1919年張乃妙、張乃干兄弟從福建安溪引入鐵觀音苗木種於木柵，在總督府共進會獲一等獎而成名；如今仍有小農以炭火慢焙。",
-      "flavor": "烤果與焦糖，甜厚，尾端微帶焙火氣。",
+      "flavor": "烤果、焦糖與堅果香下鋪醇厚甘甜，咽後喉韻長。尾端可微帶炭香，苦味居前則為過焙。",
       "pairing": "很適合搭配烘烤堅果、焦糖甜點和豐盛的中菜。烘烤水果與焦糖的香氣與甜點的甜味重疊,深沉的甜味在油膩的菜旁也站得住。尾韻輕微的焦香與精緻的新鮮水果相逆。",
-      "brewTip": "98度洗茶後飲用，第二泡起出甜。",
-      "keep": "密封陰涼，焙火香隨年份轉圓。",
+      "brewTip": "先洗茶，再以98℃左右熱水沖泡。緊結茶球第二泡起甘甜才充分展開。",
+      "keep": "焙火茶怕潮與異味。密封陰涼存放，焙火香隨年份轉圓。購買時確認木柵產地與焙火程度。",
       "keywords": "木柵鐵觀音 臺北 炭焙 烏龍"
     },
     "originCountryCode": "tw"
@@ -33167,84 +33259,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 나무 한 그루에서 한 향을 냅니다.",
-        "광동 조주 봉황산의 단총 가운데 가장 널리 퍼진 향형입니다. 꿀과 난초 향이 겹칩니다."
-      ],
+          "쇄청 → 량청 → 요청(주청) 반복 → 살청 → 유념 → 건조 → 가벼운 배화. 잎 가장자리를 상하게 해 향형을 끌어내는 요청의 반복이 핵심입니다.",
+          "봉황수선 군체종에서 선발한 개체를 늘린 계통들로, 꿀과 난초 향이 겹치는 향형입니다. 단총 열 가지 향형 중 가장 널리 심어졌습니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked; each old bush gives its own aroma.",
-        "The most widely planted aroma type among the Phoenix dancong of Chaozhou, Guangdong: honey over orchid."
-      ],
+          "Sun-withering → cooling → repeated shaking → fixation → rolling → drying → light baking. Repeated shaking that wounds the leaf margins and draws out the aroma type is the core.",
+          "Lines selected from the Fenghuang Shuixian population, layering honey over orchid; the most widely planted of the ten dancong aroma types."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，一树一香。",
-        "潮州凤凰单丛中最普及的香型，蜜香叠兰香。"
-      ],
+          "晒青 → 晾青 → 反复摇青 → 杀青 → 揉捻 → 干燥 → 轻焙火。反复摇青损伤叶缘、引出香型，是核心所在。",
+          "株系选自凤凰水仙群体种，蜜香叠兰香，是单丛十大香型中种植最广者。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，一樹一香。",
-        "潮州鳳凰單叢中最普及的香型，蜜香疊蘭香。"
-      ]
+          "曬青 → 晾青 → 反覆搖青 → 殺青 → 揉捻 → 乾燥 → 輕焙火。反覆搖青損傷葉緣、引出香型，是核心所在。",
+          "株系選自鳳凰水仙群體種，蜜香疊蘭香，是單叢十大香型中種植最廣者。"
+        ]
     },
     "ko": {
       "name": "밀란향 단총",
-      "oneLine": "봉황단총에서 가장 널리 퍼진 향형, 꿀과 난초가 겹치는 차 — 진한 몸통 위로 달콤한 향이 길게 여운을 남깁니다.",
+      "oneLine": "봉황단총에서 가장 널리 심어진 향형으로, 꿀 같은 단맛 위로 난초 향이 겹쳐 회감이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "10회 이상",
       "steepBasis": "98도에서 25초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동 조주 봉황산 우동 일대 해발 600~1,200m가 핵심 산지입니다. 봉황수선 군체종에서 선발한 계통을 쓰며, 나무 나이와 고도에 따라 농도가 갈립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "봉황산에서는 나무마다 향이 달라 나무에 이름을 붙여 따로 만드는 관행이 이어집니다.",
-      "flavor": "꿀 같은 단맛과 난초 향, 진한 몸통, 여운이 깁니다.",
+      "flavor": "꿀 향이 먼저 번지고 난초 향이 겹치며, 진하고 순한 맛 뒤로 회감과 산운이 이어집니다. 우림이 거듭될수록 단맛과 몸통이 앞에 섭니다.",
       "pairing": "신선한 과일과 꿀을 넣은 디저트, 진한 중식과 잘 어울립니다. 꿀 같은 단맛과 난초 향이 과일의 향과 어우러지고, 진한 몸통과 긴 여운이 기름진 요리의 맛을 끝까지 받쳐 줍니다. 신맛이 강한 절임류와는 단맛의 흐름이 끊기기 쉽습니다.",
-      "brewTip": "98도. 잎을 많이 넣고 짧게 여러 번. 4포부터 꿀 향이 짙어집니다.",
-      "keep": "밀봉해 서늘하게. 향이 날아가지 않게 소분합니다.",
+      "brewTip": "98℃ 안팎에서 잎을 넉넉히 넣고 짧게 여러 번 우리세요. 오래 담그면 떫음이 튀어 꿀과 난초의 층이 무너집니다.",
+      "keep": "향형이 생명이라 습기와 냄새, 산소가 약점입니다. 밀봉해 서늘한 곳에 두고 소분해 개봉 후 빨리 마시세요. 구매할 때는 산지 고도와 채엽 계절을 확인하세요.",
       "keywords": "밀란향 봉황단총 차오저우 우롱 꿀향"
     },
     "en": {
       "name": "Mi Lan Xiang Dancong",
-      "oneLine": "The most widely planted Phoenix dancong aroma, honey laid over orchid — a full body carrying its sweet fragrance into a long finish.",
+      "oneLine": "The most widely planted Phoenix dancong aroma type — orchid layered over honeyed sweetness, with a long returning sweetness.",
       "oxidation": "about 45%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "10+ infusions",
       "steepBasis": "98 °C: 25 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Wudong on Phoenix Mountain, Chaozhou, Guangdong, at 600–1,200 m is the core origin. Lines are selected from the Fenghuang Shuixian population; density varies with bush age and altitude.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "On Phoenix Mountain each old bush has its own aroma and is picked and made separately.",
-      "flavor": "Honeyed sweetness, orchid, full body, a long finish.",
+      "flavor": "Honey spreads first, orchid layers over it, and returning sweetness and mountain character follow the rich, smooth taste. Later infusions bring sweetness and body forward.",
       "pairing": "It pairs well with fresh fruit, honey desserts and rich Chinese dishes. The honeyed sweetness and orchid aroma mingle with the fruit, and the full body and long finish carry rich dishes to the end. Strongly sour pickles can interrupt that flow of sweetness.",
-      "brewTip": "98 °C, lots of leaf, short repeated infusions; honey deepens from the fourth.",
-      "keep": "Sealed and cool; split into small lots so the aroma stays.",
+      "brewTip": "Use plenty of leaf at around 98 °C in short repeated infusions. Long steeping makes astringency jump and collapses the honey-orchid layers.",
+      "keep": "Aroma type is everything, so moisture, odours and oxygen are the weaknesses. Keep sealed and cool in small lots and drink soon after opening. Check garden altitude and picking season when buying.",
       "keywords": "Mi Lan Xiang dancong Phoenix oolong Chaozhou honey orchid"
     },
     "zh-CN": {
       "name": "蜜兰香单丛",
-      "oneLine": "凤凰单丛里最常见的香型，蜜香叠着兰香——醇厚的茶身托着甜香，余韵悠长。",
+      "oneLine": "凤凰单丛种植最广的香型，兰香叠于蜜般甘甜之上，回甘悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "10泡以上",
       "steepBasis": "98度泡25秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山乌岽一带海拔600~1200米为核心产区。株系选自凤凰水仙群体种，浓度随树龄与海拔而异。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙。",
       "story": "凤凰山一树一香，老丛单独采制并各取其名。",
-      "flavor": "蜜甜与兰香，汤体厚，余韵长。",
+      "flavor": "蜜香先散，兰香叠加，浓醇滋味之后回甘与山韵相续。后段冲泡甘甜与汤体居前。",
       "pairing": "与新鲜水果、蜂蜜甜点和丰盛中餐都很搭配。蜜般的甘甜与兰花香与水果交融，饱满的体感与悠长尾韵能承载丰盛菜肴到最后。酸味强的泡菜可能打断这股甜味的流动。",
-      "brewTip": "98度多投茶短泡，第四泡起蜜香更浓。",
-      "keep": "密封阴凉，小包分装保香。",
+      "brewTip": "以98℃左右多投茶、短泡多次。久浸会使涩感突出，蜜兰层次随之崩塌。",
+      "keep": "香型是其生命，受潮、异味与氧气是弱点。密封阴凉、小包分装，开封后尽快饮用。购买时确认海拔与采摘季节。",
       "keywords": "蜜兰香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "蜜蘭香單叢",
-      "oneLine": "鳳凰單叢裡最常見的香型，蜜香疊著蘭香——醇厚的茶身托著甜香，餘韻悠長。",
+      "oneLine": "鳳凰單叢種植最廣的香型，蘭香疊於蜜般甘甜之上，回甘悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "10泡以上",
       "steepBasis": "98度泡25秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山烏岽一帶海拔600~1200米為核心產區。株系選自鳳凰水仙群體種，濃度隨樹齡與海拔而異。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙。",
       "story": "鳳凰山一樹一香，老叢單獨採制並各取其名。",
-      "flavor": "蜜甜與蘭香，湯體厚，餘韻長。",
+      "flavor": "蜜香先散，蘭香疊加，濃醇滋味之後回甘與山韻相續。後段沖泡甘甜與湯體居前。",
       "pairing": "很適合搭配新鮮水果、蜂蜜甜點和豐盛的中菜。蜂蜜般的甜味與蘭花香與水果交融,飽滿的茶體與悠長尾韻能把豐盛的菜承接到最後。酸味強的泡菜可能打斷這股甜味的流動。",
-      "brewTip": "98度多投茶短泡，第四泡起蜜香更濃。",
-      "keep": "密封陰涼，小包分裝保香。",
+      "brewTip": "以98℃左右多投茶、短泡多次。久浸會使澀感突出，蜜蘭層次隨之崩塌。",
+      "keep": "香型是其生命，受潮、異味與氧氣是弱點。密封陰涼、小包分裝，開封後盡快飲用。購買時確認海拔與採摘季節。",
       "keywords": "蜜蘭香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -33282,84 +33374,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
-        "이름은 거칠지만 향은 은은한 꽃 향이라 ‘은화향(銀花香)’으로도 부릅니다. 원래 이름은 재배지 흙 이름에서 왔다는 이야기가 전합니다."
-      ],
+          "쇄청 → 량청 → 요청(주청) 반복 → 살청 → 유념 → 건조 → 가벼운 배화. 맑은 꽃향을 가리지 않는 선에서 배화하는 판단이 핵심입니다.",
+          "이름은 거칠지만 향은 인동꽃을 닮아 2014년 은화향이라는 이름이 새로 붙었으며, 두 이름이 병행됩니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked.",
-        "The rough name hides a silvery floral aroma, so it is also sold as 'Yin Hua Xiang' (silver flower)."
-      ],
+          "Sun-withering → cooling → repeated shaking → fixation → rolling → drying → light baking. Baking only within the limit that keeps the clear flowers is the key judgement.",
+          "The coarse name hides a honeysuckle-like fragrance; renamed Yin Hua Xiang in 2014, the two names now run in parallel."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙。",
-        "名字粗俗，香气却是清雅银花香，故又称“银花香”。"
-      ],
+          "晒青 → 晾青 → 反复摇青 → 杀青 → 揉捻 → 干燥 → 轻焙火。在不掩盖清花香的限度内焙火，是关键判断。",
+          "名字粗俗而香似金银花，2014年新名银花香，两名并行。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙。",
-        "名字粗俗，香氣卻是清雅銀花香，故又稱「銀花香」。"
-      ]
+          "曬青 → 晾青 → 反覆搖青 → 殺青 → 揉捻 → 乾燥 → 輕焙火。在不掩蓋清花香的限度內焙火，是關鍵判斷。",
+          "名字粗俗而香似金銀花，2014年新名銀花香，兩名並行。"
+        ]
     },
     "ko": {
       "name": "압시 우롱",
-      "oneLine": "거친 이름과 달리 은화향이라 불리는 봉황단총 — 은방울꽃 같은 청량한 꽃 향과 산뜻한 단맛이 길게 이어집니다.",
+      "oneLine": "거친 이름과 달리 은화향이라 불리는 봉황단총으로, 인동꽃 같은 청량한 꽃향과 산뜻한 단맛이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "10회 이상",
       "steepBasis": "98도에서 25초, 2포 15초, 3포 20초.",
-      "origin": "광동성 조주 봉황산, 해발 800~1,200m.",
+      "origin": "광동 조주 봉황산 봉계 평갱두 일대가 모수의 고향으로 알려져 있습니다. 재배가 넓어져 산지 고도와 나무 나이에 따라 향의 맑음이 갈립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "흙이 오리 똥처럼 보여 ‘압시향’이라 불렀다는 설과, 좋은 차나무를 숨기려 일부러 거친 이름을 붙였다는 설이 전합니다. 2014년에는 공식 이름이 ‘은화향(銀花香)’으로 바뀌었습니다.",
-      "flavor": "은방울꽃 같은 청량한 꽃 향, 산뜻한 단맛, 여운이 깁니다.",
+      "flavor": "인동꽃 같은 청량한 꽃향에 산뜻한 단맛과 빠른 회감이 이어집니다. 두 번째 우림에서 꽃향이 가장 맑게 서는 경우가 많습니다.",
       "pairing": "가벼운 디저트와 배·참외 같은 과일, 단독 음용과 잘 어울립니다. 은방울꽃 같은 청량한 꽃향이 담백한 간식 곁에서 맑게 퍼지고, 산뜻한 단맛이 입안을 가볍게 정리합니다. 진한 초콜릿 디저트는 이 섬세한 꽃향을 덮어 버립니다.",
-      "brewTip": "98도에서 짧게. 2포에서 꽃 향이 가장 맑습니다.",
-      "keep": "밀봉해 서늘하게, 소분 보관.",
+      "brewTip": "98℃ 안팎에서 짧게 여러 번 우리세요. 오래 담그면 떫음이 튀어 청량한 꽃향이 무너집니다.",
+      "keep": "맑은 꽃향이 생명이라 습기와 냄새, 산소가 약점입니다. 밀봉해 서늘한 곳에 두고 소분해 개봉 후 빨리 마시세요. 구매할 때는 산지 고도를 확인하세요.",
       "keywords": "압시향 은화향 봉황단총 차오저우"
     },
     "en": {
       "name": "Ya Shi Xiang",
-      "oneLine": "A Phoenix dancong whose rough name hides a 'silver flower' aroma — cool lily-of-the-valley florals and bright sweetness, long in the finish.",
+      "oneLine": "A Phoenix dancong whose coarse name hides a 'silver flower' fragrance — cool honeysuckle florals and bright sweetness, long in the finish.",
       "oxidation": "about 45%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "10+ infusions",
       "steepBasis": "98 °C: 25 seconds, then 15, then 20.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 800–1,200 m.",
+      "origin": "Pingkengtou in Fengxi, on Phoenix Mountain, Chaozhou, Guangdong, is the mother bush's home. As planting expands, aromatic clarity varies with altitude and bush age.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "The name is said to come from soil that looked like duck droppings — or to be a deliberately coarse name hiding a fine bush. In 2014 it was officially renamed Yin Hua Xiang (silver flower fragrance).",
-      "flavor": "Cool lily-of-the-valley florals, bright sweetness, a long finish.",
+      "flavor": "Cool honeysuckle florals with bright sweetness and a quick returning sweetness; the flowers often stand clearest in the second infusion.",
       "pairing": "It suits light desserts, fruit such as pear and Korean melon, and drinking on its own. The cool lily-of-the-valley florals spread clearly beside plain snacks, and the bright sweetness lightly tidies the palate. Rich chocolate desserts will bury this delicate floral note.",
-      "brewTip": "Short at 98 °C; the clearest flowers are in the second infusion.",
-      "keep": "Sealed, cool, in small lots.",
+      "brewTip": "Brew short and often at around 98 °C. Long steeping makes astringency jump and collapses the cool floral note.",
+      "keep": "Clear florals are its life, so moisture, odours and oxygen are the weaknesses. Keep sealed and cool in small lots and drink soon after opening. Check garden altitude when buying.",
       "keywords": "Ya Shi Xiang duck shit aroma dancong silver flower oolong"
     },
     "zh-CN": {
       "name": "鸭屎香",
-      "oneLine": "名字粗俗却别称“银花香”的凤凰单丛——铃兰般清凉的花香与明快的甜，绵长不散。",
+      "oneLine": "名字粗俗却别称银花香的凤凰单丛，金银花般清凉花香与明快甘甜绵长相续。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "10泡以上",
       "steepBasis": "98度泡25秒，第二泡15秒，第三泡20秒。",
-      "origin": "广东潮州凤凰山，海拔800~1200米。",
+      "origin": "广东潮州凤凰山凤溪坪坑头一带为母树故乡。种植扩大后，香气清澈度随海拔与树龄而异。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙。",
       "story": "相传因土色像鸭屎得名，也有一说是故意取粗名藏好树。2014年正式更名为“银花香”。",
-      "flavor": "铃兰般的清花香，甜爽，余韵长。",
+      "flavor": "金银花般清凉花香，甘甜明快，回甘迅速，第二泡花香往往最清。",
       "pairing": "适合清淡甜点、梨和甜瓜等水果，以及单独饮用。清凉的铃兰花香在朴素小吃旁清晰舒展，明亮的甘甜轻轻收拾口腔。浓郁巧克力甜点会掩埋这份细腻的花香。",
-      "brewTip": "98度短泡，第二泡花香最清。",
-      "keep": "密封阴凉，小包分装。",
+      "brewTip": "以98℃左右短泡多次。久浸会使涩感突出，清凉花香随之崩塌。",
+      "keep": "清花香是其生命，受潮、异味与氧气是弱点。密封阴凉、小包分装，开封后尽快饮用。购买时确认海拔。",
       "keywords": "鸭屎香 银花香 凤凰单丛 潮州"
     },
     "zh-TW": {
       "name": "鴨屎香",
-      "oneLine": "名字粗俗卻別稱「銀花香」的鳳凰單叢——鈴蘭般清涼的花香與明快的甜，綿長不散。",
+      "oneLine": "名字粗俗卻別稱銀花香的鳳凰單叢，金銀花般清涼花香與明快甘甜綿長相續。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "10泡以上",
       "steepBasis": "98度泡25秒，第二泡15秒，第三泡20秒。",
-      "origin": "廣東潮州鳳凰山，海拔800~1200米。",
+      "origin": "廣東潮州鳳凰山鳳溪坪坑頭一帶為母樹故鄉。種植擴大後，香氣清澈度隨海拔與樹齡而異。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙。",
       "story": "相傳因土色像鴨屎得名，也有一說是故意取粗名藏好樹。2014年正式更名為「銀花香」。",
-      "flavor": "鈴蘭般的清花香，甜爽，餘韻長。",
+      "flavor": "金銀花般清涼花香，甘甜明快，回甘迅速，第二泡花香往往最清。",
       "pairing": "適合清淡甜點、梨子和瓜類水果,也適合獨自飲用。清涼的鈴蘭花香在清淡小吃旁清晰散開,明亮的甜味輕輕收拾味蕾。濃郁的巧克力甜點會埋沒這份細緻的花香。",
-      "brewTip": "98度短泡，第二泡花香最清。",
-      "keep": "密封陰涼，小包分裝。",
+      "brewTip": "以98℃左右短泡多次。久浸會使澀感突出，清涼花香隨之崩塌。",
+      "keep": "清花香是其生命，受潮、異味與氧氣是弱點。密封陰涼、小包分裝，開封後盡快飲用。購買時確認海拔。",
       "keywords": "鴨屎香 銀花香 鳳凰單叢 潮州"
     },
     "originCountryCode": "cn"
@@ -33397,84 +33489,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 산화가 깊어 수색이 붉습니다.",
-        "산화를 60% 안팎까지 올리고 배화한 대만의 전통식 우롱입니다. 1970년대 이후 가벼운 우롱에 밀려 줄었습니다."
-      ],
+          "위조 → 요청(주청) → 살청 → 포유 → 건조 → 숯불 배화. 산화를 중·고도까지 올리고 배화와 균형을 맞추는 판단이 핵심입니다.",
+          "1987년 계야가 전통 동정 양식을 청향형과 구분하기 위해 붙인 이름으로, 홍향·홍수·효향이 기준입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, baked; deeper oxidation gives the red liquor its name.",
-        "Taiwan's older style, oxidised to around 60% and baked; it lost ground to light oolong from the 1970s."
-      ],
+          "Withering → shaking → fixation → wrap-rolling → drying → charcoal baking. Raising oxidation to a medium-heavy degree and balancing it with the bake is the key judgement.",
+          "Named by Ji Ye in 1987 to distinguish traditional Dongding style from fragrant style; red fragrance, red liquor and oxidation fragrance are its marks."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，氧化深，汤色偏红。",
-        "台湾传统式乌龙，氧化约60%并焙火，1970年代后为轻发酵乌龙取代。"
-      ],
+          "萎凋 → 摇青 → 杀青 → 包揉 → 干燥 → 炭焙。将氧化推至中重度并与焙火平衡，是关键判断。",
+          "1987年季野为区别传统冻顶式样与清香型而命名，红香、红水、酵香为其基准。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，氧化深，湯色偏紅。",
-        "臺灣傳統式烏龍，氧化約60%並焙火，1970年代後為輕發酵烏龍取代。"
-      ]
+          "萎凋 → 搖青 → 殺青 → 包揉 → 乾燥 → 炭焙。將氧化推至中重度並與焙火平衡，是關鍵判斷。",
+          "1987年季野為區別傳統凍頂式樣與清香型而命名，紅香、紅水、酵香為其基準。"
+        ]
     },
     "ko": {
       "name": "홍수 우롱",
-      "oneLine": "산화를 60% 안팎까지 올린 대만 옛 방식의 우롱 — 붉은 수색 위로 잘 익은 과일과 꿀, 구운 향이 홍차처럼 진하게 납니다.",
+      "oneLine": "산화를 깊이 올리고 숯불 배화한 대만 동정의 전통 양식으로, 붉은 기 도는 수색에 익은 과일과 꿀 향이 진합니다.",
       "oxidation": "약 60%",
       "ratioNote": "150ml에 6g",
       "rounds": "7회",
       "steepBasis": "95도에서 40초, 2포 25초, 3포 30초.",
-      "origin": "난터우·자이 일대, 해발 600~1,200m.",
+      "origin": "난터우 녹곡 동정 일대 해발 600~1,200m가 중심 산지입니다. 청심오룡의 성숙한 잎을 쓰며, 대동 녹야의 홍우롱과는 다른 차입니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "1970년대 이후 가볍게 만든 고산 우롱이 인기를 얻으면서 생산이 크게 줄었습니다.",
-      "flavor": "잘 익은 과일과 꿀, 구운 향. 홍차에 가까운 진한 수색입니다.",
+      "flavor": "잘 익은 과일과 꿀, 구운 향이 겹치고 수색은 황금색에서 옅은 붉은색 사이입니다. 진하게 우려도 떫음이 거칠지 않고 후운이 깁니다.",
       "pairing": "구운 과자와 말린 과일, 숙성 치즈와 잘 어울립니다. 잘 익은 과일과 꿀, 구운 향이 말린 과일의 농축된 단맛과 겹치고, 홍차에 가까운 진한 수색만큼 바디도 단단합니다. 상큼한 샐러드와는 진한 단맛이 따로 놀기 쉽습니다.",
-      "brewTip": "95도에서 40초. 진하게 우려도 떫음이 적습니다.",
-      "keep": "밀봉해 서늘하게. 배화한 차는 오래 둘수록 부드러워집니다.",
+      "brewTip": "95℃ 안팎에서 우리세요. 산화와 배화가 깊어 진하게 우려도 떫음이 적으므로, 우림 시간을 늘려 후운을 보세요.",
+      "keep": "배화한 차는 습기와 냄새가 약점입니다. 밀봉해 서늘한 곳에 두면 오래 둘수록 둥글어집니다. 구매할 때는 홍수 양식 표기를 확인하세요.",
       "keywords": "홍수 우롱 대만 전통 우롱 배화 진산"
     },
     "en": {
       "name": "Hong Shui Oolong",
-      "oneLine": "Taiwan's older oolong style, oxidised to around 60% and baked — ripe fruit, honey and a baked note over a red liquor, nearly black-tea dark.",
+      "oneLine": "Taiwan's traditional Dongding style, deeply oxidised and charcoal-baked — ripe fruit and honey over a liquor tinged red.",
       "oxidation": "about 60%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "7 infusions",
       "steepBasis": "95 °C: 40 seconds, then 25, then 30.",
-      "origin": "Nantou and Chiayi, 600–1,200 m.",
+      "origin": "Dongding in Lugu, Nantou, at 600–1,200 m is the core origin. It uses mature Qingxin Oolong leaf and is distinct from the Hong Oolong of Luye, Taitung.",
       "process": "Withered, shaken, fired, rolled, dried, baked.",
       "story": "Production fell sharply after the 1970s as light, high-mountain oolong took over the market.",
-      "flavor": "Ripe fruit, honey, a baked note; the liquor is nearly as dark as black tea.",
+      "flavor": "Ripe fruit, honey and a baked note layer together; the liquor runs from gold to pale red. Even brewed strong it stays smooth, with a long finish.",
       "pairing": "It pairs well with baked sweets, dried fruit and aged cheese. The ripe fruit, honey and baked notes overlap with dried fruit's concentrated sweetness, and the body is as firm as its near-black-tea liquor suggests. Its deep sweetness can feel separate from a bright, fresh salad.",
-      "brewTip": "40 seconds at 95 °C; it stays soft even when strong.",
-      "keep": "Sealed and cool; baked tea softens with years.",
+      "brewTip": "Brew around 95 °C. Deep oxidation and baking keep it smooth even when strong, so lengthen steepings to follow the finish.",
+      "keep": "Moisture and odours are the weaknesses of a baked tea. Sealed and cool, it rounds out with keeping. Check the Hong Shui style marking when buying.",
       "keywords": "Hong Shui oolong Taiwan traditional deep oxidation baked"
     },
     "zh-CN": {
       "name": "红水乌龙",
-      "oneLine": "氧化约60%的台湾传统乌龙——红色汤色上熟果、蜂蜜与烘烤香浓得近似红茶。",
+      "oneLine": "深氧化并炭焙的台湾冻顶传统式样，汤色带红，熟果与蜂蜜香浓厚。",
       "oxidation": "约60%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
       "steepBasis": "95度泡40秒，第二泡25秒，第三泡30秒。",
-      "origin": "南投、嘉义一带，海拔600~1200米。",
+      "origin": "南投鹿谷冻顶一带海拔600~1200米为核心产区。用青心乌龙成熟叶，与台东鹿野红乌龙不同。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火。",
       "story": "1970年代后轻发酵高山乌龙兴起，产量大减。",
-      "flavor": "熟果、蜜香与焙火气，汤色接近红茶。",
+      "flavor": "熟果、蜂蜜与烤香叠加，汤色介于金黄与淡红。浓泡亦顺滑，喉韵长。",
       "pairing": "与烘焙甜点、干果和熟成奶酪都很搭配。熟果、蜂蜜与烘焙香气与干果浓缩的甘甜重叠，体感如其近红茶的茶汤所暗示的那样扎实。它深厚的甘甜在明亮新鲜的沙拉旁可能显得分离。",
-      "brewTip": "95度40秒，浓泡也不涩。",
-      "keep": "密封阴凉，久存转柔。",
+      "brewTip": "以95℃左右冲泡。深氧化与焙火使浓泡亦不涩，可延长浸泡看喉韵。",
+      "keep": "焙火茶怕潮与异味。密封阴凉存放，久存转圆。购买时确认红水式样标示。",
       "keywords": "红水乌龙 台湾 传统乌龙 焙火"
     },
     "zh-TW": {
       "name": "紅水烏龍",
-      "oneLine": "氧化約60%的臺灣傳統烏龍——紅色湯色上熟果、蜂蜜與烘烤香濃得近似紅茶。",
+      "oneLine": "深氧化並炭焙的臺灣凍頂傳統式樣，湯色帶紅，熟果與蜂蜜香濃厚。",
       "oxidation": "約60%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
       "steepBasis": "95度泡40秒，第二泡25秒，第三泡30秒。",
-      "origin": "南投、嘉義一帶，海拔600~1200米。",
+      "origin": "南投鹿谷凍頂一帶海拔600~1200米為核心產區。用青心烏龍成熟葉，與臺東鹿野紅烏龍不同。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火。",
       "story": "1970年代後輕發酵高山烏龍興起，產量大減。",
-      "flavor": "熟果、蜜香與焙火氣，湯色接近紅茶。",
+      "flavor": "熟果、蜂蜜與烤香疊加，湯色介於金黃與淡紅。濃泡亦順滑，喉韻長。",
       "pairing": "很適合搭配烘焙甜點、果乾和熟成起司。熟果、蜂蜜與烘烤香與果乾濃縮的甜味重疊,茶體如同它接近紅茶的茶湯一樣扎實。它深沉的甜味在明亮新鮮的沙拉旁可能顯得格格不入。",
-      "brewTip": "95度40秒，濃泡也不澀。",
-      "keep": "密封陰涼，久存轉柔。",
+      "brewTip": "以95℃左右沖泡。深氧化與焙火使濃泡亦不澀，可延長浸泡看喉韻。",
+      "keep": "焙火茶怕潮與異味。密封陰涼存放，久存轉圓。購買時確認紅水式樣標示。",
       "keywords": "紅水烏龍 臺灣 傳統烏龍 焙火"
     },
     "originCountryCode": "tw"
@@ -33514,84 +33606,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 구형 유념 → 건조. 태국 북부의 서늘한 고도에서 자랍니다.",
-        "타이북 치앙라이 도이매살롱 일대에서 만드는 우롱입니다. 20세기 후반 대만의 제법과 묘목이 들어와 자리 잡았습니다."
-      ],
+          "일광·실내 위조 → 요청 → 솥에서 덖는 살청 → 천으로 싸는 구형 유념 → 건조의 순서로 만듭니다. 요청의 강약이 꽃향과 풀 향의 균형을 가릅니다.",
+          "태국 치앙라이 도이매살롱 일대의 대만식 우롱입니다. 1970년대 양귀비 대체 작물로 대만의 묘목과 제법이 들어와 자리 잡았습니다."
+        ],
       "en": [
-        "Withered, shaken, fired, ball-rolled, dried, at cool northern Thai altitudes.",
-        "Oolong from Doi Mae Salong in Chiang Rai, northern Thailand, where Taiwanese methods and seedlings arrived in the late 20th century."
-      ],
+          "Sun and indoor withering, bruising, pan-firing, cloth-ball rolling and drying. The strength of the bruising sets the balance between floral and green notes.",
+          "A Taiwanese-style oolong from Doi Mae Salong, Chiang Rai. Taiwanese seedlings and methods arrived in the 1970s as tea replaced opium poppy."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉球 → 干燥。",
-        "泰国北部清莱美斯乐一带的乌龙，20世纪后期引入台湾工艺与茶苗。"
-      ],
+          "日光与室内萎凋 → 摇青 → 锅中杀青 → 包布球形揉捻 → 干燥。摇青轻重决定花香与青气的平衡。",
+          "泰国清莱美斯乐一带的台式乌龙。1970年代为替代罂粟，引入台湾茶苗与工艺。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥。",
-        "泰國北部清萊美斯樂一帶的烏龍，20世紀後期引入臺灣工藝與茶苗。"
-      ]
+          "日光與室內萎凋 → 搖菁 → 鍋中殺菁 → 包布球形揉捻 → 乾燥。搖菁輕重決定花香與青氣的平衡。",
+          "泰國清萊美斯樂一帶的台式烏龍。1970年代為替代罌粟，引入臺灣茶苗與工藝。"
+        ]
     },
     "ko": {
       "name": "도이매살롱 우롱",
-      "oneLine": "대만의 제법과 묘목이 건너가 자리 잡은 태국 북부의 우롱 — 가벼운 꽃 향과 단맛이 대만 고산차보다 부드럽게 번집니다.",
+      "oneLine": "대만의 품종과 제법이 태국 북부 고지에 자리 잡은 우롱으로, 가벼운 꽃향과 부드러운 단맛이 특징입니다.",
       "oxidation": "약 25%",
       "ratioNote": "150ml에 6g",
       "rounds": "6회",
       "steepBasis": "95도에서 45초, 2포 25초, 3포 30초.",
-      "origin": "태국 치앙라이 도이매살롱, 해발 1,000~1,400m.",
+      "origin": "태국 치앙라이주 도이매살롱(산티키리) 일대, 해발 1,000m 이상의 경사지입니다. 금훤과 연지가 중심 품종입니다.",
       "process": "위조 → 요청 → 살청 → 구형 유념 → 건조.",
       "story": "20세기 후반 대만에서 묘목과 제법이 들어와 북부 산지에 우롱 재배가 자리 잡았습니다.",
-      "flavor": "가벼운 꽃 향과 단맛, 대만 고산차보다 힘이 부드럽습니다.",
+      "flavor": "가벼운 꽃향과 크림 같은 부드러움, 연한 금빛 수색과 약한 떫음이 이어집니다.",
       "pairing": "태국 요리와 열대과일, 얼음을 띄운 아이스티와 잘 어울립니다. 가벼운 꽃향과 단맛이 태국 요리의 향신료 향 사이에서 입안을 부드럽게 정리해 줍니다. 대만 고산차보다 힘이 부드러워 진한 스튜 요리에는 향이 약하게 느껴집니다.",
-      "brewTip": "90~95도에서 짧게. 차갑게 우려도 향이 살아 있습니다.",
-      "keep": "밀봉 냉장.",
+      "brewTip": "90~95℃의 물로 짧게 우리시면 꽃향이 또렷합니다. 구형 잎이 풀리는 첫 우림은 조금 길게 잡으시는 편이 좋습니다.",
+      "keep": "산화도가 낮아 향이 빠지기 쉬우므로 밀봉해 서늘하고 건조하게 보관하시고, 개봉 후에는 냉장 보관이 향 유지에 유리합니다.",
       "keywords": "도이매살롱 태국 우롱 치앙라이"
     },
     "en": {
       "name": "Doi Mae Salong Oolong",
-      "oneLine": "Northern Thailand's oolong, rooted in Taiwanese methods and seedlings — light flowers and sweetness, softer than Taiwan's high-mountain cups.",
+      "oneLine": "An oolong of Taiwanese cultivars and methods rooted in the northern Thai highlands, with light florals and soft sweetness.",
       "oxidation": "about 25%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6 infusions",
       "steepBasis": "95 °C: 45 seconds, then 25, then 30.",
-      "origin": "Doi Mae Salong, Chiang Rai, Thailand, 1,000–1,400 m.",
+      "origin": "Around Doi Mae Salong (Santikhiri), Chiang Rai, Thailand, on slopes above 1,000 m, mainly Jin Xuan and Ruan Zhi.",
       "process": "Withered, shaken, fired, ball-rolled, dried.",
       "story": "Seedlings and methods came from Taiwan in the late 20th century and took root in the north.",
-      "flavor": "Light flowers and sweetness, softer in body than Taiwan high-mountain oolong.",
+      "flavor": "Light flowers, a creamy softness, pale gold liquor and only gentle astringency.",
       "pairing": "It pairs well with Thai food, tropical fruit and iced tea served over ice. The light florals and sweetness gently tidy the palate between bites of spiced Thai dishes. Softer in body than Taiwan high-mountain oolong, its aroma can feel faint next to a rich stew.",
-      "brewTip": "Short at 90–95 °C; it also keeps its aroma cold-brewed.",
-      "keep": "Sealed and refrigerated.",
+      "brewTip": "Short infusions at 90–95 °C keep the florals clear; give the first steep a little longer while the ball opens.",
+      "keep": "Low oxidation means the aroma fades easily; keep it sealed, cool and dry, and refrigerate after opening to hold the scent.",
       "keywords": "Doi Mae Salong Thai oolong Chiang Rai highland"
     },
     "zh-CN": {
       "name": "美斯乐乌龙",
-      "oneLine": "台湾工艺与茶苗在泰北扎根的乌龙——轻盈花香与甜，比台湾高山茶更柔和。",
+      "oneLine": "台湾品种与工艺在泰北高地扎根的乌龙，轻盈花香与柔和甘甜为其特点。",
       "oxidation": "约25%",
       "ratioNote": "150毫升配6克",
       "rounds": "6泡",
       "steepBasis": "95度泡45秒，第二泡25秒，第三泡30秒。",
-      "origin": "泰国清莱美斯乐，海拔1000~1400米。",
+      "origin": "泰国清莱府美斯乐（圣提奇里）一带，海拔1000米以上坡地，以金萱与软枝为主。",
       "process": "萎凋 → 摇青 → 炒青 → 揉球 → 干燥。",
       "story": "20世纪后期台湾茶苗与工艺传入，泰北山区发展出乌龙茶产业。",
-      "flavor": "轻花香与甜，茶体比台湾高山茶柔。",
+      "flavor": "轻花香、奶油般柔滑，汤色淡金，涩感较弱。",
       "pairing": "与泰式食物、热带水果和加冰的冰茶都很搭配。轻盈的花香与甘甜在辛辣泰式菜肴的每一口之间温和地收拾口腔。体感比台湾高山乌龙更柔和，在浓郁炖菜旁香气可能显得淡薄。",
-      "brewTip": "90~95度短泡，冷泡也香。",
-      "keep": "密封冷藏。",
+      "brewTip": "以90~95℃热水短泡，花香更清晰；第一泡可稍长，待球形叶展开。",
+      "keep": "氧化程度低，香气易散，请密封置于阴凉干燥处，开封后冷藏更利于保香。",
       "keywords": "美斯乐 泰国 乌龙 清莱 高山"
     },
     "zh-TW": {
       "name": "美斯樂烏龍",
-      "oneLine": "臺灣工藝與茶苗在泰北扎根的烏龍——輕盈花香與甜，比臺灣高山茶更柔和。",
+      "oneLine": "臺灣品種與工藝在泰北高地扎根的烏龍，輕盈花香與柔和甘甜為其特點。",
       "oxidation": "約25%",
       "ratioNote": "150毫升配6克",
       "rounds": "6泡",
       "steepBasis": "95度泡45秒，第二泡25秒，第三泡30秒。",
-      "origin": "泰國清萊美斯樂，海拔1000~1400米。",
+      "origin": "泰國清萊府美斯樂（聖提奇里）一帶，海拔1,000公尺以上坡地，以金萱與軟枝為主。",
       "process": "萎凋 → 搖青 → 炒青 → 揉球 → 乾燥。",
       "story": "20世紀後期臺灣茶苗與工藝傳入，泰北山區發展出烏龍茶產業。",
-      "flavor": "輕花香與甜，茶體比臺灣高山茶柔。",
+      "flavor": "輕花香、奶油般柔滑，湯色淡金，澀感較弱。",
       "pairing": "很適合搭配泰國菜、熱帶水果和加冰的冰茶。輕盈的花香與甜味能在辛香的泰國菜每一口之間溫和地收拾味蕾。茶體比台灣高山烏龍柔和,在豐盛的燉菜旁香氣可能顯得淡薄。",
-      "brewTip": "90~95度短泡，冷泡也香。",
-      "keep": "密封冷藏。",
+      "brewTip": "以90~95℃熱水短泡，花香更清晰；第一泡可稍長，待球形葉展開。",
+      "keep": "氧化程度低，香氣易散，請密封置於陰涼乾燥處，開封後冷藏更利於保香。",
       "keywords": "美斯樂 泰國 烏龍 清萊 高山"
     },
     "originCountryCode": "th"
@@ -33631,84 +33723,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 해발 1,000m 안팎의 서늘한 고원에서 자랍니다.",
-        "베트남 선라성 목쩌우 고원의 차입니다. 20세기 초 프랑스가 차 재배를 들여왔고, 이후 대만식 우롱 제법도 들어왔습니다."
-      ],
+          "위조 → 요청 → 솥에서 덖는 살청 → 구형 유념 → 건조의 대만식 순서로 만듭니다. 산화도를 조절해 청향형부터 진한 형까지 나눕니다.",
+          "베트남 선라성 목쩌우 고원의 우롱입니다. 1958년 국영 농장으로 차 재배가 正式화됐고 대만 품종은 20세기 후반에 들어왔습니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried at around 1,000 m.",
-        "Tea from the Moc Chau plateau in Son La, Vietnam. The French introduced tea growing in the early 20th century; Taiwanese oolong methods came later."
-      ],
+          "Withering, bruising, pan-firing, ball rolling and drying in the Taiwanese sequence; oxidation is adjusted from green-leaning to deeper styles.",
+          "Oolong from the Moc Chau plateau, Son La, Vietnam. State-farm planting began in 1958; Taiwanese cultivars arrived in the late 20th century."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥，海拔约1000米。",
-        "越南山罗省木州高原的茶。20世纪初法国引入茶树栽培，后来也引进台湾乌龙工艺。"
-      ],
+          "萎凋 → 摇青 → 锅中杀青 → 球形揉捻 → 干燥，遵循台式顺序；以氧化程度区分青香型至浓醇型。",
+          "越南山罗省木州高原的乌龙。1958年国营农场开启集中种茶，台湾品种于20世纪后期引入。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥，海拔約1000米。",
-        "越南山羅省木州高原的茶。20世紀初法國引入茶樹栽培，後來也引進臺灣烏龍工藝。"
-      ]
+          "萎凋 → 搖菁 → 鍋中殺菁 → 球形揉捻 → 乾燥，遵循台式順序；以氧化程度區分青香型至濃醇型。",
+          "越南山羅省木州高原的烏龍。1958年國營農場開啟集中種茶，臺灣品種於20世紀後期引入。"
+        ]
     },
     "ko": {
       "name": "목차우 우롱",
-      "oneLine": "프랑스가 차를 들여온 베트남 목쩌우 고원의 우롱 — 풀 향과 가벼운 꽃 향, 깨끗한 단맛이 대만 우롱보다 산뜻합니다.",
+      "oneLine": "베트남 목쩌우 고원에서 대만 품종으로 만드는 우롱으로, 풀 향과 가벼운 꽃향, 깨끗한 단맛이 특징입니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 6g",
       "rounds": "5회",
       "steepBasis": "90도에서 45초, 2포 25초, 3포 30초.",
-      "origin": "베트남 선라성 목쩌우 고원, 해발 900~1,200m.",
+      "origin": "베트남 선라성 목쩌우 고원, 해발 1,000~1,200m 구간입니다. 김뚜옌·타인떰 등 대만 도입 품종을 씁니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조.",
       "story": "20세기 초 프랑스가 차 재배를 들여왔고, 이후 대만식 우롱 제법이 더해졌습니다.",
-      "flavor": "풀 향과 가벼운 꽃 향, 깨끗한 단맛. 대만 우롱보다 산뜻합니다.",
+      "flavor": "풀 향과 가벼운 꽃향이 겹치고 단맛이 깨끗하며 떫음이 적어 끝이 개운합니다.",
       "pairing": "베트남 요리와 쌀국수, 아이스티와 잘 어울립니다. 풀 향과 가벼운 꽃향, 깨끗한 단맛이 쌀국수의 맑은 국물과 어울리며 식사를 산뜻하게 마무리합니다. 느억맘처럼 향이 강한 양념을 많이 쓴 요리와는 맑은 단맛이 부딪힐 수 있습니다.",
-      "brewTip": "90도에서 짧게. 진하게 우리면 떫음이 빨리 나옵니다.",
-      "keep": "밀봉 냉장.",
+      "brewTip": "85~95℃에서 짧게 우리시면 산뜻한 향이 살아납니다. 오래 우리면 떫음이 먼저 나오므로 시간을 나누어 보시길 권합니다.",
+      "keep": "가벼운 산화 제품은 산소와 습기에 약하므로 밀봉해 서늘하고 건조하게 보관하시고 개봉 후에는 냉장이 유리합니다.",
       "keywords": "목쩌우 베트남 우롱 선라 고원"
     },
     "en": {
       "name": "Moc Chau Oolong",
-      "oneLine": "Oolong from Vietnam's Moc Chau plateau, where the French first planted tea — grass, light flowers and clean sweetness, fresher than Taiwan's.",
+      "oneLine": "An oolong made from Taiwanese cultivars on Vietnam's Moc Chau plateau, with grass, light florals and clean sweetness.",
       "oxidation": "about 30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5 infusions",
       "steepBasis": "90 °C: 45 seconds, then 25, then 30.",
-      "origin": "Moc Chau plateau, Son La, Vietnam, 900–1,200 m.",
+      "origin": "The Moc Chau plateau, Son La, Vietnam, at 1,000–1,200 m, using Taiwanese introductions such as Kim Tuyen and Thanh Tam.",
       "process": "Withered, shaken, fired, rolled, dried.",
       "story": "The French brought tea growing in the early 20th century; Taiwanese oolong methods followed.",
-      "flavor": "Grass and light flowers, clean sweetness — fresher than Taiwan oolong.",
+      "flavor": "Grass and light flowers together, clean sweetness and low astringency for a fresh finish.",
       "pairing": "It pairs well with Vietnamese food, pho and iced tea. The grass and light floral notes and clean sweetness suit pho's clear broth and leave the meal feeling fresh. Dishes loaded with strong seasonings like fish sauce can clash with that clean sweetness.",
-      "brewTip": "Short at 90 °C; brewed strong it turns astringent quickly.",
-      "keep": "Sealed and refrigerated.",
+      "brewTip": "Short infusions at 85–95 °C keep the fresh aroma; long steeps bring astringency first, so split the timing.",
+      "keep": "Lightly oxidised lots are vulnerable to oxygen and moisture; keep sealed, cool and dry, and refrigerate after opening.",
       "keywords": "Moc Chau oolong Vietnam Son La highland"
     },
     "zh-CN": {
       "name": "木州乌龙",
-      "oneLine": "法国人最早引种的越南木州高原乌龙——青草气、轻花香与干净的甜，比台湾乌龙更清爽。",
+      "oneLine": "在越南木州高原以台湾品种制作的乌龙，青草气、轻花香与干净甘甜为其特点。",
       "oxidation": "约30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5泡",
       "steepBasis": "90度泡45秒，第二泡25秒，第三泡30秒。",
-      "origin": "越南山罗省木州高原，海拔900~1200米。",
+      "origin": "越南山罗省木州高原，海拔1000~1200米，使用金宣、清心等台湾引入品种。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。",
       "story": "20世纪初法国引入茶树，其后又引入台湾乌龙工艺。",
-      "flavor": "青草与淡花香，甘净，比台湾乌龙更清爽。",
+      "flavor": "青草与轻花香交叠，甘甜干净，涩感弱，收尾清爽。",
       "pairing": "与越南食物、河粉和冰茶都很搭配。青草与轻盈花香和干净甘甜适合河粉清澈的汤底，让一餐感觉清新。鱼露等浓重调味多的菜肴可能与这份干净甘甜冲突。",
-      "brewTip": "90度短泡，久泡易涩。",
-      "keep": "密封冷藏。",
+      "brewTip": "以85~95℃短泡可留住清新香气；久泡涩感先出，建议分次控制时间。",
+      "keep": "轻氧化产品怕氧气与潮气，请密封置于阴凉干燥处，开封后冷藏更佳。",
       "keywords": "木州乌龙 越南 山罗 高原"
     },
     "zh-TW": {
       "name": "木州烏龍",
-      "oneLine": "法國人最早引種的越南木州高原烏龍——青草氣、輕花香與乾淨的甜，比臺灣烏龍更清爽。",
+      "oneLine": "在越南木州高原以臺灣品種製作的烏龍，青草氣、輕花香與乾淨甘甜為其特點。",
       "oxidation": "約30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5泡",
       "steepBasis": "90度泡45秒，第二泡25秒，第三泡30秒。",
-      "origin": "越南山羅省木州高原，海拔900~1200米。",
+      "origin": "越南山羅省木州高原，海拔1,000~1,200公尺，使用金宣、清心等臺灣引入品種。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。",
       "story": "20世紀初法國引入茶樹，其後又引入臺灣烏龍工藝。",
-      "flavor": "青草與淡花香，甘淨，比臺灣烏龍更清爽。",
+      "flavor": "青草與輕花香交疊，甘甜乾淨，澀感弱，收尾清爽。",
       "pairing": "很適合搭配越南菜、河粉和冰茶。青草與輕盈花香加上乾淨的甜味,適合河粉清澈的湯頭,讓一餐感覺清新。魚露等調味濃重的菜可能與這份乾淨的甜味衝突。",
-      "brewTip": "90度短泡，久泡易澀。",
-      "keep": "密封冷藏。",
+      "brewTip": "以85~95℃短泡可留住清新香氣；久泡澀感先出，建議分次控制時間。",
+      "keep": "輕氧化產品怕氧氣與潮氣，請密封置於陰涼乾燥處，開封後冷藏更佳。",
       "keywords": "木州烏龍 越南 山羅 高原"
     },
     "originCountryCode": "vn"
@@ -36987,84 +37079,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 천으로 싸서 둥글게 마는 구형 제법을 씁니다.",
-        "화롄현과 난터우현 경계의 기래산, 해발 2,000m가 넘는 고지에서 나옵니다. 대만 고산차 산지 가운데서도 늦게 알려진 편입니다."
-      ],
+          "위조 → 요청 → 솥에서 덖는 살청 → 천으로 싸는 구형 유념 → 건조의 순서로 만듭니다. 배화는 고산 향을 가리지 않도록 가볍게 둡니다.",
+          "대만 난터우현 인애향 기래산 일대의 고산 우롱입니다. 산지 경계가 법으로 정해져 있지 않아 고도와 계절 표기를 함께 보셔야 합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying, using the cloth-ball rolling of Taiwanese gaoshan.",
-        "From Mt. Qilai on the Hualien–Nantou border, above 2,000 m — one of the later-known of Taiwan's high-mountain areas."
-      ],
+          "Withering, bruising, pan-firing, cloth-ball rolling and drying; roasting is kept light so the high-mountain aroma is not covered.",
+          "A high-mountain oolong from the Mt. Qilai area, Ren'ai, Nantou, Taiwan. With no legal boundary, elevation and season markings matter."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥，采用包布球形揉捻。",
-        "产自花莲县与南投县交界的奇莱山，海拔2000米以上，在台湾高山茶产区中较晚为人所知。"
-      ],
+          "萎凋 → 摇青 → 锅中杀青 → 包布球形揉捻 → 干燥；焙火保持轻度，以免掩盖高山香气。",
+          "台湾南投县仁爱乡奇莱山一带的高山乌龙。产区无法律边界，海拔与季节标注尤为重要。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥，採用包布球形揉捻。",
-        "產自花蓮縣與南投縣交界的奇萊山，海拔2,000公尺以上，在台灣高山茶產區中較晚為人所知。"
-      ]
+          "萎凋 → 搖菁 → 鍋中殺菁 → 包布球形揉捻 → 乾燥；焙火保持輕度，以免掩蓋高山香氣。",
+          "臺灣南投縣仁愛鄉奇萊山一帶的高山烏龍。產區無法律邊界，海拔與季節標註尤為重要。"
+        ]
     },
     "ko": {
       "name": "고산 우롱 (기래산)",
-      "oneLine": "해발 2,000m 넘는 기래산 운무에서 자란 대만 고산 우롱 — 맑은 꽃향과 크림 같은 부드러움, 시원한 단맛입니다.",
+      "oneLine": "해발 1,400~2,060m 기래산 일대의 대만 고산 우롱으로, 맑은 꽃향과 시원한 단맛이 특징입니다.",
       "oxidation": "20%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
       "steepBasis": "95도에서 50초, 2포 25초, 3포 35초. 첫 포는 잎이 풀리는 시간까지 봅니다.",
-      "origin": "대만 난터우현 인애향의 기래산 남봉 일대, 해발 1,400~2,060m.",
+      "origin": "대만 난터우현 인애향의 기래산 일대, 탁수계 유역 경사지입니다. 청심우롱이 중심 품종입니다.",
       "process": "위조 → 요청 → 살청 → 유념(천으로 싸서 둥글게) → 건조.",
       "story": "아리산·리산·대우령·삼림계와 함께 대만 고산차의 주요 산지로 꼽힙니다. 고도가 높고 일교차가 커서 늦게 알려졌지만, 향이 맑다는 평을 받습니다.",
-      "flavor": "고산 특유의 맑은 꽃향과 크림 같은 부드러움, 시원한 단맛. 수색은 밝은 황록색입니다.",
+      "flavor": "맑은 꽃향과 크림 같은 부드러움, 밝은 황록색 수색과 길게 이어지는 시원한 단맛이 납니다.",
       "pairing": "가벼운 디저트와 신선한 과일, 담백한 떡과 잘 어울립니다. 고산 특유의 맑은 꽃향과 크림 같은 부드러움, 시원한 단맛은 담백한 음식 곁에서 가장 또렷합니다. 진한 양념 음식과는 부딪히니 곁들이지 않는 편이 좋습니다.",
-      "brewTip": "95도. 잎이 완전히 풀린 뒤부터 시간을 세면 향이 안정됩니다.",
-      "keep": "개봉 후 2~3개월 안, 밀봉해 서늘하고 건조하게.",
+      "brewTip": "90~95℃의 물로 우리시되, 구형 잎이 풀리는 첫 우림은 조금 길게 잡으시면 향이 안정됩니다.",
+      "keep": "산화도가 낮아 향이 빠지기 쉬우므로 밀봉해 서늘하고 건조하게 보관하시고, 개봉 후 2~3개월 안에 드시길 권합니다.",
       "keywords": "기래산 고산 우롱 대만 고산차 화롄"
     },
     "en": {
       "name": "Qilai High Mountain Oolong",
-      "oneLine": "A late-discovered Taiwanese high-mountain oolong from Mt. Qilai's clouds above 2,000 m — clear florals, creamy softness and a cool sweetness.",
+      "oneLine": "A Taiwanese high-mountain oolong from the Mt. Qilai area at 1,400–2,060 m, with clear florals and cool sweetness.",
       "oxidation": "20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
       "steepBasis": "95 °C: 50 seconds, then 25, then 35. Give the first steep time for the ball to open.",
-      "origin": "The southern peak of Mt. Qilai in Ren'ai Township, Nantou, Taiwan, at 1,400–2,060 m.",
+      "origin": "The Mt. Qilai area in Ren'ai Township, Nantou, Taiwan, on slopes in the Zhuoshui basin; Qingxin Oolong is central.",
       "process": "Withering → bruising → firing → cloth-ball rolling → drying.",
       "story": "Counted with Alishan, Lishan, Dayuling and Shanlinxi among Taiwan's high-mountain tea areas; its altitude kept it less known for longer.",
-      "flavor": "Clear floral aroma, a creamy softness and cool sweetness. Bright yellow-green liquor.",
+      "flavor": "Clear flowers, creamy softness, bright yellow-green liquor and a long, cool sweetness.",
       "pairing": "It pairs well with light desserts, fresh fruit and plain rice cakes. Its clear high-mountain florals, creamy softness and cool sweetness show best beside plain food. Heavy seasoning clashes, so it is better kept apart.",
-      "brewTip": "95 °C. Start timing once the leaves have opened.",
-      "keep": "Sealed, cool and dry; best within 2–3 months of opening.",
+      "brewTip": "Brew at 90–95 °C, giving the first infusion a little longer while the ball opens so the aroma settles.",
+      "keep": "Low oxidation means the aroma fades easily; keep sealed, cool and dry, and drink within two to three months of opening.",
       "keywords": "Qilai high mountain oolong Taiwan gaoshan Hualien"
     },
     "zh-CN": {
       "name": "奇莱山高山乌龙",
-      "oneLine": "海拔逾2000米奇莱山云雾中生长、晚为人知的台湾高山乌龙——清澈花香、奶油般柔滑与清凉甘甜萦绕。",
+      "oneLine": "台湾奇莱山一带海拔1400~2060米的高山乌龙，清扬花香与清凉甘甜为其特点。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。第一泡要等球形叶展开。",
-      "origin": "台湾南投县仁爱乡奇莱山南峰一带，海拔1400~2060米。",
+      "origin": "台湾南投县仁爱乡奇莱山一带浊水溪流域坡地，以青心乌龙为中心品种。",
       "process": "萎凋 → 摇青 → 杀青 → 布球揉捻 → 干燥。",
       "story": "与阿里山、梨山、大禹岭、杉林溪并列为台湾高山茶产区，因海拔高而较晚为人所知。",
-      "flavor": "高山特有的清扬花香与奶油般的柔顺，带清凉的甜。汤色黄绿明亮。",
+      "flavor": "清扬花香与奶油般柔滑，汤色黄绿明亮，清凉甘甜悠长。",
       "pairing": "与清淡甜点、新鲜水果和原味年糕都很搭配。它清澈的高山花香、奶油般柔和与清凉甘甜在朴素食物旁表现最佳。浓重调味相冲突，因此最好分开享用。",
-      "brewTip": "95度，叶片完全展开后再计时，香气更稳定。",
-      "keep": "开封后2~3个月内，密封置于阴凉干燥处。",
+      "brewTip": "以90~95℃热水冲泡，第一泡稍长待球形叶展开，香气更稳定。",
+      "keep": "氧化程度低，香气易散，请密封置于阴凉干燥处，开封后两三个月内饮用为佳。",
       "keywords": "奇莱山 高山乌龙 台湾 花莲"
     },
     "zh-TW": {
       "name": "奇萊山高山烏龍",
-      "oneLine": "海拔逾2,000公尺奇萊山雲霧中生長、晚為人知的台灣高山烏龍——清澈花香、奶油般柔滑與清涼甘甜縈繞。",
+      "oneLine": "臺灣奇萊山一帶海拔1,400~2,060公尺的高山烏龍，清揚花香與清涼甘甜為其特點。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。第一泡要等球形葉展開。",
-      "origin": "台灣南投縣仁愛鄉奇萊山南峰一帶，海拔1,400~2,060公尺。",
+      "origin": "臺灣南投縣仁愛鄉奇萊山一帶濁水溪流域坡地，以青心烏龍為中心品種。",
       "process": "萎凋 → 搖菁 → 殺菁 → 布球揉捻 → 乾燥。",
       "story": "與阿里山、梨山、大禹嶺、杉林溪並列為台灣高山茶產區，因海拔高而較晚為人所知。",
-      "flavor": "高山特有的清揚花香與奶油般的柔順，帶清涼的甜。湯色黃綠明亮。",
+      "flavor": "清揚花香與奶油般柔滑，湯色黃綠明亮，清涼甘甜悠長。",
       "pairing": "很適合搭配清淡甜點、新鮮水果和原味米糕。它清澈的高山花香、奶油般的柔順與清涼甜味,在清淡食物旁表現最佳。濃重調味會衝突,因此最好分開享用。",
-      "brewTip": "95度，葉片完全展開後再計時，香氣更穩定。",
-      "keep": "開封後2~3個月內，密封置於陰涼乾燥處。",
+      "brewTip": "以90~95℃熱水沖泡，第一泡稍長待球形葉展開，香氣更穩定。",
+      "keep": "氧化程度低，香氣易散，請密封置於陰涼乾燥處，開封後兩三個月內飲用為佳。",
       "keywords": "奇萊山 高山烏龍 台灣 花蓮"
     },
     "originCountryCode": "tw"
@@ -37104,84 +37196,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "소록엽선에 물린 잎을 위조·발효시킨 뒤 천으로 싸서 구형으로 맙니다. 동방미인과 달리 잎을 둥글게 마는 것이 차이입니다.",
-        "벌레가 물면 잎이 스스로 방어 물질을 내어 꿀과 잘 익은 과일 같은 향이 생깁니다. 농약을 치지 않은 차밭에서만 가능한 제법입니다."
-      ],
+          "소록엽선이 문 잎을 위조·요청해 중간 정도로 산화시킨 뒤 솥에서 덖어 살청하고, 천으로 싸서 구형으로 말아 건조·배화합니다.",
+          "품종이 아닌 제법·양식의 이름입니다. 동방미인과 원리는 같지만 조형이 아닌 구형으로 마는 점이 다릅니다."
+        ],
       "en": [
-        "Leafhopper-bitten leaves are withered and oxidized, then cloth-rolled into balls — unlike Oriental Beauty, which keeps a loose strip shape.",
-        "Bitten leaves release defensive compounds that read as honey and ripe fruit. The tea can only be made in unsprayed gardens."
-      ],
+          "Leafhopper-bitten leaf is withered, bruised and oxidised to a medium level, pan-fired, cloth-rolled into balls, dried and roasted.",
+          "The name of a method and style, not a cultivar. The principle matches Oriental Beauty, but the leaf is ball-rolled, not loose strands."
+        ],
       "zh-CN": [
-        "被小绿叶蝉咬过的叶子萎凋发酵后，包布揉成球形。与东方美人不同，差别在叶形。",
-        "叶子被咬后会分泌防御物质，形成蜂蜜与熟果般的香气。只能在不喷农药的茶园制作。"
-      ],
+          "被小绿叶蝉咬过的叶子萎凋、摇青至中等氧化，锅中杀青后包布揉成球形，干燥并焙火。",
+          "这是制法与样式之名，而非品种。原理与东方美人相同，差别在揉成球形而非条索形。"
+        ],
       "zh-TW": [
-        "被小綠葉蟬咬過的葉子萎凋發酵後，包布揉成球形。與東方美人不同，差別在葉形。",
-        "葉子被咬後會分泌防禦物質，形成蜂蜜與熟果般的香氣。只能在不噴農藥的茶園製作。"
-      ]
+          "被小綠葉蟬咬過的葉子萎凋、搖菁至中等氧化，鍋中殺菁後包布揉成球形，乾燥並焙火。",
+          "這是製法與樣式之名，而非品種。原理與東方美人相同，差別在揉成球形而非條索形。"
+        ]
     },
     "ko": {
       "name": "밀향 우롱",
-      "oneLine": "소록엽선이 물어 꿀향을 품은 잎을 구형으로 만 대만 우롱 — 꿀과 잘 익은 복숭아, 꽃향의 단맛이 길게 남습니다.",
+      "oneLine": "소록엽선이 문 잎을 구형으로 만 대만 우롱으로, 꿀과 잘 익은 복숭아를 닮은 향이 특징입니다. 품종이 아닌 제법의 이름입니다.",
       "oxidation": "50%",
       "ratioNote": "150ml에 6g",
       "rounds": "5~6회",
       "steepBasis": "90도에서 1분, 2포 30초, 3포 45초. 너무 뜨거우면 꿀향이 달아납니다.",
-      "origin": "대만 화롄 서수 등 동부 일대와 신주·먀오리 등지.",
+      "origin": "대만 화롄 서수 등 동부 일대와 신주·먀오리·난터우 등지입니다. 살충제를 쓰지 않는 차밭의 여름 잎으로 만듭니다.",
       "process": "채엽(벌레 물린 잎) → 위조 → 요청·발효 → 살청 → 구형 유념 → 건조.",
       "story": "동방미인과 향이 생기는 원리는 같지만, 동방미인이 줄기째 늘어진 잎(조형)인 데 비해 밀향 우롱은 잎을 둥글게 말아 만듭니다. 농약을 쓰지 않는 차밭에서 여름에 만듭니다.",
-      "flavor": "꿀과 잘 익은 복숭아, 꽃향. 단맛이 길게 남고 수색은 밝은 호박색입니다.",
+      "flavor": "꿀과 잘 익은 복숭아, 꽃향이 겹치고 단맛이 길게 남으며 수색은 밝은 호박색입니다.",
       "pairing": "마들렌과 카스텔라 같은 담백한 구움과자, 버터 쿠키와 잘 어울립니다. 꿀과 잘 익은 복숭아의 단맛이 구움과자의 버터 향과 겹치고, 길게 남는 단맛이 한입마다 부드럽게 이어집니다. 초콜릿을 입힌 진한 과자는 꿀 향을 덮어 버립니다.",
-      "brewTip": "90도. 첫 포를 짧게 하면 향이, 길게 하면 단맛이 도드라집니다.",
-      "keep": "개봉 후 2개월 안, 밀봉해 건조하게. 향이 빠지기 쉬운 차입니다.",
+      "brewTip": "85~90℃의 물로 우리시면 꿀 향이 또렷합니다. 너무 뜨거운 물은 향을 평평하게 만들 수 있어 온도를 낮추시는 편이 좋습니다.",
+      "keep": "향 성분이 휘발성이 높아 산소와 습기에 약합니다. 밀봉해 건조하게 보관하시고 개봉 후 두 달 안에 드시길 권합니다.",
       "keywords": "밀향 우롱 꿀향 우롱 대만 소록엽선"
     },
     "en": {
       "name": "Honey-Scented Oolong",
-      "oneLine": "A Taiwanese ball-rolled oolong from leafhopper-bitten leaves in unsprayed gardens — honey, ripe peach and flowers in a long sweetness.",
+      "oneLine": "A Taiwanese ball-rolled oolong from leafhopper-bitten leaves, scented of honey and ripe peach; the name denotes a method, not a cultivar.",
       "oxidation": "50%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5–6 infusions",
       "steepBasis": "90 °C: 1 minute, then 30 seconds, then 45. Overly hot water flattens the honey note.",
-      "origin": "Eastern Taiwan — Ruisui in Hualien above all — and Hsinchu and Miaoli.",
+      "origin": "Eastern Taiwan including Ruisui, Hualien, and Hsinchu, Miaoli and Nantou, from summer leaf in unsprayed gardens.",
       "process": "Bitten leaf → withering → bruising and oxidation → firing → ball rolling → drying.",
       "story": "The honey scent arises the same way as in Oriental Beauty, but where Beauty keeps a loose strip shape, this tea is rolled into balls. It can only be made in unsprayed gardens in summer.",
-      "flavor": "Honey, ripe peach and flowers; a long sweetness and bright amber liquor.",
+      "flavor": "Honey, ripe peach and flowers together, a long sweetness and bright amber liquor.",
       "pairing": "It pairs well with plain baked goods such as madeleines and castella, and with butter cookies. The sweetness of honey and ripe peach overlaps with the baked goods' butteriness, and the long sweetness carries softly from bite to bite. Chocolate-coated rich cakes will cover the honey note.",
-      "brewTip": "90 °C. A shorter first steep favors aroma, a longer one sweetness.",
-      "keep": "Sealed and dry; best within two months of opening, as the scent fades.",
+      "brewTip": "Water at 85–90 °C keeps the honey note clear; overly hot water can flatten the aroma, so keep the temperature down.",
+      "keep": "The scent compounds are volatile and vulnerable to oxygen and moisture; keep sealed and dry and drink within two months of opening.",
       "keywords": "honey-scented oolong Taiwan leafhopper mixiang"
     },
     "zh-CN": {
       "name": "蜜香乌龙",
-      "oneLine": "无农药茶园里被小绿叶蝉咬过、自带蜜香的叶子揉成球形的台湾乌龙——蜂蜜、熟桃与花香的甘甜悠长留存。",
+      "oneLine": "以小绿叶蝉咬过的叶子揉成球形的台湾乌龙，蜂蜜与熟桃般香气为其特点；此名指制法而非品种。",
       "oxidation": "50%",
       "ratioNote": "150毫升配6克",
       "rounds": "5~6泡",
       "steepBasis": "90度泡1分钟，第二泡30秒，第三泡45秒。水太烫蜜香会散。",
-      "origin": "台湾花莲瑞穗等东部一带及新竹、苗栗等地。",
+      "origin": "台湾花莲瑞穗等东部一带及新竹、苗栗、南投等地，以不喷杀虫剂茶园的夏叶制作。",
       "process": "采摘被咬的叶 → 萎凋 → 摇青发酵 → 杀青 → 球形揉捻 → 干燥。",
       "story": "香气来源与东方美人相同，但东方美人是条索形，蜜香乌龙则揉成球形。只能在不喷农药的茶园、夏季制作。",
-      "flavor": "蜂蜜、熟桃与花香，甜味悠长，汤色明亮琥珀。",
+      "flavor": "蜂蜜、熟桃与花香交叠，甘甜悠长，汤色明亮琥珀。",
       "pairing": "与玛德琳、卡斯特拉等原味烘焙点心和黄油饼干都很搭配。蜂蜜与熟桃的甘甜与烘焙点心的黄油感重叠，悠长的甘甜从一口到一口柔和延续。裹巧克力的浓郁蛋糕会盖住蜜香。",
-      "brewTip": "90度。第一泡短则香显，长则甜显。",
-      "keep": "开封后两个月内，密封干燥保存，香气易散。",
+      "brewTip": "以85~90℃热水冲泡，蜜香更清晰；水太烫会使香气变平，建议降低水温。",
+      "keep": "香气成分易挥发，怕氧气与潮气，请密封干燥保存，开封后两个月内饮用为佳。",
       "keywords": "蜜香乌龙 台湾 小绿叶蝉 蜂蜜香"
     },
     "zh-TW": {
       "name": "蜜香烏龍",
-      "oneLine": "無農藥茶園裡被小綠葉蟬咬過、自帶蜜香的葉子揉成球形的台灣烏龍——蜂蜜、熟桃與花香的甘甜悠長留存。",
+      "oneLine": "以小綠葉蟬咬過的葉子揉成球形的臺灣烏龍，蜂蜜與熟桃般香氣為其特點；此名指製法而非品種。",
       "oxidation": "50%",
       "ratioNote": "150毫升配6公克",
       "rounds": "5~6泡",
       "steepBasis": "90度泡1分鐘，第二泡30秒，第三泡45秒。水太燙蜜香會散。",
-      "origin": "台灣花蓮瑞穗等東部一帶及新竹、苗栗等地。",
+      "origin": "臺灣花蓮瑞穗等東部一帶及新竹、苗栗、南投等地，以不噴殺蟲劑茶園的夏葉製作。",
       "process": "採摘被咬的葉 → 萎凋 → 搖菁發酵 → 殺菁 → 球形揉捻 → 乾燥。",
       "story": "香氣來源與東方美人相同，但東方美人是條索形，蜜香烏龍則揉成球形。只能在不噴農藥的茶園、夏季製作。",
-      "flavor": "蜂蜜、熟桃與花香，甜味悠長，湯色明亮琥珀。",
+      "flavor": "蜂蜜、熟桃與花香交疊，甘甜悠長，湯色明亮琥珀。",
       "pairing": "很適合搭配瑪德蓮、長崎蛋糕等原味烘焙點心,以及奶油餅乾。蜂蜜與熟桃的甜味與烘焙點心的奶油感重疊,悠長的甜味在一口與一口之間柔和延續。裹巧克力的濃郁蛋糕會蓋住蜂蜜香。",
-      "brewTip": "90度。第一泡短則香顯，長則甜顯。",
-      "keep": "開封後兩個月內，密封乾燥保存，香氣易散。",
+      "brewTip": "以85~90℃熱水沖泡，蜜香更清晰；水太燙會使香氣變平，建議降低水溫。",
+      "keep": "香氣成分易揮發，怕氧氣與潮氣，請密封乾燥保存，開封後兩個月內飲用為佳。",
       "keywords": "蜜香烏龍 台灣 小綠葉蟬 蜂蜜香"
     },
     "originCountryCode": "tw"
@@ -37222,84 +37314,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 강서간 발효 → 살청 → 구형 유념 → 건조. 산화도를 홍차 가까이까지 끌어올린 제법입니다.",
-        "2000년대 대만 타이둥 녹야에서 개발된 비교적 새로운 차입니다. 전통 제법의 홍수 우롱과는 태어난 배경도, 향의 결도 다릅니다."
-      ],
+          "긴 위조·요청 → 강한 유념 → 솥에서 덖는 살청 → 구형 유념 → 배화의 순서로 만듭니다. 산화도는 약 80% 안팎까지 끌어올립니다.",
+          "품종이 아닌 제법·양식의 이름입니다. 2008년 타이둥 녹야에서 개발되었으며 전통 홍수 우롱과는 별개의 차입니다."
+        ],
       "en": [
-        "Withering → bruising → long oxidation → firing → ball rolling → drying, with oxidation pushed close to black-tea level.",
-        "A relatively new tea developed in Luye, Taitung in the 2000s. Its background and aroma differ from the traditional Hongshui oolong."
-      ],
+          "Long withering and bruising, heavy rolling, pan-firing, ball rolling and roasting, with oxidation pushed to around 80 percent.",
+          "The name of a method and style, not a cultivar. Developed in Luye, Taitung in 2008, and distinct from traditional Hongshui oolong."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 长时间发酵 → 杀青 → 球形揉捻 → 干燥，把发酵度推到接近红茶。",
-        "2000年代在台湾台东鹿野开发的较新茶类，与传统制法的红水乌龙出身和香气都不同。"
-      ],
+          "长时间萎凋与摇青 → 强力揉捻 → 锅中杀青 → 球形揉捻 → 焙火，氧化推至约80%。",
+          "这是制法与样式之名，而非品种。2008年在台东鹿野开发，与传统红水乌龙不同。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 長時間發酵 → 殺菁 → 球形揉捻 → 乾燥，把發酵度推到接近紅茶。",
-        "2000年代在台灣台東鹿野開發的較新茶類，與傳統製法的紅水烏龍出身和香氣都不同。"
-      ]
+          "長時間萎凋與搖菁 → 強力揉捻 → 鍋中殺菁 → 球形揉捻 → 焙火，氧化推至約80%。",
+          "這是製法與樣式之名，而非品種。2008年在台東鹿野開發，與傳統紅水烏龍不同。"
+        ]
     },
     "ko": {
       "name": "홍우롱",
-      "oneLine": "2000년대 타이둥 녹야에서 태어나 홍차 가까이 발효시킨 우롱 — 익은 과일과 꿀, 볶은 곡물 단맛이 붉게 돕니다.",
+      "oneLine": "2008년 타이둥 녹야에서 개발된 고산화 우롱으로, 익은 과일과 꿀, 덖은 곡물의 단맛이 특징입니다. 품종이 아닌 제법의 이름입니다.",
       "oxidation": "약 75%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
       "steepBasis": "95도에서 40초, 2포 25초, 3포 30초. 냉침으로도 단맛이 잘 우러납니다.",
-      "origin": "대만 타이둥현 녹야 일대.",
+      "origin": "대만 타이둥현 녹야 일대, 해발 약 200~350m의 화동종곡 고원입니다. 금훤·청심우롱 등 소엽종을 씁니다.",
       "process": "위조 → 요청 → 강서간 발효 → 살청 → 구형 유념 → 건조.",
       "story": "2000년대 타이둥 녹야에서, 여름철 찻잎의 판로를 넓히려고 개발된 비교적 새로운 제법입니다. 전통 방식의 홍수 우롱과 이름이 비슷하지만, 홍우롱은 산화도를 처음부터 홍차 가까이 높여 설계한 별개의 차입니다.",
-      "flavor": "잘 익은 과일과 꿀, 볶은 곡물의 단맛. 떫은맛이 적고 수색은 붉은 호박색입니다.",
+      "flavor": "잘 익은 과일과 꿀, 덖은 곡물의 단맛이 붉은 호박색 수색과 함께 오며 떫음은 적습니다.",
       "pairing": "치즈케이크와 건과일, 구운 견과류와 잘 어울립니다. 잘 익은 과일과 꿀, 볶은 곡물의 단맛이 치즈케이크의 진한 맛을 받쳐 주고, 떫은맛이 적어 디저트와도 부드럽게 이어집니다. 신맛이 강한 베리 소스와는 단맛의 결이 어긋납니다.",
-      "brewTip": "95도. 차갑게 식혀도 단맛이 무너지지 않아 냉침에도 좋습니다.",
-      "keep": "개봉 후 3개월 안, 밀봉해 서늘하게.",
+      "brewTip": "90~95℃의 물로 우리시면 단맛이 또렷합니다. 차갑게 식히거나 냉침해도 단맛이 유지되어 여름에 즐기기 좋습니다.",
+      "keep": "깊은 산화와 배화로 향이 비교적 안정적이지만, 밀봉해 서늘하고 건조하게 보관하시고 개봉 후 석 달 안에 드시길 권합니다.",
       "keywords": "홍우롱 레드 우롱 타이둥 루예 고발효"
     },
     "en": {
       "name": "Red Oolong",
-      "oneLine": "A new oolong born in Luye, Taitung in the 2000s, oxidised nearly to black tea and ball-rolled — ripe fruit, honey and roasted grain in a red-amber liquor.",
+      "oneLine": "A highly oxidised oolong developed in Luye, Taitung in 2008, with ripe fruit, honey and toasted grain sweetness; the name denotes a method, not a cultivar.",
       "oxidation": "about 75%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
       "steepBasis": "95 °C: 40 seconds, then 25, then 30. Cold brewing brings out the sweetness too.",
-      "origin": "Luye, Taitung County, Taiwan.",
+      "origin": "Luye, Taitung County, Taiwan, on the East Rift Valley plateau at about 200–350 m, using small-leaf cultivars such as Jin Xuan and Qingxin.",
       "process": "Withering → bruising → long oxidation → firing → ball rolling → drying.",
       "story": "Developed in Luye in the 2000s to find a use for summer leaf. Despite the similar name, it is distinct from the traditional Hongshui oolong: Red Oolong is designed from the start for near-black-tea oxidation.",
-      "flavor": "Ripe fruit, honey and roasted grain; little astringency, red-amber liquor.",
+      "flavor": "Ripe fruit, honey and toasted grain sweetness with red-amber liquor and low astringency.",
       "pairing": "It pairs well with cheesecake, dried fruit and roasted nuts. The sweetness of ripe fruit, honey and roasted grain supports the cheesecake's richness, and the low astringency lets it flow gently with desserts. A sharply sour berry sauce pulls its sweetness in another direction.",
-      "brewTip": "95 °C. The sweetness holds up cold, so it suits cold brewing.",
-      "keep": "Sealed and cool; best within three months of opening.",
+      "brewTip": "Water at 90–95 °C brings out the sweetness; it also holds up cooled or cold-brewed for summer drinking.",
+      "keep": "Deep oxidation and roasting keep the aroma fairly stable, but store sealed, cool and dry and drink within three months of opening.",
       "keywords": "red oolong Taitung Luye high oxidation"
     },
     "zh-CN": {
       "name": "红乌龙",
-      "oneLine": "2000年代诞生于台东鹿野、发酵接近红茶并揉成球形的新派乌龙——熟果、蜂蜜与炒谷物的甘甜透出红琥珀色汤色。",
+      "oneLine": "2008年在台东鹿野开发的高氧化乌龙，熟果、蜂蜜与烘烤谷物的甘甜为其特点；此名指制法而非品种。",
       "oxidation": "约75%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡40秒，第二泡25秒，第三泡30秒。冷泡也能泡出甜味。",
-      "origin": "台湾台东县鹿野一带。",
+      "origin": "台湾台东县鹿野一带，花东纵谷台地海拔约200~350米，使用金萱、青心乌龙等小叶种。",
       "process": "萎凋 → 摇青 → 长时间发酵 → 杀青 → 球形揉捻 → 干燥。",
       "story": "2000年代在台东鹿野开发的新工艺，为的是消化夏季茶叶。与传统制法的红水乌龙名字相近，但红乌龙是从一开始就按接近红茶的发酵度设计的另一种茶。",
-      "flavor": "熟果、蜂蜜与焙谷的甜，涩感低，汤色红琥珀。",
+      "flavor": "熟果、蜂蜜与烘烤谷物的甘甜伴随红琥珀汤色，涩感低。",
       "pairing": "与芝士蛋糕、干果和烤坚果都很搭配。熟果、蜂蜜与烤谷物的甘甜支撑芝士蛋糕的丰润，低涩感让它与甜点温和流动。尖锐酸味的浆果酱会把它的甘甜拉向另一个方向。",
-      "brewTip": "95度。放凉后甜味不散，也适合冷泡。",
-      "keep": "开封后三个月内，密封阴凉保存。",
+      "brewTip": "以90~95℃热水冲泡甘甜清晰；放凉或冷泡也能保持甘甜，适合夏季饮用。",
+      "keep": "深度氧化与焙火使香气较稳定，但请密封置于阴凉干燥处，开封后三个月内饮用为佳。",
       "keywords": "红乌龙 台东 鹿野 高发酵"
     },
     "zh-TW": {
       "name": "紅烏龍",
-      "oneLine": "2000年代誕生於台東鹿野、發酵接近紅茶並揉成球形的新派烏龍——熟果、蜂蜜與炒穀物的甘甜透出紅琥珀色湯色。",
+      "oneLine": "2008年在台東鹿野開發的高氧化烏龍，熟果、蜂蜜與烘烤穀物的甘甜為其特點；此名指製法而非品種。",
       "oxidation": "約75%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡40秒，第二泡25秒，第三泡30秒。冷泡也能泡出甜味。",
-      "origin": "台灣台東縣鹿野一帶。",
+      "origin": "臺灣台東縣鹿野一帶，花東縱谷台地海拔約200~350公尺，使用金萱、青心烏龍等小葉種。",
       "process": "萎凋 → 搖菁 → 長時間發酵 → 殺菁 → 球形揉捻 → 乾燥。",
       "story": "2000年代在台東鹿野開發的新工藝，為的是消化夏季茶葉。與傳統製法的紅水烏龍名字相近，但紅烏龍是從一開始就按接近紅茶的發酵度設計的另一種茶。",
-      "flavor": "熟果、蜂蜜與焙穀的甜，澀感低，湯色紅琥珀。",
+      "flavor": "熟果、蜂蜜與烘烤穀物的甘甜伴隨紅琥珀湯色，澀感低。",
       "pairing": "很適合搭配起司蛋糕、果乾和烘烤堅果。熟果、蜂蜜與烘烤穀物的甜味支撐起司蛋糕的豐潤,低澀感讓它能溫和地與甜點相伴。酸味尖銳的莓果醬會把它的甜味拉向另一個方向。",
-      "brewTip": "95度。放涼後甜味不散，也適合冷泡。",
-      "keep": "開封後三個月內，密封陰涼保存。",
+      "brewTip": "以90~95℃熱水沖泡甘甜清晰；放涼或冷泡也能保持甘甜，適合夏季飲用。",
+      "keep": "深度氧化與焙火使香氣較穩定，但請密封置於陰涼乾燥處，開封後三個月內飲用為佳。",
       "keywords": "紅烏龍 台東 鹿野 高發酵"
     },
     "originCountryCode": "tw"
@@ -37338,84 +37430,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이암차의 조형(늘어진 잎) 제법을 따릅니다.",
-        "이름의 蘭은 난초 향에서 왔습니다. 무이산에서 나온 품종이지만 민남에서도 널리 심어 양쪽 스타일로 다 만듭니다."
-      ],
+          "위조 → 요청(요청·정치 반복) → 덖어 살청 → 유념 → 건조 → 배화. 평화산은 청향을 살려 배화를 가볍게, 무이산 암차형은 조형 잎에 배화를 더해 암운을 냅니다.",
+          "백아기란은 1981년 이후 단주 선발, 1996년 복건성 심정을 받은 현대 품종입니다. 무이 기란은 1990년대 도입 계통으로 보아 전통 사대명총과 구분합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → roasting, in the strip style of Wuyi rock tea.",
-        "The lan in its name means orchid. The cultivar comes from Wuyi but is widely planted in southern Fujian too, and made in both styles."
-      ],
+          "Withering, repeated bruising and resting, high-heat firing, rolling, drying and roasting. Pinghe lots keep the roast light for clear fragrance; Wuyi lots use strip leaf and more roast for rock rhyme.",
+          "Baiya Qilan is a modern clone selected from 1981 onward and approved in Fujian in 1996. Wuyi Qilan, introduced in the 1990s, is distinct from the traditional four famous bushes."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷岩茶的条索做法。",
-        "名字中的“兰”来自兰花香。品种源于武夷山，闽南也广为种植，两种风格都有制作。"
-      ],
+          "萎凋→摇青与静置反复→高温杀青→揉捻→干燥→焙火。平和茶轻焙以保清香，武夷茶为条索并加重焙火以显岩韵。",
+          "白芽奇兰是1981年以后单株选育、1996年通过福建审定的现代品种。20世纪90年代引入的武夷奇兰应与传统四大名丛区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷岩茶的條索做法。",
-        "名字中的「蘭」來自蘭花香。品種源於武夷山，閩南也廣為種植，兩種風格都有製作。"
-      ]
+          "萎凋→搖菁與靜置反覆→高溫殺菁→揉捻→乾燥→焙火。平和茶輕焙以保清香，武夷茶為條索並加重焙火以顯岩韻。",
+          "白芽奇蘭是1981年以後單株選育、1996年通過福建審定的現代品種。20世紀90年代引入的武夷奇蘭應與傳統四大名欉區分。"
+        ]
     },
     "ko": {
       "name": "기란",
-      "oneLine": "난초 향을 이름에 단 품종으로 무이·민남 양식으로 만드는 우롱 — 난초와 허브 향에 가벼운 배화향과 단맛이 겹칩니다.",
+      "oneLine": "난초 향을 이름에 단 현대 선발 품종으로, 평화산 청향형과 무이산 암차형이 구분되는 우롱입니다.",
       "oxidation": "45%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
       "steepBasis": "98도에서 30초, 2포 20초, 3포 25초. 뜨거운 물로 향을 끌어올립니다.",
-      "origin": "중국 복건성 무이산 일대, 민남 지역에서도 재배.",
+      "origin": "중국 복건 장주 평화현이 백아기란의 원산지이며, 무이산 재배분은 1990년대 도입 계통의 암차식 제품입니다. 구매 시 산지 표기를 확인하셔야 합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "무이산에서 선발된 품종으로, 난초(蘭) 같은 향이 난다고 해서 기란(奇蘭)이라 불립니다. 품종이 튼튼해 민남의 안계 일대에도 퍼져, 암차식과 청향식 양쪽으로 만들어집니다.",
-      "flavor": "난초와 허브의 맑은 향, 가벼운 배화향과 단맛. 수색은 밝은 황색입니다.",
+      "flavor": "맑은 난초 향과 허브·연한 과일향이 중심이며, 암차형은 배화향과 광물감 있는 여운이 더해집니다.",
       "pairing": "새우·조개 같은 해산물과 담백한 딤섬, 데친 채소와 잘 어울립니다. 난초와 허브의 맑은 향이 해산물의 담백함을 살려 주고, 가벼운 배화향과 단맛이 간이 약한 음식과도 조용히 어울립니다. 매운 양념의 해산물 요리는 맑은 향을 가려 버립니다.",
-      "brewTip": "98도. 첫 포는 향, 세 번째 포부터는 단맛을 봅니다.",
-      "keep": "개봉 후 3개월 안, 밀봉해 건조하게.",
+      "brewTip": "평화산 청향형은 95도 안팎, 무이 암차형은 98도 안팎의 뜨거운 물로 짧게 여러 번 우리시면 향의 전개와 여운을 나누어 보실 수 있습니다.",
+      "keep": "꽃향 성분이 휘발하기 쉬우므로 밀봉해 건조하고 서늘하게 보관하시고, 개봉 후에는 향이 빠지기 전에 드시는 편이 좋습니다. 암차형은 배화 덕에 상대적으로 안정적입니다.",
       "keywords": "기란 무이암차 난초향 푸젠"
     },
     "en": {
       "name": "Qilan",
-      "oneLine": "An orchid-named cultivar made in both Wuyi and southern Fujian styles — clean orchid and herb notes over light roast and sweetness.",
+      "oneLine": "A modern selected cultivar named for orchid fragrance, sold in distinct Pinghe clear-fragrance and Wuyi rock-tea styles.",
       "oxidation": "45%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
       "steepBasis": "98 °C: 30 seconds, then 20, then 25. Near-boiling water lifts the aroma.",
-      "origin": "Wuyi Mountains, Fujian; also grown in southern Fujian.",
+      "origin": "Baiya Qilan originates in Pinghe County, Zhangzhou, Fujian; Wuyi-grown Qilan is a 1990s introduction made as rock tea. Check the stated origin when buying.",
       "process": "Withering → bruising → firing → rolling → drying → roasting.",
       "story": "A cultivar selected in the Wuyi Mountains, named Qilan for its orchid-like scent. Being hardy, it spread to Anxi in southern Fujian and is made in both rock-tea and greener styles.",
-      "flavor": "Clean orchid and herb notes over light roast and sweetness. Bright yellow liquor.",
+      "flavor": "Clean orchid fragrance with herbal and light fruity facets; the rock style adds roast and a mineral finish.",
       "pairing": "It pairs well with seafood such as shrimp and shellfish, light dim sum and blanched vegetables. The clean orchid and herb notes bring out the seafood's delicacy, and the light roast and sweetness sit quietly with mildly seasoned food. Spicy seafood dishes will mask its clear aroma.",
-      "brewTip": "98 °C. Read the first steep for aroma, later ones for sweetness.",
-      "keep": "Sealed and dry; best within three months of opening.",
+      "brewTip": "Use about 95 °C for the Pinghe style and about 98 °C for the Wuyi style, in short repeated infusions to follow aroma and finish separately.",
+      "keep": "Seal against moisture and store cool and dry, since the floral volatiles fade first. Drink soon after opening; the roasted rock style is comparatively stable.",
       "keywords": "Qilan Wuyi rock tea orchid Fujian"
     },
     "zh-CN": {
       "name": "奇兰",
-      "oneLine": "以兰花香得名、在武夷与闽南两地以两种风格制作的品种乌龙——兰花与草本的清香叠着轻焙火香与甘甜。",
+      "oneLine": "以兰花香得名的现代选育品种，分为平和清香型与武夷岩茶型两种风格。",
       "oxidation": "45%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。用高温把香气提起来。",
-      "origin": "中国福建武夷山一带，闽南地区也有栽培。",
+      "origin": "白芽奇兰原产于福建漳州平和县；武夷栽培的奇兰是20世纪90年代引入后按岩茶制作的产品，购买时应确认产地标注。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火。",
       "story": "选育自武夷山的品种，因有兰花香而得名奇兰。品种适应性强，也传入闽南安溪一带，岩茶式与清香式两种做法都有。",
-      "flavor": "兰花与草本的清香，轻焙火与回甘。汤色明黄。",
+      "flavor": "清澈兰香为核心，带草本与轻果香；岩茶型另有焙火香与矿物感余韵。",
       "pairing": "与虾、贝类等海鲜、清淡点心和焯蔬菜都很搭配。干净的兰花与草本气息衬托海鲜的精致，轻微焙香与甘甜安静地陪伴清淡调味食物。辛辣海鲜菜肴会掩盖它清澈的香气。",
-      "brewTip": "98度。第一泡看香，第三泡起看甜。",
-      "keep": "开封后三个月内，密封干燥保存。",
+      "brewTip": "平和清香型可用约95度水，武夷岩茶型可用约98度水，短泡多次，以分辨香气展开与余韵。",
+      "keep": "花香成分易挥发，应密封、干燥、阴凉保存，开封后宜尽早饮用；焙火较重的岩茶型相对稳定。",
       "keywords": "奇兰 武夷岩茶 兰花香 福建"
     },
     "zh-TW": {
       "name": "奇蘭",
-      "oneLine": "以蘭花香得名、在武夷與閩南兩地以兩種風格製作的品種烏龍——蘭花與草本的清香疊著輕焙火香與甘甜。",
+      "oneLine": "以蘭花香得名的現代選育品種，分為平和清香型與武夷岩茶型兩種風格。",
       "oxidation": "45%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。用高溫把香氣提起來。",
-      "origin": "中國福建武夷山一帶，閩南地區也有栽培。",
+      "origin": "白芽奇蘭原產於福建漳州平和縣；武夷栽培的奇蘭是20世紀90年代引入後按岩茶製作的產品，購買時應確認產地標註。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火。",
       "story": "選育自武夷山的品種，因有蘭花香而得名奇蘭。品種適應性強，也傳入閩南安溪一帶，岩茶式與清香式兩種做法都有。",
-      "flavor": "蘭花與草本的清香，輕焙火與回甘。湯色明黃。",
+      "flavor": "清澈蘭香為核心，帶草本與輕果香；岩茶型另有焙火香與礦物感餘韻。",
       "pairing": "很適合搭配蝦子、貝類等海鮮、清淡點心和水燙蔬菜。乾淨的蘭花與草本香能帶出海鮮的細緻,輕微的烘烤與甜味安靜地陪伴清淡調味的食物。辛辣的海鮮料理會掩蓋它清澈的香氣。",
-      "brewTip": "98度。第一泡看香，第三泡起看甜。",
-      "keep": "開封後三個月內，密封乾燥保存。",
+      "brewTip": "平和清香型可用約95度水，武夷岩茶型可用約98度水，短泡多次，以分辨香氣展開與餘韻。",
+      "keep": "花香成分易揮發，應密封、乾燥、陰涼保存，開封後宜盡早飲用；焙火較重的岩茶型相對穩定。",
       "keywords": "奇蘭 武夷岩茶 蘭花香 福建"
     },
     "originCountryCode": "cn"
@@ -37454,84 +37546,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 산지마다 배화 정도가 다릅니다.",
-        "복건의 오래된 품종으로, 우롱뿐 아니라 홍차와 녹차로도 가공되는 폭이 넓은 차나무입니다."
-      ],
+          "위조 → 요청 → 덖어 살청 → 유념 → 건조 → 배화. 안계식은 꽃향을, 무이식은 배화와 암운을 강조합니다.",
+          "안계 노전 원산의 품종으로 1985년 국가급 우량 품종 심정을 받았습니다. 무이 재배분도 사대명총 전승과는 구분합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → roasting; the roast level varies by area.",
-        "An old Fujian cultivar with a wide range — it is processed into black and green teas as well as oolong."
-      ],
+          "Withering, bruising, high-heat firing, rolling, drying and roasting. Anxi lots emphasise florals; Wuyi lots emphasise roast and rock rhyme.",
+          "An Anxi Lutian cultivar approved as a national improved cultivar in 1985. Wuyi plantings remain distinct from the four-bush tradition."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，焙火程度因产地而异。",
-        "福建的老品种，用途广，除了乌龙也可加工成红茶、绿茶。"
-      ],
+          "萎凋→摇青→高温杀青→揉捻→干燥→焙火。安溪茶重花香，武夷茶重焙火与岩韵。",
+          "原产安溪芦田，1985年审定为国家级良种。武夷栽培的梅占仍应与四大名丛传统区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，焙火程度因產地而異。",
-        "福建的老品種，用途廣，除了烏龍也可加工成紅茶、綠茶。"
-      ]
+          "萎凋→搖菁→高溫殺菁→揉捻→乾燥→焙火。安溪茶重花香，武夷茶重焙火與岩韻。",
+          "原產安溪蘆田，1985年審定為國家級良種。武夷栽培的梅占仍應與四大名欉傳統區分。"
+        ]
     },
     "ko": {
       "name": "매점",
-      "oneLine": "매화 향이 난다고 전하는 복건 고전 품종 우롱 — 매화 같은 꽃향과 가벼운 과일향, 부드러운 단맛을 냅니다.",
+      "oneLine": "안계 원산의 품종으로 우롱·홍차·녹차 등 여러 차류로 만들 수 있는, 매화 같은 꽃향의 우롱입니다.",
       "oxidation": "40%",
       "ratioNote": "110ml에 7g",
       "rounds": "6~7회",
       "steepBasis": "95도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "중국 복건성 무이산과 안계 일대.",
+      "origin": "중국 복건 안계현 노전진 삼양촌 일대가 원산지이며, 무이산을 비롯한 여러 산지에서도 재배됩니다. 산지와 차류를 함께 확인하셔야 합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "복건에서 오래 재배해 온 품종으로, 꽃향이 매화를 닮았다고 해서 매점(梅占)이라 불린다고 전합니다. 무이산에서는 암차로, 안계에서는 민남 우롱으로 만들며, 홍차와 녹차로 가공되기도 합니다.",
-      "flavor": "매화 같은 꽃향과 가벼운 과일향, 부드러운 단맛. 수색은 황금빛입니다.",
+      "flavor": "매화를 닮은 꽃향과 연한 과일향, 꿀 같은 단맛이 겹치고 여운이 길게 남습니다.",
       "pairing": "담백한 볶음 요리와 두부 요리, 찐 생선과 잘 어울립니다. 매화 같은 꽃향과 부드러운 단맛이 간이 순한 음식의 맛을 해치지 않고, 황금빛 수색처럼 인상도 온화합니다. 진한 된장 양념과는 부드러운 꽃향이 묻히기 쉽습니다.",
-      "brewTip": "95도. 배화가 약한 제품은 90도부터 시작해 보세요.",
-      "keep": "개봉 후 3개월 안, 밀봉해 건조하게.",
+      "brewTip": "95도 안팎에서 짧게 여러 번 우리시면 꽃향에서 단맛으로 이어지는 전개를 보실 수 있습니다. 배화가 강한 제품은 끓는 물에 가까운 온도가 무게를 살립니다.",
+      "keep": "꽃향을 지키려면 밀봉해 건조·서늘하게 보관하시고, 배화가 약한 제품일수록 개봉 후 빨리 드시는 편이 좋습니다.",
       "keywords": "매점 푸젠 품종 매화향 무이 안계"
     },
     "en": {
       "name": "Meizhan",
-      "oneLine": "A classic Fujian cultivar said to smell of plum blossom, also made into black and green teas — plum-blossom florals, light fruit and soft sweetness.",
+      "oneLine": "An Anxi-origin cultivar, usable for oolong, black and green teas, here as a plum-blossom-scented oolong.",
       "oxidation": "40%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "6–7 infusions",
       "steepBasis": "95 °C: 30 seconds, then 20, then 25.",
-      "origin": "Wuyi Mountains and Anxi, Fujian.",
+      "origin": "Originating around Sanyang Village, Lutian, Anxi, Fujian, and now grown in Wuyi and other regions. Read origin and tea type together.",
       "process": "Withering → bruising → firing → rolling → drying → roasting.",
       "story": "A long-grown Fujian cultivar, said to be named Meizhan for a plum-blossom-like scent. It is made as rock tea in Wuyi and as southern-Fujian oolong in Anxi, and is also processed into black and green teas.",
-      "flavor": "Plum-blossom florals, light fruit and soft sweetness. Golden liquor.",
+      "flavor": "Plum-blossom florals with light fruit and honeyed sweetness, and a long finish.",
       "pairing": "It pairs well with light stir-fries, tofu dishes and steamed fish. The plum-blossom florals and soft sweetness never disturb mildly seasoned food, and its impression is as gentle as its golden liquor. A heavy soybean-paste seasoning can bury the soft florals.",
-      "brewTip": "95 °C; for lightly roasted lots, start at 90 °C.",
-      "keep": "Sealed and dry; best within three months of opening.",
+      "brewTip": "Brew briefly and repeatedly at about 95 °C to follow the move from florals to sweetness; heavier-roasted lots take near-boiling water.",
+      "keep": "Seal and store dry and cool to protect the florals; lightly roasted lots should be drunk sooner after opening.",
       "keywords": "Meizhan Fujian cultivar plum blossom Wuyi Anxi"
     },
     "zh-CN": {
       "name": "梅占",
-      "oneLine": "相传带梅花香的福建老品种，也可制成红茶与绿茶——梅花般的花香、轻盈果香与柔和甘甜。",
+      "oneLine": "原产安溪的品种，可制乌龙、红茶、绿茶等多种茶类，此为梅花香乌龙。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中国福建武夷山与安溪一带。",
+      "origin": "原产于福建安溪县芦田镇三洋村一带，现也在武夷山等地栽培，应同时确认产地与茶类。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火。",
       "story": "福建栽培已久的品种，相传花香似梅花而得名梅占。在武夷山做岩茶，在安溪做闽南乌龙，也可加工成红茶、绿茶。",
-      "flavor": "梅花般的花香与轻果香，柔和的甜。汤色金黄。",
+      "flavor": "梅花般花香叠加轻果香与蜜甜，余韵悠长。",
       "pairing": "与清淡小炒、豆腐菜肴和蒸鱼都很搭配。梅花花香与柔和甘甜不会打扰清淡调味食物，印象如其金色茶汤般温和。浓重的大酱调味可能掩埋柔和的花香。",
-      "brewTip": "95度。焙火轻的可以从90度试起。",
-      "keep": "开封后三个月内，密封干燥保存。",
+      "brewTip": "约95度水短泡多次，可观察花香向甘甜的展开；焙火重的产品可用接近沸腾的水以显厚度。",
+      "keep": "为保护花香应密封、干燥、阴凉保存；焙火轻的产品开封后宜尽早饮用。",
       "keywords": "梅占 福建 品种 梅花香 武夷 安溪"
     },
     "zh-TW": {
       "name": "梅占",
-      "oneLine": "相傳帶梅花香的福建老品種，也可製成紅茶與綠茶——梅花般的花香、輕盈果香與柔和甘甜。",
+      "oneLine": "原產安溪的品種，可製烏龍、紅茶、綠茶等多種茶類，此為梅花香烏龍。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7公克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中國福建武夷山與安溪一帶。",
+      "origin": "原產於福建安溪縣蘆田鎮三洋村一帶，現也在武夷山等地栽培，應同時確認產地與茶類。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火。",
       "story": "福建栽培已久的品種，相傳花香似梅花而得名梅占。在武夷山做岩茶，在安溪做閩南烏龍，也可加工成紅茶、綠茶。",
-      "flavor": "梅花般的花香與輕果香，柔和的甜。湯色金黃。",
+      "flavor": "梅花般花香疊加輕果香與蜜甜，餘韻悠長。",
       "pairing": "很適合搭配清淡炒菜、豆腐料理和清蒸魚。梅花般的花香與柔和甜味不會打擾清淡調味的食物,印象如同它金黃的茶湯一樣溫和。濃重的大醬調味可能埋沒柔和的花香。",
-      "brewTip": "95度。焙火輕的可以從90度試起。",
-      "keep": "開封後三個月內，密封乾燥保存。",
+      "brewTip": "約95度水短泡多次，可觀察花香向甘甜的展開；焙火重的產品可用接近沸騰的水以顯厚度。",
+      "keep": "為保護花香應密封、乾燥、陰涼保存；焙火輕的產品開封後宜盡早飲用。",
       "keywords": "梅占 福建 品種 梅花香 武夷 安溪"
     },
     "originCountryCode": "cn"
@@ -37570,84 +37662,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "무이 4대 명총(대홍포·철라한·백계관·수금귀) 중 하나로, 반천요를 더한 무이 5대 명총에도 듭니다. 명총 가운데서도 오래된 품종으로 꼽힙니다."
-      ],
+          "위조 → 요청·정치 반복 → 덖어 살청 → 유념 → 건조 → 숯불 배화. 약향과 골격을 살리면서 탄 향이 지배하지 않게 배화 정도를 조절합니다.",
+          "대홍포·백계관·수금귀와 함께 전통 사대명총이며, 반천요를 더한 오대명총 분류도 쓰입니다. 송대 기원설은 전승으로 구분합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
-        "One of the four great Wuyi mingcong — Da Hong Pao, Tie Luo Han, Bai Ji Guan, Shui Jin Gui — and, with Ban Tian Yao, one of the five great Wuyi mingcong; among the oldest of them."
-      ],
+          "Withering, repeated bruising and resting, firing, rolling, drying and charcoal roasting, controlled so char never dominates the herbal frame.",
+          "One of the traditional four famous bushes with Da Hong Pao, Bai Jiguan and Shui Jingui; Ban Tian Yao makes five. Song-origin claims are tradition."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "武夷四大名丛（大红袍、铁罗汉、白鸡冠、水金龟）之一，加上半天腰又称武夷五大名丛，也是名丛中历史最久的品种之一。"
-      ],
+          "萎凋→摇青与静置反复→高温杀青→揉捻→干燥→炭焙，控制焙火使焦香不压过药香骨架。",
+          "与大红袍、白鸡冠、水金龟同为传统四大名丛，加半天腰为五大名丛。宋代起源说应作为传说区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "武夷四大名欉（大紅袍、鐵羅漢、白雞冠、水金龜）之一，加上半天腰又稱武夷五大名欉，也是名欉中歷史最久的品種之一。"
-      ]
+          "萎凋→搖菁與靜置反覆→高溫殺菁→揉捻→乾燥→炭焙，控制焙火使焦香不壓過藥香骨架。",
+          "與大紅袍、白雞冠、水金龜同為傳統四大名欉，加半天腰為五大名欉。宋代起源說應作為傳說區分。"
+        ]
     },
     "ko": {
       "name": "철라한",
-      "oneLine": "무이 4대 명총 중 오래된 품종으로 꼽히는 진한 암차 — 약재와 광물, 볶은 곡물 향에 묵직한 단맛이 남습니다.",
+      "oneLine": "전통 사대명총 가운데 오래된 계통으로 꼽히는, 약향과 묵직한 단맛의 무이 암차입니다.",
       "oxidation": "55%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
       "steepBasis": "98도에서 30초, 2포 20초, 3포 25초. 첫 포의 약향이 이 차의 얼굴입니다.",
-      "origin": "중국 복건성 무이산 암벽 지대.",
+      "origin": "중국 복건 무이산 혜원암 일대가 원산지로 전해지며, 정암 핵심 구역인지 그 바깥 구역인지에 따라 인상이 달라집니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "무이 4대 명총 중 하나로, 명총 가운데 가장 오래된 품종 중 하나로 꼽힙니다. 병을 고쳤다는 승려(나한)에게서 이름이 왔다는 전설이 전합니다.",
-      "flavor": "약재와 광물, 볶은 곡물의 진한 향. 바디가 두껍고 단맛이 묵직하게 남습니다.",
+      "flavor": "약재를 닮은 향과 광물감, 배화의 구수함이 겹치고 두꺼운 바디에 단맛이 길게 남습니다.",
       "pairing": "기름진 고기 요리와 진한 양념의 중식, 훈제 요리와 잘 어울립니다. 약재와 광물, 볶은 곡물의 진한 향과 두꺼운 바디가 고기의 기름기를 받아 내고, 묵직한 단맛이 식사 끝까지 남습니다. 담백한 샐러드와는 차의 힘이 지나치게 강합니다.",
-      "brewTip": "98도. 포를 거듭할수록 약향이 풀리고 단맛이 올라옵니다.",
-      "keep": "개봉 후 3개월 안, 밀봉해 건조하게. 배화차는 상온 보관도 무난합니다.",
+      "brewTip": "98도 안팎의 뜨거운 물로 짧게 여러 번 우리시면 약향에서 깊은 단맛으로 이어지는 변화를 보실 수 있습니다.",
+      "keep": "배화차는 비교적 안정적이지만 습기와 냄새를 흡수하므로 밀봉해 건조하게 보관하시고, 직사광선과 강한 향의 식품을 피하셔야 합니다.",
       "keywords": "철라한 무이 명총 암차 약향 푸젠"
     },
     "en": {
       "name": "Tie Luo Han",
-      "oneLine": "One of the four famous Wuyi mingcong, counted among the oldest of them — medicinal herbs, minerals and roasted grain with a thick, weighty sweetness.",
+      "oneLine": "A Wuyi rock tea counted among the oldest of the traditional four famous bushes, with herbal aroma and weighty sweetness.",
       "oxidation": "55%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
       "steepBasis": "98 °C: 30 seconds, then 20, then 25. The first steep's herbal note is its signature.",
-      "origin": "The rocky cliffs of the Wuyi Mountains, Fujian.",
+      "origin": "Said to originate around Huiyuan Cliff in the Wuyi Mountains, Fujian; core zhengyan and outer-area lots differ in impression.",
       "process": "Withering → bruising → firing → rolling → drying → roasting.",
       "story": "One of the four famous Wuyi mingcong (with Da Hong Pao, Bai Ji Guan and Shui Jin Gui), and among the oldest of them. Legend ties the name to a monk — a luohan — whose illness it cured.",
-      "flavor": "Medicinal herbs, minerals and roasted grain; a thick body and weighty sweetness.",
+      "flavor": "Medicinal-herb aroma with minerality and roast, a thick body and long sweetness.",
       "pairing": "It pairs well with rich meat dishes, strongly seasoned Chinese food and smoked dishes. The deep notes of medicinal herbs, minerals and roasted grain, with a thick body, take on the meat's fat, and the weighty sweetness lasts to the end of the meal. Next to a plain salad, the tea is simply too strong.",
-      "brewTip": "98 °C. The herbal note opens up and sweetness grows over the steeps.",
-      "keep": "Sealed and dry; roasted tea keeps well at room temperature.",
+      "brewTip": "Use near-boiling water around 98 °C in short repeated infusions to follow the shift from herbal aroma to deep sweetness.",
+      "keep": "Roasted tea is comparatively stable but absorbs moisture and odours; seal it dry and keep it from sunlight and strongly scented foods.",
       "keywords": "Tie Luo Han Wuyi mingcong rock tea Fujian"
     },
     "zh-CN": {
       "name": "铁罗汉",
-      "oneLine": "武夷四大名丛中历史最悠久的品种之一，滋味浓醇的岩茶——药材、矿物与炒谷物香中，厚重的甘甜沉沉留存。",
+      "oneLine": "传统四大名丛中被视为古老品系的武夷岩茶，具药香与厚重甘甜。",
       "oxidation": "55%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。第一泡的药香是它的标志。",
-      "origin": "中国福建武夷山岩壁地带。",
+      "origin": "相传原产于福建武夷山慧苑岩一带，正岩核心区与外围区域的产品印象不同。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火。",
       "story": "武夷四大名丛之一，也是名丛中历史最久的品种之一。相传因治好一位僧人（罗汉）的病而得名。",
-      "flavor": "药材、矿物与焙谷的浓香，汤感厚重，回甘沉稳。",
+      "flavor": "药材香叠加矿物感与焙火香，口感厚重，甘甜悠长。",
       "pairing": "与丰盛肉类菜肴、调味浓重的中餐和烟熏菜肴都很搭配。草药、矿物与烤谷物的深厚气息加上厚实体感，能承接肉的油脂，沉甸甸的甘甜持续到餐末。在原味沙拉旁，茶实在太强。",
-      "brewTip": "98度。泡数越多，药香越舒展，甜味越明显。",
-      "keep": "开封后三个月内，密封干燥保存。",
+      "brewTip": "用约98度热水短泡多次，可观察药香向深沉甘甜的转变。",
+      "keep": "焙火茶相对稳定，但会吸收湿气与异味，应密封干燥保存，避开阳光与气味强的食品。",
       "keywords": "铁罗汉 武夷 名丛 岩茶 药香"
     },
     "zh-TW": {
       "name": "鐵羅漢",
-      "oneLine": "武夷四大名欉中歷史最悠久的品種之一，滋味濃醇的岩茶——藥材、礦物與炒穀物香中，厚重的甘甜沉沉留存。",
+      "oneLine": "傳統四大名欉中被視為古老品系的武夷岩茶，具藥香與厚重甘甜。",
       "oxidation": "55%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。第一泡的藥香是它的標誌。",
-      "origin": "中國福建武夷山岩壁地帶。",
+      "origin": "相傳原產於福建武夷山慧苑岩一帶，正岩核心區與外圍區域的產品印象不同。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火。",
       "story": "武夷四大名欉之一，也是名欉中歷史最久的品種之一。相傳因治好一位僧人（羅漢）的病而得名。",
-      "flavor": "藥材、礦物與焙穀的濃香，湯感厚重，回甘沉穩。",
+      "flavor": "藥材香疊加礦物感與焙火香，口感厚重，甘甜悠長。",
       "pairing": "很適合搭配豐盛的肉類料理、調味濃烈的中菜和煙燻料理。藥草、礦物與烘烤穀物的深沉香氣加上厚實茶體,能承接肉的油脂,沉穩的甜味持續到餐末。在原味沙拉旁,這款茶就是太強了。",
-      "brewTip": "98度。泡數越多，藥香越舒展，甜味越明顯。",
-      "keep": "開封後三個月內，密封乾燥保存。",
+      "brewTip": "用約98度熱水短泡多次，可觀察藥香向深沉甘甜的轉變。",
+      "keep": "焙火茶相對穩定，但會吸收濕氣與異味，應密封乾燥保存，避開陽光與氣味強的食品。",
       "keywords": "鐵羅漢 武夷 名欉 岩茶 藥香"
     },
     "originCountryCode": "cn"
@@ -37686,84 +37778,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 약한 배화. 연한 잎색을 살리려고 배화를 가볍게 합니다.",
-        "새싹이 연한 황백색으로 돋아 다른 차나무들 사이에서 한눈에 띄는 품종입니다. 반천요를 더해 무이 5대 명총으로도 꼽힙니다."
-      ],
+          "위조 → 요청 → 덖어 살청 → 유념 → 건조 → 약한 배화. 연한 잎의 꽃향을 지키기 위해 배화를 가볍게 조절합니다.",
+          "대홍포·철라한·수금귀와 함께 전통 사대명총입니다. 명대 기원 설명은 전승과 기록이 섞여 있어 구분해 읽어야 합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → light roasting, kept gentle to preserve the pale leaf.",
-        "Its buds flush pale yellow-white, standing out at a glance among the other bushes. With Ban Tian Yao added, it is also counted among the five great Wuyi mingcong."
-      ],
+          "Withering, bruising, firing, rolling, drying and light roasting, kept gentle to protect the pale leaf's florals.",
+          "One of the traditional four famous bushes. Ming-dynasty origin accounts mix tradition and record and should be read as such."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 轻焙火，为保留淡色叶而焙得轻。",
-        "新芽呈淡黄白色，在其他茶树中一眼就能认出。加上半天腰，又称武夷五大名丛。"
-      ],
+          "萎凋→摇青→高温杀青→揉捻→干燥→轻焙火，焙火轻柔以保护淡色叶的花香。",
+          "与大红袍、铁罗汉、水金龟同为传统四大名丛。明代起源说法混杂传说与记录，应加以区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 輕焙火，為保留淡色葉而焙得輕。",
-        "新芽呈淡黃白色，在其他茶樹中一眼就能認出。加上半天腰，又稱武夷五大名欉。"
-      ]
+          "萎凋→搖菁→高溫殺菁→揉捻→乾燥→輕焙火，焙火輕柔以保護淡色葉的花香。",
+          "與大紅袍、鐵羅漢、水金龜同為傳統四大名欉。明代起源說法混雜傳說與記錄，應加以區分。"
+        ]
     },
     "ko": {
       "name": "백계관",
-      "oneLine": "무이 4대 명총 중 하나로, 연한 황백색 새싹이 한눈에 띄어 배화를 가볍게 한 차 — 맑은 꽃향과 은은한 약향, 시원한 단맛이 돕니다.",
+      "oneLine": "전통 사대명총 중 하나로, 연한 황백색 새싹과 가벼운 배화가 만드는 맑은 꽃향의 암차입니다.",
       "oxidation": "40%",
       "ratioNote": "110ml에 7g",
       "rounds": "6~7회",
       "steepBasis": "95도에서 25초, 2포 20초, 3포 25초. 다른 암차보다 가볍게 봅니다.",
-      "origin": "중국 복건성 무이산 일대.",
+      "origin": "중국 복건 무이산 혜원암 일대가 원산지로 전해지며, 산지 구역과 배화 정도를 함께 확인하셔야 합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 약한 배화.",
       "story": "무이 4대 명총 중 하나입니다. 새싹이 연한 황백색이라 짙은 녹색의 다른 차나무들 사이에서 유난히 눈에 띄고, 그 모습이 흰 볏(雞冠)을 닮았다고 이름 붙었다고 전합니다.",
-      "flavor": "가볍고 맑은 꽃향과 은은한 약향, 시원한 단맛. 수색은 다른 암차보다 밝은 황색입니다.",
+      "flavor": "맑은 꽃향과 은은한 약향, 꿀 같은 단향이 겹치고 수색은 밝은 황색으로 맑습니다.",
       "pairing": "담백한 생선 요리와 샐러드, 찐 채소와 잘 어울립니다. 가볍고 맑은 꽃향과 은은한 약향, 시원한 단맛이 재료 본연의 맛을 살려 주고, 암차 가운데 가장 밝은 인상이 가벼운 식사와 어울립니다. 훈제처럼 향이 강한 음식은 이 맑은 향을 덮습니다.",
-      "brewTip": "95도. 배화가 약하니 오래 우리면 향이 무너집니다. 짧게 여러 번이 좋습니다.",
-      "keep": "개봉 후 2~3개월 안, 밀봉해 건조하게.",
+      "brewTip": "95도 안팎에서 짧게 여러 번 우리시면 꽃향이 무너지지 않으면서 단맛의 전개를 보실 수 있습니다.",
+      "keep": "배화가 약해 습기와 산화에 민감하므로 밀봉해 건조·서늘하게 보관하시고 개봉 후에는 비교적 빨리 드시는 편이 좋습니다.",
       "keywords": "백계관 무이 명총 암차 황백색 새싹"
     },
     "en": {
       "name": "Bai Ji Guan",
-      "oneLine": "One of the four famous Wuyi mingcong, its pale yellow-white buds standing out at a glance and lightly roasted to keep them — clear florals, a faint herbal note and cool sweetness.",
+      "oneLine": "One of the traditional four famous bushes, a rock tea of clear florals from pale shoots and light roasting.",
       "oxidation": "40%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "6–7 infusions",
       "steepBasis": "95 °C: 25 seconds, then 20, then 25. Treat it more gently than other rock teas.",
-      "origin": "Wuyi Mountains, Fujian.",
+      "origin": "Said to originate around Huiyuan Cliff in the Wuyi Mountains, Fujian; check both origin zone and roast level.",
       "process": "Withering → bruising → firing → rolling → drying → light roasting.",
       "story": "One of the four great Wuyi mingcong. Its buds flush pale yellow-white, standing out among dark-green bushes; the name — white cockscomb — is said to come from that look.",
-      "flavor": "Light, clear florals with a faint herbal note and cool sweetness. A paler yellow liquor than other rock teas.",
+      "flavor": "Clear florals with a faint herbal note and honeyed sweetness; a bright yellow liquor.",
       "pairing": "It pairs well with plain fish dishes, salads and steamed vegetables. The light, clear florals, faint herbal note and cool sweetness bring out the ingredients' own flavors, and the brightest impression among rock teas suits a light meal. Strongly flavored food like smoked dishes covers that clear aroma.",
-      "brewTip": "95 °C. The roast is light, so long steeps break the aroma; keep them short and many.",
-      "keep": "Sealed and dry; best within 2–3 months of opening.",
+      "brewTip": "Brew briefly and repeatedly at about 95 °C so the florals hold while the sweetness develops.",
+      "keep": "Light roasting leaves it sensitive to moisture and oxidation; seal it dry and cool and drink comparatively soon after opening.",
       "keywords": "Bai Ji Guan Wuyi mingcong rock tea pale buds"
     },
     "zh-CN": {
       "name": "白鸡冠",
-      "oneLine": "武夷四大名丛之一，芽叶淡黄白色、一眼可辨，为护其嫩色而轻焙——清澈花香、淡淡药香与清凉甘甜盛在明亮的黄色汤色里。",
+      "oneLine": "传统四大名丛之一，淡黄白色新梢与轻焙火造就花香清澈的岩茶。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡25秒，第二泡20秒，第三泡25秒。比其他岩茶更轻柔对待。",
-      "origin": "中国福建武夷山一带。",
+      "origin": "相传原产于福建武夷山慧苑岩一带，应同时确认产地区域与焙火程度。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "武夷四大名丛之一。芽叶呈淡黄白色，在深绿的茶丛中格外显眼，相传因形似白色鸡冠而得名。",
-      "flavor": "清淡的花香与淡淡的药香，清凉的甜。汤色比其他岩茶更浅黄。",
+      "flavor": "清澈花香叠加淡淡药香与蜜甜，汤色明黄清澈。",
       "pairing": "与原味鱼类菜肴、沙拉和蒸蔬菜都很搭配。轻盈清澈的花香、淡淡草本气息与清凉甘甜衬托食材本身的滋味，作为岩茶中最明亮的印象适合清淡一餐。烟熏菜肴等浓重风味会盖住那份清澈香气。",
-      "brewTip": "95度。焙火轻，久泡香气会散，宜短泡多泡。",
-      "keep": "开封后2~3个月内，密封干燥保存。",
+      "brewTip": "约95度水短泡多次，可在花香不散的同时观察甘甜展开。",
+      "keep": "焙火轻，对湿气与氧化敏感，应密封、干燥、阴凉保存，开封后宜较快饮用。",
       "keywords": "白鸡冠 武夷 名丛 岩茶 黄白芽"
     },
     "zh-TW": {
       "name": "白雞冠",
-      "oneLine": "武夷四大名欉之一，芽葉淡黃白色、一眼可辨，為護其嫩色而輕焙——清澈花香、淡淡藥香與清涼甘甜盛在明亮的黃色湯色裡。",
+      "oneLine": "傳統四大名欉之一，淡黃白色新梢與輕焙火造就花香清澈的岩茶。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7公克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡25秒，第二泡20秒，第三泡25秒。比其他岩茶更輕柔對待。",
-      "origin": "中國福建武夷山一帶。",
+      "origin": "相傳原產於福建武夷山慧苑岩一帶，應同時確認產地區域與焙火程度。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "武夷四大名欉之一。芽葉呈淡黃白色，在深綠的茶叢中格外顯眼，相傳因形似白色雞冠而得名。",
-      "flavor": "清淡的花香與淡淡的藥香，清涼的甜。湯色比其他岩茶更淺黃。",
+      "flavor": "清澈花香疊加淡淡藥香與蜜甜，湯色明黃清澈。",
       "pairing": "很適合搭配原味魚類料理、沙拉和清蒸蔬菜。輕盈清澈的花香、淡淡的藥草氣息與清涼甜味能帶出食材本身的味道,是岩茶中最明亮的印象,適合清淡的一餐。煙燻料理等味道濃烈的食物會蓋住這份清澈的香氣。",
-      "brewTip": "95度。焙火輕，久泡香氣會散，宜短泡多泡。",
-      "keep": "開封後2~3個月內，密封乾燥保存。",
+      "brewTip": "約95度水短泡多次，可在花香不散的同時觀察甘甜展開。",
+      "keep": "焙火輕，對濕氣與氧化敏感，應密封、乾燥、陰涼保存，開封後宜較快飲用。",
       "keywords": "白雞冠 武夷 名欉 岩茶 黃白芽"
     },
     "originCountryCode": "cn"
@@ -37802,84 +37894,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "홍수에 떠내려간 차나무의 잎이 거북 등껍질을 닮았다는 전설에서 이름이 왔습니다. 반천요를 더해 무이 5대 명총으로도 꼽힙니다."
-      ],
+          "위조 → 요청·정치 반복 → 덖어 살청 → 유념 → 건조 → 배화. 꽃향과 둥근 단맛의 균형을 해치지 않게 배화를 조절합니다.",
+          "대홍포·철라한·백계관과 함께 전통 사대명총입니다. 1919~1920년 무렵의 소유권 소송 기록이 이름 확산의 계기로 전해집니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
-        "The name comes from a legend: a flood-washed bush whose leaves were patterned like a tortoise shell. With Ban Tian Yao added, it is also counted among the five great Wuyi mingcong."
-      ],
+          "Withering, repeated bruising and resting, firing, rolling, drying and roasting balanced to keep florals and round sweetness.",
+          "One of the traditional four famous bushes. An ownership dispute around 1919–1920 is recorded as spreading its name."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "名字源于传说：被洪水冲走的茶树，叶纹像龟背。加上半天腰，又称武夷五大名丛。"
-      ],
+          "萎凋→摇青与静置反复→高温杀青→揉捻→干燥→焙火，平衡焙火以保留花香与圆润甘甜。",
+          "与大红袍、铁罗汉、白鸡冠同为传统四大名丛。1919至1920年前后的所有权诉讼被记为声名传播契机。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "名字源於傳說：被洪水沖走的茶樹，葉紋像龜背。加上半天腰，又稱武夷五大名欉。"
-      ]
+          "萎凋→搖菁與靜置反覆→高溫殺菁→揉捻→乾燥→焙火，平衡焙火以保留花香與圓潤甘甜。",
+          "與大紅袍、鐵羅漢、白雞冠同為傳統四大名欉。1919至1920年前後的所有權訴訟被記為聲名傳播契機。"
+        ]
     },
     "ko": {
       "name": "수금귀",
-      "oneLine": "무이 4대 명총 중 하나로, 잎이 거북 등껍질을 닮았다는 전설을 가진 차 — 부드러운 꽃향과 배화향, 둥글고 단 맛이 온화합니다.",
+      "oneLine": "전통 사대명총 중 하나로, 부드러운 꽃향과 둥근 단맛이 온화하게 이어지는 무이 암차입니다.",
       "oxidation": "50%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
       "steepBasis": "98도에서 30초, 2포 20초, 3포 25초.",
-      "origin": "중국 복건성 무이산 일대.",
+      "origin": "중국 복건 무이산 우란갱 일대가 원산지로 전해지며, 핵심 산지 표기의 상징성이 커 실제 재배 구역 확인이 중요합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "무이 4대 명총 중 하나입니다. 큰비에 차나무가 골짜기로 떠내려갔는데, 그 잎 무늬가 거북 등껍질 같았다는 전설에서 수금귀(水金龜)라는 이름이 붙었다고 전합니다.",
-      "flavor": "부드러운 꽃향과 배화향, 둥글고 단 맛. 명총 가운데 가장 온화한 인상입니다.",
+      "flavor": "부드러운 꽃향과 배화향이 겹치고, 둥근 단맛과 광물감 있는 여운이 매끄럽게 이어집니다.",
       "pairing": "볶음 요리와 구운 고기, 구운 채소와 잘 어울립니다. 부드러운 꽃향과 배화향, 둥근 단맛이 볶음 요리의 고소함을 받쳐 주고, 명총 가운데 가장 온화해 다양한 식사에 무난합니다. 아주 매운 양념과는 둥근 단맛의 균형이 깨지기 쉽습니다.",
-      "brewTip": "98도. 중반 포에서 단맛이 가장 둥글게 나옵니다.",
-      "keep": "개봉 후 3개월 안, 밀봉해 건조하게.",
+      "brewTip": "98도 안팎에서 짧게 여러 번 우리시면 중반 포에서 단맛과 암운의 균형이 또렷해집니다.",
+      "keep": "밀봉해 건조하게 보관하시고 습기와 강한 냄새를 피하셔야 합니다. 배화차라 비교적 안정적이지만 개봉 후에는 향 변화를 살펴 드시는 편이 좋습니다.",
       "keywords": "수금귀 무이 명총 암차 거북 전설"
     },
     "en": {
       "name": "Shui Jin Gui",
-      "oneLine": "One of the four famous Wuyi mingcong, named for a flood-washed bush patterned like a tortoise shell — soft florals and roast over a round, gentle sweetness.",
+      "oneLine": "One of the traditional four famous bushes, a Wuyi rock tea of soft florals and round, gentle sweetness.",
       "oxidation": "50%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
       "steepBasis": "98 °C: 30 seconds, then 20, then 25.",
-      "origin": "Wuyi Mountains, Fujian.",
+      "origin": "Said to originate around Niulan Pit in the Wuyi Mountains, Fujian; the core-origin label is symbolic, so verify the actual growing area.",
       "process": "Withering → bruising → firing → rolling → drying → roasting.",
       "story": "One of the four great Wuyi mingcong. Legend says a flood washed a tea bush down the valley, and its leaves — patterned like a tortoise shell — gave Shui Jin Gui, the 'golden water tortoise', its name.",
-      "flavor": "Soft florals and roast over a round sweetness; the mildest impression among the mingcong.",
+      "flavor": "Soft florals over roast, with round sweetness and a smooth mineral finish.",
       "pairing": "It pairs well with stir-fries, grilled meats and roasted vegetables. The soft florals, roast note and round sweetness support the stir-fry's savoriness, and as the mildest of the mingcong it fits many meals without fuss. Very spicy seasoning can break its round sweet balance.",
-      "brewTip": "98 °C. The middle steeps show the roundest sweetness.",
-      "keep": "Sealed and dry; best within three months of opening.",
+      "brewTip": "Brew briefly and repeatedly around 98 °C; the middle infusions usually show the clearest balance of sweetness and rock rhyme.",
+      "keep": "Seal and store dry, away from moisture and strong odours. Roasting makes it comparatively stable, but follow aroma change after opening.",
       "keywords": "Shui Jin Gui Wuyi mingcong rock tea tortoise"
     },
     "zh-CN": {
       "name": "水金龟",
-      "oneLine": "武夷四大名丛之一，源于洪水冲来、叶纹如龟壳的传说——柔和花香与焙火香中，圆润甘甜温和地舒展开来。",
+      "oneLine": "传统四大名丛之一，花香柔和、甘甜圆润温和的武夷岩茶。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中国福建武夷山一带。",
+      "origin": "相传原产于福建武夷山牛栏坑一带，核心产地标注象征意义强，应确认实际栽培区域。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火。",
       "story": "武夷四大名丛之一。相传大雨把茶树冲到谷中，其叶纹像龟背，因而得名水金龟。",
-      "flavor": "柔和的花香与焙火香，滋味圆润甘甜，是名丛中最温和的一款。",
+      "flavor": "柔和花香叠加焙火香，圆润甘甜与矿物感余韵顺滑延续。",
       "pairing": "与炒菜、烤肉和烤蔬菜都很搭配。柔和的花香、焙香与圆润甘甜支撑炒菜的咸鲜，作为名枞中最温和的一款，能毫不费力地适配许多餐食。非常辛辣的调味可能打破它圆润的甜味平衡。",
-      "brewTip": "98度。中间几泡甜味最圆润。",
-      "keep": "开封后三个月内，密封干燥保存。",
+      "brewTip": "约98度水短泡多次，中间几泡通常甘甜与岩韵平衡最清晰。",
+      "keep": "应密封干燥保存，避开湿气与强气味。焙火使其相对稳定，但开封后宜留意香气变化。",
       "keywords": "水金龟 武夷 名丛 岩茶 龟背"
     },
     "zh-TW": {
       "name": "水金龜",
-      "oneLine": "武夷四大名欉之一，源於洪水沖來、葉紋如龜殼的傳說——柔和花香與焙火香中，圓潤甘甜溫和地舒展開來。",
+      "oneLine": "傳統四大名欉之一，花香柔和、甘甜圓潤溫和的武夷岩茶。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。",
-      "origin": "中國福建武夷山一帶。",
+      "origin": "相傳原產於福建武夷山牛欄坑一帶，核心產地標註象徵意義強，應確認實際栽培區域。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火。",
       "story": "武夷四大名欉之一。相傳大雨把茶樹沖到谷中，其葉紋像龜背，因而得名水金龜。",
-      "flavor": "柔和的花香與焙火香，滋味圓潤甘甜，是名欉中最溫和的一款。",
+      "flavor": "柔和花香疊加焙火香，圓潤甘甜與礦物感餘韻順滑延續。",
       "pairing": "很適合搭配炒菜、烤肉和烤蔬菜。柔和的花香、烘烤香與圓潤甜味支撐炒菜的鮮鹹,作為名叢中最溫和的一款,能毫不費力地搭配許多餐食。非常辛辣的調味可能打破它圓潤的甜味平衡。",
-      "brewTip": "98度。中間幾泡甜味最圓潤。",
-      "keep": "開封後三個月內，密封乾燥保存。",
+      "brewTip": "約98度水短泡多次，中間幾泡通常甘甜與岩韻平衡最清晰。",
+      "keep": "應密封乾燥保存，避開濕氣與強氣味。焙火使其相對穩定，但開封後宜留意香氣變化。",
       "keywords": "水金龜 武夷 名欉 岩茶 龜背"
     },
     "originCountryCode": "cn"
@@ -37918,84 +38010,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 무이 명총의 전통 제법을 따릅니다.",
-        "절벽 중간, 하늘과 땅 사이의 '허리'에 자라는 나무에서 왔다는 이름입니다. 대홍포·철라한·백계관·수금귀와 함께 무이 5대 명총으로 꼽힙니다. 암운(바위 맛)이 뚜렷한 편입니다."
-      ],
+          "위조 → 요청(搖靑)으로 잎 가장자리의 산화를 유도 → 살청 → 유념 → 건조 → 숯불 배화. 요청의 횟수와 배화 온도가 품종 향과 암운의 균형을 가릅니다.",
+          "삼화봉 절대애가 원산지로 전해지는 명총으로, 대홍포·철라한·백계관·수금귀와 함께 오대명총으로 꼽힙니다. 정암 구역의 잎일수록 광물감 있는 여운이 뚜렷합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying → roasting, in the traditional mingcong manner.",
-        "The name comes from bushes growing midway up a cliff — the 'waist' between sky and earth. Its rock character is pronounced."
-      ],
+          "Withering → shaking (yao qing) to oxidise the leaf edges → fixing → rolling → drying → charcoal roasting. The number of shakings and the roast temperature decide the balance of cultivar aroma and rock rhyme.",
+          "A mingcong said to originate on Juedui Cliff of Sanhua Peak, counted among the Five Great Mingcong with Da Hong Pao, Tie Luo Han, Bai Ji Guan and Shui Jin Gui. Leaf from the zhengyan core shows the mineral finish most clearly."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火，采用武夷名丛的传统做法。",
-        "名字源于茶树长在悬崖中间、天与地之间的“腰”上，与大红袍、铁罗汉、白鸡冠、水金龟并称武夷五大名丛，岩韵特别分明。"
-      ],
+          "萎凋 → 摇青促使叶缘氧化 → 杀青 → 揉捻 → 干燥 → 炭焙。摇青次数与焙火温度决定品种香与岩韵的平衡。",
+          "相传原产于三花峰绝对崖的名丛，与大红袍、铁罗汉、白鸡冠、水金龟并称五大名丛。正岩核心区的茶叶矿物感余韵最为分明。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火，採用武夷名欉的傳統做法。",
-        "名字源於茶樹長在懸崖中間、天與地之間的「腰」上，與大紅袍、鐵羅漢、白雞冠、水金龜並稱武夷五大名欉，岩韻特別分明。"
-      ]
+          "萎凋 → 搖菁促使葉緣氧化 → 殺菁 → 揉捻 → 乾燥 → 炭焙。搖菁次數與焙火溫度決定品種香與岩韻的平衡。",
+          "相傳原產於三花峰絕對崖的名欉，與大紅袍、鐵羅漢、白雞冠、水金龜並稱五大名欉。正岩核心區的茶葉礦物感餘韻最為分明。"
+        ]
     },
     "ko": {
       "name": "반천요",
-      "oneLine": "절벽 중간 허리에 자라는 나무에서 온 무이 명총 — 뚜렷한 암운과 배화향, 진한 단맛이 긴 여운으로 남습니다.",
+      "oneLine": "무이산 절벽 허리에서 유래한 명총 우롱으로, 난향·꿀향과 광물감 있는 암운, 긴 여운이 특징입니다.",
       "oxidation": "50%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
       "steepBasis": "98도에서 30초, 2포 20초, 3포 25초. 바위의 광물감이 포마다 이어집니다.",
-      "origin": "중국 복건성 무이산 절벽 지대.",
+      "origin": "중국 복건성 무이산. 원산지는 삼화봉 절대애로 전해지며, 정암 구역 재배분에서 암운이 가장 뚜렷합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "무이 5대 명총 중 하나입니다. 이름에는 솔개(鹞)가 절벽에 씨앗을 떨어뜨렸다는 전설이 얽혀 있고, '腰'는 '鹞'의 오기(誤記)로 전합니다. 채엽 자체가 어려웠던 절벽의 차로 전합니다.",
-      "flavor": "뚜렷한 광물감(암운)과 배화향, 진한 단맛. 여운이 길게 남습니다.",
+      "flavor": "배화향 뒤로 난향과 꿀향, 맑은 꽃향이 겹치고 두꺼운 바디와 단맛, 광물감 있는 긴 여운이 이어집니다.",
       "pairing": "훈제 요리와 진한 소스의 고기 요리, 양꼬치와 잘 어울립니다. 뚜렷한 광물감과 배화향이 훈연 향과 겹치고, 진한 단맛과 긴 여운이 소스의 진한 맛에도 밀리지 않습니다. 맑은 해산물 요리와는 바디가 너무 무겁게 느껴집니다.",
-      "brewTip": "98도. 포가 쌓일수록 광물감이 또렷해지니 5포 이후도 버리지 마세요.",
-      "keep": "개봉 후 3개월 안, 밀봉해 건조하게.",
+      "brewTip": "95~100℃의 뜨거운 물로 짧게 여러 번 우리시면 배화향과 암운이 포마다 또렷하게 이어집니다.",
+      "keep": "배화향과 꽃향은 산소와 습기에 약하므로 밀봉해 건조하고 서늘한 곳에 보관하시고, 개봉 후에는 몇 달 안에 드시는 것이 좋습니다.",
       "keywords": "반천요 무이 명총 암차 암운 절벽"
     },
     "en": {
       "name": "Ban Tian Yao",
-      "oneLine": "A Wuyi mingcong from bushes at a cliff's waist, between sky and earth — pronounced rock character, roast and deep sweetness in a long finish.",
+      "oneLine": "A mingcong oolong from the waist of a Wuyi cliff, with orchid and honey notes, a mineral rock rhyme and a long finish.",
       "oxidation": "50%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
       "steepBasis": "98 °C: 30 seconds, then 20, then 25. The mineral note runs through every steep.",
-      "origin": "The cliffs of the Wuyi Mountains, Fujian.",
+      "origin": "Wuyi Mountains, Fujian, China; said to originate on Juedui Cliff of Sanhua Peak, with the clearest rock rhyme from the zhengyan core.",
       "process": "Withering → bruising → firing → rolling → drying → roasting.",
       "story": "One of the five great Wuyi mingcong. The name is tied to a legend of a kite dropping a seed onto the cliff; the 'waist' character is a later miswriting of 'kite' — leaf that was hard even to pick.",
-      "flavor": "Clear minerality (rock rhyme), roast and a deep sweetness with a long finish.",
+      "flavor": "Orchid, honey and cool florals over the roast, a thick sweet body and a long mineral finish.",
       "pairing": "It pairs well with smoked dishes, richly sauced meats and lamb skewers. The clear minerality and roast overlap with smoky flavors, and the deep sweetness and long finish hold up against heavy sauces. Next to clear seafood dishes, its body feels too heavy.",
-      "brewTip": "98 °C. The minerality sharpens with later steeps; don't stop before the fifth.",
-      "keep": "Sealed and dry; best within three months of opening.",
+      "brewTip": "Use water at 95–100 °C in short repeated infusions so roast and rock rhyme carry through every steep.",
+      "keep": "Roast and floral aromas are vulnerable to oxygen and moisture; keep sealed, dry and cool, and drink within a few months of opening.",
       "keywords": "Ban Tian Yao Wuyi mingcong rock tea cliff"
     },
     "zh-CN": {
       "name": "半天腰",
-      "oneLine": "长在悬崖半腰、天地之间的武夷名丛——分明的岩韵与焙火香、浓郁甘甜化作悠长余韵。",
+      "oneLine": "源于武夷山悬崖半腰的名丛乌龙，以兰香、蜜香与矿物感岩韵、悠长余韵为特征。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。矿物感贯穿每一泡。",
-      "origin": "中国福建武夷山悬崖地带。",
+      "origin": "中国福建武夷山，原产地传为三花峰绝对崖，正岩核心区所产岩韵最为分明。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥 → 焙火。",
       "story": "武夷五大名丛之一。名字源于鹞子把种子落在悬崖的传说，“腰”为“鹞”的误写，相传采摘本身就十分不易。",
-      "flavor": "分明的矿物感（岩韵）与焙火香，甜味浓，余韵长。",
+      "flavor": "焙火香之后兰香、蜜香与清雅花香层叠，汤体厚重甘甜，矿物感余韵悠长。",
       "pairing": "与烟熏菜肴、浓酱肉类和羊肉串都很搭配。清澈的矿物感与焙香与烟熏味重叠，深厚的甘甜与悠长尾韵能站稳于浓重酱汁。在清澈海鲜菜肴旁，它的体感显得太厚重。",
-      "brewTip": "98度。泡数越多矿物感越清晰，第五泡之后也不要倒掉。",
-      "keep": "开封后三个月内，密封干燥保存。",
+      "brewTip": "用95~100℃热水短泡多次，焙香与岩韵可在每一泡中清晰延续。",
+      "keep": "焙香与花香怕氧气与潮气，应密封置于干燥阴凉处，开封后数月内饮用为宜。",
       "keywords": "半天腰 武夷 名丛 岩茶 岩韵"
     },
     "zh-TW": {
       "name": "半天腰",
-      "oneLine": "長在懸崖半腰、天地之間的武夷名欉——分明的岩韻與焙火香、濃郁甘甜化作悠長餘韻。",
+      "oneLine": "源於武夷山懸崖半腰的名欉烏龍，以蘭香、蜜香與礦物感岩韻、悠長餘韻為特徵。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
       "steepBasis": "98度泡30秒，第二泡20秒，第三泡25秒。礦物感貫穿每一泡。",
-      "origin": "中國福建武夷山懸崖地帶。",
+      "origin": "中國福建武夷山，原產地傳為三花峰絕對崖，正岩核心區所產岩韻最為分明。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥 → 焙火。",
       "story": "武夷五大名欉之一。名字源於鷂子把種子落在懸崖的傳說，「腰」為「鷂」的誤寫，相傳採摘本身就十分不易。",
-      "flavor": "分明的礦物感（岩韻）與焙火香，甜味濃，餘韻長。",
+      "flavor": "焙火香之後蘭香、蜜香與清雅花香層疊，湯體厚重甘甜，礦物感餘韻悠長。",
       "pairing": "很適合搭配煙燻料理、濃醬肉類和羊肉串。清澈的礦物感與烘烤香與煙燻味重疊,深沉的甜味與悠長尾韻能站得住濃重的醬汁。在清澈的海鮮料理旁,它的茶體顯得太厚重。",
-      "brewTip": "98度。泡數越多礦物感越清晰，第五泡之後也不要倒掉。",
-      "keep": "開封後三個月內，密封乾燥保存。",
+      "brewTip": "用95~100℃熱水短泡多次，焙香與岩韻可在每一泡中清晰延續。",
+      "keep": "焙香與花香怕氧氣與潮氣，應密封置於乾燥陰涼處，開封後數月內飲用為宜。",
       "keywords": "半天腰 武夷 名欉 岩茶 岩韻"
     },
     "originCountryCode": "cn"
@@ -38034,84 +38126,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념한 잎을 사각 틀에 넣어 압축하고 종이에 싸서 건조합니다. 우롱차 중 드문 압축형입니다.",
-        "같은 수선 품종이지만 무이수선처럼 늘어진 잎으로 만들지 않고 떡 모양으로 굳히는 것이 장평만의 방식입니다."
-      ],
+          "위조 → 요청 → 살청 → 유념한 잎을 사각 틀에 넣어 압축하고 종이에 싸서 건조합니다. 압축의 단단함과 건조의 균형이 떡이 풀리는 속도를 결정합니다.",
+          "우롱차 중 드문 압축형으로, 같은 수선 품종을 늘어진 잎으로 만드는 무이수선과 구분됩니다. 청향형이 기본이며 숯불 배화를 거친 제품도 있습니다."
+        ],
       "en": [
-        "Withered, bruised, fired and rolled leaf is pressed in square molds, wrapped in paper and dried — a rare pressed form among oolongs.",
-        "Same Shuixian cultivar, but unlike the loose strips of Wuyi Shuixian, Zhangping sets the leaf into cakes."
-      ],
+          "Withered, shaken, fixed and rolled leaf is pressed in square moulds, wrapped in paper and dried. The firmness of pressing and the balance of drying decide how fast the cake loosens.",
+          "A rare pressed oolong, distinct from Wuyi Shuixian made as loose strips from the same cultivar. The fragrant style is standard; charcoal-roasted versions also exist."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻后入方形模压制，包纸干燥，是乌龙茶中罕见的压制型。",
-        "同是水仙品种，但不像武夷水仙做成条索，压成饼形是漳平独有的做法。"
-      ],
+          "萎凋 → 摇青 → 杀青 → 揉捻后入方形模压制，包纸干燥。压制的紧实程度与干燥的平衡决定茶饼松开的速度。",
+          "乌龙茶中罕见的压制型，与同品种做成条索的武夷水仙相区别。以清香型为主，也有炭焙产品。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻後入方形模壓製，包紙乾燥，是烏龍茶中罕見的壓製型。",
-        "同是水仙品種，但不像武夷水仙做成條索，壓成餅形是漳平獨有的做法。"
-      ]
+          "萎凋 → 搖菁 → 殺菁 → 揉捻後入方形模壓製，包紙乾燥。壓製的緊實程度與乾燥的平衡決定茶餅鬆開的速度。",
+          "烏龍茶中罕見的壓製型，與同品種做成條索的武夷水仙相區別。以清香型為主，也有炭焙產品。"
+        ]
     },
     "ko": {
       "name": "장평수선",
-      "oneLine": "수선 잎을 사각 틀에 압축해 종이에 싸는 드문 압축형 우롱 — 난향과 청량한 풀 향, 맑은 단맛이 황금빛으로 돕니다.",
+      "oneLine": "수선 잎을 사각 떡으로 압축해 종이에 싸는 드문 압축형 우롱으로, 난향과 맑은 단맛이 특징입니다.",
       "oxidation": "30%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
       "steepBasis": "95도에서 45초, 2포 25초, 3포 35초. 압축이 풀리는 첫 포는 조금 길게 봅니다.",
-      "origin": "중국 복건성 장평시 일대.",
+      "origin": "중국 복건성 장평시. 구봉계 일대와 남양·쌍양이 핵심 산지이며 지리표지 보호를 받습니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 사각형 압축 → 종이 포장 → 건조.",
       "story": "수선 품종을 쓰지만, 늘어진 잎으로 만드는 무이수선과 달리 장평에서는 잎을 사각형 떡 모양으로 압축해 종이에 싸서 만듭니다. 우롱차 가운데 거의 유일한 압축형으로, 운반과 보관을 쉽게 하던 방식이 전통이 됐습니다.",
-      "flavor": "난향과 청량한 풀 향, 맑은 단맛. 수색은 밝은 황금빛입니다.",
+      "flavor": "난향을 닮은 꽃향과 청량한 풀 향, 맑은 단맛이 밝은 황금빛 수색에 담깁니다.",
       "pairing": "담백한 딤섬과 볶은 채소, 찐 만두와 잘 어울립니다. 난향과 청량한 풀 향, 맑은 단맛이 기름기가 적은 음식 곁에서 산뜻하게 퍼지고, 밝은 황금빛 수색처럼 뒷맛도 깨끗합니다. 진한 크림 파스타와는 맑은 향이 어울리지 않습니다.",
-      "brewTip": "95도. 한 덩이를 통째로 우리거나, 반으로 나눠 양을 조절합니다.",
-      "keep": "종이 포장 그대로, 밀봉해 건조하게. 압축형이라 보관에 강한 편입니다.",
+      "brewTip": "90~95℃에서 첫 포는 떡이 풀리도록 조금 길게, 이후는 짧게 우리시면 향이 본격적으로 열립니다.",
+      "keep": "종이 포장째 밀봉해 건조하게 보관하시면 압축형이라 향의 변화가 느린 편입니다.",
       "keywords": "장평수선 압축차 수선 푸젠 떡차"
     },
     "en": {
       "name": "Zhangping Shuixian",
-      "oneLine": "A rare pressed oolong — Shuixian leaf set in square moulds and wrapped in paper — orchid and a cool green note with clear sweetness in bright gold.",
+      "oneLine": "A rare pressed oolong of Shuixian leaf set in square paper-wrapped cakes, with orchid aroma and clear sweetness.",
       "oxidation": "30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
       "steepBasis": "95 °C: 45 seconds, then 25, then 35. Give the first steep time for the cake to loosen.",
-      "origin": "Zhangping, Fujian.",
+      "origin": "Zhangping, Fujian, China; the Jiupeng Creek area and Nanyang and Shuangyang are the core zones, under geographical-indication protection.",
       "process": "Withering → bruising → firing → rolling → pressing into square cakes → paper wrapping → drying.",
       "story": "It uses the Shuixian cultivar, but unlike the loose strips of Wuyi Shuixian, Zhangping presses the leaf into square cakes wrapped in paper — nearly the only pressed oolong. The form began for easier transport and storage and became the tradition.",
-      "flavor": "Orchid and a cool green note with clear sweetness. Bright golden liquor.",
+      "flavor": "Orchid-like florals and a cool green note with clear sweetness in a bright golden liquor.",
       "pairing": "It pairs well with light dim sum, stir-fried vegetables and steamed dumplings. The orchid and cool green notes and clear sweetness spread freshly beside low-fat food, and the finish is as clean as its bright golden liquor. Its clear aroma does not belong with rich cream pasta.",
-      "brewTip": "95 °C. Brew a whole cake, or split one to adjust strength.",
-      "keep": "Keep the paper wrap on, sealed and dry; the pressed form stores well.",
+      "brewTip": "At 90–95 °C give the first infusion time for the cake to loosen, then brew short as the aroma opens.",
+      "keep": "Keep the paper wrap on, sealed and dry; the pressed form slows aroma change.",
       "keywords": "Zhangping Shuixian pressed oolong Fujian cake"
     },
     "zh-CN": {
       "name": "漳平水仙",
-      "oneLine": "将水仙叶压入方形模具、包上纸的罕见压制乌龙——兰香与清凉青草香、清澈甘甜透出明亮的金黄汤色。",
+      "oneLine": "将水仙叶压成方形茶饼、包纸的罕见压制乌龙，以兰香与清澈甘甜为特征。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡45秒，第二泡25秒，第三泡35秒。第一泡要等茶饼松开，稍长一些。",
-      "origin": "中国福建漳平市一带。",
+      "origin": "中国福建漳平市，九鹏溪一带与南洋、双洋为核心产区，受地理标志保护。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 压成方形 → 纸包 → 干燥。",
       "story": "用的是水仙品种，但与做成条索的武夷水仙不同，漳平把茶叶压成方形茶饼再包纸，是乌龙茶中几乎唯一的压制型。起初为方便运输保存，后来成了传统。",
-      "flavor": "兰花香与清凉的草香，甜味清爽。汤色明亮金黄。",
+      "flavor": "兰花般的花香与清凉青草香、清澈甘甜，汤色明亮金黄。",
       "pairing": "与清淡点心、炒蔬菜和蒸饺都很搭配。兰花、清凉青绿气息与干净甘甜在低脂食物旁新鲜舒展，收尾如其明亮金色茶汤般干净。它清澈的香气不属于浓郁奶油意面。",
-      "brewTip": "95度。可以整块冲泡，也可以掰半调整分量。",
-      "keep": "连纸包一起密封干燥保存，压制型较耐放。",
+      "brewTip": "90~95℃冲泡，第一泡稍长待茶饼松开，其后短泡，香气随之展开。",
+      "keep": "连纸包一起密封干燥保存，压制型使香气变化较慢。",
       "keywords": "漳平水仙 压制茶 水仙 福建 茶饼"
     },
     "zh-TW": {
       "name": "漳平水仙",
-      "oneLine": "將水仙葉壓入方形模具、包上紙的罕見壓製烏龍——蘭香與清涼青草香、清澈甘甜透出明亮的金黃湯色。",
+      "oneLine": "將水仙葉壓成方形茶餅、包紙的罕見壓製烏龍，以蘭香與清澈甘甜為特徵。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
       "steepBasis": "95度泡45秒，第二泡25秒，第三泡35秒。第一泡要等茶餅鬆開，稍長一些。",
-      "origin": "中國福建漳平市一帶。",
+      "origin": "中國福建漳平市，九鵬溪一帶與南洋、雙洋為核心產區，受地理標誌保護。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 壓成方形 → 紙包 → 乾燥。",
       "story": "用的是水仙品種，但與做成條索的武夷水仙不同，漳平把茶葉壓成方形茶餅再包紙，是烏龍茶中幾乎唯一的壓製型。起初為方便運輸保存，後來成了傳統。",
-      "flavor": "蘭花香與清涼的草香，甜味清爽。湯色明亮金黃。",
+      "flavor": "蘭花般的花香與清涼青草香、清澈甘甜，湯色明亮金黃。",
       "pairing": "很適合搭配清淡點心、炒時蔬和蒸餃。蘭花與清涼的綠意加上乾淨的甜味,在低脂食物旁清新散開,尾韻如同它明亮的金黃茶湯一樣乾淨。它清澈的香氣不屬於濃郁的奶油義大利麵。",
-      "brewTip": "95度。可以整塊沖泡，也可以掰半調整份量。",
-      "keep": "連紙包一起密封乾燥保存，壓製型較耐放。",
+      "brewTip": "90~95℃沖泡，第一泡稍長待茶餅鬆開，其後短泡，香氣隨之展開。",
+      "keep": "連紙包一起密封乾燥保存，壓製型使香氣變化較慢。",
       "keywords": "漳平水仙 壓製茶 水仙 福建 茶餅"
     },
     "originCountryCode": "cn"
@@ -38150,84 +38242,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "운남 대엽종 찻잎을 위조 → 요청 → 살청한 뒤 대만식으로 천에 싸서 구형으로 맙니다.",
-        "보이차와 전홍의 고향인 운남에서, 대엽종의 진한 바디에 고산 우롱의 향을 입히려는 시도에서 나온 차입니다."
-      ],
+          "위조 → 요청 → 살청한 뒤 대만식으로 천에 싸서 구형으로 맙니다. 잎이 두꺼운 대엽종은 산화를 고르게 맞추는 판단이 중요합니다.",
+          "대만 품종을 운남 고산지에 심은 계열과 운남 대엽종에 우롱 제법을 적용한 계열이 함께 있어, 품종 확인이 곧 맛의 확인입니다."
+        ],
       "en": [
-        "Yunnan large-leaf tea is withered, bruised and fired, then cloth-rolled into balls in the Taiwanese manner.",
-        "From the home of pu'er and Dianhong — an attempt to give the large leaf's heavy body a high-mountain oolong aroma."
-      ],
+          "Withered, shaken and fixed leaf is cloth-rolled into balls in the Taiwanese manner. With thick large-leaf material, judging even oxidation is the key skill.",
+          "Two strands share the name — Taiwanese cultivars planted in Yunnan's high mountains, and oolong processing applied to Yunnan large leaf — so checking the cultivar is checking the flavour."
+        ],
       "zh-CN": [
-        "云南大叶种茶叶萎凋 → 摇青 → 杀青后，按台湾做法包布揉成球形。",
-        "出自普洱与滇红的故乡云南，想把大叶种的浓厚汤感与高山乌龙的香气结合起来。"
-      ],
+          "萎凋 → 摇青 → 杀青后，按台湾做法包布揉成球形。大叶种叶片厚，判断氧化是否均匀是关键。",
+          "台湾品种种于云南高山的一脉，与乌龙制法用于云南大叶种的一脉并存，确认品种即是确认风味。"
+        ],
       "zh-TW": [
-        "雲南大葉種茶葉萎凋 → 搖菁 → 殺菁後，按台灣做法包布揉成球形。",
-        "出自普洱與滇紅的故鄉雲南，想把大葉種的濃厚湯感與高山烏龍的香氣結合起來。"
-      ]
+          "萎凋 → 搖菁 → 殺菁後，按台灣做法包布揉成球形。大葉種葉片厚，判斷氧化是否均勻是關鍵。",
+          "台灣品種種於雲南高山的一脈，與烏龍製法用於雲南大葉種的一脈並存，確認品種即是確認風味。"
+        ]
     },
     "ko": {
       "name": "운남 우롱",
-      "oneLine": "보이차 고향 운남 대엽종에 대만식 구형 제법을 입힌 우롱 — 진한 맥아와 꿀 단맛 위에 꽃향이 피고 바디가 두껍습니다.",
+      "oneLine": "보이차의 고향 운남에서 대만식 제법으로 만드는 우롱으로, 진한 단맛과 꽃향, 두꺼운 바디가 특징입니다.",
       "oxidation": "30%",
       "ratioNote": "150ml에 6g",
       "rounds": "5~6회",
       "steepBasis": "95도에서 50초, 2포 25초, 3포 35초. 대엽종이라 뒤 포까지 바디가 유지됩니다.",
-      "origin": "중국 운남성 고산 차구 일대.",
+      "origin": "중국 운남성 고산 차구. 무량산 일대 등 해발 높은 산지가 주목받으며 품종에 따라 인상이 크게 달라집니다.",
       "process": "위조 → 요청 → 살청 → 구형 유념 → 건조.",
       "story": "보이차와 전홍으로 유명한 운남에서 대엽종 찻잎에 대만식 구형 우롱 제법을 적용해 만든 차입니다. 대엽종 특유의 진한 바디와 고산 우롱의 맑은 향을 함께 노린, 비교적 최근에 자리 잡은 스타일입니다.",
-      "flavor": "진한 맥아와 꿀의 단맛 위에 꽃향. 대만 고산 우롱보다 바디가 두껍습니다.",
+      "flavor": "맥아와 꿀을 닮은 단맛 위에 꽃향이 얹히고, 대만 고산 우롱보다 바디가 두껍게 나타납니다.",
       "pairing": "구운 고기와 진한 양념 요리, 구운 버섯과 잘 어울립니다. 진한 맥아와 꿀의 단맛 위에 얹힌 꽃향이 고기의 풍미를 받쳐 주고, 대만 고산 우롱보다 두꺼운 바디가 진한 양념에도 밀리지 않습니다. 가벼운 과일 샐러드와는 단맛이 과하게 느껴집니다.",
-      "brewTip": "95도. 잎이 완전히 풀린 뒤의 포에서 바디와 향이 함께 나옵니다.",
-      "keep": "개봉 후 2~3개월 안, 밀봉해 건조하게.",
+      "brewTip": "90~95℃에서 잎이 완전히 풀린 뒤의 포를 중심으로 우리시면 바디와 향이 함께 나옵니다.",
+      "keep": "꽃향이 약점이므로 밀봉해 건조하고 서늘하게 보관하시고 개봉 후 몇 달 안에 드시는 것이 좋습니다.",
       "keywords": "운남 우롱 대엽종 구형 윈난"
     },
     "en": {
       "name": "Yunnan Oolong",
-      "oneLine": "Yunnan large-leaf tea from the home of pu'er, cloth-rolled into balls the Taiwanese way — deep malt and honey sweetness under florals, with a thick body.",
+      "oneLine": "Oolong made by Taiwanese methods in Yunnan, home of pu'er, with deep sweetness, florals and a thick body.",
       "oxidation": "30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5–6 infusions",
       "steepBasis": "95 °C: 50 seconds, then 25, then 35. The large leaf holds its body into later steeps.",
-      "origin": "The high-mountain tea areas of Yunnan, China.",
+      "origin": "High-mountain tea areas of Yunnan, China, including Wuliang Mountain; character varies greatly by cultivar.",
       "process": "Withering → bruising → firing → ball rolling → drying.",
       "story": "From the home of pu'er and Dianhong, this tea applies Taiwanese ball-rolling to Yunnan large-leaf material — a relatively recent style aiming to combine the large leaf's heavy body with high-mountain oolong aroma.",
-      "flavor": "Deep malt and honey sweetness under florals; a thicker body than Taiwanese gaoshan.",
+      "flavor": "Florals over malt and honey-like sweetness, with a thicker body than Taiwanese high-mountain oolong.",
       "pairing": "It pairs well with grilled meats, strongly seasoned dishes and roasted mushrooms. The florals over deep malt and honey sweetness support the meat's flavor, and a thicker body than Taiwanese gaoshan stands up to strong seasoning. With a light fruit salad, its sweetness can feel like too much.",
-      "brewTip": "95 °C. Body and aroma arrive together once the balls have fully opened.",
-      "keep": "Sealed and dry; best within 2–3 months of opening.",
+      "brewTip": "Brew at 90–95 °C and centre on the infusions after the balls have fully opened, when body and aroma arrive together.",
+      "keep": "The floral aroma is the weak point; keep sealed, dry and cool, and drink within a few months of opening.",
       "keywords": "Yunnan oolong large leaf ball rolled"
     },
     "zh-CN": {
       "name": "云南乌龙",
-      "oneLine": "普洱之乡的云南大叶种配上台湾球形工艺的乌龙——浓郁麦芽与蜂蜜甘甜之上花香绽放，汤体厚重。",
+      "oneLine": "在普洱之乡云南以台湾制法制成的乌龙，以浓郁甘甜、花香与厚重汤体为特征。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5~6泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。大叶种后几泡仍有汤感。",
-      "origin": "中国云南高山茶区一带。",
+      "origin": "中国云南高山茶区，无量山一带等高海拔山区受关注，风味因品种差异很大。",
       "process": "萎凋 → 摇青 → 杀青 → 球形揉捻 → 干燥。",
       "story": "在普洱与滇红的故乡云南，把台湾式球形乌龙工艺用在大叶种原料上，是较新成形的风格，意在兼得大叶种的浓厚汤感与高山乌龙的清香。",
-      "flavor": "浓麦芽与蜂蜜的甜之上带花香，汤感比台湾高山乌龙更厚。",
+      "flavor": "麦芽与蜂蜜般的甘甜之上叠着花香，汤体比台湾高山乌龙更厚。",
       "pairing": "与烤肉、调味浓重的菜肴和烤蘑菇都很搭配。深厚麦芽与蜂蜜甘甜之上的花香支撑肉的滋味，比台湾高山茶更厚的体感能站稳于浓重调味。与清淡水果沙拉搭配时，它的甘甜可能显得过头。",
-      "brewTip": "95度。球形完全展开后的几泡，汤感与香气一起出来。",
-      "keep": "开封后2~3个月内，密封干燥保存。",
+      "brewTip": "90~95℃冲泡，以球形完全展开后的几泡为中心，汤感与香气一同呈现。",
+      "keep": "花香是其弱点，应密封干燥阴凉保存，开封后数月内饮用为宜。",
       "keywords": "云南乌龙 大叶种 球形 云南"
     },
     "zh-TW": {
       "name": "雲南烏龍",
-      "oneLine": "普洱之鄉的雲南大葉種配上台灣球形工藝的烏龍——濃郁麥芽與蜂蜜甘甜之上花香綻放，湯體厚重。",
+      "oneLine": "在普洱之鄉雲南以台灣製法製成的烏龍，以濃郁甘甜、花香與厚重湯體為特徵。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6公克",
       "rounds": "5~6泡",
       "steepBasis": "95度泡50秒，第二泡25秒，第三泡35秒。大葉種後幾泡仍有湯感。",
-      "origin": "中國雲南高山茶區一帶。",
+      "origin": "中國雲南高山茶區，無量山一帶等高海拔山區受關注，風味因品種差異很大。",
       "process": "萎凋 → 搖菁 → 殺菁 → 球形揉捻 → 乾燥。",
       "story": "在普洱與滇紅的故鄉雲南，把台灣式球形烏龍工藝用在大葉種原料上，是較新成形的風格，意在兼得大葉種的濃厚湯感與高山烏龍的清香。",
-      "flavor": "濃麥芽與蜂蜜的甜之上帶花香，湯感比台灣高山烏龍更厚。",
+      "flavor": "麥芽與蜂蜜般的甘甜之上疊著花香，湯體比台灣高山烏龍更厚。",
       "pairing": "很適合搭配烤肉、調味濃烈的料理和烤蘑菇。深沉麥芽與蜂蜜甜味之上的花香支撐肉的風味,比台灣高山茶更厚的茶體能站得住強烈調味。搭配清淡的水果沙拉時,它的甜味可能顯得過多。",
-      "brewTip": "95度。球形完全展開後的幾泡，湯感與香氣一起出來。",
-      "keep": "開封後2~3個月內，密封乾燥保存。",
+      "brewTip": "90~95℃沖泡，以球形完全展開後的幾泡為中心，湯感與香氣一同呈現。",
+      "keep": "花香是其弱點，應密封乾燥陰涼保存，開封後數月內飲用為宜。",
       "keywords": "雲南烏龍 大葉種 球形 雲南"
     },
     "originCountryCode": "cn"
@@ -38265,84 +38357,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "홍차 제법에 쓰던 잎을 반발효에서 멈추고 가볍게 비벼 말립니다. 다즐링 다원에서 소량만 만드는 스타일입니다.",
-        "다즐링 특유의 머스캣(청포도) 향에 우롱의 꽃향이 겹치는 것이 특징입니다."
-      ],
+          "강한 위조 → 가벼운 유념 → 반발효에서 멈추어 건조합니다. 산화를 어디서 멈추는지가 머스캣 향과 수색의 밝기를 가릅니다.",
+          "중국종 계열과 AV2 등 클로널 계열로 나뉘며, 퍼스트 플러시는 맑고 세컨드 플러시는 머스캣 향과 바디가 강합니다."
+        ],
       "en": [
-        "Leaf destined for black tea is stopped at partial oxidation, lightly rolled and dried — a small-lot style in Darjeeling gardens.",
-        "Its character is Darjeeling's muscatel grape note layered with oolong florals."
-      ],
+          "Hard withering → light rolling → oxidation stopped midway, then drying. Where oxidation stops decides the muscatel aroma and the brightness of the liquor.",
+          "Made from China-type bush and clones such as AV2; first flush is clear and light, second flush stronger in muscatel character and body."
+        ],
       "zh-CN": [
-        "把做红茶的叶子停在半发酵，轻揉后干燥，是大吉岭茶园的小批量风格。",
-        "特征是大吉岭特有的麝香葡萄香之上，叠着乌龙的花香。"
-      ],
+          "重萎凋 → 轻揉捻 → 氧化停在中间后干燥。氧化停在何处，决定麝香葡萄香与汤色的明亮程度。",
+          "分为中国种一脉与AV2等克隆种一脉；第一摘清澈轻盈，第二摘麝香葡萄香与汤体更强。"
+        ],
       "zh-TW": [
-        "把做紅茶的葉子停在半發酵，輕揉後乾燥，是大吉嶺茶園的小批量風格。",
-        "特徵是大吉嶺特有的麝香葡萄香之上，疊著烏龍的花香。"
-      ]
+          "重萎凋 → 輕揉捻 → 氧化停在中間後乾燥。氧化停在何處，決定麝香葡萄香與湯色的明亮程度。",
+          "分為中國種一脈與AV2等克隆種一脈；第一摘清澈輕盈，第二摘麝香葡萄香與湯體更強。"
+        ]
     },
     "ko": {
       "name": "다즐링 우롱",
-      "oneLine": "다즐링에서 홍차용 잎을 반발효로 멈춰 소량 만드는 우롱 — 머스캣과 살구, 꽃향이 맑은 황동색 수색에 번집니다.",
+      "oneLine": "다즐링 다원에서 산화를 중간에 멈춰 만드는 소량 우롱으로, 머스캣 향과 살구·꽃향이 특징입니다.",
       "oxidation": "40%",
       "ratioNote": "150ml에 5g",
       "rounds": "4~5회",
       "steepBasis": "90도에서 1분, 2포 30초, 3포 45초. 홍차보다 낮은 온도에서 향이 맑게 나옵니다.",
-      "origin": "인도 서벵골 다즐링 고산 다원.",
+      "origin": "인도 서벵골 다즐링 고산 다원. 중국종과 AV2 등 클로널 품종이 원료입니다.",
       "process": "위조 → 가벼운 유념 → 반발효 → 건조.",
       "story": "홍차로 유명한 다즐링의 일부 다원에서, 산화를 중간에서 멈춘 우롱 스타일로 소량 만드는 차입니다. 다즐링 차밭의 중국종·클로널 품종이 재료라 홍차와는 다른 결의 꽃향이 납니다.",
-      "flavor": "머스캣(청포도)과 살구, 꽃향. 가볍고 맑으며 수색은 밝은 황동색입니다.",
+      "flavor": "청포도를 닮은 머스캣 향에 살구와 꽃향, 꿀의 인상이 겹치고 가볍고 맑게 넘어갑니다.",
       "pairing": "과일 타르트와 가벼운 샌드위치, 스콘과 잘 어울립니다. 머스캣 포도와 살구의 향이 타르트의 과일 향과 겹치고, 가볍고 맑은 몸통이 애프터눈 티 같은 가벼운 식사에 잘 맞습니다. 진한 고기 요리와는 맑은 향이 금세 묻힙니다.",
-      "brewTip": "90도. 끓는 물을 그대로 쓰면 머스캣 향이 달아나니 조금 식혀 쓰세요.",
-      "keep": "개봉 후 1~2개월 안, 밀봉해 서늘하게. 향이 생명인 차입니다.",
+      "brewTip": "85~90℃로 조금 식힌 물을 쓰시면 머스캣 향이 달아나지 않고 맑게 나옵니다.",
+      "keep": "향이 생명인 차라 밀봉해 서늘하게 보관하시고 개봉 후 1~2개월 안에 드시는 것이 좋습니다.",
       "keywords": "다즐링 우롱 인도 반발효 머스캣"
     },
     "en": {
       "name": "Darjeeling Oolong",
-      "oneLine": "A small-lot Darjeeling style, black-tea leaf stopped at partial oxidation — muscatel grape, apricot and flowers, light and clear in a bright brass liquor.",
+      "oneLine": "A small-lot oolong from Darjeeling gardens, oxidation stopped midway, with muscatel grape, apricot and floral notes.",
       "oxidation": "40%",
       "ratioNote": "5 g to 150 ml",
       "rounds": "4–5 infusions",
       "steepBasis": "90 °C: 1 minute, then 30 seconds, then 45. Cooler than black-tea brewing keeps the aroma clear.",
-      "origin": "High-elevation gardens of Darjeeling, West Bengal, India.",
+      "origin": "High-elevation gardens of Darjeeling, West Bengal, India, from China-type bush and clones such as AV2.",
       "process": "Withering → light rolling → partial oxidation → drying.",
       "story": "A small-lot style from some Darjeeling gardens famous for black tea, stopping oxidation midway. Made from the China and clonal cultivars of Darjeeling, it shows a floral register its black teas do not.",
-      "flavor": "Muscatel grape, apricot and flowers; light and clear, with a bright brass-colored liquor.",
+      "flavor": "Muscatel grape layered with apricot, flowers and honey, light and clear in the cup.",
       "pairing": "It pairs well with fruit tarts, light sandwiches and scones. The muscatel grape and apricot notes overlap with the tart's fruit, and the light, clear body suits an afternoon-tea-style light meal. Rich meat dishes quickly bury its clear aroma.",
-      "brewTip": "90 °C. Straight boiling water drives off the muscatel note; let it cool a little.",
-      "keep": "Sealed and cool; best within 1–2 months of opening — aroma is everything here.",
+      "brewTip": "Use water cooled to 85–90 °C so the muscatel note is not driven off and stays clear.",
+      "keep": "Aroma is everything here; keep sealed and cool and drink within one to two months of opening.",
       "keywords": "Darjeeling oolong India semi-oxidized muscatel"
     },
     "zh-CN": {
       "name": "大吉岭乌龙",
-      "oneLine": "大吉岭茶园将红茶用叶停在半发酵、少量制作的乌龙——麝香葡萄、杏子与花香轻盈清澈，透出明亮的黄铜色汤色。",
+      "oneLine": "大吉岭茶园将氧化停在中间少量制作的乌龙，以麝香葡萄香与杏子、花香为特征。",
       "oxidation": "40%",
       "ratioNote": "150毫升配5克",
       "rounds": "4~5泡",
       "steepBasis": "90度泡1分钟，第二泡30秒，第三泡45秒。比红茶低的水温能让香气更清。",
-      "origin": "印度西孟加拉大吉岭高山茶园。",
+      "origin": "印度西孟加拉大吉岭高山茶园，原料为中国种与AV2等克隆品种。",
       "process": "萎凋 → 轻揉捻 → 半发酵 → 干燥。",
       "story": "以红茶闻名的大吉岭，部分茶园把发酵停在中间，做成乌龙风格的小批量茶。原料是大吉岭的中国种与克隆品种，花香与红茶不同。",
-      "flavor": "麝香葡萄、杏子与花香，轻盈清爽，汤色明亮黄铜色。",
+      "flavor": "青葡萄般的麝香葡萄香叠着杏子、花香与蜂蜜印象，轻盈清澈。",
       "pairing": "与水果塔、轻食三明治和司康饼都很搭配。麝香葡萄与杏的气息与塔的水果重叠，轻盈清澈的体感适合下午茶式的轻食。丰盛肉类菜肴很快会掩埋它清澈的香气。",
-      "brewTip": "90度。直接用沸水会让麝香葡萄香散掉，先稍放凉。",
-      "keep": "开封后1~2个月内，密封阴凉保存，香气是它的生命。",
+      "brewTip": "用稍放凉至85~90℃的水，麝香葡萄香不易散失、更为清澈。",
+      "keep": "香气是其生命，应密封阴凉保存，开封后1~2个月内饮用为宜。",
       "keywords": "大吉岭乌龙 印度 半发酵 麝香葡萄"
     },
     "zh-TW": {
       "name": "大吉嶺烏龍",
-      "oneLine": "大吉嶺茶園將紅茶用葉停在半發酵、少量製作的烏龍——麝香葡萄、杏子與花香輕盈清澈，透出明亮的黃銅色湯色。",
+      "oneLine": "大吉嶺茶園將氧化停在中間少量製作的烏龍，以麝香葡萄香與杏子、花香為特徵。",
       "oxidation": "40%",
       "ratioNote": "150毫升配5公克",
       "rounds": "4~5泡",
       "steepBasis": "90度泡1分鐘，第二泡30秒，第三泡45秒。比紅茶低的水溫能讓香氣更清。",
-      "origin": "印度西孟加拉大吉嶺高山茶園。",
+      "origin": "印度西孟加拉大吉嶺高山茶園，原料為中國種與AV2等克隆品種。",
       "process": "萎凋 → 輕揉捻 → 半發酵 → 乾燥。",
       "story": "以紅茶聞名的大吉嶺，部分茶園把發酵停在中間，做成烏龍風格的小批量茶。原料是大吉嶺的中國種與克隆品種，花香與紅茶不同。",
-      "flavor": "麝香葡萄、杏子與花香，輕盈清爽，湯色明亮黃銅色。",
+      "flavor": "青葡萄般的麝香葡萄香疊著杏子、花香與蜂蜜印象，輕盈清澈。",
       "pairing": "很適合搭配水果塔、輕食三明治和司康。麝香葡萄與杏桃的香氣與塔的水果重疊,輕盈清澈的茶體適合下午茶式的輕食。豐盛的肉類料理很快就會埋沒它清澈的香氣。",
-      "brewTip": "90度。直接用沸水會讓麝香葡萄香散掉，先稍放涼。",
-      "keep": "開封後1~2個月內，密封陰涼保存，香氣是它的生命。",
+      "brewTip": "用稍放涼至85~90℃的水，麝香葡萄香不易散失、更為清澈。",
+      "keep": "香氣是其生命，應密封陰涼保存，開封後1~2個月內飲用為宜。",
       "keywords": "大吉嶺烏龍 印度 半發酵 麝香葡萄"
     },
     "originCountryCode": "in"
@@ -38382,84 +38474,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "찻잎에서 치자꽃(황지꽃) 같은 향이 나 붙은 향형입니다. 꽃을 섞은 가향이 아닙니다."
-      ],
+          "위조 → 요청으로 잎 가장자리의 산화를 유도 → 살청 → 유념 → 건조 → 가벼운 배화. 요청의 정도가 꽃향의 생성을, 배화의 선이 향의 보존을 가릅니다.",
+          "단일 나무 계통의 잎으로 만드는 봉황단총의 향형 중 하나로, 치자꽃 향은 꽃을 섞은 것이 아니라 잎 자체에서 나옵니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "Named for a gardenia-like scent that comes from the leaf itself, not from added flowers."
-      ],
+          "Withering → shaking to oxidise the leaf edges → fixing → rolling → drying → light roasting. The degree of shaking governs floral formation; the limit of roasting governs its preservation.",
+          "One aroma type of Phoenix dancong, made from single-bush lines; the gardenia scent comes from the leaf itself, never from added flowers."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "因茶香似黄枝花（栀子花）而得名，并非掺花窨制。"
-      ],
+          "萎凋 → 摇青促使叶缘氧化 → 杀青 → 揉捻 → 干燥 → 轻焙火。摇青程度决定花香生成，焙火限度决定香气保存。",
+          "凤凰单丛香型之一，以单株品系茶叶制作，栀子花香出自茶叶本身，并非掺花。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "因茶香似黃枝花（梔子花）而得名，並非摻花窨製。"
-      ]
+          "萎凋 → 搖菁促使葉緣氧化 → 殺菁 → 揉捻 → 乾燥 → 輕焙火。搖菁程度決定花香生成，焙火限度決定香氣保存。",
+          "鳳凰單叢香型之一，以單株品系茶葉製作，梔子花香出自茶葉本身，並非摻花。"
+        ]
     },
     "ko": {
       "name": "황지향 단총",
-      "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 단일 나무 단총 — 치자와 익은 과일의 달콤한 향에 맑은 여운이 따릅니다.",
+      "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
       "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "중국 광동성 조주 봉황산, 해발 600~1,200m. 오동산 일대 고지대 차가 높은 평가를 받습니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "봉황단총의 향형 하나. 찻잎 자체에서 치자꽃을 닮은 향이 나서 붙은 이름으로, 꽃을 섞어 향을 입힌 차가 아닙니다.",
-      "flavor": "치자꽃과 잘 익은 과일을 닮은 달콤한 향, 부드러운 단맛과 맑은 여운. 수색은 밝은 황금빛입니다.",
+      "flavor": "치자꽃과 잘 익은 과일을 닮은 달콤한 향, 부드러운 단맛과 맑은 여운, 밝은 황금빛 수색입니다.",
       "pairing": "가벼운 과일 디저트와 담백한 월병, 배·복숭아 같은 과일과 잘 어울립니다. 치자꽃과 잘 익은 과일을 닮은 달콤한 향이 담백한 간식 곁에서 맑게 살아납니다. 향이 섬세해 강한 양념 음식과는 부딪히니 피하는 편이 좋습니다.",
-      "brewTip": "95도. 향이 달아 오래 우리면 무거워지니 짧게 여러 번 우리는 편이 좋습니다.",
-      "keep": "밀봉해 서늘하게. 향이 생명이라 소분해 둡니다.",
+      "brewTip": "95~100℃에서 짧게 여러 번 우리시면 꽃향의 밀도가 또렷하고 여운이 맑게 이어집니다.",
+      "keep": "꽃향이 약점이므로 밀봉해 서늘하게 소분 보관하시고, 향이 살아 있을 때 드시는 것이 좋습니다.",
       "keywords": "황지향 봉황단총 차오저우 우롱 치자향"
     },
     "en": {
       "name": "Huangzhi Xiang Dancong",
-      "oneLine": "A single-bush Phoenix dancong whose gardenia scent comes from the leaf itself, never added flowers — sweet gardenia and ripe fruit with a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type whose gardenia scent comes from the leaf itself, with sweet florals and a clean finish.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
       "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong, China, at 600–1,200 m; high-elevation tea around Wudong Mountain is rated most highly.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "One of the dancong aroma types, named because the leaf itself smells like gardenia blossom — no flowers are added.",
-      "flavor": "Sweet gardenia and ripe-fruit notes, soft sweetness, a clean finish. Bright golden liquor.",
+      "flavor": "Sweet gardenia and ripe-fruit notes, soft sweetness, a clean finish and a bright golden liquor.",
       "pairing": "It pairs well with light fruit desserts, plain mooncakes and fruit such as pear and peach. The sweet gardenia and ripe-fruit notes come alive clearly beside plain snacks. The scent is delicate, so strong seasoning overwhelms it — better to keep them apart.",
-      "brewTip": "95 °C, short repeated infusions; long steeps make the sweet aroma heavy.",
-      "keep": "Sealed and cool; split into small lots so the aroma stays.",
+      "brewTip": "Short repeated infusions at 95–100 °C keep the floral density distinct and the finish clean.",
+      "keep": "The floral aroma is the weak point; keep sealed and cool in small lots and drink while the scent is alive.",
       "keywords": "Huangzhi Xiang dancong Phoenix oolong Chaozhou gardenia"
     },
     "zh-CN": {
       "name": "黄枝香单丛",
-      "oneLine": "不掺花、栀子香出自茶叶本身的凤凰单丛单株茶——栀子与熟果的甜香伴着清澈余韵。",
+      "oneLine": "不掺花、栀子香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "中国广东潮州凤凰山，海拔600~1200米，乌岽山一带高山茶评价最高。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "凤凰单丛香型之一，因茶叶本身带黄枝花（栀子花）般的香气得名，并非掺花窨制。",
-      "flavor": "栀子花与熟果般的甜香，回甘柔和，余韵清爽，汤色明亮金黄。",
+      "flavor": "栀子花与熟果般的甜香，甘甜柔和、余韵清澈，汤色明亮金黄。",
       "pairing": "与清淡水果甜点、原味月饼和梨、桃等水果都很搭配。甜美的栀子花与熟果气息在朴素小吃旁清晰活跃。香气细腻，浓重调味会压倒它——最好分开享用。",
-      "brewTip": "95度短泡多冲，久浸会让甜香发闷。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，余韵清澈延续。",
+      "keep": "花香是其弱点，应密封阴凉、分小包装保存，趁香气鲜活时饮用。",
       "keywords": "黄枝香 单丛 潮州 凤凰 乌龙 栀子香"
     },
     "zh-TW": {
       "name": "黃枝香單叢",
-      "oneLine": "不摻花、梔子香出自茶葉本身的鳳凰單叢單株茶——梔子與熟果的甜香伴著清澈餘韻。",
+      "oneLine": "不摻花、梔子香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "中國廣東潮州鳳凰山，海拔600~1200米，烏崬山一帶高山茶評價最高。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "鳳凰單叢香型之一，因茶葉本身帶黃枝花（梔子花）般的香氣得名，並非摻花窨製。",
-      "flavor": "梔子花與熟果般的甜香，回甘柔和，餘韻清爽，湯色明亮金黃。",
+      "flavor": "梔子花與熟果般的甜香，甘甜柔和、餘韻清澈，湯色明亮金黃。",
       "pairing": "很適合搭配清淡的水果甜點、原味月餅和梨子、桃子等水果。甜美的梔子花與熟果香在清淡小吃旁鮮明地活了起來。香氣細緻,強烈調味會壓過它——最好分開享用。",
-      "brewTip": "95度短泡多沖，久浸會讓甜香發悶。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，餘韻清澈延續。",
+      "keep": "花香是其弱點，應密封陰涼、分小包裝保存，趁香氣鮮活時飲用。",
       "keywords": "黃枝香 單叢 潮州 鳳凰 烏龍 梔子香"
     },
     "originCountryCode": "cn"
@@ -38499,84 +38591,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "볶은 아몬드 같은 고소한 향에서 이름이 왔습니다. 조주에서는 목이 편안한 느낌으로 알려져 즐겨 마십니다."
-      ],
+          "위조 → 요청 → 살청(덖음) → 유념 → 건조 → 배화의 순서로 만들며, 향이 뛰어난 나무는 잎을 따로 가려 제다합니다.",
+          "행인은 재료가 아니라 향의 비유입니다. 구운 견과 같은 향은 잎의 산화와 배화에서 나옵니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, baked — made from a single bush only.",
-        "Named for a roasted-almond aroma; in Chaozhou it is also favoured for how soothing it feels on the throat."
-      ],
+          "Made by withering, shaking, pan-firing, rolling, drying and baking; leaf from outstanding bushes is processed separately.",
+          "Almond is a metaphor for the scent, not an ingredient; the roasted-nut note comes from oxidation and baking of the leaf."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，单株采制。",
-        "因带炒杏仁般的坚果香得名，潮州人也爱它入口润喉的感觉。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，香气出众的单株单独采制。",
+          "杏仁是香气的比喻而非原料，烤坚果般的香气来自茶叶自身的氧化与焙火。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，單株採製。",
-        "因帶炒杏仁般的堅果香得名，潮州人也愛它入口潤喉的感覺。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，香氣出眾的單株單獨採製。",
+          "杏仁是香氣的比喻而非原料，烤堅果般的香氣來自茶葉自身的氧化與焙火。"
+        ]
     },
     "ko": {
       "name": "행인향 단총",
-      "oneLine": "단일 나무 잎으로 만들어 볶은 아몬드 향을 이름에 단 단총 — 구운 견과 고소함이 쌉싸래함을 지나 단맛으로 넘어갑니다.",
+      "oneLine": "구운 행인을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 행인을 넣지 않은 찻잎 자체의 고소한 향이 특징입니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "8회 안팎",
       "steepBasis": "98도에서 25초, 2포 20초, 3포 25초. 이후 5~10초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동성 조주 봉황산 일대입니다. 봉황수선 군체종에서 향으로 가려낸 계통이며, 고도와 수령에 따라 향의 진하기가 갈립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "행인(아몬드)을 닮은 고소한 향 때문에 붙은 이름입니다. 조주에서는 목 넘김이 편안하다고 알려져, 목이 답답할 때 찾는 차로도 통합니다.",
-      "flavor": "아몬드와 구운 견과의 고소함. 첫맛에 살짝 쌉싸래한 기운이 돌다 단맛으로 넘어가고, 목 넘김이 부드럽습니다.",
+      "flavor": "구운 행인과 견과의 고소한 향, 살짝 쌉싸래한 첫맛 뒤의 단맛, 부드러운 목 넘김과 차분한 여운이 이어집니다.",
       "pairing": "견과류와 담백한 찹쌀 과자, 구운 아몬드 과자와 잘 어울립니다. 아몬드와 구운 견과의 고소함이 간식의 고소함과 겹치고, 쌉싸래함 뒤에 오는 단맛이 입안을 부드럽게 정리합니다. 향이 고소해 디저트 없이 단독으로 마시기에도 좋습니다.",
-      "brewTip": "98도. 고소한 향은 중간 포부터 또렷해지니 3~4포를 천천히 즐기세요.",
-      "keep": "밀봉해 서늘하게. 배화 향이 날아가지 않게 소분합니다.",
+      "brewTip": "95~100도 물로 짧게 여러 번 우려 보십시오. 고소한 향은 중간 포부터 또렷해지므로 3~4포를 천천히 즐기시는 편이 좋습니다.",
+      "keep": "수분과 산소가 배화 향을 먼저 해치므로 밀봉해 서늘하고 건조한 곳에 소분 보관하시고, 향이 강한 식품과 떨어뜨려 두십시오.",
       "keywords": "행인향 봉황단총 차오저우 우롱 아몬드향"
     },
     "en": {
       "name": "Xingren Xiang Dancong",
-      "oneLine": "A single-bush Phoenix dancong named for roasted almond — toasted nuts turn from a brief bitter edge to sweetness in a smooth swallow.",
+      "oneLine": "A Phoenix dancong aroma type named for roasted almond, with a nutty scent from the leaf itself and no almond added.",
       "oxidation": "about 45%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
       "steepBasis": "98 °C: 25 seconds, then 20, then 25; add 5–10 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong; a fragrance line selected from the Fenghuang Shuixian population, varying with altitude and bush age.",
       "process": "Withered, shaken, fired, rolled, dried, baked.",
       "story": "Named for its almond-like nuttiness. In Chaozhou it is also known as a tea that feels comfortable on the throat.",
-      "flavor": "Roasted almond and toasted nuts, a brief bitter edge turning sweet, a smooth swallow.",
+      "flavor": "Roasted almond and toasted nuts, a brief bitter edge turning sweet, a smooth swallow and a calm, lingering finish.",
       "pairing": "It pairs well with nuts, plain glutinous-rice cakes and roasted-almond sweets. The almond and toasted-nut richness overlaps with the snacks' own nuttiness, and the sweetness after the bitter edge tidies the palate smoothly. Its toasty aroma also makes it good on its own, without dessert.",
-      "brewTip": "98 °C; the nutty note firms up from the third or fourth infusion.",
-      "keep": "Sealed and cool; split into small lots to hold the baked aroma.",
+      "brewTip": "Use water at 95-100 °C in short infusions; the nutty note firms up from the third or fourth steep.",
+      "keep": "Moisture and oxygen dull the baked aroma first, so seal in small lots in a cool, dry place away from strong-smelling foods.",
       "keywords": "Xingren Xiang dancong Phoenix oolong Chaozhou almond"
     },
     "zh-CN": {
       "name": "杏仁香单丛",
-      "oneLine": "只用单株茶叶制成、以炒杏仁香得名的凤凰单丛——烘烤坚果的醇香由微苦转为甘甜，入喉顺滑。",
+      "oneLine": "因香似烤杏仁得名的凤凰单丛香型，不加杏仁，坚果醇香出自茶叶本身。",
       "oxidation": "约45%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "8泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡25秒，其后每泡加5~10秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山一带，源于凤凰水仙群体种中按香气选出的谱系，香气浓淡随海拔与树龄而异。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火。",
       "story": "因香气似杏仁得名。潮州人觉得它入口润喉，喉咙不适时也爱喝。",
-      "flavor": "杏仁与烤坚果的香气，入口微苦随即回甘，喉韵顺滑。",
+      "flavor": "烤杏仁与坚果的醇香，入口微苦随即回甘，入喉顺滑，余韵沉稳。",
       "pairing": "与坚果、原味糯米糕和烤杏仁甜点都很搭配。杏仁与烤坚果的丰润与小吃自身的坚果香重叠，苦味边缘之后的甘甜顺滑地收拾口腔。它烘焙的香气也让它适合单独饮用，不配甜点。",
-      "brewTip": "98度冲泡，坚果香在三四泡后更明显。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "以九十五至一百度热水短泡多次，坚果香在三四泡后更清晰，宜慢慢品饮。",
+      "keep": "水分与氧气最先损伤焙火香，宜密封分小包装，置于阴凉干燥处，远离气味浓烈的食品。",
       "keywords": "杏仁香 单丛 潮州 凤凰 乌龙 润喉"
     },
     "zh-TW": {
       "name": "杏仁香單叢",
-      "oneLine": "只用單株茶葉製成、以炒杏仁香得名的鳳凰單叢——烘烤堅果的醇香由微苦轉為甘甜，入喉順滑。",
+      "oneLine": "因香似烤杏仁得名的鳳凰單叢香型，不加杏仁，堅果醇香出自茶葉本身。",
       "oxidation": "約45%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "8泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡25秒，其後每泡加5~10秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山一帶，源於鳳凰水仙群體種中按香氣選出的譜系，香氣濃淡隨海拔與樹齡而異。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火。",
       "story": "因香氣似杏仁得名。潮州人覺得它入口潤喉，喉嚨不適時也愛喝。",
-      "flavor": "杏仁與烤堅果的香氣，入口微苦隨即回甘，喉韻順滑。",
+      "flavor": "烤杏仁與堅果的醇香，入口微苦隨即回甘，入喉順滑，餘韻沉穩。",
       "pairing": "很適合搭配堅果、原味糯米糕和烤杏仁甜點。杏仁與烘烤堅果的豐潤與小吃本身的堅果香重疊,苦韻之後的甜味順暢地收拾味蕾。它烘烤的香氣讓它獨自飲用也很好,不需要甜點。",
-      "brewTip": "98度沖泡，堅果香在三四泡後更明顯。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "以九十五至一百度熱水短泡多次，堅果香在三四泡後更清晰，宜慢慢品飲。",
+      "keep": "水分與氧氣最先損傷焙火香，宜密封分小包裝，置於陰涼乾燥處，遠離氣味濃烈的食品。",
       "keywords": "杏仁香 單叢 潮州 鳳凰 烏龍 潤喉"
     },
     "originCountryCode": "cn"
@@ -38616,84 +38708,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "계피(육계) 같은 따뜻한 향이 나는 봉황산 향형입니다. 복건 무이산의 육계 품종차와는 산지도 품종도 다른 차입니다."
-      ],
+          "위조 → 요청 → 살청(덖음) → 유념 → 건조 → 배화의 순서로 만들며, 향이 뛰어난 나무는 잎을 따로 가려 제다합니다.",
+          "육계는 재료가 아니라 향의 비유이며, 무이산 육계 품종차와는 산지와 품종이 다른 차입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, baked — made from a single bush only.",
-        "A Phoenix Mountain aroma type with a warm cinnamon note; not the Rougui cultivar oolong of Wuyi in Fujian."
-      ],
+          "Made by withering, shaking, pan-firing, rolling, drying and baking; leaf from outstanding bushes is processed separately.",
+          "Cinnamon is a metaphor for the scent, not an ingredient, and this is not the Rougui cultivar tea of Wuyi."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，单株采制。",
-        "带肉桂般暖香的凤凰山香型，与福建武夷山的肉桂品种茶是两种茶。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，香气出众的单株单独采制。",
+          "肉桂是香气的比喻而非原料，与武夷山肉桂品种茶产地品种皆不同。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，單株採製。",
-        "帶肉桂般暖香的鳳凰山香型，與福建武夷山的肉桂品種茶是兩種茶。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，香氣出眾的單株單獨採製。",
+          "肉桂是香氣的比喻而非原料，與武夷山肉桂品種茶產地品種皆不同。"
+        ]
     },
     "ko": {
       "name": "육계향 단총",
-      "oneLine": "무이 육계와 달리 계피 향이 저절로 나는 봉황단총 — 따뜻한 향신 향과 구수함이 진한 몸통에 길게 깃듭니다.",
+      "oneLine": "계피를 닮은 따뜻한 향에서 이름을 얻은 봉황단총 향형으로, 계피를 넣지 않으며 무이 육계와도 다른 차입니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
       "steepBasis": "98도에서 25초, 2포 20초, 3포 30초. 이후 10초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동성 조주 봉황산 일대입니다. 봉황수선 군체종에서 향으로 가려낸 계통이며, 배화 정도에 따라 향신 향의 진하기가 갈립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "찻잎에서 계피(육계)를 닮은 따뜻한 향이 나서 붙은 향형 이름입니다. 복건성 무이산의 육계 품종으로 만드는 우롱차와는 산지도 품종도 다른 차입니다.",
-      "flavor": "계피와 따뜻한 향신료 향, 배화에서 오는 은은한 구수함, 진한 몸통과 긴 여운.",
+      "flavor": "계피와 따뜻한 향신료를 닮은 향, 배화의 구수함, 진한 몸통과 묵직한 단맛, 긴 여운이 이어집니다.",
       "pairing": "기름진 중식과 구운 고기, 동파육과 잘 어울립니다. 계피와 따뜻한 향신료 향, 진한 몸통이 고기의 풍미와 겹치고, 따뜻한 향이 느끼함을 잡아 줍니다. 담백한 생선회와는 향신료 향이 지나치게 앞서기 쉽습니다.",
-      "brewTip": "98도. 배화가 있는 편이라 첫 포는 짧게, 뒤로 갈수록 향신 향이 깊어집니다.",
-      "keep": "밀봉해 서늘하게. 향신 향이 다른 차에 배지 않게 따로 보관합니다.",
+      "brewTip": "95~100도 물로 첫 포는 짧게 우려 보십시오. 뒤 포로 갈수록 향신 향과 단맛의 균형이 또렷해집니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 보관하시고, 향신 향이 다른 차에 배지 않도록 따로 두시는 편이 좋습니다.",
       "keywords": "육계향 봉황단총 차오저우 우롱 계피향"
     },
     "en": {
       "name": "Rougui Xiang Dancong",
-      "oneLine": "A Phoenix dancong with a natural cinnamon note, unrelated to Wuyi's Rougui cultivar — warm spice and light roast in a full body with a long finish.",
+      "oneLine": "A Phoenix dancong aroma type named for warm cinnamon-like spice, with no cinnamon added and unrelated to Wuyi Rougui.",
       "oxidation": "about 50%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
       "steepBasis": "98 °C: 25 seconds, then 20, then 30; add 10 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong; a fragrance line from the Fenghuang Shuixian population, its spice varying with the bake.",
       "process": "Withered, shaken, fired, rolled, dried, baked.",
       "story": "An aroma type named for the cinnamon-like warmth in the leaf. It is a different tea from the Rougui cultivar oolong of Wuyi, Fujian — different mountain, different plant.",
-      "flavor": "Cinnamon and warm spice over a light roast, full body, a long finish.",
+      "flavor": "Cinnamon and warm spice over a light roast, a full body, weighty sweetness and a long finish.",
       "pairing": "It pairs well with rich Chinese dishes, roasted meats and dongpo pork. The cinnamon and warm spice, with a full body, overlap with the meat's flavor, and the warm spice cuts through the grease. Next to delicate raw fish, the spice can easily run ahead of the food.",
-      "brewTip": "98 °C. Keep the first infusion short; the spice deepens in later steeps.",
-      "keep": "Sealed and cool, stored apart so the spice scent does not travel.",
+      "brewTip": "Use water at 95-100 °C and keep the first infusion short; spice and sweetness balance out in later steeps.",
+      "keep": "Seal and keep cool and dry, stored apart so the spice scent does not travel to other teas.",
       "keywords": "Rougui Xiang dancong Phoenix oolong Chaozhou cinnamon"
     },
     "zh-CN": {
       "name": "肉桂香单丛",
-      "oneLine": "与武夷肉桂产地品种皆不同、肉桂香出自天然的凤凰单丛——温暖辛香与淡淡焙香沉在浓厚汤体中，余韵悠长。",
+      "oneLine": "因香似肉桂暖香得名的凤凰单丛香型，不加桂皮，与武夷肉桂亦是两种茶。",
       "oxidation": "约50%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡30秒，其后每泡加10秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山一带，源于凤凰水仙群体种中按香气选出的谱系，辛香浓淡随焙火而异。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火。",
       "story": "因茶香似肉桂得名。与福建武夷山以肉桂品种制成的乌龙茶不同，产地与品种都不一样。",
-      "flavor": "肉桂与暖香料气，带焙火的微香，汤体厚，余韵长。",
+      "flavor": "肉桂与暖香料般的气息，带焙火微香，汤体厚，甘甜沉稳，余韵长。",
       "pairing": "与丰盛中餐、烤肉和东坡肉都很搭配。肉桂与温暖香料加上饱满体感，与肉的滋味重叠，温暖的香料能穿透油脂。在精致生鱼旁，香料很容易抢在食物之前。",
-      "brewTip": "98度，第一泡宜短，香料感随后几泡渐深。",
-      "keep": "密封阴凉，单独存放以免串味。",
+      "brewTip": "以九十五至一百度热水冲泡，第一泡宜短，随后辛香与甘甜的平衡更清晰。",
+      "keep": "密封置于阴凉干燥处，并单独存放，以免辛香串到其他茶叶。",
       "keywords": "肉桂香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "肉桂香單叢",
-      "oneLine": "與武夷肉桂產地品種皆不同、肉桂香出自天然的鳳凰單叢——溫暖辛香與淡淡焙香沉在濃厚湯體中，餘韻悠長。",
+      "oneLine": "因香似肉桂暖香得名的鳳凰單叢香型，不加桂皮，與武夷肉桂亦是兩種茶。",
       "oxidation": "約50%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡30秒，其後每泡加10秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山一帶，源於鳳凰水仙群體種中按香氣選出的譜系，辛香濃淡隨焙火而異。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火。",
       "story": "因茶香似肉桂得名。與福建武夷山以肉桂品種製成的烏龍茶不同，產地與品種都不一樣。",
-      "flavor": "肉桂與暖香料氣，帶焙火的微香，湯體厚，餘韻長。",
+      "flavor": "肉桂與暖香料般的氣息，帶焙火微香，湯體厚，甘甜沉穩，餘韻長。",
       "pairing": "很適合搭配豐盛的中菜、烤肉和東坡肉。肉桂與溫暖香料加上飽滿的茶體,與肉的風味重疊,溫暖的香料能穿透油脂。在精緻的生魚旁,香料很容易搶在食物之前。",
-      "brewTip": "98度，第一泡宜短，香料感隨後幾泡漸深。",
-      "keep": "密封陰涼，單獨存放以免串味。",
+      "brewTip": "以九十五至一百度熱水沖泡，第一泡宜短，隨後辛香與甘甜的平衡更清晰。",
+      "keep": "密封置於陰涼乾燥處，並單獨存放，以免辛香串到其他茶葉。",
       "keywords": "肉桂香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -38733,84 +38825,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "금목서(계화) 꽃 같은 향이 찻잎 자체에서 나는 천연 향형입니다. 계화꽃을 섞어 가향한 블렌딩 '계화 우롱'과는 다른 차입니다."
-      ],
+          "위조 → 요청 → 살청(덖음) → 유념 → 건조 → 가벼운 배화의 순서로 만들며, 향이 뛰어난 나무는 잎을 따로 가려 제다합니다.",
+          "계화는 재료가 아니라 향의 비유입니다. 꽃을 섞어 가향한 계화 우롱과는 다른 천연 향형입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "A natural aroma type: the osmanthus scent is in the leaf itself, unlike scented 'osmanthus oolong' blends made with real flowers."
-      ],
+          "Made by withering, shaking, pan-firing, rolling, drying and a light bake; outstanding bushes are processed separately.",
+          "Osmanthus is a metaphor for the scent, not an ingredient; this natural aroma type differs from flower-scented oolong."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "桂花香来自茶叶本身，是天然香型，与掺桂花窨制的“桂花乌龙”拼配茶不同。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，香气出众的单株单独采制。",
+          "桂花是香气的比喻而非原料，与掺花窨制的桂花乌龙不同，是天然香型。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "桂花香來自茶葉本身，是天然香型，與摻桂花窨製的「桂花烏龍」拼配茶不同。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，香氣出眾的單株單獨採製。",
+          "桂花是香氣的比喻而非原料，與摻花窨製的桂花烏龍不同，是天然香型。"
+        ]
     },
     "ko": {
       "name": "계화향 단총",
-      "oneLine": "계화꽃을 섞지 않아도 금목서 향이 잎에서 나는 천연 향형 단총 — 달콤한 꽃향에 살구 향이 겹치고 여운이 맑습니다.",
+      "oneLine": "금목서 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 찻잎 자체의 달콤한 꽃향이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "8회 안팎",
       "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동성 조주 봉황산 일대입니다. 봉황수선 군체종에서 향으로 가려낸 계통이며, 가벼운 배화로 꽃향을 살립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "계화꽃을 섞어 향을 입힌 블렌딩 '계화 우롱'과 달리, 계화향 단총은 꽃을 전혀 넣지 않고 찻잎 자체에서 금목서 같은 향이 나는 향형입니다.",
-      "flavor": "금목서의 달콤한 꽃향에 살구 같은 과일 향이 겹치고, 몸통은 가벼우며 여운이 맑습니다.",
+      "flavor": "금목서의 달콤한 꽃향에 살구 같은 과일향이 겹치고, 몸통은 가벼우며 여운이 맑게 떨어집니다.",
       "pairing": "계화 떡 같은 담백한 꽃 디저트와 가벼운 과일, 살구 과자와 잘 어울립니다. 금목서의 달콤한 꽃향에 살구 향이 겹쳐 담백한 디저트 곁에서 더 또렷해집니다. 몸통이 가벼워 진한 음식과는 향이 묻히니 피하세요.",
-      "brewTip": "95도. 배화가 가벼워 향이 섬세하니 너무 뜨겁거나 길게 우리지 마세요.",
-      "keep": "밀봉해 서늘하게. 꽃향은 냄새를 잘 흡수하니 향신료와 떨어뜨려 둡니다.",
+      "brewTip": "95도 안팎의 물로 짧게 여러 번 우려 보십시오. 배화가 가벼워 향이 섬세하므로 길게 우리지 않는 편이 좋습니다.",
+      "keep": "꽃향은 냄새를 잘 흡수하므로 밀봉해 서늘하고 건조한 곳에 두시고, 향신료와 떨어뜨려 보관하십시오.",
       "keywords": "계화향 봉황단총 차오저우 우롱 금목서향"
     },
     "en": {
       "name": "Guihua Xiang Dancong",
-      "oneLine": "A natural aroma type whose osmanthus scent is in the leaf itself, unlike flower-blended oolongs — sweet blossom over apricot, with a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type named for osmanthus blossom, its sweet floral scent coming from the leaf with no flowers added.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
       "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong; a fragrance line from the Fenghuang Shuixian population, lightly baked to keep the blossom.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "Unlike blended 'osmanthus oolong', which is scented with real flowers, this dancong carries its osmanthus-like aroma naturally in the leaf — no flowers are added.",
-      "flavor": "Sweet osmanthus blossom over an apricot note, light body, a clean finish.",
+      "flavor": "Sweet osmanthus blossom over an apricot note, a light body and a clean, neat finish.",
       "pairing": "It pairs well with plain floral desserts such as osmanthus cakes, light fruit and apricot sweets. The sweet osmanthus blossom layered with apricot stands out more clearly beside plain desserts. Its body is light, so avoid heavy food, which buries the scent.",
-      "brewTip": "95 °C; the bake is light and the aroma delicate, so avoid very long steeps.",
-      "keep": "Sealed and cool, away from spices — floral leaf absorbs odours easily.",
+      "brewTip": "Use water around 95 °C in short infusions; the bake is light and the aroma delicate, so avoid long steeps.",
+      "keep": "Floral leaf absorbs odours easily, so seal it cool and dry and keep it away from spices.",
       "keywords": "Guihua Xiang dancong Phoenix oolong Chaozhou osmanthus"
     },
     "zh-CN": {
       "name": "桂花香单丛",
-      "oneLine": "不同于掺桂花窨制的拼配茶，桂花香出自茶叶本身的天然香型单丛——甜美花香叠着杏子香，余韵清澈。",
+      "oneLine": "因香似桂花得名的凤凰单丛香型，不加花朵，甜美花香出自茶叶本身。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "8泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山一带，源于凤凰水仙群体种中按香气选出的谱系，以轻焙火保住花香。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "与掺桂花窨制的拼配茶“桂花乌龙”不同，桂花香单丛不加一朵花，香气全在茶叶本身。",
-      "flavor": "桂花甜香叠着杏果香，汤体轻，余韵清爽。",
+      "flavor": "桂花甜香叠着杏果香，汤体轻，余韵清爽干净。",
       "pairing": "与桂花糕等原味花香甜点、清淡水果和杏子甜点都很搭配。甜美的桂花叠加杏香，在朴素甜点旁更清晰。它的体感轻盈，因此避免厚重食物，会掩埋香气。",
-      "brewTip": "95度，焙火轻、花香细，忌久浸。",
-      "keep": "密封阴凉，远离香料以免吸味。",
+      "brewTip": "以九十五度左右热水短泡多次，焙火轻、花香细，忌久浸。",
+      "keep": "花香茶叶容易吸味，宜密封置于阴凉干燥处，远离香料存放。",
       "keywords": "桂花香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "桂花香單叢",
-      "oneLine": "不同於摻桂花窨製的拼配茶，桂花香出自茶葉本身的天然香型單叢——甜美花香疊著杏子香，餘韻清澈。",
+      "oneLine": "因香似桂花得名的鳳凰單叢香型，不加花朵，甜美花香出自茶葉本身。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "8泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山一帶，源於鳳凰水仙群體種中按香氣選出的譜系，以輕焙火保住花香。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "與摻桂花窨製的拼配茶「桂花烏龍」不同，桂花香單叢不加一朵花，香氣全在茶葉本身。",
-      "flavor": "桂花甜香疊著杏果香，湯體輕，餘韻清爽。",
+      "flavor": "桂花甜香疊著杏果香，湯體輕，餘韻清爽乾淨。",
       "pairing": "很適合搭配桂花糕等原味花香甜點、清淡水果和杏桃甜點。甜美的桂花疊上杏桃,在原味甜點旁更清晰地突出。它的茶體輕盈,因此請避免厚重的食物,以免埋沒香氣。",
-      "brewTip": "95度，焙火輕、花香細，忌久浸。",
-      "keep": "密封陰涼，遠離香料以免吸味。",
+      "brewTip": "以九十五度左右熱水短泡多次，焙火輕、花香細，忌久浸。",
+      "keep": "花香茶葉容易吸味，宜密封置於陰涼乾燥處，遠離香料存放。",
       "keywords": "桂花香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -38850,84 +38942,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "지란(난초의 일종) 같은 우아한 향의 향형으로, 단총 향형 가운데서도 고급으로 꼽힙니다."
-      ],
+          "위조 → 요청 → 살청(덖음) → 유념 → 건조 → 가벼운 배화의 순서로 만들며, 향이 뛰어난 나무는 잎을 따로 가려 제다합니다.",
+          "지란은 재료가 아니라 향의 비유입니다. 난초를 넣지 않은 잎 자체의 청아한 향이 이 향형의 핵심입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "An elegant orchid-like aroma type, counted among the finer dancong aromas."
-      ],
+          "Made by withering, shaking, pan-firing, rolling, drying and a light bake; outstanding bushes are processed separately.",
+          "Zhilan is a metaphor for the scent, not an ingredient; the refined orchid note comes from the leaf itself."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "香似芝兰，清雅高洁，在单丛香型中属上品。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，香气出众的单株单独采制。",
+          "芝兰是香气的比喻而非原料，清雅兰香出自茶叶本身，不掺兰花。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "香似芝蘭，清雅高潔，在單叢香型中屬上品。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，香氣出眾的單株單獨採製。",
+          "芝蘭是香氣的比喻而非原料，清雅蘭香出自茶葉本身，不摻蘭花。"
+        ]
     },
     "ko": {
       "name": "지란향 단총",
-      "oneLine": "단총 중 고급으로 꼽히는 지란 난초 향의 단일 나무 차 — 청아한 난초 향과 섬세한 단맛이 길고 깨끗하게 이어집니다.",
+      "oneLine": "지란의 향을 닮았다 하여 이름을 얻은 봉황단총 향형으로, 난초를 넣지 않은 청아한 꽃향이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "10회 안팎",
       "steepBasis": "95도에서 15초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동성 조주 봉황산 일대입니다. 봉황수선 군체종에서 향으로 가려낸 계통이며, 가벼운 배화로 난초 향의 맑음을 지킵니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "지초와 난초를 아울러 이르는 '지란'은 예부터 고결한 향의 대명사였습니다. 그 향을 닮은 이 향형은 단총 가운데서도 고급으로 꼽힙니다.",
-      "flavor": "난초의 청아한 향이 맑게 퍼지고, 단맛이 섬세하며 여운이 길고 깨끗합니다.",
+      "flavor": "난초를 닮은 청아한 향, 섬세한 단맛, 길고 깨끗한 여운이 이어집니다.",
       "pairing": "담백한 떡과 가벼운 과일, 백설기와 잘 어울립니다. 난초의 청아한 향과 섬세한 단맛은 간식의 맛에 기대지 않고도 길고 깨끗한 여운을 남깁니다. 향이 우아해 단독으로 천천히 마시는 편이 가장 어울립니다.",
-      "brewTip": "95도. 향을 살리려면 첫 포부터 짧게, 잔을 코에 가까이 대고 향을 먼저 맡으세요.",
-      "keep": "밀봉해 서늘하게. 향이 섬세해 소분 보관이 좋습니다.",
+      "brewTip": "95도 안팎의 물로 첫 포부터 짧게 우려 보십시오. 잔을 코에 가까이 대고 향을 먼저 맡으시는 편이 좋습니다.",
+      "keep": "향이 섬세하므로 밀봉해 서늘하고 건조한 곳에 소분 보관하시고, 냄새가 강한 식품과 떨어뜨려 두십시오.",
       "keywords": "지란향 봉황단총 차오저우 우롱 난초향"
     },
     "en": {
       "name": "Zhilan Xiang Dancong",
-      "oneLine": "A single-bush dancong ranked among the finer aroma types for its zhilan orchid scent — refined orchid aroma, delicate sweetness, a long clean finish.",
+      "oneLine": "A Phoenix dancong aroma type named for zhilan orchid fragrance, its refined floral scent coming from the leaf with no orchid added.",
       "oxidation": "about 40%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
       "steepBasis": "95 °C: 15 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong; a fragrance line from the Fenghuang Shuixian population, lightly baked to keep the orchid clarity.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "Zhilan — a pairing of two orchid-family plants — has long stood for noble fragrance in Chinese letters; this aroma type is counted among the finer dancong.",
-      "flavor": "Clear, refined orchid aroma, delicate sweetness, a long clean finish.",
+      "flavor": "Clear, refined orchid aroma, delicate sweetness and a long, clean finish.",
       "pairing": "It pairs well with plain rice cakes such as baekseolgi and light fruit. The refined orchid aroma and delicate sweetness leave a long, clean finish without leaning on the snack's flavor. Its elegance suits it best sipped slowly on its own.",
-      "brewTip": "95 °C, short steeps from the first; smell the cup before sipping.",
-      "keep": "Sealed and cool; small lots protect the fine aroma.",
+      "brewTip": "Use water around 95 °C with short steeps from the first; smell the cup before sipping.",
+      "keep": "The aroma is fine, so seal in small lots in a cool, dry place away from strong-smelling foods.",
       "keywords": "Zhilan Xiang dancong Phoenix oolong Chaozhou orchid"
     },
     "zh-CN": {
       "name": "芝兰香单丛",
-      "oneLine": "在单丛香型中亦属上品的芝兰香单株茶——清雅兰香澄澈舒展，细腻甘甜绵长延续。",
+      "oneLine": "因香似芝兰得名的凤凰单丛香型，不掺兰花，清雅花香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "10泡左右",
       "steepBasis": "95度泡15秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山一带，源于凤凰水仙群体种中按香气选出的谱系，以轻焙火保住兰香清澈。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "芝兰自古是高洁之香的代称，此香型香似芝兰，在单丛中属上品。",
-      "flavor": "兰香清雅，回甘细腻，余韵悠长干净。",
+      "flavor": "兰香清雅澄澈，回甘细腻，余韵悠长干净。",
       "pairing": "与白雪糕等原味年糕和清淡水果都很搭配。精致的兰花香与细腻甘甜留下悠长干净的收尾，不依赖小吃的滋味。它的优雅最适合独自慢慢啜饮。",
-      "brewTip": "95度短泡，先闻杯香再入口。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "以九十五度左右热水短泡，先闻杯香再入口品味。",
+      "keep": "香气细腻，宜密封分小包装，置于阴凉干燥处，远离气味浓烈的食品。",
       "keywords": "芝兰香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "芝蘭香單叢",
-      "oneLine": "在單叢香型中亦屬上品的芝蘭香單株茶——清雅蘭香澄澈舒展，細膩甘甜綿長延續。",
+      "oneLine": "因香似芝蘭得名的鳳凰單叢香型，不摻蘭花，清雅花香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "10泡左右",
       "steepBasis": "95度泡15秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山一帶，源於鳳凰水仙群體種中按香氣選出的譜系，以輕焙火保住蘭香清澈。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "芝蘭自古是高潔之香的代稱，此香型香似芝蘭，在單叢中屬上品。",
-      "flavor": "蘭香清雅，回甘細膩，餘韻悠長乾淨。",
+      "flavor": "蘭香清雅澄澈，回甘細膩，餘韻悠長乾淨。",
       "pairing": "很適合搭配白雪糕等原味米糕和清淡水果。優雅的蘭花香與細緻甜味留下悠長乾淨的尾韻,不依賴小吃的味道。它的高雅最適合獨自慢慢啜飲。",
-      "brewTip": "95度短泡，先聞杯香再入口。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "以九十五度左右熱水短泡，先聞杯香再入口品味。",
+      "keep": "香氣細膩，宜密封分小包裝，置於陰涼乾燥處，遠離氣味濃烈的食品。",
       "keywords": "芝蘭香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -38967,84 +39059,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "밤에 향이 짙어지는 야래향 꽃처럼, 달콤한 향이 유난히 짙게 감도는 향형입니다."
-      ],
+          "위조 → 요청 → 살청(덖음) → 유념 → 건조 → 가벼운 배화의 순서로 만들며, 향이 뛰어난 나무는 잎을 따로 가려 제다합니다.",
+          "야래향은 재료가 아니라 향의 비유입니다. 꽃을 넣지 않은 잎 자체의 짙은 달콤한 향이 핵심입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "Named after the night-blooming yelai flower; the sweet scent is unusually dense."
-      ],
+          "Made by withering, shaking, pan-firing, rolling, drying and a light bake; outstanding bushes are processed separately.",
+          "Yelai is a metaphor for the scent, not an ingredient; the dense sweetness comes from the leaf itself."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "如夜来香入夜转浓，此香型甜香格外浓郁。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，香气出众的单株单独采制。",
+          "夜来香是香气的比喻而非原料，浓郁甜香出自茶叶本身，不掺花朵。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "如夜來香入夜轉濃，此香型甜香格外濃郁。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，香氣出眾的單株單獨採製。",
+          "夜來香是香氣的比喻而非原料，濃郁甜香出自茶葉本身，不摻花朵。"
+        ]
     },
     "ko": {
       "name": "야래향 단총",
-      "oneLine": "밤꽃처럼 달콤한 향이 유난히 짙게 감도는 봉황단총 — 밤꽃 향과 꿀 같은 여운에도 뒷맛은 맑게 떨어집니다.",
+      "oneLine": "밤에 향이 짙어지는 야래향 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 짙은 달콤함이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
       "steepBasis": "95도에서 20초, 2포 15초, 3포 25초. 이후 5~10초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "광동성 조주 봉황산 일대입니다. 봉황수선 군체종에서 향으로 가려낸 계통이며, 가벼운 배화로 짙은 꽃향을 살립니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "야래향 꽃이 해가 지면 향을 짙게 뿜듯, 이 향형도 달콤한 꽃향이 유난히 짙어 붙은 이름입니다.",
-      "flavor": "달콤한 밤꽃 향과 꿀 같은 여운, 중간 몸통. 향이 짙지만 뒷맛은 맑습니다.",
+      "flavor": "달콤한 밤꽃 향과 꿀 같은 여운, 중간 몸통, 향의 진함에 비해 맑게 떨어지는 뒷맛이 이어집니다.",
       "pairing": "달콤한 디저트와 망고·파인애플 같은 열대과일, 꿀 과자와 잘 어울립니다. 달콤한 밤꽃 향과 꿀 같은 여운이 디저트의 단맛과 겹치고, 향은 짙지만 뒷맛이 맑아 부담이 적습니다. 저녁 시간에 천천히 마시기 좋은 차입니다.",
-      "brewTip": "95도. 향이 짙어 첫 포를 길게 우리면 향에 눌리니 짧게 시작하세요.",
-      "keep": "밀봉해 서늘하게. 소분해 두면 짙은 향이 오래갑니다.",
+      "brewTip": "95도 안팎의 물로 짧게 시작해 보십시오. 향이 짙어 첫 포를 길게 우리면 향에 눌리기 쉽습니다.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 소분 보관하시면 짙은 향이 오래 유지되며, 냄새가 강한 식품과 떨어뜨려 두십시오.",
       "keywords": "야래향 봉황단총 차오저우 우롱 밤꽃향"
     },
     "en": {
       "name": "Yelai Xiang Dancong",
-      "oneLine": "A Phoenix dancong with a sweetness as dense as the night-blooming yelai flower — night-blossom aroma and a honeyed finish, yet a clean aftertaste.",
+      "oneLine": "A Phoenix dancong aroma type named for the night-blooming yelai flower, its dense sweetness coming from the leaf with no flowers added.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
       "steepBasis": "95 °C: 20 seconds, then 15, then 25; add 5–10 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong; a fragrance line from the Fenghuang Shuixian population, lightly baked to keep the dense blossom.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "Named after the yelai flower, whose scent thickens after dark; this aroma type is likewise marked by an unusually dense sweetness.",
-      "flavor": "Sweet night-blossom aroma with a honeyed finish, medium body, a clean aftertaste.",
+      "flavor": "Sweet night-blossom aroma with a honeyed finish, medium body and a clean aftertaste despite the rich scent.",
       "pairing": "It pairs well with sweet desserts, tropical fruit such as mango and pineapple, and honey sweets. The sweet night-blossom aroma and honeyed finish overlap with the desserts' sweetness; the scent is dense but the aftertaste stays clean, so it never feels heavy. A tea for slow evening drinking.",
-      "brewTip": "95 °C; the scent is strong, so start short rather than steeping long.",
-      "keep": "Sealed and cool; small lots keep the dense aroma.",
+      "brewTip": "Use water around 95 °C and start short; the scent is strong and a long first steep can overwhelm the cup.",
+      "keep": "Seal in small lots in a cool, dry place to hold the dense aroma, away from strong-smelling foods.",
       "keywords": "Yelai Xiang dancong Phoenix oolong Chaozhou night flower"
     },
     "zh-CN": {
       "name": "夜来香单丛",
-      "oneLine": "甜香如夜里愈发浓郁的夜来香般格外浓烈的凤凰单丛——夜花香与蜜般余韵之下，尾韵依然清澈。",
+      "oneLine": "因甜香似入夜转浓的夜来香得名的凤凰单丛香型，不掺花朵，浓郁甜香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡25秒，其后每泡加5~10秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "广东潮州凤凰山一带，源于凤凰水仙群体种中按香气选出的谱系，以轻焙火保住浓郁花香。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "夜来香入夜后香气转浓，此香型甜香格外浓郁，故得此名。",
-      "flavor": "甜花香带蜜韵，汤体适中，浓香之后回味干净。",
+      "flavor": "甜花香带蜜韵，汤体适中，浓香之后尾韵依然清澈。",
       "pairing": "与甜味甜点、芒果和菠萝等热带水果和蜂蜜甜点都很搭配。甜美的夜来香气息与蜜般收尾与甜点的甜味重叠；香气浓密但余味保持干净，因此不会觉得沉重。一款适合夜晚慢慢喝的茶。",
-      "brewTip": "95度，香浓宜短泡起步，久浸会被香气压住。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "以九十五度左右热水短泡起步，香浓久浸容易被香气压住。",
+      "keep": "密封分小包装置于阴凉干燥处，浓香更易久存，并远离气味浓烈的食品。",
       "keywords": "夜来香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "夜來香單叢",
-      "oneLine": "甜香如夜裡愈發濃郁的夜來香般格外濃烈的鳳凰單叢——夜花香與蜜般餘韻之下，尾韻依然清澈。",
+      "oneLine": "因甜香似入夜轉濃的夜來香得名的鳳凰單叢香型，不摻花朵，濃郁甜香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡25秒，其後每泡加5~10秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "廣東潮州鳳凰山一帶，源於鳳凰水仙群體種中按香氣選出的譜系，以輕焙火保住濃郁花香。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "夜來香入夜後香氣轉濃，此香型甜香格外濃郁，故得此名。",
-      "flavor": "甜花香帶蜜韻，湯體適中，濃香之後回味乾淨。",
+      "flavor": "甜花香帶蜜韻，湯體適中，濃香之後尾韻依然清澈。",
       "pairing": "很適合搭配甜的甜點、芒果、鳳梨等熱帶水果和蜂蜜甜點。甜美的夜來香與蜂蜜般的尾韻與甜點的甜味重疊;香氣濃密但餘味保持乾淨,因此不會覺得沉重。是一款適合夜晚慢慢喝的茶。",
-      "brewTip": "95度，香濃宜短泡起步，久浸會被香氣壓住。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "以九十五度左右熱水短泡起步，香濃久浸容易被香氣壓住。",
+      "keep": "密封分小包裝置於陰涼乾燥處，濃香更易久存，並遠離氣味濃烈的食品。",
       "keywords": "夜來香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -39084,84 +39176,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "'하늘에 닿는다'고 할 만큼 향이 높고 강하게 솟는 향형이라 붙은 이름입니다."
-      ],
+          "채청 → 쇄청(일광 위조) → 양청 → 밤사이 반복하는 요청 → 솥에서 덖는 살청 → 유념 → 건조 → 숯불 배화 순으로 만듭니다.",
+          "요청에서 잎 가장자리만 산화시켜 생강꽃을 닮은 높은 향을 만들고, 살청 시점으로 향의 높이를 고정하는 것이 판단 지점입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "Named 'reaching the sky' for an aroma that rises unusually high and strong."
-      ],
+          "Plucking, sun withering, indoor cooling, repeated shaking through the night, kill-green in a heated wok, rolling, drying and charcoal roasting.",
+          "The judgement point is oxidising only the leaf edges during shaking to build the high ginger-flower-like aroma, then fixing its height at kill-green."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "香气高扬冲天，故名通天香。"
-      ],
+          "采青 → 晒青 → 凉青 → 夜间反复碰青 → 炒锅杀青 → 揉捻 → 干燥 → 炭焙。",
+          "判断点在于碰青时只让叶缘氧化，形成似姜花的高香，再以杀青时机固定香气高度。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "香氣高揚衝天，故名通天香。"
-      ]
+          "採青 → 曬青 → 涼青 → 夜間反覆碰青 → 炒鍋殺青 → 揉捻 → 乾燥 → 炭焙。",
+          "判斷點在於碰青時只讓葉緣氧化，形成似薑花的高香，再以殺青時機固定香氣高度。"
+        ]
     },
     "ko": {
       "name": "통천향 단총",
-      "oneLine": "향이 하늘에 닿는다고 할 만큼 높고 강하게 솟는 단총 — 첫 포부터 꽃향이 치고 오르고 상쾌한 맛이 맑게 남습니다.",
+      "oneLine": "생강꽃 향형으로 분류되는 봉황단총으로, 재료가 아닌 향의 비유에서 이름이 왔으며 높게 솟는 꽃향과 맑은 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "10회 안팎",
       "steepBasis": "98도에서 15초, 2포 10초, 3포 15초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "중국 광동성 조주시 조안구 봉황산 일대이며, 대표 노수는 해발 약 1,000미터 차밭으로 소개됩니다. 지리표지 보호 범위는 조주 안의 정해진 차 산지로 한정됩니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "향이 어찌나 높고 강하게 치솟는지 '하늘에 닿는다'는 뜻의 통천(通天)이라는 이름이 붙은 향형입니다.",
-      "flavor": "첫 포부터 꽃향이 강하게 치고 오르고, 맛은 또렷하고 상쾌하며 여운이 맑습니다.",
+      "flavor": "생강꽃을 닮은 맑고 높은 향이 먼저 솟고 금황색 수색 아래 단맛과 회감이 이어지며, 빈 잔의 향이 오래 남습니다.",
       "pairing": "담백한 과자와 가벼운 과일, 쌀 과자와 잘 어울립니다. 첫 포부터 강하게 치고 오르는 꽃향과 또렷하고 상쾌한 맛이 주인공이라, 간식은 향을 방해하지 않을 만큼만 곁들이세요. 향이 강해 음식 없이 향 자체를 즐기는 편이 낫습니다.",
-      "brewTip": "98도. 향이 강하니 첫 포는 특히 짧게. 뚜껑 잔에 코를 대면 솟는 향이 또렷합니다.",
-      "keep": "밀봉해 서늘하게. 높은 향은 휘발이 빠르니 소분합니다.",
+      "brewTip": "95~100도의 물로 짧게 여러 번 우려 향의 높이를 살리고, 개완 뚜껑에 남은 향과 빈 잔 향을 함께 확인합니다.",
+      "keep": "높은 향은 휘발이 빠르므로 소분해 밀봉하고 서늘하고 건조한 곳에 두며, 냄새가 강한 물건과 분리해 보관합니다.",
       "keywords": "통천향 봉황단총 차오저우 우롱 고향"
     },
     "en": {
       "name": "Tongtian Xiang Dancong",
-      "oneLine": "A Phoenix dancong named 'reaching the sky' for an aroma that rises high and strong — florals surge from the first infusion, bright and crisp, with a clean finish.",
+      "oneLine": "A Phoenix dancong of the ginger-flower aroma type, named by metaphor rather than by any added ingredient, with a high-rising floral scent and clear sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
       "steepBasis": "98 °C: 15 seconds, then 10, then 15; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "Phoenix Mountain in Chao'an District, Chaozhou, Guangdong, China; the representative old bush is described at about 1,000 metres. Geographical-indication protection is limited to the defined tea areas of Chaozhou.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "The name Tongtian, 'reaching the sky', was given because the aroma leaps up higher and stronger than other aroma types.",
-      "flavor": "Floral aroma surging from the first infusion, a bright crisp taste, a clean finish.",
+      "flavor": "A clear, high aroma resembling ginger flower rises first, with sweetness and returning sweetness under a golden liquor and a lasting scent in the empty cup.",
       "pairing": "It pairs well with plain cakes, light fruit and rice crackers. The floral aroma surging from the first infusion and the bright, crisp taste are the main event, so keep snacks to just enough not to interfere. The aroma is strong — it is best enjoyed with little or no food.",
-      "brewTip": "98 °C; keep the first steep especially short, and smell the gaiwan lid for the rising scent.",
-      "keep": "Sealed and cool; high aromatics fade fast, so store in small lots.",
+      "brewTip": "Use water at 95-100 °C in short, repeated infusions to keep the aroma high, and check the scent on the gaiwan lid and in the empty cup.",
+      "keep": "High aromatics fade quickly, so store in small sealed lots in a cool, dry place away from strongly scented goods.",
       "keywords": "Tongtian Xiang dancong Phoenix oolong Chaozhou high aroma"
     },
     "zh-CN": {
       "name": "通天香单丛",
-      "oneLine": "香气高扬、仿佛直冲云天的凤凰单丛香型——第一泡花香便汹涌而上，滋味明朗清爽，余韵清澈。",
+      "oneLine": "归入姜花香型的凤凰单丛，名字来自香气比喻而非添加材料，以高扬花香与清澈甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡15秒，第二泡10秒，第三泡15秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "中国广东省潮州市潮安区凤凰山一带，代表老丛据介绍在海拔约1000米茶园。地理标志保护范围限于潮州划定的产茶区域。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "因香气高扬强劲、仿佛直通天际而得名。",
-      "flavor": "第一泡花香即冲鼻，滋味鲜爽，余韵干净。",
+      "flavor": "似姜花的清高香气先扬起，金黄汤色下甘甜与回甘相续，空杯留香持久。",
       "pairing": "与原味蛋糕、清淡水果和米饼都很搭配。从第一泡涌出的花香与明亮爽脆的滋味是主角，因此小吃请控制在不干扰的程度。香气浓强——最好少配或不配食物享用。",
-      "brewTip": "98度，第一泡尤其要短，闻盖香最能感受其高扬。",
-      "keep": "密封阴凉，高香易散，分小包装保存。",
+      "brewTip": "以95至100度水短泡多次，保住香气高度，并留意盖香与空杯香。",
+      "keep": "高香易散，应分小包装密封，置于阴凉干燥处，并与气味强的物品分开。",
       "keywords": "通天香 单丛 潮州 凤凰 乌龙 高香"
     },
     "zh-TW": {
       "name": "通天香單叢",
-      "oneLine": "香氣高揚、彷彿直衝雲天的鳳凰單叢香型——第一泡花香便洶湧而上，滋味明朗清爽，餘韻清澈。",
+      "oneLine": "歸入薑花香型的鳳凰單叢，名字來自香氣比喻而非添加材料，以高揚花香與清澈甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡15秒，第二泡10秒，第三泡15秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "中國廣東省潮州市潮安區鳳凰山一帶，代表老叢據介紹在海拔約1000米茶園。地理標誌保護範圍限於潮州劃定的產茶區域。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "因香氣高揚強勁、彷彿直通天際而得名。",
-      "flavor": "第一泡花香即衝鼻，滋味鮮爽，餘韻乾淨。",
+      "flavor": "似薑花的清高香氣先揚起，金黃湯色下甘甜與回甘相續，空杯留香持久。",
       "pairing": "很適合搭配原味蛋糕、清淡水果和米果。從第一泡就湧出的花香與明亮爽脆的味道才是主角,因此小吃只需剛好不干擾即可。香氣強烈——最好少配食物或不配食物享用。",
-      "brewTip": "98度，第一泡尤其要短，聞蓋香最能感受其高揚。",
-      "keep": "密封陰涼，高香易散，分小包裝保存。",
+      "brewTip": "以95至100度水短泡多次，保住香氣高度，並留意蓋香與空杯香。",
+      "keep": "高香易散，應分小包裝密封，置於陰涼乾燥處，並與氣味強的物品分開。",
       "keywords": "通天香 單叢 潮州 鳳凰 烏龍 高香"
     },
     "originCountryCode": "cn"
@@ -39201,84 +39293,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 단일 나무의 잎만으로 따로 만듭니다.",
-        "봄에 피는 유자꽃 같은 상큼한 꽃향에서 이름이 온 향형입니다."
-      ],
+          "채청 → 쇄청 → 양청 → 요청 반복 → 솥에서 덖는 살청 → 유념 → 건조 → 가벼운 배화 순으로 만듭니다.",
+          "요청으로 유자꽃을 닮은 맑은 향을 끌어내고, 배화를 가볍게 두어 상큼함이 구운 향에 가려지지 않게 합니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — made from a single bush only.",
-        "Named for a fresh pomelo-blossom scent, like the flowers that open in spring."
-      ],
+          "Plucking, sun withering, indoor cooling, repeated shaking, kill-green in a heated wok, rolling, drying and a light roast.",
+          "Shaking draws out the clear pomelo-blossom-like scent, and the roast is kept light so baked notes do not cover its freshness."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，单株采制。",
-        "香似春天柚花，清新爽朗，故得名。"
-      ],
+          "采青 → 晒青 → 凉青 → 反复碰青 → 炒锅杀青 → 揉捻 → 干燥 → 轻焙火。",
+          "以碰青引出似柚花的清香，焙火保持轻度，以免烘烤香掩盖清新。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，單株採製。",
-        "香似春天柚花，清新爽朗，故得名。"
-      ]
+          "採青 → 曬青 → 涼青 → 反覆碰青 → 炒鍋殺青 → 揉捻 → 乾燥 → 輕焙火。",
+          "以碰青引出似柚花的清香，焙火保持輕度，以免烘烤香掩蓋清新。"
+        ]
     },
     "ko": {
       "name": "유화향 단총",
-      "oneLine": "봄 유자꽃 같은 상큼한 향에서 이름이 온 봉황단총 — 유자꽃과 감귤꽃 향, 가벼운 몸통과 또렷한 단맛이 어울립니다.",
+      "oneLine": "유자꽃을 닮은 향에서 이름이 온 봉황단총으로, 꽃을 넣은 차가 아니며 밝은 감귤꽃 향과 또렷한 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "8회 안팎",
       "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "중국 광동성 조주시 봉황산 일대입니다. 고지 차밭일수록 맑음과 산운이 또렷하다고 평가되며, 같은 이름이라도 산지 표기를 확인하셔야 합니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "봄에 피는 유자꽃의 맑고 상큼한 향을 닮아 붙은 이름입니다. 단총 향형 가운데 가볍고 산뜻한 축에 듭니다.",
-      "flavor": "유자꽃과 감귤꽃 같은 상큼한 꽃향, 가벼운 몸통과 또렷한 단맛, 맑은 여운.",
+      "flavor": "유자꽃·감귤꽃을 떠올리게 하는 밝은 향, 맑은 금황색 수색, 진하면서 상큼한 맛과 또렷한 단맛이 이어집니다.",
       "pairing": "감귤류 디저트와 가벼운 과일, 유자 과자와 잘 어울립니다. 유자꽃과 감귤꽃 같은 상큼한 꽃향이 감귤의 산뜻함과 겹치고, 또렷한 단맛이 입안을 맑게 마무리합니다. 상큼한 향 덕분에 달지 않은 과자와도 잘 맞습니다.",
-      "brewTip": "95도. 상큼한 향이 위에 뜨니 짧게 우리고, 식으면 향이 처지니 따뜻할 때 마시세요.",
-      "keep": "밀봉해 서늘하게. 꽃향 보존을 위해 소분합니다.",
+      "brewTip": "95도 안팎의 물로 짧게 여러 번 우리고, 따뜻할 때 마셔야 상큼한 향의 윤곽이 가장 또렷합니다.",
+      "keep": "맑은 꽃향이 약점이므로 소분해 밀봉하고 서늘하고 건조하게 보관하며, 개봉 후에는 오래 두지 않습니다.",
       "keywords": "유화향 봉황단총 차오저우 우롱 유자꽃향"
     },
     "en": {
       "name": "Youhua Xiang Dancong",
-      "oneLine": "A Phoenix dancong named for the fresh scent of spring pomelo blossom — pomelo and citrus flowers over a light body and a distinct, clean sweetness.",
+      "oneLine": "A Phoenix dancong named for a pomelo-blossom-like scent, with no flower added, marked by bright citrus-blossom aroma and distinct sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
       "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "The Phoenix Mountain area of Chaozhou, Guangdong, China. Higher gardens are judged clearer with a more distinct mountain rhyme, and the stated origin should be checked even under the same name.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "Named for its likeness to pomelo blossom, the clear, citrusy flower of spring; one of the lighter, brighter dancong aroma types.",
-      "flavor": "Pomelo and citrus blossom, light body, a distinct sweetness and a clean finish.",
+      "flavor": "A bright aroma recalling pomelo and citrus blossom, a clear golden liquor, and a full yet refreshing taste with distinct sweetness.",
       "pairing": "It pairs well with citrus desserts, light fruit and yuzu sweets. The fresh pomelo and citrus blossom overlaps with the citrus brightness, and the distinct sweetness leaves a clean finish. That fresh scent also suits unsweetened cakes.",
-      "brewTip": "95 °C, short steeps; drink it warm, as the bright top notes sink as it cools.",
-      "keep": "Sealed and cool; small lots protect the floral aroma.",
+      "brewTip": "Brew briefly and repeatedly with water around 95 °C, and drink it warm, when the fresh aroma is most clearly outlined.",
+      "keep": "The clear floral scent is the weak point, so store in small sealed lots, cool and dry, and do not keep it long after opening.",
       "keywords": "Youhua Xiang dancong Phoenix oolong Chaozhou pomelo blossom"
     },
     "zh-CN": {
       "name": "柚花香单丛",
-      "oneLine": "以春日柚花般清新香气得名的凤凰单丛香型——柚花与柑橘花香配上轻盈汤体与分明甘甜，清澈相融。",
+      "oneLine": "因香似柚花得名的凤凰单丛，并未加入花朵，以明亮的柑橘花香与分明甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "8泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "中国广东省潮州市凤凰山一带。高山茶园被认为更清透、山韵更分明，同名茶也应核对产地标注。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "因香似春天盛开的柚花而得名，在单丛香型中属轻盈清爽一类。",
-      "flavor": "柚花与柑橘花般的清新花香，汤体轻，甜味分明，余韵干净。",
+      "flavor": "似柚花、柑橘花的明亮香气，金黄清澈的汤色，浓醇鲜爽的滋味与分明甘甜相续。",
       "pairing": "与柑橘甜点、清淡水果和柚子甜点都很搭配。新鲜的柚子与柑橘花香与柑橘的明亮重叠，鲜明的甘甜留下干净收尾。那份新鲜香气也适合无糖蛋糕。",
-      "brewTip": "95度短泡，趁热饮，凉后清香会下沉。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "以95度左右水短泡多次，趁热饮用，清新香气轮廓最分明。",
+      "keep": "清澈花香是弱点，应分小包装密封，阴凉干燥保存，开封后不宜久放。",
       "keywords": "柚花香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "柚花香單叢",
-      "oneLine": "以春日柚花般清新香氣得名的鳳凰單叢香型——柚花與柑橘花香配上輕盈湯體與分明甘甜，清澈相融。",
+      "oneLine": "因香似柚花得名的鳳凰單叢，並未加入花朵，以明亮的柑橘花香與分明甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "8泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "中國廣東省潮州市鳳凰山一帶。高山茶園被認為更清透、山韻更分明，同名茶也應核對產地標註。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "因香似春天盛開的柚花而得名，在單叢香型中屬輕盈清爽一類。",
-      "flavor": "柚花與柑橘花般的清新花香，湯體輕，甜味分明，餘韻乾淨。",
+      "flavor": "似柚花、柑橘花的明亮香氣，金黃清澈的湯色，濃醇鮮爽的滋味與分明甘甜相續。",
       "pairing": "很適合搭配柑橘甜點、清淡水果和柚子甜點。新鮮的柚子與柑橘花與柑橘的明亮重疊,鮮明的甜味留下乾淨的尾韻。這份清新的香氣也適合無糖蛋糕。",
-      "brewTip": "95度短泡，趁熱飲，涼後清香會下沉。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "以95度左右水短泡多次，趁熱飲用，清新香氣輪廓最分明。",
+      "keep": "清澈花香是弱點，應分小包裝密封，陰涼乾燥保存，開封後不宜久放。",
       "keywords": "柚花香 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -39319,84 +39411,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 오래된 모수 계통의 잎으로 만듭니다.",
-        "송나라 때부터 이어졌다고 전하는 노수 계통으로, 한때 '동방홍(東方紅)'이라는 이름으로도 불렸습니다."
-      ],
+          "채청 → 쇄청 → 양청 → 밤사이 요청 반복 → 솥에서 덖는 살청 → 유념 → 건조 → 나누어 하는 숯불 배화 순으로 만듭니다.",
+          "노수 계통의 잎은 향을 가라앉히는 배화의 정도가 핵심이며, 치자꽃을 닮은 향의 윤곽을 지우지 않는 지점에서 멈춥니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, baked — made from an old mother-bush lineage.",
-        "Said to descend from plantings of the Song dynasty; it was also once called Dongfang Hong, 'the East is Red'."
-      ],
+          "Plucking, sun withering, indoor cooling, repeated shaking through the night, kill-green in a heated wok, rolling, drying and charcoal roasting in stages.",
+          "With old-lineage leaf the degree of roast that settles the aroma is the key, stopping before the gardenia-like outline is erased."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，取老母树系的茶青制作。",
-        "相传源自宋代栽种的老丛，曾一度改称“东方红”。"
-      ],
+          "采青 → 晒青 → 凉青 → 夜间反复碰青 → 炒锅杀青 → 揉捻 → 干燥 → 分次炭焙。",
+          "老丛品系叶片的关键是使香气沉稳的焙火程度，须停在不抹去似栀子花香气轮廓之处。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，取老母樹系的茶青製作。",
-        "相傳源自宋代栽種的老叢，曾一度改稱「東方紅」。"
-      ]
+          "採青 → 曬青 → 涼青 → 夜間反覆碰青 → 炒鍋殺青 → 揉捻 → 乾燥 → 分次炭焙。",
+          "老叢品系葉片的關鍵是使香氣沉穩的焙火程度，須停在不抹去似梔子花香氣輪廓之處。"
+        ]
     },
     "ko": {
       "name": "송종 단총",
-      "oneLine": "송대부터 이어졌다고 전하는 오동 고지의 노수 계통 단총 — 깊은 꽃향 아래 묵직한 단맛과 진한 몸통이 깁니다.",
+      "oneLine": "오동 고지의 노수 모수 계통으로 황지향에 속하는 단총이며, 깊은 꽃향과 강한 회감, 내포성이 평가 기준입니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "10회 안팎",
       "steepBasis": "98도에서 25초, 2포 20초, 3포 25초. 이후 10초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산 오동 일대, 해발 1,000m 안팎의 고지.",
+      "origin": "중국 광동성 조주시 조안구 봉황진 오동촌 이자평 일대, 해발 약 1,150미터가 대표 산지입니다. 현재의 차는 모수 계통을 이은 후대에서 나옵니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "송나라 때 봉황산에 심긴 차나무에서 이어졌다고 전하는 오래된 모수 계통입니다. 한때 '동방홍(東方紅)'이라는 이름으로도 불렸고, 수령 높은 나무에서 나오는 차라 생산량이 적습니다.",
-      "flavor": "깊은 꽃향 아래 묵직한 단맛과 노수 특유의 진한 몸통이 깔리고, 여운이 깁니다.",
+      "flavor": "치자꽃을 닮은 깊은 꽃향, 맑은 금황색 수색, 진하면서 부드러운 맛과 강한 회감이 길게 이어집니다.",
       "pairing": "담백한 과자와 구운 견과류, 말린 과일과 잘 어울립니다. 깊은 꽃향 아래 깔린 묵직한 단맛과 노수 특유의 진한 몸통이 고소한 간식을 단단히 받쳐 줍니다. 향과 몸통이 진해 단독으로 천천히 마시기에도 좋습니다.",
-      "brewTip": "98도. 노수 잎은 뒤 포까지 힘이 남으니 10포 안팎으로 길게 즐기세요.",
-      "keep": "밀봉해 서늘하게. 귀한 차라 소분해 두고 향을 지킵니다.",
+      "brewTip": "98도 안팎의 물로 짧게 여러 번 우리며, 뒤 포까지 향과 단맛이 유지되는 내포성을 확인합니다.",
+      "keep": "소분해 밀봉하고 서늘하고 건조하게 보관합니다. 배화 향이 가라앉은 뒤 마시면 향과 단맛의 균형이 또렷합니다.",
       "keywords": "송종 봉황단총 차오저우 우롱 노수 동방홍"
     },
     "en": {
       "name": "Song Zhong Dancong",
-      "oneLine": "An old-bush Phoenix dancong from Wudong's heights, said to descend from Song-dynasty plantings — deep florals over weighty sweetness and a long finish.",
+      "oneLine": "An old mother-bush lineage from the Wudong heights, of the gardenia-like Huangzhi type, judged by deep floral aroma, strong returning sweetness and endurance.",
       "oxidation": "about 45%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
       "steepBasis": "98 °C: 25 seconds, then 20, then 25; add 10 seconds after that.",
-      "origin": "Wudong area of Phoenix Mountain, Chaozhou, Guangdong, around 1,000 m.",
+      "origin": "The Lizaiping area of Wudong Village, Fenghuang Town, Chao'an District, Chaozhou, Guangdong, China, at about 1,150 metres. Today's tea comes from descendants continuing the mother-bush lineage.",
       "process": "Withered, shaken, fired, rolled, dried, baked.",
       "story": "A mother-bush lineage said to descend from tea planted on Phoenix Mountain in the Song dynasty. It was also once called Dongfang Hong; yields from such old trees are small.",
-      "flavor": "Deep floral aroma over a weighty sweetness and the full body of old-bush leaf, with a long finish.",
+      "flavor": "A deep floral aroma resembling gardenia, a clear golden liquor, and a full yet mellow taste with a long, strong returning sweetness.",
       "pairing": "It pairs well with plain cakes, roasted nuts and dried fruit. The weighty sweetness under the deep floral aroma, and the full body of old-bush leaf, firmly support savory snacks. Rich in both aroma and body, it is also good drunk slowly on its own.",
-      "brewTip": "98 °C; old-bush leaf keeps its strength late, so take it to about ten infusions.",
-      "keep": "Sealed and cool; store this scarce tea in small lots.",
+      "brewTip": "Brew briefly and repeatedly with water around 98 °C, checking that aroma and sweetness hold into the later infusions.",
+      "keep": "Store in small sealed lots, cool and dry. Drunk after the roast aroma has settled, the balance of scent and sweetness is clearer.",
       "keywords": "Song Zhong dancong Phoenix oolong Chaozhou old bush Dongfang Hong"
     },
     "zh-CN": {
       "name": "宋种单丛",
-      "oneLine": "相传源自宋代的乌岽高地老丛系凤凰单丛——深沉花香之下，厚重甘甜与浓强汤体化作悠长余韵。",
+      "oneLine": "乌岽高地的老母树品系，属黄枝香型，以深沉花香、强劲回甘与耐泡性为评价依据。",
       "oxidation": "约45%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡25秒，其后每泡加10秒。",
-      "origin": "广东潮州凤凰山乌岽一带，海拔1000米上下。",
+      "origin": "中国广东省潮州市潮安区凤凰镇乌岽村李仔坪一带，海拔约1150米为代表产地。今日的茶来自延续母树品系的后代。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火。",
       "story": "相传源自宋代在凤凰山栽种的茶树母系，曾一度改称“东方红”，老树产量稀少。",
-      "flavor": "花香深沉，甜味厚重，带老丛的饱满汤体，余韵悠长。",
+      "flavor": "似栀子花的深沉花香，金黄明亮的汤色，浓醇滋味与强劲回甘悠长相续。",
       "pairing": "与原味蛋糕、烤坚果和干果都很搭配。深厚花香之下沉甸甸的甘甜，以及老枞叶饱满的体感，稳稳支撑咸香小吃。香气与体感俱丰，也适合独自慢慢饮用。",
-      "brewTip": "98度，老丛耐泡，可冲至十泡上下。",
-      "keep": "密封阴凉，分小包装珍藏保香。",
+      "brewTip": "以98度左右水短泡多次，留意后段冲泡中香气与甘甜是否保持。",
+      "keep": "分小包装密封，阴凉干燥保存。待焙火香沉稳后再饮，香气与甘甜的平衡更分明。",
       "keywords": "宋种 单丛 潮州 凤凰 乌龙 老丛 东方红"
     },
     "zh-TW": {
       "name": "宋種單叢",
-      "oneLine": "相傳源自宋代的烏崬高地老叢系鳳凰單叢——深沉花香之下，厚重甘甜與濃強湯體化作悠長餘韻。",
+      "oneLine": "烏崬高地的老母樹品系，屬黃枝香型，以深沉花香、強勁回甘與耐泡性為評價依據。",
       "oxidation": "約45%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡25秒，其後每泡加10秒。",
-      "origin": "廣東潮州鳳凰山烏崬一帶，海拔1000米上下。",
+      "origin": "中國廣東省潮州市潮安區鳳凰鎮烏崬村李仔坪一帶，海拔約1150米為代表產地。今日的茶來自延續母樹品系的後代。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火。",
       "story": "相傳源自宋代在鳳凰山栽種的茶樹母系，曾一度改稱「東方紅」，老樹產量稀少。",
-      "flavor": "花香深沉，甜味厚重，帶老叢的飽滿湯體，餘韻悠長。",
+      "flavor": "似梔子花的深沉花香，金黃明亮的湯色，濃醇滋味與強勁回甘悠長相續。",
       "pairing": "很適合搭配原味蛋糕、烘烤堅果和果乾。深沉花香之下沉穩的甜味,加上老叢葉飽滿的茶體,扎實地支撐鹹香小吃。香氣與茶體都豐富,獨自慢慢喝也很好。",
-      "brewTip": "98度，老叢耐泡，可沖至十泡上下。",
-      "keep": "密封陰涼，分小包裝珍藏保香。",
+      "brewTip": "以98度左右水短泡多次，留意後段沖泡中香氣與甘甜是否保持。",
+      "keep": "分小包裝密封，陰涼乾燥保存。待焙火香沉穩後再飲，香氣與甘甜的平衡更分明。",
       "keywords": "宋種 單叢 潮州 鳳凰 烏龍 老叢 東方紅"
     },
     "originCountryCode": "cn"
@@ -39436,84 +39528,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화. 잎이 크고 부드러운 품종으로 만듭니다.",
-        "여덟 신선(八仙) 전설에서 이름이 왔다고 전하는 향형입니다."
-      ],
+          "채청 → 쇄청 → 양청 → 요청 반복 → 솥에서 덖는 살청 → 유념 → 건조 → 가벼운 배화 순으로 만듭니다.",
+          "큰 잎의 수분 이동에 맞춰 쇄청과 요청 속도를 조절하고, 늦게 딴 잎의 몸통을 살리되 지란향의 맑음을 지킵니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, lightly baked — from a large, soft-leaved bush type.",
-        "The name is said to come from the legend of the Eight Immortals."
-      ],
+          "Plucking, sun withering, indoor cooling, repeated shaking, kill-green in a heated wok, rolling, drying and a light roast.",
+          "The pace of withering and shaking is matched to the large leaf's moisture movement, keeping the body of late-picked leaf while preserving the clear Zhilan scent."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火，叶片大而柔软。",
-        "名字相传来自八仙的传说。"
-      ],
+          "采青 → 晒青 → 凉青 → 反复碰青 → 炒锅杀青 → 揉捻 → 干燥 → 轻焙火。",
+          "按大叶水分移动的节奏调节晒青与碰青，保留迟采叶片的汤体，同时守住芝兰香的清透。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火，葉片大而柔軟。",
-        "名字相傳來自八仙的傳說。"
-      ]
+          "採青 → 曬青 → 涼青 → 反覆碰青 → 炒鍋殺青 → 揉捻 → 乾燥 → 輕焙火。",
+          "按大葉水分移動的節奏調節曬青與碰青，保留遲採葉片的湯體，同時守住芝蘭香的清透。"
+        ]
     },
     "ko": {
       "name": "팔선 단총",
-      "oneLine": "여덟 신선 전설을 이름에 단, 잎이 크고 부드러운 단총 — 맑은 꽃향에 넉넉히 우러나는 순한 단맛이 고르게 갑니다.",
+      "oneLine": "난초를 닮은 지란향 계통의 봉황단총으로, 여덟 그루의 꺾꽂이에서 이름이 왔으며 맑고 높은 향과 고른 단맛이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
       "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "중국 광동성 조주시 봉황산 오동 일대가 대표 산지이며, 여덟 그루는 해발 약 1,050미터로 소개됩니다. 오늘날은 삽목 후대 밭에서도 널리 생산됩니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
       "story": "잎이 크고 부드러운 품종으로, 이름은 여덟 신선(八仙) 전설에서 왔다고 전합니다. 봉황산에서 널리 심는 향형 가운데 하나입니다.",
-      "flavor": "부드럽고 맑은 꽃향, 잎이 커서 넉넉하게 우러나고 맛이 순하며 단맛이 고르게 갑니다.",
+      "flavor": "난초를 닮은 맑고 높은 향, 맑은 금황색 수색, 넉넉한 몸통과 고르게 이어지는 단맛이 특징입니다.",
       "pairing": "가벼운 디저트와 담백한 찹쌀떡, 구운 과자와 잘 어울립니다. 부드럽고 맑은 꽃향과 고르게 가는 단맛이 간식의 맛을 해치지 않고, 넉넉하게 우러나 여러 잔을 나눠 마시기 좋습니다. 순한 맛이라 다양한 간식과 무난하게 어울립니다.",
-      "brewTip": "95도. 잎이 커 개완에 넉넉히 차니 물을 부을 때 잎이 잠기게 하세요.",
-      "keep": "밀봉해 서늘하게. 소분해 두면 꽃향이 오래갑니다.",
+      "brewTip": "95도 안팎의 물로 잎이 충분히 잠기게 붓고 짧게 여러 번 우려, 늦게 딴 잎의 몸통과 향의 맑음을 함께 봅니다.",
+      "keep": "소분해 밀봉하고 서늘하고 건조하게 보관하며, 맑은 향이 약점이므로 냄새가 강한 물건과 분리합니다.",
       "keywords": "팔선 봉황단총 차오저우 우롱 팔선과해"
     },
     "en": {
       "name": "Baxian Dancong",
-      "oneLine": "A large, soft-leaved Phoenix dancong named for the Eight Immortals — soft, clear florals and a generous, even sweetness from the big leaves.",
+      "oneLine": "A Phoenix dancong of the orchid-like Zhilan type, named from eight surviving cuttings, with a clear high aroma and even sweetness.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
       "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "The Wudong area of Phoenix Mountain, Chaozhou, Guangdong, China, is the representative origin, the eight bushes described at about 1,050 metres. It is now also widely produced in gardens of cutting-propagated descendants.",
       "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
       "story": "A large, soft-leaved type whose name is said to come from the legend of the Eight Immortals; widely planted on Phoenix Mountain.",
-      "flavor": "Soft, clear floral aroma; the big leaves give generously, with an even, gentle sweetness.",
+      "flavor": "A clear, high aroma resembling orchid, a bright golden liquor, a generous body and sweetness running evenly through the cup.",
       "pairing": "It pairs well with light desserts, plain glutinous-rice cakes and baked sweets. The soft, clear floral aroma and even sweetness never disturb the snacks' flavors, and the leaves give generously over many cups to share. Its mildness suits most snacks.",
-      "brewTip": "95 °C; the large leaves fill the gaiwan, so pour to submerge them fully.",
-      "keep": "Sealed and cool; small lots keep the floral scent.",
+      "brewTip": "Pour water around 95 °C so the large leaves are fully submerged, brew briefly and repeatedly, and judge body and clarity together.",
+      "keep": "Store in small sealed lots, cool and dry, and apart from strongly scented goods, since the clear aroma is the weak point.",
       "keywords": "Baxian dancong Phoenix oolong Chaozhou Eight Immortals"
     },
     "zh-CN": {
       "name": "八仙单丛",
-      "oneLine": "名字源于八仙传说、叶片大而柔软的凤凰单丛——柔和清澈的花香中，大叶慷慨释放出均匀温顺的甘甜。",
+      "oneLine": "属似兰花的芝兰香型凤凰单丛，名字源于扦插成活的八株茶树，以清高香气与均匀甘甜为特点。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "中国广东省潮州市凤凰山乌岽一带为代表产地，八株据介绍在海拔约1050米。今日也广泛产自扦插后代茶园。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
       "story": "此品种叶片大而柔软，名字相传来自八仙传说，是凤凰山广植的香型之一。",
-      "flavor": "花香柔和清亮，叶片大、出汤足，滋味温润，甜味均匀。",
+      "flavor": "似兰花的清高香气，金黄明亮的汤色，饱满汤体与均匀延续的甘甜。",
       "pairing": "与清淡甜点、原味糯米糕和烘焙甜点都很搭配。柔和清澈的花香与均匀的甘甜不会打扰小吃的滋味，叶片在多杯之间慷慨出味，适合分享。它的温和适合大多数小吃。",
-      "brewTip": "95度，叶片大占碗，注水要没过茶叶。",
-      "keep": "密封阴凉，分小包装保香。",
+      "brewTip": "以95度左右水使大叶充分浸没，短泡多次，兼看汤体与香气清透度。",
+      "keep": "分小包装密封，阴凉干燥保存；清澈香气是弱点，应与气味强的物品分开。",
       "keywords": "八仙 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
       "name": "八仙單叢",
-      "oneLine": "名字源於八仙傳說、葉片大而柔軟的鳳凰單叢——柔和清澈的花香中，大葉慷慨釋放出均勻溫順的甘甜。",
+      "oneLine": "屬似蘭花的芝蘭香型鳳凰單叢，名字源於扦插成活的八株茶樹，以清高香氣與均勻甘甜為特點。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
       "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "中國廣東省潮州市鳳凰山烏崬一帶為代表產地，八株據介紹在海拔約1050米。今日也廣泛產自扦插後代茶園。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
       "story": "此品種葉片大而柔軟，名字相傳來自八仙傳說，是鳳凰山廣植的香型之一。",
-      "flavor": "花香柔和清亮，葉片大、出湯足，滋味溫潤，甜味均勻。",
+      "flavor": "似蘭花的清高香氣，金黃明亮的湯色，飽滿湯體與均勻延續的甘甜。",
       "pairing": "很適合搭配清淡甜點、原味糯米糕和烘焙甜點。柔和清澈的花香與均勻的甜味不會打擾小吃的味道,茶葉慷慨耐泡,可以分享很多杯。它的溫和適合大多數小吃。",
-      "brewTip": "95度，葉片大佔碗，注水要沒過茶葉。",
-      "keep": "密封陰涼，分小包裝保香。",
+      "brewTip": "以95度左右水使大葉充分浸沒，短泡多次，兼看湯體與香氣清透度。",
+      "keep": "分小包裝密封，陰涼乾燥保存；清澈香氣是弱點，應與氣味強的物品分開。",
       "keywords": "八仙 單叢 潮州 鳳凰 烏龍"
     },
     "originCountryCode": "cn"
@@ -39553,84 +39645,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조 → 배화. 잎이 크고 짙은 오엽 계통으로 만듭니다.",
-        "향과 맛이 진해 조주에서는 진하게 우린 농차로, 또 차게 식혀 마시기도 합니다."
-      ],
+          "채청 → 쇄청 → 양청 → 요청 반복 → 솥에서 덖는 살청 → 유념 → 건조 → 배화 순으로 만듭니다.",
+          "큰 잎의 진함을 살리되 쓴맛이 앞서지 않도록 요청과 배화의 정도를 조절하는 것이 판단 지점입니다."
+        ],
       "en": [
-        "Withered, shaken, fired, rolled, dried, baked — from the large, dark-leaved Wuye line.",
-        "Strong in aroma and body; in Chaozhou it is also brewed thick and strong, or drunk cold."
-      ],
+          "Plucking, sun withering, indoor cooling, repeated shaking, kill-green in a heated wok, rolling, drying and roasting.",
+          "The judgement point is adjusting shaking and roast to keep the large leaf's strength without letting bitterness come first."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火，取大乌叶系茶青制作。",
-        "香气与滋味都浓，潮州人也爱泡成浓茶，或放凉冷饮。"
-      ],
+          "采青 → 晒青 → 凉青 → 反复碰青 → 炒锅杀青 → 揉捻 → 干燥 → 焙火。",
+          "判断点在于调节碰青与焙火程度，保留大叶的浓强而不让苦味在前。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火，取大烏葉系茶青製作。",
-        "香氣與滋味都濃，潮州人也愛泡成濃茶，或放涼冷飲。"
-      ]
+          "採青 → 曬青 → 涼青 → 反覆碰青 → 炒鍋殺青 → 揉捻 → 乾燥 → 焙火。",
+          "判斷點在於調節碰青與焙火程度，保留大葉的濃強而不讓苦味在前。"
+        ]
     },
     "ko": {
       "name": "대오엽 단총",
-      "oneLine": "잎이 크고 짙은 오엽 계통으로 진하게 우르면 얼음에도 향이 남는 단총 — 진한 꽃향과 묵직한 몸통, 강한 회감입니다.",
+      "oneLine": "잎이 크고 짙은 데서 이름이 온 행인향 계통의 봉황단총으로, 진한 향과 몸통, 쓴맛 뒤의 회감이 특징입니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "10회 안팎",
       "steepBasis": "98도에서 25초, 2포 20초, 3포 30초. 이후 10초씩 늘립니다.",
-      "origin": "광동성 조주 봉황산, 해발 600~1,200m.",
+      "origin": "중국 광동성 조주시 봉황산 일대이며 대표 차밭은 해발 약 670미터로 소개됩니다. 고도가 높을수록 산운과 향의 밀도가 또렷하다고 평가됩니다.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조 → 배화.",
       "story": "잎이 크고 색이 짙어 '검을 오(烏)'를 붙여 대오엽이라 부르는 계통입니다. 향과 맛이 진해 조주에서는 진하게 우려 마시는 농차의 재료로도 즐깁니다.",
-      "flavor": "진한 꽃향과 묵직한 몸통, 쓴맛 뒤에 오는 강한 단맛의 회감. 진하게 우린 뒤 얼음을 타도 향이 무너지지 않습니다.",
+      "flavor": "살구씨를 닮은 향 아래 꽃향이 겹치고 등황색 수색에 진한 몸통, 쓴맛 뒤에 되돌아오는 단맛이 이어집니다.",
       "pairing": "기름진 중식과 진한 간식, 구운 고기와 잘 어울립니다. 진한 꽃향과 묵직한 몸통, 쓴맛 뒤의 강한 회감이 기름진 음식의 맛을 받아 내고 입안을 정리해 줍니다. 진하게 우린 뒤 얼음을 타도 향이 무너지지 않아 강한 맛의 음식에도 밀리지 않습니다.",
-      "brewTip": "98도. 진하게 즐기려면 잎을 넉넉히 넣고 짧게, 아이스로는 농차로 우린 뒤 얼음에 붓습니다.",
-      "keep": "밀봉해 서늘하게. 배화 향 보존을 위해 소분합니다.",
+      "brewTip": "98도 안팎의 물로 잎을 넉넉히 넣고 짧게 여러 번 우리며, 진하게 우린 뒤 얼음에 붓는 방식도 가능합니다.",
+      "keep": "소분해 밀봉하고 서늘하고 건조하게 보관합니다. 배화 향이 가라앉은 뒤 마시면 진함과 단맛의 균형이 또렷합니다.",
       "keywords": "대오엽 봉황단총 차오저우 우롱 농차"
     },
     "en": {
       "name": "Da Wu Ye Dancong",
-      "oneLine": "A big, dark-leaved dancong line that holds its aroma even over ice when brewed thick — dense florals, heavy body, a strong sweet return after bitterness.",
+      "oneLine": "A Phoenix dancong of the almond-like Xingren type, named for its large dark leaves, with rich aroma and body and sweetness returning after bitterness.",
       "oxidation": "about 50%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
       "steepBasis": "98 °C: 25 seconds, then 20, then 30; add 10 seconds after that.",
-      "origin": "Phoenix Mountain, Chaozhou, Guangdong, 600–1,200 m.",
+      "origin": "The Phoenix Mountain area of Chaozhou, Guangdong, China, a representative garden described at about 670 metres. Higher gardens are judged to give a clearer mountain rhyme and denser aroma.",
       "process": "Withered, shaken, fired, rolled, dried, baked.",
       "story": "Named Da Wu Ye, 'big dark leaf', for its large, deep-coloured leaves. Its strength also makes it a Chaozhou favourite for thick, strong brews.",
-      "flavor": "Dense floral aroma, heavy body, a strong sweet return after the bitter edge; brewed thick, it holds up over ice.",
+      "flavor": "Floral notes layer beneath an almond-like scent, with an orange-yellow liquor, a full body and sweetness returning after the bitter edge.",
       "pairing": "It pairs well with rich Chinese dishes, hearty snacks and grilled meat. The dense floral aroma, heavy body and strong sweet return after the bitter edge take on greasy food and tidy the palate. Brewed thick, it holds up over ice, so it does not lose out to strongly flavored food.",
-      "brewTip": "98 °C. For a strong cup use plenty of leaf and short steeps; for iced tea, brew thick and pour over ice.",
-      "keep": "Sealed and cool; small lots protect the baked aroma.",
+      "brewTip": "Use plenty of leaf with water around 98 °C in short, repeated infusions; brewed thick, it can also be poured over ice.",
+      "keep": "Store in small sealed lots, cool and dry. Drunk after the roast aroma has settled, the balance of strength and sweetness is clearer.",
       "keywords": "Da Wu Ye dancong Phoenix oolong Chaozhou strong brew"
     },
     "zh-CN": {
       "name": "大乌叶单丛",
-      "oneLine": "叶片大而色深的乌叶品系，浓泡后加冰香气也不散——浓烈花香与厚重汤体，苦后强劲回甘。",
+      "oneLine": "因叶片大而色深得名的杏仁香型凤凰单丛，以浓郁香气、饱满汤体与苦后回甘为特点。",
       "oxidation": "约50%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡30秒，其后每泡加10秒。",
-      "origin": "广东潮州凤凰山，海拔600~1200米。",
+      "origin": "中国广东省潮州市凤凰山一带，代表茶园据介绍在海拔约670米。海拔越高，山韵与香气密度被认为越分明。",
       "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 焙火。",
       "story": "因叶片大、色泽深乌而得名。香气滋味浓烈，也是潮州人泡浓茶的常用茶。",
-      "flavor": "花香浓郁，汤体厚重，苦后回甘强；泡浓后加冰香气也不散。",
+      "flavor": "似杏仁的香气之下叠着花香，汤色橙黄，汤体饱满，苦味之后甘甜回转。",
       "pairing": "与丰盛中餐、扎实小吃和烤肉都很搭配。浓密的花香、厚重的体感与苦味边缘之后强烈的回甘能承接油腻食物并收拾口腔。泡浓后加冰也站得住，因此不会输给浓重风味的食物。",
-      "brewTip": "98度，多投茶短泡出浓汤；冷饮先泡浓再倒冰上。",
-      "keep": "密封阴凉，分小包装保焙火香。",
+      "brewTip": "以98度左右水多投茶、短泡多次；泡浓后也可倒在冰上饮用。",
+      "keep": "分小包装密封，阴凉干燥保存。待焙火香沉稳后再饮，浓强与甘甜的平衡更分明。",
       "keywords": "大乌叶 单丛 潮州 凤凰 乌龙 浓茶"
     },
     "zh-TW": {
       "name": "大烏葉單叢",
-      "oneLine": "葉片大而色深的烏葉品系，濃泡後加冰香氣也不散——濃烈花香與厚重湯體，苦後強勁回甘。",
+      "oneLine": "因葉片大而色深得名的杏仁香型鳳凰單叢，以濃郁香氣、飽滿湯體與苦後回甘為特點。",
       "oxidation": "約50%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "10泡左右",
       "steepBasis": "98度泡25秒，第二泡20秒，第三泡30秒，其後每泡加10秒。",
-      "origin": "廣東潮州鳳凰山，海拔600~1200米。",
+      "origin": "中國廣東省潮州市鳳凰山一帶，代表茶園據介紹在海拔約670米。海拔越高，山韻與香氣密度被認為越分明。",
       "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 焙火。",
       "story": "因葉片大、色澤深烏而得名。香氣滋味濃烈，也是潮州人泡濃茶的常用茶。",
-      "flavor": "花香濃郁，湯體厚重，苦後回甘強；泡濃後加冰香氣也不散。",
+      "flavor": "似杏仁的香氣之下疊著花香，湯色橙黃，湯體飽滿，苦味之後甘甜回轉。",
       "pairing": "很適合搭配豐盛的中菜、扎實的小吃和烤肉。濃密的花香、厚重的茶體與苦韻之後強烈的回甘,能承接油膩的食物並收拾味蕾。沖濃後加冰也站得住,因此不會輸給味道濃烈的食物。",
-      "brewTip": "98度，多投茶短泡出濃湯；冷飲先泡濃再倒冰上。",
-      "keep": "密封陰涼，分小包裝保焙火香。",
+      "brewTip": "以98度左右水多投茶、短泡多次；泡濃後也可倒在冰上飲用。",
+      "keep": "分小包裝密封，陰涼乾燥保存。待焙火香沉穩後再飲，濃強與甘甜的平衡更分明。",
       "keywords": "大烏葉 單叢 潮州 鳳凰 烏龍 濃茶"
     },
     "originCountryCode": "cn"
@@ -39670,84 +39762,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 홍차용 대엽종을 반발효에서 멈춘 우롱입니다.",
-        "아쌈의 다원들이 대엽종의 향을 살리려 소량으로 만들기 시작한 비교적 새로운 스타일입니다."
-      ],
+          "위조 → 요청(흔들기) → 살청(덖음) → 유념 → 건조의 순서로 만듭니다. 홍차용 대엽종을 중간 산화에서 멈추는 판단이 핵심입니다.",
+          "오래된 산지 명칭이 아니라 스페셜티 차로 소량 생산되는 새로운 갈래입니다. 다원명과 제조 연도로 구분하시는 편이 정확합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying — black-tea leaf stopped at half oxidation.",
-        "A newer style made in small lots by Assam gardens to show what the large leaf can do."
-      ],
+          "Withering, shaking, pan-firing, rolling and drying, in that order. Judging where to stop the large black-tea leaf at partial oxidation is the key decision.",
+          "Not an old regional name but a new specialty style made in small lots. It is best distinguished by estate name and year of manufacture."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。红茶用大叶种停在半发酵的乌龙。",
-        "阿萨姆茶园为了展现大叶种香气而少量制作的新式乌龙。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。关键在于判断将红茶用大叶种停在何种氧化程度。",
+          "它并非古老的产地名称，而是少量生产的精品新茶类，宜以茶园名与制造年份区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。紅茶用大葉種停在半發酵的烏龍。",
-        "阿薩姆茶園為了展現大葉種香氣而少量製作的新式烏龍。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。關鍵在於判斷將紅茶用大葉種停在何種氧化程度。",
+          "它並非古老的產地名稱，而是少量生產的精品新茶類，宜以茶園名與製造年份區分。"
+        ]
     },
     "ko": {
       "name": "아쌈 우롱",
-      "oneLine": "브라마푸트라 유역 대엽종을 반발효에서 멈춘 새 스타일 우롱 — 몰트와 꿀, 구운 곡물에 우롱 꽃향이 겹칩니다.",
+      "oneLine": "아쌈 대엽종을 중간 산화에서 멈춘 우롱으로, 몰트와 꿀의 단맛 위에 꽃향이 겹치고 바디가 두텁습니다.",
       "oxidation": "약 40%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
       "steepBasis": "95도에서 1분, 2포 45초, 3포 1분. 잎이 커서 첫 포를 짧게 잡지 않습니다.",
-      "origin": "인도 아쌈, 브라마푸트라강 유역의 대엽종 차밭.",
+      "origin": "인도 아쌈, 브라마푸트라강 유역의 평원·구릉 다원입니다. 소량 생산이라 다원명과 제조 연도를 함께 확인하세요.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조. 홍차로 만들 잎을 반발효에서 멈춰 우롱으로 만듭니다.",
       "story": "아쌈은 홍차와 CTC의 본고장이지만, 대엽종의 향을 살리려는 다원에서 반발효 우롱도 소량 만듭니다.",
-      "flavor": "몰트와 꿀, 구운 곡물에 우롱 특유의 꽃향이 겹칩니다. 바디는 두껍습니다.",
+      "flavor": "몰트·꿀의 단맛에 꽃향이 겹치고, 산뜻한 수렴감과 구운 곡물의 여운이 이어집니다. 산화가 깊을수록 홍차에 가까워집니다.",
       "pairing": "버터 토스트와 구운 고기, 진한 치즈와 잘 어울립니다. 몰트와 꿀, 구운 곡물의 단맛에 우롱의 꽃향이 겹쳐 두꺼운 바디가 버터와 치즈의 진한 맛을 받쳐 줍니다. 맑은 샐러드와는 바디가 무겁게 느껴질 수 있습니다.",
-      "brewTip": "95도. 우유를 조금 넣어도 몰트감이 남습니다.",
-      "keep": "밀봉해 서늘하고 건조하게. 개봉 후 두 달 안.",
+      "brewTip": "90~95도에서 짧게 여러 번 우리세요. 우유 없이 마셔야 꽃향이 살아나고, 오래 우리면 수렴감이 앞설 수 있습니다.",
+      "keep": "약점은 습기와 흡착성 냄새입니다. 밀봉해 서늘하고 건조한 곳에 보관하시고, 구매 시 다원명과 제조 연도를 확인하세요.",
       "keywords": "아쌈 우롱 인도 대엽종 반발효 몰트"
     },
     "en": {
       "name": "Assam Oolong",
-      "oneLine": "A newer style from Assam's Brahmaputra gardens, black-tea leaf stopped at half oxidation — malt, honey and roasted grain layered with oolong florals.",
+      "oneLine": "Oolong from Assam large leaf stopped at partial oxidation — floral aroma over malt and honey sweetness, with a thick body.",
       "oxidation": "About 40%",
       "ratioNote": "5 g to 150 ml",
       "rounds": "5 infusions",
       "steepBasis": "95 °C for 1 minute, then 45 seconds, then 1 minute. The big leaf needs a full first steep.",
-      "origin": "Assam, India — large-leaf gardens along the Brahmaputra.",
+      "origin": "Assam, India, from plains and hill gardens of the Brahmaputra valley. Output is small, so check the estate name and year of manufacture.",
       "process": "Withering → bruising → firing → rolling → drying; leaf bound for black tea is stopped at half oxidation.",
       "story": "Assam is the home of black tea and CTC, but some gardens make small lots of half-oxidised oolong to show the leaf's aroma.",
-      "flavor": "Malt, honey and roasted grain with an oolong floral lift; a thick body.",
+      "flavor": "Floral aroma over malt and honey, with brisk astringency and a roasted-grain finish. Deeper oxidation brings it closer to black tea.",
       "pairing": "It pairs well with buttered toast, grilled meat and strong cheese. The malt, honey and roasted-grain sweetness with an oolong floral lift gives a thick body that supports the richness of butter and cheese. Next to a clear, light salad, that body can feel heavy.",
-      "brewTip": "95 °C. A little milk still leaves the malt standing.",
-      "keep": "Sealed, cool and dry; within two months of opening.",
+      "brewTip": "Short infusions at 90–95 °C. Without milk the floral aroma shows; steeping too long brings astringency forward.",
+      "keep": "Moisture and absorbed odours are the weakness. Keep sealed, cool and dry, and check the estate name and year when buying.",
       "keywords": "Assam oolong India assamica half-oxidised malt"
     },
     "zh-CN": {
       "name": "阿萨姆乌龙",
-      "oneLine": "布拉马普特拉河流域的红茶大叶种停在半发酵的新派乌龙——麦芽、蜂蜜与炒谷物叠着乌龙花香，汤体厚重。",
+      "oneLine": "以阿萨姆大叶种停在部分氧化制成的乌龙，麦芽与蜂蜜的甜味之上叠着花香，汤体厚重。",
       "oxidation": "约40%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
       "steepBasis": "95度泡1分钟，第二泡45秒，第三泡1分钟。叶片大，第一泡不要太短。",
-      "origin": "印度阿萨姆，布拉马普特拉河流域的大叶种茶园。",
+      "origin": "印度阿萨姆，布拉马普特拉河流域的平原与丘陵茶园。产量较少，宜确认茶园名与制造年份。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。把做红茶的叶子停在半发酵做成乌龙。",
       "story": "阿萨姆是红茶与CTC的故乡，也有茶园少量制作半发酵乌龙，展现大叶种的香气。",
-      "flavor": "麦芽、蜂蜜与烤谷物，叠着乌龙的花香，汤体厚。",
+      "flavor": "麦芽与蜂蜜的甜味叠着花香，清爽的收敛感与烘烤谷物的余韵相连。氧化越深越接近红茶。",
       "pairing": "与黄油吐司、烤肉和浓味奶酪都很搭配。麦芽、蜂蜜与烤谷物的甘甜加上乌龙的花香提升，形成厚实体感，支撑黄油与奶酪的丰润。在清澈清淡的沙拉旁，那份体感可能显得沉重。",
-      "brewTip": "95度。加一点牛奶也压不住麦芽香。",
-      "keep": "密封、阴凉干燥，开封后两个月内。",
+      "brewTip": "90~95度短泡多道。不加奶花香更明显，泡得太久收敛感会上前。",
+      "keep": "弱点是受潮与吸味。应密封置于阴凉干燥处，购买时确认茶园名与制造年份。",
       "keywords": "阿萨姆乌龙 印度 大叶种 半发酵 麦芽"
     },
     "zh-TW": {
       "name": "阿薩姆烏龍",
-      "oneLine": "布拉馬普特拉河流域的紅茶大葉種停在半發酵的新派烏龍——麥芽、蜂蜜與炒穀物疊著烏龍花香，湯體厚重。",
+      "oneLine": "以阿薩姆大葉種停在部分氧化製成的烏龍，麥芽與蜂蜜的甜味之上疊著花香，湯體厚重。",
       "oxidation": "約40%",
       "ratioNote": "150毫升配5公克",
       "rounds": "5泡",
       "steepBasis": "95度泡1分鐘，第二泡45秒，第三泡1分鐘。葉片大，第一泡不要太短。",
-      "origin": "印度阿薩姆，布拉馬普特拉河流域的大葉種茶園。",
+      "origin": "印度阿薩姆，布拉馬普特拉河流域的平原與丘陵茶園。產量較少，宜確認茶園名與製造年份。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。把做紅茶的葉子停在半發酵做成烏龍。",
       "story": "阿薩姆是紅茶與CTC的故鄉，也有茶園少量製作半發酵烏龍，展現大葉種的香氣。",
-      "flavor": "麥芽、蜂蜜與烤穀物，疊著烏龍的花香，湯體厚。",
+      "flavor": "麥芽與蜂蜜的甜味疊著花香，清爽的收斂感與烘烤穀物的餘韻相連。氧化越深越接近紅茶。",
       "pairing": "很適合搭配奶油吐司、烤肉和強味起司。麥芽、蜂蜜與烘烤穀物的甜味加上烏龍的花香提升,形成厚實的茶體,支撐奶油與起司的豐潤。在清澈清淡的沙拉旁,這份茶體可能顯得沉重。",
-      "brewTip": "95度。加一點牛奶也壓不住麥芽香。",
-      "keep": "密封、陰涼乾燥，開封後兩個月內。",
+      "brewTip": "90~95度短泡多道。不加奶花香更明顯，泡得太久收斂感會上前。",
+      "keep": "弱點是受潮與吸味。應密封置於陰涼乾燥處，購買時確認茶園名與製造年份。",
       "keywords": "阿薩姆烏龍 印度 大葉種 半發酵 麥芽"
     },
     "originCountryCode": "in"
@@ -39786,84 +39878,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "위조 → 요청 → 살청 → 유념 → 건조. 실론 홍차용 고산 잎을 반발효로 만든 우롱입니다.",
-        "우바 등 고산 다원에서 홍차와 함께 소량 생산되는, 스리랑카의 새로운 얼굴입니다."
-      ],
+          "위조 → 요청(흔들기) → 살청(덖음) → 유념 → 건조의 순서로 만듭니다. 홍차용 고산 잎을 중간 산화에서 멈추는 판단이 핵심입니다.",
+          "홍차 산지에서 소량 생산되는 새로운 갈래로, 다원마다 방식이 다릅니다. 다원명과 고도 표기로 구분하시는 편이 정확합니다."
+        ],
       "en": [
-        "Withering → bruising → firing → rolling → drying — high-grown Ceylon leaf made as a half-oxidised oolong.",
-        "Produced in small lots alongside black tea in Uva and other high-grown gardens."
-      ],
+          "Withering, shaking, pan-firing, rolling and drying, in that order. Judging where to stop the high-grown black-tea leaf at partial oxidation is the key decision.",
+          "A new style made in small lots in a black-tea region, with methods varying by estate. It is best distinguished by estate name and stated elevation."
+        ],
       "zh-CN": [
-        "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。锡兰红茶用高山叶做的半发酵乌龙。",
-        "乌瓦等高山茶园与红茶一起少量生产，是斯里兰卡的新面孔。"
-      ],
+          "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥。关键在于判断将红茶用高山叶停在何种氧化程度。",
+          "它是在红茶产区少量生产的新茶类，各茶园做法不一，宜以茶园名与海拔标注区分。"
+        ],
       "zh-TW": [
-        "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。錫蘭紅茶用高山葉做的半發酵烏龍。",
-        "烏瓦等高山茶園與紅茶一起少量生產，是斯里蘭卡的新面孔。"
-      ]
+          "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥。關鍵在於判斷將紅茶用高山葉停在何種氧化程度。",
+          "它是在紅茶產區少量生產的新茶類，各茶園做法不一，宜以茶園名與海拔標註區分。"
+        ]
     },
     "ko": {
       "name": "실론 우롱",
-      "oneLine": "우바 등 고산 다원에서 홍차와 함께 소량 만드는 실론 우롱 — 맑은 감귤·꽃 향과 가벼운 꿀맛이 산뜻하게 남습니다.",
+      "oneLine": "스리랑카 고산 잎을 중간 산화에서 멈춘 우롱으로, 감귤·꽃의 맑은 향과 가벼운 꿀맛이 겹칩니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
       "steepBasis": "90도에서 1분, 2포 45초, 3포 1분.",
-      "origin": "스리랑카 중부 고산지, 우바를 비롯한 해발 1,200m 안팎의 다원.",
+      "origin": "스리랑카 중앙 고원의 고산 다원이 중심이며, 저지대 다원 제품도 있습니다. 다원명과 고도 표기를 함께 확인하세요.",
       "process": "위조 → 요청 → 살청 → 유념 → 건조. 홍차로 만들 잎을 중간 산화에서 멈춥니다.",
       "story": "홍차의 나라 스리랑카에서 우롱 수요에 맞춰 고산 다원들이 반발효로 만들기 시작한 차입니다.",
-      "flavor": "맑은 감귤·꽃 향과 가벼운 꿀맛. 실론 홍차의 산뜻한 골격이 남습니다.",
+      "flavor": "감귤·꽃의 맑은 향에 꿀맛이 겹치고, 홍차보다 부드러운 수렴감과 산뜻한 끝맛이 이어집니다.",
       "pairing": "과일 타르트와 샐러드, 찐 흰살생선과 잘 어울립니다. 맑은 감귤·꽃 향과 가벼운 꿀맛이 타르트의 산뜻함과 겹치고, 실론 홍차의 산뜻한 골격이 가벼운 식사를 깔끔하게 마무리합니다. 진한 스튜와는 맑은 향이 묻히기 쉽습니다.",
-      "brewTip": "85~90도. 너무 뜨거우면 꽃향이 묻힙니다.",
-      "keep": "밀봉해 서늘하고 건조하게. 개봉 후 두 달 안.",
+      "brewTip": "85~90도에서 짧게 여러 번 우리세요. 우유 없이 마셔야 맑은 향이 살아나고, 오래 우리면 떫음이 앞설 수 있습니다.",
+      "keep": "약점은 습기와 빛, 흡착성 냄새입니다. 밀봉해 서늘하고 건조한 곳에 보관하시고, 구매 시 다원명과 제조 연도를 확인하세요.",
       "keywords": "실론 우롱 스리랑카 우바 반발효 고산"
     },
     "en": {
       "name": "Ceylon Oolong",
-      "oneLine": "A small-lot oolong made alongside black tea in Uva and other gardens near 1,200 m — clear citrus and flowers with light honey over a bright frame.",
+      "oneLine": "Oolong from Sri Lankan high-grown leaf stopped at partial oxidation — clear citrus and floral aroma over light honey sweetness.",
       "oxidation": "About 30%",
       "ratioNote": "5 g to 150 ml",
       "rounds": "5 infusions",
       "steepBasis": "90 °C for 1 minute, then 45 seconds, then 1 minute.",
-      "origin": "Sri Lanka's central highlands, gardens around 1,200 m including Uva.",
+      "origin": "Mainly high-grown estates of Sri Lanka's central highlands, though low-country estate products also exist. Check the estate name and stated elevation.",
       "process": "Withering → bruising → firing → rolling → drying; black-tea leaf stopped mid-oxidation.",
       "story": "In a black-tea country, high-grown gardens began half-oxidising leaf as oolong demand grew.",
-      "flavor": "Clear citrus and flowers with light honey, over the bright frame of Ceylon black tea.",
+      "flavor": "Clear citrus and floral aroma over honey, with softer astringency than black tea and a refreshing finish.",
       "pairing": "It pairs well with fruit tarts, salads and steamed white fish. The clear citrus and flowers with light honey overlap with the tart's brightness, and the bright frame of Ceylon black tea finishes a light meal neatly. A rich stew can easily bury its clear aroma.",
-      "brewTip": "85–90 °C; hotter water buries the flowers.",
-      "keep": "Sealed, cool and dry; within two months of opening.",
+      "brewTip": "Short infusions at 85–90 °C. Without milk the clear aroma shows; steeping too long brings astringency forward.",
+      "keep": "Moisture, light and absorbed odours are the weakness. Keep sealed, cool and dry, and check the estate name and year when buying.",
       "keywords": "Ceylon oolong Sri Lanka Uva half-oxidised high-grown"
     },
     "zh-CN": {
       "name": "锡兰乌龙",
-      "oneLine": "在乌瓦等海拔约1200米高山茶园与红茶一同少量生产的锡兰乌龙——清澈柑橘花香与轻盈蜜味，留下爽朗骨架。",
+      "oneLine": "以斯里兰卡高山叶停在部分氧化制成的乌龙，柑橘与花朵的清澈香气叠着淡淡蜂蜜甜。",
       "oxidation": "约30%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
       "steepBasis": "90度泡1分钟，第二泡45秒，第三泡1分钟。",
-      "origin": "斯里兰卡中部高山，乌瓦等地海拔1200米上下的茶园。",
+      "origin": "以斯里兰卡中央高地的高山茶园为主，也有低地茶园产品。宜确认茶园名与海拔标注。",
       "process": "萎凋 → 摇青 → 杀青 → 揉捻 → 干燥。把红茶叶停在半发酵。",
       "story": "在红茶之国斯里兰卡，高山茶园应乌龙需求开始做半发酵茶。",
-      "flavor": "清亮的柑橘与花香、淡淡蜜味，底下是锡兰红茶的明快骨架。",
+      "flavor": "柑橘与花朵的清澈香气叠着蜂蜜甜，收敛感比红茶柔和，收尾清爽。",
       "pairing": "与水果塔、沙拉和清蒸白肉鱼都很搭配。清澈的柑橘与花香加上轻盈蜂蜜，与塔的明亮重叠，锡兰红茶明亮的框架干净地为清淡一餐收尾。浓郁炖菜很容易掩埋它清澈的香气。",
-      "brewTip": "85~90度，水太烫会盖住花香。",
-      "keep": "密封、阴凉干燥，开封后两个月内。",
+      "brewTip": "85~90度短泡多道。不加奶清澈香气更明显，泡得太久涩感会上前。",
+      "keep": "弱点是受潮、光照与吸味。应密封置于阴凉干燥处，购买时确认茶园名与制造年份。",
       "keywords": "锡兰乌龙 斯里兰卡 乌瓦 半发酵 高山"
     },
     "zh-TW": {
       "name": "錫蘭烏龍",
-      "oneLine": "在烏瓦等海拔約1,200公尺高山茶園與紅茶一同少量生產的錫蘭烏龍——清澈柑橘花香與輕盈蜜味，留下爽朗骨架。",
+      "oneLine": "以斯里蘭卡高山葉停在部分氧化製成的烏龍，柑橘與花朵的清澈香氣疊著淡淡蜂蜜甜。",
       "oxidation": "約30%",
       "ratioNote": "150毫升配5公克",
       "rounds": "5泡",
       "steepBasis": "90度泡1分鐘，第二泡45秒，第三泡1分鐘。",
-      "origin": "斯里蘭卡中部高山，烏瓦等地海拔1200米上下的茶園。",
+      "origin": "以斯里蘭卡中央高地的高山茶園為主，也有低地茶園產品。宜確認茶園名與海拔標註。",
       "process": "萎凋 → 搖菁 → 殺菁 → 揉捻 → 乾燥。把紅茶葉停在半發酵。",
       "story": "在紅茶之國斯里蘭卡，高山茶園應烏龍需求開始做半發酵茶。",
-      "flavor": "清亮的柑橘與花香、淡淡蜜味，底下是錫蘭紅茶的明快骨架。",
+      "flavor": "柑橘與花朵的清澈香氣疊著蜂蜜甜，收斂感比紅茶柔和，收尾清爽。",
       "pairing": "很適合搭配水果塔、沙拉和清蒸白肉魚。清澈的柑橘與花香加上輕盈蜂蜜,與塔的明亮重疊,錫蘭紅茶明亮的骨架讓清淡的一餐收尾俐落。豐盛的燉菜很容易埋沒它清澈的香氣。",
-      "brewTip": "85~90度，水太燙會蓋住花香。",
-      "keep": "密封、陰涼乾燥，開封後兩個月內。",
+      "brewTip": "85~90度短泡多道。不加奶清澈香氣更明顯，泡得太久澀感會上前。",
+      "keep": "弱點是受潮、光照與吸味。應密封置於陰涼乾燥處，購買時確認茶園名與製造年份。",
       "keywords": "錫蘭烏龍 斯里蘭卡 烏瓦 半發酵 高山"
     },
     "originCountryCode": "lk"
@@ -43488,84 +43580,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-        "소록엽선(자소록엽선)이 어린 잎을 물면 그 잎을 따 동정 방식으로 구형으로 만들되, 발효를 더 깊게 하고 배화해 마무리합니다.",
-        "동방미인과 같은 소록엽선의 작용으로 태어나지만, 동정 우롱의 몸에 꿀 향을 입힌 차입니다. 우아한 풍미가 양귀비를 닮았다고 '귀비(貴妃)'라는 이름이 붙었습니다."
-      ],
+          "소록엽선이 문 잎을 따 긴 위조와 요청으로 깊게 산화시킨 뒤, 살청(덖음)·구형 유념·배화의 순서로 마무리합니다.",
+          "동방미인과 같은 소록엽선의 작용에서 태어나지만, 동정 방식의 구형 유념과 배화를 거치는 점에서 갈라집니다."
+        ],
       "en": [
-        "Leaves bitten by the tea jassid (leafhopper) are picked and made in the Dong Ding ball-rolled style, but oxidised deeper and finished with roasting.",
-        "Born of the same leafhopper action as Oriental Beauty, but with a Dong Ding body carrying the honey aroma. Its elegant flavour earned it the name Guifei — 'noble consort', after Yang Guifei."
-      ],
+          "Leafhopper-bitten leaves are picked, oxidised deeply through long withering and shaking, then pan-fired, ball-rolled and roasted.",
+          "Born of the same leafhopper action as Oriental Beauty, but distinguished by Dong Ding ball-rolling and roasting."
+        ],
       "zh-CN": [
-        "小绿叶蝉咬过的嫩叶按冻顶球形制法制作，但发酵更深，再以焙火收尾。",
-        "与东方美人同出于小绿叶蝉的作用，却是冻顶乌龙的身子带着蜜香。风味优雅如杨贵妃，故名'贵妃'。"
-      ],
+          "采摘小绿叶蝉吸食过的茶叶，经长时间萎凋与摇青深度氧化，再炒青、球形揉捻并烘焙。",
+          "与东方美人同源于小绿叶蝉的作用，但以冻顶式的球形揉捻与烘焙相区别。"
+        ],
       "zh-TW": [
-        "小綠葉蟬咬過的嫩葉按凍頂球形製法製作，但發酵更深，再以焙火收尾。",
-        "與東方美人同出於小綠葉蟬的作用，卻是凍頂烏龍的身子帶著蜜香。風味優雅如楊貴妃，故名'貴妃'。"
-      ]
+          "採摘小綠葉蟬吸食過的茶葉，經長時間萎凋與搖青深度氧化，再炒青、球形揉捻並烘焙。",
+          "與東方美人同源於小綠葉蟬的作用，但以凍頂式的球形揉捻與烘焙相區別。"
+        ]
     },
     "ko": {
       "name": "귀비 우롱",
-      "oneLine": "동방미인의 사촌 — 소록엽선이 물어 꿀 향을 품은 동정 계열 우롱으로, 깊게 발효하고 배화해 익은 과일 향이 납니다.",
+      "oneLine": "소록엽선이 문 잎을 동정 방식으로 구형 유념하고 배화한 우롱으로, 꿀·익은 과일 향과 두터운 바디가 겹칩니다.",
       "oxidation": "중발효 · 배화",
       "ratioNote": "200ml에 4g",
       "rounds": "3회",
       "steepBasis": "90도에서 1분.",
-      "origin": "대만 난터우현 녹곡 동정(凍頂) 산지에서 납니다.",
+      "origin": "대만 남투현 녹곡 동정 일대가 전통 산지입니다. 고산 제품도 있어 산지 표기를 함께 확인하세요.",
       "process": "소록엽선(자소록엽선)이 어린 잎을 물면 그 잎을 따 동정 방식으로 구형으로 만들되, 발효를 더 깊게 하고 배화해 마무리합니다.",
       "story": "동방미인과 같은 소록엽선의 작용으로 태어나지만, 동정 우롱의 몸에 꿀 향을 입힌 차입니다. 우아한 풍미가 양귀비를 닮았다고 '귀비(貴妃)'라는 이름이 붙었습니다.",
-      "flavor": "꿀과 익은 과일, 구운 곡물의 향이 겹치고 뒷맛이 달콤합니다.",
+      "flavor": "꿀·여지·익은 과일 향에 배화의 고소함이 겹치고, 단맛이 길게 이어지며 끝맛이 둥글게 정리됩니다.",
       "pairing": "가벼운 케이크나 과일 디저트와 잘 어울립니다. 꿀 향이 디저트의 단맛과 부드럽게 이어집니다. 강한 향신료 음식과는 피하세요.",
-      "brewTip": "짧게 여러 번 우리면 향의 층이 하나씩 열립니다.",
-      "keep": "밀봉해 서늘하고 건조한 곳에 보관합니다.",
+      "brewTip": "90도 안팎에서 짧게 여러 번 우리세요. 구형 잎이 천천히 풀리며 향을 나누어 내고, 오래 우리면 배화의 떫음이 앞설 수 있습니다.",
+      "keep": "약점은 습기와 흡착성 냄새입니다. 밀봉해 서늘하고 건조한 곳에 보관하시고, 구매 시 산지와 배화 정도를 확인하세요.",
       "keywords": "귀비 우롱 귀비차 대만 동정 동방미인 꿀향"
     },
     "en": {
       "name": "Guifei Oolong",
-      "oneLine": "Oriental Beauty's cousin — a Dong Ding-style oolong from leafhopper-bitten leaves, deeply oxidised and roasted, with honey and ripe-fruit aroma.",
+      "oneLine": "Leafhopper-bitten leaf ball-rolled and roasted in the Dong Ding style — honey and ripe fruit over a thick body.",
       "oxidation": "Medium-heavy oxidation · roasted",
       "ratioNote": "4 g to 200 ml",
       "rounds": "3 infusions",
       "steepBasis": "90 °C for 1 minute.",
-      "origin": "From the Dong Ding area of Lugu, Nantou, Taiwan.",
+      "origin": "The Dong Ding area of Lugu, Nantou County, Taiwan, is the traditional producing area. High-mountain products also exist, so check the stated origin.",
       "process": "Leaves bitten by the tea jassid (leafhopper) are picked and made in the Dong Ding ball-rolled style, but oxidised deeper and finished with roasting.",
       "story": "Born of the same leafhopper action as Oriental Beauty, but with a Dong Ding body carrying the honey aroma. Its elegant flavour earned it the name Guifei — 'noble consort', after Yang Guifei.",
-      "flavor": "Layers of honey, ripe fruit and roasted grain, with a sweet finish.",
+      "flavor": "Honey, lychee and ripe fruit layered with roast savouriness, long sweetness and a rounded finish.",
       "pairing": "Good with light cakes and fruit desserts. Its honey note flows gently into dessert sweetness. Avoid strongly spiced food.",
-      "brewTip": "Short repeated steeps open its layers of aroma one by one.",
-      "keep": "Sealed, in a cool, dry place.",
+      "brewTip": "Short infusions around 90 °C. The ball-rolled leaf opens slowly and releases aroma in stages; steeping too long brings roast astringency forward.",
+      "keep": "Moisture and absorbed odours are the weakness. Keep sealed, cool and dry, and check the origin and roast level when buying.",
       "keywords": "guifei oolong taiwan dong ding honey leafhopper"
     },
     "zh-CN": {
       "name": "贵妃乌龙",
-      "oneLine": "东方美人的表亲——小绿叶蝉咬出蜜香的冻顶系乌龙，发酵更深并经焙火，带熟果香。",
+      "oneLine": "以小绿叶蝉吸食过的茶叶按冻顶方式球形揉捻并烘焙的乌龙，蜂蜜与熟果香叠着厚重汤体。",
       "oxidation": "中重发酵 · 焙火",
       "ratioNote": "200毫升配4克",
       "rounds": "3泡",
       "steepBasis": "90度泡1分钟。",
-      "origin": "产于台湾南投县鹿谷冻顶山区。",
+      "origin": "台湾南投县鹿谷冻顶一带为传统产区，也有高山产品，宜确认产地标注。",
       "process": "小绿叶蝉咬过的嫩叶按冻顶球形制法制作，但发酵更深，再以焙火收尾。",
       "story": "与东方美人同出于小绿叶蝉的作用，却是冻顶乌龙的身子带着蜜香。风味优雅如杨贵妃，故名'贵妃'。",
-      "flavor": "蜂蜜、熟果与焙谷香交叠，回味甘甜。",
+      "flavor": "蜂蜜、荔枝与熟果香叠着烘焙香气，甜味绵长，收尾圆润。",
       "pairing": "适合轻盈蛋糕与水果甜点。避免香料味强的食物。",
-      "brewTip": "短泡多次，香气层次逐层打开。",
-      "keep": "密封置于阴凉干燥处。",
+      "brewTip": "90度左右短泡多道。球形叶缓慢展开、分段释放香气，泡得太久烘焙涩感会上前。",
+      "keep": "弱点是受潮与吸味。应密封置于阴凉干燥处，购买时确认产地与烘焙程度。",
       "keywords": "贵妃乌龙 贵妃茶 台湾 冻顶 东方美人 蜜香 乌龙"
     },
     "zh-TW": {
       "name": "貴妃烏龍",
-      "oneLine": "東方美人的表親——小綠葉蟬咬出蜜香的凍頂系烏龍，發酵更深並經焙火，帶熟果香。",
+      "oneLine": "以小綠葉蟬吸食過的茶葉按凍頂方式球形揉捻並烘焙的烏龍，蜂蜜與熟果香疊著厚重湯體。",
       "oxidation": "中重發酵 · 焙火",
       "ratioNote": "200毫升配4公克",
       "rounds": "3泡",
       "steepBasis": "90度泡1分鐘。",
-      "origin": "產於台灣南投縣鹿谷凍頂山區。",
+      "origin": "台灣南投縣鹿谷凍頂一帶為傳統產區，也有高山產品，宜確認產地標註。",
       "process": "小綠葉蟬咬過的嫩葉按凍頂球形製法製作，但發酵更深，再以焙火收尾。",
       "story": "與東方美人同出於小綠葉蟬的作用，卻是凍頂烏龍的身子帶著蜜香。風味優雅如楊貴妃，故名'貴妃'。",
-      "flavor": "蜂蜜、熟果與焙穀香交疊，回味甘甜。",
+      "flavor": "蜂蜜、荔枝與熟果香疊著烘焙香氣，甜味綿長，收尾圓潤。",
       "pairing": "適合輕盈蛋糕與水果甜點。避免香料味強的食物。",
-      "brewTip": "短泡多次，香氣層次逐層打開。",
-      "keep": "密封置於陰涼乾燥處。",
+      "brewTip": "90度左右短泡多道。球形葉緩慢展開、分段釋放香氣，泡得太久烘焙澀感會上前。",
+      "keep": "弱點是受潮與吸味。應密封置於陰涼乾燥處，購買時確認產地與烘焙程度。",
       "keywords": "貴妃烏龍 貴妃茶 台灣 凍頂 東方美人 蜜香 烏龍"
     },
     "originCountryCode": "tw"
