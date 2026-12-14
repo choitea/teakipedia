@@ -3718,14 +3718,19 @@
     return details.filter(function (d) { return !!d[1]; });
   }
 
-  /* 다원 회원이 등록한 차는 어느 다원이 올렸는지 표시합니다.
-     차 데이터의 maker 필드(문자열 또는 {name})가 있을 때만 나오고,
-     기존 차처럼 값이 없으면 아무것도 표시하지 않습니다. */
+  /* 다원 회원이 등록한 차는 다원 이름을 그대로 표시합니다(CHOI 지시).
+     maker 필드(문자열 또는 {name, url})가 있을 때만 나오고,
+     url(판매 링크 또는 다원 홈페이지)이 있으면 이름을 누르면 바로 이동합니다. */
   function makerProvidedHtml(item) {
     var maker = item && item.maker;
     var name = typeof maker === "string" ? maker : maker && maker.name ? String(maker.name) : "";
     if (!name.trim()) return "";
-    return '<p class="tea-maker">' + esc(t("detail.makerProvided", { name: name.trim() })) + "</p>";
+    var label = esc(t("detail.makerProvided", { name: name.trim() }));
+    var url = maker && maker.url ? String(maker.url).trim() : "";
+    if (/^https?:\/\//i.test(url)) {
+      return '<p class="tea-maker"><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + label + "</a></p>";
+    }
+    return '<p class="tea-maker">' + label + "</p>";
   }
 
   function cardHtml(item) {
