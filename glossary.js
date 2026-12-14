@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 163개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 175개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -6163,6 +6163,210 @@ window.TEAFaiGlossary = {
    "zh-TW": "地理標誌"
   },
   "script": "地理標誌"
- }
+ },
+  {
+   "cat": "etc",
+   "def": {
+    "en": "A yellow-red pigment formed when catechins combine during black-tea oxidation. It contributes to the brightness of the liquor and a brisk astringency, so it serves as a compositional basis for judging a black tea's liveliness.",
+    "ko": "홍차 산화 과정에서 카테킨이 결합해 생기는 황적색 색소입니다. 수색의 밝기와 산뜻한 떫음에 관여하므로, 홍차의 활기를 판단하는 성분 근거로 쓰입니다.",
+    "zh-CN": "红茶氧化过程中儿茶素结合生成的黄红色素。它关系到汤色的明亮与爽利的涩感，是判断红茶活力的成分依据。",
+    "zh-TW": "紅茶氧化過程中兒茶素結合生成的黃紅色素。它關係到湯色的明亮與爽利的澀感，是判斷紅茶活力的成分依據。"
+   },
+   "id": "theaflavin",
+   "name": {
+    "en": "Theaflavin",
+    "ko": "테아플라빈",
+    "zh-CN": "茶黄素",
+    "zh-TW": "茶黃素"
+   },
+   "script": "茶黃素"
+  },
+  {
+   "cat": "etc",
+   "def": {
+    "en": "A family of reddish-brown pigments formed as black-tea oxidation proceeds further. They contribute to the depth of the liquor and its weight in the mouth, and their balance with theaflavins shapes the impression of a black tea.",
+    "ko": "홍차 산화가 더 진행되며 생기는 붉은 갈색 색소 무리입니다. 수색의 깊이와 입안의 무게감에 관여하며, 테아플라빈과의 균형이 홍차 인상을 좌우합니다.",
+    "zh-CN": "红茶氧化进一步进行时生成的红褐色素群。它关系到汤色的深度与口腔中的厚重感，与茶黄素的平衡左右红茶的印象。",
+    "zh-TW": "紅茶氧化進一步進行時生成的紅褐色素群。它關係到湯色的深度與口腔中的厚重感，與茶黃素的平衡左右紅茶的印象。"
+   },
+   "id": "thearubigin",
+   "name": {
+    "en": "Thearubigin",
+    "ko": "테아루비긴",
+    "zh-CN": "茶红素",
+    "zh-TW": "茶紅素"
+   },
+   "script": "茶紅素"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "The extent to which compounds in the leaf have been oxidised by enzyme action. It is the axis separating fragrant from roasted oolongs, and is distinguished from the degree of fermentation, in which microorganisms take part.",
+    "ko": "찻잎 속 성분이 효소 작용으로 얼마나 산화됐는지를 가리키는 정도입니다. 우롱차의 청향과 농향을 가르는 축이며, 미생물이 관여하는 발효도와는 구분해 씁니다.",
+    "zh-CN": "指茶叶成分在酶作用下氧化到何种程度。它是区分乌龙茶清香与浓香的轴线，并与微生物参与的发酵程度相区别。",
+    "zh-TW": "指茶葉成分在酵素作用下氧化到何種程度。它是區分烏龍茶清香與濃香的軸線，並與微生物參與的發酵程度相區別。"
+   },
+   "id": "oxidation-degree",
+   "name": {
+    "en": "Degree of oxidation",
+    "ko": "산화도",
+    "zh-CN": "氧化程度",
+    "zh-TW": "氧化程度"
+   },
+   "script": "氧化程度"
+  },
+  {
+   "cat": "taste",
+   "def": {
+    "en": "The tactile impression of tea in the mouth, such as its thickness, smoothness and the way astringency tightens. It is used to describe body and astringency together, apart from kinds of taste.",
+    "ko": "차탕이 입안에서 느껴지는 두께와 매끄러움, 떫음이 조여 오는 방식 같은 촉각의 인상입니다. 맛의 종류와 별개로 바디와 수렴성을 함께 설명할 때 씁니다.",
+    "zh-CN": "茶汤在口腔中的触觉印象，如厚度、顺滑程度以及涩感收紧的方式。它用于在味道种类之外，一并说明茶体与收敛性。",
+    "zh-TW": "茶湯在口腔中的觸覺印象，如厚度、順滑程度以及澀感收緊的方式。它用於在味道種類之外，一併說明茶體與收斂性。"
+   },
+   "id": "mouthfeel",
+   "name": {
+    "en": "Mouthfeel",
+    "ko": "질감",
+    "zh-CN": "口感",
+    "zh-TW": "口感"
+   },
+   "script": "口感"
+  },
+  {
+   "cat": "taste",
+   "def": {
+    "en": "A tea-tasting term for the colour of the brewed liquor, the same in meaning as liquor colour in Chinese tasting. Its clarity, brightness and degree of cloudiness are read together to judge processing and storage.",
+    "ko": "우려낸 차탕의 빛깔을 가리키는 심평 용어로, 수색과 같은 뜻입니다. 맑기와 밝기, 탁함의 정도를 함께 보아 제다와 보관 상태를 판단합니다.",
+    "zh-CN": "审评术语，指冲泡后茶汤的颜色，与水色同义。通过观察清澈度、明亮度与浑浊程度，判断制作与贮藏状态。",
+    "zh-TW": "審評術語，指沖泡後茶湯的顏色，與水色同義。透過觀察清澈度、明亮度與渾濁程度，判斷製作與貯藏狀態。"
+   },
+   "id": "liquor-colour",
+   "name": {
+    "en": "Liquor colour",
+    "ko": "탕색",
+    "zh-CN": "汤色",
+    "zh-TW": "湯色"
+   },
+   "script": "湯色"
+  },
+  {
+   "cat": "taste",
+   "def": {
+    "en": "The sensation of the mouth and throat feeling clear and refreshed after drinking tea. It differs from qingxiang, which names a kind of aroma, and is used with returning sweetness to describe the finish.",
+    "ko": "차를 마신 뒤 입안과 목이 맑고 시원하게 정리되는 감각입니다. 향의 종류를 가리키는 청향과는 다르며, 회감과 함께 뒷맛을 설명할 때 씁니다.",
+    "zh-CN": "饮茶后口腔与喉咙感到清爽洁净的感觉。它与指香气种类的清香不同，常与回甘一并用于说明尾韵。",
+    "zh-TW": "飲茶後口腔與喉嚨感到清爽潔淨的感覺。它與指香氣種類的清香不同，常與回甘一併用於說明尾韻。"
+   },
+   "id": "cooling-sensation",
+   "name": {
+    "en": "Cooling sensation",
+    "ko": "청량감",
+    "zh-CN": "清凉感",
+    "zh-TW": "清涼感"
+   },
+   "script": "清涼感"
+  },
+  {
+   "cat": "taste",
+   "def": {
+    "en": "A coarse aroma resembling unripe green leaves, prominent when fixation or oxidation is insufficient. It is distinguished from a fresh grassy aroma and serves as a signal of a processing defect.",
+    "ko": "덜 익은 풀잎을 닮은 거친 향으로, 살청이나 산화가 부족할 때 두드러집니다. 신선한 풀향과는 구분되며, 제다 결함을 판단하는 신호로 쓰입니다.",
+    "zh-CN": "类似未熟青叶的粗糙气味，在杀青或氧化不足时尤为明显。它与清新的青草香相区别，是判断制作缺陷的信号。",
+    "zh-TW": "類似未熟青葉的粗糙氣味，在殺青或氧化不足時尤為明顯。它與清新的青草香相區別，是判斷製作缺陷的信號。"
+   },
+   "id": "green-note",
+   "name": {
+    "en": "Green note",
+    "ko": "풋내",
+    "zh-CN": "青气",
+    "zh-TW": "青氣"
+   },
+   "script": "青氣"
+  },
+  {
+   "cat": "make",
+   "def": {
+    "en": "The work of picking out stems, yellow leaves and broken leaf and dividing the tea by size and shape. It is a precondition of grading, and the uniformity of the leaf also affects the brewed result.",
+    "ko": "줄기와 황편, 부서진 잎 등을 골라내고 크기와 모양을 나누는 작업입니다. 등급 분류의 전제가 되며, 잎의 균일함이 우리기 결과에도 영향을 줍니다.",
+    "zh-CN": "挑出茶梗、黄片与碎叶，并按大小和形状分开的工序。它是分级的前提，叶片的均匀程度也会影响冲泡结果。",
+    "zh-TW": "挑出茶梗、黃片與碎葉，並按大小和形狀分開的工序。它是分級的前提，葉片的均勻程度也會影響沖泡結果。"
+   },
+   "id": "sorting",
+   "name": {
+    "en": "Sorting",
+    "ko": "선별",
+    "zh-CN": "拣选",
+    "zh-TW": "揀選"
+   },
+   "script": "揀剔"
+  },
+  {
+   "cat": "leaf",
+   "def": {
+    "en": "A kind of tea plant whose traits are maintained through cultivation and selection. Cultivars divide into seed-propagated populations and vegetatively propagated clones, and are distinguished from place names and product names.",
+    "ko": "재배와 선발을 거쳐 성질이 이어지는 차나무의 종류입니다. 씨앗으로 번식하는 군체종과 삽목으로 번식하는 영양계 품종으로 나뉘며, 산지명이나 상품명과는 구분해 씁니다.",
+    "zh-CN": "经栽培与选育、性状得以延续的茶树种类。分为种子繁殖的群体种与扦插繁殖的无性系品种，并与产地名、商品名相区别。",
+    "zh-TW": "經栽培與選育、性狀得以延續的茶樹種類。分為種子繁殖的群體種與扦插繁殖的無性系品種，並與產地名、商品名相區別。"
+   },
+   "id": "cultivar",
+   "name": {
+    "en": "Cultivar",
+    "ko": "품종",
+    "zh-CN": "品种",
+    "zh-TW": "品種"
+   },
+   "script": "品種"
+  },
+  {
+   "cat": "leaf",
+   "def": {
+    "en": "In Indian and Sri Lankan black tea, a division by the season in which new shoots emerge and are plucked. It is used to explain how aroma and body change by season, as in first flush and second flush.",
+    "ko": "인도·스리랑카 홍차에서 새싹이 돋아 채취하는 시기 구분을 가리킵니다. 퍼스트 플러시와 세컨드 플러시처럼 계절에 따라 향과 몸체가 달라지는 것을 설명할 때 씁니다.",
+    "zh-CN": "在印度、斯里兰卡红茶中，指新芽萌发并采摘的季节划分。用于说明头春、夏摘等不同季节香气与茶体的变化。",
+    "zh-TW": "在印度、斯里蘭卡紅茶中，指新芽萌發並採摘的季節劃分。用於說明頭春、夏摘等不同季節香氣與茶體的變化。"
+   },
+   "id": "flush",
+   "name": {
+    "en": "Flush",
+    "ko": "플러시",
+    "zh-CN": "采摘季",
+    "zh-TW": "採摘季"
+   },
+   "script": "flush"
+  },
+  {
+   "cat": "leaf",
+   "def": {
+    "en": "A grading term in Indian and Sri Lankan black tea denoting whole-leaf tea. The name has nothing to do with the orange fruit, and the grade classifies leaf size and shape rather than superiority of taste.",
+    "ko": "인도·스리랑카식 홍차 선별 등급으로, 온잎 형태의 잎을 가리킵니다. 오렌지 과일과는 무관한 이름이며, 맛의 우열이 아니라 잎의 크기와 형태 분류입니다.",
+    "zh-CN": "印度、斯里兰卡红茶的分级术语，指整叶形态的茶叶。该名称与橙子无关，等级划分的是叶片大小与形态，而非滋味优劣。",
+    "zh-TW": "印度、斯里蘭卡紅茶的分級術語，指整葉形態的茶葉。該名稱與橙子無關，等級劃分的是葉片大小與形態，而非滋味優劣。"
+   },
+   "id": "orange-pekoe",
+   "name": {
+    "en": "Orange Pekoe",
+    "ko": "오렌지페코",
+    "zh-CN": "橙白毫",
+    "zh-TW": "橙白毫"
+   },
+   "script": "Orange Pekoe"
+  },
+  {
+   "cat": "etc",
+   "def": {
+    "en": "A citrus grown mainly on the coast of Calabria, Italy; the oil cold-pressed from its peel is the core of Earl Grey flavouring. The flesh is sour and bitter, so it is used as a flavouring material rather than eaten fresh.",
+    "ko": "이탈리아 칼라브리아 해안에서 주로 재배되는 감귤로, 껍질을 냉압착해 얻은 오일이 얼 그레이 가향의 핵심입니다. 과육은 시고 써서 생식보다 향료 원료로 쓰입니다.",
+    "zh-CN": "主要产于意大利卡拉布里亚沿岸的柑橘，果皮冷压取得的精油是伯爵茶调香的核心。果肉酸苦，多用作香料原料而非鲜食。",
+    "zh-TW": "主要產於意大利卡拉布里亞沿岸的柑橘，果皮冷壓取得的精油是伯爵茶調香的核心。果肉酸苦，多用作香料原料而非鮮食。"
+   },
+   "id": "bergamot",
+   "name": {
+    "en": "Bergamot",
+    "ko": "베르가못",
+    "zh-CN": "佛手柑",
+    "zh-TW": "佛手柑"
+   },
+   "script": "Citrus bergamia"
+  }
  ]
 };
