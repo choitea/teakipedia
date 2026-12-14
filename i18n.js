@@ -22105,7 +22105,15 @@ window.TEAFaiI18N = (function () {
   };
   var YUE47 = {"marks.empty": "仲未有茶標記做{mark}。喺茶嘅詳情頁撳{mark}掣試下。"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74];
+  /* ── 2026-12-14 V75: 다원 제품 DB+스토어 동시 등록 기본 (CHOI 결정) ── */
+  var V75 = {
+    "ko": {"upload.prodLead": "제품은 잎차 데이터베이스와 스토어에 함께 등록됩니다(다원 회원). 검수 후 반영되며, DB 항목에는 등록한 다원 이름이 표시됩니다.", "upload.makerName": "다원 이름(업체명)", "upload.storeUrl": "판매 링크(스토어 연결)", "upload.storeUrlHint": "자사몰·스마트스토어 등 실제 판매 페이지 주소", "upload.prodPrice": "판매 가격(원)", "detail.makerProvided": "{name} 다원 제공"},
+    "en": {"upload.prodLead": "Your product is listed in both the leaf-tea database and the store (Tea Garden tier). It appears after review, and the database entry shows your tea garden's name.", "upload.makerName": "Tea garden name", "upload.storeUrl": "Sales link (store)", "upload.storeUrlHint": "Your shop or marketplace product page", "upload.prodPrice": "Price (KRW)", "detail.makerProvided": "Provided by {name}"},
+    "zh-CN": {"upload.prodLead": "产品将同时登记到茶叶数据库与商店（茶园会员）。审核后上线，数据库条目会显示登记的茶园名称。", "upload.makerName": "茶园名称", "upload.storeUrl": "销售链接（商店）", "upload.storeUrlHint": "自营店或电商平台的产品页地址", "upload.prodPrice": "售价（韩元）", "detail.makerProvided": "由{name}茶园提供"},
+    "zh-TW": {"upload.prodLead": "產品將同時登記到茶葉資料庫與商店（茶園會員）。審核後上線，資料庫條目會顯示登記的茶園名稱。", "upload.makerName": "茶園名稱", "upload.storeUrl": "銷售連結（商店）", "upload.storeUrlHint": "自營店或電商平台的產品頁地址", "upload.prodPrice": "售價（韓元）", "detail.makerProvided": "由{name}茶園提供"}
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75];
 
 
   /* ============================================================

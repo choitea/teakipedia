@@ -372,7 +372,9 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 제조사 회원: 자사 제품(찻잎·티백·다구) 등록 ---------- */
   function submitMakerProduct(entry) {
     var e = entry || {};
-    var lines = ["[제조사 제품] " + (e.kind || "leaf")];
+    var lines = ["[다원 제품 · 검수 대기] " + (e.kind || "leaf"), "[등록 대상] 잎차 데이터베이스+스토어 동시 등록"];
+    if (e.maker) lines.push("[다원] " + e.maker);
+    if (e.storeUrl) lines.push("판매 링크: " + e.storeUrl);
     if (e.price) lines.push("가격: " + e.price + "원");
     if (e.weight) lines.push("용량: " + e.weight);
     if (e.origin) lines.push("산지: " + e.origin);
@@ -401,7 +403,7 @@ window.TeaFaiSupabase = (function () {
       rating: null,
       teabag_id: null,
       tea_name: String(e.name || "").slice(0, 120),
-      nickname: String(e.owner || "제조사 등록").slice(0, 20),
+      nickname: String(e.maker || e.owner || "다원 등록").slice(0, 20),
       body: lines.join("\n").slice(0, 6000),
       lang: e.lang === "yue" ? "zh-TW" : e.lang || "ko",
       status: "published"

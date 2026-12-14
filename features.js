@@ -643,8 +643,11 @@
         match: allText(it.title) + " " + allText(it.name) + " " + allText(it.badge),
         sub: "",
         price: it.price_krw || null,
-        url: cok ? String(it.url) : googleShopUrl(enTitle(it.title)),
-        google: !cok,
+        /* 다원 회원 상품은 쿠팡이 아니라 회원이 올린 판매 링크로 바로 나갑니다 */
+        url: it.vendor === "maker" || cok ? String(it.url) : googleShopUrl(enTitle(it.title)),
+        google: it.vendor !== "maker" && !cok,
+        maker: it.maker || null,
+        teaIds: it.tea_ids || (it.tea_id ? [it.tea_id] : []),
         thumb: it.thumb || null
       });
     });
@@ -2088,6 +2091,9 @@
           esc(t("upload.prodLead")) +
           "</p>" +
           '<form class="form-card biz-form" id="bizForm" autocomplete="off">' +
+          '<div class="field"><label for="bizMaker">' +
+          esc(t("upload.makerName")) +
+          '</label><input id="bizMaker" type="text" maxlength="60" required /></div>' +
           '<div class="field"><label for="bizName">' +
           esc(t("upload.prodName")) +
           '</label><input id="bizName" type="text" maxlength="80" required /></div>' +
@@ -2192,6 +2198,17 @@
           esc(t("upload.prodOrigin")) +
           '</label><input id="bizOrigin" type="text" maxlength="80" /></div>' +
           "</div>" +
+          '<div class="form-grid">' +
+          '<div class="field"><label for="bizPrice">' +
+          esc(t("upload.prodPrice")) +
+          '</label><input id="bizPrice" type="text" inputmode="numeric" maxlength="20" placeholder="30000" /></div>' +
+          '<div class="field"><label for="bizStoreUrl">' +
+          esc(t("upload.storeUrl")) +
+          '</label><input id="bizStoreUrl" type="url" maxlength="300" placeholder="https://" /></div>' +
+          "</div>" +
+          '<p class="member-note" style="margin-top:-6px">' +
+          esc(t("upload.storeUrlHint")) +
+          "</p>" +
           '<div class="field"><label for="bizNote">' +
           esc(t("upload.prodNote")) +
           '</label><textarea id="bizNote" maxlength="300"></textarea></div>' +
@@ -2401,6 +2418,12 @@
       toast(t("member.gateProduct"));
       return;
     }
+    var makerEl = $("#bizMaker");
+    var maker = makerEl ? makerEl.value.trim() : "";
+    if (!maker) {
+      if (makerEl) makerEl.focus();
+      return;
+    }
     var nameEl = $("#bizName");
     var name = nameEl ? nameEl.value.trim() : "";
     if (!name) {
@@ -2410,6 +2433,10 @@
     var kind = $("#bizKind") ? $("#bizKind").value : "leaf";
     var entry = {
       id: "pz" + Date.now().toString(36),
+      maker: maker.slice(0, 60),
+      target: "db+store",
+      price: $("#bizPrice") ? $("#bizPrice").value.trim().slice(0, 20) : "",
+      storeUrl: $("#bizStoreUrl") ? $("#bizStoreUrl").value.trim().slice(0, 300) : "",
       name: name.slice(0, 80),
       kind: kind,
       weight: $("#bizWeight") ? $("#bizWeight").value.trim().slice(0, 30) : "",

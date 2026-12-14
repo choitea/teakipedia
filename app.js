@@ -3718,6 +3718,16 @@
     return details.filter(function (d) { return !!d[1]; });
   }
 
+  /* 다원 회원이 등록한 차는 어느 다원이 올렸는지 표시합니다.
+     차 데이터의 maker 필드(문자열 또는 {name})가 있을 때만 나오고,
+     기존 차처럼 값이 없으면 아무것도 표시하지 않습니다. */
+  function makerProvidedHtml(item) {
+    var maker = item && item.maker;
+    var name = typeof maker === "string" ? maker : maker && maker.name ? String(maker.name) : "";
+    if (!name.trim()) return "";
+    return '<p class="tea-maker">' + esc(t("detail.makerProvided", { name: name.trim() })) + "</p>";
+  }
+
   function cardHtml(item) {
     var open = guideState.open === item.id;
     var isGroup = item.kind === "group";
@@ -3824,6 +3834,7 @@
       "</button>" +
       '<div class="tea-more"><div><div class="tea-more-inner">' +
       (isGroup ? "" : teaPhotoHtml(item)) +
+      (isGroup ? "" : makerProvidedHtml(item)) +
       (isGroup ? "" : marksHtml(item)) +
       detailHtml +
       (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
@@ -7227,7 +7238,10 @@
         return true;
       })
       .sort(function (a, b) {
-        return (b.priority || 0) - (a.priority || 0);
+        /* 다원 회원 상품(회원 판매 링크)을 제휴 상품보다 먼저 보여 줍니다 */
+        var am = a.vendor === "maker" ? 10000 : 0;
+        var bm = b.vendor === "maker" ? 10000 : 0;
+        return bm + (b.priority || 0) - (am + (a.priority || 0));
       })
       .forEach(function (it) {
         if (it.kind === "leaf" && !leaf) leaf = affItem(it);
