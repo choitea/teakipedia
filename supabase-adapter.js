@@ -413,7 +413,7 @@ window.TeaFaiSupabase = (function () {
     return request("POST", cfg().tables.posts, row, null, "return=minimal");
   }
 
-  /* 방문 카운터 — 세션당 1회만 기록합니다 (언어와 접속 국가 코드만, IP 자체는 저장하지 않음) */
+  /* 방문 카운터 — 사이트에 들어올 때마다 기록합니다 (언어와 접속 국가 코드만, IP 자체는 저장하지 않음) */
   function lookupCountry() {
     var ctrl = "AbortController" in window ? new AbortController() : null;
     var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 2500) : null;
@@ -433,19 +433,26 @@ window.TeaFaiSupabase = (function () {
             var c = String(t || "").trim().toUpperCase();
             return /^[A-Z]{2}$/.test(c) ? c : null;
           })
-          .catch(function () { return null; });
+          .catch(function () {
+            return fetch("https://ipwho.is/", { cache: "no-store" })
+              .then(function (r) { return r.json(); })
+              .then(function (j) {
+                var c = j && j.country_code ? String(j.country_code).toUpperCase() : "";
+                return /^[A-Z]{2}$/.test(c) ? c : null;
+              })
+              .catch(function () { return null; });
+          });
       });
   }
   /* 검증용 접속(?notrack=1)은 방문 통계에서 제외합니다 — 2026-12-04 CHOI 지시 */
   function trackOptOut() {
     try {
-      if (/[?&]notrack(=|&|$)/.test(window.location.search)) {
-        window.localStorage.setItem("teafai.notrack", "1");
-        return true;
-      }
-      return window.localStorage.getItem("teafai.notrack") === "1";
+      /* ?notrack=1 접속만 제외합니다. 예전에 저장된 영구 제외 표시는 지워서
+         평소 접속은 방문으로 기록되게 합니다(2026-12-15 CHOI 지적). */
+      window.localStorage.removeItem("teafai.notrack");
+      return /[?&]notrack(=|&|$)/.test(window.location.search);
     } catch (e) {
-      return false;
+      return /[?&]notrack(=|&|$)/.test(window.location.search);
     }
   }
 
@@ -591,15 +598,11 @@ window.TeaFaiSupabase = (function () {
     /* 자동화 브라우저(점검 도구 등) 접속은 방문 통계에서 제외합니다 — 2026-12-09 CHOI 지시 */
     try { if (navigator.webdriver) return Promise.resolve({ ok: true, skipped: "automation" }); } catch (e) {}
     if (!isConfigured()) return Promise.resolve({ ok: false, mode: "local" });
-    try {
-      if (window.sessionStorage.getItem("teafai.visit.v1")) return Promise.resolve({ ok: true, skipped: true });
-      window.sessionStorage.setItem("teafai.visit.v1", "1");
-    } catch (e) {}
     var lang = null;
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
     return lookupCountry().then(function (country) {
-      if (!country) return { ok: true, skipped: "nocountry" };
+      if (!country) country = "XX";
       /* 유입 경로는 도메인만 익명으로 기록합니다(2026-12-14 CHOI 지시).
          직접 접속·앱 실행·같은 사이트 안에서 온 경우는 direct. */
       var row = { lang: lang, country: country, referrer: utmTag() || referrerHost() };
@@ -637,8 +640,8 @@ window.TeaFaiSupabase = (function () {
   var FLAG_FILE = {
     KR: "ko", CN: "zh-CN", TW: "zh-TW", JP: "ja", DE: "de", FR: "fr", IT: "it",
     ES: "es", RU: "ru", NL: "nl", PL: "pl", DK: "da", SE: "sv", FI: "fi",
-    TR: "tur", IR: "fa", IL: "he", TH: "th", VN: "vi", ID: "ind", MY: "ms",
-    MM: "my", KH: "km", MN: "mn", NP: "ne", LK: "si", IN: "hi", PH: "tl", HK: "yue"
+    TR: "tur", TH: "th", VN: "vi", ID: "ind", MY: "ms",
+    MM: "my", KH: "km", MN: "mn", NP: "ne", LK: "si", IN: "hi", HK: "yue"
   };
   function fh3(a, b, c) { return '<rect width="30" height="6.7" fill="' + a + '"/><rect y="6.7" width="30" height="6.7" fill="' + b + '"/><rect y="13.3" width="30" height="6.7" fill="' + c + '"/>'; }
   function fv3(a, b, c) { return '<rect width="10" height="20" fill="' + a + '"/><rect x="10" width="10" height="20" fill="' + b + '"/><rect x="20" width="10" height="20" fill="' + c + '"/>'; }
@@ -745,13 +748,18 @@ window.TeaFaiSupabase = (function () {
     SM: fh2("#fff", "#5EB6E4") + '<circle cx="15" cy="10" r="2.6" fill="#D4A017"/>',
     VA: '<rect width="15" height="20" fill="#fff"/><rect x="15" width="15" height="20" fill="#FFE000"/>',
     GL: fh2("#fff", "#D00C33") + '<path d="M4 10a4.5 4.5 0 0 1 9 0z" fill="#D00C33"/><path d="M4 10a4.5 4.5 0 0 0 9 0z" fill="#fff"/>',
-    LK: '<rect width="30" height="20" fill="#8D153A"/><rect width="5" height="20" fill="#00534E"/><rect x="5" width="5" height="20" fill="#EB7400"/><rect x="10" width="1.6" height="20" fill="#FFBE29"/><circle cx="20.5" cy="10" r="3.6" fill="#FFBE29"/>'
+    LK: '<rect width="30" height="20" fill="#8D153A"/><rect width="5" height="20" fill="#00534E"/><rect x="5" width="5" height="20" fill="#EB7400"/><rect x="10" width="1.6" height="20" fill="#FFBE29"/><circle cx="20.5" cy="10" r="3.6" fill="#FFBE29"/>',
+    PH: '<rect width="30" height="10" fill="#0038A8"/><rect y="10" width="30" height="10" fill="#CE1126"/><path d="M0 0l13 10L0 20z" fill="#fff"/><circle cx="4.5" cy="10" r="2" fill="#FCD116"/>',
+    IR: fh3("#239F40", "#fff", "#DA0000") + '<circle cx="15" cy="10" r="2.2" fill="#DA0000"/>',
+    IL: '<rect width="30" height="20" fill="#fff"/><rect y="3" width="30" height="3" fill="#0038B8"/><rect y="14" width="30" height="3" fill="#0038B8"/><path d="M15 7l2.6 4.5H12.4zM15 13l-2.6-4.5h5.2z" fill="none" stroke="#0038B8" stroke-width="0.9"/>'
   };
+  var FLAG_FALLBACK = '<svg class="visit-flag-img" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#8a8f98"/><path d="M7 3v14" stroke="#5c6068" stroke-width="2"/><path d="M7 3.5h13l-3 3.5 3 3.5H7z" fill="#c9ccd1"/></svg>';
+  window.__teafaiFlagFallback = FLAG_FALLBACK;
   function flagIcon(code) {
-    if (!/^[A-Z]{2}$/.test(code || "")) return "";
-    if (FLAG_FILE[code]) return '<img class="visit-flag-img" src="icons/flags/' + FLAG_FILE[code] + '.svg" alt="" aria-hidden="true">';
+    if (!/^[A-Z]{2}$/.test(code || "")) return FLAG_FALLBACK;
+    if (FLAG_FILE[code]) return '<img class="visit-flag-img" src="icons/flags/' + FLAG_FILE[code] + '.svg" alt="" aria-hidden="true" onerror="this.outerHTML=window.__teafaiFlagFallback">';
     if (FLAG_INLINE[code]) return '<svg class="visit-flag-img" viewBox="0 0 30 20" aria-hidden="true">' + FLAG_INLINE[code] + "</svg>";
-    return '<svg class="visit-flag-img" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#8a8f98"/><path d="M7 3v14" stroke="#5c6068" stroke-width="2"/><path d="M7 3.5h13l-3 3.5 3 3.5H7z" fill="#c9ccd1"/></svg>';
+    return FLAG_FALLBACK;
   }
   function countrySuffix(list) {
     var rows = (list || []).slice();
