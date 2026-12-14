@@ -2654,13 +2654,32 @@
     return total ? hit / total : 0;
   }
 
+  /* 문장 단위로 나눕니다. "No. 1" 같은 약어 뒤 마침표는 문장 끝으로 보지 않습니다. */
+  function splitSentences(s) {
+    var prot = (s || "").replace(/\b(No|St|Dr|Mr|Mrs|Ms|vs|approx)\.\s/g, "$1\u0001 ");
+    return prot.split(/(?<=[.!?。])\s+/).map(function (x) {
+      return x.replace(/\u0001/g, ".").trim();
+    }).filter(Boolean);
+  }
+
   /* 기존 짧은 필드를 읽을거리 본문에 합칩니다. 내용이 이미 본문에 녹아 있으면
-     (겹침이 크면) 버리고, 새로운 정보면 앞(prepend)이나 뒤에 한 문장으로 붙입니다. */
+     (겹침이 크면) 버리고, 새로운 정보면 앞(prepend)이나 뒤에 한 문장으로 붙입니다.
+     본문 전체 겹침이 낮아도 개별 문장이 앞 문장과 거의 같으면 그 문장만 버립니다.
+     (예: 동방미인 영국 여왕 이야기가 역사·이름 유래·이야기에 겹쳐 나오던 현상) */
   function mergeInto(body, extra, prepend) {
     if (!extra) return body || "";
     if (!body) return extra;
     if (textOverlap(extra, body) >= 0.35) return body;
-    var e = /[.!?。]$/.test(extra.trim()) ? extra.trim() : extra.trim() + ".";
+    var bodySents = splitSentences(body);
+    var kept = splitSentences(extra).filter(function (s) {
+      if (s.length < 15) return true;
+      return !bodySents.some(function (b) {
+        return Math.min(textOverlap(s, b), textOverlap(b, s)) >= 0.5;
+      });
+    });
+    if (!kept.length) return body;
+    var e = kept.join(" ");
+    e = /[.!?。]$/.test(e) ? e : e + ".";
     if (prepend) return e + " " + body;
     var b = /[.!?。」)]$/.test(body.trim()) ? body.trim() : body.trim() + ".";
     return b + " " + e;
