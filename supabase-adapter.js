@@ -175,7 +175,7 @@ window.TeaFaiSupabase = (function () {
   function fetchPosts(limit) {
     var q =
       "?select=client_id,post_type,rating,tea_id,teabag_id,tea_name,nickname,body,image_path,likes,helpful,created_at" +
-      "&status=eq.published&order=created_at.desc&limit=" +
+      "&status=eq.published&nickname=neq.__api_usage__&order=created_at.desc&limit=" +
       (limit || 100);
     return request("GET", cfg().tables.posts, null, q);
   }

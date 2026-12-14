@@ -1034,6 +1034,78 @@
     u.count += 1;
     storeSet(CAM_USAGE_KEY, u);
   }
+  /* 관리자 전용 API 사용량 실시간 동기화 (2026-12-14 CHOI 지시).
+     Vision 호출 성공(사진 1장=3유닛)마다 서버 community_posts에 사용 기록
+     행을 하나 남기고, 관리자 화면이 이번 달 기록 수를 조회해 표시합니다.
+     기록 행은 커뮤니티 목록에서 제외됩니다(fetchPosts 필터). 월이 바뀌면
+     조회 범위가 새 달로 넘어가 자동으로 0부터 셉니다.
+     API_BASELINE: 기록 시작 전 이미 쓴 유닛 수(콘솔 확인값으로 조정 가능). */
+  var API_FREE_UNITS = 1000;
+  var API_UNITS_PER_PHOTO = 3;
+  var API_BASELINE = { month: "2026-12", units: 0 };
+  var API_USAGE_NICK = "__api_usage__";
+  function apiUsageRecord() {
+    var cfg = window.SUPABASE_CONFIG;
+    if (!cfg || !cfg.url || !cfg.anonKey) return;
+    try {
+      fetch(String(cfg.url).replace(/\/+$/, "") + "/rest/v1/community_posts", {
+        method: "POST",
+        headers: {
+          apikey: cfg.anonKey,
+          Authorization: "Bearer " + cfg.anonKey,
+          "Content-Type": "application/json",
+          Prefer: "return=minimal"
+        },
+        body: JSON.stringify({
+          client_id: "apiusage-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+          post_type: "question",
+          nickname: API_USAGE_NICK,
+          body: "[api-usage] vision " + API_UNITS_PER_PHOTO + " units",
+          lang: "ko",
+          status: "published"
+        })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  function apiUsageFetch() {
+    var cfg = window.SUPABASE_CONFIG;
+    if (!cfg || !cfg.url || !cfg.anonKey) return Promise.resolve(null);
+    var now = new Date();
+    var month = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0");
+    var since = new Date(now.getFullYear(), now.getMonth(), 1).toISOString();
+    var url = String(cfg.url).replace(/\/+$/, "") +
+      "/rest/v1/community_posts?select=client_id&nickname=eq." + API_USAGE_NICK +
+      "&created_at=gte." + encodeURIComponent(since) + "&limit=1";
+    return fetch(url, {
+      headers: {
+        apikey: cfg.anonKey,
+        Authorization: "Bearer " + cfg.anonKey,
+        Prefer: "count=exact"
+      }
+    }).then(function (res) {
+      if (!res.ok) return null;
+      var range = res.headers.get("content-range") || "";
+      var total = parseInt(range.split("/")[1], 10);
+      if (isNaN(total)) return null;
+      var used = (API_BASELINE.month === month ? API_BASELINE.units : 0) +
+        total * API_UNITS_PER_PHOTO;
+      return { used: used, remain: Math.max(0, API_FREE_UNITS - used) };
+    }).catch(function () { return null; });
+  }
+  function apiUsageHtml() {
+    if (!isOwnerDevice()) return "";
+    return '<p class="lens-note lens-api-usage">API 무료사용 … / 무료잔여 …</p>';
+  }
+  function refreshApiUsage(mount) {
+    if (!mount || !isOwnerDevice()) return;
+    var el = mount.querySelector(".lens-api-usage");
+    if (!el) return;
+    apiUsageFetch().then(function (u) {
+      if (!u || !el.isConnected) return;
+      el.textContent = "API 무료사용 " + u.used.toLocaleString() +
+        " / 무료잔여 " + u.remain.toLocaleString();
+    });
+  }
   function camNorm(s) {
     return String(s || "").toLowerCase().replace(/[\s\-_·.,/()\[\]'"]/g, "");
   }
@@ -1145,6 +1217,7 @@
         return res.json().then(function (data) {
           if (!data || !data.ok) return { state: "prep" };
           camCountUp();
+          apiUsageRecord();
           var texts = (data.texts || []).concat(data.logos || [], data.labels || []);
           return { state: "ok", texts: data.texts || [], match: camMatch(texts) };
         });
@@ -1379,6 +1452,7 @@
       '<p class="lens-note lens-remaining">' +
       esc(camT("remain", { n: camRemaining() })) +
       "</p>" +
+      apiUsageHtml() +
       (lensState.preview
         ? '<div class="lens-preview"><img src="' +
           esc(lensState.preview) +
@@ -1393,6 +1467,7 @@
       esc(camT("privacy")) +
       "</p>" +
       "</div>";
+    refreshApiUsage(mount);
 
     [".lens-camera-input", ".lens-file-input"].forEach(function (sel) {
       var input = $(sel, mount);

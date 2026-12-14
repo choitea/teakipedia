@@ -8456,7 +8456,7 @@
             localIds[p.id] = true;
           });
           remotePosts = res.data.map(rowToPost).filter(function (p) {
-            return p.id && !localIds[p.id];
+            return p.id && !localIds[p.id] && p.nickname !== "__api_usage__";
           });
           renderPostList();
         }
