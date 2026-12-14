@@ -4900,6 +4900,26 @@ body.modal-open {
 
 .biz-form .form-grid .field {
   margin-bottom: 0;
+  /* 그리드 안 오른쪽 칸에 .field + .field 마진이 붙어 행이 어긋나지 않게 합니다 */
+  margin-top: 0;
+  /* 라벨이 두 줄로 접혀도 입력 칸 아랫줄이 같은 높이에 오게 합니다 */
+  display: flex;
+  flex-direction: column;
+}
+
+.biz-form .form-grid .field > input,
+.biz-form .form-grid .field > select,
+.biz-form .form-grid .field > textarea {
+  margin-top: auto;
+}
+
+/* 등록 폼 입력 칸 높이 통일: select·input·url 칸이 같은 행에서 같은 높이가 됩니다 */
+.biz-form .field input[type="text"],
+.biz-form .field input[type="url"],
+.biz-form .field select {
+  height: 44px;
+  line-height: 1.4;
+  font-family: inherit;
 }
 
 .biz-form .field-hint {
