@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 151개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 163개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -5959,6 +5959,210 @@ window.TEAFaiGlossary = {
     "zh-TW": "獅龍雲虎梅"
    },
    "script": "獅龍雲虎梅"
-  }
+  },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The stimulant alkaloid in tea. It concentrates in buds and young leaves, and shaded or bud-heavy teas tend to brew stronger. Roasting removes some of it, but roasted teas such as hojicha still contain caffeine.",
+   "ko": "차에 들어 있는 각성 성분입니다. 싹과 어린 잎에 많고, 차광 재배한 잎과 싹 위주의 차에서 우린 액의 농도가 높아지는 경향이 있습니다. 덖는 열로 일부가 줄기도 하지만, 호지차처럼 덖은 차에도 카페인은 남아 있습니다.",
+   "zh-CN": "茶中的提神成分，多集中于芽头与嫩叶。遮阴栽培或以芽为主的茶，茶汤中的咖啡因浓度往往较高。焙炒的热量会使其略有减少，但焙茶等炒制茶中仍含有咖啡因。",
+   "zh-TW": "茶中的提神成分，多集中於芽頭與嫩葉。遮蔭栽培或以芽為主的茶，茶湯中的咖啡因濃度往往較高。焙炒的熱量會使其略有減少，但焙茶等炒製茶中仍含有咖啡因。"
+  },
+  "id": "caffeine",
+  "name": {
+   "en": "Caffeine",
+   "ko": "카페인",
+   "zh-CN": "咖啡因",
+   "zh-TW": "咖啡因"
+  },
+  "script": "咖啡因"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The main tea polyphenols behind green tea's astringency and bitterness. Fixation preserves them; oxidation, as in black tea, converts them into theaflavins and softens the bite. Sun-grown leaves tend to carry more.",
+   "ko": "차 폴리페놀의 중심 성분으로, 녹차의 떫음과 쓴맛의 바탕입니다. 살청으로 산화를 멈추면 카테킨이 비교적 온전히 남고, 홍차처럼 산화시키면 테아플라빈 등으로 바뀌어 떫음이 둥글어집니다. 햇볕을 많이 받은 잎에서 늘어나는 경향이 있습니다.",
+   "zh-CN": "茶多酚的主要成分，是绿茶涩味与苦味的来源。杀青可较完整地保留儿茶素；如红茶般氧化后则转化为茶黄素等，涩感趋于圆润。日照充足的叶片中含量往往较高。",
+   "zh-TW": "茶多酚的主要成分，是綠茶澀味與苦味的來源。殺青可較完整地保留兒茶素；如紅茶般氧化後則轉化為茶黃素等，澀感趨於圓潤。日照充足的葉片中含量往往較高。"
+  },
+  "id": "catechin",
+  "name": {
+   "en": "Catechins",
+   "ko": "카테킨",
+   "zh-CN": "儿茶素",
+   "zh-TW": "兒茶素"
+  },
+  "script": "兒茶素"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "An amino acid characteristic of tea, underlying its umami and sweetness. Made in the roots and carried to the shoots, it accumulates when bushes are shaded, which explains the deep umami of gyokuro and matcha.",
+   "ko": "차에 특징적으로 많은 아미노산으로, 감칠맛과 단맛의 바탕입니다. 뿌리에서 만들어져 싹으로 옮겨 가며, 차광 재배를 하면 빛에 의한 분해가 줄어 잎에 더 많이 쌓입니다. 교쿠로차와 말차의 짙은 감칠맛을 설명하는 핵심 성분입니다.",
+   "zh-CN": "茶中特有的氨基酸，是鲜味与甜味的来源。它在根部合成后输送到新梢，遮阴栽培可减少光照分解，使其在叶中积累更多，是玉露与抹茶浓郁鲜味的关键成分。",
+   "zh-TW": "茶中特有的氨基酸，是鮮味與甜味的來源。它在根部合成後輸送到新梢，遮蔭栽培可減少光照分解，使其在葉中積累更多，是玉露與抹茶濃郁鮮味的關鍵成分。"
+  },
+  "id": "theanine",
+  "name": {
+   "en": "Theanine",
+   "ko": "테아닌",
+   "zh-CN": "茶氨酸",
+   "zh-TW": "茶氨酸"
+  },
+  "script": "茶氨酸"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The group of compounds, led by theanine, that give umami and sweetness. Their share is higher in early-spring shoots and shaded leaves, softening catechin astringency; during firing they also react with sugars to form roasted aromas.",
+   "ko": "감칠맛과 단맛을 내는 성분 무리로, 테아닌이 대표적입니다. 이른 봄 어린 싹과 차광 재배한 잎에 비율이 높아, 카테킨의 떫음을 눌러 맛을 둥글게 만듭니다. 덖는 과정에서는 당과 반응해 고소한 향을 만드는 재료도 됩니다.",
+   "zh-CN": "以茶氨酸为代表、带来鲜味与甜味的成分群。早春嫩芽与遮阴叶中比例较高，能压住儿茶素的涩感使滋味圆润；炒制时还会与糖反应，生成焙炒香气。",
+   "zh-TW": "以茶氨酸為代表、帶來鮮味與甜味的成分群。早春嫩芽與遮蔭葉中比例較高，能壓住兒茶素的澀感使滋味圓潤；炒製時還會與糖反應，生成焙炒香氣。"
+  },
+  "id": "amino-acid",
+  "name": {
+   "en": "Amino acids",
+   "ko": "아미노산",
+   "zh-CN": "氨基酸",
+   "zh-TW": "氨基酸"
+  },
+  "script": "氨基酸"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "Stopping the leaf's oxidative enzymes with heat — the purpose of kill-green. Whether steamed or pan-fired, green tea keeps its colour and catechins only once the enzymes are inactive; delay lets the leaf redden and turn harsh.",
+   "ko": "열로 찻잎 속 산화 효소의 작용을 멈추는 일입니다. 살청의 목적이 바로 이것으로, 증기로 찌든 솥에서 덖든 효소가 멈춰야 잎의 녹색과 카테킨이 지켜집니다. 실활이 늦으면 잎이 붉어지고 풋내와 떫음이 거칠어집니다.",
+   "zh-CN": "以热量停止茶叶中氧化酶的作用，即杀青的目的。无论蒸青还是炒青，酶失活后绿茶的色泽与儿茶素才能保住；失活太迟，叶片会发红，青气与涩味也会变粗。",
+   "zh-TW": "以熱量停止茶葉中氧化酵素的作用，即殺青的目的。無論蒸青還是炒青，酵素失活後綠茶的色澤與兒茶素才能保住；失活太遲，葉片會發紅，青氣與澀味也會變粗。"
+  },
+  "id": "enzyme-inactivation",
+  "name": {
+   "en": "Enzyme inactivation",
+   "ko": "효소 실활",
+   "zh-CN": "酶失活",
+   "zh-TW": "酵素失活"
+  },
+  "script": "酵素失活"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The broth-like savouriness from amino acids such as theanine. It stands out in shaded gyokuro and matcha and in early-spring bud teas, and cooler water draws it out ahead of astringency.",
+   "ko": "테아닌 등 아미노산이 내는, 국물처럼 입안을 채우는 맛입니다. 차광 재배한 교쿠로차와 말차, 이른 봄 싹차에서 또렷하며, 물 온도를 낮추면 떫음보다 감칠맛이 먼저 우러납니다.",
+   "zh-CN": "茶氨酸等氨基酸带来的、如汤汁般充盈口腔的滋味。在遮阴栽培的玉露、抹茶与早春芽茶中尤为明显；降低水温时，鲜味会先于涩味溶出。",
+   "zh-TW": "茶氨酸等氨基酸帶來的、如湯汁般充盈口腔的滋味。在遮蔭栽培的玉露、抹茶與早春芽茶中尤為明顯；降低水溫時，鮮味會先於澀味溶出。"
+  },
+  "id": "umami",
+  "name": {
+   "en": "Umami",
+   "ko": "감칠맛",
+   "zh-CN": "鲜味",
+   "zh-TW": "鮮味"
+  },
+  "script": "鮮味"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The puckering sensation from catechins. In balance it gives the cup outline and a clean finish; in excess it feels harsh and drying. Sun-growing, hot water and long steeping strengthen it, while amino-acid-rich teas soften it.",
+   "ko": "카테킨이 입안 점막을 조이는 감각입니다. 적당하면 맛의 윤곽을 세우고 입안을 정리하지만, 과하면 거칠고 마르게 느껴집니다. 햇볕 재배와 높은 물 온도, 긴 우리기에서 강해지고, 아미노산이 많은 차에서는 둥글게 느껴집니다.",
+   "zh-CN": "儿茶素使口腔黏膜收敛的感官。适度时能立起滋味轮廓、收尾干净，过强则粗糙发干。日照栽培、高水温与久泡会使其增强，氨基酸丰富的茶中则显得圆润。",
+   "zh-TW": "兒茶素使口腔黏膜收斂的感官。適度時能立起滋味輪廓、收尾乾淨，過強則粗糙發乾。日照栽培、高水溫與久泡會使其增強，氨基酸豐富的茶中則顯得圓潤。"
+  },
+  "id": "astringency-sensation",
+  "name": {
+   "en": "Astringency",
+   "ko": "떫음",
+   "zh-CN": "涩味",
+   "zh-TW": "澀味"
+  },
+  "script": "澁味"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The aroma and taste that remain after swallowing. Its character differs by tea — returning sweetness, a lingering scent, the rock rhyme of Wuyi teas — and it is a key quality standard. A short, watery finish points to leaf or brewing problems.",
+   "ko": "삼킨 뒤에도 입안에 남아 이어지는 향과 맛입니다. 회감의 단맛, 후운의 향, 암차의 암운처럼 차마다 여운의 성격이 달라 품질 판단의 중요한 기준이 됩니다. 여운이 짧고 물맛이 돌면 재료나 우리기의 문제를 의심합니다.",
+   "zh-CN": "吞咽后仍留在口中的香气与滋味。回甘、后韵、岩茶的岩韵各有性格，是判断品质的重要标准。余韵短而带水味，往往提示原料或冲泡有问题。",
+   "zh-TW": "吞嚥後仍留在口中的香氣與滋味。回甘、後韻、巖茶的巖韻各有性格，是判斷品質的重要標準。餘韻短而帶水味，往往提示原料或沖泡有問題。"
+  },
+  "id": "lingering-finish",
+  "name": {
+   "en": "Lingering finish",
+   "ko": "여운",
+   "zh-CN": "余韵",
+   "zh-TW": "餘韻"
+  },
+  "script": "餘韻"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The weight and texture of the liquor in the mouth. Leaf-heavy and more oxidised teas tend to feel fuller, bud-heavy delicate teas lighter. Body and aroma strength are separate qualities and should be judged together.",
+   "ko": "차탕이 입안에서 느껴지는 무게와 질감입니다. 잎 위주의 차와 산화가 진행된 차는 바디가 두껍고, 싹 위주의 섬세한 차는 가볍게 느껴지는 경향이 있습니다. 바디와 향의 강도는 별개이므로 함께 살펴보셔야 합니다.",
+   "zh-CN": "茶汤在口中的重量与质感。以叶为主、氧化程度较高的茶汤体较厚，以芽为主的细腻茶则较轻。汤体与香气强度是两回事，应一并考察。",
+   "zh-TW": "茶湯在口中的重量與質感。以葉為主、氧化程度較高的茶湯體較厚，以芽為主的細膩茶則較輕。湯體與香氣強度是兩回事，應一併考察。"
+  },
+  "id": "body",
+  "name": {
+   "en": "Body",
+   "ko": "바디",
+   "zh-CN": "汤体",
+   "zh-TW": "湯體"
+  },
+  "script": "湯體"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "The name for Huangshan Maofeng's youngest pre-Qingming buds, likened to a lotus heart. It marks both the special-grade plucking standard and the value placed on the earliest spring picking.",
+   "ko": "황산모봉에서 청명 전에 딴 가장 어린 싹을 연꽃의 심에 빗대어 부르는 말입니다. 작고 귀한 잎이라는 뜻으로, 특급 모봉의 채적 기준과 이른 봄 채취의 가치를 함께 보여 줍니다.",
+   "zh-CN": "黄山毛峰中对清明前最嫩芽头的称呼，取莲心之喻。它既指特级毛峰的采摘标准，也体现早春采摘的价值。",
+   "zh-TW": "黃山毛峰中對清明前最嫩芽頭的稱呼，取蓮心之喻。它既指特級毛峰的採摘標準，也體現早春採摘的價值。"
+  },
+  "id": "lianxin",
+  "name": {
+   "en": "Lianxin (lotus heart)",
+   "ko": "연심",
+   "zh-CN": "莲心",
+   "zh-TW": "蓮心"
+  },
+  "script": "蓮心"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "Japan's standard green-tea cultivar. Even budding, stable yield and a balanced umami-astringency profile made it the reference cultivar for sencha, though reliance on one cultivar raises frost and disease concerns.",
+   "ko": "일본 녹차 재배의 대표 품종입니다. 싹이 고르게 트고 수확량이 안정적이며 감칠맛과 떫음의 균형이 좋아 센차의 기준 품종으로 널리 심어졌습니다. 한 품종에 쏠린 재배는 서리와 병해에 취약하다는 지적도 함께 나옵니다.",
+   "zh-CN": "日本绿茶栽培的代表品种。发芽整齐、产量稳定，鲜味与涩味平衡佳，成为煎茶的基准品种而广植；但单一品种占比过高，抗霜与抗病方面的担忧也随之而来。",
+   "zh-TW": "日本綠茶栽培的代表品種。發芽整齊、產量穩定，鮮味與澀味平衡佳，成為煎茶的基準品種而廣植；但單一品種占比過高，抗霜與抗病方面的擔憂也隨之而來。"
+  },
+  "id": "yabukita",
+  "name": {
+   "en": "Yabukita",
+   "ko": "야부키타",
+   "zh-CN": "薮北",
+   "zh-TW": "藪北"
+  },
+  "script": "藪北"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A protection system reserving a name for products from a defined origin. For teas such as West Lake Longjing, Huangshan Maofeng and Xinyang Maojian, the legal area and plucking and processing standards are fixed, so origin labelling can be checked against them.",
+   "ko": "특정 산지에서 난 제품에만 그 이름을 쓸 수 있게 보호하는 제도입니다. 서호용정·황산모봉·신양모첨처럼 법정 산지와 채적·제다 기준이 표준으로 정해져 있어, 산지 표기를 확인할 때 기준이 됩니다. 이름만 같고 산지가 다르면 같은 차로 보지 않습니다.",
+   "zh-CN": "保护特定产地产品专有名称的制度。如西湖龙井、黄山毛峰、信阳毛尖，法定产区与采摘、制茶标准均有明文规定，可据此核对产地标识。同名而异地者，不视为同一种茶。",
+   "zh-TW": "保護特定產地產品專有名稱的制度。如西湖龍井、黃山毛峰、信陽毛尖，法定產區與採摘、製茶標準均有明文規定，可據此核對產地標識。同名而異地者，不視為同一種茶。"
+  },
+  "id": "geographical-indication",
+  "name": {
+   "en": "Geographical indication",
+   "ko": "지리표지",
+   "zh-CN": "地理标志",
+   "zh-TW": "地理標誌"
+  },
+  "script": "地理標誌"
+ }
  ]
 };
