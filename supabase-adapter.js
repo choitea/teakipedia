@@ -584,13 +584,15 @@ window.TeaFaiSupabase = (function () {
         merged["teakipedia|"].n += expectedTotal - sum;
       }
       order.sort(function (a, b) { return merged[b].n - merged[a].n; });
-      var parts = [];
+      var parts = [], total = 0;
       for (var k = 0; k < order.length; k++) {
         var m = merged[order[k]];
+        total += m.n;
         var sub = m.p.host ? '<span class="ref-lang">' + m.p.host + "</span>" : "";
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
-      var html = label + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
+      /* 방문 줄과 똑같은 양식: "오늘 유입 합계 (아이콘 숫자 · …)" (2026-12-15 CHOI 지시) */
+      var html = label + " " + total.toLocaleString() + (parts.length ? " (" + parts.join(" · ") + ")" : "");
       var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
