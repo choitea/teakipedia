@@ -1042,7 +1042,7 @@
      API_BASELINE: 기록 시작 전 이미 쓴 유닛 수(콘솔 확인값으로 조정 가능). */
   var API_FREE_UNITS = 1000;
   var API_UNITS_PER_PHOTO = 3;
-  var API_BASELINE = { month: "2026-12", units: 0 };
+  var API_BASELINE = { month: "2026-12", units: 36 }; /* 2026-12-14 콘솔 확인: 12월 요청 12건×3유닛 */
   var API_USAGE_NICK = "__api_usage__";
   function apiUsageRecord() {
     var cfg = window.SUPABASE_CONFIG;
