@@ -986,20 +986,20 @@ window.TEAFaiData = (function () {
       rom: "Xihu Longjing",
       x: {
         ko: [
-          "살청(솥에서 덖음) → 유념 → 건조. 덖는 열로 효소를 멈추고 손바닥으로 눌러 납작한 잎을 만듭니다.",
-          "청 건륭제가 서호에서 차를 마시고 호숫가 차나무 열여덟 그루를 ‘어전십팔수(御前十八棵)’로 봉했다는 이야기가 전합니다."
+          "탄방(널어 말리기) → 청과(솥 살청) → 회조(수분 고르기) → 휘과(모양 잡아 덖기) → 선별. 휘과에서는 떨기·얹기·누르기 등 열 가지 손놀림으로 잎을 납작하고 매끈하게 폅니다.",
+          "건륭제가 사자봉 아래 호공묘 앞 차나무 열여덟 그루를 어차로 봉했다는 '어전십팔수' 전승이 전하며, 그 일대는 지금도 보호구역으로 관리됩니다."
         ],
         en: [
-          "Firing in a wok → rolling → drying. The wok's heat stops the enzymes and the palm presses the leaf flat.",
-          "Tradition says the Qianlong Emperor, tasting tea at West Lake, honoured eighteen bushes by the shore as imperial tea trees — a title still kept."
+          "Withering on trays → pan fixation (qingguo) → moisture equalisation → shaping and final firing (huiguo) → sorting. In huiguo, ten named hand movements — shaking, laying, pressing and more — flatten the leaf smooth.",
+          "Tradition holds that the Qianlong Emperor reserved eighteen bushes before Hugong Temple below Shifeng as imperial tea trees; the site is still managed as a protected area."
         ],
         "zh-CN": [
-          "在锅里炒青 → 揉捻 → 干燥。锅温终止酶活性，手掌把叶子压成扁形。",
-          "相传乾隆帝在西湖品茶后，把湖畔十八棵茶树封为“御前十八棵”，至今仍有此说。"
+          "摊晾 → 青锅（杀青）→ 回潮 → 辉锅（整形炒制）→ 拣剔。辉锅以抖、搭、捺等十大手法将叶片压得扁平光滑。",
+          "相传乾隆帝将狮峰山下胡公庙前十八棵茶树封为御茶，即“御前十八棵”，该地至今仍作为保护区域管理。"
         ],
         "zh-TW": [
-          "在鍋裡炒菁 → 揉捻 → 乾燥。鍋溫終止酶活性，手掌把葉子壓成扁形。",
-          "相傳乾隆帝在西湖品茶後，把湖畔十八棵茶樹封為「御前十八棵」，至今仍有此說。"
+          "攤晾 → 青鍋（殺菁）→ 回潮 → 輝鍋（整形炒製）→ 揀剔。輝鍋以抖、搭、捺等十大手法將葉片壓得扁平光滑。",
+          "相傳乾隆帝將獅峰山下胡公廟前十八棵茶樹封為御茶，即「御前十八棵」，該地至今仍作為保護區域管理。"
         ]
       },
       temp: 80,
@@ -1011,55 +1011,55 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "서호용정",
-        oneLine: "건륭제가 아낀 중국 명차의 으뜸 — 솥에 덖은 납작한 잎에서 볶은 콩·밤의 고소함과 맑은 단맛이 피어납니다.",
+        oneLine: "중국 십대명차의 으뜸으로 꼽히는 서호의 볶음 녹차 — 납작하게 덖은 잎에서 볶은 콩·밤의 고소함과 맑은 단맛이 피어납니다.",
         oxidation: "0%",
         ratioNote: "150ml에 3g, 유리잔이면 물을 먼저",
         rounds: "3~4회",
         steepBasis: "80도에서 1분 30초, 2포 30초, 3포 45초. 잎을 넣은 뒤 젓지 않습니다.",
-        origin: "절강성 항주 서호 주변. 청명 전에 딴 명전을 가장 쳐주고, 솥에서 손으로 덖어 납작하게 누른 잎이 표식입니다.",
-        flavor: "볶은 콩·밤·아몬드의 고소함, 옅은 단맛, 끝에 아주 가벼운 떫음. 수색은 연한 연둣빛입니다.",
+        origin: "절강성 항주 서호 서남쪽 구릉의 지리표지 산지(약 168㎢). 사자봉·용정촌·운서·호포·매가오 다섯 구역으로 나뉘며, 이 범위 밖의 용정 계열 차는 전당용정·월주용정으로 구분합니다. 청명 전 채취한 명전을 가장 귀히 여깁니다.",
+        flavor: "볶은 콩·밤·아몬드의 고소한 향, 맑은 단맛과 감칠맛, 끝에 가볍게 남는 떫음. 수색은 맑은 연둣빛이며, '색록·향욱·미순·형미'가 품질 판단의 기준입니다.",
         pairing: "용정하(새우 요리), 흰살생선찜, 두부, 죽, 볶음 채소와 잘 어울립니다. 볶은 콩과 밤의 고소함이 담백한 해산물과 겹쳐 향이 살고, 끝에 남는 가벼운 떫음이 입안을 산뜻하게 정리해 줍니다. 크림이 많은 진한 디저트는 섬세한 향을 덮으니 피하세요.",
-        keep: "개봉 후 한 달 안. 밀봉해 냉장 보관하고, 꺼낼 때는 밀봉한 채로 꺼내 결로를 피합니다.",
-        brewTip: "상투법 — 물을 먼저 붓고 잎을 얹으면 잎이 가라앉으며 향이 열립니다."
+        keep: "수분과 산소에 약해 개봉 후 한 달 안에 마시는 것이 좋습니다. 밀봉해 냉장 보관하고, 꺼낼 때는 밀봉한 채 실온에 두어 결로를 피한 뒤 엽니다. 오래 두려면 소분 밀봉 후 냉동이 향 유지에 유리합니다.",
+        brewTip: "75~80℃의 물이 적당합니다. 유리잔에서는 물을 먼저 붓고 잎을 얹는 상투법으로 잎이 가라앉으며 향이 열리게 하고, 너무 뜨거운 물은 섬세한 향을 거칠게 만듭니다."
       },
       en: {
         name: "West Lake Longjing",
-        oneLine: "China's most celebrated green tea, once an emperor's favourite — flat leaves fired in a wok, blooming with roasted bean and chestnut over a clear sweetness.",
+        oneLine: "The pan-fired green tea of West Lake, counted first among China's Ten Famous Teas — flat leaves blooming with roasted soybean and chestnut over a clear sweetness.",
         oxidation: "0%",
         ratioNote: "3 g to 150 ml; in a glass, water first",
         rounds: "3–4 infusions",
         steepBasis: "80 °C: 1½ minutes, then 30 seconds, then 45. Don't stir after the leaf goes in.",
-        origin: "Around West Lake in Hangzhou, Zhejiang. Pre-Qingming picking is the most prized, and the flat leaf pressed by hand in a wok is its signature.",
-        flavor: "Roasted soy, chestnut and almond, a light sweetness, a faint astringency at the end. The liquor is a pale young green.",
+        origin: "The geographical-indication hills southwest of West Lake in Hangzhou, Zhejiang (about 168 km²), divided into the five zones of Shifeng, Longjing Village, Yunqi, Hupao and Meijiawu. Longjing-style teas from outside this area are classed separately as Qiantang or Yuezhou Longjing. Mingqian, picked before Qingming, is the most prized.",
+        flavor: "Roasted soybean, chestnut and almond, a clear sweetness with umami, and a light astringency at the end. The liquor is a clear pale green; 'green colour, fragrant aroma, mellow taste, beautiful form' is the classical standard.",
         pairing: "Longjing shrimp, steamed white fish, tofu, congee and lightly stir-fried vegetables suit it well. Its roasted-soy and chestnut notes meet mild seafood without clashing, and the faint astringency at the end leaves the palate fresh. Avoid cream-heavy desserts, which cover its delicate aroma.",
-        keep: "Within a month of opening. Keep it sealed in the fridge and take it out still sealed so condensation stays off the leaf.",
-        brewTip: "Water first, then the leaf: it sinks slowly and the aroma opens as it does."
+        keep: "Sensitive to moisture and air, it is best drunk within a month of opening. Keep it sealed in the fridge, and let the sealed packet come to room temperature before opening so condensation stays off the leaf. For longer keeping, portion, seal and freeze.",
+        brewTip: "Water at 75–80 °C suits it. In a glass, pour the water first and lay the leaf on top so it sinks as the aroma opens; water that is too hot coarsens its delicate fragrance."
       },
       "zh-CN": {
         name: "西湖龙井",
-        oneLine: "乾隆钟爱的中国名茶之首——锅炒压扁的叶片,炒豆与栗香交织,清甜爽口。",
+        oneLine: "被列为中国十大名茶之首的西湖炒青绿茶——扁平的叶片散发炒豆与栗香，清甜爽口。",
         oxidation: "0%",
         ratioNote: "150毫升配3克，玻璃杯则先注水",
         rounds: "3~4泡",
         steepBasis: "80度泡1分30秒，第二泡30秒，第三泡45秒。放茶后不要搅动。",
-        origin: "浙江杭州西湖一带。清明前采的“明前”最受推崇，在锅里手工炒压成扁形的叶片是它的标志。",
-        flavor: "炒豆、栗子、杏仁般的香气，淡淡的甜，尾端极轻的涩。汤色是浅嫩的绿。",
+        origin: "浙江杭州西湖西南丘陵的地理标志产区（约168平方公里），分为狮峰、龙井村、云栖、虎跑、梅家坞五大区域。此范围之外的龙井类茶另称钱塘龙井、越州龙井。清明前采制的明前茶最为珍贵。",
+        flavor: "炒豆、栗子、杏仁般的香气，清甜与鲜味交叠，尾段留有轻微涩感。汤色清澈嫩绿，“色绿、香郁、味醇、形美”是品质判断的标准。",
         pairing: "龙井虾仁、清蒸白肉鱼、豆腐、清粥和清淡小炒蔬菜都很适合。它的炒豆与栗子香气与清淡海鲜相遇而不冲突，尾段淡淡的涩感让口腔清爽。避免奶油厚重的甜点，会盖住它细腻的香气。",
-        keep: "开封后一个月内。密封冷藏，取出时保持密封以免结露。",
-        brewTip: "上投法——先注水再放茶，叶片下沉时香气才打开。"
+        keep: "怕潮怕氧化，开封后宜在一个月内饮完。密封冷藏，取出时保持密封回温，以免结露。长期保存可分装密封后冷冻，更利于保香。",
+        brewTip: "水温以75~80℃为宜。玻璃杯冲泡可用上投法，先注水再放茶，叶片下沉时香气打开；水温过高会使细腻香气变粗。"
       },
       "zh-TW": {
         name: "西湖龍井",
-        oneLine: "乾隆鍾愛的中國名茶之首——鍋炒壓扁的葉片,炒豆與栗香交織,清甜爽口。",
+        oneLine: "被列為中國十大名茶之首的西湖炒菁綠茶——扁平的葉片散發炒豆與栗香，清甜爽口。",
         oxidation: "0%",
         ratioNote: "150毫升配3公克，玻璃杯則先注水",
         rounds: "3~4泡",
         steepBasis: "80度泡1分30秒，第二泡30秒，第三泡45秒。放茶後不要攪動。",
-        origin: "浙江杭州西湖一帶。清明前採的「明前」最受推崇，在鍋裡手工炒壓成扁形的葉片是它的標誌。",
-        flavor: "炒豆、栗子、杏仁般的香氣，淡淡的甜，尾端極輕的澀。湯色是淺嫩的綠。",
+        origin: "浙江杭州西湖西南丘陵的地理標誌產區（約168平方公里），分為獅峰、龍井村、雲棲、虎跑、梅家塢五大區域。此範圍之外的龍井類茶另稱錢塘龍井、越州龍井。清明前採製的明前茶最為珍貴。",
+        flavor: "炒豆、栗子、杏仁般的香氣，清甜與鮮味交疊，尾段留有輕微澀感。湯色清澈嫩綠，「色綠、香郁、味醇、形美」是品質判斷的標準。",
         pairing: "龍井蝦仁、清蒸白肉魚、豆腐、粥和清炒時蔬都很合適。烘烤黃豆與栗子的香氣能與清淡的海鮮相襯而不衝突,尾韻淡淡的澀感讓口腔保持清爽。避免搭配奶油厚重的甜點,以免蓋住它細緻的香氣。",
-        keep: "開封後一個月內。密封冷藏，取出時保持密封以免結露。",
-        brewTip: "上投法——先注水再放茶，葉片下沉時香氣才打開。"
+        keep: "怕潮怕氧化，開封後宜在一個月內飲完。密封冷藏，取出時保持密封回溫，以免結露。長期保存可分裝密封後冷凍，更利於保香。",
+        brewTip: "水溫以75~80℃為宜。玻璃杯沖泡可用上投法，先注水再放茶，葉片下沉時香氣打開；水溫過高會使細膩香氣變粗。"
       }
     },
     {
