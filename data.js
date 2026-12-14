@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 544종을 27개 언어로 수록
+   · 계열 9종 · 품종 545종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -28606,6 +28606,7 @@ window.TEAFaiData = (function () {
     "blend-englishbreakfast": ["high", 40, 70],
     "blend-guihua": ["mid", 25, 45],
     "blend-peach-oolong": ["mid", 25, 45],
+    "blend-yuzu-puer": ["mid", 30, 50],
     "blend-hongkong": ["high", 40, 70],
     "blend-irish-breakfast": ["high", 40, 70],
     "blend-jasmine": ["mid", 20, 40],
@@ -35200,6 +35201,129 @@ window.TEAFaiData = (function () {
           "keywords": "蜜桃烏龍 白桃烏龍 台灣 窨製茶 四季春 金萱"
       },
       "originCountryCode": "tw"
+  },
+  {
+      "id": "blend-yuzu-puer",
+      "group": "blend",
+      "kind": "tea",
+      "hanja": "柚",
+      "sub": "Yuzu Pu'er",
+      "alias": [
+          "샹그릴라",
+          "유자 숙보이",
+          "유자 보이",
+          "香格里拉",
+          "柚子普洱",
+          "Shangri-La"
+      ],
+      "hz": "柚子普洱",
+      "hs": "柚子普洱",
+      "rom": "Yuzu Pu'er",
+      "temp": 98,
+      "tempRange": "95~100℃",
+      "leaf": "5g",
+      "water": "200ml",
+      "steeps": [
+          30,
+          45,
+          60
+      ],
+      "maxSteep": 8,
+      "oxidationValue": 100,
+      "traits": "t-afternoon a-fruit b-full k-sweet k-blend r-clean s-hot p-meal w-gongfu c-mid m-cozy",
+      "originCountry": {
+          "ko": "중국",
+          "en": "China",
+          "zh-CN": "中国",
+          "zh-TW": "中國"
+      },
+      "x": {
+          "ko": [
+              "운남 숙보이에 유자 껍질의 향을 더한 가향차입니다. 말린 유자 껍질을 찻잎과 섞거나, 속을 파낸 유자에 숙보이를 채워 말리는 방식으로 만듭니다.",
+              "소청감·대홍감처럼 감귤류 껍질과 숙보이를 잇는 차로, 유자 특유의 쌉싸래하고 화사한 향이 숙차의 부드러운 단맛 위에 겹칩니다.",
+              "별명은 샹그릴라로, 운남의 지명 샹그릴라(香格里拉)를 떠올리게 하는 이름입니다."
+          ],
+          "en": [
+              "A scented tea: Yunnan ripe pu'er given the aroma of yuzu peel. Dried yuzu peel is blended with the leaf, or ripe pu'er is stuffed into a hollowed yuzu and dried.",
+              "Like xiao qing gan and dahonggan, it joins citrus peel with ripe pu'er; yuzu's bittersweet, bright perfume layers over the soft sweetness of ripe tea.",
+              "Its nickname is Shangri-La, recalling the Yunnan place name Shangri-La (香格里拉)."
+          ],
+          "zh-CN": [
+              "以云南熟普为茶坯、加入柚子皮香气的窨制茶。把干柚子皮与茶叶拼配，或把熟普填入挖空的柚子中干燥制成。",
+              "与小青柑、大红柑一样，是柑橘皮与熟普相合的茶；柚子特有的微苦清香，叠在熟茶柔和的甜味之上。",
+              "别名香格里拉，让人想起云南的地名香格里拉。"
+          ],
+          "zh-TW": [
+              "以雲南熟普為茶坯、加入柚子皮香氣的窨製茶。把乾柚子皮與茶葉拼配，或把熟普填入挖空的柚子中乾燥製成。",
+              "與小青柑、大紅柑一樣，是柑橘皮與熟普相合的茶；柚子特有的微苦清香，疊在熟茶柔和的甜味之上。",
+              "別名香格里拉，讓人想起雲南的地名香格里拉。"
+          ]
+      },
+      "ko": {
+          "name": "유자 보이차",
+          "oneLine": "숙보이에 유자 껍질의 향을 더한 가향차 — 유자의 쌉싸래하고 화사한 향이 숙차의 부드러운 단맛 위에 겹칩니다. 별명은 샹그릴라입니다.",
+          "oxidation": "후발효 · 숙차",
+          "ratioNote": "200ml에 5g, 세차 1회",
+          "rounds": "6~8회",
+          "steepBasis": "95~100도에서 30초, 이후 조금씩 늘려 우립니다.",
+          "origin": "중국 운남의 숙보이가 베이스입니다. 유자는 한국 남해안과 제주, 일본 등에서 향이 진한 껍질로 이름난 감귤류입니다.",
+          "process": "말린 유자 껍질을 숙보이 찻잎과 섞거나, 속을 파낸 유자에 숙보이를 채워 말립니다. 껍질의 향이 차에 스며드는 것이 핵심입니다.",
+          "story": "감귤 껍질과 차를 잇는 방식은 신회 진피와 소청감·대홍감으로 널리 알려졌습니다. 유자 보이차는 그 계열에 유자의 향을 얹은 차로, 별명 샹그릴라는 운남의 지명을 떠올리게 합니다. 유자청으로 만드는 유자차와 달리 찻잎이 들어 있어 카페인도 있습니다.",
+          "flavor": "진한 붉은 수색. 유자 껍질의 쌉싸래하고 화사한 향에 대추 같은 숙차 단맛이 겹치고, 뒷맛은 산뜻하게 정리됩니다.",
+          "pairing": "기름진 식사 뒤나 담백한 간식, 약과·한과 같은 단맛의 다과와 잘 맞습니다. 유자 향이 입안을 산뜻하게 정리합니다. 우유나 향이 강한 디저트와는 향이 부딪치니 피하세요.",
+          "brewTip": "세차 후 뜨거운 물로 천천히 우리면 유자 향과 단맛이 함께 열립니다. 껍질 조각이 많으면 짧게 우려 쌉싸래함이 과해지지 않게 하세요.",
+          "keep": "밀봉해 건조한 곳에 두세요. 습기를 먹으면 껍질에 곰팡이가 생길 수 있습니다. 구매할 때는 숙보이 베이스인지, 유자 껍질이 실제로 들어갔는지 확인하세요.",
+          "keywords": "유자 보이차 샹그릴라 香格里拉 유자 숙보이 운남 가향차 소청감 대홍감 Yuzu Pu'er"
+      },
+      "en": {
+          "name": "Yuzu Pu'er",
+          "oneLine": "Ripe pu'er scented with yuzu peel — yuzu's bittersweet, bright perfume over the soft sweetness of ripe tea. Nicknamed Shangri-La.",
+          "oxidation": "Post-fermented · ripe",
+          "ratioNote": "5 g to 200 ml, one rinse",
+          "rounds": "6–8 infusions",
+          "steepBasis": "95–100 °C for 30 seconds, lengthening each infusion.",
+          "origin": "The base is ripe pu'er from Yunnan, China. Yuzu is the intensely fragrant citrus of Korea's south coast and Jeju, and of Japan.",
+          "process": "Dried yuzu peel is blended with ripe pu'er leaf, or ripe pu'er is stuffed into a hollowed yuzu and dried, so the peel scent infuses the tea.",
+          "story": "Joining citrus peel with tea is best known through Xinhui chenpi and teas such as xiao qing gan and dahonggan. Yuzu pu'er brings yuzu's perfume to that family, and its nickname Shangri-La recalls the Yunnan place name. Unlike yuja-cha made from yuzu marmalade, it contains tea leaf and caffeine.",
+          "flavor": "A deep red liquor. Bittersweet, bright yuzu peel over jujube-like ripe tea sweetness, with a clean finish.",
+          "pairing": "After a rich meal, or with plain snacks and sweet Korean confections such as yakgwa. The yuzu scent freshens the palate. Milk and strongly flavoured desserts clash with it, so keep them away.",
+          "brewTip": "Rinse, then brew slowly with hot water so yuzu scent and sweetness open together. If there is much peel, keep infusions short so the bitterness stays in check.",
+          "keep": "Seal and keep dry; moisture can mould the peel. Check that the base is ripe pu'er and that real yuzu peel is included.",
+          "keywords": "yuzu puer shangri-la ripe puer yunnan scented tea xiao qing gan dahonggan"
+      },
+      "zh-CN": {
+          "name": "柚子普洱",
+          "oneLine": "熟普加入柚子皮香气的窨制茶——柚子微苦清亮的香，叠在熟茶柔和的甜味之上。别名香格里拉。",
+          "oxidation": "后发酵 · 熟茶",
+          "ratioNote": "200毫升配5克，洗茶1次",
+          "rounds": "6~8泡",
+          "steepBasis": "95~100度泡30秒，之后逐泡延长。",
+          "origin": "茶坯是中国云南熟普。柚子是韩国南海岸与济州、日本等地以香气浓烈的果皮闻名的柑橘类。",
+          "process": "把干柚子皮与熟普茶叶拼配，或把熟普填入挖空的柚子中干燥，让果皮的香气渗入茶中。",
+          "story": "柑橘皮与茶相合的方式，以新会陈皮和小青柑、大红柑最为人知。柚子普洱是这一家系中添了柚子香的茶，别名香格里拉让人想起云南的地名。与用柚子酱冲的柚子茶不同，它含有茶叶，也有咖啡因。",
+          "flavor": "汤色深红。柚子皮微苦清亮的香，叠着红枣般的熟茶甜，尾韵干净。",
+          "pairing": "油腻餐后，或配清淡点心与药果等韩式甜点都好，柚子香能让口腔清爽。牛奶与浓味甜点与之相冲，应避开。",
+          "brewTip": "洗茶后用热水慢慢泡，柚子香与甜味一起打开。果皮较多时缩短时间，以免苦味过重。",
+          "keep": "密封置于干燥处，受潮果皮可能发霉。选购时确认是熟普茶坯、且确实加入柚子皮。",
+          "keywords": "柚子普洱 香格里拉 熟普 云南 窨制茶 小青柑 大红柑"
+      },
+      "zh-TW": {
+          "name": "柚子普洱",
+          "oneLine": "熟普加入柚子皮香氣的窨製茶——柚子微苦清亮的香，疊在熟茶柔和的甜味之上。別名香格里拉。",
+          "oxidation": "後發酵 · 熟茶",
+          "ratioNote": "200毫升配5公克，洗茶1次",
+          "rounds": "6~8泡",
+          "steepBasis": "95~100度泡30秒，之後逐泡延長。",
+          "origin": "茶坯是中國雲南熟普。柚子是韓國南海岸與濟州、日本等地以香氣濃烈的果皮聞名的柑橘類。",
+          "process": "把乾柚子皮與熟普茶葉拼配，或把熟普填入挖空的柚子中乾燥，讓果皮的香氣滲入茶中。",
+          "story": "柑橘皮與茶相合的方式，以新會陳皮和小青柑、大紅柑最為人知。柚子普洱是這一家系中添了柚子香的茶，別名香格里拉讓人想起雲南的地名。與用柚子醬沖的柚子茶不同，它含有茶葉，也有咖啡因。",
+          "flavor": "湯色深紅。柚子皮微苦清亮的香，疊著紅棗般的熟茶甜，尾韻乾淨。",
+          "pairing": "油膩餐後，或配清淡點心與藥果等韓式甜點都好，柚子香能讓口腔清爽。牛奶與濃味甜點與之相衝，應避開。",
+          "brewTip": "洗茶後用熱水慢慢泡，柚子香與甜味一起打開。果皮較多時縮短時間，以免苦味過重。",
+          "keep": "密封置於乾燥處，受潮果皮可能發霉。選購時確認是熟普茶坯、且確實加入柚子皮。",
+          "keywords": "柚子普洱 香格里拉 熟普 雲南 窨製茶 小青柑 大紅柑"
+      },
+      "originCountryCode": "cn"
   },
   {
     "id": "blend-thaitea",
@@ -52466,6 +52590,7 @@ window.TEAFaiData = (function () {
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
   "blend-peach-oolong": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
+  "blend-yuzu-puer": "t-afternoon a-fruit b-full k-sweet k-blend r-clean s-hot p-meal w-gongfu c-mid m-cozy",
   "blend-thaitea": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-iced s-milk p-dessert c-high m-energy",
   "blend-moroccan-mint": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
     "blend-irish-breakfast": "t-morning a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
@@ -52562,7 +52687,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 544종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 545종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "green-longjing": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Longjing_tea_4.jpg/960px-Longjing_tea_4.jpg","m":"exact","cr":"Joriz De Guzman","lic":"CC BY 2.0","lu":"https://creativecommons.org/licenses/by/2.0","pg":"https://commons.wikimedia.org/wiki/File:Longjing_tea_4.jpg"},
@@ -52921,6 +53046,7 @@ window.TEAFaiData = (function () {
   "dark-tianjian": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Blackened_tea_leaves_%28Unsplash%29.jpg/960px-Blackened_tea_leaves_%28Unsplash%29.jpg","m":"similar","cr":"Oleg Guijinsky og","lic":"CC0","lu":"https://creativecommons.org/publicdomain/zero/1.0","pg":"https://commons.wikimedia.org/wiki/File:Blackened_tea_leaves_%28Unsplash%29.jpg"},
   "blend-guihua": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Guangxi_Guilin_dried_osmanthus_fragrans.jpg/960px-Guangxi_Guilin_dried_osmanthus_fragrans.jpg","m":"exact","cr":"Fumikas Sagisavas","lic":"CC0","lu":"https://creativecommons.org/publicdomain/zero/1.0","pg":"https://commons.wikimedia.org/wiki/File:Guangxi_Guilin_dried_osmanthus_fragrans.jpg"},
   "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
+  "blend-yuzu-puer": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lotus_scented_Fuzhuan_2012_Heicha_-_WikiTea.jpg/960px-Lotus_scented_Fuzhuan_2012_Heicha_-_WikiTea.jpg","m":"similar","cr":"Ash Crow","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Lotus_scented_Fuzhuan_2012_Heicha_-_WikiTea.jpg"},
   "blend-thaitea": {"f":"blend-thaitea.jpg","m":"family","cr":"Naresh.limbu at English Wikipedia","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:CTC_tea.jpg"},
   "blend-moroccan-mint": {"f":"blend-moroccan-mint.jpg","m":"exact","cr":"Fumikas Sagisavas","lic":"CC0","lu":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pg":"https://commons.wikimedia.org/wiki/File:Dried_mint_leaves_tea.jpg"},
   "blend-irish-breakfast": {"f":"blend-irish-breakfast.jpg","m":"family","cr":"Gogerr","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Assam_tea_(3).jpg"},
@@ -55703,6 +55829,15 @@ window.TEAFaiData = (function () {
     "yue": "台灣",
     "ja": "台湾",
     "code": "tw"
+  },
+  "blend-yuzu-puer": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
   },
   "oolong-si-ji-chun": {
     "ko": "대만",

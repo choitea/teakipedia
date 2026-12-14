@@ -2707,6 +2707,14 @@
       { id: "blend-jasmine", reason: "rel.family" },
       { id: "oolong-jin-xuan", reason: "rel.family" }
     ],
+    /* 유자 보이차(샹그릴라) — 같은 감귤 보이 계열 소청감·대홍감,
+       베이스인 보이 숙차, 재료인 유자로 이어 읽게 합니다 */
+    "blend-yuzu-puer": [
+      { id: "dark-xiaoqinggan", reason: "rel.family" },
+      { id: "dark-dahonggan", reason: "rel.family" },
+      { id: "dark-shou", reason: "rel.ingredient" },
+      { id: "fruit-yuja", reason: "rel.ingredient" }
+    ],
     /* 봉황고산(대만 녹곡 봉황산) — 같은 봉황촌의 동정우롱, 대만 고산차 아리산·삼림계·리산 */
     "oolong-fenghuang-gaoshan": [
       { id: "oolong-dongding", reason: "rel.origin" },
