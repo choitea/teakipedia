@@ -495,7 +495,8 @@ window.TeaFaiSupabase = (function () {
   }
 
   /* 유입 경로는 플랫폼 대표 아이콘으로만 표시합니다(2026-12-14 CHOI 지시).
-     티키피디아 자체(direct·choitea.github.io)는 티키피디아 아이콘, 언어 구분은 작은 글씨로 유지. */
+     언어 구분 없이 플랫폼 단위로 합쳐 아이콘 + 개수만 보여 줍니다.
+     티키피디아 자체(direct·choitea.github.io)는 티키피디아 아이콘. */
   function refSvg(inner, color) {
     return '<svg class="ref-ico" viewBox="0 0 24 24" fill="none" stroke="' + color + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + "</svg>";
   }
@@ -506,7 +507,7 @@ window.TeaFaiSupabase = (function () {
     teakipedia: '<img class="ref-ico ref-ico-img" src="icons/favicon-32.png" alt="" aria-hidden="true">',
     youtube: refSvg('<rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="#ff0000" stroke="none"/><path d="M10.2 9.4v5.2L14.8 12z" fill="#fff" stroke="none"/>', "#ff0000"),
     instagram: refSvg('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#e1306c" stroke="none"/>', "#e1306c"),
-    threads: refText("@", "currentColor", 16),
+    threads: '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#000" stroke="rgba(255,255,255,.35)"/><text x="12" y="17.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg>',
     tiktok: refSvg('<path d="M9.5 18.5V6.2"/><path d="M9.5 6.2c.6 2.6 2.4 4.3 5.2 4.6"/><circle cx="6.8" cy="18.5" r="2.7"/>', "currentColor"),
     xiaohongshu: '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="#ff2442"/><text x="12" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">小</text></svg>',
     x: refSvg('<path d="M4.5 4.5l15 15M19.5 4.5l-15 15" stroke-width="2.6"/>', "currentColor"),
@@ -534,14 +535,9 @@ window.TeaFaiSupabase = (function () {
   /* 기록값(꼬리표 instagram/ko 또는 도메인 instagram.com 등)을 플랫폼 키로 바꿉니다 */
   function refPlatform(raw) {
     var v = String(raw || "direct").toLowerCase().trim();
-    var lang = "";
     var slash = v.indexOf("/");
-    if (slash >= 0) {
-      var tail = v.slice(slash + 1);
-      if (["ko", "zh-cn", "zh-tw", "en"].indexOf(tail) >= 0) lang = tail === "ko" ? "ko" : tail === "en" ? "en" : tail === "zh-cn" ? "简" : "繁";
-      v = v.slice(0, slash);
-    }
-    if (!v || v === "direct" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia", lang: lang };
+    if (slash >= 0) v = v.slice(0, slash); /* 꼬리표 언어(ko·zh-CN 등)는 표시에서 버리고 플랫폼만 남김 */
+    if (!v || v === "direct" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia" };
     var rules = [
       ["instagram", "instagram"], ["youtube", "youtube"], ["youtu.be", "youtube"],
       ["tiktok", "tiktok"], ["xiaohongshu", "xiaohongshu"], ["rednote", "xiaohongshu"],
@@ -553,9 +549,9 @@ window.TeaFaiSupabase = (function () {
       ["line.me", "line"], ["discord", "discord"], ["baidu", "baidu"], ["weibo", "weibo"],
       ["snapchat", "snapchat"], ["twitch", "twitch"], ["t.co", "x"], ["twitter", "x"], ["x.com", "x"]
     ];
-    for (var i = 0; i < rules.length; i++) if (v.indexOf(rules[i][0]) >= 0) return { key: rules[i][1], lang: lang };
-    if (REF_ICONS[v]) return { key: v, lang: lang };
-    return { key: "unknown", lang: lang, host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
+    for (var i = 0; i < rules.length; i++) if (v.indexOf(rules[i][0]) >= 0) return { key: rules[i][1] };
+    if (REF_ICONS[v]) return { key: v };
+    return { key: "unknown", host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
   }
   /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 아이콘으로 표시 */
   function fillReferrerLine(rpc, selector, label) {
@@ -565,7 +561,7 @@ window.TeaFaiSupabase = (function () {
       var merged = {}, order = [];
       for (var i = 0; i < rows.length; i++) {
         var p = refPlatform(rows[i].referrer);
-        var mk = p.key + "|" + p.lang + "|" + (p.host || "");
+        var mk = p.key + "|" + (p.host || "");
         if (!merged[mk]) { merged[mk] = { p: p, n: 0 }; order.push(mk); }
         merged[mk].n += Number(rows[i].n || 0);
       }
@@ -573,7 +569,7 @@ window.TeaFaiSupabase = (function () {
       var parts = [];
       for (var k = 0; k < order.length; k++) {
         var m = merged[order[k]];
-        var sub = m.p.lang ? '<span class="ref-lang">' + m.p.lang + "</span>" : (m.p.host ? '<span class="ref-lang">' + m.p.host + "</span>" : "");
+        var sub = m.p.host ? '<span class="ref-lang">' + m.p.host + "</span>" : "";
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
       var html = label + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
