@@ -93,13 +93,15 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { file: "reading.js", global: "TEAFaiReading" }
+    reading: { files: ["reading.js", "reading-i18n.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] }
   };
   var lazyState = {};
   var lazyWaiters = {};
 
   function lazyLoaded(name) {
-    return !!window[LAZY_FILES[name].global];
+    var e = LAZY_FILES[name];
+    var gs = e.globals || [e.global];
+    return gs.every(function (g) { return !!window[g]; });
   }
   function ensureLazy(name, done, fail) {
     if (lazyLoaded(name)) {
@@ -110,10 +112,9 @@
     w.push({ done: done, fail: fail });
     if (lazyState[name] === "loading") return;
     lazyState[name] = "loading";
-    var sc = document.createElement("script");
-    sc.src = LAZY_FILES[name].file;
-    sc.onload = function () {
-      var ok = lazyLoaded(name);
+    var files = LAZY_FILES[name].files || [LAZY_FILES[name].file];
+    var idx = 0;
+    function finish(ok) {
       lazyState[name] = ok ? "done" : "error";
       var ws = lazyWaiters[name] || [];
       lazyWaiters[name] = [];
@@ -121,14 +122,16 @@
         if (ok) { if (x.done) x.done(); }
         else if (x.fail) x.fail();
       });
-    };
-    sc.onerror = function () {
-      lazyState[name] = "error";
-      var ws = lazyWaiters[name] || [];
-      lazyWaiters[name] = [];
-      ws.forEach(function (x) { if (x.fail) x.fail(); });
-    };
-    document.head.appendChild(sc);
+    }
+    function loadNext() {
+      if (idx >= files.length) { finish(lazyLoaded(name)); return; }
+      var sc = document.createElement("script");
+      sc.src = files[idx++];
+      sc.onload = loadNext;
+      sc.onerror = function () { finish(false); };
+      document.head.appendChild(sc);
+    }
+    loadNext();
   }
   function ensureLazyAll(names, done, fail) {
     var left = names.length, failed = false;
