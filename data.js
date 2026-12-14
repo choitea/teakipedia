@@ -6993,6 +6993,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-chamomile",
+      alias: ["캐모마일차"],
       group: "everyday",
       h: "菊",
       hz: "洋甘菊",
@@ -7059,6 +7060,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-peppermint",
+      alias: ["페퍼민트차"],
       group: "everyday",
       h: "荷",
       hz: "薄荷",
@@ -7125,6 +7127,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-hibiscus",
+      alias: ["히비스커스차"],
       group: "everyday",
       h: "洛",
       hz: "洛神花",
@@ -7191,6 +7194,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-rooibos",
+      alias: ["루이보스차"],
       group: "everyday",
       h: "紅",
       hz: "路易波士",
@@ -7258,7 +7262,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-mate",
       group: "etc",
-      alias: ["예르바 마테", "예르바 마떼"],
+      alias: ["마테차", "예르바 마테", "예르바 마떼"],
       h: "馬",
       hz: "馬黛茶",
       hs: "马黛茶",
@@ -7324,6 +7328,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-lavender",
+      alias: ["라벤더차"],
       group: "everyday",
       h: "薰",
       hz: "薰衣草",
@@ -7390,6 +7395,7 @@ window.TEAFaiData = (function () {
     },
     {
       id: "herb-lemongrass",
+      alias: ["레몬그라스차"],
       group: "everyday",
       h: "茅",
       hz: "香茅",
@@ -26179,7 +26185,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-senna",
       group: "everyday",
-      alias: ["번사엽", "센나잎차", "센나차", "판시에예"],
+      alias: ["번사엽차", "번사엽", "센나잎차", "센나차", "판시에예"],
       h: "瀉",
       hz: "番瀉葉",
       hs: "番泻叶",
@@ -27219,7 +27225,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-sanbaozha",
       group: "everyday",
-      alias: ["삼보찰", "신회 삼보찰", "진피 묶음차", "광둥 삼보찰"],
+      alias: ["삼보찰차", "삼보찰", "신회 삼보찰", "진피 묶음차", "광둥 삼보찰"],
       h: "寶",
       hz: "三寶扎",
       hs: "三宝扎",
@@ -27459,7 +27465,7 @@ window.TEAFaiData = (function () {
     {
       id: "herb-xinhui-chenpi",
       group: "everyday",
-      alias: ["신회진피", "신회 진피", "묵은 귤껍질", "광진피"],
+      alias: ["진피차", "신회진피", "신회 진피", "묵은 귤껍질", "광진피"],
       h: "陳",
       hz: "新會陳皮",
       hs: "新会陈皮",
@@ -42644,6 +42650,7 @@ window.TEAFaiData = (function () {
     "hanja": "蜂",
     "sub": "Lemon Balm",
     "alias": [
+      "레몬밤차",
       "향봉초",
       "香蜂草"
     ],
@@ -42758,6 +42765,7 @@ window.TEAFaiData = (function () {
     "hanja": "迷",
     "sub": "Rosemary",
     "alias": [
+      "로즈마리차",
       "미질향",
       "迷迭香"
     ],
@@ -42872,6 +42880,7 @@ window.TEAFaiData = (function () {
     "hanja": "羅",
     "sub": "Sweet Basil",
     "alias": [
+      "스위트 바질차",
       "나륵",
       "羅勒",
       "바질"
@@ -44954,6 +44963,7 @@ window.TEAFaiData = (function () {
     "hanja": "葵",
     "sub": "Sunflower Petals",
     "alias": [
+      "해바라기 꽃잎차",
       "해바라기차",
       "해바라기 꽃잎",
       "Sunflower Petals",
@@ -45186,6 +45196,7 @@ window.TEAFaiData = (function () {
     "hanja": "錦",
     "sub": "Mallow Flower",
     "alias": [
+      "당아욱차",
       "당아욱꽃",
       "머로우",
       "Mallow",
@@ -45302,6 +45313,7 @@ window.TEAFaiData = (function () {
     "hanja": "茉",
     "sub": "Jasmine Flower",
     "alias": [
+      "자스민꽃차",
       "자스민꽃",
       "자스민",
       "Jasmine",
@@ -45534,6 +45546,7 @@ window.TEAFaiData = (function () {
     "hanja": "菩",
     "sub": "Linden Flower",
     "alias": [
+      "린든차",
       "피나무꽃",
       "린든플라워",
       "Linden",
@@ -45651,6 +45664,7 @@ window.TEAFaiData = (function () {
     "hanja": "矢",
     "sub": "Cornflower",
     "alias": [
+      "수레국화차",
       "수레국화꽃",
       "콘플라워",
       "Cornflower",
@@ -45767,6 +45781,7 @@ window.TEAFaiData = (function () {
     "hanja": "蘭",
     "sub": "Pandan Leaf",
     "alias": [
+      "판다누스차",
       "판단",
       "판단잎",
       "Pandan",
@@ -46115,6 +46130,7 @@ window.TEAFaiData = (function () {
     "hanja": "薄",
     "sub": "Spearmint",
     "alias": [
+      "스피아민트차",
       "그린민트",
       "Spearmint",
       "綠薄荷",
@@ -46347,6 +46363,7 @@ window.TEAFaiData = (function () {
     "hanja": "百",
     "sub": "Thyme",
     "alias": [
+      "백리향차",
       "타임",
       "百里香"
     ],
@@ -46461,6 +46478,7 @@ window.TEAFaiData = (function () {
     "hanja": "聖",
     "sub": "Tulsi (Holy Basil)",
     "alias": [
+      "툴시차",
       "홀리바질",
       "聖羅勒"
     ],
@@ -46575,6 +46593,7 @@ window.TEAFaiData = (function () {
     "hanja": "茴",
     "sub": "Fennel",
     "alias": [
+      "펜넬차",
       "회향",
       "茴香"
     ],
@@ -46689,6 +46708,7 @@ window.TEAFaiData = (function () {
     "hanja": "芹",
     "sub": "Anise",
     "alias": [
+      "아니스차",
       "아니스씨드",
       "茴芹"
     ],
@@ -46803,6 +46823,7 @@ window.TEAFaiData = (function () {
     "hanja": "萬",
     "sub": "Marigold",
     "alias": [
+      "마리골드차",
       "만수국",
       "萬壽菊"
     ],
@@ -46917,6 +46938,7 @@ window.TEAFaiData = (function () {
     "hanja": "鼠",
     "sub": "Sage",
     "alias": [
+      "세이지차",
       "아다차이",
       "鼠尾草"
     ],
@@ -47031,6 +47053,7 @@ window.TEAFaiData = (function () {
     "hanja": "檸",
     "sub": "Lemon Verbena",
     "alias": [
+      "레몬버베나차",
       "버베나",
       "檸檬馬鞭草"
     ],
@@ -47145,6 +47168,7 @@ window.TEAFaiData = (function () {
     "hanja": "藏",
     "sub": "Saffron",
     "alias": [
+      "사프란차",
       "번홍화",
       "藏紅花"
     ],
@@ -47258,6 +47282,7 @@ window.TEAFaiData = (function () {
     "hanja": "胡",
     "sub": "Fenugreek",
     "alias": [
+      "호로파차",
       "메티",
       "胡蘆巴"
     ],
@@ -47488,6 +47513,7 @@ window.TEAFaiData = (function () {
     "hanja": "蝶",
     "sub": "Butterfly Pea",
     "alias": [
+      "버터플라이피차",
       "나비완두차",
       "접두화",
       "蝶豆花"
@@ -50136,6 +50162,7 @@ window.TEAFaiData = (function () {
   "hanja": "香",
   "sub": "Rose Geranium",
   "alias": [
+    "제라늄차",
     "제라늄잎차",
     "로즈제라늄",
     "향기제라늄",
@@ -50951,6 +50978,7 @@ window.TEAFaiData = (function () {
   "hanja": "椿",
   "sub": "Camellia Flower",
   "alias": [
+    "동백차",
     "동백꽃",
     "동백꽃차",
     "Camellia",
@@ -51067,6 +51095,7 @@ window.TEAFaiData = (function () {
   "hanja": "蓮",
   "sub": "Magnolia Flower",
   "alias": [
+    "목련차",
     "목련꽃",
     "목련꽃차",
     "신이라는꽃",
@@ -51301,6 +51330,7 @@ window.TEAFaiData = (function () {
   "hanja": "枇",
   "sub": "Loquat Leaf",
   "alias": [
+    "비파차",
     "비파잎",
     "비파잎차",
     "Loquat Leaf",
@@ -51764,6 +51794,7 @@ window.TEAFaiData = (function () {
   "hanja": "槐",
   "sub": "Acacia Flower (Robinia)",
   "alias": [
+    "아카시아차",
     "아카시아꽃",
     "아까시꽃",
     "Acacia",
@@ -52115,6 +52146,7 @@ window.TEAFaiData = (function () {
   "hanja": "鷄",
   "sub": "Celosia",
   "alias": [
+    "맨드라미차",
     "맨드라비",
     "계관화",
     "鷄冠花",
@@ -52471,6 +52503,7 @@ window.TEAFaiData = (function () {
   "hanja": "菫",
   "sub": "Pansy",
   "alias": [
+    "팬지차",
     "삼색제비꽃",
     "팬지꽃",
     "三色堇",
@@ -52588,6 +52621,7 @@ window.TEAFaiData = (function () {
   "hanja": "香",
   "sub": "Freesia",
   "alias": [
+    "프리지아차",
     "프리지어",
     "향설란",
     "香雪兰",
