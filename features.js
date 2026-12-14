@@ -1102,8 +1102,9 @@
     if (!el) return;
     apiUsageFetch().then(function (u) {
       if (!u || !el.isConnected) return;
-      el.textContent = "API 무료사용 " + u.used.toLocaleString() +
-        " / 무료잔여 " + u.remain.toLocaleString();
+      /* 표시는 사진 장수 기준(유닛÷3) — 월 무료 약 333장 */
+      el.textContent = "API 무료사용 " + Math.round(u.used / API_UNITS_PER_PHOTO).toLocaleString() +
+        " / 무료잔여 " + Math.floor(u.remain / API_UNITS_PER_PHOTO).toLocaleString();
     });
   }
   function camNorm(s) {
