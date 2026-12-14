@@ -494,19 +494,91 @@ window.TeaFaiSupabase = (function () {
     return false;
   }
 
-  /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 표시 */
+  /* 유입 경로는 플랫폼 대표 아이콘으로만 표시합니다(2026-12-14 CHOI 지시).
+     티키피디아 자체(direct·choitea.github.io)는 티키피디아 아이콘, 언어 구분은 작은 글씨로 유지. */
+  function refSvg(inner, color) {
+    return '<svg class="ref-ico" viewBox="0 0 24 24" fill="none" stroke="' + color + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + "</svg>";
+  }
+  function refText(t, color, size) {
+    return '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17.5" text-anchor="middle" font-size="' + (size || 15) + '" font-weight="800" fill="' + color + '" font-family="Arial,sans-serif">' + t + "</text></svg>";
+  }
+  var REF_ICONS = {
+    teakipedia: '<img class="ref-ico ref-ico-img" src="icons/favicon-32.png" alt="" aria-hidden="true">',
+    youtube: refSvg('<rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="#ff0000" stroke="none"/><path d="M10.2 9.4v5.2L14.8 12z" fill="#fff" stroke="none"/>', "#ff0000"),
+    instagram: refSvg('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#e1306c" stroke="none"/>', "#e1306c"),
+    threads: refText("@", "currentColor", 16),
+    tiktok: refSvg('<path d="M9.5 18.5V6.2"/><path d="M9.5 6.2c.6 2.6 2.4 4.3 5.2 4.6"/><circle cx="6.8" cy="18.5" r="2.7"/>', "currentColor"),
+    xiaohongshu: '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="#ff2442"/><text x="12" y="17" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">小</text></svg>',
+    x: refSvg('<path d="M4.5 4.5l15 15M19.5 4.5l-15 15" stroke-width="2.6"/>', "currentColor"),
+    facebook: refText("f", "#1877f2", 17),
+    google: refText("G", "#4285f4", 16),
+    naver: refText("N", "#03c75a", 16),
+    blog: refSvg('<path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4"/><path d="M9 12h6M9 15.5h6"/>', "#03c75a"),
+    kakao: refSvg('<path d="M12 4c4.7 0 8.5 3 8.5 6.7S16.7 17.4 12 17.4c-.8 0-1.6-.1-2.3-.3L5.5 19l1.1-3.2C4.9 14.4 3.5 12.7 3.5 10.7 3.5 7 7.3 4 12 4z" fill="#f9e000"/>', "#3c1e1e"),
+    whatsapp: refSvg('<path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/><circle cx="12" cy="12" r="1.4" fill="#25d366" stroke="none"/>', "#25d366"),
+    telegram: refSvg('<path d="M21 4L3.5 11l5.5 2 2 5.5 3-3.8 4.8 3.6z"/><path d="M9 13l8.5-6.5"/>', "#229ed9"),
+    pinterest: refText("P", "#e60023", 16),
+    reddit: refSvg('<circle cx="12" cy="13.5" r="6.5"/><path d="M12 7l1.2-3.2 3.4.8"/><circle cx="9.6" cy="13" r="1" fill="#ff4500" stroke="none"/><circle cx="14.4" cy="13" r="1" fill="#ff4500" stroke="none"/><path d="M9.5 16.2c1.6 1 3.4 1 5 0"/>', "#ff4500"),
+    linkedin: refText("in", "#0a66c2", 13),
+    douyin: refSvg('<path d="M9.5 18.5V6.2"/><path d="M9.5 6.2c.6 2.6 2.4 4.3 5.2 4.6"/><circle cx="6.8" cy="18.5" r="2.7"/>', "#fe2c55"),
+    bilibili: refSvg('<rect x="3" y="7" width="18" height="12" rx="3"/><path d="M8 3.5L11 7M16 3.5L13 7"/><circle cx="9" cy="12.5" r="1" fill="#fb7299" stroke="none"/><circle cx="15" cy="12.5" r="1" fill="#fb7299" stroke="none"/>', "#fb7299"),
+    wechat: refSvg('<path d="M9 5c3.6 0 6.5 2.3 6.5 5.2S12.6 15.4 9 15.4c-.6 0-1.2-.1-1.8-.2L4.5 16.5l.8-2.4C4 13 3.2 11.7 3.2 10.2 3.2 7.3 5.8 5 9 5z"/><path d="M16.5 10.5c2.6.5 4.4 2.2 4.4 4.4 0 2.4-2.4 4.3-5.3 4.3-.5 0-1 0-1.5-.2l-2.2 1 .7-2"/>', "#07c160"),
+    line: refSvg('<path d="M12 4c4.7 0 8.5 3 8.5 6.7S16.7 17.4 12 17.4c-.8 0-1.6-.1-2.3-.3L5.5 19l1.1-3.2C4.9 14.4 3.5 12.7 3.5 10.7 3.5 7 7.3 4 12 4z"/>', "#06c755"),
+    discord: refSvg('<path d="M5 6.5C8 5.2 16 5.2 19 6.5l1.2 10c-2 1.4-4 2.1-5.7 2.4l-.9-1.6c2.3-.7 3.4-1.4 3.4-1.4s-.6.4-1.6.7c-2 .6-4.8.6-6.8 0-1-.3-1.6-.7-1.6-.7s1.1.7 3.4 1.4l-.9 1.6C7.8 18.6 5.8 17.9 3.8 16.5z"/><circle cx="8.8" cy="12.5" r="1.2" fill="#5865f2" stroke="none"/><circle cx="15.2" cy="12.5" r="1.2" fill="#5865f2" stroke="none"/>', "#5865f2"),
+    baidu: refSvg('<circle cx="7" cy="8" r="1.8"/><circle cx="12" cy="6.2" r="1.8"/><circle cx="17" cy="8" r="1.8"/><path d="M12 11.5c3 0 5.5 2.2 5.5 4.7 0 1.9-1.6 3.3-3.7 3.3-1.2 0-2-.4-3.6-.4s-2.4.4-3.6.4c-2.1 0-3.7-1.4-3.7-3.3 0-2.5 2.5-4.7 5.5-4.7z"/>', "#306eff"),
+    weibo: refSvg('<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/>', "#e6162d"),
+    snapchat: refSvg('<path d="M12 3.5c3 0 5 2.2 5 5.4 0 1.2.1 2.3.4 3.3l2.1 1.4-2.3 1c.3.8.2 1.6-.6 1.9-.9.4-2-.2-2.9.2-.7.3-1 .8-1.7.8s-1-.5-1.7-.8c-.9-.4-2 .2-2.9-.2-.8-.3-.9-1.1-.6-1.9l-2.3-1 2.1-1.4c.3-1 .4-2.1.4-3.3 0-3.2 2-5.4 5-5.4z"/>', "#c9a227"),
+    twitch: refSvg('<path d="M5 3.5h15v10l-4 4h-4l-2.5 2.5H7v-2.5H5z"/><path d="M10.5 8v4M15.5 8v4"/>', "#9146ff"),
+    unknown: refSvg('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5S9.6 5.8 12 3.5z"/>', "currentColor")
+  };
+  /* 기록값(꼬리표 instagram/ko 또는 도메인 instagram.com 등)을 플랫폼 키로 바꿉니다 */
+  function refPlatform(raw) {
+    var v = String(raw || "direct").toLowerCase().trim();
+    var lang = "";
+    var slash = v.indexOf("/");
+    if (slash >= 0) {
+      var tail = v.slice(slash + 1);
+      if (["ko", "zh-cn", "zh-tw", "en"].indexOf(tail) >= 0) lang = tail === "ko" ? "ko" : tail === "en" ? "en" : tail === "zh-cn" ? "简" : "繁";
+      v = v.slice(0, slash);
+    }
+    if (!v || v === "direct" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia", lang: lang };
+    var rules = [
+      ["instagram", "instagram"], ["youtube", "youtube"], ["youtu.be", "youtube"],
+      ["tiktok", "tiktok"], ["xiaohongshu", "xiaohongshu"], ["rednote", "xiaohongshu"],
+      ["threads", "threads"], ["facebook", "facebook"], ["fb.com", "facebook"],
+      ["blog.naver", "blog"], ["naver", "naver"], ["google", "google"],
+      ["kakao", "kakao"], ["whatsapp", "whatsapp"], ["telegram", "telegram"], ["t.me", "telegram"],
+      ["pinterest", "pinterest"], ["reddit", "reddit"], ["linkedin", "linkedin"],
+      ["douyin", "douyin"], ["bilibili", "bilibili"], ["wechat", "wechat"], ["weixin", "wechat"],
+      ["line.me", "line"], ["discord", "discord"], ["baidu", "baidu"], ["weibo", "weibo"],
+      ["snapchat", "snapchat"], ["twitch", "twitch"], ["t.co", "x"], ["twitter", "x"], ["x.com", "x"]
+    ];
+    for (var i = 0; i < rules.length; i++) if (v.indexOf(rules[i][0]) >= 0) return { key: rules[i][1], lang: lang };
+    if (REF_ICONS[v]) return { key: v, lang: lang };
+    return { key: "unknown", lang: lang, host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
+  }
+  /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 아이콘으로 표시 */
   function fillReferrerLine(rpc, selector, label) {
     return request("POST", rpc, {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) return;
       var rows = Array.isArray(res.data) ? res.data : [];
-      var parts = [];
+      var merged = {}, order = [];
       for (var i = 0; i < rows.length; i++) {
-        var name = String(rows[i].referrer || "direct").replace(/[<>&"]/g, "");
-        parts.push(name + " " + Number(rows[i].n || 0).toLocaleString());
+        var p = refPlatform(rows[i].referrer);
+        var mk = p.key + "|" + p.lang + "|" + (p.host || "");
+        if (!merged[mk]) { merged[mk] = { p: p, n: 0 }; order.push(mk); }
+        merged[mk].n += Number(rows[i].n || 0);
+      }
+      order.sort(function (a, b) { return merged[b].n - merged[a].n; });
+      var parts = [];
+      for (var k = 0; k < order.length; k++) {
+        var m = merged[order[k]];
+        var sub = m.p.lang ? '<span class="ref-lang">' + m.p.lang + "</span>" : (m.p.host ? '<span class="ref-lang">' + m.p.host + "</span>" : "");
+        parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
       var html = label + (parts.length ? " " + parts.join(" · ") : " 기록 없음");
       var els = document.querySelectorAll(selector);
-      for (var j = 0; j < els.length; j++) { els[j].textContent = html; els[j].hidden = false; }
+      for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
   }
   function fillReferrerStats() {
@@ -563,19 +635,10 @@ window.TeaFaiSupabase = (function () {
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     return lang ? String(lang).replace(/"/g, "") : "ko";
   }
-  var UNKNOWN_LABEL = {
-    ko: "미확인", en: "Unknown", "zh-CN": "未知", "zh-TW": "未知",
-    ja: "不明", yue: "未知", hi: "अज्ञात", es: "Desconocido",
-    ar: "غير معروف", fr: "Inconnu", ru: "Неизвестно", ind: "Tidak diketahui",
-    tur: "Bilinmiyor", vi: "Không rõ", th: "ไม่ทราบ", ms: "Tidak diketahui",
-    de: "Unbekannt"
-  };
-  function countryName(code) {
-    if (code === "XX") return UNKNOWN_LABEL[currentLang()] || UNKNOWN_LABEL.en;
-    if (code === "AU" && currentLang() === "ko") return "호주";
-    try {
-      return new Intl.DisplayNames([currentLang()], { type: "region" }).of(code) || code;
-    } catch (e) { return code; }
+  /* 방문 국가는 국기만 표시하고 국명은 쓰지 않습니다(2026-12-14 CHOI 지시) */
+  function flagEmoji(code) {
+    if (!/^[A-Z]{2}$/.test(code || "")) return "";
+    return String.fromCodePoint(0x1F1E6 + code.charCodeAt(0) - 65, 0x1F1E6 + code.charCodeAt(1) - 65);
   }
   function countrySuffix(list) {
     var rows = (list || []).slice();
@@ -584,8 +647,8 @@ window.TeaFaiSupabase = (function () {
       if (rows[i].country === "KR") { kr = Number(rows[i].n || 0); rows.splice(i, 1); }
       else if (!rows[i].country || rows[i].country === "XX") { rows.splice(i, 1); }
     }
-    var parts = [countryName("KR") + " " + kr.toLocaleString()];
-    for (var j = 0; j < rows.length; j++) parts.push(countryName(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
+    var parts = ['<span class="visit-flag">' + flagEmoji("KR") + "</span> " + kr.toLocaleString()];
+    for (var j = 0; j < rows.length; j++) parts.push('<span class="visit-flag">' + flagEmoji(rows[j].country) + "</span> " + Number(rows[j].n || 0).toLocaleString());
     return " (" + parts.join(" · ") + ")";
   }
   function sumKnown(list, fallback) {

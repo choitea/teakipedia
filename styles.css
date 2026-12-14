@@ -1553,6 +1553,13 @@ a {
   opacity: 0.85;
 }
 
+/* 방문 국가 국기 · 유입 플랫폼 아이콘(2026-12-14 CHOI 지시) */
+.visit-flag { font-size: 1.15em; vertical-align: -0.08em; }
+.ref-item { white-space: nowrap; }
+.ref-ico { width: 1.15em; height: 1.15em; vertical-align: -0.22em; }
+.ref-ico-img { border-radius: 3px; }
+.ref-lang { font-size: 0.72em; vertical-align: 0.35em; margin-left: 1px; opacity: 0.85; }
+
 .global-footer .biz-contact {
   font-size: 14px;
 }
