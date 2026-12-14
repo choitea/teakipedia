@@ -372,7 +372,7 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 제조사 회원: 자사 제품(찻잎·티백·다구) 등록 ---------- */
   function submitMakerProduct(entry) {
     var e = entry || {};
-    var lines = ["[다원 제품 · 검수 대기] " + (e.kind || "leaf"), "[등록 대상] 잎차 데이터베이스+스토어 동시 등록"];
+    var lines = ["[다원 제품 · 검수 대기] " + (e.kind || "leaf"), "[등록 대상] 스토어 전용 (잎차 DB는 운영진만)"];
     if (e.maker) lines.push("[다원] " + e.maker);
     if (e.storeUrl) lines.push("판매 링크: " + e.storeUrl);
     if (e.price) lines.push("가격: " + e.price + "원");
