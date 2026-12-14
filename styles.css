@@ -8170,6 +8170,24 @@ h3 {
   width: 30px;
   height: 30px;
 }
+/* 웹 넓은 화면에서는 닫힌 카드도 저장 아이콘을 공유 왼쪽 옆에 나란히
+   둡니다 (2026-12-14 CHOI). 모바일/앱 좁은 화면 배치는 그대로입니다. */
+@media (min-width: 900px) {
+  .tea-card:not(.open) .tea-save {
+    left: auto;
+    right: 54px;
+  }
+  .tea-card:not(.open) .tea-head {
+    padding-right: 96px;
+  }
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+    left: auto;
+    right: 46px;
+  }
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+    padding-right: 84px;
+  }
+}
 
 /* 잎차 사진 표시 규칙 (2026-12-14 CHOI): 흰 바탕에 둥근 원 안에 찻잎 */
 .tea-thumb {
