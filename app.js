@@ -3220,6 +3220,56 @@
       });
     });
   }
+  /* 관능 평가표 — 회원 시음 리뷰(커뮤니티)의 향·맛 평가 평균을
+     차 상세의 보관·구매 다음, 연관 차종 앞에 보여 줍니다.
+     향 먼저, 그 다음 맛. 서버 글은 늦게 도착할 수 있어 도착하면 다시 채웁니다. */
+  function sensoryHtml(item) {
+    var hiddenIds = loadHidden();
+    var seen = {}, sum = {}, count = 0;
+    allPosts().forEach(function (post) {
+      if (!post || post.seed || post.type !== "review") return;
+      if (isPostHidden(post.id, hiddenIds)) return;
+      var match = post.teaId === item.id ||
+        (!post.teaId && String(post.teaName || "").trim() === item.name);
+      if (!match || seen[post.id]) return;
+      var scores = normRadar(post.radar, post.flavors);
+      var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
+      if (!has) return;
+      seen[post.id] = true;
+      count++;
+      Object.keys(scores).forEach(function (k) { sum[k] = (sum[k] || 0) + scores[k]; });
+    });
+    var avg = {};
+    RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
+      avg[a.id] = count ? (sum[a.id] || 0) / count : 0;
+    }); });
+    var title = lang === "ko" ? "관능 평가표" : "Sensory profile";
+    var note = count
+      ? (lang === "ko"
+          ? "회원 시음 리뷰 " + count + "건의 평균입니다."
+          : "Average of " + count + (count === 1 ? " member review." : " member reviews."))
+      : (lang === "ko"
+          ? "아직 회원 평가가 없어요. 시음 리뷰에서 향과 맛을 평가하면 평균이 여기에 나타납니다."
+          : "No member reviews yet. Rate aroma and taste in a tasting review and the average will appear here.");
+    return '<div class="detail sensory-detail"><h4>' + esc(title) + "</h4>" +
+      flavorRadarHtml(avg, false, null, true) +
+      '<p class="sensory-note">' + esc(note) + "</p></div>";
+  }
+  function fillSensory(card) {
+    if (!card) return;
+    var slot = card.querySelector("[data-sensory-slot]");
+    if (!slot) return;
+    var item = D.byId(slot.getAttribute("data-sensory-slot"));
+    if (!item || item.kind === "group") return;
+    loadRemotePosts();
+    slot.innerHTML = sensoryHtml(item);
+  }
+  function refreshSensory() {
+    $$("[data-sensory-slot]").forEach(function (slot) {
+      var card = slot.closest(".tea-card");
+      if (card && card.classList.contains("open")) fillSensory(card);
+    });
+  }
   window.addEventListener("popstate", function (e) {
     var st = e.state || {};
     if (st.teafaiTeaBack) {
@@ -3864,6 +3914,7 @@
       (isGroup ? "" : makerProvidedHtml(item)) +
       (isGroup ? "" : marksHtml(item)) +
       detailHtml +
+      (isGroup ? "" : '<div data-sensory-slot="' + item.id + '"></div>') +
       (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
       (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
@@ -4003,6 +4054,7 @@
         }
         guideState.open = id;
         ensureReadingForGuide();
+        fillSensory(card);
         fillRelated(card);
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
@@ -4050,7 +4102,7 @@
       });
     });
 
-    if (guideState.open) fillRelated(list.querySelector('[data-tea="' + guideState.open + '"]'));
+    if (guideState.open) { var openCard = list.querySelector('[data-tea="' + guideState.open + '"]'); fillSensory(openCard); fillRelated(openCard); }
     watchTeaMasonry(list);
     updateChipSpy();
   }
@@ -8534,6 +8586,7 @@
             return p.id && !localIds[p.id] && p.nickname !== "__api_usage__";
           });
           renderPostList();
+          refreshSensory();
         }
       })
       .catch(function () {
