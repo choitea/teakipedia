@@ -439,6 +439,28 @@ window.TEAFaiCulture = [
      "h": "Koreaanse thee per regio",
      "p": "Boseong, Hadong en Jeju zijn de bekendste theegebieden van Korea. Boseong neemt een groot deel van de binnenlandse groene thee voor zijn rekening, Hadong staat bekend om wilde theevelden langs de Seomjin-rivier en handgeroosterde thee, en Jeju om vulkanische asgrond en een maritiem klimaat. Zelfs binnen groene thee veranderen herkomst en verwerking het aroma, dus het noemen van de regio bij het serveren van thee verrijkt het gesprek."
     }
+   ],
+   "pl": [
+    {
+     "h": "Charye, obrzęd ofiarowania herbaty",
+     "p": "Koreański obrzęd ku czci przodków zwany charye (차례) powszechnie wywodzi się ze zwyczaju ofiarowania herbaty przodkom. W świątyniach, na dworze oraz w domach uczonych za czasów Goryeo i Joseon herbatę starannie przygotowywano, witając gości i oddając cześć przodkom. Herbata nigdy nie była tylko napojem; była sposobem przekazywania uczuć."
+    },
+    {
+     "h": "Podstawowy przebieg darye",
+     "p": "Najpierw zagotuj wodę i ogrzej gorącą wodą dzbanek oraz czarki. Włóż liście do ogrzanego dzbanka, zalej wodą o odpowiedniej temperaturze i pozwól herbacie się zaparzyć. Nalewając, wlewaj na przemian niewielkie ilości do czarek, aby każda miała jednakową moc."
+    },
+    {
+     "h": "Duch gościnności",
+     "p": "Sercem darye jest postawa, nie technika. Gospodarz przygotowuje wszystko, zanim gość usiądzie, i podaje czarkę obiema rękami. Gdy gość pije, gospodarz mówi niewiele i pozostaje cicho uważny, aby gość mógł skupić się na aromacie i smaku."
+    },
+    {
+     "h": "Codzienne darye dziś",
+     "p": "Dziś powszechnie praktykuje się uproszczone, codzienne darye. Z jednym dzbankiem i kilkoma czarkami w domu lub herbaciarni ludzie dzielą się herbatą jako czasem spokoju i rozmowy. Jeśli dopiero zaczynasz, wystarczy pilnować temperatury wody i czasu parzenia, aby podać dobrą czarkę."
+    },
+    {
+     "h": "Koreańska herbata według regionów",
+     "p": "Boseong, Hadong i Jeju to najbardziej znane koreańskie regiony herbaciane. Boseong odpowiada za dużą część krajowej herbaty zielonej, Hadong słynie z dzikich pól herbacianych nad rzeką Seomjin i herbaty prażonej ręcznie, a Jeju z gleby z popiołu wulkanicznego i klimatu morskiego. Nawet w obrębie herbaty zielonej pochodzenie i obróbka zmieniają aromat, dlatego nazwanie regionu przy podawaniu herbaty wzbogaca rozmowę."
+    }
    ]
   },
   "cat": "ceremony",
@@ -472,7 +494,8 @@ window.TEAFaiCulture = [
    "zh-TW": "從祭祀被稱為「茶禮」（차례）一詞便可看出，在韓國，茶與禮儀自古密不可分。本文介紹從燒水、溫壺到雙手奉茶的日常茶禮流程。",
    "pt": "Na Coreia, o chá e a etiqueta há muito caminham juntos: a palavra para o rito ancestral, charye, significa literalmente “rito do chá”. Este artigo percorre o fluxo do darye cotidiano, desde ferver a água até oferecer a xícara com as duas mãos.",
    "da": "I Korea har te og etikette længe været ét: ordet for et aneritual, charye, betyder bogstaveligt 'te-ritual'. Denne artikel gennemgår det daglige daryes forløb, fra vandet koges, til koppen bydes med begge hænder.",
-   "nl": "In Korea zijn thee en etiquette al lang één: het woord voor een voorouderritueel, charye, betekent letterlijk 'theeritueel'. Dit artikel volgt het verloop van de alledaagse darye, van het koken van het water tot het met beide handen aanbieden van het kopje."
+   "nl": "In Korea zijn thee en etiquette al lang één: het woord voor een voorouderritueel, charye, betekent letterlijk 'theeritueel'. Dit artikel volgt het verloop van de alledaagse darye, van het koken van het water tot het met beide handen aanbieden van het kopje.",
+   "pl": "W Korei herbata i etykieta od dawna stanowią jedność: nazwa obrzędu ku czci przodków, charye, dosłownie znaczy „obrzęd herbaciany”. Artykuł przedstawia przebieg codziennego darye, od zagotowania wody po podanie czarki obiema rękami."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -497,7 +520,8 @@ window.TEAFaiCulture = [
    "zh-TW": "韓國茶禮——敬茶之禮",
    "pt": "Darye coreano — A etiqueta de oferecer chá",
    "da": "Koreansk darye — etiketten ved at byde te",
-   "nl": "Koreaanse darye — De etiquette van het aanbieden van thee"
+   "nl": "Koreaanse darye — De etiquette van het aanbieden van thee",
+   "pl": "Koreańskie darye — etykieta podawania herbaty"
   }
  },
  {
@@ -847,6 +871,24 @@ window.TEAFaiCulture = [
      "h": "Gongfu-thee in cijfers",
      "p": "Bij gongfu wordt doorgaans een klein potje of een gaiwan van ongeveer 100 ml gebruikt, met veel blad en korte infusies van 10-30 seconden die over veel rondes worden gedeeld. De bladeren vullen vaak een derde tot de helft van het vat, en een goede oolong behoudt zijn aroma door vijf of zes infusies of meer. De eerste infusie wordt vaak weggegooid als spoeling om de bladeren te wekken, hoewel delicate theeën vanaf de eerste schenking kunnen worden gedronken."
     }
+   ],
+   "pl": [
+    {
+     "h": "Ojczyzna herbaty gongfu",
+     "p": "Herbata gongfu (工夫茶) rozwinęła się w Chaozhou w prowincji Guangdong oraz w regionie Minnan w południowym Fujian. Zapisy z czasów dynastii Qing już opisują herbatę gongfu z Chaozhou, a styl ten silnie wpłynął na praktykę herbacianą w całych Chinach i na Tajwanie."
+    },
+    {
+     "h": "„Gongfu” oznacza czas i troskę",
+     "p": "Tutaj gongfu nie oznacza sztuk walki. Oznacza poświęcenie czemuś czasu i umiejętności. Nazwa odzwierciedla troskę wkładaną w każdy krok: wybór dobrych liści, podgrzanie wody i parzenie w krótkich, powtarzanych zalaniach."
+    },
+    {
+     "h": "Małe naczynia, mocna herbata, wiele rund",
+     "p": "Parzenie gongfu używa dzbanka wielkości dłoni lub gaiwanu hojnie wypełnionego liśćmi, parzonego krótko i powtarzanego pięć lub więcej razy. Każde zalanie nieco zmienia aromat i smak, a kosztowanie tej zmiany runda po rundzie jest przyjemnością tego stylu."
+    },
+    {
+     "h": "Herbata gongfu w liczbach",
+     "p": "Parzenie gongfu zwykle używa małego dzbanka lub gaiwanu o pojemności około 100 ml, dużej ilości liści i krótkich parzeń trwających 10–30 sekund, dzielonych na wiele rund. Liście często wypełniają od jednej trzeciej do połowy naczynia, a dobry oolong zachowuje aromat przez pięć, sześć lub więcej zalań. Pierwsze zalanie często odrzuca się jako płukanie budzące liście, choć delikatne herbaty można pić już od pierwszego nalania."
+    }
    ]
   },
   "cat": "ceremony",
@@ -880,7 +922,8 @@ window.TEAFaiCulture = [
    "zh-TW": "源於潮州與閩南的工夫茶，用小壺或蓋碗把茶泡得濃醇，分作多次短泡慢慢品飲。本文介紹公道杯與聞香杯的作用，以及「工夫」二字的含義。",
    "pt": "Nascido em Chaozhou e no sul de Fujian, o chá gongfu prepara um chá forte em um bule minúsculo ou gaiwan e o compartilha em muitas infusões curtas. Conheça o papel da jarra da harmonia e da xícara de aroma, e por que “gongfu” significa tempo e cuidado.",
    "da": "Født i Chaozhou og det sydlige Fujian brygger gongfu-te stærk te i en lille kande eller gaiwan og deler den over mange korte udtræk. Lær, hvad retfærdighedskanden og aromakoppen gør, og hvorfor 'gongfu' betyder tid og omhu.",
-   "nl": "Ontstaan in Chaozhou en het zuiden van Fujian, zet gongfu-thee sterke thee in een piepklein potje of een gaiwan en deelt die over veel korte infusies. Ontdek wat de eerlijkheidskan en het aromakopje doen, en waarom 'gongfu' tijd en zorg betekent."
+   "nl": "Ontstaan in Chaozhou en het zuiden van Fujian, zet gongfu-thee sterke thee in een piepklein potje of een gaiwan en deelt die over veel korte infusies. Ontdek wat de eerlijkheidskan en het aromakopje doen, en waarom 'gongfu' tijd en zorg betekent.",
+   "pl": "Zrodzona w Chaozhou i południowym Fujian herbata gongfu parzy mocny napar w maleńkim dzbanku lub gaiwanie i dzieli go na wiele krótkich parzeń. Poznaj rolę dzbanka sprawiedliwości i czarki aromatycznej oraz dowiedz się, dlaczego „gongfu” oznacza czas i troskę."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -905,7 +948,8 @@ window.TEAFaiCulture = [
    "zh-TW": "中國工夫茶——小壺多泡，慢慢分享",
    "pt": "Chá gongfu chinês — Bules pequenos, muitas infusões",
    "da": "Kinesisk gongfu-te — små kander, mange udtræk",
-   "nl": "Chinese gongfu-thee — Kleine potjes, veel infusies"
+   "nl": "Chinese gongfu-thee — Kleine potjes, veel infusies",
+   "pl": "Chińska herbata gongfu — małe dzbanki, wiele parzeń"
   }
  },
  {
@@ -1347,6 +1391,28 @@ window.TEAFaiCulture = [
      "h": "Hoeveel matcha in een kom",
      "p": "Een kom matcha in sadō klopt gewoonlijk 1,5-2 g poeder in 60-80 ml water van 70-80°C. Dikke koicha gebruikt minder water en wordt bijna papachtig, terwijl dunne usucha tot een licht schuim wordt geklopt. De chasen is van gespleten bamboe; spoel hem af en droog hem na gebruik op een standaard, zodat hij zijn vorm behoudt."
     }
+   ],
+   "pl": [
+    {
+     "h": "Ubijanie matchy w czarze",
+     "p": "W sadō sproszkowaną matchę umieszcza się w czarze herbacianej (chawan), dodaje gorącą wodę i ubija bambusową miotełką (chasen), aż powstanie piana. Gospodarz przygotowuje herbatę przed każdym gościem, a najpierw podaje się sezonowy słodycz, aby zrównoważyć gorycz matchy."
+    },
+    {
+     "h": "Sen no Rikyū i wabi",
+     "p": "Sen no Rikyū, mistrz herbaty z XVI wieku, jest uznawany za twórcę, który udoskonalił styl wabi — odnajdywanie piękna w prostocie i niedoskonałości. Zamiast wystawnych przyborów cenił rustykalne czary i małe pokoje herbaciane, a sadō ukształtowało się jako droga dyscypliny umysłu."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Cenione powiedzenie ichi-go ichi-e (一期一會) oznacza, że to spotkanie zdarzy się tylko raz w życiu. Gospodarz wkłada całą troskę w okazję, która nigdy się nie powtórzy, a gość przyjmuje tę troskę z wdzięcznością, delektując się jedną czarą."
+    },
+    {
+     "h": "Podstawowe maniery gościa",
+     "p": "Otrzymując czarę, gość lekko się kłania, a następnie nieco obraca czarę na dłoni, aby nie pić z jej zdobionego przodu. Po wypiciu gość wyciera brzeg, podziwia czarę i dziękuje gospodarzowi. Znajomość tego prostego przebiegu w zupełności wystarczy na pierwsze doświadczenie."
+    },
+    {
+     "h": "Ile matchy w czarze",
+     "p": "Czara matchy w sadō zwykle ubija 1,5–2 g proszku w 60–80 ml wody o temperaturze 70–80°C. Gęsta koicha używa mniej wody i staje się niemal jak owsianka, natomiast rzadka usucha jest ubijana na lekką pianę. Chasen to rozszczepiony bambus; po użyciu wypłucz go i wysusz na podstawce, aby zachował kształt."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1379,7 +1445,8 @@ window.TEAFaiCulture = [
    "zh-TW": "日本茶道以茶碗調製抹茶待客，相傳由千利休確立了「侘」的美學。本文以入門角度介紹「一期一會」的心境與客人的基本禮儀。",
    "pt": "No sadō japonês, o matcha é batido em uma tigela de chá e servido a cada convidado. Este artigo apresenta a estética wabi de Sen no Rikyū, o espírito do ichi-go ichi-e e as boas maneiras básicas para convidados iniciantes.",
    "da": "I japansk sadō piskes matcha i en teskål og serveres til hver gæst. Denne artikel introducerer Sen no Rikyūs wabi-æstetik, ånden i ichi-go ichi-e og grundlæggende gæstemanerer for begyndere.",
-   "nl": "In de Japanse sadō wordt matcha in een theekom geklopt en aan elke gast geserveerd. Dit artikel introduceert Sen no Rikyū's wabi-esthetiek, de geest van ichi-go ichi-e en basisgastmanieren voor beginners."
+   "nl": "In de Japanse sadō wordt matcha in een theekom geklopt en aan elke gast geserveerd. Dit artikel introduceert Sen no Rikyū's wabi-esthetiek, de geest van ichi-go ichi-e en basisgastmanieren voor beginners.",
+   "pl": "W japońskim sadō matchę ubija się w czarze herbacianej i podaje każdemu gościowi. Artykuł przedstawia estetykę wabi Sen no Rikyū, ducha ichi-go ichi-e oraz podstawowe maniery gościa dla początkujących."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1404,7 +1471,8 @@ window.TEAFaiCulture = [
    "zh-TW": "日本茶道——一期一會的茶",
    "pt": "Sadō japonês — Uma tigela, um encontro",
    "da": "Japansk sadō — én kop, ét møde",
-   "nl": "Japanse sadō — Eén kom, één ontmoeting"
+   "nl": "Japanse sadō — Eén kom, één ontmoeting",
+   "pl": "Japońskie sadō — jedna czarka, jedno spotkanie"
   }
  },
  {
@@ -1846,6 +1914,28 @@ window.TEAFaiCulture = [
      "h": "Wat telt als hooggebergte-thee",
      "p": "Taiwanese hooggebergte-oolong betekent gewoonlijk thee die boven ongeveer 1.000 m wordt geteeld, uit gebieden als Alishan, Lishan en Dayuling. Hogere, koelere tuinen met grote verschillen tussen dag en nacht vertragen de groei en bevorderen doorgaans hartige diepte en bloemig aroma. Hoogte alleen beslist echter niet over kwaliteit; cultivar, verwerking en roosteren zijn net zo belangrijk."
     }
+   ],
+   "pl": [
+    {
+     "h": "Laoren cha, herbata dzielona powoli",
+     "p": "Laoren cha (老人茶, „herbata starszych”) było codziennym zwyczajem starszych ludzi gromadzących się pod drzewami lub okapami, aby zaparzyć oolong mocno w małym dzbanku i powoli się nim dzielić. Słowo „starsi” niesie postawę: herbaty nigdy się nie pośpiesza."
+    },
+    {
+     "h": "Do domu sztuki herbaty",
+     "p": "Gdy gospodarka Tajwanu rosła w latach 70. i 80. XX wieku, herbaciarnie poświęcone herbacie — chayiguan — mnożyły się, a sposób laoren cha udoskonalono w formalną „sztukę herbaty”. Dziś te herbaciarnie są miejscem, gdzie odwiedzający najczęściej doświadczają tajwańskiego oolonga."
+    },
+    {
+     "h": "Najpierw aromat, z czarką zapachową",
+     "p": "Tajwańska sztuka herbaty słynie z delektowania się aromatem przed smakiem. Zaparzoną herbatę wlewa się najpierw do wysokiej czarki zapachowej (wenxiangbei), a potem przelewa do czarki do picia; gość unosi następnie opróżnioną czarkę zapachową i wdycha pozostawiony zapach — sposób na pełne cieszenie się bogatym aromatem oolonga."
+    },
+    {
+     "h": "Mały dzbanek zisha, skoncentrowane łyki",
+     "p": "Zarówno laoren cha, jak i sztuka herbaty używają małego dzbanka z gliny zisha hojnie wypełnionego liśćmi, parzonego w krótkich, powtarzanych zalaniach. Czarki są maleńkie, ale każdy łyk jest skoncentrowany, a dzielenie się tym, jak smak zmienia się między zalaniami, jest radością tajwańskiego oolonga."
+    },
+    {
+     "h": "Co liczy się jako herbata wysokogórska",
+     "p": "Tajwański oolong wysokogórski zwykle oznacza herbatę uprawianą powyżej około 1000 m, z obszarów takich jak Alishan, Lishan i Dayuling. Wyższe, chłodniejsze ogrody o dużych wahaniach między dniem a nocą spowalniają wzrost i zwykle sprzyjają wytrawnej głębi oraz kwiatowemu aromatowi. Sama wysokość nie decyduje jednak o jakości; odmiana, obróbka i prażenie liczą się równie mocno."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1879,7 +1969,8 @@ window.TEAFaiCulture = [
    "zh-TW": "在台灣，用小紫砂壺把烏龍茶泡得濃醇、分著慢慢喝的「老人茶」文化，後來發展成茶藝館文化。本文介紹先用聞香杯聞香的獨特順序。",
    "pt": "Em Taiwan, os mais velhos costumavam se reunir para compartilhar oolong forte de pequenos bules de argila — um costume chamado laoren cha que se transformou nas atuais casas de arte do chá. Descubra o ritual de sentir primeiro o aroma, usando a xícara de fragrância.",
    "da": "I Taiwan samledes ældre engang for at dele stærk oolong fra små lerpotter — en skik kaldet laoren cha, som voksede til nutidens tekunsthuse. Opdag det aroma-først-ritual, der bruger duftkoppen.",
-   "nl": "In Taiwan kwamen ouderen ooit samen om sterke oolong uit piepkleine kleipotjes te delen — een gebruik genaamd laoren cha dat uitgroeide tot de theekunsthuizen van vandaag. Ontdek het aroma-eerst-ritueel met het geurkopje."
+   "nl": "In Taiwan kwamen ouderen ooit samen om sterke oolong uit piepkleine kleipotjes te delen — een gebruik genaamd laoren cha dat uitgroeide tot de theekunsthuizen van vandaag. Ontdek het aroma-eerst-ritueel met het geurkopje.",
+   "pl": "Na Tajwanie starsi ludzie gromadzili się kiedyś, aby dzielić się mocnym oolongiem z maleńkich glinianych dzbanków — zwyczaj zwany laoren cha, który przerodził się w dzisiejsze domy sztuki herbaty. Poznaj rytuał stawiający aromat na pierwszym miejscu, z użyciem czarki zapachowej."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -1904,7 +1995,8 @@ window.TEAFaiCulture = [
    "zh-TW": "台灣茶藝——從老人茶到茶藝館",
    "pt": "Arte do chá taiwanesa — Do laoren cha à casa de chá",
    "da": "Taiwanesisk tekunst — fra laoren cha til tehuset",
-   "nl": "Taiwanese theekunst — Van laoren cha tot het theehuis"
+   "nl": "Taiwanese theekunst — Van laoren cha tot het theehuis",
+   "pl": "Tajwańska sztuka herbaty — od laoren cha do herbaciarni"
   }
  },
  {
@@ -2346,6 +2438,28 @@ window.TEAFaiCulture = [
      "h": "Britse thee in cijfers",
      "p": "Een veel aangehaald cijfer stelt het Britse thee drinken op ongeveer 100 miljoen kopjes per dag. Afternoon tea zou in de jaren 1840 zijn begonnen met de hertogin van Bedford, die iets wilde om de tijd tot het diner te overbruggen. Zwarte thee wordt doorgaans sterk gezet met kokend water gedurende 3-5 minuten, en melk verzacht de wrangheid ervan."
     }
+   ],
+   "pl": [
+    {
+     "h": "Jak zaczęła się herbata popołudniowa",
+     "p": "W połowie XIX wieku w Wielkiej Brytanii zwyczaj picia herbaty z lekkim jedzeniem między obiadem a późną kolacją rozprzestrzenił się w społeczeństwie arystokratycznym i uważa się to za początek herbaty popołudniowej. Czarną herbatę parzy się mocno w dzbanku, nalewa do filiżanek i wykańcza mlekiem oraz cukrem do smaku. Ten mleczny, wyrazisty napar stał się charakterystycznym brytyjskim sposobem picia herbaty."
+    },
+    {
+     "h": "Trzy poziomy, w kolejności",
+     "p": "W hotelach i herbaciarniach herbata popołudniowa zwykle przybywa na trzypoziomowej paterze. Zwykła kolejność to zacząć od wytrawnych kanapek, na przykład z ogórkiem, na dolnym poziomie, przejść do scones z clotted cream i dżemem na środkowym, a zakończyć ciastami i małymi wypiekami na górze. To, czy na scone najpierw nakłada się krem, czy dżem, samo w sobie jest przyjazną regionalną rywalizacją."
+    },
+    {
+     "h": "Najpierw mleko czy herbata?",
+     "p": "W Wielkiej Brytanii toczy się długa, życzliwa debata o tym, czy mleko powinno trafić do filiżanki przed herbatą, czy po niej. Mówi się, że wlanie mleka najpierw chroniło delikatne porcelanowe filiżanki przed szokiem gorącej herbaty. Żaden sposób nie jest błędny; każde gospodarstwo domowe ma po prostu własny nawyk."
+    },
+    {
+     "h": "Codzienna przerwa na herbatę",
+     "p": "Oddzielnie od formalnej herbaty popołudniowej krótka przerwa na herbatę jest wpleciona w codzienne brytyjskie życie. Przerwanie pracy na kubek herbaty z torebki z mlekiem jest małym sygnałem, że czas odpocząć. Zaproponowanie gościowi najpierw filiżanki herbaty jest także podstawowym gestem brytyjskiej gościnności."
+    },
+    {
+     "h": "Brytyjska herbata w liczbach",
+     "p": "Powszechnie przytaczana liczba określa brytyjskie picie herbaty na około 100 milionów filiżanek dziennie. Mówi się, że herbata popołudniowa zaczęła się w latach 40. XIX wieku od księżnej Bedford, która chciała czegoś, co pozwoli jej przetrwać do kolacji. Czarną herbatę zwykle parzy się mocno wrzącą wodą przez 3–5 minut, a mleko łagodzi jej cierpkość."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2379,7 +2493,8 @@ window.TEAFaiCulture = [
    "zh-TW": "用茶壺濃泡紅茶，配牛奶和糖，再依序享用三明治、司康和蛋糕——這就是英式下午茶，還有日常生活中不可或缺的茶歇。",
    "pt": "Chá preto forte preparado no bule, servido com leite e açúcar, e o ritual de três andares de sanduíches, scones e bolos — além da pausa para o chá do dia a dia.",
    "da": "Stærk sort te brygget i en kande, serveret med mælk og sukker, og det treetagers ritual med sandwich, scones og kager — plus den daglige tepause.",
-   "nl": "Sterke zwarte thee gezet in een pot, geserveerd met melk en suiker, en het ritueel van drie etages met sandwiches, scones en gebak — plus de alledaagse theepauze."
+   "nl": "Sterke zwarte thee gezet in een pot, geserveerd met melk en suiker, en het ritueel van drie etages met sandwiches, scones en gebak — plus de alledaagse theepauze.",
+   "pl": "Mocna czarna herbata zaparzona w dzbanku, podawana z mlekiem i cukrem, oraz trzypoziomowy rytuał kanapek, scones i ciast — a także codzienna przerwa na herbatę."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2404,7 +2519,8 @@ window.TEAFaiCulture = [
    "zh-TW": "英國下午茶",
    "pt": "Chá da tarde britânico",
    "da": "Britisk eftermiddagste",
-   "nl": "Britse afternoon tea"
+   "nl": "Britse afternoon tea",
+   "pl": "Brytyjska herbata popołudniowa"
   }
  },
  {
@@ -2846,6 +2962,28 @@ window.TEAFaiCulture = [
      "h": "Turkse thee in cijfers",
      "p": "Türkiye staat vaak op de eerste plaats in theegebruik per hoofd van de bevolking, met cijfers boven 3 kg per persoon per jaar. De productie is gecentreerd rond Rize aan de Zwarte Zeekust. Omdat sterke thee naar smaak met heet water wordt verdund, kan het glas van elke gast worden aangepast aan de gewenste sterkte."
     }
+   ],
+   "pl": [
+    {
+     "h": "Çaydanlık: dzbanek o dwóch piętrach",
+     "p": "Turecką herbatę przygotowuje się w çaydanlıku, piętrowym zestawie dwóch czajników. Woda wrze w dolnym naczyniu; część z niej zwilża liście w mniejszym górnym naczyniu, które następnie parzy się powoli w parze na mocny koncentrat. Koncentrat wlewa się do szklanki i dopełnia gorącą wodą z dolnego naczynia, aby każdy pijący mógł dostosować moc do smaku."
+    },
+    {
+     "h": "Szklanki w kształcie tulipana bez uszek",
+     "p": "Herbatę podaje się w małych szklankach bez uszek. Ich zwężony, tulipanowy kształt ukazuje głęboką czerwoną barwę herbaty, a cienkie szkło daje wyraziste odczucie na ustach. Cukier zwykle podaje się w kostkach obok, zamiast mieszać go za gościa, wraz ze spodkiem i małą łyżeczką."
+    },
+    {
+     "h": "Najbardziej spragniony herbaty naród świata",
+     "p": "Turcja zalicza się do krajów o najwyższym spożyciu herbaty na osobę na świecie. Region Rize na wybrzeżu Morza Czarnego jest jej najbardziej znanym obszarem uprawy i dostarcza dużą część herbaty pitej w kraju. W wielu domach czajnik stoi na kuchence od śniadania do późnej nocy."
+    },
+    {
+     "h": "Symbol gościnności",
+     "p": "Niezależnie od tego, czy kupujesz coś w sklepie, odwiedzasz biuro, czy po raz pierwszy przybywasz do czyjegoś domu, najpierw pojawia się szklanka herbaty. Zaproponowanie herbaty jest najbardziej podstawowym powitaniem i sygnałem do rozpoczęcia rozmowy — mała, gorąca szklanka, która łączy ludzi."
+    },
+    {
+     "h": "Turecka herbata w liczbach",
+     "p": "Turcja często zajmuje pierwsze miejsce pod względem spożycia herbaty na osobę, przy liczbach powyżej 3 kg na osobę rocznie. Produkcja koncentruje się w Rize na wybrzeżu Morza Czarnego. Ponieważ mocną herbatę rozcieńcza się gorącą wodą do smaku, szklankę każdego gościa można dostosować do preferowanej mocy."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2878,7 +3016,8 @@ window.TEAFaiCulture = [
    "zh-TW": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，盛在沒有把手的鬱金香形玻璃杯裡，配上方糖。人均飲茶量居世界前列的土耳其，茶就是待客之道。",
    "pt": "Chá preparado forte em um çaydanlık empilhado, ajustado com água quente e servido com cubos de açúcar em copos de tulipa sem alça — hospitalidade em um país com o maior consumo de chá per capita do mundo.",
    "da": "Te brygget stærk i en stablet çaydanlık, justeret med varmt vand og serveret med sukkerknalder i håndtagsløse tulipanglas — gæstfrihed i et land med verdens højeste teforbrug pr. person.",
-   "nl": "Thee sterk gezet in een gestapelde çaydanlık, aangepast met heet water en geserveerd met suikerklontjes in tulpglazen zonder oor — gastvrijheid in een land met het hoogste theegebruik per persoon ter wereld."
+   "nl": "Thee sterk gezet in een gestapelde çaydanlık, aangepast met heet water en geserveerd met suikerklontjes in tulpglazen zonder oor — gastvrijheid in een land met het hoogste theegebruik per persoon ter wereld.",
+   "pl": "Herbata parzona mocno w piętrowym çaydanlıku, dostosowywana gorącą wodą i podawana z kostkami cukru w szklankach w kształcie tulipana bez uszek — gościnność w kraju o najwyższym na świecie spożyciu herbaty na osobę."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -2903,7 +3042,8 @@ window.TEAFaiCulture = [
    "zh-TW": "土耳其紅茶",
    "pt": "Çay turco",
    "da": "Tyrkisk çay",
-   "nl": "Turkse çay"
+   "nl": "Turkse çay",
+   "pl": "Turecki çay"
   }
  },
  {
@@ -3345,6 +3485,28 @@ window.TEAFaiCulture = [
      "h": "Wat er in atay gaat",
      "p": "Marokkaanse atay zet Chinese groene thee, vaak in gunpowder-stijl, met verse munt en veel suiker. Hij is opvallend zoet, en schenken van een hoogte vormt schuim, koelt de thee iets af en verspreidt het aroma. De drie glazen die aan een gast worden aangeboden, dragen spreekwoordelijke betekenissen van leven, liefde en dood."
     }
+   ],
+   "pl": [
+    {
+     "h": "Zielona herbata z miętą i cukrem",
+     "p": "Marokańskie atay zwykle przygotowuje się na bazie chińskiej zielonej herbaty gunpowder, parzonej w dzbanku ze świeżymi liśćmi mięty i dużą ilością cukru. Smak łączy chłodny zapach mięty z silną słodyczą, pije się je do posiłków lub po nich jako orzeźwienie. Podaje się je w małych, zdobionych szklankach."
+    },
+    {
+     "h": "Wysokie nalewanie i piana",
+     "p": "Atay nalewa się, trzymając dzbanek wysoko nad szklanką, cienkim strumieniem. W ten sposób powietrze miesza się z herbatą, a na wierzchu osiada delikatna piana; dobra piana jest znakiem dobrze przygotowanego dzbanka. Samo wysokie nalewanie jest małym przedstawieniem dla gościa — wyrazem troski."
+    },
+    {
+     "h": "Trzy szklanki dla gościa",
+     "p": "Maroko słynie ze zwyczaju ofiarowywania gościowi do trzech szklanek herbaty. Czas spędzony na piciu herbaty to czas bycia witanym, więc wypicie jednej szklanki i natychmiastowe wyjście może mijać się z sensem rytuału. Powiedzenie przypisuje trzem szklankom znaczenia — łagodność jak życie, siła jak miłość, gorycz jak śmierć."
+    },
+    {
+     "h": "Gościnność przez cały dzień",
+     "p": "Atay pojawia się nie tylko dla gości, lecz także przy rodzinnych posiłkach, podczas targowania się w sklepach i przy długich rozmowach z przyjaciółmi. Herbatę zwykle przygotowuje i nalewa głowa gospodarstwa domowego lub gospodarz, ponieważ samodzielne jej przygotowanie jest oznaką szacunku. W Maroku dzbanek herbaty jest zaproszeniem, aby wejść i odpocząć."
+    },
+    {
+     "h": "Co wchodzi w skład atay",
+     "p": "Marokańskie atay parzy chińską zieloną herbatę, często w stylu gunpowder, ze świeżą miętą i dużą ilością cukru. Jest wyraźnie słodkie, a nalewanie z wysokości tworzy pianę, lekko chłodzi herbatę i rozprzestrzenia aromat. Trzy szklanki ofiarowywane gościowi niosą przysłowiowe znaczenia życia, miłości i śmierci."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3377,7 +3539,8 @@ window.TEAFaiCulture = [
    "zh-TW": "在綠茶中加入新鮮薄荷和糖，高高舉起茶壺倒出泡沫，這是摩洛哥的待客儀式，也以向客人敬三杯茶的風俗聞名。",
    "pt": "Chá verde com hortelã fresca e açúcar, servido de altura para levantar espuma — o ritual marroquino de boas-vindas, famoso pelos três copos oferecidos a um convidado.",
    "da": "Grøn te med frisk mynte og sukker, hældt fra en højde for at rejse et skum — Marokkos velkomst-ritual, berømt for de tre glas, der bydes en gæst.",
-   "nl": "Groene thee met verse munt en suiker, van een hoogte geschonken om schuim te vormen — Marokko's welkomstritueel, beroemd om de drie glazen die aan een gast worden aangeboden."
+   "nl": "Groene thee met verse munt en suiker, van een hoogte geschonken om schuim te vormen — Marokko's welkomstritueel, beroemd om de drie glazen die aan een gast worden aangeboden.",
+   "pl": "Zielona herbata ze świeżą miętą i cukrem, nalewana z wysokości, aby powstała piana — marokański rytuał powitania, słynący z trzech szklanek ofiarowywanych gościowi."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -3402,7 +3565,8 @@ window.TEAFaiCulture = [
    "zh-TW": "摩洛哥薄荷茶",
    "pt": "Atay marroquino",
    "da": "Marokkansk atay",
-   "nl": "Marokkaanse atay"
+   "nl": "Marokkaanse atay",
+   "pl": "Marokańskie atay"
   }
  },
  {
@@ -3844,6 +4008,28 @@ window.TEAFaiCulture = [
      "h": "Binnenin een samovar",
      "p": "Een traditionele samovar verwarmt water met houtskool in een centrale schoorsteen, met een pot sterk theeconcentraat die bovenop warm wordt gehouden. Om te serveren gaat een beetje concentraat in het glas en wordt het verdund met heet water uit de samovar. Elektrische samovars zijn tegenwoordig gebruikelijk, en de heetwaterketel in een treinwagon is zijn afstammeling."
     }
+   ],
+   "pl": [
+    {
+     "h": "Samowar: czajnik, który sam się gotuje",
+     "p": "Samowar to metalowe naczynie, które gotuje wodę i utrzymuje ją gorącą; sama jego nazwa niesie rosyjskie znaczenie „samowrzący”. Tradycyjnie opalano go drewnem lub węglem drzewnym; dziś powszechne są wersje elektryczne. Z samowarem pośrodku stołu rodzina i goście gromadzili się wokół niego i spędzali długie godziny przy herbacie."
+    },
+    {
+     "h": "Zawarka: mocny koncentrat, rozcieńczany",
+     "p": "Rosyjska metoda zaczyna się od zawarki — liści herbaty zaparzonych bardzo mocno w małym dzbanku na koncentrat. Aby podać, wlewasz trochę zawarki do filiżanki i dopełniasz gorącą wodą z samowara, dostosowując moc do własnego smaku. Zaparz raz, a wiele osób może cieszyć się herbatą przez godziny, każda o preferowanej mocy."
+    },
+    {
+     "h": "Dżem i cukier między zębami",
+     "p": "Rosjanie tradycyjnie biorą łyżkę dżemu (warenje) do herbaty lub mieszają go z nią. Starszym zwyczajem było trzymanie kostki cukru między zębami i popijanie herbaty przez nią, pozwalając słodyczy przenikać stopniowo. Gorzkie i słodkie cieszone razem, w małych dawkach — kultura herbaty ukształtowana przez zimny kraj."
+    },
+    {
+     "h": "Samowar na szynach",
+     "p": "W kraju tak rozległym jak Rosja pociągi dalekobieżne były częścią życia, a herbata ich towarzyszką. W pociągach herbatę podawano w szklankach umieszczonych w metalowych uchwytach zwanych podstakannik, aby napój nie rozlewał się, gdy wagon się kołysał — obraz, który stał się kultowy. Nawet dziś gorąca szklanka herbaty pociesza pasażerów podczas długich rosyjskich podróży kolejowych."
+    },
+    {
+     "h": "Wnętrze samowara",
+     "p": "Tradycyjny samowar podgrzewa wodę węglem drzewnym w centralnym kominie, z dzbankiem mocnego koncentratu herbaty utrzymywanym w cieple na górze. Aby podać, trochę koncentratu trafia do szklanki i jest rozcieńczane gorącą wodą z samowara. Elektryczne samowary są dziś powszechne, a bojler gorącej wody w wagonie kolejowym jest ich potomkiem."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3876,7 +4062,8 @@ window.TEAFaiCulture = [
    "zh-TW": "用薩莫瓦爾燒水，把濃縮茶「扎瓦爾卡」稀釋著喝，這是俄羅斯的方式。還有配果醬、把方糖含在嘴裡喝茶的老風俗，以及長途火車上的薩莫瓦爾。",
    "pt": "Água mantida fervendo em um samovar, concentrado forte de zavarka diluído a gosto — o modo russo de tomar chá, com geleia ao lado, cubos de açúcar entre os dentes e o samovar como companheiro de longas viagens de trem.",
    "da": "Vand holdt i kog i en samovar, stærkt zavarka-koncentrat fortyndet efter smag — Ruslands måde at drikke te på, med marmelade ved siden af, sukkerknalder mellem tænderne og samovaren som ledsager på lange togrejser.",
-   "nl": "Water dat kokend wordt gehouden in een samovar, sterk zavarka-concentraat verdund naar smaak — Ruslands manier van thee, met jam ernaast, suikerklontjes tussen de tanden en de samovar als metgezel van lange treinreizen."
+   "nl": "Water dat kokend wordt gehouden in een samovar, sterk zavarka-concentraat verdund naar smaak — Ruslands manier van thee, met jam ernaast, suikerklontjes tussen de tanden en de samovar als metgezel van lange treinreizen.",
+   "pl": "Woda utrzymywana w stanie wrzenia w samowarze, mocny koncentrat zawarka rozcieńczany do smaku — rosyjski sposób na herbatę, z dżemem obok, kostkami cukru między zębami i samowarem jako towarzyszem długich podróży pociągiem."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -3901,7 +4088,8 @@ window.TEAFaiCulture = [
    "zh-TW": "俄羅斯的薩莫瓦爾",
    "pt": "O samovar da Rússia",
    "da": "Ruslands samovar",
-   "nl": "Ruslands samovar"
+   "nl": "Ruslands samovar",
+   "pl": "Rosyjski samowar"
   }
  },
  {
@@ -5399,6 +5587,80 @@ window.TEAFaiCulture = [
      "h": "Theeservies kiezen op volume",
      "p": "Volume vormt smaak. Voor solo gongfu zetten werkt 100-150 ml goed; voor twee mensen 150-200 ml; een theepot voor zwarte theezakjesthee is comfortabel bij 400-600 ml. Gebruik ongeveer 2-3 g blad per 100 ml water en schaal het blad met de vatgrootte om de sterkte gelijk te houden. Beginnen met één gaiwan of klein potje en stukken toevoegen voor de theeën die je het meest drinkt, voorkomt dure fouten."
     }
+   ],
+   "pl": [
+    {
+     "h": "Dlaczego jest tak wiele sposobów parzenia herbaty?",
+     "p": "Te same liście smakują inaczej w różnych naczyniach. Każde narzędzie inaczej utrzymuje ciepło, daje liściom inną ilość miejsca do rozwinięcia się i odcedza na własny sposób — więc każda kultura herbaty wykształciła naczynie pasujące do jej herbaty. Przewodnik omawia zaparzacze, których ludzie faktycznie używają dziś, w kolejności popularności."
+    },
+    {
+     "h": "1. Kubek i zaparzacz — najpowszechniejszy napar ze wszystkich",
+     "p": "Więcej herbaty parzy się prawdopodobnie w kubku niż w czymkolwiek innym. Koszykowy zaparzacz zawieszony wewnątrz kubka, wypełniony liśćmi i wyjmowany po zakończeniu parzenia, jest prosty do mycia i dokładny dla jednej filiżanki; torebka herbaty jest rozwinięciem tego samego pomysłu. Liście upchane w małym kulistym zaparzaczu nie mogą się prawidłowo rozwinąć, więc dla herbaty sypkiej lepszym narzędziem jest przestronny koszyk wypełniający kubek. Dla większości ludzi rozpoczynających herbatę sypką w domu lub przy biurku jest to pierwsze posiadane naczynie herbaciane."
+    },
+    {
+     "h": "2. Dzbanek — naczynie do dzielenia się",
+     "p": "Zachodni dzbanek jest sercem kultury czarnej herbaty: porcelanowy lub stalowy korpus z wbudowanym sitkiem, parzący kilka filiżanek naraz do dzielenia się, czasem pod pokrowcem utrzymującym ciepło. Duże dzbanki angielskiej herbaty popołudniowej są klasycznym przykładem. Liście swobodnie pływają w dzbanku, więc smak wychodzi równomiernie i sprawdza się, gdy potrzeba wielu filiżanek. Kompromisem jest objętość — to inny świat niż parzenie gongfu, gdzie jeden mały dzbanek zaparza się wiele razy dla jednej lub dwóch osób."
+    },
+    {
+     "h": "3. Gaiwan — podstawowe naczynie chińskiej herbaty",
+     "p": "Pokrywka, czarka i spodek: gaiwan jest najbardziej podstawowym zaparzaczem w chińskiej herbacie. Przechyl pokrywkę i nalewaj przez szczelinę, a może zaparzyć niemal wszystko — oolong, herbatę zieloną, białą lub czarną. Unoszenie pokrywki, aby powąchać aromat na niej, jest częścią oceny herbaty, a ponieważ gaiwan pokazuje smak herbaty, nie dodając nic od siebie, jest także standardowym naczyniem do degustacji i oceny. Łatwo go myć, ale na początku napełniaj go tylko do około 80 procent — pełny po brzegi gaiwan jest gorący do trzymania."
+    },
+    {
+     "h": "Używanie gaiwanu — ogrzewanie, nalewanie i ciepło",
+     "p": "Trzy części gaiwanu niosą starą symbolikę: pokrywka to niebo, spodek to ziemia, a czarka między nimi to człowiek — stąd jego inna nazwa, czarka trzech mocy (三才碗). Aby zaparzyć, najpierw ogrzej gaiwan gorącą wodą i wylej ją, a następnie dodaj liście; około jednej trzeciej objętości czarki to dobra ilość początkowa. Wlej wodę, przykryj, parz krótko i zbierz pianę z powierzchni pokrywką. Aby nalać, przechyl pokrywkę, aby otworzyć małą szczelinę, trzymaj brzeg czarki między kciukiem a palcem środkowym, palcem wskazującym dociskając pokrywkę, i przechyl nadgarstek — napar wypływa, a liście zostają za pokrywką. Jeśli trzymanie wydaje się zbyt gorące, zwykle przyczyną jest przepełnienie: napełniaj tylko do około 80 procent, a jeśli nadal jest gorąco, podnieś cały gaiwan za spodek. Gaiwan, którego brzeg lekko wywija się na zewnątrz, pozostaje też chłodniejszy przy opuszkach palców, co czyni go dobrym elementem dla początkujących. Łatwy do mycia i otwarty do obserwowania, jak liście się rozwijają, gaiwan jest najbardziej polecanym pierwszym naczyniem ze wszystkich."
+    },
+    {
+     "h": "4. Piao yi bei — odcedzanie za naciśnięciem przycisku",
+     "p": "Piao yi bei (飄逸杯) to nowoczesny zaparzacz z Tajwanu. Liście i woda trafiają do górnej komory; gdy napar jest gotowy, naciśnięcie przycisku spuszcza napar przez filtr do czarki lub serwera poniżej, zostawiając liście. Ponieważ liście i woda rozdzielają się dokładnie w wybranym momencie, przeparzenie jest niemal niemożliwe, a obsługa jednym przyciskiem pasuje zarówno do biurka, jak i kuchni. Znajdując się między rytuałem herbaty gongfu a kompromisem torebki herbaty, jest szczególnie popularny wśród początkujących z herbatą sypką."
+    },
+    {
+     "h": "5. Prasa francuska — narzędzie do kawy, które parzy herbatę",
+     "p": "Prasa francuska została zaprojektowana do kawy, ale jest powszechnie używana do herbaty. Liście i gorąca woda spoczywają w szklanej zlewce, a następnie tłok — pręt z drobnym metalowym filtrem — jest wciskany, aby przytrzymać liście na dnie. Duża pojemność sprawia, że jest przydatna do herbaty mrożonej i herbat ziołowych w ilości. Jedna przestroga: nawet po wciśnięciu liście pozostają w kontakcie z wodą i nadal się ekstrahują, więc przelej wszystko do innego dzbanka lub filiżanek, gdy tylko się zaparzy, inaczej ostatnia filiżanka stanie się gorzka."
+    },
+    {
+     "h": "6. Dzbanek zisha — glina, która pamięta herbatę",
+     "p": "Dzbanek zisha to mały dzbanek wykonany z fioletowej gliny (紫砂) z Yixing w Chinach. Pozostawiona bez glazury, drobne pory gliny wchłaniają trochę aromatu herbaty przy każdym parzeniu, a dobrze używany dzbanek podobno z czasem zaokrągla smak swojej herbaty. Ta sama chłonność oznacza, że jeden dzbanek powinien być poświęcony jednej rodzinie herbaty — oolong w jednym, pu-erh w innym. Ich mały rozmiar pasuje do herbat parzonych wiele razy, a oddani pijący trzymają osobny dzbanek dla każdej ulubionej."
+    },
+    {
+     "h": "7. Kyusu i houhin — naczynia do japońskiej zielonej herbaty",
+     "p": "Kyusu (急須) to japoński dzbanek jednoręczny z bocznym uchwytem, ukształtowany wokół senchy i gyokuro — zielonych herbat parzonych krótko w chłodniejszej wodzie — a wiele ma drobną siatkę wbudowaną w dziobek, aby łapać małe liście. Houhin (宝瓶) to kyusu bez uchwytu, trzymany w dłoni do nalewania; ponieważ ciepło dociera bezpośrednio do dłoni, pomaga ocenić temperaturę wody i jest uwielbiany do parzenia wykwintnego gyokuro."
+    },
+    {
+     "h": "8. Tetsubin — żelazny czajnik do wody, nie herbaty",
+     "p": "Japoński tetsubin (鉄瓶) ściśle mówiąc wcale nie jest zaparzaczem, lecz żeliwnym czajnikiem do gotowania wody. Ciężkie żelazo doskonale utrzymuje ciepło, a woda z żelaznego czajnika od dawna ma opinię miękkiej. Wersje wyłożone emalią sprzedaje się do parzenia, ale w tetsubinie bez wyłożenia żelazo styka się z taninami herbaty i zmienia smak — klasyczna zasada brzmi: gotuj w nim wodę, a parz w czymś innym."
+    },
+    {
+     "h": "9. Naczynia do matchy — chawan, chasen, chashaku",
+     "p": "Matchy nie zaparza się, lecz ubija, więc jej narzędzia są inne. Proszek trafia do szerokiej, głębokiej chawan (czary herbacianej), a chasen — miotełka wyrzeźbiona z jednego kawałka bambusa rozszczepionego na drobne zęby — ubija ją na gładką pianę. Chashaku, smukła bambusowa łyżeczka, odmierza proszek, a małe sitko zapobiega grudkom. Czara jest zarówno naczyniem do parzenia, jak i filiżanką do picia."
+    },
+    {
+     "h": "10. Dzbanek sprawiedliwości i czarka — dzielenie się i wąchanie",
+     "p": "Gong dao bei, czyli dzbanek sprawiedliwości, najpierw przyjmuje zaparzoną herbatę z dzbanka, wyrównując jej moc przed wlaniem do czarek — sprawiedliwy dla każdego pijącego, jak obiecuje nazwa, aby pierwsza i ostatnia czarka smakowały tak samo. W tajwańskiej obsłudze gongfu wysoka czarka aromatyczna do wąchania jest łączona z małą czarką do picia, do której się ją przelewa. Same czarki też mają znaczenie: małe, cienkie czarki zbierają aromat, a białe wnętrze pokazuje prawdziwą barwę naparu."
+    },
+    {
+     "h": "11. Butelka do parzenia na zimno — parzenie przez czekanie",
+     "p": "Butelka z sitkiem w zakrętce, wypełniona liśćmi i zimną wodą i pozostawiona w lodówce na kilka godzin, przygotowuje herbatę parzoną na zimno. Bez gorącej wody gorycz pozostaje niska, a słodycz i aromat wysuwają się na pierwszy plan — letni ulubieniec dla herbaty zielonej, oolonga i ziołowych. Jest to mniej zaparzacz, a bardziej sposób czekania, ale jest prawdziwą metodą z własnym podejściem do czasu i temperatury."
+    },
+    {
+     "h": "Materiał zmienia smak — porcelana i szkło",
+     "p": "Porcelana ma gładką, niechłonną powierzchnię, więc nic z poprzedniej herbaty nie pozostaje w następnej filiżance — najbardziej wyrozumiały materiał dla początkującego parzącego wiele rodzajów herbaty w jednym naczyniu. Szkło pozwala obserwować barwę naparu i rozwijanie się liści, przyjemność przy herbatach zielonych i kwitnących, ale szybko traci ciepło i herbata szybko stygnie. Co do tego, które herbaty do nich pasują: porcelana nie kradnie aromatu, więc jest bezpieczna dla wszystkiego, od delikatnych herbat zielonych, białych i żółtych po czarną herbatę i oolong. Szkło najlepiej sprawdza się przy herbatach zielonych i białych oraz kwitnących, gdzie obserwowanie otwierania się liści i rozwoju barwy jest połową przyjemności; słabe utrzymywanie ciepła czyni je gorszym wyborem dla oolonga i herbat ciemnych, które potrzebują, aby woda pozostała gorąca."
+    },
+    {
+     "h": "Materiał zmienia smak — glina zisha i żelazo",
+     "p": "Glina zisha wchłania aromat i dlatego należy do jednej rodziny herbaty; siłą żelaza jest gotowanie wody. Ostatecznie każdy materiał ma własne zadanie: neutralność porcelany wiernie niesie smak, szkło daje przyjemność obserwowania, zisha rośnie wraz ze swoją herbatą, a żelazo przejmuje wodę. Jaka herbata, w jakim otoczeniu, decyduje o materiale. Zisha dobrze utrzymuje ciepło i zachowuje aromat, więc najlepiej łączy się z herbatami parzonymi gorąco i często — oolongiem i herbatami ciemnymi, takimi jak pu-erh — natomiast przy herbatach zielonych i białych, których delikatny zapach jest całym sensem, glina zabiera go zbyt wiele. Żelazo nie jest tak naprawdę materiałem do parzenia, ale miękka woda z żelaznego czajnika jest dobrą bazą dla wszystkich sześciu rodzin herbaty; w żelaznym dzbanku wyłożonym emalią używanym do parzenia najbezpieczniejszym wyborem są mocno parzone herbaty czarne i ciemne."
+    },
+    {
+     "h": "Jak rozmiar i kształt wpływają na napar",
+     "p": "Mały dzbanek utrzymuje wysoką proporcję liści do wody, koncentrując aromat — właściwy kształt do parzenia gongfu i wielu krótkich parzeń. Duży dzbanek parzy hojną ilość naraz dla stołu pijących. Sprawdź też praktyczne szczegóły: dziobek, który czysto ucina strumień, i dobrze dopasowana pokrywka liczą się równie mocno jak wygląd. Czarki podążają za tą samą logiką — małe, cienkie czarki zbierają aromat i pozwalają odczuć temperaturę każdego łyka."
+    },
+    {
+     "h": "Wybór pierwszych naczyń herbacianych",
+     "p": "Zacznij od porcelanowego gaiwanu lub małego porcelanowego dzbanka o pojemności około 100–150 ml i dwóch czarek. Neutralny materiał pokazuje każdą herbatę taką, jaka jest, a pielęgnacja jest łatwa. Jeśli dokładne oddzielenie liści od wody liczy się najbardziej, piao yi bei jest dobrym pierwszym wyborem; jeśli wygrywa prostota jednej filiżanki, niech będzie to koszykowy zaparzacz. Później, gdy twój świat herbaty się poszerzy, dodanie dedykowanego naczynia, takiego jak dzbanek zisha dla jednej rodziny herbaty, jest jedną z cichych przyjemności hobby."
+    },
+    {
+     "h": "Wybór naczyń według objętości",
+     "p": "Objętość kształtuje smak. Do samotnego parzenia gongfu dobrze działa 100–150 ml; dla dwóch osób 150–200 ml; dzbanek do czarnej herbaty z torebki jest wygodny przy 400–600 ml. Używaj około 2–3 g liści na 100 ml wody i skaluj liście wraz z rozmiarem naczynia, aby utrzymać równą moc. Zaczynanie od jednego gaiwanu lub małego dzbanka i dodawanie elementów do herbat, które pijesz najczęściej, pozwala uniknąć kosztownych błędów."
+    }
    ]
   },
   "cat": "ware",
@@ -5485,7 +5747,8 @@ window.TEAFaiCulture = [
    "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。",
    "pt": "Da caneca e do infusor ao gaiwan, ao bule de zisha, ao piao yi bei e à prensa francesa — cada recipiente para preparar chá, em ordem de popularidade, além de como o material e o tamanho mudam a xícara e como escolher sua primeira peça.",
    "da": "Fra kruset og sien til gaiwan, zisha-kanden, piao yi bei og stempelkanden — ethvert kar til at brygge te, i popularitetsrækkefølge, plus hvordan materiale og størrelse ændrer koppen, og hvordan du vælger dit første stykke.",
-   "nl": "Van de mok en het thee-ei tot de gaiwan, het zisha-potje, de piao yi bei en de Franse pers — elk vat om thee te zetten, in volgorde van populariteit, plus hoe materiaal en grootte het kopje veranderen en hoe je je eerste stuk kiest."
+   "nl": "Van de mok en het thee-ei tot de gaiwan, het zisha-potje, de piao yi bei en de Franse pers — elk vat om thee te zetten, in volgorde van populariteit, plus hoe materiaal en grootte het kopje veranderen en hoe je je eerste stuk kiest.",
+   "pl": "Od kubka i zaparzacza po gaiwan, dzbanek zisha, piao yi bei i prasę francuską — każde naczynie do parzenia herbaty, w kolejności popularności, a także jak materiał i rozmiar zmieniają napar oraz jak wybrać pierwszy element."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -5508,7 +5771,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶具全覽——所有泡茶的器具",
    "pt": "Utensílios de chá, todos eles — Cada recipiente para preparar chá",
    "da": "Teservice, det hele — ethvert kar til at brygge te",
-   "nl": "Theeservies, alles ervan — Elk vat om thee te zetten"
+   "nl": "Theeservies, alles ervan — Elk vat om thee te zetten",
+   "pl": "Naczynia herbaciane, wszystkie — każde naczynie do parzenia herbaty"
   }
  },
  {
@@ -5858,6 +6122,24 @@ window.TEAFaiCulture = [
      "h": "Een minimale startset",
      "p": "Je hebt niet meteen een volledige gongfu-set nodig. Een gaiwan of klein potje, een klein glazen kannetje in plaats van een eerlijkheidskopje, twee of drie kopjes en een kom om water op te vangen zijn genoeg om te beginnen. Een theeblad is handig, maar een diep dienblad is een goede vervanger. Bladhulpmiddelen zoals een theeschep verplaatsen bladeren zonder ze te pletten."
     }
+   ],
+   "pl": [
+    {
+     "h": "Taca herbaciana i dzbanek sprawiedliwości",
+     "p": "Taca herbaciana (chapan) to deska, na której stoi wszystko, zbudowana z odpływem, aby woda polewana na naczynia spływała do zbiornika poniżej. Pozwala to ogrzewać i płukać naczynia tam, gdzie siedzisz. Dzbanek sprawiedliwości (gongdaobei) to mały dzbanuszek, który najpierw przyjmuje zaparzoną herbatę, wyrównując jej moc przed podzieleniem między czarki, aby pierwsza nalana czarka smakowała tak samo jak ostatnia."
+    },
+    {
+     "h": "Czarka aromatyczna i czarka do degustacji",
+     "p": "Czarka aromatyczna to wysoka, wąska czarka: herbatę wlewa się do niej najpierw, a potem przelewa do czarki do degustacji i wącha zapach pozostawiony w pustej czarce aromatycznej. Czarka do degustacji to ta, z której faktycznie pijesz. To połączenie, spopularyzowane na Tajwanie, jest doskonałym sposobem docenienia warstwowego zapachu herbat oolong."
+    },
+    {
+     "h": "Narzędzia do obchodzenia się z liśćmi",
+     "p": "Pojemnik na herbatę (chahe) to małe naczynie w kształcie łopatki do prezentowania suchych liści gościom i wprowadzania ich do dzbanka, natomiast łyżka herbaciana (chaze) odmierza i przenosi liście. Igła herbaciana oczyszcza liście utknięte w dziobku, a szczypce służą do obchodzenia się z liśćmi i gorącymi czarkami. Każde narzędzie jest małe, ale razem utrzymują stół w porządku i bez pośpiechu."
+    },
+    {
+     "h": "Minimalny zestaw startowy",
+     "p": "Nie potrzebujesz od razu pełnego zestawu gongfu. Gaiwan lub mały dzbanek, mały szklany dzbanuszek zamiast czarki sprawiedliwości, dwie lub trzy czarki oraz miska do łapania wody wystarczą na początek. Taca herbaciana jest wygodna, ale głęboka taca dobrze ją zastępuje. Narzędzia do liści, takie jak łopatka herbaciana, przenoszą liście bez ich kruszenia."
+    }
    ]
   },
   "cat": "ware",
@@ -5890,7 +6172,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶盤、公道杯、聞香杯與品茗杯、茶荷與茶針——本文逐一講解工夫茶席上器具的名字和作用，也介紹在家簡易置備的方法。",
    "pt": "Bandeja de chá, jarra da harmonia, xícara de aroma e xícara de degustação, suporte de chá e agulha de chá — este guia explica cada utensílio da mesa de chá gongfu e mostra como montar uma versão simples em casa.",
    "da": "Tebakke, retfærdighedskande, aromakop og smagekop, teholder og tenål — denne guide forklarer hvert redskab på gongfu-tebordet og viser, hvordan man sammensætter en enkel version derhjemme.",
-   "nl": "Theeblad, eerlijkheidskan, aromakopje en proefkopje, theehouder en theenaald — deze gids legt elk hulpmiddel op de gongfu-theetafel uit en laat zien hoe je thuis een eenvoudige versie samenstelt."
+   "nl": "Theeblad, eerlijkheidskan, aromakopje en proefkopje, theehouder en theenaald — deze gids legt elk hulpmiddel op de gongfu-theetafel uit en laat zien hoe je thuis een eenvoudige versie samenstelt.",
+   "pl": "Taca herbaciana, dzbanek sprawiedliwości, czarka aromatyczna i czarka do degustacji, pojemnik na herbatę i igła herbaciana — przewodnik wyjaśnia każde narzędzie na stole gongfu i pokazuje, jak złożyć prostą wersję w domu."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -5915,7 +6198,8 @@ window.TEAFaiCulture = [
    "zh-TW": "工夫茶茶具套裝——每件器具的名字與作用",
    "pt": "O conjunto de chá gongfu — Nomes e funções de cada utensílio",
    "da": "Gongfu-tesættet — hvert redskabs navn og rolle",
-   "nl": "De gongfu-theeset — Namen en rollen van elk hulpmiddel"
+   "nl": "De gongfu-theeset — Namen en rollen van elk hulpmiddel",
+   "pl": "Zestaw do herbaty gongfu — nazwy i role każdego narzędzia"
   }
  },
  {
@@ -7576,6 +7860,81 @@ window.TEAFaiCulture = [
      "h": "Grove oxidatiebereiken",
      "p": "Oxidatie wordt vaak grof beschreven als groene thee 0%, wit 5-10%, geel 10-20%, oolong 10-70% en zwart 80-100%. Dit zijn benaderende richtlijnen die per maker en regio verschillen, en donkere thee wordt geclassificeerd op microbiële nafermentatie in plaats van oxidatie. Binnen oolong oxideren frisse geurige stijlen licht, terwijl Oriental Beauty veel meer oxideert."
     }
+   ],
+   "pl": [
+    {
+     "h": "Wszystkie z tej samej rośliny",
+     "p": "Herbaty, które wydają się zupełnie różne — zielona, czarna, oolong — wszystkie zaczynają w tym samym miejscu: liściach jednego gatunku, Camellia sinensis. Odmiana, gleba i sezon zbioru kształtują smak, ale o tym, jakim rodzajem herbaty stanie się liść, decyduje głównie sposób jego obróbki po zbiorze."
+    },
+    {
+     "h": "Utlenianie jest kluczem",
+     "p": "Po zerwaniu liścia rozpoczyna się utlenianie, gdy związki w jego wnętrzu reagują z powietrzem. Zielona herbata zatrzymuje je wcześnie poprzez gotowanie na parze lub prażenie na patelni, zachowując świeży, zielony charakter; czarna herbata jest zwijana i w pełni utleniana, co nadaje jej czerwonobrązową barwę i głębszy smak. Oolong zatrzymuje się gdzieś pośrodku, dlatego nazywa się go częściowo utlenianym."
+    },
+    {
+     "h": "Sześć rodzajów w skrócie",
+     "p": "Biała herbata jest najmniej obrabiana — młode pąki po prostu się więdnie i suszy, więc utlenia się tylko nieznacznie. Żółtą herbatę wytwarza się podobnie jak zieloną, ale dodaje etap układania wilgotnych liści w stos, co łagodzi smak. Ciemna herbata przechodzi po wytworzeniu mikrobiologiczną fermentację wtórną, a pu-erh jest najbardziej znanym przykładem. Razem sześć rodzajów to herbata zielona, biała, żółta, oolong, czarna i ciemna."
+    },
+    {
+     "h": "Dlaczego napoje ziołowe nie są „herbatą”",
+     "p": "Wiele codziennych napojów zwanych herbatą — herbata jęczmienna, rooibos, rumianek — w ogóle nie zawiera liści rośliny herbacianej. Ściśle mówiąc, są to napary ziołowe, odrębna kategoria od prawdziwej herbaty. Nie jest to ocena ich smaku, tylko różnica składników, a sprawdzanie etykiety jest dobrym nawykiem, który czyni świat herbaty jaśniejszym."
+    },
+    {
+     "h": "Każda rodzina w skrócie",
+     "p": "Wartości odniesienia niegdyś pokazywane na górze każdej rodziny w encyklopedii, zebrane tutaj: utlenianie, temperatura wody, proporcja liści do wody i czas pierwszego parzenia dla każdej rodziny."
+    },
+    {
+     "h": "Zielona herbata",
+     "p": [
+      "Wszystko decyduje się w ciągu 24 godzin od zbioru — wyścig z czasem.",
+      "Utlenianie 0% · Woda 70~80℃ · Liście · woda 2~3g / 200ml · Pierwsze parzenie 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Herbata oolong",
+     "p": [
+      "Sztuka półutleniania: zatrzymanie się dokładnie w pożądanym punkcie.",
+      "Utlenianie 15–70% · Woda 90~95℃ · Liście · woda 5~7g / 200ml · Pierwsze parzenie 45 s"
+     ]
+    },
+    {
+     "h": "Czarna herbata",
+     "p": [
+      "W pełni utleniona. Czerwona barwa i moc pozwalająca unieść mleko pochodzą stąd.",
+      "Utlenianie 80–95% · Woda 95~100℃ · Liście · woda 3~5g / 200ml · Pierwsze parzenie 3 min"
+     ]
+    },
+    {
+     "h": "Ciemna herbata · Pu-erh",
+     "p": [
+      "Czas nie jest tu okresem przydatności; jest składnikiem.",
+      "Utlenianie fermentacja wtórna · Woda 100℃ · Liście · woda 5g / 100ml · Pierwsze parzenie 20 s"
+     ]
+    },
+    {
+     "h": "Biała herbata",
+     "p": [
+      "Więdnąć i suszyć — to wszystko, więc jakość liścia ukazuje się bez zmian.",
+      "Utlenianie 5–10% · Woda 80~90℃ · Liście · woda 3~4g / 200ml · Pierwsze parzenie 2 min"
+     ]
+    },
+    {
+     "h": "Żółta herbata",
+     "p": [
+      "Jeden dodatkowy etap — zamknięte żółknięcie — daje najdelikatniejszą słodycz spośród sześciu rodzin herbat i jest z nich najrzadsza.",
+      "Utlenianie 10–20% · Woda 80~85℃ · Liście · woda 3g / 200ml · Pierwsze parzenie 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Herbata codzienna i ziołowa",
+     "p": [
+      "Ziarna, korzenie i owoce prażone lub suszone zamiast krzewu herbacianego oraz kwiaty i liście parzone takimi, jakie są — bez kofeiny, zawsze pod ręką.",
+      "Utlenianie brak · bez kofeiny · Woda 90~100℃ · Liście · woda 3g / 200ml · Pierwsze parzenie 5 min"
+     ]
+    },
+    {
+     "h": "Przybliżone zakresy utleniania",
+     "p": "Utlenianie często opisuje się w przybliżeniu jako zielona herbata 0%, biała 5–10%, żółta 10–20%, oolong 10–70%, a czarna 80–100%. Są to przybliżone wskazówki różniące się w zależności od producenta i regionu, a ciemną herbatę klasyfikuje się według mikrobiologicznej fermentacji wtórnej, a nie utleniania. W obrębie oolonga świeże, pachnące style utleniają się lekko, natomiast Oriental Beauty utlenia się znacznie bardziej."
+    }
    ]
   },
   "cat": "basics",
@@ -7606,7 +7965,8 @@ window.TEAFaiCulture = [
    "zh-TW": "從綠茶到黑茶，世上所有的茶都來自同一棵茶樹的葉子。本文講解氧化與加工方法的差異如何把茶分成六大類，以及代用茶為什麼不算真正的「茶」。",
    "pt": "Do chá verde ao chá escuro, todo chá verdadeiro começa como folha da mesma planta de chá. Este artigo explica como a oxidação e o processamento os dividem em seis tipos — e por que as infusões de ervas não são, estritamente falando, chá.",
    "da": "Fra grøn te til mørk te begynder enhver ægte te som et blad fra samme teplante. Denne artikel forklarer, hvordan oxidation og forarbejdning deler dem i seks sorter — og hvorfor urteudtræk strengt taget ikke er te.",
-   "nl": "Van groene thee tot donkere thee begint elke echte thee als een blad van dezelfde theeplant. Dit artikel legt uit hoe oxidatie en verwerking ze in zes soorten verdelen — en waarom kruideninfusies strikt genomen geen thee zijn."
+   "nl": "Van groene thee tot donkere thee begint elke echte thee als een blad van dezelfde theeplant. Dit artikel legt uit hoe oxidatie en verwerking ze in zes soorten verdelen — en waarom kruideninfusies strikt genomen geen thee zijn.",
+   "pl": "Od zielonej herbaty po herbatę ciemną, każda prawdziwa herbata zaczyna się jako liść tej samej rośliny herbacianej. Artykuł wyjaśnia, jak utlenianie i obróbka dzielą je na sześć rodzajów — oraz dlaczego napary ziołowe, ściśle mówiąc, nie są herbatą."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -7631,7 +7991,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶的六大類——同一片葉子，不同的茶",
    "pt": "Os seis tipos de chá — Uma folha, muitos chás",
    "da": "De seks tesorter — ét blad, mange teer",
-   "nl": "De zes soorten thee — Eén blad, veel theeën"
+   "nl": "De zes soorten thee — Eén blad, veel theeën",
+   "pl": "Sześć rodzajów herbaty — jeden liść, wiele herbat"
   }
  },
  {
@@ -8073,6 +8434,28 @@ window.TEAFaiCulture = [
      "h": "Hoeveel blad",
      "p": "De hoeveelheid blad doet er net zoveel toe als temperatuur en tijd. Een gebruikelijke basislijn is 2-3 g per 200 ml water; één theezakje is ruwweg 2 g. Voor korte, herhaalde gongfu-infusies kan het blad oplopen tot ongeveer 5 g per 100 ml. Als een thee zwak smaakt, verdiept een beetje meer blad toevoegen hem vaak met minder extra bitterheid dan langer trekken."
     }
+   ],
+   "pl": [
+    {
+     "h": "Dlaczego temperatura zmienia smak",
+     "p": "Im gorętsza woda, tym szybciej i pełniej rozpuszczają się związki w liściach. Składniki gorzkie i cierpkie w szczególności łatwo wydostają się w bardzo gorącej wodzie, więc zalanie wrzątkiem herbaty z młodych liści wysuwa gorycz przed słodycz i umami. Zbyt chłodna woda ma odwrotny problem: aromat i smak pozostają zamknięte, a napar smakuje płasko."
+    },
+    {
+     "h": "Zalecane temperatury według rodzaju herbaty",
+     "p": "Zielone herbaty z młodych liści zwykle parzy się w 70–80°C, a wykwintniejsze zielone herbaty często wymagają jeszcze chłodniejszej wody. Herbaty białe i żółte pasują do 80–90°C, natomiast oolong najlepiej otwiera się w gorącej wodzie około 90°C i powyżej. Herbaty czarne i ciemne mają twardsze, bardziej utlenione liście i potrzebują wody o temperaturze 95–100°C, tuż po zagotowaniu, aby smakować najlepiej."
+    },
+    {
+     "h": "Chłodzenie wody dzbankiem",
+     "p": "Przelanie świeżo zagotowanej wody do dzbanka chłodzącego lub pustego naczynia obniża jej temperaturę o mniej więcej dziesięć stopni przy każdym przelaniu. Bez termometru możesz dostosować liczbę przelań lub po prostu pozwolić wodzie postać krótko bez pokrywki. Dla zielonej herbaty bezpieczna kolejność to najpierw schłodzić wodę, a potem zalać nią liście."
+    },
+    {
+     "h": "Zasada czasu parzenia",
+     "p": "Zacznij krótko — każda herbata staje się gorzka i ostra, jeśli parzy się zbyt długo. W przypadku herbat parzonych kilka razy każde zalanie ekstrahuje mniej niż poprzednie, więc wydłużaj czas nieco przy każdej rundzie, o około dziesięć do dwudziestu sekund. Jeśli napar smakuje zbyt mocno, skróć czas; zbyt słabo, wydłuż go, a znajdziesz własny standard."
+    },
+    {
+     "h": "Ile liści",
+     "p": "Ilość liści liczy się równie mocno jak temperatura i czas. Powszechna podstawa to 2–3 g na 200 ml wody; jedna torebka herbaty to mniej więcej 2 g. Przy krótkich, powtarzanych zalaniach gongfu ilość liści może wzrosnąć do około 5 g na 100 ml. Jeśli herbata smakuje słabo, dodanie nieco więcej liści często pogłębia ją przy mniejszej dodatkowej goryczy niż dłuższe parzenie."
+    }
    ]
   },
   "cat": "basics",
@@ -8103,7 +8486,8 @@ window.TEAFaiCulture = [
    "zh-TW": "同一款茶，水溫和浸泡時間不同，味道可以完全不一樣。本文整理了各類茶的推薦水溫、水太燙會發澀的原因、用涼水壺降溫的方法，以及多次沖泡時延長時間的原則。",
    "pt": "O mesmo chá pode ter sabor completamente diferente dependendo da temperatura da água e do tempo de infusão. Este guia cobre as temperaturas recomendadas por tipo de chá, por que água quente demais deixa o chá amargo, como resfriar a água com uma jarra de resfriamento e como alongar cada reinfusão.",
    "da": "Den samme te kan smage helt forskelligt afhængigt af vandtemperatur og trækketid. Denne guide dækker anbefalede temperaturer efter tesort, hvorfor vand, der er for varmt, gør te bitter, hvordan man køler vand med en kølekande, og hvordan man forlænger hvert genudtræk.",
-   "nl": "Dezelfde thee kan volledig anders smaken afhankelijk van watertemperatuur en trektijd. Deze gids behandelt aanbevolen temperaturen per theesoort, waarom te heet water thee bitter maakt, hoe je water afkoelt met een afkoelkan en hoe je elke herhaalde trek verlengt."
+   "nl": "Dezelfde thee kan volledig anders smaken afhankelijk van watertemperatuur en trektijd. Deze gids behandelt aanbevolen temperaturen per theesoort, waarom te heet water thee bitter maakt, hoe je water afkoelt met een afkoelkan en hoe je elke herhaalde trek verlengt.",
+   "pl": "Ta sama herbata może smakować zupełnie inaczej w zależności od temperatury wody i czasu parzenia. Przewodnik omawia zalecane temperatury według rodzaju herbaty, dlaczego zbyt gorąca woda czyni herbatę gorzką, jak chłodzić wodę dzbankiem chłodzącym oraz jak wydłużać każde ponowne parzenie."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -8128,7 +8512,8 @@ window.TEAFaiCulture = [
    "zh-TW": "水溫與浸泡時間的基本常識",
    "pt": "Temperatura da água e tempo de infusão — O básico",
    "da": "Vandtemperatur og trækketid — det grundlæggende",
-   "nl": "Watertemperatuur en trektijd — De basis"
+   "nl": "Watertemperatuur en trektijd — De basis",
+   "pl": "Temperatura wody i czas parzenia — podstawy"
   }
  },
  {
@@ -8662,6 +9047,32 @@ window.TEAFaiCulture = [
      "h": "Cafeïne in cijfers",
      "p": "Cafeïne varieert sterk per thee en zetwijze, maar veel aangehaalde bereiken zijn ongeveer 40-70 mg voor een kopje zwarte thee van 240 ml, 20-45 mg voor groene thee en 80-120 mg voor koffie. Matcha kan ruwweg 60-70 mg per kom bereiken omdat het hele blad wordt geconsumeerd. Behandel deze als relatieve vergelijkingen, geen absolute waarden, aangezien zetten en individuele reactie variëren."
     }
+   ],
+   "pl": [
+    {
+     "h": "Tak, herbata ma kofeinę",
+     "p": "Herbata zawiera kofeinę, choć filiżanka herbaty zwykle ma jej mniej niż filiżanka kawy. Ilość znacznie różni się w zależności od herbaty i sposobu parzenia — mocno zaparzona filiżanka i lekko zaparzona mogą różnić się bardzo. Więc „herbata nie ma kofeiny” nie jest dokładne; „często łagodniejsza niż kawa” jest bliższe prawdy."
+    },
+    {
+     "h": "Teanina robi różnicę",
+     "p": "Herbata zawiera także aminokwas zwany teaniną, który łagodzi pobudzające działanie kofeiny. Dlatego wiele osób czuje się po herbacie spokojnie skupionych, a nie ostro pobudzonych jak po kawie. Teanina jest także źródłem wytrawnego smaku umami, więc herbaty bogate w teaninę — takie jak wykwintne zielone herbaty uprawiane w cieniu — zwykle smakują też głębiej."
+    },
+    {
+     "h": "Które herbaty mają więcej kofeiny",
+     "p": "Kofeina zwykle jest wyższa w młodych pąkach i młodych liściach, więc herbaty bogate w pąki oraz matcha, spożywana jako proszek z całego liścia, dostarczają jej stosunkowo więcej. Herbaty z łodyg lub grubych liści oraz herbaty prażone zwykle mają jej mniej. Ta sama herbata uwalnia też więcej kofeiny, gdy parzy się dłużej w gorętszej wodzie."
+    },
+    {
+     "h": "Dobre wieczorne wybory",
+     "p": "Jeśli jesteś wrażliwy na kofeinę, hojicha — prażona i niższa w kofeinie — jest dobrym wieczornym wyborem wśród prawdziwych herbat. Herbata jęczmienna, rooibos, rumianek i inne napary ziołowe w ogóle nie zawierają kofeiny i są łatwymi wyborami na noc. Jeśli nadal chcesz prawdziwej herbaty, zaparz ją lekko i w małej ilości oraz zostaw kilka godzin przed snem."
+    },
+    {
+     "h": "Mit pierwszego zalania",
+     "p": "Twierdzenie, że odrzucenie pierwszego zalania usuwa większość kofeiny, jest przesadą. Kofeina nie wypłukuje się w jednym płukaniu; nadal rozpuszcza się przez wiele zalań. Płukanie liści służy głównie zmyciu kurzu i obudzeniu liści — nie jest niezawodnym sposobem usunięcia kofeiny z herbaty."
+    },
+    {
+     "h": "Kofeina w liczbach",
+     "p": "Kofeina znacznie różni się w zależności od herbaty i parzenia, ale powszechnie przytaczane zakresy to około 40–70 mg dla 240 ml filiżanki czarnej herbaty, 20–45 mg dla zielonej herbaty i 80–120 mg dla kawy. Matcha może osiągać mniej więcej 60–70 mg na czarę, ponieważ spożywa się cały liść. Traktuj te liczby jako porównania względne, nie wartości bezwzględne, ponieważ parzenie i indywidualna reakcja się różnią."
+    }
    ]
   },
   "cat": "basics",
@@ -8694,7 +9105,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶裡也有咖啡因，但一般比咖啡少，而茶氨酸會讓它的作用變得柔和。本文講清哪些茶咖啡因較多、晚上適合喝什麼茶，以及關於第一泡的常見誤解。",
    "pt": "O chá também contém cafeína, mas geralmente menos que o café, e o aminoácido teanina suaviza seu efeito. Este artigo explica quais chás carregam mais cafeína, o que beber à noite e a verdade sobre a primeira infusão.",
    "da": "Te indeholder også koffein, men sædvanligvis mindre end kaffe, og aminosyren theanin blødgør dens virkning. Denne artikel forklarer, hvilke teer der bærer mere koffein, hvad man skal drikke om aftenen, og sandheden om det første udtræk.",
-   "nl": "Thee bevat ook cafeïne, maar gewoonlijk minder dan koffie, en het aminozuur theanine verzacht het effect ervan. Dit artikel legt uit welke theeën meer cafeïne bevatten, wat je 's avonds kunt drinken en de waarheid over de eerste infusie."
+   "nl": "Thee bevat ook cafeïne, maar gewoonlijk minder dan koffie, en het aminozuur theanine verzacht het effect ervan. Dit artikel legt uit welke theeën meer cafeïne bevatten, wat je 's avonds kunt drinken en de waarheid over de eerste infusie.",
+   "pl": "Herbata także zawiera kofeinę, ale zwykle mniej niż kawa, a aminokwas teanina łagodzi jej działanie. Artykuł wyjaśnia, które herbaty mają więcej kofeiny, co pić wieczorem oraz prawdę o pierwszym zalaniu."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -8719,7 +9131,8 @@ window.TEAFaiCulture = [
    "zh-TW": "咖啡因與茶氨酸——茶帶來的沉靜清醒",
    "pt": "Cafeína e teanina — A atenção calma do chá",
    "da": "Koffein og theanin — tees rolige årvågenhed",
-   "nl": "Cafeïne en theanine — Thee's kalme alertheid"
+   "nl": "Cafeïne en theanine — Thee's kalme alertheid",
+   "pl": "Kofeina i teanina — spokojna czujność herbaty"
   }
  },
  {
@@ -9161,6 +9574,28 @@ window.TEAFaiCulture = [
      "h": "Gevoel voor vochtigheid en temperatuur",
      "p": "Thee blijft het best goed in droge omstandigheden, ruwweg onder 50% vochtigheid, en geopende groene thee of matcha kan het best binnen een maand of twee worden opgemaakt. Matcha wordt na opening vaak gekoeld, maar laat het blik kamertemperatuur bereiken voordat je het opent om condensatie te vermijden. Theeën bedoeld om te rijpen, zoals pu-erh, worden weg van geuren bewaard zonder de luchtstroom volledig af te sluiten."
     }
+   ],
+   "pl": [
+    {
+     "h": "Pięć rzeczy, których herbata nie lubi",
+     "p": "Światło blaknie barwę i aromat herbaty, a wilgoć zaprasza pleśń i obce smaki. Kontakt z powietrzem podtrzymuje utlenianie i kradnie świeży zapach, natomiast suche liście tak łatwo wchłaniają otaczające zapachy, że przechowywanie herbaty obok przypraw lub kawy ją zepsuje. Wysokie temperatury także sprawiają, że aromat szybciej zanika."
+    },
+    {
+     "h": "Pojemnik i miejsce — podstawy",
+     "p": "Zasada brzmi: nieprzezroczysty, szczelny pojemnik trzymany w chłodnym i suchym miejscu. Podzielenie herbaty na małe pojemniki oznacza, że główny zapas otwiera się rzadziej, więc dłużej pozostaje pachnący. Kuchnie wahają się pod względem temperatury i wilgotności i są pełne zapachów jedzenia, więc szafka w innym pokoju jest lepszym domem dla twojej herbaty."
+    },
+    {
+     "h": "Jeśli chłodzisz w lodówce, uważaj",
+     "p": "Zielone herbaty i delikatne oolongi dłużej zachowują świeżość w lodówce, o ile zamknięcie jest naprawdę szczelne. Ale jeśli od razu otworzysz zimną herbatę, wilgoć z powietrza skrapla się na liściach, więc pozwól pojemnikowi wrócić do temperatury pokojowej przed otwarciem. Po otwarciu unikaj przenoszenia herbaty tam i z powrotem między lodówką a półką — trzymaj ją w chłodzie i zużyj w rozsądnie krótkim czasie."
+    },
+    {
+     "h": "Jak długo przechowuje się każdy rodzaj",
+     "p": "Zielona herbata szybko się zmienia, więc najlepiej zużyć ją w ciągu kilku miesięcy od otwarcia; czarna herbata jest trwalsza i dobrze przechowuje się przez rok lub dwa. Mocniej prażone oolongi przechowują się dłużej niż bardziej zielone. Ciemne herbaty, takie jak pu-erh, są wyjątkiem: cieszy się nimi ze względu na to, jak zmieniają się przez lata w temperaturze pokojowej przy pewnym przepływie powietrza, więc wentylacja liczy się bardziej niż szczelne zamknięcie."
+    },
+    {
+     "h": "Wyczucie wilgotności i temperatury",
+     "p": "Herbata najlepiej przechowuje się w suchych warunkach, mniej więcej poniżej 50% wilgotności, a otwartą zieloną herbatę lub matchę najlepiej zużyć w ciągu miesiąca lub dwóch. Matchę często chłodzi się w lodówce po otwarciu, ale pozwól puszce osiągnąć temperaturę pokojową przed otwarciem, aby uniknąć skraplania. Herbaty przeznaczone do starzenia, takie jak pu-erh, przechowuje się z dala od zapachów, bez całkowitego odcinania przepływu powietrza."
+    }
    ]
   },
   "cat": "basics",
@@ -9191,7 +9626,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。本文整理了避開這五樣東西的基本原則、密封罐的挑選方法、冷藏保存時的注意事項，以及各類茶大致的保存期限。",
    "pt": "O chá é frágil diante de luz, umidade, ar, odores e calor. Este guia cobre as regras básicas para manter o chá fresco, como escolher um recipiente hermético, o que observar na refrigeração e uma noção de quanto tempo cada tipo dura.",
    "da": "Te er skrøbelig over for lys, fugt, luft, lugte og varme. Denne guide dækker de grundlæggende regler for at holde te frisk, hvordan man vælger en lufttæt beholder, hvad man skal passe på med køling, og en fornemmelse af, hvor længe hver sort holder.",
-   "nl": "Thee is kwetsbaar tegenover licht, vocht, lucht, geuren en hitte. Deze gids behandelt de basisregels om thee vers te houden, hoe je een luchtdichte container kiest, waar je op moet letten bij koelen en een gevoel van hoe lang elke soort goed blijft."
+   "nl": "Thee is kwetsbaar tegenover licht, vocht, lucht, geuren en hitte. Deze gids behandelt de basisregels om thee vers te houden, hoe je een luchtdichte container kiest, waar je op moet letten bij koelen en een gevoel van hoe lang elke soort goed blijft.",
+   "pl": "Herbata jest krucha wobec światła, wilgoci, powietrza, zapachów i ciepła. Przewodnik omawia podstawowe zasady utrzymywania herbaty w świeżości, jak wybrać szczelny pojemnik, na co uważać przy chłodzeniu oraz wyczucie, jak długo przechowuje się każdy rodzaj."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -9216,7 +9652,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶葉保存法——避開這五樣東西",
    "pt": "Como armazenar chá — Mantenha longe de cinco coisas",
    "da": "Sådan opbevarer du te — hold væk fra fem ting",
-   "nl": "Hoe thee te bewaren — Houd weg van vijf dingen"
+   "nl": "Hoe thee te bewaren — Houd weg van vijf dingen",
+   "pl": "Jak przechowywać herbatę — trzymaj z dala od pięciu rzeczy"
   }
  },
  {
@@ -9622,6 +10059,28 @@ window.TEAFaiCulture = [
      "h": "Beoordelen op aroma",
      "p": "Aroma komt vóór de datum. Als droge bladeren nog steeds naar zichzelf ruiken zonder schimmelige of muffe noot, vertelt het zetten van een kleine hoeveelheid je de toestand. Maar bladeren die door vocht zijn samengeklonterd of schimmel vertonen, moeten ongeacht de datum worden weggegooid. Gedrukte datums veronderstellen juiste bewaring, dus slechte bewaring kan thee vóór zijn datum bederven."
     }
+   ],
+   "pl": [
+    {
+     "h": "Data sprzedaży i data przydatności to nie to samo",
+     "p": "Od 2023 roku Korea oznacza żywność datą przydatności do spożycia zamiast starej daty sprzedaży. Data sprzedaży określała, jak długo produkt mógł pozostawać na półce do sprzedaży; data przydatności do spożycia określa, jak długo pozostaje bezpieczny do jedzenia przy przechowywaniu zgodnie z zaleceniami. Herbata jest suchą żywnością o bardzo małej wilgotności, więc nie psuje się w momencie upływu daty — dla herbaty wydrukowana data jest bliższa okresowi „najlepszego smaku” niż granicy bezpieczeństwa. Innymi słowy, data jest wskazówką, kiedy aromat i smak są najlepsze, a nie linią decydującą o wyrzuceniu herbaty."
+    },
+    {
+     "h": "Jak długo przechowuje się każdy rodzaj?",
+     "p": "Zielona herbata i matcha przechowują się najkrócej: około sześciu miesięcy do roku nieotwarte i najlepiej zużyć je w ciągu kilku miesięcy po otwarciu. Czarna herbata, już w pełni utleniona, trwa dłużej, od roku do dwóch lat. Oolong znajduje się około roku, a mocno prażone oolongi przechowują się jeszcze dłużej. Białą herbatą i ciemnymi herbatami, takimi jak pu-erh, cieszy się właśnie ze względu na to, jak ich smak zmienia się z wiekiem przy dobrym przechowywaniu. Mieszanki ziołowe i owocowe łatwiej tracą zapach, więc celuj w około rok."
+    },
+    {
+     "h": "Jest po dacie — czy nadal mogę pić?",
+     "p": "Herbatę po wydrukowanej dacie zwykle nadal można pić, o ile nie ma pleśni ani dziwnego zapachu, choć aromat będzie słabszy, a smak bardziej płaski niż wcześniej. Z drugiej strony, jeśli widzisz pleśń na liściach lub pachną stęchle i wilgotnie, wyrzuć je bez względu na datę. Herbatę, która wchłonęła wilgoć, także bezpieczniej wyrzucić. Przed parzeniem nabierz nawyku wąchania suchych liści i sprawdzania ich barwy."
+    },
+    {
+     "h": "Zanim wyrzucisz starą herbatę",
+     "p": "Liście, które straciły aromat, mogą odzyskać prażoną głębię, jeśli delikatnie podgrzejesz je na suchej patelni — japońska hōjicha powstaje dokładnie w ten sposób, przez prażenie senchy. Ożywione liście można pić takimi, jakie są, zaparzyć mocno do gotowania lub włożyć na sucho do małych materiałowych woreczków jako pochłaniacz zapachów do szafek na buty i lodówki; można je także zaparzyć do wody do kąpieli. Ale herbaty z pleśnią nigdy nie należy używać do czegokolwiek — wyrzuć ją od razu."
+    },
+    {
+     "h": "Ocena po aromacie",
+     "p": "Aromat jest ważniejszy niż data. Jeśli suche liście nadal pachną jak one same, bez pleśniowej lub stęchłej nuty, zaparzenie małej ilości powie ci o stanie. Ale liście, które zbiły się od wilgoci lub pokazują pleśń, należy wyrzucić bez względu na datę. Wydrukowane daty zakładają właściwe przechowywanie, więc złe przechowywanie może zepsuć herbatę przed jej datą."
+    }
    ]
   },
   "cat": "basics",
@@ -9653,7 +10112,8 @@ window.TEAFaiCulture = [
    "zh-TW": "包裝上印的日期過了，茶葉並不一定要丟掉。本文整理了流通期限與消費期限的區別、各類茶風味能保持多久、過了日期的茶如何判斷能不能喝，以及丟掉之前可以怎樣利用舊茶。",
    "pt": "Uma data impressa na embalagem não significa que o chá dentro dela tenha de ir para o lixo. Este artigo explica a diferença entre datas de venda e de consumo, quanto tempo dura o sabor de cada tipo de chá, como verificar chá vencido e maneiras de aproveitar folhas mais velhas antes de jogá-las fora.",
    "da": "En dato trykt på pakken betyder ikke, at teen indeni skal i skraldespanden. Denne artikel forklarer forskellen mellem salgsdato og anvendelsesdato, hvor længe smagen af hver tesort varer, hvordan man tjekker te, der er forbi sin dato, og måder at bruge ældre blade op, før man smider dem væk.",
-   "nl": "Een datum gedrukt op de verpakking betekent niet dat de thee erin in de vuilnisbak moet. Dit artikel legt het verschil uit tussen verkoopdatum en gebruiksdatum, hoe lang de smaak van elke theesoort duurt, hoe je thee controleert die over de datum is en manieren om oudere bladeren op te gebruiken voordat je ze weggooit."
+   "nl": "Een datum gedrukt op de verpakking betekent niet dat de thee erin in de vuilnisbak moet. Dit artikel legt het verschil uit tussen verkoopdatum en gebruiksdatum, hoe lang de smaak van elke theesoort duurt, hoe je thee controleert die over de datum is en manieren om oudere bladeren op te gebruiken voordat je ze weggooit.",
+   "pl": "Data wydrukowana na opakowaniu nie oznacza, że herbata w środku musi trafić do kosza. Artykuł wyjaśnia różnicę między datą sprzedaży a datą przydatności do spożycia, jak długo trwa smak każdego rodzaju herbaty, jak sprawdzić herbatę po dacie oraz sposoby zużycia starszych liści przed wyrzuceniem."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -9676,7 +10136,8 @@ window.TEAFaiCulture = [
    "zh-TW": "茶葉的保存期限——過了日期就必須丟掉嗎？",
    "pt": "A validade do chá — Deve jogar fora depois da data?",
    "da": "Tees holdbarhed — skal du smide den væk efter datoen?",
-   "nl": "Thee's houdbaarheid — Moet je hem na de datum weggooien?"
+   "nl": "Thee's houdbaarheid — Moet je hem na de datum weggooien?",
+   "pl": "Okres przydatności herbaty — czy wyrzucić po dacie?"
   }
  },
  {
@@ -10118,6 +10579,28 @@ window.TEAFaiCulture = [
      "h": "Hoe awardtheeën te lezen",
      "p": "Een wedstrijd-award is het oordeel van één jurypanel op de dag, geen rangschikking voor elk gehemelte. Winnende theeën zijn een nuttige referentie voor herkomst, cultivar en vakmanschap, maar de prijs draagt ook schaarste en awardpremie. Controleer welke categorie en welk jaar thee won om het resultaat niet te overdrijven."
     }
+   ],
+   "pl": [
+    {
+     "h": "Czym są The Leafies?",
+     "p": "The Leafies to międzynarodowy konkurs herbaty uruchomiony w 2022 roku przez UK Tea Academy, brytyjską instytucję edukacji herbacianej. Każdego roku zgłaszane są setki herbat z całego świata, a panel profesjonalnych jurorów z różnych branż i środowisk kulturowych wybiera zwycięzców poprzez powtarzane rundy ślepej degustacji. Brytyjski luksusowy sklep spożywczy Fortnum & Mason współpracuje przy nagrodach, a zwycięskie herbaty mogą zdobyć miejsce na jego półkach lub w menu herbaty popołudniowej."
+    },
+    {
+     "h": "Best in Show 2026 — zielona herbata gotowana na parze z Japonii",
+     "p": "Tegoroczne najwyższe wyróżnienie, Best in Show, trafiło do zielonej herbaty gotowanej na parze Kodama „Special Edition”, wytworzonej przez Horiguchi Seicha (Wakoen) z Kagoshimy w Japonii. Gotowanie na parze jest charakterystycznym sposobem wytwarzania japońskiej zielonej herbaty: liście utrwala się parą zamiast ciepłem patelni, co zachowuje ich zielony aromat i wytrawną głębię szczególnie wyraziście."
+    },
+    {
+     "h": "Tajwańskie czarne herbaty wysuwają się naprzód",
+     "p": "Best of Black Teas trafiło do Mi Ying Black Tea, wytworzonej przez tajwańską firmę Fusensen. Założona w Tainanie w 1985 roku firma stworzyła tę czarną herbatę o zapachu miodu z liści uprawianych w Hualien we wschodnim Tajwanie. Tajwańskie herbaty podzieliły się także nagrodą Best of Retail Teas, a Tajwan zdobył na tegorocznych nagrodach siedem złotych, 22 srebrne i 26 brązowych medali. Tajwańska czarna herbata po raz pierwszy wygrała główną nagrodę tej kategorii w 2024 roku, a w 2025 roku tajwańska herbata zdobyła samo Best in Show — seria formy, która nadal jest silna."
+    },
+    {
+     "h": "Inne kategorie i nadchodząca ceremonia",
+     "p": "Best of Matcha trafiło do organicznej sproszkowanej herbaty SAMIDORI firmy Furukawa Seicha z Japonii, a Best of Botanicals do żółtej herbaty Orchid Frost z Seven Teahouse w USA. Ceremonia wręczenia nagród odbywa się 22 stycznia 2027 roku we flagowym sklepie Fortnum & Mason w Londynie, a następnego dnia degustacja herbat ze złotymi medalami."
+    },
+    {
+     "h": "Jak czytać herbaty nagrodzone",
+     "p": "Nagroda konkursowa jest werdyktem jednego panelu jurorów danego dnia, a nie rankingiem dla każdego podniebienia. Zwycięskie herbaty są przydatnym odniesieniem co do pochodzenia, odmiany i rzemiosła, ale cena niesie także rzadkość i premię za nagrodę. Sprawdź, która kategoria i herbata z którego roku wygrała, aby uniknąć przeceniania wyniku."
+    }
    ]
   },
   "cat": "basics",
@@ -10151,7 +10634,8 @@ window.TEAFaiCulture = [
    "zh-TW": "由英國 UK Tea Academy 主辦的國際茶葉評比 The Leafies 2026 結果已經揭曉。最高榮譽頒給了日本鹿兒島的蒸青綠茶，紅茶類最高獎則由台灣一款帶蜜香的紅茶獲得——台灣共收穫 55 面獎牌，其中包括 7 面金牌。",
    "pt": "Saíram os resultados do The Leafies 2026, os prêmios internacionais de chá realizados pela UK Tea Academy. A maior honra foi para um chá verde no vapor de Kagoshima, no Japão, o prêmio de chá preto para um chá preto com perfume de mel de Taiwan — e Taiwan varreu 55 medalhas no total, incluindo sete de ouro.",
    "da": "Resultaterne er inde for The Leafies 2026, de internationale tepriser drevet af UK Tea Academy. Den højeste ære gik til en dampet grøn te fra Kagoshima i Japan, prisen for sort te til en honningduftende sort te fra Taiwan — og Taiwan fejede 55 medaljer i alt, herunder syv guld.",
-   "nl": "De resultaten zijn binnen voor The Leafies 2026, de internationale theeawards gerund door de UK Tea Academy. De hoogste eer ging naar een gestoomde groene thee uit Kagoshima, Japan, de zwarte-theeprijs naar een honinggeurende zwarte thee uit Taiwan — en Taiwan sleepte in totaal 55 medailles in de wacht, waaronder zeven gouden."
+   "nl": "De resultaten zijn binnen voor The Leafies 2026, de internationale theeawards gerund door de UK Tea Academy. De hoogste eer ging naar een gestoomde groene thee uit Kagoshima, Japan, de zwarte-theeprijs naar een honinggeurende zwarte thee uit Taiwan — en Taiwan sleepte in totaal 55 medailles in de wacht, waaronder zeven gouden.",
+   "pl": "Ogłoszono wyniki The Leafies 2026, międzynarodowych nagród herbacianych organizowanych przez UK Tea Academy. Najwyższe wyróżnienie trafiło do zielonej herbaty gotowanej na parze z Kagoshimy w Japonii, nagroda za czarną herbatę do czarnej herbaty o zapachu miodu z Tajwanu — a Tajwan zgarnął łącznie 55 medali, w tym siedem złotych."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -10176,7 +10660,8 @@ window.TEAFaiCulture = [
    "zh-TW": "The Leafies 2026 —— 全球年度好茶",
    "pt": "The Leafies 2026 — Os chás do ano no mundo",
    "da": "The Leafies 2026 — verdens årets teer",
-   "nl": "The Leafies 2026 — 's Werelds theeën van het jaar"
+   "nl": "The Leafies 2026 — 's Werelds theeën van het jaar",
+   "pl": "The Leafies 2026 — herbaty roku na świecie"
   }
  },
  {
@@ -10666,6 +11151,32 @@ window.TEAFaiCulture = [
      "h": "Gecomprimeerde vormen lezen",
      "p": "Pu-erh wordt gecomprimeerd in ronde koeken (357 g is een traditionele gebruikelijke grootte), bakstenen en nestvormige tuocha. Zeven koeken van 357 g samen gebundeld vormen een traditionele tong. Vorm alleen garandeert geen kwaliteit; grondstof en bewaartoestand vormen smaak veel meer."
     }
+   ],
+   "pl": [
+    {
+     "h": "Czym jest herbata pu-erh?",
+     "p": "Pu-erh to ciemna herbata wytwarzana z wielkolistnych roślin herbacianych w chińskiej prowincji Yunnan. Jej materiałem bazowym jest maocha — liście prażone na patelni, a następnie suszone na słońcu (shaiqing) — a herbata nadal się zmienia poprzez fermentację wtórną napędzaną przez mikroby. Duża jej część jest prasowana w zwarte kształty: okrągłe placki (bingcha), cegły (zhuancha) i miseczkowate tuocha. Xishuangbanna, Lincang i region Pu'er są jej najbardziej znanymi obszarami produkcji."
+    },
+    {
+     "h": "Surowy i dojrzały — oba są prawdziwym pu-erh",
+     "p": "Pu-erh występuje w dwóch rodzajach. Surowy (sheng) pu-erh to maocha prasowana lub trzymana luźno i pozostawiona do powolnej zmiany przez wiele lat. Dojrzały (shou) pu-erh wytwarza się metodą wodui, czyli „mokrego układania w stos”, opracowaną około 1973 roku w fabrykach takich jak Kunming Tea Factory: maocha układa się w stos, skrapia wodą i przykrywa, aby fermentacja mikrobiologiczna przebiegała szybko, przywołując rodzaj zmiany, na którą surowy pu-erh potrzebuje lat. Dojrzały pu-erh nie jest podróbką ani gorszą kopią — jest innym rodzajem pu-erh, wytwarzanym dla gładkiego, głębokiego smaku w krótszym czasie."
+    },
+    {
+     "h": "Kiedy „starsza jest lepsza” faktycznie się sprawdza",
+     "p": "Starzenie znaczy coś tylko wtedy, gdy punkt wyjścia jest dobry. Liście muszą być na początku zdrowe, a herbata musi być przechowywana w czystym środowisku — wentylowanym, ale nie nadmiernie wilgotnym — aby czas zamienił się w smak. Herbata, która nabrała pleśniowego zapachu w gorącym, wilgotnym magazynie, nie staje się dobrą herbatą bez względu na wiek. Oceniaj po stanie liści oraz klarowności aromatu i smaku w czarze, a nie po roku wydrukowanym na opakowaniu lub wielkości liczby na metce z ceną."
+    },
+    {
+     "h": "Czy prawdziwy pu-erh powinien pachnieć pleśnią?",
+     "p": "Dobrze starzony pu-erh pachnie głęboko i łagodnie — jak jujuba lub suszone owoce, drewno i delikatne zioła lecznicze. Ostry, drażniący nos zapach pleśni lub duszny zapach wilgotnej piwnicy nie jest charakterem fermentacji; jest znakiem, że przechowywanie poszło źle. Jeśli widzisz białą lub zieloną pleśń na liściach, nie pij jej — wyrzuć. Nieco nietypowy aromat i zepsuta herbata to dwie różne rzeczy."
+    },
+    {
+     "h": "Twierdzenia o diecie i detoksie — na ile im ufać",
+     "p": "Możesz usłyszeć, że pu-erh jest szczególnie skuteczny na odchudzanie lub detoks, ale ostatecznie jest kolejną herbatą z kofeiną, a nie lekiem. Ciepła czarka po posiłku jest dobrym nawykiem, ale po żadnej czarce herbaty nie należy oczekiwać działania jak lek. A pierwsze płukanie, zwane „myciem herbaty”, nie służy usuwaniu trucizny — spłukuje kurz i budzi ściśle sprasowane liście, aby mogły się otworzyć."
+    },
+    {
+     "h": "Czytanie sprasowanych kształtów",
+     "p": "Pu-erh prasuje się w okrągłe placki (357 g to tradycyjny powszechny rozmiar), cegły i tuocha w kształcie gniazda. Siedem placków po 357 g związanych razem tworzy tradycyjny tong. Sam kształt nie gwarantuje jakości; surowiec i warunki przechowywania kształtują smak znacznie bardziej."
+    }
    ]
   },
   "cat": "basics",
@@ -10697,7 +11208,8 @@ window.TEAFaiCulture = [
    "zh-TW": "普洱茶身上的傳聞特別多：越陳越好、必須有霉味才是真的、對減肥和排毒有特效——哪些是真的？本文從生茶與熟茶的區別，到如何分辨倉儲出了問題的茶，逐一梳理關於普洱茶的誤解。",
    "pt": "O pu-erh atrai mais rumores do que quase qualquer outro chá. Mais velho é sempre melhor, pu-erh de verdade deve cheirar a mofo, faz maravilhas para dieta e desintoxicação — quanto disso é verdade? Da diferença entre pu-erh cru e maduro a identificar chá mal armazenado, este artigo examina os mitos um a um.",
    "da": "Pu-erh tiltrækker flere rygter end næsten enhver anden te. Ældre er altid bedre, ægte pu-erh bør lugte af skimmel, den virker vidundere for slankekur og afgiftning — hvor meget af det er sandt? Fra forskellen mellem rå og moden pu-erh til at spotte dårligt opbevaret te sorterer denne artikel myterne én for én.",
-   "nl": "Pu-erh trekt meer geruchten aan dan bijna elke andere thee. Ouder is altijd beter, echte pu-erh zou naar schimmel moeten ruiken, hij werkt wonderen voor diëten en ontgiften — hoeveel daarvan is waar? Van het verschil tussen rauwe en rijpe pu-erh tot het herkennen van slecht bewaarde thee, dit artikel sorteert de mythen één voor één."
+   "nl": "Pu-erh trekt meer geruchten aan dan bijna elke andere thee. Ouder is altijd beter, echte pu-erh zou naar schimmel moeten ruiken, hij werkt wonderen voor diëten en ontgiften — hoeveel daarvan is waar? Van het verschil tussen rauwe en rijpe pu-erh tot het herkennen van slecht bewaarde thee, dit artikel sorteert de mythen één voor één.",
+   "pl": "Pu-erh przyciąga więcej plotek niż niemal każda inna herbata. Starsza jest zawsze lepsza, prawdziwy pu-erh powinien pachnieć pleśnią, działa cuda na odchudzanie i detoks — ile z tego jest prawdą? Od różnicy między surowym a dojrzałym pu-erh po rozpoznawanie źle przechowywanej herbaty, artykuł porządkuje mity jeden po drugim."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -10720,7 +11232,8 @@ window.TEAFaiCulture = [
    "zh-TW": "關於普洱茶的誤解與真相",
    "pt": "Chá pu-erh: mitos e fatos",
    "da": "Pu-erh-te: myter og fakta",
-   "nl": "Pu-erh-thee: Mythen en feiten"
+   "nl": "Pu-erh-thee: Mythen en feiten",
+   "pl": "Herbata pu-erh: mity i fakty"
   }
  },
  {
@@ -11546,6 +12059,48 @@ window.TEAFaiCulture = [
      "h": "Waarom melk thee verandert",
      "p": "Melkeiwitten en vet binden zich met thee-tannines, verzachten wrangheid en ronden aroma af. Daarom passen sterke, tannine-rijke zwarte theeën goed bij melk, terwijl delicate groene of witte theeën eronder hun aroma verliezen. Suiker zoet niet alleen, maar verlaagt ook hoe wrang de thee aanvoelt."
     }
+   ],
+   "pl": [
+    {
+     "h": "Czym jest herbata z mlekiem — jedno połączenie, nieskończone odmiany",
+     "p": "Herbata z mlekiem to po prostu mocna herbata z mlekiem i słodyczą, a jednak to jedno połączenie stało się innym napojem w każdym kraju. Czy mleko trafia najpierw, czy na końcu, czy jest to mleko odparowane, czy świeże, czy dołączają przyprawy, czy sól — każdy wybór całkowicie zmienia napar. Najstarszą formą jest słona herbata z mlekiem koczowników Azji Środkowej, którzy gotowali herbatę ceglaną z mlekiem i pili ją niemal jak posiłek, gdy herbata była cenna. Słodkie kawiarniane herbaty z mlekiem dzisiejszych czasów są tylko najnowszym rozdziałem tej długiej historii. Jedna zasada obowiązuje wszędzie: herbata musi być zaparzona wystarczająco mocno, aby sprostać mleku."
+    },
+    {
+     "h": "Hongkong — herbata jedwabnej pończochy i cha chaan teng",
+     "p": "Hongkońska herbata z mlekiem opiera się na mieszaniu i odcedzaniu. Mieszankę czarnych herbat zbudowaną głównie na cejlońskiej parzy się bardzo mocno, a następnie przelewa tam i z powrotem przez długi materiałowy worek. Powtarzane nalewanie napowietrza herbatę i łagodzi jej teksturę, a ponieważ materiał zabarwiony herbatą przypomina pończochę, napój zyskał nazwę „herbata z mlekiem jedwabnej pończochy”. Używa niesłodzonego mleka odparowanego zamiast świeżego mleka, a — punkt często pomijany — słodycz pochodzi z cukru, nie z mleka; nawet przy słodzonym mleku skondensowanym Hongkongczycy dodają tylko tyle, aby uzyskać ciało, i uzupełniają słodycz cukrem. Lan Fong Yuen, otwarty w 1952 roku, jest uznawany za pioniera metody, a yuanyang, siedem części herbaty z mlekiem na trzy części kawy, jest innym znakiem firmowym cha chaan teng. W hongkońskich jadłodajniach jest to nadal domyślny napar poranka."
+    },
+    {
+     "h": "Tajwan — narodziny herbaty bąbelkowej",
+     "p": "Pod koniec lat 80. XX wieku Tajwan skierował herbatę z mlekiem w zupełnie innym kierunku: mrożona herbata wstrząsana do piany i podawana z gumowymi perłami tapioki — herbata z mlekiem i perłami. Chun Shui Tang w Taichung i Hanlin Tea Room w Tainanie oba twierdzą, że ją wynalazły, a spór nigdy nie został rozstrzygnięty, ale ktokolwiek był pierwszy, herbata bąbelkowa skolonizowała menu kawiarni na całym świecie. Wybieranie poziomu słodyczy i lodu, szeroka słomka i stale rosnąca lista dodatków stały się tożsamością tajwańskiej herbaty z mlekiem. Czarna herbata jest klasyczną bazą, choć wersje z jaśminową zieloną herbatą i oolongiem są wszędzie."
+    },
+    {
+     "h": "Indie — masala chai, gotowane z przyprawami",
+     "p": "Indyjskie chai nie jest zaparzane; jest gotowane. Mocna, niedroga czarna herbata, taka jak Assam CTC, trafia do garnka z mlekiem i wodą, wraz z kardamonem, imbirem, cynamonem i goździkami, a wszystko razem doprowadza się do wrzenia. Każde gospodarstwo domowe i stragan ma własną mieszankę przypraw, a ta mieszanka jest ich znakiem firmowym. Uliczni chaiwala utrzymują garnki przez cały dzień, podając małe szklanki lub nieszkliwione gliniane czarki zwane kulhad. Zwykle jest hojnie słodzone i na tyle mleczne, aby liczyć się jako mały posiłek. Kultura herbaty zasadzona w epoce kolonialnej spotkała przyprawy Indii i stała się czymś zupełnie nowym."
+    },
+    {
+     "h": "Tajlandia i Malezja — cha yen i teh tarik",
+     "p": "Tajlandzkie cha yen zaczyna się od mocnej herbaty zaparzonej z tajskiej mieszanki herbacianej, wymieszanej ze słodzonym mlekiem skondensowanym, wylanej na szklankę pełną lodu i wykończonej warstwą mleka odparowanego na wierzchu. Pomarańczowy blask pochodzi z tajskich mieszanek, które dodają do liści aromaty takie jak wanilia, a bogata słodycz jest stworzona, aby stać obok pikantnego jedzenia. Malezyjskie teh tarik, dosłownie „ciągnięta herbata”, przygotowuje się, przelewając gorącą herbatę z mlekiem tam i z powrotem między dwoma naczyniami z wysokości, co buduje pianę i doprowadza ją do temperatury picia. Technika rozwinęła się w straganach mamak prowadzonych przez indyjskich muzułmańskich sprzedawców; im dłuższe ciągnięcie, tym bardziej jedwabista piana. Oba napoje stawiają głęboką słodycz mleka skondensowanego w centrum."
+    },
+    {
+     "h": "Wielka Brytania — najpierw mleko czy herbata?",
+     "p": "W Wielkiej Brytanii standardem jest trochę mleka dodanego do czarnej herbaty — „herbata” zwykle oznacza tam herbatę z mlekiem, tak głęboko jest wpleciona w codzienne życie. Wybór między MIF (najpierw mleko) a TIF (najpierw herbata) napędza debatę od ponad 150 lat. Royal Society of Chemistry radziło kiedyś najpierw mleko, ponieważ kazeina, większość białka mleka, denaturuje się powyżej 75°C i może zmieniać smak. Nie ma jednak rozstrzygniętej odpowiedzi; większość ludzi po prostu przygotowuje ją tak, jak dorastała."
+    },
+    {
+     "h": "Królewska herbata z mlekiem i londyńska mgła — kawiarniane herbaty z mlekiem",
+     "p": "Japońska królewska herbata z mlekiem poszła odwrotną drogą niż brytyjski napar. Nazwę zarejestrowała i sprzedawała firma Lipton w 1965 roku, po raz pierwszy podawana przez firmę partnerską Lipton w Kioto. Zamiast zaparzać herbatę i dodawać mleko, mała ilość wody parzy liście mocno, dodaje się mleko i podgrzewa razem na patelni — lub liście gotuje się bezpośrednio w mleku — tworząc znacznie bogatszy, bardziej kremowy napój. Pomimo nazwy nie ma nic wspólnego z rodziną królewską. Kanadyjska londyńska mgła to kawiarniana herbata z mlekiem, która zaczęła się w Vancouver w latach 90. XX wieku: Earl Grey z mlekiem gotowanym na parze i syropem waniliowym, a „mgła” to blada piana mleka gotowanego na parze. Aby ją przygotować, pokryj filiżankę syropem waniliowym, rozpuść cukier w mocno zaparzonym Earl Grey, a następnie wlej podgrzane mleko w proporcji dwóch części mleka na jedną część herbaty, aż do równych części. Nastąpiły odmiany nazwane od miast, takie jak mgła Seattle z mlekiem sojowym i syropem orzechowym, mgła Dublin przygotowywana z irlandzką herbatą śniadaniową oraz mgła Victoria z lawendą."
+    },
+    {
+     "h": "Sól i masło — Mongolia i Tybet",
+     "p": "Nie każda herbata z mlekiem jest słodka. Mongolskie süütei tsai to herbata ceglana gotowana z mlekiem i wodą, doprawiona solą, a czasem wzbogacona prażonym ziarnem lub masłem — rozgrzewający podstawowy pokarm na zimnym stepie, pity bardziej jak jedzenie niż deser. Tybetańska herbata maślana, po cha, powstaje przez ubijanie mocnej herbaty z masłem jaka i solą, aż tłuszcz się zemulguje; na dużej wysokości ludzie mogą pić dziesiątki czarek dziennie. W obu sól i bogaty tłuszcz zajmują miejsce cukru, przypomnienie, że herbata z mlekiem zaczęła się jako pożywienie, a nie przysmak."
+    },
+    {
+     "h": "Przygotowanie w domu — trzy przepisy z wiki",
+     "p": "Sposobem hongkońskim zaparz mieszane liście około dwa razy mocniej niż zwykle, odcedź je tam i z powrotem przez materiał lub drobne sitko, włóż najpierw niesłodzone mleko odparowane do filiżanki, zalej gorącą herbatą i posłodź cukrem. Na dwie filiżanki dobrze działa 12 g liści w 500 ml wody z 60–70 ml mleka odparowanego na filiżankę. Królewska herbata z mlekiem podąża za przepisem zawartym w Wikipedii i Namu Wiki: doprowadź 80–100 ml wody do wrzenia w małym garnku, dodaj 4–6 g liści na 2–3 minuty, wlej 80–200 ml mleka, podgrzewaj powoli na małym ogniu i zdejmij oraz odcedź, zanim mleko się zagotuje — mieszaj dalej, aby mleko nie przywarło i się nie przypaliło. Najprostsza brytyjska wersja zaparza jedną torebkę herbaty (3 g liści) w 200–300 ml wrzącej wody przez 3–4 minuty, a następnie dodaje mleko i cukier; Wielka Brytania używa około dziewięciu części herbaty na jedną część mleka, natomiast koreańskie gusta idą od 1:1 do 4:1. Domową herbatę z mlekiem trzymaj w lodówce i pij tego samego dnia, a jeśli kofeina ci przeszkadza, ogranicz ją do wcześniejszych godzin."
+    },
+    {
+     "h": "Dlaczego mleko zmienia herbatę",
+     "p": "Białka i tłuszcz mleka wiążą się z taninami herbaty, łagodząc cierpkość i zaokrąglając aromat. Dlatego mocne, taninowe czarne herbaty dobrze łączą się z mlekiem, natomiast delikatne herbaty zielone lub białe tracą pod nim aromat. Cukier nie tylko słodzi, ale także obniża odczuwaną cierpkość herbaty."
+    }
    ]
   },
   "cat": "basics",
@@ -11580,7 +12135,8 @@ window.TEAFaiCulture = [
    "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。",
    "pt": "A simples dupla de chá preto e leite tornou-se o chá de meia de seda de Hong Kong, o bubble tea de Taiwan, o masala chai da Índia e o chá com leite salgado da Mongólia. Um passeio pelos chás com leite do mundo, suas histórias e como fazê-los em casa.",
    "da": "Den enkle parring af sort te og mælk blev Hongkongs silkestrømpe-te, Taiwans boblete, Indiens masala chai og Mongoliets saltede mælkete. En rundtur i verdens mælketeer, deres historier og hvordan man laver dem derhjemme.",
-   "nl": "De eenvoudige combinatie van zwarte thee en melk werd Hongkongs zijdenkous-thee, Taiwans bubble tea, India's masala chai en Mongoliës gezouten melkthee. Een rondreis langs 's werelds melktheeën, hun verhalen en hoe ze thuis te maken."
+   "nl": "De eenvoudige combinatie van zwarte thee en melk werd Hongkongs zijdenkous-thee, Taiwans bubble tea, India's masala chai en Mongoliës gezouten melkthee. Een rondreis langs 's werelds melktheeën, hun verhalen en hoe ze thuis te maken.",
+   "pl": "Proste połączenie czarnej herbaty i mleka stało się hongkońską herbatą jedwabnej pończochy, tajwańską herbatą bąbelkową, indyjskim masala chai i mongolską słoną herbatą z mlekiem. Wycieczka po herbatach z mlekiem świata, ich historiach i sposobach przygotowania w domu."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -11603,7 +12159,8 @@ window.TEAFaiCulture = [
    "zh-TW": "世界奶茶",
    "pt": "Chás com leite do mundo",
    "da": "Verdens mælketeer",
-   "nl": "Melktheeën van de wereld"
+   "nl": "Melktheeën van de wereld",
+   "pl": "Herbaty z mlekiem świata"
   }
  },
  {
@@ -12093,6 +12650,32 @@ window.TEAFaiCulture = [
      "h": "Graden en prijs",
      "p": "Graadletters registreren bladgrootte en knopaandeel, dus dezelfde graad kan sterk in prijs variëren per herkomst en oogsttijd. Graden met veel knoppen kosten doorgaans meer omdat het materiaal schaars is, maar gebroken-bladgraden kunnen passen bij drinkers die een sterker kopje willen. Lees herkomst, oogstseizoen en verwerking naast de graad."
     }
+   ],
+   "pl": [
+    {
+     "h": "Klasy opisują kształt liścia, nie jego smak",
+     "p": "Litery na opakowaniach czarnej herbaty — Orange Pekoe, FOP, BOPF — to „klasy” ustalone w brytyjskim handlu herbatą. Klasa nie jest tu rankingiem jakości jak wysoka, średnia i niska; jest kodem rozmiaru wytworzonego liścia i ilości domieszanych młodych pąków (końcówek). Duże całe liście znajdują się na górze, drobno połamane liście na dole. „Orange” nie ma nic wspólnego z owocem — powszechnie opowiadana historia wywodzi je z holenderskiego Domu Oranje."
+    },
+    {
+     "h": "Drabina całych liści — od OP do SFTGFOP",
+     "p": "Podstawą jest OP (Orange Pekoe), standardowa klasa całych liści. Każda dodana litera podnosi udział pąków i staranność sortowania. FOP (Flowery Orange Pekoe) zawiera młode pąki; G w GFOP to Golden (złote końcówki), T w TGFOP to Tippy (bogate w końcówki), F w FTGFOP to Finest (najlepsze), a S w SFTGFOP to Special (specjalne). Końcowe 1 zwykle oznacza lepszą partię w obrębie jednego ogrodu. Ale ta drabina jest głównie systemem indyjskim i lankijskim — dłuższy ciąg liter nie oznacza automatycznie smaczniejszej herbaty."
+    },
+    {
+     "h": "Klasy połamanych liści — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) to cały liść połamany na małe kawałki. Jeszcze mniejsze są BOPF (Broken Orange Pekoe Fannings), potem Fannings, potem Dust. Małe liście zaparzają się szybko i mocno, więc wypełniają torebki herbaty, herbaty z mlekiem i czarne herbaty CTC. Niższy szczebel nie oznacza gorszej jakości — to inne zadanie: gdy chcesz mocnego naparu rano, połamany liść jest dokładnie właściwy."
+    },
+    {
+     "h": "Każdy kraj pisze to inaczej",
+     "p": "Te klasy literowe koncentrują się na indyjskich Assam i Darjeeling oraz lankijskiej (cejlońskiej) czarnej herbacie. Chiny i Tajwan stawiają na pierwszym miejscu własne oznaczenia (klasa specjalna, klasa pierwsza) oraz nazwy odmian i pochodzenia; o zielonych herbatach mówi się według sezonu zbioru (przed Qingming, przed deszczami) i odmiany bardziej niż według liter klasy. W Japonii sam rodzaj herbaty — sencha, gyokuro — jest klasyfikacją. Więc czytaj klasy literowe jako język czarnej herbaty, przede wszystkim południowoazjatyckiej czarnej herbaty."
+    },
+    {
+     "h": "Jak mądrze czytać oznaczenie klasy",
+     "p": "Gdy spotkasz klasę na opakowaniu, pamiętaj o trzech rzeczach. Po pierwsze, klasa opisuje formę liścia, a nie obietnicę smaku. Po drugie, dwie herbaty OP mogą smakować bardzo różnie w zależności od pochodzenia i sezonu zbioru (pierwszy zbiór, drugi zbiór). Po trzecie, dopasuj rozmiar do sposobu parzenia: klasy całych liści do powolnego parzenia herbaty sypkiej, klasy połamane i fannings do szybkiego, mocnego naparu."
+    },
+    {
+     "h": "Klasy a cena",
+     "p": "Litery klasy zapisują rozmiar liści i udział pąków, więc ta sama klasa może znacznie różnić się ceną w zależności od pochodzenia i czasu zbioru. Klasy bogate w pąki zwykle kosztują więcej, ponieważ materiał jest rzadki, ale klasy połamanych liści mogą pasować pijącym, którzy chcą mocniejszego naparu. Czytaj pochodzenie, sezon zbioru i obróbkę obok klasy."
+    }
    ]
   },
   "cat": "basics",
@@ -12126,7 +12709,8 @@ window.TEAFaiCulture = [
    "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。",
    "pt": "Os OP, FOP e BOPF nos pacotes de chá preto não são rankings de qualidade — eles registram o tamanho da folha e a proporção de brotos. Veja como ler as letras.",
    "da": "OP, FOP og BOPF på pakker med sort te er ikke kvalitetsrangeringer — de registrerer bladstørrelse og andelen af knopper. Her er, hvordan man læser bogstaverne.",
-   "nl": "De OP, FOP en BOPF op zwarte-theepakketten zijn geen kwaliteitsrangschikkingen — ze registreren bladgrootte en het aandeel knoppen. Hier is hoe de letters te lezen."
+   "nl": "De OP, FOP en BOPF op zwarte-theepakketten zijn geen kwaliteitsrangschikkingen — ze registreren bladgrootte en het aandeel knoppen. Hier is hoe de letters te lezen.",
+   "pl": "OP, FOP i BOPF na opakowaniach czarnej herbaty nie są rankingami jakości — zapisują rozmiar liści i udział pąków. Oto jak czytać litery."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -12149,7 +12733,8 @@ window.TEAFaiCulture = [
    "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？",
    "pt": "Lendo as classificações de chá — O que são Orange Pekoe e BOPF?",
    "da": "At læse tegrader — hvad er Orange Pekoe og BOPF?",
-   "nl": "Theegraden lezen — Wat zijn Orange Pekoe en BOPF?"
+   "nl": "Theegraden lezen — Wat zijn Orange Pekoe en BOPF?",
+   "pl": "Czytanie klas herbaty — czym są Orange Pekoe i BOPF?"
   }
  },
  {
