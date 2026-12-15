@@ -395,6 +395,28 @@ window.TEAFaiCulture = [
      "h": "O chá coreano por região",
      "p": "Boseong, Hadong e Jeju são as regiões de chá mais conhecidas da Coreia. Boseong responde por grande parte do chá verde nacional, Hadong é conhecida pelos campos de chá silvestre ao longo do rio Seomjin e pelo chá torrado à mão, e Jeju pelo solo de cinza vulcânica e pelo clima marítimo. Mesmo dentro do chá verde, a origem e o processamento mudam o aroma, de modo que mencionar a região ao servir o chá enriquece a conversa."
     }
+   ],
+   "da": [
+    {
+     "h": "Charye, et ritual for at byde te",
+     "p": "Det koreanske aneritual kaldet charye (차례) forklares almindeligvis som opstået af skikken at byde sine forfædre te. I templer, ved hoffet og i lærde husstande i Goryeo og Joseon blev te tilberedt omhyggeligt, når man tog imod gæster og ærede forfædre. Te var aldrig blot en drik; det var en måde at formidle sit hjerte på."
+    },
+    {
+     "h": "Daryes grundlæggende forløb",
+     "p": "Kog først vandet, og varm tekanden og kopperne med varmt vand. Læg bladene i den opvarmede kande, hæld vand ved den rette temperatur over, og lad teen trække. Når du hælder op, så fordel små mængder på skift mellem kopperne, så hver kop får samme styrke."
+    },
+    {
+     "h": "Gæstfrihedens ånd",
+     "p": "Kernen i darye er holdning, ikke teknik. Værten gør alt klar, før gæsten sætter sig, og byder koppen med begge hænder. Mens gæsten drikker, taler værten kun lidt og forbliver stille opmærksom, så gæsten kan koncentrere sig om aroma og smag."
+    },
+    {
+     "h": "Hverdagens darye i dag",
+     "p": "I dag praktiseres et forenklet hverdags-darye vidt og bredt. Med én tekande og nogle få kopper hjemme eller i et tehus deler folk te som en stund til ro og samtale. Hvis du er nybegynder, er det nok blot at holde øje med vandtemperaturen og trækketiden for at servere en god kop."
+    },
+    {
+     "h": "Koreansk te efter region",
+     "p": "Boseong, Hadong og Jeju er Koreas bedst kendte teområder. Boseong står for en stor del af den indenlandske grønne te, Hadong er kendt for vilde temarker langs Seomjin-floden og håndristet te, og Jeju for vulkansk askjord og et maritimt klima. Selv inden for grøn te ændrer oprindelse og forarbejdning aromaen, så at nævne regionen, når man serverer te, beriger samtalen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -426,7 +448,8 @@ window.TEAFaiCulture = [
    "yue": "韓國人將祭祀叫做「茶禮」（차례），可見茶同禮儀自古已經密不可分。呢篇會介紹由煲水、溫壺到雙手奉茶嘅日常茶禮流程。",
    "zh-CN": "从祭祀被称为“茶礼”（차례）一词便可看出，在韩国，茶与礼仪自古密不可分。本文介绍从烧水、温壶到双手奉茶的日常茶礼流程。",
    "zh-TW": "從祭祀被稱為「茶禮」（차례）一詞便可看出，在韓國，茶與禮儀自古密不可分。本文介紹從燒水、溫壺到雙手奉茶的日常茶禮流程。",
-   "pt": "Na Coreia, o chá e a etiqueta há muito caminham juntos: a palavra para o rito ancestral, charye, significa literalmente “rito do chá”. Este artigo percorre o fluxo do darye cotidiano, desde ferver a água até oferecer a xícara com as duas mãos."
+   "pt": "Na Coreia, o chá e a etiqueta há muito caminham juntos: a palavra para o rito ancestral, charye, significa literalmente “rito do chá”. Este artigo percorre o fluxo do darye cotidiano, desde ferver a água até oferecer a xícara com as duas mãos.",
+   "da": "I Korea har te og etikette længe været ét: ordet for et aneritual, charye, betyder bogstaveligt 'te-ritual'. Denne artikel gennemgår det daglige daryes forløb, fra vandet koges, til koppen bydes med begge hænder."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -449,7 +472,8 @@ window.TEAFaiCulture = [
    "yue": "韓國茶禮——敬茶之禮",
    "zh-CN": "韩国茶礼——敬茶之礼",
    "zh-TW": "韓國茶禮——敬茶之禮",
-   "pt": "Darye coreano — A etiqueta de oferecer chá"
+   "pt": "Darye coreano — A etiqueta de oferecer chá",
+   "da": "Koreansk darye — etiketten ved at byde te"
   }
  },
  {
@@ -763,6 +787,24 @@ window.TEAFaiCulture = [
      "h": "O chá gongfu em números",
      "p": "O preparo gongfu normalmente usa um bule pequeno ou gaiwan de cerca de 100 ml, bastante folha e infusões curtas de 10 a 30 segundos compartilhadas em muitas rodadas. As folhas costumam preencher de um terço à metade do utensílio, e um bom oolong mantém o aroma por cinco ou seis infusões ou mais. A primeira infusão é muitas vezes descartada como enxágue para despertar as folhas, embora chás delicados possam ser bebidos desde a primeira."
     }
+   ],
+   "da": [
+    {
+     "h": "Gongfu-teens hjemsted",
+     "p": "Gongfu-te (工夫茶) udviklede sig i Chaozhou i Guangdong og i Minnan-regionen i det sydlige Fujian. Optegnelser fra Qing-dynastiet beskriver allerede Chaozhous gongfu-te, og stilen har haft stor indflydelse på tepraksis i hele Kina og Taiwan."
+    },
+    {
+     "h": "'Gongfu' betyder tid og omhu",
+     "p": "Her betyder gongfu ikke kampsport. Det betyder at vie tid og færdighed til noget. Navnet afspejler den omhu, der lægges i hvert trin: at vælge gode blade, varme vandet og brygge i korte, gentagne udtræk."
+    },
+    {
+     "h": "Små kar, stærk te, mange runder",
+     "p": "Gongfu-brygning bruger en tekande eller gaiwan på størrelse med en håndflade, fyldt rundhåndet med blade, trukket kort og gentaget fem eller flere gange. Hvert udtræk ændrer sig en smule i aroma og smag, og at smage den forandring runde for runde er stilens fornøjelse."
+    },
+    {
+     "h": "Gongfu-te i tal",
+     "p": "Gongfu-brygning bruger typisk en lille kande eller gaiwan på omkring 100 ml, rigeligt med blade og korte udtræk på 10-30 sekunder delt over mange runder. Blade fylder ofte en tredjedel til halvdelen af karret, og en god oolong bevarer sin aroma gennem fem eller seks udtræk eller mere. Det første udtræk kasseres ofte som en skylning for at vække bladene, selv om sarte teer kan drikkes fra første ophældning."
+    }
    ]
   },
   "cat": "ceremony",
@@ -794,7 +836,8 @@ window.TEAFaiCulture = [
    "yue": "源自潮州同閩南嘅工夫茶，用細壺或者蓋碗將茶沖得濃醇，分做好多次短泡慢慢品嚐。呢篇會介紹公道杯同聞香杯嘅作用，同埋「工夫」兩個字嘅意思。",
    "zh-CN": "源于潮州与闽南的工夫茶，用小壶或盖碗把茶泡得浓醇，分作多次短泡慢慢品饮。本文介绍公道杯与闻香杯的作用，以及“工夫”二字的含义。",
    "zh-TW": "源於潮州與閩南的工夫茶，用小壺或蓋碗把茶泡得濃醇，分作多次短泡慢慢品飲。本文介紹公道杯與聞香杯的作用，以及「工夫」二字的含義。",
-   "pt": "Nascido em Chaozhou e no sul de Fujian, o chá gongfu prepara um chá forte em um bule minúsculo ou gaiwan e o compartilha em muitas infusões curtas. Conheça o papel da jarra da harmonia e da xícara de aroma, e por que “gongfu” significa tempo e cuidado."
+   "pt": "Nascido em Chaozhou e no sul de Fujian, o chá gongfu prepara um chá forte em um bule minúsculo ou gaiwan e o compartilha em muitas infusões curtas. Conheça o papel da jarra da harmonia e da xícara de aroma, e por que “gongfu” significa tempo e cuidado.",
+   "da": "Født i Chaozhou og det sydlige Fujian brygger gongfu-te stærk te i en lille kande eller gaiwan og deler den over mange korte udtræk. Lær, hvad retfærdighedskanden og aromakoppen gør, og hvorfor 'gongfu' betyder tid og omhu."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -817,7 +860,8 @@ window.TEAFaiCulture = [
    "yue": "中國工夫茶——細壺多泡，慢慢分享",
    "zh-CN": "中国工夫茶——小壶多泡，慢慢分享",
    "zh-TW": "中國工夫茶——小壺多泡，慢慢分享",
-   "pt": "Chá gongfu chinês — Bules pequenos, muitas infusões"
+   "pt": "Chá gongfu chinês — Bules pequenos, muitas infusões",
+   "da": "Kinesisk gongfu-te — små kander, mange udtræk"
   }
  },
  {
@@ -1215,6 +1259,28 @@ window.TEAFaiCulture = [
      "h": "Quanto matcha em uma tigela",
      "p": "Uma tigela de matcha no sadō geralmente bate de 1,5 a 2 g de pó em 60 a 80 ml de água a 70–80°C. O koicha espesso usa menos água e fica quase como um mingau, enquanto o usucha ralo é batido até formar uma espuma leve. O chasen é de bambu fendido; enxágue-o e seque-o em um suporte após o uso para manter sua forma."
     }
+   ],
+   "da": [
+    {
+     "h": "At piske matcha i en skål",
+     "p": "I sadō lægges pulveriseret matcha i en teskål (chawan), varmt vand tilsættes, og teen piskes med et bambuspiskeris (chasen), til den skummer. Værten tilbereder te foran hver gæst, og en sæsonbetonet sødme serveres først for at balancere matchas bitterhed."
+    },
+    {
+     "h": "Sen no Rikyū og wabi",
+     "p": "Sen no Rikyū, temesteren fra det 16. århundrede, tilskrives at have fuldendt wabi-stilen inden for te — at finde skønhed i enkelhed og ufuldkommenhed. I stedet for overdådige redskaber værdsatte han rustikke skåle og små terum, og sadō tog form som en vej til mental disciplin."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Den værdsatte vending ichi-go ichi-e (一期一會) betyder, at dette møde kun vil finde sted én gang i livet. Værten lægger fuld omhu i en lejlighed, der aldrig gentages, og gæsten modtager den omhu med taknemmelighed og nyder den ene skål."
+    },
+    {
+     "h": "Grundlæggende manerer for gæster",
+     "p": "Når gæsten modtager skålen, bukker han let og drejer derefter skålen en smule på håndfladen, så han ikke drikker fra dens dekorerede forside. Efter at have drukket færdig tørrer gæsten kanten, beundrer skålen og takker værten. At kende dette enkle forløb er rigeligt til en første oplevelse."
+    },
+    {
+     "h": "Hvor meget matcha i en skål",
+     "p": "En skål matcha i sadō pisker sædvanligvis 1,5-2 g pulver i 60-80 ml vand ved 70-80 °C. Tyk koicha bruger mindre vand og bliver næsten grødagtig, mens tynd usucha piskes til et let skum. Chasen er splittet bambus; skyl den, og tør den på et stativ efter brug, så den bevarer sin form."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1245,7 +1311,8 @@ window.TEAFaiCulture = [
    "yue": "日本茶道用茶碗調製抹茶待客，相傳由千利休確立咗「侘」嘅美學。呢篇會以入門角度介紹「一期一會」嘅心境同客人嘅基本禮儀。",
    "zh-CN": "日本茶道以茶碗调制抹茶待客，相传由千利休确立了“侘”的美学。本文以入门角度介绍“一期一会”的心境与客人的基本礼仪。",
    "zh-TW": "日本茶道以茶碗調製抹茶待客，相傳由千利休確立了「侘」的美學。本文以入門角度介紹「一期一會」的心境與客人的基本禮儀。",
-   "pt": "No sadō japonês, o matcha é batido em uma tigela de chá e servido a cada convidado. Este artigo apresenta a estética wabi de Sen no Rikyū, o espírito do ichi-go ichi-e e as boas maneiras básicas para convidados iniciantes."
+   "pt": "No sadō japonês, o matcha é batido em uma tigela de chá e servido a cada convidado. Este artigo apresenta a estética wabi de Sen no Rikyū, o espírito do ichi-go ichi-e e as boas maneiras básicas para convidados iniciantes.",
+   "da": "I japansk sadō piskes matcha i en teskål og serveres til hver gæst. Denne artikel introducerer Sen no Rikyūs wabi-æstetik, ånden i ichi-go ichi-e og grundlæggende gæstemanerer for begyndere."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1268,7 +1335,8 @@ window.TEAFaiCulture = [
    "yue": "日本茶道——一期一會嘅一碗",
    "zh-CN": "日本茶道——一期一会的茶",
    "zh-TW": "日本茶道——一期一會的茶",
-   "pt": "Sadō japonês — Uma tigela, um encontro"
+   "pt": "Sadō japonês — Uma tigela, um encontro",
+   "da": "Japansk sadō — én kop, ét møde"
   }
  },
  {
@@ -1666,6 +1734,28 @@ window.TEAFaiCulture = [
      "h": "O que conta como chá de alta montanha",
      "p": "O oolong taiwanês de alta montanha geralmente significa chá cultivado acima de cerca de 1.000 m, em áreas como Alishan, Lishan e Dayuling. Jardins mais altos e frios, com grandes oscilações entre o dia e a noite, retardam o crescimento e tendem a favorecer profundidade saborosa e aroma floral. A altitude sozinha não decide a qualidade, porém; a cultivar, o processamento e a torra importam tanto quanto."
     }
+   ],
+   "da": [
+    {
+     "h": "Laoren cha, te delt langsomt",
+     "p": "Laoren cha (老人茶, 'de ældres te') var de ældre menneskers daglige skik at samles under træer eller tagudhæng for at brygge oolong stærk i en lille kande og dele den langsomt. Ordet 'ældre' bærer en holdning: te hastes aldrig."
+    },
+    {
+     "h": "Ind i tekunsthuset",
+     "p": "Efterhånden som Taiwans økonomi voksede i 1970'erne og 1980'erne, blev tehuse viet til te — chayiguan — flere, og laoren cha-måden blev forfinet til en formel 'tekunst'. I dag er disse tehuse, hvor besøgende oftest oplever taiwanesisk oolong."
+    },
+    {
+     "h": "Aroma først, med duftkoppen",
+     "p": "Taiwanesisk tekunst er kendt for at nyde aromaen før smagen. Brygget te hældes først i en høj duftkop (wenxiangbei) og overføres derefter til drikkekoppen; gæsten løfter så den tømte duftkop og indånder duften, der er tilbage — en anordning til fuldt ud at nyde oolongs rige aroma."
+    },
+    {
+     "h": "Lille zisha-kande, koncentrerede slurke",
+     "p": "Både laoren cha og tekunst bruger en lille zisha-lerkande rundhåndet fyldt med blade, brygget i korte, gentagne udtræk. Kopperne er små, men hver slurk er koncentreret, og at dele, hvordan smagen ændrer sig over udtrækkene, er glæden ved taiwanesisk oolong."
+    },
+    {
+     "h": "Hvad tæller som højbjergste",
+     "p": "Taiwanesisk højbjergs-oolong betyder sædvanligvis te dyrket over omkring 1.000 m, fra områder som Alishan, Lishan og Dayuling. Højere, køligere haver med store dag-nat-udsving sænker væksten og har tendens til at fremme velsmagende dybde og blomsteraroma. Højde alene afgør dog ikke kvaliteten; kultivar, forarbejdning og ristning betyder lige så meget."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1697,7 +1787,8 @@ window.TEAFaiCulture = [
    "yue": "喺台灣，用細紫砂壺將烏龍茶沖得濃醇、分住慢慢飲嘅「老人茶」文化，後來發展成茶藝館文化。呢篇會介紹先用聞香杯聞香嘅獨特次序。",
    "zh-CN": "在台湾，用小紫砂壶把乌龙茶泡得浓醇、分着慢慢喝的“老人茶”文化，后来发展成茶艺馆文化。本文介绍先用闻香杯闻香的独特顺序。",
    "zh-TW": "在台灣，用小紫砂壺把烏龍茶泡得濃醇、分著慢慢喝的「老人茶」文化，後來發展成茶藝館文化。本文介紹先用聞香杯聞香的獨特順序。",
-   "pt": "Em Taiwan, os mais velhos costumavam se reunir para compartilhar oolong forte de pequenos bules de argila — um costume chamado laoren cha que se transformou nas atuais casas de arte do chá. Descubra o ritual de sentir primeiro o aroma, usando a xícara de fragrância."
+   "pt": "Em Taiwan, os mais velhos costumavam se reunir para compartilhar oolong forte de pequenos bules de argila — um costume chamado laoren cha que se transformou nas atuais casas de arte do chá. Descubra o ritual de sentir primeiro o aroma, usando a xícara de fragrância.",
+   "da": "I Taiwan samledes ældre engang for at dele stærk oolong fra små lerpotter — en skik kaldet laoren cha, som voksede til nutidens tekunsthuse. Opdag det aroma-først-ritual, der bruger duftkoppen."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -1720,7 +1811,8 @@ window.TEAFaiCulture = [
    "yue": "台灣茶藝——由老人茶到茶藝館",
    "zh-CN": "台湾茶艺——从老人茶到茶艺馆",
    "zh-TW": "台灣茶藝——從老人茶到茶藝館",
-   "pt": "Arte do chá taiwanesa — Do laoren cha à casa de chá"
+   "pt": "Arte do chá taiwanesa — Do laoren cha à casa de chá",
+   "da": "Taiwanesisk tekunst — fra laoren cha til tehuset"
   }
  },
  {
@@ -2118,6 +2210,28 @@ window.TEAFaiCulture = [
      "h": "O chá britânico em números",
      "p": "Um número amplamente citado estima o consumo britânico de chá em cerca de 100 milhões de xícaras por dia. Diz-se que o chá da tarde começou na década de 1840 com a duquesa de Bedford, que queria algo para aguentar até o jantar. O chá preto é tipicamente preparado forte com água fervente por 3 a 5 minutos, e o leite suaviza sua adstringência."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvordan eftermiddagsteen begyndte",
+     "p": "I midten af det 19. århundredes Storbritannien spredte skikken at drikke te med let mad mellem frokost og en sen middag sig gennem det aristokratiske samfund, og dette siges at være oprindelsen til eftermiddagste. Sort te brygges stærk i en tekande, hældes i kopper og afsluttes med mælk og sukker efter smag. Denne mælkeagtige, robuste bryg blev Storbritanniens kendetegnende måde at drikke te på."
+    },
+    {
+     "h": "De tre etager, i rækkefølge",
+     "p": "På hoteller og i testuer ankommer eftermiddagste sædvanligvis på et treetagers stativ. Den sædvanlige rækkefølge er at begynde med salte sandwich såsom agurk på nederste etage, gå videre til scones med clotted cream og marmelade i midten og slutte med kager og små bagværk øverst. Om cremen eller marmeladen kommer på en scone først, er i sig selv en venskabelig regional rivalisering."
+    },
+    {
+     "h": "Mælk først, eller te først?",
+     "p": "Storbritannien har en langvarig, godmodig debat om, hvorvidt mælken skal i koppen før teen eller efter den. At hælde mælk i først siges at have beskyttet sarte porcelænskopper mod chokket fra varm te. Ingen af måderne er forkert; hver husstand har blot sin egen vane."
+    },
+    {
+     "h": "Den daglige tepause",
+     "p": "Adskilt fra den formelle eftermiddagste er den korte tepause vævet ind i det daglige britiske liv. At holde pause i arbejdet med et krus pose-te med mælk er et lille signal om, at det er tid til at hvile. At tilbyde en besøgende en kop te først er også en grundlæggende gestus af britisk gæstfrihed."
+    },
+    {
+     "h": "Britisk te i tal",
+     "p": "Et ofte citeret tal sætter britisk tedrikning til omkring 100 millioner kopper om dagen. Eftermiddagste siges at være begyndt i 1840'erne med hertuginden af Bedford, som ønskede noget at klare sig på før middagen. Sort te brygges typisk stærk med kogende vand i 3-5 minutter, og mælk blødgør dens astringens."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2149,7 +2263,8 @@ window.TEAFaiCulture = [
    "yue": "用茶壺濃沖紅茶，加奶加糖，再順序食三文治、司康同蛋糕——呢個就係英式下午茶，仲有日常生活入面唔少得嘅茶歇。",
    "zh-CN": "用茶壶浓泡红茶，配牛奶和糖，再依次享用三明治、司康和蛋糕——这就是英式下午茶，还有日常生活中不可缺少的茶歇。",
    "zh-TW": "用茶壺濃泡紅茶，配牛奶和糖，再依序享用三明治、司康和蛋糕——這就是英式下午茶，還有日常生活中不可或缺的茶歇。",
-   "pt": "Chá preto forte preparado no bule, servido com leite e açúcar, e o ritual de três andares de sanduíches, scones e bolos — além da pausa para o chá do dia a dia."
+   "pt": "Chá preto forte preparado no bule, servido com leite e açúcar, e o ritual de três andares de sanduíches, scones e bolos — além da pausa para o chá do dia a dia.",
+   "da": "Stærk sort te brygget i en kande, serveret med mælk og sukker, og det treetagers ritual med sandwich, scones og kager — plus den daglige tepause."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2172,7 +2287,8 @@ window.TEAFaiCulture = [
    "yue": "英國嘅下午茶",
    "zh-CN": "英国下午茶",
    "zh-TW": "英國下午茶",
-   "pt": "Chá da tarde britânico"
+   "pt": "Chá da tarde britânico",
+   "da": "Britisk eftermiddagste"
   }
  },
  {
@@ -2570,6 +2686,28 @@ window.TEAFaiCulture = [
      "h": "O chá turco em números",
      "p": "A Turquia costuma ocupar o primeiro lugar em consumo de chá per capita, com números acima de 3 kg por pessoa ao ano. A produção concentra-se em Rize, na costa do Mar Negro. Como o chá forte é diluído com água quente a gosto, o copo de cada convidado pode ser ajustado à intensidade preferida."
     }
+   ],
+   "da": [
+    {
+     "h": "Çaydanlık: en tekande i to etager",
+     "p": "Tyrkisk te laves i en çaydanlık, et stablet par kedler. Vandet koger i den nederste kande; noget af det væder bladene i den mindre øverste kande, som derefter brygger langsomt i dampen til et stærkt koncentrat. Koncentratet hældes i et glas og fyldes op med varmt vand fra den nederste kande, så hver drikkende kan justere styrken efter smag."
+    },
+    {
+     "h": "Tulipanglas uden håndtag",
+     "p": "Teen serveres i små glaskopper uden håndtag. Deres indsnævrede, tulipanlignende form fremhæver tees dybe røde farve, og det tynde glas føles sprødt mod læberne. Sukker kommer sædvanligvis som knalder ved siden af snarere end rørt i for dig, med en underkop og en lille ske."
+    },
+    {
+     "h": "Verdens mest tedrikkende nation",
+     "p": "Türkiye regnes blandt landene med det højeste teforbrug pr. person i verden. Rize-regionen ved Sortehavskysten er dets bedst kendte dyrkningsområde og leverer meget af den te, der drikkes hjemme. I mange husstande bliver kedlen på komfuret fra morgenmad til sent om aftenen."
+    },
+    {
+     "h": "Et symbol på gæstfrihed",
+     "p": "Uanset om du køber noget i en butik, besøger et kontor eller ankommer til nogens hjem for første gang, dukker et glas te op først. At byde te er den mest grundlæggende velkomst og signalet til, at samtalen kan begynde — et lille, varmt glas, der forbinder mennesker."
+    },
+    {
+     "h": "Tyrkisk te i tal",
+     "p": "Türkiye rangeres ofte først i teforbrug pr. indbygger, med tal over 3 kg pr. person om året. Produktionen centrerer sig om Rize ved Sortehavskysten. Fordi stærk te fortyndes med varmt vand efter smag, kan hver gæsts glas justeres til den foretrukne styrke."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2600,7 +2738,8 @@ window.TEAFaiCulture = [
    "yue": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，裝喺冇手柄嘅鬱金香形玻璃杯入面，配埋方糖。人均飲茶量居世界前列嘅土耳其，茶就係待客之道。",
    "zh-CN": "用双层茶壶\"çaydanlık\"煮出浓茶，再加热水调浓度，盛在没有把手的郁金香形玻璃杯里，配上方糖。人均饮茶量居世界前列的土耳其，茶就是待客之道。",
    "zh-TW": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，盛在沒有把手的鬱金香形玻璃杯裡，配上方糖。人均飲茶量居世界前列的土耳其，茶就是待客之道。",
-   "pt": "Chá preparado forte em um çaydanlık empilhado, ajustado com água quente e servido com cubos de açúcar em copos de tulipa sem alça — hospitalidade em um país com o maior consumo de chá per capita do mundo."
+   "pt": "Chá preparado forte em um çaydanlık empilhado, ajustado com água quente e servido com cubos de açúcar em copos de tulipa sem alça — hospitalidade em um país com o maior consumo de chá per capita do mundo.",
+   "da": "Te brygget stærk i en stablet çaydanlık, justeret med varmt vand og serveret med sukkerknalder i håndtagsløse tulipanglas — gæstfrihed i et land med verdens højeste teforbrug pr. person."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -2623,7 +2762,8 @@ window.TEAFaiCulture = [
    "yue": "土耳其嘅紅茶",
    "zh-CN": "土耳其红茶",
    "zh-TW": "土耳其紅茶",
-   "pt": "Çay turco"
+   "pt": "Çay turco",
+   "da": "Tyrkisk çay"
   }
  },
  {
@@ -3021,6 +3161,28 @@ window.TEAFaiCulture = [
      "h": "O que vai no atay",
      "p": "O atay marroquino prepara chá verde chinês, muitas vezes do estilo gunpowder, com hortelã fresca e bastante açúcar. É notavelmente doce, e servir de altura levanta espuma, resfria levemente o chá e espalha o aroma. Os três copos oferecidos a um convidado carregam significados proverbiais de vida, amor e morte."
     }
+   ],
+   "da": [
+    {
+     "h": "Grøn te med mynte og sukker",
+     "p": "Marokkansk atay laves sædvanligvis med kinesisk gunpowder-grøn te som basis, brygget i kanden med friske mynteblade og en rundhåndet mængde sukker. Smagen er en parring af kølig mynteduft og stærk sødme, drukket til måltider eller bagefter som forfriskning. Den serveres i små, dekorerede glas."
+    },
+    {
+     "h": "Den høje ophældning og skummet",
+     "p": "Atay hældes med kanden holdt højt over glasset, i en tynd stråle. Dette folder luft ind i teen, så et fint skum lægger sig ovenpå, og et godt skum er tegnet på en veltilberedt kande. Selve den høje ophældning er en lille optræden for gæsten — et udtryk for omhu."
+    },
+    {
+     "h": "Tre glas til gæsten",
+     "p": "Marokko er kendt for skikken at byde en gæst op til tre glas te. Tid brugt på at drikke te er tid brugt på at blive budt velkommen, så at tømme ét glas og gå med det samme kan overse ritualets pointe. Et ordsprog knytter betydninger til de tre glas — blidhed som livet, styrke som kærligheden, bitterhed som døden."
+    },
+    {
+     "h": "Gæstfrihed hele dagen",
+     "p": "Atay dukker ikke kun op for gæster, men ved familiemåltider, under forhandlinger i butikker og over lange samtaler med venner. Teen tilberedes og hældes sædvanligvis af husstandens overhoved eller værten, fordi at lave den selv er et tegn på respekt. I Marokko er en kande te en invitation til at komme ind og hvile."
+    },
+    {
+     "h": "Hvad der går i atay",
+     "p": "Marokkansk atay brygger kinesisk grøn te, ofte i gunpowder-stil, med frisk mynte og rigeligt sukker. Den er bemærkelsesværdigt sød, og at hælde fra en højde rejser skum, køler teen en smule og spreder aromaen. De tre glas, der bydes en gæst, bærer ordsprogsagtige betydninger af liv, kærlighed og død."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3051,7 +3213,8 @@ window.TEAFaiCulture = [
    "yue": "喺綠茶入面加新鮮薄荷同糖，高高舉起茶壺倒出泡沫，呢個係摩洛哥嘅待客儀式，亦都以向客人敬三杯茶嘅風俗出名。",
    "zh-CN": "在绿茶中加入新鲜薄荷和糖，高高举起茶壶倒出泡沫，这是摩洛哥的待客仪式，也以向客人敬三杯茶的风俗闻名。",
    "zh-TW": "在綠茶中加入新鮮薄荷和糖，高高舉起茶壺倒出泡沫，這是摩洛哥的待客儀式，也以向客人敬三杯茶的風俗聞名。",
-   "pt": "Chá verde com hortelã fresca e açúcar, servido de altura para levantar espuma — o ritual marroquino de boas-vindas, famoso pelos três copos oferecidos a um convidado."
+   "pt": "Chá verde com hortelã fresca e açúcar, servido de altura para levantar espuma — o ritual marroquino de boas-vindas, famoso pelos três copos oferecidos a um convidado.",
+   "da": "Grøn te med frisk mynte og sukker, hældt fra en højde for at rejse et skum — Marokkos velkomst-ritual, berømt for de tre glas, der bydes en gæst."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -3074,7 +3237,8 @@ window.TEAFaiCulture = [
    "yue": "摩洛哥嘅薄荷茶",
    "zh-CN": "摩洛哥薄荷茶",
    "zh-TW": "摩洛哥薄荷茶",
-   "pt": "Atay marroquino"
+   "pt": "Atay marroquino",
+   "da": "Marokkansk atay"
   }
  },
  {
@@ -3472,6 +3636,28 @@ window.TEAFaiCulture = [
      "h": "Por dentro de um samovar",
      "p": "Um samovar tradicional aquece a água com carvão em uma chaminé central, com um bule de concentrado forte de chá mantido aquecido no topo. Para servir, um pouco de concentrado vai para o copo e é diluído com água quente do samovar. Os samovares elétricos são comuns hoje, e a caldeira de água quente de um vagão de trem é sua descendente."
     }
+   ],
+   "da": [
+    {
+     "h": "Samovaren: en kedel, der koger sig selv",
+     "p": "En samovar er et metal­kar, der koger vand og holder det varmt; selve dens navn bærer den russiske betydning \"selvkogende\". Traditionelt blev den fyret med træ eller trækul; i dag er elektriske versioner almindelige. Med en samovar midt på bordet ville familie og gæster samles omkring den og tilbringe lange timer over te."
+    },
+    {
+     "h": "Zavarka: stærkt koncentrat, fortyndet",
+     "p": "Den russiske metode begynder med zavarka — teblade brygget meget stærkt i en lille kande til et koncentrat. For at servere hælder du lidt zavarka i en kop og fylder op med varmt vand fra samovaren, idet du justerer styrken efter din egen smag. Bryg én gang, og mange mennesker kan nyde te i timevis, hver ved sin foretrukne styrke."
+    },
+    {
+     "h": "Marmelade og sukker mellem tænderne",
+     "p": "Russere tager traditionelt en skefuld marmelade (varenye) ved siden af deres te eller rører den i. En ældre skik var at holde en sukkerknald mellem tænderne og sippe teen gennem den, så sødmen sivede ind lidt efter lidt. Bittert og sødt nydt sammen, i små doser — en tekultur formet af et koldt land."
+    },
+    {
+     "h": "Samovaren på skinnerne",
+     "p": "I et land så vidtstrakt som Rusland var langdistancetog en del af livet, og te var deres ledsager. I tog blev te serveret i glas sat i metalholdere kaldet podstakannik, så drikken ikke ville spilde, mens vognen vuggede — et billede, der blev ikonisk. Selv i dag trøster et varmt glas te passagerer på Ruslands lange togrejser."
+    },
+    {
+     "h": "Inde i en samovar",
+     "p": "En traditionel samovar opvarmer vand med trækul i en central skorsten, med en kande stærkt tekoncentrat holdt varm ovenpå. For at servere går lidt koncentrat i glasset og fortyndes med varmt vand fra samovaren. Elektriske samovarer er almindelige i dag, og varmtvandsbeholderen i en togvogn er dens efterkommer."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3502,7 +3688,8 @@ window.TEAFaiCulture = [
    "yue": "用薩莫瓦爾煲水，將濃縮茶「扎瓦爾卡」溝稀嚟飲，呢個係俄羅斯嘅方式。仲有配果醬、含住方糖飲茶嘅老風俗，同埋長途火車上面嘅薩莫瓦爾。",
    "zh-CN": "用萨莫瓦尔烧水，把浓缩茶\"扎瓦尔卡\"稀释着喝，这是俄罗斯的方式。还有配果酱、把方糖含在嘴里喝茶的老风俗，以及长途火车上的萨莫瓦尔。",
    "zh-TW": "用薩莫瓦爾燒水，把濃縮茶「扎瓦爾卡」稀釋著喝，這是俄羅斯的方式。還有配果醬、把方糖含在嘴裡喝茶的老風俗，以及長途火車上的薩莫瓦爾。",
-   "pt": "Água mantida fervendo em um samovar, concentrado forte de zavarka diluído a gosto — o modo russo de tomar chá, com geleia ao lado, cubos de açúcar entre os dentes e o samovar como companheiro de longas viagens de trem."
+   "pt": "Água mantida fervendo em um samovar, concentrado forte de zavarka diluído a gosto — o modo russo de tomar chá, com geleia ao lado, cubos de açúcar entre os dentes e o samovar como companheiro de longas viagens de trem.",
+   "da": "Vand holdt i kog i en samovar, stærkt zavarka-koncentrat fortyndet efter smag — Ruslands måde at drikke te på, med marmelade ved siden af, sukkerknalder mellem tænderne og samovaren som ledsager på lange togrejser."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -3525,7 +3712,8 @@ window.TEAFaiCulture = [
    "yue": "俄羅斯嘅薩莫瓦爾",
    "zh-CN": "俄罗斯的萨莫瓦尔",
    "zh-TW": "俄羅斯的薩莫瓦爾",
-   "pt": "O samovar da Rússia"
+   "pt": "O samovar da Rússia",
+   "da": "Ruslands samovar"
   }
  },
  {
@@ -4875,6 +5063,80 @@ window.TEAFaiCulture = [
      "h": "Escolhendo utensílios por volume",
      "p": "O volume molda o sabor. Para preparo gongfu solo, 100–150 ml funciona bem; para duas pessoas, 150–200 ml; um bule para chá preto de saquinho é confortável com 400–600 ml. Use cerca de 2–3 g de folha por 100 ml de água e ajuste a folha ao tamanho do recipiente para manter a intensidade uniforme. Começar com um gaiwan ou bule pequeno e acrescentar peças para os chás que você mais bebe evita erros caros."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvorfor er der så mange måder at brygge te på?",
+     "p": "De samme blade smager forskelligt i forskellige kar. Hvert redskab holder varmen forskelligt, giver bladene forskellig plads til at åbne sig og sier på sin egen måde — så hver tekultur voksede det kar, der passede til dens te. Denne guide gennemgår de bryggere, folk faktisk bruger i dag, i popularitetsrækkefølge."
+    },
+    {
+     "h": "1. Kruset og tesien — den mest almindelige kop af alle",
+     "p": "Mere te brygges sandsynligvis i et krus end i noget andet. En kurvsi hængt inde i et krus, fyldt med blade og løftet ud, når brygget er færdigt, er enkel at vaske og præcis til en enkelt kop; teposen er en forlængelse af samme idé. Blade proppet i en lille kuglesi kan ikke åbne sig ordentligt, så til løs te er en rummelig kurv, der fylder kruset, det bedre redskab. For de fleste, der begynder med løs te hjemme eller ved et skrivebord, er dette det første teservice, de ejer."
+    },
+    {
+     "h": "2. Tekanden — en kande til at dele",
+     "p": "Den vestlige tekande er hjertet i sort te-kulturen: en porcelæns- eller stålkrop med indbygget si, der brygger flere kopper på én gang til at dele, undertiden under en tehætte for at holde varmen. De store kander til engelsk eftermiddagste er det klassiske eksempel. Blade svømmer frit i kanden, så smagen kommer jævnt ud, og den skinner, når mange kopper er nødvendige. Afvejningen er volumen — det er en anden verden end gongfu-brygning, hvor én lille kande trækkes igen mange gange til én eller to personer."
+    },
+    {
+     "h": "3. Gaiwan — det grundlæggende kar i kinesisk te",
+     "p": "Et låg, en skål og en underkop: gaiwan er den mest grundlæggende brygger i kinesisk te. Vip låget, og hæld gennem sprækken, og den kan brygge næsten alt — oolong, grøn, hvid eller sort te. At løfte låget for at lugte aromaen på det er en del af, hvordan en te bedømmes, og fordi gaiwan viser en tes smag uden at tilføje noget af sit eget, er den også standardkarret til smagning og evaluering. Den er nem at vaske, men fyld den kun omkring 80 procent i begyndelsen — en fyldt gaiwan er varm at holde."
+    },
+    {
+     "h": "At bruge en gaiwan — opvarmning, ophældning og varmen",
+     "p": "En gaiwans tre stykker bærer en gammel symbolik: låget er himlen, underkoppen er jorden, og skålen mellem dem er personen — deraf dens andet navn, tre-kræfter-skålen (三才碗). For at brygge, varm først gaiwan med varmt vand, og kassér det, tilføj derefter bladene; omkring en tredjedel af skålens volumen er en god startmængde. Hæld vandet, dæk til, lad trække kort, og skum eventuelt skum af overfladen med låget. For at hælde, vip låget for at åbne en lille sprække, hold skålens kant mellem din tommel- og langfinger med pegefingeren, der presser låget på plads, og vip dit håndled — væsken flyder ud, mens bladene bliver bag låget. Hvis den føles for varm at holde, er den sædvanlige årsag overfyldning: fyld kun til omkring 80 procent, og hvis den stadig er varm, løft hele gaiwan ved dens underkop. En gaiwan, hvis kant buer en smule udad, forbliver også køligere ved fingerspidserne, hvilket gør den til et godt begynderstykke. Nem at vaske og åben at se, mens bladene folder sig ud, er gaiwan det mest anbefalede første kar af alle."
+    },
+    {
+     "h": "4. Piao yi bei — si ved et tryk på en knap",
+     "p": "Piao yi bei (飄逸杯) er en moderne brygger fra Taiwan. Blade og vand går i det øverste kammer; når brygget er klar, dræner et knaptryk væsken gennem et filter ned i koppen eller serveren nedenunder og efterlader bladene. Fordi blad og vand adskilles præcis i det valgte øjeblik, er overtrækning næsten umulig, og én-knaps-rutinen passer til et skrivebord såvel som et køkken. Siddende mellem ritualet af gongfu-te og kompromiset af en tepose er den især populær blandt begyndere med løs te."
+    },
+    {
+     "h": "5. Stempelkanden — et kafferedskab, der brygger te",
+     "p": "Stempelkanden blev designet til kaffe, men bruges vidt til te. Blade og varmt vand hviler i glasbægeret, derefter presses stemplet — en stang med et fint metalfilter — for at fastholde bladene i bunden. Dens store kapacitet gør den praktisk til iste og urteteer i mængde. En advarsel: selv presset ned forbliver bladene i kontakt med vandet og fortsætter med at ekstrahere, så hæld alt i en anden kande eller kopper, så snart det er brygget, ellers bliver den sidste kop bitter."
+    },
+    {
+     "h": "6. Zisha-kanden — ler, der husker te",
+     "p": "Zisha-kanden er en lille tekande lavet af det lilla ler (紫砂) fra Yixing i Kina. Efterladt uglaseret optager lerets fine porer lidt af tees aroma ved hver brygning, og en velbrugt kande siges at afrunde smagen af sin te over tid. Den samme absorbering betyder, at én kande bør vies til én tefamilie — oolong i én, puerh i en anden. Deres lille størrelse passer til teer brygget mange gange, og hengivne drikkere holder en separat kande til hver favorit."
+    },
+    {
+     "h": "7. Kyusu og houhin — kar til japansk grøn te",
+     "p": "Kyusu (急須) er en japansk enhåndskande med sidehåndtag, formet omkring sencha og gyokuro — grønne teer brygget kort i køligere vand — og mange har et fint net indbygget i tuden til at fange de små blade. Houhin (宝瓶) er en kyusu uden håndtag, holdt i håndfladen for at hælde; fordi varmen når hånden direkte, hjælper den med at bedømme vandets temperatur, og den elskes til at brygge fin gyokuro."
+    },
+    {
+     "h": "8. Tetsubin — en jernkedel til vand, ikke te",
+     "p": "Japans tetsubin (鉄瓶) er strengt taget slet ikke en brygger, men en støbejernskedel til at koge vand. Dens tunge jern holder varmen fortræffeligt, og vand fra en jernkedel har et langvarigt ry for blødhed. Emaljeforede versioner sælges til brygning, men i en uforet tetsubin møder jernet tees tanniner og ændrer smagen — den klassiske regel er at koge vand i den og brygge i noget andet."
+    },
+    {
+     "h": "9. Matcha-service — chawan, chasen, chashaku",
+     "p": "Matcha trækkes ikke, men piskes, så dens redskaber er forskellige. Pulveret går i en bred, dyb chawan (teskål), og en chasen — et piskeris skåret af ét stykke bambus splittet i fine tænder — pisker det til et glat skum. En chashaku, en slank bambusske, måler pulveret, og en lille si holder klumper ude. Skålen er både bryggekarret og drikkekoppen."
+    },
+    {
+     "h": "10. Retfærdighedskanden og koppen — at dele og lugte",
+     "p": "Gong dao bei, eller retfærdighedskanden, modtager den bryggede te fra kanden først og udligner dens styrke, før den hældes i kopper — retfærdig over for hver drikkende, som navnet lover, så den første kop og den sidste smager ens. I taiwanesisk gongfu-servering parres en høj aromakop til at lugte med den lille drikkekop, den hældes i. Kopper selv betyder også noget: små, tynde kopper samler aroma, og et hvidt indre viser væskens sande farve."
+    },
+    {
+     "h": "11. Koldbryg-flasken — at brygge ved at vente",
+     "p": "En flaske med en si i låget, fyldt med blade og koldt vand og efterladt i køleskabet i nogle timer, laver koldbrygget te. Uden varmt vand involveret forbliver bitterheden lav, og sødmen og aromaen træder frem — en sommerfavorit til grøn te, oolong og urteteer. Den er mindre en brygger end en måde at vente på, men den er en ægte metode med sin egen håndtering af tid og temperatur."
+    },
+    {
+     "h": "Materiale ændrer smagen — porcelæn og glas",
+     "p": "Porcelæn har en glat, ikke-absorberende overflade, så intet af den sidste te bliver i den næste kop — det mest tilgivende materiale for en begynder, der brygger mange slags te i ét kar. Glas lader dig se væskens farve og bladene folde sig ud, en fornøjelse med grønne teer og blomstrende teer, men det mister varme hurtigt, og teen køler hurtigt. Hvad angår, hvilke teer der passer til dem: porcelæn stjæler ingen aroma, så det er sikkert til alt fra sarte grønne, hvide og gule teer til sort te og oolong. Glas er bedst med grønne og hvide teer og blomstrende teer, hvor at se bladene åbne sig og farven udvikle sig er halvdelen af fornøjelsen; dets svage varmebevarelse gør det til et dårligere match til oolong og mørke teer, som har brug for, at vandet forbliver varmt."
+    },
+    {
+     "h": "Materiale ændrer smagen — zisha-ler og jern",
+     "p": "Zisha-ler absorberer aroma og tilhører derfor én tefamilie; jernets styrke er at koge vand. I sidste ende har hvert materiale sit eget job: porcelænets neutralitet bærer smagen trofast, glas giver fornøjelsen ved at se, zisha vokser med sin te, og jern tager sig af vandet. Hvilken te, i hvilken sammenhæng, afgør materialet. Zisha holder varmen godt og bevarer aroma, så det parrer bedst med teer brygget varmt og ofte — oolong og mørke teer såsom puerh — mens for grønne og hvide teer, hvis sarte duft er hele pointen, tager leret for meget af den væk. Jern er ikke rigtig et bryggemateriale overhovedet, men det bløde vand fra en jernkedel er en god basis for alle seks tefamilier; i en emaljeforet jernkande brugt til brygning er stærkt bryggede sorte og mørke teer det sikreste match."
+    },
+    {
+     "h": "Hvordan størrelse og form påvirker koppen",
+     "p": "En lille kande holder blad-til-vand-forholdet højt og koncentrerer aroma — den rette form til gongfu-brygning og mange korte træk. En stor kande brygger en rundhåndet mængde på én gang til et bord af drikkende. Tjek også de praktiske detaljer: en tud, der skærer strålen rent, og et låg, der passer godt, betyder lige så meget som udseende. Kopper følger samme logik — små, tynde kopper samler aroma og lader dig føle hver slurks temperatur."
+    },
+    {
+     "h": "At vælge dit første teservice",
+     "p": "Begynd med en porcelæns-gaiwan eller en lille porcelænskande på omkring 100–150 ml og to kopper. Det neutrale materiale viser hver te, som den er, og pleje er nem. Hvis det at adskille blad og vand præcist betyder mest, er en piao yi bei et fint første valg; hvis én-kops-enkelhed vinder, så lad det være en kurvsi. Senere, efterhånden som din teverden udvider sig, er det at tilføje et dedikeret kar som en zisha-kande til én tefamilie en af hobbyens stille fornøjelser."
+    },
+    {
+     "h": "At vælge teservice efter volumen",
+     "p": "Volumen former smag. Til solo gongfu-brygning virker 100-150 ml godt; til to personer, 150-200 ml; en tekande til pose-sort te er komfortabel ved 400-600 ml. Brug omkring 2-3 g blade pr. 100 ml vand, og skalér blade med karstørrelse for at holde styrken jævn. At begynde med én gaiwan eller lille kande og tilføje stykker til de teer, du drikker mest, undgår dyre fejl."
+    }
    ]
   },
   "cat": "ware",
@@ -4959,7 +5221,8 @@ window.TEAFaiCulture = [
    "yue": "由水杯同濾茶器，到蓋碗、紫砂壺、飄逸杯同法式壓濾壺——按受歡迎程度介紹晒所有沖茶嘅器具，仲講埋材質同大細點樣影響茶湯，同埋點揀第一件茶具。",
    "zh-CN": "从马克杯和滤茶器，到盖碗、紫砂壶、飘逸杯和法压壶——按受欢迎程度盘点所有泡茶的器具，并讲解材质与大小如何改变茶汤，以及如何挑选你的第一件茶具。",
    "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。",
-   "pt": "Da caneca e do infusor ao gaiwan, ao bule de zisha, ao piao yi bei e à prensa francesa — cada recipiente para preparar chá, em ordem de popularidade, além de como o material e o tamanho mudam a xícara e como escolher sua primeira peça."
+   "pt": "Da caneca e do infusor ao gaiwan, ao bule de zisha, ao piao yi bei e à prensa francesa — cada recipiente para preparar chá, em ordem de popularidade, além de como o material e o tamanho mudam a xícara e como escolher sua primeira peça.",
+   "da": "Fra kruset og sien til gaiwan, zisha-kanden, piao yi bei og stempelkanden — ethvert kar til at brygge te, i popularitetsrækkefølge, plus hvordan materiale og størrelse ændrer koppen, og hvordan du vælger dit første stykke."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -4980,7 +5243,8 @@ window.TEAFaiCulture = [
    "yue": "茶具大全——沖茶器具一覽",
    "zh-CN": "茶具全览——所有泡茶的器具",
    "zh-TW": "茶具全覽——所有泡茶的器具",
-   "pt": "Utensílios de chá, todos eles — Cada recipiente para preparar chá"
+   "pt": "Utensílios de chá, todos eles — Cada recipiente para preparar chá",
+   "da": "Teservice, det hele — ethvert kar til at brygge te"
   }
  },
  {
@@ -5294,6 +5558,24 @@ window.TEAFaiCulture = [
      "h": "Um conjunto inicial mínimo",
      "p": "Você não precisa de um conjunto gongfu completo de uma vez. Um gaiwan ou bule pequeno, uma jarrinha de vidro no lugar da jarra da harmonia, duas ou três xícaras e uma tigela para recolher a água bastam para começar. Uma bandeja de chá é conveniente, mas uma bandeja funda substitui bem. Utensílios para folhas, como uma colher de chá, movem as folhas sem esmagá-las."
     }
+   ],
+   "da": [
+    {
+     "h": "Tebakke og retfærdighedskande",
+     "p": "Tebakken (chapan) er brættet, alt står på, bygget med dræning, så vand hældt over teservicet løber ned i et reservoir nedenunder. Det lader dig varme og skylle kar lige der, hvor du sidder. Retfærdighedskanden (gongdaobei) er en lille kande, der modtager den bryggede te først og udligner dens styrke, før den fordeles mellem kopperne, så den første kop, der hældes, smager som den sidste."
+    },
+    {
+     "h": "Aromakop og smagekop",
+     "p": "Aromakoppen er en høj, smal kop: te hældes først i den, overføres derefter til smagekoppen, og du lugter til duften, der er tilbage i den tomme aromakop. Smagekoppen er den, du faktisk drikker af. Denne parring, populariseret i Taiwan, er en fin måde at værdsætte den lagdelte duft af oolong-teer på."
+    },
+    {
+     "h": "Redskaber til at håndtere bladene",
+     "p": "En teholder (chahe) er en lille skeformet skål til at præsentere de tørre blade for gæster og lede dem ned i kanden, mens en teske (chaze) måler og flytter bladene. En tenål renser blade, der sidder fast i en tud, og tang bruges til at håndtere blade og varme kopper. Hvert redskab er lille, men tilsammen holder de bordet ryddeligt og uhastet."
+    },
+    {
+     "h": "Et minimalt startsæt",
+     "p": "Du behøver ikke et fuldt gongfu-sæt på én gang. En gaiwan eller lille kande, en lille glaskande i stedet for en retfærdighedskop, to eller tre kopper og en skål til at fange vand er nok til at begynde. En tebakke er bekvem, men en dyb bakke erstatter den fint. Bladredskaber såsom en teske flytter blade uden at knuse dem."
+    }
    ]
   },
   "cat": "ware",
@@ -5324,7 +5606,8 @@ window.TEAFaiCulture = [
    "yue": "茶盤、公道杯、聞香杯同品茗杯、茶荷同茶針——呢篇會逐一講解工夫茶席上面器具嘅名同作用，仲會介紹喺屋企簡單置備嘅方法。",
    "zh-CN": "茶盘、公道杯、闻香杯与品茗杯、茶荷与茶针——本文逐一讲解工夫茶席上器具的名字和作用，也介绍在家简易置备的方法。",
    "zh-TW": "茶盤、公道杯、聞香杯與品茗杯、茶荷與茶針——本文逐一講解工夫茶席上器具的名字和作用，也介紹在家簡易置備的方法。",
-   "pt": "Bandeja de chá, jarra da harmonia, xícara de aroma e xícara de degustação, suporte de chá e agulha de chá — este guia explica cada utensílio da mesa de chá gongfu e mostra como montar uma versão simples em casa."
+   "pt": "Bandeja de chá, jarra da harmonia, xícara de aroma e xícara de degustação, suporte de chá e agulha de chá — este guia explica cada utensílio da mesa de chá gongfu e mostra como montar uma versão simples em casa.",
+   "da": "Tebakke, retfærdighedskande, aromakop og smagekop, teholder og tenål — denne guide forklarer hvert redskab på gongfu-tebordet og viser, hvordan man sammensætter en enkel version derhjemme."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -5347,7 +5630,8 @@ window.TEAFaiCulture = [
    "yue": "工夫茶茶具套裝——每件器具嘅名同作用",
    "zh-CN": "工夫茶茶具套装——每件器具的名字与作用",
    "zh-TW": "工夫茶茶具套裝——每件器具的名字與作用",
-   "pt": "O conjunto de chá gongfu — Nomes e funções de cada utensílio"
+   "pt": "O conjunto de chá gongfu — Nomes e funções de cada utensílio",
+   "da": "Gongfu-tesættet — hvert redskabs navn og rolle"
   }
  },
  {
@@ -6858,6 +7142,81 @@ window.TEAFaiCulture = [
      "h": "Faixas aproximadas de oxidação",
      "p": "A oxidação costuma ser descrita aproximadamente como chá verde 0%, branco 5–10%, amarelo 10–20%, oolong 10–70% e preto 80–100%. São guias aproximados que variam conforme o produtor e a região, e o chá escuro é classificado pela pós-fermentação microbiana, e não pela oxidação. Dentro do oolong, os estilos frescos e perfumados oxidam levemente, enquanto a Oriental Beauty oxida muito mais."
     }
+   ],
+   "da": [
+    {
+     "h": "Alle fra samme plante",
+     "p": "Teer, der virker helt forskellige — grøn te, sort te, oolong — begynder alle samme sted: bladene fra én art, Camellia sinensis. Kultivar, jord og plukkesæson former alle smagen, men det, der afgør, hvilken tesort et blad bliver til, er hovedsageligt, hvordan det forarbejdes efter høst."
+    },
+    {
+     "h": "Oxidation er nøglen",
+     "p": "Når et blad plukkes, begynder oxidation, efterhånden som stoffer inde i det reagerer med luft. Grøn te stopper dette tidligt ved dampning eller pandestegning og bevarer sin friske, grønne karakter; sort te rulles og oxideres fuldt ud, hvilket giver den en rødbrun farve og dybere smag. Oolong stopper et sted midt imellem, hvorfor den kaldes delvist oxideret."
+    },
+    {
+     "h": "De seks sorter i et overblik",
+     "p": "Hvid te er den mindst forarbejdede — unge knopper visnes og tørres blot, så den oxiderer kun en smule. Gul te laves meget ligesom grøn te, men tilføjer et trin med at hobe de fugtige blade, hvilket blødgør smagen. Mørk te gennemgår mikrobiel efterfermentering, efter den er lavet, med pu'er som det bedst kendte eksempel. Tilsammen er de seks sorter grøn, hvid, gul, oolong, sort og mørk te."
+    },
+    {
+     "h": "Hvorfor urtedrikke ikke er 'te'",
+     "p": "Mange dagligdags drikke kaldet te — bygte, rooibos, kamille — indeholder slet ingen teplanteblade. Strengt taget er de urteudtræk eller tisaner, en separat kategori fra ægte te. Det er ikke en dom over deres smag, blot en forskel i ingredienser, og at tjekke etiketten er en god vane, der gør teverdenen klarere."
+    },
+    {
+     "h": "Hver familie i et overblik",
+     "p": "Referenceværdierne, der engang blev vist øverst i hver familie i leksikonet, samlet her: oxidation, vandtemperatur, blad-til-vand-forhold og første trækketid for hver familie."
+    },
+    {
+     "h": "Grøn te",
+     "p": [
+      "Alt afgøres inden for 24 timer efter plukning — et kapløb mod tiden.",
+      "Oxidation 0 % · Vand 70~80 ℃ · Blad · vand 2~3 g / 200 ml · Første træk 1 min. 30 sek."
+     ]
+    },
+    {
+     "h": "Oolong-te",
+     "p": [
+      "Kunsten at halvoxidering: at stoppe præcis ved det punkt, du ønsker.",
+      "Oxidation 15–70 % · Vand 90~95 ℃ · Blad · vand 5~7 g / 200 ml · Første træk 45 sek."
+     ]
+    },
+    {
+     "h": "Sort te",
+     "p": [
+      "Fuldt oxideret. Den røde farve og styrken til at bære mælk kommer herfra.",
+      "Oxidation 80–95 % · Vand 95~100 ℃ · Blad · vand 3~5 g / 200 ml · Første træk 3 min."
+     ]
+    },
+    {
+     "h": "Mørk te · Pu-erh",
+     "p": [
+      "Tid er ikke en holdbarhed her; den er en ingrediens.",
+      "Oxidation Efterfermenteret · Vand 100 ℃ · Blad · vand 5 g / 100 ml · Første træk 20 sek."
+     ]
+    },
+    {
+     "h": "Hvid te",
+     "p": [
+      "Visn og tør — det er alt, så bladets kvalitet skinner urørt igennem.",
+      "Oxidation 5–10 % · Vand 80~90 ℃ · Blad · vand 3~4 g / 200 ml · Første træk 2 min."
+     ]
+    },
+    {
+     "h": "Gul te",
+     "p": [
+      "Ét ekstra trin — forseglet gulning — giver den blødeste sødme blandt de seks tefamilier og den sjældneste af dem.",
+      "Oxidation 10–20 % · Vand 80~85 ℃ · Blad · vand 3 g / 200 ml · Første træk 1 min. 30 sek."
+     ]
+    },
+    {
+     "h": "Hverdags- og urtete",
+     "p": [
+      "Korn, rødder og frugt ristet eller tørret i stedet for tebusken og blomster og blade trukket, som de er — koffeinfri, altid ved hånden.",
+      "Oxidation Ingen · koffeinfri · Vand 90~100 ℃ · Blad · vand 3 g / 200 ml · Første træk 5 min."
+     ]
+    },
+    {
+     "h": "Omtrentlige oxidationsområder",
+     "p": "Oxidation beskrives ofte omtrentligt som grøn te 0 %, hvid 5-10 %, gul 10-20 %, oolong 10-70 % og sort 80-100 %. Dette er omtrentlige vejledninger, der varierer efter producent og region, og mørk te klassificeres ved mikrobiel efterfermentering snarere end oxidation. Inden for oolong oxiderer friske, duftende stilarter let, mens Oriental Beauty oxiderer meget mere."
+    }
    ]
   },
   "cat": "basics",
@@ -6886,7 +7245,8 @@ window.TEAFaiCulture = [
    "yue": "由綠茶到黑茶，世上所有茶都嚟自同一棵茶樹嘅葉。呢篇會講解氧化同加工方法嘅差異點樣將茶分成六大類，同埋代用茶點解唔算真正嘅「茶」。",
    "zh-CN": "从绿茶到黑茶，世上所有的茶都来自同一棵茶树的叶子。本文讲解氧化与加工方法的差异如何把茶分成六大类，以及代用茶为什么不算真正的“茶”。",
    "zh-TW": "從綠茶到黑茶，世上所有的茶都來自同一棵茶樹的葉子。本文講解氧化與加工方法的差異如何把茶分成六大類，以及代用茶為什麼不算真正的「茶」。",
-   "pt": "Do chá verde ao chá escuro, todo chá verdadeiro começa como folha da mesma planta de chá. Este artigo explica como a oxidação e o processamento os dividem em seis tipos — e por que as infusões de ervas não são, estritamente falando, chá."
+   "pt": "Do chá verde ao chá escuro, todo chá verdadeiro começa como folha da mesma planta de chá. Este artigo explica como a oxidação e o processamento os dividem em seis tipos — e por que as infusões de ervas não são, estritamente falando, chá.",
+   "da": "Fra grøn te til mørk te begynder enhver ægte te som et blad fra samme teplante. Denne artikel forklarer, hvordan oxidation og forarbejdning deler dem i seks sorter — og hvorfor urteudtræk strengt taget ikke er te."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -6909,7 +7269,8 @@ window.TEAFaiCulture = [
    "yue": "茶嘅六大類——同一塊葉，唔同嘅茶",
    "zh-CN": "茶的六大类——同一片叶子，不同的茶",
    "zh-TW": "茶的六大類——同一片葉子，不同的茶",
-   "pt": "Os seis tipos de chá — Uma folha, muitos chás"
+   "pt": "Os seis tipos de chá — Uma folha, muitos chás",
+   "da": "De seks tesorter — ét blad, mange teer"
   }
  },
  {
@@ -7307,6 +7668,28 @@ window.TEAFaiCulture = [
      "h": "Quanta folha",
      "p": "A quantidade de folha importa tanto quanto temperatura e tempo. Uma base comum é 2–3 g por 200 ml de água; um saquinho de chá tem aproximadamente 2 g. Para infusões gongfu curtas e repetidas, a folha pode subir a cerca de 5 g por 100 ml. Se um chá ficar fraco, acrescentar um pouco mais de folha muitas vezes o aprofunda com menos amargor extra do que deixar em infusão por mais tempo."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvorfor temperatur ændrer smagen",
+     "p": "Jo varmere vandet er, desto hurtigere og mere fuldstændigt opløses stofferne i bladene. De bitre og astringente komponenter kommer især let ud i meget varmt vand, så at hælde kogende vand over en te lavet af unge blade bringer bitterhed frem før sødme og umami. Vand, der er for køligt, har det modsatte problem: aroma og smag forbliver låst inde, og koppen smager flad."
+    },
+    {
+     "h": "Anbefalede temperaturer efter tesort",
+     "p": "Grønne teer lavet af unge blade brygges generelt ved 70–80 °C, og finere grønne teer kræver ofte endnu køligere vand. Hvide og gule teer passer til 80–90 °C, mens oolong åbner sig bedst i varmt vand omkring 90 °C og derover. Sorte og mørke teer har sejere, mere oxiderede blade og har brug for vand ved 95–100 °C, lige fra kog, for at smage bedst."
+    },
+    {
+     "h": "At køle vand med en kande",
+     "p": "At hælde friskkogt vand i en kølekande eller et tomt kar sænker dets temperatur med omtrent ti grader pr. overførsel. Uden et termometer kan du justere ved antallet af overførsler eller blot lade vandet stå med låget af et kort stykke tid. Til grøn te er den sikre rækkefølge at køle vandet først og derefter hælde det over bladene."
+    },
+    {
+     "h": "Reglen for trækketid",
+     "p": "Begynd kort — enhver te bliver bitter og skarp, hvis den trækker for længe. For teer brygget flere gange ekstraherer hvert udtræk mindre end det forrige, så forlæng tiden en smule ved hver runde, med omkring ti til tyve sekunder. Hvis en kop smager for stærk, forkort tiden; for svag, forlæng den, og du vil finde din egen standard."
+    },
+    {
+     "h": "Hvor mange blade",
+     "p": "Bladmængde betyder lige så meget som temperatur og tid. En almindelig basislinje er 2-3 g pr. 200 ml vand; én tepose er omtrent 2 g. Til korte, gentagne gongfu-udtræk kan blade stige til omkring 5 g pr. 100 ml. Hvis en te smager svag, fordyber det at tilføje lidt flere blade den ofte med mindre ekstra bitterhed end at trække længere."
+    }
    ]
   },
   "cat": "basics",
@@ -7335,7 +7718,8 @@ window.TEAFaiCulture = [
    "yue": "同一款茶，水溫同浸泡時間唔同，味道可以完全唔一樣。呢篇整理咗各類茶嘅推薦水溫、水太熱會變澀嘅原因、用涼水壺降溫嘅方法，同埋沖多幾次嗰陣延長時間嘅原則。",
    "zh-CN": "同一款茶，水温和浸泡时间不同，味道可以完全不一样。本文整理了各类茶的推荐水温、水太烫会发涩的原因、用凉水壶降温的方法，以及多次冲泡时延长时间的原则。",
    "zh-TW": "同一款茶，水溫和浸泡時間不同，味道可以完全不一樣。本文整理了各類茶的推薦水溫、水太燙會發澀的原因、用涼水壺降溫的方法，以及多次沖泡時延長時間的原則。",
-   "pt": "O mesmo chá pode ter sabor completamente diferente dependendo da temperatura da água e do tempo de infusão. Este guia cobre as temperaturas recomendadas por tipo de chá, por que água quente demais deixa o chá amargo, como resfriar a água com uma jarra de resfriamento e como alongar cada reinfusão."
+   "pt": "O mesmo chá pode ter sabor completamente diferente dependendo da temperatura da água e do tempo de infusão. Este guia cobre as temperaturas recomendadas por tipo de chá, por que água quente demais deixa o chá amargo, como resfriar a água com uma jarra de resfriamento e como alongar cada reinfusão.",
+   "da": "Den samme te kan smage helt forskelligt afhængigt af vandtemperatur og trækketid. Denne guide dækker anbefalede temperaturer efter tesort, hvorfor vand, der er for varmt, gør te bitter, hvordan man køler vand med en kølekande, og hvordan man forlænger hvert genudtræk."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -7358,7 +7742,8 @@ window.TEAFaiCulture = [
    "yue": "水溫同浸泡時間嘅基本常識",
    "zh-CN": "水温与浸泡时间的基本常识",
    "zh-TW": "水溫與浸泡時間的基本常識",
-   "pt": "Temperatura da água e tempo de infusão — O básico"
+   "pt": "Temperatura da água e tempo de infusão — O básico",
+   "da": "Vandtemperatur og trækketid — det grundlæggende"
   }
  },
  {
@@ -7840,6 +8225,32 @@ window.TEAFaiCulture = [
      "h": "A cafeína em números",
      "p": "A cafeína varia muito conforme o chá e o preparo, mas faixas comumente citadas são cerca de 40–70 mg para uma xícara de 240 ml de chá preto, 20–45 mg para chá verde e 80–120 mg para café. O matcha pode chegar a aproximadamente 60–70 mg por tigela porque a folha inteira é consumida. Trate isso como comparações relativas, não valores absolutos, já que o preparo e a resposta individual variam."
     }
+   ],
+   "da": [
+    {
+     "h": "Ja, te har koffein",
+     "p": "Te indeholder koffein, selv om en kop te generelt har mindre end en kop kaffe. Mængden varierer vidt med teen og hvordan den brygges — en stærkt brygget kop og en let brygget kan adskille sig meget. Så 'te har intet koffein' er ikke præcist; 'ofte mildere end kaffe' er tættere på sandheden."
+    },
+    {
+     "h": "Theanin gør forskellen",
+     "p": "Te indeholder også en aminosyre kaldet theanin, som blødgør koffeinens stimulerende virkning. Derfor føler mange sig roligt fokuserede efter te snarere end skarpt rystede som med kaffe. Theanin er også en kilde til velsmagende umami-smag, så theaninrige teer — såsom fine skyggedyrkede grønne teer — har tendens til også at smage dybere."
+    },
+    {
+     "h": "Hvilke teer har mere koffein",
+     "p": "Koffein har tendens til at være højere i unge knopper og unge blade, så knop-tunge teer og matcha, som indtages som et helt-blad-pulver, leverer relativt mere af det. Teer lavet af stilke eller grove blade og ristede teer har tendens til at have mindre. Den samme te frigiver også mere koffein, når den trækkes længere i varmere vand."
+    },
+    {
+     "h": "Gode aftensvalg",
+     "p": "Hvis du er følsom over for koffein, er hojicha — ristet og lavere i koffein — et godt aftensvalg blandt ægte teer. Bygte, rooibos, kamille og andre urteudtræk indeholder slet intet koffein og er nemme valg om natten. Hvis du stadig ønsker ægte te, bryg den let og lille, og lad nogle timer gå før sengetid."
+    },
+    {
+     "h": "Myten om det første udtræk",
+     "p": "Påstanden om, at det at kassere det første udtræk fjerner det meste koffein, er en overdrivelse. Koffein vaskes ikke ud i én skylning; det fortsætter med at opløses over mange udtræk. At skylle bladene handler hovedsageligt om at vaske støv af og vække bladene — ikke en pålidelig måde at afkoffeinere din te på."
+    },
+    {
+     "h": "Koffein i tal",
+     "p": "Koffein varierer vidt efter te og brygning, men almindeligt citerede områder er omkring 40-70 mg for en 240 ml kop sort te, 20-45 mg for grøn te og 80-120 mg for kaffe. Matcha kan nå omtrent 60-70 mg pr. skål, fordi hele bladet indtages. Behandl disse som relative sammenligninger, ikke absolutte værdier, da brygning og individuel reaktion varierer."
+    }
    ]
   },
   "cat": "basics",
@@ -7870,7 +8281,8 @@ window.TEAFaiCulture = [
    "yue": "茶入面都有咖啡因，但一般比咖啡少，而茶氨酸會令佢嘅作用變得柔和。呢篇會講清邊啲茶咖啡因較多、夜晚適合飲咩茶，同埋關於第一泡嘅常見誤解。",
    "zh-CN": "茶里也有咖啡因，但一般比咖啡少，而茶氨酸会让它的作用变得柔和。本文讲清哪些茶咖啡因较多、晚上适合喝什么茶，以及关于第一泡的常见误解。",
    "zh-TW": "茶裡也有咖啡因，但一般比咖啡少，而茶氨酸會讓它的作用變得柔和。本文講清哪些茶咖啡因較多、晚上適合喝什麼茶，以及關於第一泡的常見誤解。",
-   "pt": "O chá também contém cafeína, mas geralmente menos que o café, e o aminoácido teanina suaviza seu efeito. Este artigo explica quais chás carregam mais cafeína, o que beber à noite e a verdade sobre a primeira infusão."
+   "pt": "O chá também contém cafeína, mas geralmente menos que o café, e o aminoácido teanina suaviza seu efeito. Este artigo explica quais chás carregam mais cafeína, o que beber à noite e a verdade sobre a primeira infusão.",
+   "da": "Te indeholder også koffein, men sædvanligvis mindre end kaffe, og aminosyren theanin blødgør dens virkning. Denne artikel forklarer, hvilke teer der bærer mere koffein, hvad man skal drikke om aftenen, og sandheden om det første udtræk."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -7893,7 +8305,8 @@ window.TEAFaiCulture = [
    "yue": "咖啡因同茶氨酸——茶帶嚟嘅沉靜清醒",
    "zh-CN": "咖啡因与茶氨酸——茶带来的沉静清醒",
    "zh-TW": "咖啡因與茶氨酸——茶帶來的沉靜清醒",
-   "pt": "Cafeína e teanina — A atenção calma do chá"
+   "pt": "Cafeína e teanina — A atenção calma do chá",
+   "da": "Koffein og theanin — tees rolige årvågenhed"
   }
  },
  {
@@ -8291,6 +8704,28 @@ window.TEAFaiCulture = [
      "h": "Noção de umidade e temperatura",
      "p": "O chá se conserva melhor em condições secas, aproximadamente abaixo de 50% de umidade, e chá verde ou matcha aberto é melhor terminado dentro de um ou dois meses. O matcha muitas vezes é refrigerado após abrir, mas deixe a lata chegar à temperatura ambiente antes de abrir para evitar condensação. Chás destinados a envelhecer, como o pu-erh, são armazenados longe de odores, sem bloquear completamente o fluxo de ar."
     }
+   ],
+   "da": [
+    {
+     "h": "Fem ting, te ikke kan lide",
+     "p": "Lys falmer en tes farve og aroma, og fugt inviterer skimmel og afsmage. Kontakt med luft holder oxidation i gang og stjæler den friske duft, mens tørre blade absorberer omgivende lugte så let, at opbevaring af te ved siden af krydderier eller kaffe vil besmitte den. Høje temperaturer får også aromaen til at falme hurtigere."
+    },
+    {
+     "h": "Beholder og sted — det grundlæggende",
+     "p": "Tommelfingerreglen er en uigennemsigtig, lufttæt beholder opbevaret et køligt og tørt sted. At dele te i små beholdere betyder, at hovedlageret åbnes mindre ofte, så det forbliver duftende længere. Køkkener svinger i temperatur og fugtighed og er fulde af madlugte, så et skab i et andet rum er et bedre hjem til din te."
+    },
+    {
+     "h": "Hvis du køler, vær forsigtig",
+     "p": "Grønne teer og sarte oolonger bevarer deres friskhed længere i køleskabet, så længe forseglingen er virkelig lufttæt. Men hvis du åbner kold te med det samme, kondenserer fugt fra luften på bladene, så lad beholderen vende tilbage til stuetemperatur, før du åbner den. Når den er åbnet, undgå at flytte te frem og tilbage mellem køleskab og hylde — hold den kølig, og tøm den rimeligt snart."
+    },
+    {
+     "h": "Hvor længe hver sort holder",
+     "p": "Grøn te ændrer sig hurtigt, så den tømmes bedst inden for nogle måneder efter åbning; sort te er mere robust og holder godt i et år eller to. Mere kraftigt ristede oolonger opbevares længere end grønnere. Mørke teer såsom pu'er er undtagelsen: de nydes for, hvordan de ændrer sig over årene ved stuetemperatur med noget luftstrøm, så ventilation betyder mere end en lufttæt forsegling."
+    },
+    {
+     "h": "Fornemmelse af fugtighed og temperatur",
+     "p": "Te holder bedst under tørre forhold, omtrent under 50 % fugtighed, og åbnet grøn te eller matcha tømmes bedst inden for en måned eller to. Matcha køles ofte efter åbning, men lad dåsen nå stuetemperatur før åbning for at undgå kondens. Teer beregnet til at lagre, som pu-erh, opbevares væk fra lugte uden at forsegle luftstrømmen helt."
+    }
    ]
   },
   "cat": "basics",
@@ -8319,7 +8754,8 @@ window.TEAFaiCulture = [
    "yue": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。呢篇整理咗避開呢五樣嘢嘅基本原則、密封罐嘅揀法、雪藏保存嗰陣嘅注意事項，同埋各類茶大致嘅保存期限。",
    "zh-CN": "茶叶怕光、怕潮、怕空气、怕异味、怕热。本文整理了避开这五样东西的基本原则、密封罐的挑选方法、冷藏保存时的注意事项，以及各类茶大致的保存期限。",
    "zh-TW": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。本文整理了避開這五樣東西的基本原則、密封罐的挑選方法、冷藏保存時的注意事項，以及各類茶大致的保存期限。",
-   "pt": "O chá é frágil diante de luz, umidade, ar, odores e calor. Este guia cobre as regras básicas para manter o chá fresco, como escolher um recipiente hermético, o que observar na refrigeração e uma noção de quanto tempo cada tipo dura."
+   "pt": "O chá é frágil diante de luz, umidade, ar, odores e calor. Este guia cobre as regras básicas para manter o chá fresco, como escolher um recipiente hermético, o que observar na refrigeração e uma noção de quanto tempo cada tipo dura.",
+   "da": "Te er skrøbelig over for lys, fugt, luft, lugte og varme. Denne guide dækker de grundlæggende regler for at holde te frisk, hvordan man vælger en lufttæt beholder, hvad man skal passe på med køling, og en fornemmelse af, hvor længe hver sort holder."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -8342,7 +8778,8 @@ window.TEAFaiCulture = [
    "yue": "茶葉保存法——避開呢五樣嘢",
    "zh-CN": "茶叶保存法——避开这五样东西",
    "zh-TW": "茶葉保存法——避開這五樣東西",
-   "pt": "Como armazenar chá — Mantenha longe de cinco coisas"
+   "pt": "Como armazenar chá — Mantenha longe de cinco coisas",
+   "da": "Sådan opbevarer du te — hold væk fra fem ting"
   }
  },
  {
@@ -8704,6 +9141,28 @@ window.TEAFaiCulture = [
      "h": "Julgando pelo aroma",
      "p": "O aroma vem antes da data. Se as folhas secas ainda cheiram como elas mesmas, sem nota de mofo ou bolor, preparar uma pequena quantidade diz a condição. Mas folhas que grudaram por umidade ou mostram mofo devem ser descartadas independentemente da data. Datas impressas pressupõem armazenamento adequado, de modo que armazenamento ruim pode estragar o chá antes da data."
     }
+   ],
+   "da": [
+    {
+     "h": "Salgsdato og anvendelsesdato er ikke det samme",
+     "p": "Siden 2023 har Korea mærket mad med en anvendelsesdato (forbrugsdato) i stedet for den gamle salgsdato. Salgsdatoen markerede, hvor længe et produkt kunne blive på hylden til salg; anvendelsesdatoen markerer, hvor længe det forbliver sikkert at spise, når det opbevares som anvist. Te er en tør fødevare med meget lidt fugt, så den fordærves ikke i det øjeblik, datoen passerer — for te er den trykte dato tættere på en 'bedste smag'-periode end en sikkerhedsfrist. Med andre ord er datoen en vejledning til, hvornår aroma og smag er bedst, ikke en linje, der afgør, om teen skal smides væk."
+    },
+    {
+     "h": "Hvor længe holder hver sort?",
+     "p": "Grøn te og matcha holder kortest tid: omkring seks måneder til et år uåbnet, og tømmes bedst inden for nogle måneder, når den er åbnet. Sort te, allerede fuldt oxideret, varer længere ved et til to år. Oolong ligger omkring et år, og kraftigt ristede oolonger holder endnu længere. Hvid te og mørke teer såsom pu-erh nydes netop for, hvordan deres smag ændrer sig med alderen, når de opbevares godt. Urte- og frugtblandinger mister deres duft lettere, så sigt efter omkring et år."
+    },
+    {
+     "h": "Den er forbi datoen — kan jeg stadig drikke den?",
+     "p": "Te forbi sin trykte dato kan sædvanligvis stadig drikkes, så længe der ikke er skimmel og ingen mærkelig lugt, selv om aromaen vil være svagere og smagen fladere end før. På den anden side, hvis du kan se skimmel på bladene, eller de lugter mugent og fugtigt, smid dem væk, uanset hvad datoen siger. Te, der har absorberet fugt, er også sikrere at kassere. Før brygning, gør det til en vane at lugte til de tørre blade og tjekke deres farve."
+    },
+    {
+     "h": "Før du smider gammel te væk",
+     "p": "Blade, der har mistet deres aroma, kan genvinde en ristet dybde, hvis du varmer dem forsigtigt på en tør stegepande — Japans hōjicha laves præcis på denne måde, ved at riste sencha. De genoplivede blade kan drikkes, som de er, brygges stærkt til madlavning eller lægges tørre i små stofposer som lugtfjerner til skoskabe og køleskabet; du kan også trække dem i badevand. Men te med skimmel bør aldrig bruges til noget — smid den straks væk."
+    },
+    {
+     "h": "At bedømme efter aroma",
+     "p": "Aroma kommer før datoen. Hvis tørre blade stadig lugter som sig selv uden muggen eller fugtig note, fortæller brygning af en lille mængde dig tilstanden. Men blade, der klumpede sig af fugt eller viser skimmel, bør kasseres uanset dato. Trykte datoer forudsætter korrekt opbevaring, så dårlig opbevaring kan fordærve te før dens dato."
+    }
    ]
   },
   "cat": "basics",
@@ -8733,7 +9192,8 @@ window.TEAFaiCulture = [
    "yue": "包裝上面印嘅日期過咗，茶葉唔一定要掉。呢篇整理咗流通期限同消費期限嘅分別、各類茶嘅風味可以保持幾耐、過咗日期嘅茶點樣判斷飲唔飲得，同埋掉之前可以點樣善用舊茶。",
    "zh-CN": "包装上印的日期过了，茶叶并不一定就得扔掉。本文整理了流通期限与消费期限的区别、各类茶风味能保持多久、过了日期的茶如何判断能不能喝，以及扔掉之前可以怎样利用旧茶。",
    "zh-TW": "包裝上印的日期過了，茶葉並不一定要丟掉。本文整理了流通期限與消費期限的區別、各類茶風味能保持多久、過了日期的茶如何判斷能不能喝，以及丟掉之前可以怎樣利用舊茶。",
-   "pt": "Uma data impressa na embalagem não significa que o chá dentro dela tenha de ir para o lixo. Este artigo explica a diferença entre datas de venda e de consumo, quanto tempo dura o sabor de cada tipo de chá, como verificar chá vencido e maneiras de aproveitar folhas mais velhas antes de jogá-las fora."
+   "pt": "Uma data impressa na embalagem não significa que o chá dentro dela tenha de ir para o lixo. Este artigo explica a diferença entre datas de venda e de consumo, quanto tempo dura o sabor de cada tipo de chá, como verificar chá vencido e maneiras de aproveitar folhas mais velhas antes de jogá-las fora.",
+   "da": "En dato trykt på pakken betyder ikke, at teen indeni skal i skraldespanden. Denne artikel forklarer forskellen mellem salgsdato og anvendelsesdato, hvor længe smagen af hver tesort varer, hvordan man tjekker te, der er forbi sin dato, og måder at bruge ældre blade op, før man smider dem væk."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -8754,7 +9214,8 @@ window.TEAFaiCulture = [
    "yue": "茶葉嘅保存期限——過咗日期係咪一定要掉？",
    "zh-CN": "茶叶的保质期——过了日期就必须扔掉吗？",
    "zh-TW": "茶葉的保存期限——過了日期就必須丟掉嗎？",
-   "pt": "A validade do chá — Deve jogar fora depois da data?"
+   "pt": "A validade do chá — Deve jogar fora depois da data?",
+   "da": "Tees holdbarhed — skal du smide den væk efter datoen?"
   }
  },
  {
@@ -9152,6 +9613,28 @@ window.TEAFaiCulture = [
      "h": "Como ler chás premiados",
      "p": "Um prêmio de competição é o veredito de um painel de jurados no dia, não um ranking para todo paladar. Chás vencedores são uma referência útil de origem, cultivar e ofício, mas o preço também carrega escassez e prêmio do prêmio. Confira qual categoria e o chá de qual ano venceu para evitar exagerar o resultado."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvad er The Leafies?",
+     "p": "The Leafies er en international tekonkurrence lanceret i 2022 af UK Tea Academy, et britisk teuddannelsesorgan. Hvert år indsendes hundredvis af teer fra hele verden, og et panel af professionelle dommere fra forskellige brancher og kulturelle baggrunde vælger vinderne gennem gentagne runder af blindsmagning. Den britiske luksusdagligvarehandler Fortnum & Mason samarbejder med priserne, og vindende teer kan tjene en plads på dens hylder eller på dens eftermiddagste-menu."
+    },
+    {
+     "h": "Best in Show 2026 — en dampet grøn te fra Japan",
+     "p": "Årets højeste ære, Best in Show, gik til Kodama 'Special Edition' dampet grøn te lavet af Horiguchi Seicha (Wakoen) fra Kagoshima i Japan. Dampning er den kendetegnende måde, japansk grøn te laves på: bladene fikseres med damp snarere end pandevarme, hvilket holder deres grønne aroma og velsmagende dybde særligt levende."
+    },
+    {
+     "h": "Taiwans sorte teer stormer frem",
+     "p": "Best of Black Teas gik til Mi Ying Black Tea, lavet af Taiwans Fusensen. Grundlagt i Tainan i 1985 fremstillede virksomheden denne honningduftende sorte te af blade dyrket i Hualien i det østlige Taiwan. Taiwanske teer delte også prisen Best of Retail Teas, og Taiwan tog syv guld-, 22 sølv- og 26 bronzemedaljer med hjem ved årets priser. Taiwansk sort te vandt først denne kategoris toppris i 2024, og i 2025 gik en taiwansk te videre til at tage selve Best in Show — en formrække, der stadig går stærkt."
+    },
+    {
+     "h": "Andre kategorier og den kommende ceremoni",
+     "p": "Best of Matcha gik til Furukawa Seichas økologiske SAMIDORI-pulverte fra Japan, og Best of Botanicals til Orchid Frost gul te fra Seven Teahouse i USA. Prisceremonien finder sted den 22. januar 2027 i Fortnum & Masons flagskibsbutik i London, efterfulgt dagen efter af en smagning af guldmedaljeteerne."
+    },
+    {
+     "h": "Sådan læser du pristagende teer",
+     "p": "En konkurrencepris er ét dommerpanels dom på dagen, ikke en rangering for enhver gane. Vindende teer er en nyttig reference for oprindelse, kultivar og håndværk, men prisen bærer også knaphed og prispræmie. Tjek, hvilken kategori og hvilket års te der vandt, for at undgå at overdrive resultatet."
+    }
    ]
   },
   "cat": "basics",
@@ -9183,7 +9666,8 @@ window.TEAFaiCulture = [
    "yue": "由英國 UK Tea Academy 主辦嘅國際茶葉評比 The Leafies 2026 結果已經出爐喇。最高榮譽頒咗畀日本鹿兒島嘅蒸青綠茶，紅茶類最高獎就由台灣一款帶蜜香嘅紅茶奪得——台灣一共攞咗 55 面獎牌，包括 7 面金牌。",
    "zh-CN": "由英国 UK Tea Academy 主办的国际茶评比 The Leafies 2026 结果已经揭晓。最高荣誉授予了日本鹿儿岛的蒸青绿茶，红茶类最高奖则由台湾一款带蜜香的红茶获得——台湾共收获 55 枚奖牌，其中包括 7 枚金牌。",
    "zh-TW": "由英國 UK Tea Academy 主辦的國際茶葉評比 The Leafies 2026 結果已經揭曉。最高榮譽頒給了日本鹿兒島的蒸青綠茶，紅茶類最高獎則由台灣一款帶蜜香的紅茶獲得——台灣共收穫 55 面獎牌，其中包括 7 面金牌。",
-   "pt": "Saíram os resultados do The Leafies 2026, os prêmios internacionais de chá realizados pela UK Tea Academy. A maior honra foi para um chá verde no vapor de Kagoshima, no Japão, o prêmio de chá preto para um chá preto com perfume de mel de Taiwan — e Taiwan varreu 55 medalhas no total, incluindo sete de ouro."
+   "pt": "Saíram os resultados do The Leafies 2026, os prêmios internacionais de chá realizados pela UK Tea Academy. A maior honra foi para um chá verde no vapor de Kagoshima, no Japão, o prêmio de chá preto para um chá preto com perfume de mel de Taiwan — e Taiwan varreu 55 medalhas no total, incluindo sete de ouro.",
+   "da": "Resultaterne er inde for The Leafies 2026, de internationale tepriser drevet af UK Tea Academy. Den højeste ære gik til en dampet grøn te fra Kagoshima i Japan, prisen for sort te til en honningduftende sort te fra Taiwan — og Taiwan fejede 55 medaljer i alt, herunder syv guld."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -9206,7 +9690,8 @@ window.TEAFaiCulture = [
    "yue": "The Leafies 2026 —— 全球年度好茶",
    "zh-CN": "The Leafies 2026 —— 全球年度好茶",
    "zh-TW": "The Leafies 2026 —— 全球年度好茶",
-   "pt": "The Leafies 2026 — Os chás do ano no mundo"
+   "pt": "The Leafies 2026 — Os chás do ano no mundo",
+   "da": "The Leafies 2026 — verdens årets teer"
   }
  },
  {
@@ -9644,6 +10129,32 @@ window.TEAFaiCulture = [
      "h": "Lendo os formatos prensados",
      "p": "O pu-erh é prensado em bolos redondos (357 g é um tamanho tradicional comum), tijolos e tuocha em forma de ninho. Sete bolos de 357 g amarrados juntos formam um tong tradicional. O formato sozinho não garante qualidade; matéria-prima e condição de armazenamento moldam o sabor muito mais."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvad er pu-erh-te?",
+     "p": "Pu-erh er en mørk te lavet af storbladede teplanter i Kinas Yunnan-provins. Dens basismateriale er maocha — blade, der pandesteges og derefter tørres i solen (shaiqing) — og teen fortsætter med at ændre sig bagefter gennem efterfermentering drevet af mikrober. Meget af den presses i kompakte former: runde kager (bingcha), mursten (zhuancha) og skålformet tuocha. Xishuangbanna, Lincang og Pu'er-regionen er dens bedst kendte produktionsområder."
+    },
+    {
+     "h": "Rå og moden — begge er ægte pu-erh",
+     "p": "Pu-erh findes i to slags. Rå (sheng) pu-erh er maocha presset eller holdt løs og efterladt til at ændre sig langsomt over mange år. Moden (shou) pu-erh laves med wodui, eller 'våd hobning', en metode udviklet omkring 1973 på fabrikker såsom Kunming Tea Factory: maocha hobes op, drysses med vand og dækkes, så mikrobiel fermentering løber hurtigt og bringer den slags forandring frem, rå pu-erh har brug for år til at nå. Moden pu-erh er ikke en forfalskning eller en underlegen kopi — den er en anden slags pu-erh, lavet til en glat, dyb smag på kortere tid."
+    },
+    {
+     "h": "Når 'ældre er bedre' faktisk holder",
+     "p": "Lagring betyder kun noget, når udgangspunktet er godt. Bladene skal være sunde til at begynde med, og teen skal opbevares i et rent miljø — ventileret, men ikke overdrevent fugtigt — for at tid kan blive til smag. Te, der har opsamlet en muggen lugt i et varmt, fugtigt lager, bliver ikke god te, uanset hvor gammel den bliver. Bedøm efter bladenes tilstand og klarheden af aroma og smag i koppen, ikke efter året trykt på indpakningen eller størrelsen på tallet på prisskiltet."
+    },
+    {
+     "h": "Bør ægte pu-erh lugte som skimmel?",
+     "p": "Vellagret pu-erh lugter dybt og blidt — som jujube eller tørret frugt, træ og milde medicinske urter. En skarp, næsestikkende skimmellugt eller den indelukkede lugt af en fugtig kælder er ikke fermenteringskarakter; det er et tegn på, at opbevaringen gik galt. Hvis du kan se hvid eller grøn skimmel på bladene, drik den ikke — smid den væk. En let usædvanlig aroma og en fordærvet te er to forskellige ting."
+    },
+    {
+     "h": "Påstande om slankekur og afgiftning — hvor langt man kan stole på dem",
+     "p": "Du kan høre, at pu-erh er særligt effektiv til slankekur eller afgiftning, men i sidste ende er den én te mere med koffein i, ikke en medicin. En varm kop efter et måltid er en fin vane, men ingen kop te bør forventes at virke som et lægemiddel. Og den første skylning, kaldet 'at vaske teen', handler ikke om at fjerne gift — den skyller støv af og vækker tæt pressede blade, så de kan åbne sig."
+    },
+    {
+     "h": "At læse komprimerede former",
+     "p": "Pu-erh komprimeres i runde kager (357 g er en traditionel almindelig størrelse), mursten og redeformet tuocha. Syv 357 g-kager bundtet sammen danner en traditionel tong. Form alene garanterer ikke kvalitet; råmateriale og opbevaringstilstand former smagen langt mere."
+    }
    ]
   },
   "cat": "basics",
@@ -9673,7 +10184,8 @@ window.TEAFaiCulture = [
    "yue": "普洱茶身上特別多傳聞：越耐越好、有霉味先至係真、減肥排毒有特效——到底邊啲係真？呢篇由生茶同熟茶嘅分別講起，到點樣分辨倉存出問題嘅茶，逐一拆解關於普洱茶嘅誤解。",
    "zh-CN": "普洱茶身上的传闻格外多：越陈越好、必须有霉味才是真的、对减肥和排毒有特效——哪些是真的？本文从生茶与熟茶的区别，到如何分辨仓储出了问题的茶，逐一梳理关于普洱茶的误解。",
    "zh-TW": "普洱茶身上的傳聞特別多：越陳越好、必須有霉味才是真的、對減肥和排毒有特效——哪些是真的？本文從生茶與熟茶的區別，到如何分辨倉儲出了問題的茶，逐一梳理關於普洱茶的誤解。",
-   "pt": "O pu-erh atrai mais rumores do que quase qualquer outro chá. Mais velho é sempre melhor, pu-erh de verdade deve cheirar a mofo, faz maravilhas para dieta e desintoxicação — quanto disso é verdade? Da diferença entre pu-erh cru e maduro a identificar chá mal armazenado, este artigo examina os mitos um a um."
+   "pt": "O pu-erh atrai mais rumores do que quase qualquer outro chá. Mais velho é sempre melhor, pu-erh de verdade deve cheirar a mofo, faz maravilhas para dieta e desintoxicação — quanto disso é verdade? Da diferença entre pu-erh cru e maduro a identificar chá mal armazenado, este artigo examina os mitos um a um.",
+   "da": "Pu-erh tiltrækker flere rygter end næsten enhver anden te. Ældre er altid bedre, ægte pu-erh bør lugte af skimmel, den virker vidundere for slankekur og afgiftning — hvor meget af det er sandt? Fra forskellen mellem rå og moden pu-erh til at spotte dårligt opbevaret te sorterer denne artikel myterne én for én."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -9694,7 +10206,8 @@ window.TEAFaiCulture = [
    "yue": "普洱茶嘅誤解同真相",
    "zh-CN": "关于普洱茶的误解与真相",
    "zh-TW": "關於普洱茶的誤解與真相",
-   "pt": "Chá pu-erh: mitos e fatos"
+   "pt": "Chá pu-erh: mitos e fatos",
+   "da": "Pu-erh-te: myter og fakta"
   }
  },
  {
@@ -10436,6 +10949,48 @@ window.TEAFaiCulture = [
      "h": "Por que o leite muda o chá",
      "p": "Proteínas e gordura do leite se ligam aos taninos do chá, suavizando a adstringência e arredondando o aroma. É por isso que chás pretos fortes e tânicos combinam bem com leite, enquanto chás verdes ou brancos delicados perdem o aroma sob ele. O açúcar não só adoça, mas também diminui o quanto o chá parece adstringente."
     }
+   ],
+   "da": [
+    {
+     "h": "Hvad mælkete er — én parring, endeløse variationer",
+     "p": "Mælkete er blot stærk te med mælk og sødme, alligevel blev den ene parring en forskellig drik i hvert land. Om mælken går i først eller sidst, om den er kondenseret mælk eller frisk, om krydderier eller salt slutter sig til — hvert valg ændrer koppen fuldstændigt. Den ældste form er den saltede mælkete hos centralasiatiske nomader, som kogte murstenste med mælk og drak den næsten som et måltid, da te var dyrebar. Nutidens søde café-mælketeer er kun det seneste kapitel i den lange historie. Én regel holder overalt: teen skal brygges stærk nok til at stå imod mælken."
+    },
+    {
+     "h": "Hongkong — silkestrømpe-te og cha chaan teng",
+     "p": "Hongkongs mælkete er bygget på blanding og siing. En blanding af sorte teer bygget hovedsageligt på Ceylon brygges meget stærk og hældes derefter frem og tilbage gennem en lang stofsæk. Den gentagne ophældning belufter teen og blødgør dens tekstur, og fordi det tefarvede stof ligner en strømpe, tjente drikken navnet 'silkestrømpe-mælkete'. Den bruger usødet kondenseret mælk i stedet for frisk mælk, og — et punkt, der ofte overses — sødmen kommer fra sukker, ikke fra mælken; selv med sødet kondenseret mælk tilføjer hongkongere kun nok til fylde og udligner sødmen med sukker. Lan Fong Yuen, åbnet i 1952, tilskrives at have banet vejen for metoden, og yuanyang, syv dele mælkete til tre dele kaffe, er cha chaan tengs anden signatur. I Hongkongs spisesteder er dette stadig morgenens standardkop."
+    },
+    {
+     "h": "Taiwan — bobleteens fødsel",
+     "p": "I slutningen af 1980'erne tog Taiwan mælkete i en helt anden retning: iste rystet til skum og serveret med seje tapiokaperler — perlemælkete. Chun Shui Tang i Taichung og Hanlin Tea Room i Tainan hævder begge at have opfundet den, og argumentet er aldrig blevet afgjort, men hvem der end var først, gik boblete videre til at kolonisere cafémenuer verden over. At vælge din sødme og is-niveau, det brede sugerør og en stadigt voksende liste af toppings blev taiwansk mælketees identitet. Sort te er den klassiske basis, selv om jasmin-grøn te og oolong-versioner også er overalt."
+    },
+    {
+     "h": "Indien — masala chai, kogt med krydderier",
+     "p": "Indisk chai trækkes ikke; den koges. Stærk, billig sort te såsom Assam CTC går i en gryde med mælk og vand sammen med kardemomme, ingefær, kanel og nelliker, og alt bringes i rullende kog sammen. Hver husstand og bod har sin egen krydderiblanding, og den blanding er dens signatur. Gade-chaiwalaer holder deres gryder i gang hele dagen og serverer små glas eller uglaserede lerkopper kaldet kulhad. Den sødes sædvanligvis rundhåndet og er mælkeagtig nok til at tælle som et lille måltid. Tekultur plantet i kolonitiden mødte Indiens krydderier og blev noget helt nyt."
+    },
+    {
+     "h": "Thailand og Malaysia — cha yen og teh tarik",
+     "p": "Thailands cha yen begynder med stærk te brygget af en thailandsk teblanding, rørt med sødet kondenseret mælk, hældt over en kop fuld af is og afsluttet med en flyder af kondenseret mælk ovenpå. Dens orange glød kommer fra thailandske blandinger, der tilføjer smagsstoffer såsom vanilje til bladet, og dens rige sødme er lavet til at stå ved siden af krydret mad. Malaysias teh tarik, bogstaveligt 'trukket te', laves ved at hælde varm mælkete frem og tilbage mellem to kar fra en højde, hvilket bygger skum og bringer den til drikketemperatur. Teknikken voksede op i mamak-boderne drevet af indisk-muslimske sælgere; jo længere trækket, desto mere silkeagtigt skummet. Begge drikke sætter den dybe sødme af kondenseret mælk i centrum."
+    },
+    {
+     "h": "Storbritannien — mælk først, eller te først?",
+     "p": "I Storbritannien er standarden lidt mælk tilsat sort te — 'te' betyder der sædvanligvis mælkete, så dybt er den vævet ind i dagliglivet. Valget mellem MIF (mælk i først) og TIF (te i først) har næret debat i over 150 år. Royal Society of Chemistry rådede engang til mælk først, fordi kasein, det meste af mælkens protein, denaturerer over 75 °C og kan ændre smagen. Der er dog intet afgjort svar; de fleste laver den blot, som de voksede op med."
+    },
+    {
+     "h": "Royal milk tea og London fog — café-mælketeer",
+     "p": "Japans royal milk tea tog den modsatte vej af den britiske kop. Navnet blev registreret og solgt af Lipton i 1965, først serveret af Liptons partnerselskab i Kyoto. I stedet for at trække te og tilføje mælk brygger en lille mængde vand bladene stærkt, mælk tilføjes og varmes sammen i panden — eller bladene simrer direkte i mælk — hvilket laver en langt rigere, mere cremet drik. Trods navnet har den intet at gøre med kongelighed. Canadas London fog er en café-født mælkete, der begyndte i Vancouver i 1990'erne: Earl Grey med dampet mælk og vaniljesirup, hvor 'tågen' er det blege skum af den dampede mælk. For at lave den, beklæd koppen med vaniljesirup, opløs sukker i stærkt brygget Earl Grey, hæld derefter opvarmet mælk i ved to dele mælk til én del te, ned til lige dele. By-navngivne varianter fulgte, såsom Seattle fog med sojamælk og hasselnøddesirup, Dublin fog lavet med irsk morgenmadste og Victoria fog med lavendel."
+    },
+    {
+     "h": "Salt og smør — Mongoliet og Tibet",
+     "p": "Ikke al mælkete er sød. Mongoliets süütei tsai er murstenste kogt med mælk og vand, krydret med salt og undertiden beriget med ristet korn eller smør — en varmende basisvare på den kolde steppe, drukket mere som mad end dessert. Tibets smørte, po cha, laves ved at kærne stærk te med yaksmør og salt, til fedtet emulgerer; i stor højde kan folk drikke snesevis af kopper om dagen. I begge tager salt og rigt fedt sukkerets plads, en påmindelse om, at mælkete begyndte som næring, ikke en godbid."
+    },
+    {
+     "h": "At lave den derhjemme — tre wiki-opskrifter",
+     "p": "Til Hongkong-måden, bryg blandede blade omkring dobbelt så stærkt som sædvanligt, si dem frem og tilbage gennem stof eller en fin si, læg usødet kondenseret mælk i koppen først, hæld den varme te over den, og sød med sukker. Til to kopper virker 12 g blade i 500 ml vand med 60–70 ml kondenseret mælk pr. kop godt. Royal milk tea følger opskriften båret i Wikipedia og Namu Wiki: bring 80–100 ml vand i kog i en lille pande, tilføj 4–6 g blade i 2–3 minutter, hæld 80–200 ml mælk i, varm den langsomt over lav varme, og tag den af og si, før mælken koger — bliv ved med at røre, så mælken ikke fanger og brænder på. Den enkleste britiske version trækker én tepose (3 g blade) i 200–300 ml kogende vand i 3–4 minutter og tilføjer derefter mælk og sukker; Storbritannien kører omkring ni dele te til én del mælk, mens koreansk smag går fra 1:1 til 4:1. Hold hjemmelavet mælkete på køl, og drik den samme dag, og hvis koffein generer dig, hold den til de tidligere timer."
+    },
+    {
+     "h": "Hvorfor mælk ændrer te",
+     "p": "Mælkeproteiner og fedt binder sig med te-tanniner, blødgør astringens og afrunder aroma. Derfor parrer stærke, tanninholdige sorte teer godt med mælk, mens sarte grønne eller hvide teer mister deres aroma under den. Sukker søder ikke kun, men sænker også, hvor astringent teen føles."
+    }
    ]
   },
   "cat": "basics",
@@ -10468,7 +11023,8 @@ window.TEAFaiCulture = [
    "yue": "紅茶加牛奶咁簡單嘅組合，變成咗香港嘅絲襪奶茶、台灣嘅珍珠奶茶、印度嘅馬薩拉奶茶同蒙古嘅鹹奶茶。一齊走遍世界各地嘅奶茶，了解佢哋嘅故事，同埋點樣喺屋企自己整。",
    "zh-CN": "红茶加牛奶这样简单的组合，变成了香港的丝袜奶茶、台湾的珍珠奶茶、印度的马萨拉奶茶和蒙古的咸奶茶。一起巡游世界各地的奶茶，了解它们的故事，以及在家制作的方法。",
    "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。",
-   "pt": "A simples dupla de chá preto e leite tornou-se o chá de meia de seda de Hong Kong, o bubble tea de Taiwan, o masala chai da Índia e o chá com leite salgado da Mongólia. Um passeio pelos chás com leite do mundo, suas histórias e como fazê-los em casa."
+   "pt": "A simples dupla de chá preto e leite tornou-se o chá de meia de seda de Hong Kong, o bubble tea de Taiwan, o masala chai da Índia e o chá com leite salgado da Mongólia. Um passeio pelos chás com leite do mundo, suas histórias e como fazê-los em casa.",
+   "da": "Den enkle parring af sort te og mælk blev Hongkongs silkestrømpe-te, Taiwans boblete, Indiens masala chai og Mongoliets saltede mælkete. En rundtur i verdens mælketeer, deres historier og hvordan man laver dem derhjemme."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -10489,7 +11045,8 @@ window.TEAFaiCulture = [
    "yue": "世界奶茶",
    "zh-CN": "世界奶茶",
    "zh-TW": "世界奶茶",
-   "pt": "Chás com leite do mundo"
+   "pt": "Chás com leite do mundo",
+   "da": "Verdens mælketeer"
   }
  },
  {
@@ -10927,6 +11484,32 @@ window.TEAFaiCulture = [
      "h": "Classificações e preço",
      "p": "As letras de classificação registram tamanho da folha e proporção de brotos, de modo que a mesma classificação pode variar muito de preço conforme origem e época de colheita. Classificações com muitos brotos tendem a custar mais porque o material é escasso, mas classificações de folha quebrada podem servir a bebedores que querem uma xícara mais forte. Leia origem, época de colheita e processamento junto com a classificação."
     }
+   ],
+   "da": [
+    {
+     "h": "Grader beskriver bladets form, ikke dets smag",
+     "p": "Bogstaverne på pakker med sort te — Orange Pekoe, FOP, BOPF — er 'grader' fastsat i den britiske tehandel. En grad her er ikke en kvalitetsrangering som høj, mellem og lav; det er en kode for størrelsen af det lavede blad og hvor meget ung knop (spids) der er blandet i. Store hele blade sidder øverst, fint knuste blade nederst. 'Orange' har intet at gøre med frugten — den vidt fortalte historie sporer det til det hollandske hus Orange."
+    },
+    {
+     "h": "Helbladsstigen — OP op til SFTGFOP",
+     "p": "Basislinjen er OP (Orange Pekoe), standardgraden for hele blade. Hvert tilføjet bogstav hæver andelen af knopper og omhuen i sortering. FOP (Flowery Orange Pekoe) inkluderer unge knopper; G'et i GFOP er Golden (gyldne spidser), T'et i TGFOP er Tippy (rig på spidser), F'et i FTGFOP er Finest, og S'et i SFTGFOP er Special. Et efterfølgende 1 markerer sædvanligvis det bedre parti inden for én have. Men denne stige er hovedsageligt det indiske og srilankanske system — en længere række bogstaver betyder ikke automatisk en mere velsmagende te."
+    },
+    {
+     "h": "Knust-blad-grader — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) er hele blade knust små. Endnu mindre kommer BOPF (Broken Orange Pekoe Fannings), derefter Fannings, derefter Dust. Små blade trækker hurtigt og stærkt, så de fylder teposer, mælketeer og CTC-sorte teer. Et lavere trin er ikke dårligere kvalitet — det er et andet job: når du ønsker en stærk kop om morgenen, er knuste blade præcis rigtige."
+    },
+    {
+     "h": "Hvert land skriver det forskelligt",
+     "p": "Disse bogstavgrader centrerer sig om indisk Assam og Darjeeling og om srilankansk (Ceylon) sort te. Kina og Taiwan sætter deres egne mærker (særlig grad, første grad) og kultivar- og oprindelsesnavne først; grønne teer tales om efter plukkesæson (før Qingming, før regnen) og kultivar mere end efter gradbogstaver. I Japan er selve tesorten — sencha, gyokuro — klassifikationen. Så læs bogstavgrader som sort tees sprog, frem for alt sydasiatisk sort te."
+    },
+    {
+     "h": "Sådan læser du et gradmærke klogt",
+     "p": "Når du møder en grad på en pakke, hold tre ting i tankerne. For det første beskriver en grad bladets form, ikke et løfte om smag. For det andet kan to OP'er smage meget forskelligt afhængigt af oprindelse og plukkesæson (første skylning, anden skylning). For det tredje, match størrelsen til, hvordan du brygger: helbladsgrader til langsom løs-te-brygning, knuste og fannings-grader til en hurtig, stærk kop."
+    },
+    {
+     "h": "Grader og pris",
+     "p": "Gradbogstaver registrerer bladstørrelse og knopandel, så den samme grad kan variere meget i pris efter oprindelse og høsttid. Knop-tunge grader har tendens til at koste mere, fordi materialet er knapt, men knust-blad-grader kan passe til drikkere, der ønsker en stærkere kop. Læs oprindelse, høstsæson og forarbejdning sammen med graden."
+    }
    ]
   },
   "cat": "basics",
@@ -10958,7 +11541,8 @@ window.TEAFaiCulture = [
    "yue": "紅茶包裝上面嘅OP、FOP、BOPF唔係品質排名，而係葉片大小同芽頭比例嘅標記。呢度整理點樣睇懂等級字母。",
    "zh-CN": "红茶包装上的OP、FOP、BOPF不是品质排名，而是叶片大小与芽头比例的标记。这里整理读懂等级字母的方法。",
    "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。",
-   "pt": "Os OP, FOP e BOPF nos pacotes de chá preto não são rankings de qualidade — eles registram o tamanho da folha e a proporção de brotos. Veja como ler as letras."
+   "pt": "Os OP, FOP e BOPF nos pacotes de chá preto não são rankings de qualidade — eles registram o tamanho da folha e a proporção de brotos. Veja como ler as letras.",
+   "da": "OP, FOP og BOPF på pakker med sort te er ikke kvalitetsrangeringer — de registrerer bladstørrelse og andelen af knopper. Her er, hvordan man læser bogstaverne."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -10979,7 +11563,8 @@ window.TEAFaiCulture = [
    "yue": "睇懂茶葉等級——橙白毫同BOPF係乜嘢？",
    "zh-CN": "读懂茶叶等级——橙白毫与BOPF是什么？",
    "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？",
-   "pt": "Lendo as classificações de chá — O que são Orange Pekoe e BOPF?"
+   "pt": "Lendo as classificações de chá — O que são Orange Pekoe e BOPF?",
+   "da": "At læse tegrader — hvad er Orange Pekoe og BOPF?"
   }
  },
  {
