@@ -8946,6 +8946,10 @@
       subjectSearch.addEventListener("keydown", function (e) {
         if (e.key === "Enter") e.preventDefault();
       });
+      /* 한글 조합 중 input 이벤트를 놓치는 기기에서도 한 글자부터 바로 보여 줍니다. */
+      subjectSearch.addEventListener("compositionend", renderPostSubjectOptions);
+      subjectSearch.addEventListener("keyup", renderPostSubjectOptions);
+      subjectSearch.addEventListener("search", renderPostSubjectOptions);
     }
   }
 
@@ -10232,7 +10236,7 @@
     hideSplash();
     if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js").catch(function () {});
+        navigator.serviceWorker.register("sw.js?v=675").catch(function () {});
       });
     }
   }
