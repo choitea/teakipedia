@@ -239,11 +239,6 @@
     }, 2400);
   }
 
-  function starsMark(n) {
-    var out = "";
-    for (var i = 1; i <= 5; i++) out += i <= n ? "★" : "☆";
-    return out;
-  }
 
   /* ---------------- 화면 전환 ---------------- */
   /* 차 백과가 1번 탭이자 기본 첫 화면입니다. */
@@ -996,7 +991,6 @@
     var post = {
       id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
       type: "question",
-      rating: 0,
       teaId: null,
       bagId: null,
       teaName: title.slice(0, 120),
@@ -1220,10 +1214,7 @@
         .slice(0, 6);
     } else {
       html += "<p>" + esc(t("reco.sub")) + "</p></div>";
-      var liked = notes.filter(function (n) {
-        return n.teaId && (Number(n.rating) || 0) >= 4;
-      });
-      var base = liked.length ? liked : notes.filter(function (n) { return n.teaId; });
+      var base = notes.filter(function (n) { return n.teaId; });
       var traitScore = {};
       var groupScore = {};
       base.forEach(function (n) {
@@ -4135,7 +4126,6 @@
   /* ============================================================
      4. 시음 노트
      ============================================================ */
-  var noteState = { rating: 0 };
   /* 목록에 없는 차는 직접 이름을 적어 남길 수 있습니다 */
   var CUSTOM_TEA = "__custom__";
 
@@ -4396,31 +4386,6 @@
     syncNoteCustom();
   }
 
-  function renderStarRow() {
-    var row = $("#starRow");
-    if (!row) return;
-    row.innerHTML = "";
-    for (var i = 1; i <= 5; i++) {
-      (function (v) {
-        var b = document.createElement("button");
-        b.type = "button";
-        b.className = "star" + (v <= noteState.rating ? " on" : "");
-        b.textContent = "★";
-        b.setAttribute("aria-label", t("a11y.star", { n: v }));
-        b.setAttribute("aria-pressed", String(v <= noteState.rating));
-        b.addEventListener("click", function () {
-          noteState.rating = v;
-          renderStarRow();
-        });
-        row.appendChild(b);
-      })(i);
-    }
-    var label = document.createElement("span");
-    label.className = "stars-num";
-    label.textContent = noteState.rating ? noteState.rating + ".0" : t("notes.starNone");
-    row.appendChild(label);
-  }
-
   function renderNotes() {
     if (!$("#noteList")) return; /* 시음 노트 화면이 없으면(커뮤니티 시음 리뷰로 대체됨) 건너뜁니다 */
     var notes = loadNotes();
@@ -4429,14 +4394,6 @@
     $("#statCount").innerHTML = count + "<small>" + esc(t("unit.cup")) + "</small>";
     $("#noteCountLabel").textContent = t("count.cups", { n: count });
 
-    if (count) {
-      var sum = notes.reduce(function (acc, n) {
-        return acc + (Number(n.rating) || 0);
-      }, 0);
-      $("#statAvg").innerHTML = (sum / count).toFixed(1) + "<small>" + esc(t("unit.point")) + "</small>";
-    } else {
-      $("#statAvg").textContent = "—";
-    }
 
     renderReco();
 
@@ -4457,9 +4414,6 @@
           (tea.custom ? "" : ' style="background:' + tea.accentSoft + ";color:" + tea.accent + '"') +
           ">" +
           esc(tea.name) +
-          "</span>" +
-          '<span class="note-stars">' +
-          starsMark(Number(n.rating)) +
           "</span>" +
           '<span class="note-date">' +
           esc(noteDate(n)) +
@@ -4515,10 +4469,6 @@
       $("#noteName").focus();
       return;
     }
-    if (!noteState.rating) {
-      toast(t("toast.ratingNeeded"));
-      return;
-    }
     var notes = loadNotes();
     var now = Date.now();
     notes.push({
@@ -4526,7 +4476,6 @@
       teaId: isCustomTea(teaId) ? null : teaId,
       customTea: customName || null,
       name: name,
-      rating: noteState.rating,
       note: text,
       createdAt: now,
       dateLabel: L.fmtDateTime(lang, now)
@@ -4534,8 +4483,6 @@
     saveNotes(notes);
     $("#noteName").value = "";
     $("#noteText").value = "";
-    noteState.rating = 0;
-    renderStarRow();
     renderNotes();
     toast(t("toast.saved"));
   }
@@ -4544,7 +4491,7 @@
      4-1. 내 기록 — 개인 시음 기록 (기기 로컬 저장)
      예전 시음 노트와 같은 저장소(teafai.notes.v1)를 써서, 기기에
      남아 있던 옛 노트도 그대로 이어서 보입니다. 같은 차에 여러 번
-     기록할 수 있고, 별점·마신 날짜·메모를 남깁니다.
+     기록할 수 있고, 향미 평가·마신 날짜·메모를 남깁니다.
      ============================================================ */
   var FLAVOR_TAGS = ["floral", "fruit", "roast", "sweet", "smoke", "herb", "fresh", "gosap"];
   /* 옛 태그(쓴맛·떫음)는 고삽미로 합쳐 표시·집계합니다. 저장값은 그대로 두고
@@ -4713,20 +4660,9 @@
   }
 
   function recordFormHtml(teaId, rec) {
-    var rating = rec ? Number(rec.rating) || 0 : 0;
-    var stars = "";
-    for (var i = 1; i <= 5; i++) {
-      stars +=
-        '<button type="button" class="star' + (i <= rating ? " on" : "") +
-        '" data-rec-star="' + i + '" aria-label="' + esc(t("a11y.star", { n: i })) +
-        '" aria-pressed="' + String(i <= rating) + '">★</button>';
-    }
     return (
       '<div class="rec-form" data-rec-form data-tea-id="' + esc(teaId || "") +
-      '" data-rec-id="' + esc(rec ? rec.id : "") + '" data-rating="' + rating + '">' +
-      '<div class="field"><label>' + esc(t("notes.formRating")) + '</label>' +
-      '<div class="stars">' + stars +
-      '<span class="stars-num">' + (rating ? rating + ".0" : t("notes.starNone")) + "</span></div></div>" +
+      '" data-rec-id="' + esc(rec ? rec.id : "") + '">' +
       '<div class="field"><label>' + esc(t("records.date")) + '</label>' +
       '<input type="date" data-rec-date value="' + esc(rec && rec.drankAt ? rec.drankAt : todayStr()) + '" /></div>' +
       '<div class="field"><label>' + esc(lang === "ko" ? "향미 평가" : "Flavor profile") + '</label>' +
@@ -4754,7 +4690,6 @@
     return (
       '<div class="rec-item" data-rec-item="' + esc(n.id) + '">' +
       '<div class="rec-top">' + chip +
-      '<span class="rec-stars">' + starsMark(Number(n.rating)) + "</span>" +
       '<span class="rec-date">' + esc(recordDateLabel(n)) + "</span>" +
       '<span class="rec-actions">' +
       '<button type="button" class="rec-act" data-rec-edit="' + esc(n.id) + '">' + esc(t("records.edit")) + "</button>" +
@@ -4882,9 +4817,6 @@
       var gObj = orderedGroups().filter(function (g) { return g.id === topGroup.key; })[0];
       groupName = gObj ? gObj.name : topGroup.key;
     }
-    var bestRec = notes.slice().sort(function (a, b) {
-      return (Number(b.rating) || 0) - (Number(a.rating) || 0) || recordTs(b) - recordTs(a);
-    })[0];
     var flavorCounts = {};
     var flavorTotal = 0;
     notes.forEach(function (n) {
@@ -4903,7 +4835,6 @@
       html += row(t("stats.monthTop"), monthTop ? teaName(monthTop.key) + " · " + t("stats.times", { n: monthTop.n }) : t("stats.none"));
       html += row(t("stats.topTea"), topTea ? teaName(topTea.key) + " · " + t("stats.times", { n: topTea.n }) : t("stats.none"));
       html += row(t("stats.topGroup"), topGroup ? groupName + " · " + t("stats.times", { n: topGroup.n }) : t("stats.none"));
-      html += row(t("stats.best"), bestRec ? (teaName(bestRec.teaId) || bestRec.name || "") + " · " + starsMark(Number(bestRec.rating)) : t("stats.none"));
     }
     /* 향미 태그 8개는 고른 기록이 없어도 항상 보여 줍니다.
        안 그러면 태그 자체가 없는 것처럼 보입니다. */
@@ -4934,17 +4865,12 @@
     }
     var notes = loadNotes();
     var count = notes.length;
-    var avg = count
-      ? (notes.reduce(function (acc, n) { return acc + (Number(n.rating) || 0); }, 0) / count).toFixed(1)
-      : "—";
     var html =
       '<div class="records-head"><h1>' + esc(t("records.title")) + "</h1>" +
       "<p>" + esc(t("records.lead")) + "</p></div>" +
       '<div class="note-stats">' +
       '<div class="note-stat"><span>' + esc(t("notes.statCups")) + "</span><b>" + count +
       "<small>" + esc(t("unit.cup")) + "</small></b></div>" +
-      '<div class="note-stat"><span>' + esc(t("notes.statAvg")) + "</span><b>" + avg +
-      (count ? "<small>" + esc(t("unit.point")) + "</small>" : "") + "</b></div>" +
       "</div>" +
       marksCountsHtml() +
       recordsStatsHtml(notes);
@@ -4974,21 +4900,6 @@
         slot.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
     });
-    $$("[data-rec-star]", root).forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var form = btn.closest("[data-rec-form]");
-        if (!form) return;
-        var v = Number(btn.getAttribute("data-rec-star"));
-        form.setAttribute("data-rating", String(v));
-        $$("[data-rec-star]", form).forEach(function (b) {
-          var on = Number(b.getAttribute("data-rec-star")) <= v;
-          b.classList.toggle("on", on);
-          b.setAttribute("aria-pressed", String(on));
-        });
-        var num = $(".stars-num", form);
-        if (num) num.textContent = v + ".0";
-      });
-    });
     $$("[data-rec-cancel]", root).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var form = btn.closest("[data-rec-form]");
@@ -5003,8 +4914,6 @@
       btn.addEventListener("click", function () {
         var form = btn.closest("[data-rec-form]");
         if (!form) return;
-        var rating = Number(form.getAttribute("data-rating")) || 0;
-        if (!rating) { toast(t("toast.ratingNeeded")); return; }
         var teaId = form.getAttribute("data-tea-id") || null;
         var recId = form.getAttribute("data-rec-id") || "";
         var dateEl = $("[data-rec-date]", form);
@@ -5018,7 +4927,7 @@
         if (recId) {
           notes.forEach(function (n) {
             if (n.id === recId) {
-              n.rating = rating;
+              delete n.rating;
               n.note = memo;
               n.drankAt = drankAt;
               n.flavors = flavors;
@@ -5032,7 +4941,6 @@
             teaId: teaId,
             customTea: null,
             name: tea && tea.name ? tea.name : "",
-            rating: rating,
             note: memo,
             flavors: flavors,
             radar: radar,
@@ -7555,7 +7463,7 @@
   var FEATURE = { bags: null, cafes: null, plans: null };
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
-  var commState = { filter: "all", type: "review", rating: 0, flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
+  var commState = { filter: "all", type: "review", flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
@@ -8358,7 +8266,6 @@
       id: "seed-1",
       seed: true,
       type: "review",
-      rating: 5,
       teaId: "blend-earlgrey",
       teaName: "얼 그레이",
       nickname: "베르가못",
@@ -8373,7 +8280,6 @@
       id: "seed-2",
       seed: true,
       type: "bag",
-      rating: 4,
       bagId: "twinings-earl-grey",
       teaName: "트와이닝스 얼 그레이",
       nickname: "주전자",
@@ -8388,7 +8294,6 @@
       id: "seed-3",
       seed: true,
       type: "question",
-      rating: 0,
       teaId: null,
       teaName: "",
       nickname: "첫잔",
@@ -8403,7 +8308,6 @@
       id: "seed-4",
       seed: true,
       type: "bag",
-      rating: 5,
       bagId: "osulloc-sejak",
       teaName: "오설록 세작 20입",
       nickname: "제주바람",
@@ -8418,7 +8322,6 @@
       id: "seed-5",
       seed: true,
       type: "review",
-      rating: 4,
       teaId: "green-hojicha",
       teaName: "호지차",
       nickname: "저녁차",
@@ -8586,7 +8489,6 @@
     return {
       id: String(row.client_id || ""),
       type: type,
-      rating: row.rating || 0,
       teaId: row.tea_id || null,
       bagId: row.teabag_id || null,
       teaName: row.tea_name || "",
@@ -8674,7 +8576,6 @@
       '">' +
       esc(postTypeLabel(p.type)) +
       "</span>" +
-      (p.rating ? '<span class="post-stars">' + esc(starsMark(p.rating)) + "</span>" : "") +
       (p.type === "notice"
         ? '<span class="post-badge notice">' + esc(t("comm.noticeBadge")) + "</span>"
         : p.seed
@@ -8921,9 +8822,6 @@
       typeWrap.appendChild(btn);
     });
 
-    var ratingField = $("#postRatingField");
-    if (ratingField) ratingField.hidden = commState.type === "question" || commState.type === "notice";
-
     /* 향미 평가표 — 내 기록과 같은 6각형 레이더 2개 */
     var flavorField = $("#postFlavorField");
     if (flavorField) flavorField.hidden = commState.type === "question" || commState.type === "notice";
@@ -8931,30 +8829,6 @@
     if (flavorWrap) {
       if (flavorWrap.querySelector("[data-radar-wrap]")) commState.radar = readRadar(flavorWrap);
       flavorWrap.innerHTML = flavorRadarHtml(commState.radar, true);
-    }
-
-    var row = $("#postStarRow");
-    if (row) {
-      row.innerHTML = "";
-      for (var i = 1; i <= 5; i++) {
-        (function (v) {
-          var b = document.createElement("button");
-          b.type = "button";
-          b.className = "star" + (v <= commState.rating ? " on" : "");
-          b.textContent = "★";
-          b.setAttribute("aria-label", t("a11y.star", { n: v }));
-          b.setAttribute("aria-pressed", String(v <= commState.rating));
-          b.addEventListener("click", function () {
-            commState.rating = v;
-            renderPostForm();
-          });
-          row.appendChild(b);
-        })(i);
-      }
-      var label = document.createElement("span");
-      label.className = "stars-num";
-      label.textContent = commState.rating ? commState.rating + ".0" : t("notes.starNone");
-      row.appendChild(label);
     }
 
     var sel = $("#postSubject");
@@ -9189,10 +9063,6 @@
         }
         if (commState.type === "notice" && !isOwnerDevice()) return;
         var isQ = commState.type === "question" || commState.type === "notice";
-        if (!isQ && !commState.rating) {
-          toast(t("comm.ratingRequired"));
-          return;
-        }
         var subj = $("#postSubject").value || "";
         var teaId = null;
         var bagId = null;
@@ -9213,7 +9083,6 @@
         var post = {
           id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
           type: commState.type,
-          rating: isQ ? 0 : commState.rating,
           teaId: teaId,
           bagId: bagId,
           teaName: teaName,
@@ -9238,7 +9107,6 @@
           }
           $("#postBody").value = "";
           $("#postSubject").value = "";
-          commState.rating = 0;
           commState.flavors = [];
           commState.radar = null;
           var fw = $("#postFlavorChips"); if (fw) fw.innerHTML = "";
@@ -9955,7 +9823,6 @@
     renderFilterChips();
     renderTeaList();
     renderNoteSelect();
-    renderStarRow();
     renderNotes();
     renderHomeShops();
     renderDoneExtra();
@@ -10229,7 +10096,6 @@
     applyViewMode();
 
     renderNoteSelect();
-    renderStarRow();
     renderNotes();
     renderCommFilters();
     initGuideTabs();

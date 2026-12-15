@@ -114,7 +114,6 @@ window.TeaFaiSupabase = (function () {
   /* 앱의 글 한 건을 community_posts 행으로 옮깁니다. */
   function postRow(post) {
     var p = post || {};
-    var rating = Number(p.rating);
     /* 향미 태그는 community_posts에 전용 컬럼이 없어(2026-12-12 확인)
        본문 끝에 [flavors:...] 표시를 붙여 보냅니다. 앱이 읽을 때 떼어 냅니다. */
     var flavors = (p.flavors || []).filter(function (f) {
@@ -129,7 +128,7 @@ window.TeaFaiSupabase = (function () {
     return {
       client_id: String(p.id || ""),
       post_type: p.type === "bag" ? "bag" : p.type === "question" ? "question" : p.type === "notice" ? "notice" : "review",
-      rating: p.type === "question" || p.type === "notice" || !rating ? null : Math.max(1, Math.min(5, rating)),
+      rating: null,
       tea_id: p.teaId || null,
       teabag_id: p.bagId || null,
       tea_name: String(p.teaName || "").slice(0, 120) || null,
@@ -178,7 +177,7 @@ window.TeaFaiSupabase = (function () {
   /* 공개 글 읽기 — 최신순. 실패하면 로컬 글만 보여 줍니다. */
   function fetchPosts(limit) {
     var q =
-      "?select=client_id,post_type,rating,tea_id,teabag_id,tea_name,nickname,body,image_path,likes,helpful,created_at" +
+      "?select=client_id,post_type,tea_id,teabag_id,tea_name,nickname,body,image_path,likes,helpful,created_at" +
       "&status=eq.published&nickname=neq.__api_usage__&order=created_at.desc&limit=" +
       (limit || 100);
     return request("GET", cfg().tables.posts, null, q);
