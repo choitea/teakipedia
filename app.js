@@ -8869,10 +8869,14 @@
           if (rank !== -1) found.push({ value: "bag:" + bag.id, label: label, group: t("comm.subjectBag"), rank: rank });
         });
         found.sort(function (a, b) { return a.rank - b.rank; });
+        var rawName = search ? String(search.value || "").trim() : "";
+        var exact = found.some(function (item) { return item.label === rawName; });
         results.innerHTML = found.slice(0, 12).map(function (item) {
           return '<button type="button" class="subject-result" data-subject-value="' + esc(item.value) + '" data-subject-label="' + esc(item.label) + '">' + esc(item.label) + "<small>" + esc(item.group) + "</small></button>";
-        }).join("");
-        results.hidden = !found.length;
+        }).join("") + (rawName && !exact
+          ? '<button type="button" class="subject-result subject-custom" data-subject-custom="1">' + esc(t("comm.subjectCustom", { name: rawName })) + "</button>"
+          : "");
+        results.hidden = !results.innerHTML;
         results.querySelectorAll("[data-subject-value]").forEach(function (btn) {
           btn.addEventListener("click", function () {
             sel.value = btn.getAttribute("data-subject-value");
@@ -8880,6 +8884,15 @@
             results.hidden = true;
           });
         });
+        var customBtn = results.querySelector("[data-subject-custom]");
+        if (customBtn) {
+          customBtn.addEventListener("click", function () {
+            /* 데이터베이스에 없는 차는 직접 쓴 이름을 그대로 씁니다. */
+            sel.value = "";
+            if (search) search.value = rawName;
+            results.hidden = true;
+          });
+        }
       }
     }
   }
@@ -8923,7 +8936,13 @@
     var subjectSearch = $("#postSubjectSearch");
     if (subjectSearch && !subjectSearch.dataset.bound) {
       subjectSearch.dataset.bound = "1";
-      subjectSearch.addEventListener("input", renderPostSubjectOptions);
+      subjectSearch.addEventListener("input", function () {
+        var sel = $("#postSubject");
+        var picked = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex] : null;
+        /* 고른 차 이름과 다르게 고쳐 쓰면 직접 입력으로 봅니다. */
+        if (sel && sel.value && (!picked || picked.textContent !== subjectSearch.value.trim())) sel.value = "";
+        renderPostSubjectOptions();
+      });
       subjectSearch.addEventListener("keydown", function (e) {
         if (e.key === "Enter") e.preventDefault();
       });
@@ -9129,7 +9148,12 @@
             if (b.id === bagId) teaName = bagBrandName(b) + " · " + l10n(b.name);
           });
         }
-        if (!isQ && !teaId && !bagId) {
+        /* 데이터베이스에 없는 차는 검색창에 직접 쓴 이름을 그대로 받아 넘어갑니다. */
+        if (!teaId && !bagId) {
+          var customName = ($("#postSubjectSearch").value || "").trim().slice(0, 60);
+          if (customName) teaName = customName;
+        }
+        if (!isQ && !teaId && !bagId && !teaName) {
           toast(t("comm.pick"));
           return;
         }
@@ -9160,6 +9184,7 @@
           }
           $("#postBody").value = "";
           $("#postSubject").value = "";
+          $("#postSubjectSearch").value = "";
           commState.flavors = [];
           commState.radar = null;
           var fw = $("#postFlavorChips"); if (fw) fw.innerHTML = "";
