@@ -4564,9 +4564,9 @@
       { id: "floral", ko: "꽃향", en: "Floral" },
       { id: "fruit", ko: "과일향", en: "Fruity" },
       { id: "herb", ko: "허브향", en: "Herbal" },
-      { id: "medicinal", ko: "약초향", en: "Medicinal" },
+      { id: "roast", ko: "탄배향", en: "Roasted" },
       { id: "grain", ko: "곡물향", en: "Grainy" },
-      { id: "roast", ko: "탄배향", en: "Roasted" }
+      { id: "medicinal", ko: "약초향", en: "Medicinal" }
     ] },
     { id: "taste", ko: "맛", en: "Taste", axes: [
       { id: "sweet", ko: "달콤한맛", en: "Sweet" },
