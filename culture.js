@@ -417,6 +417,28 @@ window.TEAFaiCulture = [
      "h": "Koreansk te efter region",
      "p": "Boseong, Hadong og Jeju er Koreas bedst kendte teområder. Boseong står for en stor del af den indenlandske grønne te, Hadong er kendt for vilde temarker langs Seomjin-floden og håndristet te, og Jeju for vulkansk askjord og et maritimt klima. Selv inden for grøn te ændrer oprindelse og forarbejdning aromaen, så at nævne regionen, når man serverer te, beriger samtalen."
     }
+   ],
+   "nl": [
+    {
+     "h": "Charye, een ritueel waarin thee wordt aangeboden",
+     "p": "Het Koreaanse voorouderritueel dat charye (차례) heet, wordt algemeen verklaard als voortgekomen uit het gebruik om thee aan de voorouders aan te bieden. In de tempels, aan het hof en in de huizen van geleerden in Goryeo en Joseon werd thee zorgvuldig bereid bij het ontvangen van gasten en het eren van voorouders. Thee was nooit alleen een drank; het was een manier om je hart over te brengen."
+    },
+    {
+     "h": "Het basisverloop van darye",
+     "p": "Kook eerst het water en verwarm de theepot en de kopjes met heet water. Doe de bladeren in de verwarmde pot, giet er water van de juiste temperatuur bij en laat de thee trekken. Wissel bij het uitschenken kleine hoeveelheden tussen de kopjes af, zodat elk kopje even sterk is."
+    },
+    {
+     "h": "De geest van gastvrijheid",
+     "p": "De kern van darye is houding, geen techniek. De gastheer of gastvrouw bereidt alles voor voordat de gast gaat zitten en biedt het kopje met beide handen aan. Terwijl de gast drinkt, spreekt de gastheer of gastvrouw weinig en blijft rustig oplettend, zodat de gast zich op het aroma en de smaak kan concentreren."
+    },
+    {
+     "h": "Alledaagse darye vandaag",
+     "p": "Tegenwoordig wordt een vereenvoudigde alledaagse darye veel beoefend. Met één theepot en een paar kopjes thuis of in een theehuis delen mensen thee als een moment van rust en gesprek. Als je net begint, is letten op de watertemperatuur en de trektijd al genoeg om een goed kopje te serveren."
+    },
+    {
+     "h": "Koreaanse thee per regio",
+     "p": "Boseong, Hadong en Jeju zijn de bekendste theegebieden van Korea. Boseong neemt een groot deel van de binnenlandse groene thee voor zijn rekening, Hadong staat bekend om wilde theevelden langs de Seomjin-rivier en handgeroosterde thee, en Jeju om vulkanische asgrond en een maritiem klimaat. Zelfs binnen groene thee veranderen herkomst en verwerking het aroma, dus het noemen van de regio bij het serveren van thee verrijkt het gesprek."
+    }
    ]
   },
   "cat": "ceremony",
@@ -449,7 +471,8 @@ window.TEAFaiCulture = [
    "zh-CN": "从祭祀被称为“茶礼”（차례）一词便可看出，在韩国，茶与礼仪自古密不可分。本文介绍从烧水、温壶到双手奉茶的日常茶礼流程。",
    "zh-TW": "從祭祀被稱為「茶禮」（차례）一詞便可看出，在韓國，茶與禮儀自古密不可分。本文介紹從燒水、溫壺到雙手奉茶的日常茶禮流程。",
    "pt": "Na Coreia, o chá e a etiqueta há muito caminham juntos: a palavra para o rito ancestral, charye, significa literalmente “rito do chá”. Este artigo percorre o fluxo do darye cotidiano, desde ferver a água até oferecer a xícara com as duas mãos.",
-   "da": "I Korea har te og etikette længe været ét: ordet for et aneritual, charye, betyder bogstaveligt 'te-ritual'. Denne artikel gennemgår det daglige daryes forløb, fra vandet koges, til koppen bydes med begge hænder."
+   "da": "I Korea har te og etikette længe været ét: ordet for et aneritual, charye, betyder bogstaveligt 'te-ritual'. Denne artikel gennemgår det daglige daryes forløb, fra vandet koges, til koppen bydes med begge hænder.",
+   "nl": "In Korea zijn thee en etiquette al lang één: het woord voor een voorouderritueel, charye, betekent letterlijk 'theeritueel'. Dit artikel volgt het verloop van de alledaagse darye, van het koken van het water tot het met beide handen aanbieden van het kopje."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -473,7 +496,8 @@ window.TEAFaiCulture = [
    "zh-CN": "韩国茶礼——敬茶之礼",
    "zh-TW": "韓國茶禮——敬茶之禮",
    "pt": "Darye coreano — A etiqueta de oferecer chá",
-   "da": "Koreansk darye — etiketten ved at byde te"
+   "da": "Koreansk darye — etiketten ved at byde te",
+   "nl": "Koreaanse darye — De etiquette van het aanbieden van thee"
   }
  },
  {
@@ -805,6 +829,24 @@ window.TEAFaiCulture = [
      "h": "Gongfu-te i tal",
      "p": "Gongfu-brygning bruger typisk en lille kande eller gaiwan på omkring 100 ml, rigeligt med blade og korte udtræk på 10-30 sekunder delt over mange runder. Blade fylder ofte en tredjedel til halvdelen af karret, og en god oolong bevarer sin aroma gennem fem eller seks udtræk eller mere. Det første udtræk kasseres ofte som en skylning for at vække bladene, selv om sarte teer kan drikkes fra første ophældning."
     }
+   ],
+   "nl": [
+    {
+     "h": "De thuisbasis van gongfu-thee",
+     "p": "Gongfu-thee (工夫茶) ontwikkelde zich in Chaozhou in Guangdong en in de Minnan-regio in het zuiden van Fujian. Verslagen uit de Qing-dynastie beschrijven de gongfu-thee van Chaozhou al, en de stijl heeft de theepraktijk in heel China en Taiwan sterk beïnvloed."
+    },
+    {
+     "h": "'Gongfu' betekent tijd en zorg",
+     "p": "Gongfu betekent hier geen vechtsport. Het betekent tijd en vaardigheid aan iets wijden. De naam weerspiegelt de zorg die in elke stap wordt gestoken: goede bladeren kiezen, het water verwarmen en zetten in korte, herhaalde infusies."
+    },
+    {
+     "h": "Kleine vaten, sterke thee, veel rondes",
+     "p": "Bij het zetten volgens gongfu wordt een theepotje ter grootte van een handpalm of een gaiwan royaal gevuld met bladeren, kort getrokken en vijf keer of vaker herhaald. Elke infusie verschuift licht in aroma en smaak, en die verandering ronde voor ronde proeven is het plezier van deze stijl."
+    },
+    {
+     "h": "Gongfu-thee in cijfers",
+     "p": "Bij gongfu wordt doorgaans een klein potje of een gaiwan van ongeveer 100 ml gebruikt, met veel blad en korte infusies van 10-30 seconden die over veel rondes worden gedeeld. De bladeren vullen vaak een derde tot de helft van het vat, en een goede oolong behoudt zijn aroma door vijf of zes infusies of meer. De eerste infusie wordt vaak weggegooid als spoeling om de bladeren te wekken, hoewel delicate theeën vanaf de eerste schenking kunnen worden gedronken."
+    }
    ]
   },
   "cat": "ceremony",
@@ -837,7 +879,8 @@ window.TEAFaiCulture = [
    "zh-CN": "源于潮州与闽南的工夫茶，用小壶或盖碗把茶泡得浓醇，分作多次短泡慢慢品饮。本文介绍公道杯与闻香杯的作用，以及“工夫”二字的含义。",
    "zh-TW": "源於潮州與閩南的工夫茶，用小壺或蓋碗把茶泡得濃醇，分作多次短泡慢慢品飲。本文介紹公道杯與聞香杯的作用，以及「工夫」二字的含義。",
    "pt": "Nascido em Chaozhou e no sul de Fujian, o chá gongfu prepara um chá forte em um bule minúsculo ou gaiwan e o compartilha em muitas infusões curtas. Conheça o papel da jarra da harmonia e da xícara de aroma, e por que “gongfu” significa tempo e cuidado.",
-   "da": "Født i Chaozhou og det sydlige Fujian brygger gongfu-te stærk te i en lille kande eller gaiwan og deler den over mange korte udtræk. Lær, hvad retfærdighedskanden og aromakoppen gør, og hvorfor 'gongfu' betyder tid og omhu."
+   "da": "Født i Chaozhou og det sydlige Fujian brygger gongfu-te stærk te i en lille kande eller gaiwan og deler den over mange korte udtræk. Lær, hvad retfærdighedskanden og aromakoppen gør, og hvorfor 'gongfu' betyder tid og omhu.",
+   "nl": "Ontstaan in Chaozhou en het zuiden van Fujian, zet gongfu-thee sterke thee in een piepklein potje of een gaiwan en deelt die over veel korte infusies. Ontdek wat de eerlijkheidskan en het aromakopje doen, en waarom 'gongfu' tijd en zorg betekent."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -861,7 +904,8 @@ window.TEAFaiCulture = [
    "zh-CN": "中国工夫茶——小壶多泡，慢慢分享",
    "zh-TW": "中國工夫茶——小壺多泡，慢慢分享",
    "pt": "Chá gongfu chinês — Bules pequenos, muitas infusões",
-   "da": "Kinesisk gongfu-te — små kander, mange udtræk"
+   "da": "Kinesisk gongfu-te — små kander, mange udtræk",
+   "nl": "Chinese gongfu-thee — Kleine potjes, veel infusies"
   }
  },
  {
@@ -1281,6 +1325,28 @@ window.TEAFaiCulture = [
      "h": "Hvor meget matcha i en skål",
      "p": "En skål matcha i sadō pisker sædvanligvis 1,5-2 g pulver i 60-80 ml vand ved 70-80 °C. Tyk koicha bruger mindre vand og bliver næsten grødagtig, mens tynd usucha piskes til et let skum. Chasen er splittet bambus; skyl den, og tør den på et stativ efter brug, så den bevarer sin form."
     }
+   ],
+   "nl": [
+    {
+     "h": "Matcha kloppen in een kom",
+     "p": "In sadō wordt matchapoeder in een theekom (chawan) gedaan, heet water toegevoegd en de thee met een bamboeklopper (chasen) schuimig geklopt. De gastheer of gastvrouw bereidt de thee voor elke gast en er wordt eerst een seizoenszoetigheid geserveerd om de bitterheid van de matcha in balans te brengen."
+    },
+    {
+     "h": "Sen no Rikyū en wabi",
+     "p": "Sen no Rikyū, de theemeester uit de 16e eeuw, wordt beschouwd als degene die de wabi-stijl van thee vervolmaakte — schoonheid vinden in eenvoud en onvolmaaktheid. In plaats van weelderige gebruiksvoorwerpen waardeerde hij rustieke kommen en kleine theekamers, en sadō kreeg vorm als een weg van mentale discipline."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "De gekoesterde uitdrukking ichi-go ichi-e (一期一會) betekent dat deze ontmoeting maar één keer in een leven zal plaatsvinden. De gastheer of gastvrouw steekt volledige zorg in een gelegenheid die zich nooit zal herhalen, en de gast ontvangt die zorg met dankbaarheid, genietend van de ene kom."
+    },
+    {
+     "h": "Basis manieren voor gasten",
+     "p": "Bij ontvangst van de kom buigt een gast licht, draait de kom vervolgens iets op de handpalm om niet van de versierde voorkant te drinken. Na afloop veegt de gast de rand af, bewondert de kom en bedankt de gastheer of gastvrouw. Dit eenvoudige verloop kennen is ruim voldoende voor een eerste ervaring."
+    },
+    {
+     "h": "Hoeveel matcha in een kom",
+     "p": "Een kom matcha in sadō klopt gewoonlijk 1,5-2 g poeder in 60-80 ml water van 70-80°C. Dikke koicha gebruikt minder water en wordt bijna papachtig, terwijl dunne usucha tot een licht schuim wordt geklopt. De chasen is van gespleten bamboe; spoel hem af en droog hem na gebruik op een standaard, zodat hij zijn vorm behoudt."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1312,7 +1378,8 @@ window.TEAFaiCulture = [
    "zh-CN": "日本茶道以茶碗调制抹茶待客，相传由千利休确立了“侘”的美学。本文以入门角度介绍“一期一会”的心境与客人的基本礼仪。",
    "zh-TW": "日本茶道以茶碗調製抹茶待客，相傳由千利休確立了「侘」的美學。本文以入門角度介紹「一期一會」的心境與客人的基本禮儀。",
    "pt": "No sadō japonês, o matcha é batido em uma tigela de chá e servido a cada convidado. Este artigo apresenta a estética wabi de Sen no Rikyū, o espírito do ichi-go ichi-e e as boas maneiras básicas para convidados iniciantes.",
-   "da": "I japansk sadō piskes matcha i en teskål og serveres til hver gæst. Denne artikel introducerer Sen no Rikyūs wabi-æstetik, ånden i ichi-go ichi-e og grundlæggende gæstemanerer for begyndere."
+   "da": "I japansk sadō piskes matcha i en teskål og serveres til hver gæst. Denne artikel introducerer Sen no Rikyūs wabi-æstetik, ånden i ichi-go ichi-e og grundlæggende gæstemanerer for begyndere.",
+   "nl": "In de Japanse sadō wordt matcha in een theekom geklopt en aan elke gast geserveerd. Dit artikel introduceert Sen no Rikyū's wabi-esthetiek, de geest van ichi-go ichi-e en basisgastmanieren voor beginners."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1336,7 +1403,8 @@ window.TEAFaiCulture = [
    "zh-CN": "日本茶道——一期一会的茶",
    "zh-TW": "日本茶道——一期一會的茶",
    "pt": "Sadō japonês — Uma tigela, um encontro",
-   "da": "Japansk sadō — én kop, ét møde"
+   "da": "Japansk sadō — én kop, ét møde",
+   "nl": "Japanse sadō — Eén kom, één ontmoeting"
   }
  },
  {
@@ -1756,6 +1824,28 @@ window.TEAFaiCulture = [
      "h": "Hvad tæller som højbjergste",
      "p": "Taiwanesisk højbjergs-oolong betyder sædvanligvis te dyrket over omkring 1.000 m, fra områder som Alishan, Lishan og Dayuling. Højere, køligere haver med store dag-nat-udsving sænker væksten og har tendens til at fremme velsmagende dybde og blomsteraroma. Højde alene afgør dog ikke kvaliteten; kultivar, forarbejdning og ristning betyder lige så meget."
     }
+   ],
+   "nl": [
+    {
+     "h": "Laoren cha, thee die langzaam wordt gedeeld",
+     "p": "Laoren cha (老人茶, 'thee van de ouderen') was het alledaagse gebruik van oudere mensen die onder bomen of dakranden samenkwamen om oolong sterk in een klein potje te zetten en die langzaam te delen. Het woord 'ouderen' draagt een houding in zich: thee wordt nooit gehaast."
+    },
+    {
+     "h": "Naar het theekunsthuis",
+     "p": "Toen de economie van Taiwan in de jaren 1970 en 1980 groeide, vermenigvuldigden theehuizen gewijd aan thee — chayiguan — zich, en werd de laoren cha-manier verfijnd tot een formele 'theekunst'. Tegenwoordig zijn deze theehuizen de plek waar bezoekers Taiwanese oolong het vaakst ervaren."
+    },
+    {
+     "h": "Eerst het aroma, met het geurkopje",
+     "p": "De Taiwanese theekunst staat erom bekend het aroma vóór de smaak te savoureren. Gezette thee wordt eerst in een hoog geurkopje (wenxiangbei) geschonken en daarna overgebracht naar het drinkkopje; de gast tilt vervolgens het geleegde geurkopje op en ademt de achtergebleven geur in — een middel om ten volle van het rijke aroma van oolong te genieten."
+    },
+    {
+     "h": "Klein zisha-potje, geconcentreerde slokjes",
+     "p": "Zowel laoren cha als theekunst gebruiken een klein zisha-kleipotje dat royaal met bladeren is gevuld en in korte, herhaalde infusies wordt gezet. De kopjes zijn piepklein, maar elk slokje is geconcentreerd, en delen hoe de smaak over de infusies verandert is de vreugde van Taiwanese oolong."
+    },
+    {
+     "h": "Wat telt als hooggebergte-thee",
+     "p": "Taiwanese hooggebergte-oolong betekent gewoonlijk thee die boven ongeveer 1.000 m wordt geteeld, uit gebieden als Alishan, Lishan en Dayuling. Hogere, koelere tuinen met grote verschillen tussen dag en nacht vertragen de groei en bevorderen doorgaans hartige diepte en bloemig aroma. Hoogte alleen beslist echter niet over kwaliteit; cultivar, verwerking en roosteren zijn net zo belangrijk."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1788,7 +1878,8 @@ window.TEAFaiCulture = [
    "zh-CN": "在台湾，用小紫砂壶把乌龙茶泡得浓醇、分着慢慢喝的“老人茶”文化，后来发展成茶艺馆文化。本文介绍先用闻香杯闻香的独特顺序。",
    "zh-TW": "在台灣，用小紫砂壺把烏龍茶泡得濃醇、分著慢慢喝的「老人茶」文化，後來發展成茶藝館文化。本文介紹先用聞香杯聞香的獨特順序。",
    "pt": "Em Taiwan, os mais velhos costumavam se reunir para compartilhar oolong forte de pequenos bules de argila — um costume chamado laoren cha que se transformou nas atuais casas de arte do chá. Descubra o ritual de sentir primeiro o aroma, usando a xícara de fragrância.",
-   "da": "I Taiwan samledes ældre engang for at dele stærk oolong fra små lerpotter — en skik kaldet laoren cha, som voksede til nutidens tekunsthuse. Opdag det aroma-først-ritual, der bruger duftkoppen."
+   "da": "I Taiwan samledes ældre engang for at dele stærk oolong fra små lerpotter — en skik kaldet laoren cha, som voksede til nutidens tekunsthuse. Opdag det aroma-først-ritual, der bruger duftkoppen.",
+   "nl": "In Taiwan kwamen ouderen ooit samen om sterke oolong uit piepkleine kleipotjes te delen — een gebruik genaamd laoren cha dat uitgroeide tot de theekunsthuizen van vandaag. Ontdek het aroma-eerst-ritueel met het geurkopje."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -1812,7 +1903,8 @@ window.TEAFaiCulture = [
    "zh-CN": "台湾茶艺——从老人茶到茶艺馆",
    "zh-TW": "台灣茶藝——從老人茶到茶藝館",
    "pt": "Arte do chá taiwanesa — Do laoren cha à casa de chá",
-   "da": "Taiwanesisk tekunst — fra laoren cha til tehuset"
+   "da": "Taiwanesisk tekunst — fra laoren cha til tehuset",
+   "nl": "Taiwanese theekunst — Van laoren cha tot het theehuis"
   }
  },
  {
@@ -2232,6 +2324,28 @@ window.TEAFaiCulture = [
      "h": "Britisk te i tal",
      "p": "Et ofte citeret tal sætter britisk tedrikning til omkring 100 millioner kopper om dagen. Eftermiddagste siges at være begyndt i 1840'erne med hertuginden af Bedford, som ønskede noget at klare sig på før middagen. Sort te brygges typisk stærk med kogende vand i 3-5 minutter, og mælk blødgør dens astringens."
     }
+   ],
+   "nl": [
+    {
+     "h": "Hoe afternoon tea begon",
+     "p": "In het Groot-Brittannië van halverwege de 19e eeuw verspreidde het gebruik om thee met licht voedsel te nemen tussen de lunch en een laat diner zich door de aristocratische samenleving, en dit zou de oorsprong van afternoon tea zijn. Zwarte thee wordt sterk in een theepot gezet, in kopjes geschonken en naar smaak afgewerkt met melk en suiker. Deze melkachtige, robuuste zetwijze werd de kenmerkende Britse manier om thee te drinken."
+    },
+    {
+     "h": "De drie etages, in volgorde",
+     "p": "In hotels en theesalons arriveert afternoon tea gewoonlijk op een standaard met drie etages. De gebruikelijke volgorde is beginnen met hartige sandwiches zoals komkommer op de onderste etage, doorgaan naar scones met clotted cream en jam in het midden, en eindigen met gebak en kleine zoetigheden bovenop. Of de room of de jam eerst op een scone gaat, is op zichzelf al een vriendelijke regionale rivaliteit."
+    },
+    {
+     "h": "Eerst melk, of eerst thee?",
+     "p": "Groot-Brittannië heeft een langlopend, goedaardig debat over de vraag of de melk vóór de thee in het kopje moet of erna. Melk eerst erin doen zou delicate porseleinen kopjes hebben beschermd tegen de schok van hete thee. Geen van beide manieren is verkeerd; elk huishouden heeft eenvoudig zijn eigen gewoonte."
+    },
+    {
+     "h": "De alledaagse theepauze",
+     "p": "Los van de formele afternoon tea is de korte theepauze verweven in het alledaagse Britse leven. Het werk onderbreken voor een mok theezakjesthee met melk is een klein signaal dat het tijd is om te rusten. Een bezoeker eerst een kopje thee aanbieden is ook een basisgebaar van Britse gastvrijheid."
+    },
+    {
+     "h": "Britse thee in cijfers",
+     "p": "Een veel aangehaald cijfer stelt het Britse thee drinken op ongeveer 100 miljoen kopjes per dag. Afternoon tea zou in de jaren 1840 zijn begonnen met de hertogin van Bedford, die iets wilde om de tijd tot het diner te overbruggen. Zwarte thee wordt doorgaans sterk gezet met kokend water gedurende 3-5 minuten, en melk verzacht de wrangheid ervan."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2264,7 +2378,8 @@ window.TEAFaiCulture = [
    "zh-CN": "用茶壶浓泡红茶，配牛奶和糖，再依次享用三明治、司康和蛋糕——这就是英式下午茶，还有日常生活中不可缺少的茶歇。",
    "zh-TW": "用茶壺濃泡紅茶，配牛奶和糖，再依序享用三明治、司康和蛋糕——這就是英式下午茶，還有日常生活中不可或缺的茶歇。",
    "pt": "Chá preto forte preparado no bule, servido com leite e açúcar, e o ritual de três andares de sanduíches, scones e bolos — além da pausa para o chá do dia a dia.",
-   "da": "Stærk sort te brygget i en kande, serveret med mælk og sukker, og det treetagers ritual med sandwich, scones og kager — plus den daglige tepause."
+   "da": "Stærk sort te brygget i en kande, serveret med mælk og sukker, og det treetagers ritual med sandwich, scones og kager — plus den daglige tepause.",
+   "nl": "Sterke zwarte thee gezet in een pot, geserveerd met melk en suiker, en het ritueel van drie etages met sandwiches, scones en gebak — plus de alledaagse theepauze."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2288,7 +2403,8 @@ window.TEAFaiCulture = [
    "zh-CN": "英国下午茶",
    "zh-TW": "英國下午茶",
    "pt": "Chá da tarde britânico",
-   "da": "Britisk eftermiddagste"
+   "da": "Britisk eftermiddagste",
+   "nl": "Britse afternoon tea"
   }
  },
  {
@@ -2708,6 +2824,28 @@ window.TEAFaiCulture = [
      "h": "Tyrkisk te i tal",
      "p": "Türkiye rangeres ofte først i teforbrug pr. indbygger, med tal over 3 kg pr. person om året. Produktionen centrerer sig om Rize ved Sortehavskysten. Fordi stærk te fortyndes med varmt vand efter smag, kan hver gæsts glas justeres til den foretrukne styrke."
     }
+   ],
+   "nl": [
+    {
+     "h": "De çaydanlık: een theepot in twee verdiepingen",
+     "p": "Turkse thee wordt gemaakt in een çaydanlık, een gestapeld paar ketels. Water kookt in de onderste pot; een deel ervan bevochtigt de bladeren in de kleinere bovenste pot, die vervolgens langzaam in de stoom tot een sterk concentraat trekt. Het concentraat wordt in een glas geschonken en aangevuld met heet water uit de onderste pot, zodat elke drinker de sterkte naar smaak kan aanpassen."
+    },
+    {
+     "h": "Tulpglazen zonder oor",
+     "p": "De thee wordt geserveerd in kleine glazen kopjes zonder oor. Hun ingesnoerde, tulpachtige vorm laat de dieprode kleur van de thee goed uitkomen, en het dunne glas voelt fris tegen de lippen. Suiker komt gewoonlijk als klontjes ernaast in plaats van er al voor je doorheen geroerd, met een schoteltje en een klein lepeltje."
+    },
+    {
+     "h": "De dorstigste theenatie ter wereld",
+     "p": "Türkiye wordt gerekend tot de landen met het hoogste theegebruik per persoon ter wereld. De regio Rize aan de Zwarte Zeekust is het bekendste teeltgebied en levert veel van de thee die thuis wordt gedronken. In veel huishoudens blijft de ketel van het ontbijt tot laat in de nacht op het fornuis staan."
+    },
+    {
+     "h": "Een symbool van gastvrijheid",
+     "p": "Of je nu iets in een winkel koopt, een kantoor bezoekt of voor het eerst bij iemand thuis aankomt, er verschijnt eerst een glas thee. Thee aanbieden is het meest basale welkom en het signaal dat het gesprek kan beginnen — een klein, heet glas dat mensen verbindt."
+    },
+    {
+     "h": "Turkse thee in cijfers",
+     "p": "Türkiye staat vaak op de eerste plaats in theegebruik per hoofd van de bevolking, met cijfers boven 3 kg per persoon per jaar. De productie is gecentreerd rond Rize aan de Zwarte Zeekust. Omdat sterke thee naar smaak met heet water wordt verdund, kan het glas van elke gast worden aangepast aan de gewenste sterkte."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2739,7 +2877,8 @@ window.TEAFaiCulture = [
    "zh-CN": "用双层茶壶\"çaydanlık\"煮出浓茶，再加热水调浓度，盛在没有把手的郁金香形玻璃杯里，配上方糖。人均饮茶量居世界前列的土耳其，茶就是待客之道。",
    "zh-TW": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，盛在沒有把手的鬱金香形玻璃杯裡，配上方糖。人均飲茶量居世界前列的土耳其，茶就是待客之道。",
    "pt": "Chá preparado forte em um çaydanlık empilhado, ajustado com água quente e servido com cubos de açúcar em copos de tulipa sem alça — hospitalidade em um país com o maior consumo de chá per capita do mundo.",
-   "da": "Te brygget stærk i en stablet çaydanlık, justeret med varmt vand og serveret med sukkerknalder i håndtagsløse tulipanglas — gæstfrihed i et land med verdens højeste teforbrug pr. person."
+   "da": "Te brygget stærk i en stablet çaydanlık, justeret med varmt vand og serveret med sukkerknalder i håndtagsløse tulipanglas — gæstfrihed i et land med verdens højeste teforbrug pr. person.",
+   "nl": "Thee sterk gezet in een gestapelde çaydanlık, aangepast met heet water en geserveerd met suikerklontjes in tulpglazen zonder oor — gastvrijheid in een land met het hoogste theegebruik per persoon ter wereld."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -2763,7 +2902,8 @@ window.TEAFaiCulture = [
    "zh-CN": "土耳其红茶",
    "zh-TW": "土耳其紅茶",
    "pt": "Çay turco",
-   "da": "Tyrkisk çay"
+   "da": "Tyrkisk çay",
+   "nl": "Turkse çay"
   }
  },
  {
@@ -3183,6 +3323,28 @@ window.TEAFaiCulture = [
      "h": "Hvad der går i atay",
      "p": "Marokkansk atay brygger kinesisk grøn te, ofte i gunpowder-stil, med frisk mynte og rigeligt sukker. Den er bemærkelsesværdigt sød, og at hælde fra en højde rejser skum, køler teen en smule og spreder aromaen. De tre glas, der bydes en gæst, bærer ordsprogsagtige betydninger af liv, kærlighed og død."
     }
+   ],
+   "nl": [
+    {
+     "h": "Groene thee met munt en suiker",
+     "p": "Marokkaanse atay wordt gewoonlijk gemaakt met Chinese gunpowder groene thee als basis, in de pot gezet met verse muntblaadjes en een royale hoeveelheid suiker. De smaak is een combinatie van koele muntgeur en sterke zoetheid, gedronken bij de maaltijd of daarna als verfrissing. Hij wordt geserveerd in kleine, versierde glazen."
+    },
+    {
+     "h": "Het hoge schenken en het schuim",
+     "p": "Atay wordt geschonken met de pot hoog boven het glas gehouden, in een dunne straal. Daardoor wordt lucht in de thee gevouwen, zodat er een fijn schuim bovenop komt te liggen, en een goed schuim is het teken van een goed gemaakte pot. Het hoge schenken zelf is een kleine voorstelling voor de gast — een uitdrukking van zorg."
+    },
+    {
+     "h": "Drie glazen voor de gast",
+     "p": "Marokko staat bekend om het gebruik om een gast tot drie glazen thee aan te bieden. Tijd besteed aan thee drinken is tijd besteed aan welkom geheten worden, dus één glas leegdrinken en meteen vertrekken kan de bedoeling van het ritueel missen. Een gezegde verbindt betekenissen aan de drie glazen — zachtheid als het leven, kracht als de liefde, bitterheid als de dood."
+    },
+    {
+     "h": "Gastvrijheid de hele dag",
+     "p": "Atay verschijnt niet alleen voor gasten, maar ook bij gezinsmaaltijden, tijdens het afdingen in winkels en bij lange gesprekken met vrienden. De thee wordt gewoonlijk bereid en geschonken door het hoofd van het huishouden of de gastheer of gastvrouw, omdat hem zelf maken een teken van respect is. In Marokko is een pot thee een uitnodiging om binnen te komen en uit te rusten."
+    },
+    {
+     "h": "Wat er in atay gaat",
+     "p": "Marokkaanse atay zet Chinese groene thee, vaak in gunpowder-stijl, met verse munt en veel suiker. Hij is opvallend zoet, en schenken van een hoogte vormt schuim, koelt de thee iets af en verspreidt het aroma. De drie glazen die aan een gast worden aangeboden, dragen spreekwoordelijke betekenissen van leven, liefde en dood."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3214,7 +3376,8 @@ window.TEAFaiCulture = [
    "zh-CN": "在绿茶中加入新鲜薄荷和糖，高高举起茶壶倒出泡沫，这是摩洛哥的待客仪式，也以向客人敬三杯茶的风俗闻名。",
    "zh-TW": "在綠茶中加入新鮮薄荷和糖，高高舉起茶壺倒出泡沫，這是摩洛哥的待客儀式，也以向客人敬三杯茶的風俗聞名。",
    "pt": "Chá verde com hortelã fresca e açúcar, servido de altura para levantar espuma — o ritual marroquino de boas-vindas, famoso pelos três copos oferecidos a um convidado.",
-   "da": "Grøn te med frisk mynte og sukker, hældt fra en højde for at rejse et skum — Marokkos velkomst-ritual, berømt for de tre glas, der bydes en gæst."
+   "da": "Grøn te med frisk mynte og sukker, hældt fra en højde for at rejse et skum — Marokkos velkomst-ritual, berømt for de tre glas, der bydes en gæst.",
+   "nl": "Groene thee met verse munt en suiker, van een hoogte geschonken om schuim te vormen — Marokko's welkomstritueel, beroemd om de drie glazen die aan een gast worden aangeboden."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -3238,7 +3401,8 @@ window.TEAFaiCulture = [
    "zh-CN": "摩洛哥薄荷茶",
    "zh-TW": "摩洛哥薄荷茶",
    "pt": "Atay marroquino",
-   "da": "Marokkansk atay"
+   "da": "Marokkansk atay",
+   "nl": "Marokkaanse atay"
   }
  },
  {
@@ -3658,6 +3822,28 @@ window.TEAFaiCulture = [
      "h": "Inde i en samovar",
      "p": "En traditionel samovar opvarmer vand med trækul i en central skorsten, med en kande stærkt tekoncentrat holdt varm ovenpå. For at servere går lidt koncentrat i glasset og fortyndes med varmt vand fra samovaren. Elektriske samovarer er almindelige i dag, og varmtvandsbeholderen i en togvogn er dens efterkommer."
     }
+   ],
+   "nl": [
+    {
+     "h": "De samovar: een ketel die zichzelf kookt",
+     "p": "Een samovar is een metalen vat dat water kookt en heet houdt; de naam zelf draagt de Russische betekenis van 'zelfkokend'. Traditioneel werd hij gestookt met hout of houtskool; tegenwoordig zijn elektrische versies gebruikelijk. Met een samovar in het midden van de tafel verzamelden familie en gasten zich eromheen en brachten lange uren door met thee."
+    },
+    {
+     "h": "Zavarka: sterk concentraat, verdund",
+     "p": "De Russische methode begint met zavarka — theebladeren die zeer sterk in een klein potje tot een concentraat worden gezet. Om te serveren schenk je een beetje zavarka in een kopje en vul je het aan met heet water uit de samovar, waarbij je de sterkte naar je eigen smaak aanpast. Zet één keer, en veel mensen kunnen urenlang van thee genieten, ieder met de gewenste sterkte."
+    },
+    {
+     "h": "Jam, en suiker tussen de tanden",
+     "p": "Russen nemen traditioneel een lepel jam (varenye) bij hun thee, of roeren die erdoorheen. Een ouder gebruik was een suikerklontje tussen de tanden te houden en de thee erdoorheen te nippen, zodat de zoetheid beetje bij beetje naar binnen sijpelde. Bitter en zoet samen genoten, in kleine doses — een theecultuur gevormd door een koud land."
+    },
+    {
+     "h": "De samovar op de rails",
+     "p": "In een land zo uitgestrekt als Rusland waren langeafstandstreinen deel van het leven, en thee was hun metgezel. In treinen werd thee geserveerd in glazen in metalen houders genaamd podstakannik, zodat de drank niet zou morsen als de wagon schommelde — een beeld dat iconisch werd. Ook vandaag troost een heet glas thee reizigers op Ruslands lange treinreizen."
+    },
+    {
+     "h": "Binnenin een samovar",
+     "p": "Een traditionele samovar verwarmt water met houtskool in een centrale schoorsteen, met een pot sterk theeconcentraat die bovenop warm wordt gehouden. Om te serveren gaat een beetje concentraat in het glas en wordt het verdund met heet water uit de samovar. Elektrische samovars zijn tegenwoordig gebruikelijk, en de heetwaterketel in een treinwagon is zijn afstammeling."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3689,7 +3875,8 @@ window.TEAFaiCulture = [
    "zh-CN": "用萨莫瓦尔烧水，把浓缩茶\"扎瓦尔卡\"稀释着喝，这是俄罗斯的方式。还有配果酱、把方糖含在嘴里喝茶的老风俗，以及长途火车上的萨莫瓦尔。",
    "zh-TW": "用薩莫瓦爾燒水，把濃縮茶「扎瓦爾卡」稀釋著喝，這是俄羅斯的方式。還有配果醬、把方糖含在嘴裡喝茶的老風俗，以及長途火車上的薩莫瓦爾。",
    "pt": "Água mantida fervendo em um samovar, concentrado forte de zavarka diluído a gosto — o modo russo de tomar chá, com geleia ao lado, cubos de açúcar entre os dentes e o samovar como companheiro de longas viagens de trem.",
-   "da": "Vand holdt i kog i en samovar, stærkt zavarka-koncentrat fortyndet efter smag — Ruslands måde at drikke te på, med marmelade ved siden af, sukkerknalder mellem tænderne og samovaren som ledsager på lange togrejser."
+   "da": "Vand holdt i kog i en samovar, stærkt zavarka-koncentrat fortyndet efter smag — Ruslands måde at drikke te på, med marmelade ved siden af, sukkerknalder mellem tænderne og samovaren som ledsager på lange togrejser.",
+   "nl": "Water dat kokend wordt gehouden in een samovar, sterk zavarka-concentraat verdund naar smaak — Ruslands manier van thee, met jam ernaast, suikerklontjes tussen de tanden en de samovar als metgezel van lange treinreizen."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -3713,7 +3900,8 @@ window.TEAFaiCulture = [
    "zh-CN": "俄罗斯的萨莫瓦尔",
    "zh-TW": "俄羅斯的薩莫瓦爾",
    "pt": "O samovar da Rússia",
-   "da": "Ruslands samovar"
+   "da": "Ruslands samovar",
+   "nl": "Ruslands samovar"
   }
  },
  {
@@ -5137,6 +5325,80 @@ window.TEAFaiCulture = [
      "h": "At vælge teservice efter volumen",
      "p": "Volumen former smag. Til solo gongfu-brygning virker 100-150 ml godt; til to personer, 150-200 ml; en tekande til pose-sort te er komfortabel ved 400-600 ml. Brug omkring 2-3 g blade pr. 100 ml vand, og skalér blade med karstørrelse for at holde styrken jævn. At begynde med én gaiwan eller lille kande og tilføje stykker til de teer, du drikker mest, undgår dyre fejl."
     }
+   ],
+   "nl": [
+    {
+     "h": "Waarom zijn er zoveel manieren om thee te zetten?",
+     "p": "Dezelfde bladeren smaken anders in verschillende vaten. Elk hulpmiddel houdt warmte anders vast, geeft de bladeren een andere hoeveelheid ruimte om zich te openen en zeeft op zijn eigen manier — dus elke theecultuur ontwikkelde het vat dat bij haar thee paste. Deze gids loopt door de zetapparaten die mensen tegenwoordig daadwerkelijk gebruiken, in volgorde van populariteit."
+    },
+    {
+     "h": "1. De mok en het thee-ei — het meest gewone kopje van allemaal",
+     "p": "Er wordt waarschijnlijk meer thee in een mok gezet dan in wat dan ook. Een mandje-thee-ei dat in een mok hangt, gevuld met bladeren en eruit getild als het zetten klaar is, is eenvoudig te wassen en precies voor één kopje; het theezakje is een verlenging van hetzelfde idee. Bladeren die in een klein balvormig thee-ei zijn gepropt, kunnen zich niet goed openen, dus voor losse thee is een ruim mandje dat de mok vult het betere hulpmiddel. Voor de meeste mensen die thuis of aan een bureau met losse thee beginnen, is dit het eerste theeservies dat ze bezitten."
+    },
+    {
+     "h": "2. De theepot — een pot om te delen",
+     "p": "De westerse theepot is het hart van de zwarte-theecultuur: een porseleinen of stalen lichaam met een ingebouwde zeef, die meerdere kopjes tegelijk zet om te delen, soms onder een theemuts om warm te blijven. De grote potten van de Engelse afternoon tea zijn het klassieke voorbeeld. Bladeren zwemmen vrij in de pot, zodat de smaak gelijkmatig naar buiten komt, en hij schittert wanneer er veel kopjes nodig zijn. De afweging is volume — het is een andere wereld dan gongfu zetten, waar één klein potje vele malen opnieuw wordt getrokken voor één of twee mensen."
+    },
+    {
+     "h": "3. De gaiwan — het basisvat van Chinese thee",
+     "p": "Een deksel, een kom en een schoteltje: de gaiwan is het meest basale zetapparaat in Chinese thee. Kantel het deksel en schenk door de opening, en hij kan bijna alles zetten — oolong, groene, witte of zwarte thee. Het deksel optillen om het aroma erop te ruiken is deel van hoe een thee wordt beoordeeld, en omdat de gaiwan de smaak van een thee laat zien zonder er zelf iets aan toe te voegen, is hij ook het standaardvat voor proeven en evalueren. Hij is gemakkelijk te wassen, maar vul hem in het begin slechts ongeveer 80 procent vol — een boordevolle gaiwan is heet om vast te houden."
+    },
+    {
+     "h": "Een gaiwan gebruiken — verwarmen, schenken en de hitte",
+     "p": "De drie stukken van een gaiwan dragen een oude symboliek: het deksel is de hemel, het schoteltje is de aarde en de kom ertussen is de persoon — vandaar zijn andere naam, de drie-krachten-kom (三才碗). Om te zetten, verwarm eerst de gaiwan met heet water en gooi het weg, voeg dan de bladeren toe; ongeveer een derde van het volume van de kom is een goede beginhoeveelheid. Schenk het water, dek af, laat kort trekken en schep eventueel schuim met het deksel van het oppervlak. Om te schenken, kantel het deksel om een kleine opening te openen, houd de rand van de kom tussen je duim en middelvinger met je wijsvinger die het deksel op zijn plaats drukt, en kantel je pols — de vloeistof stroomt eruit terwijl de bladeren achter het deksel blijven. Als hij te heet aanvoelt om vast te houden, is overvullen de gebruikelijke oorzaak: vul slechts tot ongeveer 80 procent, en als hij nog steeds heet is, til de hele gaiwan aan zijn schoteltje op. Een gaiwan waarvan de rand iets naar buiten uitloopt, blijft ook koeler aan de vingertoppen, wat hem een goed beginnersstuk maakt. Gemakkelijk te wassen en open om te bekijken hoe de bladeren zich ontplooien, is de gaiwan het meest aanbevolen eerste vat van allemaal."
+    },
+    {
+     "h": "4. De piao yi bei — zeven met een druk op de knop",
+     "p": "De piao yi bei (飄逸杯) is een modern zetapparaat uit Taiwan. Bladeren en water gaan in de bovenste kamer; wanneer het brouwsel klaar is, laat een druk op de knop de vloeistof door een filter in het kopje of de server eronder lopen, waarbij de bladeren achterblijven. Omdat blad en water op precies het gekozen moment scheiden, is te lang trekken bijna onmogelijk, en de routine met één knop past zowel aan een bureau als in een keuken. Tussen het ritueel van gongfu-thee en het compromis van een theezakje in, is hij bijzonder populair bij beginners met losse thee."
+    },
+    {
+     "h": "5. De Franse pers — een koffiehulpmiddel dat thee zet",
+     "p": "De Franse pers werd ontworpen voor koffie, maar wordt veel gebruikt voor thee. Bladeren en heet water rusten in de glazen beker, daarna wordt de plunjer — een staaf met een fijn metalen filter — ingedrukt om de bladeren op de bodem vast te zetten. Zijn grote capaciteit maakt hem handig voor ijsthee en kruidentheeën in hoeveelheid. Eén waarschuwing: zelfs ingedrukt blijven de bladeren in contact met het water en blijven ze extraheren, dus schenk alles zodra het is gezet in een andere pot of kopjes, anders wordt het laatste kopje bitter."
+    },
+    {
+     "h": "6. Het zisha-potje — klei die thee onthoudt",
+     "p": "Het zisha-potje is een klein theepotje gemaakt van de paarse klei (紫砂) van Yixing, China. Ongeglazuurd gelaten, nemen de fijne poriën van de klei bij elke zetbeurt een beetje van het aroma van de thee op, en een goed gebruikt potje zou de smaak van zijn thee in de loop van de tijd afronden. Datzelfde absorberende vermogen betekent dat één potje aan één theefamilie moet worden gewijd — oolong in het ene, puerh in het andere. Hun kleine formaat past bij theeën die vele malen worden gezet, en toegewijde drinkers houden een afzonderlijk potje voor elke favoriet."
+    },
+    {
+     "h": "7. Kyusu en houhin — vaten voor Japanse groene thee",
+     "p": "De kyusu (急須) is een Japanse eenhandspot met een zijhandvat, gevormd rond sencha en gyokuro — groene theeën die kort in koeler water worden gezet — en veel hebben een fijn gaas ingebouwd in de tuit om de kleine bladeren op te vangen. De houhin (宝瓶) is een kyusu zonder handvat, in de handpalm gewiegd om te schenken; omdat de hitte de hand direct bereikt, helpt hij de temperatuur van het water te beoordelen, en hij is geliefd voor het zetten van fijne gyokuro."
+    },
+    {
+     "h": "8. De tetsubin — een ijzeren ketel voor water, geen thee",
+     "p": "Japans tetsubin (鉄瓶) is strikt genomen helemaal geen zetapparaat, maar een gietijzeren ketel om water te koken. Zijn zware ijzer houdt warmte voortreffelijk vast, en water uit een ijzeren ketel heeft een lang bestaande reputatie van zachtheid. Met email beklede versies worden verkocht om te zetten, maar in een onbeklede tetsubin ontmoet het ijzer de tannines van de thee en verandert de smaak — de klassieke regel is er water in te koken en in iets anders te zetten."
+    },
+    {
+     "h": "9. Matcha-gerei — chawan, chasen, chashaku",
+     "p": "Matcha wordt niet getrokken maar geklopt, dus zijn hulpmiddelen zijn anders. Het poeder gaat in een wijde, diepe chawan (theekom), en een chasen — een klopper gesneden uit één stuk bamboe dat in fijne tanden is gespleten — klopt het tot een glad schuim. Een chashaku, een slanke bamboeschep, meet het poeder af, en een kleine zeef houdt klontjes eruit. De kom is zowel het zetvat als het drinkkopje."
+    },
+    {
+     "h": "10. De eerlijkheidskan en het kopje — delen en ruiken",
+     "p": "De gong dao bei, of eerlijkheidskan, ontvangt de gezette thee eerst uit de pot en egaliseert de sterkte ervan voordat hij in kopjes wordt geschonken — eerlijk voor elke drinker, zoals de naam belooft, zodat het eerste kopje en het laatste hetzelfde smaken. In Taiwanese gongfu-service wordt een hoog aromakopje om te ruiken gepaard met het kleine drinkkopje waar het in wordt geschonken. Kopjes zelf doen er ook toe: kleine, dunne kopjes verzamelen aroma, en een witte binnenkant toont de ware kleur van de vloeistof."
+    },
+    {
+     "h": "11. De cold-brew-fles — zetten door te wachten",
+     "p": "Een fles met een zeef in het deksel, gevuld met bladeren en koud water en een paar uur in de koelkast gelaten, maakt cold-brew-thee. Zonder heet water blijft bitterheid laag en komen de zoetheid en het aroma naar voren — een zomerfavoriet voor groene thee, oolong en kruiden. Het is minder een zetapparaat dan een manier van wachten, maar het is een echte methode met haar eigen omgang met tijd en temperatuur."
+    },
+    {
+     "h": "Materiaal verandert de smaak — porselein en glas",
+     "p": "Porselein heeft een glad, niet-absorberend oppervlak, zodat niets van de vorige thee in het volgende kopje blijft hangen — het meest vergevingsgezinde materiaal voor een beginner die veel soorten thee in één vat zet. Glas laat je de kleur van de vloeistof en het ontplooien van de bladeren bekijken, een plezier bij groene theeën en bloeiende theeën, maar het verliest snel warmte en de thee koelt snel af. Wat betreft welke theeën bij ze passen: porselein steelt geen aroma, dus het is veilig voor alles van delicate groene, witte en gele theeën tot zwarte thee en oolong. Glas is op zijn best met groene en witte theeën en bloeiende theeën, waar het kijken naar het openen van de bladeren en de ontwikkeling van de kleur de helft van het plezier is; zijn zwakke warmtebehoud maakt het een slechtere match voor oolong en donkere theeën, die nodig hebben dat het water heet blijft."
+    },
+    {
+     "h": "Materiaal verandert de smaak — zisha-klei en ijzer",
+     "p": "Zisha-klei absorbeert aroma en behoort dus tot één theefamilie; ijzers kracht is water koken. Uiteindelijk heeft elk materiaal zijn eigen taak: porseleins neutraliteit draagt smaak getrouw over, glas geeft het plezier van kijken, zisha groeit met zijn thee, en ijzer neemt de leiding over het water. Welke thee, in welke setting, beslist het materiaal. Zisha houdt warmte goed vast en behoudt aroma, dus het past het best bij theeën die heet en vaak worden gezet — oolong en donkere theeën zoals puerh — terwijl voor groene en witte theeën, waarvan de delicate geur het hele punt is, de klei er te veel van wegneemt. IJzer is eigenlijk helemaal geen zetmateriaal, maar het zachte water uit een ijzeren ketel is een goede basis voor alle zes theefamilies; in een met email beklede ijzeren pot die wordt gebruikt om te zetten, zijn sterk gezette zwarte en donkere theeën de veiligste match."
+    },
+    {
+     "h": "Hoe grootte en vorm het kopje beïnvloeden",
+     "p": "Een klein potje houdt de verhouding blad tot water hoog en concentreert aroma — de juiste vorm voor gongfu zetten en veel korte trekken. Een grote pot zet een royale hoeveelheid in één keer voor een tafel vol drinkers. Controleer ook de praktische details: een tuit die de straal schoon afsnijdt en een deksel dat goed past, doen er net zoveel toe als het uiterlijk. Kopjes volgen dezelfde logica — kleine, dunne kopjes verzamelen aroma en laten je de temperatuur van elk slokje voelen."
+    },
+    {
+     "h": "Je eerste theeservies kiezen",
+     "p": "Begin met een porseleinen gaiwan of een klein porseleinen potje van ongeveer 100–150 ml en twee kopjes. Het neutrale materiaal toont elke thee zoals hij is, en verzorging is gemakkelijk. Als het precies scheiden van blad en water het belangrijkst is, is een piao yi bei een fijne eerste keuze; als eenvoud van één kopje wint, maak er een mandje-thee-ei van. Later, als je theewereld zich verbreedt, is het toevoegen van een toegewijd vat zoals een zisha-potje voor één theefamilie een van de stille genoegens van de hobby."
+    },
+    {
+     "h": "Theeservies kiezen op volume",
+     "p": "Volume vormt smaak. Voor solo gongfu zetten werkt 100-150 ml goed; voor twee mensen 150-200 ml; een theepot voor zwarte theezakjesthee is comfortabel bij 400-600 ml. Gebruik ongeveer 2-3 g blad per 100 ml water en schaal het blad met de vatgrootte om de sterkte gelijk te houden. Beginnen met één gaiwan of klein potje en stukken toevoegen voor de theeën die je het meest drinkt, voorkomt dure fouten."
+    }
    ]
   },
   "cat": "ware",
@@ -5222,7 +5484,8 @@ window.TEAFaiCulture = [
    "zh-CN": "从马克杯和滤茶器，到盖碗、紫砂壶、飘逸杯和法压壶——按受欢迎程度盘点所有泡茶的器具，并讲解材质与大小如何改变茶汤，以及如何挑选你的第一件茶具。",
    "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。",
    "pt": "Da caneca e do infusor ao gaiwan, ao bule de zisha, ao piao yi bei e à prensa francesa — cada recipiente para preparar chá, em ordem de popularidade, além de como o material e o tamanho mudam a xícara e como escolher sua primeira peça.",
-   "da": "Fra kruset og sien til gaiwan, zisha-kanden, piao yi bei og stempelkanden — ethvert kar til at brygge te, i popularitetsrækkefølge, plus hvordan materiale og størrelse ændrer koppen, og hvordan du vælger dit første stykke."
+   "da": "Fra kruset og sien til gaiwan, zisha-kanden, piao yi bei og stempelkanden — ethvert kar til at brygge te, i popularitetsrækkefølge, plus hvordan materiale og størrelse ændrer koppen, og hvordan du vælger dit første stykke.",
+   "nl": "Van de mok en het thee-ei tot de gaiwan, het zisha-potje, de piao yi bei en de Franse pers — elk vat om thee te zetten, in volgorde van populariteit, plus hoe materiaal en grootte het kopje veranderen en hoe je je eerste stuk kiest."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -5244,7 +5507,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶具全览——所有泡茶的器具",
    "zh-TW": "茶具全覽——所有泡茶的器具",
    "pt": "Utensílios de chá, todos eles — Cada recipiente para preparar chá",
-   "da": "Teservice, det hele — ethvert kar til at brygge te"
+   "da": "Teservice, det hele — ethvert kar til at brygge te",
+   "nl": "Theeservies, alles ervan — Elk vat om thee te zetten"
   }
  },
  {
@@ -5576,6 +5840,24 @@ window.TEAFaiCulture = [
      "h": "Et minimalt startsæt",
      "p": "Du behøver ikke et fuldt gongfu-sæt på én gang. En gaiwan eller lille kande, en lille glaskande i stedet for en retfærdighedskop, to eller tre kopper og en skål til at fange vand er nok til at begynde. En tebakke er bekvem, men en dyb bakke erstatter den fint. Bladredskaber såsom en teske flytter blade uden at knuse dem."
     }
+   ],
+   "nl": [
+    {
+     "h": "Theeblad en eerlijkheidskan",
+     "p": "Het theeblad (chapan) is de plank waar alles op staat, gebouwd met afvoer zodat water dat over het theeservies wordt gegoten naar een reservoir eronder stroomt. Daardoor kun je vaten verwarmen en spoelen precies waar je zit. De eerlijkheidskan (gongdaobei) is een klein kannetje dat de gezette thee eerst ontvangt en de sterkte ervan egaliseert voordat hij over de kopjes wordt verdeeld, zodat het eerst geschonken kopje hetzelfde smaakt als het laatste."
+    },
+    {
+     "h": "Aromakopje en proefkopje",
+     "p": "Het aromakopje is een hoog, smal kopje: thee wordt er eerst in geschonken, daarna overgebracht naar het proefkopje, en je ruikt de geur die in het lege aromakopje achterblijft. Het proefkopje is het kopje waar je daadwerkelijk uit drinkt. Dit paar, populair gemaakt in Taiwan, is een fijne manier om de gelaagde geur van oolong-theeën te waarderen."
+    },
+    {
+     "h": "Hulpmiddelen voor het hanteren van de bladeren",
+     "p": "Een theehouder (chahe) is een klein, lepelvormig schaaltje om de droge bladeren aan gasten te presenteren en ze in de pot te leiden, terwijl een theelepel (chaze) de bladeren afmeet en verplaatst. Een theenaald maakt bladeren los die in een tuit vastzitten, en een tang wordt gebruikt voor het hanteren van bladeren en hete kopjes. Elk hulpmiddel is klein, maar samen houden ze de tafel netjes en ongehaast."
+    },
+    {
+     "h": "Een minimale startset",
+     "p": "Je hebt niet meteen een volledige gongfu-set nodig. Een gaiwan of klein potje, een klein glazen kannetje in plaats van een eerlijkheidskopje, twee of drie kopjes en een kom om water op te vangen zijn genoeg om te beginnen. Een theeblad is handig, maar een diep dienblad is een goede vervanger. Bladhulpmiddelen zoals een theeschep verplaatsen bladeren zonder ze te pletten."
+    }
    ]
   },
   "cat": "ware",
@@ -5607,7 +5889,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶盘、公道杯、闻香杯与品茗杯、茶荷与茶针——本文逐一讲解工夫茶席上器具的名字和作用，也介绍在家简易置备的方法。",
    "zh-TW": "茶盤、公道杯、聞香杯與品茗杯、茶荷與茶針——本文逐一講解工夫茶席上器具的名字和作用，也介紹在家簡易置備的方法。",
    "pt": "Bandeja de chá, jarra da harmonia, xícara de aroma e xícara de degustação, suporte de chá e agulha de chá — este guia explica cada utensílio da mesa de chá gongfu e mostra como montar uma versão simples em casa.",
-   "da": "Tebakke, retfærdighedskande, aromakop og smagekop, teholder og tenål — denne guide forklarer hvert redskab på gongfu-tebordet og viser, hvordan man sammensætter en enkel version derhjemme."
+   "da": "Tebakke, retfærdighedskande, aromakop og smagekop, teholder og tenål — denne guide forklarer hvert redskab på gongfu-tebordet og viser, hvordan man sammensætter en enkel version derhjemme.",
+   "nl": "Theeblad, eerlijkheidskan, aromakopje en proefkopje, theehouder en theenaald — deze gids legt elk hulpmiddel op de gongfu-theetafel uit en laat zien hoe je thuis een eenvoudige versie samenstelt."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -5631,7 +5914,8 @@ window.TEAFaiCulture = [
    "zh-CN": "工夫茶茶具套装——每件器具的名字与作用",
    "zh-TW": "工夫茶茶具套裝——每件器具的名字與作用",
    "pt": "O conjunto de chá gongfu — Nomes e funções de cada utensílio",
-   "da": "Gongfu-tesættet — hvert redskabs navn og rolle"
+   "da": "Gongfu-tesættet — hvert redskabs navn og rolle",
+   "nl": "De gongfu-theeset — Namen en rollen van elk hulpmiddel"
   }
  },
  {
@@ -7217,6 +7501,81 @@ window.TEAFaiCulture = [
      "h": "Omtrentlige oxidationsområder",
      "p": "Oxidation beskrives ofte omtrentligt som grøn te 0 %, hvid 5-10 %, gul 10-20 %, oolong 10-70 % og sort 80-100 %. Dette er omtrentlige vejledninger, der varierer efter producent og region, og mørk te klassificeres ved mikrobiel efterfermentering snarere end oxidation. Inden for oolong oxiderer friske, duftende stilarter let, mens Oriental Beauty oxiderer meget mere."
     }
+   ],
+   "nl": [
+    {
+     "h": "Allemaal van dezelfde plant",
+     "p": "Theeën die volledig verschillend lijken — groene thee, zwarte thee, oolong — beginnen allemaal op dezelfde plaats: de bladeren van één soort, Camellia sinensis. Cultivar, grond en plukseizoen vormen allemaal de smaak, maar wat bepaalt welke soort thee een blad wordt, is hoofdzakelijk hoe het na de oogst wordt verwerkt."
+    },
+    {
+     "h": "Oxidatie is de sleutel",
+     "p": "Zodra een blad is geplukt, begint oxidatie doordat stoffen erin met lucht reageren. Groene thee stopt dit vroeg door stomen of roosteren in een pan, waardoor het frisse, groene karakter behouden blijft; zwarte thee wordt gerold en volledig geoxideerd, wat haar een roodbruine kleur en diepere smaak geeft. Oolong stopt ergens daartussenin, daarom wordt hij gedeeltelijk geoxideerd genoemd."
+    },
+    {
+     "h": "De zes soorten in één oogopslag",
+     "p": "Witte thee is het minst verwerkt — jonge knoppen worden eenvoudig verwelkt en gedroogd, zodat hij slechts licht oxideert. Gele thee wordt grotendeels gemaakt als groene thee, maar voegt een stap toe waarin de vochtige bladeren worden opgestapeld, wat de smaak verzacht. Donkere thee ondergaat na het maken microbiële nafermentatie, met pu'er als bekendste voorbeeld. Samen zijn de zes soorten groene, witte, gele, oolong, zwarte en donkere thee."
+    },
+    {
+     "h": "Waarom kruidendranken geen 'thee' zijn",
+     "p": "Veel alledaagse dranken die thee worden genoemd — gerstethee, rooibos, kamille — bevatten helemaal geen bladeren van de theeplant. Strikt genomen zijn het kruideninfusies of tisanes, een afzonderlijke categorie van echte thee. Dat is geen oordeel over hun smaak, alleen een verschil in ingrediënten, en het etiket controleren is een goede gewoonte die de theewereld duidelijker maakt."
+    },
+    {
+     "h": "Elke familie in één oogopslag",
+     "p": "De referentiewaarden die ooit bovenaan elke familie in de encyclopedie werden getoond, hier verzameld: oxidatie, watertemperatuur, verhouding blad tot water en eerste trektijd voor elke familie."
+    },
+    {
+     "h": "Groene thee",
+     "p": [
+      "Alles wordt beslist binnen 24 uur na het plukken — een race tegen de tijd.",
+      "Oxidatie 0% · Water 70~80℃ · Blad · water 2~3g / 200ml · Eerste trek 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Oolong-thee",
+     "p": [
+      "De kunst van half-oxidatie: stoppen op precies het punt dat je wilt.",
+      "Oxidatie 15–70% · Water 90~95℃ · Blad · water 5~7g / 200ml · Eerste trek 45 sec"
+     ]
+    },
+    {
+     "h": "Zwarte thee",
+     "p": [
+      "Volledig geoxideerd. De rode kleur en de kracht om melk te dragen komen hiervandaan.",
+      "Oxidatie 80–95% · Water 95~100℃ · Blad · water 3~5g / 200ml · Eerste trek 3 min"
+     ]
+    },
+    {
+     "h": "Donkere thee · Pu-erh",
+     "p": [
+      "Tijd is hier geen houdbaarheid; het is een ingrediënt.",
+      "Oxidatie Na-gefermenteerd · Water 100℃ · Blad · water 5g / 100ml · Eerste trek 20 sec"
+     ]
+    },
+    {
+     "h": "Witte thee",
+     "p": [
+      "Verwelken en drogen — dat is alles, zodat de kwaliteit van het blad onaangeroerd doorschijnt.",
+      "Oxidatie 5–10% · Water 80~90℃ · Blad · water 3~4g / 200ml · Eerste trek 2 min"
+     ]
+    },
+    {
+     "h": "Gele thee",
+     "p": [
+      "Eén extra stap — verzegelde vergiling — geeft de zachtste zoetheid van de zes theefamilies, en de zeldzaamste ervan.",
+      "Oxidatie 10–20% · Water 80~85℃ · Blad · water 3g / 200ml · Eerste trek 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Alledaagse & kruidenthee",
+     "p": [
+      "Granen, wortels en fruit geroosterd of gedroogd in plaats van de theestruik, en bloemen en bladeren zoals ze zijn getrokken — cafeïnevrij, altijd bij de hand.",
+      "Oxidatie Geen · cafeïnevrij · Water 90~100℃ · Blad · water 3g / 200ml · Eerste trek 5 min"
+     ]
+    },
+    {
+     "h": "Grove oxidatiebereiken",
+     "p": "Oxidatie wordt vaak grof beschreven als groene thee 0%, wit 5-10%, geel 10-20%, oolong 10-70% en zwart 80-100%. Dit zijn benaderende richtlijnen die per maker en regio verschillen, en donkere thee wordt geclassificeerd op microbiële nafermentatie in plaats van oxidatie. Binnen oolong oxideren frisse geurige stijlen licht, terwijl Oriental Beauty veel meer oxideert."
+    }
    ]
   },
   "cat": "basics",
@@ -7246,7 +7605,8 @@ window.TEAFaiCulture = [
    "zh-CN": "从绿茶到黑茶，世上所有的茶都来自同一棵茶树的叶子。本文讲解氧化与加工方法的差异如何把茶分成六大类，以及代用茶为什么不算真正的“茶”。",
    "zh-TW": "從綠茶到黑茶，世上所有的茶都來自同一棵茶樹的葉子。本文講解氧化與加工方法的差異如何把茶分成六大類，以及代用茶為什麼不算真正的「茶」。",
    "pt": "Do chá verde ao chá escuro, todo chá verdadeiro começa como folha da mesma planta de chá. Este artigo explica como a oxidação e o processamento os dividem em seis tipos — e por que as infusões de ervas não são, estritamente falando, chá.",
-   "da": "Fra grøn te til mørk te begynder enhver ægte te som et blad fra samme teplante. Denne artikel forklarer, hvordan oxidation og forarbejdning deler dem i seks sorter — og hvorfor urteudtræk strengt taget ikke er te."
+   "da": "Fra grøn te til mørk te begynder enhver ægte te som et blad fra samme teplante. Denne artikel forklarer, hvordan oxidation og forarbejdning deler dem i seks sorter — og hvorfor urteudtræk strengt taget ikke er te.",
+   "nl": "Van groene thee tot donkere thee begint elke echte thee als een blad van dezelfde theeplant. Dit artikel legt uit hoe oxidatie en verwerking ze in zes soorten verdelen — en waarom kruideninfusies strikt genomen geen thee zijn."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -7270,7 +7630,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶的六大类——同一片叶子，不同的茶",
    "zh-TW": "茶的六大類——同一片葉子，不同的茶",
    "pt": "Os seis tipos de chá — Uma folha, muitos chás",
-   "da": "De seks tesorter — ét blad, mange teer"
+   "da": "De seks tesorter — ét blad, mange teer",
+   "nl": "De zes soorten thee — Eén blad, veel theeën"
   }
  },
  {
@@ -7690,6 +8051,28 @@ window.TEAFaiCulture = [
      "h": "Hvor mange blade",
      "p": "Bladmængde betyder lige så meget som temperatur og tid. En almindelig basislinje er 2-3 g pr. 200 ml vand; én tepose er omtrent 2 g. Til korte, gentagne gongfu-udtræk kan blade stige til omkring 5 g pr. 100 ml. Hvis en te smager svag, fordyber det at tilføje lidt flere blade den ofte med mindre ekstra bitterhed end at trække længere."
     }
+   ],
+   "nl": [
+    {
+     "h": "Waarom temperatuur de smaak verandert",
+     "p": "Hoe heter het water, hoe sneller en vollediger de stoffen in de bladeren oplossen. Vooral de bittere en wrange bestanddelen komen gemakkelijk vrij in zeer heet water, dus kokend water over een thee van jonge bladeren gieten brengt bitterheid naar voren vóór zoetheid en umami. Te koel water heeft het tegenovergestelde probleem: aroma en smaak blijven opgesloten en het kopje smaakt vlak."
+    },
+    {
+     "h": "Aanbevolen temperaturen per theesoort",
+     "p": "Groene theeën van jonge bladeren worden over het algemeen gezet op 70–80°C, en fijnere groene theeën vragen vaak om nog koeler water. Witte en gele theeën passen bij 80–90°C, terwijl oolong het best opengaat in heet water rond 90°C en hoger. Zwarte en donkere theeën hebben taaiere, meer geoxideerde bladeren en hebben water van 95–100°C nodig, net van de kook af, om op hun best te smaken."
+    },
+    {
+     "h": "Water afkoelen met een kan",
+     "p": "Vers gekookt water in een afkoelkan of leeg vat gieten verlaagt de temperatuur met ruwweg tien graden per overgieting. Zonder thermometer kun je aanpassen aan de hand van het aantal overgietingen of het water eenvoudig korte tijd zonder deksel laten staan. Voor groene thee is de veilige volgorde het water eerst afkoelen en het daarna over de bladeren gieten."
+    },
+    {
+     "h": "De regel voor trektijd",
+     "p": "Begin kort — elke thee wordt bitter en scherp als hij te lang trekt. Voor theeën die meerdere malen worden gezet, extraheert elke infusie minder dan de vorige, dus verleng de tijd een beetje bij elke ronde, met ongeveer tien tot twintig seconden. Als een kopje te sterk smaakt, verkort de tijd; te zwak, verleng hem, en je zult je eigen standaard vinden."
+    },
+    {
+     "h": "Hoeveel blad",
+     "p": "De hoeveelheid blad doet er net zoveel toe als temperatuur en tijd. Een gebruikelijke basislijn is 2-3 g per 200 ml water; één theezakje is ruwweg 2 g. Voor korte, herhaalde gongfu-infusies kan het blad oplopen tot ongeveer 5 g per 100 ml. Als een thee zwak smaakt, verdiept een beetje meer blad toevoegen hem vaak met minder extra bitterheid dan langer trekken."
+    }
    ]
   },
   "cat": "basics",
@@ -7719,7 +8102,8 @@ window.TEAFaiCulture = [
    "zh-CN": "同一款茶，水温和浸泡时间不同，味道可以完全不一样。本文整理了各类茶的推荐水温、水太烫会发涩的原因、用凉水壶降温的方法，以及多次冲泡时延长时间的原则。",
    "zh-TW": "同一款茶，水溫和浸泡時間不同，味道可以完全不一樣。本文整理了各類茶的推薦水溫、水太燙會發澀的原因、用涼水壺降溫的方法，以及多次沖泡時延長時間的原則。",
    "pt": "O mesmo chá pode ter sabor completamente diferente dependendo da temperatura da água e do tempo de infusão. Este guia cobre as temperaturas recomendadas por tipo de chá, por que água quente demais deixa o chá amargo, como resfriar a água com uma jarra de resfriamento e como alongar cada reinfusão.",
-   "da": "Den samme te kan smage helt forskelligt afhængigt af vandtemperatur og trækketid. Denne guide dækker anbefalede temperaturer efter tesort, hvorfor vand, der er for varmt, gør te bitter, hvordan man køler vand med en kølekande, og hvordan man forlænger hvert genudtræk."
+   "da": "Den samme te kan smage helt forskelligt afhængigt af vandtemperatur og trækketid. Denne guide dækker anbefalede temperaturer efter tesort, hvorfor vand, der er for varmt, gør te bitter, hvordan man køler vand med en kølekande, og hvordan man forlænger hvert genudtræk.",
+   "nl": "Dezelfde thee kan volledig anders smaken afhankelijk van watertemperatuur en trektijd. Deze gids behandelt aanbevolen temperaturen per theesoort, waarom te heet water thee bitter maakt, hoe je water afkoelt met een afkoelkan en hoe je elke herhaalde trek verlengt."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -7743,7 +8127,8 @@ window.TEAFaiCulture = [
    "zh-CN": "水温与浸泡时间的基本常识",
    "zh-TW": "水溫與浸泡時間的基本常識",
    "pt": "Temperatura da água e tempo de infusão — O básico",
-   "da": "Vandtemperatur og trækketid — det grundlæggende"
+   "da": "Vandtemperatur og trækketid — det grundlæggende",
+   "nl": "Watertemperatuur en trektijd — De basis"
   }
  },
  {
@@ -8251,6 +8636,32 @@ window.TEAFaiCulture = [
      "h": "Koffein i tal",
      "p": "Koffein varierer vidt efter te og brygning, men almindeligt citerede områder er omkring 40-70 mg for en 240 ml kop sort te, 20-45 mg for grøn te og 80-120 mg for kaffe. Matcha kan nå omtrent 60-70 mg pr. skål, fordi hele bladet indtages. Behandl disse som relative sammenligninger, ikke absolutte værdier, da brygning og individuel reaktion varierer."
     }
+   ],
+   "nl": [
+    {
+     "h": "Ja, thee heeft cafeïne",
+     "p": "Thee bevat wel degelijk cafeïne, hoewel een kopje thee over het algemeen minder heeft dan een kopje koffie. De hoeveelheid varieert sterk met de thee en hoe hij wordt gezet — een sterk gezet kopje en een licht gezet kopje kunnen een groot verschil maken. Dus 'thee heeft geen cafeïne' is niet juist; 'vaak zachter dan koffie' komt dichter bij de waarheid."
+    },
+    {
+     "h": "Theanine maakt het verschil",
+     "p": "Thee bevat ook een aminozuur genaamd theanine, dat het stimulerende effect van cafeïne verzacht. Daarom voelen veel mensen zich na thee kalm gefocust in plaats van scherp opgeschrikt zoals bij koffie. Theanine is ook een bron van hartige umami-smaak, dus theeën rijk aan theanine — zoals fijne in de schaduw geteelde groene theeën — smaken doorgaans ook dieper."
+    },
+    {
+     "h": "Welke theeën meer cafeïne hebben",
+     "p": "Cafeïne is doorgaans hoger in jonge knoppen en jonge bladeren, dus theeën met veel knoppen en matcha, die als heel-bladpoeder wordt geconsumeerd, leveren er relatief meer van. Theeën gemaakt van stengels of grove bladeren, en geroosterde theeën, hebben doorgaans minder. Dezelfde thee geeft ook meer cafeïne vrij wanneer hij langer in heter water trekt."
+    },
+    {
+     "h": "Goede avondkeuzes",
+     "p": "Als je gevoelig bent voor cafeïne, is hojicha — geroosterd en lager in cafeïne — een goede avondkeuze onder echte theeën. Gerstethee, rooibos, kamille en andere kruideninfusies bevatten helemaal geen cafeïne en zijn gemakkelijke keuzes 's nachts. Als je toch echte thee wilt, zet hem licht en klein, en laat een paar uur voor het slapengaan."
+    },
+    {
+     "h": "De mythe van de eerste infusie",
+     "p": "De bewering dat het weggooien van de eerste infusie de meeste cafeïne verwijdert, is een overdrijving. Cafeïne spoelt niet weg in één spoeling; het blijft oplossen over veel infusies. De bladeren spoelen gaat hoofdzakelijk over stof afwassen en de bladeren wekken — geen betrouwbare manier om je thee cafeïnevrij te maken."
+    },
+    {
+     "h": "Cafeïne in cijfers",
+     "p": "Cafeïne varieert sterk per thee en zetwijze, maar veel aangehaalde bereiken zijn ongeveer 40-70 mg voor een kopje zwarte thee van 240 ml, 20-45 mg voor groene thee en 80-120 mg voor koffie. Matcha kan ruwweg 60-70 mg per kom bereiken omdat het hele blad wordt geconsumeerd. Behandel deze als relatieve vergelijkingen, geen absolute waarden, aangezien zetten en individuele reactie variëren."
+    }
    ]
   },
   "cat": "basics",
@@ -8282,7 +8693,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶里也有咖啡因，但一般比咖啡少，而茶氨酸会让它的作用变得柔和。本文讲清哪些茶咖啡因较多、晚上适合喝什么茶，以及关于第一泡的常见误解。",
    "zh-TW": "茶裡也有咖啡因，但一般比咖啡少，而茶氨酸會讓它的作用變得柔和。本文講清哪些茶咖啡因較多、晚上適合喝什麼茶，以及關於第一泡的常見誤解。",
    "pt": "O chá também contém cafeína, mas geralmente menos que o café, e o aminoácido teanina suaviza seu efeito. Este artigo explica quais chás carregam mais cafeína, o que beber à noite e a verdade sobre a primeira infusão.",
-   "da": "Te indeholder også koffein, men sædvanligvis mindre end kaffe, og aminosyren theanin blødgør dens virkning. Denne artikel forklarer, hvilke teer der bærer mere koffein, hvad man skal drikke om aftenen, og sandheden om det første udtræk."
+   "da": "Te indeholder også koffein, men sædvanligvis mindre end kaffe, og aminosyren theanin blødgør dens virkning. Denne artikel forklarer, hvilke teer der bærer mere koffein, hvad man skal drikke om aftenen, og sandheden om det første udtræk.",
+   "nl": "Thee bevat ook cafeïne, maar gewoonlijk minder dan koffie, en het aminozuur theanine verzacht het effect ervan. Dit artikel legt uit welke theeën meer cafeïne bevatten, wat je 's avonds kunt drinken en de waarheid over de eerste infusie."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -8306,7 +8718,8 @@ window.TEAFaiCulture = [
    "zh-CN": "咖啡因与茶氨酸——茶带来的沉静清醒",
    "zh-TW": "咖啡因與茶氨酸——茶帶來的沉靜清醒",
    "pt": "Cafeína e teanina — A atenção calma do chá",
-   "da": "Koffein og theanin — tees rolige årvågenhed"
+   "da": "Koffein og theanin — tees rolige årvågenhed",
+   "nl": "Cafeïne en theanine — Thee's kalme alertheid"
   }
  },
  {
@@ -8726,6 +9139,28 @@ window.TEAFaiCulture = [
      "h": "Fornemmelse af fugtighed og temperatur",
      "p": "Te holder bedst under tørre forhold, omtrent under 50 % fugtighed, og åbnet grøn te eller matcha tømmes bedst inden for en måned eller to. Matcha køles ofte efter åbning, men lad dåsen nå stuetemperatur før åbning for at undgå kondens. Teer beregnet til at lagre, som pu-erh, opbevares væk fra lugte uden at forsegle luftstrømmen helt."
     }
+   ],
+   "nl": [
+    {
+     "h": "Vijf dingen waar thee niet van houdt",
+     "p": "Licht vervaagt de kleur en het aroma van een thee, en vocht nodigt schimmel en bijsmaken uit. Contact met lucht houdt oxidatie gaande en steelt de frisse geur, terwijl droge bladeren omringende geuren zo gemakkelijk absorberen dat thee naast specerijen of koffie bewaren hem zal bederven. Hoge temperaturen laten het aroma ook sneller vervagen."
+    },
+    {
+     "h": "Container en plaats — de basis",
+     "p": "De vuistregel is een ondoorzichtige, luchtdichte container bewaard op een koele en droge plaats. Thee verdelen in kleine containers betekent dat de hoofdvoorraad minder vaak wordt geopend, zodat hij langer geurig blijft. Keukens schommelen in temperatuur en vochtigheid en zitten vol voedselgeuren, dus een kast in een andere kamer is een beter thuis voor je thee."
+    },
+    {
+     "h": "Als je koelt, wees voorzichtig",
+     "p": "Groene theeën en delicate oolongs behouden hun versheid langer in de koelkast, zolang de afsluiting echt luchtdicht is. Maar als je koude thee meteen opent, condenseert vocht uit de lucht op de bladeren, dus laat de container terugkeren naar kamertemperatuur voordat je hem opent. Vermijd eenmaal geopend thee heen en weer te verplaatsen tussen koelkast en plank — houd hem koel en maak hem redelijk snel op."
+    },
+    {
+     "h": "Hoe lang elke soort goed blijft",
+     "p": "Groene thee verandert snel, dus hij kan het best binnen een paar maanden na opening worden opgemaakt; zwarte thee is steviger en blijft een jaar of twee goed. Zwaarder geroosterde oolongs bewaren langer dan groenere. Donkere theeën zoals pu'er zijn de uitzondering: ze worden genoten om hoe ze in de loop van de jaren op kamertemperatuur met enige luchtstroom veranderen, dus ventilatie doet er meer toe dan een luchtdichte afsluiting."
+    },
+    {
+     "h": "Gevoel voor vochtigheid en temperatuur",
+     "p": "Thee blijft het best goed in droge omstandigheden, ruwweg onder 50% vochtigheid, en geopende groene thee of matcha kan het best binnen een maand of twee worden opgemaakt. Matcha wordt na opening vaak gekoeld, maar laat het blik kamertemperatuur bereiken voordat je het opent om condensatie te vermijden. Theeën bedoeld om te rijpen, zoals pu-erh, worden weg van geuren bewaard zonder de luchtstroom volledig af te sluiten."
+    }
    ]
   },
   "cat": "basics",
@@ -8755,7 +9190,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶叶怕光、怕潮、怕空气、怕异味、怕热。本文整理了避开这五样东西的基本原则、密封罐的挑选方法、冷藏保存时的注意事项，以及各类茶大致的保存期限。",
    "zh-TW": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。本文整理了避開這五樣東西的基本原則、密封罐的挑選方法、冷藏保存時的注意事項，以及各類茶大致的保存期限。",
    "pt": "O chá é frágil diante de luz, umidade, ar, odores e calor. Este guia cobre as regras básicas para manter o chá fresco, como escolher um recipiente hermético, o que observar na refrigeração e uma noção de quanto tempo cada tipo dura.",
-   "da": "Te er skrøbelig over for lys, fugt, luft, lugte og varme. Denne guide dækker de grundlæggende regler for at holde te frisk, hvordan man vælger en lufttæt beholder, hvad man skal passe på med køling, og en fornemmelse af, hvor længe hver sort holder."
+   "da": "Te er skrøbelig over for lys, fugt, luft, lugte og varme. Denne guide dækker de grundlæggende regler for at holde te frisk, hvordan man vælger en lufttæt beholder, hvad man skal passe på med køling, og en fornemmelse af, hvor længe hver sort holder.",
+   "nl": "Thee is kwetsbaar tegenover licht, vocht, lucht, geuren en hitte. Deze gids behandelt de basisregels om thee vers te houden, hoe je een luchtdichte container kiest, waar je op moet letten bij koelen en een gevoel van hoe lang elke soort goed blijft."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -8779,7 +9215,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶叶保存法——避开这五样东西",
    "zh-TW": "茶葉保存法——避開這五樣東西",
    "pt": "Como armazenar chá — Mantenha longe de cinco coisas",
-   "da": "Sådan opbevarer du te — hold væk fra fem ting"
+   "da": "Sådan opbevarer du te — hold væk fra fem ting",
+   "nl": "Hoe thee te bewaren — Houd weg van vijf dingen"
   }
  },
  {
@@ -9163,6 +9600,28 @@ window.TEAFaiCulture = [
      "h": "At bedømme efter aroma",
      "p": "Aroma kommer før datoen. Hvis tørre blade stadig lugter som sig selv uden muggen eller fugtig note, fortæller brygning af en lille mængde dig tilstanden. Men blade, der klumpede sig af fugt eller viser skimmel, bør kasseres uanset dato. Trykte datoer forudsætter korrekt opbevaring, så dårlig opbevaring kan fordærve te før dens dato."
     }
+   ],
+   "nl": [
+    {
+     "h": "Verkoopdatum en gebruiksdatum zijn niet hetzelfde",
+     "p": "Sinds 2023 labelt Korea voedsel met een gebruiksdatum (consumptiedatum) in plaats van de oude verkoopdatum. De verkoopdatum markeerde hoe lang een product voor verkoop op het schap kon blijven; de gebruiksdatum markeert hoe lang het veilig blijft om te eten wanneer het wordt bewaard zoals aangegeven. Thee is een droog voedsel met zeer weinig vocht, dus hij bederft niet op het moment dat de datum verstrijkt — voor thee ligt de gedrukte datum dichter bij een periode van 'beste smaak' dan bij een veiligheidsdeadline. Met andere woorden, de datum is een gids voor wanneer het aroma en de smaak op hun best zijn, geen lijn die beslist of de thee moet worden weggegooid."
+    },
+    {
+     "h": "Hoe lang blijft elke soort goed?",
+     "p": "Groene thee en matcha blijven de kortste tijd goed: ongeveer zes maanden tot een jaar ongeopend, en het best opgemaakt binnen een paar maanden eenmaal geopend. Zwarte thee, al volledig geoxideerd, duurt langer met één tot twee jaar. Oolong zit rond een jaar, en zwaar geroosterde oolongs blijven nog langer goed. Witte thee en donkere theeën zoals pu-erh worden juist genoten om hoe hun smaak met de leeftijd verandert wanneer ze goed worden bewaard. Kruiden- en fruitmengsels verliezen hun geur gemakkelijker, dus richt je op ongeveer een jaar."
+    },
+    {
+     "h": "Hij is over de datum — kan ik hem nog drinken?",
+     "p": "Thee over de gedrukte datum kan gewoonlijk nog worden gedronken zolang er geen schimmel en geen vreemde geur is, hoewel het aroma zwakker zal zijn en de smaak vlakker dan voorheen. Aan de andere kant, als je schimmel op de bladeren kunt zien, of ze muf en vochtig ruiken, gooi ze weg wat de datum ook zegt. Thee die vocht heeft geabsorbeerd, kan ook veiliger worden weggegooid. Maak er vóór het zetten een gewoonte van de droge bladeren te ruiken en hun kleur te controleren."
+    },
+    {
+     "h": "Voordat je oude thee weggooit",
+     "p": "Bladeren die hun aroma hebben verloren, kunnen een geroosterde diepte terugkrijgen als je ze zachtjes verwarmt in een droge koekenpan — Japans hōjicha wordt precies op deze manier gemaakt, door sencha te roosteren. De herleefde bladeren kunnen worden gedronken zoals ze zijn, sterk worden gezet voor koken, of droog in kleine stoffen zakjes worden gedaan als ontgeurder voor schoenenkasten en de koelkast; je kunt ze ook in badwater trekken. Maar thee met schimmel mag nooit voor wat dan ook worden gebruikt — gooi hem meteen weg."
+    },
+    {
+     "h": "Beoordelen op aroma",
+     "p": "Aroma komt vóór de datum. Als droge bladeren nog steeds naar zichzelf ruiken zonder schimmelige of muffe noot, vertelt het zetten van een kleine hoeveelheid je de toestand. Maar bladeren die door vocht zijn samengeklonterd of schimmel vertonen, moeten ongeacht de datum worden weggegooid. Gedrukte datums veronderstellen juiste bewaring, dus slechte bewaring kan thee vóór zijn datum bederven."
+    }
    ]
   },
   "cat": "basics",
@@ -9193,7 +9652,8 @@ window.TEAFaiCulture = [
    "zh-CN": "包装上印的日期过了，茶叶并不一定就得扔掉。本文整理了流通期限与消费期限的区别、各类茶风味能保持多久、过了日期的茶如何判断能不能喝，以及扔掉之前可以怎样利用旧茶。",
    "zh-TW": "包裝上印的日期過了，茶葉並不一定要丟掉。本文整理了流通期限與消費期限的區別、各類茶風味能保持多久、過了日期的茶如何判斷能不能喝，以及丟掉之前可以怎樣利用舊茶。",
    "pt": "Uma data impressa na embalagem não significa que o chá dentro dela tenha de ir para o lixo. Este artigo explica a diferença entre datas de venda e de consumo, quanto tempo dura o sabor de cada tipo de chá, como verificar chá vencido e maneiras de aproveitar folhas mais velhas antes de jogá-las fora.",
-   "da": "En dato trykt på pakken betyder ikke, at teen indeni skal i skraldespanden. Denne artikel forklarer forskellen mellem salgsdato og anvendelsesdato, hvor længe smagen af hver tesort varer, hvordan man tjekker te, der er forbi sin dato, og måder at bruge ældre blade op, før man smider dem væk."
+   "da": "En dato trykt på pakken betyder ikke, at teen indeni skal i skraldespanden. Denne artikel forklarer forskellen mellem salgsdato og anvendelsesdato, hvor længe smagen af hver tesort varer, hvordan man tjekker te, der er forbi sin dato, og måder at bruge ældre blade op, før man smider dem væk.",
+   "nl": "Een datum gedrukt op de verpakking betekent niet dat de thee erin in de vuilnisbak moet. Dit artikel legt het verschil uit tussen verkoopdatum en gebruiksdatum, hoe lang de smaak van elke theesoort duurt, hoe je thee controleert die over de datum is en manieren om oudere bladeren op te gebruiken voordat je ze weggooit."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -9215,7 +9675,8 @@ window.TEAFaiCulture = [
    "zh-CN": "茶叶的保质期——过了日期就必须扔掉吗？",
    "zh-TW": "茶葉的保存期限——過了日期就必須丟掉嗎？",
    "pt": "A validade do chá — Deve jogar fora depois da data?",
-   "da": "Tees holdbarhed — skal du smide den væk efter datoen?"
+   "da": "Tees holdbarhed — skal du smide den væk efter datoen?",
+   "nl": "Thee's houdbaarheid — Moet je hem na de datum weggooien?"
   }
  },
  {
@@ -9635,6 +10096,28 @@ window.TEAFaiCulture = [
      "h": "Sådan læser du pristagende teer",
      "p": "En konkurrencepris er ét dommerpanels dom på dagen, ikke en rangering for enhver gane. Vindende teer er en nyttig reference for oprindelse, kultivar og håndværk, men prisen bærer også knaphed og prispræmie. Tjek, hvilken kategori og hvilket års te der vandt, for at undgå at overdrive resultatet."
     }
+   ],
+   "nl": [
+    {
+     "h": "Wat zijn The Leafies?",
+     "p": "The Leafies is een internationale theewedstrijd gelanceerd in 2022 door de UK Tea Academy, een Brits theeonderwijsorgaan. Elk jaar worden honderden theeën van over de hele wereld ingezonden, en een panel van professionele juryleden uit verschillende industrieën en culturele achtergronden kiest de winnaars door herhaalde rondes van blind proeven. De Britse luxe kruidenier Fortnum & Mason werkt samen met de awards, en winnende theeën kunnen een plaats op zijn schappen of op zijn afternoon tea-menu verdienen."
+    },
+    {
+     "h": "Best in Show 2026 — een gestoomde groene thee uit Japan",
+     "p": "De hoogste eer van dit jaar, Best in Show, ging naar de Kodama 'Special Edition' gestoomde groene thee gemaakt door Horiguchi Seicha (Wakoen) uit Kagoshima, Japan. Stomen is de kenmerkende manier waarop Japanse groene thee wordt gemaakt: de bladeren worden gefixeerd met stoom in plaats van panhitte, wat hun groene aroma en hartige diepte bijzonder levendig houdt."
+    },
+    {
+     "h": "Taiwans zwarte theeën stormen vooruit",
+     "p": "Best of Black Teas ging naar Mi Ying Black Tea, gemaakt door Taiwans Fusensen. Opgericht in Tainan in 1985, maakte het bedrijf deze honinggeurende zwarte thee van bladeren geteeld in Hualien, in het oosten van Taiwan. Taiwanese theeën deelden ook de Best of Retail Teas-award, en Taiwan nam dit jaar zeven gouden, 22 zilveren en 26 bronzen medailles mee naar huis. Taiwanese zwarte thee won voor het eerst de topprijs van deze categorie in 2024, en in 2025 ging een Taiwanese thee Best in Show zelf winnen — een vormreeks die nog steeds sterk doorgaat."
+    },
+    {
+     "h": "Andere categorieën, en de ceremonie die eraan komt",
+     "p": "Best of Matcha ging naar Furukawa Seicha's biologische SAMIDORI-poederthee uit Japan, en Best of Botanicals naar de Orchid Frost gele thee van Seven Teahouse in de VS. De awardceremonie vindt plaats op 22 januari 2027 in de flagshipstore van Fortnum & Mason in Londen, gevolgd de volgende dag door een proeverij van de goudenmedaille-theeën."
+    },
+    {
+     "h": "Hoe awardtheeën te lezen",
+     "p": "Een wedstrijd-award is het oordeel van één jurypanel op de dag, geen rangschikking voor elk gehemelte. Winnende theeën zijn een nuttige referentie voor herkomst, cultivar en vakmanschap, maar de prijs draagt ook schaarste en awardpremie. Controleer welke categorie en welk jaar thee won om het resultaat niet te overdrijven."
+    }
    ]
   },
   "cat": "basics",
@@ -9667,7 +10150,8 @@ window.TEAFaiCulture = [
    "zh-CN": "由英国 UK Tea Academy 主办的国际茶评比 The Leafies 2026 结果已经揭晓。最高荣誉授予了日本鹿儿岛的蒸青绿茶，红茶类最高奖则由台湾一款带蜜香的红茶获得——台湾共收获 55 枚奖牌，其中包括 7 枚金牌。",
    "zh-TW": "由英國 UK Tea Academy 主辦的國際茶葉評比 The Leafies 2026 結果已經揭曉。最高榮譽頒給了日本鹿兒島的蒸青綠茶，紅茶類最高獎則由台灣一款帶蜜香的紅茶獲得——台灣共收穫 55 面獎牌，其中包括 7 面金牌。",
    "pt": "Saíram os resultados do The Leafies 2026, os prêmios internacionais de chá realizados pela UK Tea Academy. A maior honra foi para um chá verde no vapor de Kagoshima, no Japão, o prêmio de chá preto para um chá preto com perfume de mel de Taiwan — e Taiwan varreu 55 medalhas no total, incluindo sete de ouro.",
-   "da": "Resultaterne er inde for The Leafies 2026, de internationale tepriser drevet af UK Tea Academy. Den højeste ære gik til en dampet grøn te fra Kagoshima i Japan, prisen for sort te til en honningduftende sort te fra Taiwan — og Taiwan fejede 55 medaljer i alt, herunder syv guld."
+   "da": "Resultaterne er inde for The Leafies 2026, de internationale tepriser drevet af UK Tea Academy. Den højeste ære gik til en dampet grøn te fra Kagoshima i Japan, prisen for sort te til en honningduftende sort te fra Taiwan — og Taiwan fejede 55 medaljer i alt, herunder syv guld.",
+   "nl": "De resultaten zijn binnen voor The Leafies 2026, de internationale theeawards gerund door de UK Tea Academy. De hoogste eer ging naar een gestoomde groene thee uit Kagoshima, Japan, de zwarte-theeprijs naar een honinggeurende zwarte thee uit Taiwan — en Taiwan sleepte in totaal 55 medailles in de wacht, waaronder zeven gouden."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -9691,7 +10175,8 @@ window.TEAFaiCulture = [
    "zh-CN": "The Leafies 2026 —— 全球年度好茶",
    "zh-TW": "The Leafies 2026 —— 全球年度好茶",
    "pt": "The Leafies 2026 — Os chás do ano no mundo",
-   "da": "The Leafies 2026 — verdens årets teer"
+   "da": "The Leafies 2026 — verdens årets teer",
+   "nl": "The Leafies 2026 — 's Werelds theeën van het jaar"
   }
  },
  {
@@ -10155,6 +10640,32 @@ window.TEAFaiCulture = [
      "h": "At læse komprimerede former",
      "p": "Pu-erh komprimeres i runde kager (357 g er en traditionel almindelig størrelse), mursten og redeformet tuocha. Syv 357 g-kager bundtet sammen danner en traditionel tong. Form alene garanterer ikke kvalitet; råmateriale og opbevaringstilstand former smagen langt mere."
     }
+   ],
+   "nl": [
+    {
+     "h": "Wat is pu-erh-thee?",
+     "p": "Pu-erh is een donkere thee gemaakt van grootbladige theeplanten in China's provincie Yunnan. Zijn basismateriaal is maocha — bladeren die in een pan worden verhit en daarna in de zon worden gedroogd (shaiqing) — en de thee blijft daarna veranderen door nafermentatie aangedreven door microben. Veel ervan wordt in compacte vormen geperst: ronde koeken (bingcha), bakstenen (zhuancha) en komvormige tuocha. Xishuangbanna, Lincang en de regio Pu'er zijn de bekendste productiegebieden."
+    },
+    {
+     "h": "Rauw en rijp — beide zijn echte pu-erh",
+     "p": "Pu-erh komt in twee soorten. Rauwe (sheng) pu-erh is maocha geperst of los gehouden en overgelaten om langzaam over vele jaren te veranderen. Rijpe (shou) pu-erh wordt gemaakt met wodui, of 'nat opstapelen', een methode ontwikkeld rond 1973 in fabrieken zoals de Kunming Tea Factory: de maocha wordt opgestapeld, met water besprenkeld en afgedekt zodat microbiële fermentatie snel verloopt, wat de soort verandering naar voren brengt waar rauwe pu-erh jaren voor nodig heeft. Rijpe pu-erh is geen nep of inferieure kopie — het is een andere soort pu-erh, gemaakt voor een gladde, diepe smaak in kortere tijd."
+    },
+    {
+     "h": "Wanneer 'ouder is beter' daadwerkelijk opgaat",
+     "p": "Rijpen betekent alleen iets wanneer het startpunt goed is. De bladeren moeten om te beginnen gezond zijn, en de thee moet worden bewaard in een schone omgeving — geventileerd, maar niet overdreven vochtig — wil tijd in smaak veranderen. Thee die een schimmelgeur heeft opgepikt in een heet, vochtig pakhuis wordt geen goede thee, hoe oud hij ook wordt. Beoordeel op de toestand van de bladeren en de helderheid van het aroma en de smaak in het kopje, niet op het jaar gedrukt op de wikkel of de grootte van het getal op het prijskaartje."
+    },
+    {
+     "h": "Moet echte pu-erh naar schimmel ruiken?",
+     "p": "Goed gerijpte pu-erh ruikt diep en zacht — zoals jujube of gedroogd fruit, hout en zachte medicinale kruiden. Een scherpe, neusprikkelende schimmelgeur, of de benauwde geur van een vochtige kelder, is geen fermentatiekarakter; het is een teken dat de bewaring verkeerd ging. Als je witte of groene schimmel op de bladeren kunt zien, drink hem niet — gooi hem weg. Een licht ongebruikelijk aroma en een bedorven thee zijn twee verschillende dingen."
+    },
+    {
+     "h": "Dieet- en ontgiftingsbeweringen — hoe ver ze te vertrouwen",
+     "p": "Je kunt horen dat pu-erh bijzonder effectief is voor diëten of ontgiften, maar uiteindelijk is het nog een thee met cafeïne erin, geen medicijn. Een warm kopje na een maaltijd is een fijne gewoonte, maar van geen kopje thee mag worden verwacht dat het als een medicijn werkt. En de eerste spoeling, 'de thee wassen' genoemd, gaat niet over het verwijderen van gif — hij spoelt stof af en wekt strak geperste bladeren zodat ze zich kunnen openen."
+    },
+    {
+     "h": "Gecomprimeerde vormen lezen",
+     "p": "Pu-erh wordt gecomprimeerd in ronde koeken (357 g is een traditionele gebruikelijke grootte), bakstenen en nestvormige tuocha. Zeven koeken van 357 g samen gebundeld vormen een traditionele tong. Vorm alleen garandeert geen kwaliteit; grondstof en bewaartoestand vormen smaak veel meer."
+    }
    ]
   },
   "cat": "basics",
@@ -10185,7 +10696,8 @@ window.TEAFaiCulture = [
    "zh-CN": "普洱茶身上的传闻格外多：越陈越好、必须有霉味才是真的、对减肥和排毒有特效——哪些是真的？本文从生茶与熟茶的区别，到如何分辨仓储出了问题的茶，逐一梳理关于普洱茶的误解。",
    "zh-TW": "普洱茶身上的傳聞特別多：越陳越好、必須有霉味才是真的、對減肥和排毒有特效——哪些是真的？本文從生茶與熟茶的區別，到如何分辨倉儲出了問題的茶，逐一梳理關於普洱茶的誤解。",
    "pt": "O pu-erh atrai mais rumores do que quase qualquer outro chá. Mais velho é sempre melhor, pu-erh de verdade deve cheirar a mofo, faz maravilhas para dieta e desintoxicação — quanto disso é verdade? Da diferença entre pu-erh cru e maduro a identificar chá mal armazenado, este artigo examina os mitos um a um.",
-   "da": "Pu-erh tiltrækker flere rygter end næsten enhver anden te. Ældre er altid bedre, ægte pu-erh bør lugte af skimmel, den virker vidundere for slankekur og afgiftning — hvor meget af det er sandt? Fra forskellen mellem rå og moden pu-erh til at spotte dårligt opbevaret te sorterer denne artikel myterne én for én."
+   "da": "Pu-erh tiltrækker flere rygter end næsten enhver anden te. Ældre er altid bedre, ægte pu-erh bør lugte af skimmel, den virker vidundere for slankekur og afgiftning — hvor meget af det er sandt? Fra forskellen mellem rå og moden pu-erh til at spotte dårligt opbevaret te sorterer denne artikel myterne én for én.",
+   "nl": "Pu-erh trekt meer geruchten aan dan bijna elke andere thee. Ouder is altijd beter, echte pu-erh zou naar schimmel moeten ruiken, hij werkt wonderen voor diëten en ontgiften — hoeveel daarvan is waar? Van het verschil tussen rauwe en rijpe pu-erh tot het herkennen van slecht bewaarde thee, dit artikel sorteert de mythen één voor één."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -10207,7 +10719,8 @@ window.TEAFaiCulture = [
    "zh-CN": "关于普洱茶的误解与真相",
    "zh-TW": "關於普洱茶的誤解與真相",
    "pt": "Chá pu-erh: mitos e fatos",
-   "da": "Pu-erh-te: myter og fakta"
+   "da": "Pu-erh-te: myter og fakta",
+   "nl": "Pu-erh-thee: Mythen en feiten"
   }
  },
  {
@@ -10991,6 +11504,48 @@ window.TEAFaiCulture = [
      "h": "Hvorfor mælk ændrer te",
      "p": "Mælkeproteiner og fedt binder sig med te-tanniner, blødgør astringens og afrunder aroma. Derfor parrer stærke, tanninholdige sorte teer godt med mælk, mens sarte grønne eller hvide teer mister deres aroma under den. Sukker søder ikke kun, men sænker også, hvor astringent teen føles."
     }
+   ],
+   "nl": [
+    {
+     "h": "Wat melkthee is — één combinatie, eindeloze variaties",
+     "p": "Melkthee is eenvoudig sterke thee met melk en zoetheid, toch werd die ene combinatie in elk land een andere drank. Of de melk eerst of laatst erin gaat, of het geëvaporeerde melk of verse is, of specerijen of zout meedoen — elke keuze verandert het kopje volledig. De oudste vorm is de gezouten melkthee van Centraal-Aziatische nomaden, die baksteenthee met melk kookten en hem bijna als maaltijd dronken toen thee kostbaar was. De zoete café-melktheeën van vandaag zijn slechts het nieuwste hoofdstuk van dat lange verhaal. Eén regel geldt overal: de thee moet sterk genoeg worden gezet om tegen de melk op te kunnen."
+    },
+    {
+     "h": "Hongkong — zijdenkous-thee en de cha chaan teng",
+     "p": "Hongkongse melkthee is gebouwd op mengen en zeven. Een mengsel van zwarte theeën hoofdzakelijk gebouwd op Ceylon wordt zeer sterk gezet en daarna heen en weer geschonken door een lange stoffen zak. Het herhaalde schenken belucht de thee en verzacht zijn textuur, en omdat de door thee bevlekte stof op een kous lijkt, verdiende de drank de naam 'zijdenkous-melkthee'. Hij gebruikt ongezoete geëvaporeerde melk in plaats van verse melk, en — een punt dat vaak wordt gemist — de zoetheid komt van suiker, niet van de melk; zelfs met gezoete gecondenseerde melk voegen Hongkongers slechts genoeg toe voor body en maken de zoetheid aan met suiker. Lan Fong Yuen, geopend in 1952, wordt beschouwd als pionier van de methode, en yuanyang, zeven delen melkthee op drie delen koffie, is het andere kenmerk van de cha chaan teng. In Hongkongs eetgelegenheden is dit nog steeds het standaardkopje van de ochtend."
+    },
+    {
+     "h": "Taiwan — de geboorte van bubble tea",
+     "p": "Aan het einde van de jaren 1980 nam Taiwan melkthee in een volledig andere richting: ijsthee geschud tot een schuim en geserveerd met taaie tapiocaparels — parelmelkthee. Chun Shui Tang in Taichung en Hanlin Tea Room in Tainan beweren beide hem te hebben uitgevonden, en het argument is nooit beslecht, maar wie ook de eerste was, bubble tea ging cafémenu's wereldwijd koloniseren. Je zoetheid en ijsniveau kiezen, het wijde rietje en een steeds groeiende lijst van toppings werden de identiteit van Taiwanese melkthee. Zwarte thee is de klassieke basis, hoewel versies met jasmijn groene thee en oolong ook overal zijn."
+    },
+    {
+     "h": "India — masala chai, gekookt met specerijen",
+     "p": "Indiase chai wordt niet getrokken; hij wordt gekookt. Sterke, goedkope zwarte thee zoals Assam CTC gaat in een pot met melk en water, samen met kardemom, gember, kaneel en kruidnagel, en alles wordt samen aan een rollende kook gebracht. Elk huishouden en elke kraam heeft zijn eigen specerijenmengsel, en dat mengsel is zijn kenmerk. Straat-chaiwalas houden hun potten de hele dag gaande en serveren kleine glazen of ongeglazuurde kleikopjes genaamd kulhad. Hij wordt gewoonlijk royaal gezoet en is melkachtig genoeg om als kleine maaltijd te tellen. Theecultuur geplant in het koloniale tijdperk ontmoette India's specerijen en werd iets volledig nieuws."
+    },
+    {
+     "h": "Thailand en Maleisië — cha yen en teh tarik",
+     "p": "Thailands cha yen begint met sterke thee gezet van een Thaise theemix, geroerd met gezoete gecondenseerde melk, geschonken over een kop vol ijs en afgewerkt met een laagje geëvaporeerde melk bovenop. Zijn oranje gloed komt van Thaise mengsels die smaakstoffen zoals vanille aan het blad toevoegen, en zijn rijke zoetheid is gemaakt om naast pittig voedsel te staan. Maleisiës teh tarik, letterlijk 'getrokken thee', wordt gemaakt door hete melkthee heen en weer te schenken tussen twee vaten vanaf een hoogte, wat schuim opbouwt en hem op drinktemperatuur brengt. De techniek groeide op in de mamak-kramen gerund door Indiase moslimverkopers; hoe langer de trek, hoe zijdeachtiger het schuim. Beide dranken zetten de diepe zoetheid van gecondenseerde melk centraal."
+    },
+    {
+     "h": "Groot-Brittannië — eerst melk, of eerst thee?",
+     "p": "In Groot-Brittannië is de standaard een beetje melk toegevoegd aan zwarte thee — 'thee' betekent daar gewoonlijk melkthee, zo diep is hij verweven in het dagelijks leven. De keuze tussen MIF (eerst melk erin) en TIF (eerst thee erin) heeft het debat meer dan 150 jaar aangewakkerd. De Royal Society of Chemistry adviseerde ooit eerst melk, omdat caseïne, het grootste deel van melkeiwit, denatureert boven 75°C en de smaak kan veranderen. Er is echter geen beslecht antwoord; de meeste mensen maken hem eenvoudig zoals ze ermee zijn opgegroeid."
+    },
+    {
+     "h": "Koninklijke melkthee en de London fog — café-melktheeën",
+     "p": "Japans koninklijke melkthee nam de tegenovergestelde weg van het Britse kopje. De naam werd geregistreerd en verkocht door Lipton in 1965, eerst geserveerd door Liptons partnerbedrijf in Kyoto. In plaats van thee te trekken en melk toe te voegen, zet een kleine hoeveelheid water de bladeren sterk, wordt melk toegevoegd en samen in de pan verwarmd — of worden de bladeren direct in melk gesudderd — wat een veel rijkere, romigere drank maakt. Ondanks de naam heeft hij niets met royalty te maken. Canada's London fog is een in een café geboren melkthee die in de jaren 1990 in Vancouver begon: Earl Grey met gestoomde melk en vanillesiroop, waarbij de 'mist' het bleke schuim van de gestoomde melk is. Om hem te maken, bekleed het kopje met vanillesiroop, los suiker op in sterk gezette Earl Grey, schenk er dan verwarmde melk bij in twee delen melk op één deel thee, tot gelijke delen. Naar steden genoemde varianten volgden, zoals de Seattle fog met sojamelk en hazelnootsiroop, de Dublin fog gemaakt met Ierse ontbijtthee en de Victoria fog met lavendel."
+    },
+    {
+     "h": "Zout en boter — Mongolië en Tibet",
+     "p": "Niet alle melkthee is zoet. Mongoliës süütei tsai is baksteenthee gekookt met melk en water, gekruid met zout en soms verrijkt met geroosterd graan of boter — een verwarmend basisvoedsel op de koude steppe, meer gedronken als voedsel dan als dessert. Tibets boterthee, po cha, wordt gemaakt door sterke thee met jakboter en zout te karnen tot het vet emulgeert; op grote hoogte kunnen mensen tientallen kopjes per dag drinken. In beide nemen zout en rijk vet de plaats van suiker in, een herinnering dat melkthee begon als voeding, geen traktatie."
+    },
+    {
+     "h": "Thuis maken — drie wiki-recepten",
+     "p": "Voor de Hongkongse manier, zet gemengde bladeren ongeveer twee keer zo sterk als gewoonlijk, zeef ze heen en weer door stof of een fijne zeef, doe ongezoete geëvaporeerde melk eerst in het kopje, schenk de hete thee eroverheen en zoet met suiker. Voor twee kopjes werkt 12g bladeren in 500ml water met 60–70ml geëvaporeerde melk per kopje goed. Koninklijke melkthee volgt het recept gedragen in Wikipedia en Namu Wiki: breng 80–100ml water aan de kook in een kleine pan, voeg 4–6g bladeren toe voor 2–3 minuten, schenk 80–200ml melk erbij, verwarm langzaam op laag vuur en haal van het vuur en zeef voordat de melk kookt — blijf roeren zodat de melk niet aanbakt en verschroeit. De eenvoudigste Britse versie trekt één theezakje (3g bladeren) in 200–300ml kokend water gedurende 3–4 minuten en voegt daarna melk en suiker toe; Groot-Brittannië hanteert ongeveer negen delen thee op één deel melk, terwijl Koreaanse smaken van 1:1 tot 4:1 gaan. Bewaar zelfgemaakte melkthee gekoeld en drink hem dezelfde dag, en als cafeïne je stoort, beperk hem tot de vroegere uren."
+    },
+    {
+     "h": "Waarom melk thee verandert",
+     "p": "Melkeiwitten en vet binden zich met thee-tannines, verzachten wrangheid en ronden aroma af. Daarom passen sterke, tannine-rijke zwarte theeën goed bij melk, terwijl delicate groene of witte theeën eronder hun aroma verliezen. Suiker zoet niet alleen, maar verlaagt ook hoe wrang de thee aanvoelt."
+    }
    ]
   },
   "cat": "basics",
@@ -11024,7 +11579,8 @@ window.TEAFaiCulture = [
    "zh-CN": "红茶加牛奶这样简单的组合，变成了香港的丝袜奶茶、台湾的珍珠奶茶、印度的马萨拉奶茶和蒙古的咸奶茶。一起巡游世界各地的奶茶，了解它们的故事，以及在家制作的方法。",
    "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。",
    "pt": "A simples dupla de chá preto e leite tornou-se o chá de meia de seda de Hong Kong, o bubble tea de Taiwan, o masala chai da Índia e o chá com leite salgado da Mongólia. Um passeio pelos chás com leite do mundo, suas histórias e como fazê-los em casa.",
-   "da": "Den enkle parring af sort te og mælk blev Hongkongs silkestrømpe-te, Taiwans boblete, Indiens masala chai og Mongoliets saltede mælkete. En rundtur i verdens mælketeer, deres historier og hvordan man laver dem derhjemme."
+   "da": "Den enkle parring af sort te og mælk blev Hongkongs silkestrømpe-te, Taiwans boblete, Indiens masala chai og Mongoliets saltede mælkete. En rundtur i verdens mælketeer, deres historier og hvordan man laver dem derhjemme.",
+   "nl": "De eenvoudige combinatie van zwarte thee en melk werd Hongkongs zijdenkous-thee, Taiwans bubble tea, India's masala chai en Mongoliës gezouten melkthee. Een rondreis langs 's werelds melktheeën, hun verhalen en hoe ze thuis te maken."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -11046,7 +11602,8 @@ window.TEAFaiCulture = [
    "zh-CN": "世界奶茶",
    "zh-TW": "世界奶茶",
    "pt": "Chás com leite do mundo",
-   "da": "Verdens mælketeer"
+   "da": "Verdens mælketeer",
+   "nl": "Melktheeën van de wereld"
   }
  },
  {
@@ -11510,6 +12067,32 @@ window.TEAFaiCulture = [
      "h": "Grader og pris",
      "p": "Gradbogstaver registrerer bladstørrelse og knopandel, så den samme grad kan variere meget i pris efter oprindelse og høsttid. Knop-tunge grader har tendens til at koste mere, fordi materialet er knapt, men knust-blad-grader kan passe til drikkere, der ønsker en stærkere kop. Læs oprindelse, høstsæson og forarbejdning sammen med graden."
     }
+   ],
+   "nl": [
+    {
+     "h": "Graden beschrijven de vorm van het blad, niet zijn smaak",
+     "p": "De letters op zwarte-theepakketten — Orange Pekoe, FOP, BOPF — zijn 'graden' vastgesteld in de Britse theehandel. Een graad hier is geen kwaliteitsrangschikking zoals hoog, middel en laag; het is een code voor de grootte van het gemaakte blad en hoeveel jonge knop (tip) erdoorheen is gemengd. Grote hele bladeren zitten bovenaan, fijn gebroken bladeren onderaan. 'Orange' heeft niets met de vrucht te maken — het veel vertelde verhaal traceert het naar het Nederlandse Huis van Oranje."
+    },
+    {
+     "h": "De heel-bladladder — OP tot SFTGFOP",
+     "p": "De basislijn is OP (Orange Pekoe), de standaard heel-bladgraad. Elke toegevoegde letter verhoogt het aandeel knoppen en de zorg bij het sorteren. FOP (Flowery Orange Pekoe) omvat jonge knoppen; de G in GFOP is Golden (gouden tips), de T in TGFOP is Tippy (rijk aan tips), de F in FTGFOP is Finest, en de S in SFTGFOP is Special. Een afsluitende 1 markeert gewoonlijk de betere partij binnen één tuin. Maar deze ladder is hoofdzakelijk het Indiase en Sri Lankaanse systeem — een langere reeks letters betekent niet automatisch een smakelijkere thee."
+    },
+    {
+     "h": "Gebroken-bladgraden — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) is heel blad klein gebroken. Nog kleiner komen BOPF (Broken Orange Pekoe Fannings), daarna Fannings, daarna Dust. Kleine bladeren trekken snel en sterk, dus ze vullen theezakjes, melktheeën en CTC zwarte theeën. Een lagere trede is geen slechtere kwaliteit — het is een andere taak: wanneer je 's ochtends een sterk kopje wilt, is gebroken blad precies goed."
+    },
+    {
+     "h": "Elk land schrijft het anders",
+     "p": "Deze lettergraden zijn gecentreerd op Indiaas Assam en Darjeeling en op Sri Lankaanse (Ceylon) zwarte thee. China en Taiwan zetten hun eigen merken (speciale graad, eerste graad) en cultivar- en herkomstnamen voorop; groene theeën worden meer besproken naar plukseizoen (vóór Qingming, vóór de regens) en cultivar dan naar graadletters. In Japan is de soort thee zelf — sencha, gyokuro — de classificatie. Lees lettergraden dus als de taal van zwarte thee, bovenal Zuid-Aziatische zwarte thee."
+    },
+    {
+     "h": "Hoe een graadmerk wijs te lezen",
+     "p": "Wanneer je een graad op een pakket tegenkomt, houd drie dingen in gedachten. Ten eerste beschrijft een graad de vorm van het blad, geen belofte van smaak. Ten tweede kunnen twee OP's zeer verschillend smaken afhankelijk van herkomst en plukseizoen (eerste pluk, tweede pluk). Ten derde, pas de grootte aan aan hoe je zet: heel-bladgraden voor langzaam los-blad zetten, gebroken en fannings-graden voor een snel, sterk kopje."
+    },
+    {
+     "h": "Graden en prijs",
+     "p": "Graadletters registreren bladgrootte en knopaandeel, dus dezelfde graad kan sterk in prijs variëren per herkomst en oogsttijd. Graden met veel knoppen kosten doorgaans meer omdat het materiaal schaars is, maar gebroken-bladgraden kunnen passen bij drinkers die een sterker kopje willen. Lees herkomst, oogstseizoen en verwerking naast de graad."
+    }
    ]
   },
   "cat": "basics",
@@ -11542,7 +12125,8 @@ window.TEAFaiCulture = [
    "zh-CN": "红茶包装上的OP、FOP、BOPF不是品质排名，而是叶片大小与芽头比例的标记。这里整理读懂等级字母的方法。",
    "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。",
    "pt": "Os OP, FOP e BOPF nos pacotes de chá preto não são rankings de qualidade — eles registram o tamanho da folha e a proporção de brotos. Veja como ler as letras.",
-   "da": "OP, FOP og BOPF på pakker med sort te er ikke kvalitetsrangeringer — de registrerer bladstørrelse og andelen af knopper. Her er, hvordan man læser bogstaverne."
+   "da": "OP, FOP og BOPF på pakker med sort te er ikke kvalitetsrangeringer — de registrerer bladstørrelse og andelen af knopper. Her er, hvordan man læser bogstaverne.",
+   "nl": "De OP, FOP en BOPF op zwarte-theepakketten zijn geen kwaliteitsrangschikkingen — ze registreren bladgrootte en het aandeel knoppen. Hier is hoe de letters te lezen."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -11564,7 +12148,8 @@ window.TEAFaiCulture = [
    "zh-CN": "读懂茶叶等级——橙白毫与BOPF是什么？",
    "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？",
    "pt": "Lendo as classificações de chá — O que são Orange Pekoe e BOPF?",
-   "da": "At læse tegrader — hvad er Orange Pekoe og BOPF?"
+   "da": "At læse tegrader — hvad er Orange Pekoe og BOPF?",
+   "nl": "Theegraden lezen — Wat zijn Orange Pekoe en BOPF?"
   }
  },
  {
