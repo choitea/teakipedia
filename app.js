@@ -8983,21 +8983,41 @@
     var reviewBtn = $("#commReviewBtn");
     if (reviewBtn && form) {
       reviewBtn.addEventListener("click", function () {
+        /* 내용·닉네임 칸에 남아 있던 포커스와 키보드가 화면을 맨 아래로
+           끌고 가지 않도록 먼저 풀어 줍니다. */
+        ["#postBody", "#postNick"].forEach(function (sel) {
+          var el = $(sel);
+          if (el && document.activeElement === el) el.blur();
+        });
+        if (document.activeElement && document.activeElement.blur) {
+          document.activeElement.blur();
+        }
         commState.type = "review";
         form.hidden = false;
         renderPostForm();
         var flavor = $("#postFlavorField");
-        if (flavor && !flavor.hidden) {
-          flavor.scrollIntoView({ behavior: "smooth", block: "start" });
-          var firstScore = flavor.querySelector(".radar-score-btn");
+        var target = flavor && !flavor.hidden ? flavor : form;
+        var moved = false;
+        var goFlavor = function () {
+          if (moved && document.activeElement && document.activeElement !== document.body &&
+              !target.contains(document.activeElement)) return;
+          moved = true;
+          var bodyEl = $("#postBody");
+          if (bodyEl && document.activeElement === bodyEl) bodyEl.blur();
+          target.scrollIntoView({ behavior: "auto", block: "start" });
+          var firstScore = target.querySelector(".radar-score-btn");
           if (firstScore) {
             try {
               firstScore.focus({ preventScroll: true });
             } catch (e) {}
           }
-        } else {
-          form.scrollIntoView({ behavior: "smooth", block: "start" });
-        }
+        };
+        /* 폼이 펼쳐지고 평가표가 그려진 뒤 위치를 잡아야 맨 아래로 밀리지 않습니다.
+           키보드가 닫히며 화면 높이가 바뀌는 경우까지 한 번 더 맞춥니다. */
+        requestAnimationFrame(function () {
+          requestAnimationFrame(goFlavor);
+        });
+        setTimeout(goFlavor, 350);
       });
     }
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
