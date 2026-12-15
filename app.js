@@ -8978,16 +8978,26 @@
         clearPostPhoto();
       });
     }
-    /* 시음 리뷰 쓰기 → 글 종류를 시음 리뷰로 맞춰 글쓰기 폼을 엽니다 */
+    /* 시음 리뷰 쓰기 → 글 종류를 시음 리뷰로 맞춰 열고, 바로 향미 평가로 이동합니다
+       (맨 아래 내용 칸에 포커스를 주면 화면이 페이지 맨 밑으로 가 버리므로 주지 않습니다) */
     var reviewBtn = $("#commReviewBtn");
     if (reviewBtn && form) {
       reviewBtn.addEventListener("click", function () {
         commState.type = "review";
         form.hidden = false;
         renderPostForm();
-        form.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        var body = $("#postBody");
-        if (body) body.focus();
+        var flavor = $("#postFlavorField");
+        if (flavor && !flavor.hidden) {
+          flavor.scrollIntoView({ behavior: "smooth", block: "start" });
+          var firstScore = flavor.querySelector(".radar-score-btn");
+          if (firstScore) {
+            try {
+              firstScore.focus({ preventScroll: true });
+            } catch (e) {}
+          }
+        } else {
+          form.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
       });
     }
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */

@@ -8401,6 +8401,8 @@ h3 {
 
 
 /* 향미 평가표 — 6각형 레이더 2개(향/맛), 중심 0 · 꼭짓점 5 */
+/* 시음 리뷰 쓰기를 누르면 이 영역으로 바로 이동하므로 고정 헤더 아래 여백을 둡니다 */
+#postFlavorField { scroll-margin-top: calc(66px + var(--safe-top)); }
 .flavor-radars { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .flavor-radar { margin: 0; padding: 8px 4px 2px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper-2); text-align: center; }
 .flavor-radar figcaption { font-family: var(--serif); font-size: 14px; font-weight: 700; color: var(--ink); }
