@@ -8426,4 +8426,7 @@ h3 {
 .radar-score-btn.is-on { background: #5da33a; border-color: #5da33a; color: #fff; }
 .radar-score-btn:focus-visible { outline: 2px solid #5da33a; outline-offset: 2px; }
 .flavor-radars.is-readonly { max-width: 430px; margin-top: 8px; }
+/* 내 기록 통계 안에서는 카드 너비를 꽉 채워 향·맛을 나란히 보여 줍니다 */
+.records-stats .flavor-radars.is-readonly { max-width: none; margin-top: 0; }
+.records-stats .stat-none { margin-top: 8px; }
 @media (max-width: 380px) { .radar-label { font-size: 10px; } }

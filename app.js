@@ -4585,8 +4585,9 @@
       else if (i === 3) { lp = [cx, vertex[1] + 13]; anchor = "middle"; }
       else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
       else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
+      var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
       html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) + '" text-anchor="' + anchor + '" dominant-baseline="middle">' +
-        esc(radarLabel(a)) + ' <tspan class="radar-score">' + v + '</tspan></text>';
+        esc(radarLabel(a)) + ' <tspan class="radar-score">' + vLabel + '</tspan></text>';
       html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
     });
     return html + "</svg>";
@@ -4605,8 +4606,14 @@
         '</span><span class="radar-score-btns">' + btns + '</span></div>';
     }).join("") + '</div>';
   }
-  function flavorRadarHtml(scores, editable, flavors) {
+  function flavorRadarHtml(scores, editable, flavors, rawScores) {
     var n = normRadar(scores, flavors);
+    if (rawScores && scores) {
+      /* 통계 평균처럼 소수 점수를 그대로 그릴 때 씁니다. */
+      RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
+        n[a.id] = Math.max(0, Math.min(5, Number(scores[a.id]) || 0));
+      }); });
+    }
     return '<div class="flavor-radars' + (editable ? " is-editable" : " is-readonly") + '" data-radar-wrap data-radar-scores="' +
       esc(JSON.stringify(n)) + '">' + RADAR_GROUPS.map(function (g) {
         return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) +
@@ -4817,15 +4824,6 @@
       var gObj = orderedGroups().filter(function (g) { return g.id === topGroup.key; })[0];
       groupName = gObj ? gObj.name : topGroup.key;
     }
-    var flavorCounts = {};
-    var flavorTotal = 0;
-    notes.forEach(function (n) {
-      normFlavors(n.flavors).forEach(function (f) {
-        flavorCounts[f] = (flavorCounts[f] || 0) + 1;
-        flavorTotal++;
-      });
-    });
-    var flavorMax = Math.max.apply(null, FLAVOR_TAGS.map(function (f) { return flavorCounts[f] || 0; }).concat([1]));
     function row(label, value) {
       return '<div class="stat-row"><span>' + esc(label) + "</span><b>" + esc(value) + "</b></div>";
     }
@@ -4836,17 +4834,26 @@
       html += row(t("stats.topTea"), topTea ? teaName(topTea.key) + " · " + t("stats.times", { n: topTea.n }) : t("stats.none"));
       html += row(t("stats.topGroup"), topGroup ? groupName + " · " + t("stats.times", { n: topGroup.n }) : t("stats.none"));
     }
-    /* 향미 태그 8개는 고른 기록이 없어도 항상 보여 줍니다.
-       안 그러면 태그 자체가 없는 것처럼 보입니다. */
-    html += '<div class="stat-flavor"><span class="stat-flavor-title">' + esc(t("stats.flavorDist")) + "</span>";
-    FLAVOR_TAGS.forEach(function (f) {
-      var c = flavorCounts[f] || 0;
-      html += '<div class="flavor-bar"><span>' + esc(t("flavor." + f)) + '</span>' +
-        '<div class="flavor-track"><div class="flavor-fill" style="width:' +
-        Math.round((c / flavorMax) * 100) + '%"></div></div><b>' + c + "</b></div>";
+    /* 향미 평가표(향 먼저, 그 다음 맛)를 그대로 가져와, 평가한 기록들의
+       평균으로 보여 줍니다. 옛 향미 태그 항목은 더 이상 쓰지 않습니다. */
+    var radarSum = {}, radarCount = 0;
+    notes.forEach(function (n) {
+      var scores = normRadar(n.radar, n.flavors);
+      var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
+      if (!has) return;
+      radarCount++;
+      Object.keys(scores).forEach(function (k) { radarSum[k] = (radarSum[k] || 0) + scores[k]; });
     });
-    if (!flavorTotal) {
-      html += '<p class="stat-none">' + esc(t("stats.flavorHint")) + "</p>";
+    var radarAvg = {};
+    RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
+      radarAvg[a.id] = radarCount ? (radarSum[a.id] || 0) / radarCount : 0;
+    }); });
+    html += '<div class="stat-flavor"><span class="stat-flavor-title">' +
+      esc(lang === "ko" ? "향미 평가" : "Flavor profile") + "</span>" +
+      flavorRadarHtml(radarAvg, false, null, true);
+    if (!radarCount) {
+      html += '<p class="stat-none">' +
+        esc(lang === "ko" ? "기록할 때 향미 평가를 남겨 보세요. 평균이 여기에 모입니다." : "Leave a flavor profile when you record. Your averages collect here.") + "</p>";
     }
     html += "</div></div>";
     return html;
