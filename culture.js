@@ -132,6 +132,28 @@ window.TEAFaiCulture = [
      "p": "Kini, darye sehari-hari yang disederhanakan dipraktikkan secara luas. Dengan satu teko dan beberapa cangkir di rumah atau di kedai teh, orang-orang berbagi teh sebagai waktu untuk ketenangan dan percakapan. Jika Anda baru memulai, cukup memperhatikan suhu air dan waktu seduh saja sudah cukup untuk menyajikan secangkir teh yang baik."
     }
    ],
+   "it": [
+    {
+     "h": "Charye, un rito di offerta del tè",
+     "p": "Il rito ancestrale coreano chiamato charye (차례) viene ampiamente spiegato come nato dall'usanza di offrire il tè ai propri antenati. Nei templi, a corte e nelle case degli studiosi di Goryeo e Joseon, il tè veniva preparato con cura per accogliere gli ospiti e onorare gli antenati. Il tè non era mai solo una bevanda; era un modo di trasmettere il proprio cuore."
+    },
+    {
+     "h": "Il corso di base del darye",
+     "p": "Per prima cosa, fate bollire l'acqua e scaldate la teiera e le tazze con acqua calda. Mettete le foglie nella teiera riscaldata, versate acqua alla giusta temperatura e lasciate il tè in infusione. Quando versate, alternate piccole quantità tra le tazze, così che ogni tazza abbia la stessa intensità."
+    },
+    {
+     "h": "Lo spirito dell'ospitalità",
+     "p": "Il cuore del darye è l'atteggiamento, non la tecnica. L'ospite che accoglie prepara tutto prima che l'invitato si sieda e offre la tazza con entrambe le mani. Mentre l'invitato beve, chi accoglie parla poco e resta in quieta attenzione, così che l'invitato possa concentrarsi sull'aroma e sul sapore."
+    },
+    {
+     "h": "Il darye quotidiano oggi",
+     "p": "Oggi è ampiamente praticato un darye quotidiano semplificato. Con una teiera e poche tazze a casa o in una casa da tè, le persone condividono il tè come un tempo di calma e conversazione. Se siete agli inizi, prestare attenzione alla temperatura dell'acqua e al tempo di infusione basta per servire una buona tazza."
+    },
+    {
+     "h": "Il tè coreano per regione",
+     "p": "Boseong, Hadong e Jeju sono le zone del tè più note della Corea. Boseong rappresenta una larga parte del tè verde nazionale, Hadong è nota per i campi di tè selvatico lungo il fiume Seomjin e per il tè tostato a mano, e Jeju per il suolo di cenere vulcanica e il clima marittimo. Anche all'interno del tè verde, origine e lavorazione cambiano l'aroma, perciò nominare la regione quando si serve il tè arricchisce la conversazione."
+    }
+   ],
    "ja": [
     {
      "h": "茶礼——茶を捧げる儀式",
@@ -369,6 +391,7 @@ window.TEAFaiCulture = [
    "fr": "En Corée, le thé et l'étiquette ne font depuis longtemps qu'un : le mot qui désigne un rite ancestral, charye, signifie littéralement « rite du thé ». Cet article vous guide dans le déroulement du darye quotidien, de l'eau que l'on fait bouillir à la tasse offerte à deux mains.",
    "hi": "कोरिया में चाय और शिष्टाचार लंबे समय से एक ही चीज़ रहे हैं: पूर्वजों के अनुष्ठान के लिए प्रयुक्त शब्द 'चार्ये' (차례) का शाब्दिक अर्थ ही 'चाय अनुष्ठान' है। यह लेख पानी उबालने से लेकर दोनों हाथों से कप पेश करने तक, रोज़मर्रा के दार्ये की पूरी प्रक्रिया को समझाता है।",
    "ind": "Di Korea, teh dan etiket sejak lama menyatu: kata untuk upacara leluhur, charye, secara harfiah berarti 'ritual teh.' Artikel ini menelusuri alur darye sehari-hari, dari mendidihkan air hingga menyuguhkan cangkir dengan kedua tangan.",
+   "it": "In Corea, tè ed etichetta sono da sempre una cosa sola: la parola per il rito ancestrale, charye, significa letteralmente «rito del tè». Questo articolo segue il corso del darye quotidiano, dal bollire l'acqua all'offrire la tazza con entrambe le mani.",
    "ja": "祭祀を「茶礼（チャレ）」と呼ぶことからも分かるように、韓国では茶と礼儀は古くから一体でした。水を沸かし茶罐を温め、両手で茶を差し上げる生活茶礼の流れを紹介します。",
    "ko": "차례(茶禮)라는 말에서 알 수 있듯, 한국에서 차는 예절과 한 몸이었습니다. 물을 끓여 다관을 데우고, 정성껏 우려 두 손으로 건네는 생활 다례의 흐름을 소개합니다.",
    "ms": "Di Korea, teh dan adab telah lama menjadi satu: perkataan bagi upacara nenek moyang, charye, secara harfiah bermaksud 'upacara teh.' Artikel ini membawa anda melalui aliran darye harian, daripada mendidihkan air hinggalah mempersembahkan cawan dengan kedua-dua tangan.",
@@ -390,6 +413,7 @@ window.TEAFaiCulture = [
    "fr": "Le darye coréen — L'étiquette de l'offrande du thé",
    "hi": "कोरियाई दार्ये — चाय पेश करने का शिष्टाचार",
    "ind": "Darye Korea — Etiket Menyajikan Teh",
+   "it": "Il darye coreano — L'etichetta di offrire il tè",
    "ja": "韓国の茶礼（タレ）——茶を捧げる礼儀",
    "ko": "한국의 다례 — 차를 올리는 예절",
    "ms": "Darye Korea — Adab Mempersembahkan Teh",
@@ -506,6 +530,24 @@ window.TEAFaiCulture = [
     {
      "h": "Wadah kecil, teh pekat, banyak putaran",
      "p": "Penyeduhan gongfu menggunakan teko seukuran telapak tangan atau gaiwan yang diisi daun dengan murah hati, diseduh sebentar dan diulang lima kali atau lebih. Setiap seduhan sedikit bergeser dalam aroma dan rasa, dan mencicipi perubahan itu putaran demi putaran adalah kenikmatan gaya ini."
+    }
+   ],
+   "it": [
+    {
+     "h": "La patria del tè gongfu",
+     "p": "Il tè gongfu (工夫茶) si è sviluppato a Chaozhou, nel Guangdong, e nella regione del Minnan, nel Fujian meridionale. Documenti della dinastia Qing descrivono già il tè gongfu di Chaozhou, e questo stile ha influenzato fortemente la pratica del tè in tutta la Cina e a Taiwan."
+    },
+    {
+     "h": "«Gongfu» significa tempo e cura",
+     "p": "Qui, gongfu non significa arti marziali. Significa dedicare tempo e abilità a qualcosa. Il nome riflette la cura riversata in ogni passaggio: scegliere buone foglie, riscaldare l'acqua e preparare il tè in infusioni brevi e ripetute."
+    },
+    {
+     "h": "Recipienti piccoli, tè forte, molti giri",
+     "p": "La preparazione gongfu usa una teiera o un gaiwan grandi quanto un palmo, riempiti generosamente di foglie, lasciati in infusione brevemente e ripetuti cinque o più volte. Ogni infusione cambia leggermente in aroma e sapore, e assaporare quel cambiamento giro dopo giro è il piacere di questo stile."
+    },
+    {
+     "h": "Il tè gongfu in numeri",
+     "p": "La preparazione gongfu usa in genere una piccola teiera o un gaiwan di circa 100 ml, molte foglie e infusioni brevi di 10-30 secondi condivise in molti giri. Le foglie spesso riempiono da un terzo a metà del recipiente, e un buon oolong mantiene il suo aroma per cinque o sei infusioni o più. La prima infusione viene spesso scartata come risciacquo per risvegliare le foglie, anche se i tè delicati possono essere bevuti fin dal primo versamento."
     }
    ],
    "ja": [
@@ -697,6 +739,7 @@ window.TEAFaiCulture = [
    "fr": "Né à Chaozhou et dans le sud du Fujian, le thé gongfu prépare un thé corsé dans une minuscule théière ou un gaiwan et se partage en de nombreuses infusions courtes. Découvrez le rôle du pichet d'équité et de la tasse à parfum, et pourquoi « gongfu » signifie temps et soin.",
    "hi": "चाओझोउ और दक्षिणी फ़ुजियान में जन्मी गोंगफ़ू चाय छोटी-सी केतली या गायवान में तेज़ चाय बनाती है और उसे कई छोटी-छोटी बारों में साझा करती है। जानिए कि न्याय पात्र और खुशबू कप क्या काम करते हैं, और 'गोंगफ़ू' का अर्थ समय और देखभाल क्यों है।",
    "ind": "Lahir di Chaozhou dan Fujian selatan, teh gongfu menyeduh teh pekat dalam teko kecil atau gaiwan dan membaginya dalam banyak seduhan singkat. Pelajari fungsi teko keadilan dan cangkir aroma, serta mengapa 'gongfu' berarti waktu dan kepedulian.",
+   "it": "Nato a Chaozhou e nel Fujian meridionale, il tè gongfu prepara un tè forte in una teiera minuscola o in un gaiwan e lo condivide in molte infusioni brevi. Scoprite a cosa servono la brocca dell'equità e la tazza dell'aroma, e perché «gongfu» significa tempo e cura.",
    "ja": "潮州と閩南に始まる工夫茶は、小さな茶罐や蓋碗で濃く淹れ、何度にも分けて味わう方式です。公道杯と聞香杯の役割、「工夫」という名の意味を紹介します。",
    "ko": "조주와 민난에서 시작된 공부차는 작은 다관이나 개완으로 차를 진하게 우려 여러 번에 나눠 마시는 방식입니다. 공도배와 문향배의 역할, '공부'라는 이름의 뜻을 알아봅니다.",
    "ms": "Lahir di Chaozhou dan selatan Fujian, teh gongfu membancuh teh pekat dalam teko kecil atau gaiwan dan berkongsinya melalui banyak resapan pendek. Ketahui fungsi jag keadilan dan cawan aroma, dan mengapa 'gongfu' bermaksud masa dan ketelitian.",
@@ -718,6 +761,7 @@ window.TEAFaiCulture = [
    "fr": "Le thé gongfu chinois — Petites théières, nombreuses infusions",
    "hi": "चीनी गोंगफ़ू चाय — छोटी केतलियाँ, कई बार की चाय",
    "ind": "Teh Gongfu Tiongkok — Teko Kecil, Banyak Seduhan",
+   "it": "Il tè gongfu cinese — Piccole teiere, molte infusioni",
    "ja": "中国の工夫茶——小さく淹れて何度も分ける",
    "ko": "중국의 공부차 — 작게 우려 오래 나누는 차",
    "ms": "Teh Gongfu Cina — Teko Kecil, Banyak Resapan",
@@ -862,6 +906,28 @@ window.TEAFaiCulture = [
     {
      "h": "Tata krama dasar untuk tamu",
      "p": "Saat menerima mangkuk, tamu membungkuk ringan, lalu memutar mangkuk sedikit di telapak tangan agar tidak minum dari bagian depan yang berhias. Setelah selesai, tamu menyeka bibir mangkuk, mengagumi mangkuknya, dan berterima kasih kepada tuan rumah. Mengetahui alur sederhana ini sudah lebih dari cukup untuk pengalaman pertama."
+    }
+   ],
+   "it": [
+    {
+     "h": "Montare il matcha in una ciotola",
+     "p": "Nel sadō, il matcha in polvere viene messo in una ciotola da tè (chawan), si aggiunge acqua calda e il tè viene montato con un frustino di bambù (chasen) finché diventa schiumoso. Chi accoglie prepara il tè davanti a ciascun ospite, e un dolce di stagione viene servito prima per equilibrare l'amarezza del matcha."
+    },
+    {
+     "h": "Sen no Rikyū e il wabi",
+     "p": "Sen no Rikyū, il maestro del tè del XVI secolo, è ritenuto colui che perfezionò lo stile wabi del tè — trovare la bellezza nella semplicità e nell'imperfezione. Invece di utensili sontuosi, valorizzava ciotole rustiche e piccole stanze da tè, e il sadō prese forma come una via di disciplina mentale."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "La frase preziosa ichi-go ichi-e (一期一會) significa che questo incontro avverrà una sola volta nella vita. Chi accoglie riversa piena cura in un'occasione che non si ripeterà mai, e l'ospite riceve quella cura con gratitudine, assaporando l'unica ciotola."
+    },
+    {
+     "h": "Buone maniere di base per gli ospiti",
+     "p": "Nel ricevere la ciotola, l'ospite si inchina leggermente, poi ruota un poco la ciotola sul palmo per non bere dal suo lato frontale decorato. Dopo aver finito, l'ospite pulisce il bordo, ammira la ciotola e ringrazia chi lo ha accolto. Conoscere questo semplice corso basta e avanza per una prima esperienza."
+    },
+    {
+     "h": "Quanto matcha in una ciotola",
+     "p": "Una ciotola di matcha nel sadō monta di solito 1,5-2 g di polvere in 60-80 ml di acqua a 70-80°C. Il koicha denso usa meno acqua e diventa quasi simile a una pappa, mentre l'usucha leggero viene montato fino a una schiuma delicata. Il chasen è di bambù spaccato; sciacquatelo e asciugatelo su un supporto dopo l'uso, così conserva la sua forma."
     }
    ],
    "ja": [
@@ -1100,6 +1166,7 @@ window.TEAFaiCulture = [
    "fr": "Dans le sadō japonais, le matcha est fouetté dans un bol à thé et servi à chaque invité. Cet article présente l'esthétique wabi de Sen no Rikyū, l'esprit de l'ichi-go ichi-e et les bonnes manières de base pour les invités débutants.",
    "hi": "जापानी सादो में माचा को चाय के कटोरे में फेंटकर हर मेहमान को परोसा जाता है। यह लेख सेन नो रिक्यू के वाबी सौंदर्यबोध, इचि-गो इचि-ए की भावना और शुरुआती लोगों के लिए मेहमान के मूल शिष्टाचार से परिचित कराता है।",
    "ind": "Dalam sadō Jepang, matcha dikocok dalam mangkuk teh dan disajikan kepada setiap tamu. Artikel ini memperkenalkan estetika wabi Sen no Rikyū, semangat ichi-go ichi-e, dan tata krama dasar tamu untuk pemula.",
+   "it": "Nel sadō giapponese, il matcha viene montato in una ciotola da tè e servito a ciascun ospite. Questo articolo introduce l'estetica wabi di Sen no Rikyū, lo spirito dell'ichi-go ichi-e e le buone maniere di base per gli ospiti alle prime armi.",
    "ja": "茶碗で抹茶を点てて客をもてなす日本の茶道は、千利休が大成した侘びの美学で知られます。一期一会の心と、客の基本作法を入門レベルで紹介します。",
    "ko": "다완에 말차를 개어 마시는 일본 다도는 센노 리큐가 완성한 와비의 미학으로 알려져 있습니다. 일기일회의 마음과 손님의 기본 예절을 입문 수준에서 소개합니다.",
    "ms": "Dalam sadō Jepun, matcha dikacau dalam mangkuk teh dan dihidangkan kepada setiap tetamu. Artikel ini memperkenalkan estetik wabi Sen no Rikyū, semangat ichi-go ichi-e, dan adab asas tetamu untuk pemula.",
@@ -1121,6 +1188,7 @@ window.TEAFaiCulture = [
    "fr": "Le sadō japonais — Une tasse, une rencontre",
    "hi": "जापानी सादो — एक कप, एक मुलाकात",
    "ind": "Sadō Jepang — Satu Cangkir, Satu Pertemuan",
+   "it": "Il sadō giapponese — Una ciotola, un incontro",
    "ja": "日本の茶道——一期一会の一碗",
    "ko": "일본의 다도 — 한 잔에 담는 일기일회",
    "ms": "Sadō Jepun — Satu Cawan, Satu Pertemuan",
@@ -1265,6 +1333,28 @@ window.TEAFaiCulture = [
     {
      "h": "Teko zisha kecil, tegukan pekat",
      "p": "Baik laoren cha maupun seni teh menggunakan teko tanah liat zisha kecil yang diisi daun dengan murah hati, diseduh dalam seduhan singkat berulang. Cangkirnya kecil tetapi setiap tegukan pekat, dan berbagi bagaimana rasa berubah di setiap seduhan adalah kegembiraan oolong Taiwan."
+    }
+   ],
+   "it": [
+    {
+     "h": "Laoren cha, il tè condiviso lentamente",
+     "p": "Il laoren cha (老人茶, «tè degli anziani») era l'usanza quotidiana delle persone più anziane che si riunivano sotto gli alberi o sotto le gronde per preparare un oolong forte in una piccola teiera e condividerlo lentamente. La parola «anziani» porta con sé un atteggiamento: il tè non va mai affrettato."
+    },
+    {
+     "h": "Verso la casa dell'arte del tè",
+     "p": "Con la crescita dell'economia di Taiwan negli anni Settanta e Ottanta, le case da tè dedicate al tè — chayiguan — si moltiplicarono, e il modo del laoren cha fu raffinato in una formale «arte del tè». Oggi queste case da tè sono il luogo in cui i visitatori sperimentano più spesso l'oolong taiwanese."
+    },
+    {
+     "h": "Prima l'aroma, con la tazza del profumo",
+     "p": "L'arte del tè taiwanese è nota per assaporare l'aroma prima del gusto. Il tè preparato viene versato prima in un'alta tazza del profumo (wenxiangbei), poi trasferito nella tazza da bere; l'ospite solleva allora la tazza del profumo svuotata e respira la fragranza rimasta — un espediente per godere appieno del ricco aroma dell'oolong."
+    },
+    {
+     "h": "Piccola teiera di zisha, sorsi concentrati",
+     "p": "Sia il laoren cha sia l'arte del tè usano una piccola teiera di argilla zisha riempita generosamente di foglie, preparata in infusioni brevi e ripetute. Le tazze sono minuscole ma ogni sorso è concentrato, e condividere come il sapore cambia attraverso le infusioni è la gioia dell'oolong taiwanese."
+    },
+    {
+     "h": "Che cosa conta come tè di alta montagna",
+     "p": "L'oolong taiwanese di alta montagna significa di solito tè coltivato sopra circa 1.000 m, in zone come Alishan, Lishan e Dayuling. Giardini più alti e più freschi, con grandi escursioni tra giorno e notte, rallentano la crescita e tendono a favorire profondità sapida e aroma floreale. L'altitudine da sola non decide la qualità, però; cultivar, lavorazione e tostatura contano altrettanto."
     }
    ],
    "ja": [
@@ -1504,6 +1594,7 @@ window.TEAFaiCulture = [
    "fr": "À Taïwan, les anciens se réunissaient autrefois pour partager un oolong corsé préparé dans de minuscules théières en argile — une coutume appelée laoren cha, devenue les maisons d'art du thé d'aujourd'hui. Découvrez le rituel qui met l'arôme à l'honneur grâce à la tasse à parfum.",
    "hi": "ताइवान में बुज़ुर्ग कभी छोटी मिट्टी की केतलियों से तेज़ ऊलोंग साझा करने के लिए इकट्ठा होते थे — यह प्रथा 'लाओरेन चा' कहलाती थी और वही आज के चाय-कला घरों में विकसित हुई। खुशबू कप का उपयोग करके खुशबू को पहले रखने वाले इस अनुष्ठान को जानिए।",
    "ind": "Di Taiwan, para tetua dulu berkumpul untuk berbagi oolong pekat dari teko tanah liat kecil — kebiasaan yang disebut laoren cha yang tumbuh menjadi rumah seni teh masa kini. Temukan ritual mengutamakan aroma dengan cangkir penghirup aroma.",
+   "it": "A Taiwan, gli anziani un tempo si riunivano per condividere un oolong forte da minuscole teiere di argilla — un'usanza chiamata laoren cha che è cresciuta fino alle odierne case dell'arte del tè. Scoprite il rito dell'aroma per primo, con la tazza del profumo.",
    "ja": "台湾では、小さな紫砂壺で烏龍茶を濃く淹れて分かち合う「老人茶」の文化が、茶芸館の文化へと受け継がれました。聞香杯でまず香りを楽しむ独特の順序を紹介します。",
    "ko": "대만에서는 우롱차를 작은 자사호로 진하게 우려 나눠 마시는 노인차 문화가 다예관 문화로 이어졌습니다. 문향배로 향을 먼저 맡는 독특한 순서를 소개합니다.",
    "ms": "Di Taiwan, golongan tua dahulu berkumpul untuk berkongsi oolong pekat daripada teko tanah liat yang kecil — adat yang dipanggil laoren cha yang berkembang menjadi rumah seni teh hari ini. Temui ritual mengutamakan aroma menggunakan cawan haruman.",
@@ -1525,6 +1616,7 @@ window.TEAFaiCulture = [
    "fr": "L'art du thé taïwanais — Du laoren cha à la maison de thé",
    "hi": "ताइवानी चाय कला — लाओरेन चा से चायघर तक",
    "ind": "Seni Teh Taiwan — Dari Laoren Cha hingga Kedai Teh",
+   "it": "L'arte del tè taiwanese — Dal laoren cha alla casa da tè",
    "ja": "台湾の茶芸——老人茶から茶芸館へ",
    "ko": "대만의 다예 — 노인차에서 다예관까지",
    "ms": "Seni Teh Taiwan — Daripada Laoren Cha ke Kedai Teh",
@@ -1669,6 +1761,28 @@ window.TEAFaiCulture = [
     {
      "h": "Jeda teh sehari-hari",
      "p": "Terpisah dari teh sore formal, jeda teh singkat terjalin dalam kehidupan sehari-hari Inggris. Menghentikan pekerjaan untuk semug teh celup dengan susu adalah tanda kecil bahwa sudah waktunya beristirahat. Menawarkan secangkir teh terlebih dahulu kepada pengunjung juga merupakan isyarat dasar keramahtamahan Inggris."
+    }
+   ],
+   "it": [
+    {
+     "h": "Come iniziò l'afternoon tea",
+     "p": "Nella Gran Bretagna di metà XIX secolo, l'usanza di prendere il tè con cibi leggeri tra il pranzo e una cena tarda si diffuse nella società aristocratica, e si dice che questa sia l'origine dell'afternoon tea. Il tè nero viene preparato forte in una teiera, versato nelle tazze e completato con latte e zucchero a piacere. Questa bevanda robusta e lattiginosa divenne il modo caratteristico britannico di bere il tè."
+    },
+    {
+     "h": "I tre piani, in ordine",
+     "p": "Negli hotel e nelle sale da tè, l'afternoon tea arriva di solito su un'alzata a tre piani. L'ordine consueto è iniziare con sandwich salati, come quelli al cetriolo, sul piano inferiore, passare agli scone con clotted cream e marmellata nel mezzo, e finire con dolci e piccola pasticceria in alto. Se su uno scone vada prima la crema o la marmellata è di per sé una amichevole rivalità regionale."
+    },
+    {
+     "h": "Prima il latte, o prima il tè?",
+     "p": "La Gran Bretagna ha un lungo e bonario dibattito sul fatto che il latte debba andare nella tazza prima del tè o dopo. Si dice che mettere prima il latte proteggesse le delicate tazze di porcellana dallo shock del tè caldo. Nessuno dei due modi è sbagliato; ogni casa ha semplicemente la propria abitudine."
+    },
+    {
+     "h": "La pausa tè quotidiana",
+     "p": "Distinta dal formale afternoon tea, la breve pausa tè è intessuta nella vita quotidiana britannica. Interrompere il lavoro per una tazza grande di tè in bustina con latte è un piccolo segnale che è tempo di riposare. Offrire prima a un visitatore una tazza di tè è anche un gesto di base dell'ospitalità britannica."
+    },
+    {
+     "h": "Il tè britannico in numeri",
+     "p": "Una cifra ampiamente citata pone il consumo britannico di tè a circa 100 milioni di tazze al giorno. Si dice che l'afternoon tea sia iniziato intorno al 1840 con la duchessa di Bedford, che desiderava qualcosa per arrivare fino alla cena. Il tè nero viene in genere preparato forte con acqua bollente per 3-5 minuti, e il latte ne ammorbidisce l'astringenza."
     }
    ],
    "ja": [
@@ -1908,6 +2022,7 @@ window.TEAFaiCulture = [
    "fr": "Un thé noir corsé infusé en théière, servi avec du lait et du sucre, et le rituel des trois étages de sandwichs, scones et gâteaux — sans oublier la pause thé du quotidien.",
    "hi": "केतली में बनाई गई तेज़ काली चाय, दूध और चीनी के साथ परोसी गई, और सैंडविच, स्कोन और केक का तीन मंज़िला अनुष्ठान — साथ ही रोज़मर्रा का चाय विराम।",
    "ind": "Teh hitam pekat yang diseduh dalam teko, disajikan dengan susu dan gula, serta ritual tiga tingkat berisi roti lapis, skon, dan kue — ditambah jeda teh sehari-hari.",
+   "it": "Tè nero forte preparato in teiera, servito con latte e zucchero, e il rito a tre piani di sandwich, scone e dolci — più la pausa tè di ogni giorno.",
    "ja": "ティーポットで濃く淹れた紅茶にミルクと砂糖を添え、サンドイッチ、スコーン、ケーキの順に楽しむ英国の午後の風景と、日常のティーブレイクを紹介します。",
    "ko": "티팟에 진하게 우린 홍차에 우유와 설탕을 곁들이고, 샌드위치·스콘·케이크를 차례로 즐기는 영국의 오후 풍경과 일상 속 티 브레이크를 소개합니다.",
    "ms": "Teh hitam pekat yang dibancuh dalam teko, dihidangkan dengan susu dan gula, serta ritual tiga tingkat sandwic, skon dan kek — serta waktu rehat teh harian.",
@@ -1929,6 +2044,7 @@ window.TEAFaiCulture = [
    "fr": "L'afternoon tea britannique",
    "hi": "ब्रिटिश अपराह्न चाय",
    "ind": "Teh Sore ala Inggris",
+   "it": "L'afternoon tea britannico",
    "ja": "イギリスのアフタヌーンティー",
    "ko": "영국의 애프터눈 티",
    "ms": "Teh Petang British",
@@ -2073,6 +2189,28 @@ window.TEAFaiCulture = [
     {
      "h": "Simbol keramahtamahan",
      "p": "Baik Anda membeli sesuatu di toko, mengunjungi kantor, atau tiba di rumah seseorang untuk pertama kali, segelas teh muncul lebih dulu. Menawarkan teh adalah sambutan paling mendasar dan tanda bagi percakapan untuk dimulai — segelas kecil panas yang menghubungkan orang-orang."
+    }
+   ],
+   "it": [
+    {
+     "h": "Il çaydanlık: una teiera a due piani",
+     "p": "Il tè turco si prepara in un çaydanlık, una coppia di bollitori sovrapposti. L'acqua bolle nel recipiente inferiore; una parte di essa bagna le foglie nel recipiente superiore più piccolo, che poi si infonde lentamente nel vapore fino a diventare un concentrato forte. Il concentrato viene versato in un bicchiere e allungato con acqua calda del recipiente inferiore, così ogni bevitore può regolare l'intensità a proprio gusto."
+    },
+    {
+     "h": "Bicchieri a tulipano senza manico",
+     "p": "Il tè viene servito in piccoli bicchieri senza manico. La loro forma stretta, simile a un tulipano, mette in risalto il colore rosso intenso del tè, e il vetro sottile è nitido sulle labbra. Lo zucchero arriva di solito in zollette a parte, piuttosto che già mescolato, con un piattino e un cucchiaino."
+    },
+    {
+     "h": "La nazione più assetata di tè al mondo",
+     "p": "La Türkiye è annoverata tra i Paesi con il più alto consumo di tè pro capite al mondo. La regione di Rize, sulla costa del Mar Nero, è la sua zona di coltivazione più nota e fornisce gran parte del tè bevuto in casa. In molte famiglie il bollitore resta sul fornello dalla colazione fino a tarda notte."
+    },
+    {
+     "h": "Un simbolo di ospitalità",
+     "p": "Che si stia facendo un acquisto in un negozio, visitando un ufficio o arrivando per la prima volta a casa di qualcuno, un bicchiere di tè compare per primo. Offrire il tè è la più elementare forma di benvenuto e il segnale che la conversazione può iniziare: un piccolo bicchiere caldo che mette in relazione le persone."
+    },
+    {
+     "h": "Il tè turco in numeri",
+     "p": "La Türkiye è spesso al primo posto nel consumo di tè pro capite, con cifre superiori a 3 kg a persona all'anno. La produzione è incentrata su Rize, sulla costa del Mar Nero. Poiché il tè forte viene diluito con acqua calda a piacere, il bicchiere di ogni ospite può essere regolato secondo l'intensità preferita."
     }
    ],
    "ja": [
@@ -2311,6 +2449,7 @@ window.TEAFaiCulture = [
    "fr": "Un thé infusé corsé dans un çaydanlık superposé, ajusté à l'eau chaude et servi avec des morceaux de sucre dans des verres tulipe sans anse — l'hospitalité dans le pays où la consommation de thé par habitant est la plus élevée au monde.",
    "hi": "दो मंज़िला चायदानलिक में तेज़ बनाई गई चाय, गर्म पानी से अपने स्वाद अनुसार ढाली गई, और बिना हैंडल वाले ट्यूलिप गिलासों में चीनी के टुकड़ों के साथ परोसी गई — उस देश में मेहमाननवाज़ी, जहाँ प्रति व्यक्ति चाय की खपत दुनिया में सबसे अधिक है।",
    "ind": "Teh yang diseduh pekat dalam çaydanlık bertumpuk, disesuaikan dengan air panas, dan disajikan dengan gula batu dalam gelas tulip tanpa pegangan — keramahtamahan di negara dengan konsumsi teh per orang tertinggi di dunia.",
+   "it": "Tè preparato forte in un çaydanlık a due piani, regolato con acqua calda e servito con zollette di zucchero in bicchieri a tulipano senza manico: l'ospitalità di un Paese con il più alto consumo di tè pro capite al mondo.",
    "ja": "二段式のポット「チャイダンルック」で濃く煮出し、お湯で濃さを調節し、持ち手のないチューリップ型グラスに角砂糖を添えて飲むトルコのお茶。一人当たりの消費量が世界最高水準の国で、お茶はおもてなしそのものです。",
    "ko": "이중 주전자 차이단륵으로 진하게 끓여 물로 농도를 맞추고, 손잡이 없는 튤립 잔에 각설탕을 곁들여 마시는 튀르키예의 차. 세계 최고 수준의 차 소비는 환대의 문화입니다.",
    "ms": "Teh dibancuh pekat dalam çaydanlık bertingkat, dilaraskan dengan air panas, dan dihidangkan dengan kiub gula dalam gelas tulip tanpa tangkai — layanan mesra di negara dengan penggunaan teh per kapita tertinggi di dunia.",
@@ -2332,6 +2471,7 @@ window.TEAFaiCulture = [
    "fr": "Le çay turc",
    "hi": "तुर्की चाय",
    "ind": "Çay Turki",
+   "it": "Il çay turco",
    "ja": "トルコのチャイ",
    "ko": "튀르키예의 차이",
    "ms": "Çay Turki",
@@ -2476,6 +2616,28 @@ window.TEAFaiCulture = [
     {
      "h": "Keramahtamahan sepanjang hari",
      "p": "Atay muncul tidak hanya untuk tamu tetapi juga saat makan keluarga, saat tawar-menawar di toko, dan dalam percakapan panjang dengan teman. Teh biasanya disiapkan dan dituangkan oleh kepala rumah tangga atau tuan rumah, karena membuatnya sendiri adalah tanda penghormatan. Di Maroko, seteko teh adalah undangan untuk masuk dan beristirahat."
+    }
+   ],
+   "it": [
+    {
+     "h": "Tè verde con menta e zucchero",
+     "p": "L'atay marocchino si prepara di solito con tè verde cinese gunpowder come base, infuso nella teiera con foglie di menta fresca e una generosa quantità di zucchero. Il sapore unisce la fragranza fresca della menta e una forte dolcezza, e si beve con i pasti o dopo, come rinfresco. Viene servito in piccoli bicchieri decorati."
+    },
+    {
+     "h": "Il versamento dall'alto e la schiuma",
+     "p": "L'atay si versa tenendo la teiera alta sopra il bicchiere, in un filo sottile. In questo modo l'aria si incorpora al tè e una schiuma fine si posa in superficie; una buona schiuma è il segno di una teiera ben preparata. Il versamento dall'alto è di per sé una piccola esibizione per l'ospite, un'espressione di cura."
+    },
+    {
+     "h": "Tre bicchieri per l'ospite",
+     "p": "Il Marocco è noto per l'usanza di offrire a un ospite fino a tre bicchieri di tè. Il tempo trascorso a bere il tè è tempo trascorso a essere accolti, quindi finire un bicchiere e andarsene subito può far perdere il senso del rito. Un detto attribuisce significati ai tre bicchieri: dolcezza come la vita, forza come l'amore, amarezza come la morte."
+    },
+    {
+     "h": "Ospitalità per tutto il giorno",
+     "p": "L'atay compare non solo per gli ospiti, ma anche ai pasti in famiglia, durante le trattative nei negozi e nelle lunghe conversazioni con gli amici. Il tè viene di solito preparato e versato dal capo famiglia o dal padrone di casa, perché prepararlo personalmente è un segno di rispetto. In Marocco, una teiera di tè è un invito a entrare e riposare."
+    },
+    {
+     "h": "Che cosa entra nell'atay",
+     "p": "L'atay marocchino infonde tè verde cinese, spesso in stile gunpowder, con menta fresca e abbondante zucchero. È notevolmente dolce, e versarlo dall'alto solleva la schiuma, lo raffredda leggermente e diffonde l'aroma. I tre bicchieri offerti a un ospite portano i significati proverbiali di vita, amore e morte."
     }
    ],
    "ja": [
@@ -2714,6 +2876,7 @@ window.TEAFaiCulture = [
    "fr": "Un thé vert à la menthe fraîche et au sucre, versé de haut pour faire naître une mousse — le rituel d'accueil du Maroc, célèbre pour les trois verres offerts à l'invité.",
    "hi": "ताज़े पुदीने और चीनी के साथ हरी चाय, झाग उठाने के लिए ऊँचाई से डाली गई — मोरक्को का स्वागत अनुष्ठान, जो मेहमान को दिए जाने वाले तीन गिलासों के लिए प्रसिद्ध है।",
    "ind": "Teh hijau dengan mint segar dan gula, dituang dari ketinggian untuk membangkitkan busa — ritual penyambutan Maroko, terkenal dengan tiga gelas yang ditawarkan kepada tamu.",
+   "it": "Tè verde con menta fresca e zucchero, versato dall'alto per sollevare una schiuma: il rito marocchino dell'accoglienza, famoso per i tre bicchieri offerti a un ospite.",
    "ja": "緑茶に新鮮なミントと砂糖を入れ、高く掲げて注いで泡を立てるモロッコのおもてなしの儀式。客に三杯勧める風習で知られます。",
    "ko": "녹차에 신선한 민트와 설탕을 넣고, 높이 들어 따라 거품을 내는 모로코의 환대 의식. 손님에게 세 잔을 권하는 풍습으로 유명합니다.",
    "ms": "Teh hijau dengan pudina segar dan gula, dituang dari tempat tinggi untuk menaikkan buih — ritual sambutan Maghribi, terkenal dengan tiga gelas yang ditawarkan kepada tetamu.",
@@ -2735,6 +2898,7 @@ window.TEAFaiCulture = [
    "fr": "L'atay marocain",
    "hi": "मोरक्कन अताय",
    "ind": "Atay Maroko",
+   "it": "L'atay marocchino",
    "ja": "モロッコのアタイ",
    "ko": "모로코의 아타이",
    "ms": "Atay Maghribi",
@@ -2879,6 +3043,28 @@ window.TEAFaiCulture = [
     {
      "h": "Samovar di atas rel",
      "p": "Di negara seluas Rusia, kereta jarak jauh adalah bagian dari kehidupan, dan teh adalah pendampingnya. Di kereta, teh disajikan dalam gelas yang diletakkan dalam dudukan logam yang disebut podstakannik, agar minuman tidak tumpah saat gerbong bergoyang — citra yang menjadi ikonik. Bahkan hingga kini, segelas teh panas menghibur penumpang dalam perjalanan rel panjang Rusia."
+    }
+   ],
+   "it": [
+    {
+     "h": "Il samovar: un bollitore che bolle da sé",
+     "p": "Un samovar è un recipiente di metallo che fa bollire l'acqua e la mantiene calda; il suo stesso nome racchiude il senso russo di «autoebollizione». Tradizionalmente veniva alimentato a legna o carbone; oggi sono comuni le versioni elettriche. Con un samovar al centro del tavolo, famiglia e ospiti si riunivano intorno a esso e trascorrevano lunghe ore davanti al tè."
+    },
+    {
+     "h": "Zavarka: concentrato forte, diluito",
+     "p": "Il metodo russo inizia con la zavarka: foglie di tè infuse molto forti in una piccola teiera fino a ottenere un concentrato. Per servire, si versa un po' di zavarka in una tazza e la si allunga con acqua calda dal samovar, regolando l'intensità secondo il proprio gusto. Si prepara una sola volta, e molte persone possono gustare il tè per ore, ciascuna con l'intensità preferita."
+    },
+    {
+     "h": "Marmellata e zucchero tra i denti",
+     "p": "I russi tradizionalmente prendono un cucchiaio di marmellata (varenye) insieme al tè, oppure la mescolano dentro. Un'usanza più antica era tenere una zolletta di zucchero tra i denti e sorseggiare il tè attraverso di essa, lasciando che la dolcezza penetrasse a poco a poco. Amaro e dolce gustati insieme, in piccole dosi: una cultura del tè plasmata da un Paese freddo."
+    },
+    {
+     "h": "Il samovar sui binari",
+     "p": "In un Paese vasto come la Russia, i treni a lunga percorrenza facevano parte della vita, e il tè ne era il compagno. Sui treni, il tè veniva servito in bicchieri inseriti in supporti di metallo chiamati podstakannik, così la bevanda non si rovesciava mentre la carrozza oscillava: un'immagine diventata iconica. Ancora oggi, un bicchiere di tè caldo conforta i passeggeri nei lunghi viaggi ferroviari russi."
+    },
+    {
+     "h": "Dentro un samovar",
+     "p": "Un samovar tradizionale riscalda l'acqua con carbone in un camino centrale, con una teiera di concentrato forte di tè tenuta in caldo sopra. Per servire, un po' di concentrato va nel bicchiere e viene diluito con acqua calda dal samovar. Oggi i samovar elettrici sono comuni, e il bollitore per l'acqua calda di una carrozza ferroviaria ne è il discendente."
     }
    ],
    "ja": [
@@ -3117,6 +3303,7 @@ window.TEAFaiCulture = [
    "fr": "De l'eau maintenue bouillante dans un samovar, un concentré fort de zavarka dilué selon le goût — la façon russe de boire le thé, avec de la confiture à côté, des morceaux de sucre entre les dents, et le samovar comme compagnon des longs voyages en train.",
    "hi": "समोवार में उबलता रहता पानी, स्वाद के अनुसार पतला किया गया गाढ़ा ज़ावर्का काढ़ा — जैम के साथ, दाँतों के बीच चीनी का टुकड़ा रखकर, और लंबी रेल यात्राओं का साथी समोवार — यही है रूस की चाय शैली।",
    "ind": "Air yang terus mendidih dalam samovar, konsentrat zavarka pekat yang diencerkan sesuai selera — cara minum teh Rusia, dengan selai di samping, gula batu di antara gigi, dan samovar sebagai pendamping perjalanan kereta yang panjang.",
+   "it": "Acqua tenuta in ebollizione in un samovar, concentrato forte di zavarka diluito a piacere: il modo russo di bere il tè, con marmellata a parte, zollette di zucchero tra i denti e il samovar compagno dei lunghi viaggi in treno.",
    "ja": "サモワールで湯を沸かし、濃縮茶「ザワルカ」を割って飲むロシアの方式。ジャムを添えたり、角砂糖を口に含んで飲んだりした昔の風習と、長旅の列車の伴侶を紹介します。",
    "ko": "사모바르로 물을 끓이고 농축차 자바르카를 희석해 마시는 러시아의 방식. 잼을 곁들이고 각설탕을 물고 마시던 옛 풍습, 그리고 기차 여행의 동반자를 소개합니다.",
    "ms": "Air yang sentiasa mendidih dalam samovar, pati teh zavarka yang pekat dicairkan mengikut citarasa — cara minum teh Rusia, dengan jem di sisi, ketulan gula di celah gigi, dan samovar sebagai teman perjalanan kereta api yang jauh.",
@@ -3138,6 +3325,7 @@ window.TEAFaiCulture = [
    "fr": "Le samovar russe",
    "hi": "रूस का समोवार",
    "ind": "Samovar Rusia",
+   "it": "Il samovar della Russia",
    "ja": "ロシアのサモワール",
    "ko": "러시아의 사모바르",
    "ms": "Samovar Rusia",
@@ -3646,6 +3834,80 @@ window.TEAFaiCulture = [
     {
      "h": "Memilih peralatan teh pertama Anda",
      "p": "Mulailah dengan gaiwan porselen atau teko porselen kecil sekitar 100–150 ml dan dua cangkir. Bahan yang netral menampilkan setiap teh apa adanya, dan perawatannya mudah. Jika memisahkan daun dan air dengan tepat adalah yang terpenting, piao yi bei adalah pilihan pertama yang baik; jika kesederhanaan satu cangkir yang menang, pilihlah infuser keranjang. Nantinya, seiring dunia teh Anda meluas, menambahkan wadah khusus seperti teko zisha untuk satu keluarga teh adalah salah satu kenikmatan hobi yang tenang."
+    }
+   ],
+   "it": [
+    {
+     "h": "Perché ci sono tanti modi di preparare il tè?",
+     "p": "Le stesse foglie hanno un sapore diverso in recipienti diversi. Ogni strumento trattiene il calore in modo diverso, offre alle foglie una quantità diversa di spazio per aprirsi e filtra a modo proprio — così ogni cultura del tè ha sviluppato il recipiente adatto al proprio tè. Questa guida percorre gli strumenti di preparazione che le persone usano davvero oggi, in ordine di popolarità."
+    },
+    {
+     "h": "1. La tazza grande e l'infusore per il tè — la tazza più comune di tutte",
+     "p": "Probabilmente si prepara più tè in una tazza grande che in qualsiasi altro recipiente. Un infusore a cestello appeso all'interno di una tazza grande, riempito di foglie e sollevato quando l'infusione è pronta, è semplice da lavare e preciso per una singola tazza; la bustina di tè è un'estensione della stessa idea. Le foglie stipate in un piccolo infusore a sfera non possono aprirsi correttamente, quindi per il tè in foglie sciolte uno strumento migliore è un cestello capiente che riempia la tazza grande. Per la maggior parte delle persone che iniziano con il tè in foglie sciolte a casa o alla scrivania, questo è il primo accessorio per il tè che possiedono."
+    },
+    {
+     "h": "2. La teiera — una teiera per condividere",
+     "p": "La teiera occidentale è il cuore della cultura del tè nero: un corpo in porcellana o acciaio con un filtro incorporato, che prepara diverse tazze alla volta da condividere, a volte sotto un copriteiera per mantenerlo caldo. Le grandi teiere del tè pomeridiano inglese ne sono l'esempio classico. Le foglie nuotano liberamente nella teiera, così il sapore risulta uniforme, e dà il meglio quando servono molte tazze. Il compromesso è il volume — è un mondo diverso dalla preparazione gongfu, in cui una piccola teiera viene infusa di nuovo molte volte per una o due persone."
+    },
+    {
+     "h": "3. Il gaiwan — il recipiente fondamentale del tè cinese",
+     "p": "Un coperchio, una ciotola e un piattino: il gaiwan è lo strumento di preparazione più fondamentale nel tè cinese. Inclinate il coperchio e versate attraverso la fessura, e può preparare quasi tutto — oolong, tè verde, bianco o nero. Sollevare il coperchio per annusarne l'aroma fa parte del modo in cui un tè viene giudicato, e poiché il gaiwan mostra il sapore di un tè senza aggiungere nulla di proprio, è anche il recipiente standard per l'assaggio e la valutazione. È facile da lavare, ma all'inizio riempitelo solo per circa l'80 percento — un gaiwan colmo è caldo da tenere in mano."
+    },
+    {
+     "h": "Usare un gaiwan — riscaldare, versare e il calore",
+     "p": "I tre pezzi di un gaiwan portano un antico simbolismo: il coperchio è il cielo, il piattino è la terra e la ciotola tra loro è la persona — da qui il suo altro nome, la ciotola dei tre poteri (三才碗). Per preparare, prima riscaldate il gaiwan con acqua calda e gettatela, poi aggiungete le foglie; circa un terzo del volume della ciotola è una buona quantità di partenza. Versate l'acqua, coprite, lasciate in infusione brevemente e schiumate con il coperchio l'eventuale schiuma dalla superficie. Per versare, inclinate il coperchio per aprire una piccola fessura, tenete il bordo della ciotola tra pollice e medio con l'indice che preme il coperchio in posizione, e inclinate il polso — il liquore fuoriesce mentre le foglie restano dietro il coperchio. Se sembra troppo caldo da tenere, la causa abituale è il riempimento eccessivo: riempite solo fino a circa l'80 percento e, se è ancora caldo, sollevate l'intero gaiwan dal piattino. Anche un gaiwan il cui bordo si allarga leggermente verso l'esterno resta più fresco sulla punta delle dita, il che ne fa un buon pezzo per principianti. Facile da lavare e aperto da osservare mentre le foglie si dispiegano, il gaiwan è il primo recipiente più consigliato di tutti."
+    },
+    {
+     "h": "4. La piao yi bei — filtrare con la pressione di un pulsante",
+     "p": "La piao yi bei (飄逸杯) è un moderno strumento di preparazione proveniente da Taiwan. Foglie e acqua vanno nella camera superiore; quando l'infusione è pronta, la pressione di un pulsante fa defluire il liquore attraverso un filtro nella tazza o nel bricco sottostante, lasciando indietro le foglie. Poiché foglie e acqua si separano esattamente nel momento scelto, l'infusione eccessiva è quasi impossibile, e la routine con un solo pulsante si adatta sia a una scrivania sia a una cucina. A metà tra il rituale del tè gongfu e il compromesso di una bustina di tè, è particolarmente popolare tra i principianti del tè in foglie sciolte."
+    },
+    {
+     "h": "5. La pressa francese — uno strumento per il caffè che prepara il tè",
+     "p": "La pressa francese è stata progettata per il caffè, ma è ampiamente usata per il tè. Foglie e acqua calda riposano nel recipiente di vetro, poi lo stantuffo — un'asta con un filtro metallico fine — viene premuto per bloccare le foglie sul fondo. La sua grande capacità la rende pratica per tè freddo e tisane in quantità. Un'avvertenza: anche premute, le foglie restano a contatto con l'acqua e continuano a estrarre, quindi versate tutto in un'altra teiera o nelle tazze appena è preparato, altrimenti l'ultima tazza diventa amara."
+    },
+    {
+     "h": "6. La teiera in zisha — argilla che ricorda il tè",
+     "p": "La teiera in zisha è una piccola teiera realizzata con l'argilla viola (紫砂) di Yixing, in Cina. Lasciata senza smalto, i pori fini dell'argilla assorbono un po' dell'aroma del tè a ogni preparazione, e si dice che una teiera ben usata arrotondi nel tempo il sapore del suo tè. La stessa assorbenza significa che una teiera dovrebbe essere dedicata a una famiglia di tè — oolong in una, puerh in un'altra. Le loro piccole dimensioni si adattano ai tè preparati molte volte, e i bevitori appassionati tengono una teiera separata per ciascun preferito."
+    },
+    {
+     "h": "7. Kyusu e houhin — recipienti per il tè verde giapponese",
+     "p": "La kyusu (急須) è una teiera giapponese da usare con una mano, con manico laterale, modellata intorno a sencha e gyokuro — tè verdi preparati brevemente in acqua più fredda — e molte hanno una rete fine incorporata nel beccuccio per trattenere le piccole foglie. La houhin (宝瓶) è una kyusu senza manico, tenuta nel palmo per versare; poiché il calore raggiunge direttamente la mano, aiuta a giudicare la temperatura dell'acqua, ed è amata per preparare un gyokuro raffinato."
+    },
+    {
+     "h": "8. Il tetsubin — un bollitore in ferro per l'acqua, non per il tè",
+     "p": "Il tetsubin (鉄瓶) giapponese non è, a rigore, affatto uno strumento di preparazione, ma un bollitore in ghisa per far bollire l'acqua. Il suo ferro pesante trattiene il calore in modo eccellente, e l'acqua proveniente da un bollitore in ferro ha da tempo una reputazione di morbidezza. Versioni con rivestimento smaltato sono vendute per la preparazione, ma in un tetsubin senza rivestimento il ferro incontra i tannini del tè e ne cambia il sapore — la regola classica è farvi bollire l'acqua e preparare in qualcos'altro."
+    },
+    {
+     "h": "9. Accessori per il matcha — chawan, chasen, chashaku",
+     "p": "Il matcha non viene infuso ma sbattuto, quindi i suoi strumenti sono diversi. La polvere va in una chawan (ciotola da tè) ampia e profonda, e un chasen — una frusta ricavata da un unico pezzo di bambù diviso in punte fini — la monta in una schiuma liscia. Un chashaku, un sottile cucchiaino di bambù, misura la polvere, e un piccolo setaccio impedisce i grumi. La ciotola è sia il recipiente di preparazione sia la tazza da cui bere."
+    },
+    {
+     "h": "10. Il bricco dell'equità e la tazza — condividere e annusare",
+     "p": "Il gong dao bei, o bricco dell'equità, riceve per primo il tè preparato dalla teiera, uniformandone l'intensità prima che venga versato nelle tazze — equo per ogni bevitore, come promette il nome, così la prima e l'ultima tazza hanno lo stesso sapore. Nel servizio gongfu taiwanese, una tazza alta per l'aroma, da annusare, è abbinata alla piccola tazza da bere in cui viene versato. Anche le tazze stesse contano: tazze piccole e sottili raccolgono l'aroma, e un interno bianco mostra il vero colore del liquore."
+    },
+    {
+     "h": "11. La bottiglia per l'infusione a freddo — preparare aspettando",
+     "p": "Una bottiglia con un filtro nel tappo, riempita di foglie e acqua fredda e lasciata in frigorifero per alcune ore, produce tè in infusione a freddo. Senza acqua calda, l'amarezza resta bassa e dolcezza e aroma vengono in primo piano — un preferito estivo per tè verde, oolong e tisane. È meno uno strumento di preparazione che un modo di aspettare, ma è un metodo autentico, con una propria gestione di tempo e temperatura."
+    },
+    {
+     "h": "Il materiale cambia il sapore — porcellana e vetro",
+     "p": "La porcellana ha una superficie liscia e non assorbente, così nulla del tè precedente resta nella tazza successiva — il materiale più indulgente per un principiante che prepara molti tipi di tè in un unico recipiente. Il vetro permette di osservare il colore del liquore e le foglie che si dispiegano, un piacere con i tè verdi e i tè fioriti, ma perde calore rapidamente e il tè si raffredda in fretta. Quanto a quali tè vi si adattino: la porcellana non ruba aroma, quindi è sicura per tutto, dai delicati tè verde, bianco e giallo al tè nero e all'oolong. Il vetro dà il meglio con tè verde e bianco e tè fioriti, dove osservare le foglie aprirsi e il colore svilupparsi è metà del piacere; la sua debole ritenzione del calore lo rende meno adatto a oolong e tè scuri, che richiedono che l'acqua resti calda."
+    },
+    {
+     "h": "Il materiale cambia il sapore — argilla zisha e ferro",
+     "p": "L'argilla zisha assorbe l'aroma e quindi appartiene a una famiglia di tè; la forza del ferro è far bollire l'acqua. Alla fine, ogni materiale ha il proprio compito: la neutralità della porcellana trasporta fedelmente il sapore, il vetro offre il piacere di osservare, la zisha cresce con il suo tè e il ferro si occupa dell'acqua. Quale tè, in quale contesto, decide il materiale. La zisha trattiene bene il calore e conserva l'aroma, quindi si abbina meglio ai tè preparati caldi e spesso — oolong e tè scuri come il puerh — mentre per tè verde e bianco, il cui delicato profumo è l'intero punto, l'argilla ne sottrae troppo. Il ferro non è davvero un materiale per la preparazione, ma l'acqua morbida di un bollitore in ferro è una buona base per tutte e sei le famiglie di tè; in una teiera in ferro con rivestimento smaltato usata per la preparazione, tè nero e tè scuri preparati forti sono l'abbinamento più sicuro."
+    },
+    {
+     "h": "Come dimensioni e forma influenzano la tazza",
+     "p": "Una piccola teiera mantiene alto il rapporto tra foglie e acqua, concentrando l'aroma — la forma giusta per la preparazione gongfu e molte infusioni brevi. Una grande teiera prepara in una volta una quantità generosa per un tavolo di bevitori. Controllate anche i dettagli pratici: un beccuccio che interrompe il flusso in modo netto e un coperchio che si adatta bene contano quanto l'aspetto. Le tazze seguono la stessa logica — tazze piccole e sottili raccolgono l'aroma e permettono di sentire la temperatura di ogni sorso."
+    },
+    {
+     "h": "Scegliere il primo accessorio per il tè",
+     "p": "Iniziate con un gaiwan in porcellana o una piccola teiera in porcellana di circa 100–150 ml e due tazze. Il materiale neutro mostra ogni tè per ciò che è, e la cura è facile. Se separare foglie e acqua con precisione conta più di tutto, una piao yi bei è un'ottima prima scelta; se vince la semplicità di una sola tazza, fate che sia un infusore a cestello. In seguito, man mano che il vostro mondo del tè si allarga, aggiungere un recipiente dedicato come una teiera in zisha per una famiglia di tè è uno dei piaceri silenziosi di questo hobby."
+    },
+    {
+     "h": "Scegliere gli accessori per il tè in base al volume",
+     "p": "Il volume modella il sapore. Per la preparazione gongfu da soli, 100-150 ml funzionano bene; per due persone, 150-200 ml; una teiera per il tè nero in bustina è comoda a 400-600 ml. Usate circa 2-3 g di foglie per 100 ml d'acqua e adattate le foglie alle dimensioni del recipiente per mantenere uniforme l'intensità. Iniziare con un gaiwan o una piccola teiera e aggiungere pezzi per i tè che bevete più spesso evita errori costosi."
     }
    ],
    "ja": [
@@ -4424,6 +4686,7 @@ window.TEAFaiCulture = [
    "fr": "De la tasse et de l'infuseur à la gaiwan, à la théière en zisha, au piao yi bei et à la cafetière à piston — tous les récipients pour infuser le thé, par ordre de popularité, et aussi comment la matière et la taille changent la tasse, et comment choisir votre première pièce.",
    "hi": "मग और इन्फ़्यूज़र से लेकर गाइवान, ज़िशा पॉट, प्याओ यी बेई और फ़्रेंच प्रेस तक — चाय बनाने का हर बर्तन, लोकप्रियता के क्रम में, साथ ही यह भी कि सामग्री और आकार कप का स्वाद कैसे बदलते हैं और अपना पहला बर्तन कैसे चुनें।",
    "ind": "Dari cangkir dan saringan infuser hingga gaiwan, teko zisha, piao yi bei, dan French press — setiap wadah untuk menyeduh teh, diurutkan berdasarkan popularitas, ditambah bagaimana bahan dan ukuran mengubah rasa, serta cara memilih peralatan pertama Anda.",
+   "it": "Dalla tazza grande e dall'infusore al gaiwan, alla teiera in zisha, alla piao yi bei e alla pressa francese — ogni recipiente per preparare il tè, in ordine di popolarità, oltre a come materiale e dimensioni cambiano la tazza e come scegliere il primo pezzo.",
    "ja": "マグカップと茶こしから、蓋碗、紫砂壺、飄逸杯、フレンチプレスまで——お茶を淹れる道具を人気順に総ざらい。素材と大きさが味わいをどう変えるか、最初の一品の選び方まで紹介します。",
    "ko": "머그컵과 인퓨저부터 개완, 자사호, 표일배, 프렌치프레스까지 — 차를 우리는 도구를 인기순으로 총정리했습니다. 재질과 크기가 맛을 바꾸는 이유, 입문용 첫 다구 고르는 법까지 한 글에 담았습니다.",
    "ms": "Daripada cawan dan penapis hingga gaiwan, teko zisha, piao yi bei dan French press — setiap bekas untuk membancuh teh, mengikut urutan populariti, serta cara bahan dan saiz mengubah cawan dan cara memilih peralatan pertama anda.",
@@ -4443,6 +4706,7 @@ window.TEAFaiCulture = [
    "fr": "Tous les accessoires à thé — Chaque récipient pour infuser le thé",
    "hi": "टीवेयर की पूरी दुनिया — चाय बनाने का हर बर्तन",
    "ind": "Peralatan Teh, Semuanya — Setiap Wadah untuk Menyeduh Teh",
+   "it": "Gli accessori per il tè, tutti — Ogni recipiente per preparare il tè",
    "ja": "茶器のすべて——お茶を淹れる道具の総まとめ",
    "ko": "다구의 종류 — 차를 우리는 도구 총정리",
    "ms": "Peralatan Teh, Kesemuanya — Setiap Bekas untuk Membancuh Teh",
@@ -4557,6 +4821,24 @@ window.TEAFaiCulture = [
     {
      "h": "Alat untuk menangani daun",
      "p": "Tempat teh (chahe) adalah wadah kecil berbentuk sendok untuk menyajikan daun kering kepada tamu dan mengarahkannya ke dalam teko, sementara sendok teh (chaze) menakar dan memindahkan daun. Jarum teh membersihkan daun yang tersangkut di cerat, dan penjepit digunakan untuk menangani daun dan cangkir panas. Setiap alat kecil, tetapi bersama-sama mereka menjaga meja tetap rapi dan tidak tergesa-gesa."
+    }
+   ],
+   "it": [
+    {
+     "h": "Vassoio da tè e brocca dell'equità",
+     "p": "Il vassoio da tè (chapan) è la tavola su cui poggia tutto, costruita con uno scarico in modo che l'acqua versata sugli utensili scenda in un serbatoio sottostante. Questo permette di scaldare e sciacquare i recipienti proprio dove si è seduti. La brocca dell'equità (gongdaobei) è una piccola brocca che riceve per prima il tè infuso, uniformandone l'intensità prima che venga diviso tra le tazze, così la prima tazza versata ha lo stesso sapore dell'ultima."
+    },
+    {
+     "h": "Tazza dell'aroma e tazza di degustazione",
+     "p": "La tazza dell'aroma è una tazza alta e stretta: il tè vi viene versato per primo, poi trasferito nella tazza di degustazione, e si annusa la fragranza rimasta nella tazza dell'aroma vuota. La tazza di degustazione è quella da cui si beve effettivamente. Questo abbinamento, reso popolare a Taiwan, è un ottimo modo per apprezzare il profumo stratificato dei tè oolong."
+    },
+    {
+     "h": "Strumenti per maneggiare le foglie",
+     "p": "Un porta-tè (chahe) è un piccolo piatto a forma di paletta per presentare le foglie secche agli ospiti e guidarle nella teiera, mentre un cucchiaio da tè (chaze) misura e sposta le foglie. Un ago da tè libera le foglie incastrate in un beccuccio, e le pinze servono per maneggiare foglie e tazze calde. Ogni strumento è piccolo, ma insieme mantengono il tavolo ordinato e senza fretta."
+    },
+    {
+     "h": "Un set iniziale minimale",
+     "p": "Non occorre subito un set gongfu completo. Un gaiwan o una piccola teiera, una piccola brocca di vetro al posto della brocca dell'equità, due o tre tazze e una ciotola per raccogliere l'acqua bastano per iniziare. Un vassoio da tè è comodo, ma un vassoio profondo lo sostituisce bene. Gli strumenti per le foglie, come una paletta da tè, spostano le foglie senza schiacciarle."
     }
    ],
    "ja": [
@@ -4747,6 +5029,7 @@ window.TEAFaiCulture = [
    "fr": "Plateau à thé, pichet d'équité, tasse à parfum et tasse de dégustation, présentoir à thé et aiguille à thé — ce guide explique chaque ustensile de la table de gongfu et montre comment composer une version simple à la maison.",
    "hi": "चाय ट्रे, समता घड़ा (गोंगदाओबेई), सुगंध कप और चखने का कप, चाय धारक और चाय सुई — यह मार्गदर्शिका गोंगफ़ू चाय मेज़ पर रखे हर उपकरण को समझाती है और दिखाती है कि घर पर इसका एक सरल संस्करण कैसे तैयार करें।",
    "ind": "Nampan teh, teko keadilan, cangkir aroma dan cangkir cicip, tempat teh dan jarum teh — panduan ini menjelaskan setiap alat di meja teh gongfu dan menunjukkan cara menyusun versi sederhana di rumah.",
+   "it": "Vassoio da tè, brocca dell'equità, tazza dell'aroma e tazza di degustazione, porta-tè e ago da tè: questa guida spiega ogni strumento sul tavolo del tè gongfu e mostra come allestirne una versione semplice a casa.",
    "ja": "茶盤、公道杯、聞香杯と品茗杯、茶荷や茶針まで——工夫茶の席に並ぶ道具の名前と役割をひとつずつ解説し、自宅で手軽にそろえる方法も紹介します。",
    "ko": "다반, 공도배, 문향배와 품명배, 차하와 차칙까지 — 공부차 상에 오르는 도구들의 이름과 역할을 하나씩 풀어 설명하고, 집에서 간이로 갖추는 법도 소개합니다.",
    "ms": "Dulang teh, kendi keadilan, cawan aroma dan cawan merasa, pemegang teh dan jarum teh — panduan ini menerangkan setiap alat di atas meja teh gongfu dan menunjukkan cara menyusun versi yang ringkas di rumah.",
@@ -4768,6 +5051,7 @@ window.TEAFaiCulture = [
    "fr": "Le service à thé gongfu — noms et rôles de chaque ustensile",
    "hi": "गोंगफ़ू चाय सेट — हर उपकरण के नाम और भूमिकाएँ",
    "ind": "Set Teh Gongfu — Nama dan Peran Setiap Alat",
+   "it": "Il set da tè gongfu — Nomi e ruoli di ogni strumento",
    "ja": "工夫茶の茶器セット——道具の名前と役割",
    "ko": "공부차 다구 세트 — 도구의 이름과 역할",
    "ms": "Set Teh Gongfu — Nama dan Peranan Setiap Alat",
@@ -5283,6 +5567,81 @@ window.TEAFaiCulture = [
       "Biji-bijian, akar, dan buah yang disangrai atau dikeringkan sebagai pengganti semak teh, serta bunga dan daun yang diseduh apa adanya — bebas kafein, selalu siap sedia.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    }
+   ],
+   "it": [
+    {
+     "h": "Tutti dalla stessa pianta",
+     "p": "Tè che sembrano completamente diversi — tè verde, tè nero, oolong — iniziano tutti nello stesso luogo: le foglie di un'unica specie, Camellia sinensis. Cultivar, suolo e stagione di raccolta plasmano tutti il sapore, ma ciò che decide quale tipo di tè diventerà una foglia è soprattutto come viene lavorata dopo la raccolta."
+    },
+    {
+     "h": "L'ossidazione è la chiave",
+     "p": "Una volta raccolta, una foglia inizia a ossidarsi mentre i composti al suo interno reagiscono con l'aria. Il tè verde arresta presto questo processo con la cottura a vapore o la tostatura in padella, conservando il suo carattere fresco e verde; il tè nero viene arrotolato e completamente ossidato, il che gli dà un colore rosso-bruno e un sapore più profondo. L'oolong si ferma a metà strada, ed è per questo che viene chiamato parzialmente ossidato."
+    },
+    {
+     "h": "I sei tipi in sintesi",
+     "p": "Il tè bianco è il meno lavorato: le giovani gemme vengono semplicemente appassite ed essiccate, quindi si ossida solo leggermente. Il tè giallo si prepara in modo molto simile al tè verde, ma aggiunge una fase in cui le foglie umide vengono ammucchiate, il che ammorbidisce il gusto. Il tè scuro attraversa una post-fermentazione microbica dopo essere stato prodotto, con il pu'er come esempio più noto. Insieme, i sei tipi sono tè verde, bianco, giallo, oolong, nero e scuro."
+    },
+    {
+     "h": "Perché le bevande di erbe non sono «tè»",
+     "p": "Molte bevande quotidiane chiamate tè — tè d'orzo, rooibos, camomilla — non contengono affatto foglie della pianta del tè. A rigor di termini sono infusi di erbe o tisane, una categoria separata dal vero tè. Non è un giudizio sul loro gusto, solo una differenza di ingredienti, e controllare l'etichetta è una buona abitudine che rende più chiaro il mondo del tè."
+    },
+    {
+     "h": "Ogni famiglia in sintesi",
+     "p": "I valori di riferimento un tempo mostrati in cima a ogni famiglia nell'enciclopedia, raccolti qui: ossidazione, temperatura dell'acqua, rapporto foglie-acqua e tempo della prima infusione per ogni famiglia."
+    },
+    {
+     "h": "Tè verde",
+     "p": [
+      "Tutto si decide entro 24 ore dalla raccolta: una corsa contro il tempo.",
+      "Ossidazione 0% · Acqua 70~80℃ · Foglie · acqua 2~3g / 200ml · Prima infusione 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Tè oolong",
+     "p": [
+      "L'arte della semi-ossidazione: fermarsi esattamente al punto desiderato.",
+      "Ossidazione 15–70% · Acqua 90~95℃ · Foglie · acqua 5~7g / 200ml · Prima infusione 45 sec"
+     ]
+    },
+    {
+     "h": "Tè nero",
+     "p": [
+      "Completamente ossidato. Il colore rosso e la forza per reggere il latte vengono da qui.",
+      "Ossidazione 80–95% · Acqua 95~100℃ · Foglie · acqua 3~5g / 200ml · Prima infusione 3 min"
+     ]
+    },
+    {
+     "h": "Tè scuro · Pu-erh",
+     "p": [
+      "Qui il tempo non è una scadenza; è un ingrediente.",
+      "Ossidazione Post-fermentato · Acqua 100℃ · Foglie · acqua 5g / 100ml · Prima infusione 20 sec"
+     ]
+    },
+    {
+     "h": "Tè bianco",
+     "p": [
+      "Appassire ed essiccare: è tutto, così la qualità della foglia traspare intatta.",
+      "Ossidazione 5–10% · Acqua 80~90℃ · Foglie · acqua 3~4g / 200ml · Prima infusione 2 min"
+     ]
+    },
+    {
+     "h": "Tè giallo",
+     "p": [
+      "Una fase in più — l'ingiallimento sigillato — dà la dolcezza più morbida delle sei famiglie di tè, e la più rara.",
+      "Ossidazione 10–20% · Acqua 80~85℃ · Foglie · acqua 3g / 200ml · Prima infusione 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Tè quotidiano e di erbe",
+     "p": [
+      "Cereali, radici e frutti tostati o essiccati invece della pianta del tè, e fiori e foglie infusi così come sono: senza caffeina, sempre a portata di mano.",
+      "Ossidazione Nessuna · senza caffeina · Acqua 90~100℃ · Foglie · acqua 3g / 200ml · Prima infusione 5 min"
+     ]
+    },
+    {
+     "h": "Intervalli approssimativi di ossidazione",
+     "p": "L'ossidazione viene spesso descritta in modo approssimativo come tè verde 0%, bianco 5-10%, giallo 10-20%, oolong 10-70% e nero 80-100%. Sono indicazioni approssimative che variano secondo produttore e regione, e il tè scuro è classificato in base alla post-fermentazione microbica piuttosto che all'ossidazione. All'interno dell'oolong, gli stili freschi e fragranti si ossidano leggermente, mentre l'Oriental Beauty si ossida molto di più."
     }
    ],
    "ja": [
@@ -6155,6 +6514,7 @@ window.TEAFaiCulture = [
    "fr": "Du thé vert au thé sombre, tout vrai thé commence comme une feuille de la même plante. Cet article explique comment l'oxydation et la transformation les divisent en six types — et pourquoi les infusions de plantes ne sont pas, à proprement parler, du thé.",
    "hi": "हरी चाय से लेकर गहरी चाय तक, हर असली चाय एक ही चाय पौधे की पत्ती से शुरू होती है। यह लेख बताता है कि ऑक्सीकरण और प्रसंस्करण उन्हें छह प्रकारों में कैसे बाँटते हैं — और हर्बल काढ़े, सख्ती से कहें तो, चाय क्यों नहीं हैं।",
    "ind": "Dari teh hijau hingga teh gelap, setiap teh sejati bermula sebagai daun dari tanaman teh yang sama. Artikel ini menjelaskan bagaimana oksidasi dan pengolahan membaginya menjadi enam jenis — dan mengapa seduhan herbal, secara ketat, bukanlah teh.",
+   "it": "Dal tè verde al tè scuro, ogni vero tè inizia come foglia della stessa pianta del tè. Questo articolo spiega come ossidazione e lavorazione li dividono in sei tipi, e perché gli infusi di erbe non sono, a rigor di termini, tè.",
    "ja": "緑茶から黒茶まで、世界のお茶はすべて同じ茶の木の葉から生まれます。酸化と加工方法の違いによって六つに分かれる仕組みと、代用茶が「お茶」ではない理由を説明します。",
    "ko": "녹차부터 흑차까지, 세상의 차는 모두 같은 차나무 잎에서 출발합니다. 산화와 가공 방법의 차이로 여섯 종류로 나뉘는 원리와, 대용차가 '차'가 아닌 이유를 설명합니다.",
    "ms": "Dari teh hijau hingga teh gelap, setiap teh sejati bermula sebagai daun tumbuhan teh yang sama. Artikel ini menerangkan bagaimana pengoksidaan dan pemprosesan membahagikannya kepada enam jenis — dan mengapa bancuhan herba, secara tegasnya, bukan teh.",
@@ -6176,6 +6536,7 @@ window.TEAFaiCulture = [
    "fr": "Les six types de thé — une feuille, de nombreux thés",
    "hi": "चाय के छह प्रकार — एक पत्ती, कई चाय",
    "ind": "Enam Jenis Teh — Satu Daun, Banyak Teh",
+   "it": "I sei tipi di tè — Una foglia, molti tè",
    "ja": "お茶の六大分類——同じ葉から生まれる違うお茶",
    "ko": "차의 여섯 종류 — 같은 잎, 다른 차",
    "ms": "Enam Jenis Teh — Satu Daun, Pelbagai Teh",
@@ -6320,6 +6681,28 @@ window.TEAFaiCulture = [
     {
      "h": "Aturan waktu seduh",
      "p": "Mulailah singkat — teh apa pun menjadi pahit dan kasar jika diseduh terlalu lama. Untuk teh yang diseduh beberapa kali, setiap seduhan mengekstrak lebih sedikit dari yang sebelumnya, jadi perpanjang waktunya sedikit di setiap putaran, sekitar sepuluh hingga dua puluh detik. Jika secangkir terasa terlalu kuat, persingkat waktunya; terlalu lemah, perpanjang, dan Anda akan menemukan standar Anda sendiri."
+    }
+   ],
+   "it": [
+    {
+     "h": "Perché la temperatura cambia il sapore",
+     "p": "Più l'acqua è calda, più rapidamente e più completamente si sciolgono i composti presenti nelle foglie. In particolare le componenti amare e astringenti fuoriescono facilmente in acqua molto calda, perciò versare acqua bollente su un tè ottenuto da foglie giovani fa emergere l'amaro prima della dolcezza e dell'umami. L'acqua troppo fredda crea il problema opposto: aroma e sapore restano trattenuti e la tazza risulta piatta."
+    },
+    {
+     "h": "Temperature consigliate per tipo di tè",
+     "p": "I tè verdi ottenuti da foglie giovani si preparano generalmente a 70–80°C, e i tè verdi più pregiati richiedono spesso acqua ancora più fredda. I tè bianchi e gialli si adattano a 80–90°C, mentre l'oolong si apre al meglio in acqua calda intorno ai 90°C e oltre. I tè neri e i tè scuri hanno foglie più resistenti e più ossidate e, per esprimersi al meglio, richiedono acqua a 95–100°C, appena tolta dal bollore."
+    },
+    {
+     "h": "Raffreddare l'acqua con una brocca",
+     "p": "Versare l'acqua appena bollita in una brocca di raffreddamento o in un recipiente vuoto ne abbassa la temperatura di circa dieci gradi a ogni passaggio. Senza termometro, si può regolare in base al numero di passaggi oppure lasciare semplicemente riposare l'acqua senza coperchio per poco tempo. Per il tè verde, l'ordine sicuro è raffreddare prima l'acqua e poi versarla sulle foglie."
+    },
+    {
+     "h": "La regola del tempo di infusione",
+     "p": "Iniziate con tempi brevi: qualsiasi tè diventa amaro e aspro se resta in infusione troppo a lungo. Per i tè preparati più volte, ogni infusione estrae meno della precedente, quindi allungate un poco il tempo a ogni passaggio, di circa dieci-venti secondi. Se una tazza risulta troppo intensa, accorciate il tempo; se è troppo leggera, allungatelo, e troverete il vostro standard."
+    },
+    {
+     "h": "Quanta foglia usare",
+     "p": "La quantità di foglie conta quanto temperatura e tempo. Una base comune è 2-3 g per 200 ml d'acqua; una bustina di tè è circa 2 g. Per le infusioni brevi e ripetute del gongfu, le foglie possono arrivare a circa 5 g per 100 ml. Se un tè risulta leggero, aggiungere un poco più di foglie spesso lo rende più profondo con meno amaro in più rispetto a un'infusione più lunga."
     }
    ],
    "ja": [
@@ -6556,6 +6939,7 @@ window.TEAFaiCulture = [
    "fr": "Le même thé peut avoir un goût complètement différent selon la température de l'eau et le temps d'infusion. Ce guide présente les températures recommandées par type de thé, pourquoi une eau trop chaude rend le thé amer, comment refroidir l'eau avec un pichet de refroidissement, et comment allonger chaque réinfusion.",
    "hi": "एक ही चाय पानी के तापमान और भिगोने के समय के आधार पर पूरी तरह अलग स्वाद दे सकती है। यह मार्गदर्शिका चाय के प्रकार के अनुसार सुझाए गए तापमान, बहुत गरम पानी चाय को कड़वा क्यों बनाता है, ठंडा करने वाले घड़े से पानी कैसे ठंडा करें, और हर दोबारा काढ़े को कैसे लंबा करें — ये सब बताती है।",
    "ind": "Teh yang sama bisa terasa sama sekali berbeda tergantung suhu air dan waktu seduh. Panduan ini mencakup suhu yang disarankan menurut jenis teh, mengapa air yang terlalu panas membuat teh pahit, cara mendinginkan air dengan teko pendingin, dan cara memperpanjang setiap seduhan ulang.",
+   "it": "Lo stesso tè può avere un sapore completamente diverso a seconda della temperatura dell'acqua e del tempo di infusione. Questa guida illustra le temperature consigliate per tipo di tè, perché l'acqua troppo calda rende il tè amaro, come raffreddare l'acqua con una brocca di raffreddamento e come allungare ogni infusione successiva.",
    "ja": "同じお茶でも、お湯の温度と抽出時間で味はまったく変わります。お茶の種類ごとの推奨温度、熱すぎると渋くなる理由、湯冷ましで温度を下げる方法、何煎も淹れるときの時間の原則をまとめました。",
    "ko": "같은 차도 물 온도와 우림 시간에 따라 맛이 완전히 달라집니다. 차 종류별 권장 온도, 너무 뜨거우면 떫어지는 이유, 숙우로 물 식히는 법과 반복 우림의 시간 원칙을 정리했습니다.",
    "ms": "Teh yang sama boleh berasa benar-benar berbeza bergantung pada suhu air dan masa peresapan. Panduan ini merangkumi suhu yang disyorkan mengikut jenis teh, mengapa air yang terlalu panas menjadikan teh pahit, cara menyejukkan air dengan kendi penyejuk, dan cara memanjangkan setiap bancuhan semula.",
@@ -6577,6 +6961,7 @@ window.TEAFaiCulture = [
    "fr": "Température de l'eau et temps d'infusion — les bases",
    "hi": "पानी का तापमान और भिगोने का समय — मूल बातें",
    "ind": "Suhu Air dan Waktu Seduh — Dasar-dasarnya",
+   "it": "Temperatura dell'acqua e tempo di infusione — Le basi",
    "ja": "お湯の温度と抽出時間の基本",
    "ko": "물 온도와 우림 시간의 기본",
    "ms": "Suhu Air dan Masa Peresapan — Asasnya",
@@ -6749,6 +7134,32 @@ window.TEAFaiCulture = [
     {
      "h": "Mitos seduhan pertama",
      "p": "Klaim bahwa membuang seduhan pertama menghilangkan sebagian besar kafein adalah berlebihan. Kafein tidak hilang dalam satu kali bilasan; ia terus larut di banyak seduhan. Membilas daun terutama adalah tentang membersihkan debu dan membangunkan daun — bukan cara yang andal untuk menghilangkan kafein dari teh Anda."
+    }
+   ],
+   "it": [
+    {
+     "h": "Sì, il tè contiene caffeina",
+     "p": "Il tè contiene davvero caffeina, anche se una tazza di tè in genere ne ha meno di una tazza di caffè. La quantità varia molto a seconda del tè e del modo in cui viene preparato: una tazza preparata forte e una preparata leggera possono differire notevolmente. Perciò dire che «il tè non ha caffeina» non è esatto; «spesso più delicato del caffè» è più vicino alla verità."
+    },
+    {
+     "h": "La teanina fa la differenza",
+     "p": "Il tè contiene anche un aminoacido chiamato teanina, che attenua l'effetto stimolante della caffeina. È per questo che molte persone dopo il tè si sentono concentrate con calma, piuttosto che scosse bruscamente come con il caffè. La teanina è anche una fonte di sapore umami, perciò i tè ricchi di teanina — come i pregiati tè verdi coltivati all'ombra — tendono ad avere anche un sapore più profondo."
+    },
+    {
+     "h": "Quali tè hanno più caffeina",
+     "p": "La caffeina tende a essere più elevata nelle gemme giovani e nelle foglie giovani, quindi i tè ricchi di gemme e il matcha, consumato come polvere di foglia intera, ne forniscono relativamente di più. I tè ottenuti da steli o foglie grossolane e i tè tostati tendono ad averne meno. Lo stesso tè rilascia anche più caffeina se lasciato in infusione più a lungo in acqua più calda."
+    },
+    {
+     "h": "Buone scelte per la sera",
+     "p": "Se siete sensibili alla caffeina, l'hojicha — tostato e più povero di caffeina — è una buona scelta serale tra i veri tè. Il tè d'orzo, il rooibos, la camomilla e altre infusioni di erbe non contengono affatto caffeina e sono scelte facili per la notte. Se desiderate comunque un vero tè, preparatelo leggero e in piccola quantità, e lasciate passare alcune ore prima di andare a letto."
+    },
+    {
+     "h": "Il mito della prima infusione",
+     "p": "L'affermazione che scartare la prima infusione elimini la maggior parte della caffeina è un'esagerazione. La caffeina non si elimina con un solo risciacquo; continua a sciogliersi attraverso molte infusioni. Risciacquare le foglie serve soprattutto a eliminare la polvere e a risvegliare le foglie, non è un modo affidabile per decaffeinare il tè."
+    },
+    {
+     "h": "La caffeina in numeri",
+     "p": "La caffeina varia molto a seconda del tè e della preparazione, ma gli intervalli comunemente citati sono circa 40-70 mg per una tazza da 240 ml di tè nero, 20-45 mg per il tè verde e 80-120 mg per il caffè. Il matcha può raggiungere circa 60-70 mg a ciotola, perché si consuma l'intera foglia. Considerate questi valori come confronti relativi, non assoluti, poiché la preparazione e la risposta individuale variano."
     }
    ],
    "ja": [
@@ -7035,6 +7446,7 @@ window.TEAFaiCulture = [
    "fr": "Le thé contient aussi de la caféine, mais généralement moins que le café, et l'acide aminé qu'est la théanine adoucit son effet. Cet article explique quels thés contiennent plus de caféine, quoi boire le soir, et la vérité sur la première infusion.",
    "hi": "चाय में भी कैफ़ीन होता है, लेकिन आम तौर पर कॉफ़ी से कम, और अमीनो अम्ल थियानिन उसके प्रभाव को नरम करता है। यह लेख बताता है कि किन चायों में अधिक कैफ़ीन होता है, शाम को क्या पिएँ, और पहले काढ़े के बारे में सच्चाई क्या है।",
    "ind": "Teh juga mengandung kafein, tetapi biasanya lebih sedikit dari kopi, dan asam amino teanin melunakkan efeknya. Artikel ini menjelaskan teh mana yang mengandung lebih banyak kafein, apa yang diminum di malam hari, dan kebenaran tentang seduhan pertama.",
+   "it": "Anche il tè contiene caffeina, ma di solito meno del caffè, e l'aminoacido teanina ne attenua l'effetto. Questo articolo spiega quali tè contengono più caffeina, che cosa bere la sera e la verità sulla prima infusione.",
    "ja": "お茶にもカフェインは含まれますが、コーヒーより少なめで、アミノ酸のテアニンがその作用を穏やかにしてくれます。カフェインの多いお茶、夜に向くお茶、一煎目にまつわる誤解までまとめました。",
    "ko": "차에도 카페인이 있지만 커피보다 적은 편이고, 테아닌이 그 작용을 부드럽게 감싸 줍니다. 어떤 차에 카페인이 많은지, 저녁에는 어떤 차가 좋은지, 첫 우림에 대한 오해까지 정리했습니다.",
    "ms": "Teh juga mengandungi kafein, tetapi biasanya kurang daripada kopi, dan asid amino teanina melembutkan kesannya. Artikel ini menerangkan teh mana yang membawa lebih banyak kafein, apa yang sesuai diminum pada waktu petang, dan kebenaran tentang bancuhan pertama.",
@@ -7056,6 +7468,7 @@ window.TEAFaiCulture = [
    "fr": "Caféine et théanine — la vigilance calme du thé",
    "hi": "कैफ़ीन और थियानिन — चाय की शांत सतर्कता",
    "ind": "Kafein dan Teanin — Kewaspadaan Tenang dari Teh",
+   "it": "Caffeina e teanina — La vigile calma del tè",
    "ja": "カフェインとテアニン——お茶がくれる穏やかな覚醒",
    "ko": "카페인과 테아닌 — 차가 주는 차분한 각성",
    "ms": "Kafein dan Teanina — Kewaspadaan Tenang Teh",
@@ -7200,6 +7613,28 @@ window.TEAFaiCulture = [
     {
      "h": "Berapa lama setiap jenis bertahan",
      "p": "Teh hijau berubah dengan cepat, jadi sebaiknya dihabiskan dalam beberapa bulan setelah dibuka; teh hitam lebih kokoh dan bertahan dengan baik selama satu atau dua tahun. Oolong yang disangrai lebih kuat bertahan lebih lama daripada yang lebih hijau. Teh gelap seperti pu'er adalah pengecualian: ia dinikmati karena bagaimana ia berubah selama bertahun-tahun pada suhu ruangan dengan sedikit aliran udara, jadi ventilasi lebih penting daripada segel kedap udara."
+    }
+   ],
+   "it": [
+    {
+     "h": "Cinque cose che il tè non ama",
+     "p": "La luce sbiadisce il colore e l'aroma del tè, e l'umidità favorisce muffe e sapori sgradevoli. Il contatto con l'aria mantiene attiva l'ossidazione e sottrae il profumo fresco, mentre le foglie secche assorbono gli odori circostanti così facilmente che conservare il tè accanto a spezie o caffè lo contaminerà. Anche le alte temperature fanno svanire l'aroma più rapidamente."
+    },
+    {
+     "h": "Contenitore e luogo — le basi",
+     "p": "La regola generale è un contenitore opaco ed ermetico, tenuto in un luogo fresco e asciutto. Dividere il tè in piccoli contenitori significa aprire meno spesso la scorta principale, così resta profumato più a lungo. Le cucine oscillano in temperatura e umidità e sono piene di odori di cibo, quindi un armadio in un'altra stanza è una casa migliore per il vostro tè."
+    },
+    {
+     "h": "Se lo refrigerate, fate attenzione",
+     "p": "I tè verdi e gli oolong delicati mantengono la freschezza più a lungo in frigorifero, purché la chiusura sia davvero ermetica. Ma se aprite subito il tè freddo, l'umidità dell'aria si condensa sulle foglie, quindi lasciate che il contenitore torni a temperatura ambiente prima di aprirlo. Una volta aperto, evitate di spostare il tè avanti e indietro tra frigorifero e ripiano: tenetelo al fresco e finitelo in tempi ragionevolmente brevi."
+    },
+    {
+     "h": "Quanto si conserva ciascun tipo",
+     "p": "Il tè verde cambia rapidamente, quindi è meglio finirlo entro pochi mesi dall'apertura; il tè nero è più robusto e si conserva bene per un anno o due. Gli oolong più intensamente tostati si conservano più a lungo di quelli più verdi. I tè scuri come il pu'er sono l'eccezione: si apprezzano per come cambiano nel corso degli anni a temperatura ambiente con un po' di circolazione d'aria, quindi la ventilazione conta più di una chiusura ermetica."
+    },
+    {
+     "h": "Un'idea di umidità e temperatura",
+     "p": "Il tè si conserva meglio in condizioni asciutte, approssimativamente sotto il 50% di umidità, e il tè verde aperto o il matcha è meglio finirlo entro un mese o due. Il matcha viene spesso refrigerato dopo l'apertura, ma lasciate che la lattina raggiunga la temperatura ambiente prima di aprirla, per evitare la condensa. I tè destinati all'invecchiamento, come il pu-erh, si conservano lontano dagli odori senza bloccare completamente il flusso d'aria."
     }
    ],
    "ja": [
@@ -7436,6 +7871,7 @@ window.TEAFaiCulture = [
    "fr": "Le thé est fragile face à la lumière, à l'humidité, à l'air, aux odeurs et à la chaleur. Ce guide présente les règles de base pour garder le thé frais, comment choisir un récipient hermétique, à quoi faire attention avec la réfrigération, et une idée de la durée de conservation de chaque type.",
    "hi": "चाय प्रकाश, नमी, हवा, गंध और गरमी के सामने नाज़ुक होती है। यह मार्गदर्शिका चाय को ताज़ा रखने के बुनियादी नियम, वायुरोधी डिब्बा कैसे चुनें, फ्रिज में रखते समय किन बातों का ध्यान रखें, और हर प्रकार कितने समय तक ठीक रहता है — ये सब बताती है।",
    "ind": "Teh rapuh menghadapi cahaya, kelembapan, udara, bau, dan panas. Panduan ini mencakup aturan dasar menjaga teh tetap segar, cara memilih wadah kedap udara, hal yang perlu diperhatikan dengan pendinginan, dan gambaran berapa lama setiap jenis bertahan.",
+   "it": "Il tè è fragile di fronte a luce, umidità, aria, odori e calore. Questa guida illustra le regole di base per mantenerlo fresco, come scegliere un contenitore ermetico, a che cosa fare attenzione con la refrigerazione e un'idea di quanto si conservi ciascun tipo.",
    "ja": "お茶は光、湿気、空気、におい、熱に弱いものです。この五つを避ける基本原則と密閉容器の選び方、冷蔵保存の注意点、お茶の種類ごとの保存期間の目安をまとめました。",
    "ko": "차는 빛, 습기, 공기, 냄새, 열에 약합니다. 다섯 가지를 피하는 기본 원칙과 밀폐 용기 고르는 법, 냉장 보관할 때의 주의점, 차 종류별 보관 기간의 감각을 정리했습니다.",
    "ms": "Teh rapuh berhadapan dengan cahaya, kelembapan, udara, bau, dan haba. Panduan ini merangkumi peraturan asas untuk mengekalkan teh segar, cara memilih bekas kedap udara, apa yang perlu diperhatikan dengan penyejukan, dan gambaran berapa lama setiap jenis boleh disimpan.",
@@ -7457,6 +7893,7 @@ window.TEAFaiCulture = [
    "fr": "Comment conserver le thé — le tenir à l'écart de cinq choses",
    "hi": "चाय कैसे संग्रहित करें — पाँच चीज़ों से दूर रखें",
    "ind": "Cara Menyimpan Teh — Jauhkan dari Lima Hal",
+   "it": "Come conservare il tè — Tenetelo lontano da cinque cose",
    "ja": "お茶の保存法——避けたい五つのもの",
    "ko": "차 보관법 — 다섯 가지를 피하세요",
    "ms": "Cara Menyimpan Teh — Jauhi Lima Perkara",
@@ -7601,6 +8038,28 @@ window.TEAFaiCulture = [
     {
      "h": "Sebelum membuang teh lama",
      "p": "Daun teh yang aromanya sudah hilang bisa mendapatkan kembali rasa sangrai yang gurih jika dipanaskan perlahan di wajan kering dengan api kecil — hōjicha dari Jepang dibuat persis dengan cara ini, yaitu menyangrai sencha. Daun yang sudah disangrai bisa langsung diminum, diseduh pekat untuk memasak, atau daun keringnya dimasukkan ke kantong kain kecil sebagai penghilang bau di lemari sepatu dan kulkas; bisa juga direndam dalam air mandi. Namun teh yang berjamur jangan dipakai untuk apa pun — buang saja langsung."
+    }
+   ],
+   "it": [
+    {
+     "h": "Data di vendita e data di consumo non sono la stessa cosa",
+     "p": "Dal 2023, la Corea etichetta gli alimenti con una data di consumo invece della vecchia data di vendita. La data di vendita indicava per quanto tempo un prodotto poteva restare sullo scaffale in vendita; la data di consumo indica per quanto tempo resta sicuro da consumare se conservato come indicato. Il tè è un alimento secco con pochissima umidità, quindi non si deteriora nel momento in cui la data passa: per il tè, la data stampata è più vicina a un periodo di «miglior sapore» che a una scadenza di sicurezza. In altre parole, la data è una guida a quando aroma e sapore sono al loro meglio, non una linea che decide se gettare il tè."
+    },
+    {
+     "h": "Quanto si conserva ciascun tipo?",
+     "p": "Il tè verde e il matcha si conservano per il tempo più breve: circa sei mesi-un anno se non aperti, e meglio finirli entro pochi mesi una volta aperti. Il tè nero, già completamente ossidato, dura più a lungo, da uno a due anni. L'oolong si attesta intorno a un anno, e gli oolong intensamente tostati si conservano ancora più a lungo. Il tè bianco e i tè scuri come il pu-erh si apprezzano proprio per come il loro sapore cambia con l'età se ben conservati. Le miscele di erbe e frutta perdono più facilmente il profumo, quindi puntate a circa un anno."
+    },
+    {
+     "h": "È oltre la data — posso ancora berlo?",
+     "p": "Il tè oltre la data stampata di solito può ancora essere bevuto purché non vi siano muffe né odori strani, anche se l'aroma sarà più debole e il sapore più piatto di prima. D'altra parte, se vedete muffa sulle foglie, o se odorano di stantio e umido, gettatele qualunque cosa dica la data. Anche il tè che ha assorbito umidità è più sicuro da scartare. Prima dell'infusione, abituatevi ad annusare le foglie secche e a controllarne il colore."
+    },
+    {
+     "h": "Prima di gettare il tè vecchio",
+     "p": "Le foglie che hanno perso l'aroma possono riacquistare una profondità tostata se le scaldate delicatamente in una padella asciutta: l'hōjicha giapponese si prepara esattamente così, tostando il sencha. Le foglie ravvivate possono essere bevute così come sono, preparate forti per cucinare, o messe asciutte in piccoli sacchetti di stoffa come deodorante per scarpiera e frigorifero; potete anche metterle in infusione nell'acqua del bagno. Ma il tè con muffa non deve mai essere usato per nulla: gettatelo subito."
+    },
+    {
+     "h": "Giudicare dall'aroma",
+     "p": "L'aroma viene prima della data. Se le foglie secche odorano ancora di sé, senza note di muffa o stantio, prepararne una piccola quantità vi dice le condizioni. Ma le foglie raggrumate per l'umidità o che mostrano muffa vanno scartate indipendentemente dalla data. Le date stampate presuppongono una conservazione adeguata, quindi una cattiva conservazione può rovinare il tè prima della sua data."
     }
    ],
    "ja": [
@@ -7804,6 +8263,7 @@ window.TEAFaiCulture = [
    "fr": "Une date dépassée sur l'emballage ne signifie pas que le thé doit finir à la poubelle. Cet article résume la différence entre date limite de vente et date limite de consommation, combien de temps chaque type de thé garde sa saveur, comment vérifier un thé périmé et comment utiliser de vieilles feuilles avant de les jeter.",
    "hi": "पैकेट पर छपी तारीख़ निकल जाने का मतलब यह नहीं कि चाय फेंकनी ही पड़ेगी। यह लेख बताता है कि सेल-बाय और यूज़-बाय तारीख़ में क्या अंतर है, हर तरह की चाय का स्वाद कितने समय तक बना रहता है, तारीख़ निकली चाय की जाँच कैसे करें, और फेंकने से पहले पुरानी पत्तियों का क्या उपयोग हो सकता है।",
    "ind": "Tanggal yang tercetak pada kemasan lewat bukan berarti teh harus dibuang. Artikel ini merangkum perbedaan tanggal kedaluwarsa penjualan dan tanggal konsumsi, berapa lama rasa setiap jenis teh bertahan, cara memeriksa teh yang sudah lewat tanggal, dan cara memanfaatkan daun teh lama sebelum dibuang.",
+   "it": "Una data stampata sulla confezione non significa che il tè all'interno debba finire nella spazzatura. Questo articolo spiega la differenza tra data di vendita e data di consumo, quanto dura il sapore di ciascun tipo di tè, come controllare un tè oltre la data e i modi per utilizzare le foglie più vecchie prima di gettarle.",
    "ja": "パッケージに印刷された期限が過ぎても、お茶を捨てる必要はありません。流通期限と消費期限の違い、お茶の種類ごとに風味が保てる期間、期限を過ぎたお茶の見分け方、捨てる前に活用する方法をまとめました。",
    "ko": "포장에 찍힌 날짜가 지났다고 차를 꼭 버릴 필요는 없습니다. 유통기한과 소비기한의 차이, 차 종류별로 맛이 유지되는 기간, 날짜 지난 차를 확인하는 법과 버리기 전에 활용하는 법을 정리했습니다.",
    "ms": "Tarikh yang tercetak pada bungkusan yang telah berlalu tidak bermakna teh mesti dibuang. Artikel ini merumuskan perbezaan antara tarikh luput jualan dan tarikh luput penggunaan, berapa lama rasa setiap jenis teh bertahan, cara memeriksa teh yang telah melepasi tarikh, dan cara memanfaatkan daun teh lama sebelum dibuang.",
@@ -7823,6 +8283,7 @@ window.TEAFaiCulture = [
    "fr": "La durée de conservation du thé — faut-il le jeter après la date ?",
    "hi": "चाय की शेल्फ़ लाइफ़ — तारीख़ निकल जाए तो क्या फेंक दें?",
    "ind": "Masa Simpan Teh — Lewat Tanggal Harus Dibuang?",
+   "it": "La durata di conservazione del tè — Va gettato dopo la data?",
    "ja": "お茶の賞味期限——期限が過ぎたら捨てるべき？",
    "ko": "차의 유통기한 — 날짜가 지나면 버려야 할까?",
    "ms": "Jangka Hayat Teh — Perlu Buang Selepas Tarikh?",
@@ -7965,6 +8426,28 @@ window.TEAFaiCulture = [
     {
      "h": "Kategori lain, dan upacara yang akan datang",
      "p": "Best of Matcha diraih oleh teh bubuk organik SAMIDORI dari Furukawa Seicha dari Jepang, dan Best of Botanicals diraih oleh teh kuning Orchid Frost dari Seven Teahouse di AS. Upacara penghargaan berlangsung pada 22 Januari 2027 di toko utama Fortnum & Mason di London, diikuti keesokan harinya dengan pencicipan teh-teh peraih medali emas."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cosa sono The Leafies?",
+     "p": "The Leafies è un concorso internazionale del tè lanciato nel 2022 dalla UK Tea Academy, un ente britannico di formazione sul tè. Ogni anno vengono iscritte centinaia di tè da tutto il mondo e una giuria di professionisti provenienti da diversi settori e contesti culturali sceglie i vincitori attraverso ripetuti turni di degustazione alla cieca. La gastronomia di lusso britannica Fortnum & Mason è partner dei premi, e i tè vincitori possono guadagnare un posto sui suoi scaffali o nel suo menu dell'afternoon tea."
+    },
+    {
+     "h": "Best in Show 2026 — un tè verde cotto al vapore dal Giappone",
+     "p": "Il massimo riconoscimento di quest'anno, Best in Show, è andato al tè verde cotto al vapore Kodama «Special Edition» prodotto da Horiguchi Seicha (Wakoen) di Kagoshima, in Giappone. La cottura al vapore è il modo caratteristico di produrre il tè verde giapponese: le foglie vengono fissate con il vapore anziché con il calore della padella, il che mantiene particolarmente vividi il loro aroma verde e la profondità sapida."
+    },
+    {
+     "h": "I tè neri di Taiwan avanzano",
+     "p": "Il Best of Black Teas è andato al Mi Ying Black Tea, prodotto dalla taiwanese Fusensen. Fondata a Tainan nel 1985, l'azienda ha creato questo tè nero profumato di miele da foglie coltivate a Hualien, nella Taiwan orientale. I tè taiwanesi hanno anche condiviso il premio Best of Retail Teas, e Taiwan ha portato a casa sette medaglie d'oro, 22 d'argento e 26 di bronzo ai premi di quest'anno. Il tè nero taiwanese ha vinto per la prima volta il primo premio di questa categoria nel 2024, e nel 2025 un tè taiwanese è arrivato a conquistare lo stesso Best in Show — una serie di successi che continua forte."
+    },
+    {
+     "h": "Altre categorie e la cerimonia in arrivo",
+     "p": "Il Best of Matcha è andato al tè in polvere biologico SAMIDORI di Furukawa Seicha, dal Giappone, e il Best of Botanicals al tè giallo Orchid Frost di Seven Teahouse, negli USA. La cerimonia di premiazione si svolge il 22 gennaio 2027 nel negozio principale di Fortnum & Mason a Londra, seguita il giorno successivo da una degustazione dei tè medaglia d'oro."
+    },
+    {
+     "h": "Come leggere i tè premiati",
+     "p": "Un premio in un concorso è il verdetto di una giuria in quel giorno, non una classifica per ogni palato. I tè vincitori sono un riferimento utile per origine, cultivar e artigianalità, ma il prezzo comprende anche scarsità e premio del riconoscimento. Controllate quale categoria e di quale anno è il tè vincitore, per evitare di sopravvalutare il risultato."
     }
    ],
    "ja": [
@@ -8204,6 +8687,7 @@ window.TEAFaiCulture = [
    "fr": "Les résultats des Leafies 2026 sont tombés : ce concours international du thé est organisé par la UK Tea Academy. La plus haute distinction est allée à un thé vert étuvé de Kagoshima, au Japon, le prix du thé noir à un thé noir aux notes de miel de Taïwan — et Taïwan a raflé 55 médailles en tout, dont sept en or.",
    "hi": "UK Tea Academy द्वारा आयोजित अंतरराष्ट्रीय चाय पुरस्कार The Leafies 2026 के परिणाम आ गए हैं। सबसे बड़ा सम्मान जापान के Kagoshima की भाप से तैयार हरी चाय को मिला, काली चाय का पुरस्कार Taiwan की शहद जैसी खुशबू वाली काली चाय को मिला — और Taiwan ने सात स्वर्ण सहित कुल 55 पदक अपने नाम किए।",
    "ind": "Hasil The Leafies 2026 telah diumumkan, penghargaan teh internasional yang diselenggarakan oleh UK Tea Academy. Penghargaan tertinggi diraih teh hijau kukus dari Kagoshima, Jepang, hadiah teh hitam diraih teh hitam beraroma madu dari Taiwan — dan Taiwan menyapu 55 medali seluruhnya, termasuk tujuh emas.",
+   "it": "Sono arrivati i risultati di The Leafies 2026, i premi internazionali del tè organizzati dalla UK Tea Academy. Il massimo riconoscimento è andato a un tè verde cotto al vapore di Kagoshima, in Giappone, il premio per il tè nero a un tè nero profumato di miele di Taiwan — e Taiwan ha conquistato in tutto 55 medaglie, inclusi sette ori.",
    "ja": "英国のUK Tea Academyが主催する国際的なお茶の品評会「The Leafies 2026」の結果が発表されました。最高賞は日本の鹿児島の蒸し製緑茶に、紅茶部門の最高賞は台湾の蜜の香りの紅茶に贈られました。台湾は金メダル7個を含む合計55個のメダルを獲得しました。",
    "ko": "영국 UK Tea Academy가 여는 국제 차 품평회 The Leafies의 2026년 결과가 나왔습니다. 최고상은 일본 가고시마의 증제 녹차, 홍차 부문 최고상은 대만의 꿀향 홍차가 받았고, 대만은 금메달 7개를 포함해 55개 메달을 휩쓸었습니다.",
    "ms": "Keputusan telah diumumkan untuk The Leafies 2026, anugerah teh antarabangsa yang dikendalikan oleh UK Tea Academy. Penghormatan tertinggi dimenangi oleh teh hijau kukus dari Kagoshima, Jepun, hadiah teh hitam oleh teh hitam berperisa madu dari Taiwan — dan Taiwan menyapu 55 pingat kesemuanya, termasuk tujuh emas.",
@@ -8225,6 +8709,7 @@ window.TEAFaiCulture = [
    "fr": "The Leafies 2026 — les thés de l'année dans le monde",
    "hi": "The Leafies 2026 — दुनिया की इस साल की चायें",
    "ind": "The Leafies 2026 — Teh Terbaik Dunia Tahun Ini",
+   "it": "The Leafies 2026 — I tè dell'anno nel mondo",
    "ja": "The Leafies 2026 —— 世界が選んだ今年のお茶",
    "ko": "The Leafies 2026 — 세계가 뽑은 올해의 차",
    "ms": "The Leafies 2026 — Teh Terbaik Dunia Tahun Ini",
@@ -8397,6 +8882,32 @@ window.TEAFaiCulture = [
     {
      "h": "Klaim diet dan detoks — seberapa jauh bisa dipercaya",
      "p": "Anda mungkin mendengar pu-erh sangat efektif untuk diet atau detoks, tetapi pada akhirnya ia hanyalah satu lagi teh berkafein, bukan obat. Secangkir teh hangat setelah makan adalah kebiasaan yang baik, tetapi jangan berharap secangkir teh bekerja seperti obat. Dan bilasan pertama, yang disebut 'mencuci teh', bukan untuk mengeluarkan racun — bilasan itu membilas debu dan membangunkan daun yang tertekan rapat agar bisa membuka."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cos'è il tè pu-erh?",
+     "p": "Il pu-erh è un tè scuro prodotto con piante di tè a foglia grande nella provincia cinese dello Yunnan. La sua materia di base è il maocha — foglie passate in padella e poi essiccate al sole (shaiqing) — e il tè continua a cambiare in seguito attraverso una post-fermentazione guidata dai microrganismi. Gran parte viene pressata in forme compatte: dischi rotondi (bingcha), mattoni (zhuancha) e tuocha a forma di ciotola. Xishuangbanna, Lincang e la regione di Pu'er sono le sue zone di produzione più note."
+    },
+    {
+     "h": "Crudo e maturo: entrambi sono vero pu-erh",
+     "p": "Il pu-erh è di due tipi. Il pu-erh crudo (sheng) è maocha pressato o lasciato sfuso e fatto cambiare lentamente nel corso di molti anni. Il pu-erh maturo (shou) è prodotto con il wodui, o «accumulo umido», un metodo sviluppato intorno al 1973 in fabbriche come la Kunming Tea Factory: il maocha viene ammucchiato, spruzzato con acqua e coperto, così la fermentazione microbica procede rapidamente, anticipando il tipo di cambiamento che il pu-erh crudo impiega anni a raggiungere. Il pu-erh maturo non è un falso né una copia inferiore: è un altro tipo di pu-erh, creato per un sapore morbido e profondo in tempi più brevi."
+    },
+    {
+     "h": "Quando «più è vecchio, meglio è» vale davvero",
+     "p": "L'invecchiamento ha senso solo quando il punto di partenza è buono. Le foglie devono essere sane fin dall'inizio e il tè deve essere conservato in un ambiente pulito — ventilato, ma non eccessivamente umido — perché il tempo si trasformi in sapore. Un tè che ha assorbito un odore di muffa in un magazzino caldo e umido non diventa un buon tè, per quanto invecchi. Giudicate dallo stato delle foglie e dalla chiarezza di aroma e gusto in tazza, non dall'anno stampato sull'involucro o dalla cifra sul cartellino del prezzo."
+    },
+    {
+     "h": "Il vero pu-erh dovrebbe odorare di muffa?",
+     "p": "Un pu-erh ben invecchiato ha un profumo profondo e morbido — come giuggiola o frutta secca, legno ed erbe medicinali delicate. Un odore di muffa pungente, che irrita il naso, o l'odore stantio di una cantina umida non sono carattere di fermentazione: sono il segno che la conservazione è andata male. Se sulle foglie si vede muffa bianca o verde, non bevetelo: gettatelo via. Un aroma leggermente insolito e un tè avariato sono due cose diverse."
+    },
+    {
+     "h": "Affermazioni su dieta e disintossicazione: quanto fidarsi",
+     "p": "Potreste sentire che il pu-erh è particolarmente efficace per la dieta o la disintossicazione, ma in fin dei conti è un altro tè contenente caffeina, non una medicina. Una tazza calda dopo un pasto è una buona abitudine, ma da nessuna tazza di tè ci si dovrebbe aspettare un effetto da farmaco. E il primo risciacquo, chiamato «lavare il tè», non serve a rimuovere veleni: elimina la polvere e risveglia le foglie pressate strettamente, così possono aprirsi."
+    },
+    {
+     "h": "Leggere le forme compresse",
+     "p": "Il pu-erh viene compresso in dischi rotondi (357 g è una misura tradizionale comune), mattoni e tuocha a forma di nido. Sette dischi da 357 g legati insieme formano un tradizionale tong. La forma da sola non garantisce la qualità; la materia prima e le condizioni di conservazione determinano il sapore in misura molto maggiore."
     }
    ],
    "ja": [
@@ -8640,6 +9151,7 @@ window.TEAFaiCulture = [
    "fr": "Peu de thés traînent autant de rumeurs que le pu-erh. Plus il est vieux, meilleur il serait sans condition ; un vrai pu-erh devrait sentir le moisi ; il serait miraculeux pour maigrir et se détoxifier — qu'en est-il vraiment ? Cet article passe les idées reçues en revue, de la différence entre pu-erh brut et mûr à la façon de reconnaître un thé mal conservé.",
    "hi": "पु-एर चाय के बारे में अफ़वाहें सबसे ज़्यादा हैं। जितनी पुरानी, उतनी अच्छी; असली पु-एर में फफूँद की गंध आनी चाहिए; वज़न घटाने और डिटॉक्स का रामबाण — इनमें कितना सच है? कच्ची और पकी पु-एर के फ़र्क़ से लेकर ख़राब ढंग से रखी चाय को पहचानने तक, यह लेख एक-एक करके भ्रम दूर करता है।",
    "ind": "Pu-erh dikelilingi lebih banyak rumor daripada teh mana pun. Semakin tua semakin baik, pu-erh asli harus berbau apek, mujarab untuk diet dan detoks — seberapa benar semua itu? Artikel ini mengurai mitosnya satu per satu, dari perbedaan pu-erh mentah dan matang hingga cara mengenali teh yang disimpan dengan buruk.",
+   "it": "Il pu-erh attira più voci di quasi ogni altro tè. Più è vecchio, meglio è; il vero pu-erh dovrebbe odorare di muffa; fa miracoli per dieta e disintossicazione: quanto c'è di vero? Dalla differenza tra pu-erh crudo e maturo al riconoscimento di un tè mal conservato, questo articolo esamina i miti uno per uno.",
    "ja": "プーアル茶にはとりわけ噂が多くつきまといます。古いほど無条件に良い、カビの匂いがしてこそ本物、ダイエットや解毒に特効——どこまでが本当でしょう。生茶と熟茶の違いから、保管に失敗した茶の見分け方まで、プーアル茶をめぐる誤解を一つずつ整理しました。",
    "ko": "보이차에는 유난히 소문이 많습니다. 오래될수록 무조건 좋다, 곰팡이 냄새가 나야 진짜다, 다이어트와 해독에 특효다 — 어디까지가 사실일까요. 생차와 숙차의 차이부터 보관 상태를 가르는 법까지, 보이차를 둘러싼 오해를 하나씩 정리했습니다.",
    "ms": "Hanya sedikit teh yang dikelilingi khabar angin sebanyak pu-erh. Semakin tua semakin baik tanpa syarat, pu-erh asli mesti berbau kulat, mujarab untuk langsing dan detoks — sejauh mana benarnya? Artikel ini menyemak mitos satu demi satu, daripada perbezaan pu-erh mentah dan matang hingga cara mengenal pasti teh yang disimpan dengan buruk.",
@@ -8659,6 +9171,7 @@ window.TEAFaiCulture = [
    "fr": "Le thé pu-erh : idées reçues et réalités",
    "hi": "पु-एर चाय: मिथक और सच",
    "ind": "Teh Pu-erh: Mitos dan Fakta",
+   "it": "Tè Pu-erh: miti e fatti",
    "ja": "プーアル茶への誤解と真実",
    "ko": "보이차에 대한 오해와 진실",
    "ms": "Teh Pu-erh: Mitos dan Fakta",
@@ -8941,6 +9454,48 @@ window.TEAFaiCulture = [
     {
      "h": "Membuatnya di rumah — tiga resep wiki",
      "p": "Untuk cara Hong Kong, seduh daun teh campuran sekitar dua kali lebih pekat dari biasanya, saring bolak-balik melalui kain atau saringan halus, masukkan susu evaporasi tanpa gula ke dalam cangkir terlebih dahulu, tuangkan teh panas ke atasnya, dan maniskan dengan gula. Untuk dua cangkir, 12g daun dalam 500ml air dengan 60–70ml susu evaporasi per cangkir adalah takaran yang pas. Teh susu royal mengikuti resep yang dimuat di Wikipedia dan Namu Wiki: didihkan 80–100ml air dalam panci kecil, tambahkan 4–6g daun selama 2–3 menit, tuangkan 80–200ml susu, hangatkan perlahan dengan api kecil, lalu angkat dan saring sebelum susu mendidih — terus aduk agar susu tidak lengket dan gosong. Versi Inggris yang paling sederhana menyeduh satu kantong teh (3g daun) dalam 200–300ml air mendidih selama 3–4 menit, lalu menambahkan susu dan gula; Inggris memakai perbandingan sekitar sembilan bagian teh berbanding satu bagian susu, sedangkan selera Korea berkisar dari 1:1 hingga 4:1. Simpan teh susu buatan sendiri di lemari es dan habiskan pada hari yang sama, dan jika kafein mengganggu Anda, batasi pada jam-jam awal hari."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cos'è il tè al latte: un abbinamento, infinite varianti",
+     "p": "Il tè al latte è semplicemente tè forte con latte e dolcezza, eppure quell'unico abbinamento è diventato una bevanda diversa in ogni paese. Che il latte vada prima o dopo, che sia latte evaporato o fresco, che si aggiungano spezie o sale: ogni scelta cambia completamente la tazza. La forma più antica è il tè al latte salato dei nomadi dell'Asia centrale, che bollivano tè in mattoni con il latte e lo bevevano quasi come un pasto, quando il tè era prezioso. I dolci tè al latte da caffetteria di oggi sono solo l'ultimo capitolo di quella lunga storia. Una regola vale ovunque: il tè deve essere preparato abbastanza forte da reggere il latte."
+    },
+    {
+     "h": "Hong Kong: il tè «calza di seta» e il cha chaan teng",
+     "p": "Il tè al latte di Hong Kong si fonda su miscelazione e filtraggio. Una miscela di tè neri basata principalmente sul Ceylon viene preparata molto forte, poi versata avanti e indietro attraverso un lungo sacco di stoffa. Il versamento ripetuto ossigena il tè e ne ammorbidisce la consistenza, e poiché la stoffa macchiata di tè somiglia a una calza, la bevanda ha guadagnato il nome di «tè al latte calza di seta». Usa latte evaporato non zuccherato invece del latte fresco e — un punto spesso trascurato — la dolcezza viene dallo zucchero, non dal latte; anche con il latte condensato zuccherato, gli hongkonghesi ne aggiungono solo quanto basta per dare corpo e completano la dolcezza con lo zucchero. A Lan Fong Yuen, aperto nel 1952, si attribuisce l'introduzione del metodo, e lo yuanyang, sette parti di tè al latte e tre parti di caffè, è l'altra specialità del cha chaan teng. Nelle tavole calde di Hong Kong, questa è ancora la tazza abituale del mattino."
+    },
+    {
+     "h": "Taiwan: la nascita del bubble tea",
+     "p": "Alla fine degli anni '80, Taiwan portò il tè al latte in una direzione completamente diversa: tè freddo shakerato fino a fare schiuma e servito con perle di tapioca gommose, il tè al latte con perle. Chun Shui Tang a Taichung e Hanlin Tea Room a Tainan rivendicano entrambi di averlo inventato, e la disputa non è mai stata risolta, ma chiunque sia stato il primo, il bubble tea ha poi colonizzato i menu delle caffetterie di tutto il mondo. La scelta del livello di dolcezza e di ghiaccio, la cannuccia larga e una lista sempre più lunga di aggiunte sono diventati l'identità del tè al latte taiwanese. Il tè nero è la base classica, anche se le versioni al tè verde al gelsomino e all'oolong sono ovunque."
+    },
+    {
+     "h": "India: il masala chai, bollito con le spezie",
+     "p": "Il chai indiano non viene messo in infusione: viene bollito. Un tè nero forte ed economico come l'Assam CTC va in pentola con latte e acqua, insieme a cardamomo, zenzero, cannella e chiodi di garofano, e tutto viene portato insieme a piena ebollizione. Ogni casa e ogni bancarella ha la propria miscela di spezie, e quella miscela è la sua firma. I chaiwala di strada tengono le pentole sul fuoco tutto il giorno, servendo piccoli bicchieri o tazze di argilla non smaltata chiamate kulhad. Di solito è generosamente zuccherato e abbastanza latteo da valere come un piccolo pasto. La cultura del tè piantata nell'era coloniale incontrò le spezie dell'India e diventò qualcosa di completamente nuovo."
+    },
+    {
+     "h": "Thailandia e Malesia: cha yen e teh tarik",
+     "p": "Il cha yen thailandese inizia con un tè forte preparato da una miscela per tè thailandese, mescolato con latte condensato zuccherato, versato su un bicchiere pieno di ghiaccio e completato con uno strato di latte evaporato in superficie. Il suo bagliore arancione viene da miscele thailandesi che aggiungono alla foglia aromatizzanti come la vaniglia, e la sua ricca dolcezza è pensata per accompagnare cibi piccanti. Il teh tarik malese, letteralmente «tè tirato», si prepara versando tè al latte caldo avanti e indietro tra due recipienti da una certa altezza, il che crea schiuma e lo porta a temperatura da bere. La tecnica è nata nelle bancarelle mamak gestite da venditori musulmani indiani: più lungo è il «tiro», più setosa è la schiuma. Entrambe le bevande mettono al centro la profonda dolcezza del latte condensato."
+    },
+    {
+     "h": "Gran Bretagna: prima il latte o prima il tè?",
+     "p": "In Gran Bretagna, lo standard è un po' di latte aggiunto al tè nero: lì «tè» di solito significa tè al latte, tanto è intrecciato nella vita quotidiana. La scelta tra MIF (milk in first, prima il latte) e TIF (tea in first, prima il tè) alimenta il dibattito da oltre 150 anni. La Royal Society of Chemistry una volta consigliò di mettere prima il latte, perché la caseina, la maggior parte delle proteine del latte, si denatura sopra i 75°C e può cambiare il gusto. Non c'è però una risposta definitiva; la maggior parte delle persone lo prepara semplicemente come è cresciuta a farlo."
+    },
+    {
+     "h": "Royal milk tea e London fog: i tè al latte da caffetteria",
+     "p": "Il royal milk tea giapponese prese la strada opposta rispetto alla tazza britannica. Il nome fu registrato e venduto da Lipton nel 1965, servito per la prima volta dall'azienda partner di Lipton a Kyoto. Invece di mettere il tè in infusione e aggiungere il latte, una piccola quantità d'acqua prepara le foglie in modo forte, si aggiunge il latte e si scalda insieme nella pentola — oppure le foglie vengono sobbollite direttamente nel latte — ottenendo una bevanda molto più ricca e cremosa. Nonostante il nome, non ha nulla a che fare con la regalità. Il London fog canadese è un tè al latte nato in caffetteria, cominciato a Vancouver negli anni '90: Earl Grey con latte montato a vapore e sciroppo di vaniglia, dove la «nebbia» è la schiuma chiara del latte vaporizzato. Per prepararlo, rivestite la tazza con sciroppo di vaniglia, sciogliete lo zucchero in Earl Grey preparato forte, poi versate il latte caldo in proporzione da due parti di latte a una parte di tè, fino a parti uguali. Seguirono varianti dai nomi di città, come il Seattle fog con latte di soia e sciroppo di nocciola, il Dublin fog fatto con tè Irish breakfast e il Victoria fog con lavanda."
+    },
+    {
+     "h": "Sale e burro: Mongolia e Tibet",
+     "p": "Non tutti i tè al latte sono dolci. Il süütei tsai mongolo è tè in mattoni bollito con latte e acqua, condito con sale e talvolta arricchito con cereali tostati o burro: un alimento riscaldante nella fredda steppa, bevuto più come cibo che come dessert. Il tè al burro tibetano, il po cha, si prepara sbattendo tè forte con burro di yak e sale finché il grasso si emulsiona; ad alta quota le persone possono berne decine di tazze al giorno. In entrambi, sale e grasso ricco prendono il posto dello zucchero, a ricordare che il tè al latte nacque come sostentamento, non come sfizio."
+    },
+    {
+     "h": "Prepararlo a casa: tre ricette wiki",
+     "p": "Per il metodo di Hong Kong, preparate le foglie miscelate circa il doppio più forti del solito, filtratele avanti e indietro attraverso una stoffa o un setaccio fine, mettete prima nella tazza il latte evaporato non zuccherato, versatevi sopra il tè caldo e dolcificate con zucchero. Per due tazze funzionano bene 12 g di foglie in 500 ml d'acqua, con 60–70 ml di latte evaporato per tazza. Il royal milk tea segue la ricetta riportata in Wikipedia e Namu Wiki: portate a ebollizione 80–100 ml d'acqua in un pentolino, aggiungete 4–6 g di foglie per 2–3 minuti, versate 80–200 ml di latte, scaldate lentamente a fuoco basso e togliete dal fuoco e filtrate prima che il latte bolla — continuate a mescolare perché il latte non si attacchi e non bruci. La versione britannica più semplice mette in infusione una bustina di tè (3 g di foglie) in 200–300 ml d'acqua bollente per 3–4 minuti, poi aggiunge latte e zucchero; in Gran Bretagna il rapporto è circa nove parti di tè e una parte di latte, mentre i gusti coreani vanno da 1:1 a 4:1. Conservate il tè al latte fatto in casa in frigorifero e bevetelo lo stesso giorno, e se la caffeina vi disturba, limitatelo alle prime ore della giornata."
+    },
+    {
+     "h": "Perché il latte cambia il tè",
+     "p": "Le proteine e il grasso del latte si legano ai tannini del tè, ammorbidendo l'astringenza e arrotondando l'aroma. Ecco perché i tè neri forti e tannici si abbinano bene al latte, mentre i delicati tè verdi o bianchi perdono il loro aroma sotto di esso. Lo zucchero non dolcifica soltanto, ma riduce anche quanto il tè sembra astringente."
     }
    ],
    "ja": [
@@ -9347,6 +9902,7 @@ window.TEAFaiCulture = [
    "fr": "Le simple mariage du thé noir et du lait est devenu le thé « bas de soie » de Hong Kong, le bubble tea de Taïwan, le masala chai de l'Inde et le thé au lait salé de Mongolie. Un tour du monde des thés au lait, de leurs histoires et de la façon de les préparer chez soi.",
    "hi": "काली चाय और दूध की साधारण जोड़ी हांगकांग की सिल्क-स्टॉकिंग टी, ताइवान की बबल टी, भारत की मसाला चाय और मंगोलिया की नमकीन दूध वाली चाय बन गई। दुनिया भर की मिल्क टी की सैर, उनकी कहानियाँ, और घर पर उन्हें बनाने का तरीका।",
    "ind": "Perpaduan sederhana antara teh hitam dan susu menjelma menjadi teh stocking sutra Hong Kong, bubble tea Taiwan, masala chai India, hingga teh susu asin Mongolia. Jelajahi teh susu dari berbagai negara, kisah di baliknya, dan cara membuatnya di rumah.",
+   "it": "Il semplice abbinamento di tè nero e latte è diventato il tè «calza di seta» di Hong Kong, il bubble tea di Taiwan, il masala chai dell'India e il tè al latte salato della Mongolia. Un viaggio tra i tè al latte del mondo, le loro storie e come prepararli a casa.",
    "ja": "紅茶にミルクを合わせただけのシンプルな組み合わせが、香港の絲襪奶茶（ストッキングミルクティー）、台湾のタピオカミルクティー、インドのマサラチャイ、モンゴルの塩ミルクティーへと姿を変えました。世界のミルクティーとその物語、そして家庭での作り方をめぐる旅です。",
    "ko": "홍차에 우유를 더한 단순한 조합이 홍콩의 스타킹 밀크티, 대만의 버블티, 인도의 마살라 차이, 몽골의 소금 밀크티까지 전혀 다른 음료가 됐습니다. 나라별 밀크티의 역사와 특징, 집에서 만드는 법을 정리했습니다.",
    "ms": "Gabungan mudah antara teh hitam dan susu telah menjadi teh stoking sutera Hong Kong, teh buih Taiwan, masala chai India dan teh susu masin Mongolia. Ikuti jelajah teh susu dunia, kisah di sebaliknya, dan cara membuatnya di rumah.",
@@ -9366,6 +9922,7 @@ window.TEAFaiCulture = [
    "fr": "Les thés au lait du monde",
    "hi": "दुनिया की मिल्क टी",
    "ind": "Teh Susu dari Seluruh Dunia",
+   "it": "I tè al latte del mondo",
    "ja": "世界のミルクティー",
    "ko": "세계의 밀크티",
    "ms": "Teh Susu dari Seluruh Dunia",
@@ -9536,6 +10093,32 @@ window.TEAFaiCulture = [
     {
      "h": "Cara membaca tanda grade dengan bijak",
      "p": "Saat Anda menjumpai grade pada kemasan, ingatlah tiga hal. Pertama, grade menggambarkan bentuk daun, bukan janji rasa. Kedua, dua OP bisa terasa sangat berbeda tergantung asal dan musim petik (first flush, second flush). Ketiga, sesuaikan ukuran dengan cara Anda menyeduh: grade daun utuh untuk penyeduhan daun lepas yang perlahan, grade patahan dan fannings untuk secangkir teh yang cepat dan kuat."
+    }
+   ],
+   "it": [
+    {
+     "h": "I gradi descrivono la forma della foglia, non il suo gusto",
+     "p": "Le lettere sulle confezioni di tè nero — Orange Pekoe, FOP, BOPF — sono «gradi» stabiliti nel commercio britannico del tè. Un grado qui non è una classifica di qualità come alto, medio e basso; è un codice per la dimensione della foglia lavorata e per quanta gemma giovane (tip) vi è mescolata. Le foglie intere grandi stanno in alto, le foglie finemente spezzate in basso. «Orange» non ha nulla a che fare con il frutto: la storia più raccontata lo fa risalire alla Casa d'Orange olandese."
+    },
+    {
+     "h": "La scala delle foglie intere: da OP a SFTGFOP",
+     "p": "La base è OP (Orange Pekoe), il grado standard a foglia intera. Ogni lettera aggiunta aumenta la quota di gemme e la cura nella selezione. FOP (Flowery Orange Pekoe) include gemme giovani; la G in GFOP è Golden (punte dorate), la T in TGFOP è Tippy (ricco di punte), la F in FTGFOP è Finest e la S in SFTGFOP è Special. Un 1 finale indica di solito il lotto migliore all'interno di un giardino. Ma questa scala è soprattutto il sistema indiano e srilankese: una stringa di lettere più lunga non significa automaticamente un tè più gustoso."
+    },
+    {
+     "h": "Gradi a foglia spezzata: BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) è foglia intera spezzata in piccoli pezzi. Ancora più piccoli vengono BOPF (Broken Orange Pekoe Fannings), poi Fannings, poi Dust. Le foglie piccole si infondono in fretta e forti, così riempiono bustine di tè, tè al latte e tè neri CTC. Un gradino più basso non è qualità peggiore: è un lavoro diverso; quando volete una tazza forte al mattino, la foglia spezzata è esattamente quella giusta."
+    },
+    {
+     "h": "Ogni paese lo scrive in modo diverso",
+     "p": "Questi gradi a lettere si concentrano sull'Assam e il Darjeeling indiani e sul tè nero srilankese (Ceylon). Cina e Taiwan mettono al primo posto i propri marchi (grado speciale, primo grado) e i nomi di cultivar e origine; dei tè verdi si parla per stagione di raccolta (prima del Qingming, prima delle piogge) e cultivar più che per lettere di grado. In Giappone, il tipo di tè stesso — sencha, gyokuro — è la classificazione. Leggete quindi i gradi a lettere come la lingua del tè nero, soprattutto del tè nero dell'Asia meridionale."
+    },
+    {
+     "h": "Come leggere con saggezza un marchio di grado",
+     "p": "Quando incontrate un grado su una confezione, tenete a mente tre cose. Primo, un grado descrive la forma della foglia, non una promessa di sapore. Secondo, due OP possono avere gusti molto diversi a seconda dell'origine e della stagione di raccolta (first flush, second flush). Terzo, abbinate la dimensione al modo in cui preparate: gradi a foglia intera per una lenta preparazione con foglie sfuse, gradi spezzati e fannings per una tazza rapida e forte."
+    },
+    {
+     "h": "Gradi e prezzo",
+     "p": "Le lettere di grado registrano dimensione della foglia e quota di gemme, così lo stesso grado può variare molto di prezzo secondo origine e periodo di raccolta. I gradi ricchi di gemme tendono a costare di più perché il materiale è scarso, ma i gradi a foglia spezzata possono adattarsi a chi desidera una tazza più forte. Leggete origine, stagione di raccolta e lavorazione insieme al grado."
     }
    ],
    "ja": [
@@ -9781,6 +10364,7 @@ window.TEAFaiCulture = [
    "fr": "Les OP, FOP et BOPF sur les paquets de thé noir ne sont pas des classements de qualité : ils indiquent la taille des feuilles et la part de bourgeons. Voici comment lire ces lettres.",
    "hi": "काली चाय के पैकेट पर लिखे OP, FOP और BOPF गुणवत्ता की रैंकिंग नहीं हैं — ये पत्ती के आकार और कलियों के अनुपात को दर्शाते हैं। यहाँ इन अक्षरों को पढ़ने का तरीका बताया गया है।",
    "ind": "OP, FOP, dan BOPF pada kemasan teh hitam bukanlah peringkat kualitas — melainkan catatan ukuran daun dan porsi pucuk. Berikut cara membaca huruf-huruf tersebut.",
+   "it": "OP, FOP e BOPF sulle confezioni di tè nero non sono classifiche di qualità: registrano la dimensione della foglia e la quota di gemme. Ecco come leggere le lettere.",
    "ja": "紅茶のパッケージに書かれたOP、FOP、BOPFは品質の順位ではなく、葉の大きさと芽の割合を示す表記です。等級の文字の読み方をまとめました。",
    "ko": "홍차 포장의 OP·FOP·BOPF는 품질 순위가 아니라 잎의 크기와 싹의 비율을 적은 표기예요. 등급 글자 읽는 법을 정리했습니다.",
    "ms": "OP, FOP dan BOPF pada paket teh hitam bukanlah kedudukan kualiti — ia mencatatkan saiz daun dan nisbah pucuk. Berikut cara membaca huruf-huruf tersebut.",
@@ -9800,6 +10384,7 @@ window.TEAFaiCulture = [
    "fr": "Lire les grades de thé — que sont l'Orange Pekoe et le BOPF ?",
    "hi": "चाय के ग्रेड पढ़ना — ऑरेंज पेको और BOPF क्या हैं?",
    "ind": "Membaca Grade Teh — Apa Itu Orange Pekoe dan BOPF?",
+   "it": "Leggere i gradi del tè: che cosa sono Orange Pekoe e BOPF?",
    "ja": "お茶の等級の読み方 — オレンジペコーとBOPFって何？",
    "ko": "차 등급 읽기 — 오렌지 페코, BOPF가 뭐예요?",
    "ms": "Membaca Gred Teh — Apakah Itu Orange Pekoe dan BOPF?",
