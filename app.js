@@ -4613,8 +4613,8 @@
     return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
   }
   function radarSvg(group, scores, editable) {
-    var cx = 110, cy = 96, r = 54, html = "";
-    html += '<svg class="flavor-radar-svg" viewBox="0 0 220 192" role="img" aria-label="' + esc(radarLabel(group)) + '">';
+    var cx = 120, cy = 100, r = 55, html = "";
+    html += '<svg class="flavor-radar-svg" viewBox="0 0 240 200" role="img" aria-label="' + esc(radarLabel(group)) + '">';
     for (var step = 5; step >= 1; step--) {
       var pts = group.axes.map(function (_, i) {
         return radarPoint(cx, cy, r, i, step).map(function (n) { return n.toFixed(1); }).join(",");
@@ -4631,9 +4631,14 @@
     html += '<polygon class="radar-value" points="' + valuePts + '"></polygon>';
     group.axes.forEach(function (a, i) {
       var v = scores[a.id], pt = radarPoint(cx, cy, r, i, v);
-      var lp = radarPoint(cx, cy, r + 14, i, 5);
-      var anchor = Math.abs(lp[0] - cx) < 8 ? "middle" : (lp[0] > cx ? "start" : "end");
-      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + (lp[1] + 4).toFixed(1) + '" text-anchor="' + anchor + '">' +
+      /* 글자는 꼭짓점에 붙인다: 위·아래는 꼭짓점 바로 위·아래 가운데,
+         옆은 꼭짓점과 같은 높이에 두고 바깥쪽으로만 살짝 띄운다. */
+      var vertex = radarPoint(cx, cy, r, i, 5), lp, anchor;
+      if (i === 0) { lp = [cx, vertex[1] - 12]; anchor = "middle"; }
+      else if (i === 3) { lp = [cx, vertex[1] + 13]; anchor = "middle"; }
+      else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
+      else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
+      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) + '" text-anchor="' + anchor + '" dominant-baseline="middle">' +
         esc(radarLabel(a)) + ' <tspan class="radar-score">' + v + '</tspan></text>';
       html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
       if (editable) {
