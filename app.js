@@ -8678,14 +8678,13 @@
   /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
   function renderCommunityGate() {
     var locked = communityLocked();
-    var actions = $("#view-community .comm-actions");
-    if (actions) actions.hidden = locked;
     ["commLead", "commRules", "commDemoNote", "commFilterChips", "commTeaFilter", "postList", "commHiddenNote"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
     var form = $("#postForm");
-    if (form) form.hidden = true;
+    /* 글쓰기·시음 리뷰 쓰기 줄을 없앴으므로 아래 폼을 바로 보여 줍니다. */
+    if (form) form.hidden = locked;
     var mount = $("#commLock");
     if (!mount) return locked;
     if (!locked) {
@@ -8965,36 +8964,7 @@
   }
 
   function bindCommunity() {
-    var writeBtn = $("#commWriteBtn");
     var form = $("#postForm");
-    var cancel = $("#postCancel");
-    if (writeBtn && form) {
-      writeBtn.addEventListener("click", function () {
-        form.hidden = !form.hidden;
-        renderPostForm();
-        if (!form.hidden) {
-          form.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          var nick = $("#postNick");
-          if (nick) nick.focus();
-        }
-      });
-    }
-    if (cancel && form) {
-      cancel.addEventListener("click", function () {
-        form.hidden = true;
-        clearPostPhoto();
-      });
-    }
-    /* 시음 리뷰 쓰기 → 글 종류를 시음 리뷰로 맞춰 폼만 엽니다.
-       화면 이동·포커스 이동은 하지 않아 누른 자리에 그대로 머뭅니다. */
-    var reviewBtn = $("#commReviewBtn");
-    if (reviewBtn && form) {
-      reviewBtn.addEventListener("click", function () {
-        commState.type = "review";
-        form.hidden = false;
-        renderPostForm();
-      });
-    }
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
     var photoInput = $("#postPhotoInput");
     var postPhoto = null;
@@ -9115,7 +9085,6 @@
           commState.flavors = [];
           commState.radar = null;
           var fw = $("#postFlavorChips"); if (fw) fw.innerHTML = "";
-          form.hidden = true;
           renderPostForm();
           renderPostList();
           clearPostPhoto();

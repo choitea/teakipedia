@@ -3216,23 +3216,6 @@ html[lang="zh-TW"] .quiz-q {
 }
 
 /* ---------- 커뮤니티 ---------- */
-.comm-actions {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 14px;
-  flex-wrap: wrap;
-}
-
-.comm-actions .btn {
-  flex: 1 1 auto;
-  font-size: 13px;
-  padding: 0 12px;
-}
-
-.comm-actions .btn-outline {
-  background: var(--paper-2);
-}
-
 .chip-row.tight {
   flex-wrap: wrap;
   overflow: visible;
