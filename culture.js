@@ -483,6 +483,28 @@ window.TEAFaiCulture = [
      "h": "Koreanskt te efter region",
      "p": "Boseong, Hadong och Jeju är Koreas mest kända teområden. Boseong står för en stor del av det inhemska gröna teet, Hadong är känt för vilda tefält längs floden Seomjin och handrostat te, och Jeju för vulkanisk askjord och maritimt klimat. Även inom grönt te förändrar ursprung och tillverkning doften, så att nämna regionen när teet serveras berikar samtalet."
     }
+   ],
+   "fi": [
+    {
+     "h": "Charye, teen tarjoamisen riitti",
+     "p": "Korealaisen esi-isäriitin, charyen (차례), selitetään laajalti saaneen alkunsa tavasta tarjota teetä esi-isille. Goryeon ja Joseonin temppeleissä, hovissa ja oppineiden kodeissa tee valmistettiin huolellisesti vieraita vastaanotettaessa ja esi-isiä kunnioitettaessa. Tee ei ollut koskaan vain juoma; se oli tapa välittää sydämensä."
+    },
+    {
+     "h": "Daryen peruskulku",
+     "p": "Keitä ensin vesi ja lämmitä teekannu ja kupit kuumalla vedellä. Laita lehdet lämmitettyyn kannuun, kaada päälle oikeanlämpöistä vettä ja anna teen hautua. Kaataessasi vuorottele pieniä määriä kuppien välillä, jotta jokaisesta kupista tulee yhtä vahva."
+    },
+    {
+     "h": "Vieraanvaraisuuden henki",
+     "p": "Daryen sydän on asenne, ei tekniikka. Isäntä valmistelee kaiken ennen kuin vieras istuu alas ja tarjoaa kupin kahdella kädellä. Vieraan juodessa isäntä puhuu vähän ja pysyy hiljaa tarkkaavaisena, jotta vieras voi keskittyä tuoksuun ja makuun."
+    },
+    {
+     "h": "Arkipäivän darye tänään",
+     "p": "Nykyään yksinkertaistettu arkipäivän darye on laajalle levinnyt. Kotona tai teehuoneessa yhden teekannun ja muutaman kupin äärellä ihmiset jakavat teen rauhan ja keskustelun hetkenä. Jos olet vasta aloittamassa, pelkkä veden lämpötilan ja haudutusajan huomioiminen riittää hyvän kupillisen tarjoamiseen."
+    },
+    {
+     "h": "Korealainen tee alueittain",
+     "p": "Boseong, Hadong ja Jeju ovat Korean tunnetuimpia teealueita. Boseongin osuus kotimaisesta vihreästä teestä on suuri, Hadong tunnetaan Seomjin-joen varren villiteepelloista ja käsin paahdetusta teestä ja Jeju vulkaanisesta tuhkamaasta ja merellisestä ilmastosta. Vihreässäkin teessä alkuperä ja valmistus muuttavat tuoksua, joten alueen mainitseminen teetä tarjottaessa rikastuttaa keskustelua."
+    }
    ]
   },
   "cat": "ceremony",
@@ -518,7 +540,8 @@ window.TEAFaiCulture = [
    "da": "I Korea har te og etikette længe været ét: ordet for et aneritual, charye, betyder bogstaveligt 'te-ritual'. Denne artikel gennemgår det daglige daryes forløb, fra vandet koges, til koppen bydes med begge hænder.",
    "nl": "In Korea zijn thee en etiquette al lang één: het woord voor een voorouderritueel, charye, betekent letterlijk 'theeritueel'. Dit artikel volgt het verloop van de alledaagse darye, van het koken van het water tot het met beide handen aanbieden van het kopje.",
    "pl": "W Korei herbata i etykieta od dawna stanowią jedność: nazwa obrzędu ku czci przodków, charye, dosłownie znaczy „obrzęd herbaciany”. Artykuł przedstawia przebieg codziennego darye, od zagotowania wody po podanie czarki obiema rękami.",
-   "sv": "I Korea har te och etikett länge varit ett: ordet för en förfadersrit, charye, betyder bokstavligen »terit«. Den här artikeln går igenom vardagens darye, från att koka vattnet till att räcka fram koppen med båda händerna."
+   "sv": "I Korea har te och etikett länge varit ett: ordet för en förfadersrit, charye, betyder bokstavligen »terit«. Den här artikeln går igenom vardagens darye, från att koka vattnet till att räcka fram koppen med båda händerna.",
+   "fi": "Koreassa tee ja etiketti ovat pitkään olleet yhtä: esi-isille omistettua riittiä tarkoittava sana charye merkitsee kirjaimellisesti ”teeriittiä”. Tämä artikkeli käy läpi arkipäivän daryen kulun veden keittämisestä kupin tarjoamiseen kahdella kädellä."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -545,7 +568,8 @@ window.TEAFaiCulture = [
    "da": "Koreansk darye — etiketten ved at byde te",
    "nl": "Koreaanse darye — De etiquette van het aanbieden van thee",
    "pl": "Koreańskie darye — etykieta podawania herbaty",
-   "sv": "Koreansk darye — etiketten kring att bjuda på te"
+   "sv": "Koreansk darye — etiketten kring att bjuda på te",
+   "fi": "Korealainen darye — teen tarjoamisen etiketti"
   }
  },
  {
@@ -931,6 +955,24 @@ window.TEAFaiCulture = [
      "h": "Gongfu-te i siffror",
      "p": "Gongfu-bryggning använder vanligen en liten kanna eller gaiwan på omkring 100 ml, gott om blad och korta dragtider på 10–30 sekunder som delas över många omgångar. Bladen fyller ofta en tredjedel till hälften av kärlet, och ett bra oolongte behåller sin doft genom fem eller sex bryggningar eller mer. Den första bryggningen hälls ofta bort som en sköljning för att väcka bladen, även om delikata teer kan drickas från första upphällningen."
     }
+   ],
+   "fi": [
+    {
+     "h": "Gongfu-teen kotiseutu",
+     "p": "Gongfu-tee (工夫茶) kehittyi Chaozhoussa Guangdongissa ja Minnanin alueella eteläisessä Fujianissa. Qing-dynastian aikaiset merkinnät kuvaavat jo Chaozhoun gongfu-teetä, ja tyyli on vaikuttanut voimakkaasti teekäytäntöihin kaikkialla Kiinassa ja Taiwanissa."
+    },
+    {
+     "h": "”Gongfu” tarkoittaa aikaa ja huolenpitoa",
+     "p": "Tässä gongfu ei tarkoita kamppailulajeja. Se tarkoittaa ajan ja taidon omistamista jollekin. Nimi kuvastaa jokaiseen vaiheeseen vuodatettua huolenpitoa: hyvien lehtien valitsemista, veden lämmittämistä ja hauduttamista lyhyinä, toistuvina haudutuksina."
+    },
+    {
+     "h": "Pienet astiat, vahva tee, monta kierrosta",
+     "p": "Gongfu-haudutuksessa käytetään kämmenenkokoista teekannua tai gaiwania, joka täytetään runsaasti lehdillä, haudutetaan lyhyesti ja toistetaan viisi kertaa tai useammin. Jokainen haudutus muuttaa tuoksua ja makua hieman, ja tuon muutoksen maistaminen kierros kierrokselta on tyylin nautinto."
+    },
+    {
+     "h": "Gongfu-tee numeroina",
+     "p": "Gongfu-haudutuksessa käytetään tyypillisesti pientä, noin 100 ml:n kannua tai gaiwania, runsaasti lehteä ja lyhyitä 10–30 sekunnin haudutuksia, jotka jaetaan monena kierroksena. Lehdet täyttävät usein kolmanneksen tai puolet astiasta, ja hyvä oolong säilyttää tuoksunsa viiden tai kuuden haudutuksen läpi tai pidempään. Ensimmäinen haudutus kaadetaan usein pois huuhteluna lehtien herättämiseksi, vaikka herkät teet saatetaan juoda jo ensimmäisestä kaadosta."
+    }
    ]
   },
   "cat": "ceremony",
@@ -966,7 +1008,8 @@ window.TEAFaiCulture = [
    "da": "Født i Chaozhou og det sydlige Fujian brygger gongfu-te stærk te i en lille kande eller gaiwan og deler den over mange korte udtræk. Lær, hvad retfærdighedskanden og aromakoppen gør, og hvorfor 'gongfu' betyder tid og omhu.",
    "nl": "Ontstaan in Chaozhou en het zuiden van Fujian, zet gongfu-thee sterke thee in een piepklein potje of een gaiwan en deelt die over veel korte infusies. Ontdek wat de eerlijkheidskan en het aromakopje doen, en waarom 'gongfu' tijd en zorg betekent.",
    "pl": "Zrodzona w Chaozhou i południowym Fujian herbata gongfu parzy mocny napar w maleńkim dzbanku lub gaiwanie i dzieli go na wiele krótkich parzeń. Poznaj rolę dzbanka sprawiedliwości i czarki aromatycznej oraz dowiedz się, dlaczego „gongfu” oznacza czas i troskę.",
-   "sv": "Gongfu-teet, som föddes i Chaozhou och södra Fujian, bryggs starkt i en liten kanna eller gaiwan och delas över många korta bryggningar. Lär dig vad rättvisekannan och doftkoppen gör, och varför »gongfu« betyder tid och omsorg."
+   "sv": "Gongfu-teet, som föddes i Chaozhou och södra Fujian, bryggs starkt i en liten kanna eller gaiwan och delas över många korta bryggningar. Lär dig vad rättvisekannan och doftkoppen gör, och varför »gongfu« betyder tid och omsorg.",
+   "fi": "Chaozhoussa ja eteläisessä Fujianissa syntynyt gongfu-tee haudutetaan vahvana pikkuruisessa kannussa tai gaiwanissa ja jaetaan monena lyhyenä haudutuksena. Opi, mitä reiluuskannu ja tuoksukuppi tekevät ja miksi ”gongfu” tarkoittaa aikaa ja huolenpitoa."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -993,7 +1036,8 @@ window.TEAFaiCulture = [
    "da": "Kinesisk gongfu-te — små kander, mange udtræk",
    "nl": "Chinese gongfu-thee — Kleine potjes, veel infusies",
    "pl": "Chińska herbata gongfu — małe dzbanki, wiele parzeń",
-   "sv": "Kinesiskt gongfu-te — små kannor, många bryggningar"
+   "sv": "Kinesiskt gongfu-te — små kannor, många bryggningar",
+   "fi": "Kiinalainen gongfu-tee — pieniä kannuja, monta haudutusta"
   }
  },
  {
@@ -1479,6 +1523,28 @@ window.TEAFaiCulture = [
      "h": "Hur mycket matcha i en skål",
      "p": "En skål matcha i sadō vispas vanligen av 1,5–2 g pulver i 60–80 ml vatten på 70–80 °C. Tjock koicha använder mindre vatten och blir nästan grötlik, medan tunn usucha vispas till ett lätt skum. Chasen är av kluvet bambu; skölj den och torka den på ett ställ efter användning så att den behåller formen."
     }
+   ],
+   "fi": [
+    {
+     "h": "Matchan vispaaminen kulhossa",
+     "p": "Sadōssa jauhemainen matcha laitetaan teekulhoon (chawan), lisätään kuumaa vettä ja tee vispataan bambuvispilällä (chasen) vaahtoavaksi. Isäntä valmistaa teen jokaisen vieraan edessä, ja ensin tarjoillaan sesongin makeinen tasapainottamaan matchan kitkeryyttä."
+    },
+    {
+     "h": "Sen no Rikyū ja wabi",
+     "p": "1500-luvun teemestarin Sen no Rikyūn ansioksi luetaan wabi-teetyylin täydellistäminen — kauneuden löytäminen yksinkertaisuudesta ja epätäydellisyydestä. Ylenpalttisten välineiden sijaan hän arvosti rustiikkisia kulhoja ja pieniä teehuoneita, ja sadō muotoutui henkisen harjoituksen tieksi."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Arvostettu sanonta ichi-go ichi-e (一期一會) tarkoittaa, että tämä kohtaaminen tapahtuu vain kerran elämässä. Isäntä vuodattaa täyden huolenpitonsa tilaisuuteen, joka ei koskaan toistu, ja vieras ottaa tuon huolenpidon vastaan kiitollisuudella nauttien yhdestä ainoasta kulhosta."
+    },
+    {
+     "h": "Vieraiden peruskäytöstavat",
+     "p": "Kulhon vastaanottaessaan vieras kumartaa kevyesti ja kääntää sitten kulhoa hieman kämmenellään, jotta ei joisi sen koristellusta etupuolesta. Lopetettuaan vieras pyyhkii reunan, ihailee kulhoa ja kiittää isäntää. Tämän yksinkertaisen kulun tunteminen riittää hyvin ensimmäiseen kokemukseen."
+    },
+    {
+     "h": "Kuinka paljon matchaa kulhossa",
+     "p": "Sadōn matchakulhoon vispataan yleensä 1,5–2 g jauhetta 60–80 ml:aan 70–80 °C:n vettä. Paksu koicha käyttää vähemmän vettä ja muuttuu melkein puuromaiseksi, kun taas ohut usucha vispataan kevyeksi vaahdoksi. Chasen on halkaistua bambua; huuhtele se ja kuivata telineessä käytön jälkeen, jotta se säilyttää muotonsa."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1513,7 +1579,8 @@ window.TEAFaiCulture = [
    "da": "I japansk sadō piskes matcha i en teskål og serveres til hver gæst. Denne artikel introducerer Sen no Rikyūs wabi-æstetik, ånden i ichi-go ichi-e og grundlæggende gæstemanerer for begyndere.",
    "nl": "In de Japanse sadō wordt matcha in een theekom geklopt en aan elke gast geserveerd. Dit artikel introduceert Sen no Rikyū's wabi-esthetiek, de geest van ichi-go ichi-e en basisgastmanieren voor beginners.",
    "pl": "W japońskim sadō matchę ubija się w czarze herbacianej i podaje każdemu gościowi. Artykuł przedstawia estetykę wabi Sen no Rikyū, ducha ichi-go ichi-e oraz podstawowe maniery gościa dla początkujących.",
-   "sv": "I japansk sadō vispas matcha i en teskål och serveras till varje gäst. Den här artikeln presenterar Sen no Rikyūs wabi-estetik, andan i ichi-go ichi-e och grundläggande gästmanér för nybörjare."
+   "sv": "I japansk sadō vispas matcha i en teskål och serveras till varje gäst. Den här artikeln presenterar Sen no Rikyūs wabi-estetik, andan i ichi-go ichi-e och grundläggande gästmanér för nybörjare.",
+   "fi": "Japanilaisessa sadōssa matcha vispataan teekulhossa ja tarjoillaan jokaiselle vieraalle. Tämä artikkeli esittelee Sen no Rikyūn wabi-estetiikan, ichi-go ichi-en hengen ja aloittelijoiden peruskäytöstavat vieraana."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1540,7 +1607,8 @@ window.TEAFaiCulture = [
    "da": "Japansk sadō — én kop, ét møde",
    "nl": "Japanse sadō — Eén kom, één ontmoeting",
    "pl": "Japońskie sadō — jedna czarka, jedno spotkanie",
-   "sv": "Japansk sadō — en kopp, ett möte"
+   "sv": "Japansk sadō — en kopp, ett möte",
+   "fi": "Japanilainen sadō — yksi kuppi, yksi kohtaaminen"
   }
  },
  {
@@ -2026,6 +2094,28 @@ window.TEAFaiCulture = [
      "h": "Vad som räknas som högbergste",
      "p": "Taiwanesiskt oolongte från höga berg betyder vanligen te odlat över omkring 1 000 m, från områden som Alishan, Lishan och Dayuling. Högre, svalare trädgårdar med stora temperaturskillnader mellan dag och natt bromsar tillväxten och tenderar att gynna mustigt djup och blommig doft. Höjden ensam avgör dock inte kvaliteten; sort, tillverkning och rostning betyder lika mycket."
     }
+   ],
+   "fi": [
+    {
+     "h": "Laoren cha, hitaasti jaettu tee",
+     "p": "Laoren cha (老人茶, ”vanhusten tee”) oli ikääntyneiden ihmisten arkitapa kokoontua puiden tai räystäiden alle hauduttamaan oolongia vahvana pienessä kannussa ja jakamaan se hitaasti. Sana ”vanhukset” kantaa asennetta: teetä ei koskaan kiirehditä."
+    },
+    {
+     "h": "Teetaidehuoneeseen",
+     "p": "Taiwanin talouden kasvaessa 1970- ja 1980-luvuilla teelle omistetut teehuoneet — chayiguan — lisääntyivät, ja laoren chan tapa jalostui muodolliseksi ”teetaiteeksi”. Nykyään nämä teehuoneet ovat paikkoja, joissa vierailijat useimmiten kokevat taiwanilaisen oolongin."
+    },
+    {
+     "h": "Tuoksu ensin, tuoksukupilla",
+     "p": "Taiwanilainen teetaide tunnetaan tuoksusta nauttimisesta ennen makua. Haudutettu tee kaadetaan ensin korkeaan tuoksukuppiin (wenxiangbei) ja siirretään sitten juomakuppiin; vieras nostaa sitten tyhjennetyn tuoksukupin ja hengittää jäljelle jäänyttä tuoksua — keino nauttia täysin oolongin rikkaasta aromista."
+    },
+    {
+     "h": "Pieni zisha-kannu, keskittyneet siemaukset",
+     "p": "Sekä laoren cha että teetaide käyttävät pientä zisha-savikannua, joka täytetään runsaasti lehdillä ja haudutetaan lyhyinä toistuvina haudutuksina. Kupit ovat pikkuruisia, mutta jokainen siemaus on keskittynyt, ja maun muuttumisen jakaminen haudutuksesta toiseen on taiwanilaisen oolongin ilo."
+    },
+    {
+     "h": "Mikä lasketaan korkean vuoriston teeksi",
+     "p": "Taiwanilainen korkean vuoriston oolong tarkoittaa yleensä noin 1 000 metrin yläpuolella kasvatettua teetä sellaisilta alueilta kuin Alishan, Lishan ja Dayuling. Korkeammat, viileämmät puutarhat, joissa päivän ja yön vaihtelut ovat suuria, hidastavat kasvua ja suosivat yleensä suolaista syvyyttä ja kukkaista tuoksua. Pelkkä korkeus ei kuitenkaan ratkaise laatua; lajike, valmistus ja paahtaminen merkitsevät yhtä paljon."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2061,7 +2151,8 @@ window.TEAFaiCulture = [
    "da": "I Taiwan samledes ældre engang for at dele stærk oolong fra små lerpotter — en skik kaldet laoren cha, som voksede til nutidens tekunsthuse. Opdag det aroma-først-ritual, der bruger duftkoppen.",
    "nl": "In Taiwan kwamen ouderen ooit samen om sterke oolong uit piepkleine kleipotjes te delen — een gebruik genaamd laoren cha dat uitgroeide tot de theekunsthuizen van vandaag. Ontdek het aroma-eerst-ritueel met het geurkopje.",
    "pl": "Na Tajwanie starsi ludzie gromadzili się kiedyś, aby dzielić się mocnym oolongiem z maleńkich glinianych dzbanków — zwyczaj zwany laoren cha, który przerodził się w dzisiejsze domy sztuki herbaty. Poznaj rytuał stawiający aromat na pierwszym miejscu, z użyciem czarki zapachowej.",
-   "sv": "I Taiwan samlades förr de äldre för att dela starkt oolongte ur små lerkannor — en sed kallad laoren cha som växte till dagens tekonsthus. Upptäck den doftförsta ritualen med doftkoppen."
+   "sv": "I Taiwan samlades förr de äldre för att dela starkt oolongte ur små lerkannor — en sed kallad laoren cha som växte till dagens tekonsthus. Upptäck den doftförsta ritualen med doftkoppen.",
+   "fi": "Taiwanissa vanhukset kokoontuivat aikoinaan jakamaan vahvaa oolongia pikkuruisista savikannuista — tapa nimeltä laoren cha, joka kasvoi tämän päivän teetaidehuoneiksi. Tutustu tuoksukupilla tehtävään, tuoksu edellä kulkevaan rituaaliin."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -2088,7 +2179,8 @@ window.TEAFaiCulture = [
    "da": "Taiwanesisk tekunst — fra laoren cha til tehuset",
    "nl": "Taiwanese theekunst — Van laoren cha tot het theehuis",
    "pl": "Tajwańska sztuka herbaty — od laoren cha do herbaciarni",
-   "sv": "Taiwanesisk tekonst — från laoren cha till tehuset"
+   "sv": "Taiwanesisk tekonst — från laoren cha till tehuset",
+   "fi": "Taiwanilainen teetaide — laoren chasta teehuoneeseen"
   }
  },
  {
@@ -2574,6 +2666,28 @@ window.TEAFaiCulture = [
      "h": "Brittiskt te i siffror",
      "p": "En ofta citerad siffra sätter det brittiska tedrickandet till omkring 100 miljoner koppar om dagen. Eftermiddagsteet sägs ha börjat på 1840-talet med hertiginnan av Bedford, som ville ha något att stå sig på fram till middagen. Svart te bryggs vanligen starkt med kokande vatten i 3–5 minuter, och mjölk mjukar upp dess strävhet."
     }
+   ],
+   "fi": [
+    {
+     "h": "Miten iltapäivätee alkoi",
+     "p": "1800-luvun puolivälin Britanniassa tapa nauttia teetä kevyen ruoan kera lounaan ja myöhäisen illallisen välillä levisi aristokraattisessa seurapiirissä, ja tämän sanotaan olevan iltapäiväteen alkuperä. Musta tee haudutetaan vahvana teekannussa, kaadetaan kuppeihin ja viimeistellään maidolla ja sokerilla maun mukaan. Tästä maitoisesta, tanakasta haudutuksesta tuli Britannian tunnusomainen tapa juoda teetä."
+    },
+    {
+     "h": "Kolme kerrosta järjestyksessä",
+     "p": "Hotelleissa ja teehuoneissa iltapäivätee saapuu yleensä kolmikerroksisella telineellä. Tavallinen järjestys on aloittaa alimman kerroksen suolaisista voileivistä, kuten kurkkuvoileivistä, siirtyä keskikerroksen skonsseihin hyydytetyn kerman ja hillon kera ja lopettaa ylimmän kerroksen kakkuihin ja pieniin leivonnaisiin. Se, laitetaanko skonsille ensin kerma vai hillo, on itsessään ystävällinen alueellinen kilpailu."
+    },
+    {
+     "h": "Maito ensin vai tee ensin?",
+     "p": "Britanniassa käydään pitkään jatkunutta, hyväntahtoista keskustelua siitä, pitäisikö maito laittaa kuppiin ennen teetä vai sen jälkeen. Maidon laittamisen ensin sanotaan suojanneen herkkiä posliinikuppeja kuuman teen aiheuttamalta shokilta. Kumpikaan tapa ei ole väärä; jokaisella kotitaloudella on yksinkertaisesti oma tapansa."
+    },
+    {
+     "h": "Arkinen teetauko",
+     "p": "Muodollisesta iltapäiväteestä erillään lyhyt teetauko on kudottu brittiläiseen arkielämään. Työn keskeyttäminen pussiteemukin äärelle maidon kera on pieni merkki siitä, että on aika levätä. Teekupin tarjoaminen vieraalle ensimmäiseksi on myös brittiläisen vieraanvaraisuuden perusele."
+    },
+    {
+     "h": "Brittiläinen tee numeroina",
+     "p": "Laajalti siteeratun luvun mukaan britit juovat noin 100 miljoonaa kuppia teetä päivässä. Iltapäiväteen sanotaan alkaneen 1840-luvulla Bedfordin herttuattaresta, joka halusi jotain pärjätäkseen illalliseen asti. Musta tee haudutetaan tyypillisesti vahvana kiehuvalla vedellä 3–5 minuuttia, ja maito pehmentää sen supistavuutta."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2609,7 +2723,8 @@ window.TEAFaiCulture = [
    "da": "Stærk sort te brygget i en kande, serveret med mælk og sukker, og det treetagers ritual med sandwich, scones og kager — plus den daglige tepause.",
    "nl": "Sterke zwarte thee gezet in een pot, geserveerd met melk en suiker, en het ritueel van drie etages met sandwiches, scones en gebak — plus de alledaagse theepauze.",
    "pl": "Mocna czarna herbata zaparzona w dzbanku, podawana z mlekiem i cukrem, oraz trzypoziomowy rytuał kanapek, scones i ciast — a także codzienna przerwa na herbatę.",
-   "sv": "Starkt svart te bryggt i kanna, serverat med mjölk och socker, och den trevånings ritualen med smörgåsar, scones och kakor — plus den vardagliga tepausen."
+   "sv": "Starkt svart te bryggt i kanna, serverat med mjölk och socker, och den trevånings ritualen med smörgåsar, scones och kakor — plus den vardagliga tepausen.",
+   "fi": "Kannussa haudutettu vahva musta tee maidon ja sokerin kera sekä kolmikerroksinen voileipien, skonssien ja kakkujen rituaali — ja arkinen teetauko."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2636,7 +2751,8 @@ window.TEAFaiCulture = [
    "da": "Britisk eftermiddagste",
    "nl": "Britse afternoon tea",
    "pl": "Brytyjska herbata popołudniowa",
-   "sv": "Brittiskt eftermiddagste"
+   "sv": "Brittiskt eftermiddagste",
+   "fi": "Brittiläinen iltapäivätee"
   }
  },
  {
@@ -3122,6 +3238,28 @@ window.TEAFaiCulture = [
      "h": "Turkiskt te i siffror",
      "p": "Turkiet rankas ofta först i tekonsumtion per invånare, med siffror över 3 kg per person och år. Produktionen centreras till Rize vid Svartahavskusten. Eftersom starkt te späds med varmt vatten efter smak kan varje gästs glas justeras till önskad styrka."
     }
+   ],
+   "fi": [
+    {
+     "h": "Çaydanlık: kaksikerroksinen teekannu",
+     "p": "Turkkilainen tee tehdään çaydanlıkissa, päällekkäisessä kannuparissa. Vesi kiehuu alemmassa kannussa; osa siitä kastelee lehdet pienemmässä ylemmässä kannussa, joka sitten hauduttaa hitaasti höyryssä vahvaksi tiivisteeksi. Tiiviste kaadetaan lasiin ja täytetään alemman kannun kuumalla vedellä, jotta jokainen juoja voi säätää vahvuuden makunsa mukaan."
+    },
+    {
+     "h": "Kahvattomat tulppaanilasit",
+     "p": "Tee tarjoillaan pienissä lasikupeissa ilman kahvoja. Niiden puristettu, tulppaanimainen muoto tuo esiin teen syvän punaisen värin, ja ohut lasi tuntuu raikkaalta huulia vasten. Sokeri tulee yleensä paloina sivussa sen sijaan, että se sekoitettaisiin puolestasi, lautasen ja pienen lusikan kera."
+    },
+    {
+     "h": "Maailman janoisin teekansa",
+     "p": "Turkki lasketaan maihin, joissa teen kulutus henkeä kohti on maailman korkeimpia. Mustanmeren rannikon Rizen alue on sen tunnetuin viljelyalue ja toimittaa suuren osan kotona juotavasta teestä. Monissa kotitalouksissa kannu pysyy liedellä aamiaisesta myöhään yöhön."
+    },
+    {
+     "h": "Vieraanvaraisuuden symboli",
+     "p": "Ostipa jotain kaupasta, vierailipa toimistossa tai saapuipa jonkun kotiin ensimmäistä kertaa, lasillinen teetä ilmestyy ensimmäisenä. Teen tarjoaminen on perustavin tervetulotoivotus ja merkki keskustelun alkamisesta — pieni, kuuma lasi, joka yhdistää ihmiset."
+    },
+    {
+     "h": "Turkkilainen tee numeroina",
+     "p": "Turkki sijoittuu usein ensimmäiseksi teen kulutuksessa henkeä kohti, luvuilla yli 3 kg henkeä kohti vuodessa. Tuotanto keskittyy Rizeen Mustanmeren rannikolle. Koska vahva tee laimennetaan kuumalla vedellä maun mukaan, jokaisen vieraan lasi voidaan säätää hänen suosimaansa vahvuuteen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3156,7 +3294,8 @@ window.TEAFaiCulture = [
    "da": "Te brygget stærk i en stablet çaydanlık, justeret med varmt vand og serveret med sukkerknalder i håndtagsløse tulipanglas — gæstfrihed i et land med verdens højeste teforbrug pr. person.",
    "nl": "Thee sterk gezet in een gestapelde çaydanlık, aangepast met heet water en geserveerd met suikerklontjes in tulpglazen zonder oor — gastvrijheid in een land met het hoogste theegebruik per persoon ter wereld.",
    "pl": "Herbata parzona mocno w piętrowym çaydanlıku, dostosowywana gorącą wodą i podawana z kostkami cukru w szklankach w kształcie tulipana bez uszek — gościnność w kraju o najwyższym na świecie spożyciu herbaty na osobę.",
-   "sv": "Te bryggt starkt i en staplad çaydanlık, justerat med varmt vatten och serverat med sockerbitar i tulpanformade glas utan handtag — gästfrihet i ett land med världens högsta tekonsumtion per person."
+   "sv": "Te bryggt starkt i en staplad çaydanlık, justerat med varmt vatten och serverat med sockerbitar i tulpanformade glas utan handtag — gästfrihet i ett land med världens högsta tekonsumtion per person.",
+   "fi": "Vahvana päällekkäisessä çaydanlıkissa haudutettu tee, jota säädetään kuumalla vedellä ja tarjoillaan sokeripalojen kera kahvattomissa tulppaanilaseissa — vieraanvaraisuutta maassa, jossa teen kulutus henkeä kohti on maailman korkein."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -3183,7 +3322,8 @@ window.TEAFaiCulture = [
    "da": "Tyrkisk çay",
    "nl": "Turkse çay",
    "pl": "Turecki çay",
-   "sv": "Turkiskt çay"
+   "sv": "Turkiskt çay",
+   "fi": "Turkkilainen çay"
   }
  },
  {
@@ -3669,6 +3809,28 @@ window.TEAFaiCulture = [
      "h": "Vad som går i atay",
      "p": "Marockanskt atay brygger kinesiskt grönt te, ofta av typen gunpowder, med färsk mynta och gott om socker. Det är märkbart sött, och att hälla från höjd ger skum, kyler teet något och sprider doften. De tre glas som bjuds en gäst bär ordspråksmässiga betydelser av liv, kärlek och död."
     }
+   ],
+   "fi": [
+    {
+     "h": "Vihreää teetä mintulla ja sokerilla",
+     "p": "Marokkolainen atay tehdään yleensä kiinalaisesta gunpowder-vihreästä teestä pohjana, haudutettuna kannussa tuoreiden mintunlehtien ja runsaan sokerimäärän kanssa. Maku on viileän mintuntuoksun ja vahvan makeuden yhdistelmä, jota juodaan aterioiden kanssa tai niiden jälkeen virkistäjänä. Se tarjoillaan pienissä, koristelluissa laseissa."
+    },
+    {
+     "h": "Korkea kaato ja vaahto",
+     "p": "Atay kaadetaan kannu korkealla lasin yläpuolella ohuena norona. Tämä taittaa ilmaa teehen, jotta pinnalle asettuu hieno vaahto, ja hyvä vaahto on hyvin tehdyn kannullisen merkki. Korkea kaato itsessään on pieni esitys vieraalle — huolenpidon ilmaus."
+    },
+    {
+     "h": "Kolme lasia vieraalle",
+     "p": "Marokko tunnetaan tavasta tarjota vieraalle jopa kolme lasia teetä. Teen juomiseen käytetty aika on tervetulleeksi toivottamiseen käytettyä aikaa, joten yhden lasin lopettaminen ja heti lähteminen voi ohittaa rituaalin tarkoituksen. Sanonta liittää kolmeen lasiin merkityksiä — lempeys kuin elämä, vahvuus kuin rakkaus, kitkeryys kuin kuolema."
+    },
+    {
+     "h": "Vieraanvaraisuutta koko päivän",
+     "p": "Atay ilmestyy paitsi vieraille myös perheaterioille, kaupoissa tinkimisen aikana ja pitkien ystävien kanssa käytyjen keskustelujen äärelle. Teen valmistaa ja kaataa yleensä perheenpää tai isäntä, koska sen tekeminen itse on kunnioituksen merkki. Marokossa kannullinen teetä on kutsu tulla sisään ja levätä."
+    },
+    {
+     "h": "Mitä atayhin menee",
+     "p": "Marokkolainen atay hauduttaa kiinalaista vihreää teetä, usein gunpowder-tyylistä, tuoreen mintun ja runsaan sokerin kanssa. Se on huomattavan makeaa, ja korkealta kaataminen nostaa vaahdon, jäähdyttää teetä hieman ja levittää tuoksun. Vieraalle tarjotut kolme lasia kantavat sananlaskun merkityksiä elämästä, rakkaudesta ja kuolemasta."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3703,7 +3865,8 @@ window.TEAFaiCulture = [
    "da": "Grøn te med frisk mynte og sukker, hældt fra en højde for at rejse et skum — Marokkos velkomst-ritual, berømt for de tre glas, der bydes en gæst.",
    "nl": "Groene thee met verse munt en suiker, van een hoogte geschonken om schuim te vormen — Marokko's welkomstritueel, beroemd om de drie glazen die aan een gast worden aangeboden.",
    "pl": "Zielona herbata ze świeżą miętą i cukrem, nalewana z wysokości, aby powstała piana — marokański rytuał powitania, słynący z trzech szklanek ofiarowywanych gościowi.",
-   "sv": "Grönt te med färsk mynta och socker, upphällt från höjd för att få skum — Marockos välkomstritual, känd för de tre glas som bjuds en gäst."
+   "sv": "Grönt te med färsk mynta och socker, upphällt från höjd för att få skum — Marockos välkomstritual, känd för de tre glas som bjuds en gäst.",
+   "fi": "Vihreää teetä tuoreella mintulla ja sokerilla, kaadettuna korkealta vaahdon nostamiseksi — Marokon tervetulorituaali, joka tunnetaan vieraalle tarjotuista kolmesta lasista."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -3730,7 +3893,8 @@ window.TEAFaiCulture = [
    "da": "Marokkansk atay",
    "nl": "Marokkaanse atay",
    "pl": "Marokańskie atay",
-   "sv": "Marockanskt atay"
+   "sv": "Marockanskt atay",
+   "fi": "Marokkolainen atay"
   }
  },
  {
@@ -4216,6 +4380,28 @@ window.TEAFaiCulture = [
      "h": "Inuti en samovar",
      "p": "En traditionell samovar värmer vatten med träkol i en central skorsten, med en kanna starkt tekoncentrat som hålls varm ovanpå. Vid servering går lite koncentrat i glaset och späds med varmt vatten från samovaren. Elektriska samovarer är vanliga i dag, och varmvattenberedaren i en tågvagn är dess ättling."
     }
+   ],
+   "fi": [
+    {
+     "h": "Samovaari: itsensä keittävä kannu",
+     "p": "Samovaari on metallinen astia, joka keittää veden ja pitää sen kuumana; sen nimikin kantaa venäjänkielistä merkitystä ”itsekeittyvä”. Perinteisesti sitä lämmitettiin puulla tai hiilellä; nykyään sähköversiot ovat yleisiä. Samovaarin ollessa pöydän keskellä perhe ja vieraat kokoontuivat sen ympärille ja viettivät pitkiä tunteja teen äärellä."
+    },
+    {
+     "h": "Zavarka: vahva tiiviste laimennettuna",
+     "p": "Venäläinen menetelmä alkaa zavarkasta — teelehdistä, jotka haudutetaan hyvin vahvana pienessä kannussa tiivisteeksi. Tarjoiltaessa kaadat hieman zavarkaa kuppiin ja täytät sen samovaarin kuumalla vedellä säätäen vahvuuden omaan makuusi. Hauduta kerran, ja monet ihmiset voivat nauttia teestä tuntikausia, kukin suosimallaan vahvuudella."
+    },
+    {
+     "h": "Hilloa ja sokeria hampaiden välissä",
+     "p": "Venäläiset ottavat perinteisesti lusikallisen hilloa (varenye) teensä ohella tai sekoittavat sen joukkoon. Vanhempi tapa oli pitää sokeripalaa hampaiden välissä ja siemailla teetä sen läpi antaen makeuden imeytyä vähitellen. Karvas ja makea yhdessä nautittuna, pieninä annoksina — kylmän maan muovaama teekulttuuri."
+    },
+    {
+     "h": "Samovaari kiskoilla",
+     "p": "Niin laajassa maassa kuin Venäjä pitkän matkan junat olivat osa elämää, ja tee oli niiden seuralainen. Junissa tee tarjoiltiin laseissa, jotka oli asetettu metallisiin pidikkeisiin nimeltä podstakannik, jotta juoma ei läikkyisi vaunun keinahdellessa — kuva, josta tuli ikoninen. Vielä nykyäänkin kuuma lasillinen teetä lohduttaa matkustajia Venäjän pitkillä rautatiematkoilla."
+    },
+    {
+     "h": "Samovaarin sisällä",
+     "p": "Perinteinen samovaari lämmittää vettä hiilellä keskeisessä savupiipussa, ja vahvan teetiivisteen kannu pidetään lämpimänä päällä. Tarjoiltaessa hieman tiivistettä menee lasiin ja se laimennetaan samovaarin kuumalla vedellä. Sähkösamovaarit ovat nykyään yleisiä, ja junavaunun kuumavesikattila on sen jälkeläinen."
+    }
    ]
   },
   "cat": "ceremony",
@@ -4250,7 +4436,8 @@ window.TEAFaiCulture = [
    "da": "Vand holdt i kog i en samovar, stærkt zavarka-koncentrat fortyndet efter smag — Ruslands måde at drikke te på, med marmelade ved siden af, sukkerknalder mellem tænderne og samovaren som ledsager på lange togrejser.",
    "nl": "Water dat kokend wordt gehouden in een samovar, sterk zavarka-concentraat verdund naar smaak — Ruslands manier van thee, met jam ernaast, suikerklontjes tussen de tanden en de samovar als metgezel van lange treinreizen.",
    "pl": "Woda utrzymywana w stanie wrzenia w samowarze, mocny koncentrat zawarka rozcieńczany do smaku — rosyjski sposób na herbatę, z dżemem obok, kostkami cukru między zębami i samowarem jako towarzyszem długich podróży pociągiem.",
-   "sv": "Vatten som hålls kokande i en samovar, starkt zavarka-koncentrat spätt efter smak — Rysslands sätt att dricka te, med sylt vid sidan, sockerbitar mellan tänderna och samovaren som följeslagare på långa tågresor."
+   "sv": "Vatten som hålls kokande i en samovar, starkt zavarka-koncentrat spätt efter smak — Rysslands sätt att dricka te, med sylt vid sidan, sockerbitar mellan tänderna och samovaren som följeslagare på långa tågresor.",
+   "fi": "Samovaarissa kiehuvana pidetty vesi, vahva zavarka-tiiviste laimennettuna maun mukaan — Venäjän teetapa hillon sivussa, sokeripalat hampaiden välissä ja samovaari pitkien junamatkojen seuralaisena."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -4277,7 +4464,8 @@ window.TEAFaiCulture = [
    "da": "Ruslands samovar",
    "nl": "Ruslands samovar",
    "pl": "Rosyjski samowar",
-   "sv": "Rysslands samovar"
+   "sv": "Rysslands samovar",
+   "fi": "Venäjän samovaari"
   }
  },
  {
@@ -5923,6 +6111,80 @@ window.TEAFaiCulture = [
      "h": "Att välja teredskap efter volym",
      "p": "Volym formar smak. För gongfu-bryggning ensam fungerar 100–150 ml väl; för två personer 150–200 ml; en tekanna för svart påste är bekväm på 400–600 ml. Använd omkring 2–3 g blad per 100 ml vatten och skala bladen med kärlstorleken för att hålla styrkan jämn. Att börja med en gaiwan eller liten kanna och lägga till pjäser för teerna du dricker mest undviker kostsamma misstag."
     }
+   ],
+   "fi": [
+    {
+     "h": "Miksi on niin monta tapaa hauduttaa teetä?",
+     "p": "Samat lehdet maistuvat erilaisilta eri astioissa. Jokainen väline pidättää lämpöä eri tavalla, antaa lehdille eri määrän tilaa avautua ja siivilöi omalla tavallaan — joten jokainen teekulttuuri kasvatti astian, joka sopi sen teehen. Tämä opas käy läpi hauduttimet, joita ihmiset todella käyttävät nykyään, suosion järjestyksessä."
+    },
+    {
+     "h": "1. Muki ja teenhaudutin — yleisin kupillinen kaikista",
+     "p": "Teetä haudutetaan todennäköisesti enemmän mukissa kuin missään muussa. Korihaudutin, joka ripustetaan mukin sisään, täytetään lehdillä ja nostetaan pois haudutuksen valmistuttua, on helppo pestä ja tarkka yhdelle kupilliselle; teepussi on saman idean laajennus. Pieneen pallorhauduttimeen ahdetut lehdet eivät voi avautua kunnolla, joten irtolehdelle tilava kori, joka täyttää mukin, on parempi väline. Useimmille ihmisille, jotka aloittavat irtolehtiteen kotona tai työpöydän ääressä, tämä on ensimmäinen teeväline, jonka he omistavat."
+    },
+    {
+     "h": "2. Teekannu — kannu jakamiseen",
+     "p": "Länsimainen teekannu on mustan teen kulttuurin sydän: posliininen tai teräksinen runko sisäänrakennetulla siivilällä, joka hauduttaa useita kupillisia kerralla jaettavaksi, joskus teemyssyn alla lämpimänä pysymiseksi. Englantilaisen iltapäiväteen suuret kannut ovat klassinen esimerkki. Lehdet uivat vapaasti kannussa, joten maku tulee tasaisena, ja se loistaa, kun tarvitaan monta kupillista. Haittapuoli on tilavuus — se on eri maailma kuin gongfu-haudutus, jossa yhtä pientä kannua haudutetaan uudelleen monta kertaa yhdelle tai kahdelle ihmiselle."
+    },
+    {
+     "h": "3. Gaiwan — kiinalaisen teen perusastia",
+     "p": "Kansi, kulho ja lautanen: gaiwan on kiinalaisen teen perustavin haudutin. Kallista kantta ja kaada raosta, ja se voi hauduttaa melkein mitä tahansa — oolongia, vihreää, valkoista tai mustaa teetä. Kannen nostaminen sen päällä olevan tuoksun haistamiseksi on osa sitä, kuinka teetä arvioidaan, ja koska gaiwan näyttää teen maun lisäämättä mitään omaansa, se on myös maistelun ja arvioinnin vakioastia. Se on helppo pestä, mutta täytä se aluksi vain noin 80-prosenttisesti täyteen — piripintainen gaiwan on kuuma pidellä."
+    },
+    {
+     "h": "Gaiwanin käyttö — lämmittäminen, kaataminen ja kuumuus",
+     "p": "Gaiwanin kolme osaa kantavat vanhaa symboliikkaa: kansi on taivas, lautanen on maa ja niiden välissä oleva kulho on ihminen — siitä sen toinen nimi, kolmen voiman kulho (三才碗). Hauduttaaksesi lämmitä ensin gaiwan kuumalla vedellä ja kaada se pois, lisää sitten lehdet; noin kolmannes kulhon tilavuudesta on hyvä aloitusmäärä. Kaada vesi, peitä, hauduta lyhyesti ja kuori mahdollinen vaahto pinnalta kannella. Kaataaksesi kallista kantta avataksesi pienen raon, pidä kulhon reunaa peukalosi ja keskisormesi välissä etusormesi painaessa kantta paikalleen ja kallista rannettasi — neste virtaa ulos lehtien jäädessä kannen taakse. Jos se tuntuu liian kuumalta pidellä, tavallinen syy on ylitäyttö: täytä vain noin 80 prosenttiin, ja jos se on yhä kuuma, nosta koko gaiwan sen lautasesta. Gaiwan, jonka reuna levenee hieman ulospäin, pysyy myös viileämpänä sormenpäissä, mikä tekee siitä hyvän aloittelijan kappaleen. Helppopestävänä ja avoimena seurata lehtien avautumista gaiwan on suositelluin ensimmäinen astia kaikista."
+    },
+    {
+     "h": "4. Piao yi bei — siivilöinti napin painalluksella",
+     "p": "Piao yi bei (飄逸杯) on moderni haudutin Taiwanista. Lehdet ja vesi menevät ylempään kammioon; kun haudutus on valmis, napin painallus valuttaa nesteen suodattimen läpi alla olevaan kuppiin tai tarjoilijaan jättäen lehdet jälkeen. Koska lehti ja vesi erottuvat juuri valitulla hetkellä, ylihauduttaminen on melkein mahdotonta, ja yhden napin rutiini sopii työpöydälle yhtä hyvin kuin keittiöön. Istuen gongfu-teen rituaalin ja teepussin kompromissin välissä se on erityisen suosittu irtolehden aloittelijoiden keskuudessa."
+    },
+    {
+     "h": "5. Ranskalaispuristin — kahviväline, joka hauduttaa teetä",
+     "p": "Ranskalaispuristin suunniteltiin kahville, mutta sitä käytetään laajasti teehen. Lehdet ja kuuma vesi lepäävät lasikannussa, sitten mäntä — tanko hienolla metallisuodattimella — painetaan kiinnittämään lehdet pohjaan. Sen suuri tilavuus tekee siitä kätevän jääteelle ja yrttiteille määränä. Yksi varoitus: jopa alas painettuna lehdet pysyvät kosketuksessa veteen ja jatkavat uuttamista, joten kaada kaikki toiseen kannuun tai kuppeihin heti kun se on haudutettu, tai viimeinen kupillinen muuttuu kitkeräksi."
+    },
+    {
+     "h": "6. Zisha-kannu — savi, joka muistaa teen",
+     "p": "Zisha-kannu on pieni teekannu, joka on tehty Kiinan Yixingin purppurasavesta (紫砂). Lasittamatta jätettynä saven hienot huokoset ottavat hieman teen tuoksua jokaisella haudutuksella, ja hyvin käytetyn kannun sanotaan pyöristävän teensä makua ajan myötä. Sama imukyky tarkoittaa, että yksi kannu tulisi omistaa yhdelle teeperheelle — oolong yhdessä, puerh toisessa. Niiden pieni koko sopii teille, jotka haudutetaan monta kertaa, ja omistautuneet juojat pitävät erillisen kannun jokaiselle suosikille."
+    },
+    {
+     "h": "7. Kyusu ja houhin — astiat japanilaiselle vihreälle teelle",
+     "p": "Kyusu (急須) on japanilainen yhden käden kannu sivukahvalla, muotoiltu senchan ja gyokuron ympärille — vihreille teille, jotka haudutetaan lyhyesti viileämmässä vedessä — ja monissa on hieno verkko rakennettuna nokkaan pyydystämään pienet lehdet. Houhin (宝瓶) on kahvaton kyusu, jota pidellään kämmenessä kaadettaessa; koska lämpö saavuttaa käden suoraan, se auttaa arvioimaan veden lämpötilaa, ja sitä rakastetaan hienon gyokuron hauduttamiseen."
+    },
+    {
+     "h": "8. Tetsubin — rautakannu vedelle, ei teelle",
+     "p": "Japanin tetsubin (鉄瓶) ei tiukasti ottaen ole lainkaan haudutin vaan valurautainen kannu veden keittämiseen. Sen raskas rauta pidättää lämpöä erinomaisesti, ja rautakannun vedellä on pitkäaikainen maine pehmeydestä. Emalilla vuorattuja versioita myydään hauduttamiseen, mutta vuoraamattomassa tetsubinissa rauta kohtaa teen tanniinit ja muuttaa makua — klassinen sääntö on keittää siinä vettä ja hauduttaa jossain muussa."
+    },
+    {
+     "h": "9. Matchavälineet — chawan, chasen, chashaku",
+     "p": "Matchaa ei hauduteta vaan vispataan, joten sen välineet ovat erilaiset. Jauhe menee leveään, syvään chawaniin (teekulhoon), ja chasen — yhdestä bambupalasta veistetty vispilä, joka on halkaistu hienoihin piikkeihin — vatkaa sen sileäksi vaahdoksi. Chashaku, hoikka bambukauha, mittaa jauheen, ja pieni siivilä pitää paakut poissa. Kulho on sekä haudutusastia että juomakuppi."
+    },
+    {
+     "h": "10. Reiluuskannu ja kuppi — jakaminen ja haistaminen",
+     "p": "Gong dao bei eli reiluuskannu vastaanottaa haudutetun teen kannusta ensin tasoittaen sen vahvuuden ennen kuin se kaadetaan kuppeihin — reilu jokaiselle juojalle, kuten nimi lupaa, jotta ensimmäinen ja viimeinen kupillinen maistuvat samalta. Taiwanilaisessa gongfu-tarjoilussa korkea tuoksukuppi haistamiseen yhdistetään pieneen juomakuppiin, johon se kaadetaan. Myös kupeilla itsellään on väliä: pienet, ohuet kupit keräävät tuoksua, ja valkoinen sisäpuoli näyttää nesteen todellisen värin."
+    },
+    {
+     "h": "11. Kylmähaudutuspullo — hauduttaminen odottamalla",
+     "p": "Pullo, jossa on siivilä kannessaan, täytettynä lehdillä ja kylmällä vedellä ja jätettynä jääkaappiin muutamaksi tunniksi, tekee kylmähaudutettua teetä. Ilman kuumaa vettä kitkeryys pysyy matalana ja makeus ja tuoksu tulevat esiin — kesäsuosikki vihreälle teelle, oolongille ja yrttiteille. Se on vähemmän haudutin kuin tapa odottaa, mutta se on aito menetelmä omalla ajan ja lämpötilan käsittelyllään."
+    },
+    {
+     "h": "Materiaali muuttaa makua — posliini ja lasi",
+     "p": "Posliinilla on sileä, imemätön pinta, joten mikään edellisestä teestä ei viivy seuraavassa kupillisessa — anteeksiantavin materiaali aloittelijalle, joka hauduttaa monenlaisia teitä yhdessä astiassa. Lasi antaa sinun seurata nesteen väriä ja lehtien avautumista, nautinto vihreiden teiden ja kukkivien teiden kanssa, mutta se menettää lämpöä nopeasti ja tee jäähtyy nopeasti. Mitä tulee siihen, mitkä teet sopivat niille: posliini ei varasta tuoksua, joten se on turvallinen kaikelle herkistä vihreistä, valkoisista ja keltaisista teistä mustaan teehen ja oolongiin. Lasi on parhaimmillaan vihreiden ja valkoisten teiden ja kukkivien teiden kanssa, joissa lehtien avautumisen ja värin kehittymisen seuraaminen on puolet nautinnosta; sen heikko lämmönpidätys tekee siitä huonomman parin oolongille ja tummille teille, jotka tarvitsevat veden pysymistä kuumana."
+    },
+    {
+     "h": "Materiaali muuttaa makua — zisha-savi ja rauta",
+     "p": "Zisha-savi imee tuoksua ja kuuluu siksi yhdelle teeperheelle; raudan vahvuus on veden keittäminen. Lopulta jokaisella materiaalilla on oma tehtävänsä: posliinin neutraalius kantaa makua uskollisesti, lasi antaa seuraamisen nautinnon, zisha kasvaa teensä mukana ja rauta ottaa vastuun vedestä. Mikä tee, missä ympäristössä, ratkaisee materiaalin. Zisha pidättää lämpöä hyvin ja säilyttää tuoksun, joten se sopii parhaiten teille, jotka haudutetaan kuumana ja usein — oolongille ja tummille teille, kuten puerhille — kun taas vihreille ja valkoisille teille, joiden herkkä tuoksu on koko tarkoitus, savi ottaa liikaa siitä pois. Rauta ei todella ole lainkaan haudutusmateriaali, mutta rautakannun pehmeä vesi on hyvä pohja kaikille kuudelle teeperheelle; emalilla vuoratussa rautakannussa, jota käytetään hauduttamiseen, vahvasti haudutetut mustat ja tummat teet ovat turvallisin pari."
+    },
+    {
+     "h": "Kuinka koko ja muoto vaikuttavat kupilliseen",
+     "p": "Pieni kannu pitää lehti–vesi-suhteen korkeana keskittäen tuoksun — oikea muoto gongfu-haudutukseen ja moniin lyhyisiin haudutuksiin. Suuri kannu hauduttaa runsaan määrän kerralla pöydälliselle juojia. Tarkista myös käytännön yksityiskohdat: nokka, joka katkaisee noron puhtaasti, ja kansi, joka istuu hyvin, merkitsevät yhtä paljon kuin ulkonäkö. Kupit noudattavat samaa logiikkaa — pienet, ohuet kupit keräävät tuoksua ja antavat sinun tuntea jokaisen siemauksen lämpötilan."
+    },
+    {
+     "h": "Ensimmäisen teevälineesi valitseminen",
+     "p": "Aloita posliinisella gaiwanilla tai pienellä, noin 100–150 ml:n posliinikannulla ja kahdella kupilla. Neutraali materiaali näyttää jokaisen teen sellaisena kuin se on, ja hoito on helppoa. Jos lehden ja veden tarkka erottaminen merkitsee eniten, piao yi bei on hieno ensimmäinen valinta; jos yhden kupin yksinkertaisuus voittaa, tee siitä korihaudutin. Myöhemmin teemaailmasi laajentuessa omistetun astian, kuten zisha-kannun, lisääminen yhdelle teeperheelle on harrastuksen hiljaisia nautintoja."
+    },
+    {
+     "h": "Teevälineiden valitseminen tilavuuden mukaan",
+     "p": "Tilavuus muovaa makua. Yksin gongfu-haudutukseen 100–150 ml toimii hyvin; kahdelle ihmiselle 150–200 ml; teekannu pussitetulle mustalle teelle on mukava 400–600 ml:n kokoisena. Käytä noin 2–3 g lehteä 100 ml:aa vettä kohti ja skaalaa lehti astian koon mukaan vahvuuden pitämiseksi tasaisena. Aloittaminen yhdellä gaiwanilla tai pienellä kannulla ja kappaleiden lisääminen eniten juomillesi teille välttää kalliit virheet."
+    }
    ]
   },
   "cat": "ware",
@@ -6011,7 +6273,8 @@ window.TEAFaiCulture = [
    "da": "Fra kruset og sien til gaiwan, zisha-kanden, piao yi bei og stempelkanden — ethvert kar til at brygge te, i popularitetsrækkefølge, plus hvordan materiale og størrelse ændrer koppen, og hvordan du vælger dit første stykke.",
    "nl": "Van de mok en het thee-ei tot de gaiwan, het zisha-potje, de piao yi bei en de Franse pers — elk vat om thee te zetten, in volgorde van populariteit, plus hoe materiaal en grootte het kopje veranderen en hoe je je eerste stuk kiest.",
    "pl": "Od kubka i zaparzacza po gaiwan, dzbanek zisha, piao yi bei i prasę francuską — każde naczynie do parzenia herbaty, w kolejności popularności, a także jak materiał i rozmiar zmieniają napar oraz jak wybrać pierwszy element.",
-   "sv": "Från muggen och tesilen till gaiwanen, zisha-kannan, piao yi bei och presskannan — varje kärl för att brygga te, i popularitetsordning, plus hur material och storlek förändrar koppen och hur du väljer din första pjäs."
+   "sv": "Från muggen och tesilen till gaiwanen, zisha-kannan, piao yi bei och presskannan — varje kärl för att brygga te, i popularitetsordning, plus hur material och storlek förändrar koppen och hur du väljer din första pjäs.",
+   "fi": "Mukista ja hauduttimesta gaiwaniin, zisha-kannuun, piao yi beihen ja ranskalaispuristimeen — jokainen astia teen hauduttamiseen suosion järjestyksessä, plus kuinka materiaali ja koko muuttavat kupillista ja kuinka valita ensimmäinen kappaleesi."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -6036,7 +6299,8 @@ window.TEAFaiCulture = [
    "da": "Teservice, det hele — ethvert kar til at brygge te",
    "nl": "Theeservies, alles ervan — Elk vat om thee te zetten",
    "pl": "Naczynia herbaciane, wszystkie — każde naczynie do parzenia herbaty",
-   "sv": "Teredskap, allt — varje kärl för att brygga te"
+   "sv": "Teredskap, allt — varje kärl för att brygga te",
+   "fi": "Teevälineet kaikki — jokainen astia teen hauduttamiseen"
   }
  },
  {
@@ -6422,6 +6686,24 @@ window.TEAFaiCulture = [
      "h": "Ett minimalt startset",
      "p": "Du behöver inte ett fullständigt gongfu-set på en gång. En gaiwan eller liten kanna, en liten glaskanna i stället för rättvisekopp, två eller tre koppar och en skål att fånga vatten i räcker för att börja. En tebricka är bekväm men en djup bricka fungerar bra som ersättning. Bladredskap som en teskopa flyttar blad utan att krossa dem."
     }
+   ],
+   "fi": [
+    {
+     "h": "Teetarjotin ja reiluuskannu",
+     "p": "Teetarjotin (chapan) on levy, jonka päällä kaikki lepää, rakennettu viemäröinnillä niin, että teevälineiden päälle kaadettu vesi valuu alla olevaan säiliöön. Se antaa sinun lämmittää ja huuhdella astioita juuri siinä missä istut. Reiluuskannu (gongdaobei) on pieni kannu, joka vastaanottaa haudutetun teen ensin tasoittaen sen vahvuuden ennen kuin se jaetaan kuppeihin, jotta ensimmäisenä kaadettu kuppi maistuu samalta kuin viimeinen."
+    },
+    {
+     "h": "Tuoksukuppi ja maistelukuppi",
+     "p": "Tuoksukuppi on korkea, kapea kuppi: tee kaadetaan siihen ensin, siirretään sitten maistelukuppiin, ja haistat tyhjään tuoksukuppiin jäljelle jääneen tuoksun. Maistelukuppi on se, josta todella juot. Tämä Taiwanissa yleistynyt pari on hieno tapa arvostaa oolong-teiden kerroksellista tuoksua."
+    },
+    {
+     "h": "Välineet lehtien käsittelyyn",
+     "p": "Teenpidike (chahe) on pieni kauhamainen astia kuivien lehtien esittelemiseen vieraille ja niiden ohjaamiseen kannuun, kun taas teelusikka (chaze) mittaa ja siirtää lehtiä. Teeneula puhdistaa nokkaan juuttuneet lehdet, ja pihtejä käytetään lehtien ja kuumien kuppien käsittelyyn. Jokainen väline on pieni, mutta yhdessä ne pitävät pöydän siistinä ja kiireettömänä."
+    },
+    {
+     "h": "Minimaalinen aloitussetti",
+     "p": "Et tarvitse täyttä gongfu-settiä kerralla. Gaiwan tai pieni kannu, pieni lasikannu reiluuskupin sijasta, kaksi tai kolme kuppia ja kulho veden keräämiseen riittävät aloittamiseen. Teetarjotin on kätevä, mutta syvä tarjotin korvaa sen hyvin. Lehtivälineet, kuten teekauha, siirtävät lehtiä murskaamatta niitä."
+    }
    ]
   },
   "cat": "ware",
@@ -6456,7 +6738,8 @@ window.TEAFaiCulture = [
    "da": "Tebakke, retfærdighedskande, aromakop og smagekop, teholder og tenål — denne guide forklarer hvert redskab på gongfu-tebordet og viser, hvordan man sammensætter en enkel version derhjemme.",
    "nl": "Theeblad, eerlijkheidskan, aromakopje en proefkopje, theehouder en theenaald — deze gids legt elk hulpmiddel op de gongfu-theetafel uit en laat zien hoe je thuis een eenvoudige versie samenstelt.",
    "pl": "Taca herbaciana, dzbanek sprawiedliwości, czarka aromatyczna i czarka do degustacji, pojemnik na herbatę i igła herbaciana — przewodnik wyjaśnia każde narzędzie na stole gongfu i pokazuje, jak złożyć prostą wersję w domu.",
-   "sv": "Tebricka, rättvisekanna, doftkopp och smakkopp, tehållare och tenål — den här guiden förklarar varje redskap på gongfu-tebordet och visar hur man sätter ihop en enkel version hemma."
+   "sv": "Tebricka, rättvisekanna, doftkopp och smakkopp, tehållare och tenål — den här guiden förklarar varje redskap på gongfu-tebordet och visar hur man sätter ihop en enkel version hemma.",
+   "fi": "Teetarjotin, reiluuskannu, tuoksukuppi ja maistelukuppi, teenpidike ja teeneula — tämä opas selittää jokaisen välineen gongfu-teepöydällä ja näyttää, kuinka koota yksinkertainen versio kotona."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -6483,7 +6766,8 @@ window.TEAFaiCulture = [
    "da": "Gongfu-tesættet — hvert redskabs navn og rolle",
    "nl": "De gongfu-theeset — Namen en rollen van elk hulpmiddel",
    "pl": "Zestaw do herbaty gongfu — nazwy i role każdego narzędzia",
-   "sv": "Gongfu-tesetet — varje redskaps namn och roll"
+   "sv": "Gongfu-tesetet — varje redskaps namn och roll",
+   "fi": "Gongfu-teesetti — jokaisen välineen nimet ja roolit"
   }
  },
  {
@@ -8294,6 +8578,81 @@ window.TEAFaiCulture = [
      "h": "Ungefärliga oxidationsintervall",
      "p": "Oxidation beskrivs ofta ungefärligt som grönt te 0 %, vitt 5–10 %, gult 10–20 %, oolong 10–70 % och svart 80–100 %. Dessa är ungefärliga riktvärden som varierar efter tillverkare och region, och mörkt te klassificeras efter mikrobiell efterjäsning snarare än oxidation. Inom oolong oxiderar fräscha, doftande stilar lätt medan Oriental Beauty oxiderar mycket mer."
     }
+   ],
+   "fi": [
+    {
+     "h": "Kaikki samasta kasvista",
+     "p": "Teet, jotka näyttävät täysin erilaisilta — vihreä tee, musta tee, oolong — alkavat kaikki samasta paikasta: yhden lajin, Camellia sinensisin, lehdistä. Lajike, maaperä ja poimintakausi muovaavat kaikki makua, mutta se, mikä ratkaisee, minkä tyyppiseksi teeksi lehdestä tulee, on pääasiassa se, kuinka sitä käsitellään sadonkorjuun jälkeen."
+    },
+    {
+     "h": "Hapettuminen on avain",
+     "p": "Kun lehti poimitaan, hapettuminen alkaa sen sisällä olevien yhdisteiden reagoidessa ilman kanssa. Vihreä tee pysäyttää tämän aikaisin höyryttämällä tai pannulla paahtamalla säilyttäen tuoreen, vihreän luonteensa; musta tee rullataan ja hapetetaan täysin, mikä antaa sille punaruskean värin ja syvemmän maun. Oolong pysähtyy jonnekin väliin, minkä vuoksi sitä kutsutaan osittain hapettuneeksi."
+    },
+    {
+     "h": "Kuusi tyyppiä yhdellä silmäyksellä",
+     "p": "Valkoinen tee on vähiten käsitelty — nuoret silmut yksinkertaisesti lakastutetaan ja kuivataan, joten se hapettuu vain hieman. Keltainen tee tehdään pitkälti kuten vihreä tee, mutta siihen lisätään vaihe, jossa kosteat lehdet kasataan, mikä pehmentää makua. Tumma tee käy läpi mikrobisen jälkikäymisen valmistuksensa jälkeen, pu'er tunnetuimpana esimerkkinä. Yhdessä kuusi tyyppiä ovat vihreä, valkoinen, keltainen, oolong, musta ja tumma tee."
+    },
+    {
+     "h": "Miksi yrttijuomat eivät ole ”teetä”",
+     "p": "Monet arkipäivän juomat, joita kutsutaan teeksi — ohratee, rooibos, kamomilla — eivät sisällä lainkaan teepensaan lehtiä. Tiukasti ottaen ne ovat yrttihaudutuksia tai tisaneja, erillinen kategoria aidosta teestä. Se ei ole arvostelu niiden mausta, vain ainesosien ero, ja etiketin tarkistaminen on hyvä tapa, joka selkeyttää teemaailmaa."
+    },
+    {
+     "h": "Jokainen perhe yhdellä silmäyksellä",
+     "p": "Viitearvot, jotka aikoinaan näytettiin jokaisen perheen yläosassa tietosanakirjassa, koottuna tähän: hapettuminen, veden lämpötila, lehti–vesi-suhde ja ensimmäisen haudutuksen aika jokaiselle perheelle."
+    },
+    {
+     "h": "Vihreä tee",
+     "p": [
+      "Kaikki ratkeaa 24 tunnin sisällä poiminnasta — kilpajuoksu aikaa vastaan.",
+      "Hapettuminen 0 % · Vesi 70~80 ℃ · Lehti · vesi 2~3 g / 200 ml · Ensimmäinen haudutus 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Oolong-tee",
+     "p": [
+      "Puolihapettumisen taide: pysähtyminen juuri haluamaasi kohtaan.",
+      "Hapettuminen 15–70 % · Vesi 90~95 ℃ · Lehti · vesi 5~7 g / 200 ml · Ensimmäinen haudutus 45 s"
+     ]
+    },
+    {
+     "h": "Musta tee",
+     "p": [
+      "Täysin hapettunut. Punainen väri ja vahvuus kantaa maitoa tulevat täältä.",
+      "Hapettuminen 80–95 % · Vesi 95~100 ℃ · Lehti · vesi 3~5 g / 200 ml · Ensimmäinen haudutus 3 min"
+     ]
+    },
+    {
+     "h": "Tumma tee · Pu-erh",
+     "p": [
+      "Aika ei ole täällä säilyvyysaika; se on ainesosa.",
+      "Hapettuminen Jälkikäynyt · Vesi 100 ℃ · Lehti · vesi 5 g / 100 ml · Ensimmäinen haudutus 20 s"
+     ]
+    },
+    {
+     "h": "Valkoinen tee",
+     "p": [
+      "Lakastuta ja kuivaa — siinä kaikki, joten lehden laatu näkyy koskemattomana läpi.",
+      "Hapettuminen 5–10 % · Vesi 80~90 ℃ · Lehti · vesi 3~4 g / 200 ml · Ensimmäinen haudutus 2 min"
+     ]
+    },
+    {
+     "h": "Keltainen tee",
+     "p": [
+      "Yksi ylimääräinen vaihe — suljettu kellastuminen — antaa kuudesta teeperheestä pehmeimmän makeuden, ja harvinaisimman niistä.",
+      "Hapettuminen 10–20 % · Vesi 80~85 ℃ · Lehti · vesi 3 g / 200 ml · Ensimmäinen haudutus 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Arki- ja yrttitee",
+     "p": [
+      "Viljat, juuret ja hedelmät paahdettuna tai kuivattuna teepensaan sijasta, ja kukat ja lehdet haudutettuna sellaisinaan — kofeiinitonta, aina käsillä.",
+      "Hapettuminen Ei mitään · kofeiiniton · Vesi 90~100 ℃ · Lehti · vesi 3 g / 200 ml · Ensimmäinen haudutus 5 min"
+     ]
+    },
+    {
+     "h": "Karkeat hapettumisalueet",
+     "p": "Hapettuminen kuvataan usein karkeasti vihreäksi teeksi 0 %, valkoiseksi 5–10 %, keltaiseksi 10–20 %, oolongiksi 10–70 % ja mustaksi 80–100 %. Nämä ovat likimääräisiä ohjeita, jotka vaihtelevat valmistajan ja alueen mukaan, ja tumma tee luokitellaan mikrobisen jälkikäymisen eikä hapettumisen perusteella. Oolongin sisällä tuoreet tuoksuvat tyylit hapettuvat kevyesti, kun taas Oriental Beauty hapettuu paljon enemmän."
+    }
    ]
   },
   "cat": "basics",
@@ -8326,7 +8685,8 @@ window.TEAFaiCulture = [
    "da": "Fra grøn te til mørk te begynder enhver ægte te som et blad fra samme teplante. Denne artikel forklarer, hvordan oxidation og forarbejdning deler dem i seks sorter — og hvorfor urteudtræk strengt taget ikke er te.",
    "nl": "Van groene thee tot donkere thee begint elke echte thee als een blad van dezelfde theeplant. Dit artikel legt uit hoe oxidatie en verwerking ze in zes soorten verdelen — en waarom kruideninfusies strikt genomen geen thee zijn.",
    "pl": "Od zielonej herbaty po herbatę ciemną, każda prawdziwa herbata zaczyna się jako liść tej samej rośliny herbacianej. Artykuł wyjaśnia, jak utlenianie i obróbka dzielą je na sześć rodzajów — oraz dlaczego napary ziołowe, ściśle mówiąc, nie są herbatą.",
-   "sv": "Från grönt te till mörkt te börjar varje äkta te som ett blad från samma teväxt. Den här artikeln förklarar hur oxidation och tillverkning delar dem i sex typer — och varför örtinfusioner strängt taget inte är te."
+   "sv": "Från grönt te till mörkt te börjar varje äkta te som ett blad från samma teväxt. Den här artikeln förklarar hur oxidation och tillverkning delar dem i sex typer — och varför örtinfusioner strängt taget inte är te.",
+   "fi": "Vihreästä teestä tummaan teehen jokainen aito tee alkaa saman teepensaan lehdestä. Tämä artikkeli selittää, kuinka hapettuminen ja valmistus jakavat ne kuuteen tyyppiin — ja miksi yrttihaudutukset eivät tiukasti ottaen ole teetä."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -8353,7 +8713,8 @@ window.TEAFaiCulture = [
    "da": "De seks tesorter — ét blad, mange teer",
    "nl": "De zes soorten thee — Eén blad, veel theeën",
    "pl": "Sześć rodzajów herbaty — jeden liść, wiele herbat",
-   "sv": "Teets sex typer — ett blad, många teer"
+   "sv": "Teets sex typer — ett blad, många teer",
+   "fi": "Kuusi teetyyppiä — yksi lehti, monta teetä"
   }
  },
  {
@@ -8839,6 +9200,28 @@ window.TEAFaiCulture = [
      "h": "Hur mycket blad",
      "p": "Bladmängd betyder lika mycket som temperatur och tid. En vanlig baslinje är 2–3 g per 200 ml vatten; en tepåse är ungefär 2 g. För korta, upprepade gongfu-bryggningar kan bladen stiga till omkring 5 g per 100 ml. Om ett te smakar svagt fördjupar lite mer blad det ofta med mindre extra beska än längre dragning."
     }
+   ],
+   "fi": [
+    {
+     "h": "Miksi lämpötila muuttaa makua",
+     "p": "Mitä kuumempaa vesi on, sitä nopeammin ja täydellisemmin lehtien yhdisteet liukenevat. Erityisesti kitkerät ja supistavat ainesosat tulevat helposti esiin hyvin kuumassa vedessä, joten kiehuvan veden kaataminen nuorista lehdistä tehdyn teen päälle tuo kitkeryyden esiin ennen makeutta ja umamia. Liian viileällä vedellä on päinvastainen ongelma: tuoksu ja maku jäävät lukituiksi ja kupillinen maistuu laimealta."
+    },
+    {
+     "h": "Suositellut lämpötilat teetyypeittäin",
+     "p": "Nuorista lehdistä tehdyt vihreät teet haudutetaan yleensä 70–80 °C:ssa, ja hienommat vihreät teet vaativat usein vielä viileämpää vettä. Valkoisille ja keltaisille teille sopii 80–90 °C, kun taas oolong avautuu parhaiten kuumassa, noin 90 °C:n ja sitä kuumemmassa vedessä. Mustissa ja tummissa teissä on sitkeämmät, enemmän hapettuneet lehdet ja ne tarvitsevat 95–100 °C:n vettä, juuri kiehumisen jälkeen, maistuakseen parhaalta."
+    },
+    {
+     "h": "Veden jäähdyttäminen kannulla",
+     "p": "Juuri keitetyn veden kaataminen jäähdytyskannuun tai tyhjään astiaan laskee sen lämpötilaa karkeasti kymmenen astetta jokaisella siirrolla. Ilman lämpömittaria voit säätää siirtojen määrällä tai yksinkertaisesti antaa veden seistä kansi auki lyhyen hetken. Vihreälle teelle turvallinen järjestys on jäähdyttää vesi ensin ja kaataa se sitten lehtien päälle."
+    },
+    {
+     "h": "Haudutusajan sääntö",
+     "p": "Aloita lyhyesti — mikä tahansa tee muuttuu kitkeräksi ja karheaksi, jos se hautuu liian kauan. Teille, jotka haudutetaan useita kertoja, jokainen haudutus uuttaa vähemmän kuin edellinen, joten pidennä aikaa hieman jokaisella kierroksella, noin kymmenestä kahteenkymmeneen sekuntia. Jos kupillinen maistuu liian vahvalta, lyhennä aikaa; liian heikolta, pidennä sitä, ja löydät oman standardisi."
+    },
+    {
+     "h": "Kuinka paljon lehteä",
+     "p": "Lehtimäärällä on yhtä paljon väliä kuin lämpötilalla ja ajalla. Yleinen lähtötaso on 2–3 g 200 ml:aa vettä kohti; yksi teepussi on karkeasti 2 g. Lyhyisiin, toistuviin gongfu-haudutuksiin lehti voi nousta noin 5 grammaan 100 ml:aa kohti. Jos tee maistuu heikolta, hieman lisää lehteä syventää sitä usein vähemmällä ylimääräisellä kitkeryydellä kuin pidempään hauduttaminen."
+    }
    ]
   },
   "cat": "basics",
@@ -8871,7 +9254,8 @@ window.TEAFaiCulture = [
    "da": "Den samme te kan smage helt forskelligt afhængigt af vandtemperatur og trækketid. Denne guide dækker anbefalede temperaturer efter tesort, hvorfor vand, der er for varmt, gør te bitter, hvordan man køler vand med en kølekande, og hvordan man forlænger hvert genudtræk.",
    "nl": "Dezelfde thee kan volledig anders smaken afhankelijk van watertemperatuur en trektijd. Deze gids behandelt aanbevolen temperaturen per theesoort, waarom te heet water thee bitter maakt, hoe je water afkoelt met een afkoelkan en hoe je elke herhaalde trek verlengt.",
    "pl": "Ta sama herbata może smakować zupełnie inaczej w zależności od temperatury wody i czasu parzenia. Przewodnik omawia zalecane temperatury według rodzaju herbaty, dlaczego zbyt gorąca woda czyni herbatę gorzką, jak chłodzić wodę dzbankiem chłodzącym oraz jak wydłużać każde ponowne parzenie.",
-   "sv": "Samma te kan smaka helt olika beroende på vattentemperatur och dragtid. Den här guiden täcker rekommenderade temperaturer efter tetyp, varför för hett vatten gör te beskt, hur man kyler vatten med en kylkanna och hur man förlänger varje ombryggning."
+   "sv": "Samma te kan smaka helt olika beroende på vattentemperatur och dragtid. Den här guiden täcker rekommenderade temperaturer efter tetyp, varför för hett vatten gör te beskt, hur man kyler vatten med en kylkanna och hur man förlänger varje ombryggning.",
+   "fi": "Sama tee voi maistua täysin erilaiselta veden lämpötilasta ja haudutusajasta riippuen. Tämä opas kattaa suositellut lämpötilat teetyypeittäin, miksi liian kuuma vesi tekee teestä kitkerää, kuinka jäähdyttää vettä jäähdytyskannulla ja kuinka pidentää jokaista uudelleenhaudutusta."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -8898,7 +9282,8 @@ window.TEAFaiCulture = [
    "da": "Vandtemperatur og trækketid — det grundlæggende",
    "nl": "Watertemperatuur en trektijd — De basis",
    "pl": "Temperatura wody i czas parzenia — podstawy",
-   "sv": "Vattentemperatur och dragtid — grunderna"
+   "sv": "Vattentemperatur och dragtid — grunderna",
+   "fi": "Veden lämpötila ja haudutusaika — perusteet"
   }
  },
  {
@@ -9484,6 +9869,32 @@ window.TEAFaiCulture = [
      "h": "Koffein i siffror",
      "p": "Koffein varierar mycket efter te och bryggning, men ofta citerade intervall är omkring 40–70 mg för en 240 ml kopp svart te, 20–45 mg för grönt te och 80–120 mg för kaffe. Matcha kan nå ungefär 60–70 mg per skål eftersom hela bladet konsumeras. Behandla dessa som relativa jämförelser, inte absoluta värden, eftersom bryggning och individuell respons varierar."
     }
+   ],
+   "fi": [
+    {
+     "h": "Kyllä, teessä on kofeiinia",
+     "p": "Tee sisältää kofeiinia, vaikka kupillisessa teetä on yleensä vähemmän kuin kupillisessa kahvia. Määrä vaihtelee laajasti teen ja sen haudutustavan mukaan — vahvasti haudutettu kupillinen ja kevyesti haudutettu voivat erota suuresti. Joten ”teessä ei ole kofeiinia” ei ole tarkka; ”usein lempeämpi kuin kahvi” on lähempänä totuutta."
+    },
+    {
+     "h": "Teaniini tekee eron",
+     "p": "Tee sisältää myös aminohappoa nimeltä teaniini, joka pehmentää kofeiinin piristävää vaikutusta. Siksi monet ihmiset tuntevat olonsa rauhallisesti keskittyneeksi teen jälkeen sen sijaan, että heidät sysättäisiin terävästi kuten kahvilla. Teaniini on myös suolaisen umamimaun lähde, joten teaniinirikkaat teet — kuten hienot varjossa kasvatetut vihreät teet — maistuvat yleensä myös syvemmiltä."
+    },
+    {
+     "h": "Missä teissä on enemmän kofeiinia",
+     "p": "Kofeiini on yleensä korkeampi nuorissa silmuissa ja nuorissa lehdissä, joten silmupainotteiset teet ja matcha, joka nautitaan kokolehtijauheena, antavat sitä suhteellisesti enemmän. Varsista tai karkeista lehdistä tehdyissä teissä ja paahdetuissa teissä sitä on yleensä vähemmän. Sama tee vapauttaa myös enemmän kofeiinia, kun sitä haudutetaan pidempään kuumemmassa vedessä."
+    },
+    {
+     "h": "Hyvät iltavalinnat",
+     "p": "Jos olet herkkä kofeiinille, hojicha — paahdettu ja vähäkofeiinisempi — on hyvä iltavalinta aitojen teiden joukosta. Ohratee, rooibos, kamomilla ja muut yrttihaudutukset eivät sisällä lainkaan kofeiinia ja ovat helppoja valintoja yöllä. Jos silti haluat oikeaa teetä, hauduta se kevyenä ja pienenä ja jätä muutama tunti ennen nukkumaanmenoa."
+    },
+    {
+     "h": "Ensimmäisen haudutuksen myytti",
+     "p": "Väite, että ensimmäisen haudutuksen pois kaataminen poistaa suurimman osan kofeiinista, on liioittelua. Kofeiini ei huuhtoudu pois yhdellä huuhtelulla; se jatkaa liukenemista monien haudutusten läpi. Lehtien huuhtelu on pääasiassa pölyn pois pesemistä ja lehtien herättämistä — ei luotettava tapa poistaa kofeiinia teestäsi."
+    },
+    {
+     "h": "Kofeiini numeroina",
+     "p": "Kofeiini vaihtelee laajasti teen ja haudutuksen mukaan, mutta yleisesti siteeratut alueet ovat noin 40–70 mg 240 ml:n kupilliselle mustaa teetä, 20–45 mg vihreälle teelle ja 80–120 mg kahville. Matcha voi saavuttaa karkeasti 60–70 mg kulhossa, koska koko lehti nautitaan. Pidä näitä suhteellisina vertailuina, älä absoluuttisina arvoina, sillä haudutus ja yksilöllinen vaste vaihtelevat."
+    }
    ]
   },
   "cat": "basics",
@@ -9518,7 +9929,8 @@ window.TEAFaiCulture = [
    "da": "Te indeholder også koffein, men sædvanligvis mindre end kaffe, og aminosyren theanin blødgør dens virkning. Denne artikel forklarer, hvilke teer der bærer mere koffein, hvad man skal drikke om aftenen, og sandheden om det første udtræk.",
    "nl": "Thee bevat ook cafeïne, maar gewoonlijk minder dan koffie, en het aminozuur theanine verzacht het effect ervan. Dit artikel legt uit welke theeën meer cafeïne bevatten, wat je 's avonds kunt drinken en de waarheid over de eerste infusie.",
    "pl": "Herbata także zawiera kofeinę, ale zwykle mniej niż kawa, a aminokwas teanina łagodzi jej działanie. Artykuł wyjaśnia, które herbaty mają więcej kofeiny, co pić wieczorem oraz prawdę o pierwszym zalaniu.",
-   "sv": "Te innehåller också koffein, men vanligen mindre än kaffe, och aminosyran teanin mjukar upp dess verkan. Den här artikeln förklarar vilka teer som bär mer koffein, vad man ska dricka på kvällen och sanningen om den första bryggningen."
+   "sv": "Te innehåller också koffein, men vanligen mindre än kaffe, och aminosyran teanin mjukar upp dess verkan. Den här artikeln förklarar vilka teer som bär mer koffein, vad man ska dricka på kvällen och sanningen om den första bryggningen.",
+   "fi": "Tee sisältää myös kofeiinia, mutta yleensä vähemmän kuin kahvi, ja aminohappo teaniini pehmentää sen vaikutusta. Tämä artikkeli selittää, missä teissä on enemmän kofeiinia, mitä juoda illalla ja totuuden ensimmäisestä haudutuksesta."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -9545,7 +9957,8 @@ window.TEAFaiCulture = [
    "da": "Koffein og theanin — tees rolige årvågenhed",
    "nl": "Cafeïne en theanine — Thee's kalme alertheid",
    "pl": "Kofeina i teanina — spokojna czujność herbaty",
-   "sv": "Koffein och teanin — teets lugna vakenhet"
+   "sv": "Koffein och teanin — teets lugna vakenhet",
+   "fi": "Kofeiini ja teaniini — teen rauhallinen valppaus"
   }
  },
  {
@@ -10031,6 +10444,28 @@ window.TEAFaiCulture = [
      "h": "Känsla för fuktighet och temperatur",
      "p": "Te håller bäst under torra förhållanden, ungefär under 50 % fuktighet, och öppnat grönt te eller matcha avslutas bäst inom en månad eller två. Matcha kyls ofta efter öppning, men låt burken nå rumstemperatur före öppning för att undvika kondens. Teer avsedda att lagras, som pu-erh, förvaras borta från lukter utan att luftflödet förseglas helt."
     }
+   ],
+   "fi": [
+    {
+     "h": "Viisi asiaa, joista tee ei pidä",
+     "p": "Valo haalistaa teen värin ja tuoksun, ja kosteus kutsuu hometta ja sivumakuja. Kosketus ilmaan pitää hapettumisen käynnissä ja varastaa tuoreen tuoksun, kun taas kuivat lehdet imevät ympäröiviä hajuja niin helposti, että teen säilyttäminen mausteiden tai kahvin vieressä pilaa sen. Korkeat lämpötilat saavat myös tuoksun haalistumaan nopeammin."
+    },
+    {
+     "h": "Astia ja paikka — perusteet",
+     "p": "Nyrkkisääntö on läpinäkymätön, ilmatiivis astia viileässä ja kuivassa paikassa. Teen jakaminen pieniin astioihin tarkoittaa, että päävarasto avataan harvemmin, joten se pysyy tuoksuvana pidempään. Keittiöt heilahtelevat lämpötilassa ja kosteudessa ja ovat täynnä ruoan hajuja, joten toisen huoneen kaappi on parempi koti teellesi."
+    },
+    {
+     "h": "Jos jäähdytät, ole varovainen",
+     "p": "Vihreät teet ja herkät oolongit säilyttävät tuoreutensa pidempään jääkaapissa, kunhan tiiviste on todella ilmatiivis. Mutta jos avaat kylmän teen heti, ilman kosteus tiivistyy lehdille, joten anna astian palata huoneenlämpöön ennen sen avaamista. Avattuasi vältä teen siirtämistä edestakaisin jääkaapin ja hyllyn välillä — pidä se viileänä ja lopeta se kohtuullisen pian."
+    },
+    {
+     "h": "Kuinka kauan kukin tyyppi säilyy",
+     "p": "Vihreä tee muuttuu nopeasti, joten se on parasta lopettaa muutaman kuukauden sisällä avaamisesta; musta tee on tanakampi ja säilyy hyvin vuoden tai kaksi. Voimakkaammin paahdetut oolongit säilyvät pidempään kuin vihreämmät. Tummat teet, kuten pu'er, ovat poikkeus: niistä nautitaan sen vuoksi, kuinka ne muuttuvat vuosien aikana huoneenlämmössä jonkin verran ilmavirtausta saaden, joten tuuletuksella on enemmän väliä kuin ilmatiiviillä tiivisteellä."
+    },
+    {
+     "h": "Kosteuden ja lämpötilan tuntu",
+     "p": "Tee säilyy parhaiten kuivissa olosuhteissa, karkeasti alle 50 %:n kosteudessa, ja avattu vihreä tee tai matcha on parasta lopettaa kuukauden tai kahden sisällä. Matcha jäähdytetään usein avaamisen jälkeen, mutta anna purkin saavuttaa huoneenlämpö ennen avaamista tiivistymisen välttämiseksi. Ikääntymään tarkoitetut teet, kuten pu-erh, säilytetään erossa hajuista sulkematta ilmavirtausta kokonaan."
+    }
    ]
   },
   "cat": "basics",
@@ -10063,7 +10498,8 @@ window.TEAFaiCulture = [
    "da": "Te er skrøbelig over for lys, fugt, luft, lugte og varme. Denne guide dækker de grundlæggende regler for at holde te frisk, hvordan man vælger en lufttæt beholder, hvad man skal passe på med køling, og en fornemmelse af, hvor længe hver sort holder.",
    "nl": "Thee is kwetsbaar tegenover licht, vocht, lucht, geuren en hitte. Deze gids behandelt de basisregels om thee vers te houden, hoe je een luchtdichte container kiest, waar je op moet letten bij koelen en een gevoel van hoe lang elke soort goed blijft.",
    "pl": "Herbata jest krucha wobec światła, wilgoci, powietrza, zapachów i ciepła. Przewodnik omawia podstawowe zasady utrzymywania herbaty w świeżości, jak wybrać szczelny pojemnik, na co uważać przy chłodzeniu oraz wyczucie, jak długo przechowuje się każdy rodzaj.",
-   "sv": "Te är bräckligt inför ljus, fukt, luft, lukter och värme. Den här guiden täcker grundreglerna för att hålla te fräscht, hur man väljer en lufttät behållare, vad man ska se upp med vid kylning och en känsla för hur länge varje typ håller."
+   "sv": "Te är bräckligt inför ljus, fukt, luft, lukter och värme. Den här guiden täcker grundreglerna för att hålla te fräscht, hur man väljer en lufttät behållare, vad man ska se upp med vid kylning och en känsla för hur länge varje typ håller.",
+   "fi": "Tee on hauras valon, kosteuden, ilman, hajujen ja lämmön edessä. Tämä opas kattaa perussäännöt teen tuoreena pitämiseen, kuinka valita ilmatiivis astia, mitä varoa jäähdytyksessä ja tuntuman siitä, kuinka kauan kukin tyyppi säilyy."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -10090,7 +10526,8 @@ window.TEAFaiCulture = [
    "da": "Sådan opbevarer du te — hold væk fra fem ting",
    "nl": "Hoe thee te bewaren — Houd weg van vijf dingen",
    "pl": "Jak przechowywać herbatę — trzymaj z dala od pięciu rzeczy",
-   "sv": "Hur man förvarar te — håll borta från fem saker"
+   "sv": "Hur man förvarar te — håll borta från fem saker",
+   "fi": "Kuinka säilyttää teetä — pysy erossa viidestä asiasta"
   }
  },
  {
@@ -10540,6 +10977,28 @@ window.TEAFaiCulture = [
      "h": "Att bedöma efter arom",
      "p": "Arom kommer före datumet. Om torra blad fortfarande luktar som sig själva utan mögel- eller unken ton berättar bryggning av en liten mängd skicket. Men blad som klumpat sig av fukt eller visar mögel bör kasseras oavsett datum. Tryckta datum förutsätter korrekt förvaring, så dålig förvaring kan förstöra te före dess datum."
     }
+   ],
+   "fi": [
+    {
+     "h": "Myynti- ja käyttöajankohta eivät ole sama asia",
+     "p": "Vuodesta 2023 lähtien Korea on merkinnyt elintarvikkeet käyttöajankohdalla (kulutuspäivämäärällä) vanhan myyntiajankohdan sijasta. Myyntiajankohta merkitsi, kuinka kauan tuote saattoi pysyä hyllyllä myytävänä; käyttöajankohta merkitsee, kuinka kauan se pysyy turvallisena syödä ohjeiden mukaan säilytettynä. Tee on kuiva elintarvike, jossa on hyvin vähän kosteutta, joten se ei pilaannu sillä hetkellä kun päivämäärä ohitetaan — teelle painettu päivämäärä on lähempänä ”parhaan maun” jaksoa kuin turvallisuuden määräaikaa. Toisin sanoen päivämäärä on opas siihen, milloin tuoksu ja maku ovat parhaimmillaan, ei viiva, joka ratkaisee, heitetäänkö tee pois."
+    },
+    {
+     "h": "Kuinka kauan kukin tyyppi säilyy?",
+     "p": "Vihreä tee ja matcha säilyvät lyhimmän ajan: noin kuudesta kuukaudesta vuoteen avaamattomana, ja parasta lopettaa muutaman kuukauden sisällä avattuna. Musta tee, jo täysin hapettunut, kestää pidempään yhdestä kahteen vuoteen. Oolong on noin vuoden tienoilla, ja voimakkaasti paahdetut oolongit säilyvät vielä pidempään. Valkoisesta teestä ja tummista teistä, kuten pu'erista, nautitaan juuri sen vuoksi, kuinka niiden maku muuttuu iän myötä hyvin säilytettynä. Yrtti- ja hedelmäsekoitukset menettävät tuoksunsa helpommin, joten tähtää noin vuoteen."
+    },
+    {
+     "h": "Se on ohittanut päivämäärän — voinko yhä juoda sitä?",
+     "p": "Painetun päivämääränsä ohittanutta teetä voidaan yleensä yhä juoda, kunhan ei ole hometta eikä outoa hajua, vaikka tuoksu on heikompi ja maku laimeampi kuin ennen. Toisaalta, jos näet hometta lehdissä tai ne haisevat ummehtuneilta ja kosteilta, heitä ne pois sanoipa päivämäärä mitä tahansa. Kosteutta imenyt tee on myös turvallisempaa hävittää. Ennen hauduttamista ota tavaksi haistaa kuivat lehdet ja tarkistaa niiden väri."
+    },
+    {
+     "h": "Ennen kuin heität vanhan teen pois",
+     "p": "Tuoksunsa menettäneet lehdet voivat saada takaisin paahteisen syvyyden, jos lämmität niitä varovasti kuivassa paistinpannussa — Japanin hōjicha tehdään juuri näin paahtamalla senchaa. Elvytetyt lehdet voidaan juoda sellaisinaan, hauduttaa vahvana ruoanlaittoon tai laittaa kuivina pieniin kangaspusseihin hajunpoistajaksi kenkäkaappeihin ja jääkaappiin; voit myös hauduttaa ne kylpyveteen. Mutta homeista teetä ei pitäisi koskaan käyttää mihinkään — heitä se heti pois."
+    },
+    {
+     "h": "Arviointi tuoksun perusteella",
+     "p": "Tuoksu tulee ennen päivämäärää. Jos kuivat lehdet yhä haisevat itseltään ilman homeista tai ummehtunutta vivahdetta, pienen määrän hauduttaminen kertoo kunnon. Mutta lehdet, jotka paakkuuntuivat kosteudesta tai joissa näkyy hometta, tulisi hävittää päivämäärästä riippumatta. Painetut päivämäärät olettavat asianmukaisen säilytyksen, joten huono säilytys voi pilata teen ennen sen päivämäärää."
+    }
    ]
   },
   "cat": "basics",
@@ -10573,7 +11032,8 @@ window.TEAFaiCulture = [
    "da": "En dato trykt på pakken betyder ikke, at teen indeni skal i skraldespanden. Denne artikel forklarer forskellen mellem salgsdato og anvendelsesdato, hvor længe smagen af hver tesort varer, hvordan man tjekker te, der er forbi sin dato, og måder at bruge ældre blade op, før man smider dem væk.",
    "nl": "Een datum gedrukt op de verpakking betekent niet dat de thee erin in de vuilnisbak moet. Dit artikel legt het verschil uit tussen verkoopdatum en gebruiksdatum, hoe lang de smaak van elke theesoort duurt, hoe je thee controleert die over de datum is en manieren om oudere bladeren op te gebruiken voordat je ze weggooit.",
    "pl": "Data wydrukowana na opakowaniu nie oznacza, że herbata w środku musi trafić do kosza. Artykuł wyjaśnia różnicę między datą sprzedaży a datą przydatności do spożycia, jak długo trwa smak każdego rodzaju herbaty, jak sprawdzić herbatę po dacie oraz sposoby zużycia starszych liści przed wyrzuceniem.",
-   "sv": "Ett datum tryckt på förpackningen betyder inte att teet inuti måste i soporna. Den här artikeln förklarar skillnaden mellan bäst före- och sista förbrukningsdatum, hur länge smaken hos varje tetyp varar, hur man kontrollerar te som passerat datumet och sätt att använda upp äldre blad innan de slängs."
+   "sv": "Ett datum tryckt på förpackningen betyder inte att teet inuti måste i soporna. Den här artikeln förklarar skillnaden mellan bäst före- och sista förbrukningsdatum, hur länge smaken hos varje tetyp varar, hur man kontrollerar te som passerat datumet och sätt att använda upp äldre blad innan de slängs.",
+   "fi": "Pakkaukseen painettu päivämäärä ei tarkoita, että sisällä olevan teen täytyy mennä roskiin. Tämä artikkeli selittää eron myynti- ja käyttöajankohdan välillä, kuinka kauan kunkin teetyypin maku kestää, kuinka tarkistaa päivämääränsä ohittanut tee ja tapoja käyttää vanhemmat lehdet loppuun ennen niiden pois heittämistä."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -10598,7 +11058,8 @@ window.TEAFaiCulture = [
    "da": "Tees holdbarhed — skal du smide den væk efter datoen?",
    "nl": "Thee's houdbaarheid — Moet je hem na de datum weggooien?",
    "pl": "Okres przydatności herbaty — czy wyrzucić po dacie?",
-   "sv": "Teets hållbarhet — bör du slänga det efter datumet?"
+   "sv": "Teets hållbarhet — bör du slänga det efter datumet?",
+   "fi": "Teen säilyvyysaika — pitäisikö se heittää pois päivämäärän jälkeen?"
   }
  },
  {
@@ -11084,6 +11545,28 @@ window.TEAFaiCulture = [
      "h": "Hur man läser pristevinnande teer",
      "p": "Ett tävlingspris är en domarpanels utslag för dagen, inte en ranking för varje gom. Vinnande teer är en användbar referens för ursprung, sort och hantverk, men priset bär också knapphet och prispremie. Kontrollera vilken kategori och vilket års te som vann för att undvika att överdriva resultatet."
     }
+   ],
+   "fi": [
+    {
+     "h": "Mikä on The Leafies?",
+     "p": "The Leafies on kansainvälinen teekilpailu, jonka käynnisti vuonna 2022 UK Tea Academy, brittiläinen teekoulutuselin. Joka vuosi satoja teitä ympäri maailmaa ilmoitetaan mukaan, ja eri toimialoilta ja kulttuuritaustoista tulevien ammattituomareiden paneeli valitsee voittajat toistuvien sokkomaistelukierrosten kautta. Brittiläinen ylellisyysruokakauppa Fortnum & Mason on palkintojen kumppani, ja voittajateet saattavat ansaita paikan sen hyllyillä tai sen iltapäiväteen ruokalistalla."
+    },
+    {
+     "h": "Best in Show 2026 — höyrytetty vihreä tee Japanista",
+     "p": "Tämän vuoden korkein kunnia, Best in Show, meni Kodama 'Special Edition' -höyrytetylle vihreälle teelle, jonka teki Horiguchi Seicha (Wakoen) Kagoshimasta, Japanista. Höyryttäminen on japanilaisen vihreän teen tunnusomainen valmistustapa: lehdet kiinnitetään höyryllä pannun lämmön sijasta, mikä pitää niiden vihreän tuoksun ja suolaisen syvyyden erityisen elävänä."
+    },
+    {
+     "h": "Taiwanin mustat teet rynnistävät eteenpäin",
+     "p": "Best of Black Teas meni Mi Ying Black Tealle, jonka teki Taiwanin Fusensen. Vuonna 1985 Tainaniin perustettu yritys valmisti tämän hunajantuoksuisen mustan teen lehdistä, jotka kasvatettiin Hualienissa, itäisessä Taiwanissa. Taiwanilaiset teet jakoivat myös Best of Retail Teas -palkinnon, ja Taiwan vei kotiin seitsemän kulta-, 22 hopea- ja 26 pronssimitalia tämän vuoden palkinnoissa. Taiwanilainen musta tee voitti ensimmäisen kerran tämän kategorian pääpalkinnon vuonna 2024, ja vuonna 2025 taiwanilainen tee meni ottamaan itse Best in Shown — vire, joka yhä jatkuu vahvana."
+    },
+    {
+     "h": "Muut kategoriat ja edessä oleva seremonia",
+     "p": "Best of Matcha meni Furukawa Seichan luomulle SAMIDORI-jauheteelle Japanista ja Best of Botanicals Orchid Frost -keltaiselle teelle Seven Teahousesta Yhdysvalloista. Palkintoseremonia järjestetään 22. tammikuuta 2027 Fortnum & Masonin lippulaivamyymälässä Lontoossa, jota seuraa seuraavana päivänä kultamitaliteiden maistelu."
+    },
+    {
+     "h": "Kuinka lukea palkintoteitä",
+     "p": "Kilpailupalkinto on yhden tuomaripaneelin tuomio päivänä, ei sijoitus jokaiselle makuaistille. Voittajateet ovat hyödyllinen viite alkuperälle, lajikkeelle ja taidolle, mutta hinta kantaa myös niukkuutta ja palkintolisää. Tarkista, mikä kategoria ja minkä vuoden tee voitti, tuloksen liioittelun välttämiseksi."
+    }
    ]
   },
   "cat": "basics",
@@ -11119,7 +11602,8 @@ window.TEAFaiCulture = [
    "da": "Resultaterne er inde for The Leafies 2026, de internationale tepriser drevet af UK Tea Academy. Den højeste ære gik til en dampet grøn te fra Kagoshima i Japan, prisen for sort te til en honningduftende sort te fra Taiwan — og Taiwan fejede 55 medaljer i alt, herunder syv guld.",
    "nl": "De resultaten zijn binnen voor The Leafies 2026, de internationale theeawards gerund door de UK Tea Academy. De hoogste eer ging naar een gestoomde groene thee uit Kagoshima, Japan, de zwarte-theeprijs naar een honinggeurende zwarte thee uit Taiwan — en Taiwan sleepte in totaal 55 medailles in de wacht, waaronder zeven gouden.",
    "pl": "Ogłoszono wyniki The Leafies 2026, międzynarodowych nagród herbacianych organizowanych przez UK Tea Academy. Najwyższe wyróżnienie trafiło do zielonej herbaty gotowanej na parze z Kagoshimy w Japonii, nagroda za czarną herbatę do czarnej herbaty o zapachu miodu z Tajwanu — a Tajwan zgarnął łącznie 55 medali, w tym siedem złotych.",
-   "sv": "Resultaten är inne för The Leafies 2026, de internationella tepriserna som drivs av UK Tea Academy. Den högsta utmärkelsen gick till ett ångat grönt te från Kagoshima i Japan, svarttepriset till ett honungsdoftande svart te från Taiwan — och Taiwan sopade hem 55 medaljer totalt, inklusive sju guld."
+   "sv": "Resultaten är inne för The Leafies 2026, de internationella tepriserna som drivs av UK Tea Academy. Den högsta utmärkelsen gick till ett ångat grönt te från Kagoshima i Japan, svarttepriset till ett honungsdoftande svart te från Taiwan — och Taiwan sopade hem 55 medaljer totalt, inklusive sju guld.",
+   "fi": "Tulokset ovat saapuneet The Leafies 2026:lle, UK Tea Academyn järjestämille kansainvälisille teepalkinnoille. Korkein kunnia meni höyrytetylle vihreälle teelle Kagoshimasta, Japanista, mustan teen palkinto hunajantuoksuiselle mustalle teelle Taiwanista — ja Taiwan kahmi kaikkiaan 55 mitalia, mukaan lukien seitsemän kultaa."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -11146,7 +11630,8 @@ window.TEAFaiCulture = [
    "da": "The Leafies 2026 — verdens årets teer",
    "nl": "The Leafies 2026 — 's Werelds theeën van het jaar",
    "pl": "The Leafies 2026 — herbaty roku na świecie",
-   "sv": "The Leafies 2026 — världens teer för året"
+   "sv": "The Leafies 2026 — världens teer för året",
+   "fi": "The Leafies 2026 — maailman vuoden teet"
   }
  },
  {
@@ -11688,6 +12173,32 @@ window.TEAFaiCulture = [
      "h": "Att läsa komprimerade former",
      "p": "Pu-erh komprimeras till runda kakor (357 g är en traditionell vanlig storlek), tegelstenar och boformade tuocha. Sju 357 g-kakor bundna tillsammans bildar en traditionell tong. Form ensam garanterar inte kvalitet; råmaterial och förvaringsskick formar smaken långt mer."
     }
+   ],
+   "fi": [
+    {
+     "h": "Mikä on pu-erh-tee?",
+     "p": "Pu-erh on tumma tee, joka on tehty suurista lehtiteepensaista Kiinan Yunnanin maakunnassa. Sen perusmateriaali on maocha — lehdet, jotka paahdetaan pannulla ja kuivataan sitten auringossa (shaiqing) — ja tee jatkaa muuttumista sen jälkeen mikrobien ajaman jälkikäymisen kautta. Suuri osa siitä puristetaan tiiviisiin muotoihin: pyöreisiin kakkuihin (bingcha), tiiliin (zhuancha) ja kulhomaisiin tuochaan. Xishuangbanna, Lincang ja Pu'erin alue ovat sen tunnetuimpia tuotantoalueita."
+    },
+    {
+     "h": "Raaka ja kypsä — molemmat ovat oikeaa pu-erhia",
+     "p": "Pu-erhia on kahta lajia. Raaka (sheng) pu-erh on maochaa puristettuna tai irtonaisena pidettynä ja jätettynä muuttumaan hitaasti monien vuosien aikana. Kypsä (shou) pu-erh tehdään wodui- eli ”märkäkasamenetelmällä”, joka kehitettiin noin vuonna 1973 sellaisissa tehtaissa kuin Kunmingin teetehdas: maocha kasataan, pirskotetaan vedellä ja peitetään niin, että mikrobikäyminen etenee nopeasti tuoden esiin sellaisen muutoksen, jonka saavuttamiseen raaka pu-erh tarvitsee vuosia. Kypsä pu-erh ei ole väärennös tai huonompi kopio — se on toinen pu-erhin laji, tehty pehmeälle, syvälle maulle lyhyemmässä ajassa."
+    },
+    {
+     "h": "Milloin ”vanhempi on parempi” todella pätee",
+     "p": "Ikääntymisellä on merkitystä vain, kun lähtökohta on hyvä. Lehtien täytyy olla kunnossa alusta alkaen, ja tee täytyy säilyttää puhtaassa ympäristössä — tuuletettuna, mutta ei liian kosteana — jotta aika muuttuu mauksi. Tee, joka on saanut homeisen hajun kuumassa, kosteassa varastossa, ei muutu hyväksi teeksi, kuinka vanhaksi tahansa se tulee. Arvioi lehtien kunnon ja tuoksun ja maun kirkkauden perusteella kupissa, älä kääreeseen painetun vuoden tai hintalapun numeron koon perusteella."
+    },
+    {
+     "h": "Pitäisikö oikean pu-erhin haista homeelta?",
+     "p": "Hyvin ikääntynyt pu-erh tuoksuu syvältä ja pehmeältä — kuten jujube tai kuivattu hedelmä, puu ja lempeät lääkekasvit. Terävä, nenää pistävä homeen haju tai kostean kellarin tunkkainen haju ei ole käymisen luonnetta; se on merkki siitä, että säilytys meni pieleen. Jos näet valkoista tai vihreää hometta lehdissä, älä juo sitä — heitä se pois. Hieman epätavallinen tuoksu ja pilalle mennyt tee ovat kaksi eri asiaa."
+    },
+    {
+     "h": "Laihdutus- ja puhdistusväitteet — kuinka pitkälle niihin luottaa",
+     "p": "Saatat kuulla, että pu-erh on erityisen tehokas laihdutukseen tai puhdistukseen, mutta lopulta se on yksi tee lisää, jossa on kofeiinia, ei lääke. Lämmin kupillinen aterian jälkeen on hieno tapa, mutta minkään teekupillisen ei pitäisi odottaa toimivan kuin lääke. Ja ensimmäinen huuhtelu, jota kutsutaan ”teen pesemiseksi”, ei ole myrkyn poistamista — se huuhtelee pois pölyn ja herättää tiiviisti puristetut lehdet, jotta ne voivat avautua."
+    },
+    {
+     "h": "Puristettujen muotojen lukeminen",
+     "p": "Pu-erh puristetaan pyöreiksi kakuiksi (357 g on perinteinen yleinen koko), tiiliksi ja pesämäiseksi tuochaksi. Seitsemän 357 g:n kakkua niputettuna yhteen muodostavat perinteisen tongin. Pelkkä muoto ei takaa laatua; raaka-aine ja säilytyskunto muovaavat makua paljon enemmän."
+    }
    ]
   },
   "cat": "basics",
@@ -11721,7 +12232,8 @@ window.TEAFaiCulture = [
    "da": "Pu-erh tiltrækker flere rygter end næsten enhver anden te. Ældre er altid bedre, ægte pu-erh bør lugte af skimmel, den virker vidundere for slankekur og afgiftning — hvor meget af det er sandt? Fra forskellen mellem rå og moden pu-erh til at spotte dårligt opbevaret te sorterer denne artikel myterne én for én.",
    "nl": "Pu-erh trekt meer geruchten aan dan bijna elke andere thee. Ouder is altijd beter, echte pu-erh zou naar schimmel moeten ruiken, hij werkt wonderen voor diëten en ontgiften — hoeveel daarvan is waar? Van het verschil tussen rauwe en rijpe pu-erh tot het herkennen van slecht bewaarde thee, dit artikel sorteert de mythen één voor één.",
    "pl": "Pu-erh przyciąga więcej plotek niż niemal każda inna herbata. Starsza jest zawsze lepsza, prawdziwy pu-erh powinien pachnieć pleśnią, działa cuda na odchudzanie i detoks — ile z tego jest prawdą? Od różnicy między surowym a dojrzałym pu-erh po rozpoznawanie źle przechowywanej herbaty, artykuł porządkuje mity jeden po drugim.",
-   "sv": "Pu-erh drar till sig fler rykten än nästan något annat te. Äldre är alltid bättre, äkta pu-erh bör lukta mögel, det gör underverk för bantning och avgiftning — hur mycket av det är sant? Från skillnaden mellan rått och moget pu-erh till att upptäcka dåligt förvarat te sorterar den här artikeln myterna en efter en."
+   "sv": "Pu-erh drar till sig fler rykten än nästan något annat te. Äldre är alltid bättre, äkta pu-erh bör lukta mögel, det gör underverk för bantning och avgiftning — hur mycket av det är sant? Från skillnaden mellan rått och moget pu-erh till att upptäcka dåligt förvarat te sorterar den här artikeln myterna en efter en.",
+   "fi": "Pu-erh houkuttelee enemmän huhuja kuin melkein mikään muu tee. Vanhempi on aina parempi, oikean pu-erhin pitäisi haista homeelta, se tekee ihmeitä laihdutukselle ja puhdistukselle — kuinka paljon siitä on totta? Raan ja kypsän pu-erhin erosta huonosti säilytetyn teen tunnistamiseen tämä artikkeli käy myytit läpi yksi kerrallaan."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -11746,7 +12258,8 @@ window.TEAFaiCulture = [
    "da": "Pu-erh-te: myter og fakta",
    "nl": "Pu-erh-thee: Mythen en feiten",
    "pl": "Herbata pu-erh: mity i fakty",
-   "sv": "Pu-erh-te: myter och fakta"
+   "sv": "Pu-erh-te: myter och fakta",
+   "fi": "Pu-erh-tee: myytit ja tosiasiat"
   }
  },
  {
@@ -12656,6 +13169,48 @@ window.TEAFaiCulture = [
      "h": "Varför mjölk förändrar te",
      "p": "Mjölkproteiner och fett binder till teets tanniner, mjukar upp strävhet och rundar av aromen. Därför passar starka, tanninrika svarta teer väl med mjölk, medan delikata gröna eller vita teer förlorar sin arom under den. Socker sötar inte bara utan sänker också hur strävt teet känns."
     }
+   ],
+   "fi": [
+    {
+     "h": "Mikä maitotee on — yksi pari, loputtomat muunnelmat",
+     "p": "Maitotee on yksinkertaisesti vahvaa teetä maidon ja makeuden kera, mutta tuo yksi pari muuttui eri juomaksi jokaisessa maassa. Meneekö maito ensin vai viimeisenä, onko se haihdutettua maitoa vai tuoretta, liittyvätkö mausteet tai suola mukaan — jokainen valinta muuttaa kupillisen kokonaan. Vanhin muoto on Keski-Aasian paimentolaisten suolattu maitotee, jotka keittivät tiiliteetä maidon kanssa ja joivat sitä melkein ateriana, kun tee oli arvokasta. Tämän päivän makeat kahvilamaitoteet ovat vain tuon pitkän tarinan viimeisin luku. Yksi sääntö pätee kaikkialla: tee täytyy hauduttaa tarpeeksi vahvana kestämään maidon."
+    },
+    {
+     "h": "Hongkong — silkkisukkatee ja cha chaan teng",
+     "p": "Hongkongin maitotee rakentuu sekoittamisen ja siivilöinnin varaan. Mustien teiden sekoitus, joka rakentuu pääasiassa Ceylonin varaan, haudutetaan hyvin vahvana ja kaadetaan sitten edestakaisin pitkän kangassäkin läpi. Toistuva kaataminen ilmastaa teen ja pehmentää sen rakennetta, ja koska teen värjäämä kangas muistuttaa sukkaa, juoma sai nimen ”silkkisukkamaitotee”. Se käyttää makeuttamatonta haihdutettua maitoa tuoreen maidon sijasta, ja — usein ohitettu seikka — makeus tulee sokerista, ei maidosta; jopa makeutetun kondensoidun maidon kanssa hongkongilaiset lisäävät vain tarpeeksi täyteläisyyttä ja korvaavat makeuden sokerilla. Lan Fong Yuenin, joka avattiin vuonna 1952, ansioksi luetaan menetelmän uranuurtaminen, ja yuanyang, seitsemän osaa maitoteetä kolmeen osaan kahvia, on cha chaan tengin toinen tunnusmerkki. Hongkongin ruokaloissa tämä on yhä aamun oletuskupillinen."
+    },
+    {
+     "h": "Taiwan — kuplateen synty",
+     "p": "1980-luvun lopulla Taiwan vei maitoteen täysin eri suuntaan: jäätee ravistettuna vaahdoksi ja tarjoiltuna pureskeltavien tapiokahelmien kanssa — helmimaitotee. Chun Shui Tang Taichungissa ja Hanlin Tea Room Tainanissa väittävät molemmat keksineensä sen, eikä kiistaa ole koskaan ratkaistu, mutta kuka tahansa oli ensimmäinen, kuplatee meni valloittamaan kahviloiden ruokalistat maailmanlaajuisesti. Makeuden ja jään tason valitseminen, leveä pilli ja yhä kasvava päällisten lista muuttuivat taiwanilaisen maitoteen identiteetiksi. Musta tee on klassinen pohja, vaikka jasmiinivihreän teen ja oolongin versioita on kaikkialla myös."
+    },
+    {
+     "h": "Intia — masala chai, keitettynä mausteiden kanssa",
+     "p": "Intialaista chaita ei hauduteta; se keitetään. Vahva, edullinen musta tee, kuten Assam CTC, menee kattilaan maidon ja veden kanssa yhdessä kardemumman, inkiväärin, kanelin ja neilikan kanssa, ja kaikki saatetaan kiehumaan yhdessä. Jokaisella kotitaloudella ja kojulla on oma maustesekoituksensa, ja tuo sekoitus on sen tunnusmerkki. Katujen chaiwalat pitävät kattilansa käynnissä koko päivän tarjoillen pieniä laseja tai lasittamattomia savikuppeja nimeltä kulhad. Se on yleensä runsaasti makeutettu ja tarpeeksi maitoinen laskettavaksi pieneksi ateriaksi. Siirtomaa-aikana istutettu teekulttuuri kohtasi Intian mausteet ja muuttui joksikin täysin uudeksi."
+    },
+    {
+     "h": "Thaimaa ja Malesia — cha yen ja teh tarik",
+     "p": "Thaimaan cha yen alkaa vahvasta teestä, joka haudutetaan thaimaalaisesta teesekoituksesta, sekoitetaan makeutetun kondensoidun maidon kanssa, kaadetaan jäätä täynnä olevan kupin päälle ja viimeistellään haihdutetun maidon kellukkeella päällä. Sen oranssi hehku tulee thaimaalaisista sekoituksista, jotka lisäävät lehteen makuaineita, kuten vaniljaa, ja sen rikas makeus on tehty seisomaan tulisen ruoan rinnalla. Malesian teh tarik, kirjaimellisesti ”vedetty tee”, tehdään kaatamalla kuumaa maitoteetä edestakaisin kahden astian välillä korkealta, mikä rakentaa vaahdon ja tuo sen juomalämpötilaan. Tekniikka kasvoi mamak-kojuissa, joita pitivät intialaiset muslimimyyjät; mitä pidempi veto, sitä silkkisempi vaahto. Molemmat juomat asettavat kondensoidun maidon syvän makeuden keskiöön."
+    },
+    {
+     "h": "Britannia — maito ensin vai tee ensin?",
+     "p": "Britanniassa standardi on hieman maitoa lisättynä mustaan teehen — ”tee” tarkoittaa siellä yleensä maitoteetä, niin syvästi se on kudottu arkielämään. Valinta MIF:n (maito ensin) ja TIF:n (tee ensin) välillä on ruokkinut keskustelua yli 150 vuotta. Royal Society of Chemistry neuvoi kerran maitoa ensin, koska kaseiini, suurin osa maidon proteiinista, denaturoituu yli 75 °C:ssa ja voi muuttaa makua. Ratkaistua vastausta ei kuitenkaan ole; useimmat ihmiset tekevät sen yksinkertaisesti tavalla, johon he kasvoivat."
+    },
+    {
+     "h": "Royal milk tea ja London fog — kahvilamaitoteet",
+     "p": "Japanin royal milk tea otti päinvastaisen tien brittiläisestä kupillisesta. Nimen rekisteröi ja myi Lipton vuonna 1965, ensin tarjoiltuna Liptonin kumppaniyrityksen toimesta Kiotossa. Sen sijaan, että tee haudutettaisiin ja maito lisättäisiin, pieni määrä vettä hauduttaa lehdet vahvana, maito lisätään ja lämmitetään yhdessä pannussa — tai lehdet haudutetaan suoraan maidossa — tehden paljon rikkaamman, kermaisemman juoman. Nimestä huolimatta sillä ei ole mitään tekemistä kuninkaallisten kanssa. Kanadan London fog on kahvilassa syntynyt maitotee, joka alkoi Vancouverissa 1990-luvulla: Earl Grey höyrytetyn maidon ja vaniljasiirapin kanssa, ”sumun” ollessa höyrytetyn maidon vaalea vaahto. Tehdäksesi sen päällystä kuppi vaniljasiirapilla, liuota sokeri vahvasti haudutettuun Earl Greyhyn, kaada sitten lämmitetty maito kahden osan maitoa yhteen osaan teetä suhteesta aina yhtäläisiin osiin asti. Kaupunkinimetyt muunnelmat seurasivat, kuten Seattle fog soijamaidon ja hasselpähkinäsiirapin kanssa, Dublin fog tehtynä irlantilaisella aamiaisteellä ja Victoria fog laventelin kanssa."
+    },
+    {
+     "h": "Suola ja voi — Mongolia ja Tiibet",
+     "p": "Kaikki maitotee ei ole makeaa. Mongolian süütei tsai on tiiliteetä keitettynä maidon ja veden kanssa, maustettuna suolalla ja joskus rikastettuna paahdetulla viljalla tai voilla — lämmittävä perusruoka kylmällä arolla, juotuna enemmän ruokana kuin jälkiruokana. Tiibetin voitee, po cha, tehdään kirnuamalla vahvaa teetä jakinvoin ja suolan kanssa, kunnes rasva emulgoituu; korkealla ihmiset saattavat juoda kymmeniä kupillisia päivässä. Molemmissa suola ja rikas rasva ottavat sokerin paikan, muistutus siitä, että maitotee alkoi ravintona, ei herkkuna."
+    },
+    {
+     "h": "Sen tekeminen kotona — kolme wiki-reseptiä",
+     "p": "Hongkongin tapaan hauduta sekoitetut lehdet noin kaksi kertaa tavallista vahvempana, siivilöi ne edestakaisin kankaan tai hienon siivilän läpi, laita makeuttamaton haihdutettu maito kuppiin ensin, kaada kuuma tee sen päälle ja makeuta sokerilla. Kahdelle kupilliselle 12 g lehtiä 500 ml:ssa vettä 60–70 ml:n haihdutettua maitoa kupillista kohti toimii hyvin. Royal milk tea noudattaa reseptiä, joka kulkee Wikipediassa ja Namu Wikissä: saata 80–100 ml vettä kiehumaan pienessä pannussa, lisää 4–6 g lehtiä 2–3 minuutiksi, kaada 80–200 ml maitoa, lämmitä sitä hitaasti miedolla lämmöllä ja ota se pois ja siivilöi ennen kuin maito kiehuu — jatka sekoittamista, jotta maito ei tartu ja pala. Yksinkertaisin brittiläinen versio hauduttaa yhden teepussin (3 g lehtiä) 200–300 ml:ssa kiehuvaa vettä 3–4 minuuttia ja lisää sitten maidon ja sokerin; Britannia kulkee noin yhdeksän osaa teetä yhteen osaan maitoa, kun taas korealaiset maut menevät 1:1:stä 4:1:een. Pidä kotitekoinen maitotee jäähdytettynä ja juo se samana päivänä, ja jos kofeiini häiritsee sinua, pidä se aikaisemmissa tunneissa."
+    },
+    {
+     "h": "Miksi maito muuttaa teetä",
+     "p": "Maidon proteiinit ja rasva sitoutuvat teen tanniineihin pehmentäen supistavuutta ja pyöristäen tuoksua. Siksi vahvat, tanniiniset mustat teet sopivat hyvin maidon kanssa, kun taas herkät vihreät tai valkoiset teet menettävät tuoksunsa sen alla. Sokeri ei ainoastaan makeuta vaan myös laskee sitä, kuinka supistavalta tee tuntuu."
+    }
    ]
   },
   "cat": "basics",
@@ -12692,7 +13247,8 @@ window.TEAFaiCulture = [
    "da": "Den enkle parring af sort te og mælk blev Hongkongs silkestrømpe-te, Taiwans boblete, Indiens masala chai og Mongoliets saltede mælkete. En rundtur i verdens mælketeer, deres historier og hvordan man laver dem derhjemme.",
    "nl": "De eenvoudige combinatie van zwarte thee en melk werd Hongkongs zijdenkous-thee, Taiwans bubble tea, India's masala chai en Mongoliës gezouten melkthee. Een rondreis langs 's werelds melktheeën, hun verhalen en hoe ze thuis te maken.",
    "pl": "Proste połączenie czarnej herbaty i mleka stało się hongkońską herbatą jedwabnej pończochy, tajwańską herbatą bąbelkową, indyjskim masala chai i mongolską słoną herbatą z mlekiem. Wycieczka po herbatach z mlekiem świata, ich historiach i sposobach przygotowania w domu.",
-   "sv": "Den enkla kombinationen av svart te och mjölk blev Hongkongs silkesstrumpte, Taiwans bubbelte, Indiens masala chai och Mongoliets saltade mjölkte. En rundtur bland världens mjölkteer, deras berättelser och hur man gör dem hemma."
+   "sv": "Den enkla kombinationen av svart te och mjölk blev Hongkongs silkesstrumpte, Taiwans bubbelte, Indiens masala chai och Mongoliets saltade mjölkte. En rundtur bland världens mjölkteer, deras berättelser och hur man gör dem hemma.",
+   "fi": "Mustan teen ja maidon yksinkertainen pari muuttui Hongkongin silkkisukaksi, Taiwanin kuplateeksi, Intian masala chaiksi ja Mongolian suolatuksi maitoteeksi. Kierros maailman maitoteisiin, niiden tarinoihin ja siihen, kuinka tehdä niitä kotona."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -12717,7 +13273,8 @@ window.TEAFaiCulture = [
    "da": "Verdens mælketeer",
    "nl": "Melktheeën van de wereld",
    "pl": "Herbaty z mlekiem świata",
-   "sv": "Världens mjölkteer"
+   "sv": "Världens mjölkteer",
+   "fi": "Maailman maitoteet"
   }
  },
  {
@@ -13259,6 +13816,32 @@ window.TEAFaiCulture = [
      "h": "Klasser och pris",
      "p": "Klassbokstäver registrerar bladstorlek och knoppandel, så samma klass kan variera mycket i pris efter ursprung och skördetid. Knopptunga klasser tenderar att kosta mer eftersom materialet är knappt, men klasser med brutna blad kan passa drickare som vill ha en starkare kopp. Läs ursprung, skördesäsong och tillverkning tillsammans med klassen."
     }
+   ],
+   "fi": [
+    {
+     "h": "Luokat kuvaavat lehden muotoa, eivät sen makua",
+     "p": "Mustan teen pakkausten kirjaimet — Orange Pekoe, FOP, BOPF — ovat ”luokkia”, jotka vakiintuivat brittiläisessä teekaupassa. Luokka tässä ei ole laatusijoitus kuten korkea, keskitaso ja matala; se on koodi valmistetun lehden koolle ja sille, kuinka paljon nuorta silmua (kärkeä) on sekoitettu joukkoon. Suuret kokonaiset lehdet istuvat ylhäällä, hienosti rikotut lehdet alhaalla. ”Orange” ei liity hedelmään — laajalti kerrottu tarina jäljittää sen hollantilaiseen Oranjen huoneeseen."
+    },
+    {
+     "h": "Kokonaisen lehden tikapuut — OP:sta SFTGFOP:hen",
+     "p": "Lähtötaso on OP (Orange Pekoe), vakiokokolehtiluokka. Jokainen lisätty kirjain nostaa silmujen osuutta ja lajittelun huolellisuutta. FOP (Flowery Orange Pekoe) sisältää nuoria silmuja; GFOP:n G on Golden (kultaiset kärjet), TGFOP:n T on Tippy (rikas kärjissä), FTGFOP:n F on Finest ja SFTGFOP:n S on Special. Perässä oleva 1 merkitsee yleensä parempaa erää yhdessä puutarhassa. Mutta nämä tikapuut ovat pääasiassa intialainen ja srilankalainen järjestelmä — pidempi kirjainjono ei automaattisesti tarkoita maukkaampaa teetä."
+    },
+    {
+     "h": "Rikotun lehden luokat — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) on kokonainen lehti rikottuna pieneksi. Vielä pienempiä tulevat BOPF (Broken Orange Pekoe Fannings), sitten Fannings, sitten Dust. Pienet lehdet hautuvat nopeasti ja vahvana, joten ne täyttävät teepussit, maitoteet ja CTC-mustat teet. Alempi porras ei ole huonompi laatu — se on eri tehtävä: kun haluat vahvan kupillisen aamulla, rikottu lehti on juuri oikea."
+    },
+    {
+     "h": "Jokainen maa kirjoittaa sen eri tavalla",
+     "p": "Nämä kirjainluokat keskittyvät intialaiseen Assamiin ja Darjeelingiin sekä srilankalaiseen (Ceylon) mustaan teehen. Kiina ja Taiwan asettavat omat merkkinsä (erityisluokka, ensiluokka) sekä lajike- ja alkuperänimet etusijalle; vihreistä teistä puhutaan poimintakauden (ennen Qingmingiä, ennen sateita) ja lajikkeen perusteella enemmän kuin luokkakirjainten perusteella. Japanissa teen laji itsessään — sencha, gyokuro — on luokitus. Joten lue kirjainluokkia mustan teen, ennen kaikkea eteläaasialaisen mustan teen, kielenä."
+    },
+    {
+     "h": "Kuinka lukea luokkamerkki viisaasti",
+     "p": "Kun kohtaat luokan pakkauksessa, pidä kolme asiaa mielessä. Ensinnäkin luokka kuvaa lehden muotoa, ei maun lupausta. Toiseksi kaksi OP:ta voivat maistua hyvin erilaisilta alkuperästä ja poimintakaudesta (ensimmäinen sato, toinen sato) riippuen. Kolmanneksi sovita koko siihen, kuinka haudutat: kokolehtiluokat hitaaseen irtolehtihaudutukseen, rikotut ja fannings-luokat nopeaan, vahvaan kupilliseen."
+    },
+    {
+     "h": "Luokat ja hinta",
+     "p": "Luokkakirjaimet kirjaavat lehtien koon ja silmujen osuuden, joten saman luokan hinta voi vaihdella suuresti alkuperän ja sadonkorjuuajan mukaan. Silmupainotteiset luokat maksavat yleensä enemmän, koska materiaali on niukkaa, mutta rikotun lehden luokat saattavat sopia juojille, jotka haluavat vahvemman kupillisen. Lue alkuperä, sadonkorjuukausi ja valmistus luokan rinnalla."
+    }
    ]
   },
   "cat": "basics",
@@ -13294,7 +13877,8 @@ window.TEAFaiCulture = [
    "da": "OP, FOP og BOPF på pakker med sort te er ikke kvalitetsrangeringer — de registrerer bladstørrelse og andelen af knopper. Her er, hvordan man læser bogstaverne.",
    "nl": "De OP, FOP en BOPF op zwarte-theepakketten zijn geen kwaliteitsrangschikkingen — ze registreren bladgrootte en het aandeel knoppen. Hier is hoe de letters te lezen.",
    "pl": "OP, FOP i BOPF na opakowaniach czarnej herbaty nie są rankingami jakości — zapisują rozmiar liści i udział pąków. Oto jak czytać litery.",
-   "sv": "OP, FOP och BOPF på svartteförpackningar är inga kvalitetsrankningar — de registrerar bladstorlek och andelen knoppar. Här är hur man läser bokstäverna."
+   "sv": "OP, FOP och BOPF på svartteförpackningar är inga kvalitetsrankningar — de registrerar bladstorlek och andelen knoppar. Här är hur man läser bokstäverna.",
+   "fi": "Mustan teen pakkausten OP, FOP ja BOPF eivät ole laatusijoituksia — ne kirjaavat lehtien koon ja silmujen osuuden. Tässä on kuinka lukea kirjaimet."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -13319,7 +13903,8 @@ window.TEAFaiCulture = [
    "da": "At læse tegrader — hvad er Orange Pekoe og BOPF?",
    "nl": "Theegraden lezen — Wat zijn Orange Pekoe en BOPF?",
    "pl": "Czytanie klas herbaty — czym są Orange Pekoe i BOPF?",
-   "sv": "Att läsa teklasser — vad är Orange Pekoe och BOPF?"
+   "sv": "Att läsa teklasser — vad är Orange Pekoe och BOPF?",
+   "fi": "Teeluokkien lukeminen — mitä ovat Orange Pekoe ja BOPF?"
   }
  },
  {
