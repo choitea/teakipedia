@@ -7591,8 +7591,8 @@ window.TEAFaiData = (function () {
       h: "河",
       hz: "锡尔赫特",
       hs: "锡尔赫特",
-      rom: "Sylhet",
-      sub: "Sylhet Tea",
+      rom: "Sylhet CTC",
+      sub: "Sylhet Tea CTC",
       t: 95,
       tr: "95~100℃",
       l: "3g",
@@ -7616,7 +7616,7 @@ window.TEAFaiData = (function () {
         "실렛 홍차 방글라데시 수르마 계곡 CTC 두드차"
       ],
       en: [
-        "Sylhet Tea",
+        "Sylhet Tea CTC",
         "Black tea from Sylhet in the Surma valley, with malt aroma, thick body and firm astringency suited to milky, sweet doodh cha.",
         "100%",
         "3 g to 200 ml",
@@ -32042,7 +32042,7 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "盧",
-    "sub": "Rwanda Black Tea",
+    "sub": "Rwanda Black Tea CTC",
     "alias": [
       "르완다 홍차",
       "홍차 (르완다)",
@@ -32052,7 +32052,7 @@ window.TEAFaiData = (function () {
     ],
     "hz": "盧旺達紅茶",
     "hs": "卢旺达红茶",
-    "rom": "Rwanda Black",
+    "rom": "Rwanda Black CTC",
     "temp": 95,
     "tempRange": "90~100℃",
     "leaf": "3g",
@@ -32105,7 +32105,7 @@ window.TEAFaiData = (function () {
       "keywords": "르완다 홍차 동아프리카 고지대 CTC"
     },
     "en": {
-      "name": "Black Tea (Rwanda)",
+      "name": "Black Tea (Rwanda) CTC",
       "oneLine": "East African highland black tea: malt with a bright edge over a deep red liquor.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml",
@@ -46981,7 +46981,7 @@ window.TEAFaiData = (function () {
   "group": "black",
   "kind": "tea",
   "hanja": "平",
-  "sub": "Bihar Tea",
+  "sub": "Bihar Tea CTC",
   "alias": [
     "비하르 홍차",
     "비하르",
@@ -46990,7 +46990,7 @@ window.TEAFaiData = (function () {
   ],
   "hz": "比哈爾紅茶",
   "hs": "比哈尔红茶",
-  "rom": "Bihar Tea",
+  "rom": "Bihar Tea CTC",
   "temp": 100,
   "tempRange": "95~100℃",
   "leaf": "3g",
@@ -47043,7 +47043,7 @@ window.TEAFaiData = (function () {
     "keywords": "비하르 홍차 인도 키샨간지 CTC 짜이 밀크티"
   },
   "en": {
-    "name": "Bihar Black Tea",
+    "name": "Bihar Black Tea CTC",
     "oneLine": "CTC black tea from Kishanganj on the Ganges plain — strong and firm enough to stand up to milk and spice.",
     "oxidation": "100%",
     "ratioNote": "3 g to 200 ml",
@@ -47558,7 +47558,7 @@ window.TEAFaiData = (function () {
   "group": "black",
   "kind": "tea",
   "hanja": "林",
-  "sub": "Tripura Tea",
+  "sub": "Tripura Tea CTC",
   "alias": [
     "트리푸라",
     "두르가바리차",
@@ -47566,7 +47566,7 @@ window.TEAFaiData = (function () {
   ],
   "hz": "特里普拉紅茶",
   "hs": "特里普拉红茶",
-  "rom": "Tripura Tea",
+  "rom": "Tripura Tea CTC",
   "temp": 100,
   "tempRange": "95~100℃",
   "leaf": "3g",
@@ -47619,7 +47619,7 @@ window.TEAFaiData = (function () {
     "keywords": "트리푸라 홍차 인도 CTC 두르가바리 짜이"
   },
   "en": {
-    "name": "Tripura Black Tea",
+    "name": "Tripura Black Tea CTC",
     "oneLine": "CTC black tea from the low hills on the Bangladesh border — deep and firm, from a century-old tea land.",
     "oxidation": "100%",
     "ratioNote": "3 g to 200 ml",
