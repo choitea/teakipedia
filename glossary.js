@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 175개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 189개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -6367,6 +6367,244 @@ window.TEAFaiGlossary = {
     "zh-TW": "佛手柑"
    },
    "script": "Citrus bergamia"
-  }
+  },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A family of plant compounds with multiple phenol rings; in tea it includes catechins and theaflavins, and underlies astringency, liquor colour and colour change on oxidation.",
+   "ko": "페놀 고리를 여러 개 가진 식물 성분의 총칭으로, 차에서는 카테킨·테아플라빈 등이 여기에 속합니다. 떫음과 수색, 산화에 따른 색 변화의 바탕이 됩니다.",
+   "zh-CN": "含多个酚羟基的植物成分总称，茶中包括儿茶素、茶黄素等，是涩感、汤色及氧化变色的基础。",
+   "zh-TW": "含多個酚羥基的植物成分總稱，茶中包括兒茶素、茶黃素等，是澀感、湯色及氧化變色的基礎。"
+  },
+  "id": "polyphenol",
+  "name": {
+   "en": "Polyphenol",
+   "ko": "폴리페놀",
+   "zh-CN": "多酚",
+   "zh-TW": "多酚"
+  },
+  "script": "Polyphenol"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A branch of polyphenols involved in flower and leaf colour and in bitterness and astringency; tea catechins and flower anthocyanins are typical examples.",
+   "ko": "폴리페놀의 한 갈래로 꽃·잎의 색과 쓴맛·떫음에 관여합니다. 차의 카테킨, 꽃차의 안토시아닌 등이 대표적입니다.",
+   "zh-CN": "多酚的一支，与花叶颜色及苦涩味有关，茶的儿茶素、花茶的花青素是其代表。",
+   "zh-TW": "多酚的一支，與花葉顏色及苦澀味有關，茶的兒茶素、花茶的花青素是其代表。"
+  },
+  "id": "flavonoid",
+  "name": {
+   "en": "Flavonoid",
+   "ko": "플라보노이드",
+   "zh-CN": "黄酮类",
+   "zh-TW": "黃酮類"
+  },
+  "script": "Flavonoid"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A water-soluble pigment giving flowers and fruit their red and purple colours; it turns red in acid and blue in alkali, so liquor colour shifts with the water.",
+   "ko": "꽃과 열매의 붉은색·보라색을 내는 수용성 색소입니다. 산성에서는 붉게, 알칼리성에서는 푸르게 변해 우림물의 색이 물의 성질에 따라 달라집니다.",
+   "zh-CN": "赋予花果红紫色的水溶性色素，酸性呈红、碱性呈蓝，茶汤颜色随水质而变。",
+   "zh-TW": "賦予花果紅紫色的水溶性色素，酸性呈紅、鹼性呈藍，茶湯顏色隨水質而變。"
+  },
+  "id": "anthocyanin",
+  "name": {
+   "en": "Anthocyanin",
+   "ko": "안토시아닌",
+   "zh-CN": "花青素",
+   "zh-TW": "花青素"
+  },
+  "script": "Anthocyanin"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Glycosides that foam in water, linked to the bitterness of medicinal materials such as sanqi and jiaogulan; some are irritant, so quantity matters.",
+   "ko": "물에 풀면 거품이 이는 배당체 성분으로, 삼칠·교고람 같은 약용 재료의 쓴맛과 관련됩니다. 종류에 따라 자극성이 있어 양을 가려야 합니다.",
+   "zh-CN": "溶于水起泡的苷类成分，与三七、绞股蓝等药材的苦味有关，部分有刺激性，需控制用量。",
+   "zh-TW": "溶於水起泡的苷類成分，與三七、絞股藍等藥材的苦味有關，部分有刺激性，需控制用量。"
+  },
+  "id": "saponin",
+  "name": {
+   "en": "Saponin",
+   "ko": "사포닌",
+   "zh-CN": "皂苷",
+   "zh-TW": "皂苷"
+  },
+  "script": "Saponin"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Nitrogen-containing plant compounds as a class; tea caffeine belongs here. Many taste bitter and act strongly, so content must be considered.",
+   "ko": "질소를 품은 식물 성분의 총칭으로, 차의 카페인도 여기에 속합니다. 쓴맛을 내는 경우가 많고 생리 작용이 강해 함량을 가려야 합니다.",
+   "zh-CN": "含氮植物成分的总称，茶的咖啡因即属此类。多带苦味且生理作用较强，需留意含量。",
+   "zh-TW": "含氮植物成分的總稱，茶的咖啡因即屬此類。多帶苦味且生理作用較強，需留意含量。"
+  },
+  "id": "alkaloid",
+  "name": {
+   "en": "Alkaloid",
+   "ko": "알칼로이드",
+   "zh-CN": "生物碱",
+   "zh-TW": "生物鹼"
+  },
+  "script": "Alkaloid"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The volatile aromatic mixture from a plant, central to flower and herb tea aroma; it is fragile to heat and air, so long boiling drives the scent off.",
+   "ko": "식물에서 얻는 휘발성 향기 성분의 혼합물로, 꽃차·허브차 향의 중심입니다. 열과 공기에 약해 오래 끓이면 향이 날아갑니다.",
+   "zh-CN": "植物中挥发性香气成分的混合物，是花茶、草本茶香气的核心，怕热怕空气，久煮香气散失。",
+   "zh-TW": "植物中揮發性香氣成分的混合物，是花茶、草本茶香氣的核心，怕熱怕空氣，久煮香氣散失。"
+  },
+  "id": "essential-oil",
+  "name": {
+   "en": "Essential oil",
+   "ko": "정유",
+   "zh-CN": "精油",
+   "zh-TW": "精油"
+  },
+  "script": "Essential oil"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "A terpene alcohol with floral, citrus notes, one of the key aroma compounds in oolong and in jasmine and rose flower teas.",
+   "ko": "꽃향·감귤향을 내는 테르펜 알코올로, 우롱차와 자스민·장미 같은 꽃차 향의 주요 성분 중 하나입니다.",
+   "zh-CN": "带花香与柑橘香的萜烯醇，是乌龙茶及茉莉、玫瑰等花茶香气的主要成分之一。",
+   "zh-TW": "帶花香與柑橘香的萜烯醇，是烏龍茶及茉莉、玫瑰等花茶香氣的主要成分之一。"
+  },
+  "id": "linalool",
+  "name": {
+   "en": "Linalool",
+   "ko": "리날룰",
+   "zh-CN": "芳樟醇",
+   "zh-TW": "芳樟醇"
+  },
+  "script": "Linalool"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "A rose-like terpene alcohol forming part of the floral aroma of rose flower tea and some black and oolong teas.",
+   "ko": "장미향을 닮은 테르펜 알코올로, 장미꽃차와 일부 홍차·우롱차의 꽃향 바탕이 됩니다.",
+   "zh-CN": "似玫瑰香的萜烯醇，是玫瑰花茶及部分红茶、乌龙茶花香的基础。",
+   "zh-TW": "似玫瑰香的萜烯醇，是玫瑰花茶及部分紅茶、烏龍茶花香的基礎。"
+  },
+  "id": "geraniol",
+  "name": {
+   "en": "Geraniol",
+   "ko": "게라니올",
+   "zh-CN": "香叶醇",
+   "zh-TW": "香葉醇"
+  },
+  "script": "Geraniol"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "A lemon-scented aldehyde, the central aroma compound of lemongrass and lemon-family materials.",
+   "ko": "레몬향을 내는 알데하이드로, 레몬그라스와 레몬 계열 재료 향의 중심 성분입니다.",
+   "zh-CN": "带柠檬香的醛类，是柠檬草及柠檬类材料香气的核心成分。",
+   "zh-TW": "帶檸檬香的醛類，是檸檬草及檸檬類材料香氣的核心成分。"
+  },
+  "id": "citral",
+  "name": {
+   "en": "Citral",
+   "ko": "시트랄",
+   "zh-CN": "柠檬醛",
+   "zh-TW": "檸檬醛"
+  },
+  "script": "Citral"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The main terpene of citrus peel aroma, giving the fresh scent of chenpi, lemon and yuzu materials.",
+   "ko": "감귤 껍질 향의 주성분인 테르펜으로, 진피·레몬·유자 같은 감귤 재료의 상큼한 향을 만듭니다.",
+   "zh-CN": "柑橘皮香气的主要萜烯，构成陈皮、柠檬、柚子等柑橘材料的清新香气。",
+   "zh-TW": "柑橘皮香氣的主要萜烯，構成陳皮、檸檬、柚子等柑橘材料的清新香氣。"
+  },
+  "id": "limonene",
+  "name": {
+   "en": "Limonene",
+   "ko": "리모넨",
+   "zh-CN": "柠檬烯",
+   "zh-TW": "檸檬烯"
+  },
+  "script": "Limonene"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Plant acids such as citric and malic acid as a class, giving fruit teas their sourness and freshness; in excess they can irritate the stomach.",
+   "ko": "구연산·사과산처럼 식물에 든 산의 총칭으로, 과실차의 신맛과 상큼함을 만듭니다. 양이 많으면 위를 자극할 수 있습니다.",
+   "zh-CN": "柠檬酸、苹果酸等植物酸的总称，构成水果茶的酸味与清爽感，过量可能刺激胃部。",
+   "zh-TW": "檸檬酸、蘋果酸等植物酸的總稱，構成水果茶的酸味與清爽感，過量可能刺激胃部。"
+  },
+  "id": "organic-acid",
+  "name": {
+   "en": "Organic acid",
+   "ko": "유기산",
+   "zh-CN": "有机酸",
+   "zh-TW": "有機酸"
+  },
+  "script": "Organic acid"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A soluble fibre abundant in fruit peel and pith, adding soft body to hawthorn and citrus infusions.",
+   "ko": "과일 껍질과 속껍질에 많은 수용성 식이섬유로, 산사와 감귤 재료 우림물에 부드러운 질감을 더합니다.",
+   "zh-CN": "果皮与果瓤中丰富的水溶性膳食纤维，为山楂、柑橘类茶汤增添柔和质感。",
+   "zh-TW": "果皮與果瓤中豐富的水溶性膳食纖維，為山楂、柑橘類茶湯增添柔和質感。"
+  },
+  "id": "pectin",
+  "name": {
+   "en": "Pectin",
+   "ko": "펙틴",
+   "zh-CN": "果胶",
+   "zh-TW": "果膠"
+  },
+  "script": "Pectin"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Polyphenols that bind protein and cause astringency; in tea they are mainly catechins, and long steeping strengthens the astringency.",
+   "ko": "단백질과 결합해 떫음을 내는 폴리페놀의 총칭입니다. 차에서는 카테킨류가 중심이며, 오래 우리면 떫음이 강해집니다.",
+   "zh-CN": "与蛋白质结合产生涩感的多酚总称，茶中以儿茶素类为主，久泡涩感增强。",
+   "zh-TW": "與蛋白質結合產生澀感的多酚總稱，茶中以兒茶素類為主，久泡澀感增強。"
+  },
+  "id": "tannin",
+  "name": {
+   "en": "Tannin",
+   "ko": "탄닌",
+   "zh-CN": "单宁",
+   "zh-TW": "單寧"
+  },
+  "script": "Tannin"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A phenolic acid abundant in coffee and honeysuckle, contributing bitterness and astringency; it is heat-sensitive and decreases with long boiling.",
+   "ko": "커피와 금은화 등에 많은 페놀산으로, 쓴맛과 떫음에 관여합니다. 열에 약해 오래 끓이면 줄어듭니다.",
+   "zh-CN": "咖啡、金银花等富含的酚酸，与苦涩味有关，怕热，久煮会减少。",
+   "zh-TW": "咖啡、金銀花等富含的酚酸，與苦澀味有關，怕熱，久煮會減少。"
+  },
+  "id": "chlorogenic-acid",
+  "name": {
+   "en": "Chlorogenic acid",
+   "ko": "클로로겐산",
+   "zh-CN": "绿原酸",
+   "zh-TW": "綠原酸"
+  },
+  "script": "Chlorogenic acid"
+ }
  ]
 };
