@@ -8847,17 +8847,28 @@
         results.innerHTML = "";
       } else {
         var found = [];
+        /* 한 글자(예: 철)만 쳐도 바로 나오게, 이름이 그 글자로 시작하는 차를
+           맨 앞에 두고 이름에 든 차, 별칭에만 든 차 순으로 보여 줍니다. */
+        function rankOf(label, extra) {
+          var name = String(label || "").toLowerCase().replace(/\s+/g, "");
+          if (name.indexOf(q) === 0) return 0;
+          if (name.indexOf(q) !== -1) return 1;
+          return match(extra) ? 2 : -1;
+        }
         orderedGroups().forEach(function (g) {
           sortedTeas(g.id).forEach(function (tea) {
-            if (match(tea.name) || match(D.searchText ? D.searchText(tea.id) : "")) {
-              found.push({ value: "tea:" + tea.id, label: tea.name, group: g.name });
+            var rank = rankOf(tea.name, D.searchText ? D.searchText(tea.id) : "");
+            if (rank !== -1) {
+              found.push({ value: "tea:" + tea.id, label: tea.name, group: g.name, rank: rank });
             }
           });
         });
         ((FEATURE.bags && FEATURE.bags.bags) || []).forEach(function (bag) {
           var label = bagBrandName(bag) + " · " + l10n(bag.name);
-          if (match(label)) found.push({ value: "bag:" + bag.id, label: label, group: t("comm.subjectBag") });
+          var rank = rankOf(label, "");
+          if (rank !== -1) found.push({ value: "bag:" + bag.id, label: label, group: t("comm.subjectBag"), rank: rank });
         });
+        found.sort(function (a, b) { return a.rank - b.rank; });
         results.innerHTML = found.slice(0, 12).map(function (item) {
           return '<button type="button" class="subject-result" data-subject-value="' + esc(item.value) + '" data-subject-label="' + esc(item.label) + '">' + esc(item.label) + "<small>" + esc(item.group) + "</small></button>";
         }).join("");
@@ -9087,6 +9098,12 @@
     if (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
+        /* 검색창에서 엔터·검색 키를 눌러 제출돼도 글 올리기로 보지 않습니다.
+           닉네임·내용 안내를 띄우지 않고 검색 결과만 다시 보여 줍니다. */
+        if (document.activeElement && document.activeElement.id === "postSubjectSearch") {
+          renderPostSubjectOptions();
+          return;
+        }
         var nick = effectiveNickname() || ($("#postNick").value || "").trim();
         var body = ($("#postBody").value || "").trim();
         if (!nick || !body) {
