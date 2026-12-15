@@ -505,6 +505,28 @@ window.TEAFaiCulture = [
      "h": "Korealainen tee alueittain",
      "p": "Boseong, Hadong ja Jeju ovat Korean tunnetuimpia teealueita. Boseongin osuus kotimaisesta vihreästä teestä on suuri, Hadong tunnetaan Seomjin-joen varren villiteepelloista ja käsin paahdetusta teestä ja Jeju vulkaanisesta tuhkamaasta ja merellisestä ilmastosta. Vihreässäkin teessä alkuperä ja valmistus muuttavat tuoksua, joten alueen mainitseminen teetä tarjottaessa rikastuttaa keskustelua."
     }
+   ],
+   "km": [
+    {
+     "h": "ឆារីយេ ពិធីថ្វាយតែ",
+     "p": "ពិធីគោរពដូនតារបស់កូរ៉េហៅថា ឆារីយេ (차례) ត្រូវបានពន្យល់យ៉ាងទូលំទូលាយថា មានប្រភពមកពីទំនៀមថ្វាយតែដល់ដូនតា។ នៅក្នុងវត្ត ព្រះបរមរាជវាំង និងផ្ទះរបស់បញ្ញវន្តសម័យហ្គោរីយ៉ូ និងចូសុន តែត្រូវបានរៀបចំយ៉ាងយកចិត្តទុកដាក់នៅពេលទទួលភ្ញៀវ និងគោរពដូនតា។ តែមិនដែលគ្រាន់តែជាភេសជ្ជៈនោះទេ វាជាមធ្យោបាយបញ្ជូនទឹកចិត្តរបស់មនុស្សម្នាក់។"
+    },
+    {
+     "h": "លំហូរជាមូលដ្ឋាននៃតារីយេ",
+     "p": "ដំបូង ដាំទឹកឱ្យពុះ ហើយកម្ដៅកំសៀវតែ និងពែងដោយទឹកក្ដៅ។ ដាក់ស្លឹកតែចូលក្នុងកំសៀវដែលបានកម្ដៅ ចាក់ទឹកដែលមានសីតុណ្ហភាពសមស្រប ហើយទុកឱ្យតែជ្រាប។ ពេលចាក់ សូមចាក់បន្តិចៗឆ្លាស់គ្នាទៅគ្រប់ពែង ដើម្បីឱ្យគ្រប់ពែងមានកម្រិតខ្លាំងស្មើគ្នា។"
+    },
+    {
+     "h": "ស្មារតីនៃការទទួលភ្ញៀវ",
+     "p": "បេះដូងនៃតារីយេគឺឥរិយាបថ មិនមែនបច្ចេកទេសទេ។ ម្ចាស់ផ្ទះរៀបចំអ្វីៗទាំងអស់មុនពេលភ្ញៀវអង្គុយចុះ ហើយជូនពែងដោយដៃទាំងពីរ។ ខណៈភ្ញៀវកំពុងផឹក ម្ចាស់ផ្ទះនិយាយតិច និងនៅស្ងៀមយ៉ាងយកចិត្តទុកដាក់ ដើម្បីឱ្យភ្ញៀវអាចផ្ដោតលើក្លិន និងរសជាតិ។"
+    },
+    {
+     "h": "តារីយេប្រចាំថ្ងៃសព្វថ្ងៃនេះ",
+     "p": "សព្វថ្ងៃនេះ តារីយេប្រចាំថ្ងៃបែបសាមញ្ញត្រូវបានអនុវត្តយ៉ាងទូលំទូលាយ។ ដោយមានកំសៀវតែមួយ និងពែងពីរបីនៅផ្ទះ ឬនៅហាងតែ មនុស្សចែករំលែកតែជាវេលាសម្រាប់ភាពស្ងប់ និងការសន្ទនា។ ប្រសិនបើអ្នកទើបចាប់ផ្ដើម គ្រាន់តែយកចិត្តទុកដាក់លើសីតុណ្ហភាពទឹក និងរយៈពេលត្រាំ ក៏គ្រប់គ្រាន់ដើម្បីជូនតែមួយពែងដ៏ល្អហើយ។"
+    },
+    {
+     "h": "តែកូរ៉េតាមតំបន់",
+     "p": "បូសុង ហាដុង និងជេជូ គឺជាតំបន់តែដែលល្បីល្បាញបំផុតរបស់កូរ៉េ។ បូសុងមានចំណែកធំនៃតែបៃតងក្នុងស្រុក ហាដុងល្បីដោយចម្ការតែព្រៃតាមដងទន្លេស៊មជីន និងតែដុតដោយដៃ ហើយជេជូល្បីដោយដីផេះភ្នំភ្លើង និងអាកាសធាតុសមុទ្រ។ សូម្បីតែក្នុងតែបៃតងដូចគ្នា ប្រភពដើម និងការកែច្នៃក៏ផ្លាស់ប្ដូរក្លិនដែរ ដូច្នេះការប្រាប់ឈ្មោះតំបន់ពេលជូនតែ ធ្វើឱ្យការសន្ទនាកាន់តែសម្បូរបែប។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -541,7 +563,8 @@ window.TEAFaiCulture = [
    "nl": "In Korea zijn thee en etiquette al lang één: het woord voor een voorouderritueel, charye, betekent letterlijk 'theeritueel'. Dit artikel volgt het verloop van de alledaagse darye, van het koken van het water tot het met beide handen aanbieden van het kopje.",
    "pl": "W Korei herbata i etykieta od dawna stanowią jedność: nazwa obrzędu ku czci przodków, charye, dosłownie znaczy „obrzęd herbaciany”. Artykuł przedstawia przebieg codziennego darye, od zagotowania wody po podanie czarki obiema rękami.",
    "sv": "I Korea har te och etikett länge varit ett: ordet för en förfadersrit, charye, betyder bokstavligen »terit«. Den här artikeln går igenom vardagens darye, från att koka vattnet till att räcka fram koppen med båda händerna.",
-   "fi": "Koreassa tee ja etiketti ovat pitkään olleet yhtä: esi-isille omistettua riittiä tarkoittava sana charye merkitsee kirjaimellisesti ”teeriittiä”. Tämä artikkeli käy läpi arkipäivän daryen kulun veden keittämisestä kupin tarjoamiseen kahdella kädellä."
+   "fi": "Koreassa tee ja etiketti ovat pitkään olleet yhtä: esi-isille omistettua riittiä tarkoittava sana charye merkitsee kirjaimellisesti ”teeriittiä”. Tämä artikkeli käy läpi arkipäivän daryen kulun veden keittämisestä kupin tarjoamiseen kahdella kädellä.",
+   "km": "នៅប្រទេសកូរ៉េ តែ និងសុជីវធម៌បានរួមគ្នាជាយូរមកហើយ៖ ពាក្យសម្រាប់ពិធីគោរពដូនតា គឺ ឆារីយេ មានន័យត្រង់ថា «ពិធីតែ»។ អត្ថបទនេះបង្ហាញពីលំហូរនៃតារីយេប្រចាំថ្ងៃ ចាប់ពីការដាំទឹក រហូតដល់ការជូនពែងដោយដៃទាំងពីរ។"
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -569,7 +592,8 @@ window.TEAFaiCulture = [
    "nl": "Koreaanse darye — De etiquette van het aanbieden van thee",
    "pl": "Koreańskie darye — etykieta podawania herbaty",
    "sv": "Koreansk darye — etiketten kring att bjuda på te",
-   "fi": "Korealainen darye — teen tarjoamisen etiketti"
+   "fi": "Korealainen darye — teen tarjoamisen etiketti",
+   "km": "តារីយេកូរ៉េ — សុជីវធម៌នៃការថ្វាយតែ"
   }
  },
  {
@@ -973,6 +997,24 @@ window.TEAFaiCulture = [
      "h": "Gongfu-tee numeroina",
      "p": "Gongfu-haudutuksessa käytetään tyypillisesti pientä, noin 100 ml:n kannua tai gaiwania, runsaasti lehteä ja lyhyitä 10–30 sekunnin haudutuksia, jotka jaetaan monena kierroksena. Lehdet täyttävät usein kolmanneksen tai puolet astiasta, ja hyvä oolong säilyttää tuoksunsa viiden tai kuuden haudutuksen läpi tai pidempään. Ensimmäinen haudutus kaadetaan usein pois huuhteluna lehtien herättämiseksi, vaikka herkät teet saatetaan juoda jo ensimmäisestä kaadosta."
     }
+   ],
+   "km": [
+    {
+     "h": "ស្រុកកំណើតនៃតែហ្គុងហ្វូ",
+     "p": "តែហ្គុងហ្វូ (工夫茶) បានវិវត្តនៅឆាវចូវ ខេត្តក្វាងទុង និងតំបន់មីនណានភាគខាងត្បូងខេត្តហ្វូជៀន។ កំណត់ត្រាពីសម័យរាជវង្សឈីងបានពិពណ៌នារួចហើយអំពីតែហ្គុងហ្វូឆាវចូវ ហើយរចនាបថនេះបានជះឥទ្ធិពលយ៉ាងខ្លាំងលើការអនុវត្តតែទូទាំងប្រទេសចិន និងតៃវ៉ាន់។"
+    },
+    {
+     "h": "«ហ្គុងហ្វូ» មានន័យថាពេលវេលា និងការយកចិត្តទុកដាក់",
+     "p": "នៅទីនេះ ហ្គុងហ្វូមិនមានន័យថាក្បាច់គុនទេ។ វាមានន័យថាការលះបង់ពេលវេលា និងជំនាញចំពោះអ្វីមួយ។ ឈ្មោះនេះឆ្លុះបញ្ចាំងពីការយកចិត្តទុកដាក់ដែលចាក់ចូលគ្រប់ជំហាន៖ ការជ្រើសស្លឹកល្អ ការកម្ដៅទឹក និងការឆុងដោយការចាក់ខ្លីៗដដែលៗ។"
+    },
+    {
+     "h": "ឧបករណ៍តូច តែខ្លាំង ច្រើនជុំ",
+     "p": "ការឆុងហ្គុងហ្វូប្រើកំសៀវតែ ឬហ្គាយវ៉ាន់ទំហំបាតដៃ ដែលដាក់ស្លឹកយ៉ាងច្រើន ត្រាំរយៈពេលខ្លី ហើយធ្វើម្ដងទៀតប្រាំលើក ឬច្រើនជាងនេះ។ ការចាក់នីមួយៗផ្លាស់ប្ដូរក្លិន និងរសជាតិបន្តិចៗ ហើយការភ្លក់ការផ្លាស់ប្ដូរនោះម្ដងមួយជុំ គឺជាសេចក្ដីរីករាយនៃរចនាបថនេះ។"
+    },
+    {
+     "h": "តែហ្គុងហ្វូតាមតួលេខ",
+     "p": "ការឆុងហ្គុងហ្វូជាធម្មតាប្រើកំសៀវតូច ឬហ្គាយវ៉ាន់ប្រហែល 100 ml ស្លឹកច្រើន និងការចាក់ខ្លីៗ 10-30 វិនាទី ដែលចែករំលែកច្រើនជុំ។ ស្លឹកច្រើនតែបំពេញមួយភាគបីដល់ពាក់កណ្ដាលនៃឧបករណ៍ ហើយតែអ៊ូឡុងល្អរក្សាក្លិនបានប្រាំ ឬប្រាំមួយលើក ឬច្រើនជាងនេះ។ ការចាក់លើកដំបូងច្រើនតែត្រូវចោលជាការលាងដើម្បីដាស់ស្លឹក ទោះបីតែឆ្ងាញ់ៗអាចផឹកតាំងពីការចាក់លើកដំបូងក៏ដោយ។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -1009,7 +1051,8 @@ window.TEAFaiCulture = [
    "nl": "Ontstaan in Chaozhou en het zuiden van Fujian, zet gongfu-thee sterke thee in een piepklein potje of een gaiwan en deelt die over veel korte infusies. Ontdek wat de eerlijkheidskan en het aromakopje doen, en waarom 'gongfu' tijd en zorg betekent.",
    "pl": "Zrodzona w Chaozhou i południowym Fujian herbata gongfu parzy mocny napar w maleńkim dzbanku lub gaiwanie i dzieli go na wiele krótkich parzeń. Poznaj rolę dzbanka sprawiedliwości i czarki aromatycznej oraz dowiedz się, dlaczego „gongfu” oznacza czas i troskę.",
    "sv": "Gongfu-teet, som föddes i Chaozhou och södra Fujian, bryggs starkt i en liten kanna eller gaiwan och delas över många korta bryggningar. Lär dig vad rättvisekannan och doftkoppen gör, och varför »gongfu« betyder tid och omsorg.",
-   "fi": "Chaozhoussa ja eteläisessä Fujianissa syntynyt gongfu-tee haudutetaan vahvana pikkuruisessa kannussa tai gaiwanissa ja jaetaan monena lyhyenä haudutuksena. Opi, mitä reiluuskannu ja tuoksukuppi tekevät ja miksi ”gongfu” tarkoittaa aikaa ja huolenpitoa."
+   "fi": "Chaozhoussa ja eteläisessä Fujianissa syntynyt gongfu-tee haudutetaan vahvana pikkuruisessa kannussa tai gaiwanissa ja jaetaan monena lyhyenä haudutuksena. Opi, mitä reiluuskannu ja tuoksukuppi tekevät ja miksi ”gongfu” tarkoittaa aikaa ja huolenpitoa.",
+   "km": "កើតនៅឆាវចូវ និងភាគខាងត្បូងហ្វូជៀន តែហ្គុងហ្វូឆុងតែខ្លាំងក្នុងកំសៀវតូច ឬហ្គាយវ៉ាន់ ហើយចែករំលែកតាមការចាក់ខ្លីៗច្រើនលើក។ ស្វែងយល់ពីតួនាទីរបស់កែវចែកស្មើ និងពែងក្លិន ព្រមទាំងហេតុអ្វី «ហ្គុងហ្វូ» មានន័យថាពេលវេលា និងការយកចិត្តទុកដាក់។"
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -1037,7 +1080,8 @@ window.TEAFaiCulture = [
    "nl": "Chinese gongfu-thee — Kleine potjes, veel infusies",
    "pl": "Chińska herbata gongfu — małe dzbanki, wiele parzeń",
    "sv": "Kinesiskt gongfu-te — små kannor, många bryggningar",
-   "fi": "Kiinalainen gongfu-tee — pieniä kannuja, monta haudutusta"
+   "fi": "Kiinalainen gongfu-tee — pieniä kannuja, monta haudutusta",
+   "km": "តែហ្គុងហ្វូចិន — កំសៀវតូច ចាក់ច្រើនលើក"
   }
  },
  {
@@ -1545,6 +1589,28 @@ window.TEAFaiCulture = [
      "h": "Kuinka paljon matchaa kulhossa",
      "p": "Sadōn matchakulhoon vispataan yleensä 1,5–2 g jauhetta 60–80 ml:aan 70–80 °C:n vettä. Paksu koicha käyttää vähemmän vettä ja muuttuu melkein puuromaiseksi, kun taas ohut usucha vispataan kevyeksi vaahdoksi. Chasen on halkaistua bambua; huuhtele se ja kuivata telineessä käytön jälkeen, jotta se säilyttää muotonsa."
     }
+   ],
+   "km": [
+    {
+     "h": "ការវាយម៉ាចាក្នុងចាន",
+     "p": "នៅក្នុងសាដូ ម្សៅម៉ាចាត្រូវបានដាក់ក្នុងចានតែ (ឆាវ៉ាន់) បន្ថែមទឹកក្ដៅ ហើយវាយដោយឧបករណ៍វាយឫស្សី (ឆាសេន) រហូតដល់មានពពុះ។ ម្ចាស់ផ្ទះរៀបចំតែនៅចំពោះមុខភ្ញៀវម្នាក់ៗ ហើយបង្អែមតាមរដូវត្រូវបានជូនមុន ដើម្បីធ្វើឱ្យមានតុល្យភាពនឹងភាពល្វីងរបស់ម៉ាចា។"
+    },
+    {
+     "h": "សេន ណូ រីគ្យូ និងវ៉ាប៊ី",
+     "p": "សេន ណូ រីគ្យូ គ្រូតែសតវត្សទី 16 ត្រូវបានគេទទួលស្គាល់ថាបានធ្វើឱ្យរចនាបថតែវ៉ាប៊ីល្អឥតខ្ចោះ — ការស្វែងរកភាពស្រស់ស្អាតក្នុងភាពសាមញ្ញ និងភាពមិនល្អឥតខ្ចោះ។ ជំនួសឱ្យឧបករណ៍ប្រណីត លោកឱ្យតម្លៃចានបែបស្រែ និងបន្ទប់តែតូច ហើយសាដូបានក្លាយជាផ្លូវនៃការហ្វឹកហាត់ចិត្ត។"
+    },
+    {
+     "h": "អ៊ីឈី-ហ្គោ អ៊ីឈី-អេ",
+     "p": "ឃ្លាដ៏មានតម្លៃ អ៊ីឈី-ហ្គោ អ៊ីឈី-អេ (一期一會) មានន័យថា ជំនួបនេះនឹងកើតឡើងតែម្ដងគត់ក្នុងមួយជីវិត។ ម្ចាស់ផ្ទះចាក់ការយកចិត្តទុកដាក់ពេញលេញទៅលើឱកាសដែលនឹងមិនកើតឡើងម្ដងទៀត ហើយភ្ញៀវទទួលការយកចិត្តទុកដាក់នោះដោយការដឹងគុណ ដោយរីករាយនឹងចានតែតែមួយនោះ។"
+    },
+    {
+     "h": "សុជីវធម៌ជាមូលដ្ឋានសម្រាប់ភ្ញៀវ",
+     "p": "នៅពេលទទួលចាន ភ្ញៀវឱនក្បាលបន្តិច រួចបង្វិលចានបន្តិចលើបាតដៃ ដើម្បីកុំឱ្យផឹកពីផ្នែកខាងមុខដែលមានលម្អ។ បន្ទាប់ពីផឹករួច ភ្ញៀវជូតគែមចាន កោតសរសើរចាន ហើយអរគុណម្ចាស់ផ្ទះ។ ការដឹងពីលំហូរសាមញ្ញនេះ គ្រប់គ្រាន់ណាស់សម្រាប់បទពិសោធន៍លើកដំបូង។"
+    },
+    {
+     "h": "ម៉ាចាប៉ុន្មានក្នុងមួយចាន",
+     "p": "ម៉ាចាមួយចានក្នុងសាដូជាធម្មតាវាយម្សៅ 1.5-2 g ក្នុងទឹក 60-80 ml នៅសីតុណ្ហភាព 70-80°C។ កូអ៊ីចាខាប់ប្រើទឹកតិចជាង ហើយស្ទើរតែដូចបបរ ចំណែកអ៊ូស៊ូឆាស្ដើងត្រូវបានវាយឱ្យមានពពុះស្រាល។ ឆាសេនធ្វើពីឫស្សីបំបែក សូមលាងវា ហើយដាក់ស្ងួតលើជើងទម្របន្ទាប់ពីប្រើ ដើម្បីឱ្យវារក្សាទម្រង់។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -1580,7 +1646,8 @@ window.TEAFaiCulture = [
    "nl": "In de Japanse sadō wordt matcha in een theekom geklopt en aan elke gast geserveerd. Dit artikel introduceert Sen no Rikyū's wabi-esthetiek, de geest van ichi-go ichi-e en basisgastmanieren voor beginners.",
    "pl": "W japońskim sadō matchę ubija się w czarze herbacianej i podaje każdemu gościowi. Artykuł przedstawia estetykę wabi Sen no Rikyū, ducha ichi-go ichi-e oraz podstawowe maniery gościa dla początkujących.",
    "sv": "I japansk sadō vispas matcha i en teskål och serveras till varje gäst. Den här artikeln presenterar Sen no Rikyūs wabi-estetik, andan i ichi-go ichi-e och grundläggande gästmanér för nybörjare.",
-   "fi": "Japanilaisessa sadōssa matcha vispataan teekulhossa ja tarjoillaan jokaiselle vieraalle. Tämä artikkeli esittelee Sen no Rikyūn wabi-estetiikan, ichi-go ichi-en hengen ja aloittelijoiden peruskäytöstavat vieraana."
+   "fi": "Japanilaisessa sadōssa matcha vispataan teekulhossa ja tarjoillaan jokaiselle vieraalle. Tämä artikkeli esittelee Sen no Rikyūn wabi-estetiikan, ichi-go ichi-en hengen ja aloittelijoiden peruskäytöstavat vieraana.",
+   "km": "នៅក្នុងសាដូជប៉ុន តែម៉ាចាត្រូវបានវាយក្នុងចានតែ ហើយជូនភ្ញៀវម្នាក់ៗ។ អត្ថបទនេះណែនាំពីសោភ័ណភាពវ៉ាប៊ីរបស់ សេន ណូ រីគ្យូ ស្មារតីអ៊ីឈី-ហ្គោ អ៊ីឈី-អេ និងសុជីវធម៌ជាមូលដ្ឋានសម្រាប់ភ្ញៀវថ្មី។"
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1608,7 +1675,8 @@ window.TEAFaiCulture = [
    "nl": "Japanse sadō — Eén kom, één ontmoeting",
    "pl": "Japońskie sadō — jedna czarka, jedno spotkanie",
    "sv": "Japansk sadō — en kopp, ett möte",
-   "fi": "Japanilainen sadō — yksi kuppi, yksi kohtaaminen"
+   "fi": "Japanilainen sadō — yksi kuppi, yksi kohtaaminen",
+   "km": "សាដូជប៉ុន — មួយពែង មួយជំនួប"
   }
  },
  {
@@ -2116,6 +2184,28 @@ window.TEAFaiCulture = [
      "h": "Mikä lasketaan korkean vuoriston teeksi",
      "p": "Taiwanilainen korkean vuoriston oolong tarkoittaa yleensä noin 1 000 metrin yläpuolella kasvatettua teetä sellaisilta alueilta kuin Alishan, Lishan ja Dayuling. Korkeammat, viileämmät puutarhat, joissa päivän ja yön vaihtelut ovat suuria, hidastavat kasvua ja suosivat yleensä suolaista syvyyttä ja kukkaista tuoksua. Pelkkä korkeus ei kuitenkaan ratkaise laatua; lajike, valmistus ja paahtaminen merkitsevät yhtä paljon."
     }
+   ],
+   "km": [
+    {
+     "h": "ឡាវរ៉េនឆា តែចែករំលែកយ៉ាងយឺតៗ",
+     "p": "ឡាវរ៉េនឆា (老人茶 «តែមនុស្សចាស់») គឺជាទំនៀមប្រចាំថ្ងៃរបស់មនុស្សចាស់ដែលជួបជុំគ្នាក្រោមដើមឈើ ឬក្រោមដំបូល ដើម្បីឆុងតែអ៊ូឡុងឱ្យខ្លាំងក្នុងកំសៀវតូច ហើយចែករំលែកយ៉ាងយឺតៗ។ ពាក្យ «មនុស្សចាស់» ផ្ទុកនូវឥរិយាបថមួយ៖ តែមិនដែលត្រូវប្រញាប់ឡើយ។"
+    },
+    {
+     "h": "ចូលទៅហាងសិល្បៈតែ",
+     "p": "នៅពេលសេដ្ឋកិច្ចតៃវ៉ាន់រីកចម្រើនក្នុងទសវត្សរ៍ 1970 និង 1980 ហាងតែដែលឧទ្ទិសដល់តែ — ឆាយីហ្គួន — បានកើនឡើង ហើយវិធីឡាវរ៉េនឆាត្រូវបានកែលម្អទៅជា «សិល្បៈតែ» ផ្លូវការ។ សព្វថ្ងៃ ហាងតែទាំងនេះគឺជាកន្លែងដែលភ្ញៀវច្រើនតែបានភ្លក់តែអ៊ូឡុងតៃវ៉ាន់។"
+    },
+    {
+     "h": "ក្លិនមុន ដោយពែងក្លិន",
+     "p": "សិល្បៈតែតៃវ៉ាន់ល្បីដោយការរីករាយនឹងក្លិនមុនរសជាតិ។ តែដែលឆុងរួចត្រូវបានចាក់ចូលពែងក្លិនខ្ពស់ (វិនស្យាងបី) មុន រួចផ្ទេរទៅពែងផឹក បន្ទាប់មកភ្ញៀវលើកពែងក្លិនដែលទទេឡើង ហើយស្រូបក្លិនក្រអូបដែលនៅសល់ — ជាឧបករណ៍សម្រាប់រីករាយនឹងក្លិនដ៏សម្បូររបស់តែអ៊ូឡុងយ៉ាងពេញលេញ។"
+    },
+    {
+     "h": "កំសៀវដីហ្សីសាតូច ការក្រេបខាប់",
+     "p": "ទាំងឡាវរ៉េនឆា និងសិល្បៈតែ សុទ្ធតែប្រើកំសៀវដីហ្សីសាតូចដែលដាក់ស្លឹកយ៉ាងច្រើន ឆុងដោយការចាក់ខ្លីៗដដែលៗ។ ពែងតូចៗ ប៉ុន្តែការក្រេបនីមួយៗខាប់ ហើយការចែករំលែកពីរបៀបដែលរសជាតិផ្លាស់ប្ដូរតាមការចាក់នីមួយៗ គឺជាសេចក្ដីរីករាយនៃតែអ៊ូឡុងតៃវ៉ាន់។"
+    },
+    {
+     "h": "អ្វីដែលរាប់ជាតែភ្នំខ្ពស់",
+     "p": "តែអ៊ូឡុងភ្នំខ្ពស់តៃវ៉ាន់ជាធម្មតាមានន័យថា តែដែលដាំនៅកម្ពស់លើសប្រហែល 1,000 m ពីតំបន់ដូចជា អាលីសាន លីសាន និងដាយូលីង។ ចម្ការខ្ពស់ និងត្រជាក់ជាង ដែលមានភាពខុសគ្នាសីតុណ្ហភាពថ្ងៃ-យប់ធំ ធ្វើឱ្យការលូតលាស់យឺត ហើយច្រើនតែជួយឱ្យមានជម្រៅរសជាតិឈ្ងុយ និងក្លិនផ្កា។ ទោះយ៉ាងណា កម្ពស់តែមួយមុខមិនកំណត់គុណភាពទេ ពូជ ការកែច្នៃ និងការដុត ក៏សំខាន់ដូចគ្នា។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -2152,7 +2242,8 @@ window.TEAFaiCulture = [
    "nl": "In Taiwan kwamen ouderen ooit samen om sterke oolong uit piepkleine kleipotjes te delen — een gebruik genaamd laoren cha dat uitgroeide tot de theekunsthuizen van vandaag. Ontdek het aroma-eerst-ritueel met het geurkopje.",
    "pl": "Na Tajwanie starsi ludzie gromadzili się kiedyś, aby dzielić się mocnym oolongiem z maleńkich glinianych dzbanków — zwyczaj zwany laoren cha, który przerodził się w dzisiejsze domy sztuki herbaty. Poznaj rytuał stawiający aromat na pierwszym miejscu, z użyciem czarki zapachowej.",
    "sv": "I Taiwan samlades förr de äldre för att dela starkt oolongte ur små lerkannor — en sed kallad laoren cha som växte till dagens tekonsthus. Upptäck den doftförsta ritualen med doftkoppen.",
-   "fi": "Taiwanissa vanhukset kokoontuivat aikoinaan jakamaan vahvaa oolongia pikkuruisista savikannuista — tapa nimeltä laoren cha, joka kasvoi tämän päivän teetaidehuoneiksi. Tutustu tuoksukupilla tehtävään, tuoksu edellä kulkevaan rituaaliin."
+   "fi": "Taiwanissa vanhukset kokoontuivat aikoinaan jakamaan vahvaa oolongia pikkuruisista savikannuista — tapa nimeltä laoren cha, joka kasvoi tämän päivän teetaidehuoneiksi. Tutustu tuoksukupilla tehtävään, tuoksu edellä kulkevaan rituaaliin.",
+   "km": "នៅតៃវ៉ាន់ មនុស្សចាស់ធ្លាប់ជួបជុំគ្នាចែករំលែកតែអ៊ូឡុងខ្លាំងពីកំសៀវដីឥដ្ឋតូចៗ — ទំនៀមហៅថា ឡាវរ៉េនឆា ដែលបានរីកចម្រើនទៅជាហាងសិល្បៈតែសព្វថ្ងៃ។ ស្វែងយល់ពីពិធីផ្ដោតលើក្លិនមុន ដោយប្រើពែងក្លិន។"
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -2180,7 +2271,8 @@ window.TEAFaiCulture = [
    "nl": "Taiwanese theekunst — Van laoren cha tot het theehuis",
    "pl": "Tajwańska sztuka herbaty — od laoren cha do herbaciarni",
    "sv": "Taiwanesisk tekonst — från laoren cha till tehuset",
-   "fi": "Taiwanilainen teetaide — laoren chasta teehuoneeseen"
+   "fi": "Taiwanilainen teetaide — laoren chasta teehuoneeseen",
+   "km": "សិល្បៈតែតៃវ៉ាន់ — ពីឡាវរ៉េនឆា ដល់ហាងតែ"
   }
  },
  {
@@ -2688,6 +2780,28 @@ window.TEAFaiCulture = [
      "h": "Brittiläinen tee numeroina",
      "p": "Laajalti siteeratun luvun mukaan britit juovat noin 100 miljoonaa kuppia teetä päivässä. Iltapäiväteen sanotaan alkaneen 1840-luvulla Bedfordin herttuattaresta, joka halusi jotain pärjätäkseen illalliseen asti. Musta tee haudutetaan tyypillisesti vahvana kiehuvalla vedellä 3–5 minuuttia, ja maito pehmentää sen supistavuutta."
     }
+   ],
+   "km": [
+    {
+     "h": "តែរសៀលបានចាប់ផ្ដើមយ៉ាងដូចម្ដេច",
+     "p": "នៅប្រទេសអង់គ្លេសពាក់កណ្ដាលសតវត្សទី 19 ទំនៀមផឹកតែជាមួយអាហារស្រាលរវាងអាហារថ្ងៃត្រង់ និងអាហារពេលល្ងាចយឺត បានរីករាលដាលក្នុងសង្គមអភិជន ហើយនេះត្រូវបានគេនិយាយថាជាប្រភពនៃតែរសៀល។ តែខ្មៅត្រូវបានឆុងឱ្យខ្លាំងក្នុងកំសៀវតែ ចាក់ចូលពែង ហើយបញ្ចប់ដោយទឹកដោះគោ និងស្ករតាមចំណូលចិត្ត។ តែទឹកដោះគោដ៏ខ្លាំងនេះបានក្លាយជាវិធីផឹកតែជាសញ្ញាសម្គាល់របស់អង់គ្លេស។"
+    },
+    {
+     "h": "បីជាន់ តាមលំដាប់",
+     "p": "នៅសណ្ឋាគារ និងហាងតែ តែរសៀលជាធម្មតាមកលើជើងទ្របីជាន់។ លំដាប់ធម្មតាគឺចាប់ផ្ដើមដោយនំសាំងវិចរសជាតិប្រៃដូចជាត្រសក់នៅជាន់ក្រោម បន្តទៅស្កូនជាមួយក្រែមខាប់ និងយ៉ែមនៅជាន់កណ្ដាល ហើយបញ្ចប់ដោយនំខេក និងនំតូចៗនៅជាន់លើ។ ថាតើក្រែម ឬយ៉ែមគួរលាបលើស្កូនមុន គឺជាការប្រកួតប្រជែងតាមតំបន់ដ៏រួសរាយមួយដោយខ្លួនឯង។"
+    },
+    {
+     "h": "ទឹកដោះគោមុន ឬតែមុន?",
+     "p": "អង់គ្លេសមានការពិភាក្សាដ៏យូរ និងរួសរាយអំពីថាតើទឹកដោះគួរចាក់ចូលពែងមុនតែ ឬក្រោយតែ។ ការដាក់ទឹកដោះគោមុនត្រូវបានគេនិយាយថាបានការពារពែងប៉សឺឡែនឆ្ងាញ់ពីការឆក់នៃតែ​ក្ដៅ។ គ្មានវិធីណាខុសទេ គ្រួសារនីមួយៗគ្រាន់តែមានទម្លាប់របស់ខ្លួន។"
+    },
+    {
+     "h": "ការសម្រាកផឹកតែប្រចាំថ្ងៃ",
+     "p": "ដាច់ដោយឡែកពីតែរសៀលផ្លូវការ ការសម្រាកផឹកតែខ្លីត្រូវបានត្បាញចូលក្នុងជីវិតប្រចាំថ្ងៃរបស់អង់គ្លេស។ ការផ្អាកការងារសម្រាប់តែថង់មួយកែវជាមួយទឹកដោះគោ គឺជាសញ្ញាតូចមួយថាដល់ពេលសម្រាកហើយ។ ការជូនតែមួយពែងដល់ភ្ញៀវមុន ក៏ជាកាយវិការមូលដ្ឋាននៃការទទួលភ្ញៀវរបស់អង់គ្លេសដែរ។"
+    },
+    {
+     "h": "តែអង់គ្លេសតាមតួលេខ",
+     "p": "តួលេខដែលត្រូវបានដកស្រង់យ៉ាងទូលំទូលាយដាក់ការផឹកតែអង់គ្លេសប្រហែល 100 លានពែងក្នុងមួយថ្ងៃ។ តែរសៀលត្រូវបានគេនិយាយថាបានចាប់ផ្ដើមក្នុងទសវត្សរ៍ 1840 ជាមួយដូឆេសនៃបេដហ្វដ ដែលចង់បានអ្វីមួយទប់រហូតដល់អាហារពេលល្ងាច។ តែខ្មៅជាធម្មតាត្រូវបានឆុងឱ្យខ្លាំងដោយទឹកពុះរយៈពេល 3-5 នាទី ហើយទឹកដោះគោធ្វើឱ្យភាពចត់របស់វាស្រាល។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -2724,7 +2838,8 @@ window.TEAFaiCulture = [
    "nl": "Sterke zwarte thee gezet in een pot, geserveerd met melk en suiker, en het ritueel van drie etages met sandwiches, scones en gebak — plus de alledaagse theepauze.",
    "pl": "Mocna czarna herbata zaparzona w dzbanku, podawana z mlekiem i cukrem, oraz trzypoziomowy rytuał kanapek, scones i ciast — a także codzienna przerwa na herbatę.",
    "sv": "Starkt svart te bryggt i kanna, serverat med mjölk och socker, och den trevånings ritualen med smörgåsar, scones och kakor — plus den vardagliga tepausen.",
-   "fi": "Kannussa haudutettu vahva musta tee maidon ja sokerin kera sekä kolmikerroksinen voileipien, skonssien ja kakkujen rituaali — ja arkinen teetauko."
+   "fi": "Kannussa haudutettu vahva musta tee maidon ja sokerin kera sekä kolmikerroksinen voileipien, skonssien ja kakkujen rituaali — ja arkinen teetauko.",
+   "km": "តែខ្មៅខ្លាំងឆុងក្នុងកំសៀវ ជូនជាមួយទឹកដោះគោ និងស្ករ និងពិធីបីជាន់នៃនំសាំងវិច ស្កូន និងនំខេក — ព្រមទាំងការសម្រាកផឹកតែប្រចាំថ្ងៃ។"
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2752,7 +2867,8 @@ window.TEAFaiCulture = [
    "nl": "Britse afternoon tea",
    "pl": "Brytyjska herbata popołudniowa",
    "sv": "Brittiskt eftermiddagste",
-   "fi": "Brittiläinen iltapäivätee"
+   "fi": "Brittiläinen iltapäivätee",
+   "km": "តែរសៀលអង់គ្លេស"
   }
  },
  {
@@ -3260,6 +3376,28 @@ window.TEAFaiCulture = [
      "h": "Turkkilainen tee numeroina",
      "p": "Turkki sijoittuu usein ensimmäiseksi teen kulutuksessa henkeä kohti, luvuilla yli 3 kg henkeä kohti vuodessa. Tuotanto keskittyy Rizeen Mustanmeren rannikolle. Koska vahva tee laimennetaan kuumalla vedellä maun mukaan, jokaisen vieraan lasi voidaan säätää hänen suosimaansa vahvuuteen."
     }
+   ],
+   "km": [
+    {
+     "h": "ឆាយដានលឹក៖ កំសៀវតែពីរជាន់",
+     "p": "តែទួរគីធ្វើក្នុងឆាយដានលឹក ដែលជាកំសៀវមួយគូដាក់ត្រួតគ្នា។ ទឹកពុះក្នុងឆ្នាំងខាងក្រោម ទឹកមួយចំនួនធ្វើឱ្យស្លឹកក្នុងឆ្នាំងខាងលើតូចជាងសើម ដែលបន្ទាប់មកឆុងយឺតៗក្នុងចំហាយទៅជាតែខាប់ខ្លាំង។ តែខាប់ត្រូវបានចាក់ចូលកែវ ហើយបំពេញដោយទឹកក្ដៅពីឆ្នាំងខាងក្រោម ដើម្បីឱ្យអ្នកផឹកម្នាក់ៗអាចកែសម្រួលកម្រិតខ្លាំងតាមចំណូលចិត្ត។"
+    },
+    {
+     "h": "កែវរាងផ្កាទូលីបគ្មានដៃកាន់",
+     "p": "តែត្រូវបានជូនក្នុងពែងកែវតូចគ្មានដៃកាន់។ ទម្រង់ចង្អៀតដូចផ្កាទូលីបរបស់វាបង្ហាញពណ៌ក្រហមជ្រៅនៃតែ ហើយកែវស្ដើងមានអារម្មណ៍ស្រួយនៅលើបបូរមាត់។ ស្ករជាធម្មតាមកជាដុំនៅខាង ជាជាងកូរឱ្យអ្នក ជាមួយចានទ្រ និងស្លាបព្រាតូច។"
+    },
+    {
+     "h": "ប្រទេសតែដែលស្រេកបំផុតក្នុងពិភពលោក",
+     "p": "ទួរគីត្រូវបានរាប់ក្នុងចំណោមប្រទេសដែលមានការប្រើប្រាស់តែក្នុងមនុស្សម្នាក់ខ្ពស់បំផុតក្នុងពិភពលោក។ តំបន់រីហ្សេនៅឆ្នេរសមុទ្រខ្មៅ គឺជាតំបន់ដាំដែលល្បីល្បាញបំផុតរបស់វា ហើយផ្គត់ផ្គង់តែភាគច្រើនដែលផឹកនៅផ្ទះ។ ក្នុងគ្រួសារជាច្រើន កំសៀវនៅលើចង្ក្រានចាប់ពីអាហារពេលព្រឹករហូតដល់យប់ជ្រៅ។"
+    },
+    {
+     "h": "និមិត្តរូបនៃការទទួលភ្ញៀវ",
+     "p": "មិនថាអ្នកកំពុងទិញអ្វីមួយក្នុងហាង ទៅការិយាល័យ ឬមកដល់ផ្ទះនរណាម្នាក់ជាលើកដំបូង កែវតែមួយលេចឡើងមុនគេ។ ការជូនតែគឺជាការស្វាគមន៍ជាមូលដ្ឋានបំផុត និងជាសញ្ញាសម្រាប់ការសន្ទនាចាប់ផ្ដើម — កែវតូចក្ដៅមួយដែលភ្ជាប់មនុស្ស។"
+    },
+    {
+     "h": "តែទួរគីតាមតួលេខ",
+     "p": "ទួរគីច្រើនតែជាប់ចំណាត់ថ្នាក់ទីមួយក្នុងការប្រើប្រាស់តែក្នុងមនុស្សម្នាក់ ដោយមានតួលេខលើស 3 kg ក្នុងមនុស្សម្នាក់ក្នុងមួយឆ្នាំ។ ផលិតកម្មផ្ដោតលើរីហ្សេនៅឆ្នេរសមុទ្រខ្មៅ។ ដោយសារតែខ្លាំងត្រូវបានរំលាយដោយទឹកក្ដៅតាមចំណូលចិត្ត កែវរបស់ភ្ញៀវម្នាក់ៗអាចកែសម្រួលទៅកម្រិតខ្លាំងដែលគេចូលចិត្ត។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -3295,7 +3433,8 @@ window.TEAFaiCulture = [
    "nl": "Thee sterk gezet in een gestapelde çaydanlık, aangepast met heet water en geserveerd met suikerklontjes in tulpglazen zonder oor — gastvrijheid in een land met het hoogste theegebruik per persoon ter wereld.",
    "pl": "Herbata parzona mocno w piętrowym çaydanlıku, dostosowywana gorącą wodą i podawana z kostkami cukru w szklankach w kształcie tulipana bez uszek — gościnność w kraju o najwyższym na świecie spożyciu herbaty na osobę.",
    "sv": "Te bryggt starkt i en staplad çaydanlık, justerat med varmt vatten och serverat med sockerbitar i tulpanformade glas utan handtag — gästfrihet i ett land med världens högsta tekonsumtion per person.",
-   "fi": "Vahvana päällekkäisessä çaydanlıkissa haudutettu tee, jota säädetään kuumalla vedellä ja tarjoillaan sokeripalojen kera kahvattomissa tulppaanilaseissa — vieraanvaraisuutta maassa, jossa teen kulutus henkeä kohti on maailman korkein."
+   "fi": "Vahvana päällekkäisessä çaydanlıkissa haudutettu tee, jota säädetään kuumalla vedellä ja tarjoillaan sokeripalojen kera kahvattomissa tulppaanilaseissa — vieraanvaraisuutta maassa, jossa teen kulutus henkeä kohti on maailman korkein.",
+   "km": "តែឆុងខ្លាំងក្នុងឆាយដានលឹកដាក់ត្រួតគ្នា កែសម្រួលដោយទឹកក្ដៅ ហើយជូនជាមួយដុំស្ករក្នុងកែវរាងផ្កាទូលីបគ្មានដៃកាន់ — ការទទួលភ្ញៀវក្នុងប្រទេសដែលមានការប្រើប្រាស់តែក្នុងមនុស្សម្នាក់ខ្ពស់បំផុតក្នុងពិភពលោក។"
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -3323,7 +3462,8 @@ window.TEAFaiCulture = [
    "nl": "Turkse çay",
    "pl": "Turecki çay",
    "sv": "Turkiskt çay",
-   "fi": "Turkkilainen çay"
+   "fi": "Turkkilainen çay",
+   "km": "ឆាយទួរគី"
   }
  },
  {
@@ -3831,6 +3971,28 @@ window.TEAFaiCulture = [
      "h": "Mitä atayhin menee",
      "p": "Marokkolainen atay hauduttaa kiinalaista vihreää teetä, usein gunpowder-tyylistä, tuoreen mintun ja runsaan sokerin kanssa. Se on huomattavan makeaa, ja korkealta kaataminen nostaa vaahdon, jäähdyttää teetä hieman ja levittää tuoksun. Vieraalle tarjotut kolme lasia kantavat sananlaskun merkityksiä elämästä, rakkaudesta ja kuolemasta."
     }
+   ],
+   "km": [
+    {
+     "h": "តែបៃតងជាមួយជីអង្កាម និងស្ករ",
+     "p": "អាតាយម៉ារ៉ុកជាធម្មតាធ្វើដោយតែបៃតងហ្គាន់ប៉ោដឺចិនជាគ្រឹះ ឆុងក្នុងកំសៀវជាមួយស្លឹកជីអង្កាមស្រស់ និងស្ករយ៉ាងច្រើន។ រសជាតិគឺជាការរួមបញ្ចូលគ្នានៃក្លិនជីអង្កាមត្រជាក់ និងភាពផ្អែមខ្លាំង ផឹកជាមួយអាហារ ឬក្រោយអាហារជាភេសជ្ជៈស្រស់ស្រាយ។ វាត្រូវបានជូនក្នុងកែវតូចៗមានលម្អ។"
+    },
+    {
+     "h": "ការចាក់ខ្ពស់ និងពពុះ",
+     "p": "អាតាយត្រូវបានចាក់ដោយកាន់កំសៀវខ្ពស់ពីលើកែវ ជាខ្សែទឹកស្ដើង។ នេះបត់ខ្យល់ចូលក្នុងតែ ដើម្បីឱ្យពពុះល្អិតនៅលើផ្ទៃ ហើយពពុះល្អគឺជាសញ្ញានៃកំសៀវដែលធ្វើបានល្អ។ ការចាក់ខ្ពស់ដោយខ្លួនឯងគឺជាការសម្ដែងតូចមួយសម្រាប់ភ្ញៀវ — ការបង្ហាញការយកចិត្តទុកដាក់។"
+    },
+    {
+     "h": "កែវបីសម្រាប់ភ្ញៀវ",
+     "p": "ម៉ារ៉ុកល្បីដោយទំនៀមជូនភ្ញៀវរហូតដល់តែបីកែវ។ ពេលវេលាដែលចំណាយផឹកតែ គឺជាពេលវេលាដែលត្រូវបានស្វាគមន៍ ដូច្នេះការផឹកមួយកែវរួចចាកចេញភ្លាម អាចខកខានចំណុចនៃពិធី។ សុភាសិតមួយភ្ជាប់អត្ថន័យទៅកែវទាំងបី — ភាពទន់ភ្លន់ដូចជីវិត ភាពខ្លាំងដូចស្នេហា ភាពល្វីងដូចសេចក្ដីស្លាប់។"
+    },
+    {
+     "h": "ការទទួលភ្ញៀវពេញមួយថ្ងៃ",
+     "p": "អាតាយលេចឡើងមិនត្រឹមតែសម្រាប់ភ្ញៀវទេ ប៉ុន្តែនៅអាហារគ្រួសារ ពេលតថ្លៃក្នុងហាង និងក្នុងការសន្ទនាវែងជាមួយមិត្តភក្ដិ។ តែជាធម្មតាត្រូវបានរៀបចំ និងចាក់ដោយមេគ្រួសារ ឬម្ចាស់ផ្ទះ ព្រោះការធ្វើដោយខ្លួនឯងគឺជាសញ្ញានៃការគោរព។ នៅម៉ារ៉ុក កំសៀវតែមួយគឺជាការអញ្ជើញឱ្យចូលមកសម្រាក។"
+    },
+    {
+     "h": "អ្វីដែលចូលក្នុងអាតាយ",
+     "p": "អាតាយម៉ារ៉ុកឆុងតែបៃតងចិន ច្រើនតែបែបហ្គាន់ប៉ោដឺ ជាមួយជីអង្កាមស្រស់ និងស្ករយ៉ាងច្រើន។ វាផ្អែមគួរឱ្យកត់សម្គាល់ ហើយការចាក់ពីកម្ពស់លើកពពុះ ធ្វើឱ្យតែត្រជាក់បន្តិច និងរាលដាលក្លិន។ កែវបីដែលជូនភ្ញៀវផ្ទុកអត្ថន័យសុភាសិតនៃជីវិត ស្នេហា និងសេចក្ដីស្លាប់។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -3866,7 +4028,8 @@ window.TEAFaiCulture = [
    "nl": "Groene thee met verse munt en suiker, van een hoogte geschonken om schuim te vormen — Marokko's welkomstritueel, beroemd om de drie glazen die aan een gast worden aangeboden.",
    "pl": "Zielona herbata ze świeżą miętą i cukrem, nalewana z wysokości, aby powstała piana — marokański rytuał powitania, słynący z trzech szklanek ofiarowywanych gościowi.",
    "sv": "Grönt te med färsk mynta och socker, upphällt från höjd för att få skum — Marockos välkomstritual, känd för de tre glas som bjuds en gäst.",
-   "fi": "Vihreää teetä tuoreella mintulla ja sokerilla, kaadettuna korkealta vaahdon nostamiseksi — Marokon tervetulorituaali, joka tunnetaan vieraalle tarjotuista kolmesta lasista."
+   "fi": "Vihreää teetä tuoreella mintulla ja sokerilla, kaadettuna korkealta vaahdon nostamiseksi — Marokon tervetulorituaali, joka tunnetaan vieraalle tarjotuista kolmesta lasista.",
+   "km": "តែបៃតងជាមួយជីអង្កាមស្រស់ និងស្ករ ចាក់ពីកម្ពស់ដើម្បីលើកពពុះ — ពិធីស្វាគមន៍របស់ម៉ារ៉ុក ល្បីដោយកែវបីដែលជូនភ្ញៀវ។"
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -3894,7 +4057,8 @@ window.TEAFaiCulture = [
    "nl": "Marokkaanse atay",
    "pl": "Marokańskie atay",
    "sv": "Marockanskt atay",
-   "fi": "Marokkolainen atay"
+   "fi": "Marokkolainen atay",
+   "km": "អាតាយម៉ារ៉ុក"
   }
  },
  {
@@ -4402,6 +4566,28 @@ window.TEAFaiCulture = [
      "h": "Samovaarin sisällä",
      "p": "Perinteinen samovaari lämmittää vettä hiilellä keskeisessä savupiipussa, ja vahvan teetiivisteen kannu pidetään lämpimänä päällä. Tarjoiltaessa hieman tiivistettä menee lasiin ja se laimennetaan samovaarin kuumalla vedellä. Sähkösamovaarit ovat nykyään yleisiä, ja junavaunun kuumavesikattila on sen jälkeläinen."
     }
+   ],
+   "km": [
+    {
+     "h": "សាម៉ូវ៉ារ៖ កំសៀវដែលដាំខ្លួនឯង",
+     "p": "សាម៉ូវ៉ារគឺជាឧបករណ៍លោហៈដែលដាំទឹកឱ្យពុះ និងរក្សាវាឱ្យក្ដៅ ឈ្មោះរបស់វាផ្ទុកអត្ថន័យរុស្ស៊ីថា «ដាំខ្លួនឯងពុះ»។ តាមប្រពៃណី វាត្រូវបានដុតដោយឈើ ឬធ្យូង សព្វថ្ងៃប្រភេទអគ្គិសនីជារឿងធម្មតា។ ដោយមានសាម៉ូវ៉ារនៅកណ្ដាលតុ គ្រួសារ និងភ្ញៀវនឹងជួបជុំជុំវិញវា ហើយចំណាយពេលវែងជាមួយតែ។"
+    },
+    {
+     "h": "ហ្សាវ៉ារកា៖ តែខាប់ខ្លាំង រំលាយ",
+     "p": "វិធីរុស្ស៊ីចាប់ផ្ដើមដោយហ្សាវ៉ារកា — ស្លឹកតែឆុងខ្លាំងណាស់ក្នុងកំសៀវតូចទៅជាតែខាប់។ ដើម្បីជូន អ្នកចាក់ហ្សាវ៉ារកាបន្តិចចូលពែង ហើយបំពេញដោយទឹកក្ដៅពីសាម៉ូវ៉ារ ដោយកែសម្រួលកម្រិតខ្លាំងតាមចំណូលចិត្តរបស់អ្នក។ ឆុងម្ដង ហើយមនុស្សជាច្រើនអាចរីករាយនឹងតែអស់ជាច្រើនម៉ោង ម្នាក់ៗនៅកម្រិតខ្លាំងដែលគេចូលចិត្ត។"
+    },
+    {
+     "h": "យ៉ែម និងស្កររវាងធ្មេញ",
+     "p": "ជនជាតិរុស្ស៊ីតាមប្រពៃណីយកយ៉ែម (វ៉ារេនយេ) មួយស្លាបព្រាជាមួយតែរបស់គេ ឬកូរវាចូល។ ទំនៀមចាស់ជាងគឺកាន់ដុំស្កររវាងធ្មេញ ហើយក្រេបតែឆ្លងកាត់វា ដោយឱ្យភាពផ្អែមជ្រាបបន្តិចម្ដងៗ។ ភាពល្វីង និងផ្អែមរីករាយជាមួយគ្នា ក្នុងបរិមាណតិចៗ — វប្បធម៌តែដែលបង្កើតដោយប្រទេសត្រជាក់។"
+    },
+    {
+     "h": "សាម៉ូវ៉ារនៅលើផ្លូវដែក",
+     "p": "ក្នុងប្រទេសធំធេងដូចរុស្ស៊ី រថភ្លើងចម្ងាយឆ្ងាយជាផ្នែកនៃជីវិត ហើយតែជាដៃគូរបស់វា។ នៅលើរថភ្លើង តែត្រូវបានជូនក្នុងកែវដាក់ក្នុងជើងទ្រលោហៈហៅថា ព៉ដស្តាកាននីក ដើម្បីឱ្យភេសជ្ជៈមិនកំពប់នៅពេលទូរថភ្លើងរង្គើ — រូបភាពដែលបានក្លាយជានិមិត្តរូប។ សូម្បីសព្វថ្ងៃ កែវតែ​ក្ដៅមួយលួងលោមអ្នកដំណើរនៅលើការធ្វើដំណើរផ្លូវដែកវែងរបស់រុស្ស៊ី។"
+    },
+    {
+     "h": "ខាងក្នុងសាម៉ូវ៉ារ",
+     "p": "សាម៉ូវ៉ារប្រពៃណីកម្ដៅទឹកដោយធ្យូងក្នុងបំពង់ផ្សែងកណ្ដាល ដោយមានកំសៀវតែខាប់ខ្លាំងរក្សាឱ្យក្ដៅនៅខាងលើ។ ដើម្បីជូន តែខាប់បន្តិចចូលក្នុងកែវ ហើយត្រូវបានរំលាយដោយទឹកក្ដៅពីសាម៉ូវ៉ារ។ សាម៉ូវ៉ារអគ្គិសនីជារឿងធម្មតាសព្វថ្ងៃ ហើយឆ្នាំងទឹកក្ដៅក្នុងទូរថភ្លើងគឺជាកូនចៅរបស់វា។"
+    }
    ]
   },
   "cat": "ceremony",
@@ -4437,7 +4623,8 @@ window.TEAFaiCulture = [
    "nl": "Water dat kokend wordt gehouden in een samovar, sterk zavarka-concentraat verdund naar smaak — Ruslands manier van thee, met jam ernaast, suikerklontjes tussen de tanden en de samovar als metgezel van lange treinreizen.",
    "pl": "Woda utrzymywana w stanie wrzenia w samowarze, mocny koncentrat zawarka rozcieńczany do smaku — rosyjski sposób na herbatę, z dżemem obok, kostkami cukru między zębami i samowarem jako towarzyszem długich podróży pociągiem.",
    "sv": "Vatten som hålls kokande i en samovar, starkt zavarka-koncentrat spätt efter smak — Rysslands sätt att dricka te, med sylt vid sidan, sockerbitar mellan tänderna och samovaren som följeslagare på långa tågresor.",
-   "fi": "Samovaarissa kiehuvana pidetty vesi, vahva zavarka-tiiviste laimennettuna maun mukaan — Venäjän teetapa hillon sivussa, sokeripalat hampaiden välissä ja samovaari pitkien junamatkojen seuralaisena."
+   "fi": "Samovaarissa kiehuvana pidetty vesi, vahva zavarka-tiiviste laimennettuna maun mukaan — Venäjän teetapa hillon sivussa, sokeripalat hampaiden välissä ja samovaari pitkien junamatkojen seuralaisena.",
+   "km": "ទឹករក្សាឱ្យពុះក្នុងសាម៉ូវ៉ារ តែខាប់ហ្សាវ៉ារកាខ្លាំងរំលាយតាមចំណូលចិត្ត — វិធីតែរបស់រុស្ស៊ី ជាមួយយ៉ែមនៅខាង ដុំស្កររវាងធ្មេញ និងសាម៉ូវ៉ារជាដៃគូនៃការធ្វើដំណើររថភ្លើងវែង។"
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -4465,7 +4652,8 @@ window.TEAFaiCulture = [
    "nl": "Ruslands samovar",
    "pl": "Rosyjski samowar",
    "sv": "Rysslands samovar",
-   "fi": "Venäjän samovaari"
+   "fi": "Venäjän samovaari",
+   "km": "សាម៉ូវ៉ាររុស្ស៊ី"
   }
  },
  {
@@ -6185,6 +6373,80 @@ window.TEAFaiCulture = [
      "h": "Teevälineiden valitseminen tilavuuden mukaan",
      "p": "Tilavuus muovaa makua. Yksin gongfu-haudutukseen 100–150 ml toimii hyvin; kahdelle ihmiselle 150–200 ml; teekannu pussitetulle mustalle teelle on mukava 400–600 ml:n kokoisena. Käytä noin 2–3 g lehteä 100 ml:aa vettä kohti ja skaalaa lehti astian koon mukaan vahvuuden pitämiseksi tasaisena. Aloittaminen yhdellä gaiwanilla tai pienellä kannulla ja kappaleiden lisääminen eniten juomillesi teille välttää kalliit virheet."
     }
+   ],
+   "km": [
+    {
+     "h": "ហេតុអ្វីមានវិធីឆុងតែច្រើនម្ល៉េះ?",
+     "p": "ស្លឹកដូចគ្នាមានរសជាតិខុសគ្នាក្នុងឧបករណ៍ផ្សេងគ្នា។ ឧបករណ៍នីមួយៗរក្សាកម្ដៅខុសគ្នា ឱ្យស្លឹកមានកន្លែងបើកខុសគ្នា និងច្រោះតាមវិធីរបស់ខ្លួន — ដូច្នេះវប្បធម៌តែនីមួយៗបានបង្កើតឧបករណ៍ដែលសមនឹងតែរបស់ខ្លួន។ មគ្គុទ្ទេសក៍នេះបង្ហាញឧបករណ៍ឆុងដែលមនុស្សប្រើពិតប្រាកដសព្វថ្ងៃ តាមលំដាប់ប្រជាប្រិយភាព។"
+    },
+    {
+     "h": "1. កែវធំ និងឧបករណ៍ត្រាំតែ — ពែងទូទៅបំផុត",
+     "p": "តែប្រហែលត្រូវបានឆុងក្នុងកែវធំច្រើនជាងអ្វីផ្សេងទៀត។ ឧបករណ៍ត្រាំរាងកន្ត្រកព្យួរខាងក្នុងកែវធំ ដាក់ស្លឹក ហើយលើកចេញនៅពេលឆុងរួច ងាយលាង និងច្បាស់លាស់សម្រាប់មួយពែង ថង់តែគឺជាការពង្រីកគំនិតដូចគ្នា។ ស្លឹកដែលញាត់ចូលឧបករណ៍ត្រាំរាងបាល់តូចមិនអាចបើកបានត្រឹមត្រូវ ដូច្នេះសម្រាប់ស្លឹករលុង កន្ត្រកធំទូលាយដែលបំពេញកែវធំគឺជាឧបករណ៍ល្អជាង។ សម្រាប់មនុស្សភាគច្រើនដែលចាប់ផ្ដើមតែស្លឹករលុងនៅផ្ទះ ឬនៅតុធ្វើការ នេះគឺជាឧបករណ៍តែដំបូងដែលគេមាន។"
+    },
+    {
+     "h": "2. កំសៀវតែ — កំសៀវសម្រាប់ចែករំលែក",
+     "p": "កំសៀវតែខាងលិចគឺជាបេះដូងនៃវប្បធម៌តែខ្មៅ៖ តួប៉សឺឡែន ឬដែកថែបដែលមានឧបករណ៍ច្រោះស្រាប់ ឆុងច្រើនពែងក្នុងពេលតែមួយដើម្បីចែករំលែក ពេលខ្លះនៅក្រោមគម្របកំសៀវតែដើម្បីរក្សាក្ដៅ។ កំសៀវធំនៃតែរសៀលអង់គ្លេសគឺជាឧទាហរណ៍បុរាណ។ ស្លឹកហែលដោយសេរីក្នុងកំសៀវ ដូច្នេះរសជាតិចេញស្មើគ្នា ហើយវាលេចធ្លោនៅពេលត្រូវការពែងច្រើន។ ការដោះដូរគឺបរិមាណ — វាជាពិភពខុសគ្នាពីការឆុងហ្គុងហ្វូ ដែលកំសៀវតូចមួយត្រូវបានត្រាំម្ដងទៀតច្រើនលើកសម្រាប់មនុស្សម្នាក់ ឬពីរនាក់។"
+    },
+    {
+     "h": "3. ហ្គាយវ៉ាន់ — ឧបករណ៍មូលដ្ឋាននៃតែចិន",
+     "p": "គម្រប ចាន និងចានទ្រ៖ ហ្គាយវ៉ាន់គឺជាឧបករណ៍ឆុងមូលដ្ឋានបំផុតក្នុងតែចិន។ ផ្អៀងគម្រប ហើយចាក់តាមចន្លោះ ហើយវាអាចឆុងស្ទើរតែគ្រប់យ៉ាង — តែអ៊ូឡុង បៃតង ស ឬខ្មៅ។ ការលើកគម្របដើម្បីធុំក្លិននៅលើវា គឺជាផ្នែកមួយនៃរបៀបវិនិច្ឆ័យតែ ហើយដោយសារហ្គាយវ៉ាន់បង្ហាញរសជាតិតែដោយមិនបន្ថែមអ្វីរបស់ខ្លួន វាក៏ជាឧបករណ៍ស្ដង់ដារសម្រាប់ការភ្លក់ និងការវាយតម្លៃដែរ។ វាងាយលាង ប៉ុន្តែបំពេញវាត្រឹមប្រហែល 80 ភាគរយដំបូង — ហ្គាយវ៉ាន់ពេញហៀរក្ដៅពេលកាន់។"
+    },
+    {
+     "h": "ការប្រើហ្គាយវ៉ាន់ — ការកម្ដៅ ការចាក់ និងកម្ដៅ",
+     "p": "បំណែកបីរបស់ហ្គាយវ៉ាន់ផ្ទុកនិមិត្តរូបចាស់មួយ៖ គម្របគឺឋានសួគ៌ ចានទ្រគឺផែនដី និងចាននៅកណ្ដាលគឺមនុស្ស — ដូច្នេះឈ្មោះផ្សេងទៀតរបស់វា ចានអំណាចបី (三才碗)។ ដើម្បីឆុង ដំបូងកម្ដៅហ្គាយវ៉ាន់ដោយទឹកក្ដៅ ហើយចោលវា បន្ទាប់មកបន្ថែមស្លឹក ប្រហែលមួយភាគបីនៃបរិមាណចានគឺជាបរិមាណចាប់ផ្ដើមល្អ។ ចាក់ទឹក គ្រប ត្រាំរយៈពេលខ្លី ហើយកោសពពុះណាមួយពីផ្ទៃដោយគម្រប។ ដើម្បីចាក់ ផ្អៀងគម្របដើម្បីបើកចន្លោះតូច កាន់គែមចានរវាងមេដៃ និងម្រាមកណ្ដាលរបស់អ្នក ដោយម្រាមចង្អុលសង្កត់គម្របឱ្យនៅនឹងកន្លែង ហើយផ្អៀងកដៃរបស់អ្នក — ទឹកតែហូរចេញ ខណៈស្លឹកនៅពីក្រោយគម្រប។ ប្រសិនបើវាក្ដៅពេកពេលកាន់ មូលហេតុធម្មតាគឺការបំពេញលើស៖ បំពេញត្រឹមប្រហែល 80 ភាគរយ ហើយប្រសិនបើនៅតែក្ដៅ លើកហ្គាយវ៉ាន់ទាំងមូលដោយចានទ្ររបស់វា។ ហ្គាយវ៉ាន់ដែលគែមរាលចេញខាងក្រៅបន្តិច ក៏នៅត្រជាក់ជាងនៅចុងម្រាមដៃ ដែលធ្វើឱ្យវាជាឧបករណ៍ល្អសម្រាប់អ្នកចាប់ផ្ដើម។ ងាយលាង និងបើកចំហដើម្បីមើលស្លឹកលាត ហ្គាយវ៉ាន់គឺជាឧបករណ៍ដំបូងដែលត្រូវបានណែនាំបំផុត។"
+    },
+    {
+     "h": "4. ព្យាវអ៊ីបី — ការច្រោះដោយចុចប៊ូតុង",
+     "p": "ព្យាវអ៊ីបី (飄逸杯) គឺជាឧបករណ៍ឆុងទំនើបពីតៃវ៉ាន់។ ស្លឹក និងទឹកចូលទៅបន្ទប់ខាងលើ នៅពេលឆុងរួច ការចុចប៊ូតុងបង្ហូរទឹកតែតាមតម្រងចូលពែង ឬកែវចែកខាងក្រោម ដោយទុកស្លឹកនៅពីក្រោយ។ ដោយសារស្លឹក និងទឹកបែកគ្នានៅពេលដែលបានជ្រើសយ៉ាងពិតប្រាកដ ការត្រាំលើសស្ទើរតែមិនអាចទៅរួច ហើយទម្លាប់ប៊ូតុងតែមួយសមនឹងតុធ្វើការ ក៏ដូចជាផ្ទះបាយ។ ស្ថិតនៅចន្លោះពិធីតែហ្គុងហ្វូ និងការសម្របសម្រួលនៃថង់តែ វាពេញនិយមជាពិសេសជាមួយអ្នកចាប់ផ្ដើមស្លឹករលុង។"
+    },
+    {
+     "h": "5. ឧបករណ៍ចុចបារាំង — ឧបករណ៍កាហ្វេដែលឆុងតែ",
+     "p": "ឧបករណ៍ចុចបារាំងត្រូវបានរចនាសម្រាប់កាហ្វេ ប៉ុន្តែត្រូវបានប្រើយ៉ាងទូលំទូលាយសម្រាប់តែ។ ស្លឹក និងទឹកក្ដៅនៅស្ងៀមក្នុងកែវ ហើយបន្ទាប់មកឧបករណ៍សង្កត់ — ដំបងដែលមានតម្រងលោហៈល្អិត — ត្រូវបានសង្កត់ដើម្បីខ្ទាស់ស្លឹកនៅបាត។ សមត្ថភាពធំរបស់វាធ្វើឱ្យវាងាយស្រួលសម្រាប់តែទឹកកក និងតែរុក្ខជាតិក្នុងបរិមាណច្រើន។ ការប្រុងប្រយ័ត្នមួយ៖ សូម្បីតែសង្កត់ចុះ ស្លឹកនៅតែប៉ះទឹក ហើយបន្តស្រង់ ដូច្នេះចាក់អ្វីៗទាំងអស់ទៅកំសៀវផ្សេង ឬពែងភ្លាមៗនៅពេលឆុងរួច បើមិនដូច្នោះពែងចុងក្រោយក្លាយជាល្វីង។"
+    },
+    {
+     "h": "6. កំសៀវហ្សីសា — ដីឥដ្ឋដែលចងចាំតែ",
+     "p": "កំសៀវហ្សីសាគឺជាកំសៀវតែតូចធ្វើពីដីឥដ្ឋពណ៌ស្វាយ (紫砂) នៃអ៊ីស៊ីង ប្រទេសចិន។ ទុកដោយគ្មានស្រទាប់រលោង រន្ធល្អិតរបស់ដីឥដ្ឋស្រូបក្លិនតែបន្តិចជាមួយការឆុងនីមួយៗ ហើយកំសៀវដែលប្រើបានល្អត្រូវបានគេនិយាយថាធ្វើឱ្យរសជាតិតែរបស់វាមូលតាមពេលវេលា។ ការស្រូបដូចគ្នាមានន័យថា កំសៀវមួយគួរតែឧទ្ទិសដល់គ្រួសារតែមួយ — តែអ៊ូឡុងក្នុងមួយ តែភូអ៊ែរក្នុងមួយផ្សេងទៀត។ ទំហំតូចរបស់វាសមនឹងតែដែលឆុងច្រើនលើក ហើយអ្នកផឹកដែលឧទ្ទិសរក្សាកំសៀវដាច់ដោយឡែកសម្រាប់តែចូលចិត្តនីមួយៗ។"
+    },
+    {
+     "h": "7. គ្យូស៊ូ និងហូហ៊ីន — ឧបករណ៍សម្រាប់តែបៃតងជប៉ុន",
+     "p": "គ្យូស៊ូ (急須) គឺជាកំសៀវជប៉ុនដៃមួយដែលមានដៃកាន់ចំហៀង បង្កើតជុំវិញសេនឆា និងហ្គ្យូគូរ៉ូ — តែបៃតងឆុងរយៈពេលខ្លីក្នុងទឹកត្រជាក់ជាង — ហើយជាច្រើនមានសំណាញ់ល្អិតស្រាប់ក្នុងមាត់កំសៀវដើម្បីចាប់ស្លឹកតូច។ ហូហ៊ីន (宝瓶) គឺជាគ្យូស៊ូគ្មានដៃកាន់ បីក្នុងបាតដៃដើម្បីចាក់ ដោយសារកម្ដៅទៅដល់ដៃដោយផ្ទាល់ វាជួយវិនិច្ឆ័យសីតុណ្ហភាពទឹក ហើយវាត្រូវបានស្រឡាញ់សម្រាប់ឆុងហ្គ្យូគូរ៉ូល្អ។"
+    },
+    {
+     "h": "8. តេតស៊ូប៊ីន — កំសៀវដែកសម្រាប់ទឹក មិនមែនតែ",
+     "p": "តេតស៊ូប៊ីនរបស់ជប៉ុន (鉄瓶) និយាយឱ្យច្បាស់ មិនមែនជាឧបករណ៍ឆុងទាល់តែសោះ ប៉ុន្តែជាកំសៀវដែកចាក់សម្រាប់ដាំទឹក។ ដែកធ្ងន់របស់វារក្សាកម្ដៅបានល្អឥតខ្ចោះ ហើយទឹកពីកំសៀវដែកមានកេរ្តិ៍ឈ្មោះយូរអង្វែងសម្រាប់ភាពទន់។ ប្រភេទមានស្រទាប់អេណាមែលខាងក្នុងត្រូវបានលក់សម្រាប់ឆុង ប៉ុន្តែក្នុងតេតស៊ូប៊ីនគ្មានស្រទាប់ ដែកជួបតានីនរបស់តែ ហើយផ្លាស់ប្ដូររសជាតិ — ច្បាប់បុរាណគឺដាំទឹកក្នុងវា ហើយឆុងក្នុងអ្វីផ្សេងទៀត។"
+    },
+    {
+     "h": "9. ឧបករណ៍ម៉ាចា — ឆាវ៉ាន់ ឆាសេន ឆាសាគុ",
+     "p": "ម៉ាចាមិនត្រូវបានត្រាំទេ ប៉ុន្តែត្រូវបានវាយ ដូច្នេះឧបករណ៍របស់វាខុសគ្នា។ ម្សៅចូលទៅឆាវ៉ាន់ធំទូលាយជ្រៅ (ចានតែ) ហើយឆាសេន — ឧបករណ៍វាយឆ្លាក់ពីឫស្សីមួយដុំបំបែកទៅជាម្រាមល្អិត — វាយវាទៅជាពពុះរលោង។ ឆាសាគុ ស្លាបព្រាឫស្សីស្ដើង វាស់ម្សៅ ហើយកញ្ច្រែងតូចរក្សាដុំឱ្យចេញ។ ចានគឺទាំងឧបករណ៍ឆុង និងពែងផឹក។"
+    },
+    {
+     "h": "10. កែវចែកស្មើ និងពែង — ការចែករំលែក និងការធុំក្លិន",
+     "p": "ហ្គុងដាបី ឬកែវចែកស្មើ ទទួលតែដែលឆុងរួចពីកំសៀវមុនគេ ដោយធ្វើឱ្យកម្រិតខ្លាំងរបស់វាស្មើគ្នាមុនពេលចាក់ចូលពែង — យុត្តិធម៌ចំពោះអ្នកផឹកគ្រប់រូប ដូចឈ្មោះសន្យា ដូច្នេះពែងដំបូង និងពែងចុងក្រោយមានរសជាតិដូចគ្នា។ ក្នុងសេវាហ្គុងហ្វូតៃវ៉ាន់ ពែងក្លិនខ្ពស់សម្រាប់ធុំត្រូវបានផ្គូផ្គងជាមួយពែងផឹកតូចដែលវាត្រូវបានចាក់ចូល។ ពែងខ្លួនឯងក៏សំខាន់ដែរ៖ ពែងតូចស្ដើងប្រមូលក្លិន ហើយខាងក្នុងពណ៌សបង្ហាញពណ៌ពិតរបស់ទឹកតែ។"
+    },
+    {
+     "h": "11. ដបឆុងត្រជាក់ — ការឆុងដោយការរង់ចាំ",
+     "p": "ដបដែលមានឧបករណ៍ច្រោះក្នុងគម្របរបស់វា បំពេញដោយស្លឹក និងទឹកត្រជាក់ ហើយទុកក្នុងទូទឹកកកពីរបីម៉ោង ធ្វើតែឆុងត្រជាក់។ ដោយគ្មានទឹកក្ដៅពាក់ព័ន្ធ ភាពល្វីងនៅទាប ហើយភាពផ្អែម និងក្លិនមកខាងមុខ — ជាចំណូលចិត្តរដូវក្ដៅសម្រាប់តែបៃតង តែអ៊ូឡុង និងតែរុក្ខជាតិ។ វាមិនសូវជាឧបករណ៍ឆុងជាងវិធីរង់ចាំ ប៉ុន្តែវាជាវិធីពិតប្រាកដដែលមានការគ្រប់គ្រងពេលវេលា និងសីតុណ្ហភាពរបស់ខ្លួន។"
+    },
+    {
+     "h": "សម្ភារៈផ្លាស់ប្ដូររសជាតិ — ប៉សឺឡែន និងកែវ",
+     "p": "ប៉សឺឡែនមានផ្ទៃរលោងមិនស្រូប ដូច្នេះគ្មានអ្វីពីតែចុងក្រោយនៅសល់ក្នុងពែងបន្ទាប់ទេ — សម្ភារៈដែលអត់ឱនបំផុតសម្រាប់អ្នកចាប់ផ្ដើមដែលឆុងតែច្រើនប្រភេទក្នុងឧបករណ៍មួយ។ កែវអនុញ្ញាតឱ្យអ្នកមើលពណ៌ទឹកតែ និងស្លឹកលាត ជាសេចក្ដីរីករាយជាមួយតែបៃតង និងតែផ្កា ប៉ុន្តែវាបាត់បង់កម្ដៅយ៉ាងឆាប់ ហើយតែត្រជាក់យ៉ាងលឿន។ ចំពោះតែណាសមនឹងវា៖ ប៉សឺឡែនមិនលួចក្លិន ដូច្នេះវាសុវត្ថិភាពសម្រាប់គ្រប់យ៉ាងពីតែបៃតង ស និងលឿងឆ្ងាញ់ ដល់តែខ្មៅ និងតែអ៊ូឡុង។ កែវល្អបំផុតជាមួយតែបៃតង និងស និងតែផ្កា ដែលការមើលស្លឹកបើក និងពណ៌វិវត្តគឺជាពាក់កណ្ដាលនៃសេចក្ដីរីករាយ ការរក្សាកម្ដៅខ្សោយរបស់វាធ្វើឱ្យវាជាគូខ្សោយជាងសម្រាប់តែអ៊ូឡុង និងតែខ្មៅងងឹត ដែលត្រូវការទឹកនៅក្ដៅ។"
+    },
+    {
+     "h": "សម្ភារៈផ្លាស់ប្ដូររសជាតិ — ដីហ្សីសា និងដែក",
+     "p": "ដីហ្សីសាស្រូបក្លិន ហើយដូច្នេះជាកម្មសិទ្ធិរបស់គ្រួសារតែមួយ ភាពខ្លាំងរបស់ដែកគឺការដាំទឹក។ នៅទីបញ្ចប់ សម្ភារៈនីមួយៗមានការងាររបស់ខ្លួន៖ ភាពអព្យាក្រឹតរបស់ប៉សឺឡែនផ្ទុករសជាតិយ៉ាងស្មោះត្រង់ កែវឱ្យសេចក្ដីរីករាយនៃការមើល ហ្សីសារីកចម្រើនជាមួយតែរបស់វា និងដែកទទួលបន្ទុកទឹក។ តែណា ក្នុងបរិយាកាសណា កំណត់សម្ភារៈ។ ហ្សីសារក្សាកម្ដៅបានល្អ និងរក្សាក្លិន ដូច្នេះវាផ្គូផ្គងល្អបំផុតជាមួយតែឆុងក្ដៅ និងញឹកញាប់ — តែអ៊ូឡុង និងតែខ្មៅងងឹតដូចជាភូអ៊ែរ — ចំណែកសម្រាប់តែបៃតង និងស ដែលក្លិនឆ្ងាញ់របស់វាគឺជាចំណុចទាំងមូល ដីឥដ្ឋយកវាច្រើនពេក។ ដែកមិនពិតជាវត្ថុធាតុឆុងទាល់តែសោះ ប៉ុន្តែទឹកទន់ពីកំសៀវដែកគឺជាគ្រឹះល្អសម្រាប់គ្រួសារតែទាំងប្រាំមួយ ក្នុងកំសៀវដែកមានស្រទាប់អេណាមែលដែលប្រើសម្រាប់ឆុង តែខ្មៅ និងតែខ្មៅងងឹតឆុងខ្លាំងគឺជាគូសុវត្ថិភាពបំផុត។"
+    },
+    {
+     "h": "ទំហំ និងទម្រង់ប៉ះពាល់ពែងយ៉ាងដូចម្ដេច",
+     "p": "កំសៀវតូចរក្សាសមាមាត្រស្លឹក-ទឹកឱ្យខ្ពស់ ដោយប្រមូលក្លិន — ទម្រង់ត្រឹមត្រូវសម្រាប់ការឆុងហ្គុងហ្វូ និងការត្រាំខ្លីៗច្រើន។ កំសៀវធំឆុងបរិមាណច្រើនក្នុងពេលតែមួយសម្រាប់តុអ្នកផឹក។ ពិនិត្យព័ត៌មានលម្អិតជាក់ស្ដែងផងដែរ៖ មាត់កំសៀវដែលកាត់ខ្សែទឹកយ៉ាងស្អាត និងគម្របដែលសមល្អ សំខាន់ដូចរូបរាង។ ពែងធ្វើតាមតក្កវិជ្ជាដូចគ្នា — ពែងតូចស្ដើងប្រមូលក្លិន និងអនុញ្ញាតឱ្យអ្នកមានអារម្មណ៍សីតុណ្ហភាពនៃការក្រេបនីមួយៗ។"
+    },
+    {
+     "h": "ការជ្រើសរើសឧបករណ៍តែដំបូងរបស់អ្នក",
+     "p": "ចាប់ផ្ដើមដោយហ្គាយវ៉ាន់ប៉សឺឡែន ឬកំសៀវប៉សឺឡែនតូចប្រហែល 100–150 ml និងពែងពីរ។ សម្ភារៈអព្យាក្រឹតបង្ហាញតែគ្រប់ប្រភេទដូចដែលវាជា ហើយការថែទាំងាយស្រួល។ ប្រសិនបើការបំបែកស្លឹក និងទឹកយ៉ាងច្បាស់លាស់សំខាន់បំផុត ព្យាវអ៊ីបីគឺជាជម្រើសដំបូងល្អ ប្រសិនបើភាពសាមញ្ញមួយពែងឈ្នះ ធ្វើវាជាឧបករណ៍ត្រាំរាងកន្ត្រក។ ក្រោយមក នៅពេលពិភពតែរបស់អ្នករីកធំ ការបន្ថែមឧបករណ៍ឧទ្ទិសដូចជាកំសៀវហ្សីសាសម្រាប់គ្រួសារតែមួយ គឺជាសេចក្ដីរីករាយស្ងៀមស្ងាត់មួយនៃចំណង់ចំណូលចិត្តនេះ។"
+    },
+    {
+     "h": "ការជ្រើសរើសឧបករណ៍តែតាមបរិមាណ",
+     "p": "បរិមាណបង្កើតរសជាតិ។ សម្រាប់ការឆុងហ្គុងហ្វូតែម្នាក់ 100-150 ml ដំណើរការល្អ សម្រាប់មនុស្សពីរនាក់ 150-200 ml កំសៀវតែសម្រាប់តែខ្មៅថង់មានផាសុកភាពនៅ 400-600 ml។ ប្រើស្លឹកប្រហែល 2-3 g ក្នុងទឹក 100 ml ហើយធ្វើមាត្រដ្ឋានស្លឹកតាមទំហំឧបករណ៍ដើម្បីរក្សាកម្រិតខ្លាំងឱ្យស្មើ។ ការចាប់ផ្ដើមដោយហ្គាយវ៉ាន់មួយ ឬកំសៀវតូច ហើយបន្ថែមបំណែកសម្រាប់តែដែលអ្នកផឹកច្រើនបំផុត ជៀសវាងកំហុសថ្លៃ។"
+    }
    ]
   },
   "cat": "ware",
@@ -6274,7 +6536,8 @@ window.TEAFaiCulture = [
    "nl": "Van de mok en het thee-ei tot de gaiwan, het zisha-potje, de piao yi bei en de Franse pers — elk vat om thee te zetten, in volgorde van populariteit, plus hoe materiaal en grootte het kopje veranderen en hoe je je eerste stuk kiest.",
    "pl": "Od kubka i zaparzacza po gaiwan, dzbanek zisha, piao yi bei i prasę francuską — każde naczynie do parzenia herbaty, w kolejności popularności, a także jak materiał i rozmiar zmieniają napar oraz jak wybrać pierwszy element.",
    "sv": "Från muggen och tesilen till gaiwanen, zisha-kannan, piao yi bei och presskannan — varje kärl för att brygga te, i popularitetsordning, plus hur material och storlek förändrar koppen och hur du väljer din första pjäs.",
-   "fi": "Mukista ja hauduttimesta gaiwaniin, zisha-kannuun, piao yi beihen ja ranskalaispuristimeen — jokainen astia teen hauduttamiseen suosion järjestyksessä, plus kuinka materiaali ja koko muuttavat kupillista ja kuinka valita ensimmäinen kappaleesi."
+   "fi": "Mukista ja hauduttimesta gaiwaniin, zisha-kannuun, piao yi beihen ja ranskalaispuristimeen — jokainen astia teen hauduttamiseen suosion järjestyksessä, plus kuinka materiaali ja koko muuttavat kupillista ja kuinka valita ensimmäinen kappaleesi.",
+   "km": "ពីកែវធំ និងឧបករណ៍ត្រាំ ដល់ហ្គាយវ៉ាន់ កំសៀវហ្សីសា ព្យាវអ៊ីបី និងឧបករណ៍ចុចបារាំង — ឧបករណ៍គ្រប់ប្រភេទសម្រាប់ឆុងតែ តាមលំដាប់ប្រជាប្រិយភាព ព្រមទាំងរបៀបដែលសម្ភារៈ និងទំហំផ្លាស់ប្ដូរពែង និងរបៀបជ្រើសរើសឧបករណ៍ដំបូងរបស់អ្នក។"
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -6300,7 +6563,8 @@ window.TEAFaiCulture = [
    "nl": "Theeservies, alles ervan — Elk vat om thee te zetten",
    "pl": "Naczynia herbaciane, wszystkie — każde naczynie do parzenia herbaty",
    "sv": "Teredskap, allt — varje kärl för att brygga te",
-   "fi": "Teevälineet kaikki — jokainen astia teen hauduttamiseen"
+   "fi": "Teevälineet kaikki — jokainen astia teen hauduttamiseen",
+   "km": "ឧបករណ៍តែទាំងអស់ — ឧបករណ៍គ្រប់ប្រភេទសម្រាប់ឆុងតែ"
   }
  },
  {
@@ -6704,6 +6968,24 @@ window.TEAFaiCulture = [
      "h": "Minimaalinen aloitussetti",
      "p": "Et tarvitse täyttä gongfu-settiä kerralla. Gaiwan tai pieni kannu, pieni lasikannu reiluuskupin sijasta, kaksi tai kolme kuppia ja kulho veden keräämiseen riittävät aloittamiseen. Teetarjotin on kätevä, mutta syvä tarjotin korvaa sen hyvin. Lehtivälineet, kuten teekauha, siirtävät lehtiä murskaamatta niitä."
     }
+   ],
+   "km": [
+    {
+     "h": "ថាសតែ និងកែវចែកស្មើ",
+     "p": "ថាសតែ (ឆាផាន) គឺជាក្ដារដែលអ្វីៗទាំងអស់ស្ថិតនៅលើនោះ សាងសង់ដោយមានប្រព័ន្ធបង្ហូរ ដើម្បីឱ្យទឹកដែលចាក់លើឧបករណ៍តែហូរចុះទៅធុងខាងក្រោម។ នោះអនុញ្ញាតឱ្យអ្នកកម្ដៅ និងលាងឧបករណ៍នៅកន្លែងដែលអ្នកអង្គុយ។ កែវចែកស្មើ (ហ្គុងដាបី) គឺជាកែវតូចដែលទទួលតែដែលឆុងរួចមុនគេ ដោយធ្វើឱ្យកម្រិតខ្លាំងរបស់វាស្មើគ្នាមុនពេលបែងចែកទៅពែង ដើម្បីឱ្យពែងដំបូងដែលចាក់មានរសជាតិដូចពែងចុងក្រោយ។"
+    },
+    {
+     "h": "ពែងក្លិន និងពែងភ្លក់",
+     "p": "ពែងក្លិនគឺជាពែងខ្ពស់ចង្អៀត៖ តែត្រូវបានចាក់ចូលវាមុន រួចផ្ទេរទៅពែងភ្លក់ ហើយអ្នកធុំក្លិនក្រអូបដែលនៅសល់ក្នុងពែងក្លិនទទេ។ ពែងភ្លក់គឺជាពែងដែលអ្នកផឹកពិតប្រាកដ។ គូនេះ ដែលពេញនិយមនៅតៃវ៉ាន់ គឺជាវិធីល្អដើម្បីកោតសរសើរក្លិនជាស្រទាប់របស់តែអ៊ូឡុង។"
+    },
+    {
+     "h": "ឧបករណ៍សម្រាប់កាន់ស្លឹក",
+     "p": "ចានដាក់ស្លឹកតែ (ឆាហឺ) គឺជាចានរាងស្លាបព្រាតូចសម្រាប់បង្ហាញស្លឹកស្ងួតដល់ភ្ញៀវ និងនាំវាចូលកំសៀវ ចំណែកស្លាបព្រាតែ (ឆាហ្សឺ) វាស់ និងផ្លាស់ទីស្លឹក។ ម្ជុលតែសម្អាតស្លឹកជាប់ក្នុងមាត់កំសៀវ ហើយដង្កៀបត្រូវបានប្រើសម្រាប់កាន់ស្លឹក និងពែងក្ដៅ។ ឧបករណ៍នីមួយៗតូច ប៉ុន្តែជាមួយគ្នាវារក្សាតុឱ្យស្អាត និងមិនប្រញាប់។"
+    },
+    {
+     "h": "ឈុតចាប់ផ្ដើមអប្បបរមា",
+     "p": "អ្នកមិនត្រូវការឈុតហ្គុងហ្វូពេញលេញភ្លាមៗទេ។ ហ្គាយវ៉ាន់ ឬកំសៀវតូច កែវតូចមួយជំនួសពែងចែកស្មើ ពែងពីរ ឬបី និងចានមួយដើម្បីទទួលទឹក គ្រប់គ្រាន់ដើម្បីចាប់ផ្ដើម។ ថាសតែមានភាពងាយស្រួល ប៉ុន្តែថាសជ្រៅជំនួសបានល្អ។ ឧបករណ៍ស្លឹកដូចជាស្លាបព្រាតែផ្លាស់ទីស្លឹកដោយមិនកិនវា។"
+    }
    ]
   },
   "cat": "ware",
@@ -6739,7 +7021,8 @@ window.TEAFaiCulture = [
    "nl": "Theeblad, eerlijkheidskan, aromakopje en proefkopje, theehouder en theenaald — deze gids legt elk hulpmiddel op de gongfu-theetafel uit en laat zien hoe je thuis een eenvoudige versie samenstelt.",
    "pl": "Taca herbaciana, dzbanek sprawiedliwości, czarka aromatyczna i czarka do degustacji, pojemnik na herbatę i igła herbaciana — przewodnik wyjaśnia każde narzędzie na stole gongfu i pokazuje, jak złożyć prostą wersję w domu.",
    "sv": "Tebricka, rättvisekanna, doftkopp och smakkopp, tehållare och tenål — den här guiden förklarar varje redskap på gongfu-tebordet och visar hur man sätter ihop en enkel version hemma.",
-   "fi": "Teetarjotin, reiluuskannu, tuoksukuppi ja maistelukuppi, teenpidike ja teeneula — tämä opas selittää jokaisen välineen gongfu-teepöydällä ja näyttää, kuinka koota yksinkertainen versio kotona."
+   "fi": "Teetarjotin, reiluuskannu, tuoksukuppi ja maistelukuppi, teenpidike ja teeneula — tämä opas selittää jokaisen välineen gongfu-teepöydällä ja näyttää, kuinka koota yksinkertainen versio kotona.",
+   "km": "ថាសតែ កែវចែកស្មើ ពែងក្លិន និងពែងភ្លក់ ចានដាក់ស្លឹកតែ និងម្ជុលតែ — មគ្គុទ្ទេសក៍នេះពន្យល់ឧបករណ៍នីមួយៗនៅលើតុតែហ្គុងហ្វូ និងបង្ហាញរបៀបរៀបចំប្រភេទសាមញ្ញនៅផ្ទះ។"
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -6767,7 +7050,8 @@ window.TEAFaiCulture = [
    "nl": "De gongfu-theeset — Namen en rollen van elk hulpmiddel",
    "pl": "Zestaw do herbaty gongfu — nazwy i role każdego narzędzia",
    "sv": "Gongfu-tesetet — varje redskaps namn och roll",
-   "fi": "Gongfu-teesetti — jokaisen välineen nimet ja roolit"
+   "fi": "Gongfu-teesetti — jokaisen välineen nimet ja roolit",
+   "km": "ឈុតតែហ្គុងហ្វូ — ឈ្មោះ និងតួនាទីរបស់ឧបករណ៍នីមួយៗ"
   }
  },
  {
@@ -8653,6 +8937,81 @@ window.TEAFaiCulture = [
      "h": "Karkeat hapettumisalueet",
      "p": "Hapettuminen kuvataan usein karkeasti vihreäksi teeksi 0 %, valkoiseksi 5–10 %, keltaiseksi 10–20 %, oolongiksi 10–70 % ja mustaksi 80–100 %. Nämä ovat likimääräisiä ohjeita, jotka vaihtelevat valmistajan ja alueen mukaan, ja tumma tee luokitellaan mikrobisen jälkikäymisen eikä hapettumisen perusteella. Oolongin sisällä tuoreet tuoksuvat tyylit hapettuvat kevyesti, kun taas Oriental Beauty hapettuu paljon enemmän."
     }
+   ],
+   "km": [
+    {
+     "h": "ទាំងអស់ពីដើមតែមួយ",
+     "p": "តែដែលមើលទៅខុសគ្នាទាំងស្រុង — តែបៃតង តែខ្មៅ តែអ៊ូឡុង — ទាំងអស់ចាប់ផ្ដើមនៅកន្លែងតែមួយ៖ ស្លឹកនៃប្រភេទមួយ Camellia sinensis។ ពូជ ដី និងរដូវបេះ ទាំងអស់បង្កើតរសជាតិ ប៉ុន្តែអ្វីដែលកំណត់ថាស្លឹកមួយក្លាយជាតែប្រភេទណា គឺជាចម្បងរបៀបដែលវាត្រូវបានកែច្នៃបន្ទាប់ពីប្រមូលផល។"
+    },
+    {
+     "h": "ការកត់សុីគឺជាកូនសោ",
+     "p": "នៅពេលស្លឹកត្រូវបានបេះ ការកត់សុីចាប់ផ្ដើមនៅពេលសមាសធាតុខាងក្នុងវាមានប្រតិកម្មជាមួយខ្យល់។ តែបៃតងបញ្ឈប់នេះឆាប់ដោយការចំហុយ ឬការលីងក្នុងខ្ទះ ដោយរក្សាលក្ខណៈស្រស់បៃតងរបស់វា តែខ្មៅត្រូវបានរមូរ និងកត់សុីពេញលេញ ដែលឱ្យវាពណ៌ក្រហម-ត្នោត និងរសជាតិជ្រៅជាង។ តែអ៊ូឡុងឈប់នៅកន្លែងណាមួយនៅកណ្ដាល ដែលជាមូលហេតុវាត្រូវបានហៅថាកត់សុីដោយផ្នែក។"
+    },
+    {
+     "h": "ប្រាំមួយប្រភេទដោយសង្ខេប",
+     "p": "តែសត្រូវបានកែច្នៃតិចបំផុត — ពន្លកខ្ចីគ្រាន់តែទុកឱ្យស្រពោន និងស្ងួត ដូច្នេះវាកត់សុីតែបន្តិច។ តែ​លឿងធ្វើដូចតែបៃតងច្រើន ប៉ុន្តែបន្ថែមជំហានគរស្លឹកសើម ដែលធ្វើឱ្យរសជាតិទន់។ តែខ្មៅងងឹតឆ្លងកាត់ការផ្អាប់ក្រោយដោយអតិសុខុមប្រាណបន្ទាប់ពីធ្វើរួច ដោយតែភូអ៊ែរជាឧទាហរណ៍ល្បីបំផុត។ ជាមួយគ្នា ប្រាំមួយប្រភេទគឺ តែបៃតង តែស តែ​លឿង តែអ៊ូឡុង តែខ្មៅ និងតែខ្មៅងងឹត។"
+    },
+    {
+     "h": "ហេតុអ្វីភេសជ្ជៈរុក្ខជាតិមិនមែនជា «តែ»",
+     "p": "ភេសជ្ជៈប្រចាំថ្ងៃជាច្រើនហៅថាតែ — តែស្រូវបាឡេ រ៉ូអ៊ីបូស ផ្កាខាម៉ូមីល — មិនមានស្លឹកដើមតែទាល់តែសោះ។ និយាយឱ្យច្បាស់ វាគឺជាភេសជ្ជៈរុក្ខជាតិ ឬទីសាន ដែលជាប្រភេទដាច់ដោយឡែកពីតែពិត។ នោះមិនមែនជាការវិនិច្ឆ័យលើរសជាតិរបស់វាទេ គ្រាន់តែជាភាពខុសគ្នានៃគ្រឿងផ្សំ ហើយការពិនិត្យស្លាកគឺជាទម្លាប់ល្អដែលធ្វើឱ្យពិភពតែច្បាស់ជាង។"
+    },
+    {
+     "h": "គ្រួសារនីមួយៗដោយសង្ខេប",
+     "p": "តម្លៃយោងដែលធ្លាប់បង្ហាញនៅខាងលើគ្រួសារនីមួយៗក្នុងសព្វវចនាធិប្បាយ ប្រមូលនៅទីនេះ៖ ការកត់សុី សីតុណ្ហភាពទឹក សមាមាត្រស្លឹក-ទឹក និងពេលត្រាំលើកដំបូងសម្រាប់គ្រួសារនីមួយៗ។"
+    },
+    {
+     "h": "តែបៃតង",
+     "p": [
+      "អ្វីៗទាំងអស់ត្រូវបានកំណត់ក្នុងរយៈពេល 24 ម៉ោងបន្ទាប់ពីបេះ — ការប្រណាំងនឹងពេលវេលា។",
+      "ការកត់សុី 0% · ទឹក 70~80℃ · ស្លឹក · ទឹក 2~3g / 200ml · ត្រាំលើកដំបូង 1 នាទី 30 វិនាទី"
+     ]
+    },
+    {
+     "h": "តែអ៊ូឡុង",
+     "p": [
+      "សិល្បៈនៃការកត់សុីពាក់កណ្ដាល៖ ការឈប់នៅចំណុចដែលអ្នកចង់បានយ៉ាងពិតប្រាកដ។",
+      "ការកត់សុី 15–70% · ទឹក 90~95℃ · ស្លឹក · ទឹក 5~7g / 200ml · ត្រាំលើកដំបូង 45 វិនាទី"
+     ]
+    },
+    {
+     "h": "តែខ្មៅ",
+     "p": [
+      "កត់សុីពេញលេញ។ ពណ៌ក្រហម និងភាពខ្លាំងដើម្បីទ្រទឹកដោះគោមកពីទីនេះ។",
+      "ការកត់សុី 80–95% · ទឹក 95~100℃ · ស្លឹក · ទឹក 3~5g / 200ml · ត្រាំលើកដំបូង 3 នាទី"
+     ]
+    },
+    {
+     "h": "តែខ្មៅងងឹត · ភូអ៊ែរ",
+     "p": [
+      "ពេលវេលាមិនមែនជាអាយុកាលរក្សាទុកនៅទីនេះទេ វាគឺជាគ្រឿងផ្សំ។",
+      "ការកត់សុី ផ្អាប់ក្រោយ · ទឹក 100℃ · ស្លឹក · ទឹក 5g / 100ml · ត្រាំលើកដំបូង 20 វិនាទី"
+     ]
+    },
+    {
+     "h": "តែស",
+     "p": [
+      "ទុកឱ្យស្រពោន និងស្ងួត — នោះជាអ្វីៗទាំងអស់ ដូច្នេះគុណភាពស្លឹកបង្ហាញដោយមិនប៉ះពាល់។",
+      "ការកត់សុី 5–10% · ទឹក 80~90℃ · ស្លឹក · ទឹក 3~4g / 200ml · ត្រាំលើកដំបូង 2 នាទី"
+     ]
+    },
+    {
+     "h": "តែ​លឿង",
+     "p": [
+      "ជំហានបន្ថែមមួយ — ការធ្វើឱ្យលឿងដោយបិទជិត — ឱ្យភាពផ្អែមទន់បំផុតនៃគ្រួសារតែប្រាំមួយ និងកម្របំផុតក្នុងចំណោមវា។",
+      "ការកត់សុី 10–20% · ទឹក 80~85℃ · ស្លឹក · ទឹក 3g / 200ml · ត្រាំលើកដំបូង 1 នាទី 30 វិនាទី"
+     ]
+    },
+    {
+     "h": "តែប្រចាំថ្ងៃ និងរុក្ខជាតិ",
+     "p": [
+      "គ្រាប់ធញ្ញជាតិ ឫស និងផ្លែឈើដុត ឬស្ងួតជំនួសដើមតែ និងផ្កា និងស្លឹកត្រាំដូចដែលវាជា — គ្មានកាហ្វេអ៊ីន តែងតែនៅដៃ។",
+      "ការកត់សុី គ្មាន · គ្មានកាហ្វេអ៊ីន · ទឹក 90~100℃ · ស្លឹក · ទឹក 3g / 200ml · ត្រាំលើកដំបូង 5 នាទី"
+     ]
+    },
+    {
+     "h": "ជួរការកត់សុីប្រហាក់ប្រហែល",
+     "p": "ការកត់សុីច្រើនតែត្រូវបានពិពណ៌នាប្រហាក់ប្រហែលថា តែបៃតង 0% តែស 5-10% តែ​លឿង 10-20% តែអ៊ូឡុង 10-70% និងតែខ្មៅ 80-100%។ ទាំងនេះគឺជាមគ្គុទ្ទេសក៍ប្រហាក់ប្រហែលដែលប្រែប្រួលតាមអ្នកធ្វើ និងតំបន់ ហើយតែខ្មៅងងឹតត្រូវបានចាត់ថ្នាក់ដោយការផ្អាប់ក្រោយដោយអតិសុខុមប្រាណ ជាជាងការកត់សុី។ នៅក្នុងតែអ៊ូឡុង រចនាបថស្រស់ក្រអូបកត់សុីស្រាល ចំណែកអូរីយ៉ង់ថលប៊ីយូទីកត់សុីច្រើនជាង។"
+    }
    ]
   },
   "cat": "basics",
@@ -8686,7 +9045,8 @@ window.TEAFaiCulture = [
    "nl": "Van groene thee tot donkere thee begint elke echte thee als een blad van dezelfde theeplant. Dit artikel legt uit hoe oxidatie en verwerking ze in zes soorten verdelen — en waarom kruideninfusies strikt genomen geen thee zijn.",
    "pl": "Od zielonej herbaty po herbatę ciemną, każda prawdziwa herbata zaczyna się jako liść tej samej rośliny herbacianej. Artykuł wyjaśnia, jak utlenianie i obróbka dzielą je na sześć rodzajów — oraz dlaczego napary ziołowe, ściśle mówiąc, nie są herbatą.",
    "sv": "Från grönt te till mörkt te börjar varje äkta te som ett blad från samma teväxt. Den här artikeln förklarar hur oxidation och tillverkning delar dem i sex typer — och varför örtinfusioner strängt taget inte är te.",
-   "fi": "Vihreästä teestä tummaan teehen jokainen aito tee alkaa saman teepensaan lehdestä. Tämä artikkeli selittää, kuinka hapettuminen ja valmistus jakavat ne kuuteen tyyppiin — ja miksi yrttihaudutukset eivät tiukasti ottaen ole teetä."
+   "fi": "Vihreästä teestä tummaan teehen jokainen aito tee alkaa saman teepensaan lehdestä. Tämä artikkeli selittää, kuinka hapettuminen ja valmistus jakavat ne kuuteen tyyppiin — ja miksi yrttihaudutukset eivät tiukasti ottaen ole teetä.",
+   "km": "ពីតែបៃតងដល់តែខ្មៅងងឹត តែពិតគ្រប់ប្រភេទចាប់ផ្ដើមជាស្លឹកនៃដើមតែតែមួយ។ អត្ថបទនេះពន្យល់ពីរបៀបដែលការកត់សុី និងការកែច្នៃបែងចែកវាទៅជាប្រាំមួយប្រភេទ — និងហេតុអ្វីភេសជ្ជៈរុក្ខជាតិមិនមែនជាតែ និយាយឱ្យច្បាស់។"
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -8714,7 +9074,8 @@ window.TEAFaiCulture = [
    "nl": "De zes soorten thee — Eén blad, veel theeën",
    "pl": "Sześć rodzajów herbaty — jeden liść, wiele herbat",
    "sv": "Teets sex typer — ett blad, många teer",
-   "fi": "Kuusi teetyyppiä — yksi lehti, monta teetä"
+   "fi": "Kuusi teetyyppiä — yksi lehti, monta teetä",
+   "km": "តែប្រាំមួយប្រភេទ — ស្លឹកមួយ តែជាច្រើន"
   }
  },
  {
@@ -9222,6 +9583,28 @@ window.TEAFaiCulture = [
      "h": "Kuinka paljon lehteä",
      "p": "Lehtimäärällä on yhtä paljon väliä kuin lämpötilalla ja ajalla. Yleinen lähtötaso on 2–3 g 200 ml:aa vettä kohti; yksi teepussi on karkeasti 2 g. Lyhyisiin, toistuviin gongfu-haudutuksiin lehti voi nousta noin 5 grammaan 100 ml:aa kohti. Jos tee maistuu heikolta, hieman lisää lehteä syventää sitä usein vähemmällä ylimääräisellä kitkeryydellä kuin pidempään hauduttaminen."
     }
+   ],
+   "km": [
+    {
+     "h": "ហេតុអ្វីសីតុណ្ហភាពផ្លាស់ប្ដូររសជាតិ",
+     "p": "ទឹកកាន់តែក្ដៅ សមាសធាតុក្នុងស្លឹករលាយកាន់តែលឿន និងពេញលេញ។ ជាពិសេសសមាសធាតុល្វីង និងចត់ចេញយ៉ាងងាយក្នុងទឹកក្ដៅខ្លាំង ដូច្នេះការចាក់ទឹកពុះលើតែធ្វើពីស្លឹកខ្ចីនាំភាពល្វីងមកខាងមុខមុនភាពផ្អែម និងអ៊ូម៉ាមី។ ទឹកត្រជាក់ពេកមានបញ្ហាផ្ទុយ៖ ក្លិន និងរសជាតិនៅជាប់ ហើយពែងមានរសជាតិរាបស្មើ។"
+    },
+    {
+     "h": "សីតុណ្ហភាពណែនាំតាមប្រភេទតែ",
+     "p": "តែបៃតងធ្វើពីស្លឹកខ្ចីជាទូទៅត្រូវបានឆុងនៅ 70–80°C ហើយតែបៃតងល្អជាងច្រើនតែត្រូវការទឹកត្រជាក់ជាងនេះទៀត។ តែស និងតែ​លឿងសមនឹង 80–90°C ចំណែកតែអ៊ូឡុងបើកល្អបំផុតក្នុងទឹកក្ដៅប្រហែល 90°C និងខ្ពស់ជាង។ តែខ្មៅ និងតែខ្មៅងងឹតមានស្លឹករឹងជាង កត់សុីច្រើនជាង ហើយត្រូវការទឹកនៅ 95–100°C ទើបតែពុះរួច ដើម្បីមានរសជាតិល្អបំផុត។"
+    },
+    {
+     "h": "ការធ្វើឱ្យទឹកត្រជាក់ដោយកែវ",
+     "p": "ការចាក់ទឹកទើបតែពុះចូលកែវធ្វើត្រជាក់ ឬឧបករណ៍ទទេ ធ្វើឱ្យសីតុណ្ហភាពរបស់វាធ្លាក់ប្រហែលដប់ដឺក្រេក្នុងការផ្ទេរនីមួយៗ។ ដោយគ្មានទែម៉ូម៉ែត្រ អ្នកអាចកែសម្រួលតាមចំនួនការផ្ទេរ ឬគ្រាន់តែទុកទឹកដោយបើកគម្របមួយរយៈខ្លី។ សម្រាប់តែបៃតង លំដាប់សុវត្ថិភាពគឺធ្វើឱ្យទឹកត្រជាក់មុន រួចចាក់វាលើស្លឹក។"
+    },
+    {
+     "h": "ច្បាប់សម្រាប់ពេលត្រាំ",
+     "p": "ចាប់ផ្ដើមខ្លី — តែណាក៏ដោយក្លាយជាល្វីង និងខ្លាំងប្រសិនបើត្រាំយូរពេក។ សម្រាប់តែឆុងច្រើនលើក ការចាក់នីមួយៗស្រង់តិចជាងលើកមុន ដូច្នេះពន្យារពេលបន្តិចជាមួយជុំនីមួយៗ ប្រហែលដប់ទៅម្ភៃវិនាទី។ ប្រសិនបើពែងមានរសជាតិខ្លាំងពេក កាត់បន្ថយពេល ខ្សោយពេក ពន្យារវា ហើយអ្នកនឹងរកឃើញស្ដង់ដាររបស់ខ្លួន។"
+    },
+    {
+     "h": "ស្លឹកប៉ុន្មាន",
+     "p": "បរិមាណស្លឹកសំខាន់ដូចសីតុណ្ហភាព និងពេលវេលា។ មូលដ្ឋានទូទៅគឺ 2-3 g ក្នុងទឹក 200 ml ថង់តែមួយប្រហែល 2 g។ សម្រាប់ការចាក់ហ្គុងហ្វូខ្លីៗដដែលៗ ស្លឹកអាចឡើងដល់ប្រហែល 5 g ក្នុង 100 ml។ ប្រសិនបើតែមានរសជាតិខ្សោយ ការបន្ថែមស្លឹកបន្តិចទៀតច្រើនតែធ្វើឱ្យវាជ្រៅដោយភាពល្វីងបន្ថែមតិចជាងការត្រាំយូរជាង។"
+    }
    ]
   },
   "cat": "basics",
@@ -9255,7 +9638,8 @@ window.TEAFaiCulture = [
    "nl": "Dezelfde thee kan volledig anders smaken afhankelijk van watertemperatuur en trektijd. Deze gids behandelt aanbevolen temperaturen per theesoort, waarom te heet water thee bitter maakt, hoe je water afkoelt met een afkoelkan en hoe je elke herhaalde trek verlengt.",
    "pl": "Ta sama herbata może smakować zupełnie inaczej w zależności od temperatury wody i czasu parzenia. Przewodnik omawia zalecane temperatury według rodzaju herbaty, dlaczego zbyt gorąca woda czyni herbatę gorzką, jak chłodzić wodę dzbankiem chłodzącym oraz jak wydłużać każde ponowne parzenie.",
    "sv": "Samma te kan smaka helt olika beroende på vattentemperatur och dragtid. Den här guiden täcker rekommenderade temperaturer efter tetyp, varför för hett vatten gör te beskt, hur man kyler vatten med en kylkanna och hur man förlänger varje ombryggning.",
-   "fi": "Sama tee voi maistua täysin erilaiselta veden lämpötilasta ja haudutusajasta riippuen. Tämä opas kattaa suositellut lämpötilat teetyypeittäin, miksi liian kuuma vesi tekee teestä kitkerää, kuinka jäähdyttää vettä jäähdytyskannulla ja kuinka pidentää jokaista uudelleenhaudutusta."
+   "fi": "Sama tee voi maistua täysin erilaiselta veden lämpötilasta ja haudutusajasta riippuen. Tämä opas kattaa suositellut lämpötilat teetyypeittäin, miksi liian kuuma vesi tekee teestä kitkerää, kuinka jäähdyttää vettä jäähdytyskannulla ja kuinka pidentää jokaista uudelleenhaudutusta.",
+   "km": "តែដូចគ្នាអាចមានរសជាតិខុសគ្នាទាំងស្រុងអាស្រ័យលើសីតុណ្ហភាពទឹក និងពេលត្រាំ។ មគ្គុទ្ទេសក៍នេះគ្របដណ្ដប់សីតុណ្ហភាពណែនាំតាមប្រភេទតែ ហេតុអ្វីទឹកក្ដៅពេកធ្វើឱ្យតែល្វីង របៀបធ្វើឱ្យទឹកត្រជាក់ដោយកែវធ្វើត្រជាក់ និងរបៀបពន្យារការត្រាំម្ដងទៀតនីមួយៗ។"
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -9283,7 +9667,8 @@ window.TEAFaiCulture = [
    "nl": "Watertemperatuur en trektijd — De basis",
    "pl": "Temperatura wody i czas parzenia — podstawy",
    "sv": "Vattentemperatur och dragtid — grunderna",
-   "fi": "Veden lämpötila ja haudutusaika — perusteet"
+   "fi": "Veden lämpötila ja haudutusaika — perusteet",
+   "km": "សីតុណ្ហភាពទឹក និងពេលត្រាំ — មូលដ្ឋាន"
   }
  },
  {
@@ -9895,6 +10280,32 @@ window.TEAFaiCulture = [
      "h": "Kofeiini numeroina",
      "p": "Kofeiini vaihtelee laajasti teen ja haudutuksen mukaan, mutta yleisesti siteeratut alueet ovat noin 40–70 mg 240 ml:n kupilliselle mustaa teetä, 20–45 mg vihreälle teelle ja 80–120 mg kahville. Matcha voi saavuttaa karkeasti 60–70 mg kulhossa, koska koko lehti nautitaan. Pidä näitä suhteellisina vertailuina, älä absoluuttisina arvoina, sillä haudutus ja yksilöllinen vaste vaihtelevat."
     }
+   ],
+   "km": [
+    {
+     "h": "បាទ/ចាស តែមានកាហ្វេអ៊ីន",
+     "p": "តែមានកាហ្វេអ៊ីនពិតប្រាកដ ទោះបីតែមួយពែងជាទូទៅមានតិចជាងកាហ្វេមួយពែងក៏ដោយ។ បរិមាណប្រែប្រួលយ៉ាងទូលំទូលាយតាមតែ និងរបៀបឆុង — ពែងឆុងខ្លាំង និងពែងឆុងស្រាលអាចខុសគ្នាច្រើន។ ដូច្នេះ «តែគ្មានកាហ្វេអ៊ីន» មិនត្រឹមត្រូវទេ «ច្រើនតែស្រាលជាងកាហ្វេ» ជិតការពិតជាង។"
+    },
+    {
+     "h": "ធីអានីនធ្វើឱ្យមានភាពខុសគ្នា",
+     "p": "តែក៏មានអាស៊ីតអាមីណូហៅថា ធីអានីន ដែលធ្វើឱ្យឥទ្ធិពលរំញោចរបស់កាហ្វេអ៊ីនស្រាល។ នោះជាមូលហេតុមនុស្សជាច្រើនមានអារម្មណ៍ផ្ដោតដោយស្ងប់បន្ទាប់ពីតែ ជាជាងភ្ញាក់យ៉ាងខ្លាំងដូចជាមួយកាហ្វេ។ ធីអានីនក៏ជាប្រភពនៃរសជាតិអ៊ូម៉ាមីឈ្ងុយ ដូច្នេះតែសម្បូរធីអានីន — ដូចជាតែបៃតងដាំក្នុងម្លប់ល្អ — ច្រើនតែមានរសជាតិជ្រៅជាងដែរ។"
+    },
+    {
+     "h": "តែណាមានកាហ្វេអ៊ីនច្រើនជាង",
+     "p": "កាហ្វេអ៊ីនច្រើនតែខ្ពស់ជាងក្នុងពន្លកខ្ចី និងស្លឹកខ្ចី ដូច្នេះតែសម្បូរពន្លក និងម៉ាចា ដែលត្រូវបានប្រើជាម្សៅស្លឹកទាំងមូល ផ្ដល់វាច្រើនជាងតាមសមាមាត្រ។ តែធ្វើពីដើម ឬស្លឹកគ្រើម និងតែដុត ច្រើនតែមានតិចជាង។ តែដូចគ្នាក៏បញ្ចេញកាហ្វេអ៊ីនច្រើនជាងនៅពេលត្រាំយូរជាងក្នុងទឹកក្ដៅជាង។"
+    },
+    {
+     "h": "ជម្រើសពេលល្ងាចល្អ",
+     "p": "ប្រសិនបើអ្នកងាយនឹងកាហ្វេអ៊ីន ហូជីឆា — ដុត និងមានកាហ្វេអ៊ីនទាបជាង — គឺជាជម្រើសពេលល្ងាចល្អក្នុងចំណោមតែពិត។ តែស្រូវបាឡេ រ៉ូអ៊ីបូស ផ្កាខាម៉ូមីល និងភេសជ្ជៈរុក្ខជាតិផ្សេងទៀតមិនមានកាហ្វេអ៊ីនទាល់តែសោះ ហើយជាជម្រើសងាយស្រួលនៅពេលយប់។ ប្រសិនបើអ្នកនៅតែចង់បានតែពិត ឆុងវាស្រាល និងតិច ហើយទុកពីរបីម៉ោងមុនពេលចូលគេង។"
+    },
+    {
+     "h": "ទេវកថានៃការចាក់លើកដំបូង",
+     "p": "ការអះអាងថាការចោលការចាក់លើកដំបូងយកកាហ្វេអ៊ីនភាគច្រើនចេញ គឺជាការបំផ្លើស។ កាហ្វេអ៊ីនមិនលាងចេញក្នុងការលាងតែម្ដងទេ វាបន្តរលាយតាមការចាក់ជាច្រើន។ ការលាងស្លឹកជាចម្បងអំពីការលាងធូលីចេញ និងការដាស់ស្លឹក — មិនមែនជាវិធីដែលអាចទុកចិត្តបានដើម្បីយកកាហ្វេអ៊ីនចេញពីតែរបស់អ្នកទេ។"
+    },
+    {
+     "h": "កាហ្វេអ៊ីនតាមតួលេខ",
+     "p": "កាហ្វេអ៊ីនប្រែប្រួលយ៉ាងទូលំទូលាយតាមតែ និងការឆុង ប៉ុន្តែជួរដែលត្រូវបានដកស្រង់ជាទូទៅគឺប្រហែល 40-70 mg សម្រាប់តែខ្មៅមួយពែង 240 ml, 20-45 mg សម្រាប់តែបៃតង និង 80-120 mg សម្រាប់កាហ្វេ។ ម៉ាចាអាចដល់ប្រហែល 60-70 mg ក្នុងមួយចាន ព្រោះស្លឹកទាំងមូលត្រូវបានប្រើ។ ចាត់ទុកទាំងនេះជាការប្រៀបធៀបតាមសមាមាត្រ មិនមែនជាតម្លៃដាច់ខាតទេ ព្រោះការឆុង និងការឆ្លើយតបបុគ្គលប្រែប្រួល។"
+    }
    ]
   },
   "cat": "basics",
@@ -9930,7 +10341,8 @@ window.TEAFaiCulture = [
    "nl": "Thee bevat ook cafeïne, maar gewoonlijk minder dan koffie, en het aminozuur theanine verzacht het effect ervan. Dit artikel legt uit welke theeën meer cafeïne bevatten, wat je 's avonds kunt drinken en de waarheid over de eerste infusie.",
    "pl": "Herbata także zawiera kofeinę, ale zwykle mniej niż kawa, a aminokwas teanina łagodzi jej działanie. Artykuł wyjaśnia, które herbaty mają więcej kofeiny, co pić wieczorem oraz prawdę o pierwszym zalaniu.",
    "sv": "Te innehåller också koffein, men vanligen mindre än kaffe, och aminosyran teanin mjukar upp dess verkan. Den här artikeln förklarar vilka teer som bär mer koffein, vad man ska dricka på kvällen och sanningen om den första bryggningen.",
-   "fi": "Tee sisältää myös kofeiinia, mutta yleensä vähemmän kuin kahvi, ja aminohappo teaniini pehmentää sen vaikutusta. Tämä artikkeli selittää, missä teissä on enemmän kofeiinia, mitä juoda illalla ja totuuden ensimmäisestä haudutuksesta."
+   "fi": "Tee sisältää myös kofeiinia, mutta yleensä vähemmän kuin kahvi, ja aminohappo teaniini pehmentää sen vaikutusta. Tämä artikkeli selittää, missä teissä on enemmän kofeiinia, mitä juoda illalla ja totuuden ensimmäisestä haudutuksesta.",
+   "km": "តែក៏មានកាហ្វេអ៊ីនដែរ ប៉ុន្តែជាធម្មតាតិចជាងកាហ្វេ ហើយអាស៊ីតអាមីណូធីអានីនធ្វើឱ្យឥទ្ធិពលរបស់វាស្រាល។ អត្ថបទនេះពន្យល់ថាតែណាមានកាហ្វេអ៊ីនច្រើនជាង អ្វីដែលត្រូវផឹកនៅពេលល្ងាច និងការពិតអំពីការចាក់លើកដំបូង។"
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -9958,7 +10370,8 @@ window.TEAFaiCulture = [
    "nl": "Cafeïne en theanine — Thee's kalme alertheid",
    "pl": "Kofeina i teanina — spokojna czujność herbaty",
    "sv": "Koffein och teanin — teets lugna vakenhet",
-   "fi": "Kofeiini ja teaniini — teen rauhallinen valppaus"
+   "fi": "Kofeiini ja teaniini — teen rauhallinen valppaus",
+   "km": "កាហ្វេអ៊ីន និងធីអានីន — ភាពប្រុងប្រយ័ត្នស្ងប់របស់តែ"
   }
  },
  {
@@ -10466,6 +10879,28 @@ window.TEAFaiCulture = [
      "h": "Kosteuden ja lämpötilan tuntu",
      "p": "Tee säilyy parhaiten kuivissa olosuhteissa, karkeasti alle 50 %:n kosteudessa, ja avattu vihreä tee tai matcha on parasta lopettaa kuukauden tai kahden sisällä. Matcha jäähdytetään usein avaamisen jälkeen, mutta anna purkin saavuttaa huoneenlämpö ennen avaamista tiivistymisen välttämiseksi. Ikääntymään tarkoitetut teet, kuten pu-erh, säilytetään erossa hajuista sulkematta ilmavirtausta kokonaan."
     }
+   ],
+   "km": [
+    {
+     "h": "របស់ប្រាំយ៉ាងដែលតែមិនចូលចិត្ត",
+     "p": "ពន្លឺធ្វើឱ្យពណ៌ និងក្លិនតែស្រអាប់ ហើយសំណើមអញ្ជើញផ្សិត និងរសជាតិមិនល្អ។ ការ�ប៉ះខ្យល់ធ្វើឱ្យការកត់សុីបន្ត និងលួចក្លិនស្រស់ ចំណែកស្លឹកស្ងួតស្រូបក្លិនជុំវិញយ៉ាងងាយ ដល់ថ្នាក់ការរក្សាទុកតែនៅជាប់គ្រឿងទេស ឬកាហ្វេនឹងធ្វើឱ្យវាខូច។ សីតុណ្ហភាពខ្ពស់ក៏ធ្វើឱ្យក្លិនស្រអាប់លឿនជាងដែរ។"
+    },
+    {
+     "h": "ធុង និងកន្លែង — មូលដ្ឋាន",
+     "p": "ច្បាប់ទូទៅគឺធុងស្រអាប់បិទជិតខ្យល់ រក្សាទុកនៅកន្លែងត្រជាក់ និងស្ងួត។ ការបែងចែកតែទៅធុងតូចៗមានន័យថា ស្តុកសំខាន់ត្រូវបានបើកមិនសូវញឹកញាប់ ដូច្នេះវានៅក្រអូបយូរជាង។ ផ្ទះបាយប្រែប្រួលសីតុណ្ហភាព និងសំណើម និងពោរពេញដោយក្លិនអាហារ ដូច្នេះទូក្នុងបន្ទប់ផ្សេងគឺជាផ្ទះល្អជាងសម្រាប់តែរបស់អ្នក។"
+    },
+    {
+     "h": "ប្រសិនបើអ្នកដាក់ក្នុងទូទឹកកក សូមប្រយ័ត្ន",
+     "p": "តែបៃតង និងតែអ៊ូឡុងឆ្ងាញ់រក្សាភាពស្រស់របស់វាយូរជាងក្នុងទូទឹកកក ដរាបណាការបិទជិតខ្យល់ពិតប្រាកដ។ ប៉ុន្តែប្រសិនបើអ្នកបើកតែត្រជាក់ភ្លាមៗ សំណើមពីខ្យល់នឹងកកលើស្លឹក ដូច្នេះទុកធុងឱ្យត្រឡប់ទៅសីតុណ្ហភាពបន្ទប់មុនពេលបើកវា។ នៅពេលបើករួច ជៀសវាងការផ្លាស់ទីតែទៅមករវាងទូទឹកកក និងធ្នើ — រក្សាវាឱ្យត្រជាក់ ហើយបញ្ចប់វាឱ្យឆាប់សមរម្យ។"
+    },
+    {
+     "h": "ប្រភេទនីមួយៗរក្សាបានយូរប៉ុន្មាន",
+     "p": "តែបៃតងផ្លាស់ប្ដូរយ៉ាងឆាប់ ដូច្នេះល្អបំផុតបញ្ចប់ក្នុងរយៈពេលពីរបីខែបន្ទាប់ពីបើក តែខ្មៅរឹងមាំជាង និងរក្សាបានល្អមួយ ឬពីរឆ្នាំ។ តែអ៊ូឡុងដុតខ្លាំងជាងរក្សាបានយូរជាងតែបៃតងជាង។ តែខ្មៅងងឹតដូចជាភូអ៊ែរគឺជាករណីលើកលែង៖ វាត្រូវបានរីករាយដោយរបៀបដែលវាផ្លាស់ប្ដូរតាមឆ្នាំនៅសីតុណ្ហភាពបន្ទប់ជាមួយលំហូរខ្យល់ខ្លះ ដូច្នេះខ្យល់ចេញចូលសំខាន់ជាងការបិទជិតខ្យល់។"
+    },
+    {
+     "h": "អារម្មណ៍សំណើម និងសីតុណ្ហភាព",
+     "p": "តែរក្សាបានល្អបំផុតក្នុងលក្ខខណ្ឌស្ងួត ប្រហែលក្រោមសំណើម 50% ហើយតែបៃតង ឬម៉ាចាដែលបើករួចល្អបំផុតបញ្ចប់ក្នុងរយៈពេលមួយ ឬពីរខែ។ ម៉ាចាច្រើនតែត្រូវបានដាក់ក្នុងទូទឹកកកបន្ទាប់ពីបើក ប៉ុន្តែទុកកំប៉ុងឱ្យដល់សីតុណ្ហភាពបន្ទប់មុនពេលបើក ដើម្បីជៀសវាងការកកសំណើម។ តែដែលមានបំណងឱ្យចាស់ ដូចជាភូអ៊ែរ ត្រូវបានរក្សាទុកឆ្ងាយពីក្លិន ដោយមិនបិទលំហូរខ្យល់ទាំងស្រុង។"
+    }
    ]
   },
   "cat": "basics",
@@ -10499,7 +10934,8 @@ window.TEAFaiCulture = [
    "nl": "Thee is kwetsbaar tegenover licht, vocht, lucht, geuren en hitte. Deze gids behandelt de basisregels om thee vers te houden, hoe je een luchtdichte container kiest, waar je op moet letten bij koelen en een gevoel van hoe lang elke soort goed blijft.",
    "pl": "Herbata jest krucha wobec światła, wilgoci, powietrza, zapachów i ciepła. Przewodnik omawia podstawowe zasady utrzymywania herbaty w świeżości, jak wybrać szczelny pojemnik, na co uważać przy chłodzeniu oraz wyczucie, jak długo przechowuje się każdy rodzaj.",
    "sv": "Te är bräckligt inför ljus, fukt, luft, lukter och värme. Den här guiden täcker grundreglerna för att hålla te fräscht, hur man väljer en lufttät behållare, vad man ska se upp med vid kylning och en känsla för hur länge varje typ håller.",
-   "fi": "Tee on hauras valon, kosteuden, ilman, hajujen ja lämmön edessä. Tämä opas kattaa perussäännöt teen tuoreena pitämiseen, kuinka valita ilmatiivis astia, mitä varoa jäähdytyksessä ja tuntuman siitä, kuinka kauan kukin tyyppi säilyy."
+   "fi": "Tee on hauras valon, kosteuden, ilman, hajujen ja lämmön edessä. Tämä opas kattaa perussäännöt teen tuoreena pitämiseen, kuinka valita ilmatiivis astia, mitä varoa jäähdytyksessä ja tuntuman siitä, kuinka kauan kukin tyyppi säilyy.",
+   "km": "តែផុយស្រួយចំពោះពន្លឺ សំណើម ខ្យល់ ក្លិន និងកម្ដៅ។ មគ្គុទ្ទេសក៍នេះគ្របដណ្ដប់ច្បាប់មូលដ្ឋានសម្រាប់រក្សាតែឱ្យស្រស់ របៀបជ្រើសរើសធុងបិទជិតខ្យល់ អ្វីដែលត្រូវប្រយ័ត្នជាមួយទូទឹកកក និងអារម្មណ៍ថាប្រភេទនីមួយៗរក្សាបានយូរប៉ុន្មាន។"
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -10527,7 +10963,8 @@ window.TEAFaiCulture = [
    "nl": "Hoe thee te bewaren — Houd weg van vijf dingen",
    "pl": "Jak przechowywać herbatę — trzymaj z dala od pięciu rzeczy",
    "sv": "Hur man förvarar te — håll borta från fem saker",
-   "fi": "Kuinka säilyttää teetä — pysy erossa viidestä asiasta"
+   "fi": "Kuinka säilyttää teetä — pysy erossa viidestä asiasta",
+   "km": "របៀបរក្សាទុកតែ — ជៀសវាងរបស់ប្រាំយ៉ាង"
   }
  },
  {
@@ -10999,6 +11436,28 @@ window.TEAFaiCulture = [
      "h": "Arviointi tuoksun perusteella",
      "p": "Tuoksu tulee ennen päivämäärää. Jos kuivat lehdet yhä haisevat itseltään ilman homeista tai ummehtunutta vivahdetta, pienen määrän hauduttaminen kertoo kunnon. Mutta lehdet, jotka paakkuuntuivat kosteudesta tai joissa näkyy hometta, tulisi hävittää päivämäärästä riippumatta. Painetut päivämäärät olettavat asianmukaisen säilytyksen, joten huono säilytys voi pilata teen ennen sen päivämäärää."
     }
+   ],
+   "km": [
+    {
+     "h": "កាលបរិច្ឆេទលក់ និងកាលបរិច្ឆេទប្រើមិនដូចគ្នាទេ",
+     "p": "ចាប់តាំងពីឆ្នាំ 2023 ប្រទេសកូរ៉េបានដាក់ស្លាកអាហារដោយកាលបរិច្ឆេទប្រើ (ប្រើប្រាស់) ជំនួសកាលបរិច្ឆេទលក់ចាស់។ កាលបរិច្ឆេទលក់សម្គាល់រយៈពេលដែលផលិតផលអាចនៅលើធ្នើសម្រាប់លក់ កាលបរិច្ឆេទប្រើសម្គាល់រយៈពេលដែលវានៅសុវត្ថិភាពក្នុងការញ៉ាំនៅពេលរក្សាទុកតាមការណែនាំ។ តែគឺជាអាហារស្ងួតដែលមានសំណើមតិចណាស់ ដូច្នេះវាមិនខូចនៅពេលកាលបរិច្ឆេទហួស — សម្រាប់តែ កាលបរិច្ឆេទបោះពុម្ពជិតរយៈពេល «រសជាតិល្អបំផុត» ជាងកាលកំណត់សុវត្ថិភាព។ ម្យ៉ាងទៀត កាលបរិច្ឆេទគឺជាមគ្គុទ្ទេសក៍ទៅពេលដែលក្លិន និងរសជាតិល្អបំផុត មិនមែនជាខ្សែដែលកំណត់ថាតើត្រូវចោលតែទេ។"
+    },
+    {
+     "h": "ប្រភេទនីមួយៗរក្សាបានយូរប៉ុន្មាន?",
+     "p": "តែបៃតង និងម៉ាចារក្សាបានរយៈពេលខ្លីបំផុត៖ ប្រហែលប្រាំមួយខែទៅមួយឆ្នាំមិនទាន់បើក និងល្អបំផុតបញ្ចប់ក្នុងរយៈពេលពីរបីខែនៅពេលបើករួច។ តែខ្មៅ ដែលកត់សុីពេញលេញរួចហើយ មានរយៈពេលយូរជាងមួយទៅពីរឆ្នាំ។ តែអ៊ូឡុងនៅប្រហែលមួយឆ្នាំ ហើយតែអ៊ូឡុងដុតខ្លាំងរក្សាបានយូរជាងនេះទៀត។ តែស និងតែខ្មៅងងឹតដូចជាភូអ៊ែរ ត្រូវបានរីករាយយ៉ាងពិតប្រាកដដោយរបៀបដែលរសជាតិរបស់វាផ្លាស់ប្ដូរតាមអាយុនៅពេលរក្សាទុកបានល្អ។ ល្បាយរុក្ខជាតិ និងផ្លែឈើបាត់បង់ក្លិនក្រអូបងាយជាង ដូច្នេះកំណត់ប្រហែលមួយឆ្នាំ។"
+    },
+    {
+     "h": "វាហួសកាលបរិច្ឆេទ — តើខ្ញុំនៅតែផឹកបានទេ?",
+     "p": "តែហួសកាលបរិច្ឆេទបោះពុម្ពជាធម្មតានៅតែអាចផឹកបាន ដរាបណាគ្មានផ្សិត និងគ្មានក្លិនចម្លែក ទោះបីក្លិននឹងខ្សោយជាង និងរសជាតិរាបស្មើជាងមុនក៏ដោយ។ ម្យ៉ាងទៀត ប្រសិនបើអ្នកឃើញផ្សិតលើស្លឹក ឬវាមានក្លិនផ្អាប់ និងសើម សូមចោលវាមិនថាកាលបរិច្ឆេទនិយាយអ្វីទេ។ តែដែលបានស្រូបសំណើមក៏សុវត្ថិភាពជាងក្នុងការចោលដែរ។ មុនពេលឆុង សូមបង្កើតទម្លាប់ធុំក្លិនស្លឹកស្ងួត និងពិនិត្យពណ៌របស់វា។"
+    },
+    {
+     "h": "មុនពេលអ្នកចោលតែចាស់",
+     "p": "ស្លឹកដែលបានបាត់បង់ក្លិនអាចទទួលបានជម្រៅដុតម្ដងទៀត ប្រសិនបើអ្នកកម្ដៅវាយឺតៗក្នុងខ្ទះស្ងួត — ហូជីឆារបស់ជប៉ុនធ្វើតាមវិធីនេះយ៉ាងពិតប្រាកដ ដោយការដុតសេនឆា។ ស្លឹកដែលរស់ឡើងវិញអាចផឹកដូចដែលវាជា ឆុងខ្លាំងសម្រាប់ធ្វើម្ហូប ឬដាក់ស្ងួតក្នុងថង់ក្រណាត់តូចជាឧបករណ៍បំបាត់ក្លិនសម្រាប់ទូស្បែកជើង និងទូទឹកកក អ្នកក៏អាចត្រាំវាចូលទឹកងូតដែរ។ ប៉ុន្តែតែមានផ្សិតមិនគួរប្រើសម្រាប់អ្វីទាំងអស់ — ចោលវាភ្លាមៗ។"
+    },
+    {
+     "h": "ការវិនិច្ឆ័យដោយក្លិន",
+     "p": "ក្លិនមកមុនកាលបរិច្ឆេទ។ ប្រសិនបើស្លឹកស្ងួតនៅតែមានក្លិនដូចខ្លួនឯង ដោយគ្មានក្លិនផ្សិត ឬផ្អាប់ ការឆុងបរិមាណតិចប្រាប់អ្នកពីស្ថានភាព។ ប៉ុន្តែស្លឹកដែលកកពីសំណើម ឬបង្ហាញផ្សិត គួរតែចោលមិនថាកាលបរិច្ឆេទទេ។ កាលបរិច្ឆេទបោះពុម្ពសន្មតការរក្សាទុកត្រឹមត្រូវ ដូច្នេះការរក្សាទុកមិនល្អអាចធ្វើឱ្យតែខូចមុនកាលបរិច្ឆេទរបស់វា។"
+    }
    ]
   },
   "cat": "basics",
@@ -11033,7 +11492,8 @@ window.TEAFaiCulture = [
    "nl": "Een datum gedrukt op de verpakking betekent niet dat de thee erin in de vuilnisbak moet. Dit artikel legt het verschil uit tussen verkoopdatum en gebruiksdatum, hoe lang de smaak van elke theesoort duurt, hoe je thee controleert die over de datum is en manieren om oudere bladeren op te gebruiken voordat je ze weggooit.",
    "pl": "Data wydrukowana na opakowaniu nie oznacza, że herbata w środku musi trafić do kosza. Artykuł wyjaśnia różnicę między datą sprzedaży a datą przydatności do spożycia, jak długo trwa smak każdego rodzaju herbaty, jak sprawdzić herbatę po dacie oraz sposoby zużycia starszych liści przed wyrzuceniem.",
    "sv": "Ett datum tryckt på förpackningen betyder inte att teet inuti måste i soporna. Den här artikeln förklarar skillnaden mellan bäst före- och sista förbrukningsdatum, hur länge smaken hos varje tetyp varar, hur man kontrollerar te som passerat datumet och sätt att använda upp äldre blad innan de slängs.",
-   "fi": "Pakkaukseen painettu päivämäärä ei tarkoita, että sisällä olevan teen täytyy mennä roskiin. Tämä artikkeli selittää eron myynti- ja käyttöajankohdan välillä, kuinka kauan kunkin teetyypin maku kestää, kuinka tarkistaa päivämääränsä ohittanut tee ja tapoja käyttää vanhemmat lehdet loppuun ennen niiden pois heittämistä."
+   "fi": "Pakkaukseen painettu päivämäärä ei tarkoita, että sisällä olevan teen täytyy mennä roskiin. Tämä artikkeli selittää eron myynti- ja käyttöajankohdan välillä, kuinka kauan kunkin teetyypin maku kestää, kuinka tarkistaa päivämääränsä ohittanut tee ja tapoja käyttää vanhemmat lehdet loppuun ennen niiden pois heittämistä.",
+   "km": "កាលបរិច្ឆេទបោះពុម្ពលើកញ្ចប់មិនមានន័យថា តែខាងក្នុងត្រូវចូលធុងសំរាមទេ។ អត្ថបទនេះពន្យល់ពីភាពខុសគ្នារវាងកាលបរិច្ឆេទលក់ និងកាលបរិច្ឆេទប្រើ រសជាតិរបស់តែប្រភេទនីមួយៗមានរយៈពេលយូរប៉ុន្មាន របៀបពិនិត្យតែហួសកាលបរិច្ឆេទ និងវិធីប្រើស្លឹកចាស់មុនពេលចោលវា។"
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -11059,7 +11519,8 @@ window.TEAFaiCulture = [
    "nl": "Thee's houdbaarheid — Moet je hem na de datum weggooien?",
    "pl": "Okres przydatności herbaty — czy wyrzucić po dacie?",
    "sv": "Teets hållbarhet — bör du slänga det efter datumet?",
-   "fi": "Teen säilyvyysaika — pitäisikö se heittää pois päivämäärän jälkeen?"
+   "fi": "Teen säilyvyysaika — pitäisikö se heittää pois päivämäärän jälkeen?",
+   "km": "អាយុកាលរក្សាទុករបស់តែ — តើអ្នកគួរចោលវាបន្ទាប់ពីកាលបរិច្ឆេទទេ?"
   }
  },
  {
@@ -11567,6 +12028,28 @@ window.TEAFaiCulture = [
      "h": "Kuinka lukea palkintoteitä",
      "p": "Kilpailupalkinto on yhden tuomaripaneelin tuomio päivänä, ei sijoitus jokaiselle makuaistille. Voittajateet ovat hyödyllinen viite alkuperälle, lajikkeelle ja taidolle, mutta hinta kantaa myös niukkuutta ja palkintolisää. Tarkista, mikä kategoria ja minkä vuoden tee voitti, tuloksen liioittelun välttämiseksi."
     }
+   ],
+   "km": [
+    {
+     "h": "The Leafies ជាអ្វី?",
+     "p": "The Leafies គឺជាការប្រកួតតែអន្តរជាតិដែលចាប់ផ្ដើមនៅឆ្នាំ 2022 ដោយ UK Tea Academy ដែលជាស្ថាប័នអប់រំតែអង់គ្លេស។ រៀងរាល់ឆ្នាំ តែរាប់រយពីជុំវិញពិភពលោកត្រូវបានចូលរួម ហើយក្រុមចៅក្រមវិជ្ជាជីវៈពីឧស្សាហកម្ម និងផ្ទៃខាងក្រោយវប្បធម៌ផ្សេងគ្នា ជ្រើសរើសអ្នកឈ្នះតាមរយៈជុំភ្លក់ដោយមិនដឹងឈ្មោះដដែលៗ។ ហាងលក់គ្រឿងទេសប្រណីតអង់គ្លេស Fortnum & Mason សហការជាមួយពានរង្វាន់ ហើយតែឈ្នះអាចទទួលបានកន្លែងនៅលើធ្នើរបស់វា ឬនៅលើម៉ឺនុយតែរសៀលរបស់វា។"
+    },
+    {
+     "h": "Best in Show 2026 — តែបៃតងចំហុយពីជប៉ុន",
+     "p": "កិត្តិយសកំពូលឆ្នាំនេះ Best in Show បានទៅតែបៃតងចំហុយ Kodama 'Special Edition' ធ្វើដោយ Horiguchi Seicha (Wakoen) នៃកាហ្គោស៊ីម៉ា ប្រទេសជប៉ុន។ ការចំហុយគឺជាវិធីជាសញ្ញាសម្គាល់ដែលតែបៃតងជប៉ុនត្រូវបានធ្វើ៖ ស្លឹកត្រូវបានធ្វើឱ្យនឹងដោយចំហាយជាជាងកម្ដៅខ្ទះ ដែលរក្សាក្លិនបៃតង និងជម្រៅឈ្ងុយរបស់វាឱ្យរស់រវើកជាពិសេស។"
+    },
+    {
+     "h": "តែខ្មៅតៃវ៉ាន់ឈានមុខ",
+     "p": "Best of Black Teas បានទៅ Mi Ying Black Tea ធ្វើដោយ Fusensen របស់តៃវ៉ាន់។ បង្កើតនៅតៃណាននៅឆ្នាំ 1985 ក្រុមហ៊ុនបានបង្កើតតែខ្មៅក្លិនទឹកឃ្មុំនេះពីស្លឹកដាំនៅហួឡៀន ភាគខាងកើតតៃវ៉ាន់។ តែតៃវ៉ាន់ក៏បានចែករំលែកពានរង្វាន់ Best of Retail Teas ហើយតៃវ៉ាន់បានយកទៅផ្ទះមេដាយមាសប្រាំពីរ ប្រាក់ 22 និងសំរឹទ្ធ 26 នៅពានរង្វាន់ឆ្នាំនេះ។ តែខ្មៅតៃវ៉ាន់ឈ្នះពានរង្វាន់កំពូលប្រភេទនេះដំបូងនៅឆ្នាំ 2024 ហើយនៅឆ្នាំ 2025 តែតៃវ៉ាន់បានបន្តឈ្នះ Best in Show ខ្លួនឯង — ជាទម្រង់ដែលនៅតែខ្លាំង។"
+    },
+    {
+     "h": "ប្រភេទផ្សេងទៀត និងពិធីខាងមុខ",
+     "p": "Best of Matcha បានទៅតែម្សៅសរីរាង្គ SAMIDORI របស់ Furukawa Seicha ពីជប៉ុន ហើយ Best of Botanicals ទៅតែ​លឿង Orchid Frost ពី Seven Teahouse នៅសហរដ្ឋអាមេរិក។ ពិធីប្រគល់ពានរង្វាន់ធ្វើឡើងនៅថ្ងៃទី 22 ខែមករា ឆ្នាំ 2027 នៅហាងសំខាន់របស់ Fortnum & Mason នៅទីក្រុងឡុងដ៍ បន្ទាប់ដោយថ្ងៃបន្ទាប់ការភ្លក់តែមេដាយមាស។"
+    },
+    {
+     "h": "របៀបអានតែពានរង្វាន់",
+     "p": "ពានរង្វាន់ប្រកួតគឺជាសេចក្ដីសម្រេចរបស់ក្រុមចៅក្រមមួយនៅថ្ងៃនោះ មិនមែនជាចំណាត់ថ្នាក់សម្រាប់គ្រប់រសជាតិទេ។ តែឈ្នះគឺជាការយោងមានប្រយោជន៍សម្រាប់ប្រភពដើម ពូជ និងសិប្បកម្ម ប៉ុន្តែតម្លៃក៏ផ្ទុកភាពកម្រ និងតម្លៃបន្ថែមពានរង្វាន់ដែរ។ ពិនិត្យថាប្រភេទណា និងតែឆ្នាំណាឈ្នះ ដើម្បីជៀសវាងការបំផ្លើសលទ្ធផល។"
+    }
    ]
   },
   "cat": "basics",
@@ -11603,7 +12086,8 @@ window.TEAFaiCulture = [
    "nl": "De resultaten zijn binnen voor The Leafies 2026, de internationale theeawards gerund door de UK Tea Academy. De hoogste eer ging naar een gestoomde groene thee uit Kagoshima, Japan, de zwarte-theeprijs naar een honinggeurende zwarte thee uit Taiwan — en Taiwan sleepte in totaal 55 medailles in de wacht, waaronder zeven gouden.",
    "pl": "Ogłoszono wyniki The Leafies 2026, międzynarodowych nagród herbacianych organizowanych przez UK Tea Academy. Najwyższe wyróżnienie trafiło do zielonej herbaty gotowanej na parze z Kagoshimy w Japonii, nagroda za czarną herbatę do czarnej herbaty o zapachu miodu z Tajwanu — a Tajwan zgarnął łącznie 55 medali, w tym siedem złotych.",
    "sv": "Resultaten är inne för The Leafies 2026, de internationella tepriserna som drivs av UK Tea Academy. Den högsta utmärkelsen gick till ett ångat grönt te från Kagoshima i Japan, svarttepriset till ett honungsdoftande svart te från Taiwan — och Taiwan sopade hem 55 medaljer totalt, inklusive sju guld.",
-   "fi": "Tulokset ovat saapuneet The Leafies 2026:lle, UK Tea Academyn järjestämille kansainvälisille teepalkinnoille. Korkein kunnia meni höyrytetylle vihreälle teelle Kagoshimasta, Japanista, mustan teen palkinto hunajantuoksuiselle mustalle teelle Taiwanista — ja Taiwan kahmi kaikkiaan 55 mitalia, mukaan lukien seitsemän kultaa."
+   "fi": "Tulokset ovat saapuneet The Leafies 2026:lle, UK Tea Academyn järjestämille kansainvälisille teepalkinnoille. Korkein kunnia meni höyrytetylle vihreälle teelle Kagoshimasta, Japanista, mustan teen palkinto hunajantuoksuiselle mustalle teelle Taiwanista — ja Taiwan kahmi kaikkiaan 55 mitalia, mukaan lukien seitsemän kultaa.",
+   "km": "លទ្ធផលបានចេញសម្រាប់ The Leafies 2026 ពានរង្វាន់តែអន្តរជាតិដែលដំណើរការដោយ UK Tea Academy។ កិត្តិយសកំពូលបានទៅតែបៃតងចំហុយពីកាហ្គោស៊ីម៉ា ប្រទេសជប៉ុន ពានរង្វាន់តែខ្មៅទៅតែខ្មៅក្លិនទឹកឃ្មុំពីតៃវ៉ាន់ — ហើយតៃវ៉ាន់បានឈ្នះមេដាយ 55 សរុប រួមទាំងមាសប្រាំពីរ។"
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -11631,7 +12115,8 @@ window.TEAFaiCulture = [
    "nl": "The Leafies 2026 — 's Werelds theeën van het jaar",
    "pl": "The Leafies 2026 — herbaty roku na świecie",
    "sv": "The Leafies 2026 — världens teer för året",
-   "fi": "The Leafies 2026 — maailman vuoden teet"
+   "fi": "The Leafies 2026 — maailman vuoden teet",
+   "km": "The Leafies 2026 — តែរបស់ឆ្នាំពិភពលោក"
   }
  },
  {
@@ -12199,6 +12684,32 @@ window.TEAFaiCulture = [
      "h": "Puristettujen muotojen lukeminen",
      "p": "Pu-erh puristetaan pyöreiksi kakuiksi (357 g on perinteinen yleinen koko), tiiliksi ja pesämäiseksi tuochaksi. Seitsemän 357 g:n kakkua niputettuna yhteen muodostavat perinteisen tongin. Pelkkä muoto ei takaa laatua; raaka-aine ja säilytyskunto muovaavat makua paljon enemmän."
     }
+   ],
+   "km": [
+    {
+     "h": "តែភូអ៊ែរជាអ្វី?",
+     "p": "តែភូអ៊ែរគឺជាតែខ្មៅងងឹតធ្វើពីដើមតែស្លឹកធំនៅខេត្តយូណាន ប្រទេសចិន។ វត្ថុធាតុដើមរបស់វាគឺម៉ាវឆា — ស្លឹកដែលត្រូវបានលីងក្នុងខ្ទះ រួចសម្ងួតក្រោមព្រះអាទិត្យ (សៃឈីង) — ហើយតែបន្តផ្លាស់ប្ដូរបន្ទាប់មកតាមរយៈការផ្អាប់ក្រោយដែលជំរុញដោយអតិសុខុមប្រាណ។ ភាគច្រើនរបស់វាត្រូវបានសង្កត់ទៅជាទម្រង់បង្រួម៖ នំមូល (ប៊ីងឆា) ឥដ្ឋ (ជួនឆា) និងទូអូឆារាងចាន។ ស៊ីស៊ួងបានណា លីនឆាង និងតំបន់ភូអ៊ែរ គឺជាតំបន់ផលិតល្បីបំផុតរបស់វា។"
+    },
+    {
+     "h": "ឆៅ និងទុំ — ទាំងពីរជាតែភូអ៊ែរពិត",
+     "p": "តែភូអ៊ែរមានពីរប្រភេទ។ តែភូអ៊ែរឆៅ (សេង) គឺម៉ាវឆាសង្កត់ ឬទុករលុង ហើយទុកឱ្យផ្លាស់ប្ដូរយឺតៗអស់ជាច្រើនឆ្នាំ។ តែភូអ៊ែរទុំ (ស៊ូ) ធ្វើដោយវ៉ូទុយ ឬ «ការគរសើម» ដែលជាវិធីបង្កើតប្រហែលឆ្នាំ 1973 នៅរោងចក្រដូចជារោងចក្រតែគុនមីង៖ ម៉ាវឆាត្រូវបានគរឡើង ប្រោះទឹក និងគ្រប ដើម្បីឱ្យការផ្អាប់ដោយអតិសុខុមប្រាណដំណើរការយ៉ាងឆាប់ ដោយនាំមកមុខប្រភេទការផ្លាស់ប្ដូរដែលតែភូអ៊ែរឆៅត្រូវការឆ្នាំដើម្បីដល់។ តែភូអ៊ែរទុំមិនមែនជាការក្លែងក្លាយ ឬច្បាប់ចម្លងទាបជាងទេ — វាជាតែភូអ៊ែរប្រភេទផ្សេងទៀត ធ្វើសម្រាប់រសជាតិរលោងជ្រៅក្នុងពេលខ្លីជាង។"
+    },
+    {
+     "h": "នៅពេល «ចាស់ជាងល្អជាង» ពិតប្រាកដ",
+     "p": "ការចាស់មានអត្ថន័យតែនៅពេលចំណុចចាប់ផ្ដើមល្អ។ ស្លឹកត្រូវតែមានសុខភាពល្អតាំងពីដំបូង ហើយតែត្រូវតែរក្សាទុកក្នុងបរិយាកាសស្អាត — មានខ្យល់ចេញចូល ប៉ុន្តែមិនសើមពេក — ដើម្បីឱ្យពេលវេលាក្លាយជារសជាតិ។ តែដែលបានទទួលក្លិនផ្សិតក្នុងឃ្លាំងក្ដៅសើម មិនក្លាយជាតែល្អមិនថាវាចាស់ប៉ុណ្ណាទេ។ វិនិច្ឆ័យដោយស្ថានភាពស្លឹក និងភាពច្បាស់នៃក្លិន និងរសជាតិក្នុងពែង មិនមែនដោយឆ្នាំបោះពុម្ពលើក្រដាសរុំ ឬទំហំលេខនៅលើស្លាកតម្លៃទេ។"
+    },
+    {
+     "h": "តើតែភូអ៊ែរពិតគួរមានក្លិនដូចផ្សិតទេ?",
+     "p": "តែភូអ៊ែរចាស់បានល្អមានក្លិនជ្រៅ និងទន់ — ដូចពុទ្រាចិន ឬផ្លែឈើស្ងួត ឈើ និងរុក្ខជាតិឱសថស្រាល។ ក្លិនផ្សិតខ្លាំងចាក់ច្រមុះ ឬក្លិនអាប់នៃបន្ទប់ក្រោមដីសើម មិនមែនជាលក្ខណៈផ្អាប់ទេ វាជាសញ្ញាថាការរក្សាទុកខុស។ ប្រសិនបើអ្នកឃើញផ្សិតពណ៌ស ឬបៃតងលើស្លឹក កុំផឹកវា — ចោលវា។ ក្លិនមិនធម្មតាបន្តិច និងតែខូច គឺជារឿងពីរផ្សេងគ្នា។"
+    },
+    {
+     "h": "ការអះអាងសម្រកទម្ងន់ និងបន្សាបជាតិពុល — ត្រូវទុកចិត្តដល់កម្រិតណា",
+     "p": "អ្នកអាចឮថាតែភូអ៊ែរមានប្រសិទ្ធភាពជាពិសេសសម្រាប់ការសម្រកទម្ងន់ ឬការបន្សាបជាតិពុល ប៉ុន្តែនៅទីបញ្ចប់ វាគឺជាតែមួយទៀតដែលមានកាហ្វេអ៊ីន មិនមែនជាថ្នាំទេ។ ពែងក្ដៅបន្ទាប់ពីអាហារគឺជាទម្លាប់ល្អ ប៉ុន្តែគ្មានតែមួយពែងណាគួររំពឹងថាដំណើរការដូចថ្នាំទេ។ ហើយការលាងលើកដំបូង ហៅថា «ការលាងតែ» មិនមែនអំពីការយកជាតិពុលចេញទេ — វាលាងធូលីចេញ និងដាស់ស្លឹកសង្កត់ជាប់ ដើម្បីឱ្យវាអាចបើក។"
+    },
+    {
+     "h": "ការអានទម្រង់បង្រួម",
+     "p": "តែភូអ៊ែរត្រូវបានបង្រួមទៅជានំមូល (357 g គឺជាទំហំទូទៅប្រពៃណី) ឥដ្ឋ និងទូអូឆារាងសំបុក។ នំ 357 g ប្រាំពីរចងជាមួយគ្នាបង្កើតជាថុងប្រពៃណី។ ទម្រង់តែមួយមុខមិនធានាគុណភាពទេ វត្ថុធាតុដើម និងស្ថានភាពរក្សាទុកបង្កើតរសជាតិច្រើនជាងឆ្ងាយ។"
+    }
    ]
   },
   "cat": "basics",
@@ -12233,7 +12744,8 @@ window.TEAFaiCulture = [
    "nl": "Pu-erh trekt meer geruchten aan dan bijna elke andere thee. Ouder is altijd beter, echte pu-erh zou naar schimmel moeten ruiken, hij werkt wonderen voor diëten en ontgiften — hoeveel daarvan is waar? Van het verschil tussen rauwe en rijpe pu-erh tot het herkennen van slecht bewaarde thee, dit artikel sorteert de mythen één voor één.",
    "pl": "Pu-erh przyciąga więcej plotek niż niemal każda inna herbata. Starsza jest zawsze lepsza, prawdziwy pu-erh powinien pachnieć pleśnią, działa cuda na odchudzanie i detoks — ile z tego jest prawdą? Od różnicy między surowym a dojrzałym pu-erh po rozpoznawanie źle przechowywanej herbaty, artykuł porządkuje mity jeden po drugim.",
    "sv": "Pu-erh drar till sig fler rykten än nästan något annat te. Äldre är alltid bättre, äkta pu-erh bör lukta mögel, det gör underverk för bantning och avgiftning — hur mycket av det är sant? Från skillnaden mellan rått och moget pu-erh till att upptäcka dåligt förvarat te sorterar den här artikeln myterna en efter en.",
-   "fi": "Pu-erh houkuttelee enemmän huhuja kuin melkein mikään muu tee. Vanhempi on aina parempi, oikean pu-erhin pitäisi haista homeelta, se tekee ihmeitä laihdutukselle ja puhdistukselle — kuinka paljon siitä on totta? Raan ja kypsän pu-erhin erosta huonosti säilytetyn teen tunnistamiseen tämä artikkeli käy myytit läpi yksi kerrallaan."
+   "fi": "Pu-erh houkuttelee enemmän huhuja kuin melkein mikään muu tee. Vanhempi on aina parempi, oikean pu-erhin pitäisi haista homeelta, se tekee ihmeitä laihdutukselle ja puhdistukselle — kuinka paljon siitä on totta? Raan ja kypsän pu-erhin erosta huonosti säilytetyn teen tunnistamiseen tämä artikkeli käy myytit läpi yksi kerrallaan.",
+   "km": "តែភូអ៊ែរទាក់ទាញពាក្យចចាមអារ៉ាមច្រើនជាងតែស្ទើរតែគ្រប់ប្រភេទផ្សេងទៀត។ ចាស់ជាងតែល្អជាង តែភូអ៊ែរពិតគួរមានក្លិនផ្សិត វាមានប្រសិទ្ធភាពអស្ចារ្យសម្រាប់ការសម្រកទម្ងន់ និងការបន្សាបជាតិពុល — តើប៉ុន្មាននៃនោះជាការពិត? ពីភាពខុសគ្នារវាងតែភូអ៊ែរឆៅ និងទុំ ដល់ការសម្គាល់តែរក្សាទុកមិនល្អ អត្ថបទនេះរៀបចំទេវកថាម្ដងមួយៗ។"
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -12259,7 +12771,8 @@ window.TEAFaiCulture = [
    "nl": "Pu-erh-thee: Mythen en feiten",
    "pl": "Herbata pu-erh: mity i fakty",
    "sv": "Pu-erh-te: myter och fakta",
-   "fi": "Pu-erh-tee: myytit ja tosiasiat"
+   "fi": "Pu-erh-tee: myytit ja tosiasiat",
+   "km": "តែភូអ៊ែរ៖ ទេវកថា និងការពិត"
   }
  },
  {
@@ -13211,6 +13724,48 @@ window.TEAFaiCulture = [
      "h": "Miksi maito muuttaa teetä",
      "p": "Maidon proteiinit ja rasva sitoutuvat teen tanniineihin pehmentäen supistavuutta ja pyöristäen tuoksua. Siksi vahvat, tanniiniset mustat teet sopivat hyvin maidon kanssa, kun taas herkät vihreät tai valkoiset teet menettävät tuoksunsa sen alla. Sokeri ei ainoastaan makeuta vaan myös laskee sitä, kuinka supistavalta tee tuntuu."
     }
+   ],
+   "km": [
+    {
+     "h": "តែទឹកដោះគោជាអ្វី — ការផ្គូផ្គងមួយ ការប្រែប្រួលគ្មានទីបញ្ចប់",
+     "p": "តែទឹកដោះគោគ្រាន់តែជាតែខ្លាំងជាមួយទឹកដោះគោ និងភាពផ្អែម ប៉ុន្តែការផ្គូផ្គងមួយនោះបានក្លាយជាភេសជ្ជៈផ្សេងគ្នាក្នុងប្រទេសនីមួយៗ។ ថាតើទឹកដោះគោចូលមុន ឬក្រោយ ថាតើវាជាទឹកដោះគោចំហុយ ឬស្រស់ ថាតើគ្រឿងទេស ឬអំបិលចូលរួម — ជម្រើសនីមួយៗផ្លាស់ប្ដូរពែងទាំងស្រុង។ ទម្រង់ចាស់បំផុតគឺតែទឹកដោះគោប្រៃរបស់ជនជាតិវាលស្មៅអាស៊ីកណ្ដាល ដែលដាំតែឥដ្ឋជាមួយទឹកដោះគោ ហើយផឹកវាស្ទើរតែជាអាហារនៅពេលតែមានតម្លៃ។ តែទឹកដោះគោហាងកាហ្វេផ្អែមសព្វថ្ងៃគ្រាន់តែជាជំពូកចុងក្រោយនៃរឿងវែងនោះ។ ច្បាប់មួយមានគ្រប់ទីកន្លែង៖ តែត្រូវតែឆុងខ្លាំងគ្រប់គ្រាន់ដើម្បីទប់នឹងទឹកដោះគោ។"
+    },
+    {
+     "h": "ហុងកុង — តែស្រោមជើងសូត្រ និងឆាឆានថេង",
+     "p": "តែទឹកដោះគោហុងកុងត្រូវបានសាងសង់លើការលាយ និងការច្រោះ។ ល្បាយតែខ្មៅដែលសាងសង់ជាចម្បងលើសីឡុងត្រូវបានឆុងខ្លាំងណាស់ រួចចាក់ទៅមកតាមថង់ក្រណាត់វែង។ ការចាក់ដដែលៗធ្វើឱ្យតែមានខ្យល់ និងធ្វើឱ្យវាយនភាពរបស់វាទន់ ហើយដោយសារក្រណាត់ប្រឡាក់តែស្រដៀងស្រោមជើង ភេសជ្ជៈទទួលបានឈ្មោះ «តែទឹកដោះគោស្រោមជើងសូត្រ»។ វាប្រើទឹកដោះគោចំហុយគ្មានជាតិផ្អែមជំនួសទឹកដោះគោស្រស់ ហើយ — ចំណុចមួយដែលច្រើនតែខកខាន — ភាពផ្អែមមកពីស្ករ មិនមែនពីទឹកដោះគោទេ សូម្បីតែជាមួយទឹកដោះគោខាប់ផ្អែម ជនជាតិហុងកុងបន្ថែមតែគ្រប់គ្រាន់សម្រាប់តួ ហើយបំពេញភាពផ្អែមដោយស្ករ។ Lan Fong Yuen ដែលបើកនៅឆ្នាំ 1952 ត្រូវបានគេទទួលស្គាល់ថាជាអ្នកត្រួសត្រាយវិធីនេះ ហើយយូអានយ៉ាង តែទឹកដោះគោប្រាំពីរផ្នែកទៅកាហ្វេបីផ្នែក គឺជាសញ្ញាសម្គាល់ផ្សេងទៀតរបស់ឆាឆានថេង។ ក្នុងហាងអាហារហុងកុង នេះនៅតែជាពែងលំនាំដើមនៃពេលព្រឹក។"
+    },
+    {
+     "h": "តៃវ៉ាន់ — កំណើតតែគុជ",
+     "p": "នៅចុងទសវត្សរ៍ 1980 តៃវ៉ាន់បាននាំតែទឹកដោះគោទៅទិសដៅខុសគ្នាទាំងស្រុង៖ តែទឹកកកក្រឡុកឱ្យមានពពុះ ហើយជូនជាមួយគុជដំឡូងមីទំពារ — តែទឹកដោះគោគុជ។ Chun Shui Tang នៅថៃចុង និង Hanlin Tea Room នៅតៃណាន ទាំងពីរអះអាងថាបានបង្កើតវា ហើយការជជែកមិនដែលត្រូវបានដោះស្រាយទេ ប៉ុន្តែអ្នកណាក៏ដោយដែលជាលើកដំបូង តែគុជបានបន្តដាក់អាណានិគមម៉ឺនុយហាងកាហ្វេទូទាំងពិភពលោក។ ការជ្រើសរើសកម្រិតផ្អែម និងទឹកកករបស់អ្នក ទុយោធំទូលាយ និងបញ្ជីគ្រឿងបន្ថែមដែលកំពុងកើនឡើង បានក្លាយជាអត្តសញ្ញាណនៃតែទឹកដោះគោតៃវ៉ាន់។ តែខ្មៅគឺជាគ្រឹះបុរាណ ទោះបីប្រភេទតែបៃតងផ្កាម្លិះ និងតែអ៊ូឡុងមានគ្រប់ទីកន្លែងក៏ដោយ។"
+    },
+    {
+     "h": "ឥណ្ឌា — ម៉ាសាឡាឆៃ ដាំជាមួយគ្រឿងទេស",
+     "p": "ឆៃឥណ្ឌាមិនត្រូវបានត្រាំទេ វាត្រូវបានដាំ។ តែខ្មៅខ្លាំងថោកដូចជា Assam CTC ចូលទៅឆ្នាំងជាមួយទឹកដោះគោ និងទឹក រួមជាមួយក្រវាញ ខ្ញី ស៊ីណាម៉ុន និងក្លាំពូ ហើយអ្វីៗទាំងអស់ត្រូវបាននាំទៅពុះខ្លាំងជាមួយគ្នា។ គ្រួសារ និងតូបនីមួយៗមានល្បាយគ្រឿងទេសរបស់ខ្លួន ហើយល្បាយនោះគឺជាសញ្ញាសម្គាល់របស់វា។ អ្នកលក់ឆៃតាមផ្លូវរក្សាឆ្នាំងរបស់គេដំណើរការពេញមួយថ្ងៃ ដោយជូនកែវតូច ឬពែងដីឥដ្ឋគ្មានស្រទាប់រលោងហៅថា គុលហាដ។ វាជាធម្មតាផ្អែមយ៉ាងច្រើន និងមានទឹកដោះគោគ្រប់គ្រាន់ដើម្បីរាប់ជាអាហារតូច។ វប្បធម៌តែដែលដាំក្នុងសម័យអាណានិគមបានជួបគ្រឿងទេសឥណ្ឌា ហើយបានក្លាយជាអ្វីថ្មីទាំងស្រុង។"
+    },
+    {
+     "h": "ថៃ និងម៉ាឡេស៊ី — ឆាយេន និងតែថារីក",
+     "p": "ឆាយេនថៃចាប់ផ្ដើមដោយតែខ្លាំងឆុងពីល្បាយតែថៃ កូរជាមួយទឹកដោះគោខាប់ផ្អែម ចាក់លើកែវពេញទឹកកក ហើយបញ្ចប់ដោយទឹកដោះគោចំហុយអណ្ដែតនៅលើ។ ពន្លឺពណ៌ទឹកក្រូចរបស់វាមកពីល្បាយថៃដែលបន្ថែមរសជាតិដូចជាវ៉ានីឡាទៅស្លឹក ហើយភាពផ្អែមសម្បូររបស់វាត្រូវបានធ្វើដើម្បីឈរនៅជាប់អាហារហឹរ។ តែថារីកម៉ាឡេស៊ី មានន័យត្រង់ថា «តែទាញ» ធ្វើដោយចាក់តែទឹកដោះគោក្ដៅទៅមករវាងឧបករណ៍ពីរពីកម្ពស់ ដែលបង្កើតពពុះ និងនាំវាទៅសីតុណ្ហភាពផឹក។ បច្ចេកទេសបានរីកចម្រើននៅតូបម៉ាម៉ាក់ដែលដំណើរការដោយអ្នកលក់មូស្លីមឥណ្ឌា ការទាញកាន់តែវែង ពពុះកាន់តែរលោងដូចសូត្រ។ ភេសជ្ជៈទាំងពីរដាក់ភាពផ្អែមជ្រៅនៃទឹកដោះគោខាប់នៅកណ្ដាល។"
+    },
+    {
+     "h": "អង់គ្លេស — ទឹកដោះគោមុន ឬតែមុន?",
+     "p": "នៅអង់គ្លេស ស្ដង់ដារគឺទឹកដោះគោបន្តិចបន្ថែមទៅតែខ្មៅ — «តែ» នៅទីនោះជាធម្មតាមានន័យថាតែទឹកដោះគោ ដល់ថ្នាក់វាត្បាញយ៉ាងជ្រៅចូលជីវិតប្រចាំថ្ងៃ។ ជម្រើសរវាង MIF (ទឹកដោះគោចូលមុន) និង TIF (តែចូលមុន) បានជំរុញការពិភាក្សាអស់ជាង 150 ឆ្នាំ។ Royal Society of Chemistry ធ្លាប់ណែនាំទឹកដោះគោមុន ព្រោះកាសេអ៊ីន ដែលជាប្រូតេអ៊ីនភាគច្រើនរបស់ទឹកដោះគោ ខូចទម្រង់លើស 75°C ហើយអាចផ្លាស់ប្ដូររសជាតិ។ ទោះយ៉ាងណា គ្មានចម្លើយដែលបានដោះស្រាយទេ មនុស្សភាគច្រើនគ្រាន់តែធ្វើវាតាមវិធីដែលគេធំឡើងជាមួយ។"
+    },
+    {
+     "h": "តែទឹកដោះគោរាជវង្ស និងអ័ព្ទឡុងដ៍ — តែទឹកដោះគោហាងកាហ្វេ",
+     "p": "តែទឹកដោះគោរាជវង្សជប៉ុនបានយកផ្លូវផ្ទុយពីពែងអង់គ្លេស។ ឈ្មោះត្រូវបានចុះបញ្ជី និងលក់ដោយ Lipton នៅឆ្នាំ 1965 ដំបូងជូនដោយក្រុមហ៊ុនដៃគូរបស់ Lipton នៅក្យូតូ។ ជំនួសឱ្យការត្រាំតែ និងបន្ថែមទឹកដោះគោ ទឹកបរិមាណតិចឆុងស្លឹកឱ្យខ្លាំង ទឹកដោះគោត្រូវបានបន្ថែម និងកម្ដៅជាមួយគ្នាក្នុងខ្ទះ — ឬស្លឹកត្រូវបានដាំដោយផ្ទាល់ក្នុងទឹកដោះគោ — ធ្វើភេសជ្ជៈសម្បូរ និងក្រែមជាងឆ្ងាយ។ ទោះបីឈ្មោះ វាគ្មានអ្វីពាក់ព័ន្ធនឹងរាជវង្សទេ។ អ័ព្ទឡុងដ៍កាណាដាគឺជាតែទឹកដោះគោកើតនៅហាងកាហ្វេដែលចាប់ផ្ដើមនៅវ៉ាន់ខូវើក្នុងទសវត្សរ៍ 1990៖ Earl Grey ជាមួយទឹកដោះគោចំហុយ និងស៊ីរ៉ូវ៉ានីឡា «អ័ព្ទ» គឺជាពពុះស្លេកនៃទឹកដោះគោចំហុយ។ ដើម្បីធ្វើវា ស្រោបពែងដោយស៊ីរ៉ូវ៉ានីឡា រំលាយស្ករក្នុង Earl Grey ឆុងខ្លាំង រួចចាក់ទឹកដោះគោកម្ដៅនៅទឹកដោះគោពីរផ្នែកទៅតែមួយផ្នែក ចុះដល់ផ្នែកស្មើគ្នា។ ប្រភេទដាក់ឈ្មោះតាមទីក្រុងបានធ្វើតាម ដូចជាអ័ព្ទស៊ីអាថលជាមួយទឹកដោះគោសណ្ដែក និងស៊ីរ៉ូហាស៊ែលណាត់ អ័ព្ទដាប់លីនធ្វើដោយតែព្រឹកអៀរឡង់ និងអ័ព្ទវិចតូរីយ៉ាជាមួយឡាវេនឌឺ។"
+    },
+    {
+     "h": "អំបិល និងប៊ឺ — ម៉ុងហ្គោលី និងទីបេ",
+     "p": "មិនមែនតែទឹកដោះគោទាំងអស់ផ្អែមទេ។ ស៊ូតីតសៃម៉ុងហ្គោលីគឺតែឥដ្ឋដាំជាមួយទឹកដោះគោ និងទឹក ដាក់រសជាតិដោយអំបិល ហើយពេលខ្លះពង្រឹងដោយគ្រាប់ធញ្ញជាតិដុត ឬប៊ឺ — អាហារសំខាន់កម្ដៅនៅវាលស្មៅត្រជាក់ ផឹកដូចអាហារជាងបង្អែម។ តែប៊ឺទីបេ ព៉ូឆា ធ្វើដោយក្រឡុកតែខ្លាំងជាមួយប៊ឺយ៉ាក និងអំបិលរហូតដល់ខ្លាញ់រលាយចូលគ្នា នៅកម្ពស់ខ្ពស់មនុស្សអាចផឹករាប់សិបពែងក្នុងមួយថ្ងៃ។ ក្នុងទាំងពីរ អំបិល និងខ្លាញ់សម្បូរយកកន្លែងស្ករ ជាការរំលឹកថាតែទឹកដោះគោចាប់ផ្ដើមជាអាហារចិញ្ចឹម មិនមែនជាអាហារឆ្ងាញ់ទេ។"
+    },
+    {
+     "h": "ការធ្វើវានៅផ្ទះ — រូបមន្តវីគីបី",
+     "p": "សម្រាប់វិធីហុងកុង ឆុងស្លឹកលាយខ្លាំងប្រហែលពីរដងធម្មតា ច្រោះវាទៅមកតាមក្រណាត់ ឬកញ្ច្រែងល្អិត ដាក់ទឹកដោះគោចំហុយគ្មានជាតិផ្អែមក្នុងពែងមុន ចាក់តែ​ក្ដៅលើវា ហើយធ្វើឱ្យផ្អែមដោយស្ករ។ សម្រាប់ពីរពែង ស្លឹក 12g ក្នុងទឹក 500ml ជាមួយទឹកដោះគោចំហុយ 60–70ml ក្នុងមួយពែងដំណើរការល្អ។ តែទឹកដោះគោរាជវង្សធ្វើតាមរូបមន្តដែលមានក្នុង Wikipedia និង Namu Wiki៖ នាំទឹក 80–100ml ទៅពុះក្នុងខ្ទះតូច បន្ថែមស្លឹក 4–6g រយៈពេល 2–3 នាទី ចាក់ទឹកដោះគោ 80–200ml កម្ដៅវាយឺតៗលើភ្លើងតិច ហើយយកវាចេញ និងច្រោះមុនពេលទឹកដោះគោពុះ — បន្តកូរដើម្បីកុំឱ្យទឹកដោះគោជាប់ និងឆេះ។ ប្រភេទអង់គ្លេសសាមញ្ញបំផុតត្រាំថង់តែមួយ (ស្លឹក 3g) ក្នុងទឹកពុះ 200–300ml រយៈពេល 3–4 នាទី រួចបន្ថែមទឹកដោះគោ និងស្ករ អង់គ្លេសដំណើរការប្រហែលតែប្រាំបួនផ្នែកទៅទឹកដោះគោមួយផ្នែក ចំណែករសជាតិកូរ៉េទៅពី 1:1 ដល់ 4:1។ រក្សាតែទឹកដោះគោធ្វើនៅផ្ទះក្នុងទូទឹកកក ហើយផឹកវានៅថ្ងៃតែមួយ ហើយប្រសិនបើកាហ្វេអ៊ីនរំខានអ្នក រក្សាវាទៅម៉ោងដំបូង។"
+    },
+    {
+     "h": "ហេតុអ្វីទឹកដោះគោផ្លាស់ប្ដូរតែ",
+     "p": "ប្រូតេអ៊ីន និងខ្លាញ់ទឹកដោះគោភ្ជាប់ជាមួយតានីនតែ ដោយធ្វើឱ្យភាពចត់ស្រាល និងធ្វើឱ្យក្លិនមូល។ នោះជាមូលហេតុតែខ្មៅខ្លាំងមានតានីនផ្គូផ្គងល្អជាមួយទឹកដោះគោ ចំណែកតែបៃតង ឬសឆ្ងាញ់បាត់បង់ក្លិននៅក្រោមវា។ ស្ករមិនត្រឹមតែធ្វើឱ្យផ្អែមទេ ប៉ុន្តែថែមទាំងបន្ថយភាពចត់ដែលតែមានអារម្មណ៍។"
+    }
    ]
   },
   "cat": "basics",
@@ -13248,7 +13803,8 @@ window.TEAFaiCulture = [
    "nl": "De eenvoudige combinatie van zwarte thee en melk werd Hongkongs zijdenkous-thee, Taiwans bubble tea, India's masala chai en Mongoliës gezouten melkthee. Een rondreis langs 's werelds melktheeën, hun verhalen en hoe ze thuis te maken.",
    "pl": "Proste połączenie czarnej herbaty i mleka stało się hongkońską herbatą jedwabnej pończochy, tajwańską herbatą bąbelkową, indyjskim masala chai i mongolską słoną herbatą z mlekiem. Wycieczka po herbatach z mlekiem świata, ich historiach i sposobach przygotowania w domu.",
    "sv": "Den enkla kombinationen av svart te och mjölk blev Hongkongs silkesstrumpte, Taiwans bubbelte, Indiens masala chai och Mongoliets saltade mjölkte. En rundtur bland världens mjölkteer, deras berättelser och hur man gör dem hemma.",
-   "fi": "Mustan teen ja maidon yksinkertainen pari muuttui Hongkongin silkkisukaksi, Taiwanin kuplateeksi, Intian masala chaiksi ja Mongolian suolatuksi maitoteeksi. Kierros maailman maitoteisiin, niiden tarinoihin ja siihen, kuinka tehdä niitä kotona."
+   "fi": "Mustan teen ja maidon yksinkertainen pari muuttui Hongkongin silkkisukaksi, Taiwanin kuplateeksi, Intian masala chaiksi ja Mongolian suolatuksi maitoteeksi. Kierros maailman maitoteisiin, niiden tarinoihin ja siihen, kuinka tehdä niitä kotona.",
+   "km": "ការផ្គូផ្គងសាមញ្ញនៃតែខ្មៅ និងទឹកដោះគោបានក្លាយជាតែស្រោមជើងសូត្រហុងកុង តែគុជតៃវ៉ាន់ ម៉ាសាឡាឆៃឥណ្ឌា និងតែទឹកដោះគោប្រៃម៉ុងហ្គោលី។ ដំណើរកម្សាន្តតែទឹកដោះគោពិភពលោក រឿងរបស់វា និងរបៀបធ្វើវានៅផ្ទះ។"
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -13274,7 +13830,8 @@ window.TEAFaiCulture = [
    "nl": "Melktheeën van de wereld",
    "pl": "Herbaty z mlekiem świata",
    "sv": "Världens mjölkteer",
-   "fi": "Maailman maitoteet"
+   "fi": "Maailman maitoteet",
+   "km": "តែទឹកដោះគោពិភពលោក"
   }
  },
  {
@@ -13842,6 +14399,32 @@ window.TEAFaiCulture = [
      "h": "Luokat ja hinta",
      "p": "Luokkakirjaimet kirjaavat lehtien koon ja silmujen osuuden, joten saman luokan hinta voi vaihdella suuresti alkuperän ja sadonkorjuuajan mukaan. Silmupainotteiset luokat maksavat yleensä enemmän, koska materiaali on niukkaa, mutta rikotun lehden luokat saattavat sopia juojille, jotka haluavat vahvemman kupillisen. Lue alkuperä, sadonkorjuukausi ja valmistus luokan rinnalla."
     }
+   ],
+   "km": [
+    {
+     "h": "ថ្នាក់ពិពណ៌នាទម្រង់ស្លឹក មិនមែនរសជាតិរបស់វា",
+     "p": "អក្សរនៅលើកញ្ចប់តែខ្មៅ — Orange Pekoe, FOP, BOPF — គឺជា «ថ្នាក់» ដែលបានកំណត់ក្នុងពាណិជ្ជកម្មតែអង់គ្លេស។ ថ្នាក់នៅទីនេះមិនមែនជាចំណាត់ថ្នាក់គុណភាពដូចជាខ្ពស់ មធ្យម និងទាបទេ វាគឺជាកូដសម្រាប់ទំហំស្លឹកដែលធ្វើរួច និងពន្លកខ្ចី (ចុង) ប៉ុន្មានត្រូវបានលាយចូល។ ស្លឹកទាំងមូលធំនៅខាងលើ ស្លឹកបាក់ល្អិតនៅខាងក្រោម។ «Orange» គ្មានអ្វីពាក់ព័ន្ធនឹងផ្លែឈើទេ — រឿងដែលត្រូវបានប្រាប់យ៉ាងទូលំទូលាយតាមដានវាទៅរាជវង្ស Orange ហូឡង់។"
+    },
+    {
+     "h": "ជណ្ដើរស្លឹកទាំងមូល — OP ដល់ SFTGFOP",
+     "p": "មូលដ្ឋានគឺ OP (Orange Pekoe) ថ្នាក់ស្លឹកទាំងមូលស្ដង់ដារ។ អក្សរបន្ថែមនីមួយៗលើកចំណែកពន្លក និងការយកចិត្តទុកដាក់ក្នុងការតម្រៀប។ FOP (Flowery Orange Pekoe) រួមបញ្ចូលពន្លកខ្ចី G ក្នុង GFOP គឺ Golden (ចុងមាស) T ក្នុង TGFOP គឺ Tippy (សម្បូរចុង) F ក្នុង FTGFOP គឺ Finest និង S ក្នុង SFTGFOP គឺ Special។ លេខ 1 នៅខាងក្រោយជាធម្មតាសម្គាល់ឡូត៍ល្អជាងក្នុងចម្ការមួយ។ ប៉ុន្តែជណ្ដើរនេះជាចម្បងប្រព័ន្ធឥណ្ឌា និងស្រីលង្កា — ខ្សែអក្សរវែងជាងមិនមានន័យដោយស្វ័យប្រវត្តិថាតែឆ្ងាញ់ជាងទេ។"
+    },
+    {
+     "h": "ថ្នាក់ស្លឹកបាក់ — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) គឺស្លឹកទាំងមូលបាក់តូច។ តូចជាងនេះទៀតមក BOPF (Broken Orange Pekoe Fannings) រួច Fannings រួច Dust។ ស្លឹកតូចជ្រាបលឿន និងខ្លាំង ដូច្នេះវាបំពេញថង់តែ តែទឹកដោះគោ និងតែខ្មៅ CTC។ ជំហានទាបជាងមិនមែនគុណភាពអាក្រក់ជាងទេ — វាជាការងារផ្សេងគ្នា៖ នៅពេលអ្នកចង់បានពែងខ្លាំងនៅពេលព្រឹក ស្លឹកបាក់គឺត្រឹមត្រូវយ៉ាងពិតប្រាកដ។"
+    },
+    {
+     "h": "ប្រទេសនីមួយៗសរសេរវាខុសគ្នា",
+     "p": "ថ្នាក់អក្សរទាំងនេះផ្ដោតលើ Assam និង Darjeeling ឥណ្ឌា និងតែខ្មៅស្រីលង្កា (Ceylon)។ ចិន និងតៃវ៉ាន់ដាក់សញ្ញារបស់ខ្លួន (ថ្នាក់ពិសេស ថ្នាក់ទីមួយ) និងឈ្មោះពូជ និងប្រភពដើមមុនគេ តែបៃតងត្រូវបាននិយាយដោយរដូវបេះ (មុន Qingming មុនភ្លៀង) និងពូជច្រើនជាងដោយអក្សរថ្នាក់។ នៅជប៉ុន ប្រភេទតែខ្លួនឯង — សេនឆា ហ្គ្យូគូរ៉ូ — គឺជាការចាត់ថ្នាក់។ ដូច្នេះអានថ្នាក់អក្សរជាភាសានៃតែខ្មៅ ជាពិសេសតែខ្មៅអាស៊ីខាងត្បូង។"
+    },
+    {
+     "h": "របៀបអានសញ្ញាថ្នាក់ដោយឈ្លាសវៃ",
+     "p": "នៅពេលអ្នកជួបថ្នាក់នៅលើកញ្ចប់ សូមចងចាំរបស់បីយ៉ាង។ ទីមួយ ថ្នាក់ពិពណ៌នាទម្រង់ស្លឹក មិនមែនជាការសន្យារសជាតិទេ។ ទីពីរ OP ពីរអាចមានរសជាតិខុសគ្នាខ្លាំងអាស្រ័យលើប្រភពដើម និងរដូវបេះ (ការបេះលើកដំបូង ការបេះលើកទីពីរ)។ ទីបី ផ្គូផ្គងទំហំទៅរបៀបឆុងរបស់អ្នក៖ ថ្នាក់ស្លឹកទាំងមូលសម្រាប់ការឆុងស្លឹករលុងយឺត ថ្នាក់បាក់ និង fannings សម្រាប់ពែងលឿនខ្លាំង។"
+    },
+    {
+     "h": "ថ្នាក់ និងតម្លៃ",
+     "p": "អក្សរថ្នាក់កត់ត្រាទំហំស្លឹក និងចំណែកពន្លក ដូច្នេះថ្នាក់ដូចគ្នាអាចប្រែប្រួលតម្លៃយ៉ាងខ្លាំងតាមប្រភពដើម និងពេលប្រមូលផល។ ថ្នាក់សម្បូរពន្លកច្រើនតែថ្លៃជាងព្រោះវត្ថុធាតុដើមកម្រ ប៉ុន្តែថ្នាក់ស្លឹកបាក់អាចសមនឹងអ្នកផឹកដែលចង់បានពែងខ្លាំងជាង។ អានប្រភពដើម រដូវប្រមូលផល និងការកែច្នៃជាមួយថ្នាក់។"
+    }
    ]
   },
   "cat": "basics",
@@ -13878,7 +14461,8 @@ window.TEAFaiCulture = [
    "nl": "De OP, FOP en BOPF op zwarte-theepakketten zijn geen kwaliteitsrangschikkingen — ze registreren bladgrootte en het aandeel knoppen. Hier is hoe de letters te lezen.",
    "pl": "OP, FOP i BOPF na opakowaniach czarnej herbaty nie są rankingami jakości — zapisują rozmiar liści i udział pąków. Oto jak czytać litery.",
    "sv": "OP, FOP och BOPF på svartteförpackningar är inga kvalitetsrankningar — de registrerar bladstorlek och andelen knoppar. Här är hur man läser bokstäverna.",
-   "fi": "Mustan teen pakkausten OP, FOP ja BOPF eivät ole laatusijoituksia — ne kirjaavat lehtien koon ja silmujen osuuden. Tässä on kuinka lukea kirjaimet."
+   "fi": "Mustan teen pakkausten OP, FOP ja BOPF eivät ole laatusijoituksia — ne kirjaavat lehtien koon ja silmujen osuuden. Tässä on kuinka lukea kirjaimet.",
+   "km": "OP, FOP និង BOPF នៅលើកញ្ចប់តែខ្មៅមិនមែនជាចំណាត់ថ្នាក់គុណភាពទេ — វាកត់ត្រាទំហំស្លឹក និងចំណែកពន្លក។ នេះជារបៀបអានអក្សរ។"
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -13904,7 +14488,8 @@ window.TEAFaiCulture = [
    "nl": "Theegraden lezen — Wat zijn Orange Pekoe en BOPF?",
    "pl": "Czytanie klas herbaty — czym są Orange Pekoe i BOPF?",
    "sv": "Att läsa teklasser — vad är Orange Pekoe och BOPF?",
-   "fi": "Teeluokkien lukeminen — mitä ovat Orange Pekoe ja BOPF?"
+   "fi": "Teeluokkien lukeminen — mitä ovat Orange Pekoe ja BOPF?",
+   "km": "ការអានថ្នាក់តែ — Orange Pekoe និង BOPF ជាអ្វី?"
   }
  },
  {
