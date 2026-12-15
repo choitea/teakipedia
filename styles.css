@@ -1264,6 +1264,7 @@ a {
 }
 
 .field input[type="text"],
+.field input[type="search"],
 .field textarea,
 .field select {
   width: 100%;
@@ -1284,6 +1285,10 @@ a {
   background-position: right 11px center;
   background-size: 15px;
   padding-right: 34px;
+}
+
+.field .subject-search {
+  margin-bottom: 8px;
 }
 
 .field textarea {

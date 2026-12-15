@@ -8802,6 +8802,46 @@
       "</button>";
   }
 
+  /* 차·티백 고르는 목록 — 검색창에 입력하면 이름·별칭이 맞는 것만 남겨
+     긴 스크롤 없이 바로 고를 수 있게 합니다. 이미 고른 항목은 검색 결과에
+     없어도 맨 위에 남겨 선택이 사라지지 않게 합니다. */
+  function renderPostSubjectOptions() {
+    var sel = $("#postSubject");
+    if (!sel) return;
+    var prev = sel.value;
+    var search = $("#postSubjectSearch");
+    var q = search ? String(search.value || "").trim().toLowerCase().replace(/\s+/g, "") : "";
+    function match(text) {
+      if (!q) return true;
+      return String(text || "").toLowerCase().replace(/\s+/g, "").indexOf(q) !== -1;
+    }
+    var html = '<option value="">' + esc(t("comm.subjectNone")) + "</option>";
+    var prevKept = !prev;
+    orderedGroups().forEach(function (g) {
+      var opts = "";
+      sortedTeas(g.id).forEach(function (tea) {
+        var value = "tea:" + tea.id;
+        if (value === prev) prevKept = true;
+        if (value === prev || match(tea.name) || match(D.searchText ? D.searchText(tea.id) : "")) {
+          opts += '<option value="' + esc(value) + '">' + esc(tea.name) + "</option>";
+        }
+      });
+      if (opts) html += '<optgroup label="' + esc(g.name) + '">' + opts + "</optgroup>";
+    });
+    var bagOpts = "";
+    ((FEATURE.bags && FEATURE.bags.bags) || []).forEach(function (bag) {
+      var value = "bag:" + bag.id;
+      var label = bagBrandName(bag) + " · " + l10n(bag.name);
+      if (value === prev) prevKept = true;
+      if (value === prev || match(label)) {
+        bagOpts += '<option value="' + esc(value) + '">' + esc(label) + "</option>";
+      }
+    });
+    if (bagOpts) html += '<optgroup label="' + esc(t("comm.subjectBag")) + '">' + bagOpts + "</optgroup>";
+    sel.innerHTML = html;
+    sel.value = prevKept ? prev || "" : "";
+  }
+
   function renderPostForm() {
     var typeWrap = $("#postTypeChips");
     if (!typeWrap) return;
@@ -8837,24 +8877,11 @@
       flavorWrap.innerHTML = flavorRadarHtml(commState.radar, true);
     }
 
-    var sel = $("#postSubject");
-    if (sel) {
-      var prev = sel.value;
-      var html = '<option value="">' + esc(t("comm.subjectNone")) + "</option>";
-      orderedGroups().forEach(function (g) {
-        html += '<optgroup label="' + esc(g.name) + '">';
-        sortedTeas(g.id).forEach(function (tea) {
-          html += '<option value="tea:' + esc(tea.id) + '">' + esc(tea.name) + "</option>";
-        });
-        html += "</optgroup>";
-      });
-      html += '<optgroup label="' + esc(t("comm.subjectBag")) + '">';
-      ((FEATURE.bags && FEATURE.bags.bags) || []).forEach(function (bag) {
-        html += '<option value="bag:' + esc(bag.id) + '">' + esc(bagBrandName(bag) + " · " + l10n(bag.name)) + "</option>";
-      });
-      html += "</optgroup>";
-      sel.innerHTML = html;
-      sel.value = prev || "";
+    renderPostSubjectOptions();
+    var subjectSearch = $("#postSubjectSearch");
+    if (subjectSearch && !subjectSearch.dataset.bound) {
+      subjectSearch.dataset.bound = "1";
+      subjectSearch.addEventListener("input", renderPostSubjectOptions);
     }
   }
 
