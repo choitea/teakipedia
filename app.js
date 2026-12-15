@@ -3223,7 +3223,7 @@
   /* 관능 평가표 — 회원 시음 리뷰(커뮤니티)의 향·맛 평가 평균을
      차 상세의 보관·구매 다음, 연관 차종 앞에 보여 줍니다.
      향 먼저, 그 다음 맛. 서버 글은 늦게 도착할 수 있어 도착하면 다시 채웁니다. */
-  function sensoryHtml(item) {
+  function sensoryData(item) {
     var hiddenIds = loadHidden();
     var seen = {}, sum = {}, count = 0;
     allPosts().forEach(function (post) {
@@ -3251,9 +3251,13 @@
       : (lang === "ko"
           ? "아직 회원 평가가 없어요. 시음 리뷰에서 향과 맛을 평가하면 평균이 여기에 나타납니다."
           : "No member reviews yet. Rate aroma and taste in a tasting review and the average will appear here.");
-    return '<div class="detail sensory-detail"><h4>' + esc(title) + "</h4>" +
-      flavorRadarHtml(avg, false, null, true) +
-      '<p class="sensory-note">' + esc(note) + "</p></div>";
+    return { avg: avg, count: count, title: title, note: note };
+  }
+  function sensoryHtml(item) {
+    var data = sensoryData(item);
+    return '<div class="detail sensory-detail"><h4>' + esc(data.title) + "</h4>" +
+      flavorRadarHtml(data.avg, false, null, true) +
+      '<p class="sensory-note">' + esc(data.note) + "</p></div>";
   }
   function fillSensory(card) {
     if (!card) return;
@@ -3384,11 +3388,23 @@
       ? document.fonts.ready.catch(function () {})
       : Promise.resolve();
 
-    Promise.all([loadPhoto(item.photo), fontsPromise].concat(
+    /* 관능 평가표 평균에 서버 시음 리뷰까지 들어가도록, 저장 전에
+       서버 글을 한 번 받아 둡니다(늦어지면 4초까지만 기다립니다). */
+    var remotePromise = Promise.resolve();
+    try {
+      var rp = loadRemotePosts();
+      if (rp && rp.then) {
+        remotePromise = Promise.race([
+          rp.catch(function () {}),
+          new Promise(function (resolve) { window.setTimeout(resolve, 4000); })
+        ]);
+      }
+    } catch (e) {}
+    Promise.all([loadPhoto(item.photo), fontsPromise, remotePromise].concat(
       rel.map(function (r) { return loadPhoto(r.tea.photo); })
     )).then(function (res) {
       var img = res[0];
-      var relImgs = res.slice(2);
+      var relImgs = res.slice(3);
       var W = 1080, PAD = 64, CW = W - PAD * 2;
       var canvas = document.createElement("canvas");
       canvas.width = W;
@@ -3422,6 +3438,15 @@
       sections.forEach(function (sec) {
         H += (sec.title ? 58 : 0) + sec.lines.length * 52 + 44;
       });
+      /* 관능 평가표 — 상세와 같은 자리(보관·구매 다음, 연관 차종 앞)에
+         향 먼저, 그 다음 맛으로 함께 저장합니다 (2026-12-15 CHOI) */
+      var sensory = item.kind === "group" ? null : sensoryData(item);
+      var sensoryNoteLines = [];
+      if (sensory) {
+        ctx.font = "400 28px " + fontStack;
+        sensoryNoteLines = canvasWrap(ctx, sensory.note, CW, 3);
+        H += 14 + 58 + 470 + 16 + sensoryNoteLines.length * 42 + 30;
+      }
       if (rel.length) {
         H += 58 + Math.ceil(rel.length / 2) * 170 - 20 + 44;
       }
@@ -3607,6 +3632,100 @@
         sec.lines.forEach(function (ln, i) { ctx.fillText(ln, textX, y + 38 + i * 52); });
         y += sec.lines.length * 52 + 30;
       });
+
+      /* 관능 평가표 — 회원 시음 리뷰 평균을 향·맛 6각형으로 함께 그립니다 */
+      if (sensory) {
+        ctx.strokeStyle = lineCol;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(PAD, y);
+        ctx.lineTo(W - PAD, y);
+        ctx.stroke();
+        y += 14;
+        ctx.fillStyle = amber;
+        ctx.font = "700 32px " + fontStack;
+        ctx.textAlign = rtl ? "right" : "left";
+        ctx.fillText(sensory.title, textX, y + 36);
+        y += 58;
+        var panelW = (CW - 20) / 2, panelH = 470;
+        RADAR_GROUPS.forEach(function (group, gi) {
+          var px = PAD + gi * (panelW + 20);
+          canvasRoundRect(ctx, px, y, panelW, panelH, 28);
+          ctx.fillStyle = paper2;
+          ctx.fill();
+          ctx.strokeStyle = lineCol;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          ctx.fillStyle = ink;
+          ctx.font = "700 34px " + fontStack;
+          ctx.textAlign = "center";
+          ctx.fillText(radarLabel(group), px + panelW / 2, y + 52);
+          var cx = px + panelW / 2, cy = y + 272, r = 128;
+          var pt = function (i, v) {
+            var ang = (-90 + i * 60) * Math.PI / 180;
+            return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
+          };
+          var poly = function (vals) {
+            ctx.beginPath();
+            vals.forEach(function (v, i) {
+              var p = pt(i, v);
+              if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]);
+            });
+            ctx.closePath();
+          };
+          for (var step = 5; step >= 1; step--) {
+            poly(group.axes.map(function () { return step; }));
+            ctx.fillStyle = "rgba(120,160,90,0.06)";
+            ctx.fill();
+            ctx.strokeStyle = lineCol;
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+          }
+          group.axes.forEach(function (a, i) {
+            var end = pt(i, 5);
+            ctx.beginPath();
+            ctx.moveTo(cx, cy);
+            ctx.lineTo(end[0], end[1]);
+            ctx.strokeStyle = lineCol;
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+          });
+          poly(group.axes.map(function (a) { return sensory.avg[a.id] || 0; }));
+          ctx.fillStyle = "rgba(104,176,64,0.38)";
+          ctx.fill();
+          ctx.strokeStyle = "#5da33a";
+          ctx.lineWidth = 3;
+          ctx.lineJoin = "round";
+          ctx.stroke();
+          group.axes.forEach(function (a, i) {
+            var v = sensory.avg[a.id] || 0;
+            var p = pt(i, v), vertex = pt(i, 5), lp, anchor;
+            ctx.beginPath();
+            ctx.arc(p[0], p[1], 6, 0, Math.PI * 2);
+            ctx.fillStyle = "#4c8c2e";
+            ctx.fill();
+            ctx.strokeStyle = "#ffffff";
+            ctx.lineWidth = 2;
+            ctx.stroke();
+            if (i === 0) { lp = [cx, vertex[1] - 18]; anchor = "center"; }
+            else if (i === 3) { lp = [cx, vertex[1] + 34]; anchor = "center"; }
+            else if (vertex[0] > cx) { lp = [vertex[0] + 12, vertex[1] + 10]; anchor = "left"; }
+            else { lp = [vertex[0] - 12, vertex[1] + 10]; anchor = "right"; }
+            var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
+            var label = radarLabel(a) + " " + vLabel;
+            ctx.font = "400 27px " + fontStack;
+            ctx.fillStyle = inkSoft;
+            ctx.textAlign = anchor;
+            ctx.fillText(label, lp[0], lp[1]);
+          });
+        });
+        y += panelH + 16;
+        ctx.fillStyle = muted;
+        ctx.font = "400 28px " + fontStack;
+        ctx.textAlign = rtl ? "right" : "left";
+        sensoryNoteLines.forEach(function (ln, i) { ctx.fillText(ln, textX, y + 30 + i * 42); });
+        y += sensoryNoteLines.length * 42 + 30;
+      }
 
       /* 연관 차종 */
       if (rel.length) {
@@ -8560,6 +8679,7 @@
      client_id 가 겹치는 서버 사본은 뺍니다. */
   var remotePosts = [];
   var remotePostsState = "idle"; /* idle | loading | done */
+  var remotePostsPromise = null;
   function rowToPost(row) {
     var type = row.post_type;
     if (["review", "bag", "question", "notice"].indexOf(type) < 0) type = "review";
@@ -8601,7 +8721,7 @@
     };
   }
   function loadRemotePosts() {
-    if (remotePostsState !== "idle") return;
+    if (remotePostsState !== "idle") return remotePostsPromise || Promise.resolve();
     if (
       !(
         window.TeaFaiSupabase &&
@@ -8610,9 +8730,9 @@
         window.TeaFaiSupabase.isConfigured()
       )
     )
-      return;
+      return Promise.resolve();
     remotePostsState = "loading";
-    window.TeaFaiSupabase.fetchPosts(100)
+    remotePostsPromise = window.TeaFaiSupabase.fetchPosts(100)
       .then(function (res) {
         remotePostsState = "done";
         if (res && res.ok && Array.isArray(res.data)) {
@@ -8630,6 +8750,7 @@
       .catch(function () {
         remotePostsState = "done";
       });
+    return remotePostsPromise;
   }
 
   function allPosts() {
