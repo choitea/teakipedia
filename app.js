@@ -1126,7 +1126,9 @@
     var show =
       guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all" && !guideState.mark;
     if (!show) {
-      /* 필터·검색 중에도 퀴즈 버튼만은 항상 보이게 (2026-12-04 CHOI: 퀴즈가 안 보인다는 지적) */
+      /* 퀴즈 버튼 줄은 전체 카테고리에서만 보이게 (2026-12-16 CHOI) */
+      if (guideState.filter !== "all") { box.hidden = true; box.innerHTML = ""; return; }
+      /* 전체에서 검색·보유 필터 중에도 퀴즈 버튼만은 보이게 */
       box.hidden = false;
       box.innerHTML =
         '<div class="begin-duo">' +
