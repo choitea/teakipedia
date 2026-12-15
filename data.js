@@ -32044,6 +32044,7 @@ window.TEAFaiData = (function () {
     "hanja": "盧",
     "sub": "Rwanda Black Tea",
     "alias": [
+      "르완다 홍차",
       "홍차 (르완다)",
       "루케리",
       "Black Tea (Rwanda)",
@@ -32088,7 +32089,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "르완다 홍차",
+      "name": "르완다 CTC",
       "oneLine": "동아프리카 고지대의 홍차로, 맥아의 고소함에 밝은 산미가 겹치고 수색이 진합니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g",
