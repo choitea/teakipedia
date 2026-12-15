@@ -3243,14 +3243,8 @@
     RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
       avg[a.id] = count ? (sum[a.id] || 0) / count : 0;
     }); });
-    var title = lang === "ko" ? "관능 평가표" : "Sensory profile";
-    var note = count
-      ? (lang === "ko"
-          ? "회원 시음 리뷰 " + count + "건의 평균입니다."
-          : "Average of " + count + (count === 1 ? " member review." : " member reviews."))
-      : (lang === "ko"
-          ? "아직 회원 평가가 없어요. 시음 리뷰에서 향과 맛을 평가하면 평균이 여기에 나타납니다."
-          : "No member reviews yet. Rate aroma and taste in a tasting review and the average will appear here.");
+    var title = radarText(15);
+    var note = count ? radarText(17).replace("{n}", count) : radarText(18);
     return { avg: avg, count: count, title: title, note: note };
   }
   function sensoryHtml(item) {
@@ -3321,27 +3315,78 @@
     ctx.closePath();
   }
 
-  /* 글자 단위로 접어 한자·한글처럼 띄어쓰기 없는 문장도 줄을 나눕니다 */
+  /* 단어 단위로 접습니다 — 영어처럼 띄어쓰기가 있는 언어는 단어 중간에서
+     끊기지 않게 하고, 한자·한글·가나·태국 문자처럼 띄어쓰기 없이 이어지는
+     글자는 글자 단위로 나눠 기존 동작을 유지합니다. 한 단어가 칸보다
+     길 때만 그 단어를 글자 단위로 나눕니다. */
   function canvasWrap(ctx, text, maxWidth, maxLines) {
-    var chars = String(text || "").split("");
+    var src = String(text || "");
+    var breakable = /[ᄀ-ᇿ⺀-⻿　-〿぀-ヿㇰ-ㇿ㐀-䶿一-鿿ꀀ-꒏가-힣豈-﫿︰-﹏＀-￯฀-๿]/;
+    /* 토큰: 공백 / 끊을 수 있는 글자 한 자 / 그 밖의 단어 조각
+       (하이픈 뒤에서는 끊을 수 있게 조각을 나눕니다) */
+    var tokens = [];
+    src.split(/(\s+)/).forEach(function (part) {
+      if (!part) return;
+      if (/^\s+$/.test(part)) { tokens.push({ s: " ", space: true }); return; }
+      var buf = "";
+      part.split("").forEach(function (ch) {
+        if (breakable.test(ch)) {
+          if (buf) { tokens.push({ s: buf }); buf = ""; }
+          tokens.push({ s: ch });
+        } else {
+          buf += ch;
+          if (ch === "-" || ch === "–" || ch === "/") {
+            tokens.push({ s: buf });
+            buf = "";
+          }
+        }
+      });
+      if (buf) tokens.push({ s: buf });
+    });
+
     var lines = [];
     var line = "";
-    for (var i = 0; i < chars.length; i++) {
-      var next = line + chars[i];
-      if (line && ctx.measureText(next).width > maxWidth) {
-        lines.push(line.replace(/\s+$/, ""));
-        line = chars[i].replace(/^\s+/, "");
-        if (lines.length === maxLines) break;
-      } else {
-        line = next;
+    var truncated = false;
+    var pushLine = function () {
+      lines.push(line.replace(/\s+$/, ""));
+      line = "";
+    };
+    for (var i = 0; i < tokens.length; i++) {
+      var tok = tokens[i];
+      if (tok.space) {
+        if (line && ctx.measureText(line + " ").width <= maxWidth) line += " ";
+        continue;
       }
+      var next = line + tok.s;
+      if (ctx.measureText(next).width <= maxWidth) { line = next; continue; }
+      if (line.replace(/\s+$/, "")) {
+        pushLine();
+        if (lines.length === maxLines) { truncated = true; break; }
+      }
+      if (ctx.measureText(tok.s).width <= maxWidth) { line = tok.s; continue; }
+      /* 칸보다 긴 단어 하나는 글자 단위로 나눕니다 */
+      var rest = tok.s;
+      while (rest && ctx.measureText(rest).width > maxWidth) {
+        var cut = rest.length - 1;
+        while (cut > 1 && ctx.measureText(rest.slice(0, cut)).width > maxWidth) cut--;
+        lines.push(rest.slice(0, cut));
+        rest = rest.slice(cut);
+        if (lines.length === maxLines) { truncated = true; break; }
+      }
+      if (truncated) break;
+      line = rest;
     }
-    if (lines.length < maxLines && line) lines.push(line);
+    if (!truncated && lines.length < maxLines && line.replace(/\s+$/, "")) pushLine();
     if (lines.length === maxLines) {
       var joined = lines.join("");
-      if (joined.replace(/\s/g, "").length < String(text || "").replace(/\s/g, "").length) {
-        var last = lines[maxLines - 1];
-        while (last && ctx.measureText(last + "…").width > maxWidth) last = last.slice(0, -1);
+      if (truncated || joined.replace(/\s/g, "").length < src.replace(/\s/g, "").length) {
+        var last = lines[maxLines - 1].replace(/\s+$/, "");
+        while (last && ctx.measureText(last + "…").width > maxWidth) {
+          last = last.replace(/\s*\S+$/, "");
+          if (last && ctx.measureText(last + "…").width > maxWidth && !/\s/.test(last)) {
+            last = last.slice(0, -1);
+          }
+        }
         lines[maxLines - 1] = last + "…";
       }
     }
@@ -3432,8 +3477,36 @@
       });
 
       var photoH = img ? 560 : 360;
+
+      /* 수치 칸 — 값이 칸 너비를 넘으면 글자를 줄이고, 그래도 넘으면
+         두 줄로 접어 옆 칸과 겹치지 않게 합니다 */
+      var facts = [
+        [t("fact.temp"), item.tempRange],
+        [t("fact.leaf"), item.leaf + " / " + item.water],
+        [t("fact.first"), fmtDur(item.steeps[0]) + (item.kind !== "group" && item.rounds ? " · " + item.rounds : "")]
+      ];
+      if (item.kind !== "group" && item.caffeine) {
+        var cf = item.caffeine;
+        facts.push([t("caf.label"), cf[0] === "none" ? t("caf.none") : t("caf." + cf[0]) + " " + cf[1] + "~" + cf[2] + "mg"]);
+      }
+      var factColW = CW / facts.length;
+      var factLayouts = facts.map(function (f) {
+        var value = String(f[1] || "");
+        var size = canvasFitFont(ctx, value, "700", 34, 26, factColW - 16);
+        ctx.font = "700 " + size + "px " + fontStack;
+        if (ctx.measureText(value).width <= factColW - 16) {
+          return { label: f[0], lines: [value], size: size };
+        }
+        ctx.font = "700 30px " + fontStack;
+        return { label: f[0], lines: canvasWrap(ctx, value, factColW - 16, 2), size: 30 };
+      });
+      var factMaxLines = factLayouts.reduce(function (m, f) {
+        return Math.max(m, f.lines.length);
+      }, 1);
+      var factRowH = 84 + (factMaxLines - 1) * 42 + 36;
+
       var H = 64 + 44 + 54 + 96 + nativeLines.length * 46 + 18 +
-        oneLines.length * 54 + 36 + 44 + 30 + 84 + 36 +
+        oneLines.length * 54 + 36 + 44 + 30 + factRowH +
         photoH + 44;
       sections.forEach(function (sec) {
         H += (sec.title ? 58 : 0) + sec.lines.length * 52 + 44;
@@ -3538,29 +3611,21 @@
       }
       y += 30;
 
-      /* 수치 네 칸 */
-      var facts = [
-        [t("fact.temp"), item.tempRange],
-        [t("fact.leaf"), item.leaf + " / " + item.water],
-        [t("fact.first"), fmtDur(item.steeps[0]) + (item.kind !== "group" && item.rounds ? " · " + item.rounds : "")]
-      ];
-      if (item.kind !== "group" && item.caffeine) {
-        var cf = item.caffeine;
-        facts.push([t("caf.label"), cf[0] === "none" ? t("caf.none") : t("caf." + cf[0]) + " " + cf[1] + "~" + cf[2] + "mg"]);
-      }
-      var colW = CW / facts.length;
-      facts.forEach(function (f, i) {
-        var x = PAD + colW * i;
+      /* 수치 네 칸 — 위에서 미리 잰 배치대로 그립니다 */
+      factLayouts.forEach(function (f, i) {
+        var x = PAD + factColW * i;
         ctx.textAlign = "left";
         ctx.fillStyle = muted;
         ctx.font = "400 27px " + fontStack;
-        var lab = canvasWrap(ctx, f[0], colW - 16, 1);
+        var lab = canvasWrap(ctx, f.label, factColW - 16, 1);
         if (lab.length) ctx.fillText(lab[0], x, y + 28);
         ctx.fillStyle = ink;
-        canvasFitFont(ctx, String(f[1] || ""), "700", 34, 24, colW - 16);
-        ctx.fillText(String(f[1] || ""), x, y + 78);
+        ctx.font = "700 " + f.size + "px " + fontStack;
+        f.lines.forEach(function (ln, j) {
+          ctx.fillText(ln, x, y + 78 + j * 42);
+        });
       });
-      y += 84 + 36;
+      y += factRowH;
 
       /* 사진 — 흰 바탕에 둥근 원 안에 찻잎 (2026-12-14 CHOI) */
       canvasRoundRect(ctx, PAD, y, CW, photoH, 36);
@@ -3782,14 +3847,30 @@
           ctx.restore();
           ctx.textAlign = "left";
           ctx.fillStyle = ink;
-          ctx.font = "700 34px " + fontStack;
-          canvasWrap(ctx, r.tea.name, relW - 166, 2).forEach(function (ln, j) {
-            ctx.fillText(ln, x + 150, ry + 58 + j * 42);
-          });
+          /* 이름이 길면 글자를 줄여 한 줄로 맞추고, 그래도 넘으면
+             두 줄로 접되 이유 문구를 그 아래로 밀어 겹치지 않게 합니다 */
+          var relTextW = relW - 166;
+          var nameSize = canvasFitFont(ctx, r.tea.name, "700", 34, 26, relTextW);
+          ctx.font = "700 " + nameSize + "px " + fontStack;
+          var nameLines, whyY;
+          if (ctx.measureText(r.tea.name).width <= relTextW) {
+            nameLines = [r.tea.name];
+            ctx.fillText(nameLines[0], x + 150, ry + 64);
+            whyY = ry + 114;
+          } else {
+            ctx.font = "700 30px " + fontStack;
+            nameLines = canvasWrap(ctx, r.tea.name, relTextW, 2);
+            nameLines.forEach(function (ln, j) {
+              ctx.fillText(ln, x + 150, ry + 50 + j * 40);
+            });
+            whyY = ry + 50 + nameLines.length * 40 + 4;
+          }
           ctx.fillStyle = amber;
-          ctx.font = "400 28px " + fontStack;
-          var why = canvasWrap(ctx, r.reasonLabel || t(r.reason), relW - 166, 1);
-          if (why.length) ctx.fillText(why[0], x + 150, ry + 122);
+          var whyText = r.reasonLabel || t(r.reason);
+          var whySize = canvasFitFont(ctx, whyText, "400", 28, 22, relTextW);
+          ctx.font = "400 " + whySize + "px " + fontStack;
+          var why = canvasWrap(ctx, whyText, relTextW, 1);
+          if (why.length) ctx.fillText(why[0], x + 150, Math.min(whyY, ry + 132));
         });
         y += Math.ceil(rel.length / 2) * 170 - 20 + 30;
       }
@@ -4715,6 +4796,9 @@
   }
 
   /* 향미 평가표 — 6각형 레이더 2개(향/맛), 중심 0 · 꼭짓점 5 */
+  /* 향미·관능 평가표 문구 — 27개 언어 전부 */
+  var RADAR_TEXT = {"ko": ["향", "맛", "꽃향", "과일향", "약초향", "탄배향", "곡물향", "허브향", "달콤한맛", "상큼한맛", "상쾌한맛", "쌉쌀한맛", "고소한맛", "감칠맛", "향미 평가", "관능 평가표", "아래 항목에서 0~5점을 눌러 주세요. 누른 점수가 위 평가표에 찍힙니다.", "회원 시음 리뷰 {n}건의 평균입니다.", "아직 회원 평가가 없어요. 시음 리뷰에서 향과 맛을 평가하면 평균이 여기에 나타납니다.", "기록할 때 향미 평가를 남겨 보세요. 평균이 여기에 모입니다."], "en": ["Aroma", "Taste", "Floral", "Fruity", "Medicinal", "Roasted", "Grainy", "Herbal", "Sweet", "Tangy", "Refreshing", "Bitter", "Nutty", "Umami", "Flavor profile", "Sensory profile", "Tap 0–5 under each item; your score appears on the chart above.", "Average of {n} member review(s).", "No member reviews yet. Rate aroma and taste in a tasting review and the average will appear here.", "Leave a flavor profile when you record. Your averages collect here."], "zh-CN": ["香气", "味道", "花香", "果香", "药草香", "焙火香", "谷物香", "草本香", "甜味", "酸爽", "清爽", "苦味", "醇香", "鲜味", "风味评价", "感官评价表", "请在下方每项点选0–5分，分数会显示在上方图表中。", "这是{n}条会员品茶评价的平均值。", "暂无会员评价。在品茶评价中为香气和味道打分，平均值会显示在这里。", "记录时留下风味评价，平均值会汇集在这里。"], "zh-TW": ["香氣", "味道", "花香", "果香", "藥草香", "焙火香", "穀物香", "草本香", "甜味", "酸爽", "清爽", "苦味", "醇香", "鮮味", "風味評價", "感官評價表", "請在下方每項點選0–5分，分數會顯示在上方圖表中。", "這是{n}則會員品茶評價的平均值。", "暫無會員評價。在品茶評價中為香氣和味道打分，平均值會顯示在這裡。", "記錄時留下風味評價，平均值會匯集在這裡。"], "ja": ["香り", "味", "花の香り", "果実の香り", "薬草の香り", "焙煎の香り", "穀物の香り", "ハーブの香り", "甘み", "爽やかな酸味", "清涼感", "苦み", "香ばしさ", "うま味", "風味評価", "官能評価表", "下の各項目で0〜5点を選んでください。点数が上の表に表示されます。", "会員テイスティングレビュー{n}件の平均です。", "まだ会員の評価がありません。テイスティングレビューで香りと味を評価すると平均がここに表示されます。", "記録のときに風味評価を残してみてください。平均がここに集まります。"], "yue": ["香氣", "味道", "花香", "果香", "藥草香", "焙火香", "穀物香", "草本香", "甜味", "酸爽", "清爽", "苦味", "醇香", "鮮味", "風味評價", "感官評價表", "喺下面每項㩒0–5分，分數會顯示喺上面張表。", "呢個係{n}則會員試茶評價嘅平均值。", "暫時未有會員評價。喺試茶評價入面俾香氣同味道評分，平均值就會喺呢度出現。", "記錄嗰陣留低風味評價，平均值會匯集喺呢度。"], "hi": ["सुगंध", "स्वाद", "फूलों जैसी", "फल जैसी", "औषधीय", "भुनी हुई", "अनाज जैसी", "जड़ी-बूटी", "मीठा", "खट्टा-ताज़ा", "ताज़गीभरा", "कड़वा", "मेवे जैसा", "उमामी", "स्वाद प्रोफ़ाइल", "संवेदी प्रोफ़ाइल", "नीचे हर मद में 0–5 चुनें; आपका स्कोर ऊपर चार्ट में दिखेगा।", "{n} सदस्य समीक्षाओं का औसत।", "अभी कोई सदस्य समीक्षा नहीं है। चखने की समीक्षा में सुगंध और स्वाद का मूल्यांकन करें, औसत यहाँ दिखेगा।", "रिकॉर्ड करते समय स्वाद प्रोफ़ाइल छोड़ें। आपके औसत यहाँ जमा होंगे।"], "th": ["กลิ่น", "รสชาติ", "ดอกไม้", "ผลไม้", "ยาสมุนไพร", "คั่ว", "ธัญพืช", "สมุนไพร", "หวาน", "เปรี้ยวสดชื่น", "สดชื่น", "ขม", "มันหอม", "อูมามิ", "การประเมินรสชาติ", "ตารางประเมินประสาทสัมผัส", "แตะ 0–5 ใต้แต่ละรายการ คะแนนจะปรากฏบนแผนภูมิด้านบน", "ค่าเฉลี่ยจากรีวิวสมาชิก {n} รายการ", "ยังไม่มีรีวิวจากสมาชิก ให้คะแนนกลิ่นและรสชาติในรีวิวชิม แล้วค่าเฉลี่ยจะปรากฏที่นี่", "ฝากการประเมินรสชาติไว้เมื่อบันทึก ค่าเฉลี่ยของคุณจะรวมอยู่ที่นี่"], "vi": ["Hương", "Vị", "Hương hoa", "Hương trái cây", "Hương dược thảo", "Hương rang", "Hương ngũ cốc", "Hương thảo mộc", "Ngọt", "Chua thanh", "Thanh mát", "Đắng", "Bùi béo", "Umami", "Đánh giá hương vị", "Bảng đánh giá cảm quan", "Chạm 0–5 dưới mỗi mục; điểm của bạn sẽ hiện trên biểu đồ phía trên.", "Trung bình của {n} đánh giá của thành viên.", "Chưa có đánh giá của thành viên. Hãy chấm hương và vị trong bài đánh giá nếm trà, điểm trung bình sẽ hiện ở đây.", "Hãy để lại đánh giá hương vị khi ghi chép. Điểm trung bình của bạn sẽ tập hợp ở đây."], "ar": ["الرائحة", "الطعم", "زهري", "فاكهي", "عشبي طبي", "محمّص", "حبوبي", "عشبي", "حلو", "حامض منعش", "منعش", "مرّ", "جوزي", "أومامي", "تقييم النكهة", "جدول التقييم الحسي", "اضغط 0–5 أسفل كل عنصر؛ ستظهر درجتك في الرسم أعلاه.", "متوسط {n} من تقييمات الأعضاء.", "لا توجد تقييمات أعضاء بعد. قيّم الرائحة والطعم في مراجعة تذوق وسيظهر المتوسط هنا.", "اترك تقييمًا للنكهة عند التسجيل. ستتجمع متوسطاتك هنا."], "ind": ["Aroma", "Rasa", "Bunga", "Buah", "Herbal obat", "Sangrai", "Biji-bijian", "Herbal", "Manis", "Asam segar", "Menyegarkan", "Pahit", "Gurih kacang", "Umami", "Profil rasa", "Tabel penilaian sensori", "Ketuk 0–5 di bawah tiap item; skor Anda muncul di bagan di atas.", "Rata-rata dari {n} ulasan anggota.", "Belum ada ulasan anggota. Nilai aroma dan rasa dalam ulasan cicip, rata-ratanya akan muncul di sini.", "Tinggalkan profil rasa saat mencatat. Rata-rata Anda terkumpul di sini."], "de": ["Aroma", "Geschmack", "Blumig", "Fruchtig", "Medizinisch", "Geröstet", "Getreidig", "Kräuterig", "Süß", "Säuerlich-frisch", "Erfrischend", "Bitter", "Nussig", "Umami", "Geschmacksprofil", "Sensorik-Tabelle", "Tippen Sie unter jedem Punkt auf 0–5; Ihre Punktzahl erscheint oben im Diagramm.", "Durchschnitt aus {n} Mitgliederbewertung(en).", "Noch keine Mitgliederbewertungen. Bewerten Sie Aroma und Geschmack in einer Verkostung, dann erscheint hier der Durchschnitt.", "Hinterlassen Sie beim Eintragen ein Geschmacksprofil. Ihre Durchschnitte sammeln sich hier."], "tur": ["Koku", "Tat", "Çiçeksi", "Meyvemsi", "Tıbbi bitkisel", "Kavrulmuş", "Tahılsı", "Bitkisel", "Tatlı", "Ekşi ferah", "Ferahlatıcı", "Acı", "Fındıksı", "Umami", "Lezzet profili", "Duyusal değerlendirme tablosu", "Her maddenin altında 0–5'e dokunun; puanınız yukarıdaki grafikte görünür.", "{n} üye yorumunun ortalaması.", "Henüz üye yorumu yok. Tadım yorumunda koku ve tadı puanlayın, ortalama burada görünsün.", "Kaydederken lezzet profili bırakın. Ortalamalarınız burada toplanır."], "it": ["Aroma", "Gusto", "Floreale", "Fruttato", "Medicinale", "Tostato", "Cereali", "Erbaceo", "Dolce", "Acidulo", "Rinfrescante", "Amaro", "Nocciolato", "Umami", "Profilo di gusto", "Tabella sensoriale", "Tocca 0–5 sotto ogni voce; il punteggio appare nel grafico sopra.", "Media di {n} recensione/i dei membri.", "Ancora nessuna recensione dei membri. Valuta aroma e gusto in una recensione di degustazione e la media apparirà qui.", "Lascia un profilo di gusto quando registri. Le tue medie si raccolgono qui."], "es": ["Aroma", "Sabor", "Floral", "Afrutado", "Medicinal", "Tostado", "Cereal", "Herbal", "Dulce", "Ácido fresco", "Refrescante", "Amargo", "A nuez", "Umami", "Perfil de sabor", "Tabla sensorial", "Toca 0–5 debajo de cada elemento; tu puntuación aparece en el gráfico superior.", "Promedio de {n} reseña(s) de miembros.", "Aún no hay reseñas de miembros. Valora el aroma y el sabor en una reseña de cata y el promedio aparecerá aquí.", "Deja un perfil de sabor al registrar. Tus promedios se reúnen aquí."], "fr": ["Arôme", "Goût", "Floral", "Fruité", "Médicinal", "Torréfié", "Céréales", "Herbacé", "Doux", "Acidulé", "Rafraîchissant", "Amer", "Noisette", "Umami", "Profil de saveur", "Tableau sensoriel", "Touchez 0–5 sous chaque élément ; votre note apparaît dans le graphique ci-dessus.", "Moyenne de {n} avis de membre(s).", "Aucun avis de membre pour l'instant. Notez l'arôme et le goût dans un avis de dégustation et la moyenne apparaîtra ici.", "Laissez un profil de saveur lors de l'enregistrement. Vos moyennes se rassemblent ici."], "ms": ["Aroma", "Rasa", "Bunga", "Buah", "Ubat herba", "Panggang", "Bijirin", "Herba", "Manis", "Masam segar", "Menyegarkan", "Pahit", "Kacang", "Umami", "Profil perisa", "Jadual penilaian deria", "Ketik 0–5 di bawah setiap item; skor anda muncul pada carta di atas.", "Purata {n} ulasan ahli.", "Belum ada ulasan ahli. Nilai aroma dan rasa dalam ulasan rasa, purata akan muncul di sini.", "Tinggalkan profil perisa semasa merekod. Purata anda terkumpul di sini."], "ru": ["Аромат", "Вкус", "Цветочный", "Фруктовый", "Лекарственный", "Жареный", "Зерновой", "Травяной", "Сладкий", "Кисло-свежий", "Освежающий", "Горький", "Ореховый", "Умами", "Вкусовой профиль", "Сенсорная таблица", "Нажмите 0–5 под каждым пунктом; ваша оценка появится на диаграмме выше.", "Среднее по {n} отзыву(ам) участников.", "Отзывов участников пока нет. Оцените аромат и вкус в дегустационном отзыве, и среднее появится здесь.", "Оставляйте вкусовой профиль при записи. Ваши средние значения соберутся здесь."], "pt": ["Aroma", "Sabor", "Floral", "Frutado", "Medicinal", "Torrado", "Cereal", "Herbal", "Doce", "Ácido fresco", "Refrescante", "Amargo", "A noz", "Umami", "Perfil de sabor", "Tabela sensorial", "Toque em 0–5 abaixo de cada item; sua nota aparece no gráfico acima.", "Média de {n} avaliação(ões) de membros.", "Ainda não há avaliações de membros. Avalie aroma e sabor numa degustação e a média aparecerá aqui.", "Deixe um perfil de sabor ao registrar. Suas médias se reúnem aqui."], "pl": ["Aromat", "Smak", "Kwiatowy", "Owocowy", "Leczniczy", "Prażony", "Zbożowy", "Ziołowy", "Słodki", "Kwaśno-świeży", "Orzeźwiający", "Gorzki", "Orzechowy", "Umami", "Profil smaku", "Tabela sensoryczna", "Dotknij 0–5 pod każdą pozycją; wynik pojawi się na wykresie powyżej.", "Średnia z {n} recenzji członków.", "Brak recenzji członków. Oceń aromat i smak w recenzji degustacji, a średnia pojawi się tutaj.", "Zostaw profil smaku przy zapisie. Twoje średnie zbiorą się tutaj."], "nl": ["Aroma", "Smaak", "Bloemig", "Fruitig", "Medicinaal", "Geroosterd", "Granig", "Kruidig", "Zoet", "Friszuur", "Verfrissend", "Bitter", "Nootachtig", "Umami", "Smaakprofiel", "Sensorische tabel", "Tik op 0–5 onder elk item; je score verschijnt in de grafiek hierboven.", "Gemiddelde van {n} ledenreview(s).", "Nog geen ledenreviews. Beoordeel aroma en smaak in een proefreview en het gemiddelde verschijnt hier.", "Laat een smaakprofiel achter bij het vastleggen. Je gemiddelden verzamelen zich hier."], "mn": ["Үнэр", "Амт", "Цэцгийн", "Жимсний", "Эм ургамлын", "Хуурсан", "Үр тарианы", "Ургамлын", "Чихэрлэг", "Исгэлэн сэрүүн", "Сэрүүцүүлэх", "Гашуун", "Самарлаг", "Умами", "Амтны үнэлгээ", "Мэдрэхүйн үнэлгээний хүснэгт", "Доорх зүйл бүрд 0–5 дарна уу; оноо тань дээд график дээр гарна.", "Гишүүдийн {n} сэтгэгдлийн дундаж.", "Одоогоор гишүүдийн сэтгэгдэл алга. Амталгааны сэтгэгдэлд үнэр, амтыг үнэлбэл дундаж энд гарна.", "Бичихдээ амтны үнэлгээ үлдээгээрэй. Дундаж утгууд тань энд цугларна."], "my": ["ရနံ့", "အရသာ", "ပန်းရနံ့", "သစ်သီးရနံ့", "ဆေးမြစ်ရနံ့", "လှော်ထားသောရနံ့", "ကောက်နှံရနံ့", "ဟင်းခတ်ရနံ့", "ချိုသော", "ချဉ်လန်းသော", "လန်းဆန်းသော", "ခါးသော", "အခွံမာသီးအရသာ", "အူမာမီ", "အရသာအကဲဖြတ်ချက်", "အာရုံခံအကဲဖြတ်ဇယား", "အချက်တစ်ခုစီအောက်တွင် 0–5 ကိုနှိပ်ပါ၊ သင့်အမှတ် အထက်ဇယားတွင် ပေါ်လာမည်။", "အဖွဲ့ဝင်သုံးသပ်ချက် {n} ခု၏ ပျမ်းမျှ။", "အဖွဲ့ဝင်သုံးသပ်ချက် မရှိသေးပါ။ မြည်းစမ်းသုံးသပ်ချက်တွင် ရနံ့နှင့်အရသာကို အကဲဖြတ်ပါ၊ ပျမ်းမျှ ဤနေရာတွင် ပေါ်လာမည်။", "မှတ်တမ်းတင်ချိန်တွင် အရသာအကဲဖြတ်ချက် ချန်ထားပါ။ သင့်ပျမ်းမျှများ ဤနေရာတွင် စုစည်းမည်။"], "km": ["ក្លិន", "រសជាតិ", "ផ្កា", "ផ្លែឈើ", "ឱសថ", "លីង", "គ្រាប់ធញ្ញជាតិ", "រុក្ខជាតិ", "ផ្អែម", "ជូរស្រស់", "ស្រស់ស្រាយ", "ល្វីង", "គ្រាប់លីង", "អ៊ូម៉ាមី", "ការវាយតម្លៃរសជាតិ", "តារាងវាយតម្លៃអារម្មណ៍", "ចុច 0–5 នៅក្រោមធាតុនីមួយៗ ពិន្ទុរបស់អ្នកនឹងបង្ហាញលើតារាងខាងលើ។", "មធ្យមភាគនៃការវាយតម្លៃសមាជិក {n}។", "មិនទាន់មានការវាយតម្លៃសមាជិកទេ។ វាយតម្លៃក្លិននិងរសជាតិក្នុងការភ្លក់ ហើយមធ្យមភាគនឹងបង្ហាញនៅទីនេះ។", "ទុកការវាយតម្លៃរសជាតិនៅពេលកត់ត្រា។ មធ្យមភាគរបស់អ្នកនឹងប្រមូលនៅទីនេះ។"], "da": ["Aroma", "Smag", "Blomstret", "Frugtig", "Medicinsk", "Ristet", "Kornagtig", "Urteagtig", "Sød", "Syrlig-frisk", "Forfriskende", "Bitter", "Nøddeagtig", "Umami", "Smagsprofil", "Sensorisk tabel", "Tryk på 0–5 under hvert punkt; din score vises i diagrammet ovenfor.", "Gennemsnit af {n} medlemsanmeldelse(r).", "Ingen medlemsanmeldelser endnu. Bedøm aroma og smag i en smagsanmeldelse, så vises gennemsnittet her.", "Efterlad en smagsprofil, når du registrerer. Dine gennemsnit samles her."], "fi": ["Tuoksu", "Maku", "Kukkaista", "Hedelmäistä", "Lääkinnällistä", "Paahdettua", "Viljaista", "Yrttistä", "Makea", "Kirpeän raikas", "Raikastava", "Kitkerä", "Pähkinäinen", "Umami", "Makuprofiili", "Aistinvarainen taulukko", "Napauta 0–5 kunkin kohdan alla; pisteesi näkyy yllä olevassa kaaviossa.", "Keskiarvo {n} jäsenarvostelusta.", "Ei vielä jäsenarvosteluja. Arvioi tuoksu ja maku maisteluarvostelussa, niin keskiarvo näkyy tässä.", "Jätä makuprofiili kirjatessasi. Keskiarvosi kerääntyvät tähän."], "sv": ["Arom", "Smak", "Blommig", "Fruktig", "Medicinsk", "Rostad", "Spannmål", "Örtig", "Söt", "Syrligt frisk", "Uppfriskande", "Bitter", "Nötig", "Umami", "Smakprofil", "Sensorisk tabell", "Tryck på 0–5 under varje punkt; din poäng visas i diagrammet ovan.", "Genomsnitt av {n} medlemsrecension(er).", "Inga medlemsrecensioner än. Betygsätt arom och smak i en provningsrecension så visas genomsnittet här.", "Lämna en smakprofil när du registrerar. Dina genomsnitt samlas här."]};
+  function radarText(i) { var a = RADAR_TEXT[lang] || RADAR_TEXT.en; return a[i] || RADAR_TEXT.en[i]; }
   var RADAR_GROUPS = [
     { id: "aroma", ko: "향", en: "Aroma", axes: [
       { id: "floral", ko: "꽃향", en: "Floral" },
@@ -4733,7 +4817,11 @@
       { id: "umami", ko: "감칠맛", en: "Umami" }
     ] }
   ];
-  function radarLabel(x) { return lang === "ko" ? x.ko : x.en; }
+  function radarLabel(x) {
+    var idx = { aroma: 0, taste: 1, floral: 2, fruit: 3, medicinal: 4, roast: 5, grain: 6, herb: 7,
+      sweet: 8, tangy: 9, refreshing: 10, bitter: 11, nutty: 12, umami: 13 };
+    return idx[x.id] != null ? radarText(idx[x.id]) : (lang === "ko" ? x.ko : x.en);
+  }
   function normRadar(scores, flavors) {
     var out = {};
     RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
@@ -4827,7 +4915,7 @@
       esc(JSON.stringify(n)) + '">' + RADAR_GROUPS.map(function (g) {
         return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) +
           (editable ? radarScoreRows(g, n) : "") + '</figure>';
-      }).join("") + (editable ? '<p class="radar-hint">' + (lang === "ko" ? "아래 항목에서 0~5점을 눌러 주세요. 누른 점수가 위 평가표에 찍힙니다." : "Tap 0–5 under each item; your score appears on the chart above.") + '</p>' : "") + '</div>';
+      }).join("") + (editable ? '<p class="radar-hint">' + esc(radarText(16)) + '</p>' : "") + '</div>';
   }
   function readRadar(root) {
     var wrap = root && root.querySelector ? root.querySelector("[data-radar-wrap]") : null;
@@ -4881,7 +4969,7 @@
       '" data-rec-id="' + esc(rec ? rec.id : "") + '">' +
       '<div class="field"><label>' + esc(t("records.date")) + '</label>' +
       '<input type="date" data-rec-date value="' + esc(rec && rec.drankAt ? rec.drankAt : todayStr()) + '" /></div>' +
-      '<div class="field"><label>' + esc(lang === "ko" ? "향미 평가" : "Flavor profile") + '</label>' +
+      '<div class="field"><label>' + esc(radarText(14)) + '</label>' +
       flavorRadarHtml(rec ? rec.radar : null, true, rec ? rec.flavors : null) +
       "</div>" +
       '<div class="field"><label>' + esc(t("records.memo")) + '</label>' +
@@ -5058,11 +5146,11 @@
       radarAvg[a.id] = radarCount ? (radarSum[a.id] || 0) / radarCount : 0;
     }); });
     html += '<div class="stat-flavor"><span class="stat-flavor-title">' +
-      esc(lang === "ko" ? "향미 평가" : "Flavor profile") + "</span>" +
+      esc(radarText(14)) + "</span>" +
       flavorRadarHtml(radarAvg, false, null, true);
     if (!radarCount) {
       html += '<p class="stat-none">' +
-        esc(lang === "ko" ? "기록할 때 향미 평가를 남겨 보세요. 평균이 여기에 모입니다." : "Leave a flavor profile when you record. Your averages collect here.") + "</p>";
+        esc(radarText(19)) + "</p>";
     }
     html += "</div></div>";
     return html;
@@ -9137,6 +9225,7 @@
 
     /* 향미 평가표 — 내 기록과 같은 6각형 레이더 2개 */
     var flavorField = $("#postFlavorField");
+    if (flavorField) { var fl = flavorField.querySelector("label"); if (fl) fl.textContent = radarText(14); }
     if (flavorField) flavorField.hidden = commState.type === "question" || commState.type === "notice";
     var flavorWrap = $("#postFlavorChips");
     if (flavorWrap) {
