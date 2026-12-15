@@ -3975,6 +3975,28 @@
       if (q.indexOf(pair[0]) >= 0) q = q.split(pair[0]).join(pair[1]);
     });
     var out = [];
+    /* 검색 중에는 검색한 글자가 먼저 보이게 관련도 순으로 모읍니다.
+       이름이 검색어와 똑같은 차, 이름이 검색어로 시작하는 차(예: 철관음 →
+       철관음 (안계)), 이름에 검색어가 든 차, 별칭에 든 차, 그 밖의 설명에만
+       든 차 순입니다. 설명에만 철관음이 언급된 금관음·금모단이 철관음보다
+       앞에 나오지 않게 합니다. */
+    var qn = q.replace(/\s+/g, "");
+    function searchRank(item) {
+      function norm(v) {
+        return String(v || "").toLowerCase().replace(/\s+/g, "");
+      }
+      var name = norm(item.name);
+      if (name === qn) return 0;
+      if (name.indexOf(qn) === 0) return 1;
+      if (name.indexOf(qn) !== -1) return 2;
+      var alias = (item.alias || []).concat(item.varieties || []).map(norm);
+      if (alias.some(function (a) { return a === qn || a.indexOf(qn) === 0; })) return 3;
+      if (alias.some(function (a) { return a.indexOf(qn) !== -1; })) return 4;
+      if (norm(item.sub).indexOf(qn) !== -1) return 5;
+      if (norm(D.searchText ? D.searchText(item.id) : "").indexOf(qn) !== -1) return 6;
+      return 7;
+    }
+    var searchCards = [];
 
     orderedGroups().forEach(function (g) {
       if (guideState.filter !== "all" && guideState.filter !== g.id) return;
@@ -3984,6 +4006,12 @@
         if (!q) return true;
         return haystack(item).indexOf(q) >= 0;
       });
+      if (q) {
+        cards.forEach(function (item) {
+          searchCards.push({ item: item, rank: searchRank(item), order: searchCards.length });
+        });
+        return;
+      }
       if (guideState.sort === "popular" && cards.length > 1) {
         cards = cards.slice().sort(function (a, b) {
           return popularRank(POPULAR_TEA_RANK, a.id) - popularRank(POPULAR_TEA_RANK, b.id);
@@ -4016,6 +4044,16 @@
         if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
       }
     });
+
+    if (q) {
+      searchCards
+        .sort(function (a, b) {
+          return a.rank - b.rank || a.order - b.order;
+        })
+        .forEach(function (entry) {
+          out.push(cardHtml(entry.item));
+        });
+    }
 
     if (!out.length) {
       list.innerHTML =
