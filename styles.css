@@ -3291,6 +3291,10 @@ html[lang="zh-TW"] .quiz-q {
 }
 
 /* 커뮤니티 이용 안내 (UGC 정책) */
+/* 글쓰기·시음 리뷰 쓰기 줄을 없앤 뒤 빈 잠금 영역이 공간을 차지하지 않게 합니다. */
+#commLock:empty {
+  display: none;
+}
 .comm-rules {
   margin: 0 0 12px;
   padding: 10px 12px;
