@@ -4557,6 +4557,128 @@
     });
     return out;
   }
+
+  /* 향미 평가표 — 6각형 레이더 2개(향/맛), 중심 0 · 꼭짓점 5 */
+  var RADAR_GROUPS = [
+    { id: "aroma", ko: "향", en: "Aroma", axes: [
+      { id: "floral", ko: "꽃향", en: "Floral" },
+      { id: "fruit", ko: "과일향", en: "Fruity" },
+      { id: "herb", ko: "허브향", en: "Herbal" },
+      { id: "medicinal", ko: "약초향", en: "Medicinal" },
+      { id: "grain", ko: "곡물향", en: "Grainy" },
+      { id: "roast", ko: "탄배향", en: "Roasted" }
+    ] },
+    { id: "taste", ko: "맛", en: "Taste", axes: [
+      { id: "sweet", ko: "달콤한맛", en: "Sweet" },
+      { id: "tangy", ko: "상큼한맛", en: "Tangy" },
+      { id: "refreshing", ko: "상쾌한맛", en: "Refreshing" },
+      { id: "bitter", ko: "쌉쌀한맛", en: "Bitter" },
+      { id: "nutty", ko: "고소한맛", en: "Nutty" },
+      { id: "umami", ko: "감칠맛", en: "Umami" }
+    ] }
+  ];
+  function radarLabel(x) { return lang === "ko" ? x.ko : x.en; }
+  function normRadar(scores, flavors) {
+    var out = {};
+    RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
+      var v = scores ? Math.round(Number(scores[a.id]) || 0) : 0;
+      out[a.id] = Math.max(0, Math.min(5, v));
+    }); });
+    if (!scores && flavors) {
+      var old = normFlavors(flavors);
+      var map = { floral: "floral", fruit: "fruit", herb: "herb", roast: "roast", smoke: "roast", sweet: "sweet", fresh: "refreshing", gosap: "bitter" };
+      old.forEach(function (f) { if (map[f]) out[map[f]] = 3; });
+    }
+    return out;
+  }
+  function radarHas(scores) {
+    var n = normRadar(scores);
+    return Object.keys(n).some(function (k) { return n[k] > 0; });
+  }
+  function flavorsFromRadar(scores) {
+    var n = normRadar(scores), out = [];
+    function add(f) { if (out.indexOf(f) < 0) out.push(f); }
+    if (n.floral) add("floral");
+    if (n.fruit) add("fruit");
+    if (n.grain || n.roast) add("roast");
+    if (n.sweet) add("sweet");
+    if (n.roast) add("smoke");
+    if (n.herb || n.medicinal) add("herb");
+    if (n.tangy || n.refreshing) add("fresh");
+    if (n.bitter) add("gosap");
+    return normFlavors(out);
+  }
+  function radarPoint(cx, cy, r, i, v) {
+    var ang = (-90 + i * 60) * Math.PI / 180;
+    return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
+  }
+  function radarSvg(group, scores, editable) {
+    var cx = 110, cy = 96, r = 54, html = "";
+    html += '<svg class="flavor-radar-svg" viewBox="0 0 220 192" role="img" aria-label="' + esc(radarLabel(group)) + '">';
+    for (var step = 5; step >= 1; step--) {
+      var pts = group.axes.map(function (_, i) {
+        return radarPoint(cx, cy, r, i, step).map(function (n) { return n.toFixed(1); }).join(",");
+      }).join(" ");
+      html += '<polygon class="radar-grid" points="' + pts + '"></polygon>';
+    }
+    group.axes.forEach(function (a, i) {
+      var end = radarPoint(cx, cy, r, i, 5);
+      html += '<line class="radar-axis" x1="' + cx + '" y1="' + cy + '" x2="' + end[0].toFixed(1) + '" y2="' + end[1].toFixed(1) + '"></line>';
+    });
+    var valuePts = group.axes.map(function (a, i) {
+      return radarPoint(cx, cy, r, i, scores[a.id]).map(function (n) { return n.toFixed(1); }).join(",");
+    }).join(" ");
+    html += '<polygon class="radar-value" points="' + valuePts + '"></polygon>';
+    group.axes.forEach(function (a, i) {
+      var v = scores[a.id], pt = radarPoint(cx, cy, r, i, v);
+      var lp = radarPoint(cx, cy, r + 14, i, 5);
+      var anchor = Math.abs(lp[0] - cx) < 8 ? "middle" : (lp[0] > cx ? "start" : "end");
+      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + (lp[1] + 4).toFixed(1) + '" text-anchor="' + anchor + '">' +
+        esc(radarLabel(a)) + ' <tspan class="radar-score">' + v + '</tspan></text>';
+      html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
+      if (editable) {
+        for (var step2 = 0; step2 <= 5; step2++) {
+          var hp = radarPoint(cx, cy, r, i, step2);
+          html += '<circle class="radar-hit" tabindex="0" role="button" data-radar-point data-radar-axis="' + a.id +
+            '" data-radar-score="' + step2 + '" cx="' + hp[0].toFixed(1) + '" cy="' + hp[1].toFixed(1) + '" r="11" aria-label="' +
+            esc(radarLabel(a)) + ' ' + step2 + '"></circle>';
+        }
+      }
+    });
+    return html + "</svg>";
+  }
+  function flavorRadarHtml(scores, editable, flavors) {
+    var n = normRadar(scores, flavors);
+    return '<div class="flavor-radars' + (editable ? " is-editable" : " is-readonly") + '" data-radar-wrap data-radar-scores="' +
+      esc(JSON.stringify(n)) + '">' + RADAR_GROUPS.map(function (g) {
+        return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) + '</figure>';
+      }).join("") + (editable ? '<p class="radar-hint">' + (lang === "ko" ? "축 위의 점을 눌러 0~5점으로 평가해 주세요." : "Tap a point on each axis to score 0–5.") + '</p>' : "") + '</div>';
+  }
+  function readRadar(root) {
+    var wrap = root && root.querySelector ? root.querySelector("[data-radar-wrap]") : null;
+    if (!wrap) return normRadar(null);
+    try { return normRadar(JSON.parse(wrap.getAttribute("data-radar-scores") || "{}")); }
+    catch (e) { return normRadar(null); }
+  }
+  function setRadarPoint(point) {
+    var wrap = point.closest("[data-radar-wrap]");
+    if (!wrap) return;
+    var scores = readRadar(wrap.parentNode || wrap);
+    /* readRadar는 부모에서 찾으므로 wrap 자체 값도 직접 반영 */
+    try { scores = normRadar(JSON.parse(wrap.getAttribute("data-radar-scores") || "{}")); } catch (e) {}
+    scores[point.getAttribute("data-radar-axis")] = Number(point.getAttribute("data-radar-score")) || 0;
+    var holder = document.createElement("div");
+    holder.innerHTML = flavorRadarHtml(scores, true);
+    wrap.replaceWith(holder.firstChild);
+  }
+  document.addEventListener("click", function (e) {
+    var point = e.target && e.target.closest ? e.target.closest("[data-radar-point]") : null;
+    if (point) setRadarPoint(point);
+  });
+  document.addEventListener("keydown", function (e) {
+    var point = e.target && e.target.closest ? e.target.closest("[data-radar-point]") : null;
+    if (point && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setRadarPoint(point); }
+  });
   function recordTs(n) {
     if (n && n.drankAt) {
       var ts = Date.parse(n.drankAt + "T12:00:00");
@@ -4595,15 +4717,9 @@
       '<span class="stars-num">' + (rating ? rating + ".0" : t("notes.starNone")) + "</span></div></div>" +
       '<div class="field"><label>' + esc(t("records.date")) + '</label>' +
       '<input type="date" data-rec-date value="' + esc(rec && rec.drankAt ? rec.drankAt : todayStr()) + '" /></div>' +
-      '<div class="field"><label>' + esc(t("records.flavor")) + '</label>' +
-      '<div class="flavor-chips">' +
-      FLAVOR_TAGS.map(function (f) {
-        var on = rec && normFlavors(rec.flavors).indexOf(f) >= 0;
-        return '<button type="button" class="chip small flavor-chip' + (on ? " on" : "") +
-          '" data-rec-flavor="' + f + '" aria-pressed="' + String(!!on) + '">' +
-          esc(t("flavor." + f)) + "</button>";
-      }).join("") +
-      "</div></div>" +
+      '<div class="field"><label>' + esc(lang === "ko" ? "향미 평가" : "Flavor profile") + '</label>' +
+      flavorRadarHtml(rec ? rec.radar : null, true, rec ? rec.flavors : null) +
+      "</div>" +
       '<div class="field"><label>' + esc(t("records.memo")) + '</label>' +
       '<textarea data-rec-memo placeholder="' + esc(t("records.memoPh")) + '">' +
       esc(rec ? rec.note || "" : "") + "</textarea></div>" +
@@ -4634,11 +4750,13 @@
       '" aria-label="' + esc(t("a11y.delete", { name: tea.name || n.name || "" })) + '">' +
       '<svg width="14" height="14"><use href="#ic-trash"/></svg></button>' +
       "</span></div>" +
-      (normFlavors(n.flavors).length
-        ? '<div class="rec-tags">' + normFlavors(n.flavors).map(function (f) {
-            return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
-          }).join("") + "</div>"
-        : "") +
+      (radarHas(n.radar)
+        ? flavorRadarHtml(n.radar, false)
+        : normFlavors(n.flavors).length
+          ? '<div class="rec-tags">' + normFlavors(n.flavors).map(function (f) {
+              return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
+            }).join("") + "</div>"
+          : "") +
       (n.note ? '<p class="rec-memo">' + esc(n.note) + "</p>" : "") +
       "</div>"
     );
@@ -4859,12 +4977,6 @@
         if (num) num.textContent = v + ".0";
       });
     });
-    $$("[data-rec-flavor]", root).forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var on = btn.classList.toggle("on");
-        btn.setAttribute("aria-pressed", String(on));
-      });
-    });
     $$("[data-rec-cancel]", root).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var form = btn.closest("[data-rec-form]");
@@ -4887,9 +4999,8 @@
         var memoEl = $("[data-rec-memo]", form);
         var drankAt = dateEl && dateEl.value ? dateEl.value : todayStr();
         var memo = memoEl ? memoEl.value.trim() : "";
-        var flavors = $$("[data-rec-flavor].on", form).map(function (b) {
-          return b.getAttribute("data-rec-flavor");
-        });
+        var radar = readRadar(form);
+        var flavors = flavorsFromRadar(radar);
         var notes = loadNotes();
         var now = Date.now();
         if (recId) {
@@ -4899,6 +5010,7 @@
               n.note = memo;
               n.drankAt = drankAt;
               n.flavors = flavors;
+              n.radar = radar;
             }
           });
         } else {
@@ -4911,6 +5023,7 @@
             rating: rating,
             note: memo,
             flavors: flavors,
+            radar: radar,
             drankAt: drankAt,
             createdAt: now,
             dateLabel: L.fmtDateTime(lang, now)
@@ -7430,7 +7543,7 @@
   var FEATURE = { bags: null, cafes: null, plans: null };
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
-  var commState = { filter: "all", type: "review", rating: 0, flavors: [], reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
+  var commState = { filter: "all", type: "review", rating: 0, flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
@@ -8442,6 +8555,17 @@
        화면에서는 표시를 떼어 내고 태그로만 보여 줍니다. */
     var body = row.body || "";
     var flavors = [];
+    var radar = null;
+    var rm = body.match(/\n\[radar:([a-z0-9,]+)\]\s*$/);
+    if (rm) {
+      radar = {};
+      rm[1].split(",").forEach(function (pair) {
+        var mm = pair.match(/^([a-z]+)([0-5])$/);
+        if (mm) radar[mm[1]] = Number(mm[2]);
+      });
+      radar = normRadar(radar);
+      body = body.slice(0, rm.index);
+    }
     var m = body.match(/\n\[flavors:([a-z,]+)\]\s*$/);
     if (m) {
       flavors = normFlavors(m[1].split(","));
@@ -8457,6 +8581,7 @@
       nickname: row.nickname || "",
       body: body,
       flavors: flavors,
+      radar: radar,
       likes: row.likes || 0,
       helpful: row.helpful || 0,
       createdAt: row.created_at ? Date.parse(row.created_at) : 0,
@@ -8550,11 +8675,13 @@
       '<p class="post-body">' +
       esc(pv("body", p.body)).replace(/\n/g, "<br />") +
       "</p>" +
-      (normFlavors(p.flavors).length
-        ? '<div class="rec-tags">' + normFlavors(p.flavors).map(function (f) {
-            return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
-          }).join("") + "</div>"
-        : "") +
+      (radarHas(p.radar)
+        ? flavorRadarHtml(p.radar, false)
+        : normFlavors(p.flavors).length
+          ? '<div class="rec-tags">' + normFlavors(p.flavors).map(function (f) {
+              return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
+            }).join("") + "</div>"
+          : "") +
       (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
       '<div class="post-foot"><span class="post-nick">' +
       esc(pv("nickname", p.nickname)) +
@@ -8785,27 +8912,13 @@
     var ratingField = $("#postRatingField");
     if (ratingField) ratingField.hidden = commState.type === "question" || commState.type === "notice";
 
-    /* 향미 태그 — 내 기록과 같은 8개, 시음 리뷰·티백 글에서만 */
+    /* 향미 평가표 — 내 기록과 같은 6각형 레이더 2개 */
     var flavorField = $("#postFlavorField");
     if (flavorField) flavorField.hidden = commState.type === "question" || commState.type === "notice";
     var flavorWrap = $("#postFlavorChips");
     if (flavorWrap) {
-      flavorWrap.innerHTML = "";
-      FLAVOR_TAGS.forEach(function (f) {
-        var on = commState.flavors.indexOf(f) >= 0;
-        var b = document.createElement("button");
-        b.type = "button";
-        b.className = "chip small flavor-chip" + (on ? " on" : "");
-        b.setAttribute("aria-pressed", String(on));
-        b.textContent = t("flavor." + f);
-        b.addEventListener("click", function () {
-          var i = commState.flavors.indexOf(f);
-          if (i >= 0) commState.flavors.splice(i, 1);
-          else commState.flavors.push(f);
-          renderPostForm();
-        });
-        flavorWrap.appendChild(b);
-      });
+      if (flavorWrap.querySelector("[data-radar-wrap]")) commState.radar = readRadar(flavorWrap);
+      flavorWrap.innerHTML = flavorRadarHtml(commState.radar, true);
     }
 
     var row = $("#postStarRow");
@@ -9094,7 +9207,8 @@
           teaName: teaName,
           nickname: nick.slice(0, 20),
           body: body.slice(0, 300),
-          flavors: isQ ? [] : normFlavors(commState.flavors),
+          flavors: isQ ? [] : flavorsFromRadar(readRadar($("#postForm"))),
+          radar: isQ ? null : readRadar($("#postForm")),
           likes: 0,
           helpful: 0,
           createdAt: Date.now(),
@@ -9114,6 +9228,8 @@
           $("#postSubject").value = "";
           commState.rating = 0;
           commState.flavors = [];
+          commState.radar = null;
+          var fw = $("#postFlavorChips"); if (fw) fw.innerHTML = "";
           form.hidden = true;
           renderPostForm();
           renderPostList();

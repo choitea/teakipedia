@@ -122,6 +122,10 @@ window.TeaFaiSupabase = (function () {
     });
     var body = String(p.body || "").slice(0, 300);
     if (flavors.length) body += "\n[flavors:" + flavors.join(",") + "]";
+    var radar = p.radar || {};
+    var radarParts = Object.keys(radar).filter(function (k) { return Number(radar[k]) > 0; })
+      .map(function (k) { return k + Math.max(0, Math.min(5, Math.round(Number(radar[k]) || 0))); });
+    if (radarParts.length) body += "\n[radar:" + radarParts.join(",") + "]";
     return {
       client_id: String(p.id || ""),
       post_type: p.type === "bag" ? "bag" : p.type === "question" ? "question" : p.type === "notice" ? "notice" : "review",

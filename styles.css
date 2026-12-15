@@ -8398,3 +8398,21 @@ h3 {
 /* 다원 제공 표시 (2026-12-14) */
 .tea-maker{margin:6px 0 2px;font-size:13px;font-weight:600;color:var(--accent,#7a5c2e);text-align:center}
 .tea-maker a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:500;word-break:break-all}
+
+
+/* 향미 평가표 — 6각형 레이더 2개(향/맛), 중심 0 · 꼭짓점 5 */
+.flavor-radars { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.flavor-radar { margin: 0; padding: 8px 4px 2px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper-2); text-align: center; }
+.flavor-radar figcaption { font-family: var(--serif); font-size: 14px; font-weight: 700; color: var(--ink); }
+.flavor-radar-svg { display: block; width: 100%; height: auto; }
+.radar-grid { fill: rgba(120,160,90,.06); stroke: var(--line); stroke-width: 1; }
+.radar-axis { stroke: var(--line); stroke-width: 1; }
+.radar-value { fill: rgba(104,176,64,.38); stroke: #5da33a; stroke-width: 2; stroke-linejoin: round; }
+.radar-dot { fill: #4c8c2e; stroke: #fff; stroke-width: 1.2; pointer-events: none; }
+.radar-label { font-size: 11px; fill: var(--ink-soft); }
+.radar-score { font-weight: 800; fill: #4c8c2e; }
+.radar-hit { fill: transparent; cursor: pointer; outline: none; }
+.radar-hit:hover, .radar-hit:focus { fill: rgba(104,176,64,.22); }
+.radar-hint { grid-column: 1 / -1; margin: 0; font-size: 12px; color: var(--muted); text-align: center; }
+.flavor-radars.is-readonly { max-width: 430px; margin-top: 8px; }
+@media (max-width: 380px) { .radar-label { font-size: 10px; } }
