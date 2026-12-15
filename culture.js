@@ -373,6 +373,28 @@ window.TEAFaiCulture = [
      "h": "今天的生活茶禮",
      "p": "如今，簡化了的「生活茶禮」廣為流行。在家裡或茶館，只需一壺幾杯便可分享茶，作為靜心與交談的時光。初學者只要掌握水溫與浸泡時間，就能泡出一杯好茶。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Charye, um rito de oferecer chá",
+     "p": "O rito ancestral coreano chamado charye (차례) é amplamente explicado como originado do costume de oferecer chá aos antepassados. Nos templos, na corte e nas casas de estudiosos de Goryeo e Joseon, o chá era preparado com cuidado ao receber convidados e honrar os antepassados. O chá nunca foi apenas uma bebida; era uma maneira de transmitir o coração."
+    },
+    {
+     "h": "O fluxo básico do darye",
+     "p": "Primeiro, ferva a água e aqueça o bule e as xícaras com água quente. Coloque as folhas no bule aquecido, despeje água na temperatura adequada e deixe o chá em infusão. Ao servir, alterne pequenas quantidades entre as xícaras para que todas tenham a mesma intensidade."
+    },
+    {
+     "h": "O espírito da hospitalidade",
+     "p": "O coração do darye é a atitude, não a técnica. O anfitrião prepara tudo antes de o convidado se sentar e oferece a xícara com as duas mãos. Enquanto o convidado bebe, o anfitrião fala pouco e permanece discretamente atento, para que o convidado possa se concentrar no aroma e no sabor."
+    },
+    {
+     "h": "O darye cotidiano de hoje",
+     "p": "Hoje, um darye cotidiano simplificado é amplamente praticado. Com um bule e algumas xícaras em casa ou em uma casa de chá, as pessoas compartilham o chá como um momento de calma e conversa. Se você está começando, basta cuidar da temperatura da água e do tempo de infusão para servir uma boa xícara."
+    },
+    {
+     "h": "O chá coreano por região",
+     "p": "Boseong, Hadong e Jeju são as regiões de chá mais conhecidas da Coreia. Boseong responde por grande parte do chá verde nacional, Hadong é conhecida pelos campos de chá silvestre ao longo do rio Seomjin e pelo chá torrado à mão, e Jeju pelo solo de cinza vulcânica e pelo clima marítimo. Mesmo dentro do chá verde, a origem e o processamento mudam o aroma, de modo que mencionar a região ao servir o chá enriquece a conversa."
+    }
    ]
   },
   "cat": "ceremony",
@@ -403,7 +425,8 @@ window.TEAFaiCulture = [
    "vi": "Ở Hàn Quốc, trà và lễ nghi từ lâu đã là một: từ chỉ nghi lễ cúng tổ tiên, charye, theo nghĩa đen có nghĩa là 'lễ trà'. Bài viết này giới thiệu trình tự của darye thường ngày, từ đun nước đến dâng chén trà bằng cả hai tay.",
    "yue": "韓國人將祭祀叫做「茶禮」（차례），可見茶同禮儀自古已經密不可分。呢篇會介紹由煲水、溫壺到雙手奉茶嘅日常茶禮流程。",
    "zh-CN": "从祭祀被称为“茶礼”（차례）一词便可看出，在韩国，茶与礼仪自古密不可分。本文介绍从烧水、温壶到双手奉茶的日常茶礼流程。",
-   "zh-TW": "從祭祀被稱為「茶禮」（차례）一詞便可看出，在韓國，茶與禮儀自古密不可分。本文介紹從燒水、溫壺到雙手奉茶的日常茶禮流程。"
+   "zh-TW": "從祭祀被稱為「茶禮」（차례）一詞便可看出，在韓國，茶與禮儀自古密不可分。本文介紹從燒水、溫壺到雙手奉茶的日常茶禮流程。",
+   "pt": "Na Coreia, o chá e a etiqueta há muito caminham juntos: a palavra para o rito ancestral, charye, significa literalmente “rito do chá”. Este artigo percorre o fluxo do darye cotidiano, desde ferver a água até oferecer a xícara com as duas mãos."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -425,7 +448,8 @@ window.TEAFaiCulture = [
    "vi": "Darye Hàn Quốc — Lễ nghi dâng trà",
    "yue": "韓國茶禮——敬茶之禮",
    "zh-CN": "韩国茶礼——敬茶之礼",
-   "zh-TW": "韓國茶禮——敬茶之禮"
+   "zh-TW": "韓國茶禮——敬茶之禮",
+   "pt": "Darye coreano — A etiqueta de oferecer chá"
   }
  },
  {
@@ -721,6 +745,24 @@ window.TEAFaiCulture = [
      "h": "小茶具泡濃茶，分多次品飲",
      "p": "工夫茶用巴掌大的小壺或蓋碗，多放茶葉，短時出湯，反覆沖泡五六次以上。每一泡的香氣與滋味都有細微變化，逐泡品味這種變化正是工夫茶的樂趣。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O berço do chá gongfu",
+     "p": "O chá gongfu (工夫茶) desenvolveu-se em Chaozhou, Guangdong, e na região de Minnan, no sul de Fujian. Registros da dinastia Qing já descrevem o chá gongfu de Chaozhou, e o estilo influenciou fortemente a prática do chá em toda a China e em Taiwan."
+    },
+    {
+     "h": "“Gongfu” significa tempo e cuidado",
+     "p": "Aqui, gongfu não significa artes marciais. Significa dedicar tempo e habilidade a algo. O nome reflete o cuidado dedicado a cada etapa: escolher boas folhas, aquecer a água e preparar infusões curtas e repetidas."
+    },
+    {
+     "h": "Utensílios pequenos, chá forte, muitas rodadas",
+     "p": "O preparo gongfu usa um bule do tamanho da palma da mão ou um gaiwan bem cheio de folhas, em infusão breve e repetida cinco vezes ou mais. Cada infusão muda levemente de aroma e sabor, e provar essa mudança rodada após rodada é o prazer do estilo."
+    },
+    {
+     "h": "O chá gongfu em números",
+     "p": "O preparo gongfu normalmente usa um bule pequeno ou gaiwan de cerca de 100 ml, bastante folha e infusões curtas de 10 a 30 segundos compartilhadas em muitas rodadas. As folhas costumam preencher de um terço à metade do utensílio, e um bom oolong mantém o aroma por cinco ou seis infusões ou mais. A primeira infusão é muitas vezes descartada como enxágue para despertar as folhas, embora chás delicados possam ser bebidos desde a primeira."
+    }
    ]
   },
   "cat": "ceremony",
@@ -751,7 +793,8 @@ window.TEAFaiCulture = [
    "vi": "Ra đời ở Triều Châu và miền nam Phúc Kiến, trà công phu pha trà đậm trong chiếc ấm nhỏ xíu hoặc gaiwan và chia sẻ qua nhiều lần pha ngắn. Hãy tìm hiểu chén công đạo và chén ngửi hương dùng để làm gì, và vì sao 'công phu' có nghĩa là thời gian và sự chăm chút.",
    "yue": "源自潮州同閩南嘅工夫茶，用細壺或者蓋碗將茶沖得濃醇，分做好多次短泡慢慢品嚐。呢篇會介紹公道杯同聞香杯嘅作用，同埋「工夫」兩個字嘅意思。",
    "zh-CN": "源于潮州与闽南的工夫茶，用小壶或盖碗把茶泡得浓醇，分作多次短泡慢慢品饮。本文介绍公道杯与闻香杯的作用，以及“工夫”二字的含义。",
-   "zh-TW": "源於潮州與閩南的工夫茶，用小壺或蓋碗把茶泡得濃醇，分作多次短泡慢慢品飲。本文介紹公道杯與聞香杯的作用，以及「工夫」二字的含義。"
+   "zh-TW": "源於潮州與閩南的工夫茶，用小壺或蓋碗把茶泡得濃醇，分作多次短泡慢慢品飲。本文介紹公道杯與聞香杯的作用，以及「工夫」二字的含義。",
+   "pt": "Nascido em Chaozhou e no sul de Fujian, o chá gongfu prepara um chá forte em um bule minúsculo ou gaiwan e o compartilha em muitas infusões curtas. Conheça o papel da jarra da harmonia e da xícara de aroma, e por que “gongfu” significa tempo e cuidado."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -773,7 +816,8 @@ window.TEAFaiCulture = [
    "vi": "Trà Công Phu Trung Quốc — Ấm nhỏ, nhiều lần pha",
    "yue": "中國工夫茶——細壺多泡，慢慢分享",
    "zh-CN": "中国工夫茶——小壶多泡，慢慢分享",
-   "zh-TW": "中國工夫茶——小壺多泡，慢慢分享"
+   "zh-TW": "中國工夫茶——小壺多泡，慢慢分享",
+   "pt": "Chá gongfu chinês — Bules pequenos, muitas infusões"
   }
  },
  {
@@ -1149,6 +1193,28 @@ window.TEAFaiCulture = [
      "h": "客人的基本禮儀",
      "p": "客人接過茶碗先輕輕致意，然後在掌心上微微轉動茶碗，避開碗的正面圖案飲用，這是常見的禮節。飲畢擦淨碗沿，欣賞茶碗，並向主人道謝。初次體驗，記住這個流程就已足夠。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Batendo o matcha na tigela",
+     "p": "No sadō, o matcha em pó é colocado em uma tigela de chá (chawan), adiciona-se água quente e o chá é batido com um batedor de bambu (chasen) até espumar. O anfitrião prepara o chá diante de cada convidado, e um doce da estação é servido antes para equilibrar o amargor do matcha."
+    },
+    {
+     "h": "Sen no Rikyū e o wabi",
+     "p": "Sen no Rikyū, o mestre de chá do século XVI, é creditado por aperfeiçoar o estilo wabi de chá — encontrar beleza na simplicidade e na imperfeição. Em vez de utensílios luxuosos, ele valorizava tigelas rústicas e pequenas salas de chá, e o sadō tomou forma como um caminho de disciplina mental."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "A expressão estimada ichi-go ichi-e (一期一會) significa que este encontro acontecerá apenas uma vez na vida. O anfitrião dedica todo o cuidado a uma ocasião que nunca se repetirá, e o convidado recebe esse cuidado com gratidão, saboreando a única tigela."
+    },
+    {
+     "h": "Boas maneiras básicas para convidados",
+     "p": "Ao receber a tigela, o convidado faz uma leve reverência e depois gira a tigela um pouco na palma da mão para não beber pela frente decorada. Ao terminar, o convidado limpa a borda, admira a tigela e agradece ao anfitrião. Conhecer esse fluxo simples já basta para uma primeira experiência."
+    },
+    {
+     "h": "Quanto matcha em uma tigela",
+     "p": "Uma tigela de matcha no sadō geralmente bate de 1,5 a 2 g de pó em 60 a 80 ml de água a 70–80°C. O koicha espesso usa menos água e fica quase como um mingau, enquanto o usucha ralo é batido até formar uma espuma leve. O chasen é de bambu fendido; enxágue-o e seque-o em um suporte após o uso para manter sua forma."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1178,7 +1244,8 @@ window.TEAFaiCulture = [
    "vi": "Trong sadō của Nhật Bản, matcha được đánh trong bát trà và dâng cho từng vị khách. Bài viết này giới thiệu thẩm mỹ wabi của Sen no Rikyū, tinh thần ichi-go ichi-e và những phép tắc cơ bản dành cho khách mới bắt đầu.",
    "yue": "日本茶道用茶碗調製抹茶待客，相傳由千利休確立咗「侘」嘅美學。呢篇會以入門角度介紹「一期一會」嘅心境同客人嘅基本禮儀。",
    "zh-CN": "日本茶道以茶碗调制抹茶待客，相传由千利休确立了“侘”的美学。本文以入门角度介绍“一期一会”的心境与客人的基本礼仪。",
-   "zh-TW": "日本茶道以茶碗調製抹茶待客，相傳由千利休確立了「侘」的美學。本文以入門角度介紹「一期一會」的心境與客人的基本禮儀。"
+   "zh-TW": "日本茶道以茶碗調製抹茶待客，相傳由千利休確立了「侘」的美學。本文以入門角度介紹「一期一會」的心境與客人的基本禮儀。",
+   "pt": "No sadō japonês, o matcha é batido em uma tigela de chá e servido a cada convidado. Este artigo apresenta a estética wabi de Sen no Rikyū, o espírito do ichi-go ichi-e e as boas maneiras básicas para convidados iniciantes."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1200,7 +1267,8 @@ window.TEAFaiCulture = [
    "vi": "Sadō Nhật Bản — Một chén trà, một lần gặp gỡ",
    "yue": "日本茶道——一期一會嘅一碗",
    "zh-CN": "日本茶道——一期一会的茶",
-   "zh-TW": "日本茶道——一期一會的茶"
+   "zh-TW": "日本茶道——一期一會的茶",
+   "pt": "Sadō japonês — Uma tigela, um encontro"
   }
  },
  {
@@ -1576,6 +1644,28 @@ window.TEAFaiCulture = [
      "h": "小紫砂壺，濃醇一口",
      "p": "老人茶與茶藝都用小紫砂壺，多放茶葉，短時多次沖泡。杯子雖小，每一口卻香濃，隨著沖泡次數變化的滋味，正是分享台灣烏龍茶的樂趣。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Laoren cha, chá compartilhado sem pressa",
+     "p": "O laoren cha (老人茶, “chá dos mais velhos”) era o costume cotidiano de pessoas mais velhas se reunirem sob árvores ou beirais para preparar oolong forte em um bule pequeno e compartilhá-lo sem pressa. A palavra “mais velhos” carrega uma atitude: o chá nunca tem pressa."
+    },
+    {
+     "h": "Para a casa de arte do chá",
+     "p": "À medida que a economia de Taiwan cresceu nas décadas de 1970 e 1980, as casas de chá dedicadas ao chá — chayiguan — multiplicaram-se, e o modo do laoren cha foi refinado em uma “arte do chá” formal. Hoje, essas casas de chá são onde os visitantes mais costumam experimentar o oolong taiwanês."
+    },
+    {
+     "h": "Primeiro o aroma, com a xícara de fragrância",
+     "p": "A arte do chá taiwanesa é conhecida por saborear o aroma antes do gosto. O chá preparado é despejado primeiro em uma xícara alta de fragrância (wenxiangbei) e depois transferido para a xícara de beber; o convidado então levanta a xícara de fragrância já vazia e inspira o perfume que ficou — um recurso para aproveitar plenamente o aroma rico do oolong."
+    },
+    {
+     "h": "Bule pequeno de zisha, goles concentrados",
+     "p": "Tanto o laoren cha quanto a arte do chá usam um pequeno bule de argila zisha bem cheio de folhas, preparado em infusões curtas e repetidas. As xícaras são minúsculas, mas cada gole é concentrado, e compartilhar como o sabor muda ao longo das infusões é a alegria do oolong taiwanês."
+    },
+    {
+     "h": "O que conta como chá de alta montanha",
+     "p": "O oolong taiwanês de alta montanha geralmente significa chá cultivado acima de cerca de 1.000 m, em áreas como Alishan, Lishan e Dayuling. Jardins mais altos e frios, com grandes oscilações entre o dia e a noite, retardam o crescimento e tendem a favorecer profundidade saborosa e aroma floral. A altitude sozinha não decide a qualidade, porém; a cultivar, o processamento e a torra importam tanto quanto."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1606,7 +1696,8 @@ window.TEAFaiCulture = [
    "vi": "Ở Đài Loan, các bậc cao niên từng tụ họp để chia sẻ trà ô long đậm từ những chiếc ấm đất nhỏ xíu — một phong tục gọi là laoren cha, sau này phát triển thành các trà nghệ quán ngày nay. Hãy khám phá nghi thức ưu tiên hương thơm bằng chén ngửi hương.",
    "yue": "喺台灣，用細紫砂壺將烏龍茶沖得濃醇、分住慢慢飲嘅「老人茶」文化，後來發展成茶藝館文化。呢篇會介紹先用聞香杯聞香嘅獨特次序。",
    "zh-CN": "在台湾，用小紫砂壶把乌龙茶泡得浓醇、分着慢慢喝的“老人茶”文化，后来发展成茶艺馆文化。本文介绍先用闻香杯闻香的独特顺序。",
-   "zh-TW": "在台灣，用小紫砂壺把烏龍茶泡得濃醇、分著慢慢喝的「老人茶」文化，後來發展成茶藝館文化。本文介紹先用聞香杯聞香的獨特順序。"
+   "zh-TW": "在台灣，用小紫砂壺把烏龍茶泡得濃醇、分著慢慢喝的「老人茶」文化，後來發展成茶藝館文化。本文介紹先用聞香杯聞香的獨特順序。",
+   "pt": "Em Taiwan, os mais velhos costumavam se reunir para compartilhar oolong forte de pequenos bules de argila — um costume chamado laoren cha que se transformou nas atuais casas de arte do chá. Descubra o ritual de sentir primeiro o aroma, usando a xícara de fragrância."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -1628,7 +1719,8 @@ window.TEAFaiCulture = [
    "vi": "Trà nghệ Đài Loan — Từ Laoren Cha đến trà quán",
    "yue": "台灣茶藝——由老人茶到茶藝館",
    "zh-CN": "台湾茶艺——从老人茶到茶艺馆",
-   "zh-TW": "台灣茶藝——從老人茶到茶藝館"
+   "zh-TW": "台灣茶藝——從老人茶到茶藝館",
+   "pt": "Arte do chá taiwanesa — Do laoren cha à casa de chá"
   }
  },
  {
@@ -2004,6 +2096,28 @@ window.TEAFaiCulture = [
      "h": "日常的茶歇",
      "p": "除了正式的下午茶，短短的茶歇也深深融入英國人的日常生活。工作間隙停下來，用馬克杯泡一杯袋泡紅茶加點牛奶，就像一個休息的訊號。客人來訪時先奉上一杯茶，也是英式待客的基本禮節。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Como começou o chá da tarde",
+     "p": "Na Grã-Bretanha de meados do século XIX, o costume de tomar chá com comida leve entre o almoço e um jantar tardio espalhou-se pela sociedade aristocrática, e diz-se que essa é a origem do chá da tarde. O chá preto é preparado forte em um bule, servido nas xícaras e finalizado com leite e açúcar a gosto. Essa bebida robusta e leitosa tornou-se a maneira característica britânica de tomar chá."
+    },
+    {
+     "h": "Os três andares, em ordem",
+     "p": "Em hotéis e salões de chá, o chá da tarde geralmente chega em um suporte de três andares. A ordem habitual é começar com sanduíches salgados, como os de pepino, no andar de baixo, passar aos scones com clotted cream e geleia no do meio e terminar com bolos e pequenos doces no de cima. Se o creme ou a geleia vai primeiro no scone é, por si só, uma rivalidade regional amistosa."
+    },
+    {
+     "h": "Leite primeiro ou chá primeiro?",
+     "p": "A Grã-Bretanha tem um debate antigo e bem-humorado sobre se o leite deve ir na xícara antes ou depois do chá. Diz-se que colocar o leite primeiro protegia as delicadas xícaras de porcelana do choque do chá quente. Nenhuma das maneiras está errada; cada casa simplesmente tem seu hábito."
+    },
+    {
+     "h": "A pausa para o chá do dia a dia",
+     "p": "Separada do chá da tarde formal, a curta pausa para o chá está entrelaçada à vida britânica cotidiana. Interromper o trabalho para uma caneca de chá de saquinho com leite é um pequeno sinal de que é hora de descansar. Oferecer primeiro uma xícara de chá a um visitante também é um gesto básico de hospitalidade britânica."
+    },
+    {
+     "h": "O chá britânico em números",
+     "p": "Um número amplamente citado estima o consumo britânico de chá em cerca de 100 milhões de xícaras por dia. Diz-se que o chá da tarde começou na década de 1840 com a duquesa de Bedford, que queria algo para aguentar até o jantar. O chá preto é tipicamente preparado forte com água fervente por 3 a 5 minutos, e o leite suaviza sua adstringência."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2034,7 +2148,8 @@ window.TEAFaiCulture = [
    "vi": "Trà đen đậm pha trong ấm, dùng với sữa và đường, cùng nghi thức ba tầng gồm bánh sandwich, scone và bánh ngọt — cộng thêm giờ nghỉ uống trà thường ngày.",
    "yue": "用茶壺濃沖紅茶，加奶加糖，再順序食三文治、司康同蛋糕——呢個就係英式下午茶，仲有日常生活入面唔少得嘅茶歇。",
    "zh-CN": "用茶壶浓泡红茶，配牛奶和糖，再依次享用三明治、司康和蛋糕——这就是英式下午茶，还有日常生活中不可缺少的茶歇。",
-   "zh-TW": "用茶壺濃泡紅茶，配牛奶和糖，再依序享用三明治、司康和蛋糕——這就是英式下午茶，還有日常生活中不可或缺的茶歇。"
+   "zh-TW": "用茶壺濃泡紅茶，配牛奶和糖，再依序享用三明治、司康和蛋糕——這就是英式下午茶，還有日常生活中不可或缺的茶歇。",
+   "pt": "Chá preto forte preparado no bule, servido com leite e açúcar, e o ritual de três andares de sanduíches, scones e bolos — além da pausa para o chá do dia a dia."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -2056,7 +2171,8 @@ window.TEAFaiCulture = [
    "vi": "Trà Chiều Anh Quốc",
    "yue": "英國嘅下午茶",
    "zh-CN": "英国下午茶",
-   "zh-TW": "英國下午茶"
+   "zh-TW": "英國下午茶",
+   "pt": "Chá da tarde britânico"
   }
  },
  {
@@ -2432,6 +2548,28 @@ window.TEAFaiCulture = [
      "h": "待客的象徵",
      "p": "無論是在商店買東西、去辦事，還是第一次到別人家裡做客，土耳其人總會先端上一杯茶。請人喝茶是最基本的歡迎方式，也是打開話匣子的訊號。一小杯熱茶，連接起人與人之間的距離。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O çaydanlık: um bule em dois andares",
+     "p": "O chá turco é feito em um çaydanlık, um par de chaleiras empilhadas. A água ferve na chaleira de baixo; parte dela umedece as folhas na chaleira menor de cima, que então fica em infusão lentamente no vapor até virar um concentrado forte. O concentrado é despejado em um copo e completado com água quente da chaleira de baixo, para que cada pessoa ajuste a intensidade a gosto."
+    },
+    {
+     "h": "Copos de tulipa sem alça",
+     "p": "O chá é servido em pequenos copos de vidro sem alça. Seu formato estreitado, semelhante a uma tulipa, realça a cor vermelha profunda do chá, e o vidro fino é agradável aos lábios. O açúcar geralmente vem em cubos ao lado, em vez de já mexido, com um pires e uma colherinha."
+    },
+    {
+     "h": "A nação mais sedenta de chá do mundo",
+     "p": "A Turquia está entre os países com maior consumo de chá per capita do mundo. A região de Rize, na costa do Mar Negro, é sua área de cultivo mais conhecida e fornece grande parte do chá bebido em casa. Em muitas casas, a chaleira fica no fogão do café da manhã até tarde da noite."
+    },
+    {
+     "h": "Um símbolo de hospitalidade",
+     "p": "Quer você esteja comprando algo em uma loja, visitando um escritório ou chegando à casa de alguém pela primeira vez, um copo de chá aparece primeiro. Oferecer chá é a boas-vindas mais básica e o sinal para a conversa começar — um copo pequeno e quente que conecta as pessoas."
+    },
+    {
+     "h": "O chá turco em números",
+     "p": "A Turquia costuma ocupar o primeiro lugar em consumo de chá per capita, com números acima de 3 kg por pessoa ao ano. A produção concentra-se em Rize, na costa do Mar Negro. Como o chá forte é diluído com água quente a gosto, o copo de cada convidado pode ser ajustado à intensidade preferida."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2461,7 +2599,8 @@ window.TEAFaiCulture = [
    "vi": "Trà pha đậm trong çaydanlık xếp chồng, điều chỉnh bằng nước nóng, và phục vụ với đường viên trong ly tulip không quai — lòng hiếu khách ở đất nước có mức tiêu thụ trà bình quân đầu người cao nhất thế giới.",
    "yue": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，裝喺冇手柄嘅鬱金香形玻璃杯入面，配埋方糖。人均飲茶量居世界前列嘅土耳其，茶就係待客之道。",
    "zh-CN": "用双层茶壶\"çaydanlık\"煮出浓茶，再加热水调浓度，盛在没有把手的郁金香形玻璃杯里，配上方糖。人均饮茶量居世界前列的土耳其，茶就是待客之道。",
-   "zh-TW": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，盛在沒有把手的鬱金香形玻璃杯裡，配上方糖。人均飲茶量居世界前列的土耳其，茶就是待客之道。"
+   "zh-TW": "用雙層茶壺「çaydanlık」煮出濃茶，再加熱水調濃度，盛在沒有把手的鬱金香形玻璃杯裡，配上方糖。人均飲茶量居世界前列的土耳其，茶就是待客之道。",
+   "pt": "Chá preparado forte em um çaydanlık empilhado, ajustado com água quente e servido com cubos de açúcar em copos de tulipa sem alça — hospitalidade em um país com o maior consumo de chá per capita do mundo."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -2483,7 +2622,8 @@ window.TEAFaiCulture = [
    "vi": "Çay Thổ Nhĩ Kỳ",
    "yue": "土耳其嘅紅茶",
    "zh-CN": "土耳其红茶",
-   "zh-TW": "土耳其紅茶"
+   "zh-TW": "土耳其紅茶",
+   "pt": "Çay turco"
   }
  },
  {
@@ -2859,6 +2999,28 @@ window.TEAFaiCulture = [
      "h": "一整天的待客之道",
      "p": "阿泰不只在客人來時出現，家庭聚餐、商店裡討價還價、朋友閒聊，都少不了它。準備和倒茶的通常是一家之主或主人，因為親手沏茶是對客人的敬意。在摩洛哥，一壺茶就等於一句「進來歇歇吧」的邀請。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Chá verde com hortelã e açúcar",
+     "p": "O atay marroquino geralmente é feito com chá verde chinês gunpowder como base, preparado no bule com folhas frescas de hortelã e uma quantidade generosa de açúcar. O sabor é um encontro do perfume fresco da hortelã com uma doçura intensa, bebido com as refeições ou depois delas como refresco. É servido em pequenos copos decorados."
+    },
+    {
+     "h": "O serviço de altura e a espuma",
+     "p": "O atay é servido com o bule bem acima do copo, em um fio fino. Isso incorpora ar ao chá, de modo que uma espuma fina se forma na superfície, e uma boa espuma é sinal de um bule bem feito. O próprio serviço de altura é uma pequena apresentação para o convidado — uma expressão de cuidado."
+    },
+    {
+     "h": "Três copos para o convidado",
+     "p": "O Marrocos é conhecido pelo costume de oferecer a um convidado até três copos de chá. O tempo passado bebendo chá é tempo passado sendo bem recebido, de modo que terminar um copo e sair de imediato pode perder o sentido do ritual. Um ditado atribui significados aos três copos — suavidade como a vida, força como o amor, amargor como a morte."
+    },
+    {
+     "h": "Hospitalidade o dia inteiro",
+     "p": "O atay aparece não só para convidados, mas também nas refeições em família, durante a pechincha nas lojas e em longas conversas com amigos. O chá geralmente é preparado e servido pelo chefe da família ou pelo anfitrião, porque fazê-lo você mesmo é uma marca de respeito. No Marrocos, um bule de chá é um convite para entrar e descansar."
+    },
+    {
+     "h": "O que vai no atay",
+     "p": "O atay marroquino prepara chá verde chinês, muitas vezes do estilo gunpowder, com hortelã fresca e bastante açúcar. É notavelmente doce, e servir de altura levanta espuma, resfria levemente o chá e espalha o aroma. Os três copos oferecidos a um convidado carregam significados proverbiais de vida, amor e morte."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2888,7 +3050,8 @@ window.TEAFaiCulture = [
    "vi": "Trà xanh với bạc hà tươi và đường, rót từ trên cao để tạo lớp bọt — nghi thức chào đón của Maroc, nổi tiếng với ba ly trà mời khách.",
    "yue": "喺綠茶入面加新鮮薄荷同糖，高高舉起茶壺倒出泡沫，呢個係摩洛哥嘅待客儀式，亦都以向客人敬三杯茶嘅風俗出名。",
    "zh-CN": "在绿茶中加入新鲜薄荷和糖，高高举起茶壶倒出泡沫，这是摩洛哥的待客仪式，也以向客人敬三杯茶的风俗闻名。",
-   "zh-TW": "在綠茶中加入新鮮薄荷和糖，高高舉起茶壺倒出泡沫，這是摩洛哥的待客儀式，也以向客人敬三杯茶的風俗聞名。"
+   "zh-TW": "在綠茶中加入新鮮薄荷和糖，高高舉起茶壺倒出泡沫，這是摩洛哥的待客儀式，也以向客人敬三杯茶的風俗聞名。",
+   "pt": "Chá verde com hortelã fresca e açúcar, servido de altura para levantar espuma — o ritual marroquino de boas-vindas, famoso pelos três copos oferecidos a um convidado."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -2910,7 +3073,8 @@ window.TEAFaiCulture = [
    "vi": "Atay Maroc",
    "yue": "摩洛哥嘅薄荷茶",
    "zh-CN": "摩洛哥薄荷茶",
-   "zh-TW": "摩洛哥薄荷茶"
+   "zh-TW": "摩洛哥薄荷茶",
+   "pt": "Atay marroquino"
   }
  },
  {
@@ -3286,6 +3450,28 @@ window.TEAFaiCulture = [
      "h": "火車旅行與薩莫瓦爾",
      "p": "在幅員遼闊的俄羅斯，長途火車是生活的一部分，茶則是旅途的伴侶。火車上把玻璃杯套進金屬杯托「podstakannik」裡端茶，這樣車廂搖晃也不容易灑出來，這一景象成了象徵。直到今天，在俄羅斯的長途列車上，一杯熱茶仍能慰藉漫長的旅程。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O samovar: uma chaleira que ferve sozinha",
+     "p": "Um samovar é um recipiente de metal que ferve água e a mantém quente; seu próprio nome carrega o sentido russo de “ferver sozinho”. Tradicionalmente era aquecido com lenha ou carvão; hoje as versões elétricas são comuns. Com um samovar no centro da mesa, família e convidados se reuniam ao redor dele e passavam longas horas tomando chá."
+    },
+    {
+     "h": "Zavarka: concentrado forte, diluído",
+     "p": "O método russo começa com a zavarka — folhas de chá preparadas bem fortes em um bule pequeno até virarem um concentrado. Para servir, você despeja um pouco de zavarka em uma xícara e completa com água quente do samovar, ajustando a intensidade ao seu gosto. Prepare uma vez e muitas pessoas podem aproveitar o chá por horas, cada uma na intensidade preferida."
+    },
+    {
+     "h": "Geleia e açúcar entre os dentes",
+     "p": "Os russos tradicionalmente tomam uma colherada de geleia (varenye) junto com o chá, ou a misturam nele. Um costume mais antigo era segurar um cubo de açúcar entre os dentes e beber o chá através dele, deixando a doçura penetrar aos poucos. Amargo e doce apreciados juntos, em pequenas doses — uma cultura do chá moldada por um país frio."
+    },
+    {
+     "h": "O samovar sobre os trilhos",
+     "p": "Em um país tão vasto quanto a Rússia, os trens de longa distância faziam parte da vida, e o chá era seu companheiro. Nos trens, o chá era servido em copos colocados em suportes de metal chamados podstakannik, para a bebida não derramar com o balanço do vagão — uma imagem que se tornou icônica. Ainda hoje, um copo quente de chá conforta os passageiros nas longas viagens ferroviárias da Rússia."
+    },
+    {
+     "h": "Por dentro de um samovar",
+     "p": "Um samovar tradicional aquece a água com carvão em uma chaminé central, com um bule de concentrado forte de chá mantido aquecido no topo. Para servir, um pouco de concentrado vai para o copo e é diluído com água quente do samovar. Os samovares elétricos são comuns hoje, e a caldeira de água quente de um vagão de trem é sua descendente."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3315,7 +3501,8 @@ window.TEAFaiCulture = [
    "vi": "Nước luôn sôi trong samovar, nước cốt trà đặc zavarka được pha loãng theo khẩu vị — cách uống trà của người Nga, với mứt ăn kèm, viên đường ngậm giữa hai hàm răng, và chiếc samovar đồng hành trên những chuyến tàu dài.",
    "yue": "用薩莫瓦爾煲水，將濃縮茶「扎瓦爾卡」溝稀嚟飲，呢個係俄羅斯嘅方式。仲有配果醬、含住方糖飲茶嘅老風俗，同埋長途火車上面嘅薩莫瓦爾。",
    "zh-CN": "用萨莫瓦尔烧水，把浓缩茶\"扎瓦尔卡\"稀释着喝，这是俄罗斯的方式。还有配果酱、把方糖含在嘴里喝茶的老风俗，以及长途火车上的萨莫瓦尔。",
-   "zh-TW": "用薩莫瓦爾燒水，把濃縮茶「扎瓦爾卡」稀釋著喝，這是俄羅斯的方式。還有配果醬、把方糖含在嘴裡喝茶的老風俗，以及長途火車上的薩莫瓦爾。"
+   "zh-TW": "用薩莫瓦爾燒水，把濃縮茶「扎瓦爾卡」稀釋著喝，這是俄羅斯的方式。還有配果醬、把方糖含在嘴裡喝茶的老風俗，以及長途火車上的薩莫瓦爾。",
+   "pt": "Água mantida fervendo em um samovar, concentrado forte de zavarka diluído a gosto — o modo russo de tomar chá, com geleia ao lado, cubos de açúcar entre os dentes e o samovar como companheiro de longas viagens de trem."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -3337,7 +3524,8 @@ window.TEAFaiCulture = [
    "vi": "Chiếc Samovar của Nga",
    "yue": "俄羅斯嘅薩莫瓦爾",
    "zh-CN": "俄罗斯的萨莫瓦尔",
-   "zh-TW": "俄羅斯的薩莫瓦爾"
+   "zh-TW": "俄羅斯的薩莫瓦爾",
+   "pt": "O samovar da Rússia"
   }
  },
  {
@@ -4613,6 +4801,80 @@ window.TEAFaiCulture = [
      "h": "如何挑選你的第一件茶具",
      "p": "從一把瓷蓋碗或一隻約100–150毫升的小瓷壺，再配兩個杯子開始。材質中立，能如實呈現每款茶，保養也容易。如果精確分離葉水最重要，飄逸杯是很好的首選；如果簡單的一杯優先，那就選籃式濾茶器。以後隨著你的茶的世界變寬，為某個茶類添置一件專用器具，比如一把紫砂壺，是這個愛好裡安靜的樂趣之一。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Por que há tantas maneiras de preparar chá?",
+     "p": "As mesmas folhas têm sabor diferente em recipientes diferentes. Cada utensílio retém o calor de um jeito, dá às folhas uma quantidade diferente de espaço para se abrir e coa à sua maneira — de modo que cada cultura do chá desenvolveu o recipiente adequado ao seu chá. Este guia percorre os preparadores que as pessoas realmente usam hoje, em ordem de popularidade."
+    },
+    {
+     "h": "1. A caneca e o infusor de chá — a xícara mais comum de todas",
+     "p": "Provavelmente mais chá é preparado em uma caneca do que em qualquer outra coisa. Um infusor de cesta pendurado dentro de uma caneca, cheio de folhas e retirado quando o preparo termina, é simples de lavar e exato para uma única xícara; o saquinho de chá é uma extensão da mesma ideia. Folhas espremidas em um pequeno infusor de bola não conseguem se abrir direito, de modo que, para folhas soltas, uma cesta espaçosa que preencha a caneca é o utensílio melhor. Para a maioria das pessoas que começa com chá de folhas soltas em casa ou na mesa de trabalho, este é o primeiro utensílio de chá que possuem."
+    },
+    {
+     "h": "2. O bule — um bule para compartilhar",
+     "p": "O bule ocidental é o coração da cultura do chá preto: um corpo de porcelana ou aço com coador embutido, preparando várias xícaras de uma vez para compartilhar, às vezes sob um abafador de bule para manter o calor. Os grandes bules do chá da tarde inglês são o exemplo clássico. As folhas nadam livremente no bule, de modo que o sabor sai uniforme, e ele brilha quando muitas xícaras são necessárias. A contrapartida é o volume — é um mundo diferente do preparo gongfu, em que um bule pequeno é reutilizado muitas vezes para uma ou duas pessoas."
+    },
+    {
+     "h": "3. O gaiwan — o recipiente básico do chá chinês",
+     "p": "Uma tampa, uma tigela e um pires: o gaiwan é o preparador mais básico do chá chinês. Incline a tampa e despeje pela fresta, e ele pode preparar quase tudo — oolong, chá verde, branco ou preto. Levantar a tampa para sentir o aroma nela faz parte de como um chá é avaliado e, como o gaiwan mostra o sabor de um chá sem acrescentar nada de si, também é o recipiente padrão para degustação e avaliação. É fácil de lavar, mas encha-o apenas até cerca de 80 por cento no início — um gaiwan transbordando é quente de segurar."
+    },
+    {
+     "h": "Usando um gaiwan — aquecer, despejar e o calor",
+     "p": "As três peças de um gaiwan carregam um antigo simbolismo: a tampa é o céu, o pires é a terra e a tigela entre eles é a pessoa — daí seu outro nome, tigela dos três poderes (三才碗). Para preparar, primeiro aqueça o gaiwan com água quente e descarte-a, depois acrescente as folhas; cerca de um terço do volume da tigela é uma boa quantidade inicial. Despeje a água, tampe, deixe em infusão por pouco tempo e retire qualquer espuma da superfície com a tampa. Para servir, incline a tampa para abrir uma pequena fresta, segure a borda da tigela entre o polegar e o dedo médio, com o indicador pressionando a tampa no lugar, e vire o pulso — o líquido sai enquanto as folhas ficam atrás da tampa. Se parecer quente demais para segurar, a causa habitual é encher demais: encha apenas até cerca de 80 por cento e, se ainda estiver quente, levante o gaiwan inteiro pelo pires. Um gaiwan cuja borda se abre levemente para fora também permanece mais frio nas pontas dos dedos, o que o torna uma boa peça para iniciantes. Fácil de lavar e aberto para observar as folhas se desdobrarem, o gaiwan é o primeiro recipiente mais recomendado de todos."
+    },
+    {
+     "h": "4. O piao yi bei — coar ao apertar um botão",
+     "p": "O piao yi bei (飄逸杯) é um preparador moderno de Taiwan. Folhas e água vão para a câmara superior; quando o preparo está pronto, apertar um botão drena o líquido por um filtro para a xícara ou jarra abaixo, deixando as folhas para trás. Como folha e água se separam exatamente no momento escolhido, passar do ponto de infusão é quase impossível, e a rotina de um botão serve tanto para a mesa de trabalho quanto para a cozinha. Situado entre o ritual do chá gongfu e o compromisso de um saquinho de chá, é especialmente popular entre iniciantes em folhas soltas."
+    },
+    {
+     "h": "5. A prensa francesa — um utensílio de café que prepara chá",
+     "p": "A prensa francesa foi projetada para café, mas é amplamente usada para chá. Folhas e água quente descansam no recipiente de vidro, depois o êmbolo — uma haste com um filtro fino de metal — é pressionado para prender as folhas no fundo. Sua grande capacidade a torna prática para chá gelado e chás de ervas em quantidade. Um cuidado: mesmo pressionadas, as folhas permanecem em contato com a água e continuam extraindo, de modo que despeje tudo em outro bule ou xícaras assim que estiver pronto, ou a última xícara fica amarga."
+    },
+    {
+     "h": "6. O bule de zisha — argila que se lembra do chá",
+     "p": "O bule de zisha é um pequeno bule feito da argila roxa (紫砂) de Yixing, na China. Sem esmalte, os poros finos da argila absorvem um pouco do aroma do chá a cada preparo, e diz-se que um bule bem usado arredonda o sabor do seu chá com o tempo. A mesma absorção significa que um bule deve ser dedicado a uma família de chá — oolong em um, puerh em outro. Seu tamanho pequeno serve para chás preparados muitas vezes, e apreciadores dedicados mantêm um bule separado para cada favorito."
+    },
+    {
+     "h": "7. Kyusu e houhin — recipientes para o chá verde japonês",
+     "p": "O kyusu (急須) é um bule japonês de uma mão, com alça lateral, moldado em torno do sencha e do gyokuro — chás verdes preparados brevemente em água mais fria — e muitos têm uma malha fina embutida no bico para reter as folhas pequenas. O houhin (宝瓶) é um kyusu sem alça, aninhado na palma da mão para servir; como o calor chega diretamente à mão, ele ajuda a julgar a temperatura da água e é adorado para preparar um bom gyokuro."
+    },
+    {
+     "h": "8. O tetsubin — uma chaleira de ferro para água, não para chá",
+     "p": "O tetsubin (鉄瓶) do Japão, estritamente, não é um preparador, mas uma chaleira de ferro fundido para ferver água. Seu ferro pesado retém o calor magnificamente, e a água de uma chaleira de ferro tem reputação antiga de suavidade. Versões revestidas de esmalte são vendidas para preparo, mas em um tetsubin sem revestimento o ferro encontra os taninos do chá e muda o sabor — a regra clássica é ferver água nele e preparar em outra coisa."
+    },
+    {
+     "h": "9. Utensílios de matcha — chawan, chasen, chashaku",
+     "p": "O matcha não fica em infusão, mas é batido, de modo que seus utensílios são diferentes. O pó vai para um chawan (tigela de chá) largo e fundo, e um chasen — um batedor esculpido de uma única peça de bambu fendida em dentes finos — o bate até virar uma espuma lisa. Um chashaku, uma colher fina de bambu, mede o pó, e uma peneirinha evita grumos. A tigela é ao mesmo tempo o recipiente de preparo e a xícara de beber."
+    },
+    {
+     "h": "10. A jarra da harmonia e a xícara — compartilhar e sentir o aroma",
+     "p": "O gong dao bei, ou jarra da harmonia, recebe primeiro o chá preparado do bule, uniformizando sua intensidade antes de ser despejado nas xícaras — justo para cada bebedor, como o nome promete, de modo que a primeira e a última xícara tenham o mesmo sabor. No serviço gongfu taiwanês, uma xícara alta de aroma para cheirar é combinada com a pequena xícara de beber na qual ela é despejada. As próprias xícaras também importam: xícaras pequenas e finas concentram o aroma, e um interior branco mostra a cor verdadeira do líquido."
+    },
+    {
+     "h": "11. A garrafa de preparo a frio — preparar esperando",
+     "p": "Uma garrafa com coador na tampa, cheia de folhas e água fria e deixada na geladeira por algumas horas, faz chá de preparo a frio. Sem água quente envolvida, o amargor fica baixo e a doçura e o aroma vêm para a frente — um favorito de verão para chá verde, oolong e ervas. É menos um preparador do que uma maneira de esperar, mas é um método genuíno, com seu próprio manejo de tempo e temperatura."
+    },
+    {
+     "h": "O material muda o sabor — porcelana e vidro",
+     "p": "A porcelana tem superfície lisa e não absorvente, de modo que nada do chá anterior permanece na xícara seguinte — o material mais tolerante para um iniciante que prepara muitos tipos de chá em um só recipiente. O vidro permite observar a cor do líquido e as folhas se desdobrarem, um prazer com chás verdes e chás florais, mas perde calor rapidamente e o chá esfria depressa. Quanto a quais chás combinam com eles: a porcelana não rouba aroma, de modo que é segura para tudo, dos delicados chás verde, branco e amarelo ao chá preto e ao oolong. O vidro está no seu melhor com chás verde e branco e chás florais, em que observar as folhas se abrirem e a cor se desenvolver é metade do prazer; sua fraca retenção de calor o torna uma combinação pior para oolong e chás escuros, que precisam que a água permaneça quente."
+    },
+    {
+     "h": "O material muda o sabor — argila zisha e ferro",
+     "p": "A argila zisha absorve aroma e, portanto, pertence a uma família de chá; a força do ferro é ferver água. No fim, cada material tem seu próprio trabalho: a neutralidade da porcelana carrega o sabor fielmente, o vidro dá o prazer de observar, a zisha cresce com seu chá e o ferro cuida da água. Qual chá, em qual cenário, decide o material. A zisha retém bem o calor e guarda o aroma, de modo que combina melhor com chás preparados quentes e muitas vezes — oolong e chás escuros como o puerh — enquanto para chás verde e branco, cujo perfume delicado é todo o ponto, a argila tira demais dele. O ferro não é realmente um material de preparo, mas a água suave de uma chaleira de ferro é uma boa base para todas as seis famílias de chá; em um bule de ferro revestido de esmalte usado para preparo, chás preto e escuro bem fortes são a combinação mais segura."
+    },
+    {
+     "h": "Como tamanho e formato afetam a xícara",
+     "p": "Um bule pequeno mantém alta a proporção folha-água, concentrando o aroma — o formato certo para o preparo gongfu e muitas infusões curtas. Um bule grande prepara uma quantidade generosa de uma vez para uma mesa de bebedores. Confira também os detalhes práticos: um bico que corta o fluxo de forma limpa e uma tampa que encaixa bem importam tanto quanto a aparência. As xícaras seguem a mesma lógica — xícaras pequenas e finas concentram o aroma e permitem sentir a temperatura de cada gole."
+    },
+    {
+     "h": "Escolhendo seu primeiro utensílio de chá",
+     "p": "Comece com um gaiwan de porcelana ou um pequeno bule de porcelana de cerca de 100–150 ml e duas xícaras. O material neutro mostra cada chá como ele é, e o cuidado é fácil. Se separar folha e água com precisão importa mais, um piao yi bei é uma boa primeira escolha; se a simplicidade de uma xícara vencer, que seja um infusor de cesta. Depois, à medida que seu mundo do chá se amplia, acrescentar um recipiente dedicado como um bule de zisha para uma família de chá é um dos prazeres tranquilos do hobby."
+    },
+    {
+     "h": "Escolhendo utensílios por volume",
+     "p": "O volume molda o sabor. Para preparo gongfu solo, 100–150 ml funciona bem; para duas pessoas, 150–200 ml; um bule para chá preto de saquinho é confortável com 400–600 ml. Use cerca de 2–3 g de folha por 100 ml de água e ajuste a folha ao tamanho do recipiente para manter a intensidade uniforme. Começar com um gaiwan ou bule pequeno e acrescentar peças para os chás que você mais bebe evita erros caros."
+    }
    ]
   },
   "cat": "ware",
@@ -4696,7 +4958,8 @@ window.TEAFaiCulture = [
    "vi": "Từ cốc và rây lọc trà đến gaiwan, ấm tử sa, piao yi bei và French press — mọi vật dụng để pha trà, xếp theo mức độ phổ biến, cùng với cách chất liệu và kích cỡ thay đổi chén trà và cách chọn món đầu tiên của bạn.",
    "yue": "由水杯同濾茶器，到蓋碗、紫砂壺、飄逸杯同法式壓濾壺——按受歡迎程度介紹晒所有沖茶嘅器具，仲講埋材質同大細點樣影響茶湯，同埋點揀第一件茶具。",
    "zh-CN": "从马克杯和滤茶器，到盖碗、紫砂壶、飘逸杯和法压壶——按受欢迎程度盘点所有泡茶的器具，并讲解材质与大小如何改变茶汤，以及如何挑选你的第一件茶具。",
-   "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。"
+   "zh-TW": "從馬克杯和濾茶器，到蓋碗、紫砂壺、飄逸杯和法式濾壓壺——按受歡迎程度盤點所有泡茶的器具，並說明材質與大小如何改變茶湯，以及如何挑選你的第一件茶具。",
+   "pt": "Da caneca e do infusor ao gaiwan, ao bule de zisha, ao piao yi bei e à prensa francesa — cada recipiente para preparar chá, em ordem de popularidade, além de como o material e o tamanho mudam a xícara e como escolher sua primeira peça."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -4716,7 +4979,8 @@ window.TEAFaiCulture = [
    "vi": "Tất cả dụng cụ pha trà — Mọi vật dụng để pha trà",
    "yue": "茶具大全——沖茶器具一覽",
    "zh-CN": "茶具全览——所有泡茶的器具",
-   "zh-TW": "茶具全覽——所有泡茶的器具"
+   "zh-TW": "茶具全覽——所有泡茶的器具",
+   "pt": "Utensílios de chá, todos eles — Cada recipiente para preparar chá"
   }
  },
  {
@@ -5012,6 +5276,24 @@ window.TEAFaiCulture = [
      "h": "處理茶葉的器具",
      "p": "茶荷是小碟形狀的器具，用來盛取茶葉展示給客人，或把茶葉送入茶具；茶則是像勺子一樣舀取茶葉的工具。茶針用來疏通被茶葉堵住的壺嘴，茶夾則用來夾取茶葉和杯子。這些小工具各司其職，讓茶席保持整潔從容。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Bandeja de chá e jarra da harmonia",
+     "p": "A bandeja de chá (chapan) é a tábua sobre a qual tudo fica, construída com drenagem para que a água despejada sobre os utensílios escorra para um reservatório abaixo. Isso permite aquecer e enxaguar os utensílios bem onde você está sentado. A jarra da harmonia (gongdaobei) é uma jarrinha que recebe primeiro o chá preparado, uniformizando sua intensidade antes de dividi-lo entre as xícaras, para que a primeira xícara servida tenha o mesmo sabor da última."
+    },
+    {
+     "h": "Xícara de aroma e xícara de degustação",
+     "p": "A xícara de aroma é alta e estreita: o chá é despejado primeiro nela, depois transferido para a xícara de degustação, e você sente o perfume que ficou na xícara de aroma vazia. A xícara de degustação é aquela da qual você realmente bebe. Essa dupla, popularizada em Taiwan, é uma ótima maneira de apreciar o perfume em camadas dos chás oolong."
+    },
+    {
+     "h": "Utensílios para manusear as folhas",
+     "p": "Um suporte de chá (chahe) é um pequeno prato em forma de colher para apresentar as folhas secas aos convidados e guiá-las para dentro do bule, enquanto uma colher de chá (chaze) mede e move as folhas. Uma agulha de chá desobstrui folhas presas em um bico, e pinças são usadas para manusear folhas e xícaras quentes. Cada utensílio é pequeno, mas juntos mantêm a mesa organizada e sem pressa."
+    },
+    {
+     "h": "Um conjunto inicial mínimo",
+     "p": "Você não precisa de um conjunto gongfu completo de uma vez. Um gaiwan ou bule pequeno, uma jarrinha de vidro no lugar da jarra da harmonia, duas ou três xícaras e uma tigela para recolher a água bastam para começar. Uma bandeja de chá é conveniente, mas uma bandeja funda substitui bem. Utensílios para folhas, como uma colher de chá, movem as folhas sem esmagá-las."
+    }
    ]
   },
   "cat": "ware",
@@ -5041,7 +5323,8 @@ window.TEAFaiCulture = [
    "vi": "Khay trà, chén tống, chén ngửi hương và chén thưởng trà, trà hà và kim trà — bài viết này giải thích từng dụng cụ trên bàn trà công phu và cho thấy cách bày một bộ đơn giản tại nhà.",
    "yue": "茶盤、公道杯、聞香杯同品茗杯、茶荷同茶針——呢篇會逐一講解工夫茶席上面器具嘅名同作用，仲會介紹喺屋企簡單置備嘅方法。",
    "zh-CN": "茶盘、公道杯、闻香杯与品茗杯、茶荷与茶针——本文逐一讲解工夫茶席上器具的名字和作用，也介绍在家简易置备的方法。",
-   "zh-TW": "茶盤、公道杯、聞香杯與品茗杯、茶荷與茶針——本文逐一講解工夫茶席上器具的名字和作用，也介紹在家簡易置備的方法。"
+   "zh-TW": "茶盤、公道杯、聞香杯與品茗杯、茶荷與茶針——本文逐一講解工夫茶席上器具的名字和作用，也介紹在家簡易置備的方法。",
+   "pt": "Bandeja de chá, jarra da harmonia, xícara de aroma e xícara de degustação, suporte de chá e agulha de chá — este guia explica cada utensílio da mesa de chá gongfu e mostra como montar uma versão simples em casa."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -5063,7 +5346,8 @@ window.TEAFaiCulture = [
    "vi": "Bộ Trà Công Phu — Tên Gọi và Vai Trò của Từng Dụng Cụ",
    "yue": "工夫茶茶具套裝——每件器具嘅名同作用",
    "zh-CN": "工夫茶茶具套装——每件器具的名字与作用",
-   "zh-TW": "工夫茶茶具套裝——每件器具的名字與作用"
+   "zh-TW": "工夫茶茶具套裝——每件器具的名字與作用",
+   "pt": "O conjunto de chá gongfu — Nomes e funções de cada utensílio"
   }
  },
  {
@@ -6499,6 +6783,81 @@ window.TEAFaiCulture = [
       "發酵度 不發酵 · 無咖啡因 · 水溫 90~100℃ · 茶量 · 水 3g / 200ml · 泡茶 5分"
      ]
     }
+   ],
+   "pt": [
+    {
+     "h": "Todos da mesma planta",
+     "p": "Chás que parecem completamente diferentes — chá verde, chá preto, oolong — todos começam no mesmo lugar: as folhas de uma única espécie, Camellia sinensis. Cultivar, solo e época de colheita moldam o sabor, mas o que decide em que tipo de chá uma folha se torna é principalmente como ela é processada após a colheita."
+    },
+    {
+     "h": "A oxidação é a chave",
+     "p": "Assim que uma folha é colhida, a oxidação começa à medida que os compostos dentro dela reagem com o ar. O chá verde interrompe isso cedo, com vapor ou torra na panela, mantendo seu caráter fresco e verde; o chá preto é enrolado e totalmente oxidado, o que lhe dá cor marrom-avermelhada e sabor mais profundo. O oolong para em algum ponto intermediário, razão pela qual é chamado de parcialmente oxidado."
+    },
+    {
+     "h": "Os seis tipos em resumo",
+     "p": "O chá branco é o menos processado — brotos jovens são apenas murchados e secos, de modo que oxida apenas levemente. O chá amarelo é feito de modo muito parecido com o chá verde, mas acrescenta uma etapa de empilhar as folhas úmidas, o que suaviza o gosto. O chá escuro passa por pós-fermentação microbiana depois de pronto, sendo o pu'er o exemplo mais conhecido. Juntos, os seis tipos são chá verde, branco, amarelo, oolong, preto e escuro."
+    },
+    {
+     "h": "Por que as bebidas de ervas não são “chá”",
+     "p": "Muitas bebidas cotidianas chamadas de chá — chá de cevada, rooibos, camomila — não contêm folha alguma da planta do chá. Estritamente falando, são infusões de ervas ou tisanas, uma categoria separada do chá verdadeiro. Isso não é um julgamento sobre o sabor delas, apenas uma diferença de ingredientes, e conferir o rótulo é um bom hábito que torna o mundo do chá mais claro."
+    },
+    {
+     "h": "Cada família em resumo",
+     "p": "Os valores de referência antes exibidos no topo de cada família na enciclopédia, reunidos aqui: oxidação, temperatura da água, proporção folha-água e tempo da primeira infusão de cada família."
+    },
+    {
+     "h": "Chá verde",
+     "p": [
+      "Tudo se decide nas 24 horas após a colheita — uma corrida contra o tempo.",
+      "Oxidação 0% · Água 70~80℃ · Folha · água 2~3g / 200ml · Primeira infusão 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Chá oolong",
+     "p": [
+      "A arte da semioxidação: parar exatamente no ponto desejado.",
+      "Oxidação 15–70% · Água 90~95℃ · Folha · água 5~7g / 200ml · Primeira infusão 45 s"
+     ]
+    },
+    {
+     "h": "Chá preto",
+     "p": [
+      "Totalmente oxidado. A cor vermelha e a força para sustentar o leite vêm daqui.",
+      "Oxidação 80–95% · Água 95~100℃ · Folha · água 3~5g / 200ml · Primeira infusão 3 min"
+     ]
+    },
+    {
+     "h": "Chá escuro · Pu-erh",
+     "p": [
+      "Aqui o tempo não é prazo de validade; é um ingrediente.",
+      "Oxidação Pós-fermentado · Água 100℃ · Folha · água 5g / 100ml · Primeira infusão 20 s"
+     ]
+    },
+    {
+     "h": "Chá branco",
+     "p": [
+      "Murchar e secar — é só isso, de modo que a qualidade da folha aparece sem disfarce.",
+      "Oxidação 5–10% · Água 80~90℃ · Folha · água 3~4g / 200ml · Primeira infusão 2 min"
+     ]
+    },
+    {
+     "h": "Chá amarelo",
+     "p": [
+      "Uma etapa extra — o amarelecimento selado — dá a doçura mais suave das seis famílias de chá, e a mais rara delas.",
+      "Oxidação 10–20% · Água 80~85℃ · Folha · água 3g / 200ml · Primeira infusão 1 min 30 s"
+     ]
+    },
+    {
+     "h": "Chá cotidiano e de ervas",
+     "p": [
+      "Grãos, raízes e frutas torrados ou secos em vez do arbusto do chá, e flores e folhas em infusão como estão — sem cafeína, sempre à mão.",
+      "Oxidação Nenhuma · sem cafeína · Água 90~100℃ · Folha · água 3g / 200ml · Primeira infusão 5 min"
+     ]
+    },
+    {
+     "h": "Faixas aproximadas de oxidação",
+     "p": "A oxidação costuma ser descrita aproximadamente como chá verde 0%, branco 5–10%, amarelo 10–20%, oolong 10–70% e preto 80–100%. São guias aproximados que variam conforme o produtor e a região, e o chá escuro é classificado pela pós-fermentação microbiana, e não pela oxidação. Dentro do oolong, os estilos frescos e perfumados oxidam levemente, enquanto a Oriental Beauty oxida muito mais."
+    }
    ]
   },
   "cat": "basics",
@@ -6526,7 +6885,8 @@ window.TEAFaiCulture = [
    "vi": "Từ trà xanh đến hắc trà, mọi loại trà thực thụ đều bắt đầu từ lá của cùng một cây trà. Bài viết này giải thích quá trình oxy hóa và chế biến chia chúng thành sáu loại ra sao — và vì sao các loại đồ uống thảo mộc, nói một cách nghiêm ngặt, không phải là trà.",
    "yue": "由綠茶到黑茶，世上所有茶都嚟自同一棵茶樹嘅葉。呢篇會講解氧化同加工方法嘅差異點樣將茶分成六大類，同埋代用茶點解唔算真正嘅「茶」。",
    "zh-CN": "从绿茶到黑茶，世上所有的茶都来自同一棵茶树的叶子。本文讲解氧化与加工方法的差异如何把茶分成六大类，以及代用茶为什么不算真正的“茶”。",
-   "zh-TW": "從綠茶到黑茶，世上所有的茶都來自同一棵茶樹的葉子。本文講解氧化與加工方法的差異如何把茶分成六大類，以及代用茶為什麼不算真正的「茶」。"
+   "zh-TW": "從綠茶到黑茶，世上所有的茶都來自同一棵茶樹的葉子。本文講解氧化與加工方法的差異如何把茶分成六大類，以及代用茶為什麼不算真正的「茶」。",
+   "pt": "Do chá verde ao chá escuro, todo chá verdadeiro começa como folha da mesma planta de chá. Este artigo explica como a oxidação e o processamento os dividem em seis tipos — e por que as infusões de ervas não são, estritamente falando, chá."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -6548,7 +6908,8 @@ window.TEAFaiCulture = [
    "vi": "Sáu Loại Trà — Một Lá Trà, Nhiều Loại Trà",
    "yue": "茶嘅六大類——同一塊葉，唔同嘅茶",
    "zh-CN": "茶的六大类——同一片叶子，不同的茶",
-   "zh-TW": "茶的六大類——同一片葉子，不同的茶"
+   "zh-TW": "茶的六大類——同一片葉子，不同的茶",
+   "pt": "Os seis tipos de chá — Uma folha, muitos chás"
   }
  },
  {
@@ -6924,6 +7285,28 @@ window.TEAFaiCulture = [
      "h": "浸泡時間的原則",
      "p": "浸泡時間從短開始更安全，因為任何茶泡得太久都會變得苦澀。多次沖泡的茶，越往後成分越淡，所以原則上每一泡都要把時間稍微延長一些（約10～20秒）。覺得濃就縮短，覺得淡就延長，慢慢找到適合自己口味的基準。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Por que a temperatura muda o gosto",
+     "p": "Quanto mais quente a água, mais rápido e mais completamente os compostos das folhas se dissolvem. Os componentes amargos e adstringentes, em particular, saem prontamente em água muito quente, de modo que despejar água fervente sobre um chá feito de folhas jovens traz o amargor para a frente antes da doçura e do umami. Água fria demais tem o problema oposto: aroma e sabor ficam presos e a xícara fica sem graça."
+    },
+    {
+     "h": "Temperaturas recomendadas por tipo de chá",
+     "p": "Chás verdes feitos de folhas jovens geralmente são preparados a 70–80°C, e chás verdes mais finos muitas vezes pedem água ainda mais fria. Chás branco e amarelo combinam com 80–90°C, enquanto o oolong se abre melhor em água quente em torno de 90°C e acima. Chás preto e escuro têm folhas mais resistentes e mais oxidadas e precisam de água a 95–100°C, recém-fervida, para terem seu melhor sabor."
+    },
+    {
+     "h": "Resfriando a água com uma jarra",
+     "p": "Despejar água recém-fervida em uma jarra de resfriamento ou recipiente vazio baixa sua temperatura em aproximadamente dez graus a cada transferência. Sem termômetro, você pode ajustar pelo número de transferências ou simplesmente deixar a água descansar sem tampa por um tempo curto. Para chá verde, a ordem segura é resfriar a água primeiro e depois despejá-la sobre as folhas."
+    },
+    {
+     "h": "A regra do tempo de infusão",
+     "p": "Comece curto — qualquer chá fica amargo e áspero se ficar em infusão por tempo demais. Para chás preparados várias vezes, cada infusão extrai menos que a anterior, de modo que alongue o tempo um pouco a cada rodada, em cerca de dez a vinte segundos. Se uma xícara ficar forte demais, encurte o tempo; fraca demais, alongue-o, e você encontrará seu próprio padrão."
+    },
+    {
+     "h": "Quanta folha",
+     "p": "A quantidade de folha importa tanto quanto temperatura e tempo. Uma base comum é 2–3 g por 200 ml de água; um saquinho de chá tem aproximadamente 2 g. Para infusões gongfu curtas e repetidas, a folha pode subir a cerca de 5 g por 100 ml. Se um chá ficar fraco, acrescentar um pouco mais de folha muitas vezes o aprofunda com menos amargor extra do que deixar em infusão por mais tempo."
+    }
    ]
   },
   "cat": "basics",
@@ -6951,7 +7334,8 @@ window.TEAFaiCulture = [
    "vi": "Cùng một loại trà có thể có vị hoàn toàn khác nhau tùy thuộc vào nhiệt độ nước và thời gian ngâm. Bài viết này trình bày nhiệt độ khuyến nghị theo từng loại trà, vì sao nước quá nóng làm trà đắng, cách làm nguội nước bằng bình làm nguội, và cách kéo dài thời gian cho mỗi lần ngâm lại.",
    "yue": "同一款茶，水溫同浸泡時間唔同，味道可以完全唔一樣。呢篇整理咗各類茶嘅推薦水溫、水太熱會變澀嘅原因、用涼水壺降溫嘅方法，同埋沖多幾次嗰陣延長時間嘅原則。",
    "zh-CN": "同一款茶，水温和浸泡时间不同，味道可以完全不一样。本文整理了各类茶的推荐水温、水太烫会发涩的原因、用凉水壶降温的方法，以及多次冲泡时延长时间的原则。",
-   "zh-TW": "同一款茶，水溫和浸泡時間不同，味道可以完全不一樣。本文整理了各類茶的推薦水溫、水太燙會發澀的原因、用涼水壺降溫的方法，以及多次沖泡時延長時間的原則。"
+   "zh-TW": "同一款茶，水溫和浸泡時間不同，味道可以完全不一樣。本文整理了各類茶的推薦水溫、水太燙會發澀的原因、用涼水壺降溫的方法，以及多次沖泡時延長時間的原則。",
+   "pt": "O mesmo chá pode ter sabor completamente diferente dependendo da temperatura da água e do tempo de infusão. Este guia cobre as temperaturas recomendadas por tipo de chá, por que água quente demais deixa o chá amargo, como resfriar a água com uma jarra de resfriamento e como alongar cada reinfusão."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -6973,7 +7357,8 @@ window.TEAFaiCulture = [
    "vi": "Nhiệt Độ Nước và Thời Gian Ngâm — Những Điều Cơ Bản",
    "yue": "水溫同浸泡時間嘅基本常識",
    "zh-CN": "水温与浸泡时间的基本常识",
-   "zh-TW": "水溫與浸泡時間的基本常識"
+   "zh-TW": "水溫與浸泡時間的基本常識",
+   "pt": "Temperatura da água e tempo de infusão — O básico"
   }
  },
  {
@@ -7429,6 +7814,32 @@ window.TEAFaiCulture = [
      "h": "關於第一泡的誤解",
      "p": "「把第一泡倒掉，咖啡因就去掉大半了」這種說法是誇張的。咖啡因不會在一泡之內就洗掉，而是會在多次沖泡中持續溶出。倒掉第一泡的「洗茶」，意義更多在於洗去灰塵、喚醒茶葉，並不是可靠的去咖啡因方法。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Sim, o chá tem cafeína",
+     "p": "O chá contém cafeína, embora uma xícara de chá geralmente tenha menos que uma xícara de café. A quantidade varia muito conforme o chá e como ele é preparado — uma xícara bem forte e uma leve podem diferir bastante. Portanto, “chá não tem cafeína” não é preciso; “muitas vezes mais suave que o café” está mais perto da verdade."
+    },
+    {
+     "h": "A teanina faz a diferença",
+     "p": "O chá também contém um aminoácido chamado teanina, que suaviza o efeito estimulante da cafeína. É por isso que muitas pessoas se sentem calmamente concentradas depois do chá, em vez de bruscamente agitadas como com o café. A teanina também é uma fonte de sabor umami saboroso, de modo que chás ricos em teanina — como bons chás verdes cultivados à sombra — tendem a ter sabor mais profundo também."
+    },
+    {
+     "h": "Quais chás têm mais cafeína",
+     "p": "A cafeína tende a ser maior em brotos jovens e folhas jovens, de modo que chás com muitos brotos e o matcha, consumido como pó da folha inteira, entregam relativamente mais dela. Chás feitos de talos ou folhas grosseiras, e chás torrados, tendem a ter menos. O mesmo chá também libera mais cafeína quando fica em infusão por mais tempo em água mais quente."
+    },
+    {
+     "h": "Boas escolhas para a noite",
+     "p": "Se você é sensível à cafeína, o hojicha — torrado e com menos cafeína — é uma boa escolha noturna entre os chás verdadeiros. Chá de cevada, rooibos, camomila e outras infusões de ervas não contêm cafeína alguma e são escolhas fáceis à noite. Se ainda quiser chá de verdade, prepare-o leve e em pouca quantidade, e deixe algumas horas antes de dormir."
+    },
+    {
+     "h": "O mito da primeira infusão",
+     "p": "A afirmação de que descartar a primeira infusão remove a maior parte da cafeína é um exagero. A cafeína não sai em um único enxágue; continua se dissolvendo ao longo de muitas infusões. Enxaguar as folhas serve principalmente para lavar a poeira e despertar as folhas — não é uma maneira confiável de descafeinar seu chá."
+    },
+    {
+     "h": "A cafeína em números",
+     "p": "A cafeína varia muito conforme o chá e o preparo, mas faixas comumente citadas são cerca de 40–70 mg para uma xícara de 240 ml de chá preto, 20–45 mg para chá verde e 80–120 mg para café. O matcha pode chegar a aproximadamente 60–70 mg por tigela porque a folha inteira é consumida. Trate isso como comparações relativas, não valores absolutos, já que o preparo e a resposta individual variam."
+    }
    ]
   },
   "cat": "basics",
@@ -7458,7 +7869,8 @@ window.TEAFaiCulture = [
    "vi": "Trà cũng chứa caffeine, nhưng thường ít hơn cà phê, và axit amin theanine làm dịu tác dụng của nó. Bài viết này giải thích loại trà nào chứa nhiều caffeine hơn, nên uống gì vào buổi tối, và sự thật về lần ngâm đầu tiên.",
    "yue": "茶入面都有咖啡因，但一般比咖啡少，而茶氨酸會令佢嘅作用變得柔和。呢篇會講清邊啲茶咖啡因較多、夜晚適合飲咩茶，同埋關於第一泡嘅常見誤解。",
    "zh-CN": "茶里也有咖啡因，但一般比咖啡少，而茶氨酸会让它的作用变得柔和。本文讲清哪些茶咖啡因较多、晚上适合喝什么茶，以及关于第一泡的常见误解。",
-   "zh-TW": "茶裡也有咖啡因，但一般比咖啡少，而茶氨酸會讓它的作用變得柔和。本文講清哪些茶咖啡因較多、晚上適合喝什麼茶，以及關於第一泡的常見誤解。"
+   "zh-TW": "茶裡也有咖啡因，但一般比咖啡少，而茶氨酸會讓它的作用變得柔和。本文講清哪些茶咖啡因較多、晚上適合喝什麼茶，以及關於第一泡的常見誤解。",
+   "pt": "O chá também contém cafeína, mas geralmente menos que o café, e o aminoácido teanina suaviza seu efeito. Este artigo explica quais chás carregam mais cafeína, o que beber à noite e a verdade sobre a primeira infusão."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -7480,7 +7892,8 @@ window.TEAFaiCulture = [
    "vi": "Caffeine và Theanine — Sự Tỉnh Táo Bình Thản của Trà",
    "yue": "咖啡因同茶氨酸——茶帶嚟嘅沉靜清醒",
    "zh-CN": "咖啡因与茶氨酸——茶带来的沉静清醒",
-   "zh-TW": "咖啡因與茶氨酸——茶帶來的沉靜清醒"
+   "zh-TW": "咖啡因與茶氨酸——茶帶來的沉靜清醒",
+   "pt": "Cafeína e teanina — A atenção calma do chá"
   }
  },
  {
@@ -7856,6 +8269,28 @@ window.TEAFaiCulture = [
      "h": "各類茶保存期限的感覺",
      "p": "綠茶香氣變化快，開封後最好在幾個月內喝完；紅茶相對耐放，一到兩年一般沒有問題。烏龍茶焙火越重，越能久存。普洱等黑茶是例外，它們講究在通風的常溫環境裡隨歲月轉化風味，因此適當的通風比密封更重要。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Cinco coisas de que o chá não gosta",
+     "p": "A luz desbota a cor e o aroma de um chá, e a umidade convida mofo e sabores estranhos. O contato com o ar mantém a oxidação em andamento e rouba o perfume fresco, enquanto folhas secas absorvem odores ao redor tão prontamente que armazenar chá ao lado de especiarias ou café o contamina. Temperaturas altas também fazem o aroma desbotar mais rápido."
+    },
+    {
+     "h": "Recipiente e lugar — o básico",
+     "p": "A regra prática é um recipiente opaco e hermético mantido em algum lugar fresco e seco. Dividir o chá em recipientes pequenos significa que o estoque principal é aberto com menos frequência, de modo que permanece perfumado por mais tempo. Cozinhas oscilam em temperatura e umidade e são cheias de cheiros de comida, de modo que um armário em outro cômodo é uma casa melhor para seu chá."
+    },
+    {
+     "h": "Se refrigerar, tenha cuidado",
+     "p": "Chás verdes e oolongs delicados mantêm o frescor por mais tempo na geladeira, desde que a vedação seja realmente hermética. Mas, se você abrir chá frio de imediato, a umidade do ar condensa nas folhas, de modo que deixe o recipiente voltar à temperatura ambiente antes de abri-lo. Depois de aberto, evite mover o chá para lá e para cá entre geladeira e prateleira — mantenha-o fresco e termine-o razoavelmente logo."
+    },
+    {
+     "h": "Quanto tempo cada tipo dura",
+     "p": "O chá verde muda rapidamente, de modo que é melhor terminá-lo dentro de alguns meses após abrir; o chá preto é mais resistente e dura bem por um ou dois anos. Oolongs mais torrados duram mais que os mais verdes. Chás escuros como o pu'er são a exceção: são apreciados por como mudam ao longo dos anos em temperatura ambiente com algum fluxo de ar, de modo que a ventilação importa mais que uma vedação hermética."
+    },
+    {
+     "h": "Noção de umidade e temperatura",
+     "p": "O chá se conserva melhor em condições secas, aproximadamente abaixo de 50% de umidade, e chá verde ou matcha aberto é melhor terminado dentro de um ou dois meses. O matcha muitas vezes é refrigerado após abrir, mas deixe a lata chegar à temperatura ambiente antes de abrir para evitar condensação. Chás destinados a envelhecer, como o pu-erh, são armazenados longe de odores, sem bloquear completamente o fluxo de ar."
+    }
    ]
   },
   "cat": "basics",
@@ -7883,7 +8318,8 @@ window.TEAFaiCulture = [
    "vi": "Trà rất nhạy cảm trước ánh sáng, độ ẩm, không khí, mùi lạ và nhiệt. Bài viết này trình bày các quy tắc cơ bản để giữ trà tươi, cách chọn hộp kín, những điều cần lưu ý khi bảo quản lạnh, và cảm nhận về thời gian giữ của từng loại trà.",
    "yue": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。呢篇整理咗避開呢五樣嘢嘅基本原則、密封罐嘅揀法、雪藏保存嗰陣嘅注意事項，同埋各類茶大致嘅保存期限。",
    "zh-CN": "茶叶怕光、怕潮、怕空气、怕异味、怕热。本文整理了避开这五样东西的基本原则、密封罐的挑选方法、冷藏保存时的注意事项，以及各类茶大致的保存期限。",
-   "zh-TW": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。本文整理了避開這五樣東西的基本原則、密封罐的挑選方法、冷藏保存時的注意事項，以及各類茶大致的保存期限。"
+   "zh-TW": "茶葉怕光、怕潮、怕空氣、怕異味、怕熱。本文整理了避開這五樣東西的基本原則、密封罐的挑選方法、冷藏保存時的注意事項，以及各類茶大致的保存期限。",
+   "pt": "O chá é frágil diante de luz, umidade, ar, odores e calor. Este guia cobre as regras básicas para manter o chá fresco, como escolher um recipiente hermético, o que observar na refrigeração e uma noção de quanto tempo cada tipo dura."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -7905,7 +8341,8 @@ window.TEAFaiCulture = [
    "vi": "Cách Bảo Quản Trà — Tránh Xa Năm Thứ",
    "yue": "茶葉保存法——避開呢五樣嘢",
    "zh-CN": "茶叶保存法——避开这五样东西",
-   "zh-TW": "茶葉保存法——避開這五樣東西"
+   "zh-TW": "茶葉保存法——避開這五樣東西",
+   "pt": "Como armazenar chá — Mantenha longe de cinco coisas"
   }
  },
  {
@@ -8245,6 +8682,28 @@ window.TEAFaiCulture = [
      "h": "丟掉舊茶之前",
      "p": "香氣散失的茶葉，用平底鍋小火輕輕焙一焙，焦香就會回來——日本的焙茶正是把煎茶焙製而成的。焙過的茶可以直接喝，也可以濃泡後用於烹飪，或把乾葉裝進小布袋放進鞋櫃、冰箱當除味劑，還可以泡進洗澡水裡。不過，發了霉的茶什麼用途都不能用，請直接丟掉。"
     }
+   ],
+   "pt": [
+    {
+     "h": "Data de venda e de consumo não são a mesma coisa",
+     "p": "Desde 2023, a Coreia rotula alimentos com uma data de consumo em vez da antiga data de venda. A data de venda marcava por quanto tempo um produto podia ficar na prateleira para venda; a data de consumo marca por quanto tempo ele permanece seguro para comer quando armazenado conforme indicado. O chá é um alimento seco com pouquíssima umidade, de modo que não estraga no momento em que a data passa — para o chá, a data impressa está mais perto de um período de “melhor sabor” do que de um prazo de segurança. Em outras palavras, a data é um guia de quando o aroma e o gosto estão no melhor, não uma linha que decide se o chá deve ser jogado fora."
+    },
+    {
+     "h": "Quanto tempo dura cada tipo?",
+     "p": "Chá verde e matcha duram o menor tempo: cerca de seis meses a um ano sem abrir, e melhor terminados dentro de alguns meses depois de abertos. O chá preto, já totalmente oxidado, dura mais, de um a dois anos. O oolong fica em torno de um ano, e oolongs bem torrados duram ainda mais. Chá branco e chás escuros como o pu-erh são apreciados justamente por como seu sabor muda com a idade quando bem armazenados. Misturas de ervas e frutas perdem o perfume mais facilmente, de modo que mire cerca de um ano."
+    },
+    {
+     "h": "Passou da data — ainda posso beber?",
+     "p": "Chá passado da data impressa geralmente ainda pode ser bebido, desde que não haja mofo nem cheiro estranho, embora o aroma fique mais fraco e o gosto mais sem graça que antes. Por outro lado, se você vir mofo nas folhas, ou elas cheirarem a mofo e umidade, jogue-as fora seja o que a data disser. Chá que absorveu umidade também é mais seguro descartar. Antes de preparar, crie o hábito de cheirar as folhas secas e conferir sua cor."
+    },
+    {
+     "h": "Antes de jogar chá velho fora",
+     "p": "Folhas que perderam o aroma podem recuperar uma profundidade tostada se você as aquecer suavemente em uma frigideira seca — o hōjicha do Japão é feito exatamente assim, torrando sencha. As folhas revividas podem ser bebidas como estão, preparadas fortes para cozinhar, ou colocadas secas em saquinhos de pano como desodorizante para sapateiras e geladeira; você também pode colocá-las em infusão na água do banho. Mas chá com mofo nunca deve ser usado para nada — jogue-o fora imediatamente."
+    },
+    {
+     "h": "Julgando pelo aroma",
+     "p": "O aroma vem antes da data. Se as folhas secas ainda cheiram como elas mesmas, sem nota de mofo ou bolor, preparar uma pequena quantidade diz a condição. Mas folhas que grudaram por umidade ou mostram mofo devem ser descartadas independentemente da data. Datas impressas pressupõem armazenamento adequado, de modo que armazenamento ruim pode estragar o chá antes da data."
+    }
    ]
   },
   "cat": "basics",
@@ -8273,7 +8732,8 @@ window.TEAFaiCulture = [
    "vi": "Ngày in trên bao bì đã qua không có nghĩa là phải bỏ trà đi. Bài viết này tổng hợp sự khác nhau giữa hạn bán và hạn dùng, mỗi loại trà giữ được hương vị bao lâu, cách kiểm tra trà đã qua ngày, và cách tận dụng lá trà cũ trước khi bỏ.",
    "yue": "包裝上面印嘅日期過咗，茶葉唔一定要掉。呢篇整理咗流通期限同消費期限嘅分別、各類茶嘅風味可以保持幾耐、過咗日期嘅茶點樣判斷飲唔飲得，同埋掉之前可以點樣善用舊茶。",
    "zh-CN": "包装上印的日期过了，茶叶并不一定就得扔掉。本文整理了流通期限与消费期限的区别、各类茶风味能保持多久、过了日期的茶如何判断能不能喝，以及扔掉之前可以怎样利用旧茶。",
-   "zh-TW": "包裝上印的日期過了，茶葉並不一定要丟掉。本文整理了流通期限與消費期限的區別、各類茶風味能保持多久、過了日期的茶如何判斷能不能喝，以及丟掉之前可以怎樣利用舊茶。"
+   "zh-TW": "包裝上印的日期過了，茶葉並不一定要丟掉。本文整理了流通期限與消費期限的區別、各類茶風味能保持多久、過了日期的茶如何判斷能不能喝，以及丟掉之前可以怎樣利用舊茶。",
+   "pt": "Uma data impressa na embalagem não significa que o chá dentro dela tenha de ir para o lixo. Este artigo explica a diferença entre datas de venda e de consumo, quanto tempo dura o sabor de cada tipo de chá, como verificar chá vencido e maneiras de aproveitar folhas mais velhas antes de jogá-las fora."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -8293,7 +8753,8 @@ window.TEAFaiCulture = [
    "vi": "Hạn sử dụng của trà — qua ngày in trên bao bì là phải bỏ sao?",
    "yue": "茶葉嘅保存期限——過咗日期係咪一定要掉？",
    "zh-CN": "茶叶的保质期——过了日期就必须扔掉吗？",
-   "zh-TW": "茶葉的保存期限——過了日期就必須丟掉嗎？"
+   "zh-TW": "茶葉的保存期限——過了日期就必須丟掉嗎？",
+   "pt": "A validade do chá — Deve jogar fora depois da data?"
   }
  },
  {
@@ -8669,6 +9130,28 @@ window.TEAFaiCulture = [
      "h": "其他類別與頒獎典禮",
      "p": "抹茶類最高獎由日本 Furukawa Seicha 的有機 SAMIDORI 粉末茶獲得，植物類（Best of Botanicals）最高獎則由美國 Seven Teahouse 的 Orchid Frost 黃茶獲得。頒獎典禮將於 2027 年 1 月 22 日在倫敦 Fortnum & Mason 旗艦店舉行，次日還將舉辦金牌茶品鑑會。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O que é o The Leafies?",
+     "p": "O The Leafies é uma competição internacional de chá lançada em 2022 pela UK Tea Academy, um órgão britânico de educação em chá. A cada ano, centenas de chás de todo o mundo são inscritos, e um painel de jurados profissionais de diferentes setores e origens culturais escolhe os vencedores por rodadas repetidas de degustação às cegas. A mercearia de luxo britânica Fortnum & Mason é parceira dos prêmios, e chás vencedores podem ganhar um lugar em suas prateleiras ou em seu menu de chá da tarde."
+    },
+    {
+     "h": "Melhor do ano 2026 — um chá verde no vapor do Japão",
+     "p": "A maior honra deste ano, Melhor do Ano, foi para o chá verde no vapor Kodama “Special Edition”, feito pela Horiguchi Seicha (Wakoen), de Kagoshima, no Japão. O vapor é a maneira característica de fazer o chá verde japonês: as folhas são fixadas com vapor em vez de calor de panela, o que mantém seu aroma verde e profundidade saborosa especialmente vivos."
+    },
+    {
+     "h": "Os chás pretos de Taiwan avançam",
+     "p": "O Melhor dos Chás Pretos foi para o Mi Ying Black Tea, feito pela Fusensen, de Taiwan. Fundada em Tainan em 1985, a empresa criou este chá preto com perfume de mel a partir de folhas cultivadas em Hualien, no leste de Taiwan. Chás taiwaneses também dividiram o prêmio de Melhor dos Chás de Varejo, e Taiwan levou para casa sete medalhas de ouro, 22 de prata e 26 de bronze nos prêmios deste ano. O chá preto taiwanês venceu pela primeira vez o prêmio máximo desta categoria em 2024, e em 2025 um chá taiwanês chegou a levar o próprio Melhor do Ano — uma sequência de boa forma que ainda continua forte."
+    },
+    {
+     "h": "Outras categorias e a cerimônia que vem aí",
+     "p": "O Melhor Matcha foi para o chá em pó orgânico SAMIDORI da Furukawa Seicha, do Japão, e o Melhor de Botânicos para o chá amarelo Orchid Frost, da Seven Teahouse, nos EUA. A cerimônia de premiação acontece em 22 de janeiro de 2027 na loja principal da Fortnum & Mason, em Londres, seguida no dia seguinte por uma degustação dos chás medalhistas de ouro."
+    },
+    {
+     "h": "Como ler chás premiados",
+     "p": "Um prêmio de competição é o veredito de um painel de jurados no dia, não um ranking para todo paladar. Chás vencedores são uma referência útil de origem, cultivar e ofício, mas o preço também carrega escassez e prêmio do prêmio. Confira qual categoria e o chá de qual ano venceu para evitar exagerar o resultado."
+    }
    ]
   },
   "cat": "basics",
@@ -8699,7 +9182,8 @@ window.TEAFaiCulture = [
    "vi": "Kết quả của The Leafies 2026, giải thưởng trà quốc tế do UK Tea Academy tổ chức, đã được công bố. Giải thưởng cao nhất thuộc về một loại trà xanh hấp từ Kagoshima, Nhật Bản, giải trà đen thuộc về một loại trà đen thơm mùi mật ong từ Taiwan — và Taiwan giành tổng cộng 55 huy chương, trong đó có bảy huy chương vàng.",
    "yue": "由英國 UK Tea Academy 主辦嘅國際茶葉評比 The Leafies 2026 結果已經出爐喇。最高榮譽頒咗畀日本鹿兒島嘅蒸青綠茶，紅茶類最高獎就由台灣一款帶蜜香嘅紅茶奪得——台灣一共攞咗 55 面獎牌，包括 7 面金牌。",
    "zh-CN": "由英国 UK Tea Academy 主办的国际茶评比 The Leafies 2026 结果已经揭晓。最高荣誉授予了日本鹿儿岛的蒸青绿茶，红茶类最高奖则由台湾一款带蜜香的红茶获得——台湾共收获 55 枚奖牌，其中包括 7 枚金牌。",
-   "zh-TW": "由英國 UK Tea Academy 主辦的國際茶葉評比 The Leafies 2026 結果已經揭曉。最高榮譽頒給了日本鹿兒島的蒸青綠茶，紅茶類最高獎則由台灣一款帶蜜香的紅茶獲得——台灣共收穫 55 面獎牌，其中包括 7 面金牌。"
+   "zh-TW": "由英國 UK Tea Academy 主辦的國際茶葉評比 The Leafies 2026 結果已經揭曉。最高榮譽頒給了日本鹿兒島的蒸青綠茶，紅茶類最高獎則由台灣一款帶蜜香的紅茶獲得——台灣共收穫 55 面獎牌，其中包括 7 面金牌。",
+   "pt": "Saíram os resultados do The Leafies 2026, os prêmios internacionais de chá realizados pela UK Tea Academy. A maior honra foi para um chá verde no vapor de Kagoshima, no Japão, o prêmio de chá preto para um chá preto com perfume de mel de Taiwan — e Taiwan varreu 55 medalhas no total, incluindo sete de ouro."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -8721,7 +9205,8 @@ window.TEAFaiCulture = [
    "vi": "The Leafies 2026 — Những loại trà của năm trên thế giới",
    "yue": "The Leafies 2026 —— 全球年度好茶",
    "zh-CN": "The Leafies 2026 —— 全球年度好茶",
-   "zh-TW": "The Leafies 2026 —— 全球年度好茶"
+   "zh-TW": "The Leafies 2026 —— 全球年度好茶",
+   "pt": "The Leafies 2026 — Os chás do ano no mundo"
   }
  },
  {
@@ -9133,6 +9618,32 @@ window.TEAFaiCulture = [
      "h": "減肥與排毒的說法，該信幾分",
      "p": "常有人說普洱茶對減肥、排毒特別有效，但普洱茶說到底也只是含咖啡因的一種茶，不是藥。飯後喝一杯溫熱的茶是好習慣，但不要指望一杯茶有藥效。另外，沖泡時倒掉第一泡的「洗茶」，不是在排毒，而是沖掉灰塵、讓壓緊的茶葉舒展開來的準備步驟。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O que é o chá pu-erh?",
+     "p": "O pu-erh é um chá escuro feito de plantas de chá de folhas grandes na província de Yunnan, na China. Seu material de base é o maocha — folhas torradas na panela e depois secas ao sol (shaiqing) — e o chá continua mudando depois, por meio de pós-fermentação conduzida por micróbios. Muito dele é prensado em formatos compactos: bolos redondos (bingcha), tijolos (zhuancha) e tuocha em forma de tigela. Xishuangbanna, Lincang e a região de Pu'er são suas áreas produtoras mais conhecidas."
+    },
+    {
+     "h": "Cru e maduro — ambos são pu-erh de verdade",
+     "p": "O pu-erh vem em dois tipos. O pu-erh cru (sheng) é maocha prensado ou mantido solto e deixado mudar lentamente ao longo de muitos anos. O pu-erh maduro (shou) é feito com wodui, ou “empilhamento úmido”, um método desenvolvido por volta de 1973 em fábricas como a Kunming Tea Factory: o maocha é empilhado, borrifado com água e coberto para que a fermentação microbiana corra rápido, trazendo à frente o tipo de mudança que o pu-erh cru precisa de anos para alcançar. O pu-erh maduro não é uma falsificação nem uma cópia inferior — é outro tipo de pu-erh, feito para um sabor suave e profundo em menos tempo."
+    },
+    {
+     "h": "Quando “mais velho é melhor” realmente vale",
+     "p": "Envelhecer só significa algo quando o ponto de partida é bom. As folhas devem ser sadias desde o início, e o chá deve ser armazenado em ambiente limpo — ventilado, mas não excessivamente úmido — para que o tempo se transforme em sabor. Chá que pegou cheiro de mofo em um armazém quente e úmido não se torna bom chá, por mais velho que fique. Julgue pelo estado das folhas e pela clareza do aroma e do gosto na xícara, não pelo ano impresso na embalagem nem pelo tamanho do número na etiqueta de preço."
+    },
+    {
+     "h": "Pu-erh de verdade deve cheirar a mofo?",
+     "p": "Pu-erh bem envelhecido cheira profundo e suave — como jujuba ou fruta seca, madeira e ervas medicinais delicadas. Um cheiro de mofo forte, que arde no nariz, ou o odor abafado de um porão úmido, não é caráter de fermentação; é sinal de que o armazenamento deu errado. Se você vir mofo branco ou verde nas folhas, não beba — jogue fora. Um aroma levemente incomum e um chá estragado são duas coisas diferentes."
+    },
+    {
+     "h": "Alegações de dieta e desintoxicação — até onde confiar",
+     "p": "Você pode ouvir que o pu-erh é especialmente eficaz para dieta ou desintoxicação, mas no fim ele é mais um chá com cafeína, não um remédio. Uma xícara quente depois de uma refeição é um bom hábito, mas não se deve esperar que nenhuma xícara de chá funcione como um medicamento. E o primeiro enxágue, chamado de “lavar o chá”, não serve para remover veneno — ele enxágua a poeira e desperta folhas bem prensadas para que possam se abrir."
+    },
+    {
+     "h": "Lendo os formatos prensados",
+     "p": "O pu-erh é prensado em bolos redondos (357 g é um tamanho tradicional comum), tijolos e tuocha em forma de ninho. Sete bolos de 357 g amarrados juntos formam um tong tradicional. O formato sozinho não garante qualidade; matéria-prima e condição de armazenamento moldam o sabor muito mais."
+    }
    ]
   },
   "cat": "basics",
@@ -9161,7 +9672,8 @@ window.TEAFaiCulture = [
    "vi": "Phổ nhĩ là loại trà có nhiều tin đồn nhất. Càng để lâu càng tốt, phải có mùi mốc mới là thật, đặc biệt hiệu quả cho giảm cân và giải độc — đâu là sự thật? Bài viết này gỡ từng hiểu lầm, từ khác biệt giữa phổ nhĩ sống và chín đến cách nhận biết trà bảo quản kém.",
    "yue": "普洱茶身上特別多傳聞：越耐越好、有霉味先至係真、減肥排毒有特效——到底邊啲係真？呢篇由生茶同熟茶嘅分別講起，到點樣分辨倉存出問題嘅茶，逐一拆解關於普洱茶嘅誤解。",
    "zh-CN": "普洱茶身上的传闻格外多：越陈越好、必须有霉味才是真的、对减肥和排毒有特效——哪些是真的？本文从生茶与熟茶的区别，到如何分辨仓储出了问题的茶，逐一梳理关于普洱茶的误解。",
-   "zh-TW": "普洱茶身上的傳聞特別多：越陳越好、必須有霉味才是真的、對減肥和排毒有特效——哪些是真的？本文從生茶與熟茶的區別，到如何分辨倉儲出了問題的茶，逐一梳理關於普洱茶的誤解。"
+   "zh-TW": "普洱茶身上的傳聞特別多：越陳越好、必須有霉味才是真的、對減肥和排毒有特效——哪些是真的？本文從生茶與熟茶的區別，到如何分辨倉儲出了問題的茶，逐一梳理關於普洱茶的誤解。",
+   "pt": "O pu-erh atrai mais rumores do que quase qualquer outro chá. Mais velho é sempre melhor, pu-erh de verdade deve cheirar a mofo, faz maravilhas para dieta e desintoxicação — quanto disso é verdade? Da diferença entre pu-erh cru e maduro a identificar chá mal armazenado, este artigo examina os mitos um a um."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -9181,7 +9693,8 @@ window.TEAFaiCulture = [
    "vi": "Những hiểu lầm và sự thật về trà phổ nhĩ",
    "yue": "普洱茶嘅誤解同真相",
    "zh-CN": "关于普洱茶的误解与真相",
-   "zh-TW": "關於普洱茶的誤解與真相"
+   "zh-TW": "關於普洱茶的誤解與真相",
+   "pt": "Chá pu-erh: mitos e fatos"
   }
  },
  {
@@ -9881,6 +10394,48 @@ window.TEAFaiCulture = [
      "h": "在家自製——三個維基食譜",
      "p": "香港式的做法：把拼配茶葉按平時約兩倍的濃度煮濃，用布袋或細篩反覆沖濾，先在杯中放入無糖淡奶，再沖入熱茶，用砂糖調甜。兩杯的量可用12g茶葉配500ml水，每杯60–70ml淡奶。皇家奶茶採用維基百科與Namu Wiki記載的食譜：在小鍋中將80–100ml水煮沸，加入4–6g茶葉泡2–3分鐘，倒入80–200ml牛奶，用小火慢慢加熱，在牛奶沸騰前離火過濾；加熱時要不停攪拌，以免牛奶黏鍋燒焦。最簡單的英式做法是把一個茶包（3g茶葉）放入200–300ml沸水中泡3–4分鐘，再加奶和糖；英國的比例約為茶與奶9:1，而韓國人的口味則在1:1到4:1之間。自製奶茶請冷藏並在當天喝完；如果對咖啡因敏感，盡量在白天早些時候飲用。"
     }
+   ],
+   "pt": [
+    {
+     "h": "O que é chá com leite — uma dupla, variações infinitas",
+     "p": "Chá com leite é simplesmente chá forte com leite e doçura, mas essa única dupla tornou-se uma bebida diferente em cada país. Se o leite entra primeiro ou por último, se é leite evaporado ou fresco, se especiarias ou sal se juntam — cada escolha muda a xícara completamente. A forma mais antiga é o chá com leite salgado dos nômades da Ásia Central, que ferviam chá de tijolo com leite e o bebiam quase como refeição quando o chá era precioso. Os chás com leite doces de café de hoje são apenas o capítulo mais recente dessa longa história. Uma regra vale em todo lugar: o chá deve ser preparado forte o bastante para se sustentar diante do leite."
+    },
+    {
+     "h": "Hong Kong — chá de meia de seda e o cha chaan teng",
+     "p": "O chá com leite de Hong Kong é construído sobre mistura e coagem. Uma mistura de chás pretos construída principalmente sobre Ceilão é preparada bem forte, depois despejada para lá e para cá através de um longo saco de pano. O despejo repetido areja o chá e suaviza sua textura e, como o pano manchado de chá lembra uma meia, a bebida ganhou o nome de “chá com leite de meia de seda”. Usa leite evaporado sem açúcar em vez de leite fresco e — um ponto muitas vezes perdido — a doçura vem do açúcar, não do leite; mesmo com leite condensado adoçado, os hongkongueses acrescentam apenas o suficiente para dar corpo e completam a doçura com açúcar. A Lan Fong Yuen, aberta em 1952, é creditada por pioneirar o método, e o yuanyang, sete partes de chá com leite para três partes de café, é a outra assinatura do cha chaan teng. Nos restaurantes populares de Hong Kong, esta ainda é a xícara padrão da manhã."
+    },
+    {
+     "h": "Taiwan — o nascimento do bubble tea",
+     "p": "No fim da década de 1980, Taiwan levou o chá com leite em uma direção completamente diferente: chá gelado agitado até espumar e servido com pérolas mastigáveis de tapioca — chá com leite e pérolas. A Chun Shui Tang, em Taichung, e a Hanlin Tea Room, em Tainan, ambas afirmam tê-lo inventado, e a discussão nunca foi resolvida, mas quem quer que tenha sido o primeiro, o bubble tea acabou colonizando cardápios de cafés no mundo todo. Escolher seu nível de doçura e gelo, o canudo largo e uma lista sempre crescente de coberturas tornaram-se a identidade do chá com leite taiwanês. O chá preto é a base clássica, embora versões de chá verde de jasmim e oolong estejam em todo lugar também."
+    },
+    {
+     "h": "Índia — masala chai, fervido com especiarias",
+     "p": "O chai indiano não fica em infusão; ele é fervido. Chá preto forte e barato, como o Assam CTC, vai para uma panela com leite e água, junto com cardamomo, gengibre, canela e cravo, e tudo é levado a uma fervura vigorosa junto. Cada casa e barraca tem sua própria mistura de especiarias, e essa mistura é sua assinatura. Chaiwalas de rua mantêm suas panelas funcionando o dia todo, servindo copinhos ou xícaras de argila sem esmalte chamadas kulhad. Geralmente é generosamente adoçado e leitoso o bastante para contar como uma pequena refeição. A cultura do chá plantada na era colonial encontrou as especiarias da Índia e tornou-se algo inteiramente novo."
+    },
+    {
+     "h": "Tailândia e Malásia — cha yen e teh tarik",
+     "p": "O cha yen da Tailândia começa com chá forte preparado de uma mistura tailandesa de chá, mexido com leite condensado adoçado, despejado sobre um copo cheio de gelo e finalizado com uma camada de leite evaporado por cima. Seu brilho laranja vem de misturas tailandesas que acrescentam aromatizantes como baunilha à folha, e sua doçura rica é feita para acompanhar comida apimentada. O teh tarik da Malásia, literalmente “chá puxado”, é feito despejando chá com leite quente para lá e para cá entre dois recipientes, de uma altura, o que constrói espuma e o leva à temperatura de beber. A técnica cresceu nas barracas mamak comandadas por vendedores muçulmanos indianos; quanto mais longo o puxão, mais sedosa a espuma. Ambas as bebidas colocam a doçura profunda do leite condensado no centro."
+    },
+    {
+     "h": "Grã-Bretanha — leite primeiro ou chá primeiro?",
+     "p": "Na Grã-Bretanha, o padrão é um pouco de leite acrescentado ao chá preto — “chá” lá geralmente significa chá com leite, de tão profundamente entrelaçado à vida diária. A escolha entre MIF (leite primeiro) e TIF (chá primeiro) alimenta debate há mais de 150 anos. A Royal Society of Chemistry uma vez aconselhou leite primeiro, porque a caseína, a maior parte da proteína do leite, desnatura acima de 75°C e pode mudar o gosto. Não há resposta resolvida, porém; a maioria das pessoas simplesmente faz do jeito com que cresceu."
+    },
+    {
+     "h": "Royal milk tea e o London fog — chás com leite de café",
+     "p": "O royal milk tea do Japão tomou o caminho oposto ao da xícara britânica. O nome foi registrado e vendido pela Lipton em 1965, servido primeiro pela empresa parceira da Lipton em Kyoto. Em vez de deixar o chá em infusão e acrescentar leite, uma pequena quantidade de água prepara as folhas forte, o leite é acrescentado e aquecido junto na panela — ou as folhas são fervidas lentamente diretamente no leite — fazendo uma bebida muito mais rica e cremosa. Apesar do nome, não tem nada a ver com realeza. O London fog do Canadá é um chá com leite nascido em café que começou em Vancouver na década de 1990: Earl Grey com leite vaporizado e xarope de baunilha, sendo a “névoa” a espuma pálida do leite vaporizado. Para fazê-lo, cubra a xícara com xarope de baunilha, dissolva açúcar em Earl Grey bem forte e depois despeje leite aquecido, de duas partes de leite para uma de chá até partes iguais. Variantes com nomes de cidades se seguiram, como o Seattle fog com leite de soja e xarope de avelã, o Dublin fog feito com chá Irish breakfast e o Victoria fog com lavanda."
+    },
+    {
+     "h": "Sal e manteiga — Mongólia e Tibete",
+     "p": "Nem todo chá com leite é doce. O süütei tsai da Mongólia é chá de tijolo fervido com leite e água, temperado com sal e às vezes enriquecido com grão torrado ou manteiga — um alimento básico aquecedor na estepe fria, bebido mais como comida do que sobremesa. O chá de manteiga do Tibete, po cha, é feito batendo chá forte com manteiga de iaque e sal até a gordura emulsionar; em alta altitude, as pessoas podem beber dezenas de xícaras por dia. Em ambos, sal e gordura rica tomam o lugar do açúcar, um lembrete de que o chá com leite começou como sustento, não como guloseima."
+    },
+    {
+     "h": "Fazendo em casa — três receitas de wiki",
+     "p": "Para o jeito de Hong Kong, prepare folhas misturadas cerca de duas vezes mais fortes que o habitual, coe-as para lá e para cá através de pano ou peneira fina, coloque leite evaporado sem açúcar na xícara primeiro, despeje o chá quente sobre ele e adoce com açúcar. Para duas xícaras, 12 g de folhas em 500 ml de água com 60–70 ml de leite evaporado por xícara funciona bem. O royal milk tea segue a receita trazida na Wikipedia e na Namu Wiki: leve 80–100 ml de água a ferver em uma panelinha, acrescente 4–6 g de folhas por 2–3 minutos, despeje 80–200 ml de leite, aqueça lentamente em fogo baixo e retire e coe antes de o leite ferver — continue mexendo para o leite não grudar e queimar. A versão britânica mais simples deixa um saquinho de chá (3 g de folhas) em 200–300 ml de água fervente por 3–4 minutos, depois acrescenta leite e açúcar; a Grã-Bretanha usa cerca de nove partes de chá para uma de leite, enquanto o gosto coreano vai de 1:1 a 4:1. Mantenha chá com leite caseiro refrigerado e beba no mesmo dia e, se a cafeína incomodar, limite-o às horas mais cedo."
+    },
+    {
+     "h": "Por que o leite muda o chá",
+     "p": "Proteínas e gordura do leite se ligam aos taninos do chá, suavizando a adstringência e arredondando o aroma. É por isso que chás pretos fortes e tânicos combinam bem com leite, enquanto chás verdes ou brancos delicados perdem o aroma sob ele. O açúcar não só adoça, mas também diminui o quanto o chá parece adstringente."
+    }
    ]
   },
   "cat": "basics",
@@ -9912,7 +10467,8 @@ window.TEAFaiCulture = [
    "vi": "Sự kết hợp đơn giản giữa trà đen và sữa đã trở thành trà tất lụa của Hồng Kông, trà sữa trân châu của Đài Loan, masala chai của Ấn Độ và trà sữa mặn của Mông Cổ. Một chuyến dạo quanh các loại trà sữa trên thế giới, câu chuyện của chúng và cách pha tại nhà.",
    "yue": "紅茶加牛奶咁簡單嘅組合，變成咗香港嘅絲襪奶茶、台灣嘅珍珠奶茶、印度嘅馬薩拉奶茶同蒙古嘅鹹奶茶。一齊走遍世界各地嘅奶茶，了解佢哋嘅故事，同埋點樣喺屋企自己整。",
    "zh-CN": "红茶加牛奶这样简单的组合，变成了香港的丝袜奶茶、台湾的珍珠奶茶、印度的马萨拉奶茶和蒙古的咸奶茶。一起巡游世界各地的奶茶，了解它们的故事，以及在家制作的方法。",
-   "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。"
+   "zh-TW": "紅茶加牛奶這樣簡單的組合，變成了香港的絲襪奶茶、台灣的珍珠奶茶、印度的馬薩拉奶茶和蒙古的鹹奶茶。一起巡遊世界各地的奶茶，了解它們的故事，以及在家製作的方法。",
+   "pt": "A simples dupla de chá preto e leite tornou-se o chá de meia de seda de Hong Kong, o bubble tea de Taiwan, o masala chai da Índia e o chá com leite salgado da Mongólia. Um passeio pelos chás com leite do mundo, suas histórias e como fazê-los em casa."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -9932,7 +10488,8 @@ window.TEAFaiCulture = [
    "vi": "Trà sữa khắp thế giới",
    "yue": "世界奶茶",
    "zh-CN": "世界奶茶",
-   "zh-TW": "世界奶茶"
+   "zh-TW": "世界奶茶",
+   "pt": "Chás com leite do mundo"
   }
  },
  {
@@ -10344,6 +10901,32 @@ window.TEAFaiCulture = [
      "h": "聰明讀懂等級標記",
      "p": "看包裝上的等級時，請同時記住三點。第一，等級只是葉形，不是味道的保證。第二，同為OP，產地與採摘季節（頭水、二水）不同，味道可以差很多。第三，按沖泡方式選大小：慢慢泡的散茶選整葉等級，想快速喝濃茶就選碎葉與碎末等級。"
     }
+   ],
+   "pt": [
+    {
+     "h": "As classificações descrevem o formato da folha, não seu gosto",
+     "p": "As letras nos pacotes de chá preto — Orange Pekoe, FOP, BOPF — são “classificações” estabelecidas no comércio britânico de chá. Uma classificação aqui não é um ranking de qualidade como alto, médio e baixo; é um código para o tamanho da folha pronta e quanto broto jovem (ponta) está misturado. Folhas inteiras grandes ficam no topo, folhas finamente quebradas embaixo. “Orange” não tem nada a ver com a fruta — a história amplamente contada a remonta à Casa de Orange holandesa."
+    },
+    {
+     "h": "A escada da folha inteira — de OP até SFTGFOP",
+     "p": "A base é OP (Orange Pekoe), a classificação padrão de folha inteira. Cada letra acrescentada eleva a proporção de brotos e o cuidado na seleção. FOP (Flowery Orange Pekoe) inclui brotos jovens; o G em GFOP é Golden (pontas douradas), o T em TGFOP é Tippy (rico em pontas), o F em FTGFOP é Finest (o mais fino) e o S em SFTGFOP é Special (especial). Um 1 no final geralmente marca o lote melhor dentro de um jardim. Mas essa escada é principalmente o sistema indiano e do Sri Lanka — uma sequência mais longa de letras não significa automaticamente um chá mais saboroso."
+    },
+    {
+     "h": "Classificações de folha quebrada — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) é folha inteira quebrada pequena. Ainda menores vêm BOPF (Broken Orange Pekoe Fannings), depois Fannings, depois Dust. Folhas pequenas fazem infusão rápida e forte, de modo que enchem saquinhos de chá, chás com leite e chás pretos CTC. Um degrau mais baixo não é qualidade pior — é um trabalho diferente: quando você quer uma xícara forte de manhã, folha quebrada é exatamente o certo."
+    },
+    {
+     "h": "Cada país escreve de um jeito",
+     "p": "Essas classificações por letras centram-se no Assam e Darjeeling indianos e no chá preto do Sri Lanka (Ceilão). China e Taiwan colocam suas próprias marcas (classificação especial, primeira classificação) e nomes de cultivar e origem primeiro; chás verdes são falados pela época de colheita (antes de Qingming, antes das chuvas) e cultivar mais do que por letras de classificação. No Japão, o próprio tipo de chá — sencha, gyokuro — é a classificação. Portanto, leia as classificações por letras como a linguagem do chá preto, acima de tudo do chá preto do sul da Ásia."
+    },
+    {
+     "h": "Como ler uma marca de classificação com sabedoria",
+     "p": "Quando encontrar uma classificação em um pacote, tenha três coisas em mente. Primeiro, uma classificação descreve a forma da folha, não uma promessa de sabor. Segundo, dois OPs podem ter gosto muito diferente dependendo da origem e da época de colheita (primeira colheita, segunda colheita). Terceiro, combine o tamanho com como você prepara: classificações de folha inteira para preparo lento de folhas soltas, classificações quebradas e fannings para uma xícara rápida e forte."
+    },
+    {
+     "h": "Classificações e preço",
+     "p": "As letras de classificação registram tamanho da folha e proporção de brotos, de modo que a mesma classificação pode variar muito de preço conforme origem e época de colheita. Classificações com muitos brotos tendem a custar mais porque o material é escasso, mas classificações de folha quebrada podem servir a bebedores que querem uma xícara mais forte. Leia origem, época de colheita e processamento junto com a classificação."
+    }
    ]
   },
   "cat": "basics",
@@ -10374,7 +10957,8 @@ window.TEAFaiCulture = [
    "vi": "OP, FOP và BOPF trên gói trà đen không phải là xếp hạng chất lượng — chúng ghi lại kích thước lá và tỷ lệ búp. Đây là cách đọc các chữ cái này.",
    "yue": "紅茶包裝上面嘅OP、FOP、BOPF唔係品質排名，而係葉片大小同芽頭比例嘅標記。呢度整理點樣睇懂等級字母。",
    "zh-CN": "红茶包装上的OP、FOP、BOPF不是品质排名，而是叶片大小与芽头比例的标记。这里整理读懂等级字母的方法。",
-   "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。"
+   "zh-TW": "紅茶包裝上的OP、FOP、BOPF不是品質排名，而是葉片大小與芽頭比例的標記。這裡整理讀懂等級字母的方法。",
+   "pt": "Os OP, FOP e BOPF nos pacotes de chá preto não são rankings de qualidade — eles registram o tamanho da folha e a proporção de brotos. Veja como ler as letras."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -10394,7 +10978,8 @@ window.TEAFaiCulture = [
    "vi": "Đọc cấp hạng trà — Orange Pekoe và BOPF là gì?",
    "yue": "睇懂茶葉等級——橙白毫同BOPF係乜嘢？",
    "zh-CN": "读懂茶叶等级——橙白毫与BOPF是什么？",
-   "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？"
+   "zh-TW": "讀懂茶葉等級——橙白毫與BOPF是什麼？",
+   "pt": "Lendo as classificações de chá — O que são Orange Pekoe e BOPF?"
   }
  },
  {
