@@ -4641,23 +4641,30 @@
       html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) + '" text-anchor="' + anchor + '" dominant-baseline="middle">' +
         esc(radarLabel(a)) + ' <tspan class="radar-score">' + v + '</tspan></text>';
       html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
-      if (editable) {
-        for (var step2 = 0; step2 <= 5; step2++) {
-          var hp = radarPoint(cx, cy, r, i, step2);
-          html += '<circle class="radar-hit" tabindex="0" role="button" data-radar-point data-radar-axis="' + a.id +
-            '" data-radar-score="' + step2 + '" cx="' + hp[0].toFixed(1) + '" cy="' + hp[1].toFixed(1) + '" r="11" aria-label="' +
-            esc(radarLabel(a)) + ' ' + step2 + '"></circle>';
-        }
-      }
     });
     return html + "</svg>";
+  }
+  /* 평가 입력은 차트 아래 항목별 0~5점 버튼으로 한다(축 위 점은 작아 누르기 어려움).
+     버튼을 누르면 위 6각형에 점이 찍혀 나타난다. */
+  function radarScoreRows(group, scores) {
+    return '<div class="radar-score-rows">' + group.axes.map(function (a) {
+      var v = scores[a.id], btns = "";
+      for (var s = 0; s <= 5; s++) {
+        btns += '<button type="button" class="radar-score-btn' + (s === v ? " is-on" : (s < v ? " is-fill" : "")) +
+          '" data-radar-point data-radar-axis="' + a.id + '" data-radar-score="' + s +
+          '" aria-pressed="' + (s === v) + '" aria-label="' + esc(radarLabel(a)) + ' ' + s + '">' + s + '</button>';
+      }
+      return '<div class="radar-score-row"><span class="radar-score-name">' + esc(radarLabel(a)) +
+        '</span><span class="radar-score-btns">' + btns + '</span></div>';
+    }).join("") + '</div>';
   }
   function flavorRadarHtml(scores, editable, flavors) {
     var n = normRadar(scores, flavors);
     return '<div class="flavor-radars' + (editable ? " is-editable" : " is-readonly") + '" data-radar-wrap data-radar-scores="' +
       esc(JSON.stringify(n)) + '">' + RADAR_GROUPS.map(function (g) {
-        return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) + '</figure>';
-      }).join("") + (editable ? '<p class="radar-hint">' + (lang === "ko" ? "축 위의 점을 눌러 0~5점으로 평가해 주세요." : "Tap a point on each axis to score 0–5.") + '</p>' : "") + '</div>';
+        return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) +
+          (editable ? radarScoreRows(g, n) : "") + '</figure>';
+      }).join("") + (editable ? '<p class="radar-hint">' + (lang === "ko" ? "아래 항목에서 0~5점을 눌러 주세요. 누른 점수가 위 평가표에 찍힙니다." : "Tap 0–5 under each item; your score appears on the chart above.") + '</p>' : "") + '</div>';
   }
   function readRadar(root) {
     var wrap = root && root.querySelector ? root.querySelector("[data-radar-wrap]") : null;
@@ -4671,18 +4678,18 @@
     var scores = readRadar(wrap.parentNode || wrap);
     /* readRadar는 부모에서 찾으므로 wrap 자체 값도 직접 반영 */
     try { scores = normRadar(JSON.parse(wrap.getAttribute("data-radar-scores") || "{}")); } catch (e) {}
-    scores[point.getAttribute("data-radar-axis")] = Number(point.getAttribute("data-radar-score")) || 0;
+    var axis = point.getAttribute("data-radar-axis"), score = point.getAttribute("data-radar-score");
+    scores[axis] = Number(score) || 0;
     var holder = document.createElement("div");
     holder.innerHTML = flavorRadarHtml(scores, true);
-    wrap.replaceWith(holder.firstChild);
+    var fresh = holder.firstChild;
+    wrap.replaceWith(fresh);
+    var btn = fresh.querySelector('[data-radar-axis="' + axis + '"][data-radar-score="' + score + '"]');
+    if (btn && btn.focus) btn.focus({ preventScroll: true });
   }
   document.addEventListener("click", function (e) {
     var point = e.target && e.target.closest ? e.target.closest("[data-radar-point]") : null;
     if (point) setRadarPoint(point);
-  });
-  document.addEventListener("keydown", function (e) {
-    var point = e.target && e.target.closest ? e.target.closest("[data-radar-point]") : null;
-    if (point && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setRadarPoint(point); }
   });
   function recordTs(n) {
     if (n && n.drankAt) {

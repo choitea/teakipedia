@@ -8411,8 +8411,17 @@ h3 {
 .radar-dot { fill: #4c8c2e; stroke: #fff; stroke-width: 1.2; pointer-events: none; }
 .radar-label { font-size: 11px; fill: var(--ink-soft); }
 .radar-score { font-weight: 800; fill: #4c8c2e; }
-.radar-hit { fill: transparent; cursor: pointer; outline: none; }
-.radar-hit:hover, .radar-hit:focus { fill: rgba(104,176,64,.22); }
 .radar-hint { grid-column: 1 / -1; margin: 0; font-size: 12px; color: var(--muted); text-align: center; }
+/* 입력용: 차트 아래 항목 순서대로 0~5점 큰 버튼 (누르면 위 6각형에 찍힘) */
+.flavor-radars.is-editable { grid-template-columns: 1fr; }
+.flavor-radars.is-editable .flavor-radar-svg { max-width: 300px; margin: 0 auto; }
+.radar-score-rows { display: grid; gap: 6px; padding: 4px 8px 10px; }
+.radar-score-row { display: flex; align-items: center; gap: 8px; }
+.radar-score-name { flex: 0 0 64px; text-align: left; font-size: 13px; font-weight: 600; color: var(--ink); }
+.radar-score-btns { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
+.radar-score-btn { min-height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink-soft); font-size: 14px; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.radar-score-btn.is-fill { background: rgba(104,176,64,.22); border-color: rgba(93,163,58,.55); color: #4c8c2e; }
+.radar-score-btn.is-on { background: #5da33a; border-color: #5da33a; color: #fff; }
+.radar-score-btn:focus-visible { outline: 2px solid #5da33a; outline-offset: 2px; }
 .flavor-radars.is-readonly { max-width: 430px; margin-top: 8px; }
 @media (max-width: 380px) { .radar-label { font-size: 10px; } }
