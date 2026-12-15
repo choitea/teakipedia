@@ -8840,6 +8840,37 @@
     if (bagOpts) html += '<optgroup label="' + esc(t("comm.subjectBag")) + '">' + bagOpts + "</optgroup>";
     sel.innerHTML = html;
     sel.value = prevKept ? prev || "" : "";
+    var results = $("#postSubjectResults");
+    if (results) {
+      if (!q) {
+        results.hidden = true;
+        results.innerHTML = "";
+      } else {
+        var found = [];
+        orderedGroups().forEach(function (g) {
+          sortedTeas(g.id).forEach(function (tea) {
+            if (match(tea.name) || match(D.searchText ? D.searchText(tea.id) : "")) {
+              found.push({ value: "tea:" + tea.id, label: tea.name, group: g.name });
+            }
+          });
+        });
+        ((FEATURE.bags && FEATURE.bags.bags) || []).forEach(function (bag) {
+          var label = bagBrandName(bag) + " · " + l10n(bag.name);
+          if (match(label)) found.push({ value: "bag:" + bag.id, label: label, group: t("comm.subjectBag") });
+        });
+        results.innerHTML = found.slice(0, 12).map(function (item) {
+          return '<button type="button" class="subject-result" data-subject-value="' + esc(item.value) + '" data-subject-label="' + esc(item.label) + '">' + esc(item.label) + "<small>" + esc(item.group) + "</small></button>";
+        }).join("");
+        results.hidden = !found.length;
+        results.querySelectorAll("[data-subject-value]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            sel.value = btn.getAttribute("data-subject-value");
+            if (search) search.value = btn.getAttribute("data-subject-label") || "";
+            results.hidden = true;
+          });
+        });
+      }
+    }
   }
 
   function renderPostForm() {
@@ -8882,6 +8913,9 @@
     if (subjectSearch && !subjectSearch.dataset.bound) {
       subjectSearch.dataset.bound = "1";
       subjectSearch.addEventListener("input", renderPostSubjectOptions);
+      subjectSearch.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") e.preventDefault();
+      });
     }
   }
 

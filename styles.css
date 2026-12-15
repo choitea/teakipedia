@@ -1290,6 +1290,24 @@ a {
 .field .subject-search {
   margin-bottom: 8px;
 }
+.subject-results {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.subject-results[hidden] { display: none; }
+.subject-result {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 12px;
+  padding: 11px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.subject-result small { color: var(--muted); margin-left: 6px; }
 
 .field textarea {
   min-height: 66px;
