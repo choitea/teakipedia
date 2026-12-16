@@ -2994,6 +2994,13 @@
       { id: "white-gongmei", reason: "rel.origin", label: "같은 건양 백차" },
       { id: "oolong-shuixian", reason: "rel.family", label: "같은 수선 품종" },
       { id: "white-silverneedle", reason: "rel.family", label: "싹 등급 백차" }
+    ],
+    /* 소법타 — 같은 보이 숙차, 대비되는 보이 생차, 악퇴 부산물 노차두, 같은 숙차 원료 황편 */
+    "dark-xiaofa-tuo": [
+      { id: "dark-shou", reason: "rel.family", label: "같은 보이 숙차" },
+      { id: "dark-sheng", reason: "rel.family", label: "대비되는 보이 생차" },
+      { id: "dark-laochatou", reason: "rel.family", label: "악퇴 부산물" },
+      { id: "dark-huangpian", reason: "rel.family", label: "같은 숙차 원료" }
     ]
   };
   var REL_GENERIC = {
