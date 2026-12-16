@@ -5168,6 +5168,22 @@ window.TEAFaiDataId = (function () {
     "keep": "Simpan tertutup di tempat sejuk dan kering; aromanya mudah hilang. Mengandung kafein, jadi yang sensitif, hamil, atau menyusui sebaiknya berkonsultasi.",
     "keywords": "bunga teh camellia kafein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong Taiwan dari kultivar Qingxin Oolong, teroksidasi ringan dan digulung memanjang, dengan floral jernih bak anggrek dan gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Berpusat di Pinglin, New Taipei, Taiwan utara, dibuat dari kultivar Qingxin Oolong di perbukitan hangat lembap sekitar 200–650 m.",
+    "process": "Pelayuan matahari dan dalam ruang dengan pengadukan hanya mengoksidasi ringan tepi daun; daun lalu difiksasi, digulung memanjang bukan membola, dan dikeringkan. Tanpa pewangi, sehingga floral asli daun tampil langsung.",
+    "story": "Qingxin Oolong datang dari Fujian dan menjadi kultivar tulang punggung teh Taiwan. Dengan metode baozhong — yang namanya konon dari membungkus teh dengan kertas untuk menjaga aroma — ia menjadi Qingxin Baozhong. Satu keluarga dengan Wen Shan Baozhong, tetapi nama ini menekankan kultivar di balik aromanya.",
+    "flavor": "Anggrek, gardenia, dan bunga putih muncul lebih dulu, lalu manis jernih dan akhir hijau segar. Seduhannya hijau madu transparan dengan sepat yang ringan.",
+    "pairing": "Cocok dengan ikan putih kukus, sayuran rebus, dan kue sederhana. Floral jernih mengangkat bahan lembut, dan tubuh ringan tidak memberatkan makanan.",
+    "brewTip": "Seduh singkat pada 80–85 °C. Air mendidih mengeluarkan sepat sebelum floral, jadi suhu lebih rendah lebih baik.",
+    "keep": "Oksidasi ringan membuat aroma rentan terhadap oksigen dan panas. Simpan tertutup rapat di kulkas dan minum segera setelah dibuka.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nama untuk kelas terbaik White Peony: kuncup awal musim semi yang besar dan gemuk dengan satu daun kecil yang baru mulai membuka.",

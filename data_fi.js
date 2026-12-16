@@ -3800,6 +3800,22 @@ window.TEAFaiDataFi = (function () {
     "keep": "Säilytä suljettuna viileässä ja kuivassa; tuoksu haihtuu helposti. Sisältää kofeiinia: herkät, raskaana olevat ja imettävät kysykööt ammattilaiselta.",
     "keywords": "teekukka kamellia kofeiini"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanilainen baozhong Qingxin Oolong -lajikkeesta, kevyesti hapettunut ja suikaleiksi rullattu, selkeä orkidean ja gardenian kukkaistuoksu.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Keskittyy Pingliniin New Taipeissa Pohjois-Taiwanissa; valmistetaan Qingxin Oolong -lajikkeesta lämpimiltä, kosteilta kukkuloilta noin 200–650 metrin korkeudesta.",
+    "process": "Aurinko- ja sisäkuivatus kääntelyineen hapettaa kevyesti vain lehtien reunat; lehdet kiinnitetään, rullataan suikaleiksi pallojen sijaan ja kuivataan. Hajustamaton, joten lehden oma kukkaistuoksu näkyy suoraan.",
+    "story": "Qingxin Oolong tuli Fujianista ja nousi taiwanilaisen teen selkärankalajikkeeksi. Baozhong-menetelmällä — jonka nimen sanotaan tulevan teen käärimisestä paperiin tuoksun säilyttämiseksi — siitä tulee Qingxin Baozhong. Se kuuluu samaan perheeseen kuin Wen Shan Baozhong, mutta nimi korostaa tuoksun takana olevaa lajiketta.",
+    "flavor": "Orkidea, gardenia ja valkoiset kukat nousevat ensin, sitten selkeä makeus ja raikas vihreä jälkimaku. Juoma on läpikuultavan hunajanvihreä ja vain hieman supistava.",
+    "pairing": "Sopii höyrytetylle valkokala­lle, ryöpätyille vihanneksille ja yksinkertaisille leivonnaisille. Selkeä kukkaistuoksu nostaa herkkiä raaka-aineita, eikä kevyt runko paina ateriaa.",
+    "brewTip": "Hauduta lyhyesti 80–85 °C:ssa. Kiehuva vesi tuo supistavuuden esiin ennen tuoksua, joten matalampi lämpötila on parempi.",
+    "keep": "Kevyt hapettuminen tekee tuoksusta herkän hapelle ja lämmölle. Säilytä tiiviisti jääkaapissa ja juo pian avaamisen jälkeen.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Nimi valkoisen pionin hienoimmalle laadulle: suuri, pullea alkukevään silmu, jossa on yksi pieni, juuri avautumaan alkava lehti.",

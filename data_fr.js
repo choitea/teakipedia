@@ -5104,6 +5104,22 @@ window.TEAFaiDataFr = (function () {
     "keep": "Conserver fermé, au frais et au sec ; le parfum s'évente facilement. Contient de la caféine : personnes sensibles, enceintes ou allaitantes, demandez conseil à un professionnel.",
     "keywords": "fleur de thé camellia caféine"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong taïwanais du cultivar Qingxin Oolong, légèrement oxydé et roulé en lanières, aux floraux clairs d'orchidée et de gardénia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Centré sur Pinglin, à New Taipei, dans le nord de Taïwan, élaboré avec le cultivar Qingxin Oolong de collines chaudes et humides vers 200–650 m.",
+    "process": "Le flétrissage au soleil et en intérieur, avec brassage, n'oxyde légèrement que les bords des feuilles ; elles sont ensuite fixées, roulées en lanières plutôt qu'en boules, puis séchées. Non parfumé, le floral propre de la feuille s'exprime directement.",
+    "story": "Le Qingxin Oolong, venu du Fujian, est devenu le cultivar colonne vertébrale du thé taïwanais. Par la méthode baozhong — dont le nom viendrait de l'emballage du thé dans du papier pour garder son parfum — il devient Qingxin Baozhong. Même famille que le Wen Shan Baozhong, mais ce nom souligne le cultivar derrière l'arôme.",
+    "flavor": "L'orchidée, le gardénia et les fleurs blanches montent d'abord, puis une douceur claire et une finale verte et fraîche. La liqueur est vert miel transparente, peu astringente.",
+    "pairing": "S'accorde au poisson blanc vapeur, aux légumes blanchis et aux pâtisseries simples. Le floral clair rehausse les ingrédients délicats et le corps léger n'alourdit jamais le repas.",
+    "brewTip": "Infusez brièvement à 80–85 °C. L'eau bouillante fait sortir l'astringence avant le floral ; une température plus basse vaut mieux.",
+    "keep": "L'oxydation légère rend l'arôme sensible à l'oxygène et à la chaleur. Conservez hermétiquement au réfrigérateur et buvez vite après ouverture.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Le nom du grade le plus fin de la Pivoine Blanche : un gros bourgeon charnu de début de printemps avec une petite feuille qui commence à peine à s'ouvrir.",
