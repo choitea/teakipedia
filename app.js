@@ -5022,10 +5022,10 @@
     { id: "taste", ko: "맛", en: "Taste", axes: [
       { id: "sweet", ko: "달콤한맛", en: "Sweet" },
       { id: "tangy", ko: "상큼한맛", en: "Tangy" },
-      { id: "refreshing", ko: "상쾌한맛", en: "Refreshing" },
+      { id: "umami", ko: "감칠맛", en: "Umami" },
       { id: "bitter", ko: "쌉쌀한맛", en: "Bitter" },
       { id: "nutty", ko: "고소한맛", en: "Nutty" },
-      { id: "umami", ko: "감칠맛", en: "Umami" }
+      { id: "refreshing", ko: "상쾌한맛", en: "Refreshing" }
     ] }
   ];
   function radarLabel(x) {
