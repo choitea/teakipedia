@@ -2972,6 +2972,13 @@
       { id: "white-silverneedle", reason: "rel.family", label: "싹 위주 백차" },
       { id: "white-gongmei", reason: "rel.family" },
       { id: "white-shoumei", reason: "rel.family" }
+    ],
+    /* 송계구룡대백 — 같은 품종의 싹 형태 백호은침, 잎 형태 백목단·목단왕, 잎 위주 공미 */
+    "white-songxi-jiulong-dabai": [
+      { id: "white-silverneedle", reason: "rel.family", label: "싹 형태 백차" },
+      { id: "white-peony", reason: "rel.family", label: "잎 형태 백차" },
+      { id: "white-mudanwang", reason: "rel.family", label: "통통한 싹 백차" },
+      { id: "white-gongmei", reason: "rel.family" }
     ]
   };
   var REL_GENERIC = {
