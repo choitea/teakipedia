@@ -3758,9 +3758,9 @@
             ctx.stroke();
           });
           poly(group.axes.map(function (a) { return sensory.avg[a.id] || 0; }));
-          ctx.fillStyle = "rgba(104,176,64,0.38)";
+          ctx.fillStyle = gi === 0 ? "rgba(126,204,110,0.34)" : "rgba(242,152,62,0.36)";
           ctx.fill();
-          ctx.strokeStyle = "#5da33a";
+          ctx.strokeStyle = gi === 0 ? "#6fbf5a" : "#e07f2e";
           ctx.lineWidth = 3;
           ctx.lineJoin = "round";
           ctx.stroke();
@@ -3769,7 +3769,7 @@
             var p = pt(i, v), vertex = pt(i, 5), lp, anchor;
             ctx.beginPath();
             ctx.arc(p[0], p[1], 6, 0, Math.PI * 2);
-            ctx.fillStyle = "#4c8c2e";
+            ctx.fillStyle = gi === 0 ? "#57a047" : "#c96a1e";
             ctx.fill();
             ctx.strokeStyle = "#ffffff";
             ctx.lineWidth = 2;
@@ -4959,7 +4959,7 @@
     }
     return '<div class="flavor-radars' + (editable ? " is-editable" : " is-readonly") + '" data-radar-wrap data-radar-scores="' +
       esc(JSON.stringify(n)) + '">' + RADAR_GROUPS.map(function (g) {
-        return '<figure class="flavor-radar"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) +
+        return '<figure class="flavor-radar flavor-radar--' + g.id + '"><figcaption>' + esc(radarLabel(g)) + '</figcaption>' + radarSvg(g, n, editable) +
           (editable ? radarScoreRows(g, n) : "") + '</figure>';
       }).join("") + (editable ? '<p class="radar-hint">' + esc(radarText(16)) + '</p>' : "") + '</div>';
   }
