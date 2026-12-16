@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -624,6 +624,186 @@
         "blend-jasmine"
       ],
       "thumb": "images/store/coupang-jasmine-227.svg"
+    },
+    {
+      "id": "coupang-assam-ctc-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "홍차",
+        "en": "Black tea",
+        "zh-CN": "红茶",
+        "zh-TW": "紅茶"
+      },
+      "title": {
+        "ko": "아망티 아쌈 CTC 홍차 잎차 100g",
+        "en": "Amanti Assam CTC black tea, 100 g",
+        "zh-CN": "Amanti 阿萨姆 CTC 红茶 100g",
+        "zh-TW": "Amanti 阿薩姆 CTC 紅茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 35260,
+      "url": "https://www.coupang.com/vp/products/4663162779?itemId=5823680770&vendorItemId=86802271924&lptag=AF2343239",
+      "coupang": {
+        "product_id": "4663162779",
+        "item_id": "5823680770"
+      },
+      "tea_ids": [
+        "black-assam-ctc"
+      ],
+      "thumb": "images/store/coupang-assam-ctc-100.svg"
+    },
+    {
+      "id": "coupang-alishan-150",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "우롱차",
+        "en": "Oolong",
+        "zh-CN": "乌龙茶",
+        "zh-TW": "烏龍茶"
+      },
+      "title": {
+        "ko": "타이완 아리산 우롱차 150g",
+        "en": "Taiwan Alishan oolong tea, 150 g",
+        "zh-CN": "台湾阿里山乌龙茶 150g",
+        "zh-TW": "台灣阿里山烏龍茶 150g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 70100,
+      "url": "https://www.coupang.com/vp/products/9144202413?itemId=28618883846&vendorItemId=95562143903&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9144202413",
+        "item_id": "28618883846"
+      },
+      "tea_ids": [
+        "oolong-alishan"
+      ],
+      "thumb": "images/store/coupang-alishan-150.svg"
+    },
+    {
+      "id": "coupang-peppermint-20",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "프리미엄 페퍼민트 잎차 20g",
+        "en": "Premium peppermint loose-leaf tea, 20 g",
+        "zh-CN": "精品薄荷叶茶 20g",
+        "zh-TW": "精品薄荷葉茶 20g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 7300,
+      "url": "https://www.coupang.com/vp/products/8757449277?itemId=25462072261&vendorItemId=92454681271&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8757449277",
+        "item_id": "25462072261"
+      },
+      "tea_ids": [
+        "herb-peppermint"
+      ],
+      "thumb": "images/store/coupang-peppermint-20.svg"
+    },
+    {
+      "id": "coupang-hibiscus-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "림스티 히비스커스 잎차 100g",
+        "en": "Limst hibiscus loose-leaf tea, 100 g",
+        "zh-CN": "Limst 洛神花茶 100g",
+        "zh-TW": "Limst 洛神花茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 8550,
+      "url": "https://www.coupang.com/vp/products/9718023576?itemId=29080356766&vendorItemId=96006199951&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9718023576",
+        "item_id": "29080356766"
+      },
+      "tea_ids": [
+        "herb-hibiscus"
+      ],
+      "thumb": "images/store/coupang-hibiscus-100.svg"
+    },
+    {
+      "id": "coupang-lapsang-250",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "홍차",
+        "en": "Black tea",
+        "zh-CN": "红茶",
+        "zh-TW": "紅茶"
+      },
+      "title": {
+        "ko": "정산소종 홍차 잎차 250g",
+        "en": "Lapsang Souchong black tea, 250 g",
+        "zh-CN": "正山小种红茶 250g",
+        "zh-TW": "正山小種紅茶 250g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 27090,
+      "url": "https://www.coupang.com/vp/products/9847293245?itemId=29497120168&vendorItemId=96404706329&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9847293245",
+        "item_id": "29497120168"
+      },
+      "tea_ids": [
+        "black-lapsang"
+      ],
+      "thumb": "images/store/coupang-lapsang-250.svg"
     }
   ],
   "books": [
