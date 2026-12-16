@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 204개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 214개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -6860,6 +6860,176 @@ window.TEAFaiGlossary = {
    "zh-TW": "毛峰"
   },
   "script": "毛峰"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Dried, aged tangerine peel; Xinhui chenpi from Guangdong Chachi mandarins is the best known. Longer ageing softens the aroma, and Guang chenpi is defined by at least three years of ageing.",
+   "ko": "귤 껍질을 말려 숙성한 것으로, 광동 신회 차지감 껍질로 만든 신회진피가 대표적입니다. 숙성 기간이 길수록 향이 부드러워지며, 광진피 기준으로는 3년 이상 숙성한 것을 칩니다.",
+   "zh-CN": "晒干陈化的橘皮，以广东新会茶枝柑皮制成的新会陈皮最具代表性。陈化越久香气越柔和，广陈皮以陈化三年以上为标准。",
+   "zh-TW": "曬乾陳化的橘皮，以廣東新會茶枝柑皮製成的新會陳皮最具代表性。陳化越久香氣越柔和，廣陳皮以陳化三年以上為標準。"
+  },
+  "id": "chenpi",
+  "name": {
+   "en": "Chenpi (aged tangerine peel)",
+   "ko": "진피",
+   "zh-CN": "陈皮",
+   "zh-TW": "陳皮"
+  },
+  "script": "陳皮"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Dried flower buds of Japanese honeysuckle; the white blooms turn yellow, hence 'gold-and-silver flower'. Chlorogenic acid content serves as a quality marker.",
+   "ko": "인동덩굴의 꽃봉오리를 말린 것으로, 갓 핀 흰 꽃이 노랗게 변해 금은화라 부릅니다. 클로로겐산 함량이 품질 지표로 쓰입니다.",
+   "zh-CN": "忍冬的花蕾干品，初开白色后转黄色，故名金银花。绿原酸含量是其品质指标。",
+   "zh-TW": "忍冬的花蕾乾品，初開白色後轉黃色，故名金銀花。綠原酸含量是其品質指標。"
+  },
+  "id": "jinyinhua",
+  "name": {
+   "en": "Jinyinhua (honeysuckle flower)",
+   "ko": "금은화",
+   "zh-CN": "金银花",
+   "zh-TW": "金銀花"
+  },
+  "script": "金銀花"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A collective name for intensely bitter leaves rolled into nail shapes. Hainan large-leaf kuding (holly family) and Sichuan small-leaf kuding (olive family) are different species, so checking the material matters.",
+   "ko": "쓴맛이 강한 잎을 말아 못 모양으로 만든 차의 통칭입니다. 해남 큰잎 고정(감탕나무과)과 사천 작은잎 고정(물푸레나무과)은 종과 과가 달라 재료 확인이 중요합니다.",
+   "zh-CN": "味极苦的叶片卷成钉状之茶的统称。海南大叶苦丁（冬青科）与四川小叶苦丁（木樨科）种属不同，确认原料很重要。",
+   "zh-TW": "味極苦的葉片捲成釘狀之茶的統稱。海南大葉苦丁（冬青科）與四川小葉苦丁（木樨科）種屬不同，確認原料很重要。"
+  },
+  "id": "kuding",
+  "name": {
+   "en": "Kuding (bitter nail tea)",
+   "ko": "고정",
+   "zh-CN": "苦丁",
+   "zh-TW": "苦丁"
+  },
+  "script": "苦丁"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Tea made from the leaves of Apocynum venetum, grown in arid northwestern China such as Xinjiang. Rich in flavonoids, but those on heart or blood-pressure medication should take care.",
+   "ko": "협죽도과 나포마(Apocynum venetum)의 잎을 덖어 만든 차로, 신강 등 건조한 북서부가 산지입니다. 플라보노이드가 풍부하나 심장·혈압 약 복용자는 주의가 필요합니다.",
+   "zh-CN": "以夹竹桃科罗布麻叶制成的茶，产于新疆等干燥的西北地区。富含黄酮类，服用心脏、血压药物者需注意。",
+   "zh-TW": "以夾竹桃科羅布麻葉製成的茶，產於新疆等乾燥的西北地區。富含黃酮類，服用心臟、血壓藥物者需注意。"
+  },
+  "id": "luobuma",
+  "name": {
+   "en": "Luobuma (dogbane leaf)",
+   "ko": "나포마",
+   "zh-CN": "罗布麻",
+   "zh-TW": "羅布麻"
+  },
+  "script": "羅布麻"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The compound behind the sweet scent of pickled cherry blossoms and leaves. Enjoyed in small amounts as aroma; excess can burden the liver, so pickles are used sparingly.",
+   "ko": "벚꽃·벚잎 절임의 달콤한 향을 만드는 성분입니다. 소량에서는 향으로 즐기지만 과량 섭취는 간에 부담을 줄 수 있어 절임은 소량을 씁니다.",
+   "zh-CN": "构成樱花、樱叶腌制品甜香的成分。少量可赏其香，过量可能增加肝脏负担，故腌制品用量宜少。",
+   "zh-TW": "構成櫻花、櫻葉醃製品甜香的成分。少量可賞其香，過量可能增加肝臟負擔，故醃製品用量宜少。"
+  },
+  "id": "coumarin",
+  "name": {
+   "en": "Coumarin",
+   "ko": "쿠마린",
+   "zh-CN": "香豆素",
+   "zh-TW": "香豆素"
+  },
+  "script": "香豆素"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "A flavonoid abundant in citrus pith, forming the background of the gentle bitterness and body in chenpi and dried lemon.",
+   "ko": "감귤 껍질의 흰 속껍질에 많은 플라보노이드로, 진피와 건조 레몬의 쌉싸름한 맛과 질감의 배경이 됩니다.",
+   "zh-CN": "柑橘皮白瓤中丰富的黄酮类，是陈皮与干柠檬微苦滋味和质感的背景。",
+   "zh-TW": "柑橘皮白瓤中豐富的黃酮類，是陳皮與乾檸檬微苦滋味和質感的背景。"
+  },
+  "id": "hesperidin",
+  "name": {
+   "en": "Hesperidin",
+   "ko": "헤스페리딘",
+   "zh-CN": "橙皮苷",
+   "zh-TW": "橙皮苷"
+  },
+  "script": "橙皮苷"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "A flavonoid glycoside found in buckwheat, honeysuckle and luobuma, contributing mild bitterness and colour.",
+   "ko": "메밀·금은화·나포마 등에 들어 있는 플라보노이드 배당체로, 옅은 쓴맛과 색의 배경이 됩니다.",
+   "zh-CN": "荞麦、金银花、罗布麻等所含的黄酮苷，是淡淡苦味与色泽的背景。",
+   "zh-TW": "蕎麥、金銀花、羅布麻等所含的黃酮苷，是淡淡苦味與色澤的背景。"
+  },
+  "id": "rutin",
+  "name": {
+   "en": "Rutin",
+   "ko": "루틴",
+   "zh-CN": "芦丁",
+   "zh-TW": "蘆丁"
+  },
+  "script": "蘆丁"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "An organic acid abundant in grapes and tamarind, forming the core of tamarind's tang; sugars round out the sourness.",
+   "ko": "포도와 타마린드에 많은 유기산으로, 타마린드의 새콤한 맛 중심을 이룹니다. 당과 함께 있어 신맛이 둥글게 느껴집니다.",
+   "zh-CN": "葡萄与罗望子中丰富的有机酸，构成罗望子酸味的核心，与糖共同使酸味圆润。",
+   "zh-TW": "葡萄與羅望子中豐富的有機酸，構成羅望子酸味的核心，與糖共同使酸味圓潤。"
+  },
+  "id": "tartaric-acid",
+  "name": {
+   "en": "Tartaric acid",
+   "ko": "주석산",
+   "zh-CN": "酒石酸",
+   "zh-TW": "酒石酸"
+  },
+  "script": "酒石酸"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The red pigment of cockscomb and beet, a different pigment system from anthocyanins. Sensitive to heat and light, it fades with long steeping.",
+   "ko": "맨드라미·비트 등의 붉은 색소로, 안토시아닌과는 다른 색소 체계입니다. 열과 빛에 약해 오래 우리면 색이 빠집니다.",
+   "zh-CN": "鸡冠花、甜菜等的红色色素，与花青素是不同的色素体系。对热与光敏感，久泡易褪色。",
+   "zh-TW": "雞冠花、甜菜等的紅色色素，與花青素是不同的色素體系。對熱與光敏感，久泡易褪色。"
+  },
+  "id": "betalain",
+  "name": {
+   "en": "Betalain",
+   "ko": "베타레인",
+   "zh-CN": "甜菜色素",
+   "zh-TW": "甜菜色素"
+  },
+  "script": "甜菜色素"
+ },
+ {
+  "cat": "taste",
+  "def": {
+   "en": "The aroma compound behind the powdery floral scent of sweet violet, formed by carotenoid breakdown.",
+   "ko": "향제비꽃의 파우더리한 꽃향을 만드는 향기 성분으로, 카로티노이드가 분해되어 생깁니다.",
+   "zh-CN": "构成香堇菜粉质花香的香气成分，由类胡萝卜素分解产生。",
+   "zh-TW": "構成香堇菜粉質花香的香氣成分，由類胡蘿蔔素分解產生。"
+  },
+  "id": "ionone",
+  "name": {
+   "en": "Ionone",
+   "ko": "이오논",
+   "zh-CN": "紫罗兰酮",
+   "zh-TW": "紫羅蘭酮"
+  },
+  "script": "紫羅蘭酮"
  }
  ]
 };
