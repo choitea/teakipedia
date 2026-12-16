@@ -2403,22 +2403,6 @@ window.TEAFaiDataEs = (function () {
     "keep": "Seco y ventilado.",
     "keywords": "Kangzhuan Sichuan té en ladrillo Tíbet té oscuro"
   },
-  "dark-tibetan": {
-    "name": "Té tibetano con mantequilla",
-    "oneLine": "La bebida cotidiana del Tíbet, té en ladrillo hervido fuerte y batido con mantequilla y sal: riqueza a mantequilla y un filo salado sobre tierra oscura, que calienta de principio a fin.",
-    "oxidation": "posfermentado",
-    "ratioNote": "8 g por 500 ml de agua; mantequilla y sal al gusto",
-    "rounds": "1 preparación, se bebe como concentrado",
-    "steepBasis": "Hierve 10+ minutos a 100 °C hasta obtener un concentrado, luego bátelo con mantequilla y sal.",
-    "origin": "Tíbet, Qinghai y el oeste de Sichuan, usando té oscuro prensado.",
-    "process": "La bebida cotidiana del Tíbet: el té en ladrillo se hierve hasta un concentrado fuerte y luego se bate con mantequilla y sal.",
-    "story": "El té se hierve hasta un concentrado («chaku») y se guarda; cada ración se bate con mantequilla y sal.",
-    "flavor": "Mantequilla y sal sobre la tierra del té oscuro; extraño al principio, reconfortante después.",
-    "pairing": "Tsampa (harina de cebada tostada), carne, desayuno.",
-    "brewTip": "La clave es hervir el té fuerte; usa mantequilla sin sal.",
-    "keep": "Refrigera el concentrado y recaliéntalo para servir.",
-    "keywords": "té tibetano con mantequilla suyou cha té en ladrillo Tíbet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "El té en ladrillo verde de Hubei, de Zhaoliqiao, comerciado antaño con Mongolia y Rusia: ladrillos envejecidos que dan tierra, grano y un dulzor tranquilo y suave.",
@@ -2466,22 +2450,6 @@ window.TEAFaiDataEs = (function () {
     "brewTip": "2½ minutos a 90 °C; demasiados pétalos lo vuelven jabonoso, así que sé breve.",
     "keep": "Sellado y fresco; pétalos descoloridos significan aroma perdido.",
     "keywords": "té de rosa meigui té negro aromatizado"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "El vaso naranja callejero de Tailandia, té negro finamente partido infusionado fuerte con leche condensada sobre hielo: malta profunda y un dulzor cremoso.",
-    "oxidation": "alrededor del 95%",
-    "ratioNote": "5 g por 150 ml; leche condensada y azúcar al gusto",
-    "rounds": "1 preparación",
-    "steepBasis": "95 °C durante 5 minutos, fuerte; endulza y vierte sobre hielo.",
-    "origin": "Tailandia; la base es té negro finamente partido, tipo Ceilán o Assam.",
-    "process": "Té negro fuerte con leche condensada y azúcar, vertido sobre hielo: la brillante bebida callejera tailandesa de color naranja.",
-    "story": "Té negro finamente partido, infusionado fuerte, endulzado con leche condensada y vertido sobre hielo.",
-    "flavor": "Malta y azúcar muy intensos, cremoso por la leche condensada; se suaviza a medida que el hielo se derrite.",
-    "pairing": "Comida tailandesa picante, postres.",
-    "brewTip": "Infusiona cinco minutos fuerte; controla la dulzura con la leche condensada.",
-    "keep": "Sellado y seco.",
-    "keywords": "cha yen té helado tailandés leche condensada"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",

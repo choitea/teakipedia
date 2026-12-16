@@ -2118,22 +2118,6 @@ window.TEAFaiDataDe = (function () {
     "keep": "Trocken und luftig.",
     "keywords": "Kangzhuan Sichuan Ziegeltee Tibet dunkler Tee"
   },
-  "dark-tibetan": {
-    "name": "Tibetischer Buttertee",
-    "oneLine": "Tibets Alltagsgetränk, Ziegeltee kräftig gekocht und mit Butter und Salz aufgeschlagen – butterige Fülle und eine salzige Kante über dunkler Erde, durchwärmend.",
-    "oxidation": "nachfermentiert",
-    "ratioNote": "8 g auf 500 ml Wasser; Butter und Salz nach Geschmack",
-    "rounds": "1 Aufguss, als Konzentrat getrunken",
-    "steepBasis": "10+ Minuten bei 100 °C zu einem Konzentrat kochen, dann mit Butter und Salz aufschlagen.",
-    "origin": "Tibet, Qinghai und das westliche Sichuan, mit gepresstem dunklem Tee.",
-    "process": "Tibets Alltagsgetränk: Ziegeltee zu einem starken Konzentrat eingekocht, dann mit Butter und Salz aufgeschlagen.",
-    "story": "Der Tee wird zu einem Konzentrat (‚Chaku‘) gekocht und aufbewahrt; jede Portion wird mit Butter und Salz aufgeschlagen.",
-    "flavor": "Butterig und salzig über der Erde des dunklen Tees; zuerst fremd, danach wärmend.",
-    "pairing": "Tsampa (geröstetes Gerstenmehl), Trockenfleisch, Frühstück und salziger Käse passen gut. Butterfülle, Salz und Dunkeltee-Erde tragen Gersten- und Fleischaromen zu etwas so Sättigendem wie einer Mahlzeit. Süße Desserts kollidieren mit seiner Salzigkeit.",
-    "brewTip": "Der Schlüssel ist, den Tee kräftig zu kochen; ungesalzene Butter verwenden.",
-    "keep": "Das Konzentrat kühlen und zum Servieren wieder erhitzen.",
-    "keywords": "Tibetischer Buttertee Suyou Cha Ziegeltee Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Hubeis Grünziegel-Tee aus Zhaoliqiao, einst in die Mongolei und nach Russland gehandelt – gereifte Ziegel geben Erde, Getreide und eine ruhige, weiche Süße.",
@@ -2181,22 +2165,6 @@ window.TEAFaiDataDe = (function () {
     "brewTip": "85 °C; kochendes Wasser treibt die Blüten davon und lässt Tannin zurück.",
     "keep": "Verschlossen und kühl — der Blütenduft verfliegt nach dem Öffnen schnell.",
     "keywords": "Osmanthus-Tee Guihua Guilin aromatisierter Tee"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Thailands orange Straßenbecher, fein gebrochener Schwarztee, kräftig mit Kondensmilch über Eis gezogen – tiefes Malz und cremige Süße.",
-    "oxidation": "ca. 95%",
-    "ratioNote": "5 g auf 150 ml; Kondensmilch und Zucker nach Geschmack",
-    "rounds": "1 Aufguss",
-    "steepBasis": "95 °C für 5 Minuten, kräftig; süßen und über Eis gießen.",
-    "origin": "Thailand; die Basis ist fein gebrochener Schwarztee vom Ceylon- oder Assam-Typ.",
-    "process": "Starker Schwarztee mit Kondensmilch und Zucker, über Eis gegossen – das leuchtend orange thailändische Straßengetränk.",
-    "story": "Fein gebrochener Schwarztee, kräftig gezogen, mit Kondensmilch gesüßt, über Eis gegossen.",
-    "flavor": "Sehr starkes Malz und Zucker, cremig von der Kondensmilch; weicher, wenn das Eis schmilzt.",
-    "pairing": "Scharfe thailändische Gerichte, Pad Thai, Kokosdesserts und Mango-Klebreis passen gut. Sehr starkes Malz und Zucker mit Kondensmilch-Creme umhüllen die Schärfe thailändischen Essens weich wie ein Set. Neben schlichtem Essen kann seine Süße herausstehen.",
-    "brewTip": "Fünf Minuten kräftig ziehen; die Süße mit der Kondensmilch steuern.",
-    "keep": "Versiegelt und trocken.",
-    "keywords": "Cha Yen thailändischer Eistee Kondensmilch"
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (marokkanische Minze)",

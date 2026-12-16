@@ -2132,21 +2132,6 @@ window.TEAFaiDataDa = (function () {
       "brewTip": "Længe ved 100 °C; den tibetanske stil tilføjer mælk og salt.",
       "keep": "Tørt og luftigt."
     },
-    "dark-tibetan": {
-      "name": "Tibetansk smørte",
-      "oneLine": "Tibets hverdagdrik, teglte kogt stærk og kærnet med smør og salt — smørret rigdom og en salt kant over mørk jord, varmende igennem.",
-      "oxidation": "efterfermenteret",
-      "ratioNote": "8 g til 500 ml vand; smør og salt efter smag",
-      "rounds": "1 brygning, drukket som koncentrat",
-      "steepBasis": "Kog 10+ minutter ved 100 °C til et koncentrat, kærn så med smør og salt.",
-      "origin": "Tibet, Qinghai og det vestlige Sichuan, med presset mørk te.",
-      "process": "Presset mørk te kogt ned, så kærnet med smør og salt.",
-      "story": "En måde at tage vand, kalorier og salt på én gang i højden.",
-      "flavor": "Smørret og salt over mørk tes jord; mærkelig først, varmende efter.",
-      "pairing": "Tsampa (ristet bygmel), tørret kød, morgenmad og salt ost passer godt. Smørrigdom, salt og mørk te-jord bærer byg- og kødsmage ind i noget så mættende som et måltid. Søde desserter støder sammen med dens salthed.",
-      "brewTip": "Nøglen er at koge teen stærk; brug usaltet smør.",
-      "keep": "Køl koncentratet og genvarm til servering."
-    },
     "dark-laoqingzhuan": {
       "name": "Lao Qingzhuan",
       "oneLine": "Hubeis grønne teglte fra Zhaoliqiao, engang handlet til Mongoliet og Rusland — lagrede tegl giver jord, korn og en rolig, blød sødme.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataDa = (function () {
       "pairing": "Den passer godt med usødet bagværk, ristede nødder og frugt som pære og fersken. De søde abrikos-og-ferskenagtige blomster skiller sig klarere ud over enkelt, nøddeagtigt bagværk, og den bløde sødme holder ganen rolig. Syltetøjtoppede søde sager er søde nok til at skjule blomsterduften.",
       "brewTip": "85 °C; kogende vand driver blomsterne væk og efterlader tannin.",
       "keep": "Forseglet og køligt — blomsterduften falmer hurtigt, når den åbnes."
-    },
-    "blend-thaitea": {
-      "name": "Cha Yen",
-      "oneLine": "Thailands orange gadekop, fint brudt sort te brygget stærk med kondenseret mælk over is — dyb malt og cremet sødme.",
-      "oxidation": "ca. 95%",
-      "ratioNote": "5 g til 150 ml; kondenseret mælk og sukker efter smag",
-      "rounds": "1 brygning",
-      "steepBasis": "95 °C i 5 minutter, stærk; sød og hæld over is.",
-      "origin": "Thailand; basen er fint brudt Ceylon- eller Assam-type sort te.",
-      "process": "Fint brudt blad brygget stærkt, så tilsættes kondenseret mælk og sukker.",
-      "story": "Tedyrkning udvidede sig i Thailand i det 20. århundrede, og cha yen blev en gadestandard.",
-      "flavor": "Meget stærk malt og sukker, cremet fra den kondenserede mælk; blødere efterhånden som isen smelter.",
-      "pairing": "Krydrede thailandske retter, pad thai, kokosdesserter og mango-klæbrig ris passer godt. Meget stærk malt og sukker med kondenseret mælk-fløde omslutter blødt varmen fra thailandsk mad som et sæt. Ved siden af enkel mad kan dens sødme skille sig ud.",
-      "brewTip": "Bryg fem minutter stærk; kontroller sødme med den kondenserede mælk.",
-      "keep": "Forseglet og tørt."
     },
     "blend-moroccan-mint": {
       "name": "Maghreb (marokkansk mynte)",
