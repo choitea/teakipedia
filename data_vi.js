@@ -5152,6 +5152,22 @@ window.TEAFaiDataVi = (function () {
     "keep": "Giữ mát, khô, không mùi trong bao thoáng khí. Khi mua kiểm tra sống/chín và bảo quản, không chỉ tên thôn.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Hoa Trà",
+    "oneLine": "Hoa khô của cây trà pha thành trà — hương mật ong và phấn hoa, vị ngọt dịu và một ít caffeine.",
+    "oxidation": "Không oxy hóa · ít caffeine",
+    "ratioNote": "2–3 g cho 200 ml",
+    "rounds": "2–3 lần pha",
+    "steepBasis": "85 °C trong 3 phút, rồi thêm 3 phút.",
+    "origin": "Cây trà có nguồn gốc ở tây nam Trung Quốc và các vùng lân cận; hoa nở mùa thu được hái ở vùng trà và phơi khô.",
+    "process": "Hoa hái vào mùa thu được làm héo ngắn rồi sấy nhẹ để cánh hoa và nhị giữ nguyên hình dạng.",
+    "story": "Vườn trà thường được chăm cho lá nên hoa lâu nay bị bỏ qua, nụ thường bị hái bỏ. Dù vậy hoa khô vẫn được pha uống tại địa phương và nay được bán như một loại trà riêng.",
+    "flavor": "Mật ong, phấn hoa và hoa trắng, ngọt dịu, thể nhẹ và chút đắng từ nhị hoa.",
+    "pairing": "Hợp với món tráng miệng nhẹ, trái cây và phô mai dịu. Món ăn quá cay sẽ át hương hoa.",
+    "brewTip": "85 °C trong 3 phút. Nước quá nóng hoặc pha quá lâu sẽ gây đắng. Pha trong ấm thủy tinh sẽ thấy hoa nở.",
+    "keep": "Bảo quản kín, mát và khô; hương dễ bay nên không để lâu. Có caffeine: người nhạy cảm, mang thai hoặc cho con bú nên hỏi chuyên gia.",
+    "keywords": "hoa trà camellia caffeine"
+  },
   "white-mudanwang": {
     "name": "Mẫu Đơn Vương",
     "oneLine": "Tên gọi cho hạng cao nhất của Bạch Mẫu Đơn: búp đầu xuân lớn, mập với một lá nhỏ vừa bắt đầu mở.",

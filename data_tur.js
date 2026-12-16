@@ -5136,6 +5136,22 @@ window.TEAFaiDataTur = (function () {
     "keep": "Serin, kuru, kokusuz yerde nefes alan ambalajda saklayın. Alırken köy adından çok ham/olgun türü ve saklamayı kontrol edin.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Çay Çiçeği",
+    "oneLine": "Çay bitkisinin kurutulmuş çiçeklerinden demlenen çay — bal ve polen kokusu, yumuşak tatlılık ve biraz kafein.",
+    "oxidation": "Okside olmamış · az kafein",
+    "ratioNote": "200 ml'ye 2–3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "85 °C'de 3 dakika, sonra yine 3 dakika.",
+    "origin": "Çay bitkisi güneybatı Çin ve komşu bölgelerin yerlisidir; sonbahar çiçekleri çay bölgelerinde toplanıp kurutulur.",
+    "process": "Sonbaharda toplanan çiçekler kısa süre soldurulur, taç yaprakları ve erkek organları şeklini korusun diye yavaşça kurutulur.",
+    "story": "Çay bahçeleri yaprak için yönetildiğinden çiçekler uzun süre göz ardı edilmiş, tomurcuklar sıkça alınmıştır. Yine de kurutulmuş çiçekler yerelde demlenmiş, bugün ayrı bir çay olarak satılmaktadır.",
+    "flavor": "Bal, polen ve beyaz çiçekler, yumuşak tatlılık, hafif gövde ve erkek organlardan gelen hafif acılık.",
+    "pairing": "Hafif tatlılar, meyve ve yumuşak peynirle iyi gider. Çok baharatlı yemek çiçek kokusunu bastırır.",
+    "brewTip": "85 °C'de 3 dakika. Çok sıcak su veya uzun demleme acılığı artırır. Cam demlikte çiçeklerin açılması görülür.",
+    "keep": "Kapalı, serin ve kuru yerde saklayın; kokusu kolay uçar. Kafein içerir: hassas kişiler, hamileler ve emzirenler uzmana danışmalıdır.",
+    "keywords": "çay çiçeği kamelya kafein"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Beyaz Şakayık'ın en iyi kalitesinin adı: açılmaya yeni başlayan tek küçük yaprağıyla iri, dolgun bir erken ilkbahar tomurcuğu.",
