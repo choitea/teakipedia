@@ -12052,26 +12052,28 @@ window.TEAFaiI18N = (function () {
   };
   /* ── 2026-12-11 V54: 떼루아·이름의 유래를 잎차 데이터에서 추출 출제 ── */
   var V54 = {
-    "ko": {"exam.qTerroir": "{name}의 떼루아 설명으로 맞는 것은?", "exam.qNameOrigin": "{name} 이름의 유래로 맞는 것은?"},
-    "en": {"exam.qTerroir": "Which description fits the terroir of {name}?", "exam.qNameOrigin": "Which account explains the name of {name}?"},
-    "zh-CN": {"exam.qTerroir": "以下哪项是{name}的风土说明?", "exam.qNameOrigin": "以下哪项是{name}名字的由来?"},
-    "zh-TW": {"exam.qTerroir": "以下哪項是{name}的風土說明?", "exam.qNameOrigin": "以下哪項是{name}名字的由來?"},
-    "ja": {"exam.qTerroir": "{name}のテロワールの説明として正しいのは?", "exam.qNameOrigin": "{name}の名前の由来として正しいのは?"},
-    "hi": {"exam.qTerroir": "{name} के टेरोइर का सही विवरण कौन सा है?", "exam.qNameOrigin": "{name} के नाम की उत्पत्ति का सही विवरण कौन सा है?"},
-    "th": {"exam.qTerroir": "ข้อใดคือคำอธิบายเทอร์รัวร์ของ{name}?", "exam.qNameOrigin": "ข้อใดคือที่มาของชื่อ{name}?"},
-    "vi": {"exam.qTerroir": "Mô tả nào đúng về terroir của {name}?", "exam.qNameOrigin": "Giải thích nào đúng về nguồn gốc tên {name}?"},
-    "ar": {"exam.qTerroir": "أي وصف يناسب تربة {name} ومناخه؟", "exam.qNameOrigin": "أي شرح يفسر أصل اسم {name}؟"},
-    "ind": {"exam.qTerroir": "Deskripsi mana yang cocok untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana yang menerangkan asal nama {name}?"},
-    "tur": {"exam.qTerroir": "{name} için terroir açıklaması hangisidir?", "exam.qNameOrigin": "{name} adının kökenini açıklayan hangisidir?"},
-    "es": {"exam.qTerroir": "¿Qué descripción encaja con el terruño de {name}?", "exam.qNameOrigin": "¿Qué explicación da el origen del nombre de {name}?"},
-    "fr": {"exam.qTerroir": "Quelle description convient au terroir de {name} ?", "exam.qNameOrigin": "Quelle explication donne l'origine du nom de {name} ?"},
-    "ms": {"exam.qTerroir": "Penerangan mana sesuai untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana menerangkan asal nama {name}?"},
-    "ru": {"exam.qTerroir": "Какое описание подходит к терруару {name}?", "exam.qNameOrigin": "Какое объяснение раскрывает происхождение названия {name}?"},
-    "de": {"exam.qTerroir": "Welche Beschreibung passt zum Terroir von {name}?", "exam.qNameOrigin": "Welche Erklärung gibt die Herkunft des Namens {name} an?"}
+    "ko": {"exam.qTerroir": "{name}의 떼루아 설명으로 맞는 것은?", "exam.qNameOrigin": "{name} 이름의 유래로 맞는 것은?", "exam.qKeep": "{name}의 보관·구매 요령으로 맞는 것은?", "exam.qBrewTip": "{name}의 우리기 포인트로 맞는 것은?"},
+    "en": {"exam.qTerroir": "Which description fits the terroir of {name}?", "exam.qNameOrigin": "Which account explains the name of {name}?", "exam.qKeep": "Which storage and buying advice fits {name}?", "exam.qBrewTip": "Which brewing point fits {name}?"},
+    "zh-CN": {"exam.qTerroir": "以下哪项是{name}的风土说明?", "exam.qNameOrigin": "以下哪项是{name}名字的由来?", "exam.qKeep": "以下哪项是{name}的保存与选购要点?", "exam.qBrewTip": "以下哪项是{name}的冲泡要点?"},
+    "zh-TW": {"exam.qTerroir": "以下哪項是{name}的風土說明?", "exam.qNameOrigin": "以下哪項是{name}名字的由來?", "exam.qKeep": "以下哪項是{name}的保存與選購要點?", "exam.qBrewTip": "以下哪項是{name}的沖泡要點?"},
+    "ja": {"exam.qTerroir": "{name}のテロワールの説明として正しいのは?", "exam.qNameOrigin": "{name}の名前の由来として正しいのは?", "exam.qKeep": "{name}の保存・購入のポイントとして正しいのは?", "exam.qBrewTip": "{name}の淹れ方ポイントとして正しいのは?"},
+    "hi": {"exam.qTerroir": "{name} के टेरोइर का सही विवरण कौन सा है?", "exam.qNameOrigin": "{name} के नाम की उत्पत्ति का सही विवरण कौन सा है?", "exam.qKeep": "{name} के भंडारण और खरीद के लिए सही सलाह कौन सी है?", "exam.qBrewTip": "{name} को बनाने का सही बिंदु कौन सा है?"},
+    "th": {"exam.qTerroir": "ข้อใดคือคำอธิบายเทอร์รัวร์ของ{name}?", "exam.qNameOrigin": "ข้อใดคือที่มาของชื่อ{name}?", "exam.qKeep": "ข้อใดคือคำแนะนำการเก็บและเลือกซื้อ{name}?", "exam.qBrewTip": "ข้อใดคือจุดสำคัญในการชง{name}?"},
+    "vi": {"exam.qTerroir": "Mô tả nào đúng về terroir của {name}?", "exam.qNameOrigin": "Giải thích nào đúng về nguồn gốc tên {name}?", "exam.qKeep": "Lời khuyên bảo quản và chọn mua nào đúng với {name}?", "exam.qBrewTip": "Điểm pha chế nào đúng với {name}?"},
+    "ar": {"exam.qTerroir": "أي وصف يناسب تربة {name} ومناخه؟", "exam.qNameOrigin": "أي شرح يفسر أصل اسم {name}؟", "exam.qKeep": "ما نصيحة التخزين والشراء المناسبة لـ{name}؟", "exam.qBrewTip": "ما نقطة التحضير المناسبة لـ{name}؟"},
+    "ind": {"exam.qTerroir": "Deskripsi mana yang cocok untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana yang menerangkan asal nama {name}?", "exam.qKeep": "Saran penyimpanan dan pembelian mana yang sesuai untuk {name}?", "exam.qBrewTip": "Poin penyeduhan mana yang sesuai untuk {name}?"},
+    "tur": {"exam.qTerroir": "{name} için terroir açıklaması hangisidir?", "exam.qNameOrigin": "{name} adının kökenini açıklayan hangisidir?", "exam.qKeep": "{name} için saklama ve satın alma önerisi hangisidir?", "exam.qBrewTip": "{name} için demleme noktası hangisidir?"},
+    "es": {"exam.qTerroir": "¿Qué descripción encaja con el terruño de {name}?", "exam.qNameOrigin": "¿Qué explicación da el origen del nombre de {name}?", "exam.qKeep": "¿Qué consejo de conservación y compra encaja con {name}?", "exam.qBrewTip": "¿Qué punto de preparación encaja con {name}?"},
+    "fr": {"exam.qTerroir": "Quelle description convient au terroir de {name} ?", "exam.qNameOrigin": "Quelle explication donne l'origine du nom de {name} ?", "exam.qKeep": "Quel conseil de conservation et d'achat convient à {name} ?", "exam.qBrewTip": "Quel point d'infusion convient à {name} ?"},
+    "ms": {"exam.qTerroir": "Penerangan mana sesuai untuk terroir {name}?", "exam.qNameOrigin": "Penjelasan mana menerangkan asal nama {name}?", "exam.qKeep": "Nasihat penyimpanan dan pembelian mana sesuai untuk {name}?", "exam.qBrewTip": "Poin bancuhan mana sesuai untuk {name}?"},
+    "ru": {"exam.qTerroir": "Какое описание подходит к терруару {name}?", "exam.qNameOrigin": "Какое объяснение раскрывает происхождение названия {name}?", "exam.qKeep": "Какой совет по хранению и покупке подходит для {name}?", "exam.qBrewTip": "Какой момент заваривания подходит для {name}?"},
+    "de": {"exam.qTerroir": "Welche Beschreibung passt zum Terroir von {name}?", "exam.qNameOrigin": "Welche Erklärung gibt die Herkunft des Namens {name} an?", "exam.qKeep": "Welcher Lager- und Kauftipp passt zu {name}?", "exam.qBrewTip": "Welcher Aufguss-Hinweis passt zu {name}?"}
   };
   var YUE27 = {
     "exam.qTerroir": "以下邊項係{name}嘅風土說明?",
-    "exam.qNameOrigin": "以下邊項係{name}個名嘅由來?"
+    "exam.qNameOrigin": "以下邊項係{name}個名嘅由來?",
+    "exam.qKeep": "以下邊項係{name}嘅保存同選購要點?",
+    "exam.qBrewTip": "以下邊項係{name}嘅沖泡要點?"
   };
   var VDE = {
  "de": {

@@ -6658,7 +6658,11 @@
   }
 
   function buildExam() {
-    var teas = D.teas.slice();
+    /* 2026-12-16 CHOI: 퀴즈 문제는 고정 문제은행이 아니라 잎차 전체
+       데이터에서 도출합니다. 무카페인(120종)을 뺀 잎차·기타 427종이
+       모든 문제의 후보이며, 새 차종이 추가되면 자동으로 후보에 들어갑니다. */
+    var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1, etc: 1 };
+    var teas = D.teas.filter(function (x) { return EXAM_LEAF[x.group]; });
     var qs = [];
     var used = {};
     var recent = examRecentLoad();
@@ -6710,7 +6714,6 @@
        아니라 수록된 모든 잎차(무카페인 허브·기타 제외)의 데이터에서 추출해
        출제합니다. 읽을거리(한국어)와 품종 필드에서 해당 문장을 골라내며,
        추출이 안 되는 언어·품종만 고정 문제은행으로 내려갑니다. */
-    var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1 };
     var EXAM_TERR_RE = /차밭|자락|일대|고장|재배|북방|남방|서늘|추운|따뜻|계곡|평야|고원|해안|내륙|위도|경사|바위|모래|점토|황토|화산|계절|토양|기후|고도|해발|안개|일교차|바람|습도|습한|습기|강우|햇|일조|골짜기|산지|고산|호수|강가|바닷|섬|숲|soil|climate|altitude|elevation|fog|mist|rain|wind|humid|valley|mountain|highland|lake|river|coast|island|forest|slope|土壤|气候|氣候|海拔|雾|霧|山|湖|河|土壌|気候|標高|霧|山/;
     var EXAM_NAME_RE = /이름(은|이|의|을| 붙)|유래|불리|명명|뜻(하|을|이|은)|에서 (왔다|온 이름)|따서|named|called|means|meaning|name (comes|derives)|得名|由来|由來|称为|稱為|呼ばれる|由来は/;
     function examSentences(text) {
@@ -6916,8 +6919,9 @@
         used[tea.id] = 1;
         qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
           choices: made.choices, answer: made.answer, explain: tea.oneLine, teaId: tea.id });
-        return;
+        return true;
       }
+      return false;
     }
     var usedBankIx = {};
     function bankQ(catIx, catKey) {
@@ -6928,12 +6932,12 @@
         (usedBankIx[catKey] = usedBankIx[catKey] || []).push(q.bankIx);
       }
     }
-    /* ① 떼루아 — 모든 잎차의 떼루아 데이터에서 추출 (안 되면 문제은행) */
-    if (!extractQ(0, "exam.qTerroir", examTerroirVal)) bankQ(0, "cat1");
+    /* ① 떼루아 — 모든 잎차의 떼루아·산지 데이터에서 추출 */
+    if (!extractQ(0, "exam.qTerroir", examTerroirVal)) fieldQ(0, "exam.qTerroir", "origin");
     /* ② 역사와 문화 이야기 — 모든 잎차의 역사·이야기 데이터에서 추출 */
     if (!extractQ(1, "exam.qStory", examHistoryVal)) fieldQ(1, "exam.qStory", "story");
-    /* ③ 이름의 유래 — 모든 잎차의 이름 유래 문장에서 추출 (안 되면 문제은행) */
-    if (!extractQ(2, "exam.qNameOrigin", examNameVal, "exam.qNameNotation")) bankQ(2, "cat3");
+    /* ③ 이름의 유래 — 모든 잎차의 이름 유래 문장·원산지 표기에서 추출 */
+    if (!extractQ(2, "exam.qNameOrigin", examNameVal, "exam.qNameNotation")) fieldQ(2, "exam.qNameOrigin", "story");
     /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아.
        온도·시간 오답은 정답과 가까운 수치로 만듭니다. */
     if (Math.random() < 0.5) {
@@ -6992,10 +6996,20 @@
     /* ⑧ 용어사전 상식 — 용어명을 제시하고 맞는 설명을 고르기.
        오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다. */
     (function () {
-      /* 새로 추가된 용어 15개는 고정 문제은행(cat8)으로도 출제해 반영합니다.
-         절반은 용어명 제시형, 절반은 설명 제시형으로 번갈아 나옵니다. */
-      if (Math.random() < 0.5) { var before8 = qs.length; bankQ(7, "cat8"); if (qs.length > before8) return; }
-      var allTerms = examShuffle(glossTerms());
+      /* 용어도 잎차 전체 데이터에 실제로 등장하는 용어만 후보로 삼습니다.
+         잎차 설명·제다·향미·산지·이야기 본문을 모아 용어명·원어 표기가
+         들어 있는 용어를 고르므로, 새 차종·새 용어가 늘면 후보도 함께 늡니다. */
+      var leafCorpus = teas.map(function (x) {
+        return [x.name, x.oneLine, x.origin, x.flavor, x.pairing, x.keep,
+          x.brewTip, x.process, x.story, x.keywords].join(" ");
+      }).join(" ").toLowerCase();
+      var inLeaf = glossTerms().filter(function (term) {
+        return [term.name && term.name.ko, term.name && term.name.en, term.script]
+          .some(function (nm) {
+            return nm && nm.length >= 2 && leafCorpus.indexOf(String(nm).toLowerCase()) >= 0;
+          });
+      });
+      var allTerms = examShuffle(inLeaf.length >= 12 ? inLeaf : glossTerms());
       /* 최근 회차에 나온 용어는 뒤로 미룹니다 */
       allTerms.sort(function (a, b) {
         var ra = recent.terms.indexOf(a.id) < 0 ? 0 : 1;
@@ -7037,9 +7051,56 @@
         return;
       }
     })();
-    /* ⑨⑩ 차 상식 — 입문 코스 문제은행을 합쳐 두 문제 출제 */
-    bankQ(8, "cat10");
-    bankQ(9, "cat10");
+    /* ⑨⑩ 차 상식 — 고정 문제은행이 아니라 잎차 전체 데이터의
+       분류·원산지·보관·우리기 필드에서 도출해 서로 다른 유형으로 두 문제 */
+    function dataBasicsQ(catIx, excludeType) {
+      var types = examShuffle(["group", "country", "keep", "brewTip"])
+        .filter(function (tp) { return tp !== excludeType; });
+      for (var ti2 = 0; ti2 < types.length; ti2++) {
+        var type = types[ti2];
+        if (type === "keep" || type === "brewTip") {
+          if (fieldQ(catIx, type === "keep" ? "exam.qKeep" : "exam.qBrewTip", type)) return type;
+          continue;
+        }
+        var pool = examShuffle(teas.filter(function (x) { return !used[x.id]; }));
+        pool.sort(function (a, b) {
+          var ra = recent.teas.indexOf(a.id) < 0 ? 0 : 1;
+          var rb = recent.teas.indexOf(b.id) < 0 ? 0 : 1;
+          return ra - rb;
+        });
+        for (var pi = 0; pi < pool.length; pi++) {
+          var tea = pool[pi];
+          var correct = "", distractors = [], stemKey = "";
+          if (type === "group") {
+            correct = tea.groupName; stemKey = "exam.qGroup";
+            /* 이름에 분류명이 들어간 차는 정답이 드러나므로 제외합니다 */
+            if (!correct || tea.name.indexOf(correct) >= 0) continue;
+            distractors = examSample(D.groups.filter(function (g) {
+              return EXAM_LEAF[g.id] && g.name && g.name !== correct;
+            }), 3).map(function (g) { return g.name; });
+          } else {
+            correct = (tea.country && (tea.country[lang] || tea.country.en)) || "";
+            stemKey = "exam.qCountry";
+            if (!correct || tea.name.indexOf(correct) >= 0) continue;
+            var seenCountry = {};
+            teas.forEach(function (x) {
+              var c = x.country && (x.country[lang] || x.country.en);
+              if (c && c !== correct) seenCountry[c] = 1;
+            });
+            distractors = examSample(Object.keys(seenCountry), 3);
+          }
+          if (distractors.length < 3) continue;
+          var madeB = examChoices(correct, distractors);
+          used[tea.id] = 1;
+          qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
+            choices: madeB.choices, answer: madeB.answer, explain: tea.oneLine, teaId: tea.id });
+          return type;
+        }
+      }
+      return "";
+    }
+    var basicsType9 = dataBasicsQ(8, "");
+    dataBasicsQ(9, basicsType9);
     examRecentSave(recent, qs);
     return qs;
   }
