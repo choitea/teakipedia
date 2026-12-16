@@ -5622,6 +5622,51 @@
         answer: 0,
         explain: { ko: "화산재 토양은 배수와 미네랄 면에서 차 재배에 유리하다고 봅니다.", en: "Volcanic ash soil offers drainage and minerals good for tea roots.", "zh-CN": "火山灰土壤排水与矿物质方面利于茶树根系。", "zh-TW": "火山灰土壤排水與礦物質方面利於茶樹根系。", ja: "火山灰土壌は排水とミネラルの面で茶の根に有利です。" }
       }
+,
+      {
+        stem: { ko: "북반구 산지에서 남향 경사면 차밭이 북향보다 봄 싹이 일찍 트는 경향의 이유는?", en: "Why do south-facing slopes in the Northern Hemisphere tend to bud earlier in spring?", "zh-CN": "北半球南向坡茶园为何往往比北向坡更早发芽?", "zh-TW": "北半球南向坡茶園為何往往比北向坡更早發芽?", ja: "北半球で南向き斜面の茶畑が北向きより春の芽吹きが早い傾向の理由は?" },
+        choices: [
+          { ko: "햇빛을 더 오래 받아 지온과 기온이 먼저 오른다", en: "Longer sunlight warms soil and air sooner", "zh-CN": "日照更久,地温和气温先升高", "zh-TW": "日照更久,地溫和氣溫先升高", ja: "日光を長く受け地温と気温が先に上がる" },
+          { ko: "남향에서는 중력이 약해 잎이 빨리 자란다", en: "Gravity is weaker on south slopes", "zh-CN": "南向坡重力较弱", "zh-TW": "南向坡重力較弱", ja: "南向きでは重力が弱い" },
+          { ko: "북향 차밭은 봄에도 눈이 녹지 않는다", en: "Snow never melts on north slopes in spring", "zh-CN": "北向坡春雪不化", "zh-TW": "北向坡春雪不化", ja: "北向きは春も雪が解けない" },
+          { ko: "남향 잎은 광합성을 하지 않아도 자란다", en: "South-facing leaves grow without photosynthesis", "zh-CN": "南向叶无需光合作用", "zh-TW": "南向葉無需光合作用", ja: "南向きの葉は光合成なしで育つ" }
+        ],
+        answer: 0,
+        explain: { ko: "경사 방향은 일조와 지온을 바꿔 싹트는 시기를 앞당기거나 늦춥니다.", en: "Slope aspect changes sunlight and soil temperature, shifting budding time.", "zh-CN": "坡向改变日照与地温,从而提前或推迟发芽。", "zh-TW": "坡向改變日照與地溫,從而提前或推遲發芽。", ja: "斜面の向きは日照と地温を変え、芽吹きを早めたり遅らせたりします。" }
+      },
+      {
+        stem: { ko: "수확 전 일정 기간 비가 적고 건조한 날씨가 이어질 때 잎 향미에 나타날 수 있는 경향은?", en: "What can a dry spell before harvest do to leaf flavor?", "zh-CN": "采摘前一段干燥少雨天气可能给茶叶风味带来什么倾向?", "zh-TW": "採摘前一段乾燥少雨天氣可能給茶葉風味帶來什麼傾向?", ja: "収穫前の乾燥した天気が続くと葉の風味に起こりうる傾向は?" },
+        choices: [
+          { ko: "생장이 느려지고 향미 성분이 상대적으로 응축돼 또렷해질 수 있다", en: "Slower growth can concentrate flavor compounds and sharpen taste", "zh-CN": "生长变慢,风味成分相对浓缩而更清晰", "zh-TW": "生長變慢,風味成分相對濃縮而更清晰", ja: "生育が遅れ風味成分が相対的に凝縮し輪郭がはっきりしうる" },
+          { ko: "잎 속 카페인이 모두 물로 변한다", en: "All caffeine turns into water", "zh-CN": "叶中咖啡因全部变成水", "zh-TW": "葉中咖啡因全部變成水", ja: "葉のカフェインがすべて水になる" },
+          { ko: "건조할수록 잎이 저절로 홍차가 된다", en: "Dry weather automatically makes black tea", "zh-CN": "越干燥叶子自动成红茶", "zh-TW": "越乾燥葉子自動成紅茶", ja: "乾燥するほど自動的に紅茶になる" },
+          { ko: "향 성분은 비가 올 때만 생긴다", en: "Aroma compounds form only when it rains", "zh-CN": "香气成分只在下雨时形成", "zh-TW": "香氣成分只在下雨時形成", ja: "香り成分は雨の時だけ生じる" }
+        ],
+        answer: 0,
+        explain: { ko: "적당한 건조 스트레스는 생장을 늦추고 성분을 응축시킬 수 있으나 지나치면 잎이 상합니다.", en: "Moderate dry stress can concentrate compounds, but excess damages leaves.", "zh-CN": "适度干旱胁迫可浓缩成分,过度则伤叶。", "zh-TW": "適度乾旱脅迫可濃縮成分,過度則傷葉。", ja: "適度な乾燥ストレスは成分を凝縮しうるが、過ぎると葉を傷めます。" }
+      },
+      {
+        stem: { ko: "유기물이 풍부한 차밭 토양이 잎 품질에 도움이 되는 주된 이유는?", en: "Why does organic-matter-rich soil help tea leaf quality?", "zh-CN": "富含有机质的茶园土壤为何有助于茶叶品质?", "zh-TW": "富含有機質的茶園土壤為何有助於茶葉品質?", ja: "有機物豊富な茶畑土壌が葉の品質に役立つ主な理由は?" },
+        choices: [
+          { ko: "수분과 양분을 붙잡고 뿌리 주변 미생물 활동을 도와 생육을 안정시킨다", en: "It holds moisture and nutrients and supports root-zone microbes, stabilizing growth", "zh-CN": "保水保肥并支持根际微生物,使生长稳定", "zh-TW": "保水保肥並支持根際微生物,使生長穩定", ja: "水分と養分を保ち根圏微生物を助け生育を安定させる" },
+          { ko: "유기물이 잎을 직접 발효시켜 홍차로 만든다", en: "Organic matter ferments leaves into black tea", "zh-CN": "有机质直接发酵叶子成红茶", "zh-TW": "有機質直接發酵葉子成紅茶", ja: "有機物が葉を直接発酵させ紅茶にする" },
+          { ko: "토양이 검을수록 카페인이 사라진다", en: "Darker soil removes caffeine", "zh-CN": "土壤越黑咖啡因越消失", "zh-TW": "土壤越黑咖啡因越消失", ja: "土が黒いほどカフェインが消える" },
+          { ko: "유기물은 배수를 막아 뿌리를 늘 잠기게 한다", en: "Organic matter blocks drainage and submerges roots", "zh-CN": "有机质阻碍排水使根常浸泡", "zh-TW": "有機質阻礙排水使根常浸泡", ja: "有機物は排水を妨げ根を常に浸す" }
+        ],
+        answer: 0,
+        explain: { ko: "유기물은 보비·보수력과 토양 생물 활동을 높여 차나무 생육을 돕습니다.", en: "Organic matter improves nutrient and water retention and soil biology.", "zh-CN": "有机质提高保肥保水与土壤生物活动。", "zh-TW": "有機質提高保肥保水與土壤生物活動。", ja: "有機物は保肥・保水と土壌生物活動を高めます。" }
+      },
+      {
+        stem: { ko: "같은 위도에서 해발이 높아질수록 봄 수확 시기가 늦어지는 경향의 이유는?", en: "At the same latitude, why does spring harvest tend to come later at higher altitude?", "zh-CN": "同一纬度下,海拔越高春茶采摘为何往往越晚?", "zh-TW": "同一緯度下,海拔越高春茶採摘為何往往越晚?", ja: "同じ緯度で標高が高いほど春の収穫が遅れる傾向の理由は?" },
+        choices: [
+          { ko: "기온이 낮아 싹이 자라는 속도가 느려진다", en: "Lower temperatures slow bud growth", "zh-CN": "气温较低,芽生长较慢", "zh-TW": "氣溫較低,芽生長較慢", ja: "気温が低く芽の生育が遅い" },
+          { ko: "고도가 높으면 계절이 거꾸로 흐른다", en: "Seasons run backwards at altitude", "zh-CN": "高海拔季节倒流", "zh-TW": "高海拔季節倒流", ja: "高地では季節が逆流する" },
+          { ko: "산 위에서는 비가 전혀 오지 않는다", en: "It never rains in mountains", "zh-CN": "山上完全不下雨", "zh-TW": "山上完全不下雨", ja: "山では全く雨が降らない" },
+          { ko: "높은 곳의 잎은 햇빛을 받지 못한다", en: "High leaves receive no sunlight", "zh-CN": "高处叶子不受日照", "zh-TW": "高處葉子不受日照", ja: "高い所の葉は日光を受けない" }
+        ],
+        answer: 0,
+        explain: { ko: "해발이 오르면 기온이 내려가 생육과 수확 시기가 늦어집니다.", en: "Higher altitude means cooler air and later growth and harvest.", "zh-CN": "海拔升高气温下降,生长与采摘推迟。", "zh-TW": "海拔升高氣溫下降,生長與採摘推遲。", ja: "標高が上がると気温が下がり生育と収穫が遅れます。" }
+      }
     ],
     cat3: [
       {
@@ -5812,6 +5857,51 @@
         ],
         answer: 0,
         explain: { ko: "용정은 항주 서호 서쪽의 지명입니다.", en: "Longjing is a place name west of West Lake in Hangzhou.", "zh-CN": "龙井是杭州西湖西侧的地名。", "zh-TW": "龍井是杭州西湖西側的地名。", ja: "龍井は杭州西湖の西側の地名です。" }
+      }
+,
+      {
+        stem: { ko: "백호은침이라는 이름에서 앞부분과 뒷부분이 각각 가리키는 것은?", en: "In the name Baihao Yinzhen, what do its two parts refer to?", "zh-CN": "白毫银针之名中,前后两部分各指什么?", "zh-TW": "白毫銀針之名中,前後兩部分各指什麼?", ja: "白毫銀針という名の前半と後半はそれぞれ何を指すか?" },
+        choices: [
+          { ko: "하얀 솜털과 바늘처럼 곧은 싹 모양", en: "White down and a straight needle-like bud", "zh-CN": "白色茸毛与针一样挺直的芽形", "zh-TW": "白色茸毛與針一樣挺直的芽形", ja: "白い産毛と針のようにまっすぐな芽の形" },
+          { ko: "흰 꽃과 은으로 만든 바늘", en: "White flowers and a silver needle", "zh-CN": "白花与银针", "zh-TW": "白花與銀針", ja: "白い花と銀の針" },
+          { ko: "백차 산지와 은광이 있던 마을", en: "A white-tea region and a silver-mining village", "zh-CN": "白茶产地与银矿村", "zh-TW": "白茶產地與銀礦村", ja: "白茶産地と銀山の村" },
+          { ko: "하얀 포장과 침엽수 향", en: "White packaging and conifer scent", "zh-CN": "白色包装与针叶香", "zh-TW": "白色包裝與針葉香", ja: "白い包装と針葉樹の香り" }
+        ],
+        answer: 0,
+        explain: { ko: "백호은침은 솜털 덮인 곧은 단일 싹의 모습을 이름에 담았습니다.", en: "The name describes a downy, straight single bud.", "zh-CN": "此名描绘披毫挺直的单芽。", "zh-TW": "此名描繪披毫挺直的單芽。", ja: "産毛に覆われたまっすぐな単芽の姿を名に込めています。" }
+      },
+      {
+        stem: { ko: "신양모첨이라는 이름의 구성으로 맞는 것은?", en: "How is the name Xinyang Maojian composed?", "zh-CN": "信阳毛尖之名的构成是?", "zh-TW": "信陽毛尖之名的構成是?", ja: "信陽毛尖という名の構成は?" },
+        choices: [
+          { ko: "산지 이름에 솜털 있는 뾰족한 싹의 모습을 붙였다", en: "A place name plus the look of a downy pointed bud", "zh-CN": "地名加上多毫尖芽的形态", "zh-TW": "地名加上多毫尖芽的形態", ja: "産地名に産毛のある尖った芽の姿を付けた" },
+          { ko: "새로운 태양과 고양이 발톱을 뜻한다", en: "It means new sun and cat claw", "zh-CN": "意为新太阳与猫爪", "zh-TW": "意為新太陽與貓爪", ja: "新しい太陽と猫の爪の意" },
+          { ko: "제다한 사람의 성과 모자 모양을 뜻한다", en: "A maker's surname and a hat shape", "zh-CN": "制茶人姓氏与帽形", "zh-TW": "製茶人姓氏與帽形", ja: "作り手の姓と帽子の形" },
+          { ko: "신선한 양털로 만든 찻잔을 뜻한다", en: "A teacup made of fresh wool", "zh-CN": "新羊毛做的茶杯", "zh-TW": "新羊毛做的茶杯", ja: "新鮮な羊毛の茶碗" }
+        ],
+        answer: 0,
+        explain: { ko: "신양은 산지, 모첨은 솜털과 뾰족한 싹 모양을 가리킵니다.", en: "Xinyang is the place; maojian describes the downy pointed bud.", "zh-CN": "信阳是产地,毛尖指多毫尖芽。", "zh-TW": "信陽是產地,毛尖指多毫尖芽。", ja: "信陽は産地、毛尖は産毛のある尖った芽を指します。" }
+      },
+      {
+        stem: { ko: "몽정감로라는 이름에서 뒤쪽 두 글자가 전하는 인상은?", en: "What impression do the last two characters of Mengding Ganlu convey?", "zh-CN": "蒙顶甘露之名后两字传达什么印象?", "zh-TW": "蒙頂甘露之名後兩字傳達什麼印象?", ja: "蒙頂甘露という名の後ろ二字が伝える印象は?" },
+        choices: [
+          { ko: "달고 맑은 이슬 같은 맛", en: "A sweet, clear, dew-like taste", "zh-CN": "甘甜清润如露的滋味", "zh-TW": "甘甜清潤如露的滋味", ja: "甘く澄んだ露のような味" },
+          { ko: "짠 바닷물 같은 맛", en: "A salty seawater taste", "zh-CN": "咸如海水的滋味", "zh-TW": "鹹如海水的滋味", ja: "塩辛い海水のような味" },
+          { ko: "연기처럼 매운 향", en: "A smoky, spicy aroma", "zh-CN": "烟熏辛辣的香气", "zh-TW": "煙燻辛辣的香氣", ja: "煙のように辛い香り" },
+          { ko: "돌처럼 단단한 잎", en: "Leaves hard as stone", "zh-CN": "硬如石头的叶子", "zh-TW": "硬如石頭的葉子", ja: "石のように硬い葉" }
+        ],
+        answer: 0,
+        explain: { ko: "몽정은 산 이름, 감로는 달고 맑은 맛의 인상을 담습니다.", en: "Mengding is the mountain; ganlu suggests sweet clarity.", "zh-CN": "蒙顶是山名,甘露喻甘甜清润。", "zh-TW": "蒙頂是山名,甘露喻甘甜清潤。", ja: "蒙頂は山名、甘露は甘く澄んだ味の印象です。" }
+      },
+      {
+        stem: { ko: "황산모봉이라는 이름의 구성으로 맞는 것은?", en: "How is the name Huangshan Maofeng composed?", "zh-CN": "黄山毛峰之名的构成是?", "zh-TW": "黃山毛峰之名的構成是?", ja: "黄山毛峰という名の構成は?" },
+        choices: [
+          { ko: "산 이름에 솜털 싹과 봉긋한 모양을 붙였다", en: "A mountain name plus downy buds with a peaked shape", "zh-CN": "山名加上多毫芽与峰尖形态", "zh-TW": "山名加上多毫芽與峰尖形態", ja: "山名に産毛の芽と峰のような形を付けた" },
+          { ko: "노란 산과 고양이 봉우리를 뜻한다", en: "Yellow mountain and cat peak", "zh-CN": "黄色的山与猫峰", "zh-TW": "黃色的山與貓峰", ja: "黄色い山と猫の峰" },
+          { ko: "황제의 산과 털모자를 뜻한다", en: "Emperor's mountain and a fur hat", "zh-CN": "皇帝的山与毛帽", "zh-TW": "皇帝的山與毛帽", ja: "皇帝の山と毛の帽子" },
+          { ko: "황금빛 포장과 벌집 모양을 뜻한다", en: "Golden packaging and honeycomb shape", "zh-CN": "金色包装与蜂窝形", "zh-TW": "金色包裝與蜂窩形", ja: "金色の包装と蜂の巣の形" }
+        ],
+        answer: 0,
+        explain: { ko: "황산은 산지, 모봉은 솜털 많은 싹의 봉긋한 모양을 가리킵니다.", en: "Huangshan is the place; maofeng describes downy peaked buds.", "zh-CN": "黄山是产地,毛峰指多毫芽的峰尖形态。", "zh-TW": "黃山是產地,毛峰指多毫芽的峰尖形態。", ja: "黄山は産地、毛峰は産毛多い芽の峰のような形です。" }
       }
     ],
     cat10: [
@@ -6260,6 +6350,263 @@
         answer: 0,
         explain: { ko: "필요한 만큼만 끓이고 새 물을 쓰는 편이 향이 맑습니다.", en: "Boiling only what you need and using fresh water keeps aroma clearer.", "zh-CN": "只烧所需水量、用新水,香气更清。", "zh-TW": "只燒所需水量、用新水,香氣更清。", ja: "必要な分だけ沸かし新しい水を使う方が香りが澄みます。" }
       }
+,
+      {
+        stem: { ko: "유명 산지 이름만 크게 내세우고 생산자와 수확 시기가 없는 차를 볼 때 알맞은 태도는?", en: "What is the right attitude to a tea touting a famous origin but lacking producer and harvest date?", "zh-CN": "面对只强调著名产地、却无生产者与采摘时间的茶,应持什么态度?", "zh-TW": "面對只強調著名產地、卻無生產者與採摘時間的茶,應持什麼態度?", ja: "有名産地だけを掲げ生産者と収穫時期がない茶への態度は?" },
+        choices: [
+          { ko: "이름값만 믿지 말고 정보와 맛을 확인한 뒤 판단한다", en: "Do not trust the name alone; check information and taste first", "zh-CN": "不只信名气,先核对信息与滋味", "zh-TW": "不只信名氣,先核對資訊與滋味", ja: "名前だけを信じず情報と味を確認して判断する" },
+          { ko: "비쌀수록 무조건 진짜라고 본다", en: "Assume pricier always means genuine", "zh-CN": "越贵越认定为真", "zh-TW": "越貴越認定為真", ja: "高いほど必ず本物とみなす" },
+          { ko: "포장이 화려하면 산지가 보장된다고 본다", en: "Fancy packaging guarantees origin", "zh-CN": "包装华丽即保证产地", "zh-TW": "包裝華麗即保證產地", ja: "包装が豪華なら産地が保証される" },
+          { ko: "수확 시기는 맛과 무관하므로 묻지 않는다", en: "Never ask harvest date; it is irrelevant", "zh-CN": "采摘时间与滋味无关,不必问", "zh-TW": "採摘時間與滋味無關,不必問", ja: "収穫時期は味と無関係で聞かない" }
+        ],
+        answer: 0,
+        explain: { ko: "산지 이름보다 생산자·수확 시기·실제 맛을 확인하는 것이 안전합니다.", en: "Producer, harvest date and actual taste matter more than a famous name.", "zh-CN": "生产者、采摘时间与实际滋味比名气更重要。", "zh-TW": "生產者、採摘時間與實際滋味比名氣更重要。", ja: "有名な名前より生産者・収穫時期・実際の味が大切です。" }
+      },
+      {
+        stem: { ko: "차 가격이 만들어지는 요소의 조합으로 맞는 것은?", en: "Which combination shapes a tea's price?", "zh-CN": "构成茶价格的要素组合是?", "zh-TW": "構成茶價格的要素組合是?", ja: "茶の価格を作る要素の組み合わせは?" },
+        choices: [
+          { ko: "원료 희소성·수확 시기·손으로 딴 정도·제다·산지 이름·유통 단계", en: "Rarity, harvest timing, hand-picking, processing, origin name and distribution", "zh-CN": "原料稀缺性、采摘时间、手工采摘、制作、产地名与流通", "zh-TW": "原料稀缺性、採摘時間、手工採摘、製作、產地名與流通", ja: "原料の希少性・収穫時期・手摘み・製茶・産地名・流通段階" },
+          { ko: "포장 색깔 하나로만 결정된다", en: "Only packaging color", "zh-CN": "只由包装颜色决定", "zh-TW": "只由包裝顏色決定", ja: "包装の色だけで決まる" },
+          { ko: "카페인 양에 비례해 자동으로 정해진다", en: "Automatically proportional to caffeine", "zh-CN": "与咖啡因量成正比自动决定", "zh-TW": "與咖啡因量成正比自動決定", ja: "カフェイン量に比例して自動決定" },
+          { ko: "잎이 클수록 언제나 비싸진다", en: "Bigger leaves always cost more", "zh-CN": "叶子越大总是越贵", "zh-TW": "葉子越大總是越貴", ja: "葉が大きいほど常に高い" }
+        ],
+        answer: 0,
+        explain: { ko: "차 가격은 원료부터 유통까지 여러 요소가 겹쳐 만들어집니다.", en: "Price layers rarity through distribution.", "zh-CN": "价格由原料到流通多因素叠加。", "zh-TW": "價格由原料到流通多因素疊加。", ja: "価格は原料から流通まで多くの要素が重なります。" }
+      },
+      {
+        stem: { ko: "명차를 시세보다 크게 싸게 판다는 제안을 받았을 때 먼저 할 일은?", en: "What should you do first when offered a famous tea far below market price?", "zh-CN": "有人以远低于市价出售名茶时,首先应做什么?", "zh-TW": "有人以遠低於市價出售名茶時,首先應做什麼?", ja: "名茶を相場より大幅に安く売ると言われたらまず何をすべきか?" },
+        choices: [
+          { ko: "한 번 멈추고 생산자·수확 시기·판매처를 비교해 확인한다", en: "Pause and verify producer, harvest date and sellers", "zh-CN": "先停下,核对生产者、采摘时间并比较卖家", "zh-TW": "先停下,核對生產者、採摘時間並比較賣家", ja: "一度止まり生産者・収穫時期・販売店を比べて確認する" },
+          { ko: "싸니까 큰 포장부터 산다", en: "Buy a large pack because it is cheap", "zh-CN": "便宜就先买大包装", "zh-TW": "便宜就先買大包裝", ja: "安いので大袋から買う" },
+          { ko: "향이 강하면 진짜라고 단정한다", en: "Strong aroma proves authenticity", "zh-CN": "香气强即断定为真", "zh-TW": "香氣強即斷定為真", ja: "香りが強ければ本物と断定する" },
+          { ko: "수상 이야기만 듣고 값을 치른다", en: "Pay based only on award stories", "zh-CN": "只听获奖故事就付款", "zh-TW": "只聽獲獎故事就付款", ja: "受賞話だけ聞いて払う" }
+        ],
+        answer: 0,
+        explain: { ko: "시세가 크게 무너진 가격은 위조와 과장의 신호일 수 있습니다.", en: "A collapsed price can signal fakes or exaggeration.", "zh-CN": "价格远低于市价可能是造假与夸大的信号。", "zh-TW": "價格遠低於市價可能是造假與誇大的信號。", ja: "相場を大きく下回る価格は偽物や誇張の信号になりえます。" }
+      },
+      {
+        stem: { ko: "비싼 차를 사기 전 가장 확실한 확인 순서로 맞는 것은?", en: "What is the surest check before buying expensive tea?", "zh-CN": "购买贵茶前最可靠的确认顺序是?", "zh-TW": "購買貴茶前最可靠的確認順序是?", ja: "高い茶を買う前のもっとも確かな確認順序は?" },
+        choices: [
+          { ko: "생산자·산지·수확 시기를 보고 소포장이나 시음으로 맛을 확인한다", en: "Check producer, origin and harvest, then taste a small pack or sample", "zh-CN": "看生产者、产地、采摘时间,再以小包装或试饮确认滋味", "zh-TW": "看生產者、產地、採摘時間,再以小包裝或試飲確認滋味", ja: "生産者・産地・収穫時期を見て小袋や試飲で味を確認する" },
+          { ko: "이야기부터 듣고 큰 포장을 산다", en: "Hear the story, then buy large", "zh-CN": "先听故事再买大包装", "zh-TW": "先聽故事再買大包裝", ja: "話を聞いて大袋を買う" },
+          { ko: "가격표만 비교하고 맛은 보지 않는다", en: "Compare price tags only, never taste", "zh-CN": "只比价格不尝味", "zh-TW": "只比價格不嚐味", ja: "価格だけ比べ味は見ない" },
+          { ko: "포장 무게가 무거울수록 좋은 차로 본다", en: "Heavier packaging means better tea", "zh-CN": "包装越重茶越好", "zh-TW": "包裝越重茶越好", ja: "包装が重いほど良い茶とみなす" }
+        ],
+        answer: 0,
+        explain: { ko: "이야기에 값을 치르기 전에 내 입에 맞는 맛인지 확인하세요.", en: "Confirm the taste suits you before paying for a story.", "zh-CN": "为故事付费前,先确认滋味是否合口。", "zh-TW": "為故事付費前,先確認滋味是否合口。", ja: "物語に払う前に自分の口に合う味か確認しましょう。" }
+      },
+      {
+        stem: { ko: "차 박람회에서 시음 순서를 섬세한 차부터 진한 차로 잡는 이유는?", en: "Why taste delicate teas before stronger ones at an expo?", "zh-CN": "茶博会为何先尝清淡茶再尝浓强茶?", "zh-TW": "茶博會為何先嚐清淡茶再嚐濃強茶?", ja: "茶博覧会で繊細な茶から濃い茶へ試飲する理由は?" },
+        choices: [
+          { ko: "앞 차의 강한 향에 뒤 차가 가려지는 일을 줄이기 위해서다", en: "To keep strong earlier aromas from masking later teas", "zh-CN": "减少前茶浓香掩盖后茶", "zh-TW": "減少前茶濃香掩蓋後茶", ja: "前の強い香りに後の茶が隠れるのを減らすため" },
+          { ko: "녹차는 오후에만 마셔야 하기 때문이다", en: "Green tea must be drunk only in the afternoon", "zh-CN": "绿茶只能下午喝", "zh-TW": "綠茶只能下午喝", ja: "緑茶は午後だけ飲むべきだから" },
+          { ko: "진한 차는 식으면 독이 되기 때문이다", en: "Strong tea becomes toxic when cool", "zh-CN": "浓茶凉了有毒", "zh-TW": "濃茶涼了有毒", ja: "濃い茶は冷めると毒になるから" },
+          { ko: "부스마다 정해진 법적 순서이기 때문이다", en: "It is a legal order for every booth", "zh-CN": "这是每个展位的法定顺序", "zh-TW": "這是每個展位的法定順序", ja: "全ブースの法的順序だから" }
+        ],
+        answer: 0,
+        explain: { ko: "녹차·백차부터 우롱차·홍차·흑차 순으로 맛보면 비교가 쉽습니다.", en: "Green and white first, then oolong, black and dark teas, eases comparison.", "zh-CN": "先绿茶白茶,再乌龙红茶黑茶,便于比较。", "zh-TW": "先綠茶白茶,再烏龍紅茶黑茶,便於比較。", ja: "緑茶・白茶から烏龍・紅・黒茶の順が比べやすいです。" }
+      },
+      {
+        stem: { ko: "박람회에서 마음에 든 차를 바로 기록해 두면 좋은 항목은?", en: "What should you note right away about a tea you like at an expo?", "zh-CN": "在茶博会上遇到喜欢的茶,应立即记录什么?", "zh-TW": "在茶博會上遇到喜歡的茶,應立即記錄什麼?", ja: "博覧会で気に入った茶をすぐ記録すべき項目は?" },
+        choices: [
+          { ko: "차 이름과 산지, 가격", en: "Tea name, origin and price", "zh-CN": "茶名、产地与价格", "zh-TW": "茶名、產地與價格", ja: "茶の名前と産地、価格" },
+          { ko: "부스 직원의 신발 색깔", en: "Staff shoe color", "zh-CN": "展位人员的鞋色", "zh-TW": "展位人員的鞋色", ja: "スタッフの靴の色" },
+          { ko: "옆 방문객의 이름", en: "The neighboring visitor's name", "zh-CN": "旁边访客的名字", "zh-TW": "旁邊訪客的名字", ja: "隣の来場者の名前" },
+          { ko: "전시장 천장 높이", en: "Exhibition hall ceiling height", "zh-CN": "展厅天花板高度", "zh-TW": "展廳天花板高度", ja: "会場の天井の高さ" }
+        ],
+        answer: 0,
+        explain: { ko: "이름·산지·가격을 적어 두면 나중에 비교와 재구매가 쉽습니다.", en: "Name, origin and price make later comparison and rebuying easy.", "zh-CN": "记录茶名、产地、价格便于日后比较与复购。", "zh-TW": "記錄茶名、產地、價格便於日後比較與復購。", ja: "名前・産地・価格を書けば後の比較と再購入が楽です。" }
+      },
+      {
+        stem: { ko: "박람회에서 처음 만난 차를 살 때 안전한 방법은?", en: "What is a safe way to buy a tea first met at an expo?", "zh-CN": "在茶博会上初次遇到的茶,怎样买更稳妥?", "zh-TW": "在茶博會上初次遇到的茶,怎樣買更穩妥?", ja: "博覧会で初めて出会った茶を買う安全な方法は?" },
+        choices: [
+          { ko: "작은 포장으로 집에서 다시 우려 보고 수확 시기와 보관 상태도 확인한다", en: "Buy a small pack, brew again at home, and check harvest and storage", "zh-CN": "买小包装回家再泡,并确认采摘时间与保存状态", "zh-TW": "買小包裝回家再泡,並確認採摘時間與保存狀態", ja: "小袋を家で淹れ直し収穫時期と保存状態も確認する" },
+          { ko: "행사 가격만 보고 가장 큰 포장을 산다", en: "Buy the largest pack on event price alone", "zh-CN": "只看活动价买最大包装", "zh-TW": "只看活動價買最大包裝", ja: "催事価格だけ見て最大袋を買う" },
+          { ko: "시음 없이 포장만 보고 산다", en: "Buy by packaging without tasting", "zh-CN": "不试饮只看包装买", "zh-TW": "不試飲只看包裝買", ja: "試飲なしで包装だけ見て買う" },
+          { ko: "수확 시기는 묻지 않는 것이 예의다", en: "Never ask harvest date; it is rude", "zh-CN": "不问采摘时间才是礼貌", "zh-TW": "不問採摘時間才是禮貌", ja: "収穫時期を聞かないのが礼儀" }
+        ],
+        answer: 0,
+        explain: { ko: "작은 포장으로 다시 우려 보는 편이 안전합니다.", en: "A small pack re-brewed at home is safer.", "zh-CN": "小包装回家再泡更稳妥。", "zh-TW": "小包裝回家再泡更穩妥。", ja: "小袋を家で淹れ直す方が安全です。" }
+      },
+      {
+        stem: { ko: "박람회 시음을 많이 할수록 맛을 가리기 어려워지는 까닭과 대처로 맞는 것은?", en: "Why does heavy expo tasting blur flavors, and what helps?", "zh-CN": "茶博会试饮越多越难分辨滋味的原因与对策是?", "zh-TW": "茶博會試飲越多越難分辨滋味的原因與對策是?", ja: "博覧会で試飲が多いほど味が分かりにくくなる理由と対処は?" },
+        choices: [
+          { ko: "입이 지치므로 조금씩 맛보고 물을 자주 마신다", en: "The palate tires, so sip little and drink water often", "zh-CN": "味觉疲劳,故小口品尝并常喝水", "zh-TW": "味覺疲勞,故小口品嚐並常喝水", ja: "口が疲れるので少しずつ味わい水をよく飲む" },
+          { ko: "카페인이 사라져 맛이 없어지므로 더 많이 마신다", en: "Caffeine vanishes, so drink more", "zh-CN": "咖啡因消失,故喝更多", "zh-TW": "咖啡因消失,故喝更多", ja: "カフェインが消えるのでもっと飲む" },
+          { ko: "물 마시면 향이 모두 지워지므로 피한다", en: "Avoid water; it erases all aroma", "zh-CN": "喝水会抹去香气,应避免", "zh-TW": "喝水會抹去香氣,應避免", ja: "水は香りを消すので避ける" },
+          { ko: "진한 차부터 마시면 입이 새로워진다", en: "Starting strong refreshes the palate", "zh-CN": "先喝浓茶能刷新味觉", "zh-TW": "先喝濃茶能刷新味覺", ja: "濃い茶から飲むと口が新しくなる" }
+        ],
+        answer: 0,
+        explain: { ko: "시음은 조금씩, 물은 자주 마시는 것이 비교에 도움이 됩니다.", en: "Small sips and frequent water help comparison.", "zh-CN": "小口品尝、常喝水有助于比较。", "zh-TW": "小口品嚐、常喝水有助於比較。", ja: "少しずつの試飲とこまめな水が比較を助けます。" }
+      }
+    ]
+,
+    cat8: [
+      {
+        stem: { ko: "봉황산 일대에서 한 그루씩 골라 따는 우롱차를 가리키는 말은?", en: "What term denotes oolong picked bush by bush around Fenghuang Mountain?", "zh-CN": "指凤凰山一带单株采摘乌龙茶的词是?", "zh-TW": "指鳳凰山一帶單株採摘烏龍茶的詞是?", ja: "鳳凰山一帯で一株ずつ摘む烏龍茶を指す言葉は?" },
+        choices: [
+          { ko: "단총", en: "Dancong", "zh-CN": "单丛", "zh-TW": "單叢", ja: "単叢" },
+          { ko: "변차", en: "Biancha (long-spout performance)", "zh-CN": "变茶", "zh-TW": "變茶", ja: "変茶" },
+          { ko: "의흥자사", en: "Yixing zisha", "zh-CN": "宜兴紫砂", "zh-TW": "宜興紫砂", ja: "宜興紫砂" },
+          { ko: "화차비", en: "Tea money", "zh-CN": "茶钱", "zh-TW": "茶錢", ja: "茶代" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 단총입니다.", en: "The answer is Dancong.", "zh-CN": "答案是单丛。", "zh-TW": "答案是單叢。", ja: "正解は単叢です。" }
+      },
+      {
+        stem: { ko: "긴 주둥이 주전자로 끓는 물을 부으며 무술 같은 동작을 선보이는 공연은?", en: "What performance pours boiling water from a long-spout kettle with martial-arts-like moves?", "zh-CN": "用长嘴壶倒沸水并表演武术般动作的是?", "zh-TW": "用長嘴壺倒沸水並表演武術般動作的是?", ja: "長い注ぎ口の急須で熱湯を注ぎ武術のような動きを見せる演技は?" },
+        choices: [
+          { ko: "변차", en: "Biancha (long-spout performance)", "zh-CN": "变茶", "zh-TW": "變茶", ja: "変茶" },
+          { ko: "생태차", en: "Eco tea", "zh-CN": "生态茶", "zh-TW": "生態茶", ja: "生態茶" },
+          { ko: "자차", en: "Purple tea", "zh-CN": "紫茶", "zh-TW": "紫茶", ja: "紫茶" },
+          { ko: "가바차", en: "GABA tea", "zh-CN": "佳叶龙茶", "zh-TW": "佳葉龍茶", ja: "ギャバ茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 변차입니다.", en: "The answer is Biancha (long-spout performance).", "zh-CN": "答案是变茶。", "zh-TW": "答案是變茶。", ja: "正解は変茶です。" }
+      },
+      {
+        stem: { ko: "화학비료와 농약을 줄이고 자연에 가깝게 기른 차를 내세우는 말은?", en: "What term highlights tea grown with fewer chemicals, closer to nature?", "zh-CN": "强调少用化肥农药、接近自然栽培的茶称为什么?", "zh-TW": "強調少用化肥農藥、接近自然栽培的茶稱為什麼?", ja: "化学肥料や農薬を減らし自然に近く育てた茶を表す言葉は?" },
+        choices: [
+          { ko: "생태차", en: "Eco tea", "zh-CN": "生态茶", "zh-TW": "生態茶", ja: "生態茶" },
+          { ko: "수공차", en: "Handmade tea", "zh-CN": "手工茶", "zh-TW": "手工茶", ja: "手作り茶" },
+          { ko: "조미차", en: "Flavored tea", "zh-CN": "调味茶", "zh-TW": "調味茶", ja: "調味茶" },
+          { ko: "국유림", en: "State-forest tea", "zh-CN": "国有林", "zh-TW": "國有林", ja: "国有林" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 생태차입니다.", en: "The answer is Eco tea.", "zh-CN": "答案是生态茶。", "zh-TW": "答案是生態茶。", ja: "正解は生態茶です。" }
+      },
+      {
+        stem: { ko: "기계보다 사람의 손으로 덖고 비비는 과정을 강조한 차는?", en: "What tea emphasizes hand-firing and hand-rolling over machines?", "zh-CN": "强调以手工炒制揉捻而非机器的茶是?", "zh-TW": "強調以手工炒製揉捻而非機器的茶是?", ja: "機械より手で炒り揉む工程を強調した茶は?" },
+        choices: [
+          { ko: "수공차", en: "Handmade tea", "zh-CN": "手工茶", "zh-TW": "手工茶", ja: "手作り茶" },
+          { ko: "아포", en: "Yabao (bud tea)", "zh-CN": "芽孢", "zh-TW": "芽孢", ja: "芽胞" },
+          { ko: "차박회", en: "Tea expo / fair", "zh-CN": "茶博会", "zh-TW": "茶博會", ja: "茶博覧会" },
+          { ko: "쇄홍", en: "Sun-dried black tea", "zh-CN": "晒红", "zh-TW": "曬紅", ja: "晒紅" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 수공차입니다.", en: "The answer is Handmade tea.", "zh-CN": "答案是手工茶。", "zh-TW": "答案是手工茶。", ja: "正解は手作り茶です。" }
+      },
+      {
+        stem: { ko: "차나무의 통통한 싹눈을 따서 만든 차를 가리키는 말은?", en: "What term denotes tea made from plump tea-tree buds?", "zh-CN": "指以茶树饱满芽苞制成的茶是?", "zh-TW": "指以茶樹飽滿芽苞製成的茶是?", ja: "茶の木のふっくらした芽を摘んで作る茶を指す言葉は?" },
+        choices: [
+          { ko: "아포", en: "Yabao (bud tea)", "zh-CN": "芽孢", "zh-TW": "芽孢", ja: "芽胞" },
+          { ko: "의흥자사", en: "Yixing zisha", "zh-CN": "宜兴紫砂", "zh-TW": "宜興紫砂", ja: "宜興紫砂" },
+          { ko: "화차비", en: "Tea money", "zh-CN": "茶钱", "zh-TW": "茶錢", ja: "茶代" },
+          { ko: "죽통차", en: "Bamboo-tube tea", "zh-CN": "竹筒茶", "zh-TW": "竹筒茶", ja: "竹筒茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 아포입니다.", en: "The answer is Yabao (bud tea).", "zh-CN": "答案是芽孢。", "zh-TW": "答案是芽孢。", ja: "正解は芽胞です。" }
+      },
+      {
+        stem: { ko: "강소성의 붉은 보라빛 점토로 만든 다구를 가리키는 말은?", en: "What term denotes teaware made from purplish-red clay of Jiangsu?", "zh-CN": "指以江苏紫红色陶土制成的茶具是?", "zh-TW": "指以江蘇紫紅色陶土製成的茶具是?", ja: "江蘇省の赤紫色の粘土で作る茶器を指す言葉は?" },
+        choices: [
+          { ko: "의흥자사", en: "Yixing zisha", "zh-CN": "宜兴紫砂", "zh-TW": "宜興紫砂", ja: "宜興紫砂" },
+          { ko: "자차", en: "Purple tea", "zh-CN": "紫茶", "zh-TW": "紫茶", ja: "紫茶" },
+          { ko: "가바차", en: "GABA tea", "zh-CN": "佳叶龙茶", "zh-TW": "佳葉龍茶", ja: "ギャバ茶" },
+          { ko: "모봉", en: "Maofeng", "zh-CN": "毛峰", "zh-TW": "毛峰", ja: "毛峰" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 의흥자사입니다.", en: "The answer is Yixing zisha.", "zh-CN": "答案是宜兴紫砂。", "zh-TW": "答案是宜興紫砂。", ja: "正解は宜興紫砂です。" }
+      },
+      {
+        stem: { ko: "보랏빛을 띠는 잎으로 만든 차를 가리키는 말은?", en: "What term denotes tea made from purplish leaves?", "zh-CN": "指以带紫色叶片制成的茶是?", "zh-TW": "指以帶紫色葉片製成的茶是?", ja: "紫がかった葉で作る茶を指す言葉は?" },
+        choices: [
+          { ko: "자차", en: "Purple tea", "zh-CN": "紫茶", "zh-TW": "紫茶", ja: "紫茶" },
+          { ko: "조미차", en: "Flavored tea", "zh-CN": "调味茶", "zh-TW": "調味茶", ja: "調味茶" },
+          { ko: "국유림", en: "State-forest tea", "zh-CN": "国有林", "zh-TW": "國有林", ja: "国有林" },
+          { ko: "단총", en: "Dancong", "zh-CN": "单丛", "zh-TW": "單叢", ja: "単叢" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 자차입니다.", en: "The answer is Purple tea.", "zh-CN": "答案是紫茶。", "zh-TW": "答案是紫茶。", ja: "正解は紫茶です。" }
+      },
+      {
+        stem: { ko: "꽃·과일·향료 등을 더해 향미를 입힌 차를 가리키는 말은?", en: "What term denotes tea scented or flavored with flowers, fruit or flavorings?", "zh-CN": "指添加花、果或香料调味的茶是?", "zh-TW": "指添加花、果或香料調味的茶是?", ja: "花・果物・香料などを加え風味を付けた茶を指す言葉は?" },
+        choices: [
+          { ko: "조미차", en: "Flavored tea", "zh-CN": "调味茶", "zh-TW": "調味茶", ja: "調味茶" },
+          { ko: "차박회", en: "Tea expo / fair", "zh-CN": "茶博会", "zh-TW": "茶博會", ja: "茶博覧会" },
+          { ko: "쇄홍", en: "Sun-dried black tea", "zh-CN": "晒红", "zh-TW": "曬紅", ja: "晒紅" },
+          { ko: "변차", en: "Biancha (long-spout performance)", "zh-CN": "变茶", "zh-TW": "變茶", ja: "変茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 조미차입니다.", en: "The answer is Flavored tea.", "zh-CN": "答案是调味茶。", "zh-TW": "答案是調味茶。", ja: "正解は調味茶です。" }
+      },
+      {
+        stem: { ko: "산지·다구·식품과 문화 프로그램을 한자리에서 만나는 행사는?", en: "What event brings origins, teaware, foods and culture programs together?", "zh-CN": "汇集产地、茶具、食品与文化活动的展会是?", "zh-TW": "匯集產地、茶具、食品與文化活動的展會是?", ja: "産地・茶器・食品・文化プログラムを一堂に集める催しは?" },
+        choices: [
+          { ko: "차박회", en: "Tea expo / fair", "zh-CN": "茶博会", "zh-TW": "茶博會", ja: "茶博覧会" },
+          { ko: "화차비", en: "Tea money", "zh-CN": "茶钱", "zh-TW": "茶錢", ja: "茶代" },
+          { ko: "죽통차", en: "Bamboo-tube tea", "zh-CN": "竹筒茶", "zh-TW": "竹筒茶", ja: "竹筒茶" },
+          { ko: "생태차", en: "Eco tea", "zh-CN": "生态茶", "zh-TW": "生態茶", ja: "生態茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 차박회입니다.", en: "The answer is Tea expo / fair.", "zh-CN": "答案是茶博会。", "zh-TW": "答案是茶博會。", ja: "正解は茶博覧会です。" }
+      },
+      {
+        stem: { ko: "찻집에서 차를 마신 뒤 내는 값을 가리키는 옛말은?", en: "What old term means the money paid for tea at a teahouse?", "zh-CN": "指在茶馆喝茶后付的钱的旧称是?", "zh-TW": "指在茶館喝茶後付的錢的舊稱是?", ja: "茶館で茶を飲んだ後に払う代金を指す古い言葉は?" },
+        choices: [
+          { ko: "화차비", en: "Tea money", "zh-CN": "茶钱", "zh-TW": "茶錢", ja: "茶代" },
+          { ko: "가바차", en: "GABA tea", "zh-CN": "佳叶龙茶", "zh-TW": "佳葉龍茶", ja: "ギャバ茶" },
+          { ko: "모봉", en: "Maofeng", "zh-CN": "毛峰", "zh-TW": "毛峰", ja: "毛峰" },
+          { ko: "수공차", en: "Handmade tea", "zh-CN": "手工茶", "zh-TW": "手工茶", ja: "手作り茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 화차비입니다.", en: "The answer is Tea money.", "zh-CN": "答案是茶钱。", "zh-TW": "答案是茶錢。", ja: "正解は茶代です。" }
+      },
+      {
+        stem: { ko: "산소가 적은 조건에서 감마아미노뷰티르산을 늘린 차는?", en: "What tea is made under low oxygen to increase gamma-aminobutyric acid?", "zh-CN": "在低氧条件下增加γ-氨基丁酸的茶是?", "zh-TW": "在低氧條件下增加γ-氨基丁酸的茶是?", ja: "酸素の少ない条件でγ-アミノ酪酸を増やした茶は?" },
+        choices: [
+          { ko: "가바차", en: "GABA tea", "zh-CN": "佳叶龙茶", "zh-TW": "佳葉龍茶", ja: "ギャバ茶" },
+          { ko: "국유림", en: "State-forest tea", "zh-CN": "国有林", "zh-TW": "國有林", ja: "国有林" },
+          { ko: "단총", en: "Dancong", "zh-CN": "单丛", "zh-TW": "單叢", ja: "単叢" },
+          { ko: "아포", en: "Yabao (bud tea)", "zh-CN": "芽孢", "zh-TW": "芽孢", ja: "芽胞" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 가바차입니다.", en: "The answer is GABA tea.", "zh-CN": "答案是佳叶龙茶。", "zh-TW": "答案是佳葉龍茶。", ja: "正解はギャバ茶です。" }
+      },
+      {
+        stem: { ko: "국가가 관리하는 산림 안의 차나무에서 딴 차를 가리키는 말은?", en: "What term denotes tea picked from trees inside state-managed forest?", "zh-CN": "指采自国家管理山林内茶树的茶是?", "zh-TW": "指採自國家管理山林內茶樹的茶是?", ja: "国が管理する森林内の茶の木から摘んだ茶を指す言葉は?" },
+        choices: [
+          { ko: "국유림", en: "State-forest tea", "zh-CN": "国有林", "zh-TW": "國有林", ja: "国有林" },
+          { ko: "쇄홍", en: "Sun-dried black tea", "zh-CN": "晒红", "zh-TW": "曬紅", ja: "晒紅" },
+          { ko: "변차", en: "Biancha (long-spout performance)", "zh-CN": "变茶", "zh-TW": "變茶", ja: "変茶" },
+          { ko: "의흥자사", en: "Yixing zisha", "zh-CN": "宜兴紫砂", "zh-TW": "宜興紫砂", ja: "宜興紫砂" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 국유림입니다.", en: "The answer is State-forest tea.", "zh-CN": "答案是国有林。", "zh-TW": "答案是國有林。", ja: "正解は国有林です。" }
+      },
+      {
+        stem: { ko: "홍차 제다 뒤 마지막 건조를 햇볕으로 마친 차는?", en: "What black tea finishes its final drying in the sun?", "zh-CN": "红茶制作后以日晒完成最后干燥的茶是?", "zh-TW": "紅茶製作後以日曬完成最後乾燥的茶是?", ja: "紅茶の最後の乾燥を日光で仕上げた茶は?" },
+        choices: [
+          { ko: "쇄홍", en: "Sun-dried black tea", "zh-CN": "晒红", "zh-TW": "曬紅", ja: "晒紅" },
+          { ko: "죽통차", en: "Bamboo-tube tea", "zh-CN": "竹筒茶", "zh-TW": "竹筒茶", ja: "竹筒茶" },
+          { ko: "생태차", en: "Eco tea", "zh-CN": "生态茶", "zh-TW": "生態茶", ja: "生態茶" },
+          { ko: "자차", en: "Purple tea", "zh-CN": "紫茶", "zh-TW": "紫茶", ja: "紫茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 쇄홍입니다.", en: "The answer is Sun-dried black tea.", "zh-CN": "答案是晒红。", "zh-TW": "答案是曬紅。", ja: "正解は晒紅です。" }
+      },
+      {
+        stem: { ko: "대나무 통 안에 잎을 채워 눌러 담거나 구워 만든 차는?", en: "What tea is packed or roasted inside a bamboo tube?", "zh-CN": "将茶叶填入竹筒压制或烘烤的茶是?", "zh-TW": "將茶葉填入竹筒壓製或烘烤的茶是?", ja: "竹筒に葉を詰め圧したり焼いたりして作る茶は?" },
+        choices: [
+          { ko: "죽통차", en: "Bamboo-tube tea", "zh-CN": "竹筒茶", "zh-TW": "竹筒茶", ja: "竹筒茶" },
+          { ko: "모봉", en: "Maofeng", "zh-CN": "毛峰", "zh-TW": "毛峰", ja: "毛峰" },
+          { ko: "수공차", en: "Handmade tea", "zh-CN": "手工茶", "zh-TW": "手工茶", ja: "手作り茶" },
+          { ko: "조미차", en: "Flavored tea", "zh-CN": "调味茶", "zh-TW": "調味茶", ja: "調味茶" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 죽통차입니다.", en: "The answer is Bamboo-tube tea.", "zh-CN": "答案是竹筒茶。", "zh-TW": "答案是竹筒茶。", ja: "正解は竹筒茶です。" }
+      },
+      {
+        stem: { ko: "솜털 많은 싹으로 만든 봉긋한 모양의 녹차를 가리키는 이름은?", en: "What name denotes green tea of downy buds with a peaked shape?", "zh-CN": "指以多毫嫩芽制成、形如峰尖的绿茶之名是?", "zh-TW": "指以多毫嫩芽製成、形如峰尖的綠茶之名是?", ja: "産毛多い芽で作る峰のような形の緑茶を指す名は?" },
+        choices: [
+          { ko: "모봉", en: "Maofeng", "zh-CN": "毛峰", "zh-TW": "毛峰", ja: "毛峰" },
+          { ko: "단총", en: "Dancong", "zh-CN": "单丛", "zh-TW": "單叢", ja: "単叢" },
+          { ko: "아포", en: "Yabao (bud tea)", "zh-CN": "芽孢", "zh-TW": "芽孢", ja: "芽胞" },
+          { ko: "차박회", en: "Tea expo / fair", "zh-CN": "茶博会", "zh-TW": "茶博會", ja: "茶博覧会" }
+        ],
+        answer: 0,
+        explain: { ko: "정답은 모봉입니다.", en: "The answer is Maofeng.", "zh-CN": "答案是毛峰。", "zh-TW": "答案是毛峰。", ja: "正解は毛峰です。" }
+      }
     ]
   };
 
@@ -6281,7 +6628,7 @@
       if (q.bankKey && typeof q.bankIx === "number") {
         var arr = recent.bank[q.bankKey] || (recent.bank[q.bankKey] = []);
         arr.push(q.bankIx);
-        /* 문제은행이 12문제이므로 최근 8개까지 피하면 한 바퀴를 돕니다 */
+        /* 최근 8개까지 피하면 같은 문제가 연달아 나오지 않습니다 */
         if (arr.length > 8) arr.splice(0, arr.length - 8);
       }
       if (q.teaId && recent.teas.indexOf(q.teaId) < 0) recent.teas.push(q.teaId);
@@ -6645,6 +6992,9 @@
     /* ⑧ 용어사전 상식 — 용어명을 제시하고 맞는 설명을 고르기.
        오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다. */
     (function () {
+      /* 새로 추가된 용어 15개는 고정 문제은행(cat8)으로도 출제해 반영합니다.
+         절반은 용어명 제시형, 절반은 설명 제시형으로 번갈아 나옵니다. */
+      if (Math.random() < 0.5) { var before8 = qs.length; bankQ(7, "cat8"); if (qs.length > before8) return; }
       var allTerms = examShuffle(glossTerms());
       /* 최근 회차에 나온 용어는 뒤로 미룹니다 */
       allTerms.sort(function (a, b) {
