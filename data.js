@@ -50544,7 +50544,7 @@ window.TEAFaiData = (function () {
   "blend-ladygrey": {"f":"blend-ladygrey.svg","m":"exact"},
   "blend-englishbreakfast": {"f":"blend-englishbreakfast.svg","m":"exact"},
   "blend-jasmine": {"f":"blend-jasmine.svg","m":"exact"},
-  "blend-hongkong": {"f":"blend-hongkong.jpg","m":"exact","cr":"imperialtea.com","lic":"","lu":"","pg":"https://www.imperialtea.com/products/hong-kong-milk-tea"},
+  "blend-hongkong": {"f":"blend-hongkong.svg","m":"exact"},
   "fruit-daechu": {"f":"fruit-daechu.svg","m":"exact"},
   "fruit-yuja": {"f":"fruit-yuja.svg","m":"exact"},
   "fruit-omija": {"f":"fruit-omija.svg","m":"exact"},
