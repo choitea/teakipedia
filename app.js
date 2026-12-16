@@ -9741,10 +9741,10 @@
   function renderCommFilters() {
     var wrap = $("#commFilterChips");
     if (!wrap) return;
+    if (commState.filter === "bag") commState.filter = "all";
     var items = [
       { id: "all", name: t("comm.filterAll") },
       { id: "review", name: t("comm.filterReview") },
-      { id: "bag", name: t("comm.filterBag") },
       { id: "question", name: t("comm.filterQ") }
     ];
     wrap.innerHTML = "";
@@ -9997,12 +9997,12 @@
     applyNicknameLock();
     var items = [
       { id: "review", name: t("comm.typeReview") },
-      { id: "bag", name: t("comm.typeBag") },
       { id: "question", name: t("comm.typeQ") }
     ];
     /* 공지 칩은 관리자(소유자) 기기에서만 보입니다 */
     if (isOwnerDevice()) items.push({ id: "notice", name: t("comm.typeNotice") });
     else if (commState.type === "notice") commState.type = "review";
+    if (commState.type === "bag") commState.type = "review";
     typeWrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
