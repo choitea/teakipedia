@@ -2979,6 +2979,13 @@
       { id: "white-peony", reason: "rel.family", label: "잎 형태 백차" },
       { id: "white-mudanwang", reason: "rel.family", label: "통통한 싹 백차" },
       { id: "white-gongmei", reason: "rel.family" }
+    ],
+    /* 수선백 — 같은 싹·잎 등급 백목단, 같은 건양 채차 공미, 같은 수선 품종 우롱, 싹 등급 백호은침 */
+    "white-shuixian-bai": [
+      { id: "white-peony", reason: "rel.family", label: "같은 싹·잎 등급" },
+      { id: "white-gongmei", reason: "rel.origin", label: "같은 건양 백차" },
+      { id: "oolong-shuixian", reason: "rel.family", label: "같은 수선 품종" },
+      { id: "white-silverneedle", reason: "rel.family", label: "싹 등급 백차" }
     ]
   };
   var REL_GENERIC = {
