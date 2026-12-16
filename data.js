@@ -31386,7 +31386,8 @@ window.TEAFaiData = (function () {
     "hanja": "越",
     "sub": "Moc Chau Oolong",
     "alias": [
-      "목쩌우 우롱",
+      "목차우 우롱",
+      "목차우",
       "목쩌우",
       "베트남 우롱",
       "Oolong (Moc Chau)"
@@ -31431,7 +31432,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "목차우 우롱",
+      "name": "목쩌우 우롱",
       "oneLine": "베트남 목쩌우 고원에서 대만 품종으로 만드는 우롱으로, 풀 향과 가벼운 꽃향, 깨끗한 단맛이 특징입니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 6g",
