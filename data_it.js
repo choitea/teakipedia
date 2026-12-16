@@ -2131,21 +2131,6 @@ window.TEAFaiDataIt = (function () {
     "brewTip": "Lungo a 100 °C; lo stile tibetano aggiunge latte e sale.",
     "keep": "All'asciutto e all'aria."
   },
-  "dark-tibetan": {
-    "name": "Tè tibetano al burro",
-    "oneLine": "La bevanda quotidiana del Tibet, tè in mattone bollito forte e sbattuto con burro e sale: ricchezza burrosa e bordo salato su terra scura, che scalda dentro.",
-    "oxidation": "post-fermentato",
-    "ratioNote": "8 g per 500 ml d'acqua; burro e sale a piacere",
-    "rounds": "1 preparazione, bevuto come concentrato",
-    "steepBasis": "Bollire 10+ minuti a 100 °C fino a concentrato, poi sbattere con burro e sale.",
-    "origin": "Tibet, Qinghai e Sichuan occidentale, usando tè scuro pressato.",
-    "process": "La bevanda quotidiana del Tibet: tè in mattone bollito fino a un forte concentrato, poi sbattuto con burro e sale.",
-    "story": "Il tè viene bollito fino a concentrato («chaku») e conservato; ogni porzione viene sbattuta con burro e sale.",
-    "flavor": "Burroso e salato sulla terra del tè scuro; strano all'inizio, riscaldante dopo.",
-    "pairing": "Si abbina bene a tsampa (farina d'orzo tostata), carne essiccata, colazione e formaggio salato. Ricchezza di burro, sale e terra di tè scuro portano i sapori di orzo e carne in qualcosa di saziante quanto un pasto. Dessert dolci stonano con la sua salinità.",
-    "brewTip": "La chiave è bollire il tè forte; usare burro non salato.",
-    "keep": "Refrigerare il concentrato e riscaldare per servire."
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Il tè in mattone verde dell'Hubei proveniente da Zhaoliqiao, un tempo commerciato verso Mongolia e Russia: mattoni invecchiati che danno terra, cereali e una dolcezza calma e morbida.",
@@ -2190,21 +2175,6 @@ window.TEAFaiDataIt = (function () {
     "pairing": "Si abbina bene a dolci da forno non zuccherati, frutta secca tostata e frutta come pera e pesca. I dolci fiori di albicocca e pesca spiccano più chiaramente su prodotti da forno semplici e di frutta secca, e la dolcezza morbida mantiene il palato a suo agio. Dolci con marmellata sopra sono abbastanza dolci da nascondere il profumo floreale.",
     "brewTip": "85 °C; l'acqua bollente allontana i fiori e lascia tannino.",
     "keep": "Ben chiuso e al fresco: il profumo floreale svanisce in fretta una volta aperto."
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "La tazza arancione di strada della Thailandia, tè nero finemente spezzato preparato forte con latte condensato su ghiaccio: malto profondo e dolcezza cremosa.",
-    "oxidation": "circa 95%",
-    "ratioNote": "5 g per 150 ml; latte condensato e zucchero a piacere",
-    "rounds": "1 preparazione",
-    "steepBasis": "95 °C per 5 minuti, forte; dolcificare e versare su ghiaccio.",
-    "origin": "Thailandia; la base è tè nero finemente spezzato di tipo Ceylon o Assam.",
-    "process": "Tè nero forte con latte condensato e zucchero, versato su ghiaccio: la bevanda arancione brillante delle strade thailandesi.",
-    "story": "Tè nero finemente spezzato preparato forte, dolcificato con latte condensato, versato su ghiaccio.",
-    "flavor": "Malto e zucchero molto forti, cremoso dal latte condensato; più morbido man mano che il ghiaccio si scioglie.",
-    "pairing": "Si abbina bene a piatti thailandesi piccanti, pad thai, dessert al cocco e riso glutinoso al mango. Malto e zucchero molto forti con crema di latte condensato avvolgono dolcemente il calore del cibo thailandese come un set. Accanto a cibo semplice la sua dolcezza può spiccare.",
-    "brewTip": "Preparare cinque minuti forte; controllare la dolcezza con il latte condensato.",
-    "keep": "Ben chiuso e all'asciutto."
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (menta marocchina)",

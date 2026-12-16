@@ -2403,22 +2403,6 @@ window.TEAFaiDataMs = (function () {
     "keep": "Kering dan berudara.",
     "keywords": "Kangzhuan Sichuan teh bata Tibet teh gelap"
   },
-  "dark-tibetan": {
-    "name": "Teh Mentega Tibet",
-    "oneLine": "Minuman harian Tibet, teh bata direbus pekat dan dikacau dengan mentega dan garam — kekayaan mentega dan hujung masin di atas tanah gelap, menghangatkan.",
-    "oxidation": "pasca-penapaian",
-    "ratioNote": "8 g untuk 500 ml air; mentega dan garam mengikut citarasa",
-    "rounds": "1 bancuhan, diminum sebagai pekatan",
-    "steepBasis": "Rebus 10+ minit pada 100 °C hingga menjadi pekatan, kemudian kacau dengan mentega dan garam.",
-    "origin": "Tibet, Qinghai dan barat Sichuan, menggunakan teh gelap mampat.",
-    "process": "Minuman harian Tibet: teh bata direbus menjadi pekatan kuat, kemudian dikacau dengan mentega dan garam.",
-    "story": "Teh direbus menjadi pekatan ('chaku') dan disimpan; setiap hidangan dikacau dengan mentega dan garam.",
-    "flavor": "Bermentega dan masin di atas tanah teh gelap; pelik pada mulanya, menghangatkan selepas itu.",
-    "pairing": "Tsampa (tepung barli panggang), daging, sarapan.",
-    "brewTip": "Kuncinya ialah merebus teh dengan kuat; gunakan mentega tanpa garam.",
-    "keep": "Sejukkan pekatan dan panaskan semula untuk dihidang.",
-    "keywords": "Teh mentega Tibet suyou cha teh bata Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Teh bata hijau Hubei dari Zhaoliqiao, pernah didagangkan ke Mongolia dan Rusia — bata matang memberi tanah, bijirin dan kemanisan lembut yang tenang.",
@@ -2466,22 +2450,6 @@ window.TEAFaiDataMs = (function () {
     "brewTip": "2½ minit pada 90 °C; terlalu banyak kelopak menjadikannya seperti sabun, jadi kekalkan singkat.",
     "keep": "Dimeterai dan sejuk; kelopak pudar bermakna aroma pudar.",
     "keywords": "teh ros meigui teh hitam wangi"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Cawan jalanan oren Thailand, teh hitam hancur halus dibancuh pekat dengan susu pekat di atas ais — malt pekat dan kemanisan berkrim.",
-    "oxidation": "kira-kira 95%",
-    "ratioNote": "5 g untuk 150 ml; susu pekat manis dan gula mengikut citarasa",
-    "rounds": "1 bancuhan",
-    "steepBasis": "95 °C selama 5 minit, pekat; maniskan dan tuang di atas ais.",
-    "origin": "Thailand; asasnya ialah teh hitam Ceylon atau jenis Assam yang hancur halus.",
-    "process": "Teh hitam kuat dengan susu pekat manis dan gula, dituang di atas ais — minuman jalanan Thailand berwarna oren terang.",
-    "story": "Teh hitam hancur halus dibancuh pekat, dimaniskan dengan susu pekat manis, dituang di atas ais.",
-    "flavor": "Malt dan gula yang sangat kuat, berkrim daripada susu pekat manis; lebih lembut apabila ais cair.",
-    "pairing": "Makanan Thai pedas, pencuci mulut.",
-    "brewTip": "Bancuh lima minit pekat; kawal kemanisan dengan susu pekat manis.",
-    "keep": "Dimeterai dan kering.",
-    "keywords": "cha yen teh ais Thai susu pekat manis"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",
