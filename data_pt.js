@@ -2132,21 +2132,6 @@ window.TEAFaiDataPt = (function () {
     "brewTip": "Longo a 100 °C; estilo tibetano adiciona leite e sal.",
     "keep": "Seco e arejado."
   },
-  "dark-tibetan": {
-    "name": "Chá de Manteiga Tibetano",
-    "oneLine": "Bebida diária do Tibete, chá de tijolo fervido forte e batido com manteiga e sal — riqueza amanteigada e toque salgado sobre terra escura, aquecendo.",
-    "oxidation": "pós-fermentado",
-    "ratioNote": "8 g para 500 ml de água; manteiga e sal a gosto",
-    "rounds": "1 preparo, bebido como concentrado",
-    "steepBasis": "Ferva 10+ minutos a 100 °C até concentrado, depois bata com manteiga e sal.",
-    "origin": "Tibete, Qinghai e oeste de Sichuan, usando chá escuro prensado.",
-    "process": "Bebida diária do Tibete: chá de tijolo fervido até concentrado forte, depois batido com manteiga e sal.",
-    "story": "Chá é fervido até concentrado ('chaku') e guardado; cada porção é batida com manteiga e sal.",
-    "flavor": "Amanteigado e salgado sobre terra de chá escuro; estranho primeiro, aquecedor depois.",
-    "pairing": "Tsampa (farinha de cevada torrada), carne seca, café da manhã e queijo salgado harmonizam bem. Riqueza de manteiga, sal e terra de chá escuro carregam sabores de cevada e carne em algo tão saciante quanto refeição. Sobremesas doces brigam com salgado.",
-    "brewTip": "Chave é ferver chá forte; use manteiga sem sal.",
-    "keep": "Refrigere concentrado e reaqueça para servir."
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Chá de tijolo verde de Hubei de Zhaoliqiao, um dia comerciado para Mongólia e Rússia — tijolos envelhecidos dando terra, grão e doçura calma e suave.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataPt = (function () {
     "pairing": "Harmoniza bem com doces assados sem açúcar, nozes torradas e fruta como pera e pêssego. Florais doces de damasco e pêssego se destacam mais claramente sobre assados simples de nozes, e doçura suave mantém paladar tranquilo. Doces cobertos de geleia são doces o bastante para esconder perfume floral.",
     "brewTip": "85 °C; água fervente expulsa flores e deixa tanino.",
     "keep": "Selado e fresco — perfume de flor some rápido uma vez aberto."
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Xícara laranja de rua da Tailândia, chá preto finamente quebrado preparado forte com leite condensado sobre gelo — malte profundo e doçura cremosa.",
-    "oxidation": "cerca de 95%",
-    "ratioNote": "5 g para 150 ml; leite condensado e açúcar a gosto",
-    "rounds": "1 preparo",
-    "steepBasis": "95 °C por 5 minutos, forte; adoce e despeje sobre gelo.",
-    "origin": "Tailândia; base é chá preto finamente quebrado tipo Ceilão ou Assam.",
-    "process": "Chá preto forte com leite condensado e açúcar, despejado sobre gelo — bebida laranja luminosa de rua tailandesa.",
-    "story": "Chá preto finamente quebrado preparado forte, adoçado com leite condensado, despejado sobre gelo.",
-    "flavor": "Malte e açúcar bem fortes, cremoso do leite condensado; mais suave quando gelo derrete.",
-    "pairing": "Pratos tailandeses picantes, pad thai, sobremesas de coco e arroz glutinoso de manga harmonizam bem. Malte e açúcar bem fortes com creme de leite condensado envolvem suavemente picância de comida tailandesa como conjunto. Ao lado de comida simples doçura pode se destacar.",
-    "brewTip": "Prepare cinco minutos forte; controle doçura com leite condensado.",
-    "keep": "Selado e seco."
   },
   "blend-moroccan-mint": {
     "name": "Magrebe (hortelã marroquina)",

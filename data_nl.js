@@ -2132,21 +2132,6 @@ window.TEAFaiDataNl = (function () {
     "brewTip": "Lang bij 100 °C; de Tibetaanse stijl voegt melk en zout toe.",
     "keep": "Droog en luchtig."
   },
-  "dark-tibetan": {
-    "name": "Tibetaanse boterthee",
-    "oneLine": "Tibet's dagelijkse drank, baksteen thee gekookt sterk en gekarnd met boter en zout.Buttery rijkdom en een zoute rand over donkere aarde, opwarming door.",
-    "oxidation": "na gefermenteerd",
-    "ratioNote": "8 g op 500 ml water; boter en zout naar smaak",
-    "rounds": "1 brouwsel, dronken als concentraat",
-    "steepBasis": "Kook 10+ minuten bij 100 °C tot een concentraat, dan karnen met boter en zout.",
-    "origin": "Tibet, Qinghai en West Sichuan, met behulp van geperste donkere thee.",
-    "process": "Tibet's dagelijkse drank: bakstenen thee gekookt tot een sterk concentraat, vervolgens gekarnd met boter en zout.",
-    "story": "De thee wordt gekookt tot een concentraat ('chaku') en gehouden; elke portie wordt gekarnd met boter en zout.",
-    "flavor": "Buttery en zoutig over de aarde van donkere thee; vreemd in het begin, opwarming erna.",
-    "pairing": "Tsampa (gebrande gerstmeel), gedroogd vlees, ontbijt en zoute kaas past goed. Boterrijkheid, zout en donkere thee aarde dragen gerst en vlees smaken in iets als vulling als een maaltijd. Zoete desserts botsen met zijn zoutheid.",
-    "brewTip": "De sleutel is het koken van de thee sterk; gebruik ongezouten boter.",
-    "keep": "Koel het concentraat af en verwarm het opnieuw om te dienen."
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Hubei's groene baksteen- thee uit Zhaoliqiao, ooit verhandeld naar Mongolië en Rusland oud bakstenen geven aarde, graan en een kalme, zachte zoetheid.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataNl = (function () {
     "pairing": "Het past goed bij ongezoete gebakken snoep, geroosterde noten en vruchten zoals peer en perzik. De zoete abrikozen-en-perzik-achtige bloemen vallen duidelijker op over gewone, nootachtige gebak, en de zachte zoetheid houdt het gehemelte op zijn gemak. Jam-topped snoepjes zijn zoet genoeg om de bloemgeur te verbergen.",
     "brewTip": "85 °C; kokend water drijft de bloemen af en laat tannine achter.",
     "keep": "Verzegeld en koel de geur van de bloem vervaagt snel eenmaal geopend."
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen (Thaise ijsthee)",
-    "oneLine": "Thailand's oranje straatbeker, fijn gebroken zwarte thee gezet sterk met gecondenseerde melk over ijs — diepe mout en romige zoetheid.",
-    "oxidation": "ongeveer 95%",
-    "ratioNote": "5 g op 150 ml; gecondenseerde melk en suiker naar smaak",
-    "rounds": "1 bier",
-    "steepBasis": "95 °C gedurende 5 minuten, sterk; zoet en giet over ijs.",
-    "origin": "Thailand; de basis is fijn gebroken Ceylon of Assam-type zwarte thee.",
-    "process": "Sterke zwarte thee met gecondenseerde melk en suiker, gegoten over het ijs en de heldere oranje Thaise straat drank.",
-    "story": "Fijn gebroken zwarte thee gezet sterk, gezoet met gecondenseerde melk, gegoten over ijs.",
-    "flavor": "Zeer sterke mout en suiker, romige uit de gecondenseerde melk; zachter als het ijs smelt.",
-    "pairing": "Pittige Thaise gerechten, pad thai, kokos desserts en mango plakkerige rijst past goed. Zeer sterke mout en suiker met gecondenseerde melk crème zachtjes wrap de warmte van Thaise voeding als een set. Naast gewoon voedsel kan zijn zoetheid opvallen.",
-    "brewTip": "Brouw vijf minuten sterk; controle zoetheid met de gecondenseerde melk.",
-    "keep": "Verzegeld en droog."
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (Marokkaanse munt)",

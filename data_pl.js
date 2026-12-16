@@ -2132,21 +2132,6 @@ window.TEAFaiDataPl = (function () {
     "brewTip": "Długo w 100 °C; styl tybetański dodaje mleko i sól.",
     "keep": "Sucha i przewiewna."
   },
-  "dark-tibetan": {
-    "name": "Tybetańska herbata maślana",
-    "oneLine": "Codzienny napój Tybetu, herbata cegła gotowana mocno i ubijana z masłem i solą — maślane bogactwo i słona krawędź nad ciemną ziemią, rozgrzewająca na wskroś.",
-    "oxidation": "po fermentacji",
-    "ratioNote": "8 g na 500 ml wody; masło i sól do smaku",
-    "rounds": "1 parzenie, pita jako koncentrat",
-    "steepBasis": "Gotuj 10+ minut w 100 °C do koncentratu, potem ubijaj z masłem i solą.",
-    "origin": "Tybet, Qinghai i zachodni Syczuan, używając prasowanej ciemnej herbaty.",
-    "process": "Codzienny napój Tybetu: herbata cegła gotowana do mocnego koncentratu, potem ubijana z masłem i solą.",
-    "story": "Herbatę gotuje się do koncentratu („chaku”) i trzyma; każdą porcję ubija się z masłem i solą.",
-    "flavor": "Maślana i słona nad ziemią ciemnej herbaty; dziwna najpierw, rozgrzewająca potem.",
-    "pairing": "Tsampa (prażona mąka jęczmienna), suszone mięso, śniadanie i słony ser dobrze się łączą. Bogactwo masła, sól i ziemia ciemnej herbaty niosą smaki jęczmienia i mięsa w coś tak sycącego jak posiłek. Słodkie desery gryzą się ze słonością.",
-    "brewTip": "Kluczem jest gotowanie herbaty mocno; używaj niesolonego masła.",
-    "keep": "Schładzaj koncentrat i podgrzewaj do podania."
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Herbata zielona cegła Hubei z Zhaoliqiao, niegdyś handlowana do Mongolii i Rosji — dojrzałe cegły dające ziemię, zboże i spokojną, miękką słodycz.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataPl = (function () {
     "pairing": "Dobrze łączy się z niesłodzonymi pieczonymi słodyczami, prażonymi orzechami i owocami jak gruszka i brzoskwinia. Słodkie kwiaty moreli i brzoskwini wyraźniej wyróżniają się na prostych, orzechowych wypiekach, a miękka słodycz trzyma podniebienie spokojnie. Słodycze zwieńczone dżemem są wystarczająco słodkie, aby ukryć kwiatowy zapach.",
     "brewTip": "85 °C; wrzątek odgania kwiaty i zostawia taninę.",
     "keep": "Zamknięta i chłodna — zapach kwiatów szybko blaknie po otwarciu."
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Pomarańczowa uliczna filiżanka Tajlandii, drobno łamana czarna herbata parzona mocno z mlekiem skondensowanym na lodzie — głęboki słód i kremowa słodycz.",
-    "oxidation": "około 95%",
-    "ratioNote": "5 g na 150 ml; mleko skondensowane i cukier do smaku",
-    "rounds": "1 parzenie",
-    "steepBasis": "95 °C przez 5 minut, mocno; posłódź i wlej na lód.",
-    "origin": "Tajlandia; bazą jest drobno łamana czarna herbata cejlońska lub typu Assam.",
-    "process": "Mocna czarna herbata z mlekiem skondensowanym i cukrem, wlewana na lód — jasnopomarańczowy tajski napój uliczny.",
-    "story": "Drobno łamana czarna herbata parzona mocno, słodzona mlekiem skondensowanym, wlewana na lód.",
-    "flavor": "Bardzo mocny słód i cukier, kremowa od mleka skondensowanego; miększa, gdy lód topnieje.",
-    "pairing": "Pikantne dania tajskie, pad thai, desery kokosowe i mango sticky rice dobrze się łączą. Bardzo mocny słód i cukier z kremowością mleka skondensowanego miękko otulają ostrość tajskiego jedzenia jak zestaw. Przy prostym jedzeniu słodycz może się wyróżniać.",
-    "brewTip": "Parz pięć minut mocno; kontroluj słodycz mlekiem skondensowanym.",
-    "keep": "Zamknięta i sucha."
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (mięta marokańska)",
