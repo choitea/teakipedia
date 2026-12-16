@@ -50869,7 +50869,7 @@ window.TEAFaiData = (function () {
   "black-mizhuan": {"f":"black-mizhuan.svg","m":"exact"},
   "black-hongyun": {"f":"black-hongyun.svg","m":"exact"},
   "black-ziya": {"f":"black-ziya.svg","m":"exact"},
-  "oolong-jasmine": {"f":"oolong-jasmine.jpg","m":"family","cr":"The Tea House","lic":"","lu":"","pg":"https://theteahouse.pro"},
+  "oolong-jasmine": {"f":"oolong-jasmine.svg","m":"exact"},
   "green-gunpowder": {"f":"green-gunpowder.svg","m":"exact"},
   "black-purple": {"f":"black-purple.svg","m":"exact"},
   "green-shantuyet": {"f":"green-shantuyet.svg","m":"exact"},
