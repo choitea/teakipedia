@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 548종을 27개 언어로 수록
+   · 계열 9종 · 품종 549종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26378,6 +26378,7 @@ window.TEAFaiData = (function () {
     "dark-sheng": ["mid", 30, 50],
     "dark-shou": ["mid", 30, 50],
     "dark-tianjian": ["high", 35, 60],
+    "dark-xiaofa-tuo": ["high", 35, 60],
     "fruit-daechu": ["none", 0, 0],
     "fruit-omija": ["none", 0, 0],
     "fruit-yuja": ["none", 0, 0],
@@ -50769,6 +50770,130 @@ window.TEAFaiData = (function () {
     "keywords": "水仙白 水仙 建陽 大葉種 蘭花香 白茶"
   },
   "originCountryCode": "cn"
+},
+{
+  "id": "dark-xiaofa-tuo",
+  "group": "dark",
+  "kind": "tea",
+  "hanja": "沱",
+  "sub": "Xiao Fa Tuo",
+  "alias": [
+    "소법타",
+    "샤오파투오",
+    "하관 소법타",
+    "销法沱",
+    "銷法沱",
+    "Xiaofa Tuo",
+    "Xiaguan Xiaofa Tuo",
+    "France Tuo"
+  ],
+  "hz": "銷法沱",
+  "hs": "销法沱",
+  "rom": "Xiao Fa Tuo",
+  "temp": 100,
+  "tempRange": "100℃",
+  "leaf": "5g",
+  "water": "150ml",
+  "steeps": [
+    15,
+    15,
+    20,
+    30,
+    45,
+    60
+  ],
+  "maxSteep": 8,
+  "oxidationValue": 100,
+  "traits": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "살청한 모차 → 악퇴 발효 → 건조·배합 → 증기로 적셔 타차 형태로 압착 → 건조.",
+      "이름은 ‘프랑스로 팔려 나가는 타차’라는 뜻입니다。"
+    ],
+    "en": [
+      "Maocha → wet-pile fermentation → drying and blending → steaming and pressing into a tuo → drying.",
+      "The name means a tuo sold to France."
+    ],
+    "zh-CN": [
+      "毛茶 → 渥堆发酵 → 干燥拼配 → 蒸软压制成沱 → 干燥。",
+      "名字意为销往法国的沱茶。"
+    ],
+    "zh-TW": [
+      "毛茶 → 渥堆發酵 → 乾燥拼配 → 蒸軟壓製成沱 → 乾燥。",
+      "名字意為銷往法國的沱茶。"
+    ]
+  },
+  "ko": {
+    "name": "소법타",
+    "oneLine": "프랑스 수출용으로 만든 하관의 보이 숙차 타차로, 둥근 단맛과 캐러멜 같은 숙향이 특징입니다.",
+    "oxidation": "후발효",
+    "ratioNote": "150ml에 5g, 세차 1~2회",
+    "rounds": "8회",
+    "steepBasis": "100도에서 세차 후 10~20초, 이후 조금씩 길게.",
+    "origin": "운남성 대리시 하관이 생산 중심이며, 운남 대엽종 모차를 모아 배합합니다. 하관은 오래전부터 압착차의 집산·제조 거점이었습니다.",
+    "process": "살청한 모차 → 악퇴 발효 → 건조·배합 → 증기로 적셔 타차 형태로 압착 → 건조.",
+    "story": "이름은 ‘프랑스로 팔려 나가는 타차’라는 뜻입니다. 1976년 하관 타차가 프랑스로 수출되기 시작하면서 이 이름이 굳어졌고, 유럽에서 보이 숙차를 알린 대표 수출차로 남았습니다.",
+    "flavor": "짙은 홍갈색 찻물에 흙·나무·캐러멜 같은 단향이 겹치고, 떫음은 약하며 둥근 단맛과 부드러운 여운이 이어집니다.",
+    "pairing": "기름진 고기 요리, 치즈, 버섯 요리, 진한 중식과 잘 어울립니다. 숙차의 둥근 단맛이 지방감을 차분하게 정리합니다.",
+    "brewTip": "타차를 층결대로 조금씩 떼어 100℃ 물로 한두 번 세차한 뒤 짧게 여러 번 우리세요. 단단히 압착돼 있어 처음에는 찻잎이 풀리는 시간이 필요합니다.",
+    "keep": "냄새 없는 서늘하고 건조한 곳에 두세요. 구입하실 때는 하관 생산 표기와 타차 형태, 곰팡이 냄새가 없는지 확인하시기 바랍니다.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "en": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "A Xiaguan ripe pu-erh tuo made for export to France, known for round sweetness and a caramel-like fermented aroma.",
+    "oxidation": "post-fermented",
+    "ratioNote": "5 g to 150 ml; rinse once or twice",
+    "rounds": "8 infusions",
+    "steepBasis": "100 °C: rinse, then 10–20 seconds, lengthening gradually.",
+    "origin": "Produced in Xiaguan, Dali, Yunnan, by blending Yunnan large-leaf maocha. Xiaguan has long been a hub for collecting and pressing tea.",
+    "process": "Maocha → wet-pile fermentation → drying and blending → steaming and pressing into a tuo → drying.",
+    "story": "The name means a tuo sold to France. Xiaguan tuo began to be exported to France in 1976, and the name stuck; it became a landmark export tea that introduced ripe pu-erh in Europe.",
+    "flavor": "A deep reddish-brown liquor with earth, wood and caramel-like sweetness, low astringency and a soft, round finish.",
+    "pairing": "Fatty meat, cheese, mushroom dishes and rich Chinese food pair well; its round sweetness calmly clears richness.",
+    "brewTip": "Break off pieces along the layers, rinse once or twice with boiling water, then use short infusions. The tight pressing needs a little time to open.",
+    "keep": "Keep it cool, dry and away from odours. When buying, check the Xiaguan marking, the tuo form and that there is no mouldy smell.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "zh-CN": {
+    "name": "销法沱",
+    "oneLine": "为出口法国而制的下关普洱熟茶沱茶，以圆润甜味与焦糖般陈香为特征。",
+    "oxidation": "后发酵",
+    "ratioNote": "150毫升配5克，洗茶一至两次",
+    "rounds": "8泡",
+    "steepBasis": "100度洗茶后泡10~20秒，其后逐泡稍延长。",
+    "origin": "产于云南大理下关，以云南大叶种毛茶拼配。下关自古是紧压茶的集散与制作中心。",
+    "process": "毛茶 → 渥堆发酵 → 干燥拼配 → 蒸软压制成沱 → 干燥。",
+    "story": "名字意为销往法国的沱茶。1976年下关沱茶开始出口法国，此名由此固定，并成为在欧洲推广普洱熟茶的代表出口茶。",
+    "flavor": "汤色深红褐，带泥土、木香与焦糖般甜香，涩感弱，甜味圆润，回味柔和。",
+    "pairing": "适合油腻肉类、奶酪、菌菇菜与浓郁中餐；圆润甜味能平顺地化解油腻。",
+    "brewTip": "沿层次撬取小块，以100℃水洗茶一至两次，再短时多次冲泡。压制较紧，初泡需要时间舒展。",
+    "keep": "置于阴凉干燥、无异味处。购买时请确认下关标识、沱形完整且无霉味。",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "zh-TW": {
+    "name": "銷法沱",
+    "oneLine": "為出口法國而製的下關普洱熟茶沱茶，以圓潤甜味與焦糖般陳香為特徵。",
+    "oxidation": "後發酵",
+    "ratioNote": "150毫升配5公克，洗茶一至兩次",
+    "rounds": "8泡",
+    "steepBasis": "100度洗茶後泡10~20秒，其後逐泡稍延長。",
+    "origin": "產於雲南大理下關，以雲南大葉種毛茶拼配。下關自古是緊壓茶的集散與製作中心。",
+    "process": "毛茶 → 渥堆發酵 → 乾燥拼配 → 蒸軟壓製成沱 → 乾燥。",
+    "story": "名字意為銷往法國的沱茶。1976年下關沱茶開始出口法國，此名由此固定，並成為在歐洲推廣普洱熟茶的代表出口茶。",
+    "flavor": "湯色深紅褐，帶泥土、木香與焦糖般甜香，澀感弱，甜味圓潤，回味柔和。",
+    "pairing": "適合油膩肉類、起司、菌菇菜與濃郁中餐；圓潤甜味能平順地化解油膩。",
+    "brewTip": "沿層次撬取小塊，以100℃水洗茶一至兩次，再短時多次沖泡。壓製較緊，初泡需要時間舒展。",
+    "keep": "置於陰涼乾燥、無異味處。購買時請確認下關標示、沱形完整且無霉味。",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "originCountryCode": "cn"
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -50905,6 +51030,7 @@ window.TEAFaiData = (function () {
   "dark-kangzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot s-milk w-gongfu p-meal c-high m-cozy",
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
+  "dark-xiaofa-tuo": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
   "blend-peach-oolong": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
   "blend-yuzu-puer": "t-afternoon a-fruit b-full k-sweet k-blend r-clean s-hot p-meal w-gongfu c-mid m-cozy",
@@ -51003,7 +51129,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 548종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 549종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51364,6 +51490,7 @@ window.TEAFaiData = (function () {
   "dark-kangzhuan": {"f":"dark-kangzhuan.svg","m":"exact"},
   "dark-laoqingzhuan": {"f":"dark-laoqingzhuan.svg","m":"exact"},
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
+  "dark-xiaofa-tuo": {"f":"dark-xiaofa-tuo.svg","m":"exact"},
   "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
   "blend-peach-oolong": {"f":"blend-peach-oolong.svg","m":"exact"},
   "blend-yuzu-puer": {"f":"blend-yuzu-puer.svg","m":"exact"},
@@ -55632,6 +55759,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "dark-tianjian": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "dark-xiaofa-tuo": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
