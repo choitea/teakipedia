@@ -2965,6 +2965,13 @@
       { id: "green-anji-baipian", reason: "rel.family" },
       { id: "yellow-mengding", reason: "rel.family" },
       { id: "yellow-junshan", reason: "rel.family" }
+    ],
+    /* 목단왕 — 같은 백목단 특급, 싹 위주 백호은침, 잎 위주 공미·수미 */
+    "white-mudanwang": [
+      { id: "white-peony", reason: "rel.family", label: "같은 백목단" },
+      { id: "white-silverneedle", reason: "rel.family", label: "싹 위주 백차" },
+      { id: "white-gongmei", reason: "rel.family" },
+      { id: "white-shoumei", reason: "rel.family" }
     ]
   };
   var REL_GENERIC = {
