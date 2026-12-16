@@ -32995,31 +32995,31 @@ window.TEAFaiData = (function () {
       },
       "x": {
           "ko": [
-          "가볍게 산화한 대만 우롱에 복숭아 과즙이나 천연 복숭아 향을 입힌 가향차로, 때로 꽃잎을 섞습니다.",
+          "가볍게 산화한 대만 우롱에 복숭아향을 입히고 말린 복숭아를 첨가한 복숭아 우롱차로, 때로 꽃잎을 섞습니다.",
           "백도 우롱이라고도 부르며 따뜻하게도 차갑게도 마시는 대만식 가향 우롱의 대표격입니다."
         ],
           "en": [
-          "Lightly oxidised Taiwan oolong scented with peach juice or natural peach flavour, sometimes blended with petals.",
+          "Lightly oxidised Taiwan oolong scented with peach and blended with dried peach pieces, sometimes with petals.",
           "Also called white peach oolong, a representative Taiwan scented oolong drunk both hot and cold."
         ],
           "zh-CN": [
-          "轻发酵台湾乌龙加入蜜桃汁或天然桃香的赋香茶，有时配花瓣。",
+          "轻发酵台湾乌龙加入桃香并添加桃干的蜜桃乌龙，有时配花瓣。",
           "又称白桃乌龙，是台湾花果乌龙的代表，冷热皆宜。"
         ],
           "zh-TW": [
-          "輕發酵台灣烏龍加入蜜桃汁或天然桃香的賦香茶，有時配花瓣。",
+          "輕發酵台灣烏龍加入桃香並添加桃乾的蜜桃烏龍，有時配花瓣。",
           "又稱白桃烏龍，是台灣花果烏龍的代表，冷熱皆宜。"
         ]
       },
       "ko": {
           "name": "피치 우롱",
-          "oneLine": "대만 우롱에 복숭아 향을 입힌 가향차로, 잘 익은 백도의 달콤한 향이 가벼운 꽃향 위에 번집니다.",
+          "oneLine": "대만 우롱에 복숭아향을 입히고 말린 복숭아를 첨가한 복숭아 우롱차로, 잘 익은 백도의 달콤한 향이 가벼운 꽃향 위에 번집니다.",
           "oxidation": "약 20~40% (베이스 우롱에 따름)",
           "ratioNote": "200ml에 3g",
           "rounds": "3~4회",
           "steepBasis": "90도에서 3분, 2포 2분, 3포 2분 30초. 차갑게 마실 때는 진하게 우려 얼음에 붓습니다.",
           "origin": "베이스는 사계춘·금훤 같은 가볍게 산화한 대만 우롱입니다. 복숭아 향 원료의 산지와 형태는 제조사마다 다르므로 표기를 확인하십시오.",
-          "process": "대만 우롱차에 복숭아 과즙·천연 복숭아 향을 입히고, 때로 마리골드 꽃잎을 섞어 색과 향을 더합니다.",
+          "process": "대만 우롱차에 복숭아향을 입히고 말린 복숭아를 첨가하며, 때로 마리골드 꽃잎을 섞어 색과 향을 더합니다.",
           "story": "대만은 가향차와 과일차 문화가 발달한 곳으로, 백도 우롱은 찻집과 음료 가게에서 꾸준히 사랑받는 메뉴입니다. 복숭아는 동아시아에서 장수와 행운을 상징해 선물용 차로도 자주 오릅니다.",
           "flavor": "백도의 달콤한 향이 먼저 피어오르고 우롱의 꽃향과 부드러운 단맛이 뒤를 받치며, 떫음이 적어 차갑게 마셔도 향이 또렷합니다.",
           "pairing": "복숭아 타르트, 치즈케이크, 요거트, 신선한 과일과 잘 어울립니다. 복숭아 향이 디저트의 단맛과 겹쳐 풍미가 풍성해지고, 가벼운 우롱이 입안을 산뜻하게 정리합니다. 향이 강한 치즈나 매운 음식은 복숭아 향을 덮습니다.",
@@ -33029,13 +33029,13 @@ window.TEAFaiData = (function () {
       },
       "en": {
           "name": "Peach Oolong",
-          "oneLine": "Taiwan oolong scented with peach, ripe white-peach sweetness spreading over light florals.",
+          "oneLine": "Taiwan oolong scented with peach and blended with dried peach pieces, ripe white-peach sweetness spreading over light florals.",
           "oxidation": "about 20–40% (depends on base)",
           "ratioNote": "3 g to 200 ml",
           "rounds": "3–4 infusions",
           "steepBasis": "90 °C for 3 minutes, then 2, then 2½. For iced tea, brew strong and pour over ice.",
           "origin": "The base is lightly oxidised Taiwan oolong such as Si Ji Chun or Jin Xuan. The origin and form of the peach material vary by maker, so check the label.",
-          "process": "Taiwan oolong is scented with peach juice or natural peach flavour, sometimes blended with marigold petals for colour and aroma.",
+          "process": "Taiwan oolong is scented with peach and blended with dried peach pieces, sometimes with marigold petals for colour and aroma.",
           "story": "Taiwan has a rich scented- and fruit-tea culture, and white peach oolong is a perennial favourite in teahouses and drink shops. The peach symbolises longevity and good luck in East Asia, so the tea is often given as a gift.",
           "flavor": "White-peach sweetness rises first over the oolong's florals and soft sweetness; low astringency keeps the aroma clear even iced.",
           "pairing": "Peach tart, cheesecake, yoghurt and fresh fruit pair well; the peach aroma layers over dessert sweetness while the light oolong refreshes the palate. Strong cheese or spicy food covers the peach scent.",
@@ -33045,13 +33045,13 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
           "name": "蜜桃乌龙",
-          "oneLine": "台湾乌龙赋予蜜桃香的花果茶，熟透白桃的甜香漫过清亮花香。",
+          "oneLine": "台湾乌龙加入桃香并添加桃干的花果茶，熟透白桃的甜香漫过清亮花香。",
           "oxidation": "约20~40%（随茶坯）",
           "ratioNote": "200毫升配3克",
           "rounds": "3~4泡",
           "steepBasis": "90度泡3分钟，第二泡2分钟，第三泡2分30秒。冷饮时泡浓后倒入冰块。",
           "origin": "茶坯为四季春、金萱等轻发酵台湾乌龙。蜜桃香原料的产地与形态因厂家而异，请确认标注。",
-          "process": "在台湾乌龙中加入蜜桃汁或天然桃香，有时配万寿菊花瓣增色添香。",
+          "process": "在台湾乌龙中加入桃香并添加桃干，有时配万寿菊花瓣增色添香。",
           "story": "台湾的花果茶文化发达，白桃乌龙是茶馆与饮品店长年受欢迎的品项。桃在东亚象征长寿与吉祥，因此也常作礼茶。",
           "flavor": "白桃甜香先升起，乌龙花香与柔甜在后支撑；涩感低，冷饮香气依然清晰。",
           "pairing": "与蜜桃塔、芝士蛋糕、酸奶和新鲜水果搭配很好；桃香与甜点的甜味叠加更显丰润，轻乌龙让口腔清爽。浓味奶酪或辛辣食物会盖住桃香。",
@@ -33061,13 +33061,13 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
           "name": "蜜桃烏龍",
-          "oneLine": "台灣烏龍賦予蜜桃香的花果茶，熟透白桃的甜香漫過清亮花香。",
+          "oneLine": "台灣烏龍加入桃香並添加桃乾的花果茶，熟透白桃的甜香漫過清亮花香。",
           "oxidation": "約20~40%（隨茶坯）",
           "ratioNote": "200毫升配3克",
           "rounds": "3~4泡",
           "steepBasis": "90度泡3分鐘，第二泡2分鐘，第三泡2分30秒。冷飲時泡濃後倒入冰塊。",
           "origin": "茶坯為四季春、金萱等輕發酵台灣烏龍。蜜桃香原料的產地與形態因廠家而異，請確認標註。",
-          "process": "在台灣烏龍中加入蜜桃汁或天然桃香，有時配萬壽菊花瓣增色添香。",
+          "process": "在台灣烏龍中加入桃香並添加桃乾，有時配萬壽菊花瓣增色添香。",
           "story": "台灣的花果茶文化發達，白桃烏龍是茶館與飲品店長年受歡迎的品項。桃在東亞象徵長壽與吉祥，因此也常作禮茶。",
           "flavor": "白桃甜香先升起，烏龍花香與柔甜在後支撐；澀感低，冷飲香氣依然清晰。",
           "pairing": "與蜜桃塔、起司蛋糕、優格和新鮮水果搭配很好；桃香與甜點的甜味疊加更顯豐潤，輕烏龍讓口腔清爽。濃味起司或辛辣食物會蓋住桃香。",
@@ -50830,7 +50830,7 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": {"f":"dark-laoqingzhuan.svg","m":"exact"},
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
   "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
-  "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
+  "blend-peach-oolong": {"f":"blend-peach-oolong.svg","m":"exact"},
   "blend-yuzu-puer": {"f":"blend-yuzu-puer.svg","m":"exact"},
   "blend-moroccan-mint": {"f":"blend-moroccan-mint.svg","m":"exact"},
   "blend-irish-breakfast": {"f":"blend-irish-breakfast.svg","m":"exact"},
