@@ -56810,7 +56810,7 @@ window.TEAFaiData = (function () {
     var text = textFor(entry, lang);
     /* 일본어는 아직 차별 문구를 다 옮기지 않았습니다. 이름만은 한자(원어)로 보여 주고,
        나머지 설명은 영어 문구로 내려갑니다. */
-    if (lang === "ja") {
+    if (lang === "ja" && !entry.ja) {
       var kanji = entry.jaName || entry.hz || entry.hs || "";
       if (kanji) text = { name: kanji, oneLine: text && text.oneLine };
       /* 페어링만은 일본어 문구를 따로 얹습니다 (data_ja.js 오버레이가 entry.jaPairing 에 넣습니다) */
