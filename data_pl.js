@@ -2208,7 +2208,7 @@ window.TEAFaiDataPl = (function () {
     "keep": "Zamknięta i sucha."
   },
   "blend-moroccan-mint": {
-    "name": "Maghrebska herbata miętowa",
+    "name": "Maghreb (mięta marokańska)",
     "oneLine": "Herbata miętowa Maghrebu, chińska gunpowder wlewana z wysokości ze świeżą miętą i cukrem — chłodna mięta nad głęboką słodyczą, orzeźwiająca nawet gorąca.",
     "oxidation": "około 5% (baza zielona)",
     "ratioNote": "4 g na 200 ml; garść mięty i cukier do smaku",

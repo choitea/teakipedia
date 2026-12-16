@@ -2208,7 +2208,7 @@ window.TEAFaiDataPt = (function () {
     "keep": "Selado e seco."
   },
   "blend-moroccan-mint": {
-    "name": "Chá de Hortelã do Magrebe",
+    "name": "Magrebe (hortelã marroquina)",
     "oneLine": "Chá de hortelã do Magrebe, gunpowder chinês despejado de altura com hortelã fresca e açúcar — hortelã fresca sobre doçura profunda, refrescante mesmo quente.",
     "oxidation": "cerca de 5% (base verde)",
     "ratioNote": "4 g para 200 ml; punhado de hortelã e açúcar a gosto",

@@ -910,7 +910,7 @@ window.TEAFaiDataMs = (function () {
     "keywords": "Yu'an Luyuan Hubei yellow tea temple tea"
   },
   "blend-moroccan-mint": {
-    "name": "Teh Pudina Maghribi",
+    "name": "Maghrib (Pudina dari Morocco)",
     "oneLine": "Teh pudina Maghreb, gunpowder China dituang dari ketinggian dengan pudina segar dan gula — pudina sejuk di atas kemanisan pekat, menyegarkan walaupun panas.",
     "oxidation": "kira-kira 5% (asas hijau)",
     "ratioNote": "4 g untuk 200 ml; segenggam pudina dan gula mengikut rasa",
