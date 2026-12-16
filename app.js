@@ -3008,6 +3008,13 @@
       { id: "dark-shou", reason: "rel.family", label: "대비되는 보이 숙차" },
       { id: "dark-xiaofa-tuo", reason: "rel.family", label: "압착 보이차" },
       { id: "dark-laochatou", reason: "rel.family", label: "악퇴 부산물" }
+    ],
+    /* 차나무꽃 — 같은 차나무의 잎, 닮은 동백꽃, 잎 아닌 부분으로 우리는 커피잎·카카오 */
+    "etc-tea-flower": [
+      { id: "green-longjing", reason: "rel.family", label: "같은 차나무의 잎" },
+      { id: "herb-camellia", reason: "rel.family", label: "닮은 동백꽃" },
+      { id: "etc-coffee-leaf", reason: "rel.family", label: "잎 아닌 부분으로 우림" },
+      { id: "etc-cacao", reason: "rel.family", label: "같은 기타 계열" }
     ]
   };
   var REL_GENERIC = {
