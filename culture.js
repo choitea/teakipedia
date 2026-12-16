@@ -5092,6 +5092,10 @@ window.TEAFaiCulture = [
      "p": "للخزف سطح أملس غير ماص، فلا يبقى شيء من الشاي السابق في الفنجان التالي — إنه المادة الأكثر تسامحاً لمبتدئ يحضّر أنواعاً كثيرة من الشاي في إناء واحد. يتيح لك الزجاج مشاهدة لون السائل والأوراق وهي تتفتح، متعة مع الشايات الخضراء وشايات الزهور، لكنه يفقد الحرارة بسرعة فيبرد الشاي سريعاً. أما الشايات التي تناسبهما: فالخزف لا يسرق أي عطر، لذا فهو آمن لكل شيء، من الشايات الخضراء والبيضاء والصفراء الرقيقة إلى الشاي الأسود والأولونغ. والزجاج في أفضل حالاته مع الشايات الخضراء والبيضاء وشايات الزهور، حيث مشاهدة الأوراق وهي تتفتح واللون وهو يتطور هي نصف المتعة؛ أما احتفاظه الضعيف بالحرارة فيجعله أقل ملاءمة للأولونغ والشايات الداكنة، التي تحتاج إلى أن يبقى الماء ساخناً."
     },
     {
+     "h": "المادة تغيّر النكهة — الخزف الصلب والفخار",
+     "p": "حتى بين أنواع الخزف، تحدد السماكة ودرجة حرارة الحرق مدى احتفاظ الإناء بالحرارة. الأواني الرقيقة المحروقة بشدة مثل الخزف الصلب والبورسلين والإيستون خفيفة، لكن الحرارة تتسرب منها بسرعة فيبرد الشاي سريعًا. وهذا يناسب الشاي الذي يُنقع قصيرًا بدرجات حرارة منخفضة، كالشاي الأخضر أو الأولونغ خفيف الأكسدة، إذ تزداد رائحته وضوحًا عندما يبرد قليلًا. أما الفخار السميك الثقيل والخزف الحجري والسيراميك فيحتفظ بالحرارة طويلًا ويبقي الشاي ساخنًا، فيناسب الشاي الأسود القوي بالماء المغلي، والأولونغ عالي الأكسدة شديد التحميص، وشاي البوير. كلما احتاج الشاي إلى حرارة استخلاص عالية لمدة أطول كان الإناء السميك أفضل، وكلما احتاج إلى نقع رقيق بحرارة منخفضة كان الإناء الرقيق أفضل."
+    },
+    {
      "h": "المادة تغيّر النكهة — طين زيشا والحديد",
      "p": "طين زيشا يمتص العطر ولذا ينتمي إلى عائلة شاي واحدة؛ وقوة الحديد في غلي الماء. في النهاية، لكل مادة وظيفتها: حياد الخزف ينقل النكهة بأمانة، والزجاج يمنح متعة المشاهدة، وزيشا ينمو مع شايه، والحديد يتولى أمر الماء. أي شاي، وفي أي مجلس، هو ما يقرر المادة. يحتفظ زيشا بالحرارة جيداً ويحفظ العطر، لذا يليق أكثر بالشايات التي تُحضَّر ساخنة ومراراً — الأولونغ والشايات الداكنة مثل بوير — أما الشايات الخضراء والبيضاء، التي عبيرها الرقيق هو جوهرها كله، فيأخذ الطين منها الكثير جداً. والحديد ليس في الحقيقة مادة تحضير أصلاً، لكن الماء الطري من غلاية حديدية قاعدة جيدة لعائلات الشاي الست جميعاً؛ وفي إبريق حديدي مبطّن بالمينا يُستخدم للتحضير، الشايات السوداء والداكنة المحضّرة بقوة هي الاختيار الأسلم."
     },
@@ -5162,6 +5166,10 @@ window.TEAFaiCulture = [
      "p": "Porzellan hat eine glatte, nicht saugende Oberfläche, sodass nichts vom letzten Tee in der nächsten Tasse zurückbleibt — das nachsichtigste Material für einen Anfänger, der viele Teesorten in einem Gefäß brüht. Glas lässt einen die Farbe des Aufgusses und das Entfalten der Blätter beobachten, eine Freude bei Grüntees und Blütentees, aber es verliert Wärme schnell, und der Tee kühlt rasch ab. Was die passenden Tees betrifft: Porzellan stiehlt kein Aroma, also ist es sicher für alles, von empfindlichem grünen, weißen und gelben Tee bis zu schwarzem Tee und Oolong. Glas ist am besten bei grünen und weißen Tees und Blütentees, wo das Beobachten, wie sich die Blätter öffnen und die Farbe sich entwickelt, die Hälfte der Freude ist; seine schwache Wärmespeicherung macht es zu einer schlechteren Wahl für Oolong und dunkle Tees, die das Wasser heiß brauchen."
     },
     {
+     "h": "Material verändert den Geschmack — Hartporzellan und Steingut",
+     "p": "Auch bei Keramik entscheiden Dicke und Brenntemperatur darüber, wie gut ein Gefäß die Wärme hält. Dünnes, hart gebranntes Geschirr wie Hartporzellan, Porzellan und Eastone ist leicht, verliert die Wärme aber schnell, sodass der Tee rasch abkühlt. Das passt zu Tees, die kurz bei niedriger Temperatur ziehen, etwa Grüntee oder leicht oxidierter Oolong, deren Aroma beim leichten Abkühlen klarer wird. Dickes, schweres Steingut, Steinzeug und Keramik halten die Wärme dagegen lange und halten den Tee heiß. Sie eignen sich für kräftig mit kochendem Wasser gebrühten Schwarztee, stark gerösteten, hoch oxidierten Oolong und Pu-Erh. Je länger ein Tee eine hohe Extraktionstemperatur braucht, desto besser ein dickes Gefäß; je feiner er bei niedriger Temperatur ziehen muss, desto besser ein dünnes."
+    },
+    {
      "h": "Material verändert den Geschmack — Zisha-Ton und Eisen",
      "p": "Zisha-Ton nimmt Aroma auf und gehört daher zu einer Teefamilie; die Stärke des Eisens ist das Wasserkochen. Am Ende hat jedes Material seine eigene Aufgabe: Die Neutralität des Porzellans trägt den Geschmack getreu, Glas gibt die Freude des Zusehens, Zisha wächst mit seinem Tee, und Eisen übernimmt das Wasser. Welcher Tee, in welcher Umgebung, entscheidet das Material. Zisha hält Wärme gut und bewahrt Aroma, also passt es am besten zu Tees, die heiß und oft gebrüht werden — Oolong und dunkle Tees wie Puerh —, während bei grünen und weißen Tees, deren zarter Duft der ganze Punkt ist, der Ton zu viel davon wegnimmt. Eisen ist eigentlich gar kein Brühmaterial, aber das weiche Wasser aus einem Eisenkessel ist eine gute Basis für alle sechs Teefamilien; in einer emaillierten Eisenkanne, die zum Brühen benutzt wird, sind stark gebrühte schwarze und dunkle Tees die sicherste Wahl."
     },
@@ -5230,6 +5238,10 @@ window.TEAFaiCulture = [
     {
      "h": "Material changes the flavour — porcelain and glass",
      "p": "Porcelain has a smooth, non-absorbent surface, so nothing of the last tea lingers in the next cup — the most forgiving material for a beginner brewing many kinds of tea in one vessel. Glass lets you watch the liquor's colour and the leaves unfurl, a pleasure with green teas and flowering teas, but it loses heat quickly and the tea cools fast. As for which teas suit them: porcelain steals no aroma, so it is safe for everything from delicate green, white and yellow teas to black tea and oolong. Glass is at its best with green and white teas and flowering teas, where watching the leaves open and the colour develop is half the pleasure; its weak heat retention makes it a poorer match for oolong and dark teas, which need the water to stay hot."
+    },
+    {
+     "h": "Material changes the flavour — hard porcelain and earthenware",
+     "p": "Even among ceramics, thickness and firing temperature decide how well a vessel holds heat. Thin, hard-fired ware such as hard porcelain, porcelain and Eastone is light, but heat escapes quickly and the tea cools fast. That suits teas brewed briefly at lower temperatures, like green tea or lightly oxidised oolong, whose aroma sharpens as the liquor cools a little. Thick, heavy earthenware, stoneware and ceramic, by contrast, hold heat for a long time and keep the tea hot. They suit black tea brewed strong with boiling water, heavily roasted, highly oxidised oolong, and pu-erh. The longer a tea needs high extraction temperature, the better a thick vessel; the more delicately it must be brewed at low temperature, the better a thin one."
     },
     {
      "h": "Material changes the flavour — zisha clay and iron",
@@ -5306,6 +5318,10 @@ window.TEAFaiCulture = [
      "p": "La porcelana tiene una superficie lisa y no absorbente, así que nada del último té queda en la siguiente taza: el material más indulgente para un principiante que prepara muchos tipos de té en un solo recipiente. El vidrio permite ver el color del licor y cómo se despliegan las hojas, un placer con los tés verdes y los tés florecientes, pero pierde calor rápidamente y el té se enfría pronto. En cuanto a qué tés les convienen: la porcelana no roba aroma alguno, así que es segura para todo, desde los delicados tés verdes, blancos y amarillos hasta el té negro y el oolong. El vidrio está en su mejor momento con los tés verdes y blancos y los tés florecientes, donde ver cómo se abren las hojas y se desarrolla el color es la mitad del placer; su débil retención del calor lo hace menos adecuado para el oolong y los tés oscuros, que necesitan que el agua se mantenga caliente."
     },
     {
+     "h": "El material cambia el sabor — porcelana dura y cerámica",
+     "p": "Incluso entre cerámicas, el grosor y la temperatura de cocción deciden cuánto calor conserva una vasija. La vajilla fina y dura, como la porcelana dura, la porcelana y el Eastone, es ligera, pero el calor se escapa rápido y el té se enfría pronto. Eso conviene a los tés que se infusionan poco tiempo a baja temperatura, como el té verde o el oolong ligeramente oxidado, cuyo aroma se aclara al enfriarse un poco. En cambio, la cerámica gruesa y pesada, el gres y la loza retienen el calor mucho tiempo y mantienen el té caliente. Convienen al té negro fuerte con agua hirviendo, al oolong muy oxidado y tostado, y al pu-erh. Cuanto más tiempo necesite un té una temperatura alta de extracción, mejor una vasija gruesa; cuanto más delicada y fría sea su infusión, mejor una fina."
+    },
+    {
      "h": "El material cambia el sabor — arcilla zisha y hierro",
      "p": "La arcilla zisha absorbe el aroma y por eso pertenece a una sola familia de té; la fortaleza del hierro es hervir el agua. Al final, cada material tiene su propio trabajo: la neutralidad de la porcelana transmite el sabor con fidelidad, el vidrio da el placer de mirar, la zisha crece con su té y el hierro se encarga del agua. Qué té, en qué contexto, decide el material. La zisha retiene bien el calor y guarda el aroma, así que combina mejor con los tés que se preparan calientes y a menudo — el oolong y los tés oscuros como el puerh —, mientras que para los tés verdes y blancos, cuyo delicado perfume lo es todo, la arcilla se lleva demasiado de él. El hierro no es en realidad un material de preparación, pero el agua blanda de un hervidor de hierro es una buena base para las seis familias del té; en una olla de hierro revestida de esmalte usada para preparar, los tés negros y oscuros preparados fuertes son la combinación más segura."
     },
@@ -5374,6 +5390,10 @@ window.TEAFaiCulture = [
     {
      "h": "La matière change le goût — porcelaine et verre",
      "p": "La porcelaine a une surface lisse et non absorbante, donc rien du dernier thé ne reste dans la tasse suivante — la matière la plus indulgente pour un débutant qui infuse de nombreux types de thé dans un seul récipient. Le verre laisse regarder la couleur de la liqueur et les feuilles se déployer, un plaisir avec les thés verts et les thés en fleurs, mais il perd vite sa chaleur et le thé refroidit rapidement. Quant aux thés qui leur conviennent : la porcelaine ne vole aucun parfum, elle est donc sûre pour tout, des délicats thés verts, blancs et jaunes au thé noir et à l'oolong. Le verre donne le meilleur de lui-même avec les thés verts et blancs et les thés en fleurs, où regarder les feuilles s'ouvrir et la couleur se développer est la moitié du plaisir ; sa faible rétention de la chaleur en fait un moins bon compagnon pour l'oolong et les thés sombres, qui ont besoin que l'eau reste chaude."
+    },
+    {
+     "h": "La matière change le goût — porcelaine dure et faïence",
+     "p": "Même parmi les céramiques, l'épaisseur et la température de cuisson décident de la capacité d'un récipient à garder la chaleur. La vaisselle fine et dure, comme la porcelaine dure, la porcelaine et l'Eastone, est légère, mais la chaleur s'en échappe vite et le thé refroidit rapidement. Cela convient aux thés infusés brièvement à basse température, comme le thé vert ou l'oolong légèrement oxydé, dont l'arôme se précise en refroidissant un peu. À l'inverse, la faïence épaisse et lourde, le grès et la céramique gardent la chaleur longtemps et maintiennent le thé chaud. Ils conviennent au thé noir fort à l'eau bouillante, à l'oolong très oxydé et torréfié, et au pu-erh. Plus un thé exige une température d'extraction élevée et durable, mieux vaut un récipient épais ; plus son infusion doit être délicate et fraîche, mieux vaut un récipient fin."
     },
     {
      "h": "La matière change le goût — argile zisha et fer",
@@ -5446,6 +5466,10 @@ window.TEAFaiCulture = [
      "p": "चीनी मिट्टी की सतह चिकनी और गैर-अवशोषक होती है, इसलिए पिछली चाय का कुछ भी अगले कप में नहीं रहता — एक ही बर्तन में कई तरह की चाय बनाने वाले शुरुआती के लिए सबसे क्षमाशील सामग्री। काँच आपको चाय के पानी का रंग और पत्तियों को खुलते हुए देखने देता है, हरी चायों और फूलों वाली चायों के साथ एक आनंद, लेकिन यह गर्मी जल्दी खो देता है और चाय तेज़ी से ठंडी हो जाती है। जहाँ तक बात है कि कौन सी चायें इनके लिए उपयुक्त हैं: चीनी मिट्टी कोई खुशबू नहीं चुराती, इसलिए नाज़ुक हरी, सफ़ेद और पीली चायों से लेकर काली चाय और ऊलोंग तक सबके लिए सुरक्षित है। काँच हरी और सफ़ेद चायों तथा फूलों वाली चायों के साथ सबसे अच्छा रहता है, जहाँ पत्तियों को खुलते और रंग को गहराते देखना ही आधा आनंद है; इसकी कमज़ोर गर्मी-रोक क्षमता इसे ऊलोंग और डार्क चायों के लिए कम उपयुक्त बनाती है, जिन्हें पानी का गर्म रहना ज़रूरी होता है।"
     },
     {
+     "h": "सामग्री स्वाद बदलती है — हार्ड पॉर्सलेन और मिट्टी के बर्तन",
+     "p": "चीनी मिट्टी के बर्तनों में भी मोटाई और पकाने का तापमान तय करता है कि बर्तन कितनी गर्मी रोकता है। हार्ड पॉर्सलेन, पॉर्सलेन और ईस्टोन जैसे पतले, कठोर बर्तन हल्के होते हैं, लेकिन गर्मी जल्दी निकल जाती है और चाय शीघ्र ठंडी हो जाती है। यह उन चायों के लिए उपयुक्त है जो कम तापमान पर थोड़ी देर भिगोई जाती हैं, जैसे हरी चाय या हल्की ऑक्सीकृत ऊलोंग, जिनकी सुगंध थोड़ा ठंडा होने पर स्पष्ट होती है। इसके विपरीत, मोटे भारी मिट्टी के बर्तन, स्टोनवेयर और सेरामिक लंबे समय तक गर्मी रोकते हैं और चाय को गर्म रखते हैं। ये उबलते पानी से बनी कड़ी काली चाय, अधिक भुनी व अधिक ऑक्सीकृत ऊलोंग और पू-एर के लिए उपयुक्त हैं। जिस चाय को लंबे समय तक उच्च तापमान चाहिए, उसके लिए मोटा बर्तन बेहतर है; जिसे कम तापमान पर नाज़ुक ढंग से बनाना हो, उसके लिए पतला बर्तन।"
+    },
+    {
      "h": "सामग्री स्वाद बदलती है — ज़िशा मिट्टी और लोहा",
      "p": "ज़िशा मिट्टी खुशबू सोखती है और इसलिए चाय के एक ही परिवार से संबंधित है; लोहे की ताकत पानी उबालना है। अंत में, हर सामग्री का अपना काम है: चीनी मिट्टी की तटस्थता स्वाद को वफ़ादारी से ले जाती है, काँच देखने का आनंद देता है, ज़िशा अपनी चाय के साथ बढ़ती है, और लोहा पानी की ज़िम्मेदारी लेता है। कौन सी चाय, किस माहौल में, यही सामग्री तय करती है। ज़िशा गर्मी अच्छी तरह रोकती है और खुशबू बनाए रखती है, इसलिए यह उन चायों के साथ सबसे अच्छी जोड़ी बनाती है जो गर्म और बार-बार बनाई जाती हैं — ऊलोंग और पुएर जैसी डार्क चायें — जबकि हरी और सफ़ेद चायों के लिए, जिनकी नाज़ुक खुशबू ही सब कुछ है, मिट्टी उसका बहुत ज़्यादा हिस्सा सोख लेती है। लोहा असल में बनाने की सामग्री है ही नहीं, लेकिन लोहे की केतली का नरम पानी सभी छह चाय-परिवारों के लिए अच्छा आधार है; एनामेल-लाइन वाली लोहे की केतली में चाय बनानी हो तो तेज़ बनाई गई काली और डार्क चायें सबसे सुरक्षित मेल हैं।"
     },
@@ -5516,6 +5540,10 @@ window.TEAFaiCulture = [
      "p": "Porselen memiliki permukaan halus dan tidak menyerap, sehingga tidak ada sisa teh sebelumnya yang tertinggal di cangkir berikutnya — bahan yang paling memaafkan bagi pemula yang menyeduh banyak jenis teh dalam satu wadah. Kaca memungkinkan Anda menyaksikan warna cairan dan daun yang mengembang, sebuah kenikmatan dengan teh hijau dan teh bunga mekar, tetapi kaca cepat kehilangan panas dan teh cepat dingin. Adapun teh apa yang cocok untuk keduanya: porselen tidak mencuri aroma apa pun, jadi aman untuk segala teh, dari teh hijau, putih, dan kuning yang lembut hingga teh hitam dan oolong. Kaca paling baik dengan teh hijau dan putih serta teh bunga mekar, di mana menyaksikan daun membuka dan warna berkembang adalah separuh kenikmatannya; daya tahan panasnya yang lemah membuatnya kurang cocok untuk oolong dan teh gelap, yang membutuhkan air tetap panas."
     },
     {
+     "h": "Bahan mengubah rasa — porselen keras dan gerabah",
+     "p": "Bahkan di antara keramik, ketebalan dan suhu pembakaran menentukan seberapa baik wadah menahan panas. Peralatan tipis yang dibakar keras seperti porselen keras, porselen, dan Eastone memang ringan, tetapi panas cepat hilang sehingga teh cepat dingin. Itu cocok untuk teh yang diseduh sebentar pada suhu rendah, seperti teh hijau atau oolong teroksidasi ringan, yang aromanya makin jelas saat sedikit mendingin. Sebaliknya, gerabah, stoneware, dan keramik yang tebal dan berat menahan panas lama dan menjaga teh tetap panas. Cocok untuk teh hitam pekat dengan air mendidih, oolong teroksidasi tinggi yang dipanggang kuat, dan pu-erh. Semakin lama teh membutuhkan suhu ekstraksi tinggi, semakin baik wadah tebal; semakin lembut dan rendah suhu seduhannya, semakin baik wadah tipis."
+    },
+    {
      "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
      "p": "Tanah liat zisha menyerap aroma sehingga ia milik satu keluarga teh; kekuatan besi adalah merebus air. Pada akhirnya, setiap bahan memiliki tugasnya sendiri: netralitas porselen menyampaikan rasa dengan setia, kaca memberi kenikmatan menyaksikan, zisha tumbuh bersama tehnya, dan besi mengurus airnya. Teh apa, dalam suasana apa, yang menentukan bahannya. Zisha menahan panas dengan baik dan menyimpan aroma, jadi paling cocok dengan teh yang diseduh panas dan sering — oolong dan teh gelap seperti puerh — sementara untuk teh hijau dan putih, yang aroma lembutnya adalah inti utamanya, tanah liat ini menyerap terlalu banyak darinya. Besi sebenarnya bukan bahan penyeduh sama sekali, tetapi air lembut dari ketel besi adalah dasar yang baik untuk keenam keluarga teh; dalam panci besi berlapis enamel yang digunakan untuk menyeduh, teh hitam dan teh gelap yang diseduh pekat adalah padanan paling aman."
     },
@@ -5584,6 +5612,10 @@ window.TEAFaiCulture = [
     {
      "h": "Il materiale cambia il sapore — porcellana e vetro",
      "p": "La porcellana ha una superficie liscia e non assorbente, così nulla del tè precedente resta nella tazza successiva — il materiale più indulgente per un principiante che prepara molti tipi di tè in un unico recipiente. Il vetro permette di osservare il colore del liquore e le foglie che si dispiegano, un piacere con i tè verdi e i tè fioriti, ma perde calore rapidamente e il tè si raffredda in fretta. Quanto a quali tè vi si adattino: la porcellana non ruba aroma, quindi è sicura per tutto, dai delicati tè verde, bianco e giallo al tè nero e all'oolong. Il vetro dà il meglio con tè verde e bianco e tè fioriti, dove osservare le foglie aprirsi e il colore svilupparsi è metà del piacere; la sua debole ritenzione del calore lo rende meno adatto a oolong e tè scuri, che richiedono che l'acqua resti calda."
+    },
+    {
+     "h": "Il materiale cambia il sapore — porcellana dura e terracotta",
+     "p": "Anche tra le ceramiche, spessore e temperatura di cottura decidono quanto un recipiente trattiene il calore. Il vasellame sottile e duro, come porcellana dura, porcellana ed Eastone, è leggero, ma il calore sfugge in fretta e il tè si raffredda presto. Questo si addice ai tè infusi brevemente a bassa temperatura, come il tè verde o l'oolong leggermente ossidato, il cui aroma si fa più nitido raffreddandosi un poco. Al contrario, terracotta, gres e ceramica spessi e pesanti trattengono il calore a lungo e mantengono il tè caldo. Si addicono al tè nero forte con acqua bollente, all'oolong molto ossidato e tostato e al pu-erh. Più a lungo un tè richiede una temperatura di estrazione alta, meglio un recipiente spesso; più delicata e fresca deve essere l'infusione, meglio uno sottile."
     },
     {
      "h": "Il materiale cambia il sapore — argilla zisha e ferro",
@@ -5660,6 +5692,10 @@ window.TEAFaiCulture = [
      "p": "磁器は表面が滑らかで吸収しないため、前の茶の風味が次の一杯に残りません。一つの器で多種のお茶を淹れる初心者にとって最も扱いやすい素材です。ガラスは茶の色や茶葉が開く様子を眺める楽しみがあり、緑茶や花茶によく合いますが、熱を逃がしやすく、茶が冷めやすいのが弱点です。どんなお茶に合うかというと、磁器は香りを奪わないので、繊細な緑茶・白茶・黄茶から紅茶や烏龍茶まで、安心して使えます。ガラスは緑茶・白茶、そして花茶（工芸茶）に最適で、茶葉が開き色づく様子を眺めることが楽しみの半分です。ただし保温性が弱いため、お湯の熱を保ちたい烏龍茶や黒茶にはあまり向きません。"
     },
     {
+     "h": "素材が味を変える——硬質白磁と陶器",
+     "p": "同じ陶磁器でも、厚みと焼成温度によって熱を保つ力は変わります。硬質白磁・磁器・イーストン（Eastone）のような薄く硬く焼かれた器は軽い反面、熱が逃げやすく茶がすぐ冷めます。そのため、低温で短く淹れる緑茶や、発酵の浅い軽発酵烏龍茶のように、少し冷めることで香りが際立つ茶に向いています。逆に陶器・ストーンウェア・セラミックのような厚く重い器は熱を長く保ち、茶が冷めにくくなります。熱湯で濃く淹れる紅茶、焙煎の強い強発酵烏龍茶、プーアル茶に合います。抽出温度を高く長く保つ必要のある茶ほど厚い器が、低温で繊細に淹れる茶ほど薄い器が有利です。"
+    },
+    {
      "h": "素材が味を変える——紫砂と鉄",
      "p": "紫砂は香りを吸収するため、一つの茶の系統に専用にします。鉄の強みは水を沸かすことです。結局、素材にはそれぞれの役割があります。風味を忠実に伝える磁器の中立性、眺める楽しみのガラス、茶とともに育つ紫砂、水を担う鉄。どの茶を、どんな場で飲むかが、素材を決めます。紫砂は保温性が高く香りを保つため、高温で何度も淹れるお茶——烏龍茶やプーアル茶などの黒茶——に最もよく合います。一方、繊細な香りこそ命の緑茶や白茶では、粘土が香りを奪いすぎてしまいます。鉄は厳密には淹れるための素材ではありませんが、鉄瓶で沸かしたまろやかなお湯は、六大茶類すべての良い土台になります。ほうろう引きの鉄器で淹れる場合は、濃く淹れた紅茶や黒茶が最も無難です。"
     },
@@ -5728,6 +5764,10 @@ window.TEAFaiCulture = [
     {
      "h": "재질이 맛을 바꾼다 — 자기와 유리",
      "p": "자기는 표면이 매끄럽고 향을 흡수하지 않아 어떤 차를 우렸는지 맛에 남지 않습니다. 그래서 여러 차를 한 다구로 즐기는 입문자에게 가장 무난합니다. 유리는 찻물의 수색과 잎이 펼쳐지는 모습을 눈으로 즐길 수 있어 녹차나 꽃차에 잘 어울리지만, 보온이 약해 차가 빨리 식는 편입니다. 어울리는 차로 보면, 자기는 향을 빼앗지 않아 녹차·백차·황차처럼 향이 섬세한 차부터 홍차와 우롱차까지 모든 차에 무난합니다. 유리는 잎이 펼쳐지는 모습과 수색을 눈으로 즐기는 녹차와 백차, 꽃차에 특히 좋고, 보온이 약한 만큼 뜨거운 물을 유지해야 하는 우롱차와 흑차에는 아쉽습니다."
+    },
+    {
+     "h": "재질이 맛을 바꾼다 — 경질백자와 도기",
+     "p": "같은 자기라도 두께와 구운 온도에 따라 열을 머금는 힘이 다릅니다. 경질백자·포셀린·이스톤처럼 얇고 단단하게 구운 그릇은 가벼운 대신 열이 빨리 빠져나가 찻물이 금세 식습니다. 그래서 낮은 온도로 짧게 우리는 녹차나 발효가 옅은 경발효 우롱차처럼, 조금 식으면서 향이 또렷해지는 차에 잘 맞습니다. 반대로 도기·스톤웨어·세라믹처럼 두껍고 묵직한 그릇은 열을 오래 붙들어 찻물이 쉽게 식지 않습니다. 뜨거운 물로 진하게 우려내는 홍차, 배화가 강한 강발효 우롱차, 보이차에 어울립니다. 추출 온도를 높게 오래 유지해야 하는 차일수록 두꺼운 그릇이, 온도를 낮춰 섬세하게 우려야 하는 차일수록 얇은 그릇이 유리합니다."
     },
     {
      "h": "재질이 맛을 바꾼다 — 자사와 철",
@@ -5804,6 +5844,10 @@ window.TEAFaiCulture = [
      "p": "Porselin mempunyai permukaan licin dan tidak menyerap, jadi tiada apa daripada teh terakhir kekal dalam cawan berikutnya — bahan paling memaafkan untuk pemula yang membancuh banyak jenis teh dalam satu bekas. Kaca membolehkan anda melihat warna air teh dan daun mengembang, suatu keseronokan dengan teh hijau dan teh bunga, tetapi ia kehilangan haba dengan cepat dan teh cepat sejuk. Adapun teh apa yang sesuai dengannya: porselin tidak mencuri sebarang aroma, jadi ia selamat untuk segala-galanya, daripada teh hijau, putih dan kuning yang halus kepada teh hitam dan oolong. Kaca paling baik dengan teh hijau dan putih serta teh bunga, di mana melihat daun terbuka dan warna berkembang adalah separuh daripada keseronokannya; pengekalan habanya yang lemah menjadikannya kurang sesuai untuk oolong dan teh gelap, yang memerlukan air kekal panas."
     },
     {
+     "h": "Bahan mengubah rasa — porselin keras dan tembikar",
+     "p": "Dalam kalangan seramik sekalipun, ketebalan dan suhu pembakaran menentukan sejauh mana bekas menahan haba. Peralatan nipis yang dibakar keras seperti porselin keras, porselin dan Eastone memang ringan, tetapi haba cepat hilang dan teh cepat sejuk. Itu sesuai untuk teh yang direndam sebentar pada suhu rendah, seperti teh hijau atau oolong teroksida ringan, yang aromanya makin jelas apabila sedikit sejuk. Sebaliknya, tembikar, stoneware dan seramik yang tebal dan berat menahan haba lama dan mengekalkan teh panas. Sesuai untuk teh hitam pekat dengan air mendidih, oolong teroksida tinggi yang dipanggang kuat, dan pu-erh. Semakin lama teh memerlukan suhu pengekstrakan tinggi, semakin baik bekas tebal; semakin lembut dan rendah suhu rendamannya, semakin baik bekas nipis."
+    },
+    {
      "h": "Bahan mengubah rasa — tanah liat zisha dan besi",
      "p": "Tanah liat zisha menyerap aroma dan kerana itu milik satu keluarga teh; kekuatan besi ialah mendidihkan air. Akhirnya, setiap bahan ada tugasnya sendiri: keberkecualian porselin menyampaikan rasa dengan setia, kaca memberi keseronokan melihat, zisha membesar bersama tehnya, dan besi mengurus air. Teh apa, dalam suasana apa, menentukan bahan. Zisha menahan haba dengan baik dan menyimpan aroma, jadi ia paling sesuai dengan teh yang dibancuh panas dan kerap — oolong dan teh gelap seperti puerh — manakala bagi teh hijau dan putih, yang aroma halusnya adalah keseluruhan tujuannya, tanah liat ini mengambil terlalu banyak daripadanya. Besi sebenarnya bukan bahan membancuh langsung, tetapi air lembut daripada cerek besi adalah asas yang baik untuk keenam-enam keluarga teh; dalam periuk besi bersalut enamel yang digunakan untuk membancuh, teh hitam dan teh gelap yang dibancuh pekat adalah padanan paling selamat."
     },
@@ -5872,6 +5916,10 @@ window.TEAFaiCulture = [
     {
      "h": "Материал меняет вкус — фарфор и стекло",
      "p": "У фарфора гладкая, не впитывающая поверхность, поэтому от прошлого чая в следующей чашке ничего не остаётся — самый снисходительный материал для новичка, заваривающего много видов чая в одном сосуде. Стекло позволяет наблюдать цвет настоя и то, как разворачиваются листья, — удовольствие с зелёными чаями и распускающимися цветочными чаями, но оно быстро теряет тепло, и чай быстро остывает. Что до того, каким чаям они подходят: фарфор не крадёт аромат, поэтому безопасен для всего — от нежных зелёных, белых и жёлтых чаёв до чёрного чая и улуна. Стекло лучше всего проявляет себя с зелёными и белыми чаями и распускающимися цветочными чаями, где наблюдение за тем, как раскрываются листья и развивается цвет, — половина удовольствия; его слабое удержание тепла делает его худшей парой для улуна и тёмных чаёв, которым нужно, чтобы вода оставалась горячей."
+    },
+    {
+     "h": "Материал меняет вкус — твёрдый фарфор и керамика",
+     "p": "Даже среди керамики толщина и температура обжига определяют, насколько хорошо сосуд держит тепло. Тонкая твёрдая посуда — твёрдый фарфор, фарфор и Eastone — лёгкая, но тепло уходит быстро, и чай скоро остывает. Это подходит чаям, которые заваривают недолго при низкой температуре, например зелёному чаю или слабо окисленному улуну, чей аромат становится яснее при лёгком остывании. Напротив, толстая тяжёлая керамика, каменная керамика и фаянс долго держат тепло и сохраняют чай горячим. Они подходят крепкому чёрному чаю на кипятке, сильно прожаренному высокоокисленному улуну и пуэру. Чем дольше чаю нужна высокая температура экстракции, тем лучше толстый сосуд; чем деликатнее и холоднее заваривание, тем лучше тонкий."
     },
     {
      "h": "Материал меняет вкус — глина цзыша и железо",
@@ -5944,6 +5992,10 @@ window.TEAFaiCulture = [
      "p": "พอร์ซเลนมีพื้นผิวเรียบและไม่ดูดซับ ดังนั้นชาถ้วยก่อนหน้าจะไม่ทิ้งอะไรไว้ในถ้วยถัดไป — เป็นวัสดุที่ให้อภัยมากที่สุดสำหรับผู้เริ่มต้นที่ชงชาหลายชนิดในภาชนะใบเดียว แก้วให้คุณชมสีของน้ำชาและใบชาที่คลี่ตัวได้ เป็นความเพลิดเพลินกับชาเขียวและชาดอกไม้ แต่แก้วสูญเสียความร้อนเร็วและชาจะเย็นลงอย่างรวดเร็ว ส่วนชาชนิดใดเหมาะกับวัสดุเหล่านี้: พอร์ซเลนไม่แย่งกลิ่นหอม จึงใช้ได้อย่างปลอดภัยตั้งแต่ชาเขียว ชาขาว และชาเหลืองที่บอบบาง ไปจนถึงชาดำและชาอู่หลง แก้วเหมาะที่สุดกับชาเขียว ชาขาว และชาดอกไม้บาน ที่ซึ่งการชมใบชาคลี่ตัวและสีของน้ำชาที่ค่อย ๆ เข้มขึ้นคือครึ่งหนึ่งของความเพลิดเพลิน แต่การเก็บความร้อนที่อ่อนของแก้วทำให้มันไม่ค่อยเข้ากับชาอู่หลงและชาหมัก ที่ต้องการให้น้ำร้อนอยู่เสมอ"
     },
     {
+     "h": "วัสดุเปลี่ยนรสชาติ — พอร์ซเลนแข็งและเครื่องปั้นดินเผา",
+     "p": "แม้ในหมู่เซรามิก ความหนาและอุณหภูมิการเผาก็ตัดสินว่าภาชนะเก็บความร้อนได้ดีเพียงใด ภาชนะบางและแข็งอย่างพอร์ซเลนแข็ง พอร์ซเลน และอีสต์โทนนั้นเบา แต่ความร้อนหนีเร็ว ชาจึงเย็นไว เหมาะกับชาที่ชงสั้น ๆ ที่อุณหภูมิต่ำ เช่น ชาเขียวหรืออู่หลงออกซิไดซ์น้อย ซึ่งกลิ่นชัดขึ้นเมื่อเย็นลงเล็กน้อย ในทางตรงกันข้าม เครื่องปั้นดินเผา สโตนแวร์ และเซรามิกที่หนาและหนักจะเก็บความร้อนได้นานและทำให้ชาร้อนอยู่เสมอ เหมาะกับชาดำเข้มข้นที่ชงด้วยน้ำเดือด อู่หลงออกซิไดซ์สูงที่คั่วหนัก และผู่เอ๋อร์ ยิ่งชาต้องการอุณหภูมิสกัดสูงเป็นเวลานาน ภาชนะหนายิ่งดี ยิ่งต้องชงอย่างละเอียดอ่อนที่อุณหภูมิต่ำ ภาชนะบางยิ่งดี"
+    },
+    {
      "h": "วัสดุเปลี่ยนรสชาติ — ดินจื่อซาและเหล็ก",
      "p": "ดินจื่อซาดูดซับกลิ่นหอม จึงควรเป็นของชาตระกูลเดียว ส่วนจุดแข็งของเหล็กคือการต้มน้ำ ท้ายที่สุด วัสดุแต่ละชนิดมีงานของตัวเอง ความเป็นกลางของพอร์ซเลนถ่ายทอดรสชาติอย่างซื่อตรง แก้วให้ความเพลิดเพลินในการชม ดินจื่อซาเติบโตไปพร้อมกับชาของมัน และเหล็กรับหน้าที่ดูแลน้ำ ชาชนิดใด ในบรรยากาศแบบใด คือสิ่งที่ตัดสินวัสดุ ดินจื่อซาเก็บความร้อนได้ดีและรักษากลิ่นหอม จึงเข้ากันได้ดีที่สุดกับชาที่ชงร้อนและชงบ่อย ๆ — ชาอู่หลงและชาหมักอย่างผู่เอ๋อร์ — ขณะที่สำหรับชาเขียวและชาขาว ซึ่งกลิ่นหอมอันละเอียดอ่อนคือหัวใจสำคัญ ดินจะดูดกลิ่นนั้นไปมากเกินไป เหล็กไม่ใช่วัสดุสำหรับชงชาโดยแท้จริง แต่น้ำอ่อนจากกาต้มน้ำเหล็กเป็นพื้นฐานที่ดีสำหรับชาทั้งหกตระกูล หากใช้หม้อเหล็กเคลือบอีนาเมลในการชง ชาดำและชาหมักที่ชงเข้มคือคู่ที่ปลอดภัยที่สุด"
     },
@@ -6012,6 +6064,10 @@ window.TEAFaiCulture = [
     {
      "h": "Malzeme tadı değiştirir — porselen ve cam",
      "p": "Porselenin pürüzsüz, emici olmayan bir yüzeyi vardır; böylece bir önceki çaydan hiçbir şey sonraki fincana kalmaz — tek bir kapta birçok çay türü demleyen bir başlangıç için en bağışlayıcı malzemedir. Cam, çayın rengini ve yaprakların açılışını izlemenizi sağlar; yeşil çaylar ve çiçek çaylarıyla bir zevktir, ama ısıyı çabuk kaybeder ve çay hızla soğur. Hangi çaylara uygun olduklarına gelince: porselen hiçbir aromayı çalmaz, bu yüzden narin yeşil, beyaz ve sarı çaylardan siyah çaya ve oolong'a kadar her şey için güvenlidir. Cam, yaprakların açılışını ve rengin gelişimini izlemenin keyfin yarısı olduğu yeşil ve beyaz çaylar ile çiçek çaylarında en iyisidir; zayıf ısı tutuşu ise suyun sıcak kalması gereken oolong ve koyu çaylarla onu daha zayıf bir eşleşme yapar."
+    },
+    {
+     "h": "Malzeme tadı değiştirir — sert porselen ve toprak kap",
+     "p": "Seramikler arasında bile kalınlık ve pişirme sıcaklığı, bir kabın ısıyı ne kadar tutacağını belirler. Sert porselen, porselen ve Eastone gibi ince ve sert pişirilmiş kaplar hafiftir ama ısı çabuk kaçar ve çay hızla soğur. Bu, düşük sıcaklıkta kısa süre demlenen yeşil çay veya hafif oksitlenmiş oolong gibi, biraz soğuyunca aroması netleşen çaylara uygundur. Buna karşılık kalın ve ağır toprak kap, stoneware ve seramik ısıyı uzun süre tutar ve çayı sıcak tutar. Kaynar suyla sert demlenen siyah çaya, güçlü kavrulmuş yüksek oksitli oolonga ve pu-erh'e uygundur. Bir çay yüksek demleme sıcaklığına ne kadar uzun süre ihtiyaç duyarsa kalın kap o kadar iyidir; demleme ne kadar hassas ve düşük sıcaklıklı olmalıysa ince kap o kadar iyidir."
     },
     {
      "h": "Malzeme tadı değiştirir — zisha kili ve demir",
@@ -6084,6 +6140,10 @@ window.TEAFaiCulture = [
      "p": "Sứ có bề mặt trơn, không thấm hút, nên không có gì của trà trước lưu lại trong chén tiếp theo — chất liệu dễ tính nhất cho người mới bắt đầu pha nhiều loại trà trong cùng một vật dụng. Thủy tinh cho phép bạn ngắm màu nước trà và lá trà bung nở, một niềm vui với trà xanh và trà hoa nở, nhưng nó mất nhiệt nhanh và trà nguội đi nhanh chóng. Còn về loại trà nào phù hợp: sứ không cướp hương thơm, nên an toàn cho mọi loại, từ trà xanh, trà trắng và trà vàng thanh nhã đến hồng trà và ô long. Thủy tinh hợp nhất với trà xanh, trà trắng và trà hoa nở, nơi ngắm lá trà bung nở và màu nước dần đậm lên đã là một nửa niềm vui; khả năng giữ nhiệt kém khiến nó kém hợp với ô long và hắc trà, những loại cần nước luôn nóng."
     },
     {
+     "h": "Chất liệu thay đổi hương vị — sứ cứng và đồ gốm",
+     "p": "Ngay cả trong đồ gốm sứ, độ dày và nhiệt độ nung quyết định khả năng giữ nhiệt của vật chứa. Đồ mỏng nung cứng như sứ cứng, sứ và Eastone thì nhẹ, nhưng nhiệt thoát nhanh nên trà nguội mau. Điều đó hợp với trà hãm ngắn ở nhiệt độ thấp, như trà xanh hay ô long oxy hóa nhẹ, mà hương thơm rõ hơn khi nguội đi một chút. Ngược lại, đồ gốm, stoneware và ceramic dày nặng giữ nhiệt lâu và giữ trà nóng. Hợp với trà đen đậm pha bằng nước sôi, ô long oxy hóa cao rang mạnh và phổ nhĩ. Trà càng cần nhiệt độ chiết xuất cao lâu, vật chứa dày càng tốt; càng cần hãm tinh tế ở nhiệt độ thấp, vật chứa mỏng càng tốt."
+    },
+    {
      "h": "Chất liệu thay đổi hương vị — đất tử sa và sắt",
      "p": "Đất tử sa thấm hút hương thơm nên thuộc về một họ trà duy nhất; thế mạnh của sắt là đun nước. Cuối cùng, mỗi chất liệu có công việc riêng: tính trung tính của sứ truyền tải hương vị một cách trung thực, thủy tinh mang lại niềm vui ngắm nhìn, tử sa lớn lên cùng loại trà của nó, và sắt đảm nhận phần nước. Loại trà nào, trong hoàn cảnh nào, sẽ quyết định chất liệu. Tử sa giữ nhiệt tốt và giữ hương thơm, nên hợp nhất với những loại trà pha nóng và pha nhiều lần — ô long và hắc trà như phổ nhĩ — trong khi với trà xanh và trà trắng, mà hương thơm thanh nhã là tất cả, đất sét lại lấy đi quá nhiều hương ấy. Sắt thực ra không hẳn là chất liệu để pha trà, nhưng nước mềm từ ấm sắt là nền tảng tốt cho cả sáu họ trà; nếu dùng ấm sắt tráng men để pha trà, hồng trà và hắc trà pha đậm là lựa chọn an toàn nhất."
     },
@@ -6152,6 +6212,10 @@ window.TEAFaiCulture = [
     {
      "h": "材質改變味道——瓷同玻璃",
      "p": "瓷嘅表面光滑、唔吸味，所以上一泡茶嘅味道唔會留喺下一杯——對用一件器具沖多種茶嘅新手嚟講，係最寬容嘅材質。玻璃可以畀你欣賞茶湯嘅顏色同茶葉舒展嘅樣子，配綠茶同花茶係一種享受，但佢散熱快，茶好快就凍。至於啱咩茶：瓷唔奪香，由嬌嫩嘅綠茶、白茶、黃茶，到紅茶同烏龍茶，都可以放心用。玻璃最啱綠茶、白茶同花茶，睇住茶葉舒展、茶色慢慢變，本身就係一半樂趣；不過佢保溫弱，同需要水保持高溫嘅烏龍茶同黑茶就唔太夾。"
+    },
+    {
+     "h": "材質改變味道——硬質白瓷同陶器",
+     "p": "同係陶瓷，厚薄同燒成溫度唔同，保溫能力都唔同。硬質白瓷、瓷器、Eastone 呢類薄而堅硬嘅器皿輕便，但熱散得快，茶湯好快凍。因此適合低溫短時間沖嘅綠茶，或者發酵較輕嘅清香型烏龍茶——呢類茶稍為降溫之後香氣反而更清晰。相反，陶器、炻器、陶瓷呢類厚重器皿可以長時間留住熱，茶湯唔易凍，適合用滾水濃泡嘅紅茶、焙火重嘅濃香型烏龍茶同普洱茶。要長時間保持高溫萃取嘅茶啱用厚器，要低溫細膩沖泡嘅茶啱用薄器。"
     },
     {
      "h": "材質改變味道——紫砂同鐵",
@@ -6224,6 +6288,10 @@ window.TEAFaiCulture = [
      "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不会留在下一杯里——对于用一件器具泡多种茶的初学者来说，是最宽容的材质。玻璃可以让你观赏茶汤的颜色和茶叶舒展的样子，配绿茶和花茶是一种享受，但它散热快，茶凉得也快。至于适合什么茶：瓷不夺香，从娇嫩的绿茶、白茶、黄茶，到红茶和乌龙茶，都可以放心使用。玻璃最适合绿茶、白茶和花茶，看着茶叶舒展、茶汤颜色渐变，本身就是一半的乐趣；但它保温性弱，与需要水保持高温的乌龙茶和黑茶不太相配。"
     },
     {
+     "h": "材质改变味道——硬质白瓷与陶器",
+     "p": "同是陶瓷，厚薄与烧成温度不同，保温能力也不同。硬质白瓷、瓷器、Eastone 这类薄而坚硬的器皿轻便，但热量散得快，茶汤很快变凉。因此适合低温短时冲泡的绿茶，或发酵较轻的清香型乌龙茶——这类茶稍稍降温后香气反而更清晰。相反，陶器、炻器、陶瓷这类厚重器皿能长时间留住热量，茶汤不易变凉，适合用沸水浓泡的红茶、焙火重的浓香型乌龙茶和普洱茶。需要长时间保持高温萃取的茶宜用厚器，需要低温细腻冲泡的茶宜用薄器。"
+    },
+    {
      "h": "材质改变味道——紫砂与铁",
      "p": "紫砂吸附香气，所以应该专用于一个茶类；铁的强项是烧水。归根结底，每种材质都有自己的本职：瓷的中立忠实传递风味，玻璃带来观赏的乐趣，紫砂与茶一起成长，铁负责水。喝什么茶、在什么场合，决定了用什么材质。紫砂保温好、留香，所以最适合高温冲泡、反复冲泡的茶——乌龙茶和普洱等黑茶；而绿茶、白茶讲究的正是那股细腻的清香，紫砂却会把香气夺走太多。铁严格说并不算冲泡材质，但铁壶烧出的柔和水质，是六大茶类共同的好基础；若用搪瓷内衬的铁壶直接泡茶，味道浓重的红茶和黑茶是最稳妥的选择。"
     },
@@ -6294,6 +6362,10 @@ window.TEAFaiCulture = [
      "p": "瓷的表面光滑、不吸附，所以上一泡茶的味道不會留在下一杯裡——對於用一件器具泡多種茶的初學者來說，是最寬容的材質。玻璃可以讓你觀賞茶湯的顏色和茶葉舒展的樣子，配綠茶和花茶是一種享受，但它散熱快，茶涼得也快。至於適合什麼茶：瓷不奪香，從嬌嫩的綠茶、白茶、黃茶，到紅茶和烏龍茶，都可以放心使用。玻璃最適合綠茶、白茶和花茶，看著茶葉舒展、茶湯顏色漸變，本身就是一半的樂趣；但它保溫性弱，與需要水保持高溫的烏龍茶和黑茶不太相配。"
     },
     {
+     "h": "材質改變味道——硬質白瓷與陶器",
+     "p": "同是陶瓷，厚薄與燒成溫度不同，保溫能力也不同。硬質白瓷、瓷器、Eastone 這類薄而堅硬的器皿輕便，但熱量散得快，茶湯很快變涼。因此適合低溫短時沖泡的綠茶，或發酵較輕的清香型烏龍茶——這類茶稍稍降溫後香氣反而更清晰。相反，陶器、炻器、陶瓷這類厚重器皿能長時間留住熱量，茶湯不易變涼，適合用沸水濃泡的紅茶、焙火重的濃香型烏龍茶和普洱茶。需要長時間保持高溫萃取的茶宜用厚器，需要低溫細膩沖泡的茶宜用薄器。"
+    },
+    {
      "h": "材質改變味道——紫砂與鐵",
      "p": "紫砂吸附香氣，所以應該專用於一個茶類；鐵的強項是燒水。歸根結底，每種材質都有自己的本職：瓷的中立忠實傳遞風味，玻璃帶來觀賞的樂趣，紫砂與茶一起成長，鐵負責水。喝什麼茶、在什麼場合，決定了用什麼材質。紫砂保溫好、留香，所以最適合高溫沖泡、反覆沖泡的茶——烏龍茶和普洱等黑茶；而綠茶、白茶講究的正是那股細膩的清香，紫砂卻會把香氣奪走太多。鐵嚴格說並不算沖泡材質，但鐵壺燒出的柔和水質，是六大茶類共同的好基礎；若用搪瓷內襯的鐵壺直接泡茶，味道濃重的紅茶和黑茶是最穩妥的選擇。"
     },
@@ -6362,6 +6434,10 @@ window.TEAFaiCulture = [
     {
      "h": "O material muda o sabor — porcelana e vidro",
      "p": "A porcelana tem superfície lisa e não absorvente, de modo que nada do chá anterior permanece na xícara seguinte — o material mais tolerante para um iniciante que prepara muitos tipos de chá em um só recipiente. O vidro permite observar a cor do líquido e as folhas se desdobrarem, um prazer com chás verdes e chás florais, mas perde calor rapidamente e o chá esfria depressa. Quanto a quais chás combinam com eles: a porcelana não rouba aroma, de modo que é segura para tudo, dos delicados chás verde, branco e amarelo ao chá preto e ao oolong. O vidro está no seu melhor com chás verde e branco e chás florais, em que observar as folhas se abrirem e a cor se desenvolver é metade do prazer; sua fraca retenção de calor o torna uma combinação pior para oolong e chás escuros, que precisam que a água permaneça quente."
+    },
+    {
+     "h": "O material muda o sabor — porcelana dura e cerâmica",
+     "p": "Mesmo entre cerâmicas, a espessura e a temperatura de cozedura decidem quanto um recipiente retém o calor. A loiça fina e dura, como porcelana dura, porcelana e Eastone, é leve, mas o calor escapa depressa e o chá arrefece rápido. Isso convém aos chás infundidos brevemente a baixa temperatura, como o chá verde ou o oolong ligeiramente oxidado, cujo aroma se torna mais nítido ao arrefecer um pouco. Pelo contrário, a cerâmica, o grés e a faiança espessos e pesados retêm o calor por muito tempo e mantêm o chá quente. Convêm ao chá preto forte com água a ferver, ao oolong muito oxidado e torrado e ao pu-erh. Quanto mais tempo um chá exigir temperatura de extração alta, melhor um recipiente espesso; quanto mais delicada e fresca for a infusão, melhor um fino."
     },
     {
      "h": "O material muda o sabor — argila zisha e ferro",
@@ -6438,6 +6514,10 @@ window.TEAFaiCulture = [
      "p": "Porcelæn har en glat, ikke-absorberende overflade, så intet af den sidste te bliver i den næste kop — det mest tilgivende materiale for en begynder, der brygger mange slags te i ét kar. Glas lader dig se væskens farve og bladene folde sig ud, en fornøjelse med grønne teer og blomstrende teer, men det mister varme hurtigt, og teen køler hurtigt. Hvad angår, hvilke teer der passer til dem: porcelæn stjæler ingen aroma, så det er sikkert til alt fra sarte grønne, hvide og gule teer til sort te og oolong. Glas er bedst med grønne og hvide teer og blomstrende teer, hvor at se bladene åbne sig og farven udvikle sig er halvdelen af fornøjelsen; dets svage varmebevarelse gør det til et dårligere match til oolong og mørke teer, som har brug for, at vandet forbliver varmt."
     },
     {
+     "h": "Materiale ændrer smagen — hårdt porcelæn og stentøj",
+     "p": "Selv blandt keramik afgør tykkelse og brændingstemperatur, hvor godt et kar holder på varmen. Tyndt, hårdtbrændt service som hårdt porcelæn, porcelæn og Eastone er let, men varmen slipper hurtigt ud, og teen køler hurtigt af. Det passer til teer, der trækker kort ved lav temperatur, som grøn te eller let oxideret oolong, hvis aroma bliver klarere, når den køler lidt af. Tyk, tung lervare, stentøj og keramik holder derimod på varmen længe og holder teen varm. De passer til stærk sort te med kogende vand, kraftigt ristet, højt oxideret oolong og pu-erh. Jo længere en te kræver høj udtrækningstemperatur, jo bedre et tykt kar; jo mere delikat og kølig trækningen skal være, jo bedre et tyndt."
+    },
+    {
      "h": "Materiale ændrer smagen — zisha-ler og jern",
      "p": "Zisha-ler absorberer aroma og tilhører derfor én tefamilie; jernets styrke er at koge vand. I sidste ende har hvert materiale sit eget job: porcelænets neutralitet bærer smagen trofast, glas giver fornøjelsen ved at se, zisha vokser med sin te, og jern tager sig af vandet. Hvilken te, i hvilken sammenhæng, afgør materialet. Zisha holder varmen godt og bevarer aroma, så det parrer bedst med teer brygget varmt og ofte — oolong og mørke teer såsom puerh — mens for grønne og hvide teer, hvis sarte duft er hele pointen, tager leret for meget af den væk. Jern er ikke rigtig et bryggemateriale overhovedet, men det bløde vand fra en jernkedel er en god basis for alle seks tefamilier; i en emaljeforet jernkande brugt til brygning er stærkt bryggede sorte og mørke teer det sikreste match."
     },
@@ -6510,6 +6590,10 @@ window.TEAFaiCulture = [
     {
      "h": "Materiaal verandert de smaak — porselein en glas",
      "p": "Porselein heeft een glad, niet-absorberend oppervlak, zodat niets van de vorige thee in het volgende kopje blijft hangen — het meest vergevingsgezinde materiaal voor een beginner die veel soorten thee in één vat zet. Glas laat je de kleur van de vloeistof en het ontplooien van de bladeren bekijken, een plezier bij groene theeën en bloeiende theeën, maar het verliest snel warmte en de thee koelt snel af. Wat betreft welke theeën bij ze passen: porselein steelt geen aroma, dus het is veilig voor alles van delicate groene, witte en gele theeën tot zwarte thee en oolong. Glas is op zijn best met groene en witte theeën en bloeiende theeën, waar het kijken naar het openen van de bladeren en de ontwikkeling van de kleur de helft van het plezier is; zijn zwakke warmtebehoud maakt het een slechtere match voor oolong en donkere theeën, die nodig hebben dat het water heet blijft."
+    },
+    {
+     "h": "Materiaal verandert de smaak — hardporselein en aardewerk",
+     "p": "Zelfs onder keramiek bepalen dikte en baktemperatuur hoe goed een vat warmte vasthoudt. Dun, hard gebakken servies zoals hardporselein, porselein en Eastone is licht, maar de warmte ontsnapt snel en de thee koelt vlug af. Dat past bij theeën die kort op lage temperatuur trekken, zoals groene thee of licht geoxideerde oolong, waarvan het aroma duidelijker wordt als hij iets afkoelt. Dik, zwaar aardewerk, steengoed en keramiek houden de warmte daarentegen lang vast en houden de thee heet. Ze passen bij sterke zwarte thee met kokend water, zwaar geroosterde, hoog geoxideerde oolong en pu-erh. Hoe langer een thee een hoge extractietemperatuur nodig heeft, hoe beter een dik vat; hoe delicater en koeler het trekken moet zijn, hoe beter een dun vat."
     },
     {
      "h": "Materiaal verandert de smaak — zisha-klei en ijzer",
@@ -6586,6 +6670,10 @@ window.TEAFaiCulture = [
      "p": "Porcelana ma gładką, niechłonną powierzchnię, więc nic z poprzedniej herbaty nie pozostaje w następnej filiżance — najbardziej wyrozumiały materiał dla początkującego parzącego wiele rodzajów herbaty w jednym naczyniu. Szkło pozwala obserwować barwę naparu i rozwijanie się liści, przyjemność przy herbatach zielonych i kwitnących, ale szybko traci ciepło i herbata szybko stygnie. Co do tego, które herbaty do nich pasują: porcelana nie kradnie aromatu, więc jest bezpieczna dla wszystkiego, od delikatnych herbat zielonych, białych i żółtych po czarną herbatę i oolong. Szkło najlepiej sprawdza się przy herbatach zielonych i białych oraz kwitnących, gdzie obserwowanie otwierania się liści i rozwoju barwy jest połową przyjemności; słabe utrzymywanie ciepła czyni je gorszym wyborem dla oolonga i herbat ciemnych, które potrzebują, aby woda pozostała gorąca."
     },
     {
+     "h": "Materiał zmienia smak — porcelana twarda i ceramika",
+     "p": "Nawet wśród ceramiki grubość i temperatura wypalania decydują o tym, jak dobrze naczynie trzyma ciepło. Cienka, twardo wypalona zastawa, jak porcelana twarda, porcelana i Eastone, jest lekka, ale ciepło szybko ucieka i herbata szybko stygnie. Pasuje to do herbat parzonych krótko w niskiej temperaturze, jak zielona herbata czy lekko utleniony oolong, których aromat staje się wyraźniejszy po lekkim ostygnięciu. Natomiast gruba, ciężka ceramika, kamionka i fajans długo trzymają ciepło i utrzymują herbatę gorącą. Pasują do mocnej czarnej herbaty na wrzątku, mocno prażonego, wysoko utlenionego oolonga i pu-erh. Im dłużej herbata wymaga wysokiej temperatury ekstrakcji, tym lepsze grube naczynie; im delikatniejsze i chłodniejsze parzenie, tym lepsze cienkie."
+    },
+    {
      "h": "Materiał zmienia smak — glina zisha i żelazo",
      "p": "Glina zisha wchłania aromat i dlatego należy do jednej rodziny herbaty; siłą żelaza jest gotowanie wody. Ostatecznie każdy materiał ma własne zadanie: neutralność porcelany wiernie niesie smak, szkło daje przyjemność obserwowania, zisha rośnie wraz ze swoją herbatą, a żelazo przejmuje wodę. Jaka herbata, w jakim otoczeniu, decyduje o materiale. Zisha dobrze utrzymuje ciepło i zachowuje aromat, więc najlepiej łączy się z herbatami parzonymi gorąco i często — oolongiem i herbatami ciemnymi, takimi jak pu-erh — natomiast przy herbatach zielonych i białych, których delikatny zapach jest całym sensem, glina zabiera go zbyt wiele. Żelazo nie jest tak naprawdę materiałem do parzenia, ale miękka woda z żelaznego czajnika jest dobrą bazą dla wszystkich sześciu rodzin herbaty; w żelaznym dzbanku wyłożonym emalią używanym do parzenia najbezpieczniejszym wyborem są mocno parzone herbaty czarne i ciemne."
     },
@@ -6658,6 +6746,10 @@ window.TEAFaiCulture = [
     {
      "h": "Material förändrar smaken — porslin och glas",
      "p": "Porslin har en slät, icke-absorberande yta, så inget av förra teet dröjer kvar i nästa kopp — det mest förlåtande materialet för en nybörjare som brygger många slags te i ett kärl. Glas låter dig se vätskans färg och bladen veckla ut sig, en njutning med gröna teer och blomteer, men det förlorar värme snabbt och teet svalnar fort. Vad gäller vilka teer som passar dem: porslin stjäl ingen arom, så det är säkert för allt från delikata gröna, vita och gula teer till svart te och oolong. Glas är som bäst med gröna och vita teer och blomteer, där att se bladen öppna sig och färgen utvecklas är halva njutningen; dess svaga värmehållning gör det till en sämre matchning för oolong och mörka teer, som behöver att vattnet förblir hett."
+    },
+    {
+     "h": "Material förändrar smaken — hårt porslin och stengods",
+     "p": "Även bland keramik avgör tjocklek och bränningstemperatur hur väl ett kärl håller värmen. Tunt, hårt bränt gods som hårt porslin, porslin och Eastone är lätt, men värmen försvinner snabbt och teet svalnar fort. Det passar teer som drar kort vid låg temperatur, som grönt te eller lätt oxiderad oolong, vars arom blir tydligare när det svalnar lite. Tjock, tung lergods, stengods och keramik håller däremot värmen länge och håller teet varmt. De passar starkt svart te med kokande vatten, kraftigt rostad, högt oxiderad oolong och pu-erh. Ju längre ett te kräver hög extraktionstemperatur, desto bättre ett tjockt kärl; ju känsligare och svalare bryggningen ska vara, desto bättre ett tunt."
     },
     {
      "h": "Material förändrar smaken — zisha-lera och järn",
@@ -6734,6 +6826,10 @@ window.TEAFaiCulture = [
      "p": "Posliinilla on sileä, imemätön pinta, joten mikään edellisestä teestä ei viivy seuraavassa kupillisessa — anteeksiantavin materiaali aloittelijalle, joka hauduttaa monenlaisia teitä yhdessä astiassa. Lasi antaa sinun seurata nesteen väriä ja lehtien avautumista, nautinto vihreiden teiden ja kukkivien teiden kanssa, mutta se menettää lämpöä nopeasti ja tee jäähtyy nopeasti. Mitä tulee siihen, mitkä teet sopivat niille: posliini ei varasta tuoksua, joten se on turvallinen kaikelle herkistä vihreistä, valkoisista ja keltaisista teistä mustaan teehen ja oolongiin. Lasi on parhaimmillaan vihreiden ja valkoisten teiden ja kukkivien teiden kanssa, joissa lehtien avautumisen ja värin kehittymisen seuraaminen on puolet nautinnosta; sen heikko lämmönpidätys tekee siitä huonomman parin oolongille ja tummille teille, jotka tarvitsevat veden pysymistä kuumana."
     },
     {
+     "h": "Materiaali muuttaa makua — kova posliini ja saviastiat",
+     "p": "Keramiikankin joukossa paksuus ja polttolämpötila ratkaisevat, kuinka hyvin astia pitää lämmön. Ohut, kovaksi poltettu astiasto, kuten kova posliini, posliini ja Eastone, on kevyttä, mutta lämpö karkaa nopeasti ja tee jäähtyy pian. Se sopii teille, joita haudutetaan lyhyesti matalassa lämpötilassa, kuten vihreälle teelle tai kevyesti hapettuneelle oolongille, jonka aromi selkiytyy hieman jäähtyessä. Paksut, raskaat savi-, kivitavara- ja keramiikka-astiat sen sijaan pitävät lämmön pitkään ja pitävät teen kuumana. Ne sopivat vahvaan mustaan teehen kiehuvalla vedellä, voimakkaasti paahdettuun, korkeasti hapettuneeseen oolongiin ja pu-erhiin. Mitä pidempään tee vaatii korkeaa uuttolämpötilaa, sitä parempi paksu astia; mitä herkempi ja viileämpi haudutuksen on oltava, sitä parempi ohut."
+    },
+    {
      "h": "Materiaali muuttaa makua — zisha-savi ja rauta",
      "p": "Zisha-savi imee tuoksua ja kuuluu siksi yhdelle teeperheelle; raudan vahvuus on veden keittäminen. Lopulta jokaisella materiaalilla on oma tehtävänsä: posliinin neutraalius kantaa makua uskollisesti, lasi antaa seuraamisen nautinnon, zisha kasvaa teensä mukana ja rauta ottaa vastuun vedestä. Mikä tee, missä ympäristössä, ratkaisee materiaalin. Zisha pidättää lämpöä hyvin ja säilyttää tuoksun, joten se sopii parhaiten teille, jotka haudutetaan kuumana ja usein — oolongille ja tummille teille, kuten puerhille — kun taas vihreille ja valkoisille teille, joiden herkkä tuoksu on koko tarkoitus, savi ottaa liikaa siitä pois. Rauta ei todella ole lainkaan haudutusmateriaali, mutta rautakannun pehmeä vesi on hyvä pohja kaikille kuudelle teeperheelle; emalilla vuoratussa rautakannussa, jota käytetään hauduttamiseen, vahvasti haudutetut mustat ja tummat teet ovat turvallisin pari."
     },
@@ -6806,6 +6902,10 @@ window.TEAFaiCulture = [
     {
      "h": "សម្ភារៈផ្លាស់ប្ដូររសជាតិ — ប៉សឺឡែន និងកែវ",
      "p": "ប៉សឺឡែនមានផ្ទៃរលោងមិនស្រូប ដូច្នេះគ្មានអ្វីពីតែចុងក្រោយនៅសល់ក្នុងពែងបន្ទាប់ទេ — សម្ភារៈដែលអត់ឱនបំផុតសម្រាប់អ្នកចាប់ផ្ដើមដែលឆុងតែច្រើនប្រភេទក្នុងឧបករណ៍មួយ។ កែវអនុញ្ញាតឱ្យអ្នកមើលពណ៌ទឹកតែ និងស្លឹកលាត ជាសេចក្ដីរីករាយជាមួយតែបៃតង និងតែផ្កា ប៉ុន្តែវាបាត់បង់កម្ដៅយ៉ាងឆាប់ ហើយតែត្រជាក់យ៉ាងលឿន។ ចំពោះតែណាសមនឹងវា៖ ប៉សឺឡែនមិនលួចក្លិន ដូច្នេះវាសុវត្ថិភាពសម្រាប់គ្រប់យ៉ាងពីតែបៃតង ស និងលឿងឆ្ងាញ់ ដល់តែខ្មៅ និងតែអ៊ូឡុង។ កែវល្អបំផុតជាមួយតែបៃតង និងស និងតែផ្កា ដែលការមើលស្លឹកបើក និងពណ៌វិវត្តគឺជាពាក់កណ្ដាលនៃសេចក្ដីរីករាយ ការរក្សាកម្ដៅខ្សោយរបស់វាធ្វើឱ្យវាជាគូខ្សោយជាងសម្រាប់តែអ៊ូឡុង និងតែខ្មៅងងឹត ដែលត្រូវការទឹកនៅក្ដៅ។"
+    },
+    {
+     "h": "សម្ភារៈផ្លាស់ប្ដូររសជាតិ — ប៉សឺឡែនរឹង និងគ្រឿងដីឥដ្ឋ",
+     "p": "សូម្បីតែក្នុងចំណោមសេរ៉ាមិច កម្រាស់ និងសីតុណ្ហភាពដុតកំណត់ថាធុងរក្សាកម្ដៅបានល្អប៉ុណ្ណា។ ចានស្ដើងដុតរឹងដូចជាប៉សឺឡែនរឹង ប៉សឺឡែន និង Eastone គឺស្រាល ប៉ុន្តែកម្ដៅចេញលឿន ហើយតែត្រជាក់ឆាប់។ នេះសមនឹងតែដែលឆុងខ្លីនៅសីតុណ្ហភាពទាប ដូចជាតែបៃតង ឬអ៊ូឡុងអុកស៊ីតកម្មស្រាល ដែលក្លិនច្បាស់ជាងមុនពេលត្រជាក់បន្តិច។ ផ្ទុយទៅវិញ គ្រឿងដីឥដ្ឋ ស្តូនវែរ និងសេរ៉ាមិចក្រាស់ធ្ងន់ រក្សាកម្ដៅបានយូរ និងរក្សាតែក្ដៅ។ សមនឹងតែខ្មៅខ្លាំងជាមួយទឹកពុះ អ៊ូឡុងអុកស៊ីតកម្មខ្ពស់លីងខ្លាំង និងពូអ៊ែរ។ តែត្រូវការសីតុណ្ហភាពស្រង់ខ្ពស់យូរប៉ុណ្ណា ធុងក្រាស់កាន់តែល្អ; ការឆុងត្រូវតែល្អិតល្អន់ និងត្រជាក់ប៉ុណ្ណា ធុងស្ដើងកាន់តែល្អ។"
     },
     {
      "h": "សម្ភារៈផ្លាស់ប្ដូររសជាតិ — ដីហ្សីសា និងដែក",
@@ -6882,6 +6982,10 @@ window.TEAFaiCulture = [
      "p": "Шаазан гөлгөр, шингээдэггүй гадаргуутай тул өмнөх цайнаас юу ч дараагийн аяганд үлддэггүй — нэг саванд олон төрлийн цай хандуулдаг эхлэгчдэд хамгийн уучилдаг материал. Шил шингэний өнгө, навч нээгдэхийг харах боломж олгодог нь ногоон цай, цэцэглэдэг цайнд таашаал боловч дулааныг хурдан алдаж цай хурдан хөрнө. Ямар цай тохирох тухайд: шаазан үнэртийг хулгайлдаггүй тул эмзэг ногоон, цагаан, шар цайгаас хар цай, улонг хүртэл бүх зүйлд аюулгүй. Шил навч нээгдэх, өнгө хөгжихийг харах нь таашаалын хагас байдаг ногоон, цагаан цай, цэцэглэдэг цайнд хамгийн сайн; дулаан барих чадвар сул тул ус халуун байх шаардлагатай улонг, бараан цайнд муу тохирно."
     },
     {
+     "h": "Материал амтыг өөрчилдөг — хатуу шаазан ба ваар",
+     "p": "Керамик дунд ч зузаан ба шатаах температур нь сав дулааныг хэр сайн хадгалахыг шийддэг. Хатуу шаазан, шаазан, Eastone шиг нимгэн хатуу шатаасан сав хөнгөн боловч дулаан хурдан гарч цай хурдан хөрнө. Энэ нь бага температурт богино хугацаанд хандлах ногоон цай эсвэл хөнгөн исэлдсэн улун шиг, бага зэрэг хөрөхөд үнэр нь тодрох цайнд тохирно. Харин зузаан хүнд ваар, чулуун эдлэл, керамик дулааныг удаан барьж цайг халуун байлгана. Буцалсан усаар хүчтэй хандлах хар цай, хүчтэй хуурсан өндөр исэлдсэн улун, пуэрт тохирно. Цай өндөр хандлах температурыг удаан шаардах тусам зузаан сав сайн; хандлалт нарийн, сэрүүн байх тусам нимгэн сав сайн."
+    },
+    {
      "h": "Материал амтыг өөрчилдөг — цзыша шавар, төмөр",
      "p": "Цзыша шавар үнэртийг шингээдэг тул нэг цайны гэр бүлд харьяалагддаг; төмрийн хүч бол ус буцалгах. Эцэст нь материал бүр өөрийн ажилтай: шаазангийн төвийг сахисан байдал амтыг үнэнчээр дамжуулж, шил харах таашаалыг өгч, цзыша цайтайгаа хамт өсөж, төмөр усыг хариуцдаг. Ямар цай, ямар нөхцөлд байгаа нь материалыг шийднэ. Цзыша дулааныг сайн барьж, үнэртийг хадгалдаг тул халуун, олон удаа хандуулдаг цай — улонг, пуэр зэрэг бараан цайтай хамгийн сайн хосолдог бол эмзэг үнэрт нь гол утга байдаг ногоон, цагаан цайнд шавар хэт ихийг нь авчихдаг. Төмөр үнэхээр хандуулалтын материал биш ч төмөр данхны зөөлөн ус зургаан цайны гэр бүлд бүгдэд сайн суурь юм; хандуулахад хэрэглэдэг паалан дотортой төмөр саванд хүчтэй хандуулсан хар, бараан цай хамгийн аюулгүй тохирно."
     },
@@ -6954,6 +7058,10 @@ window.TEAFaiCulture = [
     {
      "h": "ပစ္စည်းက အရသာကို ပြောင်းလဲစေသည် — ကြွေနှင့် ဖန်",
      "p": "ကြွေတွင် ချောမွေ့ပြီး မစုပ်ယူသော မျက်နှာပြင် ရှိသဖြင့် နောက်ဆုံးလက်ဖက်၏ မည်သည့်အရာမျှ နောက်ခွက်တွင် မကျန်ရစ်ပါ — အိုးတစ်ခုထဲတွင် လက်ဖက်အမျိုးအစားများစွာကို ဖျော်သော စတင်သူအတွက် အခွင့်လွှတ်အများဆုံး ပစ္စည်း ဖြစ်သည်။ ဖန်သည် သင့်အား အရည်၏ အရောင်နှင့် အရွက်များ ပွင့်လာသည်ကို ကြည့်နိုင်စေပြီး လက်ဖက်စိမ်းများနှင့် ပန်းပွင့်လက်ဖက်များဖြင့် ပျော်ရွှင်မှုတစ်ခု ဖြစ်သော်လည်း ၎င်းသည် အပူကို လျင်မြန်စွာ ဆုံးရှုံးပြီး လက်ဖက်ရည်သည် လျင်မြန်စွာ အေးသွားသည်။ ၎င်းတို့နှင့် မည်သည့် လက်ဖက်များ သင့်တော်သည်ဟူမူကား- ကြွေသည် အနံ့ကို မခိုးသဖြင့် နူးညံ့သော လက်ဖက်စိမ်း၊ လက်ဖက်ဖြူနှင့် လက်ဖက်ဝါများမှ လက်ဖက်နက်နှင့် အူလုံအထိ အရာအားလုံးအတွက် ဘေးကင်းသည်။ ဖန်သည် လက်ဖက်စိမ်းနှင့် လက်ဖက်ဖြူများနှင့် ပန်းပွင့်လက်ဖက်များဖြင့် အကောင်းဆုံးဖြစ်ပြီး အရွက်များ ပွင့်လာပြီး အရောင် ဖွံ့ဖြိုးလာသည်ကို ကြည့်ခြင်းသည် ပျော်ရွှင်မှု၏ တစ်ဝက် ဖြစ်သည်။ ၎င်း၏ အားနည်းသော အပူထိန်းမှုက ရေကို ပူနေစေရန် လိုအပ်သော အူလုံနှင့် လက်ဖက်မည်း (အမှောင်) များအတွက် ပိုမို ညံ့ဖျင်းသော ကိုက်ညီမှု ဖြစ်စေသည်။"
+    },
+    {
+     "h": "ပစ္စည်းက အရသာကို ပြောင်းလဲစေသည် — ကြွေမာနှင့် မြေထည်",
+     "p": "ကြွေထည်များအတွင်း၌ပင် အထူနှင့် ဖုတ်သည့်အပူချိန်က ခွက်သည် အပူကို မည်မျှကောင်းစွာ ထိန်းနိုင်သည်ကို ဆုံးဖြတ်သည်။ ကြွေမာ၊ ကြွေနှင့် Eastone ကဲ့သို့ ပါးလွှာပြီး မာကျောစွာ ဖုတ်ထားသော ပန်းကန်များသည် ပေါ့ပါးသော်လည်း အပူလျင်မြန်စွာ ထွက်သွားပြီး လက်ဖက်ရည် မြန်မြန်အေးသွားသည်။ ၎င်းသည် အပူချိန်နိမ့်ဖြင့် အချိန်တိုတို နှပ်ရသော လက်ဖက်စိမ်း သို့မဟုတ် ဓာတ်တိုးမှုနည်းသော အူလုံလက်ဖက်ကဲ့သို့ အနည်းငယ်အေးသွားသောအခါ ရနံ့ပိုမိုရှင်းလင်းလာသော လက်ဖက်များနှင့် ကိုက်ညီသည်။ ဆန့်ကျင်ဘက်အနေဖြင့် ထူထဲလေးလံသော မြေထည်၊ စတုန်းဝဲယာနှင့် ကြွေထည်များသည် အပူကို ကြာရှည်ထိန်းထားပြီး လက်ဖက်ရည်ကို ပူနွေးစွာ ထားသည်။ ရေဆူဖြင့် ပြင်းပြင်းနှပ်သော လက်ဖက်မည်း၊ ပြင်းထန်စွာ လှော်ထားသော ဓာတ်တိုးမှုမြင့် အူလုံနှင့် ပူအာလက်ဖက်တို့နှင့် ကိုက်ညီသည်။ လက်ဖက်က အပူချိန်မြင့်ဖြင့် ကြာကြာထုတ်ယူရန် လိုအပ်လေ ထူသောခွက် ပိုကောင်းလေ၊ နူးညံ့ပြီး အေးသောအပူချိန်ဖြင့် နှပ်ရလေ ပါးသောခွက် ပိုကောင်းလေဖြစ်သည်။"
     },
     {
      "h": "ပစ္စည်းက အရသာကို ပြောင်းလဲစေသည် — ဇီရှာ မြေစေးနှင့် သံ",
@@ -19589,1443 +19697,1443 @@ window.TEAFaiCulture = [
    "zh-CN": "看包装买茶 — 采摘日期与产地"
   }
  },
-{
- "body": {
-  "ar": [
-   {
-    "h": "من أين يأتي السعر",
-    "p": "يتكوّن سعر الشاي من ندرة المادة الخام، وتوقيت الحصاد والقطف اليدوي، ودقة التصنيع، واسم المنطقة والمزرعة، والتغليف والتوزيع. حتى داخل المنطقة الواحدة، تختلف أوراق الربيع المبكرة عن الحصاد المتأخر، والبراعم عن الأوراق الناضجة، اختلافًا كبيرًا في السعر. السعر المرتفع وحده لا يضمن النكهة."
-   },
-   {
-    "h": "علامات التزييف والمبالغة",
-    "p": "توقف عندما يُطبع اسم منشأ مشهور بخط كبير لكن المنتج وتاريخ الحصاد غائبان، أو عندما يُباع شاي مشهور بسعر أقل بكثير من سعر السوق المعتاد. كن حذرًا أيضًا عندما يعتمد معظم السعر على قصص يصعب التحقق منها مثل القدم الكبير أو جوائز المسابقات. وينطبق الأمر نفسه على الشاي ذي الرائحة الطاغية والأوراق غير المتجانسة خلف وصف براق."
-   },
-   {
-    "h": "فحوص قبل الشراء",
-    "p": "ابحث أولًا عن المنتج والمنشأ وتاريخ الحصاد، ثم تذوق عبوة صغيرة أو عينة. مقارنة الشاي نفسه لدى بائعين مختلفين تبني إحساسًا بالسعر السائد. قبل أن تدفع مقابل قصة، فإن التأكد من أن النكهة تناسب ذوقك هو الاختبار الأكثر موثوقية."
-   }
-  ],
-  "da": [
-   {
-    "h": "Hvor prisen kommer fra",
-    "p": "En tes pris bygges op af sjældne råvarer, høsttidspunkt og håndplukning, omhyggelig forarbejdning, regionens og havens navn, emballage og distribution. Selv inden for én region er der stor prisforskel på tidlige forårsblade og sene høster, knopper og modne blade. En høj pris alene garanterer ikke smagen."
-   },
-   {
-    "h": "Tegn på forfalskning og overdrivelse",
-    "p": "Stop op, når et berømt oprindelsessted er trykt med store bogstaver, men producenten og høstdatoen mangler, eller når en berømmet te sælges langt under sin sædvanlige markedspris. Vær også forsigtig, når det meste af prisen hviler på historier, der er svære at verificere, såsom høj alder eller konkurrencepriser. Det samme gælder te med en overvældende duft og ujævne blade bag en pragtfuld beskrivelse."
-   },
-   {
-    "h": "Kontroller før køb",
-    "p": "Se først efter producent, oprindelse og høstdato, og smag derefter en lille pakke eller en prøve. At sammenligne den samme te hos flere sælgere giver en fornemmelse af den gængse pris. Før du betaler for en historie, er det sikreste test at bekræfte, at smagen passer til din egen gane."
-   }
-  ],
-  "de": [
-   {
-    "h": "Woher der Preis kommt",
-    "p": "Der Preis eines Tees entsteht aus knappen Rohstoffen, Erntezeitpunkt und Handpflückung, sorgfältiger Verarbeitung, dem Namen der Region und des Gartens, Verpackung und Vertrieb. Selbst innerhalb einer Region unterscheiden sich frühe Frühlingsblätter und späte Ernten, Knospen und reife Blätter stark im Preis. Ein hoher Preis allein garantiert kein Aroma."
-   },
-   {
-    "h": "Anzeichen für Fälschungen und Übertreibungen",
-    "p": "Halten Sie inne, wenn eine berühmte Herkunft groß aufgedruckt ist, aber Produzent und Erntedatum fehlen, oder wenn ein gefeierter Tee weit unter seinem üblichen Marktpreis verkauft wird. Seien Sie auch vorsichtig, wenn der größte Teil des Preises auf schwer überprüfbaren Geschichten wie großem Alter oder Wettbewerbspreisen beruht. Dasselbe gilt für Tee mit überwältigendem Duft und ungleichmäßigen Blättern hinter einer glanzvollen Beschreibung."
-   },
-   {
-    "h": "Prüfungen vor dem Kauf",
-    "p": "Suchen Sie zuerst nach Produzent, Herkunft und Erntedatum und probieren Sie dann eine kleine Packung oder eine Probe. Der Vergleich desselben Tees bei verschiedenen Verkäufern vermittelt ein Gefühl für den üblichen Preis. Bevor Sie für eine Geschichte zahlen, ist die Bestätigung, dass der Geschmack zu Ihrem eigenen Gaumen passt, der sicherste Test."
-   }
-  ],
-  "en": [
-   {
-    "h": "Where the price comes from",
-    "p": "A tea's price is built from scarce raw material, harvest timing and hand picking, careful processing, the name of the region and garden, packaging and distribution. Even within one region, early spring leaves and late harvests, buds and mature leaves, differ greatly in price. A high price alone does not guarantee flavor."
-   },
-   {
-    "h": "Signs of fakes and exaggeration",
-    "p": "Pause when a famous origin is printed large but the producer and harvest date are missing, or when a celebrated tea is sold far below its usual market price. Be careful, too, when most of the price rests on hard-to-verify stories such as great age or competition awards. The same goes for tea with an overpowering scent and uneven leaves behind a splendid description."
-   },
-   {
-    "h": "Checks before you buy",
-    "p": "First look for the producer, origin and harvest date, then taste a small pack or a sample. Comparing the same tea across sellers builds a sense of the going rate. Before paying for a story, confirming that the flavor suits your own palate is the surest test."
-   }
-  ],
-  "es": [
-   {
-    "h": "De dónde viene el precio",
-    "p": "El precio de un té se forma a partir de la escasez de la materia prima, el momento de la cosecha y la recolección manual, el procesamiento cuidadoso, el nombre de la región y del jardín, el envase y la distribución. Incluso dentro de una misma región, las hojas de principios de primavera y las cosechas tardías, los brotes y las hojas maduras, difieren mucho en precio. Un precio alto por sí solo no garantiza el sabor."
-   },
-   {
-    "h": "Señales de falsificación y exageración",
-    "p": "Haga una pausa cuando un origen famoso aparece impreso en grande pero faltan el productor y la fecha de cosecha, o cuando un té célebre se vende muy por debajo de su precio habitual de mercado. Tenga cuidado también cuando la mayor parte del precio se apoya en historias difíciles de verificar, como una gran antigüedad o premios en concursos. Lo mismo ocurre con un té de aroma abrumador y hojas irregulares detrás de una descripción espléndida."
-   },
-   {
-    "h": "Comprobaciones antes de comprar",
-    "p": "Primero busque el productor, el origen y la fecha de cosecha, y luego pruebe un paquete pequeño o una muestra. Comparar el mismo té entre vendedores ayuda a hacerse una idea del precio habitual. Antes de pagar por una historia, confirmar que el sabor se adapta a su propio paladar es la prueba más segura."
-   }
-  ],
-  "fi": [
-   {
-    "h": "Mistä hinta muodostuu",
-    "p": "Teen hinta muodostuu raaka-aineen niukkuudesta, sadonkorjuun ajankohdasta ja käsin poimimisesta, huolellisesta valmistuksesta, alueen ja teetarhan nimestä sekä pakkauksesta ja jakelusta. Samallakin alueella varhaisen kevään lehdet ja myöhäinen sato, silmut ja kypsät lehdet, eroavat hinnaltaan suuresti. Korkea hinta yksinään ei takaa makua."
-   },
-   {
-    "h": "Väärennösten ja liioittelun merkkejä",
-    "p": "Pysähdy, jos kuuluisa alkuperä on painettu suurella, mutta tuottaja ja sadonkorjuun ajankohta puuttuvat, tai jos tunnettua teetä myydään selvästi tavallista markkinahintaa halvemmalla. Ole varovainen myös silloin, kun suurin osa hinnasta perustuu vaikeasti tarkistettaviin kertomuksiin, kuten korkeaan ikään tai kilpailupalkintoihin. Sama koskee teetä, jonka tuoksu on ylivoimaisen voimakas ja lehdet epätasaisia, vaikka kuvaus olisi loistokas."
-   },
-   {
-    "h": "Tarkistukset ennen ostoa",
-    "p": "Katso ensin tuottaja, alkuperä ja sadonkorjuun ajankohta ja maista sitten pientä pakkausta tai näytettä. Saman teen vertaaminen eri myyjillä auttaa hahmottamaan tavallisen hintatason. Ennen kuin maksat tarinasta, varmista, että maku sopii omalle makuaistillesi — se on varmin testi."
-   }
-  ],
-  "fr": [
-   {
-    "h": "D'où vient le prix",
-    "p": "Le prix d'un thé se construit à partir de la rareté de la matière première, du moment de la récolte et de la cueillette à la main, d'une fabrication soignée, du nom de la région et du jardin, de l'emballage et de la distribution. Même au sein d'une même région, les feuilles du début du printemps et les récoltes tardives, les bourgeons et les feuilles matures, diffèrent grandement en prix. Un prix élevé à lui seul ne garantit pas la saveur."
-   },
-   {
-    "h": "Signes de contrefaçon et d'exagération",
-    "p": "Faites une pause lorsqu'une origine célèbre est imprimée en gros mais que le producteur et la date de récolte manquent, ou lorsqu'un thé réputé est vendu bien en dessous de son prix habituel sur le marché. Soyez prudent aussi lorsque l'essentiel du prix repose sur des histoires difficiles à vérifier, comme un grand âge ou des prix de concours. Il en va de même pour un thé au parfum envahissant et aux feuilles irrégulières derrière une description splendide."
-   },
-   {
-    "h": "Vérifications avant d'acheter",
-    "p": "Cherchez d'abord le producteur, l'origine et la date de récolte, puis goûtez un petit paquet ou un échantillon. Comparer le même thé chez plusieurs vendeurs donne une idée du prix habituel. Avant de payer pour une histoire, confirmer que la saveur convient à votre propre palais est le test le plus sûr."
-   }
-  ],
-  "hi": [
-   {
-    "h": "कीमत कहाँ से आती है",
-    "p": "चाय की कीमत दुर्लभ कच्चे माल, फसल के समय और हाथ से तोड़ने, सावधानीपूर्वक प्रसंस्करण, क्षेत्र और बागान के नाम, पैकेजिंग और वितरण से बनती है। एक ही क्षेत्र के भीतर भी, वसंत की शुरुआती पत्तियाँ और देर की फसल, कलियाँ और परिपक्व पत्तियाँ कीमत में बहुत भिन्न होती हैं। केवल ऊँची कीमत स्वाद की गारंटी नहीं देती।"
-   },
-   {
-    "h": "नकली और अतिशयोक्ति के संकेत",
-    "p": "तब रुकें जब प्रसिद्ध मूल स्थान बड़े अक्षरों में छपा हो लेकिन उत्पादक और फसल की तारीख गायब हों, या जब कोई प्रसिद्ध चाय अपने सामान्य बाजार मूल्य से बहुत कम पर बेची जा रही हो। तब भी सावधान रहें जब कीमत का अधिकांश हिस्सा कठिनाई से सत्यापित होने वाली कहानियों पर टिका हो, जैसे बहुत पुरानी उम्र या प्रतियोगिता पुरस्कार। शानदार विवरण के पीछे अत्यधिक तेज़ सुगंध और असमान पत्तियों वाली चाय के बारे में भी यही बात लागू होती है।"
-   },
-   {
-    "h": "खरीदने से पहले जाँच",
-    "p": "पहले उत्पादक, मूल स्थान और फसल की तारीख देखें, फिर एक छोटा पैकेट या नमूना चखें। एक ही चाय की विभिन्न विक्रेताओं के बीच तुलना करने से प्रचलित दर का अंदाज़ा बनता है। किसी कहानी के लिए भुगतान करने से पहले, यह पुष्टि करना कि स्वाद आपके अपने स्वाद के अनुकूल है, सबसे निश्चित परीक्षण है।"
-   }
-  ],
-  "ind": [
-   {
-    "h": "Dari mana harga berasal",
-    "p": "Harga teh terbentuk dari bahan baku yang langka, waktu panen dan pemetikan dengan tangan, pengolahan yang cermat, nama daerah dan kebun, pengemasan dan distribusi. Bahkan di dalam satu daerah, daun awal musim semi dan panen akhir, kuncup dan daun matang, sangat berbeda harganya. Harga tinggi saja tidak menjamin rasa."
-   },
-   {
-    "h": "Tanda-tanda palsu dan berlebihan",
-    "p": "Berhentilah sejenak ketika asal terkenal dicetak besar tetapi produsen dan tanggal panen tidak ada, atau ketika teh terkenal dijual jauh di bawah harga pasar biasanya. Berhati-hatilah juga ketika sebagian besar harga bertumpu pada cerita yang sulit diverifikasi seperti usia yang sangat tua atau penghargaan lomba. Hal yang sama berlaku untuk teh dengan aroma yang sangat kuat dan daun yang tidak merata di balik deskripsi yang megah."
-   },
-   {
-    "h": "Pemeriksaan sebelum membeli",
-    "p": "Pertama carilah produsen, asal, dan tanggal panen, lalu cicipi kemasan kecil atau sampel. Membandingkan teh yang sama di berbagai penjual membangun rasa tentang harga yang berlaku. Sebelum membayar untuk sebuah cerita, memastikan rasa sesuai dengan selera Anda sendiri adalah ujian yang paling pasti."
-   }
-  ],
-  "it": [
-   {
-    "h": "Da dove viene il prezzo",
-    "p": "Il prezzo di un tè è formato dalla scarsità della materia prima, dal periodo di raccolta e dalla raccolta a mano, dalla cura nella lavorazione, dal nome della regione e del giardino, dal confezionamento e dalla distribuzione. Anche all'interno di una stessa regione, le foglie di inizio primavera e i raccolti tardivi, le gemme e le foglie mature, differiscono molto nel prezzo. Un prezzo elevato da solo non garantisce il sapore."
-   },
-   {
-    "h": "Segnali di falsi ed esagerazioni",
-    "p": "Fermatevi quando un'origine famosa è stampata in grande ma mancano il produttore e la data di raccolta, o quando un tè celebre viene venduto molto al di sotto del suo abituale prezzo di mercato. Fate attenzione anche quando la maggior parte del prezzo si basa su storie difficili da verificare, come una grande età o premi in concorsi. Lo stesso vale per un tè dal profumo eccessivo e dalle foglie irregolari dietro una descrizione splendida."
-   },
-   {
-    "h": "Controlli prima dell'acquisto",
-    "p": "Cercate prima il produttore, l'origine e la data di raccolta, poi assaggiate una piccola confezione o un campione. Confrontare lo stesso tè tra diversi venditori aiuta a farsi un'idea del prezzo corrente. Prima di pagare per una storia, verificare che il sapore si adatti al proprio palato è la prova più sicura."
-   }
-  ],
-  "ja": [
-   {
-    "h": "価格はどこから来るのか",
-    "p": "お茶の価格は、原料の希少性、収穫時期と手摘みの程度、丁寧な製茶、産地と茶園の名前、包装と流通によって作られます。同じ産地でも、早春の葉と遅い収穫、芽と成熟した葉では価格が大きく異なります。価格が高いだけでは、味は保証されません。"
-   },
-   {
-    "h": "偽物と誇張のサイン",
-    "p": "有名な産地が大きく印刷されているのに生産者と収穫日がない場合や、名茶が通常の市場価格を大きく下回って売られている場合は、一度立ち止まりましょう。価格の大部分が、古い年代や品評会の受賞といった確認しにくい話に基づいている場合も注意が必要です。華やかな説明の裏で香りが強すぎ、葉の形が不揃いなお茶も同様です。"
-   },
-   {
-    "h": "買う前の確認",
-    "p": "まず生産者、産地、収穫日を確認し、次に小さいパックや試飲で味わってみましょう。同じお茶を複数の販売店で比べると、相場感がつかめます。物語にお金を払う前に、味が自分の口に合うか確かめることが最も確実な見分け方です。"
-   }
-  ],
-  "km": [
-   {
-    "h": "តម្លៃកើតមកពីណា",
-    "p": "តម្លៃតែបង្កើតឡើងពីភាពកម្រនៃវត្ថុធាតុដើម ពេលវេលាប្រមូលផល និងការបេះដោយដៃ ការផលិតយ៉ាងយកចិត្តទុកដាក់ ឈ្មោះតំបន់ និងចម្ការតែ ការវេចខ្ចប់ និងការចែកចាយ។ សូម្បីតែនៅក្នុងតំបន់តែមួយ ស្លឹកដើមនិទាឃរដូវ និងផលប្រមូលយឺត ពន្លក និងស្លឹកចាស់ ក៏មានតម្លៃខុសគ្នាច្រើន។ តម្លៃខ្ពស់តែមួយមុខមិនធានារសជាតិឡើយ។"
-   },
-   {
-    "h": "សញ្ញានៃរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស",
-    "p": "ចូរឈប់សិន នៅពេលប្រភពដ៏ល្បីត្រូវបានបោះពុម្ពធំៗ ប៉ុន្តែគ្មានឈ្មោះអ្នកផលិត និងថ្ងៃប្រមូលផល ឬនៅពេលតែដ៏ល្បីលក់ថោកជាងតម្លៃទីផ្សារធម្មតាច្រើន។ ចូរប្រយ័ត្នផងដែរ នៅពេលតម្លៃភាគច្រើនផ្អែកលើរឿងដែលពិបាកផ្ទៀងផ្ទាត់ ដូចជាអាយុច្រើន ឬពានរង្វាន់ប្រកួត។ ដូចគ្នានេះដែរចំពោះតែដែលមានក្លិនខ្លាំងពេក និងស្លឹកមិនស្មើគ្នា ទោះបីការពិពណ៌នាស្រស់ស្អាតក៏ដោយ។"
-   },
-   {
-    "h": "ការពិនិត្យមុនពេលទិញ",
-    "p": "ដំបូង សូមរកមើលអ្នកផលិត ប្រភព និងថ្ងៃប្រមូលផល បន្ទាប់មកភ្លក់កញ្ចប់តូច ឬគំរូ។ ការប្រៀបធៀបតែដូចគ្នានៅអ្នកលក់ផ្សេងៗ ជួយឱ្យដឹងពីតម្លៃធម្មតា។ មុនពេលបង់ប្រាក់សម្រាប់រឿងមួយ ការធានាថារសជាតិសមនឹងរសនិយមរបស់អ្នក គឺជាការសាកល្បងដែលប្រាកដបំផុត។"
-   }
-  ],
-  "ko": [
-   {
-    "h": "가격이 만들어지는 자리",
-    "p": "차 가격은 원료의 희소성, 수확 시기와 손으로 딴 정도, 제다의 정성, 산지와 다원의 이름, 포장과 유통 단계가 겹쳐 만들어집니다. 같은 산지라도 봄 첫물과 늦은 수확, 싹 위주와 성숙한 잎은 값이 크게 다릅니다. 비싸다는 사실만으로 맛이 보장되지는 않습니다."
-   },
-   {
-    "h": "위조와 과장의 신호",
-    "p": "유명 산지 이름만 크게 내세우고 생산자와 수확 시기가 없거나, 시세가 크게 무너진 가격에 명차를 판다면 한 번 멈추는 편이 좋습니다. 오래된 보이차나 대회 수상처럼 확인이 어려운 이야기가 가격의 대부분을 차지하는 경우도 조심해야 합니다. 향이 지나치게 강하고 잎 모양이 고르지 않은데 설명만 화려한 차도 마찬가지입니다."
-   },
-   {
-    "h": "사기 전 확인 순서",
-    "p": "먼저 생산자·산지·수확 시기가 적혀 있는지 보고, 다음으로 소포장이나 시음으로 맛을 확인하세요. 같은 차를 여러 판매처와 비교하면 시세 감각이 생깁니다. 이야기에 값을 치르기 전에, 내 입에 맞는 맛인지부터 확인하는 것이 가장 확실한 구별법입니다."
-   }
-  ],
-  "mn": [
-   {
-    "h": "Үнэ хаанаас үүсдэг вэ",
-    "p": "Цайны үнэ түүхий эдийн ховор байдал, хураалтын цаг хугацаа болон гараар түүх, анхааралтай боловсруулалт, бүс нутаг болон цайны цэцэрлэгийн нэр, сав баглаа боодол, түгээлтээс бүрддэг. Нэг бүс нутаг дотор ч хаврын эхэн үеийн навч болон хожуу хураалт, нахиа болон боловсорсон навчны үнэ ихээхэн ялгаатай. Өндөр үнэ дангаараа амтыг баталгаажуулдаггүй."
-   },
-   {
-    "h": "Хуурамч болон хэтрүүлгийн шинж тэмдэг",
-    "p": "Алдартай гарал үүслийг томоор хэвлэсэн атлаа үйлдвэрлэгч болон хураалтын огноо байхгүй бол, эсвэл алдартай цайг ердийн зах зээлийн үнээс хамаагүй хямд зарж байвал түр зогсоорой. Үнийн ихэнх хэсэг нь их нас эсвэл уралдааны шагнал гэх мэт шалгахад хэцүү түүх дээр тулгуурлаж байвал мөн болгоомжтой байгаарай. Гоёмсог тайлбарын цаана хэт хүчтэй үнэртэй, тэгш бус навчтай цай ч мөн адил."
-   },
-   {
-    "h": "Худалдан авахаас өмнөх шалгалт",
-    "p": "Эхлээд үйлдвэрлэгч, гарал үүсэл, хураалтын огноог хайж, дараа нь жижиг савлагаа эсвэл дээжийг амтлаарай. Ижил цайг өөр өөр худалдагчаас харьцуулах нь ердийн үнийн түвшинг мэдрэхэд тусалдаг. Түүхэнд төлөхөөс өмнө амт нь таны өөрийн амтанд тохирч байгаа эсэхийг баталгаажуулах нь хамгийн найдвартай шалгуур юм."
-   }
-  ],
-  "ms": [
-   {
-    "h": "Dari mana harga itu datang",
-    "p": "Harga teh terbentuk daripada bahan mentah yang sukar diperoleh, masa tuaian dan petikan tangan, pemprosesan yang teliti, nama kawasan dan ladang, pembungkusan dan pengedaran. Walaupun dalam kawasan yang sama, daun awal musim bunga dan tuaian lewat, pucuk dan daun matang, berbeza besar dari segi harga. Harga yang tinggi sahaja tidak menjamin rasa."
-   },
-   {
-    "h": "Tanda-tanda palsu dan keterlaluan",
-    "p": "Berhenti seketika apabila asal usul terkenal dicetak besar tetapi pengeluar dan tarikh tuaian tiada, atau apabila teh terkenal dijual jauh di bawah harga pasaran biasanya. Berhati-hati juga apabila sebahagian besar harga bergantung pada cerita yang sukar disahkan seperti usia yang sangat lama atau anugerah pertandingan. Perkara yang sama berlaku untuk teh yang baunya terlalu kuat dan daunnya tidak sekata di sebalik penerangan yang indah."
-   },
-   {
-    "h": "Semakan sebelum membeli",
-    "p": "Pertama, cari pengeluar, asal usul dan tarikh tuaian, kemudian rasa pek kecil atau sampel. Membandingkan teh yang sama antara penjual membantu memahami harga semasa. Sebelum membayar untuk sebuah cerita, memastikan rasanya sesuai dengan selera sendiri ialah ujian yang paling pasti."
-   }
-  ],
-  "my": [
-   {
-    "h": "စျေးနှုန်း မည်ကဲ့သို့ ဖြစ်ပေါ်လာသနည်း",
-    "p": "လက်ဖက်ရည် စျေးနှုန်းသည် ကုန်ကြမ်း ရှားပါးမှု၊ ခူးဆွတ်ချိန်နှင့် လက်ဖြင့် ခူးခြင်း၊ ဂရုတစိုက် ပြုလုပ်မှု၊ ဒေသနှင့် လက်ဖက်ခြံ အမည်၊ ထုပ်ပိုးမှုနှင့် ဖြန့်ဖြူးမှုတို့မှ ဖြစ်ပေါ်လာသည်။ ဒေသတစ်ခုတည်းအတွင်း၌ပင် နွေဦးအစောပိုင်း အရွက်နှင့် နောက်ကျ ခူးဆွတ်မှု၊ အညွန့်နှင့် ရင့်မှည့်သော အရွက်တို့ စျေးနှုန်း များစွာ ကွာခြားသည်။ စျေးနှုန်းမြင့်မားရုံဖြင့် အရသာကို အာမမခံနိုင်ပါ။"
-   },
-   {
-    "h": "အတုနှင့် ချဲ့ကားမှု လက္ခဏာများ",
-    "p": "နာမည်ကြီး မူလဒေသကို ကြီးကြီး ရိုက်နှိပ်ထားသော်လည်း ထုတ်လုပ်သူနှင့် ခူးဆွတ်ရက် မပါရှိလျှင်၊ သို့မဟုတ် နာမည်ကြီး လက်ဖက်ရည်ကို ပုံမှန် စျေးကွက်စျေးထက် များစွာ လျှော့၍ ရောင်းလျှင် ခဏ ရပ်တန့်ပါ။ စျေးနှုန်း အများစုသည် အသက်ကြီးခြင်း သို့မဟုတ် ပြိုင်ပွဲဆုများကဲ့သို့ စစ်ဆေးရန် ခက်ခဲသော ပုံပြင်များပေါ်တွင် မူတည်နေလျှင်လည်း သတိထားပါ။ ခမ်းနားသော ဖော်ပြချက်နောက်ကွယ်တွင် အလွန်ပြင်းသော ရနံ့နှင့် မညီညာသော အရွက်ရှိသော လက်ဖက်ရည်လည်း အလားတူပင်။"
-   },
-   {
-    "h": "မဝယ်မီ စစ်ဆေးမှုများ",
-    "p": "ဦးစွာ ထုတ်လုပ်သူ၊ မူလဒေသနှင့် ခူးဆွတ်ရက်ကို ရှာပါ၊ ထို့နောက် ထုပ်ပိုးမှု အသေး သို့မဟုတ် နမူနာကို မြည်းစမ်းပါ။ လက်ဖက်ရည် အတူတူကို ရောင်းသူအမျိုးမျိုးတွင် နှိုင်းယှဉ်ခြင်းဖြင့် ပုံမှန် စျေးနှုန်းကို ခန့်မှန်းနိုင်သည်။ ပုံပြင်အတွက် ငွေမပေးမီ အရသာသည် မိမိ အကြိုက်နှင့် ကိုက်ညီမှု ရှိ၊ မရှိ အတည်ပြုခြင်းသည် အသေချာဆုံး စမ်းသပ်မှုဖြစ်သည်။"
-   }
-  ],
-  "nl": [
-   {
-    "h": "Waar de prijs vandaan komt",
-    "p": "De prijs van thee wordt opgebouwd uit schaarse grondstof, het oogstmoment en handpluk, zorgvuldige verwerking, de naam van de regio en de tuin, verpakking en distributie. Zelfs binnen één regio verschillen vroege lentebladeren en late oogsten, knoppen en rijpe bladeren, sterk in prijs. Een hoge prijs alleen garandeert de smaak niet."
-   },
-   {
-    "h": "Tekenen van vervalsing en overdrijving",
-    "p": "Pauzeer wanneer een beroemde herkomst groot wordt afgedrukt, maar de producent en oogstdatum ontbreken, of wanneer een vermaarde thee ver onder de gebruikelijke marktprijs wordt verkocht. Wees ook voorzichtig wanneer het grootste deel van de prijs berust op moeilijk te verifiëren verhalen, zoals een hoge leeftijd of wedstrijdprijzen. Hetzelfde geldt voor thee met een overheersende geur en ongelijkmatige bladeren achter een prachtige beschrijving."
-   },
-   {
-    "h": "Controles vóór aankoop",
-    "p": "Zoek eerst naar de producent, herkomst en oogstdatum, en proef daarna een klein pakje of een monster. Dezelfde thee bij verschillende verkopers vergelijken geeft een gevoel voor de gangbare prijs. Voordat u voor een verhaal betaalt, is bevestigen dat de smaak bij uw eigen gehemelte past de zekerste test."
-   }
-  ],
-  "pl": [
-   {
-    "h": "Skąd bierze się cena",
-    "p": "Cena herbaty składa się z rzadkości surowca, terminu zbioru i ręcznego zrywania, starannego przetwarzania, nazwy regionu i ogrodu, opakowania oraz dystrybucji. Nawet w obrębie jednego regionu wczesnowiosenne liście i późne zbiory, pąki i dojrzałe liście, znacznie różnią się ceną. Sama wysoka cena nie gwarantuje smaku."
-   },
-   {
-    "h": "Oznaki podróbek i przesady",
-    "p": "Zatrzymaj się, gdy słynne pochodzenie jest wydrukowane wielkimi literami, ale brakuje producenta i daty zbioru, albo gdy uznana herbata jest sprzedawana znacznie poniżej zwykłej ceny rynkowej. Zachowaj też ostrożność, gdy większość ceny opiera się na trudnych do zweryfikowania historiach, takich jak sędziwy wiek czy nagrody konkursowe. To samo dotyczy herbaty o przytłaczającym zapachu i nierównych liściach, kryjącej się za wspaniałym opisem."
-   },
-   {
-    "h": "Kontrole przed zakupem",
-    "p": "Najpierw poszukaj producenta, pochodzenia i daty zbioru, a następnie spróbuj małego opakowania lub próbki. Porównanie tej samej herbaty u różnych sprzedawców pozwala wyczuć obowiązującą cenę. Zanim zapłacisz za historię, najpewniejszym sprawdzianem jest potwierdzenie, że smak odpowiada Twojemu podniebieniu."
-   }
-  ],
-  "pt": [
-   {
-    "h": "De onde vem o preço",
-    "p": "O preço de um chá é formado pela escassez da matéria-prima, pelo momento da colheita e pela colheita manual, pelo processamento cuidadoso, pelo nome da região e do jardim, pela embalagem e pela distribuição. Mesmo dentro de uma mesma região, as folhas do início da primavera e as colheitas tardias, os brotos e as folhas maduras, diferem muito em preço. Um preço elevado, por si só, não garante o sabor."
-   },
-   {
-    "h": "Sinais de falsificação e exagero",
-    "p": "Faça uma pausa quando uma origem famosa é impressa em letras grandes, mas faltam o produtor e a data de colheita, ou quando um chá célebre é vendido muito abaixo do seu preço habitual de mercado. Tenha cuidado, também, quando a maior parte do preço assenta em histórias difíceis de verificar, como uma grande idade ou prémios em concursos. O mesmo vale para um chá com aroma excessivamente intenso e folhas irregulares por trás de uma descrição esplêndida."
-   },
-   {
-    "h": "Verificações antes de comprar",
-    "p": "Primeiro, procure o produtor, a origem e a data de colheita; depois, prove uma embalagem pequena ou uma amostra. Comparar o mesmo chá entre vários vendedores ajuda a perceber o preço corrente. Antes de pagar por uma história, confirmar se o sabor agrada ao seu próprio paladar é o teste mais seguro."
-   }
-  ],
-  "ru": [
-   {
-    "h": "Откуда берётся цена",
-    "p": "Цена чая складывается из редкости сырья, сроков сбора и ручного сбора, тщательной обработки, названия региона и сада, упаковки и распространения. Даже в пределах одного региона листья ранней весны и поздний сбор, почки и зрелые листья сильно различаются по цене. Высокая цена сама по себе не гарантирует вкус."
-   },
-   {
-    "h": "Признаки подделок и преувеличений",
-    "p": "Остановитесь, если известное происхождение напечатано крупно, но производитель и дата сбора отсутствуют, или если знаменитый чай продаётся намного ниже обычной рыночной цены. Будьте осторожны и тогда, когда большая часть цены опирается на трудно проверяемые истории, такие как большой возраст или награды на конкурсах. То же относится к чаю с чрезмерно сильным запахом и неровными листьями за великолепным описанием."
-   },
-   {
-    "h": "Проверки перед покупкой",
-    "p": "Сначала посмотрите производителя, происхождение и дату сбора, затем попробуйте маленькую упаковку или образец. Сравнение одного и того же чая у разных продавцов даёт представление о текущей цене. Прежде чем платить за историю, убедиться, что вкус подходит вашему собственному вкусу, — самая надёжная проверка."
-   }
-  ],
-  "sv": [
-   {
-    "h": "Varifrån priset kommer",
-    "p": "Ett tes pris byggs upp av sällsynt råvara, skördetidpunkt och handplockning, noggrann bearbetning, regionens och trädgårdens namn, förpackning och distribution. Även inom en region skiljer sig tidiga vårblad och sena skördar, knoppar och mogna blad, mycket i pris. Ett högt pris ensamt garanterar inte smaken."
-   },
-   {
-    "h": "Tecken på förfalskning och överdrift",
-    "p": "Stanna upp när ett berömt ursprung trycks stort men producenten och skördedatumet saknas, eller när ett berömt te säljs långt under sitt vanliga marknadspris. Var också försiktig när större delen av priset vilar på svårverifierade berättelser som hög ålder eller tävlingspriser. Detsamma gäller te med överväldigande doft och ojämna blad bakom en praktfull beskrivning."
-   },
-   {
-    "h": "Kontroller före köp",
-    "p": "Leta först efter producent, ursprung och skördedatum, och smaka sedan på en liten förpackning eller ett prov. Att jämföra samma te hos olika säljare ger en känsla för det gängse priset. Innan du betalar för en berättelse är det säkraste testet att bekräfta att smaken passar din egen gom."
-   }
-  ],
-  "th": [
-   {
-    "h": "ราคามาจากไหน",
-    "p": "ราคาชาเกิดจากวัตถุดิบที่หายาก เวลาเก็บเกี่ยวและการเก็บด้วยมือ การแปรรูปอย่างพิถีพิถัน ชื่อของภูมิภาคและสวนชา บรรจุภัณฑ์และการจัดจำหน่าย แม้ในภูมิภาคเดียวกัน ใบชาต้นฤดูใบไม้ผลิกับการเก็บเกี่ยวช่วงปลาย ยอดชากับใบที่โตเต็มที่ ก็มีราคาต่างกันมาก ราคาสูงเพียงอย่างเดียวไม่รับประกันรสชาติ"
-   },
-   {
-    "h": "สัญญาณของของปลอมและการกล่าวเกินจริง",
-    "p": "หยุดคิดเมื่อแหล่งกำเนิดที่มีชื่อเสียงพิมพ์ตัวใหญ่แต่ไม่มีผู้ผลิตและวันที่เก็บเกี่ยว หรือเมื่อชาที่มีชื่อเสียงขายต่ำกว่าราคาตลาดปกติมาก ระวังเช่นกันเมื่อราคาส่วนใหญ่ตั้งอยู่บนเรื่องที่ตรวจสอบยาก เช่น อายุที่เก่าแก่มากหรือรางวัลจากการประกวด ชาที่กลิ่นแรงเกินไปและใบไม่สม่ำเสมอภายใต้คำบรรยายที่สวยหรูก็เช่นเดียวกัน"
-   },
-   {
-    "h": "การตรวจสอบก่อนซื้อ",
-    "p": "ก่อนอื่นดูผู้ผลิต แหล่งกำเนิด และวันที่เก็บเกี่ยว จากนั้นชิมจากซองเล็กหรือตัวอย่าง การเปรียบเทียบชาชนิดเดียวกันจากผู้ขายหลายรายช่วยให้เข้าใจราคาปัจจุบัน ก่อนจ่ายเงินให้กับเรื่องเล่า การยืนยันว่ารสชาติเหมาะกับรสนิยมของตนเองคือการทดสอบที่แน่นอนที่สุด"
-   }
-  ],
-  "tur": [
-   {
-    "h": "Fiyat nereden geliyor",
-    "p": "Bir çayın fiyatı, kıt ham madde, hasat zamanı ve elle toplama, özenli işleme, bölge ve bahçenin adı, ambalaj ve dağıtımdan oluşur. Aynı bölge içinde bile erken ilkbahar yaprakları ile geç hasatlar, tomurcuklar ile olgun yapraklar fiyat bakımından büyük farklılık gösterir. Yüksek fiyat tek başına lezzeti garanti etmez."
-   },
-   {
-    "h": "Sahte ürün ve abartı işaretleri",
-    "p": "Ünlü bir köken büyük harflerle basılmış ancak üretici ve hasat tarihi eksikse veya ünlü bir çay olağan piyasa fiyatının çok altında satılıyorsa bir durun. Fiyatın büyük kısmı, çok yaşlı olma veya yarışma ödülleri gibi doğrulanması zor hikâyelere dayanıyorsa da dikkatli olun. Görkemli bir açıklamanın arkasında aşırı güçlü kokusu ve düzensiz yaprakları olan çay için de aynısı geçerlidir."
-   },
-   {
-    "h": "Satın almadan önce kontroller",
-    "p": "Önce üreticiyi, kökeni ve hasat tarihini arayın, ardından küçük bir paketi veya numuneyi tadın. Aynı çayı satıcılar arasında karşılaştırmak, geçerli fiyat hakkında fikir verir. Bir hikâye için ödeme yapmadan önce lezzetin kendi damak tadınıza uygun olduğunu doğrulamak en kesin testtir."
-   }
-  ],
-  "vi": [
-   {
-    "h": "Giá đến từ đâu",
-    "p": "Giá của trà được tạo nên từ nguyên liệu khan hiếm, thời điểm thu hái và việc hái bằng tay, quá trình chế biến cẩn thận, tên tuổi của vùng trồng và vườn trà, bao bì và khâu phân phối. Ngay trong cùng một vùng, lá đầu xuân và lá thu hái muộn, búp và lá trưởng thành, có giá chênh lệch rất lớn. Chỉ riêng giá cao không bảo đảm hương vị."
-   },
-   {
-    "h": "Dấu hiệu của hàng giả và sự thổi phồng",
-    "p": "Hãy dừng lại khi tên một vùng trồng nổi tiếng được in thật lớn nhưng thiếu thông tin nhà sản xuất và ngày thu hái, hoặc khi một loại trà danh tiếng được bán thấp hơn nhiều so với giá thị trường thông thường. Cũng cần thận trọng khi phần lớn giá cả dựa trên những câu chuyện khó kiểm chứng như tuổi trà rất cao hay giải thưởng thi đấu. Điều tương tự cũng đúng với trà có mùi hương quá nồng và lá không đều đằng sau một mô tả hoa mỹ."
-   },
-   {
-    "h": "Kiểm tra trước khi mua",
-    "p": "Trước hết hãy tìm thông tin nhà sản xuất, nguồn gốc và ngày thu hái, sau đó nếm thử một gói nhỏ hoặc mẫu thử. So sánh cùng một loại trà ở nhiều người bán sẽ giúp bạn cảm nhận được mức giá phổ biến. Trước khi trả tiền cho một câu chuyện, việc xác nhận hương vị có hợp với khẩu vị của chính bạn hay không là cách kiểm chứng chắc chắn nhất."
-   }
-  ],
-  "zh-CN": [
-   {
-    "h": "价格从何而来",
-    "p": "茶叶的价格由原料的稀缺性、采摘时节与手工采摘的程度、制茶的用心、产地与茶园的名气、包装与流通环节共同构成。即使同一产地，春茶头采与晚采、芽头为主与成熟叶，价格也相差很大。价格高本身并不能保证滋味。"
-   },
-   {
-    "h": "假冒与夸大的信号",
-    "p": "如果著名产地的名字印得很大，却没有生产者与采摘时间，或者名茶以远低于行情的价格出售，最好先停一停。若价格的大部分来自难以核实的故事，如陈年年份或获奖经历，也要谨慎。香气过分浓烈、叶形不整却只有华丽说明的茶，同样如此。"
-   },
-   {
-    "h": "购买前的核查顺序",
-    "p": "先看是否标明生产者、产地与采摘时间，再用小包装或试饮确认滋味。多比较几家卖同一款茶的价格，就能形成行情感。在为故事付钱之前，先确认滋味是否合自己的口味，是最可靠的辨别方法。"
-   }
-  ]
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "من أين يأتي السعر",
+     "p": "يتكوّن سعر الشاي من ندرة المادة الخام، وتوقيت الحصاد والقطف اليدوي، ودقة التصنيع، واسم المنطقة والمزرعة، والتغليف والتوزيع. حتى داخل المنطقة الواحدة، تختلف أوراق الربيع المبكرة عن الحصاد المتأخر، والبراعم عن الأوراق الناضجة، اختلافًا كبيرًا في السعر. السعر المرتفع وحده لا يضمن النكهة."
+    },
+    {
+     "h": "علامات التزييف والمبالغة",
+     "p": "توقف عندما يُطبع اسم منشأ مشهور بخط كبير لكن المنتج وتاريخ الحصاد غائبان، أو عندما يُباع شاي مشهور بسعر أقل بكثير من سعر السوق المعتاد. كن حذرًا أيضًا عندما يعتمد معظم السعر على قصص يصعب التحقق منها مثل القدم الكبير أو جوائز المسابقات. وينطبق الأمر نفسه على الشاي ذي الرائحة الطاغية والأوراق غير المتجانسة خلف وصف براق."
+    },
+    {
+     "h": "فحوص قبل الشراء",
+     "p": "ابحث أولًا عن المنتج والمنشأ وتاريخ الحصاد، ثم تذوق عبوة صغيرة أو عينة. مقارنة الشاي نفسه لدى بائعين مختلفين تبني إحساسًا بالسعر السائد. قبل أن تدفع مقابل قصة، فإن التأكد من أن النكهة تناسب ذوقك هو الاختبار الأكثر موثوقية."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvor prisen kommer fra",
+     "p": "En tes pris bygges op af sjældne råvarer, høsttidspunkt og håndplukning, omhyggelig forarbejdning, regionens og havens navn, emballage og distribution. Selv inden for én region er der stor prisforskel på tidlige forårsblade og sene høster, knopper og modne blade. En høj pris alene garanterer ikke smagen."
+    },
+    {
+     "h": "Tegn på forfalskning og overdrivelse",
+     "p": "Stop op, når et berømt oprindelsessted er trykt med store bogstaver, men producenten og høstdatoen mangler, eller når en berømmet te sælges langt under sin sædvanlige markedspris. Vær også forsigtig, når det meste af prisen hviler på historier, der er svære at verificere, såsom høj alder eller konkurrencepriser. Det samme gælder te med en overvældende duft og ujævne blade bag en pragtfuld beskrivelse."
+    },
+    {
+     "h": "Kontroller før køb",
+     "p": "Se først efter producent, oprindelse og høstdato, og smag derefter en lille pakke eller en prøve. At sammenligne den samme te hos flere sælgere giver en fornemmelse af den gængse pris. Før du betaler for en historie, er det sikreste test at bekræfte, at smagen passer til din egen gane."
+    }
+   ],
+   "de": [
+    {
+     "h": "Woher der Preis kommt",
+     "p": "Der Preis eines Tees entsteht aus knappen Rohstoffen, Erntezeitpunkt und Handpflückung, sorgfältiger Verarbeitung, dem Namen der Region und des Gartens, Verpackung und Vertrieb. Selbst innerhalb einer Region unterscheiden sich frühe Frühlingsblätter und späte Ernten, Knospen und reife Blätter stark im Preis. Ein hoher Preis allein garantiert kein Aroma."
+    },
+    {
+     "h": "Anzeichen für Fälschungen und Übertreibungen",
+     "p": "Halten Sie inne, wenn eine berühmte Herkunft groß aufgedruckt ist, aber Produzent und Erntedatum fehlen, oder wenn ein gefeierter Tee weit unter seinem üblichen Marktpreis verkauft wird. Seien Sie auch vorsichtig, wenn der größte Teil des Preises auf schwer überprüfbaren Geschichten wie großem Alter oder Wettbewerbspreisen beruht. Dasselbe gilt für Tee mit überwältigendem Duft und ungleichmäßigen Blättern hinter einer glanzvollen Beschreibung."
+    },
+    {
+     "h": "Prüfungen vor dem Kauf",
+     "p": "Suchen Sie zuerst nach Produzent, Herkunft und Erntedatum und probieren Sie dann eine kleine Packung oder eine Probe. Der Vergleich desselben Tees bei verschiedenen Verkäufern vermittelt ein Gefühl für den üblichen Preis. Bevor Sie für eine Geschichte zahlen, ist die Bestätigung, dass der Geschmack zu Ihrem eigenen Gaumen passt, der sicherste Test."
+    }
+   ],
+   "en": [
+    {
+     "h": "Where the price comes from",
+     "p": "A tea's price is built from scarce raw material, harvest timing and hand picking, careful processing, the name of the region and garden, packaging and distribution. Even within one region, early spring leaves and late harvests, buds and mature leaves, differ greatly in price. A high price alone does not guarantee flavor."
+    },
+    {
+     "h": "Signs of fakes and exaggeration",
+     "p": "Pause when a famous origin is printed large but the producer and harvest date are missing, or when a celebrated tea is sold far below its usual market price. Be careful, too, when most of the price rests on hard-to-verify stories such as great age or competition awards. The same goes for tea with an overpowering scent and uneven leaves behind a splendid description."
+    },
+    {
+     "h": "Checks before you buy",
+     "p": "First look for the producer, origin and harvest date, then taste a small pack or a sample. Comparing the same tea across sellers builds a sense of the going rate. Before paying for a story, confirming that the flavor suits your own palate is the surest test."
+    }
+   ],
+   "es": [
+    {
+     "h": "De dónde viene el precio",
+     "p": "El precio de un té se forma a partir de la escasez de la materia prima, el momento de la cosecha y la recolección manual, el procesamiento cuidadoso, el nombre de la región y del jardín, el envase y la distribución. Incluso dentro de una misma región, las hojas de principios de primavera y las cosechas tardías, los brotes y las hojas maduras, difieren mucho en precio. Un precio alto por sí solo no garantiza el sabor."
+    },
+    {
+     "h": "Señales de falsificación y exageración",
+     "p": "Haga una pausa cuando un origen famoso aparece impreso en grande pero faltan el productor y la fecha de cosecha, o cuando un té célebre se vende muy por debajo de su precio habitual de mercado. Tenga cuidado también cuando la mayor parte del precio se apoya en historias difíciles de verificar, como una gran antigüedad o premios en concursos. Lo mismo ocurre con un té de aroma abrumador y hojas irregulares detrás de una descripción espléndida."
+    },
+    {
+     "h": "Comprobaciones antes de comprar",
+     "p": "Primero busque el productor, el origen y la fecha de cosecha, y luego pruebe un paquete pequeño o una muestra. Comparar el mismo té entre vendedores ayuda a hacerse una idea del precio habitual. Antes de pagar por una historia, confirmar que el sabor se adapta a su propio paladar es la prueba más segura."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mistä hinta muodostuu",
+     "p": "Teen hinta muodostuu raaka-aineen niukkuudesta, sadonkorjuun ajankohdasta ja käsin poimimisesta, huolellisesta valmistuksesta, alueen ja teetarhan nimestä sekä pakkauksesta ja jakelusta. Samallakin alueella varhaisen kevään lehdet ja myöhäinen sato, silmut ja kypsät lehdet, eroavat hinnaltaan suuresti. Korkea hinta yksinään ei takaa makua."
+    },
+    {
+     "h": "Väärennösten ja liioittelun merkkejä",
+     "p": "Pysähdy, jos kuuluisa alkuperä on painettu suurella, mutta tuottaja ja sadonkorjuun ajankohta puuttuvat, tai jos tunnettua teetä myydään selvästi tavallista markkinahintaa halvemmalla. Ole varovainen myös silloin, kun suurin osa hinnasta perustuu vaikeasti tarkistettaviin kertomuksiin, kuten korkeaan ikään tai kilpailupalkintoihin. Sama koskee teetä, jonka tuoksu on ylivoimaisen voimakas ja lehdet epätasaisia, vaikka kuvaus olisi loistokas."
+    },
+    {
+     "h": "Tarkistukset ennen ostoa",
+     "p": "Katso ensin tuottaja, alkuperä ja sadonkorjuun ajankohta ja maista sitten pientä pakkausta tai näytettä. Saman teen vertaaminen eri myyjillä auttaa hahmottamaan tavallisen hintatason. Ennen kuin maksat tarinasta, varmista, että maku sopii omalle makuaistillesi — se on varmin testi."
+    }
+   ],
+   "fr": [
+    {
+     "h": "D'où vient le prix",
+     "p": "Le prix d'un thé se construit à partir de la rareté de la matière première, du moment de la récolte et de la cueillette à la main, d'une fabrication soignée, du nom de la région et du jardin, de l'emballage et de la distribution. Même au sein d'une même région, les feuilles du début du printemps et les récoltes tardives, les bourgeons et les feuilles matures, diffèrent grandement en prix. Un prix élevé à lui seul ne garantit pas la saveur."
+    },
+    {
+     "h": "Signes de contrefaçon et d'exagération",
+     "p": "Faites une pause lorsqu'une origine célèbre est imprimée en gros mais que le producteur et la date de récolte manquent, ou lorsqu'un thé réputé est vendu bien en dessous de son prix habituel sur le marché. Soyez prudent aussi lorsque l'essentiel du prix repose sur des histoires difficiles à vérifier, comme un grand âge ou des prix de concours. Il en va de même pour un thé au parfum envahissant et aux feuilles irrégulières derrière une description splendide."
+    },
+    {
+     "h": "Vérifications avant d'acheter",
+     "p": "Cherchez d'abord le producteur, l'origine et la date de récolte, puis goûtez un petit paquet ou un échantillon. Comparer le même thé chez plusieurs vendeurs donne une idée du prix habituel. Avant de payer pour une histoire, confirmer que la saveur convient à votre propre palais est le test le plus sûr."
+    }
+   ],
+   "hi": [
+    {
+     "h": "कीमत कहाँ से आती है",
+     "p": "चाय की कीमत दुर्लभ कच्चे माल, फसल के समय और हाथ से तोड़ने, सावधानीपूर्वक प्रसंस्करण, क्षेत्र और बागान के नाम, पैकेजिंग और वितरण से बनती है। एक ही क्षेत्र के भीतर भी, वसंत की शुरुआती पत्तियाँ और देर की फसल, कलियाँ और परिपक्व पत्तियाँ कीमत में बहुत भिन्न होती हैं। केवल ऊँची कीमत स्वाद की गारंटी नहीं देती।"
+    },
+    {
+     "h": "नकली और अतिशयोक्ति के संकेत",
+     "p": "तब रुकें जब प्रसिद्ध मूल स्थान बड़े अक्षरों में छपा हो लेकिन उत्पादक और फसल की तारीख गायब हों, या जब कोई प्रसिद्ध चाय अपने सामान्य बाजार मूल्य से बहुत कम पर बेची जा रही हो। तब भी सावधान रहें जब कीमत का अधिकांश हिस्सा कठिनाई से सत्यापित होने वाली कहानियों पर टिका हो, जैसे बहुत पुरानी उम्र या प्रतियोगिता पुरस्कार। शानदार विवरण के पीछे अत्यधिक तेज़ सुगंध और असमान पत्तियों वाली चाय के बारे में भी यही बात लागू होती है।"
+    },
+    {
+     "h": "खरीदने से पहले जाँच",
+     "p": "पहले उत्पादक, मूल स्थान और फसल की तारीख देखें, फिर एक छोटा पैकेट या नमूना चखें। एक ही चाय की विभिन्न विक्रेताओं के बीच तुलना करने से प्रचलित दर का अंदाज़ा बनता है। किसी कहानी के लिए भुगतान करने से पहले, यह पुष्टि करना कि स्वाद आपके अपने स्वाद के अनुकूल है, सबसे निश्चित परीक्षण है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Dari mana harga berasal",
+     "p": "Harga teh terbentuk dari bahan baku yang langka, waktu panen dan pemetikan dengan tangan, pengolahan yang cermat, nama daerah dan kebun, pengemasan dan distribusi. Bahkan di dalam satu daerah, daun awal musim semi dan panen akhir, kuncup dan daun matang, sangat berbeda harganya. Harga tinggi saja tidak menjamin rasa."
+    },
+    {
+     "h": "Tanda-tanda palsu dan berlebihan",
+     "p": "Berhentilah sejenak ketika asal terkenal dicetak besar tetapi produsen dan tanggal panen tidak ada, atau ketika teh terkenal dijual jauh di bawah harga pasar biasanya. Berhati-hatilah juga ketika sebagian besar harga bertumpu pada cerita yang sulit diverifikasi seperti usia yang sangat tua atau penghargaan lomba. Hal yang sama berlaku untuk teh dengan aroma yang sangat kuat dan daun yang tidak merata di balik deskripsi yang megah."
+    },
+    {
+     "h": "Pemeriksaan sebelum membeli",
+     "p": "Pertama carilah produsen, asal, dan tanggal panen, lalu cicipi kemasan kecil atau sampel. Membandingkan teh yang sama di berbagai penjual membangun rasa tentang harga yang berlaku. Sebelum membayar untuk sebuah cerita, memastikan rasa sesuai dengan selera Anda sendiri adalah ujian yang paling pasti."
+    }
+   ],
+   "it": [
+    {
+     "h": "Da dove viene il prezzo",
+     "p": "Il prezzo di un tè è formato dalla scarsità della materia prima, dal periodo di raccolta e dalla raccolta a mano, dalla cura nella lavorazione, dal nome della regione e del giardino, dal confezionamento e dalla distribuzione. Anche all'interno di una stessa regione, le foglie di inizio primavera e i raccolti tardivi, le gemme e le foglie mature, differiscono molto nel prezzo. Un prezzo elevato da solo non garantisce il sapore."
+    },
+    {
+     "h": "Segnali di falsi ed esagerazioni",
+     "p": "Fermatevi quando un'origine famosa è stampata in grande ma mancano il produttore e la data di raccolta, o quando un tè celebre viene venduto molto al di sotto del suo abituale prezzo di mercato. Fate attenzione anche quando la maggior parte del prezzo si basa su storie difficili da verificare, come una grande età o premi in concorsi. Lo stesso vale per un tè dal profumo eccessivo e dalle foglie irregolari dietro una descrizione splendida."
+    },
+    {
+     "h": "Controlli prima dell'acquisto",
+     "p": "Cercate prima il produttore, l'origine e la data di raccolta, poi assaggiate una piccola confezione o un campione. Confrontare lo stesso tè tra diversi venditori aiuta a farsi un'idea del prezzo corrente. Prima di pagare per una storia, verificare che il sapore si adatti al proprio palato è la prova più sicura."
+    }
+   ],
+   "ja": [
+    {
+     "h": "価格はどこから来るのか",
+     "p": "お茶の価格は、原料の希少性、収穫時期と手摘みの程度、丁寧な製茶、産地と茶園の名前、包装と流通によって作られます。同じ産地でも、早春の葉と遅い収穫、芽と成熟した葉では価格が大きく異なります。価格が高いだけでは、味は保証されません。"
+    },
+    {
+     "h": "偽物と誇張のサイン",
+     "p": "有名な産地が大きく印刷されているのに生産者と収穫日がない場合や、名茶が通常の市場価格を大きく下回って売られている場合は、一度立ち止まりましょう。価格の大部分が、古い年代や品評会の受賞といった確認しにくい話に基づいている場合も注意が必要です。華やかな説明の裏で香りが強すぎ、葉の形が不揃いなお茶も同様です。"
+    },
+    {
+     "h": "買う前の確認",
+     "p": "まず生産者、産地、収穫日を確認し、次に小さいパックや試飲で味わってみましょう。同じお茶を複数の販売店で比べると、相場感がつかめます。物語にお金を払う前に、味が自分の口に合うか確かめることが最も確実な見分け方です。"
+    }
+   ],
+   "km": [
+    {
+     "h": "តម្លៃកើតមកពីណា",
+     "p": "តម្លៃតែបង្កើតឡើងពីភាពកម្រនៃវត្ថុធាតុដើម ពេលវេលាប្រមូលផល និងការបេះដោយដៃ ការផលិតយ៉ាងយកចិត្តទុកដាក់ ឈ្មោះតំបន់ និងចម្ការតែ ការវេចខ្ចប់ និងការចែកចាយ។ សូម្បីតែនៅក្នុងតំបន់តែមួយ ស្លឹកដើមនិទាឃរដូវ និងផលប្រមូលយឺត ពន្លក និងស្លឹកចាស់ ក៏មានតម្លៃខុសគ្នាច្រើន។ តម្លៃខ្ពស់តែមួយមុខមិនធានារសជាតិឡើយ។"
+    },
+    {
+     "h": "សញ្ញានៃរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស",
+     "p": "ចូរឈប់សិន នៅពេលប្រភពដ៏ល្បីត្រូវបានបោះពុម្ពធំៗ ប៉ុន្តែគ្មានឈ្មោះអ្នកផលិត និងថ្ងៃប្រមូលផល ឬនៅពេលតែដ៏ល្បីលក់ថោកជាងតម្លៃទីផ្សារធម្មតាច្រើន។ ចូរប្រយ័ត្នផងដែរ នៅពេលតម្លៃភាគច្រើនផ្អែកលើរឿងដែលពិបាកផ្ទៀងផ្ទាត់ ដូចជាអាយុច្រើន ឬពានរង្វាន់ប្រកួត។ ដូចគ្នានេះដែរចំពោះតែដែលមានក្លិនខ្លាំងពេក និងស្លឹកមិនស្មើគ្នា ទោះបីការពិពណ៌នាស្រស់ស្អាតក៏ដោយ។"
+    },
+    {
+     "h": "ការពិនិត្យមុនពេលទិញ",
+     "p": "ដំបូង សូមរកមើលអ្នកផលិត ប្រភព និងថ្ងៃប្រមូលផល បន្ទាប់មកភ្លក់កញ្ចប់តូច ឬគំរូ។ ការប្រៀបធៀបតែដូចគ្នានៅអ្នកលក់ផ្សេងៗ ជួយឱ្យដឹងពីតម្លៃធម្មតា។ មុនពេលបង់ប្រាក់សម្រាប់រឿងមួយ ការធានាថារសជាតិសមនឹងរសនិយមរបស់អ្នក គឺជាការសាកល្បងដែលប្រាកដបំផុត។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "가격이 만들어지는 자리",
+     "p": "차 가격은 원료의 희소성, 수확 시기와 손으로 딴 정도, 제다의 정성, 산지와 다원의 이름, 포장과 유통 단계가 겹쳐 만들어집니다. 같은 산지라도 봄 첫물과 늦은 수확, 싹 위주와 성숙한 잎은 값이 크게 다릅니다. 비싸다는 사실만으로 맛이 보장되지는 않습니다."
+    },
+    {
+     "h": "위조와 과장의 신호",
+     "p": "유명 산지 이름만 크게 내세우고 생산자와 수확 시기가 없거나, 시세가 크게 무너진 가격에 명차를 판다면 한 번 멈추는 편이 좋습니다. 오래된 보이차나 대회 수상처럼 확인이 어려운 이야기가 가격의 대부분을 차지하는 경우도 조심해야 합니다. 향이 지나치게 강하고 잎 모양이 고르지 않은데 설명만 화려한 차도 마찬가지입니다."
+    },
+    {
+     "h": "사기 전 확인 순서",
+     "p": "먼저 생산자·산지·수확 시기가 적혀 있는지 보고, 다음으로 소포장이나 시음으로 맛을 확인하세요. 같은 차를 여러 판매처와 비교하면 시세 감각이 생깁니다. 이야기에 값을 치르기 전에, 내 입에 맞는 맛인지부터 확인하는 것이 가장 확실한 구별법입니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Үнэ хаанаас үүсдэг вэ",
+     "p": "Цайны үнэ түүхий эдийн ховор байдал, хураалтын цаг хугацаа болон гараар түүх, анхааралтай боловсруулалт, бүс нутаг болон цайны цэцэрлэгийн нэр, сав баглаа боодол, түгээлтээс бүрддэг. Нэг бүс нутаг дотор ч хаврын эхэн үеийн навч болон хожуу хураалт, нахиа болон боловсорсон навчны үнэ ихээхэн ялгаатай. Өндөр үнэ дангаараа амтыг баталгаажуулдаггүй."
+    },
+    {
+     "h": "Хуурамч болон хэтрүүлгийн шинж тэмдэг",
+     "p": "Алдартай гарал үүслийг томоор хэвлэсэн атлаа үйлдвэрлэгч болон хураалтын огноо байхгүй бол, эсвэл алдартай цайг ердийн зах зээлийн үнээс хамаагүй хямд зарж байвал түр зогсоорой. Үнийн ихэнх хэсэг нь их нас эсвэл уралдааны шагнал гэх мэт шалгахад хэцүү түүх дээр тулгуурлаж байвал мөн болгоомжтой байгаарай. Гоёмсог тайлбарын цаана хэт хүчтэй үнэртэй, тэгш бус навчтай цай ч мөн адил."
+    },
+    {
+     "h": "Худалдан авахаас өмнөх шалгалт",
+     "p": "Эхлээд үйлдвэрлэгч, гарал үүсэл, хураалтын огноог хайж, дараа нь жижиг савлагаа эсвэл дээжийг амтлаарай. Ижил цайг өөр өөр худалдагчаас харьцуулах нь ердийн үнийн түвшинг мэдрэхэд тусалдаг. Түүхэнд төлөхөөс өмнө амт нь таны өөрийн амтанд тохирч байгаа эсэхийг баталгаажуулах нь хамгийн найдвартай шалгуур юм."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Dari mana harga itu datang",
+     "p": "Harga teh terbentuk daripada bahan mentah yang sukar diperoleh, masa tuaian dan petikan tangan, pemprosesan yang teliti, nama kawasan dan ladang, pembungkusan dan pengedaran. Walaupun dalam kawasan yang sama, daun awal musim bunga dan tuaian lewat, pucuk dan daun matang, berbeza besar dari segi harga. Harga yang tinggi sahaja tidak menjamin rasa."
+    },
+    {
+     "h": "Tanda-tanda palsu dan keterlaluan",
+     "p": "Berhenti seketika apabila asal usul terkenal dicetak besar tetapi pengeluar dan tarikh tuaian tiada, atau apabila teh terkenal dijual jauh di bawah harga pasaran biasanya. Berhati-hati juga apabila sebahagian besar harga bergantung pada cerita yang sukar disahkan seperti usia yang sangat lama atau anugerah pertandingan. Perkara yang sama berlaku untuk teh yang baunya terlalu kuat dan daunnya tidak sekata di sebalik penerangan yang indah."
+    },
+    {
+     "h": "Semakan sebelum membeli",
+     "p": "Pertama, cari pengeluar, asal usul dan tarikh tuaian, kemudian rasa pek kecil atau sampel. Membandingkan teh yang sama antara penjual membantu memahami harga semasa. Sebelum membayar untuk sebuah cerita, memastikan rasanya sesuai dengan selera sendiri ialah ujian yang paling pasti."
+    }
+   ],
+   "my": [
+    {
+     "h": "စျေးနှုန်း မည်ကဲ့သို့ ဖြစ်ပေါ်လာသနည်း",
+     "p": "လက်ဖက်ရည် စျေးနှုန်းသည် ကုန်ကြမ်း ရှားပါးမှု၊ ခူးဆွတ်ချိန်နှင့် လက်ဖြင့် ခူးခြင်း၊ ဂရုတစိုက် ပြုလုပ်မှု၊ ဒေသနှင့် လက်ဖက်ခြံ အမည်၊ ထုပ်ပိုးမှုနှင့် ဖြန့်ဖြူးမှုတို့မှ ဖြစ်ပေါ်လာသည်။ ဒေသတစ်ခုတည်းအတွင်း၌ပင် နွေဦးအစောပိုင်း အရွက်နှင့် နောက်ကျ ခူးဆွတ်မှု၊ အညွန့်နှင့် ရင့်မှည့်သော အရွက်တို့ စျေးနှုန်း များစွာ ကွာခြားသည်။ စျေးနှုန်းမြင့်မားရုံဖြင့် အရသာကို အာမမခံနိုင်ပါ။"
+    },
+    {
+     "h": "အတုနှင့် ချဲ့ကားမှု လက္ခဏာများ",
+     "p": "နာမည်ကြီး မူလဒေသကို ကြီးကြီး ရိုက်နှိပ်ထားသော်လည်း ထုတ်လုပ်သူနှင့် ခူးဆွတ်ရက် မပါရှိလျှင်၊ သို့မဟုတ် နာမည်ကြီး လက်ဖက်ရည်ကို ပုံမှန် စျေးကွက်စျေးထက် များစွာ လျှော့၍ ရောင်းလျှင် ခဏ ရပ်တန့်ပါ။ စျေးနှုန်း အများစုသည် အသက်ကြီးခြင်း သို့မဟုတ် ပြိုင်ပွဲဆုများကဲ့သို့ စစ်ဆေးရန် ခက်ခဲသော ပုံပြင်များပေါ်တွင် မူတည်နေလျှင်လည်း သတိထားပါ။ ခမ်းနားသော ဖော်ပြချက်နောက်ကွယ်တွင် အလွန်ပြင်းသော ရနံ့နှင့် မညီညာသော အရွက်ရှိသော လက်ဖက်ရည်လည်း အလားတူပင်။"
+    },
+    {
+     "h": "မဝယ်မီ စစ်ဆေးမှုများ",
+     "p": "ဦးစွာ ထုတ်လုပ်သူ၊ မူလဒေသနှင့် ခူးဆွတ်ရက်ကို ရှာပါ၊ ထို့နောက် ထုပ်ပိုးမှု အသေး သို့မဟုတ် နမူနာကို မြည်းစမ်းပါ။ လက်ဖက်ရည် အတူတူကို ရောင်းသူအမျိုးမျိုးတွင် နှိုင်းယှဉ်ခြင်းဖြင့် ပုံမှန် စျေးနှုန်းကို ခန့်မှန်းနိုင်သည်။ ပုံပြင်အတွက် ငွေမပေးမီ အရသာသည် မိမိ အကြိုက်နှင့် ကိုက်ညီမှု ရှိ၊ မရှိ အတည်ပြုခြင်းသည် အသေချာဆုံး စမ်းသပ်မှုဖြစ်သည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Waar de prijs vandaan komt",
+     "p": "De prijs van thee wordt opgebouwd uit schaarse grondstof, het oogstmoment en handpluk, zorgvuldige verwerking, de naam van de regio en de tuin, verpakking en distributie. Zelfs binnen één regio verschillen vroege lentebladeren en late oogsten, knoppen en rijpe bladeren, sterk in prijs. Een hoge prijs alleen garandeert de smaak niet."
+    },
+    {
+     "h": "Tekenen van vervalsing en overdrijving",
+     "p": "Pauzeer wanneer een beroemde herkomst groot wordt afgedrukt, maar de producent en oogstdatum ontbreken, of wanneer een vermaarde thee ver onder de gebruikelijke marktprijs wordt verkocht. Wees ook voorzichtig wanneer het grootste deel van de prijs berust op moeilijk te verifiëren verhalen, zoals een hoge leeftijd of wedstrijdprijzen. Hetzelfde geldt voor thee met een overheersende geur en ongelijkmatige bladeren achter een prachtige beschrijving."
+    },
+    {
+     "h": "Controles vóór aankoop",
+     "p": "Zoek eerst naar de producent, herkomst en oogstdatum, en proef daarna een klein pakje of een monster. Dezelfde thee bij verschillende verkopers vergelijken geeft een gevoel voor de gangbare prijs. Voordat u voor een verhaal betaalt, is bevestigen dat de smaak bij uw eigen gehemelte past de zekerste test."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Skąd bierze się cena",
+     "p": "Cena herbaty składa się z rzadkości surowca, terminu zbioru i ręcznego zrywania, starannego przetwarzania, nazwy regionu i ogrodu, opakowania oraz dystrybucji. Nawet w obrębie jednego regionu wczesnowiosenne liście i późne zbiory, pąki i dojrzałe liście, znacznie różnią się ceną. Sama wysoka cena nie gwarantuje smaku."
+    },
+    {
+     "h": "Oznaki podróbek i przesady",
+     "p": "Zatrzymaj się, gdy słynne pochodzenie jest wydrukowane wielkimi literami, ale brakuje producenta i daty zbioru, albo gdy uznana herbata jest sprzedawana znacznie poniżej zwykłej ceny rynkowej. Zachowaj też ostrożność, gdy większość ceny opiera się na trudnych do zweryfikowania historiach, takich jak sędziwy wiek czy nagrody konkursowe. To samo dotyczy herbaty o przytłaczającym zapachu i nierównych liściach, kryjącej się za wspaniałym opisem."
+    },
+    {
+     "h": "Kontrole przed zakupem",
+     "p": "Najpierw poszukaj producenta, pochodzenia i daty zbioru, a następnie spróbuj małego opakowania lub próbki. Porównanie tej samej herbaty u różnych sprzedawców pozwala wyczuć obowiązującą cenę. Zanim zapłacisz za historię, najpewniejszym sprawdzianem jest potwierdzenie, że smak odpowiada Twojemu podniebieniu."
+    }
+   ],
+   "pt": [
+    {
+     "h": "De onde vem o preço",
+     "p": "O preço de um chá é formado pela escassez da matéria-prima, pelo momento da colheita e pela colheita manual, pelo processamento cuidadoso, pelo nome da região e do jardim, pela embalagem e pela distribuição. Mesmo dentro de uma mesma região, as folhas do início da primavera e as colheitas tardias, os brotos e as folhas maduras, diferem muito em preço. Um preço elevado, por si só, não garante o sabor."
+    },
+    {
+     "h": "Sinais de falsificação e exagero",
+     "p": "Faça uma pausa quando uma origem famosa é impressa em letras grandes, mas faltam o produtor e a data de colheita, ou quando um chá célebre é vendido muito abaixo do seu preço habitual de mercado. Tenha cuidado, também, quando a maior parte do preço assenta em histórias difíceis de verificar, como uma grande idade ou prémios em concursos. O mesmo vale para um chá com aroma excessivamente intenso e folhas irregulares por trás de uma descrição esplêndida."
+    },
+    {
+     "h": "Verificações antes de comprar",
+     "p": "Primeiro, procure o produtor, a origem e a data de colheita; depois, prove uma embalagem pequena ou uma amostra. Comparar o mesmo chá entre vários vendedores ajuda a perceber o preço corrente. Antes de pagar por uma história, confirmar se o sabor agrada ao seu próprio paladar é o teste mais seguro."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Откуда берётся цена",
+     "p": "Цена чая складывается из редкости сырья, сроков сбора и ручного сбора, тщательной обработки, названия региона и сада, упаковки и распространения. Даже в пределах одного региона листья ранней весны и поздний сбор, почки и зрелые листья сильно различаются по цене. Высокая цена сама по себе не гарантирует вкус."
+    },
+    {
+     "h": "Признаки подделок и преувеличений",
+     "p": "Остановитесь, если известное происхождение напечатано крупно, но производитель и дата сбора отсутствуют, или если знаменитый чай продаётся намного ниже обычной рыночной цены. Будьте осторожны и тогда, когда большая часть цены опирается на трудно проверяемые истории, такие как большой возраст или награды на конкурсах. То же относится к чаю с чрезмерно сильным запахом и неровными листьями за великолепным описанием."
+    },
+    {
+     "h": "Проверки перед покупкой",
+     "p": "Сначала посмотрите производителя, происхождение и дату сбора, затем попробуйте маленькую упаковку или образец. Сравнение одного и того же чая у разных продавцов даёт представление о текущей цене. Прежде чем платить за историю, убедиться, что вкус подходит вашему собственному вкусу, — самая надёжная проверка."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Varifrån priset kommer",
+     "p": "Ett tes pris byggs upp av sällsynt råvara, skördetidpunkt och handplockning, noggrann bearbetning, regionens och trädgårdens namn, förpackning och distribution. Även inom en region skiljer sig tidiga vårblad och sena skördar, knoppar och mogna blad, mycket i pris. Ett högt pris ensamt garanterar inte smaken."
+    },
+    {
+     "h": "Tecken på förfalskning och överdrift",
+     "p": "Stanna upp när ett berömt ursprung trycks stort men producenten och skördedatumet saknas, eller när ett berömt te säljs långt under sitt vanliga marknadspris. Var också försiktig när större delen av priset vilar på svårverifierade berättelser som hög ålder eller tävlingspriser. Detsamma gäller te med överväldigande doft och ojämna blad bakom en praktfull beskrivning."
+    },
+    {
+     "h": "Kontroller före köp",
+     "p": "Leta först efter producent, ursprung och skördedatum, och smaka sedan på en liten förpackning eller ett prov. Att jämföra samma te hos olika säljare ger en känsla för det gängse priset. Innan du betalar för en berättelse är det säkraste testet att bekräfta att smaken passar din egen gom."
+    }
+   ],
+   "th": [
+    {
+     "h": "ราคามาจากไหน",
+     "p": "ราคาชาเกิดจากวัตถุดิบที่หายาก เวลาเก็บเกี่ยวและการเก็บด้วยมือ การแปรรูปอย่างพิถีพิถัน ชื่อของภูมิภาคและสวนชา บรรจุภัณฑ์และการจัดจำหน่าย แม้ในภูมิภาคเดียวกัน ใบชาต้นฤดูใบไม้ผลิกับการเก็บเกี่ยวช่วงปลาย ยอดชากับใบที่โตเต็มที่ ก็มีราคาต่างกันมาก ราคาสูงเพียงอย่างเดียวไม่รับประกันรสชาติ"
+    },
+    {
+     "h": "สัญญาณของของปลอมและการกล่าวเกินจริง",
+     "p": "หยุดคิดเมื่อแหล่งกำเนิดที่มีชื่อเสียงพิมพ์ตัวใหญ่แต่ไม่มีผู้ผลิตและวันที่เก็บเกี่ยว หรือเมื่อชาที่มีชื่อเสียงขายต่ำกว่าราคาตลาดปกติมาก ระวังเช่นกันเมื่อราคาส่วนใหญ่ตั้งอยู่บนเรื่องที่ตรวจสอบยาก เช่น อายุที่เก่าแก่มากหรือรางวัลจากการประกวด ชาที่กลิ่นแรงเกินไปและใบไม่สม่ำเสมอภายใต้คำบรรยายที่สวยหรูก็เช่นเดียวกัน"
+    },
+    {
+     "h": "การตรวจสอบก่อนซื้อ",
+     "p": "ก่อนอื่นดูผู้ผลิต แหล่งกำเนิด และวันที่เก็บเกี่ยว จากนั้นชิมจากซองเล็กหรือตัวอย่าง การเปรียบเทียบชาชนิดเดียวกันจากผู้ขายหลายรายช่วยให้เข้าใจราคาปัจจุบัน ก่อนจ่ายเงินให้กับเรื่องเล่า การยืนยันว่ารสชาติเหมาะกับรสนิยมของตนเองคือการทดสอบที่แน่นอนที่สุด"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Fiyat nereden geliyor",
+     "p": "Bir çayın fiyatı, kıt ham madde, hasat zamanı ve elle toplama, özenli işleme, bölge ve bahçenin adı, ambalaj ve dağıtımdan oluşur. Aynı bölge içinde bile erken ilkbahar yaprakları ile geç hasatlar, tomurcuklar ile olgun yapraklar fiyat bakımından büyük farklılık gösterir. Yüksek fiyat tek başına lezzeti garanti etmez."
+    },
+    {
+     "h": "Sahte ürün ve abartı işaretleri",
+     "p": "Ünlü bir köken büyük harflerle basılmış ancak üretici ve hasat tarihi eksikse veya ünlü bir çay olağan piyasa fiyatının çok altında satılıyorsa bir durun. Fiyatın büyük kısmı, çok yaşlı olma veya yarışma ödülleri gibi doğrulanması zor hikâyelere dayanıyorsa da dikkatli olun. Görkemli bir açıklamanın arkasında aşırı güçlü kokusu ve düzensiz yaprakları olan çay için de aynısı geçerlidir."
+    },
+    {
+     "h": "Satın almadan önce kontroller",
+     "p": "Önce üreticiyi, kökeni ve hasat tarihini arayın, ardından küçük bir paketi veya numuneyi tadın. Aynı çayı satıcılar arasında karşılaştırmak, geçerli fiyat hakkında fikir verir. Bir hikâye için ödeme yapmadan önce lezzetin kendi damak tadınıza uygun olduğunu doğrulamak en kesin testtir."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Giá đến từ đâu",
+     "p": "Giá của trà được tạo nên từ nguyên liệu khan hiếm, thời điểm thu hái và việc hái bằng tay, quá trình chế biến cẩn thận, tên tuổi của vùng trồng và vườn trà, bao bì và khâu phân phối. Ngay trong cùng một vùng, lá đầu xuân và lá thu hái muộn, búp và lá trưởng thành, có giá chênh lệch rất lớn. Chỉ riêng giá cao không bảo đảm hương vị."
+    },
+    {
+     "h": "Dấu hiệu của hàng giả và sự thổi phồng",
+     "p": "Hãy dừng lại khi tên một vùng trồng nổi tiếng được in thật lớn nhưng thiếu thông tin nhà sản xuất và ngày thu hái, hoặc khi một loại trà danh tiếng được bán thấp hơn nhiều so với giá thị trường thông thường. Cũng cần thận trọng khi phần lớn giá cả dựa trên những câu chuyện khó kiểm chứng như tuổi trà rất cao hay giải thưởng thi đấu. Điều tương tự cũng đúng với trà có mùi hương quá nồng và lá không đều đằng sau một mô tả hoa mỹ."
+    },
+    {
+     "h": "Kiểm tra trước khi mua",
+     "p": "Trước hết hãy tìm thông tin nhà sản xuất, nguồn gốc và ngày thu hái, sau đó nếm thử một gói nhỏ hoặc mẫu thử. So sánh cùng một loại trà ở nhiều người bán sẽ giúp bạn cảm nhận được mức giá phổ biến. Trước khi trả tiền cho một câu chuyện, việc xác nhận hương vị có hợp với khẩu vị của chính bạn hay không là cách kiểm chứng chắc chắn nhất."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "价格从何而来",
+     "p": "茶叶的价格由原料的稀缺性、采摘时节与手工采摘的程度、制茶的用心、产地与茶园的名气、包装与流通环节共同构成。即使同一产地，春茶头采与晚采、芽头为主与成熟叶，价格也相差很大。价格高本身并不能保证滋味。"
+    },
+    {
+     "h": "假冒与夸大的信号",
+     "p": "如果著名产地的名字印得很大，却没有生产者与采摘时间，或者名茶以远低于行情的价格出售，最好先停一停。若价格的大部分来自难以核实的故事，如陈年年份或获奖经历，也要谨慎。香气过分浓烈、叶形不整却只有华丽说明的茶，同样如此。"
+    },
+    {
+     "h": "购买前的核查顺序",
+     "p": "先看是否标明生产者、产地与采摘时间，再用小包装或试饮确认滋味。多比较几家卖同一款茶的价格，就能形成行情感。在为故事付钱之前，先确认滋味是否合自己的口味，是最可靠的辨别方法。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-price-fakes",
+  "img": "images/culture/basics-price-fakes.svg",
+  "imgCredit": "Source: TEAKIPEDIA",
+  "related": [],
+  "summary": {
+   "ar": "ما الذي يكوّن سعر الشاي، وترتيب بسيط للفحوص لتجنب المقلدات والمبالغة.",
+   "da": "Hvad der udgør en tes pris, og en enkel rækkefølge af kontroller for at undgå forfalskninger og overdrivelser.",
+   "de": "Woraus sich der Preis eines Tees zusammensetzt und eine einfache Reihenfolge von Prüfungen, um Fälschungen und Übertreibungen zu vermeiden.",
+   "en": "What makes up a tea's price, and a simple order of checks to avoid fakes and exaggeration.",
+   "es": "De qué se compone el precio de un té y un orden sencillo de comprobaciones para evitar falsificaciones y exageraciones.",
+   "fi": "Mistä teen hinta muodostuu ja yksinkertainen tarkistusjärjestys väärennösten ja liioittelun välttämiseksi.",
+   "fr": "Ce qui compose le prix d'un thé, et un ordre simple de vérifications pour éviter les contrefaçons et les exagérations.",
+   "hi": "चाय की कीमत किससे बनती है, और नकली व अतिशयोक्ति से बचने के लिए जाँच का एक सरल क्रम।",
+   "ind": "Apa yang membentuk harga teh, dan urutan pemeriksaan sederhana untuk menghindari barang palsu dan berlebihan.",
+   "it": "Da cosa è composto il prezzo di un tè e un semplice ordine di controlli per evitare falsi ed esagerazioni.",
+   "ja": "お茶の価格が何でできているかと、偽物や誇張を避けるための簡単な確認の順序をまとめました。",
+   "km": "តើតម្លៃតែបង្កើតឡើងពីអ្វី ហើយលំដាប់ពិនិត្យសាមញ្ញដើម្បីជៀសវាងរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស។",
+   "ko": "가격이 만들어지는 요소와 위조·과장된 차를 피하는 확인 순서를 정리했습니다.",
+   "mn": "Цайны үнэ юунаас бүрддэг, хуурамч болон хэтрүүлэгээс зайлсхийх энгийн шалгах дарааллыг тайлбарлав.",
+   "ms": "Apa yang membentuk harga teh, dan urutan semakan mudah untuk mengelakkan yang palsu dan keterlaluan.",
+   "my": "လက်ဖက်ရည် စျေးနှုန်း မည်သို့ဖြစ်ပေါ်လာပုံနှင့် အတုနှင့် ချဲ့ကားမှုကို ရှောင်ရန် ရိုးရှင်းသော စစ်ဆေးမှုအစီအစဉ်။",
+   "nl": "Waaruit de prijs van thee bestaat, en een eenvoudige volgorde van controles om vervalsingen en overdrijving te vermijden.",
+   "pl": "Z czego składa się cena herbaty i prosta kolejność kontroli, by uniknąć podróbek i przesady.",
+   "pt": "O que compõe o preço de um chá e uma ordem simples de verificações para evitar falsificações e exageros.",
+   "ru": "Из чего складывается цена чая и простой порядок проверок, чтобы избежать подделок и преувеличений.",
+   "sv": "Vad som utgör ett tes pris, och en enkel ordning av kontroller för att undvika förfalskningar och överdrifter.",
+   "th": "ราคาชาประกอบด้วยอะไรบ้าง และลำดับการตรวจสอบง่าย ๆ เพื่อหลีกเลี่ยงของปลอมและการกล่าวเกินจริง",
+   "tur": "Bir çayın fiyatını nelerin oluşturduğu ve sahte ürünler ile abartıdan kaçınmak için basit bir kontrol sırası.",
+   "vi": "Điều gì tạo nên giá của trà và một trình tự kiểm tra đơn giản để tránh hàng giả và sự thổi phồng.",
+   "zh-CN": "梳理茶叶价格的构成，以及避开假冒与夸大宣传的核查顺序。"
+  },
+  "title": {
+   "ar": "السعر والتزييف — هل الشاي الغالي هو الحقيقي؟",
+   "da": "Pris og forfalskninger — Er dyr te den ægte vare?",
+   "de": "Preis und Fälschungen — Ist teurer Tee der echte?",
+   "en": "Price and Fakes — Is Expensive Tea the Real Thing?",
+   "es": "Precio y falsificaciones — ¿Es el té caro el auténtico?",
+   "fi": "Hinta ja väärennökset — onko kallis tee aitoa?",
+   "fr": "Prix et contrefaçons — Le thé cher est-il le vrai ?",
+   "hi": "कीमत और नकली चाय — क्या महंगी चाय ही असली होती है?",
+   "ind": "Harga dan Palsu — Apakah Teh Mahal adalah yang Asli?",
+   "it": "Prezzo e falsi — Il tè costoso è quello autentico?",
+   "ja": "価格と偽物 — 高いお茶が本物なのか？",
+   "km": "តម្លៃ និងរបស់ក្លែងក្លាយ — តើតែកាន់តែថ្លៃ ជារបស់ពិតមែនទេ?",
+   "ko": "가격과 위조품 구별 — 비싼 차가 진짜일까?",
+   "mn": "Үнэ ба хуурамч бүтээгдэхүүн — үнэтэй цай жинхэнэ нь мөн үү?",
+   "ms": "Harga dan Palsu — Adakah Teh Mahal Itu yang Asli?",
+   "my": "စျေးနှုန်းနှင့် အတုများ — စျေးကြီးသော လက်ဖက်ရည်သည် အစစ်လား?",
+   "nl": "Prijs en vervalsingen — Is dure thee de echte?",
+   "pl": "Cena a podróbki — Czy droga herbata jest prawdziwa?",
+   "pt": "Preço e falsificações — O chá caro é o autêntico?",
+   "ru": "Цена и подделки — дорогой чай настоящий?",
+   "sv": "Pris och förfalskningar — Är dyrt te det äkta?",
+   "th": "ราคาและของปลอม — ชาแพงคือของแท้หรือไม่?",
+   "tur": "Fiyat ve Sahte Ürünler — Pahalı Çay Gerçek Olan mı?",
+   "vi": "Giá cả và hàng giả — Trà đắt có phải là trà thật không?",
+   "zh-CN": "价格与真伪辨别——贵的茶就是真的吗？"
+  }
  },
- "cat": "basics",
- "id": "basics-price-fakes",
- "img": "images/culture/basics-price-fakes.svg",
- "imgCredit": "Source: TEAKIPEDIA",
- "related": [],
- "summary": {
-  "ar": "ما الذي يكوّن سعر الشاي، وترتيب بسيط للفحوص لتجنب المقلدات والمبالغة.",
-  "da": "Hvad der udgør en tes pris, og en enkel rækkefølge af kontroller for at undgå forfalskninger og overdrivelser.",
-  "de": "Woraus sich der Preis eines Tees zusammensetzt und eine einfache Reihenfolge von Prüfungen, um Fälschungen und Übertreibungen zu vermeiden.",
-  "en": "What makes up a tea's price, and a simple order of checks to avoid fakes and exaggeration.",
-  "es": "De qué se compone el precio de un té y un orden sencillo de comprobaciones para evitar falsificaciones y exageraciones.",
-  "fi": "Mistä teen hinta muodostuu ja yksinkertainen tarkistusjärjestys väärennösten ja liioittelun välttämiseksi.",
-  "fr": "Ce qui compose le prix d'un thé, et un ordre simple de vérifications pour éviter les contrefaçons et les exagérations.",
-  "hi": "चाय की कीमत किससे बनती है, और नकली व अतिशयोक्ति से बचने के लिए जाँच का एक सरल क्रम।",
-  "ind": "Apa yang membentuk harga teh, dan urutan pemeriksaan sederhana untuk menghindari barang palsu dan berlebihan.",
-  "it": "Da cosa è composto il prezzo di un tè e un semplice ordine di controlli per evitare falsi ed esagerazioni.",
-  "ja": "お茶の価格が何でできているかと、偽物や誇張を避けるための簡単な確認の順序をまとめました。",
-  "km": "តើតម្លៃតែបង្កើតឡើងពីអ្វី ហើយលំដាប់ពិនិត្យសាមញ្ញដើម្បីជៀសវាងរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស។",
-  "ko": "가격이 만들어지는 요소와 위조·과장된 차를 피하는 확인 순서를 정리했습니다.",
-  "mn": "Цайны үнэ юунаас бүрддэг, хуурамч болон хэтрүүлэгээс зайлсхийх энгийн шалгах дарааллыг тайлбарлав.",
-  "ms": "Apa yang membentuk harga teh, dan urutan semakan mudah untuk mengelakkan yang palsu dan keterlaluan.",
-  "my": "လက်ဖက်ရည် စျေးနှုန်း မည်သို့ဖြစ်ပေါ်လာပုံနှင့် အတုနှင့် ချဲ့ကားမှုကို ရှောင်ရန် ရိုးရှင်းသော စစ်ဆေးမှုအစီအစဉ်။",
-  "nl": "Waaruit de prijs van thee bestaat, en een eenvoudige volgorde van controles om vervalsingen en overdrijving te vermijden.",
-  "pl": "Z czego składa się cena herbaty i prosta kolejność kontroli, by uniknąć podróbek i przesady.",
-  "pt": "O que compõe o preço de um chá e uma ordem simples de verificações para evitar falsificações e exageros.",
-  "ru": "Из чего складывается цена чая и простой порядок проверок, чтобы избежать подделок и преувеличений.",
-  "sv": "Vad som utgör ett tes pris, och en enkel ordning av kontroller för att undvika förfalskningar och överdrifter.",
-  "th": "ราคาชาประกอบด้วยอะไรบ้าง และลำดับการตรวจสอบง่าย ๆ เพื่อหลีกเลี่ยงของปลอมและการกล่าวเกินจริง",
-  "tur": "Bir çayın fiyatını nelerin oluşturduğu ve sahte ürünler ile abartıdan kaçınmak için basit bir kontrol sırası.",
-  "vi": "Điều gì tạo nên giá của trà và một trình tự kiểm tra đơn giản để tránh hàng giả và sự thổi phồng.",
-  "zh-CN": "梳理茶叶价格的构成，以及避开假冒与夸大宣传的核查顺序。"
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "ما ستجده",
+     "p": "في معرض الشاي يمكنك أن تلتقي في مكان واحد بشاي الأوراق من مناطق عديدة، وأدوات الشاي، وأطعمة الشاي، والبرامج الثقافية. تقوم أكشاك كثيرة بتحضير شاي من مناطق يصعب مصادفتها، فيمكنك مقارنة عدة أنواع من الشاي في وقت قصير. التحدث مباشرة مع المنتجين عن الحصاد والتصنيع متعة كبيرة أخرى في المعرض."
+    },
+    {
+     "h": "ترتيب التذوق والملاحظات",
+     "p": "ابدأ بالشاي الأخضر والأبيض الرقيق، ثم انتقل إلى الأولونغ والأسود والداكن، حتى لا تحجب الروائح السابقة اللاحقة. اشرب الماء كثيرًا، ودوّن اسم الشاي الذي يعجبك ومنشأه وسعره فورًا. الرشفات الصغيرة تكفي؛ فكلما شربت أكثر، صعب التمييز بين النكهات."
+    },
+    {
+     "h": "الشراء وآداب التعامل",
+     "p": "بدلًا من عبوة كبيرة دفعة واحدة، فإن عبوة صغيرة لتحضيرها مجددًا في المنزل أكثر أمانًا. انظر إلى ما هو أبعد من سعر الفعالية وتحقق من تاريخ الحصاد وحالة التخزين معًا. اشكر الكشك بعد التذوق، وفي الأكشاك المزدحمة، فإن إفساح المجال للزائر التالي يجعل المعرض أكثر متعة للجميع."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad du vil finde",
+     "p": "På en temesse kan du møde bladte fra mange regioner, teudstyr, temad og kulturprogrammer ét sted. Mange stande brygger te fra regioner, som er svære at støde på, så du kan sammenligne flere teer på kort tid. At tale direkte med producenter om høst og forarbejdning er en anden stor fornøjelse ved en messe."
+    },
+    {
+     "h": "Smagerækkefølge og noter",
+     "p": "Begynd med sarte grønne og hvide teer, og gå derefter videre til oolong, sort te og mørke teer, så tidligere aromaer ikke skjuler de senere. Drik ofte vand, og notér straks navn, oprindelse og pris på de teer, du kan lide. Små slurke er nok; jo mere du drikker, desto sværere er det at skelne smagene fra hinanden."
+    },
+    {
+     "h": "Køb og manerer",
+     "p": "I stedet for en stor pakke på én gang er en lille pakke til at brygge igen derhjemme sikrere. Se ud over messens pris, og kontrollér også høstdatoen og opbevaringsforholdene. Tak standen efter smagningen, og ved overfyldte stande gør det messen mere fornøjelig for alle at give plads til den næste besøgende."
+    }
+   ],
+   "de": [
+    {
+     "h": "Was Sie finden werden",
+     "p": "Auf einer Tee-Expo können Sie Blatttees aus vielen Regionen, Teegeschirr, Teespeisen und Kulturprogramme an einem Ort erleben. Viele Stände brühen Tees aus Regionen auf, denen man nur schwer begegnet, sodass Sie mehrere Tees in kurzer Zeit vergleichen können. Direkt mit Produzenten über Ernte und Verarbeitung zu sprechen, ist ein weiteres großes Vergnügen einer Expo."
+    },
+    {
+     "h": "Reihenfolge beim Probieren und Notizen",
+     "p": "Beginnen Sie mit feinen grünen und weißen Tees und gehen Sie dann zu Oolong-, Schwarz- und dunklen Tees über, damit frühere Aromen spätere nicht überdecken. Trinken Sie oft Wasser und notieren Sie sich Name, Herkunft und Preis der Tees, die Ihnen gefallen, sofort. Kleine Schlucke genügen; je mehr Sie trinken, desto schwerer lassen sich Aromen unterscheiden."
+    },
+    {
+     "h": "Kaufen und Umgangsformen",
+     "p": "Anstelle einer großen Packung auf einmal ist eine kleine Packung, die Sie zu Hause erneut aufbrühen, sicherer. Schauen Sie über den Veranstaltungspreis hinaus und prüfen Sie Erntedatum und Lagerzustand zusammen. Bedanken Sie sich nach dem Probieren am Stand, und an überfüllten Ständen macht es die Expo für alle angenehmer, dem nächsten Besucher Platz zu machen."
+    }
+   ],
+   "en": [
+    {
+     "h": "What you will find",
+     "p": "At a tea expo you can meet leaf teas from many regions, teaware, tea foods and cultural programs in one place. Many booths brew teas from regions that are hard to encounter, so you can compare several teas in a short time. Talking directly with producers about harvest and processing is another great pleasure of an expo."
+    },
+    {
+     "h": "Tasting order and notes",
+     "p": "Start with delicate green and white teas, then move to oolong, black and dark teas, so earlier aromas do not mask later ones. Drink water often, and note the name, origin and price of teas you like right away. Small sips are enough; the more you drink, the harder flavors are to tell apart."
+    },
+    {
+     "h": "Buying and manners",
+     "p": "Rather than a large pack at once, a small pack to brew again at home is safer. Look beyond the event price and check the harvest date and storage condition together. Thank the booth after tasting, and at crowded booths, making room for the next visitor makes the expo more enjoyable for everyone."
+    }
+   ],
+   "es": [
+    {
+     "h": "Lo que encontrará",
+     "p": "En una feria del té puede encontrar en un solo lugar tés de hoja de muchas regiones, utensilios para el té, alimentos con té y programas culturales. Muchos puestos preparan tés de regiones difíciles de encontrar, por lo que puede comparar varios tés en poco tiempo. Hablar directamente con los productores sobre la cosecha y el procesamiento es otro gran placer de una feria."
+    },
+    {
+     "h": "Orden de cata y notas",
+     "p": "Empiece con tés verdes y blancos delicados, y luego pase al oolong, al negro y a los tés oscuros, para que los aromas anteriores no oculten los posteriores. Beba agua a menudo y anote enseguida el nombre, el origen y el precio de los tés que le gusten. Bastan pequeños sorbos; cuanto más beba, más difícil será distinguir los sabores."
+    },
+    {
+     "h": "Compras y modales",
+     "p": "En lugar de un paquete grande de una vez, un paquete pequeño para prepararlo de nuevo en casa es más seguro. Mire más allá del precio del evento y compruebe juntos la fecha de cosecha y el estado de conservación. Dé las gracias al puesto después de catar, y en los puestos concurridos, hacer sitio al siguiente visitante hace la feria más agradable para todos."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mitä löydät",
+     "p": "Teenäyttelyssä voit kohdata monien alueiden lehtiteetä, teevälineitä, teeruokia ja kulttuuriohjelmia yhdessä paikassa. Monet osastot hauduttavat teetä alueilta, joihin on vaikea törmätä muuten, joten voit vertailla useita teelaatuja lyhyessä ajassa. Suora keskustelu tuottajien kanssa sadonkorjuusta ja valmistuksesta on toinen näyttelyn suuri ilo."
+    },
+    {
+     "h": "Maistelujärjestys ja muistiinpanot",
+     "p": "Aloita hienovaraisista vihreistä ja valkoisista teistä ja siirry sitten oolong-, mustaan ja tummaan teehen, jotta aiemmat tuoksut eivät peitä myöhempiä. Juo vettä usein ja kirjaa pitämiesi teiden nimi, alkuperä ja hinta heti muistiin. Pienet siemaukset riittävät; mitä enemmän juot, sitä vaikeampi makuja on erottaa toisistaan."
+    },
+    {
+     "h": "Ostaminen ja käytöstavat",
+     "p": "Suuren pakkauksen sijaan pieni pakkaus, jonka voit hauduttaa uudelleen kotona, on turvallisempi valinta. Katso tapahtumahinnan lisäksi sadonkorjuun ajankohta ja säilytyskunto. Kiitä osastoa maistelun jälkeen, ja ruuhkaisilla osastoilla tilan tekeminen seuraavalle kävijälle tekee näyttelystä miellyttävämmän kaikille."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce que vous y trouverez",
+     "p": "Dans un salon du thé, vous pouvez rencontrer en un seul lieu des thés en feuilles de nombreuses régions, des ustensiles à thé, des aliments au thé et des programmes culturels. De nombreux stands infusent des thés de régions difficiles à rencontrer, si bien que vous pouvez comparer plusieurs thés en peu de temps. Parler directement avec les producteurs de la récolte et de la fabrication est un autre grand plaisir d'un salon."
+    },
+    {
+     "h": "Ordre de dégustation et notes",
+     "p": "Commencez par les thés verts et blancs délicats, puis passez à l'oolong, au thé noir et aux thés sombres, afin que les arômes précédents ne masquent pas les suivants. Buvez souvent de l'eau et notez tout de suite le nom, l'origine et le prix des thés que vous aimez. De petites gorgées suffisent ; plus vous buvez, plus les saveurs sont difficiles à distinguer."
+    },
+    {
+     "h": "Achats et bonnes manières",
+     "p": "Plutôt qu'un grand paquet d'un coup, un petit paquet à infuser à nouveau à la maison est plus sûr. Regardez au-delà du prix de l'événement et vérifiez ensemble la date de récolte et l'état de conservation. Remerciez le stand après la dégustation et, aux stands bondés, faire de la place au visiteur suivant rend le salon plus agréable pour tout le monde."
+    }
+   ],
+   "hi": [
+    {
+     "h": "आपको क्या मिलेगा",
+     "p": "चाय एक्सपो में आप एक ही स्थान पर कई क्षेत्रों की पत्ती वाली चाय, चाय के बर्तन, चाय से बने खाद्य पदार्थ और सांस्कृतिक कार्यक्रम देख सकते हैं। कई स्टॉल ऐसे क्षेत्रों की चाय बनाते हैं जिनसे मिलना कठिन होता है, इसलिए आप कम समय में कई चायों की तुलना कर सकते हैं। उत्पादकों से फसल और प्रसंस्करण के बारे में सीधे बात करना एक्सपो का एक और बड़ा आनंद है।"
+    },
+    {
+     "h": "चखने का क्रम और नोट्स",
+     "p": "नाज़ुक हरी और सफेद चाय से शुरुआत करें, फिर ऊलोंग, काली और गहरी चाय की ओर बढ़ें, ताकि पहले की सुगंध बाद वाली को न छिपाए। अक्सर पानी पिएँ, और जो चाय आपको पसंद आए, उसका नाम, मूल स्थान और कीमत तुरंत नोट कर लें। छोटे घूँट ही पर्याप्त हैं; जितना अधिक आप पिएँगे, स्वादों में अंतर करना उतना ही कठिन होगा।"
+    },
+    {
+     "h": "खरीदारी और शिष्टाचार",
+     "p": "एक बार में बड़े पैकेट के बजाय, घर पर फिर से बनाने के लिए छोटा पैकेट अधिक सुरक्षित है। आयोजन की कीमत से आगे देखें और फसल की तारीख व भंडारण की स्थिति एक साथ जाँचें। चखने के बाद स्टॉल को धन्यवाद दें, और भीड़ वाले स्टॉलों पर अगले आगंतुक के लिए जगह बनाना एक्सपो को सभी के लिए अधिक आनंददायक बनाता है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa yang akan Anda temukan",
+     "p": "Di pameran teh, Anda dapat menjumpai teh daun dari banyak daerah, peralatan teh, makanan teh, dan program budaya di satu tempat. Banyak stan menyeduh teh dari daerah yang sulit dijumpai, sehingga Anda dapat membandingkan beberapa teh dalam waktu singkat. Berbicara langsung dengan produsen tentang panen dan pengolahan adalah kesenangan besar lainnya dari sebuah pameran."
+    },
+    {
+     "h": "Urutan mencicipi dan catatan",
+     "p": "Mulailah dengan teh hijau dan putih yang lembut, lalu beralih ke oolong, teh hitam, dan teh gelap, agar aroma sebelumnya tidak menutupi aroma berikutnya. Minumlah air sering-sering, dan catat segera nama, asal, dan harga teh yang Anda sukai. Tegukan kecil sudah cukup; semakin banyak Anda minum, semakin sulit membedakan rasa."
+    },
+    {
+     "h": "Membeli dan sopan santun",
+     "p": "Daripada kemasan besar sekaligus, kemasan kecil untuk diseduh lagi di rumah lebih aman. Lihatlah melampaui harga acara dan periksa tanggal panen serta kondisi penyimpanan bersama-sama. Ucapkan terima kasih kepada stan setelah mencicipi, dan di stan yang ramai, memberi ruang bagi pengunjung berikutnya membuat pameran lebih menyenangkan bagi semua orang."
+    }
+   ],
+   "it": [
+    {
+     "h": "Cosa troverete",
+     "p": "In un'esposizione del tè potete incontrare in un unico luogo tè in foglia di molte regioni, utensili per il tè, alimenti a base di tè e programmi culturali. Molti stand preparano tè di regioni difficili da incontrare, così potete confrontare diversi tè in poco tempo. Parlare direttamente con i produttori della raccolta e della lavorazione è un altro grande piacere di un'esposizione."
+    },
+    {
+     "h": "Ordine di assaggio e appunti",
+     "p": "Iniziate con tè verdi e bianchi delicati, poi passate a oolong, tè neri e tè scuri, in modo che gli aromi precedenti non mascherino quelli successivi. Bevete spesso acqua e annotate subito nome, origine e prezzo dei tè che vi piacciono. Piccoli sorsi bastano; più bevete, più è difficile distinguere i sapori."
+    },
+    {
+     "h": "Acquisto e buone maniere",
+     "p": "Piuttosto che una confezione grande in una volta, una confezione piccola da preparare di nuovo a casa è più sicura. Guardate oltre il prezzo dell'evento e controllate insieme la data di raccolta e le condizioni di conservazione. Ringraziate lo stand dopo l'assaggio e, negli stand affollati, fare spazio al visitatore successivo rende l'esposizione più piacevole per tutti."
+    }
+   ],
+   "ja": [
+    {
+     "h": "出会えるもの",
+     "p": "お茶の博覧会では、多くの産地の葉茶、茶器、お茶を使った食品、文化プログラムに一か所で出会えます。普段出会いにくい産地のお茶を淹れてくれるブースが多く、短い時間で複数のお茶を比べられます。生産者と直接話して収穫や製茶について聞くことも、博覧会の大きな楽しみです。"
+    },
+    {
+     "h": "試飲の順序と記録",
+     "p": "繊細な緑茶と白茶から始め、次に烏龍茶、紅茶、黒茶へ進むと、前の香りが後の香りを隠しにくくなります。水をこまめに飲み、気に入ったお茶は名前、産地、価格をすぐに記録しましょう。少しずつ味わえば十分で、飲むほど味の区別は難しくなります。"
+    },
+    {
+     "h": "購入とマナー",
+     "p": "一度に大きなパックを買うより、家で再び淹れられる小さいパックの方が安全です。イベント価格だけでなく、収穫日と保存状態も一緒に確認しましょう。試飲の後はブースに感謝を伝え、混雑したブースでは次の来場者のために場所を空けることで、博覧会はみんなにとってより楽しいものになります。"
+    }
+   ],
+   "km": [
+    {
+     "h": "អ្វីដែលអ្នកនឹងឃើញ",
+     "p": "នៅពិព័រណ៍តែ អ្នកអាចជួបតែស្លឹកពីតំបន់ជាច្រើន ឧបករណ៍តែ អាហារធ្វើពីតែ និងកម្មវិធីវប្បធម៌នៅកន្លែងតែមួយ។ ស្តង់ជាច្រើនឆុងតែពីតំបន់ដែលពិបាកជួប ដូច្នេះអ្នកអាចប្រៀបធៀបតែជាច្រើនក្នុងពេលខ្លី។ ការនិយាយដោយផ្ទាល់ជាមួយអ្នកផលិតអំពីការប្រមូលផល និងការផលិត គឺជាសេចក្តីរីករាយធំមួយទៀតនៃពិព័រណ៍។"
+    },
+    {
+     "h": "លំដាប់ភ្លក់ និងកំណត់ត្រា",
+     "p": "ចាប់ផ្តើមដោយតែបៃតង និងតែសដែលមានក្លិនស្រទន់ បន្ទាប់មកបន្តទៅតែអ៊ូឡុង តែខ្មៅ និងតែងងឹត ដើម្បីកុំឱ្យក្លិនមុនៗបិទបាំងក្លិនក្រោយៗ។ ផឹកទឹកឱ្យបានញឹកញាប់ ហើយកត់ឈ្មោះ ប្រភព និងតម្លៃតែដែលអ្នកចូលចិត្តភ្លាមៗ។ ការក្រេបបន្តិចៗគឺគ្រប់គ្រាន់ហើយ; អ្នកផឹកកាន់តែច្រើន រសជាតិកាន់តែពិបាកបែងចែក។"
+    },
+    {
+     "h": "ការទិញ និងសុជីវធម៌",
+     "p": "ជំនួសឱ្យកញ្ចប់ធំក្នុងពេលតែមួយ កញ្ចប់តូចសម្រាប់ឆុងម្តងទៀតនៅផ្ទះ គឺមានសុវត្ថិភាពជាង។ សូមមើលលើសពីតម្លៃព្រឹត្តិការណ៍ ហើយពិនិត្យថ្ងៃប្រមូលផល និងស្ថានភាពរក្សាទុកជាមួយគ្នា។ សូមអរគុណស្តង់បន្ទាប់ពីភ្លក់ ហើយនៅស្តង់ដែលមានមនុស្សច្រើន ការផ្តល់កន្លែងដល់អ្នកទស្សនាបន្ទាប់ ធ្វើឱ្យពិព័រណ៍រីករាយជាងមុនសម្រាប់មនុស្សគ្រប់គ្នា។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "박람회에서 만나는 것",
+     "p": "차 박람회에서는 산지별 잎차와 다구, 차를 활용한 식품과 문화 프로그램을 한자리에서 만날 수 있습니다. 평소 접하기 어려운 산지의 차를 직접 우려 주는 부스가 많아, 짧은 시간에 여러 차의 차이를 비교하기 좋습니다. 생산자와 직접 이야기하며 수확과 제다를 들을 수 있는 것도 박람회의 큰 즐거움입니다."
+    },
+    {
+     "h": "시음 순서와 기록",
+     "p": "향이 섬세한 녹차·백차부터 시작해 우롱차, 홍차, 흑차 순으로 맛보면 앞 차의 향에 가려지는 일이 줄어듭니다. 물을 자주 마시고, 마음에 든 차는 이름과 산지, 가격을 바로 기록해 두세요. 시음은 조금씩만 해도 충분하며, 많이 마실수록 맛을 가리기 어려워집니다."
+    },
+    {
+     "h": "구매와 예절",
+     "p": "처음부터 큰 포장을 사기보다 작은 포장으로 집에서 다시 우려 보는 편이 안전합니다. 행사 가격만 보지 말고 수확 시기와 보관 상태를 함께 확인하세요. 시음 뒤에는 감사 인사를 전하고, 붐비는 부스에서는 다음 사람을 위해 자리를 비켜 주는 배려가 박람회를 더 즐겁게 만듭니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Юу олж болох вэ",
+     "p": "Цайны үзэсгэлэнд олон бүс нутгийн навчин цай, цайны хэрэгсэл, цайтай хоол болон соёлын хөтөлбөрийг нэг дор үзэж болно. Олон лангуу ховор тааралддаг бүс нутгийн цайг нэрдэг тул богино хугацаанд хэд хэдэн цайг харьцуулж болно. Үйлдвэрлэгчидтэй хураалт, боловсруулалтын талаар шууд ярилцах нь үзэсгэлэнгийн өөр нэгэн том таашаал юм."
+    },
+    {
+     "h": "Амталгааны дарааллал ба тэмдэглэл",
+     "p": "Зөөлөн ногоон, цагаан цайнаас эхлээд улун, хар, бараан цай руу шилжээрэй, ингэснээр өмнөх үнэр дараагийнхийг дарахгүй. Ус ойр ойрхон ууж, таалагдсан цайныхаа нэр, гарал үүсэл, үнийг тэр даруй тэмдэглээрэй. Бага багаар балгах нь хангалттай; их уух тусам амтыг ялгахад хэцүү болдог."
+    },
+    {
+     "h": "Худалдан авалт ба ёс зүй",
+     "p": "Нэг дор том савлагаа авахаас илүү гэртээ дахин нэрэх жижиг савлагаа нь аюулгүй. Үзэсгэлэнгийн үнээс гадна хураалтын огноо, хадгалалтын байдлыг хамтад нь шалгаарай. Амталгааны дараа лангуунд талархаж, хүн ихтэй лангуунд дараагийн зочдод зай гаргаж өгөх нь үзэсгэлэнг хүн бүрт илүү таатай болгодог."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Apa yang akan anda temui",
+     "p": "Di ekspo teh, anda boleh menemui teh daun dari banyak kawasan, peralatan teh, makanan teh dan program budaya di satu tempat. Banyak gerai membancuh teh dari kawasan yang sukar ditemui, jadi anda boleh membandingkan beberapa teh dalam masa yang singkat. Berbual terus dengan pengeluar tentang tuaian dan pemprosesan ialah satu lagi keseronokan besar di ekspo."
+    },
+    {
+     "h": "Urutan merasa dan nota",
+     "p": "Mulakan dengan teh hijau dan putih yang halus, kemudian beralih kepada oolong, teh hitam dan teh gelap, supaya aroma terdahulu tidak menenggelamkan aroma kemudian. Minum air dengan kerap, dan catat nama, asal usul dan harga teh yang anda suka dengan segera. Tegukan kecil sudah mencukupi; semakin banyak anda minum, semakin sukar membezakan rasa."
+    },
+    {
+     "h": "Pembelian dan adab",
+     "p": "Berbanding pek besar sekaligus, pek kecil untuk dibancuh semula di rumah adalah lebih selamat. Lihat melangkaui harga acara dan semak tarikh tuaian serta keadaan penyimpanan bersama-sama. Ucapkan terima kasih kepada gerai selepas merasa, dan di gerai yang sesak, memberi ruang kepada pengunjung seterusnya menjadikan ekspo lebih menyeronokkan untuk semua orang."
+    }
+   ],
+   "my": [
+    {
+     "h": "တွေ့နိုင်သည်များ",
+     "p": "လက်ဖက်ရည် ပြပွဲတွင် ဒေသအမျိုးမျိုးမှ အရွက် လက်ဖက်ရည်၊ လက်ဖက်ရည် အသုံးအဆောင်၊ လက်ဖက်ရည်ဖြင့် ပြုလုပ်သော အစားအစာနှင့် ယဉ်ကျေးမှု အစီအစဉ်များကို တစ်နေရာတည်းတွင် တွေ့နိုင်သည်။ ဆိုင်ခန်းများစွာသည် တွေ့ရခဲသော ဒေသများမှ လက်ဖက်ရည်ကို ဖျော်ပေးသောကြောင့် အချိန်တိုအတွင်း လက်ဖက်ရည် အမျိုးမျိုးကို နှိုင်းယှဉ်နိုင်သည်။ ထုတ်လုပ်သူများနှင့် ခူးဆွတ်မှုနှင့် ပြုလုပ်မှုအကြောင်း တိုက်ရိုက် စကားပြောခြင်းသည်လည်း ပြပွဲ၏ ကြီးမားသော ပျော်ရွှင်မှုတစ်ခုဖြစ်သည်။"
+    },
+    {
+     "h": "မြည်းစမ်းမှု အစီအစဉ်နှင့် မှတ်စုများ",
+     "p": "သိမ်မွေ့သော လက်ဖက်စိမ်းနှင့် လက်ဖက်ဖြူမှ စတင်ပြီး အူလုံ၊ လက်ဖက်မည်း၊ လက်ဖက်နက်သို့ ဆက်သွားပါ၊ သို့မှသာ အစောပိုင်း ရနံ့များက နောက်ပိုင်း ရနံ့များကို မဖုံးကွယ်နိုင်ပါ။ ရေ မကြာခဏ သောက်ပြီး နှစ်သက်သော လက်ဖက်ရည်၏ အမည်၊ မူလဒေသနှင့် စျေးနှုန်းကို ချက်ချင်း မှတ်သားပါ။ အနည်းငယ် မြည်းရုံဖြင့် လုံလောက်သည်; များများ သောက်လေလေ အရသာများကို ခွဲခြားရန် ခက်ခဲလေလေ ဖြစ်သည်။"
+    },
+    {
+     "h": "ဝယ်ယူမှုနှင့် ကျင့်ဝတ်",
+     "p": "တစ်ကြိမ်တည်း ထုပ်ပိုးမှု အကြီးကြီး ဝယ်ခြင်းထက် အိမ်တွင် ပြန်ဖျော်ရန် ထုပ်ပိုးမှု အသေးသည် ပိုမို လုံခြုံသည်။ ပွဲတော် စျေးနှုန်းကိုသာမက ခူးဆွတ်ရက်နှင့် သိမ်းဆည်းမှု အခြေအနေကိုပါ အတူ စစ်ဆေးပါ။ မြည်းစမ်းပြီးနောက် ဆိုင်ခန်းကို ကျေးဇူးတင်ပြီး လူစည်ကားသော ဆိုင်ခန်းများတွင် နောက်ဧည့်သည်အတွက် နေရာ ဖယ်ပေးခြင်းက ပြပွဲကို လူတိုင်းအတွက် ပိုမို ပျော်ရွှင်ဖွယ် ဖြစ်စေသည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Wat u zult vinden",
+     "p": "Op een theebeurs kunt u bladthee uit vele regio's, theegerei, theevoedsel en culturele programma's op één plaats tegenkomen. Veel stands zetten thee uit regio's die moeilijk te vinden zijn, zodat u in korte tijd verschillende theeën kunt vergelijken. Rechtstreeks met producenten praten over oogst en verwerking is een ander groot genoegen van een beurs."
+    },
+    {
+     "h": "Proefvolgorde en aantekeningen",
+     "p": "Begin met delicate groene en witte theeën en ga daarna over op oolong, zwarte thee en donkere theeën, zodat eerdere aroma's latere niet maskeren. Drink vaak water en noteer meteen de naam, herkomst en prijs van theeën die u lekker vindt. Kleine slokjes zijn voldoende; hoe meer u drinkt, hoe moeilijker smaken te onderscheiden zijn."
+    },
+    {
+     "h": "Kopen en manieren",
+     "p": "In plaats van meteen een groot pak is een klein pak om thuis opnieuw te zetten veiliger. Kijk verder dan de beursprijs en controleer ook de oogstdatum en bewaarconditie. Bedank de stand na het proeven, en bij drukke stands maakt ruimte maken voor de volgende bezoeker de beurs voor iedereen aangenamer."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Co tam znajdziesz",
+     "p": "Na targach herbaty możesz w jednym miejscu spotkać herbaty liściaste z wielu regionów, naczynia do herbaty, żywność herbacianą i programy kulturalne. Wiele stoisk parzy herbaty z regionów trudnych do napotkania, więc w krótkim czasie możesz porównać kilka herbat. Bezpośrednia rozmowa z producentami o zbiorach i przetwarzaniu to kolejna wielka przyjemność targów."
+    },
+    {
+     "h": "Kolejność degustacji i notatki",
+     "p": "Zacznij od delikatnych herbat zielonych i białych, a potem przejdź do oolong, herbaty czarnej i herbat ciemnych, aby wcześniejsze aromaty nie maskowały późniejszych. Pij często wodę i od razu notuj nazwę, pochodzenie i cenę herbat, które Ci się podobają. Małe łyki wystarczą; im więcej pijesz, tym trudniej rozróżnić smaki."
+    },
+    {
+     "h": "Zakupy i maniery",
+     "p": "Zamiast od razu dużego opakowania bezpieczniejsze jest małe opakowanie do ponownego zaparzenia w domu. Spójrz poza cenę targową i sprawdź także datę zbioru oraz warunki przechowywania. Podziękuj stoisku po degustacji, a przy zatłoczonych stoiskach ustąpienie miejsca kolejnemu gościowi sprawia, że targi są przyjemniejsze dla wszystkich."
+    }
+   ],
+   "pt": [
+    {
+     "h": "O que vai encontrar",
+     "p": "Numa feira de chá, pode encontrar chás de folhas de muitas regiões, utensílios de chá, alimentos à base de chá e programas culturais num só lugar. Muitos expositores preparam chás de regiões difíceis de encontrar, pelo que pode comparar vários chás em pouco tempo. Falar diretamente com os produtores sobre a colheita e o processamento é outro grande prazer de uma feira."
+    },
+    {
+     "h": "Ordem de prova e notas",
+     "p": "Comece pelos chás verdes e brancos delicados e avance depois para o oolong, o chá preto e os chás escuros, para que os aromas anteriores não mascarem os seguintes. Beba água com frequência e anote de imediato o nome, a origem e o preço dos chás de que gostar. Pequenos goles são suficientes; quanto mais beber, mais difícil será distinguir os sabores."
+    },
+    {
+     "h": "Compra e boas maneiras",
+     "p": "Em vez de uma embalagem grande de uma só vez, uma embalagem pequena para preparar novamente em casa é mais segura. Veja além do preço da feira e verifique também a data de colheita e as condições de armazenamento. Agradeça ao expositor depois da prova e, nos espaços lotados, dar lugar ao visitante seguinte torna a feira mais agradável para todos."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что вы найдёте",
+     "p": "На чайной выставке можно в одном месте встретить листовые чаи из многих регионов, чайную утварь, чайные продукты и культурные программы. Многие стенды заваривают чаи из регионов, с которыми трудно встретиться, поэтому можно сравнить несколько чаёв за короткое время. Разговор напрямую с производителями о сборе и обработке — ещё одно большое удовольствие выставки."
+    },
+    {
+     "h": "Порядок дегустации и заметки",
+     "p": "Начните с деликатных зелёных и белых чаёв, затем переходите к улуну, чёрным и тёмным чаям, чтобы ранние ароматы не маскировали поздние. Часто пейте воду и сразу записывайте название, происхождение и цену понравившихся чаёв. Маленьких глотков достаточно; чем больше вы пьёте, тем труднее различать вкусы."
+    },
+    {
+     "h": "Покупка и манеры",
+     "p": "Вместо большой упаковки сразу маленькая упаковка, чтобы заварить снова дома, безопаснее. Смотрите не только на цену мероприятия и проверяйте вместе дату сбора и условия хранения. Поблагодарите стенд после дегустации, а у переполненных стендов освобождение места для следующего посетителя делает выставку приятнее для всех."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad du kommer att hitta",
+     "p": "På en temässa kan du möta bladte från många regioner, teutrustning, temat och kulturprogram på en plats. Många montrar brygger te från regioner som är svåra att stöta på, så du kan jämföra flera teer på kort tid. Att tala direkt med producenter om skörd och bearbetning är en annan stor glädje med en mässa."
+    },
+    {
+     "h": "Provsmakningsordning och anteckningar",
+     "p": "Börja med delikata gröna och vita teer och gå sedan vidare till oolong, svart te och mörka teer, så att tidigare aromer inte döljer de senare. Drick vatten ofta och anteckna genast namn, ursprung och pris på teer du tycker om. Små klunkar räcker; ju mer du dricker, desto svårare blir det att skilja smakerna åt."
+    },
+    {
+     "h": "Köp och gott uppförande",
+     "p": "I stället för en stor förpackning på en gång är en liten förpackning att brygga igen hemma säkrare. Se bortom mässpriset och kontrollera också skördedatumet och förvaringsförhållandena. Tacka montern efter provsmakningen, och vid trånga montrar gör det mässan trevligare för alla att ge plats åt nästa besökare."
+    }
+   ],
+   "th": [
+    {
+     "h": "สิ่งที่คุณจะพบ",
+     "p": "ในงานแสดงชา คุณสามารถพบชาใบจากหลายภูมิภาค อุปกรณ์ชา อาหารจากชา และโปรแกรมวัฒนธรรมในที่เดียว บูธจำนวนมากชงชาจากภูมิภาคที่พบได้ยาก คุณจึงเปรียบเทียบชาหลายชนิดได้ในเวลาสั้น ๆ การพูดคุยกับผู้ผลิตโดยตรงเกี่ยวกับการเก็บเกี่ยวและการแปรรูปเป็นความเพลิดเพลินอีกอย่างของงานแสดง"
+    },
+    {
+     "h": "ลำดับการชิมและการจดบันทึก",
+     "p": "เริ่มด้วยชาเขียวและชาขาวที่ละเอียดอ่อน จากนั้นไปสู่ชาอู่หลง ชาดำ และชาเข้ม เพื่อให้กลิ่นก่อนหน้าไม่บดบังกลิ่นภายหลัง ดื่มน้ำบ่อย ๆ และจดชื่อ แหล่งกำเนิด และราคาของชาที่คุณชอบทันที จิบเพียงเล็กน้อยก็เพียงพอ ยิ่งดื่มมากยิ่งแยกรสชาติได้ยาก"
+    },
+    {
+     "h": "การซื้อและมารยาท",
+     "p": "แทนที่จะซื้อซองใหญ่ในครั้งเดียว ซองเล็กสำหรับชงอีกครั้งที่บ้านปลอดภัยกว่า มองข้ามราคางานและตรวจสอบวันที่เก็บเกี่ยวและสภาพการเก็บรักษาพร้อมกัน ขอบคุณบูธหลังการชิม และที่บูธที่แออัด การเปิดพื้นที่ให้ผู้เยี่ยมชมคนต่อไปทำให้งานแสดงเพลิดเพลินยิ่งขึ้นสำหรับทุกคน"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Neler bulacaksınız",
+     "p": "Bir çay fuarında birçok bölgeden yaprak çayları, çay gereçlerini, çaylı yiyecekleri ve kültürel programları tek bir yerde bulabilirsiniz. Birçok stant, karşılaşılması zor bölgelerin çaylarını demler, böylece kısa sürede birkaç çayı karşılaştırabilirsiniz. Üreticilerle hasat ve işleme hakkında doğrudan konuşmak, bir fuarın bir diğer büyük keyfidir."
+    },
+    {
+     "h": "Tadım sırası ve notlar",
+     "p": "Hassas yeşil ve beyaz çaylarla başlayın, ardından oolong, siyah ve koyu çaylara geçin, böylece önceki aromalar sonrakileri maskelemez. Sık sık su için ve beğendiğiniz çayların adını, kökenini ve fiyatını hemen not edin. Küçük yudumlar yeterlidir; ne kadar çok içerseniz lezzetleri ayırt etmek o kadar zorlaşır."
+    },
+    {
+     "h": "Satın alma ve görgü",
+     "p": "Bir seferde büyük bir paket yerine, evde yeniden demlemek için küçük bir paket daha güvenlidir. Etkinlik fiyatının ötesine bakın ve hasat tarihi ile saklama durumunu birlikte kontrol edin. Tadımdan sonra standa teşekkür edin ve kalabalık stantlarda bir sonraki ziyaretçiye yer açmak fuarı herkes için daha keyifli hale getirir."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Những gì bạn sẽ thấy",
+     "p": "Tại một hội chợ trà, bạn có thể gặp trà lá từ nhiều vùng, trà cụ, thực phẩm từ trà và các chương trình văn hóa tại cùng một nơi. Nhiều gian hàng pha những loại trà từ các vùng khó tiếp cận, vì vậy bạn có thể so sánh nhiều loại trà trong thời gian ngắn. Trò chuyện trực tiếp với nhà sản xuất về việc thu hái và chế biến là một niềm vui lớn khác của hội chợ."
+    },
+    {
+     "h": "Thứ tự nếm và ghi chép",
+     "p": "Hãy bắt đầu với trà xanh và trà trắng tinh tế, sau đó chuyển sang trà ô long, trà đen và hắc trà, để hương thơm của trà trước không che lấp trà sau. Uống nước thường xuyên, và ghi ngay tên, nguồn gốc và giá của những loại trà bạn thích. Chỉ nhấp từng ngụm nhỏ là đủ; uống càng nhiều, càng khó phân biệt hương vị."
+    },
+    {
+     "h": "Mua sắm và phép lịch sự",
+     "p": "Thay vì mua ngay một gói lớn, một gói nhỏ để pha lại ở nhà sẽ an toàn hơn. Hãy nhìn xa hơn giá khuyến mãi tại sự kiện và kiểm tra cả ngày thu hái lẫn điều kiện bảo quản. Cảm ơn gian hàng sau khi nếm thử, và tại những gian hàng đông người, việc nhường chỗ cho khách tiếp theo sẽ khiến hội chợ thú vị hơn cho mọi người."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "在博览会上能遇见什么",
+     "p": "在茶博会上，可以在一处遇见各产地的叶茶与茶具、用茶制作的食品和文化活动。许多展位会现场冲泡平时难得一见的产地茶，短时间内就能比较多款茶的差异。能直接与生产者交谈、听他们讲采摘与制茶，也是茶博会的一大乐趣。"
+    },
+    {
+     "h": "品饮顺序与记录",
+     "p": "从香气细腻的绿茶、白茶开始，再依次品乌龙茶、红茶、黑茶，就不容易被前一款茶的香气遮盖。常喝水，遇到喜欢的茶，立刻记下名称、产地与价格。小口品饮就足够了，喝得越多，越难分辨滋味。"
+    },
+    {
+     "h": "购买与礼仪",
+     "p": "与其一开始就买大包装，不如先买小包装回家再泡一次更稳妥。不要只看活动价，也要一起确认采摘时间与保存状态。品饮后道一声谢，在拥挤的展位为下一位客人让出位置，会让茶博会更愉快。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-tea-expo",
+  "img": "images/culture/basics-tea-expo.svg",
+  "imgCredit": "Source: TEAKIPEDIA",
+  "related": [],
+  "summary": {
+   "ar": "ما الذي تبحث عنه في معرض للشاي، وبأي ترتيب تتذوق، وكيف تشتري بشكل جيد.",
+   "da": "Hvad du skal se efter på en temesse, i hvilken rækkefølge du bør smage, og hvordan du køber godt.",
+   "de": "Worauf man auf einer Tee-Expo achten sollte, in welcher Reihenfolge man probiert und wie man gut kauft.",
+   "en": "What to look for at a tea expo, in what order to taste, and how to buy well.",
+   "es": "Qué buscar en una feria del té, en qué orden catar y cómo comprar bien.",
+   "fi": "Mitä teenäyttelyssä kannattaa etsiä, missä järjestyksessä maistella ja miten ostaa hyvin.",
+   "fr": "Que chercher dans un salon du thé, dans quel ordre déguster et comment bien acheter.",
+   "hi": "चाय एक्सपो में क्या देखें, किस क्रम में चखें, और अच्छी तरह कैसे खरीदें।",
+   "ind": "Apa yang perlu dicari di pameran teh, dalam urutan apa mencicipi, dan bagaimana membeli dengan baik.",
+   "it": "Cosa cercare in un'esposizione del tè, in quale ordine assaggiare e come acquistare bene.",
+   "ja": "お茶の博覧会で何を見て、どの順序で試飲し、どう買うとよいかをまとめました。",
+   "km": "អ្វីដែលត្រូវរកមើលនៅពិព័រណ៍តែ លំដាប់ភ្លក់ និងរបៀបទិញឱ្យបានល្អ។",
+   "ko": "차 박람회에서 무엇을 보고, 어떤 순서로 시음하고, 어떻게 사면 좋은지 정리했습니다.",
+   "mn": "Цайны үзэсгэлэнд юуг хайх, ямар дарааллаар амтлах, хэрхэн сайн худалдан авах талаар.",
+   "ms": "Apa yang perlu dicari di ekspo teh, urutan merasa, dan cara membeli dengan baik.",
+   "my": "လက်ဖက်ရည် ပြပွဲတွင် မည်သည်ကို ရှာဖွေရမည်၊ မည်သည့် အစီအစဉ်ဖြင့် မြည်းစမ်းရမည်နှင့် မည်သို့ ကောင်းစွာ ဝယ်ယူရမည်နည်း။",
+   "nl": "Waar u op een theebeurs op moet letten, in welke volgorde u proeft en hoe u goed koopt.",
+   "pl": "Czego szukać na targach herbaty, w jakiej kolejności degustować i jak dobrze kupować.",
+   "pt": "O que procurar numa feira de chá, em que ordem provar e como comprar bem.",
+   "ru": "Что искать на чайной выставке, в каком порядке дегустировать и как покупать хорошо.",
+   "sv": "Vad du ska leta efter på en temässa, i vilken ordning du ska smaka och hur du köper väl.",
+   "th": "สิ่งที่ควรมองหาในงานแสดงชา ลำดับการชิม และวิธีซื้ออย่างดี",
+   "tur": "Bir çay fuarında neye bakılacağı, hangi sırayla tadılacağı ve nasıl iyi satın alınacağı.",
+   "vi": "Nên tìm gì tại hội chợ trà, nếm theo thứ tự nào và mua sắm sao cho hợp lý.",
+   "zh-CN": "梳理在茶博会上看什么、按什么顺序品饮、怎样购买更合适。"
+  },
+  "title": {
+   "ar": "الاستمتاع بمعرض الشاي — من التذوق إلى الشراء",
+   "da": "Nyd en temesse — Fra smagning til køb",
+   "de": "Eine Tee-Expo genießen — Vom Probieren bis zum Kaufen",
+   "en": "Enjoying a Tea Expo — From Tasting to Buying",
+   "es": "Disfrutar una feria del té — De la cata a la compra",
+   "fi": "Teenäyttelystä nauttiminen — maistelusta ostamiseen",
+   "fr": "Profiter d'un salon du thé — De la dégustation à l'achat",
+   "hi": "चाय एक्सपो का आनंद — चखने से खरीदारी तक",
+   "ind": "Menikmati Pameran Teh — Dari Mencicipi hingga Membeli",
+   "it": "Godersi un'esposizione del tè — Dall'assaggio all'acquisto",
+   "ja": "お茶の博覧会の楽しみ方 — 試飲から購入まで",
+   "km": "ការរីករាយជាមួយពិព័រណ៍តែ — ពីការភ្លក់ដល់ការទិញ",
+   "ko": "차 박람회 즐기는 법 — 시음부터 구매까지",
+   "mn": "Цайны үзэсгэлэнгээс таашаал авах нь — амталгаанаас худалдан авалт хүртэл",
+   "ms": "Menikmati Ekspo Teh — Dari Merasa hingga Membeli",
+   "my": "လက်ဖက်ရည် ပြပွဲကို ခံစားခြင်း — မြည်းစမ်းမှုမှ ဝယ်ယူမှုအထိ",
+   "nl": "Genieten van een theebeurs — Van proeven tot kopen",
+   "pl": "Korzystanie z targów herbaty — Od degustacji do zakupu",
+   "pt": "Aproveitar uma feira de chá — Da prova à compra",
+   "ru": "Как наслаждаться чайной выставкой — от дегустации до покупки",
+   "sv": "Njut av en temässa — Från provsmakning till köp",
+   "th": "การเพลิดเพลินกับงานแสดงชา — จากการชิมถึงการซื้อ",
+   "tur": "Bir Çay Fuarının Keyfini Çıkarmak — Tadımdan Satın Almaya",
+   "vi": "Thưởng thức hội chợ trà — Từ nếm thử đến mua sắm",
+   "zh-CN": "逛茶博会的方法——从品饮到购买"
+  }
  },
- "title": {
-  "ar": "السعر والتزييف — هل الشاي الغالي هو الحقيقي؟",
-  "da": "Pris og forfalskninger — Er dyr te den ægte vare?",
-  "de": "Preis und Fälschungen — Ist teurer Tee der echte?",
-  "en": "Price and Fakes — Is Expensive Tea the Real Thing?",
-  "es": "Precio y falsificaciones — ¿Es el té caro el auténtico?",
-  "fi": "Hinta ja väärennökset — onko kallis tee aitoa?",
-  "fr": "Prix et contrefaçons — Le thé cher est-il le vrai ?",
-  "hi": "कीमत और नकली चाय — क्या महंगी चाय ही असली होती है?",
-  "ind": "Harga dan Palsu — Apakah Teh Mahal adalah yang Asli?",
-  "it": "Prezzo e falsi — Il tè costoso è quello autentico?",
-  "ja": "価格と偽物 — 高いお茶が本物なのか？",
-  "km": "តម្លៃ និងរបស់ក្លែងក្លាយ — តើតែកាន់តែថ្លៃ ជារបស់ពិតមែនទេ?",
-  "ko": "가격과 위조품 구별 — 비싼 차가 진짜일까?",
-  "mn": "Үнэ ба хуурамч бүтээгдэхүүн — үнэтэй цай жинхэнэ нь мөн үү?",
-  "ms": "Harga dan Palsu — Adakah Teh Mahal Itu yang Asli?",
-  "my": "စျေးနှုန်းနှင့် အတုများ — စျေးကြီးသော လက်ဖက်ရည်သည် အစစ်လား?",
-  "nl": "Prijs en vervalsingen — Is dure thee de echte?",
-  "pl": "Cena a podróbki — Czy droga herbata jest prawdziwa?",
-  "pt": "Preço e falsificações — O chá caro é o autêntico?",
-  "ru": "Цена и подделки — дорогой чай настоящий?",
-  "sv": "Pris och förfalskningar — Är dyrt te det äkta?",
-  "th": "ราคาและของปลอม — ชาแพงคือของแท้หรือไม่?",
-  "tur": "Fiyat ve Sahte Ürünler — Pahalı Çay Gerçek Olan mı?",
-  "vi": "Giá cả và hàng giả — Trà đắt có phải là trà thật không?",
-  "zh-CN": "价格与真伪辨别——贵的茶就是真的吗？"
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "الاسم والأصول",
+     "p": "الكومبوتشا ليست شايًا يُحضَّر من الأوراق للشرب الفوري، بل شاي أسود أو أخضر محلّى تخمّره مزرعة تكافلية من الخمائر وبكتيريا حمض الخليك. وغالبًا ما يُوضع أصلها في شمال شرق الصين أو حول بحر بوهاي، غير أن الوثائق المبكرة أضعف من أن تسمح بتحديد تاريخ. والأقوال بأنها كانت تُشرب نحو عام 220 قبل الميلاد يُفضَّل قراءتها بوصفها تقليدًا لاحقًا تكرر في الروايات العامة، لا بداية موثقة. أما التسلسل الأوضح فهو ظهورها في الكتابات الأوروبية بحلول منتصف القرن التاسع عشر، وانتشارها عبر روسيا وأوروبا الشرقية وألمانيا في أوائل القرن العشرين، ورواج تحضيرها منزليًا في اليابان بعد صدور كتاب شعبي عام 1974. واليوم تتعايش المنتجات المعبأة في زجاجات والتخمير المنزلي، وتُعرِّف سلالة المزرعة وطريقة الإنتاج المنتج أكثر مما يفعل أي مكان أصل واحد. وكثيرًا ما يُقال إن الاسم اختلط بالكومبو-تشا الياباني، وهو شاي عشب البحر؛ أما قصة أن طبيبًا يدعى كومبو قدّم الشاي إلى إمبراطور ياباني عام 414 ميلادية فينبغي قراءتها بوصفها تقليدًا لا تاريخًا موثقًا."
+    },
+    {
+     "h": "بيئة التخمير",
+     "p": "بالنسبة إلى الكومبوتشا، تعمل بيئة التخمير بصورة أكثر مباشرة من تربة حديقة الشاي وخصائصها. فأصل الشاي الأساسي ودرجته، وكمية السكر، وطبيعة الماء، والتركيب الميكروبي للمزرعة تشكّل أساس النكهة. ويعرّض فم الوعاء الواسع سطحًا أكبر للأكسجين، فيشجع بكتيريا حمض الخليك ويعمّق الحموضة بسرعة أكبر، بينما تسرّع درجات الحرارة الأعلى أيض الخمائر والبكتيريا معًا. أما الغشاء السليلوزي الذي يتكوّن على السطح فهو بنية تصنعها المزرعة؛ ولا يضمن سمكه وحده الجودة. وفي تخمير ثانٍ بالفاكهة أو الزنجبيل، يخلق أصل المكوّن المضاف ومحتواه من السكر طبقة أخرى. ولذلك يمكن لمنتجات تحمل الاسم نفسه أن تسلك اتجاهات نكهة مختلفة تمامًا بحسب ظروف غرفة التخمير."
+    },
+    {
+     "h": "الرائحة والطعم",
+     "p": "تبدأ الكومبوتشا المخمّرة جيدًا بحموضة تذكّر بخل التفاح، تليها الحلاوة المتبقية ورائحة الشاي الأساسي، بينما يلسع ثاني أكسيد الكربون الفم بخفة. وتميل قاعدة الشاي الأسود إلى إعطاء لون أعمق وانطباع أكثر استدارة، بينما تكون قاعدة الشاي الأخضر أكثر صفاءً وعشبية. وعند إضافة الفاكهة أو الزنجبيل ينتقل مركز الرائحة نحو ذلك المكوّن، ولذلك من الأفضل الحكم أولًا على توازن التخمير الأساسي. فإذا لم يتبقَّ سوى حموضة خل حادة، أو إذا خيّمت الحلاوة بثقل فوقها، فقد مال التخمير أكثر من اللازم في اتجاه واحد. أما العفن المرئي أو الرائحة المتعفنة فليسا أمرًا يُحكم عليه بالتذوق؛ وينبغي التخلص من مثل هذه الدفعة."
+    },
+    {
+     "h": "كيمياء التخمير",
+     "p": "يجمع تخمير الكومبوتشا مرحلتين من الأيض. فتقسم الخمائر السكروز إلى غلوكوز وفركتوز وتحوّلهما إلى إيثانول وثاني أكسيد الكربون؛ ثم تؤكسد بكتيريا حمض الخليك وبكتيريا أخرى الإيثانول إلى أحماض عضوية مثل حمض الخليك وحمض الغلوكونيك. ومع تراكم الأحماض تصبح البيئة أكثر حموضة وتنظّم كلًّا من إيقاع التخمير والمجتمع الميكروبي. ويبقى بعض الكافيين والبوليفينولات من الشاي الأساسي بعد التخمير، لكن كمياتهما تعتمد على المادة الخام والتخفيف. وقد تحتوي المنتجات التجارية على كمية صغيرة من الكحول، وإذا استمر التخمير بعد التعبئة في الزجاجات فقد تتغير الغازية والحموضة وتركيز الكحول جميعًا."
+    },
+    {
+     "h": "التحضير والتقديم والحفظ",
+     "p": "يُبرَّد الشاي الأسود أو الأخضر المحلّى، ويُلقَّح بالمزرعة والسائل البادئ، ويُغطّى بحيث يمر الهواء، ويُخمَّر لعدة أيام. وبمجرد توازن الحموضة والحلاوة يُعبَّأ في زجاجات، أحيانًا مع الفاكهة أو الزنجبيل من أجل تخمير ثانٍ يبني الغازية. وتقاسم المزرعة مع الجيران حتى يستطيع كل منزل مواصلة تخميره الخاص جزء من ثقافة الكومبوتشا، وتنتج المكونات نفسها نكهات مختلفة قليلًا من منزل إلى آخر. تُقدَّم باردة عند 4–8 درجات مئوية وتُفتح الزجاجة ببطء حتى لا تندفع الغازية إلى الخارج؛ وتُحفظ في الثلاجة وتُشرب بعد الفتح بوقت قصير، لأن تركها دافئة يجعل التخمير يستمر وتزداد الحموضة والفوران. ويناسبها الطعام الغني والأطباق الحارة والسلطات، إذ تغسل الحموضة والفوران الدهن. وبوصفها مشروبًا مخمّرًا قد تحتوي على أثر من الكحول، ولذلك يحسن بالأطفال والنساء الحوامل التحقق من الملصق."
+    }
+   ],
+   "da": [
+    {
+     "h": "Navn og oprindelse",
+     "p": "Kombucha er ikke en te brygget af blade til øjeblikkelig drikning, men sødet sort eller grøn te fermenteret af en symbiotisk kultur af gær og eddikesyrebakterier. Dens oprindelse placeres ofte i det nordøstlige Kina eller omkring Bohaihavet, men tidlig dokumentation er for sparsom til at fastslå en dato. Påstande om, at den blev drukket omkring 220 f.Kr., bør bedst læses som en senere tradition, der gentages i generelle fremstillinger, snarere end som en dokumenteret begyndelse. Den klarere rækkefølge er dens fremkomst i europæiske skrifter i midten af det nittende århundrede, dens spredning gennem Rusland, Østeuropa og Tyskland i begyndelsen af det tyvende århundrede og en japansk mode med hjemmebrygning, efter at en populær bog udkom i 1974. I dag eksisterer flaskeprodukter og hjemmefermentering side om side, og kulturens afstamning og produktionsmetoden definerer et produkt mere end noget enkelt oprindelsessted. Navnet siges ofte at være blevet forvekslet med japansk kombu-cha, tangte; en historie om, at en læge ved navn Kombu præsenterede te for en japansk kejser i 414 e.Kr., bør læses som tradition, ikke dokumenteret historie."
+    },
+    {
+     "h": "Fermenteringsmiljøet",
+     "p": "For kombucha virker fermenteringsmiljøet mere direkte end en tehaves terroir. Oprindelsen og kvaliteten af basisteen, mængden af sukker, vandets karakter og kulturens mikrobielle sammensætning danner grundlaget for smagen. En bred beholderåbning udsætter mere overflade for ilt, hvilket fremmer eddikesyrebakterier og fordyber syrligheden hurtigere, mens varmere temperaturer fremskynder stofskiftet hos både gær og bakterier. Celluloseskindet, der dannes på overfladen, er en struktur skabt af kulturen; dets tykkelse alene garanterer ikke kvaliteten. Ved en anden fermentering med frugt eller ingefær skaber oprindelsen og sukkerindholdet i den tilsatte ingrediens endnu et lag. Produkter med samme navn kan derfor bevæge sig i ret forskellige smagsretninger alt efter forholdene i fermenteringsrummet."
+    },
+    {
+     "h": "Duft og smag",
+     "p": "Velfermenteret kombucha begynder med en syrlighed, der minder om æbleeddike, efterfulgt af resterende sødme og duften af basisteen, mens kuldioxid prikker let i munden. En sort tebase giver typisk en dybere farve og rundere fornemmelse, mens en grøn tebase er klarere og mere græsagtig. Når der tilsættes frugt eller ingefær, flytter duftens centrum sig mod den ingrediens, så det er bedst først at bedømme balancen i den primære fermentering. Hvis kun en skarp eddikesyrlighed er tilbage, eller hvis sødmen ligger tungt over den, har fermenteringen hældet for langt til én side. Synlig mug eller en rådden lugt er ikke et spørgsmål om smagsbedømmelse; en sådan portion bør kasseres."
+    },
+    {
+     "h": "Fermenteringens kemi",
+     "p": "Kombuchafermentering forbinder to stofskiftestadier. Gær spalter sakkarose til glukose og fruktose og omdanner dem til ethanol og kuldioxid; eddikesyre- og andre bakterier oxiderer derefter ethanolen til organiske syrer som eddikesyre og glukonsyre. Efterhånden som syrer ophobes, bliver miljøet mere surt og regulerer både fermenteringens tempo og det mikrobielle samfund. Noget koffein og polyfenoler fra basisteen forbliver efter fermenteringen, men deres mængder afhænger af råmaterialet og fortyndingen. Kommercielle produkter kan indeholde en lille mængde alkohol, og hvis fermenteringen fortsætter efter aftapning på flaske, kan kulsyre, syrlighed og alkoholkoncentration alle ændre sig."
+    },
+    {
+     "h": "Fremstilling, servering og opbevaring",
+     "p": "Sødet sort eller grøn te afkøles, podes med kulturen og startvæske, dækkes til, så luft kan passere, og fermenteres i flere dage. Når syrlighed og sødme er i balance, tappes den på flaske, undertiden med frugt eller ingefær til en anden fermentering, der opbygger kulsyre. At dele kulturen med naboer, så hver husstand kan fortsætte sin egen fermentering, er en del af kombuchakulturen, og de samme ingredienser giver lidt forskellige smage fra hus til hus. Server kold ved 4–8 °C og åbn flasken langsomt, så kulsyren ikke strømmer ud; opbevar på køl og drik snart efter åbning, for hvis den står varmt, fortsætter fermenteringen, og syrlighed og brus øges. Rig mad, krydrede retter og salater passer godt til den, da syrligheden og brusen skyller fedt væk. Som fermenteret drik kan den indeholde et spor af alkohol, så børn og gravide kvinder gør klogt i at kontrollere etiketten."
+    }
+   ],
+   "de": [
+    {
+     "h": "Name und Ursprünge",
+     "p": "Kombucha ist kein Tee, der aus Blättern zum sofortigen Trinken aufgebrüht wird, sondern gesüßter schwarzer oder grüner Tee, der von einer symbiotischen Kultur aus Hefen und Essigsäurebakterien fermentiert wird. Ihr Ursprung wird oft im Nordosten Chinas oder rund um das Bohai-Meer verortet, doch die frühe Dokumentation ist zu dünn, um ein Datum festzulegen. Behauptungen, sie sei um 220 v. Chr. getrunken worden, sind eher als spätere Tradition zu lesen, die in allgemeinen Darstellungen wiederholt wird, denn als dokumentierter Anfang. Die klarere Abfolge ist ihr Auftauchen in europäischen Schriften bis zur Mitte des 19. Jahrhunderts, ihre Verbreitung durch Russland, Osteuropa und Deutschland im frühen 20. Jahrhundert und eine japanische Mode der Herstellung zu Hause, nachdem 1974 ein populäres Buch erschien. Heute bestehen abgefüllte Produkte und häusliche Fermentation nebeneinander, und die Abstammungslinie der Kultur und die Produktionsmethode definieren ein Produkt mehr als jeder einzelne Ursprungsort. Der Name soll oft mit dem japanischen Kombu-cha, Kelp-Tee, verwechselt worden sein; eine Geschichte, wonach ein Arzt namens Kombu im Jahr 414 n. Chr. einem japanischen Kaiser Tee präsentierte, sollte als Überlieferung gelesen werden, nicht als dokumentierte Geschichte."
+    },
+    {
+     "h": "Die Fermentationsumgebung",
+     "p": "Bei Kombucha wirkt die Fermentationsumgebung unmittelbarer als das Terroir eines Teegartens. Herkunft und Qualität des Basistees, die Zuckermenge, der Charakter des Wassers und die mikrobielle Zusammensetzung der Kultur bilden die Grundlage des Geschmacks. Eine weite Gefäßöffnung setzt mehr Oberfläche dem Sauerstoff aus, fördert Essigsäurebakterien und vertieft die Säure schneller, während wärmere Temperaturen den Stoffwechsel sowohl der Hefen als auch der Bakterien beschleunigen. Die Zellulosehaut, die sich an der Oberfläche bildet, ist eine von der Kultur geschaffene Struktur; ihre Dicke allein garantiert keine Qualität. Bei einer zweiten Fermentation mit Frucht oder Ingwer schaffen Herkunft und Zuckergehalt der hinzugefügten Zutat eine weitere Schicht. Produkte mit demselben Namen können sich daher je nach den Bedingungen des Fermentationsraums in recht unterschiedliche Geschmacksrichtungen bewegen."
+    },
+    {
+     "h": "Aroma und Geschmack",
+     "p": "Gut fermentierte Kombucha beginnt mit einer Säure, die an Apfelessig erinnert, gefolgt von restlicher Süße und dem Aroma des Basistees, während Kohlendioxid leicht im Mund prickelt. Eine Schwarztee-Basis neigt dazu, eine tiefere Farbe und einen runderen Eindruck zu geben, wohingegen eine Grüntee-Basis klarer und grasiger ist. Wird Frucht oder Ingwer hinzugefügt, verlagert sich das Zentrum des Aromas zu dieser Zutat hin, sodass es am besten ist, zuerst das Gleichgewicht der primären Fermentation zu beurteilen. Bleibt nur eine scharfe Essigsäure zurück oder liegt Süße schwer darüber, ist die Fermentation zu weit in eine Richtung geneigt. Sichtbarer Schimmel oder ein fauliger Geruch ist keine Frage der Verkostungsbeurteilung; eine solche Charge sollte verworfen werden."
+    },
+    {
+     "h": "Die Chemie der Fermentation",
+     "p": "Die Kombucha-Fermentation verbindet zwei Stoffwechselstufen. Hefen spalten Saccharose in Glukose und Fruktose und wandeln sie in Ethanol und Kohlendioxid um; Essigsäure- und andere Bakterien oxidieren das Ethanol dann zu organischen Säuren wie Essig- und Gluconsäure. Während sich Säuren ansammeln, wird die Umgebung saurer und reguliert sowohl das Tempo der Fermentation als auch die mikrobielle Gemeinschaft. Ein Teil des Koffeins und der Polyphenole aus dem Basistee bleibt nach der Fermentation erhalten, ihre Mengen hängen jedoch vom Rohmaterial und der Verdünnung ab. Kommerzielle Produkte können eine kleine Menge Alkohol enthalten, und wenn die Fermentation nach der Abfüllung weitergeht, können Kohlensäuregehalt, Säure und Alkoholkonzentration sich alle verändern."
+    },
+    {
+     "h": "Herstellung, Servieren und Aufbewahrung",
+     "p": "Gesüßter schwarzer oder grüner Tee wird abgekühlt, mit der Kultur und Starterflüssigkeit beimpft, so abgedeckt, dass Luft passieren kann, und mehrere Tage fermentiert. Sobald Säure und Süße im Gleichgewicht sind, wird das Getränk abgefüllt, manchmal mit Frucht oder Ingwer für eine zweite Fermentation, die Kohlensäure aufbaut. Die Kultur mit Nachbarn zu teilen, damit jeder Haushalt seine eigene Fermentation fortsetzen kann, ist Teil der Kombucha-Kultur, und dieselben Zutaten ergeben von Haus zu Haus leicht unterschiedliche Geschmacksrichtungen. Servieren Sie sie kalt bei 4–8 °C und öffnen Sie die Flasche langsam, damit die Kohlensäure nicht herausstürzt; bewahren Sie sie gekühlt auf und trinken Sie sie bald nach dem Öffnen, denn warm stehen gelassen geht die Fermentation weiter und Säure und Sprudeln nehmen zu. Reichhaltiges Essen, würzige Gerichte und Salate passen gut dazu, da Säuerlichkeit und Sprudeln Fett wegspülen. Als fermentiertes Getränk kann sie eine Spur Alkohol enthalten, sodass Kinder und schwangere Frauen gut daran tun, das Etikett zu prüfen."
+    }
+   ],
+   "en": [
+    {
+     "h": "Name and origins",
+     "p": "Kombucha is not a tea brewed from leaves for immediate drinking, but sweetened black or green tea fermented by a symbiotic culture of yeasts and acetic-acid bacteria. Its origin is often placed in north-eastern China or around the Bohai Sea, yet early documentation is too thin to fix a date. Claims that it was drunk around 220 BCE are best read as a later tradition repeated in general accounts rather than as a documented beginning. The clearer sequence is its appearance in European writing by the mid-nineteenth century, its spread through Russia, eastern Europe and Germany in the early twentieth century, and a Japanese home-brewing fashion after a popular book appeared in 1974. Today bottled products and home fermentation coexist, and the lineage of the culture and the method of production define a product more than any single place of origin. The name is often said to have been confused with Japanese kombu-cha, kelp tea; a story that a physician named Kombu presented tea to a Japanese emperor in 414 CE should be read as tradition, not documented history."
+    },
+    {
+     "h": "The fermentation environment",
+     "p": "For kombucha, the fermentation environment acts more directly than the terroir of a tea garden. The origin and grade of the base tea, the amount of sugar, the character of the water and the microbial composition of the culture form the foundation of flavour. A wide vessel mouth exposes more surface to oxygen, encouraging acetic-acid bacteria and deepening acidity more quickly, while warmer temperatures speed the metabolism of both yeasts and bacteria. The cellulose pellicle that forms on the surface is a structure made by the culture; its thickness alone does not guarantee quality. In a second fermentation with fruit or ginger, the origin and sugar content of the added ingredient create another layer. Products with the same name can therefore move in quite different flavour directions according to the conditions of the fermentation room."
+    },
+    {
+     "h": "Aroma and taste",
+     "p": "Well-fermented kombucha begins with an acidity reminiscent of apple vinegar, followed by residual sweetness and the aroma of the base tea, while carbon dioxide lightly prickles the mouth. A black-tea base tends to give a deeper colour and rounder impression, whereas a green-tea base is clearer and more grassy. When fruit or ginger is added, the centre of aroma shifts toward that ingredient, so it is best to judge the balance of the primary fermentation first. If only a sharp vinegar acidity remains, or if sweetness sits heavily over it, fermentation has leaned too far in one direction. Visible mould or a putrid smell is not a matter for tasting judgement; such a batch should be discarded."
+    },
+    {
+     "h": "The chemistry of fermentation",
+     "p": "Kombucha fermentation joins two stages of metabolism. Yeasts split sucrose into glucose and fructose and convert them into ethanol and carbon dioxide; acetic-acid and other bacteria then oxidise the ethanol into organic acids such as acetic and gluconic acid. As acids accumulate, the environment becomes more acidic and regulates both the pace of fermentation and the microbial community. Some caffeine and polyphenols from the base tea remain after fermentation, but their amounts depend on the raw material and dilution. Commercial products may contain a small amount of alcohol, and if fermentation continues after bottling, carbonation, acidity and alcohol concentration can all change."
+    },
+    {
+     "h": "Making, serving and keeping",
+     "p": "Sweetened black or green tea is cooled, inoculated with the culture and starter liquid, covered so air can pass, and fermented for several days. Once acidity and sweetness are balanced it is bottled, sometimes with fruit or ginger for a second fermentation that builds carbonation. Sharing the culture with neighbours so each household can continue its own fermentation is part of kombucha culture, and the same ingredients yield slightly different flavours from house to house. Serve cold at 4–8 °C and open the bottle slowly so carbonation does not rush out; keep refrigerated and drink soon after opening, because left warm, fermentation continues and acidity and fizz increase. Rich food, spicy dishes and salads suit it well, as the tartness and fizz rinse away fat. As a fermented drink it may hold a trace of alcohol, so children and pregnant women do well to check the label."
+    }
+   ],
+   "es": [
+    {
+     "h": "Nombre y orígenes",
+     "p": "La kombucha no es un té preparado con hojas para beberlo de inmediato, sino té negro o verde endulzado fermentado por un cultivo simbiótico de levaduras y bacterias acéticas. Su origen suele situarse en el noreste de China o en torno al mar de Bohai, pero la documentación temprana es demasiado escasa para fijar una fecha. Las afirmaciones de que se bebía hacia el 220 a. C. deben leerse más bien como una tradición posterior repetida en los relatos generales que como un comienzo documentado. La secuencia más clara es su aparición en escritos europeos hacia mediados del siglo XIX, su difusión por Rusia, Europa oriental y Alemania a principios del siglo XX, y una moda de elaboración casera en Japón tras la aparición de un libro popular en 1974. Hoy coexisten los productos embotellados y la fermentación doméstica, y el linaje del cultivo y el método de producción definen un producto más que cualquier lugar de origen único. A menudo se dice que el nombre se confundió con el kombu-cha japonés, el té de algas kelp; la historia de que un médico llamado Kombu presentó té a un emperador japonés en el año 414 d. C. debe leerse como tradición, no como historia documentada."
+    },
+    {
+     "h": "El entorno de fermentación",
+     "p": "Para la kombucha, el entorno de fermentación actúa de forma más directa que el terruño de un jardín de té. El origen y la calidad del té base, la cantidad de azúcar, el carácter del agua y la composición microbiana del cultivo forman la base del sabor. La boca ancha de un recipiente expone más superficie al oxígeno, lo que favorece a las bacterias acéticas y profundiza la acidez más rápidamente, mientras que las temperaturas más cálidas aceleran el metabolismo tanto de las levaduras como de las bacterias. La película de celulosa que se forma en la superficie es una estructura creada por el cultivo; su grosor por sí solo no garantiza la calidad. En una segunda fermentación con fruta o jengibre, el origen y el contenido de azúcar del ingrediente añadido crean otra capa. Por ello, productos con el mismo nombre pueden tomar direcciones de sabor bastante diferentes según las condiciones de la sala de fermentación."
+    },
+    {
+     "h": "Aroma y sabor",
+     "p": "Una kombucha bien fermentada comienza con una acidez que recuerda al vinagre de manzana, seguida del dulzor residual y el aroma del té base, mientras el dióxido de carbono pica ligeramente en la boca. Una base de té negro tiende a dar un color más profundo y una impresión más redonda, mientras que una base de té verde es más clara y herbácea. Cuando se añade fruta o jengibre, el centro del aroma se desplaza hacia ese ingrediente, por lo que conviene juzgar primero el equilibrio de la fermentación primaria. Si solo queda una acidez punzante de vinagre, o si el dulzor se impone pesadamente sobre ella, la fermentación se ha inclinado demasiado en una dirección. El moho visible o un olor pútrido no son materia de juicio gustativo; un lote así debe desecharse."
+    },
+    {
+     "h": "La química de la fermentación",
+     "p": "La fermentación de la kombucha une dos etapas del metabolismo. Las levaduras dividen la sacarosa en glucosa y fructosa y las convierten en etanol y dióxido de carbono; las bacterias acéticas y otras bacterias oxidan después el etanol en ácidos orgánicos como el acético y el glucónico. A medida que los ácidos se acumulan, el entorno se vuelve más ácido y regula tanto el ritmo de la fermentación como la comunidad microbiana. Parte de la cafeína y los polifenoles del té base permanecen tras la fermentación, pero sus cantidades dependen de la materia prima y la dilución. Los productos comerciales pueden contener una pequeña cantidad de alcohol, y si la fermentación continúa después del embotellado, la carbonatación, la acidez y la concentración de alcohol pueden cambiar."
+    },
+    {
+     "h": "Elaboración, servicio y conservación",
+     "p": "El té negro o verde endulzado se enfría, se inocula con el cultivo y el líquido iniciador, se cubre de modo que pueda pasar el aire y se fermenta durante varios días. Una vez equilibradas la acidez y el dulzor, se embotella, a veces con fruta o jengibre para una segunda fermentación que genera carbonatación. Compartir el cultivo con los vecinos para que cada hogar pueda continuar su propia fermentación forma parte de la cultura de la kombucha, y los mismos ingredientes producen sabores ligeramente distintos de casa en casa. Sírvala fría, a 4–8 °C, y abra la botella lentamente para que la carbonatación no salga de golpe; manténgala refrigerada y bébala pronto tras abrirla, porque si se deja en un lugar cálido la fermentación continúa y aumentan la acidez y la efervescencia. Los alimentos ricos, los platos picantes y las ensaladas le sientan bien, ya que la acidez y la efervescencia arrastran la grasa. Como bebida fermentada puede contener una traza de alcohol, por lo que a los niños y a las mujeres embarazadas les conviene revisar la etiqueta."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Nimi ja alkuperä",
+     "p": "Kombucha ei ole lehdistä välitöntä juomista varten haudutettua teetä, vaan makeutettua mustaa tai vihreää teetä, jonka hiivojen ja etikkahappobakteerien symbioottinen viljelmä on fermentoinut. Sen alkuperä sijoitetaan usein Koillis-Kiinaan tai Bohainmeren ympäristöön, mutta varhainen dokumentaatio on liian niukkaa päivämäärän vahvistamiseksi. Väitteet, että sitä juotiin noin vuonna 220 eaa., on parasta lukea myöhempänä perinteenä, jota toistetaan yleisissä esityksissä, eikä dokumentoituna alkuna. Selkeämpi järjestys on sen ilmestyminen eurooppalaiseen kirjallisuuteen 1800-luvun puoliväliin mennessä, sen leviäminen Venäjän, Itä-Euroopan ja Saksan kautta 1900-luvun alussa sekä japanilainen kotivalmistusmuoti sen jälkeen, kun suosittu kirja ilmestyi vuonna 1974. Nykyään pullotetut tuotteet ja kotifermentointi elävät rinnakkain, ja viljelmän sukulinja ja tuotantomenetelmä määrittävät tuotteen enemmän kuin mikään yksittäinen alkuperäpaikka. Nimen sanotaan usein sekoittuneen japanilaiseen kombu-chaan, merileväteehen; tarina, jonka mukaan Kombu-niminen lääkäri esitteli teetä Japanin keisarille vuonna 414 jaa., tulisi lukea perinteenä, ei dokumentoituna historiana."
+    },
+    {
+     "h": "Fermentointiympäristö",
+     "p": "Kombuchassa fermentointiympäristö vaikuttaa suoremmin kuin teetarhan terroir. Pohjateen alkuperä ja laatu, sokerin määrä, veden luonne ja viljelmän mikrobikoostumus muodostavat maun perustan. Leveä astian suu altistaa enemmän pintaa hapelle, mikä edistää etikkahappobakteereja ja syventää happamuutta nopeammin, kun taas lämpimämmät lämpötilat nopeuttavat sekä hiivojen että bakteerien aineenvaihduntaa. Pinnalle muodostuva selluloosakalvo on viljelmän tekemä rakenne; sen paksuus yksin ei takaa laatua. Toisessa fermentoinnissa hedelmän tai inkiväärin kanssa lisätyn ainesosan alkuperä ja sokeripitoisuus luovat toisen kerroksen. Samannimiset tuotteet voivat siksi liikkua melko erilaisiin makusuuntiin fermentointihuoneen olosuhteiden mukaan."
+    },
+    {
+     "h": "Tuoksu ja maku",
+     "p": "Hyvin fermentoitu kombucha alkaa omenaviinietikkaa muistuttavalla happamuudella, jota seuraavat jäljelle jäänyt makeus ja pohjateen tuoksu, kun taas hiilidioksidi pistelee kevyesti suussa. Mustatee-pohja antaa yleensä syvemmän värin ja pyöreämmän vaikutelman, kun taas vihreätee-pohja on kirkkaampi ja ruohoisempi. Kun hedelmää tai inkivääriä lisätään, tuoksun keskus siirtyy kohti kyseistä ainesosaa, joten on parasta arvioida ensin ensisijaisen fermentoinnin tasapainoa. Jos jäljellä on vain terävä viinietikan happamuus tai jos makeus lepää raskaasti sen päällä, fermentointi on kallistunut liian pitkälle yhteen suuntaan. Näkyvä home tai mätä haju ei ole maisteluarvion asia; tällainen erä tulisi hävittää."
+    },
+    {
+     "h": "Fermentoinnin kemia",
+     "p": "Kombuchan fermentointi yhdistää kaksi aineenvaihdunnan vaihetta. Hiivat pilkkovat sakkaroosin glukoosiksi ja fruktoosiksi ja muuttavat ne etanoliksi ja hiilidioksidiksi; etikkahappo- ja muut bakteerit hapettavat sitten etanolin orgaanisiksi hapoiksi, kuten etikkahapoksi ja glukonihapoksi. Happojen kertyessä ympäristö muuttuu happamammaksi ja säätelee sekä fermentoinnin tahtia että mikrobiyhteisöä. Osa pohjateen kofeiinista ja polyfenoleista säilyy fermentoinnin jälkeen, mutta niiden määrät riippuvat raaka-aineesta ja laimennuksesta. Kaupalliset tuotteet voivat sisältää pienen määrän alkoholia, ja jos fermentointi jatkuu pullotuksen jälkeen, hiilihappoisuus, happamuus ja alkoholipitoisuus voivat kaikki muuttua."
+    },
+    {
+     "h": "Valmistus, tarjoilu ja säilytys",
+     "p": "Makeutettu musta tai vihreä tee jäähdytetään, siihen lisätään viljelmä ja aloitusneste, se peitetään niin, että ilma pääsee kulkemaan, ja fermentoidaan useita päiviä. Kun happamuus ja makeus ovat tasapainossa, se pullotetaan, joskus hedelmän tai inkiväärin kanssa toista fermentointia varten, joka rakentaa hiilihappoisuutta. Viljelmän jakaminen naapureiden kanssa, jotta jokainen kotitalous voi jatkaa omaa fermentointiaan, on osa kombuchakulttuuria, ja samat ainesosat tuottavat hieman erilaisia makuja talosta toiseen. Tarjoile kylmänä 4–8 °C:ssa ja avaa pullo hitaasti, jotta hiilihappo ei ryöppyä ulos; säilytä jääkaapissa ja juo pian avaamisen jälkeen, sillä lämpimässä fermentointi jatkuu ja happamuus ja kupliminen lisääntyvät. Runsas ruoka, mausteiset ruoat ja salaatit sopivat hyvin sen kanssa, sillä kirpeys ja kupliminen huuhtelevat rasvaa pois. Fermentoituna juomana se voi sisältää häivähdyksen alkoholia, joten lasten ja raskaana olevien naisten kannattaa tarkistaa etiketti."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Nom et origines",
+     "p": "Le kombucha n'est pas un thé infusé à partir de feuilles pour être bu immédiatement, mais du thé noir ou vert sucré fermenté par une culture symbiotique de levures et de bactéries acétiques. Son origine est souvent située dans le nord-est de la Chine ou autour de la mer de Bohai, mais la documentation ancienne est trop mince pour fixer une date. Les affirmations selon lesquelles il aurait été bu vers 220 av. J.-C. doivent plutôt être lues comme une tradition ultérieure répétée dans les récits généraux que comme un début documenté. La séquence la plus claire est son apparition dans les écrits européens vers le milieu du XIXe siècle, sa diffusion en Russie, en Europe de l'Est et en Allemagne au début du XXe siècle, et une mode de fabrication maison au Japon après la parution d'un livre populaire en 1974. Aujourd'hui, produits embouteillés et fermentation domestique coexistent, et la lignée de la culture ainsi que la méthode de production définissent un produit davantage qu'un lieu d'origine unique. On dit souvent que le nom a été confondu avec le kombu-cha japonais, le thé d'algues kelp ; l'histoire selon laquelle un médecin nommé Kombu aurait présenté du thé à un empereur japonais en 414 apr. J.-C. doit être lue comme une tradition, et non comme une histoire documentée."
+    },
+    {
+     "h": "L'environnement de fermentation",
+     "p": "Pour le kombucha, l'environnement de fermentation agit plus directement que le terroir d'un jardin de thé. L'origine et la qualité du thé de base, la quantité de sucre, le caractère de l'eau et la composition microbienne de la culture forment le fondement de la saveur. L'ouverture large d'un récipient expose davantage de surface à l'oxygène, ce qui favorise les bactéries acétiques et approfondit l'acidité plus rapidement, tandis que des températures plus chaudes accélèrent le métabolisme des levures comme des bactéries. La pellicule de cellulose qui se forme à la surface est une structure créée par la culture ; son épaisseur seule ne garantit pas la qualité. Lors d'une seconde fermentation avec des fruits ou du gingembre, l'origine et la teneur en sucre de l'ingrédient ajouté créent une autre couche. Des produits portant le même nom peuvent donc prendre des directions gustatives assez différentes selon les conditions de la pièce de fermentation."
+    },
+    {
+     "h": "Arôme et goût",
+     "p": "Un kombucha bien fermenté commence par une acidité rappelant le vinaigre de cidre, suivie de la douceur résiduelle et de l'arôme du thé de base, tandis que le dioxyde de carbone picote légèrement la bouche. Une base de thé noir tend à donner une couleur plus profonde et une impression plus ronde, tandis qu'une base de thé vert est plus claire et plus herbacée. Lorsque l'on ajoute des fruits ou du gingembre, le centre de l'arôme se déplace vers cet ingrédient, si bien qu'il vaut mieux juger d'abord l'équilibre de la fermentation primaire. S'il ne reste qu'une acidité de vinaigre tranchante, ou si la douceur la recouvre lourdement, la fermentation a penché trop loin dans une direction. Une moisissure visible ou une odeur putride ne relève pas du jugement gustatif ; un tel lot doit être jeté."
+    },
+    {
+     "h": "La chimie de la fermentation",
+     "p": "La fermentation du kombucha relie deux étapes du métabolisme. Les levures divisent le saccharose en glucose et en fructose et les convertissent en éthanol et en dioxyde de carbone ; les bactéries acétiques et d'autres bactéries oxydent ensuite l'éthanol en acides organiques tels que les acides acétique et gluconique. À mesure que les acides s'accumulent, l'environnement devient plus acide et régule à la fois le rythme de la fermentation et la communauté microbienne. Une partie de la caféine et des polyphénols du thé de base subsiste après la fermentation, mais leurs quantités dépendent de la matière première et de la dilution. Les produits commerciaux peuvent contenir une petite quantité d'alcool, et si la fermentation se poursuit après la mise en bouteille, la carbonatation, l'acidité et la concentration d'alcool peuvent toutes changer."
+    },
+    {
+     "h": "Fabrication, service et conservation",
+     "p": "Le thé noir ou vert sucré est refroidi, ensemencé avec la culture et le liquide de démarrage, couvert de façon à laisser passer l'air, puis fermenté pendant plusieurs jours. Une fois l'acidité et la douceur équilibrées, il est mis en bouteille, parfois avec des fruits ou du gingembre pour une seconde fermentation qui produit la carbonatation. Partager la culture avec ses voisins afin que chaque foyer puisse poursuivre sa propre fermentation fait partie de la culture du kombucha, et les mêmes ingrédients donnent des saveurs légèrement différentes d'une maison à l'autre. Servez-le froid, à 4–8 °C, et ouvrez la bouteille lentement afin que la carbonatation ne jaillisse pas ; conservez-le au réfrigérateur et buvez-le peu après l'ouverture, car laissé au chaud, la fermentation continue et l'acidité comme le pétillant augmentent. Les mets riches, les plats épicés et les salades lui conviennent bien, car l'acidité et le pétillant rincent le gras. En tant que boisson fermentée, il peut contenir une trace d'alcool ; les enfants et les femmes enceintes feront donc bien de vérifier l'étiquette."
+    }
+   ],
+   "hi": [
+    {
+     "h": "नाम और उत्पत्ति",
+     "p": "कोम्बुचा पत्तियों से बनाकर तुरंत पीने वाली चाय नहीं है, बल्कि मीठी काली या हरी चाय है जिसे यीस्ट और एसिटिक-अम्ल जीवाणुओं के सहजीवी कल्चर द्वारा किण्वित किया जाता है। इसकी उत्पत्ति अक्सर उत्तर-पूर्वी चीन या बोहाई सागर के आसपास मानी जाती है, फिर भी प्रारंभिक दस्तावेज़ इतने कम हैं कि कोई तिथि निश्चित नहीं की जा सकती। लगभग 220 ईसा पूर्व इसके पिए जाने के दावों को दस्तावेज़ी शुरुआत की बजाय सामान्य विवरणों में दोहराई गई बाद की परंपरा के रूप में पढ़ना बेहतर है। अधिक स्पष्ट क्रम यह है: उन्नीसवीं सदी के मध्य तक यूरोपीय लेखन में इसका प्रकट होना, बीसवीं सदी के आरंभ में रूस, पूर्वी यूरोप और जर्मनी में इसका फैलना, और 1974 में एक लोकप्रिय पुस्तक के प्रकाशन के बाद जापान में घर पर बनाने का चलन। आज बोतलबंद उत्पाद और घर पर किण्वन दोनों साथ-साथ मौजूद हैं, और किसी एक उत्पत्ति-स्थान की तुलना में कल्चर की वंश-परंपरा और उत्पादन की विधि उत्पाद को अधिक परिभाषित करती है। कहा जाता है कि इसका नाम अक्सर जापानी कोम्बु-चा, अर्थात् केल्प चाय, से भ्रमित हुआ है; 414 ईस्वी में कोम्बु नामक चिकित्सक द्वारा जापानी सम्राट को चाय प्रस्तुत करने की कथा को दस्तावेज़ी इतिहास नहीं, परंपरा के रूप में पढ़ना चाहिए।"
+    },
+    {
+     "h": "किण्वन का वातावरण",
+     "p": "कोम्बुचा के लिए किण्वन का वातावरण चाय-बागान के टेरोआर की तुलना में अधिक प्रत्यक्ष रूप से कार्य करता है। आधार चाय की उत्पत्ति और श्रेणी, चीनी की मात्रा, पानी का स्वरूप और कल्चर की सूक्ष्मजीवी संरचना स्वाद की नींव बनाते हैं। बर्तन का चौड़ा मुँह अधिक सतह को ऑक्सीजन के संपर्क में लाता है, जिससे एसिटिक-अम्ल जीवाणुओं को प्रोत्साहन मिलता है और अम्लता अधिक तेज़ी से गहरी होती है, जबकि अधिक गर्म तापमान यीस्ट और जीवाणुओं दोनों के चयापचय को तेज़ करता है। सतह पर बनने वाली सेल्यूलोज़ की झिल्ली कल्चर द्वारा निर्मित संरचना है; केवल उसकी मोटाई गुणवत्ता की गारंटी नहीं देती। फल या अदरक के साथ दूसरे किण्वन में, मिलाई गई सामग्री की उत्पत्ति और शर्करा की मात्रा एक और परत बनाती है। इसलिए एक ही नाम वाले उत्पाद भी किण्वन-कक्ष की स्थितियों के अनुसार स्वाद की काफी भिन्न दिशाओं में जा सकते हैं।"
+    },
+    {
+     "h": "सुगंध और स्वाद",
+     "p": "अच्छी तरह किण्वित कोम्बुचा सेब के सिरके की याद दिलाने वाली अम्लता से शुरू होता है, उसके बाद शेष मिठास और आधार चाय की सुगंध आती है, जबकि कार्बन डाइऑक्साइड मुँह में हल्की चुभन पैदा करती है। काली चाय का आधार गहरा रंग और अधिक गोल प्रभाव देने की प्रवृत्ति रखता है, जबकि हरी चाय का आधार अधिक स्वच्छ और घास जैसा होता है। जब फल या अदरक मिलाया जाता है, तो सुगंध का केंद्र उस सामग्री की ओर खिसक जाता है, इसलिए पहले प्राथमिक किण्वन के संतुलन को परखना सबसे अच्छा है। यदि केवल तीखी सिरके जैसी अम्लता रह जाए, या मिठास उस पर भारी रूप से छा जाए, तो किण्वन एक दिशा में बहुत अधिक झुक गया है। दिखाई देने वाली फफूँद या सड़ी हुई गंध स्वाद से परखने का विषय नहीं है; ऐसे बैच को फेंक देना चाहिए।"
+    },
+    {
+     "h": "किण्वन का रसायन",
+     "p": "कोम्बुचा किण्वन चयापचय के दो चरणों को जोड़ता है। यीस्ट सुक्रोज़ को ग्लूकोज़ और फ्रुक्टोज़ में विभाजित करता है और उन्हें एथेनॉल और कार्बन डाइऑक्साइड में बदलता है; फिर एसिटिक-अम्ल और अन्य जीवाणु एथेनॉल का ऑक्सीकरण करके एसिटिक और ग्लूकोनिक अम्ल जैसे कार्बनिक अम्ल बनाते हैं। जैसे-जैसे अम्ल जमा होते हैं, वातावरण अधिक अम्लीय हो जाता है और किण्वन की गति तथा सूक्ष्मजीवी समुदाय दोनों को नियंत्रित करता है। आधार चाय का कुछ कैफीन और पॉलीफेनॉल किण्वन के बाद भी रहता है, परंतु उनकी मात्रा कच्चे माल और तनुकरण पर निर्भर करती है। वाणिज्यिक उत्पादों में थोड़ी मात्रा में अल्कोहल हो सकता है, और यदि बोतलबंदी के बाद किण्वन जारी रहे, तो कार्बोनेशन, अम्लता और अल्कोहल की सांद्रता सभी बदल सकते हैं।"
+    },
+    {
+     "h": "बनाना, परोसना और रखना",
+     "p": "मीठी काली या हरी चाय को ठंडा किया जाता है, उसमें कल्चर और स्टार्टर तरल मिलाया जाता है, हवा के आवागमन के लिए ढककर कई दिनों तक किण्वित किया जाता है। जब अम्लता और मिठास संतुलित हो जाएँ, तो उसे बोतल में भरा जाता है, कभी-कभी कार्बोनेशन बढ़ाने वाले दूसरे किण्वन के लिए फल या अदरक के साथ। कल्चर को पड़ोसियों के साथ बाँटना ताकि प्रत्येक घर अपना किण्वन जारी रख सके, कोम्बुचा संस्कृति का हिस्सा है, और एक ही सामग्री से घर-घर में थोड़े भिन्न स्वाद बनते हैं। 4–8 °C पर ठंडा परोसें और बोतल धीरे-धीरे खोलें ताकि कार्बोनेशन तेज़ी से बाहर न निकले; प्रशीतित रखें और खोलने के बाद शीघ्र पिएँ, क्योंकि गर्म रहने पर किण्वन जारी रहता है और अम्लता तथा बुलबुले बढ़ जाते हैं। समृद्ध भोजन, मसालेदार व्यंजन और सलाद इसके साथ अच्छे लगते हैं, क्योंकि खट्टापन और बुलबुले वसा को धो देते हैं। किण्वित पेय के रूप में इसमें अल्कोहल की सूक्ष्म मात्रा हो सकती है, इसलिए बच्चों और गर्भवती महिलाओं के लिए लेबल देखना उचित है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Nama dan asal-usul",
+     "p": "Kombucha bukanlah teh yang diseduh dari daun untuk langsung diminum, melainkan teh hitam atau teh hijau manis yang difermentasi oleh kultur simbiosis ragi dan bakteri asam asetat. Asal-usulnya sering ditempatkan di Tiongkok timur laut atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tanggalnya. Klaim bahwa minuman ini diminum sekitar tahun 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam uraian umum daripada sebagai awal yang terdokumentasi. Urutan yang lebih jelas adalah kemunculannya dalam tulisan Eropa pada pertengahan abad ke-19, penyebarannya melalui Rusia, Eropa Timur, dan Jerman pada awal abad ke-20, serta mode pembuatan di rumah di Jepang setelah sebuah buku populer terbit pada tahun 1974. Saat ini produk botolan dan fermentasi rumahan hidup berdampingan, dan garis keturunan kultur serta metode produksi lebih menentukan suatu produk daripada satu tempat asal mana pun. Namanya sering dikatakan telah tertukar dengan kombu-cha Jepang, teh rumput laut kelp; kisah bahwa seorang tabib bernama Kombu mempersembahkan teh kepada seorang kaisar Jepang pada tahun 414 M harus dibaca sebagai tradisi, bukan sejarah yang terdokumentasi."
+    },
+    {
+     "h": "Lingkungan fermentasi",
+     "p": "Bagi kombucha, lingkungan fermentasi bekerja lebih langsung daripada terroir kebun teh. Asal dan mutu teh dasar, jumlah gula, karakter air, dan komposisi mikroba kultur membentuk fondasi rasa. Mulut wadah yang lebar membuka lebih banyak permukaan terhadap oksigen, mendorong bakteri asam asetat dan memperdalam keasaman lebih cepat, sementara suhu yang lebih hangat mempercepat metabolisme ragi maupun bakteri. Pelikel selulosa yang terbentuk di permukaan adalah struktur yang dibuat oleh kultur; ketebalannya saja tidak menjamin kualitas. Dalam fermentasi kedua dengan buah atau jahe, asal dan kandungan gula bahan tambahan menciptakan lapisan lain. Oleh karena itu, produk dengan nama yang sama dapat bergerak ke arah rasa yang cukup berbeda menurut kondisi ruang fermentasi."
+    },
+    {
+     "h": "Aroma dan rasa",
+     "p": "Kombucha yang terfermentasi dengan baik diawali dengan keasaman yang mengingatkan pada cuka apel, diikuti oleh rasa manis yang tersisa dan aroma teh dasar, sementara karbon dioksida ringan menusuk-nusuk di mulut. Basis teh hitam cenderung memberikan warna yang lebih dalam dan kesan yang lebih bulat, sedangkan basis teh hijau lebih jernih dan lebih beraroma rumput. Ketika buah atau jahe ditambahkan, pusat aroma bergeser ke bahan tersebut, sehingga sebaiknya keseimbangan fermentasi primer dinilai terlebih dahulu. Jika hanya keasaman cuka yang tajam yang tersisa, atau jika rasa manis terasa berat menutupinya, fermentasi telah condong terlalu jauh ke satu arah. Jamur yang terlihat atau bau busuk bukanlah soal penilaian pencicipan; batch seperti itu harus dibuang."
+    },
+    {
+     "h": "Kimia fermentasi",
+     "p": "Fermentasi kombucha menggabungkan dua tahap metabolisme. Ragi memecah sukrosa menjadi glukosa dan fruktosa dan mengubahnya menjadi etanol dan karbon dioksida; bakteri asam asetat dan bakteri lain kemudian mengoksidasi etanol menjadi asam organik seperti asam asetat dan asam glukonat. Ketika asam menumpuk, lingkungan menjadi lebih asam dan mengatur laju fermentasi maupun komunitas mikroba. Sebagian kafeina dan polifenol dari teh dasar tetap ada setelah fermentasi, tetapi jumlahnya bergantung pada bahan baku dan pengenceran. Produk komersial dapat mengandung sedikit alkohol, dan jika fermentasi berlanjut setelah pembotolan, karbonasi, keasaman, dan konsentrasi alkohol semuanya dapat berubah."
+    },
+    {
+     "h": "Pembuatan, penyajian, dan penyimpanan",
+     "p": "Teh hitam atau teh hijau manis didinginkan, diinokulasi dengan kultur dan cairan starter, ditutup sedemikian rupa agar udara dapat lewat, dan difermentasi selama beberapa hari. Setelah keasaman dan rasa manis seimbang, minuman ini dibotolkan, kadang-kadang dengan buah atau jahe untuk fermentasi kedua yang membangun karbonasi. Berbagi kultur dengan tetangga agar setiap rumah tangga dapat melanjutkan fermentasinya sendiri adalah bagian dari budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeda dari rumah ke rumah. Sajikan dingin pada suhu 4–8 °C dan buka botol perlahan agar karbonasi tidak menyembur keluar; simpan di lemari es dan minum segera setelah dibuka, karena jika dibiarkan hangat, fermentasi berlanjut dan keasaman serta buihnya meningkat. Makanan kaya lemak, hidangan pedas, dan salad cocok dengannya, karena rasa asam dan buihnya membilas lemak. Sebagai minuman fermentasi, kombucha mungkin mengandung sedikit alkohol, sehingga anak-anak dan wanita hamil sebaiknya memeriksa labelnya."
+    }
+   ],
+   "it": [
+    {
+     "h": "Nome e origini",
+     "p": "Il kombucha non è un tè preparato dalle foglie per essere bevuto immediatamente, ma tè nero o verde dolcificato fermentato da una coltura simbiotica di lieviti e batteri acetici. La sua origine viene spesso collocata nella Cina nord-orientale o intorno al Mar di Bohai, tuttavia la documentazione antica è troppo scarsa per fissare una data. Le affermazioni secondo cui veniva bevuto intorno al 220 a.C. vanno lette come una tradizione successiva ripetuta nei resoconti generali piuttosto che come un inizio documentato. La sequenza più chiara è la sua comparsa negli scritti europei entro la metà del XIX secolo, la sua diffusione attraverso la Russia, l'Europa orientale e la Germania all'inizio del XX secolo e una moda giapponese della produzione casalinga dopo la pubblicazione di un libro popolare nel 1974. Oggi prodotti imbottigliati e fermentazione casalinga coesistono, e la discendenza della coltura e il metodo di produzione definiscono un prodotto più di qualsiasi singolo luogo di origine. Si dice spesso che il nome sia stato confuso con il kombu-cha giapponese, il tè di alga kelp; la storia secondo cui un medico di nome Kombu presentò il tè a un imperatore giapponese nel 414 d.C. va letta come tradizione, non come storia documentata."
+    },
+    {
+     "h": "L'ambiente di fermentazione",
+     "p": "Per il kombucha, l'ambiente di fermentazione agisce in modo più diretto del terroir di un giardino del tè. L'origine e la qualità del tè di base, la quantità di zucchero, il carattere dell'acqua e la composizione microbica della coltura formano la base del sapore. L'imboccatura larga di un recipiente espone una maggiore superficie all'ossigeno, incoraggiando i batteri acetici e approfondendo l'acidità più rapidamente, mentre temperature più calde accelerano il metabolismo sia dei lieviti sia dei batteri. La pellicola di cellulosa che si forma in superficie è una struttura creata dalla coltura; il suo spessore da solo non garantisce la qualità. In una seconda fermentazione con frutta o zenzero, l'origine e il contenuto di zucchero dell'ingrediente aggiunto creano un altro strato. Prodotti con lo stesso nome possono quindi muoversi in direzioni di sapore piuttosto diverse a seconda delle condizioni della stanza di fermentazione."
+    },
+    {
+     "h": "Aroma e gusto",
+     "p": "Un kombucha ben fermentato inizia con un'acidità che ricorda l'aceto di mele, seguita dalla dolcezza residua e dall'aroma del tè di base, mentre l'anidride carbonica pizzica leggermente in bocca. Una base di tè nero tende a dare un colore più profondo e un'impressione più rotonda, mentre una base di tè verde è più chiara e più erbacea. Quando si aggiunge frutta o zenzero, il centro dell'aroma si sposta verso quell'ingrediente, quindi è meglio giudicare prima l'equilibrio della fermentazione primaria. Se rimane solo una pungente acidità acetica, o se la dolcezza vi si posa pesantemente sopra, la fermentazione si è inclinata troppo in una direzione. Muffa visibile o un odore putrido non sono materia di giudizio all'assaggio; una partita del genere va scartata."
+    },
+    {
+     "h": "La chimica della fermentazione",
+     "p": "La fermentazione del kombucha unisce due fasi del metabolismo. I lieviti scindono il saccarosio in glucosio e fruttosio e li convertono in etanolo e anidride carbonica; i batteri acetici e altri batteri ossidano poi l'etanolo in acidi organici come l'acido acetico e l'acido gluconico. Man mano che gli acidi si accumulano, l'ambiente diventa più acido e regola sia il ritmo della fermentazione sia la comunità microbica. Una parte della caffeina e dei polifenoli del tè di base rimane dopo la fermentazione, ma le loro quantità dipendono dalla materia prima e dalla diluizione. I prodotti commerciali possono contenere una piccola quantità di alcol e, se la fermentazione continua dopo l'imbottigliamento, carbonazione, acidità e concentrazione alcolica possono tutte cambiare."
+    },
+    {
+     "h": "Preparazione, servizio e conservazione",
+     "p": "Il tè nero o verde dolcificato viene raffreddato, inoculato con la coltura e il liquido starter, coperto in modo che l'aria possa passare e fermentato per diversi giorni. Una volta che acidità e dolcezza sono in equilibrio, viene imbottigliato, talvolta con frutta o zenzero per una seconda fermentazione che crea la carbonazione. Condividere la coltura con i vicini in modo che ogni famiglia possa continuare la propria fermentazione fa parte della cultura del kombucha, e gli stessi ingredienti danno sapori leggermente diversi da casa a casa. Servire freddo a 4–8 °C e aprire la bottiglia lentamente in modo che la carbonazione non fuoriesca di colpo; conservare in frigorifero e bere presto dopo l'apertura, perché lasciato al caldo la fermentazione continua e acidità e frizzantezza aumentano. Cibi ricchi, piatti piccanti e insalate vi si abbinano bene, poiché l'acidità e la frizzantezza sciacquano via il grasso. In quanto bevanda fermentata può contenere tracce di alcol, quindi bambini e donne in gravidanza fanno bene a controllare l'etichetta."
+    }
+   ],
+   "ja": [
+    {
+     "h": "名前と起源",
+     "p": "コンブチャは、茶葉を淹れてすぐに飲む茶ではなく、甘くした紅茶や緑茶を、酵母と酢酸菌の共生培養によって発酵させたものです。その起源は中国東北部や渤海周辺に求められることが多いものの、初期の記録は乏しく、年代を特定することはできません。紀元前220年頃に飲まれていたという主張は、記録に残る始まりというよりも、一般的な説明の中で繰り返されてきた後世の伝承として読むのが適切です。より明確な流れは、19世紀半ばまでにヨーロッパの文献に現れたこと、20世紀初頭にロシア、東ヨーロッパ、ドイツへ広がったこと、そして1974年に人気の本が出版された後に日本で家庭醸造が流行したことです。今日では瓶詰め製品と家庭での発酵が共存しており、培養の系統と製法が、単一の発祥地よりも製品を定義しています。その名は、日本の昆布茶（昆布のお茶）と混同されたと言われることが多く、414年にコンブという名の医師が日本の天皇に茶を献上したという話は、記録された歴史ではなく伝承として読むべきです。"
+    },
+    {
+     "h": "発酵の環境",
+     "p": "コンブチャにとって、発酵の環境は茶園のテロワールよりも直接的に作用します。ベースとなる茶の産地と等級、砂糖の量、水の性質、培養に含まれる微生物の構成が、風味の基盤を形づくります。容器の口が広いと酸素に触れる表面積が増え、酢酸菌の働きが促されて酸味がより早く深まります。一方、温度が高いと酵母と細菌の両方の代謝が速まります。表面に形成されるセルロースの膜は培養によって作られる構造であり、その厚さだけで品質が保証されるわけではありません。果物や生姜を用いる二次発酵では、加える材料の産地と糖分がもう一つの層を生み出します。そのため、同じ名の製品でも、発酵室の条件によって風味の方向がかなり異なることがあります。"
+    },
+    {
+     "h": "香りと味わい",
+     "p": "よく発酵したコンブチャは、リンゴ酢を思わせる酸味から始まり、残る甘さとベースの茶の香りが続き、二酸化炭素が口の中を軽く刺激します。紅茶ベースでは色が深く、まろやかな印象になる傾向があり、緑茶ベースではより澄んで青々とした印象になります。果物や生姜を加えると香りの中心はその材料へ移るため、まず一次発酵のバランスを判断するのが最善です。鋭い酢の酸味だけが残る場合や、甘さが重く覆いかぶさる場合、発酵は一方に偏りすぎています。目に見えるカビや腐敗臭は味覚で判断すべき事柄ではなく、そのようなものは廃棄すべきです。"
+    },
+    {
+     "h": "発酵の化学",
+     "p": "コンブチャの発酵は、二つの代謝段階を結びつけます。酵母はショ糖をグルコースとフルクトースに分解し、それらをエタノールと二酸化炭素に変換します。次に酢酸菌などの細菌がエタノールを酸化し、酢酸やグルコン酸などの有機酸に変えます。酸が蓄積すると環境はより酸性になり、発酵の速度と微生物群の両方を調整します。ベースの茶由来のカフェインやポリフェノールの一部は発酵後も残りますが、その量は原料や希釈によって異なります。市販製品には少量のアルコールが含まれることがあり、瓶詰め後も発酵が続くと、炭酸、酸味、アルコール濃度のすべてが変化する可能性があります。"
+    },
+    {
+     "h": "作り方、提供と保存",
+     "p": "甘くした紅茶や緑茶を冷まし、培養とスターター液を加え、空気が通るように覆って、数日間発酵させます。酸味と甘さのバランスが整ったら瓶詰めし、炭酸を生み出す二次発酵のために果物や生姜を加えることもあります。培養を近隣の人々と分け合い、各家庭が独自の発酵を続けられるようにすることはコンブチャ文化の一部であり、同じ材料でも家庭ごとに少しずつ異なる風味が生まれます。4～8℃に冷やして提供し、炭酸が噴き出さないよう瓶はゆっくり開けてください。冷蔵保存し、開栓後は早めに飲んでください。温かい場所に置くと発酵が続き、酸味と炭酸が強まります。酸味と炭酸が脂肪を洗い流すため、濃厚な料理、辛い料理、サラダによく合います。発酵飲料として微量のアルコールを含む場合があるため、子どもや妊婦はラベルを確認するとよいでしょう。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ឈ្មោះ និងប្រភពដើម",
+     "p": "កុំប៊ូចា មិនមែនជាតែដែលឆុងពីស្លឹកសម្រាប់ផឹកភ្លាមៗទេ ប៉ុន្តែជាតែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករ ហើយត្រូវបានផ្អាប់ដោយវប្បធម៌រស់នៅរួមគ្នានៃមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។ ប្រភពដើមរបស់វាត្រូវបានគេដាក់ជាញឹកញាប់នៅភាគឦសាននៃប្រទេសចិន ឬជុំវិញសមុទ្របូហៃ ប៉ុន្តែឯកសារដំបូងៗមានតិចពេកមិនអាចកំណត់កាលបរិច្ឆេទបានឡើយ។ ការអះអាងថាវាត្រូវបានគេផឹកនៅប្រហែលឆ្នាំ 220 មុន គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណីក្រោយមកដែលត្រូវបាននិយាយឡើងវិញក្នុងការពិពណ៌នាទូទៅ ជាជាងជាការចាប់ផ្តើមដែលមានឯកសារបញ្ជាក់។ លំដាប់ដែលច្បាស់ជាងនេះគឺការលេចឡើងរបស់វានៅក្នុងអក្សរសាស្ត្រអឺរ៉ុបនៅពាក់កណ្តាលសតវត្សទីដប់ប្រាំបួន ការរីករាលដាលតាមរយៈរុស្ស៊ី អឺរ៉ុបខាងកើត និងអាល្លឺម៉ង់នៅដើមសតវត្សទីម្ភៃ និងម៉ូតធ្វើនៅផ្ទះនៅជប៉ុនបន្ទាប់ពីសៀវភៅពេញនិយមមួយបានចេញនៅឆ្នាំ 1974។ សព្វថ្ងៃនេះ ផលិតផលដាក់ដប និងការផ្អាប់នៅផ្ទះមានរួមគ្នា ហើយពូជពង្សនៃវប្បធម៌ និងវិធីសាស្រ្តផលិតកំណត់ផលិតផលច្រើនជាងកន្លែងប្រភពដើមណាមួយតែមួយ។ ឈ្មោះនេះត្រូវបានគេនិយាយជាញឹកញាប់ថាត្រូវបានច្រឡំជាមួយកុំប៊ុ-ឆា របស់ជប៉ុន ដែលជាតែសារ៉ាយសមុទ្រ; រឿងដែលថាគ្រូពេទ្យម្នាក់ឈ្មោះកុំប៊ុ បានថ្វាយតែដល់អធិរាជជប៉ុននៅឆ្នាំ 414 គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណី មិនមែនជាប្រវត្តិសាស្ត្រដែលមានឯកសារបញ្ជាក់ឡើយ។"
+    },
+    {
+     "h": "បរិស្ថាននៃការផ្អាប់",
+     "p": "សម្រាប់កុំប៊ូចា បរិស្ថាននៃការផ្អាប់ធ្វើសកម្មភាពដោយផ្ទាល់ជាងដីដាំតែ។ ប្រភពដើម និងគុណភាពនៃតែមូលដ្ឋាន បរិមាណស្ករ លក្ខណៈនៃទឹក និងសមាសភាពអតិសុខុមប្រាណនៃវប្បធម៌បង្កើតជាមូលដ្ឋាននៃរសជាតិ។ មាត់ធុងធំទូលាយបញ្ចេញផ្ទៃច្រើនជាងទៅអុកស៊ីសែន ដែលលើកទឹកចិត្តបាក់តេរីអាស៊ីតអាសេទិក និងធ្វើឱ្យជាតិជូរកាន់តែជ្រៅលឿនជាងមុន ខណៈពេលដែលសីតុណ្ហភាពក្តៅជាងបង្កើនល្បឿនមេតាបូលីសទាំងមេដំបែ និងបាក់តេរី។ ស្រទាប់សែលុយឡូសដែលកើតឡើងលើផ្ទៃគឺជារចនាសម្ព័ន្ធដែលធ្វើឡើងដោយវប្បធម៌; កម្រាស់របស់វាតែមួយមុខមិនធានាគុណភាពឡើយ។ នៅក្នុងការផ្អាប់លើកទីពីរជាមួយផ្លែឈើ ឬខ្ញី ប្រភពដើម និងបរិមាណស្ករនៃគ្រឿងផ្សំដែលបានបន្ថែមបង្កើតជាស្រទាប់មួយទៀត។ ដូច្នេះផលិតផលដែលមានឈ្មោះដូចគ្នាអាចផ្លាស់ទីទៅទិសដៅរសជាតិខុសគ្នាខ្លាំងទៅតាមលក្ខខណ្ឌនៃបន្ទប់ផ្អាប់។"
+    },
+    {
+     "h": "ក្លិន និងរសជាតិ",
+     "p": "កុំប៊ូចាដែលបានផ្អាប់ល្អចាប់ផ្តើមដោយជាតិជូរដែលធ្វើឱ្យនឹកឃើញដល់ទឹកខ្មេះប៉ោម បន្តដោយជាតិផ្អែមដែលនៅសល់ និងក្លិននៃតែមូលដ្ឋាន ខណៈពេលដែលកាបូនឌីអុកស៊ីតចាក់មាត់បន្តិច។ មូលដ្ឋានតែខ្មៅមានទំនោរផ្តល់ពណ៌ជ្រៅជាង និងចំណាប់អារម្មណ៍មូលជាង ខណៈពេលដែលមូលដ្ឋានតែបៃតងច្បាស់ជាង និងមានក្លិនស្មៅជាង។ នៅពេលបន្ថែមផ្លែឈើ ឬខ្ញី ចំណុចកណ្តាលនៃក្លិនផ្លាស់ប្តូរឆ្ពោះទៅគ្រឿងផ្សំនោះ ដូច្នេះវាល្អបំផុតក្នុងការវិនិច្ឆ័យតុល្យភាពនៃការផ្អាប់ដំបូងជាមុនសិន។ ប្រសិនបើនៅសល់តែជាតិជូរទឹកខ្មេះមុតស្រួច ឬប្រសិនបើជាតិផ្អែមស្ថិតនៅពីលើវាយ៉ាងធ្ងន់ ការផ្អាប់បានផ្អៀងឆ្ងាយពេកទៅម្ខាង។ ផ្សិតដែលមើលឃើញ ឬក្លិនរលួយមិនមែនជាបញ្ហាសម្រាប់ការវិនិច្ឆ័យរសជាតិឡើយ; បាច់បែបនេះគួរតែត្រូវបានបោះចោល។"
+    },
+    {
+     "h": "គីមីវិទ្យានៃការផ្អាប់",
+     "p": "ការផ្អាប់កុំប៊ូចាភ្ជាប់ដំណាក់កាលមេតាបូលីសពីរ។ មេដំបែបំបែកស៊ុយក្រូសទៅជាគ្លុយកូស និងហ្វ្រុចតូស ហើយបំប្លែងពួកវាទៅជាអេតាណុល និងកាបូនឌីអុកស៊ីត; បន្ទាប់មកបាក់តេរីអាស៊ីតអាសេទិក និងបាក់តេរីផ្សេងទៀតធ្វើអុកស៊ីតកម្មអេតាណុលទៅជាអាស៊ីតសរីរាង្គដូចជាអាស៊ីតអាសេទិក និងអាស៊ីតគ្លុយកូនិក។ នៅពេលអាស៊ីតកកកុញ បរិស្ថានកាន់តែជូរ ហើយគ្រប់គ្រងទាំងល្បឿននៃការផ្អាប់ និងសហគមន៍អតិសុខុមប្រាណ។ កាហ្វេអ៊ីន និងប៉ូលីហ្វេណុលខ្លះពីតែមូលដ្ឋាននៅសល់បន្ទាប់ពីការផ្អាប់ ប៉ុន្តែបរិមាណរបស់ពួកវាអាស្រ័យលើវត្ថុធាតុដើម និងការរំលាយ។ ផលិតផលពាណិជ្ជកម្មអាចមានជាតិអាល់កុលបន្តិច ហើយប្រសិនបើការផ្អាប់បន្តបន្ទាប់ពីការដាក់ដប ឧស្ម័ន ជាតិជូរ និងកំហាប់អាល់កុលទាំងអស់អាចផ្លាស់ប្តូរបាន។"
+    },
+    {
+     "h": "ការធ្វើ ការបម្រើ និងការរក្សាទុក",
+     "p": "តែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករត្រូវបានធ្វើឱ្យត្រជាក់ ដាក់វប្បធម៌ និងអង្គធាតុរាវចាប់ផ្តើម គ្របដើម្បីឱ្យខ្យល់អាចឆ្លងកាត់បាន ហើយផ្អាប់អស់រយៈពេលជាច្រើនថ្ងៃ។ នៅពេលជាតិជូរ និងជាតិផ្អែមមានតុល្យភាព វាត្រូវបានដាក់ដប ពេលខ្លះជាមួយផ្លែឈើ ឬខ្ញីសម្រាប់ការផ្អាប់លើកទីពីរដែលបង្កើតឧស្ម័ន។ ការចែករំលែកវប្បធម៌ជាមួយអ្នកជិតខាងដើម្បីឱ្យគ្រួសារនីមួយៗអាចបន្តការផ្អាប់របស់ខ្លួន គឺជាផ្នែកមួយនៃវប្បធម៌កុំប៊ូចា ហើយគ្រឿងផ្សំដូចគ្នាផ្តល់រសជាតិខុសគ្នាបន្តិចពីផ្ទះមួយទៅផ្ទះមួយ។ បម្រើត្រជាក់នៅ 4–8 °C ហើយបើកដបយឺតៗដើម្បីកុំឱ្យឧស្ម័នហូរចេញ; រក្សាទុកក្នុងទូទឹកកក ហើយផឹកឆាប់បន្ទាប់ពីបើក ព្រោះប្រសិនបើទុកនៅកន្លែងក្តៅ ការផ្អាប់នឹងបន្ត ហើយជាតិជូរ និងពពុះនឹងកើនឡើង។ អាហារសម្បូរបែប ម្ហូបហឹរ និងសាឡាដសមនឹងវាយ៉ាងល្អ ព្រោះជាតិជូរ និងពពុះលាងខ្លាញ់ចេញ។ ក្នុងនាមជាភេសជ្ជៈផ្អាប់ វាអាចមានជាតិអាល់កុលបន្តិច ដូច្នេះកុមារ និងស្ត្រីមានផ្ទៃពោះគួរតែពិនិត្យស្លាក។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "이름과 기원",
+     "p": "기원은 중국 동북부로 보는 설이 있으나 확정되지 않았고, 러시아와 동유럽을 거쳐 널리 퍼졌습니다. 이름의 유래를 두고는 일본의 다시마차인 곤부차와 뒤섞였다는 설명이 자주 전해집니다. 서기 414년에 Kombu라는 의사가 일본 황제에게 차를 바쳤다는 이야기도 있으나, 이는 이름의 기원을 설명하는 전승으로 읽으셔야 합니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습은 콤부차 문화의 또 다른 특징입니다. 나누어 받은 막과 발효액을 starter로 쓰면 집마다 미생물 구성이 조금씩 달라져, 같은 재료로도 서로 다른 맛이 됩니다. 전승과 나눔의 문화가 이 음료를 단일한 산지의 차가 아니라, 이어받아 기르는 발효 음료로 만들었습니다. 그래서 콤부차의 이름과 기원을 논할 때는 전승의 매력과 기록의 빈틈을 함께 보셔야 합니다."
+    },
+    {
+     "h": "발효 환경이 만드는 맛",
+     "p": "콤부차에는 차밭의 떼루아보다 발효 환경이 직접 작용합니다. 베이스 차의 산지와 등급, 설탕의 양, 물의 성질, 배양체를 이루는 미생물의 구성이 향의 바탕을 만듭니다. 발효 용기의 입구가 넓어 산소가 닿는 면적이 크면 초산균의 활동이 활발해져 산미가 빨리 깊어지고, 온도가 높을수록 효모와 세균의 대사도 빨라집니다. 표면에 생기는 셀룰로스 막은 배양체가 만든 구조물로, 그 두께 자체가 품질을 보장하지는 않습니다. 과일이나 생강을 더하는 2차 발효에서는 첨가 재료의 산지와 당도가 또 하나의 층을 이룹니다. 따라서 같은 이름의 제품이라도 발효실의 조건에 따라 맛의 방향이 크게 달라집니다. 발효액을 다음 배양의 starter로 남기는 비율도 산성화 속도를 좌우하므로, 재료 목록만으로는 맛을 재현하기 어렵습니다."
+    },
+    {
+     "h": "향미와 감각",
+     "p": "잘 발효된 콤부차는 사과식초를 닮은 산미가 먼저 오고, 남은 단맛과 베이스 차의 향이 뒤를 받치며, 이산화탄소의 거품이 입안을 가볍게 자극합니다. 홍차 베이스는 색이 짙고 둥근 인상을, 녹차 베이스는 맑고 풀 향이 도는 인상을 주는 경향이 있습니다. 과일이나 생강을 더하면 향의 중심이 그 재료로 옮겨 가므로, 기본 발효의 균형을 먼저 확인하시는 편이 좋습니다. 식초처럼 코를 찌르는 산미만 남거나 단맛이 과하게 겹치면 발효가 한쪽으로 치우친 신호입니다. 곰팡이가 보이거나 부패한 냄새가 나면 맛으로 판단하지 말고 버리셔야 합니다. 거품의 세기는 병입 뒤 발효와 보관 온도에 따라 달라져, 같은 제품이라도 개봉 시점에 따라 인상이 달라질 수 있습니다."
+    },
+    {
+     "h": "발효의 화학",
+     "p": "콤부차 발효는 두 단계의 대사가 맞물린 과정입니다. 효모가 설탕을 포도당과 과당으로 나누고 이를 에탄올과 이산화탄소로 바꾸면, 초산균을 비롯한 세균이 에탄올을 산화해 초산과 글루콘산 등 유기산을 만듭니다. 산이 쌓이면 배양체 바깥 환경이 산성화되어 발효의 속도와 미생물 구성이 함께 조절됩니다. 베이스 차의 카페인과 폴리페놀은 발효 뒤에도 일부 남지만, 그 양은 원료와 희석 정도에 따라 달라집니다. 시판 제품에는 대개 미량의 알코올이 포함될 수 있으며, 병입 뒤에도 발효가 이어지면 탄산과 산미, 알코올 농도가 변할 수 있습니다. 발효가 길어질수록 남은 당은 줄고 산은 늘어나므로, 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표가 됩니다."
+    },
+    {
+     "h": "만드는 법·마시는 법·보관",
+     "p": "설탕을 넣은 홍차나 녹차를 식혀 효모와 초산균 배양체와 발효액을 넣고, 공기가 통하게 덮어 며칠 발효시킵니다. 산미와 단맛의 균형을 본 뒤 병에 담고, 필요하면 과일이나 생강으로 2차 발효해 탄산을 만듭니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어집니다. 우려 마시는 차가 아니므로 4~8도로 차갑게 드십시오. 병은 탄산이 넘치지 않게 천천히 여십시오. 냉장 보관하시고 개봉 후 빨리 드십시오. 따뜻하게 두면 발효가 이어져 산미와 탄산이 강해집니다. 기름진 음식과 매콤한 요리, 샐러드와 잘 맞습니다. 새콤함과 탄산이 기름기를 씻어 주고 입안을 개운하게 합니다. 단맛이 강한 디저트와는 신맛이 부딪힐 수 있고, 발효 음료라 미량의 알코올이 있을 수 있어 어린이와 임산부는 표시를 확인하는 편이 좋습니다. 이름의 유래를 두고 다시마차 곤부차와 뒤섞였다는 이야기가 자주 전합니다. 스코비라 부르는 배양체를 이웃과 나누는 문화도 이 음료의 특징입니다. 만드는 법이 집집마다 전해지며, 각 가정의 맛이 조금씩 달라져 왔습니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어졌습니다. 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표이므로, 식초처럼 코를 찌르는 산미만 남았다면 발효가 한쪽으로 치우친 신호로 보셔야 합니다. 이름의 기원에 관한 이야기는 전승으로 구분해 읽으시는 편이 정확합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Нэр болон гарал үүсэл",
+     "p": "Комбуча нь навчнаас шууд уухаар хандалдаг цай биш, харин исгэгч мөөгөнцөр болон цууны хүчлийн бактерийн симбиоз өсгөврөөр исгэсэн чихэрлэсэн хар эсвэл ногоон цай юм. Түүний гарал үүслийг ихэвчлэн Хятадын зүүн хойд хэсэг эсвэл Бохай тэнгисийн орчимд байрлуулдаг боловч эртний баримт бичиг нь огноог тогтооход хэтэрхий хомс байдаг. МЭӨ 220 оны орчимд уудаг байсан гэсэн мэдэгдлийг баримтжуулсан эхлэл гэхээсээ илүү ерөнхий тайлбаруудад давтагддаг хожмын уламжлал гэж унших нь хамгийн зөв юм. Илүү тодорхой дараалал нь арван есдүгээр зууны дунд үе гэхэд Европын бичвэрүүдэд гарч ирсэн, хориндугаар зууны эхээр Орос, Зүүн Европ, Герман даяар тархсан, 1974 онд алдартай ном гарсны дараа Японд гэртээ исгэх моод дэлгэрсэн явдал юм. Өнөөдөр савласан бүтээгдэхүүн болон гэртээ исгэх нь зэрэгцэн оршиж байгаа бөгөөд өсгөврийн удам болон үйлдвэрлэлийн арга нь аливаа нэг гарал үүслийн газраас илүү бүтээгдэхүүнийг тодорхойлдог. Нэрийг нь ихэвчлэн Японы комбу-ча буюу далайн байцааны цайтай андуурсан гэж хэлдэг; Комбу нэртэй эмч МЭ 414 онд Японы эзэн хаанд цай өргөсөн гэсэн түүхийг баримтжуулсан түүх биш, уламжлал гэж унших ёстой."
+    },
+    {
+     "h": "Исгэлтийн орчин",
+     "p": "Комбучагийн хувьд исгэлтийн орчин нь цайны цэцэрлэгийн терруараас илүү шууд үйлчилдэг. Үндсэн цайны гарал үүсэл болон зэрэг, сахарын хэмжээ, усны шинж чанар, өсгөврийн бичил биетний бүрэлдэхүүн нь амтны суурийг бүрдүүлдэг. Савны өргөн ам нь илүү их гадаргууг хүчилтөрөгчид ил гаргаж, цууны хүчлийн бактерийг дэмжиж, хүчиллэгийг илүү хурдан гүнзгийрүүлдэг бол дулаан температур нь исгэгч мөөгөнцөр болон бактерийн бодисын солилцоог хоёуланг нь хурдасгадаг. Гадаргуу дээр үүсдэг целлюлозын хальс нь өсгөврийн бүтээсэн бүтэц юм; түүний зузаан нь дангаараа чанарыг баталгаажуулдаггүй. Жимс эсвэл цагаан гаатай хоёр дахь исгэлтийн үед нэмсэн орцын гарал үүсэл болон сахарын агууламж нь өөр нэг давхаргыг үүсгэдэг. Тиймээс ижил нэртэй бүтээгдэхүүнүүд исгэлтийн өрөөний нөхцөлөөс хамааран нэлээд өөр амтны чиглэлд шилжиж болно."
+    },
+    {
+     "h": "Үнэр болон амт",
+     "p": "Сайн исгэсэн комбуча нь алимны цууг санагдуулам хүчиллэгээр эхэлж, дараа нь үлдэгдэл чихэрлэг болон үндсэн цайны үнэр дагаж, нүүрстөрөгчийн давхар исэл нь амыг зөөлөн хатгадаг. Хар цайны суурь нь илүү гүн өнгө, илүү бөөрөнхий сэтгэгдэл өгөх хандлагатай байдаг бол ногоон цайны суурь нь илүү тунгалаг, илүү өвслөг байдаг. Жимс эсвэл цагаан гаа нэмэх үед үнэрийн төв нь тэр орц руу шилждэг тул эхлээд анхдагч исгэлтийн тэнцвэрийг үнэлэх нь хамгийн сайн арга юм. Хэрэв зөвхөн хурц цууны хүчиллэг үлдсэн эсвэл чихэрлэг нь түүний дээгүүр хүндээр суусан бол исгэлт нэг тал руугаа хэтэрхий хазайсан байна. Харагдахуйц хөгц эсвэл ялзарсан үнэр нь амтлах дүгнэлтийн асуудал биш; ийм багцыг хаях ёстой."
+    },
+    {
+     "h": "Исгэлтийн хими",
+     "p": "Комбучагийн исгэлт нь бодисын солилцооны хоёр үе шатыг холбодог. Исгэгч мөөгөнцөр нь сахарозыг глюкоз болон фруктоз болгон хувааж, тэдгээрийг этанол болон нүүрстөрөгчийн давхар исэл болгон хувиргадаг; цууны хүчил болон бусад бактери нь дараа нь этанолыг цууны хүчил, глюконы хүчил зэрэг органик хүчил болгон исэлдүүлдэг. Хүчил хуримтлагдах тусам орчин илүү хүчиллэг болж, исгэлтийн хурд болон бичил биетний нийгэмлэгийг хоёуланг нь зохицуулдаг. Үндсэн цайнаас зарим кофейн болон полифенол исгэлтийн дараа үлддэг боловч тэдгээрийн хэмжээ нь түүхий эд болон шингэрүүлэлтээс хамаардаг. Арилжааны бүтээгдэхүүн бага хэмжээний спирт агуулж болох бөгөөд савласны дараа исгэлт үргэлжилбэл хийжүүлэлт, хүчиллэг болон спиртийн агууламж бүгд өөрчлөгдөж болно."
+    },
+    {
+     "h": "Хийх, үйлчлэх, хадгалах",
+     "p": "Чихэрлэсэн хар эсвэл ногоон цайг хөргөж, өсгөвөр болон эхлүүлэгч шингэнээр тарьж, агаар нэвтрэхээр таглаж, хэдэн өдөр исгэнэ. Хүчиллэг болон чихэрлэг тэнцвэржмэгц савлаж, заримдаа хийжүүлэлтийг нэмэгдүүлдэг хоёр дахь исгэлтийн тулд жимс эсвэл цагаан гаатай хамт савладаг. Айл бүр өөрийн исгэлтийг үргэлжлүүлж чадахын тулд өсгөврийг хөршүүдтэйгээ хуваалцах нь комбучагийн соёлын нэг хэсэг бөгөөд ижил орц нь айлаас айлд бага зэрэг өөр амтыг өгдөг. 4–8 °C-д хүйтнээр үйлчилж, хий нь огцом гарахгүйн тулд лонхыг удаан нээ; хөргөгчинд хадгалж, нээсний дараа удалгүй уу, учир нь дулаан орхивол исгэлт үргэлжилж, хүчиллэг болон хөөс нэмэгддэг. Исгэлэн болон хөөс нь өөхийг угааж арилгадаг тул баялаг хоол, халуун ногоотой хоол, салат нь түүнд сайн тохирдог. Исгэсэн ундааны хувьд спиртний ул мөр агуулж болох тул хүүхэд болон жирэмсэн эмэгтэйчүүд шошгыг шалгах нь зүйтэй."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Nama dan asal usul",
+     "p": "Kombucha bukan teh yang dibancuh daripada daun untuk diminum serta-merta, tetapi teh hitam atau teh hijau bergula yang difermentasi oleh kultur simbiosis yis dan bakteria asid asetik. Asal usulnya sering diletakkan di timur laut China atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tarikh. Dakwaan bahawa ia diminum sekitar 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam penulisan umum berbanding permulaan yang didokumentasikan. Urutan yang lebih jelas ialah kemunculannya dalam penulisan Eropah menjelang pertengahan abad kesembilan belas, penyebarannya melalui Rusia, Eropah timur dan Jerman pada awal abad kedua puluh, dan kegilaan membuat sendiri di rumah di Jepun selepas sebuah buku popular terbit pada 1974. Hari ini produk botol dan fermentasi di rumah wujud bersama, dan keturunan kultur serta kaedah pengeluaran mentakrifkan sesuatu produk lebih daripada mana-mana satu tempat asal. Namanya sering dikatakan telah dikelirukan dengan kombu-cha Jepun, teh rumpai laut kelp; kisah seorang tabib bernama Kombu mempersembahkan teh kepada seorang maharaja Jepun pada 414 M harus dibaca sebagai tradisi, bukan sejarah yang didokumentasikan."
+    },
+    {
+     "h": "Persekitaran fermentasi",
+     "p": "Bagi kombucha, persekitaran fermentasi bertindak lebih langsung daripada terroir sesebuah ladang teh. Asal dan gred teh asas, jumlah gula, sifat air dan komposisi mikrob kultur membentuk asas rasa. Mulut bekas yang lebar mendedahkan lebih banyak permukaan kepada oksigen, menggalakkan bakteria asid asetik dan mendalamkan keasidan dengan lebih cepat, manakala suhu yang lebih panas mempercepat metabolisme yis dan bakteria. Pelikel selulosa yang terbentuk di permukaan ialah struktur yang dibuat oleh kultur; ketebalannya sahaja tidak menjamin kualiti. Dalam fermentasi kedua dengan buah atau halia, asal dan kandungan gula bahan tambahan itu mencipta satu lapisan lagi. Produk dengan nama yang sama oleh itu boleh bergerak ke arah rasa yang agak berbeza mengikut keadaan bilik fermentasi."
+    },
+    {
+     "h": "Aroma dan rasa",
+     "p": "Kombucha yang difermentasi dengan baik bermula dengan keasidan yang mengingatkan cuka epal, diikuti kemanisan yang tinggal dan aroma teh asas, manakala karbon dioksida mencucuk mulut dengan ringan. Asas teh hitam cenderung memberi warna yang lebih dalam dan kesan yang lebih bulat, manakala asas teh hijau lebih jernih dan lebih berumput. Apabila buah atau halia ditambah, pusat aroma beralih kepada bahan itu, jadi sebaiknya nilai keseimbangan fermentasi pertama dahulu. Jika hanya keasidan cuka yang tajam tinggal, atau jika kemanisan duduk berat di atasnya, fermentasi telah condong terlalu jauh ke satu arah. Kulat yang kelihatan atau bau busuk bukan perkara untuk penilaian rasa; kelompok sedemikian harus dibuang."
+    },
+    {
+     "h": "Kimia fermentasi",
+     "p": "Fermentasi kombucha menyambungkan dua peringkat metabolisme. Yis memecahkan sukrosa kepada glukosa dan fruktosa dan menukarkannya kepada etanol dan karbon dioksida; bakteria asid asetik dan bakteria lain kemudian mengoksidakan etanol kepada asid organik seperti asid asetik dan asid glukonik. Apabila asid terkumpul, persekitaran menjadi lebih berasid dan mengawal kedua-dua rentak fermentasi dan komuniti mikrob. Sebahagian kafeina dan polifenol daripada teh asas kekal selepas fermentasi, tetapi jumlahnya bergantung pada bahan mentah dan pencairan. Produk komersial mungkin mengandungi sedikit alkohol, dan jika fermentasi berterusan selepas pembotolan, pengkarbonatan, keasidan dan kepekatan alkohol semuanya boleh berubah."
+    },
+    {
+     "h": "Membuat, menghidang dan menyimpan",
+     "p": "Teh hitam atau teh hijau bergula disejukkan, diinokulasi dengan kultur dan cecair pemula, ditutup supaya udara boleh lalu, dan difermentasi selama beberapa hari. Apabila keasidan dan kemanisan seimbang ia dibotolkan, kadangkala dengan buah atau halia untuk fermentasi kedua yang membina pengkarbonatan. Berkongsi kultur dengan jiran supaya setiap isi rumah dapat meneruskan fermentasinya sendiri adalah sebahagian daripada budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeza dari rumah ke rumah. Hidangkan sejuk pada 4–8 °C dan buka botol perlahan-lahan supaya pengkarbonatan tidak meluru keluar; simpan dalam peti sejuk dan minum segera selepas dibuka, kerana jika dibiarkan panas, fermentasi berterusan dan keasidan serta buih meningkat. Makanan kaya, hidangan pedas dan salad sesuai dengannya, kerana kemasaman dan buih membilas lemak. Sebagai minuman fermentasi ia mungkin mengandungi kesan alkohol, jadi kanak-kanak dan wanita hamil elok memeriksa label."
+    }
+   ],
+   "my": [
+    {
+     "h": "အမည်နှင့် မူလအစ",
+     "p": "ကွန်ဘူချာသည် ချက်ချင်းသောက်ရန် အရွက်များမှ ဖျော်သောလက်ဖက်ရည် မဟုတ်ဘဲ တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများ၏ အတူတကွနေထိုင်သော ယဉ်ကျေးမှုဖြင့် အချဉ်ဖောက်ထားသော သကြားထည့်ထားသည့် လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်း ဖြစ်သည်။ ၎င်း၏မူလအစကို တရုတ်နိုင်ငံ အရှေ့မြောက်ပိုင်း သို့မဟုတ် ပိုဟိုင်းပင်လယ်ပတ်ဝန်းကျင်တွင် ထားလေ့ရှိသော်လည်း အစောပိုင်း မှတ်တမ်းများသည် ရက်စွဲတစ်ခုကို သတ်မှတ်ရန် အလွန်နည်းပါးသည်။ ဘီစီ ၂၂၀ ခန့်တွင် သောက်သုံးခဲ့သည်ဟူသော ပြောဆိုချက်များကို မှတ်တမ်းတင်ထားသော အစတစ်ခုထက် အထွေထွေ ဖော်ပြချက်များတွင် ထပ်ခါတလဲလဲ ဖော်ပြသော နောက်ပိုင်းအစဉ်အလာအဖြစ် ဖတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ပိုမိုရှင်းလင်းသော အစီအစဉ်မှာ တစ်ဆယ့်ကိုးရာစု အလယ်ပိုင်းတွင် ဥရောပစာပေများ၌ ပေါ်ထွန်းလာခြင်း၊ နှစ်ဆယ်ရာစု အစောပိုင်းတွင် ရုရှား၊ အရှေ့ဥရောပနှင့် ဂျာမနီတစ်ဝန်း ပျံ့နှံ့လာခြင်းနှင့် ၁၉၇၄ ခုနှစ်တွင် လူကြိုက်များသော စာအုပ်တစ်အုပ် ထွက်ရှိပြီးနောက် ဂျာပန်တွင် အိမ်တွင်းဖျော်စပ်ခြင်း ခေတ်စားလာခြင်းတို့ ဖြစ်သည်။ ယနေ့တွင် ပုလင်းသွင်းထုတ်ကုန်များနှင့် အိမ်တွင်းအချဉ်ဖောက်ခြင်းတို့ အတူတကွ တည်ရှိနေပြီး ယဉ်ကျေးမှု၏ မျိုးရိုးနှင့် ထုတ်လုပ်မှုနည်းလမ်းသည် မည်သည့်မူလအစနေရာတစ်ခုတည်းထက်မဆို ထုတ်ကုန်ကို ပိုမိုသတ်မှတ်ပေးသည်။ အမည်ကို ဂျာပန် ကွန်ဘူ-ချာ၊ ရေညှိလက်ဖက်ရည်နှင့် ရောထွေးခဲ့သည်ဟု မကြာခဏ ဆိုကြသည်။ ကွန်ဘူအမည်ရှိ သမားတော်တစ်ဦးသည် အေဒီ ၄၁၄ ခုနှစ်တွင် ဂျာပန်ဧကရာဇ်အား လက်ဖက်ရည် ဆက်သခဲ့သည်ဟူသော ပုံပြင်ကို မှတ်တမ်းတင်ထားသော သမိုင်းမဟုတ်ဘဲ အစဉ်အလာအဖြစ် ဖတ်သင့်သည်။"
+    },
+    {
+     "h": "အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်",
+     "p": "ကွန်ဘူချာအတွက် အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်သည် လက်ဖက်ခြံ၏ မြေဆီလွှာအခြေအနေထက် ပိုမိုတိုက်ရိုက် သက်ရောက်သည်။ အခြေခံလက်ဖက်ရည်၏ မူလအစနှင့် အဆင့်၊ သကြားပမာဏ၊ ရေ၏သွင်ပြင်နှင့် ယဉ်ကျေးမှု၏ အဏုဇီဝဖွဲ့စည်းမှုတို့သည် အရသာ၏ အုတ်မြစ်ကို ဖွဲ့စည်းသည်။ ကျယ်သော အိုးနှုတ်ခမ်းသည် မျက်နှာပြင်ပိုများများကို အောက်ဆီဂျင်နှင့် ထိတွေ့စေပြီး အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများကို အားပေးကာ အချဉ်ဓာတ်ကို ပိုမိုမြန်ဆန်စွာ နက်ရှိုင်းစေသည်။ ပိုပူသော အပူချိန်များကမူ တဆေးနှင့် ဘက်တီးရီးယား နှစ်မျိုးစလုံး၏ ဇီဝဖြစ်စဉ်ကို မြန်ဆန်စေသည်။ မျက်နှာပြင်ပေါ်တွင် ဖွဲ့စည်းသော ဆယ်လူလို့စ် အလွှာသည် ယဉ်ကျေးမှုက ပြုလုပ်သော ဖွဲ့စည်းပုံတစ်ခုဖြစ်သည်။ ၎င်း၏အထူတစ်ခုတည်းက အရည်အသွေးကို အာမမခံနိုင်ပါ။ သစ်သီး သို့မဟုတ် ဂျင်းဖြင့် ဒုတိယအကြိမ် အချဉ်ဖောက်ရာတွင် ထည့်သွင်းသော ပါဝင်ပစ္စည်း၏ မူလအစနှင့် သကြားပါဝင်မှုက နောက်ထပ်အလွှာတစ်ခုကို ဖန်တီးသည်။ ထို့ကြောင့် အမည်တူ ထုတ်ကုန်များသည် အချဉ်ဖောက်ခန်း၏ အခြေအနေများအရ အရသာဦးတည်ချက် အတော်ကွဲပြားစွာ ရွေ့လျားနိုင်သည်။"
+    },
+    {
+     "h": "ရနံ့နှင့် အရသာ",
+     "p": "ကောင်းစွာ အချဉ်ဖောက်ထားသော ကွန်ဘူချာသည် ပန်းသီးရှာလကာရည်ကို သတိရစေသော အချဉ်ဓာတ်ဖြင့် စတင်ပြီး ကျန်ရှိသော အချိုဓာတ်နှင့် အခြေခံလက်ဖက်ရည်၏ ရနံ့ လိုက်လာကာ ကာဗွန်ဒိုင်အောက်ဆိုဒ်က ပါးစပ်ကို ညင်သာစွာ စူးရှစေသည်။ လက်ဖက်ရည်မည်း အခြေခံသည် ပိုနက်သော အရောင်နှင့် ပိုမိုဝိုင်းစက်သော ခံစားမှုကို ပေးတတ်ပြီး လက်ဖက်ရည်စိမ်း အခြေခံကမူ ပိုကြည်လင်ပြီး မြက်နံ့ပိုများသည်။ သစ်သီး သို့မဟုတ် ဂျင်း ထည့်သောအခါ ရနံ့၏ဗဟိုသည် ထိုပါဝင်ပစ္စည်းဆီသို့ ရွေ့သွားသောကြောင့် ပထမအကြိမ် အချဉ်ဖောက်မှု၏ မျှတမှုကို ဦးစွာ အကဲဖြတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ထက်မြက်သော ရှာလကာရည် အချဉ်ဓာတ်သာ ကျန်နေလျှင် သို့မဟုတ် အချိုဓာတ်က ၎င်းအပေါ်တွင် လေးလံစွာ တည်နေလျှင် အချဉ်ဖောက်မှုသည် တစ်ဖက်သို့ အလွန်အကျွံ တိမ်းစောင်းသွားပြီဖြစ်သည်။ မြင်နိုင်သော မှိုများ သို့မဟုတ် ပုပ်သောအနံ့သည် အရသာအကဲဖြတ်မှု ကိစ္စမဟုတ်ပါ။ ထိုကဲ့သို့သော အသုတ်ကို စွန့်ပစ်သင့်သည်။"
+    },
+    {
+     "h": "အချဉ်ဖောက်မှု၏ ဓာတုဗေဒ",
+     "p": "ကွန်ဘူချာ အချဉ်ဖောက်မှုသည် ဇီဝဖြစ်စဉ် အဆင့်နှစ်ခုကို ဆက်စပ်ပေးသည်။ တဆေးများသည် ဆူခရို့စ်ကို ဂလူးကို့စ်နှင့် ဖရပ်တို့စ်အဖြစ် ခွဲပြီး ၎င်းတို့ကို အီသနောနှင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ်အဖြစ် ပြောင်းလဲသည်။ အက်ဆစ်တစ် အက်ဆစ်နှင့် အခြားဘက်တီးရီးယားများသည် အီသနောကို အက်ဆစ်တစ် အက်ဆစ်နှင့် ဂလူကိုးနစ် အက်ဆစ်ကဲ့သို့သော အော်ဂဲနစ် အက်ဆစ်များအဖြစ် အောက်ဆီဒိုက်ဇ် ပြုလုပ်သည်။ အက်ဆစ်များ စုပုံလာသည်နှင့်အမျှ ပတ်ဝန်းကျင်သည် ပိုမိုချဉ်လာပြီး အချဉ်ဖောက်မှု အရှိန်နှင့် အဏုဇီဝအသိုင်းအဝိုင်းကို ထိန်းညှိပေးသည်။ အခြေခံလက်ဖက်ရည်မှ ကဖိန်းနှင့် ပိုလီဖီနော အချို့သည် အချဉ်ဖောက်ပြီးနောက် ကျန်ရှိသော်လည်း ၎င်းတို့၏ပမာဏသည် ကုန်ကြမ်းနှင့် ရေရောမှုပေါ်တွင် မူတည်သည်။ စီးပွားဖြစ် ထုတ်ကုန်များတွင် အရက်ပမာဏ အနည်းငယ် ပါဝင်နိုင်ပြီး ပုလင်းသွင်းပြီးနောက် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားလျှင် ဂတ်စ်၊ အချဉ်ဓာတ်နှင့် အရက်ပါဝင်မှုတို့ အားလုံး ပြောင်းလဲနိုင်သည်။"
+    },
+    {
+     "h": "ပြုလုပ်ခြင်း၊ တည်ခင်းခြင်းနှင့် သိမ်းဆည်းခြင်း",
+     "p": "သကြားထည့်ထားသော လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်းကို အအေးခံပြီး ယဉ်ကျေးမှုနှင့် စတင်အရည်ဖြင့် မျိုးထည့်ကာ လေဝင်နိုင်စေရန် ဖုံးအုပ်၍ ရက်အနည်းငယ် အချဉ်ဖောက်သည်။ အချဉ်ဓာတ်နှင့် အချိုဓာတ် မျှတသွားသည်နှင့် ပုလင်းသွင်းပြီး တစ်ခါတစ်ရံ ဂတ်စ်ဖြစ်ပေါ်စေသော ဒုတိယအကြိမ် အချဉ်ဖောက်မှုအတွက် သစ်သီး သို့မဟုတ် ဂျင်းနှင့်အတူ သွင်းသည်။ အိမ်ထောင်စုတိုင်းက မိမိတို့၏ အချဉ်ဖောက်မှုကို ဆက်လက်လုပ်ဆောင်နိုင်စေရန် ယဉ်ကျေးမှုကို အိမ်နီးချင်းများနှင့် မျှဝေခြင်းသည် ကွန်ဘူချာ ယဉ်ကျေးမှု၏ တစ်စိတ်တစ်ပိုင်းဖြစ်ပြီး ပါဝင်ပစ္စည်းတူများပင် အိမ်တစ်အိမ်မှ တစ်အိမ်သို့ အရသာ အနည်းငယ် ကွဲပြားစေသည်။ 4–8 °C တွင် အေးအေး တည်ခင်းပြီး ဂတ်စ်များ အလျင်အမြန် မထွက်စေရန် ပုလင်းကို ဖြည်းဖြည်းချင်း ဖွင့်ပါ။ ရေခဲသေတ္တာတွင် သိမ်းဆည်းပြီး ဖွင့်ပြီးနောက် မကြာမီ သောက်ပါ။ အကြောင်းမှာ ပူပူနွေးနွေး ထားလျှင် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားပြီး အချဉ်ဓာတ်နှင့် ဂတ်စ် တိုးလာသောကြောင့် ဖြစ်သည်။ ချဉ်သောအရသာနှင့် ဂတ်စ်က အဆီကို ဆေးကြောဖယ်ရှားပေးသောကြောင့် အရသာပြည့်ဝသော အစားအစာ၊ စပ်သောဟင်းလျာများနှင့် အသုပ်များသည် ၎င်းနှင့် ကောင်းစွာ လိုက်ဖက်သည်။ အချဉ်ဖောက်အချိုရည်အဖြစ် အရက်အနည်းငယ် ပါဝင်နိုင်သောကြောင့် ကလေးများနှင့် ကိုယ်ဝန်ဆောင် အမျိုးသမီးများသည် အညွှန်းကို စစ်ဆေးခြင်းက ကောင်းသည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Naam en oorsprong",
+     "p": "Kombucha is geen thee die van bladeren wordt gezet om meteen te drinken, maar gezoete zwarte of groene thee die is gefermenteerd door een symbiotische cultuur van gisten en azijnzuurbacteriën. De oorsprong wordt vaak in Noordoost-China of rond de Bohaizee geplaatst, maar vroege documentatie is te schaars om een datum vast te stellen. Beweringen dat het rond 220 v.Chr. werd gedronken, kunnen het beste worden gelezen als een latere traditie die in algemene beschrijvingen wordt herhaald, eerder dan als een gedocumenteerd begin. De duidelijkere volgorde is het verschijnen ervan in Europese geschriften tegen het midden van de negentiende eeuw, de verspreiding door Rusland, Oost-Europa en Duitsland in het begin van de twintigste eeuw, en een Japanse rage van thuisbrouwen nadat in 1974 een populair boek verscheen. Tegenwoordig bestaan gebottelde producten en thuisfermentatie naast elkaar, en bepalen de afstamming van de cultuur en de productiemethode een product meer dan welke afzonderlijke plaats van oorsprong ook. Vaak wordt gezegd dat de naam is verward met de Japanse kombu-cha, kelpthee; een verhaal dat een arts genaamd Kombu in 414 n.Chr. thee aan een Japanse keizer aanbood, moet als traditie worden gelezen, niet als gedocumenteerde geschiedenis."
+    },
+    {
+     "h": "De fermentatieomgeving",
+     "p": "Bij kombucha werkt de fermentatieomgeving directer dan het terroir van een theetuin. De oorsprong en kwaliteit van de basisthee, de hoeveelheid suiker, het karakter van het water en de microbiële samenstelling van de cultuur vormen de basis van de smaak. Een wijde opening van het vat stelt meer oppervlak bloot aan zuurstof, wat azijnzuurbacteriën stimuleert en de zuurgraad sneller verdiept, terwijl warmere temperaturen het metabolisme van zowel gisten als bacteriën versnellen. De cellulosefilm die zich aan het oppervlak vormt, is een structuur die door de cultuur wordt gemaakt; de dikte alleen garandeert geen kwaliteit. Bij een tweede fermentatie met fruit of gember creëren de oorsprong en het suikergehalte van het toegevoegde ingrediënt een nieuwe laag. Producten met dezelfde naam kunnen daarom, afhankelijk van de omstandigheden in de fermentatieruimte, in heel verschillende smaakrichtingen bewegen."
+    },
+    {
+     "h": "Aroma en smaak",
+     "p": "Goed gefermenteerde kombucha begint met een zuurgraad die doet denken aan appelazijn, gevolgd door resterende zoetheid en het aroma van de basisthee, terwijl koolstofdioxide licht prikkelt in de mond. Een basis van zwarte thee geeft doorgaans een diepere kleur en rondere indruk, terwijl een basis van groene thee helderder en grassiger is. Wanneer fruit of gember wordt toegevoegd, verschuift het centrum van het aroma naar dat ingrediënt, dus het is het beste om eerst de balans van de eerste fermentatie te beoordelen. Als alleen een scherpe azijnzuurgraad overblijft, of als zoetheid er zwaar overheen ligt, is de fermentatie te ver naar één kant doorgeslagen. Zichtbare schimmel of een rottende geur is geen kwestie van proefbeoordeling; zo'n partij moet worden weggegooid."
+    },
+    {
+     "h": "De chemie van fermentatie",
+     "p": "Kombuchafermentatie verbindt twee stadia van metabolisme. Gisten splitsen sucrose in glucose en fructose en zetten die om in ethanol en koolstofdioxide; azijnzuur- en andere bacteriën oxideren de ethanol vervolgens tot organische zuren zoals azijnzuur en gluconzuur. Naarmate zuren zich ophopen, wordt de omgeving zuurder en reguleert zij zowel het tempo van de fermentatie als de microbiële gemeenschap. Enige cafeïne en polyfenolen uit de basisthee blijven na fermentatie aanwezig, maar hun hoeveelheden hangen af van de grondstof en verdunning. Commerciële producten kunnen een kleine hoeveelheid alcohol bevatten, en als de fermentatie na het bottelen doorgaat, kunnen koolzuur, zuurgraad en alcoholconcentratie allemaal veranderen."
+    },
+    {
+     "h": "Maken, serveren en bewaren",
+     "p": "Gezoete zwarte of groene thee wordt afgekoeld, geënt met de cultuur en startvloeistof, afgedekt zodat lucht kan passeren, en enkele dagen gefermenteerd. Zodra zuurgraad en zoetheid in balans zijn, wordt het gebotteld, soms met fruit of gember voor een tweede fermentatie die koolzuur opbouwt. De cultuur delen met buren zodat elk huishouden zijn eigen fermentatie kan voortzetten, maakt deel uit van de kombuchacultuur, en dezelfde ingrediënten leveren van huis tot huis iets verschillende smaken op. Serveer koud op 4–8 °C en open de fles langzaam zodat het koolzuur er niet uitspuit; bewaar gekoeld en drink het snel na opening, want als het warm blijft staan, gaat de fermentatie door en nemen zuurgraad en bruis toe. Rijke voeding, pittige gerechten en salades passen er goed bij, omdat de zuurheid en het bruis vet wegspoelen. Als gefermenteerde drank kan het een spoor van alcohol bevatten, dus kinderen en zwangere vrouwen doen er goed aan het etiket te controleren."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Nazwa i pochodzenie",
+     "p": "Kombucha nie jest herbatą parzoną z liści do natychmiastowego picia, lecz słodzoną herbatą czarną lub zieloną fermentowaną przez symbiotyczną kulturę drożdży i bakterii kwasu octowego. Jej pochodzenie często umieszcza się w północno-wschodnich Chinach lub wokół Morza Bohai, jednak wczesna dokumentacja jest zbyt skąpa, by ustalić datę. Twierdzenia, że pito ją około 220 r. p.n.e., najlepiej czytać jako późniejszą tradycję powtarzaną w ogólnych opracowaniach, a nie jako udokumentowany początek. Jaśniejsza sekwencja to jej pojawienie się w piśmiennictwie europejskim w połowie XIX wieku, rozprzestrzenienie się przez Rosję, Europę Wschodnią i Niemcy na początku XX wieku oraz japońska moda na domowe warzenie po ukazaniu się popularnej książki w 1974 roku. Dziś produkty butelkowane i fermentacja domowa współistnieją, a rodowód kultury i metoda produkcji określają produkt bardziej niż jakiekolwiek jedno miejsce pochodzenia. Mówi się często, że nazwa została pomylona z japońską kombu-cha, herbatą z wodorostów kelp; opowieść, że lekarz imieniem Kombu ofiarował herbatę japońskiemu cesarzowi w 414 r. n.e., należy czytać jako tradycję, nie udokumentowaną historię."
+    },
+    {
+     "h": "Środowisko fermentacji",
+     "p": "W przypadku kombuchy środowisko fermentacji działa bardziej bezpośrednio niż terroir ogrodu herbacianego. Pochodzenie i gatunek herbaty bazowej, ilość cukru, charakter wody oraz skład mikrobiologiczny kultury tworzą podstawę smaku. Szeroki otwór naczynia wystawia większą powierzchnię na tlen, sprzyjając bakteriom kwasu octowego i szybciej pogłębiając kwasowość, natomiast wyższe temperatury przyspieszają metabolizm zarówno drożdży, jak i bakterii. Błonka celulozowa tworząca się na powierzchni jest strukturą wytwarzaną przez kulturę; sama jej grubość nie gwarantuje jakości. W drugiej fermentacji z owocami lub imbirem pochodzenie i zawartość cukru dodanego składnika tworzą kolejną warstwę. Produkty o tej samej nazwie mogą więc zmierzać w dość różnych kierunkach smakowych w zależności od warunków pomieszczenia fermentacji."
+    },
+    {
+     "h": "Aromat i smak",
+     "p": "Dobrze sfermentowana kombucha zaczyna się kwasowością przypominającą ocet jabłkowy, po której następuje resztkowa słodycz i aromat herbaty bazowej, a dwutlenek węgla lekko szczypie w usta. Baza z herbaty czarnej zwykle daje głębszy kolor i bardziej okrągłe wrażenie, natomiast baza z herbaty zielonej jest jaśniejsza i bardziej trawiasta. Gdy doda się owoce lub imbir, centrum aromatu przesuwa się ku temu składnikowi, dlatego najlepiej najpierw ocenić równowagę pierwszej fermentacji. Jeśli pozostaje jedynie ostra octowa kwasowość albo słodycz ciężko ją przykrywa, fermentacja przechyliła się zbyt daleko w jedną stronę. Widoczna pleśń lub zgniły zapach nie są kwestią oceny smakowej; taką partię należy wyrzucić."
+    },
+    {
+     "h": "Chemia fermentacji",
+     "p": "Fermentacja kombuchy łączy dwa etapy metabolizmu. Drożdże rozszczepiają sacharozę na glukozę i fruktozę i przekształcają je w etanol i dwutlenek węgla; bakterie kwasu octowego i inne bakterie utleniają następnie etanol do kwasów organicznych, takich jak kwas octowy i kwas glukonowy. W miarę gromadzenia się kwasów środowisko staje się bardziej kwaśne i reguluje zarówno tempo fermentacji, jak i społeczność drobnoustrojów. Część kofeiny i polifenoli z herbaty bazowej pozostaje po fermentacji, lecz ich ilości zależą od surowca i rozcieńczenia. Produkty handlowe mogą zawierać niewielką ilość alkoholu, a jeśli fermentacja trwa po zabutelkowaniu, nasycenie gazem, kwasowość i stężenie alkoholu mogą się zmieniać."
+    },
+    {
+     "h": "Przygotowanie, podawanie i przechowywanie",
+     "p": "Słodzoną herbatę czarną lub zieloną studzi się, szczepi kulturą i płynem startowym, przykrywa tak, by powietrze mogło przechodzić, i fermentuje przez kilka dni. Gdy kwasowość i słodycz są zrównoważone, butelkuje się ją, czasem z owocami lub imbirem do drugiej fermentacji, która buduje nasycenie gazem. Dzielenie się kulturą z sąsiadami, aby każde gospodarstwo mogło kontynuować własną fermentację, jest częścią kultury kombuchy, a te same składniki dają nieco inne smaki w różnych domach. Podawać schłodzoną w temperaturze 4–8 °C i otwierać butelkę powoli, aby gaz nie wystrzelił; przechowywać w lodówce i wypić wkrótce po otwarciu, ponieważ pozostawiona w cieple fermentacja trwa, a kwasowość i musowanie rosną. Dobrze pasują do niej tłuste potrawy, dania pikantne i sałatki, gdyż kwasowość i musowanie spłukują tłuszcz. Jako napój fermentowany może zawierać ślad alkoholu, dlatego dzieci i kobiety w ciąży dobrze zrobią, sprawdzając etykietę."
+    }
+   ],
+   "pt": [
+    {
+     "h": "Nome e origens",
+     "p": "A kombucha não é um chá preparado a partir de folhas para beber de imediato, mas chá preto ou verde adoçado fermentado por uma cultura simbiótica de leveduras e bactérias do ácido acético. A sua origem é frequentemente situada no nordeste da China ou em torno do mar de Bohai, mas a documentação inicial é demasiado escassa para fixar uma data. As afirmações de que era bebida por volta de 220 a.C. devem ser lidas como uma tradição posterior repetida em relatos gerais, e não como um começo documentado. A sequência mais clara é o seu aparecimento na escrita europeia em meados do século XIX, a sua propagação pela Rússia, Europa de Leste e Alemanha no início do século XX, e uma moda de produção caseira no Japão depois de um livro popular ter surgido em 1974. Hoje, os produtos engarrafados e a fermentação caseira coexistem, e a linhagem da cultura e o método de produção definem um produto mais do que qualquer lugar de origem único. Diz-se frequentemente que o nome foi confundido com o kombu-cha japonês, chá de alga kelp; a história de que um médico chamado Kombu apresentou chá a um imperador japonês em 414 d.C. deve ser lida como tradição, não como história documentada."
+    },
+    {
+     "h": "O ambiente de fermentação",
+     "p": "Para a kombucha, o ambiente de fermentação atua mais diretamente do que o terroir de um jardim de chá. A origem e a qualidade do chá de base, a quantidade de açúcar, o caráter da água e a composição microbiana da cultura formam a base do sabor. A boca larga de um recipiente expõe mais superfície ao oxigénio, favorecendo as bactérias do ácido acético e aprofundando a acidez mais depressa, enquanto temperaturas mais quentes aceleram o metabolismo tanto das leveduras como das bactérias. A película de celulose que se forma à superfície é uma estrutura feita pela cultura; a sua espessura, por si só, não garante qualidade. Numa segunda fermentação com fruta ou gengibre, a origem e o teor de açúcar do ingrediente acrescentado criam outra camada. Produtos com o mesmo nome podem, por isso, seguir direções de sabor bastante diferentes conforme as condições da sala de fermentação."
+    },
+    {
+     "h": "Aroma e sabor",
+     "p": "Uma kombucha bem fermentada começa com uma acidez que lembra vinagre de maçã, seguida da doçura residual e do aroma do chá de base, enquanto o dióxido de carbono pica levemente a boca. Uma base de chá preto tende a dar uma cor mais profunda e uma impressão mais redonda, ao passo que uma base de chá verde é mais clara e mais herbácea. Quando se acrescenta fruta ou gengibre, o centro do aroma desloca-se para esse ingrediente, pelo que é melhor avaliar primeiro o equilíbrio da fermentação primária. Se restar apenas uma acidez cortante de vinagre, ou se a doçura se sobrepuser pesadamente, a fermentação inclinou-se demasiado para um lado. Bolor visível ou um cheiro pútrido não são matéria para julgamento pela prova; um lote assim deve ser descartado."
+    },
+    {
+     "h": "A química da fermentação",
+     "p": "A fermentação da kombucha une duas fases de metabolismo. As leveduras dividem a sacarose em glicose e frutose e convertem-nas em etanol e dióxido de carbono; as bactérias do ácido acético e outras bactérias oxidam depois o etanol em ácidos orgânicos, como o ácido acético e o ácido glucónico. À medida que os ácidos se acumulam, o ambiente torna-se mais ácido e regula tanto o ritmo da fermentação como a comunidade microbiana. Parte da cafeína e dos polifenóis do chá de base permanece após a fermentação, mas as suas quantidades dependem da matéria-prima e da diluição. Os produtos comerciais podem conter uma pequena quantidade de álcool e, se a fermentação continuar após o engarrafamento, a carbonatação, a acidez e a concentração de álcool podem todas mudar."
+    },
+    {
+     "h": "Preparação, serviço e conservação",
+     "p": "O chá preto ou verde adoçado é arrefecido, inoculado com a cultura e o líquido iniciador, coberto de modo a deixar passar o ar e fermentado durante vários dias. Quando a acidez e a doçura estão equilibradas, é engarrafado, por vezes com fruta ou gengibre para uma segunda fermentação que cria carbonatação. Partilhar a cultura com os vizinhos para que cada casa possa continuar a sua própria fermentação faz parte da cultura da kombucha, e os mesmos ingredientes produzem sabores ligeiramente diferentes de casa para casa. Sirva frio, a 4–8 °C, e abra a garrafa devagar para que a carbonatação não saia de repente; mantenha refrigerado e beba pouco depois de abrir, porque, deixado ao calor, a fermentação continua e a acidez e a efervescência aumentam. Comida rica, pratos picantes e saladas combinam bem com ela, pois a acidez e a efervescência enxaguam a gordura. Como bebida fermentada, pode conter um vestígio de álcool, pelo que crianças e grávidas fazem bem em verificar o rótulo."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Название и происхождение",
+     "p": "Комбуча — это не чай, заваренный из листьев для немедленного употребления, а подслащённый чёрный или зелёный чай, ферментированный симбиотической культурой дрожжей и уксуснокислых бактерий. Её происхождение часто связывают с северо-восточным Китаем или районом Бохайского моря, однако ранних документальных свидетельств слишком мало, чтобы установить точную дату. Утверждения о том, что её пили около 220 года до н. э., лучше рассматривать как позднюю традицию, повторяемую в общих описаниях, а не как документированное начало. Более ясная последовательность такова: появление в европейских письменных источниках к середине XIX века, распространение через Россию, Восточную Европу и Германию в начале XX века и мода на домашнее приготовление в Японии после выхода популярной книги в 1974 году. Сегодня бутилированные продукты и домашняя ферментация сосуществуют, и продукт определяет скорее происхождение культуры и способ производства, чем какое-либо одно место возникновения. Часто говорят, что название было спутано с японским комбу-тя — чаем из водоросли комбу; историю о том, что врач по имени Комбу в 414 году н. э. преподнёс чай японскому императору, следует воспринимать как предание, а не как документированную историю."
+    },
+    {
+     "h": "Среда ферментации",
+     "p": "Для комбучи среда ферментации действует более непосредственно, чем терруар чайного сада. Происхождение и сорт базового чая, количество сахара, характер воды и микробный состав культуры образуют основу вкуса. Широкое горлышко сосуда открывает большую поверхность доступу кислорода, стимулируя уксуснокислые бактерии и быстрее усиливая кислотность, а более тёплые температуры ускоряют метаболизм как дрожжей, так и бактерий. Целлюлозная плёнка, образующаяся на поверхности, — это структура, созданная культурой; одна лишь её толщина не гарантирует качества. При вторичной ферментации с фруктами или имбирём происхождение и содержание сахара в добавленном ингредиенте создают ещё один слой. Поэтому продукты с одинаковым названием могут двигаться в совершенно разных вкусовых направлениях в зависимости от условий помещения для ферментации."
+    },
+    {
+     "h": "Аромат и вкус",
+     "p": "Хорошо ферментированная комбуча начинается с кислотности, напоминающей яблочный уксус, за которой следуют остаточная сладость и аромат базового чая, а углекислый газ слегка покалывает во рту. Основа из чёрного чая, как правило, даёт более глубокий цвет и более округлое впечатление, тогда как основа из зелёного чая прозрачнее и более травяниста. Когда добавляют фрукты или имбирь, центр аромата смещается к этому ингредиенту, поэтому лучше сначала оценить баланс первичной ферментации. Если остаётся только резкая уксусная кислотность или если сладость тяжело нависает над ней, ферментация слишком сильно склонилась в одну сторону. Видимая плесень или гнилостный запах — не предмет дегустационной оценки; такую партию следует выбросить."
+    },
+    {
+     "h": "Химия ферментации",
+     "p": "Ферментация комбучи объединяет две стадии метаболизма. Дрожжи расщепляют сахарозу на глюкозу и фруктозу и превращают их в этанол и углекислый газ; затем уксуснокислые и другие бактерии окисляют этанол в органические кислоты, такие как уксусная и глюконовая. По мере накопления кислот среда становится более кислой и регулирует как темп ферментации, так и микробное сообщество. Некоторое количество кофеина и полифенолов из базового чая остаётся после ферментации, но их количество зависит от сырья и разбавления. Коммерческие продукты могут содержать небольшое количество алкоголя, и если ферментация продолжается после розлива в бутылки, газация, кислотность и концентрация алкоголя могут меняться."
+    },
+    {
+     "h": "Приготовление, подача и хранение",
+     "p": "Подслащённый чёрный или зелёный чай охлаждают, вносят в него культуру и стартовую жидкость, накрывают так, чтобы проходил воздух, и ферментируют несколько дней. Как только кислотность и сладость приходят в равновесие, напиток разливают по бутылкам, иногда с фруктами или имбирём для вторичной ферментации, создающей газацию. Делиться культурой с соседями, чтобы каждое домохозяйство могло продолжать собственную ферментацию, — часть культуры комбучи, и одни и те же ингредиенты дают немного разные вкусы от дома к дому. Подавайте охлаждённой при 4–8 °C и открывайте бутылку медленно, чтобы газ не вырвался наружу; храните в холодильнике и выпивайте вскоре после открытия, потому что в тепле ферментация продолжается, а кислотность и шипучесть усиливаются. Жирная пища, острые блюда и салаты хорошо подходят к ней, так как кислинка и шипучесть смывают жир. Как ферментированный напиток, она может содержать следы алкоголя, поэтому детям и беременным женщинам стоит проверять этикетку."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Namn och ursprung",
+     "p": "Kombucha är inte ett te bryggt av blad för omedelbar konsumtion, utan sötat svart eller grönt te fermenterat av en symbiotisk kultur av jäst och ättiksyrabakterier. Dess ursprung placeras ofta i nordöstra Kina eller runt Bohaibukten, men tidig dokumentation är för tunn för att fastställa ett datum. Påståenden om att det dracks omkring 220 f.Kr. bör bäst läsas som en senare tradition som upprepas i allmänna redogörelser snarare än som en dokumenterad början. Den tydligare följden är dess framträdande i europeiska skrifter vid mitten av artonhundratalet, dess spridning genom Ryssland, Östeuropa och Tyskland i början av nittonhundratalet, och en japansk hembryggningsmode efter att en populär bok kom ut 1974. I dag samexisterar buteljerade produkter och hemfermentering, och kulturens härstamning och produktionsmetoden definierar en produkt mer än någon enskild ursprungsplats. Namnet sägs ofta ha förväxlats med japansk kombu-cha, tångte; en berättelse om att en läkare vid namn Kombu presenterade te för en japansk kejsare år 414 e.Kr. bör läsas som tradition, inte dokumenterad historia."
+    },
+    {
+     "h": "Fermenteringsmiljön",
+     "p": "För kombucha verkar fermenteringsmiljön mer direkt än en teträdgårds terroir. Basteets ursprung och kvalitet, mängden socker, vattnets karaktär och kulturens mikrobiella sammansättning utgör smakens grund. En vid kärlmynning exponerar mer yta för syre, vilket uppmuntrar ättiksyrabakterier och fördjupar syrligheten snabbare, medan varmare temperaturer påskyndar metabolismen hos både jäst och bakterier. Cellulosahinnan som bildas på ytan är en struktur gjord av kulturen; dess tjocklek ensam garanterar inte kvalitet. Vid en andra fermentering med frukt eller ingefära skapar den tillsatta ingrediensens ursprung och sockerhalt ytterligare ett lager. Produkter med samma namn kan därför röra sig i ganska olika smakriktningar beroende på förhållandena i fermenteringsrummet."
+    },
+    {
+     "h": "Arom och smak",
+     "p": "Välfermenterad kombucha börjar med en syrlighet som påminner om äppelvinäger, följd av kvarvarande sötma och aromen av basteet, medan koldioxid lätt sticker i munnen. En bas av svart te tenderar att ge djupare färg och rundare intryck, medan en bas av grönt te är klarare och gräsigare. När frukt eller ingefära tillsätts flyttas aromens centrum mot den ingrediensen, så det är bäst att först bedöma balansen i den primära fermenteringen. Om bara en skarp vinägersyrlighet återstår, eller om sötman ligger tungt över den, har fermenteringen lutat för långt åt ett håll. Synlig mögel eller en rutten lukt är inte en fråga för smakbedömning; en sådan sats bör kasseras."
+    },
+    {
+     "h": "Fermenteringens kemi",
+     "p": "Kombuchafermentering förenar två stadier av metabolism. Jäst delar sackaros i glukos och fruktos och omvandlar dem till etanol och koldioxid; ättiksyra- och andra bakterier oxiderar sedan etanolen till organiska syror såsom ättiksyra och glukonsyra. När syror ackumuleras blir miljön surare och reglerar både fermenteringens takt och det mikrobiella samhället. En del koffein och polyfenoler från basteet finns kvar efter fermenteringen, men deras mängder beror på råmaterialet och utspädningen. Kommersiella produkter kan innehålla en liten mängd alkohol, och om fermenteringen fortsätter efter buteljering kan kolsyra, syrlighet och alkoholkoncentration alla förändras."
+    },
+    {
+     "h": "Tillverkning, servering och förvaring",
+     "p": "Sötat svart eller grönt te kyls, ympas med kulturen och startvätska, täcks så att luft kan passera, och fermenteras i flera dagar. När syrlighet och sötma är i balans buteljeras det, ibland med frukt eller ingefära för en andra fermentering som bygger upp kolsyra. Att dela kulturen med grannar så att varje hushåll kan fortsätta sin egen fermentering är en del av kombuchakulturen, och samma ingredienser ger något olika smaker från hus till hus. Servera kallt vid 4–8 °C och öppna flaskan långsamt så att kolsyran inte rusar ut; förvara i kylskåp och drick snart efter öppnandet, eftersom fermenteringen fortsätter om den lämnas varm och syrligheten och bubblorna ökar. Rik mat, kryddstarka rätter och sallader passar väl till det, eftersom syrligheten och bubblorna sköljer bort fett. Som fermenterad dryck kan det innehålla ett spår av alkohol, så barn och gravida kvinnor gör klokt i att kontrollera etiketten."
+    }
+   ],
+   "th": [
+    {
+     "h": "ชื่อและต้นกำเนิด",
+     "p": "คอมบูชาไม่ใช่ชาที่ชงจากใบเพื่อดื่มทันที แต่เป็นชาดำหรือชาเขียวที่เติมน้ำตาลแล้วหมักด้วยกลุ่มจุลินทรีย์ที่อยู่ร่วมกันแบบพึ่งพากันของยีสต์และแบคทีเรียกรดอะซิติก ต้นกำเนิดของมันมักถูกวางไว้ทางตะวันออกเฉียงเหนือของจีนหรือรอบทะเลโป๋ไห่ แต่เอกสารยุคแรกมีน้อยเกินไปที่จะกำหนดปีได้ ข้ออ้างว่ามันถูกดื่มราว 220 ปีก่อนคริสตกาลควรอ่านว่าเป็นธรรมเนียมในภายหลังที่ถูกเล่าซ้ำในงานเขียนทั่วไป มากกว่าจะเป็นจุดเริ่มต้นที่มีเอกสารยืนยัน ลำดับที่ชัดเจนกว่าคือการปรากฏในงานเขียนยุโรปในช่วงกลางศตวรรษที่สิบเก้า การแพร่ผ่านรัสเซีย ยุโรปตะวันออก และเยอรมนีในช่วงต้นศตวรรษที่ยี่สิบ และกระแสการหมักเองที่บ้านในญี่ปุ่นหลังหนังสือยอดนิยมเล่มหนึ่งออกในปี 1974 ปัจจุบันผลิตภัณฑ์บรรจุขวดและการหมักที่บ้านอยู่ร่วมกัน และสายพันธุ์ของเชื้อหมักกับวิธีผลิตเป็นตัวกำหนดผลิตภัณฑ์มากกว่าสถานที่ต้นกำเนิดเพียงแห่งเดียว ชื่อมักถูกกล่าวว่าสับสนกับคอมบุชะของญี่ปุ่น คือชาสาหร่ายเคลป์ เรื่องเล่าที่แพทย์ชื่อคอมบุถวายชาแด่จักรพรรดิญี่ปุ่นในปี ค.ศ. 414 ควรอ่านว่าเป็นตำนาน ไม่ใช่ประวัติศาสตร์ที่มีเอกสารยืนยัน"
+    },
+    {
+     "h": "สภาพแวดล้อมการหมัก",
+     "p": "สำหรับคอมบูชา สภาพแวดล้อมการหมักส่งผลโดยตรงกว่าสภาพดินและภูมิอากาศของสวนชา แหล่งที่มาและเกรดของชาพื้นฐาน ปริมาณน้ำตาล ลักษณะของน้ำ และองค์ประกอบจุลินทรีย์ของเชื้อหมักเป็นรากฐานของรสชาติ ปากภาชนะที่กว้างเปิดพื้นผิวให้สัมผัสออกซิเจนมากขึ้น ส่งเสริมแบคทีเรียกรดอะซิติกและทำให้ความเป็นกรดลึกขึ้นเร็วขึ้น ขณะที่อุณหภูมิที่อุ่นกว่าเร่งการเผาผลาญของทั้งยีสต์และแบคทีเรีย แผ่นเซลลูโลสที่ก่อตัวบนผิวเป็นโครงสร้างที่เชื้อหมักสร้างขึ้น ความหนาของมันเพียงอย่างเดียวไม่รับประกันคุณภาพ ในการหมักครั้งที่สองกับผลไม้หรือขิง แหล่งที่มาและปริมาณน้ำตาลของส่วนผสมที่เติมสร้างอีกชั้นหนึ่ง ผลิตภัณฑ์ชื่อเดียวกันจึงสามารถไปในทิศทางรสชาติที่ต่างกันมากตามเงื่อนไขของห้องหมัก"
+    },
+    {
+     "h": "กลิ่นและรสชาติ",
+     "p": "คอมบูชาที่หมักดีเริ่มด้วยความเป็นกรดที่ชวนให้นึกถึงน้ำส้มสายชูแอปเปิล ตามด้วยความหวานที่เหลือและกลิ่นของชาพื้นฐาน ขณะที่คาร์บอนไดออกไซด์ซ่าเบา ๆ ในปาก พื้นฐานชาดำมักให้สีเข้มกว่าและความรู้สึกกลมกว่า ส่วนพื้นฐานชาเขียวใสกว่าและมีกลิ่นหญ้ามากกว่า เมื่อเติมผลไม้หรือขิง ศูนย์กลางของกลิ่นจะเลื่อนไปทางส่วนผสมนั้น จึงดีที่สุดที่จะประเมินความสมดุลของการหมักครั้งแรกก่อน หากเหลือเพียงความเป็นกรดน้ำส้มสายชูที่แหลมคม หรือความหวานหนักอึ้งทับอยู่ การหมักได้เอียงไปทางหนึ่งมากเกินไป ราที่มองเห็นได้หรือกลิ่นเน่าไม่ใช่เรื่องของการชิมเพื่อตัดสิน ควรทิ้งชุดนั้นไป"
+    },
+    {
+     "h": "เคมีของการหมัก",
+     "p": "การหมักคอมบูชาเชื่อมสองระยะของการเผาผลาญ ยีสต์แยกซูโครสเป็นกลูโคสและฟรักโทสและเปลี่ยนเป็นเอทานอลและคาร์บอนไดออกไซด์ จากนั้นแบคทีเรียกรดอะซิติกและแบคทีเรียอื่นออกซิไดซ์เอทานอลเป็นกรดอินทรีย์ เช่น กรดอะซิติกและกรดกลูโคนิก เมื่อกรดสะสม สภาพแวดล้อมเป็นกรดมากขึ้นและควบคุมทั้งจังหวะการหมักและชุมชนจุลินทรีย์ คาเฟอีนและโพลีฟีนอลบางส่วนจากชาพื้นฐานยังคงอยู่หลังการหมัก แต่ปริมาณขึ้นอยู่กับวัตถุดิบและการเจือจาง ผลิตภัณฑ์เชิงพาณิชย์อาจมีแอลกอฮอล์ปริมาณเล็กน้อย และหากการหมักดำเนินต่อหลังบรรจุขวด ความซ่า ความเป็นกรด และความเข้มข้นของแอลกอฮอล์ล้วนเปลี่ยนได้"
+    },
+    {
+     "h": "การทำ การเสิร์ฟ และการเก็บรักษา",
+     "p": "ชาดำหรือชาเขียวที่เติมน้ำตาลจะถูกทำให้เย็น ใส่เชื้อหมักและน้ำเชื้อเริ่มต้น ปิดไว้ให้อากาศผ่านได้ และหมักหลายวัน เมื่อความเป็นกรดและความหวานสมดุลแล้วจะบรรจุขวด บางครั้งใส่ผลไม้หรือขิงสำหรับการหมักครั้งที่สองที่สร้างความซ่า การแบ่งเชื้อหมักให้เพื่อนบ้านเพื่อให้แต่ละบ้านหมักของตนเองต่อได้เป็นส่วนหนึ่งของวัฒนธรรมคอมบูชา และส่วนผสมเดียวกันให้รสชาติที่ต่างกันเล็กน้อยจากบ้านหนึ่งไปอีกบ้านหนึ่ง เสิร์ฟเย็นที่ 4–8 °C และเปิดขวดช้า ๆ เพื่อให้ความซ่าไม่พุ่งออกมา เก็บในตู้เย็นและดื่มเร็วหลังเปิด เพราะหากทิ้งไว้ในที่อุ่น การหมักจะดำเนินต่อและความเป็นกรดกับความซ่าจะเพิ่มขึ้น อาหารมัน อาหารเผ็ด และสลัดเข้ากันได้ดี เพราะความเปรี้ยวและความซ่าชะล้างไขมัน ในฐานะเครื่องดื่มหมัก มันอาจมีแอลกอฮอล์เพียงเล็กน้อย เด็กและสตรีมีครรภ์จึงควรตรวจสอบฉลาก"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Adı ve kökeni",
+     "p": "Kombucha, hemen içmek için yapraklardan demlenen bir çay değil, tatlandırılmış siyah veya yeşil çayın maya ve asetik asit bakterilerinden oluşan simbiyotik bir kültürle fermente edilmiş hâlidir. Kökeni sıklıkla Çin'in kuzeydoğusuna veya Bohai Denizi çevresine yerleştirilir, ancak erken dönem belgeleri bir tarih belirlemek için fazla yetersizdir. MÖ 220 dolaylarında içildiği yönündeki iddialar, belgelenmiş bir başlangıçtan ziyade genel anlatılarda tekrarlanan daha geç bir gelenek olarak okunmalıdır. Daha net sıralama, 19. yüzyılın ortalarına gelindiğinde Avrupa yazılarında ortaya çıkışı, 20. yüzyılın başlarında Rusya, Doğu Avrupa ve Almanya üzerinden yayılışı ve 1974'te popüler bir kitabın yayımlanmasının ardından Japonya'da evde yapım modasıdır. Bugün şişelenmiş ürünler ile evde fermentasyon bir arada var olur ve bir ürünü tek bir köken yerinden çok kültürün soyu ve üretim yöntemi tanımlar. Adının sıklıkla Japon kombu-cha'sı, yani kelp çayı ile karıştırıldığı söylenir; Kombu adlı bir hekimin MS 414'te bir Japon imparatoruna çay sunduğu hikâyesi belgelenmiş tarih değil, gelenek olarak okunmalıdır."
+    },
+    {
+     "h": "Fermentasyon ortamı",
+     "p": "Kombucha için fermentasyon ortamı, bir çay bahçesinin teruarından daha doğrudan etki eder. Temel çayın kökeni ve kalitesi, şeker miktarı, suyun karakteri ve kültürün mikrobiyal bileşimi lezzetin temelini oluşturur. Geniş bir kap ağzı daha fazla yüzeyi oksijene maruz bırakarak asetik asit bakterilerini teşvik eder ve asiditeyi daha hızlı derinleştirirken, daha sıcak sıcaklıklar hem mayaların hem de bakterilerin metabolizmasını hızlandırır. Yüzeyde oluşan selüloz pelikül, kültür tarafından yapılan bir yapıdır; kalınlığı tek başına kaliteyi garanti etmez. Meyve veya zencefille yapılan ikinci fermentasyonda, eklenen malzemenin kökeni ve şeker içeriği başka bir katman oluşturur. Bu nedenle aynı ada sahip ürünler, fermentasyon odasının koşullarına göre oldukça farklı lezzet yönlerine gidebilir."
+    },
+    {
+     "h": "Aroma ve tat",
+     "p": "İyi fermente edilmiş kombucha, elma sirkesini andıran bir asiditeyle başlar; ardından kalan tatlılık ve temel çayın aroması gelirken karbondioksit ağızda hafifçe karıncalanır. Siyah çay temeli daha derin bir renk ve daha yuvarlak bir izlenim verme eğilimindeyken, yeşil çay temeli daha berrak ve daha çimenimsidir. Meyve veya zencefil eklendiğinde aromanın merkezi o malzemeye kayar, bu yüzden önce birincil fermentasyonun dengesini değerlendirmek en iyisidir. Yalnızca keskin bir sirke asiditesi kalıyorsa veya tatlılık onun üzerinde ağır bir şekilde oturuyorsa, fermentasyon bir yöne fazla eğilmiştir. Görünen küf veya kokuşmuş bir koku, tatma değerlendirmesi konusu değildir; böyle bir parti atılmalıdır."
+    },
+    {
+     "h": "Fermentasyonun kimyası",
+     "p": "Kombucha fermentasyonu iki metabolizma aşamasını birleştirir. Mayalar sakarozu glikoz ve fruktoza ayırır ve bunları etanol ve karbondioksite dönüştürür; asetik asit ve diğer bakteriler daha sonra etanolü asetik ve glukonik asit gibi organik asitlere oksitler. Asitler biriktikçe ortam daha asidik hâle gelir ve hem fermentasyonun hızını hem de mikrobiyal topluluğu düzenler. Temel çaydaki kafein ve polifenollerin bir kısmı fermentasyondan sonra kalır, ancak miktarları ham maddeye ve seyreltmeye bağlıdır. Ticari ürünler küçük miktarda alkol içerebilir ve fermentasyon şişelemeden sonra devam ederse karbonasyon, asidite ve alkol konsantrasyonunun hepsi değişebilir."
+    },
+    {
+     "h": "Yapımı, servisi ve saklanması",
+     "p": "Tatlandırılmış siyah veya yeşil çay soğutulur, kültür ve başlangıç sıvısıyla aşılanır, hava geçebilecek şekilde örtülür ve birkaç gün fermente edilir. Asidite ve tatlılık dengelendiğinde şişelenir, bazen karbonasyon oluşturan ikinci bir fermentasyon için meyve veya zencefille birlikte. Her hanenin kendi fermentasyonunu sürdürebilmesi için kültürü komşularla paylaşmak kombucha kültürünün bir parçasıdır ve aynı malzemeler evden eve hafifçe farklı lezzetler verir. 4–8 °C'de soğuk servis edin ve karbonasyon dışarı fışkırmasın diye şişeyi yavaşça açın; buzdolabında saklayın ve açtıktan sonra kısa sürede için, çünkü sıcak bırakılırsa fermentasyon devam eder ve asidite ile gaz artar. Zengin yemekler, baharatlı yemekler ve salatalar ona iyi uyar, çünkü ekşilik ve gaz yağı yıkayıp götürür. Fermente bir içecek olarak eser miktarda alkol barındırabileceğinden, çocukların ve hamile kadınların etiketi kontrol etmesi iyi olur."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Tên gọi và nguồn gốc",
+     "p": "Kombucha không phải là trà pha từ lá để uống ngay, mà là trà đen hoặc trà xanh có đường được lên men bởi một quần thể cộng sinh gồm nấm men và vi khuẩn axit axetic. Nguồn gốc của nó thường được đặt ở đông bắc Trung Quốc hoặc quanh biển Bột Hải, nhưng tài liệu ban đầu quá ít để xác định một niên đại. Những khẳng định rằng nó đã được uống vào khoảng năm 220 TCN nên được xem là một truyền thống về sau được lặp lại trong các tài liệu phổ thông hơn là một khởi đầu có chứng cứ. Trình tự rõ ràng hơn là sự xuất hiện của nó trong văn liệu châu Âu vào giữa thế kỷ XIX, sự lan truyền qua Nga, Đông Âu và Đức vào đầu thế kỷ XX, và trào lưu tự làm tại nhà ở Nhật Bản sau khi một cuốn sách phổ biến ra đời năm 1974. Ngày nay sản phẩm đóng chai và lên men tại nhà cùng tồn tại, và dòng dõi của giống men cùng phương pháp sản xuất định nghĩa một sản phẩm hơn bất kỳ nơi xuất xứ duy nhất nào. Tên gọi thường được cho là đã bị nhầm với kombu-cha của Nhật Bản, trà tảo bẹ; câu chuyện một thầy thuốc tên Kombu dâng trà cho một hoàng đế Nhật Bản vào năm 414 CN nên được xem là truyền thuyết, không phải lịch sử có chứng cứ."
+    },
+    {
+     "h": "Môi trường lên men",
+     "p": "Đối với kombucha, môi trường lên men tác động trực tiếp hơn thổ nhưỡng của một vườn trà. Nguồn gốc và cấp độ của trà nền, lượng đường, đặc tính của nước và thành phần vi sinh của giống men tạo thành nền tảng của hương vị. Miệng bình rộng để lộ nhiều bề mặt hơn với oxy, khuyến khích vi khuẩn axit axetic và làm độ chua sâu nhanh hơn, trong khi nhiệt độ ấm hơn đẩy nhanh quá trình trao đổi chất của cả nấm men và vi khuẩn. Lớp màng cellulose hình thành trên bề mặt là một cấu trúc do giống men tạo ra; độ dày của nó tự thân không bảo đảm chất lượng. Trong lần lên men thứ hai với trái cây hoặc gừng, nguồn gốc và hàm lượng đường của nguyên liệu thêm vào tạo nên một lớp nữa. Vì vậy các sản phẩm cùng tên có thể đi theo những hướng hương vị khá khác nhau tùy theo điều kiện của phòng lên men."
+    },
+    {
+     "h": "Hương và vị",
+     "p": "Kombucha lên men tốt bắt đầu bằng độ chua gợi nhớ giấm táo, tiếp theo là vị ngọt còn lại và hương của trà nền, trong khi khí carbon dioxide khẽ châm chích trong miệng. Nền trà đen có xu hướng cho màu sâu hơn và cảm giác tròn trịa hơn, trong khi nền trà xanh trong hơn và có hương cỏ hơn. Khi thêm trái cây hoặc gừng, trung tâm hương chuyển về nguyên liệu đó, vì vậy tốt nhất nên đánh giá sự cân bằng của lần lên men đầu tiên trước. Nếu chỉ còn độ chua giấm sắc, hoặc nếu vị ngọt nặng nề phủ lên trên, quá trình lên men đã nghiêng quá xa về một hướng. Nấm mốc nhìn thấy được hoặc mùi thối rữa không phải là vấn đề để nếm thử đánh giá; mẻ như vậy nên bỏ đi."
+    },
+    {
+     "h": "Hóa học của quá trình lên men",
+     "p": "Lên men kombucha kết nối hai giai đoạn trao đổi chất. Nấm men tách sucrose thành glucose và fructose và chuyển chúng thành ethanol và carbon dioxide; vi khuẩn axit axetic và các vi khuẩn khác sau đó oxy hóa ethanol thành các axit hữu cơ như axit axetic và axit gluconic. Khi axit tích tụ, môi trường trở nên chua hơn và điều tiết cả nhịp độ lên men lẫn cộng đồng vi sinh. Một phần caffeine và polyphenol từ trà nền còn lại sau lên men, nhưng lượng của chúng phụ thuộc vào nguyên liệu và độ pha loãng. Sản phẩm thương mại có thể chứa một lượng nhỏ cồn, và nếu lên men tiếp tục sau khi đóng chai, độ ga, độ chua và nồng độ cồn đều có thể thay đổi."
+    },
+    {
+     "h": "Cách làm, cách dùng và bảo quản",
+     "p": "Trà đen hoặc trà xanh có đường được làm nguội, cấy giống men và nước mồi, đậy lại sao cho không khí có thể đi qua, và lên men trong vài ngày. Khi độ chua và vị ngọt cân bằng, nó được đóng chai, đôi khi cùng trái cây hoặc gừng cho lần lên men thứ hai tạo độ ga. Chia sẻ giống men với hàng xóm để mỗi nhà có thể tiếp tục quá trình lên men của riêng mình là một phần của văn hóa kombucha, và cùng nguyên liệu cho ra hương vị hơi khác nhau từ nhà này sang nhà khác. Dùng lạnh ở 4–8 °C và mở chai từ từ để ga không trào ra; giữ trong tủ lạnh và uống sớm sau khi mở, vì để ấm, quá trình lên men tiếp tục và độ chua cùng độ ga tăng lên. Thức ăn giàu béo, món cay và salad hợp với nó, vì vị chua và ga rửa trôi chất béo. Là thức uống lên men, nó có thể chứa một lượng cồn rất nhỏ, vì vậy trẻ em và phụ nữ mang thai nên kiểm tra nhãn."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "名称与起源",
+     "p": "康普茶不是现泡现饮的茶叶，而是用酵母与醋酸菌共生培养物发酵加糖红茶或绿茶制成的饮料。其起源常被认为在中国东北或渤海沿岸，但早期记录不足，难以确定年代。公元前220年左右已饮用的说法，更接近后世概说中反复出现的传承。较清晰的脉络是：19世纪中叶见于欧洲文献，20世纪初传至俄罗斯、东欧与德国；日本则在1974年相关书籍流行后兴起家庭发酵。如今瓶装产品与家庭发酵并存，培养物的谱系与制作方式比单一产地更能决定产品特性。因此讨论其起源时，应区分传承叙事与可核查的传播记录。"
+    },
+    {
+     "h": "发酵环境",
+     "p": "对康普茶而言，发酵环境比茶园风土作用更直接。基底茶的产地与等级、糖量、水质以及培养物的微生物构成，共同形成风味基础。发酵容器口越宽，接触氧气的面积越大，醋酸菌活动越活跃，酸味加深越快；温度越高，酵母与细菌代谢也越快。表面形成的纤维素膜是培养物生成的结构，其厚度本身并不保证品质。加入水果或生姜进行二次发酵时，添加材料的产地与含糖量又形成一层风味。因此，同名产品也会因发酵条件不同而呈现明显差异。留作下一批引子的发酵液比例也会影响酸化速度，仅凭原料表难以复现风味。"
+    },
+    {
+     "h": "香气与滋味",
+     "p": "发酵良好的康普茶先有近似苹果醋的酸味，随后是残留甜味与基底茶香，二氧化碳气泡轻轻刺激口腔。红茶基底颜色较深、口感较圆润，绿茶基底则更清澈、带草香。加入水果或生姜后，香气中心会转向该材料，因此宜先判断一次发酵是否平衡。若只剩刺鼻醋酸，或甜味过重叠加，说明发酵已偏向一端。若出现霉斑或腐败气味，不应靠品尝判断，应直接丢弃。气泡强弱随装瓶后发酵与保存温度而变，同一产品在不同开封时点印象也可能不同。判断时也应同时观察汤色是否清澈、气泡是否细腻。这也是判断发酵平衡的参考。"
+    },
+    {
+     "h": "发酵的化学",
+     "p": "康普茶发酵是两个代谢阶段的衔接。酵母将蔗糖分解为葡萄糖与果糖，再转化为乙醇与二氧化碳；醋酸菌等细菌随后氧化乙醇，生成醋酸、葡萄糖酸等有机酸。酸不断积累使环境酸化，并调节发酵速度与微生物群落。基底茶中的咖啡因与多酚在发酵后仍有部分保留，但含量取决于原料与稀释程度。市售产品可能含微量酒精，装瓶后若发酵继续，气泡、酸味与酒精浓度都可能变化。发酵越久，残糖越少、酸越多，甜酸比例是判断发酵程度最易读的指标。因此标签上的酒精与咖啡因信息也应一并确认。"
+    },
+    {
+     "h": "制作、饮用与保存",
+     "p": "将加糖红茶或绿茶冷却，加入酵母与醋酸菌培养物及发酵液，覆以透气盖发酵数日。酸甜平衡后装瓶，有时加入水果或生姜二次发酵以产生气泡。将培养物分给邻里、延续各家发酵，是康普茶文化的另一特点，相同原料也能产生不同风味。它不是现泡茶，请在4–8℃冷饮；开瓶时放慢，以免气泡溢出。请冷藏并在开封后尽快饮用。置于温暖处发酵会继续，酸味与气泡都会增强。与丰盛食物、辛辣菜肴、沙拉很搭，酸味与气泡洗去油脂，清爽口腔。过甜的甜点可能与酸味相冲；作为发酵饮品可能含微量酒精，儿童与孕妇最好查看标签。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-kombucha",
+  "img": "images/culture/basics-kombucha.svg",
+  "imgCredit": "Source: TEAKIPEDIA",
+  "related": [],
+  "summary": {
+   "ar": "مشروب مخمّر حامض وغازي يُصنع بتخمير الشاي المحلّى بالخمائر وبكتيريا حمض الخليك.",
+   "da": "En syrlig, kulsyreholdig fermenteret drik fremstillet ved at fermentere sødet te med gær og eddikesyrebakterier.",
+   "de": "Ein säuerliches, kohlensäurehaltiges fermentiertes Getränk, das durch die Fermentation von gesüßtem Tee mit Hefen und Essigsäurebakterien hergestellt wird.",
+   "en": "A tart, carbonated fermented drink made by fermenting sweetened tea with yeasts and acetic-acid bacteria.",
+   "es": "Una bebida fermentada ácida y carbonatada, elaborada fermentando té endulzado con levaduras y bacterias acéticas.",
+   "fi": "Kirpeä, hiilihapollinen fermentoitu juoma, joka valmistetaan fermentoimalla makeutettua teetä hiivojen ja etikkahappobakteerien avulla.",
+   "fr": "Une boisson fermentée acidulée et pétillante, obtenue en fermentant du thé sucré avec des levures et des bactéries acétiques.",
+   "hi": "मीठी चाय को यीस्ट और एसिटिक-अम्ल जीवाणुओं से किण्वित करके बनाया गया खट्टा, कार्बोनेटेड किण्वित पेय।",
+   "ind": "Minuman fermentasi berkarbonasi yang asam, dibuat dengan memfermentasi teh manis menggunakan ragi dan bakteri asam asetat.",
+   "it": "Una bevanda fermentata acidula e gassata, ottenuta fermentando tè dolcificato con lieviti e batteri acetici.",
+   "ja": "甘くした茶を酵母と酢酸菌で発酵させて作る、酸味のある炭酸発酵飲料です。",
+   "km": "ភេសជ្ជៈផ្អាប់ដែលមានជាតិជូរ និងមានឧស្ម័ន ធ្វើឡើងដោយការផ្អាប់តែដែលមានជាតិស្ករ ជាមួយមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។",
+   "ko": "단 차를 효모와 초산균으로 발효시킨, 새콤하고 탄산이 있는 발효 음료입니다.",
+   "mn": "Исгэгч мөөгөнцөр болон цууны хүчлийн бактериар чихэрлэсэн цайг исгэж хийдэг, исгэлэн, хийжүүлсэн исгэсэн ундаа.",
+   "ms": "Minuman fermentasi masam berkarbonat yang dibuat dengan memfermentasi teh bergula menggunakan yis dan bakteria asid asetik.",
+   "my": "သကြားထည့်ထားသော လက်ဖက်ရည်ကို တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများဖြင့် အချဉ်ဖောက်ပြီး ပြုလုပ်သော ချဉ်ပြီး ဂတ်စ်ပါသည့် အချဉ်ဖောက်အချိုရည်။",
+   "nl": "Een zure, koolzuurhoudende gefermenteerde drank, gemaakt door gezoete thee te fermenteren met gisten en azijnzuurbacteriën.",
+   "pl": "Kwaśny, gazowany napój fermentowany powstający przez fermentację słodzonej herbaty drożdżami i bakteriami kwasu octowego.",
+   "pt": "Uma bebida fermentada ácida e carbonatada, feita fermentando chá adoçado com leveduras e bactérias do ácido acético.",
+   "ru": "Кисловатый газированный ферментированный напиток, который получают путём ферментации подслащённого чая дрожжами и уксуснокислыми бактериями.",
+   "sv": "En syrlig, kolsyrad fermenterad dryck som görs genom att fermentera sötat te med jäst och ättiksyrabakterier.",
+   "th": "เครื่องดื่มหมักรสเปรี้ยว มีฟองก๊าซ ทำโดยหมักชาที่เติมน้ำตาลด้วยยีสต์และแบคทีเรียกรดอะซิติก",
+   "tur": "Tatlandırılmış çayın mayalar ve asetik asit bakterileriyle fermente edilmesiyle yapılan, ekşimsi ve gazlı fermente bir içecek.",
+   "vi": "Thức uống lên men chua, có ga, được làm bằng cách lên men trà có đường với nấm men và vi khuẩn axit axetic.",
+   "zh-CN": "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。"
+  },
+  "title": {
+   "ar": "الكومبوتشا — شاي مخمّر",
+   "da": "Kombucha — Fermenteret te",
+   "de": "Kombucha — fermentierter Tee",
+   "en": "Kombucha — Tea, Fermented",
+   "es": "Kombucha — Té fermentado",
+   "fi": "Kombucha — Fermentoitu tee",
+   "fr": "Kombucha — Un thé fermenté",
+   "hi": "कोम्बुचा — किण्वित चाय",
+   "ind": "Kombucha — Teh yang Difermentasi",
+   "it": "Kombucha — Tè fermentato",
+   "ja": "コンブチャ ― 発酵した茶",
+   "km": "កុំប៊ូចា — តែដែលបានផ្អាប់",
+   "ko": "콤부차 — 차를 발효시킨 음료",
+   "mn": "Комбуча — Исгэсэн цай",
+   "ms": "Kombucha — Teh yang Difermentasi",
+   "my": "ကွန်ဘူချာ — အချဉ်ဖောက်ထားသော လက်ဖက်ရည်",
+   "nl": "Kombucha — Thee, gefermenteerd",
+   "pl": "Kombucha — herbata fermentowana",
+   "pt": "Kombucha — Chá Fermentado",
+   "ru": "Комбуча — ферментированный чай",
+   "sv": "Kombucha — Fermenterat te",
+   "th": "คอมบูชา — ชาหมัก",
+   "tur": "Kombucha — Fermente Çay",
+   "vi": "Kombucha — Trà lên men",
+   "zh-CN": "康普茶——发酵的茶"
+  }
  }
-},
-{
- "body": {
-  "ar": [
-   {
-    "h": "ما ستجده",
-    "p": "في معرض الشاي يمكنك أن تلتقي في مكان واحد بشاي الأوراق من مناطق عديدة، وأدوات الشاي، وأطعمة الشاي، والبرامج الثقافية. تقوم أكشاك كثيرة بتحضير شاي من مناطق يصعب مصادفتها، فيمكنك مقارنة عدة أنواع من الشاي في وقت قصير. التحدث مباشرة مع المنتجين عن الحصاد والتصنيع متعة كبيرة أخرى في المعرض."
-   },
-   {
-    "h": "ترتيب التذوق والملاحظات",
-    "p": "ابدأ بالشاي الأخضر والأبيض الرقيق، ثم انتقل إلى الأولونغ والأسود والداكن، حتى لا تحجب الروائح السابقة اللاحقة. اشرب الماء كثيرًا، ودوّن اسم الشاي الذي يعجبك ومنشأه وسعره فورًا. الرشفات الصغيرة تكفي؛ فكلما شربت أكثر، صعب التمييز بين النكهات."
-   },
-   {
-    "h": "الشراء وآداب التعامل",
-    "p": "بدلًا من عبوة كبيرة دفعة واحدة، فإن عبوة صغيرة لتحضيرها مجددًا في المنزل أكثر أمانًا. انظر إلى ما هو أبعد من سعر الفعالية وتحقق من تاريخ الحصاد وحالة التخزين معًا. اشكر الكشك بعد التذوق، وفي الأكشاك المزدحمة، فإن إفساح المجال للزائر التالي يجعل المعرض أكثر متعة للجميع."
-   }
-  ],
-  "da": [
-   {
-    "h": "Hvad du vil finde",
-    "p": "På en temesse kan du møde bladte fra mange regioner, teudstyr, temad og kulturprogrammer ét sted. Mange stande brygger te fra regioner, som er svære at støde på, så du kan sammenligne flere teer på kort tid. At tale direkte med producenter om høst og forarbejdning er en anden stor fornøjelse ved en messe."
-   },
-   {
-    "h": "Smagerækkefølge og noter",
-    "p": "Begynd med sarte grønne og hvide teer, og gå derefter videre til oolong, sort te og mørke teer, så tidligere aromaer ikke skjuler de senere. Drik ofte vand, og notér straks navn, oprindelse og pris på de teer, du kan lide. Små slurke er nok; jo mere du drikker, desto sværere er det at skelne smagene fra hinanden."
-   },
-   {
-    "h": "Køb og manerer",
-    "p": "I stedet for en stor pakke på én gang er en lille pakke til at brygge igen derhjemme sikrere. Se ud over messens pris, og kontrollér også høstdatoen og opbevaringsforholdene. Tak standen efter smagningen, og ved overfyldte stande gør det messen mere fornøjelig for alle at give plads til den næste besøgende."
-   }
-  ],
-  "de": [
-   {
-    "h": "Was Sie finden werden",
-    "p": "Auf einer Tee-Expo können Sie Blatttees aus vielen Regionen, Teegeschirr, Teespeisen und Kulturprogramme an einem Ort erleben. Viele Stände brühen Tees aus Regionen auf, denen man nur schwer begegnet, sodass Sie mehrere Tees in kurzer Zeit vergleichen können. Direkt mit Produzenten über Ernte und Verarbeitung zu sprechen, ist ein weiteres großes Vergnügen einer Expo."
-   },
-   {
-    "h": "Reihenfolge beim Probieren und Notizen",
-    "p": "Beginnen Sie mit feinen grünen und weißen Tees und gehen Sie dann zu Oolong-, Schwarz- und dunklen Tees über, damit frühere Aromen spätere nicht überdecken. Trinken Sie oft Wasser und notieren Sie sich Name, Herkunft und Preis der Tees, die Ihnen gefallen, sofort. Kleine Schlucke genügen; je mehr Sie trinken, desto schwerer lassen sich Aromen unterscheiden."
-   },
-   {
-    "h": "Kaufen und Umgangsformen",
-    "p": "Anstelle einer großen Packung auf einmal ist eine kleine Packung, die Sie zu Hause erneut aufbrühen, sicherer. Schauen Sie über den Veranstaltungspreis hinaus und prüfen Sie Erntedatum und Lagerzustand zusammen. Bedanken Sie sich nach dem Probieren am Stand, und an überfüllten Ständen macht es die Expo für alle angenehmer, dem nächsten Besucher Platz zu machen."
-   }
-  ],
-  "en": [
-   {
-    "h": "What you will find",
-    "p": "At a tea expo you can meet leaf teas from many regions, teaware, tea foods and cultural programs in one place. Many booths brew teas from regions that are hard to encounter, so you can compare several teas in a short time. Talking directly with producers about harvest and processing is another great pleasure of an expo."
-   },
-   {
-    "h": "Tasting order and notes",
-    "p": "Start with delicate green and white teas, then move to oolong, black and dark teas, so earlier aromas do not mask later ones. Drink water often, and note the name, origin and price of teas you like right away. Small sips are enough; the more you drink, the harder flavors are to tell apart."
-   },
-   {
-    "h": "Buying and manners",
-    "p": "Rather than a large pack at once, a small pack to brew again at home is safer. Look beyond the event price and check the harvest date and storage condition together. Thank the booth after tasting, and at crowded booths, making room for the next visitor makes the expo more enjoyable for everyone."
-   }
-  ],
-  "es": [
-   {
-    "h": "Lo que encontrará",
-    "p": "En una feria del té puede encontrar en un solo lugar tés de hoja de muchas regiones, utensilios para el té, alimentos con té y programas culturales. Muchos puestos preparan tés de regiones difíciles de encontrar, por lo que puede comparar varios tés en poco tiempo. Hablar directamente con los productores sobre la cosecha y el procesamiento es otro gran placer de una feria."
-   },
-   {
-    "h": "Orden de cata y notas",
-    "p": "Empiece con tés verdes y blancos delicados, y luego pase al oolong, al negro y a los tés oscuros, para que los aromas anteriores no oculten los posteriores. Beba agua a menudo y anote enseguida el nombre, el origen y el precio de los tés que le gusten. Bastan pequeños sorbos; cuanto más beba, más difícil será distinguir los sabores."
-   },
-   {
-    "h": "Compras y modales",
-    "p": "En lugar de un paquete grande de una vez, un paquete pequeño para prepararlo de nuevo en casa es más seguro. Mire más allá del precio del evento y compruebe juntos la fecha de cosecha y el estado de conservación. Dé las gracias al puesto después de catar, y en los puestos concurridos, hacer sitio al siguiente visitante hace la feria más agradable para todos."
-   }
-  ],
-  "fi": [
-   {
-    "h": "Mitä löydät",
-    "p": "Teenäyttelyssä voit kohdata monien alueiden lehtiteetä, teevälineitä, teeruokia ja kulttuuriohjelmia yhdessä paikassa. Monet osastot hauduttavat teetä alueilta, joihin on vaikea törmätä muuten, joten voit vertailla useita teelaatuja lyhyessä ajassa. Suora keskustelu tuottajien kanssa sadonkorjuusta ja valmistuksesta on toinen näyttelyn suuri ilo."
-   },
-   {
-    "h": "Maistelujärjestys ja muistiinpanot",
-    "p": "Aloita hienovaraisista vihreistä ja valkoisista teistä ja siirry sitten oolong-, mustaan ja tummaan teehen, jotta aiemmat tuoksut eivät peitä myöhempiä. Juo vettä usein ja kirjaa pitämiesi teiden nimi, alkuperä ja hinta heti muistiin. Pienet siemaukset riittävät; mitä enemmän juot, sitä vaikeampi makuja on erottaa toisistaan."
-   },
-   {
-    "h": "Ostaminen ja käytöstavat",
-    "p": "Suuren pakkauksen sijaan pieni pakkaus, jonka voit hauduttaa uudelleen kotona, on turvallisempi valinta. Katso tapahtumahinnan lisäksi sadonkorjuun ajankohta ja säilytyskunto. Kiitä osastoa maistelun jälkeen, ja ruuhkaisilla osastoilla tilan tekeminen seuraavalle kävijälle tekee näyttelystä miellyttävämmän kaikille."
-   }
-  ],
-  "fr": [
-   {
-    "h": "Ce que vous y trouverez",
-    "p": "Dans un salon du thé, vous pouvez rencontrer en un seul lieu des thés en feuilles de nombreuses régions, des ustensiles à thé, des aliments au thé et des programmes culturels. De nombreux stands infusent des thés de régions difficiles à rencontrer, si bien que vous pouvez comparer plusieurs thés en peu de temps. Parler directement avec les producteurs de la récolte et de la fabrication est un autre grand plaisir d'un salon."
-   },
-   {
-    "h": "Ordre de dégustation et notes",
-    "p": "Commencez par les thés verts et blancs délicats, puis passez à l'oolong, au thé noir et aux thés sombres, afin que les arômes précédents ne masquent pas les suivants. Buvez souvent de l'eau et notez tout de suite le nom, l'origine et le prix des thés que vous aimez. De petites gorgées suffisent ; plus vous buvez, plus les saveurs sont difficiles à distinguer."
-   },
-   {
-    "h": "Achats et bonnes manières",
-    "p": "Plutôt qu'un grand paquet d'un coup, un petit paquet à infuser à nouveau à la maison est plus sûr. Regardez au-delà du prix de l'événement et vérifiez ensemble la date de récolte et l'état de conservation. Remerciez le stand après la dégustation et, aux stands bondés, faire de la place au visiteur suivant rend le salon plus agréable pour tout le monde."
-   }
-  ],
-  "hi": [
-   {
-    "h": "आपको क्या मिलेगा",
-    "p": "चाय एक्सपो में आप एक ही स्थान पर कई क्षेत्रों की पत्ती वाली चाय, चाय के बर्तन, चाय से बने खाद्य पदार्थ और सांस्कृतिक कार्यक्रम देख सकते हैं। कई स्टॉल ऐसे क्षेत्रों की चाय बनाते हैं जिनसे मिलना कठिन होता है, इसलिए आप कम समय में कई चायों की तुलना कर सकते हैं। उत्पादकों से फसल और प्रसंस्करण के बारे में सीधे बात करना एक्सपो का एक और बड़ा आनंद है।"
-   },
-   {
-    "h": "चखने का क्रम और नोट्स",
-    "p": "नाज़ुक हरी और सफेद चाय से शुरुआत करें, फिर ऊलोंग, काली और गहरी चाय की ओर बढ़ें, ताकि पहले की सुगंध बाद वाली को न छिपाए। अक्सर पानी पिएँ, और जो चाय आपको पसंद आए, उसका नाम, मूल स्थान और कीमत तुरंत नोट कर लें। छोटे घूँट ही पर्याप्त हैं; जितना अधिक आप पिएँगे, स्वादों में अंतर करना उतना ही कठिन होगा।"
-   },
-   {
-    "h": "खरीदारी और शिष्टाचार",
-    "p": "एक बार में बड़े पैकेट के बजाय, घर पर फिर से बनाने के लिए छोटा पैकेट अधिक सुरक्षित है। आयोजन की कीमत से आगे देखें और फसल की तारीख व भंडारण की स्थिति एक साथ जाँचें। चखने के बाद स्टॉल को धन्यवाद दें, और भीड़ वाले स्टॉलों पर अगले आगंतुक के लिए जगह बनाना एक्सपो को सभी के लिए अधिक आनंददायक बनाता है।"
-   }
-  ],
-  "ind": [
-   {
-    "h": "Apa yang akan Anda temukan",
-    "p": "Di pameran teh, Anda dapat menjumpai teh daun dari banyak daerah, peralatan teh, makanan teh, dan program budaya di satu tempat. Banyak stan menyeduh teh dari daerah yang sulit dijumpai, sehingga Anda dapat membandingkan beberapa teh dalam waktu singkat. Berbicara langsung dengan produsen tentang panen dan pengolahan adalah kesenangan besar lainnya dari sebuah pameran."
-   },
-   {
-    "h": "Urutan mencicipi dan catatan",
-    "p": "Mulailah dengan teh hijau dan putih yang lembut, lalu beralih ke oolong, teh hitam, dan teh gelap, agar aroma sebelumnya tidak menutupi aroma berikutnya. Minumlah air sering-sering, dan catat segera nama, asal, dan harga teh yang Anda sukai. Tegukan kecil sudah cukup; semakin banyak Anda minum, semakin sulit membedakan rasa."
-   },
-   {
-    "h": "Membeli dan sopan santun",
-    "p": "Daripada kemasan besar sekaligus, kemasan kecil untuk diseduh lagi di rumah lebih aman. Lihatlah melampaui harga acara dan periksa tanggal panen serta kondisi penyimpanan bersama-sama. Ucapkan terima kasih kepada stan setelah mencicipi, dan di stan yang ramai, memberi ruang bagi pengunjung berikutnya membuat pameran lebih menyenangkan bagi semua orang."
-   }
-  ],
-  "it": [
-   {
-    "h": "Cosa troverete",
-    "p": "In un'esposizione del tè potete incontrare in un unico luogo tè in foglia di molte regioni, utensili per il tè, alimenti a base di tè e programmi culturali. Molti stand preparano tè di regioni difficili da incontrare, così potete confrontare diversi tè in poco tempo. Parlare direttamente con i produttori della raccolta e della lavorazione è un altro grande piacere di un'esposizione."
-   },
-   {
-    "h": "Ordine di assaggio e appunti",
-    "p": "Iniziate con tè verdi e bianchi delicati, poi passate a oolong, tè neri e tè scuri, in modo che gli aromi precedenti non mascherino quelli successivi. Bevete spesso acqua e annotate subito nome, origine e prezzo dei tè che vi piacciono. Piccoli sorsi bastano; più bevete, più è difficile distinguere i sapori."
-   },
-   {
-    "h": "Acquisto e buone maniere",
-    "p": "Piuttosto che una confezione grande in una volta, una confezione piccola da preparare di nuovo a casa è più sicura. Guardate oltre il prezzo dell'evento e controllate insieme la data di raccolta e le condizioni di conservazione. Ringraziate lo stand dopo l'assaggio e, negli stand affollati, fare spazio al visitatore successivo rende l'esposizione più piacevole per tutti."
-   }
-  ],
-  "ja": [
-   {
-    "h": "出会えるもの",
-    "p": "お茶の博覧会では、多くの産地の葉茶、茶器、お茶を使った食品、文化プログラムに一か所で出会えます。普段出会いにくい産地のお茶を淹れてくれるブースが多く、短い時間で複数のお茶を比べられます。生産者と直接話して収穫や製茶について聞くことも、博覧会の大きな楽しみです。"
-   },
-   {
-    "h": "試飲の順序と記録",
-    "p": "繊細な緑茶と白茶から始め、次に烏龍茶、紅茶、黒茶へ進むと、前の香りが後の香りを隠しにくくなります。水をこまめに飲み、気に入ったお茶は名前、産地、価格をすぐに記録しましょう。少しずつ味わえば十分で、飲むほど味の区別は難しくなります。"
-   },
-   {
-    "h": "購入とマナー",
-    "p": "一度に大きなパックを買うより、家で再び淹れられる小さいパックの方が安全です。イベント価格だけでなく、収穫日と保存状態も一緒に確認しましょう。試飲の後はブースに感謝を伝え、混雑したブースでは次の来場者のために場所を空けることで、博覧会はみんなにとってより楽しいものになります。"
-   }
-  ],
-  "km": [
-   {
-    "h": "អ្វីដែលអ្នកនឹងឃើញ",
-    "p": "នៅពិព័រណ៍តែ អ្នកអាចជួបតែស្លឹកពីតំបន់ជាច្រើន ឧបករណ៍តែ អាហារធ្វើពីតែ និងកម្មវិធីវប្បធម៌នៅកន្លែងតែមួយ។ ស្តង់ជាច្រើនឆុងតែពីតំបន់ដែលពិបាកជួប ដូច្នេះអ្នកអាចប្រៀបធៀបតែជាច្រើនក្នុងពេលខ្លី។ ការនិយាយដោយផ្ទាល់ជាមួយអ្នកផលិតអំពីការប្រមូលផល និងការផលិត គឺជាសេចក្តីរីករាយធំមួយទៀតនៃពិព័រណ៍។"
-   },
-   {
-    "h": "លំដាប់ភ្លក់ និងកំណត់ត្រា",
-    "p": "ចាប់ផ្តើមដោយតែបៃតង និងតែសដែលមានក្លិនស្រទន់ បន្ទាប់មកបន្តទៅតែអ៊ូឡុង តែខ្មៅ និងតែងងឹត ដើម្បីកុំឱ្យក្លិនមុនៗបិទបាំងក្លិនក្រោយៗ។ ផឹកទឹកឱ្យបានញឹកញាប់ ហើយកត់ឈ្មោះ ប្រភព និងតម្លៃតែដែលអ្នកចូលចិត្តភ្លាមៗ។ ការក្រេបបន្តិចៗគឺគ្រប់គ្រាន់ហើយ; អ្នកផឹកកាន់តែច្រើន រសជាតិកាន់តែពិបាកបែងចែក។"
-   },
-   {
-    "h": "ការទិញ និងសុជីវធម៌",
-    "p": "ជំនួសឱ្យកញ្ចប់ធំក្នុងពេលតែមួយ កញ្ចប់តូចសម្រាប់ឆុងម្តងទៀតនៅផ្ទះ គឺមានសុវត្ថិភាពជាង។ សូមមើលលើសពីតម្លៃព្រឹត្តិការណ៍ ហើយពិនិត្យថ្ងៃប្រមូលផល និងស្ថានភាពរក្សាទុកជាមួយគ្នា។ សូមអរគុណស្តង់បន្ទាប់ពីភ្លក់ ហើយនៅស្តង់ដែលមានមនុស្សច្រើន ការផ្តល់កន្លែងដល់អ្នកទស្សនាបន្ទាប់ ធ្វើឱ្យពិព័រណ៍រីករាយជាងមុនសម្រាប់មនុស្សគ្រប់គ្នា។"
-   }
-  ],
-  "ko": [
-   {
-    "h": "박람회에서 만나는 것",
-    "p": "차 박람회에서는 산지별 잎차와 다구, 차를 활용한 식품과 문화 프로그램을 한자리에서 만날 수 있습니다. 평소 접하기 어려운 산지의 차를 직접 우려 주는 부스가 많아, 짧은 시간에 여러 차의 차이를 비교하기 좋습니다. 생산자와 직접 이야기하며 수확과 제다를 들을 수 있는 것도 박람회의 큰 즐거움입니다."
-   },
-   {
-    "h": "시음 순서와 기록",
-    "p": "향이 섬세한 녹차·백차부터 시작해 우롱차, 홍차, 흑차 순으로 맛보면 앞 차의 향에 가려지는 일이 줄어듭니다. 물을 자주 마시고, 마음에 든 차는 이름과 산지, 가격을 바로 기록해 두세요. 시음은 조금씩만 해도 충분하며, 많이 마실수록 맛을 가리기 어려워집니다."
-   },
-   {
-    "h": "구매와 예절",
-    "p": "처음부터 큰 포장을 사기보다 작은 포장으로 집에서 다시 우려 보는 편이 안전합니다. 행사 가격만 보지 말고 수확 시기와 보관 상태를 함께 확인하세요. 시음 뒤에는 감사 인사를 전하고, 붐비는 부스에서는 다음 사람을 위해 자리를 비켜 주는 배려가 박람회를 더 즐겁게 만듭니다."
-   }
-  ],
-  "mn": [
-   {
-    "h": "Юу олж болох вэ",
-    "p": "Цайны үзэсгэлэнд олон бүс нутгийн навчин цай, цайны хэрэгсэл, цайтай хоол болон соёлын хөтөлбөрийг нэг дор үзэж болно. Олон лангуу ховор тааралддаг бүс нутгийн цайг нэрдэг тул богино хугацаанд хэд хэдэн цайг харьцуулж болно. Үйлдвэрлэгчидтэй хураалт, боловсруулалтын талаар шууд ярилцах нь үзэсгэлэнгийн өөр нэгэн том таашаал юм."
-   },
-   {
-    "h": "Амталгааны дарааллал ба тэмдэглэл",
-    "p": "Зөөлөн ногоон, цагаан цайнаас эхлээд улун, хар, бараан цай руу шилжээрэй, ингэснээр өмнөх үнэр дараагийнхийг дарахгүй. Ус ойр ойрхон ууж, таалагдсан цайныхаа нэр, гарал үүсэл, үнийг тэр даруй тэмдэглээрэй. Бага багаар балгах нь хангалттай; их уух тусам амтыг ялгахад хэцүү болдог."
-   },
-   {
-    "h": "Худалдан авалт ба ёс зүй",
-    "p": "Нэг дор том савлагаа авахаас илүү гэртээ дахин нэрэх жижиг савлагаа нь аюулгүй. Үзэсгэлэнгийн үнээс гадна хураалтын огноо, хадгалалтын байдлыг хамтад нь шалгаарай. Амталгааны дараа лангуунд талархаж, хүн ихтэй лангуунд дараагийн зочдод зай гаргаж өгөх нь үзэсгэлэнг хүн бүрт илүү таатай болгодог."
-   }
-  ],
-  "ms": [
-   {
-    "h": "Apa yang akan anda temui",
-    "p": "Di ekspo teh, anda boleh menemui teh daun dari banyak kawasan, peralatan teh, makanan teh dan program budaya di satu tempat. Banyak gerai membancuh teh dari kawasan yang sukar ditemui, jadi anda boleh membandingkan beberapa teh dalam masa yang singkat. Berbual terus dengan pengeluar tentang tuaian dan pemprosesan ialah satu lagi keseronokan besar di ekspo."
-   },
-   {
-    "h": "Urutan merasa dan nota",
-    "p": "Mulakan dengan teh hijau dan putih yang halus, kemudian beralih kepada oolong, teh hitam dan teh gelap, supaya aroma terdahulu tidak menenggelamkan aroma kemudian. Minum air dengan kerap, dan catat nama, asal usul dan harga teh yang anda suka dengan segera. Tegukan kecil sudah mencukupi; semakin banyak anda minum, semakin sukar membezakan rasa."
-   },
-   {
-    "h": "Pembelian dan adab",
-    "p": "Berbanding pek besar sekaligus, pek kecil untuk dibancuh semula di rumah adalah lebih selamat. Lihat melangkaui harga acara dan semak tarikh tuaian serta keadaan penyimpanan bersama-sama. Ucapkan terima kasih kepada gerai selepas merasa, dan di gerai yang sesak, memberi ruang kepada pengunjung seterusnya menjadikan ekspo lebih menyeronokkan untuk semua orang."
-   }
-  ],
-  "my": [
-   {
-    "h": "တွေ့နိုင်သည်များ",
-    "p": "လက်ဖက်ရည် ပြပွဲတွင် ဒေသအမျိုးမျိုးမှ အရွက် လက်ဖက်ရည်၊ လက်ဖက်ရည် အသုံးအဆောင်၊ လက်ဖက်ရည်ဖြင့် ပြုလုပ်သော အစားအစာနှင့် ယဉ်ကျေးမှု အစီအစဉ်များကို တစ်နေရာတည်းတွင် တွေ့နိုင်သည်။ ဆိုင်ခန်းများစွာသည် တွေ့ရခဲသော ဒေသများမှ လက်ဖက်ရည်ကို ဖျော်ပေးသောကြောင့် အချိန်တိုအတွင်း လက်ဖက်ရည် အမျိုးမျိုးကို နှိုင်းယှဉ်နိုင်သည်။ ထုတ်လုပ်သူများနှင့် ခူးဆွတ်မှုနှင့် ပြုလုပ်မှုအကြောင်း တိုက်ရိုက် စကားပြောခြင်းသည်လည်း ပြပွဲ၏ ကြီးမားသော ပျော်ရွှင်မှုတစ်ခုဖြစ်သည်။"
-   },
-   {
-    "h": "မြည်းစမ်းမှု အစီအစဉ်နှင့် မှတ်စုများ",
-    "p": "သိမ်မွေ့သော လက်ဖက်စိမ်းနှင့် လက်ဖက်ဖြူမှ စတင်ပြီး အူလုံ၊ လက်ဖက်မည်း၊ လက်ဖက်နက်သို့ ဆက်သွားပါ၊ သို့မှသာ အစောပိုင်း ရနံ့များက နောက်ပိုင်း ရနံ့များကို မဖုံးကွယ်နိုင်ပါ။ ရေ မကြာခဏ သောက်ပြီး နှစ်သက်သော လက်ဖက်ရည်၏ အမည်၊ မူလဒေသနှင့် စျေးနှုန်းကို ချက်ချင်း မှတ်သားပါ။ အနည်းငယ် မြည်းရုံဖြင့် လုံလောက်သည်; များများ သောက်လေလေ အရသာများကို ခွဲခြားရန် ခက်ခဲလေလေ ဖြစ်သည်။"
-   },
-   {
-    "h": "ဝယ်ယူမှုနှင့် ကျင့်ဝတ်",
-    "p": "တစ်ကြိမ်တည်း ထုပ်ပိုးမှု အကြီးကြီး ဝယ်ခြင်းထက် အိမ်တွင် ပြန်ဖျော်ရန် ထုပ်ပိုးမှု အသေးသည် ပိုမို လုံခြုံသည်။ ပွဲတော် စျေးနှုန်းကိုသာမက ခူးဆွတ်ရက်နှင့် သိမ်းဆည်းမှု အခြေအနေကိုပါ အတူ စစ်ဆေးပါ။ မြည်းစမ်းပြီးနောက် ဆိုင်ခန်းကို ကျေးဇူးတင်ပြီး လူစည်ကားသော ဆိုင်ခန်းများတွင် နောက်ဧည့်သည်အတွက် နေရာ ဖယ်ပေးခြင်းက ပြပွဲကို လူတိုင်းအတွက် ပိုမို ပျော်ရွှင်ဖွယ် ဖြစ်စေသည်။"
-   }
-  ],
-  "nl": [
-   {
-    "h": "Wat u zult vinden",
-    "p": "Op een theebeurs kunt u bladthee uit vele regio's, theegerei, theevoedsel en culturele programma's op één plaats tegenkomen. Veel stands zetten thee uit regio's die moeilijk te vinden zijn, zodat u in korte tijd verschillende theeën kunt vergelijken. Rechtstreeks met producenten praten over oogst en verwerking is een ander groot genoegen van een beurs."
-   },
-   {
-    "h": "Proefvolgorde en aantekeningen",
-    "p": "Begin met delicate groene en witte theeën en ga daarna over op oolong, zwarte thee en donkere theeën, zodat eerdere aroma's latere niet maskeren. Drink vaak water en noteer meteen de naam, herkomst en prijs van theeën die u lekker vindt. Kleine slokjes zijn voldoende; hoe meer u drinkt, hoe moeilijker smaken te onderscheiden zijn."
-   },
-   {
-    "h": "Kopen en manieren",
-    "p": "In plaats van meteen een groot pak is een klein pak om thuis opnieuw te zetten veiliger. Kijk verder dan de beursprijs en controleer ook de oogstdatum en bewaarconditie. Bedank de stand na het proeven, en bij drukke stands maakt ruimte maken voor de volgende bezoeker de beurs voor iedereen aangenamer."
-   }
-  ],
-  "pl": [
-   {
-    "h": "Co tam znajdziesz",
-    "p": "Na targach herbaty możesz w jednym miejscu spotkać herbaty liściaste z wielu regionów, naczynia do herbaty, żywność herbacianą i programy kulturalne. Wiele stoisk parzy herbaty z regionów trudnych do napotkania, więc w krótkim czasie możesz porównać kilka herbat. Bezpośrednia rozmowa z producentami o zbiorach i przetwarzaniu to kolejna wielka przyjemność targów."
-   },
-   {
-    "h": "Kolejność degustacji i notatki",
-    "p": "Zacznij od delikatnych herbat zielonych i białych, a potem przejdź do oolong, herbaty czarnej i herbat ciemnych, aby wcześniejsze aromaty nie maskowały późniejszych. Pij często wodę i od razu notuj nazwę, pochodzenie i cenę herbat, które Ci się podobają. Małe łyki wystarczą; im więcej pijesz, tym trudniej rozróżnić smaki."
-   },
-   {
-    "h": "Zakupy i maniery",
-    "p": "Zamiast od razu dużego opakowania bezpieczniejsze jest małe opakowanie do ponownego zaparzenia w domu. Spójrz poza cenę targową i sprawdź także datę zbioru oraz warunki przechowywania. Podziękuj stoisku po degustacji, a przy zatłoczonych stoiskach ustąpienie miejsca kolejnemu gościowi sprawia, że targi są przyjemniejsze dla wszystkich."
-   }
-  ],
-  "pt": [
-   {
-    "h": "O que vai encontrar",
-    "p": "Numa feira de chá, pode encontrar chás de folhas de muitas regiões, utensílios de chá, alimentos à base de chá e programas culturais num só lugar. Muitos expositores preparam chás de regiões difíceis de encontrar, pelo que pode comparar vários chás em pouco tempo. Falar diretamente com os produtores sobre a colheita e o processamento é outro grande prazer de uma feira."
-   },
-   {
-    "h": "Ordem de prova e notas",
-    "p": "Comece pelos chás verdes e brancos delicados e avance depois para o oolong, o chá preto e os chás escuros, para que os aromas anteriores não mascarem os seguintes. Beba água com frequência e anote de imediato o nome, a origem e o preço dos chás de que gostar. Pequenos goles são suficientes; quanto mais beber, mais difícil será distinguir os sabores."
-   },
-   {
-    "h": "Compra e boas maneiras",
-    "p": "Em vez de uma embalagem grande de uma só vez, uma embalagem pequena para preparar novamente em casa é mais segura. Veja além do preço da feira e verifique também a data de colheita e as condições de armazenamento. Agradeça ao expositor depois da prova e, nos espaços lotados, dar lugar ao visitante seguinte torna a feira mais agradável para todos."
-   }
-  ],
-  "ru": [
-   {
-    "h": "Что вы найдёте",
-    "p": "На чайной выставке можно в одном месте встретить листовые чаи из многих регионов, чайную утварь, чайные продукты и культурные программы. Многие стенды заваривают чаи из регионов, с которыми трудно встретиться, поэтому можно сравнить несколько чаёв за короткое время. Разговор напрямую с производителями о сборе и обработке — ещё одно большое удовольствие выставки."
-   },
-   {
-    "h": "Порядок дегустации и заметки",
-    "p": "Начните с деликатных зелёных и белых чаёв, затем переходите к улуну, чёрным и тёмным чаям, чтобы ранние ароматы не маскировали поздние. Часто пейте воду и сразу записывайте название, происхождение и цену понравившихся чаёв. Маленьких глотков достаточно; чем больше вы пьёте, тем труднее различать вкусы."
-   },
-   {
-    "h": "Покупка и манеры",
-    "p": "Вместо большой упаковки сразу маленькая упаковка, чтобы заварить снова дома, безопаснее. Смотрите не только на цену мероприятия и проверяйте вместе дату сбора и условия хранения. Поблагодарите стенд после дегустации, а у переполненных стендов освобождение места для следующего посетителя делает выставку приятнее для всех."
-   }
-  ],
-  "sv": [
-   {
-    "h": "Vad du kommer att hitta",
-    "p": "På en temässa kan du möta bladte från många regioner, teutrustning, temat och kulturprogram på en plats. Många montrar brygger te från regioner som är svåra att stöta på, så du kan jämföra flera teer på kort tid. Att tala direkt med producenter om skörd och bearbetning är en annan stor glädje med en mässa."
-   },
-   {
-    "h": "Provsmakningsordning och anteckningar",
-    "p": "Börja med delikata gröna och vita teer och gå sedan vidare till oolong, svart te och mörka teer, så att tidigare aromer inte döljer de senare. Drick vatten ofta och anteckna genast namn, ursprung och pris på teer du tycker om. Små klunkar räcker; ju mer du dricker, desto svårare blir det att skilja smakerna åt."
-   },
-   {
-    "h": "Köp och gott uppförande",
-    "p": "I stället för en stor förpackning på en gång är en liten förpackning att brygga igen hemma säkrare. Se bortom mässpriset och kontrollera också skördedatumet och förvaringsförhållandena. Tacka montern efter provsmakningen, och vid trånga montrar gör det mässan trevligare för alla att ge plats åt nästa besökare."
-   }
-  ],
-  "th": [
-   {
-    "h": "สิ่งที่คุณจะพบ",
-    "p": "ในงานแสดงชา คุณสามารถพบชาใบจากหลายภูมิภาค อุปกรณ์ชา อาหารจากชา และโปรแกรมวัฒนธรรมในที่เดียว บูธจำนวนมากชงชาจากภูมิภาคที่พบได้ยาก คุณจึงเปรียบเทียบชาหลายชนิดได้ในเวลาสั้น ๆ การพูดคุยกับผู้ผลิตโดยตรงเกี่ยวกับการเก็บเกี่ยวและการแปรรูปเป็นความเพลิดเพลินอีกอย่างของงานแสดง"
-   },
-   {
-    "h": "ลำดับการชิมและการจดบันทึก",
-    "p": "เริ่มด้วยชาเขียวและชาขาวที่ละเอียดอ่อน จากนั้นไปสู่ชาอู่หลง ชาดำ และชาเข้ม เพื่อให้กลิ่นก่อนหน้าไม่บดบังกลิ่นภายหลัง ดื่มน้ำบ่อย ๆ และจดชื่อ แหล่งกำเนิด และราคาของชาที่คุณชอบทันที จิบเพียงเล็กน้อยก็เพียงพอ ยิ่งดื่มมากยิ่งแยกรสชาติได้ยาก"
-   },
-   {
-    "h": "การซื้อและมารยาท",
-    "p": "แทนที่จะซื้อซองใหญ่ในครั้งเดียว ซองเล็กสำหรับชงอีกครั้งที่บ้านปลอดภัยกว่า มองข้ามราคางานและตรวจสอบวันที่เก็บเกี่ยวและสภาพการเก็บรักษาพร้อมกัน ขอบคุณบูธหลังการชิม และที่บูธที่แออัด การเปิดพื้นที่ให้ผู้เยี่ยมชมคนต่อไปทำให้งานแสดงเพลิดเพลินยิ่งขึ้นสำหรับทุกคน"
-   }
-  ],
-  "tur": [
-   {
-    "h": "Neler bulacaksınız",
-    "p": "Bir çay fuarında birçok bölgeden yaprak çayları, çay gereçlerini, çaylı yiyecekleri ve kültürel programları tek bir yerde bulabilirsiniz. Birçok stant, karşılaşılması zor bölgelerin çaylarını demler, böylece kısa sürede birkaç çayı karşılaştırabilirsiniz. Üreticilerle hasat ve işleme hakkında doğrudan konuşmak, bir fuarın bir diğer büyük keyfidir."
-   },
-   {
-    "h": "Tadım sırası ve notlar",
-    "p": "Hassas yeşil ve beyaz çaylarla başlayın, ardından oolong, siyah ve koyu çaylara geçin, böylece önceki aromalar sonrakileri maskelemez. Sık sık su için ve beğendiğiniz çayların adını, kökenini ve fiyatını hemen not edin. Küçük yudumlar yeterlidir; ne kadar çok içerseniz lezzetleri ayırt etmek o kadar zorlaşır."
-   },
-   {
-    "h": "Satın alma ve görgü",
-    "p": "Bir seferde büyük bir paket yerine, evde yeniden demlemek için küçük bir paket daha güvenlidir. Etkinlik fiyatının ötesine bakın ve hasat tarihi ile saklama durumunu birlikte kontrol edin. Tadımdan sonra standa teşekkür edin ve kalabalık stantlarda bir sonraki ziyaretçiye yer açmak fuarı herkes için daha keyifli hale getirir."
-   }
-  ],
-  "vi": [
-   {
-    "h": "Những gì bạn sẽ thấy",
-    "p": "Tại một hội chợ trà, bạn có thể gặp trà lá từ nhiều vùng, trà cụ, thực phẩm từ trà và các chương trình văn hóa tại cùng một nơi. Nhiều gian hàng pha những loại trà từ các vùng khó tiếp cận, vì vậy bạn có thể so sánh nhiều loại trà trong thời gian ngắn. Trò chuyện trực tiếp với nhà sản xuất về việc thu hái và chế biến là một niềm vui lớn khác của hội chợ."
-   },
-   {
-    "h": "Thứ tự nếm và ghi chép",
-    "p": "Hãy bắt đầu với trà xanh và trà trắng tinh tế, sau đó chuyển sang trà ô long, trà đen và hắc trà, để hương thơm của trà trước không che lấp trà sau. Uống nước thường xuyên, và ghi ngay tên, nguồn gốc và giá của những loại trà bạn thích. Chỉ nhấp từng ngụm nhỏ là đủ; uống càng nhiều, càng khó phân biệt hương vị."
-   },
-   {
-    "h": "Mua sắm và phép lịch sự",
-    "p": "Thay vì mua ngay một gói lớn, một gói nhỏ để pha lại ở nhà sẽ an toàn hơn. Hãy nhìn xa hơn giá khuyến mãi tại sự kiện và kiểm tra cả ngày thu hái lẫn điều kiện bảo quản. Cảm ơn gian hàng sau khi nếm thử, và tại những gian hàng đông người, việc nhường chỗ cho khách tiếp theo sẽ khiến hội chợ thú vị hơn cho mọi người."
-   }
-  ],
-  "zh-CN": [
-   {
-    "h": "在博览会上能遇见什么",
-    "p": "在茶博会上，可以在一处遇见各产地的叶茶与茶具、用茶制作的食品和文化活动。许多展位会现场冲泡平时难得一见的产地茶，短时间内就能比较多款茶的差异。能直接与生产者交谈、听他们讲采摘与制茶，也是茶博会的一大乐趣。"
-   },
-   {
-    "h": "品饮顺序与记录",
-    "p": "从香气细腻的绿茶、白茶开始，再依次品乌龙茶、红茶、黑茶，就不容易被前一款茶的香气遮盖。常喝水，遇到喜欢的茶，立刻记下名称、产地与价格。小口品饮就足够了，喝得越多，越难分辨滋味。"
-   },
-   {
-    "h": "购买与礼仪",
-    "p": "与其一开始就买大包装，不如先买小包装回家再泡一次更稳妥。不要只看活动价，也要一起确认采摘时间与保存状态。品饮后道一声谢，在拥挤的展位为下一位客人让出位置，会让茶博会更愉快。"
-   }
-  ]
- },
- "cat": "basics",
- "id": "basics-tea-expo",
- "img": "images/culture/basics-tea-expo.svg",
- "imgCredit": "Source: TEAKIPEDIA",
- "related": [],
- "summary": {
-  "ar": "ما الذي تبحث عنه في معرض للشاي، وبأي ترتيب تتذوق، وكيف تشتري بشكل جيد.",
-  "da": "Hvad du skal se efter på en temesse, i hvilken rækkefølge du bør smage, og hvordan du køber godt.",
-  "de": "Worauf man auf einer Tee-Expo achten sollte, in welcher Reihenfolge man probiert und wie man gut kauft.",
-  "en": "What to look for at a tea expo, in what order to taste, and how to buy well.",
-  "es": "Qué buscar en una feria del té, en qué orden catar y cómo comprar bien.",
-  "fi": "Mitä teenäyttelyssä kannattaa etsiä, missä järjestyksessä maistella ja miten ostaa hyvin.",
-  "fr": "Que chercher dans un salon du thé, dans quel ordre déguster et comment bien acheter.",
-  "hi": "चाय एक्सपो में क्या देखें, किस क्रम में चखें, और अच्छी तरह कैसे खरीदें।",
-  "ind": "Apa yang perlu dicari di pameran teh, dalam urutan apa mencicipi, dan bagaimana membeli dengan baik.",
-  "it": "Cosa cercare in un'esposizione del tè, in quale ordine assaggiare e come acquistare bene.",
-  "ja": "お茶の博覧会で何を見て、どの順序で試飲し、どう買うとよいかをまとめました。",
-  "km": "អ្វីដែលត្រូវរកមើលនៅពិព័រណ៍តែ លំដាប់ភ្លក់ និងរបៀបទិញឱ្យបានល្អ។",
-  "ko": "차 박람회에서 무엇을 보고, 어떤 순서로 시음하고, 어떻게 사면 좋은지 정리했습니다.",
-  "mn": "Цайны үзэсгэлэнд юуг хайх, ямар дарааллаар амтлах, хэрхэн сайн худалдан авах талаар.",
-  "ms": "Apa yang perlu dicari di ekspo teh, urutan merasa, dan cara membeli dengan baik.",
-  "my": "လက်ဖက်ရည် ပြပွဲတွင် မည်သည်ကို ရှာဖွေရမည်၊ မည်သည့် အစီအစဉ်ဖြင့် မြည်းစမ်းရမည်နှင့် မည်သို့ ကောင်းစွာ ဝယ်ယူရမည်နည်း။",
-  "nl": "Waar u op een theebeurs op moet letten, in welke volgorde u proeft en hoe u goed koopt.",
-  "pl": "Czego szukać na targach herbaty, w jakiej kolejności degustować i jak dobrze kupować.",
-  "pt": "O que procurar numa feira de chá, em que ordem provar e como comprar bem.",
-  "ru": "Что искать на чайной выставке, в каком порядке дегустировать и как покупать хорошо.",
-  "sv": "Vad du ska leta efter på en temässa, i vilken ordning du ska smaka och hur du köper väl.",
-  "th": "สิ่งที่ควรมองหาในงานแสดงชา ลำดับการชิม และวิธีซื้ออย่างดี",
-  "tur": "Bir çay fuarında neye bakılacağı, hangi sırayla tadılacağı ve nasıl iyi satın alınacağı.",
-  "vi": "Nên tìm gì tại hội chợ trà, nếm theo thứ tự nào và mua sắm sao cho hợp lý.",
-  "zh-CN": "梳理在茶博会上看什么、按什么顺序品饮、怎样购买更合适。"
- },
- "title": {
-  "ar": "الاستمتاع بمعرض الشاي — من التذوق إلى الشراء",
-  "da": "Nyd en temesse — Fra smagning til køb",
-  "de": "Eine Tee-Expo genießen — Vom Probieren bis zum Kaufen",
-  "en": "Enjoying a Tea Expo — From Tasting to Buying",
-  "es": "Disfrutar una feria del té — De la cata a la compra",
-  "fi": "Teenäyttelystä nauttiminen — maistelusta ostamiseen",
-  "fr": "Profiter d'un salon du thé — De la dégustation à l'achat",
-  "hi": "चाय एक्सपो का आनंद — चखने से खरीदारी तक",
-  "ind": "Menikmati Pameran Teh — Dari Mencicipi hingga Membeli",
-  "it": "Godersi un'esposizione del tè — Dall'assaggio all'acquisto",
-  "ja": "お茶の博覧会の楽しみ方 — 試飲から購入まで",
-  "km": "ការរីករាយជាមួយពិព័រណ៍តែ — ពីការភ្លក់ដល់ការទិញ",
-  "ko": "차 박람회 즐기는 법 — 시음부터 구매까지",
-  "mn": "Цайны үзэсгэлэнгээс таашаал авах нь — амталгаанаас худалдан авалт хүртэл",
-  "ms": "Menikmati Ekspo Teh — Dari Merasa hingga Membeli",
-  "my": "လက်ဖက်ရည် ပြပွဲကို ခံစားခြင်း — မြည်းစမ်းမှုမှ ဝယ်ယူမှုအထိ",
-  "nl": "Genieten van een theebeurs — Van proeven tot kopen",
-  "pl": "Korzystanie z targów herbaty — Od degustacji do zakupu",
-  "pt": "Aproveitar uma feira de chá — Da prova à compra",
-  "ru": "Как наслаждаться чайной выставкой — от дегустации до покупки",
-  "sv": "Njut av en temässa — Från provsmakning till köp",
-  "th": "การเพลิดเพลินกับงานแสดงชา — จากการชิมถึงการซื้อ",
-  "tur": "Bir Çay Fuarının Keyfini Çıkarmak — Tadımdan Satın Almaya",
-  "vi": "Thưởng thức hội chợ trà — Từ nếm thử đến mua sắm",
-  "zh-CN": "逛茶博会的方法——从品饮到购买"
- }
-},
-{
- "body": {
-  "ar": [
-   {
-    "h": "الاسم والأصول",
-    "p": "الكومبوتشا ليست شايًا يُحضَّر من الأوراق للشرب الفوري، بل شاي أسود أو أخضر محلّى تخمّره مزرعة تكافلية من الخمائر وبكتيريا حمض الخليك. وغالبًا ما يُوضع أصلها في شمال شرق الصين أو حول بحر بوهاي، غير أن الوثائق المبكرة أضعف من أن تسمح بتحديد تاريخ. والأقوال بأنها كانت تُشرب نحو عام 220 قبل الميلاد يُفضَّل قراءتها بوصفها تقليدًا لاحقًا تكرر في الروايات العامة، لا بداية موثقة. أما التسلسل الأوضح فهو ظهورها في الكتابات الأوروبية بحلول منتصف القرن التاسع عشر، وانتشارها عبر روسيا وأوروبا الشرقية وألمانيا في أوائل القرن العشرين، ورواج تحضيرها منزليًا في اليابان بعد صدور كتاب شعبي عام 1974. واليوم تتعايش المنتجات المعبأة في زجاجات والتخمير المنزلي، وتُعرِّف سلالة المزرعة وطريقة الإنتاج المنتج أكثر مما يفعل أي مكان أصل واحد. وكثيرًا ما يُقال إن الاسم اختلط بالكومبو-تشا الياباني، وهو شاي عشب البحر؛ أما قصة أن طبيبًا يدعى كومبو قدّم الشاي إلى إمبراطور ياباني عام 414 ميلادية فينبغي قراءتها بوصفها تقليدًا لا تاريخًا موثقًا."
-   },
-   {
-    "h": "بيئة التخمير",
-    "p": "بالنسبة إلى الكومبوتشا، تعمل بيئة التخمير بصورة أكثر مباشرة من تربة حديقة الشاي وخصائصها. فأصل الشاي الأساسي ودرجته، وكمية السكر، وطبيعة الماء، والتركيب الميكروبي للمزرعة تشكّل أساس النكهة. ويعرّض فم الوعاء الواسع سطحًا أكبر للأكسجين، فيشجع بكتيريا حمض الخليك ويعمّق الحموضة بسرعة أكبر، بينما تسرّع درجات الحرارة الأعلى أيض الخمائر والبكتيريا معًا. أما الغشاء السليلوزي الذي يتكوّن على السطح فهو بنية تصنعها المزرعة؛ ولا يضمن سمكه وحده الجودة. وفي تخمير ثانٍ بالفاكهة أو الزنجبيل، يخلق أصل المكوّن المضاف ومحتواه من السكر طبقة أخرى. ولذلك يمكن لمنتجات تحمل الاسم نفسه أن تسلك اتجاهات نكهة مختلفة تمامًا بحسب ظروف غرفة التخمير."
-   },
-   {
-    "h": "الرائحة والطعم",
-    "p": "تبدأ الكومبوتشا المخمّرة جيدًا بحموضة تذكّر بخل التفاح، تليها الحلاوة المتبقية ورائحة الشاي الأساسي، بينما يلسع ثاني أكسيد الكربون الفم بخفة. وتميل قاعدة الشاي الأسود إلى إعطاء لون أعمق وانطباع أكثر استدارة، بينما تكون قاعدة الشاي الأخضر أكثر صفاءً وعشبية. وعند إضافة الفاكهة أو الزنجبيل ينتقل مركز الرائحة نحو ذلك المكوّن، ولذلك من الأفضل الحكم أولًا على توازن التخمير الأساسي. فإذا لم يتبقَّ سوى حموضة خل حادة، أو إذا خيّمت الحلاوة بثقل فوقها، فقد مال التخمير أكثر من اللازم في اتجاه واحد. أما العفن المرئي أو الرائحة المتعفنة فليسا أمرًا يُحكم عليه بالتذوق؛ وينبغي التخلص من مثل هذه الدفعة."
-   },
-   {
-    "h": "كيمياء التخمير",
-    "p": "يجمع تخمير الكومبوتشا مرحلتين من الأيض. فتقسم الخمائر السكروز إلى غلوكوز وفركتوز وتحوّلهما إلى إيثانول وثاني أكسيد الكربون؛ ثم تؤكسد بكتيريا حمض الخليك وبكتيريا أخرى الإيثانول إلى أحماض عضوية مثل حمض الخليك وحمض الغلوكونيك. ومع تراكم الأحماض تصبح البيئة أكثر حموضة وتنظّم كلًّا من إيقاع التخمير والمجتمع الميكروبي. ويبقى بعض الكافيين والبوليفينولات من الشاي الأساسي بعد التخمير، لكن كمياتهما تعتمد على المادة الخام والتخفيف. وقد تحتوي المنتجات التجارية على كمية صغيرة من الكحول، وإذا استمر التخمير بعد التعبئة في الزجاجات فقد تتغير الغازية والحموضة وتركيز الكحول جميعًا."
-   },
-   {
-    "h": "التحضير والتقديم والحفظ",
-    "p": "يُبرَّد الشاي الأسود أو الأخضر المحلّى، ويُلقَّح بالمزرعة والسائل البادئ، ويُغطّى بحيث يمر الهواء، ويُخمَّر لعدة أيام. وبمجرد توازن الحموضة والحلاوة يُعبَّأ في زجاجات، أحيانًا مع الفاكهة أو الزنجبيل من أجل تخمير ثانٍ يبني الغازية. وتقاسم المزرعة مع الجيران حتى يستطيع كل منزل مواصلة تخميره الخاص جزء من ثقافة الكومبوتشا، وتنتج المكونات نفسها نكهات مختلفة قليلًا من منزل إلى آخر. تُقدَّم باردة عند 4–8 درجات مئوية وتُفتح الزجاجة ببطء حتى لا تندفع الغازية إلى الخارج؛ وتُحفظ في الثلاجة وتُشرب بعد الفتح بوقت قصير، لأن تركها دافئة يجعل التخمير يستمر وتزداد الحموضة والفوران. ويناسبها الطعام الغني والأطباق الحارة والسلطات، إذ تغسل الحموضة والفوران الدهن. وبوصفها مشروبًا مخمّرًا قد تحتوي على أثر من الكحول، ولذلك يحسن بالأطفال والنساء الحوامل التحقق من الملصق."
-   }
-  ],
-  "da": [
-   {
-    "h": "Navn og oprindelse",
-    "p": "Kombucha er ikke en te brygget af blade til øjeblikkelig drikning, men sødet sort eller grøn te fermenteret af en symbiotisk kultur af gær og eddikesyrebakterier. Dens oprindelse placeres ofte i det nordøstlige Kina eller omkring Bohaihavet, men tidlig dokumentation er for sparsom til at fastslå en dato. Påstande om, at den blev drukket omkring 220 f.Kr., bør bedst læses som en senere tradition, der gentages i generelle fremstillinger, snarere end som en dokumenteret begyndelse. Den klarere rækkefølge er dens fremkomst i europæiske skrifter i midten af det nittende århundrede, dens spredning gennem Rusland, Østeuropa og Tyskland i begyndelsen af det tyvende århundrede og en japansk mode med hjemmebrygning, efter at en populær bog udkom i 1974. I dag eksisterer flaskeprodukter og hjemmefermentering side om side, og kulturens afstamning og produktionsmetoden definerer et produkt mere end noget enkelt oprindelsessted. Navnet siges ofte at være blevet forvekslet med japansk kombu-cha, tangte; en historie om, at en læge ved navn Kombu præsenterede te for en japansk kejser i 414 e.Kr., bør læses som tradition, ikke dokumenteret historie."
-   },
-   {
-    "h": "Fermenteringsmiljøet",
-    "p": "For kombucha virker fermenteringsmiljøet mere direkte end en tehaves terroir. Oprindelsen og kvaliteten af basisteen, mængden af sukker, vandets karakter og kulturens mikrobielle sammensætning danner grundlaget for smagen. En bred beholderåbning udsætter mere overflade for ilt, hvilket fremmer eddikesyrebakterier og fordyber syrligheden hurtigere, mens varmere temperaturer fremskynder stofskiftet hos både gær og bakterier. Celluloseskindet, der dannes på overfladen, er en struktur skabt af kulturen; dets tykkelse alene garanterer ikke kvaliteten. Ved en anden fermentering med frugt eller ingefær skaber oprindelsen og sukkerindholdet i den tilsatte ingrediens endnu et lag. Produkter med samme navn kan derfor bevæge sig i ret forskellige smagsretninger alt efter forholdene i fermenteringsrummet."
-   },
-   {
-    "h": "Duft og smag",
-    "p": "Velfermenteret kombucha begynder med en syrlighed, der minder om æbleeddike, efterfulgt af resterende sødme og duften af basisteen, mens kuldioxid prikker let i munden. En sort tebase giver typisk en dybere farve og rundere fornemmelse, mens en grøn tebase er klarere og mere græsagtig. Når der tilsættes frugt eller ingefær, flytter duftens centrum sig mod den ingrediens, så det er bedst først at bedømme balancen i den primære fermentering. Hvis kun en skarp eddikesyrlighed er tilbage, eller hvis sødmen ligger tungt over den, har fermenteringen hældet for langt til én side. Synlig mug eller en rådden lugt er ikke et spørgsmål om smagsbedømmelse; en sådan portion bør kasseres."
-   },
-   {
-    "h": "Fermenteringens kemi",
-    "p": "Kombuchafermentering forbinder to stofskiftestadier. Gær spalter sakkarose til glukose og fruktose og omdanner dem til ethanol og kuldioxid; eddikesyre- og andre bakterier oxiderer derefter ethanolen til organiske syrer som eddikesyre og glukonsyre. Efterhånden som syrer ophobes, bliver miljøet mere surt og regulerer både fermenteringens tempo og det mikrobielle samfund. Noget koffein og polyfenoler fra basisteen forbliver efter fermenteringen, men deres mængder afhænger af råmaterialet og fortyndingen. Kommercielle produkter kan indeholde en lille mængde alkohol, og hvis fermenteringen fortsætter efter aftapning på flaske, kan kulsyre, syrlighed og alkoholkoncentration alle ændre sig."
-   },
-   {
-    "h": "Fremstilling, servering og opbevaring",
-    "p": "Sødet sort eller grøn te afkøles, podes med kulturen og startvæske, dækkes til, så luft kan passere, og fermenteres i flere dage. Når syrlighed og sødme er i balance, tappes den på flaske, undertiden med frugt eller ingefær til en anden fermentering, der opbygger kulsyre. At dele kulturen med naboer, så hver husstand kan fortsætte sin egen fermentering, er en del af kombuchakulturen, og de samme ingredienser giver lidt forskellige smage fra hus til hus. Server kold ved 4–8 °C og åbn flasken langsomt, så kulsyren ikke strømmer ud; opbevar på køl og drik snart efter åbning, for hvis den står varmt, fortsætter fermenteringen, og syrlighed og brus øges. Rig mad, krydrede retter og salater passer godt til den, da syrligheden og brusen skyller fedt væk. Som fermenteret drik kan den indeholde et spor af alkohol, så børn og gravide kvinder gør klogt i at kontrollere etiketten."
-   }
-  ],
-  "de": [
-   {
-    "h": "Name und Ursprünge",
-    "p": "Kombucha ist kein Tee, der aus Blättern zum sofortigen Trinken aufgebrüht wird, sondern gesüßter schwarzer oder grüner Tee, der von einer symbiotischen Kultur aus Hefen und Essigsäurebakterien fermentiert wird. Ihr Ursprung wird oft im Nordosten Chinas oder rund um das Bohai-Meer verortet, doch die frühe Dokumentation ist zu dünn, um ein Datum festzulegen. Behauptungen, sie sei um 220 v. Chr. getrunken worden, sind eher als spätere Tradition zu lesen, die in allgemeinen Darstellungen wiederholt wird, denn als dokumentierter Anfang. Die klarere Abfolge ist ihr Auftauchen in europäischen Schriften bis zur Mitte des 19. Jahrhunderts, ihre Verbreitung durch Russland, Osteuropa und Deutschland im frühen 20. Jahrhundert und eine japanische Mode der Herstellung zu Hause, nachdem 1974 ein populäres Buch erschien. Heute bestehen abgefüllte Produkte und häusliche Fermentation nebeneinander, und die Abstammungslinie der Kultur und die Produktionsmethode definieren ein Produkt mehr als jeder einzelne Ursprungsort. Der Name soll oft mit dem japanischen Kombu-cha, Kelp-Tee, verwechselt worden sein; eine Geschichte, wonach ein Arzt namens Kombu im Jahr 414 n. Chr. einem japanischen Kaiser Tee präsentierte, sollte als Überlieferung gelesen werden, nicht als dokumentierte Geschichte."
-   },
-   {
-    "h": "Die Fermentationsumgebung",
-    "p": "Bei Kombucha wirkt die Fermentationsumgebung unmittelbarer als das Terroir eines Teegartens. Herkunft und Qualität des Basistees, die Zuckermenge, der Charakter des Wassers und die mikrobielle Zusammensetzung der Kultur bilden die Grundlage des Geschmacks. Eine weite Gefäßöffnung setzt mehr Oberfläche dem Sauerstoff aus, fördert Essigsäurebakterien und vertieft die Säure schneller, während wärmere Temperaturen den Stoffwechsel sowohl der Hefen als auch der Bakterien beschleunigen. Die Zellulosehaut, die sich an der Oberfläche bildet, ist eine von der Kultur geschaffene Struktur; ihre Dicke allein garantiert keine Qualität. Bei einer zweiten Fermentation mit Frucht oder Ingwer schaffen Herkunft und Zuckergehalt der hinzugefügten Zutat eine weitere Schicht. Produkte mit demselben Namen können sich daher je nach den Bedingungen des Fermentationsraums in recht unterschiedliche Geschmacksrichtungen bewegen."
-   },
-   {
-    "h": "Aroma und Geschmack",
-    "p": "Gut fermentierte Kombucha beginnt mit einer Säure, die an Apfelessig erinnert, gefolgt von restlicher Süße und dem Aroma des Basistees, während Kohlendioxid leicht im Mund prickelt. Eine Schwarztee-Basis neigt dazu, eine tiefere Farbe und einen runderen Eindruck zu geben, wohingegen eine Grüntee-Basis klarer und grasiger ist. Wird Frucht oder Ingwer hinzugefügt, verlagert sich das Zentrum des Aromas zu dieser Zutat hin, sodass es am besten ist, zuerst das Gleichgewicht der primären Fermentation zu beurteilen. Bleibt nur eine scharfe Essigsäure zurück oder liegt Süße schwer darüber, ist die Fermentation zu weit in eine Richtung geneigt. Sichtbarer Schimmel oder ein fauliger Geruch ist keine Frage der Verkostungsbeurteilung; eine solche Charge sollte verworfen werden."
-   },
-   {
-    "h": "Die Chemie der Fermentation",
-    "p": "Die Kombucha-Fermentation verbindet zwei Stoffwechselstufen. Hefen spalten Saccharose in Glukose und Fruktose und wandeln sie in Ethanol und Kohlendioxid um; Essigsäure- und andere Bakterien oxidieren das Ethanol dann zu organischen Säuren wie Essig- und Gluconsäure. Während sich Säuren ansammeln, wird die Umgebung saurer und reguliert sowohl das Tempo der Fermentation als auch die mikrobielle Gemeinschaft. Ein Teil des Koffeins und der Polyphenole aus dem Basistee bleibt nach der Fermentation erhalten, ihre Mengen hängen jedoch vom Rohmaterial und der Verdünnung ab. Kommerzielle Produkte können eine kleine Menge Alkohol enthalten, und wenn die Fermentation nach der Abfüllung weitergeht, können Kohlensäuregehalt, Säure und Alkoholkonzentration sich alle verändern."
-   },
-   {
-    "h": "Herstellung, Servieren und Aufbewahrung",
-    "p": "Gesüßter schwarzer oder grüner Tee wird abgekühlt, mit der Kultur und Starterflüssigkeit beimpft, so abgedeckt, dass Luft passieren kann, und mehrere Tage fermentiert. Sobald Säure und Süße im Gleichgewicht sind, wird das Getränk abgefüllt, manchmal mit Frucht oder Ingwer für eine zweite Fermentation, die Kohlensäure aufbaut. Die Kultur mit Nachbarn zu teilen, damit jeder Haushalt seine eigene Fermentation fortsetzen kann, ist Teil der Kombucha-Kultur, und dieselben Zutaten ergeben von Haus zu Haus leicht unterschiedliche Geschmacksrichtungen. Servieren Sie sie kalt bei 4–8 °C und öffnen Sie die Flasche langsam, damit die Kohlensäure nicht herausstürzt; bewahren Sie sie gekühlt auf und trinken Sie sie bald nach dem Öffnen, denn warm stehen gelassen geht die Fermentation weiter und Säure und Sprudeln nehmen zu. Reichhaltiges Essen, würzige Gerichte und Salate passen gut dazu, da Säuerlichkeit und Sprudeln Fett wegspülen. Als fermentiertes Getränk kann sie eine Spur Alkohol enthalten, sodass Kinder und schwangere Frauen gut daran tun, das Etikett zu prüfen."
-   }
-  ],
-  "en": [
-   {
-    "h": "Name and origins",
-    "p": "Kombucha is not a tea brewed from leaves for immediate drinking, but sweetened black or green tea fermented by a symbiotic culture of yeasts and acetic-acid bacteria. Its origin is often placed in north-eastern China or around the Bohai Sea, yet early documentation is too thin to fix a date. Claims that it was drunk around 220 BCE are best read as a later tradition repeated in general accounts rather than as a documented beginning. The clearer sequence is its appearance in European writing by the mid-nineteenth century, its spread through Russia, eastern Europe and Germany in the early twentieth century, and a Japanese home-brewing fashion after a popular book appeared in 1974. Today bottled products and home fermentation coexist, and the lineage of the culture and the method of production define a product more than any single place of origin. The name is often said to have been confused with Japanese kombu-cha, kelp tea; a story that a physician named Kombu presented tea to a Japanese emperor in 414 CE should be read as tradition, not documented history."
-   },
-   {
-    "h": "The fermentation environment",
-    "p": "For kombucha, the fermentation environment acts more directly than the terroir of a tea garden. The origin and grade of the base tea, the amount of sugar, the character of the water and the microbial composition of the culture form the foundation of flavour. A wide vessel mouth exposes more surface to oxygen, encouraging acetic-acid bacteria and deepening acidity more quickly, while warmer temperatures speed the metabolism of both yeasts and bacteria. The cellulose pellicle that forms on the surface is a structure made by the culture; its thickness alone does not guarantee quality. In a second fermentation with fruit or ginger, the origin and sugar content of the added ingredient create another layer. Products with the same name can therefore move in quite different flavour directions according to the conditions of the fermentation room."
-   },
-   {
-    "h": "Aroma and taste",
-    "p": "Well-fermented kombucha begins with an acidity reminiscent of apple vinegar, followed by residual sweetness and the aroma of the base tea, while carbon dioxide lightly prickles the mouth. A black-tea base tends to give a deeper colour and rounder impression, whereas a green-tea base is clearer and more grassy. When fruit or ginger is added, the centre of aroma shifts toward that ingredient, so it is best to judge the balance of the primary fermentation first. If only a sharp vinegar acidity remains, or if sweetness sits heavily over it, fermentation has leaned too far in one direction. Visible mould or a putrid smell is not a matter for tasting judgement; such a batch should be discarded."
-   },
-   {
-    "h": "The chemistry of fermentation",
-    "p": "Kombucha fermentation joins two stages of metabolism. Yeasts split sucrose into glucose and fructose and convert them into ethanol and carbon dioxide; acetic-acid and other bacteria then oxidise the ethanol into organic acids such as acetic and gluconic acid. As acids accumulate, the environment becomes more acidic and regulates both the pace of fermentation and the microbial community. Some caffeine and polyphenols from the base tea remain after fermentation, but their amounts depend on the raw material and dilution. Commercial products may contain a small amount of alcohol, and if fermentation continues after bottling, carbonation, acidity and alcohol concentration can all change."
-   },
-   {
-    "h": "Making, serving and keeping",
-    "p": "Sweetened black or green tea is cooled, inoculated with the culture and starter liquid, covered so air can pass, and fermented for several days. Once acidity and sweetness are balanced it is bottled, sometimes with fruit or ginger for a second fermentation that builds carbonation. Sharing the culture with neighbours so each household can continue its own fermentation is part of kombucha culture, and the same ingredients yield slightly different flavours from house to house. Serve cold at 4–8 °C and open the bottle slowly so carbonation does not rush out; keep refrigerated and drink soon after opening, because left warm, fermentation continues and acidity and fizz increase. Rich food, spicy dishes and salads suit it well, as the tartness and fizz rinse away fat. As a fermented drink it may hold a trace of alcohol, so children and pregnant women do well to check the label."
-   }
-  ],
-  "es": [
-   {
-    "h": "Nombre y orígenes",
-    "p": "La kombucha no es un té preparado con hojas para beberlo de inmediato, sino té negro o verde endulzado fermentado por un cultivo simbiótico de levaduras y bacterias acéticas. Su origen suele situarse en el noreste de China o en torno al mar de Bohai, pero la documentación temprana es demasiado escasa para fijar una fecha. Las afirmaciones de que se bebía hacia el 220 a. C. deben leerse más bien como una tradición posterior repetida en los relatos generales que como un comienzo documentado. La secuencia más clara es su aparición en escritos europeos hacia mediados del siglo XIX, su difusión por Rusia, Europa oriental y Alemania a principios del siglo XX, y una moda de elaboración casera en Japón tras la aparición de un libro popular en 1974. Hoy coexisten los productos embotellados y la fermentación doméstica, y el linaje del cultivo y el método de producción definen un producto más que cualquier lugar de origen único. A menudo se dice que el nombre se confundió con el kombu-cha japonés, el té de algas kelp; la historia de que un médico llamado Kombu presentó té a un emperador japonés en el año 414 d. C. debe leerse como tradición, no como historia documentada."
-   },
-   {
-    "h": "El entorno de fermentación",
-    "p": "Para la kombucha, el entorno de fermentación actúa de forma más directa que el terruño de un jardín de té. El origen y la calidad del té base, la cantidad de azúcar, el carácter del agua y la composición microbiana del cultivo forman la base del sabor. La boca ancha de un recipiente expone más superficie al oxígeno, lo que favorece a las bacterias acéticas y profundiza la acidez más rápidamente, mientras que las temperaturas más cálidas aceleran el metabolismo tanto de las levaduras como de las bacterias. La película de celulosa que se forma en la superficie es una estructura creada por el cultivo; su grosor por sí solo no garantiza la calidad. En una segunda fermentación con fruta o jengibre, el origen y el contenido de azúcar del ingrediente añadido crean otra capa. Por ello, productos con el mismo nombre pueden tomar direcciones de sabor bastante diferentes según las condiciones de la sala de fermentación."
-   },
-   {
-    "h": "Aroma y sabor",
-    "p": "Una kombucha bien fermentada comienza con una acidez que recuerda al vinagre de manzana, seguida del dulzor residual y el aroma del té base, mientras el dióxido de carbono pica ligeramente en la boca. Una base de té negro tiende a dar un color más profundo y una impresión más redonda, mientras que una base de té verde es más clara y herbácea. Cuando se añade fruta o jengibre, el centro del aroma se desplaza hacia ese ingrediente, por lo que conviene juzgar primero el equilibrio de la fermentación primaria. Si solo queda una acidez punzante de vinagre, o si el dulzor se impone pesadamente sobre ella, la fermentación se ha inclinado demasiado en una dirección. El moho visible o un olor pútrido no son materia de juicio gustativo; un lote así debe desecharse."
-   },
-   {
-    "h": "La química de la fermentación",
-    "p": "La fermentación de la kombucha une dos etapas del metabolismo. Las levaduras dividen la sacarosa en glucosa y fructosa y las convierten en etanol y dióxido de carbono; las bacterias acéticas y otras bacterias oxidan después el etanol en ácidos orgánicos como el acético y el glucónico. A medida que los ácidos se acumulan, el entorno se vuelve más ácido y regula tanto el ritmo de la fermentación como la comunidad microbiana. Parte de la cafeína y los polifenoles del té base permanecen tras la fermentación, pero sus cantidades dependen de la materia prima y la dilución. Los productos comerciales pueden contener una pequeña cantidad de alcohol, y si la fermentación continúa después del embotellado, la carbonatación, la acidez y la concentración de alcohol pueden cambiar."
-   },
-   {
-    "h": "Elaboración, servicio y conservación",
-    "p": "El té negro o verde endulzado se enfría, se inocula con el cultivo y el líquido iniciador, se cubre de modo que pueda pasar el aire y se fermenta durante varios días. Una vez equilibradas la acidez y el dulzor, se embotella, a veces con fruta o jengibre para una segunda fermentación que genera carbonatación. Compartir el cultivo con los vecinos para que cada hogar pueda continuar su propia fermentación forma parte de la cultura de la kombucha, y los mismos ingredientes producen sabores ligeramente distintos de casa en casa. Sírvala fría, a 4–8 °C, y abra la botella lentamente para que la carbonatación no salga de golpe; manténgala refrigerada y bébala pronto tras abrirla, porque si se deja en un lugar cálido la fermentación continúa y aumentan la acidez y la efervescencia. Los alimentos ricos, los platos picantes y las ensaladas le sientan bien, ya que la acidez y la efervescencia arrastran la grasa. Como bebida fermentada puede contener una traza de alcohol, por lo que a los niños y a las mujeres embarazadas les conviene revisar la etiqueta."
-   }
-  ],
-  "fi": [
-   {
-    "h": "Nimi ja alkuperä",
-    "p": "Kombucha ei ole lehdistä välitöntä juomista varten haudutettua teetä, vaan makeutettua mustaa tai vihreää teetä, jonka hiivojen ja etikkahappobakteerien symbioottinen viljelmä on fermentoinut. Sen alkuperä sijoitetaan usein Koillis-Kiinaan tai Bohainmeren ympäristöön, mutta varhainen dokumentaatio on liian niukkaa päivämäärän vahvistamiseksi. Väitteet, että sitä juotiin noin vuonna 220 eaa., on parasta lukea myöhempänä perinteenä, jota toistetaan yleisissä esityksissä, eikä dokumentoituna alkuna. Selkeämpi järjestys on sen ilmestyminen eurooppalaiseen kirjallisuuteen 1800-luvun puoliväliin mennessä, sen leviäminen Venäjän, Itä-Euroopan ja Saksan kautta 1900-luvun alussa sekä japanilainen kotivalmistusmuoti sen jälkeen, kun suosittu kirja ilmestyi vuonna 1974. Nykyään pullotetut tuotteet ja kotifermentointi elävät rinnakkain, ja viljelmän sukulinja ja tuotantomenetelmä määrittävät tuotteen enemmän kuin mikään yksittäinen alkuperäpaikka. Nimen sanotaan usein sekoittuneen japanilaiseen kombu-chaan, merileväteehen; tarina, jonka mukaan Kombu-niminen lääkäri esitteli teetä Japanin keisarille vuonna 414 jaa., tulisi lukea perinteenä, ei dokumentoituna historiana."
-   },
-   {
-    "h": "Fermentointiympäristö",
-    "p": "Kombuchassa fermentointiympäristö vaikuttaa suoremmin kuin teetarhan terroir. Pohjateen alkuperä ja laatu, sokerin määrä, veden luonne ja viljelmän mikrobikoostumus muodostavat maun perustan. Leveä astian suu altistaa enemmän pintaa hapelle, mikä edistää etikkahappobakteereja ja syventää happamuutta nopeammin, kun taas lämpimämmät lämpötilat nopeuttavat sekä hiivojen että bakteerien aineenvaihduntaa. Pinnalle muodostuva selluloosakalvo on viljelmän tekemä rakenne; sen paksuus yksin ei takaa laatua. Toisessa fermentoinnissa hedelmän tai inkiväärin kanssa lisätyn ainesosan alkuperä ja sokeripitoisuus luovat toisen kerroksen. Samannimiset tuotteet voivat siksi liikkua melko erilaisiin makusuuntiin fermentointihuoneen olosuhteiden mukaan."
-   },
-   {
-    "h": "Tuoksu ja maku",
-    "p": "Hyvin fermentoitu kombucha alkaa omenaviinietikkaa muistuttavalla happamuudella, jota seuraavat jäljelle jäänyt makeus ja pohjateen tuoksu, kun taas hiilidioksidi pistelee kevyesti suussa. Mustatee-pohja antaa yleensä syvemmän värin ja pyöreämmän vaikutelman, kun taas vihreätee-pohja on kirkkaampi ja ruohoisempi. Kun hedelmää tai inkivääriä lisätään, tuoksun keskus siirtyy kohti kyseistä ainesosaa, joten on parasta arvioida ensin ensisijaisen fermentoinnin tasapainoa. Jos jäljellä on vain terävä viinietikan happamuus tai jos makeus lepää raskaasti sen päällä, fermentointi on kallistunut liian pitkälle yhteen suuntaan. Näkyvä home tai mätä haju ei ole maisteluarvion asia; tällainen erä tulisi hävittää."
-   },
-   {
-    "h": "Fermentoinnin kemia",
-    "p": "Kombuchan fermentointi yhdistää kaksi aineenvaihdunnan vaihetta. Hiivat pilkkovat sakkaroosin glukoosiksi ja fruktoosiksi ja muuttavat ne etanoliksi ja hiilidioksidiksi; etikkahappo- ja muut bakteerit hapettavat sitten etanolin orgaanisiksi hapoiksi, kuten etikkahapoksi ja glukonihapoksi. Happojen kertyessä ympäristö muuttuu happamammaksi ja säätelee sekä fermentoinnin tahtia että mikrobiyhteisöä. Osa pohjateen kofeiinista ja polyfenoleista säilyy fermentoinnin jälkeen, mutta niiden määrät riippuvat raaka-aineesta ja laimennuksesta. Kaupalliset tuotteet voivat sisältää pienen määrän alkoholia, ja jos fermentointi jatkuu pullotuksen jälkeen, hiilihappoisuus, happamuus ja alkoholipitoisuus voivat kaikki muuttua."
-   },
-   {
-    "h": "Valmistus, tarjoilu ja säilytys",
-    "p": "Makeutettu musta tai vihreä tee jäähdytetään, siihen lisätään viljelmä ja aloitusneste, se peitetään niin, että ilma pääsee kulkemaan, ja fermentoidaan useita päiviä. Kun happamuus ja makeus ovat tasapainossa, se pullotetaan, joskus hedelmän tai inkiväärin kanssa toista fermentointia varten, joka rakentaa hiilihappoisuutta. Viljelmän jakaminen naapureiden kanssa, jotta jokainen kotitalous voi jatkaa omaa fermentointiaan, on osa kombuchakulttuuria, ja samat ainesosat tuottavat hieman erilaisia makuja talosta toiseen. Tarjoile kylmänä 4–8 °C:ssa ja avaa pullo hitaasti, jotta hiilihappo ei ryöppyä ulos; säilytä jääkaapissa ja juo pian avaamisen jälkeen, sillä lämpimässä fermentointi jatkuu ja happamuus ja kupliminen lisääntyvät. Runsas ruoka, mausteiset ruoat ja salaatit sopivat hyvin sen kanssa, sillä kirpeys ja kupliminen huuhtelevat rasvaa pois. Fermentoituna juomana se voi sisältää häivähdyksen alkoholia, joten lasten ja raskaana olevien naisten kannattaa tarkistaa etiketti."
-   }
-  ],
-  "fr": [
-   {
-    "h": "Nom et origines",
-    "p": "Le kombucha n'est pas un thé infusé à partir de feuilles pour être bu immédiatement, mais du thé noir ou vert sucré fermenté par une culture symbiotique de levures et de bactéries acétiques. Son origine est souvent située dans le nord-est de la Chine ou autour de la mer de Bohai, mais la documentation ancienne est trop mince pour fixer une date. Les affirmations selon lesquelles il aurait été bu vers 220 av. J.-C. doivent plutôt être lues comme une tradition ultérieure répétée dans les récits généraux que comme un début documenté. La séquence la plus claire est son apparition dans les écrits européens vers le milieu du XIXe siècle, sa diffusion en Russie, en Europe de l'Est et en Allemagne au début du XXe siècle, et une mode de fabrication maison au Japon après la parution d'un livre populaire en 1974. Aujourd'hui, produits embouteillés et fermentation domestique coexistent, et la lignée de la culture ainsi que la méthode de production définissent un produit davantage qu'un lieu d'origine unique. On dit souvent que le nom a été confondu avec le kombu-cha japonais, le thé d'algues kelp ; l'histoire selon laquelle un médecin nommé Kombu aurait présenté du thé à un empereur japonais en 414 apr. J.-C. doit être lue comme une tradition, et non comme une histoire documentée."
-   },
-   {
-    "h": "L'environnement de fermentation",
-    "p": "Pour le kombucha, l'environnement de fermentation agit plus directement que le terroir d'un jardin de thé. L'origine et la qualité du thé de base, la quantité de sucre, le caractère de l'eau et la composition microbienne de la culture forment le fondement de la saveur. L'ouverture large d'un récipient expose davantage de surface à l'oxygène, ce qui favorise les bactéries acétiques et approfondit l'acidité plus rapidement, tandis que des températures plus chaudes accélèrent le métabolisme des levures comme des bactéries. La pellicule de cellulose qui se forme à la surface est une structure créée par la culture ; son épaisseur seule ne garantit pas la qualité. Lors d'une seconde fermentation avec des fruits ou du gingembre, l'origine et la teneur en sucre de l'ingrédient ajouté créent une autre couche. Des produits portant le même nom peuvent donc prendre des directions gustatives assez différentes selon les conditions de la pièce de fermentation."
-   },
-   {
-    "h": "Arôme et goût",
-    "p": "Un kombucha bien fermenté commence par une acidité rappelant le vinaigre de cidre, suivie de la douceur résiduelle et de l'arôme du thé de base, tandis que le dioxyde de carbone picote légèrement la bouche. Une base de thé noir tend à donner une couleur plus profonde et une impression plus ronde, tandis qu'une base de thé vert est plus claire et plus herbacée. Lorsque l'on ajoute des fruits ou du gingembre, le centre de l'arôme se déplace vers cet ingrédient, si bien qu'il vaut mieux juger d'abord l'équilibre de la fermentation primaire. S'il ne reste qu'une acidité de vinaigre tranchante, ou si la douceur la recouvre lourdement, la fermentation a penché trop loin dans une direction. Une moisissure visible ou une odeur putride ne relève pas du jugement gustatif ; un tel lot doit être jeté."
-   },
-   {
-    "h": "La chimie de la fermentation",
-    "p": "La fermentation du kombucha relie deux étapes du métabolisme. Les levures divisent le saccharose en glucose et en fructose et les convertissent en éthanol et en dioxyde de carbone ; les bactéries acétiques et d'autres bactéries oxydent ensuite l'éthanol en acides organiques tels que les acides acétique et gluconique. À mesure que les acides s'accumulent, l'environnement devient plus acide et régule à la fois le rythme de la fermentation et la communauté microbienne. Une partie de la caféine et des polyphénols du thé de base subsiste après la fermentation, mais leurs quantités dépendent de la matière première et de la dilution. Les produits commerciaux peuvent contenir une petite quantité d'alcool, et si la fermentation se poursuit après la mise en bouteille, la carbonatation, l'acidité et la concentration d'alcool peuvent toutes changer."
-   },
-   {
-    "h": "Fabrication, service et conservation",
-    "p": "Le thé noir ou vert sucré est refroidi, ensemencé avec la culture et le liquide de démarrage, couvert de façon à laisser passer l'air, puis fermenté pendant plusieurs jours. Une fois l'acidité et la douceur équilibrées, il est mis en bouteille, parfois avec des fruits ou du gingembre pour une seconde fermentation qui produit la carbonatation. Partager la culture avec ses voisins afin que chaque foyer puisse poursuivre sa propre fermentation fait partie de la culture du kombucha, et les mêmes ingrédients donnent des saveurs légèrement différentes d'une maison à l'autre. Servez-le froid, à 4–8 °C, et ouvrez la bouteille lentement afin que la carbonatation ne jaillisse pas ; conservez-le au réfrigérateur et buvez-le peu après l'ouverture, car laissé au chaud, la fermentation continue et l'acidité comme le pétillant augmentent. Les mets riches, les plats épicés et les salades lui conviennent bien, car l'acidité et le pétillant rincent le gras. En tant que boisson fermentée, il peut contenir une trace d'alcool ; les enfants et les femmes enceintes feront donc bien de vérifier l'étiquette."
-   }
-  ],
-  "hi": [
-   {
-    "h": "नाम और उत्पत्ति",
-    "p": "कोम्बुचा पत्तियों से बनाकर तुरंत पीने वाली चाय नहीं है, बल्कि मीठी काली या हरी चाय है जिसे यीस्ट और एसिटिक-अम्ल जीवाणुओं के सहजीवी कल्चर द्वारा किण्वित किया जाता है। इसकी उत्पत्ति अक्सर उत्तर-पूर्वी चीन या बोहाई सागर के आसपास मानी जाती है, फिर भी प्रारंभिक दस्तावेज़ इतने कम हैं कि कोई तिथि निश्चित नहीं की जा सकती। लगभग 220 ईसा पूर्व इसके पिए जाने के दावों को दस्तावेज़ी शुरुआत की बजाय सामान्य विवरणों में दोहराई गई बाद की परंपरा के रूप में पढ़ना बेहतर है। अधिक स्पष्ट क्रम यह है: उन्नीसवीं सदी के मध्य तक यूरोपीय लेखन में इसका प्रकट होना, बीसवीं सदी के आरंभ में रूस, पूर्वी यूरोप और जर्मनी में इसका फैलना, और 1974 में एक लोकप्रिय पुस्तक के प्रकाशन के बाद जापान में घर पर बनाने का चलन। आज बोतलबंद उत्पाद और घर पर किण्वन दोनों साथ-साथ मौजूद हैं, और किसी एक उत्पत्ति-स्थान की तुलना में कल्चर की वंश-परंपरा और उत्पादन की विधि उत्पाद को अधिक परिभाषित करती है। कहा जाता है कि इसका नाम अक्सर जापानी कोम्बु-चा, अर्थात् केल्प चाय, से भ्रमित हुआ है; 414 ईस्वी में कोम्बु नामक चिकित्सक द्वारा जापानी सम्राट को चाय प्रस्तुत करने की कथा को दस्तावेज़ी इतिहास नहीं, परंपरा के रूप में पढ़ना चाहिए।"
-   },
-   {
-    "h": "किण्वन का वातावरण",
-    "p": "कोम्बुचा के लिए किण्वन का वातावरण चाय-बागान के टेरोआर की तुलना में अधिक प्रत्यक्ष रूप से कार्य करता है। आधार चाय की उत्पत्ति और श्रेणी, चीनी की मात्रा, पानी का स्वरूप और कल्चर की सूक्ष्मजीवी संरचना स्वाद की नींव बनाते हैं। बर्तन का चौड़ा मुँह अधिक सतह को ऑक्सीजन के संपर्क में लाता है, जिससे एसिटिक-अम्ल जीवाणुओं को प्रोत्साहन मिलता है और अम्लता अधिक तेज़ी से गहरी होती है, जबकि अधिक गर्म तापमान यीस्ट और जीवाणुओं दोनों के चयापचय को तेज़ करता है। सतह पर बनने वाली सेल्यूलोज़ की झिल्ली कल्चर द्वारा निर्मित संरचना है; केवल उसकी मोटाई गुणवत्ता की गारंटी नहीं देती। फल या अदरक के साथ दूसरे किण्वन में, मिलाई गई सामग्री की उत्पत्ति और शर्करा की मात्रा एक और परत बनाती है। इसलिए एक ही नाम वाले उत्पाद भी किण्वन-कक्ष की स्थितियों के अनुसार स्वाद की काफी भिन्न दिशाओं में जा सकते हैं।"
-   },
-   {
-    "h": "सुगंध और स्वाद",
-    "p": "अच्छी तरह किण्वित कोम्बुचा सेब के सिरके की याद दिलाने वाली अम्लता से शुरू होता है, उसके बाद शेष मिठास और आधार चाय की सुगंध आती है, जबकि कार्बन डाइऑक्साइड मुँह में हल्की चुभन पैदा करती है। काली चाय का आधार गहरा रंग और अधिक गोल प्रभाव देने की प्रवृत्ति रखता है, जबकि हरी चाय का आधार अधिक स्वच्छ और घास जैसा होता है। जब फल या अदरक मिलाया जाता है, तो सुगंध का केंद्र उस सामग्री की ओर खिसक जाता है, इसलिए पहले प्राथमिक किण्वन के संतुलन को परखना सबसे अच्छा है। यदि केवल तीखी सिरके जैसी अम्लता रह जाए, या मिठास उस पर भारी रूप से छा जाए, तो किण्वन एक दिशा में बहुत अधिक झुक गया है। दिखाई देने वाली फफूँद या सड़ी हुई गंध स्वाद से परखने का विषय नहीं है; ऐसे बैच को फेंक देना चाहिए।"
-   },
-   {
-    "h": "किण्वन का रसायन",
-    "p": "कोम्बुचा किण्वन चयापचय के दो चरणों को जोड़ता है। यीस्ट सुक्रोज़ को ग्लूकोज़ और फ्रुक्टोज़ में विभाजित करता है और उन्हें एथेनॉल और कार्बन डाइऑक्साइड में बदलता है; फिर एसिटिक-अम्ल और अन्य जीवाणु एथेनॉल का ऑक्सीकरण करके एसिटिक और ग्लूकोनिक अम्ल जैसे कार्बनिक अम्ल बनाते हैं। जैसे-जैसे अम्ल जमा होते हैं, वातावरण अधिक अम्लीय हो जाता है और किण्वन की गति तथा सूक्ष्मजीवी समुदाय दोनों को नियंत्रित करता है। आधार चाय का कुछ कैफीन और पॉलीफेनॉल किण्वन के बाद भी रहता है, परंतु उनकी मात्रा कच्चे माल और तनुकरण पर निर्भर करती है। वाणिज्यिक उत्पादों में थोड़ी मात्रा में अल्कोहल हो सकता है, और यदि बोतलबंदी के बाद किण्वन जारी रहे, तो कार्बोनेशन, अम्लता और अल्कोहल की सांद्रता सभी बदल सकते हैं।"
-   },
-   {
-    "h": "बनाना, परोसना और रखना",
-    "p": "मीठी काली या हरी चाय को ठंडा किया जाता है, उसमें कल्चर और स्टार्टर तरल मिलाया जाता है, हवा के आवागमन के लिए ढककर कई दिनों तक किण्वित किया जाता है। जब अम्लता और मिठास संतुलित हो जाएँ, तो उसे बोतल में भरा जाता है, कभी-कभी कार्बोनेशन बढ़ाने वाले दूसरे किण्वन के लिए फल या अदरक के साथ। कल्चर को पड़ोसियों के साथ बाँटना ताकि प्रत्येक घर अपना किण्वन जारी रख सके, कोम्बुचा संस्कृति का हिस्सा है, और एक ही सामग्री से घर-घर में थोड़े भिन्न स्वाद बनते हैं। 4–8 °C पर ठंडा परोसें और बोतल धीरे-धीरे खोलें ताकि कार्बोनेशन तेज़ी से बाहर न निकले; प्रशीतित रखें और खोलने के बाद शीघ्र पिएँ, क्योंकि गर्म रहने पर किण्वन जारी रहता है और अम्लता तथा बुलबुले बढ़ जाते हैं। समृद्ध भोजन, मसालेदार व्यंजन और सलाद इसके साथ अच्छे लगते हैं, क्योंकि खट्टापन और बुलबुले वसा को धो देते हैं। किण्वित पेय के रूप में इसमें अल्कोहल की सूक्ष्म मात्रा हो सकती है, इसलिए बच्चों और गर्भवती महिलाओं के लिए लेबल देखना उचित है।"
-   }
-  ],
-  "ind": [
-   {
-    "h": "Nama dan asal-usul",
-    "p": "Kombucha bukanlah teh yang diseduh dari daun untuk langsung diminum, melainkan teh hitam atau teh hijau manis yang difermentasi oleh kultur simbiosis ragi dan bakteri asam asetat. Asal-usulnya sering ditempatkan di Tiongkok timur laut atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tanggalnya. Klaim bahwa minuman ini diminum sekitar tahun 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam uraian umum daripada sebagai awal yang terdokumentasi. Urutan yang lebih jelas adalah kemunculannya dalam tulisan Eropa pada pertengahan abad ke-19, penyebarannya melalui Rusia, Eropa Timur, dan Jerman pada awal abad ke-20, serta mode pembuatan di rumah di Jepang setelah sebuah buku populer terbit pada tahun 1974. Saat ini produk botolan dan fermentasi rumahan hidup berdampingan, dan garis keturunan kultur serta metode produksi lebih menentukan suatu produk daripada satu tempat asal mana pun. Namanya sering dikatakan telah tertukar dengan kombu-cha Jepang, teh rumput laut kelp; kisah bahwa seorang tabib bernama Kombu mempersembahkan teh kepada seorang kaisar Jepang pada tahun 414 M harus dibaca sebagai tradisi, bukan sejarah yang terdokumentasi."
-   },
-   {
-    "h": "Lingkungan fermentasi",
-    "p": "Bagi kombucha, lingkungan fermentasi bekerja lebih langsung daripada terroir kebun teh. Asal dan mutu teh dasar, jumlah gula, karakter air, dan komposisi mikroba kultur membentuk fondasi rasa. Mulut wadah yang lebar membuka lebih banyak permukaan terhadap oksigen, mendorong bakteri asam asetat dan memperdalam keasaman lebih cepat, sementara suhu yang lebih hangat mempercepat metabolisme ragi maupun bakteri. Pelikel selulosa yang terbentuk di permukaan adalah struktur yang dibuat oleh kultur; ketebalannya saja tidak menjamin kualitas. Dalam fermentasi kedua dengan buah atau jahe, asal dan kandungan gula bahan tambahan menciptakan lapisan lain. Oleh karena itu, produk dengan nama yang sama dapat bergerak ke arah rasa yang cukup berbeda menurut kondisi ruang fermentasi."
-   },
-   {
-    "h": "Aroma dan rasa",
-    "p": "Kombucha yang terfermentasi dengan baik diawali dengan keasaman yang mengingatkan pada cuka apel, diikuti oleh rasa manis yang tersisa dan aroma teh dasar, sementara karbon dioksida ringan menusuk-nusuk di mulut. Basis teh hitam cenderung memberikan warna yang lebih dalam dan kesan yang lebih bulat, sedangkan basis teh hijau lebih jernih dan lebih beraroma rumput. Ketika buah atau jahe ditambahkan, pusat aroma bergeser ke bahan tersebut, sehingga sebaiknya keseimbangan fermentasi primer dinilai terlebih dahulu. Jika hanya keasaman cuka yang tajam yang tersisa, atau jika rasa manis terasa berat menutupinya, fermentasi telah condong terlalu jauh ke satu arah. Jamur yang terlihat atau bau busuk bukanlah soal penilaian pencicipan; batch seperti itu harus dibuang."
-   },
-   {
-    "h": "Kimia fermentasi",
-    "p": "Fermentasi kombucha menggabungkan dua tahap metabolisme. Ragi memecah sukrosa menjadi glukosa dan fruktosa dan mengubahnya menjadi etanol dan karbon dioksida; bakteri asam asetat dan bakteri lain kemudian mengoksidasi etanol menjadi asam organik seperti asam asetat dan asam glukonat. Ketika asam menumpuk, lingkungan menjadi lebih asam dan mengatur laju fermentasi maupun komunitas mikroba. Sebagian kafeina dan polifenol dari teh dasar tetap ada setelah fermentasi, tetapi jumlahnya bergantung pada bahan baku dan pengenceran. Produk komersial dapat mengandung sedikit alkohol, dan jika fermentasi berlanjut setelah pembotolan, karbonasi, keasaman, dan konsentrasi alkohol semuanya dapat berubah."
-   },
-   {
-    "h": "Pembuatan, penyajian, dan penyimpanan",
-    "p": "Teh hitam atau teh hijau manis didinginkan, diinokulasi dengan kultur dan cairan starter, ditutup sedemikian rupa agar udara dapat lewat, dan difermentasi selama beberapa hari. Setelah keasaman dan rasa manis seimbang, minuman ini dibotolkan, kadang-kadang dengan buah atau jahe untuk fermentasi kedua yang membangun karbonasi. Berbagi kultur dengan tetangga agar setiap rumah tangga dapat melanjutkan fermentasinya sendiri adalah bagian dari budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeda dari rumah ke rumah. Sajikan dingin pada suhu 4–8 °C dan buka botol perlahan agar karbonasi tidak menyembur keluar; simpan di lemari es dan minum segera setelah dibuka, karena jika dibiarkan hangat, fermentasi berlanjut dan keasaman serta buihnya meningkat. Makanan kaya lemak, hidangan pedas, dan salad cocok dengannya, karena rasa asam dan buihnya membilas lemak. Sebagai minuman fermentasi, kombucha mungkin mengandung sedikit alkohol, sehingga anak-anak dan wanita hamil sebaiknya memeriksa labelnya."
-   }
-  ],
-  "it": [
-   {
-    "h": "Nome e origini",
-    "p": "Il kombucha non è un tè preparato dalle foglie per essere bevuto immediatamente, ma tè nero o verde dolcificato fermentato da una coltura simbiotica di lieviti e batteri acetici. La sua origine viene spesso collocata nella Cina nord-orientale o intorno al Mar di Bohai, tuttavia la documentazione antica è troppo scarsa per fissare una data. Le affermazioni secondo cui veniva bevuto intorno al 220 a.C. vanno lette come una tradizione successiva ripetuta nei resoconti generali piuttosto che come un inizio documentato. La sequenza più chiara è la sua comparsa negli scritti europei entro la metà del XIX secolo, la sua diffusione attraverso la Russia, l'Europa orientale e la Germania all'inizio del XX secolo e una moda giapponese della produzione casalinga dopo la pubblicazione di un libro popolare nel 1974. Oggi prodotti imbottigliati e fermentazione casalinga coesistono, e la discendenza della coltura e il metodo di produzione definiscono un prodotto più di qualsiasi singolo luogo di origine. Si dice spesso che il nome sia stato confuso con il kombu-cha giapponese, il tè di alga kelp; la storia secondo cui un medico di nome Kombu presentò il tè a un imperatore giapponese nel 414 d.C. va letta come tradizione, non come storia documentata."
-   },
-   {
-    "h": "L'ambiente di fermentazione",
-    "p": "Per il kombucha, l'ambiente di fermentazione agisce in modo più diretto del terroir di un giardino del tè. L'origine e la qualità del tè di base, la quantità di zucchero, il carattere dell'acqua e la composizione microbica della coltura formano la base del sapore. L'imboccatura larga di un recipiente espone una maggiore superficie all'ossigeno, incoraggiando i batteri acetici e approfondendo l'acidità più rapidamente, mentre temperature più calde accelerano il metabolismo sia dei lieviti sia dei batteri. La pellicola di cellulosa che si forma in superficie è una struttura creata dalla coltura; il suo spessore da solo non garantisce la qualità. In una seconda fermentazione con frutta o zenzero, l'origine e il contenuto di zucchero dell'ingrediente aggiunto creano un altro strato. Prodotti con lo stesso nome possono quindi muoversi in direzioni di sapore piuttosto diverse a seconda delle condizioni della stanza di fermentazione."
-   },
-   {
-    "h": "Aroma e gusto",
-    "p": "Un kombucha ben fermentato inizia con un'acidità che ricorda l'aceto di mele, seguita dalla dolcezza residua e dall'aroma del tè di base, mentre l'anidride carbonica pizzica leggermente in bocca. Una base di tè nero tende a dare un colore più profondo e un'impressione più rotonda, mentre una base di tè verde è più chiara e più erbacea. Quando si aggiunge frutta o zenzero, il centro dell'aroma si sposta verso quell'ingrediente, quindi è meglio giudicare prima l'equilibrio della fermentazione primaria. Se rimane solo una pungente acidità acetica, o se la dolcezza vi si posa pesantemente sopra, la fermentazione si è inclinata troppo in una direzione. Muffa visibile o un odore putrido non sono materia di giudizio all'assaggio; una partita del genere va scartata."
-   },
-   {
-    "h": "La chimica della fermentazione",
-    "p": "La fermentazione del kombucha unisce due fasi del metabolismo. I lieviti scindono il saccarosio in glucosio e fruttosio e li convertono in etanolo e anidride carbonica; i batteri acetici e altri batteri ossidano poi l'etanolo in acidi organici come l'acido acetico e l'acido gluconico. Man mano che gli acidi si accumulano, l'ambiente diventa più acido e regola sia il ritmo della fermentazione sia la comunità microbica. Una parte della caffeina e dei polifenoli del tè di base rimane dopo la fermentazione, ma le loro quantità dipendono dalla materia prima e dalla diluizione. I prodotti commerciali possono contenere una piccola quantità di alcol e, se la fermentazione continua dopo l'imbottigliamento, carbonazione, acidità e concentrazione alcolica possono tutte cambiare."
-   },
-   {
-    "h": "Preparazione, servizio e conservazione",
-    "p": "Il tè nero o verde dolcificato viene raffreddato, inoculato con la coltura e il liquido starter, coperto in modo che l'aria possa passare e fermentato per diversi giorni. Una volta che acidità e dolcezza sono in equilibrio, viene imbottigliato, talvolta con frutta o zenzero per una seconda fermentazione che crea la carbonazione. Condividere la coltura con i vicini in modo che ogni famiglia possa continuare la propria fermentazione fa parte della cultura del kombucha, e gli stessi ingredienti danno sapori leggermente diversi da casa a casa. Servire freddo a 4–8 °C e aprire la bottiglia lentamente in modo che la carbonazione non fuoriesca di colpo; conservare in frigorifero e bere presto dopo l'apertura, perché lasciato al caldo la fermentazione continua e acidità e frizzantezza aumentano. Cibi ricchi, piatti piccanti e insalate vi si abbinano bene, poiché l'acidità e la frizzantezza sciacquano via il grasso. In quanto bevanda fermentata può contenere tracce di alcol, quindi bambini e donne in gravidanza fanno bene a controllare l'etichetta."
-   }
-  ],
-  "ja": [
-   {
-    "h": "名前と起源",
-    "p": "コンブチャは、茶葉を淹れてすぐに飲む茶ではなく、甘くした紅茶や緑茶を、酵母と酢酸菌の共生培養によって発酵させたものです。その起源は中国東北部や渤海周辺に求められることが多いものの、初期の記録は乏しく、年代を特定することはできません。紀元前220年頃に飲まれていたという主張は、記録に残る始まりというよりも、一般的な説明の中で繰り返されてきた後世の伝承として読むのが適切です。より明確な流れは、19世紀半ばまでにヨーロッパの文献に現れたこと、20世紀初頭にロシア、東ヨーロッパ、ドイツへ広がったこと、そして1974年に人気の本が出版された後に日本で家庭醸造が流行したことです。今日では瓶詰め製品と家庭での発酵が共存しており、培養の系統と製法が、単一の発祥地よりも製品を定義しています。その名は、日本の昆布茶（昆布のお茶）と混同されたと言われることが多く、414年にコンブという名の医師が日本の天皇に茶を献上したという話は、記録された歴史ではなく伝承として読むべきです。"
-   },
-   {
-    "h": "発酵の環境",
-    "p": "コンブチャにとって、発酵の環境は茶園のテロワールよりも直接的に作用します。ベースとなる茶の産地と等級、砂糖の量、水の性質、培養に含まれる微生物の構成が、風味の基盤を形づくります。容器の口が広いと酸素に触れる表面積が増え、酢酸菌の働きが促されて酸味がより早く深まります。一方、温度が高いと酵母と細菌の両方の代謝が速まります。表面に形成されるセルロースの膜は培養によって作られる構造であり、その厚さだけで品質が保証されるわけではありません。果物や生姜を用いる二次発酵では、加える材料の産地と糖分がもう一つの層を生み出します。そのため、同じ名の製品でも、発酵室の条件によって風味の方向がかなり異なることがあります。"
-   },
-   {
-    "h": "香りと味わい",
-    "p": "よく発酵したコンブチャは、リンゴ酢を思わせる酸味から始まり、残る甘さとベースの茶の香りが続き、二酸化炭素が口の中を軽く刺激します。紅茶ベースでは色が深く、まろやかな印象になる傾向があり、緑茶ベースではより澄んで青々とした印象になります。果物や生姜を加えると香りの中心はその材料へ移るため、まず一次発酵のバランスを判断するのが最善です。鋭い酢の酸味だけが残る場合や、甘さが重く覆いかぶさる場合、発酵は一方に偏りすぎています。目に見えるカビや腐敗臭は味覚で判断すべき事柄ではなく、そのようなものは廃棄すべきです。"
-   },
-   {
-    "h": "発酵の化学",
-    "p": "コンブチャの発酵は、二つの代謝段階を結びつけます。酵母はショ糖をグルコースとフルクトースに分解し、それらをエタノールと二酸化炭素に変換します。次に酢酸菌などの細菌がエタノールを酸化し、酢酸やグルコン酸などの有機酸に変えます。酸が蓄積すると環境はより酸性になり、発酵の速度と微生物群の両方を調整します。ベースの茶由来のカフェインやポリフェノールの一部は発酵後も残りますが、その量は原料や希釈によって異なります。市販製品には少量のアルコールが含まれることがあり、瓶詰め後も発酵が続くと、炭酸、酸味、アルコール濃度のすべてが変化する可能性があります。"
-   },
-   {
-    "h": "作り方、提供と保存",
-    "p": "甘くした紅茶や緑茶を冷まし、培養とスターター液を加え、空気が通るように覆って、数日間発酵させます。酸味と甘さのバランスが整ったら瓶詰めし、炭酸を生み出す二次発酵のために果物や生姜を加えることもあります。培養を近隣の人々と分け合い、各家庭が独自の発酵を続けられるようにすることはコンブチャ文化の一部であり、同じ材料でも家庭ごとに少しずつ異なる風味が生まれます。4～8℃に冷やして提供し、炭酸が噴き出さないよう瓶はゆっくり開けてください。冷蔵保存し、開栓後は早めに飲んでください。温かい場所に置くと発酵が続き、酸味と炭酸が強まります。酸味と炭酸が脂肪を洗い流すため、濃厚な料理、辛い料理、サラダによく合います。発酵飲料として微量のアルコールを含む場合があるため、子どもや妊婦はラベルを確認するとよいでしょう。"
-   }
-  ],
-  "km": [
-   {
-    "h": "ឈ្មោះ និងប្រភពដើម",
-    "p": "កុំប៊ូចា មិនមែនជាតែដែលឆុងពីស្លឹកសម្រាប់ផឹកភ្លាមៗទេ ប៉ុន្តែជាតែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករ ហើយត្រូវបានផ្អាប់ដោយវប្បធម៌រស់នៅរួមគ្នានៃមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។ ប្រភពដើមរបស់វាត្រូវបានគេដាក់ជាញឹកញាប់នៅភាគឦសាននៃប្រទេសចិន ឬជុំវិញសមុទ្របូហៃ ប៉ុន្តែឯកសារដំបូងៗមានតិចពេកមិនអាចកំណត់កាលបរិច្ឆេទបានឡើយ។ ការអះអាងថាវាត្រូវបានគេផឹកនៅប្រហែលឆ្នាំ 220 មុន គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណីក្រោយមកដែលត្រូវបាននិយាយឡើងវិញក្នុងការពិពណ៌នាទូទៅ ជាជាងជាការចាប់ផ្តើមដែលមានឯកសារបញ្ជាក់។ លំដាប់ដែលច្បាស់ជាងនេះគឺការលេចឡើងរបស់វានៅក្នុងអក្សរសាស្ត្រអឺរ៉ុបនៅពាក់កណ្តាលសតវត្សទីដប់ប្រាំបួន ការរីករាលដាលតាមរយៈរុស្ស៊ី អឺរ៉ុបខាងកើត និងអាល្លឺម៉ង់នៅដើមសតវត្សទីម្ភៃ និងម៉ូតធ្វើនៅផ្ទះនៅជប៉ុនបន្ទាប់ពីសៀវភៅពេញនិយមមួយបានចេញនៅឆ្នាំ 1974។ សព្វថ្ងៃនេះ ផលិតផលដាក់ដប និងការផ្អាប់នៅផ្ទះមានរួមគ្នា ហើយពូជពង្សនៃវប្បធម៌ និងវិធីសាស្រ្តផលិតកំណត់ផលិតផលច្រើនជាងកន្លែងប្រភពដើមណាមួយតែមួយ។ ឈ្មោះនេះត្រូវបានគេនិយាយជាញឹកញាប់ថាត្រូវបានច្រឡំជាមួយកុំប៊ុ-ឆា របស់ជប៉ុន ដែលជាតែសារ៉ាយសមុទ្រ; រឿងដែលថាគ្រូពេទ្យម្នាក់ឈ្មោះកុំប៊ុ បានថ្វាយតែដល់អធិរាជជប៉ុននៅឆ្នាំ 414 គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណី មិនមែនជាប្រវត្តិសាស្ត្រដែលមានឯកសារបញ្ជាក់ឡើយ។"
-   },
-   {
-    "h": "បរិស្ថាននៃការផ្អាប់",
-    "p": "សម្រាប់កុំប៊ូចា បរិស្ថាននៃការផ្អាប់ធ្វើសកម្មភាពដោយផ្ទាល់ជាងដីដាំតែ។ ប្រភពដើម និងគុណភាពនៃតែមូលដ្ឋាន បរិមាណស្ករ លក្ខណៈនៃទឹក និងសមាសភាពអតិសុខុមប្រាណនៃវប្បធម៌បង្កើតជាមូលដ្ឋាននៃរសជាតិ។ មាត់ធុងធំទូលាយបញ្ចេញផ្ទៃច្រើនជាងទៅអុកស៊ីសែន ដែលលើកទឹកចិត្តបាក់តេរីអាស៊ីតអាសេទិក និងធ្វើឱ្យជាតិជូរកាន់តែជ្រៅលឿនជាងមុន ខណៈពេលដែលសីតុណ្ហភាពក្តៅជាងបង្កើនល្បឿនមេតាបូលីសទាំងមេដំបែ និងបាក់តេរី។ ស្រទាប់សែលុយឡូសដែលកើតឡើងលើផ្ទៃគឺជារចនាសម្ព័ន្ធដែលធ្វើឡើងដោយវប្បធម៌; កម្រាស់របស់វាតែមួយមុខមិនធានាគុណភាពឡើយ។ នៅក្នុងការផ្អាប់លើកទីពីរជាមួយផ្លែឈើ ឬខ្ញី ប្រភពដើម និងបរិមាណស្ករនៃគ្រឿងផ្សំដែលបានបន្ថែមបង្កើតជាស្រទាប់មួយទៀត។ ដូច្នេះផលិតផលដែលមានឈ្មោះដូចគ្នាអាចផ្លាស់ទីទៅទិសដៅរសជាតិខុសគ្នាខ្លាំងទៅតាមលក្ខខណ្ឌនៃបន្ទប់ផ្អាប់។"
-   },
-   {
-    "h": "ក្លិន និងរសជាតិ",
-    "p": "កុំប៊ូចាដែលបានផ្អាប់ល្អចាប់ផ្តើមដោយជាតិជូរដែលធ្វើឱ្យនឹកឃើញដល់ទឹកខ្មេះប៉ោម បន្តដោយជាតិផ្អែមដែលនៅសល់ និងក្លិននៃតែមូលដ្ឋាន ខណៈពេលដែលកាបូនឌីអុកស៊ីតចាក់មាត់បន្តិច។ មូលដ្ឋានតែខ្មៅមានទំនោរផ្តល់ពណ៌ជ្រៅជាង និងចំណាប់អារម្មណ៍មូលជាង ខណៈពេលដែលមូលដ្ឋានតែបៃតងច្បាស់ជាង និងមានក្លិនស្មៅជាង។ នៅពេលបន្ថែមផ្លែឈើ ឬខ្ញី ចំណុចកណ្តាលនៃក្លិនផ្លាស់ប្តូរឆ្ពោះទៅគ្រឿងផ្សំនោះ ដូច្នេះវាល្អបំផុតក្នុងការវិនិច្ឆ័យតុល្យភាពនៃការផ្អាប់ដំបូងជាមុនសិន។ ប្រសិនបើនៅសល់តែជាតិជូរទឹកខ្មេះមុតស្រួច ឬប្រសិនបើជាតិផ្អែមស្ថិតនៅពីលើវាយ៉ាងធ្ងន់ ការផ្អាប់បានផ្អៀងឆ្ងាយពេកទៅម្ខាង។ ផ្សិតដែលមើលឃើញ ឬក្លិនរលួយមិនមែនជាបញ្ហាសម្រាប់ការវិនិច្ឆ័យរសជាតិឡើយ; បាច់បែបនេះគួរតែត្រូវបានបោះចោល។"
-   },
-   {
-    "h": "គីមីវិទ្យានៃការផ្អាប់",
-    "p": "ការផ្អាប់កុំប៊ូចាភ្ជាប់ដំណាក់កាលមេតាបូលីសពីរ។ មេដំបែបំបែកស៊ុយក្រូសទៅជាគ្លុយកូស និងហ្វ្រុចតូស ហើយបំប្លែងពួកវាទៅជាអេតាណុល និងកាបូនឌីអុកស៊ីត; បន្ទាប់មកបាក់តេរីអាស៊ីតអាសេទិក និងបាក់តេរីផ្សេងទៀតធ្វើអុកស៊ីតកម្មអេតាណុលទៅជាអាស៊ីតសរីរាង្គដូចជាអាស៊ីតអាសេទិក និងអាស៊ីតគ្លុយកូនិក។ នៅពេលអាស៊ីតកកកុញ បរិស្ថានកាន់តែជូរ ហើយគ្រប់គ្រងទាំងល្បឿននៃការផ្អាប់ និងសហគមន៍អតិសុខុមប្រាណ។ កាហ្វេអ៊ីន និងប៉ូលីហ្វេណុលខ្លះពីតែមូលដ្ឋាននៅសល់បន្ទាប់ពីការផ្អាប់ ប៉ុន្តែបរិមាណរបស់ពួកវាអាស្រ័យលើវត្ថុធាតុដើម និងការរំលាយ។ ផលិតផលពាណិជ្ជកម្មអាចមានជាតិអាល់កុលបន្តិច ហើយប្រសិនបើការផ្អាប់បន្តបន្ទាប់ពីការដាក់ដប ឧស្ម័ន ជាតិជូរ និងកំហាប់អាល់កុលទាំងអស់អាចផ្លាស់ប្តូរបាន។"
-   },
-   {
-    "h": "ការធ្វើ ការបម្រើ និងការរក្សាទុក",
-    "p": "តែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករត្រូវបានធ្វើឱ្យត្រជាក់ ដាក់វប្បធម៌ និងអង្គធាតុរាវចាប់ផ្តើម គ្របដើម្បីឱ្យខ្យល់អាចឆ្លងកាត់បាន ហើយផ្អាប់អស់រយៈពេលជាច្រើនថ្ងៃ។ នៅពេលជាតិជូរ និងជាតិផ្អែមមានតុល្យភាព វាត្រូវបានដាក់ដប ពេលខ្លះជាមួយផ្លែឈើ ឬខ្ញីសម្រាប់ការផ្អាប់លើកទីពីរដែលបង្កើតឧស្ម័ន។ ការចែករំលែកវប្បធម៌ជាមួយអ្នកជិតខាងដើម្បីឱ្យគ្រួសារនីមួយៗអាចបន្តការផ្អាប់របស់ខ្លួន គឺជាផ្នែកមួយនៃវប្បធម៌កុំប៊ូចា ហើយគ្រឿងផ្សំដូចគ្នាផ្តល់រសជាតិខុសគ្នាបន្តិចពីផ្ទះមួយទៅផ្ទះមួយ។ បម្រើត្រជាក់នៅ 4–8 °C ហើយបើកដបយឺតៗដើម្បីកុំឱ្យឧស្ម័នហូរចេញ; រក្សាទុកក្នុងទូទឹកកក ហើយផឹកឆាប់បន្ទាប់ពីបើក ព្រោះប្រសិនបើទុកនៅកន្លែងក្តៅ ការផ្អាប់នឹងបន្ត ហើយជាតិជូរ និងពពុះនឹងកើនឡើង។ អាហារសម្បូរបែប ម្ហូបហឹរ និងសាឡាដសមនឹងវាយ៉ាងល្អ ព្រោះជាតិជូរ និងពពុះលាងខ្លាញ់ចេញ។ ក្នុងនាមជាភេសជ្ជៈផ្អាប់ វាអាចមានជាតិអាល់កុលបន្តិច ដូច្នេះកុមារ និងស្ត្រីមានផ្ទៃពោះគួរតែពិនិត្យស្លាក។"
-   }
-  ],
-  "ko": [
-   {
-    "h": "이름과 기원",
-    "p": "기원은 중국 동북부로 보는 설이 있으나 확정되지 않았고, 러시아와 동유럽을 거쳐 널리 퍼졌습니다. 이름의 유래를 두고는 일본의 다시마차인 곤부차와 뒤섞였다는 설명이 자주 전해집니다. 서기 414년에 Kombu라는 의사가 일본 황제에게 차를 바쳤다는 이야기도 있으나, 이는 이름의 기원을 설명하는 전승으로 읽으셔야 합니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습은 콤부차 문화의 또 다른 특징입니다. 나누어 받은 막과 발효액을 starter로 쓰면 집마다 미생물 구성이 조금씩 달라져, 같은 재료로도 서로 다른 맛이 됩니다. 전승과 나눔의 문화가 이 음료를 단일한 산지의 차가 아니라, 이어받아 기르는 발효 음료로 만들었습니다. 그래서 콤부차의 이름과 기원을 논할 때는 전승의 매력과 기록의 빈틈을 함께 보셔야 합니다."
-   },
-   {
-    "h": "발효 환경이 만드는 맛",
-    "p": "콤부차에는 차밭의 떼루아보다 발효 환경이 직접 작용합니다. 베이스 차의 산지와 등급, 설탕의 양, 물의 성질, 배양체를 이루는 미생물의 구성이 향의 바탕을 만듭니다. 발효 용기의 입구가 넓어 산소가 닿는 면적이 크면 초산균의 활동이 활발해져 산미가 빨리 깊어지고, 온도가 높을수록 효모와 세균의 대사도 빨라집니다. 표면에 생기는 셀룰로스 막은 배양체가 만든 구조물로, 그 두께 자체가 품질을 보장하지는 않습니다. 과일이나 생강을 더하는 2차 발효에서는 첨가 재료의 산지와 당도가 또 하나의 층을 이룹니다. 따라서 같은 이름의 제품이라도 발효실의 조건에 따라 맛의 방향이 크게 달라집니다. 발효액을 다음 배양의 starter로 남기는 비율도 산성화 속도를 좌우하므로, 재료 목록만으로는 맛을 재현하기 어렵습니다."
-   },
-   {
-    "h": "향미와 감각",
-    "p": "잘 발효된 콤부차는 사과식초를 닮은 산미가 먼저 오고, 남은 단맛과 베이스 차의 향이 뒤를 받치며, 이산화탄소의 거품이 입안을 가볍게 자극합니다. 홍차 베이스는 색이 짙고 둥근 인상을, 녹차 베이스는 맑고 풀 향이 도는 인상을 주는 경향이 있습니다. 과일이나 생강을 더하면 향의 중심이 그 재료로 옮겨 가므로, 기본 발효의 균형을 먼저 확인하시는 편이 좋습니다. 식초처럼 코를 찌르는 산미만 남거나 단맛이 과하게 겹치면 발효가 한쪽으로 치우친 신호입니다. 곰팡이가 보이거나 부패한 냄새가 나면 맛으로 판단하지 말고 버리셔야 합니다. 거품의 세기는 병입 뒤 발효와 보관 온도에 따라 달라져, 같은 제품이라도 개봉 시점에 따라 인상이 달라질 수 있습니다."
-   },
-   {
-    "h": "발효의 화학",
-    "p": "콤부차 발효는 두 단계의 대사가 맞물린 과정입니다. 효모가 설탕을 포도당과 과당으로 나누고 이를 에탄올과 이산화탄소로 바꾸면, 초산균을 비롯한 세균이 에탄올을 산화해 초산과 글루콘산 등 유기산을 만듭니다. 산이 쌓이면 배양체 바깥 환경이 산성화되어 발효의 속도와 미생물 구성이 함께 조절됩니다. 베이스 차의 카페인과 폴리페놀은 발효 뒤에도 일부 남지만, 그 양은 원료와 희석 정도에 따라 달라집니다. 시판 제품에는 대개 미량의 알코올이 포함될 수 있으며, 병입 뒤에도 발효가 이어지면 탄산과 산미, 알코올 농도가 변할 수 있습니다. 발효가 길어질수록 남은 당은 줄고 산은 늘어나므로, 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표가 됩니다."
-   },
-   {
-    "h": "만드는 법·마시는 법·보관",
-    "p": "설탕을 넣은 홍차나 녹차를 식혀 효모와 초산균 배양체와 발효액을 넣고, 공기가 통하게 덮어 며칠 발효시킵니다. 산미와 단맛의 균형을 본 뒤 병에 담고, 필요하면 과일이나 생강으로 2차 발효해 탄산을 만듭니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어집니다. 우려 마시는 차가 아니므로 4~8도로 차갑게 드십시오. 병은 탄산이 넘치지 않게 천천히 여십시오. 냉장 보관하시고 개봉 후 빨리 드십시오. 따뜻하게 두면 발효가 이어져 산미와 탄산이 강해집니다. 기름진 음식과 매콤한 요리, 샐러드와 잘 맞습니다. 새콤함과 탄산이 기름기를 씻어 주고 입안을 개운하게 합니다. 단맛이 강한 디저트와는 신맛이 부딪힐 수 있고, 발효 음료라 미량의 알코올이 있을 수 있어 어린이와 임산부는 표시를 확인하는 편이 좋습니다. 이름의 유래를 두고 다시마차 곤부차와 뒤섞였다는 이야기가 자주 전합니다. 스코비라 부르는 배양체를 이웃과 나누는 문화도 이 음료의 특징입니다. 만드는 법이 집집마다 전해지며, 각 가정의 맛이 조금씩 달라져 왔습니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어졌습니다. 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표이므로, 식초처럼 코를 찌르는 산미만 남았다면 발효가 한쪽으로 치우친 신호로 보셔야 합니다. 이름의 기원에 관한 이야기는 전승으로 구분해 읽으시는 편이 정확합니다."
-   }
-  ],
-  "mn": [
-   {
-    "h": "Нэр болон гарал үүсэл",
-    "p": "Комбуча нь навчнаас шууд уухаар хандалдаг цай биш, харин исгэгч мөөгөнцөр болон цууны хүчлийн бактерийн симбиоз өсгөврөөр исгэсэн чихэрлэсэн хар эсвэл ногоон цай юм. Түүний гарал үүслийг ихэвчлэн Хятадын зүүн хойд хэсэг эсвэл Бохай тэнгисийн орчимд байрлуулдаг боловч эртний баримт бичиг нь огноог тогтооход хэтэрхий хомс байдаг. МЭӨ 220 оны орчимд уудаг байсан гэсэн мэдэгдлийг баримтжуулсан эхлэл гэхээсээ илүү ерөнхий тайлбаруудад давтагддаг хожмын уламжлал гэж унших нь хамгийн зөв юм. Илүү тодорхой дараалал нь арван есдүгээр зууны дунд үе гэхэд Европын бичвэрүүдэд гарч ирсэн, хориндугаар зууны эхээр Орос, Зүүн Европ, Герман даяар тархсан, 1974 онд алдартай ном гарсны дараа Японд гэртээ исгэх моод дэлгэрсэн явдал юм. Өнөөдөр савласан бүтээгдэхүүн болон гэртээ исгэх нь зэрэгцэн оршиж байгаа бөгөөд өсгөврийн удам болон үйлдвэрлэлийн арга нь аливаа нэг гарал үүслийн газраас илүү бүтээгдэхүүнийг тодорхойлдог. Нэрийг нь ихэвчлэн Японы комбу-ча буюу далайн байцааны цайтай андуурсан гэж хэлдэг; Комбу нэртэй эмч МЭ 414 онд Японы эзэн хаанд цай өргөсөн гэсэн түүхийг баримтжуулсан түүх биш, уламжлал гэж унших ёстой."
-   },
-   {
-    "h": "Исгэлтийн орчин",
-    "p": "Комбучагийн хувьд исгэлтийн орчин нь цайны цэцэрлэгийн терруараас илүү шууд үйлчилдэг. Үндсэн цайны гарал үүсэл болон зэрэг, сахарын хэмжээ, усны шинж чанар, өсгөврийн бичил биетний бүрэлдэхүүн нь амтны суурийг бүрдүүлдэг. Савны өргөн ам нь илүү их гадаргууг хүчилтөрөгчид ил гаргаж, цууны хүчлийн бактерийг дэмжиж, хүчиллэгийг илүү хурдан гүнзгийрүүлдэг бол дулаан температур нь исгэгч мөөгөнцөр болон бактерийн бодисын солилцоог хоёуланг нь хурдасгадаг. Гадаргуу дээр үүсдэг целлюлозын хальс нь өсгөврийн бүтээсэн бүтэц юм; түүний зузаан нь дангаараа чанарыг баталгаажуулдаггүй. Жимс эсвэл цагаан гаатай хоёр дахь исгэлтийн үед нэмсэн орцын гарал үүсэл болон сахарын агууламж нь өөр нэг давхаргыг үүсгэдэг. Тиймээс ижил нэртэй бүтээгдэхүүнүүд исгэлтийн өрөөний нөхцөлөөс хамааран нэлээд өөр амтны чиглэлд шилжиж болно."
-   },
-   {
-    "h": "Үнэр болон амт",
-    "p": "Сайн исгэсэн комбуча нь алимны цууг санагдуулам хүчиллэгээр эхэлж, дараа нь үлдэгдэл чихэрлэг болон үндсэн цайны үнэр дагаж, нүүрстөрөгчийн давхар исэл нь амыг зөөлөн хатгадаг. Хар цайны суурь нь илүү гүн өнгө, илүү бөөрөнхий сэтгэгдэл өгөх хандлагатай байдаг бол ногоон цайны суурь нь илүү тунгалаг, илүү өвслөг байдаг. Жимс эсвэл цагаан гаа нэмэх үед үнэрийн төв нь тэр орц руу шилждэг тул эхлээд анхдагч исгэлтийн тэнцвэрийг үнэлэх нь хамгийн сайн арга юм. Хэрэв зөвхөн хурц цууны хүчиллэг үлдсэн эсвэл чихэрлэг нь түүний дээгүүр хүндээр суусан бол исгэлт нэг тал руугаа хэтэрхий хазайсан байна. Харагдахуйц хөгц эсвэл ялзарсан үнэр нь амтлах дүгнэлтийн асуудал биш; ийм багцыг хаях ёстой."
-   },
-   {
-    "h": "Исгэлтийн хими",
-    "p": "Комбучагийн исгэлт нь бодисын солилцооны хоёр үе шатыг холбодог. Исгэгч мөөгөнцөр нь сахарозыг глюкоз болон фруктоз болгон хувааж, тэдгээрийг этанол болон нүүрстөрөгчийн давхар исэл болгон хувиргадаг; цууны хүчил болон бусад бактери нь дараа нь этанолыг цууны хүчил, глюконы хүчил зэрэг органик хүчил болгон исэлдүүлдэг. Хүчил хуримтлагдах тусам орчин илүү хүчиллэг болж, исгэлтийн хурд болон бичил биетний нийгэмлэгийг хоёуланг нь зохицуулдаг. Үндсэн цайнаас зарим кофейн болон полифенол исгэлтийн дараа үлддэг боловч тэдгээрийн хэмжээ нь түүхий эд болон шингэрүүлэлтээс хамаардаг. Арилжааны бүтээгдэхүүн бага хэмжээний спирт агуулж болох бөгөөд савласны дараа исгэлт үргэлжилбэл хийжүүлэлт, хүчиллэг болон спиртийн агууламж бүгд өөрчлөгдөж болно."
-   },
-   {
-    "h": "Хийх, үйлчлэх, хадгалах",
-    "p": "Чихэрлэсэн хар эсвэл ногоон цайг хөргөж, өсгөвөр болон эхлүүлэгч шингэнээр тарьж, агаар нэвтрэхээр таглаж, хэдэн өдөр исгэнэ. Хүчиллэг болон чихэрлэг тэнцвэржмэгц савлаж, заримдаа хийжүүлэлтийг нэмэгдүүлдэг хоёр дахь исгэлтийн тулд жимс эсвэл цагаан гаатай хамт савладаг. Айл бүр өөрийн исгэлтийг үргэлжлүүлж чадахын тулд өсгөврийг хөршүүдтэйгээ хуваалцах нь комбучагийн соёлын нэг хэсэг бөгөөд ижил орц нь айлаас айлд бага зэрэг өөр амтыг өгдөг. 4–8 °C-д хүйтнээр үйлчилж, хий нь огцом гарахгүйн тулд лонхыг удаан нээ; хөргөгчинд хадгалж, нээсний дараа удалгүй уу, учир нь дулаан орхивол исгэлт үргэлжилж, хүчиллэг болон хөөс нэмэгддэг. Исгэлэн болон хөөс нь өөхийг угааж арилгадаг тул баялаг хоол, халуун ногоотой хоол, салат нь түүнд сайн тохирдог. Исгэсэн ундааны хувьд спиртний ул мөр агуулж болох тул хүүхэд болон жирэмсэн эмэгтэйчүүд шошгыг шалгах нь зүйтэй."
-   }
-  ],
-  "ms": [
-   {
-    "h": "Nama dan asal usul",
-    "p": "Kombucha bukan teh yang dibancuh daripada daun untuk diminum serta-merta, tetapi teh hitam atau teh hijau bergula yang difermentasi oleh kultur simbiosis yis dan bakteria asid asetik. Asal usulnya sering diletakkan di timur laut China atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tarikh. Dakwaan bahawa ia diminum sekitar 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam penulisan umum berbanding permulaan yang didokumentasikan. Urutan yang lebih jelas ialah kemunculannya dalam penulisan Eropah menjelang pertengahan abad kesembilan belas, penyebarannya melalui Rusia, Eropah timur dan Jerman pada awal abad kedua puluh, dan kegilaan membuat sendiri di rumah di Jepun selepas sebuah buku popular terbit pada 1974. Hari ini produk botol dan fermentasi di rumah wujud bersama, dan keturunan kultur serta kaedah pengeluaran mentakrifkan sesuatu produk lebih daripada mana-mana satu tempat asal. Namanya sering dikatakan telah dikelirukan dengan kombu-cha Jepun, teh rumpai laut kelp; kisah seorang tabib bernama Kombu mempersembahkan teh kepada seorang maharaja Jepun pada 414 M harus dibaca sebagai tradisi, bukan sejarah yang didokumentasikan."
-   },
-   {
-    "h": "Persekitaran fermentasi",
-    "p": "Bagi kombucha, persekitaran fermentasi bertindak lebih langsung daripada terroir sesebuah ladang teh. Asal dan gred teh asas, jumlah gula, sifat air dan komposisi mikrob kultur membentuk asas rasa. Mulut bekas yang lebar mendedahkan lebih banyak permukaan kepada oksigen, menggalakkan bakteria asid asetik dan mendalamkan keasidan dengan lebih cepat, manakala suhu yang lebih panas mempercepat metabolisme yis dan bakteria. Pelikel selulosa yang terbentuk di permukaan ialah struktur yang dibuat oleh kultur; ketebalannya sahaja tidak menjamin kualiti. Dalam fermentasi kedua dengan buah atau halia, asal dan kandungan gula bahan tambahan itu mencipta satu lapisan lagi. Produk dengan nama yang sama oleh itu boleh bergerak ke arah rasa yang agak berbeza mengikut keadaan bilik fermentasi."
-   },
-   {
-    "h": "Aroma dan rasa",
-    "p": "Kombucha yang difermentasi dengan baik bermula dengan keasidan yang mengingatkan cuka epal, diikuti kemanisan yang tinggal dan aroma teh asas, manakala karbon dioksida mencucuk mulut dengan ringan. Asas teh hitam cenderung memberi warna yang lebih dalam dan kesan yang lebih bulat, manakala asas teh hijau lebih jernih dan lebih berumput. Apabila buah atau halia ditambah, pusat aroma beralih kepada bahan itu, jadi sebaiknya nilai keseimbangan fermentasi pertama dahulu. Jika hanya keasidan cuka yang tajam tinggal, atau jika kemanisan duduk berat di atasnya, fermentasi telah condong terlalu jauh ke satu arah. Kulat yang kelihatan atau bau busuk bukan perkara untuk penilaian rasa; kelompok sedemikian harus dibuang."
-   },
-   {
-    "h": "Kimia fermentasi",
-    "p": "Fermentasi kombucha menyambungkan dua peringkat metabolisme. Yis memecahkan sukrosa kepada glukosa dan fruktosa dan menukarkannya kepada etanol dan karbon dioksida; bakteria asid asetik dan bakteria lain kemudian mengoksidakan etanol kepada asid organik seperti asid asetik dan asid glukonik. Apabila asid terkumpul, persekitaran menjadi lebih berasid dan mengawal kedua-dua rentak fermentasi dan komuniti mikrob. Sebahagian kafeina dan polifenol daripada teh asas kekal selepas fermentasi, tetapi jumlahnya bergantung pada bahan mentah dan pencairan. Produk komersial mungkin mengandungi sedikit alkohol, dan jika fermentasi berterusan selepas pembotolan, pengkarbonatan, keasidan dan kepekatan alkohol semuanya boleh berubah."
-   },
-   {
-    "h": "Membuat, menghidang dan menyimpan",
-    "p": "Teh hitam atau teh hijau bergula disejukkan, diinokulasi dengan kultur dan cecair pemula, ditutup supaya udara boleh lalu, dan difermentasi selama beberapa hari. Apabila keasidan dan kemanisan seimbang ia dibotolkan, kadangkala dengan buah atau halia untuk fermentasi kedua yang membina pengkarbonatan. Berkongsi kultur dengan jiran supaya setiap isi rumah dapat meneruskan fermentasinya sendiri adalah sebahagian daripada budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeza dari rumah ke rumah. Hidangkan sejuk pada 4–8 °C dan buka botol perlahan-lahan supaya pengkarbonatan tidak meluru keluar; simpan dalam peti sejuk dan minum segera selepas dibuka, kerana jika dibiarkan panas, fermentasi berterusan dan keasidan serta buih meningkat. Makanan kaya, hidangan pedas dan salad sesuai dengannya, kerana kemasaman dan buih membilas lemak. Sebagai minuman fermentasi ia mungkin mengandungi kesan alkohol, jadi kanak-kanak dan wanita hamil elok memeriksa label."
-   }
-  ],
-  "my": [
-   {
-    "h": "အမည်နှင့် မူလအစ",
-    "p": "ကွန်ဘူချာသည် ချက်ချင်းသောက်ရန် အရွက်များမှ ဖျော်သောလက်ဖက်ရည် မဟုတ်ဘဲ တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများ၏ အတူတကွနေထိုင်သော ယဉ်ကျေးမှုဖြင့် အချဉ်ဖောက်ထားသော သကြားထည့်ထားသည့် လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်း ဖြစ်သည်။ ၎င်း၏မူလအစကို တရုတ်နိုင်ငံ အရှေ့မြောက်ပိုင်း သို့မဟုတ် ပိုဟိုင်းပင်လယ်ပတ်ဝန်းကျင်တွင် ထားလေ့ရှိသော်လည်း အစောပိုင်း မှတ်တမ်းများသည် ရက်စွဲတစ်ခုကို သတ်မှတ်ရန် အလွန်နည်းပါးသည်။ ဘီစီ ၂၂၀ ခန့်တွင် သောက်သုံးခဲ့သည်ဟူသော ပြောဆိုချက်များကို မှတ်တမ်းတင်ထားသော အစတစ်ခုထက် အထွေထွေ ဖော်ပြချက်များတွင် ထပ်ခါတလဲလဲ ဖော်ပြသော နောက်ပိုင်းအစဉ်အလာအဖြစ် ဖတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ပိုမိုရှင်းလင်းသော အစီအစဉ်မှာ တစ်ဆယ့်ကိုးရာစု အလယ်ပိုင်းတွင် ဥရောပစာပေများ၌ ပေါ်ထွန်းလာခြင်း၊ နှစ်ဆယ်ရာစု အစောပိုင်းတွင် ရုရှား၊ အရှေ့ဥရောပနှင့် ဂျာမနီတစ်ဝန်း ပျံ့နှံ့လာခြင်းနှင့် ၁၉၇၄ ခုနှစ်တွင် လူကြိုက်များသော စာအုပ်တစ်အုပ် ထွက်ရှိပြီးနောက် ဂျာပန်တွင် အိမ်တွင်းဖျော်စပ်ခြင်း ခေတ်စားလာခြင်းတို့ ဖြစ်သည်။ ယနေ့တွင် ပုလင်းသွင်းထုတ်ကုန်များနှင့် အိမ်တွင်းအချဉ်ဖောက်ခြင်းတို့ အတူတကွ တည်ရှိနေပြီး ယဉ်ကျေးမှု၏ မျိုးရိုးနှင့် ထုတ်လုပ်မှုနည်းလမ်းသည် မည်သည့်မူလအစနေရာတစ်ခုတည်းထက်မဆို ထုတ်ကုန်ကို ပိုမိုသတ်မှတ်ပေးသည်။ အမည်ကို ဂျာပန် ကွန်ဘူ-ချာ၊ ရေညှိလက်ဖက်ရည်နှင့် ရောထွေးခဲ့သည်ဟု မကြာခဏ ဆိုကြသည်။ ကွန်ဘူအမည်ရှိ သမားတော်တစ်ဦးသည် အေဒီ ၄၁၄ ခုနှစ်တွင် ဂျာပန်ဧကရာဇ်အား လက်ဖက်ရည် ဆက်သခဲ့သည်ဟူသော ပုံပြင်ကို မှတ်တမ်းတင်ထားသော သမိုင်းမဟုတ်ဘဲ အစဉ်အလာအဖြစ် ဖတ်သင့်သည်။"
-   },
-   {
-    "h": "အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်",
-    "p": "ကွန်ဘူချာအတွက် အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်သည် လက်ဖက်ခြံ၏ မြေဆီလွှာအခြေအနေထက် ပိုမိုတိုက်ရိုက် သက်ရောက်သည်။ အခြေခံလက်ဖက်ရည်၏ မူလအစနှင့် အဆင့်၊ သကြားပမာဏ၊ ရေ၏သွင်ပြင်နှင့် ယဉ်ကျေးမှု၏ အဏုဇီဝဖွဲ့စည်းမှုတို့သည် အရသာ၏ အုတ်မြစ်ကို ဖွဲ့စည်းသည်။ ကျယ်သော အိုးနှုတ်ခမ်းသည် မျက်နှာပြင်ပိုများများကို အောက်ဆီဂျင်နှင့် ထိတွေ့စေပြီး အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများကို အားပေးကာ အချဉ်ဓာတ်ကို ပိုမိုမြန်ဆန်စွာ နက်ရှိုင်းစေသည်။ ပိုပူသော အပူချိန်များကမူ တဆေးနှင့် ဘက်တီးရီးယား နှစ်မျိုးစလုံး၏ ဇီဝဖြစ်စဉ်ကို မြန်ဆန်စေသည်။ မျက်နှာပြင်ပေါ်တွင် ဖွဲ့စည်းသော ဆယ်လူလို့စ် အလွှာသည် ယဉ်ကျေးမှုက ပြုလုပ်သော ဖွဲ့စည်းပုံတစ်ခုဖြစ်သည်။ ၎င်း၏အထူတစ်ခုတည်းက အရည်အသွေးကို အာမမခံနိုင်ပါ။ သစ်သီး သို့မဟုတ် ဂျင်းဖြင့် ဒုတိယအကြိမ် အချဉ်ဖောက်ရာတွင် ထည့်သွင်းသော ပါဝင်ပစ္စည်း၏ မူလအစနှင့် သကြားပါဝင်မှုက နောက်ထပ်အလွှာတစ်ခုကို ဖန်တီးသည်။ ထို့ကြောင့် အမည်တူ ထုတ်ကုန်များသည် အချဉ်ဖောက်ခန်း၏ အခြေအနေများအရ အရသာဦးတည်ချက် အတော်ကွဲပြားစွာ ရွေ့လျားနိုင်သည်။"
-   },
-   {
-    "h": "ရနံ့နှင့် အရသာ",
-    "p": "ကောင်းစွာ အချဉ်ဖောက်ထားသော ကွန်ဘူချာသည် ပန်းသီးရှာလကာရည်ကို သတိရစေသော အချဉ်ဓာတ်ဖြင့် စတင်ပြီး ကျန်ရှိသော အချိုဓာတ်နှင့် အခြေခံလက်ဖက်ရည်၏ ရနံ့ လိုက်လာကာ ကာဗွန်ဒိုင်အောက်ဆိုဒ်က ပါးစပ်ကို ညင်သာစွာ စူးရှစေသည်။ လက်ဖက်ရည်မည်း အခြေခံသည် ပိုနက်သော အရောင်နှင့် ပိုမိုဝိုင်းစက်သော ခံစားမှုကို ပေးတတ်ပြီး လက်ဖက်ရည်စိမ်း အခြေခံကမူ ပိုကြည်လင်ပြီး မြက်နံ့ပိုများသည်။ သစ်သီး သို့မဟုတ် ဂျင်း ထည့်သောအခါ ရနံ့၏ဗဟိုသည် ထိုပါဝင်ပစ္စည်းဆီသို့ ရွေ့သွားသောကြောင့် ပထမအကြိမ် အချဉ်ဖောက်မှု၏ မျှတမှုကို ဦးစွာ အကဲဖြတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ထက်မြက်သော ရှာလကာရည် အချဉ်ဓာတ်သာ ကျန်နေလျှင် သို့မဟုတ် အချိုဓာတ်က ၎င်းအပေါ်တွင် လေးလံစွာ တည်နေလျှင် အချဉ်ဖောက်မှုသည် တစ်ဖက်သို့ အလွန်အကျွံ တိမ်းစောင်းသွားပြီဖြစ်သည်။ မြင်နိုင်သော မှိုများ သို့မဟုတ် ပုပ်သောအနံ့သည် အရသာအကဲဖြတ်မှု ကိစ္စမဟုတ်ပါ။ ထိုကဲ့သို့သော အသုတ်ကို စွန့်ပစ်သင့်သည်။"
-   },
-   {
-    "h": "အချဉ်ဖောက်မှု၏ ဓာတုဗေဒ",
-    "p": "ကွန်ဘူချာ အချဉ်ဖောက်မှုသည် ဇီဝဖြစ်စဉ် အဆင့်နှစ်ခုကို ဆက်စပ်ပေးသည်။ တဆေးများသည် ဆူခရို့စ်ကို ဂလူးကို့စ်နှင့် ဖရပ်တို့စ်အဖြစ် ခွဲပြီး ၎င်းတို့ကို အီသနောနှင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ်အဖြစ် ပြောင်းလဲသည်။ အက်ဆစ်တစ် အက်ဆစ်နှင့် အခြားဘက်တီးရီးယားများသည် အီသနောကို အက်ဆစ်တစ် အက်ဆစ်နှင့် ဂလူကိုးနစ် အက်ဆစ်ကဲ့သို့သော အော်ဂဲနစ် အက်ဆစ်များအဖြစ် အောက်ဆီဒိုက်ဇ် ပြုလုပ်သည်။ အက်ဆစ်များ စုပုံလာသည်နှင့်အမျှ ပတ်ဝန်းကျင်သည် ပိုမိုချဉ်လာပြီး အချဉ်ဖောက်မှု အရှိန်နှင့် အဏုဇီဝအသိုင်းအဝိုင်းကို ထိန်းညှိပေးသည်။ အခြေခံလက်ဖက်ရည်မှ ကဖိန်းနှင့် ပိုလီဖီနော အချို့သည် အချဉ်ဖောက်ပြီးနောက် ကျန်ရှိသော်လည်း ၎င်းတို့၏ပမာဏသည် ကုန်ကြမ်းနှင့် ရေရောမှုပေါ်တွင် မူတည်သည်။ စီးပွားဖြစ် ထုတ်ကုန်များတွင် အရက်ပမာဏ အနည်းငယ် ပါဝင်နိုင်ပြီး ပုလင်းသွင်းပြီးနောက် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားလျှင် ဂတ်စ်၊ အချဉ်ဓာတ်နှင့် အရက်ပါဝင်မှုတို့ အားလုံး ပြောင်းလဲနိုင်သည်။"
-   },
-   {
-    "h": "ပြုလုပ်ခြင်း၊ တည်ခင်းခြင်းနှင့် သိမ်းဆည်းခြင်း",
-    "p": "သကြားထည့်ထားသော လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်းကို အအေးခံပြီး ယဉ်ကျေးမှုနှင့် စတင်အရည်ဖြင့် မျိုးထည့်ကာ လေဝင်နိုင်စေရန် ဖုံးအုပ်၍ ရက်အနည်းငယ် အချဉ်ဖောက်သည်။ အချဉ်ဓာတ်နှင့် အချိုဓာတ် မျှတသွားသည်နှင့် ပုလင်းသွင်းပြီး တစ်ခါတစ်ရံ ဂတ်စ်ဖြစ်ပေါ်စေသော ဒုတိယအကြိမ် အချဉ်ဖောက်မှုအတွက် သစ်သီး သို့မဟုတ် ဂျင်းနှင့်အတူ သွင်းသည်။ အိမ်ထောင်စုတိုင်းက မိမိတို့၏ အချဉ်ဖောက်မှုကို ဆက်လက်လုပ်ဆောင်နိုင်စေရန် ယဉ်ကျေးမှုကို အိမ်နီးချင်းများနှင့် မျှဝေခြင်းသည် ကွန်ဘူချာ ယဉ်ကျေးမှု၏ တစ်စိတ်တစ်ပိုင်းဖြစ်ပြီး ပါဝင်ပစ္စည်းတူများပင် အိမ်တစ်အိမ်မှ တစ်အိမ်သို့ အရသာ အနည်းငယ် ကွဲပြားစေသည်။ 4–8 °C တွင် အေးအေး တည်ခင်းပြီး ဂတ်စ်များ အလျင်အမြန် မထွက်စေရန် ပုလင်းကို ဖြည်းဖြည်းချင်း ဖွင့်ပါ။ ရေခဲသေတ္တာတွင် သိမ်းဆည်းပြီး ဖွင့်ပြီးနောက် မကြာမီ သောက်ပါ။ အကြောင်းမှာ ပူပူနွေးနွေး ထားလျှင် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားပြီး အချဉ်ဓာတ်နှင့် ဂတ်စ် တိုးလာသောကြောင့် ဖြစ်သည်။ ချဉ်သောအရသာနှင့် ဂတ်စ်က အဆီကို ဆေးကြောဖယ်ရှားပေးသောကြောင့် အရသာပြည့်ဝသော အစားအစာ၊ စပ်သောဟင်းလျာများနှင့် အသုပ်များသည် ၎င်းနှင့် ကောင်းစွာ လိုက်ဖက်သည်။ အချဉ်ဖောက်အချိုရည်အဖြစ် အရက်အနည်းငယ် ပါဝင်နိုင်သောကြောင့် ကလေးများနှင့် ကိုယ်ဝန်ဆောင် အမျိုးသမီးများသည် အညွှန်းကို စစ်ဆေးခြင်းက ကောင်းသည်။"
-   }
-  ],
-  "nl": [
-   {
-    "h": "Naam en oorsprong",
-    "p": "Kombucha is geen thee die van bladeren wordt gezet om meteen te drinken, maar gezoete zwarte of groene thee die is gefermenteerd door een symbiotische cultuur van gisten en azijnzuurbacteriën. De oorsprong wordt vaak in Noordoost-China of rond de Bohaizee geplaatst, maar vroege documentatie is te schaars om een datum vast te stellen. Beweringen dat het rond 220 v.Chr. werd gedronken, kunnen het beste worden gelezen als een latere traditie die in algemene beschrijvingen wordt herhaald, eerder dan als een gedocumenteerd begin. De duidelijkere volgorde is het verschijnen ervan in Europese geschriften tegen het midden van de negentiende eeuw, de verspreiding door Rusland, Oost-Europa en Duitsland in het begin van de twintigste eeuw, en een Japanse rage van thuisbrouwen nadat in 1974 een populair boek verscheen. Tegenwoordig bestaan gebottelde producten en thuisfermentatie naast elkaar, en bepalen de afstamming van de cultuur en de productiemethode een product meer dan welke afzonderlijke plaats van oorsprong ook. Vaak wordt gezegd dat de naam is verward met de Japanse kombu-cha, kelpthee; een verhaal dat een arts genaamd Kombu in 414 n.Chr. thee aan een Japanse keizer aanbood, moet als traditie worden gelezen, niet als gedocumenteerde geschiedenis."
-   },
-   {
-    "h": "De fermentatieomgeving",
-    "p": "Bij kombucha werkt de fermentatieomgeving directer dan het terroir van een theetuin. De oorsprong en kwaliteit van de basisthee, de hoeveelheid suiker, het karakter van het water en de microbiële samenstelling van de cultuur vormen de basis van de smaak. Een wijde opening van het vat stelt meer oppervlak bloot aan zuurstof, wat azijnzuurbacteriën stimuleert en de zuurgraad sneller verdiept, terwijl warmere temperaturen het metabolisme van zowel gisten als bacteriën versnellen. De cellulosefilm die zich aan het oppervlak vormt, is een structuur die door de cultuur wordt gemaakt; de dikte alleen garandeert geen kwaliteit. Bij een tweede fermentatie met fruit of gember creëren de oorsprong en het suikergehalte van het toegevoegde ingrediënt een nieuwe laag. Producten met dezelfde naam kunnen daarom, afhankelijk van de omstandigheden in de fermentatieruimte, in heel verschillende smaakrichtingen bewegen."
-   },
-   {
-    "h": "Aroma en smaak",
-    "p": "Goed gefermenteerde kombucha begint met een zuurgraad die doet denken aan appelazijn, gevolgd door resterende zoetheid en het aroma van de basisthee, terwijl koolstofdioxide licht prikkelt in de mond. Een basis van zwarte thee geeft doorgaans een diepere kleur en rondere indruk, terwijl een basis van groene thee helderder en grassiger is. Wanneer fruit of gember wordt toegevoegd, verschuift het centrum van het aroma naar dat ingrediënt, dus het is het beste om eerst de balans van de eerste fermentatie te beoordelen. Als alleen een scherpe azijnzuurgraad overblijft, of als zoetheid er zwaar overheen ligt, is de fermentatie te ver naar één kant doorgeslagen. Zichtbare schimmel of een rottende geur is geen kwestie van proefbeoordeling; zo'n partij moet worden weggegooid."
-   },
-   {
-    "h": "De chemie van fermentatie",
-    "p": "Kombuchafermentatie verbindt twee stadia van metabolisme. Gisten splitsen sucrose in glucose en fructose en zetten die om in ethanol en koolstofdioxide; azijnzuur- en andere bacteriën oxideren de ethanol vervolgens tot organische zuren zoals azijnzuur en gluconzuur. Naarmate zuren zich ophopen, wordt de omgeving zuurder en reguleert zij zowel het tempo van de fermentatie als de microbiële gemeenschap. Enige cafeïne en polyfenolen uit de basisthee blijven na fermentatie aanwezig, maar hun hoeveelheden hangen af van de grondstof en verdunning. Commerciële producten kunnen een kleine hoeveelheid alcohol bevatten, en als de fermentatie na het bottelen doorgaat, kunnen koolzuur, zuurgraad en alcoholconcentratie allemaal veranderen."
-   },
-   {
-    "h": "Maken, serveren en bewaren",
-    "p": "Gezoete zwarte of groene thee wordt afgekoeld, geënt met de cultuur en startvloeistof, afgedekt zodat lucht kan passeren, en enkele dagen gefermenteerd. Zodra zuurgraad en zoetheid in balans zijn, wordt het gebotteld, soms met fruit of gember voor een tweede fermentatie die koolzuur opbouwt. De cultuur delen met buren zodat elk huishouden zijn eigen fermentatie kan voortzetten, maakt deel uit van de kombuchacultuur, en dezelfde ingrediënten leveren van huis tot huis iets verschillende smaken op. Serveer koud op 4–8 °C en open de fles langzaam zodat het koolzuur er niet uitspuit; bewaar gekoeld en drink het snel na opening, want als het warm blijft staan, gaat de fermentatie door en nemen zuurgraad en bruis toe. Rijke voeding, pittige gerechten en salades passen er goed bij, omdat de zuurheid en het bruis vet wegspoelen. Als gefermenteerde drank kan het een spoor van alcohol bevatten, dus kinderen en zwangere vrouwen doen er goed aan het etiket te controleren."
-   }
-  ],
-  "pl": [
-   {
-    "h": "Nazwa i pochodzenie",
-    "p": "Kombucha nie jest herbatą parzoną z liści do natychmiastowego picia, lecz słodzoną herbatą czarną lub zieloną fermentowaną przez symbiotyczną kulturę drożdży i bakterii kwasu octowego. Jej pochodzenie często umieszcza się w północno-wschodnich Chinach lub wokół Morza Bohai, jednak wczesna dokumentacja jest zbyt skąpa, by ustalić datę. Twierdzenia, że pito ją około 220 r. p.n.e., najlepiej czytać jako późniejszą tradycję powtarzaną w ogólnych opracowaniach, a nie jako udokumentowany początek. Jaśniejsza sekwencja to jej pojawienie się w piśmiennictwie europejskim w połowie XIX wieku, rozprzestrzenienie się przez Rosję, Europę Wschodnią i Niemcy na początku XX wieku oraz japońska moda na domowe warzenie po ukazaniu się popularnej książki w 1974 roku. Dziś produkty butelkowane i fermentacja domowa współistnieją, a rodowód kultury i metoda produkcji określają produkt bardziej niż jakiekolwiek jedno miejsce pochodzenia. Mówi się często, że nazwa została pomylona z japońską kombu-cha, herbatą z wodorostów kelp; opowieść, że lekarz imieniem Kombu ofiarował herbatę japońskiemu cesarzowi w 414 r. n.e., należy czytać jako tradycję, nie udokumentowaną historię."
-   },
-   {
-    "h": "Środowisko fermentacji",
-    "p": "W przypadku kombuchy środowisko fermentacji działa bardziej bezpośrednio niż terroir ogrodu herbacianego. Pochodzenie i gatunek herbaty bazowej, ilość cukru, charakter wody oraz skład mikrobiologiczny kultury tworzą podstawę smaku. Szeroki otwór naczynia wystawia większą powierzchnię na tlen, sprzyjając bakteriom kwasu octowego i szybciej pogłębiając kwasowość, natomiast wyższe temperatury przyspieszają metabolizm zarówno drożdży, jak i bakterii. Błonka celulozowa tworząca się na powierzchni jest strukturą wytwarzaną przez kulturę; sama jej grubość nie gwarantuje jakości. W drugiej fermentacji z owocami lub imbirem pochodzenie i zawartość cukru dodanego składnika tworzą kolejną warstwę. Produkty o tej samej nazwie mogą więc zmierzać w dość różnych kierunkach smakowych w zależności od warunków pomieszczenia fermentacji."
-   },
-   {
-    "h": "Aromat i smak",
-    "p": "Dobrze sfermentowana kombucha zaczyna się kwasowością przypominającą ocet jabłkowy, po której następuje resztkowa słodycz i aromat herbaty bazowej, a dwutlenek węgla lekko szczypie w usta. Baza z herbaty czarnej zwykle daje głębszy kolor i bardziej okrągłe wrażenie, natomiast baza z herbaty zielonej jest jaśniejsza i bardziej trawiasta. Gdy doda się owoce lub imbir, centrum aromatu przesuwa się ku temu składnikowi, dlatego najlepiej najpierw ocenić równowagę pierwszej fermentacji. Jeśli pozostaje jedynie ostra octowa kwasowość albo słodycz ciężko ją przykrywa, fermentacja przechyliła się zbyt daleko w jedną stronę. Widoczna pleśń lub zgniły zapach nie są kwestią oceny smakowej; taką partię należy wyrzucić."
-   },
-   {
-    "h": "Chemia fermentacji",
-    "p": "Fermentacja kombuchy łączy dwa etapy metabolizmu. Drożdże rozszczepiają sacharozę na glukozę i fruktozę i przekształcają je w etanol i dwutlenek węgla; bakterie kwasu octowego i inne bakterie utleniają następnie etanol do kwasów organicznych, takich jak kwas octowy i kwas glukonowy. W miarę gromadzenia się kwasów środowisko staje się bardziej kwaśne i reguluje zarówno tempo fermentacji, jak i społeczność drobnoustrojów. Część kofeiny i polifenoli z herbaty bazowej pozostaje po fermentacji, lecz ich ilości zależą od surowca i rozcieńczenia. Produkty handlowe mogą zawierać niewielką ilość alkoholu, a jeśli fermentacja trwa po zabutelkowaniu, nasycenie gazem, kwasowość i stężenie alkoholu mogą się zmieniać."
-   },
-   {
-    "h": "Przygotowanie, podawanie i przechowywanie",
-    "p": "Słodzoną herbatę czarną lub zieloną studzi się, szczepi kulturą i płynem startowym, przykrywa tak, by powietrze mogło przechodzić, i fermentuje przez kilka dni. Gdy kwasowość i słodycz są zrównoważone, butelkuje się ją, czasem z owocami lub imbirem do drugiej fermentacji, która buduje nasycenie gazem. Dzielenie się kulturą z sąsiadami, aby każde gospodarstwo mogło kontynuować własną fermentację, jest częścią kultury kombuchy, a te same składniki dają nieco inne smaki w różnych domach. Podawać schłodzoną w temperaturze 4–8 °C i otwierać butelkę powoli, aby gaz nie wystrzelił; przechowywać w lodówce i wypić wkrótce po otwarciu, ponieważ pozostawiona w cieple fermentacja trwa, a kwasowość i musowanie rosną. Dobrze pasują do niej tłuste potrawy, dania pikantne i sałatki, gdyż kwasowość i musowanie spłukują tłuszcz. Jako napój fermentowany może zawierać ślad alkoholu, dlatego dzieci i kobiety w ciąży dobrze zrobią, sprawdzając etykietę."
-   }
-  ],
-  "pt": [
-   {
-    "h": "Nome e origens",
-    "p": "A kombucha não é um chá preparado a partir de folhas para beber de imediato, mas chá preto ou verde adoçado fermentado por uma cultura simbiótica de leveduras e bactérias do ácido acético. A sua origem é frequentemente situada no nordeste da China ou em torno do mar de Bohai, mas a documentação inicial é demasiado escassa para fixar uma data. As afirmações de que era bebida por volta de 220 a.C. devem ser lidas como uma tradição posterior repetida em relatos gerais, e não como um começo documentado. A sequência mais clara é o seu aparecimento na escrita europeia em meados do século XIX, a sua propagação pela Rússia, Europa de Leste e Alemanha no início do século XX, e uma moda de produção caseira no Japão depois de um livro popular ter surgido em 1974. Hoje, os produtos engarrafados e a fermentação caseira coexistem, e a linhagem da cultura e o método de produção definem um produto mais do que qualquer lugar de origem único. Diz-se frequentemente que o nome foi confundido com o kombu-cha japonês, chá de alga kelp; a história de que um médico chamado Kombu apresentou chá a um imperador japonês em 414 d.C. deve ser lida como tradição, não como história documentada."
-   },
-   {
-    "h": "O ambiente de fermentação",
-    "p": "Para a kombucha, o ambiente de fermentação atua mais diretamente do que o terroir de um jardim de chá. A origem e a qualidade do chá de base, a quantidade de açúcar, o caráter da água e a composição microbiana da cultura formam a base do sabor. A boca larga de um recipiente expõe mais superfície ao oxigénio, favorecendo as bactérias do ácido acético e aprofundando a acidez mais depressa, enquanto temperaturas mais quentes aceleram o metabolismo tanto das leveduras como das bactérias. A película de celulose que se forma à superfície é uma estrutura feita pela cultura; a sua espessura, por si só, não garante qualidade. Numa segunda fermentação com fruta ou gengibre, a origem e o teor de açúcar do ingrediente acrescentado criam outra camada. Produtos com o mesmo nome podem, por isso, seguir direções de sabor bastante diferentes conforme as condições da sala de fermentação."
-   },
-   {
-    "h": "Aroma e sabor",
-    "p": "Uma kombucha bem fermentada começa com uma acidez que lembra vinagre de maçã, seguida da doçura residual e do aroma do chá de base, enquanto o dióxido de carbono pica levemente a boca. Uma base de chá preto tende a dar uma cor mais profunda e uma impressão mais redonda, ao passo que uma base de chá verde é mais clara e mais herbácea. Quando se acrescenta fruta ou gengibre, o centro do aroma desloca-se para esse ingrediente, pelo que é melhor avaliar primeiro o equilíbrio da fermentação primária. Se restar apenas uma acidez cortante de vinagre, ou se a doçura se sobrepuser pesadamente, a fermentação inclinou-se demasiado para um lado. Bolor visível ou um cheiro pútrido não são matéria para julgamento pela prova; um lote assim deve ser descartado."
-   },
-   {
-    "h": "A química da fermentação",
-    "p": "A fermentação da kombucha une duas fases de metabolismo. As leveduras dividem a sacarose em glicose e frutose e convertem-nas em etanol e dióxido de carbono; as bactérias do ácido acético e outras bactérias oxidam depois o etanol em ácidos orgânicos, como o ácido acético e o ácido glucónico. À medida que os ácidos se acumulam, o ambiente torna-se mais ácido e regula tanto o ritmo da fermentação como a comunidade microbiana. Parte da cafeína e dos polifenóis do chá de base permanece após a fermentação, mas as suas quantidades dependem da matéria-prima e da diluição. Os produtos comerciais podem conter uma pequena quantidade de álcool e, se a fermentação continuar após o engarrafamento, a carbonatação, a acidez e a concentração de álcool podem todas mudar."
-   },
-   {
-    "h": "Preparação, serviço e conservação",
-    "p": "O chá preto ou verde adoçado é arrefecido, inoculado com a cultura e o líquido iniciador, coberto de modo a deixar passar o ar e fermentado durante vários dias. Quando a acidez e a doçura estão equilibradas, é engarrafado, por vezes com fruta ou gengibre para uma segunda fermentação que cria carbonatação. Partilhar a cultura com os vizinhos para que cada casa possa continuar a sua própria fermentação faz parte da cultura da kombucha, e os mesmos ingredientes produzem sabores ligeiramente diferentes de casa para casa. Sirva frio, a 4–8 °C, e abra a garrafa devagar para que a carbonatação não saia de repente; mantenha refrigerado e beba pouco depois de abrir, porque, deixado ao calor, a fermentação continua e a acidez e a efervescência aumentam. Comida rica, pratos picantes e saladas combinam bem com ela, pois a acidez e a efervescência enxaguam a gordura. Como bebida fermentada, pode conter um vestígio de álcool, pelo que crianças e grávidas fazem bem em verificar o rótulo."
-   }
-  ],
-  "ru": [
-   {
-    "h": "Название и происхождение",
-    "p": "Комбуча — это не чай, заваренный из листьев для немедленного употребления, а подслащённый чёрный или зелёный чай, ферментированный симбиотической культурой дрожжей и уксуснокислых бактерий. Её происхождение часто связывают с северо-восточным Китаем или районом Бохайского моря, однако ранних документальных свидетельств слишком мало, чтобы установить точную дату. Утверждения о том, что её пили около 220 года до н. э., лучше рассматривать как позднюю традицию, повторяемую в общих описаниях, а не как документированное начало. Более ясная последовательность такова: появление в европейских письменных источниках к середине XIX века, распространение через Россию, Восточную Европу и Германию в начале XX века и мода на домашнее приготовление в Японии после выхода популярной книги в 1974 году. Сегодня бутилированные продукты и домашняя ферментация сосуществуют, и продукт определяет скорее происхождение культуры и способ производства, чем какое-либо одно место возникновения. Часто говорят, что название было спутано с японским комбу-тя — чаем из водоросли комбу; историю о том, что врач по имени Комбу в 414 году н. э. преподнёс чай японскому императору, следует воспринимать как предание, а не как документированную историю."
-   },
-   {
-    "h": "Среда ферментации",
-    "p": "Для комбучи среда ферментации действует более непосредственно, чем терруар чайного сада. Происхождение и сорт базового чая, количество сахара, характер воды и микробный состав культуры образуют основу вкуса. Широкое горлышко сосуда открывает большую поверхность доступу кислорода, стимулируя уксуснокислые бактерии и быстрее усиливая кислотность, а более тёплые температуры ускоряют метаболизм как дрожжей, так и бактерий. Целлюлозная плёнка, образующаяся на поверхности, — это структура, созданная культурой; одна лишь её толщина не гарантирует качества. При вторичной ферментации с фруктами или имбирём происхождение и содержание сахара в добавленном ингредиенте создают ещё один слой. Поэтому продукты с одинаковым названием могут двигаться в совершенно разных вкусовых направлениях в зависимости от условий помещения для ферментации."
-   },
-   {
-    "h": "Аромат и вкус",
-    "p": "Хорошо ферментированная комбуча начинается с кислотности, напоминающей яблочный уксус, за которой следуют остаточная сладость и аромат базового чая, а углекислый газ слегка покалывает во рту. Основа из чёрного чая, как правило, даёт более глубокий цвет и более округлое впечатление, тогда как основа из зелёного чая прозрачнее и более травяниста. Когда добавляют фрукты или имбирь, центр аромата смещается к этому ингредиенту, поэтому лучше сначала оценить баланс первичной ферментации. Если остаётся только резкая уксусная кислотность или если сладость тяжело нависает над ней, ферментация слишком сильно склонилась в одну сторону. Видимая плесень или гнилостный запах — не предмет дегустационной оценки; такую партию следует выбросить."
-   },
-   {
-    "h": "Химия ферментации",
-    "p": "Ферментация комбучи объединяет две стадии метаболизма. Дрожжи расщепляют сахарозу на глюкозу и фруктозу и превращают их в этанол и углекислый газ; затем уксуснокислые и другие бактерии окисляют этанол в органические кислоты, такие как уксусная и глюконовая. По мере накопления кислот среда становится более кислой и регулирует как темп ферментации, так и микробное сообщество. Некоторое количество кофеина и полифенолов из базового чая остаётся после ферментации, но их количество зависит от сырья и разбавления. Коммерческие продукты могут содержать небольшое количество алкоголя, и если ферментация продолжается после розлива в бутылки, газация, кислотность и концентрация алкоголя могут меняться."
-   },
-   {
-    "h": "Приготовление, подача и хранение",
-    "p": "Подслащённый чёрный или зелёный чай охлаждают, вносят в него культуру и стартовую жидкость, накрывают так, чтобы проходил воздух, и ферментируют несколько дней. Как только кислотность и сладость приходят в равновесие, напиток разливают по бутылкам, иногда с фруктами или имбирём для вторичной ферментации, создающей газацию. Делиться культурой с соседями, чтобы каждое домохозяйство могло продолжать собственную ферментацию, — часть культуры комбучи, и одни и те же ингредиенты дают немного разные вкусы от дома к дому. Подавайте охлаждённой при 4–8 °C и открывайте бутылку медленно, чтобы газ не вырвался наружу; храните в холодильнике и выпивайте вскоре после открытия, потому что в тепле ферментация продолжается, а кислотность и шипучесть усиливаются. Жирная пища, острые блюда и салаты хорошо подходят к ней, так как кислинка и шипучесть смывают жир. Как ферментированный напиток, она может содержать следы алкоголя, поэтому детям и беременным женщинам стоит проверять этикетку."
-   }
-  ],
-  "sv": [
-   {
-    "h": "Namn och ursprung",
-    "p": "Kombucha är inte ett te bryggt av blad för omedelbar konsumtion, utan sötat svart eller grönt te fermenterat av en symbiotisk kultur av jäst och ättiksyrabakterier. Dess ursprung placeras ofta i nordöstra Kina eller runt Bohaibukten, men tidig dokumentation är för tunn för att fastställa ett datum. Påståenden om att det dracks omkring 220 f.Kr. bör bäst läsas som en senare tradition som upprepas i allmänna redogörelser snarare än som en dokumenterad början. Den tydligare följden är dess framträdande i europeiska skrifter vid mitten av artonhundratalet, dess spridning genom Ryssland, Östeuropa och Tyskland i början av nittonhundratalet, och en japansk hembryggningsmode efter att en populär bok kom ut 1974. I dag samexisterar buteljerade produkter och hemfermentering, och kulturens härstamning och produktionsmetoden definierar en produkt mer än någon enskild ursprungsplats. Namnet sägs ofta ha förväxlats med japansk kombu-cha, tångte; en berättelse om att en läkare vid namn Kombu presenterade te för en japansk kejsare år 414 e.Kr. bör läsas som tradition, inte dokumenterad historia."
-   },
-   {
-    "h": "Fermenteringsmiljön",
-    "p": "För kombucha verkar fermenteringsmiljön mer direkt än en teträdgårds terroir. Basteets ursprung och kvalitet, mängden socker, vattnets karaktär och kulturens mikrobiella sammansättning utgör smakens grund. En vid kärlmynning exponerar mer yta för syre, vilket uppmuntrar ättiksyrabakterier och fördjupar syrligheten snabbare, medan varmare temperaturer påskyndar metabolismen hos både jäst och bakterier. Cellulosahinnan som bildas på ytan är en struktur gjord av kulturen; dess tjocklek ensam garanterar inte kvalitet. Vid en andra fermentering med frukt eller ingefära skapar den tillsatta ingrediensens ursprung och sockerhalt ytterligare ett lager. Produkter med samma namn kan därför röra sig i ganska olika smakriktningar beroende på förhållandena i fermenteringsrummet."
-   },
-   {
-    "h": "Arom och smak",
-    "p": "Välfermenterad kombucha börjar med en syrlighet som påminner om äppelvinäger, följd av kvarvarande sötma och aromen av basteet, medan koldioxid lätt sticker i munnen. En bas av svart te tenderar att ge djupare färg och rundare intryck, medan en bas av grönt te är klarare och gräsigare. När frukt eller ingefära tillsätts flyttas aromens centrum mot den ingrediensen, så det är bäst att först bedöma balansen i den primära fermenteringen. Om bara en skarp vinägersyrlighet återstår, eller om sötman ligger tungt över den, har fermenteringen lutat för långt åt ett håll. Synlig mögel eller en rutten lukt är inte en fråga för smakbedömning; en sådan sats bör kasseras."
-   },
-   {
-    "h": "Fermenteringens kemi",
-    "p": "Kombuchafermentering förenar två stadier av metabolism. Jäst delar sackaros i glukos och fruktos och omvandlar dem till etanol och koldioxid; ättiksyra- och andra bakterier oxiderar sedan etanolen till organiska syror såsom ättiksyra och glukonsyra. När syror ackumuleras blir miljön surare och reglerar både fermenteringens takt och det mikrobiella samhället. En del koffein och polyfenoler från basteet finns kvar efter fermenteringen, men deras mängder beror på råmaterialet och utspädningen. Kommersiella produkter kan innehålla en liten mängd alkohol, och om fermenteringen fortsätter efter buteljering kan kolsyra, syrlighet och alkoholkoncentration alla förändras."
-   },
-   {
-    "h": "Tillverkning, servering och förvaring",
-    "p": "Sötat svart eller grönt te kyls, ympas med kulturen och startvätska, täcks så att luft kan passera, och fermenteras i flera dagar. När syrlighet och sötma är i balans buteljeras det, ibland med frukt eller ingefära för en andra fermentering som bygger upp kolsyra. Att dela kulturen med grannar så att varje hushåll kan fortsätta sin egen fermentering är en del av kombuchakulturen, och samma ingredienser ger något olika smaker från hus till hus. Servera kallt vid 4–8 °C och öppna flaskan långsamt så att kolsyran inte rusar ut; förvara i kylskåp och drick snart efter öppnandet, eftersom fermenteringen fortsätter om den lämnas varm och syrligheten och bubblorna ökar. Rik mat, kryddstarka rätter och sallader passar väl till det, eftersom syrligheten och bubblorna sköljer bort fett. Som fermenterad dryck kan det innehålla ett spår av alkohol, så barn och gravida kvinnor gör klokt i att kontrollera etiketten."
-   }
-  ],
-  "th": [
-   {
-    "h": "ชื่อและต้นกำเนิด",
-    "p": "คอมบูชาไม่ใช่ชาที่ชงจากใบเพื่อดื่มทันที แต่เป็นชาดำหรือชาเขียวที่เติมน้ำตาลแล้วหมักด้วยกลุ่มจุลินทรีย์ที่อยู่ร่วมกันแบบพึ่งพากันของยีสต์และแบคทีเรียกรดอะซิติก ต้นกำเนิดของมันมักถูกวางไว้ทางตะวันออกเฉียงเหนือของจีนหรือรอบทะเลโป๋ไห่ แต่เอกสารยุคแรกมีน้อยเกินไปที่จะกำหนดปีได้ ข้ออ้างว่ามันถูกดื่มราว 220 ปีก่อนคริสตกาลควรอ่านว่าเป็นธรรมเนียมในภายหลังที่ถูกเล่าซ้ำในงานเขียนทั่วไป มากกว่าจะเป็นจุดเริ่มต้นที่มีเอกสารยืนยัน ลำดับที่ชัดเจนกว่าคือการปรากฏในงานเขียนยุโรปในช่วงกลางศตวรรษที่สิบเก้า การแพร่ผ่านรัสเซีย ยุโรปตะวันออก และเยอรมนีในช่วงต้นศตวรรษที่ยี่สิบ และกระแสการหมักเองที่บ้านในญี่ปุ่นหลังหนังสือยอดนิยมเล่มหนึ่งออกในปี 1974 ปัจจุบันผลิตภัณฑ์บรรจุขวดและการหมักที่บ้านอยู่ร่วมกัน และสายพันธุ์ของเชื้อหมักกับวิธีผลิตเป็นตัวกำหนดผลิตภัณฑ์มากกว่าสถานที่ต้นกำเนิดเพียงแห่งเดียว ชื่อมักถูกกล่าวว่าสับสนกับคอมบุชะของญี่ปุ่น คือชาสาหร่ายเคลป์ เรื่องเล่าที่แพทย์ชื่อคอมบุถวายชาแด่จักรพรรดิญี่ปุ่นในปี ค.ศ. 414 ควรอ่านว่าเป็นตำนาน ไม่ใช่ประวัติศาสตร์ที่มีเอกสารยืนยัน"
-   },
-   {
-    "h": "สภาพแวดล้อมการหมัก",
-    "p": "สำหรับคอมบูชา สภาพแวดล้อมการหมักส่งผลโดยตรงกว่าสภาพดินและภูมิอากาศของสวนชา แหล่งที่มาและเกรดของชาพื้นฐาน ปริมาณน้ำตาล ลักษณะของน้ำ และองค์ประกอบจุลินทรีย์ของเชื้อหมักเป็นรากฐานของรสชาติ ปากภาชนะที่กว้างเปิดพื้นผิวให้สัมผัสออกซิเจนมากขึ้น ส่งเสริมแบคทีเรียกรดอะซิติกและทำให้ความเป็นกรดลึกขึ้นเร็วขึ้น ขณะที่อุณหภูมิที่อุ่นกว่าเร่งการเผาผลาญของทั้งยีสต์และแบคทีเรีย แผ่นเซลลูโลสที่ก่อตัวบนผิวเป็นโครงสร้างที่เชื้อหมักสร้างขึ้น ความหนาของมันเพียงอย่างเดียวไม่รับประกันคุณภาพ ในการหมักครั้งที่สองกับผลไม้หรือขิง แหล่งที่มาและปริมาณน้ำตาลของส่วนผสมที่เติมสร้างอีกชั้นหนึ่ง ผลิตภัณฑ์ชื่อเดียวกันจึงสามารถไปในทิศทางรสชาติที่ต่างกันมากตามเงื่อนไขของห้องหมัก"
-   },
-   {
-    "h": "กลิ่นและรสชาติ",
-    "p": "คอมบูชาที่หมักดีเริ่มด้วยความเป็นกรดที่ชวนให้นึกถึงน้ำส้มสายชูแอปเปิล ตามด้วยความหวานที่เหลือและกลิ่นของชาพื้นฐาน ขณะที่คาร์บอนไดออกไซด์ซ่าเบา ๆ ในปาก พื้นฐานชาดำมักให้สีเข้มกว่าและความรู้สึกกลมกว่า ส่วนพื้นฐานชาเขียวใสกว่าและมีกลิ่นหญ้ามากกว่า เมื่อเติมผลไม้หรือขิง ศูนย์กลางของกลิ่นจะเลื่อนไปทางส่วนผสมนั้น จึงดีที่สุดที่จะประเมินความสมดุลของการหมักครั้งแรกก่อน หากเหลือเพียงความเป็นกรดน้ำส้มสายชูที่แหลมคม หรือความหวานหนักอึ้งทับอยู่ การหมักได้เอียงไปทางหนึ่งมากเกินไป ราที่มองเห็นได้หรือกลิ่นเน่าไม่ใช่เรื่องของการชิมเพื่อตัดสิน ควรทิ้งชุดนั้นไป"
-   },
-   {
-    "h": "เคมีของการหมัก",
-    "p": "การหมักคอมบูชาเชื่อมสองระยะของการเผาผลาญ ยีสต์แยกซูโครสเป็นกลูโคสและฟรักโทสและเปลี่ยนเป็นเอทานอลและคาร์บอนไดออกไซด์ จากนั้นแบคทีเรียกรดอะซิติกและแบคทีเรียอื่นออกซิไดซ์เอทานอลเป็นกรดอินทรีย์ เช่น กรดอะซิติกและกรดกลูโคนิก เมื่อกรดสะสม สภาพแวดล้อมเป็นกรดมากขึ้นและควบคุมทั้งจังหวะการหมักและชุมชนจุลินทรีย์ คาเฟอีนและโพลีฟีนอลบางส่วนจากชาพื้นฐานยังคงอยู่หลังการหมัก แต่ปริมาณขึ้นอยู่กับวัตถุดิบและการเจือจาง ผลิตภัณฑ์เชิงพาณิชย์อาจมีแอลกอฮอล์ปริมาณเล็กน้อย และหากการหมักดำเนินต่อหลังบรรจุขวด ความซ่า ความเป็นกรด และความเข้มข้นของแอลกอฮอล์ล้วนเปลี่ยนได้"
-   },
-   {
-    "h": "การทำ การเสิร์ฟ และการเก็บรักษา",
-    "p": "ชาดำหรือชาเขียวที่เติมน้ำตาลจะถูกทำให้เย็น ใส่เชื้อหมักและน้ำเชื้อเริ่มต้น ปิดไว้ให้อากาศผ่านได้ และหมักหลายวัน เมื่อความเป็นกรดและความหวานสมดุลแล้วจะบรรจุขวด บางครั้งใส่ผลไม้หรือขิงสำหรับการหมักครั้งที่สองที่สร้างความซ่า การแบ่งเชื้อหมักให้เพื่อนบ้านเพื่อให้แต่ละบ้านหมักของตนเองต่อได้เป็นส่วนหนึ่งของวัฒนธรรมคอมบูชา และส่วนผสมเดียวกันให้รสชาติที่ต่างกันเล็กน้อยจากบ้านหนึ่งไปอีกบ้านหนึ่ง เสิร์ฟเย็นที่ 4–8 °C และเปิดขวดช้า ๆ เพื่อให้ความซ่าไม่พุ่งออกมา เก็บในตู้เย็นและดื่มเร็วหลังเปิด เพราะหากทิ้งไว้ในที่อุ่น การหมักจะดำเนินต่อและความเป็นกรดกับความซ่าจะเพิ่มขึ้น อาหารมัน อาหารเผ็ด และสลัดเข้ากันได้ดี เพราะความเปรี้ยวและความซ่าชะล้างไขมัน ในฐานะเครื่องดื่มหมัก มันอาจมีแอลกอฮอล์เพียงเล็กน้อย เด็กและสตรีมีครรภ์จึงควรตรวจสอบฉลาก"
-   }
-  ],
-  "tur": [
-   {
-    "h": "Adı ve kökeni",
-    "p": "Kombucha, hemen içmek için yapraklardan demlenen bir çay değil, tatlandırılmış siyah veya yeşil çayın maya ve asetik asit bakterilerinden oluşan simbiyotik bir kültürle fermente edilmiş hâlidir. Kökeni sıklıkla Çin'in kuzeydoğusuna veya Bohai Denizi çevresine yerleştirilir, ancak erken dönem belgeleri bir tarih belirlemek için fazla yetersizdir. MÖ 220 dolaylarında içildiği yönündeki iddialar, belgelenmiş bir başlangıçtan ziyade genel anlatılarda tekrarlanan daha geç bir gelenek olarak okunmalıdır. Daha net sıralama, 19. yüzyılın ortalarına gelindiğinde Avrupa yazılarında ortaya çıkışı, 20. yüzyılın başlarında Rusya, Doğu Avrupa ve Almanya üzerinden yayılışı ve 1974'te popüler bir kitabın yayımlanmasının ardından Japonya'da evde yapım modasıdır. Bugün şişelenmiş ürünler ile evde fermentasyon bir arada var olur ve bir ürünü tek bir köken yerinden çok kültürün soyu ve üretim yöntemi tanımlar. Adının sıklıkla Japon kombu-cha'sı, yani kelp çayı ile karıştırıldığı söylenir; Kombu adlı bir hekimin MS 414'te bir Japon imparatoruna çay sunduğu hikâyesi belgelenmiş tarih değil, gelenek olarak okunmalıdır."
-   },
-   {
-    "h": "Fermentasyon ortamı",
-    "p": "Kombucha için fermentasyon ortamı, bir çay bahçesinin teruarından daha doğrudan etki eder. Temel çayın kökeni ve kalitesi, şeker miktarı, suyun karakteri ve kültürün mikrobiyal bileşimi lezzetin temelini oluşturur. Geniş bir kap ağzı daha fazla yüzeyi oksijene maruz bırakarak asetik asit bakterilerini teşvik eder ve asiditeyi daha hızlı derinleştirirken, daha sıcak sıcaklıklar hem mayaların hem de bakterilerin metabolizmasını hızlandırır. Yüzeyde oluşan selüloz pelikül, kültür tarafından yapılan bir yapıdır; kalınlığı tek başına kaliteyi garanti etmez. Meyve veya zencefille yapılan ikinci fermentasyonda, eklenen malzemenin kökeni ve şeker içeriği başka bir katman oluşturur. Bu nedenle aynı ada sahip ürünler, fermentasyon odasının koşullarına göre oldukça farklı lezzet yönlerine gidebilir."
-   },
-   {
-    "h": "Aroma ve tat",
-    "p": "İyi fermente edilmiş kombucha, elma sirkesini andıran bir asiditeyle başlar; ardından kalan tatlılık ve temel çayın aroması gelirken karbondioksit ağızda hafifçe karıncalanır. Siyah çay temeli daha derin bir renk ve daha yuvarlak bir izlenim verme eğilimindeyken, yeşil çay temeli daha berrak ve daha çimenimsidir. Meyve veya zencefil eklendiğinde aromanın merkezi o malzemeye kayar, bu yüzden önce birincil fermentasyonun dengesini değerlendirmek en iyisidir. Yalnızca keskin bir sirke asiditesi kalıyorsa veya tatlılık onun üzerinde ağır bir şekilde oturuyorsa, fermentasyon bir yöne fazla eğilmiştir. Görünen küf veya kokuşmuş bir koku, tatma değerlendirmesi konusu değildir; böyle bir parti atılmalıdır."
-   },
-   {
-    "h": "Fermentasyonun kimyası",
-    "p": "Kombucha fermentasyonu iki metabolizma aşamasını birleştirir. Mayalar sakarozu glikoz ve fruktoza ayırır ve bunları etanol ve karbondioksite dönüştürür; asetik asit ve diğer bakteriler daha sonra etanolü asetik ve glukonik asit gibi organik asitlere oksitler. Asitler biriktikçe ortam daha asidik hâle gelir ve hem fermentasyonun hızını hem de mikrobiyal topluluğu düzenler. Temel çaydaki kafein ve polifenollerin bir kısmı fermentasyondan sonra kalır, ancak miktarları ham maddeye ve seyreltmeye bağlıdır. Ticari ürünler küçük miktarda alkol içerebilir ve fermentasyon şişelemeden sonra devam ederse karbonasyon, asidite ve alkol konsantrasyonunun hepsi değişebilir."
-   },
-   {
-    "h": "Yapımı, servisi ve saklanması",
-    "p": "Tatlandırılmış siyah veya yeşil çay soğutulur, kültür ve başlangıç sıvısıyla aşılanır, hava geçebilecek şekilde örtülür ve birkaç gün fermente edilir. Asidite ve tatlılık dengelendiğinde şişelenir, bazen karbonasyon oluşturan ikinci bir fermentasyon için meyve veya zencefille birlikte. Her hanenin kendi fermentasyonunu sürdürebilmesi için kültürü komşularla paylaşmak kombucha kültürünün bir parçasıdır ve aynı malzemeler evden eve hafifçe farklı lezzetler verir. 4–8 °C'de soğuk servis edin ve karbonasyon dışarı fışkırmasın diye şişeyi yavaşça açın; buzdolabında saklayın ve açtıktan sonra kısa sürede için, çünkü sıcak bırakılırsa fermentasyon devam eder ve asidite ile gaz artar. Zengin yemekler, baharatlı yemekler ve salatalar ona iyi uyar, çünkü ekşilik ve gaz yağı yıkayıp götürür. Fermente bir içecek olarak eser miktarda alkol barındırabileceğinden, çocukların ve hamile kadınların etiketi kontrol etmesi iyi olur."
-   }
-  ],
-  "vi": [
-   {
-    "h": "Tên gọi và nguồn gốc",
-    "p": "Kombucha không phải là trà pha từ lá để uống ngay, mà là trà đen hoặc trà xanh có đường được lên men bởi một quần thể cộng sinh gồm nấm men và vi khuẩn axit axetic. Nguồn gốc của nó thường được đặt ở đông bắc Trung Quốc hoặc quanh biển Bột Hải, nhưng tài liệu ban đầu quá ít để xác định một niên đại. Những khẳng định rằng nó đã được uống vào khoảng năm 220 TCN nên được xem là một truyền thống về sau được lặp lại trong các tài liệu phổ thông hơn là một khởi đầu có chứng cứ. Trình tự rõ ràng hơn là sự xuất hiện của nó trong văn liệu châu Âu vào giữa thế kỷ XIX, sự lan truyền qua Nga, Đông Âu và Đức vào đầu thế kỷ XX, và trào lưu tự làm tại nhà ở Nhật Bản sau khi một cuốn sách phổ biến ra đời năm 1974. Ngày nay sản phẩm đóng chai và lên men tại nhà cùng tồn tại, và dòng dõi của giống men cùng phương pháp sản xuất định nghĩa một sản phẩm hơn bất kỳ nơi xuất xứ duy nhất nào. Tên gọi thường được cho là đã bị nhầm với kombu-cha của Nhật Bản, trà tảo bẹ; câu chuyện một thầy thuốc tên Kombu dâng trà cho một hoàng đế Nhật Bản vào năm 414 CN nên được xem là truyền thuyết, không phải lịch sử có chứng cứ."
-   },
-   {
-    "h": "Môi trường lên men",
-    "p": "Đối với kombucha, môi trường lên men tác động trực tiếp hơn thổ nhưỡng của một vườn trà. Nguồn gốc và cấp độ của trà nền, lượng đường, đặc tính của nước và thành phần vi sinh của giống men tạo thành nền tảng của hương vị. Miệng bình rộng để lộ nhiều bề mặt hơn với oxy, khuyến khích vi khuẩn axit axetic và làm độ chua sâu nhanh hơn, trong khi nhiệt độ ấm hơn đẩy nhanh quá trình trao đổi chất của cả nấm men và vi khuẩn. Lớp màng cellulose hình thành trên bề mặt là một cấu trúc do giống men tạo ra; độ dày của nó tự thân không bảo đảm chất lượng. Trong lần lên men thứ hai với trái cây hoặc gừng, nguồn gốc và hàm lượng đường của nguyên liệu thêm vào tạo nên một lớp nữa. Vì vậy các sản phẩm cùng tên có thể đi theo những hướng hương vị khá khác nhau tùy theo điều kiện của phòng lên men."
-   },
-   {
-    "h": "Hương và vị",
-    "p": "Kombucha lên men tốt bắt đầu bằng độ chua gợi nhớ giấm táo, tiếp theo là vị ngọt còn lại và hương của trà nền, trong khi khí carbon dioxide khẽ châm chích trong miệng. Nền trà đen có xu hướng cho màu sâu hơn và cảm giác tròn trịa hơn, trong khi nền trà xanh trong hơn và có hương cỏ hơn. Khi thêm trái cây hoặc gừng, trung tâm hương chuyển về nguyên liệu đó, vì vậy tốt nhất nên đánh giá sự cân bằng của lần lên men đầu tiên trước. Nếu chỉ còn độ chua giấm sắc, hoặc nếu vị ngọt nặng nề phủ lên trên, quá trình lên men đã nghiêng quá xa về một hướng. Nấm mốc nhìn thấy được hoặc mùi thối rữa không phải là vấn đề để nếm thử đánh giá; mẻ như vậy nên bỏ đi."
-   },
-   {
-    "h": "Hóa học của quá trình lên men",
-    "p": "Lên men kombucha kết nối hai giai đoạn trao đổi chất. Nấm men tách sucrose thành glucose và fructose và chuyển chúng thành ethanol và carbon dioxide; vi khuẩn axit axetic và các vi khuẩn khác sau đó oxy hóa ethanol thành các axit hữu cơ như axit axetic và axit gluconic. Khi axit tích tụ, môi trường trở nên chua hơn và điều tiết cả nhịp độ lên men lẫn cộng đồng vi sinh. Một phần caffeine và polyphenol từ trà nền còn lại sau lên men, nhưng lượng của chúng phụ thuộc vào nguyên liệu và độ pha loãng. Sản phẩm thương mại có thể chứa một lượng nhỏ cồn, và nếu lên men tiếp tục sau khi đóng chai, độ ga, độ chua và nồng độ cồn đều có thể thay đổi."
-   },
-   {
-    "h": "Cách làm, cách dùng và bảo quản",
-    "p": "Trà đen hoặc trà xanh có đường được làm nguội, cấy giống men và nước mồi, đậy lại sao cho không khí có thể đi qua, và lên men trong vài ngày. Khi độ chua và vị ngọt cân bằng, nó được đóng chai, đôi khi cùng trái cây hoặc gừng cho lần lên men thứ hai tạo độ ga. Chia sẻ giống men với hàng xóm để mỗi nhà có thể tiếp tục quá trình lên men của riêng mình là một phần của văn hóa kombucha, và cùng nguyên liệu cho ra hương vị hơi khác nhau từ nhà này sang nhà khác. Dùng lạnh ở 4–8 °C và mở chai từ từ để ga không trào ra; giữ trong tủ lạnh và uống sớm sau khi mở, vì để ấm, quá trình lên men tiếp tục và độ chua cùng độ ga tăng lên. Thức ăn giàu béo, món cay và salad hợp với nó, vì vị chua và ga rửa trôi chất béo. Là thức uống lên men, nó có thể chứa một lượng cồn rất nhỏ, vì vậy trẻ em và phụ nữ mang thai nên kiểm tra nhãn."
-   }
-  ],
-  "zh-CN": [
-   {
-    "h": "名称与起源",
-    "p": "康普茶不是现泡现饮的茶叶，而是用酵母与醋酸菌共生培养物发酵加糖红茶或绿茶制成的饮料。其起源常被认为在中国东北或渤海沿岸，但早期记录不足，难以确定年代。公元前220年左右已饮用的说法，更接近后世概说中反复出现的传承。较清晰的脉络是：19世纪中叶见于欧洲文献，20世纪初传至俄罗斯、东欧与德国；日本则在1974年相关书籍流行后兴起家庭发酵。如今瓶装产品与家庭发酵并存，培养物的谱系与制作方式比单一产地更能决定产品特性。因此讨论其起源时，应区分传承叙事与可核查的传播记录。"
-   },
-   {
-    "h": "发酵环境",
-    "p": "对康普茶而言，发酵环境比茶园风土作用更直接。基底茶的产地与等级、糖量、水质以及培养物的微生物构成，共同形成风味基础。发酵容器口越宽，接触氧气的面积越大，醋酸菌活动越活跃，酸味加深越快；温度越高，酵母与细菌代谢也越快。表面形成的纤维素膜是培养物生成的结构，其厚度本身并不保证品质。加入水果或生姜进行二次发酵时，添加材料的产地与含糖量又形成一层风味。因此，同名产品也会因发酵条件不同而呈现明显差异。留作下一批引子的发酵液比例也会影响酸化速度，仅凭原料表难以复现风味。"
-   },
-   {
-    "h": "香气与滋味",
-    "p": "发酵良好的康普茶先有近似苹果醋的酸味，随后是残留甜味与基底茶香，二氧化碳气泡轻轻刺激口腔。红茶基底颜色较深、口感较圆润，绿茶基底则更清澈、带草香。加入水果或生姜后，香气中心会转向该材料，因此宜先判断一次发酵是否平衡。若只剩刺鼻醋酸，或甜味过重叠加，说明发酵已偏向一端。若出现霉斑或腐败气味，不应靠品尝判断，应直接丢弃。气泡强弱随装瓶后发酵与保存温度而变，同一产品在不同开封时点印象也可能不同。判断时也应同时观察汤色是否清澈、气泡是否细腻。这也是判断发酵平衡的参考。"
-   },
-   {
-    "h": "发酵的化学",
-    "p": "康普茶发酵是两个代谢阶段的衔接。酵母将蔗糖分解为葡萄糖与果糖，再转化为乙醇与二氧化碳；醋酸菌等细菌随后氧化乙醇，生成醋酸、葡萄糖酸等有机酸。酸不断积累使环境酸化，并调节发酵速度与微生物群落。基底茶中的咖啡因与多酚在发酵后仍有部分保留，但含量取决于原料与稀释程度。市售产品可能含微量酒精，装瓶后若发酵继续，气泡、酸味与酒精浓度都可能变化。发酵越久，残糖越少、酸越多，甜酸比例是判断发酵程度最易读的指标。因此标签上的酒精与咖啡因信息也应一并确认。"
-   },
-   {
-    "h": "制作、饮用与保存",
-    "p": "将加糖红茶或绿茶冷却，加入酵母与醋酸菌培养物及发酵液，覆以透气盖发酵数日。酸甜平衡后装瓶，有时加入水果或生姜二次发酵以产生气泡。将培养物分给邻里、延续各家发酵，是康普茶文化的另一特点，相同原料也能产生不同风味。它不是现泡茶，请在4–8℃冷饮；开瓶时放慢，以免气泡溢出。请冷藏并在开封后尽快饮用。置于温暖处发酵会继续，酸味与气泡都会增强。与丰盛食物、辛辣菜肴、沙拉很搭，酸味与气泡洗去油脂，清爽口腔。过甜的甜点可能与酸味相冲；作为发酵饮品可能含微量酒精，儿童与孕妇最好查看标签。"
-   }
-  ]
- },
- "cat": "basics",
- "id": "basics-kombucha",
- "img": "images/culture/basics-kombucha.svg",
- "imgCredit": "Source: TEAKIPEDIA",
- "related": [],
- "summary": {
-  "ar": "مشروب مخمّر حامض وغازي يُصنع بتخمير الشاي المحلّى بالخمائر وبكتيريا حمض الخليك.",
-  "da": "En syrlig, kulsyreholdig fermenteret drik fremstillet ved at fermentere sødet te med gær og eddikesyrebakterier.",
-  "de": "Ein säuerliches, kohlensäurehaltiges fermentiertes Getränk, das durch die Fermentation von gesüßtem Tee mit Hefen und Essigsäurebakterien hergestellt wird.",
-  "en": "A tart, carbonated fermented drink made by fermenting sweetened tea with yeasts and acetic-acid bacteria.",
-  "es": "Una bebida fermentada ácida y carbonatada, elaborada fermentando té endulzado con levaduras y bacterias acéticas.",
-  "fi": "Kirpeä, hiilihapollinen fermentoitu juoma, joka valmistetaan fermentoimalla makeutettua teetä hiivojen ja etikkahappobakteerien avulla.",
-  "fr": "Une boisson fermentée acidulée et pétillante, obtenue en fermentant du thé sucré avec des levures et des bactéries acétiques.",
-  "hi": "मीठी चाय को यीस्ट और एसिटिक-अम्ल जीवाणुओं से किण्वित करके बनाया गया खट्टा, कार्बोनेटेड किण्वित पेय।",
-  "ind": "Minuman fermentasi berkarbonasi yang asam, dibuat dengan memfermentasi teh manis menggunakan ragi dan bakteri asam asetat.",
-  "it": "Una bevanda fermentata acidula e gassata, ottenuta fermentando tè dolcificato con lieviti e batteri acetici.",
-  "ja": "甘くした茶を酵母と酢酸菌で発酵させて作る、酸味のある炭酸発酵飲料です。",
-  "km": "ភេសជ្ជៈផ្អាប់ដែលមានជាតិជូរ និងមានឧស្ម័ន ធ្វើឡើងដោយការផ្អាប់តែដែលមានជាតិស្ករ ជាមួយមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។",
-  "ko": "단 차를 효모와 초산균으로 발효시킨, 새콤하고 탄산이 있는 발효 음료입니다.",
-  "mn": "Исгэгч мөөгөнцөр болон цууны хүчлийн бактериар чихэрлэсэн цайг исгэж хийдэг, исгэлэн, хийжүүлсэн исгэсэн ундаа.",
-  "ms": "Minuman fermentasi masam berkarbonat yang dibuat dengan memfermentasi teh bergula menggunakan yis dan bakteria asid asetik.",
-  "my": "သကြားထည့်ထားသော လက်ဖက်ရည်ကို တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများဖြင့် အချဉ်ဖောက်ပြီး ပြုလုပ်သော ချဉ်ပြီး ဂတ်စ်ပါသည့် အချဉ်ဖောက်အချိုရည်။",
-  "nl": "Een zure, koolzuurhoudende gefermenteerde drank, gemaakt door gezoete thee te fermenteren met gisten en azijnzuurbacteriën.",
-  "pl": "Kwaśny, gazowany napój fermentowany powstający przez fermentację słodzonej herbaty drożdżami i bakteriami kwasu octowego.",
-  "pt": "Uma bebida fermentada ácida e carbonatada, feita fermentando chá adoçado com leveduras e bactérias do ácido acético.",
-  "ru": "Кисловатый газированный ферментированный напиток, который получают путём ферментации подслащённого чая дрожжами и уксуснокислыми бактериями.",
-  "sv": "En syrlig, kolsyrad fermenterad dryck som görs genom att fermentera sötat te med jäst och ättiksyrabakterier.",
-  "th": "เครื่องดื่มหมักรสเปรี้ยว มีฟองก๊าซ ทำโดยหมักชาที่เติมน้ำตาลด้วยยีสต์และแบคทีเรียกรดอะซิติก",
-  "tur": "Tatlandırılmış çayın mayalar ve asetik asit bakterileriyle fermente edilmesiyle yapılan, ekşimsi ve gazlı fermente bir içecek.",
-  "vi": "Thức uống lên men chua, có ga, được làm bằng cách lên men trà có đường với nấm men và vi khuẩn axit axetic.",
-  "zh-CN": "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。"
- },
- "title": {
-  "ar": "الكومبوتشا — شاي مخمّر",
-  "da": "Kombucha — Fermenteret te",
-  "de": "Kombucha — fermentierter Tee",
-  "en": "Kombucha — Tea, Fermented",
-  "es": "Kombucha — Té fermentado",
-  "fi": "Kombucha — Fermentoitu tee",
-  "fr": "Kombucha — Un thé fermenté",
-  "hi": "कोम्बुचा — किण्वित चाय",
-  "ind": "Kombucha — Teh yang Difermentasi",
-  "it": "Kombucha — Tè fermentato",
-  "ja": "コンブチャ ― 発酵した茶",
-  "km": "កុំប៊ូចា — តែដែលបានផ្អាប់",
-  "ko": "콤부차 — 차를 발효시킨 음료",
-  "mn": "Комбуча — Исгэсэн цай",
-  "ms": "Kombucha — Teh yang Difermentasi",
-  "my": "ကွန်ဘူချာ — အချဉ်ဖောက်ထားသော လက်ဖက်ရည်",
-  "nl": "Kombucha — Thee, gefermenteerd",
-  "pl": "Kombucha — herbata fermentowana",
-  "pt": "Kombucha — Chá Fermentado",
-  "ru": "Комбуча — ферментированный чай",
-  "sv": "Kombucha — Fermenterat te",
-  "th": "คอมบูชา — ชาหมัก",
-  "tur": "Kombucha — Fermente Çay",
-  "vi": "Kombucha — Trà lên men",
-  "zh-CN": "康普茶——发酵的茶"
- }
-}
 ];
