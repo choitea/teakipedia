@@ -32161,7 +32161,7 @@ window.TEAFaiData = (function () {
     "group": "black",
     "kind": "tea",
     "hanja": "杜",
-    "sub": "Dooars Black Tea",
+    "sub": "Dooars Black Tea CTC",
     "alias": [
       "두아르 홍차",
       "두아르",
@@ -32170,7 +32170,7 @@ window.TEAFaiData = (function () {
     ],
     "hz": "杜阿爾斯紅茶",
     "hs": "杜阿尔斯红茶",
-    "rom": "Dooars Black Tea",
+    "rom": "Dooars Black Tea CTC",
     "temp": 95,
     "tempRange": "90~100℃",
     "leaf": "3g",
@@ -32207,7 +32207,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "두아르",
+      "name": "두아르 CTC",
       "oneLine": "다즐링 아래 평원의 CTC 홍차로, 맥아와 구운 향에 진한 수색이 우유와 잘 맞습니다.",
       "oxidation": "약 92%",
       "ratioNote": "200ml에 3g",
@@ -32220,10 +32220,10 @@ window.TEAFaiData = (function () {
       "pairing": "아침 식사, 밀크티, 버터 토스트, 구운 소시지가 어울립니다. 몰트와 구운 향, 적당한 떫음이 우유와 만나 부드러워지며 짭짤한 아침 메뉴를 든든히 받쳐 줍니다. 섬세한 디저트와는 힘의 균형이 맞지 않으니 피하세요.",
       "brewTip": "95℃에서 3분가량이 기준입니다. 우유와 설탕을 넣어도 맛이 흐려지지 않으며, 오래 우리면 떫음만 남습니다.",
       "keep": "약점은 수분과 냄새 흡착입니다. CTC 입자는 향이 빨리 옅어지므로 밀봉해 건조하게 보관하십시오.",
-      "keywords": "두아르 인도 서벵골 홍차 아침"
+      "keywords": "두아르 CTC 인도 서벵골 홍차 아침"
     },
     "en": {
-      "name": "Dooars",
+      "name": "Dooars CTC",
       "oneLine": "CTC black tea from the plains below Darjeeling: malt and toast in a deep liquor that takes milk well.",
       "oxidation": "about 92%",
       "ratioNote": "3 g to 200 ml",
@@ -32236,7 +32236,7 @@ window.TEAFaiData = (function () {
       "pairing": "Breakfast, milk tea, buttered toast and grilled sausages pair well. Malt and toast with a fair grip soften into milk and firmly support a salty morning plate. Delicate desserts are outmatched by its strength.",
       "brewTip": "About 3 minutes at 95 °C. It holds up under milk and sugar; over-steeping leaves only astringency.",
       "keep": "Moisture and absorbed odours are the weakness; CTC particles fade quickly, so keep sealed and dry.",
-      "keywords": "Dooars tea India West Bengal breakfast"
+      "keywords": "Dooars CTC tea India West Bengal breakfast"
     },
     "zh-CN": {
       "name": "杜阿尔斯红茶",
