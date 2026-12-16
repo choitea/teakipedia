@@ -2208,7 +2208,7 @@ window.TEAFaiDataSv = (function () {
       "keep": "Förseglat och torrt."
     },
     "blend-moroccan-mint": {
-      "name": "Maghrebi-myntte",
+      "name": "Maghreb (marockansk mynta)",
       "oneLine": "Maghrebs myntte, kinesiskt gunpowder hällt från höjd med färsk mynta och socker — sval mynta över djup sötma, uppfriskande även varmt.",
       "oxidation": "cirka 5% (grön bas)",
       "ratioNote": "4 g till 200 ml; en handfull mynta och socker efter smak",
