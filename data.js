@@ -55813,6 +55813,33 @@ window.TEAFaiData = (function () {
     "ja": "中国",
     "code": "cn"
   },
+  "oolong-dancong-moli":   {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "oolong-dancong-yangmei":   {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "oolong-dancong-huangcha":   {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
   "oolong-dancong-xingren":   {
     "ko": "중국",
     "en": "China",
