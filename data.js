@@ -40630,6 +40630,7 @@ window.TEAFaiData = (function () {
     "hanja": "紫",
     "sub": "Kenya Purple Tea",
     "alias": [
+      "케냐 퍼플티",
       "퍼플티",
       "보라차",
       "Purple Tea",
@@ -40675,7 +40676,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "케냐 퍼플티",
+      "name": "케냐 퍼플",
       "oneLine": "잎 자체가 보라색인 케냐 품종 TRFK 306/1로 만든 홍차로, 부드러운 떫음과 붉은 기운의 수색이 특징입니다.",
       "oxidation": "완전 산화",
       "ratioNote": "200ml에 3g",
@@ -40688,7 +40689,7 @@ window.TEAFaiData = (function () {
       "pairing": "가벼운 케이크나 과일과 잘 어울립니다. 레몬을 넣으면 찻물이 분홍빛으로 변해 보는 재미도 있습니다. 강한 향신료 음식과는 피하세요.",
       "brewTip": "90℃ 안팎에서 3분 우리시면 부드럽게 열립니다. 레몬을 넣으면 색이 분홍빛으로 바뀌는 반응을 볼 수 있습니다.",
       "keep": "약점은 수분과 산소, 빛에 의한 향과 색의 변화입니다. 밀봉해 서늘하고 건조하며 어두운 곳에 보관하십시오.",
-      "keywords": "케냐 퍼플티 보라차 안토시아닌 purple tea"
+      "keywords": "케냐 퍼플 케냐 퍼플티 보라차 안토시아닌 purple tea"
     },
     "en": {
       "name": "Kenya Purple Tea",
