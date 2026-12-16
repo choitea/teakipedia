@@ -14885,8 +14885,6 @@ window.TEAFaiCulture = [
   "related": [
    "blend-hongkong",
    "blend-masala",
-   "blend-suutei",
-   "dark-tibetan",
    "black-assam"
   ],
   "summary": {

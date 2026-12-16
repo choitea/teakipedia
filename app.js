@@ -2890,16 +2890,6 @@
     "oolong-gaba": [{ id: "green-gaba", reason: "rel.family" }],
     /* 황매괴 — 대홍포·육계와 함께 전통 품종으로 꼽히는 무이수선 */
     "oolong-huangmeigui": [{ id: "oolong-shuixian", reason: "rel.rock" }],
-    /* 수테차(몽골) — 티베트 수유차와 구분해 서로 잇고, 재료 차인
-       벽돌차 계열 복전차·청전차, 우유차 계열 마살라 차이를 고정합니다 */
-    "blend-suutei": [
-      { id: "dark-tibetan", reason: "rel.family" },
-      { id: "dark-fuzhuan", reason: "rel.ingredient" },
-      { id: "dark-laoqingzhuan", reason: "rel.ingredient" },
-      { id: "blend-masala", reason: "rel.family" }
-    ],
-    /* 수유차(티베트) — 몽골 수테차와 서로 이어 읽게 합니다 */
-    "dark-tibetan": [{ id: "blend-suutei", reason: "rel.family" }],
     /* 피치 우롱(대만) — 베이스인 사계춘 우롱, 같은 가향차 계화 우롱·자스민 녹차, 대만 우롱 금훤 */
     "blend-peach-oolong": [
       { id: "oolong-si-ji-chun", reason: "rel.ingredient" },
