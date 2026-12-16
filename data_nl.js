@@ -3752,6 +3752,38 @@ window.TEAFaiDataNl = (function () {
     "brewTip": "Spoel het eerste weg. 95 °C en kort: 4 g op 150 ml, 45 seconden op het eerste treksel zodat de strakke ballen open, dan korte trekking herhaald vele malen houden de bloem aroma.",
     "keep": "Verzegeld, koel en donker. De frisse-aroma stijl houdt zijn geur 6–12 maanden gekoeld; na opening het beste binnen zes maanden."
   },
+  "dark-xiaofa-tuo": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "Een rijpe pu-erh-tuo uit Xiaguan, gemaakt voor export naar Frankrijk, bekend om ronde zoetheid en gekaramelliseerd fermentatiearoma.",
+    "oxidation": "nagefermenteerd",
+    "ratioNote": "5 g / 150 ml",
+    "rounds": "8",
+    "steepBasis": "100 °C, 10–20 s",
+    "origin": "Geproduceerd in Xiaguan, Dali, Yunnan, uit een mengsel van grootbladige Yunnan-maocha. Xiaguan is al lang een centrum voor verzamelen en persen.",
+    "process": "Maocha → natte-hoopfermentatie → drogen en mengen → stomen en persen tot tuo → drogen.",
+    "story": "De naam betekent een aan Frankrijk verkochte tuo. Xiaguan-tuo werd vanaf 1976 naar Frankrijk geëxporteerd en de naam bleef; het werd een beeldbepalende exportthee die rijpe pu-erh in Europa introduceerde.",
+    "flavor": "Diep roodbruine drank met aarde, hout en karamelzoetheid, lage wrangheid en zachte ronde afdronk.",
+    "pairing": "Past bij vet vlees, kaas, paddenstoelgerechten en rijk Chinees eten; de ronde zoetheid reinigt vet rustig.",
+    "brewTip": "Breek stukken langs de lagen, spoel een of twee keer met kokend water en zet kort. De stevige persing heeft tijd nodig om te openen.",
+    "keep": "Koel, droog en weg van geuren bewaren. Controleer bij aankoop het Xiaguan-merk, de tuo-vorm en geen schimmelgeur.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "dark-menghai": {
+    "name": "Menghai",
+    "oneLine": "Een grootbladige pu-erh uit Menghai, Xishuangbanna, Yunnan, bekend om kracht en duidelijke terugkerende zoetheid.",
+    "oxidation": "nagefermenteerd",
+    "ratioNote": "5–8 g / 150 ml",
+    "rounds": "10",
+    "steepBasis": "100 °C, 5–15 s",
+    "origin": "Uit Menghai, Xishuangbanna, Yunnan, met grootbladige maocha van Bulang, Nannuo en Hekai. Menghai is kernregio en perscentrum van pu-erh.",
+    "process": "Maocha → blending → steaming and pressing into a cake → drying; ripe tea undergoes wet-pile fermentation.",
+    "story": "De fabriek van Menghai werd in 1940 opgericht en werd de wortel van Dayi; het microbenmilieu schiep het begrip Menghai-smaak. Het etiket noemt de regio, geen gegarandeerd dorp.",
+    "flavor": "Jonge rauwe thee is goudkleurig, bloemig-honingachtig, stevig bitter en daarna lang zoet. Met leeftijd verdiepen honing, gedroogd fruit en hout.",
+    "pairing": "Past bij vet vlees, paddenstoelen en rijke Chinese gerechten. Sterke jonge rauwe thee kan delicate gerechten overstemmen; beter na de maaltijd.",
+    "brewTip": "Breek 5–8 g af, spoel kort met kokend water, trek eerst 5–15 seconden en verleng geleidelijk.",
+    "keep": "Bewaar koel, droog en geurvrij in ademende verpakking. Controleer bij aankoop rauw/rijp en opslag, niet alleen de dorpsnaam.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "De naam voor de fijnste kwaliteit Witte Pioenroos: een grote, volle knop van het vroege voorjaar met één klein blad dat net begint te openen.",

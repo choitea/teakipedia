@@ -3752,6 +3752,38 @@ window.TEAFaiDataPl = (function () {
     "brewTip": "Przepłucz pierwsze zalanie. 95 °C i krótko: 4 g na 150 ml, 45 sekund pierwsze parzenie, aby ciasne kulki się otworzyły, potem krótkie parzenia powtarzane wiele razy trzymają aromat kwiatów.",
     "keep": "Zamknięta, chłodna i ciemna. Styl świeżego aromatu trzyma zapach 6–12 miesięcy schłodzona; po otwarciu najlepsza w ciągu sześciu miesięcy."
   },
+  "dark-xiaofa-tuo": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "Tuo dojrzałego pu-erh z Xiaguan stworzone na eksport do Francji, znane z okrągłej słodyczy i karmelowego aromatu fermentacji.",
+    "oxidation": "postfermentowana",
+    "ratioNote": "5 g / 150 ml",
+    "rounds": "8",
+    "steepBasis": "100 °C, 10–20 s",
+    "origin": "Produkowane w Xiaguan, Dali, Yunnan, z mieszanki wielkolistnej maocha z Yunnanu. Xiaguan od dawna jest ośrodkiem skupu i prasowania herbaty.",
+    "process": "Maocha → fermentacja w wilgotnej pryzmie → suszenie i mieszanie → parowanie i prasowanie w tuo → suszenie.",
+    "story": "Nazwa oznacza tuo sprzedawane do Francji. Tuo z Xiaguan zaczęto eksportować do Francji w 1976 roku i nazwa się utrwaliła; stało się znakową herbatą eksportową, która zapoznała Europę z dojrzałym pu-erh.",
+    "flavor": "Głęboki czerwonobrązowy napar z ziemią, drewnem i karmelową słodyczą, niską cierpkością i miękkim okrągłym finiszem.",
+    "pairing": "Pasuje do tłustego mięsa, sera, dań grzybowych i bogatej kuchni chińskiej; okrągła słodycz spokojnie oczyszcza tłustość.",
+    "brewTip": "Odłamuj kawałki wzdłuż warstw, przepłucz raz lub dwa wrzątkiem i rób krótkie parzenia. Mocne sprasowanie potrzebuje czasu, by się otworzyć.",
+    "keep": "Przechowuj chłodno, sucho i z dala od zapachów. Przy zakupie sprawdź znak Xiaguan, kształt tuo i brak zapachu pleśni.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "dark-menghai": {
+    "name": "Menghai",
+    "oneLine": "Wielkolistny pu-erh z Menghai, Xishuangbanna, Yunnan, znany z siły i wyraźnej powracającej słodyczy.",
+    "oxidation": "postfermentowana",
+    "ratioNote": "5–8 g / 150 ml",
+    "rounds": "10",
+    "steepBasis": "100 °C, 5–15 s",
+    "origin": "Z Menghai, Xishuangbanna, Yunnan, z wielkolistnej maocha z Bulang, Nannuo i Hekai. Menghai to kluczowe centrum pu-erh i prasowania.",
+    "process": "Maocha → blending → steaming and pressing into a cake → drying; ripe tea undergoes wet-pile fermentation.",
+    "story": "Fabryka Menghai powstała w 1940 r. i stała się korzeniem Dayi; lokalne środowisko mikrobów stworzyło pojęcie smaku Menghai. Etykieta oznacza region, nie gwarantowaną wieś.",
+    "flavor": "Młody surowy jest złoty, kwiatowo-miodowy, mocno gorzki, potem długo słodki. Z wiekiem pogłębiają się miód, suszone owoce i drewno.",
+    "pairing": "Pasuje do tłustego mięsa, grzybów i bogatej kuchni chińskiej. Silny młody surowy może zagłuszyć delikatne dania; lepiej po posiłku.",
+    "brewTip": "Odłam 5–8 g, krótko przepłucz wrzątkiem, parz najpierw 5–15 sekund i stopniowo wydłużaj.",
+    "keep": "Przechowuj chłodno, sucho i bez zapachów w oddychającym opakowaniu. Przy zakupie sprawdzaj surowy/dojrzały i przechowywanie, nie tylko wieś.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nazwa najprzedniejszej klasy Białej Piwonii: duży, pulchny pąk wczesnej wiosny z jednym małym liściem, który dopiero zaczyna się otwierać.",
