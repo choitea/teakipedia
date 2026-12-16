@@ -52416,8 +52416,13 @@ window.TEAFaiData = (function () {
 
   var ORIGIN = {
   "white-shuixian-bai": {
-    "country": {"ko": "중국", "en": "China", "zh": "中国", "tw": "中國", "ja": "中国"},
-    "code": "CN"
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
   },
   "black-malawi": {
     "ko": "말라위",
