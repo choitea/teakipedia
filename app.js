@@ -2118,13 +2118,20 @@
         : "";
       credit = '<span class="ph-credit">' + esc(artist) + (lic ? " \u00b7 " + lic : "") + src + "</span>";
     }
+    /* 원본 사진 주소를 img src에 직접 넣지 않습니다. 합성본이 준비되기 전
+       길게 눌러 저장해도 전체 찻잎 원본이 나가지 않도록, 화면 표시는
+       배경으로 하고 저장 대상 img는 투명 자리표시자로 둡니다. */
+    var fx = p.fx == null ? 50 : Math.round(p.fx * 100);
+    var fy = p.fy == null ? 50 : Math.round(p.fy * 100);
     return (
       '<figure class="tea-photo">' +
-      '<span class="photo-circle detail-circle"><img class="direct-save-photo" data-save-photo="' + esc(item.id) + '" src="' +
+      '<span class="photo-circle detail-circle"><span class="detail-photo-bg" style="background-image:url(&quot;' +
       esc(photoSrc(p)) +
-      '" alt="' +
+      '&quot;);transform:scale(' + photoZoom(p) + ');transform-origin:' + fx + '% ' + fy + '%"></span>' +
+      '<img class="direct-save-photo" data-save-photo="' + esc(item.id) +
+      '" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="' +
       esc(item.name) +
-      '" loading="lazy" width="560" height="560"' + photoStyle(p) + ' onerror="this.parentNode.style.display=\'none\'" /></span>' +
+      '" width="560" height="560" /></span>' +
       '<figcaption><span class="ph-tag">' +
       esc(tag) +
       "</span>" +
@@ -2148,6 +2155,31 @@
     if (p.lic) bits.push(p.lic);
     bits.push(photoTag(p));
     return "Source: " + bits.join(" · ");
+  }
+  function svgDirectSavePhoto(item) {
+    var p = item.photo;
+    var href = photoSrc(p);
+    try { href = new URL(href, window.location.href).href; } catch (e) {}
+    var xmlEsc = function (v) {
+      return String(v == null ? "" : v).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    };
+    var zoom = photoZoom(p);
+    var w = 920 * zoom, h = 920 * zoom;
+    var fx = p.fx == null ? 0.5 : p.fx, fy = p.fy == null ? 0.5 : p.fy;
+    var source = xmlEsc(photoSourceText(item));
+    var svg =
+      '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="1070" viewBox="0 0 920 1070">' +
+      '<defs><clipPath id="c"><circle cx="460" cy="460" r="460"/></clipPath></defs>' +
+      '<g clip-path="url(#c)"><rect width="920" height="920" fill="#fff"/>' +
+      '<image x="' + (460 - fx * w) + '" y="' + (460 - fy * h) + '" width="' + w + '" height="' + h +
+      '" preserveAspectRatio="xMidYMid slice" href="' + xmlEsc(href) + '" xlink:href="' + xmlEsc(href) + '"/>' +
+      '<text x="460" y="412" text-anchor="middle" font-family="sans-serif" font-size="96" font-weight="800" fill="rgba(255,255,255,0.30)" stroke="rgba(118,118,118,0.58)" stroke-width="2.4">티키피디아</text>' +
+      '<text x="460" y="508" text-anchor="middle" font-family="sans-serif" font-size="66" font-weight="800" fill="rgba(255,255,255,0.30)" stroke="rgba(118,118,118,0.58)" stroke-width="2.4">TEAKIPEDIA</text></g>' +
+      '<circle cx="460" cy="460" r="459" fill="none" stroke="rgba(90,90,90,0.35)" stroke-width="2"/>' +
+      '<rect x="180" y="958" width="560" height="74" rx="37" fill="#202622"/>' +
+      '<text x="460" y="1005" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#fff">' + source + '</text></svg>';
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
   function makeDirectSavePhoto(item) {
     if (!item || !item.photo || typeof document === "undefined") return Promise.resolve(null);
@@ -2226,10 +2258,10 @@
           });
           resolve(canvas.toDataURL("image/png"));
         } catch (e) {
-          resolve(null);
+          resolve(svgDirectSavePhoto(item));
         }
       };
-      img.onerror = function () { resolve(null); };
+      img.onerror = function () { resolve(svgDirectSavePhoto(item)); };
       img.src = photoSrc(item.photo);
     });
     return directSavePhotoCache[key];
@@ -2254,9 +2286,12 @@
   }
   if (typeof document !== "undefined" && !document.__teakipediaDirectSavePhoto) {
     document.__teakipediaDirectSavePhoto = true;
+    document.addEventListener("dragstart", function (e) {
+      if (e.target && e.target.closest && e.target.closest("img[data-save-photo]")) e.preventDefault();
+    });
     document.addEventListener("contextmenu", function (e) {
       var img = e.target && e.target.closest ? e.target.closest("img[data-save-photo]") : null;
-      if (!img || img.getAttribute("data-direct-save-ready")) return;
+      if (!img) return;
       var item = D.byId(img.getAttribute("data-save-photo"));
       if (!item) return;
       e.preventDefault();
@@ -2264,7 +2299,7 @@
         if (!url) return;
         var a = document.createElement("a");
         a.href = url;
-        a.download = "티키피디아-" + String(item.name || item.id).replace(/[\\/:*?"<>|]/g, "") + ".png";
+        a.download = "티키피디아-" + String(item.name || item.id).replace(/[\\/:*?"<>|]/g, "") + (url.indexOf("data:image/svg") === 0 ? ".svg" : ".png");
         document.body.appendChild(a);
         a.click();
         a.remove();
