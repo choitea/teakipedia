@@ -35917,14 +35917,19 @@ window.TEAFaiData = (function () {
     "hanja": "黃",
     "sub": "Huangzhi Xiang Dancong",
     "alias": [
+      "황치향",
+      "황치향 단총",
+      "단총 (황지향)",
+      "黃梔香",
+      "黄栀香",
       "황지향",
       "황지향 단총",
       "黃枝香",
       "황즈샹 단총",
       "황지향단총"
     ],
-    "hz": "黃枝香單叢",
-    "hs": "黄枝香单丛",
+    "hz": "單叢 (黃梔香)",
+    "hs": "单丛 (黄栀香)",
     "rom": "Huangzhi Xiang Dancong",
     "temp": 95,
     "tempRange": "95~100℃",
@@ -35963,7 +35968,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "단총 (황지향)",
+      "name": "단총 (황치향)",
       "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
@@ -35976,7 +35981,7 @@ window.TEAFaiData = (function () {
       "pairing": "가벼운 과일 디저트와 담백한 월병, 배·복숭아 같은 과일과 잘 어울립니다. 치자꽃과 잘 익은 과일을 닮은 달콤한 향이 담백한 간식 곁에서 맑게 살아납니다. 향이 섬세해 강한 양념 음식과는 부딪히니 피하는 편이 좋습니다.",
       "brewTip": "95~100℃에서 짧게 여러 번 우리시면 꽃향의 밀도가 또렷하고 여운이 맑게 이어집니다.",
       "keep": "꽃향이 약점이므로 밀봉해 서늘하게 소분 보관하시고, 향이 살아 있을 때 드시는 것이 좋습니다.",
-      "keywords": "황지향 봉황단총 차오저우 우롱 치자향"
+      "keywords": "황치향 황지향 봉황단총 차오저우 우롱 치자향"
     },
     "en": {
       "name": "Huangzhi Xiang Dancong",
@@ -35995,7 +36000,7 @@ window.TEAFaiData = (function () {
       "keywords": "Huangzhi Xiang dancong Phoenix oolong Chaozhou gardenia"
     },
     "zh-CN": {
-      "name": "黄枝香单丛",
+      "name": "单丛 (黄栀香)",
       "oneLine": "不掺花、栀子香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
@@ -36011,7 +36016,7 @@ window.TEAFaiData = (function () {
       "keywords": "黄枝香 单丛 潮州 凤凰 乌龙 栀子香"
     },
     "zh-TW": {
-      "name": "黃枝香單叢",
+      "name": "單叢 (黃梔香)",
       "oneLine": "不摻花、梔子香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
