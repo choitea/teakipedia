@@ -8451,3 +8451,33 @@ h3 {
 .sensory-note { margin-top: 8px; font-size: 13px; color: var(--muted); }
 .records-stats .stat-none { margin-top: 8px; }
 @media (max-width: 380px) { .radar-label { font-size: 10px; } }
+
+/* 직접 저장용 합성 사진 (2026-12-16 CHOI): 펼친 상세 사진 자체에
+   워터마크와 Source 표기가 들어가 우클릭·길게 눌러 저장해도 그대로 남습니다. */
+.tea-photo img {
+  -webkit-touch-callout: default;
+}
+.tea-photo.save-ready {
+  padding: 12px 12px 8px;
+}
+.tea-photo.save-ready .detail-circle {
+  width: min(430px, 100%);
+  aspect-ratio: 920 / 1070;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+}
+.tea-photo.save-ready .detail-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  transform: none !important;
+  filter: none;
+}
+.tea-photo.save-ready .ph-tag {
+  display: none;
+}

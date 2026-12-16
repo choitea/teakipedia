@@ -841,7 +841,7 @@
       '<button type="button" class="mini-card" data-minitea="' +
       esc(tea.id) +
       '">' +
-      (src ? '<span class="photo-circle mini-circle"><img src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
+      (src ? '<span class="photo-circle mini-circle"><img data-save-photo="' + esc(tea.id) + '" src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
       "<span>" +
       esc(tea.name) +
       "</span></button>"
@@ -898,7 +898,7 @@
     return (
       '<div class="today-card">' +
       '<button type="button" class="today-main" data-today-open="' + esc(tea.id) + '">' +
-      (src ? '<span class="photo-circle today-circle"><img src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
+      (src ? '<span class="photo-circle today-circle"><img data-save-photo="' + esc(tea.id) + '" src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
       '<span class="today-text"><small>' + esc(t("today.title")) + "</small><b>" +
       esc(tea.name) + "</b><span>" + esc(tea.oneLine || "") + "</span></span></button>" +
       '<button type="button" class="btn btn-outline today-another" data-today-random>' +
@@ -2120,7 +2120,7 @@
     }
     return (
       '<figure class="tea-photo">' +
-      '<span class="photo-circle detail-circle"><img src="' +
+      '<span class="photo-circle detail-circle"><img class="direct-save-photo" data-save-photo="' + esc(item.id) + '" src="' +
       esc(photoSrc(p)) +
       '" alt="' +
       esc(item.name) +
@@ -2131,6 +2131,145 @@
       credit +
       "</figcaption></figure>"
     );
+  }
+
+
+  /* 웹에서 사진을 직접 저장(우클릭·길게 누르기)해도 워터마크와 출처 표기가
+     함께 남도록, 펼친 상세 사진은 합성본으로 바꿔 둡니다. 썸네일은 직접
+     저장하려는 순간 같은 합성본을 만들어 내려받습니다(2026-12-16 CHOI). */
+  var directSavePhotoCache = {};
+  function photoSourceText(item) {
+    var p = item && item.photo;
+    if (!p) return t("photo.teakipediaSource");
+    if (p.m === "exact" && !p.lic && !p.cr && !p.pg) return t("photo.teakipediaSource");
+    var artist = p.cr || (p.pg ? p.pg.split("/")[2] : "");
+    var bits = [];
+    if (artist) bits.push(artist);
+    if (p.lic) bits.push(p.lic);
+    bits.push(photoTag(p));
+    return "Source: " + bits.join(" · ");
+  }
+  function makeDirectSavePhoto(item) {
+    if (!item || !item.photo || typeof document === "undefined") return Promise.resolve(null);
+    var key = item.id + "|" + lang + "|" + photoSrc(item.photo);
+    if (directSavePhotoCache[key]) return directSavePhotoCache[key];
+    directSavePhotoCache[key] = new Promise(function (resolve) {
+      var img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = function () {
+        try {
+          var W = 920, H = 1070, cx = W / 2, cy = 460, d = 920;
+          var canvas = document.createElement("canvas");
+          canvas.width = W;
+          canvas.height = H;
+          var ctx = canvas.getContext("2d");
+          var fontStack = '"Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans CJK KR", sans-serif';
+          /* 원 바깥은 투명하게 비워 둥근 동그라미 안쪽 보이는 만큼만
+             다운로드됩니다. 아래 Source 표기만 함께 남습니다. */
+          ctx.clearRect(0, 0, W, H);
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(cx, cy, d / 2, 0, Math.PI * 2);
+          ctx.clip();
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(cx - d / 2, cy - d / 2, d, d);
+          if ("filter" in ctx) ctx.filter = "saturate(1.18) contrast(1.07) brightness(1.01)";
+          var pz = photoZoom(item.photo);
+          var scale = Math.max(d / img.naturalWidth, d / img.naturalHeight) * pz;
+          var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
+          var sq = Math.min(img.naturalWidth, img.naturalHeight);
+          var fpx = ((img.naturalWidth - sq) / 2 + (item.photo.fx != null ? item.photo.fx : 0.5) * sq) * scale;
+          var fpy = ((img.naturalHeight - sq) / 2 + (item.photo.fy != null ? item.photo.fy : 0.5) * sq) * scale;
+          ctx.drawImage(img, cx - fpx, cy - fpy, dw, dh);
+          ctx.filter = "none";
+          /* 회색 반투명 테두리 워터마크 — 원 중심 약간 위/아래 두 줄 */
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.lineJoin = "round";
+          ctx.fillStyle = "rgba(255,255,255,0.30)";
+          ctx.strokeStyle = "rgba(118,118,118,0.58)";
+          ctx.lineWidth = 2.4;
+          ctx.font = "800 96px " + fontStack;
+          ctx.strokeText("티키피디아", cx, cy - 48);
+          ctx.fillText("티키피디아", cx, cy - 48);
+          ctx.font = "800 66px " + fontStack;
+          ctx.strokeText("TEAKIPEDIA", cx, cy + 48);
+          ctx.fillText("TEAKIPEDIA", cx, cy + 48);
+          ctx.restore();
+          ctx.beginPath();
+          ctx.arc(cx, cy, d / 2 - 1, 0, Math.PI * 2);
+          ctx.strokeStyle = "rgba(90,90,90,0.35)";
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          /* 출처 표기 알약 */
+          var source = photoSourceText(item);
+          var size = 36;
+          ctx.font = "700 " + size + "px " + fontStack;
+          var lines = canvasWrap(ctx, source, 840, 2);
+          while (size > 26 && lines.some(function (ln) { return ctx.measureText(ln).width > 840; })) {
+            size -= 2;
+            ctx.font = "700 " + size + "px " + fontStack;
+            lines = canvasWrap(ctx, source, 840, 2);
+          }
+          var textW = Math.max.apply(null, lines.map(function (ln) { return ctx.measureText(ln).width; }));
+          var pillW = Math.min(880, Math.ceil(textW) + 64);
+          var pillH = lines.length * 44 + 30;
+          var pillX = (W - pillW) / 2, pillY = 995 - pillH / 2;
+          canvasRoundRect(ctx, pillX, pillY, pillW, pillH, pillH / 2);
+          ctx.fillStyle = "#202622";
+          ctx.fill();
+          ctx.fillStyle = "#ffffff";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          lines.forEach(function (ln, i) {
+            ctx.fillText(ln, cx, 995 + (i - (lines.length - 1) / 2) * 44);
+          });
+          resolve(canvas.toDataURL("image/png"));
+        } catch (e) {
+          resolve(null);
+        }
+      };
+      img.onerror = function () { resolve(null); };
+      img.src = photoSrc(item.photo);
+    });
+    return directSavePhotoCache[key];
+  }
+  function prepareDirectSavePhoto(img) {
+    if (!img || img.getAttribute("data-direct-save-ready")) return;
+    var item = D.byId(img.getAttribute("data-save-photo"));
+    if (!item) return;
+    makeDirectSavePhoto(item).then(function (url) {
+      if (!url || !img.isConnected) return;
+      img.src = url;
+      img.removeAttribute("style");
+      img.setAttribute("data-direct-save-ready", "1");
+      var figure = img.closest ? img.closest(".tea-photo") : null;
+      if (figure) figure.classList.add("save-ready");
+    });
+  }
+  function prepareOpenTeaPhoto(card) {
+    if (!card) return;
+    var img = card.querySelector(".tea-photo img[data-save-photo]");
+    if (img) prepareDirectSavePhoto(img);
+  }
+  if (typeof document !== "undefined" && !document.__teakipediaDirectSavePhoto) {
+    document.__teakipediaDirectSavePhoto = true;
+    document.addEventListener("contextmenu", function (e) {
+      var img = e.target && e.target.closest ? e.target.closest("img[data-save-photo]") : null;
+      if (!img || img.getAttribute("data-direct-save-ready")) return;
+      var item = D.byId(img.getAttribute("data-save-photo"));
+      if (!item) return;
+      e.preventDefault();
+      makeDirectSavePhoto(item).then(function (url) {
+        if (!url) return;
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "티키피디아-" + String(item.name || item.id).replace(/[\\/:*?"<>|]/g, "") + ".png";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      });
+    });
   }
 
   /* 품종별 읽을거리 — reading.js 의 본문. 한국어는 TEAFaiReading,
@@ -3184,7 +3323,7 @@
       rel.map(function (r) {
         var x = r.tea;
         var thumb = x.photo
-          ? '<img src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44"' + photoStyle(x.photo) + ' />'
+          ? '<img data-save-photo="' + esc(x.id) + '" src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44"' + photoStyle(x.photo) + ' />'
           : '<span class="rel-glyph" style="background:' + x.accentSoft + ";color:" + x.accent + '">' + esc(x.hanja) + "</span>";
         return (
           '<button type="button" class="rel-card" data-rel-open="' + esc(x.id) + '">' +
@@ -4053,7 +4192,7 @@
     var lead = isGroup
       ? '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>"
       : item.photo
-        ? '<span class="tea-thumb"><img src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
+        ? '<span class="tea-thumb"><img data-save-photo="' + esc(item.id) + '" src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
@@ -4306,6 +4445,7 @@
         ensureReadingForGuide();
         fillSensory(card);
         fillRelated(card);
+        prepareOpenTeaPhoto(card);
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
         scheduleTeaMasonry();
@@ -4352,7 +4492,7 @@
       });
     });
 
-    if (guideState.open) { var openCard = list.querySelector('[data-tea="' + guideState.open + '"]'); fillSensory(openCard); fillRelated(openCard); }
+    if (guideState.open) { var openCard = list.querySelector('[data-tea="' + guideState.open + '"]'); fillSensory(openCard); fillRelated(openCard); prepareOpenTeaPhoto(openCard); }
     watchTeaMasonry(list);
     updateChipSpy();
   }
