@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 228개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 232개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -5467,7 +5467,7 @@ window.TEAFaiGlossary = {
    "cat": "leaf",
    "script": "採摘標準",
    "name": {
-    "ko": "채적 기준",
+    "ko": "채엽 기준",
     "en": "Plucking standard",
     "zh-CN": "采摘标准",
     "zh-TW": "採摘標準",
@@ -6117,7 +6117,7 @@ window.TEAFaiGlossary = {
    "cat": "leaf",
    "def": {
     "en": "The name for Huangshan Maofeng's youngest pre-Qingming buds, likened to a lotus heart. It marks both the special-grade plucking standard and the value placed on the earliest spring picking.",
-    "ko": "황산모봉에서 청명 전에 딴 가장 어린 싹을 연꽃의 심에 빗대어 부르는 말입니다. 작고 귀한 잎이라는 뜻으로, 특급 모봉의 채적 기준과 이른 봄 채취의 가치를 함께 보여 줍니다.",
+    "ko": "황산모봉에서 청명 전에 딴 가장 어린 싹을 연꽃의 심에 빗대어 부르는 말입니다. 작고 귀한 잎이라는 뜻으로, 특급 모봉의 채엽 기준과 이른 봄 채취의 가치를 함께 보여 줍니다.",
     "zh-CN": "黄山毛峰中对清明前最嫩芽头的称呼，取莲心之喻。它既指特级毛峰的采摘标准，也体现早春采摘的价值。",
     "zh-TW": "黃山毛峰中對清明前最嫩芽頭的稱呼，取蓮心之喻。它既指特級毛峰的採摘標準，也體現早春採摘的價值。"
    },
@@ -6151,7 +6151,7 @@ window.TEAFaiGlossary = {
    "cat": "etc",
    "def": {
     "en": "A protection system reserving a name for products from a defined origin. For teas such as West Lake Longjing, Huangshan Maofeng and Xinyang Maojian, the legal area and plucking and processing standards are fixed, so origin labelling can be checked against them.",
-    "ko": "특정 산지에서 난 제품에만 그 이름을 쓸 수 있게 보호하는 제도입니다. 서호용정·황산모봉·신양모첨처럼 법정 산지와 채적·제다 기준이 표준으로 정해져 있어, 산지 표기를 확인할 때 기준이 됩니다. 이름만 같고 산지가 다르면 같은 차로 보지 않습니다.",
+    "ko": "특정 산지에서 난 제품에만 그 이름을 쓸 수 있게 보호하는 제도입니다. 서호용정·황산모봉·신양모첨처럼 법정 산지와 채엽·제다 기준이 표준으로 정해져 있어, 산지 표기를 확인할 때 기준이 됩니다. 이름만 같고 산지가 다르면 같은 차로 보지 않습니다.",
     "zh-CN": "保护特定产地产品专有名称的制度。如西湖龙井、黄山毛峰、信阳毛尖，法定产区与采摘、制茶标准均有明文规定，可据此核对产地标识。同名而异地者，不视为同一种茶。",
     "zh-TW": "保護特定產地產品專有名稱的制度。如西湖龍井、黃山毛峰、信陽毛尖，法定產區與採摘、製茶標準均有明文規定，可據此核對產地標識。同名而異地者，不視為同一種茶。"
    },
@@ -7268,6 +7268,74 @@ window.TEAFaiGlossary = {
     "zh-TW": "臨滄"
    },
    "script": "臨滄"
-  }
+  },
+{
+ "cat": "etc",
+ "id": "bianxiao-border-tea",
+ "script": "邊銷",
+ "name": {
+  "en": "Bianxiao (border-sale tea)",
+  "ko": "변소",
+  "zh-CN": "边销",
+  "zh-TW": "邊銷"
+ },
+ "def": {
+  "en": "Tea produced for sale to China's border and pastoral regions, often as pressed dark tea that travels and keeps well. It is a distribution category, not a processing style.",
+  "ko": "중국의 변경·목축 지역으로 보내기 위해 만든 차를 가리키는 유통상의 구분입니다. 운반과 보관이 쉬운 긴압 흑차가 많으며, 제다 방식 자체를 뜻하지는 않습니다.",
+  "zh-CN": "指销往中国边疆与牧区等地的茶叶，是流通上的分类。多为便于运输与保存的紧压黑茶，并不表示某种制茶工艺。",
+  "zh-TW": "指銷往中國邊疆與牧區等地的茶葉，是流通上的分類。多為便於運輸與保存的緊壓黑茶，並不表示某種製茶工藝。"
+ }
+},
+{
+ "cat": "etc",
+ "id": "sheng-shu",
+ "script": "生熟",
+ "name": {
+  "en": "Sheng and shu",
+  "ko": "생숙",
+  "zh-CN": "生熟",
+  "zh-TW": "生熟"
+ },
+ "def": {
+  "en": "The paired terms for pu-erh: sheng (raw) is sun-dried leaf pressed to age slowly, while shu (ripe) is pile-fermented first so it can be drunk sooner.",
+  "ko": "보이차의 두 갈래를 함께 이르는 말입니다. 생차는 쇄청한 잎을 눌러 천천히 후발효시키고, 숙차는 악퇴로 발효를 앞당겨 비교적 빨리 마실 수 있게 만듭니다.",
+  "zh-CN": "合称普洱茶的两个类别。生茶以晒青叶压制后缓慢后发酵，熟茶则先渥堆发酵，可较早饮用。",
+  "zh-TW": "合稱普洱茶的兩個類別。生茶以曬青葉壓製後緩慢後發酵，熟茶則先渥堆發酵，可較早飲用。"
+ }
+},
+{
+ "cat": "leaf",
+ "id": "dianhong",
+ "script": "滇紅",
+ "name": {
+  "en": "Dianhong",
+  "ko": "전홍",
+  "zh-CN": "滇红",
+  "zh-TW": "滇紅"
+ },
+ "def": {
+  "en": "Black tea from Yunnan, made mainly from large-leaf cultivars. Golden buds, a malty sweetness and a thick body are its familiar marks.",
+  "ko": "운남에서 대엽종을 중심으로 만드는 홍차입니다. 금빛 싹과 맥아 같은 단맛, 두터운 바디감이 특징으로 알려져 있습니다.",
+  "zh-CN": "云南以大叶种为主制成的红茶，以金毫、麦芽般甜香与醇厚口感著称。",
+  "zh-TW": "雲南以大葉種為主製成的紅茶，以金毫、麥芽般甜香與醇厚口感著稱。"
+ }
+},
+{
+ "cat": "leaf",
+ "id": "fuan",
+ "script": "福安",
+ "name": {
+  "en": "Fu'an",
+  "ko": "복안",
+  "zh-CN": "福安",
+  "zh-TW": "福安"
+ },
+ "def": {
+  "en": "A tea origin in northeastern Fujian, long known for white tea and for cultivars such as Fuding Dabaicha's neighbour varieties grown across the region.",
+  "ko": "복건 동북부의 차 산지입니다. 백차 산지로 오래 알려져 있고, 복정대백차와 이웃한 품종들이 이 일대에서 널리 재배됩니다.",
+  "zh-CN": "福建东北部茶产地，长期以白茶闻名，福鼎大白茶等邻近品种在这一带广泛栽培。",
+  "zh-TW": "福建東北部茶產地，長期以白茶聞名，福鼎大白茶等鄰近品種在這一帶廣泛栽培。"
+ }
+}
  ]
 };
