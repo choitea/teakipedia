@@ -3017,6 +3017,27 @@
       { id: "etc-cacao", reason: "rel.family", label: "같은 기타 계열" }
     ],
     /* 청심포종 — 같은 포종 제다의 문산포종, 같은 청심오룡 품종의 동정·아리산, 대만 청향 조형의 사계춘 */
+    /* 단총 (말리향) — 같은 봉황단총 향형 */
+    "oolong-dancong-moli": [
+      { id: "oolong-dancong-huangzhi", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-milan", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-yangmei", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-huangcha", reason: "rel.family", label: "같은 봉황단총 향형" }
+    ],
+    /* 단총 (양매향) — 같은 봉황단총 향형 */
+    "oolong-dancong-yangmei": [
+      { id: "oolong-dancong-huangzhi", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-milan", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-moli", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-huangcha", reason: "rel.family", label: "같은 봉황단총 향형" }
+    ],
+    /* 단총 (황차향) — 같은 봉황단총 향형 */
+    "oolong-dancong-huangcha": [
+      { id: "oolong-dancong-huangzhi", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-milan", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-moli", reason: "rel.family", label: "같은 봉황단총 향형" },
+      { id: "oolong-dancong-yangmei", reason: "rel.family", label: "같은 봉황단총 향형" }
+    ],
     "oolong-qingxin-baozhong": [
       { id: "oolong-pouchong", reason: "rel.family", label: "같은 포종 제다" },
       { id: "oolong-dongding", reason: "rel.family", label: "같은 청심오룡 품종" },
