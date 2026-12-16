@@ -1972,6 +1972,14 @@
         return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
       })
     );
+    /* 기타·무카페인 버튼 위치만 서로 바꿉니다 (2026-12-16 CHOI). */
+    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
+    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
+    if (etcIx >= 0 && everydayIx >= 0) {
+      var tmp = items[etcIx];
+      items[etcIx] = items[everydayIx];
+      items[everydayIx] = tmp;
+    }
     wrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
