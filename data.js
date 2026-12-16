@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 548종을 27개 언어로 수록
+   · 계열 9종 · 품종 550종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26694,6 +26694,8 @@ window.TEAFaiData = (function () {
     "yellow-dawu-huangcha": ["mid", 20, 40],
     "yellow-mingqian-huangjinya": ["mid", 20, 40],
     "white-mudanwang": ["low", 15, 30],
+    "white-shuixian-bai": ["low", 15, 30],
+    "white-songxi-jiulong-dabai": ["low", 15, 30],
     "herb-lemonbalm": ["none", 0, 0],
     "herb-rosemary": ["none", 0, 0],
     "herb-basil": ["none", 0, 0],
@@ -50688,6 +50690,247 @@ window.TEAFaiData = (function () {
     "keywords": "牡丹王 白牡丹特級 福鼎 政和 毫香 白茶"
   },
   "originCountryCode": "cn"
+},
+{
+  "id": "white-songxi-jiulong-dabai",
+  "group": "white",
+  "kind": "tea",
+  "hanja": "龍",
+  "sub": "Songxi Jiulong Dabai",
+  "alias": [
+    "구룡대백",
+    "구룡대백차",
+    "송계구룡대백차",
+    "松溪九龙大白茶",
+    "松溪九龍大白茶",
+    "九龙大白茶",
+    "九龍大白茶",
+    "Songxi Jiulong Dabaicha",
+    "Jiulong Dabai"
+  ],
+  "hz": "松溪九龍大白",
+  "hs": "松溪九龙大白",
+  "rom": "Songxi Jiulong Dabai",
+  "temp": 88,
+  "tempRange": "85~90℃",
+  "leaf": "4~5g",
+  "water": "150ml",
+  "steeps": [
+    60,
+    90,
+    120
+  ],
+  "maxSteep": 6,
+  "oxidationValue": 8,
+  "traits": "t-afternoon t-night a-floral b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "위조 → 건조. 살청과 비비기 없이 크고 통통한 싹과 어린 잎을 천천히 시들려 말립니다.",
+      "구룡대백 품종의 싹은 일찍 트고 솜털이 빽빽해, 백호은침과 백목단 형태 모두로 만들 수 있습니다."
+    ],
+    "en": [
+      "Withering → drying. Large, plump buds and young leaves are slowly withered and dried, with no pan-firing or rolling.",
+      "The Jiulong Dabai cultivar sprouts early and carries dense down, so it can be made in both Silver Needle and White Peony forms."
+    ],
+    "zh-CN": [
+      "萎凋 → 干燥。不杀青、不揉捻，肥壮芽头与嫩叶缓慢萎凋后干燥。",
+      "九龙大白茶品种发芽早、白毫密，可制成白毫银针与白牡丹等形态。"
+    ],
+    "zh-TW": [
+      "萎凋 → 乾燥。不殺青、不揉捻，肥壯芽頭與嫩葉緩慢萎凋後乾燥。",
+      "九龍大白茶品種發芽早、白毫密，可製成白毫銀針與白牡丹等形態。"
+    ]
+  },
+  "ko": {
+    "name": "송계구룡대백",
+    "oneLine": "복건성 송계현의 구룡대백 품종으로 만드는 백차로, 크고 통통한 싹의 빽빽한 솜털과 맑은 꽃향·단맛이 특징입니다.",
+    "oxidation": "약 5~10%",
+    "ratioNote": "150ml에 4~5g",
+    "rounds": "4~6회",
+    "steepBasis": "85~90도에서 첫 포 1분 안팎, 이후 조금씩 길게.",
+    "origin": "복건성 남평시 송계현에서 생산됩니다. 품종의 모수는 정둔진 쌍원촌 구룡강 산등성이에서 발견됐고, 이 일대가 품종 보호와 재배의 중심입니다.",
+    "process": "채엽(싹 또는 싹과 어린 잎) → 위조 → 건조 → 선별.",
+    "story": "1868년 구룡강에서 발견된 모수에서 선발한 품종으로, 1981년 구룡대백차라는 이름이 붙었고 1998년 복건성 우량 품종으로 인정받았습니다. 2022년에는 송계구룡대백차 이름이 백차 지리적 표시로 등록됐습니다.",
+    "flavor": "마른 싹은 크고 단단하며 은백색 솜털이 또렷하고 잎은 회녹색입니다. 맑은 꽃향과 솜털 향이 오르고, 맛은 신선하고 부드러우며 달고 상쾌합니다. 수색은 밝은 살구빛 황색입니다.",
+    "pairing": "담백한 생선 요리, 맑은 닭고기 요리, 연한 치즈케이크와 잘 어울립니다. 꽃향과 단맛이 슴슴한 음식 옆에서 또렷해지고 깨끗한 뒷맛이 입안을 정리해 줍니다. 양념이 강한 요리는 섬세한 솜털 향을 눌러 버리니 피하세요.",
+    "brewTip": "85~90℃에서 우리면 꽃향과 단맛이 또렷합니다. 싹이 크고 단단해 첫 포는 1분 안팎으로 잡고, 이후 조금씩 길게 우리세요.",
+    "keep": "밀봉해 서늘하고 건조하게, 빛과 냄새를 피해 보관하십시오. 오래 숙성할 수도 있으나 신선한 꽃향이 살아 있을 때 드시는 편이 좋습니다. 구매하실 때는 송계현 생산자와 백차 표기, 싹의 크기와 솜털 밀도를 확인하세요.",
+    "keywords": "송계구룡대백 구룡대백 송계 백차 복건 남평 솜털 꽃향"
+  },
+  "en": {
+    "name": "Songxi Jiulong Dabai",
+    "oneLine": "A white tea from the Jiulong Dabai cultivar of Songxi County, Fujian, known for large plump buds, dense silver down, clear floral aroma and sweetness.",
+    "oxidation": "about 5–10%",
+    "ratioNote": "4–5 g to 150 ml",
+    "rounds": "4–6 infusions",
+    "steepBasis": "85–90 °C: about 1 minute first, then a little longer each time.",
+    "origin": "Produced in Songxi County, Nanping, Fujian. The cultivar's mother tree was found on Jiulonggang ridge in Shuangyuan Village, Zhengdun Town, still the centre of its protection and cultivation.",
+    "process": "Picking (bud, or bud with young leaves) → withering → drying → sorting.",
+    "story": "Selected from a mother tree found on Jiulonggang in 1868, the cultivar was named Jiulong Dabai in 1981 and recognised as a Fujian superior cultivar in 1998. In 2022 the Songxi Jiulong Dabaicha name was registered as a geographical indication for white tea.",
+    "flavor": "The dry buds are large and firm with conspicuous silvery-white down and grey-green leaves. Clear floral and downy aromas lead into a fresh, soft, sweet and refreshing taste, with a bright apricot-yellow liquor.",
+    "pairing": "Plain fish, clear chicken dishes and light cheesecake suit it. Its floral sweetness stays clear beside plain food and the clean finish resets the palate. Avoid heavily seasoned dishes, which press down the delicate downy aroma.",
+    "brewTip": "Brew at 85–90 °C for the clearest floral aroma and sweetness. The buds are large and firm, so allow about a minute for the first infusion and lengthen gradually.",
+    "keep": "Keep sealed, cool and dry, away from light and odours. It can age, but is best while the fresh floral aroma lives. When buying, check for a Songxi producer, the white-tea marking, bud size and density of down.",
+    "keywords": "Songxi Jiulong Dabai white tea Fujian Nanping downy bud floral"
+  },
+  "zh-CN": {
+    "name": "松溪九龙大白",
+    "oneLine": "以福建松溪县九龙大白茶品种制作的白茶，芽头肥壮、白毫密，具清雅花香与甘甜。",
+    "oxidation": "约5~10%",
+    "ratioNote": "150毫升配4~5克",
+    "rounds": "4~6泡",
+    "steepBasis": "85~90度，第一泡约1分钟，其后逐泡稍延长。",
+    "origin": "产于福建南平松溪县。品种母树发现于郑墩镇双源村九龙岗山脊，该地仍是品种保护与栽培中心。",
+    "process": "采摘（芽头，或芽与嫩叶）→ 萎凋 → 干燥 → 分级拣剔。",
+    "story": "该品种选自1868年在九龙岗发现的母树，1981年定名九龙大白茶，1998年获福建省级优良品种认定。2022年，松溪九龙大白茶名称作为白茶地理标志注册。",
+    "flavor": "干芽肥壮紧实，银白毫显著，叶片灰绿。花香与毫香清雅，滋味鲜醇甘爽，汤色杏黄明亮。",
+    "pairing": "适合清淡鱼类、清汤鸡肉与轻芝士蛋糕。花香甘甜在清淡食物旁更清晰，干净回味可清口。重调味菜肴会压住细腻毫香，应避免。",
+    "brewTip": "以85~90℃冲泡，花香与甘甜最清晰。芽头肥壮紧实，第一泡约1分钟，其后逐泡稍延长。",
+    "keep": "密封、阴凉干燥、避光避异味保存。可以陈放，但宜趁新鲜花香尚存时饮用。购买时请确认松溪生产者、白茶标示、芽头大小与白毫密度。",
+    "keywords": "松溪九龙大白 九龙大白茶 松溪 白茶 福建 南平 白毫 花香"
+  },
+  "zh-TW": {
+    "name": "松溪九龍大白",
+    "oneLine": "以福建松溪縣九龍大白茶品種製作的白茶，芽頭肥壯、白毫密，具清雅花香與甘甜。",
+    "oxidation": "約5~10%",
+    "ratioNote": "150毫升配4~5公克",
+    "rounds": "4~6泡",
+    "steepBasis": "85~90度，第一泡約1分鐘，其後逐泡稍延長。",
+    "origin": "產於福建南平松溪縣。品種母樹發現於鄭墩鎮雙源村九龍崗山脊，該地仍是品種保護與栽培中心。",
+    "process": "採摘（芽頭，或芽與嫩葉）→ 萎凋 → 乾燥 → 分級揀剔。",
+    "story": "該品種選自1868年在九龍崗發現的母樹，1981年定名九龍大白茶，1998年獲福建省級優良品種認定。2022年，松溪九龍大白茶名稱作為白茶地理標誌註冊。",
+    "flavor": "乾芽肥壯緊實，銀白毫顯著，葉片灰綠。花香與毫香清雅，滋味鮮醇甘爽，湯色杏黃明亮。",
+    "pairing": "適合清淡魚類、清湯雞肉與輕芝士蛋糕。花香甘甜在清淡食物旁更清晰，乾淨回味可清口。重調味菜餚會壓住細膩毫香，應避免。",
+    "brewTip": "以85~90℃沖泡，花香與甘甜最清晰。芽頭肥壯緊實，第一泡約1分鐘，其後逐泡稍延長。",
+    "keep": "密封、陰涼乾燥、避光避異味保存。可以陳放，但宜趁新鮮花香尚存時飲用。購買時請確認松溪生產者、白茶標示、芽頭大小與白毫密度。",
+    "keywords": "松溪九龍大白 九龍大白茶 松溪 白茶 福建 南平 白毫 花香"
+  },
+  "originCountryCode": "cn"
+},
+{
+  "id": "white-shuixian-bai",
+  "group": "white",
+  "kind": "tea",
+  "hanja": "水",
+  "sub": "Shuixian Bai",
+  "alias": [
+    "수선백",
+    "水仙白",
+    "Shuixian Bai",
+    "Shui Xian Bai",
+    "Shuixian White Tea"
+  ],
+  "hz": "水仙白",
+  "hs": "水仙白",
+  "rom": "Shuixian Bai",
+  "temp": 88,
+  "tempRange": "85~90℃",
+  "leaf": "4g",
+  "water": "200ml",
+  "steeps": [
+    20,
+    30,
+    45,
+    60
+  ],
+  "maxSteep": 6,
+  "oxidationValue": 8,
+  "traits": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-low m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "위조 → 건조. 살청·유념·배화 없이 대엽종 수선의 싹과 어린잎을 시들려 말립니다.",
+      "잎이 크고 두꺼우며 뒷면 은빛 솜털이 비치는 것이 수선백의 표지입니다."
+    ],
+    "en": [
+      "Withering → drying. Buds and young leaves of the large-leaf Shuixian cultivar are withered and dried, with no fixation, rolling, or roasting.",
+      "Large, thick leaves with silvery down showing on the undersides mark this tea."
+    ],
+    "zh-CN": [
+      "萎凋 → 干燥。不杀青、不揉捻、不焙火，大叶种水仙的芽与嫩叶萎凋后干燥。",
+      "叶片大而厚、叶背银毫隐现，是水仙白的标志。"
+    ],
+    "zh-TW": [
+      "萎凋 → 乾燥。不殺青、不揉捻、不焙火，大葉種水仙的芽與嫩葉萎凋後乾燥。",
+      "葉片大而厚、葉背銀毫隱現，是水仙白的標誌。"
+    ]
+  },
+  "ko": {
+    "name": "수선백",
+    "oneLine": "우롱차 품종으로 잘 알려진 대엽종 수선의 싹과 어린잎을 백차 방식으로 위조하고 건조해 만든, 난초 같은 꽃향이 맑은 백차입니다.",
+    "oxidation": "약 5~10%",
+    "ratioNote": "200ml에 4g",
+    "rounds": "5~6회",
+    "steepBasis": "85~90도에서 첫 포 20초 안팎, 이후 조금씩 길게.",
+    "origin": "복건성 북부 남평시 건양구가 중심 산지입니다. 내륙 산지의 서늘한 기온과 붉은 흙이 대엽종 수선의 두꺼운 잎을 기르며, 해안 복정 백차보다 한층 풍성하고 따뜻한 인상을 줍니다.",
+    "process": "채엽(싹 하나에 잎 한두 장) → 위조 → 건조 → 선별. 살청과 유념, 배화를 거치지 않습니다.",
+    "story": "이름의 수선은 품종을, 백은 백차 제다를 가리킵니다. 수선이라고만 하면 대개 우롱차를 뜻하므로 백차임을 분명히 하려고 수선백이라 부릅니다. 같은 잎이 우롱차가 되면 배화의 깊이를, 백차가 되면 꽃향의 맑음을 보여 줍니다.",
+    "flavor": "난초를 닮은 꽃향이 중심에 서고 솜털의 꿀 같은 단향이 아래를 받칩니다. 작은 잎 백차보다 몸집이 크고 둥글며, 찻물은 맑고 옅은 황금빛입니다. 우림을 거듭해도 꽃향이 쉽게 무너지지 않습니다.",
+    "pairing": "담백한 찐 생선과 맑은 닭고기 요리, 연한 치즈케이크와 잘 어울립니다. 꽃향과 단맛이 슴슴한 음식 옆에서 또렷해지고 깨끗한 뒷맛이 입안을 정리해 줍니다. 양념이 강한 요리는 섬세한 꽃향을 눌러 버리니 피하세요.",
+    "brewTip": "85~90℃의 물로 짧게 여러 번 우리세요. 싹이 많은 형태는 80~85℃로 낮추면 단맛과 꽃향이 더 맑아지고, 냉침하면 꽃향과 단맛이 부드럽게 강조됩니다.",
+    "keep": "밀폐해 서늘하고 건조하며 냄새가 없는 곳에 보관하세요. 품종의 신선한 꽃향이 살아 있을 때 가장 맛있으므로 오래 묵히는 긴압 병차보다 산차로 이른 시기에 드시는 편이 좋습니다. 구입하실 때는 잎이 크고 두꺼우며 뒷면 은빛 솜털이 선명하고 마른 잎에서 난초 같은 꽃향이 나는 것을 고르세요.",
+    "keywords": "수선백 수선 건양 대엽종 난초향 백차"
+  },
+  "en": {
+    "name": "Shuixian Bai",
+    "oneLine": "A white tea of clear orchid-like fragrance, made by withering and drying the buds and young leaves of the large-leaf Shuixian cultivar, better known as an oolong cultivar.",
+    "oxidation": "about 5–10%",
+    "ratioNote": "4 g to 200 ml",
+    "rounds": "5–6 infusions",
+    "steepBasis": "85–90 °C: about 20 seconds first, then a little longer each time.",
+    "origin": "Jianyang District in Nanping, northern Fujian, is the core origin. Cool inland mountain air and red soils grow the thick leaves of this large-leaf cultivar, giving a fuller, warmer impression than coastal Fuding white teas.",
+    "process": "Picking (one bud with one or two leaves) → withering → drying → sorting. No fixation, rolling, or roasting.",
+    "story": "In the name, Shuixian is the cultivar and Bai marks the white-tea method; Shuixian alone usually means the oolong, so the added Bai makes the white tea explicit. The same leaf becomes depth and roast as oolong, and clear floral brightness as white tea.",
+    "flavor": "An orchid-like floral aroma stands at the center, supported by the honeyed sweetness of the down. The body is larger and rounder than small-leaf white teas, the liquor bright and pale golden, and the floral aroma holds through repeated infusions.",
+    "pairing": "Steamed white fish, plain chicken and light cheesecake suit it. Its floral sweetness stays clear beside plain food and the clean finish resets the palate. Avoid heavily seasoned dishes, which press down the delicate floral aroma.",
+    "brewTip": "Infuse briefly several times at 85–90 °C. For bud-heavy lots, 80–85 °C keeps sweetness and flowers clearer; cold brewing softens the tea and emphasizes flowers and sweetness.",
+    "keep": "Keep sealed in a cool, dry, odor-free place. It is best while the cultivar's fresh floral aroma is alive, so loose leaf enjoyed relatively young suits it better than long-aged pressed cakes. When buying, look for large, thick leaves with clear silvery down underneath and an orchid-like scent in the dry leaf.",
+    "keywords": "Shuixian Bai Shuixian Jianyang large leaf orchid white tea"
+  },
+  "zh-CN": {
+    "name": "水仙白",
+    "oneLine": "以乌龙茶品种闻名的大叶种水仙的芽与嫩叶，按白茶工艺萎凋、干燥制成，兰花香清透的白茶。",
+    "oxidation": "约5~10%",
+    "ratioNote": "200毫升配4克",
+    "rounds": "5~6泡",
+    "steepBasis": "85~90度，第一泡约20秒，其后逐泡稍延长。",
+    "origin": "以福建北部南平市建阳区为核心产地。内陆山地的清凉气候与红壤养育大叶种水仙厚实的叶片，比沿海福鼎白茶更丰盈温暖。",
+    "process": "采摘（一芽一二叶）→ 萎凋 → 干燥 → 分级拣剔。不杀青、不揉捻、不焙火。",
+    "story": "名字中“水仙”指品种，“白”指白茶工艺；单说水仙多指乌龙茶，故称水仙白以示区别。同一片叶，做乌龙是焙火的深沉，做白茶是花香的清透。",
+    "flavor": "兰花香为中心，茸毛的蜜甜在下承托。滋味比小叶种白茶更丰厚圆润，茶汤清亮呈浅金黄色，多次冲泡花香仍不散。",
+    "pairing": "适合清蒸白肉鱼、清淡鸡肉与轻芝士蛋糕。花香蜜甜在清淡食物旁更清晰，干净回味可清口。重调味菜肴会压住细腻花香，应避免。",
+    "brewTip": "以85~90℃短时多次冲泡。芽头较多的茶可降至80~85℃，甜润与花香更清透；冷泡则花香与甜感更柔和突出。",
+    "keep": "密封存放于阴凉、干燥、无异味处。宜在品种鲜活花香尚存时以散茶趁早品饮，不必久存紧压。选购时以叶片大而厚、叶背银毫分明、干茶带兰花香者为佳。",
+    "keywords": "水仙白 水仙 建阳 大叶种 兰花香 白茶"
+  },
+  "zh-TW": {
+    "name": "水仙白",
+    "oneLine": "以烏龍茶品種聞名的大葉種水仙的芽與嫩葉，按白茶工藝萎凋、乾燥製成，蘭花香清透的白茶。",
+    "oxidation": "約5~10%",
+    "ratioNote": "200毫升配4公克",
+    "rounds": "5~6泡",
+    "steepBasis": "85~90度，第一泡約20秒，其後逐泡稍延長。",
+    "origin": "以福建北部南平市建陽區為核心產地。內陸山地的清涼氣候與紅壤養育大葉種水仙厚實的葉片，比沿海福鼎白茶更豐盈溫暖。",
+    "process": "採摘（一芽一二葉）→ 萎凋 → 乾燥 → 分級揀剔。不殺青、不揉捻、不焙火。",
+    "story": "名字中「水仙」指品種，「白」指白茶工藝；單說水仙多指烏龍茶，故稱水仙白以示區別。同一片葉，做烏龍是焙火的深沉，做白茶是花香的清透。",
+    "flavor": "蘭花香為中心，茸毛的蜜甜在下承托。滋味比小葉種白茶更豐厚圓潤，茶湯清亮呈淺金黃色，多次沖泡花香仍不散。",
+    "pairing": "適合清蒸白肉魚、清淡雞肉與輕芝士蛋糕。花香蜜甜在清淡食物旁更清晰，乾淨回味可清口。重調味菜餚會壓住細膩花香，應避免。",
+    "brewTip": "以85~90℃短時多次沖泡。芽頭較多的茶可降至80~85℃，甜潤與花香更清透；冷泡則花香與甜感更柔和突出。",
+    "keep": "密封存放於陰涼、乾燥、無異味處。宜在品種鮮活花香尚存時以散茶趁早品飲，不必久存緊壓。選購時以葉片大而厚、葉背銀毫分明、乾茶帶蘭花香者為佳。",
+    "keywords": "水仙白 水仙 建陽 大葉種 蘭花香 白茶"
+  },
+  "originCountryCode": "cn"
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -50791,6 +51034,8 @@ window.TEAFaiData = (function () {
   "yellow-yuanan-luyuan": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
   "yellow-dawu-huangcha": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
   "white-mudanwang": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-low m-calm",
+  "white-shuixian-bai": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-low m-calm",
+  "white-songxi-jiulong-dabai": "t-afternoon t-night a-floral b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-calm",
   "yellow-mingqian-huangjinya": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-refresh",
   "oolong-rougui": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-energy",
   "oolong-shuixian": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
@@ -50920,7 +51165,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 548종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 550종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51252,6 +51497,8 @@ window.TEAFaiData = (function () {
   "yellow-dawu-huangcha": {"f":"yellow-dawu-huangcha.svg","m":"exact"},
   "yellow-mingqian-huangjinya": {"f":"yellow-mingqian-huangjinya.svg","m":"exact"},
   "white-mudanwang": {"f":"white-mudanwang.svg","m":"exact"},
+  "white-shuixian-bai": {"f":"white-shuixian-bai.svg","m":"exact"},
+  "white-songxi-jiulong-dabai": {"f":"white-songxi-jiulong-dabai.svg","m":"exact"},
   "oolong-rougui": {"f":"oolong-rougui.svg","m":"exact"},
   "oolong-laocong-shuixian": {"f":"oolong-laocong-shuixian.svg","m":"exact"},
   "oolong-shuixian": {"f":"oolong-shuixian.svg","m":"exact"},
@@ -51474,6 +51721,10 @@ window.TEAFaiData = (function () {
   };
 
   var ORIGIN = {
+  "white-shuixian-bai": {
+    "country": {"ko": "중국", "en": "China", "zh": "中国", "tw": "中國", "ja": "中国"},
+    "code": "CN"
+  },
   "black-malawi": {
     "ko": "말라위",
     "en": "Malawi",
@@ -51502,6 +51753,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "white-mudanwang": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "white-songxi-jiulong-dabai": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
