@@ -50845,7 +50845,7 @@ window.TEAFaiData = (function () {
   "green-maojian": {"f":"green-maojian.svg","m":"exact"},
   "green-lushan": {"f":"green-lushan.svg","m":"exact"},
   "green-hojicha": {"f":"green-hojicha.svg","m":"exact"},
-  "green-genmaicha": {"f":"green-genmaicha.jpg","m":"exact","cr":"ru.teaandwhisk.com","lic":"","lu":"","pg":"https://ru.teaandwhisk.com/collections/sale/products/77-shizuoka-royal-genmaicha-green-tea"},
+  "green-genmaicha": {"f":"green-genmaicha.svg","m":"exact"},
   "green-hadong": {"f":"green-hadong.svg","m":"exact"},
   "green-sejak": {"f":"green-sejak.svg","m":"exact"},
   "green-jungjak": {"f":"green-jungjak.svg","m":"exact"},
