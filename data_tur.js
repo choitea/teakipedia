@@ -2403,22 +2403,6 @@ window.TEAFaiDataTur = (function () {
     "keep": "Kuru ve havadar yerde.",
     "keywords": "Kangzhuan Sichuan tuğla çayı Tibet koyu çayı"
   },
-  "dark-tibetan": {
-    "name": "Tibet Tereyağı Çayı",
-    "oneLine": "Tibet'in günlük içeceği, tuğla çayı güçlü kaynatılıp tereyağı ve tuzla çırpılır — koyu toprağın üzerinde tereyağlı zenginlik ve tuzlu bir kenar, içten ısıtır.",
-    "oxidation": "sonradan fermente",
-    "ratioNote": "500 ml su için 8 g; tereyağı ve tuz damak tadınıza göre",
-    "rounds": "1 demleme, konsantre olarak içilir",
-    "steepBasis": "100 °C'de 10 dakikadan uzun kaynatıp konsantre hâline getirin, sonra tereyağı ve tuzla çırpın.",
-    "origin": "Tibet, Qinghai ve batı Sichuan; preslenmiş koyu çay kullanılır.",
-    "process": "Tibet'in günlük içeceği: tuğla çayı güçlü bir konsantreye kaynatılır, sonra tereyağı ve tuzla çırpılır.",
-    "story": "Çay bir konsantreye ('chaku') kaynatılır ve saklanır; her porsiyon tereyağı ve tuzla çırpılır.",
-    "flavor": "Koyu çayın toprağı üzerinde tereyağlı ve tuzlu; ilk başta garip, sonra ısıtıcı.",
-    "pairing": "Tsampa (kavrulmuş arpa unu), et, kahvaltı.",
-    "brewTip": "Önemli olan çayı güçlü kaynatmaktır; tuzsuz tereyağı kullanın.",
-    "keep": "Konsantreyi buzdolabında saklayın ve servis için ısıtın.",
-    "keywords": "Tibet tereyağı çayı suyou cha tuğla çayı Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Zhaoliqiao'dan, bir zamanlar Moğolistan ve Rusya'ya ticareti yapılan Hubei'nin yeşil tuğla çayı — yıllanmış tuğlalar toprak, tahıl ve sakin, yumuşak bir tatlılık verir.",
@@ -2466,22 +2450,6 @@ window.TEAFaiDataTur = (function () {
     "brewTip": "90 °C'de 2½ dakika; çok fazla yaprak sabunumsu yapar, kısa tutun.",
     "keep": "Ağzı kapalı ve serin yerde; solmuş yapraklar solmuş koku demektir.",
     "keywords": "gül çayı meigui kokulu siyah çay"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Tayland'ın turuncu sokak fincanı, ince kırılmış siyah çay yoğunlaştırılmış sütle buz üzerinde güçlü demlenir — derin malt ve kremsi tatlılık.",
-    "oxidation": "yaklaşık %95",
-    "ratioNote": "150 ml için 5 g; yoğunlaştırılmış süt ve şeker damak tadınıza göre",
-    "rounds": "1 demleme",
-    "steepBasis": "95 °C'de 5 dakika, güçlü; tatlandırıp buzun üzerine dökün.",
-    "origin": "Tayland; temel, ince kırılmış Seylan veya Assam tipi siyah çaydır.",
-    "process": "Yoğunlaştırılmış süt ve şekerle güçlü siyah çay, buzun üzerine dökülür — parlak turuncu Tayland sokak içeceği.",
-    "story": "İnce kırılmış siyah çay güçlü demlenir, yoğunlaştırılmış sütle tatlandırılır, buzun üzerine dökülür.",
-    "flavor": "Çok güçlü malt ve şeker; yoğunlaştırılmış sütten kremamsı; buz eridikçe yumuşar.",
-    "pairing": "Baharatlı Tayland yemekleri, tatlılar.",
-    "brewTip": "Beş dakika güçlü demleyin; tatlılığı yoğunlaştırılmış sütle ayarlayın.",
-    "keep": "Ağzı kapalı ve kuru yerde.",
-    "keywords": "cha yen Tayland buzlu çayı yoğunlaştırılmış süt"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",

@@ -2399,22 +2399,6 @@ window.TEAFaiDataVi = (function () {
     "keep": "Khô và thoáng.",
     "keywords": "Kangzhuan Tứ Xuyên trà gạch Tây Tạng hắc trà"
   },
-  "dark-tibetan": {
-    "name": "Trà Bơ Tây Tạng (Tibetan Butter Tea)",
-    "oneLine": "Thức uống thường ngày của Tây Tạng, trà gạch đun đậm và đánh với bơ và muối — vị béo của bơ và cạnh mặn trên nền đất sẫm, ấm dần.",
-    "oxidation": "lên men sau",
-    "ratioNote": "8 g cho 500 ml nước; bơ và muối tùy khẩu vị",
-    "rounds": "1 lần pha, uống dạng cô đặc",
-    "steepBasis": "Đun 10+ phút ở 100 °C thành dạng cô đặc, rồi đánh với bơ và muối.",
-    "origin": "Tây Tạng, Thanh Hải và phía tây Tứ Xuyên, dùng hắc trà ép nén.",
-    "process": "Thức uống thường ngày của Tây Tạng: trà gạch đun cô đặc mạnh, rồi đánh với bơ và muối.",
-    "story": "Trà được đun thành dạng cô đặc ('chaku') và giữ lại; mỗi phần uống được đánh với bơ và muối.",
-    "flavor": "Bơ và mặn trên nền đất của hắc trà; lạ lúc đầu, ấm dần về sau.",
-    "pairing": "Tsampa (bột lúa mạch rang), thịt khô, bữa sáng và phô mai mặn kết hợp tốt. Độ béo của bơ, vị mặn và vị đất của trà sẫm mang hương vị lúa mạch và thịt thành một thứ no bụng như một bữa ăn. Món tráng miệng ngọt xung đột với vị mặn của trà.",
-    "brewTip": "Chìa khóa là đun trà thật đậm; dùng bơ không muối.",
-    "keep": "Bảo quản lạnh phần cô đặc và hâm lại khi dùng.",
-    "keywords": "trà bơ Tây Tạng Tibetan butter tea suyou cha trà gạch Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lão Thanh Chuyên (Lao Qingzhuan)",
     "oneLine": "Trà gạch xanh của Hồ Bắc từ Zhaoliqiao, từng được buôn đến Mông Cổ và Nga — những viên gạch lão hóa cho đất, ngũ cốc và vị ngọt điềm, mềm.",
@@ -2462,22 +2446,6 @@ window.TEAFaiDataVi = (function () {
     "brewTip": "2½ phút ở 90 °C; quá nhiều cánh hoa sẽ thành vị xà phòng, nên giữ ngắn.",
     "keep": "Đậy kín và mát; cánh hoa phai màu nghĩa là hương cũng phai.",
     "keywords": "trà hoa hồng rose tea meigui hồng trà ướp hương"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Ly trà đường phố màu cam của Thái Lan, hồng trà vụn mịn pha đậm với sữa đặc trên đá — mạch nha sâu và vị ngọt béo mịn.",
-    "oxidation": "khoảng 95%",
-    "ratioNote": "5 g cho 150 ml; sữa đặc và đường tùy khẩu vị",
-    "rounds": "1 lần pha",
-    "steepBasis": "95 °C trong 5 phút, pha đậm; thêm ngọt và rót lên đá.",
-    "origin": "Thái Lan; nền là hồng trà Ceylon hoặc kiểu Assam vụn mịn.",
-    "process": "Hồng trà đậm với sữa đặc và đường, rót lên đá — thức uống đường phố màu cam sáng của Thái.",
-    "story": "Hồng trà vụn mịn pha đậm, làm ngọt bằng sữa đặc, rót lên đá.",
-    "flavor": "Mạch nha và đường rất mạnh, béo nhờ sữa đặc; dịu dần khi đá tan.",
-    "pairing": "Món Thái cay, pad thai, món tráng miệng dừa và xôi xoài kết hợp tốt. Mạch nha và đường rất mạnh với kem sữa đặc của trà nhẹ nhàng ôm lấy cái cay của món Thái như một bộ đôi. Bên món ăn thanh đạm, vị ngọt của trà có thể nổi bật.",
-    "brewTip": "Pha đậm năm phút; điều chỉnh độ ngọt bằng sữa đặc.",
-    "keep": "Đậy kín và khô ráo.",
-    "keywords": "cha yen trà đá Thái sữa đặc"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",

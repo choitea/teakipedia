@@ -2132,21 +2132,6 @@ window.TEAFaiDataTl = (function () {
     "brewTip": "Mahaba sa 100 °C; ang istilong Tibetano ay nagdaragdag ng gatas at asin.",
     "keep": "Tuyo at mahangin."
   },
-  "dark-tibetan": {
-    "name": "Tsaang Mantikilya ng Tibet",
-    "oneLine": "Ang pang-araw-araw na inumin ng Tibet, ang brick tsaa ay pinakuluang malakas at hinalo na may mantikilya at asin — mamantikilya kasaganaan at isang maalat na gilid sa ibabaw ng madilim na lupa, umiinit.",
-    "oxidation": "pagkatapos ng permentasyon",
-    "ratioNote": "8 g sa 500 ML ng tubig; mantikilya at asin sa panlasa",
-    "rounds": "1 timpla, iniinom bilang konsentrado",
-    "steepBasis": "Pakuluan ng 10+ minuto sa 100 °C hanggang sa concentrate, pagkatapos ay ihalo na may mantikilya at asin.",
-    "origin": "Tibet, Qinghai at kanluran Sichuan, gamit ang pinindot na maitim na tsaa.",
-    "process": "Araw-araw na inumin ng Tibet: brick tsaa na pinakuluan hanggang sa isang malakas na concentrate, pagkatapos ay hinalo na may mantikilya at asin.",
-    "story": "Ang tsaa ay pinakuluan sa isang concentrate ('chaku') at itinatago; bawat serving ay hinahalo ng mantikilya at asin.",
-    "flavor": "Mamantikilya at maalat sa ibabaw ng maitim na ng tsaa lupa; kakaiba sa una, umiinit pagkatapos.",
-    "pairing": "Tsampa (inihaw na harina ng sebada), pinatuyong karne, almusal at maalat na keso na magkapares. Ang kayamanan ng mantikilya, asin at maitim-tsaa na lupa ay nagdadala ng mga lasa ng sebada at karne sa isang bagay nakakabusog bilang isang pagkain. Ang matatamis na panghimagas ay sumasalungat sa alat nito.",
-    "brewTip": "Ang susi ay ang pagpapakulo ng tsaa nang malakas; gumamit ng unsalted mantikilya.",
-    "keep": "Palamigin ang concentrate at painitin muli upang ihain."
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Ang berdeng-brick tsaa ni Hubei mula sa Zhaoliqiao, minsan ay ipinagpalit sa Mongolia at Russia — mga lumang brick nagbibigay ng lupa, butil at mahinahon at malambot na tamis.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataTl = (function () {
     "pairing": "Mahusay itong ipinares sa mga walang tamis na inihurno na matatamis, inihaw na nuwes at prutas tulad ng peras at melokoton. Ang matamis na aprikot-at-melokoton-tulad ng na mga bulaklak ay mas namumukod-tangi sa mga payak, nuwes mga inihurnong pagkain, at ang malambot na tamis ay nagpapanatili sa panlasa kagaanan. Ang mga matamis na may jam-topped ay sapat na matamis na upang itago ang mabulaklak na amoy.",
     "brewTip": "85 °C; ang kumukulong tubig ay nagpapalayas sa mga bulaklak at nag-iiwan ng tannin.",
     "keep": "Selyado at malamig — mabilis na kumukupas ang amoy ng bulaklak kapag nabuksan."
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Ang tasang kahel sa kalye ng Taylandiya, pinong sirang itim na tsaa ay tinimplang malakas na may kondensadang gatas sa ibabaw ng yelo — malalim na malta at makrema na tamis.",
-    "oxidation": "mga 95%",
-    "ratioNote": "5 g sa 150 ml; kondensadang gatas at asukal sa panlasa",
-    "rounds": "1 timpla",
-    "steepBasis": "95 °C sa loob ng 5 minuto, malakas; patamisin at ibuhos sa yelo.",
-    "origin": "Taylandiya; ang base ay pinong sirang Ceylon o Assam-type itim na tsaa.",
-    "process": "Malakas na itim na tsaa na may kondensadang gatas at asukal, ibinuhos sa yelo — ang matingkad na kahel na Thai na inumin sa kalye.",
-    "story": "Ang pinong sirang itim na tsaa ay tinimplahan ng malakas, pinatamis ng kondensadang gatas, ibinuhos sa yelo.",
-    "flavor": "Napakalakas na malta at asukal, makrema na mula sa kondensadang gatas; mas malambot na habang natutunaw ang yelo.",
-    "pairing": "Maanghang na Thai putahe, pad thai, niyog panghimagas at mangga sticky bigas ay magkapares. Ang napakalakas na malta at asukal na may condensed-gatas krema ay mahinang bumabalot sa init ng Thai na pagkain na parang isang set. Sa tabi ng payak na pagkain, makikita ang tamis nito.",
-    "brewTip": "Timpla limang minuto malakas; kontrolin ang tamis gamit ang kondensadang gatas.",
-    "keep": "Tinatakan at tuyo."
   },
   "blend-moroccan-mint": {
     "name": "Tsaang Mint ng Maghreb",

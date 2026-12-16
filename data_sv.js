@@ -2132,21 +2132,6 @@ window.TEAFaiDataSv = (function () {
       "brewTip": "Långt vid 100 °C; den tibetanska stilen tillsätter mjölk och salt.",
       "keep": "Torrt och luftigt."
     },
-    "dark-tibetan": {
-      "name": "Tibetanskt smörte",
-      "oneLine": "Tibets vardagsdryck, tegelte kokt starkt och kärnat med smör och salt — smörig rikedom och en salt kant över mörk jord, värmande rakt igenom.",
-      "oxidation": "efterfermenterat",
-      "ratioNote": "8 g till 500 ml vatten; smör och salt efter smak",
-      "rounds": "1 bryggning, drucket som koncentrat",
-      "steepBasis": "Koka 10+ minuter vid 100 °C till ett koncentrat, kärna sedan med smör och salt.",
-      "origin": "Tibet, Qinghai och västra Sichuan, med pressat mörkt te.",
-      "process": "Pressat mörkt te nedkokat, sedan kärnat med smör och salt.",
-      "story": "Ett sätt att ta vatten, kalorier och salt på en gång på höjd.",
-      "flavor": "Smörigt och salt över mörkt tes jord; konstigt först, värmande efter.",
-      "pairing": "Tsampa (rostat kornmjöl), torkat kött, frukost och salt ost passar bra. Smörrikedom, salt och mörkt te-jord bär korn- och köttsmaker till något lika mättande som en måltid. Söta efterrätter krockar med dess sälta.",
-      "brewTip": "Nyckeln är att koka teet starkt; använd osaltat smör.",
-      "keep": "Kyl koncentratet och värm upp för att servera."
-    },
     "dark-laoqingzhuan": {
       "name": "Lao Qingzhuan",
       "oneLine": "Hubeis gröntegelte från Zhaoliqiao, en gång handlat till Mongoliet och Ryssland — lagrade tegel som ger jord, spannmål och en lugn, mjuk sötma.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataSv = (function () {
       "pairing": "Det passar bra med osötade bakade godis, rostade nötter och frukt som päron och persika. Den söta aprikos- och persikoliknande blommigheten framträder klarare över enkla, nötiga bakverk, och den mjuka sötman håller gommen lätt. Marmeladtoppade godis är söta nog att gömma blomdoften.",
       "brewTip": "85 °C; kokande vatten driver bort blommorna och lämnar tannin.",
       "keep": "Förseglat och svalt — blomdoften bleknar snabbt när det öppnats."
-    },
-    "blend-thaitea": {
-      "name": "Cha Yen",
-      "oneLine": "Thailands orange gatukopp, fint brutet svart te bryggt starkt med kondenserad mjölk över is — djup malt och krämig sötma.",
-      "oxidation": "cirka 95%",
-      "ratioNote": "5 g till 150 ml; kondenserad mjölk och socker efter smak",
-      "rounds": "1 bryggning",
-      "steepBasis": "95 °C i 5 minuter, starkt; söta och häll över is.",
-      "origin": "Thailand; basen är fint brutet Ceylon- eller Assam-typ svart te.",
-      "process": "Fint brutet blad bryggt starkt, sedan tillsätts kondenserad mjölk och socker.",
-      "story": "Teodlingen expanderade i Thailand på 1900-talet och cha yen blev en gatustapelvara.",
-      "flavor": "Mycket stark malt och socker, krämigt från den kondenserade mjölken; mjukare när isen smälter.",
-      "pairing": "Kryddiga thairätter, pad thai, kokosefterrätter och mango sticky rice passar bra. Mycket stark malt och socker med kondenserad mjölkgrädde sveper mjukt in thaimatens hetta som ett set. Bredvid enkel mat kan dess sötma sticka ut.",
-      "brewTip": "Brygg fem minuter starkt; kontrollera sötman med den kondenserade mjölken.",
-      "keep": "Förseglat och torrt."
     },
     "blend-moroccan-mint": {
       "name": "Maghreb (marockansk mynta)",
