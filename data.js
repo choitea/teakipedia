@@ -48217,19 +48217,19 @@ window.TEAFaiData = (function () {
   "x": {
     "ko": [
       "가을에 딴 꽃을 잠시 시들게 한 뒤, 꽃잎과 수술의 모양이 남도록 천천히 말립니다.",
-      "차밭은 대개 잎을 위해 가꾸므로 꽃은 오랫동안 주목받지 못했고, 잎에 힘을 몰기 위해 꽃봉오리를 따내기도 합니다. 그래도 말린 꽃을 우려 마시는 풍습은 산지 곳곳에 있었고, 지금은 잎차와 다른 차로 따로 팔립니다."
+      "차밭은 대개 잎을 위해 가꾸므로 꽃은 오랫동안 주목받지 못했고, 잎에 힘을 몰기 위해 꽃봉오리를 따내기도 합니다. 그래도 말린 꽃을 우려 마시는 풍습은 산지 곳곳에 있었고, 지금은 잎차와 다른 차로 따로 팔립니다. 꽃은 흰색에 지름 2.5~3.5cm, 꽃잎 6~8장으로 9월부터 12월 사이 잎겨드랑이에서 핍니다."
     ],
     "en": [
       "Blossoms picked in autumn are withered briefly, then dried gently so petals and stamens keep their shape.",
-      "Tea gardens are usually managed for leaves, so the flowers were long overlooked, and buds are often removed to direct energy to the leaves. Dried blossoms have nevertheless been brewed locally and are now sold as a tea in their own right."
+      "Tea gardens are usually managed for leaves, so the flowers were long overlooked, and buds are often removed to direct energy to the leaves. Dried blossoms have nevertheless been brewed locally and are now sold as a tea in their own right. The white flowers are 2.5–3.5 cm across with 6–8 petals, opening in the leaf axils from September to December."
     ],
     "zh-CN": [
       "秋季采摘花朵，稍加萎凋后缓慢干燥，保留花瓣与雄蕊的形状。",
-      "茶园多为采叶而经营，花朵长期不受重视，有时还会摘除花蕾以集中养分供叶片。但干花冲泡的习惯在产地一直存在，如今也作为独立的茶出售。"
+      "茶园多为采叶而经营，花朵长期不受重视，有时还会摘除花蕾以集中养分供叶片。但干花冲泡的习惯在产地一直存在，如今也作为独立的茶出售。花白色，直径2.5~3.5厘米，花瓣6~8片，9月至12月生于叶腋。"
     ],
     "zh-TW": [
       "秋季採摘花朵，稍加萎凋後緩慢乾燥，保留花瓣與雄蕊的形狀。",
-      "茶園多為採葉而經營，花朵長期不受重視，有時還會摘除花蕾以集中養分供葉片。但乾花沖泡的習慣在產地一直存在，如今也作為獨立的茶出售。"
+      "茶園多為採葉而經營，花朵長期不受重視，有時還會摘除花蕾以集中養分供葉片。但乾花沖泡的習慣在產地一直存在，如今也作為獨立的茶出售。花白色，直徑2.5~3.5公分，花瓣6~8片，9月至12月生於葉腋。"
     ]
   },
   "ko": {
@@ -48242,7 +48242,7 @@ window.TEAFaiData = (function () {
     "origin": "차나무는 중국 서남부와 그 주변 지역이 원산이며, 가을에 피는 꽃을 차 산지에서 따서 말려 씁니다.",
     "process": "가을에 딴 꽃을 잠시 시들게 한 뒤, 꽃잎과 수술의 모양이 남도록 천천히 말립니다.",
     "story": "차밭은 대개 잎을 위해 가꾸므로 꽃은 오랫동안 주목받지 못했고, 잎에 힘을 몰기 위해 꽃봉오리를 따내기도 합니다. 그래도 말린 꽃을 우려 마시는 풍습은 산지 곳곳에 있었고, 지금은 잎차와 다른 차로 따로 팔립니다.",
-    "flavor": "꿀·꽃가루·흰 꽃을 닮은 향, 부드러운 단맛과 가벼운 바디, 수술에서 오는 옅은 쓴맛이 있습니다.",
+    "flavor": "꿀·꽃가루·흰 꽃을 닮은 향, 부드러운 단맛과 가벼운 바디, 수술에서 오는 옅은 쓴맛이 있습니다. 반쯤 핀 꽃은 달콤한 향이, 완전히 핀 꽃은 파우더리한 인상이 두드러집니다.",
     "pairing": "가벼운 디저트·과일·순한 치즈와 잘 어울립니다. 맵고 향이 강한 음식과는 꽃향이 가려집니다.",
     "brewTip": "85도에서 3분. 물이 너무 뜨겁거나 오래 우리면 쓴맛이 올라옵니다. 유리 다기에 우리면 꽃이 펴는 모습이 보입니다.",
     "keep": "밀봉해 서늘하고 건조한 곳에 둡니다. 향이 쉽게 날아가니 오래 두지 마세요. 카페인이 있어 민감하신 분과 임신·수유 중이신 분은 전문가와 상담하세요.",
@@ -48258,7 +48258,7 @@ window.TEAFaiData = (function () {
     "origin": "The tea plant is native to southwestern China and neighbouring regions; its autumn blossoms are picked in tea-growing areas and dried for brewing.",
     "process": "Blossoms picked in autumn are withered briefly, then dried gently so petals and stamens keep their shape.",
     "story": "Tea gardens are usually managed for leaves, so the flowers were long overlooked, and buds are often removed to direct energy to the leaves. Dried blossoms have nevertheless been brewed locally and are now sold as a tea in their own right.",
-    "flavor": "Honey, pollen and white flowers, soft sweetness and a light body, with faint bitterness from the stamens.",
+    "flavor": "Honey, pollen and white flowers, soft sweetness and a light body, with faint bitterness from the stamens. Half-open flowers are sweeter in aroma, fully open ones more powdery.",
     "pairing": "Suits light desserts, fruit and mild cheese. Strong, spicy food covers the floral aroma.",
     "brewTip": "85 °C for 3 minutes. Water that is too hot, or steeping too long, brings out bitterness. In a glass pot the blossoms can be seen opening.",
     "keep": "Keep sealed, cool and dry, and do not keep long as the aroma fades easily. It contains caffeine, so those who are sensitive, pregnant or breastfeeding should consult a professional.",
@@ -48274,7 +48274,7 @@ window.TEAFaiData = (function () {
     "origin": "茶树原产于中国西南及周边地区，秋季开花，在产茶区采摘干燥后冲泡。",
     "process": "秋季采摘花朵，稍加萎凋后缓慢干燥，保留花瓣与雄蕊的形状。",
     "story": "茶园多为采叶而经营，花朵长期不受重视，有时还会摘除花蕾以集中养分供叶片。但干花冲泡的习惯在产地一直存在，如今也作为独立的茶出售。",
-    "flavor": "蜂蜜、花粉与白花般的香气，柔和甜味，汤体轻盈，雄蕊带来淡淡苦味。",
+    "flavor": "蜂蜜、花粉与白花般的香气，柔和甜味，汤体轻盈，雄蕊带来淡淡苦味。半开花甜香突出，盛开花粉感更强。",
     "pairing": "适合清淡甜点、水果与温和奶酪。辛辣浓烈的食物会掩盖花香。",
     "brewTip": "85度泡3分钟。水太烫或泡太久苦味会上升。用玻璃壶可看见花朵展开。",
     "keep": "密封阴凉干燥保存，香气易散不宜久放。含咖啡因，敏感者及怀孕、哺乳期间请咨询专业人士。",
@@ -48290,7 +48290,7 @@ window.TEAFaiData = (function () {
     "origin": "茶樹原產於中國西南及周邊地區，秋季開花，在產茶區採摘乾燥後沖泡。",
     "process": "秋季採摘花朵，稍加萎凋後緩慢乾燥，保留花瓣與雄蕊的形狀。",
     "story": "茶園多為採葉而經營，花朵長期不受重視，有時還會摘除花蕾以集中養分供葉片。但乾花沖泡的習慣在產地一直存在，如今也作為獨立的茶出售。",
-    "flavor": "蜂蜜、花粉與白花般的香氣，柔和甜味，湯體輕盈，雄蕊帶來淡淡苦味。",
+    "flavor": "蜂蜜、花粉與白花般的香氣，柔和甜味，湯體輕盈，雄蕊帶來淡淡苦味。半開花甜香突出，盛開花粉感更強。",
     "pairing": "適合清淡甜點、水果與溫和起司。辛辣濃烈的食物會掩蓋花香。",
     "brewTip": "85度泡3分鐘。水太燙或泡太久苦味會上升。用玻璃壺可看見花朵展開。",
     "keep": "密封陰涼乾燥保存，香氣易散不宜久放。含咖啡因，敏感者及懷孕、哺乳期間請諮詢專業人士。",
