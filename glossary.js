@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 189개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 204개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -6605,6 +6605,261 @@ window.TEAFaiGlossary = {
    "zh-TW": "綠原酸"
   },
   "script": "Chlorogenic acid"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "Tea made separately from the leaves of a single bush. As with Fenghuang Dancong, each tree has its own aroma, so leaves are processed tree by tree and classed by fragrance type.",
+   "ko": "한 그루의 차나무에서 딴 잎으로 따로 만든 차를 가리키는 말입니다. 봉황단총처럼 개체마다 향이 달라, 나무 단위로 나누어 제다하고 향형으로 구분합니다.",
+   "zh-CN": "指采自单株茶树、单独制作的茶。如凤凰单丛，每株香气不同，因而按株采制，并以香型区分。",
+   "zh-TW": "指採自單株茶樹、單獨製作的茶。如鳳凰單叢，每株香氣不同，因而按株採製，並以香型區分。"
+  },
+  "id": "dancong",
+  "name": {
+   "en": "Dancong (single-bush)",
+   "ko": "단총",
+   "zh-CN": "单丛",
+   "zh-TW": "單叢"
+  },
+  "script": "单丛"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Tea supplied to China's western and northern border regions. Much of it was dark tea pressed hard for storage and transport, becoming a daily drink in Tibet, Mongolia and nearby areas.",
+   "ko": "중국 서부와 북부 변경 지역으로 공급되던 차를 가리킵니다. 오래 보관하고 운반하기 좋게 단단히 눌러 만든 흑차가 많았고, 티베트·몽골 등지의 일상 음료로 자리 잡았습니다.",
+   "zh-CN": "指供应中国西部和北部边疆地区的茶。多为压制紧实、便于储存运输的黑茶，成为西藏、蒙古等地日常饮品。",
+   "zh-TW": "指供應中國西部和北部邊疆地區的茶。多為壓製緊實、便於儲存運輸的黑茶，成為西藏、蒙古等地日常飲品。"
+  },
+  "id": "biancha",
+  "name": {
+   "en": "Border tea (biancha)",
+   "ko": "변차",
+   "zh-CN": "边茶",
+   "zh-TW": "邊茶"
+  },
+  "script": "边茶"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "Tea grown with attention to the forest and soil ecology around the garden. There is no single certification standard, so actual practices vary by producer.",
+   "ko": "차밭 주변의 숲과 토양 생태를 살피며 재배한 차를 가리키는 말입니다. 인증 기준이 하나로 정해져 있지 않아, 실제 재배 방식은 생산자마다 다를 수 있습니다.",
+   "zh-CN": "指注重茶园周边森林与土壤生态而栽培的茶。并无统一认证标准，实际做法因生产者而异。",
+   "zh-TW": "指注重茶園周邊森林與土壤生態而栽培的茶。並無統一認證標準，實際做法因生產者而異。"
+  },
+  "id": "ecological-tea",
+  "name": {
+   "en": "Ecological tea",
+   "ko": "생태차",
+   "zh-CN": "生态茶",
+   "zh-TW": "生態茶"
+  },
+  "script": "生态茶"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "Tea whose key steps, such as pan-firing and rolling, are done by hand. It is not inherently better or worse than machine-made tea; small batches and skilled judgement are its hallmarks.",
+   "ko": "덖음·유념 같은 핵심 공정을 손으로 한 차를 가리킵니다. 기계 제다와 우열이 정해진 것은 아니며, 소량 생산과 숙련된 판단이 특징입니다.",
+   "zh-CN": "指杀青、揉捻等关键工序以手工完成的茶。与机制茶并无绝对优劣，特点是小批量与熟练的判断。",
+   "zh-TW": "指殺青、揉捻等關鍵工序以手工完成的茶。與機製茶並無絕對優劣，特點是小批量與熟練的判斷。"
+  },
+  "id": "handmade-tea",
+  "name": {
+   "en": "Handmade tea",
+   "ko": "수공차",
+   "zh-CN": "手工茶",
+   "zh-TW": "手工茶"
+  },
+  "script": "手工茶"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "The scale-like sheath that wraps a new bud. In Yunnan large-leaf tea, the sheaths themselves are gathered to make ya bao tea, recognisable by its downy bud-like shape.",
+   "ko": "새싹을 감싸고 있는 비늘 모양의 껍질을 가리킵니다. 운남 대엽종에서는 아포 자체를 모아 만든 아포차도 있어, 솜털 많은 싹 모양으로 알아볼 수 있습니다.",
+   "zh-CN": "指包裹新芽的鳞片状外壳。云南大叶种中也有收集芽苞制成的芽苞茶，可凭多毫的芽状外形辨认。",
+   "zh-TW": "指包裹新芽的鱗片狀外殼。雲南大葉種中也有收集芽苞製成的芽苞茶，可憑多毫的芽狀外形辨認。"
+  },
+  "id": "ya-bao",
+  "name": {
+   "en": "Bud scale (ya bao)",
+   "ko": "아포",
+   "zh-CN": "芽苞",
+   "zh-TW": "芽苞"
+  },
+  "script": "芽苞"
+ },
+ {
+  "cat": "ware",
+  "def": {
+   "en": "Stoneware made from zisha mineral clay from Yixing, Jiangsu. Its fine pores are said to hold tea aroma, and it is widely used for zisha teapots.",
+   "ko": "강소성 의흥에서 나는 자사 광물로 만든 도자기를 가리킵니다. 미세한 기공이 있어 차의 향을 머금는다고 알려져, 자사호의 재료로 널리 쓰입니다.",
+   "zh-CN": "指以江苏宜兴紫砂矿料制成的陶器。因有细微气孔、据说能留住茶香，广泛用作紫砂壶材料。",
+   "zh-TW": "指以江蘇宜興紫砂礦料製成的陶器。因有細微氣孔、據說能留住茶香，廣泛用作紫砂壺材料。"
+  },
+  "id": "yixing-zisha",
+  "name": {
+   "en": "Yixing zisha clay",
+   "ko": "의흥자사",
+   "zh-CN": "宜兴紫砂",
+   "zh-TW": "宜興紫砂"
+  },
+  "script": "宜兴紫砂"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "A tea plant with purple-tinged leaves, or tea made from them. Rich in anthocyanins, the leaves and liquor can show a violet hue.",
+   "ko": "잎이 보라색을 띠는 차나무나 그 잎으로 만든 차를 가리킵니다. 안토시아닌이 많아 잎과 우린 물에 보랏빛이 돌 수 있습니다.",
+   "zh-CN": "指叶片呈紫色的茶树或以其制成的茶。富含花青素，叶片与茶汤可带紫色。",
+   "zh-TW": "指葉片呈紫色的茶樹或以其製成的茶。富含花青素，葉片與茶湯可帶紫色。"
+  },
+  "id": "purple-tea",
+  "name": {
+   "en": "Purple tea",
+   "ko": "자차",
+   "zh-CN": "紫茶",
+   "zh-TW": "紫茶"
+  },
+  "script": "紫茶"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Tea whose flavour is adjusted by adding flowers, fruit or flavourings to the leaves. It overlaps with scented and blended teas, so checking the ingredient label is wise.",
+   "ko": "찻잎에 꽃·과일·향료 등을 더해 맛과 향을 조정한 차를 가리킵니다. 가향차·블렌딩차와 겹치는 개념으로, 재료 표기를 확인하는 것이 좋습니다.",
+   "zh-CN": "指在茶叶中加入花、果或香料以调整风味的茶。与花茶、拼配茶概念重叠，建议查看配料标注。",
+   "zh-TW": "指在茶葉中加入花、果或香料以調整風味的茶。與花茶、拼配茶概念重疊，建議查看配料標註。"
+  },
+  "id": "flavoured-tea",
+  "name": {
+   "en": "Flavoured tea",
+   "ko": "조미차",
+   "zh-CN": "调味茶",
+   "zh-TW": "調味茶"
+  },
+  "script": "调味茶"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "An exposition exhibiting and trading tea and teaware. Producing regions and brands gather for tastings and business talks, often alongside tea-culture events.",
+   "ko": "차와 다구를 전시하고 거래하는 박람회를 가리킵니다. 산지와 브랜드가 모여 시음과 상담이 이루어지며, 차 문화 행사가 함께 열리기도 합니다.",
+   "zh-CN": "指展览和交易茶叶与茶具的博览会。产区与品牌汇聚，进行品鉴与洽谈，也常伴有茶文化活动。",
+   "zh-TW": "指展覽和交易茶葉與茶具的博覽會。產區與品牌匯聚，進行品鑑與洽談，也常伴有茶文化活動。"
+  },
+  "id": "tea-expo",
+  "name": {
+   "en": "Tea expo",
+   "ko": "차박회",
+   "zh-CN": "茶博会",
+   "zh-TW": "茶博會"
+  },
+  "script": "茶博会"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "The base leaf before scenting with flowers. For jasmine tea and similar, a green tea that absorbs fragrance well is chosen as the base and layered with blossoms to transfer the scent.",
+   "ko": "꽃향을 입히기 전의 바탕 찻잎을 가리킵니다. 자스민차 등에서는 향을 잘 받아들이는 녹차를 골라 화차비로 쓰고, 꽃과 겹쳐 향을 옮깁니다.",
+   "zh-CN": "指窨花之前的茶坯。如茉莉花茶会选用吸香性好的绿茶作坯，与鲜花层叠以吸附香气。",
+   "zh-TW": "指窨花之前的茶坯。如茉莉花茶會選用吸香性好的綠茶作坯，與鮮花層疊以吸附香氣。"
+  },
+  "id": "huacha-pei",
+  "name": {
+   "en": "Scenting base tea (huacha pei)",
+   "ko": "화차비",
+   "zh-CN": "花茶坯",
+   "zh-TW": "花茶坯"
+  },
+  "script": "花茶坯"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "Tea made by holding leaves in a nitrogen atmosphere without oxygen to raise their gamma-aminobutyric acid (GABA) content. The method is known to have been developed in Taiwan.",
+   "ko": "질소 가스로 산소를 차단한 상태에서 잎을 두어 감마아미노뷰티르산(GABA) 함량을 높인 차를 가리킵니다. 대만에서 개발된 제다법으로 알려져 있습니다.",
+   "zh-CN": "指在充氮隔氧环境中放置鲜叶、提高γ-氨基丁酸（GABA）含量的茶。据知该制法源于台湾。",
+   "zh-TW": "指在充氮隔氧環境中放置鮮葉、提高γ-氨基丁酸（GABA）含量的茶。據知該製法源於台灣。"
+  },
+  "id": "gaba-tea",
+  "name": {
+   "en": "GABA tea",
+   "ko": "가바차",
+   "zh-CN": "GABA茶",
+   "zh-TW": "GABA茶"
+  },
+  "script": "GABA茶"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "Tea from trees growing inside state-owned forest. The term is used in Yunnan Pu'er regions, where access and picking are often restricted.",
+   "ko": "국가 소유 산림 안에 있는 차나무에서 딴 잎으로 만든 차를 가리키는 말입니다. 운남 보이차 산지에서 쓰이며, 접근과 채엽이 제한되는 경우가 많습니다.",
+   "zh-CN": "指采自国有林内茶树的茶。多用于云南普洱茶产区，入山与采摘常受限制。",
+   "zh-TW": "指採自國有林內茶樹的茶。多用於雲南普洱茶產區，入山與採摘常受限制。"
+  },
+  "id": "state-forest-tea",
+  "name": {
+   "en": "State-forest tea",
+   "ko": "국유림",
+   "zh-CN": "国有林",
+   "zh-TW": "國有林"
+  },
+  "script": "国有林"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "Black tea whose final drying is done in the sun rather than with hot air. Common in Yunnan, it is said to keep a softer aroma.",
+   "ko": "홍차 제다 뒤 마지막 건조를 햇볕으로 한 차를 가리킵니다. 운남에서 흔하며, 열풍 건조와 달리 향이 부드럽게 남는다고 알려져 있습니다.",
+   "zh-CN": "指红茶制作后以日晒完成最后干燥的茶。云南常见，据说香气较热风干燥更柔和。",
+   "zh-TW": "指紅茶製作後以日曬完成最後乾燥的茶。雲南常見，據說香氣較熱風乾燥更柔和。"
+  },
+  "id": "shai-hong",
+  "name": {
+   "en": "Sun-dried black tea (shai hong)",
+   "ko": "쇄홍",
+   "zh-CN": "晒红",
+   "zh-TW": "曬紅"
+  },
+  "script": "晒红"
+ },
+ {
+  "cat": "make",
+  "def": {
+   "en": "Tea packed or roasted inside a bamboo tube. Passed down among ethnic groups in Yunnan, it carries a gentle bamboo fragrance.",
+   "ko": "대나무 통 안에 찻잎을 채워 눌러 담거나 구워 만든 차를 가리킵니다. 운남 소수민족 지역에서 전해지며, 대나무 향이 은은하게 배는 것이 특징입니다.",
+   "zh-CN": "指将茶叶填入竹筒压制或烘烤制成的茶。流传于云南少数民族地区，带有淡淡竹香。",
+   "zh-TW": "指將茶葉填入竹筒壓製或烘烤製成的茶。流傳於雲南少數民族地區，帶有淡淡竹香。"
+  },
+  "id": "bamboo-tube-tea",
+  "name": {
+   "en": "Bamboo-tube tea",
+   "ko": "죽통차",
+   "zh-CN": "竹筒茶",
+   "zh-TW": "竹筒茶"
+  },
+  "script": "竹筒茶"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "A name for green teas made from downy buds with a peaked shape. Huangshan Maofeng is the best known, and several regions use the same name.",
+   "ko": "솜털 많은 싹으로 만든, 봉긋한 모양의 녹차를 가리키는 이름입니다. 황산모봉이 대표적이며, 산지마다 같은 이름을 쓰는 차가 여럿 있습니다.",
+   "zh-CN": "指以多毫嫩芽制成、形如峰尖的绿茶之名。黄山毛峰最具代表性，多地都有同名茶。",
+   "zh-TW": "指以多毫嫩芽製成、形如峰尖的綠茶之名。黃山毛峰最具代表性，多地都有同名茶。"
+  },
+  "id": "maofeng",
+  "name": {
+   "en": "Maofeng (hairy peak)",
+   "ko": "모봉",
+   "zh-CN": "毛峰",
+   "zh-TW": "毛峰"
+  },
+  "script": "毛峰"
  }
  ]
 };
