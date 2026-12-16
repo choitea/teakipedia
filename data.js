@@ -50880,7 +50880,7 @@ window.TEAFaiData = (function () {
     "black-lapsang": {"f":"black-lapsang.svg","m":"exact"},
   "black-jinjunmei": {"f":"black-jinjunmei.svg","m":"exact"},
   "black-dianhong": {"f":"black-dianhong.svg","m":"exact"},
-  "blend-masala": {"f":"blend-masala.jpg","m":"exact","cr":"smithtea.com","lic":"","lu":"","pg":"https://www.smithtea.com/collections/subscribe-and-save/products/masala-chai"},
+  "blend-masala": {"f":"blend-masala.svg","m":"exact"},
   "black-sikkim": {"f":"black-sikkim.svg","m":"exact"},
   "black-nepal": {"f":"black-nepal.svg","m":"exact"},
   "black-kenya": {"f":"black-kenya.svg","m":"exact"},
