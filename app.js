@@ -6703,7 +6703,7 @@
 
   function buildExam() {
     /* 2026-12-16 CHOI: 퀴즈 문제는 고정 문제은행이 아니라 잎차 전체
-       데이터에서 도출합니다. 무카페인(120종)을 뺀 잎차·기타 427종이
+       데이터에서 도출합니다. 무카페인(121종)을 뺀 잎차·기타 426종이
        모든 문제의 후보이며, 새 차종이 추가되면 자동으로 후보에 들어갑니다. */
     var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1, etc: 1 };
     var teas = D.teas.filter(function (x) { return EXAM_LEAF[x.group]; });
