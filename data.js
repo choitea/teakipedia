@@ -50543,7 +50543,7 @@ window.TEAFaiData = (function () {
   "blend-earlgrey": {"f":"blend-earlgrey.svg","m":"exact"},
   "blend-ladygrey": {"f":"blend-ladygrey.svg","m":"exact"},
   "blend-englishbreakfast": {"f":"blend-englishbreakfast.svg","m":"exact"},
-  "blend-jasmine": {"f":"blend-jasmine.jpg","m":"exact","cr":"Fumikas Sagisavas","lic":"CC0","lu":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pg":"https://commons.wikimedia.org/wiki/File:Dried_jasmine_tea.jpg"},
+  "blend-jasmine": {"f":"blend-jasmine.svg","m":"exact"},
   "blend-hongkong": {"f":"blend-hongkong.jpg","m":"exact","cr":"imperialtea.com","lic":"","lu":"","pg":"https://www.imperialtea.com/products/hong-kong-milk-tea"},
   "fruit-daechu": {"f":"fruit-daechu.svg","m":"exact"},
   "fruit-yuja": {"f":"fruit-yuja.svg","m":"exact"},
