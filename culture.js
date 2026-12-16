@@ -1,4 +1,4 @@
-/* 차 문화 글 28편 — 나라별 다례 · 다구 입문 · 차 상식 */
+/* 차 문화 글 30편 — 나라별 다례 · 다구 입문 · 차 상식 */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -19590,5 +19590,831 @@ window.TEAFaiCulture = [
    "vi": "Mua trà theo nhãn — Ngày thu hái và nguồn gốc",
    "zh-CN": "看包装买茶 — 采摘日期与产地"
   }
+ },
+{
+ "body": {
+  "ar": [
+   {
+    "h": "من أين يأتي السعر",
+    "p": "يتكوّن سعر الشاي من ندرة المادة الخام، وتوقيت الحصاد والقطف اليدوي، ودقة التصنيع، واسم المنطقة والمزرعة، والتغليف والتوزيع. حتى داخل المنطقة الواحدة، تختلف أوراق الربيع المبكرة عن الحصاد المتأخر، والبراعم عن الأوراق الناضجة، اختلافًا كبيرًا في السعر. السعر المرتفع وحده لا يضمن النكهة."
+   },
+   {
+    "h": "علامات التزييف والمبالغة",
+    "p": "توقف عندما يُطبع اسم منشأ مشهور بخط كبير لكن المنتج وتاريخ الحصاد غائبان، أو عندما يُباع شاي مشهور بسعر أقل بكثير من سعر السوق المعتاد. كن حذرًا أيضًا عندما يعتمد معظم السعر على قصص يصعب التحقق منها مثل القدم الكبير أو جوائز المسابقات. وينطبق الأمر نفسه على الشاي ذي الرائحة الطاغية والأوراق غير المتجانسة خلف وصف براق."
+   },
+   {
+    "h": "فحوص قبل الشراء",
+    "p": "ابحث أولًا عن المنتج والمنشأ وتاريخ الحصاد، ثم تذوق عبوة صغيرة أو عينة. مقارنة الشاي نفسه لدى بائعين مختلفين تبني إحساسًا بالسعر السائد. قبل أن تدفع مقابل قصة، فإن التأكد من أن النكهة تناسب ذوقك هو الاختبار الأكثر موثوقية."
+   }
+  ],
+  "da": [
+   {
+    "h": "Hvor prisen kommer fra",
+    "p": "En tes pris bygges op af sjældne råvarer, høsttidspunkt og håndplukning, omhyggelig forarbejdning, regionens og havens navn, emballage og distribution. Selv inden for én region er der stor prisforskel på tidlige forårsblade og sene høster, knopper og modne blade. En høj pris alene garanterer ikke smagen."
+   },
+   {
+    "h": "Tegn på forfalskning og overdrivelse",
+    "p": "Stop op, når et berømt oprindelsessted er trykt med store bogstaver, men producenten og høstdatoen mangler, eller når en berømmet te sælges langt under sin sædvanlige markedspris. Vær også forsigtig, når det meste af prisen hviler på historier, der er svære at verificere, såsom høj alder eller konkurrencepriser. Det samme gælder te med en overvældende duft og ujævne blade bag en pragtfuld beskrivelse."
+   },
+   {
+    "h": "Kontroller før køb",
+    "p": "Se først efter producent, oprindelse og høstdato, og smag derefter en lille pakke eller en prøve. At sammenligne den samme te hos flere sælgere giver en fornemmelse af den gængse pris. Før du betaler for en historie, er det sikreste test at bekræfte, at smagen passer til din egen gane."
+   }
+  ],
+  "de": [
+   {
+    "h": "Woher der Preis kommt",
+    "p": "Der Preis eines Tees entsteht aus knappen Rohstoffen, Erntezeitpunkt und Handpflückung, sorgfältiger Verarbeitung, dem Namen der Region und des Gartens, Verpackung und Vertrieb. Selbst innerhalb einer Region unterscheiden sich frühe Frühlingsblätter und späte Ernten, Knospen und reife Blätter stark im Preis. Ein hoher Preis allein garantiert kein Aroma."
+   },
+   {
+    "h": "Anzeichen für Fälschungen und Übertreibungen",
+    "p": "Halten Sie inne, wenn eine berühmte Herkunft groß aufgedruckt ist, aber Produzent und Erntedatum fehlen, oder wenn ein gefeierter Tee weit unter seinem üblichen Marktpreis verkauft wird. Seien Sie auch vorsichtig, wenn der größte Teil des Preises auf schwer überprüfbaren Geschichten wie großem Alter oder Wettbewerbspreisen beruht. Dasselbe gilt für Tee mit überwältigendem Duft und ungleichmäßigen Blättern hinter einer glanzvollen Beschreibung."
+   },
+   {
+    "h": "Prüfungen vor dem Kauf",
+    "p": "Suchen Sie zuerst nach Produzent, Herkunft und Erntedatum und probieren Sie dann eine kleine Packung oder eine Probe. Der Vergleich desselben Tees bei verschiedenen Verkäufern vermittelt ein Gefühl für den üblichen Preis. Bevor Sie für eine Geschichte zahlen, ist die Bestätigung, dass der Geschmack zu Ihrem eigenen Gaumen passt, der sicherste Test."
+   }
+  ],
+  "en": [
+   {
+    "h": "Where the price comes from",
+    "p": "A tea's price is built from scarce raw material, harvest timing and hand picking, careful processing, the name of the region and garden, packaging and distribution. Even within one region, early spring leaves and late harvests, buds and mature leaves, differ greatly in price. A high price alone does not guarantee flavor."
+   },
+   {
+    "h": "Signs of fakes and exaggeration",
+    "p": "Pause when a famous origin is printed large but the producer and harvest date are missing, or when a celebrated tea is sold far below its usual market price. Be careful, too, when most of the price rests on hard-to-verify stories such as great age or competition awards. The same goes for tea with an overpowering scent and uneven leaves behind a splendid description."
+   },
+   {
+    "h": "Checks before you buy",
+    "p": "First look for the producer, origin and harvest date, then taste a small pack or a sample. Comparing the same tea across sellers builds a sense of the going rate. Before paying for a story, confirming that the flavor suits your own palate is the surest test."
+   }
+  ],
+  "es": [
+   {
+    "h": "De dónde viene el precio",
+    "p": "El precio de un té se forma a partir de la escasez de la materia prima, el momento de la cosecha y la recolección manual, el procesamiento cuidadoso, el nombre de la región y del jardín, el envase y la distribución. Incluso dentro de una misma región, las hojas de principios de primavera y las cosechas tardías, los brotes y las hojas maduras, difieren mucho en precio. Un precio alto por sí solo no garantiza el sabor."
+   },
+   {
+    "h": "Señales de falsificación y exageración",
+    "p": "Haga una pausa cuando un origen famoso aparece impreso en grande pero faltan el productor y la fecha de cosecha, o cuando un té célebre se vende muy por debajo de su precio habitual de mercado. Tenga cuidado también cuando la mayor parte del precio se apoya en historias difíciles de verificar, como una gran antigüedad o premios en concursos. Lo mismo ocurre con un té de aroma abrumador y hojas irregulares detrás de una descripción espléndida."
+   },
+   {
+    "h": "Comprobaciones antes de comprar",
+    "p": "Primero busque el productor, el origen y la fecha de cosecha, y luego pruebe un paquete pequeño o una muestra. Comparar el mismo té entre vendedores ayuda a hacerse una idea del precio habitual. Antes de pagar por una historia, confirmar que el sabor se adapta a su propio paladar es la prueba más segura."
+   }
+  ],
+  "fi": [
+   {
+    "h": "Mistä hinta muodostuu",
+    "p": "Teen hinta muodostuu raaka-aineen niukkuudesta, sadonkorjuun ajankohdasta ja käsin poimimisesta, huolellisesta valmistuksesta, alueen ja teetarhan nimestä sekä pakkauksesta ja jakelusta. Samallakin alueella varhaisen kevään lehdet ja myöhäinen sato, silmut ja kypsät lehdet, eroavat hinnaltaan suuresti. Korkea hinta yksinään ei takaa makua."
+   },
+   {
+    "h": "Väärennösten ja liioittelun merkkejä",
+    "p": "Pysähdy, jos kuuluisa alkuperä on painettu suurella, mutta tuottaja ja sadonkorjuun ajankohta puuttuvat, tai jos tunnettua teetä myydään selvästi tavallista markkinahintaa halvemmalla. Ole varovainen myös silloin, kun suurin osa hinnasta perustuu vaikeasti tarkistettaviin kertomuksiin, kuten korkeaan ikään tai kilpailupalkintoihin. Sama koskee teetä, jonka tuoksu on ylivoimaisen voimakas ja lehdet epätasaisia, vaikka kuvaus olisi loistokas."
+   },
+   {
+    "h": "Tarkistukset ennen ostoa",
+    "p": "Katso ensin tuottaja, alkuperä ja sadonkorjuun ajankohta ja maista sitten pientä pakkausta tai näytettä. Saman teen vertaaminen eri myyjillä auttaa hahmottamaan tavallisen hintatason. Ennen kuin maksat tarinasta, varmista, että maku sopii omalle makuaistillesi — se on varmin testi."
+   }
+  ],
+  "fr": [
+   {
+    "h": "D'où vient le prix",
+    "p": "Le prix d'un thé se construit à partir de la rareté de la matière première, du moment de la récolte et de la cueillette à la main, d'une fabrication soignée, du nom de la région et du jardin, de l'emballage et de la distribution. Même au sein d'une même région, les feuilles du début du printemps et les récoltes tardives, les bourgeons et les feuilles matures, diffèrent grandement en prix. Un prix élevé à lui seul ne garantit pas la saveur."
+   },
+   {
+    "h": "Signes de contrefaçon et d'exagération",
+    "p": "Faites une pause lorsqu'une origine célèbre est imprimée en gros mais que le producteur et la date de récolte manquent, ou lorsqu'un thé réputé est vendu bien en dessous de son prix habituel sur le marché. Soyez prudent aussi lorsque l'essentiel du prix repose sur des histoires difficiles à vérifier, comme un grand âge ou des prix de concours. Il en va de même pour un thé au parfum envahissant et aux feuilles irrégulières derrière une description splendide."
+   },
+   {
+    "h": "Vérifications avant d'acheter",
+    "p": "Cherchez d'abord le producteur, l'origine et la date de récolte, puis goûtez un petit paquet ou un échantillon. Comparer le même thé chez plusieurs vendeurs donne une idée du prix habituel. Avant de payer pour une histoire, confirmer que la saveur convient à votre propre palais est le test le plus sûr."
+   }
+  ],
+  "hi": [
+   {
+    "h": "कीमत कहाँ से आती है",
+    "p": "चाय की कीमत दुर्लभ कच्चे माल, फसल के समय और हाथ से तोड़ने, सावधानीपूर्वक प्रसंस्करण, क्षेत्र और बागान के नाम, पैकेजिंग और वितरण से बनती है। एक ही क्षेत्र के भीतर भी, वसंत की शुरुआती पत्तियाँ और देर की फसल, कलियाँ और परिपक्व पत्तियाँ कीमत में बहुत भिन्न होती हैं। केवल ऊँची कीमत स्वाद की गारंटी नहीं देती।"
+   },
+   {
+    "h": "नकली और अतिशयोक्ति के संकेत",
+    "p": "तब रुकें जब प्रसिद्ध मूल स्थान बड़े अक्षरों में छपा हो लेकिन उत्पादक और फसल की तारीख गायब हों, या जब कोई प्रसिद्ध चाय अपने सामान्य बाजार मूल्य से बहुत कम पर बेची जा रही हो। तब भी सावधान रहें जब कीमत का अधिकांश हिस्सा कठिनाई से सत्यापित होने वाली कहानियों पर टिका हो, जैसे बहुत पुरानी उम्र या प्रतियोगिता पुरस्कार। शानदार विवरण के पीछे अत्यधिक तेज़ सुगंध और असमान पत्तियों वाली चाय के बारे में भी यही बात लागू होती है।"
+   },
+   {
+    "h": "खरीदने से पहले जाँच",
+    "p": "पहले उत्पादक, मूल स्थान और फसल की तारीख देखें, फिर एक छोटा पैकेट या नमूना चखें। एक ही चाय की विभिन्न विक्रेताओं के बीच तुलना करने से प्रचलित दर का अंदाज़ा बनता है। किसी कहानी के लिए भुगतान करने से पहले, यह पुष्टि करना कि स्वाद आपके अपने स्वाद के अनुकूल है, सबसे निश्चित परीक्षण है।"
+   }
+  ],
+  "ind": [
+   {
+    "h": "Dari mana harga berasal",
+    "p": "Harga teh terbentuk dari bahan baku yang langka, waktu panen dan pemetikan dengan tangan, pengolahan yang cermat, nama daerah dan kebun, pengemasan dan distribusi. Bahkan di dalam satu daerah, daun awal musim semi dan panen akhir, kuncup dan daun matang, sangat berbeda harganya. Harga tinggi saja tidak menjamin rasa."
+   },
+   {
+    "h": "Tanda-tanda palsu dan berlebihan",
+    "p": "Berhentilah sejenak ketika asal terkenal dicetak besar tetapi produsen dan tanggal panen tidak ada, atau ketika teh terkenal dijual jauh di bawah harga pasar biasanya. Berhati-hatilah juga ketika sebagian besar harga bertumpu pada cerita yang sulit diverifikasi seperti usia yang sangat tua atau penghargaan lomba. Hal yang sama berlaku untuk teh dengan aroma yang sangat kuat dan daun yang tidak merata di balik deskripsi yang megah."
+   },
+   {
+    "h": "Pemeriksaan sebelum membeli",
+    "p": "Pertama carilah produsen, asal, dan tanggal panen, lalu cicipi kemasan kecil atau sampel. Membandingkan teh yang sama di berbagai penjual membangun rasa tentang harga yang berlaku. Sebelum membayar untuk sebuah cerita, memastikan rasa sesuai dengan selera Anda sendiri adalah ujian yang paling pasti."
+   }
+  ],
+  "it": [
+   {
+    "h": "Da dove viene il prezzo",
+    "p": "Il prezzo di un tè è formato dalla scarsità della materia prima, dal periodo di raccolta e dalla raccolta a mano, dalla cura nella lavorazione, dal nome della regione e del giardino, dal confezionamento e dalla distribuzione. Anche all'interno di una stessa regione, le foglie di inizio primavera e i raccolti tardivi, le gemme e le foglie mature, differiscono molto nel prezzo. Un prezzo elevato da solo non garantisce il sapore."
+   },
+   {
+    "h": "Segnali di falsi ed esagerazioni",
+    "p": "Fermatevi quando un'origine famosa è stampata in grande ma mancano il produttore e la data di raccolta, o quando un tè celebre viene venduto molto al di sotto del suo abituale prezzo di mercato. Fate attenzione anche quando la maggior parte del prezzo si basa su storie difficili da verificare, come una grande età o premi in concorsi. Lo stesso vale per un tè dal profumo eccessivo e dalle foglie irregolari dietro una descrizione splendida."
+   },
+   {
+    "h": "Controlli prima dell'acquisto",
+    "p": "Cercate prima il produttore, l'origine e la data di raccolta, poi assaggiate una piccola confezione o un campione. Confrontare lo stesso tè tra diversi venditori aiuta a farsi un'idea del prezzo corrente. Prima di pagare per una storia, verificare che il sapore si adatti al proprio palato è la prova più sicura."
+   }
+  ],
+  "ja": [
+   {
+    "h": "価格はどこから来るのか",
+    "p": "お茶の価格は、原料の希少性、収穫時期と手摘みの程度、丁寧な製茶、産地と茶園の名前、包装と流通によって作られます。同じ産地でも、早春の葉と遅い収穫、芽と成熟した葉では価格が大きく異なります。価格が高いだけでは、味は保証されません。"
+   },
+   {
+    "h": "偽物と誇張のサイン",
+    "p": "有名な産地が大きく印刷されているのに生産者と収穫日がない場合や、名茶が通常の市場価格を大きく下回って売られている場合は、一度立ち止まりましょう。価格の大部分が、古い年代や品評会の受賞といった確認しにくい話に基づいている場合も注意が必要です。華やかな説明の裏で香りが強すぎ、葉の形が不揃いなお茶も同様です。"
+   },
+   {
+    "h": "買う前の確認",
+    "p": "まず生産者、産地、収穫日を確認し、次に小さいパックや試飲で味わってみましょう。同じお茶を複数の販売店で比べると、相場感がつかめます。物語にお金を払う前に、味が自分の口に合うか確かめることが最も確実な見分け方です。"
+   }
+  ],
+  "km": [
+   {
+    "h": "តម្លៃកើតមកពីណា",
+    "p": "តម្លៃតែបង្កើតឡើងពីភាពកម្រនៃវត្ថុធាតុដើម ពេលវេលាប្រមូលផល និងការបេះដោយដៃ ការផលិតយ៉ាងយកចិត្តទុកដាក់ ឈ្មោះតំបន់ និងចម្ការតែ ការវេចខ្ចប់ និងការចែកចាយ។ សូម្បីតែនៅក្នុងតំបន់តែមួយ ស្លឹកដើមនិទាឃរដូវ និងផលប្រមូលយឺត ពន្លក និងស្លឹកចាស់ ក៏មានតម្លៃខុសគ្នាច្រើន។ តម្លៃខ្ពស់តែមួយមុខមិនធានារសជាតិឡើយ។"
+   },
+   {
+    "h": "សញ្ញានៃរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស",
+    "p": "ចូរឈប់សិន នៅពេលប្រភពដ៏ល្បីត្រូវបានបោះពុម្ពធំៗ ប៉ុន្តែគ្មានឈ្មោះអ្នកផលិត និងថ្ងៃប្រមូលផល ឬនៅពេលតែដ៏ល្បីលក់ថោកជាងតម្លៃទីផ្សារធម្មតាច្រើន។ ចូរប្រយ័ត្នផងដែរ នៅពេលតម្លៃភាគច្រើនផ្អែកលើរឿងដែលពិបាកផ្ទៀងផ្ទាត់ ដូចជាអាយុច្រើន ឬពានរង្វាន់ប្រកួត។ ដូចគ្នានេះដែរចំពោះតែដែលមានក្លិនខ្លាំងពេក និងស្លឹកមិនស្មើគ្នា ទោះបីការពិពណ៌នាស្រស់ស្អាតក៏ដោយ។"
+   },
+   {
+    "h": "ការពិនិត្យមុនពេលទិញ",
+    "p": "ដំបូង សូមរកមើលអ្នកផលិត ប្រភព និងថ្ងៃប្រមូលផល បន្ទាប់មកភ្លក់កញ្ចប់តូច ឬគំរូ។ ការប្រៀបធៀបតែដូចគ្នានៅអ្នកលក់ផ្សេងៗ ជួយឱ្យដឹងពីតម្លៃធម្មតា។ មុនពេលបង់ប្រាក់សម្រាប់រឿងមួយ ការធានាថារសជាតិសមនឹងរសនិយមរបស់អ្នក គឺជាការសាកល្បងដែលប្រាកដបំផុត។"
+   }
+  ],
+  "ko": [
+   {
+    "h": "가격이 만들어지는 자리",
+    "p": "차 가격은 원료의 희소성, 수확 시기와 손으로 딴 정도, 제다의 정성, 산지와 다원의 이름, 포장과 유통 단계가 겹쳐 만들어집니다. 같은 산지라도 봄 첫물과 늦은 수확, 싹 위주와 성숙한 잎은 값이 크게 다릅니다. 비싸다는 사실만으로 맛이 보장되지는 않습니다."
+   },
+   {
+    "h": "위조와 과장의 신호",
+    "p": "유명 산지 이름만 크게 내세우고 생산자와 수확 시기가 없거나, 시세가 크게 무너진 가격에 명차를 판다면 한 번 멈추는 편이 좋습니다. 오래된 보이차나 대회 수상처럼 확인이 어려운 이야기가 가격의 대부분을 차지하는 경우도 조심해야 합니다. 향이 지나치게 강하고 잎 모양이 고르지 않은데 설명만 화려한 차도 마찬가지입니다."
+   },
+   {
+    "h": "사기 전 확인 순서",
+    "p": "먼저 생산자·산지·수확 시기가 적혀 있는지 보고, 다음으로 소포장이나 시음으로 맛을 확인하세요. 같은 차를 여러 판매처와 비교하면 시세 감각이 생깁니다. 이야기에 값을 치르기 전에, 내 입에 맞는 맛인지부터 확인하는 것이 가장 확실한 구별법입니다."
+   }
+  ],
+  "mn": [
+   {
+    "h": "Үнэ хаанаас үүсдэг вэ",
+    "p": "Цайны үнэ түүхий эдийн ховор байдал, хураалтын цаг хугацаа болон гараар түүх, анхааралтай боловсруулалт, бүс нутаг болон цайны цэцэрлэгийн нэр, сав баглаа боодол, түгээлтээс бүрддэг. Нэг бүс нутаг дотор ч хаврын эхэн үеийн навч болон хожуу хураалт, нахиа болон боловсорсон навчны үнэ ихээхэн ялгаатай. Өндөр үнэ дангаараа амтыг баталгаажуулдаггүй."
+   },
+   {
+    "h": "Хуурамч болон хэтрүүлгийн шинж тэмдэг",
+    "p": "Алдартай гарал үүслийг томоор хэвлэсэн атлаа үйлдвэрлэгч болон хураалтын огноо байхгүй бол, эсвэл алдартай цайг ердийн зах зээлийн үнээс хамаагүй хямд зарж байвал түр зогсоорой. Үнийн ихэнх хэсэг нь их нас эсвэл уралдааны шагнал гэх мэт шалгахад хэцүү түүх дээр тулгуурлаж байвал мөн болгоомжтой байгаарай. Гоёмсог тайлбарын цаана хэт хүчтэй үнэртэй, тэгш бус навчтай цай ч мөн адил."
+   },
+   {
+    "h": "Худалдан авахаас өмнөх шалгалт",
+    "p": "Эхлээд үйлдвэрлэгч, гарал үүсэл, хураалтын огноог хайж, дараа нь жижиг савлагаа эсвэл дээжийг амтлаарай. Ижил цайг өөр өөр худалдагчаас харьцуулах нь ердийн үнийн түвшинг мэдрэхэд тусалдаг. Түүхэнд төлөхөөс өмнө амт нь таны өөрийн амтанд тохирч байгаа эсэхийг баталгаажуулах нь хамгийн найдвартай шалгуур юм."
+   }
+  ],
+  "ms": [
+   {
+    "h": "Dari mana harga itu datang",
+    "p": "Harga teh terbentuk daripada bahan mentah yang sukar diperoleh, masa tuaian dan petikan tangan, pemprosesan yang teliti, nama kawasan dan ladang, pembungkusan dan pengedaran. Walaupun dalam kawasan yang sama, daun awal musim bunga dan tuaian lewat, pucuk dan daun matang, berbeza besar dari segi harga. Harga yang tinggi sahaja tidak menjamin rasa."
+   },
+   {
+    "h": "Tanda-tanda palsu dan keterlaluan",
+    "p": "Berhenti seketika apabila asal usul terkenal dicetak besar tetapi pengeluar dan tarikh tuaian tiada, atau apabila teh terkenal dijual jauh di bawah harga pasaran biasanya. Berhati-hati juga apabila sebahagian besar harga bergantung pada cerita yang sukar disahkan seperti usia yang sangat lama atau anugerah pertandingan. Perkara yang sama berlaku untuk teh yang baunya terlalu kuat dan daunnya tidak sekata di sebalik penerangan yang indah."
+   },
+   {
+    "h": "Semakan sebelum membeli",
+    "p": "Pertama, cari pengeluar, asal usul dan tarikh tuaian, kemudian rasa pek kecil atau sampel. Membandingkan teh yang sama antara penjual membantu memahami harga semasa. Sebelum membayar untuk sebuah cerita, memastikan rasanya sesuai dengan selera sendiri ialah ujian yang paling pasti."
+   }
+  ],
+  "my": [
+   {
+    "h": "စျေးနှုန်း မည်ကဲ့သို့ ဖြစ်ပေါ်လာသနည်း",
+    "p": "လက်ဖက်ရည် စျေးနှုန်းသည် ကုန်ကြမ်း ရှားပါးမှု၊ ခူးဆွတ်ချိန်နှင့် လက်ဖြင့် ခူးခြင်း၊ ဂရုတစိုက် ပြုလုပ်မှု၊ ဒေသနှင့် လက်ဖက်ခြံ အမည်၊ ထုပ်ပိုးမှုနှင့် ဖြန့်ဖြူးမှုတို့မှ ဖြစ်ပေါ်လာသည်။ ဒေသတစ်ခုတည်းအတွင်း၌ပင် နွေဦးအစောပိုင်း အရွက်နှင့် နောက်ကျ ခူးဆွတ်မှု၊ အညွန့်နှင့် ရင့်မှည့်သော အရွက်တို့ စျေးနှုန်း များစွာ ကွာခြားသည်။ စျေးနှုန်းမြင့်မားရုံဖြင့် အရသာကို အာမမခံနိုင်ပါ။"
+   },
+   {
+    "h": "အတုနှင့် ချဲ့ကားမှု လက္ခဏာများ",
+    "p": "နာမည်ကြီး မူလဒေသကို ကြီးကြီး ရိုက်နှိပ်ထားသော်လည်း ထုတ်လုပ်သူနှင့် ခူးဆွတ်ရက် မပါရှိလျှင်၊ သို့မဟုတ် နာမည်ကြီး လက်ဖက်ရည်ကို ပုံမှန် စျေးကွက်စျေးထက် များစွာ လျှော့၍ ရောင်းလျှင် ခဏ ရပ်တန့်ပါ။ စျေးနှုန်း အများစုသည် အသက်ကြီးခြင်း သို့မဟုတ် ပြိုင်ပွဲဆုများကဲ့သို့ စစ်ဆေးရန် ခက်ခဲသော ပုံပြင်များပေါ်တွင် မူတည်နေလျှင်လည်း သတိထားပါ။ ခမ်းနားသော ဖော်ပြချက်နောက်ကွယ်တွင် အလွန်ပြင်းသော ရနံ့နှင့် မညီညာသော အရွက်ရှိသော လက်ဖက်ရည်လည်း အလားတူပင်။"
+   },
+   {
+    "h": "မဝယ်မီ စစ်ဆေးမှုများ",
+    "p": "ဦးစွာ ထုတ်လုပ်သူ၊ မူလဒေသနှင့် ခူးဆွတ်ရက်ကို ရှာပါ၊ ထို့နောက် ထုပ်ပိုးမှု အသေး သို့မဟုတ် နမူနာကို မြည်းစမ်းပါ။ လက်ဖက်ရည် အတူတူကို ရောင်းသူအမျိုးမျိုးတွင် နှိုင်းယှဉ်ခြင်းဖြင့် ပုံမှန် စျေးနှုန်းကို ခန့်မှန်းနိုင်သည်။ ပုံပြင်အတွက် ငွေမပေးမီ အရသာသည် မိမိ အကြိုက်နှင့် ကိုက်ညီမှု ရှိ၊ မရှိ အတည်ပြုခြင်းသည် အသေချာဆုံး စမ်းသပ်မှုဖြစ်သည်။"
+   }
+  ],
+  "nl": [
+   {
+    "h": "Waar de prijs vandaan komt",
+    "p": "De prijs van thee wordt opgebouwd uit schaarse grondstof, het oogstmoment en handpluk, zorgvuldige verwerking, de naam van de regio en de tuin, verpakking en distributie. Zelfs binnen één regio verschillen vroege lentebladeren en late oogsten, knoppen en rijpe bladeren, sterk in prijs. Een hoge prijs alleen garandeert de smaak niet."
+   },
+   {
+    "h": "Tekenen van vervalsing en overdrijving",
+    "p": "Pauzeer wanneer een beroemde herkomst groot wordt afgedrukt, maar de producent en oogstdatum ontbreken, of wanneer een vermaarde thee ver onder de gebruikelijke marktprijs wordt verkocht. Wees ook voorzichtig wanneer het grootste deel van de prijs berust op moeilijk te verifiëren verhalen, zoals een hoge leeftijd of wedstrijdprijzen. Hetzelfde geldt voor thee met een overheersende geur en ongelijkmatige bladeren achter een prachtige beschrijving."
+   },
+   {
+    "h": "Controles vóór aankoop",
+    "p": "Zoek eerst naar de producent, herkomst en oogstdatum, en proef daarna een klein pakje of een monster. Dezelfde thee bij verschillende verkopers vergelijken geeft een gevoel voor de gangbare prijs. Voordat u voor een verhaal betaalt, is bevestigen dat de smaak bij uw eigen gehemelte past de zekerste test."
+   }
+  ],
+  "pl": [
+   {
+    "h": "Skąd bierze się cena",
+    "p": "Cena herbaty składa się z rzadkości surowca, terminu zbioru i ręcznego zrywania, starannego przetwarzania, nazwy regionu i ogrodu, opakowania oraz dystrybucji. Nawet w obrębie jednego regionu wczesnowiosenne liście i późne zbiory, pąki i dojrzałe liście, znacznie różnią się ceną. Sama wysoka cena nie gwarantuje smaku."
+   },
+   {
+    "h": "Oznaki podróbek i przesady",
+    "p": "Zatrzymaj się, gdy słynne pochodzenie jest wydrukowane wielkimi literami, ale brakuje producenta i daty zbioru, albo gdy uznana herbata jest sprzedawana znacznie poniżej zwykłej ceny rynkowej. Zachowaj też ostrożność, gdy większość ceny opiera się na trudnych do zweryfikowania historiach, takich jak sędziwy wiek czy nagrody konkursowe. To samo dotyczy herbaty o przytłaczającym zapachu i nierównych liściach, kryjącej się za wspaniałym opisem."
+   },
+   {
+    "h": "Kontrole przed zakupem",
+    "p": "Najpierw poszukaj producenta, pochodzenia i daty zbioru, a następnie spróbuj małego opakowania lub próbki. Porównanie tej samej herbaty u różnych sprzedawców pozwala wyczuć obowiązującą cenę. Zanim zapłacisz za historię, najpewniejszym sprawdzianem jest potwierdzenie, że smak odpowiada Twojemu podniebieniu."
+   }
+  ],
+  "pt": [
+   {
+    "h": "De onde vem o preço",
+    "p": "O preço de um chá é formado pela escassez da matéria-prima, pelo momento da colheita e pela colheita manual, pelo processamento cuidadoso, pelo nome da região e do jardim, pela embalagem e pela distribuição. Mesmo dentro de uma mesma região, as folhas do início da primavera e as colheitas tardias, os brotos e as folhas maduras, diferem muito em preço. Um preço elevado, por si só, não garante o sabor."
+   },
+   {
+    "h": "Sinais de falsificação e exagero",
+    "p": "Faça uma pausa quando uma origem famosa é impressa em letras grandes, mas faltam o produtor e a data de colheita, ou quando um chá célebre é vendido muito abaixo do seu preço habitual de mercado. Tenha cuidado, também, quando a maior parte do preço assenta em histórias difíceis de verificar, como uma grande idade ou prémios em concursos. O mesmo vale para um chá com aroma excessivamente intenso e folhas irregulares por trás de uma descrição esplêndida."
+   },
+   {
+    "h": "Verificações antes de comprar",
+    "p": "Primeiro, procure o produtor, a origem e a data de colheita; depois, prove uma embalagem pequena ou uma amostra. Comparar o mesmo chá entre vários vendedores ajuda a perceber o preço corrente. Antes de pagar por uma história, confirmar se o sabor agrada ao seu próprio paladar é o teste mais seguro."
+   }
+  ],
+  "ru": [
+   {
+    "h": "Откуда берётся цена",
+    "p": "Цена чая складывается из редкости сырья, сроков сбора и ручного сбора, тщательной обработки, названия региона и сада, упаковки и распространения. Даже в пределах одного региона листья ранней весны и поздний сбор, почки и зрелые листья сильно различаются по цене. Высокая цена сама по себе не гарантирует вкус."
+   },
+   {
+    "h": "Признаки подделок и преувеличений",
+    "p": "Остановитесь, если известное происхождение напечатано крупно, но производитель и дата сбора отсутствуют, или если знаменитый чай продаётся намного ниже обычной рыночной цены. Будьте осторожны и тогда, когда большая часть цены опирается на трудно проверяемые истории, такие как большой возраст или награды на конкурсах. То же относится к чаю с чрезмерно сильным запахом и неровными листьями за великолепным описанием."
+   },
+   {
+    "h": "Проверки перед покупкой",
+    "p": "Сначала посмотрите производителя, происхождение и дату сбора, затем попробуйте маленькую упаковку или образец. Сравнение одного и того же чая у разных продавцов даёт представление о текущей цене. Прежде чем платить за историю, убедиться, что вкус подходит вашему собственному вкусу, — самая надёжная проверка."
+   }
+  ],
+  "sv": [
+   {
+    "h": "Varifrån priset kommer",
+    "p": "Ett tes pris byggs upp av sällsynt råvara, skördetidpunkt och handplockning, noggrann bearbetning, regionens och trädgårdens namn, förpackning och distribution. Även inom en region skiljer sig tidiga vårblad och sena skördar, knoppar och mogna blad, mycket i pris. Ett högt pris ensamt garanterar inte smaken."
+   },
+   {
+    "h": "Tecken på förfalskning och överdrift",
+    "p": "Stanna upp när ett berömt ursprung trycks stort men producenten och skördedatumet saknas, eller när ett berömt te säljs långt under sitt vanliga marknadspris. Var också försiktig när större delen av priset vilar på svårverifierade berättelser som hög ålder eller tävlingspriser. Detsamma gäller te med överväldigande doft och ojämna blad bakom en praktfull beskrivning."
+   },
+   {
+    "h": "Kontroller före köp",
+    "p": "Leta först efter producent, ursprung och skördedatum, och smaka sedan på en liten förpackning eller ett prov. Att jämföra samma te hos olika säljare ger en känsla för det gängse priset. Innan du betalar för en berättelse är det säkraste testet att bekräfta att smaken passar din egen gom."
+   }
+  ],
+  "th": [
+   {
+    "h": "ราคามาจากไหน",
+    "p": "ราคาชาเกิดจากวัตถุดิบที่หายาก เวลาเก็บเกี่ยวและการเก็บด้วยมือ การแปรรูปอย่างพิถีพิถัน ชื่อของภูมิภาคและสวนชา บรรจุภัณฑ์และการจัดจำหน่าย แม้ในภูมิภาคเดียวกัน ใบชาต้นฤดูใบไม้ผลิกับการเก็บเกี่ยวช่วงปลาย ยอดชากับใบที่โตเต็มที่ ก็มีราคาต่างกันมาก ราคาสูงเพียงอย่างเดียวไม่รับประกันรสชาติ"
+   },
+   {
+    "h": "สัญญาณของของปลอมและการกล่าวเกินจริง",
+    "p": "หยุดคิดเมื่อแหล่งกำเนิดที่มีชื่อเสียงพิมพ์ตัวใหญ่แต่ไม่มีผู้ผลิตและวันที่เก็บเกี่ยว หรือเมื่อชาที่มีชื่อเสียงขายต่ำกว่าราคาตลาดปกติมาก ระวังเช่นกันเมื่อราคาส่วนใหญ่ตั้งอยู่บนเรื่องที่ตรวจสอบยาก เช่น อายุที่เก่าแก่มากหรือรางวัลจากการประกวด ชาที่กลิ่นแรงเกินไปและใบไม่สม่ำเสมอภายใต้คำบรรยายที่สวยหรูก็เช่นเดียวกัน"
+   },
+   {
+    "h": "การตรวจสอบก่อนซื้อ",
+    "p": "ก่อนอื่นดูผู้ผลิต แหล่งกำเนิด และวันที่เก็บเกี่ยว จากนั้นชิมจากซองเล็กหรือตัวอย่าง การเปรียบเทียบชาชนิดเดียวกันจากผู้ขายหลายรายช่วยให้เข้าใจราคาปัจจุบัน ก่อนจ่ายเงินให้กับเรื่องเล่า การยืนยันว่ารสชาติเหมาะกับรสนิยมของตนเองคือการทดสอบที่แน่นอนที่สุด"
+   }
+  ],
+  "tur": [
+   {
+    "h": "Fiyat nereden geliyor",
+    "p": "Bir çayın fiyatı, kıt ham madde, hasat zamanı ve elle toplama, özenli işleme, bölge ve bahçenin adı, ambalaj ve dağıtımdan oluşur. Aynı bölge içinde bile erken ilkbahar yaprakları ile geç hasatlar, tomurcuklar ile olgun yapraklar fiyat bakımından büyük farklılık gösterir. Yüksek fiyat tek başına lezzeti garanti etmez."
+   },
+   {
+    "h": "Sahte ürün ve abartı işaretleri",
+    "p": "Ünlü bir köken büyük harflerle basılmış ancak üretici ve hasat tarihi eksikse veya ünlü bir çay olağan piyasa fiyatının çok altında satılıyorsa bir durun. Fiyatın büyük kısmı, çok yaşlı olma veya yarışma ödülleri gibi doğrulanması zor hikâyelere dayanıyorsa da dikkatli olun. Görkemli bir açıklamanın arkasında aşırı güçlü kokusu ve düzensiz yaprakları olan çay için de aynısı geçerlidir."
+   },
+   {
+    "h": "Satın almadan önce kontroller",
+    "p": "Önce üreticiyi, kökeni ve hasat tarihini arayın, ardından küçük bir paketi veya numuneyi tadın. Aynı çayı satıcılar arasında karşılaştırmak, geçerli fiyat hakkında fikir verir. Bir hikâye için ödeme yapmadan önce lezzetin kendi damak tadınıza uygun olduğunu doğrulamak en kesin testtir."
+   }
+  ],
+  "vi": [
+   {
+    "h": "Giá đến từ đâu",
+    "p": "Giá của trà được tạo nên từ nguyên liệu khan hiếm, thời điểm thu hái và việc hái bằng tay, quá trình chế biến cẩn thận, tên tuổi của vùng trồng và vườn trà, bao bì và khâu phân phối. Ngay trong cùng một vùng, lá đầu xuân và lá thu hái muộn, búp và lá trưởng thành, có giá chênh lệch rất lớn. Chỉ riêng giá cao không bảo đảm hương vị."
+   },
+   {
+    "h": "Dấu hiệu của hàng giả và sự thổi phồng",
+    "p": "Hãy dừng lại khi tên một vùng trồng nổi tiếng được in thật lớn nhưng thiếu thông tin nhà sản xuất và ngày thu hái, hoặc khi một loại trà danh tiếng được bán thấp hơn nhiều so với giá thị trường thông thường. Cũng cần thận trọng khi phần lớn giá cả dựa trên những câu chuyện khó kiểm chứng như tuổi trà rất cao hay giải thưởng thi đấu. Điều tương tự cũng đúng với trà có mùi hương quá nồng và lá không đều đằng sau một mô tả hoa mỹ."
+   },
+   {
+    "h": "Kiểm tra trước khi mua",
+    "p": "Trước hết hãy tìm thông tin nhà sản xuất, nguồn gốc và ngày thu hái, sau đó nếm thử một gói nhỏ hoặc mẫu thử. So sánh cùng một loại trà ở nhiều người bán sẽ giúp bạn cảm nhận được mức giá phổ biến. Trước khi trả tiền cho một câu chuyện, việc xác nhận hương vị có hợp với khẩu vị của chính bạn hay không là cách kiểm chứng chắc chắn nhất."
+   }
+  ],
+  "zh-CN": [
+   {
+    "h": "价格从何而来",
+    "p": "茶叶的价格由原料的稀缺性、采摘时节与手工采摘的程度、制茶的用心、产地与茶园的名气、包装与流通环节共同构成。即使同一产地，春茶头采与晚采、芽头为主与成熟叶，价格也相差很大。价格高本身并不能保证滋味。"
+   },
+   {
+    "h": "假冒与夸大的信号",
+    "p": "如果著名产地的名字印得很大，却没有生产者与采摘时间，或者名茶以远低于行情的价格出售，最好先停一停。若价格的大部分来自难以核实的故事，如陈年年份或获奖经历，也要谨慎。香气过分浓烈、叶形不整却只有华丽说明的茶，同样如此。"
+   },
+   {
+    "h": "购买前的核查顺序",
+    "p": "先看是否标明生产者、产地与采摘时间，再用小包装或试饮确认滋味。多比较几家卖同一款茶的价格，就能形成行情感。在为故事付钱之前，先确认滋味是否合自己的口味，是最可靠的辨别方法。"
+   }
+  ]
+ },
+ "cat": "basics",
+ "id": "basics-price-fakes",
+ "img": "images/culture/basics-price-fakes.svg",
+ "imgCredit": "Source: TEAKIPEDIA",
+ "related": [],
+ "summary": {
+  "ar": "ما الذي يكوّن سعر الشاي، وترتيب بسيط للفحوص لتجنب المقلدات والمبالغة.",
+  "da": "Hvad der udgør en tes pris, og en enkel rækkefølge af kontroller for at undgå forfalskninger og overdrivelser.",
+  "de": "Woraus sich der Preis eines Tees zusammensetzt und eine einfache Reihenfolge von Prüfungen, um Fälschungen und Übertreibungen zu vermeiden.",
+  "en": "What makes up a tea's price, and a simple order of checks to avoid fakes and exaggeration.",
+  "es": "De qué se compone el precio de un té y un orden sencillo de comprobaciones para evitar falsificaciones y exageraciones.",
+  "fi": "Mistä teen hinta muodostuu ja yksinkertainen tarkistusjärjestys väärennösten ja liioittelun välttämiseksi.",
+  "fr": "Ce qui compose le prix d'un thé, et un ordre simple de vérifications pour éviter les contrefaçons et les exagérations.",
+  "hi": "चाय की कीमत किससे बनती है, और नकली व अतिशयोक्ति से बचने के लिए जाँच का एक सरल क्रम।",
+  "ind": "Apa yang membentuk harga teh, dan urutan pemeriksaan sederhana untuk menghindari barang palsu dan berlebihan.",
+  "it": "Da cosa è composto il prezzo di un tè e un semplice ordine di controlli per evitare falsi ed esagerazioni.",
+  "ja": "お茶の価格が何でできているかと、偽物や誇張を避けるための簡単な確認の順序をまとめました。",
+  "km": "តើតម្លៃតែបង្កើតឡើងពីអ្វី ហើយលំដាប់ពិនិត្យសាមញ្ញដើម្បីជៀសវាងរបស់ក្លែងក្លាយ និងការអួតបំផ្លើស។",
+  "ko": "가격이 만들어지는 요소와 위조·과장된 차를 피하는 확인 순서를 정리했습니다.",
+  "mn": "Цайны үнэ юунаас бүрддэг, хуурамч болон хэтрүүлэгээс зайлсхийх энгийн шалгах дарааллыг тайлбарлав.",
+  "ms": "Apa yang membentuk harga teh, dan urutan semakan mudah untuk mengelakkan yang palsu dan keterlaluan.",
+  "my": "လက်ဖက်ရည် စျေးနှုန်း မည်သို့ဖြစ်ပေါ်လာပုံနှင့် အတုနှင့် ချဲ့ကားမှုကို ရှောင်ရန် ရိုးရှင်းသော စစ်ဆေးမှုအစီအစဉ်။",
+  "nl": "Waaruit de prijs van thee bestaat, en een eenvoudige volgorde van controles om vervalsingen en overdrijving te vermijden.",
+  "pl": "Z czego składa się cena herbaty i prosta kolejność kontroli, by uniknąć podróbek i przesady.",
+  "pt": "O que compõe o preço de um chá e uma ordem simples de verificações para evitar falsificações e exageros.",
+  "ru": "Из чего складывается цена чая и простой порядок проверок, чтобы избежать подделок и преувеличений.",
+  "sv": "Vad som utgör ett tes pris, och en enkel ordning av kontroller för att undvika förfalskningar och överdrifter.",
+  "th": "ราคาชาประกอบด้วยอะไรบ้าง และลำดับการตรวจสอบง่าย ๆ เพื่อหลีกเลี่ยงของปลอมและการกล่าวเกินจริง",
+  "tur": "Bir çayın fiyatını nelerin oluşturduğu ve sahte ürünler ile abartıdan kaçınmak için basit bir kontrol sırası.",
+  "vi": "Điều gì tạo nên giá của trà và một trình tự kiểm tra đơn giản để tránh hàng giả và sự thổi phồng.",
+  "zh-CN": "梳理茶叶价格的构成，以及避开假冒与夸大宣传的核查顺序。"
+ },
+ "title": {
+  "ar": "السعر والتزييف — هل الشاي الغالي هو الحقيقي؟",
+  "da": "Pris og forfalskninger — Er dyr te den ægte vare?",
+  "de": "Preis und Fälschungen — Ist teurer Tee der echte?",
+  "en": "Price and Fakes — Is Expensive Tea the Real Thing?",
+  "es": "Precio y falsificaciones — ¿Es el té caro el auténtico?",
+  "fi": "Hinta ja väärennökset — onko kallis tee aitoa?",
+  "fr": "Prix et contrefaçons — Le thé cher est-il le vrai ?",
+  "hi": "कीमत और नकली चाय — क्या महंगी चाय ही असली होती है?",
+  "ind": "Harga dan Palsu — Apakah Teh Mahal adalah yang Asli?",
+  "it": "Prezzo e falsi — Il tè costoso è quello autentico?",
+  "ja": "価格と偽物 — 高いお茶が本物なのか？",
+  "km": "តម្លៃ និងរបស់ក្លែងក្លាយ — តើតែកាន់តែថ្លៃ ជារបស់ពិតមែនទេ?",
+  "ko": "가격과 위조품 구별 — 비싼 차가 진짜일까?",
+  "mn": "Үнэ ба хуурамч бүтээгдэхүүн — үнэтэй цай жинхэнэ нь мөн үү?",
+  "ms": "Harga dan Palsu — Adakah Teh Mahal Itu yang Asli?",
+  "my": "စျေးနှုန်းနှင့် အတုများ — စျေးကြီးသော လက်ဖက်ရည်သည် အစစ်လား?",
+  "nl": "Prijs en vervalsingen — Is dure thee de echte?",
+  "pl": "Cena a podróbki — Czy droga herbata jest prawdziwa?",
+  "pt": "Preço e falsificações — O chá caro é o autêntico?",
+  "ru": "Цена и подделки — дорогой чай настоящий?",
+  "sv": "Pris och förfalskningar — Är dyrt te det äkta?",
+  "th": "ราคาและของปลอม — ชาแพงคือของแท้หรือไม่?",
+  "tur": "Fiyat ve Sahte Ürünler — Pahalı Çay Gerçek Olan mı?",
+  "vi": "Giá cả và hàng giả — Trà đắt có phải là trà thật không?",
+  "zh-CN": "价格与真伪辨别——贵的茶就是真的吗？"
  }
+},
+{
+ "body": {
+  "ar": [
+   {
+    "h": "ما ستجده",
+    "p": "في معرض الشاي يمكنك أن تلتقي في مكان واحد بشاي الأوراق من مناطق عديدة، وأدوات الشاي، وأطعمة الشاي، والبرامج الثقافية. تقوم أكشاك كثيرة بتحضير شاي من مناطق يصعب مصادفتها، فيمكنك مقارنة عدة أنواع من الشاي في وقت قصير. التحدث مباشرة مع المنتجين عن الحصاد والتصنيع متعة كبيرة أخرى في المعرض."
+   },
+   {
+    "h": "ترتيب التذوق والملاحظات",
+    "p": "ابدأ بالشاي الأخضر والأبيض الرقيق، ثم انتقل إلى الأولونغ والأسود والداكن، حتى لا تحجب الروائح السابقة اللاحقة. اشرب الماء كثيرًا، ودوّن اسم الشاي الذي يعجبك ومنشأه وسعره فورًا. الرشفات الصغيرة تكفي؛ فكلما شربت أكثر، صعب التمييز بين النكهات."
+   },
+   {
+    "h": "الشراء وآداب التعامل",
+    "p": "بدلًا من عبوة كبيرة دفعة واحدة، فإن عبوة صغيرة لتحضيرها مجددًا في المنزل أكثر أمانًا. انظر إلى ما هو أبعد من سعر الفعالية وتحقق من تاريخ الحصاد وحالة التخزين معًا. اشكر الكشك بعد التذوق، وفي الأكشاك المزدحمة، فإن إفساح المجال للزائر التالي يجعل المعرض أكثر متعة للجميع."
+   }
+  ],
+  "da": [
+   {
+    "h": "Hvad du vil finde",
+    "p": "På en temesse kan du møde bladte fra mange regioner, teudstyr, temad og kulturprogrammer ét sted. Mange stande brygger te fra regioner, som er svære at støde på, så du kan sammenligne flere teer på kort tid. At tale direkte med producenter om høst og forarbejdning er en anden stor fornøjelse ved en messe."
+   },
+   {
+    "h": "Smagerækkefølge og noter",
+    "p": "Begynd med sarte grønne og hvide teer, og gå derefter videre til oolong, sort te og mørke teer, så tidligere aromaer ikke skjuler de senere. Drik ofte vand, og notér straks navn, oprindelse og pris på de teer, du kan lide. Små slurke er nok; jo mere du drikker, desto sværere er det at skelne smagene fra hinanden."
+   },
+   {
+    "h": "Køb og manerer",
+    "p": "I stedet for en stor pakke på én gang er en lille pakke til at brygge igen derhjemme sikrere. Se ud over messens pris, og kontrollér også høstdatoen og opbevaringsforholdene. Tak standen efter smagningen, og ved overfyldte stande gør det messen mere fornøjelig for alle at give plads til den næste besøgende."
+   }
+  ],
+  "de": [
+   {
+    "h": "Was Sie finden werden",
+    "p": "Auf einer Tee-Expo können Sie Blatttees aus vielen Regionen, Teegeschirr, Teespeisen und Kulturprogramme an einem Ort erleben. Viele Stände brühen Tees aus Regionen auf, denen man nur schwer begegnet, sodass Sie mehrere Tees in kurzer Zeit vergleichen können. Direkt mit Produzenten über Ernte und Verarbeitung zu sprechen, ist ein weiteres großes Vergnügen einer Expo."
+   },
+   {
+    "h": "Reihenfolge beim Probieren und Notizen",
+    "p": "Beginnen Sie mit feinen grünen und weißen Tees und gehen Sie dann zu Oolong-, Schwarz- und dunklen Tees über, damit frühere Aromen spätere nicht überdecken. Trinken Sie oft Wasser und notieren Sie sich Name, Herkunft und Preis der Tees, die Ihnen gefallen, sofort. Kleine Schlucke genügen; je mehr Sie trinken, desto schwerer lassen sich Aromen unterscheiden."
+   },
+   {
+    "h": "Kaufen und Umgangsformen",
+    "p": "Anstelle einer großen Packung auf einmal ist eine kleine Packung, die Sie zu Hause erneut aufbrühen, sicherer. Schauen Sie über den Veranstaltungspreis hinaus und prüfen Sie Erntedatum und Lagerzustand zusammen. Bedanken Sie sich nach dem Probieren am Stand, und an überfüllten Ständen macht es die Expo für alle angenehmer, dem nächsten Besucher Platz zu machen."
+   }
+  ],
+  "en": [
+   {
+    "h": "What you will find",
+    "p": "At a tea expo you can meet leaf teas from many regions, teaware, tea foods and cultural programs in one place. Many booths brew teas from regions that are hard to encounter, so you can compare several teas in a short time. Talking directly with producers about harvest and processing is another great pleasure of an expo."
+   },
+   {
+    "h": "Tasting order and notes",
+    "p": "Start with delicate green and white teas, then move to oolong, black and dark teas, so earlier aromas do not mask later ones. Drink water often, and note the name, origin and price of teas you like right away. Small sips are enough; the more you drink, the harder flavors are to tell apart."
+   },
+   {
+    "h": "Buying and manners",
+    "p": "Rather than a large pack at once, a small pack to brew again at home is safer. Look beyond the event price and check the harvest date and storage condition together. Thank the booth after tasting, and at crowded booths, making room for the next visitor makes the expo more enjoyable for everyone."
+   }
+  ],
+  "es": [
+   {
+    "h": "Lo que encontrará",
+    "p": "En una feria del té puede encontrar en un solo lugar tés de hoja de muchas regiones, utensilios para el té, alimentos con té y programas culturales. Muchos puestos preparan tés de regiones difíciles de encontrar, por lo que puede comparar varios tés en poco tiempo. Hablar directamente con los productores sobre la cosecha y el procesamiento es otro gran placer de una feria."
+   },
+   {
+    "h": "Orden de cata y notas",
+    "p": "Empiece con tés verdes y blancos delicados, y luego pase al oolong, al negro y a los tés oscuros, para que los aromas anteriores no oculten los posteriores. Beba agua a menudo y anote enseguida el nombre, el origen y el precio de los tés que le gusten. Bastan pequeños sorbos; cuanto más beba, más difícil será distinguir los sabores."
+   },
+   {
+    "h": "Compras y modales",
+    "p": "En lugar de un paquete grande de una vez, un paquete pequeño para prepararlo de nuevo en casa es más seguro. Mire más allá del precio del evento y compruebe juntos la fecha de cosecha y el estado de conservación. Dé las gracias al puesto después de catar, y en los puestos concurridos, hacer sitio al siguiente visitante hace la feria más agradable para todos."
+   }
+  ],
+  "fi": [
+   {
+    "h": "Mitä löydät",
+    "p": "Teenäyttelyssä voit kohdata monien alueiden lehtiteetä, teevälineitä, teeruokia ja kulttuuriohjelmia yhdessä paikassa. Monet osastot hauduttavat teetä alueilta, joihin on vaikea törmätä muuten, joten voit vertailla useita teelaatuja lyhyessä ajassa. Suora keskustelu tuottajien kanssa sadonkorjuusta ja valmistuksesta on toinen näyttelyn suuri ilo."
+   },
+   {
+    "h": "Maistelujärjestys ja muistiinpanot",
+    "p": "Aloita hienovaraisista vihreistä ja valkoisista teistä ja siirry sitten oolong-, mustaan ja tummaan teehen, jotta aiemmat tuoksut eivät peitä myöhempiä. Juo vettä usein ja kirjaa pitämiesi teiden nimi, alkuperä ja hinta heti muistiin. Pienet siemaukset riittävät; mitä enemmän juot, sitä vaikeampi makuja on erottaa toisistaan."
+   },
+   {
+    "h": "Ostaminen ja käytöstavat",
+    "p": "Suuren pakkauksen sijaan pieni pakkaus, jonka voit hauduttaa uudelleen kotona, on turvallisempi valinta. Katso tapahtumahinnan lisäksi sadonkorjuun ajankohta ja säilytyskunto. Kiitä osastoa maistelun jälkeen, ja ruuhkaisilla osastoilla tilan tekeminen seuraavalle kävijälle tekee näyttelystä miellyttävämmän kaikille."
+   }
+  ],
+  "fr": [
+   {
+    "h": "Ce que vous y trouverez",
+    "p": "Dans un salon du thé, vous pouvez rencontrer en un seul lieu des thés en feuilles de nombreuses régions, des ustensiles à thé, des aliments au thé et des programmes culturels. De nombreux stands infusent des thés de régions difficiles à rencontrer, si bien que vous pouvez comparer plusieurs thés en peu de temps. Parler directement avec les producteurs de la récolte et de la fabrication est un autre grand plaisir d'un salon."
+   },
+   {
+    "h": "Ordre de dégustation et notes",
+    "p": "Commencez par les thés verts et blancs délicats, puis passez à l'oolong, au thé noir et aux thés sombres, afin que les arômes précédents ne masquent pas les suivants. Buvez souvent de l'eau et notez tout de suite le nom, l'origine et le prix des thés que vous aimez. De petites gorgées suffisent ; plus vous buvez, plus les saveurs sont difficiles à distinguer."
+   },
+   {
+    "h": "Achats et bonnes manières",
+    "p": "Plutôt qu'un grand paquet d'un coup, un petit paquet à infuser à nouveau à la maison est plus sûr. Regardez au-delà du prix de l'événement et vérifiez ensemble la date de récolte et l'état de conservation. Remerciez le stand après la dégustation et, aux stands bondés, faire de la place au visiteur suivant rend le salon plus agréable pour tout le monde."
+   }
+  ],
+  "hi": [
+   {
+    "h": "आपको क्या मिलेगा",
+    "p": "चाय एक्सपो में आप एक ही स्थान पर कई क्षेत्रों की पत्ती वाली चाय, चाय के बर्तन, चाय से बने खाद्य पदार्थ और सांस्कृतिक कार्यक्रम देख सकते हैं। कई स्टॉल ऐसे क्षेत्रों की चाय बनाते हैं जिनसे मिलना कठिन होता है, इसलिए आप कम समय में कई चायों की तुलना कर सकते हैं। उत्पादकों से फसल और प्रसंस्करण के बारे में सीधे बात करना एक्सपो का एक और बड़ा आनंद है।"
+   },
+   {
+    "h": "चखने का क्रम और नोट्स",
+    "p": "नाज़ुक हरी और सफेद चाय से शुरुआत करें, फिर ऊलोंग, काली और गहरी चाय की ओर बढ़ें, ताकि पहले की सुगंध बाद वाली को न छिपाए। अक्सर पानी पिएँ, और जो चाय आपको पसंद आए, उसका नाम, मूल स्थान और कीमत तुरंत नोट कर लें। छोटे घूँट ही पर्याप्त हैं; जितना अधिक आप पिएँगे, स्वादों में अंतर करना उतना ही कठिन होगा।"
+   },
+   {
+    "h": "खरीदारी और शिष्टाचार",
+    "p": "एक बार में बड़े पैकेट के बजाय, घर पर फिर से बनाने के लिए छोटा पैकेट अधिक सुरक्षित है। आयोजन की कीमत से आगे देखें और फसल की तारीख व भंडारण की स्थिति एक साथ जाँचें। चखने के बाद स्टॉल को धन्यवाद दें, और भीड़ वाले स्टॉलों पर अगले आगंतुक के लिए जगह बनाना एक्सपो को सभी के लिए अधिक आनंददायक बनाता है।"
+   }
+  ],
+  "ind": [
+   {
+    "h": "Apa yang akan Anda temukan",
+    "p": "Di pameran teh, Anda dapat menjumpai teh daun dari banyak daerah, peralatan teh, makanan teh, dan program budaya di satu tempat. Banyak stan menyeduh teh dari daerah yang sulit dijumpai, sehingga Anda dapat membandingkan beberapa teh dalam waktu singkat. Berbicara langsung dengan produsen tentang panen dan pengolahan adalah kesenangan besar lainnya dari sebuah pameran."
+   },
+   {
+    "h": "Urutan mencicipi dan catatan",
+    "p": "Mulailah dengan teh hijau dan putih yang lembut, lalu beralih ke oolong, teh hitam, dan teh gelap, agar aroma sebelumnya tidak menutupi aroma berikutnya. Minumlah air sering-sering, dan catat segera nama, asal, dan harga teh yang Anda sukai. Tegukan kecil sudah cukup; semakin banyak Anda minum, semakin sulit membedakan rasa."
+   },
+   {
+    "h": "Membeli dan sopan santun",
+    "p": "Daripada kemasan besar sekaligus, kemasan kecil untuk diseduh lagi di rumah lebih aman. Lihatlah melampaui harga acara dan periksa tanggal panen serta kondisi penyimpanan bersama-sama. Ucapkan terima kasih kepada stan setelah mencicipi, dan di stan yang ramai, memberi ruang bagi pengunjung berikutnya membuat pameran lebih menyenangkan bagi semua orang."
+   }
+  ],
+  "it": [
+   {
+    "h": "Cosa troverete",
+    "p": "In un'esposizione del tè potete incontrare in un unico luogo tè in foglia di molte regioni, utensili per il tè, alimenti a base di tè e programmi culturali. Molti stand preparano tè di regioni difficili da incontrare, così potete confrontare diversi tè in poco tempo. Parlare direttamente con i produttori della raccolta e della lavorazione è un altro grande piacere di un'esposizione."
+   },
+   {
+    "h": "Ordine di assaggio e appunti",
+    "p": "Iniziate con tè verdi e bianchi delicati, poi passate a oolong, tè neri e tè scuri, in modo che gli aromi precedenti non mascherino quelli successivi. Bevete spesso acqua e annotate subito nome, origine e prezzo dei tè che vi piacciono. Piccoli sorsi bastano; più bevete, più è difficile distinguere i sapori."
+   },
+   {
+    "h": "Acquisto e buone maniere",
+    "p": "Piuttosto che una confezione grande in una volta, una confezione piccola da preparare di nuovo a casa è più sicura. Guardate oltre il prezzo dell'evento e controllate insieme la data di raccolta e le condizioni di conservazione. Ringraziate lo stand dopo l'assaggio e, negli stand affollati, fare spazio al visitatore successivo rende l'esposizione più piacevole per tutti."
+   }
+  ],
+  "ja": [
+   {
+    "h": "出会えるもの",
+    "p": "お茶の博覧会では、多くの産地の葉茶、茶器、お茶を使った食品、文化プログラムに一か所で出会えます。普段出会いにくい産地のお茶を淹れてくれるブースが多く、短い時間で複数のお茶を比べられます。生産者と直接話して収穫や製茶について聞くことも、博覧会の大きな楽しみです。"
+   },
+   {
+    "h": "試飲の順序と記録",
+    "p": "繊細な緑茶と白茶から始め、次に烏龍茶、紅茶、黒茶へ進むと、前の香りが後の香りを隠しにくくなります。水をこまめに飲み、気に入ったお茶は名前、産地、価格をすぐに記録しましょう。少しずつ味わえば十分で、飲むほど味の区別は難しくなります。"
+   },
+   {
+    "h": "購入とマナー",
+    "p": "一度に大きなパックを買うより、家で再び淹れられる小さいパックの方が安全です。イベント価格だけでなく、収穫日と保存状態も一緒に確認しましょう。試飲の後はブースに感謝を伝え、混雑したブースでは次の来場者のために場所を空けることで、博覧会はみんなにとってより楽しいものになります。"
+   }
+  ],
+  "km": [
+   {
+    "h": "អ្វីដែលអ្នកនឹងឃើញ",
+    "p": "នៅពិព័រណ៍តែ អ្នកអាចជួបតែស្លឹកពីតំបន់ជាច្រើន ឧបករណ៍តែ អាហារធ្វើពីតែ និងកម្មវិធីវប្បធម៌នៅកន្លែងតែមួយ។ ស្តង់ជាច្រើនឆុងតែពីតំបន់ដែលពិបាកជួប ដូច្នេះអ្នកអាចប្រៀបធៀបតែជាច្រើនក្នុងពេលខ្លី។ ការនិយាយដោយផ្ទាល់ជាមួយអ្នកផលិតអំពីការប្រមូលផល និងការផលិត គឺជាសេចក្តីរីករាយធំមួយទៀតនៃពិព័រណ៍។"
+   },
+   {
+    "h": "លំដាប់ភ្លក់ និងកំណត់ត្រា",
+    "p": "ចាប់ផ្តើមដោយតែបៃតង និងតែសដែលមានក្លិនស្រទន់ បន្ទាប់មកបន្តទៅតែអ៊ូឡុង តែខ្មៅ និងតែងងឹត ដើម្បីកុំឱ្យក្លិនមុនៗបិទបាំងក្លិនក្រោយៗ។ ផឹកទឹកឱ្យបានញឹកញាប់ ហើយកត់ឈ្មោះ ប្រភព និងតម្លៃតែដែលអ្នកចូលចិត្តភ្លាមៗ។ ការក្រេបបន្តិចៗគឺគ្រប់គ្រាន់ហើយ; អ្នកផឹកកាន់តែច្រើន រសជាតិកាន់តែពិបាកបែងចែក។"
+   },
+   {
+    "h": "ការទិញ និងសុជីវធម៌",
+    "p": "ជំនួសឱ្យកញ្ចប់ធំក្នុងពេលតែមួយ កញ្ចប់តូចសម្រាប់ឆុងម្តងទៀតនៅផ្ទះ គឺមានសុវត្ថិភាពជាង។ សូមមើលលើសពីតម្លៃព្រឹត្តិការណ៍ ហើយពិនិត្យថ្ងៃប្រមូលផល និងស្ថានភាពរក្សាទុកជាមួយគ្នា។ សូមអរគុណស្តង់បន្ទាប់ពីភ្លក់ ហើយនៅស្តង់ដែលមានមនុស្សច្រើន ការផ្តល់កន្លែងដល់អ្នកទស្សនាបន្ទាប់ ធ្វើឱ្យពិព័រណ៍រីករាយជាងមុនសម្រាប់មនុស្សគ្រប់គ្នា។"
+   }
+  ],
+  "ko": [
+   {
+    "h": "박람회에서 만나는 것",
+    "p": "차 박람회에서는 산지별 잎차와 다구, 차를 활용한 식품과 문화 프로그램을 한자리에서 만날 수 있습니다. 평소 접하기 어려운 산지의 차를 직접 우려 주는 부스가 많아, 짧은 시간에 여러 차의 차이를 비교하기 좋습니다. 생산자와 직접 이야기하며 수확과 제다를 들을 수 있는 것도 박람회의 큰 즐거움입니다."
+   },
+   {
+    "h": "시음 순서와 기록",
+    "p": "향이 섬세한 녹차·백차부터 시작해 우롱차, 홍차, 흑차 순으로 맛보면 앞 차의 향에 가려지는 일이 줄어듭니다. 물을 자주 마시고, 마음에 든 차는 이름과 산지, 가격을 바로 기록해 두세요. 시음은 조금씩만 해도 충분하며, 많이 마실수록 맛을 가리기 어려워집니다."
+   },
+   {
+    "h": "구매와 예절",
+    "p": "처음부터 큰 포장을 사기보다 작은 포장으로 집에서 다시 우려 보는 편이 안전합니다. 행사 가격만 보지 말고 수확 시기와 보관 상태를 함께 확인하세요. 시음 뒤에는 감사 인사를 전하고, 붐비는 부스에서는 다음 사람을 위해 자리를 비켜 주는 배려가 박람회를 더 즐겁게 만듭니다."
+   }
+  ],
+  "mn": [
+   {
+    "h": "Юу олж болох вэ",
+    "p": "Цайны үзэсгэлэнд олон бүс нутгийн навчин цай, цайны хэрэгсэл, цайтай хоол болон соёлын хөтөлбөрийг нэг дор үзэж болно. Олон лангуу ховор тааралддаг бүс нутгийн цайг нэрдэг тул богино хугацаанд хэд хэдэн цайг харьцуулж болно. Үйлдвэрлэгчидтэй хураалт, боловсруулалтын талаар шууд ярилцах нь үзэсгэлэнгийн өөр нэгэн том таашаал юм."
+   },
+   {
+    "h": "Амталгааны дарааллал ба тэмдэглэл",
+    "p": "Зөөлөн ногоон, цагаан цайнаас эхлээд улун, хар, бараан цай руу шилжээрэй, ингэснээр өмнөх үнэр дараагийнхийг дарахгүй. Ус ойр ойрхон ууж, таалагдсан цайныхаа нэр, гарал үүсэл, үнийг тэр даруй тэмдэглээрэй. Бага багаар балгах нь хангалттай; их уух тусам амтыг ялгахад хэцүү болдог."
+   },
+   {
+    "h": "Худалдан авалт ба ёс зүй",
+    "p": "Нэг дор том савлагаа авахаас илүү гэртээ дахин нэрэх жижиг савлагаа нь аюулгүй. Үзэсгэлэнгийн үнээс гадна хураалтын огноо, хадгалалтын байдлыг хамтад нь шалгаарай. Амталгааны дараа лангуунд талархаж, хүн ихтэй лангуунд дараагийн зочдод зай гаргаж өгөх нь үзэсгэлэнг хүн бүрт илүү таатай болгодог."
+   }
+  ],
+  "ms": [
+   {
+    "h": "Apa yang akan anda temui",
+    "p": "Di ekspo teh, anda boleh menemui teh daun dari banyak kawasan, peralatan teh, makanan teh dan program budaya di satu tempat. Banyak gerai membancuh teh dari kawasan yang sukar ditemui, jadi anda boleh membandingkan beberapa teh dalam masa yang singkat. Berbual terus dengan pengeluar tentang tuaian dan pemprosesan ialah satu lagi keseronokan besar di ekspo."
+   },
+   {
+    "h": "Urutan merasa dan nota",
+    "p": "Mulakan dengan teh hijau dan putih yang halus, kemudian beralih kepada oolong, teh hitam dan teh gelap, supaya aroma terdahulu tidak menenggelamkan aroma kemudian. Minum air dengan kerap, dan catat nama, asal usul dan harga teh yang anda suka dengan segera. Tegukan kecil sudah mencukupi; semakin banyak anda minum, semakin sukar membezakan rasa."
+   },
+   {
+    "h": "Pembelian dan adab",
+    "p": "Berbanding pek besar sekaligus, pek kecil untuk dibancuh semula di rumah adalah lebih selamat. Lihat melangkaui harga acara dan semak tarikh tuaian serta keadaan penyimpanan bersama-sama. Ucapkan terima kasih kepada gerai selepas merasa, dan di gerai yang sesak, memberi ruang kepada pengunjung seterusnya menjadikan ekspo lebih menyeronokkan untuk semua orang."
+   }
+  ],
+  "my": [
+   {
+    "h": "တွေ့နိုင်သည်များ",
+    "p": "လက်ဖက်ရည် ပြပွဲတွင် ဒေသအမျိုးမျိုးမှ အရွက် လက်ဖက်ရည်၊ လက်ဖက်ရည် အသုံးအဆောင်၊ လက်ဖက်ရည်ဖြင့် ပြုလုပ်သော အစားအစာနှင့် ယဉ်ကျေးမှု အစီအစဉ်များကို တစ်နေရာတည်းတွင် တွေ့နိုင်သည်။ ဆိုင်ခန်းများစွာသည် တွေ့ရခဲသော ဒေသများမှ လက်ဖက်ရည်ကို ဖျော်ပေးသောကြောင့် အချိန်တိုအတွင်း လက်ဖက်ရည် အမျိုးမျိုးကို နှိုင်းယှဉ်နိုင်သည်။ ထုတ်လုပ်သူများနှင့် ခူးဆွတ်မှုနှင့် ပြုလုပ်မှုအကြောင်း တိုက်ရိုက် စကားပြောခြင်းသည်လည်း ပြပွဲ၏ ကြီးမားသော ပျော်ရွှင်မှုတစ်ခုဖြစ်သည်။"
+   },
+   {
+    "h": "မြည်းစမ်းမှု အစီအစဉ်နှင့် မှတ်စုများ",
+    "p": "သိမ်မွေ့သော လက်ဖက်စိမ်းနှင့် လက်ဖက်ဖြူမှ စတင်ပြီး အူလုံ၊ လက်ဖက်မည်း၊ လက်ဖက်နက်သို့ ဆက်သွားပါ၊ သို့မှသာ အစောပိုင်း ရနံ့များက နောက်ပိုင်း ရနံ့များကို မဖုံးကွယ်နိုင်ပါ။ ရေ မကြာခဏ သောက်ပြီး နှစ်သက်သော လက်ဖက်ရည်၏ အမည်၊ မူလဒေသနှင့် စျေးနှုန်းကို ချက်ချင်း မှတ်သားပါ။ အနည်းငယ် မြည်းရုံဖြင့် လုံလောက်သည်; များများ သောက်လေလေ အရသာများကို ခွဲခြားရန် ခက်ခဲလေလေ ဖြစ်သည်။"
+   },
+   {
+    "h": "ဝယ်ယူမှုနှင့် ကျင့်ဝတ်",
+    "p": "တစ်ကြိမ်တည်း ထုပ်ပိုးမှု အကြီးကြီး ဝယ်ခြင်းထက် အိမ်တွင် ပြန်ဖျော်ရန် ထုပ်ပိုးမှု အသေးသည် ပိုမို လုံခြုံသည်။ ပွဲတော် စျေးနှုန်းကိုသာမက ခူးဆွတ်ရက်နှင့် သိမ်းဆည်းမှု အခြေအနေကိုပါ အတူ စစ်ဆေးပါ။ မြည်းစမ်းပြီးနောက် ဆိုင်ခန်းကို ကျေးဇူးတင်ပြီး လူစည်ကားသော ဆိုင်ခန်းများတွင် နောက်ဧည့်သည်အတွက် နေရာ ဖယ်ပေးခြင်းက ပြပွဲကို လူတိုင်းအတွက် ပိုမို ပျော်ရွှင်ဖွယ် ဖြစ်စေသည်။"
+   }
+  ],
+  "nl": [
+   {
+    "h": "Wat u zult vinden",
+    "p": "Op een theebeurs kunt u bladthee uit vele regio's, theegerei, theevoedsel en culturele programma's op één plaats tegenkomen. Veel stands zetten thee uit regio's die moeilijk te vinden zijn, zodat u in korte tijd verschillende theeën kunt vergelijken. Rechtstreeks met producenten praten over oogst en verwerking is een ander groot genoegen van een beurs."
+   },
+   {
+    "h": "Proefvolgorde en aantekeningen",
+    "p": "Begin met delicate groene en witte theeën en ga daarna over op oolong, zwarte thee en donkere theeën, zodat eerdere aroma's latere niet maskeren. Drink vaak water en noteer meteen de naam, herkomst en prijs van theeën die u lekker vindt. Kleine slokjes zijn voldoende; hoe meer u drinkt, hoe moeilijker smaken te onderscheiden zijn."
+   },
+   {
+    "h": "Kopen en manieren",
+    "p": "In plaats van meteen een groot pak is een klein pak om thuis opnieuw te zetten veiliger. Kijk verder dan de beursprijs en controleer ook de oogstdatum en bewaarconditie. Bedank de stand na het proeven, en bij drukke stands maakt ruimte maken voor de volgende bezoeker de beurs voor iedereen aangenamer."
+   }
+  ],
+  "pl": [
+   {
+    "h": "Co tam znajdziesz",
+    "p": "Na targach herbaty możesz w jednym miejscu spotkać herbaty liściaste z wielu regionów, naczynia do herbaty, żywność herbacianą i programy kulturalne. Wiele stoisk parzy herbaty z regionów trudnych do napotkania, więc w krótkim czasie możesz porównać kilka herbat. Bezpośrednia rozmowa z producentami o zbiorach i przetwarzaniu to kolejna wielka przyjemność targów."
+   },
+   {
+    "h": "Kolejność degustacji i notatki",
+    "p": "Zacznij od delikatnych herbat zielonych i białych, a potem przejdź do oolong, herbaty czarnej i herbat ciemnych, aby wcześniejsze aromaty nie maskowały późniejszych. Pij często wodę i od razu notuj nazwę, pochodzenie i cenę herbat, które Ci się podobają. Małe łyki wystarczą; im więcej pijesz, tym trudniej rozróżnić smaki."
+   },
+   {
+    "h": "Zakupy i maniery",
+    "p": "Zamiast od razu dużego opakowania bezpieczniejsze jest małe opakowanie do ponownego zaparzenia w domu. Spójrz poza cenę targową i sprawdź także datę zbioru oraz warunki przechowywania. Podziękuj stoisku po degustacji, a przy zatłoczonych stoiskach ustąpienie miejsca kolejnemu gościowi sprawia, że targi są przyjemniejsze dla wszystkich."
+   }
+  ],
+  "pt": [
+   {
+    "h": "O que vai encontrar",
+    "p": "Numa feira de chá, pode encontrar chás de folhas de muitas regiões, utensílios de chá, alimentos à base de chá e programas culturais num só lugar. Muitos expositores preparam chás de regiões difíceis de encontrar, pelo que pode comparar vários chás em pouco tempo. Falar diretamente com os produtores sobre a colheita e o processamento é outro grande prazer de uma feira."
+   },
+   {
+    "h": "Ordem de prova e notas",
+    "p": "Comece pelos chás verdes e brancos delicados e avance depois para o oolong, o chá preto e os chás escuros, para que os aromas anteriores não mascarem os seguintes. Beba água com frequência e anote de imediato o nome, a origem e o preço dos chás de que gostar. Pequenos goles são suficientes; quanto mais beber, mais difícil será distinguir os sabores."
+   },
+   {
+    "h": "Compra e boas maneiras",
+    "p": "Em vez de uma embalagem grande de uma só vez, uma embalagem pequena para preparar novamente em casa é mais segura. Veja além do preço da feira e verifique também a data de colheita e as condições de armazenamento. Agradeça ao expositor depois da prova e, nos espaços lotados, dar lugar ao visitante seguinte torna a feira mais agradável para todos."
+   }
+  ],
+  "ru": [
+   {
+    "h": "Что вы найдёте",
+    "p": "На чайной выставке можно в одном месте встретить листовые чаи из многих регионов, чайную утварь, чайные продукты и культурные программы. Многие стенды заваривают чаи из регионов, с которыми трудно встретиться, поэтому можно сравнить несколько чаёв за короткое время. Разговор напрямую с производителями о сборе и обработке — ещё одно большое удовольствие выставки."
+   },
+   {
+    "h": "Порядок дегустации и заметки",
+    "p": "Начните с деликатных зелёных и белых чаёв, затем переходите к улуну, чёрным и тёмным чаям, чтобы ранние ароматы не маскировали поздние. Часто пейте воду и сразу записывайте название, происхождение и цену понравившихся чаёв. Маленьких глотков достаточно; чем больше вы пьёте, тем труднее различать вкусы."
+   },
+   {
+    "h": "Покупка и манеры",
+    "p": "Вместо большой упаковки сразу маленькая упаковка, чтобы заварить снова дома, безопаснее. Смотрите не только на цену мероприятия и проверяйте вместе дату сбора и условия хранения. Поблагодарите стенд после дегустации, а у переполненных стендов освобождение места для следующего посетителя делает выставку приятнее для всех."
+   }
+  ],
+  "sv": [
+   {
+    "h": "Vad du kommer att hitta",
+    "p": "På en temässa kan du möta bladte från många regioner, teutrustning, temat och kulturprogram på en plats. Många montrar brygger te från regioner som är svåra att stöta på, så du kan jämföra flera teer på kort tid. Att tala direkt med producenter om skörd och bearbetning är en annan stor glädje med en mässa."
+   },
+   {
+    "h": "Provsmakningsordning och anteckningar",
+    "p": "Börja med delikata gröna och vita teer och gå sedan vidare till oolong, svart te och mörka teer, så att tidigare aromer inte döljer de senare. Drick vatten ofta och anteckna genast namn, ursprung och pris på teer du tycker om. Små klunkar räcker; ju mer du dricker, desto svårare blir det att skilja smakerna åt."
+   },
+   {
+    "h": "Köp och gott uppförande",
+    "p": "I stället för en stor förpackning på en gång är en liten förpackning att brygga igen hemma säkrare. Se bortom mässpriset och kontrollera också skördedatumet och förvaringsförhållandena. Tacka montern efter provsmakningen, och vid trånga montrar gör det mässan trevligare för alla att ge plats åt nästa besökare."
+   }
+  ],
+  "th": [
+   {
+    "h": "สิ่งที่คุณจะพบ",
+    "p": "ในงานแสดงชา คุณสามารถพบชาใบจากหลายภูมิภาค อุปกรณ์ชา อาหารจากชา และโปรแกรมวัฒนธรรมในที่เดียว บูธจำนวนมากชงชาจากภูมิภาคที่พบได้ยาก คุณจึงเปรียบเทียบชาหลายชนิดได้ในเวลาสั้น ๆ การพูดคุยกับผู้ผลิตโดยตรงเกี่ยวกับการเก็บเกี่ยวและการแปรรูปเป็นความเพลิดเพลินอีกอย่างของงานแสดง"
+   },
+   {
+    "h": "ลำดับการชิมและการจดบันทึก",
+    "p": "เริ่มด้วยชาเขียวและชาขาวที่ละเอียดอ่อน จากนั้นไปสู่ชาอู่หลง ชาดำ และชาเข้ม เพื่อให้กลิ่นก่อนหน้าไม่บดบังกลิ่นภายหลัง ดื่มน้ำบ่อย ๆ และจดชื่อ แหล่งกำเนิด และราคาของชาที่คุณชอบทันที จิบเพียงเล็กน้อยก็เพียงพอ ยิ่งดื่มมากยิ่งแยกรสชาติได้ยาก"
+   },
+   {
+    "h": "การซื้อและมารยาท",
+    "p": "แทนที่จะซื้อซองใหญ่ในครั้งเดียว ซองเล็กสำหรับชงอีกครั้งที่บ้านปลอดภัยกว่า มองข้ามราคางานและตรวจสอบวันที่เก็บเกี่ยวและสภาพการเก็บรักษาพร้อมกัน ขอบคุณบูธหลังการชิม และที่บูธที่แออัด การเปิดพื้นที่ให้ผู้เยี่ยมชมคนต่อไปทำให้งานแสดงเพลิดเพลินยิ่งขึ้นสำหรับทุกคน"
+   }
+  ],
+  "tur": [
+   {
+    "h": "Neler bulacaksınız",
+    "p": "Bir çay fuarında birçok bölgeden yaprak çayları, çay gereçlerini, çaylı yiyecekleri ve kültürel programları tek bir yerde bulabilirsiniz. Birçok stant, karşılaşılması zor bölgelerin çaylarını demler, böylece kısa sürede birkaç çayı karşılaştırabilirsiniz. Üreticilerle hasat ve işleme hakkında doğrudan konuşmak, bir fuarın bir diğer büyük keyfidir."
+   },
+   {
+    "h": "Tadım sırası ve notlar",
+    "p": "Hassas yeşil ve beyaz çaylarla başlayın, ardından oolong, siyah ve koyu çaylara geçin, böylece önceki aromalar sonrakileri maskelemez. Sık sık su için ve beğendiğiniz çayların adını, kökenini ve fiyatını hemen not edin. Küçük yudumlar yeterlidir; ne kadar çok içerseniz lezzetleri ayırt etmek o kadar zorlaşır."
+   },
+   {
+    "h": "Satın alma ve görgü",
+    "p": "Bir seferde büyük bir paket yerine, evde yeniden demlemek için küçük bir paket daha güvenlidir. Etkinlik fiyatının ötesine bakın ve hasat tarihi ile saklama durumunu birlikte kontrol edin. Tadımdan sonra standa teşekkür edin ve kalabalık stantlarda bir sonraki ziyaretçiye yer açmak fuarı herkes için daha keyifli hale getirir."
+   }
+  ],
+  "vi": [
+   {
+    "h": "Những gì bạn sẽ thấy",
+    "p": "Tại một hội chợ trà, bạn có thể gặp trà lá từ nhiều vùng, trà cụ, thực phẩm từ trà và các chương trình văn hóa tại cùng một nơi. Nhiều gian hàng pha những loại trà từ các vùng khó tiếp cận, vì vậy bạn có thể so sánh nhiều loại trà trong thời gian ngắn. Trò chuyện trực tiếp với nhà sản xuất về việc thu hái và chế biến là một niềm vui lớn khác của hội chợ."
+   },
+   {
+    "h": "Thứ tự nếm và ghi chép",
+    "p": "Hãy bắt đầu với trà xanh và trà trắng tinh tế, sau đó chuyển sang trà ô long, trà đen và hắc trà, để hương thơm của trà trước không che lấp trà sau. Uống nước thường xuyên, và ghi ngay tên, nguồn gốc và giá của những loại trà bạn thích. Chỉ nhấp từng ngụm nhỏ là đủ; uống càng nhiều, càng khó phân biệt hương vị."
+   },
+   {
+    "h": "Mua sắm và phép lịch sự",
+    "p": "Thay vì mua ngay một gói lớn, một gói nhỏ để pha lại ở nhà sẽ an toàn hơn. Hãy nhìn xa hơn giá khuyến mãi tại sự kiện và kiểm tra cả ngày thu hái lẫn điều kiện bảo quản. Cảm ơn gian hàng sau khi nếm thử, và tại những gian hàng đông người, việc nhường chỗ cho khách tiếp theo sẽ khiến hội chợ thú vị hơn cho mọi người."
+   }
+  ],
+  "zh-CN": [
+   {
+    "h": "在博览会上能遇见什么",
+    "p": "在茶博会上，可以在一处遇见各产地的叶茶与茶具、用茶制作的食品和文化活动。许多展位会现场冲泡平时难得一见的产地茶，短时间内就能比较多款茶的差异。能直接与生产者交谈、听他们讲采摘与制茶，也是茶博会的一大乐趣。"
+   },
+   {
+    "h": "品饮顺序与记录",
+    "p": "从香气细腻的绿茶、白茶开始，再依次品乌龙茶、红茶、黑茶，就不容易被前一款茶的香气遮盖。常喝水，遇到喜欢的茶，立刻记下名称、产地与价格。小口品饮就足够了，喝得越多，越难分辨滋味。"
+   },
+   {
+    "h": "购买与礼仪",
+    "p": "与其一开始就买大包装，不如先买小包装回家再泡一次更稳妥。不要只看活动价，也要一起确认采摘时间与保存状态。品饮后道一声谢，在拥挤的展位为下一位客人让出位置，会让茶博会更愉快。"
+   }
+  ]
+ },
+ "cat": "basics",
+ "id": "basics-tea-expo",
+ "img": "images/culture/basics-tea-expo.svg",
+ "imgCredit": "Source: TEAKIPEDIA",
+ "related": [],
+ "summary": {
+  "ar": "ما الذي تبحث عنه في معرض للشاي، وبأي ترتيب تتذوق، وكيف تشتري بشكل جيد.",
+  "da": "Hvad du skal se efter på en temesse, i hvilken rækkefølge du bør smage, og hvordan du køber godt.",
+  "de": "Worauf man auf einer Tee-Expo achten sollte, in welcher Reihenfolge man probiert und wie man gut kauft.",
+  "en": "What to look for at a tea expo, in what order to taste, and how to buy well.",
+  "es": "Qué buscar en una feria del té, en qué orden catar y cómo comprar bien.",
+  "fi": "Mitä teenäyttelyssä kannattaa etsiä, missä järjestyksessä maistella ja miten ostaa hyvin.",
+  "fr": "Que chercher dans un salon du thé, dans quel ordre déguster et comment bien acheter.",
+  "hi": "चाय एक्सपो में क्या देखें, किस क्रम में चखें, और अच्छी तरह कैसे खरीदें।",
+  "ind": "Apa yang perlu dicari di pameran teh, dalam urutan apa mencicipi, dan bagaimana membeli dengan baik.",
+  "it": "Cosa cercare in un'esposizione del tè, in quale ordine assaggiare e come acquistare bene.",
+  "ja": "お茶の博覧会で何を見て、どの順序で試飲し、どう買うとよいかをまとめました。",
+  "km": "អ្វីដែលត្រូវរកមើលនៅពិព័រណ៍តែ លំដាប់ភ្លក់ និងរបៀបទិញឱ្យបានល្អ។",
+  "ko": "차 박람회에서 무엇을 보고, 어떤 순서로 시음하고, 어떻게 사면 좋은지 정리했습니다.",
+  "mn": "Цайны үзэсгэлэнд юуг хайх, ямар дарааллаар амтлах, хэрхэн сайн худалдан авах талаар.",
+  "ms": "Apa yang perlu dicari di ekspo teh, urutan merasa, dan cara membeli dengan baik.",
+  "my": "လက်ဖက်ရည် ပြပွဲတွင် မည်သည်ကို ရှာဖွေရမည်၊ မည်သည့် အစီအစဉ်ဖြင့် မြည်းစမ်းရမည်နှင့် မည်သို့ ကောင်းစွာ ဝယ်ယူရမည်နည်း။",
+  "nl": "Waar u op een theebeurs op moet letten, in welke volgorde u proeft en hoe u goed koopt.",
+  "pl": "Czego szukać na targach herbaty, w jakiej kolejności degustować i jak dobrze kupować.",
+  "pt": "O que procurar numa feira de chá, em que ordem provar e como comprar bem.",
+  "ru": "Что искать на чайной выставке, в каком порядке дегустировать и как покупать хорошо.",
+  "sv": "Vad du ska leta efter på en temässa, i vilken ordning du ska smaka och hur du köper väl.",
+  "th": "สิ่งที่ควรมองหาในงานแสดงชา ลำดับการชิม และวิธีซื้ออย่างดี",
+  "tur": "Bir çay fuarında neye bakılacağı, hangi sırayla tadılacağı ve nasıl iyi satın alınacağı.",
+  "vi": "Nên tìm gì tại hội chợ trà, nếm theo thứ tự nào và mua sắm sao cho hợp lý.",
+  "zh-CN": "梳理在茶博会上看什么、按什么顺序品饮、怎样购买更合适。"
+ },
+ "title": {
+  "ar": "الاستمتاع بمعرض الشاي — من التذوق إلى الشراء",
+  "da": "Nyd en temesse — Fra smagning til køb",
+  "de": "Eine Tee-Expo genießen — Vom Probieren bis zum Kaufen",
+  "en": "Enjoying a Tea Expo — From Tasting to Buying",
+  "es": "Disfrutar una feria del té — De la cata a la compra",
+  "fi": "Teenäyttelystä nauttiminen — maistelusta ostamiseen",
+  "fr": "Profiter d'un salon du thé — De la dégustation à l'achat",
+  "hi": "चाय एक्सपो का आनंद — चखने से खरीदारी तक",
+  "ind": "Menikmati Pameran Teh — Dari Mencicipi hingga Membeli",
+  "it": "Godersi un'esposizione del tè — Dall'assaggio all'acquisto",
+  "ja": "お茶の博覧会の楽しみ方 — 試飲から購入まで",
+  "km": "ការរីករាយជាមួយពិព័រណ៍តែ — ពីការភ្លក់ដល់ការទិញ",
+  "ko": "차 박람회 즐기는 법 — 시음부터 구매까지",
+  "mn": "Цайны үзэсгэлэнгээс таашаал авах нь — амталгаанаас худалдан авалт хүртэл",
+  "ms": "Menikmati Ekspo Teh — Dari Merasa hingga Membeli",
+  "my": "လက်ဖက်ရည် ပြပွဲကို ခံစားခြင်း — မြည်းစမ်းမှုမှ ဝယ်ယူမှုအထိ",
+  "nl": "Genieten van een theebeurs — Van proeven tot kopen",
+  "pl": "Korzystanie z targów herbaty — Od degustacji do zakupu",
+  "pt": "Aproveitar uma feira de chá — Da prova à compra",
+  "ru": "Как наслаждаться чайной выставкой — от дегустации до покупки",
+  "sv": "Njut av en temässa — Från provsmakning till köp",
+  "th": "การเพลิดเพลินกับงานแสดงชา — จากการชิมถึงการซื้อ",
+  "tur": "Bir Çay Fuarının Keyfini Çıkarmak — Tadımdan Satın Almaya",
+  "vi": "Thưởng thức hội chợ trà — Từ nếm thử đến mua sắm",
+  "zh-CN": "逛茶博会的方法——从品饮到购买"
+ }
+}
 ];
