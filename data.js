@@ -50777,7 +50777,7 @@ window.TEAFaiData = (function () {
   "dark-suiyinzi": {"f":"dark-suiyinzi.svg","m":"exact"},
   "blend-bailanhua": {"f":"blend-bailanhua.svg","m":"exact"},
   "blend-daidaihua": {"f":"blend-daidaihua.svg","m":"exact"},
-  "blend-zhulanhua": {"f":"blend-zhulanhua.jpg","m":"family","cr":"Forest & Kim Starr","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Starr_070123-3691_Aglaia_odorata.jpg"},
+  "blend-zhulanhua": {"f":"blend-zhulanhua.svg","m":"exact"},
   "green-zhuyeqing": {"f":"green-zhuyeqing.svg","m":"exact"},
   "green-enshi-yulu": {"f":"green-enshi-yulu.svg","m":"exact"},
   "green-anji-baipian": {"f":"green-anji-baipian.svg","m":"exact"},
