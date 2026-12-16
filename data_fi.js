@@ -3784,6 +3784,22 @@ window.TEAFaiDataFi = (function () {
     "keep": "Säilytä viileässä, kuivassa ja hajuttomassa hengittävässä pakkauksessa. Ostaessa tarkista raaka/kypsä ja säilytys, ei vain kylää.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Teekukka",
+    "oneLine": "Teepensaan kuivattuja kukkia teenä haudutettuna — hunajan ja siitepölyn tuoksu, lempeä makeus ja hieman kofeiinia.",
+    "oxidation": "Hapettamaton · vähän kofeiinia",
+    "ratioNote": "2–3 g / 200 ml",
+    "rounds": "2–3 haudutusta",
+    "steepBasis": "85 °C 3 minuuttia, sitten uudelleen 3 minuuttia.",
+    "origin": "Teepensas on kotoisin Lounais-Kiinasta ja naapurialueilta; sen syyskukat poimitaan teealueilla ja kuivataan.",
+    "process": "Syksyllä poimitut kukat nuudutetaan lyhyesti ja kuivataan varovasti, jotta terälehdet ja heteet säilyttävät muotonsa.",
+    "story": "Teetarhoja hoidetaan lehtien vuoksi, joten kukat jäivät pitkään huomaamatta ja nuput usein poistetaan. Kuivattuja kukkia on silti haudutettu paikallisesti, ja nykyään niitä myydään omana teenään.",
+    "flavor": "Hunajaa, siitepölyä ja valkoisia kukkia, pehmeää makeutta, kevyt runko ja heteiden lievää kitkeryyttä.",
+    "pairing": "Sopii kevyisiin jälkiruokiin, hedelmiin ja mietoon juustoon. Voimakkaasti maustettu ruoka peittää kukkaistuoksun.",
+    "brewTip": "85 °C 3 minuuttia. Liian kuuma vesi tai pitkä haudutus tuo kitkeryyttä. Lasikannussa kukkien avautuminen näkyy.",
+    "keep": "Säilytä suljettuna viileässä ja kuivassa; tuoksu haihtuu helposti. Sisältää kofeiinia: herkät, raskaana olevat ja imettävät kysykööt ammattilaiselta.",
+    "keywords": "teekukka kamellia kofeiini"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Nimi valkoisen pionin hienoimmalle laadulle: suuri, pullea alkukevään silmu, jossa on yksi pieni, juuri avautumaan alkava lehti.",

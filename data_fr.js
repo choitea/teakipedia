@@ -5088,6 +5088,22 @@ window.TEAFaiDataFr = (function () {
     "keep": "Gardez-le au frais, au sec et sans odeurs, en emballage respirant. À l'achat, vérifiez cru/mûr et stockage plutôt que le seul village.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Fleur de thé",
+    "oneLine": "Fleurs séchées du théier infusées en thé — parfum de miel et de pollen, douceur délicate et un peu de caféine.",
+    "oxidation": "Non oxydé · peu de caféine",
+    "ratioNote": "2–3 g pour 200 ml",
+    "rounds": "2–3 infusions",
+    "steepBasis": "85 °C pendant 3 minutes, puis encore 3 minutes.",
+    "origin": "Le théier est originaire du sud-ouest de la Chine et des régions voisines ; ses fleurs d'automne sont cueillies dans les régions de thé et séchées.",
+    "process": "Les fleurs cueillies en automne sont brièvement flétries puis séchées doucement pour garder pétales et étamines.",
+    "story": "Les jardins de thé sont gérés pour les feuilles, aussi les fleurs sont longtemps passées inaperçues et les boutons souvent retirés. Les fleurs séchées ont pourtant été infusées localement et se vendent aujourd'hui comme un thé à part entière.",
+    "flavor": "Miel, pollen et fleurs blanches, douceur souple, corps léger et légère amertume des étamines.",
+    "pairing": "Convient aux desserts légers, aux fruits et aux fromages doux. Les plats très épicés couvrent le parfum floral.",
+    "brewTip": "85 °C pendant 3 minutes. Une eau trop chaude ou une infusion trop longue fait ressortir l'amertume. En théière en verre, on voit les fleurs s'ouvrir.",
+    "keep": "Conserver fermé, au frais et au sec ; le parfum s'évente facilement. Contient de la caféine : personnes sensibles, enceintes ou allaitantes, demandez conseil à un professionnel.",
+    "keywords": "fleur de thé camellia caféine"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Le nom du grade le plus fin de la Pivoine Blanche : un gros bourgeon charnu de début de printemps avec une petite feuille qui commence à peine à s'ouvrir.",

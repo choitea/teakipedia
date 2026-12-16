@@ -5152,6 +5152,22 @@ window.TEAFaiDataId = (function () {
     "keep": "Simpan sejuk, kering, tanpa bau dalam kemasan bernapas. Saat membeli periksa jenis mentah/mateng dan penyimpanan, bukan hanya nama desa.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Bunga Teh",
+    "oneLine": "Bunga kering tanaman teh yang diseduh sebagai teh — aroma madu dan serbuk sari, manis lembut, dan sedikit kafein.",
+    "oxidation": "Tidak teroksidasi · kafein rendah",
+    "ratioNote": "2–3 g untuk 200 ml",
+    "rounds": "2–3 seduhan",
+    "steepBasis": "85 °C selama 3 menit, lalu 3 menit lagi.",
+    "origin": "Tanaman teh berasal dari barat daya Tiongkok dan wilayah sekitarnya; bunganya yang mekar di musim gugur dipetik di daerah teh dan dikeringkan.",
+    "process": "Bunga yang dipetik di musim gugur dilayukan sebentar lalu dikeringkan perlahan agar kelopak dan benang sari tetap berbentuk.",
+    "story": "Kebun teh biasanya dikelola untuk daun, sehingga bunga lama terabaikan dan kuncup sering dibuang. Meski begitu bunga kering telah diseduh secara lokal dan kini dijual sebagai teh tersendiri.",
+    "flavor": "Madu, serbuk sari, dan bunga putih, manis lembut, badan ringan, dan pahit tipis dari benang sari.",
+    "pairing": "Cocok dengan hidangan penutup ringan, buah, dan keju lembut. Makanan sangat pedas menutupi aroma bunga.",
+    "brewTip": "85 °C selama 3 menit. Air terlalu panas atau seduhan terlalu lama memunculkan pahit. Di teko kaca bunga terlihat mekar.",
+    "keep": "Simpan tertutup di tempat sejuk dan kering; aromanya mudah hilang. Mengandung kafein, jadi yang sensitif, hamil, atau menyusui sebaiknya berkonsultasi.",
+    "keywords": "bunga teh camellia kafein"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nama untuk kelas terbaik White Peony: kuncup awal musim semi yang besar dan gemuk dengan satu daun kecil yang baru mulai membuka.",
