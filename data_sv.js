@@ -3800,6 +3800,22 @@ window.TEAFaiDataSv = (function () {
     "keep": "Förvara slutet, svalt och torrt; doften försvinner lätt. Innehåller koffein: känsliga, gravida och ammande bör fråga en fackperson.",
     "keywords": "teblomma kamelia koffein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanesisk baozhong av sorten Qingxin Oolong, lätt oxiderad och rullad i remsor, med klar doft av orkidé och gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Centrerad kring Pinglin i Nya Taipei i norra Taiwan, gjord av sorten Qingxin Oolong från varma, fuktiga kullar på cirka 200–650 m.",
+    "process": "Sol- och inomhusvissning med vändning oxiderar bara bladkanterna lätt; sedan fixeras bladen, rullas i remsor i stället för kulor och torkas. Oparfymerad, så bladets egen blomdoft framträder direkt.",
+    "story": "Qingxin Oolong kom från Fujian och blev ryggradssorten i taiwanesiskt te. Med baozhong-metoden — vars namn sägs komma av att linda te i papper för att bevara doften — blir det Qingxin Baozhong. Samma familj som Wen Shan Baozhong, men namnet lyfter sorten bakom aromen.",
+    "flavor": "Orkidé, gardenia och vita blommor stiger först, sedan klar sötma och en frisk grön avslutning. Teet är genomskinligt honungsgrönt med lite strävhet.",
+    "pairing": "Passar till ångad vit fisk, blancherade grönsaker och enkla bakverk. Den klara blomdoften lyfter delikata råvaror och den lätta kroppen tynger aldrig måltiden.",
+    "brewTip": "Brygg kort vid 80–85 °C. Kokande vatten drar fram strävhet före doften, så lägre temperatur är bättre.",
+    "keep": "Lätt oxidering gör aromen känslig för syre och värme. Förvara tätt försluten i kylskåp och drick snart efter öppning.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Namnet på den finaste graden av White Peony: en stor, fyllig knopp från tidig vår med ett litet blad som just börjar öppna sig.",

@@ -3848,6 +3848,22 @@ window.TEAFaiDataPt = (function () {
     "keep": "Guardar fechado, fresco e seco; o aroma dissipa-se facilmente. Contém cafeína: pessoas sensíveis, grávidas ou a amamentar devem consultar um profissional.",
     "keywords": "flor de chá camellia cafeína"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong taiwanês da cultivar Qingxin Oolong, levemente oxidado e enrolado em tiras, com florais claros de orquídea e gardênia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Centrado em Pinglin, em Nova Taipé, no norte de Taiwan, feito com a cultivar Qingxin Oolong de colinas quentes e úmidas a cerca de 200–650 m.",
+    "process": "A murcha ao sol e em interior, com revolvimento, oxida levemente apenas as bordas das folhas; depois as folhas são fixadas, enroladas em tiras em vez de bolinhas, e secas. Sem perfumar, de modo que o floral próprio da folha aparece diretamente.",
+    "story": "O Qingxin Oolong veio de Fujian e tornou-se a cultivar espinha dorsal do chá taiwanês. Pelo método baozhong — cujo nome viria de embrulhar o chá em papel para guardar o aroma — torna-se Qingxin Baozhong. Mesma família do Wen Shan Baozhong, mas este nome destaca a cultivar por trás do aroma.",
+    "flavor": "Orquídea, gardênia e flores brancas sobem primeiro, depois doçura clara e um final verde e fresco. O licor é verde-mel transparente, com pouca adstringência.",
+    "pairing": "Combina com peixe branco no vapor, legumes branqueados e pastelaria simples. O floral claro realça ingredientes delicados e o corpo leve nunca pesa na refeição.",
+    "brewTip": "Infusione brevemente a 80–85 °C. A água a ferver traz a adstringência antes do floral, por isso uma temperatura mais baixa é melhor.",
+    "keep": "A oxidação leve deixa o aroma vulnerável ao oxigênio e ao calor. Guarde selado na geladeira e beba logo após abrir.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "O nome da melhor classificação da Peônia Branca: um broto grande e carnudo do início da primavera com uma folha pequena começando a abrir.",
