@@ -5136,6 +5136,22 @@ window.TEAFaiDataMs = (function () {
     "keep": "Simpan sejuk, kering, tanpa bau dalam pembungkusan bernafas. Semasa membeli semak mentah/matang dan penyimpanan, bukan nama kampung sahaja.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Bunga Teh",
+    "oneLine": "Bunga kering pokok teh yang dibancuh sebagai teh — aroma madu dan debunga, manis lembut dan sedikit kafein.",
+    "oxidation": "Tidak teroksida · kafein rendah",
+    "ratioNote": "2–3 g untuk 200 ml",
+    "rounds": "2–3 bancuhan",
+    "steepBasis": "85 °C selama 3 minit, kemudian 3 minit lagi.",
+    "origin": "Pokok teh berasal dari barat daya China dan kawasan sekitarnya; bunganya pada musim luruh dipetik di kawasan teh dan dikeringkan.",
+    "process": "Bunga yang dipetik pada musim luruh dilayukan sebentar lalu dikeringkan perlahan supaya kelopak dan stamen kekal berbentuk.",
+    "story": "Kebun teh biasanya diurus untuk daun, jadi bunga lama diabaikan dan kudup sering dibuang. Namun bunga kering telah dibancuh secara tempatan dan kini dijual sebagai teh tersendiri.",
+    "flavor": "Madu, debunga dan bunga putih, manis lembut, badan ringan dan pahit tipis daripada stamen.",
+    "pairing": "Sesuai dengan pencuci mulut ringan, buah dan keju lembut. Makanan sangat pedas menutup aroma bunga.",
+    "brewTip": "85 °C selama 3 minit. Air terlalu panas atau bancuhan terlalu lama menimbulkan pahit. Dalam teko kaca bunga kelihatan mekar.",
+    "keep": "Simpan tertutup di tempat sejuk dan kering; aromanya mudah hilang. Mengandungi kafein: yang sensitif, hamil atau menyusu patut berunding dengan pakar.",
+    "keywords": "bunga teh camellia kafein"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nama bagi gred terbaik Peony Putih: tunas awal musim bunga yang besar dan berisi dengan satu daun kecil yang baru mula terbuka.",

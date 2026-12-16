@@ -3784,6 +3784,22 @@ window.TEAFaiDataPl = (function () {
     "keep": "Przechowuj chłodno, sucho i bez zapachów w oddychającym opakowaniu. Przy zakupie sprawdzaj surowy/dojrzały i przechowywanie, nie tylko wieś.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Kwiat Herbaty",
+    "oneLine": "Suszone kwiaty krzewu herbacianego zaparzane jak herbata — zapach miodu i pyłku, łagodna słodycz i trochę kofeiny.",
+    "oxidation": "Nieutleniona · mało kofeiny",
+    "ratioNote": "2–3 g na 200 ml",
+    "rounds": "2–3 parzenia",
+    "steepBasis": "85 °C przez 3 minuty, potem znów 3 minuty.",
+    "origin": "Krzew herbaciany pochodzi z południowo-zachodnich Chin i sąsiednich regionów; jego jesienne kwiaty zbiera się w rejonach herbacianych i suszy.",
+    "process": "Kwiaty zebrane jesienią krótko się więdnie, a potem delikatnie suszy, aby płatki i pręciki zachowały kształt.",
+    "story": "Ogrody herbaciane prowadzi się dla liści, więc kwiaty długo pomijano, a pąki często usuwano. Suszone kwiaty zaparzano jednak lokalnie, a dziś sprzedaje się je jako osobną herbatę.",
+    "flavor": "Miód, pyłek i białe kwiaty, miękka słodycz, lekkie ciało i lekka gorycz pręcików.",
+    "pairing": "Pasuje do lekkich deserów, owoców i łagodnego sera. Bardzo pikantne jedzenie przykrywa kwiatowy zapach.",
+    "brewTip": "85 °C przez 3 minuty. Zbyt gorąca woda lub długie parzenie wzmacnia gorycz. W szklanym czajniczku widać otwierające się kwiaty.",
+    "keep": "Przechowywać zamknięte w chłodnym, suchym miejscu; zapach łatwo ulatuje. Zawiera kofeinę: osoby wrażliwe, w ciąży i karmiące powinny zapytać specjalistę.",
+    "keywords": "kwiat herbaty kamelia kofeina"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nazwa najprzedniejszej klasy Białej Piwonii: duży, pulchny pąk wczesnej wiosny z jednym małym liściem, który dopiero zaczyna się otwierać.",

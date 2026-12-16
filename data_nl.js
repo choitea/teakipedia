@@ -3784,6 +3784,22 @@ window.TEAFaiDataNl = (function () {
     "keep": "Bewaar koel, droog en geurvrij in ademende verpakking. Controleer bij aankoop rauw/rijp en opslag, niet alleen de dorpsnaam.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Theebloem",
+    "oneLine": "Gedroogde bloemen van de theeplant als thee gezet — honing- en stuifmeelgeur, zachte zoetheid en een beetje cafeïne.",
+    "oxidation": "Niet geoxideerd · weinig cafeïne",
+    "ratioNote": "2–3 g op 200 ml",
+    "rounds": "2–3 infusies",
+    "steepBasis": "85 °C gedurende 3 minuten, daarna opnieuw 3 minuten.",
+    "origin": "De theeplant komt uit Zuidwest-China en naburige regio's; haar herfstbloemen worden in theegebieden geplukt en gedroogd.",
+    "process": "In de herfst geplukte bloemen worden kort verwelkt en voorzichtig gedroogd zodat bloemblaadjes en meeldraden hun vorm houden.",
+    "story": "Theetuinen worden voor het blad beheerd, dus de bloemen werden lang over het hoofd gezien en knoppen vaak verwijderd. Gedroogde bloemen werden toch plaatselijk gezet en worden nu als eigen thee verkocht.",
+    "flavor": "Honing, stuifmeel en witte bloemen, zachte zoetheid, licht lichaam en lichte bitterheid van de meeldraden.",
+    "pairing": "Past bij lichte desserts, fruit en milde kaas. Sterk gekruid eten bedekt de bloemengeur.",
+    "brewTip": "85 °C gedurende 3 minuten. Te heet water of te lang trekken geeft bitterheid. In een glazen pot zie je de bloemen opengaan.",
+    "keep": "Gesloten, koel en droog bewaren; de geur vervliegt gemakkelijk. Bevat cafeïne: gevoelige personen, zwangeren en borstvoedenden vragen best een professional.",
+    "keywords": "theebloem camellia cafeïne"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "De naam voor de fijnste kwaliteit Witte Pioenroos: een grote, volle knop van het vroege voorjaar met één klein blad dat net begint te openen.",
