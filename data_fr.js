@@ -910,7 +910,7 @@ window.TEAFaiDataFr = (function () {
     "keywords": "Yu’an Luyuan Hubei thé jaune thé de temple"
   },
   "blend-moroccan-mint": {
-    "name": "Thé à la menthe maghrébin",
+    "name": "Maghreb (menthe marocaine)",
     "oneLine": "Le thé à la menthe du Maghreb, gunpowder chinois versé de haut avec menthe fraîche et sucre — menthe fraîche sur une douceur profonde, rafraîchissant même chaud.",
     "oxidation": "environ 5% (base de thé vert)",
     "ratioNote": "4 g pour 200 ml ; une poignée de menthe et du sucre au goût",
