@@ -50893,7 +50893,7 @@ window.TEAFaiData = (function () {
   "dark-anhua": {"f":"dark-anhua.svg","m":"exact"},
   "dark-liubao": {"f":"dark-liubao.svg","m":"exact"},
   "dark-cheongtaejeon": {"f":"dark-cheongtaejeon.svg","m":"exact"},
-  "blend-earlgrey": {"f":"blend-earlgrey.jpg","m":"exact","cr":"i-etik.com","lic":"","lu":"","pg":""},
+  "blend-earlgrey": {"f":"blend-earlgrey.svg","m":"exact"},
   "blend-ladygrey": {"f":"blend-ladygrey.svg","m":"exact"},
   "blend-englishbreakfast": {"f":"blend-englishbreakfast.jpg","m":"family","cr":"soultea.de/André Helbig","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Assam-Tee_SFTGFOP1.jpg"},
   "blend-jasmine": {"f":"blend-jasmine.jpg","m":"exact","cr":"Fumikas Sagisavas","lic":"CC0","lu":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pg":"https://commons.wikimedia.org/wiki/File:Dried_jasmine_tea.jpg"},
