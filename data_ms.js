@@ -5152,6 +5152,22 @@ window.TEAFaiDataMs = (function () {
     "keep": "Simpan tertutup di tempat sejuk dan kering; aromanya mudah hilang. Mengandungi kafein: yang sensitif, hamil atau menyusu patut berunding dengan pakar.",
     "keywords": "bunga teh camellia kafein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong Taiwan daripada kultivar Qingxin Oolong, teroksida ringan dan digulung memanjang, dengan floral jernih bak orkid dan gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Berpusat di Pinglin, New Taipei, utara Taiwan, dibuat daripada kultivar Qingxin Oolong di bukit hangat lembap sekitar 200–650 m.",
+    "process": "Pelayuan matahari dan dalaman dengan pengacauan hanya mengoksida ringan tepi daun; daun kemudian difiksasi, digulung memanjang bukan membola, dan dikeringkan. Tanpa pewangi, jadi floral asli daun tampil terus.",
+    "story": "Qingxin Oolong datang dari Fujian dan menjadi kultivar tulang belakang teh Taiwan. Dengan kaedah baozhong — yang namanya konon daripada membungkus teh dengan kertas untuk menjaga aroma — ia menjadi Qingxin Baozhong. Satu keluarga dengan Wen Shan Baozhong, tetapi nama ini menekankan kultivar di sebalik aromanya.",
+    "flavor": "Orkid, gardenia dan bunga putih muncul dahulu, kemudian manis jernih dan akhir hijau segar. Seduhannya hijau madu lutsinar dengan kelat yang ringan.",
+    "pairing": "Sesuai dengan ikan putih kukus, sayuran celur dan pastri ringkas. Floral jernih mengangkat bahan lembut, dan tubuh ringan tidak memberatkan makanan.",
+    "brewTip": "Seduh singkat pada 80–85 °C. Air mendidih mengeluarkan kelat sebelum floral, jadi suhu lebih rendah lebih baik.",
+    "keep": "Pengoksidaan ringan menjadikan aroma rentan kepada oksigen dan haba. Simpan tertutup rapat dalam peti sejuk dan minum segera selepas dibuka.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nama bagi gred terbaik Peony Putih: tunas awal musim bunga yang besar dan berisi dengan satu daun kecil yang baru mula terbuka.",

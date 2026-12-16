@@ -3800,6 +3800,22 @@ window.TEAFaiDataPl = (function () {
     "keep": "Przechowywać zamknięte w chłodnym, suchym miejscu; zapach łatwo ulatuje. Zawiera kofeinę: osoby wrażliwe, w ciąży i karmiące powinny zapytać specjalistę.",
     "keywords": "kwiat herbaty kamelia kofeina"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Tajwańskie baozhong z odmiany Qingxin Oolong, lekko utlenione i zwinięte w paski, o czystych nutach orchidei i gardenii.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Skupione wokół Pinglin w Nowym Tajpej na północy Tajwanu, z odmiany Qingxin Oolong z ciepłych, wilgotnych wzgórz na wysokości ok. 200–650 m.",
+    "process": "Więdnięcie na słońcu i w pomieszczeniu z przewracaniem lekko utlenia tylko brzegi liści; potem liście są utrwalane, zwijane w paski zamiast kulek i suszone. Bez perfumowania, więc własny kwiatowy aromat liścia pokazuje się wprost.",
+    "story": "Qingxin Oolong przybył z Fujianu i stał się odmianą kręgosłupową tajwańskiej herbaty. Metodą baozhong — której nazwa ma pochodzić od zawijania herbaty w papier, by zachować zapach — staje się Qingxin Baozhong. Ta sama rodzina co Wen Shan Baozhong, lecz ta nazwa podkreśla odmianę stojącą za aromatem.",
+    "flavor": "Najpierw unoszą się orchidea, gardenia i białe kwiaty, potem czysta słodycz i świeży zielony finisz. Napar jest przezroczyście miodowozielony, o małej cierpkości.",
+    "pairing": "Pasuje do gotowanej na parze białej ryby, blanszowanych warzyw i prostych wypieków. Czysty kwiatowy aromat podnosi delikatne składniki, a lekkie ciało nigdy nie obciąża posiłku.",
+    "brewTip": "Parz krótko w 80–85 °C. Wrzątek wyciąga cierpkość przed nutami kwiatowymi, więc niższa temperatura jest lepsza.",
+    "keep": "Lekkie utlenienie czyni aromat wrażliwym na tlen i ciepło. Przechowuj szczelnie w lodówce i pij wkrótce po otwarciu.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Nazwa najprzedniejszej klasy Białej Piwonii: duży, pulchny pąk wczesnej wiosny z jednym małym liściem, który dopiero zaczyna się otwierać.",

@@ -3800,6 +3800,22 @@ window.TEAFaiDataNl = (function () {
     "keep": "Gesloten, koel en droog bewaren; de geur vervliegt gemakkelijk. Bevat cafeïne: gevoelige personen, zwangeren en borstvoedenden vragen best een professional.",
     "keywords": "theebloem camellia cafeïne"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanese baozhong van de cultivar Qingxin Oolong, licht geoxideerd en in repen gerold, met heldere floralen van orchidee en gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Gecentreerd rond Pinglin in New Taipei, Noord-Taiwan, gemaakt van de cultivar Qingxin Oolong uit warme, vochtige heuvels op ongeveer 200–650 m.",
+    "process": "Verwelken in zon en binnen met omkeren oxideert alleen de bladranden licht; daarna worden de bladeren gefixeerd, in repen in plaats van balletjes gerold en gedroogd. Ongeperfumeerd, zodat de eigen bloemengeur van het blad direct naar voren komt.",
+    "story": "Qingxin Oolong kwam uit Fujian en werd de ruggengraatcultivar van Taiwanese thee. Met de baozhong-methode — waarvan de naam zou komen van het in papier wikkelen van thee om de geur te bewaren — wordt het Qingxin Baozhong. Zelfde familie als Wen Shan Baozhong, maar deze naam benadrukt de cultivar achter het aroma.",
+    "flavor": "Orchidee, gardenia en witte bloemen stijgen eerst op, dan heldere zoetheid en een frisgroene afdronk. De thee is transparant honinggroen met weinig astringentie.",
+    "pairing": "Past bij gestoomde witvis, geblancheerde groenten en eenvoudig gebak. De heldere bloemengeur tilt delicate ingrediënten op en het lichte lichaam verzwaart nooit de maaltijd.",
+    "brewTip": "Zet kort op 80–85 °C. Kokend water haalt astringentie naar voren vóór de floralen, dus een lagere temperatuur is beter.",
+    "keep": "Lichte oxidatie maakt het aroma kwetsbaar voor zuurstof en hitte. Bewaar afgesloten in de koelkast en drink snel na opening.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "De naam voor de fijnste kwaliteit Witte Pioenroos: een grote, volle knop van het vroege voorjaar met één klein blad dat net begint te openen.",
