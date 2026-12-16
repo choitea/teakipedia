@@ -2141,8 +2141,8 @@
   }
 
 
-  /* 웹에서 사진을 직접 저장(우클릭·길게 누르기)해도 워터마크와 출처 표기가
-     함께 남도록, 펼친 상세 사진은 합성본으로 바꿔 둡니다. 썸네일은 직접
+  /* 웹에서 사진을 직접 저장(우클릭·길게 누르기)해도 사진 자체 워터마크 한 겹과
+     출처 표기가 함께 남도록, 펼친 상세 사진은 합성본으로 바꿔 둡니다. 썸네일은 직접
      저장하려는 순간 같은 합성본을 만들어 내려받습니다(2026-12-16 CHOI). */
   var directSavePhotoCache = {};
   function photoSourceText(item) {
@@ -2173,9 +2173,7 @@
       '<defs><clipPath id="c"><circle cx="460" cy="460" r="460"/></clipPath></defs>' +
       '<g clip-path="url(#c)"><rect width="920" height="920" fill="#fff"/>' +
       '<image x="' + (460 - fx * w) + '" y="' + (460 - fy * h) + '" width="' + w + '" height="' + h +
-      '" preserveAspectRatio="xMidYMid slice" href="' + xmlEsc(href) + '" xlink:href="' + xmlEsc(href) + '"/>' +
-      '<text x="460" y="412" text-anchor="middle" font-family="sans-serif" font-size="96" font-weight="800" fill="rgba(255,255,255,0.30)" stroke="rgba(118,118,118,0.58)" stroke-width="2.4">티키피디아</text>' +
-      '<text x="460" y="508" text-anchor="middle" font-family="sans-serif" font-size="66" font-weight="800" fill="rgba(255,255,255,0.30)" stroke="rgba(118,118,118,0.58)" stroke-width="2.4">TEAKIPEDIA</text></g>' +
+      '" preserveAspectRatio="xMidYMid slice" href="' + xmlEsc(href) + '" xlink:href="' + xmlEsc(href) + '"/></g>' +
       '<circle cx="460" cy="460" r="459" fill="none" stroke="rgba(90,90,90,0.35)" stroke-width="2"/>' +
       '<rect x="180" y="958" width="560" height="74" rx="37" fill="#202622"/>' +
       '<text x="460" y="1005" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#fff">' + source + '</text></svg>';
@@ -2214,19 +2212,8 @@
           var fpy = ((img.naturalHeight - sq) / 2 + (item.photo.fy != null ? item.photo.fy : 0.5) * sq) * scale;
           ctx.drawImage(img, cx - fpx, cy - fpy, dw, dh);
           ctx.filter = "none";
-          /* 회색 반투명 테두리 워터마크 — 원 중심 약간 위/아래 두 줄 */
-          ctx.textAlign = "center";
-          ctx.textBaseline = "middle";
-          ctx.lineJoin = "round";
-          ctx.fillStyle = "rgba(255,255,255,0.30)";
-          ctx.strokeStyle = "rgba(118,118,118,0.58)";
-          ctx.lineWidth = 2.4;
-          ctx.font = "800 96px " + fontStack;
-          ctx.strokeText("티키피디아", cx, cy - 48);
-          ctx.fillText("티키피디아", cx, cy - 48);
-          ctx.font = "800 66px " + fontStack;
-          ctx.strokeText("TEAKIPEDIA", cx, cy + 48);
-          ctx.fillText("TEAKIPEDIA", cx, cy + 48);
+          /* 워터마크는 사진 자체에 새긴 한 겹만 남깁니다. 합성본에 또
+             그리면 두 겹으로 보입니다(2026-12-16 CHOI). */
           ctx.restore();
           ctx.beginPath();
           ctx.arc(cx, cy, d / 2 - 1, 0, Math.PI * 2);
