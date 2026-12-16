@@ -3832,6 +3832,22 @@ window.TEAFaiDataDa = (function () {
     "keep": "Opbevar køligt, tørt og lugtfrit i åndbar emballage. Ved køb, tjek rå/moden og opbevaring, ikke kun landsbynavnet.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Teblomst",
+    "oneLine": "Tørrede blomster fra teplanten brygget som te — honning- og pollenduft, blid sødme og lidt koffein.",
+    "oxidation": "Uoxideret · lidt koffein",
+    "ratioNote": "2–3 g til 200 ml",
+    "rounds": "2–3 bryg",
+    "steepBasis": "85 °C i 3 minutter, derefter 3 minutter igen.",
+    "origin": "Teplanten stammer fra det sydvestlige Kina og naboregioner; dens efterårsblomster plukkes i teområder og tørres.",
+    "process": "Blomster plukket om efteråret visnes kort og tørres skånsomt, så kronblade og støvdragere beholder formen.",
+    "story": "Tehaver drives for bladene, så blomsterne blev længe overset, og knopper fjernes ofte. Tørrede blomster er alligevel blevet brygget lokalt og sælges i dag som en te for sig.",
+    "flavor": "Honning, pollen og hvide blomster, blød sødme, let krop og svag bitterhed fra støvdragerne.",
+    "pairing": "Passer til lette desserter, frugt og mild ost. Stærkt krydret mad dækker blomsterduften.",
+    "brewTip": "85 °C i 3 minutter. For varmt vand eller for lang trækketid giver bitterhed. I en glaskande ses blomsterne åbne sig.",
+    "keep": "Opbevar lukket, køligt og tørt; duften forsvinder let. Indeholder koffein: følsomme, gravide og ammende bør spørge en fagperson.",
+    "keywords": "teblomst camellia koffein"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Navnet på den fineste kvalitet af White Peony: en stor, fyldig knop fra det tidlige forår med ét lille blad, der lige begynder at åbne sig.",

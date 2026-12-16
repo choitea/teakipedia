@@ -3878,6 +3878,22 @@ window.TEAFaiDataDe = (function () {
     "keep": "Kühl, trocken und geruchsfrei in atmender Verpackung lagern. Beim Kauf Roh/Reif und Lagerung prüfen, nicht nur den Dorfnamen.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Teeblüte",
+    "oneLine": "Getrocknete Blüten der Teepflanze als Tee aufgegossen — Honig- und Pollenduft, sanfte Süße und etwas Koffein.",
+    "oxidation": "Unoxidiert · wenig Koffein",
+    "ratioNote": "2–3 g auf 200 ml",
+    "rounds": "2–3 Aufgüsse",
+    "steepBasis": "85 °C für 3 Minuten, dann erneut 3 Minuten.",
+    "origin": "Die Teepflanze stammt aus Südwestchina und Nachbarregionen; ihre Herbstblüten werden in Teeanbaugebieten gepflückt und getrocknet.",
+    "process": "Im Herbst gepflückte Blüten werden kurz gewelkt und schonend getrocknet, damit Blütenblätter und Staubblätter ihre Form behalten.",
+    "story": "Teegärten werden für die Blätter bewirtschaftet, sodass die Blüten lange übersehen und Knospen oft entfernt wurden. Getrocknete Blüten wurden dennoch vor Ort aufgegossen und werden heute als eigener Tee verkauft.",
+    "flavor": "Honig, Pollen und weiße Blüten, weiche Süße, leichter Körper und leichte Bitterkeit der Staubblätter.",
+    "pairing": "Passt zu leichten Desserts, Obst und mildem Käse. Stark gewürztes Essen überdeckt den Blütenduft.",
+    "brewTip": "85 °C für 3 Minuten. Zu heißes Wasser oder zu langes Ziehen bringt Bitterkeit. In einer Glaskanne sieht man die Blüten sich öffnen.",
+    "keep": "Verschlossen, kühl und trocken lagern; der Duft verfliegt leicht. Enthält Koffein: Empfindliche, Schwangere und Stillende sollten Fachleute fragen.",
+    "keywords": "Teeblüte Camellia Koffein"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Der Name für die feinste Güte der Weißen Pfingstrose: eine große, pralle Knospe des frühen Frühlings mit einem kleinen Blatt, das sich gerade zu öffnen beginnt.",

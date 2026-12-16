@@ -5088,6 +5088,22 @@ window.TEAFaiDataEs = (function () {
     "keep": "Guárdelo fresco, seco y sin olores en envoltorio transpirable. Al comprar, revise tipo crudo/maduro y almacenamiento, no solo el pueblo.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Flor de té",
+    "oneLine": "Flores secas de la planta del té infusionadas — aroma a miel y polen, dulzor suave y un poco de cafeína.",
+    "oxidation": "Sin oxidar · poca cafeína",
+    "ratioNote": "2–3 g en 200 ml",
+    "rounds": "2–3 infusiones",
+    "steepBasis": "85 °C durante 3 minutos, y otros 3 la segunda vez.",
+    "origin": "La planta del té es originaria del suroeste de China y regiones vecinas; sus flores otoñales se recogen en zonas tealeras y se secan.",
+    "process": "Las flores recogidas en otoño se marchitan brevemente y se secan con suavidad para conservar pétalos y estambres.",
+    "story": "Los jardines de té se gestionan para las hojas, así que las flores pasaron inadvertidas y a menudo se retiran los capullos. Aun así, las flores secas se han infusionado localmente y hoy se venden como un té propio.",
+    "flavor": "Miel, polen y flores blancas, dulzor suave, cuerpo ligero y leve amargor de los estambres.",
+    "pairing": "Va bien con postres ligeros, fruta y queso suave. La comida muy picante tapa el aroma floral.",
+    "brewTip": "85 °C durante 3 minutos. El agua demasiado caliente o una infusión larga acentúa el amargor. En tetera de cristal se ven abrir las flores.",
+    "keep": "Guardar cerrado, fresco y seco; el aroma se pierde con facilidad. Contiene cafeína: personas sensibles, embarazadas o en lactancia deben consultar a un profesional.",
+    "keywords": "flor de té camellia cafeína"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "El nombre del grado más fino de la Peonía Blanca: un brote grande y carnoso de principios de primavera con una hojita que apenas empieza a abrirse.",
