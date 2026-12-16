@@ -3784,6 +3784,22 @@ window.TEAFaiDataSv = (function () {
     "keep": "Förvara svalt, torrt och luktfritt i andningsbar förpackning. Vid köp, kontrollera rå/mogen och lagring, inte bara bynamnet.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Teblomma",
+    "oneLine": "Torkade blommor från teplantan bryggda som te — honungs- och pollendoft, mild sötma och lite koffein.",
+    "oxidation": "Ooxiderad · lite koffein",
+    "ratioNote": "2–3 g till 200 ml",
+    "rounds": "2–3 bryggningar",
+    "steepBasis": "85 °C i 3 minuter, sedan 3 minuter igen.",
+    "origin": "Teplantan kommer från sydvästra Kina och grannregioner; dess höstblommor plockas i teområden och torkas.",
+    "process": "Blommor plockade på hösten vissnas kort och torkas varsamt så att kronblad och ståndare behåller formen.",
+    "story": "Teträdgårdar sköts för bladen, så blommorna förbiseddes länge och knoppar tas ofta bort. Torkade blommor har ändå bryggts lokalt och säljs i dag som ett eget te.",
+    "flavor": "Honung, pollen och vita blommor, mjuk sötma, lätt kropp och svag bitterhet från ståndarna.",
+    "pairing": "Passar till lätta desserter, frukt och mild ost. Starkt kryddad mat täcker blomdoften.",
+    "brewTip": "85 °C i 3 minuter. För varmt vatten eller för lång bryggning ger bitterhet. I en glaskanna syns blommorna öppna sig.",
+    "keep": "Förvara slutet, svalt och torrt; doften försvinner lätt. Innehåller koffein: känsliga, gravida och ammande bör fråga en fackperson.",
+    "keywords": "teblomma kamelia koffein"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Namnet på den finaste graden av White Peony: en stor, fyllig knopp från tidig vår med ett litet blad som just börjar öppna sig.",

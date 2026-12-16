@@ -3832,6 +3832,22 @@ window.TEAFaiDataPt = (function () {
     "keep": "Guarde fresco, seco e sem odores em embalagem respirável. Ao comprar, verifique cru/maduro e armazenamento, não só a aldeia.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Flor de Chá",
+    "oneLine": "Flores secas da planta do chá infusionadas como chá — aroma de mel e pólen, doçura suave e um pouco de cafeína.",
+    "oxidation": "Não oxidado · pouca cafeína",
+    "ratioNote": "2–3 g para 200 ml",
+    "rounds": "2–3 infusões",
+    "steepBasis": "85 °C por 3 minutos, depois mais 3 minutos.",
+    "origin": "A planta do chá é nativa do sudoeste da China e regiões vizinhas; suas flores de outono são colhidas em áreas de chá e secas.",
+    "process": "As flores colhidas no outono são murchadas brevemente e secas com delicadeza para pétalas e estames manterem a forma.",
+    "story": "Os jardins de chá são geridos para as folhas, por isso as flores foram muito tempo ignoradas e os botões muitas vezes removidos. Mesmo assim, flores secas eram infusionadas localmente e hoje são vendidas como um chá próprio.",
+    "flavor": "Mel, pólen e flores brancas, doçura suave, corpo leve e leve amargor dos estames.",
+    "pairing": "Combina com sobremesas leves, frutas e queijo suave. Comida muito picante cobre o aroma floral.",
+    "brewTip": "85 °C por 3 minutos. Água quente demais ou infusão longa acentua o amargor. Em bule de vidro veem-se as flores abrir.",
+    "keep": "Guardar fechado, fresco e seco; o aroma dissipa-se facilmente. Contém cafeína: pessoas sensíveis, grávidas ou a amamentar devem consultar um profissional.",
+    "keywords": "flor de chá camellia cafeína"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "O nome da melhor classificação da Peônia Branca: um broto grande e carnudo do início da primavera com uma folha pequena começando a abrir.",
