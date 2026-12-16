@@ -2208,7 +2208,7 @@ window.TEAFaiDataFi = (function () {
       "keep": "Suljettuna ja kuivana."
     },
     "blend-moroccan-mint": {
-      "name": "Maghrebin minttutee",
+      "name": "Maghreb (marokkolainen minttu)",
       "oneLine": "Maghrebin minttutee, kiinalainen gunpowder kaadettuna korkealta tuoreella mintulla ja sokerilla — viileää minttua syvän makeuden päällä, virkistävänä kuumanakin.",
       "oxidation": "noin 5% (vihreä pohja)",
       "ratioNote": "4 g / 200 ml; kourallinen minttua ja sokeria maun mukaan",
