@@ -1,4 +1,4 @@
-/* 차 문화 글 30편 — 나라별 다례 · 다구 입문 · 차 상식 */
+/* 차 문화 글 31편 — 나라별 다례 · 다구 입문 · 차 상식 */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -20413,6 +20413,619 @@ window.TEAFaiCulture = [
   "tur": "Bir Çay Fuarının Keyfini Çıkarmak — Tadımdan Satın Almaya",
   "vi": "Thưởng thức hội chợ trà — Từ nếm thử đến mua sắm",
   "zh-CN": "逛茶博会的方法——从品饮到购买"
+ }
+},
+{
+ "body": {
+  "ar": [
+   {
+    "h": "الاسم والأصول",
+    "p": "الكومبوتشا ليست شايًا يُحضَّر من الأوراق للشرب الفوري، بل شاي أسود أو أخضر محلّى تخمّره مزرعة تكافلية من الخمائر وبكتيريا حمض الخليك. وغالبًا ما يُوضع أصلها في شمال شرق الصين أو حول بحر بوهاي، غير أن الوثائق المبكرة أضعف من أن تسمح بتحديد تاريخ. والأقوال بأنها كانت تُشرب نحو عام 220 قبل الميلاد يُفضَّل قراءتها بوصفها تقليدًا لاحقًا تكرر في الروايات العامة، لا بداية موثقة. أما التسلسل الأوضح فهو ظهورها في الكتابات الأوروبية بحلول منتصف القرن التاسع عشر، وانتشارها عبر روسيا وأوروبا الشرقية وألمانيا في أوائل القرن العشرين، ورواج تحضيرها منزليًا في اليابان بعد صدور كتاب شعبي عام 1974. واليوم تتعايش المنتجات المعبأة في زجاجات والتخمير المنزلي، وتُعرِّف سلالة المزرعة وطريقة الإنتاج المنتج أكثر مما يفعل أي مكان أصل واحد. وكثيرًا ما يُقال إن الاسم اختلط بالكومبو-تشا الياباني، وهو شاي عشب البحر؛ أما قصة أن طبيبًا يدعى كومبو قدّم الشاي إلى إمبراطور ياباني عام 414 ميلادية فينبغي قراءتها بوصفها تقليدًا لا تاريخًا موثقًا."
+   },
+   {
+    "h": "بيئة التخمير",
+    "p": "بالنسبة إلى الكومبوتشا، تعمل بيئة التخمير بصورة أكثر مباشرة من تربة حديقة الشاي وخصائصها. فأصل الشاي الأساسي ودرجته، وكمية السكر، وطبيعة الماء، والتركيب الميكروبي للمزرعة تشكّل أساس النكهة. ويعرّض فم الوعاء الواسع سطحًا أكبر للأكسجين، فيشجع بكتيريا حمض الخليك ويعمّق الحموضة بسرعة أكبر، بينما تسرّع درجات الحرارة الأعلى أيض الخمائر والبكتيريا معًا. أما الغشاء السليلوزي الذي يتكوّن على السطح فهو بنية تصنعها المزرعة؛ ولا يضمن سمكه وحده الجودة. وفي تخمير ثانٍ بالفاكهة أو الزنجبيل، يخلق أصل المكوّن المضاف ومحتواه من السكر طبقة أخرى. ولذلك يمكن لمنتجات تحمل الاسم نفسه أن تسلك اتجاهات نكهة مختلفة تمامًا بحسب ظروف غرفة التخمير."
+   },
+   {
+    "h": "الرائحة والطعم",
+    "p": "تبدأ الكومبوتشا المخمّرة جيدًا بحموضة تذكّر بخل التفاح، تليها الحلاوة المتبقية ورائحة الشاي الأساسي، بينما يلسع ثاني أكسيد الكربون الفم بخفة. وتميل قاعدة الشاي الأسود إلى إعطاء لون أعمق وانطباع أكثر استدارة، بينما تكون قاعدة الشاي الأخضر أكثر صفاءً وعشبية. وعند إضافة الفاكهة أو الزنجبيل ينتقل مركز الرائحة نحو ذلك المكوّن، ولذلك من الأفضل الحكم أولًا على توازن التخمير الأساسي. فإذا لم يتبقَّ سوى حموضة خل حادة، أو إذا خيّمت الحلاوة بثقل فوقها، فقد مال التخمير أكثر من اللازم في اتجاه واحد. أما العفن المرئي أو الرائحة المتعفنة فليسا أمرًا يُحكم عليه بالتذوق؛ وينبغي التخلص من مثل هذه الدفعة."
+   },
+   {
+    "h": "كيمياء التخمير",
+    "p": "يجمع تخمير الكومبوتشا مرحلتين من الأيض. فتقسم الخمائر السكروز إلى غلوكوز وفركتوز وتحوّلهما إلى إيثانول وثاني أكسيد الكربون؛ ثم تؤكسد بكتيريا حمض الخليك وبكتيريا أخرى الإيثانول إلى أحماض عضوية مثل حمض الخليك وحمض الغلوكونيك. ومع تراكم الأحماض تصبح البيئة أكثر حموضة وتنظّم كلًّا من إيقاع التخمير والمجتمع الميكروبي. ويبقى بعض الكافيين والبوليفينولات من الشاي الأساسي بعد التخمير، لكن كمياتهما تعتمد على المادة الخام والتخفيف. وقد تحتوي المنتجات التجارية على كمية صغيرة من الكحول، وإذا استمر التخمير بعد التعبئة في الزجاجات فقد تتغير الغازية والحموضة وتركيز الكحول جميعًا."
+   },
+   {
+    "h": "التحضير والتقديم والحفظ",
+    "p": "يُبرَّد الشاي الأسود أو الأخضر المحلّى، ويُلقَّح بالمزرعة والسائل البادئ، ويُغطّى بحيث يمر الهواء، ويُخمَّر لعدة أيام. وبمجرد توازن الحموضة والحلاوة يُعبَّأ في زجاجات، أحيانًا مع الفاكهة أو الزنجبيل من أجل تخمير ثانٍ يبني الغازية. وتقاسم المزرعة مع الجيران حتى يستطيع كل منزل مواصلة تخميره الخاص جزء من ثقافة الكومبوتشا، وتنتج المكونات نفسها نكهات مختلفة قليلًا من منزل إلى آخر. تُقدَّم باردة عند 4–8 درجات مئوية وتُفتح الزجاجة ببطء حتى لا تندفع الغازية إلى الخارج؛ وتُحفظ في الثلاجة وتُشرب بعد الفتح بوقت قصير، لأن تركها دافئة يجعل التخمير يستمر وتزداد الحموضة والفوران. ويناسبها الطعام الغني والأطباق الحارة والسلطات، إذ تغسل الحموضة والفوران الدهن. وبوصفها مشروبًا مخمّرًا قد تحتوي على أثر من الكحول، ولذلك يحسن بالأطفال والنساء الحوامل التحقق من الملصق."
+   }
+  ],
+  "da": [
+   {
+    "h": "Navn og oprindelse",
+    "p": "Kombucha er ikke en te brygget af blade til øjeblikkelig drikning, men sødet sort eller grøn te fermenteret af en symbiotisk kultur af gær og eddikesyrebakterier. Dens oprindelse placeres ofte i det nordøstlige Kina eller omkring Bohaihavet, men tidlig dokumentation er for sparsom til at fastslå en dato. Påstande om, at den blev drukket omkring 220 f.Kr., bør bedst læses som en senere tradition, der gentages i generelle fremstillinger, snarere end som en dokumenteret begyndelse. Den klarere rækkefølge er dens fremkomst i europæiske skrifter i midten af det nittende århundrede, dens spredning gennem Rusland, Østeuropa og Tyskland i begyndelsen af det tyvende århundrede og en japansk mode med hjemmebrygning, efter at en populær bog udkom i 1974. I dag eksisterer flaskeprodukter og hjemmefermentering side om side, og kulturens afstamning og produktionsmetoden definerer et produkt mere end noget enkelt oprindelsessted. Navnet siges ofte at være blevet forvekslet med japansk kombu-cha, tangte; en historie om, at en læge ved navn Kombu præsenterede te for en japansk kejser i 414 e.Kr., bør læses som tradition, ikke dokumenteret historie."
+   },
+   {
+    "h": "Fermenteringsmiljøet",
+    "p": "For kombucha virker fermenteringsmiljøet mere direkte end en tehaves terroir. Oprindelsen og kvaliteten af basisteen, mængden af sukker, vandets karakter og kulturens mikrobielle sammensætning danner grundlaget for smagen. En bred beholderåbning udsætter mere overflade for ilt, hvilket fremmer eddikesyrebakterier og fordyber syrligheden hurtigere, mens varmere temperaturer fremskynder stofskiftet hos både gær og bakterier. Celluloseskindet, der dannes på overfladen, er en struktur skabt af kulturen; dets tykkelse alene garanterer ikke kvaliteten. Ved en anden fermentering med frugt eller ingefær skaber oprindelsen og sukkerindholdet i den tilsatte ingrediens endnu et lag. Produkter med samme navn kan derfor bevæge sig i ret forskellige smagsretninger alt efter forholdene i fermenteringsrummet."
+   },
+   {
+    "h": "Duft og smag",
+    "p": "Velfermenteret kombucha begynder med en syrlighed, der minder om æbleeddike, efterfulgt af resterende sødme og duften af basisteen, mens kuldioxid prikker let i munden. En sort tebase giver typisk en dybere farve og rundere fornemmelse, mens en grøn tebase er klarere og mere græsagtig. Når der tilsættes frugt eller ingefær, flytter duftens centrum sig mod den ingrediens, så det er bedst først at bedømme balancen i den primære fermentering. Hvis kun en skarp eddikesyrlighed er tilbage, eller hvis sødmen ligger tungt over den, har fermenteringen hældet for langt til én side. Synlig mug eller en rådden lugt er ikke et spørgsmål om smagsbedømmelse; en sådan portion bør kasseres."
+   },
+   {
+    "h": "Fermenteringens kemi",
+    "p": "Kombuchafermentering forbinder to stofskiftestadier. Gær spalter sakkarose til glukose og fruktose og omdanner dem til ethanol og kuldioxid; eddikesyre- og andre bakterier oxiderer derefter ethanolen til organiske syrer som eddikesyre og glukonsyre. Efterhånden som syrer ophobes, bliver miljøet mere surt og regulerer både fermenteringens tempo og det mikrobielle samfund. Noget koffein og polyfenoler fra basisteen forbliver efter fermenteringen, men deres mængder afhænger af råmaterialet og fortyndingen. Kommercielle produkter kan indeholde en lille mængde alkohol, og hvis fermenteringen fortsætter efter aftapning på flaske, kan kulsyre, syrlighed og alkoholkoncentration alle ændre sig."
+   },
+   {
+    "h": "Fremstilling, servering og opbevaring",
+    "p": "Sødet sort eller grøn te afkøles, podes med kulturen og startvæske, dækkes til, så luft kan passere, og fermenteres i flere dage. Når syrlighed og sødme er i balance, tappes den på flaske, undertiden med frugt eller ingefær til en anden fermentering, der opbygger kulsyre. At dele kulturen med naboer, så hver husstand kan fortsætte sin egen fermentering, er en del af kombuchakulturen, og de samme ingredienser giver lidt forskellige smage fra hus til hus. Server kold ved 4–8 °C og åbn flasken langsomt, så kulsyren ikke strømmer ud; opbevar på køl og drik snart efter åbning, for hvis den står varmt, fortsætter fermenteringen, og syrlighed og brus øges. Rig mad, krydrede retter og salater passer godt til den, da syrligheden og brusen skyller fedt væk. Som fermenteret drik kan den indeholde et spor af alkohol, så børn og gravide kvinder gør klogt i at kontrollere etiketten."
+   }
+  ],
+  "de": [
+   {
+    "h": "Name und Ursprünge",
+    "p": "Kombucha ist kein Tee, der aus Blättern zum sofortigen Trinken aufgebrüht wird, sondern gesüßter schwarzer oder grüner Tee, der von einer symbiotischen Kultur aus Hefen und Essigsäurebakterien fermentiert wird. Ihr Ursprung wird oft im Nordosten Chinas oder rund um das Bohai-Meer verortet, doch die frühe Dokumentation ist zu dünn, um ein Datum festzulegen. Behauptungen, sie sei um 220 v. Chr. getrunken worden, sind eher als spätere Tradition zu lesen, die in allgemeinen Darstellungen wiederholt wird, denn als dokumentierter Anfang. Die klarere Abfolge ist ihr Auftauchen in europäischen Schriften bis zur Mitte des 19. Jahrhunderts, ihre Verbreitung durch Russland, Osteuropa und Deutschland im frühen 20. Jahrhundert und eine japanische Mode der Herstellung zu Hause, nachdem 1974 ein populäres Buch erschien. Heute bestehen abgefüllte Produkte und häusliche Fermentation nebeneinander, und die Abstammungslinie der Kultur und die Produktionsmethode definieren ein Produkt mehr als jeder einzelne Ursprungsort. Der Name soll oft mit dem japanischen Kombu-cha, Kelp-Tee, verwechselt worden sein; eine Geschichte, wonach ein Arzt namens Kombu im Jahr 414 n. Chr. einem japanischen Kaiser Tee präsentierte, sollte als Überlieferung gelesen werden, nicht als dokumentierte Geschichte."
+   },
+   {
+    "h": "Die Fermentationsumgebung",
+    "p": "Bei Kombucha wirkt die Fermentationsumgebung unmittelbarer als das Terroir eines Teegartens. Herkunft und Qualität des Basistees, die Zuckermenge, der Charakter des Wassers und die mikrobielle Zusammensetzung der Kultur bilden die Grundlage des Geschmacks. Eine weite Gefäßöffnung setzt mehr Oberfläche dem Sauerstoff aus, fördert Essigsäurebakterien und vertieft die Säure schneller, während wärmere Temperaturen den Stoffwechsel sowohl der Hefen als auch der Bakterien beschleunigen. Die Zellulosehaut, die sich an der Oberfläche bildet, ist eine von der Kultur geschaffene Struktur; ihre Dicke allein garantiert keine Qualität. Bei einer zweiten Fermentation mit Frucht oder Ingwer schaffen Herkunft und Zuckergehalt der hinzugefügten Zutat eine weitere Schicht. Produkte mit demselben Namen können sich daher je nach den Bedingungen des Fermentationsraums in recht unterschiedliche Geschmacksrichtungen bewegen."
+   },
+   {
+    "h": "Aroma und Geschmack",
+    "p": "Gut fermentierte Kombucha beginnt mit einer Säure, die an Apfelessig erinnert, gefolgt von restlicher Süße und dem Aroma des Basistees, während Kohlendioxid leicht im Mund prickelt. Eine Schwarztee-Basis neigt dazu, eine tiefere Farbe und einen runderen Eindruck zu geben, wohingegen eine Grüntee-Basis klarer und grasiger ist. Wird Frucht oder Ingwer hinzugefügt, verlagert sich das Zentrum des Aromas zu dieser Zutat hin, sodass es am besten ist, zuerst das Gleichgewicht der primären Fermentation zu beurteilen. Bleibt nur eine scharfe Essigsäure zurück oder liegt Süße schwer darüber, ist die Fermentation zu weit in eine Richtung geneigt. Sichtbarer Schimmel oder ein fauliger Geruch ist keine Frage der Verkostungsbeurteilung; eine solche Charge sollte verworfen werden."
+   },
+   {
+    "h": "Die Chemie der Fermentation",
+    "p": "Die Kombucha-Fermentation verbindet zwei Stoffwechselstufen. Hefen spalten Saccharose in Glukose und Fruktose und wandeln sie in Ethanol und Kohlendioxid um; Essigsäure- und andere Bakterien oxidieren das Ethanol dann zu organischen Säuren wie Essig- und Gluconsäure. Während sich Säuren ansammeln, wird die Umgebung saurer und reguliert sowohl das Tempo der Fermentation als auch die mikrobielle Gemeinschaft. Ein Teil des Koffeins und der Polyphenole aus dem Basistee bleibt nach der Fermentation erhalten, ihre Mengen hängen jedoch vom Rohmaterial und der Verdünnung ab. Kommerzielle Produkte können eine kleine Menge Alkohol enthalten, und wenn die Fermentation nach der Abfüllung weitergeht, können Kohlensäuregehalt, Säure und Alkoholkonzentration sich alle verändern."
+   },
+   {
+    "h": "Herstellung, Servieren und Aufbewahrung",
+    "p": "Gesüßter schwarzer oder grüner Tee wird abgekühlt, mit der Kultur und Starterflüssigkeit beimpft, so abgedeckt, dass Luft passieren kann, und mehrere Tage fermentiert. Sobald Säure und Süße im Gleichgewicht sind, wird das Getränk abgefüllt, manchmal mit Frucht oder Ingwer für eine zweite Fermentation, die Kohlensäure aufbaut. Die Kultur mit Nachbarn zu teilen, damit jeder Haushalt seine eigene Fermentation fortsetzen kann, ist Teil der Kombucha-Kultur, und dieselben Zutaten ergeben von Haus zu Haus leicht unterschiedliche Geschmacksrichtungen. Servieren Sie sie kalt bei 4–8 °C und öffnen Sie die Flasche langsam, damit die Kohlensäure nicht herausstürzt; bewahren Sie sie gekühlt auf und trinken Sie sie bald nach dem Öffnen, denn warm stehen gelassen geht die Fermentation weiter und Säure und Sprudeln nehmen zu. Reichhaltiges Essen, würzige Gerichte und Salate passen gut dazu, da Säuerlichkeit und Sprudeln Fett wegspülen. Als fermentiertes Getränk kann sie eine Spur Alkohol enthalten, sodass Kinder und schwangere Frauen gut daran tun, das Etikett zu prüfen."
+   }
+  ],
+  "en": [
+   {
+    "h": "Name and origins",
+    "p": "Kombucha is not a tea brewed from leaves for immediate drinking, but sweetened black or green tea fermented by a symbiotic culture of yeasts and acetic-acid bacteria. Its origin is often placed in north-eastern China or around the Bohai Sea, yet early documentation is too thin to fix a date. Claims that it was drunk around 220 BCE are best read as a later tradition repeated in general accounts rather than as a documented beginning. The clearer sequence is its appearance in European writing by the mid-nineteenth century, its spread through Russia, eastern Europe and Germany in the early twentieth century, and a Japanese home-brewing fashion after a popular book appeared in 1974. Today bottled products and home fermentation coexist, and the lineage of the culture and the method of production define a product more than any single place of origin. The name is often said to have been confused with Japanese kombu-cha, kelp tea; a story that a physician named Kombu presented tea to a Japanese emperor in 414 CE should be read as tradition, not documented history."
+   },
+   {
+    "h": "The fermentation environment",
+    "p": "For kombucha, the fermentation environment acts more directly than the terroir of a tea garden. The origin and grade of the base tea, the amount of sugar, the character of the water and the microbial composition of the culture form the foundation of flavour. A wide vessel mouth exposes more surface to oxygen, encouraging acetic-acid bacteria and deepening acidity more quickly, while warmer temperatures speed the metabolism of both yeasts and bacteria. The cellulose pellicle that forms on the surface is a structure made by the culture; its thickness alone does not guarantee quality. In a second fermentation with fruit or ginger, the origin and sugar content of the added ingredient create another layer. Products with the same name can therefore move in quite different flavour directions according to the conditions of the fermentation room."
+   },
+   {
+    "h": "Aroma and taste",
+    "p": "Well-fermented kombucha begins with an acidity reminiscent of apple vinegar, followed by residual sweetness and the aroma of the base tea, while carbon dioxide lightly prickles the mouth. A black-tea base tends to give a deeper colour and rounder impression, whereas a green-tea base is clearer and more grassy. When fruit or ginger is added, the centre of aroma shifts toward that ingredient, so it is best to judge the balance of the primary fermentation first. If only a sharp vinegar acidity remains, or if sweetness sits heavily over it, fermentation has leaned too far in one direction. Visible mould or a putrid smell is not a matter for tasting judgement; such a batch should be discarded."
+   },
+   {
+    "h": "The chemistry of fermentation",
+    "p": "Kombucha fermentation joins two stages of metabolism. Yeasts split sucrose into glucose and fructose and convert them into ethanol and carbon dioxide; acetic-acid and other bacteria then oxidise the ethanol into organic acids such as acetic and gluconic acid. As acids accumulate, the environment becomes more acidic and regulates both the pace of fermentation and the microbial community. Some caffeine and polyphenols from the base tea remain after fermentation, but their amounts depend on the raw material and dilution. Commercial products may contain a small amount of alcohol, and if fermentation continues after bottling, carbonation, acidity and alcohol concentration can all change."
+   },
+   {
+    "h": "Making, serving and keeping",
+    "p": "Sweetened black or green tea is cooled, inoculated with the culture and starter liquid, covered so air can pass, and fermented for several days. Once acidity and sweetness are balanced it is bottled, sometimes with fruit or ginger for a second fermentation that builds carbonation. Sharing the culture with neighbours so each household can continue its own fermentation is part of kombucha culture, and the same ingredients yield slightly different flavours from house to house. Serve cold at 4–8 °C and open the bottle slowly so carbonation does not rush out; keep refrigerated and drink soon after opening, because left warm, fermentation continues and acidity and fizz increase. Rich food, spicy dishes and salads suit it well, as the tartness and fizz rinse away fat. As a fermented drink it may hold a trace of alcohol, so children and pregnant women do well to check the label."
+   }
+  ],
+  "es": [
+   {
+    "h": "Nombre y orígenes",
+    "p": "La kombucha no es un té preparado con hojas para beberlo de inmediato, sino té negro o verde endulzado fermentado por un cultivo simbiótico de levaduras y bacterias acéticas. Su origen suele situarse en el noreste de China o en torno al mar de Bohai, pero la documentación temprana es demasiado escasa para fijar una fecha. Las afirmaciones de que se bebía hacia el 220 a. C. deben leerse más bien como una tradición posterior repetida en los relatos generales que como un comienzo documentado. La secuencia más clara es su aparición en escritos europeos hacia mediados del siglo XIX, su difusión por Rusia, Europa oriental y Alemania a principios del siglo XX, y una moda de elaboración casera en Japón tras la aparición de un libro popular en 1974. Hoy coexisten los productos embotellados y la fermentación doméstica, y el linaje del cultivo y el método de producción definen un producto más que cualquier lugar de origen único. A menudo se dice que el nombre se confundió con el kombu-cha japonés, el té de algas kelp; la historia de que un médico llamado Kombu presentó té a un emperador japonés en el año 414 d. C. debe leerse como tradición, no como historia documentada."
+   },
+   {
+    "h": "El entorno de fermentación",
+    "p": "Para la kombucha, el entorno de fermentación actúa de forma más directa que el terruño de un jardín de té. El origen y la calidad del té base, la cantidad de azúcar, el carácter del agua y la composición microbiana del cultivo forman la base del sabor. La boca ancha de un recipiente expone más superficie al oxígeno, lo que favorece a las bacterias acéticas y profundiza la acidez más rápidamente, mientras que las temperaturas más cálidas aceleran el metabolismo tanto de las levaduras como de las bacterias. La película de celulosa que se forma en la superficie es una estructura creada por el cultivo; su grosor por sí solo no garantiza la calidad. En una segunda fermentación con fruta o jengibre, el origen y el contenido de azúcar del ingrediente añadido crean otra capa. Por ello, productos con el mismo nombre pueden tomar direcciones de sabor bastante diferentes según las condiciones de la sala de fermentación."
+   },
+   {
+    "h": "Aroma y sabor",
+    "p": "Una kombucha bien fermentada comienza con una acidez que recuerda al vinagre de manzana, seguida del dulzor residual y el aroma del té base, mientras el dióxido de carbono pica ligeramente en la boca. Una base de té negro tiende a dar un color más profundo y una impresión más redonda, mientras que una base de té verde es más clara y herbácea. Cuando se añade fruta o jengibre, el centro del aroma se desplaza hacia ese ingrediente, por lo que conviene juzgar primero el equilibrio de la fermentación primaria. Si solo queda una acidez punzante de vinagre, o si el dulzor se impone pesadamente sobre ella, la fermentación se ha inclinado demasiado en una dirección. El moho visible o un olor pútrido no son materia de juicio gustativo; un lote así debe desecharse."
+   },
+   {
+    "h": "La química de la fermentación",
+    "p": "La fermentación de la kombucha une dos etapas del metabolismo. Las levaduras dividen la sacarosa en glucosa y fructosa y las convierten en etanol y dióxido de carbono; las bacterias acéticas y otras bacterias oxidan después el etanol en ácidos orgánicos como el acético y el glucónico. A medida que los ácidos se acumulan, el entorno se vuelve más ácido y regula tanto el ritmo de la fermentación como la comunidad microbiana. Parte de la cafeína y los polifenoles del té base permanecen tras la fermentación, pero sus cantidades dependen de la materia prima y la dilución. Los productos comerciales pueden contener una pequeña cantidad de alcohol, y si la fermentación continúa después del embotellado, la carbonatación, la acidez y la concentración de alcohol pueden cambiar."
+   },
+   {
+    "h": "Elaboración, servicio y conservación",
+    "p": "El té negro o verde endulzado se enfría, se inocula con el cultivo y el líquido iniciador, se cubre de modo que pueda pasar el aire y se fermenta durante varios días. Una vez equilibradas la acidez y el dulzor, se embotella, a veces con fruta o jengibre para una segunda fermentación que genera carbonatación. Compartir el cultivo con los vecinos para que cada hogar pueda continuar su propia fermentación forma parte de la cultura de la kombucha, y los mismos ingredientes producen sabores ligeramente distintos de casa en casa. Sírvala fría, a 4–8 °C, y abra la botella lentamente para que la carbonatación no salga de golpe; manténgala refrigerada y bébala pronto tras abrirla, porque si se deja en un lugar cálido la fermentación continúa y aumentan la acidez y la efervescencia. Los alimentos ricos, los platos picantes y las ensaladas le sientan bien, ya que la acidez y la efervescencia arrastran la grasa. Como bebida fermentada puede contener una traza de alcohol, por lo que a los niños y a las mujeres embarazadas les conviene revisar la etiqueta."
+   }
+  ],
+  "fi": [
+   {
+    "h": "Nimi ja alkuperä",
+    "p": "Kombucha ei ole lehdistä välitöntä juomista varten haudutettua teetä, vaan makeutettua mustaa tai vihreää teetä, jonka hiivojen ja etikkahappobakteerien symbioottinen viljelmä on fermentoinut. Sen alkuperä sijoitetaan usein Koillis-Kiinaan tai Bohainmeren ympäristöön, mutta varhainen dokumentaatio on liian niukkaa päivämäärän vahvistamiseksi. Väitteet, että sitä juotiin noin vuonna 220 eaa., on parasta lukea myöhempänä perinteenä, jota toistetaan yleisissä esityksissä, eikä dokumentoituna alkuna. Selkeämpi järjestys on sen ilmestyminen eurooppalaiseen kirjallisuuteen 1800-luvun puoliväliin mennessä, sen leviäminen Venäjän, Itä-Euroopan ja Saksan kautta 1900-luvun alussa sekä japanilainen kotivalmistusmuoti sen jälkeen, kun suosittu kirja ilmestyi vuonna 1974. Nykyään pullotetut tuotteet ja kotifermentointi elävät rinnakkain, ja viljelmän sukulinja ja tuotantomenetelmä määrittävät tuotteen enemmän kuin mikään yksittäinen alkuperäpaikka. Nimen sanotaan usein sekoittuneen japanilaiseen kombu-chaan, merileväteehen; tarina, jonka mukaan Kombu-niminen lääkäri esitteli teetä Japanin keisarille vuonna 414 jaa., tulisi lukea perinteenä, ei dokumentoituna historiana."
+   },
+   {
+    "h": "Fermentointiympäristö",
+    "p": "Kombuchassa fermentointiympäristö vaikuttaa suoremmin kuin teetarhan terroir. Pohjateen alkuperä ja laatu, sokerin määrä, veden luonne ja viljelmän mikrobikoostumus muodostavat maun perustan. Leveä astian suu altistaa enemmän pintaa hapelle, mikä edistää etikkahappobakteereja ja syventää happamuutta nopeammin, kun taas lämpimämmät lämpötilat nopeuttavat sekä hiivojen että bakteerien aineenvaihduntaa. Pinnalle muodostuva selluloosakalvo on viljelmän tekemä rakenne; sen paksuus yksin ei takaa laatua. Toisessa fermentoinnissa hedelmän tai inkiväärin kanssa lisätyn ainesosan alkuperä ja sokeripitoisuus luovat toisen kerroksen. Samannimiset tuotteet voivat siksi liikkua melko erilaisiin makusuuntiin fermentointihuoneen olosuhteiden mukaan."
+   },
+   {
+    "h": "Tuoksu ja maku",
+    "p": "Hyvin fermentoitu kombucha alkaa omenaviinietikkaa muistuttavalla happamuudella, jota seuraavat jäljelle jäänyt makeus ja pohjateen tuoksu, kun taas hiilidioksidi pistelee kevyesti suussa. Mustatee-pohja antaa yleensä syvemmän värin ja pyöreämmän vaikutelman, kun taas vihreätee-pohja on kirkkaampi ja ruohoisempi. Kun hedelmää tai inkivääriä lisätään, tuoksun keskus siirtyy kohti kyseistä ainesosaa, joten on parasta arvioida ensin ensisijaisen fermentoinnin tasapainoa. Jos jäljellä on vain terävä viinietikan happamuus tai jos makeus lepää raskaasti sen päällä, fermentointi on kallistunut liian pitkälle yhteen suuntaan. Näkyvä home tai mätä haju ei ole maisteluarvion asia; tällainen erä tulisi hävittää."
+   },
+   {
+    "h": "Fermentoinnin kemia",
+    "p": "Kombuchan fermentointi yhdistää kaksi aineenvaihdunnan vaihetta. Hiivat pilkkovat sakkaroosin glukoosiksi ja fruktoosiksi ja muuttavat ne etanoliksi ja hiilidioksidiksi; etikkahappo- ja muut bakteerit hapettavat sitten etanolin orgaanisiksi hapoiksi, kuten etikkahapoksi ja glukonihapoksi. Happojen kertyessä ympäristö muuttuu happamammaksi ja säätelee sekä fermentoinnin tahtia että mikrobiyhteisöä. Osa pohjateen kofeiinista ja polyfenoleista säilyy fermentoinnin jälkeen, mutta niiden määrät riippuvat raaka-aineesta ja laimennuksesta. Kaupalliset tuotteet voivat sisältää pienen määrän alkoholia, ja jos fermentointi jatkuu pullotuksen jälkeen, hiilihappoisuus, happamuus ja alkoholipitoisuus voivat kaikki muuttua."
+   },
+   {
+    "h": "Valmistus, tarjoilu ja säilytys",
+    "p": "Makeutettu musta tai vihreä tee jäähdytetään, siihen lisätään viljelmä ja aloitusneste, se peitetään niin, että ilma pääsee kulkemaan, ja fermentoidaan useita päiviä. Kun happamuus ja makeus ovat tasapainossa, se pullotetaan, joskus hedelmän tai inkiväärin kanssa toista fermentointia varten, joka rakentaa hiilihappoisuutta. Viljelmän jakaminen naapureiden kanssa, jotta jokainen kotitalous voi jatkaa omaa fermentointiaan, on osa kombuchakulttuuria, ja samat ainesosat tuottavat hieman erilaisia makuja talosta toiseen. Tarjoile kylmänä 4–8 °C:ssa ja avaa pullo hitaasti, jotta hiilihappo ei ryöppyä ulos; säilytä jääkaapissa ja juo pian avaamisen jälkeen, sillä lämpimässä fermentointi jatkuu ja happamuus ja kupliminen lisääntyvät. Runsas ruoka, mausteiset ruoat ja salaatit sopivat hyvin sen kanssa, sillä kirpeys ja kupliminen huuhtelevat rasvaa pois. Fermentoituna juomana se voi sisältää häivähdyksen alkoholia, joten lasten ja raskaana olevien naisten kannattaa tarkistaa etiketti."
+   }
+  ],
+  "fr": [
+   {
+    "h": "Nom et origines",
+    "p": "Le kombucha n'est pas un thé infusé à partir de feuilles pour être bu immédiatement, mais du thé noir ou vert sucré fermenté par une culture symbiotique de levures et de bactéries acétiques. Son origine est souvent située dans le nord-est de la Chine ou autour de la mer de Bohai, mais la documentation ancienne est trop mince pour fixer une date. Les affirmations selon lesquelles il aurait été bu vers 220 av. J.-C. doivent plutôt être lues comme une tradition ultérieure répétée dans les récits généraux que comme un début documenté. La séquence la plus claire est son apparition dans les écrits européens vers le milieu du XIXe siècle, sa diffusion en Russie, en Europe de l'Est et en Allemagne au début du XXe siècle, et une mode de fabrication maison au Japon après la parution d'un livre populaire en 1974. Aujourd'hui, produits embouteillés et fermentation domestique coexistent, et la lignée de la culture ainsi que la méthode de production définissent un produit davantage qu'un lieu d'origine unique. On dit souvent que le nom a été confondu avec le kombu-cha japonais, le thé d'algues kelp ; l'histoire selon laquelle un médecin nommé Kombu aurait présenté du thé à un empereur japonais en 414 apr. J.-C. doit être lue comme une tradition, et non comme une histoire documentée."
+   },
+   {
+    "h": "L'environnement de fermentation",
+    "p": "Pour le kombucha, l'environnement de fermentation agit plus directement que le terroir d'un jardin de thé. L'origine et la qualité du thé de base, la quantité de sucre, le caractère de l'eau et la composition microbienne de la culture forment le fondement de la saveur. L'ouverture large d'un récipient expose davantage de surface à l'oxygène, ce qui favorise les bactéries acétiques et approfondit l'acidité plus rapidement, tandis que des températures plus chaudes accélèrent le métabolisme des levures comme des bactéries. La pellicule de cellulose qui se forme à la surface est une structure créée par la culture ; son épaisseur seule ne garantit pas la qualité. Lors d'une seconde fermentation avec des fruits ou du gingembre, l'origine et la teneur en sucre de l'ingrédient ajouté créent une autre couche. Des produits portant le même nom peuvent donc prendre des directions gustatives assez différentes selon les conditions de la pièce de fermentation."
+   },
+   {
+    "h": "Arôme et goût",
+    "p": "Un kombucha bien fermenté commence par une acidité rappelant le vinaigre de cidre, suivie de la douceur résiduelle et de l'arôme du thé de base, tandis que le dioxyde de carbone picote légèrement la bouche. Une base de thé noir tend à donner une couleur plus profonde et une impression plus ronde, tandis qu'une base de thé vert est plus claire et plus herbacée. Lorsque l'on ajoute des fruits ou du gingembre, le centre de l'arôme se déplace vers cet ingrédient, si bien qu'il vaut mieux juger d'abord l'équilibre de la fermentation primaire. S'il ne reste qu'une acidité de vinaigre tranchante, ou si la douceur la recouvre lourdement, la fermentation a penché trop loin dans une direction. Une moisissure visible ou une odeur putride ne relève pas du jugement gustatif ; un tel lot doit être jeté."
+   },
+   {
+    "h": "La chimie de la fermentation",
+    "p": "La fermentation du kombucha relie deux étapes du métabolisme. Les levures divisent le saccharose en glucose et en fructose et les convertissent en éthanol et en dioxyde de carbone ; les bactéries acétiques et d'autres bactéries oxydent ensuite l'éthanol en acides organiques tels que les acides acétique et gluconique. À mesure que les acides s'accumulent, l'environnement devient plus acide et régule à la fois le rythme de la fermentation et la communauté microbienne. Une partie de la caféine et des polyphénols du thé de base subsiste après la fermentation, mais leurs quantités dépendent de la matière première et de la dilution. Les produits commerciaux peuvent contenir une petite quantité d'alcool, et si la fermentation se poursuit après la mise en bouteille, la carbonatation, l'acidité et la concentration d'alcool peuvent toutes changer."
+   },
+   {
+    "h": "Fabrication, service et conservation",
+    "p": "Le thé noir ou vert sucré est refroidi, ensemencé avec la culture et le liquide de démarrage, couvert de façon à laisser passer l'air, puis fermenté pendant plusieurs jours. Une fois l'acidité et la douceur équilibrées, il est mis en bouteille, parfois avec des fruits ou du gingembre pour une seconde fermentation qui produit la carbonatation. Partager la culture avec ses voisins afin que chaque foyer puisse poursuivre sa propre fermentation fait partie de la culture du kombucha, et les mêmes ingrédients donnent des saveurs légèrement différentes d'une maison à l'autre. Servez-le froid, à 4–8 °C, et ouvrez la bouteille lentement afin que la carbonatation ne jaillisse pas ; conservez-le au réfrigérateur et buvez-le peu après l'ouverture, car laissé au chaud, la fermentation continue et l'acidité comme le pétillant augmentent. Les mets riches, les plats épicés et les salades lui conviennent bien, car l'acidité et le pétillant rincent le gras. En tant que boisson fermentée, il peut contenir une trace d'alcool ; les enfants et les femmes enceintes feront donc bien de vérifier l'étiquette."
+   }
+  ],
+  "hi": [
+   {
+    "h": "नाम और उत्पत्ति",
+    "p": "कोम्बुचा पत्तियों से बनाकर तुरंत पीने वाली चाय नहीं है, बल्कि मीठी काली या हरी चाय है जिसे यीस्ट और एसिटिक-अम्ल जीवाणुओं के सहजीवी कल्चर द्वारा किण्वित किया जाता है। इसकी उत्पत्ति अक्सर उत्तर-पूर्वी चीन या बोहाई सागर के आसपास मानी जाती है, फिर भी प्रारंभिक दस्तावेज़ इतने कम हैं कि कोई तिथि निश्चित नहीं की जा सकती। लगभग 220 ईसा पूर्व इसके पिए जाने के दावों को दस्तावेज़ी शुरुआत की बजाय सामान्य विवरणों में दोहराई गई बाद की परंपरा के रूप में पढ़ना बेहतर है। अधिक स्पष्ट क्रम यह है: उन्नीसवीं सदी के मध्य तक यूरोपीय लेखन में इसका प्रकट होना, बीसवीं सदी के आरंभ में रूस, पूर्वी यूरोप और जर्मनी में इसका फैलना, और 1974 में एक लोकप्रिय पुस्तक के प्रकाशन के बाद जापान में घर पर बनाने का चलन। आज बोतलबंद उत्पाद और घर पर किण्वन दोनों साथ-साथ मौजूद हैं, और किसी एक उत्पत्ति-स्थान की तुलना में कल्चर की वंश-परंपरा और उत्पादन की विधि उत्पाद को अधिक परिभाषित करती है। कहा जाता है कि इसका नाम अक्सर जापानी कोम्बु-चा, अर्थात् केल्प चाय, से भ्रमित हुआ है; 414 ईस्वी में कोम्बु नामक चिकित्सक द्वारा जापानी सम्राट को चाय प्रस्तुत करने की कथा को दस्तावेज़ी इतिहास नहीं, परंपरा के रूप में पढ़ना चाहिए।"
+   },
+   {
+    "h": "किण्वन का वातावरण",
+    "p": "कोम्बुचा के लिए किण्वन का वातावरण चाय-बागान के टेरोआर की तुलना में अधिक प्रत्यक्ष रूप से कार्य करता है। आधार चाय की उत्पत्ति और श्रेणी, चीनी की मात्रा, पानी का स्वरूप और कल्चर की सूक्ष्मजीवी संरचना स्वाद की नींव बनाते हैं। बर्तन का चौड़ा मुँह अधिक सतह को ऑक्सीजन के संपर्क में लाता है, जिससे एसिटिक-अम्ल जीवाणुओं को प्रोत्साहन मिलता है और अम्लता अधिक तेज़ी से गहरी होती है, जबकि अधिक गर्म तापमान यीस्ट और जीवाणुओं दोनों के चयापचय को तेज़ करता है। सतह पर बनने वाली सेल्यूलोज़ की झिल्ली कल्चर द्वारा निर्मित संरचना है; केवल उसकी मोटाई गुणवत्ता की गारंटी नहीं देती। फल या अदरक के साथ दूसरे किण्वन में, मिलाई गई सामग्री की उत्पत्ति और शर्करा की मात्रा एक और परत बनाती है। इसलिए एक ही नाम वाले उत्पाद भी किण्वन-कक्ष की स्थितियों के अनुसार स्वाद की काफी भिन्न दिशाओं में जा सकते हैं।"
+   },
+   {
+    "h": "सुगंध और स्वाद",
+    "p": "अच्छी तरह किण्वित कोम्बुचा सेब के सिरके की याद दिलाने वाली अम्लता से शुरू होता है, उसके बाद शेष मिठास और आधार चाय की सुगंध आती है, जबकि कार्बन डाइऑक्साइड मुँह में हल्की चुभन पैदा करती है। काली चाय का आधार गहरा रंग और अधिक गोल प्रभाव देने की प्रवृत्ति रखता है, जबकि हरी चाय का आधार अधिक स्वच्छ और घास जैसा होता है। जब फल या अदरक मिलाया जाता है, तो सुगंध का केंद्र उस सामग्री की ओर खिसक जाता है, इसलिए पहले प्राथमिक किण्वन के संतुलन को परखना सबसे अच्छा है। यदि केवल तीखी सिरके जैसी अम्लता रह जाए, या मिठास उस पर भारी रूप से छा जाए, तो किण्वन एक दिशा में बहुत अधिक झुक गया है। दिखाई देने वाली फफूँद या सड़ी हुई गंध स्वाद से परखने का विषय नहीं है; ऐसे बैच को फेंक देना चाहिए।"
+   },
+   {
+    "h": "किण्वन का रसायन",
+    "p": "कोम्बुचा किण्वन चयापचय के दो चरणों को जोड़ता है। यीस्ट सुक्रोज़ को ग्लूकोज़ और फ्रुक्टोज़ में विभाजित करता है और उन्हें एथेनॉल और कार्बन डाइऑक्साइड में बदलता है; फिर एसिटिक-अम्ल और अन्य जीवाणु एथेनॉल का ऑक्सीकरण करके एसिटिक और ग्लूकोनिक अम्ल जैसे कार्बनिक अम्ल बनाते हैं। जैसे-जैसे अम्ल जमा होते हैं, वातावरण अधिक अम्लीय हो जाता है और किण्वन की गति तथा सूक्ष्मजीवी समुदाय दोनों को नियंत्रित करता है। आधार चाय का कुछ कैफीन और पॉलीफेनॉल किण्वन के बाद भी रहता है, परंतु उनकी मात्रा कच्चे माल और तनुकरण पर निर्भर करती है। वाणिज्यिक उत्पादों में थोड़ी मात्रा में अल्कोहल हो सकता है, और यदि बोतलबंदी के बाद किण्वन जारी रहे, तो कार्बोनेशन, अम्लता और अल्कोहल की सांद्रता सभी बदल सकते हैं।"
+   },
+   {
+    "h": "बनाना, परोसना और रखना",
+    "p": "मीठी काली या हरी चाय को ठंडा किया जाता है, उसमें कल्चर और स्टार्टर तरल मिलाया जाता है, हवा के आवागमन के लिए ढककर कई दिनों तक किण्वित किया जाता है। जब अम्लता और मिठास संतुलित हो जाएँ, तो उसे बोतल में भरा जाता है, कभी-कभी कार्बोनेशन बढ़ाने वाले दूसरे किण्वन के लिए फल या अदरक के साथ। कल्चर को पड़ोसियों के साथ बाँटना ताकि प्रत्येक घर अपना किण्वन जारी रख सके, कोम्बुचा संस्कृति का हिस्सा है, और एक ही सामग्री से घर-घर में थोड़े भिन्न स्वाद बनते हैं। 4–8 °C पर ठंडा परोसें और बोतल धीरे-धीरे खोलें ताकि कार्बोनेशन तेज़ी से बाहर न निकले; प्रशीतित रखें और खोलने के बाद शीघ्र पिएँ, क्योंकि गर्म रहने पर किण्वन जारी रहता है और अम्लता तथा बुलबुले बढ़ जाते हैं। समृद्ध भोजन, मसालेदार व्यंजन और सलाद इसके साथ अच्छे लगते हैं, क्योंकि खट्टापन और बुलबुले वसा को धो देते हैं। किण्वित पेय के रूप में इसमें अल्कोहल की सूक्ष्म मात्रा हो सकती है, इसलिए बच्चों और गर्भवती महिलाओं के लिए लेबल देखना उचित है।"
+   }
+  ],
+  "ind": [
+   {
+    "h": "Nama dan asal-usul",
+    "p": "Kombucha bukanlah teh yang diseduh dari daun untuk langsung diminum, melainkan teh hitam atau teh hijau manis yang difermentasi oleh kultur simbiosis ragi dan bakteri asam asetat. Asal-usulnya sering ditempatkan di Tiongkok timur laut atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tanggalnya. Klaim bahwa minuman ini diminum sekitar tahun 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam uraian umum daripada sebagai awal yang terdokumentasi. Urutan yang lebih jelas adalah kemunculannya dalam tulisan Eropa pada pertengahan abad ke-19, penyebarannya melalui Rusia, Eropa Timur, dan Jerman pada awal abad ke-20, serta mode pembuatan di rumah di Jepang setelah sebuah buku populer terbit pada tahun 1974. Saat ini produk botolan dan fermentasi rumahan hidup berdampingan, dan garis keturunan kultur serta metode produksi lebih menentukan suatu produk daripada satu tempat asal mana pun. Namanya sering dikatakan telah tertukar dengan kombu-cha Jepang, teh rumput laut kelp; kisah bahwa seorang tabib bernama Kombu mempersembahkan teh kepada seorang kaisar Jepang pada tahun 414 M harus dibaca sebagai tradisi, bukan sejarah yang terdokumentasi."
+   },
+   {
+    "h": "Lingkungan fermentasi",
+    "p": "Bagi kombucha, lingkungan fermentasi bekerja lebih langsung daripada terroir kebun teh. Asal dan mutu teh dasar, jumlah gula, karakter air, dan komposisi mikroba kultur membentuk fondasi rasa. Mulut wadah yang lebar membuka lebih banyak permukaan terhadap oksigen, mendorong bakteri asam asetat dan memperdalam keasaman lebih cepat, sementara suhu yang lebih hangat mempercepat metabolisme ragi maupun bakteri. Pelikel selulosa yang terbentuk di permukaan adalah struktur yang dibuat oleh kultur; ketebalannya saja tidak menjamin kualitas. Dalam fermentasi kedua dengan buah atau jahe, asal dan kandungan gula bahan tambahan menciptakan lapisan lain. Oleh karena itu, produk dengan nama yang sama dapat bergerak ke arah rasa yang cukup berbeda menurut kondisi ruang fermentasi."
+   },
+   {
+    "h": "Aroma dan rasa",
+    "p": "Kombucha yang terfermentasi dengan baik diawali dengan keasaman yang mengingatkan pada cuka apel, diikuti oleh rasa manis yang tersisa dan aroma teh dasar, sementara karbon dioksida ringan menusuk-nusuk di mulut. Basis teh hitam cenderung memberikan warna yang lebih dalam dan kesan yang lebih bulat, sedangkan basis teh hijau lebih jernih dan lebih beraroma rumput. Ketika buah atau jahe ditambahkan, pusat aroma bergeser ke bahan tersebut, sehingga sebaiknya keseimbangan fermentasi primer dinilai terlebih dahulu. Jika hanya keasaman cuka yang tajam yang tersisa, atau jika rasa manis terasa berat menutupinya, fermentasi telah condong terlalu jauh ke satu arah. Jamur yang terlihat atau bau busuk bukanlah soal penilaian pencicipan; batch seperti itu harus dibuang."
+   },
+   {
+    "h": "Kimia fermentasi",
+    "p": "Fermentasi kombucha menggabungkan dua tahap metabolisme. Ragi memecah sukrosa menjadi glukosa dan fruktosa dan mengubahnya menjadi etanol dan karbon dioksida; bakteri asam asetat dan bakteri lain kemudian mengoksidasi etanol menjadi asam organik seperti asam asetat dan asam glukonat. Ketika asam menumpuk, lingkungan menjadi lebih asam dan mengatur laju fermentasi maupun komunitas mikroba. Sebagian kafeina dan polifenol dari teh dasar tetap ada setelah fermentasi, tetapi jumlahnya bergantung pada bahan baku dan pengenceran. Produk komersial dapat mengandung sedikit alkohol, dan jika fermentasi berlanjut setelah pembotolan, karbonasi, keasaman, dan konsentrasi alkohol semuanya dapat berubah."
+   },
+   {
+    "h": "Pembuatan, penyajian, dan penyimpanan",
+    "p": "Teh hitam atau teh hijau manis didinginkan, diinokulasi dengan kultur dan cairan starter, ditutup sedemikian rupa agar udara dapat lewat, dan difermentasi selama beberapa hari. Setelah keasaman dan rasa manis seimbang, minuman ini dibotolkan, kadang-kadang dengan buah atau jahe untuk fermentasi kedua yang membangun karbonasi. Berbagi kultur dengan tetangga agar setiap rumah tangga dapat melanjutkan fermentasinya sendiri adalah bagian dari budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeda dari rumah ke rumah. Sajikan dingin pada suhu 4–8 °C dan buka botol perlahan agar karbonasi tidak menyembur keluar; simpan di lemari es dan minum segera setelah dibuka, karena jika dibiarkan hangat, fermentasi berlanjut dan keasaman serta buihnya meningkat. Makanan kaya lemak, hidangan pedas, dan salad cocok dengannya, karena rasa asam dan buihnya membilas lemak. Sebagai minuman fermentasi, kombucha mungkin mengandung sedikit alkohol, sehingga anak-anak dan wanita hamil sebaiknya memeriksa labelnya."
+   }
+  ],
+  "it": [
+   {
+    "h": "Nome e origini",
+    "p": "Il kombucha non è un tè preparato dalle foglie per essere bevuto immediatamente, ma tè nero o verde dolcificato fermentato da una coltura simbiotica di lieviti e batteri acetici. La sua origine viene spesso collocata nella Cina nord-orientale o intorno al Mar di Bohai, tuttavia la documentazione antica è troppo scarsa per fissare una data. Le affermazioni secondo cui veniva bevuto intorno al 220 a.C. vanno lette come una tradizione successiva ripetuta nei resoconti generali piuttosto che come un inizio documentato. La sequenza più chiara è la sua comparsa negli scritti europei entro la metà del XIX secolo, la sua diffusione attraverso la Russia, l'Europa orientale e la Germania all'inizio del XX secolo e una moda giapponese della produzione casalinga dopo la pubblicazione di un libro popolare nel 1974. Oggi prodotti imbottigliati e fermentazione casalinga coesistono, e la discendenza della coltura e il metodo di produzione definiscono un prodotto più di qualsiasi singolo luogo di origine. Si dice spesso che il nome sia stato confuso con il kombu-cha giapponese, il tè di alga kelp; la storia secondo cui un medico di nome Kombu presentò il tè a un imperatore giapponese nel 414 d.C. va letta come tradizione, non come storia documentata."
+   },
+   {
+    "h": "L'ambiente di fermentazione",
+    "p": "Per il kombucha, l'ambiente di fermentazione agisce in modo più diretto del terroir di un giardino del tè. L'origine e la qualità del tè di base, la quantità di zucchero, il carattere dell'acqua e la composizione microbica della coltura formano la base del sapore. L'imboccatura larga di un recipiente espone una maggiore superficie all'ossigeno, incoraggiando i batteri acetici e approfondendo l'acidità più rapidamente, mentre temperature più calde accelerano il metabolismo sia dei lieviti sia dei batteri. La pellicola di cellulosa che si forma in superficie è una struttura creata dalla coltura; il suo spessore da solo non garantisce la qualità. In una seconda fermentazione con frutta o zenzero, l'origine e il contenuto di zucchero dell'ingrediente aggiunto creano un altro strato. Prodotti con lo stesso nome possono quindi muoversi in direzioni di sapore piuttosto diverse a seconda delle condizioni della stanza di fermentazione."
+   },
+   {
+    "h": "Aroma e gusto",
+    "p": "Un kombucha ben fermentato inizia con un'acidità che ricorda l'aceto di mele, seguita dalla dolcezza residua e dall'aroma del tè di base, mentre l'anidride carbonica pizzica leggermente in bocca. Una base di tè nero tende a dare un colore più profondo e un'impressione più rotonda, mentre una base di tè verde è più chiara e più erbacea. Quando si aggiunge frutta o zenzero, il centro dell'aroma si sposta verso quell'ingrediente, quindi è meglio giudicare prima l'equilibrio della fermentazione primaria. Se rimane solo una pungente acidità acetica, o se la dolcezza vi si posa pesantemente sopra, la fermentazione si è inclinata troppo in una direzione. Muffa visibile o un odore putrido non sono materia di giudizio all'assaggio; una partita del genere va scartata."
+   },
+   {
+    "h": "La chimica della fermentazione",
+    "p": "La fermentazione del kombucha unisce due fasi del metabolismo. I lieviti scindono il saccarosio in glucosio e fruttosio e li convertono in etanolo e anidride carbonica; i batteri acetici e altri batteri ossidano poi l'etanolo in acidi organici come l'acido acetico e l'acido gluconico. Man mano che gli acidi si accumulano, l'ambiente diventa più acido e regola sia il ritmo della fermentazione sia la comunità microbica. Una parte della caffeina e dei polifenoli del tè di base rimane dopo la fermentazione, ma le loro quantità dipendono dalla materia prima e dalla diluizione. I prodotti commerciali possono contenere una piccola quantità di alcol e, se la fermentazione continua dopo l'imbottigliamento, carbonazione, acidità e concentrazione alcolica possono tutte cambiare."
+   },
+   {
+    "h": "Preparazione, servizio e conservazione",
+    "p": "Il tè nero o verde dolcificato viene raffreddato, inoculato con la coltura e il liquido starter, coperto in modo che l'aria possa passare e fermentato per diversi giorni. Una volta che acidità e dolcezza sono in equilibrio, viene imbottigliato, talvolta con frutta o zenzero per una seconda fermentazione che crea la carbonazione. Condividere la coltura con i vicini in modo che ogni famiglia possa continuare la propria fermentazione fa parte della cultura del kombucha, e gli stessi ingredienti danno sapori leggermente diversi da casa a casa. Servire freddo a 4–8 °C e aprire la bottiglia lentamente in modo che la carbonazione non fuoriesca di colpo; conservare in frigorifero e bere presto dopo l'apertura, perché lasciato al caldo la fermentazione continua e acidità e frizzantezza aumentano. Cibi ricchi, piatti piccanti e insalate vi si abbinano bene, poiché l'acidità e la frizzantezza sciacquano via il grasso. In quanto bevanda fermentata può contenere tracce di alcol, quindi bambini e donne in gravidanza fanno bene a controllare l'etichetta."
+   }
+  ],
+  "ja": [
+   {
+    "h": "名前と起源",
+    "p": "コンブチャは、茶葉を淹れてすぐに飲む茶ではなく、甘くした紅茶や緑茶を、酵母と酢酸菌の共生培養によって発酵させたものです。その起源は中国東北部や渤海周辺に求められることが多いものの、初期の記録は乏しく、年代を特定することはできません。紀元前220年頃に飲まれていたという主張は、記録に残る始まりというよりも、一般的な説明の中で繰り返されてきた後世の伝承として読むのが適切です。より明確な流れは、19世紀半ばまでにヨーロッパの文献に現れたこと、20世紀初頭にロシア、東ヨーロッパ、ドイツへ広がったこと、そして1974年に人気の本が出版された後に日本で家庭醸造が流行したことです。今日では瓶詰め製品と家庭での発酵が共存しており、培養の系統と製法が、単一の発祥地よりも製品を定義しています。その名は、日本の昆布茶（昆布のお茶）と混同されたと言われることが多く、414年にコンブという名の医師が日本の天皇に茶を献上したという話は、記録された歴史ではなく伝承として読むべきです。"
+   },
+   {
+    "h": "発酵の環境",
+    "p": "コンブチャにとって、発酵の環境は茶園のテロワールよりも直接的に作用します。ベースとなる茶の産地と等級、砂糖の量、水の性質、培養に含まれる微生物の構成が、風味の基盤を形づくります。容器の口が広いと酸素に触れる表面積が増え、酢酸菌の働きが促されて酸味がより早く深まります。一方、温度が高いと酵母と細菌の両方の代謝が速まります。表面に形成されるセルロースの膜は培養によって作られる構造であり、その厚さだけで品質が保証されるわけではありません。果物や生姜を用いる二次発酵では、加える材料の産地と糖分がもう一つの層を生み出します。そのため、同じ名の製品でも、発酵室の条件によって風味の方向がかなり異なることがあります。"
+   },
+   {
+    "h": "香りと味わい",
+    "p": "よく発酵したコンブチャは、リンゴ酢を思わせる酸味から始まり、残る甘さとベースの茶の香りが続き、二酸化炭素が口の中を軽く刺激します。紅茶ベースでは色が深く、まろやかな印象になる傾向があり、緑茶ベースではより澄んで青々とした印象になります。果物や生姜を加えると香りの中心はその材料へ移るため、まず一次発酵のバランスを判断するのが最善です。鋭い酢の酸味だけが残る場合や、甘さが重く覆いかぶさる場合、発酵は一方に偏りすぎています。目に見えるカビや腐敗臭は味覚で判断すべき事柄ではなく、そのようなものは廃棄すべきです。"
+   },
+   {
+    "h": "発酵の化学",
+    "p": "コンブチャの発酵は、二つの代謝段階を結びつけます。酵母はショ糖をグルコースとフルクトースに分解し、それらをエタノールと二酸化炭素に変換します。次に酢酸菌などの細菌がエタノールを酸化し、酢酸やグルコン酸などの有機酸に変えます。酸が蓄積すると環境はより酸性になり、発酵の速度と微生物群の両方を調整します。ベースの茶由来のカフェインやポリフェノールの一部は発酵後も残りますが、その量は原料や希釈によって異なります。市販製品には少量のアルコールが含まれることがあり、瓶詰め後も発酵が続くと、炭酸、酸味、アルコール濃度のすべてが変化する可能性があります。"
+   },
+   {
+    "h": "作り方、提供と保存",
+    "p": "甘くした紅茶や緑茶を冷まし、培養とスターター液を加え、空気が通るように覆って、数日間発酵させます。酸味と甘さのバランスが整ったら瓶詰めし、炭酸を生み出す二次発酵のために果物や生姜を加えることもあります。培養を近隣の人々と分け合い、各家庭が独自の発酵を続けられるようにすることはコンブチャ文化の一部であり、同じ材料でも家庭ごとに少しずつ異なる風味が生まれます。4～8℃に冷やして提供し、炭酸が噴き出さないよう瓶はゆっくり開けてください。冷蔵保存し、開栓後は早めに飲んでください。温かい場所に置くと発酵が続き、酸味と炭酸が強まります。酸味と炭酸が脂肪を洗い流すため、濃厚な料理、辛い料理、サラダによく合います。発酵飲料として微量のアルコールを含む場合があるため、子どもや妊婦はラベルを確認するとよいでしょう。"
+   }
+  ],
+  "km": [
+   {
+    "h": "ឈ្មោះ និងប្រភពដើម",
+    "p": "កុំប៊ូចា មិនមែនជាតែដែលឆុងពីស្លឹកសម្រាប់ផឹកភ្លាមៗទេ ប៉ុន្តែជាតែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករ ហើយត្រូវបានផ្អាប់ដោយវប្បធម៌រស់នៅរួមគ្នានៃមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។ ប្រភពដើមរបស់វាត្រូវបានគេដាក់ជាញឹកញាប់នៅភាគឦសាននៃប្រទេសចិន ឬជុំវិញសមុទ្របូហៃ ប៉ុន្តែឯកសារដំបូងៗមានតិចពេកមិនអាចកំណត់កាលបរិច្ឆេទបានឡើយ។ ការអះអាងថាវាត្រូវបានគេផឹកនៅប្រហែលឆ្នាំ 220 មុន គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណីក្រោយមកដែលត្រូវបាននិយាយឡើងវិញក្នុងការពិពណ៌នាទូទៅ ជាជាងជាការចាប់ផ្តើមដែលមានឯកសារបញ្ជាក់។ លំដាប់ដែលច្បាស់ជាងនេះគឺការលេចឡើងរបស់វានៅក្នុងអក្សរសាស្ត្រអឺរ៉ុបនៅពាក់កណ្តាលសតវត្សទីដប់ប្រាំបួន ការរីករាលដាលតាមរយៈរុស្ស៊ី អឺរ៉ុបខាងកើត និងអាល្លឺម៉ង់នៅដើមសតវត្សទីម្ភៃ និងម៉ូតធ្វើនៅផ្ទះនៅជប៉ុនបន្ទាប់ពីសៀវភៅពេញនិយមមួយបានចេញនៅឆ្នាំ 1974។ សព្វថ្ងៃនេះ ផលិតផលដាក់ដប និងការផ្អាប់នៅផ្ទះមានរួមគ្នា ហើយពូជពង្សនៃវប្បធម៌ និងវិធីសាស្រ្តផលិតកំណត់ផលិតផលច្រើនជាងកន្លែងប្រភពដើមណាមួយតែមួយ។ ឈ្មោះនេះត្រូវបានគេនិយាយជាញឹកញាប់ថាត្រូវបានច្រឡំជាមួយកុំប៊ុ-ឆា របស់ជប៉ុន ដែលជាតែសារ៉ាយសមុទ្រ; រឿងដែលថាគ្រូពេទ្យម្នាក់ឈ្មោះកុំប៊ុ បានថ្វាយតែដល់អធិរាជជប៉ុននៅឆ្នាំ 414 គ.ស. គួរតែត្រូវបានអានថាជាប្រពៃណី មិនមែនជាប្រវត្តិសាស្ត្រដែលមានឯកសារបញ្ជាក់ឡើយ។"
+   },
+   {
+    "h": "បរិស្ថាននៃការផ្អាប់",
+    "p": "សម្រាប់កុំប៊ូចា បរិស្ថាននៃការផ្អាប់ធ្វើសកម្មភាពដោយផ្ទាល់ជាងដីដាំតែ។ ប្រភពដើម និងគុណភាពនៃតែមូលដ្ឋាន បរិមាណស្ករ លក្ខណៈនៃទឹក និងសមាសភាពអតិសុខុមប្រាណនៃវប្បធម៌បង្កើតជាមូលដ្ឋាននៃរសជាតិ។ មាត់ធុងធំទូលាយបញ្ចេញផ្ទៃច្រើនជាងទៅអុកស៊ីសែន ដែលលើកទឹកចិត្តបាក់តេរីអាស៊ីតអាសេទិក និងធ្វើឱ្យជាតិជូរកាន់តែជ្រៅលឿនជាងមុន ខណៈពេលដែលសីតុណ្ហភាពក្តៅជាងបង្កើនល្បឿនមេតាបូលីសទាំងមេដំបែ និងបាក់តេរី។ ស្រទាប់សែលុយឡូសដែលកើតឡើងលើផ្ទៃគឺជារចនាសម្ព័ន្ធដែលធ្វើឡើងដោយវប្បធម៌; កម្រាស់របស់វាតែមួយមុខមិនធានាគុណភាពឡើយ។ នៅក្នុងការផ្អាប់លើកទីពីរជាមួយផ្លែឈើ ឬខ្ញី ប្រភពដើម និងបរិមាណស្ករនៃគ្រឿងផ្សំដែលបានបន្ថែមបង្កើតជាស្រទាប់មួយទៀត។ ដូច្នេះផលិតផលដែលមានឈ្មោះដូចគ្នាអាចផ្លាស់ទីទៅទិសដៅរសជាតិខុសគ្នាខ្លាំងទៅតាមលក្ខខណ្ឌនៃបន្ទប់ផ្អាប់។"
+   },
+   {
+    "h": "ក្លិន និងរសជាតិ",
+    "p": "កុំប៊ូចាដែលបានផ្អាប់ល្អចាប់ផ្តើមដោយជាតិជូរដែលធ្វើឱ្យនឹកឃើញដល់ទឹកខ្មេះប៉ោម បន្តដោយជាតិផ្អែមដែលនៅសល់ និងក្លិននៃតែមូលដ្ឋាន ខណៈពេលដែលកាបូនឌីអុកស៊ីតចាក់មាត់បន្តិច។ មូលដ្ឋានតែខ្មៅមានទំនោរផ្តល់ពណ៌ជ្រៅជាង និងចំណាប់អារម្មណ៍មូលជាង ខណៈពេលដែលមូលដ្ឋានតែបៃតងច្បាស់ជាង និងមានក្លិនស្មៅជាង។ នៅពេលបន្ថែមផ្លែឈើ ឬខ្ញី ចំណុចកណ្តាលនៃក្លិនផ្លាស់ប្តូរឆ្ពោះទៅគ្រឿងផ្សំនោះ ដូច្នេះវាល្អបំផុតក្នុងការវិនិច្ឆ័យតុល្យភាពនៃការផ្អាប់ដំបូងជាមុនសិន។ ប្រសិនបើនៅសល់តែជាតិជូរទឹកខ្មេះមុតស្រួច ឬប្រសិនបើជាតិផ្អែមស្ថិតនៅពីលើវាយ៉ាងធ្ងន់ ការផ្អាប់បានផ្អៀងឆ្ងាយពេកទៅម្ខាង។ ផ្សិតដែលមើលឃើញ ឬក្លិនរលួយមិនមែនជាបញ្ហាសម្រាប់ការវិនិច្ឆ័យរសជាតិឡើយ; បាច់បែបនេះគួរតែត្រូវបានបោះចោល។"
+   },
+   {
+    "h": "គីមីវិទ្យានៃការផ្អាប់",
+    "p": "ការផ្អាប់កុំប៊ូចាភ្ជាប់ដំណាក់កាលមេតាបូលីសពីរ។ មេដំបែបំបែកស៊ុយក្រូសទៅជាគ្លុយកូស និងហ្វ្រុចតូស ហើយបំប្លែងពួកវាទៅជាអេតាណុល និងកាបូនឌីអុកស៊ីត; បន្ទាប់មកបាក់តេរីអាស៊ីតអាសេទិក និងបាក់តេរីផ្សេងទៀតធ្វើអុកស៊ីតកម្មអេតាណុលទៅជាអាស៊ីតសរីរាង្គដូចជាអាស៊ីតអាសេទិក និងអាស៊ីតគ្លុយកូនិក។ នៅពេលអាស៊ីតកកកុញ បរិស្ថានកាន់តែជូរ ហើយគ្រប់គ្រងទាំងល្បឿននៃការផ្អាប់ និងសហគមន៍អតិសុខុមប្រាណ។ កាហ្វេអ៊ីន និងប៉ូលីហ្វេណុលខ្លះពីតែមូលដ្ឋាននៅសល់បន្ទាប់ពីការផ្អាប់ ប៉ុន្តែបរិមាណរបស់ពួកវាអាស្រ័យលើវត្ថុធាតុដើម និងការរំលាយ។ ផលិតផលពាណិជ្ជកម្មអាចមានជាតិអាល់កុលបន្តិច ហើយប្រសិនបើការផ្អាប់បន្តបន្ទាប់ពីការដាក់ដប ឧស្ម័ន ជាតិជូរ និងកំហាប់អាល់កុលទាំងអស់អាចផ្លាស់ប្តូរបាន។"
+   },
+   {
+    "h": "ការធ្វើ ការបម្រើ និងការរក្សាទុក",
+    "p": "តែខ្មៅ ឬតែបៃតងដែលមានជាតិស្ករត្រូវបានធ្វើឱ្យត្រជាក់ ដាក់វប្បធម៌ និងអង្គធាតុរាវចាប់ផ្តើម គ្របដើម្បីឱ្យខ្យល់អាចឆ្លងកាត់បាន ហើយផ្អាប់អស់រយៈពេលជាច្រើនថ្ងៃ។ នៅពេលជាតិជូរ និងជាតិផ្អែមមានតុល្យភាព វាត្រូវបានដាក់ដប ពេលខ្លះជាមួយផ្លែឈើ ឬខ្ញីសម្រាប់ការផ្អាប់លើកទីពីរដែលបង្កើតឧស្ម័ន។ ការចែករំលែកវប្បធម៌ជាមួយអ្នកជិតខាងដើម្បីឱ្យគ្រួសារនីមួយៗអាចបន្តការផ្អាប់របស់ខ្លួន គឺជាផ្នែកមួយនៃវប្បធម៌កុំប៊ូចា ហើយគ្រឿងផ្សំដូចគ្នាផ្តល់រសជាតិខុសគ្នាបន្តិចពីផ្ទះមួយទៅផ្ទះមួយ។ បម្រើត្រជាក់នៅ 4–8 °C ហើយបើកដបយឺតៗដើម្បីកុំឱ្យឧស្ម័នហូរចេញ; រក្សាទុកក្នុងទូទឹកកក ហើយផឹកឆាប់បន្ទាប់ពីបើក ព្រោះប្រសិនបើទុកនៅកន្លែងក្តៅ ការផ្អាប់នឹងបន្ត ហើយជាតិជូរ និងពពុះនឹងកើនឡើង។ អាហារសម្បូរបែប ម្ហូបហឹរ និងសាឡាដសមនឹងវាយ៉ាងល្អ ព្រោះជាតិជូរ និងពពុះលាងខ្លាញ់ចេញ។ ក្នុងនាមជាភេសជ្ជៈផ្អាប់ វាអាចមានជាតិអាល់កុលបន្តិច ដូច្នេះកុមារ និងស្ត្រីមានផ្ទៃពោះគួរតែពិនិត្យស្លាក។"
+   }
+  ],
+  "ko": [
+   {
+    "h": "이름과 기원",
+    "p": "기원은 중국 동북부로 보는 설이 있으나 확정되지 않았고, 러시아와 동유럽을 거쳐 널리 퍼졌습니다. 이름의 유래를 두고는 일본의 다시마차인 곤부차와 뒤섞였다는 설명이 자주 전해집니다. 서기 414년에 Kombu라는 의사가 일본 황제에게 차를 바쳤다는 이야기도 있으나, 이는 이름의 기원을 설명하는 전승으로 읽으셔야 합니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습은 콤부차 문화의 또 다른 특징입니다. 나누어 받은 막과 발효액을 starter로 쓰면 집마다 미생물 구성이 조금씩 달라져, 같은 재료로도 서로 다른 맛이 됩니다. 전승과 나눔의 문화가 이 음료를 단일한 산지의 차가 아니라, 이어받아 기르는 발효 음료로 만들었습니다. 그래서 콤부차의 이름과 기원을 논할 때는 전승의 매력과 기록의 빈틈을 함께 보셔야 합니다."
+   },
+   {
+    "h": "발효 환경이 만드는 맛",
+    "p": "콤부차에는 차밭의 떼루아보다 발효 환경이 직접 작용합니다. 베이스 차의 산지와 등급, 설탕의 양, 물의 성질, 배양체를 이루는 미생물의 구성이 향의 바탕을 만듭니다. 발효 용기의 입구가 넓어 산소가 닿는 면적이 크면 초산균의 활동이 활발해져 산미가 빨리 깊어지고, 온도가 높을수록 효모와 세균의 대사도 빨라집니다. 표면에 생기는 셀룰로스 막은 배양체가 만든 구조물로, 그 두께 자체가 품질을 보장하지는 않습니다. 과일이나 생강을 더하는 2차 발효에서는 첨가 재료의 산지와 당도가 또 하나의 층을 이룹니다. 따라서 같은 이름의 제품이라도 발효실의 조건에 따라 맛의 방향이 크게 달라집니다. 발효액을 다음 배양의 starter로 남기는 비율도 산성화 속도를 좌우하므로, 재료 목록만으로는 맛을 재현하기 어렵습니다."
+   },
+   {
+    "h": "향미와 감각",
+    "p": "잘 발효된 콤부차는 사과식초를 닮은 산미가 먼저 오고, 남은 단맛과 베이스 차의 향이 뒤를 받치며, 이산화탄소의 거품이 입안을 가볍게 자극합니다. 홍차 베이스는 색이 짙고 둥근 인상을, 녹차 베이스는 맑고 풀 향이 도는 인상을 주는 경향이 있습니다. 과일이나 생강을 더하면 향의 중심이 그 재료로 옮겨 가므로, 기본 발효의 균형을 먼저 확인하시는 편이 좋습니다. 식초처럼 코를 찌르는 산미만 남거나 단맛이 과하게 겹치면 발효가 한쪽으로 치우친 신호입니다. 곰팡이가 보이거나 부패한 냄새가 나면 맛으로 판단하지 말고 버리셔야 합니다. 거품의 세기는 병입 뒤 발효와 보관 온도에 따라 달라져, 같은 제품이라도 개봉 시점에 따라 인상이 달라질 수 있습니다."
+   },
+   {
+    "h": "발효의 화학",
+    "p": "콤부차 발효는 두 단계의 대사가 맞물린 과정입니다. 효모가 설탕을 포도당과 과당으로 나누고 이를 에탄올과 이산화탄소로 바꾸면, 초산균을 비롯한 세균이 에탄올을 산화해 초산과 글루콘산 등 유기산을 만듭니다. 산이 쌓이면 배양체 바깥 환경이 산성화되어 발효의 속도와 미생물 구성이 함께 조절됩니다. 베이스 차의 카페인과 폴리페놀은 발효 뒤에도 일부 남지만, 그 양은 원료와 희석 정도에 따라 달라집니다. 시판 제품에는 대개 미량의 알코올이 포함될 수 있으며, 병입 뒤에도 발효가 이어지면 탄산과 산미, 알코올 농도가 변할 수 있습니다. 발효가 길어질수록 남은 당은 줄고 산은 늘어나므로, 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표가 됩니다."
+   },
+   {
+    "h": "만드는 법·마시는 법·보관",
+    "p": "설탕을 넣은 홍차나 녹차를 식혀 효모와 초산균 배양체와 발효액을 넣고, 공기가 통하게 덮어 며칠 발효시킵니다. 산미와 단맛의 균형을 본 뒤 병에 담고, 필요하면 과일이나 생강으로 2차 발효해 탄산을 만듭니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어집니다. 우려 마시는 차가 아니므로 4~8도로 차갑게 드십시오. 병은 탄산이 넘치지 않게 천천히 여십시오. 냉장 보관하시고 개봉 후 빨리 드십시오. 따뜻하게 두면 발효가 이어져 산미와 탄산이 강해집니다. 기름진 음식과 매콤한 요리, 샐러드와 잘 맞습니다. 새콤함과 탄산이 기름기를 씻어 주고 입안을 개운하게 합니다. 단맛이 강한 디저트와는 신맛이 부딪힐 수 있고, 발효 음료라 미량의 알코올이 있을 수 있어 어린이와 임산부는 표시를 확인하는 편이 좋습니다. 이름의 유래를 두고 다시마차 곤부차와 뒤섞였다는 이야기가 자주 전합니다. 스코비라 부르는 배양체를 이웃과 나누는 문화도 이 음료의 특징입니다. 만드는 법이 집집마다 전해지며, 각 가정의 맛이 조금씩 달라져 왔습니다. 배양체를 이웃과 나누어 각 가정의 발효를 이어 가는 관습 덕분에, 같은 재료로도 집마다 조금씩 다른 맛이 만들어졌습니다. 단맛과 산미의 비율이 발효 정도를 읽는 가장 쉬운 지표이므로, 식초처럼 코를 찌르는 산미만 남았다면 발효가 한쪽으로 치우친 신호로 보셔야 합니다. 이름의 기원에 관한 이야기는 전승으로 구분해 읽으시는 편이 정확합니다."
+   }
+  ],
+  "mn": [
+   {
+    "h": "Нэр болон гарал үүсэл",
+    "p": "Комбуча нь навчнаас шууд уухаар хандалдаг цай биш, харин исгэгч мөөгөнцөр болон цууны хүчлийн бактерийн симбиоз өсгөврөөр исгэсэн чихэрлэсэн хар эсвэл ногоон цай юм. Түүний гарал үүслийг ихэвчлэн Хятадын зүүн хойд хэсэг эсвэл Бохай тэнгисийн орчимд байрлуулдаг боловч эртний баримт бичиг нь огноог тогтооход хэтэрхий хомс байдаг. МЭӨ 220 оны орчимд уудаг байсан гэсэн мэдэгдлийг баримтжуулсан эхлэл гэхээсээ илүү ерөнхий тайлбаруудад давтагддаг хожмын уламжлал гэж унших нь хамгийн зөв юм. Илүү тодорхой дараалал нь арван есдүгээр зууны дунд үе гэхэд Европын бичвэрүүдэд гарч ирсэн, хориндугаар зууны эхээр Орос, Зүүн Европ, Герман даяар тархсан, 1974 онд алдартай ном гарсны дараа Японд гэртээ исгэх моод дэлгэрсэн явдал юм. Өнөөдөр савласан бүтээгдэхүүн болон гэртээ исгэх нь зэрэгцэн оршиж байгаа бөгөөд өсгөврийн удам болон үйлдвэрлэлийн арга нь аливаа нэг гарал үүслийн газраас илүү бүтээгдэхүүнийг тодорхойлдог. Нэрийг нь ихэвчлэн Японы комбу-ча буюу далайн байцааны цайтай андуурсан гэж хэлдэг; Комбу нэртэй эмч МЭ 414 онд Японы эзэн хаанд цай өргөсөн гэсэн түүхийг баримтжуулсан түүх биш, уламжлал гэж унших ёстой."
+   },
+   {
+    "h": "Исгэлтийн орчин",
+    "p": "Комбучагийн хувьд исгэлтийн орчин нь цайны цэцэрлэгийн терруараас илүү шууд үйлчилдэг. Үндсэн цайны гарал үүсэл болон зэрэг, сахарын хэмжээ, усны шинж чанар, өсгөврийн бичил биетний бүрэлдэхүүн нь амтны суурийг бүрдүүлдэг. Савны өргөн ам нь илүү их гадаргууг хүчилтөрөгчид ил гаргаж, цууны хүчлийн бактерийг дэмжиж, хүчиллэгийг илүү хурдан гүнзгийрүүлдэг бол дулаан температур нь исгэгч мөөгөнцөр болон бактерийн бодисын солилцоог хоёуланг нь хурдасгадаг. Гадаргуу дээр үүсдэг целлюлозын хальс нь өсгөврийн бүтээсэн бүтэц юм; түүний зузаан нь дангаараа чанарыг баталгаажуулдаггүй. Жимс эсвэл цагаан гаатай хоёр дахь исгэлтийн үед нэмсэн орцын гарал үүсэл болон сахарын агууламж нь өөр нэг давхаргыг үүсгэдэг. Тиймээс ижил нэртэй бүтээгдэхүүнүүд исгэлтийн өрөөний нөхцөлөөс хамааран нэлээд өөр амтны чиглэлд шилжиж болно."
+   },
+   {
+    "h": "Үнэр болон амт",
+    "p": "Сайн исгэсэн комбуча нь алимны цууг санагдуулам хүчиллэгээр эхэлж, дараа нь үлдэгдэл чихэрлэг болон үндсэн цайны үнэр дагаж, нүүрстөрөгчийн давхар исэл нь амыг зөөлөн хатгадаг. Хар цайны суурь нь илүү гүн өнгө, илүү бөөрөнхий сэтгэгдэл өгөх хандлагатай байдаг бол ногоон цайны суурь нь илүү тунгалаг, илүү өвслөг байдаг. Жимс эсвэл цагаан гаа нэмэх үед үнэрийн төв нь тэр орц руу шилждэг тул эхлээд анхдагч исгэлтийн тэнцвэрийг үнэлэх нь хамгийн сайн арга юм. Хэрэв зөвхөн хурц цууны хүчиллэг үлдсэн эсвэл чихэрлэг нь түүний дээгүүр хүндээр суусан бол исгэлт нэг тал руугаа хэтэрхий хазайсан байна. Харагдахуйц хөгц эсвэл ялзарсан үнэр нь амтлах дүгнэлтийн асуудал биш; ийм багцыг хаях ёстой."
+   },
+   {
+    "h": "Исгэлтийн хими",
+    "p": "Комбучагийн исгэлт нь бодисын солилцооны хоёр үе шатыг холбодог. Исгэгч мөөгөнцөр нь сахарозыг глюкоз болон фруктоз болгон хувааж, тэдгээрийг этанол болон нүүрстөрөгчийн давхар исэл болгон хувиргадаг; цууны хүчил болон бусад бактери нь дараа нь этанолыг цууны хүчил, глюконы хүчил зэрэг органик хүчил болгон исэлдүүлдэг. Хүчил хуримтлагдах тусам орчин илүү хүчиллэг болж, исгэлтийн хурд болон бичил биетний нийгэмлэгийг хоёуланг нь зохицуулдаг. Үндсэн цайнаас зарим кофейн болон полифенол исгэлтийн дараа үлддэг боловч тэдгээрийн хэмжээ нь түүхий эд болон шингэрүүлэлтээс хамаардаг. Арилжааны бүтээгдэхүүн бага хэмжээний спирт агуулж болох бөгөөд савласны дараа исгэлт үргэлжилбэл хийжүүлэлт, хүчиллэг болон спиртийн агууламж бүгд өөрчлөгдөж болно."
+   },
+   {
+    "h": "Хийх, үйлчлэх, хадгалах",
+    "p": "Чихэрлэсэн хар эсвэл ногоон цайг хөргөж, өсгөвөр болон эхлүүлэгч шингэнээр тарьж, агаар нэвтрэхээр таглаж, хэдэн өдөр исгэнэ. Хүчиллэг болон чихэрлэг тэнцвэржмэгц савлаж, заримдаа хийжүүлэлтийг нэмэгдүүлдэг хоёр дахь исгэлтийн тулд жимс эсвэл цагаан гаатай хамт савладаг. Айл бүр өөрийн исгэлтийг үргэлжлүүлж чадахын тулд өсгөврийг хөршүүдтэйгээ хуваалцах нь комбучагийн соёлын нэг хэсэг бөгөөд ижил орц нь айлаас айлд бага зэрэг өөр амтыг өгдөг. 4–8 °C-д хүйтнээр үйлчилж, хий нь огцом гарахгүйн тулд лонхыг удаан нээ; хөргөгчинд хадгалж, нээсний дараа удалгүй уу, учир нь дулаан орхивол исгэлт үргэлжилж, хүчиллэг болон хөөс нэмэгддэг. Исгэлэн болон хөөс нь өөхийг угааж арилгадаг тул баялаг хоол, халуун ногоотой хоол, салат нь түүнд сайн тохирдог. Исгэсэн ундааны хувьд спиртний ул мөр агуулж болох тул хүүхэд болон жирэмсэн эмэгтэйчүүд шошгыг шалгах нь зүйтэй."
+   }
+  ],
+  "ms": [
+   {
+    "h": "Nama dan asal usul",
+    "p": "Kombucha bukan teh yang dibancuh daripada daun untuk diminum serta-merta, tetapi teh hitam atau teh hijau bergula yang difermentasi oleh kultur simbiosis yis dan bakteria asid asetik. Asal usulnya sering diletakkan di timur laut China atau di sekitar Laut Bohai, namun dokumentasi awal terlalu sedikit untuk menetapkan tarikh. Dakwaan bahawa ia diminum sekitar 220 SM lebih baik dibaca sebagai tradisi kemudian yang diulang dalam penulisan umum berbanding permulaan yang didokumentasikan. Urutan yang lebih jelas ialah kemunculannya dalam penulisan Eropah menjelang pertengahan abad kesembilan belas, penyebarannya melalui Rusia, Eropah timur dan Jerman pada awal abad kedua puluh, dan kegilaan membuat sendiri di rumah di Jepun selepas sebuah buku popular terbit pada 1974. Hari ini produk botol dan fermentasi di rumah wujud bersama, dan keturunan kultur serta kaedah pengeluaran mentakrifkan sesuatu produk lebih daripada mana-mana satu tempat asal. Namanya sering dikatakan telah dikelirukan dengan kombu-cha Jepun, teh rumpai laut kelp; kisah seorang tabib bernama Kombu mempersembahkan teh kepada seorang maharaja Jepun pada 414 M harus dibaca sebagai tradisi, bukan sejarah yang didokumentasikan."
+   },
+   {
+    "h": "Persekitaran fermentasi",
+    "p": "Bagi kombucha, persekitaran fermentasi bertindak lebih langsung daripada terroir sesebuah ladang teh. Asal dan gred teh asas, jumlah gula, sifat air dan komposisi mikrob kultur membentuk asas rasa. Mulut bekas yang lebar mendedahkan lebih banyak permukaan kepada oksigen, menggalakkan bakteria asid asetik dan mendalamkan keasidan dengan lebih cepat, manakala suhu yang lebih panas mempercepat metabolisme yis dan bakteria. Pelikel selulosa yang terbentuk di permukaan ialah struktur yang dibuat oleh kultur; ketebalannya sahaja tidak menjamin kualiti. Dalam fermentasi kedua dengan buah atau halia, asal dan kandungan gula bahan tambahan itu mencipta satu lapisan lagi. Produk dengan nama yang sama oleh itu boleh bergerak ke arah rasa yang agak berbeza mengikut keadaan bilik fermentasi."
+   },
+   {
+    "h": "Aroma dan rasa",
+    "p": "Kombucha yang difermentasi dengan baik bermula dengan keasidan yang mengingatkan cuka epal, diikuti kemanisan yang tinggal dan aroma teh asas, manakala karbon dioksida mencucuk mulut dengan ringan. Asas teh hitam cenderung memberi warna yang lebih dalam dan kesan yang lebih bulat, manakala asas teh hijau lebih jernih dan lebih berumput. Apabila buah atau halia ditambah, pusat aroma beralih kepada bahan itu, jadi sebaiknya nilai keseimbangan fermentasi pertama dahulu. Jika hanya keasidan cuka yang tajam tinggal, atau jika kemanisan duduk berat di atasnya, fermentasi telah condong terlalu jauh ke satu arah. Kulat yang kelihatan atau bau busuk bukan perkara untuk penilaian rasa; kelompok sedemikian harus dibuang."
+   },
+   {
+    "h": "Kimia fermentasi",
+    "p": "Fermentasi kombucha menyambungkan dua peringkat metabolisme. Yis memecahkan sukrosa kepada glukosa dan fruktosa dan menukarkannya kepada etanol dan karbon dioksida; bakteria asid asetik dan bakteria lain kemudian mengoksidakan etanol kepada asid organik seperti asid asetik dan asid glukonik. Apabila asid terkumpul, persekitaran menjadi lebih berasid dan mengawal kedua-dua rentak fermentasi dan komuniti mikrob. Sebahagian kafeina dan polifenol daripada teh asas kekal selepas fermentasi, tetapi jumlahnya bergantung pada bahan mentah dan pencairan. Produk komersial mungkin mengandungi sedikit alkohol, dan jika fermentasi berterusan selepas pembotolan, pengkarbonatan, keasidan dan kepekatan alkohol semuanya boleh berubah."
+   },
+   {
+    "h": "Membuat, menghidang dan menyimpan",
+    "p": "Teh hitam atau teh hijau bergula disejukkan, diinokulasi dengan kultur dan cecair pemula, ditutup supaya udara boleh lalu, dan difermentasi selama beberapa hari. Apabila keasidan dan kemanisan seimbang ia dibotolkan, kadangkala dengan buah atau halia untuk fermentasi kedua yang membina pengkarbonatan. Berkongsi kultur dengan jiran supaya setiap isi rumah dapat meneruskan fermentasinya sendiri adalah sebahagian daripada budaya kombucha, dan bahan yang sama menghasilkan rasa yang sedikit berbeza dari rumah ke rumah. Hidangkan sejuk pada 4–8 °C dan buka botol perlahan-lahan supaya pengkarbonatan tidak meluru keluar; simpan dalam peti sejuk dan minum segera selepas dibuka, kerana jika dibiarkan panas, fermentasi berterusan dan keasidan serta buih meningkat. Makanan kaya, hidangan pedas dan salad sesuai dengannya, kerana kemasaman dan buih membilas lemak. Sebagai minuman fermentasi ia mungkin mengandungi kesan alkohol, jadi kanak-kanak dan wanita hamil elok memeriksa label."
+   }
+  ],
+  "my": [
+   {
+    "h": "အမည်နှင့် မူလအစ",
+    "p": "ကွန်ဘူချာသည် ချက်ချင်းသောက်ရန် အရွက်များမှ ဖျော်သောလက်ဖက်ရည် မဟုတ်ဘဲ တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများ၏ အတူတကွနေထိုင်သော ယဉ်ကျေးမှုဖြင့် အချဉ်ဖောက်ထားသော သကြားထည့်ထားသည့် လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်း ဖြစ်သည်။ ၎င်း၏မူလအစကို တရုတ်နိုင်ငံ အရှေ့မြောက်ပိုင်း သို့မဟုတ် ပိုဟိုင်းပင်လယ်ပတ်ဝန်းကျင်တွင် ထားလေ့ရှိသော်လည်း အစောပိုင်း မှတ်တမ်းများသည် ရက်စွဲတစ်ခုကို သတ်မှတ်ရန် အလွန်နည်းပါးသည်။ ဘီစီ ၂၂၀ ခန့်တွင် သောက်သုံးခဲ့သည်ဟူသော ပြောဆိုချက်များကို မှတ်တမ်းတင်ထားသော အစတစ်ခုထက် အထွေထွေ ဖော်ပြချက်များတွင် ထပ်ခါတလဲလဲ ဖော်ပြသော နောက်ပိုင်းအစဉ်အလာအဖြစ် ဖတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ပိုမိုရှင်းလင်းသော အစီအစဉ်မှာ တစ်ဆယ့်ကိုးရာစု အလယ်ပိုင်းတွင် ဥရောပစာပေများ၌ ပေါ်ထွန်းလာခြင်း၊ နှစ်ဆယ်ရာစု အစောပိုင်းတွင် ရုရှား၊ အရှေ့ဥရောပနှင့် ဂျာမနီတစ်ဝန်း ပျံ့နှံ့လာခြင်းနှင့် ၁၉၇၄ ခုနှစ်တွင် လူကြိုက်များသော စာအုပ်တစ်အုပ် ထွက်ရှိပြီးနောက် ဂျာပန်တွင် အိမ်တွင်းဖျော်စပ်ခြင်း ခေတ်စားလာခြင်းတို့ ဖြစ်သည်။ ယနေ့တွင် ပုလင်းသွင်းထုတ်ကုန်များနှင့် အိမ်တွင်းအချဉ်ဖောက်ခြင်းတို့ အတူတကွ တည်ရှိနေပြီး ယဉ်ကျေးမှု၏ မျိုးရိုးနှင့် ထုတ်လုပ်မှုနည်းလမ်းသည် မည်သည့်မူလအစနေရာတစ်ခုတည်းထက်မဆို ထုတ်ကုန်ကို ပိုမိုသတ်မှတ်ပေးသည်။ အမည်ကို ဂျာပန် ကွန်ဘူ-ချာ၊ ရေညှိလက်ဖက်ရည်နှင့် ရောထွေးခဲ့သည်ဟု မကြာခဏ ဆိုကြသည်။ ကွန်ဘူအမည်ရှိ သမားတော်တစ်ဦးသည် အေဒီ ၄၁၄ ခုနှစ်တွင် ဂျာပန်ဧကရာဇ်အား လက်ဖက်ရည် ဆက်သခဲ့သည်ဟူသော ပုံပြင်ကို မှတ်တမ်းတင်ထားသော သမိုင်းမဟုတ်ဘဲ အစဉ်အလာအဖြစ် ဖတ်သင့်သည်။"
+   },
+   {
+    "h": "အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်",
+    "p": "ကွန်ဘူချာအတွက် အချဉ်ဖောက်မှု ပတ်ဝန်းကျင်သည် လက်ဖက်ခြံ၏ မြေဆီလွှာအခြေအနေထက် ပိုမိုတိုက်ရိုက် သက်ရောက်သည်။ အခြေခံလက်ဖက်ရည်၏ မူလအစနှင့် အဆင့်၊ သကြားပမာဏ၊ ရေ၏သွင်ပြင်နှင့် ယဉ်ကျေးမှု၏ အဏုဇီဝဖွဲ့စည်းမှုတို့သည် အရသာ၏ အုတ်မြစ်ကို ဖွဲ့စည်းသည်။ ကျယ်သော အိုးနှုတ်ခမ်းသည် မျက်နှာပြင်ပိုများများကို အောက်ဆီဂျင်နှင့် ထိတွေ့စေပြီး အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများကို အားပေးကာ အချဉ်ဓာတ်ကို ပိုမိုမြန်ဆန်စွာ နက်ရှိုင်းစေသည်။ ပိုပူသော အပူချိန်များကမူ တဆေးနှင့် ဘက်တီးရီးယား နှစ်မျိုးစလုံး၏ ဇီဝဖြစ်စဉ်ကို မြန်ဆန်စေသည်။ မျက်နှာပြင်ပေါ်တွင် ဖွဲ့စည်းသော ဆယ်လူလို့စ် အလွှာသည် ယဉ်ကျေးမှုက ပြုလုပ်သော ဖွဲ့စည်းပုံတစ်ခုဖြစ်သည်။ ၎င်း၏အထူတစ်ခုတည်းက အရည်အသွေးကို အာမမခံနိုင်ပါ။ သစ်သီး သို့မဟုတ် ဂျင်းဖြင့် ဒုတိယအကြိမ် အချဉ်ဖောက်ရာတွင် ထည့်သွင်းသော ပါဝင်ပစ္စည်း၏ မူလအစနှင့် သကြားပါဝင်မှုက နောက်ထပ်အလွှာတစ်ခုကို ဖန်တီးသည်။ ထို့ကြောင့် အမည်တူ ထုတ်ကုန်များသည် အချဉ်ဖောက်ခန်း၏ အခြေအနေများအရ အရသာဦးတည်ချက် အတော်ကွဲပြားစွာ ရွေ့လျားနိုင်သည်။"
+   },
+   {
+    "h": "ရနံ့နှင့် အရသာ",
+    "p": "ကောင်းစွာ အချဉ်ဖောက်ထားသော ကွန်ဘူချာသည် ပန်းသီးရှာလကာရည်ကို သတိရစေသော အချဉ်ဓာတ်ဖြင့် စတင်ပြီး ကျန်ရှိသော အချိုဓာတ်နှင့် အခြေခံလက်ဖက်ရည်၏ ရနံ့ လိုက်လာကာ ကာဗွန်ဒိုင်အောက်ဆိုဒ်က ပါးစပ်ကို ညင်သာစွာ စူးရှစေသည်။ လက်ဖက်ရည်မည်း အခြေခံသည် ပိုနက်သော အရောင်နှင့် ပိုမိုဝိုင်းစက်သော ခံစားမှုကို ပေးတတ်ပြီး လက်ဖက်ရည်စိမ်း အခြေခံကမူ ပိုကြည်လင်ပြီး မြက်နံ့ပိုများသည်။ သစ်သီး သို့မဟုတ် ဂျင်း ထည့်သောအခါ ရနံ့၏ဗဟိုသည် ထိုပါဝင်ပစ္စည်းဆီသို့ ရွေ့သွားသောကြောင့် ပထမအကြိမ် အချဉ်ဖောက်မှု၏ မျှတမှုကို ဦးစွာ အကဲဖြတ်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ ထက်မြက်သော ရှာလကာရည် အချဉ်ဓာတ်သာ ကျန်နေလျှင် သို့မဟုတ် အချိုဓာတ်က ၎င်းအပေါ်တွင် လေးလံစွာ တည်နေလျှင် အချဉ်ဖောက်မှုသည် တစ်ဖက်သို့ အလွန်အကျွံ တိမ်းစောင်းသွားပြီဖြစ်သည်။ မြင်နိုင်သော မှိုများ သို့မဟုတ် ပုပ်သောအနံ့သည် အရသာအကဲဖြတ်မှု ကိစ္စမဟုတ်ပါ။ ထိုကဲ့သို့သော အသုတ်ကို စွန့်ပစ်သင့်သည်။"
+   },
+   {
+    "h": "အချဉ်ဖောက်မှု၏ ဓာတုဗေဒ",
+    "p": "ကွန်ဘူချာ အချဉ်ဖောက်မှုသည် ဇီဝဖြစ်စဉ် အဆင့်နှစ်ခုကို ဆက်စပ်ပေးသည်။ တဆေးများသည် ဆူခရို့စ်ကို ဂလူးကို့စ်နှင့် ဖရပ်တို့စ်အဖြစ် ခွဲပြီး ၎င်းတို့ကို အီသနောနှင့် ကာဗွန်ဒိုင်အောက်ဆိုဒ်အဖြစ် ပြောင်းလဲသည်။ အက်ဆစ်တစ် အက်ဆစ်နှင့် အခြားဘက်တီးရီးယားများသည် အီသနောကို အက်ဆစ်တစ် အက်ဆစ်နှင့် ဂလူကိုးနစ် အက်ဆစ်ကဲ့သို့သော အော်ဂဲနစ် အက်ဆစ်များအဖြစ် အောက်ဆီဒိုက်ဇ် ပြုလုပ်သည်။ အက်ဆစ်များ စုပုံလာသည်နှင့်အမျှ ပတ်ဝန်းကျင်သည် ပိုမိုချဉ်လာပြီး အချဉ်ဖောက်မှု အရှိန်နှင့် အဏုဇီဝအသိုင်းအဝိုင်းကို ထိန်းညှိပေးသည်။ အခြေခံလက်ဖက်ရည်မှ ကဖိန်းနှင့် ပိုလီဖီနော အချို့သည် အချဉ်ဖောက်ပြီးနောက် ကျန်ရှိသော်လည်း ၎င်းတို့၏ပမာဏသည် ကုန်ကြမ်းနှင့် ရေရောမှုပေါ်တွင် မူတည်သည်။ စီးပွားဖြစ် ထုတ်ကုန်များတွင် အရက်ပမာဏ အနည်းငယ် ပါဝင်နိုင်ပြီး ပုလင်းသွင်းပြီးနောက် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားလျှင် ဂတ်စ်၊ အချဉ်ဓာတ်နှင့် အရက်ပါဝင်မှုတို့ အားလုံး ပြောင်းလဲနိုင်သည်။"
+   },
+   {
+    "h": "ပြုလုပ်ခြင်း၊ တည်ခင်းခြင်းနှင့် သိမ်းဆည်းခြင်း",
+    "p": "သကြားထည့်ထားသော လက်ဖက်ရည်မည်း သို့မဟုတ် လက်ဖက်ရည်စိမ်းကို အအေးခံပြီး ယဉ်ကျေးမှုနှင့် စတင်အရည်ဖြင့် မျိုးထည့်ကာ လေဝင်နိုင်စေရန် ဖုံးအုပ်၍ ရက်အနည်းငယ် အချဉ်ဖောက်သည်။ အချဉ်ဓာတ်နှင့် အချိုဓာတ် မျှတသွားသည်နှင့် ပုလင်းသွင်းပြီး တစ်ခါတစ်ရံ ဂတ်စ်ဖြစ်ပေါ်စေသော ဒုတိယအကြိမ် အချဉ်ဖောက်မှုအတွက် သစ်သီး သို့မဟုတ် ဂျင်းနှင့်အတူ သွင်းသည်။ အိမ်ထောင်စုတိုင်းက မိမိတို့၏ အချဉ်ဖောက်မှုကို ဆက်လက်လုပ်ဆောင်နိုင်စေရန် ယဉ်ကျေးမှုကို အိမ်နီးချင်းများနှင့် မျှဝေခြင်းသည် ကွန်ဘူချာ ယဉ်ကျေးမှု၏ တစ်စိတ်တစ်ပိုင်းဖြစ်ပြီး ပါဝင်ပစ္စည်းတူများပင် အိမ်တစ်အိမ်မှ တစ်အိမ်သို့ အရသာ အနည်းငယ် ကွဲပြားစေသည်။ 4–8 °C တွင် အေးအေး တည်ခင်းပြီး ဂတ်စ်များ အလျင်အမြန် မထွက်စေရန် ပုလင်းကို ဖြည်းဖြည်းချင်း ဖွင့်ပါ။ ရေခဲသေတ္တာတွင် သိမ်းဆည်းပြီး ဖွင့်ပြီးနောက် မကြာမီ သောက်ပါ။ အကြောင်းမှာ ပူပူနွေးနွေး ထားလျှင် အချဉ်ဖောက်မှု ဆက်လက်ဖြစ်ပွားပြီး အချဉ်ဓာတ်နှင့် ဂတ်စ် တိုးလာသောကြောင့် ဖြစ်သည်။ ချဉ်သောအရသာနှင့် ဂတ်စ်က အဆီကို ဆေးကြောဖယ်ရှားပေးသောကြောင့် အရသာပြည့်ဝသော အစားအစာ၊ စပ်သောဟင်းလျာများနှင့် အသုပ်များသည် ၎င်းနှင့် ကောင်းစွာ လိုက်ဖက်သည်။ အချဉ်ဖောက်အချိုရည်အဖြစ် အရက်အနည်းငယ် ပါဝင်နိုင်သောကြောင့် ကလေးများနှင့် ကိုယ်ဝန်ဆောင် အမျိုးသမီးများသည် အညွှန်းကို စစ်ဆေးခြင်းက ကောင်းသည်။"
+   }
+  ],
+  "nl": [
+   {
+    "h": "Naam en oorsprong",
+    "p": "Kombucha is geen thee die van bladeren wordt gezet om meteen te drinken, maar gezoete zwarte of groene thee die is gefermenteerd door een symbiotische cultuur van gisten en azijnzuurbacteriën. De oorsprong wordt vaak in Noordoost-China of rond de Bohaizee geplaatst, maar vroege documentatie is te schaars om een datum vast te stellen. Beweringen dat het rond 220 v.Chr. werd gedronken, kunnen het beste worden gelezen als een latere traditie die in algemene beschrijvingen wordt herhaald, eerder dan als een gedocumenteerd begin. De duidelijkere volgorde is het verschijnen ervan in Europese geschriften tegen het midden van de negentiende eeuw, de verspreiding door Rusland, Oost-Europa en Duitsland in het begin van de twintigste eeuw, en een Japanse rage van thuisbrouwen nadat in 1974 een populair boek verscheen. Tegenwoordig bestaan gebottelde producten en thuisfermentatie naast elkaar, en bepalen de afstamming van de cultuur en de productiemethode een product meer dan welke afzonderlijke plaats van oorsprong ook. Vaak wordt gezegd dat de naam is verward met de Japanse kombu-cha, kelpthee; een verhaal dat een arts genaamd Kombu in 414 n.Chr. thee aan een Japanse keizer aanbood, moet als traditie worden gelezen, niet als gedocumenteerde geschiedenis."
+   },
+   {
+    "h": "De fermentatieomgeving",
+    "p": "Bij kombucha werkt de fermentatieomgeving directer dan het terroir van een theetuin. De oorsprong en kwaliteit van de basisthee, de hoeveelheid suiker, het karakter van het water en de microbiële samenstelling van de cultuur vormen de basis van de smaak. Een wijde opening van het vat stelt meer oppervlak bloot aan zuurstof, wat azijnzuurbacteriën stimuleert en de zuurgraad sneller verdiept, terwijl warmere temperaturen het metabolisme van zowel gisten als bacteriën versnellen. De cellulosefilm die zich aan het oppervlak vormt, is een structuur die door de cultuur wordt gemaakt; de dikte alleen garandeert geen kwaliteit. Bij een tweede fermentatie met fruit of gember creëren de oorsprong en het suikergehalte van het toegevoegde ingrediënt een nieuwe laag. Producten met dezelfde naam kunnen daarom, afhankelijk van de omstandigheden in de fermentatieruimte, in heel verschillende smaakrichtingen bewegen."
+   },
+   {
+    "h": "Aroma en smaak",
+    "p": "Goed gefermenteerde kombucha begint met een zuurgraad die doet denken aan appelazijn, gevolgd door resterende zoetheid en het aroma van de basisthee, terwijl koolstofdioxide licht prikkelt in de mond. Een basis van zwarte thee geeft doorgaans een diepere kleur en rondere indruk, terwijl een basis van groene thee helderder en grassiger is. Wanneer fruit of gember wordt toegevoegd, verschuift het centrum van het aroma naar dat ingrediënt, dus het is het beste om eerst de balans van de eerste fermentatie te beoordelen. Als alleen een scherpe azijnzuurgraad overblijft, of als zoetheid er zwaar overheen ligt, is de fermentatie te ver naar één kant doorgeslagen. Zichtbare schimmel of een rottende geur is geen kwestie van proefbeoordeling; zo'n partij moet worden weggegooid."
+   },
+   {
+    "h": "De chemie van fermentatie",
+    "p": "Kombuchafermentatie verbindt twee stadia van metabolisme. Gisten splitsen sucrose in glucose en fructose en zetten die om in ethanol en koolstofdioxide; azijnzuur- en andere bacteriën oxideren de ethanol vervolgens tot organische zuren zoals azijnzuur en gluconzuur. Naarmate zuren zich ophopen, wordt de omgeving zuurder en reguleert zij zowel het tempo van de fermentatie als de microbiële gemeenschap. Enige cafeïne en polyfenolen uit de basisthee blijven na fermentatie aanwezig, maar hun hoeveelheden hangen af van de grondstof en verdunning. Commerciële producten kunnen een kleine hoeveelheid alcohol bevatten, en als de fermentatie na het bottelen doorgaat, kunnen koolzuur, zuurgraad en alcoholconcentratie allemaal veranderen."
+   },
+   {
+    "h": "Maken, serveren en bewaren",
+    "p": "Gezoete zwarte of groene thee wordt afgekoeld, geënt met de cultuur en startvloeistof, afgedekt zodat lucht kan passeren, en enkele dagen gefermenteerd. Zodra zuurgraad en zoetheid in balans zijn, wordt het gebotteld, soms met fruit of gember voor een tweede fermentatie die koolzuur opbouwt. De cultuur delen met buren zodat elk huishouden zijn eigen fermentatie kan voortzetten, maakt deel uit van de kombuchacultuur, en dezelfde ingrediënten leveren van huis tot huis iets verschillende smaken op. Serveer koud op 4–8 °C en open de fles langzaam zodat het koolzuur er niet uitspuit; bewaar gekoeld en drink het snel na opening, want als het warm blijft staan, gaat de fermentatie door en nemen zuurgraad en bruis toe. Rijke voeding, pittige gerechten en salades passen er goed bij, omdat de zuurheid en het bruis vet wegspoelen. Als gefermenteerde drank kan het een spoor van alcohol bevatten, dus kinderen en zwangere vrouwen doen er goed aan het etiket te controleren."
+   }
+  ],
+  "pl": [
+   {
+    "h": "Nazwa i pochodzenie",
+    "p": "Kombucha nie jest herbatą parzoną z liści do natychmiastowego picia, lecz słodzoną herbatą czarną lub zieloną fermentowaną przez symbiotyczną kulturę drożdży i bakterii kwasu octowego. Jej pochodzenie często umieszcza się w północno-wschodnich Chinach lub wokół Morza Bohai, jednak wczesna dokumentacja jest zbyt skąpa, by ustalić datę. Twierdzenia, że pito ją około 220 r. p.n.e., najlepiej czytać jako późniejszą tradycję powtarzaną w ogólnych opracowaniach, a nie jako udokumentowany początek. Jaśniejsza sekwencja to jej pojawienie się w piśmiennictwie europejskim w połowie XIX wieku, rozprzestrzenienie się przez Rosję, Europę Wschodnią i Niemcy na początku XX wieku oraz japońska moda na domowe warzenie po ukazaniu się popularnej książki w 1974 roku. Dziś produkty butelkowane i fermentacja domowa współistnieją, a rodowód kultury i metoda produkcji określają produkt bardziej niż jakiekolwiek jedno miejsce pochodzenia. Mówi się często, że nazwa została pomylona z japońską kombu-cha, herbatą z wodorostów kelp; opowieść, że lekarz imieniem Kombu ofiarował herbatę japońskiemu cesarzowi w 414 r. n.e., należy czytać jako tradycję, nie udokumentowaną historię."
+   },
+   {
+    "h": "Środowisko fermentacji",
+    "p": "W przypadku kombuchy środowisko fermentacji działa bardziej bezpośrednio niż terroir ogrodu herbacianego. Pochodzenie i gatunek herbaty bazowej, ilość cukru, charakter wody oraz skład mikrobiologiczny kultury tworzą podstawę smaku. Szeroki otwór naczynia wystawia większą powierzchnię na tlen, sprzyjając bakteriom kwasu octowego i szybciej pogłębiając kwasowość, natomiast wyższe temperatury przyspieszają metabolizm zarówno drożdży, jak i bakterii. Błonka celulozowa tworząca się na powierzchni jest strukturą wytwarzaną przez kulturę; sama jej grubość nie gwarantuje jakości. W drugiej fermentacji z owocami lub imbirem pochodzenie i zawartość cukru dodanego składnika tworzą kolejną warstwę. Produkty o tej samej nazwie mogą więc zmierzać w dość różnych kierunkach smakowych w zależności od warunków pomieszczenia fermentacji."
+   },
+   {
+    "h": "Aromat i smak",
+    "p": "Dobrze sfermentowana kombucha zaczyna się kwasowością przypominającą ocet jabłkowy, po której następuje resztkowa słodycz i aromat herbaty bazowej, a dwutlenek węgla lekko szczypie w usta. Baza z herbaty czarnej zwykle daje głębszy kolor i bardziej okrągłe wrażenie, natomiast baza z herbaty zielonej jest jaśniejsza i bardziej trawiasta. Gdy doda się owoce lub imbir, centrum aromatu przesuwa się ku temu składnikowi, dlatego najlepiej najpierw ocenić równowagę pierwszej fermentacji. Jeśli pozostaje jedynie ostra octowa kwasowość albo słodycz ciężko ją przykrywa, fermentacja przechyliła się zbyt daleko w jedną stronę. Widoczna pleśń lub zgniły zapach nie są kwestią oceny smakowej; taką partię należy wyrzucić."
+   },
+   {
+    "h": "Chemia fermentacji",
+    "p": "Fermentacja kombuchy łączy dwa etapy metabolizmu. Drożdże rozszczepiają sacharozę na glukozę i fruktozę i przekształcają je w etanol i dwutlenek węgla; bakterie kwasu octowego i inne bakterie utleniają następnie etanol do kwasów organicznych, takich jak kwas octowy i kwas glukonowy. W miarę gromadzenia się kwasów środowisko staje się bardziej kwaśne i reguluje zarówno tempo fermentacji, jak i społeczność drobnoustrojów. Część kofeiny i polifenoli z herbaty bazowej pozostaje po fermentacji, lecz ich ilości zależą od surowca i rozcieńczenia. Produkty handlowe mogą zawierać niewielką ilość alkoholu, a jeśli fermentacja trwa po zabutelkowaniu, nasycenie gazem, kwasowość i stężenie alkoholu mogą się zmieniać."
+   },
+   {
+    "h": "Przygotowanie, podawanie i przechowywanie",
+    "p": "Słodzoną herbatę czarną lub zieloną studzi się, szczepi kulturą i płynem startowym, przykrywa tak, by powietrze mogło przechodzić, i fermentuje przez kilka dni. Gdy kwasowość i słodycz są zrównoważone, butelkuje się ją, czasem z owocami lub imbirem do drugiej fermentacji, która buduje nasycenie gazem. Dzielenie się kulturą z sąsiadami, aby każde gospodarstwo mogło kontynuować własną fermentację, jest częścią kultury kombuchy, a te same składniki dają nieco inne smaki w różnych domach. Podawać schłodzoną w temperaturze 4–8 °C i otwierać butelkę powoli, aby gaz nie wystrzelił; przechowywać w lodówce i wypić wkrótce po otwarciu, ponieważ pozostawiona w cieple fermentacja trwa, a kwasowość i musowanie rosną. Dobrze pasują do niej tłuste potrawy, dania pikantne i sałatki, gdyż kwasowość i musowanie spłukują tłuszcz. Jako napój fermentowany może zawierać ślad alkoholu, dlatego dzieci i kobiety w ciąży dobrze zrobią, sprawdzając etykietę."
+   }
+  ],
+  "pt": [
+   {
+    "h": "Nome e origens",
+    "p": "A kombucha não é um chá preparado a partir de folhas para beber de imediato, mas chá preto ou verde adoçado fermentado por uma cultura simbiótica de leveduras e bactérias do ácido acético. A sua origem é frequentemente situada no nordeste da China ou em torno do mar de Bohai, mas a documentação inicial é demasiado escassa para fixar uma data. As afirmações de que era bebida por volta de 220 a.C. devem ser lidas como uma tradição posterior repetida em relatos gerais, e não como um começo documentado. A sequência mais clara é o seu aparecimento na escrita europeia em meados do século XIX, a sua propagação pela Rússia, Europa de Leste e Alemanha no início do século XX, e uma moda de produção caseira no Japão depois de um livro popular ter surgido em 1974. Hoje, os produtos engarrafados e a fermentação caseira coexistem, e a linhagem da cultura e o método de produção definem um produto mais do que qualquer lugar de origem único. Diz-se frequentemente que o nome foi confundido com o kombu-cha japonês, chá de alga kelp; a história de que um médico chamado Kombu apresentou chá a um imperador japonês em 414 d.C. deve ser lida como tradição, não como história documentada."
+   },
+   {
+    "h": "O ambiente de fermentação",
+    "p": "Para a kombucha, o ambiente de fermentação atua mais diretamente do que o terroir de um jardim de chá. A origem e a qualidade do chá de base, a quantidade de açúcar, o caráter da água e a composição microbiana da cultura formam a base do sabor. A boca larga de um recipiente expõe mais superfície ao oxigénio, favorecendo as bactérias do ácido acético e aprofundando a acidez mais depressa, enquanto temperaturas mais quentes aceleram o metabolismo tanto das leveduras como das bactérias. A película de celulose que se forma à superfície é uma estrutura feita pela cultura; a sua espessura, por si só, não garante qualidade. Numa segunda fermentação com fruta ou gengibre, a origem e o teor de açúcar do ingrediente acrescentado criam outra camada. Produtos com o mesmo nome podem, por isso, seguir direções de sabor bastante diferentes conforme as condições da sala de fermentação."
+   },
+   {
+    "h": "Aroma e sabor",
+    "p": "Uma kombucha bem fermentada começa com uma acidez que lembra vinagre de maçã, seguida da doçura residual e do aroma do chá de base, enquanto o dióxido de carbono pica levemente a boca. Uma base de chá preto tende a dar uma cor mais profunda e uma impressão mais redonda, ao passo que uma base de chá verde é mais clara e mais herbácea. Quando se acrescenta fruta ou gengibre, o centro do aroma desloca-se para esse ingrediente, pelo que é melhor avaliar primeiro o equilíbrio da fermentação primária. Se restar apenas uma acidez cortante de vinagre, ou se a doçura se sobrepuser pesadamente, a fermentação inclinou-se demasiado para um lado. Bolor visível ou um cheiro pútrido não são matéria para julgamento pela prova; um lote assim deve ser descartado."
+   },
+   {
+    "h": "A química da fermentação",
+    "p": "A fermentação da kombucha une duas fases de metabolismo. As leveduras dividem a sacarose em glicose e frutose e convertem-nas em etanol e dióxido de carbono; as bactérias do ácido acético e outras bactérias oxidam depois o etanol em ácidos orgânicos, como o ácido acético e o ácido glucónico. À medida que os ácidos se acumulam, o ambiente torna-se mais ácido e regula tanto o ritmo da fermentação como a comunidade microbiana. Parte da cafeína e dos polifenóis do chá de base permanece após a fermentação, mas as suas quantidades dependem da matéria-prima e da diluição. Os produtos comerciais podem conter uma pequena quantidade de álcool e, se a fermentação continuar após o engarrafamento, a carbonatação, a acidez e a concentração de álcool podem todas mudar."
+   },
+   {
+    "h": "Preparação, serviço e conservação",
+    "p": "O chá preto ou verde adoçado é arrefecido, inoculado com a cultura e o líquido iniciador, coberto de modo a deixar passar o ar e fermentado durante vários dias. Quando a acidez e a doçura estão equilibradas, é engarrafado, por vezes com fruta ou gengibre para uma segunda fermentação que cria carbonatação. Partilhar a cultura com os vizinhos para que cada casa possa continuar a sua própria fermentação faz parte da cultura da kombucha, e os mesmos ingredientes produzem sabores ligeiramente diferentes de casa para casa. Sirva frio, a 4–8 °C, e abra a garrafa devagar para que a carbonatação não saia de repente; mantenha refrigerado e beba pouco depois de abrir, porque, deixado ao calor, a fermentação continua e a acidez e a efervescência aumentam. Comida rica, pratos picantes e saladas combinam bem com ela, pois a acidez e a efervescência enxaguam a gordura. Como bebida fermentada, pode conter um vestígio de álcool, pelo que crianças e grávidas fazem bem em verificar o rótulo."
+   }
+  ],
+  "ru": [
+   {
+    "h": "Название и происхождение",
+    "p": "Комбуча — это не чай, заваренный из листьев для немедленного употребления, а подслащённый чёрный или зелёный чай, ферментированный симбиотической культурой дрожжей и уксуснокислых бактерий. Её происхождение часто связывают с северо-восточным Китаем или районом Бохайского моря, однако ранних документальных свидетельств слишком мало, чтобы установить точную дату. Утверждения о том, что её пили около 220 года до н. э., лучше рассматривать как позднюю традицию, повторяемую в общих описаниях, а не как документированное начало. Более ясная последовательность такова: появление в европейских письменных источниках к середине XIX века, распространение через Россию, Восточную Европу и Германию в начале XX века и мода на домашнее приготовление в Японии после выхода популярной книги в 1974 году. Сегодня бутилированные продукты и домашняя ферментация сосуществуют, и продукт определяет скорее происхождение культуры и способ производства, чем какое-либо одно место возникновения. Часто говорят, что название было спутано с японским комбу-тя — чаем из водоросли комбу; историю о том, что врач по имени Комбу в 414 году н. э. преподнёс чай японскому императору, следует воспринимать как предание, а не как документированную историю."
+   },
+   {
+    "h": "Среда ферментации",
+    "p": "Для комбучи среда ферментации действует более непосредственно, чем терруар чайного сада. Происхождение и сорт базового чая, количество сахара, характер воды и микробный состав культуры образуют основу вкуса. Широкое горлышко сосуда открывает большую поверхность доступу кислорода, стимулируя уксуснокислые бактерии и быстрее усиливая кислотность, а более тёплые температуры ускоряют метаболизм как дрожжей, так и бактерий. Целлюлозная плёнка, образующаяся на поверхности, — это структура, созданная культурой; одна лишь её толщина не гарантирует качества. При вторичной ферментации с фруктами или имбирём происхождение и содержание сахара в добавленном ингредиенте создают ещё один слой. Поэтому продукты с одинаковым названием могут двигаться в совершенно разных вкусовых направлениях в зависимости от условий помещения для ферментации."
+   },
+   {
+    "h": "Аромат и вкус",
+    "p": "Хорошо ферментированная комбуча начинается с кислотности, напоминающей яблочный уксус, за которой следуют остаточная сладость и аромат базового чая, а углекислый газ слегка покалывает во рту. Основа из чёрного чая, как правило, даёт более глубокий цвет и более округлое впечатление, тогда как основа из зелёного чая прозрачнее и более травяниста. Когда добавляют фрукты или имбирь, центр аромата смещается к этому ингредиенту, поэтому лучше сначала оценить баланс первичной ферментации. Если остаётся только резкая уксусная кислотность или если сладость тяжело нависает над ней, ферментация слишком сильно склонилась в одну сторону. Видимая плесень или гнилостный запах — не предмет дегустационной оценки; такую партию следует выбросить."
+   },
+   {
+    "h": "Химия ферментации",
+    "p": "Ферментация комбучи объединяет две стадии метаболизма. Дрожжи расщепляют сахарозу на глюкозу и фруктозу и превращают их в этанол и углекислый газ; затем уксуснокислые и другие бактерии окисляют этанол в органические кислоты, такие как уксусная и глюконовая. По мере накопления кислот среда становится более кислой и регулирует как темп ферментации, так и микробное сообщество. Некоторое количество кофеина и полифенолов из базового чая остаётся после ферментации, но их количество зависит от сырья и разбавления. Коммерческие продукты могут содержать небольшое количество алкоголя, и если ферментация продолжается после розлива в бутылки, газация, кислотность и концентрация алкоголя могут меняться."
+   },
+   {
+    "h": "Приготовление, подача и хранение",
+    "p": "Подслащённый чёрный или зелёный чай охлаждают, вносят в него культуру и стартовую жидкость, накрывают так, чтобы проходил воздух, и ферментируют несколько дней. Как только кислотность и сладость приходят в равновесие, напиток разливают по бутылкам, иногда с фруктами или имбирём для вторичной ферментации, создающей газацию. Делиться культурой с соседями, чтобы каждое домохозяйство могло продолжать собственную ферментацию, — часть культуры комбучи, и одни и те же ингредиенты дают немного разные вкусы от дома к дому. Подавайте охлаждённой при 4–8 °C и открывайте бутылку медленно, чтобы газ не вырвался наружу; храните в холодильнике и выпивайте вскоре после открытия, потому что в тепле ферментация продолжается, а кислотность и шипучесть усиливаются. Жирная пища, острые блюда и салаты хорошо подходят к ней, так как кислинка и шипучесть смывают жир. Как ферментированный напиток, она может содержать следы алкоголя, поэтому детям и беременным женщинам стоит проверять этикетку."
+   }
+  ],
+  "sv": [
+   {
+    "h": "Namn och ursprung",
+    "p": "Kombucha är inte ett te bryggt av blad för omedelbar konsumtion, utan sötat svart eller grönt te fermenterat av en symbiotisk kultur av jäst och ättiksyrabakterier. Dess ursprung placeras ofta i nordöstra Kina eller runt Bohaibukten, men tidig dokumentation är för tunn för att fastställa ett datum. Påståenden om att det dracks omkring 220 f.Kr. bör bäst läsas som en senare tradition som upprepas i allmänna redogörelser snarare än som en dokumenterad början. Den tydligare följden är dess framträdande i europeiska skrifter vid mitten av artonhundratalet, dess spridning genom Ryssland, Östeuropa och Tyskland i början av nittonhundratalet, och en japansk hembryggningsmode efter att en populär bok kom ut 1974. I dag samexisterar buteljerade produkter och hemfermentering, och kulturens härstamning och produktionsmetoden definierar en produkt mer än någon enskild ursprungsplats. Namnet sägs ofta ha förväxlats med japansk kombu-cha, tångte; en berättelse om att en läkare vid namn Kombu presenterade te för en japansk kejsare år 414 e.Kr. bör läsas som tradition, inte dokumenterad historia."
+   },
+   {
+    "h": "Fermenteringsmiljön",
+    "p": "För kombucha verkar fermenteringsmiljön mer direkt än en teträdgårds terroir. Basteets ursprung och kvalitet, mängden socker, vattnets karaktär och kulturens mikrobiella sammansättning utgör smakens grund. En vid kärlmynning exponerar mer yta för syre, vilket uppmuntrar ättiksyrabakterier och fördjupar syrligheten snabbare, medan varmare temperaturer påskyndar metabolismen hos både jäst och bakterier. Cellulosahinnan som bildas på ytan är en struktur gjord av kulturen; dess tjocklek ensam garanterar inte kvalitet. Vid en andra fermentering med frukt eller ingefära skapar den tillsatta ingrediensens ursprung och sockerhalt ytterligare ett lager. Produkter med samma namn kan därför röra sig i ganska olika smakriktningar beroende på förhållandena i fermenteringsrummet."
+   },
+   {
+    "h": "Arom och smak",
+    "p": "Välfermenterad kombucha börjar med en syrlighet som påminner om äppelvinäger, följd av kvarvarande sötma och aromen av basteet, medan koldioxid lätt sticker i munnen. En bas av svart te tenderar att ge djupare färg och rundare intryck, medan en bas av grönt te är klarare och gräsigare. När frukt eller ingefära tillsätts flyttas aromens centrum mot den ingrediensen, så det är bäst att först bedöma balansen i den primära fermenteringen. Om bara en skarp vinägersyrlighet återstår, eller om sötman ligger tungt över den, har fermenteringen lutat för långt åt ett håll. Synlig mögel eller en rutten lukt är inte en fråga för smakbedömning; en sådan sats bör kasseras."
+   },
+   {
+    "h": "Fermenteringens kemi",
+    "p": "Kombuchafermentering förenar två stadier av metabolism. Jäst delar sackaros i glukos och fruktos och omvandlar dem till etanol och koldioxid; ättiksyra- och andra bakterier oxiderar sedan etanolen till organiska syror såsom ättiksyra och glukonsyra. När syror ackumuleras blir miljön surare och reglerar både fermenteringens takt och det mikrobiella samhället. En del koffein och polyfenoler från basteet finns kvar efter fermenteringen, men deras mängder beror på råmaterialet och utspädningen. Kommersiella produkter kan innehålla en liten mängd alkohol, och om fermenteringen fortsätter efter buteljering kan kolsyra, syrlighet och alkoholkoncentration alla förändras."
+   },
+   {
+    "h": "Tillverkning, servering och förvaring",
+    "p": "Sötat svart eller grönt te kyls, ympas med kulturen och startvätska, täcks så att luft kan passera, och fermenteras i flera dagar. När syrlighet och sötma är i balans buteljeras det, ibland med frukt eller ingefära för en andra fermentering som bygger upp kolsyra. Att dela kulturen med grannar så att varje hushåll kan fortsätta sin egen fermentering är en del av kombuchakulturen, och samma ingredienser ger något olika smaker från hus till hus. Servera kallt vid 4–8 °C och öppna flaskan långsamt så att kolsyran inte rusar ut; förvara i kylskåp och drick snart efter öppnandet, eftersom fermenteringen fortsätter om den lämnas varm och syrligheten och bubblorna ökar. Rik mat, kryddstarka rätter och sallader passar väl till det, eftersom syrligheten och bubblorna sköljer bort fett. Som fermenterad dryck kan det innehålla ett spår av alkohol, så barn och gravida kvinnor gör klokt i att kontrollera etiketten."
+   }
+  ],
+  "th": [
+   {
+    "h": "ชื่อและต้นกำเนิด",
+    "p": "คอมบูชาไม่ใช่ชาที่ชงจากใบเพื่อดื่มทันที แต่เป็นชาดำหรือชาเขียวที่เติมน้ำตาลแล้วหมักด้วยกลุ่มจุลินทรีย์ที่อยู่ร่วมกันแบบพึ่งพากันของยีสต์และแบคทีเรียกรดอะซิติก ต้นกำเนิดของมันมักถูกวางไว้ทางตะวันออกเฉียงเหนือของจีนหรือรอบทะเลโป๋ไห่ แต่เอกสารยุคแรกมีน้อยเกินไปที่จะกำหนดปีได้ ข้ออ้างว่ามันถูกดื่มราว 220 ปีก่อนคริสตกาลควรอ่านว่าเป็นธรรมเนียมในภายหลังที่ถูกเล่าซ้ำในงานเขียนทั่วไป มากกว่าจะเป็นจุดเริ่มต้นที่มีเอกสารยืนยัน ลำดับที่ชัดเจนกว่าคือการปรากฏในงานเขียนยุโรปในช่วงกลางศตวรรษที่สิบเก้า การแพร่ผ่านรัสเซีย ยุโรปตะวันออก และเยอรมนีในช่วงต้นศตวรรษที่ยี่สิบ และกระแสการหมักเองที่บ้านในญี่ปุ่นหลังหนังสือยอดนิยมเล่มหนึ่งออกในปี 1974 ปัจจุบันผลิตภัณฑ์บรรจุขวดและการหมักที่บ้านอยู่ร่วมกัน และสายพันธุ์ของเชื้อหมักกับวิธีผลิตเป็นตัวกำหนดผลิตภัณฑ์มากกว่าสถานที่ต้นกำเนิดเพียงแห่งเดียว ชื่อมักถูกกล่าวว่าสับสนกับคอมบุชะของญี่ปุ่น คือชาสาหร่ายเคลป์ เรื่องเล่าที่แพทย์ชื่อคอมบุถวายชาแด่จักรพรรดิญี่ปุ่นในปี ค.ศ. 414 ควรอ่านว่าเป็นตำนาน ไม่ใช่ประวัติศาสตร์ที่มีเอกสารยืนยัน"
+   },
+   {
+    "h": "สภาพแวดล้อมการหมัก",
+    "p": "สำหรับคอมบูชา สภาพแวดล้อมการหมักส่งผลโดยตรงกว่าสภาพดินและภูมิอากาศของสวนชา แหล่งที่มาและเกรดของชาพื้นฐาน ปริมาณน้ำตาล ลักษณะของน้ำ และองค์ประกอบจุลินทรีย์ของเชื้อหมักเป็นรากฐานของรสชาติ ปากภาชนะที่กว้างเปิดพื้นผิวให้สัมผัสออกซิเจนมากขึ้น ส่งเสริมแบคทีเรียกรดอะซิติกและทำให้ความเป็นกรดลึกขึ้นเร็วขึ้น ขณะที่อุณหภูมิที่อุ่นกว่าเร่งการเผาผลาญของทั้งยีสต์และแบคทีเรีย แผ่นเซลลูโลสที่ก่อตัวบนผิวเป็นโครงสร้างที่เชื้อหมักสร้างขึ้น ความหนาของมันเพียงอย่างเดียวไม่รับประกันคุณภาพ ในการหมักครั้งที่สองกับผลไม้หรือขิง แหล่งที่มาและปริมาณน้ำตาลของส่วนผสมที่เติมสร้างอีกชั้นหนึ่ง ผลิตภัณฑ์ชื่อเดียวกันจึงสามารถไปในทิศทางรสชาติที่ต่างกันมากตามเงื่อนไขของห้องหมัก"
+   },
+   {
+    "h": "กลิ่นและรสชาติ",
+    "p": "คอมบูชาที่หมักดีเริ่มด้วยความเป็นกรดที่ชวนให้นึกถึงน้ำส้มสายชูแอปเปิล ตามด้วยความหวานที่เหลือและกลิ่นของชาพื้นฐาน ขณะที่คาร์บอนไดออกไซด์ซ่าเบา ๆ ในปาก พื้นฐานชาดำมักให้สีเข้มกว่าและความรู้สึกกลมกว่า ส่วนพื้นฐานชาเขียวใสกว่าและมีกลิ่นหญ้ามากกว่า เมื่อเติมผลไม้หรือขิง ศูนย์กลางของกลิ่นจะเลื่อนไปทางส่วนผสมนั้น จึงดีที่สุดที่จะประเมินความสมดุลของการหมักครั้งแรกก่อน หากเหลือเพียงความเป็นกรดน้ำส้มสายชูที่แหลมคม หรือความหวานหนักอึ้งทับอยู่ การหมักได้เอียงไปทางหนึ่งมากเกินไป ราที่มองเห็นได้หรือกลิ่นเน่าไม่ใช่เรื่องของการชิมเพื่อตัดสิน ควรทิ้งชุดนั้นไป"
+   },
+   {
+    "h": "เคมีของการหมัก",
+    "p": "การหมักคอมบูชาเชื่อมสองระยะของการเผาผลาญ ยีสต์แยกซูโครสเป็นกลูโคสและฟรักโทสและเปลี่ยนเป็นเอทานอลและคาร์บอนไดออกไซด์ จากนั้นแบคทีเรียกรดอะซิติกและแบคทีเรียอื่นออกซิไดซ์เอทานอลเป็นกรดอินทรีย์ เช่น กรดอะซิติกและกรดกลูโคนิก เมื่อกรดสะสม สภาพแวดล้อมเป็นกรดมากขึ้นและควบคุมทั้งจังหวะการหมักและชุมชนจุลินทรีย์ คาเฟอีนและโพลีฟีนอลบางส่วนจากชาพื้นฐานยังคงอยู่หลังการหมัก แต่ปริมาณขึ้นอยู่กับวัตถุดิบและการเจือจาง ผลิตภัณฑ์เชิงพาณิชย์อาจมีแอลกอฮอล์ปริมาณเล็กน้อย และหากการหมักดำเนินต่อหลังบรรจุขวด ความซ่า ความเป็นกรด และความเข้มข้นของแอลกอฮอล์ล้วนเปลี่ยนได้"
+   },
+   {
+    "h": "การทำ การเสิร์ฟ และการเก็บรักษา",
+    "p": "ชาดำหรือชาเขียวที่เติมน้ำตาลจะถูกทำให้เย็น ใส่เชื้อหมักและน้ำเชื้อเริ่มต้น ปิดไว้ให้อากาศผ่านได้ และหมักหลายวัน เมื่อความเป็นกรดและความหวานสมดุลแล้วจะบรรจุขวด บางครั้งใส่ผลไม้หรือขิงสำหรับการหมักครั้งที่สองที่สร้างความซ่า การแบ่งเชื้อหมักให้เพื่อนบ้านเพื่อให้แต่ละบ้านหมักของตนเองต่อได้เป็นส่วนหนึ่งของวัฒนธรรมคอมบูชา และส่วนผสมเดียวกันให้รสชาติที่ต่างกันเล็กน้อยจากบ้านหนึ่งไปอีกบ้านหนึ่ง เสิร์ฟเย็นที่ 4–8 °C และเปิดขวดช้า ๆ เพื่อให้ความซ่าไม่พุ่งออกมา เก็บในตู้เย็นและดื่มเร็วหลังเปิด เพราะหากทิ้งไว้ในที่อุ่น การหมักจะดำเนินต่อและความเป็นกรดกับความซ่าจะเพิ่มขึ้น อาหารมัน อาหารเผ็ด และสลัดเข้ากันได้ดี เพราะความเปรี้ยวและความซ่าชะล้างไขมัน ในฐานะเครื่องดื่มหมัก มันอาจมีแอลกอฮอล์เพียงเล็กน้อย เด็กและสตรีมีครรภ์จึงควรตรวจสอบฉลาก"
+   }
+  ],
+  "tur": [
+   {
+    "h": "Adı ve kökeni",
+    "p": "Kombucha, hemen içmek için yapraklardan demlenen bir çay değil, tatlandırılmış siyah veya yeşil çayın maya ve asetik asit bakterilerinden oluşan simbiyotik bir kültürle fermente edilmiş hâlidir. Kökeni sıklıkla Çin'in kuzeydoğusuna veya Bohai Denizi çevresine yerleştirilir, ancak erken dönem belgeleri bir tarih belirlemek için fazla yetersizdir. MÖ 220 dolaylarında içildiği yönündeki iddialar, belgelenmiş bir başlangıçtan ziyade genel anlatılarda tekrarlanan daha geç bir gelenek olarak okunmalıdır. Daha net sıralama, 19. yüzyılın ortalarına gelindiğinde Avrupa yazılarında ortaya çıkışı, 20. yüzyılın başlarında Rusya, Doğu Avrupa ve Almanya üzerinden yayılışı ve 1974'te popüler bir kitabın yayımlanmasının ardından Japonya'da evde yapım modasıdır. Bugün şişelenmiş ürünler ile evde fermentasyon bir arada var olur ve bir ürünü tek bir köken yerinden çok kültürün soyu ve üretim yöntemi tanımlar. Adının sıklıkla Japon kombu-cha'sı, yani kelp çayı ile karıştırıldığı söylenir; Kombu adlı bir hekimin MS 414'te bir Japon imparatoruna çay sunduğu hikâyesi belgelenmiş tarih değil, gelenek olarak okunmalıdır."
+   },
+   {
+    "h": "Fermentasyon ortamı",
+    "p": "Kombucha için fermentasyon ortamı, bir çay bahçesinin teruarından daha doğrudan etki eder. Temel çayın kökeni ve kalitesi, şeker miktarı, suyun karakteri ve kültürün mikrobiyal bileşimi lezzetin temelini oluşturur. Geniş bir kap ağzı daha fazla yüzeyi oksijene maruz bırakarak asetik asit bakterilerini teşvik eder ve asiditeyi daha hızlı derinleştirirken, daha sıcak sıcaklıklar hem mayaların hem de bakterilerin metabolizmasını hızlandırır. Yüzeyde oluşan selüloz pelikül, kültür tarafından yapılan bir yapıdır; kalınlığı tek başına kaliteyi garanti etmez. Meyve veya zencefille yapılan ikinci fermentasyonda, eklenen malzemenin kökeni ve şeker içeriği başka bir katman oluşturur. Bu nedenle aynı ada sahip ürünler, fermentasyon odasının koşullarına göre oldukça farklı lezzet yönlerine gidebilir."
+   },
+   {
+    "h": "Aroma ve tat",
+    "p": "İyi fermente edilmiş kombucha, elma sirkesini andıran bir asiditeyle başlar; ardından kalan tatlılık ve temel çayın aroması gelirken karbondioksit ağızda hafifçe karıncalanır. Siyah çay temeli daha derin bir renk ve daha yuvarlak bir izlenim verme eğilimindeyken, yeşil çay temeli daha berrak ve daha çimenimsidir. Meyve veya zencefil eklendiğinde aromanın merkezi o malzemeye kayar, bu yüzden önce birincil fermentasyonun dengesini değerlendirmek en iyisidir. Yalnızca keskin bir sirke asiditesi kalıyorsa veya tatlılık onun üzerinde ağır bir şekilde oturuyorsa, fermentasyon bir yöne fazla eğilmiştir. Görünen küf veya kokuşmuş bir koku, tatma değerlendirmesi konusu değildir; böyle bir parti atılmalıdır."
+   },
+   {
+    "h": "Fermentasyonun kimyası",
+    "p": "Kombucha fermentasyonu iki metabolizma aşamasını birleştirir. Mayalar sakarozu glikoz ve fruktoza ayırır ve bunları etanol ve karbondioksite dönüştürür; asetik asit ve diğer bakteriler daha sonra etanolü asetik ve glukonik asit gibi organik asitlere oksitler. Asitler biriktikçe ortam daha asidik hâle gelir ve hem fermentasyonun hızını hem de mikrobiyal topluluğu düzenler. Temel çaydaki kafein ve polifenollerin bir kısmı fermentasyondan sonra kalır, ancak miktarları ham maddeye ve seyreltmeye bağlıdır. Ticari ürünler küçük miktarda alkol içerebilir ve fermentasyon şişelemeden sonra devam ederse karbonasyon, asidite ve alkol konsantrasyonunun hepsi değişebilir."
+   },
+   {
+    "h": "Yapımı, servisi ve saklanması",
+    "p": "Tatlandırılmış siyah veya yeşil çay soğutulur, kültür ve başlangıç sıvısıyla aşılanır, hava geçebilecek şekilde örtülür ve birkaç gün fermente edilir. Asidite ve tatlılık dengelendiğinde şişelenir, bazen karbonasyon oluşturan ikinci bir fermentasyon için meyve veya zencefille birlikte. Her hanenin kendi fermentasyonunu sürdürebilmesi için kültürü komşularla paylaşmak kombucha kültürünün bir parçasıdır ve aynı malzemeler evden eve hafifçe farklı lezzetler verir. 4–8 °C'de soğuk servis edin ve karbonasyon dışarı fışkırmasın diye şişeyi yavaşça açın; buzdolabında saklayın ve açtıktan sonra kısa sürede için, çünkü sıcak bırakılırsa fermentasyon devam eder ve asidite ile gaz artar. Zengin yemekler, baharatlı yemekler ve salatalar ona iyi uyar, çünkü ekşilik ve gaz yağı yıkayıp götürür. Fermente bir içecek olarak eser miktarda alkol barındırabileceğinden, çocukların ve hamile kadınların etiketi kontrol etmesi iyi olur."
+   }
+  ],
+  "vi": [
+   {
+    "h": "Tên gọi và nguồn gốc",
+    "p": "Kombucha không phải là trà pha từ lá để uống ngay, mà là trà đen hoặc trà xanh có đường được lên men bởi một quần thể cộng sinh gồm nấm men và vi khuẩn axit axetic. Nguồn gốc của nó thường được đặt ở đông bắc Trung Quốc hoặc quanh biển Bột Hải, nhưng tài liệu ban đầu quá ít để xác định một niên đại. Những khẳng định rằng nó đã được uống vào khoảng năm 220 TCN nên được xem là một truyền thống về sau được lặp lại trong các tài liệu phổ thông hơn là một khởi đầu có chứng cứ. Trình tự rõ ràng hơn là sự xuất hiện của nó trong văn liệu châu Âu vào giữa thế kỷ XIX, sự lan truyền qua Nga, Đông Âu và Đức vào đầu thế kỷ XX, và trào lưu tự làm tại nhà ở Nhật Bản sau khi một cuốn sách phổ biến ra đời năm 1974. Ngày nay sản phẩm đóng chai và lên men tại nhà cùng tồn tại, và dòng dõi của giống men cùng phương pháp sản xuất định nghĩa một sản phẩm hơn bất kỳ nơi xuất xứ duy nhất nào. Tên gọi thường được cho là đã bị nhầm với kombu-cha của Nhật Bản, trà tảo bẹ; câu chuyện một thầy thuốc tên Kombu dâng trà cho một hoàng đế Nhật Bản vào năm 414 CN nên được xem là truyền thuyết, không phải lịch sử có chứng cứ."
+   },
+   {
+    "h": "Môi trường lên men",
+    "p": "Đối với kombucha, môi trường lên men tác động trực tiếp hơn thổ nhưỡng của một vườn trà. Nguồn gốc và cấp độ của trà nền, lượng đường, đặc tính của nước và thành phần vi sinh của giống men tạo thành nền tảng của hương vị. Miệng bình rộng để lộ nhiều bề mặt hơn với oxy, khuyến khích vi khuẩn axit axetic và làm độ chua sâu nhanh hơn, trong khi nhiệt độ ấm hơn đẩy nhanh quá trình trao đổi chất của cả nấm men và vi khuẩn. Lớp màng cellulose hình thành trên bề mặt là một cấu trúc do giống men tạo ra; độ dày của nó tự thân không bảo đảm chất lượng. Trong lần lên men thứ hai với trái cây hoặc gừng, nguồn gốc và hàm lượng đường của nguyên liệu thêm vào tạo nên một lớp nữa. Vì vậy các sản phẩm cùng tên có thể đi theo những hướng hương vị khá khác nhau tùy theo điều kiện của phòng lên men."
+   },
+   {
+    "h": "Hương và vị",
+    "p": "Kombucha lên men tốt bắt đầu bằng độ chua gợi nhớ giấm táo, tiếp theo là vị ngọt còn lại và hương của trà nền, trong khi khí carbon dioxide khẽ châm chích trong miệng. Nền trà đen có xu hướng cho màu sâu hơn và cảm giác tròn trịa hơn, trong khi nền trà xanh trong hơn và có hương cỏ hơn. Khi thêm trái cây hoặc gừng, trung tâm hương chuyển về nguyên liệu đó, vì vậy tốt nhất nên đánh giá sự cân bằng của lần lên men đầu tiên trước. Nếu chỉ còn độ chua giấm sắc, hoặc nếu vị ngọt nặng nề phủ lên trên, quá trình lên men đã nghiêng quá xa về một hướng. Nấm mốc nhìn thấy được hoặc mùi thối rữa không phải là vấn đề để nếm thử đánh giá; mẻ như vậy nên bỏ đi."
+   },
+   {
+    "h": "Hóa học của quá trình lên men",
+    "p": "Lên men kombucha kết nối hai giai đoạn trao đổi chất. Nấm men tách sucrose thành glucose và fructose và chuyển chúng thành ethanol và carbon dioxide; vi khuẩn axit axetic và các vi khuẩn khác sau đó oxy hóa ethanol thành các axit hữu cơ như axit axetic và axit gluconic. Khi axit tích tụ, môi trường trở nên chua hơn và điều tiết cả nhịp độ lên men lẫn cộng đồng vi sinh. Một phần caffeine và polyphenol từ trà nền còn lại sau lên men, nhưng lượng của chúng phụ thuộc vào nguyên liệu và độ pha loãng. Sản phẩm thương mại có thể chứa một lượng nhỏ cồn, và nếu lên men tiếp tục sau khi đóng chai, độ ga, độ chua và nồng độ cồn đều có thể thay đổi."
+   },
+   {
+    "h": "Cách làm, cách dùng và bảo quản",
+    "p": "Trà đen hoặc trà xanh có đường được làm nguội, cấy giống men và nước mồi, đậy lại sao cho không khí có thể đi qua, và lên men trong vài ngày. Khi độ chua và vị ngọt cân bằng, nó được đóng chai, đôi khi cùng trái cây hoặc gừng cho lần lên men thứ hai tạo độ ga. Chia sẻ giống men với hàng xóm để mỗi nhà có thể tiếp tục quá trình lên men của riêng mình là một phần của văn hóa kombucha, và cùng nguyên liệu cho ra hương vị hơi khác nhau từ nhà này sang nhà khác. Dùng lạnh ở 4–8 °C và mở chai từ từ để ga không trào ra; giữ trong tủ lạnh và uống sớm sau khi mở, vì để ấm, quá trình lên men tiếp tục và độ chua cùng độ ga tăng lên. Thức ăn giàu béo, món cay và salad hợp với nó, vì vị chua và ga rửa trôi chất béo. Là thức uống lên men, nó có thể chứa một lượng cồn rất nhỏ, vì vậy trẻ em và phụ nữ mang thai nên kiểm tra nhãn."
+   }
+  ],
+  "zh-CN": [
+   {
+    "h": "名称与起源",
+    "p": "康普茶不是现泡现饮的茶叶，而是用酵母与醋酸菌共生培养物发酵加糖红茶或绿茶制成的饮料。其起源常被认为在中国东北或渤海沿岸，但早期记录不足，难以确定年代。公元前220年左右已饮用的说法，更接近后世概说中反复出现的传承。较清晰的脉络是：19世纪中叶见于欧洲文献，20世纪初传至俄罗斯、东欧与德国；日本则在1974年相关书籍流行后兴起家庭发酵。如今瓶装产品与家庭发酵并存，培养物的谱系与制作方式比单一产地更能决定产品特性。因此讨论其起源时，应区分传承叙事与可核查的传播记录。"
+   },
+   {
+    "h": "发酵环境",
+    "p": "对康普茶而言，发酵环境比茶园风土作用更直接。基底茶的产地与等级、糖量、水质以及培养物的微生物构成，共同形成风味基础。发酵容器口越宽，接触氧气的面积越大，醋酸菌活动越活跃，酸味加深越快；温度越高，酵母与细菌代谢也越快。表面形成的纤维素膜是培养物生成的结构，其厚度本身并不保证品质。加入水果或生姜进行二次发酵时，添加材料的产地与含糖量又形成一层风味。因此，同名产品也会因发酵条件不同而呈现明显差异。留作下一批引子的发酵液比例也会影响酸化速度，仅凭原料表难以复现风味。"
+   },
+   {
+    "h": "香气与滋味",
+    "p": "发酵良好的康普茶先有近似苹果醋的酸味，随后是残留甜味与基底茶香，二氧化碳气泡轻轻刺激口腔。红茶基底颜色较深、口感较圆润，绿茶基底则更清澈、带草香。加入水果或生姜后，香气中心会转向该材料，因此宜先判断一次发酵是否平衡。若只剩刺鼻醋酸，或甜味过重叠加，说明发酵已偏向一端。若出现霉斑或腐败气味，不应靠品尝判断，应直接丢弃。气泡强弱随装瓶后发酵与保存温度而变，同一产品在不同开封时点印象也可能不同。判断时也应同时观察汤色是否清澈、气泡是否细腻。这也是判断发酵平衡的参考。"
+   },
+   {
+    "h": "发酵的化学",
+    "p": "康普茶发酵是两个代谢阶段的衔接。酵母将蔗糖分解为葡萄糖与果糖，再转化为乙醇与二氧化碳；醋酸菌等细菌随后氧化乙醇，生成醋酸、葡萄糖酸等有机酸。酸不断积累使环境酸化，并调节发酵速度与微生物群落。基底茶中的咖啡因与多酚在发酵后仍有部分保留，但含量取决于原料与稀释程度。市售产品可能含微量酒精，装瓶后若发酵继续，气泡、酸味与酒精浓度都可能变化。发酵越久，残糖越少、酸越多，甜酸比例是判断发酵程度最易读的指标。因此标签上的酒精与咖啡因信息也应一并确认。"
+   },
+   {
+    "h": "制作、饮用与保存",
+    "p": "将加糖红茶或绿茶冷却，加入酵母与醋酸菌培养物及发酵液，覆以透气盖发酵数日。酸甜平衡后装瓶，有时加入水果或生姜二次发酵以产生气泡。将培养物分给邻里、延续各家发酵，是康普茶文化的另一特点，相同原料也能产生不同风味。它不是现泡茶，请在4–8℃冷饮；开瓶时放慢，以免气泡溢出。请冷藏并在开封后尽快饮用。置于温暖处发酵会继续，酸味与气泡都会增强。与丰盛食物、辛辣菜肴、沙拉很搭，酸味与气泡洗去油脂，清爽口腔。过甜的甜点可能与酸味相冲；作为发酵饮品可能含微量酒精，儿童与孕妇最好查看标签。"
+   }
+  ]
+ },
+ "cat": "basics",
+ "id": "basics-kombucha",
+ "img": "images/culture/basics-kombucha.svg",
+ "imgCredit": "Source: TEAKIPEDIA",
+ "related": [],
+ "summary": {
+  "ar": "مشروب مخمّر حامض وغازي يُصنع بتخمير الشاي المحلّى بالخمائر وبكتيريا حمض الخليك.",
+  "da": "En syrlig, kulsyreholdig fermenteret drik fremstillet ved at fermentere sødet te med gær og eddikesyrebakterier.",
+  "de": "Ein säuerliches, kohlensäurehaltiges fermentiertes Getränk, das durch die Fermentation von gesüßtem Tee mit Hefen und Essigsäurebakterien hergestellt wird.",
+  "en": "A tart, carbonated fermented drink made by fermenting sweetened tea with yeasts and acetic-acid bacteria.",
+  "es": "Una bebida fermentada ácida y carbonatada, elaborada fermentando té endulzado con levaduras y bacterias acéticas.",
+  "fi": "Kirpeä, hiilihapollinen fermentoitu juoma, joka valmistetaan fermentoimalla makeutettua teetä hiivojen ja etikkahappobakteerien avulla.",
+  "fr": "Une boisson fermentée acidulée et pétillante, obtenue en fermentant du thé sucré avec des levures et des bactéries acétiques.",
+  "hi": "मीठी चाय को यीस्ट और एसिटिक-अम्ल जीवाणुओं से किण्वित करके बनाया गया खट्टा, कार्बोनेटेड किण्वित पेय।",
+  "ind": "Minuman fermentasi berkarbonasi yang asam, dibuat dengan memfermentasi teh manis menggunakan ragi dan bakteri asam asetat.",
+  "it": "Una bevanda fermentata acidula e gassata, ottenuta fermentando tè dolcificato con lieviti e batteri acetici.",
+  "ja": "甘くした茶を酵母と酢酸菌で発酵させて作る、酸味のある炭酸発酵飲料です。",
+  "km": "ភេសជ្ជៈផ្អាប់ដែលមានជាតិជូរ និងមានឧស្ម័ន ធ្វើឡើងដោយការផ្អាប់តែដែលមានជាតិស្ករ ជាមួយមេដំបែ និងបាក់តេរីអាស៊ីតអាសេទិក។",
+  "ko": "단 차를 효모와 초산균으로 발효시킨, 새콤하고 탄산이 있는 발효 음료입니다.",
+  "mn": "Исгэгч мөөгөнцөр болон цууны хүчлийн бактериар чихэрлэсэн цайг исгэж хийдэг, исгэлэн, хийжүүлсэн исгэсэн ундаа.",
+  "ms": "Minuman fermentasi masam berkarbonat yang dibuat dengan memfermentasi teh bergula menggunakan yis dan bakteria asid asetik.",
+  "my": "သကြားထည့်ထားသော လက်ဖက်ရည်ကို တဆေးနှင့် အက်ဆစ်တစ် အက်ဆစ် ဘက်တီးရီးယားများဖြင့် အချဉ်ဖောက်ပြီး ပြုလုပ်သော ချဉ်ပြီး ဂတ်စ်ပါသည့် အချဉ်ဖောက်အချိုရည်။",
+  "nl": "Een zure, koolzuurhoudende gefermenteerde drank, gemaakt door gezoete thee te fermenteren met gisten en azijnzuurbacteriën.",
+  "pl": "Kwaśny, gazowany napój fermentowany powstający przez fermentację słodzonej herbaty drożdżami i bakteriami kwasu octowego.",
+  "pt": "Uma bebida fermentada ácida e carbonatada, feita fermentando chá adoçado com leveduras e bactérias do ácido acético.",
+  "ru": "Кисловатый газированный ферментированный напиток, который получают путём ферментации подслащённого чая дрожжами и уксуснокислыми бактериями.",
+  "sv": "En syrlig, kolsyrad fermenterad dryck som görs genom att fermentera sötat te med jäst och ättiksyrabakterier.",
+  "th": "เครื่องดื่มหมักรสเปรี้ยว มีฟองก๊าซ ทำโดยหมักชาที่เติมน้ำตาลด้วยยีสต์และแบคทีเรียกรดอะซิติก",
+  "tur": "Tatlandırılmış çayın mayalar ve asetik asit bakterileriyle fermente edilmesiyle yapılan, ekşimsi ve gazlı fermente bir içecek.",
+  "vi": "Thức uống lên men chua, có ga, được làm bằng cách lên men trà có đường với nấm men và vi khuẩn axit axetic.",
+  "zh-CN": "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。"
+ },
+ "title": {
+  "ar": "الكومبوتشا — شاي مخمّر",
+  "da": "Kombucha — Fermenteret te",
+  "de": "Kombucha — fermentierter Tee",
+  "en": "Kombucha — Tea, Fermented",
+  "es": "Kombucha — Té fermentado",
+  "fi": "Kombucha — Fermentoitu tee",
+  "fr": "Kombucha — Un thé fermenté",
+  "hi": "कोम्बुचा — किण्वित चाय",
+  "ind": "Kombucha — Teh yang Difermentasi",
+  "it": "Kombucha — Tè fermentato",
+  "ja": "コンブチャ ― 発酵した茶",
+  "km": "កុំប៊ូចា — តែដែលបានផ្អាប់",
+  "ko": "콤부차 — 차를 발효시킨 음료",
+  "mn": "Комбуча — Исгэсэн цай",
+  "ms": "Kombucha — Teh yang Difermentasi",
+  "my": "ကွန်ဘူချာ — အချဉ်ဖောက်ထားသော လက်ဖက်ရည်",
+  "nl": "Kombucha — Thee, gefermenteerd",
+  "pl": "Kombucha — herbata fermentowana",
+  "pt": "Kombucha — Chá Fermentado",
+  "ru": "Комбуча — ферментированный чай",
+  "sv": "Kombucha — Fermenterat te",
+  "th": "คอมบูชา — ชาหมัก",
+  "tur": "Kombucha — Fermente Çay",
+  "vi": "Kombucha — Trà lên men",
+  "zh-CN": "康普茶——发酵的茶"
  }
 }
 ];
