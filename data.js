@@ -24932,7 +24932,7 @@ window.TEAFaiData = (function () {
     {
       id: "blend-daidaihua",
       group: "blend",
-      alias: ["대대화차", "대대귤꽃차", "다이다이화차", "회청귤꽃차"],
+      alias: ["비터오렌지꽃", "대대화차", "대대귤꽃차", "다이다이화차", "회청귤꽃차"],
       h: "玳",
       hz: "玳玳花茶",
       hs: "玳玳花茶",
@@ -24945,7 +24945,7 @@ window.TEAFaiData = (function () {
       s: [120, 90, 120],
       ox: 0,
       ko: [
-        "대대화차",
+        "비터오렌지꽃",
         "대대귤꽃의 향을 녹차에 옮긴 화차입니다. 감귤꽃의 상큼하고 맑은 향에 은은한 쓴맛과 단맛이 겹칩니다.",
         "0% (녹차 바탕)",
         "200ml에 3g",
@@ -24958,7 +24958,7 @@ window.TEAFaiData = (function () {
         "레몬 타르트, 유자 과자, 담백한 치즈케이크와 잘 맞습니다. 감귤 향이 디저트의 산미와 이어지고 녹차의 개운함이 느끼함을 씻어 줍니다. 진한 카레나 훈제 음식과는 향이 부딪히니 피하세요.",
         "85℃ 안팎의 물로 짧게 우리시면 상큼함이 살아납니다. 오래 우리면 껍질 쓴맛이 강해집니다.",
         "감귤꽃 향은 산소와 습기에 약합니다. 밀봉해 서늘하고 건조한 곳에 두고 개봉 후 몇 달 안에 드세요.",
-        "대대화차 대대귤꽃 가향차 화차 소주 감귤꽃"
+        "비터오렌지꽃 대대화차 대대귤꽃 가향차 화차 소주 감귤꽃"
       ],
       en: [
         "Daidaihua Cha",
@@ -51127,7 +51127,7 @@ window.TEAFaiData = (function () {
   "dark-jingua-gong": {"f":"dark-jingua-gong.svg","m":"exact"},
   "dark-suiyinzi": {"f":"dark-suiyinzi.svg","m":"exact"},
   "blend-bailanhua": {"f":"blend-bailanhua.jpg","m":"family","cr":"CommonsDara","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Magnolia-x-alba-blossoms.jpg"},
-  "blend-daidaihua": {"f":"blend-daidaihua.jpg","m":"family","cr":"Jpbrigand","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Daidai.jpg"},
+  "blend-daidaihua": {"f":"blend-daidaihua.svg","m":"exact"},
   "blend-zhulanhua": {"f":"blend-zhulanhua.jpg","m":"family","cr":"Forest & Kim Starr","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Starr_070123-3691_Aglaia_odorata.jpg"},
   "green-zhuyeqing": {"f":"green-zhuyeqing.svg","m":"exact"},
   "green-enshi-yulu": {"f":"green-enshi-yulu.svg","m":"exact"},
