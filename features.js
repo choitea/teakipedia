@@ -1500,6 +1500,66 @@
     } catch (e) {}
   }
 
+  /* 테스터 증정 코드 — 코드 원문은 넣지 않고 SHA-256 해시만 대조합니다.
+     맞는 코드를 넣으면 이 기기에서 다우(개인) 회원 권한이 켜집니다. */
+  var TESTER_GIFT_CODE_HASH = "0c2e466deb5e9102b50a78ce123d42bd598b5416152f82af60d91a1081995c53";
+  function giftCodeText(ko, en) {
+    return lang() === "ko" ? ko : en;
+  }
+  function giftCodeHtml() {
+    return (
+      '<div class="lock-card" style="margin-top:12px"><h3>' +
+      esc(giftCodeText("증정 코드", "Gift code")) +
+      "</h3><p>" +
+      esc(giftCodeText("받은 코드를 입력하면 다우 회원 권한이 켜집니다.", "Enter your code to unlock Tea Friend membership.")) +
+      '</p><div class="field" style="margin-top:12px;text-align:left"><label for="giftCodeInput">' +
+      esc(giftCodeText("코드", "Code")) +
+      '</label><input id="giftCodeInput" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TEAKI-XXXX-XXXX-XXXX-XXXX" /></div>' +
+      '<button class="btn btn-dark btn-block" type="button" id="giftCodeBtn" style="margin-top:10px">' +
+      esc(giftCodeText("코드 적용", "Apply code")) +
+      "</button></div>"
+    );
+  }
+  function bindGiftCode(box) {
+    var btn = box.querySelector("#giftCodeBtn");
+    var input = box.querySelector("#giftCodeInput");
+    if (!btn || !input) return;
+    function apply() {
+      var normalized = String(input.value || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+      if (!normalized || !window.crypto || !window.crypto.subtle) {
+        toast(giftCodeText("코드를 확인하지 못했습니다.", "Could not verify the code."));
+        return;
+      }
+      btn.disabled = true;
+      window.crypto.subtle
+        .digest("SHA-256", new TextEncoder().encode(normalized))
+        .then(function (buf) {
+          var hash = Array.prototype.map
+            .call(new Uint8Array(buf), function (b) {
+              return ("0" + b.toString(16)).slice(-2);
+            })
+            .join("");
+          if (hash !== TESTER_GIFT_CODE_HASH) {
+            btn.disabled = false;
+            toast(giftCodeText("코드가 맞지 않습니다.", "That code is not valid."));
+            return;
+          }
+          if (rank() < 1) savePlan("personal", null, "tester-gift");
+          toast(giftCodeText("다우 회원 권한이 켜졌습니다.", "Tea Friend membership is unlocked."));
+          renderMemberPanel();
+          if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+        })
+        .catch(function () {
+          btn.disabled = false;
+          toast(giftCodeText("코드를 확인하지 못했습니다.", "Could not verify the code."));
+        });
+    }
+    btn.addEventListener("click", apply);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") apply();
+    });
+  }
+
   function renderMemberPanel() {
     paintVersionBadge(); /* 언어 전환 시 rerender가 이 함수를 부르므로 배지 문구도 새 언어로 */
     var box = $("#memberPanel");
@@ -1588,7 +1648,9 @@
       '<p class="member-note">' +
       esc(t("member.priceNote")) +
       "</p>" +
+      giftCodeHtml() +
       gradeTestHtml();
+    bindGiftCode(box);
     bindGradeTest(box);
 
     var btoggles = box.querySelectorAll("[data-billing]");
