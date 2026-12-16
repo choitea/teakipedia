@@ -46437,84 +46437,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-          "증청 시간으로 성격을 나누는 센차 제법이 중심이며, 마키노하라에서는 잎을 오래 찌는 후카무시로 진한 수색과 맛을 만듭니다.",
-          "시즈오카차라는 이름은 시즈오카현에서 생산되는 녹차 전반을 가리키며, 마키노하라·혼야마·가와네 같은 세부 산지명을 함께 쓰는 경우가 많습니다."
+          "위조 → 유념 → 산화 → 건조의 홍차 제법으로 만들며, 기계 수확과 CTC 가공도 많습니다.",
+          "아르헨티나는 세계 9위권의 차 생산국이고, 그 중심이 미시오네스입니다. 마테의 나라로 알려졌지만 잎차 생산도 커서, 북미 아이스티 원료의 상당 부분을 공급해 왔습니다. 남미 잎차를 대표하는 산지입니다."
         ],
       "en": [
-          "Sencha manufacture distinguished by steaming time is central, and on the Makinohara Plateau deep steaming creates a darker liquor and richer taste.",
-          "The name Shizuoka tea refers to green tea produced across Shizuoka Prefecture, often used together with sub-district names such as Makinohara, Honyama and Kawane."
+          "Black-tea making — withering, rolling, oxidation, drying — often with mechanical harvesting and CTC processing.",
+          "Argentina ranks among the world's top tea producers, centred on Misiones. Known as the land of mate, it also grows leaf tea at scale and has supplied much of North America's iced-tea material. It is the representative leaf-tea region of South America."
         ],
       "zh-CN": [
-          "以蒸青时间区分性格的煎茶制法为中心，牧之原则以长时间蒸青的深蒸制法造就深汤色与浓滋味。",
-          "静冈茶之名指静冈县所产绿茶整体，常与牧之原、本山、川根等细分产地名一并使用。"
+          "萎凋→揉捻→氧化→干燥的红茶制法，机械采摘与CTC加工也多。",
+          "阿根廷是世界前九位的产茶国，中心在米西奥内斯。虽以马黛茶闻名，叶茶产量也大，长期供应北美冰茶原料，是南美叶茶的代表产区。"
         ],
       "zh-TW": [
-          "以蒸菁時間區分性格的煎茶製法為中心，牧之原則以長時間蒸菁的深蒸製法造就深湯色與濃滋味。",
-          "靜岡茶之名指靜岡縣所產綠茶整體，常與牧之原、本山、川根等細分產地名一併使用。"
+          "萎凋→揉捻→氧化→乾燥的紅茶製法，機械採摘與CTC加工也多。",
+          "阿根廷是世界前九位的產茶國，中心在米西奧內斯。雖以馬黛茶聞名，葉茶產量也大，長期供應北美冰茶原料，是南美葉茶的代表產區。"
         ]
     },
     "ko": {
       "name": "미시오네스",
-      "oneLine": "일본 최대 재배 면적을 가진 현의 증청 녹차로, 대지의 후카무시와 산간지의 맑은 센차가 함께 있습니다.",
+      "oneLine": "아르헨티나 북동부 미시오네스주의 홍차 — 남미 잎차를 대표하는 산지에서 나는 진한 수색과 맥아 단맛의 차입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
       "steepBasis": "95도에서 3분, 두 번째도 3분.",
-      "origin": "시즈오카현 전체가 산지이며 마키노하라 대지와 혼야마·가와네 산간지로 나뉘어 성격이 크게 다릅니다.",
+      "origin": "아르헨티나 북동부 미시오네스주 전체와 이웃 코리엔테스주 북동부가 산지이며, 브라질과 파라과이 사이에 끼어 있는 아열대 지역입니다.",
       "process": "위조 → 유념 → 산화 → 건조의 홍차 제법으로 만들며, 기계 수확과 CTC 가공도 많습니다.",
       "story": "아르헨티나는 세계 9위권의 차 생산국이고, 그 중심이 미시오네스입니다. 마테의 나라로 알려졌지만 잎차 생산도 커서, 북미 아이스티 원료의 상당 부분을 공급해 왔습니다. 남미 잎차를 대표하는 산지입니다.",
-      "flavor": "아사무시는 맑은 황록빛과 산뜻한 떫음, 후카무시는 진한 녹색 수색과 두터운 감칠맛·단맛이 특징입니다.",
+      "flavor": "진한 붉은 수색과 단단한 바디, 또렷한 떫음에 맥아의 단맛이 바탕을 이룹니다. CTC 제품은 성분이 빠르게 우러나 티백과 아이스티, 블렌딩 원료에 적합합니다.",
       "pairing": "고기 요리, 버터 빵, 치즈와 잘 맞습니다. 단단한 바디와 떫음이 고기의 기름기를 씻어 주고, 맥아 단맛이 빵과 이어집니다. 아이스티로 만들어 레몬을 더해도 좋습니다.",
-      "brewTip": "75~85℃에서 1분 안팎으로 우리시고, 후카무시는 잎이 잘게 우러나므로 거름망이 촘촘한 다구를 쓰십시오.",
-      "keep": "증청차는 산소와 습기에 약하므로 밀봉해 서늘하고 건조한 곳에 두고, 개봉 뒤에는 향이 옅어지기 전에 드십시오.",
+      "brewTip": "95도에서 3분. CTC 입자는 성분이 빠르게 우러나므로 오래 우리면 떫음이 강해지니 시간을 지키세요. 아이스티로 식힐 때는 조금 진하게 우려 얼음에 부으세요.",
+      "keep": "밀봉해 서늘하고 건조한 곳에 두고, 개봉 뒤에는 향이 옅어지기 전에 드십시오.",
       "keywords": "미시오네스 홍차 아르헨티나 남미 아이스티"
     },
     "en": {
       "name": "Misiones Black Tea",
-      "oneLine": "Steamed green tea from Japan's largest tea-growing prefecture by area, spanning plateau fukamushi and clear mountain sencha.",
+      "oneLine": "Black tea from Misiones Province in north-eastern Argentina — a deep liquor and malt sweetness from South America's representative leaf-tea region.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
       "steepBasis": "95 °C for 3 minutes, then 3 minutes again.",
-      "origin": "The whole of Shizuoka Prefecture is the district, divided between the Makinohara Plateau and mountain areas such as Honyama and Kawane.",
+      "origin": "Misiones Province in north-eastern Argentina and the neighbouring north-east of Corrientes, a subtropical region wedged between Brazil and Paraguay.",
       "process": "Black-tea making — withering, rolling, oxidation, drying — often with mechanical harvesting and CTC processing.",
       "story": "Argentina ranks among the world's top tea producers, centred on Misiones. Known as the land of mate, it also grows leaf tea at scale and has supplied much of North America's iced-tea material. It is the representative leaf-tea region of South America.",
-      "flavor": "Asamushi shows clear yellow-green liquor and brisk astringency, while fukamushi gives deep green colour with thick savouriness and sweetness.",
+      "flavor": "A deep red liquor, firm body and clear astringency over a base of malt sweetness. CTC products extract quickly and suit tea bags, iced tea and blending.",
       "pairing": "Meat dishes, buttered bread and cheese suit it well. Its firm body and astringency cut through the fat of meat, and the malt sweetness carries on from the bread. Iced with lemon is also good.",
-      "brewTip": "Brew at 75-85 °C for about one minute, and use a fine-meshed strainer for fukamushi, whose leaf particles enter the liquor.",
-      "keep": "Steamed tea is vulnerable to oxygen and moisture, so seal it, keep it cool and dry, and drink it before the aroma fades after opening.",
+      "brewTip": "95 °C for 3 minutes. CTC particles extract quickly, so keep the time or astringency builds. For iced tea, brew slightly strong and pour over ice.",
+      "keep": "Seal and keep cool and dry, and drink it before the aroma fades after opening.",
       "keywords": "misiones black tea argentina south america iced tea"
     },
     "zh-CN": {
       "name": "米西奥内斯红茶",
-      "oneLine": "日本茶园面积最大县的蒸青绿茶，兼有台地深蒸茶与山区清澈煎茶。",
+      "oneLine": "阿根廷东北部米西奥内斯省的红茶——南美叶茶代表产区出产，汤色浓、麦芽甜。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
       "steepBasis": "95度泡3分钟，第二泡也3分钟。",
-      "origin": "静冈县全境为产区，分为牧之原台地与本山、川根等山区，性格差异很大。",
+      "origin": "阿根廷东北部米西奥内斯省全境与邻近科连特斯省东北部，是夹在巴西与巴拉圭之间的亚热带地区。",
       "process": "萎凋→揉捻→氧化→干燥的红茶制法，机械采摘与CTC加工也多。",
       "story": "阿根廷是世界前九位的产茶国，中心在米西奥内斯。虽以马黛茶闻名，叶茶产量也大，长期供应北美冰茶原料，是南美叶茶的代表产区。",
-      "flavor": "浅蒸茶汤色清澈黄绿、涩感爽利，深蒸茶汤色深绿，鲜味与甜味厚实。",
+      "flavor": "汤色深红、汤体扎实、涩感清晰，麦芽甜为底。CTC产品出味快，适合茶包、冰茶与拼配原料。",
       "pairing": "配肉类料理、黄油面包、奶酪很合适。扎实汤体与涩感解肉的油腻，麦芽甜与面包相连。做成冰茶加柠檬也很好。",
-      "brewTip": "以75~85℃冲泡约1分钟；深蒸茶叶粒细小，请使用滤网细密的茶具。",
-      "keep": "蒸青茶怕氧气与潮气，请密封置于阴凉干燥处，开封后在香气变淡前饮用。",
+      "brewTip": "95度泡3分钟。CTC颗粒出味快，泡久涩感增强，请守时。做冰茶时可稍泡浓些再浇在冰上。",
+      "keep": "密封置于阴凉干燥处，开封后在香气变淡前饮用。",
       "keywords": "米西奥内斯红茶 阿根廷 南美 冰茶"
     },
     "zh-TW": {
       "name": "米西奧內斯紅茶",
-      "oneLine": "日本茶園面積最大縣的蒸菁綠茶，兼有台地深蒸茶與山區清澈煎茶。",
+      "oneLine": "阿根廷東北部米西奧內斯省的紅茶——南美葉茶代表產區出產，湯色濃、麥芽甜。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
       "steepBasis": "95度泡3分鐘，第二泡也3分鐘。",
-      "origin": "靜岡縣全境為產區，分為牧之原台地與本山、川根等山區，性格差異很大。",
+      "origin": "阿根廷東北部米西奧內斯省全境與鄰近科連特斯省東北部，是夾在巴西與巴拉圭之間的亞熱帶地區。",
       "process": "萎凋→揉捻→氧化→乾燥的紅茶製法，機械採摘與CTC加工也多。",
       "story": "阿根廷是世界前九位的產茶國，中心在米西奧內斯。雖以馬黛茶聞名，葉茶產量也大，長期供應北美冰茶原料，是南美葉茶的代表產區。",
-      "flavor": "淺蒸茶湯色清澈黃綠、澀感爽利，深蒸茶湯色深綠，鮮味與甜味厚實。",
+      "flavor": "湯色深紅、湯體紮實、澀感清晰，麥芽甜為底。CTC產品出味快，適合茶包、冰茶與拼配原料。",
       "pairing": "配肉類料理、奶油麵包、起司很合適。紮實湯體與澀感解肉的油膩，麥芽甜與麵包相連。做成冰茶加檸檬也很好。",
-      "brewTip": "以75~85℃沖泡約1分鐘；深蒸茶葉粒細小，請使用濾網細密的茶具。",
-      "keep": "蒸菁茶怕氧氣與潮氣，請密封置於陰涼乾燥處，開封後在香氣變淡前飲用。",
+      "brewTip": "95度泡3分鐘。CTC顆粒出味快，泡久澀感增強，請守時。做冰茶時可稍泡濃些再澆在冰上。",
+      "keep": "密封置於陰涼乾燥處，開封後在香氣變淡前飲用。",
       "keywords": "米西奧內斯紅茶 阿根廷 南美 冰茶"
     },
     "originCountryCode": "ar"
