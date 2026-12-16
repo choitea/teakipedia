@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 547종을 27개 언어로 수록
+   · 계열 9종 · 품종 548종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26693,6 +26693,7 @@ window.TEAFaiData = (function () {
     "yellow-yuanan-luyuan": ["mid", 20, 40],
     "yellow-dawu-huangcha": ["mid", 20, 40],
     "yellow-mingqian-huangjinya": ["mid", 20, 40],
+    "white-mudanwang": ["low", 15, 30],
     "herb-lemonbalm": ["none", 0, 0],
     "herb-rosemary": ["none", 0, 0],
     "herb-basil": ["none", 0, 0],
@@ -50565,8 +50566,129 @@ window.TEAFaiData = (function () {
     "keywords": "明前黃金芽 黃金芽 浙江 余姚 黃葉品種 明前 鮮味"
   },
   "originCountryCode": "cn"
+},
+{
+  "id": "white-mudanwang",
+  "group": "white",
+  "kind": "tea",
+  "hanja": "牡",
+  "sub": "Mudan Wang",
+  "alias": [
+    "모란왕",
+    "목단왕",
+    "牡丹王",
+    "Mudan Wang",
+    "Peony King",
+    "Bai Mudan Teji",
+    "白牡丹特级",
+    "白牡丹特級"
+  ],
+  "hz": "牡丹王",
+  "hs": "牡丹王",
+  "rom": "Mudan Wang",
+  "temp": 85,
+  "tempRange": "80~90℃",
+  "leaf": "4~5g",
+  "water": "150ml",
+  "steeps": [
+    20,
+    30,
+    45,
+    60
+  ],
+  "maxSteep": 6,
+  "oxidationValue": 8,
+  "traits": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-low m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "위조 → 건조. 살청과 비비기 없이 싹과 작은 잎을 천천히 시들려 말립니다.",
+      "싹이 크고 잎이 작아 백호은침에 가까운 모습이 특급 백목단의 표지입니다."
+    ],
+    "en": [
+      "Withering → drying. Bud and small leaves are slowly withered and dried, with no pan-firing or rolling.",
+      "A large bud with small leaves, close in look to Silver Needle, marks this top grade of White Peony."
+    ],
+    "zh-CN": [
+      "萎凋 → 干燥。不杀青、不揉捻，芽与小叶缓慢萎凋后干燥。",
+      "芽头肥大、叶片小而抱芽，形近白毫银针，是白牡丹特级的标志。"
+    ],
+    "zh-TW": [
+      "萎凋 → 乾燥。不殺青、不揉捻，芽與小葉緩慢萎凋後乾燥。",
+      "芽頭肥大、葉片小而抱芽，形近白毫銀針，是白牡丹特級的標誌。"
+    ]
+  },
+  "ko": {
+    "name": "목단왕",
+    "oneLine": "백목단 가운데 가장 좋은 특급을 부르는 이름으로, 크고 살찐 싹에 막 펴지기 시작한 작은 잎 하나가 붙은 이른 봄 백차입니다.",
+    "oxidation": "약 5~10%",
+    "ratioNote": "150ml에 4~5g",
+    "rounds": "5~6회",
+    "steepBasis": "80~90도에서 첫 포 20초 안팎, 이후 조금씩 길게.",
+    "origin": "복건성 복정시와 정화현이 중심 산지입니다. 복정은 태모산 일대의 바닷바람과 안개로 단맛이 부드럽고, 정화는 내륙 산지라 잎이 크고 맛이 두텁다고 알려져 있습니다.",
+    "process": "채엽(싹 하나에 잎 하나가 막 펴지는 단계) → 위조 → 저온 건조 → 선별.",
+    "story": "목단왕은 독립된 품종명이 아니라 백목단 특급을 가리키는 민간·상업적 호칭입니다. 국가표준 GB/T 22291-2017의 공식 등급명은 백목단 특급입니다.",
+    "flavor": "은백색 솜털의 호향(毫香)이 먼저 오르고 모란·자스민 같은 꽃향과 꿀, 흰 복숭아의 단맛이 겹칩니다. 맛은 비단처럼 부드럽고 달며 떫음이 가볍고 뒷맛이 깁니다.",
+    "pairing": "담백한 생선회와 찐 생선, 맑은 닭고기 요리, 연한 치즈케이크와 잘 어울립니다. 꽃향과 꿀 같은 단맛이 슴슴한 음식 옆에서 또렷해지고, 깨끗한 뒷맛이 입안을 정리해 줍니다. 양념이 강한 요리는 섬세한 호향을 눌러 버리니 피하세요.",
+    "brewTip": "85℃ 안팎의 물로 짧게 우리면 호향과 단맛이 가장 또렷합니다. 끓는 물을 바로 부으면 싹이 익어 쓴맛이 앞설 수 있습니다.",
+    "keep": "밀봉해 서늘하고 건조하게, 빛과 냄새를 피해 보관하십시오. 오래 숙성할 수도 있으나 싹 위주라 신선한 꽃향이 살아 있을 때 드시는 편이 좋습니다. 구매하실 때는 싹이 잎보다 크고 잎이 싹에 붙어 있는지, 솜털이 길고 빽빽한지 확인하세요.",
+    "keywords": "목단왕 모란왕 백목단 특급 복정 정화 호향 백차"
+  },
+  "en": {
+    "name": "Mudan Wang",
+    "oneLine": "The name for the finest grade of White Peony: a large, plump early-spring bud with one small leaf just beginning to open.",
+    "oxidation": "about 5–10%",
+    "ratioNote": "4–5 g to 150 ml",
+    "rounds": "5–6 infusions",
+    "steepBasis": "80–90 °C: about 20 seconds first, then a little longer each time.",
+    "origin": "Fuding and Zhenghe in Fujian are the core origins. Coastal Fuding, around Mount Taimu, gives a soft sweetness; inland Zhenghe gives larger leaves and a fuller taste.",
+    "process": "Picking (one bud, one leaf just opening) → withering → low-temperature drying → sorting.",
+    "story": "Mudan Wang is not a separate cultivar but a popular and commercial name for the top grade of White Peony, officially Bai Mudan Teji under GB/T 22291-2017.",
+    "flavor": "Haoxiang, the milky scent of the silver down, leads, layered with peony and jasmine flowers, honey and white peach. The taste is silky, sweet and long, with only light astringency.",
+    "pairing": "Sashimi, steamed white fish, plain chicken and light cheesecake suit it. Its floral, honeyed sweetness stays clear beside plain food and the clean finish resets the palate. Avoid heavily seasoned dishes, which press down the delicate downy aroma.",
+    "brewTip": "Brew briefly around 85 °C for the clearest haoxiang and sweetness; boiling water poured straight on can cook the buds and bring bitterness forward.",
+    "keep": "Keep sealed, cool and dry, away from light and odours. It can age, but as a bud-led tea it is best while the fresh floral aroma lives. When buying, check that buds are larger than the leaves, leaves hug the bud, and the down is long and dense.",
+    "keywords": "Mudan Wang peony king Bai Mudan top grade Fuding Zhenghe haoxiang white tea"
+  },
+  "zh-CN": {
+    "name": "牡丹王",
+    "oneLine": "白牡丹最高等级的称呼：早春肥壮芽头配一片初展小叶的白茶。",
+    "oxidation": "约5~10%",
+    "ratioNote": "150毫升配4~5克",
+    "rounds": "5~6泡",
+    "steepBasis": "80~90度，第一泡约20秒，其后逐泡稍延长。",
+    "origin": "以福建福鼎与政和为核心产地。福鼎太姥山一带近海多雾，滋味柔和甘甜；政和为内陆山地，叶较大、滋味更厚。",
+    "process": "采摘（一芽一叶初展）→ 萎凋 → 低温干燥 → 分级拣剔。",
+    "story": "牡丹王并非独立品种，而是白牡丹特级的民间与商业称呼；国家标准GB/T 22291-2017的正式等级名为白牡丹特级。",
+    "flavor": "银白毫香先起，叠着牡丹、茉莉般花香与蜜香、白桃甜。滋味如丝柔滑甘甜，涩感轻，回味长。",
+    "pairing": "适合生鱼片、清蒸白肉鱼、清淡鸡肉与轻芝士蛋糕。花香蜜甜在清淡食物旁更清晰，干净回味可清口。重调味菜肴会压住细腻毫香，应避免。",
+    "brewTip": "以85℃左右短泡，毫香与甘甜最清晰；沸水直冲易烫熟芽头、苦味靠前。",
+    "keep": "密封、阴凉干燥、避光避异味保存。可以陈放，但以芽为主，宜趁新鲜花香尚存时饮用。购买时请确认芽大于叶、叶抱芽、白毫长而密。",
+    "keywords": "牡丹王 白牡丹特级 福鼎 政和 毫香 白茶"
+  },
+  "zh-TW": {
+    "name": "牡丹王",
+    "oneLine": "白牡丹最高等級的稱呼：早春肥壯芽頭配一片初展小葉的白茶。",
+    "oxidation": "約5~10%",
+    "ratioNote": "150毫升配4~5公克",
+    "rounds": "5~6泡",
+    "steepBasis": "80~90度，第一泡約20秒，其後逐泡稍延長。",
+    "origin": "以福建福鼎與政和為核心產地。福鼎太姥山一帶近海多霧，滋味柔和甘甜；政和為內陸山地，葉較大、滋味更厚。",
+    "process": "採摘（一芽一葉初展）→ 萎凋 → 低溫乾燥 → 分級揀剔。",
+    "story": "牡丹王並非獨立品種，而是白牡丹特級的民間與商業稱呼；國家標準GB/T 22291-2017的正式等級名為白牡丹特級。",
+    "flavor": "銀白毫香先起，疊著牡丹、茉莉般花香與蜜香、白桃甜。滋味如絲柔滑甘甜，澀感輕，回味長。",
+    "pairing": "適合生魚片、清蒸白肉魚、清淡雞肉與輕芝士蛋糕。花香蜜甜在清淡食物旁更清晰，乾淨回味可清口。重調味菜餚會壓住細膩毫香，應避免。",
+    "brewTip": "以85℃左右短泡，毫香與甘甜最清晰；沸水直衝易燙熟芽頭、苦味靠前。",
+    "keep": "密封、陰涼乾燥、避光避異味保存。可以陳放，但以芽為主，宜趁新鮮花香尚存時飲用。購買時請確認芽大於葉、葉抱芽、白毫長而密。",
+    "keywords": "牡丹王 白牡丹特級 福鼎 政和 毫香 白茶"
+  },
+  "originCountryCode": "cn"
 }
-
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
@@ -50668,6 +50790,7 @@ window.TEAFaiData = (function () {
   "yellow-wanxi-huangdacha": "t-morning t-afternoon a-roast b-full k-grain r-clean s-hot s-milk w-quick p-meal c-mid m-cozy",
   "yellow-yuanan-luyuan": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
   "yellow-dawu-huangcha": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
+  "white-mudanwang": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-low m-calm",
   "yellow-mingqian-huangjinya": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-refresh",
   "oolong-rougui": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-energy",
   "oolong-shuixian": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
@@ -50797,7 +50920,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 547종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 548종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51128,6 +51251,7 @@ window.TEAFaiData = (function () {
   "yellow-yuanan-luyuan": {"f":"yellow-yuanan-luyuan.svg","m":"exact"},
   "yellow-dawu-huangcha": {"f":"yellow-dawu-huangcha.svg","m":"exact"},
   "yellow-mingqian-huangjinya": {"f":"yellow-mingqian-huangjinya.svg","m":"exact"},
+  "white-mudanwang": {"f":"white-mudanwang.svg","m":"exact"},
   "oolong-rougui": {"f":"oolong-rougui.svg","m":"exact"},
   "oolong-laocong-shuixian": {"f":"oolong-laocong-shuixian.svg","m":"exact"},
   "oolong-shuixian": {"f":"oolong-shuixian.svg","m":"exact"},
@@ -51369,6 +51493,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "yellow-mingqian-huangjinya": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "white-mudanwang": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
