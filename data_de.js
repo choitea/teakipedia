@@ -2199,7 +2199,7 @@ window.TEAFaiDataDe = (function () {
     "keywords": "Cha Yen thailändischer Eistee Kondensmilch"
   },
   "blend-moroccan-mint": {
-    "name": "Maghrebinischer Minztee",
+    "name": "Maghreb (marokkanische Minze)",
     "oneLine": "Der Minztee des Maghreb, chinesischer Gunpowder, aus der Höhe eingegossen, mit frischer Minze und Zucker — kühle Minze über tiefer Süße, erfrischend selbst heiß.",
     "oxidation": "ca. 5% (grüne Basis)",
     "ratioNote": "4 g auf 200 ml; eine Handvoll Minze und Zucker nach Geschmack",

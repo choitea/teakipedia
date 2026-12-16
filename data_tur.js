@@ -910,7 +910,7 @@ window.TEAFaiDataTur = (function () {
     "keywords": "Yu'an Luyuan Hubei sarı çay tapınak çayı"
   },
   "blend-moroccan-mint": {
-    "name": "Mağrip Nane Çayı",
+    "name": "Mağrip (Fas nanesi)",
     "oneLine": "Mağrip'in nane çayı, Çin barut çayı taze nane ve şekerle yüksekten dökülür — derin tatlılığın üzerinde serin nane, sıcakken bile ferahlatıcı.",
     "oxidation": "yaklaşık 5% (yeşil baz)",
     "ratioNote": "200 ml'ye 4 g; bir avuç nane ve damak tadına göre şeker",

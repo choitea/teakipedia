@@ -910,7 +910,7 @@ window.TEAFaiDataId = (function () {
     "keywords": "Yu'an Luyuan Hubei teh kuning kuil temple"
   },
   "blend-moroccan-mint": {
-    "name": "Maghrebi Mint Tea",
+    "name": "Maghreb (Mint Maroko)",
     "oneLine": "Teh mint Maghreb, gunpowder Tiongkok dituang dari ketinggian dengan mint segar dan gula — mint sejuk di atas manis yang dalam, menyegarkan bahkan saat panas.",
     "oxidation": "sekitar 5% (basis teh hijau)",
     "ratioNote": "4 g untuk 200 ml; segenggam mint dan gula sesuai selera",
