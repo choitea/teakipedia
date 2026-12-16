@@ -3015,6 +3015,13 @@
       { id: "herb-camellia", reason: "rel.family", label: "닮은 동백꽃" },
       { id: "etc-coffee-leaf", reason: "rel.family", label: "잎 아닌 부분으로 우림" },
       { id: "etc-cacao", reason: "rel.family", label: "같은 기타 계열" }
+    ],
+    /* 청심포종 — 같은 포종 제다의 문산포종, 같은 청심오룡 품종의 동정·아리산, 대만 청향 조형의 사계춘 */
+    "oolong-qingxin-baozhong": [
+      { id: "oolong-pouchong", reason: "rel.family", label: "같은 포종 제다" },
+      { id: "oolong-dongding", reason: "rel.family", label: "같은 청심오룡 품종" },
+      { id: "oolong-alishan", reason: "rel.family", label: "청심오룡 고산차" },
+      { id: "oolong-si-ji-chun", reason: "rel.family", label: "대만 청향 조형" }
     ]
   };
   var REL_GENERIC = {
