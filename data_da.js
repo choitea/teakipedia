@@ -3848,6 +3848,22 @@ window.TEAFaiDataDa = (function () {
     "keep": "Opbevar lukket, køligt og tørt; duften forsvinder let. Indeholder koffein: følsomme, gravide og ammende bør spørge en fagperson.",
     "keywords": "teblomst camellia koffein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanesisk baozhong af sorten Qingxin Oolong, let oxideret og rullet i strimler, med klar duft af orkidé og gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Centreret omkring Pinglin i New Taipei i det nordlige Taiwan og lavet af sorten Qingxin Oolong fra varme, fugtige bakker i ca. 200–650 m højde.",
+    "process": "Sol- og indendørs visning med vending oxiderer kun bladrandene let; bladene fikseres, rulles i strimler i stedet for kugler og tørres. Den er uparfumeret, så bladets egen blomsterduft træder direkte frem.",
+    "story": "Qingxin Oolong kom fra Fujian og blev rygraden i taiwanesisk te. Med baozhong-metoden — hvis navn siges at komme af at pakke teen i papir for at bevare duften — bliver den til Qingxin Baozhong. Den hører til samme familie som Wen Shan Baozhong, men navnet fremhæver sorten bag duften.",
+    "flavor": "Orkidé, gardenia og hvide blomster stiger først, derefter klar sødme og en frisk grøn afslutning. Teen er gennemsigtig honninggrøn med lidt astringens.",
+    "pairing": "Passer til dampet hvid fisk, blancherede grøntsager og enkle kager. Den klare blomsterduft løfter sarte råvarer, og den lette krop tynger aldrig et måltid.",
+    "brewTip": "Bryg kort ved 80–85 °C. Kogende vand trækker astringens frem før duften, så lavere temperatur er bedre.",
+    "keep": "Let oxidering gør duften sårbar over for ilt og varme. Opbevar tæt lukket i køleskab og drik snart efter åbning.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Navnet på den fineste kvalitet af White Peony: en stor, fyldig knop fra det tidlige forår med ét lille blad, der lige begynder at åbne sig.",

@@ -3894,6 +3894,22 @@ window.TEAFaiDataDe = (function () {
     "keep": "Verschlossen, kühl und trocken lagern; der Duft verfliegt leicht. Enthält Koffein: Empfindliche, Schwangere und Stillende sollten Fachleute fragen.",
     "keywords": "Teeblüte Camellia Koffein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanesischer Baozhong aus der Sorte Qingxin Oolong, leicht oxidiert und in Streifen gerollt, mit klarem Duft nach Orchidee und Gardenie.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Zentriert um Pinglin in Neu-Taipeh im Norden Taiwans, aus der Sorte Qingxin Oolong aus warmen, feuchten Hügeln in etwa 200–650 m Höhe.",
+    "process": "Sonnen- und Innenwelken mit Wenden oxidiert nur die Blattränder leicht; danach werden die Blätter fixiert, in Streifen statt Kugeln gerollt und getrocknet. Unparfümiert, sodass der eigene Blütenduft des Blatts direkt hervortritt.",
+    "story": "Qingxin Oolong kam aus Fujian und wurde zur Rückgratsorte des taiwanesischen Tees. Mit der Baozhong-Methode — deren Name vom Einwickeln in Papier zum Schutz des Dufts stammen soll — wird er zu Qingxin Baozhong. Er gehört zur selben Familie wie Wen Shan Baozhong, doch dieser Name betont die Sorte hinter dem Aroma.",
+    "flavor": "Orchidee, Gardenie und weiße Blüten steigen zuerst auf, dann klare Süße und ein frisch-grüner Abgang. Der Aufguss ist transparent honiggrün mit wenig Adstringenz.",
+    "pairing": "Passt zu gedämpftem Weißfisch, blanchiertem Gemüse und schlichtem Gebäck. Der klare Blütenduft hebt zarte Zutaten, und der leichte Körper beschwert kein Essen.",
+    "brewTip": "Kurz bei 80–85 °C aufgießen. Kochendes Wasser bringt Adstringenz vor dem Duft, daher ist niedrigere Temperatur besser.",
+    "keep": "Leichte Oxidation macht das Aroma empfindlich gegen Sauerstoff und Hitze. Verschlossen im Kühlschrank lagern und nach dem Öffnen bald trinken.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Der Name für die feinste Güte der Weißen Pfingstrose: eine große, pralle Knospe des frühen Frühlings mit einem kleinen Blatt, das sich gerade zu öffnen beginnt.",
