@@ -50742,7 +50742,7 @@ window.TEAFaiData = (function () {
   "oolong-zhaoan-baxian": {"f":"oolong-zhaoan-baxian.svg","m":"exact"},
   "oolong-zhengzhai": {"f":"oolong-zhengzhai.svg","m":"exact"},
   "oolong-zhangzhou-liuxiang": {"f":"oolong-zhangzhou-liuxiang.svg","m":"exact"},
-  "oolong-zhangzhou-sezhong": {"f":"oolong-zhangzhou-sezhong.jpg","m":"similar","cr":"Laubrau~commonswiki","lic":"CC BY-SA 3.0","lu":"http://creativecommons.org/licenses/by-sa/3.0/","pg":"https://commons.wikimedia.org/wiki/File:Tieguanyin.jpg"},
+  "oolong-zhangzhou-sezhong": {"f":"oolong-zhangzhou-sezhong.svg","m":"exact"},
   "oolong-zhangzhou-yizhichun": {"f":"oolong-zhangzhou-yizhichun.svg","m":"exact"},
   "oolong-aijiao": {"f":"oolong-aijiao.svg","m":"exact"},
   "black-baimajunhong": {"f":"black-baimajunhong.svg","m":"exact"},
