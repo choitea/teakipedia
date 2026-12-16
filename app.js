@@ -4516,9 +4516,7 @@
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
         scheduleTeaMasonry();
-        window.setTimeout(function () {
-          card.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }, 160);
+        /* 차 이름을 눌러 펼칠 때 화면을 자동으로 옮기지 않습니다 (2026-12-17 CHOI). */
       });
     });
     $$("[data-save-card]", list).forEach(function (btn) {
