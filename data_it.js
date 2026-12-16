@@ -2207,7 +2207,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "Ben chiuso e all'asciutto."
   },
   "blend-moroccan-mint": {
-    "name": "Tè alla menta del Maghreb",
+    "name": "Maghreb (menta marocchina)",
     "oneLine": "Il tè alla menta del Maghreb, gunpowder cinese versato dall'alto con menta fresca e zucchero: menta fresca su dolcezza profonda, rinfrescante anche caldo.",
     "oxidation": "circa 5% (base verde)",
     "ratioNote": "4 g per 200 ml; una manciata di menta e zucchero a piacere",
