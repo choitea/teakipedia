@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 550종을 27개 언어로 수록
+   · 계열 9종 · 품종 549종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -12904,86 +12904,6 @@ window.TEAFaiData = (function () {
       en: ["Lao Ying Cha", "A southwest-China substitute tea of Litsea leaves, marked by cool aroma and long sweetness.", "None · caffeine-free", "3 g to 300 ml", "3–4 infusions", "90–100 °C for 3 minutes, then 4.", "Southwest mountains of Sichuan, Chongqing, Guizhou and Hubei; verifying species matters.", "Leaves are withered, fixed, rolled or not, then dried; green-tea-like method, but not tea leaf.", "Several explanations for the eagle name are told, none documented.", "Golden-red liquor, cool aroma with faint camphor nuance, sweetness lingering long.", "Spicy, rich Sichuan dishes and summer meals suit it well. The cool aroma and sweetness settle heat and fat, and with no caffeine it can be drunk in the evening. Strongly spiced desserts can clash with the cool scent.", "Steep briefly as with green tea for balance of cool scent and sweetness.", "Essential-oil scent escapes easily, so seal it somewhere dry and dark.", "lao ying cha substitute tea laurel sichuan guizhou caffeine-free"],
       "zh-CN": ["老鹰茶", "樟科木姜子属叶制作的西南代用茶，特征是清凉香气与长甜味。", "不发酵 · 无咖啡因", "300毫升配3克", "3~4泡", "90~100度泡3分钟，第二泡4分钟。", "中国四川、重庆、贵州、湖北等西南山地为产地；确认原料种重要。", "叶子萎凋、杀青、揉捻或省略后干燥；制法似绿茶却不是茶叶。", "鹰之名由来有多种说法，并非文献确定。", "金红汤色，清凉香气与淡淡樟脑气息，甜味久留。", "与辛辣丰盛的川菜和夏季餐食很搭。清凉香与甜味压住辣意与油脂，又无咖啡因，晚上也能喝。香料味重的甜点可能与清凉香相冲。", "如绿茶短泡，清凉香与甜味平衡好。", "精油香气易散失，应密封置于干燥暗处。", "老鹰茶 代用茶 樟科 四川 贵州 无咖啡因"],
       "zh-TW": ["老鷹茶", "樟科木薑子屬葉製作的西南代用茶，特征是清涼香氣與長甜味。", "不發酵 · 無咖啡因", "300毫升配3公克", "3~4泡", "90~100度泡3分鐘，第二泡4分鐘。", "中國四川、重慶、貴州、湖北等西南山地為產地；確認原料種重要。", "葉子萎凋、殺青、揉捻或省略後乾燥；製法似綠茶卻不是茶葉。", "鷹之名由來有多種說法，並非文獻確定。", "金紅湯色，清涼香氣與淡淡樟腦氣息，甜味久留。", "與辛辣豐盛的川菜和夏季餐食很搭。清涼香與甜味壓住辣意與油脂，又無咖啡因，晚上也能喝。香料味重的甜點可能與清涼香相衝。", "如綠茶短泡，清涼香與甜味平衡好。", "精油香氣易散失，應密封置於乾燥暗處。", "老鷹茶 代用茶 樟科 四川 貴州 無咖啡因"],
-    },
-    {
-      id: "etc-kombucha",
-      group: "etc",
-      alias: ["콤부차", "발효차 음료", "스코비"],
-      h: "康",
-      hz: "康普茶",
-      hs: "康普茶",
-      rom: "Kombucha",
-      sub: "Kombucha",
-      t: 6,
-      tr: "4~8℃",
-      l: "250ml",
-      w: "-",
-      s: [0, 0, 0],
-      ox: 0,
-      ko: [
-        "콤부차",
-        "단 차를 효모와 초산균으로 발효시킨, 새콤하고 탄산이 있는 발효 음료입니다.",
-        "발효 음료 · 카페인 소량",
-        "250ml 한 잔, 그대로",
-        "1회 (발효 음료)",
-        "냉장 보관해 4~8도로 차갑게 마십니다. 우리는 차가 아닙니다.",
-        "기원은 중국 동북부로 보는 설이 있으나 확정되지 않았고, 러시아와 동유럽을 거쳐 널리 퍼졌습니다.",
-        "설탕을 넣은 홍차나 녹차를 식혀 효모와 초산균 배양체와 발효액을 넣고, 공기가 통하게 덮어 며칠 발효시킵니다. 산미와 단맛의 균형을 본 뒤 병에 담고, 필요하면 과일이나 생강으로 2차 발효해 탄산을 만듭니다.",
-        "기원과 이름의 유래에는 여러 설이 전해지므로 하나로 단정하지 않습니다. 배양체를 나누어 이어 기르는 가정 발효 문화와, 병입 제품으로 널리 팔리는 현대의 모습이 함께 있습니다.",
-        "식초를 닮은 산미 뒤에 남은 단맛과 차향이 이어지며, 부드러운 탄산이 입안을 정리합니다.",
-        "기름진 음식과 매콤한 요리, 샐러드와 잘 맞습니다. 새콤함과 탄산이 기름기를 씻어 주고 입안을 개운하게 합니다. 단맛이 강한 디저트와는 신맛이 부딪힐 수 있고, 발효 음료라 미량의 알코올이 있을 수 있어 어린이와 임산부는 표시를 확인하는 편이 좋습니다.",
-        "우려 마시는 차가 아니므로 4~8도로 차갑게 드십시오. 병은 탄산이 넘치지 않게 천천히 여십시오.",
-        "냉장 보관하시고 개봉 후 빨리 드십시오. 따뜻하게 두면 발효가 이어져 산미와 탄산이 강해집니다.",
-        "콤부차 발효 음료 스코비 탄산 새콤 카페인 소량"
-      ],
-      en: [
-        "Kombucha",
-        "A tart, carbonated fermented drink made by fermenting sweetened tea with yeasts and acetic-acid bacteria.",
-        "Fermented drink · a little caffeine",
-        "One 250 ml glass, as it is",
-        "Once (a fermented drink)",
-        "Keep refrigerated and drink cold at 4–8 °C. It is not brewed like tea.",
-        "An origin in north-eastern China is proposed but not settled; it spread widely through Russia and eastern Europe.",
-        "Sweetened black or green tea is cooled, inoculated with the yeast and acetic-acid bacterial culture and starter liquid, covered so air can pass, and fermented for several days. Once acidity and sweetness are balanced it is bottled, sometimes with fruit or ginger for a second fermentation that builds carbonation.",
-        "Several accounts of its origin and name are transmitted, so none should be stated as settled. A home culture shared from household to household now coexists with widely sold bottled products.",
-        "Vinegar-like acidity is followed by residual sweetness and tea aroma, with soft carbonation clearing the mouth.",
-        "Rich food, spicy dishes and salads suit it well. The tartness and fizz rinse away fat and refresh the mouth. Very sweet desserts can clash with the acidity, and as a fermented drink it may hold a trace of alcohol, so children and pregnant women do well to check the label.",
-        "It is not brewed like tea; serve cold at 4–8 °C and open the bottle slowly so carbonation does not rush out.",
-        "Keep refrigerated and drink soon after opening. Left warm, fermentation continues and acidity and fizz increase.",
-        "kombucha fermented drink scoby fizzy tart low caffeine"
-      ],
-      "zh-CN": [
-        "康普茶",
-        "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。",
-        "发酵饮品 · 含少量咖啡因",
-        "250毫升一杯，直接饮用",
-        "1次（发酵饮品）",
-        "冷藏保存，4~8度冰凉饮用。不是冲泡的茶。",
-        "有起源于中国东北之说，但尚未确定；它经俄罗斯与东欧广泛传播。",
-        "将加糖红茶或绿茶冷却，加入酵母与醋酸菌培养物及发酵液，覆以透气盖发酵数日。酸甜平衡后装瓶，有时加入水果或生姜二次发酵以产生气泡。",
-        "其起源与名称有多种说法，不宜断定为一。邻里分享培养物的家庭发酵文化，如今与广泛销售的瓶装产品并存。",
-        "醋般酸味之后是残留甜味与茶香，柔和气泡使口腔清爽。",
-        "与丰盛食物、辛辣菜肴、沙拉很搭。酸味与气泡洗去油脂，清爽口腔。过甜的甜点可能与酸味相冲；作为发酵饮品可能含微量酒精，儿童与孕妇最好查看标签。",
-        "它不是现泡茶，请在4–8℃冷饮；开瓶时放慢，以免气泡溢出。",
-        "请冷藏并在开封后尽快饮用。置于温暖处发酵会继续，酸味与气泡都会增强。",
-        "康普茶 发酵饮品 SCOBY 气泡 微酸 少量咖啡因"
-      ],
-      "zh-TW": [
-        "康普茶",
-        "用酵母與醋酸菌發酵甜茶製成的酸爽帶氣發酵飲料。",
-        "發酵飲品 · 含少量咖啡因",
-        "250毫升一杯，直接飲用",
-        "1次（發酵飲品）",
-        "冷藏保存，4~8度冰涼飲用。不是沖泡的茶。",
-        "有起源於中國東北之說，但尚未確定；它經俄羅斯與東歐廣泛傳播。",
-        "將加糖紅茶或綠茶冷卻，加入酵母與醋酸菌培養物及發酵液，覆以透氣蓋發酵數日。酸甜平衡後裝瓶，有時加入水果或生姜二次發酵以產生氣泡。",
-        "其起源與名稱有多種說法，不宜斷定為一。鄰里分享培養物的家庭發酵文化，如今與廣泛銷售的瓶裝產品並存。",
-        "醋般酸味之後是殘留甜味與茶香，柔和氣泡使口腔清爽。",
-        "與豐盛食物、辛辣菜餚、沙拉很搭。酸味與氣泡洗去油脂，清爽口腔。過甜的甜點可能與酸味相衝；作為發酵飲品可能含微量酒精，兒童與孕婦最好查看標籤。",
-        "它不是現泡茶，請在4–8℃冷飲；開瓶時放慢，以免氣泡溢出。",
-        "請冷藏並在開封後盡快飲用。置於溫暖處發酵會繼續，酸味與氣泡都會增強。",
-        "康普茶 發酵飲品 SCOBY 氣泡 微酸 少量咖啡因"
-      ],
     },
     /* ── 2026-12-10 신규 48종 (thetea.app 대조 추가, 묶음 g1+g2+g3) ── */
     {
@@ -26107,7 +26027,6 @@ window.TEAFaiData = (function () {
     "dark-qujiang-baopian": "t-afternoon t-night a-herb a-roast b-medium k-sweet r-smoke s-hot p-solo w-gongfu c-mid m-calm",
     "herb-buckwheat": "t-afternoon t-night a-roast b-light k-grain r-clean s-hot s-iced p-meal w-quick c-none m-cozy",
     "herb-laoyingcha": "t-afternoon t-night a-herb b-light k-sweet r-clean s-hot s-iced p-solo w-quick c-none m-refresh",
-    "etc-kombucha": "t-afternoon a-fruit b-light k-crisp r-clean s-iced p-meal p-dessert w-quick c-low m-refresh m-energy",
     /* 2026-12-10 신규 2종 */
     "black-sylhet": "t-morning t-afternoon a-malt a-roast b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
     "black-lahijan": "t-morning t-afternoon a-malt b-medium k-sweet r-clean s-hot p-dessert p-meal c-high m-cozy",
@@ -26472,7 +26391,6 @@ window.TEAFaiData = (function () {
     "dark-qujiang-baopian": ["mid", 30, 50],
     "herb-buckwheat": ["none", 0, 0],
     "herb-laoyingcha": ["none", 0, 0],
-    "etc-kombucha": ["low", 5, 15],
     "black-sylhet": ["high", 40, 70],
     "black-lahijan": ["high", 40, 70],
     "green-tamaryokucha": ["mid", 20, 40],
@@ -51165,7 +51083,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 550종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 549종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51319,7 +51237,6 @@ window.TEAFaiData = (function () {
   "dark-deang-suancha": {"f":"dark-deang-suancha.svg","m":"exact"},
   "dark-heizhuan": {"f":"dark-heizhuan.svg","m":"exact"},
   "dark-qujiang-baopian": {"f":"dark-qujiang-baopian.svg","m":"exact"},
-  "etc-kombucha": {"f":"etc-kombucha.svg","m":"exact"},
   "green-baimaohou": {"f":"green-baimaohou.svg","m":"exact"},
   "green-baisha": {"f":"green-baisha.svg","m":"exact"},
   "green-bashan-queshe": {"f":"green-bashan-queshe.svg","m":"exact"},
@@ -53922,15 +53839,6 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "herb-laoyingcha": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "etc-kombucha": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
