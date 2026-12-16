@@ -51182,7 +51182,7 @@ window.TEAFaiData = (function () {
   "blend-suutei": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Earl_Grey_Tea.jpg/960px-Earl_Grey_Tea.jpg","m":"similar","cr":"Sebastian Stabinger","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Earl_Grey_Tea.jpg"},
   "dark-laoqingzhuan": {"f":"dark-laoqingzhuan.svg","m":"exact"},
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
-  "blend-guihua": {"f":"blend-guihua.jpg","m":"exact","cr":"drinkgreatteamarketplace.com","lic":"","lu":"","pg":"https://drinkgreatteamarketplace.com/"},
+  "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
   "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
   "blend-yuzu-puer": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nilgiritea.jpg/1280px-Nilgiritea.jpg","m":"similar","cr":"Badagnani","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Nilgiritea.jpg","z":1.5},
   "blend-thaitea": {"f":"blend-thaitea.jpg","m":"family","cr":"Naresh.limbu at English Wikipedia","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:CTC_tea.jpg"},
