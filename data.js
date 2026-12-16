@@ -50833,7 +50833,7 @@ window.TEAFaiData = (function () {
   "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
   "blend-yuzu-puer": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nilgiritea.jpg/1280px-Nilgiritea.jpg","m":"similar","cr":"Badagnani","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Nilgiritea.jpg","z":1.5},
   "blend-moroccan-mint": {"f":"blend-moroccan-mint.svg","m":"exact"},
-  "blend-irish-breakfast": {"f":"blend-irish-breakfast.jpg","m":"family","cr":"Gogerr","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Assam_tea_(3).jpg"},
+  "blend-irish-breakfast": {"f":"blend-irish-breakfast.svg","m":"exact"},
   "green-chunseol": {"f":"green-chunseol.svg","m":"exact"},
   "green-tencha": {"f":"green-tencha.svg","m":"exact"},
   "green-funmatsu": {"f":"green-funmatsu.svg","m":"exact"},
