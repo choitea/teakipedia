@@ -50589,7 +50589,7 @@ window.TEAFaiData = (function () {
   "green-jingshan": {"f":"green-jingshan.svg","m":"exact"},
   "green-tianzun-gongya": {"f":"green-tianzun-gongya.svg","m":"exact"},
   "green-kolkhida": {"f":"green-kolkhida.svg","m":"exact"},
-  "green-trasen": {"f":"green-trasen.jpg","m":"exact","cr":"VuThiAnh","lic":"Public domain","lu":"https://en.wikipedia.org/wiki/Public_domain","pg":"https://commons.wikimedia.org/wiki/File:Tra_sen_-_Vietnamese_Lotus_Tea.JPG"},
+  "green-trasen": {"f":"green-trasen.svg","m":"exact"},
   "green-ankang": {"f":"green-ankang.svg","m":"exact"},
   "green-baojing-huangjin": {"f":"green-baojing-huangjin.svg","m":"exact"},
   "green-fenggang": {"f":"green-fenggang.svg","m":"exact"},
