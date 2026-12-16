@@ -20871,10 +20871,10 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-dancong-bairuixiang",
       group: "oolong",
-      alias: ["백서향단총", "백서향 단총", "봉황단총", "서향 단총"],
+      alias: ["단총 (백서향)", "백서향단총", "백서향 단총", "봉황단총", "서향 단총"],
       h: "瑞",
-      hz: "白瑞香單叢",
-      hs: "白瑞香单丛",
+      hz: "單叢 (白瑞香)",
+      hs: "单丛 (白瑞香)",
       rom: "Bairuixiang Dancong",
       sub: "Bairuixiang Phoenix Dancong",
       t: 98,
@@ -20916,7 +20916,7 @@ window.TEAFaiData = (function () {
         "bairuixiang dancong phoenix aroma daphne floral"
       ],
       "zh-CN": [
-        "白瑞香单丛",
+        "单丛 (白瑞香)",
         "凤凰单丛中较少见的香型，以近似瑞香花的甜润白花香与干净甜感为特点。",
         "40%",
         "盖碗110毫升配5克",
@@ -20932,7 +20932,7 @@ window.TEAFaiData = (function () {
         "白瑞香单丛 凤凰单丛 香型 瑞香 花香"
       ],
       "zh-TW": [
-        "白瑞香單叢",
+        "單叢 (白瑞香)",
         "鳳凰單叢中較少見的香型，以近似瑞香花的甜潤白花香與乾淨甜感為特點。",
         "40%",
         "蓋碗110毫升配5公克",
