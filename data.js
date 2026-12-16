@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 549종을 27개 언어로 수록
+   · 계열 9종 · 품종 548종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -11423,86 +11423,6 @@ window.TEAFaiData = (function () {
         "90~95度每次約20秒短泡多次。泡太久會讓酸澀突出。",
         "弱點是光照、受潮與香氣流失。應密封置於陰涼處，開封後不宜久放。",
         "紫娟 紅茶 雲南 紫葉 花青素"
-      ],
-    },
-    {
-      id: "black-ye-sheng-hong-yabao",
-      group: "black",
-      alias: ["홍야바오", "야생 아포", "운남 야생 싹", "홍아포", "야생 홍야바오"],
-      h: "芽",
-      hz: "野生紅芽苞",
-      hs: "野生红芽苞",
-      rom: "Ye Sheng Hong Ya Bao",
-      sub: "Wild Red Bud Tea",
-      t: 90,
-      tr: "85~90℃",
-      l: "3g",
-      w: "100ml",
-      s: [30, 45, 60],
-      ox: 80,
-      ko: [
-        "홍아포",
-        "운남 야생 차나무의 싹눈을 산화시킨 차로, 꿀과 송진, 들꽃 향이 도는 달고 부드러운 싹차입니다.",
-        "80%",
-        "100ml에 3g",
-        "6~8회",
-        "85~90도에서 30초, 이후 조금씩 늘려 우립니다.",
-        "중국 운남성의 야생·고차수 산지입니다. 수종이 제품마다 다를 수 있어 채취 연도와 함께 확인하세요.",
-        "싹눈을 위조하고 가볍게 산화시킨 뒤 말립니다. 잎이 아닌 싹눈만 쓰므로 유념을 거의 하지 않고 형태를 살립니다.",
-        "고전 차명이 아니라 현대적 갈래입니다. 수종과 채취 연도, 산화 방식을 밝힌 제품인지 확인하시는 편이 정확합니다.",
-        "맑은 호박빛 수색에 꿀 향이 중심입니다. 눅눅한 냄새나 탁한 수색은 건조와 보관의 신호로 보세요.",
-        "꿀떡이나 가벼운 스펀지 케이크처럼 단맛이 은은한 간식, 또는 아무것도 곁들이지 않은 고요한 시간에 잘 맞습니다. 향이 섬세해 진한 음식이나 우유와 함께하면 싹눈 특유의 향이 사라집니다.",
-        "싹눈은 가벼우니 100밀리리터에 3그램이면 충분합니다. 85~90도에서 천천히 우리면 단맛이 길게 이어집니다.",
-        "약점은 습기와 강한 냄새의 흡착입니다. 밀봉해 건조하고 서늘한 곳에 두시는 편이 좋습니다.",
-        "홍아포 야생 홍야바오 운남 싹눈 아포 꿀향"
-      ],
-      en: [
-        "Wild Red Bud Tea",
-        "Oxidised buds from wild Yunnan tea trees — honey, pine resin and wildflowers in a sweet, soft bud tea.",
-        "80%",
-        "3 g to 100 ml",
-        "6–8 infusions",
-        "85–90 °C for 30 seconds, lengthening each infusion.",
-        "Wild and old-growth tea country in Yunnan, China. Species can differ by product, so check the picking year as well.",
-        "The buds are withered, lightly oxidised and dried. Only buds are used, with almost no rolling, so their form stays intact.",
-        "Not a classical tea name but a modern style. Checking whether species, picking year and oxidation method are stated is the accurate approach.",
-        "Clear amber liquor centred on honey aroma. A musty smell or cloudy liquor signals drying or storage problems.",
-        "Honey cakes, a light sponge, or simply a quiet moment on its own. The aroma is delicate, and strong food or milk will erase the character of the buds.",
-        "The buds are light, so 3 g to 100 ml is plenty. Brew slowly at 85–90 °C and the sweetness carries a long way.",
-        "Moisture and absorbed strong odours are the weakness. Keep sealed, cool and dry.",
-        "wild red bud tea yabao yunnan honey"
-      ],
-      "zh-CN": [
-        "野生红芽苞",
-        "云南野生茶树的芽苞经氧化而成，蜂蜜、松脂与野花香，甜而柔和的芽茶。",
-        "80%",
-        "100毫升配3克",
-        "6~8泡",
-        "85~90度泡30秒，之后逐泡延长。",
-        "中国云南的野生与古茶树产区。树种因产品而异，宜同时确认采摘年份。",
-        "芽苞萎凋后轻度氧化再干燥。只用芽苞，几乎不揉捻，保留完整形态。",
-        "并非古典茶名，而是现代茶类。宜确认产品是否明示树种、采摘年份与氧化方式。",
-        "汤色清亮呈琥珀色，以蜂蜜香为中心。霉闷气味或汤色浑浊是干燥与存放的信号。",
-        "配蜂蜜糕、清淡的海绵蛋糕，或什么都不配、安静独饮都好。香气细腻，浓味食物或牛奶会抹掉芽苞特有的香。",
-        "芽苞很轻，100毫升配3克足够。85~90度慢慢泡，甜味绵长。",
-        "弱点是受潮与吸附异味。应密封置于阴凉干燥处。",
-        "野生红芽苞 云南 芽苞 蜂蜜香"
-      ],
-      "zh-TW": [
-        "野生紅芽苞",
-        "雲南野生茶樹的芽苞經氧化而成，蜂蜜、松脂與野花香，甜而柔和的芽茶。",
-        "80%",
-        "100毫升配3公克",
-        "6~8泡",
-        "85~90度泡30秒，之後逐泡延長。",
-        "中國雲南的野生與古茶樹產區。樹種因產品而異，宜同時確認採摘年份。",
-        "芽苞萎凋後輕度氧化再乾燥。只用芽苞，幾乎不揉捻，保留完整形態。",
-        "並非古典茶名，而是現代茶類。宜確認產品是否明示樹種、採摘年份與氧化方式。",
-        "湯色清亮呈琥珀色，以蜂蜜香為中心。黴悶氣味或湯色渾濁是乾燥與存放的信號。",
-        "配蜂蜜糕、清淡的海綿蛋糕，或什麼都不配、安靜獨飲都好。香氣細膩，濃味食物或牛奶會抹掉芽苞特有的香。",
-        "芽苞很輕，100毫升配3公克足夠。85~90度慢慢泡，甜味綿長。",
-        "弱點是受潮與吸附異味。應密封置於陰涼乾燥處。",
-        "野生紅芽苞 雲南 芽苞 蜂蜜香"
       ],
     },
     {
@@ -26007,7 +25927,6 @@ window.TEAFaiData = (function () {
     "yellow-hadong": "t-morning t-afternoon a-malt b-medium k-grain r-clean s-hot p-meal w-gongfu c-low m-cozy",
     "yellow-mogan-huangya": "t-afternoon a-malt a-floral b-light k-grain r-clean s-hot p-solo w-gongfu c-low m-calm",
     "black-zijuan": "t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-dessert w-gongfu c-high m-refresh",
-    "black-ye-sheng-hong-yabao": "t-afternoon t-night a-floral a-herb b-light k-sweet r-clean s-hot p-solo w-gongfu c-mid m-calm",
     "black-tongmu-yecha": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot p-solo w-gongfu c-high m-refresh",
     "black-shaihong": "t-afternoon a-fruit a-floral b-medium k-sweet r-clean s-hot p-dessert w-gongfu c-high m-cozy",
     "black-shan-state": "t-morning a-malt a-fruit b-full k-sweet r-clean s-hot s-milk p-meal c-high m-energy",
@@ -26371,7 +26290,6 @@ window.TEAFaiData = (function () {
     "yellow-hadong": ["low", 15, 30],
     "yellow-mogan-huangya": ["low", 15, 30],
     "black-zijuan": ["high", 40, 70],
-    "black-ye-sheng-hong-yabao": ["mid", 30, 50],
     "black-tongmu-yecha": ["high", 40, 70],
     "black-shaihong": ["high", 40, 70],
     "black-shan-state": ["high", 40, 70],
@@ -51085,7 +51003,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 549종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 548종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51221,7 +51139,6 @@ window.TEAFaiData = (function () {
   "yellow-hadong": {"f":"yellow-hadong.svg","m":"exact"},
   "yellow-mogan-huangya": {"f":"yellow-mogan-huangya.svg","m":"exact"},
   "black-zijuan": {"f":"black-zijuan.svg","m":"exact"},
-  "black-ye-sheng-hong-yabao": {"f":"black-ye-sheng-hong-yabao.svg","m":"exact"},
   "black-tongmu-yecha": {"f":"black-tongmu-yecha.svg","m":"exact"},
   "black-shaihong": {"f":"black-shaihong.svg","m":"exact"},
   "black-shan-state": {"f":"black-shan-state.svg","m":"exact"},
@@ -53661,15 +53578,6 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "black-zijuan": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
-  },
-  "black-ye-sheng-hong-yabao": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
