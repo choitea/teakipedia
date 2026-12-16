@@ -3781,6 +3781,126 @@ window.TEAFaiData = (function () {
         brewTip: "以80~85℃短泡。沸水會使澀味先於花香出現，降低水溫更能看香氣的展開。"
       }
     },
+{
+  "id": "oolong-qingxin-baozhong",
+  "group": "oolong",
+  "kind": "tea",
+  "hanja": "靑",
+  "sub": "Qingxin Baozhong",
+  "alias": [
+    "청심포종차",
+    "청심 우롱 포종",
+    "青心包種茶",
+    "青心包种茶",
+    "Qingxin Baozhong",
+    "Qing Xin Baozhong",
+    "Chin Hsin Pouchong"
+  ],
+  "hz": "青心包種茶",
+  "hs": "青心包种茶",
+  "rom": "Qingxin Baozhong",
+  "temp": 85,
+  "tempRange": "80~90℃",
+  "leaf": "3g",
+  "water": "150ml",
+  "steeps": [
+    60,
+    30,
+    50
+  ],
+  "maxSteep": 4,
+  "oxidationValue": 10,
+  "traits": "t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick c-mid m-calm",
+  "originCountry": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣"
+  },
+  "originCountryCode": "tw",
+  "x": {
+    "ko": [
+      "일광 위조 → 실내 위조·교반 → 살청 → 유념(조형) → 건조. 청심오룡 잎의 가장자리만 가볍게 산화시켜 꽃향을 맑게 남깁니다.",
+      "문산포종이 산지 이름이라면 청심포종은 품종을 앞세운 이름입니다. 대만에서 가장 널리 심는 청심오룡으로 포종 제다를 한 차를 가리킵니다."
+    ],
+    "en": [
+      "Sun withering → indoor withering and tossing → fixation → rolling into strips → drying. Only the edges of the Qingxin Oolong leaves are lightly oxidised, keeping the florals clear.",
+      "Where Wen Shan Baozhong names the place, Qingxin Baozhong names the cultivar: baozhong processing applied to Qingxin Oolong, Taiwan's most widely planted cultivar."
+    ],
+    "zh-CN": [
+      "日光萎凋 → 室内萎凋与搅拌 → 杀青 → 揉捻成条 → 干燥。只使青心乌龙叶缘轻微氧化，保留清澈花香。",
+      "文山包种以产地命名，青心包种则以品种命名，指用台湾种植最广的青心乌龙按包种工艺制成的茶。"
+    ],
+    "zh-TW": [
+      "日光萎凋 → 室內萎凋與攪拌 → 殺菁 → 揉捻成條 → 乾燥。只使青心烏龍葉緣輕微氧化，保留清澈花香。",
+      "文山包種以產地命名，青心包種則以品種命名，指用台灣種植最廣的青心烏龍按包種工藝製成的茶。"
+    ]
+  },
+  "ko": {
+    "name": "청심포종",
+    "oneLine": "청심오룡 품종을 가볍게 산화시켜 조형으로 만든 대만 포종차로, 난초·치자를 닮은 맑은 꽃향이 특징입니다.",
+    "oxidation": "8~12%",
+    "ratioNote": "150ml에 3g",
+    "rounds": "3~4회",
+    "steepBasis": "85도에서 1분, 두 번째 30초, 세 번째 50초.",
+    "origin": "대만 북부 신베이 평림 일대가 중심 산지이며, 청심오룡 품종으로 만듭니다. 해발 200~650m의 따뜻하고 습한 산간에서 자란 잎을 씁니다.",
+    "process": "일광 위조와 실내 위조·교반으로 잎 가장자리만 가볍게 산화시킨 뒤 살청하고, 구형으로 뭉치지 않고 조형으로 유념해 건조합니다. 훈화하지 않아 잎 자체의 꽃향이 그대로 드러납니다.",
+    "story": "청심오룡은 복건에서 대만으로 건너와 대만 차 재배의 중심 품종이 됐습니다. 그 잎을 종이에 싸서 향을 지켰다고 전해지는 포종 제다로 만들면 청심포종이 됩니다. 산지를 앞세운 문산포종과 같은 계열이지만, 이 이름은 품종이 향의 바탕임을 강조합니다.",
+    "flavor": "난초·치자·흰 꽃을 닮은 향이 먼저 피어오르고, 맑은 단맛과 풋풋한 여운이 이어집니다. 수색은 투명한 밀록색이며 떫음은 약합니다.",
+    "pairing": "찐 흰살생선, 데친 채소, 담백한 과자와 잘 어울립니다. 맑은 꽃향이 담백한 재료의 맛을 살려 주고, 가벼운 몸통이 식사를 무겁게 하지 않습니다.",
+    "brewTip": "80~85℃에서 짧게 우리세요. 끓는 물은 꽃향보다 떫음이 먼저 나오게 하므로 온도를 낮추는 편이 좋습니다.",
+    "keep": "가벼운 산화 탓에 향이 산소와 열에 약합니다. 밀봉해 냉장 보관하고 개봉 후에는 향이 빠지기 전에 드세요.",
+    "keywords": "청심포종 청심오룡 포종차 문산포종 평림 대만 우롱 青心包種茶"
+  },
+  "en": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Taiwanese baozhong made from the Qingxin Oolong cultivar, lightly oxidised and strip-rolled, with clear orchid- and gardenia-like florals.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g to 150 ml",
+    "rounds": "3–4 infusions",
+    "steepBasis": "One minute at 85 °C, then 30 and 50 seconds.",
+    "origin": "Centred on Pinglin in New Taipei, northern Taiwan, and made from the Qingxin Oolong cultivar grown in warm, humid hills at about 200–650 m.",
+    "process": "Sun and indoor withering with tossing lightly oxidise only the leaf edges; the leaves are then fixed, rolled into strips rather than balls, and dried. It is unscented, so the leaf's own florals show directly.",
+    "story": "Qingxin Oolong came from Fujian and became the backbone cultivar of Taiwanese tea. Processed by the baozhong method — said to take its name from wrapping tea in paper to hold its scent — it becomes Qingxin Baozhong. It belongs to the same family as Wen Shan Baozhong, but this name stresses the cultivar behind the aroma.",
+    "flavor": "Orchid, gardenia and white flowers rise first, followed by clear sweetness and a fresh green finish. The liquor is a transparent honey-green with little astringency.",
+    "pairing": "Pairs well with steamed white fish, blanched vegetables and plain pastries. The clear florals lift delicate ingredients, and the light body never weighs down a meal.",
+    "brewTip": "Brew briefly at 80–85 °C. Boiling water brings out astringency before the florals, so a lower temperature is better.",
+    "keep": "Light oxidation leaves the aroma vulnerable to oxygen and heat. Keep sealed and refrigerated, and drink soon after opening.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶"
+  },
+  "zh-CN": {
+    "name": "青心包种茶",
+    "oneLine": "以青心乌龙品种轻氧化、条形揉捻制成的台湾包种茶，以兰花、栀子般的清澈花香为特征。",
+    "oxidation": "8~12%",
+    "ratioNote": "150毫升配3克",
+    "rounds": "3~4泡",
+    "steepBasis": "85度泡1分钟，第二泡30秒，第三泡50秒。",
+    "origin": "以台湾北部新北坪林一带为中心产区，用青心乌龙品种制作，茶园多在海拔200~650米温暖湿润的山间。",
+    "process": "日光萎凋与室内萎凋、搅拌只使叶缘轻微氧化，随后杀青，揉捻成条形而非球形，再干燥。不窨花，茶叶本身的花香直接呈现。",
+    "story": "青心乌龙由福建传入台湾，成为台湾茶栽培的骨干品种。以相传因纸包护香得名的包种工艺制作，便是青心包种。它与以产地命名的文山包种同属一系，但这个名称强调品种是香气的基础。",
+    "flavor": "兰花、栀子与白花般的香气先起，清甜与清绿尾韵相随。汤色为透明的蜜绿色，涩味很轻。",
+    "pairing": "与清蒸白肉鱼、焯蔬菜和原味糕点都很搭配。清澈花香衬托清淡食材，轻盈茶体不会让一餐沉重。",
+    "brewTip": "以80~85℃短泡。沸水会使涩味先于花香出现，降低水温更好。",
+    "keep": "氧化轻，香气怕氧气与热。应密封冷藏，开封后趁香气未散饮用。",
+    "keywords": "青心包种茶 青心乌龙 包种茶 文山包种 坪林 台湾乌龙"
+  },
+  "zh-TW": {
+    "name": "青心包種茶",
+    "oneLine": "以青心烏龍品種輕氧化、條形揉捻製成的台灣包種茶，以蘭花、梔子般的清澈花香為特徵。",
+    "oxidation": "8~12%",
+    "ratioNote": "150毫升配3公克",
+    "rounds": "3~4泡",
+    "steepBasis": "85度泡1分鐘，第二泡30秒，第三泡50秒。",
+    "origin": "以台灣北部新北坪林一帶為中心產區，用青心烏龍品種製作，茶園多在海拔200~650公尺溫暖濕潤的山間。",
+    "process": "日光萎凋與室內萎凋、攪拌只使葉緣輕微氧化，隨後殺菁，揉捻成條形而非球形，再乾燥。不窨花，茶葉本身的花香直接呈現。",
+    "story": "青心烏龍由福建傳入台灣，成為台灣茶栽培的骨幹品種。以相傳因紙包護香得名的包種工藝製作，便是青心包種。它與以產地命名的文山包種同屬一系，但這個名稱強調品種是香氣的基礎。",
+    "flavor": "蘭花、梔子與白花般的香氣先起，清甜與清綠尾韻相隨。湯色為透明的蜜綠色，澀味很輕。",
+    "pairing": "與清蒸白肉魚、水燙蔬菜和原味糕點都很搭配。清澈花香襯托清淡食材，輕盈茶體不會讓一餐沉重。",
+    "brewTip": "以80~85℃短泡。沸水會使澀味先於花香出現，降低水溫更好。",
+    "keep": "氧化輕，香氣怕氧氣與熱。應密封冷藏，開封後趁香氣未散飲用。",
+    "keywords": "青心包種茶 青心烏龍 包種茶 文山包種 坪林 台灣烏龍"
+  }
+},
     /* ── 홍차 ── */
     {
       id: "black-darjeeling-first",
@@ -26002,6 +26122,7 @@ window.TEAFaiData = (function () {
     "oolong-si-ji-chun": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot s-iced w-quick w-gongfu p-solo c-mid m-refresh",
     "oolong-jin-xuan": "t-afternoon a-floral b-medium k-sweet s-hot s-milk w-quick c-mid m-calm",
     "oolong-pouchong": "t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick c-mid m-calm",
+    "oolong-qingxin-baozhong": "t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick c-mid m-calm",
     "white-gongmei": "t-afternoon t-night a-floral a-roast b-medium k-sweet r-clean s-hot w-gongfu p-meal c-low m-cozy",
     /* 홍차 */
     "black-darjeeling-first": "t-morning t-afternoon a-floral b-light k-crisp r-clean s-hot s-iced w-quick p-dessert c-high m-refresh",
@@ -26496,6 +26617,7 @@ window.TEAFaiData = (function () {
     "oolong-meizhan": ["mid", 25, 45],
     "oolong-muzha-tieguanyin": ["high", 35, 55],
     "oolong-pouchong": ["mid", 25, 45],
+    "oolong-qingxin-baozhong": ["mid", 25, 45],
     "oolong-qilai": ["mid", 25, 45],
     "oolong-qilan": ["mid", 25, 45],
     "oolong-red": ["mid", 25, 45],
@@ -51424,6 +51546,7 @@ window.TEAFaiData = (function () {
   "oolong-si-ji-chun": {"f":"oolong-si-ji-chun.svg","m":"exact"},
   "oolong-jin-xuan": {"f":"oolong-jin-xuan.svg","m":"exact"},
   "oolong-pouchong": {"f":"oolong-pouchong.svg","m":"exact"},
+  "oolong-qingxin-baozhong": {"f":"oolong-qingxin-baozhong.svg","m":"exact"},
   "black-darjeeling-first": {"f":"black-darjeeling-first.svg","m":"exact"},
     "black-assam": {"f":"black-assam.svg","m":"exact"},
   "black-assam-ctc": {"f":"black-assam-ctc.svg","m":"exact"},
@@ -56743,6 +56866,15 @@ window.TEAFaiData = (function () {
     "yue": "中國西南",
     "ja": "中国西南部",
     "code": "cn"
+  },
+  "oolong-qingxin-baozhong": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "zh-CN": "台湾",
+    "zh-TW": "台灣",
+    "yue": "台灣",
+    "ja": "台湾",
+    "code": "tw"
   },
   "herb-nurungji": {
     "ko": "한국",
