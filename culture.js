@@ -16815,6 +16815,10 @@ window.TEAFaiCulture = [
     {
      "h": "قراءة الملصق",
      "p": "مصطلحات مثل العطر الطازج أو العطر الغني أو المحمّص على الفحم تلمّح إلى اتجاه الأكسدة والتحميص. البدء بالأساليب الطازجة والانتقال نحو المحمّصة إن كنت تحب النكهات المحمّصة مسار آمن."
+    },
+    {
+     "h": "لماذا توجد أنواع كثيرة من الدانكونغ؟",
+     "p": "الأسماء مثل ميلان شيانغ وياشي شيانغ وهوانغتشي شيانغ بعد «فينيق دانكونغ» لا تعني أن زهورًا أو فواكه خُلطت بالشاي، بل تصف ما يشبهه عطر الورقة نفسه. حول جبل فينيق جاءت شجيرات كثيرة من مجموعات تكاثرت بالبذور، فاختلفت رائحة كل شجرة قليلًا. اختار المزارعون شجرة ممتازة وأكثروا سلالتها منفصلة وصنعوها وحدها، وكلمة «دانكونغ» نفسها توحي بشجيرة واحدة. لذلك ليس الدانكونغ نوعًا واسعًا واحدًا، بل عائلة من السلالات الصغيرة، لكل منها اسم بحسب الشجرة الأم ونوع العطر. وحتى داخل نوع العطر الواحد يغيّر عمر الشجرة والارتفاع والتربة وموسم القطف والأكسدة والتحميص الرائحة، بينما تطيل أسماء الأماكن والألقاب الأسطورية القائمة أكثر."
     }
    ],
    "da": [
@@ -16829,6 +16833,10 @@ window.TEAFaiCulture = [
     {
      "h": "At læse etiketten",
      "p": "Udtryk som friskduftende, fyldigt duftende eller kulristet antyder oxidationens og ristningens retning. At begynde med friske stilarter og bevæge sig mod ristede, hvis du kan lide ristede smage, er en sikker vej."
+    },
+    {
+     "h": "Hvorfor findes der så mange slags Dancong?",
+     "p": "Navne som Milan Xiang, Yashi Xiang og Huangzhi Xiang efter »Phoenix Dancong« betyder ikke, at blomster eller frugt er blandet i. De beskriver, hvad bladets egen duft minder om. Omkring Phoenix-bjerget kom mange tebuske fra frøformerede populationer, så de enkelte træer duftede lidt forskelligt. Dyrkerne udvalgte et fremragende træ, formerede dets linje for sig og forarbejdede den separat; »Dancong« antyder i sig selv en enkelt busk. Dancong er derfor mindre én bred tetype end en familie af små linjer, hver navngivet efter modertræ og dufttype. Selv inden for samme dufttype ændrer træets alder, højde, jord, plukkesæson, oxidation og ristning duften, mens stednavne og legendariske kælenavne gør listen endnu længere."
     }
    ],
    "de": [
@@ -16843,6 +16851,10 @@ window.TEAFaiCulture = [
     {
      "h": "Das Etikett lesen",
      "p": "Begriffe wie frisch-duftend, reich-duftend oder über Holzkohle geröstet deuten auf die Richtung von Oxidation und Röstung hin. Mit frischen Stilen zu beginnen und zu gerösteten überzugehen, wenn Sie röstige Aromen mögen, ist ein sicherer Weg."
+    },
+    {
+     "h": "Warum gibt es so viele Dancong-Arten?",
+     "p": "Namen wie Milan Xiang, Yashi Xiang und Huangzhi Xiang hinter „Phoenix Dancong“ bedeuten nicht, dass Blüten oder Früchte beigemischt wurden. Sie beschreiben, woran der eigene Duft des Blatts erinnert. Rund um den Phoenix-Berg stammten viele Teebüsche aus samenvermehrten Populationen, sodass einzelne Bäume leicht unterschiedlich dufteten. Die Bauern wählten einen herausragenden Baum, vermehrten seine Linie getrennt und verarbeiteten sie für sich; „Dancong“ selbst verweist auf einen einzelnen Busch. Dancong ist daher weniger eine breite Teesorte als eine Familie kleiner Linien, jede nach Mutterbaum und Dufttyp benannt. Selbst innerhalb eines Dufttyps verändern Baumalter, Höhe, Boden, Pflücksaison, Oxidation und Röstung das Aroma, während Ortsnamen und sagenhafte Beinamen die Liste noch verlängern."
     }
    ],
    "en": [
@@ -16857,6 +16869,10 @@ window.TEAFaiCulture = [
     {
      "h": "Reading the label",
      "p": "Terms like fresh-fragrant, rich-fragrant, or charcoal-roasted hint at oxidation and roast direction. Starting with fresh styles and moving toward roasted ones if you like toasty flavors is a safe path."
+    },
+    {
+     "h": "Why are there so many kinds of Dancong?",
+     "p": "Names such as Milan Xiang, Yashi Xiang, and Huangzhi Xiang after “Phoenix Dancong” do not mean that flowers or fruit were blended in. They describe what the leaf’s own aroma resembles. Around Phoenix Mountain, many tea bushes came from seed-propagated populations, so individual trees differed slightly in scent. Growers selected an outstanding tree, propagated its lineage separately, and processed it on its own; “Dancong” itself evokes a single bush. Dancong is therefore less one broad tea type than a family of small lineages, each named for its mother tree and fragrance type. Even within one fragrance type, tree age, altitude, soil, picking season, oxidation, and roasting shift the aroma, while place names and legendary nicknames make the list longer still."
     }
    ],
    "es": [
@@ -16871,6 +16887,10 @@ window.TEAFaiCulture = [
     {
      "h": "Leer la etiqueta",
      "p": "Términos como fragancia fresca, fragancia rica o tostado al carbón insinúan la dirección de oxidación y tueste. Empezar con estilos frescos y avanzar hacia los tostados si le gustan los sabores tostados es un camino seguro."
+    },
+    {
+     "h": "¿Por qué hay tantos tipos de Dancong?",
+     "p": "Nombres como Milan Xiang, Yashi Xiang y Huangzhi Xiang tras «Phoenix Dancong» no significan que se hayan mezclado flores o frutas. Describen a qué se parece el aroma propio de la hoja. Alrededor del monte Fénix, muchos arbustos procedían de poblaciones propagadas por semilla, así que cada árbol olía un poco distinto. Los agricultores elegían un árbol sobresaliente, propagaban su linaje por separado y lo procesaban aparte; «Dancong» evoca en sí un solo arbusto. Por eso el Dancong no es tanto un tipo amplio de té como una familia de pequeños linajes, cada uno nombrado por su árbol madre y su tipo de fragancia. Incluso dentro de un mismo tipo, la edad del árbol, la altitud, el suelo, la época de cosecha, la oxidación y el tueste cambian el aroma, y los nombres de lugares y apodos legendarios alargan aún más la lista."
     }
    ],
    "fi": [
@@ -16885,6 +16905,10 @@ window.TEAFaiCulture = [
     {
      "h": "Etiketin lukeminen",
      "p": "Termit kuten raikkaan tuoksuinen, täyteläisen tuoksuinen tai hiilipaahdettu vihjaavat hapettumisen ja paahdon suunnasta. Aloittaminen raikkaista tyyleistä ja siirtyminen paahdettuihin, jos pidät paahteisista mauista, on turvallinen polku."
+    },
+    {
+     "h": "Miksi Dancongia on niin monta lajia?",
+     "p": "Nimet kuten Milan Xiang, Yashi Xiang ja Huangzhi Xiang nimen ”Phoenix Dancong” perässä eivät tarkoita, että teehen olisi sekoitettu kukkia tai hedelmiä. Ne kuvaavat, mitä lehden oma tuoksu muistuttaa. Phoenix-vuoren ympärillä monet teepensaat olivat siemenistä lisättyjä populaatioita, joten yksittäiset puut tuoksuivat hieman eri tavoin. Viljelijät valitsivat erinomaisen puun, lisäsivät sen linjan erikseen ja valmistivat sen omanaan; ”Dancong” viittaa itsessään yhteen pensaaseen. Dancong ei siis ole yksi laaja teetyyppi vaan pienten linjojen perhe, joista jokainen on nimetty emopuun ja tuoksutyypin mukaan. Saman tuoksutyypin sisälläkin puun ikä, korkeus, maaperä, poimintakausi, hapetus ja paahto muuttavat tuoksua, ja paikannimet sekä tarunomaiset lempinimet pidentävät luetteloa entisestään."
     }
    ],
    "fr": [
@@ -16899,6 +16923,10 @@ window.TEAFaiCulture = [
     {
      "h": "Lire l'étiquette",
      "p": "Des termes comme parfum frais, parfum riche ou torréfié au charbon indiquent la direction de l'oxydation et de la torréfaction. Commencer par les styles frais et aller vers les torréfiés si vous aimez les saveurs grillées est un chemin sûr."
+    },
+    {
+     "h": "Pourquoi existe-t-il tant de Dancong ?",
+     "p": "Les noms comme Milan Xiang, Yashi Xiang et Huangzhi Xiang après « Phoenix Dancong » ne signifient pas que des fleurs ou des fruits ont été mélangés au thé. Ils décrivent ce à quoi ressemble l’arôme propre de la feuille. Autour du mont Phénix, beaucoup de théiers venaient de populations multipliées par graines, si bien que chaque arbre sentait légèrement différemment. Les cultivateurs choisissaient un arbre remarquable, multipliaient sa lignée à part et la transformaient séparément ; « Dancong » évoque lui-même un seul buisson. Le Dancong est donc moins un grand type de thé qu’une famille de petites lignées, chacune nommée d’après son arbre mère et son type de parfum. Même au sein d’un même parfum, l’âge de l’arbre, l’altitude, le sol, la saison de cueillette, l’oxydation et la torréfaction modifient l’arôme, tandis que les noms de lieux et les surnoms légendaires allongent encore la liste."
     }
    ],
    "hi": [
@@ -16913,6 +16941,10 @@ window.TEAFaiCulture = [
     {
      "h": "लेबल पढ़ना",
      "p": "ताज़ा-सुगंधित, समृद्ध-सुगंधित या चारकोल-भुना जैसे शब्द ऑक्सीकरण और भूनने की दिशा का संकेत देते हैं। ताज़ी शैली से शुरुआत करना और यदि आपको भुना हुआ स्वाद पसंद है तो भुनी हुई शैली की ओर बढ़ना एक सुरक्षित मार्ग है।"
+    },
+    {
+     "h": "डानकोंग के इतने प्रकार क्यों हैं?",
+     "p": "“फीनिक्स डानकोंग” के बाद मिलान श्यांग, याशी श्यांग और हुआंगझी श्यांग जैसे नामों का अर्थ यह नहीं है कि चाय में फूल या फल मिलाए गए हैं। वे बताते हैं कि पत्ती की अपनी सुगंध किससे मिलती-जुलती है। फीनिक्स पर्वत के आसपास कई चाय की झाड़ियाँ बीज से फैली आबादियों से आईं, इसलिए हर पेड़ की गंध थोड़ी अलग थी। किसान एक उत्कृष्ट पेड़ चुनते, उसकी वंशावली अलग से बढ़ाते और उसे अलग बनाते थे; “डानकोंग” स्वयं एक झाड़ी की ओर संकेत करता है। इसलिए डानकोंग एक व्यापक चाय-प्रकार से अधिक छोटे वंशों का परिवार है, जिनमें से हर एक का नाम मातृ-पेड़ और सुगंध-प्रकार पर रखा गया है। एक ही सुगंध-प्रकार में भी पेड़ की उम्र, ऊँचाई, मिट्टी, तोड़ने का मौसम, ऑक्सीकरण और भुनाई सुगंध बदल देते हैं, जबकि स्थानों के नाम और पौराणिक उपनाम सूची को और लंबा कर देते हैं।"
     }
    ],
    "ind": [
@@ -16927,6 +16959,10 @@ window.TEAFaiCulture = [
     {
      "h": "Membaca label",
      "p": "Istilah seperti harum-segar, harum-kaya, atau dipanggang arang memberi petunjuk arah oksidasi dan pemanggangan. Memulai dengan gaya segar dan beralih ke yang dipanggang jika Anda menyukai rasa panggang adalah jalan yang aman."
+    },
+    {
+     "h": "Mengapa ada begitu banyak jenis Dancong?",
+     "p": "Nama seperti Milan Xiang, Yashi Xiang, dan Huangzhi Xiang setelah “Phoenix Dancong” tidak berarti bunga atau buah dicampurkan ke dalam teh. Nama itu menggambarkan aroma daun itu sendiri menyerupai apa. Di sekitar Gunung Phoenix, banyak semak teh berasal dari populasi yang diperbanyak dengan biji, sehingga setiap pohon beraroma sedikit berbeda. Petani memilih pohon yang unggul, memperbanyak garis keturunannya secara terpisah, dan mengolahnya sendiri; “Dancong” sendiri mengisyaratkan satu semak. Jadi Dancong bukan satu jenis teh yang luas, melainkan keluarga garis keturunan kecil, masing-masing dinamai menurut pohon induk dan jenis aromanya. Bahkan dalam satu jenis aroma, usia pohon, ketinggian, tanah, musim petik, oksidasi, dan pemanggangan mengubah aroma, sementara nama tempat dan julukan legendaris membuat daftarnya semakin panjang."
     }
    ],
    "it": [
@@ -16941,6 +16977,10 @@ window.TEAFaiCulture = [
     {
      "h": "Leggere l'etichetta",
      "p": "Termini come fragrante-fresco, fragrante-ricco o tostato al carbone suggeriscono la direzione di ossidazione e tostatura. Partire dagli stili freschi e passare a quelli tostati se vi piacciono i sapori tostati è una strada sicura."
+    },
+    {
+     "h": "Perché esistono tanti tipi di Dancong?",
+     "p": "Nomi come Milan Xiang, Yashi Xiang e Huangzhi Xiang dopo “Phoenix Dancong” non significano che fiori o frutta siano stati mescolati al tè. Descrivono a che cosa somiglia l’aroma proprio della foglia. Intorno al monte Fenice, molti arbusti provenivano da popolazioni propagate per seme, così ogni albero profumava in modo leggermente diverso. I coltivatori sceglievano un albero eccezionale, ne propagavano la linea separatamente e la lavoravano da sola; “Dancong” evoca di per sé un singolo cespuglio. Il Dancong è quindi meno un ampio tipo di tè che una famiglia di piccole linee, ciascuna nominata per albero madre e tipo di fragranza. Anche all’interno dello stesso tipo, età dell’albero, altitudine, suolo, stagione di raccolta, ossidazione e tostatura cambiano l’aroma, mentre nomi di luoghi e soprannomi leggendari allungano ulteriormente l’elenco."
     }
    ],
    "ja": [
@@ -16955,6 +16995,10 @@ window.TEAFaiCulture = [
     {
      "h": "ラベルを読む",
      "p": "清香、濃香、炭焙といった言葉は、酸化と焙煎の方向性を示しています。爽やかなものから始め、香ばしい風味が好みであれば焙煎の強いものへ進むのが無難な選び方です。"
+    },
+    {
+     "h": "単叢に種類が多いのはなぜか",
+     "p": "「鳳凰単叢」の後に付く蜜蘭香・鴨屎香・黄枝香といった名前は、花や果物を混ぜたという意味ではありません。葉そのものの香りが何に似ているかを示しています。鳳凰山周辺の茶樹は種子で増えた集団が多く、木ごとに香りが少しずつ違いました。農家は香りの優れた一本を選び、その系統を別に増やして製茶しました。「単叢」という名自体、一本の木から出発したことを示します。つまり単叢は大きな一つの茶の種類というより、母樹の系統と香型ごとに名付けられた小さな品種の集まりです。同じ香型でも樹齢、畑の標高と土壌、摘採の季節、酸化と焙煎で香りは変わり、地名や伝説にちなむ別名まで加わって一覧は長くなりました。"
     }
    ],
    "km": [
@@ -16969,6 +17013,10 @@ window.TEAFaiCulture = [
     {
      "h": "ការអានស្លាក",
      "p": "ពាក្យដូចជាក្លិនស្រស់ ក្លិនជ្រៅ ឬលីងដោយធ្យូង ផ្តល់តម្រុយអំពីទិសដៅអុកស៊ីតកម្ម និងការលីង។ ការចាប់ផ្តើមពីបែបស្រស់ ហើយឈានទៅបែបលីង ប្រសិនបើអ្នកចូលចិត្តរសជាតិឈ្ងុយ គឺជាផ្លូវដ៏មានសុវត្ថិភាព។"
+    },
+    {
+     "h": "ហេតុអ្វីបានជាមានដានឆុងច្រើនប្រភេទម្ល៉េះ?",
+     "p": "ឈ្មោះដូចជា មីឡានស៊ាំង យ៉ាស៊ីស៊ាំង និងហួងជីស៊ាំង បន្ទាប់ពី «ហ្វូនីកដានឆុង» មិនមានន័យថាមានផ្កា ឬផ្លែឈើលាយចូលតែទេ។ វាពិពណ៌នាថាក្លិនរបស់ស្លឹកខ្លួនឯងស្រដៀងនឹងអ្វី។ ជុំវិញភ្នំហ្វូនីក ដើមតែជាច្រើនមកពីក្រុមដែលបង្កើតដោយគ្រាប់ ដូច្នេះដើមនីមួយៗមានក្លិនខុសគ្នាបន្តិច។ កសិករជ្រើសដើមល្អមួយ បន្តពូជខ្សែរបស់វាដោយឡែក ហើយធ្វើតែដោយឡែក; «ដានឆុង» ខ្លួនឯងសំដៅលើដើមតែមួយ។ ដូច្នេះ ដានឆុងមិនមែនជាប្រភេទតែធំមួយទេ តែជាគ្រួសារនៃខ្សែពូជតូចៗ ដែលនីមួយៗដាក់ឈ្មោះតាមដើមមេ និងប្រភេទក្លិន។ ទោះក្នុងប្រភេទក្លិនតែមួយក៏ដោយ អាយុដើម កម្ពស់ ដី រដូវបេះ ការអុកស៊ីតកម្ម និងការដុតផ្លាស់ប្តូរក្លិន ហើយឈ្មោះទីកន្លែង និងឈ្មោះហៅក្រៅតាមរឿងព្រេងធ្វើឱ្យបញ្ជីកាន់តែវែង។"
     }
    ],
    "ko": [
@@ -16983,6 +17031,10 @@ window.TEAFaiCulture = [
     {
      "h": "라벨에서 읽는 법",
      "p": "청향, 농향, 탄배 같은 표기가 있으면 산화·배화의 방향을 짐작할 수 있습니다. 처음에는 청향 계열로 시작해, 구수한 맛이 좋으면 배화가 있는 차로 넓혀 가는 순서가 무난합니다."
+    },
+    {
+     "h": "단총은 왜 종류가 이렇게 많을까",
+     "p": "봉황단총의 이름 뒤에 붙는 밀란향·압시향·황치향 같은 말은 꽃이나 과일을 섞었다는 뜻이 아니라, 잎 자체에서 나는 향을 무엇에 비유했는지를 나타냅니다. 봉황산 일대의 차나무는 씨앗으로 번식한 군체종이 많아 나무마다 향이 조금씩 달랐고, 농가는 향이 뛰어난 한 그루를 골라 그 계통을 따로 번식하고 제다했습니다. ‘단총(单丛)’이라는 이름도 한 그루에서 출발했다는 뜻을 품고 있습니다. 그래서 단총은 넓은 차 종류 하나가 아니라, 모수 계통과 향형마다 이름이 붙은 작은 품종들의 집합에 가깝습니다. 같은 향형이라도 나무 나이, 밭의 고도와 토양, 채엽 계절, 산화와 배화에 따라 향이 달라지고, 지역 이름이나 전설이 붙은 별칭까지 더해지면서 목록이 길어졌습니다."
     }
    ],
    "mn": [
@@ -16997,6 +17049,10 @@ window.TEAFaiCulture = [
     {
      "h": "Шошгыг унших",
      "p": "Шинэхэн үнэрт, баялаг үнэрт эсвэл нүүрсээр хуурсан зэрэг нэр томьёо исэлдэлт, хуураах чиглэлийг илтгэнэ. Шинэхэн хэв маягаас эхэлж, шарсан амтанд дуртай бол хуурсан руу шилжих нь аюулгүй зам юм."
+    },
+    {
+     "h": "Данцун яагаад ийм олон төрөлтэй вэ?",
+     "p": "“Феникс Данцун”-ы дараа ордог Милан Сян, Яши Сян, Хуанжи Сян зэрэг нэр нь цайнд цэцэг, жимс хольсон гэсэн үг биш. Эдгээр нь навчны өөрийн үнэр юутай төстэйг илэрхийлнэ. Феникс уулын орчимд олон цайны бут үрээр үржсэн бүлгээс гаралтай тул мод бүр бага зэрэг өөр үнэртэй байв. Тариаланчид онцгой нэг модыг сонгон, түүний удмыг тусад нь үржүүлж, тусад нь боловсруулдаг байв; “Данцун” гэдэг нь өөрөө нэг бут гэсэн санааг агуулна. Тиймээс Данцун нь өргөн нэг төрөл гэхээсээ эх мод, үнэрний төрлөөр нэрлэгдсэн жижиг удмуудын гэр бүл юм. Нэг үнэрний төрлийн дотор ч модны нас, өндөр, хөрс, түүх улирал, исэлдэлт, хуралт үнэрийг өөрчилж, газар нутгийн нэр, домогт хоч нь жагсаалтыг улам уртасгадаг."
     }
    ],
    "ms": [
@@ -17011,6 +17067,10 @@ window.TEAFaiCulture = [
     {
      "h": "Membaca label",
      "p": "Istilah seperti wangi-segar, wangi-kaya, atau dipanggang arang memberi petunjuk arah pengoksidaan dan pemanggangan. Bermula dengan gaya segar dan beralih kepada yang dipanggang jika anda menyukai rasa panggang ialah jalan yang selamat."
+    },
+    {
+     "h": "Mengapa Dancong mempunyai begitu banyak jenis?",
+     "p": "Nama seperti Milan Xiang, Yashi Xiang, dan Huangzhi Xiang selepas “Phoenix Dancong” tidak bermaksud bunga atau buah dicampurkan ke dalam teh. Nama itu menggambarkan aroma daun itu sendiri menyerupai apa. Di sekitar Gunung Phoenix, banyak pokok teh berasal daripada populasi yang dibiakkan dengan biji, jadi setiap pokok berbau sedikit berbeza. Petani memilih pokok yang unggul, membiakkan keturunannya secara berasingan, dan memprosesnya sendiri; “Dancong” sendiri membayangkan satu pokok. Maka Dancong bukan satu jenis teh yang luas, tetapi keluarga keturunan kecil, setiap satu dinamakan mengikut pokok induk dan jenis aromanya. Dalam jenis aroma yang sama pun, usia pokok, ketinggian, tanah, musim petik, pengoksidaan, dan pemanggangan mengubah aroma, manakala nama tempat dan gelaran legenda memanjangkan lagi senarainya."
     }
    ],
    "my": [
@@ -17025,6 +17085,10 @@ window.TEAFaiCulture = [
     {
      "h": "အညွှန်းကို ဖတ်ခြင်း",
      "p": "လတ်ဆတ်မွှေးသော၊ ပြည့်ဝမွှေးသော သို့မဟုတ် မီးသွေးလှော်ထားသော ကဲ့သို့သော ဝေါဟာရများသည် ဓာတ်တိုးမှုနှင့် လှော်မှု ဦးတည်ချက်ကို အရိပ်အမြွက် ပေးသည်။ လတ်ဆတ်သော ပုံစံများဖြင့် စတင်ပြီး မီးလှော်အရသာများကို ကြိုက်လျှင် လှော်ထားသောပုံစံများသို့ ရွှေ့ခြင်းသည် စိတ်ချရသော လမ်းဖြစ်သည်။"
+    },
+    {
+     "h": "ဒန်ချုံမှာ အမျိုးအစား ဘာကြောင့် ဒီလောက်များသလဲ",
+     "p": "“ဖီးနစ်ဒန်ချုံ” နောက်က မီလန်ရှန်၊ ယာရှီရှန်၊ ဟွမ်ကျီရှန် စသောအမည်များသည် လက်ဖက်ထဲသို့ ပန်း သို့မဟုတ် သစ်သီး ရောထားသည်ဟု မဆိုလိုပါ။ အရွက်ကိုယ်တိုင်၏ ရနံ့က ဘာနှင့်တူသည်ကို ဖော်ပြသည်။ ဖီးနစ်တောင်ပတ်ဝန်းကျင်တွင် လက်ဖက်ပင်များစွာသည် အစေ့ဖြင့်ပွားများသော အုပ်စုများမှ လာသောကြောင့် အပင်တိုင်း၏ ရနံ့ အနည်းငယ်စီ ကွာခြားသည်။ လယ်သမားများက ထူးချွန်သောအပင်တစ်ပင်ကို ရွေးပြီး ၎င်း၏မျိုးဆက်ကို သီးခြားပွားများကာ သီးခြားပြုလုပ်ကြသည်။ “ဒန်ချုံ” ဟူသော အမည်ကိုယ်တိုင်က ချုံတစ်ချုံကို ရည်ညွှန်းသည်။ ထို့ကြောင့် ဒန်ချုံသည် ကျယ်ပြန့်သော လက်ဖက်အမျိုးအစားတစ်ခုထက် မိခင်အပင်နှင့် ရနံ့အမျိုးအစားအလိုက် အမည်ပေးထားသော မျိုးဆက်ငယ်များ၏ မိသားစုဖြစ်သည်။ ရနံ့အမျိုးအစားတစ်ခုတည်းအတွင်းမှာပင် အပင်သက်၊ အမြင့်၊ မြေ၊ ခူးဆွတ်ရာသီ၊ အောက်ဆီဒေးရှင်းနှင့် လှော်ခြင်းတို့က ရနံ့ကို ပြောင်းလဲစေပြီး နေရာအမည်များနှင့် ဒဏ္ဍာရီအမည်ပြောင်များက စာရင်းကို ပိုရှည်စေသည်။"
     }
    ],
    "nl": [
@@ -17039,6 +17103,10 @@ window.TEAFaiCulture = [
     {
      "h": "Het label lezen",
      "p": "Termen als fris-geurig, rijk-geurig of houtskoolgeroosterd geven een hint over de oxidatie- en roosterrichting. Beginnen met frisse stijlen en overstappen naar geroosterde als u van geroosterde smaken houdt, is een veilige weg."
+    },
+    {
+     "h": "Waarom zijn er zoveel soorten Dancong?",
+     "p": "Namen als Milan Xiang, Yashi Xiang en Huangzhi Xiang na “Phoenix Dancong” betekenen niet dat er bloemen of fruit door de thee zijn gemengd. Ze beschrijven waar het eigen aroma van het blad op lijkt. Rond de Phoenixberg kwamen veel theestruiken uit populaties die via zaad waren vermeerderd, zodat elke boom iets anders rook. Telers kozen een uitstekende boom, vermeerderden zijn lijn apart en verwerkten die afzonderlijk; “Dancong” verwijst zelf naar één struik. Dancong is dus minder één brede theesoort dan een familie van kleine lijnen, elk genoemd naar moederboom en geurtype. Zelfs binnen één geurtype veranderen leeftijd van de boom, hoogte, bodem, plukseizoen, oxidatie en roostering het aroma, terwijl plaatsnamen en legendarische bijnamen de lijst nog langer maken."
     }
    ],
    "pl": [
@@ -17053,6 +17121,10 @@ window.TEAFaiCulture = [
     {
      "h": "Czytanie etykiety",
      "p": "Określenia takie jak świeżo-pachnący, bogato-pachnący czy prażony na węglu drzewnym wskazują kierunek utleniania i prażenia. Zaczynanie od stylów świeżych i przechodzenie do prażonych, jeśli lubisz przypieczone smaki, to bezpieczna droga."
+    },
+    {
+     "h": "Dlaczego jest tak wiele rodzajów Dancong?",
+     "p": "Nazwy takie jak Milan Xiang, Yashi Xiang i Huangzhi Xiang po „Phoenix Dancong” nie oznaczają, że do herbaty domieszano kwiaty lub owoce. Opisują, do czego podobny jest własny aromat liścia. Wokół góry Feniks wiele krzewów pochodziło z populacji rozmnażanych z nasion, więc każde drzewo pachniało nieco inaczej. Rolnicy wybierali wybitne drzewo, rozmnażali jego linię osobno i przetwarzali ją oddzielnie; samo „Dancong” przywołuje jeden krzew. Dancong jest więc mniej jednym szerokim rodzajem herbaty, a bardziej rodziną małych linii, z których każda nazwana jest od drzewa matecznego i typu zapachu. Nawet w obrębie jednego typu zapachu wiek drzewa, wysokość, gleba, sezon zbioru, utlenianie i prażenie zmieniają aromat, a nazwy miejsc i legendarne przydomki jeszcze wydłużają listę."
     }
    ],
    "pt": [
@@ -17067,6 +17139,10 @@ window.TEAFaiCulture = [
     {
      "h": "Como ler o rótulo",
      "p": "Termos como fragrância fresca, fragrância encorpada ou torrado no carvão indicam a direção da oxidação e da torra. Começar pelos estilos frescos e avançar para os torrados, se você gosta de sabores tostados, é um caminho seguro."
+    },
+    {
+     "h": "Por que há tantos tipos de Dancong?",
+     "p": "Nomes como Milan Xiang, Yashi Xiang e Huangzhi Xiang depois de “Phoenix Dancong” não significam que flores ou frutas tenham sido misturadas ao chá. Eles descrevem com o que o aroma da própria folha se parece. Ao redor do Monte Fênix, muitos arbustos vinham de populações propagadas por sementes, então cada árvore tinha um cheiro um pouco diferente. Os agricultores escolhiam uma árvore excepcional, propagavam sua linhagem separadamente e a processavam à parte; “Dancong” por si só evoca um único arbusto. Assim, Dancong é menos um tipo amplo de chá do que uma família de pequenas linhagens, cada uma nomeada pela árvore-mãe e pelo tipo de fragrância. Mesmo dentro de um mesmo tipo, idade da árvore, altitude, solo, época de colheita, oxidação e torra mudam o aroma, enquanto nomes de lugares e apelidos lendários alongam ainda mais a lista."
     }
    ],
    "ru": [
@@ -17081,6 +17157,10 @@ window.TEAFaiCulture = [
     {
      "h": "Как читать этикетку",
      "p": "Термины вроде «свежий аромат», «насыщенный аромат» или «прожарка на угле» намекают на направление окисления и прожарки. Начать со свежих стилей и двигаться к прожаренным, если нравятся поджаренные вкусы, — безопасный путь."
+    },
+    {
+     "h": "Почему у данцуна так много видов?",
+     "p": "Названия вроде Милан Сян, Яши Сян и Хуанчжи Сян после «Феникс Данцун» не означают, что в чай добавили цветы или фрукты. Они описывают, на что похож собственный аромат листа. Вокруг горы Феникс многие чайные кусты происходили из популяций, размножавшихся семенами, поэтому каждое дерево пахло немного по-своему. Фермеры выбирали выдающееся дерево, отдельно размножали его линию и отдельно её обрабатывали; само слово «данцун» отсылает к одному кусту. Поэтому данцун — не столько один широкий вид чая, сколько семья малых линий, каждая названа по материнскому дереву и типу аромата. Даже внутри одного типа аромата возраст дерева, высота, почва, сезон сбора, окисление и обжарка меняют запах, а названия мест и легендарные прозвища делают список ещё длиннее."
     }
    ],
    "sv": [
@@ -17095,6 +17175,10 @@ window.TEAFaiCulture = [
     {
      "h": "Att läsa etiketten",
      "p": "Termer som friskt doftande, fylligt doftande eller kolrostad antyder oxidationens och rostningens riktning. Att börja med friska stilar och gå mot rostade om du gillar rostade smaker är en säker väg."
+    },
+    {
+     "h": "Varför finns det så många sorters Dancong?",
+     "p": "Namn som Milan Xiang, Yashi Xiang och Huangzhi Xiang efter ”Phoenix Dancong” betyder inte att blommor eller frukt har blandats i teet. De beskriver vad bladets egen doft liknar. Runt Phoenixberget kom många tebuskar från populationer som förökats med frö, så varje träd doftade lite olika. Odlarna valde ett enastående träd, förökade dess linje separat och bearbetade den för sig; ”Dancong” antyder i sig en enda buske. Dancong är därför mindre en bred tesort än en familj av små linjer, var och en namngiven efter moderträd och dofttyp. Även inom samma dofttyp ändrar trädets ålder, höjd, jord, plocksäsong, oxidation och rostning doften, medan ortnamn och legendariska smeknamn gör listan ännu längre."
     }
    ],
    "th": [
@@ -17109,6 +17193,10 @@ window.TEAFaiCulture = [
     {
      "h": "อ่านฉลาก",
      "p": "คำอย่างหอมสด หอมเข้ม หรือคั่วถ่าน บอกทิศทางการออกซิไดซ์และการคั่ว การเริ่มด้วยสไตล์สดชื่นและขยับไปสู่สไตล์คั่วหากคุณชอบรสคั่ว เป็นเส้นทางที่ปลอดภัย"
+    },
+    {
+     "h": "ทำไมตั้นฉงจึงมีหลายชนิดนัก",
+     "p": "ชื่ออย่างหมี่หลานเซียง หยาสือเซียง และหวงจือเซียงที่ตามหลัง “เฟิ่งหวงตั้นฉง” ไม่ได้หมายความว่ามีดอกไม้หรือผลไม้ผสมอยู่ในชา แต่บอกว่ากลิ่นของใบชาเองคล้ายอะไร รอบภูเขาเฟิ่งหวง ต้นชาจำนวนมากมาจากประชากรที่ขยายพันธุ์ด้วยเมล็ด ต้นแต่ละต้นจึงมีกลิ่นต่างกันเล็กน้อย เกษตรกรเลือกต้นที่โดดเด่นหนึ่งต้น ขยายสายพันธุ์แยกต่างหาก และทำชาแยกกัน คำว่า “ตั้นฉง” เองก็สื่อถึงพุ่มเดียว ดังนั้นตั้นฉงจึงไม่ใช่ชาประเภทกว้างเพียงประเภทเดียว แต่เป็นครอบครัวของสายพันธุ์ย่อย ๆ แต่ละสายตั้งชื่อตามต้นแม่และชนิดกลิ่น แม้ในกลิ่นชนิดเดียวกัน อายุต้น ความสูง ดิน ฤดูเก็บเกี่ยว การออกซิเดชัน และการคั่วก็เปลี่ยนกลิ่นได้ และชื่อสถานที่กับฉายาในตำนานยิ่งทำให้รายชื่อยาวขึ้น"
     }
    ],
    "tur": [
@@ -17123,6 +17211,10 @@ window.TEAFaiCulture = [
     {
      "h": "Etiketi okumak",
      "p": "Taze kokulu, yoğun kokulu veya kömürde kavrulmuş gibi terimler oksidasyon ve kavurma yönüne işaret eder. Taze tarzlarla başlayıp kızarmış tatları seviyorsanız kavrulmuş olanlara ilerlemek güvenli bir yoldur."
+    },
+    {
+     "h": "Dancong’un neden bu kadar çok türü var?",
+     "p": "“Phoenix Dancong”dan sonra gelen Milan Xiang, Yashi Xiang ve Huangzhi Xiang gibi adlar, çaya çiçek ya da meyve karıştırıldığı anlamına gelmez. Yaprağın kendi aromasının neye benzediğini anlatır. Phoenix Dağı çevresinde birçok çay çalısı tohumla çoğaltılmış topluluklardan geldiği için her ağaç biraz farklı kokuyordu. Çiftçiler üstün bir ağaç seçer, onun soyunu ayrı çoğaltır ve ayrı işlerdi; “Dancong” sözcüğünün kendisi tek bir çalıyı çağrıştırır. Bu yüzden Dancong, geniş tek bir çay türünden çok, her biri ana ağaca ve koku tipine göre adlandırılmış küçük soyların ailesidir. Aynı koku tipinde bile ağacın yaşı, yükseklik, toprak, toplama mevsimi, oksidasyon ve kavurma aromayı değiştirir; yer adları ve efsanevi lakaplar listeyi daha da uzatır."
     }
    ],
    "vi": [
@@ -17137,6 +17229,10 @@ window.TEAFaiCulture = [
     {
      "h": "Đọc nhãn",
      "p": "Các thuật ngữ như thanh hương, nồng hương, hoặc rang than gợi ý hướng oxy hóa và rang. Bắt đầu với phong cách tươi mát và chuyển sang phong cách rang nếu bạn thích hương vị nướng là con đường an toàn."
+    },
+    {
+     "h": "Vì sao Dancong có nhiều loại đến vậy?",
+     "p": "Những tên như Milan Xiang, Yashi Xiang và Huangzhi Xiang sau “Phoenix Dancong” không có nghĩa là hoa hay trái cây được trộn vào trà. Chúng mô tả hương thơm của chính lá trà giống điều gì. Quanh núi Phượng Hoàng, nhiều cây trà đến từ quần thể nhân giống bằng hạt, nên mỗi cây có mùi hơi khác nhau. Người trồng chọn một cây xuất sắc, nhân giống dòng của nó riêng và chế biến riêng; bản thân “Dancong” gợi đến một bụi duy nhất. Vì vậy Dancong không phải một loại trà rộng duy nhất mà là một họ các dòng nhỏ, mỗi dòng được đặt tên theo cây mẹ và kiểu hương. Ngay trong cùng một kiểu hương, tuổi cây, độ cao, đất, mùa hái, quá trình oxy hóa và rang cũng làm hương thay đổi, còn tên địa danh và biệt danh truyền thuyết khiến danh sách dài thêm."
     }
    ],
    "zh-CN": [
@@ -17151,6 +17247,10 @@ window.TEAFaiCulture = [
     {
      "h": "从标签读懂",
      "p": "有清香、浓香、炭焙等标注，就能推测氧化与焙火的方向。先从清香系列开始，喜欢醇厚味道的话，再扩展到带焙火的茶，这个顺序比较稳妥。"
+    },
+    {
+     "h": "单丛为什么有这么多种类",
+     "p": "“凤凰单丛”后面的蜜兰香、鸭屎香、黄枝香等名字，并不是说茶里掺了花或果，而是形容茶叶本身的香气像什么。凤凰山一带许多茶树来自种子繁殖的群体种，每棵树的香气都略有不同。茶农会选出一棵香气出众的母树，把它的后代单独繁殖、单独制茶；“单丛”这个名字本身就带着“从一棵树出发”的意思。所以单丛与其说是一个宽泛的茶类，不如说是许多小品系的集合，每个品系按母树和香型命名。即使是同一香型，树龄、茶园海拔与土壤、采摘季节、氧化和焙火也会改变香气，再加上地名和传说中的别名，名单就越来越长。"
     }
    ]
   },
