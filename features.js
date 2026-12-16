@@ -1503,20 +1503,267 @@
   /* 테스터 증정 코드 — 코드 원문은 넣지 않고 SHA-256 해시만 대조합니다.
      맞는 코드를 넣으면 이 기기에서 다우(개인) 회원 권한이 켜집니다. */
   var TESTER_GIFT_CODE_HASH = "0c2e466deb5e9102b50a78ce123d42bd598b5416152f82af60d91a1081995c53";
-  function giftCodeText(ko, en) {
-    return lang() === "ko" ? ko : en;
+  /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (27개 언어) */
+  var GIFT_CODE_TEXT = {
+    "ko": [
+      "증정 코드",
+      "받은 코드를 입력하면 다우 회원 권한이 켜집니다.",
+      "코드",
+      "코드 적용",
+      "코드를 확인하지 못했습니다.",
+      "코드가 맞지 않습니다.",
+      "다우 회원 권한이 켜졌습니다."
+    ],
+    "en": [
+      "Gift code",
+      "Enter your code to unlock Tea Friend membership.",
+      "Code",
+      "Apply code",
+      "Could not verify the code.",
+      "That code is not valid.",
+      "Tea Friend membership is unlocked."
+    ],
+    "zh-CN": [
+      "赠送代码",
+      "输入您收到的代码，即可开通个人会员权限。",
+      "代码",
+      "应用代码",
+      "无法验证该代码。",
+      "该代码不正确。",
+      "个人会员权限已开通。"
+    ],
+    "zh-TW": [
+      "贈送代碼",
+      "輸入您收到的代碼，即可開通個人會員權限。",
+      "代碼",
+      "套用代碼",
+      "無法驗證該代碼。",
+      "該代碼不正確。",
+      "個人會員權限已開通。"
+    ],
+    "ja": [
+      "ギフトコード",
+      "受け取ったコードを入力すると、個人会員権限が有効になります。",
+      "コード",
+      "コードを適用",
+      "コードを確認できませんでした。",
+      "コードが正しくありません。",
+      "個人会員権限が有効になりました。"
+    ],
+    "yue": [
+      "贈送代碼",
+      "輸入收到嘅代碼，就可以開通個人會員權限。",
+      "代碼",
+      "套用代碼",
+      "驗證唔到個代碼。",
+      "個代碼唔啱。",
+      "個人會員權限已經開通。"
+    ],
+    "hi": [
+      "उपहार कोड",
+      "अपना कोड दर्ज करें और व्यक्तिगत सदस्यता चालू करें।",
+      "कोड",
+      "कोड लागू करें",
+      "कोड सत्यापित नहीं हो सका।",
+      "यह कोड सही नहीं है।",
+      "व्यक्तिगत सदस्यता चालू हो गई है।"
+    ],
+    "th": [
+      "รหัสของขวัญ",
+      "ป้อนรหัสที่ได้รับเพื่อเปิดสิทธิ์สมาชิกส่วนบุคคล",
+      "รหัส",
+      "ใช้รหัส",
+      "ไม่สามารถตรวจสอบรหัสได้",
+      "รหัสไม่ถูกต้อง",
+      "เปิดสิทธิ์สมาชิกส่วนบุคคลแล้ว"
+    ],
+    "vi": [
+      "Mã quà tặng",
+      "Nhập mã bạn đã nhận để mở quyền thành viên cá nhân.",
+      "Mã",
+      "Áp dụng mã",
+      "Không thể xác minh mã.",
+      "Mã không đúng.",
+      "Đã mở quyền thành viên cá nhân."
+    ],
+    "ar": [
+      "رمز الهدية",
+      "أدخل الرمز الذي تلقيته لتفعيل عضوية الأفراد.",
+      "الرمز",
+      "تطبيق الرمز",
+      "تعذّر التحقق من الرمز.",
+      "هذا الرمز غير صحيح.",
+      "تم تفعيل عضوية الأفراد."
+    ],
+    "ind": [
+      "Kode hadiah",
+      "Masukkan kode yang Anda terima untuk mengaktifkan keanggotaan pribadi.",
+      "Kode",
+      "Terapkan kode",
+      "Kode tidak dapat diverifikasi.",
+      "Kode tersebut tidak valid.",
+      "Keanggotaan pribadi telah aktif."
+    ],
+    "de": [
+      "Geschenkcode",
+      "Geben Sie Ihren Code ein, um die persönliche Mitgliedschaft freizuschalten.",
+      "Code",
+      "Code anwenden",
+      "Der Code konnte nicht überprüft werden.",
+      "Dieser Code ist ungültig.",
+      "Die persönliche Mitgliedschaft ist freigeschaltet."
+    ],
+    "tur": [
+      "Hediye kodu",
+      "Kişisel üyeliği açmak için aldığınız kodu girin.",
+      "Kod",
+      "Kodu uygula",
+      "Kod doğrulanamadı.",
+      "Bu kod geçerli değil.",
+      "Kişisel üyelik açıldı."
+    ],
+    "it": [
+      "Codice regalo",
+      "Inserisci il codice ricevuto per attivare l'abbonamento personale.",
+      "Codice",
+      "Applica codice",
+      "Impossibile verificare il codice.",
+      "Questo codice non è valido.",
+      "Abbonamento personale attivato."
+    ],
+    "es": [
+      "Código de regalo",
+      "Introduce el código recibido para activar la membresía personal.",
+      "Código",
+      "Aplicar código",
+      "No se pudo verificar el código.",
+      "Ese código no es válido.",
+      "La membresía personal está activada."
+    ],
+    "fr": [
+      "Code cadeau",
+      "Saisissez le code reçu pour activer l'abonnement personnel.",
+      "Code",
+      "Appliquer le code",
+      "Impossible de vérifier le code.",
+      "Ce code n'est pas valide.",
+      "L'abonnement personnel est activé."
+    ],
+    "ms": [
+      "Kod hadiah",
+      "Masukkan kod yang anda terima untuk mengaktifkan keahlian peribadi.",
+      "Kod",
+      "Gunakan kod",
+      "Kod tidak dapat disahkan.",
+      "Kod itu tidak sah.",
+      "Keahlian peribadi telah diaktifkan."
+    ],
+    "ru": [
+      "Подарочный код",
+      "Введите полученный код, чтобы включить личное членство.",
+      "Код",
+      "Применить код",
+      "Не удалось проверить код.",
+      "Этот код недействителен.",
+      "Личное членство включено."
+    ],
+    "pt": [
+      "Código de presente",
+      "Insira o código recebido para ativar a assinatura pessoal.",
+      "Código",
+      "Aplicar código",
+      "Não foi possível verificar o código.",
+      "Esse código não é válido.",
+      "A assinatura pessoal foi ativada."
+    ],
+    "pl": [
+      "Kod podarunkowy",
+      "Wpisz otrzymany kod, aby włączyć członkostwo osobiste.",
+      "Kod",
+      "Zastosuj kod",
+      "Nie udało się zweryfikować kodu.",
+      "Ten kod jest nieprawidłowy.",
+      "Członkostwo osobiste zostało włączone."
+    ],
+    "nl": [
+      "Cadeauboncode",
+      "Voer de ontvangen code in om het persoonlijke lidmaatschap te activeren.",
+      "Code",
+      "Code toepassen",
+      "De code kon niet worden geverifieerd.",
+      "Deze code is ongeldig.",
+      "Het persoonlijke lidmaatschap is geactiveerd."
+    ],
+    "mn": [
+      "Бэлгийн код",
+      "Хувийн гишүүнчлэлийг идэвхжүүлэхийн тулд хүлээн авсан кодоо оруулна уу.",
+      "Код",
+      "Код хэрэглэх",
+      "Кодыг шалгаж чадсангүй.",
+      "Энэ код буруу байна.",
+      "Хувийн гишүүнчлэл идэвхжлээ."
+    ],
+    "my": [
+      "လက်ဆောင်ကုဒ်",
+      "ကိုယ်ပိုင်အဖွဲ့ဝင်ခွင့် ဖွင့်ရန် ရရှိထားသော ကုဒ်ကို ထည့်ပါ။",
+      "ကုဒ်",
+      "ကုဒ်အသုံးပြုရန်",
+      "ကုဒ်ကို စစ်ဆေး၍မရပါ။",
+      "ဤကုဒ် မမှန်ပါ။",
+      "ကိုယ်ပိုင်အဖွဲ့ဝင်ခွင့် ဖွင့်ပြီးပါပြီ။"
+    ],
+    "km": [
+      "លេខកូដអំណោយ",
+      "បញ្ចូលលេខកូដដែលអ្នកបានទទួល ដើម្បីបើកសិទ្ធិសមាជិកផ្ទាល់ខ្លួន។",
+      "លេខកូដ",
+      "អនុវត្តលេខកូដ",
+      "មិនអាចផ្ទៀងផ្ទាត់លេខកូដបានទេ។",
+      "លេខកូដនេះមិនត្រឹមត្រូវទេ។",
+      "សិទ្ធិសមាជិកផ្ទាល់ខ្លួនត្រូវបានបើកហើយ។"
+    ],
+    "da": [
+      "Gavekode",
+      "Indtast den modtagne kode for at aktivere personligt medlemskab.",
+      "Kode",
+      "Brug kode",
+      "Koden kunne ikke verificeres.",
+      "Koden er ugyldig.",
+      "Personligt medlemskab er aktiveret."
+    ],
+    "fi": [
+      "Lahjakoodi",
+      "Syötä saamasi koodi aktivoidaksesi henkilökohtaisen jäsenyyden.",
+      "Koodi",
+      "Käytä koodia",
+      "Koodia ei voitu vahvistaa.",
+      "Koodi ei ole kelvollinen.",
+      "Henkilökohtainen jäsenyys on aktivoitu."
+    ],
+    "sv": [
+      "Presentkod",
+      "Ange koden du fått för att aktivera personligt medlemskap.",
+      "Kod",
+      "Använd kod",
+      "Koden kunde inte verifieras.",
+      "Koden är ogiltig.",
+      "Personligt medlemskap är aktiverat."
+    ]
+  };
+  function giftCodeText(index) {
+    var texts = GIFT_CODE_TEXT[lang()] || GIFT_CODE_TEXT.en;
+    return texts[index];
   }
   function giftCodeHtml() {
     return (
       '<div class="lock-card" style="margin-top:12px"><h3>' +
-      esc(giftCodeText("증정 코드", "Gift code")) +
+      esc(giftCodeText(0)) +
       "</h3><p>" +
-      esc(giftCodeText("받은 코드를 입력하면 다우 회원 권한이 켜집니다.", "Enter your code to unlock Tea Friend membership.")) +
+      esc(giftCodeText(1)) +
       '</p><div class="field" style="margin-top:12px;text-align:left"><label for="giftCodeInput">' +
-      esc(giftCodeText("코드", "Code")) +
+      esc(giftCodeText(2)) +
       '</label><input id="giftCodeInput" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TEAKI-XXXX-XXXX-XXXX-XXXX" /></div>' +
       '<button class="btn btn-dark btn-block" type="button" id="giftCodeBtn" style="margin-top:10px">' +
-      esc(giftCodeText("코드 적용", "Apply code")) +
+      esc(giftCodeText(3)) +
       "</button></div>"
     );
   }
@@ -1527,7 +1774,7 @@
     function apply() {
       var normalized = String(input.value || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
       if (!normalized || !window.crypto || !window.crypto.subtle) {
-        toast(giftCodeText("코드를 확인하지 못했습니다.", "Could not verify the code."));
+        toast(giftCodeText(4));
         return;
       }
       btn.disabled = true;
@@ -1541,17 +1788,17 @@
             .join("");
           if (hash !== TESTER_GIFT_CODE_HASH) {
             btn.disabled = false;
-            toast(giftCodeText("코드가 맞지 않습니다.", "That code is not valid."));
+            toast(giftCodeText(5));
             return;
           }
           if (rank() < 1) savePlan("personal", null, "tester-gift");
-          toast(giftCodeText("다우 회원 권한이 켜졌습니다.", "Tea Friend membership is unlocked."));
+          toast(giftCodeText(6));
           renderMemberPanel();
           if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
         })
         .catch(function () {
           btn.disabled = false;
-          toast(giftCodeText("코드를 확인하지 못했습니다.", "Could not verify the code."));
+          toast(giftCodeText(4));
         });
     }
     btn.addEventListener("click", apply);
