@@ -33553,6 +33553,7 @@ window.TEAFaiData = (function () {
     "hanja": "薄",
     "sub": "Maghrebi Mint Tea",
     "alias": [
+      "마그레브",
       "모로코 민트",
       "모로코 민트티",
       "마그레브 민트차",
@@ -33561,6 +33562,7 @@ window.TEAFaiData = (function () {
     "hz": "馬格里布薄荷茶",
     "hs": "薄荷绿茶",
     "rom": "Maghrebi Mint Tea",
+    "jaName": "マグレブ（モロッコ・ミント）",
     "temp": 85,
     "tempRange": "80~90℃",
     "leaf": "4g",
@@ -33598,7 +33600,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "마그레브",
+      "name": "마그레브 (모로코 민트)",
       "oneLine": "아쌈을 앞세워 진하게 설계한 홍차 블렌드로, 깊은 몰트 향이 우유를 넣어도 남습니다.",
       "oxidation": "약 5% (녹차 베이스)",
       "ratioNote": "200ml에 4g, 박하 한 줌·설탕은 취향껏",
@@ -33614,7 +33616,7 @@ window.TEAFaiData = (function () {
       "keywords": "모로코 민트 모로코 민트티 박하 화약차 마그레브"
     },
     "en": {
-      "name": "Maghrebi Mint Tea",
+      "name": "Maghreb (Moroccan Mint)",
       "oneLine": "A black-tea blend designed strong with Assam in front; its deep malt remains even with milk.",
       "oxidation": "about 5% (green base)",
       "ratioNote": "4 g to 200 ml; a handful of mint and sugar to taste",
@@ -33630,7 +33632,7 @@ window.TEAFaiData = (function () {
       "keywords": "Moroccan mint tea gunpowder Maghreb spearmint"
     },
     "zh-CN": {
-      "name": "马格里布薄荷茶",
+      "name": "马格里布（摩洛哥薄荷）",
       "oneLine": "以阿萨姆为先、设计浓强的红茶拼配，深沉麦芽香加奶后仍在。",
       "oxidation": "约5%（绿茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖随口味",
@@ -33646,7 +33648,7 @@ window.TEAFaiData = (function () {
       "keywords": "摩洛哥薄荷茶 珠茶 马格里布 薄荷"
     },
     "zh-TW": {
-      "name": "馬格里布薄荷茶",
+      "name": "馬格里布（摩洛哥薄荷）",
       "oneLine": "以阿薩姆為先、設計濃強的紅茶拼配，深沉麥芽香加奶後仍在。",
       "oxidation": "約5%（綠茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖隨口味",
@@ -56444,7 +56446,7 @@ window.TEAFaiData = (function () {
     /* 일본어는 아직 차별 문구를 다 옮기지 않았습니다. 이름만은 한자(원어)로 보여 주고,
        나머지 설명은 영어 문구로 내려갑니다. */
     if (lang === "ja") {
-      var kanji = entry.hz || entry.hs || "";
+      var kanji = entry.jaName || entry.hz || entry.hs || "";
       if (kanji) text = { name: kanji, oneLine: text && text.oneLine };
       /* 페어링만은 일본어 문구를 따로 얹습니다 (data_ja.js 오버레이가 entry.jaPairing 에 넣습니다) */
       if (entry.jaPairing) {
