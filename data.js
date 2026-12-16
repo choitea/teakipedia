@@ -8321,7 +8321,7 @@ window.TEAFaiData = (function () {
       s: [20, 15, 20],
       ox: 45,
       ko: [
-        "강화향 단총",
+        "단총 (강화향)",
         "생강꽃을 닮은 맑은 꽃향과 옅은 알싸함이 특징인 봉황단총의 향형입니다.",
         "45%",
         "개완 110ml에 6g",
@@ -21564,7 +21564,7 @@ window.TEAFaiData = (function () {
       s: [30, 25, 35],
       ox: 35,
       ko: [
-        "옥란향 단총",
+        "단총 (옥란향)",
         "목련꽃을 닮은 맑은 꽃향의 봉황단총 향형으로, 꿀 같은 단맛과 긴 여운이 특징입니다.",
         "35%",
         "개완 110ml에 5g",
@@ -30966,7 +30966,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "밀란향 단총",
+      "name": "단총 (밀란향)",
       "oneLine": "봉황단총에서 가장 널리 심어진 향형으로, 꿀 같은 단맛 위로 난초 향이 겹쳐 회감이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
@@ -31039,6 +31039,7 @@ window.TEAFaiData = (function () {
     "sub": "Ya Shi Xiang Dancong",
     "alias": [
       "압시향",
+      "압시향 단총",
       "은화향",
       "압시 우롱"
     ],
@@ -31082,7 +31083,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "압시향 단총",
+      "name": "단총 (압시향)",
       "oneLine": "거친 이름과 달리 은화향이라 불리는 봉황단총으로, 인동꽃 같은 청량한 꽃향과 산뜻한 단맛이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
@@ -35795,6 +35796,7 @@ window.TEAFaiData = (function () {
     "sub": "Huangzhi Xiang Dancong",
     "alias": [
       "황지향",
+      "황지향 단총",
       "黃枝香",
       "황즈샹 단총",
       "황지향단총"
@@ -35839,7 +35841,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "황지향 단총",
+      "name": "단총 (황지향)",
       "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
@@ -35912,6 +35914,7 @@ window.TEAFaiData = (function () {
     "sub": "Xingren Xiang Dancong",
     "alias": [
       "행인향",
+      "행인향 단총",
       "杏仁香",
       "싱런샹 단총",
       "행인향단총"
@@ -35956,7 +35959,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "행인향 단총",
+      "name": "단총 (행인향)",
       "oneLine": "구운 행인을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 행인을 넣지 않은 찻잎 자체의 고소한 향이 특징입니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 120ml에 6g",
@@ -36029,6 +36032,7 @@ window.TEAFaiData = (function () {
     "sub": "Rougui Xiang Dancong",
     "alias": [
       "육계향",
+      "육계향 단총",
       "肉桂香",
       "러우구이샹 단총",
       "육계향단총"
@@ -36073,7 +36077,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "육계향 단총",
+      "name": "단총 (육계향)",
       "oneLine": "계피를 닮은 따뜻한 향에서 이름을 얻은 봉황단총 향형으로, 계피를 넣지 않으며 무이 육계와도 다른 차입니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 120ml에 6g",
@@ -36146,6 +36150,7 @@ window.TEAFaiData = (function () {
     "sub": "Guihua Xiang Dancong",
     "alias": [
       "계화향",
+      "계화향 단총",
       "桂花香",
       "구이화샹 단총",
       "계화향단총"
@@ -36190,7 +36195,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "계화향 단총",
+      "name": "단총 (계화향)",
       "oneLine": "금목서 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 찻잎 자체의 달콤한 꽃향이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
@@ -36263,6 +36268,7 @@ window.TEAFaiData = (function () {
     "sub": "Zhilan Xiang Dancong",
     "alias": [
       "지란향",
+      "지란향 단총",
       "芝蘭香",
       "즈란샹 단총",
       "지란향단총"
@@ -36307,7 +36313,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "지란향 단총",
+      "name": "단총 (지란향)",
       "oneLine": "지란의 향을 닮았다 하여 이름을 얻은 봉황단총 향형으로, 난초를 넣지 않은 청아한 꽃향이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 5g",
@@ -36380,6 +36386,7 @@ window.TEAFaiData = (function () {
     "sub": "Yelai Xiang Dancong",
     "alias": [
       "야래향",
+      "야래향 단총",
       "夜來香",
       "예라이샹 단총",
       "야래향단총"
@@ -36424,7 +36431,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "야래향 단총",
+      "name": "단총 (야래향)",
       "oneLine": "밤에 향이 짙어지는 야래향 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 짙은 달콤함이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
@@ -36497,6 +36504,7 @@ window.TEAFaiData = (function () {
     "sub": "Tongtian Xiang Dancong",
     "alias": [
       "통천향",
+      "통천향 단총",
       "通天香",
       "퉁톈샹 단총",
       "통천향단총"
@@ -36541,7 +36549,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "통천향 단총",
+      "name": "단총 (통천향)",
       "oneLine": "생강꽃 향형으로 분류되는 봉황단총으로, 재료가 아닌 향의 비유에서 이름이 왔으며 높게 솟는 꽃향과 맑은 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
@@ -36614,6 +36622,7 @@ window.TEAFaiData = (function () {
     "sub": "Youhua Xiang Dancong",
     "alias": [
       "유화향",
+      "유화향 단총",
       "柚花香",
       "유화샹 단총",
       "유화향단총"
@@ -36658,7 +36667,7 @@ window.TEAFaiData = (function () {
         ]
     },
     "ko": {
-      "name": "유화향 단총",
+      "name": "단총 (유화향)",
       "oneLine": "유자꽃을 닮은 향에서 이름이 온 봉황단총으로, 꽃을 넣은 차가 아니며 밝은 감귤꽃 향과 또렷한 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
