@@ -5729,7 +5729,7 @@
     renderQuiz();
   }
 
-  /* ───────── 차 지식 퀴즈 (문제집) — 10개 카테고리 순서대로 한 문제씩, 모두 이용 가능 ───────── */
+  /* ───────── 차 지식 퀴즈 (문제집) — 주제별 10문제 랜덤 순서, 모두 이용 가능 ───────── */
   var examState = { list: [], idx: 0, score: 0, picked: -1 };
 
   function examShuffle(a) {
@@ -5752,9 +5752,11 @@
     return { choices: opts, answer: opts.indexOf(correct) };
   }
 
-  /* 2026-12-11 CHOI 재편성: 아래 10개 카테고리 순서대로 한 문제씩, 총 10문제 */
-  var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat3", "exam.cat4", "exam.cat5",
-    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat10", "exam.cat10"];
+  /* 2026-12-17 CHOI 재편성: 산지·떼루아, 역사와 문화 이야기, 제다 핵심·우리기
+     포인트, 향미와 감각, 성분과 화학·카페인, 음식 페어링 각 1문제,
+     용어사전 상식 2문제, 차 상식 2문제. 총 10문제, 출제 순서는 랜덤. */
+  var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat4", "exam.cat5",
+    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat8", "exam.cat10", "exam.cat10"];
 
   /* 데이터로 만들 수 없는 카테고리(떼루아·이름의 유래·차 상식)는 고정 문제은행에서
      하나를 골라 출제합니다. 없는 언어는 영어 본문으로 내려갑니다. */
@@ -7270,16 +7272,14 @@
     if (!extractQ(0, "exam.qTerroir", examTerroirVal)) fieldQ(0, "exam.qTerroir", "origin");
     /* ② 역사와 문화 이야기 — 모든 잎차의 역사·이야기 데이터에서 추출 */
     if (!extractQ(1, "exam.qStory", examHistoryVal)) fieldQ(1, "exam.qStory", "story");
-    /* ③ 이름의 유래 — 모든 잎차의 이름 유래 문장·원산지 표기에서 추출 */
-    if (!extractQ(2, "exam.qNameOrigin", examNameVal, "exam.qNameNotation")) fieldQ(2, "exam.qNameOrigin", "story");
-    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심, 우리기 포인트,
+    /* ③ 제다 핵심·우리기 포인트 — 제다 핵심, 우리기 포인트,
        우림 온도·시간을 번갈아 냅니다. 온도·시간 오답은 정답과
        가까운 수치로 만듭니다. */
     var cat4Roll = Math.random();
     if (cat4Roll < 1 / 3) {
-      fieldQ(3, "exam.qProcess", "process");
+      fieldQ(2, "exam.qProcess", "process");
     } else if (cat4Roll < 2 / 3) {
-      if (!fieldQ(3, "exam.qBrewTip", "brewTip")) fieldQ(3, "exam.qProcess", "process");
+      if (!fieldQ(2, "exam.qBrewTip", "brewTip")) fieldQ(2, "exam.qProcess", "process");
     } else {
       var tea4 = freshTea();
       if (tea4 && tea4.tempRange && tea4.steeps && tea4.steeps.length) {
@@ -7298,20 +7298,20 @@
           .filter(function (v, ix, arr) { return v !== myPair && arr.indexOf(v) === ix; });
         if (variants.length >= 3) {
           var made4 = examChoices(myPair, examSample(variants, 3));
-          qs.push({ cat: EXAM_CATS[3], stem: t("exam.qTempTime", { name: tea4.name }),
+          qs.push({ cat: EXAM_CATS[2], stem: t("exam.qTempTime", { name: tea4.name }),
             choices: made4.choices, answer: made4.answer, explain: tea4.oneLine, teaId: tea4.id });
         } else {
-          fieldQ(3, "exam.qProcess", "process");
+          fieldQ(2, "exam.qProcess", "process");
         }
       } else {
-        fieldQ(3, "exam.qProcess", "process");
+        fieldQ(2, "exam.qProcess", "process");
       }
     }
-    /* ⑤ 향미와 감각 — 향미 필드와 읽을거리의 감각 섹션을 번갈아 냅니다 */
-    if (Math.random() < 0.5 || !extractQ(4, "exam.qFlavor", examSensoryVal)) {
-      fieldQ(4, "exam.qFlavor", "flavor");
+    /* ④ 향미와 감각 — 향미 필드와 읽을거리의 감각 섹션을 번갈아 냅니다 */
+    if (Math.random() < 0.5 || !extractQ(3, "exam.qFlavor", examSensoryVal)) {
+      fieldQ(3, "exam.qFlavor", "flavor");
     }
-    /* ⑥ 성분과 화학·카페인 — 오답은 정답과 가까운 수치 범위 */
+    /* ⑤ 성분과 화학·카페인 — 오답은 정답과 가까운 수치 범위 */
     var tea6 = freshTea();
     if (tea6 && tea6.caffeine) {
       var cLo = tea6.caffeine[0] === "none" ? 0 : tea6.caffeine[1];
@@ -7327,15 +7327,16 @@
       if (cLo === 0 && cHi === 0) cVars = ["5~15mg", "10~20mg", "20~30mg"];
       if (cVars.length >= 3) {
         var made6 = examChoices(myCaf, examSample(cVars, 3));
-        qs.push({ cat: EXAM_CATS[5], stem: t("exam.qCaffeine", { name: tea6.name }),
+        qs.push({ cat: EXAM_CATS[4], stem: t("exam.qCaffeine", { name: tea6.name }),
           choices: made6.choices, answer: made6.answer, explain: tea6.oneLine, teaId: tea6.id });
       }
     }
-    /* ⑦ 음식 페어링 */
-    fieldQ(6, "exam.qPairing", "pairing");
-    /* ⑧ 용어사전 상식 — 용어명을 제시하고 맞는 설명을 고르기.
-       오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다. */
-    (function () {
+    /* ⑥ 음식 페어링 */
+    fieldQ(5, "exam.qPairing", "pairing");
+    /* ⑦⑧ 용어사전 상식 두 문제 — 용어명을 제시하고 맞는 설명을 고르기.
+       오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다.
+       두 문제는 서로 다른 용어로 냅니다. */
+    function glossaryQ(catIx) {
       /* 용어도 잎차 전체 데이터에 실제로 등장하는 용어만 후보로 삼습니다.
          잎차 설명·제다·향미·산지·이야기 본문을 모아 용어명·원어 표기가
          들어 있는 용어를 고르므로, 새 차종·새 용어가 늘면 후보도 함께 늡니다. */
@@ -7358,6 +7359,7 @@
       });
       for (var ti = 0; ti < allTerms.length; ti++) {
         var term = allTerms[ti];
+        if (qs.some(function (q) { return q.termId === term.id; })) continue;
         function termNames(x) {
           var arr = [glossName(x)];
           if (x.script) arr.push(x.script);
@@ -7380,7 +7382,7 @@
         if (distractors.length < 3) continue;
         var made8 = examChoices(correctDef, distractors);
         qs.push({
-          cat: EXAM_CATS[7],
+          cat: EXAM_CATS[catIx],
           stem: t("exam.qTermDef"),
           body: glossName(term) + (term.script ? " (" + term.script + ")" : ""),
           choices: made8.choices,
@@ -7390,7 +7392,9 @@
         });
         return;
       }
-    })();
+    }
+    glossaryQ(6);
+    glossaryQ(7);
     /* ⑨⑩ 차 상식 — 고정 문제은행이 아니라 잎차 전체 데이터의
        분류·원산지·보관·우리기·대표 설명에서 도출해 서로 다른 유형으로
        두 문제를 냅니다. 분류 판별 유형까지 더해 문항 후보를 넓혔습니다. */
@@ -7510,6 +7514,8 @@
     }
     var basicsType9 = dataBasicsQ(8, "");
     dataBasicsQ(9, basicsType9);
+    /* 출제 순서는 랜덤 (2026-12-17 CHOI) */
+    qs = examShuffle(qs);
     examRecentSave(recent, qs);
     return qs;
   }
