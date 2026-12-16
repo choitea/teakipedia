@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 547종을 27개 언어로 수록
+   · 계열 9종 · 품종 544종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26450,7 +26450,6 @@ window.TEAFaiData = (function () {
     "blend-ladygrey": ["high", 40, 70],
     "blend-masala": ["high", 40, 70],
     "blend-moroccan-mint": ["mid", 20, 40],
-    "blend-thaitea": ["high", 40, 70],
     "dark-anhua": ["mid", 30, 50],
     "dark-cheongtaejeon": ["mid", 30, 50],
     "dark-fuzhuan": ["high", 35, 60],
@@ -26461,8 +26460,6 @@ window.TEAFaiData = (function () {
     "dark-sheng": ["mid", 30, 50],
     "dark-shou": ["mid", 30, 50],
     "dark-tianjian": ["high", 35, 60],
-    "dark-tibetan": ["high", 35, 60],
-    "blend-suutei": ["high", 35, 60],
     "fruit-daechu": ["none", 0, 0],
     "fruit-omija": ["none", 0, 0],
     "fruit-yuja": ["none", 0, 0],
@@ -32617,240 +32614,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "cn"
   },
   {
-    "id": "dark-tibetan",
-    "group": "blend",
-    "kind": "tea",
-    "hanja": "酥",
-    "sub": "Tibetan Butter Tea",
-    "alias": [
-      "쑤유차",
-      "티베트 버터차",
-      "장차",
-      "버터차",
-      "포차",
-      "ཇ་སྲུབ་མ",
-      "བོད་ཇ"
-    ],
-    "hz": "酥油茶",
-    "hs": "酥油茶",
-    "rom": "Suyou Cha",
-    "temp": 100,
-    "tempRange": "100℃",
-    "leaf": "8g",
-    "water": "500ml",
-    "steeps": [
-      600
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 100,
-    "traits": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot p-meal c-high m-energy",
-    "originCountry": {
-      "ko": "티베트",
-      "en": "Tibet",
-      "zh-CN": "西藏",
-      "zh-TW": "西藏"
-    },
-    "x": {
-      "ko": [
-          "압착 흑차를 오래 끓여 농축한 뒤 버터와 소금을 넣고 긴 통에서 저어 유화시키는 티베트 고원의 일상 차입니다.",
-          "차고라 부르는 농축액을 만들어 두고 마실 때마다 버터·소금과 함께 젓는 방식이 전통입니다."
-        ],
-      "en": [
-          "The everyday tea of the Tibetan plateau: pressed dark tea boiled to a concentrate, then churned with butter and salt until emulsified.",
-          "Traditionally a concentrate, chaku, is kept ready and churned with butter and salt for each serving."
-        ],
-      "zh-CN": [
-          "西藏高原的日常茶：紧压黑茶久熬成浓汁，加酥油与盐在茶桶中打至乳化。",
-          "传统做法是先熬好称为茶膏的浓汁，饮时再与酥油、盐一同打制。"
-        ],
-      "zh-TW": [
-          "西藏高原的日常茶：緊壓黑茶久熬成濃汁，加酥油與鹽在茶桶中打至乳化。",
-          "傳統做法是先熬好稱為茶膏的濃汁，飲時再與酥油、鹽一同打制。"
-        ]
-    },
-    "ko": {
-      "name": "수유차",
-      "oneLine": "압착 흑차 농축액에 버터와 소금을 저어 유화시킨 티베트 고원의 짭짤하고 고소한 일상 차입니다.",
-      "oxidation": "후발효",
-      "ratioNote": "물 500ml에 차 8g, 버터·소금은 취향껏",
-      "rounds": "1회 (농축액을 나눠 마심)",
-      "steepBasis": "100도에서 10분 이상 끓여 농축한 뒤 버터와 소금을 넣고 섞습니다.",
-      "origin": "티베트·청해·사천 서부 장족 거주지가 음용 지역이며, 차 재료는 전통적으로 사천 아안의 남로변차인 강전차·금첨차 같은 압착 흑차입니다.",
-      "process": "압착 흑차를 오래 끓여 농축 → 버터·소금과 함께 젓기.",
-      "story": "고지대에서 수분·열량·염분을 한 번에 얻기 위한 방식으로 자리 잡았습니다. 몽골의 수테차와 닮았지만, 수유차는 티베트에서 야크 버터와 소금을 젓는 쪽이고 수테차는 몽골에서 우유와 소금을 끓이는 쪽입니다.",
-      "flavor": "버터의 고소함과 소금기가 먼저 닿고 흑차의 흙·나무 향이 뒤를 받치며, 유화된 질감이 수프처럼 걸쭉합니다.",
-      "pairing": "참파(볶은 보릿가루), 말린 육류, 아침 식사, 짭짤한 치즈가 어울립니다. 버터의 고소함과 소금기, 흑차의 흙 향이 고소한 보릿가루와 육류의 풍미를 한 끼 식사처럼 든든하게 이어 줍니다. 단 디저트와는 짠맛의 결이 맞지 않습니다.",
-      "brewTip": "차를 약하게 우리지 말고 진하게 끓여 농축하는 것이 핵심입니다. 뜨거울 때 버터와 소금을 넣고 지방이 분리되지 않을 때까지 충분히 저으십시오.",
-      "keep": "전차는 건조하고 냄새 없는 곳에 보관하고, 끓인 농축액은 냉장해 며칠 안에 데워 쓰십시오. 버터는 산패가 약점이므로 밀봉해 냉장·냉동 보관합니다.",
-      "keywords": "수유차 쑤유차 버터차 티베트 장차 흑차 수테차"
-    },
-    "en": {
-      "name": "Tibetan Butter Tea",
-      "oneLine": "A salted, buttery everyday tea of the Tibetan plateau, dark-tea concentrate churned with butter and salt into an emulsion.",
-      "oxidation": "post-fermented",
-      "ratioNote": "8 g to 500 ml water; butter and salt to taste",
-      "rounds": "1 brew, drunk as a concentrate",
-      "steepBasis": "Boil 10+ minutes at 100 °C to a concentrate, then churn with butter and salt.",
-      "origin": "Drunk across Tibetan areas of Tibet, Qinghai and western Sichuan; the tea is traditionally pressed dark tea such as Kang brick or Jinjian from Ya'an, Sichuan.",
-      "process": "Pressed dark tea boiled down, then churned with butter and salt.",
-      "story": "A way to take water, calories and salt at once at altitude.",
-      "flavor": "Butter richness and salt first, earthy woody dark tea behind, with a thick soup-like emulsion.",
-      "pairing": "Tsampa (roasted barley flour), dried meat, breakfast and salty cheese pair well. Butter richness, salt and dark-tea earth carry barley and meat flavours into something as filling as a meal. Sweet desserts clash with its saltiness.",
-      "brewTip": "Boil the tea down strong rather than steeping it lightly, and churn while hot until the fat no longer separates.",
-      "keep": "Keep brick tea dry and away from odours; refrigerate the boiled concentrate and use within a few days. Butter's weakness is rancidity, so seal and refrigerate or freeze it.",
-      "keywords": "Tibetan butter tea suyou cha brick tea Tibet"
-    },
-    "zh-CN": {
-      "name": "酥油茶",
-      "oneLine": "西藏高原咸香醇厚的日常茶，黑茶浓汁与酥油、盐打制成乳液。",
-      "oxidation": "后发酵",
-      "ratioNote": "500毫升水配8克茶，酥油与盐随口味",
-      "rounds": "煮1次，分次饮用",
-      "steepBasis": "100度煮10分钟以上成浓汁，再与酥油、盐打匀。",
-      "origin": "饮用地区为西藏、青海与川西藏区，茶料传统上用四川雅安南路边茶的康砖、金尖等紧压黑茶。",
-      "process": "砖茶久煮浓缩 → 与酥油、盐同打。",
-      "story": "高原上一次补充水分、热量与盐分的饮法。",
-      "flavor": "酥油醇香与咸味在前，黑茶的土香、木香在后，乳化后的质地浓稠如汤。",
-      "pairing": "糌粑（烤青稞粉）、干肉、早餐和咸奶酪搭配得很好。黄油的丰润、咸味与黑茶的大地气息承载青稞与肉的滋味，饱腹如一餐。甜味甜点与它的咸味冲突。",
-      "brewTip": "关键是把茶熬浓而非淡泡，趁热加酥油与盐，打至油脂不再分离。",
-      "keep": "砖茶干燥避味保存；熬好的浓汁冷藏，数日内加热饮用。酥油的弱点是氧化哈喇，应密封冷藏或冷冻。",
-      "keywords": "酥油茶 藏茶 砖茶 西藏"
-    },
-    "zh-TW": {
-      "name": "酥油茶",
-      "oneLine": "西藏高原鹹香醇厚的日常茶，黑茶濃汁與酥油、鹽打製成乳液。",
-      "oxidation": "後發酵",
-      "ratioNote": "500毫升水配8克茶，酥油與鹽隨口味",
-      "rounds": "煮1次，分次飲用",
-      "steepBasis": "100度煮10分鐘以上成濃汁，再與酥油、鹽打勻。",
-      "origin": "飲用地區為西藏、青海與川西藏區，茶料傳統上用四川雅安南路邊茶的康磚、金尖等緊壓黑茶。",
-      "process": "磚茶久煮濃縮 → 與酥油、鹽同打。",
-      "story": "高原上一次補充水分、熱量與鹽分的飲法。",
-      "flavor": "酥油醇香與鹹味在前，黑茶的土香、木香在後，乳化後的質地濃稠如湯。",
-      "pairing": "糌粑(烤青稞粉)、肉乾、早餐和鹹味起司搭配起來很好。奶油的豐潤、鹹味與黑茶的泥土氣息,承載青稞與肉的風味,扎實得如同一餐。甜的甜點與它的鹹味衝突。",
-      "brewTip": "關鍵是把茶熬濃而非淡泡，趁熱加酥油與鹽，打至油脂不再分離。",
-      "keep": "磚茶乾燥避味保存；熬好的濃汁冷藏，數日內加熱飲用。酥油的弱點是氧化哈喇，應密封冷藏或冷凍。",
-      "keywords": "酥油茶 藏茶 磚茶 西藏"
-    },
-    "originCountryCode": "bo"
-  },
-  {
-    "id": "blend-suutei",
-    "group": "blend",
-    "kind": "tea",
-    "hanja": "蒙",
-    "sub": "Suutei Tsai",
-    "alias": [
-      "몽골 우유차",
-      "몽골 밀크차",
-      "소금 우유차",
-      "수테 차이",
-      "сүүтэй цай"
-    ],
-    "hz": "蒙古奶茶",
-    "hs": "蒙古奶茶",
-    "rom": "Suutei Tsai",
-    "temp": 100,
-    "tempRange": "100℃",
-    "leaf": "8g",
-    "water": "1000ml",
-    "steeps": [
-      600
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 100,
-    "traits": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot s-milk p-meal c-high m-energy",
-    "originCountry": {
-      "ko": "몽골",
-      "en": "Mongolia",
-      "zh-CN": "蒙古",
-      "zh-TW": "蒙古"
-    },
-    "x": {
-      "ko": [
-          "굵게 부순 벽돌차를 끓인 뒤 우유와 소금을 더해 다시 끓이고, 국자로 퍼 올려 거품을 내는 몽골의 일상 차입니다.",
-          "수유차가 야크 버터를 젓는 차라면 수테차는 우유를 끓이는 차로, 덖은 기장이나 버터를 더하기도 합니다."
-        ],
-      "en": [
-          "Mongolia's everyday tea: brick tea broken coarse and boiled, then boiled again with milk and salt and ladled to raise a foam.",
-          "Where Tibetan butter tea churns yak butter, suutei tsai boils milk; toasted millet or butter is sometimes added."
-        ],
-      "zh-CN": [
-          "蒙古日常茶：砖茶粗碎煮制后加牛奶与盐同煮，再扬勺起沫。",
-          "酥油茶是打制牦牛酥油，蒙古奶茶则是煮牛奶，有时加炒小米或黄油。"
-        ],
-      "zh-TW": [
-          "蒙古日常茶：磚茶粗碎煮制後加牛奶與鹽同煮，再揚勺起沫。",
-          "酥油茶是打製牦牛酥油，蒙古奶茶則是煮牛奶，有時加炒小米或黃油。"
-        ]
-    },
-    "ko": {
-      "name": "수테차",
-      "oneLine": "벽돌차를 우유와 소금에 끓이는 몽골 초원의 짭짤하고 고소한 일상 차입니다.",
-      "oxidation": "후발효",
-      "ratioNote": "물·우유 1L에 벽돌차 8g, 소금은 취향껏",
-      "rounds": "1회 (냄비로 끓여 나눠 마심)",
-      "steepBasis": "100도에서 벽돌차를 먼저 끓여 진하게 우린 뒤 우유를 붓고 소금으로 간해 다시 끓입니다. 국자를 들어 올렸다 부으며 거품을 내는 것이 몽골식입니다.",
-      "origin": "몽골 초원과 내몽골 일대가 음용 지역이며, 차 재료는 복전차·청전차 같은 압축 흑차인 벽돌차입니다.",
-      "process": "벽돌차를 굵게 부수어 끓이기 → 우유와 소금 넣고 끓이기 → 국자로 퍼 올리며 거품 내기. 때로 버터·볶은 기장을 더합니다.",
-      "story": "차가 귀하던 시절 벽돌차는 몽골에서 화폐로도 통용됐고, 19세기에는 벽돌차 한 장이 양 한 마리 값에 이르렀다고 전합니다. 손님에게 수테차를 내는 일은 게르의 환대 그 자체입니다.",
-      "flavor": "소금기가 도는 우유의 고소함이 앞에 서고 벽돌차의 흙·곡물 향이 받치며, 달지 않아 수프처럼 느껴집니다.",
-      "pairing": "호쇼르(튀김 만두), 보르츠그(튀긴 빵), 말린 유제품 아롤, 삶은 고기가 어울립니다. 짭짤한 우유의 고소함이 기름진 음식과 만나 초원의 식사를 완성합니다. 단 디저트와는 짠맛의 결이 맞지 않습니다.",
-      "brewTip": "차를 먼저 진하게 끓인 뒤 우유를 더하십시오. 우유는 눌지 않게 저으며 끓이고 소금은 조금씩 넣어 간을 봅니다.",
-      "keep": "벽돌차는 건조하고 냄새 없는 곳에 보관하십시오. 끓인 차는 우유가 들어가므로 그날 안에 마시고, 남은 것은 냉장해 빨리 데워 마십니다.",
-      "keywords": "수테차 몽골 우유차 소금차 벽돌차 복전차 청전차 수유차 Suutei Tsai"
-    },
-    "en": {
-      "name": "Suutei Tsai",
-      "oneLine": "The salted, savoury everyday tea of the Mongolian steppe, brick tea boiled with milk and salt.",
-      "oxidation": "post-fermented",
-      "ratioNote": "8 g brick tea to 1 L water and milk; salt to taste",
-      "rounds": "1 pot, shared",
-      "steepBasis": "Boil the brick tea strong first, then add milk, season with salt and bring back to the boil, ladling it up and pouring it back to raise a foam, Mongolian style.",
-      "origin": "Drunk across Mongolia and Inner Mongolia; the tea is pressed dark brick tea such as fu zhuan or qing zhuan.",
-      "process": "Brick tea broken coarse and boiled, then milk and salt added and boiled again, ladled to foam; sometimes butter or toasted millet is added.",
-      "story": "When tea was precious, brick tea circulated as currency in Mongolia; in the 19th century a single brick could be worth a sheep. Serving suutei tsai to a guest is the ger's hospitality itself.",
-      "flavor": "Salty milk richness in front, earthy grain notes of brick tea behind; unsweetened and soup-like.",
-      "pairing": "Khuushuur (fried meat pastries), boortsog (fried bread), dried curds (aaruul) and boiled meat pair well; salty dairy richness meets fatty food to complete a steppe meal. Sweet desserts clash with its saltiness.",
-      "brewTip": "Boil the tea strong first, then add milk, stirring so it does not scorch, and season with salt little by little.",
-      "keep": "Keep brick tea dry and away from odours. Once milk is added, drink it the same day; refrigerate leftovers and reheat promptly.",
-      "keywords": "suutei tsai Mongolian milk tea salted brick tea fu zhuan qing zhuan"
-    },
-    "zh-CN": {
-      "name": "蒙古奶茶",
-      "oneLine": "蒙古草原咸香的日常茶，砖茶与牛奶、盐同煮。",
-      "oxidation": "后发酵",
-      "ratioNote": "水与牛奶1升配砖茶8克，盐随口味",
-      "rounds": "煮1锅，分饮",
-      "steepBasis": "先把砖茶煮浓，再倒入牛奶、加盐调味重新煮开，用勺扬起再倒回打出泡沫，这是蒙古式做法。",
-      "origin": "饮用地区为蒙古草原与内蒙古一带，茶料是茯砖、青砖等紧压黑茶砖茶。",
-      "process": "砖茶粗碎煮制 → 加牛奶与盐同煮 → 扬勺起沫；有时加黄油或炒小米。",
-      "story": "茶贵之时，砖茶在蒙古曾作货币流通，19世纪一块砖茶可值一只羊。以奶茶待客，是蒙古包里迎客的礼数本身。",
-      "flavor": "咸香奶味在前，砖茶的土香、谷香在后，不甜而近似汤羹。",
-      "pairing": "蒙古炸肉饼、炸面食、奶干与煮肉相配；咸香奶味与油脂食物相遇，成全草原的一餐。甜点与它的咸味冲突。",
-      "brewTip": "先把茶煮浓再加牛奶，搅拌防糊锅，盐少量多次调味。",
-      "keep": "砖茶干燥避味保存。加奶煮好后应当天饮用，剩余冷藏并尽快加热。",
-      "keywords": "蒙古奶茶 咸奶茶 砖茶 茯砖 青砖 酥油茶"
-    },
-    "zh-TW": {
-      "name": "蒙古奶茶",
-      "oneLine": "蒙古草原鹹香的日常茶，磚茶與牛奶、鹽同煮。",
-      "oxidation": "後發酵",
-      "ratioNote": "水與牛奶1公升配磚茶8克，鹽隨口味",
-      "rounds": "煮1鍋，分飲",
-      "steepBasis": "先把磚茶煮濃，再倒入牛奶、加鹽調味重新煮開，用勺揚起再倒回打出泡沫，這是蒙古式做法。",
-      "origin": "飲用地區為蒙古草原與內蒙古一帶，茶料是茯磚、青磚等緊壓黑茶磚茶。",
-      "process": "磚茶粗碎煮製 → 加牛奶與鹽同煮 → 揚勺起沫；有時加奶油或炒小米。",
-      "story": "茶貴之時，磚茶在蒙古曾作貨幣流通，19世紀一塊磚茶可值一隻羊。以奶茶待客，是蒙古包裡迎客的禮數本身。",
-      "flavor": "鹹香奶味在前，磚茶的土香、穀香在後，不甜而近似湯羹。",
-      "pairing": "蒙古炸肉餅、炸麵食、奶乾與煮肉相配；鹹香奶味與油脂食物相遇，成全草原的一餐。甜點與它的鹹味衝突。",
-      "brewTip": "先把茶煮濃再加牛奶，攪拌防糊鍋，鹽少量多次調味。",
-      "keep": "磚茶乾燥避味保存。加奶煮好後應當天飲用，剩餘冷藏並盡快加熱。",
-      "keywords": "蒙古奶茶 鹹奶茶 磚茶 茯磚 青磚 酥油茶"
-    },
-    "originCountryCode": "mn"
-  },
-  {
     "id": "dark-laoqingzhuan",
     "group": "dark",
     "kind": "tea",
@@ -33432,119 +33195,6 @@ window.TEAFaiData = (function () {
           "keywords": "柚子普洱 香格里拉 熟普 雲南 窨製茶 小青柑 大紅柑"
       },
       "originCountryCode": "cn"
-  },
-  {
-    "id": "blend-thaitea",
-    "group": "blend",
-    "kind": "tea",
-    "hanja": "泰",
-    "sub": "Thai Tea (Cha Yen)",
-    "alias": [
-      "차옌",
-      "타이 밀크티"
-    ],
-    "hz": "泰式奶茶",
-    "hs": "泰式奶茶",
-    "rom": "Cha Yen",
-    "temp": 95,
-    "tempRange": "95~100℃",
-    "leaf": "5g",
-    "water": "150ml",
-    "steeps": [
-      300
-    ],
-    "maxSteep": 1,
-    "oxidationValue": 95,
-    "traits": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-iced s-milk p-dessert c-high m-energy",
-    "originCountry": {
-      "ko": "태국",
-      "en": "Thailand",
-      "zh-CN": "泰国",
-      "zh-TW": "泰國"
-    },
-    "x": {
-      "ko": [
-          "잘게 부순 홍차를 뜨거운 물에 진하게 우려 농축액을 만들고, 설탕과 연유를 녹인 뒤 얼음을 채운 잔에 붓습니다. 무당연유를 위에 얹는 방식도 있습니다. 얼음 희석을 계산해 처음부터 진하게 우리는 것이 핵심입니다.",
-          "차옌은 '차가운 차'라는 뜻입니다. 주황색의 기원 일화는 전해지는 이야기일 뿐 기록으로 확인되지 않았고, 시판 배합의 색은 식용 색소에서 오는 경우가 많습니다."
-        ],
-      "en": [
-          "Brew finely broken black tea strong into a concentrate, dissolve sugar and condensed milk in it, then pour over a glass full of ice; some versions float evaporated milk on top. Brewing strong from the start, allowing for ice dilution, is the core.",
-          "Cha yen means 'cold tea'. The anecdote about the orange colour is a transmitted story, not a documented origin, and in commercial blends the colour often comes from food colouring."
-        ],
-      "zh-CN": [
-          "将碎红茶以热水浓泡成浓液，溶入糖与炼乳，再倒入装满冰的杯中；也有在表面浮一层淡奶的做法。核心是预先算入融冰稀释，从一开始就泡浓。",
-          "泰式奶茶意为“凉茶”。橘色起源的轶事只是流传的故事，并无记录证实；市售拼配的颜色常来自食用色素。"
-        ],
-      "zh-TW": [
-          "將碎紅茶以熱水濃泡成濃液，溶入糖與煉乳，再倒入裝滿冰的杯中；也有在表面浮一層淡奶的做法。核心是預先算入融冰稀釋，從一開始就泡濃。",
-          "泰式奶茶意為「涼茶」。橘色起源的軼事只是流傳的故事，並無記錄證實；市售拼配的顏色常來自食用色素。"
-        ]
-    },
-    "ko": {
-      "name": "차옌",
-      "oneLine": "진하게 우린 홍차에 연유와 얼음을 더한 태국의 차가운 차로, 몰트 향과 크림 같은 단맛이 함께 섭니다.",
-      "oxidation": "약 95%",
-      "ratioNote": "150ml에 5g, 연유·설탕은 취향껏",
-      "rounds": "1회",
-      "steepBasis": "95도에서 5분 진하게. 연유와 설탕을 더한 뒤 얼음 위에 붓습니다.",
-      "origin": "태국에서 완성된 음료입니다. 베이스는 실론·아쌈 계열의 잘게 부순 홍차가 흔하며, 고정 레시피가 아니라 얼음 희석을 견디는 농축 설계가 기준입니다.",
-      "process": "잘게 부순 홍차를 진하게 우리고 연유·설탕을 더합니다.",
-      "story": "태국에서 차는 20세기 이후 재배가 늘었고, 차옌은 길거리 음료로 자리 잡았습니다.",
-      "flavor": "홍차의 몰트 향과 떫음이 먼저 서고 연유의 단맛과 지방감이 받칩니다. 주황빛은 시판 배합에서 색소로 만드는 경우가 많습니다.",
-      "pairing": "매운 태국 요리, 팟타이, 코코넛 디저트, 망고 찹쌀밥이 어울립니다. 아주 진한 몰트와 단맛, 연유의 크림감이 매운맛의 열기를 부드럽게 감싸 태국 요리와 한 세트처럼 맞습니다. 담백한 음식 옆에서는 단맛이 도드라질 수 있습니다.",
-      "brewTip": "95~100℃에서 약 5분 진하게 우려 얼음 희석을 미리 계산하세요. 단맛은 설탕보다 연유 양으로 조절하면 질감이 함께 맞춰집니다.",
-      "keep": "건조 잎 배합은 습기와 냄새를 피해 밀봉해 두세요. 향이 평평해지면 추출이 약해지므로 개봉 후 오래 두지 않는 편이 좋습니다.",
-      "keywords": "차옌 태국 밀크티 연유 아이스티"
-    },
-    "en": {
-      "name": "Cha Yen",
-      "oneLine": "Thailand's cold tea of strong black tea with condensed milk over ice, malt aroma and creamy sweetness standing together.",
-      "oxidation": "about 95%",
-      "ratioNote": "5 g to 150 ml; condensed milk and sugar to taste",
-      "rounds": "1 brew",
-      "steepBasis": "95 °C for 5 minutes, strong; sweeten and pour over ice.",
-      "origin": "A drink completed in Thailand. The base is commonly broken Ceylon- or Assam-type black tea; the standard is not a fixed recipe but a concentrate designed to withstand ice dilution.",
-      "process": "Finely broken leaf brewed strong, then condensed milk and sugar added.",
-      "story": "Tea growing expanded in Thailand in the 20th century and cha yen became a street staple.",
-      "flavor": "Malt aroma and astringency stand first, supported by condensed-milk sweetness and fat. In commercial blends the orange colour often comes from colouring.",
-      "pairing": "Spicy Thai dishes, pad thai, coconut desserts and mango sticky rice pair well. Very strong malt and sugar with condensed-milk cream softly wrap the heat of Thai food like a set. Beside plain food its sweetness can stand out.",
-      "brewTip": "Brew strong for about five minutes at 95–100 °C, allowing in advance for ice dilution. Adjust sweetness with the condensed milk rather than sugar so the texture follows.",
-      "keep": "Keep the dry blend sealed away from moisture and odours. Once the aroma flattens the extraction weakens, so do not keep it long after opening.",
-      "keywords": "cha yen Thai iced tea condensed milk"
-    },
-    "zh-CN": {
-      "name": "泰式奶茶",
-      "oneLine": "浓泡红茶加炼乳与冰的泰国凉茶，麦芽香与奶油般的甜并立。",
-      "oxidation": "约95%",
-      "ratioNote": "150毫升配5克，炼乳与糖随口味",
-      "rounds": "1次",
-      "steepBasis": "95度泡5分钟至浓，加炼乳与糖后浇在冰上。",
-      "origin": "在泰国完成的饮品。茶坯常见锡兰或阿萨姆型碎红茶；标准不是固定配方，而是能承受融冰稀释的浓液设计。",
-      "process": "碎红茶浓泡后加炼乳与糖。",
-      "story": "泰国茶叶种植在20世纪扩大，泰式奶茶成为街头饮品。",
-      "flavor": "麦芽香与涩感先行，炼乳的甜与脂肪感随后托住。市售拼配的橘色常来自色素。",
-      "pairing": "辛辣泰式菜肴、泰式炒河粉、椰子甜点和芒果糯米饭搭配得很好。非常强烈的麦芽与糖加上炼乳奶油，像一套组合般柔和地包裹泰式食物的辣。在朴素食物旁，它的甜味可能突出。",
-      "brewTip": "以95~100℃浓泡约五分钟，预先算入融冰稀释。甜度用炼乳量调节而非加糖，质地也随之协调。",
-      "keep": "干茶拼配应密封避潮、避异味。香气变平后萃取随之变弱，开封后不宜久存。",
-      "keywords": "泰式奶茶 炼乳 冰茶 泰国"
-    },
-    "zh-TW": {
-      "name": "泰式奶茶",
-      "oneLine": "濃泡紅茶加煉乳與冰的泰國涼茶，麥芽香與奶油般的甜並立。",
-      "oxidation": "約95%",
-      "ratioNote": "150毫升配5克，煉乳與糖隨口味",
-      "rounds": "1次",
-      "steepBasis": "95度泡5分鐘至濃，加煉乳與糖後澆在冰上。",
-      "origin": "在泰國完成的飲品。茶坯常見錫蘭或阿薩姆型碎紅茶；標準不是固定配方，而是能承受融冰稀釋的濃液設計。",
-      "process": "碎紅茶濃泡後加煉乳與糖。",
-      "story": "泰國茶葉種植在20世紀擴大，泰式奶茶成為街頭飲品。",
-      "flavor": "麥芽香與澀感先行，煉乳的甜與脂肪感隨後托住。市售拼配的橘色常來自色素。",
-      "pairing": "辛辣的泰國菜、泰式炒河粉、椰子甜點和芒果糯米飯搭配起來很好。非常強勁的麥芽與糖分加上煉乳的奶香,像一套組合般柔和地包裹泰國菜的熱辣。在清淡食物旁,它的甜味可能顯得突出。",
-      "brewTip": "以95~100℃濃泡約五分鐘，預先算入融冰稀釋。甜度用煉乳量調節而非加糖，質地也隨之協調。",
-      "keep": "乾茶拼配應密封避潮、避異味。香氣變平後萃取隨之變弱，開封後不宜久存。",
-      "keywords": "泰式奶茶 煉乳 冰茶 泰國"
-    },
-    "originCountryCode": "th"
   },
   {
     "id": "blend-moroccan-mint",
@@ -50722,14 +50372,11 @@ window.TEAFaiData = (function () {
   "dark-fuzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-qianliang": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-kangzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot s-milk w-gongfu p-meal c-high m-cozy",
-  "dark-tibetan": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot p-meal c-high m-energy",
-  "blend-suutei": "t-morning t-afternoon a-roast a-herb b-full k-grain r-clean s-hot s-milk p-meal c-high m-energy",
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
   "blend-peach-oolong": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
   "blend-yuzu-puer": "t-afternoon a-fruit b-full k-sweet k-blend r-clean s-hot p-meal w-gongfu c-mid m-cozy",
-  "blend-thaitea": "t-morning t-afternoon a-malt a-roast b-full k-sweet r-clean s-iced s-milk p-dessert c-high m-energy",
   "blend-moroccan-mint": "t-morning t-afternoon a-herb a-grass b-light k-sweet r-clean s-hot s-iced p-dessert c-mid m-refresh",
     "blend-irish-breakfast": "t-morning a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
   "herb-cassia-seed": "t-morning t-afternoon t-night a-roast a-roast b-medium k-grain r-clean s-hot p-meal c-none m-calm",
@@ -50825,7 +50472,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 547종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 544종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51180,14 +50827,11 @@ window.TEAFaiData = (function () {
   "dark-fuzhuan": {"f":"dark-fuzhuan.svg","m":"exact"},
   "dark-qianliang": {"f":"dark-qianliang.svg","m":"exact"},
   "dark-kangzhuan": {"f":"dark-kangzhuan.svg","m":"exact"},
-  "dark-tibetan": {"f":"dark-tibetan.jpg","m":"family","cr":"Jason Fasi.","lic":"CC BY-SA 2.5","lu":"https://creativecommons.org/licenses/by-sa/2.5","pg":"https://commons.wikimedia.org/wiki/File:Fang_cha.jpg"},
-  "blend-suutei": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Earl_Grey_Tea.jpg/960px-Earl_Grey_Tea.jpg","m":"similar","cr":"Sebastian Stabinger","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Earl_Grey_Tea.jpg"},
   "dark-laoqingzhuan": {"f":"dark-laoqingzhuan.svg","m":"exact"},
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
   "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
   "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
   "blend-yuzu-puer": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nilgiritea.jpg/1280px-Nilgiritea.jpg","m":"similar","cr":"Badagnani","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Nilgiritea.jpg","z":1.5},
-  "blend-thaitea": {"f":"blend-thaitea.jpg","m":"family","cr":"Naresh.limbu at English Wikipedia","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:CTC_tea.jpg"},
   "blend-moroccan-mint": {"f":"blend-moroccan-mint.svg","m":"exact"},
   "blend-irish-breakfast": {"f":"blend-irish-breakfast.jpg","m":"family","cr":"Gogerr","lic":"CC BY-SA 4.0","lu":"https://creativecommons.org/licenses/by-sa/4.0","pg":"https://commons.wikimedia.org/wiki/File:Assam_tea_(3).jpg"},
   "green-chunseol": {"f":"green-chunseol.svg","m":"exact"},
@@ -55412,24 +55056,6 @@ window.TEAFaiData = (function () {
     "ja": "中国",
     "code": "cn"
   },
-  "dark-tibetan": {
-    "ko": "티베트",
-    "en": "Tibet",
-    "zh-CN": "西藏",
-    "zh-TW": "西藏",
-    "yue": "西藏",
-    "ja": "チベット",
-    "code": "bo"
-  },
-  "blend-suutei": {
-    "ko": "몽골",
-    "en": "Mongolia",
-    "zh-CN": "蒙古",
-    "zh-TW": "蒙古",
-    "yue": "蒙古",
-    "ja": "モンゴル",
-    "code": "mn"
-  },
   "dark-laoqingzhuan": {
     "ko": "중국",
     "en": "China",
@@ -55456,15 +55082,6 @@ window.TEAFaiData = (function () {
     "yue": "中國",
     "ja": "中国",
     "code": "cn"
-  },
-  "blend-thaitea": {
-    "ko": "태국",
-    "en": "Thailand",
-    "zh-CN": "泰国",
-    "zh-TW": "泰國",
-    "yue": "泰國",
-    "ja": "タイ",
-    "code": "th"
   },
   "blend-moroccan-mint": {
     "ko": "모로코",
@@ -56648,7 +56265,6 @@ window.TEAFaiData = (function () {
       "black-rize": "Rize Çayı",
       "black-cameron": "Tanah Tinggi Cameron (Teh Hitam)",
       "black-dooars": "डूअर्स",
-      "blend-thaitea": "ชาเย็น",
       "blend-moroccan-mint": "شاي النعناع المغاربي",
       "white-darjeeling": "दार्जिलिंग सफ़ेद चाय",
       "oolong-darjeeling": "दार्जिलिंग ऊलोंग",
@@ -56696,9 +56312,7 @@ window.TEAFaiData = (function () {
       "herb-celosia": "सेलोसिया",
       "herb-blackberryleaf": "Brombeerblatt",
       "black-malawi": "Tiyi",
-      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်",
-      "blend-suutei": "сүүтэй цай",
-      "dark-tibetan": "ཇ་སྲུབ་མ"
+      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") {
