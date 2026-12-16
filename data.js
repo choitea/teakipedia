@@ -24832,11 +24832,11 @@ window.TEAFaiData = (function () {
     {
       id: "blend-bailanhua",
       group: "blend",
-      alias: ["백란화차", "백란꽃 가향차", "바이란화차", "미켈리아 꽃차"],
+      alias: ["백옥란화차", "백란화차", "백란꽃 가향차", "바이란화차", "미켈리아 꽃차", "白玉蘭花茶", "白玉兰花茶"],
       h: "蘭",
-      hz: "白蘭花茶",
-      hs: "白兰花茶",
-      rom: "Bailanhua Cha",
+      hz: "白玉蘭花茶",
+      hs: "白玉兰花茶",
+      rom: "Baiyulan Hua Cha",
       sub: "White Champaca Scented Tea",
       t: 85,
       tr: "80~90℃",
@@ -24845,7 +24845,7 @@ window.TEAFaiData = (function () {
       s: [120, 90, 120],
       ox: 0,
       ko: [
-        "백란화차",
+        "백옥란화차",
         "백란꽃의 진한 향을 녹차에 옮긴 화차입니다. 크림처럼 부드럽고 달콤한 꽃향이 겹칩니다.",
         "0% (녹차 바탕)",
         "200ml에 3g",
@@ -24858,10 +24858,10 @@ window.TEAFaiData = (function () {
         "담백한 쌀과자, 배·복숭아 같은 연한 과일, 가벼운 케이크와 잘 맞습니다. 꽃향이 단맛을 살려 주면서 녹차의 개운함이 입안을 정리합니다. 마늘·향신료가 강한 음식이나 진한 초콜릿과는 향이 부딪히니 따로 즐기세요.",
         "85℃ 안팎의 물로 우리시면 꽃향이 거칠어지지 않습니다. 끓는 물은 진한 향을 탁하게 만들 수 있습니다.",
         "꽃향은 산소와 습기에 약해 시간이 지나면 옅어집니다. 밀봉해 서늘하고 건조한 곳에 두고 개봉 후 몇 달 안에 드세요.",
-        "백란화차 백란꽃 가향차 화차 녹차 중국 꽃향"
+        "백옥란화차 백란화차 백란꽃 가향차 화차 녹차 중국 꽃향"
       ],
       en: [
-        "Bailanhua Cha",
+        "Baiyulan Hua Cha",
         "A scented tea carrying rich white champaca perfume into green tea, with creamy sweet florals over a clear liquor.",
         "0% (green tea base)",
         "3 g to 200 ml",
@@ -24874,10 +24874,10 @@ window.TEAFaiData = (function () {
         "Plain rice cakes, gentle fruits such as pear and peach, and light cakes suit it well. The floral scent lifts their sweetness while the green tea keeps the palate clean. Strong garlic, spices or dark chocolate clash with the perfume, so enjoy those apart.",
         "Brew near 85 °C so the perfume stays smooth; boiling water can make the dense scent murky.",
         "Floral aroma fades with oxygen and moisture. Seal, keep cool and dry, and finish within a few months of opening.",
-        "bailanhua champaca scented tea green tea china floral"
+        "baiyulan bailanhua champaca scented tea green tea china floral"
       ],
       "zh-CN": [
-        "白兰花茶",
+        "白玉兰花茶",
         "将白兰花浓香窨入绿茶的花茶，奶油般柔甜的花香叠于清澈茶汤。",
         "0%（绿茶茶坯）",
         "200毫升配3克",
@@ -24890,10 +24890,10 @@ window.TEAFaiData = (function () {
         "配清淡的米糕、梨与桃等柔和水果、轻盈的蛋糕都合适。花香衬出甜味，绿茶的清爽又能清口。蒜味、香料重的食物或浓巧克力会与花香相冲，最好分开享用。",
         "以85℃左右水冲泡，花香不致粗糙；沸水可能使浓香变浊。",
         "花香怕氧气与潮气，随时间变淡。密封置阴凉干燥处，开封后数月内饮完。",
-        "白兰花茶 白兰花 窨花茶 绿茶 中国 花香"
+        "白玉兰花茶 白兰花茶 白兰花 窨花茶 绿茶 中国 花香"
       ],
       "zh-TW": [
-        "白蘭花茶",
+        "白玉蘭花茶",
         "將白蘭花濃香窨入綠茶的花茶，奶油般柔甜的花香疊於清澈茶湯。",
         "0%（綠茶茶坯）",
         "200毫升配3公克",
@@ -24906,7 +24906,7 @@ window.TEAFaiData = (function () {
         "配清淡的米糕、梨與桃等柔和水果、輕盈的蛋糕都合適。花香襯出甜味，綠茶的清爽又能清口。蒜味、香料重的食物或濃巧克力會與花香相衝，最好分開享用。",
         "以85℃左右水沖泡，花香不致粗糙；沸水可能使濃香變濁。",
         "花香怕氧氣與潮氣，隨時間變淡。密封置陰涼乾燥處，開封後數月內飲完。",
-        "白蘭花茶 白蘭花 窨花茶 綠茶 中國 花香"
+        "白玉蘭花茶 白蘭花茶 白蘭花 窨花茶 綠茶 中國 花香"
       ],
     },
     {
@@ -51128,7 +51128,7 @@ window.TEAFaiData = (function () {
   "dark-dahonggan": {"f":"dark-dahonggan.svg","m":"exact"},
   "dark-jingua-gong": {"f":"dark-jingua-gong.svg","m":"exact"},
   "dark-suiyinzi": {"f":"dark-suiyinzi.svg","m":"exact"},
-  "blend-bailanhua": {"f":"blend-bailanhua.jpg","m":"family","cr":"CommonsDara","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Magnolia-x-alba-blossoms.jpg"},
+  "blend-bailanhua": {"f":"blend-bailanhua.svg","m":"exact"},
   "blend-daidaihua": {"f":"blend-daidaihua.svg","m":"exact"},
   "blend-zhulanhua": {"f":"blend-zhulanhua.jpg","m":"family","cr":"Forest & Kim Starr","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Starr_070123-3691_Aglaia_odorata.jpg"},
   "green-zhuyeqing": {"f":"green-zhuyeqing.svg","m":"exact"},
