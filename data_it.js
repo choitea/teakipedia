@@ -3783,6 +3783,22 @@ window.TEAFaiDataIt = (function () {
     "keep": "Conservatelo fresco, asciutto e senza odori in confezione traspirante. All'acquisto controllate crudo/maturo e stoccaggio, non solo il villaggio.",
     "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
   },
+  "etc-tea-flower": {
+    "name": "Fiore di Tè",
+    "oneLine": "Fiori essiccati della pianta del tè infusi come tè — profumo di miele e polline, dolcezza delicata e un po' di caffeina.",
+    "oxidation": "Non ossidato · poca caffeina",
+    "ratioNote": "2–3 g per 200 ml",
+    "rounds": "2–3 infusioni",
+    "steepBasis": "85 °C per 3 minuti, poi ancora 3 minuti.",
+    "origin": "La pianta del tè è originaria della Cina sud-occidentale e delle regioni vicine; i suoi fiori autunnali sono raccolti nelle zone del tè ed essiccati.",
+    "process": "I fiori raccolti in autunno sono brevemente appassiti ed essiccati delicatamente perché petali e stami conservino la forma.",
+    "story": "I giardini del tè sono gestiti per le foglie, così i fiori sono stati a lungo trascurati e i boccioli spesso rimossi. I fiori essiccati sono però stati infusi localmente e oggi si vendono come un tè a sé.",
+    "flavor": "Miele, polline e fiori bianchi, dolcezza morbida, corpo leggero e lieve amarezza degli stami.",
+    "pairing": "Si abbina a dessert leggeri, frutta e formaggi delicati. I cibi molto speziati coprono il profumo floreale.",
+    "brewTip": "85 °C per 3 minuti. Acqua troppo calda o infusione lunga accentuano l'amaro. In teiera di vetro si vedono i fiori aprirsi.",
+    "keep": "Conservare chiuso, fresco e asciutto; il profumo svanisce facilmente. Contiene caffeina: persone sensibili, in gravidanza o allattamento consultino un professionista.",
+    "keywords": "fiore di tè camellia caffeina"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Il nome del grado più fine della Peonia Bianca: una gemma grande e carnosa di inizio primavera con una fogliolina che comincia appena ad aprirsi.",
