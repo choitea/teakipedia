@@ -2050,6 +2050,31 @@
       .join(" ");
   }
 
+  /* 이름 검색은 표기 차이를 흡수합니다 — 병음 성조(lóngjǐng)·띄어쓰기·하이픈이
+     달라도, 한자(龙井/龍井)로 쳐도 같은 차를 찾게 합니다. */
+  function foldName(v) {
+    return String(v || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/[\s\-'’.·()（）]/g, "");
+  }
+
+  function nameHaystack(item) {
+    return foldName(
+      [
+        item.name,
+        item.sub,
+        item.hz,
+        item.hs,
+        item.rom,
+        item.hanja,
+        (item.alias || []).join(" "),
+        (item.varieties || []).join(" ")
+      ].join(" ")
+    );
+  }
+
   function haystack(item) {
     var rd = (typeof window !== "undefined" && window.TEAFaiReading && window.TEAFaiReading[item.id]) || {};
     return [
@@ -4447,16 +4472,19 @@
        철관음 (안계)), 이름에 검색어가 든 차, 별칭에 든 차, 그 밖의 설명에만
        든 차 순입니다. 설명에만 철관음이 언급된 금관음·금모단이 철관음보다
        앞에 나오지 않게 합니다. */
-    var qn = q.replace(/\s+/g, "");
+    var qn = foldName(q);
     function searchRank(item) {
       function norm(v) {
-        return String(v || "").toLowerCase().replace(/\s+/g, "");
+        return foldName(v);
       }
       var name = norm(item.name);
       if (name === qn) return 0;
       if (name.indexOf(qn) === 0) return 1;
       if (name.indexOf(qn) !== -1) return 2;
-      var alias = (item.alias || []).concat(item.varieties || []).map(norm);
+      var alias = (item.alias || [])
+        .concat(item.varieties || [])
+        .concat([item.sub, item.hz, item.hs, item.rom])
+        .map(norm);
       if (alias.some(function (a) { return a === qn || a.indexOf(qn) === 0; })) return 3;
       if (alias.some(function (a) { return a.indexOf(qn) !== -1; })) return 4;
       if (norm(item.sub).indexOf(qn) !== -1) return 5;
@@ -4471,7 +4499,7 @@
         if (guideState.focus && item.id !== guideState.focus) return false;
         if (guideState.mark && !markOf(item.id)[guideState.mark]) return false;
         if (!q) return true;
-        return haystack(item).indexOf(q) >= 0;
+        return haystack(item).indexOf(q) >= 0 || (qn && nameHaystack(item).indexOf(qn) >= 0);
       });
       if (q) {
         cards.forEach(function (item) {
