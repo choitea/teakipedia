@@ -2403,22 +2403,6 @@ window.TEAFaiDataFr = (function () {
     "keep": "Au sec et à l'air.",
     "keywords": "Kangzhuan Sichuan brick tea Tibet dark tea"
   },
-  "dark-tibetan": {
-    "name": "Thé au beurre tibétain",
-    "oneLine": "La boisson quotidienne du Tibet, thé en brique bouilli fort et baratté avec beurre et sel — richesse beurrée et pointe salée sur une terre sombre, réchauffante jusqu'au bout.",
-    "oxidation": "post-fermenté",
-    "ratioNote": "8 g pour 500 ml d'eau ; beurre et sel selon le goût",
-    "rounds": "1 préparation, bue comme un concentré",
-    "steepBasis": "Faites bouillir 10 minutes et plus à 100 °C jusqu'à obtenir un concentré, puis barattez avec du beurre et du sel.",
-    "origin": "Tibet, Qinghai et ouest du Sichuan, à partir de thé sombre pressé.",
-    "process": "La boisson quotidienne du Tibet : le thé en brique est bouilli jusqu'à un concentré fort, puis baratté avec du beurre et du sel.",
-    "story": "Le thé est bouilli en concentré (« chaku ») et conservé ; chaque portion est barattée avec du beurre et du sel.",
-    "flavor": "Beurré et salé sur la terre du thé sombre ; étrange d'abord, réchauffant ensuite.",
-    "pairing": "Tsampa (farine d'orge grillée), viande, petit-déjeuner.",
-    "brewTip": "L'essentiel est de faire bouillir le thé bien fort ; utilisez du beurre non salé.",
-    "keep": "Réfrigérez le concentré et réchauffez-le pour servir.",
-    "keywords": "Tibetan butter tea suyou cha brick tea Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Thé en brique verte du Hubei, de Zhaoliqiao, jadis échangé vers la Mongolie et la Russie — ses briques vieillies donnent terre, grain et une douceur calme et douce.",
@@ -2466,22 +2450,6 @@ window.TEAFaiDataFr = (function () {
     "brewTip": "2½ minutes à 90 °C ; trop de pétales le rendent savonneux, restez donc bref.",
     "keep": "Hermétique et au frais ; des pétales fanés signifient un parfum fané.",
     "keywords": "rose tea meigui scented black tea"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "La tasse orange des rues de Thaïlande, thé noir finement brisé infusé fort avec du lait concentré sucré sur glace — malt profond et douceur crémeuse.",
-    "oxidation": "environ 95%",
-    "ratioNote": "5 g pour 150 ml ; lait concentré et sucre selon le goût",
-    "rounds": "1 préparation",
-    "steepBasis": "95 °C pendant 5 minutes, corsé ; sucrez et versez sur la glace.",
-    "origin": "Thaïlande ; la base est un thé noir de type Ceylan ou Assam finement brisé.",
-    "process": "Thé noir corsé avec lait concentré et sucre, versé sur la glace — la boisson de rue thaïlandaise orange vif.",
-    "story": "Thé noir finement brisé infusé fort, sucré au lait concentré, versé sur la glace.",
-    "flavor": "Malt et sucre très forts, crémeux grâce au lait concentré ; plus doux à mesure que la glace fond.",
-    "pairing": "Cuisine thaïlandaise épicée, desserts.",
-    "brewTip": "Infusez cinq minutes, corsé ; contrôlez la douceur avec le lait concentré.",
-    "keep": "Hermétique et au sec.",
-    "keywords": "cha yen Thai iced tea condensed milk"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",

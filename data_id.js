@@ -2399,22 +2399,6 @@ window.TEAFaiDataId = (function () {
     "keep": "Kering dan berangin.",
     "keywords": "Kangzhuan Sichuan teh bata Tibet teh gelap"
   },
-  "dark-tibetan": {
-    "name": "Tibetan Butter Tea",
-    "oneLine": "Minuman sehari-hari Tibet, teh bata direbus pekat dan dikocok dengan mentega dan garam — kekayaan mentega dan tepian asin di atas tanah gelap, menghangatkan hingga ke dalam.",
-    "oxidation": "fermentasi lanjutan",
-    "ratioNote": "8 g untuk 500 ml air; mentega dan garam sesuai selera",
-    "rounds": "1 kali seduh, diminum sebagai konsentrat",
-    "steepBasis": "Rebus 10+ menit pada 100 °C hingga menjadi konsentrat, lalu kocok dengan mentega dan garam.",
-    "origin": "Tibet, Qinghai, dan Sichuan barat, menggunakan teh gelap pres.",
-    "process": "Minuman sehari-hari Tibet: teh bata direbus hingga menjadi konsentrat pekat, lalu dikocok dengan mentega dan garam.",
-    "story": "Teh direbus menjadi konsentrat ('chaku') dan disimpan; setiap sajian dikocok dengan mentega dan garam.",
-    "flavor": "Mentega dan asin di atas aroma tanah teh gelap; aneh pada awalnya, menghangatkan setelahnya.",
-    "pairing": "Tsampa (tepung jelai sangrai), daging kering, sarapan, dan keju asin berpadu baik. Kekayaan mentega, garam, dan tanah teh gelap membawa rasa jelai dan daging menjadi sesuatu yang mengenyangkan seperti santapan. Hidangan penutup manis bertabrakan dengan rasa asinnya.",
-    "brewTip": "Kuncinya adalah merebus teh hingga pekat; gunakan mentega tawar.",
-    "keep": "Simpan konsentrat di lemari es dan panaskan kembali untuk disajikan.",
-    "keywords": "Tibetan butter tea suyou cha teh bata Tibet"
-  },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
     "oneLine": "Teh bata hijau Hubei dari Zhaoliqiao, yang dulu diperdagangkan ke Mongolia dan Rusia — bata yang dituakan memberi tanah, biji-bijian, dan manis lembut yang tenang.",
@@ -2462,22 +2446,6 @@ window.TEAFaiDataId = (function () {
     "brewTip": "2½ menit pada 90 °C; terlalu banyak kelopak membuatnya seperti sabun, jadi jaga tetap singkat.",
     "keep": "Tertutup rapat dan sejuk; kelopak yang pudar berarti aroma yang pudar.",
     "keywords": "rose tea meigui teh hitam beraroma mawar"
-  },
-  "blend-thaitea": {
-    "name": "Cha Yen",
-    "oneLine": "Cangkir jalanan oranye Thailand, teh hitam remuk halus diseduh pekat dengan susu kental manis di atas es — malt yang dalam dan manis lembut seperti krim.",
-    "oxidation": "sekitar 95%",
-    "ratioNote": "5 g untuk 150 ml; susu kental manis dan gula sesuai selera",
-    "rounds": "1 kali seduh",
-    "steepBasis": "95 °C selama 5 menit, pekat; maniskan dan tuang di atas es.",
-    "origin": "Thailand; basisnya adalah teh hitam Ceylon atau tipe Assam yang remuk halus.",
-    "process": "Teh hitam pekat dengan susu kental manis dan gula, dituang di atas es — minuman jalanan Thailand yang oranye cerah.",
-    "story": "Teh hitam remuk halus diseduh pekat, dimaniskan dengan susu kental manis, dituang di atas es.",
-    "flavor": "Malt dan gula yang sangat kuat, creamy dari susu kental manis; semakin lembut saat es mencair.",
-    "pairing": "Hidangan Thailand pedas, pad thai, hidangan penutup kelapa, dan ketan mangga berpadu baik. Malt dan gula yang sangat kuat dengan krim susu kental manis membungkus pedas makanan Thailand dengan lembut seperti satu set. Di samping makanan sederhana, rasa manisnya bisa menonjol.",
-    "brewTip": "Seduh lima menit hingga pekat; atur rasa manis dengan susu kental manis.",
-    "keep": "Tertutup rapat dan kering.",
-    "keywords": "cha yen Thai iced tea es teh Thailand susu kental manis"
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",

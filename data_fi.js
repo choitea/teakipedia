@@ -2132,21 +2132,6 @@ window.TEAFaiDataFi = (function () {
       "brewTip": "Pitkään 100 °C:ssa; tiibetiläinen tyyli lisää maitoa ja suolaa.",
       "keep": "Kuivana ja ilmavana."
     },
-    "dark-tibetan": {
-      "name": "Tiibetiläinen voitee",
-      "oneLine": "Tiibetin arkijuoma, tiilitee keitettynä vahvana ja kirnuttuna voin ja suolan kanssa — voimaista rikkautta ja suolaista reunaa tumman mullan päällä, lämmittäen läpi.",
-      "oxidation": "jälkikäynyt",
-      "ratioNote": "8 g / 500 ml vettä; voita ja suolaa maun mukaan",
-      "rounds": "1 haudutus, juotuna tiivisteenä",
-      "steepBasis": "Keitä 10+ minuuttia 100 °C:ssa tiivisteeksi, kirnua sitten voin ja suolan kanssa.",
-      "origin": "Tiibet, Qinghai ja Länsi-Sichuan, käyttäen puristettua tummaa teetä.",
-      "process": "Puristettu tumma tee keitetty alas, sitten kirnuttu voin ja suolan kanssa.",
-      "story": "Tapa ottaa vettä, kaloreita ja suolaa kerralla korkeudessa.",
-      "flavor": "Voimaista ja suolaista tumman teen mullan päällä; outoa ensin, lämmittävää jälkeen.",
-      "pairing": "Tsampa (paahdettu ohrajauho), kuivattu liha, aamiainen ja suolainen juusto sopivat hyvin. Voin rikkaus, suola ja tumman teen multa kantavat ohran ja lihan maut johonkin yhtä täyttävään kuin ateria. Makeat jälkiruoat törmäävät suolaisuuteen.",
-      "brewTip": "Avain on teen keittäminen vahvana; käytä suolatonta voita.",
-      "keep": "Jäähdytä tiiviste ja lämmitä tarjoiluun."
-    },
     "dark-laoqingzhuan": {
       "name": "Lao Qingzhuan",
       "oneLine": "Hubein vihreä tiilitee Zhaoliqiaosta, aikoinaan kaupattu Mongoliaan ja Venäjälle — kypsytetyt tiilet antavat multaa, viljaa ja rauhallista pehmeää makeutta.",
@@ -2191,21 +2176,6 @@ window.TEAFaiDataFi = (function () {
       "pairing": "Sopii hyvin makeuttamattomien leivonnaismakeisten, paahdettujen pähkinöiden ja hedelmien, kuten päärynän ja persikan, kanssa. Makeat aprikoosin ja persikan kaltaiset kukat erottuvat selkeämmin yksinkertaisten, pähkinäisten leivonnaisten päällä, ja pehmeä makeus pitää suun levollisena. Hillolla päällystetyt makeiset ovat tarpeeksi makeita piilottamaan kukkaisen tuoksun.",
       "brewTip": "85 °C; kiehuva vesi ajaa kukat pois ja jättää tanniinia.",
       "keep": "Suljettuna ja viileänä — kukan tuoksu haalistuu nopeasti avattuna."
-    },
-    "blend-thaitea": {
-      "name": "Cha Yen",
-      "oneLine": "Thaimaan oranssi katukuppi, hienosti rikottua mustaa teetä haudutettuna vahvana kondensoidulla maidolla jään päälle — syvää mallasta ja kermaista makeutta.",
-      "oxidation": "noin 95%",
-      "ratioNote": "5 g / 150 ml; kondensoitua maitoa ja sokeria maun mukaan",
-      "rounds": "1 haudutus",
-      "steepBasis": "95 °C 5 minuuttia, vahvana; makeuta ja kaada jään päälle.",
-      "origin": "Thaimaa; pohja on hienosti rikottua ceylonilaista tai assamtyylistä mustaa teetä.",
-      "process": "Hienosti rikottu lehti haudutettu vahvana, sitten lisätty kondensoitua maitoa ja sokeria.",
-      "story": "Teenviljely laajeni Thaimaassa 1900-luvulla ja cha yenistä tuli katujen perusjuoma.",
-      "flavor": "Hyvin vahvaa mallasta ja sokeria, kermaisena kondensoidusta maidosta; pehmeämpänä jään sulaessa.",
-      "pairing": "Tuliset thaimaalaiset ruoat, pad thai, kookosjälkiruoat ja mango tahmealla riisillä sopivat hyvin. Hyvin vahva mallas ja sokeri kondensoidun maidon kermalla kietovat thaimaalaisen ruoan lämmön pehmeästi kuin setti. Yksinkertaisen ruoan rinnalla makeus voi erottua.",
-      "brewTip": "Hauduta viisi minuuttia vahvana; hallitse makeutta kondensoidulla maidolla.",
-      "keep": "Suljettuna ja kuivana."
     },
     "blend-moroccan-mint": {
       "name": "Maghreb (marokkolainen minttu)",
