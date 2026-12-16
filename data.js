@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 544종을 27개 언어로 수록
+   · 계열 9종 · 품종 547종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -23630,6 +23630,86 @@ window.TEAFaiData = (function () {
       ],
     },
     {
+      id: "yellow-zhaoqing",
+      group: "yellow",
+      alias: ["조경 황차", "자오칭 황차", "광동 황차"],
+      h: "肇",
+      hz: "肇慶黃茶",
+      hs: "肇庆黄茶",
+      rom: "Zhaoqing Huangcha",
+      sub: "Zhaoqing Yellow Tea",
+      t: 90,
+      tr: "85~95℃",
+      l: "3g",
+      w: "200ml",
+      s: [90, 60, 90],
+      ox: 15,
+      ko: [
+        "조경 황차",
+        "광동성 조경의 따뜻하고 습한 산기슭에서 난 잎을 민황한 황차로, 노란 수색에 부드러운 단맛과 익힌 곡물 같은 구수함이 납니다.",
+        "15%",
+        "200ml에 3g",
+        "3~4회",
+        "90도에서 1분 30초, 두 번째 1분, 이후 조금씩 늘립니다.",
+        "중국 광동성 서부 조경 일대, 시장강 유역과 정호산 기슭의 산지입니다. 광동 황차 전통 안에서 읽는 지역 황차입니다.",
+        "가벼운 위조 뒤 살청하고 유념한 다음, 따뜻하고 촉촉한 잎을 덮어 두는 민황으로 노란 잎과 노란 수색을 만들고 건조합니다.",
+        "조경 일대의 지역 개체군과 대엽종 계통 잎을 씁니다. 연한 싹부터 성숙한 큰 잎까지 원료 폭이 넓습니다.",
+        "노란 수색에 부드럽고 떫음이 적으며, 익힌 곡물과 마른 풀, 은은한 단맛이 이어집니다.",
+        "담백한 딤섬, 찐 만두, 구운 옥수수와 잘 맞습니다. 부드러운 단맛이 기름진 음식의 느끼함을 정리합니다. 향이 강한 양념 음식은 섬세한 구수함을 가리니 피하는 편이 좋습니다.",
+        "연한 원료는 85℃ 안팎, 큰 잎 원료는 90~95℃에서 우리시면 단맛이 잘 열립니다. 처음에는 짧게 우리고 조절하시기 바랍니다.",
+        "습한 기후에서 온 차라 습기에 특히 약하므로 밀폐해 서늘하고 건조한 곳에 두시고, 향이 살아 있는 1년 안팎에 드시기 바랍니다.",
+        "조경 황차 자오칭 광동 민황 황엽황탕 구수함"
+      ],
+      en: [
+        "Zhaoqing Yellow Tea",
+        "A yellow tea from the warm, humid foothills of Zhaoqing in Guangdong, yellowed by menhuang to a golden liquor with soft sweetness and cooked-grain warmth.",
+        "15%",
+        "3 g to 200 ml",
+        "3–4 infusions",
+        "90 °C for 90 seconds, then 1 minute, lengthening a little each time.",
+        "Zhaoqing in western Guangdong, China, around the Xijiang river basin and the foothills of Dinghu Mountain; a regional yellow tea read within the Guangdong yellow-tea tradition.",
+        "Light withering, fixation and rolling, then menhuang — the warm, moist leaf is kept covered so it yellows — and drying, giving yellow leaf and yellow liquor.",
+        "Local population leaf and large-leaf material from the Zhaoqing area, ranging from tender shoots to mature large leaves.",
+        "Yellow liquor, soft and low in astringency, with cooked grain, dry herbs and a gentle sweetness.",
+        "Plain dim sum, steamed dumplings and roasted corn suit it well; its soft sweetness clears rich food. Heavily spiced dishes cover its delicate toastiness and are best avoided.",
+        "Brew tender material around 85 °C and large-leaf material at 90–95 °C; start short and adjust.",
+        "Coming from a humid climate it is especially moisture-sensitive, so keep it sealed, cool and dry, and drink it within about a year while the aroma is alive.",
+        "zhaoqing yellow tea guangdong menhuang golden soft"
+      ],
+      "zh-CN": [
+        "肇庆黄茶",
+        "广东肇庆温暖湿润山麓所产、经闷黄制成的黄茶，汤色金黄，甜味柔和，带熟谷物香。",
+        "15%",
+        "200毫升水配3克",
+        "3~4泡",
+        "90度冲泡1分30秒，第二泡1分钟，之后逐渐延长。",
+        "中国广东西部肇庆一带，西江流域与鼎湖山麓；属广东黄茶传统中的地方黄茶。",
+        "轻萎凋后杀青、揉捻，再将温热潮湿的茶叶覆盖闷黄，形成黄叶黄汤，最后干燥。",
+        "用肇庆一带地方群体种与大叶种叶，原料从嫩芽到成熟大叶不等。",
+        "汤色黄亮，柔和少涩，带熟谷物、干草香与淡淡甜味。",
+        "适合搭配清淡点心、蒸饺与烤玉米，柔和甜味能化解油腻。重香料食物会掩盖细腻谷物香，最好避开。",
+        "嫩原料约85度，大叶原料90~95度冲泡，甜味更易展开；先短泡再调整。",
+        "产地气候潮湿，尤其怕潮，须密封置于阴凉干燥处，宜在香气鲜活的一年左右内饮用。",
+        "肇庆黄茶 广东 闷黄 黄叶黄汤 谷物香"
+      ],
+      "zh-TW": [
+        "肇慶黃茶",
+        "廣東肇慶溫暖濕潤山麓所產、經悶黃製成的黃茶，湯色金黃，甜味柔和，帶熟穀物香。",
+        "15%",
+        "200毫升水配3公克",
+        "3~4泡",
+        "90度沖泡1分30秒，第二泡1分鐘，之後逐漸延長。",
+        "中國廣東西部肇慶一帶，西江流域與鼎湖山麓；屬廣東黃茶傳統中的地方黃茶。",
+        "輕萎凋後殺菁、揉捻，再將溫熱潮濕的茶葉覆蓋悶黃，形成黃葉黃湯，最後乾燥。",
+        "用肇慶一帶地方群體種與大葉種葉，原料從嫩芽到成熟大葉不等。",
+        "湯色黃亮，柔和少澀，帶熟穀物、乾草香與淡淡甜味。",
+        "適合搭配清淡點心、蒸餃與烤玉米，柔和甜味能化解油膩。重香料食物會掩蓋細膩穀物香，最好避開。",
+        "嫩原料約85度，大葉原料90~95度沖泡，甜味更易展開；先短泡再調整。",
+        "產地氣候潮濕，尤其怕潮，須密封置於陰涼乾燥處，宜在香氣鮮活的一年左右內飲用。",
+        "肇慶黃茶 廣東 悶黃 黃葉黃湯 穀物香"
+      ],
+    },
+    {
       id: "yellow-haimagong",
       group: "yellow",
       alias: ["해마궁차", "해마궁 황차", "귀주 황차", "대방 황차"],
@@ -25786,6 +25866,7 @@ window.TEAFaiData = (function () {
     /* 2026-12-10 thetea 대조 신규 41종 (m1+h1+h2) */
     "white-baijian": "t-afternoon a-floral a-grass b-light k-sweet k-crisp r-clean s-hot p-dessert w-quick c-low m-calm",
     "yellow-dayeqing": "t-afternoon a-herb b-medium k-sweet k-grain r-clean s-hot p-meal w-quick c-low m-calm m-cozy",
+    "yellow-zhaoqing": "t-afternoon a-herb b-medium k-sweet k-grain r-clean s-hot p-meal w-quick c-low m-calm m-cozy",
     "yellow-haimagong": "t-afternoon a-floral a-grass b-light k-sweet k-crisp r-clean s-hot p-dessert w-quick c-low m-calm",
     "yellow-pingjiang-yan": "t-afternoon a-roast a-herb b-medium k-sweet k-grain r-smoke s-hot p-meal w-quick c-low m-cozy",
     "yellow-yueyang-huangya": "t-afternoon a-floral a-grass b-light k-sweet k-crisp r-clean s-hot p-dessert w-quick c-low m-calm",
@@ -26154,6 +26235,7 @@ window.TEAFaiData = (function () {
     "black-java": ["high", 40, 70],
     "white-baijian": ["low", 15, 30],
     "yellow-dayeqing": ["low", 15, 30],
+    "yellow-zhaoqing": ["low", 15, 30],
     "yellow-haimagong": ["low", 15, 30],
     "yellow-pingjiang-yan": ["low", 15, 30],
     "yellow-yueyang-huangya": ["low", 15, 30],
@@ -26609,6 +26691,8 @@ window.TEAFaiData = (function () {
     "yellow-weishan-maojian": ["mid", 20, 40],
     "yellow-wenzhou-huangtang": ["low", 15, 30],
     "yellow-yuanan-luyuan": ["mid", 20, 40],
+    "yellow-dawu-huangcha": ["mid", 20, 40],
+    "yellow-mingqian-huangjinya": ["mid", 20, 40],
     "herb-lemonbalm": ["none", 0, 0],
     "herb-rosemary": ["none", 0, 0],
     "herb-basil": ["none", 0, 0],
@@ -50244,6 +50328,245 @@ window.TEAFaiData = (function () {
       "keywords": "香雪蘭 花茶 無咖啡因"
     }
   }
+,
+{
+  "id": "yellow-dawu-huangcha",
+  "group": "yellow",
+  "kind": "tea",
+  "hanja": "悟",
+  "sub": "Dawu Huangcha",
+  "alias": [
+    "대오황차",
+    "大悟黄茶",
+    "大悟黃茶",
+    "Dawu Huangcha",
+    "Dawu Yellow Tea"
+  ],
+  "hz": "大悟黃茶",
+  "hs": "大悟黄茶",
+  "rom": "Dawu Huangcha",
+  "temp": 88,
+  "tempRange": "85~90℃",
+  "leaf": "3~4g",
+  "water": "150ml",
+  "steeps": [
+    45,
+    60,
+    90
+  ],
+  "maxSteep": 4,
+  "oxidationValue": 20,
+  "traits": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "여름·가을에 딴 성엽을 골라 덖어 살청한 뒤, 민황과 건조를 세 차례 번갈아 하는 삼민삼홍으로 잎을 누렇게 익힙니다.",
+      "마지막에는 숯불 열로 향을 다듬어 꿀 같은 단향과 은은한 불향을 남깁니다."
+    ],
+    "en": [
+      "Mature summer and autumn leaves are pan-fired to fix the leaf, then yellowed and dried three times in turn — the san men san hong method.",
+      "A final charcoal firing lifts a honeyed sweetness and a gentle fired note."
+    ],
+    "zh-CN": [
+      "选用夏秋成熟叶，炒青杀青后以三闷三烘交替闷黄与干燥，使叶片转黄。",
+      "最后以炭火提香，留下蜜香与淡淡火香。"
+    ],
+    "zh-TW": [
+      "選用夏秋成熟葉，炒青殺青後以三悶三烘交替悶黃與乾燥，使葉片轉黃。",
+      "最後以炭火提香，留下蜜香與淡淡火香。"
+    ]
+  },
+  "ko": {
+    "name": "대오 황차",
+    "oneLine": "호북성 대오현에서 여름·가을 잎으로 새로 만든 황차로, 삼민삼홍의 민황이 꿀 향과 부드러운 단맛을 만듭니다.",
+    "oxidation": "약 20%",
+    "ratioNote": "150ml에 3~4g",
+    "rounds": "3~4회",
+    "steepBasis": "85~90도에서 첫 포 30~60초, 이후 조금씩 길게.",
+    "origin": "호북성 효감시 대오현 신청진 주완촌 일대에서 생산됩니다. 대별산 남쪽 기슭의 차밭에서 봄 녹차에 쓰지 않던 여름·가을 잎을 모아 만듭니다.",
+    "process": "살청 → 민황·건조 세 차례 반복(삼민삼홍) → 숯불 향 다듬기.",
+    "story": "2023년 주완촌에서 여름·가을 잎 활용을 위해 만들기 시작한 젊은 차입니다. 지리적 표시 등록은 아직 확인되지 않았습니다.",
+    "flavor": "꿀 같은 단향과 은은한 숯불 향이 이어지고, 맛은 부드럽고 달큼하며 쓴맛과 떫음이 적고 뒷맛이 상쾌합니다.",
+    "pairing": "담백한 국물 요리, 나물 반찬, 구운 떡과 잘 어울립니다. 꿀 향과 부드러운 단맛이 슴슴한 음식과 겹치고, 깨끗한 뒷맛이 식사의 기름기를 정리해 줍니다. 향이 강한 양념 요리와는 단향이 눌리니 피하세요.",
+    "brewTip": "85~90℃에서 짧게 우리면 꿀 향이 또렷하고, 너무 뜨겁거나 오래 우리면 성엽의 쓴맛이 앞설 수 있습니다.",
+    "keep": "밀봉해 서늘하고 건조하게, 빛과 냄새를 피해 보관하십시오. 향이 살아 있을 때 드시는 편이 좋으며, 구매하실 때는 대오현 생산자 표기와 제조 연도를 확인하세요.",
+    "keywords": "대오 황차 호북 효감 대별산 삼민삼홍 여름 가을 잎"
+  },
+  "en": {
+    "name": "Dawu Yellow Tea",
+    "oneLine": "A new yellow tea from Dawu County, Hubei, made from summer and autumn leaves; triple yellowing gives honeyed aroma and soft sweetness.",
+    "oxidation": "about 20%",
+    "ratioNote": "3–4 g to 150 ml",
+    "rounds": "3–4 infusions",
+    "steepBasis": "85–90 °C: 30–60 seconds first, then a little longer each time.",
+    "origin": "Produced around Zhuwan Village, Xincheng Town, Dawu County, Xiaogan, Hubei, on the southern foothills of the Dabie Mountains, from summer and autumn leaves not used for spring green tea.",
+    "process": "Pan-firing → yellowing and drying repeated three times → charcoal finishing.",
+    "story": "First made in Zhuwan in 2023 to use summer and autumn leaves. No registered geographical indication has been confirmed.",
+    "flavor": "Honeyed sweetness with a gentle charcoal note; soft, sweet taste with little bitterness or astringency and a fresh finish.",
+    "pairing": "Light soups, vegetable side dishes and grilled rice cakes suit it. Its honeyed softness layers over plain food and the clean finish clears richness. Avoid heavily spiced dishes, which press down the sweet aroma.",
+    "brewTip": "Brew briefly at 85–90 °C to keep the honey note clear; hotter or longer infusions can bring mature-leaf bitterness forward.",
+    "keep": "Keep sealed, cool and dry, away from light and odours, and drink while the aroma is fresh. When buying, check for a Dawu County producer and the production year.",
+    "keywords": "Dawu yellow tea Hubei Xiaogan Dabie san men san hong summer autumn leaf"
+  },
+  "zh-CN": {
+    "name": "大悟黄茶",
+    "oneLine": "湖北大悟县以夏秋叶新制的黄茶，三闷三烘带来蜜香与柔和甜味。",
+    "oxidation": "约20%",
+    "ratioNote": "150毫升配3~4克",
+    "rounds": "3~4泡",
+    "steepBasis": "85~90度，第一泡30~60秒，其后逐泡稍延长。",
+    "origin": "产于湖北孝感大悟县新城镇朱湾村一带，位于大别山南麓，利用春茶之外夏秋采摘的叶片制作。",
+    "process": "炒青杀青 → 闷黄与干燥交替三次（三闷三烘）→ 炭火提香。",
+    "story": "2023年在朱湾村为利用夏秋叶而开始制作，是年轻的新茶；地理标志注册尚未确认。",
+    "flavor": "蜜香悠长，带淡淡炭火香，滋味柔和甘甜，苦涩较少，回味清爽。",
+    "pairing": "适合清淡汤品、蔬菜小菜与烤年糕。蜜香与柔甜与清淡食物相合，干净回味可化解油腻。重香料菜肴会压住甜香，应避免。",
+    "brewTip": "85~90℃短泡可使蜜香清楚，过热或久泡会使成熟叶苦味靠前。",
+    "keep": "密封、阴凉干燥保存，避光避异味，趁香气新鲜时饮用。购买时请确认大悟县生产者与生产年份。",
+    "keywords": "大悟黄茶 湖北 孝感 大别山 三闷三烘 夏秋叶"
+  },
+  "zh-TW": {
+    "name": "大悟黃茶",
+    "oneLine": "湖北大悟縣以夏秋葉新製的黃茶，三悶三烘帶來蜜香與柔和甜味。",
+    "oxidation": "約20%",
+    "ratioNote": "150毫升配3~4克",
+    "rounds": "3~4泡",
+    "steepBasis": "85~90度，第一泡30~60秒，其後逐泡稍延長。",
+    "origin": "產於湖北孝感大悟縣新城鎮朱灣村一帶，位於大別山南麓，利用春茶之外夏秋採摘的葉片製作。",
+    "process": "炒青殺青 → 悶黃與乾燥交替三次（三悶三烘）→ 炭火提香。",
+    "story": "2023年在朱灣村為利用夏秋葉而開始製作，是年輕的新茶；地理標誌註冊尚未確認。",
+    "flavor": "蜜香悠長，帶淡淡炭火香，滋味柔和甘甜，苦澀較少，回味清爽。",
+    "pairing": "適合清淡湯品、蔬菜小菜與烤年糕。蜜香與柔甜與清淡食物相合，乾淨回味可化解油膩。重香料菜餚會壓住甜香，應避免。",
+    "brewTip": "85~90℃短泡可使蜜香清楚，過熱或久泡會使成熟葉苦味靠前。",
+    "keep": "密封、陰涼乾燥保存，避光避異味，趁香氣新鮮時飲用。購買時請確認大悟縣生產者與生產年份。",
+    "keywords": "大悟黃茶 湖北 孝感 大別山 三悶三烘 夏秋葉"
+  },
+  "originCountryCode": "cn"
+},
+{
+  "id": "yellow-mingqian-huangjinya",
+  "group": "yellow",
+  "kind": "tea",
+  "hanja": "黃",
+  "sub": "Mingqian Huangjinya",
+  "alias": [
+    "황금아",
+    "절강 명전황금아",
+    "浙江明前黄金芽",
+    "浙江明前黃金芽",
+    "Huangjinya",
+    "Golden Bud"
+  ],
+  "hz": "明前黃金芽",
+  "hs": "明前黄金芽",
+  "rom": "Mingqian Huangjinya",
+  "temp": 82,
+  "tempRange": "80~85℃",
+  "leaf": "3g",
+  "water": "150ml",
+  "steeps": [
+    30,
+    45,
+    60
+  ],
+  "maxSteep": 4,
+  "oxidationValue": 10,
+  "traits": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-refresh",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "청명 전에 딴 황금아 품종의 어린 싹을 얇게 펴서 수분을 고르게 줄인 뒤, 덖어 살청해 황금빛과 단맛을 고정합니다.",
+      "황차 방식에서는 살청 뒤 따뜻하게 덮어 두는 민황을 더해 풋내를 누그러뜨리고 맛을 둥글게 만든 뒤 낮은 열로 건조합니다."
+    ],
+    "en": [
+      "Tender pre-Qingming buds of the Huangjinya cultivar are spread thin to even out moisture, then pan-fired to fix their golden colour and sweetness.",
+      "For the yellow-tea style, a warm covered rest (menhuang) after fixation softens the green edge and rounds the taste before gentle drying."
+    ],
+    "zh-CN": [
+      "清明前采摘黄金芽品种嫩芽，薄摊匀水后炒青杀青，固定金黄色泽与甘甜。",
+      "黄茶制法在杀青后增加闷黄，减弱青气、使滋味圆润，再以低火干燥。"
+    ],
+    "zh-TW": [
+      "清明前採摘黃金芽品種嫩芽，薄攤勻水後炒青殺青，固定金黃色澤與甘甜。",
+      "黃茶製法在殺青後增加悶黃，減弱青氣、使滋味圓潤，再以低火乾燥。"
+    ]
+  },
+  "ko": {
+    "name": "명전황금아",
+    "oneLine": "청명 전에 딴 황금아 품종의 황금빛 싹으로 만드는 차로, 쓴맛이 적고 단맛과 감칠맛이 또렷합니다.",
+    "oxidation": "약 10%",
+    "ratioNote": "150ml에 3g",
+    "rounds": "3~4회",
+    "steepBasis": "80~85도에서 첫 포 30초, 이후 조금씩 길게.",
+    "origin": "절강성 영파시 여요 일대가 중심 산지로 알려져 있으며, 사명산 기슭을 비롯한 절강 여러 곳으로 재배가 퍼졌습니다. 명전은 청명 전에 딴 이른 봄 싹을 뜻합니다.",
+    "process": "얇게 펴기 → 살청 → 민황(황차 방식) → 건조. 같은 품종을 민황 없이 녹차 방식으로 만드는 경우도 많으므로 제다 방식을 함께 확인하셔야 합니다.",
+    "story": "황금아는 잎이 선천적으로 황금빛을 띠는 감광성 황엽 품종으로, 20세기 말에서 21세기 초에 걸쳐 절강에서 선발·보급된 젊은 품종입니다.",
+    "flavor": "마른 싹은 선명한 황금빛이고 수색은 맑은 연황색입니다. 은은한 꽃향과 신선한 풀향 뒤에 단맛과 감칠맛이 앞에 서며 쓴맛과 떫음은 약합니다.",
+    "pairing": "담백한 떡, 연한 과일, 가벼운 치즈케이크와 잘 어울립니다. 단맛과 감칠맛이 섬세한 디저트와 겹치고 깨끗한 뒷맛이 입안을 정리해 줍니다. 향이 강한 양념 요리와는 섬세한 향이 묻히니 피하세요.",
+    "brewTip": "80~85℃의 연한 물로 짧게 우리시면 황금빛 싹이 펼쳐지는 모습과 단맛을 함께 보실 수 있습니다. 끓는 물은 어린 싹의 쓴맛을 앞세울 수 있습니다.",
+    "keep": "밀봉해 서늘하고 어둡게 보관하시고, 장기 보관 시에는 냉장·냉동을 고려하세요. 신선한 향이 핵심이므로 수확한 해 안에 드시는 편이 좋으며, 구매하실 때는 명전 채취 시기와 품종 표기를 확인하세요.",
+    "keywords": "명전황금아 황금아 절강 여요 황엽 품종 명전 감칠맛"
+  },
+  "en": {
+    "name": "Mingqian Huangjinya",
+    "oneLine": "Golden buds of the Huangjinya cultivar picked before Qingming, with clear sweetness and umami and very little bitterness.",
+    "oxidation": "about 10%",
+    "ratioNote": "3 g to 150 ml",
+    "rounds": "3–4 infusions",
+    "steepBasis": "80–85 °C: 30 seconds first, then a little longer each time.",
+    "origin": "Centred on Yuyao near Ningbo in Zhejiang, with cultivation spreading to other parts of Zhejiang including the Siming Mountain foothills. Mingqian means picked before Qingming, in early spring.",
+    "process": "Spreading → fixation → sealed yellowing (yellow-tea style) → drying. The same cultivar is also often made as green tea without yellowing, so check the method as well as the name.",
+    "story": "Huangjinya is a light-sensitive yellow-leaf cultivar whose leaves are naturally golden, selected and spread in Zhejiang around the turn of the twenty-first century.",
+    "flavor": "The dry buds are a vivid golden yellow and the liquor a clear pale yellow. Gentle floral and fresh green notes lead into sweetness and umami standing in front, with little bitterness or astringency.",
+    "pairing": "Plain rice cakes, mild fruit and light cheesecake suit it. Its sweetness and umami layer over delicate desserts and the clean finish refreshes the palate. Avoid strongly spiced dishes, which bury the fine aroma.",
+    "brewTip": "Brew briefly in soft water at 80–85 °C to watch the golden buds open and keep the sweetness clear; boiling water can push bitterness forward.",
+    "keep": "Keep sealed, cool and dark, and consider refrigeration or freezing for longer storage. Fresh aroma is the point, so drink it within the harvest year, and check the pre-Qingming picking and cultivar marking when buying.",
+    "keywords": "Mingqian Huangjinya golden bud Zhejiang Yuyao yellow leaf cultivar umami"
+  },
+  "zh-CN": {
+    "name": "明前黄金芽",
+    "oneLine": "清明前采摘的黄金芽品种金黄嫩芽，苦味少，甘甜与鲜味清晰。",
+    "oxidation": "约10%",
+    "ratioNote": "150毫升配3克",
+    "rounds": "3~4泡",
+    "steepBasis": "80~85度，第一泡30秒，其后逐泡稍延长。",
+    "origin": "以浙江宁波余姚一带为中心产地，栽培已扩散至四明山麓等浙江多地。明前指清明前采摘的早春嫩芽。",
+    "process": "摊放 → 杀青 → 闷黄（黄茶制法）→ 干燥。同一品种也常不经闷黄按绿茶制作，购买时应同时确认制法。",
+    "story": "黄金芽是叶片先天呈金黄色的光照敏感型黄叶品种，20世纪末至21世纪初在浙江选育推广，是年轻的品种。",
+    "flavor": "干芽金黄鲜明，汤色清澈浅黄。淡雅花香与清新青香之后，甘甜与鲜味居前，苦涩较弱。",
+    "pairing": "适合清淡糕点、温和水果与轻芝士蛋糕。甘甜鲜味与精致甜点相合，干净回味可清口。重香料菜肴会掩盖细腻香气，应避免。",
+    "brewTip": "以80~85℃软水短泡，可看金黄嫩芽舒展并保持甘甜清晰；沸水易使苦味靠前。",
+    "keep": "密封、阴凉避光保存，长期保存可考虑冷藏冷冻。新鲜香气是关键，宜在采摘当年饮用，购买时请确认明前采摘与品种标示。",
+    "keywords": "明前黄金芽 黄金芽 浙江 余姚 黄叶品种 明前 鲜味"
+  },
+  "zh-TW": {
+    "name": "明前黃金芽",
+    "oneLine": "清明前採摘的黃金芽品種金黃嫩芽，苦味少，甘甜與鮮味清晰。",
+    "oxidation": "約10%",
+    "ratioNote": "150毫升配3克",
+    "rounds": "3~4泡",
+    "steepBasis": "80~85度，第一泡30秒，其後逐泡稍延長。",
+    "origin": "以浙江寧波余姚一帶為中心產地，栽培已擴散至四明山麓等浙江多地。明前指清明前採摘的早春嫩芽。",
+    "process": "攤放 → 殺青 → 悶黃（黃茶製法）→ 乾燥。同一品種也常不經悶黃按綠茶製作，購買時應同時確認製法。",
+    "story": "黃金芽是葉片先天呈金黃色的光照敏感型黃葉品種，20世紀末至21世紀初在浙江選育推廣，是年輕的品種。",
+    "flavor": "乾芽金黃鮮明，湯色清澈淺黃。淡雅花香與清新青香之後，甘甜與鮮味居前，苦澀較弱。",
+    "pairing": "適合清淡糕點、溫和水果與輕芝士蛋糕。甘甜鮮味與精緻甜點相合，乾淨回味可清口。重香料菜餚會掩蓋細膩香氣，應避免。",
+    "brewTip": "以80~85℃軟水短泡，可看金黃嫩芽舒展並保持甘甜清晰；沸水易使苦味靠前。",
+    "keep": "密封、陰涼避光保存，長期保存可考慮冷藏冷凍。新鮮香氣是關鍵，宜在採摘當年飲用，購買時請確認明前採摘與品種標示。",
+    "keywords": "明前黃金芽 黃金芽 浙江 余姚 黃葉品種 明前 鮮味"
+  },
+  "originCountryCode": "cn"
+}
+
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
 
@@ -50344,6 +50667,8 @@ window.TEAFaiData = (function () {
   "yellow-wenzhou-huangtang": "t-morning t-afternoon a-roast a-floral b-light k-sweet r-clean s-hot w-quick p-meal c-low m-calm",
   "yellow-wanxi-huangdacha": "t-morning t-afternoon a-roast b-full k-grain r-clean s-hot s-milk w-quick p-meal c-mid m-cozy",
   "yellow-yuanan-luyuan": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
+  "yellow-dawu-huangcha": "t-morning t-afternoon a-roast a-floral b-medium k-sweet r-clean s-hot w-quick p-meal c-mid m-calm",
+  "yellow-mingqian-huangjinya": "t-morning t-afternoon a-floral a-grass b-light k-sweet r-clean s-hot w-quick p-dessert c-mid m-refresh",
   "oolong-rougui": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-energy",
   "oolong-shuixian": "t-afternoon t-night a-roast a-floral b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "oolong-laocong-shuixian": "t-afternoon t-night a-roast a-floral a-herb b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
@@ -50472,7 +50797,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 544종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 547종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -50760,6 +51085,7 @@ window.TEAFaiData = (function () {
   "black-yinghong-9": {"f":"black-yinghong-9.svg","m":"exact"},
   "white-baijian": {"f":"white-baijian.svg","m":"exact"},
   "yellow-dayeqing": {"f":"yellow-dayeqing.svg","m":"exact"},
+  "yellow-zhaoqing": {"f":"yellow-zhaoqing.svg","m":"exact"},
   "yellow-haimagong": {"f":"yellow-haimagong.svg","m":"exact"},
   "yellow-pingjiang-yan": {"f":"yellow-pingjiang-yan.svg","m":"exact"},
   "yellow-yueyang-huangya": {"f":"yellow-yueyang-huangya.svg","m":"exact"},
@@ -50800,6 +51126,8 @@ window.TEAFaiData = (function () {
   "yellow-wenzhou-huangtang": {"f":"yellow-wenzhou-huangtang.svg","m":"exact"},
   "yellow-wanxi-huangdacha": {"f":"yellow-wanxi-huangdacha.svg","m":"exact"},
   "yellow-yuanan-luyuan": {"f":"yellow-yuanan-luyuan.svg","m":"exact"},
+  "yellow-dawu-huangcha": {"f":"yellow-dawu-huangcha.svg","m":"exact"},
+  "yellow-mingqian-huangjinya": {"f":"yellow-mingqian-huangjinya.svg","m":"exact"},
   "oolong-rougui": {"f":"oolong-rougui.svg","m":"exact"},
   "oolong-laocong-shuixian": {"f":"oolong-laocong-shuixian.svg","m":"exact"},
   "oolong-shuixian": {"f":"oolong-shuixian.svg","m":"exact"},
@@ -51031,6 +51359,24 @@ window.TEAFaiData = (function () {
     "ja": "マラウイ",
     "code": "mw"
   },
+  "yellow-dawu-huangcha": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "yellow-mingqian-huangjinya": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
   "black-java": {
     "ko": "인도네시아",
     "en": "Indonesia",
@@ -51050,6 +51396,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "yellow-dayeqing": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "yellow-zhaoqing": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
