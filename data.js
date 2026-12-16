@@ -24032,12 +24032,12 @@ window.TEAFaiData = (function () {
     {
       id: "dark-huazhuan",
       group: "dark",
-      alias: ["화전차", "안화 화전차", "꽃무늬 벽돌차", "호남 흑차"],
+      alias: ["화전차", "안화화전", "안화 화전차", "꽃무늬 벽돌차", "호남 흑차"],
       h: "花",
-      hz: "花磚",
-      hs: "花砖",
-      rom: "Huazhuan",
-      sub: "Huazhuan Patterned Brick Tea",
+      hz: "安化花磚",
+      hs: "安化花砖",
+      rom: "Anhua Huazhuan",
+      sub: "Anhua Huazhuan Patterned Brick Tea",
       t: 100,
       tr: "95~100℃",
       l: "5g",
@@ -24045,7 +24045,7 @@ window.TEAFaiData = (function () {
       s: [60, 45, 60],
       ox: 100,
       ko: [
-        "화전차",
+        "안화화전",
         "호남 안화의 무늬 벽돌차로, 벽면 무늬와 대추 같은 단맛, 두터운 바디가 특징인 흑차입니다.",
         "후발효",
         "200ml에 5g",
@@ -24058,10 +24058,10 @@ window.TEAFaiData = (function () {
         "구운 고기, 기름진 전, 짭짤한 간식과 잘 맞습니다. 진한 단맛이 기름기를 정리하고 구수함이 음식 풍미와 겹칩니다. 가벼운 과일 디저트 옆에서는 차가 앞서니 피하는 편이 좋습니다.",
         "벽돌을 잘게 떼어 끓는 물로 헹군 뒤 95~100℃에서 우리십시오. 속잎이 천천히 풀리며 단맛이 이어집니다.",
         "통풍이 잘되고 냄새가 없는 곳에 두십시오. 오래 두고 마실 수 있으나 습기를 먹으면 무늬와 향이 상하므로 피해야 합니다.",
-        "화전차 안화 흑차 벽돌차 무늬 호남"
+        "안화화전 화전차 안화 흑차 벽돌차 무늬 호남"
       ],
       en: [
-        "Huazhuan Patterned Brick Tea",
+        "Anhua Huazhuan Patterned Brick Tea",
         "The patterned brick tea of Anhua, Hunan — a dark tea with a patterned face, date-like sweetness and a thick body.",
         "Post-fermented",
         "5 g to 200 ml",
@@ -24077,7 +24077,7 @@ window.TEAFaiData = (function () {
         "huazhuan anhua dark brick tea hunan patterned"
       ],
       "zh-CN": [
-        "花砖",
+        "安化花砖",
         "湖南安化的花纹砖茶，砖面花纹、红枣般的甜味与厚重汤体是其特点。",
         "后发酵",
         "200毫升水配5克",
@@ -24093,7 +24093,7 @@ window.TEAFaiData = (function () {
         "花砖 安化 黑茶 砖茶 花纹 湖南"
       ],
       "zh-TW": [
-        "花磚",
+        "安化花磚",
         "湖南安化的花紋磚茶，磚面花紋、紅棗般的甜味與厚重湯體是其特點。",
         "後發酵",
         "200毫升水配5公克",
