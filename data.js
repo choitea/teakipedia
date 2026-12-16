@@ -50831,7 +50831,7 @@ window.TEAFaiData = (function () {
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
   "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
   "blend-peach-oolong": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Osmanthusblacktealeaves.jpg/960px-Osmanthusblacktealeaves.jpg","m":"similar","cr":"Badagnani","lic":"CC BY 3.0","lu":"https://creativecommons.org/licenses/by/3.0","pg":"https://commons.wikimedia.org/wiki/File:Osmanthusblacktealeaves.jpg"},
-  "blend-yuzu-puer": {"f":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nilgiritea.jpg/1280px-Nilgiritea.jpg","m":"similar","cr":"Badagnani","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Nilgiritea.jpg","z":1.5},
+  "blend-yuzu-puer": {"f":"blend-yuzu-puer.svg","m":"exact"},
   "blend-moroccan-mint": {"f":"blend-moroccan-mint.svg","m":"exact"},
   "blend-irish-breakfast": {"f":"blend-irish-breakfast.svg","m":"exact"},
   "green-chunseol": {"f":"green-chunseol.svg","m":"exact"},
