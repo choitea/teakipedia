@@ -50912,7 +50912,7 @@ window.TEAFaiData = (function () {
   "oolong-huangguanyin": {"f":"oolong-huangguanyin.svg","m":"exact"},
   "green-yuhua": {"f":"green-yuhua.svg","m":"exact"},
   "black-yinjunmei": {"f":"black-yinjunmei.svg","m":"exact"},
-  "green-bitan": {"f":"green-bitan.jpg","m":"family","cr":"Fumikas Sagisavas","lic":"CC0","lu":"https://creativecommons.org/publicdomain/zero/1.0","pg":"https://commons.wikimedia.org/wiki/File:Dried_jasmine_tea.jpg"},
+  "green-bitan": {"f":"green-bitan.svg","m":"exact"},
   "black-sylhet": {"f":"black-sylhet.svg","m":"exact"},
   "black-lahijan": {"f":"black-lahijan.svg","m":"exact"},
   "oolong-gaba": {"f":"oolong-gaba.svg","m":"exact"},
