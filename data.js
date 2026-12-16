@@ -51123,7 +51123,7 @@ window.TEAFaiData = (function () {
   "dark-sheqian": {"f":"dark-sheqian.svg","m":"exact"},
   "dark-bianzi": {"f":"dark-bianzi.svg","m":"exact"},
   "dark-bazi": {"f":"dark-bazi.svg","m":"exact"},
-  "dark-dahonggan": {"f":"dark-dahonggan.jpg","m":"similar","cr":"Fumikas Sagisavas","lic":"CC0","lu":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pg":"https://commons.wikimedia.org/wiki/File:Xiaoqinggan_tea_balls.jpg"},
+  "dark-dahonggan": {"f":"dark-dahonggan.svg","m":"exact"},
   "dark-jingua-gong": {"f":"dark-jingua-gong.svg","m":"exact"},
   "dark-suiyinzi": {"f":"dark-suiyinzi.svg","m":"exact"},
   "blend-bailanhua": {"f":"blend-bailanhua.jpg","m":"family","cr":"CommonsDara","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Magnolia-x-alba-blossoms.jpg"},
