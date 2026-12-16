@@ -50553,7 +50553,7 @@ window.TEAFaiData = (function () {
   "oolong-cuiyu": {"f":"oolong-cuiyu.svg","m":"exact"},
   "black-jinmaohou": {"f":"black-jinmaohou.svg","m":"exact"},
   "oolong-maoxie": {"f":"oolong-maoxie.svg","m":"exact"},
-  "oolong-yulan": {"f":"oolong-yulan.jpg","m":"family","cr":"Iateasquirrel","lic":"CC BY-SA 3.0","lu":"https://creativecommons.org/licenses/by-sa/3.0","pg":"https://commons.wikimedia.org/wiki/File:Jin_Fo_Oolong_tea_leaf.jpg"},
+  "oolong-yulan": {"f":"oolong-yulan.svg","m":"exact"},
   "black-new-vithanakande": {"f":"black-new-vithanakande.svg","m":"exact"},
   "black-bailin": {"f":"black-bailin.svg","m":"exact"},
   "oolong-huangguanyin": {"f":"oolong-huangguanyin.svg","m":"exact"},
