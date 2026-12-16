@@ -3697,7 +3697,7 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-pouchong",
       group: "oolong",
-      alias: ["포종차", "포종"],
+      alias: ["문산포종", "포종차", "포종"],
       h: "包",
       hz: "包種茶",
       hs: "包种茶",
@@ -3729,7 +3729,7 @@ window.TEAFaiData = (function () {
         ]
       },
       ko: {
-        name: "문산포종",
+        name: "포종 (문산)",
         oneLine: "산화 8~12%의 조형 청차로, 난초·치자를 닮은 꽃향과 맑은 단맛이 특징입니다.",
         oxidation: "8~12%",
         ratioNote: "150ml에 3g",
@@ -3788,6 +3788,7 @@ window.TEAFaiData = (function () {
   "hanja": "靑",
   "sub": "Qingxin Baozhong",
   "alias": [
+    "청심포종",
     "청심포종차",
     "청심 우롱 포종",
     "青心包種茶",
@@ -3837,7 +3838,7 @@ window.TEAFaiData = (function () {
     ]
   },
   "ko": {
-    "name": "청심포종",
+    "name": "포종 (청심)",
     "oneLine": "청심오룡 품종을 가볍게 산화시켜 조형으로 만든 대만 포종차로, 난초·치자를 닮은 맑은 꽃향이 특징입니다.",
     "oxidation": "8~12%",
     "ratioNote": "150ml에 3g",
