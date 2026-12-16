@@ -5152,6 +5152,22 @@ window.TEAFaiDataTur = (function () {
     "keep": "Kapalı, serin ve kuru yerde saklayın; kokusu kolay uçar. Kafein içerir: hassas kişiler, hamileler ve emzirenler uzmana danışmalıdır.",
     "keywords": "çay çiçeği kamelya kafein"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Qingxin Oolong çeşidinden Tayvan baozhong'u; hafif oksitlenmiş ve şerit hâlinde kıvrılmış, orkide ve gardenyayı andıran berrak çiçeksi aromayla.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Kuzey Tayvan'da Yeni Taipei'deki Pinglin çevresinde yoğunlaşır; yaklaşık 200–650 m'deki sıcak, nemli tepelerden Qingxin Oolong çeşidiyle yapılır.",
+    "process": "Güneşte ve iç mekânda soldurma ile çevirme yalnızca yaprak kenarlarını hafif oksitler; sonra yapraklar sabitlenir, top yerine şerit hâlinde kıvrılır ve kurutulur. Kokulandırılmamıştır, böylece yaprağın kendi çiçeksi aroması doğrudan görünür.",
+    "story": "Qingxin Oolong, Fujian'den geldi ve Tayvan çayının omurga çeşidi oldu. Adının, aromayı korumak için çayı kâğıda sarmaktan geldiği söylenen baozhong yöntemiyle Qingxin Baozhong olur. Wen Shan Baozhong ile aynı aileden, ancak bu ad aromanın ardındaki çeşidi vurgular.",
+    "flavor": "Önce orkide, gardenya ve beyaz çiçekler yükselir, ardından berrak tatlılık ve taze yeşil bitiş gelir. Likör şeffaf bal yeşilidir, burukluğu azdır.",
+    "pairing": "Buharda pişmiş beyaz balık, haşlanmış sebze ve sade hamur işleriyle iyi gider. Berrak çiçeksi aroma narin malzemeleri yükseltir ve hafif gövde yemeği asla ağırlaştırmaz.",
+    "brewTip": "80–85 °C'de kısa demleyin. Kaynar su burukluğu çiçeksi aromadan önce çıkarır, bu yüzden daha düşük sıcaklık daha iyidir.",
+    "keep": "Hafif oksidasyon aromayı oksijene ve ısıya duyarlı yapar. Kapalı olarak buzdolabında saklayın ve açtıktan sonra kısa sürede için.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Beyaz Şakayık'ın en iyi kalitesinin adı: açılmaya yeni başlayan tek küçük yaprağıyla iri, dolgun bir erken ilkbahar tomurcuğu.",

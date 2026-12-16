@@ -5168,6 +5168,22 @@ window.TEAFaiDataVi = (function () {
     "keep": "Bảo quản kín, mát và khô; hương dễ bay nên không để lâu. Có caffeine: người nhạy cảm, mang thai hoặc cho con bú nên hỏi chuyên gia.",
     "keywords": "hoa trà camellia caffeine"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong Đài Loan từ giống Qingxin Oolong, oxy hóa nhẹ và vo thành sợi, hương hoa trong trẻo như lan và dành dành.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Tập trung quanh Pinglin ở Tân Bắc, miền bắc Đài Loan, làm từ giống Qingxin Oolong ở đồi ấm ẩm khoảng 200–650 m.",
+    "process": "Héo nắng và héo trong nhà kèm đảo trộn chỉ oxy hóa nhẹ mép lá; sau đó lá được cố định, vo thành sợi thay vì viên tròn, rồi sấy khô. Không ướp hương, nên hương hoa tự nhiên của lá hiện ra trực tiếp.",
+    "story": "Qingxin Oolong đến từ Phúc Kiến và trở thành giống xương sống của trà Đài Loan. Bằng phương pháp baozhong — tên gọi được cho là từ việc gói trà trong giấy để giữ hương — nó trở thành Qingxin Baozhong. Cùng họ với Wen Shan Baozhong, nhưng tên này nhấn mạnh giống đứng sau hương thơm.",
+    "flavor": "Lan, dành dành và hoa trắng dâng lên trước, rồi vị ngọt trong và hậu vị xanh tươi. Nước trà xanh mật ong trong suốt, ít chát.",
+    "pairing": "Hợp với cá trắng hấp, rau chần và bánh đơn giản. Hương hoa trong trẻo nâng nguyên liệu tinh tế, thân nhẹ không làm nặng bữa ăn.",
+    "brewTip": "Pha ngắn ở 80–85 °C. Nước sôi kéo vị chát ra trước hương hoa, nên nhiệt độ thấp hơn tốt hơn.",
+    "keep": "Oxy hóa nhẹ khiến hương thơm nhạy với oxy và nhiệt. Bảo quản kín trong tủ lạnh và uống sớm sau khi mở.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mẫu Đơn Vương",
     "oneLine": "Tên gọi cho hạng cao nhất của Bạch Mẫu Đơn: búp đầu xuân lớn, mập với một lá nhỏ vừa bắt đầu mở.",
