@@ -3799,6 +3799,22 @@ window.TEAFaiDataIt = (function () {
     "keep": "Conservare chiuso, fresco e asciutto; il profumo svanisce facilmente. Contiene caffeina: persone sensibili, in gravidanza o allattamento consultino un professionista.",
     "keywords": "fiore di tè camellia caffeina"
   },
+  "oolong-qingxin-baozhong": {
+    "name": "Qingxin Baozhong",
+    "oneLine": "Baozhong taiwanese della cultivar Qingxin Oolong, leggermente ossidato e arrotolato a strisce, con floreali chiari di orchidea e gardenia.",
+    "oxidation": "8–12%",
+    "ratioNote": "3 g / 150 ml",
+    "rounds": "3–4",
+    "steepBasis": "85 °C, 60 s / 30 s / 50 s",
+    "origin": "Centrato su Pinglin, a New Taipei, nel nord di Taiwan, prodotto con la cultivar Qingxin Oolong di colline calde e umide a circa 200–650 m.",
+    "process": "L'appassimento al sole e in interno con rivoltamento ossida leggermente solo i bordi delle foglie; poi le foglie sono fissate, arrotolate a strisce invece che a palline, ed essiccate. Non profumato, così il floreale proprio della foglia si mostra direttamente.",
+    "story": "Il Qingxin Oolong, arrivato dal Fujian, è diventato la cultivar portante del tè taiwanese. Con il metodo baozhong — il cui nome verrebbe dall'avvolgere il tè nella carta per conservarne il profumo — diventa Qingxin Baozhong. Stessa famiglia del Wen Shan Baozhong, ma questo nome sottolinea la cultivar dietro l'aroma.",
+    "flavor": "Orchidea, gardenia e fiori bianchi salgono per primi, poi dolcezza chiara e un finale verde e fresco. Il liquore è verde miele trasparente, poco astringente.",
+    "pairing": "Si abbina a pesce bianco al vapore, verdure sbollentate e pasticceria semplice. Il floreale chiaro esalta ingredienti delicati e il corpo leggero non appesantisce mai il pasto.",
+    "brewTip": "Infondi brevemente a 80–85 °C. L'acqua bollente fa uscire l'astringenza prima del floreale, quindi una temperatura più bassa è meglio.",
+    "keep": "La leggera ossidazione rende l'aroma sensibile a ossigeno e calore. Conserva sigillato in frigorifero e bevi presto dopo l'apertura.",
+    "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶 청심포종"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Il nome del grado più fine della Peonia Bianca: una gemma grande e carnosa di inizio primavera con una fogliolina che comincia appena ad aprirsi.",
