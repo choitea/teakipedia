@@ -50616,7 +50616,7 @@ window.TEAFaiData = (function () {
   "black-huhong": {"f":"black-huhong.svg","m":"exact"},
   "black-shaanxi": {"f":"black-shaanxi.svg","m":"exact"},
   "black-yihong": {"f":"black-yihong.svg","m":"exact"},
-  "dark-nuomixiang": {"f":"dark-nuomixiang.jpg","m":"exact","cr":"Fumikas Sagisavas","lic":"CC0","lu":"http://creativecommons.org/publicdomain/zero/1.0/deed.en","pg":"https://commons.wikimedia.org/wiki/File:Glutinous_rice_fragrant_Pu%27er.jpg"},
+  "dark-nuomixiang": {"f":"dark-nuomixiang.svg","m":"exact"},
   "dark-laochatou": {"f":"dark-laochatou.svg","m":"exact"},
   "dark-huangpian": {"f":"dark-huangpian.svg","m":"exact"},
   "dark-xiaoqinggan": {"f":"dark-xiaoqinggan.svg","m":"exact"},
