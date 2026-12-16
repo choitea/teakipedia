@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 551종을 27개 언어로 수록
+   · 계열 9종 · 품종 555종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26593,6 +26593,9 @@ window.TEAFaiData = (function () {
     "oolong-dancong-dawuye": ["high", 35, 55],
     "oolong-dancong-guihua": ["mid", 25, 45],
     "oolong-dancong-huangzhi": ["high", 35, 55],
+    "oolong-dancong-moli": ["high", 35, 55],
+    "oolong-dancong-yangmei": ["high", 35, 55],
+    "oolong-dancong-huangcha": ["high", 35, 55],
     "oolong-dancong-milan": ["high", 35, 55],
     "oolong-dancong-rougui": ["high", 35, 55],
     "oolong-dancong-songzhong": ["high", 35, 55],
@@ -36030,6 +36033,342 @@ window.TEAFaiData = (function () {
       "brewTip": "95~100℃短泡多次，花香密度分明，餘韻清澈延續。",
       "keep": "花香是其弱點，應密封陰涼、分小包裝保存，趁香氣鮮活時飲用。",
       "keywords": "黃枝香 單叢 潮州 鳳凰 烏龍 梔子香"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "oolong-dancong-moli",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "茉",
+    "sub": "Moli Xiang Dancong",
+    "alias": ["말리향", "말리향 단총", "단총 (말리향)", "茉莉香", "모리샹 단총", "말리향단총", "자스민향 단총"],
+    "hz": "單叢 (茉莉香)",
+    "hs": "单丛 (茉莉香)",
+    "rom": "Moli Xiang Dancong",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "6g",
+    "water": "120ml",
+    "steeps": [
+      20,
+      15,
+      20
+    ],
+    "maxSteep": 9,
+    "oxidationValue": 40,
+    "traits": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+          "위조 → 요청으로 잎 가장자리의 산화를 유도 → 살청 → 유념 → 건조 → 가벼운 배화. 요청의 정도가 꽃향의 생성을, 배화의 선이 향의 보존을 가릅니다.",
+          "단일 나무 계통의 잎으로 만드는 봉황단총의 향형 중 하나로, 자스민꽃 향은 꽃을 섞은 것이 아니라 잎 자체에서 나옵니다."
+        ],
+      "en": [
+          "Withering → shaking to oxidise the leaf edges → fixing → rolling → drying → light roasting. The degree of shaking governs floral formation; the limit of roasting governs its preservation.",
+          "One aroma type of Phoenix dancong, made from single-bush lines; the jasmine scent comes from the leaf itself, never from added flowers."
+        ],
+      "zh-CN": [
+          "萎凋 → 摇青促使叶缘氧化 → 杀青 → 揉捻 → 干燥 → 轻焙火。摇青程度决定花香生成，焙火限度决定香气保存。",
+          "凤凰单丛香型之一，以单株品系茶叶制作，茉莉花香出自茶叶本身，并非掺花。"
+        ],
+      "zh-TW": [
+          "萎凋 → 搖菁促使葉緣氧化 → 殺菁 → 揉捻 → 乾燥 → 輕焙火。搖菁程度決定花香生成，焙火限度決定香氣保存。",
+          "鳳凰單叢香型之一，以單株品系茶葉製作，茉莉花香出自茶葉本身，並非摻花。"
+        ]
+    },
+    "ko": {
+      "name": "단총 (말리향)",
+      "oneLine": "꽃을 섞지 않아도 잎에서 자스민꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oxidation": "약 40%",
+      "ratioNote": "개완 120ml에 6g",
+      "rounds": "9회 안팎",
+      "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
+      "origin": "중국 광동성 조주 봉황산, 해발 600~1,200m. 오동산 일대 고지대 차가 높은 평가를 받습니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
+      "story": "봉황단총의 향형 하나. 찻잎 자체에서 자스민꽃을 닮은 향이 나서 붙은 이름으로, 꽃을 섞어 향을 입힌 차가 아닙니다.",
+      "flavor": "자스민꽃과 잘 익은 과일을 닮은 달콤한 향, 부드러운 단맛과 맑은 여운, 밝은 황금빛 수색입니다.",
+      "pairing": "가벼운 과일 디저트와 담백한 월병, 배·복숭아 같은 과일과 잘 어울립니다. 자스민꽃과 잘 익은 과일을 닮은 달콤한 향이 담백한 간식 곁에서 맑게 살아납니다. 향이 섬세해 강한 양념 음식과는 부딪히니 피하는 편이 좋습니다.",
+      "brewTip": "95~100℃에서 짧게 여러 번 우리시면 꽃향의 밀도가 또렷하고 여운이 맑게 이어집니다.",
+      "keep": "꽃향이 약점이므로 밀봉해 서늘하게 소분 보관하시고, 향이 살아 있을 때 드시는 것이 좋습니다.",
+      "keywords": "말리향 말리향 봉황단총 차오저우 우롱 자스민꽃향"
+    },
+    "en": {
+      "name": "Moli Xiang Dancong",
+      "oneLine": "A Phoenix dancong aroma type whose jasmine scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oxidation": "about 40%",
+      "ratioNote": "6 g in a 120 ml gaiwan",
+      "rounds": "around 9 infusions",
+      "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong, China, at 600–1,200 m; high-elevation tea around Wudong Mountain is rated most highly.",
+      "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
+      "story": "One of the dancong aroma types, named because the leaf itself smells like jasmine blossom — no flowers are added.",
+      "flavor": "Sweet jasmine and ripe-fruit notes, soft sweetness, a clean finish and a bright golden liquor.",
+      "pairing": "It pairs well with light fruit desserts, plain mooncakes and fruit such as pear and peach. The sweet jasmine and ripe-fruit notes come alive clearly beside plain snacks. The scent is delicate, so strong seasoning overwhelms it — better to keep them apart.",
+      "brewTip": "Short repeated infusions at 95–100 °C keep the floral density distinct and the finish clean.",
+      "keep": "The floral aroma is the weak point; keep sealed and cool in small lots and drink while the scent is alive.",
+      "keywords": "Moli Xiang dancong Phoenix oolong Chaozhou jasmine"
+    },
+    "zh-CN": {
+      "name": "单丛 (茉莉香)",
+      "oneLine": "不掺花、茉莉花香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oxidation": "约40%",
+      "ratioNote": "120毫升盖碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
+      "origin": "中国广东潮州凤凰山，海拔600~1200米，乌岽山一带高山茶评价最高。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
+      "story": "凤凰单丛香型之一，因茶叶本身带茉莉花（茉莉花）般的香气得名，并非掺花窨制。",
+      "flavor": "茉莉花与熟果般的甜香，甘甜柔和、余韵清澈，汤色明亮金黄。",
+      "pairing": "与清淡水果甜点、原味月饼和梨、桃等水果都很搭配。甜美的茉莉花与熟果气息在朴素小吃旁清晰活跃。香气细腻，浓重调味会压倒它——最好分开享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，余韵清澈延续。",
+      "keep": "花香是其弱点，应密封阴凉、分小包装保存，趁香气鲜活时饮用。",
+      "keywords": "茉莉花香 单丛 潮州 凤凰 乌龙 茉莉花香"
+    },
+    "zh-TW": {
+      "name": "單叢 (茉莉香)",
+      "oneLine": "不摻花、茉莉花香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oxidation": "約40%",
+      "ratioNote": "120毫升蓋碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
+      "origin": "中國廣東潮州鳳凰山，海拔600~1200米，烏崬山一帶高山茶評價最高。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
+      "story": "鳳凰單叢香型之一，因茶葉本身帶茉莉花（茉莉花）般的香氣得名，並非摻花窨製。",
+      "flavor": "茉莉花與熟果般的甜香，甘甜柔和、餘韻清澈，湯色明亮金黃。",
+      "pairing": "很適合搭配清淡的水果甜點、原味月餅和梨子、桃子等水果。甜美的茉莉花與熟果香在清淡小吃旁鮮明地活了起來。香氣細緻,強烈調味會壓過它——最好分開享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，餘韻清澈延續。",
+      "keep": "花香是其弱點，應密封陰涼、分小包裝保存，趁香氣鮮活時飲用。",
+      "keywords": "茉莉花香 單叢 潮州 鳳凰 烏龍 茉莉花香"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "oolong-dancong-yangmei",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "楊",
+    "sub": "Yangmei Xiang Dancong",
+    "alias": ["양매향", "양매향 단총", "단총 (양매향)", "楊梅香", "杨梅香", "양메이샹 단총", "양매향단총"],
+    "hz": "單叢 (楊梅香)",
+    "hs": "单丛 (杨梅香)",
+    "rom": "Yangmei Xiang Dancong",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "6g",
+    "water": "120ml",
+    "steeps": [
+      20,
+      15,
+      20
+    ],
+    "maxSteep": 9,
+    "oxidationValue": 40,
+    "traits": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+          "위조 → 요청으로 잎 가장자리의 산화를 유도 → 살청 → 유념 → 건조 → 가벼운 배화. 요청의 정도가 꽃향의 생성을, 배화의 선이 향의 보존을 가릅니다.",
+          "단일 나무 계통의 잎으로 만드는 봉황단총의 향형 중 하나로, 양매 향은 꽃을 섞은 것이 아니라 잎 자체에서 나옵니다."
+        ],
+      "en": [
+          "Withering → shaking to oxidise the leaf edges → fixing → rolling → drying → light roasting. The degree of shaking governs floral formation; the limit of roasting governs its preservation.",
+          "One aroma type of Phoenix dancong, made from single-bush lines; the bayberry scent comes from the leaf itself, never from added flowers."
+        ],
+      "zh-CN": [
+          "萎凋 → 摇青促使叶缘氧化 → 杀青 → 揉捻 → 干燥 → 轻焙火。摇青程度决定花香生成，焙火限度决定香气保存。",
+          "凤凰单丛香型之一，以单株品系茶叶制作，杨梅香出自茶叶本身，并非掺花。"
+        ],
+      "zh-TW": [
+          "萎凋 → 搖菁促使葉緣氧化 → 殺菁 → 揉捻 → 乾燥 → 輕焙火。搖菁程度決定花香生成，焙火限度決定香氣保存。",
+          "鳳凰單叢香型之一，以單株品系茶葉製作，楊梅香出自茶葉本身，並非摻花。"
+        ]
+    },
+    "ko": {
+      "name": "단총 (양매향)",
+      "oneLine": "꽃을 섞지 않아도 잎에서 양매 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oxidation": "약 40%",
+      "ratioNote": "개완 120ml에 6g",
+      "rounds": "9회 안팎",
+      "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
+      "origin": "중국 광동성 조주 봉황산, 해발 600~1,200m. 오동산 일대 고지대 차가 높은 평가를 받습니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
+      "story": "봉황단총의 향형 하나. 찻잎 자체에서 양매을 닮은 향이 나서 붙은 이름으로, 꽃을 섞어 향을 입힌 차가 아닙니다.",
+      "flavor": "양매과 잘 익은 과일을 닮은 달콤한 향, 부드러운 단맛과 맑은 여운, 밝은 황금빛 수색입니다.",
+      "pairing": "가벼운 과일 디저트와 담백한 월병, 배·복숭아 같은 과일과 잘 어울립니다. 양매과 잘 익은 과일을 닮은 달콤한 향이 담백한 간식 곁에서 맑게 살아납니다. 향이 섬세해 강한 양념 음식과는 부딪히니 피하는 편이 좋습니다.",
+      "brewTip": "95~100℃에서 짧게 여러 번 우리시면 꽃향의 밀도가 또렷하고 여운이 맑게 이어집니다.",
+      "keep": "꽃향이 약점이므로 밀봉해 서늘하게 소분 보관하시고, 향이 살아 있을 때 드시는 것이 좋습니다.",
+      "keywords": "양매향 양매향 봉황단총 차오저우 우롱 양매향"
+    },
+    "en": {
+      "name": "Yangmei Xiang Dancong",
+      "oneLine": "A Phoenix dancong aroma type whose bayberry scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oxidation": "about 40%",
+      "ratioNote": "6 g in a 120 ml gaiwan",
+      "rounds": "around 9 infusions",
+      "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong, China, at 600–1,200 m; high-elevation tea around Wudong Mountain is rated most highly.",
+      "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
+      "story": "One of the dancong aroma types, named because the leaf itself smells like bayberry blossom — no flowers are added.",
+      "flavor": "Sweet bayberry and ripe-fruit notes, soft sweetness, a clean finish and a bright golden liquor.",
+      "pairing": "It pairs well with light fruit desserts, plain mooncakes and fruit such as pear and peach. The sweet bayberry and ripe-fruit notes come alive clearly beside plain snacks. The scent is delicate, so strong seasoning overwhelms it — better to keep them apart.",
+      "brewTip": "Short repeated infusions at 95–100 °C keep the floral density distinct and the finish clean.",
+      "keep": "The floral aroma is the weak point; keep sealed and cool in small lots and drink while the scent is alive.",
+      "keywords": "Yangmei Xiang dancong Phoenix oolong Chaozhou bayberry"
+    },
+    "zh-CN": {
+      "name": "单丛 (杨梅香)",
+      "oneLine": "不掺花、杨梅香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oxidation": "约40%",
+      "ratioNote": "120毫升盖碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
+      "origin": "中国广东潮州凤凰山，海拔600~1200米，乌岽山一带高山茶评价最高。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
+      "story": "凤凰单丛香型之一，因茶叶本身带杨梅（杨梅）般的香气得名，并非掺花窨制。",
+      "flavor": "杨梅与熟果般的甜香，甘甜柔和、余韵清澈，汤色明亮金黄。",
+      "pairing": "与清淡水果甜点、原味月饼和梨、桃等水果都很搭配。甜美的杨梅与熟果气息在朴素小吃旁清晰活跃。香气细腻，浓重调味会压倒它——最好分开享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，余韵清澈延续。",
+      "keep": "花香是其弱点，应密封阴凉、分小包装保存，趁香气鲜活时饮用。",
+      "keywords": "杨梅香 单丛 潮州 凤凰 乌龙 杨梅香"
+    },
+    "zh-TW": {
+      "name": "單叢 (楊梅香)",
+      "oneLine": "不摻花、楊梅香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oxidation": "約40%",
+      "ratioNote": "120毫升蓋碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
+      "origin": "中國廣東潮州鳳凰山，海拔600~1200米，烏崬山一帶高山茶評價最高。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
+      "story": "鳳凰單叢香型之一，因茶葉本身帶楊梅（楊梅）般的香氣得名，並非摻花窨製。",
+      "flavor": "楊梅與熟果般的甜香，甘甜柔和、餘韻清澈，湯色明亮金黃。",
+      "pairing": "很適合搭配清淡的水果甜點、原味月餅和梨子、桃子等水果。甜美的楊梅與熟果香在清淡小吃旁鮮明地活了起來。香氣細緻,強烈調味會壓過它——最好分開享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，餘韻清澈延續。",
+      "keep": "花香是其弱點，應密封陰涼、分小包裝保存，趁香氣鮮活時飲用。",
+      "keywords": "楊梅香 單叢 潮州 鳳凰 烏龍 楊梅香"
+    },
+    "originCountryCode": "cn"
+  },
+  {
+    "id": "oolong-dancong-huangcha",
+    "group": "oolong",
+    "kind": "tea",
+    "hanja": "黃",
+    "sub": "Huangcha Xiang Dancong",
+    "alias": ["황차향", "황차향 단총", "단총 (황차향)", "黃茶香", "黄茶香", "황차샹 단총", "황차향단총"],
+    "hz": "單叢 (黃茶香)",
+    "hs": "单丛 (黄茶香)",
+    "rom": "Huangcha Xiang Dancong",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "6g",
+    "water": "120ml",
+    "steeps": [
+      20,
+      15,
+      20
+    ],
+    "maxSteep": 9,
+    "oxidationValue": 40,
+    "traits": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "originCountry": {
+      "ko": "중국",
+      "en": "China",
+      "zh-CN": "中国",
+      "zh-TW": "中國"
+    },
+    "x": {
+      "ko": [
+          "위조 → 요청으로 잎 가장자리의 산화를 유도 → 살청 → 유념 → 건조 → 가벼운 배화. 요청의 정도가 꽃향의 생성을, 배화의 선이 향의 보존을 가릅니다.",
+          "단일 나무 계통의 잎으로 만드는 봉황단총의 향형 중 하나로, 황차 향은 꽃을 섞은 것이 아니라 잎 자체에서 나옵니다."
+        ],
+      "en": [
+          "Withering → shaking to oxidise the leaf edges → fixing → rolling → drying → light roasting. The degree of shaking governs floral formation; the limit of roasting governs its preservation.",
+          "One aroma type of Phoenix dancong, made from single-bush lines; the yellow tea scent comes from the leaf itself, never from added flowers."
+        ],
+      "zh-CN": [
+          "萎凋 → 摇青促使叶缘氧化 → 杀青 → 揉捻 → 干燥 → 轻焙火。摇青程度决定花香生成，焙火限度决定香气保存。",
+          "凤凰单丛香型之一，以单株品系茶叶制作，黄茶香出自茶叶本身，并非掺花。"
+        ],
+      "zh-TW": [
+          "萎凋 → 搖菁促使葉緣氧化 → 殺菁 → 揉捻 → 乾燥 → 輕焙火。搖菁程度決定花香生成，焙火限度決定香氣保存。",
+          "鳳凰單叢香型之一，以單株品系茶葉製作，黃茶香出自茶葉本身，並非摻花。"
+        ]
+    },
+    "ko": {
+      "name": "단총 (황차향)",
+      "oneLine": "꽃을 섞지 않아도 잎에서 황차 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oxidation": "약 40%",
+      "ratioNote": "개완 120ml에 6g",
+      "rounds": "9회 안팎",
+      "steepBasis": "95도에서 20초, 2포 15초, 3포 20초. 이후 5초씩 늘립니다.",
+      "origin": "중국 광동성 조주 봉황산, 해발 600~1,200m. 오동산 일대 고지대 차가 높은 평가를 받습니다.",
+      "process": "위조 → 요청 → 살청 → 유념 → 건조 → 가벼운 배화.",
+      "story": "봉황단총의 향형 하나. 찻잎 자체에서 황차을 닮은 향이 나서 붙은 이름으로, 꽃을 섞어 향을 입힌 차가 아닙니다.",
+      "flavor": "황차과 잘 익은 과일을 닮은 달콤한 향, 부드러운 단맛과 맑은 여운, 밝은 황금빛 수색입니다.",
+      "pairing": "가벼운 과일 디저트와 담백한 월병, 배·복숭아 같은 과일과 잘 어울립니다. 황차과 잘 익은 과일을 닮은 달콤한 향이 담백한 간식 곁에서 맑게 살아납니다. 향이 섬세해 강한 양념 음식과는 부딪히니 피하는 편이 좋습니다.",
+      "brewTip": "95~100℃에서 짧게 여러 번 우리시면 꽃향의 밀도가 또렷하고 여운이 맑게 이어집니다.",
+      "keep": "꽃향이 약점이므로 밀봉해 서늘하게 소분 보관하시고, 향이 살아 있을 때 드시는 것이 좋습니다.",
+      "keywords": "황차향 황차향 봉황단총 차오저우 우롱 황차향"
+    },
+    "en": {
+      "name": "Huangcha Xiang Dancong",
+      "oneLine": "A Phoenix dancong aroma type whose yellow tea scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oxidation": "about 40%",
+      "ratioNote": "6 g in a 120 ml gaiwan",
+      "rounds": "around 9 infusions",
+      "steepBasis": "95 °C: 20 seconds, then 15, then 20; add 5 seconds after that.",
+      "origin": "Phoenix Mountain, Chaozhou, Guangdong, China, at 600–1,200 m; high-elevation tea around Wudong Mountain is rated most highly.",
+      "process": "Withered, shaken, fired, rolled, dried, lightly baked.",
+      "story": "One of the dancong aroma types, named because the leaf itself smells like yellow tea blossom — no flowers are added.",
+      "flavor": "Sweet yellow tea and ripe-fruit notes, soft sweetness, a clean finish and a bright golden liquor.",
+      "pairing": "It pairs well with light fruit desserts, plain mooncakes and fruit such as pear and peach. The sweet yellow tea and ripe-fruit notes come alive clearly beside plain snacks. The scent is delicate, so strong seasoning overwhelms it — better to keep them apart.",
+      "brewTip": "Short repeated infusions at 95–100 °C keep the floral density distinct and the finish clean.",
+      "keep": "The floral aroma is the weak point; keep sealed and cool in small lots and drink while the scent is alive.",
+      "keywords": "Huangcha Xiang dancong Phoenix oolong Chaozhou yellow tea"
+    },
+    "zh-CN": {
+      "name": "单丛 (黄茶香)",
+      "oneLine": "不掺花、黄茶香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oxidation": "约40%",
+      "ratioNote": "120毫升盖碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其后每泡加5秒。",
+      "origin": "中国广东潮州凤凰山，海拔600~1200米，乌岽山一带高山茶评价最高。",
+      "process": "萎凋 → 摇青 → 炒青 → 揉捻 → 干燥 → 轻焙火。",
+      "story": "凤凰单丛香型之一，因茶叶本身带黄茶（黄茶）般的香气得名，并非掺花窨制。",
+      "flavor": "黄茶与熟果般的甜香，甘甜柔和、余韵清澈，汤色明亮金黄。",
+      "pairing": "与清淡水果甜点、原味月饼和梨、桃等水果都很搭配。甜美的黄茶与熟果气息在朴素小吃旁清晰活跃。香气细腻，浓重调味会压倒它——最好分开享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，余韵清澈延续。",
+      "keep": "花香是其弱点，应密封阴凉、分小包装保存，趁香气鲜活时饮用。",
+      "keywords": "黄茶香 单丛 潮州 凤凰 乌龙 黄茶香"
+    },
+    "zh-TW": {
+      "name": "單叢 (黃茶香)",
+      "oneLine": "不摻花、黃茶香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oxidation": "約40%",
+      "ratioNote": "120毫升蓋碗配6克",
+      "rounds": "9泡左右",
+      "steepBasis": "95度泡20秒，第二泡15秒，第三泡20秒，其後每泡加5秒。",
+      "origin": "中國廣東潮州鳳凰山，海拔600~1200米，烏崬山一帶高山茶評價最高。",
+      "process": "萎凋 → 搖青 → 炒青 → 揉捻 → 乾燥 → 輕焙火。",
+      "story": "鳳凰單叢香型之一，因茶葉本身帶黃茶（黃茶）般的香氣得名，並非摻花窨製。",
+      "flavor": "黃茶與熟果般的甜香，甘甜柔和、餘韻清澈，湯色明亮金黃。",
+      "pairing": "很適合搭配清淡的水果甜點、原味月餅和梨子、桃子等水果。甜美的黃茶與熟果香在清淡小吃旁鮮明地活了起來。香氣細緻,強烈調味會壓過它——最好分開享用。",
+      "brewTip": "95~100℃短泡多次，花香密度分明，餘韻清澈延續。",
+      "keep": "花香是其弱點，應密封陰涼、分小包裝保存，趁香氣鮮活時飲用。",
+      "keywords": "黃茶香 單叢 潮州 鳳凰 烏龍 黃茶香"
     },
     "originCountryCode": "cn"
   },
@@ -51328,6 +51667,9 @@ window.TEAFaiData = (function () {
     "black-hongyun": "t-morning t-afternoon a-fruit a-floral b-full k-sweet r-clean s-hot s-milk w-quick p-meal c-high m-energy",
     "black-ziya": "t-afternoon a-herb a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-solo c-mid m-calm",
     "oolong-dancong-huangzhi": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "oolong-dancong-moli": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "oolong-dancong-yangmei": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
+    "oolong-dancong-huangcha": "t-afternoon t-night a-floral a-fruit b-medium k-sweet r-clean s-hot w-gongfu p-dessert c-high m-refresh",
     "oolong-dancong-xingren": "t-afternoon t-night a-roast b-medium k-sweet r-clean s-hot w-gongfu p-solo c-mid m-cozy",
     "oolong-dancong-rougui": "t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
     "oolong-dancong-guihua": "t-afternoon a-floral a-fruit b-light k-sweet r-clean s-hot w-gongfu p-dessert c-mid m-refresh",
@@ -51511,7 +51853,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 551종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 555종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51898,6 +52240,9 @@ window.TEAFaiData = (function () {
   "oolong-yunnan": {"f":"oolong-yunnan.svg","m":"exact"},
   "oolong-darjeeling": {"f":"oolong-darjeeling.svg","m":"exact"},
   "oolong-dancong-huangzhi": {"f":"oolong-dancong-huangzhi.svg","m":"exact"},
+  "oolong-dancong-moli": {"f":"oolong-dancong-moli.svg","m":"exact"},
+  "oolong-dancong-yangmei": {"f":"oolong-dancong-yangmei.svg","m":"exact"},
+  "oolong-dancong-huangcha": {"f":"oolong-dancong-huangcha.svg","m":"exact"},
   "oolong-dancong-xingren": {"f":"oolong-dancong-xingren.svg","m":"exact"},
   "oolong-dancong-rougui": {"f":"oolong-dancong-rougui.svg","m":"exact"},
   "oolong-dancong-guihua": {"f":"oolong-dancong-guihua.svg","m":"exact"},
