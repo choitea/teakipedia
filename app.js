@@ -6905,15 +6905,16 @@
       if (q.bankKey && typeof q.bankIx === "number") {
         var arr = recent.bank[q.bankKey] || (recent.bank[q.bankKey] = []);
         arr.push(q.bankIx);
-        /* 최근 8개까지 피하면 같은 문제가 연달아 나오지 않습니다 */
-        if (arr.length > 8) arr.splice(0, arr.length - 8);
+        /* 최근 16개까지 피하면 같은 문제가 연달아 나오지 않습니다 */
+        if (arr.length > 16) arr.splice(0, arr.length - 16);
       }
       if (q.teaId && recent.teas.indexOf(q.teaId) < 0) recent.teas.push(q.teaId);
       if (q.termId && recent.terms.indexOf(q.termId) < 0) recent.terms.push(q.termId);
     });
-    /* 품종이 515종으로 늘어 최근 회피 범위도 넓힙니다 */
-    if (recent.teas.length > 120) recent.teas.splice(0, recent.teas.length - 120);
-    if (recent.terms.length > 60) recent.terms.splice(0, recent.terms.length - 60);
+    /* 2026-12-17 CHOI: 차종이 552종으로 늘어난 만큼 문제은행 후보와
+       최근 회피 범위도 함께 넓혀 같은 문제가 늦게 반복되게 합니다. */
+    if (recent.teas.length > 240) recent.teas.splice(0, recent.teas.length - 240);
+    if (recent.terms.length > 120) recent.terms.splice(0, recent.terms.length - 120);
     try { localStorage.setItem(EXAM_RECENT_KEY, JSON.stringify(recent)); } catch (e) { /* 무시 */ }
   }
 
@@ -6936,8 +6937,10 @@
 
   function buildExam() {
     /* 2026-12-16 CHOI: 퀴즈 문제는 고정 문제은행이 아니라 잎차 전체
-       데이터에서 도출합니다. 무카페인(121종)을 뺀 잎차·기타 426종이
-       모든 문제의 후보이며, 새 차종이 추가되면 자동으로 후보에 들어갑니다. */
+       데이터에서 도출합니다. 무카페인(121종)을 뺀 잎차·기타 431종이
+       모든 문제의 후보이며, 새 차종이 추가되면 자동으로 후보에 들어갑니다.
+       2026-12-17에는 우리기 포인트·향미 읽을거리·대표 설명·분류 판별
+       유형을 더해 같은 차종에서도 만들 수 있는 문항 수를 늘렸습니다. */
     var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1, etc: 1 };
     var teas = D.teas.filter(function (x) { return EXAM_LEAF[x.group]; });
     var qs = [];
@@ -7060,6 +7063,11 @@
       var rd = readingExact(x);
       return examPickSentence(x, [rd && rd.history, x.story, rd && rd.story], null) ||
         examPickClause(x, [rd && rd.history, x.story, rd && rd.story, x.oneLine], null);
+    }
+    function examSensoryVal(x) {
+      var rd = readingExact(x);
+      return examPickSentence(x, [rd && rd.sensory, x.flavor], null) ||
+        examPickClause(x, [rd && rd.sensory, x.flavor], null);
     }
     /* 이름 유래 문장이 없는 차는 원산지 언어 표기(한자·원어 이름)로 출제합니다.
        제시한 이름과 같은 표기는 정답이 될 수 없습니다. */
@@ -7215,10 +7223,14 @@
     if (!extractQ(1, "exam.qStory", examHistoryVal)) fieldQ(1, "exam.qStory", "story");
     /* ③ 이름의 유래 — 모든 잎차의 이름 유래 문장·원산지 표기에서 추출 */
     if (!extractQ(2, "exam.qNameOrigin", examNameVal, "exam.qNameNotation")) fieldQ(2, "exam.qNameOrigin", "story");
-    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심과 우림 온도·시간을 번갈아.
-       온도·시간 오답은 정답과 가까운 수치로 만듭니다. */
-    if (Math.random() < 0.5) {
+    /* ④ 제다 핵심·우리기 포인트 — 제다 핵심, 우리기 포인트,
+       우림 온도·시간을 번갈아 냅니다. 온도·시간 오답은 정답과
+       가까운 수치로 만듭니다. */
+    var cat4Roll = Math.random();
+    if (cat4Roll < 1 / 3) {
       fieldQ(3, "exam.qProcess", "process");
+    } else if (cat4Roll < 2 / 3) {
+      if (!fieldQ(3, "exam.qBrewTip", "brewTip")) fieldQ(3, "exam.qProcess", "process");
     } else {
       var tea4 = freshTea();
       if (tea4 && tea4.tempRange && tea4.steeps && tea4.steeps.length) {
@@ -7246,8 +7258,10 @@
         fieldQ(3, "exam.qProcess", "process");
       }
     }
-    /* ⑤ 향미와 감각 */
-    fieldQ(4, "exam.qFlavor", "flavor");
+    /* ⑤ 향미와 감각 — 향미 필드와 읽을거리의 감각 섹션을 번갈아 냅니다 */
+    if (Math.random() < 0.5 || !extractQ(4, "exam.qFlavor", examSensoryVal)) {
+      fieldQ(4, "exam.qFlavor", "flavor");
+    }
     /* ⑥ 성분과 화학·카페인 — 오답은 정답과 가까운 수치 범위 */
     var tea6 = freshTea();
     if (tea6 && tea6.caffeine) {
@@ -7329,14 +7343,83 @@
       }
     })();
     /* ⑨⑩ 차 상식 — 고정 문제은행이 아니라 잎차 전체 데이터의
-       분류·원산지·보관·우리기 필드에서 도출해 서로 다른 유형으로 두 문제 */
+       분류·원산지·보관·우리기·대표 설명에서 도출해 서로 다른 유형으로
+       두 문제를 냅니다. 분류 판별 유형까지 더해 문항 후보를 넓혔습니다. */
     function dataBasicsQ(catIx, excludeType) {
-      var types = examShuffle(["group", "country", "keep", "brewTip"])
+      var types = examShuffle(["group", "country", "keep", "brewTip", "desc", "outlier", "sameGroup"])
         .filter(function (tp) { return tp !== excludeType; });
       for (var ti2 = 0; ti2 < types.length; ti2++) {
         var type = types[ti2];
         if (type === "keep" || type === "brewTip") {
           if (fieldQ(catIx, type === "keep" ? "exam.qKeep" : "exam.qBrewTip", type)) return type;
+          continue;
+        }
+        if (type === "desc" || type === "outlier" || type === "sameGroup") {
+          var namePool = examShuffle(teas.filter(function (x) { return !used[x.id]; }));
+          namePool.sort(function (a, b) {
+            var ra = recent.teas.indexOf(a.id) < 0 ? 0 : 1;
+            var rb = recent.teas.indexOf(b.id) < 0 ? 0 : 1;
+            return ra - rb;
+          });
+          for (var ni = 0; ni < namePool.length; ni++) {
+            var teaN = namePool[ni];
+            var groupName = teaN.groupName || "";
+            /* 차 이름에 분류명이 들어가면 분류 판별 정답이 드러나므로 제외합니다 */
+            if (!groupName || teaN.name.indexOf(groupName) >= 0) continue;
+            var same = teas.filter(function (x) {
+              return x.id !== teaN.id && x.group === teaN.group &&
+                x.name.indexOf(groupName) < 0;
+            });
+            var other = teas.filter(function (x) {
+              return x.id !== teaN.id && x.group !== teaN.group &&
+                x.name.indexOf(groupName) < 0;
+            });
+            if (type === "desc") {
+              if (!teaN.oneLine || examMentionsName(teaN.oneLine, teaNames(teaN))) continue;
+              var descDistractors = examSample(
+                same.length >= 3 ? same : teas.filter(function (x) { return x.id !== teaN.id; }), 3)
+                .map(function (x) { return x.name; });
+              if (descDistractors.length < 3 || descDistractors.indexOf(teaN.name) >= 0) continue;
+              var madeDesc = examChoices(teaN.name, descDistractors);
+              used[teaN.id] = 1;
+              qs.push({ cat: EXAM_CATS[catIx], stem: t("exam.qDesc"), body: teaN.oneLine,
+                choices: madeDesc.choices, answer: madeDesc.answer,
+                explain: teaN.oneLine, teaId: teaN.id });
+              return type;
+            }
+            if (type === "outlier") {
+              var targetGroups = D.groups.filter(function (g) {
+                return EXAM_LEAF[g.id] && g.id !== teaN.group && g.name &&
+                  teaN.name.indexOf(g.name) < 0;
+              });
+              if (!targetGroups.length) continue;
+              var targetGroup = examSample(targetGroups, 1)[0];
+              var targetTeas = teas.filter(function (x) {
+                return x.group === targetGroup.id &&
+                  x.name.indexOf(targetGroup.name) < 0;
+              });
+              if (targetTeas.length < 3) continue;
+              var outlierChoices = examSample(targetTeas, 3).map(function (x) { return x.name; });
+              var madeOutlier = examChoices(teaN.name, outlierChoices);
+              used[teaN.id] = 1;
+              qs.push({ cat: EXAM_CATS[catIx],
+                stem: t("exam.qOutlier", { group: targetGroup.name }),
+                choices: madeOutlier.choices, answer: madeOutlier.answer,
+                explain: teaN.oneLine, teaId: teaN.id });
+              return type;
+            }
+            if (!same.length || other.length < 3) continue;
+            var sameChoice = examSample(same, 1)[0];
+            var otherChoices = examSample(other, 3).map(function (x) { return x.name; });
+            var madeSame = examChoices(sameChoice.name, otherChoices);
+            used[teaN.id] = 1;
+            used[sameChoice.id] = 1;
+            qs.push({ cat: EXAM_CATS[catIx],
+              stem: t("exam.qSameGroup", { name: teaN.name }),
+              choices: madeSame.choices, answer: madeSame.answer,
+              explain: sameChoice.oneLine, teaId: teaN.id });
+            return type;
+          }
           continue;
         }
         var pool = examShuffle(teas.filter(function (x) { return !used[x.id]; }));
