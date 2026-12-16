@@ -2208,7 +2208,7 @@ window.TEAFaiDataNl = (function () {
     "keep": "Verzegeld en droog."
   },
   "blend-moroccan-mint": {
-    "name": "Maghrebijnse muntthee",
+    "name": "Maghreb (Marokkaanse munt)",
     "oneLine": "De muntthee van de Maghreb, Chinees buskruit gegoten van een hoogte met verse munt en suiker koele munt over diepe zoetheid, verfrissend zelfs warm.",
     "oxidation": "ongeveer 5% (groene base)",
     "ratioNote": "4 g op 200 ml; een handvol munt en suiker naar smaak",
