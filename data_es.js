@@ -910,7 +910,7 @@ window.TEAFaiDataEs = (function () {
     "keywords": "Yu'an Luyuan Hubei té amarillo té de templo"
   },
   "blend-moroccan-mint": {
-    "name": "Té de menta magrebí",
+    "name": "Magreb (menta marroquí)",
     "oneLine": "El té de menta del Magreb, gunpowder chino vertido desde lo alto con menta fresca y azúcar: menta fresca sobre un dulzor profundo, refrescante incluso caliente.",
     "oxidation": "about 5% (green base)",
     "ratioNote": "4 g para 200 ml; un puñado de menta y azúcar al gusto",
