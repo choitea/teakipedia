@@ -2942,8 +2942,30 @@
       { id: "black-dimbula", reason: "rel.ingredient" },
       { id: "blend-englishbreakfast", reason: "rel.family" }
     ],
+    /* 조경 황차 — 같은 광동 황차 대엽청, 대표 황차 군산은침·몽정황아·곽산황아 */
+    "yellow-zhaoqing": [
+      { id: "yellow-dayeqing", reason: "rel.origin" },
+      { id: "yellow-junshan", reason: "rel.family" },
+      { id: "yellow-mengding", reason: "rel.family" },
+      { id: "yellow-huoshan", reason: "rel.family" }
+    ],
+    /* 대오 황차 — 같은 호북 황차 원안녹원, 대별산 성엽 황차 환서황대·곽산황아, 대엽 황차 대엽청 */
+    "yellow-dawu-huangcha": [
+      { id: "yellow-yuanan-luyuan", reason: "rel.origin", label: "같은 호북 황차" },
+      { id: "yellow-wanxi-huangdacha", reason: "rel.origin", label: "같은 대별산 성엽 황차" },
+      { id: "yellow-huoshan", reason: "rel.origin", label: "같은 대별산 황차" },
+      { id: "yellow-dayeqing", reason: "rel.family", label: "같은 대엽 황차" }
+    ],
     /* 십전대보탕 — 열 가지 재료 중 황기 */
-    "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }]
+    "herb-sipjeondaebotang": [{ id: "herb-astragalus", reason: "rel.ingredient" }],
+    /* 명전황금아 — 같은 황엽 품종 중황 1호, 절강 연한 잎 품종 안지백차,
+       대표 황아차 몽정황아·군산은침 */
+    "yellow-mingqian-huangjinya": [
+      { id: "yellow-zhonghuang-1", reason: "rel.family" },
+      { id: "green-anji-baipian", reason: "rel.family" },
+      { id: "yellow-mengding", reason: "rel.family" },
+      { id: "yellow-junshan", reason: "rel.family" }
+    ]
   };
   var REL_GENERIC = {
     "홍차": 1, "녹차": 1, "우롱차": 1, "백차": 1, "황차": 1, "흑차": 1, "보이차": 1,
