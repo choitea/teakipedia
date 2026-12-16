@@ -3727,7 +3727,7 @@
           ctx.font = "700 34px " + fontStack;
           ctx.textAlign = "center";
           ctx.fillText(radarLabel(group), px + panelW / 2, y + 52);
-          var cx = px + panelW / 2, cy = y + 272, r = 128;
+          var cx = px + panelW / 2, cy = y + 272, r = 104;
           var pt = function (i, v) {
             var ang = (-90 + i * 60) * Math.PI / 180;
             return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
@@ -3779,11 +3779,21 @@
             else if (vertex[0] > cx) { lp = [vertex[0] + 12, vertex[1] + 10]; anchor = "left"; }
             else { lp = [vertex[0] - 12, vertex[1] + 10]; anchor = "right"; }
             var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
-            var label = radarLabel(a) + " " + vLabel;
-            ctx.font = "400 27px " + fontStack;
+            var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
+            var available = (i === 0 || i === 3) ? panelW - 28 : panelW / 2 - 108;
+            var fontSize = radarFontSize(lines, available, 27, 18);
+            ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
+            /* 실제 글꼴 폭으로도 한 번 더 맞춰 옆 패널을 침범하지 않게 합니다. */
+            while (fontSize > 16 && Math.max.apply(null, lines.map(function (line) { return ctx.measureText(line).width; })) > available) {
+              fontSize -= 1;
+              ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
+            }
             ctx.fillStyle = inkSoft;
             ctx.textAlign = anchor;
-            ctx.fillText(label, lp[0], lp[1]);
+            lines.forEach(function (line, li) {
+              var ly = lp[1] + (lines.length > 1 ? (li - 0.5) * fontSize * 1.16 : 0);
+              ctx.fillText(line, lp[0], ly);
+            });
           });
         });
         y += panelH + 16;
@@ -4824,6 +4834,33 @@
       sweet: 8, tangy: 9, refreshing: 10, bitter: 11, nutty: 12, umami: 13 };
     return idx[x.id] != null ? radarText(idx[x.id]) : (lang === "ko" ? x.ko : x.en);
   }
+  /* 외국어 항목명이 길면 두 줄로 나누고, 표를 덮지 않게 글자를 줄입니다. */
+  function radarLabelLines(label) {
+    var text = String(label || "");
+    if (text.length <= 9 || text.indexOf(" ") < 0) return [text];
+    var words = text.split(/\s+/), best = null;
+    for (var i = 1; i < words.length; i++) {
+      var a = words.slice(0, i).join(" "), b = words.slice(i).join(" ");
+      var score = Math.max(a.length, b.length);
+      if (!best || score < best.score) best = { score: score, lines: [a, b] };
+    }
+    return best ? best.lines : [text];
+  }
+  function radarTextUnits(text) {
+    var units = 0;
+    String(text || "").split("").forEach(function (ch) {
+      var c = ch.charCodeAt(0);
+      if (ch === " ") units += 0.32;
+      else if (c >= 0x1100 && (c <= 0x11ff || (c >= 0x2e80 && c <= 0xa4cf) || (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff))) units += 1;
+      else if (c >= 0x0900 && c <= 0x0e7f) units += 0.72;
+      else units += 0.58;
+    });
+    return units;
+  }
+  function radarFontSize(lines, available, maxSize, minSize) {
+    var widest = Math.max.apply(null, lines.map(radarTextUnits).concat([1]));
+    return Math.max(minSize, Math.min(maxSize, available / widest));
+  }
   function normRadar(scores, flavors) {
     var out = {};
     RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
@@ -4859,8 +4896,8 @@
     return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
   }
   function radarSvg(group, scores, editable) {
-    var cx = 120, cy = 100, r = 55, html = "";
-    html += '<svg class="flavor-radar-svg" viewBox="0 0 240 200" role="img" aria-label="' + esc(radarLabel(group)) + '">';
+    var cx = 140, cy = 100, r = 50, html = "";
+    html += '<svg class="flavor-radar-svg" viewBox="0 0 280 200" role="img" aria-label="' + esc(radarLabel(group)) + '">';
     for (var step = 5; step >= 1; step--) {
       var pts = group.axes.map(function (_, i) {
         return radarPoint(cx, cy, r, i, step).map(function (n) { return n.toFixed(1); }).join(",");
@@ -4885,8 +4922,15 @@
       else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
       else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
       var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
-      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) + '" text-anchor="' + anchor + '" dominant-baseline="middle">' +
-        esc(radarLabel(a)) + ' <tspan class="radar-score">' + vLabel + '</tspan></text>';
+      var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
+      var available = (i === 0 || i === 3) ? 132 : 86;
+      var fontSize = radarFontSize(lines, available, 11, 7.5);
+      var startDy = lines.length > 1 ? -fontSize * 0.58 : 0;
+      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) +
+        '" text-anchor="' + anchor + '" dominant-baseline="middle" style="font-size:' + fontSize.toFixed(1) + 'px">' +
+        lines.map(function (line, li) {
+          return '<tspan x="' + lp[0].toFixed(1) + '" dy="' + (li === 0 ? startDy : fontSize * 1.16).toFixed(1) + '">' + esc(line) + '</tspan>';
+        }).join("") + '</text>';
       html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
     });
     return html + "</svg>";

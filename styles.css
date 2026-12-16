@@ -8429,7 +8429,7 @@ h3 {
 .flavor-radars.is-editable .flavor-radar-svg { max-width: 300px; margin: 0 auto; }
 .radar-score-rows { display: grid; gap: 6px; padding: 4px 8px 10px; }
 .radar-score-row { display: flex; align-items: center; gap: 8px; }
-.radar-score-name { flex: 0 0 64px; text-align: left; font-size: 13px; font-weight: 600; color: var(--ink); }
+.radar-score-name { flex: 0 1 96px; min-width: 0; text-align: left; font-size: 12.5px; line-height: 1.25; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
 .radar-score-btns { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
 .radar-score-btn { min-height: 38px; padding: 0; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink-soft); font-size: 14px; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .radar-score-btn.is-fill { background: rgba(104,176,64,.22); border-color: rgba(93,163,58,.55); color: #4c8c2e; }
