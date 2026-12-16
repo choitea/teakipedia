@@ -3751,6 +3751,38 @@ window.TEAFaiDataIt = (function () {
     "brewTip": "Scartate il primo versamento. 95 °C e breve: 4 g per 150 ml, 45 secondi nella prima infusione così le palline compatte si aprono, poi infusioni brevi ripetute molte volte conservano l'aroma floreale.",
     "keep": "Sigillato, al fresco e al buio. Lo stile dall'aroma fresco conserva il suo profumo 6–12 mesi refrigerato; dopo l'apertura, migliore entro sei mesi."
   },
+  "dark-xiaofa-tuo": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "Un tuo di pu-erh maturo di Xiaguan creato per l'esportazione in Francia, noto per dolcezza rotonda e aroma fermentato di caramello.",
+    "oxidation": "post-fermentato",
+    "ratioNote": "5 g / 150 ml",
+    "rounds": "8",
+    "steepBasis": "100 °C, 10–20 s",
+    "origin": "Prodotto a Xiaguan, Dali, Yunnan, miscelando maocha a foglia grande dello Yunnan. Xiaguan è da tempo un centro di raccolta e pressatura.",
+    "process": "Maocha → fermentazione a mucchio umido → essiccazione e miscela → vapore e pressatura a tuo → essiccazione.",
+    "story": "Il nome significa un tuo venduto alla Francia. Il tuo di Xiaguan iniziò a essere esportato in Francia nel 1976 e il nome restò; divenne un tè da esportazione emblematico che fece conoscere il pu-erh maturo in Europa.",
+    "flavor": "Liquore bruno rossastro profondo con terra, legno e dolcezza di caramello, bassa astringenza e finale morbido e rotondo.",
+    "pairing": "Si abbina a carne grassa, formaggio, piatti di funghi e cucina cinese ricca; la dolcezza rotonda pulisce il grasso con calma.",
+    "brewTip": "Staccate pezzi lungo gli strati, risciacquate una o due volte con acqua bollente, poi infusioni brevi. La pressatura fitta richiede tempo per aprirsi.",
+    "keep": "Conservate fresco, asciutto e lontano dagli odori. All'acquisto verificate marchio Xiaguan, forma a tuo e assenza di odore di muffa.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "dark-menghai": {
+    "name": "Menghai",
+    "oneLine": "Un pu-erh a foglia grande di Menghai, Xishuangbanna, Yunnan, noto per forza e dolcezza che ritorna.",
+    "oxidation": "post-fermentato",
+    "ratioNote": "5–8 g / 150 ml",
+    "rounds": "10",
+    "steepBasis": "100 °C, 5–15 s",
+    "origin": "Da Menghai, Xishuangbanna, Yunnan, con maocha a foglia grande di Bulang, Nannuo e Hekai. Menghai è centro chiave del pu-erh e della pressatura.",
+    "process": "Maocha → blending → steaming and pressing into a cake → drying; ripe tea undergoes wet-pile fermentation.",
+    "story": "La fabbrica di Menghai, fondata nel 1940, è la radice di Dayi; il suo ambiente microbico ha creato l'idea di gusto Menghai. L'etichetta indica la regione, non un villaggio garantito.",
+    "flavor": "Il crudo giovane è dorato, floreale e mielato, fermamente amaro, poi lungamente dolce. Con l'età miele, frutta secca e legno si approfondiscono.",
+    "pairing": "Si abbina a carne grassa, funghi e cucina cinese ricca. Il crudo giovane forte può coprire piatti delicati; meglio dopo il pasto.",
+    "brewTip": "Staccate 5–8 g, sciacquate brevemente con acqua bollente, infondete 5–15 secondi all'inizio e allungate gradualmente.",
+    "keep": "Conservatelo fresco, asciutto e senza odori in confezione traspirante. All'acquisto controllate crudo/maturo e stoccaggio, non solo il villaggio.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
+  },
   "white-mudanwang": {
     "name": "Mudan Wang",
     "oneLine": "Il nome del grado più fine della Peonia Bianca: una gemma grande e carnosa di inizio primavera con una fogliolina che comincia appena ad aprirsi.",
