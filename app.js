@@ -1985,6 +1985,10 @@
         guideState.filter = item.id;
         renderFilterChips();
         renderTeaList();
+        /* 카테고리를 바꾸면 목록 맨 위부터 보여 줍니다 (2026-12-16 CHOI).
+           목록 길이가 달라져 이전 스크롤 위치가 맨 아래로 밀리는 것을 막습니다. */
+        window.scrollTo(0, 0);
+        window.requestAnimationFrame(function () { window.scrollTo(0, 0); });
       });
       wrap.appendChild(btn);
     });
