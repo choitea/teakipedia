@@ -3752,7 +3752,39 @@ window.TEAFaiDataSv = (function () {
       "brewTip": "Skölj och kasta bort första vattnet. 95 °C och kort: 4 g till 150 ml, 45 sekunder första upphällningen för att täta bollar ska öppna sig, sedan korta upprepade upphällningar många gånger behåller blommaromen.",
       "keep": "Förseglat, svalt och mörkt. Färsk aromstil behåller doft 6–12 månader kylt; efter öppning, bäst inom sex månader."
     },
-    "white-mudanwang": {
+    "dark-xiaofa-tuo": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "En mogen pu-erh-tuo från Xiaguan skapad för export till Frankrike, känd för rund sötma och karamellaktig fermenteringsarom.",
+    "oxidation": "efterfermenterad",
+    "ratioNote": "5 g / 150 ml",
+    "rounds": "8",
+    "steepBasis": "100 °C, 10–20 s",
+    "origin": "Produceras i Xiaguan, Dali, Yunnan, genom att blanda storbladig Yunnan-maocha. Xiaguan har länge varit ett centrum för insamling och pressning.",
+    "process": "Maocha → våthögsfermentering → torkning och blandning → ångning och pressning till tuo → torkning.",
+    "story": "Namnet betyder en tuo såld till Frankrike. Xiaguan-tuo började exporteras till Frankrike 1976 och namnet blev kvar; den blev ett framträdande exportte som introducerade mogen pu-erh i Europa.",
+    "flavor": "Djup rödbrun dryck med jord, trä och karamellsötma, låg strävhet och mjuk rund avslutning.",
+    "pairing": "Passar till fett kött, ost, svamprätter och rik kinesisk mat; den runda sötman rensar fett lugnt.",
+    "brewTip": "Bryt bitar längs lagren, skölj en eller två gånger med kokande vatten och gör korta bryggningar. Den fasta pressningen behöver tid att öppna sig.",
+    "keep": "Förvara svalt, torrt och borta från lukter. Vid köp kontrollera Xiaguan-märket, tuo-formen och ingen mögellukt.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "dark-menghai": {
+    "name": "Menghai",
+    "oneLine": "En storbladig pu-erh från Menghai, Xishuangbanna, Yunnan, känd för styrka och tydlig återvändande sötma.",
+    "oxidation": "efterfermenterad",
+    "ratioNote": "5–8 g / 150 ml",
+    "rounds": "10",
+    "steepBasis": "100 °C, 5–15 s",
+    "origin": "Från Menghai, Xishuangbanna, Yunnan, med storbladig maocha från Bulang, Nannuo och Hekai. Menghai är kärnregion och presscentrum för pu-erh.",
+    "process": "Maocha → blending → steaming and pressing into a cake → drying; ripe tea undergoes wet-pile fermentation.",
+    "story": "Fabriken i Menghai grundades 1940 och blev roten till Dayi; dess mikrobmiljö skapade begreppet Menghai-smak. Etiketten anger regionen, inte en garanterad by.",
+    "flavor": "Ung råte är gyllene, blommig-honungsaktig, fast bitter och sedan länge söt. Med ålder fördjupas honung, torkad frukt och trä.",
+    "pairing": "Passar fett kött, svamp och rik kinesisk mat. Stark ung råte kan överrösta lätta rätter; bättre efter måltiden.",
+    "brewTip": "Bryt av 5–8 g, skölj kort med kokande vatten, dra först 5–15 sekunder och förläng gradvis.",
+    "keep": "Förvara svalt, torrt och luktfritt i andningsbar förpackning. Vid köp, kontrollera rå/mogen och lagring, inte bara bynamnet.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
+  },
+  "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Namnet på den finaste graden av White Peony: en stor, fyllig knopp från tidig vår med ett litet blad som just börjar öppna sig.",
       "oxidation": "cirka 5–10%",

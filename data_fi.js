@@ -3752,7 +3752,39 @@ window.TEAFaiDataFi = (function () {
       "brewTip": "Huuhtele ja heitä ensimmäinen vesi pois. 95 °C ja lyhyesti: 4 g / 150 ml, 45 sekuntia ensimmäinen haudutus tiukkojen pallojen avautumiseksi, sitten lyhyet toistetut haudutukset monta kertaa säilyttävät kukan aromin.",
       "keep": "Suljettuna, viileänä ja pimeänä. Raikkaan aromin tyyli säilyttää tuoksun 6–12 kuukautta jäähdytettynä; avaamisen jälkeen parhaimmillaan kuuden kuukauden sisällä."
     },
-    "white-mudanwang": {
+    "dark-xiaofa-tuo": {
+    "name": "Xiao Fa Tuo",
+    "oneLine": "Xiaguanin kypsä pu-erh-tuo, tehty Ranskan vientiin, tunnettu pyöreästä makeudesta ja karamellimaisesta käymisaromista.",
+    "oxidation": "jälkikäynyt",
+    "ratioNote": "5 g / 150 ml",
+    "rounds": "8",
+    "steepBasis": "100 °C, 10–20 s",
+    "origin": "Valmistetaan Xiaguanissa, Dalissa, Yunnanissa sekoittamalla Yunnanin suurlehtistä maochaa. Xiaguan on pitkään ollut teen keräyksen ja puristuksen keskus.",
+    "process": "Maocha → märkäkasakäyminen → kuivaus ja sekoitus → höyrytys ja puristus tuoksi → kuivaus.",
+    "story": "Nimi tarkoittaa Ranskaan myytävää tuota. Xiaguan-tuota alettiin viedä Ranskaan vuonna 1976 ja nimi jäi; siitä tuli merkittävä vientitee, joka esitteli kypsän pu-erhin Euroopassa.",
+    "flavor": "Syvä punaruskea juoma, jossa on maata, puuta ja karamellimakeutta, vähän karvautta ja pehmeä pyöreä loppu.",
+    "pairing": "Sopii rasvaiselle lihalle, juustolle, sieniruoille ja rikkaalle kiinalaiselle ruoalle; pyöreä makeus puhdistaa rasvaa rauhallisesti.",
+    "brewTip": "Murra paloja kerroksia pitkin, huuhtele kerran tai kahdesti kiehuvalla vedellä ja hauduta lyhyesti. Tiivis puristus tarvitsee aikaa avautua.",
+    "keep": "Säilytä viileässä, kuivassa ja hajujen ulottumattomissa. Ostaessa tarkista Xiaguan-merkki, tuo-muoto ja homeen hajun puuttuminen.",
+    "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
+  },
+  "dark-menghai": {
+    "name": "Menghai",
+    "oneLine": "Suurilehtinen pu-erh Menghaista, Xishuangbannasta, Yunnanista, tunnettu voimasta ja selkeästä palaavasta makeudesta.",
+    "oxidation": "jälkikäynyt",
+    "ratioNote": "5–8 g / 150 ml",
+    "rounds": "10",
+    "steepBasis": "100 °C, 5–15 s",
+    "origin": "Menghaista, Xishuangbannasta, Yunnanista, Bulangin, Nannuon ja Hekain suurilehtisestä maochasta. Menghai on pu-erhin ydinalue ja puristuskeskus.",
+    "process": "Maocha → blending → steaming and pressing into a cake → drying; ripe tea undergoes wet-pile fermentation.",
+    "story": "Menghain tehdas perustettiin 1940 ja siitä tuli Dayin juuri; mikrobialue loi Menghai-maun käsitteen. Etiketti kertoo alueen, ei taattua kylää.",
+    "flavor": "Nuori raakatee on kultainen, kukka-hunajainen, napakan kitkerä ja sitten pitkään makea. Iän myötä hunaja, kuivahedelmät ja puu syvenevät.",
+    "pairing": "Sopii rasvaiselle lihalle, sienille ja täyteläiselle kiinalaiselle ruoalle. Vahva nuori raaka voi peittää kevyet ruoat; parempi aterian jälkeen.",
+    "brewTip": "Murra 5–8 g, huuhtele lyhyesti kiehuvalla vedellä, hauduta ensin 5–15 sekuntia ja pidennä vähitellen.",
+    "keep": "Säilytä viileässä, kuivassa ja hajuttomassa hengittävässä pakkauksessa. Ostaessa tarkista raaka/kypsä ja säilytys, ei vain kylää.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普"
+  },
+  "white-mudanwang": {
       "name": "Mudan Wang",
       "oneLine": "Nimi valkoisen pionin hienoimmalle laadulle: suuri, pullea alkukevään silmu, jossa on yksi pieni, juuri avautumaan alkava lehti.",
       "oxidation": "noin 5–10%",
