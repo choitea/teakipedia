@@ -3001,6 +3001,13 @@
       { id: "dark-sheng", reason: "rel.family", label: "대비되는 보이 생차" },
       { id: "dark-laochatou", reason: "rel.family", label: "악퇴 부산물" },
       { id: "dark-huangpian", reason: "rel.family", label: "같은 숙차 원료" }
+    ],
+    /* 맹해 — 같은 보이 생차, 대비되는 보이 숙차, 맹해 숙차 계열 소법타, 악퇴 부산물 노차두 */
+    "dark-menghai": [
+      { id: "dark-sheng", reason: "rel.family", label: "같은 보이 생차" },
+      { id: "dark-shou", reason: "rel.family", label: "대비되는 보이 숙차" },
+      { id: "dark-xiaofa-tuo", reason: "rel.family", label: "압착 보이차" },
+      { id: "dark-laochatou", reason: "rel.family", label: "악퇴 부산물" }
     ]
   };
   var REL_GENERIC = {

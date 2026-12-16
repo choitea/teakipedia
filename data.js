@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 549종을 27개 언어로 수록
+   · 계열 9종 · 품종 550종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -26379,6 +26379,7 @@ window.TEAFaiData = (function () {
     "dark-shou": ["mid", 30, 50],
     "dark-tianjian": ["high", 35, 60],
     "dark-xiaofa-tuo": ["high", 35, 60],
+    "dark-menghai": ["high", 35, 60],
     "fruit-daechu": ["none", 0, 0],
     "fruit-omija": ["none", 0, 0],
     "fruit-yuja": ["none", 0, 0],
@@ -50894,6 +50895,129 @@ window.TEAFaiData = (function () {
     "keywords": "Xiao Fa Tuo Xiaofa Tuo Xiaguan France ripe pu-erh tuo 销法沱 下关 法国 熟普"
   },
   "originCountryCode": "cn"
+},
+{
+  "id": "dark-menghai",
+  "group": "dark",
+  "kind": "tea",
+  "hanja": "海",
+  "sub": "Menghai",
+  "alias": [
+    "맹해",
+    "멍하이",
+    "勐海",
+    "Menghai",
+    "Meng Hai",
+    "Menghai Pu-erh",
+    "맹해 보이차"
+  ],
+  "hz": "勐海",
+  "hs": "勐海",
+  "rom": "Menghai",
+  "temp": 100,
+  "tempRange": "100℃",
+  "leaf": "7g",
+  "water": "150ml",
+  "steeps": [
+    10,
+    10,
+    15,
+    20,
+    30,
+    45
+  ],
+  "maxSteep": 10,
+  "oxidationValue": 60,
+  "traits": "t-morning t-afternoon a-herb a-floral b-full k-bitter r-clean s-hot w-gongfu p-meal c-high m-calm",
+  "originCountry": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國"
+  },
+  "x": {
+    "ko": [
+      "채엽·시들림 → 살청·유념 → 햇볕 건조한 쇄청모차 → 배합 → 증기로 적셔 병차로 압착 → 건조. 숙차는 악퇴 발효를 거칩니다.",
+      "1940년 맹해차창이 세워져 대익 브랜드의 뿌리가 됐고, 현지 미생물 환경에서 비롯된 ‘맹해미’라는 기준 개념이 생겼습니다. 다만 라벨의 맹해는 지역을 뜻할 뿐 특정 마을 원료를 보장하지는 않습니다."
+    ],
+    "en": [
+      "Withering → fixation and rolling → sun-dried maocha → blending → steaming and pressing into a cake → drying. Ripe tea also undergoes wet-pile fermentation.",
+      "The Menghai Tea Factory was founded in 1940 and became the root of the Dayi brand; its local microbial environment gave rise to the benchmark idea of Menghai flavour. A Menghai label denotes the region, not a guaranteed village."
+    ],
+    "zh-CN": [
+      "萎凋 → 杀青揉捻 → 晒青毛茶 → 拼配 → 蒸软压制成饼 → 干燥。熟茶另经渥堆发酵。",
+      "1940年勐海茶厂建立，成为大益品牌的根基，当地微生物环境也形成了“勐海味”的基准概念。但标签上的勐海只表示地区，并不保证某一村寨原料。"
+    ],
+    "zh-TW": [
+      "萎凋 → 殺青揉捻 → 曬青毛茶 → 拼配 → 蒸軟壓製成餅 → 乾燥。熟茶另經渥堆發酵。",
+      "1940年勐海茶廠建立，成為大益品牌的根基，當地微生物環境也形成了「勐海味」的基準概念。但標籤上的勐海只表示地區，並不保證某一村寨原料。"
+    ]
+  },
+  "ko": {
+    "oxidation": "후발효",
+    "ratioNote": "150ml에 5~8g, 세차 1회",
+    "rounds": "10회",
+    "steepBasis": "100도에서 세차 후 5~15초, 이후 조금씩 길게.",
+    "name": "맹해",
+    "oneLine": "운남 서쌍판납 맹해현의 대엽종 보이차로, 강한 차기와 또렷한 회감이 특징입니다.",
+    "origin": "운남성 서쌍판납 맹해현이 산지이며 포랑산·남나산·하개 등 여러 차산의 대엽종 모차를 씁니다. 맹해는 보이차의 핵심 산지이자 압착차 제조의 중심입니다.",
+    "story": "1940년 맹해차창이 세워져 대익 브랜드의 뿌리가 됐고, 현지 미생물 환경에서 비롯된 ‘맹해미’라는 기준 개념이 생겼습니다. 다만 라벨의 맹해는 지역을 뜻할 뿐 특정 마을 원료를 보장하지는 않습니다.",
+    "flavor": "젊은 생차는 황금빛 찻물에 꽃·꿀 향과 힘 있는 쓴맛·떫음이 겹치고, 뒤이어 단맛이 돌아오는 회감과 침이 고이는 생진감이 길게 이어집니다. 숙성하면 꿀·건과일·나무 향이 깊어집니다.",
+    "pairing": "기름진 고기, 버섯 요리, 진한 중식과 잘 어울립니다. 강한 생차는 담백한 음식의 맛을 덮을 수 있어 식후에 드시는 편이 좋습니다.",
+    "brewTip": "병차에서 5~8g을 떼어 100℃ 물로 짧게 세차한 뒤 처음에는 5~15초로 짧게 우리고 점차 시간을 늘리세요.",
+    "keep": "냄새 없는 서늘하고 건조한 곳에 통기성 포장 그대로 두세요. 구입하실 때는 마을 이름보다 원료·생숙 구분과 보관 상태를 확인하시기 바랍니다.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普",
+    "process": "채엽·시들림 → 살청·유념 → 햇볕 건조한 쇄청모차 → 배합 → 증기로 적셔 병차로 압착 → 건조. 숙차는 악퇴 발효를 거칩니다."
+  },
+  "en": {
+    "oxidation": "post-fermented",
+    "ratioNote": "5–8 g to 150 ml; rinse once",
+    "rounds": "10 infusions",
+    "steepBasis": "100 °C: rinse, then 5–15 seconds, lengthening gradually.",
+    "name": "Menghai",
+    "oneLine": "A large-leaf pu-erh from Menghai County in Xishuangbanna, Yunnan, known for strength and a clear returning sweetness.",
+    "origin": "From Menghai County, Xishuangbanna, Yunnan, using large-leaf maocha from mountains such as Bulang, Nannuo and Hekai. Menghai is a core pu-erh origin and pressing centre.",
+    "story": "The Menghai Tea Factory was founded in 1940 and became the root of the Dayi brand; its local microbial environment gave rise to the benchmark idea of Menghai flavour. A Menghai label denotes the region, not a guaranteed village.",
+    "flavor": "Young raw tea is golden, with floral-honey aroma, firm bitterness and astringency, then a long returning sweetness and salivation. With age, honey, dried fruit and wood deepen.",
+    "pairing": "Fatty meat, mushroom dishes and rich Chinese food pair well. Strong young raw tea can overwhelm delicate food, so it is often better after a meal.",
+    "brewTip": "Break off 5–8 g, rinse briefly with boiling water, then steep 5–15 seconds at first and lengthen gradually.",
+    "keep": "Keep it cool, dry and odour-free in breathable wrapping. When buying, check raw/ripe type and storage rather than village names alone.",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普",
+    "process": "Withering → fixation and rolling → sun-dried maocha → blending → steaming and pressing into a cake → drying. Ripe tea also undergoes wet-pile fermentation."
+  },
+  "zh-CN": {
+    "oxidation": "后发酵",
+    "ratioNote": "150毫升配5~8克，洗茶一次",
+    "rounds": "10泡",
+    "steepBasis": "100度洗茶后泡5~15秒，其后逐泡稍延长。",
+    "name": "勐海",
+    "oneLine": "云南西双版纳勐海县的大叶种普洱茶，以茶气强、回甘清楚为特征。",
+    "origin": "产于云南西双版纳勐海县，采用布朗山、南糯山、贺开等茶山的大叶种毛茶。勐海是普洱茶核心产区与压制中心。",
+    "story": "1940年勐海茶厂建立，成为大益品牌的根基，当地微生物环境也形成了“勐海味”的基准概念。但标签上的勐海只表示地区，并不保证某一村寨原料。",
+    "flavor": "年轻生茶汤色金黄，有花蜜香与有力的苦涩，随后回甘与生津持久。陈化后蜂蜜、干果与木香加深。",
+    "pairing": "适合油腻肉类、菌菇菜与浓郁中餐。强劲的年轻生茶可能盖过清淡食物，餐后饮用更合适。",
+    "brewTip": "撬取5~8克，以100℃水短暂洗茶，初泡5~15秒，其后逐泡延长。",
+    "keep": "置于阴凉干燥、无异味处，保留透气包装。购买时请确认生熟与仓储，而非只看村寨名。",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普",
+    "process": "萎凋 → 杀青揉捻 → 晒青毛茶 → 拼配 → 蒸软压制成饼 → 干燥。熟茶另经渥堆发酵。"
+  },
+  "zh-TW": {
+    "oxidation": "後發酵",
+    "ratioNote": "150毫升配5~8公克，洗茶一次",
+    "rounds": "10泡",
+    "steepBasis": "100度洗茶後泡5~15秒，其後逐泡稍延長。",
+    "name": "勐海",
+    "oneLine": "雲南西雙版納勐海縣的大葉種普洱茶，以茶氣強、回甘清楚為特徵。",
+    "origin": "產於雲南西雙版納勐海縣，採用布朗山、南糯山、賀開等茶山的大葉種毛茶。勐海是普洱茶核心產區與壓製中心。",
+    "story": "1940年勐海茶廠建立，成為大益品牌的根基，當地微生物環境也形成了「勐海味」的基準概念。但標籤上的勐海只表示地區，並不保證某一村寨原料。",
+    "flavor": "年輕生茶湯色金黃，有花蜜香與有力的苦澀，隨後回甘與生津持久。陳化後蜂蜜、乾果與木香加深。",
+    "pairing": "適合油膩肉類、菌菇菜與濃郁中餐。強勁的年輕生茶可能蓋過清淡食物，餐後飲用更合適。",
+    "brewTip": "撬取5~8公克，以100℃水短暫洗茶，初泡5~15秒，其後逐泡延長。",
+    "keep": "置於陰涼乾燥、無異味處，保留透氣包裝。購買時請確認生熟與倉儲，而非只看村寨名。",
+    "keywords": "Menghai Meng Hai pu-erh Yunnan Bulang Nannuo Dayi 勐海 勐海茶厂 大益 布朗山 南糯山 生普 熟普",
+    "process": "萎凋 → 殺青揉捻 → 曬青毛茶 → 拼配 → 蒸軟壓製成餅 → 乾燥。熟茶另經渥堆發酵。"
+  },
+  "originCountryCode": "cn"
 }
 ];
   TEAS = TEAS.concat(EXTRA_TEAS);
@@ -51031,6 +51155,7 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": "t-afternoon t-night a-herb a-roast b-full k-grain r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-tianjian": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
   "dark-xiaofa-tuo": "t-afternoon t-night a-herb a-roast b-full k-sweet r-clean s-hot w-gongfu p-meal c-high m-cozy",
+  "dark-menghai": "t-morning t-afternoon a-herb a-floral b-full k-bitter r-clean s-hot w-gongfu p-meal c-high m-calm",
   "blend-guihua": "t-morning t-afternoon a-floral a-fruit b-medium k-sweet r-clean s-hot w-quick p-dessert c-mid m-calm",
   "blend-peach-oolong": "t-afternoon a-fruit a-floral b-light k-sweet r-clean s-hot s-iced w-quick p-dessert c-mid m-refresh",
   "blend-yuzu-puer": "t-afternoon a-fruit b-full k-sweet k-blend r-clean s-hot p-meal w-gongfu c-mid m-cozy",
@@ -51129,7 +51254,7 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 549종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 550종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
@@ -51491,6 +51616,7 @@ window.TEAFaiData = (function () {
   "dark-laoqingzhuan": {"f":"dark-laoqingzhuan.svg","m":"exact"},
   "dark-tianjian": {"f":"dark-tianjian.svg","m":"exact"},
   "dark-xiaofa-tuo": {"f":"dark-xiaofa-tuo.svg","m":"exact"},
+  "dark-menghai": {"f":"dark-menghai.svg","m":"exact"},
   "blend-guihua": {"f":"blend-guihua.svg","m":"exact"},
   "blend-peach-oolong": {"f":"blend-peach-oolong.svg","m":"exact"},
   "blend-yuzu-puer": {"f":"blend-yuzu-puer.svg","m":"exact"},
@@ -55768,6 +55894,15 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "dark-xiaofa-tuo": {
+    "ko": "중국",
+    "en": "China",
+    "zh-CN": "中国",
+    "zh-TW": "中國",
+    "yue": "中國",
+    "ja": "中国",
+    "code": "cn"
+  },
+  "dark-menghai": {
     "ko": "중국",
     "en": "China",
     "zh-CN": "中国",
