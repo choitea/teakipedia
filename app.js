@@ -2889,6 +2889,14 @@
     return body;
   }
 
+  /* 2026-12-17 설명 보강문(*Add)은 기존 본문과 겹치지 않게 새로 쓴 글이라
+     중복 제거(mergeInto)를 거치지 않고 그대로 이어 붙입니다. 거치면
+     글자 겹침 판정으로 보강문 절반가량이 통째로 버려지는 것을 확인했습니다. */
+  function appendAdd(body, add) {
+    if (!add) return body || "";
+    return body ? body + " " + add : add;
+  }
+
   /* ============================================================
      연관 차종 — 설명 밑에 이어서 읽을 차를 열거합니다.
      연결고리는 점수로 매깁니다: 설명 언급(교배 부모·자손, 재료·원료는
@@ -4249,22 +4257,25 @@
          산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
          제다 핵심·우리기 포인트 → 향미와 감각(향미 노트 흡수) →
          성분과 화학·카페인 → 음식 페어링 → 보관·구매.
+         2026-12-17 CHOI 지시로 전종 한국어 설명을 떼루아부터 음식 페어링까지
+         약 30% 늘린 보강문(*Add)을 각 섹션 끝에 이어 붙입니다.
          읽을거리가 없는 차와 다른 언어 화면에서는 기존 필드만으로
          같은 순서·합침이 적용됩니다. */
       var rd = readingFor(item);
 
       var originPart = item.origin;
       if (originPart && rd && rd.terroir && textOverlap(originPart, rd.terroir) >= 0.7) originPart = "";
-      var originTerroir = joinParts([originPart, rd && rd.terroir]);
+      var originTerroir = appendAdd(joinParts([originPart, rd && rd.terroir]), rd && rd.terroirAdd);
       if (originTerroir) details.push([t("detail.originTerroir"), originTerroir]);
 
-      var historyStory = joinParts([rd && rd.history, item.story, rd && rd.story]);
+      var historyStory = appendAdd(joinParts([rd && rd.history, item.story, rd && rd.story]), rd && rd.historyAdd);
       if (historyStory) details.push([t("detail.historyStory"), historyStory]);
 
-      var processBrew = joinParts([item.process, item.brewTip]);
+      var processBrew = appendAdd(joinParts([item.process, item.brewTip]), rd && rd.processAdd);
       if (processBrew) details.push([t("detail.processBrew"), processBrew]);
 
       var sensory = rd && rd.sensory ? mergeInto(rd.sensory, item.flavor, true) : item.flavor;
+      sensory = appendAdd(sensory, rd && rd.sensoryAdd);
       if (sensory) details.push([t("detail.sensory"), sensory]);
 
       var caffeineText = "";
@@ -4273,10 +4284,11 @@
         caffeineText = t("caf.label") + ": " + t("caf." + cf[0]) +
           (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
-      var chemistryCaffeine = joinParts([(rd && rd.chemistry) || chemistryFallback(item), caffeineText]);
+      var chemistryCaffeine = joinParts([appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd), caffeineText]);
       if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
 
-      if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
+      var pairingText = appendAdd(item.pairing, rd && rd.pairingAdd);
+      if (pairingText) details.push([t("detail.pairing"), pairingText]);
       if (item.keep) details.push([t("detail.keep"), item.keep]);
     }
     return details.filter(function (d) { return !!d[1]; });
