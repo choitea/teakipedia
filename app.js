@@ -4296,7 +4296,9 @@
       var chemistryCaffeine = joinParts([appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd), caffeineText]);
       if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
 
-      var pairingText = appendAdd(item.pairing, rd && rd.pairingAdd);
+      /* 음식 페어링 • 주의점(2026-12-18 CHOI 지시): 한국어는 앞부분에 어울리는 음식,
+         뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
+      var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
       if (pairingText) details.push([t("detail.pairing"), pairingText]);
       if (item.keep) details.push([t("detail.keep"), item.keep]);
     }
