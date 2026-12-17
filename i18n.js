@@ -1382,7 +1382,7 @@ window.TEAFaiI18N = (function () {
       "detail.chemistry": "성분과 화학",
       "detail.anecdote": "이야기",
       "detail.originTerroir": "산지 · 떼루아",
-      "detail.historyStory": "역사와 문화 · 이야기",
+      "detail.historyStory": "역사, 문화",
       "detail.processBrew": "제다 핵심 · 우리기 포인트",
       "detail.chemistryCaffeine": "성분과 화학 · 카페인",
       "unit.teas": "{n}종",
