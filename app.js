@@ -11387,8 +11387,21 @@
 
     hideSplash();
     if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
+      /* 새 배포가 기기에 남은 옛 앱 코드에 가려지지 않게, 서비스워커가
+         교체되면 한 번만 새로고침해 최신 화면으로 바꿉니다. */
+      var hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (!hadController) return;
+        try {
+          if (sessionStorage.getItem("teafai.swReloaded.v1141")) return;
+          sessionStorage.setItem("teafai.swReloaded.v1141", "1");
+        } catch (e) {}
+        window.location.reload();
+      });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=675").catch(function () {});
+        navigator.serviceWorker.register("sw.js?v=1141").then(function (reg) {
+          if (reg && reg.update) reg.update().catch(function () {});
+        }).catch(function () {});
       });
     }
   }
