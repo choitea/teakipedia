@@ -3598,7 +3598,28 @@
       "zh-CN": { ask: "要退出 TEAKIPEDIA 吗？", leave: "退出", cancel: "取消" },
       "zh-TW": { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
       yue: { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
-      ja: { ask: "TEAKIPEDIA を終了しますか？", leave: "終了", cancel: "キャンセル" }
+      ja: { ask: "TEAKIPEDIA を終了しますか？", leave: "終了", cancel: "キャンセル" },
+      hi: { ask: "क्या आप TEAKIPEDIA छोड़ना चाहते हैं?", leave: "छोड़ें", cancel: "रद्द करें" },
+      ar: { ask: "هل تريد مغادرة TEAKIPEDIA؟", leave: "مغادرة", cancel: "إلغاء" },
+      vi: { ask: "Bạn có muốn rời TEAKIPEDIA không?", leave: "Rời đi", cancel: "Hủy" },
+      fr: { ask: "Quitter TEAKIPEDIA ?", leave: "Quitter", cancel: "Annuler" },
+      th: { ask: "ต้องการออกจาก TEAKIPEDIA หรือไม่?", leave: "ออก", cancel: "ยกเลิก" },
+      es: { ask: "¿Salir de TEAKIPEDIA?", leave: "Salir", cancel: "Cancelar" },
+      ru: { ask: "Выйти из TEAKIPEDIA?", leave: "Выйти", cancel: "Отмена" },
+      tur: { ask: "TEAKIPEDIA'dan çıkmak istiyor musunuz?", leave: "Çık", cancel: "İptal" },
+      it: { ask: "Uscire da TEAKIPEDIA?", leave: "Esci", cancel: "Annulla" },
+      ms: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" },
+      my: { ask: "TEAKIPEDIA မှ ထွက်လိုပါသလား?", leave: "ထွက်မည်", cancel: "ပယ်ဖျက်မည်" },
+      km: { ask: "តើអ្នកចង់ចាកចេញពី TEAKIPEDIA ទេ?", leave: "ចាកចេញ", cancel: "បោះបង់" },
+      mn: { ask: "TEAKIPEDIA-аас гарах уу?", leave: "Гарах", cancel: "Цуцлах" },
+      ind: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" },
+      pt: { ask: "Sair do TEAKIPEDIA?", leave: "Sair", cancel: "Cancelar" },
+      de: { ask: "TEAKIPEDIA verlassen?", leave: "Verlassen", cancel: "Abbrechen" },
+      sv: { ask: "Lämna TEAKIPEDIA?", leave: "Lämna", cancel: "Avbryt" },
+      da: { ask: "Forlad TEAKIPEDIA?", leave: "Forlad", cancel: "Annuller" },
+      nl: { ask: "TEAKIPEDIA verlaten?", leave: "Verlaten", cancel: "Annuleren" },
+      pl: { ask: "Opuścić TEAKIPEDIA?", leave: "Opuść", cancel: "Anuluj" },
+      fi: { ask: "Poistutaanko TEAKIPEDIAsta?", leave: "Poistu", cancel: "Peruuta" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -11470,7 +11491,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1145").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1146").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

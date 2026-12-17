@@ -3265,7 +3265,15 @@ html[lang="zh-TW"] .quiz-q {
   color: var(--ink-soft);
 }
 
-/* 앱 종료 확인 대화창: 취소·나가기 버튼을 같은 크기로 (2026-12-18 CHOI) */
+/* 앱 종료 확인 대화창: 제목은 좌우 간격을 맞춰 가운데, 취소·나가기 버튼은 같은 크기로 (2026-12-18 CHOI) */
+#exitModal .sheet-head {
+  justify-content: center;
+  text-align: center;
+}
+#exitModal .sheet-head h2 {
+  width: 100%;
+  text-align: center;
+}
 #exitModal .form-row .btn {
   flex: 1 1 0;
   min-width: 0;
