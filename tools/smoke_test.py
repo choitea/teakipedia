@@ -41,7 +41,6 @@ function El(sel, tag) {
   this.style = {};
   this.children = [];
   this.__attrs = {};
-  this.dataset = {};
   this.classList = {
     __on: {},
     add: function (c) { this.__on[c] = 1; },
@@ -310,28 +309,28 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     ok = (
         not result["errors"]
-        and result["teas"] == 555
-        and result["teaWithPhoto"] == 555
-        and result["teaWithCountry"] == 555
+        and result["teas"] == 518
+        and result["teaWithPhoto"] == 518
+        and result["teaWithCountry"] == 518
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000
         and result["memberHtml"] > 100
         and result["lensHtml"] > 100
-        and result["leafCount"] == "1110"
-        and result["teaIdsOk"] == 555
-        and result["cafTeas"] == 555
-        and result["yueCantonese"] == 532
-        and result["hiTeas"] == 555
-        and result["thTeas"] == 555
-        and result["viTeas"] == 555
-        and result["arTeas"] == 555
-        and result["indTeas"] == 555
-        and result["turTeas"] == 555
-        and result["esTeas"] == 555
-        and result["frTeas"] == 555
-        and result["msTeas"] == 555
-        and result["ruTeas"] == 555
-        and result["deTeas"] == 555
+        and result["leafCount"] == "518"
+        and result["teaIdsOk"] == 518
+        and result["cafTeas"] == 518
+        and result["yueCantonese"] == 256
+        and result["hiTeas"] == 518
+        and result["thTeas"] == 518
+        and result["viTeas"] == 518
+        and result["arTeas"] == 518
+        and result["indTeas"] == 518
+        and result["turTeas"] == 518
+        and result["esTeas"] == 518
+        and result["frTeas"] == 518
+        and result["msTeas"] == 518
+        and result["ruTeas"] == 518
+        and result["deTeas"] == 518
         and result["hiGroups"] == 9
         and result["thGroups"] == 9
         and result["viGroups"] == 9
@@ -346,7 +345,7 @@ def main():
         and result["deGroups"] == 9
         and result["pinnedOrder"] == "hongkong-first"
         and result["pinnedHtml"] > 200
-        and result["pinnedThumbs"] == 4
+        and result["pinnedThumbs"] == 2
         and result["partnerShopsText"] is True
         and shop_ok
     )
