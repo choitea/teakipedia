@@ -3226,6 +3226,7 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-dancong",
       group: "oolong",
+      alias: ["봉황단총"],
       h: "鳳",
       hz: "鳳凰單叢",
       hs: "凤凰单丛",
@@ -3237,7 +3238,7 @@ window.TEAFaiData = (function () {
       s: [30, 15, 20],
       ox: 40,
       ko: [
-        "봉황단총",
+        "봉황 단총",
         "봉황산 고목을 한 그루씩 따로 만드는 우롱으로, 향형마다 치자·난초·꿀 향이 선명하고 회감이 남습니다.",
         "40%",
         "개완 110ml에 7g",
