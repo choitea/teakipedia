@@ -3586,6 +3586,77 @@
     }
   });
 
+  /* 앱 종료 확인 (2026-12-18 CHOI): 첫 화면에서 뒤로 가기를 누르면
+     바로 나가지 않고 "티키피디아에서 나가시겠습니까?" 대화창을 띄웁니다.
+     가드 히스토리를 하나 쌓아 두고, 그 가드가 빠지는 순간(앱을 떠나려는
+     뒤로 가기)에 대화창을 보여 줍니다. 취소하면 가드를 다시 쌓고,
+     나가기를 누르면 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다. */
+  function exitText(kind) {
+    var map = {
+      ko: { ask: "티키피디아에서 나가시겠습니까?", leave: "나가기", cancel: "취소" },
+      en: { ask: "Leave TEAKIPEDIA?", leave: "Leave", cancel: "Cancel" },
+      "zh-CN": { ask: "要退出 TEAKIPEDIA 吗？", leave: "退出", cancel: "取消" },
+      "zh-TW": { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
+      yue: { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
+      ja: { ask: "TEAKIPEDIA を終了しますか？", leave: "終了", cancel: "キャンセル" }
+    };
+    var m = map[lang] || map.en;
+    return m[kind] || map.en[kind] || "";
+  }
+  var exitDialogOpen = false;
+  function pushExitGuard() {
+    try { history.pushState({ teafaiExitGuard: true }, ""); } catch (e) {}
+  }
+  function closeExitDialog() {
+    var modal = $("#exitModal");
+    if (modal) modal.hidden = true;
+    document.body.classList.remove("modal-open");
+    exitDialogOpen = false;
+  }
+  function showExitDialog() {
+    if (exitDialogOpen) return;
+    var modal = $("#exitModal");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.className = "modal";
+      modal.id = "exitModal";
+      modal.innerHTML =
+        '<div class="modal-back" data-exit-cancel></div>' +
+        '<div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="exitTitle">' +
+          '<div class="sheet-head"><h2 id="exitTitle"></h2></div>' +
+          '<div class="sheet-body"><div class="form-row">' +
+            '<button class="btn btn-ghost" type="button" data-exit-cancel></button>' +
+            '<button class="btn btn-dark" type="button" id="exitLeave"></button>' +
+          "</div></div>" +
+        "</div>";
+      document.body.appendChild(modal);
+      modal.querySelectorAll("[data-exit-cancel]").forEach(function (el) {
+        el.addEventListener("click", closeExitDialog);
+      });
+      modal.querySelector("#exitLeave").addEventListener("click", function () {
+        closeExitDialog();
+        /* 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다 */
+        history.go(-2);
+        setTimeout(function () { try { window.close(); } catch (e) {} }, 300);
+      });
+    }
+    modal.querySelector("#exitTitle").textContent = exitText("ask");
+    modal.querySelector("[data-exit-cancel].btn").textContent = exitText("cancel");
+    modal.querySelector("#exitLeave").textContent = exitText("leave");
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+    exitDialogOpen = true;
+  }
+  pushExitGuard();
+  window.addEventListener("popstate", function (e) {
+    var st = e.state || {};
+    if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
+    if (location.hash) return;
+    /* 앱을 떠나려는 뒤로 가기 — 가드를 다시 쌓고 종료를 확인합니다 */
+    pushExitGuard();
+    showExitDialog();
+  });
+
 
   /* ---------------- 카드 이미지 저장·공유 (2026-12-14 CHOI) ----------------
      저장·공유 버튼을 누르면 지금 언어·테마 그대로 카드 이미지를 그려
