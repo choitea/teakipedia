@@ -805,6 +805,9 @@ window.TEAFaiI18N = (function () {
       "pv.r5.k": "Visit counter",
       "pv.r5.v": "Language setting, access time, country of access (recorded automatically when the app opens — the IP address itself is not stored)",
       "pv.r5.why": "Counting visitors and showing the count at the bottom of the app (no personally identifying information)",
+      "pv.r6.k": "Gift code use count",
+      "pv.r6.v": "Hash of the gift code and the time it was applied (no email or device information is stored)",
+      "pv.r6.why": "Counting gift code uses (no personally identifying information)",
       "pv.s1.note":
         "All transfers are encrypted, and the app contains no advertising SDKs or behavioral analytics tools. Visit statistics are counted by our own counter, not an external tool, and record only your language setting, access time, and country of access (the IP address itself is not stored). We do not collect location, contacts, photos, device identifiers, or payment card information. Photos taken or chosen with the Smart Lens are read only on your device and are never stored in the app or uploaded to a server.",
       "pv.s2.title": "What stays only on your device",

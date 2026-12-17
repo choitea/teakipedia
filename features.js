@@ -1868,6 +1868,12 @@
             if (weekCode) savePlan("personal", null, "tester-week", weekCode.expiresAt);
             else savePlan("personal", null, "tester-gift");
           }
+          /* 사용 건수만 익명으로 기록합니다. 실패해도 코드 적용은 그대로 둡니다. */
+          try {
+            if (window.TeaFaiSupabase && window.TeaFaiSupabase.recordGiftCodeUse) {
+              window.TeaFaiSupabase.recordGiftCodeUse(hash, weekCode ? "week" : "gift");
+            }
+          } catch (e) {}
           toast(giftCodeText(6));
           renderMemberPanel();
           if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();

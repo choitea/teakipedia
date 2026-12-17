@@ -842,13 +842,47 @@ window.TeaFaiSupabase = (function () {
     return request("POST", "rpc/tea_mark_counts", {}, null, "return=representation");
   }
 
+  /* ---------- 증정 코드 사용 익명 건수 ----------
+     코드 해시(이미 앱 파일에 공개된 값)와 종류만 기록합니다(supabase/gift_code_uses.sql).
+     이메일·기기 정보는 보내지 않으며, 같은 코드는 해시가 같아 1건으로만 셉니다.
+     표·함수가 아직 없으면 실패해도 코드 적용 자체는 막지 않습니다. */
+  function recordGiftCodeUse(hash, kind) {
+    return request(
+      "POST",
+      "rpc/record_gift_code_use",
+      { p_hash: String(hash || ""), p_kind: kind === "week" ? "week" : "gift" },
+      null,
+      "return=minimal"
+    ).catch(function () { return { ok: false }; });
+  }
+  /* 건수는 관리자 코드 대조를 통과할 때만 서버가 돌려줍니다. */
+  function giftCodeUseCounts(code) {
+    return request("POST", "rpc/gift_code_use_counts", { p_code: String(code || "") }, null, "return=representation");
+  }
+  function fillGiftCodeStats() {
+    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
+    var code = null;
+    try {
+      var raw = window.localStorage.getItem("teafai.owner.v1");
+      if (raw) code = JSON.parse(raw).code || null;
+    } catch (e) {}
+    if (!code) return Promise.resolve();
+    return giftCodeUseCounts(code).then(function (res) {
+      if (!res || !res.ok || !res.data) return;
+      var html = "코드 사용 " + Number(res.data.week || 0).toLocaleString() + "/36" +
+        (Number(res.data.gift || 0) > 0 ? " (공용 " + Number(res.data.gift).toLocaleString() + ")" : "");
+      var els = document.querySelectorAll(".gift-code-stats");
+      for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
+    }).catch(function () {});
+  }
+
   /* 화면에 현재 저장 위치를 알려 줄 문구용 */
   function mode() {
     return isConfigured() ? "server" : "local";
   }
 
   try {
-    recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); });
+    recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); fillGiftCodeStats(); });
   } catch (e) {}
 
   return {
@@ -871,6 +905,8 @@ window.TeaFaiSupabase = (function () {
     postPhotoUrl: postPhotoUrl,
     setTeaMark: setTeaMark,
     fetchTeaMarkCounts: fetchTeaMarkCounts,
+    recordGiftCodeUse: recordGiftCodeUse,
+    giftCodeUseCounts: giftCodeUseCounts,
     checkAdminCode: checkAdminCode,
     adminDeletePost: adminDeletePost,
     postRow: postRow,
