@@ -3625,8 +3625,8 @@
         '<div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="exitTitle">' +
           '<div class="sheet-head"><h2 id="exitTitle"></h2></div>' +
           '<div class="sheet-body"><div class="form-row">' +
-            '<button class="btn btn-ghost" type="button" data-exit-cancel></button>' +
             '<button class="btn btn-dark" type="button" id="exitLeave"></button>' +
+            '<button class="btn btn-ghost" type="button" data-exit-cancel></button>' +
           "</div></div>" +
         "</div>";
       document.body.appendChild(modal);
@@ -11470,7 +11470,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1141").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1145").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
