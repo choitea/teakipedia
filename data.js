@@ -5087,7 +5087,7 @@ window.TEAFaiData = (function () {
       id: "black-sikkim",
       group: "black",
       h: "雪",
-      hz: "锡金泰米",
+      hz: "錫金泰米",
       hs: "锡金泰米",
       rom: "Temi (Sikkim)",
       sub: "Temi (Sikkim)",
@@ -7710,7 +7710,7 @@ window.TEAFaiData = (function () {
       group: "black",
       alias: ["실렛", "실렛 차", "방글라데시 홍차", "수르마 계곡 홍차"],
       h: "河",
-      hz: "锡尔赫特",
+      hz: "錫爾赫特",
       hs: "锡尔赫特",
       rom: "Sylhet CTC",
       sub: "Sylhet Tea CTC",
@@ -8029,7 +8029,7 @@ window.TEAFaiData = (function () {
     {
       id: "oolong-jinmudan",
       group: "oolong",
-      alias: ["금모란", "금모란 암차", "무이암차 금모란", "금모단", "금모단 암차", "무이암차 금모단"],
+      alias: ["금모단", "금모단 암차", "무이암차 금모단"],
       h: "牡",
       hz: "金牡丹",
       hs: "金牡丹",
@@ -8042,7 +8042,7 @@ window.TEAFaiData = (function () {
       s: [30, 20, 25],
       ox: 50,
       ko: [
-        "금모란",
+        "금모단",
         "철관음과 황단의 교배로 태어난 고향 육종 품종을 무이암차 제법으로 만든 차입니다. 모란 같은 꽃향과 둥근 단맛이 특징입니다.",
         "50%",
         "개완 110ml에 7g",
@@ -8050,12 +8050,12 @@ window.TEAFaiData = (function () {
         "98도에서 30초, 2포 20초, 3포 25초.",
         "무이산 외 지역에서도 재배되므로 무이암차인지는 재배지로 확인하셔야 합니다. 무이산 안에서도 정암·반암·주차 구분이 중요합니다.",
         "개면 채취 → 위조 → 요청과 휴지 반복 → 덖어 살청 → 유념 → 건조 → 선별 → 꽃향을 지키는 중간 이하 배화. 요청이 부족하면 풋내가 남고 배화가 과하면 모란 향이 눌립니다.",
-        "금모란(金牡丹)은 황금 모란이라는 뜻으로, 풍성한 꽃향과 길상의 이미지를 담은 육종 품종 이름입니다.",
+        "금모단(金牡丹)은 황금 모란이라는 뜻으로, 풍성한 꽃향과 길상의 이미지를 담은 육종 품종 이름입니다.",
         "모란과 난꽃의 달큰한 꽃향, 복숭아와 꿀 같은 단향 뒤에 바위 기운이 길게 남습니다. 수색은 금황색에서 주황빛으로 맑습니다.",
         "꿀떡, 카스텔라처럼 부드럽게 단 간식과 잘 맞습니다. 차의 단맛과 간식의 단맛이 이어져 꽃향이 더 풍성해집니다. 쓴맛이 강한 다크초콜릿이나 신 과일은 향의 균형을 깨니 피하세요.",
         "95~100℃ 물로 짧게 헹군 뒤 짧은 우림을 반복하세요. 빈 잔 향까지 맡으면 꽃향의 지속을 판단하기 좋습니다.",
         "꽃향이 산소와 습기, 이취에 약하므로 밀봉해 건조하게 보관하세요. 배화가 가벼운 차일수록 개봉 뒤 향이 빨리 옅어집니다.",
-        "금모란 무이암차 모란향 꽃향 신품종"
+        "금모단 무이암차 모란향 꽃향 신품종"
       ],
       en: [
         "Jin Mu Dan",
@@ -38397,8 +38397,8 @@ window.TEAFaiData = (function () {
     },
     "group": "blend",
     "hanja": "珠",
-    "hs": "茉莉龍珠",
-    "hz": "茉莉龙珠",
+    "hs": "茉莉龙珠",
+    "hz": "茉莉龍珠",
     "id": "oolong-jasmine",
     "kind": "tea",
     "ko": {
@@ -50189,8 +50189,8 @@ window.TEAFaiData = (function () {
       "Celosia",
       "맨드라미꽃"
     ],
-    "hz": "鸡冠花",
-    "hs": "雞冠花",
+    "hz": "雞冠花",
+    "hs": "鸡冠花",
     "rom": "Celosia",
     "temp": 90,
     "tempRange": "85~95℃",
@@ -50426,8 +50426,8 @@ window.TEAFaiData = (function () {
       "Iris",
       "붓꽃차"
     ],
-    "hz": "鸢尾",
-    "hs": "鳶尾",
+    "hz": "鳶尾",
+    "hs": "鸢尾",
     "rom": "Iris",
     "temp": 90,
     "tempRange": "85~95℃",
@@ -50662,8 +50662,8 @@ window.TEAFaiData = (function () {
       "香雪兰",
       "Freesia"
     ],
-    "hz": "香雪兰",
-    "hs": "香雪蘭",
+    "hz": "香雪蘭",
+    "hs": "香雪兰",
     "rom": "Freesia",
     "temp": 85,
     "tempRange": "80~90℃",
@@ -57722,7 +57722,7 @@ window.TEAFaiData = (function () {
       var kt = raw ? textFor(raw, "ko") : null;
       if (kt && kt.name) return kt.name;
     }
-    if (code === "uk" || code === "ie" || code === "ke" || code === "rw" || code === "za" || code === "us" || code === "au") return tea.sub || tea.rom || "";
+    if (code === "uk" || code === "ie" || code === "us" || code === "au") return tea.sub || tea.rom || "";
     /* 원산지 언어 표기 — 언어팩을 안 받은 화면에서도 원어명이 나오도록 data.js에 함께 둡니다.
        (힌디어·태국어 등 언어팩 이름과 같은 값이며, 팩이 로드되면 그쪽이 우선합니다) */
     var NATIVE_NAMES = {
@@ -57804,7 +57804,19 @@ window.TEAFaiData = (function () {
       "herb-celosia": "सेलोसिया",
       "herb-blackberryleaf": "Brombeerblatt",
       "black-malawi": "Tiyi",
-      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
+      "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်",
+      "black-kenya": "Chai ya Kenya (CTC)",
+      "black-purple": "Chai ya Zambarau",
+      "herb-rooibos": "Rooibostee",
+      "herb-honeybush": "Heuningbostee",
+      "herb-geranium": "Roosmalva",
+      "herb-freesia": "Freesia",
+      "black-rwanda": "Icyayi cya Rwanda (CTC)",
+      "etc-cacao": "Té de cacao",
+      "herb-dandelion": "Löwenzahntee",
+      "etc-guayusa": "Guayusa",
+      "etc-coffee-leaf": "Kuti (የቡና ቅጠል ሻይ)",
+      "herb-edelweiss": "Edelweiß"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];
     if (code === "cn") {

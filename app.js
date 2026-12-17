@@ -3755,7 +3755,7 @@
       var enName = item.sub || "";
       var nameLow = (item.name || "").toLowerCase();
       if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(enName);
-      if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(native);
+      if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase() && nameLow.indexOf(native.toLowerCase()) === -1 && native.toLowerCase().indexOf(nameLow) === -1) nativeLine.push(native);
 
       ctx.font = "400 32px " + fontStack;
       var nativeLines = nativeLine.length ? canvasWrap(ctx, nativeLine.join(" · "), CW, 2) : [];
@@ -4317,7 +4317,7 @@
     var enName = item.sub || "";
     var nameLow = (item.name || "").toLowerCase();
     if (enName && enName.toLowerCase() !== nameLow) nativeLine.push(esc(enName));
-    if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase()) nativeLine.push(esc(native));
+    if (native && native.toLowerCase() !== nameLow && native.toLowerCase() !== enName.toLowerCase() && nameLow.indexOf(native.toLowerCase()) === -1 && native.toLowerCase().indexOf(nameLow) === -1) nativeLine.push(esc(native));
 
     var facts = [
       [t("fact.temp"), item.tempRange],
@@ -4482,7 +4482,7 @@
     /* 검색 중에는 검색한 글자가 먼저 보이게 관련도 순으로 모읍니다.
        이름이 검색어와 똑같은 차, 이름이 검색어로 시작하는 차(예: 철관음 →
        철관음 (안계)), 이름에 검색어가 든 차, 별칭에 든 차, 그 밖의 설명에만
-       든 차 순입니다. 설명에만 철관음이 언급된 금관음·금모란이 철관음보다
+       든 차 순입니다. 설명에만 철관음이 언급된 금관음·금모단이 철관음보다
        앞에 나오지 않게 합니다. */
     var qn = foldName(q);
     function searchRank(item) {
@@ -7775,7 +7775,7 @@
     var teaNameLow = (tea.name || "").toLowerCase();
     var nameParts = [];
     if (enName && enName.toLowerCase() !== teaNameLow) nameParts.push(enName);
-    if (native && native.toLowerCase() !== teaNameLow && native.toLowerCase() !== enName.toLowerCase()) nameParts.push(native);
+    if (native && native.toLowerCase() !== teaNameLow && native.toLowerCase() !== enName.toLowerCase() && teaNameLow.indexOf(native.toLowerCase()) === -1 && native.toLowerCase().indexOf(teaNameLow) === -1) nameParts.push(native);
     var nativeText = nameParts.join(" · ");
     var meta = [tea.groupName, tea.tempRange].filter(Boolean).join(" · ");
     var chips = opt.chips || [];
