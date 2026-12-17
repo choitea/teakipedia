@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 232개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 249개 용어, 16개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -7336,6 +7336,295 @@ window.TEAFaiGlossary = {
   "zh-CN": "福建东北部茶产地，长期以白茶闻名，福鼎大白茶等邻近品种在这一带广泛栽培。",
   "zh-TW": "福建東北部茶產地，長期以白茶聞名，福鼎大白茶等鄰近品種在這一帶廣泛栽培。"
  }
-}
+},
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A modified leaf at the base of a flower or inflorescence. In globe amaranth the coloured, papery bracts, not petals, give the flower head its lasting colour.",
+   "ko": "꽃이나 꽃차례 밑에 붙은 변형된 잎입니다. 천일홍에서는 꽃잎이 아니라 색이 든 마른 포엽이 꽃차례의 오래가는 색을 만듭니다.",
+   "zh-CN": "花或花序基部的变态叶。千日红花序持久的色彩来自带色的干苞片，而非花瓣。",
+   "zh-TW": "花或花序基部的變態葉。千日紅花序持久的色彩來自帶色的乾苞片，而非花瓣。"
+  },
+  "id": "bract",
+  "name": {
+   "en": "Bract",
+   "ko": "포엽",
+   "zh-CN": "苞片",
+   "zh-TW": "苞片"
+  },
+  "script": "苞葉"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Gomphrena globosa, an amaranth-family plant whose dried flower heads keep their colour. The red pigment is betalain in the bracts, not anthocyanin.",
+   "ko": "비름과 식물 Gomphrena globosa로, 말린 꽃차례의 색이 오래갑니다. 붉은 색소는 안토시아닌이 아니라 포엽의 베탈레인입니다.",
+   "zh-CN": "苋科植物 Gomphrena globosa，干花序色彩持久。红色素是苞片中的甜菜红素，而非花青素。",
+   "zh-TW": "莧科植物 Gomphrena globosa，乾花序色彩持久。紅色素是苞片中的甜菜紅素，而非花青素。"
+  },
+  "id": "globe-amaranth",
+  "name": {
+   "en": "Globe amaranth",
+   "ko": "천일홍",
+   "zh-CN": "千日红",
+   "zh-TW": "千日紅"
+  },
+  "script": "千日紅"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A plant compound that can release hydrogen cyanide when tissue is crushed or digested. It is why seeds, kernels and young leaves must be distinguished from the parts used as tea.",
+   "ko": "조직이 으깨지거나 소화될 때 시안화수소를 내놓을 수 있는 식물 성분입니다. 씨앗·핵과 어린잎을 차로 쓰는 부위와 구분해야 하는 이유입니다.",
+   "zh-CN": "组织被压碎或消化时可能释放氰化氢的植物成分。这正是种子、果核与嫩叶须与作茶部位区分的原因。",
+   "zh-TW": "組織被壓碎或消化時可能釋放氰化氫的植物成分。這正是種子、果核與嫩葉須與作茶部位區分的原因。"
+  },
+  "id": "cyanogenic-glycoside",
+  "name": {
+   "en": "Cyanogenic glycoside",
+   "ko": "시안배당체",
+   "zh-CN": "氰苷",
+   "zh-TW": "氰苷"
+  },
+  "script": "氰苷"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A large family of plant compounds built from six isoprene units, including ursolic acid and many saponins. Most dissolve poorly in water, so a decoction carries only a limited amount.",
+   "ko": "이소프렌 단위 여섯 개로 이루어진 큰 식물 성분 계열로, 우르솔산과 많은 사포닌이 여기 속합니다. 대체로 물에 잘 녹지 않아 달임으로 옮겨지는 양은 제한적입니다.",
+   "zh-CN": "由六个异戊二烯单位构成的一大类植物成分，熊果酸与许多皂苷属此类。多难溶于水，煎煮带出的量有限。",
+   "zh-TW": "由六個異戊二烯單位構成的一大類植物成分，熊果酸與許多皂苷屬此類。多難溶於水，煎煮帶出的量有限。"
+  },
+  "id": "triterpene",
+  "name": {
+   "en": "Triterpene",
+   "ko": "트리테르펜",
+   "zh-CN": "三萜",
+   "zh-TW": "三萜"
+  },
+  "script": "三萜"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A triterpene found in loquat leaves, apple peel and many herbs. Extract studies on it cannot be read directly as effects of a cup of tea.",
+   "ko": "비파잎과 사과 껍질 등 여러 식물에 든 트리테르펜입니다. 추출물 연구 결과를 차 한 잔의 효능으로 곧바로 읽을 수는 없습니다.",
+   "zh-CN": "存在于枇杷叶、苹果皮等多种植物中的三萜。提取物研究结果不能直接等同于一杯茶的效果。",
+   "zh-TW": "存在於枇杷葉、蘋果皮等多種植物中的三萜。提取物研究結果不能直接等同於一杯茶的效果。"
+  },
+  "id": "ursolic-acid",
+  "name": {
+   "en": "Ursolic acid",
+   "ko": "우르솔산",
+   "zh-CN": "熊果酸",
+   "zh-TW": "熊果酸"
+  },
+  "script": "熊果酸"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Yellow-to-red plant pigments whose breakdown products include ionones, the apricot-like aroma compounds of osmanthus and violet.",
+   "ko": "노란색에서 붉은색을 내는 식물 색소로, 분해 산물인 이오논 계열이 오스만투스와 제비꽃의 살구 같은 향을 만듭니다.",
+   "zh-CN": "呈黄色至红色的植物色素，其分解产物紫罗兰酮类构成桂花与紫罗兰的杏子般香气。",
+   "zh-TW": "呈黃色至紅色的植物色素，其分解產物紫羅蘭酮類構成桂花與紫羅蘭的杏子般香氣。"
+  },
+  "id": "carotenoid",
+  "name": {
+   "en": "Carotenoid",
+   "ko": "카로티노이드",
+   "zh-CN": "类胡萝卜素",
+   "zh-TW": "類胡蘿蔔素"
+  },
+  "script": "類胡蘿蔔素"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The dammarane-type saponins of jiaogulan (Gynostemma). Some resemble or match ginseng saponins in structure, which is a chemical comparison, not proof of the same effect.",
+   "ko": "교고람의 담마란계 사포닌입니다. 일부가 인삼 사포닌과 구조가 같거나 닮았다는 것은 화학적 비교일 뿐 같은 효능의 증거는 아닙니다.",
+   "zh-CN": "绞股蓝的达玛烷型皂苷。部分与人参皂苷结构相同或相似，只是化学比较，并非功效相同的证据。",
+   "zh-TW": "絞股藍的達瑪烷型皂苷。部分與人參皂苷結構相同或相似，只是化學比較，並非功效相同的證據。"
+  },
+  "id": "gypenoside",
+  "name": {
+   "en": "Gypenoside",
+   "ko": "지페노사이드",
+   "zh-CN": "绞股蓝皂苷",
+   "zh-TW": "絞股藍皂苷"
+  },
+  "script": "絞股藍皂苷"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A phenolic aroma compound that dominates oregano oil. Marjoram is distinguished by being led instead by terpinen-4-ol and cis-sabinene hydrate.",
+   "ko": "오레가노 정유의 중심을 이루는 페놀계 향 성분입니다. 마조람은 대신 테르피넨-4-올과 시스-사비넨 수화물이 중심이라는 점으로 구분됩니다.",
+   "zh-CN": "牛至精油的主要酚类香气成分。马郁兰则以松油烯-4-醇与顺式桧烯水合物为主，可由此区分。",
+   "zh-TW": "牛至精油的主要酚類香氣成分。馬鬱蘭則以松油烯-4-醇與順式檜烯水合物為主，可由此區分。"
+  },
+  "id": "carvacrol",
+  "name": {
+   "en": "Carvacrol",
+   "ko": "카르바크롤",
+   "zh-CN": "香芹酚",
+   "zh-TW": "香芹酚"
+  },
+  "script": "香芹酚"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A monoterpene behind the resinous scent of pine needles. It is volatile, so fresh and dried needles, and short and long decoctions, smell quite different.",
+   "ko": "솔잎의 송진 향을 만드는 모노테르펜입니다. 휘발성이 강해 생잎과 말린 잎, 짧게와 오래 달인 물의 향이 크게 다릅니다.",
+   "zh-CN": "构成松针松脂香的单萜。挥发性强，鲜叶与干叶、短煎与久煎的香气差别明显。",
+   "zh-TW": "構成松針松脂香的單萜。揮發性強，鮮葉與乾葉、短煎與久煎的香氣差別明顯。"
+  },
+  "id": "alpha-pinene",
+  "name": {
+   "en": "Alpha-pinene",
+   "ko": "알파피넨",
+   "zh-CN": "α-蒎烯",
+   "zh-TW": "α-蒎烯"
+  },
+  "script": "α-蒎烯"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A coumarin characteristic of Korean angelica (Angelica gigas), distinguishing its chemistry from Chinese angelica, which centres on ferulic acid and ligustilide.",
+   "ko": "참당귀(Angelica gigas)를 대표하는 쿠마린으로, 페룰산과 리구스틸라이드가 중심인 중국 당귀와 성분 구성이 다릅니다.",
+   "zh-CN": "参当归（Angelica gigas）的代表性香豆素，其成分构成不同于以阿魏酸与藁本内酯为主的中国当归。",
+   "zh-TW": "參當歸（Angelica gigas）的代表性香豆素，其成分構成不同於以阿魏酸與藁本內酯為主的中國當歸。"
+  },
+  "id": "decursin",
+  "name": {
+   "en": "Decursin",
+   "ko": "데커신",
+   "zh-CN": "紫花前胡素",
+   "zh-TW": "紫花前胡素"
+  },
+  "script": "紫花前胡素"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "A volatile phthalide that gives Chinese angelica (Angelica sinensis) much of its warm, celery-like aroma; it changes with drying and storage.",
+   "ko": "중국 당귀(Angelica sinensis)의 따뜻하고 셀러리 같은 향을 만드는 휘발성 프탈라이드 성분으로, 건조와 보관에 따라 변합니다.",
+   "zh-CN": "赋予中国当归（Angelica sinensis）温暖芹菜般香气的挥发性苯酞成分，会随干燥与保存而变化。",
+   "zh-TW": "賦予中國當歸（Angelica sinensis）溫暖芹菜般香氣的揮發性苯酞成分，會隨乾燥與保存而變化。"
+  },
+  "id": "ligustilide",
+  "name": {
+   "en": "Ligustilide",
+   "ko": "리구스틸라이드",
+   "zh-CN": "藁本内酯",
+   "zh-TW": "藁本內酯"
+  },
+  "script": "藁本內酯"
+ },
+ {
+  "cat": "leaf",
+  "def": {
+   "en": "A Taiwanese tea cultivar, also called Ruanzhi, prized for floral aroma in lightly oxidised teas such as Wenshan Baozhong and high-mountain oolong.",
+   "ko": "연지라고도 부르는 대만 차 품종으로, 문산포종과 고산우롱 같은 경발효 차에서 꽃향으로 높이 평가됩니다.",
+   "zh-CN": "台湾茶树品种，又称软枝，在文山包种与高山乌龙等轻氧化茶中以花香著称。",
+   "zh-TW": "台灣茶樹品種，又稱軟枝，在文山包種與高山烏龍等輕氧化茶中以花香著稱。"
+  },
+  "id": "qingxin-oolong",
+  "name": {
+   "en": "Qingxin Oolong",
+   "ko": "청심오룡",
+   "zh-CN": "青心乌龙",
+   "zh-TW": "青心烏龍"
+  },
+  "script": "青心烏龍"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The stimulant-laxative glycosides of senna leaf. Gut bacteria convert them to the active form, so the effect is delayed and repeated doses can easily become an overdose.",
+   "ko": "번사엽의 자극성 하제 배당체입니다. 대장 세균이 활성 형태로 바꾸어 작용이 늦게 나타나므로, 짧은 간격의 반복 섭취가 과량으로 이어지기 쉽습니다.",
+   "zh-CN": "番泻叶的刺激性泻药苷类。由大肠细菌转化为活性形式，作用延迟，短间隔重复服用易致过量。",
+   "zh-TW": "番瀉葉的刺激性瀉藥苷類。由大腸細菌轉化為活性形式，作用延遲，短間隔重複服用易致過量。"
+  },
+  "id": "sennoside",
+  "name": {
+   "en": "Sennoside",
+   "ko": "센노사이드",
+   "zh-CN": "番泻苷",
+   "zh-TW": "番瀉苷"
+  },
+  "script": "番瀉苷"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Cinnamomum verum, chiefly from Sri Lanka; thin inner bark rolled in many layers, with far less coumarin than cassia.",
+   "ko": "주로 스리랑카에서 나는 Cinnamomum verum으로, 얇은 내피를 여러 겹 말아 만들며 카시아보다 쿠마린이 훨씬 적습니다.",
+   "zh-CN": "主要产于斯里兰卡的 Cinnamomum verum，薄内皮多层卷制，香豆素含量远低于桂皮。",
+   "zh-TW": "主要產於斯里蘭卡的 Cinnamomum verum，薄內皮多層捲製，香豆素含量遠低於桂皮。"
+  },
+  "id": "ceylon-cinnamon",
+  "name": {
+   "en": "Ceylon cinnamon",
+   "ko": "실론계피",
+   "zh-CN": "锡兰肉桂",
+   "zh-TW": "錫蘭肉桂"
+  },
+  "script": "錫蘭肉桂"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "Cinnamomum cassia and relatives, sold as thick single-layer bark. Its coumarin content is much higher than Ceylon cinnamon, so intake judgement differs by species.",
+   "ko": "Cinnamomum cassia 등 두꺼운 껍질 한 겹으로 유통되는 계피류입니다. 실론계피보다 쿠마린이 훨씬 많아 종에 따라 섭취량 판단이 다릅니다.",
+   "zh-CN": "Cinnamomum cassia 等以厚单层树皮流通的肉桂类。香豆素远高于锡兰肉桂，摄入量判断因种而异。",
+   "zh-TW": "Cinnamomum cassia 等以厚單層樹皮流通的肉桂類。香豆素遠高於錫蘭肉桂，攝入量判斷因種而異。"
+  },
+  "id": "cassia",
+  "name": {
+   "en": "Cassia",
+   "ko": "카시아",
+   "zh-CN": "桂皮",
+   "zh-TW": "桂皮"
+  },
+  "script": "桂皮"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The main aroma compound of cinnamon bark, giving its warm, sweet heat. It is volatile, so old, finely ground cinnamon loses scent first.",
+   "ko": "계피 껍질의 대표 향 성분으로 따뜻하고 달콤한 매운 향을 만듭니다. 휘발성이 있어 오래된 가루 계피는 향부터 빠집니다.",
+   "zh-CN": "肉桂皮的主要香气成分，带来温暖甘甜的辛香。具挥发性，陈旧的肉桂粉先失去香气。",
+   "zh-TW": "肉桂皮的主要香氣成分，帶來溫暖甘甜的辛香。具揮發性，陳舊的肉桂粉先失去香氣。"
+  },
+  "id": "cinnamaldehyde",
+  "name": {
+   "en": "Cinnamaldehyde",
+   "ko": "신남알데하이드",
+   "zh-CN": "肉桂醛",
+   "zh-TW": "肉桂醛"
+  },
+  "script": "肉桂醛"
+ },
+ {
+  "cat": "etc",
+  "def": {
+   "en": "The drink made by pouring hot water over scorched rice left in the pot. Nurungji is the scorched rice itself; sungnyung is the toasty liquor drawn from it.",
+   "ko": "솥에 눌은 밥에 뜨거운 물을 부어 만든 음료입니다. 누룽지가 눌은 밥 자체라면, 숭늉은 거기서 우러난 구수한 물입니다.",
+   "zh-CN": "往锅底锅巴上冲热水制成的饮品。锅巴是焦饭本身，锅巴汤则是从中泡出的焦香汤水。",
+   "zh-TW": "往鍋底鍋巴上沖熱水製成的飲品。鍋巴是焦飯本身，鍋巴湯則是從中泡出的焦香湯水。"
+  },
+  "id": "sungnyung",
+  "name": {
+   "en": "Sungnyung",
+   "ko": "숭늉",
+   "zh-CN": "锅巴汤",
+   "zh-TW": "鍋巴湯"
+  },
+  "script": "鍋巴湯"
+ }
  ]
 };
