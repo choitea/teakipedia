@@ -7,38 +7,6 @@ window.TEAFaiDataDe = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Uganda-Schwarztee",
-    "oneLine": "Ein ostafrikanischer Schwarztee von den Hochländern am Äquator, per CTC zerkleinert: tiefe Tasse und eine Kraft, die Frühstücksmischungen trägt.",
-    "oxidation": "100 %",
-    "ratioNote": "3 g auf 200 ml",
-    "rounds": "1–2 Aufgüsse",
-    "steepBasis": "95–100 °C für 2–3 Minuten; mit Milch 4 g und 4 Minuten.",
-    "origin": "Die Hochländer im Westen und Südwesten, der Rwenzori-Fuß und die Ufer des Victoriasees: Kyenjojo, Kabarole und Kikuube im Westen; Bushenyi, Kanungu, Rukiga und Rubanda im Südwesten; Mukono, Buikwe und Mityana in der Mitte; Zombo westlich des Nils im Nordwesten. Fast das ganze Anbaugebiet liegt über 1.500 m.",
-    "process": "Welken → CTC-Zerkleinern → Oxidation → Trocknen → Sortieren. Der größte Teil ist CTC-Schwarztee, daneben kleine Partien orthodoxen Schwarztees, Grüntees und Weißtees.",
-    "story": "Der Tee kam um 1900 durch Versuchspflanzungen im Botanischen Garten von Entebbe nach Uganda. 1923 aus Indien eingeführtes Saatgut wurde in Entebbe gezogen und nach Nakigalala an der Straße Kampala–Entebbe verpflanzt; 1929 erreichte die erste Sendung Europa. Ab 1945 machten große Plantagen europäischer und asiatischer Siedler ihn zur Exportpflanze, die 1972 mit 23.000 Tonnen ihren Höchststand erreichte und durch die politischen Wirren der siebziger Jahre 1980 auf etwa 1.533 Tonnen fiel. Plantagen und Kleinbauern bauten die Branche gemeinsam wieder auf; eine Studie von 2025 beschreibt 33 % Plantagen und 67 % Kleinbauern mit über 80.000 Haushalten und mehr als 150.000 Beschäftigten. Das Landwirtschaftsministerium nennt 87.264 Tonnen 2022/23, 70.180 Tonnen 2023/24 und 60.463 Tonnen 2024/25. Der größte Teil geht über die Auktion in Mombasa in Teebeutelmischungen weltweit.",
-    "flavor": "Tief kupferrote Tasse mit Malz und geröstetem Brot, etwas Holz, fester Adstringenz und vollem Körper; Farbe und Kraft bleiben auch mit Milch.",
-    "pairing": "Passt zu milchigem Morgentee, Scones und Toast, Bananenkuchen und würzigen Fleischgerichten. Adstringenz und Körper halten dem Milchfett und der Brotsüße stand, und die tiefe Farbe bleibt in der Tasse. Zarte Blütendesserts gehen darunter unter.",
-    "keep": "Dicht verschlossen, trocken und kühl. CTC-Blatt ist zerkleinert und verliert schnell Aroma: innerhalb von sechs Monaten trinken, fern von Feuchtigkeit und Gerüchen.",
-    "brewTip": "95–100 °C für 2–3 Minuten. Für Milch 4 g auf 200 ml 4 Minuten ziehen lassen und dann etwa ein Drittel Milch zugeben.",
-    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
-  },
-  "black-kayu-aro": {
-    "name": "Kayu Aro Schwarztee (Kerinci)",
-    "oneLine": "Ein Hochlandtee aus Indonesiens bekanntestem Garten: Die 1925 von einer niederländischen Firma gebaute Fabrik macht am Westhang des Kerinci-Vulkans auf Sumatra noch immer orthodoxen Schwarztee, auf etwa 1.600 m.",
-    "oxidation": "100 %",
-    "ratioNote": "3 g auf 200 ml",
-    "rounds": "2–3 Aufgüsse",
-    "steepBasis": "95–100 °C für 3–4 Minuten; CTC-Grade 2–3 Minuten.",
-    "origin": "Distrikt Kerinci, Provinz Jambi, Sumatra, am Westhang des Kerinci-Vulkans auf etwa 1.600 m. Der Betrieb bewirtschaftet rund 3.000 ha Tee und Kaffee.",
-    "process": "Welken → Rollen → Oxidation → Trocknen → Sortieren auf der orthodoxen Linie, daneben eine CTC-Linie, die das Blatt klein schneidet. Orthodoxe Grade 1 und 2 führen den Export an, niedrigere Grade gehen in den Inlandsmarkt.",
-    "story": "1925 rodete die niederländische Firma NV HVA Wald für den Garten, und Anfang der dreißiger Jahre begann die Fabrik mit der regulären Produktion. Nach der Verstaatlichung 1959 durchlief sie mehrere Staatsbetriebe und wird heute von PTPN IV PalmCo Region 4, früher PTPN VI, geführt. Ein ANTARA-Bericht von 2011 nannte etwa 5.500 Tonnen im Jahr, wobei orthodoxe Grade 1 und 2 nach Europa, in die USA und nach Asien gingen, während der Tee in Indonesien selbst wenig bekannt blieb. Über hundert Jahre alte Büsche stehen noch, und die letzte Sortierung geschieht von Hand. Die Tourismusangabe, dies sei der zweithöchste Teegarten der Welt, ist amtlich nicht belegt.",
-    "flavor": "Das orthodoxe Blatt ist dunkelbraun mit goldgelben Spitzen, die Tasse reicht von Orangerot bis zu tiefem Rotbraun. Malz und Karamell mit einer leichten Fruchtnote, voller Körper und sauberem Abgang. CTC-Grade sind gleichmäßiger und kräftiger und vertragen Milch gut.",
-    "pairing": "Passt zu milchigem Morgentee, Buttertoast, Curry und gebratenem Reis sowie Zartbitterschokolade. Malz und Karamell verbinden sich mit Gebackenem, und der volle Körper hält Gewürzen stand; zarter Weißfisch kann erdrückt werden.",
-    "keep": "Dicht verschlossen, kühl und trocken. Orthodoxes Blatt ist innerhalb von sechs Monaten bis einem Jahr nach dem Öffnen am besten, CTC innerhalb von sechs Monaten.",
-    "brewTip": "95–100 °C für 3–4 Minuten. Erst kurz probieren, dann verlängern. Zu langes Ziehen macht das saubere Malz trocken und holzig.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia black tea orthodox PTPN Dutch HVA highland garden"
-  },
   "green-longjing": {
     "name": "Longjing vom Westsee",
     "oneLine": "Chinas berühmtester grüner Tee, einst der Liebling eines Kaisers — flache, im Wok geröstete Blätter mit Noten von gerösteter Bohne und Kastanie über einer klaren Süße.",

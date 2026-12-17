@@ -7,38 +7,6 @@ window.TEAFaiDataMs = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Teh Hitam Uganda",
-    "oneLine": "Teh hitam Afrika Timur yang tumbuh di tanah tinggi bawah garis khatulistiwa dan dihancurkan dengan CTC: air seduhan pekat dan kekuatan yang menyokong adunan sarapan.",
-    "oxidation": "100%",
-    "ratioNote": "3 g untuk 200 ml",
-    "rounds": "1–2 seduhan",
-    "steepBasis": "95–100 °C selama 2–3 minit; dengan susu 4 g dan 4 minit.",
-    "origin": "Tanah tinggi barat dan barat daya, kaki Gunung Rwenzori dan tepi Tasik Victoria: Kyenjojo, Kabarole dan Kikuube di barat; Bushenyi, Kanungu, Rukiga dan Rubanda di barat daya; Mukono, Buikwe dan Mityana di tengah; Zombo di barat Sungai Nil, barat laut. Hampir seluruh kawasan teh terletak melebihi 1,500 m.",
-    "process": "Layuan → penghancuran CTC → pengoksidaan → pengeringan → penggredan. Sebahagian besar ialah teh hitam CTC, dengan sedikit teh hitam ortodoks, hijau dan putih.",
-    "story": "Teh masuk ke Uganda sekitar 1900 melalui percubaan di taman botani Entebbe. Benih yang dibawa dari India pada 1923 dibesarkan di Entebbe dan dipindahkan ke Nakigalala di tepi jalan Kampala–Entebbe, dan kiriman pertama sampai ke Eropah pada 1929. Selepas 1945 ladang besar peneroka Eropah dan Asia menjadikannya tanaman eksport, yang mencapai 23,000 tan pada 1972 sebelum jatuh kepada kira-kira 1,533 tan pada 1980 akibat kekacauan politik dekad 1970-an. Ladang dan pekebun kecil kemudian membinanya semula bersama; kajian 2025 menyebut 33% ladang dan 67% pekebun kecil, lebih 80,000 isi rumah dan lebih 150,000 pekerja. Angka Kementerian Pertanian: 87,264 tan pada 2022/23, 70,180 tan pada 2023/24 dan 60,463 tan pada 2024/25. Kebanyakannya melalui lelongan Mombasa ke dalam adunan uncang teh di seluruh dunia.",
-    "flavor": "Warna merah tembaga pekat dengan malt dan roti bakar, sedikit kayu, rasa kelat yang jelas dan badan penuh; warna dan kekuatan kekal dengan susu.",
-    "pairing": "Sesuai dengan teh pagi bersusu, scone dan roti bakar, kek pisang dan hidangan daging pedas. Rasa kelat dan badan penuh mengimbangi lemak susu dan manis roti, dan warna pekat tidak hilang dalam cawan. Pencuci mulut bunga yang halus akan tenggelam.",
-    "keep": "Tertutup rapat, kering dan sejuk. Daun CTC telah hancur dan cepat hilang aroma: minum dalam enam bulan dan jauhkan daripada lembapan dan bau.",
-    "brewTip": "95–100 °C selama 2–3 minit. Untuk susu, 4 g untuk 200 ml selama 4 minit, kemudian tambah kira-kira satu pertiga susu.",
-    "keywords": "teh hitam Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu lelongan Mombasa teh hitam Afrika Timur adunan"
-  },
-  "black-kayu-aro": {
-    "name": "Teh Hitam Kayu Aro (Kerinci)",
-    "oneLine": "Teh tanah tinggi dari kebun teh paling terkenal di Indonesia: kilang yang dibina syarikat Belanda pada 1925 masih menghasilkan teh hitam ortodoks pada ketinggian kira-kira 1,600 m di lereng gunung berapi Kerinci, Sumatra.",
-    "oxidation": "100%",
-    "ratioNote": "3 g untuk 200 ml",
-    "rounds": "2–3 seduhan",
-    "steepBasis": "95–100 °C selama 3–4 minit; gred CTC 2–3 minit.",
-    "origin": "Daerah Kayu Aro, Kabupaten Kerinci, Provinsi Jambi, Sumatra, di lereng barat Gunung Kerinci pada ketinggian kira-kira 1,600 m. Kebun mengurus kira-kira 3,000 ha teh dan kopi.",
-    "process": "Layuan → gulungan → pengoksidaan → pengeringan → penggredan pada barisan ortodoks, bersama barisan CTC yang memotong daun kecil. Gred ortodoks 1 dan 2 mendahului eksport, gred rendah ke pasaran dalam negeri.",
-    "story": "Pada 1925 syarikat Belanda NV HVA membersihkan hutan untuk kebun itu, dan kilangnya memulakan pengeluaran tetap pada awal 1930-an. Selepas dinasionalkan pada 1959 ia melalui beberapa syarikat negeri dan kini diurus PTPN IV PalmCo Wilayah 4, dahulunya PTPN VI. Laporan ANTARA 2011 menyebut kira-kira 5,500 tan setahun, dengan gred ortodoks 1 dan 2 dieksport ke Eropah, Amerika Syarikat dan Asia manakala teh itu kurang dikenali di dalam Indonesia sendiri. Pokok teh berusia lebih seratus tahun masih ada dan penggredan akhir dibuat dengan tangan. Dakwaan pelancongan bahawa ini kebun teh kedua tertinggi di dunia tidak disahkan rekod rasmi.",
-    "flavor": "Daun ortodoks berwarna perang gelap dengan hujung keemasan, air seduhan dari jingga kemerahan hingga perang kemerahan pekat. Malt dan karamel dengan sedikit buah, badan penuh dan akhir yang bersih. Gred CTC lebih seragam dan tajam, serta menerima susu dengan baik.",
-    "pairing": "Sesuai dengan teh pagi bersusu, roti bakar bermentega, kari dan nasi goreng, serta coklat gelap. Malt dan karamel bertemu makanan bakar dan badan penuh bertahan dengan rempah; ikan putih halus boleh terpinggir.",
-    "keep": "Tertutup rapat, sejuk dan kering. Daun ortodoks paling baik dalam enam bulan hingga setahun selepas dibuka; CTC dalam enam bulan.",
-    "brewTip": "95–100 °C selama 3–4 minit. Rasa sebentar dahulu, kemudian panjangkan. Seduhan terlalu lama menjadikan malt yang bersih kering dan berbau kayu.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia teh hitam ortodoks PTPN Belanda HVA kebun tanah tinggi"
-  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Teh hitam dari Fujian yang pucuk emas berbulu halusnya melengkung seperti tapak tangan monyet — koko, madu dan keledek panggang di atas rasa yang lembut dan bulat.",

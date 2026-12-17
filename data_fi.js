@@ -7,38 +7,6 @@ window.TEAFaiDataFi = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Ugandalainen musta tee",
-    "oneLine": "Itäafrikkalainen musta tee päiväntasaajan ylängöltä, CTC-menetelmällä hienonnettu: syvä väri ja voima, joka kantaa aamun sekoitukset.",
-    "oxidation": "100 %",
-    "ratioNote": "3 g / 200 ml",
-    "rounds": "1–2 haudutusta",
-    "steepBasis": "95–100 °C 2–3 minuuttia; maidon kanssa 4 g ja 4 minuuttia.",
-    "origin": "Lännen ja lounaan ylängöt, Rwenzorin rinteet ja Victorianjärven rannat: Kyenjojo, Kabarole ja Kikuube lännessä; Bushenyi, Kanungu, Rukiga ja Rubanda lounaassa; Mukono, Buikwe ja Mityana keskellä; Zombo Niilin länsipuolella luoteessa. Lähes koko viljelyalue on yli 1 500 metrissä.",
-    "process": "Näivetys → CTC-hienonnus → hapetus → kuivaus → lajittelu. Suurin osa on mustaa CTC-teetä, ja lisäksi tulee pieniä eriä ortodoxia mustaa, vihreää ja valkoista teetä.",
-    "story": "Tee tuli Ugandaan noin vuonna 1900 Entebben kasvitieteellisen puutarhan koekasvatuksen kautta. Intiasta 1923 tuodut siemenet kasvatettiin Entebbessä ja siirrettiin Nakigalalaan Kampala–Entebbe-tien varteen, ja ensimmäinen erä saapui Eurooppaan vuonna 1929. Vuodesta 1945 eurooppalaisten ja aasialaisten uudisasukkaiden suurtilat tekivät siitä vientikasvin, joka nousi 23 000 tonniin vuonna 1972, kunnes 1970-luvun levottomuudet pudottivat sen noin 1 533 tonniin vuonna 1980. Tilat ja pienviljelijät rakensivat alan uudelleen yhdessä; vuoden 2025 tutkimus kuvaa 33 % tiloja ja 67 % pienviljelijöitä, yli 80 000 kotitaloutta ja yli 150 000 työntekijää. Maatalousministeriön mukaan tuotanto oli 87 264 tonnia 2022/23, 70 180 tonnia 2023/24 ja 60 463 tonnia 2024/25. Suurin osa menee Mombasan huutokaupan kautta teepusseihin ympäri maailmaa.",
-    "flavor": "Syvä kuparinpunainen väri, mallasta ja paahdettua leipää, hieman puuta, selkeä astringenssi ja täyteläinen runko; väri ja voima kestävät maitoa.",
-    "pairing": "Sopii maidolla juotavaan aamuteehen, skonsseihin ja paahtoleipään, banaanikakkuun ja mausteisiin liharuokiin. Astringenssi ja runko kestävät maidon rasvaa ja leivän makeutta, ja syvä väri näkyy kupissa. Hienostuneet kukkaiset jälkiruoat peittyvät.",
-    "keep": "Tiiviisti suljettuna, kuivassa ja viileässä. CTC-lehti on hienonnettua ja menettää aromia nopeasti: juo kuuden kuukauden kuluessa ja pidä erossa kosteudesta ja hajuista.",
-    "brewTip": "95–100 °C 2–3 minuuttia. Maitoa varten 4 g / 200 ml 4 minuuttia ja lisää sitten noin kolmannes maitoa.",
-    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
-  },
-  "black-kayu-aro": {
-    "name": "Kayu Aro -musta tee (Kerinci)",
-    "oneLine": "Ylängön tee Indonesian tunnetuimmasta puutarhasta: alankomaalaisen yhtiön vuonna 1925 rakentama tehdas valmistaa yhä ortodoxia mustaa teetä noin 1 600 metrissä Kerinci-tulivuoren rinteellä Sumatralla.",
-    "oxidation": "100 %",
-    "ratioNote": "3 g / 200 ml",
-    "rounds": "2–3 haudutusta",
-    "steepBasis": "95–100 °C 3–4 minuuttia; CTC-laadut 2–3 minuuttia.",
-    "origin": "Kerincin piirikunta, Jambin maakunta, Sumatra, Kerinci-tulivuoren länsirinne noin 1 600 metrissä. Tila hoitaa noin 3 000 hehtaaria teetä ja kahvia.",
-    "process": "Näivetys → kääriminen → hapetus → kuivaus → lajittelu ortodox-linjalla, ja sen rinnalla CTC-linja, joka leikkaa lehden hienoksi. Ortodox-luokat 1 ja 2 johtavat vientiä, alemmat luokat menevät kotimaan markkinoille.",
-    "story": "Vuonna 1925 alankomaalainen yhtiö NV HVA raivasi metsää puutarhaa varten, ja tehdas aloitti säännöllisen tuotannon 1930-luvun alussa. Vuoden 1959 kansallistamisen jälkeen se kulki useiden valtionyhtiöiden kautta, ja nyt sitä hoitaa PTPN IV PalmCo alue 4, entinen PTPN VI. ANTARA:n vuoden 2011 jutussa tuotannoksi kerrottiin noin 5 500 tonnia vuodessa, ortodox-luokat 1 ja 2 vietiin Eurooppaan, Yhdysvaltoihin ja Aasiaan, kun taas Indonesiassa tee tunnettiin vähän. Puutarhassa on yli satavuotiaita pensaita, ja viimeinen lajittelu tehdään käsin. Turistien väite maailman toiseksi korkeimmasta teepuutarhasta ei saa vahvistusta virallisista lähteistä.",
-    "flavor": "Ortodox-lehti on tummanruskeaa kultaisin kärjin, ja juoma vaihtelee oranssinpunaisesta syvään punaruskeaan. Mallasta ja karamellia kevyellä hedelmäisellä sävyllä, täyteläinen runko ja puhdas jälkimaku. CTC-laadut ovat tasaisempia ja terävämpiä ja kestävät maitoa hyvin.",
-    "pairing": "Sopii maidolla juotavaan aamuteehen, voileipään, curryn ja paistettuun riisiin sekä tummaan suklaaseen. Mallas ja karamelli kohtaavat paistetun ruoan, ja täyteläinen runko kestää mausteet; herkkä valkoinen kala voi jäädä alleen.",
-    "keep": "Tiiviisti suljettuna, viileässä ja kuivassa. Ortodox-lehti on parhaimmillaan puolesta vuodesta vuoteen avaamisesta, CTC puolen vuoden kuluessa.",
-    "brewTip": "95–100 °C 3–4 minuuttia. Maista ensin lyhyesti ja pidennä sitten. Liian pitkä haudutus tekee puhtaan mallaksen kuivaksi ja puisevaksi.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia musta tee ortodox PTPN alankomaalainen HVA ylänköpuutarha"
-  },
     "green-longjing": {
       "name": "West Lake Longjing",
       "oneLine": "Kiinan tunnetuin vihreä tee, aikoinaan keisarin suosikki — wokissa paahdetut litteät lehdet kukkivat paahdetun pavun ja kastanjan sävyillä kirkkaan makeuden päällä.",

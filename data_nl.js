@@ -7,38 +7,6 @@ window.TEAFaiDataNl = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Oegandese zwarte thee",
-    "oneLine": "Een Oost-Afrikaanse zwarte thee van de hooglanden aan de evenaar, met CTC klein gemaakt: diepe kleur en een kracht die ontbijtmengsels draagt.",
-    "oxidation": "100%",
-    "ratioNote": "3 g op 200 ml",
-    "rounds": "1–2 keer",
-    "steepBasis": "95–100 °C gedurende 2–3 minuten; met melk 4 g en 4 minuten.",
-    "origin": "De westelijke en zuidwestelijke hooglanden, de Rwenzori-voetheuvels en de oevers van het Victoriameer: Kyenjojo, Kabarole en Kikuube in het westen; Bushenyi, Kanungu, Rukiga en Rubanda in het zuidwesten; Mukono, Buikwe en Mityana in het midden; Zombo ten westen van de Nijl in het noordwesten. Bijna het hele teeltgebied ligt boven 1500 m.",
-    "process": "Verwelken → CTC-verkleinen → oxidatie → drogen → sorteren. Het grootste deel is CTC-zwarte thee, naast kleine partijen orthodoxe zwarte, groene en witte thee.",
-    "story": "Thee kwam rond 1900 naar Oeganda via proefaanplant in de botanische tuin van Entebbe. Zaad dat in 1923 uit India kwam werd in Entebbe opgekweekt en naar Nakigalala aan de weg Kampala–Entebbe overgeplant; de eerste zending bereikte Europa in 1929. Vanaf 1945 maakten grote plantages van Europese en Aziatische kolonisten er een exportgewas van, dat in 1972 23.000 ton haalde en door de politieke onrust van de jaren zeventig in 1980 tot ongeveer 1533 ton zakte. Plantages en kleine boeren bouwden de sector samen weer op; een studie uit 2025 beschrijft 33% plantages en 67% kleine boeren, meer dan 80.000 huishoudens en ruim 150.000 werknemers. Het ministerie van Landbouw noteert 87.264 ton in 2022/23, 70.180 in 2023/24 en 60.463 in 2024/25. Het meeste gaat via de veiling van Mombasa naar theezakjesmengsels over de hele wereld.",
-    "flavor": "Diepe koperrode kleur met mout en geroosterd brood, wat hout, stevige wrange kant en volle body; kleur en kracht blijven met melk.",
-    "pairing": "Past bij ochtendthee met melk, scones en toast, bananencake en pittige vleesgerechten. De wrange kant en body weerstaan melkvet en broodzoetheid, en de diepe kleur blijft in het kopje. Delicate bloemige desserts verdwijnen erachter.",
-    "keep": "Luchtdicht, droog en koel. CTC-blad is klein en verliest snel aroma: drink het binnen zes maanden en houd het uit de buurt van vocht en geuren.",
-    "brewTip": "95–100 °C gedurende 2–3 minuten. Voor melk 4 g op 200 ml gedurende 4 minuten en dan ongeveer een derde melk.",
-    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
-  },
-  "black-kayu-aro": {
-    "name": "Kayu Aro zwarte thee (Kerinci)",
-    "oneLine": "Een hooglandthee uit de bekendste tuin van Indonesië: de fabriek die een Nederlands bedrijf in 1925 bouwde, maakt op ongeveer 1600 m op de flank van de Kerinci-vulkaan op Sumatra nog steeds orthodoxe zwarte thee.",
-    "oxidation": "100%",
-    "ratioNote": "3 g op 200 ml",
-    "rounds": "2–3 keer",
-    "steepBasis": "95–100 °C gedurende 3–4 minuten; CTC-graden 2–3 minuten.",
-    "origin": "District Kerinci, provincie Jambi, Sumatra, op de westelijke flank van de Kerinci-vulkaan op ongeveer 1600 m. Het landgoed beheert ongeveer 3000 ha thee en koffie.",
-    "process": "Verwelken → rollen → oxidatie → drogen → sorteren op de orthodoxe lijn, naast een CTC-lijn die het blad klein snijdt. Orthodoxe graden 1 en 2 voeren de export aan, lagere graden gaan naar de binnenlandse markt.",
-    "story": "In 1925 kapte het Nederlandse bedrijf NV HVA bos voor de tuin en begin jaren dertig begon de fabriek met de gewone productie. Na de nationalisatie van 1959 ging ze door verschillende staatsbedrijven en nu beheert PTPN IV PalmCo Regio 4, voorheen PTPN VI, haar. Een bericht van ANTARA uit 2011 noemde ongeveer 5500 ton per jaar, met orthodoxe graden 1 en 2 naar Europa, de Verenigde Staten en Azië, terwijl de thee in Indonesië zelf weinig bekend was. Er staan nog struiken van meer dan honderd jaar oud en de laatste sortering gebeurt met de hand. De toeristische bewering dat dit de op één na hoogste theetuin ter wereld is, wordt door officiële bronnen niet bevestigd.",
-    "flavor": "Het orthodoxe blad is donkerbruin met gouden punten en het nat gaat van oranjerood tot diep roodbruin. Mout en karamel met een lichte fruitnoot, volle body en een schone afdronk. CTC-graden zijn gelijkmatiger en pittiger en verdragen melk goed.",
-    "pairing": "Past bij ochtendthee met melk, botertoast, curry en gebakken rijst, en pure chocolade. Mout en karamel sluiten aan bij gebakken eten en de volle body weerstaat kruiden; delicate witte vis kan erdoor overspoeld worden.",
-    "keep": "Luchtdicht, koel en droog. Orthodox blad is het best binnen een half jaar tot een jaar na opening, CTC binnen een half jaar.",
-    "brewTip": "95–100 °C gedurende 3–4 minuten. Proef eerst kort en verleng daarna. Te lang trekken maakt de schone mout droog en houtig.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesië zwarte thee orthodox PTPN Nederlands HVA hooglandtuin"
-  },
   "green-longjing": {
     "name": "Longjing van het Westmeer",
     "oneLine": "China's meest gevierde groene thee, ooit een keizer's favoriete platte bladeren gefixeerd in een wok, bloeiend met geroosterde boon en kastanje over een heldere zoetheid.",

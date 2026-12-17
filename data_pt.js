@@ -7,38 +7,6 @@ window.TEAFaiDataPt = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Chá preto de Uganda",
-    "oneLine": "Um chá preto da África Oriental cultivado nos planaltos do equador e triturado por CTC: licor profundo e uma força que sustenta as misturas de pequeno-almoço.",
-    "oxidation": "100%",
-    "ratioNote": "3 g para 200 ml",
-    "rounds": "1–2 infusões",
-    "steepBasis": "95–100 °C durante 2–3 minutos; com leite, 4 g e 4 minutos.",
-    "origin": "Os planaltos ocidentais e sudoeste, as encostas do Rwenzori e as margens do lago Vitória: Kyenjojo, Kabarole e Kikuube a oeste; Bushenyi, Kanungu, Rukiga e Rubanda a sudoeste; Mukono, Buikwe e Mityana no centro; Zombo a oeste do Nilo, no noroeste. Quase toda a área de cultivo fica acima de 1.500 m.",
-    "process": "Murchamento → trituração CTC → oxidação → secagem → classificação. A maior parte é chá preto CTC, com pequenos lotes de chá ortodoxo, verde e branco.",
-    "story": "O chá chegou ao Uganda por volta de 1900, com ensaios no jardim botânico de Entebbe. Sementes importadas da Índia em 1923 foram criadas em Entebbe e transplantadas para Nakigalala, na estrada Kampala–Entebbe, e o primeiro carregamento chegou à Europa em 1929. A partir de 1945 as grandes plantações de colonos europeus e asiáticos fizeram dele uma cultura de exportação, que chegou a 23.000 toneladas em 1972 antes de cair para cerca de 1.533 toneladas em 1980 com a instabilidade política dos anos setenta. Plantações e pequenos produtores reconstruíram o setor; um estudo de 2025 descreve 33% de plantações e 67% de pequenos produtores, mais de 80.000 famílias e mais de 150.000 trabalhadores. O Ministério da Agricultura registra 87.264 toneladas em 2022/23, 70.180 em 2023/24 e 60.463 em 2024/25. A maior parte passa pelo leilão de Mombasa para misturas de saqueta em todo o mundo.",
-    "flavor": "Licor vermelho-cobreado profundo, com malte e pão torrado, alguma madeira, adstringência firme e corpo cheio; a cor e a força aguentam o leite.",
-    "pairing": "Combina com chá da manhã com leite, scones e torradas, bolo de banana e pratos de carne condimentados. A adstringência e o corpo sustentam a gordura do leite e o doce do pão, e a cor profunda mantém-se na chávena. Sobremesas florais delicadas ficam abafadas.",
-    "keep": "Fechado, seco e fresco. A folha CTC é triturada e perde aroma depressa: beba-o em seis meses e proteja-o da humidade e dos odores.",
-    "brewTip": "95–100 °C durante 2–3 minutos. Para leite, 4 g para 200 ml durante 4 minutos e depois um terço de leite.",
-    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
-  },
-  "black-kayu-aro": {
-    "name": "Chá preto Kayu Aro (Kerinci)",
-    "oneLine": "Um chá de altitude do jardim mais conhecido da Indonésia: a fábrica que uma empresa holandesa ergueu em 1925 continua a fazer chá ortodoxo a cerca de 1.600 m, na encosta do vulcão Kerinci, em Sumatra.",
-    "oxidation": "100%",
-    "ratioNote": "3 g para 200 ml",
-    "rounds": "2–3 infusões",
-    "steepBasis": "95–100 °C durante 3–4 minutos; os graus CTC, 2–3 minutos.",
-    "origin": "Distrito de Kerinci, província de Jambi, em Sumatra, na encosta ocidental do vulcão Kerinci a cerca de 1.600 m. A propriedade gere cerca de 3.000 ha de chá e café.",
-    "process": "Murchamento → enrolamento → oxidação → secagem → classificação na linha ortodoxa, ao lado de uma linha CTC que corta a folha miúda. Os graus ortodoxos 1 e 2 lideram a exportação e os graus menores vão para o mercado interno.",
-    "story": "Em 1925 a empresa holandesa NV HVA desmatou para o jardim e a fábrica iniciou a produção regular no início dos anos trinta. Depois da nacionalização de 1959 passou por várias empresas estatais e hoje é gerida pela PTPN IV PalmCo Região 4, antes PTPN VI. Uma reportagem da ANTARA de 2011 dava cerca de 5.500 toneladas por ano, com os graus ortodoxos 1 e 2 exportados para a Europa, Estados Unidos e Ásia, enquanto o chá era pouco conhecido na própria Indonésia. Restam arbustos com mais de cem anos e a seleção final é feita à mão. A frase turística de que é o segundo jardim de chá mais alto do mundo não tem confirmação em registos oficiais.",
-    "flavor": "A folha ortodoxa é castanho-escura com pontas douradas e o licor vai do laranja avermelhado ao vermelho acastanhado profundo. Malte e caramelo com uma leve nota de fruta, corpo cheio e final limpo. Os graus CTC são mais uniformes e vivos, e aceitam bem o leite.",
-    "pairing": "Combina com chá da manhã com leite, torradas com manteiga, caril e arroz frito, e chocolate negro. O malte e o caramelo ligam-se aos alimentos assados e o corpo aguenta as especiarias; um peixe branco delicado pode ficar abafado.",
-    "keep": "Fechado, fresco e seco. A folha ortodoxa é melhor entre seis meses e um ano após a abertura; o CTC em seis meses.",
-    "brewTip": "95–100 °C durante 3–4 minutos. Prove curto ao início e alongue depois. Uma infusão muito longa torna o caramelo limpo seco e amadeirado.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia black tea orthodox PTPN Dutch HVA highland garden"
-  },
   "green-longjing": {
     "name": "Longjing do Lago Oeste",
     "oneLine": "O chá verde mais celebrado da China, um dia favorito de um imperador — folhas planas fixadas no wok, florescendo em feijão torrado e castanha sobre uma doçura límpida.",

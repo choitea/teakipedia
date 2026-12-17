@@ -7,38 +7,6 @@ window.TEAFaiDataPl = (function () {
   "use strict";
 
   var TEAS = {
-  "black-uganda": {
-    "name": "Czarna herbata z Ugandy",
-    "oneLine": "Czarna herbata z Afryki Wschodniej, uprawiana na wyżynach przy samym równiku i rozdrabniana metodą CTC: głęboka barwa i moc, która utrzymuje mieszanki śniadaniowe.",
-    "oxidation": "100%",
-    "ratioNote": "3 g na 200 ml",
-    "rounds": "1–2 parzenia",
-    "steepBasis": "95–100 °C przez 2–3 minuty; z mlekiem 4 g i 4 minuty.",
-    "origin": "Wyżyny zachodnie i południowo-zachodnie, podnóża Rwenzori i brzegi jeziora Wiktorii: Kyenjojo, Kabarole i Kikuube na zachodzie; Bushenyi, Kanungu, Rukiga i Rubanda na południowym zachodzie; Mukono, Buikwe i Mityana w środku; Zombo na zachód od Nilu na północnym zachodzie. Prawie cały obszar upraw leży powyżej 1500 m.",
-    "process": "Więdnięcie → rozdrobnienie CTC → utlenianie → suszenie → sortowanie. Większość to czarna herbata CTC, obok niewielkich partii herbaty ortodox, zielonej i białej.",
-    "story": "Herbata trafiła do Ugandy około 1900 roku przez próby w ogrodzie botanicznym w Entebbe. Nasiona sprowadzone z Indii w 1923 roku wyhodowano w Entebbe i przesadzono do Nakigalali przy drodze Kampala–Entebbe, a pierwszy ładunek dotarł do Europy w 1929 roku. Od 1945 roku duże plantacje europejskich i azjatyckich osadników uczyniły ją uprawą eksportową; w 1972 roku zbiory sięgnęły 23 000 ton, by po politycznych wstrząsach lat siedemdziesiątych spaść do około 1533 ton w 1980 roku. Plantacje i drobni rolnicy odbudowali branżę razem; badanie z 2025 roku opisuje 33% plantacji i 67% drobnych rolników, ponad 80 000 gospodarstw i ponad 150 000 pracowników. Według Ministerstwa Rolnictwa: 87 264 ton w roku 2022/23, 70 180 w 2023/24 i 60 463 w 2024/25. Większość przechodzi przez aukcję w Mombasie do mieszanek w torebkach na całym świecie.",
-    "flavor": "Głęboka miedzianoczerwona barwa, słód i podpieczony chleb, nieco drewna, wyraźna cierpkość i pełne ciało; kolor i moc utrzymują się z mlekiem.",
-    "pairing": "Pasuje do porannej herbaty z mlekiem, scones i tostów, ciasta bananowego i ostrych dań mięsnych. Cierpkość i ciało równoważą tłuszcz mleka i słodycz pieczywa, a głęboka barwa nie ginie w filiżance. Delikatne kwiatowe desery zostają pod nim ukryte.",
-    "keep": "Szczelnie zamknięta, w suchym i chłodnym miejscu. Liść CTC jest rozdrobniony i szybko traci aromat: wypij w ciągu sześciu miesięcy, chroniąc przed wilgocią i zapachami.",
-    "brewTip": "95–100 °C przez 2–3 minuty. Do mleka 4 g na 200 ml przez 4 minuty, potem około jednej trzeciej mleka.",
-    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
-  },
-  "black-kayu-aro": {
-    "name": "Czarna herbata Kayu Aro (Kerinci)",
-    "oneLine": "Herbata z wysokości z najbardziej znanego ogrodu Indonezji: fabryka zbudowana przez holenderską firmę w 1925 roku wciąż robi herbatę ortodox na około 1600 m na zboczu wulkanu Kerinci na Sumatrze.",
-    "oxidation": "100%",
-    "ratioNote": "3 g na 200 ml",
-    "rounds": "2–3 parzenia",
-    "steepBasis": "95–100 °C przez 3–4 minuty; klasy CTC 2–3 minuty.",
-    "origin": "Dystrykt Kerinci, prowincja Jambi, Sumatra, zachodnie zbocze wulkanu Kerinci na około 1600 m. Gospodarstwo zarządza około 3000 ha herbaty i kawy.",
-    "process": "Więdnięcie → zwijanie → utlenianie → suszenie → sortowanie na linii ortodox, obok linii CTC, która drobno tnie liść. Eksport prowadzą klasy ortodox 1 i 2, niższe klasy idą na rynek krajowy.",
-    "story": "W 1925 roku holenderska firma NV HVA wykarczowała las pod ogród, a fabryka rozpoczęła regularną produkcję na początku lat trzydziestych. Po nacjonalizacji w 1959 roku przeszła przez kilka przedsiębiorstw państwowych i dziś należy do PTPN IV PalmCo Region 4, dawniej PTPN VI. Doniesienie ANTARA z 2011 roku podawało około 5500 ton rocznie, a klasy ortodox 1 i 2 szły do Europy, USA i Azji, podczas gdy w samej Indonezji herbata była mało znana. W ogrodzie rosną jeszcze krzewy starsze niż sto lat, a ostateczne sortowanie odbywa się ręcznie. Turystyczne zdanie o drugim najwyższym ogrodzie herbacianym świata nie ma potwierdzenia w oficjalnych źródłach.",
-    "flavor": "Liść ortodox jest ciemnobrązowy ze złotymi tipami, a napar od pomarańczowoczerwonego do głębokiego czerwonego brązu. Słód i karmel z lekką nutą owocową, pełne ciało i czysty finisz. Klasy CTC są bardziej równe i ostrzejsze, dobrze przyjmują mleko.",
-    "pairing": "Pasuje do porannej herbaty z mlekiem, tostów z masłem, curry i smażonego ryżu oraz gorzkiej czekolady. Słód i karmel łączą się z pieczonym jedzeniem, a pełne ciało wytrzymuje przyprawy; delikatna biała ryba może zostać przytłumiona.",
-    "keep": "Szczelnie zamknięta, chłodna i sucha. Liść ortodox jest najlepszy w ciągu pół roku do roku po otwarciu, CTC w ciągu pół roku.",
-    "brewTip": "95–100 °C przez 3–4 minuty. Najpierw zaparz krócej, potem wydłużaj. Zbyt długie parzenie czyni czysty słód suchym i drzewnym.",
-    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonezja czarna herbata ortodox PTPN holenderski HVA ogród górski"
-  },
   "green-longjing": {
     "name": "Longjing z Jeziora Zachodniego",
     "oneLine": "Najsłynniejsza zielona herbata Chin, niegdyś ulubiona cesarza — płaskie liście prażone w woku, rozkwitające prażoną fasolą i kasztanem nad czystą słodyczą.",
