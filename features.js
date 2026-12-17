@@ -1201,6 +1201,10 @@
   function memberState() {
     var s = storeGet(MEMBER_KEY, null);
     if (!s) return { plan: "none", rank: 0 };
+    if (s.expiresAt && Number(s.expiresAt) <= Date.now()) {
+      storeSet(MEMBER_KEY, { plan: "none", sku: null, since: Date.now(), source: "expired-gift" });
+      return { plan: "none", rank: 0 };
+    }
     var plan = LEGACY[s.plan] || s.plan;
     if (RANK[plan] == null) return { plan: "none", rank: 0 };
     s.plan = plan;
@@ -1262,8 +1266,10 @@
     });
   }
 
-  function savePlan(plan, sku, source) {
-    storeSet(MEMBER_KEY, { plan: plan, sku: sku, since: Date.now(), source: source });
+  function savePlan(plan, sku, source, expiresAt) {
+    var state = { plan: plan, sku: sku, since: Date.now(), source: source };
+    if (expiresAt) state.expiresAt = Number(expiresAt);
+    storeSet(MEMBER_KEY, state);
   }
 
   function checkPurchases() {
@@ -1503,6 +1509,9 @@
   /* 테스터 증정 코드 — 코드 원문은 넣지 않고 SHA-256 해시만 대조합니다.
      맞는 코드를 넣으면 이 기기에서 다우(개인) 회원 권한이 켜집니다. */
   var TESTER_GIFT_CODE_HASH = "0c2e466deb5e9102b50a78ce123d42bd598b5416152f82af60d91a1081995c53";
+  /* 개인별 1주일 코드 — 원문은 넣지 않고 SHA-256 해시와 만료 시각만 둡니다.
+     발송 시점에 개인 코드 해시를 채우며, 만료 뒤에는 코드 적용과 권한이 모두 끝납니다. */
+  var TESTER_WEEK_CODE_HASHES = [];
   /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (27개 언어) */
   var GIFT_CODE_TEXT = {
     "ko": [
@@ -1786,12 +1795,22 @@
               return ("0" + b.toString(16)).slice(-2);
             })
             .join("");
-          if (hash !== TESTER_GIFT_CODE_HASH) {
+          var weekCode = null;
+          for (var i = 0; i < TESTER_WEEK_CODE_HASHES.length; i++) {
+            if (TESTER_WEEK_CODE_HASHES[i].hash === hash) {
+              weekCode = TESTER_WEEK_CODE_HASHES[i];
+              break;
+            }
+          }
+          if (hash !== TESTER_GIFT_CODE_HASH && (!weekCode || Number(weekCode.expiresAt) <= Date.now())) {
             btn.disabled = false;
             toast(giftCodeText(5));
             return;
           }
-          if (rank() < 1) savePlan("personal", null, "tester-gift");
+          if (rank() < 1) {
+            if (weekCode) savePlan("personal", null, "tester-week", weekCode.expiresAt);
+            else savePlan("personal", null, "tester-gift");
+          }
           toast(giftCodeText(6));
           renderMemberPanel();
           if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
