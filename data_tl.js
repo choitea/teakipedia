@@ -7,6 +7,38 @@ window.TEAFaiDataTl = (function () {
   "use strict";
 
   var TEAS = {
+  "black-uganda": {
+    "name": "Itim na tsaa ng Uganda",
+    "oneLine": "Itim na tsaa mula Silangang Aprika na tumutubo sa matataas na lupain sa ilalim ng ekwador at dinudurog sa CTC: malalim ang kulay at may lakas na sumusuporta sa mga halo para sa almusal.",
+    "oxidation": "100%",
+    "ratioNote": "3 g sa 200 ml",
+    "rounds": "1–2 beses",
+    "steepBasis": "95–100 °C sa 2–3 minuto; may gatas, 4 g at 4 minuto.",
+    "origin": "Ang matataas na lupain sa kanluran at timog-kanluran, paanan ng Rwenzori at baybayin ng Lawa ng Victoria: Kyenjojo, Kabarole at Kikuube sa kanluran; Bushenyi, Kanungu, Rukiga at Rubanda sa timog-kanluran; Mukono, Buikwe at Mityana sa gitna; Zombo sa kanluran ng Nile, hilagang-kanluran. Halos lahat ng taniman ay nasa itaas ng 1,500 m.",
+    "process": "Pagpapalambot → pagdurog ng CTC → oksidasyon → pagpapatuyo → pag-uuri. Karamihan ay itim na tsaang CTC, may maliliit na batch ng orthodox na itim, berde at puting tsaa.",
+    "story": "Dumating ang tsaa sa Uganda noong mga 1900 sa pamamagitan ng pagsubok sa botanikal na hardin ng Entebbe. Ang binhing dinala mula India noong 1923 ay pinalaki sa Entebbe at inilipat sa Nakigalala sa tabi ng kalsadang Kampala–Entebbe, at ang unang kargamento ay umabot sa Europa noong 1929. Mula 1945 ginawa itong pananim na iniluluwas ng malalaking plantasyon ng Europeo at Asyanong naninirahan, na umabot sa 23,000 tonelada noong 1972 bago bumaba sa mga 1,533 tonelada noong 1980 dahil sa kaguluhang pampulitika noong dekada 1970. Muli itong itinayo ng mga plantasyon at maliliit na magsasaka; sinasabi ng pag-aaral noong 2025 ang 33% plantasyon at 67% maliliit na magsasaka, mahigit 80,000 sambahayan at mahigit 150,000 manggagawa. Ayon sa Kagawaran ng Agrikultura: 87,264 tonelada noong 2022/23, 70,180 noong 2023/24 at 60,463 noong 2024/25. Karamihan ay dumadaan sa auction sa Mombasa patungo sa mga halo ng tea bag sa buong mundo.",
+    "flavor": "Malalim na tansong-pulang kulay na may malt at toasted na tinapay, kaunting kahoy, malinaw na pagkakamagat at buong katawan; nananatili ang kulay at lakas kapag may gatas.",
+    "pairing": "Bagay sa tsaang pang-almusal na may gatas, scone at toast, banana cake at maanghang na pagkain ng karne. Ang pagkakamagat at buong katawan ay tumatayo sa taba ng gatas at tamis ng tinapay, at ang malalim na kulay ay hindi nawawala sa tasa. Ang mahihinang bulaklak na panghimagas ay natatakpan.",
+    "keep": "Nakasara nang mahigpit, tuyo at malamig. Ang dahon ng CTC ay durog at mabilis mawalan ng aroma: inumin sa loob ng anim na buwan at ilayo sa halumigmig at amoy.",
+    "brewTip": "95–100 °C sa 2–3 minuto. Para sa gatas, 4 g sa 200 ml sa 4 na minuto, pagkatapos magdagdag ng mga ikatlong bahagi ng gatas.",
+    "keywords": "itim na tsaa Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu auction Mombasa itim na tsaa Silangang Aprika halo"
+  },
+  "black-kayu-aro": {
+    "name": "Itim na tsaa ng Kayu Aro (Kerinci)",
+    "oneLine": "Tsaang mula sa mataas na lupain ng pinakasikat na taniman sa Indonesia: ang pabrikang itinayo ng isang Olandes na kumpanya noong 1925 ay gumagawa pa rin ng orthodox na itim na tsaa sa mga 1,600 m sa gilid ng bulkan Kerinci sa Sumatra.",
+    "oxidation": "100%",
+    "ratioNote": "3 g sa 200 ml",
+    "rounds": "2–3 beses",
+    "steepBasis": "95–100 °C sa 3–4 minuto; mga grade CTC 2–3 minuto.",
+    "origin": "Distrito ng Kayu Aro, Kerinci, lalawigan ng Jambi, Sumatra, sa kanlurang gilid ng bulkan Kerinci sa mga 1,600 m. Ang taniman ay nangangasiwa ng mga 3,000 ha ng tsaa at kape.",
+    "process": "Pagpapalambot → paggulong → oksidasyon → pagpapatuyo → pag-uuri sa orthodox na linya, kasama ang CTC na linya na pumuputol ng dahon nang maliliit. Mga orthodox grade 1 at 2 ang nangunguna sa eksport, ang mabababang grade ay sa lokal na merkado.",
+    "story": "Noong 1925 nilinis ng Olandes na kumpanyang NV HVA ang gubat para sa taniman, at nagsimula ang regular na produksiyon ng pabrika noong unang bahagi ng 1930s. Matapos maisabansa noong 1959 dumaan ito sa ilang kumpanya ng estado at ngayon ay pinapamahalaan ng PTPN IV PalmCo Rehiyon 4, dating PTPN VI. Sinabi ng ulat ng ANTARA noong 2011 ang mga 5,500 tonelada kada taon, ang orthodox grade 1 at 2 ay iniluluwas sa Europa, Estados Unidos at Asya habang ang tsaa ay hindi gaanong kilala sa loob ng Indonesia. May natitira pang punong mahigit isandaang taon at ang huling pag-uuri ay ginagawa sa kamay. Ang turistikong sabi na ito ang ikalawang pinakamataas na taniman ng tsaa sa mundo ay walang kumpirmasyon sa opisyal na tala.",
+    "flavor": "Ang orthodox na dahon ay maitim na kayumanggi na may ginintuang dulo, at ang sabaw ay mula kahel-pula hanggang malalim na pulang kayumanggi. Malt at karamelo na may magaan na prutas, buong katawan at malinis na dulo. Ang mga grade CTC ay mas pantay at matapang, at mabuti sa gatas.",
+    "pairing": "Bagay sa tsaang pang-almusal na may gatas, toast na may mantikilya, kari at sinangag, at dark chocolate. Ang malt at karamelo ay sumasabay sa inihaw at ang buong katawan ay tumatayo sa pampalasa; ang delikadong puting isda ay maaaring matabunan.",
+    "keep": "Nakasara nang mahigpit, malamig at tuyo. Ang orthodox na dahon ay pinakamabuti sa loob ng anim na buwan hanggang isang taon mula sa pagbukas; ang CTC sa loob ng anim na buwan.",
+    "brewTip": "95–100 °C sa 3–4 minuto. Tikman nang maikli muna, pagkatapos pahabain. Ang sobrang tagal ay ginagawang tuyo at kahoy ang malinis na malt.",
+    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia itim na tsaa orthodox PTPN Olandes HVA taniman sa mataas na lupain"
+  },
   "green-longjing": {
     "name": "Longjing ng Kanlurang Lawa",
     "oneLine": "Ang pinakatanyag na berdeng tsaa ng Tsina, na dating paborito ng emperador — ang mga patag na dahon ay ininit sa isang kawali, namumulaklak na may inihaw na buto at kastanyas sa isang malinaw na tamis.",

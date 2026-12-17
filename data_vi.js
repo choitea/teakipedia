@@ -7,6 +7,38 @@ window.TEAFaiDataVi = (function () {
   "use strict";
 
   var TEAS = {
+  "black-uganda": {
+    "name": "Trà đen Uganda",
+    "oneLine": "Trà đen Đông Phi trồng trên cao nguyên ngay dưới xích đạo, được CTC nghiền nhỏ: nước trà sâu màu và sức mạnh đỡ được các công thức trà trộn buổi sáng.",
+    "oxidation": "100%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "1–2 lần",
+    "steepBasis": "95–100 °C trong 2–3 phút; pha với sữa dùng 4 g và 4 phút.",
+    "origin": "Cao nguyên phía tây và tây nam, chân núi Rwenzori và ven hồ Victoria: Kyenjojo, Kabarole và Kikuube ở phía tây; Bushenyi, Kanungu, Rukiga và Rubanda ở tây nam; Mukono, Buikwe và Mityana ở giữa; Zombo phía tây sông Nile ở tây bắc. Gần như toàn bộ vùng trồng nằm trên 1.500 m.",
+    "process": "Héo → nghiền CTC → oxy hóa → sấy → phân loại. Phần lớn là trà đen CTC, kèm ít trà đen orthodox, trà xanh và trà trắng.",
+    "story": "Trà đến Uganda khoảng năm 1900 qua thử nghiệm ở vườn thực vật Entebbe. Hạt giống nhập từ Ấn Độ năm 1923 được ươm tại Entebbe rồi chuyển tới Nakigalala bên đường Kampala–Entebbe, và lô đầu tiên tới châu Âu năm 1929. Từ 1945, các đồn điền lớn của người định cư châu Âu và châu Á biến trà thành cây xuất khẩu, đạt 23.000 tấn năm 1972 trước khi giảm còn khoảng 1.533 tấn năm 1980 vì bất ổn chính trị thập niên 1970. Sau đó đồn điền và nông hộ nhỏ cùng khôi phục; một nghiên cứu năm 2025 mô tả 33% đồn điền và 67% nông hộ nhỏ, hơn 80.000 hộ và hơn 150.000 lao động. Số liệu Bộ Nông nghiệp: 87.264 tấn năm 2022/23, 70.180 tấn năm 2023/24 và 60.463 tấn năm 2024/25. Phần lớn qua đấu giá Mombasa vào các công thức trà túi lọc khắp thế giới.",
+    "flavor": "Nước trà đỏ đồng sâu, hương mạch nha và bánh mì nướng, thoáng mùi gỗ, vị chát rõ và thân trà đầy; màu và lực vẫn còn khi thêm sữa.",
+    "pairing": "Hợp với trà sáng có sữa, bánh scone và bánh mì nướng, bánh chuối và món thịt cay. Vị chát và thân trà đầy cân được chất béo của sữa và độ ngọt của bánh mì, màu sâu không mất trong tách. Các món tráng miệng hoa nhẹ sẽ bị lấp.",
+    "keep": "Đậy kín, để khô và mát. Lá CTC đã vỡ nên mất hương nhanh: uống trong sáu tháng sau khi mở, tránh ẩm và mùi lạ.",
+    "brewTip": "95–100 °C trong 2–3 phút. Nếu dùng sữa, 4 g cho 200 ml trong 4 phút rồi thêm khoảng một phần ba sữa.",
+    "keywords": "trà đen Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu đấu giá Mombasa trà đen Đông Phi trà trộn"
+  },
+  "black-kayu-aro": {
+    "name": "Trà đen Kayu Aro (Kerinci)",
+    "oneLine": "Trà vùng cao từ đồi trà nổi tiếng nhất Indonesia: nhà máy do một công ty Hà Lan xây năm 1925 vẫn làm trà đen orthodox ở độ cao khoảng 1.600 m trên sườn núi lửa Kerinci, Sumatra.",
+    "oxidation": "100%",
+    "ratioNote": "3 g cho 200 ml",
+    "rounds": "2–3 lần",
+    "steepBasis": "95–100 °C trong 3–4 phút; loại CTC 2–3 phút.",
+    "origin": "Huyện Kerinci, tỉnh Jambi, Sumatra, sườn tây núi lửa Kerinci ở độ cao khoảng 1.600 m. Đồn điền quản lý khoảng 3.000 ha trà và cà phê.",
+    "process": "Héo → vò → oxy hóa → sấy → phân loại trên dây chuyền orthodox, bên cạnh dây chuyền CTC cắt lá nhỏ. Loại orthodox 1 và 2 dẫn đầu xuất khẩu, loại thấp hơn vào thị trường trong nước.",
+    "story": "Năm 1925 công ty Hà Lan NV HVA phá rừng làm đồi trà, và nhà máy bắt đầu sản xuất đều đặn vào đầu thập niên 1930. Sau khi quốc hữu hóa năm 1959, nhà máy qua nhiều công ty nhà nước và nay do PTPN IV PalmCo khu vực 4 (trước là PTPN VI) quản lý. Bản tin ANTARA năm 2011 cho biết sản lượng khoảng 5.500 tấn mỗi năm, loại orthodox 1 và 2 xuất sang châu Âu, Mỹ và châu Á, trong khi trà ít được biết ở chính Indonesia. Trong đồi vẫn còn những cây trà hơn trăm tuổi và khâu phân loại cuối làm bằng tay. Câu quảng cáo du lịch rằng đây là đồi trà cao thứ hai thế giới không có hồ sơ chính thức xác nhận.",
+    "flavor": "Lá orthodox màu nâu sẫm có đầu vàng, nước trà từ cam đỏ đến nâu đỏ sâu. Hương mạch nha và caramel với chút trái cây, thân trà đầy và hậu vị sạch. Loại CTC đều hơn và chát hơn, chịu sữa tốt.",
+    "pairing": "Hợp với trà sáng có sữa, bánh mì nướng bơ, cà ri và cơm chiên, sô-cô-la đen. Mạch nha và caramel nối với món nướng, thân trà đầy chịu được gia vị; cá trắng mảnh có thể bị lấn.",
+    "keep": "Đậy kín, để mát và khô. Lá orthodox ngon nhất trong sáu tháng đến một năm sau khi mở; CTC trong sáu tháng.",
+    "brewTip": "95–100 °C trong 3–4 phút. Nếm ngắn trước rồi tăng dần. Pha quá lâu làm mạch nha trong trẻo thành khô và mùi gỗ.",
+    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia trà đen orthodox PTPN Hà Lan HVA đồi trà vùng cao"
+  },
   "black-jinmaohou": {
     "name": "Kim Mao Hầu (Jin Mao Hou – Golden Monkey)",
     "oneLine": "Trà đen Phúc Kiến với những búp trà vàng phủ lông tơ xoăn như bàn tay khỉ — ca cao, mật ong và khoai lang nướng trên nền vị mềm mại, tròn trịa.",

@@ -6,6 +6,38 @@ window.TEAFaiDataIt = (function () {
   "use strict";
 
   var TEAS = {
+  "black-uganda": {
+    "name": "Tè nero dell'Uganda",
+    "oneLine": "Un tè nero dell'Africa orientale cresciuto sugli altopiani dell'equatore e frantumato con il CTC: liquore profondo e una forza che sostiene le miscele da colazione.",
+    "oxidation": "100%",
+    "ratioNote": "3 g per 200 ml",
+    "rounds": "1–2 infusioni",
+    "steepBasis": "95–100 °C per 2–3 minuti; con il latte, 4 g e 4 minuti.",
+    "origin": "Gli altopiani occidentali e sud-occidentali, le pendici del Rwenzori e le rive del lago Vittoria: Kyenjojo, Kabarole e Kikuube a ovest; Bushenyi, Kanungu, Rukiga e Rubanda a sud-ovest; Mukono, Buikwe e Mityana al centro; Zombo a ovest del Nilo, a nord-ovest. Quasi tutta l'area coltivata supera i 1.500 m.",
+    "process": "Appassimento → frantumazione CTC → ossidazione → essiccazione → selezione. La maggior parte è tè nero CTC, con piccoli lotti di tè ortodosso, verde e bianco.",
+    "story": "Il tè arrivò in Uganda intorno al 1900 con prove nell'orto botanico di Entebbe. Semi importati dall'India nel 1923 furono allevati a Entebbe e trapiantati a Nakigalala, sulla strada Kampala–Entebbe, e il primo carico raggiunse l'Europa nel 1929. Dal 1945 le grandi piantagioni di coloni europei e asiatici ne fecero una coltura da esportazione, arrivata a 23.000 tonnellate nel 1972 prima di scendere a circa 1.533 tonnellate nel 1980 per i disordini politici degli anni settanta. Piantagioni e piccoli coltivatori la ricostruirono insieme; uno studio del 2025 descrive un settore con 33% di piantagioni e 67% di piccoli coltivatori, oltre 80.000 famiglie e più di 150.000 lavoratori. Il ministero dell'Agricoltura registra 87.264 tonnellate nel 2022/23, 70.180 nel 2023/24 e 60.463 nel 2024/25. La maggior parte passa dall'asta di Mombasa verso miscele in bustina in tutto il mondo.",
+    "flavor": "Liquore rosso rame profondo, malto e pane tostato, un po' di legno, astringenza netta e corpo pieno; colore e forza reggono il latte.",
+    "pairing": "Si abbina a tè del mattino con latte, scones e toast, torta alla banana e piatti di carne speziati. L'astringenza e il corpo sostengono il grasso del latte e il dolce del pane, e il colore profondo resta nella tazza. I dessert floreali delicati vengono coperti.",
+    "keep": "Chiuso, asciutto e fresco. La foglia CTC è frantumata e perde aroma in fretta: bevetelo entro sei mesi, lontano da umidità e odori.",
+    "brewTip": "95–100 °C per 2–3 minuti. Per il latte, 4 g su 200 ml per 4 minuti e poi un terzo di latte.",
+    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
+  },
+  "black-kayu-aro": {
+    "name": "Tè nero Kayu Aro (Kerinci)",
+    "oneLine": "Un tè d'altura del giardino più noto dell'Indonesia: la fabbrica che una società olandese costruì nel 1925 produce ancora tè ortodosso a circa 1.600 m, sul fianco del vulcano Kerinci, a Sumatra.",
+    "oxidation": "100%",
+    "ratioNote": "3 g per 200 ml",
+    "rounds": "2–3 infusioni",
+    "steepBasis": "95–100 °C per 3–4 minuti; i gradi CTC 2–3 minuti.",
+    "origin": "Distretto di Kerinci, provincia di Jambi, Sumatra, sul versante occidentale del vulcano Kerinci a circa 1.600 m. La tenuta gestisce circa 3.000 ha tra tè e caffè.",
+    "process": "Appassimento → arrotolamento → ossidazione → essiccazione → selezione sulla linea ortodossa, accanto a una linea CTC che taglia la foglia minuta. I gradi ortodossi 1 e 2 guidano l'export, i gradi inferiori vanno al mercato interno.",
+    "story": "Nel 1925 la società olandese NV HVA disboscò per il giardino e la fabbrica iniziò la produzione regolare nei primi anni trenta. Dopo la nazionalizzazione del 1959 passò attraverso diverse aziende di Stato e oggi è gestita da PTPN IV PalmCo Regione 4, già PTPN VI. Un servizio ANTARA del 2011 indicava circa 5.500 tonnellate l'anno, con i gradi ortodossi 1 e 2 esportati in Europa, Stati Uniti e Asia mentre il tè restava poco noto in Indonesia. Restano arbusti di oltre cento anni e la selezione finale è a mano. La frase turistica del secondo giardino di tè più alto del mondo non è confermata da documenti ufficiali.",
+    "flavor": "La foglia ortodossa è bruno scuro con punte dorate e il liquore va dall'arancione rossastro al rosso bruno profondo. Malto e caramello con una nota fruttata leggera, corpo pieno e finale pulito. I gradi CTC sono più uniformi e vivaci, e prendono bene il latte.",
+    "pairing": "Si abbina a tè del mattino con latte, toast al burro, curry e riso fritto, cioccolato fondente. Malto e caramello si legano ai cibi cotti al forno e il corpo regge le spezie; un pesce bianco delicato può essere sovrastato.",
+    "keep": "Chiuso, fresco e asciutto. La foglia ortodossa è migliore entro sei mesi o un anno dall'apertura; il CTC entro sei mesi.",
+    "brewTip": "95–100 °C per 3–4 minuti. Assaggiatelo corto all'inizio, poi allungate. Un'infusione troppo lunga rende il caramello pulito secco e legnoso.",
+    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia black tea orthodox PTPN Dutch HVA highland garden"
+  },
   "green-longjing": {
     "name": "Longjing del Lago dell'Ovest",
     "oneLine": "Il tè verde più celebrato della Cina, un tempo preferito di un imperatore: foglie piatte tostate nel wok, che si aprono in fagioli tostati e castagna su una dolcezza limpida.",

@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 555종을 27개 언어로 수록
+   · 계열 9종 · 품종 557종을 27개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -25822,6 +25822,8 @@ window.TEAFaiData = (function () {
      시간 t- / 향 a- / 바디 b- / 방식 s- / 카페인 c- / 맛 k- / 배전 r- /
      페어링 p- / 우림 w- / 기분 m-  */
   var TRAITS = {
+    "black-uganda": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "black-kayu-aro": "t-morning t-afternoon a-malt a-fruit b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
     "black-malawi": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
     "black-java": "t-morning t-afternoon a-malt a-fruit b-medium k-crisp r-clean s-hot p-meal w-quick c-mid m-calm",
     /* 2026-12-10 thetea 대조 신규 41종 (m1+h1+h2) */
@@ -26191,6 +26193,8 @@ window.TEAFaiData = (function () {
      기존 카페인 특성 태그(c-none/c-low/c-mid/c-high)를 단계로 삼고, 말차·옥로·분말차처럼
      잎째 섭취하거나 농축해 마시는 차는 실제 섭취량에 맞게 단계를 조정했다. */
   var CAFFEINE = {
+    "black-uganda": ["high", 40, 70],
+    "black-kayu-aro": ["high", 40, 70],
     "black-malawi": ["high", 40, 70],
     "black-java": ["high", 40, 70],
     "white-baijian": ["low", 15, 30],
@@ -26752,6 +26756,244 @@ window.TEAFaiData = (function () {
   /* ── BEGIN generated: research ── */
   /* ── 신규 65종 (tea_fai_research/extra_teas.json) ── */
   var EXTRA_TEAS = [
+  {
+    "id": "black-uganda",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "烏",
+    "sub": "Uganda Black Tea",
+    "alias": [
+      "우간다",
+      "우간다 CTC",
+      "르웬조리",
+      "Uganda",
+      "Uganda CTC",
+      "Rwenzori"
+    ],
+    "hz": "烏干達紅茶",
+    "hs": "乌干达红茶",
+    "rom": "Chai ya Uganda",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      180
+    ],
+    "maxSteep": 2,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "우간다",
+      "en": "Uganda",
+      "zh-CN": "乌干达",
+      "zh-TW": "烏干達"
+    },
+    "x": {
+      "ko": [
+        "위조로 수분을 고르게 줄인 잎을 CTC 기계로 부수고 찢고 말아 산화를 한 번에 끌어올린 뒤 건조해 등급별로 나눕니다. 잎이 작아 우리는 시간이 짧고 수색이 진합니다.",
+        "차밭은 우간다 전역이 아니라 서부·남서부 고원과 빅토리아호 주변, 북서 나일강 서쪽에 모여 있습니다. 가장 많이 심는 클론은 303/577로, 소농 조사에서 59%를 차지했습니다."
+      ],
+      "en": [
+        "Withered leaf is crushed, torn and curled by CTC machines, oxidised in one quick pass, then dried and sorted by grade. The small particles brew fast and give a deep colour.",
+        "The gardens are not spread across the whole country but gathered in the western and south-western highlands, around Lake Victoria and west of the Nile in the north-west. Clone 303/577 is the most planted, at 59 per cent in a survey of smallholders."
+      ],
+      "zh-CN": [
+        "萎凋后的叶片经CTC机械压碎、撕裂、卷曲，一次性快速氧化，再干燥分级。颗粒细小，出汤快、汤色深。",
+        "茶园并不遍布全国，而集中在西部与西南部高原、维多利亚湖周边以及西北尼罗河以西。种植最多的无性系是303/577，在小农调查中占59%。"
+      ],
+      "zh-TW": [
+        "萎凋後的葉片經CTC機械壓碎、撕裂、捲曲，一次性快速氧化，再乾燥分級。顆粒細小，出湯快、湯色深。",
+        "茶園並不遍布全國，而集中在西部與西南部高原、維多利亞湖周邊以及西北尼羅河以西。種植最多的無性系是303/577，在小農調查中占59%。"
+      ]
+    },
+    "ko": {
+      "name": "우간다 홍차",
+      "oneLine": "적도 바로 아래 고원에서 자란 잎을 CTC로 부숴 만드는, 진한 수색과 또렷한 힘으로 아침 블렌드를 받치는 동아프리카 홍차입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "1~2회",
+      "steepBasis": "95~100도에서 2~3분. 우유를 넣을 때는 4g으로 4분.",
+      "origin": "우간다 서부·남서부 고원과 르웬조리 산록, 빅토리아호 주변. 키엔조조·카바롤레·키쿠베(서부), 부셰니·카눈구·루키가·루반다(남서부), 무코노·부이크웨·미티아나(중부), 좀보(북서 나일강 서쪽)에 차밭이 흩어져 있고 대부분 해발 1,500m를 넘습니다.",
+      "process": "위조 → CTC 분쇄 → 산화 → 건조 → 등급 분류. 생산의 대부분이 CTC 홍차이고, 소량의 정통 홍차와 녹차·백차도 함께 나옵니다.",
+      "story": "우간다에 차가 들어온 것은 1900년 무렵 엔테베 식물원의 시험 재배에서였습니다. 1923년 인도에서 온 씨앗을 엔테베에서 길러 캄팔라–엔테베 길가의 나키갈랄라로 옮겼고, 1929년 첫 차가 유럽으로 수출됐습니다. 1945년 이후 유럽·아시아 정착민의 대농장이 들어서며 수출 작물로 자리 잡아 1972년 2만 3,000t까지 늘었지만, 1970년대 정치적 혼란으로 1980년에는 1,500t 남짓까지 떨어졌습니다. 이후 농장과 소농을 함께 키워 회복했고, 2025년 연구는 농장 33%·소농 67%, 소농 8만 호 이상, 종사자 15만 명 이상으로 봅니다. 농업부 통계로 2022/23년 8만 7,264t, 2023/24년 7만 180t, 2024/25년 6만 463t이었습니다. 물량은 대부분 케냐 몸바사 경매를 거쳐 세계의 티백 블렌드로 들어갑니다.",
+      "flavor": "진한 적갈색 수색에 맥아와 구운 빵, 살짝 나무 향. 떫음이 또렷하고 바디가 두툼해 우유를 넣어도 색과 힘이 남습니다.",
+      "pairing": "우유를 넣은 아침 홍차, 스콘과 토스트, 바나나 케이크, 매콤한 고기 요리와 잘 맞습니다. 떫음과 두툼한 바디가 우유의 기름기와 빵의 단맛을 받쳐 주고 진한 수색이 음식과 어울립니다. 섬세한 꽃향 디저트는 진한 맛에 묻히니 피하세요.",
+      "brewTip": "95~100도에서 2~3분. 우유를 넣으려면 200ml에 4g으로 4분 진하게 우린 뒤 우유를 3분의 1쯤 넣습니다.",
+      "keep": "밀봉해 건조하고 서늘한 곳에. CTC는 잎이 잘아 향이 빨리 날아가므로 개봉 후 6개월 안에 마시고 습기와 냄새를 피하세요.",
+      "keywords": "우간다 홍차 우간다 CTC 르웬조리 키엔조조 카바롤레 부셰니 카눈구 몸바사 경매 동아프리카 홍차 블렌드"
+    },
+    "en": {
+      "name": "Uganda Black Tea",
+      "oneLine": "An East African black tea grown on equatorial highlands and crushed by CTC into a deep-coloured, forceful cup that carries breakfast blends.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "1–2 infusions",
+      "steepBasis": "95–100 °C for 2–3 minutes; with milk use 4 g and 4 minutes.",
+      "origin": "The western and south-western highlands, the Rwenzori foothills and the Lake Victoria margins: Kyenjojo, Kabarole and Kikuube in the west; Bushenyi, Kanungu, Rukiga and Rubanda in the south-west; Mukono, Buikwe and Mityana in the centre; Zombo west of the Nile in the north-west. Most of the tea area lies above 1,500 m.",
+      "process": "Withering → CTC crushing → oxidation → drying → sorting. CTC black tea is the bulk of the crop, alongside small lots of orthodox black, green and white tea.",
+      "story": "Tea reached Uganda around 1900 through trial planting at the Entebbe botanic garden. Seed imported from India in 1923 was raised at Entebbe and moved to Nakigalala on the Kampala–Entebbe road, and the first consignment reached Europe in 1929. Large estates run by European and Asian settlers made it an export crop from about 1945, and output peaked at 23,000 tonnes in 1972 before the political upheavals of the 1970s cut it to about 1,533 tonnes in 1980. Estates and smallholders then rebuilt it together; a 2025 study describes an industry of 33 per cent estates and 67 per cent smallholders, with more than 80,000 smallholder households and over 150,000 workers. Ministry of Agriculture figures give 87,264 tonnes in 2022/23, 70,180 tonnes in 2023/24 and 60,463 tonnes in 2024/25. Most of it goes through the Mombasa auction into teabag blends around the world.",
+      "flavor": "A deep coppery-red liquor with malt and toasted bread, a little wood, a firm astringency and a full body; colour and strength survive milk.",
+      "pairing": "Milky morning tea, scones and toast, banana cake and spicy meat dishes suit it. Its astringency and body stand up to milk fat and bread sweetness, and the deep colour carries through the cup. Delicate floral desserts are lost behind it.",
+      "brewTip": "95–100 °C for 2–3 minutes. For milk, brew 4 g to 200 ml for 4 minutes, then add about a third milk.",
+      "keep": "Sealed, dry and cool. CTC leaf is broken and loses aroma quickly, so drink it within six months of opening and keep it away from moisture and smells.",
+      "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
+    },
+    "zh-CN": {
+      "name": "乌干达红茶",
+      "oneLine": "赤道高原上生长、以CTC切碎制成的东非红茶——汤色深、力度清楚，是早餐拼配茶的骨架。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "1~2泡",
+      "steepBasis": "95~100度泡2~3分钟;加奶时用4克泡4分钟。",
+      "origin": "乌干达西部、西南部高原、鲁文佐里山麓与维多利亚湖周边。茶园散布在西部(基恩乔乔、卡巴罗莱、基库贝)、西南部(布谢尼、卡农古、鲁基加、鲁班达)、中部(穆科诺、布伊奎、米蒂亚纳)和西北尼罗河以西的宗博,大部分在海拔1500米以上。",
+      "process": "萎凋 → CTC破碎 → 发酵 → 干燥 → 分级。产量大部分是CTC红茶,也少量制作正统红茶、绿茶与白茶。",
+      "story": "茶于1900年前后经恩德培植物园的试种传入乌干达。1923年从印度引进的种子在恩德培育苗,移栽到坎帕拉至恩德培公路旁的纳基加拉拉,1929年第一批茶出口到欧洲。1945年以后欧洲与亚洲移民经营的大庄园让它成为出口作物,1972年产量达2.3万吨;1970年代政治动荡后,1980年只剩约1,533吨。此后庄园与小农共同恢复了产业。2025年一项研究显示庄园占33%、小农占67%,小农超过8万户,从业者超过15万人。农业部统计2022/23年度8万7,264吨、2023/24年度7万180吨、2024/25年度6万463吨。大部分经肯尼亚蒙巴萨拍卖进入世界各地的袋泡茶拼配。",
+      "flavor": "深铜红色汤色,麦芽与烤面包香,一点木质气息;涩感明显、茶体厚实,加奶后颜色与力度仍保留。",
+      "pairing": "加奶的早餐茶、司康与吐司、香蕉蛋糕、香辣肉类菜肴都合适。明显的涩感和厚实茶体能压住奶的油脂与面包的甜,深色汤也不被冲淡。细致的花香甜点会被它盖住。",
+      "brewTip": "95~100度泡2~3分钟。要加奶时,200毫升放4克泡4分钟,再倒入约三分之一的牛奶。",
+      "keep": "密封置于干燥阴凉处。CTC叶片细碎、香气散得快,开封后六个月内喝完,避免受潮与串味。",
+      "keywords": "乌干达红茶 乌干达 CTC 鲁文佐里 基恩乔乔 卡巴罗莱 布谢尼 卡农古 蒙巴萨拍卖 东非红茶 拼配"
+    },
+    "zh-TW": {
+      "name": "烏干達紅茶",
+      "oneLine": "赤道高原上生長、以CTC切碎製成的東非紅茶——湯色深、力度清楚,是早餐拼配茶的骨架。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "1~2泡",
+      "steepBasis": "95~100度泡2~3分鐘;加奶時用4公克泡4分鐘。",
+      "origin": "烏干達西部、西南部高原、魯文佐里山麓與維多利亞湖周邊。茶園散布在西部(基恩喬喬、卡巴羅萊、基庫貝)、西南部(布謝尼、卡農古、魯基加、魯班達)、中部(穆科諾、布伊奎、米蒂亞納)與西北尼羅河以西的宗博,大部分在海拔1500公尺以上。",
+      "process": "萎凋 → CTC破碎 → 發酵 → 乾燥 → 分級。產量大部分是CTC紅茶,也少量製作正統紅茶、綠茶與白茶。",
+      "story": "茶於1900年前後經恩德培植物園的試種傳入烏干達。1923年從印度引進的種子在恩德培育苗,移栽到坎帕拉至恩德培公路旁的納基加拉拉,1929年第一批茶出口到歐洲。1945年以後歐洲與亞洲移民經營的大莊園讓它成為出口作物,1972年產量達2.3萬噸;1970年代政治動盪後,1980年只剩約1,533噸。此後莊園與小農共同恢復了產業。2025年一項研究顯示莊園占33%、小農占67%,小農超過8萬戶,從業者超過15萬人。農業部統計2022/23年度8萬7,264噸、2023/24年度7萬180噸、2024/25年度6萬463噸。大部分經肯亞蒙巴薩拍賣進入世界各地的袋茶拼配。",
+      "flavor": "深銅紅色湯色,麥芽與烤麵包香,一點木質氣息;澀感明顯、茶體厚實,加奶後顏色與力度仍保留。",
+      "pairing": "加奶的早餐茶、司康與吐司、香蕉蛋糕、香辣肉類菜餚都合適。明顯的澀感與厚實茶体能撐住奶的油脂與麵包的甜,深色湯也不被沖淡。細緻的花香甜點會被它蓋住。",
+      "brewTip": "95~100度泡2~3分鐘。要加奶時,200毫升放4公克泡4分鐘,再倒入約三分之一的牛奶。",
+      "keep": "密封置於乾燥陰涼處。CTC葉片細碎、香氣散得快,開封後六個月內喝完,避免受潮與串味。",
+      "keywords": "烏干達紅茶 烏干達 CTC 魯文佐里 基恩喬喬 卡巴羅萊 布謝尼 卡農古 蒙巴薩拍賣 東非紅茶 拼配"
+    },
+    "originCountryCode": "ug"
+  },
+  {
+    "id": "black-kayu-aro",
+    "group": "black",
+    "kind": "tea",
+    "hanja": "葛",
+    "sub": "Kayu Aro Black Tea (Kerinci)",
+    "alias": [
+      "카유아로",
+      "케린치",
+      "케린치 홍차",
+      "Teh Kayu Aro",
+      "Kayu Aro",
+      "Kerinci",
+      "葛林芝"
+    ],
+    "hz": "凱尤阿羅紅茶",
+    "hs": "凯尤阿罗红茶",
+    "rom": "Teh Kayu Aro",
+    "temp": 95,
+    "tempRange": "95~100℃",
+    "leaf": "3g",
+    "water": "200ml",
+    "steeps": [
+      180,
+      240,
+      240
+    ],
+    "maxSteep": 3,
+    "oxidationValue": 100,
+    "traits": "t-morning t-afternoon a-malt a-fruit b-full k-crisp r-clean s-hot s-milk p-meal c-high m-energy",
+    "originCountry": {
+      "ko": "인도네시아",
+      "en": "Indonesia",
+      "zh-CN": "印度尼西亚",
+      "zh-TW": "印尼"
+    },
+    "x": {
+      "ko": [
+        "위조 → 유념 → 산화 → 건조 → 등급 분류. 잎 모양을 살리는 정통 라인과 잘게 부수는 CTC 라인을 함께 운영하며, 두 라인은 등급 차이가 아니라 서로 다른 제품입니다.",
+        "케린치는 지역 이름, 카유아로는 그 안의 차밭과 공장 이름입니다. 차밭은 화산 정상(3,805m)이 아니라 서쪽 기슭 약 1,600m에 있고, 100년이 넘은 차나무가 남아 있습니다."
+      ],
+      "en": [
+        "Withering → rolling → oxidation → drying → sorting. An orthodox line that keeps the leaf in strips runs alongside a CTC line; the two are different products, not quality grades.",
+        "Kerinci is the district; Kayu Aro is the estate and factory area within it. The garden sits at about 1,600 m on the western slope, not at the 3,805 m summit, and century-old bushes remain."
+      ],
+      "zh-CN": [
+        "萎凋 → 揉捻 → 发酵 → 干燥 → 分级。保留叶形的正统线与切碎的CTC线并存,两者是不同产品,不是等级差别。",
+        "葛林芝是地区名,凯尤阿罗是其中的茶园与工厂名。茶园在西侧山麓约1,600米处,不是3,805米的山顶,园中仍有百年以上的茶树。"
+      ],
+      "zh-TW": [
+        "萎凋 → 揉捻 → 發酵 → 乾燥 → 分級。保留葉形的正統線與切碎的CTC線並存,兩者是不同產品,不是等級差別。",
+        "葛林芝是地區名,凱尤阿羅是其中的茶園與工廠名。茶園在西側山麓約1,600公尺處,不是3,805公尺的山頂,園中仍有百年以上的茶樹。"
+      ]
+    },
+    "ko": {
+      "name": "카유아로 홍차 (케린치)",
+      "oneLine": "수마트라 케린치 화산 기슭 1,600m 고원에서 1925년 네덜란드 회사가 세운 공장이 지금도 정통 홍차를 만드는, 인도네시아에서 가장 이름난 고산 차밭의 차입니다.",
+      "oxidation": "100%",
+      "ratioNote": "200ml에 3g",
+      "rounds": "2~3회",
+      "steepBasis": "95~100도에서 3~4분. CTC 등급은 2~3분.",
+      "origin": "수마트라섬 잠비주 케린치군, 케린치 화산 서쪽 기슭의 해발 약 1,600m 고원. 차밭과 커피밭을 합쳐 약 3,000ha를 관리합니다.",
+      "process": "위조 → 유념 → 산화 → 건조 → 등급 분류의 정통 라인과 잎을 잘게 부수는 CTC 라인을 함께 돌립니다. 수출은 정통 1·2등급이 중심이고 국내 시장에는 낮은 등급이 갑니다.",
+      "story": "1925년 네덜란드 회사 NV HVA가 숲을 개간해 차밭을 만들고 1930년대 초부터 공장에서 본격 생산했습니다. 1959년 국유화 뒤 여러 국영회사를 거쳐 지금은 PTPN IV PalmCo의 4지역(옛 PTPN VI)이 맡고 있습니다. 2011년 안타라 통신 보도로는 연 5,500t 정도를 생산해 정통 1·2등급을 유럽·미국·아시아로 수출했고, 인도네시아 안에서는 오히려 이름이 덜 알려져 있었습니다. 차밭에는 100년이 넘은 나무가 남아 있고 마지막 선별은 손으로 합니다. '세계에서 두 번째로 높은 차밭' 같은 관광 홍보 문구는 공식 기록으로 확인되지 않습니다.",
+      "flavor": "정통 잎은 짙은 갈색에 황금빛 팁이 섞이고 찻물은 주황빛이 도는 붉은색입니다. 맥아와 캐러멜, 옅은 과일 향에 바디가 두툼하고 끝맛이 깨끗합니다. CTC 등급은 더 균일하고 떫어서 우유를 잘 받습니다.",
+      "pairing": "우유를 넣은 아침 홍차, 버터 토스트, 카레와 볶음밥, 다크초콜릿과 잘 맞습니다. 맥아와 캐러멜 향이 구운 음식과 이어지고 두툼한 바디가 향신료에 지지 않습니다. 섬세한 흰살생선 요리는 힘에 눌릴 수 있습니다.",
+      "brewTip": "95~100℃에서 3~4분. 처음에는 짧게 우려 맛을 보고 늘리세요. 오래 우리면 깨끗한 맥아 향이 마르고 나무 같은 떫음으로 바뀝니다.",
+      "keep": "밀봉해 서늘하고 건조하게. 정통 잎차는 개봉 후 6개월~1년 안에, CTC는 6개월 안에 향이 살아 있을 때 드세요.",
+      "keywords": "카유아로 케린치 수마트라 잠비 인도네시아 홍차 정통 PTPN 네덜란드 HVA 고산 차밭"
+    },
+    "en": {
+      "name": "Kayu Aro Black Tea (Kerinci)",
+      "oneLine": "A highland tea from Indonesia's best-known garden, where a factory built by a Dutch company in 1925 still makes orthodox black tea at about 1,600 m on the slope of Mount Kerinci in Sumatra.",
+      "oxidation": "100%",
+      "ratioNote": "3 g to 200 ml",
+      "rounds": "2–3 infusions",
+      "steepBasis": "95–100 °C for 3–4 minutes; 2–3 minutes for CTC grades.",
+      "origin": "The Kerinci district of Jambi province, Sumatra, on the western slope of Mount Kerinci at about 1,600 m. The estate manages roughly 3,000 ha of tea and coffee.",
+      "process": "Withering → rolling → oxidation → drying → sorting on the orthodox line, alongside a CTC line that cuts the leaf small. Orthodox grades 1 and 2 lead exports, with lower grades for the domestic market.",
+      "story": "In 1925 the Dutch company NV HVA cleared forest for the garden, and the factory began formal production in the early 1930s. After nationalisation in 1959 it passed through several state operators and is now run by PTPN IV PalmCo Region 4, formerly PTPN VI. A 2011 ANTARA report put output at about 5,500 tonnes a year, with orthodox grades 1 and 2 exported to Europe, the United States and Asia while the tea stayed little known inside Indonesia. Century-old bushes remain and final sorting is by hand. The tourist claim that this is the world's second-highest tea garden is not supported by official records.",
+      "flavor": "Orthodox leaf is dark brown with golden tips, and the liquor runs orange-red to deep red-brown. Malt and caramel with a light fruit note, a full body and a clean finish. CTC grades are more uniform and brisker, and take milk well.",
+      "pairing": "Milky morning tea, buttered toast, curry and fried rice, and dark chocolate suit it. Its malt and caramel meet baked food and its full body stands up to spice; delicate white fish can be overwhelmed.",
+      "brewTip": "95–100 °C for 3–4 minutes. Taste it short at first, then lengthen. A long steep turns the clean malt dry and woody.",
+      "keep": "Sealed, cool and dry. Orthodox leaf is best within six months to a year of opening; drink CTC within six months.",
+      "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesia black tea orthodox PTPN Dutch HVA highland garden"
+    },
+    "zh-CN": {
+      "name": "凯尤阿罗红茶 (葛林芝)",
+      "oneLine": "苏门答腊葛林芝火山山麓约1,600米高原上,1925年荷兰公司建起的工厂至今仍制作正统红茶——印尼最有名的高山茶园之茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3克",
+      "rounds": "2~3泡",
+      "steepBasis": "95~100度泡3~4分钟;CTC等级泡2~3分钟。",
+      "origin": "苏门答腊占碑省葛林芝县,葛林芝火山西侧山麓海拔约1,600米。茶园与咖啡园合计管理约3,000公顷。",
+      "process": "萎凋 → 揉捻 → 发酵 → 干燥 → 分级的正统线与切碎的CTC线并行。出口以正统1、2级为主,较低等级供国内市场。",
+      "story": "1925年荷兰公司NV HVA开垦森林种茶,工厂于1930年代初正式投产。1959年国有化后历经数家国营企业,现由PTPN IV PalmCo第4区域(原PTPN VI)经营。据2011年安塔拉通讯社报道,年产约5,500吨,正统1、2级出口欧洲、美国与亚洲,而在印尼国内反而名声不大。园中仍有百年以上的茶树,最后分选以手工完成。旅游介绍中'世界第二高茶园'的说法没有官方记录佐证。",
+      "flavor": "正统叶片深褐带金黄芽尖,汤色橙红到深红褐。麦芽与焦糖香,一点果香,茶体厚实、收尾干净。CTC等级更均匀、更涩,适合加奶。",
+      "pairing": "加奶的早餐茶、黄油吐司、咖喱与炒饭、黑巧克力都合适。麦芽与焦糖香和烘烤食物相连,厚实的茶体不怕香料;细致的白身鱼可能被压住。",
+      "brewTip": "95~100度泡3~4分钟。先泡短一点尝味再延长。泡得太久,干净的麦芽香会变得干涩、带木质。",
+      "keep": "密封置于阴凉干燥处。正统叶片开封后半年到一年内风味最好;CTC六个月内喝完。",
+      "keywords": "凯尤阿罗 葛林芝 苏门答腊 占碑 印尼 红茶 正统 PTPN 荷兰 HVA 高山茶园"
+    },
+    "zh-TW": {
+      "name": "凱尤阿羅紅茶 (葛林芝)",
+      "oneLine": "蘇門答臘葛林芝火山山麓約1,600公尺高原上,1925年荷蘭公司建起的工廠至今仍製作正統紅茶——印尼最有名的高山茶園之茶。",
+      "oxidation": "100%",
+      "ratioNote": "200毫升配3公克",
+      "rounds": "2~3泡",
+      "steepBasis": "95~100度泡3~4分鐘;CTC等級泡2~3分鐘。",
+      "origin": "蘇門答臘占碑省葛林芝縣,葛林芝火山西側山麓海拔約1,600公尺。茶園與咖啡園合計管理約3,000公頃。",
+      "process": "萎凋 → 揉捻 → 發酵 → 乾燥 → 分級的正統線與切碎的CTC線並行。出口以正統1、2級為主,較低等級供國內市場。",
+      "story": "1925年荷蘭公司NV HVA開墾森林種茶,工廠於1930年代初正式投產。1959年國有化後歷經數家國營企業,現由PTPN IV PalmCo第4區域(原PTPN VI)經營。據2011年安塔拉通訊社報導,年產約5,500噸,正統1、2級出口歐洲、美國與亞洲,而在印尼國內反而名聲不大。園中仍有百年以上的茶樹,最後分選以手工完成。旅遊介紹中「世界第二高茶園」的說法沒有官方紀錄佐證。",
+      "flavor": "正統葉片深褐帶金黃芽尖,湯色橙紅到深紅褐。麥芽與焦糖香,一點果香,茶體厚實、收尾乾淨。CTC等級更均勻、更澀,適合加奶。",
+      "pairing": "加奶的早餐茶、奶油吐司、咖哩與炒飯、黑巧克力都合適。麥芽與焦糖香和烘烤食物相連,厚實的茶體不怕香料;細緻的白身魚可能被壓住。",
+      "brewTip": "95~100度泡3~4分鐘。先泡短一點嚐味再延長。泡得太久,乾淨的麥芽香會變得乾澀、帶木質。",
+      "keep": "密封置於陰涼乾燥處。正統葉片開封後半年到一年內風味最好;CTC六個月內喝完。",
+      "keywords": "凱尤阿羅 葛林芝 蘇門答臘 占碑 印尼 紅茶 正統 PTPN 荷蘭 HVA 高山茶園"
+    },
+    "originCountryCode": "idn"
+  },
   {
     "id": "black-malawi",
     "group": "black",
@@ -51854,9 +52096,11 @@ window.TEAFaiData = (function () {
   "herb-freesia": "t-afternoon t-night a-floral a-fruit b-light k-sweet r-clean s-hot p-dessert c-none m-calm",
 });
 
-  /* ── 555종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
+  /* ── 557종 사진 (실물·계열·유사) (tea_fai_research/tea_photos_map.json) ──
      f=파일(images/teas/), m=exact|family, cr=저작자, lic=라이선스, lu=라이선스 주소, pg=원본 페이지 */
   var PHOTOS = {
+  "black-uganda": {"f":"black-uganda.svg","m":"exact"},
+  "black-kayu-aro": {"f":"black-kayu-aro.svg","m":"exact"},
   "black-malawi": {"f":"black-malawi.svg","m":"exact"},
   "black-java": {"f":"black-java.svg","m":"exact"},
   "green-longjing": {"f":"green-longjing.svg","m":"exact"},
@@ -52415,6 +52659,24 @@ window.TEAFaiData = (function () {
   };
 
   var ORIGIN = {
+  "black-uganda": {
+    "ko": "우간다",
+    "en": "Uganda",
+    "zh-CN": "乌干达",
+    "zh-TW": "烏干達",
+    "yue": "烏干達",
+    "ja": "ウガンダ",
+    "code": "ug"
+  },
+  "black-kayu-aro": {
+    "ko": "인도네시아",
+    "en": "Indonesia",
+    "zh-CN": "印度尼西亚",
+    "zh-TW": "印尼",
+    "yue": "印尼",
+    "ja": "インドネシア",
+    "code": "idn"
+  },
   "white-shuixian-bai": {
     "ko": "중국",
     "en": "China",
@@ -57804,6 +58066,7 @@ window.TEAFaiData = (function () {
       "herb-celosia": "सेलोसिया",
       "herb-blackberryleaf": "Brombeerblatt",
       "black-malawi": "Tiyi",
+      "black-kayu-aro": "Teh Kayu Aro",
       "black-shan-state": "ရှမ်းပြည်နယ် လက်ဖက်ခြောက်"
     };
     if (NATIVE_NAMES[tea.id]) return NATIVE_NAMES[tea.id];

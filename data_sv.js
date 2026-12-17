@@ -7,6 +7,38 @@ window.TEAFaiDataSv = (function () {
   "use strict";
 
   var TEAS = {
+  "black-uganda": {
+    "name": "Ugandiskt svart te",
+    "oneLine": "Ett östafrikanskt svart te odlat på höglandet vid ekvatorn och krossat med CTC: djup färg och en styrka som bär frukostblandningar.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g till 200 ml",
+    "rounds": "1–2 infusioner",
+    "steepBasis": "95–100 °C i 2–3 minuter; med mjölk 4 g och 4 minuter.",
+    "origin": "Höglandet i väster och sydväst, Rwenzoris sluttningar och Victoriastranden: Kyenjojo, Kabarole och Kikuube i väster; Bushenyi, Kanungu, Rukiga och Rubanda i sydväst; Mukono, Buikwe och Mityana i mitten; Zombo väster om Nilen i nordväst. Nästan hela odlingsområdet ligger över 1 500 m.",
+    "process": "Vissning → CTC-krossning → oxidering → torkning → sortering. Största delen är svart CTC-te, vid sidan av små partier ortodoxt svart, grönt och vitt te.",
+    "story": "Teet kom till Uganda omkring 1900 genom provodling i botaniska trädgården i Entebbe. Frö som importerats från Indien 1923 drogs upp i Entebbe och flyttades till Nakigalala vid vägen Kampala–Entebbe, och den första sändningen nådde Europa 1929. Från 1945 gjorde stora plantage med europeiska och asiatiska nybyggare det till en exportgröda som nådde 23 000 ton 1972, innan de politiska oroligheterna på sjuttiotalet sänkte den till omkring 1 533 ton 1980. Plantage och småbrukare byggde sedan upp branschen tillsammans; en studie från 2025 beskriver 33 % plantage och 67 % småbrukare, över 80 000 hushåll och fler än 150 000 anställda. Jordbruksministeriet anger 87 264 ton 2022/23, 70 180 ton 2023/24 och 60 463 ton 2024/25. Det mesta går via auktionen i Mombasa till tepåsblandningar världen över.",
+    "flavor": "Djup kopparfärgad kopp med malt och rostat bröd, lite trä, tydlig strävhet och fyllig kropp; färg och styrka håller med mjölk.",
+    "pairing": "Passar till morgonte med mjölk, scones och rostat bröd, banankaka och kryddiga kötträtter. Strävheten och kroppen står emot mjölkfett och brödets sötma, och den djupa färgen syns i koppen. Känsliga blommiga desserter drunknar.",
+    "keep": "Tätt förslutet, torrt och svalt. CTC-bladet är krossat och tappar arom snabbt: drick inom sex månader och håll det borta från fukt och lukter.",
+    "brewTip": "95–100 °C i 2–3 minuter. För mjölk, 4 g till 200 ml i 4 minuter och tillsätt sedan ungefär en tredjedel mjölk.",
+    "keywords": "Uganda black tea Uganda CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa auction East African black tea blend"
+  },
+  "black-kayu-aro": {
+    "name": "Kayu Aro svart te (Kerinci)",
+    "oneLine": "Ett höjdte från Indonesiens mest kända trädgård: fabriken som ett nederländskt företag byggde 1925 gör fortfarande ortodoxt svart te på omkring 1 600 m på Kerincivulkanens sluttning på Sumatra.",
+    "oxidation": "100 %",
+    "ratioNote": "3 g till 200 ml",
+    "rounds": "2–3 infusioner",
+    "steepBasis": "95–100 °C i 3–4 minuter; CTC-graderna 2–3 minuter.",
+    "origin": "Kerinci distrikt, Jambi provins, Sumatra, på Kerincivulkanens västra sluttning omkring 1 600 m. Godset förvaltar cirka 3 000 ha te och kaffe.",
+    "process": "Vissning → rullning → oxidering → torkning → sortering på den ortodoxa linjen, jämte en CTC-linje som skär bladet smått. Ortodoxa grader 1 och 2 leder exporten och lägre grader går till hemmamarknaden.",
+    "story": "1925 röjde det nederländska företaget NV HVA skog för trädgården, och i början av trettiotalet startade fabriken sin ordinarie produktion. Efter nationaliseringen 1959 gick den genom flera statliga bolag och drivs nu av PTPN IV PalmCo region 4, tidigare PTPN VI. En ANTARA-rapport från 2011 angav omkring 5 500 ton per år, med ortodoxa grader 1 och 2 till Europa, USA och Asien medan teet var föga känt i Indonesien självt. Buskar som är över hundra år gamla står kvar och slutsorteringen sker för hand. Turistpåståendet att detta är världens näst högsta teträdgård stöds inte av officiella uppgifter.",
+    "flavor": "Det ortodoxa bladet är mörkbrunt med gyllene tips och drycken går från orange-röd till djup rödbrun. Malt och kola med en lätt fruktnot, fyllig kropp och ren avslutning. CTC-graderna är jämnare och vassare och tar mjölk väl.",
+    "pairing": "Passar till morgonte med mjölk, smörrostat bröd, curry och stekt ris samt mörk choklad. Malt och kola möter bakat och den fylliga kroppen står emot kryddor; känslig vit fisk kan överröstas.",
+    "keep": "Tätt förslutet, svalt och torrt. Ortodoxt blad är bäst inom sex månader till ett år efter öppning; CTC inom sex månader.",
+    "brewTip": "95–100 °C i 3–4 minuter. Smaka kort först och förläng sedan. För lång tid gör den rena malten torr och träig.",
+    "keywords": "Kayu Aro Kerinci Sumatra Jambi Indonesien svart te ortodox PTPN nederländskt HVA höjdträdgård"
+  },
     "green-longjing": {
       "name": "West Lake Longjing",
       "oneLine": "Kinas mest firade gröna te, en gång en kejsares favorit — platta blad rostade i wok, som blommar med rostad böna och kastanj över en klar sötma.",

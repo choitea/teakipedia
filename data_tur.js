@@ -7,6 +7,38 @@ window.TEAFaiDataTur = (function () {
   "use strict";
 
   var TEAS = {
+  "black-uganda": {
+    "name": "Uganda siyah çayı",
+    "oneLine": "Ekvator'un hemen altındaki yaylalarda yetişen ve CTC ile kırılan bir Doğu Afrika siyah çayı: koyu renk ve kahvaltı harmanlarını taşıyan bir güç.",
+    "oxidation": "100%",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "1–2 demleme",
+    "steepBasis": "95–100 °C'de 2–3 dakika; sütle 4 g ve 4 dakika.",
+    "origin": "Batı ve güneybatı yaylaları, Rwenzori etekleri ve Victoria Gölü kıyıları: batıda Kyenjojo, Kabarole ve Kikuube; güneybatıda Bushenyi, Kanungu, Rukiga ve Rubanda; ortada Mukono, Buikwe ve Mityana; kuzeybatıda Nil'in batısındaki Zombo. Çay alanının neredeyse tamamı 1.500 m'nin üzerinde.",
+    "process": "Soldurma → CTC kırma → oksidasyon → kurutma → sınıflandırma. Üretimin büyük bölümü CTC siyah çay; az miktarda ortodoks siyah, yeşil ve beyaz çay da yapılıyor.",
+    "story": "Çay Uganda'ya 1900 dolayında Entebbe botanik bahçesindeki denemelerle geldi. 1923'te Hindistan'dan getirilen tohumlar Entebbe'de yetiştirilip Kampala–Entebbe yolu kıyısındaki Nakigalala'ya taşındı ve ilk parti 1929'da Avrupa'ya ulaştı. 1945'ten sonra Avrupalı ve Asyalı yerleşimcilerin büyük çiftlikleri çayı ihraç ürünü yaptı; üretim 1972'de 23.000 tona çıktı, 1970'lerin siyasi çalkantılarıyla 1980'de yaklaşık 1.533 tona indi. Ardından çiftlikler ve küçük üreticiler sektörü birlikte yeniden kurdu; 2025 tarihli bir araştırma %33 çiftlik, %67 küçük üretici, 80.000'i aşkın hane ve 150.000'i aşkın çalışan bildiriyor. Tarım Bakanlığı verileri 2022/23'te 87.264 ton, 2023/24'te 70.180 ton, 2024/25'te 60.463 ton. Büyük bölümü Mombasa müzayedesinden geçip dünyanın poşet çay harmanlarına giriyor.",
+    "flavor": "Koyu bakır kırmızısı renk, malt ve kızarmış ekmek, hafif odunsu not, belirgin burukluk ve dolgun gövde; sütle renk ve güç kalıyor.",
+    "pairing": "Sütlü sabah çayı, skon ve tost, muzlu kek ve baharatlı et yemekleriyle iyi gider. Burukluk ve dolgun gövde sütün yağını ve ekmeğin tatlılığını dengeler, koyu renk fincanda kaybolmaz. İnce çiçeksi tatlılar bunun altında kalır.",
+    "keep": "Sıkıca kapalı, kuru ve serin. CTC yaprağı kırılmıştır ve aromayı hızla kaybeder: açtıktan sonra altı ay içinde için, nemden ve kokulardan koruyun.",
+    "brewTip": "95–100 °C'de 2–3 dakika. Süt için 200 ml'ye 4 g, 4 dakika, sonra yaklaşık üçte bir süt.",
+    "keywords": "Uganda siyah çayı CTC Rwenzori Kyenjojo Kabarole Bushenyi Kanungu Mombasa müzayedesi Doğu Afrika harman"
+  },
+  "black-kayu-aro": {
+    "name": "Kayu Aro siyah çayı (Kerinci)",
+    "oneLine": "Endonezya'nın en bilinen bahçesinden bir yayla çayı: Hollandalı bir şirketin 1925'te kurduğu fabrika, Sumatra'daki Kerinci yanardağının yamacında yaklaşık 1.600 m'de hâlâ ortodoks siyah çay üretiyor.",
+    "oxidation": "100%",
+    "ratioNote": "200 ml'ye 3 g",
+    "rounds": "2–3 demleme",
+    "steepBasis": "95–100 °C'de 3–4 dakika; CTC sınıfları 2–3 dakika.",
+    "origin": "Sumatra, Jambi ili, Kerinci ilçesi; Kerinci yanardağının batı yamacında yaklaşık 1.600 m. Çiftlik çay ve kahve olmak üzere yaklaşık 3.000 hektarı yönetiyor.",
+    "process": "Soldurma → kıvırma → oksidasyon → kurutma → sınıflandırma ortodoks hatta, yaprağı ince kesen CTC hattıyla birlikte yürüyor. İhracatta ortodoks 1. ve 2. sınıflar önde, alt sınıflar iç pazara gidiyor.",
+    "story": "1925'te Hollandalı NV HVA şirketi ormanı açarak bahçeyi kurdu, fabrika 1930'ların başında düzenli üretime geçti. 1959'da kamulaştırıldıktan sonra birkaç kamu şirketi el değiştirdi; bugün PTPN IV PalmCo 4. bölge (eski PTPN VI) işletiyor. 2011 tarihli ANTARA haberine göre yılda yaklaşık 5.500 ton üretiliyor, ortodoks 1. ve 2. sınıflar Avrupa, ABD ve Asya'ya gidiyor, çay Endonezya içinde ise pek bilinmiyordu. Bahçede yüz yılı aşkın çalılar var ve son ayıklama elle yapılıyor. Dünyanın ikinci en yüksek çay bahçesi olduğu yolundaki turistik ifade resmî kayıtlarla doğrulanmıyor.",
+    "flavor": "Ortodoks yaprak koyu kahverengi ve altın uçlu; dem turuncu kırmızıdan koyu kızıl kahveye gidiyor. Malt ve karamel, hafif meyve notası, dolgun gövde ve temiz bitiş. CTC sınıfları daha düzgün ve keskin, sütü iyi taşıyor.",
+    "pairing": "Sütlü sabah çayı, tereyağlı tost, köri ve kızarmış pilav, bitter çikolatayla iyi gider. Malt ve karamel fırınlanmış yemeklere bağlanır, dolgun gövde baharata dayanır; narin beyaz balık bunun altında kalabilir.",
+    "keep": "Sıkıca kapalı, serin ve kuru. Ortodoks yaprak açıldıktan sonra altı ay ile bir yıl arasında en iyidir; CTC altı ay içinde.",
+    "brewTip": "95–100 °C'de 3–4 dakika. Önce kısa demleyip tadına bakın, sonra süreyi uzatın. Fazla demleme temiz maltı kurutup odunsu yapar.",
+    "keywords": "Kayu Aro Kerinci Sumatra Jambi Endonezya siyah çay ortodoks PTPN Hollandalı HVA yayla bahçesi"
+  },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
     "oneLine": "Altın tüylü tomurcukları bir maymun pençesi gibi kıvrılan bir Fujian siyah çayı — yumuşak, dolgun gövdenin üzerinde kakao, bal ve közlenmiş tatlı patates.",

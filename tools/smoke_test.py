@@ -41,6 +41,7 @@ function El(sel, tag) {
   this.style = {};
   this.children = [];
   this.__attrs = {};
+  this.dataset = {};
   this.classList = {
     __on: {},
     add: function (c) { this.__on[c] = 1; },
@@ -309,28 +310,28 @@ def main():
     print(json.dumps(result, ensure_ascii=False, indent=2))
     ok = (
         not result["errors"]
-        and result["teas"] == 547
-        and result["teaWithPhoto"] == 547
-        and result["teaWithCountry"] == 547
+        and result["teas"] == 557
+        and result["teaWithPhoto"] == 557
+        and result["teaWithCountry"] == 557
         and result["teaListHtml"] > 1000
         and result["storeHtml"] > 1000
         and result["memberHtml"] > 100
         and result["lensHtml"] > 100
-        and result["leafCount"] == "1094"
-        and result["teaIdsOk"] == 547
-        and result["cafTeas"] == 547
-        and result["yueCantonese"] == 540
-        and result["hiTeas"] == 547
-        and result["thTeas"] == 547
-        and result["viTeas"] == 547
-        and result["arTeas"] == 547
-        and result["indTeas"] == 547
-        and result["turTeas"] == 547
-        and result["esTeas"] == 547
-        and result["frTeas"] == 547
-        and result["msTeas"] == 547
-        and result["ruTeas"] == 547
-        and result["deTeas"] == 547
+        and result["leafCount"] == "1114"
+        and result["teaIdsOk"] == 557
+        and result["cafTeas"] == 557
+        and result["yueCantonese"] == 534
+        and result["hiTeas"] == 557
+        and result["thTeas"] == 557
+        and result["viTeas"] == 557
+        and result["arTeas"] == 557
+        and result["indTeas"] == 557
+        and result["turTeas"] == 557
+        and result["esTeas"] == 557
+        and result["frTeas"] == 557
+        and result["msTeas"] == 557
+        and result["ruTeas"] == 557
+        and result["deTeas"] == 557
         and result["hiGroups"] == 9
         and result["thGroups"] == 9
         and result["viGroups"] == 9
