@@ -247,7 +247,7 @@ window.TEAFaiI18N = (function () {
       "detail.varieties": "대표 품종",
       "detail.flavor": "향미 노트",
       "detail.pairing": "티타임 • 음식 페어링",
-      "detail.keep": "보관 방법 • 구매 요령",
+      "detail.keep": "구매 요령 • 보관 방법",
       "detail.brew": "우리기 포인트",
       "guide.toTimer": "이 차로 타이머 맞추기",
       "detail.reviews": "이 차의 시음 리뷰",
