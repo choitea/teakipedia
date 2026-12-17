@@ -3510,24 +3510,33 @@
       });
     });
   }
-  /* 관능 평가표 — 회원 시음 리뷰(커뮤니티)의 향·맛 평가 평균을
-     차 상세의 보관·구매 다음, 연관 차종 앞에 보여 줍니다.
-     향 먼저, 그 다음 맛. 서버 글은 늦게 도착할 수 있어 도착하면 다시 채웁니다. */
+  /* 관능 평가표 — 회원 시음 리뷰(커뮤니티)와 내 개인 시음 기록의
+     향·맛 평가 평균을 차 상세의 보관·구매 다음, 연관 차종 앞에 보여 줍니다.
+     향 먼저, 그 다음 맛. 서버 글은 늦게 도착할 수 있어 도착하면 다시 채웁니다.
+     개인 기록만 있고 커뮤니티 리뷰가 없어도 평균이 0으로 남지 않게 합니다. */
   function sensoryData(item) {
     var hiddenIds = loadHidden();
     var seen = {}, sum = {}, count = 0;
+    function addScores(key, radar, flavors) {
+      if (!key || seen[key]) return;
+      var scores = normRadar(radar, flavors);
+      var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
+      if (!has) return;
+      seen[key] = true;
+      count++;
+      Object.keys(scores).forEach(function (k) { sum[k] = (sum[k] || 0) + scores[k]; });
+    }
     allPosts().forEach(function (post) {
       if (!post || post.seed || post.type !== "review") return;
       if (isPostHidden(post.id, hiddenIds)) return;
       var match = post.teaId === item.id ||
         (!post.teaId && String(post.teaName || "").trim() === item.name);
-      if (!match || seen[post.id]) return;
-      var scores = normRadar(post.radar, post.flavors);
-      var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
-      if (!has) return;
-      seen[post.id] = true;
-      count++;
-      Object.keys(scores).forEach(function (k) { sum[k] = (sum[k] || 0) + scores[k]; });
+      if (!match) return;
+      addScores("post:" + post.id, post.radar, post.flavors);
+    });
+    loadNotes().forEach(function (note) {
+      if (!note || note.teaId !== item.id) return;
+      addScores("note:" + note.id, note.radar, note.flavors);
     });
     var avg = {};
     RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
@@ -5597,7 +5606,7 @@
         toast(t("toast.saved"));
         var slot = form.closest("[data-rec-form-slot]");
         if (form.closest("#view-records")) renderRecords();
-        else refreshMyRecord(teaId);
+        else { refreshMyRecord(teaId); refreshSensory(); }
         if (slot) slot.innerHTML = "";
       });
     });
@@ -5618,7 +5627,7 @@
         saveNotes(loadNotes().filter(function (n) { return n.id !== id; }));
         toast(t("toast.deleted"));
         if (btn.closest("#view-records")) renderRecords();
-        else if (rec) refreshMyRecord(rec.teaId);
+        else if (rec) { refreshMyRecord(rec.teaId); refreshSensory(); }
       });
     });
     $$("[data-rec-open]", root).forEach(function (btn) {
