@@ -95,7 +95,8 @@
     ind: "reading_ind.js",
     de: "reading_de.js",
     pt: "reading_pt.js",
-    nl: "reading_nl.js"
+    nl: "reading_nl.js",
+    pl: "reading_pl.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
