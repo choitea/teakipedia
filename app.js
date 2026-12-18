@@ -3600,20 +3600,25 @@
       });
     });
   }
-  /* 관능 평가표 — 회원 시음 리뷰(커뮤니티)와 내 개인 시음 기록의
-     향·맛 평가 평균을 차 상세의 보관·구매 다음, 연관 차종 앞에 보여 줍니다.
-     향 먼저, 그 다음 맛. 서버 글은 늦게 도착할 수 있어 도착하면 다시 채웁니다.
-     개인 기록만 있고 커뮤니티 리뷰가 없어도 평균이 0으로 남지 않게 합니다. */
+  /* 관능 평가표 — 차마다 표는 무조건 하나만 보여 줍니다. 티키피디아
+     기본 평가(sensory.js)와 회원 시음 리뷰(커뮤니티)·내 개인 시음 기록을
+     모두 같은 표에 데이터로 쌓아 향6·맛6 평균(소수)으로 표시합니다.
+     무카페인 제외 433종은 처음에 총 3개 평가가 평균에 들어갑니다:
+     회원 평가가 없으면 티키피디아 평가 3개, 회원 리뷰 2건이 있으면
+     (예: 철관음) 티키피디아 평가 1개만 더해 총 3개입니다. 이후 회원
+     평가가 쌓이면 같은 평균에 계속 누적됩니다(티키피디아 기본 평가
+     1개는 기준 데이터로 남습니다). 무카페인은 새 평가를 추가하지 않고
+     기존 기본 평가 1개와 회원 평가를 한 표 평균으로 합칩니다. */
   function sensoryData(item) {
     var hiddenIds = loadHidden();
-    var seen = {}, sum = {}, count = 0;
+    var seen = {}, sum = {}, memberCount = 0;
     function addScores(key, radar, flavors) {
       if (!key || seen[key]) return;
       var scores = normRadar(radar, flavors);
       var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
       if (!has) return;
       seen[key] = true;
-      count++;
+      memberCount++;
       Object.keys(scores).forEach(function (k) { sum[k] = (sum[k] || 0) + scores[k]; });
     }
     allPosts().forEach(function (post) {
@@ -3628,19 +3633,35 @@
       if (!note || note.teaId !== item.id) return;
       addScores("note:" + note.id, note.radar, note.flavors);
     });
+    /* 티키피디아 기본 평가 데이터 — 무카페인 제외 차는 처음 총 3개가
+       되도록 회원 평가 수에 맞춰 넣고, 무카페인은 기존 1개만 넣습니다. */
+    var basic = basicSensoryScores(item);
+    var extras = extraSensoryScores(item);
+    var seeds = [];
+    if (basic) {
+      if (extras.length) {
+        var seedCount = Math.max(1, 3 - memberCount);
+        seeds = [basic].concat(extras).slice(0, seedCount);
+      } else {
+        seeds = [basic];
+      }
+    }
+    seeds.forEach(function (scores) {
+      Object.keys(scores).forEach(function (k) { sum[k] = (sum[k] || 0) + scores[k]; });
+    });
+    var count = memberCount + seeds.length;
     var avg = {};
     RADAR_GROUPS.forEach(function (g) { g.axes.forEach(function (a) {
       avg[a.id] = count ? (sum[a.id] || 0) / count : 0;
     }); });
-    var title = radarText(15);
-    var note = count ? radarText(17).replace("{n}", count) : radarText(18);
-    return { avg: avg, count: count, title: title, note: note };
+    var caution = (item.id === "herb-iris" || item.id === "herb-freesia")
+      ? " " + radarText(23) : "";
+    var title = radarText(15) + (count ? " (" + count + ")" : "");
+    var note = basic ? radarText(21) + caution
+      : (memberCount ? radarText(17).replace("{n}", memberCount) : radarText(18));
+    return { avg: avg, count: count, memberCount: memberCount,
+      seedCount: seeds.length, title: title, note: note };
   }
-  /* 관능 평가표 — 무카페인 제외 433종은 차종마다 평가 총 3개를 하나의
-     관능 평가표 아래 번호로 보여 줍니다(sensory.js). 회원 평가가 있으면
-     그 평균이 3개 중 하나로 들어가고(예: 철관음), 없으면 기본 평가에
-     추가 평가 2개를 더해 3개입니다. 무카페인은 기존 기본 평가와 회원
-     평균 표시를 그대로 한 구획 안에 보여 줍니다. */
   function sensoryScoresRaw(raw) {
     if (!raw || raw.length !== 12) return null;
     var ids = ["floral", "fruit", "medicinal", "roast", "grain", "herb",
@@ -3656,35 +3677,12 @@
     if (!Array.isArray(raw)) return [];
     return raw.map(sensoryScoresRaw).filter(Boolean);
   }
+  /* 표는 하나만: 쌓인 평가 전체의 평균 레이더 하나를 보여 줍니다. */
   function sensoryHtml(item) {
     var data = sensoryData(item);
-    var basic = basicSensoryScores(item);
-    var extras = extraSensoryScores(item);
-    var evals = [];
-    if (basic) {
-      var caution = (item.id === "herb-iris" || item.id === "herb-freesia")
-        ? " " + radarText(23) : "";
-      evals.push({ scores: basic, note: radarText(21) + caution });
-      /* 회원 평균이 있으면 그 평균까지 총 3개, 없으면 추가 평가로 3개 */
-      var showExtras = data.count > 0 ? 1 : 2;
-      extras.slice(0, showExtras).forEach(function (scores) {
-        evals.push({ scores: scores, note: radarText(21) });
-      });
-    }
-    /* 회원 평균: 평가가 있으면 3개 중 하나, 무카페인처럼 추가 평가가
-       없는 차는 기존대로 회원 평균 구획을 함께 보여 줍니다. */
-    if (data.count > 0 || !extras.length) {
-      evals.push({ scores: data.avg, note: data.note });
-    }
-    var html = '<div class="detail sensory-detail"><h4>' +
-      esc(radarText(15)) + "</h4>";
-    evals.forEach(function (ev, i) {
-      html += '<div class="sensory-eval"><h5>' + esc(radarText(15) + " " + (i + 1)) +
-        "</h5>" + flavorRadarHtml(ev.scores, false, null, true) +
-        '<p class="sensory-note">' + esc(ev.note) + "</p></div>";
-    });
-    html += "</div>";
-    return html;
+    return '<div class="detail sensory-detail"><h4>' + esc(data.title) + "</h4>" +
+      flavorRadarHtml(data.avg, false, null, true) +
+      '<p class="sensory-note">' + esc(data.note) + "</p></div>";
   }
   function fillSensory(card) {
     if (!card) return;
@@ -4239,7 +4237,7 @@
         y += sec.lines.length * 52 + 30;
       });
 
-      /* 관능 평가표 — 회원 시음 리뷰 평균을 향·맛 6각형으로 함께 그립니다 */
+      /* 관능 평가표 — 쌓인 평가 전체의 평균을 향·맛 6각형 하나로 함께 그립니다 */
       if (sensory) {
         ctx.strokeStyle = lineCol;
         ctx.lineWidth = 1.5;
