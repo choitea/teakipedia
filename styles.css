@@ -1558,7 +1558,8 @@ a {
 }
 
 .global-footer .visit-stats {
-  font-size: 13.5px;
+  font-family: var(--sans);
+  font-size: 14px;
   font-weight: 800;
   color: var(--ink-soft);
   opacity: 1;
@@ -1576,14 +1577,18 @@ a {
 
 .global-footer .referrer-stats,
 .global-footer .referrer-stats-total {
-  font-size: 13.5px;
+  font-family: var(--sans);
+  font-size: 14px;
   font-weight: 800;
   color: var(--ink-soft);
   opacity: 1;
 }
+.global-footer .footer-date strong,
 .global-footer .visit-stats strong,
 .global-footer .referrer-stats strong,
 .global-footer .referrer-stats-total strong {
+  font-family: var(--sans);
+  font-size: 14px;
   font-weight: 800;
 }
 
@@ -1600,10 +1605,13 @@ a {
   color: var(--ink-soft);
 }
 
-/* 오늘 방문 국가 윗줄 날짜(YYYY-MM-DD (요일), 볼드체) */
+/* 오늘 방문 국가 윗줄 날짜(YYYY-MM-DD (요일)) — 통계 줄과 폰트·크기·볼드체 동일 */
 .footer-date {
-  font-weight: 700;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 800;
   color: var(--ink-soft);
+  opacity: 1;
 }
 .footer-date-zone {
   font-size: 0.72em;
