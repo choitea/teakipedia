@@ -1097,7 +1097,7 @@ window.TEAFaiI18N = (function () {
       "quiz.resultTitle": "당신의 잔을 찾았습니다",
       "quiz.resultLead": "10문항의 답에서 가장 가까운 차를 골랐습니다.",
       "quiz.best": "가장 잘 맞는 차",
-      "quiz.altTitle": "함께 권하는 두번째 차",
+      "quiz.altTitle": "함께 권하는 두 번째 차",
       "quiz.altCount": "2잔",
       "quiz.whyOne": "고르신 «{a}» 취향에 맞춰, 이 향미가 가장 가까운 차입니다.",
       "quiz.whyTwo": "고르신 «{a}», «{b}» 취향에 맞춰, 이 향미가 가장 가까운 차입니다.",
