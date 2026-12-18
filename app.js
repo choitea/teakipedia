@@ -97,7 +97,8 @@
     pt: "reading_pt.js",
     nl: "reading_nl.js",
     pl: "reading_pl.js",
-    sv: "reading_sv.js"
+    sv: "reading_sv.js",
+    da: "reading_da.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
