@@ -83,7 +83,7 @@
      번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
   var READING_PACKS = {
     ar: "reading_ar.js",
-    hi: "reading_hi.js"
+    hi: ["reading_hi.js", "reading_hi2.js"]
   };
   var readingPackState = {};
   var readingPackWaiters = {};
@@ -100,17 +100,22 @@
     }
     readingPackState[code] = "loading";
     readingPackWaiters[code] = done ? [done] : [];
-    var sc = document.createElement("script");
-    sc.src = file;
-    sc.onload = sc.onerror = function () {
-      readingPackState[code] = "done";
-      var ws = readingPackWaiters[code] || [];
-      readingPackWaiters[code] = [];
-      ws.forEach(function (fn) {
-        if (fn) fn();
-      });
-    };
-    document.head.appendChild(sc);
+    var files = Array.isArray(file) ? file.slice() : [file];
+    (function loadNextPack() {
+      if (!files.length) {
+        readingPackState[code] = "done";
+        var ws = readingPackWaiters[code] || [];
+        readingPackWaiters[code] = [];
+        ws.forEach(function (fn) {
+          if (fn) fn();
+        });
+        return;
+      }
+      var sc = document.createElement("script");
+      sc.src = files.shift();
+      sc.onload = sc.onerror = loadNextPack;
+      document.head.appendChild(sc);
+    })();
   }
 
   function loadPackAndRefresh(code) {
