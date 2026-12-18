@@ -1587,6 +1587,8 @@ a {
 
 .global-footer .biz-contact {
   font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-soft);
 }
 
 /* ---------- 개인정보처리방침 링크(전역 푸터 하나만) ---------- */
