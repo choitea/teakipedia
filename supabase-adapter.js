@@ -609,13 +609,13 @@ window.TeaFaiSupabase = (function () {
       var expected = null;
       if (res && res.ok && res.data) expected = sumKnown(res.data.today_by_country, res.data.today);
       return Promise.all([
-        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입", expected),
-        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입 경로", expected),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입 경로")
       ]);
     }).catch(function () {
       return Promise.all([
-        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입"),
-        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입")
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입 경로"),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입 경로")
       ]);
     });
   }
@@ -646,7 +646,7 @@ window.TeaFaiSupabase = (function () {
 
   /* 방문 통계 — 하단 작은 글씨로 누적·오늘 방문 수를 채웁니다 */
   var VISIT_LABEL = {
-    ko: ["누적 방문", "오늘 방문"], en: ["Total visits", "Today"],
+    ko: ["누적 방문 국가", "오늘 방문 국가"], en: ["Total visits", "Today"],
     "zh-CN": ["累计访问", "今天"], "zh-TW": ["累計訪問", "今天"],
     ja: ["累計アクセス", "今日"], yue: ["累積訪問", "今日"],
     hi: ["कुल विज़िट", "आज"], es: ["Visitas totales", "Hoy"],
