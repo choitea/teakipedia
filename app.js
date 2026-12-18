@@ -2854,7 +2854,7 @@
   /* 문장 단위로 나눕니다. "No. 1" 같은 약어 뒤 마침표는 문장 끝으로 보지 않습니다. */
   function splitSentences(s) {
     var prot = (s || "").replace(/\b(No|St|Dr|Mr|Mrs|Ms|vs|approx)\.\s/g, "$1\u0001 ");
-    return prot.split(/(?<=[.!?。])\s+/).map(function (x) {
+    return prot.split(/(?<=[.!?])\s+|(?<=。)\s*/).map(function (x) {
       return x.replace(/\u0001/g, ".").trim();
     }).filter(Boolean);
   }
@@ -4394,12 +4394,16 @@
        음식 페어링 · 주의점(- 음식 페어링 / - 페어링 주의사항),
        구매 요령 · 보관 방법(- 구매 요령 / - 보관 방법).
        기존 본문 문장은 버리거나 새로 만들지 않고 주제별로 나눠 담습니다.
-       다른 언어 제목·문단은 기존 그대로 둡니다. */
+       2026-12-18 CHOI 지시: 수정된 제목·소제목 구조는 전체 언어에
+       같은 방식으로 보정합니다. 본문에 구분 표기가 없는 언어는
+       필드가 나뉜 부분부터 소제목을 붙이고, 없는 소제목은 만들지 않습니다. */
     var ko = lang === "ko";
     var paraKo = function (label, text) {
       text = (text || "").trim();
       return text ? "- " + label + ": " + text : "";
     };
+    var sec = function (name) { return t("detail.sec." + name); };
+    var paraSub = function (name, text) { return paraKo(sec(name), text); };
     /* 문장을 규칙 순서대로 나눕니다. 마지막 칸이 기본값입니다. */
     var bucket = function (text, rules) {
       var out = rules.map(function () { return []; });
@@ -4414,44 +4418,45 @@
     /* 2026-12-18 CHOI 지시: 음식 페어링 · 주의점(- 음식 페어링 /
        - 페어링 주의사항) 두 소제목만 남기고, 기존 티타임 페어링 내용은
        음식 페어링 문단에 함께 옮겨 붙입니다. */
-    var pairingKo = function (text) {
+    var splitAtMarker = function (text, markers) {
       var s = String(text || "");
-      var i = s.indexOf("주의점:");
-      var main = i >= 0 ? s.slice(0, i) : s;
-      var caution = i >= 0 ? s.slice(i + "주의점:".length).split("주의점:").join(" ") : "";
+      for (var i = 0; i < markers.length; i++) {
+        var j = s.indexOf(markers[i]);
+        if (j >= 0) return [s.slice(0, j), s.slice(j + markers[i].length).split(markers[i]).join(" ")];
+      }
+      return [s, ""];
+    };
+    var pairingKo = function (text) {
+      var parts = splitAtMarker(text, ["주의점:", "Caution:", "注意：", "注意:", "注意事項：", "注意事項:"]);
       return joinParas([
-        paraKo("음식 페어링", main),
-        paraKo("페어링 주의사항", caution)
+        paraSub("foodPairing", parts[0]),
+        paraSub("pairingCautions", parts[1])
       ]);
     };
     var keepKo = function (text) {
-      var parts = String(text || "").split("보관 방법:");
+      var s = String(text || "");
+      var parts = splitAtMarker(s, ["보관 방법:", "Storage:", "保存方法：", "保存方法:", "保存："]);
+      if (!parts[1]) {
+        /* 구분 표기가 없는 번역 본문은 대부분 보관 설명이라 보관 방법에 둡니다. */
+        return joinParas([paraSub("storageMethod",
+          s.replace(/^\s*(구매 요령|Buying tips?|选购要点|選購要點)[:：]\s*/, ""))]);
+      }
       return joinParas([
-        paraKo("구매 요령", (parts[0] || "").replace(/^\s*구매 요령:\s*/, "")),
-        paraKo("보관 방법", parts.slice(1).join("보관 방법:"))
+        paraSub("buyingTips", (parts[0] || "").replace(/^\s*(구매 요령|Buying tips?|选购要点|選購要點)[:：]\s*/, "")),
+        paraSub("storageMethod", parts[1])
       ]);
     };
     if (item.kind === "group") {
-      /* 계열도 제다 핵심 → 우리기(일반·공부차식) 순서로 보여 줍니다. */
-      if (ko) {
-        var gBrew = (item.brewTip || "").split("공부차식:");
-        details.push(["제다 핵심 · 마시는 방법", joinParas([
-          paraKo("제다 핵심", item.process),
-          paraKo("우리기 포인트", gBrew[0]),
-          paraKo("공부차 스타일로 마시기", gBrew.slice(1).join("공부차식:"))
-        ])]);
-        details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
-        if (item.flavor) details.push(["향미와 감각 · 센서링", paraKo("향미", item.flavor)]);
-        if (item.pairing) details.push(["음식 페어링 · 주의점", pairingKo(item.pairing)]);
-        if (item.keep) details.push(["구매 요령 · 보관 방법", keepKo(item.keep)]);
-      } else {
-        details.push([t("detail.process"), item.process]);
-        if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
-        details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
-        if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
-        if (item.pairing) details.push([t("detail.pairing"), blankLineBeforeLabel(item.pairing, "주의점:")]);
-        if (item.keep) details.push([t("detail.keep"), blankLineBeforeLabel(item.keep, "보관 방법:")]);
-      }
+      var gParts = splitAtMarker(item.brewTip || "", ["공부차식:", "Gongfu:", "工夫茶：", "工夫茶:"]);
+      details.push([sec("processDrinkTitle"), joinParas([
+        paraSub("processCore", item.process),
+        paraSub("brewPoints", gParts[0]),
+        paraSub("gongfu", gParts[1])
+      ])]);
+      details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
+      if (item.flavor) details.push([sec("sensoryTitle"), paraSub("flavor", item.flavor)]);
+      if (item.pairing) details.push([sec("pairingTitle"), pairingKo(item.pairing)]);
+      if (item.keep) details.push([sec("buyingStorageTitle"), keepKo(item.keep)]);
     } else {
       /* CHOI가 정한 순서로 묶어 보여 줍니다:
          산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
@@ -4466,34 +4471,22 @@
       /* 2026-12-18 CHOI 지시: 산지 설명이 떼루아와 겹쳐도 "- 산지:"
          소제목이 보이도록 산지 문단을 숨기지 않습니다. */
       var originPart = item.origin;
-      var originTerroir = ko ? joinParas([
-        paraKo("산지", originPart),
-        paraKo("떼루아", appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
-      ]) : joinParas([
-        para(t("detail.origin"), originPart),
-        para(t("detail.terroir"), appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
+      var originTerroir = joinParas([
+        paraSub("originLabel", originPart),
+        paraSub("terroir", appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
       ]);
-      if (originTerroir) details.push([ko ? "산지 · 떼루아" : t("detail.originTerroir"), originTerroir]);
+      if (originTerroir) details.push([sec("originTerroirTitle"), originTerroir]);
 
       var historyText = appendAdd(rd && rd.history, rd && rd.historyAdd);
       var storyText = joinParts([item.story, rd && rd.story]);
-      var historyStory;
-      if (ko) {
-        /* 2026-12-18 CHOI 지시: 역사와 문화 · 이야깃거리(- 역사와 문화 /
-           - 이야깃거리) 두 소제목만 남기고, 기존 문화 내용은 역사와 문화
-           문단에 함께 옮겨 붙입니다. 문장 순서를 원래대로 이어 다듬어
-           역사 흐름과 문화 맥락이 끊기지 않게 합니다. */
-        historyStory = joinParas([
-          paraKo("역사와 문화", historyText),
-          paraKo("이야깃거리", storyText)
-        ]);
-      } else {
-        historyStory = joinParas([
-          para(t("detail.history"), historyText),
-          para(rd && rd.history ? t("detail.anecdote") : t("detail.story"), storyText)
-        ]);
-      }
-      if (historyStory) details.push([ko ? "역사와 문화 · 이야깃거리" : t("detail.historyStory"), historyStory]);
+      /* 2026-12-18 CHOI 지시: 역사와 문화 · 이야깃거리(- 역사와 문화 /
+         - 이야깃거리) 두 소제목만 남기고, 기존 문화 내용은 역사와 문화
+         문단에 함께 옮겨 붙입니다. 전체 언어도 같은 구조로 보정합니다. */
+      var historyStory = joinParas([
+        paraSub("historyCulture", historyText),
+        paraSub("anecdote", storyText)
+      ]);
+      if (historyStory) details.push([sec("historyCultureTitle"), historyStory]);
 
       /* 2026-12-18 CHOI 지시: 이 섹션 안 순서는 제다 핵심 → 일반적으로
          우리는 포인트 → 공부차식으로 우리는 포인트입니다. 보강문
@@ -4501,25 +4494,21 @@
          붙이면 우리기 뒤에 다시 제다 핵심이 나옵니다. 문장 단위로 갈라
          제다 문장은 제다 핵심 뒤에, 우리기 문장은 일반 우리기 뒤(공부차식
          앞)에, 보관 문장은 아래 구매 요령·보관 방법 섹션 끝에 붙입니다. */
-      var brewParts = (item.brewTip || "").split("공부차식:");
-      var generalBrew = (brewParts[0] || "").trim();
-      var gongfuBrew = brewParts.length > 1 ? "공부차식:" + brewParts.slice(1).join("공부차식:") : "";
+      var brewSplit = splitAtMarker(item.brewTip || "", ["공부차식:", "Gongfu:", "工夫茶：", "工夫茶:"]);
+      var generalBrew = (brewSplit[0] || "").trim();
+      var gongfuBrew = (brewSplit[1] || "").trim();
       var addProcess = [], addBrew = [], addKeep = [];
       splitSentences((rd && rd.processAdd) || "").forEach(function (sent) {
         if (/(우리(?!나라)|우림|물 온도|온도에서|높은 온도|낮은 온도|냉침|추출|첫 포|두 번째 포|뚜껑을 덮|잔에|잔의|잔벽|잎량|투차|물줄기|그릇을|급스|개완|다관|따라내|붓|체에 치|차선|송곳|잎을 더 넣|잎을 넣|시간을 조절|담그|거름|건져|격불|끓여|달이|첫 잔|두 번째 잔|다음 잔|뒤 잔|잔이|잔에서|뜨거운 물|물을 부|물에 넣|찻잔|주전자|티팟|머그|유리잔|숙우|공도배)/.test(sent)) addBrew.push(sent);
         else if (/(보관|개봉 후|개봉 뒤|밀봉)/.test(sent)) addKeep.push(sent);
         else addProcess.push(sent);
       });
-      var processBrew = ko ? joinParas([
-        paraKo("제다 핵심", appendAdd(item.process, addProcess.join(" "))),
-        paraKo("우리기 포인트", appendAdd(generalBrew, addBrew.join(" "))),
-        paraKo("공부차 스타일로 마시기", gongfuBrew.replace(/^\s*공부차식:\s*/, ""))
-      ]) : joinParas([
-        para(t("detail.process"), appendAdd(item.process, addProcess.join(" "))),
-        para(t("detail.brew"), appendAdd(generalBrew, addBrew.join(" "))),
-        gongfuBrew.trim()
+      var processBrew = joinParas([
+        paraSub("processCore", appendAdd(item.process, addProcess.join(" "))),
+        paraSub("brewPoints", appendAdd(generalBrew, addBrew.join(" "))),
+        paraSub("gongfu", gongfuBrew)
       ]);
-      if (processBrew) details.push([ko ? "제다 핵심 · 마시는 방법" : t("detail.processBrew"), processBrew]);
+      if (processBrew) details.push([sec("processDrinkTitle"), processBrew]);
 
       var sensoryMain = appendAdd(rd && rd.sensory, rd && rd.sensoryAdd);
       /* 섹션 제목이 이미 detail.sensory라 본문 이름표로 다시 쓰지 않습니다
@@ -4536,17 +4525,17 @@
            그 문장(sb[0])은 버리지 않고 "- 향미" 문단 뒤에 이어 붙입니다.
            2026-12-18 CHOI 지시: "- 맛과 향"은 "- 향미"로 적습니다. */
         sensory = joinParas([
-          paraKo("향미", appendAdd(appendAdd(flavorNote, sb[2]), sb[0])),
-          paraKo("센서링 요소", sb[1])
+          paraSub("flavor", appendAdd(appendAdd(flavorNote, sb[2]), sb[0])),
+          paraSub("sensingElements", sb[1])
         ]);
       } else {
         sensory = joinParas([
-          para(t("detail.flavor"),
-            sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : ""),
-          (sensoryMain || item.flavor || "").trim()
+          paraSub("flavor",
+            sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : (sensoryMain ? "" : item.flavor)),
+          paraSub("sensingElements", sensoryMain)
         ]);
       }
-      if (sensory) details.push([ko ? "향미와 감각 · 센서링" : t("detail.sensory"), sensory]);
+      if (sensory) details.push([sec("sensoryTitle"), sensory]);
 
       var caffeineText = "";
       if (item.caffeine) {
@@ -4555,36 +4544,33 @@
           (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
       var chemistryText = appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd);
-      var chemistryCaffeine;
-      if (ko) {
-        var cb = bucket(chemistryText, [
+      var chemRules = ko ? [
           /카페인/,
           /(카테킨|테아닌|아미노산|폴리페놀|리날로올|게라니올|플라보|안토시아닌|비타민|미네랄|휘발성|향기 성분|유효 성분|성분|당류|단백질|엽록소|탄닌|알칼로이드|사포닌|정유|유기산)/,
           /$^/
-        ]);
-        chemistryCaffeine = joinParas([
-          paraKo("유효 성분", cb[1]),
-          paraKo("화학적 요소", cb[2]),
-          paraKo("카페인", appendAdd(caffeineText.replace(/^[^:]*:\s*/, ""), cb[0]))
-        ]);
-      } else {
-        chemistryCaffeine = joinParas([
-          para(t("detail.chemistry"), chemistryText),
-          caffeineText
-        ]);
-      }
-      if (chemistryCaffeine) details.push([ko ? "성분과 화학 · 카페인" : t("detail.chemistryCaffeine"), chemistryCaffeine]);
+        ] : (lang === "zh-CN" || lang === "zh-TW" || lang === "yue") ? [
+          /咖啡因/,
+          /(兒茶素|儿茶素|茶氨酸|氨基酸|多酚|芳樟醇|香葉醇|香叶醇|黃酮|黄酮|花青素|維生素|维生素|礦物質|矿物质|揮發|挥发|香氣成分|香气成分|有效成分|成分|糖類|糖类|蛋白|葉綠素|叶绿素|單寧|单宁|生物鹼|生物碱|皂苷|精油|有機酸|有机酸)/,
+          /$^/
+        ] : [
+          /caffeine/i,
+          /(catechin|theanine|amino|polyphenol|linalool|geraniol|flavon|anthocyanin|vitamin|mineral|volatile|aroma compound|active compound|component|sugar|protein|chlorophyll|tannin|alkaloid|saponin|essential oil|organic acid)/i,
+          /$^/
+        ];
+      var cb = bucket(chemistryText, chemRules);
+      var chemistryCaffeine = joinParas([
+        paraSub("activeComponents", cb[1]),
+        paraSub("chemicalElements", cb[2]),
+        paraSub("caffeine", appendAdd(caffeineText.replace(/^[^:：]*[:：]\s*/, ""), cb[0]))
+      ]);
+      if (chemistryCaffeine) details.push([sec("componentsTitle"), chemistryCaffeine]);
 
       /* 음식 페어링 • 주의점(2026-12-18 CHOI 지시): 한국어는 앞부분에 어울리는 음식,
          뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
       var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
-      if (pairingText) details.push(ko
-        ? ["음식 페어링 · 주의점", pairingKo(pairingText)]
-        : [t("detail.pairing"), blankLineBeforeLabel(pairingText, "주의점:")]);
+      if (pairingText) details.push([sec("pairingTitle"), pairingKo(pairingText)]);
       var keepText = appendAdd(item.keep, addKeep.join(" "));
-      if (keepText) details.push(ko
-        ? ["구매 요령 · 보관 방법", keepKo(keepText)]
-        : [t("detail.keep"), blankLineBeforeLabel(keepText, "보관 방법:")]);
+      if (keepText) details.push([sec("buyingStorageTitle"), keepKo(keepText)]);
     }
     return details.filter(function (d) { return !!d[1]; });
   }
@@ -11683,7 +11669,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1210").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1211").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
