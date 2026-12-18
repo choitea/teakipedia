@@ -1591,10 +1591,15 @@ a {
   color: var(--ink-soft);
 }
 
-/* 오늘 방문 윗줄 날짜(YYYY-DD-MM, 볼드체) */
+/* 오늘 방문 국가 윗줄 날짜(YYYY-MM-DD (요일), 볼드체) */
 .footer-date {
   font-weight: 700;
   color: var(--ink-soft);
+}
+.footer-date-zone {
+  font-size: 0.72em;
+  font-weight: 400;
+  opacity: 0.85;
 }
 
 /* 누적 유입과 개인정보처리방침 사이 빈 줄 한 칸 */
