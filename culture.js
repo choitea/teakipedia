@@ -18,6 +18,10 @@ window.TEAFaiCulture = [
     {
      "h": "الدارييه اليومية اليوم",
      "p": "اليوم، تُمارس دارييه يومية مبسطة على نطاق واسع. فبإبريق واحد وبضعة أكواب في البيت أو في بيت شاي، يتشارك الناس الشاي وقتًا للهدوء والحديث. وإذا كنت في البداية، يكفي أن تنتبه إلى درجة حرارة الماء ووقت النقع لتقديم كوب جيد."
+    },
+    {
+     "h": "الشاي الكوري حسب المنطقة",
+     "p": "بوسونغ وهادونغ وجيجو هي أشهر مناطق الشاي في كوريا. تمثل بوسونغ حصة كبيرة من الشاي الأخضر المحلي، وتشتهر هادونغ بحقول الشاي البرية على طول نهر سيومجين والشاي المحمص يدويًا، وجيجو بتربة الرماد البركاني والمناخ البحري. حتى داخل الشاي الأخضر، يغيّر المنشأ والمعالجة (التحميص في المقلاة أو التبخير) الرائحة، لذا فإن تسمية المنطقة عند تقديم الشاي تثري الحديث."
     }
    ],
    "de": [
@@ -36,6 +40,10 @@ window.TEAFaiCulture = [
     {
      "h": "Alltägliches Darye heute",
      "p": "Heute wird ein vereinfachtes alltägliches Darye weithin praktiziert. Mit einer Kanne und ein paar Schalen zu Hause oder im Teehaus teilen Menschen Tee als Zeit der Ruhe und des Gesprächs. Wer anfängt, dem genügt es, auf Wassertemperatur und Ziehzeit zu achten, um eine gute Schale zu servieren."
+    },
+    {
+     "h": "Koreanischer Tee nach Regionen",
+     "p": "Boseong, Hadong und Jeju sind Koreas bekannteste Teegebiete. Boseong macht einen großen Teil des heimischen Grüntees aus, Hadong ist für wilde Teefelder am Seomjin-Fluss und handgerösteten Tee bekannt, Jeju für Vulkanascheboden und maritimes Klima. Selbst bei Grüntee verändern Herkunft und Verarbeitung (Pfannenröstung oder Dämpfung) das Aroma, daher bereichert es das Gespräch, beim Servieren die Region zu nennen."
     }
    ],
    "en": [
@@ -76,6 +84,10 @@ window.TEAFaiCulture = [
     {
      "h": "El darye cotidiano de hoy",
      "p": "Hoy en día se practica ampliamente un darye cotidiano simplificado. Con una tetera y unas pocas tazas en casa o en una casa de té, la gente comparte el té como un momento de calma y conversación. Si estás empezando, basta con cuidar la temperatura del agua y el tiempo de reposo para servir una buena taza."
+    },
+    {
+     "h": "El té coreano por regiones",
+     "p": "Boseong, Hadong y Jeju son las zonas de té más conocidas de Corea. Boseong representa una gran parte del té verde nacional, Hadong es conocido por sus campos silvestres junto al río Seomjin y su té tostado a mano, y Jeju por su suelo de ceniza volcánica y su clima marítimo. Incluso dentro del té verde, el origen y la elaboración (tostado en sartén o al vapor) cambian el aroma, así que nombrar la región al servir el té enriquece la conversación."
     }
    ],
    "fr": [
@@ -94,6 +106,10 @@ window.TEAFaiCulture = [
     {
      "h": "Le darye quotidien aujourd'hui",
      "p": "Aujourd'hui, un darye quotidien simplifié est largement pratiqué. Avec une théière et quelques tasses, à la maison ou dans une maison de thé, on partage le thé comme un moment de calme et de conversation. Si vous débutez, il suffit de veiller à la température de l'eau et au temps d'infusion pour servir une bonne tasse."
+    },
+    {
+     "h": "Le thé coréen en chiffres",
+     "p": "Boseong, Hadong et Jeju sont les régions théières les plus connues de Corée. Boseong représente une grande part du thé vert domestique, Hadong est connu pour ses jardins sauvages le long du fleuve Seomjin et son thé grillé à la main, et Jeju pour son sol de cendres volcaniques et son climat maritime. Même au sein du thé vert, l'origine et la fabrication (grillé à la poêle ou étuvé) changent l'arôme : nommer la région en servant le thé enrichit la conversation."
     }
    ],
    "hi": [
@@ -112,6 +128,10 @@ window.TEAFaiCulture = [
     {
      "h": "आज का रोज़मर्रा का दार्ये",
      "p": "आज सरल बनाया गया रोज़मर्रा का दार्ये व्यापक रूप से अपनाया जाता है। घर पर या चायघर में एक केतली और कुछ कपों के साथ लोग चाय को शांति और बातचीत के समय के रूप में साझा करते हैं। अगर आप शुरुआत कर रहे हैं, तो बस पानी के तापमान और भिगोने के समय का ध्यान रखना ही एक अच्छी चाय परोसने के लिए काफ़ी है।"
+    },
+    {
+     "h": "क्षेत्र के अनुसार कोरियाई चाय",
+     "p": "बोसोंग, हादोंग और जेजू कोरिया के सबसे प्रसिद्ध चाय क्षेत्र हैं। बोसोंग घरेलू हरी चाय का बड़ा हिस्सा बनाता है, हादोंग सॉमजिन नदी के किनारे जंगली चाय बागानों और हाथ से भुनी चाय के लिए जाना जाता है, और जेजू ज्वालामुखी राख वाली मिट्टी और समुद्री जलवायु के लिए। हरी चाय के भीतर भी उत्पत्ति और प्रसंस्करण (कड़ाही में भूनना या भाप देना) सुगंध बदल देते हैं, इसलिए चाय परोसते समय क्षेत्र का नाम लेना बातचीत को समृद्ध करता है।"
     }
    ],
    "ind": [
@@ -130,6 +150,10 @@ window.TEAFaiCulture = [
     {
      "h": "Darye sehari-hari masa kini",
      "p": "Kini, darye sehari-hari yang disederhanakan dipraktikkan secara luas. Dengan satu teko dan beberapa cangkir di rumah atau di kedai teh, orang-orang berbagi teh sebagai waktu untuk ketenangan dan percakapan. Jika Anda baru memulai, cukup memperhatikan suhu air dan waktu seduh saja sudah cukup untuk menyajikan secangkir teh yang baik."
+    },
+    {
+     "h": "Teh Korea menurut wilayah",
+     "p": "Boseong, Hadong dan Jeju adalah daerah teh Korea yang paling terkenal. Boseong menyumbang sebagian besar teh hijau domestik, Hadong dikenal dengan ladang teh liar di sepanjang Sungai Seomjin dan teh sangrai tangan, dan Jeju dengan tanah abu vulkanik dan iklim maritim. Bahkan di dalam teh hijau, asal dan pengolahan (sangrai wajan atau kukus) mengubah aroma, jadi menyebut wilayah saat menyajikan teh memperkaya percakapan."
     }
    ],
    "it": [
@@ -170,6 +194,10 @@ window.TEAFaiCulture = [
     {
      "h": "今日の生活茶礼",
      "p": "今日では形式を簡略化した生活茶礼が広く行われています。家庭や茶館で茶罐一つと碗数個だけで茶を分かち合い、静かな対話の時間とします。初めてなら、水温と抽出時間を守るだけで十分においしい茶が出せます。"
+    },
+    {
+     "h": "数字で見る韓国の茶",
+     "p": "韓国の茶産地は宝城・河東・済州が代表的です。宝城は韓国の緑茶生産の大きな割合を占めるとされ、河東は蟾津江沿いの野生の茶畑と手炒りの伝統、済州は火山灰土壌と海洋性気候でそれぞれ個性が異なります。同じ緑茶でも産地と製法（炒青・蒸青）で香りが変わるので、茶礼の席で茶の名とともに産地を紹介すると会話が豊かになります。"
     }
    ],
    "ko": [
@@ -210,6 +238,10 @@ window.TEAFaiCulture = [
     {
      "h": "Darye harian pada masa kini",
      "p": "Hari ini, darye harian yang dipermudahkan diamalkan secara meluas. Dengan satu teko dan beberapa cawan di rumah atau di kedai teh, orang ramai berkongsi teh sebagai masa untuk ketenangan dan perbualan. Jika anda baru bermula, sekadar mengambil kira suhu air dan masa peresapan sudah cukup untuk menghidangkan secawan teh yang baik."
+    },
+    {
+     "h": "Teh Korea mengikut kawasan",
+     "p": "Boseong, Hadong dan Jeju ialah kawasan teh Korea yang paling terkenal. Boseong menyumbang sebahagian besar teh hijau tempatan, Hadong terkenal dengan ladang teh liar di sepanjang Sungai Seomjin dan teh sangai tangan, dan Jeju dengan tanah abu gunung berapi dan iklim maritim. Walaupun dalam teh hijau, asal dan pemprosesan (sangai kuali atau kukus) mengubah aroma, jadi menyebut kawasan semasa menghidang teh memperkaya perbualan."
     }
    ],
    "ne": [
@@ -246,6 +278,10 @@ window.TEAFaiCulture = [
     {
      "h": "Повседневное дарэ сегодня",
      "p": "Сегодня широко практикуется упрощённое повседневное дарэ. С одним чайником и несколькими чашками дома или в чайном доме люди делятся чаем как временем для спокойствия и беседы. Если вы только начинаете, просто следить за температурой воды и временем заваривания достаточно, чтобы подать хорошую чашку."
+    },
+    {
+     "h": "Корейский чай по регионам",
+     "p": "Босон, Хадон и Чеджу — самые известные чайные районы Кореи. На Босон приходится большая доля отечественного зелёного чая, Хадон известен дикими чайными полями вдоль реки Сомджин и чаем ручной обжарки, а Чеджу — почвой из вулканического пепла и морским климатом. Даже внутри зелёного чая происхождение и обработка (обжарка в котле или пропаривание) меняют аромат, поэтому назвать регион при подаче чая обогащает разговор."
     }
    ],
    "si": [
@@ -282,6 +318,10 @@ window.TEAFaiCulture = [
     {
      "h": "ดาแรในชีวิตประจำวันทุกวันนี้",
      "p": "ปัจจุบัน ดาแรแบบเรียบง่ายในชีวิตประจำวันเป็นที่นิยมอย่างกว้างขวาง เพียงมีกาน้ำชาหนึ่งใบกับถ้วยไม่กี่ใบ ไม่ว่าจะที่บ้านหรือที่ร้านน้ำชา ผู้คนก็แบ่งปันชากันเป็นช่วงเวลาแห่งความสงบและการพูดคุย หากเพิ่งเริ่มต้น เพียงใส่ใจอุณหภูมิน้ำและเวลาแช่ชา ก็เพียงพอแล้วสำหรับชาดี ๆ สักถ้วย"
+    },
+    {
+     "h": "ชาเกาหลีตามภูมิภาค",
+     "p": "โบซอง ฮาดง และเชจูเป็นแหล่งชาที่มีชื่อเสียงที่สุดของเกาหลี โบซองคิดเป็นสัดส่วนใหญ่ของชาเขียวในประเทศ ฮาดงมีชื่อเสียงเรื่องสวนชาป่าตามแม่น้ำซอมจินและชาคั่วด้วยมือ และเชจูเรื่องดินเถ้าภูเขาไฟและภูมิอากาศทางทะเล แม้ในชาเขียว แหล่งกำเนิดและการแปรรูป (คั่วกระทะหรือนึ่ง) ก็เปลี่ยนกลิ่น ดังนั้นการบอกภูมิภาคเมื่อเสิร์ฟชาจึงทำให้บทสนทนารุ่มรวยขึ้น"
     }
    ],
    "tur": [
@@ -300,6 +340,10 @@ window.TEAFaiCulture = [
     {
      "h": "Günümüzde günlük darye",
      "p": "Bugün sadeleştirilmiş günlük darye yaygın olarak uygulanıyor. Evde ya da bir çay evinde tek demlik ve birkaç fincanla insanlar çayı sakinlik ve sohbet zamanı olarak paylaşıyor. Yeni başlıyorsanız, yalnızca su sıcaklığına ve demleme süresine dikkat etmeniz iyi bir fincan için yeterlidir."
+    },
+    {
+     "h": "Bölgelere göre Kore çayı",
+     "p": "Boseong, Hadong ve Jeju Kore'nin en bilinen çay bölgeleridir. Boseong yerli yeşil çayın büyük payını oluşturur, Hadong Seomjin Nehri boyunca yabani çay bahçeleri ve elde kavrulmuş çayıyla, Jeju volkanik kül toprağı ve deniz iklimiyle bilinir. Yeşil çay içinde bile köken ve işleme (tavada kavurma veya buharlama) aromayı değiştirir, bu yüzden çay sunarken bölgeyi söylemek sohbeti zenginleştirir."
     }
    ],
    "vi": [
@@ -318,6 +362,10 @@ window.TEAFaiCulture = [
     {
      "h": "Darye thường ngày hôm nay",
      "p": "Ngày nay, darye thường ngày giản lược được thực hành rộng rãi. Với một ấm trà và vài chiếc chén ở nhà hoặc trong quán trà, mọi người chia sẻ trà như một khoảng thời gian để tĩnh tâm và trò chuyện. Nếu bạn mới bắt đầu, chỉ cần chú ý đến nhiệt độ nước và thời gian ủ là đủ để pha được một chén trà ngon."
+    },
+    {
+     "h": "Trà Hàn Quốc theo vùng",
+     "p": "Boseong, Hadong và Jeju là những vùng trà nổi tiếng nhất của Hàn Quốc. Boseong chiếm phần lớn trà xanh trong nước, Hadong nổi tiếng với vườn trà hoang dọc sông Seomjin và trà rang thủ công, Jeju với đất tro núi lửa và khí hậu biển. Ngay trong trà xanh, nguồn gốc và cách chế biến (sao chảo hay hấp) cũng làm hương thơm khác nhau, nên khi mời trà mà nêu tên vùng sẽ làm câu chuyện phong phú hơn."
     }
    ],
    "yue": [
@@ -336,6 +384,10 @@ window.TEAFaiCulture = [
     {
      "h": "今日嘅生活茶禮",
      "p": "而家簡化咗嘅「生活茶禮」好流行。喺屋企或者茶館，一壺幾杯就可以分享茶，當作靜心同傾偈嘅時間。初學者只要留意水溫同浸泡時間，已經可以沖出一杯好茶。"
+    },
+    {
+     "h": "用數字睇韓國茶",
+     "p": "韓國茶產地以寶城、河東、濟州為代表。寶城佔韓國綠茶生產好大比重，河東以蟾津江邊嘅野生茶園同手工炒製茶傳統出名，濟州就以火山灰土壤同海洋性氣候見長。同係綠茶，產地同製法（炒青、蒸青）唔同，香氣都唔同；茶禮席上介紹茶名嗰陣講埋產地，傾偈會豐富啲。"
     }
    ],
    "zh-CN": [
@@ -354,6 +406,10 @@ window.TEAFaiCulture = [
     {
      "h": "今天的生活茶礼",
      "p": "如今，简化了的“生活茶礼”广为流行。在家里或茶馆，只需一壶几杯便可分享茶，作为静心与交谈的时光。初学者只要掌握水温与浸泡时间，就能泡出一杯好茶。"
+    },
+    {
+     "h": "用数字看韩国茶",
+     "p": "韩国茶产地以宝城、河东、济州为代表。宝城占韩国绿茶生产的很大比重，河东以蟾津江边的野生茶园和手工炒制茶传统著称，济州则以火山灰土壤和海洋性气候见长。同是绿茶，产地与制法（炒青、蒸青）不同，香气也不同；在茶礼席上介绍茶名时一并说起产地，谈话会更丰富。"
     }
    ],
    "zh-TW": [
@@ -372,6 +428,10 @@ window.TEAFaiCulture = [
     {
      "h": "今天的生活茶禮",
      "p": "如今，簡化了的「生活茶禮」廣為流行。在家裡或茶館，只需一壺幾杯便可分享茶，作為靜心與交談的時光。初學者只要掌握水溫與浸泡時間，就能泡出一杯好茶。"
+    },
+    {
+     "h": "用數字看韓國茶",
+     "p": "韓國茶產地以寶城、河東、濟州為代表。寶城占韓國綠茶生產的很大比重，河東以蟾津江邊的野生茶園和手工炒製茶傳統著稱，濟州則以火山灰土壤和海洋性氣候見長。同是綠茶，產地與製法（炒青、蒸青）不同，香氣也不同；在茶禮席上介紹茶名時一併說起產地，談話會更豐富。"
     }
    ],
    "pt": [
@@ -730,6 +790,10 @@ window.TEAFaiCulture = [
     {
      "h": "أوانٍ صغيرة وشاي قوي وجولات كثيرة",
      "p": "يستخدم تحضير غونغ فو إبريقًا بحجم راحة اليد أو غايوان يُملأ بسخاء بالأوراق، ويُنقع لفترة وجيزة ويتكرر ذلك خمس مرات أو أكثر. وتتغير الرائحة والنكهة قليلًا مع كل نقعة، وتذوّق هذا التغير جولة بعد جولة هو متعة هذا الأسلوب."
+    },
+    {
+     "h": "شاي الغونغفو بالأرقام",
+     "p": "يستخدم تحضير الغونغفو عادة إبريقًا صغيرًا أو غايوان بنحو 100 ml، وأوراقًا كثيرة، ونقعات قصيرة من 10-30 ثانية تُشارك في جولات كثيرة. غالبًا ما تملأ الأوراق من ثلث الوعاء إلى نصفه، ويحتفظ الأولونغ الجيد برائحته عبر خمس أو ست نقعات أو أكثر. غالبًا ما تُرمى النقعة الأولى كغسلة لإيقاظ الأوراق، وإن كان الشاي الرقيق يمكن شربه من أول صب."
     }
    ],
    "de": [
@@ -744,6 +808,10 @@ window.TEAFaiCulture = [
     {
      "h": "Kleine Gefäße, starker Tee, viele Runden",
      "p": "Beim Gongfu-Brühen wird eine handtellergroße Kanne oder ein Gaiwan großzügig mit Blättern gefüllt, kurz ziehen gelassen und fünfmal oder öfter wiederholt. Jeder Aufguss verändert sich leicht in Duft und Geschmack, und diese Veränderung Runde für Runde zu verkosten ist die Freude an diesem Stil."
+    },
+    {
+     "h": "Gongfu-Tee in Zahlen",
+     "p": "Gongfu-Aufguss nutzt meist eine kleine Kanne oder einen Gaiwan von etwa 100 ml, reichlich Blatt und kurze Aufgüsse von 10-30 Sekunden, die über viele Runden geteilt werden. Die Blätter füllen oft ein Drittel bis die Hälfte des Gefäßes, und ein guter Oolong behält sein Aroma über fünf oder sechs Aufgüsse oder mehr. Der erste Aufguss wird oft als Spülung weggegossen, um die Blätter zu wecken, obwohl empfindliche Tees schon vom ersten Aufguss getrunken werden können."
     }
    ],
    "en": [
@@ -776,6 +844,10 @@ window.TEAFaiCulture = [
     {
      "h": "Recipientes pequeños, té fuerte, muchas rondas",
      "p": "La preparación gongfu usa una tetera del tamaño de la palma de la mano o un gaiwan, llenos generosamente de hojas, con un reposo breve que se repite cinco veces o más. Cada infusión cambia ligeramente en aroma y sabor, y saborear ese cambio ronda tras ronda es el placer de este estilo."
+    },
+    {
+     "h": "El té gongfu en números",
+     "p": "La preparación gongfu suele usar una tetera pequeña o un gaiwan de unos 100 ml, mucha hoja e infusiones cortas de 10 a 30 segundos compartidas en muchas rondas. Las hojas a menudo llenan de un tercio a la mitad del recipiente, y un buen oolong mantiene su aroma durante cinco o seis infusiones o más. La primera infusión suele desecharse como enjuague para despertar las hojas, aunque los tés delicados pueden beberse desde la primera servida."
     }
    ],
    "fr": [
@@ -790,6 +862,10 @@ window.TEAFaiCulture = [
     {
      "h": "Petits ustensiles, thé corsé, nombreux passages",
      "p": "La préparation gongfu utilise une théière ou un gaiwan tenant dans la paume, généreusement remplis de feuilles, infusés brièvement et répétés cinq fois ou plus. Chaque infusion fait légèrement évoluer l'arôme et la saveur, et goûter ce changement passage après passage est le plaisir propre à ce style."
+    },
+    {
+     "h": "Le thé gongfu en chiffres",
+     "p": "L'infusion gongfu utilise en général une petite théière ou un gaiwan d'environ 100 ml, beaucoup de feuilles, et des infusions courtes de 10 à 30 secondes partagées en de nombreux passages. Les feuilles remplissent souvent un tiers à la moitié du récipient, et un bon oolong garde son arôme pendant cinq ou six infusions, voire plus. La première infusion est souvent jetée comme rinçage pour réveiller les feuilles, même si les thés délicats peuvent se boire dès le premier versement."
     }
    ],
    "hi": [
@@ -804,6 +880,10 @@ window.TEAFaiCulture = [
     {
      "h": "छोटे बर्तन, तेज़ चाय, कई दौर",
      "p": "गोंगफ़ू विधि में हथेली के आकार की केतली या गायवान का उपयोग होता है, जिसमें पत्तियाँ भरपूर मात्रा में डाली जाती हैं, चाय थोड़ी देर भिगोई जाती है और यह प्रक्रिया पाँच या उससे अधिक बार दोहराई जाती है। हर बार खुशबू और स्वाद में हल्का बदलाव आता है, और दौर-दर-दौर उस बदलाव को चखना ही इस शैली का आनंद है।"
+    },
+    {
+     "h": "संख्याओं में गोंगफू चाय",
+     "p": "गोंगफू बनाने में आमतौर पर लगभग 100 ml की छोटी केतली या गाइवान, भरपूर पत्तियाँ, और कई दौरों में साझा किए जाने वाले 10-30 सेकंड के छोटे काढ़े इस्तेमाल होते हैं। पत्तियाँ अक्सर बर्तन का एक-तिहाई से आधा भर देती हैं, और अच्छी ऊलोंग पाँच-छह या अधिक काढ़ों तक अपनी सुगंध बनाए रखती है। पहला काढ़ा अक्सर पत्तियों को जगाने के लिए धोने के रूप में फेंक दिया जाता है, हालाँकि नाज़ुक चाय पहले डालने से ही पी जा सकती है।"
     }
    ],
    "ind": [
@@ -818,6 +898,10 @@ window.TEAFaiCulture = [
     {
      "h": "Wadah kecil, teh pekat, banyak putaran",
      "p": "Penyeduhan gongfu menggunakan teko seukuran telapak tangan atau gaiwan yang diisi daun dengan murah hati, diseduh sebentar dan diulang lima kali atau lebih. Setiap seduhan sedikit bergeser dalam aroma dan rasa, dan mencicipi perubahan itu putaran demi putaran adalah kenikmatan gaya ini."
+    },
+    {
+     "h": "Teh gongfu dalam angka",
+     "p": "Penyeduhan gongfu biasanya menggunakan teko kecil atau gaiwan sekitar 100 ml, banyak daun, dan seduhan pendek 10-30 detik yang dibagi dalam banyak putaran. Daun sering mengisi sepertiga hingga setengah wadah, dan oolong yang baik menjaga aromanya melalui lima atau enam seduhan atau lebih. Seduhan pertama sering dibuang sebagai bilasan untuk membangunkan daun, meskipun teh halus bisa diminum dari tuangan pertama."
     }
    ],
    "it": [
@@ -850,6 +934,10 @@ window.TEAFaiCulture = [
     {
      "h": "小さな茶器で濃く、何度も",
      "p": "工夫茶では手のひらほどの小さな茶罐や蓋碗に茶葉をたっぷり入れ、短時間で淹れる工程を五回以上繰り返します。淹れるたびに香りと味が少しずつ変わり、その変化を順に味わうのが工夫茶の楽しみです。"
+    },
+    {
+     "h": "数字で見る功夫茶",
+     "p": "功夫茶はふつう100ml前後の小さな急須や蓋碗に茶葉をたっぷり入れ、10~30秒ずつ短く淹れて何度も分けます。茶葉は急須の容量の3分の1から半分まで入れることが多く、よい烏龍は五、六煎以上でも香りが続きます。一煎目は茶葉を目覚めさせる洗茶として捨てることが多いですが、繊細な茶は一煎目から飲むこともあります。"
     }
    ],
    "ko": [
@@ -882,6 +970,10 @@ window.TEAFaiCulture = [
     {
      "h": "Bekas kecil, teh pekat, banyak pusingan",
      "p": "Pembancuhan gongfu menggunakan teko sebesar tapak tangan atau gaiwan yang diisi daun dengan banyaknya, direndam sebentar dan diulang lima kali atau lebih. Setiap resapan berubah sedikit dari segi aroma dan rasa, dan menikmati perubahan itu pusingan demi pusingan adalah keseronokan gaya ini."
+    },
+    {
+     "h": "Teh gongfu dalam angka",
+     "p": "Pembancuhan gongfu biasanya menggunakan teko kecil atau gaiwan kira-kira 100 ml, banyak daun, dan rendaman pendek 10-30 saat yang dikongsi dalam banyak pusingan. Daun selalunya mengisi satu pertiga hingga separuh bekas, dan oolong yang baik mengekalkan aromanya melalui lima atau enam rendaman atau lebih. Rendaman pertama selalunya dibuang sebagai bilasan untuk mengejutkan daun, walaupun teh halus boleh diminum dari tuangan pertama."
     }
    ],
    "ne": [
@@ -910,6 +1002,10 @@ window.TEAFaiCulture = [
     {
      "h": "Маленькие сосуды, крепкий чай, много кругов",
      "p": "Заваривание гунфу использует чайник размером с ладонь или гайвань, щедро наполненные листьями, завариваемые недолго и повторяемые пять и более раз. Каждый пролив слегка меняется по аромату и вкусу, и пробовать это изменение круг за кругом — удовольствие этого стиля."
+    },
+    {
+     "h": "Чай гунфу в цифрах",
+     "p": "Заваривание гунфу обычно использует маленький чайник или гайвань около 100 мл, много листа и короткие проливы по 10-30 секунд, которыми делятся много кругов. Листья часто заполняют от трети до половины сосуда, а хороший улун сохраняет аромат пять-шесть проливов и больше. Первый пролив часто выливают как промывку, чтобы разбудить листья, хотя деликатные чаи можно пить с первого пролива."
     }
    ],
    "si": [
@@ -938,6 +1034,10 @@ window.TEAFaiCulture = [
     {
      "h": "อุปกรณ์ใบเล็ก ชาเข้ม หลายรอบ",
      "p": "การชงแบบกงฟูใช้กาน้ำชาขนาดเท่าฝ่ามือหรือไก้หว่าน ใส่ใบชาในปริมาณมาก แช่เพียงครู่สั้น ๆ และชงซ้ำตั้งแต่ห้ารอบขึ้นไป น้ำชาแต่ละรอบจะมีกลิ่นและรสเปลี่ยนไปเล็กน้อย และการได้ชิมความเปลี่ยนแปลงนั้นรอบต่อรอบคือความเพลิดเพลินของวิธีชงแบบนี้"
+    },
+    {
+     "h": "ชากงฟูในตัวเลข",
+     "p": "การชงกงฟูมักใช้กาขนาดเล็กหรือไกหว่านประมาณ 100 ml ใบชามาก และการแช่สั้น 10-30 วินาทีที่แบ่งกันหลายรอบ ใบชามักเติมหนึ่งในสามถึงครึ่งหนึ่งของภาชนะ และอู่หลงที่ดีคงกลิ่นไว้ผ่านการแช่ห้าหกครั้งหรือมากกว่า การแช่ครั้งแรกมักถูกทิ้งเป็นการล้างเพื่อปลุกใบชา แม้ชาที่ละเอียดอ่อนจะดื่มได้ตั้งแต่การรินครั้งแรก"
     }
    ],
    "tur": [
@@ -952,6 +1052,10 @@ window.TEAFaiCulture = [
     {
      "h": "Küçük kaplar, koyu çay, çok tur",
      "p": "Gongfu demlemesinde avuç içi büyüklüğünde bir demlik ya da gaiwan bol yaprakla doldurulur, kısa süre demlenir ve bu işlem beş ya da daha çok kez tekrarlanır. Her demlemede koku ve tat hafifçe değişir; bu değişimi tur tur tatmak, tarzın keyfidir."
+    },
+    {
+     "h": "Sayılarla gongfu çayı",
+     "p": "Gongfu demleme genellikle yaklaşık 100 ml küçük bir demlik veya gaiwan, bol yaprak ve birçok turda paylaşılan 10-30 saniyelik kısa demlemeler kullanır. Yapraklar çoğu zaman kabın üçte birini ile yarısını doldurur ve iyi bir oolong aromasını beş altı demleme veya daha fazlası boyunca korur. İlk demleme çoğu zaman yaprakları uyandırmak için durulama olarak dökülür, gerçi narin çaylar ilk döküşten içilebilir."
     }
    ],
    "vi": [
@@ -966,6 +1070,10 @@ window.TEAFaiCulture = [
     {
      "h": "Dụng cụ nhỏ, trà đậm, nhiều vòng pha",
      "p": "Pha trà công phu dùng ấm trà cỡ lòng bàn tay hoặc gaiwan chứa đầy lá trà, ủ nhanh và lặp lại năm lần trở lên. Mỗi lần pha, hương thơm và vị trà thay đổi đôi chút, và việc nếm sự thay đổi đó qua từng vòng chính là niềm vui của phong cách này."
+    },
+    {
+     "h": "Trà công phu qua những con số",
+     "p": "Pha công phu thường dùng ấm nhỏ hoặc cái chén khải khoảng 100 ml, nhiều lá, và những lần ngâm ngắn 10-30 giây chia thành nhiều vòng. Lá thường lấp đầy từ một phần ba đến một nửa dụng cụ, và ô long ngon giữ hương qua năm, sáu lần ngâm hoặc hơn. Lần ngâm đầu thường bị đổ đi như nước tráng để đánh thức lá, dù trà tinh tế có thể uống ngay từ lần rót đầu."
     }
    ],
    "yue": [
@@ -980,6 +1088,10 @@ window.TEAFaiCulture = [
     {
      "h": "細茶具沖濃茶，分多次品嚐",
      "p": "工夫茶用手掌咁大嘅細壺或者蓋碗，落多啲茶葉，短時間出湯，反覆沖泡五六次以上。每一泡嘅香氣同味道都有少少變化，逐泡品嚐呢種變化，正係工夫茶嘅樂趣。"
+    },
+    {
+     "h": "用數字睇功夫茶",
+     "p": "功夫茶通常用100ml左右嘅細茶壺或者蓋碗，落多啲茶葉，用10~30秒短時間沖泡，分多次飲。茶葉通常裝到壺身容量嘅三分之一到一半，好嘅烏龍沖五六次以上香氣都仲喺。第一泡通常當係喚醒茶葉嘅洗茶倒咗，不過嬌嫩嘅茶都有由第一泡就飲嘅。"
     }
    ],
    "zh-CN": [
@@ -994,6 +1106,10 @@ window.TEAFaiCulture = [
     {
      "h": "小茶具泡浓茶，分多次品饮",
      "p": "工夫茶用巴掌大的小壶或盖碗，多放茶叶，短时出汤，反复冲泡五六次以上。每一泡的香气与滋味都有细微变化，逐泡品味这种变化正是工夫茶的乐趣。"
+    },
+    {
+     "h": "用数字看功夫茶",
+     "p": "功夫茶通常用100ml左右的小茶壶或盖碗，放入较多茶叶，以10~30秒的短时间冲泡，多次分饮。茶叶常装到壶身容量的三分之一到一半，好的乌龙冲泡五六次以上香气仍在。第一泡常作为唤醒茶叶的洗茶倒掉，但娇嫩的茶也有从第一泡就喝的。"
     }
    ],
    "zh-TW": [
@@ -1008,6 +1124,10 @@ window.TEAFaiCulture = [
     {
      "h": "小茶具泡濃茶，分多次品飲",
      "p": "工夫茶用巴掌大的小壺或蓋碗，多放茶葉，短時出湯，反覆沖泡五六次以上。每一泡的香氣與滋味都有細微變化，逐泡品味這種變化正是工夫茶的樂趣。"
+    },
+    {
+     "h": "用數字看功夫茶",
+     "p": "功夫茶通常用100ml左右的小茶壺或蓋碗，放入較多茶葉，以10~30秒的短時間沖泡，多次分飲。茶葉常裝到壺身容量的三分之一到一半，好的烏龍沖泡五六次以上香氣仍在。第一泡常作為喚醒茶葉的洗茶倒掉，但嬌嫩的茶也有從第一泡就喝的。"
     }
    ],
    "pt": [
@@ -1322,6 +1442,10 @@ window.TEAFaiCulture = [
     {
      "h": "آداب أساسية للضيوف",
      "p": "عند تلقي الوعاء، ينحني الضيف قليلًا، ثم يدير الوعاء قليلًا على راحة يده حتى لا يشرب من واجهته المزخرفة. وبعد الانتهاء، يمسح الضيف حافة الوعاء، ويتأمله بإعجاب، ويشكر المضيف. ومعرفة هذا التسلسل البسيط تكفي تمامًا لتجربة أولى."
+    },
+    {
+     "h": "كمية الماتشا في الوعاء",
+     "p": "وعاء الماتشا في السادو يخفق عادة 1.5-2 g من المسحوق في 60-80 ml من الماء عند 70-80 °C. الكويتشا السميك يستخدم ماء أقل ويصبح تقريبًا كالعصيدة، بينما الأوسوتشا الخفيف يُخفق إلى رغوة خفيفة. التشاسن مصنوع من الخيزران المشقوق؛ اشطفه وجففه على حامل بعد الاستخدام حتى يحتفظ بشكله."
     }
    ],
    "de": [
@@ -1340,6 +1464,10 @@ window.TEAFaiCulture = [
     {
      "h": "Grundlegende Manieren für Gäste",
      "p": "Beim Empfang der Schale verneigt sich ein Gast leicht, dreht dann die Schale auf der Handfläche ein wenig, um nicht von ihrer verzierten Vorderseite zu trinken. Nach dem Austrinken wischt der Gast den Rand ab, bewundert die Schale und dankt dem Gastgeber. Diesen einfachen Ablauf zu kennen, genügt für eine erste Erfahrung vollkommen."
+    },
+    {
+     "h": "Wie viel Matcha in einer Schale",
+     "p": "Eine Schale Matcha im Sadō schlägt meist 1,5-2 g Pulver in 60-80 ml Wasser bei 70-80 °C auf. Dicker Koicha nutzt weniger Wasser und wird fast breiartig, während dünner Usucha zu leichtem Schaum geschlagen wird. Der Chasen ist aus gespaltenem Bambus; spülen Sie ihn nach Gebrauch und trocknen Sie ihn auf einem Ständer, damit er seine Form behält."
     }
    ],
    "en": [
@@ -1380,6 +1508,10 @@ window.TEAFaiCulture = [
     {
      "h": "Normas básicas para invitados",
      "p": "Al recibir el cuenco, el invitado hace una leve reverencia y luego gira un poco el cuenco sobre la palma para no beber por su frente decorado. Al terminar, limpia el borde, admira el cuenco y agradece al anfitrión. Conocer este sencillo flujo es más que suficiente para una primera experiencia."
+    },
+    {
+     "h": "Cuánto matcha lleva un cuenco",
+     "p": "Un cuenco de matcha en el sadō suele batir 1,5-2 g de polvo en 60-80 ml de agua a 70-80 °C. El koicha espeso usa menos agua y queda casi como papilla, mientras que el usucha ligero se bate hasta una espuma suave. El chasen es de bambú partido; enjuágalo y sécalo en un soporte después de usarlo para que mantenga su forma."
     }
    ],
    "fr": [
@@ -1398,6 +1530,10 @@ window.TEAFaiCulture = [
     {
      "h": "Les bonnes manières de base pour les invités",
      "p": "En recevant le bol, l'invité s'incline légèrement, puis tourne un peu le bol sur sa paume pour ne pas boire du côté de la face décorée. Après avoir terminé, il essuie le bord, admire le bol et remercie l'hôte. Connaître ce simple déroulement suffit amplement pour une première expérience."
+    },
+    {
+     "h": "Quelle quantité de matcha dans un bol",
+     "p": "Un bol de matcha dans le sadō fouette en général 1,5 à 2 g de poudre dans 60 à 80 ml d'eau à 70-80 °C. Le koicha épais utilise moins d'eau et devient presque comme une bouillie, tandis que l'usucha léger est fouetté en une mousse légère. Le chasen est en bambou fendu ; rincez-le et séchez-le sur un support après usage pour qu'il garde sa forme."
     }
    ],
    "hi": [
@@ -1416,6 +1552,10 @@ window.TEAFaiCulture = [
     {
      "h": "मेहमानों के लिए मूल शिष्टाचार",
      "p": "कटोरा मिलने पर मेहमान हल्का-सा झुककर अभिवादन करता है, फिर कटोरे को हथेली पर हल्का-सा घुमा लेता है ताकि उसके सजे हुए सामने वाले हिस्से से न पिए। पीने के बाद मेहमान किनारा पोंछता है, कटोरे की सराहना करता है और मेज़बान को धन्यवाद देता है। इस सरल प्रक्रिया को जानना पहले अनुभव के लिए काफ़ी है।"
+    },
+    {
+     "h": "एक कटोरे में कितनी माचा",
+     "p": "सादो में माचा का एक कटोरा आमतौर पर 70-80 °C पर 60-80 ml पानी में 1.5-2 g पाउडर फेंटता है। गाढ़ी कोइचा कम पानी इस्तेमाल करती है और लगभग दलिये जैसी हो जाती है, जबकि हल्की उसुचा हल्के झाग तक फेंटी जाती है। चासेन फटे बाँस से बना होता है; इस्तेमाल के बाद उसे धोकर स्टैंड पर सुखाएँ ताकि उसका आकार बना रहे।"
     }
    ],
    "ind": [
@@ -1434,6 +1574,10 @@ window.TEAFaiCulture = [
     {
      "h": "Tata krama dasar untuk tamu",
      "p": "Saat menerima mangkuk, tamu membungkuk ringan, lalu memutar mangkuk sedikit di telapak tangan agar tidak minum dari bagian depan yang berhias. Setelah selesai, tamu menyeka bibir mangkuk, mengagumi mangkuknya, dan berterima kasih kepada tuan rumah. Mengetahui alur sederhana ini sudah lebih dari cukup untuk pengalaman pertama."
+    },
+    {
+     "h": "Berapa banyak matcha dalam semangkuk",
+     "p": "Semangkuk matcha dalam sadō biasanya mengocok 1,5-2 g bubuk dalam 60-80 ml air pada 70-80 °C. Koicha kental menggunakan lebih sedikit air dan menjadi hampir seperti bubur, sedangkan usucha ringan dikocok menjadi busa ringan. Chasen terbuat dari bambu belah; bilas dan keringkan di atas dudukan setelah digunakan agar bentuknya terjaga."
     }
    ],
    "it": [
@@ -1474,6 +1618,10 @@ window.TEAFaiCulture = [
     {
      "h": "客の基本作法",
      "p": "客は茶碗を受けたら軽く挨拶し、手のひらの上で茶碗を少し回して正面を避けて飲むのが作法とされます。飲み終えたら碗の縁を清め、茶碗を鑑賞して主人に感謝を伝えます。初めてなら、この流れを知るだけで十分です。"
+    },
+    {
+     "h": "抹茶一服の量",
+     "p": "茶道で出す抹茶は、ふつう1.5~2gを60~80mlの湯（70~80℃）で溶いて泡を立てます。濃く練る濃茶は湯をさらに少なくして粥のように濃くし、薄茶は泡を豊かに立てます。茶筅は竹を割って作る泡立て器で、使用後は水ですすぎ、形を整えて乾かすと長く使えます。"
     }
    ],
    "ko": [
@@ -1514,6 +1662,10 @@ window.TEAFaiCulture = [
     {
      "h": "Adab asas untuk tetamu",
      "p": "Apabila menerima mangkuk, tetamu tunduk sedikit, kemudian memusingkan mangkuk itu sedikit di atas tapak tangan supaya tidak minum dari bahagian hadapannya yang berhias. Selepas habis, tetamu mengelap bibir mangkuk, mengagumi mangkuk itu, dan mengucapkan terima kasih kepada tuan rumah. Mengetahui aliran ringkas ini sudah lebih daripada cukup untuk pengalaman pertama."
+    },
+    {
+     "h": "Berapa banyak matcha dalam semangkuk",
+     "p": "Semangkuk matcha dalam sadō biasanya memukul 1,5-2 g serbuk dalam 60-80 ml air pada 70-80 °C. Koicha pekat menggunakan kurang air dan menjadi hampir seperti bubur, manakala usucha ringan dipukul menjadi buih ringan. Chasen diperbuat daripada buluh belah; bilas dan keringkan di atas dirian selepas digunakan supaya ia mengekalkan bentuknya."
     }
    ],
    "ne": [
@@ -1550,6 +1702,10 @@ window.TEAFaiCulture = [
     {
      "h": "Основные правила для гостей",
      "p": "Получив чашу, гость слегка кланяется, затем немного поворачивает чашу на ладони, чтобы не пить с её украшенной передней стороны. Закончив, гость вытирает край, любуется чашей и благодарит хозяина. Знания этого простого порядка вполне достаточно для первого опыта."
+    },
+    {
+     "h": "Сколько маття в чаше",
+     "p": "Чаша маття в садо обычно взбивает 1,5-2 г порошка в 60-80 мл воды при 70-80 °C. Густой коича использует меньше воды и становится почти как каша, а лёгкий усуча взбивается в лёгкую пену. Тясэн сделан из расщеплённого бамбука; ополосните его и сушите на подставке после использования, чтобы он сохранял форму."
     }
    ],
    "si": [
@@ -1586,6 +1742,10 @@ window.TEAFaiCulture = [
     {
      "h": "มารยาทพื้นฐานสำหรับแขก",
      "p": "เมื่อรับถ้วยชา แขกจะโค้งคำนับเล็กน้อย จากนั้นหมุนถ้วยบนฝ่ามือเล็กน้อยเพื่อไม่ให้ดื่มตรงด้านหน้าที่ตกแต่งไว้ หลังจากดื่มหมด แขกจะเช็ดขอบถ้วย ชื่นชมถ้วย และขอบคุณเจ้าบ้าน เพียงรู้ขั้นตอนง่าย ๆ นี้ก็เพียงพอแล้วสำหรับประสบการณ์ครั้งแรก"
+    },
+    {
+     "h": "มัทฉะในถ้วยหนึ่งมีเท่าไร",
+     "p": "มัทฉะหนึ่งถ้วยในซาโดมักตีผง 1.5-2 g ในน้ำ 60-80 ml ที่ 70-80 °C โคอิฉะข้นใช้น้ำน้อยกว่าและเกือบเหมือนโจ๊ก ส่วนอุสุฉะเบาถูกตีเป็นฟองเบา ฉะเซนทำจากไม้ไผ่ผ่า ล้างและตากบนแท่นหลังใช้เพื่อให้คงรูป"
     }
    ],
    "tur": [
@@ -1604,6 +1764,10 @@ window.TEAFaiCulture = [
     {
      "h": "Misafirler için temel görgü kuralları",
      "p": "Kâseyi alan misafir hafifçe eğilir, ardından süslü ön yüzünden içmemek için kâseyi avucunda hafifçe çevirir. İçtikten sonra misafir kenarını siler, kâseye hayranlıkla bakar ve ev sahibine teşekkür eder. Bu basit akışı bilmek, ilk deneyim için fazlasıyla yeterlidir."
+    },
+    {
+     "h": "Bir kâsede ne kadar matcha",
+     "p": "Sadō'da bir kâse matcha genellikle 70-80 °C'de 60-80 ml suda 1,5-2 g toz çırpar. Kalın koicha daha az su kullanır ve neredeyse lapa gibi olur, hafif usucha ise hafif köpüğe çırpılır. Chasen yarılmış bambudandır; şeklini koruması için kullandıktan sonra durulayın ve bir standda kurutun."
     }
    ],
    "vi": [
@@ -1622,6 +1786,10 @@ window.TEAFaiCulture = [
     {
      "h": "Phép tắc cơ bản cho khách",
      "p": "Khi nhận bát trà, khách khẽ cúi chào, rồi xoay nhẹ bát trên lòng bàn tay để không uống từ mặt trước có trang trí của bát. Sau khi uống xong, khách lau miệng bát, ngắm nhìn chiếc bát và cảm ơn chủ nhà. Biết được trình tự đơn giản này là đủ cho trải nghiệm đầu tiên."
+    },
+    {
+     "h": "Lượng matcha trong một bát",
+     "p": "Một bát matcha trong trà đạo thường đánh 1,5-2 g bột trong 60-80 ml nước ở 70-80 °C. Koicha đặc dùng ít nước hơn và gần như cháo, còn usucha nhẹ được đánh thành bọt nhẹ. Chasen làm từ tre chẻ; rửa và phơi khô trên giá sau khi dùng để giữ hình dáng."
     }
    ],
    "yue": [
@@ -1640,6 +1808,10 @@ window.TEAFaiCulture = [
     {
      "h": "客人嘅基本禮儀",
      "p": "客人接過茶碗先輕輕致意，然後喺掌心上面微微轉動茶碗，避開碗嘅正面圖案嚟飲，係常見嘅禮節。飲完擦乾淨碗邊，欣賞茶碗，再向主人道謝。第一次體驗，記住呢個流程已經足夠。"
+    },
+    {
+     "h": "一碗抹茶嘅份量",
+     "p": "茶道奉上嘅抹茶，通常將1.5~2g茶粉用60~80ml水（70~80℃）調開兼打出泡沫。濃茶（koicha）用少啲水，調到好似粥咁濃稠；薄茶（usucha）就打出豐盈泡沫。茶筅係用竹劈製成嘅打泡工具，用完要用清水沖洗、整形晾乾，先可以用得耐。"
     }
    ],
    "zh-CN": [
@@ -1658,6 +1830,10 @@ window.TEAFaiCulture = [
     {
      "h": "客人的基本礼仪",
      "p": "客人接过茶碗先轻轻致意，然后在掌心上微微转动茶碗，避开碗的正面图案饮用，这是常见的礼节。饮毕擦净碗沿，欣赏茶碗，并向主人道谢。初次体验，记住这个流程就已足够。"
+    },
+    {
+     "h": "一碗抹茶的量",
+     "p": "茶道中奉上的抹茶，通常将1.5~2g茶粉用60~80ml水（70~80℃）调开并打出泡沫。浓茶（koicha）用水更少，调得像粥一样浓稠；薄茶（usucha）则打出丰盈的泡沫。茶筅是用竹子劈制成的打泡工具，用后应以水冲洗、整形晾干，才能用得长久。"
     }
    ],
    "zh-TW": [
@@ -1676,6 +1852,10 @@ window.TEAFaiCulture = [
     {
      "h": "客人的基本禮儀",
      "p": "客人接過茶碗先輕輕致意，然後在掌心上微微轉動茶碗，避開碗的正面圖案飲用，這是常見的禮節。飲畢擦淨碗沿，欣賞茶碗，並向主人道謝。初次體驗，記住這個流程就已足夠。"
+    },
+    {
+     "h": "一碗抹茶的量",
+     "p": "茶道中奉上的抹茶，通常將1.5~2g茶粉用60~80ml水（70~80℃）調開並打出泡沫。濃茶（koicha）用水更少，調得像粥一樣濃稠；薄茶（usucha）則打出豐盈的泡沫。茶筅是用竹子劈製成的打泡工具，用後應以水沖洗、整形晾乾，才能用得長久。"
     }
    ],
    "pt": [
@@ -2037,6 +2217,10 @@ window.TEAFaiCulture = [
     {
      "h": "إبريق زيشا صغير ورشفات مركزة",
      "p": "تستخدم كل من لاورين تشا وفن الشاي إبريقًا صغيرًا من طين الزيشا يُملأ بسخاء بالأوراق، ويُحضَّر في نقعات قصيرة متكررة. الأكواب صغيرة لكن كل رشفة مركزة، ومشاركة كيفية تغير النكهة عبر النقعات هي متعة الأولونغ التايواني."
+    },
+    {
+     "h": "ما الذي يُعد شاي جبل عالٍ",
+     "p": "أولونغ الجبل العالي التايواني يعني عادة شايًا مزروعًا فوق نحو 1,000 m، من مناطق مثل أليشان وليشان ودايولينغ. الحدائق الأعلى والأبرد ذات الفروق الكبيرة بين الليل والنهار تبطئ النمو وتميل إلى تفضيل العمق اللذيذ ورائحة الزهور. الارتفاع وحده لا يقرر الجودة مع ذلك؛ الصنف والمعالجة والتحميص مهمة بالقدر نفسه."
     }
    ],
    "de": [
@@ -2055,6 +2239,10 @@ window.TEAFaiCulture = [
     {
      "h": "Kleine Zisha-Kanne, konzentrierte Schlucke",
      "p": "Sowohl Laoren Cha als auch die Teekunst verwenden eine kleine Zisha-Tonkanne, großzügig mit Blättern gefüllt und in kurzen wiederholten Aufgüssen gebrüht. Die Schalen sind winzig, aber jeder Schluck ist konzentriert, und zu teilen, wie sich der Geschmack über die Aufgüsse verändert, ist die Freude am taiwanischen Oolong."
+    },
+    {
+     "h": "Was als Hochgebirgstee zählt",
+     "p": "Taiwanesischer Hochgebirgs-Oolong meint meist Tee, der über etwa 1.000 m wächst, aus Gebieten wie Alishan, Lishan und Dayuling. Höhere, kühlere Gärten mit großen Tag-Nacht-Schwankungen verlangsamen das Wachstum und begünstigen oft herzhafte Tiefe und blumiges Aroma. Höhe allein entscheidet jedoch nicht über Qualität; Sorte, Verarbeitung und Röstung zählen ebenso."
     }
    ],
    "en": [
@@ -2095,6 +2283,10 @@ window.TEAFaiCulture = [
     {
      "h": "Tetera pequeña de zisha, sorbos concentrados",
      "p": "Tanto el laoren cha como el arte del té usan una pequeña tetera de arcilla zisha llena generosamente de hojas, preparada en infusiones cortas y repetidas. Las tazas son diminutas, pero cada sorbo es concentrado, y compartir cómo cambia el sabor entre infusiones es la alegría del oolong taiwanés."
+    },
+    {
+     "h": "Qué cuenta como té de alta montaña",
+     "p": "El oolong de alta montaña de Taiwán suele significar té cultivado por encima de unos 1.000 m, de zonas como Alishan, Lishan y Dayuling. Los jardines más altos y frescos, con grandes oscilaciones entre el día y la noche, ralentizan el crecimiento y tienden a favorecer la profundidad sabrosa y el aroma floral. La altitud por sí sola no decide la calidad, sin embargo; el cultivar, la elaboración y el tueste importan igual."
     }
    ],
    "fr": [
@@ -2113,6 +2305,10 @@ window.TEAFaiCulture = [
     {
      "h": "Petite théière en zisha, gorgées concentrées",
      "p": "Le laoren cha comme l'art du thé utilisent une petite théière en argile zisha généreusement remplie de feuilles, infusée par passages courts et répétés. Les tasses sont minuscules, mais chaque gorgée est concentrée, et partager l'évolution de la saveur au fil des infusions est la joie de l'oolong taïwanais."
+    },
+    {
+     "h": "Ce qui compte comme thé de haute montagne",
+     "p": "L'oolong de haute montagne de Taïwan désigne en général un thé cultivé au-dessus d'environ 1 000 m, dans des régions comme Alishan, Lishan et Dayuling. Les jardins plus hauts et plus frais, avec de grands écarts entre jour et nuit, ralentissent la croissance et favorisent souvent la profondeur savoureuse et l'arôme floral. L'altitude seule ne décide pas de la qualité, cependant ; le cultivar, la fabrication et la torréfaction comptent tout autant."
     }
    ],
    "hi": [
@@ -2131,6 +2327,10 @@ window.TEAFaiCulture = [
     {
      "h": "छोटी ज़िशा केतली, गाढ़े घूँट",
      "p": "लाओरेन चा और चाय कला दोनों में छोटी ज़िशा मिट्टी की केतली का उपयोग होता है, जिसमें पत्तियाँ भरपूर डाली जाती हैं और चाय छोटी-छोटी बारों में बार-बार बनाई जाती है। कप छोटे होते हैं लेकिन हर घूँट गाढ़ा होता है, और हर बार में स्वाद कैसे बदलता है, इसे साझा करना ही ताइवानी ऊलोंग का आनंद है।"
+    },
+    {
+     "h": "ऊँचे पहाड़ की चाय किसे कहते हैं",
+     "p": "ताइवान की ऊँचे पहाड़ की ऊलोंग का मतलब आमतौर पर लगभग 1,000 m से ऊपर उगाई गई चाय होता है, अलिशान, लिशान और दायुलिंग जैसे क्षेत्रों से। दिन-रात के बड़े अंतर वाले ऊँचे, ठंडे बागान वृद्धि धीमी करते हैं और अक्सर स्वादिष्ट गहराई और फूलों की सुगंध का पक्ष लेते हैं। फिर भी केवल ऊँचाई गुणवत्ता तय नहीं करती; किस्म, प्रसंस्करण और भूनना भी उतना ही मायने रखते हैं।"
     }
    ],
    "ind": [
@@ -2149,6 +2349,10 @@ window.TEAFaiCulture = [
     {
      "h": "Teko zisha kecil, tegukan pekat",
      "p": "Baik laoren cha maupun seni teh menggunakan teko tanah liat zisha kecil yang diisi daun dengan murah hati, diseduh dalam seduhan singkat berulang. Cangkirnya kecil tetapi setiap tegukan pekat, dan berbagi bagaimana rasa berubah di setiap seduhan adalah kegembiraan oolong Taiwan."
+    },
+    {
+     "h": "Apa yang dihitung teh gunung tinggi",
+     "p": "Oolong gunung tinggi Taiwan biasanya berarti teh yang ditanam di atas sekitar 1.000 m, dari daerah seperti Alishan, Lishan dan Dayuling. Kebun yang lebih tinggi dan sejuk dengan perbedaan siang-malam besar memperlambat pertumbuhan dan cenderung mendukung kedalaman gurih dan aroma bunga. Ketinggian saja tidak menentukan kualitas, namun; kultivar, pengolahan dan pemanggangan sama penting."
     }
    ],
    "it": [
@@ -2189,6 +2393,10 @@ window.TEAFaiCulture = [
     {
      "h": "小さな紫砂壺、濃い一口",
      "p": "老人茶も茶芸も、小さな紫砂壺に茶葉をたっぷり入れ、短く何度も淹れる方式を使います。碗は小さいのに一口の香りと味は濃く、淹れる回数ごとに変わる味を分かち合うのが台湾烏龍茶の楽しみです。"
+    },
+    {
+     "h": "高山茶の基準",
+     "p": "台湾の高山烏龍は海抜1,000m以上で育った茶を指すことが多く、阿里山・梨山・大禹嶺などの産地が有名です。標高が高いほど気温が低く茶葉はゆっくり育ち、日較差が大きく旨みと花の香りが際立つ傾向があります。ただし標高だけで品質は決まらず、品種と製茶、焙煎の程度もともに作用します。"
     }
    ],
    "ko": [
@@ -2229,6 +2437,10 @@ window.TEAFaiCulture = [
     {
      "h": "Teko zisha kecil, tegukan pekat",
      "p": "Kedua-dua laoren cha dan seni teh menggunakan teko tanah liat zisha kecil yang diisi daun dengan banyaknya, dibancuh dalam resapan pendek yang berulang. Cawannya kecil tetapi setiap tegukan pekat, dan berkongsi bagaimana rasa berubah merentasi resapan adalah kegembiraan oolong Taiwan."
+    },
+    {
+     "h": "Apa yang dikira teh gunung tinggi",
+     "p": "Oolong gunung tinggi Taiwan biasanya bermaksud teh yang ditanam di atas kira-kira 1.000 m, dari kawasan seperti Alishan, Lishan dan Dayuling. Kebun yang lebih tinggi dan sejuk dengan perbezaan siang-malam yang besar memperlahankan pertumbuhan dan cenderung menyokong kedalaman berperisa dan aroma bunga. Ketinggian sahaja tidak menentukan kualiti, walau bagaimanapun; kultivar, pemprosesan dan pemanggangan sama penting."
     }
    ],
    "ne": [
@@ -2265,6 +2477,10 @@ window.TEAFaiCulture = [
     {
      "h": "Маленький чайник из цзыша, концентрированные глотки",
      "p": "И лаожэнь ча, и чайное искусство используют маленький глиняный чайник из цзыша, щедро наполненный листьями, завариваемый короткими повторяющимися проливами. Чашки крошечные, но каждый глоток концентрированный, и делиться тем, как меняется вкус от пролива к проливу, — радость тайваньского улуна."
+    },
+    {
+     "h": "Что считается высокогорным чаем",
+     "p": "Тайваньский высокогорный улун обычно означает чай, выращенный выше примерно 1 000 м, из районов Алишань, Лишань и Даюлин. Более высокие и прохладные сады с большими перепадами между днём и ночью замедляют рост и часто благоприятствуют пикантной глубине и цветочному аромату. Однако одна высота не решает качество; сорт, обработка и обжарка важны не меньше."
     }
    ],
    "si": [
@@ -2301,6 +2517,10 @@ window.TEAFaiCulture = [
     {
      "h": "กาจื่อซาใบเล็ก จิบเข้มข้น",
      "p": "ทั้งเหลาเหรินฉาและศิลปะชาต่างใช้กาดินจื่อซาใบเล็ก ใส่ใบชาในปริมาณมาก ชงสั้น ๆ ซ้ำหลายรอบ ถ้วยมีขนาดเล็กแต่ทุกจิบเข้มข้น และการแบ่งปันกันว่ากลิ่นรสเปลี่ยนไปอย่างไรในแต่ละรอบ คือความสุขของชาอู่หลงไต้หวัน"
+    },
+    {
+     "h": "อะไรนับเป็นชาภูเขาสูง",
+     "p": "อู่หลงภูเขาสูงไต้หวันมักหมายถึงชาที่ปลูกเหนือประมาณ 1,000 m จากพื้นที่เช่นอาลีซาน ลีซาน และต้าหยูหลิ่ง สวนที่สูงและเย็นกว่าพร้อมความต่างกลางวันกลางคืนมากทำให้การเติบโตช้าลงและมักเอื้อต่อความลึกเข้มข้นและกลิ่นดอกไม้ อย่างไรก็ตามความสูงอย่างเดียวไม่ได้ตัดสินคุณภาพ พันธุ์ การแปรรูป และการคั่วก็สำคัญเท่ากัน"
     }
    ],
    "tur": [
@@ -2319,6 +2539,10 @@ window.TEAFaiCulture = [
     {
      "h": "Küçük zisha demlik, yoğun yudumlar",
      "p": "Hem laoren cha hem de çay sanatı, bol yaprakla doldurulmuş küçük bir zisha toprak demlik kullanır ve kısa, tekrarlanan demlemelerle demler. Fincanlar miniktir ama her yudum yoğundur; tadın demlemeler boyunca nasıl değiştiğini paylaşmak, Tayvan oolong'unun keyfidir."
+    },
+    {
+     "h": "Yüksek dağ çayı sayılan nedir",
+     "p": "Tayvan yüksek dağ oolongu genellikle Alishan, Lishan ve Dayuling gibi bölgelerden, yaklaşık 1.000 m üzerinde yetişen çay demektir. Büyük gece-gündüz farklarıyla daha yüksek, daha serin bahçeler büyümeyi yavaşlatır ve genellikle tuzlu derinliği ve çiçeksi aromayı destekler. Yükseklik tek başına kaliteyi belirlemez yine de; çeşit, işleme ve kavurma da aynı derecede önemlidir."
     }
    ],
    "vi": [
@@ -2337,6 +2561,10 @@ window.TEAFaiCulture = [
     {
      "h": "Ấm tử sa nhỏ, từng ngụm đậm đà",
      "p": "Cả laoren cha lẫn trà nghệ đều dùng ấm đất tử sa nhỏ chứa đầy lá trà, pha trong những lần ủ ngắn lặp lại. Chén trà tuy nhỏ nhưng mỗi ngụm đều đậm đà, và việc chia sẻ cảm nhận vị trà thay đổi qua từng lần pha chính là niềm vui của trà ô long Đài Loan."
+    },
+    {
+     "h": "Thế nào là trà cao sơn",
+     "p": "Ô long cao sơn Đài Loan thường nghĩa là trà trồng trên khoảng 1.000 m, từ những vùng như Alishan, Lishan và Dayuling. Vườn cao hơn, mát hơn với chênh lệch ngày đêm lớn làm chậm sinh trưởng và thường ưu ái chiều sâu đậm đà cùng hương hoa. Tuy vậy độ cao một mình không quyết định chất lượng; giống, chế biến và rang cũng quan trọng như vậy."
     }
    ],
    "yue": [
@@ -2355,6 +2583,10 @@ window.TEAFaiCulture = [
     {
      "h": "細紫砂壺，濃醇一啖",
      "p": "老人茶同茶藝都用細紫砂壺，落多啲茶葉，短時間多次沖泡。杯仔雖小，每一啖都香濃，隨住沖泡次數變化嘅滋味，正係分享台灣烏龍茶嘅樂趣。"
+    },
+    {
+     "h": "高山茶嘅標準",
+     "p": "台灣高山烏龍多數指海拔1,000m以上生長嘅茶，阿里山、梨山、大禹嶺等產地好出名。海拔越高氣溫越低，茶葉生得慢，晝夜溫差大，鮮味同花香往往更突出。不過品質唔係淨係由海拔決定，品種、製茶同焙火程度一樣有影響。"
     }
    ],
    "zh-CN": [
@@ -2373,6 +2605,10 @@ window.TEAFaiCulture = [
     {
      "h": "小紫砂壶，浓醇一口",
      "p": "老人茶与茶艺都用小紫砂壶，多放茶叶，短时多次冲泡。杯子虽小，每一口却香浓，随着冲泡次数变化的滋味，正是分享台湾乌龙茶的乐趣。"
+    },
+    {
+     "h": "高山茶的标准",
+     "p": "台湾高山乌龙多指海拔1,000m以上生长的茶，阿里山、梨山、大禹岭等产地很有名。海拔越高气温越低，茶叶生长缓慢，昼夜温差大，鲜味与花香往往更突出。不过品质并非只由海拔决定，品种、制茶与焙火程度也同样起作用。"
     }
    ],
    "zh-TW": [
@@ -2391,6 +2627,10 @@ window.TEAFaiCulture = [
     {
      "h": "小紫砂壺，濃醇一口",
      "p": "老人茶與茶藝都用小紫砂壺，多放茶葉，短時多次沖泡。杯子雖小，每一口卻香濃，隨著沖泡次數變化的滋味，正是分享台灣烏龍茶的樂趣。"
+    },
+    {
+     "h": "高山茶的標準",
+     "p": "臺灣高山烏龍多指海拔1,000m以上生長的茶，阿里山、梨山、大禹嶺等產地很有名。海拔越高氣溫越低，茶葉生長緩慢，晝夜溫差大，鮮味與花香往往更突出。不過品質並非只由海拔決定，品種、製茶與焙火程度也同樣起作用。"
     }
    ],
    "pt": [
@@ -2753,6 +2993,10 @@ window.TEAFaiCulture = [
     {
      "h": "استراحة الشاي اليومية",
      "p": "بمعزل عن شاي ما بعد الظهيرة الرسمي، تتشابك استراحة الشاي القصيرة مع الحياة اليومية البريطانية. فإيقاف العمل لتناول كوب من شاي الأكياس مع الحليب إشارة صغيرة إلى أن وقت الراحة قد حان. وتقديم كوب شاي للزائر أولًا هو أيضًا بادرة أساسية من الضيافة البريطانية."
+    },
+    {
+     "h": "الشاي البريطاني بالأرقام",
+     "p": "رقم يُستشهد به على نطاق واسع يضع شرب البريطانيين للشاي عند نحو 100 مليون كوب في اليوم. يُقال إن شاي ما بعد الظهيرة بدأ في الأربعينيات من القرن التاسع عشر (1840s) مع دوقة بيدفورد، التي أرادت شيئًا يصبرها قبل العشاء. يُحضَّر الشاي الأسود عادة قويًا بالماء المغلي (100 °C) لمدة 3-5 دقائق، والحليب يلطف قابضيته."
     }
    ],
    "de": [
@@ -2771,6 +3015,10 @@ window.TEAFaiCulture = [
     {
      "h": "Die alltägliche Teepause",
      "p": "Getrennt vom formellen Nachmittagstee ist die kurze Teepause in den britischen Alltag eingewoben. Die Arbeit für eine Tasse Beuteltee mit Milch zu unterbrechen, ist ein kleines Zeichen dafür, dass es Zeit ist, sich auszuruhen. Einem Besucher zuerst eine Tasse Tee anzubieten, ist ebenfalls eine grundlegende Geste britischer Gastfreundschaft."
+    },
+    {
+     "h": "Britischer Tee in Zahlen",
+     "p": "Eine oft zitierte Zahl setzt den britischen Teekonsum bei etwa 100 Millionen Tassen pro Tag an. Der Afternoon Tea soll in den 1840er Jahren mit der Duchess of Bedford begonnen haben, die etwas wollte, das sie vor dem Abendessen überbrückt. Schwarzer Tee wird meist stark mit kochendem Wasser (100 °C) 3-5 Minuten gebrüht, und Milch mildert seine Adstringenz."
     }
    ],
    "en": [
@@ -2811,6 +3059,10 @@ window.TEAFaiCulture = [
     {
      "h": "La pausa cotidiana para el té",
      "p": "Aparte del formal té de la tarde, la breve pausa para el té está entretejida en la vida diaria británica. Detener el trabajo para tomar una taza de té de bolsita con leche es una pequeña señal de que es hora de descansar. Ofrecer primero una taza de té a una visita también es un gesto básico de la hospitalidad británica."
+    },
+    {
+     "h": "El té británico en números",
+     "p": "Una cifra muy citada sitúa el consumo británico en unos 100 millones de tazas al día. Se dice que el afternoon tea comenzó en la década de 1840 con la duquesa de Bedford, que quería algo que la sostuviera antes de la cena. El té negro suele prepararse fuerte con agua hirviendo (100 °C) durante 3-5 minutos, y la leche suaviza su astringencia."
     }
    ],
    "fr": [
@@ -2829,6 +3081,10 @@ window.TEAFaiCulture = [
     {
      "h": "La pause thé du quotidien",
      "p": "Distincte de l'afternoon tea formel, la courte pause thé est tissée dans la vie quotidienne britannique. Interrompre son travail pour un mug de thé en sachet au lait est un petit signal qu'il est temps de se reposer. Offrir d'abord une tasse de thé à un visiteur est aussi un geste élémentaire de l'hospitalité britannique."
+    },
+    {
+     "h": "Le thé britannique en chiffres",
+     "p": "Un chiffre largement cité estime la consommation britannique à environ 100 millions de tasses par jour. L'afternoon tea aurait commencé dans les années 1840 avec la duchesse de Bedford, qui voulait de quoi tenir avant le dîner. Le thé noir est en général infusé fort à l'eau bouillante (100 °C) pendant 3 à 5 minutes, et le lait adoucit son astringence."
     }
    ],
    "hi": [
@@ -2847,6 +3103,10 @@ window.TEAFaiCulture = [
     {
      "h": "रोज़मर्रा का चाय विराम",
      "p": "औपचारिक अपराह्न चाय से अलग, छोटा-सा चाय विराम ब्रिटिश रोज़मर्रा की ज़िंदगी में बुना हुआ है। दूध वाली टी-बैग चाय के मग के लिए काम रोकना एक छोटा-सा संकेत है कि अब आराम का समय है। किसी आगंतुक को पहले एक कप चाय पेश करना भी ब्रिटिश मेहमाननवाज़ी का एक मूल संकेत है।"
+    },
+    {
+     "h": "संख्याओं में ब्रिटिश चाय",
+     "p": "व्यापक रूप से उद्धृत एक आंकड़ा ब्रिटिश चाय पीने को दिन में लगभग 100 मिलियन कप रखता है। कहा जाता है कि आफ्टरनून टी 1840 के दशक में बेडफोर्ड की डचेस से शुरू हुई, जो रात के खाने से पहले टिकने के लिए कुछ चाहती थीं। काली चाय आमतौर पर उबलते पानी (100 °C) से 3-5 मिनट तक तेज़ बनाई जाती है, और दूध उसकी कसैलापन को नरम करता है।"
     }
    ],
    "ind": [
@@ -2865,6 +3125,10 @@ window.TEAFaiCulture = [
     {
      "h": "Jeda teh sehari-hari",
      "p": "Terpisah dari teh sore formal, jeda teh singkat terjalin dalam kehidupan sehari-hari Inggris. Menghentikan pekerjaan untuk semug teh celup dengan susu adalah tanda kecil bahwa sudah waktunya beristirahat. Menawarkan secangkir teh terlebih dahulu kepada pengunjung juga merupakan isyarat dasar keramahtamahan Inggris."
+    },
+    {
+     "h": "Teh Inggris dalam angka",
+     "p": "Angka yang dikutip luas menempatkan minum teh Inggris sekitar 100 juta cangkir sehari. Teh sore dikatakan mulai pada 1840-an dengan Duchess of Bedford, yang menginginkan sesuatu untuk menahannya sebelum makan malam. Teh hitam biasanya diseduh pekat dengan air mendidih (100 °C) selama 3-5 menit, dan susu melembutkan astringensinya."
     }
    ],
    "it": [
@@ -2905,6 +3169,10 @@ window.TEAFaiCulture = [
     {
      "h": "日常のティーブレイク",
      "p": "格式のあるアフタヌーンティーとは別に、短いティーブレイクはイギリス人の日常に深く根付いています。仕事の手を止め、マグカップにティーバッグの紅茶を淹れてミルクを入れた一杯は、休息の合図のようなものです。客が来たらまずお茶を勧めるのも、イギリス流のおもてなしの基本です。"
+    },
+    {
+     "h": "数字で見る英国の茶",
+     "p": "英国では1日に1億杯前後の茶が飲まれているという統計が広く引用されます。アフタヌーンティーは1840年代、ベッドフォード公爵夫人が夕食前の空腹をしのぐために始めた習慣とされています。紅茶はふつう100℃の湯で3~5分淹れて濃く出し、牛乳を入れると渋みがまろやかになります。"
     }
    ],
    "ko": [
@@ -2945,6 +3213,10 @@ window.TEAFaiCulture = [
     {
      "h": "Waktu rehat teh harian",
      "p": "Berasingan daripada teh petang formal, waktu rehat teh yang singkat terjalin dalam kehidupan harian British. Memberhentikan kerja untuk secawan mug teh uncang dengan susu adalah isyarat kecil bahawa sudah tiba masanya untuk berehat. Menawarkan secawan teh dahulu kepada pengunjung juga merupakan isyarat asas layanan mesra British."
+    },
+    {
+     "h": "Teh British dalam angka",
+     "p": "Angka yang dipetik secara meluas meletakkan minuman teh British pada kira-kira 100 juta cawan sehari. Teh petang dikatakan bermula pada 1840-an dengan Duchess of Bedford, yang mahukan sesuatu untuk menahannya sebelum makan malam. Teh hitam biasanya dibancuh pekat dengan air mendidih (100 °C) selama 3-5 minit, dan susu melembutkan astringensinya."
     }
    ],
    "ne": [
@@ -2981,6 +3253,10 @@ window.TEAFaiCulture = [
     {
      "h": "Повседневный перерыв на чай",
      "p": "Отдельно от формального послеобеденного чая, короткий перерыв на чай вплетён в повседневную британскую жизнь. Остановить работу ради кружки пакетированного чая с молоком — маленький сигнал, что пора отдохнуть. Предложить посетителю сначала чашку чая — также основной жест британского гостеприимства."
+    },
+    {
+     "h": "Британский чай в цифрах",
+     "p": "Часто цитируемая цифра оценивает британское потребление чая примерно в 100 миллионов чашек в день. Говорят, послеполуденный чай начался в 1840-х годах с герцогини Бедфорд, которой нужно было что-то, чтобы продержаться до ужина. Чёрный чай обычно заваривают крепко кипятком (100 °C) 3-5 минут, а молоко смягчает его терпкость."
     }
    ],
    "si": [
@@ -3017,6 +3293,10 @@ window.TEAFaiCulture = [
     {
      "h": "ช่วงพักดื่มชาในชีวิตประจำวัน",
      "p": "แยกจากชายามบ่ายแบบเป็นทางการ ช่วงพักดื่มชาสั้น ๆ ได้ถักทออยู่ในชีวิตประจำวันของชาวอังกฤษ การหยุดงานเพื่อดื่มชาถุงใส่นมสักแก้ว เป็นสัญญาณเล็ก ๆ ว่าถึงเวลาพักแล้ว การเสิร์ฟชาให้ผู้มาเยือนก่อนเป็นอันดับแรก ก็เป็นท่าทีพื้นฐานของการต้อนรับแบบอังกฤษเช่นกัน"
+    },
+    {
+     "h": "ชาอังกฤษในตัวเลข",
+     "p": "ตัวเลขที่อ้างกันกว้างขวางวางการดื่มชาของอังกฤษไว้ประมาณ 100 ล้านถ้วยต่อวัน กล่าวกันว่าน้ำชายามบ่ายเริ่มในทศวรรษ 1840 กับดัชเชสแห่งเบดฟอร์ด ผู้ต้องการอะไรสักอย่างประทังก่อนอาหารเย็น ชาดำมักชงเข้มด้วยน้ำเดือด (100 °C) 3-5 นาที และนมทำให้ความฝาดของมันนุ่มลง"
     }
    ],
    "tur": [
@@ -3035,6 +3315,10 @@ window.TEAFaiCulture = [
     {
      "h": "Gündelik çay molası",
      "p": "Resmî ikindi çayından ayrı olarak kısa çay molası, Britanya gündelik hayatına işlemiştir. İşe ara verip sütlü bir kupa poşet çay içmek, dinlenme zamanının geldiğinin küçük bir işaretidir. Bir ziyaretçiye önce bir fincan çay sunmak da Britanya misafirperverliğinin temel bir jestidir."
+    },
+    {
+     "h": "Sayılarla İngiliz çayı",
+     "p": "Yaygın olarak aktarılan bir rakam İngiliz çay içimini günde yaklaşık 100 milyon fincan olarak koyar. İkindi çayının 1840'larda, akşam yemeğinden önce kendisini idare edecek bir şey isteyen Bedford Düşesi ile başladığı söylenir. Siyah çay genellikle kaynar suyla (100 °C) 3-5 dakika koyu demlenir ve süt burukluğunu yumuşatır."
     }
    ],
    "vi": [
@@ -3053,6 +3337,10 @@ window.TEAFaiCulture = [
     {
      "h": "Giờ nghỉ uống trà thường ngày",
      "p": "Khác với trà chiều trang trọng, giờ nghỉ uống trà ngắn đã hòa vào đời sống thường ngày của người Anh. Tạm dừng công việc để uống một cốc trà túi lọc với sữa là một tín hiệu nhỏ cho thấy đã đến lúc nghỉ ngơi. Mời khách một tách trà trước tiên cũng là cử chỉ hiếu khách cơ bản của người Anh."
+    },
+    {
+     "h": "Trà Anh qua những con số",
+     "p": "Một con số được trích dẫn rộng rãi đặt lượng trà người Anh uống khoảng 100 triệu tách mỗi ngày. Trà chiều được cho là bắt đầu vào những năm 1840 với Nữ công tước Bedford, người muốn có thứ gì đó để cầm cự trước bữa tối. Trà đen thường pha đậm bằng nước sôi (100 °C) trong 3-5 phút, và sữa làm mềm vị chát của nó."
     }
    ],
    "yue": [
@@ -3071,6 +3359,10 @@ window.TEAFaiCulture = [
     {
      "h": "日常嘅茶歇",
      "p": "除咗正式嘅下午茶，短短嘅茶歇亦都深深融入英國人嘅日常生活。做嘢中途停一停，用馬克杯沖杯茶包紅茶加啲奶，就好似一個休息嘅訊號。有客到訪，先奉上一杯茶，都係英式待客嘅基本禮節。"
+    },
+    {
+     "h": "用數字睇英國茶",
+     "p": "英國每日飲約1億杯茶，呢個統計成日俾人引用。下午茶據講始於1840年代，貝德福德公爵夫人為咗晚餐前墊下肚而開創。紅茶通常用100℃水沖3~5分鐘，泡到濃郁，加牛奶之後澀感會柔和啲。"
     }
    ],
    "zh-CN": [
@@ -3089,6 +3381,10 @@ window.TEAFaiCulture = [
     {
      "h": "日常的茶歇",
      "p": "除了正式的下午茶，短短的茶歇也深深融入英国人的日常生活。工作间隙停下来，用马克杯泡一杯袋泡红茶加点牛奶，就像一个休息的信号。客人来访时先奉上一杯茶，也是英式待客的基本礼节。"
+    },
+    {
+     "h": "用数字看英国茶",
+     "p": "英国每天喝掉约1亿杯茶，这一统计被广泛引用。下午茶据说始于1840年代，贝德福德公爵夫人为了在晚餐前垫一垫饥饿而开创。红茶通常用100℃的水冲泡3~5分钟，泡得浓郁，加入牛奶后涩感会变得柔和。"
     }
    ],
    "zh-TW": [
@@ -3107,6 +3403,10 @@ window.TEAFaiCulture = [
     {
      "h": "日常的茶歇",
      "p": "除了正式的下午茶，短短的茶歇也深深融入英國人的日常生活。工作間隙停下來，用馬克杯泡一杯袋泡紅茶加點牛奶，就像一個休息的訊號。客人來訪時先奉上一杯茶，也是英式待客的基本禮節。"
+    },
+    {
+     "h": "用數字看英國茶",
+     "p": "英國每天喝掉約1億杯茶，這一統計被廣泛引用。下午茶據說始於1840年代，貝德福德公爵夫人為了在晚餐前墊一墊飢餓而開創。紅茶通常用100℃的水沖泡3~5分鐘，泡得濃郁，加入牛奶後澀感會變得柔和。"
     }
    ],
    "pt": [
@@ -3469,6 +3769,10 @@ window.TEAFaiCulture = [
     {
      "h": "رمز للضيافة",
      "p": "سواء كنت تشتري شيئًا في محل، أو تزور مكتبًا، أو تصل إلى بيت أحدهم لأول مرة، يظهر كوب شاي أولًا. تقديم الشاي هو أبسط ترحيب والإشارة لبدء الحديث — كوب صغير ساخن يصل الناس ببعضهم."
+    },
+    {
+     "h": "الشاي التركي بالأرقام",
+     "p": "غالبًا ما تحتل تركيا المرتبة الأولى في استهلاك الشاي للفرد، بأرقام فوق 3 kg للشخص في السنة. يتركز الإنتاج في ريزه على ساحل البحر الأسود. لأن الشاي القوي يُخفف بالماء الساخن حسب الذوق، يمكن ضبط كوب كل ضيف على القوة المفضلة."
     }
    ],
    "de": [
@@ -3487,6 +3791,10 @@ window.TEAFaiCulture = [
     {
      "h": "Ein Symbol der Gastfreundschaft",
      "p": "Ob man in einem Geschäft etwas kauft, ein Büro besucht oder zum ersten Mal bei jemandem zu Hause ankommt — ein Glas Tee erscheint zuerst. Tee anzubieten ist die grundlegendste Begrüßung und das Zeichen dafür, dass das Gespräch beginnen kann — ein kleines, heißes Glas, das Menschen verbindet."
+    },
+    {
+     "h": "Türkischer Tee in Zahlen",
+     "p": "Die Türkei steht beim Teekonsum pro Kopf oft an erster Stelle, mit Werten über 3 kg pro Person und Jahr. Die Produktion konzentriert sich auf Rize an der Schwarzmeerküste. Weil starker Tee nach Geschmack mit heißem Wasser verdünnt wird, kann das Glas jedes Gastes auf die bevorzugte Stärke eingestellt werden."
     }
    ],
    "en": [
@@ -3527,6 +3835,10 @@ window.TEAFaiCulture = [
     {
      "h": "Un símbolo de hospitalidad",
      "p": "Ya sea que estés comprando algo en una tienda, visitando una oficina o llegando por primera vez a la casa de alguien, primero aparece un vaso de té. Ofrecer té es la bienvenida más básica y la señal de que la conversación puede comenzar: un vaso pequeño y caliente que conecta a las personas."
+    },
+    {
+     "h": "El té turco en números",
+     "p": "Turquía suele ocupar el primer lugar en consumo de té per cápita, con cifras superiores a 3 kg por persona al año. La producción se centra en Rize, en la costa del mar Negro. Como el té fuerte se diluye con agua caliente al gusto, el vaso de cada invitado puede ajustarse a su intensidad preferida."
     }
    ],
    "fr": [
@@ -3545,6 +3857,10 @@ window.TEAFaiCulture = [
     {
      "h": "Un symbole d'hospitalité",
      "p": "Que vous achetiez quelque chose dans une boutique, que vous visitiez un bureau ou que vous arriviez chez quelqu'un pour la première fois, un verre de thé apparaît en premier. Offrir le thé est l'accueil le plus élémentaire et le signal que la conversation peut commencer — un petit verre brûlant qui relie les gens."
+    },
+    {
+     "h": "Le thé turc en chiffres",
+     "p": "La Türkiye est souvent classée première pour la consommation de thé par habitant, avec des chiffres supérieurs à 3 kg par personne et par an. La production se concentre sur Rize, sur la côte de la mer Noire. Comme le thé fort est dilué à l'eau chaude selon le goût, le verre de chaque invité peut être ajusté à la force préférée."
     }
    ],
    "hi": [
@@ -3563,6 +3879,10 @@ window.TEAFaiCulture = [
     {
      "h": "मेहमाननवाज़ी का प्रतीक",
      "p": "चाहे आप किसी दुकान में कुछ ख़रीद रहे हों, किसी दफ़्तर जा रहे हों, या पहली बार किसी के घर पहुँचे हों, सबसे पहले एक गिलास चाय आती है। चाय पेश करना सबसे मूल स्वागत है और बातचीत शुरू होने का संकेत — एक छोटा, गरम गिलास जो लोगों को जोड़ता है।"
+    },
+    {
+     "h": "संख्याओं में तुर्की चाय",
+     "p": "तुर्की अक्सर प्रति व्यक्ति चाय खपत में पहले स्थान पर रहता है, आंकड़े प्रति व्यक्ति प्रति वर्ष 3 kg से ऊपर हैं। उत्पादन काला सागर तट पर रिज़े में केंद्रित है। क्योंकि तेज़ चाय स्वाद के अनुसार गर्म पानी से पतली की जाती है, हर मेहमान के गिलास को उनकी पसंद की तेज़ी पर समायोजित किया जा सकता है।"
     }
    ],
    "ind": [
@@ -3581,6 +3901,10 @@ window.TEAFaiCulture = [
     {
      "h": "Simbol keramahtamahan",
      "p": "Baik Anda membeli sesuatu di toko, mengunjungi kantor, atau tiba di rumah seseorang untuk pertama kali, segelas teh muncul lebih dulu. Menawarkan teh adalah sambutan paling mendasar dan tanda bagi percakapan untuk dimulai — segelas kecil panas yang menghubungkan orang-orang."
+    },
+    {
+     "h": "Teh Turki dalam angka",
+     "p": "Turki sering berada di peringkat pertama konsumsi teh per kapita, dengan angka di atas 3 kg per orang per tahun. Produksi berpusat di Rize di pantai Laut Hitam. Karena teh pekat diencerkan dengan air panas sesuai selera, gelas setiap tamu bisa disesuaikan dengan kepekatan pilihan mereka."
     }
    ],
    "it": [
@@ -3621,6 +3945,10 @@ window.TEAFaiCulture = [
     {
      "h": "おもてなしの象徴",
      "p": "店で買い物をするときも、役所を訪ねるときも、初めての人の家に行くときも、トルコではまずお茶が一杯出てきます。お茶を勧めることは客を歓迎する最も基本的な挨拶であり、会話を始める合図でもあります。小さなグラスの熱いお茶が、人と人をつなぐ文化です。"
+    },
+    {
+     "h": "数字で見るトルコの茶",
+     "p": "トルコは1人当たりの茶消費量が世界で最も多い国としてよく挙げられ、年1人当たり3kgを超えるという統計が引用されます。茶の産地は黒海沿岸のリゼ一帯が中心です。濃く淹れた茶を熱湯で薄めて濃度を合わせる方式なので、客ごとに好みの濃さに調整できます。"
     }
    ],
    "ko": [
@@ -3661,6 +3989,10 @@ window.TEAFaiCulture = [
     {
      "h": "Simbol layanan mesra",
      "p": "Sama ada anda membeli sesuatu di kedai, mengunjungi pejabat, atau tiba di rumah seseorang buat kali pertama, segelas teh muncul dahulu. Menawarkan teh adalah sambutan paling asas dan isyarat untuk perbualan bermula — segelas kecil panas yang menghubungkan orang ramai."
+    },
+    {
+     "h": "Teh Turki dalam angka",
+     "p": "Türkiye sering berada di tempat pertama dalam penggunaan teh per kapita, dengan angka melebihi 3 kg seorang setahun. Pengeluaran berpusat di Rize di pantai Laut Hitam. Kerana teh pekat dicairkan dengan air panas mengikut rasa, gelas setiap tetamu boleh disesuaikan dengan kepekatan pilihan mereka."
     }
    ],
    "ne": [
@@ -3697,6 +4029,10 @@ window.TEAFaiCulture = [
     {
      "h": "Символ гостеприимства",
      "p": "Покупаете ли вы что-то в магазине, посещаете офис или впервые приходите к кому-то домой, стакан чая появляется первым. Предложить чай — самый основной приём и сигнал к началу разговора — маленький, горячий стакан, который соединяет людей."
+    },
+    {
+     "h": "Турецкий чай в цифрах",
+     "p": "Турция часто занимает первое место по потреблению чая на душу населения, с цифрами выше 3 кг на человека в год. Производство сосредоточено в Ризе на черноморском побережье. Поскольку крепкий чай разбавляют горячей водой по вкусу, стакан каждого гостя можно настроить на предпочитаемую крепость."
     }
    ],
    "si": [
@@ -3733,6 +4069,10 @@ window.TEAFaiCulture = [
     {
      "h": "สัญลักษณ์ของการต้อนรับ",
      "p": "ไม่ว่าคุณกำลังซื้อของในร้าน แวะไปที่สำนักงาน หรือมาถึงบ้านใครเป็นครั้งแรก ชาหนึ่งแก้วจะปรากฏขึ้นมาก่อนเสมอ การเสนอชาคือการต้อนรับขั้นพื้นฐานที่สุด และเป็นสัญญาณให้บทสนทนาเริ่มต้นขึ้น — แก้วร้อนใบเล็กที่เชื่อมผู้คนเข้าด้วยกัน"
+    },
+    {
+     "h": "ชาตุรกีในตัวเลข",
+     "p": "ตุรกีมักอยู่อันดับหนึ่งในการบริโภคชาต่อหัว ด้วยตัวเลขเหนือ 3 kg ต่อคนต่อปี การผลิตกระจุกที่ริเซบนชายฝั่งทะเลดำ เพราะชาเข้มถูกเจือจางด้วยน้ำร้อนตามรส แก้วของแขกแต่ละคนจึงปรับตามความเข้มที่ชอบได้"
     }
    ],
    "tur": [
@@ -3751,6 +4091,10 @@ window.TEAFaiCulture = [
     {
      "h": "Misafirperverliğin simgesi",
      "p": "Bir dükkânda bir şey satın alırken de, bir ofisi ziyaret ederken de, birinin evine ilk kez giderken de önce bir bardak çay belirir. Çay sunmak, en temel karşılamadır ve sohbetin başlamasının işaretidir — insanları birbirine bağlayan küçük, sıcak bir bardak."
+    },
+    {
+     "h": "Sayılarla Türk çayı",
+     "p": "Türkiye kişi başına çay tüketiminde çoğu zaman birinci sırada yer alır, rakamlar kişi başına yılda 3 kg üzerindedir. Üretim Karadeniz kıyısındaki Rize'de yoğunlaşır. Koyu çay damak tadına göre sıcak suyla seyreltildiği için her misafirin bardağı tercih edilen koyuluğa ayarlanabilir."
     }
    ],
    "vi": [
@@ -3769,6 +4113,10 @@ window.TEAFaiCulture = [
     {
      "h": "Biểu tượng của lòng hiếu khách",
      "p": "Dù bạn đang mua sắm trong cửa hàng, ghé thăm văn phòng, hay lần đầu đến nhà ai đó, một ly trà luôn xuất hiện đầu tiên. Mời trà là lời chào đón cơ bản nhất và là tín hiệu để cuộc trò chuyện bắt đầu — một ly trà nhỏ, nóng hổi kết nối mọi người với nhau."
+    },
+    {
+     "h": "Trà Thổ Nhĩ Kỳ qua những con số",
+     "p": "Thổ Nhĩ Kỳ thường đứng đầu về tiêu thụ trà bình quân đầu người, với con số trên 3 kg mỗi người mỗi năm. Sản xuất tập trung ở Rize trên bờ Biển Đen. Vì trà đậm được pha loãng bằng nước nóng theo khẩu vị, ly của mỗi khách có thể chỉnh theo độ đậm ưa thích."
     }
    ],
    "yue": [
@@ -3787,6 +4135,10 @@ window.TEAFaiCulture = [
     {
      "h": "待客嘅象徵",
      "p": "無論係去舖頭買嘢、去辦事，定係第一次去人哋屋企做客，土耳其人都會先端上一杯茶。請人飲茶係最基本嘅歡迎方式，亦都係打開話題嘅訊號。一細杯熱茶，連繫起人與人之間嘅距離。"
+    },
+    {
+     "h": "用數字睇土耳其茶",
+     "p": "土耳其成日俾人列為世界人均茶葉消費量最高嘅國家，有統計話年人均超過3kg。茶葉產地以黑海沿岸里澤一帶為中心。先泡出濃茶，再用熱水稀釋調濃度，所以可以按每位客人喜好調出想要嘅濃淡。"
     }
    ],
    "zh-CN": [
@@ -3805,6 +4157,10 @@ window.TEAFaiCulture = [
     {
      "h": "待客的象征",
      "p": "无论是在商店买东西、去办事，还是第一次到别人家里做客，土耳其人总会先端上一杯茶。请人喝茶是最基本的欢迎方式，也是打开话匣子的信号。一小杯热茶，连接起人与人之间的距离。"
+    },
+    {
+     "h": "用数字看土耳其茶",
+     "p": "土耳其常被列为世界人均茶叶消费量最高的国家，有统计称年人均超过3kg。茶叶产地以黑海沿岸的里泽一带为中心。先泡出浓茶，再用热水稀释调整浓度，因此可以按每位客人的喜好调出想要的浓淡。"
     }
    ],
    "zh-TW": [
@@ -3823,6 +4179,10 @@ window.TEAFaiCulture = [
     {
      "h": "待客的象徵",
      "p": "無論是在商店買東西、去辦事，還是第一次到別人家裡做客，土耳其人總會先端上一杯茶。請人喝茶是最基本的歡迎方式，也是打開話匣子的訊號。一小杯熱茶，連接起人與人之間的距離。"
+    },
+    {
+     "h": "用數字看土耳其茶",
+     "p": "土耳其常被列為世界人均茶葉消費量最高的國家，有統計稱年人均超過3kg。茶葉產地以黑海沿岸的里澤一帶為中心。先泡出濃茶，再用熱水稀釋調整濃度，因此可以按每位客人的喜好調出想要的濃淡。"
     }
    ],
    "pt": [
@@ -4184,6 +4544,10 @@ window.TEAFaiCulture = [
     {
      "h": "ضيافة طوال اليوم",
      "p": "يظهر الأتاي لا للضيوف فقط بل في وجبات العائلة، وأثناء المساومة في المحلات، وعبر أحاديث طويلة مع الأصدقاء. وعادة يحضّر الشاي ويسكبه رب البيت أو المضيف، لأن صنعه بنفسك علامة احترام. في المغرب، إبريق شاي هو دعوة للدخول والراحة."
+    },
+    {
+     "h": "مما يتكون الأتاي",
+     "p": "الأتاي المغربي يحضّر الشاي الأخضر الصيني، غالبًا بأسلوب البارود، مع النعناع الطازج وكثير من السكر. إنه حلو بوضوح، والصب من ارتفاع يرفع الرغوة ويبرد الشاي قليلًا وينشر الرائحة. الأكواب الثلاثة المقدمة للضيف تحمل معاني مثلية للحياة والحب والموت."
     }
    ],
    "de": [
@@ -4202,6 +4566,10 @@ window.TEAFaiCulture = [
     {
      "h": "Gastfreundschaft den ganzen Tag",
      "p": "Atay erscheint nicht nur für Gäste, sondern bei Familienmahlzeiten, beim Feilschen in Geschäften und bei langen Gesprächen mit Freunden. Der Tee wird gewöhnlich vom Haushaltsvorstand oder Gastgeber zubereitet und eingegossen, weil es ein Zeichen des Respekts ist, ihn selbst zu machen. In Marokko ist eine Kanne Tee eine Einladung, hereinzukommen und sich auszuruhen."
+    },
+    {
+     "h": "Was in Atay kommt",
+     "p": "Marokkanischer Atay brüht chinesischen Grüntee, oft im Gunpowder-Stil, mit frischer Minze und reichlich Zucker. Er ist deutlich süß, und Einschenken aus der Höhe erzeugt Schaum, kühlt den Tee leicht und verbreitet das Aroma. Die drei einem Gast angebotenen Gläser tragen sprichwörtliche Bedeutungen von Leben, Liebe und Tod."
     }
    ],
    "en": [
@@ -4242,6 +4610,10 @@ window.TEAFaiCulture = [
     {
      "h": "Hospitalidad durante todo el día",
      "p": "El atay aparece no solo para los invitados, sino también en las comidas familiares, durante el regateo en las tiendas y en las largas conversaciones con amigos. El té suele prepararlo y servirlo el jefe de la familia o el anfitrión, porque hacerlo uno mismo es una muestra de respeto. En Marruecos, una tetera de té es una invitación a entrar y descansar."
+    },
+    {
+     "h": "Qué lleva el atay",
+     "p": "El atay marroquí prepara té verde chino, a menudo estilo gunpowder, con menta fresca y mucho azúcar. Es notablemente dulce, y servir desde lo alto levanta espuma, enfría un poco el té y extiende el aroma. Los tres vasos ofrecidos a un invitado llevan significados proverbiales de vida, amor y muerte."
     }
    ],
    "fr": [
@@ -4260,6 +4632,10 @@ window.TEAFaiCulture = [
     {
      "h": "L'hospitalité tout au long de la journée",
      "p": "L'atay apparaît non seulement pour les invités, mais aussi aux repas de famille, pendant les négociations dans les boutiques et au fil de longues conversations entre amis. Le thé est généralement préparé et versé par le chef de famille ou l'hôte, car le faire soi-même est une marque de respect. Au Maroc, une théière est une invitation à entrer et à se reposer."
+    },
+    {
+     "h": "Ce qui entre dans l'atay",
+     "p": "L'atay marocain infuse du thé vert chinois, souvent de style gunpowder, avec de la menthe fraîche et beaucoup de sucre. Il est nettement sucré, et verser de haut soulève la mousse, refroidit légèrement le thé et diffuse l'arôme. Les trois verres offerts à un invité portent des significations proverbiales de vie, d'amour et de mort."
     }
    ],
    "hi": [
@@ -4278,6 +4654,10 @@ window.TEAFaiCulture = [
     {
      "h": "दिन भर की मेहमाननवाज़ी",
      "p": "अताय केवल मेहमानों के लिए नहीं आती, बल्कि पारिवारिक भोजन में, दुकानों में मोलभाव के दौरान और दोस्तों के साथ लंबी बातचीत में भी आती है। चाय आमतौर पर घर के मुखिया या मेज़बान द्वारा बनाई और डाली जाती है, क्योंकि इसे स्वयं बनाना सम्मान का प्रतीक है। मोरक्को में चाय की एक केतली अंदर आकर आराम करने का निमंत्रण है।"
+    },
+    {
+     "h": "अताय में क्या जाता है",
+     "p": "मोरक्कन अताय चीनी हरी चाय, अक्सर गनपाउडर शैली, ताज़ा पुदीना और भरपूर चीनी के साथ बनाती है। यह स्पष्ट रूप से मीठी होती है, और ऊँचाई से डालने से झाग उठता है, चाय थोड़ी ठंडी होती है और सुगंध फैलती है। मेहमान को दिए जाने वाले तीन गिलास जीवन, प्रेम और मृत्यु के कहावती अर्थ रखते हैं।"
     }
    ],
    "ind": [
@@ -4296,6 +4676,10 @@ window.TEAFaiCulture = [
     {
      "h": "Keramahtamahan sepanjang hari",
      "p": "Atay muncul tidak hanya untuk tamu tetapi juga saat makan keluarga, saat tawar-menawar di toko, dan dalam percakapan panjang dengan teman. Teh biasanya disiapkan dan dituangkan oleh kepala rumah tangga atau tuan rumah, karena membuatnya sendiri adalah tanda penghormatan. Di Maroko, seteko teh adalah undangan untuk masuk dan beristirahat."
+    },
+    {
+     "h": "Apa yang masuk ke atay",
+     "p": "Atay Maroko menyeduh teh hijau Cina, sering gaya gunpowder, dengan mint segar dan banyak gula. Rasanya jelas manis, dan menuang dari ketinggian menaikkan busa, mendinginkan teh sedikit dan menyebarkan aroma. Tiga gelas yang ditawarkan kepada tamu membawa makna peribahasa kehidupan, cinta dan kematian."
     }
    ],
    "it": [
@@ -4336,6 +4720,10 @@ window.TEAFaiCulture = [
     {
      "h": "一日中続くおもてなし",
      "p": "アタイは客が来たときだけでなく、家族の食事、店での値段交渉、友人とのおしゃべりの席にも欠かせません。お茶を用意して注ぐのはたいてい家長や主人で、自ら淹れることが客への礼儀とされます。モロッコでは、お茶一壺が「どうぞ入って休んでいって」という招待と同じなのです。"
+    },
+    {
+     "h": "アタイの材料の割合",
+     "p": "モロッコのアタイは中国産緑茶（主にガンパウダー系）に新鮮なミントと砂糖をたっぷり入れて、煮出すように淹れます。砂糖が多く甘みが強いのが特徴で、高く持ち上げて注ぐ動作は泡を立て、茶を冷まし、香りを広げる役割をします。客への3杯の茶には命・愛・死といった比喩が添えられて伝わります。"
     }
    ],
    "ko": [
@@ -4376,6 +4764,10 @@ window.TEAFaiCulture = [
     {
      "h": "Layanan mesra sepanjang hari",
      "p": "Atay muncul bukan sahaja untuk tetamu tetapi pada hidangan keluarga, semasa tawar-menawar di kedai, dan sepanjang perbualan panjang dengan rakan-rakan. Teh biasanya disediakan dan dituang oleh ketua isi rumah atau tuan rumah, kerana membuatnya sendiri adalah tanda hormat. Di Maghribi, seteko teh adalah jemputan untuk masuk dan berehat."
+    },
+    {
+     "h": "Apa yang masuk ke dalam atay",
+     "p": "Atay Maghribi membancuh teh hijau Cina, selalunya gaya gunpowder, dengan pudina segar dan banyak gula. Ia jelas manis, dan menuang dari ketinggian menaikkan buih, menyejukkan teh sedikit dan menyebarkan aroma. Tiga gelas yang ditawarkan kepada tetamu membawa makna peribahasa kehidupan, cinta dan kematian."
     }
    ],
    "ne": [
@@ -4412,6 +4804,10 @@ window.TEAFaiCulture = [
     {
      "h": "Гостеприимство весь день",
      "p": "Атай появляется не только для гостей, но и на семейных трапезах, во время торга в магазинах и за долгими беседами с друзьями. Чай обычно готовит и наливает глава домохозяйства или хозяин, потому что делать это самому — знак уважения. В Марокко чайник чая — это приглашение войти и отдохнуть."
+    },
+    {
+     "h": "Что входит в атай",
+     "p": "Марокканский атай заваривает китайский зелёный чай, часто в стиле ганпаудер, со свежей мятой и большим количеством сахара. Он заметно сладкий, а наливание с высоты поднимает пену, слегка охлаждает чай и распространяет аромат. Три стакана, предлагаемые гостю, несут пословичные значения жизни, любви и смерти."
     }
    ],
    "si": [
@@ -4448,6 +4844,10 @@ window.TEAFaiCulture = [
     {
      "h": "การต้อนรับตลอดทั้งวัน",
      "p": "อาเตย์ปรากฏไม่เพียงสำหรับแขกเท่านั้น แต่ยังอยู่ในมื้ออาหารของครอบครัว ระหว่างการต่อรองราคาในร้าน และในการพูดคุยยาว ๆ กับเพื่อนฝูง ชามักถูกเตรียมและรินโดยหัวหน้าครอบครัวหรือเจ้าบ้าน เพราะการลงมือทำเองคือเครื่องหมายของความเคารพ ในโมร็อกโก ชาหนึ่งกาคือคำเชิญให้เข้ามานั่งพัก"
+    },
+    {
+     "h": "อาทายใส่อะไร",
+     "p": "อาทายโมร็อกโกชงชาเขียวจีน มักสไตล์กันพาวเดอร์ กับสะระแหน่สดและน้ำตาลมาก มันหวานชัดเจน และการรินจากที่สูงทำให้เกิดฟอง ทำให้ชาเย็นลงเล็กน้อยและกระจายกลิ่น แก้วสามใบที่เสนอให้แขกมีความหมายสุภาษิตของชีวิต ความรัก และความตาย"
     }
    ],
    "tur": [
@@ -4466,6 +4866,10 @@ window.TEAFaiCulture = [
     {
      "h": "Gün boyu misafirperverlik",
      "p": "Atay yalnızca misafirler için değil, aile yemeklerinde, dükkânlarda pazarlık sırasında ve arkadaşlarla uzun sohbetlerde de ortaya çıkar. Çay genellikle evin reisi ya da ev sahibi tarafından hazırlanıp dökülür; çünkü bunu kendiniz yapmak bir saygı işaretidir. Fas'ta bir demlik çay, içeri girip dinlenmeye bir davettir."
+    },
+    {
+     "h": "Atay'ın içinde ne var",
+     "p": "Fas atayı, genellikle gunpowder tarzı Çin yeşil çayını taze nane ve bol şekerle demler. Belirgin şekilde tatlıdır ve yüksekten dökmek köpük kaldırır, çayı hafifçe soğutur ve aromayı yayar. Misafire sunulan üç bardak yaşam, aşk ve ölümün atasözü anlamlarını taşır."
     }
    ],
    "vi": [
@@ -4484,6 +4888,10 @@ window.TEAFaiCulture = [
     {
      "h": "Lòng hiếu khách suốt cả ngày",
      "p": "Atay xuất hiện không chỉ khi có khách mà còn trong bữa ăn gia đình, khi mặc cả trong cửa hàng, và trong những cuộc trò chuyện dài với bạn bè. Trà thường do chủ hộ hoặc chủ nhà chuẩn bị và rót, vì tự tay làm là dấu hiệu của sự tôn trọng. Ở Maroc, một ấm trà là lời mời vào nhà và nghỉ ngơi."
+    },
+    {
+     "h": "Atay gồm những gì",
+     "p": "Atay Maroc pha trà xanh Trung Quốc, thường kiểu gunpowder, với bạc hà tươi và nhiều đường. Nó ngọt rõ rệt, và rót từ trên cao tạo bọt, làm trà nguội nhẹ và lan tỏa hương thơm. Ba ly mời khách mang ý nghĩa tục ngữ về sự sống, tình yêu và cái chết."
     }
    ],
    "yue": [
@@ -4502,6 +4910,10 @@ window.TEAFaiCulture = [
     {
      "h": "成日嘅待客之道",
      "p": "阿泰唔止客人嚟嗰陣先出現，家庭聚餐、舖頭講價、朋友傾偈，都唔少得佢。準備同倒茶嘅通常係一家之主或者主人，因為親手沖茶係對客人嘅敬意。喺摩洛哥，一壺茶就等於一句「入嚟坐下休息下啦」嘅邀請。"
+    },
+    {
+     "h": "阿泰嘅配料比例",
+     "p": "摩洛哥阿泰（atay）用中國綠茶（主要係珠茶一類）加新鮮薄荷同大量糖，近乎煲住咁沖。糖多、甜味濃係佢嘅特點，高高舉起倒茶可以激起泡沫、令茶稍為降溫兼散發香氣。奉畀客人嘅三杯茶仲寄託住生命、愛情、死亡等比喻。"
     }
    ],
    "zh-CN": [
@@ -4520,6 +4932,10 @@ window.TEAFaiCulture = [
     {
      "h": "一整天的待客之道",
      "p": "阿泰不只在客人来时出现，家庭聚餐、商店里讨价还价、朋友闲聊，都少不了它。准备和倒茶的通常是一家之主或主人，因为亲手沏茶是对客人的敬意。在摩洛哥，一壶茶就等于一句\"进来歇歇吧\"的邀请。"
+    },
+    {
+     "h": "阿泰的配料比例",
+     "p": "摩洛哥阿泰（atay）用中国绿茶（主要是珠茶一类）加入新鲜薄荷和大量糖，近乎煮着冲泡。糖量大、甜味浓是其特点，高高举起倒茶的动作能激起泡沫、让茶稍稍降温并散发香气。奉给客人的三杯茶还寄托着生命、爱情、死亡等比喻。"
     }
    ],
    "zh-TW": [
@@ -4538,6 +4954,10 @@ window.TEAFaiCulture = [
     {
      "h": "一整天的待客之道",
      "p": "阿泰不只在客人來時出現，家庭聚餐、商店裡討價還價、朋友閒聊，都少不了它。準備和倒茶的通常是一家之主或主人，因為親手沏茶是對客人的敬意。在摩洛哥，一壺茶就等於一句「進來歇歇吧」的邀請。"
+    },
+    {
+     "h": "阿泰的配料比例",
+     "p": "摩洛哥阿泰（atay）用中國綠茶（主要是珠茶一類）加入新鮮薄荷和大量糖，近乎煮著沖泡。糖量大、甜味濃是其特點，高高舉起倒茶的動作能激起泡沫、讓茶稍稍降溫並散發香氣。奉給客人的三杯茶還寄託著生命、愛情、死亡等比喻。"
     }
    ],
    "pt": [
@@ -4899,6 +5319,10 @@ window.TEAFaiCulture = [
     {
      "h": "الساموفار على السكك",
      "p": "في بلد شاسع مثل روسيا، كانت القطارات طويلة المسافات جزءًا من الحياة، وكان الشاي رفيقها. في القطارات، كان الشاي يُقدَّم في أكواب موضوعة في حوامل معدنية تسمى بودستاكانيك، حتى لا ينسكب المشروب مع اهتزاز العربة — صورة أصبحت أيقونية. وحتى اليوم، يريح كوب شاي ساخن الركاب في رحلات روسيا الطويلة بالقطار."
+    },
+    {
+     "h": "داخل السماور",
+     "p": "السماور التقليدي يسخن الماء بالفحم في مدخنة مركزية، مع إبريق مركز شاي قوي يُحفظ ساخنًا في الأعلى. للتقديم، يذهب قليل من المركز إلى الكوب ويُخفف بالماء الساخن من السماور. السماورات الكهربائية شائعة اليوم، وغلاية الماء الساخن في عربة القطار هي سليلته."
     }
    ],
    "de": [
@@ -4917,6 +5341,10 @@ window.TEAFaiCulture = [
     {
      "h": "Der Samowar auf den Schienen",
      "p": "In einem so riesigen Land wie Russland gehörten Fernzüge zum Leben, und Tee war ihr Begleiter. In Zügen wurde Tee in Gläsern serviert, die in Metallhaltern namens Podstakannik standen, damit das Getränk nicht verschüttete, während der Wagen schaukelte — ein Bild, das ikonisch wurde. Noch heute tröstet ein heißes Glas Tee Passagiere auf Russlands langen Zugreisen."
+    },
+    {
+     "h": "Im Inneren eines Samowars",
+     "p": "Ein traditioneller Samowar erhitzt Wasser mit Holzkohle in einem zentralen Schornstein, mit einer Kanne starkem Teekonzentrat, die oben warm gehalten wird. Zum Servieren kommt etwas Konzentrat ins Glas und wird mit heißem Wasser aus dem Samowar verdünnt. Elektrische Samoware sind heute üblich, und der Heißwasserboiler in einem Zugwagen ist sein Nachfahre."
     }
    ],
    "en": [
@@ -4957,6 +5385,10 @@ window.TEAFaiCulture = [
     {
      "h": "El samovar sobre rieles",
      "p": "En un país tan vasto como Rusia, los trenes de larga distancia eran parte de la vida, y el té era su compañero. En los trenes, el té se servía en vasos colocados en soportes de metal llamados podstakannik, para que la bebida no se derramara con el balanceo del vagón: una imagen que se volvió icónica. Aún hoy, un vaso caliente de té reconforta a los pasajeros en los largos viajes en tren de Rusia."
+    },
+    {
+     "h": "Dentro de un samovar",
+     "p": "Un samovar tradicional calienta el agua con carbón en una chimenea central, con una tetera de concentrado fuerte de té mantenida caliente encima. Para servir, un poco de concentrado va al vaso y se diluye con agua caliente del samovar. Hoy son comunes los samovares eléctricos, y la caldera de agua caliente de un vagón de tren es su descendiente."
     }
    ],
    "fr": [
@@ -4975,6 +5407,10 @@ window.TEAFaiCulture = [
     {
      "h": "Le samovar sur les rails",
      "p": "Dans un pays aussi vaste que la Russie, les trains longue distance faisaient partie de la vie, et le thé en était le compagnon. Dans les trains, le thé était servi dans des verres posés sur des porte-verres en métal appelés podstakannik, pour que la boisson ne se renverse pas lorsque le wagon tanguait — une image devenue emblématique. Aujourd'hui encore, un verre de thé chaud réconforte les passagers des longs voyages en train russes."
+    },
+    {
+     "h": "À l'intérieur d'un samovar",
+     "p": "Un samovar traditionnel chauffe l'eau au charbon de bois dans une cheminée centrale, avec une théière de concentré de thé fort gardée au chaud sur le dessus. Pour servir, un peu de concentré va dans le verre et est dilué à l'eau chaude du samovar. Les samovars électriques sont courants aujourd'hui, et la chaudière à eau chaude d'un wagon de train en est la descendante."
     }
    ],
    "hi": [
@@ -4993,6 +5429,10 @@ window.TEAFaiCulture = [
     {
      "h": "पटरियों पर समोवार",
      "p": "रूस जैसे विशाल देश में लंबी दूरी की रेलगाड़ियाँ जीवन का हिस्सा थीं, और चाय उनकी साथी थी। रेलगाड़ियों में चाय धातु के होल्डरों में रखे गिलासों में परोसी जाती थी, जिन्हें पोदस्ताकान्निक कहते हैं, ताकि डिब्बे के हिलने पर पेय न छलके — यह दृश्य एक प्रतीक बन गया। आज भी चाय का एक गरम गिलास रूस की लंबी रेल यात्राओं में यात्रियों को सुकून देता है।"
+    },
+    {
+     "h": "समोवार के अंदर",
+     "p": "पारंपरिक समोवार केंद्रीय चिमनी में लकड़ी के कोयले से पानी गर्म करता है, ऊपर तेज़ चाय सांद्र की केतली गर्म रखी जाती है। परोसने के लिए, थोड़ा सांद्र गिलास में जाता है और समोवार के गर्म पानी से पतला किया जाता है। आज बिजली के समोवार आम हैं, और ट्रेन के डिब्बे में गर्म पानी का बॉयलर उसका वंशज है।"
     }
    ],
    "ind": [
@@ -5011,6 +5451,10 @@ window.TEAFaiCulture = [
     {
      "h": "Samovar di atas rel",
      "p": "Di negara seluas Rusia, kereta jarak jauh adalah bagian dari kehidupan, dan teh adalah pendampingnya. Di kereta, teh disajikan dalam gelas yang diletakkan dalam dudukan logam yang disebut podstakannik, agar minuman tidak tumpah saat gerbong bergoyang — citra yang menjadi ikonik. Bahkan hingga kini, segelas teh panas menghibur penumpang dalam perjalanan rel panjang Rusia."
+    },
+    {
+     "h": "Di dalam samovar",
+     "p": "Samovar tradisional memanaskan air dengan arang dalam cerobong tengah, dengan teko konsentrat teh pekat dijaga hangat di atas. Untuk menyajikan, sedikit konsentrat masuk ke gelas dan diencerkan dengan air panas dari samovar. Samovar listrik umum hari ini, dan ketel air panas di gerbong kereta adalah keturunannya."
     }
    ],
    "it": [
@@ -5051,6 +5495,10 @@ window.TEAFaiCulture = [
     {
      "h": "列車の旅とサモワール",
      "p": "広大なロシアでは長距離列車が生活の一部であり、お茶はその旅の伴侶でした。列車では、揺れてもこぼれないよう金属製のホルダー「ポドスタカンニク」にグラスをはめてお茶を出す姿が、象徴のように残っています。今でもロシアの長距離列車では、熱いお茶が長い旅を慰めてくれます。"
+    },
+    {
+     "h": "サモワールの構造",
+     "p": "伝統的なサモワールは中央の煙突に炭を入れて湯を沸かす構造で、上に濃い抽出茶の急須を載せて温かく保ちました。飲むときは抽出茶をグラスに少し注ぎ、サモワールの熱湯で薄めます。今日では電気サモワールも広く使われ、列車の客車の給湯器もサモワールの子孫と言えます。"
     }
    ],
    "ko": [
@@ -5091,6 +5539,10 @@ window.TEAFaiCulture = [
     {
      "h": "Samovar di atas rel",
      "p": "Di negara seluas Rusia, kereta api jarak jauh adalah sebahagian daripada kehidupan, dan teh adalah temannya. Di dalam kereta api, teh dihidangkan dalam gelas yang diletakkan dalam pemegang logam yang dipanggil podstakannik, supaya minuman tidak tumpah ketika gerabak bergoyang — imej yang menjadi ikonik. Hingga hari ini, segelas teh panas menenangkan penumpang dalam perjalanan rel Rusia yang panjang."
+    },
+    {
+     "h": "Di dalam samovar",
+     "p": "Samovar tradisional memanaskan air dengan arang dalam cerobong tengah, dengan teko pekatan teh pekat disimpan panas di atas. Untuk menghidang, sedikit pekatan masuk ke gelas dan dicairkan dengan air panas dari samovar. Samovar elektrik biasa hari ini, dan dandang air panas dalam gerabak kereta api ialah keturunannya."
     }
    ],
    "ne": [
@@ -5127,6 +5579,10 @@ window.TEAFaiCulture = [
     {
      "h": "Самовар на рельсах",
      "p": "В такой огромной стране, как Россия, поезда дальнего следования были частью жизни, а чай — их спутником. В поездах чай подавали в стаканах, вставленных в металлические подстаканники, чтобы напиток не расплёскивался при покачивании вагона, — образ, ставший культовым. И сегодня горячий стакан чая согревает пассажиров в долгих железнодорожных путешествиях по России."
+    },
+    {
+     "h": "Внутри самовара",
+     "p": "Традиционный самовар нагревает воду углём в центральной трубе, а сверху тёплым держат чайник крепкого чайного концентрата. Для подачи немного концентрата наливают в стакан и разбавляют горячей водой из самовара. Сегодня обычны электрические самовары, а водонагреватель в вагоне поезда — его потомок."
     }
    ],
    "si": [
@@ -5163,6 +5619,10 @@ window.TEAFaiCulture = [
     {
      "h": "ซาโมวาร์บนรางรถไฟ",
      "p": "ในประเทศที่กว้างใหญ่อย่างรัสเซีย รถไฟทางไกลเป็นส่วนหนึ่งของชีวิต และชาก็เป็นเพื่อนคู่การเดินทาง บนรถไฟ ชาจะเสิร์ฟในแก้วที่วางอยู่ในที่รองแก้วโลหะเรียกว่า ปอดสตาคันนิก เพื่อไม่ให้เครื่องดื่มหกขณะที่ขบวนรถโคลงเคลง จนกลายเป็นภาพจำอันเป็นเอกลักษณ์ ทุกวันนี้ ชาร้อน ๆ หนึ่งแก้วก็ยังช่วยปลอบประโลมผู้โดยสารในการเดินทางไกลด้วยรถไฟของรัสเซีย"
+    },
+    {
+     "h": "ข้างในซาโมวาร์",
+     "p": "ซาโมวาร์ดั้งเดิมต้มน้ำด้วยถ่านในปล่องกลาง โดยมีกาเข้มข้นชาเข้มเก็บอุ่นไว้ด้านบน ในการเสิร์ฟ เข้มข้นเล็กน้อยลงแก้วและเจือจางด้วยน้ำร้อนจากซาโมวาร์ ซาโมวาร์ไฟฟ้าเป็นเรื่องธรรมดาวันนี้ และหม้อต้มน้ำร้อนในตู้รถไฟคือลูกหลานของมัน"
     }
    ],
    "tur": [
@@ -5181,6 +5641,10 @@ window.TEAFaiCulture = [
     {
      "h": "Raylar üzerinde semaver",
      "p": "Rusya kadar geniş bir ülkede uzun mesafe trenleri hayatın bir parçasıydı ve çay onların yoldaşıydı. Trenlerde çay, podstakannik denen metal tutacaklara oturtulmuş bardaklarda servis edilirdi; böylece vagon sallanırken içecek dökülmezdi — bu görüntü ikonik hale geldi. Bugün bile bir bardak sıcak çay, Rusya'nın uzun demiryolu yolculuklarında yolcuları rahatlatır."
+    },
+    {
+     "h": "Bir semaverin içi",
+     "p": "Geleneksel bir semaver suyu merkezi bir bacada kömürle ısıtır, üstte sıcak tutulan koyu çay konsantresi demliğiyle. Servis için bardağa biraz konsantre gider ve semaverden sıcak suyla seyreltilir. Elektrikli semaverler bugün yaygındır ve bir tren vagonundaki sıcak su kazanı onun torunudur."
     }
    ],
    "vi": [
@@ -5199,6 +5663,10 @@ window.TEAFaiCulture = [
     {
      "h": "Samovar trên đường ray",
      "p": "Ở một đất nước rộng lớn như Nga, những chuyến tàu đường dài là một phần của cuộc sống, và trà là người bạn đồng hành của chúng. Trên tàu, trà được phục vụ trong những chiếc ly đặt trong đế giữ ly bằng kim loại gọi là podstakannik, để đồ uống không bị đổ khi toa tàu rung lắc — một hình ảnh đã trở thành biểu tượng. Ngay cả ngày nay, một ly trà nóng vẫn an ủi hành khách trên những hành trình đường sắt dài của nước Nga."
+    },
+    {
+     "h": "Bên trong samovar",
+     "p": "Samovar truyền thống đun nước bằng than trong ống khói trung tâm, với ấm trà đậm cô đặc giữ ấm ở trên. Khi phục vụ, một ít trà cô đặc vào ly và pha loãng bằng nước nóng từ samovar. Samovar điện phổ biến ngày nay, và nồi nước nóng trong toa tàu là hậu duệ của nó."
     }
    ],
    "yue": [
@@ -5217,6 +5685,10 @@ window.TEAFaiCulture = [
     {
      "h": "火車旅行同薩莫瓦爾",
      "p": "喺幅員遼闊嘅俄羅斯，長途火車係生活嘅一部分，茶就係旅途嘅伴侶。火車上面將玻璃杯套入金屬杯托「podstakannik」入面端茶，咁車廂搖晃都冇咁容易倒瀉，呢個景象成為咗象徵。到今日，喺俄羅斯嘅長途列車上面，一杯熱茶仍然可以慰藉漫長嘅旅程。"
+    },
+    {
+     "h": "薩莫瓦爾嘅結構",
+     "p": "傳統薩莫瓦爾中間有煙囪，放入木炭煲水，上面放住濃茶壺保溫。飲嗰陣先倒少少濃茶入杯，再用薩莫瓦爾嘅熱水稀釋。而家電熱薩莫瓦爾都好普遍，火車車廂入面嘅熱水器都可以話係佢嘅後代。"
     }
    ],
    "zh-CN": [
@@ -5235,6 +5707,10 @@ window.TEAFaiCulture = [
     {
      "h": "火车旅行与萨莫瓦尔",
      "p": "在幅员辽阔的俄罗斯，长途火车是生活的一部分，茶则是旅途的伴侣。火车上把玻璃杯套进金属杯托\"podstakannik\"里端茶，这样车厢摇晃也不容易洒出来，这一景象成了象征。直到今天，在俄罗斯的长途列车上，一杯热茶仍能慰藉漫长的旅程。"
+    },
+    {
+     "h": "萨莫瓦尔的结构",
+     "p": "传统萨莫瓦尔中央有烟囱，放入木炭烧水，上方放着浓茶壶保温。饮用时先往杯中倒入少量浓茶，再用萨莫瓦尔的热水稀释。如今电热萨莫瓦尔也很普遍，火车车厢里的热水器也可以说是它的后代。"
     }
    ],
    "zh-TW": [
@@ -5253,6 +5729,10 @@ window.TEAFaiCulture = [
     {
      "h": "火車旅行與薩莫瓦爾",
      "p": "在幅員遼闊的俄羅斯，長途火車是生活的一部分，茶則是旅途的伴侶。火車上把玻璃杯套進金屬杯托「podstakannik」裡端茶，這樣車廂搖晃也不容易灑出來，這一景象成了象徵。直到今天，在俄羅斯的長途列車上，一杯熱茶仍能慰藉漫長的旅程。"
+    },
+    {
+     "h": "薩莫瓦爾的結構",
+     "p": "傳統薩莫瓦爾中央有煙囪，放入木炭燒水，上方放著濃茶壺保溫。飲用時先往杯中倒入少量濃茶，再用薩莫瓦爾的熱水稀釋。如今電熱薩莫瓦爾也很普遍，火車車廂裡的熱水器也可以說是它的後代。"
     }
    ],
    "pt": [
@@ -5670,6 +6150,10 @@ window.TEAFaiCulture = [
     {
      "h": "اختيار أدوات الشاي الأولى لك",
      "p": "ابدأ بغايوان خزفي أو إبريق خزفي صغير بسعة نحو 100–150 مل وفنجانين. المادة المحايدة تُظهر كل شاي كما هو، والعناية بها سهلة. إذا كان فصل الورقة عن الماء بدقة هو الأهم، فبياو يي بي خيار أول جيد؛ وإذا فازت بساطة الفنجان الواحد، فاجعله مصفاة سلة. لاحقاً، ومع اتساع عالم الشاي لديك، فإن إضافة إناء مخصص مثل إبريق زيشا لعائلة شاي واحدة هي إحدى متع هذه الهواية الهادئة."
+    },
+    {
+     "h": "اختيار أدوات الشاي حسب الحجم",
+     "p": "الحجم يشكل النكهة. للغونغفو منفردًا، 100-150 ml يعمل جيدًا؛ لشخصين، 150-200 ml؛ إبريق الشاي الأسود بالأكياس مريح عند 400-600 ml. استخدم نحو 2-3 g من الأوراق لكل 100 ml من الماء وقس الأوراق مع حجم الوعاء للحفاظ على قوة متساوية. البدء بغايوان واحد أو إبريق صغير وإضافة قطع للشاي الذي تشربه أكثر يتجنب الأخطاء المكلفة."
     }
    ],
    "de": [
@@ -5744,6 +6228,10 @@ window.TEAFaiCulture = [
     {
      "h": "Ihr erstes Teegeschirr wählen",
      "p": "Beginnen Sie mit einem Porzellan-Gaiwan oder einer kleinen Porzellankanne von etwa 100–150 ml und zwei Tassen. Das neutrale Material zeigt jeden Tee, wie er ist, und die Pflege ist einfach. Wenn es am wichtigsten ist, Blatt und Wasser präzise zu trennen, ist ein Piao Yi Bei eine feine erste Wahl; wenn die Einfachheit einer Tasse gewinnt, machen Sie es zu einem Korbsieb. Später, wenn Ihre Teewelt sich weitet, ein gewidmetes Gefäß wie eine Zisha-Kanne für eine Teefamilie hinzuzufügen, ist eine der stillen Freuden des Hobbys."
+    },
+    {
+     "h": "Teegeschirr nach Volumen wählen",
+     "p": "Das Volumen formt den Geschmack. Für Gongfu allein funktionieren 100-150 ml gut; für zwei Personen 150-200 ml; eine Kanne für Beutel-Schwarztee ist mit 400-600 ml bequem. Nutzen Sie etwa 2-3 g Blatt pro 100 ml Wasser und skalieren Sie das Blatt mit der Gefäßgröße, um die Stärke gleichmäßig zu halten. Mit einem Gaiwan oder einer kleinen Kanne zu beginnen und Stücke für die Tees hinzuzufügen, die Sie am meisten trinken, vermeidet teure Fehler."
     }
    ],
    "en": [
@@ -5896,6 +6384,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cómo elegir tu primer utensilio",
      "p": "Empieza con una gaiwan de porcelana o una tetera pequeña de porcelana de unos 100–150 ml y dos tazas. El material neutro muestra cada té tal como es, y el cuidado es fácil. Si lo más importante es separar hoja y agua con precisión, un piao yi bei es una buena primera elección; si gana la sencillez de una sola taza, que sea un infusor de cesta. Más tarde, a medida que tu mundo del té se amplía, añadir un recipiente dedicado como una tetera de zisha para una familia de té es uno de los placeres tranquilos de esta afición."
+    },
+    {
+     "h": "Elegir utensilios por volumen",
+     "p": "El volumen da forma al sabor. Para gongfu en solitario, 100-150 ml funciona bien; para dos personas, 150-200 ml; una tetera para té negro en bolsita es cómoda con 400-600 ml. Usa unos 2-3 g de hoja por 100 ml de agua y escala la hoja con el tamaño del recipiente para mantener la intensidad pareja. Empezar con un gaiwan o una tetera pequeña y añadir piezas para los tés que más bebes evita errores costosos."
     }
    ],
    "fr": [
@@ -5970,6 +6462,10 @@ window.TEAFaiCulture = [
     {
      "h": "Choisir votre premier accessoire à thé",
      "p": "Commencez par une gaiwan en porcelaine ou une petite théière en porcelaine d'environ 100–150 ml et deux tasses. La matière neutre montre chaque thé tel qu'il est, et l'entretien est facile. Si séparer feuille et eau avec précision compte le plus, un piao yi bei est un bon premier choix ; si la simplicité d'une seule tasse l'emporte, prenez un infuseur panier. Plus tard, à mesure que votre monde du thé s'élargit, ajouter un récipient dédié comme une théière en zisha pour une famille de thé est l'un des plaisirs tranquilles de ce passe-temps."
+    },
+    {
+     "h": "Choisir les ustensiles selon le volume",
+     "p": "Le volume façonne la saveur. Pour le gongfu en solo, 100-150 ml convient bien ; pour deux personnes, 150-200 ml ; une théière pour thé noir en sachet est confortable à 400-600 ml. Utilisez environ 2-3 g de feuilles pour 100 ml d'eau et ajustez les feuilles à la taille du récipient pour garder une force régulière. Commencer avec un gaiwan ou une petite théière et ajouter des pièces pour les thés que vous buvez le plus évite des erreurs coûteuses."
     }
    ],
    "hi": [
@@ -6044,6 +6540,10 @@ window.TEAFaiCulture = [
     {
      "h": "अपना पहला टीवेयर चुनना",
      "p": "लगभग 100–150 ml के चीनी मिट्टी के गाइवान या छोटे चीनी मिट्टी के बर्तन और दो कपों से शुरुआत करें। तटस्थ सामग्री हर चाय को वैसा ही दिखाती है जैसी वह है, और देखभाल आसान है। अगर पत्ती और पानी को ठीक-ठीक अलग करना सबसे ज़्यादा मायने रखता है, तो प्याओ यी बेई एक बढ़िया पहला विकल्प है; अगर एक-कप की सरलता जीतती है, तो बास्केट इन्फ़्यूज़र बनाएँ। बाद में, जैसे-जैसे आपकी चाय की दुनिया फैलती है, चाय के एक परिवार के लिए ज़िशा पॉट जैसा समर्पित बर्तन जोड़ना इस शौक के शांत आनंदों में से एक है।"
+    },
+    {
+     "h": "आयतन के अनुसार चाय के बर्तन चुनना",
+     "p": "आयतन स्वाद को आकार देता है। अकेले गोंगफू के लिए 100-150 ml अच्छा काम करता है; दो लोगों के लिए 150-200 ml; बैग वाली काली चाय की केतली 400-600 ml पर आरामदायक है। प्रति 100 ml पानी लगभग 2-3 g पत्ती इस्तेमाल करें और तेज़ी समान रखने के लिए पत्ती को बर्तन के आकार के साथ बढ़ाएँ। एक गाइवान या छोटी केतली से शुरू करना और जो चाय आप सबसे ज़्यादा पीते हैं उनके लिए टुकड़े जोड़ना महंगी गलतियों से बचाता है।"
     }
    ],
    "ind": [
@@ -6118,6 +6618,10 @@ window.TEAFaiCulture = [
     {
      "h": "Memilih peralatan teh pertama Anda",
      "p": "Mulailah dengan gaiwan porselen atau teko porselen kecil sekitar 100–150 ml dan dua cangkir. Bahan yang netral menampilkan setiap teh apa adanya, dan perawatannya mudah. Jika memisahkan daun dan air dengan tepat adalah yang terpenting, piao yi bei adalah pilihan pertama yang baik; jika kesederhanaan satu cangkir yang menang, pilihlah infuser keranjang. Nantinya, seiring dunia teh Anda meluas, menambahkan wadah khusus seperti teko zisha untuk satu keluarga teh adalah salah satu kenikmatan hobi yang tenang."
+    },
+    {
+     "h": "Memilih peralatan teh menurut volume",
+     "p": "Volume membentuk rasa. Untuk gongfu solo, 100-150 ml bekerja baik; untuk dua orang, 150-200 ml; teko untuk teh hitam kantong nyaman pada 400-600 ml. Gunakan sekitar 2-3 g daun per 100 ml air dan skala daun dengan ukuran wadah untuk menjaga kepekatan rata. Mulai dengan satu gaiwan atau teko kecil dan menambah potongan untuk teh yang paling Anda minum menghindari kesalahan mahal."
     }
    ],
    "it": [
@@ -6270,6 +6774,10 @@ window.TEAFaiCulture = [
     {
      "h": "最初の茶器の選び方",
      "p": "まずは磁器の蓋碗か、100〜150mlほどの小さな磁器ポットと、杯二つから始めましょう。中立な素材はどの茶もそのままの姿で見せてくれ、手入れも簡単です。葉と水を正確に分けることを最優先するなら飄逸杯も良い最初の一品。一杯の手軽さが勝つならバスケット型の茶こしです。やがて茶の世界が広がったら、紫砂壺のように一つの茶の系統専用の器を増やしていくのも、この趣味の静かな楽しみの一つです。"
+    },
+    {
+     "h": "容量で選ぶ茶器",
+     "p": "茶器は容量が味を左右します。一人で飲む功夫茶は100~150ml、二人で分けるなら150~200ml、ティーバッグ紅茶用のティーポットは400~600mlほどが無難です。茶葉の量は湯100ml当たり2~3gを基準にし、急須が大きければ茶葉も比例して増やさないと濃度が合いません。最初は蓋碗か小さなティーポット一つで始め、よく飲む茶に合わせて増やしていく方が失敗が少ないです。"
     }
    ],
    "ko": [
@@ -6422,6 +6930,10 @@ window.TEAFaiCulture = [
     {
      "h": "Memilih peralatan teh pertama anda",
      "p": "Mulakan dengan gaiwan porselin atau teko porselin kecil kira-kira 100–150 ml dan dua cawan. Bahan neutral menunjukkan setiap teh sebagaimana adanya, dan penjagaannya mudah. Jika memisahkan daun dan air dengan tepat paling penting, piao yi bei ialah pilihan pertama yang baik; jika kesederhanaan secawan menang, pilihlah penapis bakul. Kemudian, apabila dunia teh anda meluas, menambah bekas khusus seperti teko zisha untuk satu keluarga teh ialah salah satu keseronokan tenang hobi ini."
+    },
+    {
+     "h": "Memilih peralatan teh mengikut isipadu",
+     "p": "Isipadu membentuk rasa. Untuk gongfu solo, 100-150 ml berfungsi baik; untuk dua orang, 150-200 ml; teko untuk teh hitam uncang selesa pada 400-600 ml. Gunakan kira-kira 2-3 g daun setiap 100 ml air dan skala daun dengan saiz bekas untuk mengekalkan kepekatan sekata. Bermula dengan satu gaiwan atau teko kecil dan menambah kepingan untuk teh yang paling anda minum mengelakkan kesilapan mahal."
     }
    ],
    "ru": [
@@ -6496,6 +7008,10 @@ window.TEAFaiCulture = [
     {
      "h": "Как выбрать первую чайную посуду",
      "p": "Начните с фарфоровой гайвани или маленького фарфорового чайника объёмом около 100–150 мл и двух чашек. Нейтральный материал показывает каждый чай таким, какой он есть, а уход прост. Если точнее всего важно разделять лист и воду, пяо и бэй — хороший первый выбор; если побеждает простота одной чашки, пусть это будет ситечко-корзинка. Позже, по мере расширения вашего чайного мира, добавление отдельного сосуда, например чайника из цзыша для одной семьи чая, — одно из тихих удовольствий этого хобби."
+    },
+    {
+     "h": "Выбор посуды по объёму",
+     "p": "Объём формирует вкус. Для гунфу в одиночку хорошо работают 100-150 мл; для двоих — 150-200 мл; чайник для пакетированного чёрного чая удобен на 400-600 мл. Используйте около 2-3 г листа на 100 мл воды и масштабируйте лист с размером сосуда, чтобы держать крепость ровной. Начать с одного гайваня или маленького чайника и добавлять предметы для чаёв, которые вы пьёте чаще всего, помогает избежать дорогих ошибок."
     }
    ],
    "th": [
@@ -6570,6 +7086,10 @@ window.TEAFaiCulture = [
     {
      "h": "การเลือกอุปกรณ์ชงชาชิ้นแรกของคุณ",
      "p": "เริ่มด้วยไก้หว่านพอร์ซเลนหรือกาพอร์ซเลนขนาดเล็กประมาณ 100–150 มิลลิลิตร และถ้วยสองใบ วัสดุที่เป็นกลางแสดงชาทุกชนิดตามที่เป็นจริง และการดูแลก็ง่าย หากการแยกใบชาและน้ำอย่างแม่นยำสำคัญที่สุด เปียวอี้เปย์เป็นตัวเลือกแรกที่ดี หากความเรียบง่ายแบบถ้วยเดียวชนะ ก็เลือกที่กรองชาแบบตะกร้า ต่อมาเมื่อโลกของชาของคุณกว้างขึ้น การเพิ่มภาชนะเฉพาะทางอย่างกาจื่อซาสำหรับชาตระกูลเดียว เป็นหนึ่งในความสุขอันเงียบสงบของงานอดิเรกนี้"
+    },
+    {
+     "h": "เลือกอุปกรณ์ชาตามปริมาตร",
+     "p": "ปริมาตรสร้างรสชาติ สำหรับกงฟูคนเดียว 100-150 ml ใช้ได้ดี สำหรับสองคน 150-200 ml กาสำหรับชาดำถุงสบายที่ 400-600 ml ใช้ใบชาประมาณ 2-3 g ต่อน้ำ 100 ml และเพิ่มใบตามขนาดภาชนะเพื่อรักษาความเข้มให้สม่ำเสมอ เริ่มด้วยไกหว่านหนึ่งใบหรือกาเล็กและเพิ่มชิ้นสำหรับชาที่คุณดื่มบ่อยที่สุดจะหลีกเลี่ยงความผิดพลาดราคาแพง"
     }
    ],
    "tur": [
@@ -6644,6 +7164,10 @@ window.TEAFaiCulture = [
     {
      "h": "İlk çay gereçlerinizi seçmek",
      "p": "Bir porselen gaiwan ya da yaklaşık 100–150 ml'lik küçük bir porselen demlik ve iki fincanla başlayın. Tarafsız malzeme her çayı olduğu gibi gösterir ve bakımı kolaydır. Yaprağı sudan tam olarak ayırmak en önemli şeyse, piao yi bei iyi bir ilk seçimdir; tek fincanlık sadelik kazanırsa, onu bir sepet süzgeç yapın. Daha sonra, çay dünyanız genişledikçe, tek bir çay ailesi için zisha demliği gibi özel bir kap eklemek, bu hobinin sessiz zevklerinden biridir."
+    },
+    {
+     "h": "Hacme göre çay gereci seçmek",
+     "p": "Hacim lezzeti şekillendirir. Tek başına gongfu için 100-150 ml iyi çalışır; iki kişi için 150-200 ml; poşet siyah çay için bir demlik 400-600 ml'de rahattır. 100 ml su başına yaklaşık 2-3 g yaprak kullanın ve koyuluğu eşit tutmak için yaprağı kap boyutuyla ölçekleyin. Bir gaiwan veya küçük demlikle başlayıp en çok içtiğiniz çaylar için parçalar eklemek pahalı hataları önler."
     }
    ],
    "vi": [
@@ -6718,6 +7242,10 @@ window.TEAFaiCulture = [
     {
      "h": "Chọn dụng cụ trà đầu tiên của bạn",
      "p": "Hãy bắt đầu với một chiếc gaiwan bằng sứ hoặc một ấm sứ nhỏ khoảng 100–150 ml và hai chiếc chén. Chất liệu trung tính thể hiện mọi loại trà đúng như bản chất của nó, và việc chăm sóc cũng dễ dàng. Nếu việc tách lá và nước một cách chính xác quan trọng nhất, piao yi bei là lựa chọn đầu tiên tuyệt vời; nếu sự đơn giản một chén thắng thế, hãy chọn rây lọc dạng giỏ. Sau này, khi thế giới trà của bạn mở rộng, việc thêm một vật dụng chuyên dụng như ấm tử sa cho một họ trà là một trong những niềm vui lặng lẽ của thú vui này."
+    },
+    {
+     "h": "Chọn dụng cụ trà theo dung tích",
+     "p": "Dung tích tạo nên hương vị. Pha công phu một mình, 100-150 ml rất hợp; hai người, 150-200 ml; ấm cho trà đen túi lọc thoải mái ở 400-600 ml. Dùng khoảng 2-3 g lá cho 100 ml nước và tăng lá theo kích thước dụng cụ để giữ độ đậm đều. Bắt đầu với một chén khải hoặc ấm nhỏ và thêm món cho những trà bạn uống nhiều nhất sẽ tránh sai lầm tốn kém."
     }
    ],
    "yue": [
@@ -6792,6 +7320,10 @@ window.TEAFaiCulture = [
     {
      "h": "點揀第一件茶具",
      "p": "由一隻瓷蓋碗或者一隻約100–150毫升嘅細瓷壺，加兩隻杯開始。中立嘅材質會如實呈現每款茶，保養又容易。如果準確分開葉同水最重要，飄逸杯係好好嘅首選；如果一杯嘅簡單行先，就揀籃式濾茶器。之後隨住你嘅茶世界越嚟越闊，為某個茶類加一件專用器具，例如一把紫砂壺，係呢個嗜好入面安靜嘅樂趣之一。"
+    },
+    {
+     "h": "按容量揀茶具",
+     "p": "茶具容量決定味道。一個人飲功夫茶100~150ml啱啱好，兩個人分享150~200ml，泡袋裝紅茶嘅茶壺400~600ml比較合適。茶葉量以每100ml水2~3g為基準，茶壺越大，茶葉都要按比例加，濃度先啱。起初用一隻蓋碗或者細茶壺，按常飲嘅茶慢慢添置，冇咁易出錯。"
     }
    ],
    "zh-CN": [
@@ -6866,6 +7398,10 @@ window.TEAFaiCulture = [
     {
      "h": "如何挑选你的第一件茶具",
      "p": "从一把瓷盖碗或一只约100–150毫升的小瓷壶，再配两个杯子开始。材质中立，能如实呈现每款茶，保养也容易。如果精确分离叶水最重要，飘逸杯是很好的首选；如果简单的一杯优先，那就选篮式滤茶器。以后随着你的茶的世界变宽，为某个茶类添置一件专用器具，比如一把紫砂壶，是这个爱好里安静的乐趣之一。"
+    },
+    {
+     "h": "按容量挑选茶具",
+     "p": "茶具的容量决定味道。一人喝功夫茶以100~150ml为宜，两人分享150~200ml，泡袋装红茶的茶壶400~600ml比较合适。茶叶量以每100ml水2~3g为基准，茶壶越大，茶叶也要成比例增加，浓度才对。起初先用一只盖碗或小茶壶，按常喝的茶慢慢添置，比较不容易出错。"
     }
    ],
    "zh-TW": [
@@ -6940,6 +7476,10 @@ window.TEAFaiCulture = [
     {
      "h": "如何挑選你的第一件茶具",
      "p": "從一把瓷蓋碗或一隻約100–150毫升的小瓷壺，再配兩個杯子開始。材質中立，能如實呈現每款茶，保養也容易。如果精確分離葉水最重要，飄逸杯是很好的首選；如果簡單的一杯優先，那就選籃式濾茶器。以後隨著你的茶的世界變寬，為某個茶類添置一件專用器具，比如一把紫砂壺，是這個愛好裡安靜的樂趣之一。"
+    },
+    {
+     "h": "按容量挑選茶具",
+     "p": "茶具的容量決定味道。一人喝功夫茶以100~150ml為宜，兩人分享150~200ml，泡袋裝紅茶的茶壺400~600ml比較合適。茶葉量以每100ml水2~3g為基準，茶壺越大，茶葉也要成比例增加，濃度才對。起初先用一隻蓋碗或小茶壺，按常喝的茶慢慢添置，比較不容易出錯。"
     }
    ],
    "pt": [
@@ -8021,6 +8561,14 @@ window.TEAFaiCulture = [
     {
      "h": "أدوات للتعامل مع الأوراق",
      "p": "حامل الشاي (تشاخه) طبق صغير على شكل مغرفة لتقديم الأوراق الجافة للضيوف وإرشادها إلى الإبريق، بينما تقيس ملعقة الشاي (تشاتسه) الأوراق وتنقلها. وتنظف إبرة الشاي الأوراق العالقة في فوهة، وتُستخدم الملاقط للتعامل مع الأوراق والأكواب الساخنة. كل أداة صغيرة، لكنها معًا تبقي الطاولة مرتبة وغير مستعجلة."
+    },
+    {
+     "h": "سادة الشاي الستة — ست أدوات صغيرة",
+     "p": "تُسمى الأدوات الصغيرة على طاولة الشاي جماعيًا سادة الشاي الستة (茶道六君子). ملعقة الشاي (茶則) ملعقة لأخذ الأوراق ونقلها، وملقط الشاي (茶夾) يمسك كوبًا ساخنًا، وإبرة الشاي (茶針) تنظف فوهة سدتها الأوراق. قمع الشاي (茶漏) يجلس على فم الإبريق حتى لا تتناثر الأوراق عند إضافتها، وملعقة الشاي المسطحة (茶匙) تكشط الأوراق المحضرة أو ترميها، وحامل الشاي (茶筒) هو الأنبوب الذي يبقي هذه الأدوات منتصبة. مع تجمع الستة في حامل واحد، يمكنك قياس الأوراق ونقل الأكواب وتنظيف فوهة مسدودة وإزالة الأوراق المستعملة بهدوء، دون حرق يديك."
+    },
+    {
+     "h": "مجموعة بداية دنيا",
+     "p": "لا تحتاج مجموعة غونغفو كاملة دفعة واحدة. غايوان أو إبريق صغير، وإبريق زجاجي صغير بدلًا من إبريق العدالة، وكوبان أو ثلاثة، ووعاء لالتقاط الماء تكفي للبدء. صينية الشاي مريحة لكن الصينية العميقة تحل محلها جيدًا. أدوات الأوراق مثل ملعقة الشاي تحرك الأوراق دون سحقها."
     }
    ],
    "de": [
@@ -8035,6 +8583,14 @@ window.TEAFaiCulture = [
     {
      "h": "Werkzeuge zum Umgang mit den Blättern",
      "p": "Ein Teehalter (Chahe) ist eine kleine löffelförmige Schale, um die trockenen Blätter den Gästen zu präsentieren und sie in die Kanne zu führen, während ein Teelöffel (Chaze) die Blätter misst und bewegt. Eine Teenadel räumt Blätter frei, die in einer Tülle stecken, und Zangen werden zum Umgang mit Blättern und heißen Tassen benutzt. Jedes Werkzeug ist klein, aber zusammen halten sie den Tisch ordentlich und ungehetzt."
+    },
+    {
+     "h": "Die sechs Herren des Tees — sechs kleine Werkzeuge",
+     "p": "Die kleinen Werkzeuge auf einem Teetisch werden gemeinsam die sechs Herren des Tees (茶道六君子) genannt. Der Teelöffel (茶則) ist ein Löffel zum Nehmen und Bewegen von Blättern, die Teezange (茶夾) greift eine heiße Tasse, und die Teennadel (茶針) räumt einen von Blättern verstopften Ausguss frei. Der Teetrichter (茶漏) sitzt auf der Öffnung der Kanne, damit Blätter beim Hinzufügen nicht verstreuen, der Teespatel (茶匙) kratzt aufgebrühte Blätter heraus oder wirft sie weg, und der Teehalter (茶筒) ist die Röhre, die diese Werkzeuge aufrecht hält. Mit allen sechs in einem Halter versammelt, können Sie Blätter abmessen, Tassen bewegen, einen verstopften Ausguss freiräumen und verbrauchte Blätter ruhig wegräumen, ohne sich die Hände zu verbrennen."
+    },
+    {
+     "h": "Ein minimales Startset",
+     "p": "Sie brauchen nicht auf einmal ein volles Gongfu-Set. Ein Gaiwan oder eine kleine Kanne, ein kleines Glaskännchen anstelle der Gerechtigkeitskanne, zwei oder drei Tassen und eine Schale zum Auffangen von Wasser genügen zum Start. Ein Teetablett ist bequem, aber ein tiefes Tablett ersetzt es gut. Blattwerkzeuge wie ein Teelöffel bewegen Blätter, ohne sie zu zerdrücken."
     }
    ],
    "en": [
@@ -8049,6 +8605,10 @@ window.TEAFaiCulture = [
     {
      "h": "Tools for handling the leaves",
      "p": "A tea holder (chahe) is a small scoop-shaped dish for presenting the dry leaves to guests and guiding them into the pot, while a tea spoon (chaze) measures and moves the leaves. A tea needle clears leaves stuck in a spout, and tongs are used for handling leaves and hot cups. Each tool is small, but together they keep the table tidy and unhurried."
+    },
+    {
+     "h": "The six gentlemen of tea — six small tools",
+     "p": "The small tools on a tea table are collectively called the six gentlemen of tea (茶道六君子). The tea scoop (茶則) is a spoon for taking and moving leaves, the tea tongs (茶夾) grip a hot cup, and the tea needle (茶針) clears a spout blocked by leaves. The tea funnel (茶漏) sits on the mouth of the pot so leaves do not scatter when added, the tea spatula (茶匙) scrapes out or discards brewed leaves, and the tea holder (茶筒) is the tube that holds these tools upright. With all six gathered in one holder, you can measure leaves, move cups, clear a blocked spout and clear away spent leaves calmly, without burning your hands."
     },
     {
      "h": "A minimal starter set",
@@ -8067,6 +8627,14 @@ window.TEAFaiCulture = [
     {
      "h": "Utensilios para manipular las hojas",
      "p": "Un portahojas (chahe) es un pequeño platillo con forma de pala para presentar las hojas secas a los invitados y guiarlas hacia la tetera, mientras que una cuchara para té (chaze) mide y mueve las hojas. Una aguja para té despeja las hojas atoradas en un pico, y las pinzas se usan para manipular las hojas y las tazas calientes. Cada utensilio es pequeño, pero juntos mantienen la mesa ordenada y sin prisas."
+    },
+    {
+     "h": "Los seis caballeros del té — seis utensilios pequeños",
+     "p": "Los utensilios pequeños sobre una mesa de té se llaman colectivamente los seis caballeros del té (茶道六君子). La cuchara de té (茶則) es una cuchara para tomar y mover hojas, las pinzas de té (茶夾) agarran una taza caliente, y la aguja de té (茶針) despeja un pico bloqueado por hojas. El embudo de té (茶漏) se sienta sobre la boca de la tetera para que las hojas no se dispersen al añadirlas, la espátula de té (茶匙) raspa o desecha las hojas ya infusionadas, y el soporte de té (茶筒) es el tubo que mantiene estos utensilios de pie. Con los seis reunidos en un soporte, puedes medir hojas, mover tazas, despejar un pico bloqueado y retirar las hojas usadas con calma, sin quemarte las manos."
+    },
+    {
+     "h": "Un conjunto inicial mínimo",
+     "p": "No necesitas un conjunto gongfu completo de una vez. Un gaiwan o una tetera pequeña, una jarrita de vidrio en lugar de la jarra de la equidad, dos o tres tazas y un cuenco para recoger el agua bastan para empezar. Una bandeja de té es cómoda, pero una bandeja honda la sustituye bien. Los utensilios para hojas, como una cuchara de té, mueven las hojas sin aplastarlas."
     }
    ],
    "fr": [
@@ -8081,6 +8649,14 @@ window.TEAFaiCulture = [
     {
      "h": "Les ustensiles pour manipuler les feuilles",
      "p": "Un présentoir à thé (chahe) est un petit récipient en forme de pelle qui sert à présenter les feuilles sèches aux invités et à les guider dans la théière, tandis qu'une cuillère à thé (chaze) mesure et déplace les feuilles. Une aiguille à thé dégage les feuilles coincées dans un bec verseur, et des pinces servent à manipuler les feuilles et les tasses chaudes. Chaque ustensile est petit, mais ensemble ils gardent la table ordonnée et sans hâte."
+    },
+    {
+     "h": "Les six gentlemen du thé — six petits ustensiles",
+     "p": "Les petits ustensiles sur une table à thé sont collectivement appelés les six gentlemen du thé (茶道六君子). La cuillère à thé (茶則) est une cuillère pour prendre et déplacer les feuilles, la pince à thé (茶夾) saisit une tasse chaude, et l'aiguille à thé (茶針) dégage un bec bouché par les feuilles. L'entonnoir à thé (茶漏) se pose sur la bouche de la théière pour que les feuilles ne se dispersent pas quand on les ajoute, la spatule à thé (茶匙) racle ou jette les feuilles infusées, et le porte-ustensiles (茶筒) est le tube qui tient ces ustensiles debout. Avec les six réunis dans un seul support, vous pouvez mesurer les feuilles, déplacer les tasses, dégager un bec bouché et enlever les feuilles usées calmement, sans vous brûler les mains."
+    },
+    {
+     "h": "Un ensemble de départ minimal",
+     "p": "Vous n'avez pas besoin d'un ensemble gongfu complet d'un coup. Un gaiwan ou une petite théière, un petit pichet en verre à la place du pichet de l'équité, deux ou trois tasses, et un bol pour recueillir l'eau suffisent pour commencer. Un plateau à thé est pratique, mais un plateau profond le remplace bien. Les ustensiles à feuilles comme une cuillère à thé déplacent les feuilles sans les écraser."
     }
    ],
    "hi": [
@@ -8095,6 +8671,14 @@ window.TEAFaiCulture = [
     {
      "h": "पत्तियाँ संभालने के उपकरण",
      "p": "चाय धारक (चाहे) एक छोटी करछी-आकार की तश्तरी है जो सूखी पत्तियों को मेहमानों के सामने पेश करने और उन्हें बर्तन में डालने के लिए होती है, जबकि चाय चम्मच (चाज़े) पत्तियों को मापता और हटाता है। चाय सुई टोंटी में फँसी पत्तियों को साफ़ करती है, और चिमटे पत्तियों और गरम कपों को संभालने के लिए उपयोग होते हैं। हर उपकरण छोटा है, लेकिन साथ मिलकर वे मेज़ को साफ़-सुथरा और बिना जल्दबाज़ी वाला रखते हैं।"
+    },
+    {
+     "h": "चाय के छह सज्जन — छह छोटे उपकरण",
+     "p": "चाय की मेज़ पर छोटे उपकरणों को सामूहिक रूप से चाय के छह सज्जन (茶道六君子) कहा जाता है। चाय का चम्मच (茶則) पत्तियाँ लेने और ले जाने का चम्मच है, चाय की चिमटी (茶夾) गर्म कप पकड़ती है, और चाय की सुई (茶針) पत्तियों से बंद टोंटी को साफ करती है। चाय की कीप (茶漏) केतली के मुँह पर बैठती है ताकि डालते समय पत्तियाँ न बिखरें, चाय की छोटी खुरपी (茶匙) बनी पत्तियों को खुरचकर निकालती या फेंकती है, और चाय धारक (茶筒) वह नली है जो इन उपकरणों को खड़ा रखती है। छहों एक धारक में इकट्ठा होने पर, आप पत्तियाँ नाप सकते हैं, कप हिला सकते हैं, बंद टोंटी साफ कर सकते हैं और इस्तेमाल पत्तियाँ हाथ जलाए बिना शांति से हटा सकते हैं।"
+    },
+    {
+     "h": "न्यूनतम शुरुआती सेट",
+     "p": "आपको एक साथ पूरा गोंगफू सेट नहीं चाहिए। गाइवान या छोटी केतली, निष्पक्षता कप की जगह छोटा काँच का जग, दो या तीन कप, और पानी पकड़ने के लिए कटोरा शुरू करने के लिए पर्याप्त हैं। चाय की ट्रे सुविधाजनक है लेकिन गहरी ट्रे अच्छी तरह जगह लेती है। चाय के चम्मच जैसे पत्ती उपकरण पत्तियों को कुचले बिना हिलाते हैं।"
     }
    ],
    "ind": [
@@ -8109,6 +8693,14 @@ window.TEAFaiCulture = [
     {
      "h": "Alat untuk menangani daun",
      "p": "Tempat teh (chahe) adalah wadah kecil berbentuk sendok untuk menyajikan daun kering kepada tamu dan mengarahkannya ke dalam teko, sementara sendok teh (chaze) menakar dan memindahkan daun. Jarum teh membersihkan daun yang tersangkut di cerat, dan penjepit digunakan untuk menangani daun dan cangkir panas. Setiap alat kecil, tetapi bersama-sama mereka menjaga meja tetap rapi dan tidak tergesa-gesa."
+    },
+    {
+     "h": "Enam budiman teh — enam alat kecil",
+     "p": "Alat kecil di atas meja teh secara kolektif disebut enam budiman teh (茶道六君子). Sendok teh (茶則) adalah sendok untuk mengambil dan memindahkan daun, penjepit teh (茶夾) memegang cangkir panas, dan jarum teh (茶針) membersihkan corong yang tersumbat daun. Corong teh (茶漏) duduk di mulut teko agar daun tidak berserakan saat ditambahkan, sudip teh (茶匙) mengikis keluar atau membuang daun yang telah diseduh, dan pemegang teh (茶筒) adalah tabung yang memegang alat ini tegak. Dengan keenamnya terkumpul dalam satu pemegang, Anda bisa menakar daun, memindahkan cangkir, membersihkan corong tersumbat dan membersihkan daun bekas dengan tenang, tanpa membakar tangan."
+    },
+    {
+     "h": "Set awal minimal",
+     "p": "Anda tidak perlu set gongfu penuh sekaligus. Gaiwan atau teko kecil, kendi kaca kecil menggantikan kendi keadilan, dua atau tiga cangkir, dan mangkuk untuk menangkap air cukup untuk mulai. Nampan teh nyaman tetapi nampan dalam menggantikannya dengan baik. Alat daun seperti sendok teh memindahkan daun tanpa menghancurkannya."
     }
    ],
    "it": [
@@ -8123,6 +8715,10 @@ window.TEAFaiCulture = [
     {
      "h": "Strumenti per maneggiare le foglie",
      "p": "Un porta-tè (chahe) è un piccolo piatto a forma di paletta per presentare le foglie secche agli ospiti e guidarle nella teiera, mentre un cucchiaio da tè (chaze) misura e sposta le foglie. Un ago da tè libera le foglie incastrate in un beccuccio, e le pinze servono per maneggiare foglie e tazze calde. Ogni strumento è piccolo, ma insieme mantengono il tavolo ordinato e senza fretta."
+    },
+    {
+     "h": "I sei gentiluomini del tè — sei piccoli utensili",
+     "p": "I piccoli utensili su un tavolo da tè sono chiamati collettivamente i sei gentiluomini del tè (茶道六君子). Il cucchiaio da tè (茶則) è un cucchiaio per prendere e spostare le foglie, le pinze da tè (茶夾) afferrano una tazza calda, e l'ago da tè (茶針) libera un beccuccio bloccato dalle foglie. L'imbuto da tè (茶漏) si posa sulla bocca della teiera perché le foglie non si spargano quando si aggiungono, la spatola da tè (茶匙) raschia o getta le foglie infuse, e il porta-utensili (茶筒) è il tubo che tiene questi utensili in piedi. Con tutti e sei raccolti in un supporto, puoi dosare le foglie, spostare le tazze, liberare un beccuccio bloccato e togliere le foglie usate con calma, senza scottarti le mani."
     },
     {
      "h": "Un set iniziale minimale",
@@ -8141,6 +8737,14 @@ window.TEAFaiCulture = [
     {
      "h": "茶葉を扱う道具たち",
      "p": "茶荷は茶葉を取り分けて客人に見せたり、茶器へ入れたりするための小さな皿状の道具で、茶則は茶葉をすくって移すスプーンのような道具です。茶針は注ぎ口に詰まった茶葉を突いて通す針で、茶葉や杯をつかむ茶夾（ピンセット）もよく一緒に使われます。"
+    },
+    {
+     "h": "茶道六君子 ― 小さな道具六つ",
+     "p": "茶卓の上の小さな道具をまとめて茶道六君子（茶道六君子）と呼びます。茶則（茶則）は茶葉をすくって移す匙、茶夾（茶夾）は熱い茶杯をつかむ鋏、茶針（茶針）は茶葉で詰まった急須の注ぎ口を通す針です。茶漏（茶漏）は急須の口に載せて茶葉を入れる時にこぼれないように受ける漏斗、茶匙（茶匙）は淹れた茶葉をかき出したり捨てたりする小さなへら、茶筒（茶筒）はこれらの道具を立てておく筒です。六つが一つの筒に集まっていれば、茶葉を量り、杯を移し、詰まった注ぎ口を通し、使い終わった茶葉を片づけるまで、手を焼かずに落ち着いてできます。"
+    },
+    {
+     "h": "簡易セットをそろえる",
+     "p": "功夫茶セットを一度にすべてそろえる必要はありません。蓋碗か小さな急須、公道杯の代わりに小さなガラスのピッチャー、茶杯二、三個、そして湯を受ける器があれば始められます。茶盤は湯が流れてもよい受け皿で、あると便利ですが、深いトレイで代用してもかまいません。茶則・茶針のような茶葉の道具は、茶葉を崩さずに移すためのものです。"
     }
    ],
    "ko": [
@@ -8177,6 +8781,14 @@ window.TEAFaiCulture = [
     {
      "h": "Alat untuk mengendalikan daun",
      "p": "Pemegang teh (chahe) ialah pinggan kecil berbentuk sudu untuk mempersembahkan daun kering kepada tetamu dan membimbingnya masuk ke dalam teko, manakala sudu teh (chaze) menyukat dan menggerakkan daun. Jarum teh membersihkan daun yang tersekat dalam muncung, dan penyepit digunakan untuk mengendalikan daun dan cawan panas. Setiap alat kecil, tetapi bersama-sama ia mengekalkan meja kemas dan tidak terburu-buru."
+    },
+    {
+     "h": "Enam budiman teh — enam alat kecil",
+     "p": "Alat kecil di atas meja teh secara kolektif dipanggil enam budiman teh (茶道六君子). Sudu teh (茶則) ialah sudu untuk mengambil dan memindahkan daun, penyepit teh (茶夾) memegang cawan panas, dan jarum teh (茶針) membersihkan muncung yang tersumbat daun. Corong teh (茶漏) duduk di mulut teko supaya daun tidak berselerak apabila ditambah, sudip teh (茶匙) mengikis keluar atau membuang daun yang telah dibancuh, dan pemegang teh (茶筒) ialah tiub yang memegang alat ini tegak. Dengan keenam-enamnya terkumpul dalam satu pemegang, anda boleh menyukat daun, memindahkan cawan, membersihkan muncung tersumbat dan mengemas daun terpakai dengan tenang, tanpa membakar tangan."
+    },
+    {
+     "h": "Set permulaan minimum",
+     "p": "Anda tidak memerlukan set gongfu penuh sekali gus. Gaiwan atau teko kecil, jag kaca kecil menggantikan jag keadilan, dua atau tiga cawan, dan mangkuk untuk menangkap air cukup untuk bermula. Dulang teh mudah tetapi dulang dalam menggantikannya dengan baik. Alat daun seperti sudu teh menggerakkan daun tanpa menghancurkannya."
     }
    ],
    "ne": [
@@ -8205,6 +8817,14 @@ window.TEAFaiCulture = [
     {
      "h": "Инструменты для работы с листьями",
      "p": "Держатель для чая (чахэ) — это небольшое блюдо в форме совка для представления сухих листьев гостям и направления их в чайник, а чайная ложка (чацзэ) отмеряет и перемещает листья. Чайная игла очищает листья, застрявшие в носике, а щипцы используют для работы с листьями и горячими чашками. Каждый инструмент мал, но вместе они сохраняют стол аккуратным и неторопливым."
+    },
+    {
+     "h": "Шесть господ чая — шесть маленьких инструментов",
+     "p": "Маленькие инструменты на чайном столе вместе называют шестью господами чая (茶道六君子). Чайная ложка (茶則) — ложка для взятия и перемещения листьев, чайные щипцы (茶夾) держат горячую чашку, а чайная игла (茶針) прочищает носик, забитый листьями. Чайная воронка (茶漏) ставится на горлышко чайника, чтобы листья не рассыпались при добавлении, чайная лопатка (茶匙) выскабливает или выбрасывает заваренные листья, а чайный держатель (茶筒) — трубка, которая держит эти инструменты вертикально. Когда все шесть собраны в одном держателе, можно отмерять листья, перемещать чашки, прочищать забитый носик и убирать использованные листья спокойно, не обжигая руки."
+    },
+    {
+     "h": "Минимальный стартовый набор",
+     "p": "Вам не нужен полный набор гунфу сразу. Гайвань или маленький чайник, маленький стеклянный кувшин вместо чаши справедливости, две-три чашки и миска для воды достаточны для начала. Чайный поднос удобен, но глубокий поднос хорошо его заменяет. Инструменты для листа, такие как чайная ложка, двигают листья, не раздавливая их."
     }
    ],
    "si": [
@@ -8233,6 +8853,14 @@ window.TEAFaiCulture = [
     {
      "h": "อุปกรณ์สำหรับจัดการใบชา",
      "p": "ที่นำเสนอใบชา (ฉาเหอ) คือจานเล็ก ๆ ทรงคล้ายทัพพี ใช้สำหรับนำเสนอใบชาแห้งให้แขกชมและนำใบชาลงกา ส่วนช้อนชา (ฉาเจ๋อ) ใช้ตวงและเคลื่อนย้ายใบชา เข็มแคะชาใช้เคลียร์ใบชาที่ติดอยู่ในพวยกา และที่คีบใช้สำหรับจับใบชาและถ้วยที่ร้อน อุปกรณ์แต่ละชิ้นมีขนาดเล็ก แต่เมื่อรวมกันก็ช่วยให้โต๊ะชาเรียบร้อยและไม่เร่งรีบ"
+    },
+    {
+     "h": "หกสุภาพบุรุษแห่งชา — อุปกรณ์เล็กหกชิ้น",
+     "p": "อุปกรณ์เล็กบนโต๊ะชาเรียกรวมกันว่าหกสุภาพบุรุษแห่งชา (茶道六君子) ช้อนชา (茶則) เป็นช้อนสำหรับตักและย้ายใบ คีมชา (茶夾) คีบถ้วยร้อน และเข็มชา (茶針) ทะลวงพวยที่ใบอุด กรวยชา (茶漏) วางบนปากกาเพื่อให้ใบไม่กระจายเมื่อใส่ ไม้พายชา (茶匙) ขูดออกหรือทิ้งใบที่ชงแล้ว และที่ใส่ชา (茶筒) คือหลอดที่ถืออุปกรณ์เหล่านี้ตั้งตรง เมื่อทั้งหกชิ้นรวมในที่ใส่เดียว คุณตวงใบ ย้ายถ้วย ทะลวงพวยที่อุด และเก็บใบที่ใช้แล้วได้อย่างสงบ โดยไม่ลวกมือ"
+    },
+    {
+     "h": "ชุดเริ่มต้นขั้นต่ำ",
+     "p": "คุณไม่ต้องมีชุดกงฟูเต็มในครั้งเดียว ไกหว่านหรือกาเล็ก เหยือกแก้วเล็กแทนเหยือกความยุติธรรม ถ้วยสองหรือสามใบ และชามรองน้ำเพียงพอที่จะเริ่ม ถาดชาสะดวกแต่ถาดลึกแทนได้ดี อุปกรณ์ใบชาเช่นช้อนชาเคลื่อนใบโดยไม่บดมัน"
     }
    ],
    "tur": [
@@ -8247,6 +8875,14 @@ window.TEAFaiCulture = [
     {
      "h": "Yaprakları işlemek için aletler",
      "p": "Çay tutacağı (chahe), kuru yaprakları misafirlere sunmak ve demliğe yönlendirmek için kullanılan küçük, kepçe biçimli bir tabaktır; çay kaşığı (chaze) ise yaprakları ölçüp taşır. Çay iğnesi, ağza sıkışan yaprakları temizler; maşa ise yaprakları ve sıcak fincanları tutmak için kullanılır. Her alet küçüktür ama birlikte masayı düzenli ve telaşsız tutarlar."
+    },
+    {
+     "h": "Çayın altı beyefendisi — altı küçük alet",
+     "p": "Bir çay masasındaki küçük aletlere topluca çayın altı beyefendisi (茶道六君子) denir. Çay kaşığı (茶則) yaprakları almak ve taşımak için bir kaşık, çay maşası (茶夾) sıcak bir fincanı tutar ve çay iğnesi (茶針) yapraklarla tıkanmış bir ağzı açar. Çay hunisi (茶漏) demlik ağzına oturur, böylece yapraklar eklenirken dağılmaz, çay spatulası (茶匙) demlenmiş yaprakları kazır veya atar ve çay tutacağı (茶筒) bu aletleri dik tutan tüptür. Altısı bir tutacakta toplandığında yaprakları ölçebilir, fincanları taşıyabilir, tıkanmış ağzı açabilir ve kullanılmış yaprakları ellerinizi yakmadan sakince kaldırabilirsiniz."
+    },
+    {
+     "h": "Minimal bir başlangıç seti",
+     "p": "Bir kerede tam bir gongfu setine ihtiyacınız yok. Bir gaiwan veya küçük demlik, adalet kupası yerine küçük bir cam sürahi, iki veya üç fincan ve suyu yakalayacak bir kâse başlamak için yeterlidir. Çay tepsisi kullanışlıdır ama derin bir tepsi iyi yerine geçer. Çay kaşığı gibi yaprak aletleri yaprakları ezmeden hareket ettirir."
     }
    ],
    "vi": [
@@ -8261,6 +8897,14 @@ window.TEAFaiCulture = [
     {
      "h": "Dụng cụ xử lý lá trà",
      "p": "Trà hà (chahe) là một đĩa nhỏ hình muỗng để trình lá trà khô cho khách xem và dẫn lá vào ấm, còn thìa trà (chaze) dùng để đong và di chuyển lá. Kim trà thông những lá kẹt trong vòi ấm, và gắp được dùng để gắp lá và cầm chén nóng. Mỗi dụng cụ đều nhỏ, nhưng cùng nhau chúng giữ cho bàn trà gọn gàng và thong thả."
+    },
+    {
+     "h": "Sáu quân tử trà đạo — sáu dụng cụ nhỏ",
+     "p": "Các dụng cụ nhỏ trên bàn trà được gọi chung là sáu quân tử trà đạo (茶道六君子). Muỗng trà (茶則) là muỗng để lấy và chuyển lá, kẹp trà (茶夾) kẹp tách nóng, và kim trà (茶針) thông vòi bị lá chặn. Phễu trà (茶漏) đặt trên miệng ấm để lá không văng ra khi cho vào, xẻng trà nhỏ (茶匙) cạo ra hoặc bỏ lá đã pha, và ống trà (茶筒) là ống giữ các dụng cụ này đứng. Với cả sáu gom trong một ống, bạn có thể đong lá, chuyển tách, thông vòi bị chặn và dọn lá đã dùng một cách bình tĩnh, không bỏng tay."
+    },
+    {
+     "h": "Bộ khởi đầu tối thiểu",
+     "p": "Bạn không cần bộ công phu đầy đủ cùng lúc. Một chén khải hoặc ấm nhỏ, bình thủy tinh nhỏ thay cho chén công đạo, hai hoặc ba tách, và bát hứng nước là đủ để bắt đầu. Khay trà tiện lợi nhưng khay sâu thay thế tốt. Dụng cụ lá như muỗng trà di chuyển lá mà không nghiền nát."
     }
    ],
    "yue": [
@@ -8275,6 +8919,14 @@ window.TEAFaiCulture = [
     {
      "h": "處理茶葉嘅器具",
      "p": "茶荷係細碟形狀嘅器具，用嚟盛茶葉展示畀客人睇，或者將茶葉送入茶具；茶則就係好似匙羹咁舀茶葉嘅工具。茶針用嚟疏通俾茶葉塞住嘅壺嘴，茶夾就用嚟夾茶葉同杯。呢啲細工具各司其職，令茶席保持整潔從容。"
+    },
+    {
+     "h": "茶道六君子——六件細工具",
+     "p": "茶枱上嘅細工具統稱為茶道六君子。茶則係舀茶葉嘅匙羹，茶夾係夾熱茶杯嘅夾，茶針係疏通俾茶葉塞住嘅壺嘴嘅針。茶漏架喺壺口上面，落茶嗰陣令茶葉唔向外灑；茶匙係刮出或者倒走泡過茶葉嘅細鏟；茶筒就係插放呢啲工具嘅筒。六件工具收埋喺一個筒入面，取茶、移杯、疏通塞住嘅壺嘴、清理用過嘅茶葉，都可以唔燙手咁從容完成。"
+    },
+    {
+     "h": "簡易套裝點配備",
+     "p": "功夫茶套裝唔使一次過配齊。有蓋碗或者細茶壺、用細玻璃壺代替公道杯、兩三隻茶杯，再加一隻接水嘅碗，就可以開始。茶盤係接水用嘅托盤，有咗方便啲，用深盤代替都得。茶則、茶針呢類茶葉工具，係為咗唔整碎茶葉咁取用。"
     }
    ],
    "zh-CN": [
@@ -8289,6 +8941,14 @@ window.TEAFaiCulture = [
     {
      "h": "处理茶叶的器具",
      "p": "茶荷是小碟形状的器具，用来盛取茶叶展示给客人，或把茶叶送入茶具；茶则是像勺子一样舀取茶叶的工具。茶针用来疏通被茶叶堵住的壶嘴，茶夹则用来夹取茶叶和杯子。这些小工具各司其职，让茶席保持整洁从容。"
+    },
+    {
+     "h": "茶道六君子——六件小工具",
+     "p": "茶桌上的小工具统称为茶道六君子。茶则是舀取茶叶的勺子，茶夹是夹取热茶杯的夹子，茶针是疏通被茶叶堵住的壶嘴的针。茶漏架在壶口上，投茶时让茶叶不向外洒；茶匙是刮出或倒掉泡过的茶叶的小铲；茶筒则是插放这些工具的筒。六件工具收在一个筒里，取茶、移杯、疏通堵住的壶嘴、清理用过的茶叶，都能不烫手地从容完成。"
+    },
+    {
+     "h": "简易套装的配备",
+     "p": "功夫茶套装不必一次配齐。有盖碗或小茶壶、用小玻璃壶代替公道杯、两三只茶杯，再加一只接水的碗，就可以开始。茶盘是接水用的托盘，有了更方便，用深盘代替也可以。茶则、茶针这类茶叶工具，是为了不弄碎茶叶地取用。"
     }
    ],
    "zh-TW": [
@@ -8303,6 +8963,14 @@ window.TEAFaiCulture = [
     {
      "h": "處理茶葉的器具",
      "p": "茶荷是小碟形狀的器具，用來盛取茶葉展示給客人，或把茶葉送入茶具；茶則是像勺子一樣舀取茶葉的工具。茶針用來疏通被茶葉堵住的壺嘴，茶夾則用來夾取茶葉和杯子。這些小工具各司其職，讓茶席保持整潔從容。"
+    },
+    {
+     "h": "茶道六君子——六件小工具",
+     "p": "茶桌上的小工具統稱為茶道六君子。茶則是舀取茶葉的勺子，茶夾是夾取熱茶杯的夾子，茶針是疏通被茶葉堵住的壺嘴的針。茶漏架在壺口上，投茶時讓茶葉不向外灑；茶匙是刮出或倒掉泡過的茶葉的小鏟；茶筒則是插放這些工具的筒。六件工具收在一個筒裡，取茶、移杯、疏通堵住的壺嘴、清理用過的茶葉，都能不燙手地從容完成。"
+    },
+    {
+     "h": "簡易套裝的配備",
+     "p": "功夫茶套裝不必一次配齊。有蓋碗或小茶壺、用小玻璃壺代替公道杯、兩三隻茶杯，再加一隻接水的碗，就可以開始。茶盤是接水用的托盤，有了更方便，用深盤代替也可以。茶則、茶針這類茶葉工具，是為了不弄碎茶葉地取用。"
     }
    ],
    "pt": [
@@ -8317,6 +8985,10 @@ window.TEAFaiCulture = [
     {
      "h": "Utensílios para manusear as folhas",
      "p": "Um suporte de chá (chahe) é um pequeno prato em forma de colher para apresentar as folhas secas aos convidados e guiá-las para dentro do bule, enquanto uma colher de chá (chaze) mede e move as folhas. Uma agulha de chá desobstrui folhas presas em um bico, e pinças são usadas para manusear folhas e xícaras quentes. Cada utensílio é pequeno, mas juntos mantêm a mesa organizada e sem pressa."
+    },
+    {
+     "h": "Os seis cavalheiros do chá — seis utensílios pequenos",
+     "p": "Os utensílios pequenos sobre uma mesa de chá são chamados coletivamente os seis cavalheiros do chá (茶道六君子). A colher de chá (茶則) é uma colher para pegar e mover folhas, a pinça de chá (茶夾) segura uma xícara quente, e a agulha de chá (茶針) desobstrui um bico bloqueado por folhas. O funil de chá (茶漏) fica na boca do bule para as folhas não se espalharem ao serem acrescentadas, a espátula de chá (茶匙) raspa ou descarta folhas já infusionadas, e o suporte de chá (茶筒) é o tubo que mantém esses utensílios de pé. Com os seis reunidos em um suporte, você pode medir folhas, mover xícaras, desobstruir um bico bloqueado e retirar folhas usadas com calma, sem queimar as mãos."
     },
     {
      "h": "Um conjunto inicial mínimo",
@@ -8337,6 +9009,10 @@ window.TEAFaiCulture = [
      "p": "En teholder (chahe) er en lille skeformet skål til at præsentere de tørre blade for gæster og lede dem ned i kanden, mens en teske (chaze) måler og flytter bladene. En tenål renser blade, der sidder fast i en tud, og tang bruges til at håndtere blade og varme kopper. Hvert redskab er lille, men tilsammen holder de bordet ryddeligt og uhastet."
     },
     {
+     "h": "Teens seks herrer — seks små redskaber",
+     "p": "De små redskaber på et tebord kaldes samlet teens seks herrer (茶道六君子). Teskeen (茶則) er en ske til at tage og flytte blade, tetangen (茶夾) griber en varm kop, og tenålen (茶針) renser en tud tilstoppet af blade. Tetragten (茶漏) sidder på kandens mund, så blade ikke spredes, når de tilsættes, tespatlen (茶匙) skraber bryggede blade ud eller kasserer dem, og teholderen (茶筒) er røret, der holder disse redskaber oprejst. Med alle seks samlet i én holder kan du måle blade, flytte kopper, rense en tilstoppet tud og rydde brugte blade roligt væk uden at brænde hænderne."
+    },
+    {
      "h": "Et minimalt startsæt",
      "p": "Du behøver ikke et fuldt gongfu-sæt på én gang. En gaiwan eller lille kande, en lille glaskande i stedet for en retfærdighedskop, to eller tre kopper og en skål til at fange vand er nok til at begynde. En tebakke er bekvem, men en dyb bakke erstatter den fint. Bladredskaber såsom en teske flytter blade uden at knuse dem."
     }
@@ -8353,6 +9029,10 @@ window.TEAFaiCulture = [
     {
      "h": "Hulpmiddelen voor het hanteren van de bladeren",
      "p": "Een theehouder (chahe) is een klein, lepelvormig schaaltje om de droge bladeren aan gasten te presenteren en ze in de pot te leiden, terwijl een theelepel (chaze) de bladeren afmeet en verplaatst. Een theenaald maakt bladeren los die in een tuit vastzitten, en een tang wordt gebruikt voor het hanteren van bladeren en hete kopjes. Elk hulpmiddel is klein, maar samen houden ze de tafel netjes en ongehaast."
+    },
+    {
+     "h": "De zes heren van de thee — zes kleine hulpmiddelen",
+     "p": "De kleine hulpmiddelen op een theetafel worden samen de zes heren van de thee (茶道六君子) genoemd. De theelepel (茶則) is een lepel om bladeren te nemen en te verplaatsen, de theetang (茶夾) grijpt een heet kopje, en de theenaald (茶針) maakt een door bladeren verstopte tuit vrij. De theetrechter (茶漏) zit op de mond van de pot zodat bladeren niet verstrooien bij het toevoegen, de theespatel (茶匙) schraapt gebrouwen bladeren eruit of gooit ze weg, en de theehouder (茶筒) is de buis die deze hulpmiddelen rechtop houdt. Met alle zes verzameld in één houder kun je bladeren afmeten, kopjes verplaatsen, een verstopte tuit vrijmaken en gebruikte bladeren rustig opruimen, zonder je handen te verbranden."
     },
     {
      "h": "Een minimale startset",
@@ -8373,6 +9053,10 @@ window.TEAFaiCulture = [
      "p": "Pojemnik na herbatę (chahe) to małe naczynie w kształcie łopatki do prezentowania suchych liści gościom i wprowadzania ich do dzbanka, natomiast łyżka herbaciana (chaze) odmierza i przenosi liście. Igła herbaciana oczyszcza liście utknięte w dziobku, a szczypce służą do obchodzenia się z liśćmi i gorącymi czarkami. Każde narzędzie jest małe, ale razem utrzymują stół w porządku i bez pośpiechu."
     },
     {
+     "h": "Sześciu panów herbaty — sześć małych narzędzi",
+     "p": "Małe narzędzia na stole herbacianym nazywa się zbiorczo sześcioma panami herbaty (茶道六君子). Łyżka do herbaty (茶則) to łyżka do brania i przenoszenia liści, szczypce do herbaty (茶夾) chwytają gorącą czarkę, a igła do herbaty (茶針) udrażnia dziobek zatkany liśćmi. Lejek do herbaty (茶漏) siedzi na wylocie dzbanka, aby liście nie rozsypywały się przy dodawaniu, łopatka do herbaty (茶匙) wyskrobuje lub wyrzuca zaparzone liście, a uchwyt do herbaty (茶筒) to rurka trzymająca te narzędzia pionowo. Gdy wszystkie sześć są zebrane w jednym uchwycie, możesz odmierzać liście, przenosić czarki, udrażniać zatkany dziobek i spokojnie usuwać zużyte liście, bez parzenia rąk."
+    },
+    {
      "h": "Minimalny zestaw startowy",
      "p": "Nie potrzebujesz od razu pełnego zestawu gongfu. Gaiwan lub mały dzbanek, mały szklany dzbanuszek zamiast czarki sprawiedliwości, dwie lub trzy czarki oraz miska do łapania wody wystarczą na początek. Taca herbaciana jest wygodna, ale głęboka taca dobrze ją zastępuje. Narzędzia do liści, takie jak łopatka herbaciana, przenoszą liście bez ich kruszenia."
     }
@@ -8389,6 +9073,10 @@ window.TEAFaiCulture = [
     {
      "h": "Redskap för att hantera bladen",
      "p": "En tehållare (chahe) är ett litet skedformat fat för att presentera de torra bladen för gästerna och leda dem ned i kannan, medan en tesked (chaze) mäter upp och flyttar bladen. En tenål rensar blad som fastnat i en pip, och tänger används för att hantera blad och heta koppar. Varje redskap är litet, men tillsammans håller de bordet prydligt och utan brådska."
+    },
+    {
+     "h": "Teets sex herrar — sex små redskap",
+     "p": "De små redskapen på ett tebord kallas tillsammans teets sex herrar (茶道六君子). Teskeden (茶則) är en sked för att ta och flytta blad, tetången (茶夾) griper en varm kopp, och tenålen (茶針) rensar en pip igensatt av blad. Tetratten (茶漏) sitter på kannans mun så att blad inte sprids när de tillsätts, tespaden (茶匙) skrapar ut eller kastar bryggda blad, och tehållaren (茶筒) är röret som håller dessa redskap upprätt. Med alla sex samlade i en hållare kan du mäta blad, flytta koppar, rensa en igensatt pip och röja använda blad lugnt, utan att bränna händerna."
     },
     {
      "h": "Ett minimalt startset",
@@ -8409,6 +9097,10 @@ window.TEAFaiCulture = [
      "p": "Teenpidike (chahe) on pieni kauhamainen astia kuivien lehtien esittelemiseen vieraille ja niiden ohjaamiseen kannuun, kun taas teelusikka (chaze) mittaa ja siirtää lehtiä. Teeneula puhdistaa nokkaan juuttuneet lehdet, ja pihtejä käytetään lehtien ja kuumien kuppien käsittelyyn. Jokainen väline on pieni, mutta yhdessä ne pitävät pöydän siistinä ja kiireettömänä."
     },
     {
+     "h": "Teen kuusi herraa — kuusi pientä välinettä",
+     "p": "Teepöydän pieniä välineitä kutsutaan yhdessä teen kuudeksi herraksi (茶道六君子). Teelusikka (茶則) on lusikka lehtien ottamiseen ja siirtämiseen, teepihdit (茶夾) tarttuvat kuumaan kuppiin, ja teeneula (茶針) avaa lehtien tukkiman nokan. Teesuppilo (茶漏) istuu kannun suulla, jotta lehdet eivät leviä lisättäessä, teelasta (茶匙) raapii haudutetut lehdet pois tai heittää ne, ja teeteline (茶筒) on putki, joka pitää nämä välineet pystyssä. Kun kaikki kuusi ovat koottuna yhteen telineeseen, voit mitata lehtiä, siirtää kuppeja, avata tukkeutuneen nokan ja siivota käytetyt lehdet rauhallisesti polttamatta käsiäsi."
+    },
+    {
      "h": "Minimaalinen aloitussetti",
      "p": "Et tarvitse täyttä gongfu-settiä kerralla. Gaiwan tai pieni kannu, pieni lasikannu reiluuskupin sijasta, kaksi tai kolme kuppia ja kulho veden keräämiseen riittävät aloittamiseen. Teetarjotin on kätevä, mutta syvä tarjotin korvaa sen hyvin. Lehtivälineet, kuten teekauha, siirtävät lehtiä murskaamatta niitä."
     }
@@ -8425,6 +9117,10 @@ window.TEAFaiCulture = [
     {
      "h": "ឧបករណ៍សម្រាប់កាន់ស្លឹក",
      "p": "ចានដាក់ស្លឹកតែ (ឆាហឺ) គឺជាចានរាងស្លាបព្រាតូចសម្រាប់បង្ហាញស្លឹកស្ងួតដល់ភ្ញៀវ និងនាំវាចូលកំសៀវ ចំណែកស្លាបព្រាតែ (ឆាហ្សឺ) វាស់ និងផ្លាស់ទីស្លឹក។ ម្ជុលតែសម្អាតស្លឹកជាប់ក្នុងមាត់កំសៀវ ហើយដង្កៀបត្រូវបានប្រើសម្រាប់កាន់ស្លឹក និងពែងក្ដៅ។ ឧបករណ៍នីមួយៗតូច ប៉ុន្តែជាមួយគ្នាវារក្សាតុឱ្យស្អាត និងមិនប្រញាប់។"
+    },
+    {
+     "h": "លោកទាំងប្រាំមួយនៃតែ — ឧបករណ៍តូចប្រាំមួយ",
+     "p": "ឧបករណ៍តូចៗនៅលើតុតែ ត្រូវបានគេហៅរួមគ្នាថា លោកទាំងប្រាំមួយនៃតែ (茶道六君子)។ ស្លាបព្រាតែ (茶則) គឺជាស្លាបព្រាសម្រាប់យក និងផ្លាស់ទីស្លឹក ដង្កាប់តែ (茶夾) ចាប់ពែងក្តៅ និងម្ជុលតែ (茶針) សម្អាតមាត់កំសៀវដែលស្លឹកស្ទះ។ ចីវលោតែ (茶漏) ដាក់លើមាត់កំសៀវ ដើម្បីកុំឱ្យស្លឹកខ្ចាត់ខ្ចាយពេលដាក់ចូល ប្រដាប់កោសតែ (茶匙) កោសចេញ ឬបោះចោលស្លឹកដែលឆុងរួច ហើយប្រអប់តែ (茶筒) គឺជាបំពង់ដែលទុកឧបករណ៍ទាំងនេះឱ្យឈរត្រង់។ ពេលឧបករណ៍ទាំងប្រាំមួយប្រមូលក្នុងប្រអប់មួយ អ្នកអាចវាស់ស្លឹក ផ្លាស់ទីពែង សម្អាតមាត់ដែលស្ទះ និងសម្អាតស្លឹកដែលប្រើរួចដោយស្ងប់ស្ងាត់ ដោយមិនរលាកដៃ។"
     },
     {
      "h": "ឈុតចាប់ផ្ដើមអប្បបរមា",
@@ -8445,6 +9141,10 @@ window.TEAFaiCulture = [
      "p": "Цайны таваг (чахэ) бол хуурай навчийг зочинд үзүүлж, сав руу оруулахад чиглүүлдэг жижиг халбага хэлбэрт таваг бол цайны халбага (чазэ) навчийг хэмжиж зөөдөг. Цайны зүү цоргонд гацсан навчийг цэвэрлэж, хавчаарыг навч, халуун аяга барихад хэрэглэдэг. Хэрэгсэл бүр жижигхэн ч хамтдаа ширээг цэгцтэй, яаралгүй байлгадаг."
     },
     {
+     "h": "Цайны зургаан ноён — зургаан жижиг хэрэгсэл",
+     "p": "Цайны ширээн дээрх жижиг хэрэгслүүдийг хамтад нь цайны зургаан ноён (茶道六君子) гэж нэрлэдэг. Цайны халбага (茶則) нь навчийг авч зөөх халбага, цайны хавчаар (茶夾) нь халуун аягийг барьж, цайны зүү (茶針) нь навчинд бөглөрсөн хошууг цэвэрлэнэ. Цайны юүлүүр (茶漏) нь савны аман дээр сууж, навч нэмэхэд тараахгүй, цайны хусуур (茶匙) нь чанасан навчийг хусаж гаргах буюу хаяж, цайны сав (茶筒) нь эдгээр хэрэгслийг босоо барьдаг хоолой юм. Зургуулаа нэг саванд цугларсан үед та навчийг хэмжиж, аягийг зөөж, бөглөрсөн хошууг цэвэрлэж, хэрэглэсэн навчийг гараа түлэхгүйгээр тайван цэвэрлэж чадна."
+    },
+    {
      "h": "Хамгийн бага эхлэлийн иж бүрдэл",
      "p": "Бүрэн гунфу иж бүрдлийг нэг дор авах шаардлагагүй. Гайвань эсвэл жижиг сав, шударга ёсны аяганы оронд жижиг шилэн домбо, хоёр гурван аяга, ус тосох аяга эхлэхэд хангалттай. Цайны тавиур тохиромжтой ч гүн тавиур сайн орлоно. Цайны халбага зэрэг навчны хэрэгсэл навчийг бутлахгүйгээр зөөдөг."
     }
@@ -8461,6 +9161,10 @@ window.TEAFaiCulture = [
     {
      "h": "လက်ဖက်ရွက်များကို ကိုင်တွယ်ရန် ကိရိယာများ",
      "p": "လက်ဖက်ကိုင်ဆောင် (ချာဟော) သည် ခြောက်သွေ့သော လက်ဖက်ရွက်များကို ဧည့်သည်များအား ပြသပြီး အိုးထဲသို့ လမ်းညွှန်ရန် ဇွန်းပုံသဏ္ဌာန် ပန်းကန်ငယ်တစ်ခုဖြစ်ပြီး လက်ဖက်ဇွန်း (ချာဇေ) သည် လက်ဖက်ရွက်များကို တိုင်းတာ၍ ရွှေ့ပြောင်းသည်။ လက်ဖက်အပ်သည် နှုတ်သီးထဲတွင် ပိတ်မိနေသော လက်ဖက်ရွက်များကို ရှင်းလင်းပြီး ညှပ်များကို လက်ဖက်ရွက်များနှင့် ပူသော ခွက်များကို ကိုင်တွယ်ရန် အသုံးပြုသည်။ ကိရိယာတိုင်းသည် သေးငယ်သော်လည်း အတူတကွ ၎င်းတို့သည် စားပွဲကို သပ်ရပ်ပြီး အလျင်မလိုအောင် ထိန်းထားသည်။"
+    },
+    {
+     "h": "လက်ဖက်ရည်၏ သခင်ခြောက်ပါး — ကိရိယာငယ်ခြောက်ခု",
+     "p": "လက်ဖက်ရည်စားပွဲပေါ်ရှိ ကိရိယာငယ်များကို စုပေါင်း၍ လက်ဖက်ရည်၏ သခင်ခြောက်ပါး (茶道六君子) ဟု ခေါ်သည်။ လက်ဖက်ဇွန်း (茶則) သည် အရွက်များကို ယူရန်နှင့် ရွှေ့ရန် ဇွန်းဖြစ်ပြီး၊ လက်ဖက်ညှပ် (茶夾) သည် ပူသောခွက်ကို ကိုင်ကာ၊ လက်ဖက်အပ် (茶針) သည် အရွက်များပိတ်နေသော နှုတ်သီးကို ရှင်းပေးသည်။ လက်ဖက်ကတော့ (茶漏) သည် အိုးပါးစပ်ပေါ် ထိုင်နေသောကြောင့် အရွက်ထည့်သည့်အခါ မပြန့်ကျဲစေဘဲ၊ လက်ဖက်ဂေါ်ပြား (茶匙) သည် ဖျော်ပြီးအရွက်များကို ခြစ်ထုတ်သည် သို့မဟုတ် စွန့်ပစ်ကာ၊ လက်ဖက်ထည့်ခွက် (茶筒) သည် ဤကိရိယာများကို မတ်တပ်ထားသော ပြွန်ဖြစ်သည်။ ခြောက်ခုလုံး ထည့်ခွက်တစ်ခုတွင် စုနေသောအခါ အရွက်များကို တိုင်းတာ၊ ခွက်များကို ရွှေ့၊ ပိတ်နေသောနှုတ်သီးကို ရှင်းပြီး သုံးပြီးအရွက်များကို လက်မပူဘဲ အေးဆေးစွာ ရှင်းနိုင်သည်။"
     },
     {
      "h": "အနည်းဆုံး စတင်အစုံ",
@@ -8481,6 +9185,10 @@ window.TEAFaiCulture = [
      "p": "מחזיק תה (צ'אהה) הוא צלחת קטנה דמוית כף להצגת העלים היבשים לאורחים והכוונתם לקומקום, בעוד כף תה (צ'אזה) מודדת ומזיזה את העלים. מחט תה מנקה עלים התקועים בפיה, ומלקחיים משמשים לטיפול בעלים ובכוסות חמות. כל כלי קטן, אך יחד הם שומרים על השולחן מסודר ולא נחפז."
     },
     {
+     "h": "ששת אדוני התה — שישה כלים קטנים",
+     "p": "הכלים הקטנים על שולחן תה נקראים יחד ששת אדוני התה (茶道六君子). כף התה (茶則) היא כף לנטילת עלים ולהזזתם, מלקחי התה (茶夾) אוחזים בכוס חמה, ומחט התה (茶針) מנקה פייה סתומה בעלים. משפך התה (茶漏) יושב על פתח הקומקום כדי שהעלים לא יתפזרו בהוספתם, מרית התה (茶匙) מגרדת או משליכה עלים חלוטים, ומחזיק התה (茶筒) הוא הצינור המחזיק כלים אלה זקופים. כשכל השישה אסופים במחזיק אחד, אפשר למדוד עלים, להזיז כוסות, לנקות פייה סתומה ולפנות עלים משומשים ברוגע, בלי לשרוף את הידיים."
+    },
+    {
      "h": "סט התחלה מינימלי",
      "p": "אינכם זקוקים לסט גונגפו מלא בבת אחת. גאיואן או קומקום קטן, קנקן זכוכית קטן במקום כוס הוגנות, שתי כוסות או שלוש, וקערה לתפיסת מים דייים להתחיל. מגש תה נוח אך מגש עמוק מחליף אותו היטב. כלי עלים כגון כף תה מזיזים עלים מבלי למעוך אותם."
     }
@@ -8499,6 +9207,10 @@ window.TEAFaiCulture = [
      "p": "Ang tea holder (chahe) ay maliit na hugis-sandok na pinggan para sa pagpapakita ng tuyong mga dahon sa mga panauhin at paggabay sa kanila patungo sa pot, samantalang ang tea spoon (chaze) ang sumusukat at naglilipat ng mga dahon. Nililinis ng tea needle ang mga dahong nakabara sa nguso, at ginagamit ang mga sipit sa paghawak ng mga dahon at maiinit na tasa. Maliit ang bawat kasangkapan, ngunit magkakasama nilang pinananatiling maayos at hindi nagmamadali ang mesa."
     },
     {
+     "h": "Ang anim na ginoo ng tsaa — anim na maliliit na kasangkapan",
+     "p": "Ang maliliit na kasangkapan sa mesa ng tsaa ay sama-samang tinatawag na anim na ginoo ng tsaa (茶道六君子). Ang kutsara ng tsaa (茶則) ay kutsara para kumuha at maglipat ng mga dahon, ang sipit ng tsaa (茶夾) ay humahawak ng mainit na tasa, at ang karayom ng tsaa (茶針) ay naglilinis ng ngusong barado ng mga dahon. Ang embudo ng tsaa (茶漏) ay nakaupo sa bibig ng pot upang hindi magkalat ang mga dahon kapag idinagdag, ang espatula ng tsaa (茶匙) ay kumakayod o nagtatapon ng mga dahong natimpla na, at ang lalagyan ng tsaa (茶筒) ay ang tubong nagpapatayo sa mga kasangkapang ito. Kapag ang anim ay natipon sa isang lalagyan, maaari mong sukatin ang mga dahon, ilipat ang mga tasa, linisin ang baradong nguso at alisin ang mga nagamit na dahon nang mahinahon, nang hindi napapaso ang mga kamay."
+    },
+    {
      "h": "Minimal na panimulang set",
      "p": "Hindi mo kailangan ng buong set ng gongfu nang sabay-sabay. Sapat na upang magsimula ang gaiwan o maliit na pot, maliit na pitcher na salamin bilang kapalit ng fairness cup, dalawa o tatlong tasa, at mangkok upang saluhin ang tubig. Maginhawa ang tea tray ngunit mahusay na pamalit ang malalim na tray. Ang mga kasangkapan sa dahon tulad ng tea scoop ay naglilipat ng mga dahon nang hindi dinudurog ang mga ito."
     }
@@ -8515,6 +9227,10 @@ window.TEAFaiCulture = [
     {
      "h": "Vifaa vya kushughulikia majani",
      "p": "Kishikilia chai (chahe) ni sahani ndogo yenye umbo la kijiko ya kuwasilisha majani makavu kwa wageni na kuyaongoza birikani, ilhali kijiko cha chai (chaze) hupima na kusogeza majani. Sindano ya chai husafisha majani yaliyokwama kwenye mdomo wa kumiminia, na koleo hutumiwa kushughulikia majani na vikombe vya moto. Kila kifaa ni kidogo, lakini pamoja huweka meza nadhifu na bila haraka."
+    },
+    {
+     "h": "Mabwana sita wa chai — vifaa vidogo sita",
+     "p": "Vifaa vidogo kwenye meza ya chai kwa pamoja huitwa mabwana sita wa chai (茶道六君子). Kijiko cha chai (茶則) ni kijiko cha kuchukua na kuhamisha majani, koleo la chai (茶夾) hushika kikombe cha moto, na sindano ya chai (茶針) husafisha mdomo uliozibwa na majani. Faneli ya chai (茶漏) hukaa kwenye mdomo wa birika ili majani yasitawanyike yanapoongezwa, koleo dogo la chai (茶匙) hukwangua au hutupa majani yaliyochemshwa, na kishikilia chai (茶筒) ni bomba linaloshikilia vifaa hivi wima. Vikiwa vyote sita vimekusanywa katika kishikilia kimoja, unaweza kupima majani, kuhamisha vikombe, kusafisha mdomo ulioziba na kuondoa majani yaliyotumika kwa utulivu, bila kuunguza mikono."
     },
     {
      "h": "Seti ndogo ya kuanzia",
@@ -8669,6 +9385,10 @@ window.TEAFaiCulture = [
       "حبوب وجذور وفواكه تُحمّص أو تُجفف بدلًا من شجيرة الشاي، وزهور وأوراق تُنقع كما هي — خالية من الكافيين، وفي المتناول دائمًا.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "نطاقات أكسدة تقريبية",
+     "p": "توصف الأكسدة غالبًا تقريبًا هكذا: الشاي الأخضر 0 %، الأبيض 5-10 %، الأصفر 10-20 %، الأولونغ 10-70 %، والأسود 80-100 %. هذه أدلة تقريبية تختلف حسب الصانع والمنطقة، والشاي الداكن يُصنف بالتخمير اللاحق الميكروبي لا بالأكسدة. داخل الأولونغ، الأنماط الطازجة العطرة تتأكسد بخفة بينما أورينتال بيوتي يتأكسد أكثر بكثير."
     }
    ],
    "de": [
@@ -8740,6 +9460,10 @@ window.TEAFaiCulture = [
       "Getreide, Wurzeln und Früchte, geröstet oder getrocknet statt vom Teestrauch, und Blüten und Blätter, so aufgegossen, wie sie sind — koffeinfrei, immer zur Hand.",
       "Oxidation keine · koffeinfrei · Wasser 90~100℃ · Blatt · Wasser 3g / 200ml · Erster Aufguss 5 Min."
      ]
+    },
+    {
+     "h": "Ungefähre Oxidationsbereiche",
+     "p": "Oxidation wird oft ungefähr so beschrieben: Grüntee 0 %, weißer 5-10 %, gelber 10-20 %, Oolong 10-70 % und schwarzer 80-100 %. Das sind ungefähre Richtwerte, die je nach Hersteller und Region variieren, und dunkler Tee wird eher nach mikrobieller Nachfermentation als nach Oxidation eingeteilt. Innerhalb von Oolong oxidieren frische, duftende Stile leicht, während Oriental Beauty viel stärker oxidiert."
     }
    ],
    "en": [
@@ -8886,6 +9610,10 @@ window.TEAFaiCulture = [
       "Granos, raíces y frutas tostados o secos en lugar del arbusto de té, y flores y hojas en infusión tal como son: sin cafeína, siempre a la mano.",
       "Oxidación Ninguna · sin cafeína · Agua 90~100℃ · Hojas · agua 3g / 200ml · Primera infusión 5 min"
      ]
+    },
+    {
+     "h": "Rangos aproximados de oxidación",
+     "p": "La oxidación suele describirse a grandes rasgos así: té verde 0 %, blanco 5-10 %, amarillo 10-20 %, oolong 10-70 % y negro 80-100 %. Son guías aproximadas que varían según el productor y la región, y el té oscuro se clasifica por posfermentación microbiana más que por oxidación. Dentro del oolong, los estilos frescos y fragantes se oxidan ligeramente, mientras que el Oriental Beauty se oxida mucho más."
     }
    ],
    "fr": [
@@ -8957,6 +9685,10 @@ window.TEAFaiCulture = [
       "Des grains, des racines et des fruits torréfiés ou séchés au lieu du théier, et des fleurs et des feuilles infusées telles quelles — sans caféine, toujours à portée de main.",
       "Oxydation Aucune · sans caféine · Eau 90~100 ℃ · Feuilles · eau 3 g / 200 ml · Première infusion 5 min"
      ]
+    },
+    {
+     "h": "Fourchettes d'oxydation approximatives",
+     "p": "L'oxydation est souvent décrite approximativement ainsi : thé vert 0 %, blanc 5-10 %, jaune 10-20 %, oolong 10-70 % et noir 80-100 %. Ce sont des repères approximatifs qui varient selon le fabricant et la région, et le thé sombre est classé par post-fermentation microbienne plutôt que par oxydation. Au sein des oolongs, les styles frais et parfumés s'oxydent légèrement, tandis que l'Oriental Beauty s'oxyde beaucoup plus."
     }
    ],
    "hi": [
@@ -9028,6 +9760,10 @@ window.TEAFaiCulture = [
       "चाय की झाड़ी के बजाय भूने या सुखाए गए अनाज, जड़ें और फल, और फूल व पत्तियाँ जैसे हैं वैसे ही भिगोए गए — कैफ़ीन-मुक्त, हमेशा हाथ के पास।",
       "ऑक्सीकरण कोई नहीं · कैफ़ीन-मुक्त · पानी 90~100℃ · पत्ती · पानी 3g / 200ml · पहला काढ़ा 5 min"
      ]
+    },
+    {
+     "h": "ऑक्सीकरण की मोटी सीमाएँ",
+     "p": "ऑक्सीकरण को अक्सर मोटे तौर पर ऐसे वर्णित किया जाता है: हरी चाय 0 %, सफेद 5-10 %, पीली 10-20 %, ऊलोंग 10-70 %, और काली 80-100 %। ये अनुमानित मार्गदर्शक हैं जो निर्माता और क्षेत्र के अनुसार बदलते हैं, और गहरी चाय को ऑक्सीकरण के बजाय सूक्ष्मजीवी पश्च-किण्वन से वर्गीकृत किया जाता है। ऊलोंग के भीतर, ताज़ा सुगंधित शैलियाँ हल्के से ऑक्सीकृत होती हैं जबकि ओरिएंटल ब्यूटी बहुत अधिक ऑक्सीकृत होती है।"
     }
    ],
    "ind": [
@@ -9099,6 +9835,10 @@ window.TEAFaiCulture = [
       "Biji-bijian, akar, dan buah yang disangrai atau dikeringkan sebagai pengganti semak teh, serta bunga dan daun yang diseduh apa adanya — bebas kafein, selalu siap sedia.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "Kisaran oksidasi kasar",
+     "p": "Oksidasi sering digambarkan kasar sebagai teh hijau 0 %, putih 5-10 %, kuning 10-20 %, oolong 10-70 %, dan hitam 80-100 %. Ini panduan perkiraan yang bervariasi menurut pembuat dan wilayah, dan teh gelap diklasifikasikan menurut pasca-fermentasi mikroba daripada oksidasi. Di dalam oolong, gaya segar harum teroksidasi ringan sedangkan Oriental Beauty teroksidasi jauh lebih banyak."
     }
    ],
    "it": [
@@ -9245,6 +9985,10 @@ window.TEAFaiCulture = [
       "穀物・根・実を炒るか乾かして淹れる一杯と、花や葉をそのまま淹れるハーブティー。カフェインなしで一日のそばに。",
       "発酵度 無発酵 · カフェインなし · 湯温 90~100℃ · 茶葉 3g / 200ml · 一煎目 5分"
      ]
+    },
+    {
+     "h": "酸化度のおおよその範囲",
+     "p": "酸化の程度はおおよそ緑茶0%、白茶5~10%、黄茶10~20%、烏龍茶10~70%、紅茶80~100%と説明されることが多いです。ただしこの数値は製法と産地によって変わる大まかな感覚であり、黒茶は酸化ではなく微生物発酵（後発酵）で分類されます。同じ烏龍でも清香系は酸化が低く、東方美人のように酸化が高いものもあります。"
     }
    ],
    "ko": [
@@ -9391,6 +10135,10 @@ window.TEAFaiCulture = [
       "Bijirin, akar dan buah yang dipanggang atau dikeringkan menggantikan pokok teh, dan bunga serta daun yang direndam sebagaimana adanya — bebas kafein, sentiasa di tangan.",
       "Pengoksidaan Tiada · bebas kafein · Air 90~100℃ · Daun · air 3g / 200ml · Peresapan pertama 5 min"
      ]
+    },
+    {
+     "h": "Julat pengoksidaan kasar",
+     "p": "Pengoksidaan sering diterangkan secara kasar sebagai teh hijau 0 %, putih 5-10 %, kuning 10-20 %, oolong 10-70 %, dan hitam 80-100 %. Ini panduan anggaran yang berbeza mengikut pembuat dan kawasan, dan teh gelap diklasifikasikan mengikut pasca-penapaian mikrob dan bukannya pengoksidaan. Dalam oolong, gaya segar wangi mengoksida ringan manakala Oriental Beauty mengoksida jauh lebih banyak."
     }
    ],
    "ne": [
@@ -9533,6 +10281,10 @@ window.TEAFaiCulture = [
       "Зерно, корни и фрукты, обжаренные или высушенные вместо чайного куста, и цветы и листья, заваренные как есть, — без кофеина, всегда под рукой.",
       "Окисление Нет · без кофеина · Вода 90~100℃ · Лист · вода 3 г / 200 мл · Первое настаивание 5 мин"
      ]
+    },
+    {
+     "h": "Приблизительные диапазоны окисления",
+     "p": "Окисление часто описывают приблизительно так: зелёный чай 0 %, белый 5-10 %, жёлтый 10-20 %, улун 10-70 %, чёрный 80-100 %. Это приблизительные ориентиры, которые различаются по производителю и региону, а тёмный чай классифицируют по микробной постферментации, а не по окислению. Внутри улуна свежие ароматные стили окисляются легко, а Oriental Beauty окисляется гораздо больше."
     }
    ],
    "si": [
@@ -9675,6 +10427,10 @@ window.TEAFaiCulture = [
       "ธัญพืช ราก และผลไม้ที่คั่วหรือตากแห้งแทนพุ่มชา และดอกไม้กับใบที่แช่ดื่มตามสภาพเดิม — ไม่มีคาเฟอีน พร้อมดื่มได้เสมอ",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "ช่วงออกซิเดชันคร่าว ๆ",
+     "p": "ออกซิเดชันมักอธิบายคร่าว ๆ ว่า ชาเขียว 0 % ขาว 5-10 % เหลือง 10-20 % อู่หลง 10-70 % และดำ 80-100 % เหล่านี้เป็นแนวทางประมาณที่ต่างตามผู้ผลิตและภูมิภาค และชาเข้มถูกจัดตามการหมักหลังจุลินทรีย์มากกว่าออกซิเดชัน ภายในอู่หลง สไตล์สดหอมออกซิไดซ์เบา ส่วนโอเรียนทัลบิวตี้ออกซิไดซ์มากกว่ามาก"
     }
    ],
    "tur": [
@@ -9746,6 +10502,10 @@ window.TEAFaiCulture = [
       "Çay çalısı yerine kavrulmuş ya da kurutulmuş tahıllar, kökler ve meyveler; olduğu gibi demlenen çiçekler ve yapraklar — kafeinsiz, her zaman el altında.",
       "Oksidasyon Yok · kafeinsiz · Su 90~100℃ · Yaprak · su 3 g / 200 ml · İlk dem 5 dk"
      ]
+    },
+    {
+     "h": "Yaklaşık oksidasyon aralıkları",
+     "p": "Oksidasyon genellikle kabaca şöyle tanımlanır: yeşil çay %0, beyaz %5-10, sarı %10-20, oolong %10-70 ve siyah %80-100. Bunlar üreticiye ve bölgeye göre değişen yaklaşık kılavuzlardır ve koyu çay oksidasyondan çok mikrobiyal son fermantasyonla sınıflandırılır. Oolong içinde taze kokulu tarzlar hafif oksitlenir, Oriental Beauty ise çok daha fazla oksitlenir."
     }
    ],
    "vi": [
@@ -9817,6 +10577,10 @@ window.TEAFaiCulture = [
       "Ngũ cốc, rễ và trái cây được rang hoặc phơi khô thay cho cây trà, và hoa lá được ngâm nguyên như vậy — không caffeine, luôn sẵn bên tay.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "Khoảng oxy hóa đại khái",
+     "p": "Oxy hóa thường được mô tả đại khái: trà xanh 0 %, trắng 5-10 %, vàng 10-20 %, ô long 10-70 %, đen 80-100 %. Đây là hướng dẫn gần đúng thay đổi theo nhà làm và vùng, và trà sẫm được phân loại theo hậu lên men vi sinh hơn là oxy hóa. Trong ô long, kiểu tươi thơm oxy hóa nhẹ, còn Oriental Beauty oxy hóa nhiều hơn hẳn."
     }
    ],
    "yue": [
@@ -9888,6 +10652,10 @@ window.TEAFaiCulture = [
       "唔用茶樹，用穀物、根同果實炒過或者曬乾嚟沖，再加埋將花同葉直接沖開嘅花草茶——無咖啡因，隨時喺手邊。",
       "發酵度 不發酵 · 無咖啡因 · 水溫 90~100℃ · 茶葉 3g / 200ml · 泡茶 5分"
      ]
+    },
+    {
+     "h": "氧化程度嘅大致範圍",
+     "p": "氧化程度通常大致咁講：綠茶0%、白茶5~10%、黃茶10~20%、烏龍茶10~70%、紅茶80~100%。不過呢啲數字係隨製法同產地而變嘅大致感覺，黑茶唔係按氧化，而係按微生物發酵（後發酵）分類。同係烏龍，清香型氧化較低，都有東方美人咁氧化較高嘅。"
     }
    ],
    "zh-CN": [
@@ -9959,6 +10727,10 @@ window.TEAFaiCulture = [
       "不用茶树，把谷物、根与果实炒过或晒干来泡，再加上把花与叶直接泡开的花草茶——无咖啡因，随时在手边。",
       "发酵度 不发酵 · 无咖啡因 · 水温 90~100℃ · 茶量 · 水 3g / 200ml · 泡茶 5分"
      ]
+    },
+    {
+     "h": "氧化程度的大致范围",
+     "p": "氧化程度常大致这样说明：绿茶0%、白茶5~10%、黄茶10~20%、乌龙茶10~70%、红茶80~100%。不过这些数字是随制法与产地而变的大致感觉，黑茶不是按氧化，而是按微生物发酵（后发酵）分类。同是乌龙，清香型氧化较低，也有东方美人这样氧化较高的。"
     }
    ],
    "zh-TW": [
@@ -10030,6 +10802,10 @@ window.TEAFaiCulture = [
       "不用茶樹，把穀物、根與果實炒過或曬乾來泡，再加上把花與葉直接泡開的花草茶——無咖啡因，隨時在手邊。",
       "發酵度 不發酵 · 無咖啡因 · 水溫 90~100℃ · 茶量 · 水 3g / 200ml · 泡茶 5分"
      ]
+    },
+    {
+     "h": "氧化程度的大致範圍",
+     "p": "氧化程度常大致這樣說明：綠茶0%、白茶5~10%、黃茶10~20%、烏龍茶10~70%、紅茶80~100%。不過這些數字是隨製法與產地而變的大致感覺，黑茶不是按氧化，而是按微生物發酵（後發酵）分類。同是烏龍，清香型氧化較低，也有東方美人這樣氧化較高的。"
     }
    ],
    "pt": [
@@ -11025,6 +11801,10 @@ window.TEAFaiCulture = [
     {
      "h": "قاعدة وقت النقع",
      "p": "ابدأ قصيرًا — فأي شاي يصبح مرًا وقاسيًا إذا نقع طويلًا. وللشايات التي تُحضَّر عدة مرات، تستخرج كل نقعة أقل من التي قبلها، فأطل الوقت قليلًا مع كل جولة، بحوالي عشر إلى عشرين ثانية. إذا بدا مذاق الكوب قويًا جدًا، قصّر الوقت؛ وإذا كان ضعيفًا جدًا، أطله، وستجد معيارك الخاص."
+    },
+    {
+     "h": "كمية الأوراق",
+     "p": "كمية الأوراق مهمة بقدر الحرارة والوقت. أساس شائع هو 2-3 g لكل 200 ml من الماء؛ كيس شاي واحد نحو 2 g. لنقعات الغونغفو القصيرة المتكررة، يمكن أن ترتفع الأوراق إلى نحو 5 g لكل 100 ml. إذا بدا الشاي ضعيفًا، فإن إضافة قليل من الأوراق تعمقه غالبًا بمرارة إضافية أقل من النقع الأطول."
     }
    ],
    "de": [
@@ -11043,6 +11823,10 @@ window.TEAFaiCulture = [
     {
      "h": "Die Regel für die Ziehzeit",
      "p": "Fangen Sie kurz an — jeder Tee wird bitter und hart, wenn er zu lange zieht. Bei Tees, die mehrmals aufgegossen werden, löst jeder Aufguss weniger heraus als der vorherige, also verlängern Sie die Zeit mit jeder Runde ein wenig, um etwa zehn bis zwanzig Sekunden. Schmeckt eine Tasse zu stark, verkürzen Sie die Zeit; zu schwach, verlängern Sie sie — so finden Sie Ihren eigenen Maßstab."
+    },
+    {
+     "h": "Wie viel Blatt",
+     "p": "Die Blattmenge zählt ebenso wie Temperatur und Zeit. Eine übliche Basis sind 2-3 g pro 200 ml Wasser; ein Teebeutel ist ungefähr 2 g. Für kurze, wiederholte Gongfu-Aufgüsse kann das Blatt auf etwa 5 g pro 100 ml steigen. Wenn ein Tee schwach schmeckt, vertieft etwas mehr Blatt ihn oft mit weniger zusätzlicher Bitterkeit als längeres Ziehen."
     }
    ],
    "en": [
@@ -11083,6 +11867,10 @@ window.TEAFaiCulture = [
     {
      "h": "La regla para el tiempo de infusión",
      "p": "Empieza con tiempos cortos: cualquier té se vuelve amargo y áspero si reposa demasiado. En los tés que se preparan varias veces, cada infusión extrae menos que la anterior, así que alarga el tiempo un poco en cada ronda, unos diez a veinte segundos. Si una taza sabe demasiado fuerte, acorta el tiempo; si sabe demasiado débil, alárgalo, y encontrarás tu propio estándar."
+    },
+    {
+     "h": "Cuánta hoja",
+     "p": "La cantidad de hoja importa tanto como la temperatura y el tiempo. Una base común es 2-3 g por 200 ml de agua; una bolsita de té es aproximadamente 2 g. Para infusiones gongfu cortas y repetidas, la hoja puede subir a unos 5 g por 100 ml. Si un té sabe flojo, añadir un poco más de hoja a menudo lo profundiza con menos amargor extra que infusionar más tiempo."
     }
    ],
    "fr": [
@@ -11101,6 +11889,10 @@ window.TEAFaiCulture = [
     {
      "h": "La règle du temps d'infusion",
      "p": "Commencez court — tout thé devient amer et âpre s'il infuse trop longtemps. Pour les thés infusés plusieurs fois, chaque infusion extrait moins que la précédente ; allongez donc un peu le temps à chaque tour, d'une dizaine à une vingtaine de secondes. Si une tasse a un goût trop fort, raccourcissez le temps ; trop faible, allongez-le, et vous trouverez votre propre repère."
+    },
+    {
+     "h": "Quelle quantité de feuilles",
+     "p": "La quantité de feuilles compte autant que la température et le temps. Une base courante est de 2-3 g pour 200 ml d'eau ; un sachet de thé fait environ 2 g. Pour des infusions gongfu courtes et répétées, les feuilles peuvent monter à environ 5 g pour 100 ml. Si un thé semble faible, ajouter un peu plus de feuilles l'approfondit souvent avec moins d'amertume supplémentaire qu'une infusion plus longue."
     }
    ],
    "hi": [
@@ -11119,6 +11911,10 @@ window.TEAFaiCulture = [
     {
      "h": "भिगोने के समय का नियम",
      "p": "छोटे समय से शुरू करें — कोई भी चाय अगर बहुत देर तक भीगे तो कड़वी और तीखी हो जाती है। कई बार बनाई जाने वाली चायों के लिए, हर काढ़ा पिछले से कम निकालता है, इसलिए हर चक्कर में समय को थोड़ा बढ़ाएँ, लगभग दस से बीस सेकंड। अगर कप बहुत गाढ़ा लगे, तो समय घटाएँ; बहुत हल्का लगे, तो बढ़ाएँ, और आप अपना मानक खोज लेंगे।"
+    },
+    {
+     "h": "कितनी पत्ती",
+     "p": "पत्ती की मात्रा तापमान और समय जितनी ही मायने रखती है। आम आधार प्रति 200 ml पानी 2-3 g है; एक चाय बैग लगभग 2 g होता है। छोटे, दोहराए गोंगफू काढ़ों के लिए पत्ती प्रति 100 ml लगभग 5 g तक बढ़ सकती है। अगर चाय कमज़ोर लगे, तो थोड़ी और पत्ती जोड़ना अक्सर उसे लंबे समय तक भिगोने की तुलना में कम अतिरिक्त कड़वाहट के साथ गहरा करता है।"
     }
    ],
    "ind": [
@@ -11137,6 +11933,10 @@ window.TEAFaiCulture = [
     {
      "h": "Aturan waktu seduh",
      "p": "Mulailah singkat — teh apa pun menjadi pahit dan kasar jika diseduh terlalu lama. Untuk teh yang diseduh beberapa kali, setiap seduhan mengekstrak lebih sedikit dari yang sebelumnya, jadi perpanjang waktunya sedikit di setiap putaran, sekitar sepuluh hingga dua puluh detik. Jika secangkir terasa terlalu kuat, persingkat waktunya; terlalu lemah, perpanjang, dan Anda akan menemukan standar Anda sendiri."
+    },
+    {
+     "h": "Berapa banyak daun",
+     "p": "Jumlah daun sama penting dengan suhu dan waktu. Dasar umum adalah 2-3 g per 200 ml air; satu kantong teh kira-kira 2 g. Untuk seduhan gongfu pendek berulang, daun bisa naik ke sekitar 5 g per 100 ml. Jika teh terasa lemah, menambah sedikit lagi daun sering memperdalamnya dengan lebih sedikit pahit tambahan daripada menyeduh lebih lama."
     }
    ],
    "it": [
@@ -11177,6 +11977,10 @@ window.TEAFaiCulture = [
     {
      "h": "抽出時間の原則",
      "p": "抽出時間は短めから始めるのが安全です。長く淹れすぎればどんなお茶も渋く苦くなります。何煎も淹れるお茶は、回を重ねるごとに成分が薄くなるので、一煎ごとに時間を少しずつ（10〜20秒ほど）延ばすのが原則です。濃ければ短く、薄ければ長く、と調整しながら自分の基準を見つけてください。"
+    },
+    {
+     "h": "茶葉の量の基準",
+     "p": "温度と時間と同じくらい茶葉の量も重要です。一般的な基準は湯200mlに茶葉2~3g、ティーバッグ1個がおおよそ2g前後です。功夫茶のように短く何度も淹れるときは湯100mlに5g前後まで増やします。味が薄いときは時間を延ばすより茶葉を少し多めに入れる方が、渋みをあまり増やさずに濃くなることが多いです。"
     }
    ],
    "ko": [
@@ -11217,6 +12021,10 @@ window.TEAFaiCulture = [
     {
      "h": "Peraturan untuk masa peresapan",
      "p": "Mulakan pendek — mana-mana teh menjadi pahit dan kasar jika direndam terlalu lama. Untuk teh yang dibancuh beberapa kali, setiap bancuhan mengekstrak kurang daripada yang sebelumnya, jadi panjangkan masa sedikit setiap pusingan, kira-kira sepuluh hingga dua puluh saat. Jika cawan berasa terlalu kuat, pendekkan masa; terlalu lemah, panjangkannya, dan anda akan menemui piawai anda sendiri."
+    },
+    {
+     "h": "Berapa banyak daun",
+     "p": "Jumlah daun sama penting dengan suhu dan masa. Asas biasa ialah 2-3 g setiap 200 ml air; satu uncang teh kira-kira 2 g. Untuk rendaman gongfu pendek berulang, daun boleh naik kepada kira-kira 5 g setiap 100 ml. Jika teh rasa lemah, menambah sedikit lagi daun selalunya memperdalamnya dengan kurang kepahitan tambahan berbanding merendam lebih lama."
     }
    ],
    "ne": [
@@ -11253,6 +12061,10 @@ window.TEAFaiCulture = [
     {
      "h": "Правило времени настаивания",
      "p": "Начинайте с короткого времени — любой чай становится горьким и резким, если настаивается слишком долго. Для чаёв, завариваемых несколько раз, каждое настаивание извлекает меньше, чем предыдущее, поэтому немного увеличивайте время с каждым раундом, примерно на десять–двадцать секунд. Если чашка на вкус слишком крепкая, сократите время; слишком слабая — увеличьте, и вы найдёте свой собственный стандарт."
+    },
+    {
+     "h": "Сколько листа",
+     "p": "Количество листа важно так же, как температура и время. Обычная основа — 2-3 г на 200 мл воды; один чайный пакетик — примерно 2 г. Для коротких повторных проливов гунфу лист может подняться примерно до 5 г на 100 мл. Если чай кажется слабым, добавление ещё немного листа часто углубляет его с меньшей дополнительной горечью, чем более долгое настаивание."
     }
    ],
    "si": [
@@ -11289,6 +12101,10 @@ window.TEAFaiCulture = [
     {
      "h": "กฎของเวลาแช่",
      "p": "เริ่มจากเวลาสั้น ๆ ก่อน — ชาทุกชนิดจะขมและฝาดหากแช่นานเกินไป สำหรับชาที่ชงหลายครั้ง แต่ละน้ำจะสกัดสารออกมาได้น้อยกว่าน้ำก่อนหน้า จึงค่อย ๆ เพิ่มเวลาในแต่ละรอบประมาณสิบถึงยี่สิบวินาที หากชาถ้วยหนึ่งรสเข้มเกินไป ให้ลดเวลา ถ้าอ่อนเกินไป ให้เพิ่มเวลา แล้วคุณจะเจอมาตรฐานของตัวเอง"
+    },
+    {
+     "h": "ใบชาเท่าไร",
+     "p": "ปริมาณใบสำคัญพอ ๆ กับอุณหภูมิและเวลา ฐานทั่วไปคือ 2-3 g ต่อน้ำ 200 ml ถุงชาหนึ่งใบประมาณ 2 g สำหรับการแช่กงฟูสั้นซ้ำ ๆ ใบอาจขึ้นถึงประมาณ 5 g ต่อ 100 ml ถ้าชารสอ่อน การเพิ่มใบอีกเล็กน้อยมักทำให้ลึกขึ้นด้วยความขมเพิ่มน้อยกว่าการแช่นานกว่า"
     }
    ],
    "tur": [
@@ -11307,6 +12123,10 @@ window.TEAFaiCulture = [
     {
      "h": "Demleme süresinin kuralı",
      "p": "Kısa başlayın — her çay, çok uzun demlenirse acı ve sert olur. Birkaç kez demlenen çaylarda her dem bir öncekinden daha az öz çıkarır; bu yüzden süreyi her turda biraz, yaklaşık on ila yirmi saniye uzatın. Bir fincan çok koyu gelirse süreyi kısaltın; zayıf gelirse uzatın — kendi ölçünüzü bulursunuz."
+    },
+    {
+     "h": "Ne kadar yaprak",
+     "p": "Yaprak miktarı sıcaklık ve zaman kadar önemlidir. Yaygın bir temel 200 ml su başına 2-3 g'dır; bir çay poşeti yaklaşık 2 g'dır. Kısa, tekrarlanan gongfu demlemeleri için yaprak 100 ml başına yaklaşık 5 g'a çıkabilir. Bir çayın tadı zayıfsa, biraz daha yaprak eklemek onu daha uzun demlemekten daha az ek acılıkla derinleştirir çoğu zaman."
     }
    ],
    "vi": [
@@ -11325,6 +12145,10 @@ window.TEAFaiCulture = [
     {
      "h": "Quy tắc cho thời gian ngâm",
      "p": "Hãy bắt đầu ngắn — bất kỳ loại trà nào cũng trở nên đắng và gắt nếu ngâm quá lâu. Với trà pha nhiều lần, mỗi lần ngâm chiết xuất ít hơn lần trước, nên hãy kéo dài thời gian một chút sau mỗi lần, khoảng mười đến hai mươi giây. Nếu một chén có vị quá đậm, hãy rút ngắn thời gian; quá nhạt, hãy kéo dài ra, và bạn sẽ tìm được tiêu chuẩn của riêng mình."
+    },
+    {
+     "h": "Lượng lá bao nhiêu",
+     "p": "Lượng lá quan trọng như nhiệt độ và thời gian. Mốc phổ biến là 2-3 g cho 200 ml nước; một túi trà khoảng 2 g. Với những lần ngâm công phu ngắn lặp lại, lá có thể lên khoảng 5 g cho 100 ml. Nếu trà nhạt, thêm một ít lá thường làm sâu hơn với ít đắng thêm hơn là ngâm lâu hơn."
     }
    ],
    "yue": [
@@ -11343,6 +12167,10 @@ window.TEAFaiCulture = [
     {
      "h": "浸泡時間嘅原則",
      "p": "浸泡時間由短開始會安全啲，因為任何茶浸得太耐都會變得苦澀。沖好多次嘅茶，越沖到後面成分越淡，所以原則上每一泡都要將時間稍微延長少少（約10至20秒）。覺得濃就縮短，覺得淡就延長，慢慢搵到適合自己口味嘅基準。"
+    },
+    {
+     "h": "茶葉用量嘅基準",
+     "p": "茶葉用量同水溫、時間一樣重要。一般基準係200ml水用2~3g茶葉，一個茶包大約2g。好似功夫茶咁短時間多次沖泡，可以加到每100ml水5g左右。味道淡嗰陣，與其延長時間，不如落多少少茶葉，往往可以少啲增加澀感同時令茶更濃。"
     }
    ],
    "zh-CN": [
@@ -11361,6 +12189,10 @@ window.TEAFaiCulture = [
     {
      "h": "浸泡时间的原则",
      "p": "浸泡时间从短开始更安全，因为任何茶泡得太久都会变得苦涩。多次冲泡的茶，越往后成分越淡，所以原则上每一泡都要把时间稍微延长一些（约10～20秒）。觉得浓就缩短，觉得淡就延长，慢慢找到适合自己口味的基准。"
+    },
+    {
+     "h": "茶叶用量的基准",
+     "p": "茶叶用量和水温、时间同样重要。一般基准是200ml水用2~3g茶叶，一个茶包大约2g。像功夫茶那样短时间多次冲泡时，可增至每100ml水5g左右。味道淡时，与其延长时间，不如多放一点茶叶，往往能在少增涩感的同时让茶更浓。"
     }
    ],
    "zh-TW": [
@@ -11379,6 +12211,10 @@ window.TEAFaiCulture = [
     {
      "h": "浸泡時間的原則",
      "p": "浸泡時間從短開始更安全，因為任何茶泡得太久都會變得苦澀。多次沖泡的茶，越往後成分越淡，所以原則上每一泡都要把時間稍微延長一些（約10～20秒）。覺得濃就縮短，覺得淡就延長，慢慢找到適合自己口味的基準。"
+    },
+    {
+     "h": "茶葉用量的基準",
+     "p": "茶葉用量和水溫、時間同樣重要。一般基準是200ml水用2~3g茶葉，一個茶包大約2g。像功夫茶那樣短時間多次沖泡時，可增至每100ml水5g左右。味道淡時，與其延長時間，不如多放一點茶葉，往往能在少增澀感的同時讓茶更濃。"
     }
    ],
    "pt": [
@@ -11742,6 +12578,10 @@ window.TEAFaiCulture = [
     {
      "h": "أسطورة النقعة الأولى",
      "p": "الادعاء بأن التخلص من النقعة الأولى يزيل معظم الكافيين مبالغة. فالكافيين لا يزول بشطفة واحدة؛ بل يستمر في الذوبان عبر نقعات كثيرة. وشطف الأوراق يتعلق أساسًا بغسل الغبار وإيقاظ الأوراق — وليس طريقة موثوقة لنزع الكافيين من شايك."
+    },
+    {
+     "h": "الكافيين بالأرقام",
+     "p": "يختلف الكافيين كثيرًا حسب الشاي والتحضير، لكن النطاقات المستشهد بها عادة هي نحو 40-70 mg لكوب 240 ml من الشاي الأسود، و20-45 mg للشاي الأخضر، و80-120 mg للقهوة. يمكن أن يصل الماتشا إلى نحو 60-70 mg للوعاء لأن الورقة كلها تُستهلك. اعتبر هذه مقارنات نسبية، لا قيمًا مطلقة، لأن التحضير والاستجابة الفردية يختلفان."
     }
    ],
    "de": [
@@ -11764,6 +12604,10 @@ window.TEAFaiCulture = [
     {
      "h": "Der Mythos vom ersten Aufguss",
      "p": "Die Behauptung, das Wegschütten des ersten Aufgusses entferne den größten Teil des Koffeins, ist übertrieben. Koffein wäscht sich nicht in einem einzigen Spülgang heraus; es löst sich über viele Aufgüsse hinweg weiter. Das Spülen der Blätter dient vor allem dazu, Staub abzuwaschen und die Blätter aufzuwecken — kein verlässlicher Weg, den Tee zu entkoffeinieren."
+    },
+    {
+     "h": "Koffein in Zahlen",
+     "p": "Koffein variiert stark je nach Tee und Aufguss, aber oft zitierte Bereiche sind etwa 40-70 mg für eine 240-ml-Tasse Schwarztee, 20-45 mg für Grüntee und 80-120 mg für Kaffee. Matcha kann etwa 60-70 mg pro Schale erreichen, weil das ganze Blatt verzehrt wird. Betrachten Sie diese als relative Vergleiche, nicht als absolute Werte, da Aufguss und individuelle Reaktion variieren."
     }
    ],
    "en": [
@@ -11812,6 +12656,10 @@ window.TEAFaiCulture = [
     {
      "h": "El mito de la primera infusión",
      "p": "La afirmación de que desechar la primera infusión elimina la mayor parte de la cafeína es una exageración. La cafeína no se va con un solo enjuague; sigue disolviéndose a lo largo de muchas infusiones. Enjuagar las hojas sirve principalmente para quitar el polvo y despertar las hojas, no como una forma confiable de descafeinar tu té."
+    },
+    {
+     "h": "La cafeína en números",
+     "p": "La cafeína varía mucho según el té y la preparación, pero los rangos citados habitualmente son unos 40-70 mg para una taza de 240 ml de té negro, 20-45 mg para el té verde y 80-120 mg para el café. El matcha puede llegar a unos 60-70 mg por cuenco porque se consume la hoja entera. Trata estas cifras como comparaciones relativas, no valores absolutos, ya que la preparación y la respuesta individual varían."
     }
    ],
    "fr": [
@@ -11834,6 +12682,10 @@ window.TEAFaiCulture = [
     {
      "h": "Le mythe de la première infusion",
      "p": "L'affirmation selon laquelle jeter la première infusion élimine la majeure partie de la caféine est exagérée. La caféine ne part pas en un seul rinçage ; elle continue de se dissoudre au fil de nombreuses infusions. Rincer les feuilles sert surtout à enlever la poussière et à réveiller les feuilles — ce n'est pas un moyen fiable de décaféiner son thé."
+    },
+    {
+     "h": "La caféine en chiffres",
+     "p": "La caféine varie beaucoup selon le thé et l'infusion, mais les fourchettes souvent citées sont environ 40-70 mg pour une tasse de 240 ml de thé noir, 20-45 mg pour le thé vert et 80-120 mg pour le café. Le matcha peut atteindre environ 60-70 mg par bol parce que la feuille entière est consommée. Considérez ces chiffres comme des comparaisons relatives, non des valeurs absolues, car l'infusion et la réaction individuelle varient."
     }
    ],
    "hi": [
@@ -11856,6 +12708,10 @@ window.TEAFaiCulture = [
     {
      "h": "पहले काढ़े का मिथक",
      "p": "यह दावा कि पहला काढ़ा फेंक देने से अधिकांश कैफ़ीन निकल जाता है, एक अतिशयोक्ति है। कैफ़ीन एक बार धोने से नहीं निकलता; यह कई काढ़ों में घुलता रहता है। पत्तियों को धोना मुख्य रूप से धूल साफ़ करने और पत्तियों को जगाने के लिए होता है — यह आपकी चाय से कैफ़ीन हटाने का विश्वसनीय तरीका नहीं है।"
+    },
+    {
+     "h": "संख्याओं में कैफीन",
+     "p": "कैफीन चाय और बनाने के अनुसार बहुत बदलता है, लेकिन आम तौर पर उद्धृत सीमाएँ 240 ml काली चाय के कप के लिए लगभग 40-70 mg, हरी चाय के लिए 20-45 mg, और कॉफी के लिए 80-120 mg हैं। माचा प्रति कटोरा लगभग 60-70 mg तक पहुँच सकती है क्योंकि पूरी पत्ती खाई जाती है। इन्हें सापेक्ष तुलना समझें, निरपेक्ष मान नहीं, क्योंकि बनाना और व्यक्तिगत प्रतिक्रिया बदलती है।"
     }
    ],
    "ind": [
@@ -11878,6 +12734,10 @@ window.TEAFaiCulture = [
     {
      "h": "Mitos seduhan pertama",
      "p": "Klaim bahwa membuang seduhan pertama menghilangkan sebagian besar kafein adalah berlebihan. Kafein tidak hilang dalam satu kali bilasan; ia terus larut di banyak seduhan. Membilas daun terutama adalah tentang membersihkan debu dan membangunkan daun — bukan cara yang andal untuk menghilangkan kafein dari teh Anda."
+    },
+    {
+     "h": "Kafein dalam angka",
+     "p": "Kafein sangat bervariasi menurut teh dan penyeduhan, tetapi kisaran yang biasa dikutip adalah sekitar 40-70 mg untuk secangkir 240 ml teh hitam, 20-45 mg untuk teh hijau, dan 80-120 mg untuk kopi. Matcha bisa mencapai sekitar 60-70 mg semangkuk karena seluruh daun dikonsumsi. Anggap ini perbandingan relatif, bukan nilai mutlak, karena penyeduhan dan respons individu bervariasi."
     }
    ],
    "it": [
@@ -11926,6 +12786,10 @@ window.TEAFaiCulture = [
     {
      "h": "一煎目にまつわる誤解",
      "p": "「一煎目を捨てればカフェインの大半が消える」という話は誇張です。カフェインは一煎だけでは抜けきらず、何煎にもわたって溶け出し続けます。一煎目を捨てる洗茶は、ほこりを洗い流し茶葉を目覚めさせる意味合いが大きく、カフェインを取り除く確実な方法ではありません。"
+    },
+    {
+     "h": "数字で見るカフェイン",
+     "p": "カフェインは茶の種類と淹れ方で大きく異なりますが、おおよそ紅茶一杯（240ml）に40~70mg、緑茶に20~45mg、コーヒー一杯に80~120mgほどと引用されることが多いです。抹茶は茶葉をまるごと食べるため一服に60~70mg前後で、コーヒーに近づくこともあります。個人差と淹れる条件が大きいので、絶対値として受け取るより相対比較として見る方がよいです。"
     }
    ],
    "ko": [
@@ -11974,6 +12838,10 @@ window.TEAFaiCulture = [
     {
      "h": "Mitos bancuhan pertama",
      "p": "Dakwaan bahawa membuang bancuhan pertama menyingkirkan kebanyakan kafein adalah berlebihan. Kafein tidak hilang dalam satu bilasan; ia terus larut merentasi banyak bancuhan. Membilas daun adalah terutamanya untuk membasuh habuk dan mengejutkan daun — bukan cara yang boleh dipercayai untuk menyahkafein teh anda."
+    },
+    {
+     "h": "Kafein dalam angka",
+     "p": "Kafein sangat berbeza mengikut teh dan pembancuhan, tetapi julat yang biasa dipetik ialah kira-kira 40-70 mg untuk secawan 240 ml teh hitam, 20-45 mg untuk teh hijau, dan 80-120 mg untuk kopi. Matcha boleh mencapai kira-kira 60-70 mg semangkuk kerana seluruh daun dimakan. Anggap ini perbandingan relatif, bukan nilai mutlak, kerana pembancuhan dan tindak balas individu berbeza."
     }
    ],
    "ne": [
@@ -12018,6 +12886,10 @@ window.TEAFaiCulture = [
     {
      "h": "Миф о первом проливе",
      "p": "Утверждение, что отказ от первого пролива удаляет большую часть кофеина, — преувеличение. Кофеин не вымывается за одно ополаскивание; он продолжает растворяться во многих проливах. Ополаскивание листьев в основном нужно для смывания пыли и пробуждения листьев — это не надёжный способ декофеинизировать чай."
+    },
+    {
+     "h": "Кофеин в цифрах",
+     "p": "Кофеин сильно различается по чаю и завариванию, но часто цитируемые диапазоны — около 40-70 мг для чашки чёрного чая 240 мл, 20-45 мг для зелёного чая и 80-120 мг для кофе. Маття может достигать примерно 60-70 мг на чашу, потому что съедается весь лист. Считайте это относительными сравнениями, а не абсолютными значениями, поскольку заваривание и индивидуальная реакция различаются."
     }
    ],
    "si": [
@@ -12062,6 +12934,10 @@ window.TEAFaiCulture = [
     {
      "h": "ความเข้าใจผิดเกี่ยวกับการชงน้ำแรก",
      "p": "คำกล่าวที่ว่าการเทน้ำแรกทิ้งจะกำจัดคาเฟอีนออกไปเกือบทั้งหมดนั้นเป็นการพูดเกินจริง คาเฟอีนไม่ได้ถูกชะออกในการล้างเพียงครั้งเดียว แต่จะค่อย ๆ ละลายออกมาตลอดการชงหลายน้ำ การล้างใบชามีจุดประสงค์หลักเพื่อชะฝุ่นออกและปลุกใบชาให้ตื่น — ไม่ใช่วิธีลดคาเฟอีนที่เชื่อถือได้"
+    },
+    {
+     "h": "คาเฟอีนในตัวเลข",
+     "p": "คาเฟอีนต่างกันมากตามชาและการชง แต่ช่วงที่อ้างกันทั่วไปคือประมาณ 40-70 mg สำหรับชาดำถ้วย 240 ml 20-45 mg สำหรับชาเขียว และ 80-120 mg สำหรับกาแฟ มัทฉะอาจถึงประมาณ 60-70 mg ต่อถ้วยเพราะกินใบทั้งหมด ถือสิ่งเหล่านี้เป็นการเปรียบเทียบสัมพัทธ์ ไม่ใช่ค่าสัมบูรณ์ เพราะการชงและการตอบสนองส่วนบุคคลต่างกัน"
     }
    ],
    "tur": [
@@ -12084,6 +12960,10 @@ window.TEAFaiCulture = [
     {
      "h": "İlk dem efsanesi",
      "p": "İlk demi dökmenin kafeinin çoğunu uzaklaştırdığı iddiası bir abartıdır. Kafein tek bir durulamayla yıkanıp gitmez; birçok dem boyunca çözünmeye devam eder. Yaprakları durulamak esas olarak tozu yıkamak ve yaprakları uyandırmak içindir — çayınızı kafeinsizleştirmenin güvenilir bir yolu değildir."
+    },
+    {
+     "h": "Sayılarla kafein",
+     "p": "Kafein çaya ve demlemeye göre çok değişir, ama yaygın aktarılan aralıklar 240 ml siyah çay fincanı için yaklaşık 40-70 mg, yeşil çay için 20-45 mg ve kahve için 80-120 mg'dır. Matcha kâse başına yaklaşık 60-70 mg'a ulaşabilir çünkü bütün yaprak tüketilir. Bunları mutlak değerler değil göreli karşılaştırmalar olarak görün, çünkü demleme ve bireysel tepki değişir."
     }
    ],
    "vi": [
@@ -12106,6 +12986,10 @@ window.TEAFaiCulture = [
     {
      "h": "Hiểu lầm về lần ngâm đầu tiên",
      "p": "Tuyên bố rằng bỏ lần ngâm đầu tiên sẽ loại bỏ phần lớn caffeine là một sự phóng đại. Caffeine không bị rửa trôi trong một lần tráng; nó tiếp tục hòa tan qua nhiều lần ngâm. Tráng lá chủ yếu là để rửa bụi và đánh thức lá trà — không phải là cách đáng tin cậy để khử caffeine trong trà của bạn."
+    },
+    {
+     "h": "Caffeine qua những con số",
+     "p": "Caffeine thay đổi nhiều theo trà và cách pha, nhưng khoảng thường được trích là khoảng 40-70 mg cho tách trà đen 240 ml, 20-45 mg cho trà xanh và 80-120 mg cho cà phê. Matcha có thể đạt khoảng 60-70 mg mỗi bát vì ăn toàn bộ lá. Hãy coi đây là so sánh tương đối, không phải giá trị tuyệt đối, vì cách pha và phản ứng cá nhân khác nhau."
     }
    ],
    "yue": [
@@ -12128,6 +13012,10 @@ window.TEAFaiCulture = [
     {
      "h": "關於第一泡嘅誤解",
      "p": "「倒咗第一泡，咖啡因就去掉大半」呢種講法係誇張嘅。咖啡因唔會喺一泡之內就洗走，而係會喺多次沖泡之中持續溶出。倒走第一泡嘅「洗茶」，意義更多在於洗走灰塵、喚醒茶葉，並唔係可靠嘅去咖啡因方法。"
+    },
+    {
+     "h": "用數字睇咖啡因",
+     "p": "咖啡因因茶種同沖泡方式差異好大，不過成日引用嘅大致範圍係：一杯紅茶（240ml）40~70mg，綠茶20~45mg，一杯咖啡80~120mg。抹茶因為連茶葉一齊食，一碗約60~70mg，可以接近咖啡。個人差異同沖泡條件影響好大，與其當絕對數值，不如用作相對比較。"
     }
    ],
    "zh-CN": [
@@ -12150,6 +13038,10 @@ window.TEAFaiCulture = [
     {
      "h": "关于第一泡的误解",
      "p": "“把第一泡倒掉，咖啡因就去掉大半了”这种说法是夸张的。咖啡因不会在一泡之内就洗掉，而是会在多次冲泡中持续溶出。倒掉第一泡的“洗茶”，意义更多在于洗去灰尘、唤醒茶叶，并不是可靠的去咖啡因方法。"
+    },
+    {
+     "h": "用数字看咖啡因",
+     "p": "咖啡因因茶种与冲泡方式差异很大，但常被引用的大致范围是：一杯红茶（240ml）40~70mg，绿茶20~45mg，一杯咖啡80~120mg。抹茶因为连茶叶一起吃下，一碗约60~70mg，可以接近咖啡。个体差异与冲泡条件影响很大，与其当作绝对数值，不如用作相对比较。"
     }
    ],
    "zh-TW": [
@@ -12172,6 +13064,10 @@ window.TEAFaiCulture = [
     {
      "h": "關於第一泡的誤解",
      "p": "「把第一泡倒掉，咖啡因就去掉大半了」這種說法是誇張的。咖啡因不會在一泡之內就洗掉，而是會在多次沖泡中持續溶出。倒掉第一泡的「洗茶」，意義更多在於洗去灰塵、喚醒茶葉，並不是可靠的去咖啡因方法。"
+    },
+    {
+     "h": "用數字看咖啡因",
+     "p": "咖啡因因茶種與沖泡方式差異很大，但常被引用的大致範圍是：一杯紅茶（240ml）40~70mg，綠茶20~45mg，一杯咖啡80~120mg。抹茶因為連茶葉一起吃下，一碗約60~70mg，可以接近咖啡。個體差異與沖泡條件影響很大，與其當作絕對數值，不如用作相對比較。"
     }
    ],
    "pt": [
@@ -12581,6 +13477,10 @@ window.TEAFaiCulture = [
     {
      "h": "كم يبقى كل نوع",
      "p": "يتغير الشاي الأخضر بسرعة، لذا من الأفضل إنهاؤه خلال بضعة أشهر من الفتح؛ أما الشاي الأسود فأصلب ويبقى جيدًا لسنة أو سنتين. وتُخزن الأولونغات المحمصة أكثر لمدة أطول من الأكثر خضرة. والشايات الداكنة مثل البوير هي الاستثناء: يُستمتع بها لكيفية تغيرها عبر السنين في درجة حرارة الغرفة مع بعض تدفق الهواء، لذا تهم التهوية أكثر من الإغلاق المحكم."
+    },
+    {
+     "h": "إحساس الرطوبة والحرارة",
+     "p": "يبقى الشاي أفضل في ظروف جافة، تقريبًا تحت 50 % رطوبة، والشاي الأخضر أو الماتشا المفتوح يُنهى أفضل خلال شهر أو شهرين. غالبًا ما يُبرد الماتشا بعد الفتح، لكن دع العلبة تصل إلى حرارة الغرفة قبل الفتح لتجنب التكثيف. الشاي المعد للتعتيق، مثل البوير، يُحفظ بعيدًا عن الروائح دون إغلاق تدفق الهواء تمامًا."
     }
    ],
    "de": [
@@ -12599,6 +13499,10 @@ window.TEAFaiCulture = [
     {
      "h": "Wie lange sich jede Sorte hält",
      "p": "Grüner Tee verändert sich schnell und sollte am besten innerhalb weniger Monate nach dem Öffnen verbraucht werden; schwarzer Tee ist robuster und hält sich gut ein bis zwei Jahre. Stärker geröstete Oolongs lagern länger als grünere. Dunkle Tees wie Pu'er sind die Ausnahme: Man genießt sie dafür, wie sie sich über die Jahre bei Raumtemperatur mit etwas Luftbewegung verändern, sodass Belüftung wichtiger ist als eine luftdichte Versiegelung."
+    },
+    {
+     "h": "Gefühl für Feuchtigkeit und Temperatur",
+     "p": "Tee hält sich am besten trocken, ungefähr unter 50 % Luftfeuchtigkeit, und geöffneter Grüntee oder Matcha sollte am besten innerhalb von ein oder zwei Monaten aufgebraucht werden. Matcha wird nach dem Öffnen oft gekühlt, aber lassen Sie die Dose vor dem Öffnen Raumtemperatur erreichen, um Kondensation zu vermeiden. Tees, die reifen sollen, wie Pu-erh, werden fern von Gerüchen gelagert, ohne den Luftstrom vollständig abzuschließen."
     }
    ],
    "en": [
@@ -12639,6 +13543,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cuánto dura cada tipo",
      "p": "El té verde cambia rápidamente, así que es mejor terminarlo dentro de unos pocos meses después de abrirlo; el té negro es más resistente y se conserva bien durante uno o dos años. Los oolong más tostados duran más que los más verdes. Los tés oscuros como el pu'er son la excepción: se disfrutan por cómo cambian con los años a temperatura ambiente y con algo de flujo de aire, así que la ventilación importa más que un sello hermético."
+    },
+    {
+     "h": "Sensación de humedad y temperatura",
+     "p": "El té se conserva mejor en condiciones secas, aproximadamente por debajo del 50 % de humedad, y el té verde o matcha abierto conviene terminarlo en un mes o dos. El matcha suele refrigerarse tras abrirlo, pero deja que la lata llegue a temperatura ambiente antes de abrirla para evitar la condensación. Los tés pensados para envejecer, como el pu-erh, se guardan lejos de olores sin sellar por completo el flujo de aire."
     }
    ],
    "fr": [
@@ -12657,6 +13565,10 @@ window.TEAFaiCulture = [
     {
      "h": "Combien de temps chaque type se conserve",
      "p": "Le thé vert change vite, il vaut donc mieux le finir dans les quelques mois suivant l'ouverture ; le thé noir est plus robuste et se conserve bien un an ou deux. Les oolongs plus torréfiés se conservent plus longtemps que les plus verts. Les thés sombres comme le pu'er sont l'exception : on les apprécie pour la façon dont ils évoluent au fil des années à température ambiante avec un peu de circulation d'air, si bien que la ventilation compte plus qu'une fermeture hermétique."
+    },
+    {
+     "h": "Sens de l'humidité et de la température",
+     "p": "Le thé se conserve le mieux au sec, environ en dessous de 50 % d'humidité, et le thé vert ou le matcha ouvert se termine de préférence en un mois ou deux. Le matcha est souvent réfrigéré après ouverture, mais laissez la boîte revenir à température ambiante avant d'ouvrir pour éviter la condensation. Les thés destinés à vieillir, comme le pu-erh, se conservent loin des odeurs sans bloquer complètement la circulation de l'air."
     }
    ],
    "hi": [
@@ -12675,6 +13587,10 @@ window.TEAFaiCulture = [
     {
      "h": "हर प्रकार कितने समय तक रहता है",
      "p": "हरी चाय तेज़ी से बदलती है, इसलिए उसे खोलने के कुछ महीनों के भीतर खत्म करना सबसे अच्छा है; काली चाय मज़बूत होती है और एक-दो साल तक अच्छी रहती है। अधिक भूनी हुई ऊलोंग हरी ऊलोंगों से अधिक समय तक रहती हैं। पुएर जैसी गहरी चायें अपवाद हैं: उनका आनंद इस बात के लिए लिया जाता है कि वे कमरे के तापमान पर कुछ हवा के प्रवाह के साथ वर्षों में कैसे बदलती हैं, इसलिए वायुरोधी सील से अधिक वेंटिलेशन मायने रखता है।"
+    },
+    {
+     "h": "नमी और तापमान का बोध",
+     "p": "चाय सूखी परिस्थितियों में सबसे अच्छी रहती है, लगभग 50 % नमी से नीचे, और खुली हरी चाय या माचा एक या दो महीने में खत्म करना सबसे अच्छा है। माचा खुलने के बाद अक्सर फ्रिज में रखी जाती है, लेकिन संघनन से बचने के लिए खोलने से पहले डिब्बे को कमरे के तापमान पर आने दें। पू-एर जैसी पुरानी होने के लिए बनाई चाय, हवा का प्रवाह पूरी तरह बंद किए बिना गंधों से दूर रखी जाती है।"
     }
    ],
    "ind": [
@@ -12693,6 +13609,10 @@ window.TEAFaiCulture = [
     {
      "h": "Berapa lama setiap jenis bertahan",
      "p": "Teh hijau berubah dengan cepat, jadi sebaiknya dihabiskan dalam beberapa bulan setelah dibuka; teh hitam lebih kokoh dan bertahan dengan baik selama satu atau dua tahun. Oolong yang disangrai lebih kuat bertahan lebih lama daripada yang lebih hijau. Teh gelap seperti pu'er adalah pengecualian: ia dinikmati karena bagaimana ia berubah selama bertahun-tahun pada suhu ruangan dengan sedikit aliran udara, jadi ventilasi lebih penting daripada segel kedap udara."
+    },
+    {
+     "h": "Rasa kelembapan dan suhu",
+     "p": "Teh paling baik disimpan dalam kondisi kering, kira-kira di bawah 50 % kelembapan, dan teh hijau atau matcha yang dibuka paling baik dihabiskan dalam sebulan atau dua. Matcha sering didinginkan setelah dibuka, tetapi biarkan kaleng mencapai suhu ruang sebelum dibuka untuk menghindari kondensasi. Teh yang dimaksudkan untuk menua, seperti pu-erh, disimpan jauh dari bau tanpa menutup aliran udara sepenuhnya."
     }
    ],
    "it": [
@@ -12733,6 +13653,10 @@ window.TEAFaiCulture = [
     {
      "h": "種類ごとの保存期間の目安",
      "p": "緑茶は香りが変わりやすいので開封後は数か月以内に飲み切るのが理想で、紅茶は比較的長持ちし、1〜2年ほどは問題ありません。ウーロン茶は焙煎が強いほど長く保存できます。プーアル茶のような黒茶は例外で、風通しの良い常温で年月とともに味が変化していくのを楽しむお茶なので、密閉よりも適度な通気が大切です。"
+    },
+    {
+     "h": "湿度と温度の感覚",
+     "p": "茶の保存は湿度50%以下の乾燥した場所が無難で、開封した緑茶・抹茶は一、二か月以内に飲む方が香りを守ります。抹茶は開封後の冷蔵保存が一般的ですが、取り出すときは室温に置いて結露を避けてから開けないと湿気が入ります。プーアル茶のように熟成を狙う茶は、臭いのない空間で空気の流れを完全に遮らない保存法が使われます。"
     }
    ],
    "ko": [
@@ -12773,6 +13697,10 @@ window.TEAFaiCulture = [
     {
      "h": "Berapa lama setiap jenis boleh disimpan",
      "p": "Teh hijau berubah dengan cepat, jadi sebaiknya dihabiskan dalam masa beberapa bulan selepas dibuka; teh hitam lebih teguh dan kekal elok selama setahun atau dua. Oolong yang lebih dipanggang disimpan lebih lama daripada yang lebih hijau. Teh gelap seperti pu'er adalah pengecualian: ia dinikmati kerana cara ia berubah sepanjang tahun pada suhu bilik dengan sedikit aliran udara, jadi pengudaraan lebih penting daripada penutup kedap udara."
+    },
+    {
+     "h": "Rasa kelembapan dan suhu",
+     "p": "Teh paling baik disimpan dalam keadaan kering, kira-kira di bawah 50 % kelembapan, dan teh hijau atau matcha yang dibuka paling baik dihabiskan dalam sebulan atau dua. Matcha selalunya disejukkan selepas dibuka, tetapi biarkan tin mencapai suhu bilik sebelum dibuka untuk mengelakkan pemeluwapan. Teh yang dimaksudkan untuk menua, seperti pu-erh, disimpan jauh dari bau tanpa menutup aliran udara sepenuhnya."
     }
    ],
    "ne": [
@@ -12809,6 +13737,10 @@ window.TEAFaiCulture = [
     {
      "h": "Как долго хранится каждый вид",
      "p": "Зелёный чай меняется быстро, поэтому его лучше выпить в течение нескольких месяцев после открытия; чёрный чай более стойкий и хорошо хранится год или два. Более сильно обжаренные улуны хранятся дольше, чем более зелёные. Тёмные чаи, такие как пуэр, — исключение: ими наслаждаются за то, как они меняются с годами при комнатной температуре с некоторым притоком воздуха, поэтому вентиляция важнее герметичного уплотнения."
+    },
+    {
+     "h": "Ощущение влажности и температуры",
+     "p": "Чай лучше всего хранится в сухих условиях, примерно ниже 50 % влажности, а открытый зелёный чай или маття лучше закончить за месяц-два. Маття часто охлаждают после открытия, но дайте банке достичь комнатной температуры перед открытием, чтобы избежать конденсата. Чаи, предназначенные для выдержки, как пуэр, хранят вдали от запахов, не перекрывая полностью поток воздуха."
     }
    ],
    "si": [
@@ -12845,6 +13777,10 @@ window.TEAFaiCulture = [
     {
      "h": "ชาแต่ละประเภทเก็บได้นานแค่ไหน",
      "p": "ชาเขียวเปลี่ยนไปอย่างรวดเร็ว จึงควรดื่มให้หมดภายในไม่กี่เดือนหลังเปิด ส่วนชาแดงทนทานกว่าและเก็บได้ดีหนึ่งถึงสองปี อู่หลงที่ผ่านการคั่วมากกว่าเก็บได้นานกว่าอู่หลงที่เขียวกว่า ชาดำอย่างผู่เอ๋อร์เป็นข้อยกเว้น เพราะผู้คนเพลิดเพลินกับการเปลี่ยนแปลงของมันตลอดหลายปีที่อุณหภูมิห้องโดยมีอากาศถ่ายเทบ้าง การระบายอากาศจึงสำคัญกว่าการปิดผนึกสนิท"
+    },
+    {
+     "h": "ความรู้สึกความชื้นและอุณหภูมิ",
+     "p": "ชาเก็บดีที่สุดในสภาพแห้ง ประมาณต่ำกว่า 50 % ความชื้น และชาเขียวหรือมัทฉะที่เปิดแล้วดีที่สุดดื่มหมดในหนึ่งหรือสองเดือน มัทฉะมักแช่เย็นหลังเปิด แต่ปล่อยกระป๋องให้ถึงอุณหภูมิห้องก่อนเปิดเพื่อหลีกเลี่ยงการควบแน่น ชาที่ตั้งใจให้เก่า เช่นผู่เอ๋อร์ เก็บห่างกลิ่นโดยไม่ปิดการไหลของอากาศสนิท"
     }
    ],
    "tur": [
@@ -12863,6 +13799,10 @@ window.TEAFaiCulture = [
     {
      "h": "Her tür ne kadar dayanır",
      "p": "Yeşil çay çabuk değişir; bu yüzden açıldıktan sonra birkaç ay içinde bitirmek en iyisidir. Siyah çay (black) daha dayanıklıdır ve bir iki yıl iyi saklanır. Daha çok kavrulmuş oolonglar, daha yeşil olanlardan daha uzun dayanır. Pu'er gibi siyah çaylar (dark) istisnadır: oda sıcaklığında, biraz hava akışıyla yıllar içinde nasıl değiştiklerinin tadı çıkarılır; bu yüzden onlar için hava geçirmez bir mühürden çok havalandırma önemlidir."
+    },
+    {
+     "h": "Nem ve sıcaklık hissi",
+     "p": "Çay en iyi kuru koşullarda, yaklaşık %50 nemin altında saklanır ve açılmış yeşil çay veya matcha en iyi bir veya iki ay içinde bitirilir. Matcha açıldıktan sonra çoğu zaman buzdolabına konur, ama yoğuşmayı önlemek için açmadan önce kutunun oda sıcaklığına gelmesini bekleyin. Pu-erh gibi yaşlandırılması amaçlanan çaylar, hava akışını tamamen kapatmadan kokulardan uzakta saklanır."
     }
    ],
    "vi": [
@@ -12881,6 +13821,10 @@ window.TEAFaiCulture = [
     {
      "h": "Mỗi loại trà giữ được bao lâu",
      "p": "Trà xanh thay đổi nhanh, nên tốt nhất dùng hết trong vòng vài tháng sau khi mở; hồng trà bền hơn và giữ tốt trong một đến hai năm. Ô long rang đậm bảo quản lâu hơn loại xanh hơn. Hắc trà như phổ nhĩ là ngoại lệ: chúng được thưởng thức vì cách chúng thay đổi qua nhiều năm ở nhiệt độ phòng với một chút lưu thông không khí, nên thông gió quan trọng hơn đóng kín."
+    },
+    {
+     "h": "Cảm giác độ ẩm và nhiệt độ",
+     "p": "Trà giữ tốt nhất trong điều kiện khô, khoảng dưới 50 % độ ẩm, và trà xanh hay matcha đã mở tốt nhất dùng hết trong một hoặc hai tháng. Matcha thường để tủ lạnh sau khi mở, nhưng để hộp về nhiệt độ phòng trước khi mở để tránh ngưng tụ. Trà định để lão hóa, như phổ nhĩ, cất xa mùi mà không bịt hoàn toàn luồng không khí."
     }
    ],
    "yue": [
@@ -12899,6 +13843,10 @@ window.TEAFaiCulture = [
     {
      "h": "各類茶保存期限嘅感覺",
      "p": "綠茶香氣變化快，開封之後最好喺幾個月之內飲完；紅茶相對耐放，一至兩年一般都冇問題。烏龍茶焙火越重，越可以擺得耐。普洱等黑茶係例外，佢哋講究喺通風嘅室溫環境入面隨住歲月轉化風味，所以適當嘅通風比密封更加重要。"
+    },
+    {
+     "h": "濕度同溫度嘅感覺",
+     "p": "茶葉放喺濕度50%以下嘅乾燥處比較穩陣，開封後嘅綠茶、抹茶一兩個月內飲完更保到香氣。抹茶開封後通常冷藏，不過拎出嚟嗰陣要先放至室溫、避免結露先打開，免得受潮。好似普洱茶咁追求陳化嘅茶，就放喺冇異味嘅空間，唔好將空氣流動完全封死。"
     }
    ],
    "zh-CN": [
@@ -12917,6 +13865,10 @@ window.TEAFaiCulture = [
     {
      "h": "各类茶保存期限的感觉",
      "p": "绿茶香气变化快，开封后最好在几个月内喝完；红茶相对耐放，一到两年一般没有问题。乌龙茶焙火越重，越能久存。普洱等黑茶是例外，它们讲究在通风的常温环境里随岁月转化风味，因此适当的通风比密封更重要。"
+    },
+    {
+     "h": "湿度与温度的感觉",
+     "p": "茶叶放在湿度50%以下的干燥处比较稳妥，开封后的绿茶、抹茶在一两个月内喝完更能保住香气。抹茶开封后常冷藏保存，但取出时应先放至室温、避免结露再打开，以免受潮。像普洱茶这样追求陈化的茶，则放在无异味的空间，不把空气流动完全封死。"
     }
    ],
    "zh-TW": [
@@ -12935,6 +13887,10 @@ window.TEAFaiCulture = [
     {
      "h": "各類茶保存期限的感覺",
      "p": "綠茶香氣變化快，開封後最好在幾個月內喝完；紅茶相對耐放，一到兩年一般沒有問題。烏龍茶焙火越重，越能久存。普洱等黑茶是例外，它們講究在通風的常溫環境裡隨歲月轉化風味，因此適當的通風比密封更重要。"
+    },
+    {
+     "h": "濕度與溫度的感覺",
+     "p": "茶葉放在濕度50%以下的乾燥處比較穩妥，開封後的綠茶、抹茶在一兩個月內喝完更能保住香氣。抹茶開封後常冷藏保存，但取出時應先放至室溫、避免結露再打開，以免受潮。像普洱茶這樣追求陳化的茶，則放在無異味的空間，不把空氣流動完全封死。"
     }
    ],
    "pt": [
@@ -13294,6 +14250,10 @@ window.TEAFaiCulture = [
     {
      "h": "قبل أن ترمي الشاي القديم",
      "p": "الأوراق التي فقدت عطرها يمكن أن تستعيد عمقًا محمّصًا إذا سُخّنت بلطف في مقلاة جافة على نار هادئة — فشاي الهوجيتشا الياباني يُصنع تمامًا بهذه الطريقة، بتحميص السينتشا. يمكن شرب الأوراق المُحياة كما هي، أو نقعها بقوة للطهي، أو وضع الأوراق الجافة في أكياس قماش صغيرة لإزالة الروائح من خزانة الأحذية والثلاجة، كما يمكن نقعها في ماء الاستحمام. أما الشاي المتعفن فلا يُستخدم لأي غرض — ارمه مباشرة."
+    },
+    {
+     "h": "الحكم بالرائحة",
+     "p": "الرائحة تأتي قبل التاريخ. إذا كانت الأوراق الجافة ما تزال تشم كذاتها، دون نغمة عفن أو رطوبة، فإن تحضير كمية صغيرة يخبرك بالحالة. لكن الأوراق المتكتلة من الرطوبة أو التي تظهر عفنًا يجب رميها بغض النظر عن التاريخ. التواريخ المطبوعة تفترض تخزينًا صحيحًا، لذا يمكن للتخزين السيئ أن يفسد الشاي قبل تاريخه."
     }
    ],
    "de": [
@@ -13312,6 +14272,10 @@ window.TEAFaiCulture = [
     {
      "h": "Bevor Sie alten Tee wegwerfen",
      "p": "Blätter, die ihr Aroma verloren haben, können eine röstige Tiefe zurückgewinnen, wenn man sie in einer trockenen Pfanne sanft erwärmt — Japans Hōjicha wird genau so hergestellt, durch Rösten von Sencha. Die wiederbelebten Blätter kann man so trinken, wie sie sind, stark aufgebrüht zum Kochen verwenden oder trocken in kleine Stoffsäckchen füllen — als Geruchsneutralisierer für Schuhschränke und den Kühlschrank; man kann sie auch ins Badewasser geben. Aber Tee mit Schimmel sollte niemals für irgendetwas verwendet werden — werfen Sie ihn sofort weg."
+    },
+    {
+     "h": "Am Aroma urteilen",
+     "p": "Aroma kommt vor dem Datum. Wenn trockene Blätter noch nach sich selbst riechen, ohne schimmelige oder muffige Note, sagt Ihnen das Aufbrühen einer kleinen Menge den Zustand. Aber Blätter, die durch Feuchtigkeit verklumpt sind oder Schimmel zeigen, sollten unabhängig vom Datum weggeworfen werden. Aufgedruckte Daten setzen sachgemäße Lagerung voraus, daher kann schlechte Lagerung Tee vor seinem Datum verderben."
     }
    ],
    "en": [
@@ -13352,6 +14316,10 @@ window.TEAFaiCulture = [
     {
      "h": "Antes de tirar el té viejo",
      "p": "Las hojas que han perdido su aroma pueden recuperar un fondo tostado si las calientas suavemente en una sartén seca a fuego bajo: el hōjicha japonés se hace exactamente así, tostando sencha. Las hojas revividas se pueden tomar tal cual, infusionarlas fuertes para cocinar, o poner hojas secas en bolsitas de tela como desodorizante para el zapatero y la nevera; también puedes infusionarlas en el agua del baño. Pero el té con moho no debe usarse para nada: tíralo directamente."
+    },
+    {
+     "h": "Juzgar por el aroma",
+     "p": "El aroma va antes que la fecha. Si las hojas secas aún huelen a sí mismas, sin nota de moho ni de humedad, preparar una pequeña cantidad te dice su estado. Pero las hojas apelmazadas por la humedad o que muestran moho deben desecharse sin importar la fecha. Las fechas impresas suponen una conservación adecuada, así que una mala conservación puede estropear el té antes de su fecha."
     }
    ],
    "fr": [
@@ -13370,6 +14338,10 @@ window.TEAFaiCulture = [
     {
      "h": "Avant de jeter un vieux thé",
      "p": "Des feuilles qui ont perdu leur arôme peuvent retrouver une profondeur toastée si vous les chauffez doucement dans une poêle sèche à feu doux — le hōjicha japonais est fabriqué exactement ainsi, en torréfiant du sencha. Les feuilles ravivées peuvent se boire telles quelles, être infusées fortes pour la cuisine, ou, sèches, être mises dans de petits sachets en tissu comme désodorisant pour le meuble à chaussures et le réfrigérateur ; on peut aussi les infuser dans l'eau du bain. Mais un thé moisi ne doit servir à rien : jetez-le directement."
+    },
+    {
+     "h": "Juger à l'arôme",
+     "p": "L'arôme passe avant la date. Si les feuilles sèches sentent encore elles-mêmes, sans note de moisi ou de renfermé, en infuser une petite quantité vous dit leur état. Mais les feuilles agglomérées par l'humidité ou montrant de la moisissure doivent être jetées quelle que soit la date. Les dates imprimées supposent une conservation correcte, donc une mauvaise conservation peut gâter le thé avant sa date."
     }
    ],
    "hi": [
@@ -13388,6 +14360,10 @@ window.TEAFaiCulture = [
     {
      "h": "पुरानी चाय फेंकने से पहले",
      "p": "जिन पत्तियों की ख़ुशबू उड़ गई हो, उन्हें सूखे फ्राइंग पैन में धीमी आंच पर हल्का भूनने से भुनी हुई गहराई लौट आती है — जापान की होजिचा ठीक इसी तरह सेंचा को भूनकर बनाई जाती है। इन पत्तियों को ऐसे ही पिया जा सकता है, गाढ़ा बनाकर खाना पकाने में इस्तेमाल किया जा सकता है, या सूखी पत्तियाँ छोटे कपड़े के थैलों में भरकर जूतों की अलमारी और फ्रिज में दुर्गंध दूर करने के लिए रखी जा सकती हैं; नहाने के पानी में भी इन्हें भिगोया जा सकता है। लेकिन फफूंद लगी चाय किसी भी काम में न लें — उसे सीधे फेंक दें।"
+    },
+    {
+     "h": "सुगंध से निर्णय करना",
+     "p": "सुगंध तारीख से पहले आती है। अगर सूखी पत्तियाँ अभी भी खुद जैसी महकती हैं, बिना फफूँद या बासी नोट के, थोड़ी मात्रा बनाना आपको स्थिति बताता है। लेकिन नमी से चिपकी या फफूँद दिखाने वाली पत्तियाँ तारीख की परवाह किए बिना फेंक देनी चाहिए। छपी तारीखें उचित भंडारण मानती हैं, इसलिए खराब भंडारण चाय को उसकी तारीख से पहले खराब कर सकता है।"
     }
    ],
    "ind": [
@@ -13406,6 +14382,10 @@ window.TEAFaiCulture = [
     {
      "h": "Sebelum membuang teh lama",
      "p": "Daun teh yang aromanya sudah hilang bisa mendapatkan kembali rasa sangrai yang gurih jika dipanaskan perlahan di wajan kering dengan api kecil — hōjicha dari Jepang dibuat persis dengan cara ini, yaitu menyangrai sencha. Daun yang sudah disangrai bisa langsung diminum, diseduh pekat untuk memasak, atau daun keringnya dimasukkan ke kantong kain kecil sebagai penghilang bau di lemari sepatu dan kulkas; bisa juga direndam dalam air mandi. Namun teh yang berjamur jangan dipakai untuk apa pun — buang saja langsung."
+    },
+    {
+     "h": "Menilai dari aroma",
+     "p": "Aroma datang sebelum tanggal. Jika daun kering masih berbau seperti dirinya, tanpa nada berjamur atau apek, menyeduh sedikit memberi tahu Anda kondisinya. Tetapi daun yang menggumpal karena lembap atau menunjukkan jamur harus dibuang terlepas dari tanggal. Tanggal tercetak mengasumsikan penyimpanan yang benar, jadi penyimpanan buruk bisa merusak teh sebelum tanggalnya."
     }
    ],
    "it": [
@@ -13446,6 +14426,10 @@ window.TEAFaiCulture = [
     {
      "h": "古いお茶を捨てる前に",
      "p": "香りの抜けた茶葉は、フライパンで弱火で軽く炒ると香ばしさがよみがえります。日本のほうじ茶は、まさに煎茶を焙じて作るお茶です。炒った茶葉はそのまま飲んでもよく、濃く淹れて料理に使ったり、乾いた葉を小さな布袋に入れて靴箱や冷蔵庫の消臭剤にしたり、お風呂のお湯に淹れて入れたりと、暮らしの中で活用できます。ただし、カビの生えたお茶はどんな用途にも使わず、そのまま捨ててください。"
+    },
+    {
+     "h": "香りで判断する方法",
+     "p": "日付より香りが先です。乾いた茶葉から本来の香りがしてカビ臭さやむれた臭いがなければ、淹れて少量味わうことで状態を推し量れます。ただし湿気を吸って固まったりカビが見えたりすれば、日付にかかわらず捨てるのが安全です。食品表示の日付はメーカーの基準なので、保存状態が悪ければ日付内でも品質が落ちることがあります。"
     }
    ],
    "ko": [
@@ -13486,6 +14470,10 @@ window.TEAFaiCulture = [
     {
      "h": "Sebelum membuang teh lama",
      "p": "Daun teh yang telah hilang aromanya boleh mendapat semula rasa panggang yang harum jika dipanaskan perlahan-lahan dalam kuali kering atas api kecil — hōjicha Jepun dibuat tepat dengan cara ini, iaitu memanggang sencha. Daun yang dipanggang itu boleh terus diminum, dibancuh pekat untuk masakan, atau daun keringnya dimasukkan ke dalam uncang kain kecil sebagai penyahbau dalam almari kasut dan peti sejuk; ia juga boleh direndam dalam air mandian. Tetapi teh yang berkulat tidak boleh digunakan untuk apa-apa pun — buang sahaja terus."
+    },
+    {
+     "h": "Menilai melalui aroma",
+     "p": "Aroma datang sebelum tarikh. Jika daun kering masih berbau seperti dirinya, tanpa nota berkulat atau hapak, membancuh sedikit memberitahu anda keadaannya. Tetapi daun yang bergumpal kerana lembapan atau menunjukkan kulat harus dibuang tanpa mengira tarikh. Tarikh bercetak mengandaikan penyimpanan yang betul, jadi penyimpanan buruk boleh merosakkan teh sebelum tarikhnya."
     }
    ],
    "ru": [
@@ -13504,6 +14492,10 @@ window.TEAFaiCulture = [
     {
      "h": "Прежде чем выбросить старый чай",
      "p": "Листья, потерявшие аромат, могут вернуть поджаренную глубину, если осторожно прогреть их на сухой сковороде — японская ходзича делается именно так, путём обжаривания сэнтя. Ожившие листья можно пить как есть, заваривать крепко для готовки или класть сухими в маленькие тканевые мешочки как дезодорант для обувных шкафов и холодильника; их также можно заваривать в воду для ванны. Но чай с плесенью никогда не следует использовать ни для чего — выбрасывайте его сразу."
+    },
+    {
+     "h": "Судить по аромату",
+     "p": "Аромат важнее даты. Если сухие листья всё ещё пахнут собой, без плесени или затхлости, заваривание небольшого количества скажет вам состояние. Но листья, слипшиеся от влаги или показывающие плесень, следует выбросить независимо от даты. Напечатанные даты предполагают правильное хранение, поэтому плохое хранение может испортить чай до его даты."
     }
    ],
    "th": [
@@ -13522,6 +14514,10 @@ window.TEAFaiCulture = [
     {
      "h": "ก่อนทิ้งชาเก่า",
      "p": "ใบชาที่กลิ่นจางแล้ว หากนำไปคั่วเบา ๆ ในกระทะแห้งด้วยไฟอ่อน ความหอมกรุ่นจะกลับมา โฮจิฉะของญี่ปุ่นก็ทำด้วยวิธีนี้ คือการคั่วเซ็นฉะนั่นเอง ใบชาที่คั่วแล้วดื่มได้เลย หรือชงเข้ม ๆ ใช้ประกอบอาหาร ใส่ใบชาแห้งในถุงผ้าเล็ก ๆ ไว้ดับกลิ่นในตู้รองเท้าและตู้เย็น หรือแช่ในน้ำอาบก็ได้ แต่ชาที่ขึ้นราห้ามนำไปใช้ทำอะไรทั้งสิ้น ให้ทิ้งไปเลย"
+    },
+    {
+     "h": "ตัดสินด้วยกลิ่น",
+     "p": "กลิ่นมาก่อนวันที่ ถ้าใบแห้งยังกลิ่นเหมือนตัวเอง ไม่มีโน้ตเชื้อราหรืออับ การชงปริมาณน้อยจะบอกสภาพ แต่ใบที่จับตัวเพราะความชื้นหรือเห็นเชื้อราควรทิ้งไม่ว่าวันที่ใด วันที่พิมพ์สมมติการเก็บที่ถูกต้อง ดังนั้นการเก็บไม่ดีอาจทำให้ชาเสียก่อนวันที่ของมัน"
     }
    ],
    "tur": [
@@ -13540,6 +14536,10 @@ window.TEAFaiCulture = [
     {
      "h": "Eski çayı atmadan önce",
      "p": "Aromasını kaybetmiş yapraklar, kuru bir tavada kısık ateşte hafifçe ısıtılırsa kavrulmuş lezzetini geri kazanır — Japonya'nın hōjicha'sı tam da böyle, sencha kavrularak yapılır. Canlanan yapraklar olduğu gibi içilebilir, koyu demlenip yemeklerde kullanılabilir ya da kuru yapraklar küçük bez torbalara konup ayakkabılık ve buzdolabında koku giderici olarak kullanılabilir; banyo suyuna demlemek de bir seçenektir. Ancak küflenmiş çay hiçbir amaçla kullanılmamalı — doğrudan atılmalıdır."
+    },
+    {
+     "h": "Aromayla yargılamak",
+     "p": "Aroma tarihten önce gelir. Kuru yapraklar hâlâ kendileri gibi kokuyorsa, küflü veya rutubetli nota olmadan, küçük bir miktar demlemek size durumu söyler. Ama nemden topaklanmış veya küf gösteren yapraklar tarihe bakılmaksızın atılmalıdır. Basılı tarihler uygun saklamayı varsayar, bu yüzden kötü saklama çayı tarihinden önce bozabilir."
     }
    ],
    "vi": [
@@ -13558,6 +14558,10 @@ window.TEAFaiCulture = [
     {
      "h": "Trước khi bỏ trà cũ đi",
      "p": "Lá trà đã bay hương có thể lấy lại vị thơm rang nếu rang nhẹ trên chảo khô với lửa nhỏ — hōjicha của Nhật Bản chính là sencha được rang theo cách này. Lá trà sau khi rang có thể uống ngay, pha đậm để nấu ăn, hoặc cho lá khô vào túi vải nhỏ đặt trong tủ giày, tủ lạnh để khử mùi, cũng có thể ngâm vào nước tắm. Nhưng trà đã mốc thì tuyệt đối không dùng vào việc gì — hãy bỏ thẳng đi."
+    },
+    {
+     "h": "Đánh giá bằng hương thơm",
+     "p": "Hương thơm đi trước ngày tháng. Nếu lá khô vẫn thơm mùi của chính nó, không mốc hay ẩm mốc, pha một ít sẽ cho biết tình trạng. Nhưng lá vón cục vì ẩm hoặc thấy mốc nên bỏ bất kể ngày. Ngày in giả định bảo quản đúng, nên bảo quản kém có thể làm hỏng trà trước ngày của nó."
     }
    ],
    "yue": [
@@ -13576,6 +14580,10 @@ window.TEAFaiCulture = [
     {
      "h": "掉舊茶之前",
      "p": "香氣走晒嘅茶葉，用鑊細火輕輕炒一炒，焦香就會返嚟——日本嘅焙茶正正係將煎茶焙製而成。炒過嘅茶可以直接飲，又可以濃泡之後用嚟煮食，或者將乾葉入落小布袋，放喺鞋櫃、雪櫃當除味劑，又可以浸入沖涼水入面。不過，發咗霉嘅茶咩用途都唔好用，直接掉咗佢。"
+    },
+    {
+     "h": "用香氣判斷嘅方法",
+     "p": "香氣比日期更重要。乾葉仲有本來香氣、冇黴味或者陳腐味嗰陣，沖少少嚐下就可以判斷狀態。不過如果受潮結塊或者見到黴，無論日期點都應該掉咗先安全。食品標註日期以廠家保存條件為前提，保存唔好嗰陣，就算未過期品質都可能下降。"
     }
    ],
    "zh-CN": [
@@ -13594,6 +14602,10 @@ window.TEAFaiCulture = [
     {
      "h": "扔掉旧茶之前",
      "p": "香气散失的茶叶，用平底锅小火轻轻焙一焙，焦香就会回来——日本的焙茶正是把煎茶焙制而成的。焙过的茶可以直接喝，也可以浓泡后用于烹饪，或把干叶装进小布袋放进鞋柜、冰箱当除味剂，还可以泡进洗澡水里。不过，发了霉的茶什么用途都不能用，请直接扔掉。"
+    },
+    {
+     "h": "用香气判断的方法",
+     "p": "香气比日期更重要。干叶还有本来的香气、没有霉味或陈腐味时，泡少量尝一尝就能判断状态。但若受潮结块或看得见霉，无论日期如何都应丢弃才安全。食品标注的日期以厂家保存条件为前提，保存不好时，即使在日期内品质也可能下降。"
     }
    ],
    "zh-TW": [
@@ -13612,6 +14624,10 @@ window.TEAFaiCulture = [
     {
      "h": "丟掉舊茶之前",
      "p": "香氣散失的茶葉，用平底鍋小火輕輕焙一焙，焦香就會回來——日本的焙茶正是把煎茶焙製而成的。焙過的茶可以直接喝，也可以濃泡後用於烹飪，或把乾葉裝進小布袋放進鞋櫃、冰箱當除味劑，還可以泡進洗澡水裡。不過，發了霉的茶什麼用途都不能用，請直接丟掉。"
+    },
+    {
+     "h": "用香氣判斷的方法",
+     "p": "香氣比日期更重要。乾葉還有本來的香氣、沒有黴味或陳腐味時，泡少量嚐一嚐就能判斷狀態。但若受潮結塊或看得見黴，無論日期如何都應丟棄才安全。食品標註的日期以廠家保存條件為前提，保存不好時，即使在日期內品質也可能下降。"
     }
    ],
    "pt": [
@@ -13970,6 +14986,10 @@ window.TEAFaiCulture = [
     {
      "h": "فئات أخرى، والحفل المقبل",
      "p": "ذهبت جائزة «أفضل ماتشا» إلى شاي ساميدوري العضوي المسحوق من فوروكاوا سيتشا في اليابان، و«أفضل النباتات» إلى الشاي الأصفر «أوركيد فروست» من سيفن تيهاوس في الولايات المتحدة. يقام حفل توزيع الجوائز في 22 يناير 2027 في المتجر الرئيسي لفورتـنم آند ميسون في لندن، يتبعه في اليوم التالي تذوق للشايات الحائزة على الميداليات الذهبية."
+    },
+    {
+     "h": "كيف تقرأ الشاي الفائز بجوائز",
+     "p": "جائزة مسابقة هي حكم لجنة تحكيم واحدة في يوم واحد، لا ترتيب لكل ذوق. الشاي الفائز مرجع مفيد للمنشأ والصنف والحرفة، لكن السعر يحمل أيضًا الندرة وعلاوة الجائزة. تحقق من الفئة التي فازت وشاي أي سنة لتجنب المبالغة في النتيجة."
     }
    ],
    "de": [
@@ -13988,6 +15008,10 @@ window.TEAFaiCulture = [
     {
      "h": "Weitere Kategorien und die bevorstehende Zeremonie",
      "p": "Best of Matcha ging an den Bio-Pulvertee SAMIDORI von Furukawa Seicha aus Japan und Best of Botanicals an den gelben Tee Orchid Frost von Seven Teahouse aus den USA. Die Preisverleihung findet am 22. Januar 2027 im Flagship-Store von Fortnum & Mason in London statt, gefolgt von einer Verkostung der Goldmedaillen-Tees am nächsten Tag."
+    },
+    {
+     "h": "Wie man preisgekrönte Tees liest",
+     "p": "Ein Wettbewerbspreis ist das Urteil einer Jury an einem Tag, keine Rangliste für jeden Gaumen. Preistees sind eine nützliche Referenz für Herkunft, Sorte und Handwerk, aber der Preis trägt auch Knappheit und Preiszuschlag. Prüfen Sie, welche Kategorie und welcher Jahrgangstee gewonnen hat, um das Ergebnis nicht zu übertreiben."
     }
    ],
    "en": [
@@ -14028,6 +15052,10 @@ window.TEAFaiCulture = [
     {
      "h": "Otras categorías y la ceremonia que viene",
      "p": "Best of Matcha fue para el té en polvo orgánico SAMIDORI de Furukawa Seicha, de Japón, y Best of Botanicals para el té amarillo Orchid Frost de Seven Teahouse, de EE. UU. La ceremonia de premiación tendrá lugar el 22 de enero de 2027 en la tienda insignia de Fortnum & Mason en Londres, seguida al día siguiente por una degustación de los tés con medalla de oro."
+    },
+    {
+     "h": "Cómo leer los tés premiados",
+     "p": "Un premio de concurso es el veredicto de un jurado en un día, no una clasificación para cada paladar. Los tés premiados son una referencia útil de origen, cultivar y oficio, pero el precio también lleva escasez y prima del premio. Comprueba qué categoría y el té de qué año ganaron para evitar exagerar el resultado."
     }
    ],
    "fr": [
@@ -14046,6 +15074,10 @@ window.TEAFaiCulture = [
     {
      "h": "Les autres catégories, et la cérémonie à venir",
      "p": "Le prix Best of Matcha est allé au thé en poudre biologique SAMIDORI de Furukawa Seicha, du Japon, et le Best of Botanicals au thé jaune Orchid Frost de Seven Teahouse, aux États-Unis. La cérémonie de remise des prix aura lieu le 22 janvier 2027 dans le magasin amiral de Fortnum & Mason à Londres, suivie le lendemain d'une dégustation des thés médaillés d'or."
+    },
+    {
+     "h": "Comment lire les thés primés",
+     "p": "Un prix de concours est le verdict d'un jury un jour donné, pas un classement pour tous les palais. Les thés primés sont une référence utile pour l'origine, le cultivar et le savoir-faire, mais le prix porte aussi la rareté et la prime du prix. Vérifiez quelle catégorie et le thé de quelle année ont gagné pour éviter d'exagérer le résultat."
     }
    ],
    "hi": [
@@ -14064,6 +15096,10 @@ window.TEAFaiCulture = [
     {
      "h": "अन्य श्रेणियां, और आने वाला समारोह",
      "p": "Best of Matcha का पुरस्कार जापान की Furukawa Seicha की organic SAMIDORI पाउडर चाय को मिला, और Best of Botanicals अमेरिका की Seven Teahouse की Orchid Frost पीली चाय को मिला। पुरस्कार समारोह 22 January 2027 को London में Fortnum & Mason के मुख्य स्टोर में होगा, और अगले दिन स्वर्ण पदक विजेता चायों की चखने की बैठक होगी।"
+    },
+    {
+     "h": "पुरस्कार वाली चाय कैसे पढ़ें",
+     "p": "प्रतियोगिता पुरस्कार एक निर्णायक मंडल का उस दिन का फैसला है, हर स्वाद के लिए रैंकिंग नहीं। विजेता चाय उत्पत्ति, किस्म और शिल्प के लिए उपयोगी संदर्भ है, लेकिन कीमत दुर्लभता और पुरस्कार प्रीमियम भी रखती है। परिणाम को बढ़ा-चढ़ाकर कहने से बचने के लिए जाँचें कि कौन सी श्रेणी और किस वर्ष की चाय जीती।"
     }
    ],
    "ind": [
@@ -14082,6 +15118,10 @@ window.TEAFaiCulture = [
     {
      "h": "Kategori lain, dan upacara yang akan datang",
      "p": "Best of Matcha diraih oleh teh bubuk organik SAMIDORI dari Furukawa Seicha dari Jepang, dan Best of Botanicals diraih oleh teh kuning Orchid Frost dari Seven Teahouse di AS. Upacara penghargaan berlangsung pada 22 Januari 2027 di toko utama Fortnum & Mason di London, diikuti keesokan harinya dengan pencicipan teh-teh peraih medali emas."
+    },
+    {
+     "h": "Cara membaca teh pemenang penghargaan",
+     "p": "Penghargaan kompetisi adalah putusan satu panel juri pada hari itu, bukan peringkat untuk setiap selera. Teh pemenang adalah referensi berguna untuk asal, kultivar dan kerajinan, tetapi harga juga membawa kelangkaan dan premi penghargaan. Periksa kategori mana dan teh tahun mana yang menang untuk menghindari membesar-besarkan hasil."
     }
    ],
    "it": [
@@ -14122,6 +15162,10 @@ window.TEAFaiCulture = [
     {
      "h": "その他の部門と授賞式",
      "p": "抹茶部門の最高賞は日本のFurukawa Seichaの有機SAMIDORI粉末茶に、ボタニカル部門の最高賞はアメリカのSeven TeahouseのOrchid Frost黄茶に贈られました。授賞式は2027年1月22日にロンドンのFortnum & Mason旗艦店で開かれ、翌日には金メダル受賞茶の試飲会も続きます。"
+    },
+    {
+     "h": "受賞茶の読み方",
+     "p": "大会の受賞は審査員団のその日の評価であり、すべての人の好みの順位ではありません。受賞茶は産地・品種・製茶の水準を推し量る参考になりますが、価格には希少性と大会プレミアムも付きます。受賞歴を見るときは、どの部門で、何年の茶で受けたかまで確認すると誇張を避けられます。"
     }
    ],
    "ko": [
@@ -14162,6 +15206,10 @@ window.TEAFaiCulture = [
     {
      "h": "Kategori lain, dan majlis yang akan datang",
      "p": "Best of Matcha dimenangi oleh teh serbuk SAMIDORI organik Furukawa Seicha dari Jepun, dan Best of Botanicals oleh teh kuning Orchid Frost dari Seven Teahouse di Amerika Syarikat. Majlis anugerah berlangsung pada 22 Januari 2027 di kedai utama Fortnum & Mason di London, diikuti keesokan harinya dengan sesi merasa teh yang memenangi pingat emas."
+    },
+    {
+     "h": "Cara membaca teh pemenang anugerah",
+     "p": "Anugerah pertandingan ialah keputusan satu panel juri pada hari itu, bukan kedudukan untuk setiap selera. Teh pemenang ialah rujukan berguna untuk asal, kultivar dan kraf, tetapi harga juga membawa kekurangan dan premium anugerah. Periksa kategori mana dan teh tahun mana yang menang untuk mengelakkan membesar-besarkan keputusan."
     }
    ],
    "ne": [
@@ -14198,6 +15246,10 @@ window.TEAFaiCulture = [
     {
      "h": "Другие категории и предстоящая церемония",
      "p": "Награда Best of Matcha досталась органическому порошковому чаю SAMIDORI от Furukawa Seicha из Японии, а Best of Botanicals — жёлтому чаю Orchid Frost от Seven Teahouse из США. Церемония награждения состоится 22 января 2027 года во флагманском магазине Fortnum & Mason в Лондоне, а на следующий день пройдёт дегустация чаёв, завоевавших золотые медали."
+    },
+    {
+     "h": "Как читать призовые чаи",
+     "p": "Конкурсная награда — вердикт одного жюри в один день, а не рейтинг для каждого вкуса. Призовые чаи — полезный ориентир происхождения, сорта и мастерства, но цена также несёт редкость и наценку за награду. Проверяйте, какая категория и чай какого года победили, чтобы не преувеличивать результат."
     }
    ],
    "si": [
@@ -14234,6 +15286,10 @@ window.TEAFaiCulture = [
     {
      "h": "หมวดอื่น ๆ และพิธีมอบรางวัลที่กำลังจะมาถึง",
      "p": "รางวัล Best of Matcha ตกเป็นของชาผง organic SAMIDORI ของ Furukawa Seicha จากญี่ปุ่น และ Best of Botanicals ตกเป็นของชาเหลือง Orchid Frost จาก Seven Teahouse ในสหรัฐอเมริกา พิธีมอบรางวัลจะจัดขึ้นในวันที่ 22 January 2027 ที่ร้านหลักของ Fortnum & Mason ใน London และวันถัดไปจะมีงานชิมชาที่ได้เหรียญทอง"
+    },
+    {
+     "h": "วิธีอ่านชารางวัล",
+     "p": "รางวัลประกวดคือคำตัดสินของคณะกรรมการหนึ่งชุดในวันหนึ่ง ไม่ใช่การจัดอันดับสำหรับทุกรส ชาที่ชนะเป็นอ้างอิงมีประโยชน์เรื่องแหล่งกำเนิด พันธุ์ และฝีมือ แต่ราคาก็มีความหายากและค่าพรีเมียมรางวัล ตรวจว่าหมวดใดและชาปีใดชนะเพื่อหลีกเลี่ยงการพูดเกินผล"
     }
    ],
    "tur": [
@@ -14252,6 +15308,10 @@ window.TEAFaiCulture = [
     {
      "h": "Diğer kategoriler ve yaklaşan tören",
      "p": "Best of Matcha, Japonya'dan Furukawa Seicha'nın organik SAMIDORI toz çayına; Best of Botanicals ise ABD'den Seven Teahouse'un Orchid Frost sarı çayına gitti. Ödül töreni 22 Ocak 2027'de Fortnum & Mason'ın Londra'daki amiral mağazasında yapılacak; ertesi gün altın madalyalı çayların tadımı izleyecek."
+    },
+    {
+     "h": "Ödüllü çayları nasıl okumalı",
+     "p": "Bir yarışma ödülü bir jürinin o günkü kararıdır, her damak için bir sıralama değildir. Kazanan çaylar köken, çeşit ve zanaat için yararlı bir referanstır, ama fiyat kıtlığı ve ödül primini de taşır. Sonucu abartmaktan kaçınmak için hangi kategorinin ve hangi yılın çayının kazandığını kontrol edin."
     }
    ],
    "vi": [
@@ -14270,6 +15330,10 @@ window.TEAFaiCulture = [
     {
      "h": "Các hạng mục khác, và lễ trao giải sắp tới",
      "p": "Giải Best of Matcha thuộc về trà bột organic SAMIDORI của Furukawa Seicha từ Nhật Bản, và Best of Botanicals thuộc về trà vàng Orchid Frost của Seven Teahouse ở Hoa Kỳ. Lễ trao giải sẽ diễn ra vào ngày 22 January 2027 tại cửa hàng chính của Fortnum & Mason ở London, và ngày hôm sau sẽ có buổi nếm thử các loại trà đoạt huy chương vàng."
+    },
+    {
+     "h": "Cách đọc trà đoạt giải",
+     "p": "Giải thi là phán quyết của một ban giám khảo trong một ngày, không phải bảng xếp hạng cho mọi khẩu vị. Trà đoạt giải là tham chiếu hữu ích về nguồn gốc, giống và tay nghề, nhưng giá cũng mang sự khan hiếm và phụ phí giải thưởng. Kiểm tra hạng mục nào và trà năm nào thắng để tránh phóng đại kết quả."
     }
    ],
    "yue": [
@@ -14288,6 +15352,10 @@ window.TEAFaiCulture = [
     {
      "h": "其他類別同頒獎典禮",
      "p": "抹茶類最高獎由日本 Furukawa Seicha 嘅有機 SAMIDORI 粉末茶攞到，植物類（Best of Botanicals）最高獎就由美國 Seven Teahouse 嘅 Orchid Frost 黃茶攞到。頒獎典禮會喺 2027 年 1 月 22 日喺倫敦 Fortnum & Mason 旗艦店舉行，第二日仲會有金牌茶品鑑會跟住舉行。"
+    },
+    {
+     "h": "點睇獲獎茶",
+     "p": "大賽獲獎係評審團當日嘅評價，唔係所有人口味排名。獲獎茶可以做產地、品種同製茶水平參考，不過價錢入面都包含稀有性同大賽溢價。睇獲獎經歷嗰陣，連邊個組別、邊一年嘅茶一齊確認，就可以避免誇大。"
     }
    ],
    "zh-CN": [
@@ -14306,6 +15374,10 @@ window.TEAFaiCulture = [
     {
      "h": "其他类别与颁奖典礼",
      "p": "抹茶类最高奖由日本 Furukawa Seicha 的有机 SAMIDORI 粉末茶获得，植物类（Best of Botanicals）最高奖则由美国 Seven Teahouse 的 Orchid Frost 黄茶获得。颁奖典礼将于 2027 年 1 月 22 日在伦敦 Fortnum & Mason 旗舰店举行，次日还将举办金牌茶品鉴会。"
+    },
+    {
+     "h": "如何看待获奖茶",
+     "p": "大赛获奖是评审团当天的评价，不是所有人口味的排名。获奖茶可以作为产地、品种与制茶水平的参考，但价格里也包含稀有性与大赛溢价。看获奖经历时，连同哪个组别、哪一年的茶一起确认，就能避免夸大。"
     }
    ],
    "zh-TW": [
@@ -14324,6 +15396,10 @@ window.TEAFaiCulture = [
     {
      "h": "其他類別與頒獎典禮",
      "p": "抹茶類最高獎由日本 Furukawa Seicha 的有機 SAMIDORI 粉末茶獲得，植物類（Best of Botanicals）最高獎則由美國 Seven Teahouse 的 Orchid Frost 黃茶獲得。頒獎典禮將於 2027 年 1 月 22 日在倫敦 Fortnum & Mason 旗艦店舉行，次日還將舉辦金牌茶品鑑會。"
+    },
+    {
+     "h": "如何看待獲獎茶",
+     "p": "大賽獲獎是評審團當天的評價，不是所有人口味的排名。獲獎茶可以作為產地、品種與製茶水平的參考，但價格裡也包含稀有性與大賽溢價。看獲獎經歷時，連同哪個組別、哪一年的茶一起確認，就能避免誇大。"
     }
    ],
    "pt": [
@@ -14690,6 +15766,10 @@ window.TEAFaiCulture = [
     {
      "h": "ادعاءات التنحيف وإزالة السموم — كم نصدّق منها؟",
      "p": "قد تسمع أن البوير فعّال بشكل خاص في التنحيف أو إزالة السموم، لكنه في النهاية شاي آخر يحتوي على الكافيين، وليس دواء. كوب دافئ بعد الوجبة عادة طيبة، لكن لا ينبغي توقّع أن يعمل أي كوب شاي كالأدوية. أما الشطف الأول، المسمى «غسل الشاي»، فليس لإخراج السموم — إنه يشطف الغبار ويوقظ الأوراق المضغوطة بإحكام لتنفتح."
+    },
+    {
+     "h": "قراءة الأشكال المضغوطة",
+     "p": "يُضغط البوير في كعكات مستديرة (357 g حجم تقليدي شائع)، وقوالب، وتوتشا على شكل عش. سبع كعكات 357 g مربوطة معًا تشكل تونغ تقليديًا. الشكل وحده لا يضمن الجودة؛ المادة الخام وحالة التخزين تشكلان النكهة أكثر بكثير."
     }
    ],
    "de": [
@@ -14712,6 +15792,10 @@ window.TEAFaiCulture = [
     {
      "h": "Diät- und Detox-Versprechen — wie weit man ihnen trauen kann",
      "p": "Man hört bisweilen, Pu-erh sei besonders wirksam beim Abnehmen oder Entgiften, aber letztlich ist er ein weiterer Tee mit Koffein darin, kein Medikament. Eine warme Tasse nach dem Essen ist eine feine Gewohnheit, doch von keiner Tasse Tee sollte man erwarten, dass sie wie ein Arzneimittel wirkt. Und der erste Spülgang, das „Waschen des Tees“, dient nicht dazu, Gift zu entfernen — er spült Staub ab und weckt fest gepresste Blätter auf, damit sie sich öffnen können."
+    },
+    {
+     "h": "Gepresste Formen lesen",
+     "p": "Pu-erh wird zu runden Kuchen (357 g ist eine traditionelle übliche Größe), Ziegeln und nestförmigem Tuocha gepresst. Sieben 357-g-Kuchen zusammengebunden bilden ein traditionelles Tong. Die Form allein garantiert keine Qualität; Rohmaterial und Lagerzustand formen den Geschmack weit mehr."
     }
    ],
    "en": [
@@ -14760,6 +15844,10 @@ window.TEAFaiCulture = [
     {
      "h": "Adelgazar y desintoxicar: ¿hasta dónde creerlo?",
      "p": "Quizá hayas oído que el pu-erh es especialmente eficaz para adelgazar o desintoxicar, pero al final es un té más con cafeína, no un medicamento. Una taza caliente después de comer es una buena costumbre, pero no hay que esperar que una taza de té actúe como un fármaco. Y el primer enjuague, llamado 'lavar el té', no sirve para eliminar toxinas: enjuaga el polvo y despierta las hojas fuertemente prensadas para que puedan abrirse."
+    },
+    {
+     "h": "Leer las formas prensadas",
+     "p": "El pu-erh se prensa en tortas redondas (357 g es un tamaño tradicional común), ladrillos y tuocha con forma de nido. Siete tortas de 357 g atadas forman un tong tradicional. La forma por sí sola no garantiza la calidad; la materia prima y el estado de conservación dan forma al sabor mucho más."
     }
    ],
    "fr": [
@@ -14782,6 +15870,10 @@ window.TEAFaiCulture = [
     {
      "h": "Minceur et détox : jusqu'où y croire ?",
      "p": "On entend dire que le pu-erh serait particulièrement efficace pour maigrir ou se détoxifier, mais au bout du compte, c'est un thé de plus contenant de la caféine, pas un médicament. Une tasse chaude après le repas est une bonne habitude, mais il ne faut pas attendre d'une tasse de thé qu'elle agisse comme un remède. Et le premier rinçage, appelé « laver le thé », ne sert pas à éliminer des toxines : il rince la poussière et réveille les feuilles fortement compressées pour qu'elles puissent s'ouvrir."
+    },
+    {
+     "h": "Lire les formes compressées",
+     "p": "Le pu-erh est compressé en galettes rondes (357 g est une taille traditionnelle courante), en briques et en tuocha en forme de nid. Sept galettes de 357 g liées ensemble forment un tong traditionnel. La forme seule ne garantit pas la qualité ; la matière première et l'état de conservation façonnent bien plus la saveur."
     }
    ],
    "hi": [
@@ -14804,6 +15896,10 @@ window.TEAFaiCulture = [
     {
      "h": "वज़न घटाने और डिटॉक्स के दावे — कितना भरोसा करें",
      "p": "सुनने में आता है कि पु-एर वज़न घटाने या डिटॉक्स के लिए ख़ास तौर पर असरदार है, लेकिन आख़िर में यह भी कैफ़ीन वाली एक चाय ही है, दवा नहीं। खाने के बाद एक कप गरम चाय पीना अच्छी आदत है, पर किसी चाय से दवा जैसा असर उम्मीद करना ठीक नहीं। और पहली धुलाई, जिसे 'चाय धोना' कहते हैं, ज़हर निकालने की प्रक्रिया नहीं है — यह धूल धोने और कसकर दबी पत्तियों को जगाने की तैयारी है।"
+    },
+    {
+     "h": "दबाए आकार पढ़ना",
+     "p": "पू-एर को गोल केक (357 g पारंपरिक आम आकार है), ईंटों, और घोंसले के आकार की तुओचा में दबाया जाता है। साथ बंधे सात 357 g केक पारंपरिक तोंग बनाते हैं। आकार अकेला गुणवत्ता की गारंटी नहीं देता; कच्चा माल और भंडारण स्थिति स्वाद को कहीं अधिक आकार देते हैं।"
     }
    ],
    "ind": [
@@ -14826,6 +15922,10 @@ window.TEAFaiCulture = [
     {
      "h": "Klaim diet dan detoks — seberapa jauh bisa dipercaya",
      "p": "Anda mungkin mendengar pu-erh sangat efektif untuk diet atau detoks, tetapi pada akhirnya ia hanyalah satu lagi teh berkafein, bukan obat. Secangkir teh hangat setelah makan adalah kebiasaan yang baik, tetapi jangan berharap secangkir teh bekerja seperti obat. Dan bilasan pertama, yang disebut 'mencuci teh', bukan untuk mengeluarkan racun — bilasan itu membilas debu dan membangunkan daun yang tertekan rapat agar bisa membuka."
+    },
+    {
+     "h": "Membaca bentuk terkompresi",
+     "p": "Pu-erh dikompresi menjadi kue bundar (357 g adalah ukuran tradisional umum), bata, dan tuocha berbentuk sarang. Tujuh kue 357 g yang diikat bersama membentuk tong tradisional. Bentuk saja tidak menjamin kualitas; bahan baku dan kondisi penyimpanan membentuk rasa jauh lebih banyak."
     }
    ],
    "it": [
@@ -14874,6 +15974,10 @@ window.TEAFaiCulture = [
     {
      "h": "ダイエットと解毒の噂はどこまで",
      "p": "プーアル茶がダイエットや解毒に特別な効果があるという噂がありますが、プーアル茶も結局はカフェインを含む茶の一種で、薬ではありません。食後に温かく一杯飲む習慣は良いものですが、お茶一杯に特別な薬効を期待するのは難しいことです。また、最初の一煎を捨てる「洗茶」は毒を抜く作業ではなく、ほこりを流し、固く圧し固められた葉をほぐして目覚めさせる準備の工程です。"
+    },
+    {
+     "h": "緊圧の形の読み方",
+     "p": "プーアル茶は丸い餅茶（357gが伝統的な規格としてよくあります）、レンガ形の磚茶、丸い巣形の沱茶など、さまざまな形に圧縮されます。357gの餅茶七枚を束ねたものを一提と呼ぶ伝統があります。形自体が品質を保証するわけではなく、原料と保存状態が味をより大きく左右します。"
     }
    ],
    "ko": [
@@ -14922,6 +16026,10 @@ window.TEAFaiCulture = [
     {
      "h": "Dakwaan langsing dan detoks — sejauh mana boleh dipercayai",
      "p": "Anda mungkin mendengar pu-erh amat berkesan untuk melangsingkan badan atau detoks, tetapi akhirnya ia hanyalah satu lagi teh berkafeina, bukan ubat. Secawan teh hangat selepas makan adalah tabiat yang baik, tetapi jangan mengharapkan secawan teh bertindak seperti ubat. Dan bilasan pertama, yang dipanggil 'mencuci teh', bukan untuk membuang toksin — ia membilas habuk dan mengejutkan daun yang ditekan rapat supaya dapat membuka."
+    },
+    {
+     "h": "Membaca bentuk mampat",
+     "p": "Pu-erh dimampatkan menjadi kek bulat (357 g ialah saiz tradisional biasa), bata, dan tuocha berbentuk sarang. Tujuh kek 357 g yang diikat bersama membentuk tong tradisional. Bentuk sahaja tidak menjamin kualiti; bahan mentah dan keadaan penyimpanan membentuk rasa jauh lebih banyak."
     }
    ],
    "ru": [
@@ -14944,6 +16052,10 @@ window.TEAFaiCulture = [
     {
      "h": "Утверждения о диете и детоксе — насколько им доверять",
      "p": "Вы можете услышать, что пуэр особенно эффективен для похудения или детокса, но в конечном счёте это ещё один чай с кофеином, а не лекарство. Тёплая чашка после еды — хорошая привычка, но ни от одной чашки чая не следует ожидать действия, как от лекарства. А первый пролив, называемый «промыванием чая», нужен не для удаления яда — он смывает пыль и пробуждает плотно спрессованные листья, чтобы они могли раскрыться."
+    },
+    {
+     "h": "Чтение прессованных форм",
+     "p": "Пуэр прессуют в круглые блины (357 г — традиционный обычный размер), кирпичи и точа в форме гнезда. Семь блинов по 357 г, связанных вместе, образуют традиционный тун. Одна форма не гарантирует качества; сырьё и состояние хранения формируют вкус гораздо больше."
     }
    ],
    "th": [
@@ -14966,6 +16078,10 @@ window.TEAFaiCulture = [
     {
      "h": "เรื่องลดน้ำหนักและขับสารพิษ เชื่อได้แค่ไหน",
      "p": "มักได้ยินว่าผู่เอ๋อร์ช่วยลดน้ำหนักหรือขับสารพิษได้เป็นพิเศษ แต่สุดท้ายผู่เอ๋อร์ก็เป็นชาที่มีคาเฟอีนชนิดหนึ่ง ไม่ใช่ยา การดื่มชาอุ่น ๆ หลังอาหารเป็นนิสัยที่ดี แต่ไม่ควรคาดหวังให้ชาหนึ่งถ้วยออกฤทธิ์เหมือนยา ส่วนการล้างชาครั้งแรกที่เรียกว่า 'ล้างชา' ไม่ใช่การขับพิษ แต่เป็นการล้างฝุ่นและปลุกใบชาที่อัดแน่นให้คลายตัว"
+    },
+    {
+     "h": "อ่านรูปทรงอัดแน่น",
+     "p": "ผู่เอ๋อร์ถูกอัดเป็นเค้กกลม (357 g เป็นขนาดดั้งเดิมทั่วไป) อิฐ และทัวฉารูปทรงรัง เค้ก 357 g เจ็ดชิ้นมัดรวมกันเป็นถงดั้งเดิม รูปทรงอย่างเดียวไม่รับประกันคุณภาพ วัตถุดิบและสภาพการเก็บสร้างรสมากกว่ามาก"
     }
    ],
    "tur": [
@@ -14988,6 +16104,10 @@ window.TEAFaiCulture = [
     {
      "h": "Zayıflama ve detoks iddiaları — ne kadarına inanmalı?",
      "p": "Pu-erh'in zayıflama ya da detoks için özellikle etkili olduğunu duyabilirsiniz, ama sonuçta o da kafein içeren bir çaydır, ilaç değildir. Yemekten sonra sıcak bir fincan içmek güzel bir alışkanlıktır, ancak bir fincan çayın ilaç gibi çalışması beklenmemelidir. 'Çayı yıkama' denen ilk dem suyunu dökmek de zehir atmak için değildir — tozu durular ve sıkıca preslenmiş yaprakları açılması için uyandırır."
+    },
+    {
+     "h": "Sıkıştırılmış şekilleri okumak",
+     "p": "Pu-erh yuvarlak kekler (357 g geleneksel yaygın bir boyuttur), tuğlalar ve yuva şekilli tuocha olarak sıkıştırılır. Birlikte bağlanmış yedi 357 g kek geleneksel bir tong oluşturur. Şekil tek başına kaliteyi garanti etmez; hammadde ve saklama durumu lezzeti çok daha fazla şekillendirir."
     }
    ],
    "vi": [
@@ -15010,6 +16130,10 @@ window.TEAFaiCulture = [
     {
      "h": "Giảm cân và giải độc — nên tin đến đâu",
      "p": "Người ta hay nói phổ nhĩ đặc biệt hiệu quả cho việc giảm cân hay giải độc, nhưng rốt cuộc nó cũng chỉ là một loại trà có caffeine, không phải thuốc. Uống một chén trà ấm sau bữa ăn là thói quen tốt, nhưng đừng kỳ vọng một chén trà có tác dụng như thuốc. Còn lần tráng trà đầu tiên, gọi là 'rửa trà', không phải để loại bỏ độc tố — nó chỉ rửa bụi và đánh thức những lá trà bị ép chặt để chúng nở ra."
+    },
+    {
+     "h": "Đọc hình dạng ép chặt",
+     "p": "Phổ nhĩ được ép thành bánh tròn (357 g là kích thước truyền thống phổ biến), gạch và tuocha hình tổ. Bảy bánh 357 g buộc lại thành một tong truyền thống. Hình dạng một mình không đảm bảo chất lượng; nguyên liệu và tình trạng bảo quản tạo hương vị nhiều hơn hẳn."
     }
    ],
    "yue": [
@@ -15032,6 +16156,10 @@ window.TEAFaiCulture = [
     {
      "h": "減肥同排毒嘅傳聞，信得幾多",
      "p": "成日聽人講普洱茶對減肥、排毒特別有效，但普洱茶講到底都係有咖啡因嘅一種茶，唔係藥。食完飯飲杯熱茶係好習慣，但唔好期望一杯茶會有藥效。另外，沖茶嗰陣倒咗第一泡嘅「洗茶」，唔係排毒，而係沖走塵埃、令壓到實一實嘅茶葉鬆開醒返嘅準備工夫。"
+    },
+    {
+     "h": "讀懂緊壓形態",
+     "p": "普洱茶壓成圓形餅茶（357g係常見傳統規格）、磚形磚茶、圓形窩狀沱茶等唔同形態。七片357g餅茶紮埋一齊叫一提，係傳統講法。形態本身唔保證品質，原料同保存狀態對味道影響更大。"
     }
    ],
    "zh-CN": [
@@ -15054,6 +16182,10 @@ window.TEAFaiCulture = [
     {
      "h": "减肥与排毒的说法，该信几分",
      "p": "常有人说普洱茶对减肥、排毒特别有效，但普洱茶说到底也只是含咖啡因的一种茶，不是药。饭后喝一杯温热的茶是好习惯，但不要指望一杯茶有药效。另外，冲泡时倒掉第一泡的'洗茶'，不是在排毒，而是冲掉灰尘、让压紧的茶叶舒展开来的准备步骤。"
+    },
+    {
+     "h": "读懂紧压形态",
+     "p": "普洱茶被压成圆形饼茶（357g是常见的传统规格）、砖形砖茶、圆形窝状沱茶等多种形态。七片357g饼茶捆在一起称为一提，是传统说法。形态本身不保证品质，原料与保存状态对味道的影响更大。"
     }
    ],
    "zh-TW": [
@@ -15076,6 +16208,10 @@ window.TEAFaiCulture = [
     {
      "h": "減肥與排毒的說法，該信幾分",
      "p": "常有人說普洱茶對減肥、排毒特別有效，但普洱茶說到底也只是含咖啡因的一種茶，不是藥。飯後喝一杯溫熱的茶是好習慣，但不要指望一杯茶有藥效。另外，沖泡時倒掉第一泡的「洗茶」，不是在排毒，而是沖掉灰塵、讓壓緊的茶葉舒展開來的準備步驟。"
+    },
+    {
+     "h": "讀懂緊壓形態",
+     "p": "普洱茶被壓成圓形餅茶（357g是常見的傳統規格）、磚形磚茶、圓形窩狀沱茶等多種形態。七片357g餅茶捆在一起稱為一提，是傳統說法。形態本身不保證品質，原料與保存狀態對味道的影響更大。"
     }
    ],
    "pt": [
@@ -15502,6 +16638,10 @@ window.TEAFaiCulture = [
     {
      "h": "صنعه في المنزل — ثلاث وصفات من الويكي",
      "p": "للطريقة الهونغ كونغية، انقع أوراق الشاي الممزوجة بقوة تعادل ضعف المعتاد تقريبًا، وصفِّها ذهابًا وإيابًا عبر قماش أو مصفاة دقيقة، وضع الحليب المبخّر غير المحلّى في الكوب أولًا، واسكب الشاي الساخن فوقه، وحلِّ بالسكر. لكوبين، تعمل 12g من الأوراق في 500ml من الماء مع 60–70ml من الحليب المبخّر لكل كوب بشكل جيد. يتبع شاي الحليب الملكي الوصفة المنشورة في ويكيبيديا ونامو ويكي: اغلِ 80–100ml من الماء في قدر صغير، وأضف 4–6g من الأوراق لمدة 2–3 دقائق، واسكب 80–200ml من الحليب، وسخّنه ببطء على نار هادئة، وارفعه وصفِّه قبل أن يغلي الحليب — وحرّك باستمرار حتى لا يلتصق الحليب ويحترق. أبسط نسخة بريطانية تنقع كيس شاي واحدًا (3g من الأوراق) في 200–300ml من الماء المغلي لمدة 3–4 دقائق، ثم تضيف الحليب والسكر؛ تسير بريطانيا على نحو تسعة أجزاء شاي إلى جزء واحد من الحليب، بينما تتراوح الأذواق الكورية من 1:1 إلى 4:1. احفظ شاي الحليب المنزلي في الثلاجة واشربه في اليوم نفسه، وإذا كان الكافيين يزعجك، فاجعله في ساعات اليوم المبكرة."
+    },
+    {
+     "h": "لماذا يغيّر الحليب الشاي",
+     "p": "ترتبط بروتينات الحليب ودهونه بتانينات الشاي، ملطفة القابضية ومدورة الرائحة. لهذا تتناسب أنواع الشاي الأسود القوية الغنية بالتانين جيدًا مع الحليب، بينما يفقد الشاي الأخضر أو الأبيض الرقيق رائحته تحته. السكر لا يحلي فقط بل يخفض أيضًا مدى قابضية الشاي المحسوسة."
     }
    ],
    "de": [
@@ -15540,6 +16680,10 @@ window.TEAFaiCulture = [
     {
      "h": "Zu Hause gemacht — drei Wiki-Rezepte",
      "p": "Für die Hongkonger Art brühen Sie gemischte Blätter etwa doppelt so stark wie üblich auf, seihen sie durch ein Tuch oder ein feines Sieb hin und her, geben ungesüßte Kondensmilch zuerst in die Tasse, gießen den heißen Tee darüber und süßen mit Zucker. Für zwei Tassen funktionieren 12g Blätter in 500ml Wasser mit 60–70ml Kondensmilch pro Tasse gut. Royal Milk Tea folgt dem Rezept, das Wikipedia und Namu Wiki führen: 80–100ml Wasser in einer kleinen Pfanne zum Kochen bringen, 4–6g Blätter für 2–3 Minuten hinzugeben, 80–200ml Milch dazugießen, langsam bei niedriger Hitze erwärmen und vom Herd nehmen und abseihen, bevor die Milch kocht — dabei ständig rühren, damit die Milch nicht ansetzt und anbrennt. Die einfachste britische Version zieht einen Teebeutel (3g Blätter) in 200–300ml kochendem Wasser 3–4 Minuten und fügt dann Milch und Zucker hinzu; in Großbritannien beträgt das Verhältnis etwa neun Teile Tee zu einem Teil Milch, während koreanische Geschmäcker von 1:1 bis 4:1 reichen. Bewahren Sie selbst gemachten Milchtee im Kühlschrank auf und trinken Sie ihn am selben Tag, und wenn Koffein Ihnen zu schaffen macht, halten Sie sich an die früheren Stunden."
+    },
+    {
+     "h": "Warum Milch Tee verändert",
+     "p": "Milchproteine und -fett binden sich an Teetannine, mildern Adstringenz und runden das Aroma ab. Darum passen starke, tanninreiche Schwarztees gut zu Milch, während empfindliche Grün- oder Weißtees unter ihr ihr Aroma verlieren. Zucker süßt nicht nur, sondern senkt auch, wie adstringierend sich der Tee anfühlt."
     }
    ],
    "en": [
@@ -15620,6 +16764,10 @@ window.TEAFaiCulture = [
     {
      "h": "Prepararlo en casa — tres recetas de wiki",
      "p": "Para el estilo de Hong Kong, infusiona las hojas mezcladas aproximadamente el doble de fuertes de lo habitual, cuélalas de un lado a otro a través de una tela o un colador fino, pon primero la leche evaporada sin azúcar en la taza, vierte el té caliente encima y endulza con azúcar. Para dos tazas, funcionan bien 12 g de hojas en 500 ml de agua con 60–70 ml de leche evaporada por taza. El té con leche royal sigue la receta recogida en Wikipedia y Namu Wiki: lleva 80–100 ml de agua a ebullición en un cazo pequeño, añade 4–6 g de hojas durante 2–3 minutos, vierte 80–200 ml de leche, caliéntala lentamente a fuego bajo y retírala y cuélala antes de que la leche hierva; remueve sin parar para que la leche no se pegue ni se queme. La versión británica más sencilla infusiona una bolsita de té (3 g de hojas) en 200–300 ml de agua hirviendo durante 3–4 minutos y luego añade leche y azúcar; Gran Bretaña usa unas nueve partes de té por una de leche, mientras que el gusto coreano va de 1:1 a 4:1. Guarda el té con leche casero en el frigorífico y bébelo el mismo día, y si la cafeína te afecta, limítalo a las primeras horas."
+    },
+    {
+     "h": "Por qué la leche cambia el té",
+     "p": "Las proteínas y la grasa de la leche se unen a los taninos del té, suavizando la astringencia y redondeando el aroma. Por eso los tés negros fuertes y tánicos combinan bien con leche, mientras que los tés verdes o blancos delicados pierden su aroma bajo ella. El azúcar no solo endulza, también baja cuánto se siente la astringencia."
     }
    ],
    "fr": [
@@ -15658,6 +16806,10 @@ window.TEAFaiCulture = [
     {
      "h": "Le préparer à la maison — trois recettes wiki",
      "p": "Pour la méthode de Hong Kong, infusez des feuilles mélangées environ deux fois plus fortes que d'habitude, filtrez-les d'avant en arrière à travers un tissu ou une passoire fine, mettez d'abord le lait évaporé non sucré dans la tasse, versez le thé chaud par-dessus et sucrez. Pour deux tasses, 12 g de feuilles dans 500 ml d'eau avec 60–70 ml de lait évaporé par tasse conviennent bien. Le thé au lait royal suit la recette figurant dans Wikipédia et Namu Wiki : portez 80–100 ml d'eau à ébullition dans une petite casserole, ajoutez 4–6 g de feuilles pendant 2–3 minutes, versez 80–200 ml de lait, faites chauffer lentement à feu doux, puis retirez du feu et filtrez avant que le lait ne bouille — remuez sans cesse pour que le lait n'attache pas et ne brûle pas. La version britannique la plus simple infuse un sachet de thé (3 g de feuilles) dans 200–300 ml d'eau bouillante pendant 3–4 minutes, puis ajoute le lait et le sucre ; la Grande-Bretagne tourne autour de neuf parts de thé pour une part de lait, tandis que le goût coréen va de 1:1 à 4:1. Conservez le thé au lait maison au réfrigérateur et buvez-le le jour même, et si la caféine vous gêne, limitez-le aux premières heures de la journée."
+    },
+    {
+     "h": "Pourquoi le lait change le thé",
+     "p": "Les protéines et la matière grasse du lait se lient aux tanins du thé, adoucissant l'astringence et arrondissant l'arôme. C'est pourquoi les thés noirs forts et tanniques s'accordent bien avec le lait, tandis que les thés verts ou blancs délicats perdent leur arôme sous le lait. Le sucre ne sucre pas seulement : il abaisse aussi la sensation d'astringence."
     }
    ],
    "hi": [
@@ -15696,6 +16848,10 @@ window.TEAFaiCulture = [
     {
      "h": "घर पर बनाना — तीन विकि रेसिपी",
      "p": "हांगकांग तरीके के लिए, मिश्रित पत्तियों को सामान्य से लगभग दोगुना तेज़ बनाएं, उन्हें कपड़े या बारीक छलनी से बार-बार छानें, कप में पहले बिना मीठा वाष्पित दूध डालें, ऊपर से गर्म चाय उड़ेलें और चीनी से मीठा करें। दो कप के लिए, 500ml पानी में 12g पत्तियाँ और प्रति कप 60–70ml वाष्पित दूध अच्छा रहता है। रॉयल मिल्क टी विकिपीडिया और नामु विकि में दी गई रेसिपी का अनुसरण करती है: एक छोटे पैन में 80–100ml पानी उबालें, 2–3 मिनट के लिए 4–6g पत्तियाँ डालें, 80–200ml दूध डालें, धीमी आँच पर धीरे-धीरे गरम करें, और दूध उबलने से पहले उतारकर छान लें — चलाते रहें ताकि दूध तले में लगे और जले नहीं। सबसे सरल ब्रिटिश संस्करण में एक टी बैग (3g पत्तियाँ) को 200–300ml उबलते पानी में 3–4 मिनट भिगोया जाता है, फिर दूध और चीनी मिलाई जाती है; ब्रिटेन में अनुपात लगभग नौ भाग चाय और एक भाग दूध रहता है, जबकि कोरियाई स्वाद 1:1 से 4:1 तक जाता है। घर की बनी मिल्क टी को फ्रिज में रखें और उसी दिन पी लें, और यदि कैफ़ीन आपको प्रभावित करता है, तो इसे दिन के शुरुआती घंटों तक ही रखें।"
+    },
+    {
+     "h": "दूध चाय को क्यों बदलता है",
+     "p": "दूध के प्रोटीन और वसा चाय के टैनिन से बंधते हैं, कसैलापन नरम करते हैं और सुगंध को गोल करते हैं। इसीलिए तेज़, टैनिन वाली काली चाय दूध के साथ अच्छी लगती है, जबकि नाज़ुक हरी या सफेद चाय उसके नीचे अपनी सुगंध खो देती है। चीनी केवल मीठा नहीं करती बल्कि यह भी कम करती है कि चाय कितनी कसैली महसूस होती है।"
     }
    ],
    "ind": [
@@ -15734,6 +16890,10 @@ window.TEAFaiCulture = [
     {
      "h": "Membuatnya di rumah — tiga resep wiki",
      "p": "Untuk cara Hong Kong, seduh daun teh campuran sekitar dua kali lebih pekat dari biasanya, saring bolak-balik melalui kain atau saringan halus, masukkan susu evaporasi tanpa gula ke dalam cangkir terlebih dahulu, tuangkan teh panas ke atasnya, dan maniskan dengan gula. Untuk dua cangkir, 12g daun dalam 500ml air dengan 60–70ml susu evaporasi per cangkir adalah takaran yang pas. Teh susu royal mengikuti resep yang dimuat di Wikipedia dan Namu Wiki: didihkan 80–100ml air dalam panci kecil, tambahkan 4–6g daun selama 2–3 menit, tuangkan 80–200ml susu, hangatkan perlahan dengan api kecil, lalu angkat dan saring sebelum susu mendidih — terus aduk agar susu tidak lengket dan gosong. Versi Inggris yang paling sederhana menyeduh satu kantong teh (3g daun) dalam 200–300ml air mendidih selama 3–4 menit, lalu menambahkan susu dan gula; Inggris memakai perbandingan sekitar sembilan bagian teh berbanding satu bagian susu, sedangkan selera Korea berkisar dari 1:1 hingga 4:1. Simpan teh susu buatan sendiri di lemari es dan habiskan pada hari yang sama, dan jika kafein mengganggu Anda, batasi pada jam-jam awal hari."
+    },
+    {
+     "h": "Mengapa susu mengubah teh",
+     "p": "Protein dan lemak susu mengikat tanin teh, melembutkan astringensi dan membulatkan aroma. Itulah sebabnya teh hitam pekat bertanin berpasangan baik dengan susu, sedangkan teh hijau atau putih halus kehilangan aromanya di bawahnya. Gula tidak hanya memaniskan tetapi juga menurunkan seberapa astringen teh terasa."
     }
    ],
    "it": [
@@ -15814,6 +16974,10 @@ window.TEAFaiCulture = [
     {
      "h": "おうちで作る ― ウィキのレシピ3種",
      "p": "香港式は、ブレンド茶葉を通常の約2倍の濃さで煮出し、布や目の細かい茶こしで何度も注ぎ濾してから、カップに無糖エバミルクを先に入れ、熱いお茶を注いで砂糖で甘さを整えます。2杯分なら、茶葉12gに水500ml、エバミルクは1杯あたり60–70mlが目安です。ロイヤルミルクティーは、WikipediaとNamu Wikiに載るレシピに従います。小鍋で水80–100mlを沸かし、茶葉4–6gを入れて2–3分蒸らし、牛乳80–200mlを注いで弱火でゆっくり温め、沸騰する前に火から下ろして濾します。牛乳が焦げ付かないよう、温めている間はかき混ぜ続けるのがコツです。最も簡単なイギリス式は、ティーバッグ1個（茶葉3g）を熱湯200–300mlで3–4分蒸らし、ミルクと砂糖を加えるもの。イギリスの比率はお茶とミルクがおよそ9:1ですが、韓国の好みでは1:1から4:1まで幅があります。手作りのミルクティーは冷蔵してその日のうちに飲み、カフェインが気になる人は早めの時間帯にどうぞ。"
+    },
+    {
+     "h": "牛乳が味を変える理由",
+     "p": "牛乳中のタンパク質と脂肪は茶の渋み成分（タンニン）と結びついて渋みをまろやかにし、香りを丸く包みます。そのため濃く渋い紅茶ほど牛乳とよく合い、繊細な緑茶・白茶は牛乳に香りが隠されやすいです。砂糖は甘みだけでなく、渋みの感じ方を下げる役割もします。"
     }
    ],
    "ko": [
@@ -15894,6 +17058,10 @@ window.TEAFaiCulture = [
     {
      "h": "Membuatnya di rumah — tiga resipi wiki",
      "p": "Untuk cara Hong Kong, bancuh daun teh adunan kira-kira dua kali lebih pekat daripada biasa, tapis berulang kali melalui kain atau penapis halus, letakkan susu sejat tanpa gula di dalam cawan terlebih dahulu, tuangkan teh panas ke atasnya, dan maniskan dengan gula. Untuk dua cawan, 12g daun teh dalam 500ml air dengan 60–70ml susu sejat setiap cawan adalah sesuai. Teh susu royal mengikut resipi yang dimuatkan dalam Wikipedia dan Namu Wiki: didihkan 80–100ml air dalam periuk kecil, masukkan 4–6g daun teh selama 2–3 minit, tuangkan 80–200ml susu, panaskan perlahan-lahan dengan api kecil, dan angkat serta tapis sebelum susu mendidih — teruskan mengacau supaya susu tidak melekat dan hangus. Versi British yang paling ringkas merendam satu uncang teh (3g daun teh) dalam 200–300ml air mendidih selama 3–4 minit, kemudian menambah susu dan gula; Britain menggunakan kira-kira sembilan bahagian teh kepada satu bahagian susu, manakala cita rasa Korea berkisar antara 1:1 hingga 4:1. Simpan teh susu buatan sendiri di dalam peti sejuk dan minum pada hari yang sama, dan jika kafein mengganggu anda, hadkan kepada waktu yang lebih awal."
+    },
+    {
+     "h": "Mengapa susu mengubah teh",
+     "p": "Protein dan lemak susu mengikat tanin teh, melembutkan astringensi dan membulatkan aroma. Itulah sebabnya teh hitam pekat bertanin berpasangan baik dengan susu, manakala teh hijau atau putih halus kehilangan aromanya di bawahnya. Gula bukan sahaja memaniskan tetapi juga menurunkan betapa astringen teh terasa."
     }
    ],
    "ru": [
@@ -15932,6 +17100,10 @@ window.TEAFaiCulture = [
     {
      "h": "Готовим дома — три рецепта из вики",
      "p": "По-гонконгски заварите купажированные листья примерно вдвое крепче обычного, многократно процедите их туда и обратно через ткань или мелкое сито, сначала налейте в чашку несладкое концентрированное молоко, влейте поверх горячий чай и подсластите сахаром. На две чашки хорошо подходят 12 г листьев на 500 мл воды и 60–70 мл концентрированного молока на чашку. Роял милк ти следует рецепту, приведённому в Wikipedia и Namu Wiki: доведите 80–100 мл воды до кипения в маленькой кастрюле, добавьте 4–6 г листьев на 2–3 минуты, влейте 80–200 мл молока, медленно прогрейте на слабом огне и снимите с огня и процедите до того, как молоко закипит, — постоянно помешивайте, чтобы молоко не прилипло и не пригорело. Самый простой британский вариант: один чайный пакетик (3 г листьев) заваривают в 200–300 мл кипятка 3–4 минуты, затем добавляют молоко и сахар; в Британии соотношение составляет примерно девять частей чая на одну часть молока, тогда как корейские вкусы варьируются от 1:1 до 4:1. Домашний чай с молоком храните в холодильнике и выпивайте в тот же день, а если кофеин вам мешает, оставьте его на более ранние часы."
+    },
+    {
+     "h": "Почему молоко меняет чай",
+     "p": "Белки и жир молока связываются с чайными танинами, смягчая терпкость и округляя аромат. Поэтому крепкие танинные чёрные чаи хорошо сочетаются с молоком, а деликатные зелёные или белые чаи теряют под ним аромат. Сахар не только подслащивает, но и снижает то, насколько терпким ощущается чай."
     }
    ],
    "th": [
@@ -15970,6 +17142,10 @@ window.TEAFaiCulture = [
     {
      "h": "ทำเองที่บ้าน — สามสูตรจากวิกิ",
      "p": "สำหรับวิธีแบบฮ่องกง ให้ชงใบชาผสมให้เข้มกว่าปกติประมาณสองเท่า กรองกลับไปกลับมาผ่านผ้าหรือตะแกรงละเอียด ใส่นมระเหยไม่หวานลงในถ้วยก่อน เทชาร้อนลงไป และเติมน้ำตาลให้หวาน สำหรับสองถ้วย ใบชา 12g ในน้ำ 500ml กับนมระเหย 60–70ml ต่อถ้วยกำลังดี ชานมโรยัลทำตามสูตรที่อยู่ในวิกิพีเดียและนามูวิกิ: ต้มน้ำ 80–100ml ในหม้อเล็กให้เดือด ใส่ใบชา 4–6g แช่ไว้ 2–3 นาที เทนม 80–200ml ลงไป อุ่นอย่างช้า ๆ ด้วยไฟอ่อน และยกลงมากรองก่อนนมจะเดือด — คนต่อไปเรื่อย ๆ เพื่อไม่ให้นมติดก้นและไหม้ วิธีแบบอังกฤษที่ง่ายที่สุดคือแช่ถุงชาหนึ่งถุง (ใบชา 3g) ในน้ำเดือด 200–300ml นาน 3–4 นาที แล้วเติมนมและน้ำตาล อังกฤษใช้อัตราส่วนประมาณชาเก้าส่วนต่อนมหนึ่งส่วน ขณะที่รสชาติแบบเกาหลีอยู่ระหว่าง 1:1 ถึง 4:1 เก็บชานมที่ทำเองไว้ในตู้เย็นและดื่มให้หมดภายในวันเดียวกัน และหากคาเฟอีนส่งผลต่อคุณ ควรดื่มในช่วงเช้าของวัน"
+    },
+    {
+     "h": "ทำไมนมเปลี่ยนชา",
+     "p": "โปรตีนและไขมันนมจับกับแทนนินชา ทำให้ความฝาดนุ่มและกลิ่นกลม นั่นคือทำไมชาดำเข้มแทนนินมากเข้ากับนมได้ดี ส่วนชาเขียวหรือขาวละเอียดอ่อนเสียกลิ่นใต้มัน น้ำตาลไม่เพียงทำให้หวานแต่ยังลดความฝาดที่รู้สึก"
     }
    ],
    "tur": [
@@ -16008,6 +17184,10 @@ window.TEAFaiCulture = [
     {
      "h": "Evde yapmak — üç wiki tarifi",
      "p": "Hong Kong usulü için harmanlanmış yaprakları her zamankinden yaklaşık iki kat koyu demleyin, bezden ya da ince bir süzgeçten ileri geri süzün, şekersiz yoğunlaştırılmış sütü önce fincana koyun, sıcak çayı üzerine dökün ve şekerle tatlandırın. İki fincan için 500ml suda 12g yaprak ve fincan başına 60–70ml yoğunlaştırılmış süt iyi sonuç verir. Royal sütlü çay, Wikipedia ve Namu Wiki'de yer alan tarifi izler: küçük bir tencerede 80–100ml suyu kaynatın, 4–6g yaprağı 2–3 dakika ekleyin, 80–200ml sütü dökün, kısık ateşte yavaşça ısıtın ve süt kaynamadan ocaktan alıp süzün — sütün tutmaması ve yanmaması için sürekli karıştırın. En basit Britanya usulünde bir çay poşeti (3g yaprak) 200–300ml kaynar suda 3–4 dakika demlenir, ardından süt ve şeker eklenir; Britanya'da oran yaklaşık dokuz ölçü çaya bir ölçü sütken, Kore damak tadı 1:1 ile 4:1 arasında değişir. Ev yapımı sütlü çayı buzdolabında saklayıp aynı gün için ve kafein sizi rahatsız ediyorsa günün erken saatleriyle sınırlı tutun."
+    },
+    {
+     "h": "Süt çayı neden değiştirir",
+     "p": "Süt proteinleri ve yağı çay tanenlerine bağlanır, burukluğu yumuşatır ve aromayı yuvarlar. Bu yüzden koyu, tanenli siyah çaylar sütle iyi eşleşir, narin yeşil veya beyaz çaylar ise altında aromalarını kaybeder. Şeker sadece tatlandırmaz, çayın ne kadar buruk hissedildiğini de düşürür."
     }
    ],
    "vi": [
@@ -16046,6 +17226,10 @@ window.TEAFaiCulture = [
     {
      "h": "Tự làm tại nhà — ba công thức từ wiki",
      "p": "Theo cách Hồng Kông, pha lá trà phối trộn đậm gấp khoảng hai lần bình thường, lọc qua lại bằng vải hoặc rây mịn, cho sữa bay hơi không đường vào ly trước, rót trà nóng lên trên và làm ngọt bằng đường. Cho hai ly, 12g lá trà trong 500ml nước với 60–70ml sữa bay hơi mỗi ly là vừa. Trà sữa hoàng gia làm theo công thức đăng trên Wikipedia và Namu Wiki: đun sôi 80–100ml nước trong một chiếc nồi nhỏ, cho 4–6g lá trà trong 2–3 phút, rót vào 80–200ml sữa, đun ấm từ từ trên lửa nhỏ, và nhấc xuống lọc trước khi sữa sôi — khuấy liên tục để sữa không bén đáy và cháy. Phiên bản Anh đơn giản nhất ngâm một túi trà (3g lá) trong 200–300ml nước sôi trong 3–4 phút, rồi thêm sữa và đường; ở Anh tỷ lệ khoảng chín phần trà một phần sữa, trong khi khẩu vị Hàn Quốc dao động từ 1:1 đến 4:1. Giữ trà sữa tự làm trong tủ lạnh và uống trong ngày, và nếu caffeine ảnh hưởng đến bạn, hãy uống vào những giờ sớm trong ngày."
+    },
+    {
+     "h": "Vì sao sữa làm thay đổi trà",
+     "p": "Protein và chất béo sữa liên kết với tannin trà, làm mềm vị chát và tròn hương thơm. Đó là vì sao trà đen đậm nhiều tannin hợp với sữa, còn trà xanh hay trắng tinh tế mất hương dưới sữa. Đường không chỉ làm ngọt mà còn hạ cảm giác chát."
     }
    ],
    "yue": [
@@ -16084,6 +17268,10 @@ window.TEAFaiCulture = [
     {
      "h": "喺屋企自己整——三個維基食譜",
      "p": "港式做法：將拼配茶葉以平時約兩倍濃度煲濃，用布袋或者幼篩反覆沖濾，先喺杯入面放無糖淡奶，再沖入熱茶，用砂糖調甜。兩杯份量可用12g茶葉配500ml水，每杯60–70ml淡奶。皇家奶茶就跟維基百科同Namu Wiki所載嘅食譜：喺細煲將80–100ml水煲滾，加入4–6g茶葉焗2–3分鐘，倒入80–200ml牛奶，用細火慢慢加熱，喺牛奶滾之前熄火隔渣；加熱期間要不停攪拌，免得啲奶黐底燶咗。最簡單嘅英式做法係將一個茶包（3g茶葉）放入200–300ml滾水焗3–4分鐘，再加奶同糖；英國嘅比例大約係茶同奶9:1，而韓國人口味就由1:1到4:1都有。自家製奶茶要雪藏並即日飲完；如果對咖啡因敏感，最好喺日頭早啲飲。"
+    },
+    {
+     "h": "牛奶改變茶味嘅原因",
+     "p": "牛奶入面嘅蛋白質同脂肪會同茶嘅澀味成分（單寧）結合，令澀感柔和，仲將香氣包到圓潤。所以濃郁澀口嘅紅茶同牛奶最夾，嬌嫩嘅綠茶、白茶就容易俾牛奶掩蓋香氣。糖唔單止帶嚟甜味，都可以降低對澀感嘅感知。"
     }
    ],
    "zh-CN": [
@@ -16122,6 +17310,10 @@ window.TEAFaiCulture = [
     {
      "h": "在家自制——三个维基食谱",
      "p": "香港式的做法：把拼配茶叶按平时约两倍的浓度煮浓，用布袋或细筛反复冲滤，先在杯中放入无糖淡奶，再冲入热茶，用砂糖调甜。两杯的量可用12g茶叶配500ml水，每杯60–70ml淡奶。皇家奶茶采用维基百科与Namu Wiki记载的食谱：在小锅中将80–100ml水煮沸，加入4–6g茶叶泡2–3分钟，倒入80–200ml牛奶，用小火慢慢加热，在牛奶沸腾前离火过滤；加热时要不停搅拌，以免牛奶粘锅烧焦。最简单的英式做法是把一个茶包（3g茶叶）放入200–300ml沸水中泡3–4分钟，再加奶和糖；英国的比例约为茶与奶9:1，而韩国人的口味则在1:1到4:1之间。自制奶茶请冷藏并在当天喝完；如果对咖啡因敏感，尽量在白天早些时候饮用。"
+    },
+    {
+     "h": "牛奶改变茶味的原因",
+     "p": "牛奶中的蛋白质与脂肪会与茶的涩味成分（单宁）结合，使涩感柔和，并把香气裹得圆润。因此浓郁涩口的红茶与牛奶最相配，娇嫩的绿茶、白茶则容易被牛奶掩盖香气。糖不仅带来甜味，也能降低对涩感的感知。"
     }
    ],
    "zh-TW": [
@@ -16160,6 +17352,10 @@ window.TEAFaiCulture = [
     {
      "h": "在家自製——三個維基食譜",
      "p": "香港式的做法：把拼配茶葉按平時約兩倍的濃度煮濃，用布袋或細篩反覆沖濾，先在杯中放入無糖淡奶，再沖入熱茶，用砂糖調甜。兩杯的量可用12g茶葉配500ml水，每杯60–70ml淡奶。皇家奶茶採用維基百科與Namu Wiki記載的食譜：在小鍋中將80–100ml水煮沸，加入4–6g茶葉泡2–3分鐘，倒入80–200ml牛奶，用小火慢慢加熱，在牛奶沸騰前離火過濾；加熱時要不停攪拌，以免牛奶黏鍋燒焦。最簡單的英式做法是把一個茶包（3g茶葉）放入200–300ml沸水中泡3–4分鐘，再加奶和糖；英國的比例約為茶與奶9:1，而韓國人的口味則在1:1到4:1之間。自製奶茶請冷藏並在當天喝完；如果對咖啡因敏感，盡量在白天早些時候飲用。"
+    },
+    {
+     "h": "牛奶改變茶味的原因",
+     "p": "牛奶中的蛋白質與脂肪會與茶的澀味成分（單寧）結合，使澀感柔和，並把香氣裹得圓潤。因此濃郁澀口的紅茶與牛奶最相配，嬌嫩的綠茶、白茶則容易被牛奶掩蓋香氣。糖不僅帶來甜味，也能降低對澀感的感知。"
     }
    ],
    "pt": [
@@ -16763,6 +17959,10 @@ window.TEAFaiCulture = [
     {
      "h": "كيف تقرأ علامة الدرجة بحكمة",
      "p": "عندما تصادف درجة على عبوة، ضع ثلاثة أشياء في ذهنك. أولًا، الدرجة تصف شكل الورقة، وليست وعدًا بالنكهة. ثانيًا، قد يختلف طعم نوعين من OP اختلافًا كبيرًا بحسب المنشأ وموسم القطف (first flush، second flush). ثالثًا، طابِق الحجم مع طريقة تحضيرك: درجات الأوراق الكاملة للتحضير البطيء بأوراق سائبة، ودرجات الأوراق المكسّرة وfannings لكوب سريع وقوي."
+    },
+    {
+     "h": "الدرجات والسعر",
+     "p": "تسجل حروف الدرجة حجم الورقة وحصة البراعم، لذا يمكن أن تختلف الدرجة نفسها كثيرًا في السعر حسب المنشأ ووقت الحصاد. الدرجات الغنية بالبراعم تميل إلى أن تكون أغلى لأن المادة نادرة، لكن درجات الورقة المكسرة قد تناسب شاربين يريدون كوبًا أقوى. اقرأ المنشأ وموسم الحصاد والمعالجة بجانب الدرجة."
     }
    ],
    "de": [
@@ -16785,6 +17985,10 @@ window.TEAFaiCulture = [
     {
      "h": "Wie man eine Gradbezeichnung klug liest",
      "p": "Wenn Sie auf einer Packung einen Grad sehen, behalten Sie drei Dinge im Kopf. Erstens beschreibt ein Grad die Form des Blattes, kein Geschmacksversprechen. Zweitens können zwei OPs je nach Herkunft und Pflückzeit (First Flush, Second Flush) sehr unterschiedlich schmecken. Drittens stimmen Sie die Größe auf Ihre Zubereitung ab: Ganzblattgrade für langsames Aufbrühen loser Blätter, gebrochene und Fannings-Grade für eine schnelle, starke Tasse."
+    },
+    {
+     "h": "Grade und Preis",
+     "p": "Gradbuchstaben verzeichnen Blattgröße und Knospenanteil, daher kann derselbe Grad je nach Herkunft und Erntezeit stark im Preis variieren. Knospenreiche Grade kosten meist mehr, weil das Material knapp ist, aber Grade mit gebrochenem Blatt können Trinkern passen, die eine stärkere Tasse wollen. Lesen Sie Herkunft, Erntesaison und Verarbeitung neben dem Grad."
     }
    ],
    "en": [
@@ -16833,6 +18037,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cómo leer con acierto una marca de grado",
      "p": "Cuando encuentres un grado en un paquete, ten en cuenta tres cosas. Primero, un grado describe la forma de la hoja, no una promesa de sabor. Segundo, dos OP pueden saber muy distinto según el origen y la época de cosecha (first flush, second flush). Tercero, ajusta el tamaño a tu forma de preparar: grados de hoja entera para una infusión lenta de hojas sueltas, grados rotos y fannings para una taza rápida y fuerte."
+    },
+    {
+     "h": "Grados y precio",
+     "p": "Las letras de grado registran el tamaño de la hoja y la proporción de brotes, así que el mismo grado puede variar mucho de precio según el origen y el momento de cosecha. Los grados con muchos brotes tienden a costar más porque el material es escaso, pero los grados de hoja rota pueden convenir a quien quiere una taza más fuerte. Lee el origen, la temporada de cosecha y la elaboración junto al grado."
     }
    ],
    "fr": [
@@ -16855,6 +18063,10 @@ window.TEAFaiCulture = [
     {
      "h": "Lire une mention de grade avec bon sens",
      "p": "Quand vous rencontrez un grade sur un paquet, gardez trois choses à l'esprit. D'abord, un grade décrit la forme de la feuille, pas une promesse de saveur. Ensuite, deux OP peuvent avoir un goût très différent selon l'origine et la saison de récolte (first flush, second flush). Enfin, adaptez la taille à votre façon d'infuser : les grades de feuille entière pour une infusion lente en vrac, les grades brisés et fannings pour une tasse rapide et corsée."
+    },
+    {
+     "h": "Grades et prix",
+     "p": "Les lettres de grade notent la taille des feuilles et la part de bourgeons, donc le même grade peut varier beaucoup en prix selon l'origine et le moment de la récolte. Les grades riches en bourgeons coûtent en général plus cher parce que la matière est rare, mais les grades en feuilles brisées peuvent convenir à qui veut une tasse plus forte. Lisez l'origine, la saison de récolte et la fabrication en même temps que le grade."
     }
    ],
    "hi": [
@@ -16877,6 +18089,10 @@ window.TEAFaiCulture = [
     {
      "h": "ग्रेड चिह्न को समझदारी से कैसे पढ़ें",
      "p": "जब पैकेट पर कोई ग्रेड देखें, तो तीन बातें ध्यान में रखें। पहली, ग्रेड पत्ती का रूप बताता है, स्वाद का वादा नहीं। दूसरी, मूल स्थान और तुड़ाई के मौसम (first flush, second flush) के आधार पर दो OP का स्वाद बहुत अलग हो सकता है। तीसरी, आकार को अपनी बनाने की विधि से मिलाएँ: धीरे-धीरे बनाई जाने वाली खुली पत्ती वाली चाय के लिए साबुत-पत्ती ग्रेड, और तेज़, कड़क कप के लिए टूटी और fannings ग्रेड।"
+    },
+    {
+     "h": "ग्रेड और कीमत",
+     "p": "ग्रेड अक्षर पत्ती का आकार और कली का हिस्सा दर्ज करते हैं, इसलिए एक ही ग्रेड उत्पत्ति और कटाई के समय के अनुसार कीमत में बहुत बदल सकता है। कली-भारी ग्रेड आमतौर पर अधिक महंगे होते हैं क्योंकि सामग्री दुर्लभ है, लेकिन टूटी पत्ती वाले ग्रेड तेज़ कप चाहने वाले पीने वालों को सूट कर सकते हैं। ग्रेड के साथ उत्पत्ति, कटाई का मौसम और प्रसंस्करण पढ़ें।"
     }
    ],
    "ind": [
@@ -16899,6 +18115,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cara membaca tanda grade dengan bijak",
      "p": "Saat Anda menjumpai grade pada kemasan, ingatlah tiga hal. Pertama, grade menggambarkan bentuk daun, bukan janji rasa. Kedua, dua OP bisa terasa sangat berbeda tergantung asal dan musim petik (first flush, second flush). Ketiga, sesuaikan ukuran dengan cara Anda menyeduh: grade daun utuh untuk penyeduhan daun lepas yang perlahan, grade patahan dan fannings untuk secangkir teh yang cepat dan kuat."
+    },
+    {
+     "h": "Grade dan harga",
+     "p": "Huruf grade mencatat ukuran daun dan bagian pucuk, jadi grade yang sama bisa sangat berbeda harga menurut asal dan waktu panen. Grade berat pucuk cenderung lebih mahal karena bahan langka, tetapi grade daun pecah mungkin cocok untuk peminum yang menginginkan cangkir lebih pekat. Baca asal, musim panen dan pengolahan di samping grade."
     }
    ],
    "it": [
@@ -16947,6 +18167,10 @@ window.TEAFaiCulture = [
     {
      "h": "等級表記を賢く読むコツ",
      "p": "パッケージで等級を見たら、三つのことを一緒に考えてください。第一に、等級は葉の形を示すだけで、味の保証ではありません。第二に、同じOPでも産地と摘採シーズン（ファーストフラッシュ、セカンドフラッシュ）によって味は大きく変わります。第三に、淹れ方に合った大きさを選ぶことが大切です — ゆっくり淹れるリーフティーにはホールリーフの等級、速く濃く飲みたいときはブロークンやファニングスの等級が向いています。"
+    },
+    {
+     "h": "等級と価格の関係",
+     "p": "等級表示は茶葉の大きさと芽の割合の表示なので、同じ等級でも産地と収穫時期によって価格差が大きくなります。芽の多い等級は原料が貴重で高い傾向がありますが、濃い味が欲しければ砕いた茶葉の等級の方が合うこともあります。等級の文字だけを見ず、産地、収穫時期、製法も一緒に読むのがよいです。"
     }
    ],
    "ko": [
@@ -16995,6 +18219,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cara membaca tanda gred dengan bijak",
      "p": "Apabila anda menemui gred pada sesuatu paket, ingat tiga perkara. Pertama, gred menerangkan bentuk daun, bukan janji rasa. Kedua, dua OP boleh mempunyai rasa yang sangat berbeza bergantung pada asal dan musim petikan (first flush, second flush). Ketiga, padankan saiz dengan cara anda membancuh: gred daun penuh untuk bancuhan daun longgar yang perlahan, gred pecah dan fannings untuk secawan teh yang cepat dan kuat."
+    },
+    {
+     "h": "Gred dan harga",
+     "p": "Huruf gred merekodkan saiz daun dan bahagian tunas, jadi gred yang sama boleh berbeza banyak harga mengikut asal dan masa tuaian. Gred berat tunas cenderung lebih mahal kerana bahan jarang, tetapi gred daun pecah mungkin sesuai untuk peminum yang mahukan cawan lebih pekat. Baca asal, musim tuaian dan pemprosesan di samping gred."
     }
    ],
    "ru": [
@@ -17017,6 +18245,10 @@ window.TEAFaiCulture = [
     {
      "h": "Как разумно читать обозначение сорта",
      "p": "Встретив сорт на пачке, держите в уме три вещи. Во-первых, сорт описывает форму листа, а не обещает вкус. Во-вторых, два OP могут сильно отличаться по вкусу в зависимости от происхождения и сезона сбора (first flush, second flush). В-третьих, подбирайте размер под свой способ заваривания: сорта цельного листа — для медленного заваривания рассыпного чая, ломаные сорта и fannings — для быстрой крепкой чашки."
+    },
+    {
+     "h": "Сорта и цена",
+     "p": "Буквы сорта записывают размер листа и долю почек, поэтому один и тот же сорт может сильно различаться в цене по происхождению и времени сбора. Сорта с большим количеством почек обычно стоят дороже, потому что материал редок, но сорта с ломаным листом могут подойти тем, кто хочет чашку покрепче. Читайте происхождение, сезон сбора и обработку рядом с сортом."
     }
    ],
    "th": [
@@ -17039,6 +18271,10 @@ window.TEAFaiCulture = [
     {
      "h": "วิธีอ่านเครื่องหมายเกรดอย่างชาญฉลาด",
      "p": "เมื่อเจอเกรดบนซอง ให้จำสามสิ่งไว้ หนึ่ง เกรดอธิบายรูปทรงของใบ ไม่ใช่คำสัญญาเรื่องรสชาติ สอง ชา OP สองตัวอาจมีรสชาติต่างกันมาก ขึ้นอยู่กับแหล่งกำเนิดและฤดูเก็บเกี่ยว (first flush, second flush) สาม เลือกขนาดให้เข้ากับวิธีชงของคุณ: เกรดใบเต็มใบสำหรับการชงใบชาแบบช้า ๆ ส่วนเกรดใบแตกและ fannings สำหรับถ้วยที่เร็วและเข้ม"
+    },
+    {
+     "h": "เกรดและราคา",
+     "p": "ตัวอักษรเกรดบันทึกขนาดใบและสัดส่วนยอด ดังนั้นเกรดเดียวกันอาจต่างราคามากตามแหล่งกำเนิดและเวลาเก็บเกี่ยว เกรดยอดมากมักแพงกว่าเพราะวัตถุดิบหายาก แต่เกรดใบแตกอาจเหมาะกับผู้ดื่มที่ต้องการถ้วยเข้มกว่า อ่านแหล่งกำเนิด ฤดูเก็บเกี่ยว และการแปรรูปข้างเกรด"
     }
    ],
    "tur": [
@@ -17061,6 +18297,10 @@ window.TEAFaiCulture = [
     {
      "h": "Derece işaretini akıllıca okumak",
      "p": "Bir pakette bir dereceyle karşılaştığınızda üç şeyi aklınızda tutun. Birincisi, derece yaprağın biçimini anlatır, lezzet vaadi değildir. İkincisi, iki OP, kökene ve toplama mevsimine (first flush, second flush) göre çok farklı tatlar verebilir. Üçüncüsü, boyutu demleme şeklinizle eşleştirin: yavaş yaprak çay demlemesi için bütün yaprak dereceleri, hızlı ve güçlü bir fincan için kırık ve fannings dereceleri."
+    },
+    {
+     "h": "Dereceler ve fiyat",
+     "p": "Derece harfleri yaprak boyutunu ve tomurcuk payını kaydeder, bu yüzden aynı derece kökene ve hasat zamanına göre fiyatta çok değişebilir. Tomurcuk ağırlıklı dereceler malzeme kıt olduğu için genellikle daha pahalıdır, ama kırık yaprak dereceleri daha koyu bir fincan isteyen içicilere uyabilir. Derecenin yanında kökeni, hasat mevsimini ve işlemeyi okuyun."
     }
    ],
    "vi": [
@@ -17083,6 +18323,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cách đọc ký hiệu cấp hạng một cách khôn ngoan",
      "p": "Khi gặp một cấp hạng trên gói trà, hãy ghi nhớ ba điều. Thứ nhất, cấp hạng mô tả hình dạng của lá, không phải lời hứa về hương vị. Thứ hai, hai loại OP có thể có vị rất khác nhau tùy thuộc vào vùng trồng và mùa hái (first flush, second flush). Thứ ba, hãy chọn kích thước phù hợp với cách pha của bạn: cấp lá nguyên cho cách pha lá rời chậm rãi, cấp lá vỡ và fannings cho một tách trà nhanh và đậm."
+    },
+    {
+     "h": "Cấp hạng và giá",
+     "p": "Chữ cấp hạng ghi kích thước lá và tỉ lệ búp, nên cùng cấp có thể khác giá nhiều theo nguồn gốc và thời điểm thu hoạch. Cấp nhiều búp thường đắt hơn vì nguyên liệu khan hiếm, nhưng cấp lá vụn có thể hợp người muốn tách đậm hơn. Đọc nguồn gốc, mùa thu hoạch và chế biến cùng với cấp hạng."
     }
    ],
    "yue": [
@@ -17105,6 +18349,10 @@ window.TEAFaiCulture = [
     {
      "h": "醒目睇懂等級標記",
      "p": "睇包裝上面嘅等級嗰陣，請同時記住三點。第一，等級只係葉形，唔係味道嘅保證。第二，同樣係OP，產地同採摘季節（頭水、二水）唔同，味道可以差好遠。第三，按沖泡方式揀大小：慢慢泡嘅散茶揀成葉等級，想快啲飲濃茶就揀碎葉同碎末等級。"
+    },
+    {
+     "h": "等級同價錢嘅關係",
+     "p": "等級標註記嘅係葉片大小同芽嘅比例，同一等級都會因產地同採摘時期唔同而價錢差好遠。芽多嘅等級原料稀少，往往更貴；不過如果想要濃郁味道，碎葉等級反而可能更合適。唔好淨係睇等級字母，要將產地、採摘時期同製茶方式一齊讀。"
     }
    ],
    "zh-CN": [
@@ -17127,6 +18375,10 @@ window.TEAFaiCulture = [
     {
      "h": "聪明读懂等级标记",
      "p": "看包装上的等级时，请同时记住三点。第一，等级只是叶形，不是味道的保证。第二，同为OP，产地与采摘季节（头水、二水）不同，味道可以差很多。第三，按冲泡方式选大小：慢慢泡的散茶选整叶等级，想快速喝浓茶就选碎叶与碎末等级。"
+    },
+    {
+     "h": "等级与价格的关系",
+     "p": "等级标注记的是叶片大小与芽的比例，同一等级也会因产地与采摘时期不同而价格悬殊。芽多的等级原料稀少，往往更贵；但若想要浓郁的味道，碎叶等级反而可能更合适。不要只看等级字母，应把产地、采摘时期与制茶方式一起读。"
     }
    ],
    "zh-TW": [
@@ -17149,6 +18401,10 @@ window.TEAFaiCulture = [
     {
      "h": "聰明讀懂等級標記",
      "p": "看包裝上的等級時，請同時記住三點。第一，等級只是葉形，不是味道的保證。第二，同為OP，產地與採摘季節（頭水、二水）不同，味道可以差很多。第三，按沖泡方式選大小：慢慢泡的散茶選整葉等級，想快速喝濃茶就選碎葉與碎末等級。"
+    },
+    {
+     "h": "等級與價格的關係",
+     "p": "等級標註記的是葉片大小與芽的比例，同一等級也會因產地與採摘時期不同而價格懸殊。芽多的等級原料稀少，往往更貴；但若想要濃郁的味道，碎葉等級反而可能更合適。不要只看等級字母，應把產地、採摘時期與製茶方式一起讀。"
     }
    ],
    "pt": [
