@@ -3636,11 +3636,11 @@
     var note = count ? radarText(17).replace("{n}", count) : radarText(18);
     return { avg: avg, count: count, title: title, note: note };
   }
-  /* 티키피디아 관능 평가표 — 무카페인 제외 433종은 차종마다 세 번 평가해
-     평가 3개가 보이게 합니다(sensory.js). 기본(최종 검수) 1개에 추가 평가를
-     더하되, 회원 평균이 켜진 차(예: 철관음)는 추가 1개만, 회원 평가가 없는
-     차는 추가 2개를 보여 총 3개입니다. 무카페인은 기존 기본 1개 그대로입니다.
-     회원 평균은 아래에 기존대로 분리해 보여 줍니다. */
+  /* 관능 평가표 — 무카페인 제외 433종은 차종마다 평가 총 3개를 하나의
+     관능 평가표 아래 번호로 보여 줍니다(sensory.js). 회원 평가가 있으면
+     그 평균이 3개 중 하나로 들어가고(예: 철관음), 없으면 기본 평가에
+     추가 평가 2개를 더해 3개입니다. 무카페인은 기존 기본 평가와 회원
+     평균 표시를 그대로 한 구획 안에 보여 줍니다. */
   function sensoryScoresRaw(raw) {
     if (!raw || raw.length !== 12) return null;
     var ids = ["floral", "fruit", "medicinal", "roast", "grain", "herb",
@@ -3660,26 +3660,30 @@
     var data = sensoryData(item);
     var basic = basicSensoryScores(item);
     var extras = extraSensoryScores(item);
-    var html = "";
+    var evals = [];
     if (basic) {
       var caution = (item.id === "herb-iris" || item.id === "herb-freesia")
         ? " " + radarText(23) : "";
-      var numbered = extras.length > 0;
-      html += '<div class="detail sensory-detail sensory-basic"><h4>' +
-        esc(radarText(20) + (numbered ? " 1" : "")) + "</h4>" +
-        flavorRadarHtml(basic, false, null, true) +
-        '<p class="sensory-note">' + esc(radarText(21) + caution) + "</p></div>";
+      evals.push({ scores: basic, note: radarText(21) + caution });
+      /* 회원 평균이 있으면 그 평균까지 총 3개, 없으면 추가 평가로 3개 */
       var showExtras = data.count > 0 ? 1 : 2;
-      extras.slice(0, showExtras).forEach(function (scores, i) {
-        html += '<div class="detail sensory-detail sensory-basic"><h4>' +
-          esc(radarText(20) + " " + (i + 2)) + "</h4>" +
-          flavorRadarHtml(scores, false, null, true) +
-          '<p class="sensory-note">' + esc(radarText(21)) + "</p></div>";
+      extras.slice(0, showExtras).forEach(function (scores) {
+        evals.push({ scores: scores, note: radarText(21) });
       });
     }
-    html += '<div class="detail sensory-detail"><h4>' + esc(radarText(22)) + "</h4>" +
-      flavorRadarHtml(data.avg, false, null, true) +
-      '<p class="sensory-note">' + esc(data.note) + "</p></div>";
+    /* 회원 평균: 평가가 있으면 3개 중 하나, 무카페인처럼 추가 평가가
+       없는 차는 기존대로 회원 평균 구획을 함께 보여 줍니다. */
+    if (data.count > 0 || !extras.length) {
+      evals.push({ scores: data.avg, note: data.note });
+    }
+    var html = '<div class="detail sensory-detail"><h4>' +
+      esc(radarText(15)) + "</h4>";
+    evals.forEach(function (ev, i) {
+      html += '<div class="sensory-eval"><h5>' + esc(radarText(15) + " " + (i + 1)) +
+        "</h5>" + flavorRadarHtml(ev.scores, false, null, true) +
+        '<p class="sensory-note">' + esc(ev.note) + "</p></div>";
+    });
+    html += "</div>";
     return html;
   }
   function fillSensory(card) {

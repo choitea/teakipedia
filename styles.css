@@ -8519,6 +8519,8 @@ h3 {
 .records-stats .flavor-radars.is-readonly { max-width: none; margin-top: 0; }
 .sensory-detail .flavor-radars.is-readonly { max-width: none; margin-top: 0; }
 .sensory-note { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.sensory-eval { margin-top: 14px; }
+.sensory-eval h5 { margin: 0 0 4px; font-size: 12px; font-weight: 700; color: var(--muted); }
 .records-stats .stat-none { margin-top: 8px; }
 @media (max-width: 380px) { .radar-label { font-size: 10px; } }
 
