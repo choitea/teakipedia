@@ -105,7 +105,7 @@
     sw: "reading_sw.js",
     ja: "reading_ja.js",
     my: ["reading_my.js", "reading_my2.js"],
-    km: "reading_km.js"
+    km: ["reading_km.js", "reading_km2.js"]
   };
   var readingPackState = {};
   var readingPackWaiters = {};
