@@ -2256,6 +2256,38 @@
     if (p && p.m === "exact" && !p.lic && !p.cr && !p.pg) return t("photo.teakipediaSource");
     return p && p.m === "exact" ? t("photo.exact") : p && p.m === "similar" ? t("photo.similar") : t("photo.family");
   }
+  var PHOTO_ZOOM_HINT = {
+    ko: "줌인해서 선명한 찻잎을 감상하세요.",
+    en: "Zoom in to admire the tea leaves in crisp detail.",
+    "zh-CN": "放大欣赏清晰的茶叶。",
+    "zh-TW": "放大欣賞清晰的茶葉。",
+    ja: "ズームインして、鮮明な茶葉をお楽しみください。",
+    hi: "ज़ूम इन करके चाय की पत्तियों को स्पष्ट रूप से देखें।",
+    yue: "放大嚟欣賞清晰嘅茶葉。",
+    ar: "كبّر الصورة للاستمتاع بأوراق الشاي بوضوح.",
+    vi: "Phóng to để ngắm lá trà rõ nét.",
+    fr: "Zoomez pour admirer les feuilles de thé en toute netteté.",
+    th: "ซูมเข้าเพื่อชมใบชาอย่างคมชัด",
+    es: "Amplía para admirar las hojas de té con nitidez.",
+    ru: "Увеличьте, чтобы рассмотреть чайные листья во всей чёткости.",
+    tur: "Çay yapraklarını net bir şekilde görmek için yakınlaştırın.",
+    it: "Ingrandisci per ammirare le foglie di tè in tutta la loro nitidezza.",
+    ms: "Zum masuk untuk menghayati daun teh dengan jelas.",
+    sw: "Kuza ili kufurahia majani ya chai kwa uwazi.",
+    my: "လက်ဖက်ရွက်များကို ရှင်းလင်းစွာ ကြည့်ရှုရန် ချဲ့ကြည့်ပါ။",
+    km: "ពង្រីកដើម្បីមើលស្លឹកតែឱ្យច្បាស់។",
+    mn: "Цайны навчийг тод харахын тулд томруулна уу.",
+    ind: "Perbesar untuk menikmati daun teh dengan jelas.",
+    tl: "I-zoom in upang humanga sa malinaw na dahon ng tsaa.",
+    pt: "Amplie para apreciar as folhas de chá com nitidez.",
+    he: "הגדילו כדי ליהנות מעלי התה בחדות.",
+    de: "Zoomen Sie hinein, um die Teeblätter in scharfen Details zu bewundern.",
+    sv: "Zooma in för att beundra tebladen i skarp detalj.",
+    da: "Zoom ind for at beundre tebladene i skarp detalje.",
+    nl: "Zoom in om de theebladeren scherp te bewonderen.",
+    pl: "Powiększ, aby podziwiać liście herbaty w wyraźnych szczegółach.",
+    fi: "Lähentä ihaillaksesi teenlehtiä terävästi."
+  };
   function teaPhotoHtml(item) {
     var p = item.photo;
     if (!p) return "";
@@ -2285,7 +2317,9 @@
       '" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="' +
       esc(item.name) +
       '" width="1120" height="1120" /><span class="detail-photo-mask" aria-hidden="true"></span></span>' +
-      '<figcaption><span class="ph-tag">' +
+      '<figcaption><span class="ph-zoom-hint">' +
+      esc(PHOTO_ZOOM_HINT[lang] || PHOTO_ZOOM_HINT.en) +
+      '</span><span class="ph-tag">' +
       esc(tag) +
       "</span>" +
       credit +

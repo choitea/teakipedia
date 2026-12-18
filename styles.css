@@ -8691,3 +8691,15 @@ img[data-save-photo] {
   height: 100%;
   aspect-ratio: auto;
 }
+
+/* 사진 줌인 안내 (2026-12-19 CHOI): 동그라미와 Source 표기 사이에 두고,
+   Source 표기는 안내 아래로 내려 공간을 확보합니다. */
+.tea-photo .ph-zoom-hint {
+  display: block;
+  margin: 8px 0 6px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  font-weight: 600;
+  color: #4c554d;
+  text-align: center;
+}
