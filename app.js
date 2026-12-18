@@ -84,7 +84,8 @@
   var READING_PACKS = {
     ar: "reading_ar.js",
     hi: ["reading_hi.js", "reading_hi2.js"],
-    vi: "reading_vi.js"
+    vi: "reading_vi.js",
+    fr: "reading_fr.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
