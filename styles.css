@@ -8671,3 +8671,23 @@ img[data-save-photo] {
 .tea-photo.save-ready .ph-tag {
   display: inline-block;
 }
+
+/* 사진 마스크 넘침 수정 (2026-12-19 CHOI 실제 화면): 저장 준비 상태의
+   overflow:visible 때문에 4배 사진 레이어가 흰 바탕 밖으로 새어 보였습니다.
+   사진은 컨테이너 안에서만 보이고 흰 바탕이 동그라미 밖을 완전히 덮습니다. */
+.tea-photo {
+  overflow: hidden;
+}
+.detail-circle,
+.tea-photo.save-ready .detail-circle {
+  position: relative;
+  overflow: hidden !important;
+  border-radius: 0;
+  background: #fff;
+}
+.detail-photo-mask {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
