@@ -104,7 +104,7 @@
     tl: "reading_tl.js",
     sw: "reading_sw.js",
     ja: "reading_ja.js",
-    my: "reading_my.js"
+    my: ["reading_my.js", "reading_my2.js"]
   };
   var readingPackState = {};
   var readingPackWaiters = {};
