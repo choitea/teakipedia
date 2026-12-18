@@ -22123,6 +22123,8 @@ window.TEAFaiI18N = (function () {
     "fi": {"marks.empty": "Yhtään teetä ei ole vielä merkitty {mark}. Napauta {mark}-painiketta teen tiedoissa."}
   };
   var YUE47 = {"marks.empty": "仲未有茶標記做{mark}。喺茶嘅詳情頁撳{mark}掣試下。"};
+  /* 2026-12-19 번역 감사 UI 수정: 광동어 exam.title + 플레이스홀더 2건 */
+  var YUE48 = {"exam.title": "茶知識測驗", "a11y.delete": "刪除{name}嘅記錄", "toast.done": "{name}第{n}泡泡好喇，請拎走茶葉"};
 
   /* ── 2026-12-14 V75: 다원 제품 DB+스토어 동시 등록 기본 (CHOI 결정) ── */
   var V75 = {
@@ -26384,7 +26386,42 @@ window.TEAFaiI18N = (function () {
     }
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79];
+  /* ── 2026-12-19 V80: 번역 감사 UI 수정 (bag.tabBag 28개 언어·exam.title·
+     member.makerF3/upload.prodLead 22개 언어·ja 플레이스홀더 8건·ja pv.r2.k/pv.r3.k.
+     광동어 exam.title·a11y.delete·toast.done은 YUE48 오버레이) ── */
+  var V80 = {
+    "ko": {"bag.tabBag": "티백", "exam.title": "차 지식 퀴즈"},
+    "en": {"bag.tabBag": "Tea bag", "exam.title": "Tea Knowledge Quiz"},
+    "zh-CN": {"bag.tabBag": "茶包", "exam.title": "茶知识测验"},
+    "zh-TW": {"bag.tabBag": "茶包", "exam.title": "茶知識測驗"},
+    "ja": {"exam.title": "お茶知識クイズ", "member.makerF3": "自社の販売リンクでストアに製品を登録", "upload.prodLead": "製品はストアにのみ登録されます（茶園会員）。審査後にストアへ反映され、茶葉データベースは運営チームのみが登録します。", "a11y.delete": "{name} の記録を削除", "toast.done": "{name} {n}煎目、できあがりです。茶葉を取り出してください", "timer.thirdNote": "このお茶は1〜2煎が適しています。3煎目は香りが減り渋みが前に出るので短く楽しんでください。({basis})", "adjust.plus": "+{n}秒", "adjust.minus": "{n}秒", "info.tempValue": "{range} · 分量は{temp}℃基準", "info.leafValue": "{leaf} / {water} — {ratio}", "info.thisValue": "{dur}（1煎目基準 {base}）", "pv.r2.k": "茶室登録の申請", "pv.r3.k": "茶園製品の登録"},
+    "hi": {"bag.tabBag": "टी बैग", "exam.title": "चाय ज्ञान क्विज़", "member.makerF3": "अपने बिक्री लिंक के साथ स्टोर में उत्पाद दर्ज करें", "upload.prodLead": "आपका उत्पाद केवल स्टोर में दर्ज होता है (चाय बागान स्तर)। समीक्षा के बाद यह स्टोर में दिखता है; पत्ती-चाय डेटाबेस केवल Teakipedia टीम संभालती है।"},
+    "ar": {"bag.tabBag": "أكياس الشاي", "exam.title": "اختبار معلومات الشاي", "member.makerF3": "إدراج المنتجات في المتجر برابط البيع الخاص بكم", "upload.prodLead": "يُدرج منتجكم في المتجر فقط (فئة حديقة الشاي). يظهر في المتجر بعد المراجعة؛ وقاعدة بيانات شاي الأوراق يديرها فريق Teakipedia فقط."},
+    "vi": {"bag.tabBag": "Túi trà", "exam.title": "Đố vui kiến thức trà", "member.makerF3": "Đăng sản phẩm lên cửa hàng bằng liên kết bán hàng của bạn", "upload.prodLead": "Sản phẩm của bạn chỉ được đăng lên cửa hàng (hạng Vườn trà). Sản phẩm xuất hiện trong cửa hàng sau khi kiểm duyệt; cơ sở dữ liệu trà lá chỉ do đội Teakipedia quản lý."},
+    "fr": {"bag.tabBag": "Sachets de thé", "exam.title": "Quiz de connaissances sur le thé", "member.makerF3": "Produits référencés dans la boutique avec votre propre lien de vente", "upload.prodLead": "Votre produit n'est référencé que dans la boutique (niveau Jardin de Thé). Il y apparaît après vérification ; la base de données des thés en feuilles est gérée uniquement par l'équipe Teakipedia."},
+    "th": {"bag.tabBag": "ชาซอง", "exam.title": "แบบทดสอบความรู้เรื่องชา", "member.makerF3": "ลงทะเบียนสินค้าในร้านค้าด้วยลิงก์ขายของคุณเอง", "upload.prodLead": "สินค้าของคุณจะลงทะเบียนในร้านค้าเท่านั้น (ระดับสวนชา) จะแสดงในร้านค้าหลังการตรวจสอบ ฐานข้อมูลชาใบดูแลโดยทีม Teakipedia เท่านั้น"},
+    "es": {"bag.tabBag": "Bolsitas de té", "exam.title": "Quiz de conocimientos de té", "member.makerF3": "Productos en la tienda con tu propio enlace de venta", "upload.prodLead": "Tu producto se registra solo en la tienda (nivel Jardín de Té). Aparece en la tienda tras la revisión; la base de datos de té en hoja la gestiona solo el equipo de Teakipedia."},
+    "ru": {"bag.tabBag": "Чайные пакетики", "exam.title": "Викторина о чае", "member.makerF3": "Товары в магазине с вашей собственной ссылкой на продажу", "upload.prodLead": "Ваш товар размещается только в магазине (уровень «Чайный сад»). Он появится в магазине после проверки; базу данных листового чая ведёт только команда Teakipedia."},
+    "tur": {"bag.tabBag": "Poşet çay", "exam.title": "Çay Bilgi Testi", "member.makerF3": "Kendi satış bağlantınızla mağazada ürün listeleme", "upload.prodLead": "Ürününüz yalnızca mağazada listelenir (Çay Bahçesi kademesi). İncelemeden sonra mağazada görünür; yaprak çay veritabanını yalnızca Teakipedia ekibi yönetir."},
+    "it": {"bag.tabBag": "Bustine di tè", "exam.title": "Quiz di conoscenza del tè", "member.makerF3": "Prodotti in negozio con il tuo link di vendita", "upload.prodLead": "Il tuo prodotto è inserito solo nel negozio (livello Giardino del Tè). Appare nel negozio dopo la revisione; il database del tè in foglie è gestito solo dal team Teakipedia."},
+    "ms": {"bag.tabBag": "Uncang teh", "exam.title": "Kuiz Pengetahuan Teh", "member.makerF3": "Produk disenaraikan di kedai dengan pautan jualan anda sendiri", "upload.prodLead": "Produk anda disenaraikan di kedai sahaja (peringkat Taman Teh). Ia muncul di kedai selepas semakan; pangkalan data teh daun diuruskan oleh pasukan Teakipedia sahaja."},
+    "sw": {"bag.tabBag": "Mifuko ya chai", "exam.title": "Jaribio la Maarifa ya Chai"},
+    "my": {"bag.tabBag": "လက်ဖက်ရည်ထုပ်", "exam.title": "လက်ဖက်ရည် အသိပညာ စမ်းသပ်မှု", "member.makerF3": "သင့်ကိုယ်ပိုင် အရောင်းလင့်ခ်ဖြင့် စတိုးတွင် ထုတ်ကုန်များ စာရင်းသွင်းခြင်း", "upload.prodLead": "သင့်ထုတ်ကုန်ကို စတိုးတွင်သာ စာရင်းသွင်းပါသည် (လက်ဖက်ခြံ အဆင့်)။ စစ်ဆေးပြီးနောက် စတိုးတွင် ပေါ်လာမည်၊ လက်ဖက်ရွက် ဒေတာဘေ့စ်ကို Teakipedia အဖွဲ့ကသာ စီမံသည်။"},
+    "km": {"bag.tabBag": "ថង់តែ", "exam.title": "សំណួរចំនេះដឹងតែ", "member.makerF3": "ផលិតផលត្រូវបានចុះបញ្ជីក្នុងហាងជាមួយតំណលក់ផ្ទាល់ខ្លួនរបស់អ្នក", "upload.prodLead": "ផលិតផលរបស់អ្នកត្រូវបានចុះបញ្ជីតែក្នុងហាងប៉ុណ្ណោះ (កម្រិតសួនតែ)។ វានឹងបង្ហាញក្នុងហាងបន្ទាប់ពីការត្រួតពិនិត្យ មូលដ្ឋានទិន្នន័យតែស្លឹកត្រូវបានគ្រប់គ្រងដោយក្រុម Teakipedia តែប៉ុណ្ណោះ។"},
+    "mn": {"bag.tabBag": "Цайны уут", "exam.title": "Цайны мэдлэгийн тест", "member.makerF3": "Өөрийн борлуулалтын холбоосоор дэлгүүрт бүтээгдэхүүн бүртгэх", "upload.prodLead": "Таны бүтээгдэхүүн зөвхөн дэлгүүрт бүртгэгдэнэ (Цайны цэцэрлэг түвшин). Шалгалтын дараа дэлгүүрт гарна; навчит цайны мэдээллийн санг зөвхөн Teakipedia баг хариуцна."},
+    "ind": {"bag.tabBag": "Kantong teh", "exam.title": "Kuis Pengetahuan Teh", "member.makerF3": "Produk terdaftar di toko dengan tautan penjualan Anda sendiri", "upload.prodLead": "Produk Anda hanya terdaftar di toko (tingkatan Kebun Teh). Produk muncul di toko setelah peninjauan; basis data teh daun hanya dikelola oleh tim Teakipedia."},
+    "tl": {"bag.tabBag": "Tea bag", "exam.title": "Quiz sa Kaalaman sa Tsaa"},
+    "pt": {"bag.tabBag": "Sachês de chá", "exam.title": "Quiz de conhecimentos sobre chá", "member.makerF3": "Produtos listados na loja com o seu próprio link de vendas", "upload.prodLead": "O seu produto é listado apenas na loja (nível Jardim de Chá). Aparece na loja após revisão; a base de dados de chá em folha é gerida apenas pela equipa Teakipedia."},
+    "he": {"bag.tabBag": "שקיות תה", "exam.title": "חידון ידע בתה"},
+    "de": {"bag.tabBag": "Teebeutel", "exam.title": "Tee-Wissensquiz", "member.makerF3": "Produkte im Shop mit Ihrem eigenen Verkaufslink", "upload.prodLead": "Ihr Produkt wird nur im Shop gelistet (Stufe Teegarten). Es erscheint nach Prüfung im Shop; die Blatttee-Datenbank wird nur vom Teakipedia-Team gepflegt."},
+    "sv": {"bag.tabBag": "Tepåsar", "exam.title": "Kunskapsquiz om te", "member.makerF3": "Produkter i butiken med din egen försäljningslänk", "upload.prodLead": "Din produkt listas endast i butiken (nivån Teträdgård). Den visas i butiken efter granskning; bladtedatabasen sköts endast av Teakipedia-teamet."},
+    "da": {"bag.tabBag": "Teposer", "exam.title": "Tevidensquiz", "member.makerF3": "Produkter i butikken med dit eget salgslink", "upload.prodLead": "Dit produkt vises kun i butikken (Tehave-niveau). Det vises i butikken efter gennemgang; bladte-databasen vedligeholdes kun af Teakipedia-teamet."},
+    "nl": {"bag.tabBag": "Theezakjes", "exam.title": "Theekennisquiz", "member.makerF3": "Producten in de winkel met uw eigen verkoop-link", "upload.prodLead": "Uw product wordt alleen in de winkel vermeld (Theetuin-niveau). Het verschijnt na controle in de winkel; de bladtheedatabase wordt alleen door het Teakipedia-team beheerd."},
+    "pl": {"bag.tabBag": "Torebki herbaty", "exam.title": "Quiz wiedzy o herbacie", "member.makerF3": "Produkty w sklepie z własnym linkiem sprzedaży", "upload.prodLead": "Twój produkt jest umieszczany tylko w sklepie (poziom Ogród Herbaty). Pojawia się w sklepie po weryfikacji; bazę herbat liściastych prowadzi wyłącznie zespół Teakipedia."},
+    "fi": {"bag.tabBag": "Teepussit", "exam.title": "Teetietovisa", "member.makerF3": "Tuotteet kaupassa omalla myyntilinkilläsi", "upload.prodLead": "Tuotteesi listataan vain kauppaan (Teetarha-taso). Se näkyy kaupassa tarkistuksen jälkeen; lehtiteetietokantaa ylläpitää vain Teakipedia-tiimi."}
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80];
 
 
   /* ============================================================
@@ -26416,6 +26453,13 @@ window.TEAFaiI18N = (function () {
       heldSai.push(m);
       return "\uE010" + (heldSai.length - 1) + "\uE011";
     });
+    /* 干擾의 干은 마른 乾이 아니고, 睇吓의 吓는 광동어 조사라 그대로 둡니다
+       (2026-12-19 번역 감사: 干擾→乾擾·睇吓→睇嚇 변환 부작용) */
+    var heldS2t = [];
+    out = out.replace(/干擾|干扰|睇吓/g, function (m) {
+      heldS2t.push(m === "干扰" ? "干擾" : m);
+      return "\uE012" + (heldS2t.length - 1) + "\uE013";
+    });
     for (var i = 0; i < S2T_PHRASES.length; i++) {
       if (out.indexOf(S2T_PHRASES[i][0]) >= 0) out = out.split(S2T_PHRASES[i][0]).join(S2T_PHRASES[i][1]);
     }
@@ -26430,6 +26474,9 @@ window.TEAFaiI18N = (function () {
     }
     for (var h = 0; h < heldSai.length; h++) {
       res = res.split("\uE010" + h + "\uE011").join(heldSai[h]);
+    }
+    for (var h2 = 0; h2 < heldS2t.length; h2++) {
+      res = res.split("\uE012" + h2 + "\uE013").join(heldS2t[h2]);
     }
     return res;
   }
@@ -26467,7 +26514,7 @@ window.TEAFaiI18N = (function () {
     ["小吃", "小食"], ["燙手", "辣手"], ["燙口", "辣口"],
     ["裡面", "入面"], ["心裡", "心入面"], ["手裡", "手入面"], ["口裡", "口入面"], ["嘴裡", "口入面"], ["杯裡", "杯入面"], ["壺裡", "壺入面"], ["鍋裡", "鍋入面"], ["碗裡", "碗入面"], ["水裡", "水入面"], ["茶裡", "茶入面"], ["湯裡", "湯入面"], ["葉裡", "葉入面"], ["花裡", "花入面"], ["山裡", "山入面"], ["林裡", "林入面"], ["園裡", "園入面"], ["店裡", "店入面"], ["館裡", "館入面"], ["房裡", "房入面"], ["屋裡", "屋入面"]
   ];
-  var YUE_PROTECT = ["溫和", "和平", "和諧", "柔和", "調和", "和睦", "和氣", "和善", "和藹", "和順", "和緩", "和暖", "和煦", "返回", "回覆", "回復", "回應", "回顧", "回憶", "回味", "回甘", "不過", "不斷", "不妨", "不如", "不論", "不時", "不免", "不禁", "不由", "不覺", "不料", "目的", "的確", "的士", "標的", "為了", "了解", "除了", "明了", "了結", "了斷", "著急", "著名", "顯著", "著重", "著作", "看守", "看護", "小說", "傳說", "吃力", "存在", "在乎", "在於", "在意", "在場", "實在", "內在", "外在", "所在", "還原", "歸還", "還錢", "還債", "人才", "天才", "秀才", "才華", "才幹", "給予", "供給", "給付", "把握", "把手", "被子", "參與", "與其", "酒吧", "茶吧", "網吧", "走廊", "走私", "車站", "站台", "睡衣", "小心", "小時", "小店", "小鎮", "小村", "小城", "小路", "小河", "小溪", "大小", "小巧", "細小", "其他", "於是", "沉沒", "淹沒", "埋沒", "出沒", "沒落", "沒收", "無論", "無比", "無限", "無聊", "無奈", "無疑", "無花果", "非常", "除非", "細膩", "細緻", "細心", "細節", "細菌", "細胞", "點心", "點頭", "點綴", "點燃", "點火", "點茶", "時刻", "立刻", "馬上", "原來", "後來", "未來", "過來", "起來", "看來", "說來", "想來", "聽來", "聞來", "嚐來", "吃來", "喝來", "買來", "賣來", "用來", "拿來", "帶來", "送來", "寄來", "傳來", "飄來", "吹來", "流來", "湧來", "襲來", "撲來", "奔來", "跑來", "走來", "行來", "坐來", "站來", "躺來", "睡來", "醒來", "夢來", "想起來", "看起來", "聽起來", "聞起來", "吃起來", "喝起來", "用起來", "做起來", "買起來", "賣起來", "泡起來", "浸起來", "煮起來", "燒起來", "熱起來", "涼起來", "冷起來", "暖起來", "乾起來", "濕起來", "香起來", "甜起來", "苦起來", "澀起來", "濃起來", "淡起來", "醇起來", "厚起來", "薄起來", "粗起來", "細起來", "大起來", "小起來", "多起來", "少起來", "高起來", "低起來", "長起來", "短起來", "寬起來", "窄起來", "深起來", "淺起來", "明起來", "暗起來", "清起來", "濁起來", "新起來", "舊起來", "老起來", "嫩起來", "生起來", "熟起來", "活起來", "死起來", "動起來", "靜起來", "快起來", "慢起來", "早起來", "晚起來", "遲起來", "忙起來", "閒起來", "累起來", "困起來", "餓起來", "渴起來", "飽起來", "醉起來", "醒起來", "睡起來", "夢起來", "哭起來", "笑起來", "喊起來", "叫起來", "唱起來", "跳起來", "跑起來", "走起來", "行起來", "坐起來", "站起來", "躺起來", "爬起來", "飛起來", "游起來", "漂起來", "沉起來", "浮起來", "升起來", "降起來", "漲起來", "跌起來", "增起來", "減起來", "加起來", "合起來", "分起來", "開起來", "關起來", "打起來", "關起來"];
+  var YUE_PROTECT = ["拎走", "政和", "抹去", "抹走", "睇吓", "干擾", "溫和", "和平", "和諧", "柔和", "調和", "和睦", "和氣", "和善", "和藹", "和順", "和緩", "和暖", "和煦", "返回", "回覆", "回復", "回應", "回顧", "回憶", "回味", "回甘", "不過", "不斷", "不妨", "不如", "不論", "不時", "不免", "不禁", "不由", "不覺", "不料", "目的", "的確", "的士", "標的", "為了", "了解", "除了", "明了", "了結", "了斷", "著急", "著名", "顯著", "著重", "著作", "看守", "看護", "小說", "傳說", "吃力", "存在", "在乎", "在於", "在意", "在場", "實在", "內在", "外在", "所在", "還原", "歸還", "還錢", "還債", "人才", "天才", "秀才", "才華", "才幹", "給予", "供給", "給付", "把握", "把手", "被子", "參與", "與其", "酒吧", "茶吧", "網吧", "走廊", "走私", "車站", "站台", "睡衣", "小心", "小時", "小店", "小鎮", "小村", "小城", "小路", "小河", "小溪", "大小", "小巧", "細小", "其他", "於是", "沉沒", "淹沒", "埋沒", "出沒", "沒落", "沒收", "無論", "無比", "無限", "無聊", "無奈", "無疑", "無花果", "非常", "除非", "細膩", "細緻", "細心", "細節", "細菌", "細胞", "點心", "點頭", "點綴", "點燃", "點火", "點茶", "時刻", "立刻", "馬上", "原來", "後來", "未來", "過來", "起來", "看來", "說來", "想來", "聽來", "聞來", "嚐來", "吃來", "喝來", "買來", "賣來", "用來", "拿來", "帶來", "送來", "寄來", "傳來", "飄來", "吹來", "流來", "湧來", "襲來", "撲來", "奔來", "跑來", "走來", "行來", "坐來", "站來", "躺來", "睡來", "醒來", "夢來", "想起來", "看起來", "聽起來", "聞起來", "吃起來", "喝起來", "用起來", "做起來", "買起來", "賣起來", "泡起來", "浸起來", "煮起來", "燒起來", "熱起來", "涼起來", "冷起來", "暖起來", "乾起來", "濕起來", "香起來", "甜起來", "苦起來", "澀起來", "濃起來", "淡起來", "醇起來", "厚起來", "薄起來", "粗起來", "細起來", "大起來", "小起來", "多起來", "少起來", "高起來", "低起來", "長起來", "短起來", "寬起來", "窄起來", "深起來", "淺起來", "明起來", "暗起來", "清起來", "濁起來", "新起來", "舊起來", "老起來", "嫩起來", "生起來", "熟起來", "活起來", "死起來", "動起來", "靜起來", "快起來", "慢起來", "早起來", "晚起來", "遲起來", "忙起來", "閒起來", "累起來", "困起來", "餓起來", "渴起來", "飽起來", "醉起來", "醒起來", "睡起來", "夢起來", "哭起來", "笑起來", "喊起來", "叫起來", "唱起來", "跳起來", "跑起來", "走起來", "行起來", "坐起來", "站起來", "躺起來", "爬起來", "飛起來", "游起來", "漂起來", "沉起來", "浮起來", "升起來", "降起來", "漲起來", "跌起來", "增起來", "減起來", "加起來", "合起來", "分起來", "開起來", "關起來", "打起來", "關起來"];
   var YUE_RULES = [
     [/他/g, "佢"], [/她/g, "佢"], [/它/g, "佢"],
     [/沒/g, "冇"],
@@ -27335,6 +27382,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE45) merged[k] = YUE45[k];
       for (k in YUE46) merged[k] = YUE46[k];
       for (k in YUE47) merged[k] = YUE47[k];
+      for (k in YUE48) merged[k] = YUE48[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
