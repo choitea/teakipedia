@@ -757,7 +757,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Small vessels, strong tea, many rounds",
-     "p": "Gongfu brewing uses a palm-sized teapot or gaiwan filled generously with leaves, steeped briefly and repeated five or more times. Each infusion shifts slightly in aroma and flavor, and tasting that change round by round is the pleasure of the style."
+     "p": "Gongfu brewing uses a palm-sized teapot or gaiwan filled generously with leaves, steeped briefly and repeated five or more times. Each infusion shifts slightly in aroma and flavour, and tasting that change round by round is the pleasure of the style."
     },
     {
      "h": "Gongfu tea in numbers",
@@ -2072,7 +2072,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Small zisha pot, concentrated sips",
-     "p": "Both laoren cha and tea art use a small zisha clay pot generously filled with leaves, brewed in short repeated infusions. The cups are tiny but each sip is concentrated, and sharing how the flavor changes across infusions is the joy of Taiwanese oolong."
+     "p": "Both laoren cha and tea art use a small zisha clay pot generously filled with leaves, brewed in short repeated infusions. The cups are tiny but each sip is concentrated, and sharing how the flavour changes across infusions is the joy of Taiwanese oolong."
     },
     {
      "h": "What counts as high-mountain tea",
@@ -3447,7 +3447,7 @@ window.TEAFaiCulture = [
    "mn": "Британийн үдээс хойшхи цай",
    "my": "ဗြိတိသျှ နေ့လယ်ခင်း လက်ဖက်ရည်",
    "he": "תה אחר הצהריים הבריטי",
-   "tl": "British Afternoon Tea",
+   "tl": "Panghapong Tsaa ng Britanya",
    "sw": "Chai ya Mchana ya Uingereza"
   }
  },
@@ -4162,7 +4162,7 @@ window.TEAFaiCulture = [
    "mn": "Турк чай",
    "my": "တူရကီ ချိုင်",
    "he": "הצ'אי הטורקי",
-   "tl": "Turkish Çay",
+   "tl": "Çay ng Turkiya",
    "sw": "Çay ya Uturuki"
   }
  },
@@ -4877,7 +4877,7 @@ window.TEAFaiCulture = [
    "mn": "Марокко атай",
    "my": "မော်ရိုကို အတာယ်",
    "he": "האטאי המרוקאי",
-   "tl": "Moroccan Atay",
+   "tl": "Atay ng Morocco",
    "sw": "Atay ya Morocco"
   }
  },
@@ -5821,7 +5821,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Choosing teaware by volume",
-     "p": "Volume shapes flavor. For solo gongfu brewing, 100-150 ml works well; for two people, 150-200 ml; a teapot for bagged black tea is comfortable at 400-600 ml. Use about 2-3 g of leaf per 100 ml of water and scale leaf with vessel size to keep strength even. Starting with one gaiwan or small pot and adding pieces for the teas you drink most avoids costly mistakes."
+     "p": "Volume shapes flavour. For solo gongfu brewing, 100-150 ml works well; for two people, 150-200 ml; a teapot for bagged black tea is comfortable at 400-600 ml. Use about 2-3 g of leaf per 100 ml of water and scale leaf with vessel size to keep strength even. Starting with one gaiwan or small pot and adding pieces for the teas you drink most avoids costly mistakes."
     }
    ],
    "es": [
@@ -7563,7 +7563,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Эзэлхүүнээр цайны хэрэгсэл сонгох",
-     "p": "Эзэлхүүн амтыг хэлбэржүүлдэг. Ганцаараа гунфу хандуулахад 100–150 мл сайн ажилладаг; хоёр хүнд 150–200 мл; уутат хар цайны цайны сав 400–600 мл-д тохиромжтой. 100 мл ус тутамд 2–3 г орчим навч хэрэглэж, өтгөн шингэнийг жигд байлгахын тулд навчийг савны хэмжээтэй хамт өсгө. Нэг гайвань эсвэл жижиг савнаас эхэлж, хамгийн их уудаг цайндаа зориулсан хэрэгсэл нэмэх нь өндөр өртөгтэй алдаанаас сэргийлнэ."
+     "p": "Эзэлхүүн амтыг хэлбэржүүлдэг. Ганцаараа гунфу хандуулахад 100–150 мл сайн ажилладаг; хоёр хүнд 150–200 мл; уутат хар цайны сав 400–600 мл-д тохиромжтой. 100 мл ус тутамд 2–3 г орчим навч хэрэглэж, өтгөн шингэнийг жигд байлгахын тулд навчийг савны хэмжээтэй хамт өсгө. Нэг гайвань эсвэл жижиг савнаас эхэлж, хамгийн их уудаг цайндаа зориулсан хэрэгсэл нэмэх нь өндөр өртөгтэй алдаанаас сэргийлнэ."
     }
    ],
    "my": [
@@ -8745,11 +8745,11 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "All from the same plant",
-     "p": "Teas that seem completely different — green tea, black tea, oolong — all start in the same place: the leaves of one species, Camellia sinensis. Cultivar, soil, and picking season all shape the flavor, but what decides which type of tea a leaf becomes is mainly how it is processed after harvest."
+     "p": "Teas that seem completely different — green tea, black tea, oolong — all start in the same place: the leaves of one species, Camellia sinensis. Cultivar, soil, and picking season all shape the flavour, but what decides which type of tea a leaf becomes is mainly how it is processed after harvest."
     },
     {
      "h": "Oxidation is the key",
-     "p": "Once a leaf is picked, oxidation begins as compounds inside it react with air. Green tea stops this early by steaming or pan-firing, keeping its fresh, green character; black tea is rolled and fully oxidized, giving it a red-brown color and deeper flavor. Oolong stops somewhere in between, which is why it is called partially oxidized."
+     "p": "Once a leaf is picked, oxidation begins as compounds inside it react with air. Green tea stops this early by steaming or pan-firing, keeping its fresh, green character; black tea is rolled and fully oxidized, giving it a red-brown colour and deeper flavour. Oolong stops somewhere in between, which is why it is called partially oxidized."
     },
     {
      "h": "The six types at a glance",
@@ -11048,7 +11048,7 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "Why temperature changes the taste",
-     "p": "The hotter the water, the faster and more fully the compounds in the leaves dissolve. The bitter and astringent components in particular come out readily in very hot water, so pouring boiling water over a tea made from young leaves brings bitterness forward before sweetness and umami. Water that is too cool has the opposite problem: aroma and flavor stay locked in and the cup tastes flat."
+     "p": "The hotter the water, the faster and more fully the compounds in the leaves dissolve. The bitter and astringent components in particular come out readily in very hot water, so pouring boiling water over a tea made from young leaves brings bitterness forward before sweetness and umami. Water that is too cool has the opposite problem: aroma and flavour stay locked in and the cup tastes flat."
     },
     {
      "h": "Recommended temperatures by tea type",
@@ -11773,7 +11773,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Theanine makes the difference",
-     "p": "Tea also contains an amino acid called theanine, which softens caffeine's stimulating effect. That is why many people feel calmly focused after tea rather than sharply jolted as with coffee. Theanine is also a source of savory umami flavor, so theanine-rich teas — such as fine shade-grown green teas — tend to taste deeper as well."
+     "p": "Tea also contains an amino acid called theanine, which softens caffeine's stimulating effect. That is why many people feel calmly focused after tea rather than sharply jolted as with coffee. Theanine is also a source of savory umami flavour, so theanine-rich teas — such as fine shade-grown green teas — tend to taste deeper as well."
     },
     {
      "h": "Which teas have more caffeine",
@@ -12604,7 +12604,7 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "Five things tea dislikes",
-     "p": "Light fades a tea's color and aroma, and moisture invites mold and off-flavors. Contact with air keeps oxidation going and steals the fresh scent, while dry leaves absorb surrounding odors so readily that storing tea next to spices or coffee will taint it. High temperatures also make the aroma fade faster."
+     "p": "Light fades a tea's colour and aroma, and moisture invites mold and off-flavours. Contact with air keeps oxidation going and steals the fresh scent, while dry leaves absorb surrounding odors so readily that storing tea next to spices or coffee will taint it. High temperatures also make the aroma fade faster."
     },
     {
      "h": "Container and place — the basics",
@@ -13317,15 +13317,15 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "Sell-by and use-by are not the same",
-     "p": "Since 2023, Korea has labeled food with a use-by (consumption) date instead of the old sell-by date. The sell-by date marked how long a product could stay on the shelf for sale; the use-by date marks how long it stays safe to eat when stored as directed. Tea is a dry food with very little moisture, so it doesn't spoil the moment the date passes — for tea, the printed date is closer to a 'best flavor' period than a safety deadline. In other words, the date is a guide to when the aroma and taste are at their best, not a line that decides whether to throw the tea away."
+     "p": "Since 2023, Korea has labeled food with a use-by (consumption) date instead of the old sell-by date. The sell-by date marked how long a product could stay on the shelf for sale; the use-by date marks how long it stays safe to eat when stored as directed. Tea is a dry food with very little moisture, so it doesn't spoil the moment the date passes — for tea, the printed date is closer to a 'best flavour' period than a safety deadline. In other words, the date is a guide to when the aroma and taste are at their best, not a line that decides whether to throw the tea away."
     },
     {
      "h": "How long does each type keep?",
-     "p": "Green tea and matcha keep for the shortest time: about six months to a year unopened, and best finished within a few months once opened. Black tea, already fully oxidized, lasts longer at one to two years. Oolong sits around a year, and heavily roasted oolongs keep even longer. White tea and dark teas such as pu-erh are enjoyed precisely for how their flavor changes with age when stored well. Herb and fruit blends lose their fragrance more easily, so aim for about a year."
+     "p": "Green tea and matcha keep for the shortest time: about six months to a year unopened, and best finished within a few months once opened. Black tea, already fully oxidized, lasts longer at one to two years. Oolong sits around a year, and heavily roasted oolongs keep even longer. White tea and dark teas such as pu-erh are enjoyed precisely for how their flavour changes with age when stored well. Herb and fruit blends lose their fragrance more easily, so aim for about a year."
     },
     {
      "h": "It's past the date — can I still drink it?",
-     "p": "Tea past its printed date can usually still be drunk as long as there is no mold and no strange smell, though the aroma will be weaker and the taste flatter than before. On the other hand, if you can see mold on the leaves, or they smell musty and damp, throw them away whatever the date says. Tea that has absorbed moisture is also safer to discard. Before brewing, make a habit of smelling the dry leaves and checking their color."
+     "p": "Tea past its printed date can usually still be drunk as long as there is no mold and no strange smell, though the aroma will be weaker and the taste flatter than before. On the other hand, if you can see mold on the leaves, or they smell musty and damp, throw them away whatever the date says. Tea that has absorbed moisture is also safer to discard. Before brewing, make a habit of smelling the dry leaves and checking their colour."
     },
     {
      "h": "Before you throw old tea away",
@@ -13890,7 +13890,7 @@ window.TEAFaiCulture = [
   "summary": {
    "ar": "مرور التاريخ المطبوع على العبوة لا يعني أن الشاي يجب أن يُرمى. يجمع هذا المقال الفرق بين تاريخ انتهاء البيع وتاريخ انتهاء الاستهلاك، ومدة احتفاظ كل نوع من الشاي بنكهته، وكيفية فحص الشاي الذي تجاوز تاريخه، وطرق الاستفادة من الأوراق القديمة قبل رميها.",
    "de": "Ein auf der Packung aufgedrucktes Datum bedeutet nicht, dass der Tee darin in den Müll muss. Dieser Artikel erklärt den Unterschied zwischen Verkaufs- und Verbrauchsdatum, wie lange der Geschmack jeder Teesorte hält, wie man Tee prüft, dessen Datum abgelaufen ist, und wie man ältere Blätter verwerten kann, statt sie wegzuwerfen.",
-   "en": "A date printed on the package doesn't mean the tea inside has to go in the bin. This article explains the difference between sell-by and use-by dates, how long the flavor of each type of tea lasts, how to check tea that's past its date, and ways to use up older leaves before throwing them away.",
+   "en": "A date printed on the package doesn't mean the tea inside has to go in the bin. This article explains the difference between sell-by and use-by dates, how long the flavour of each type of tea lasts, how to check tea that's past its date, and ways to use up older leaves before throwing them away.",
    "es": "Que pase la fecha impresa en el paquete no significa que el té tenga que ir a la basura. Este artículo resume la diferencia entre fecha de venta y fecha de consumo, cuánto dura el sabor de cada tipo de té, cómo revisar un té caducado y cómo aprovechar las hojas viejas antes de tirarlas.",
    "fr": "Une date dépassée sur l'emballage ne signifie pas que le thé doit finir à la poubelle. Cet article résume la différence entre date limite de vente et date limite de consommation, combien de temps chaque type de thé garde sa saveur, comment vérifier un thé périmé et comment utiliser de vieilles feuilles avant de les jeter.",
    "hi": "पैकेट पर छपी तारीख़ निकल जाने का मतलब यह नहीं कि चाय फेंकनी ही पड़ेगी। यह लेख बताता है कि सेल-बाय और यूज़-बाय तारीख़ में क्या अंतर है, हर तरह की चाय का स्वाद कितने समय तक बना रहता है, तारीख़ निकली चाय की जाँच कैसे करें, और फेंकने से पहले पुरानी पत्तियों का क्या उपयोग हो सकता है।",
@@ -14721,11 +14721,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Raw and ripe — both are real pu-erh",
-     "p": "Pu-erh comes in two kinds. Raw (sheng) pu-erh is maocha pressed or kept loose and left to change slowly over many years. Ripe (shou) pu-erh is made with wodui, or 'wet piling', a method developed around 1973 at factories such as the Kunming Tea Factory: the maocha is piled up, sprinkled with water, and covered so microbial fermentation runs quickly, bringing forward the kind of change raw pu-erh needs years to reach. Ripe pu-erh is not a fake or an inferior copy — it is another kind of pu-erh, made for a smooth, deep flavor in a shorter time."
+     "p": "Pu-erh comes in two kinds. Raw (sheng) pu-erh is maocha pressed or kept loose and left to change slowly over many years. Ripe (shou) pu-erh is made with wodui, or 'wet piling', a method developed around 1973 at factories such as the Kunming Tea Factory: the maocha is piled up, sprinkled with water, and covered so microbial fermentation runs quickly, bringing forward the kind of change raw pu-erh needs years to reach. Ripe pu-erh is not a fake or an inferior copy — it is another kind of pu-erh, made for a smooth, deep flavour in a shorter time."
     },
     {
      "h": "When 'older is better' actually holds",
-     "p": "Aging only means something when the starting point is good. The leaves must be sound to begin with, and the tea must be stored in a clean environment — ventilated, but not excessively damp — for time to turn into flavor. Tea that has picked up a moldy smell in a hot, humid warehouse does not become good tea no matter how old it gets. Judge by the state of the leaves and the clarity of the aroma and taste in the cup, not by the year printed on the wrapper or the size of the number on the price tag."
+     "p": "Aging only means something when the starting point is good. The leaves must be sound to begin with, and the tea must be stored in a clean environment — ventilated, but not excessively damp — for time to turn into flavour. Tea that has picked up a moldy smell in a hot, humid warehouse does not become good tea no matter how old it gets. Judge by the state of the leaves and the clarity of the aroma and taste in the cup, not by the year printed on the wrapper or the size of the number on the price tag."
     },
     {
      "h": "Should real pu-erh smell like mold?",
@@ -14737,7 +14737,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Reading compressed shapes",
-     "p": "Pu-erh is compressed into round cakes (357 g is a traditional common size), bricks, and nest-shaped tuocha. Seven 357 g cakes bundled together form a traditional tong. Shape alone does not guarantee quality; raw material and storage condition shape flavor far more."
+     "p": "Pu-erh is compressed into round cakes (357 g is a traditional common size), bricks, and nest-shaped tuocha. Seven 357 g cakes bundled together form a traditional tong. Shape alone does not guarantee quality; raw material and storage condition shape flavour far more."
     }
    ],
    "es": [
@@ -14813,7 +14813,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Mentah dan matang — keduanya pu-erh asli",
-     "p": "Pu-erh ada dua jenis. Pu-erh mentah (sheng) adalah maocha yang ditekan atau disimpan lepas dan dibiarkan berubah perlahan selama bertahun-tahun. Pu-erh matang (shou) dibuat dengan wodui, metode 'penumpukan basah' yang dikembangkan sekitar tahun 1973 di pabrik-pabrik seperti Pabrik Teh Kunming: maocha ditumpuk, diperciki air, dan ditutup agar fermentasi mikroba berjalan cepat, menghadirkan perubahan yang pada pu-erh mentah membutuhkan waktu bertahun-tahun. Pu-erh matang bukanlah tiruan atau barang inferior — ia adalah jenis pu-erh lain, dibuat untuk rasa yang lembut dan dalam dalam waktu lebih singkat."
+     "p": "Pu-erh ada dua jenis. Pu-erh mentah (sheng) adalah maocha yang ditekan atau disimpan lepas dan dibiarkan berubah perlahan selama bertahun-tahun. Pu-erh matang (shou) dibuat dengan wodui, metode 'penumpukan basah' yang dikembangkan sekitar tahun 1973 di pabrik-pabrik seperti Pabrik Teh Kunming: maocha ditumpuk, diperciki air, dan ditutup agar fermentasi mikroba berjalan cepat, menghadirkan perubahan yang pada pu-erh mentah membutuhkan waktu bertahun-tahun. Pu-erh matang bukanlah tiruan atau barang inferior — ia adalah jenis pu-erh lain, dibuat untuk rasa yang lembut dan dalam waktu lebih singkat."
     },
     {
      "h": "Kapan 'semakin tua semakin baik' benar-benar berlaku",
@@ -18217,15 +18217,15 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Shading builds umami",
-     "p": "Tencha, the raw material for matcha, is shade-grown for roughly 20 days before harvest. Blocking light raises chlorophyll and amino acids, giving deep green color and savory taste. Longer shading tends to mean deeper color and less bitterness."
+     "p": "Tencha, the raw material for matcha, is shade-grown for roughly 20 days before harvest. Blocking light raises chlorophyll and amino acids, giving deep green colour and savory taste. Longer shading tends to mean deeper colour and less bitterness."
     },
     {
-     "h": "Stone milling and color",
+     "h": "Stone milling and colour",
      "p": "Traditional stone milling generates little heat and preserves aroma, but it is slow. Good matcha is vivid green and sweet-smelling; old or lower-quality powder turns yellowish and bitter. After opening, refrigerate it and finish within a month or two."
     },
     {
      "h": "Match the grade to the use",
-     "p": "For whisking straight, choose vivid color and fine aroma. For lattes and baking, a mid-level powder is enough because milk and sugar cover bitterness. Using expensive matcha in a latte often wastes its delicacy."
+     "p": "For whisking straight, choose vivid colour and fine aroma. For lattes and baking, a mid-level powder is enough because milk and sugar cover bitterness. Using expensive matcha in a latte often wastes its delicacy."
     }
    ],
    "es": [
@@ -18707,7 +18707,7 @@ window.TEAFaiCulture = [
    "ar": "«درجة الاحتفالات» و«درجة الطهي» ليستا درجتين رسميتين. كيف تختار الماتشا بحسب التظليل والطحن بالحجر واللون والرائحة.",
    "da": "Ceremonial og culinary er ikke officielle grader. Hvordan man vælger matcha efter skygning, stenformaling, farve og aroma.",
    "de": "Ceremonial und Culinary sind keine offiziellen Qualitätsstufen. Wie man Matcha nach Beschattung, Steinmahlung, Farbe und Aroma auswählt.",
-   "en": "Ceremonial and culinary are not official grades. How to choose matcha by shading, stone-milling, color and aroma.",
+   "en": "Ceremonial and culinary are not official grades. How to choose matcha by shading, stone-milling, colour and aroma.",
    "es": "«Ceremonial» y «culinario» no son grados oficiales. Cómo elegir matcha por el sombreado, la molienda en piedra, el color y el aroma.",
    "fi": "Seremoniallinen ja kulinaarinen eivät ole virallisia luokkia. Miten matcha valitaan varjostuksen, kivijauhatuksen, värin ja aromin perusteella.",
    "fr": "« Cérémonial » et « culinaire » ne sont pas des grades officiels. Choisir un matcha selon l'ombrage, la mouture sur pierre, la couleur et l'arôme.",
@@ -18831,11 +18831,11 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Roasting is a second axis",
-     "p": "Separate from oxidation, roasting the finished tea changes flavor again. Light roast keeps aroma clear; heavier roast turns toasty and weighty and improves keeping quality. Wuyi rock tea and traditional Dongding oolong show strong roast character."
+     "p": "Separate from oxidation, roasting the finished tea changes flavour again. Light roast keeps aroma clear; heavier roast turns toasty and weighty and improves keeping quality. Wuyi rock tea and traditional Dongding oolong show strong roast character."
     },
     {
      "h": "Reading the label",
-     "p": "Terms like fresh-fragrant, rich-fragrant, or charcoal-roasted hint at oxidation and roast direction. Starting with fresh styles and moving toward roasted ones if you like toasty flavors is a safe path."
+     "p": "Terms like fresh-fragrant, rich-fragrant, or charcoal-roasted hint at oxidation and roast direction. Starting with fresh styles and moving toward roasted ones if you like toasty flavours is a safe path."
     },
     {
      "h": "Why are there so many kinds of Dancong?",
@@ -19431,11 +19431,11 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "Why blend",
-     "p": "Blending aims at consistency and design: mixing origins keeps flavor steady year to year and balances strength, aroma and color. English Breakfast, for example, combines Assam body with Ceylon brightness so it stands up to milk."
+     "p": "Blending aims at consistency and design: mixing origins keeps flavour steady year to year and balances strength, aroma and colour. English Breakfast, for example, combines Assam body with Ceylon brightness so it stands up to milk."
     },
     {
      "h": "Base, middle, top",
-     "p": "Blends are often thought of as a base for body, a middle for sweetness and roundness, and a top for floral or fruity aroma. Earl Grey is a scented tea, black tea flavored with bergamot, which differs from blending leaves themselves."
+     "p": "Blends are often thought of as a base for body, a middle for sweetness and roundness, and a top for floral or fruity aroma. Earl Grey is a scented tea, black tea flavoured with bergamot, which differs from blending leaves themselves."
     },
     {
      "h": "Scented and blended teas",
@@ -20429,7 +20429,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Single origin vs blend",
-     "p": "Single-origin tea shows one place and garden as it is, while blends design a consistent flavor. Choose single origin for character, blends for everyday reliability."
+     "p": "Single-origin tea shows one place and garden as it is, while blends design a consistent flavour. Choose single origin for character, blends for everyday reliability."
     }
    ],
    "es": [
@@ -20808,7 +20808,7 @@ window.TEAFaiCulture = [
    "ar": "ملصقات المنشأ تتيح التنبؤ بالنكهة. شرح للارتفاع وموسم الحصاد (الفلاش) والمنشأ الأحادي.",
    "da": "Oprindelsesetiketter lader dig forudsige smagen. Højde, høst-flush og single origin, forklaret.",
    "de": "Herkunftsangaben lassen den Geschmack vorhersagen. Höhe, Ernte-Flush und Single Origin, erklärt.",
-   "en": "Origin labels let you predict flavor. Altitude, harvest flush, and single origin explained.",
+   "en": "Origin labels let you predict flavour. Altitude, harvest flush, and single origin explained.",
    "es": "Las etiquetas de origen permiten predecir el sabor. Altitud, temporada de cosecha (flush) y origen único explicados.",
    "fi": "Alkuperämerkinnät antavat ennustaa makua. Korkeus, sadonkorjuun flush ja single origin selitettyinä.",
    "fr": "Les étiquettes d'origine permettent de prévoir la saveur. Altitude, récolte (flush) et origine unique expliqués.",
@@ -21906,7 +21906,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Read origin with grade",
-     "p": "Grade letters describe leaf shape, so read them with origin: an OP from Darjeeling and one from Assam taste entirely different. Teas with vague origin and heavy flavoring often compete on aroma rather than raw material."
+     "p": "Grade letters describe leaf shape, so read them with origin: an OP from Darjeeling and one from Assam taste entirely different. Teas with vague origin and heavy flavouring often compete on aroma rather than raw material."
     },
     {
      "h": "Why prices differ",
@@ -22287,7 +22287,7 @@ window.TEAFaiCulture = [
    "ar": "وقت الحصاد والمنشأ والدرجة والتنكيه: ما يجب التحقق منه على الملصق ولماذا تختلف الأسعار.",
    "da": "Høsttid, oprindelse, grad og smagsætning: hvad du skal kontrollere på etiketten, og hvorfor priserne adskiller sig.",
    "de": "Erntezeit, Herkunft, Qualitätsstufe und Aromatisierung: was auf dem Etikett zu prüfen ist und warum die Preise differieren.",
-   "en": "Harvest time, origin, grade and flavoring: what to check on the label and why prices differ.",
+   "en": "Harvest time, origin, grade and flavouring: what to check on the label and why prices differ.",
    "es": "Momento de cosecha, origen, grado y aromatización: qué revisar en la etiqueta y por qué difieren los precios.",
    "fi": "Sadonkorjuuaika, alkuperä, luokka ja maustaminen: mitä etiketistä tarkistetaan ja miksi hinnat eroavat.",
    "fr": "Moment de récolte, origine, grade et aromatisation : ce qu'il faut vérifier sur l'étiquette et pourquoi les prix diffèrent.",
@@ -22395,7 +22395,7 @@ window.TEAFaiCulture = [
    "en": [
     {
      "h": "Where the price comes from",
-     "p": "A tea's price is built from scarce raw material, harvest timing and hand picking, careful processing, the name of the region and garden, packaging and distribution. Even within one region, early spring leaves and late harvests, buds and mature leaves, differ greatly in price. A high price alone does not guarantee flavor."
+     "p": "A tea's price is built from scarce raw material, harvest timing and hand picking, careful processing, the name of the region and garden, packaging and distribution. Even within one region, early spring leaves and late harvests, buds and mature leaves, differ greatly in price. A high price alone does not guarantee flavour."
     },
     {
      "h": "Signs of fakes and exaggeration",
@@ -22403,7 +22403,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Checks before you buy",
-     "p": "First look for the producer, origin and harvest date, then taste a small pack or a sample. Comparing the same tea across sellers builds a sense of the going rate. Before paying for a story, confirming that the flavor suits your own palate is the surest test."
+     "p": "First look for the producer, origin and harvest date, then taste a small pack or a sample. Comparing the same tea across sellers builds a sense of the going rate. Before paying for a story, confirming that the flavour suits your own palate is the surest test."
     }
    ],
    "es": [
@@ -22892,7 +22892,7 @@ window.TEAFaiCulture = [
     },
     {
      "h": "Tasting order and notes",
-     "p": "Start with delicate green and white teas, then move to oolong, black and dark teas, so earlier aromas do not mask later ones. Drink water often, and note the name, origin and price of teas you like right away. Small sips are enough; the more you drink, the harder flavors are to tell apart."
+     "p": "Start with delicate green and white teas, then move to oolong, black and dark teas, so earlier aromas do not mask later ones. Drink water often, and note the name, origin and price of teas you like right away. Small sips are enough; the more you drink, the harder flavours are to tell apart."
     },
     {
      "h": "Buying and manners",
