@@ -78,6 +78,40 @@
     document.head.appendChild(s);
   }
 
+  /* 읽을거리 언어팩 — 한국어·영어·간체 본문은 reading.js·reading-i18n.js에 있고,
+     그 외 언어는 reading_<언어>.js로 따로 받아 TEAFaiReadingI18n에 얹습니다.
+     번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
+  var READING_PACKS = {
+    ar: "reading_ar.js"
+  };
+  var readingPackState = {};
+  var readingPackWaiters = {};
+
+  function ensureReadingPack(code, done) {
+    var file = READING_PACKS[code];
+    if (!file || readingPackState[code] === "done") {
+      if (done) done();
+      return;
+    }
+    if (readingPackState[code] === "loading") {
+      (readingPackWaiters[code] = readingPackWaiters[code] || []).push(done);
+      return;
+    }
+    readingPackState[code] = "loading";
+    readingPackWaiters[code] = done ? [done] : [];
+    var sc = document.createElement("script");
+    sc.src = file;
+    sc.onload = sc.onerror = function () {
+      readingPackState[code] = "done";
+      var ws = readingPackWaiters[code] || [];
+      readingPackWaiters[code] = [];
+      ws.forEach(function (fn) {
+        if (fn) fn();
+      });
+    };
+    document.head.appendChild(sc);
+  }
+
   function loadPackAndRefresh(code) {
     ensureLangPack(code, function () {
       if (lang !== code) return;
@@ -86,6 +120,13 @@
       D.use(lang);
       rerender();
       renderBanners();
+      /* 읽을거리를 이미 받은 뒤 언어를 바꾼 경우, 새 언어 읽을거리 팩도 받아 다시 그립니다 */
+      if (lazyLoaded("reading") && READING_PACKS[code] && readingPackState[code] !== "done") {
+        ensureReadingPack(code, function () {
+          if (lang !== code) return;
+          rerender();
+        });
+      }
     });
   }
 
@@ -108,6 +149,10 @@
   }
   function ensureLazy(name, done, fail) {
     if (lazyLoaded(name)) {
+      if (name === "reading" && READING_PACKS[lang] && readingPackState[lang] !== "done") {
+        ensureReadingPack(lang, done);
+        return;
+      }
       if (done) done();
       return;
     }
@@ -127,7 +172,14 @@
       });
     }
     function loadNext() {
-      if (idx >= files.length) { finish(lazyLoaded(name)); return; }
+      if (idx >= files.length) {
+        if (name === "reading" && lazyLoaded(name)) {
+          ensureReadingPack(lang, function () { finish(true); });
+          return;
+        }
+        finish(lazyLoaded(name));
+        return;
+      }
       var sc = document.createElement("script");
       sc.src = files[idx++];
       sc.onload = loadNext;
@@ -2357,7 +2409,7 @@
     if (lang === "zh-TW" || lang === "yue") {
       return hanConvBody(readingBody(item, "zh-CN")) || readingBody(item, "en");
     }
-    return readingBody(item, "en");
+    return readingBody(item, lang) || readingBody(item, "en");
   }
   /* 성분·화학 보완 — 다섯 섹션 읽을거리가 없는 차(2026-12-14 기준 한국어 193종,
      영어·중국어 본문은 대표 60종만 있어 그 외 전부)는 상세의 "성분과 화학·카페인"
@@ -2828,7 +2880,7 @@
     if (lang === "en") return readingBody(item, "en");
     if (lang === "zh-CN") return readingBody(item, "zh-CN");
     if (lang === "zh-TW" || lang === "yue") return hanConvBody(readingBody(item, "zh-CN"));
-    return null;
+    return readingBody(item, lang);
   }
 
   /* 두 문장이 얼마나 겹치는지 — 글자 두 개 단위 집합의 겹침 비율.
@@ -11669,7 +11721,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1211").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1212").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
