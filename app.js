@@ -88,7 +88,7 @@
     fr: "reading_fr.js",
     th: ["reading_th.js", "reading_th2.js"],
     es: "reading_es.js",
-    ru: "reading_ru.js",
+    ru: ["reading_ru.js", "reading_ru2.js"],
     tur: "reading_tur.js",
     it: "reading_it.js",
     ms: "reading_ms.js",
