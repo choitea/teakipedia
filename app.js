@@ -86,7 +86,7 @@
     hi: ["reading_hi.js", "reading_hi2.js"],
     vi: "reading_vi.js",
     fr: "reading_fr.js",
-    th: "reading_th.js"
+    th: ["reading_th.js", "reading_th2.js"]
   };
   var readingPackState = {};
   var readingPackWaiters = {};
