@@ -4389,7 +4389,7 @@
        산지 · 떼루아(- 산지 / - 떼루아),
        역사 · 문화 · 이야깃거리(- 역사 / - 문화 / - 이야깃거리),
        제다 핵심 · 마시는 방법(- 제다 핵심 / - 우리기 포인트 / - 공부차 스타일로 마시기),
-       향미와 감각 · 센서링(- 맛과 향 / - 센서링 요소),
+       향미와 감각 · 센서링(- 향미 / - 센서링 요소),
        성분과 화학 · 카페인(- 유효 성분 / - 화학적 요소 / - 카페인),
        티타임 · 음식 페어링(- 티타임 페어링 / - 음식 페어링 / - 주의점),
        구매 요령 · 보관 방법(- 구매 요령 / - 보관 방법).
@@ -4440,7 +4440,7 @@
           paraKo("공부차 스타일로 마시기", gBrew.slice(1).join("공부차식:"))
         ])]);
         details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
-        if (item.flavor) details.push(["향미와 감각 · 센서링", paraKo("맛과 향", item.flavor)]);
+        if (item.flavor) details.push(["향미와 감각 · 센서링", paraKo("향미", item.flavor)]);
         if (item.pairing) details.push(["티타임 · 음식 페어링", pairingKo(item.pairing)]);
         if (item.keep) details.push(["구매 요령 · 보관 방법", keepKo(item.keep)]);
       } else {
@@ -4532,9 +4532,10 @@
         ]);
         var flavorNote = sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : "";
         /* 2026-12-18 CHOI 지시: "- 티 소믈리에처럼 마시기" 소제목은 삭제합니다.
-           그 문장(sb[0])은 버리지 않고 "- 맛과 향" 문단 뒤에 이어 붙입니다. */
+           그 문장(sb[0])은 버리지 않고 "- 향미" 문단 뒤에 이어 붙입니다.
+           2026-12-18 CHOI 지시: "- 맛과 향"은 "- 향미"로 적습니다. */
         sensory = joinParas([
-          paraKo("맛과 향", appendAdd(appendAdd(flavorNote, sb[2]), sb[0])),
+          paraKo("향미", appendAdd(appendAdd(flavorNote, sb[2]), sb[0])),
           paraKo("센서링 요소", sb[1])
         ]);
       } else {
@@ -11681,7 +11682,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1192").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1198").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
