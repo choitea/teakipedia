@@ -571,6 +571,72 @@ window.TEAFaiCulture = [
      "h": "ဒေသအလိုက် ကိုရီးယား လက်ဖက်",
      "p": "ဘိုဆွန်၊ ဟာဒုန်းနှင့် ဂျယ်ဂျူတို့သည် ကိုရီးယား၏ အကျော်ကြားဆုံး လက်ဖက်ဒေသများ ဖြစ်သည်။ ဘိုဆွန်သည် ပြည်တွင်း လက်ဖက်စိမ်း၏ အများစုကို ထုတ်လုပ်ပြီး ဟာဒုန်းသည် ဆောမ်ဂျင်မြစ်တစ်လျှောက် တောရိုင်းလက်ဖက်ခင်းများနှင့် လက်ဖြင့် လှော်သော လက်ဖက်အတွက် ကျော်ကြားကာ ဂျယ်ဂျူသည် မီးတောင်ပြာမြေဆီလွှာနှင့် ပင်လယ်ရာသီဥတုအတွက် ကျော်ကြားသည်။ လက်ဖက်စိမ်းအတွင်း၌ပင် မူလဒေသနှင့် ပြုပြင်ပုံတို့က အနံ့ကို ပြောင်းလဲစေသဖြင့် လက်ဖက်ရည် ဆက်ကပ်သည့်အခါ ဒေသကို ဖော်ပြခြင်းက စကားဝိုင်းကို ပိုမို ကြွယ်ဝစေသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "צ'ארייה, טקס של הגשת תה",
+     "p": "טקס אזכרת האבות הקוריאני הנקרא צ'ארייה (차례) מוסבר בדרך כלל כמקורו במנהג להגיש תה לאבות. במקדשים, בחצר המלוכה ובבתי המלומדים של גוריו וג'וסון, הוכן התה בקפידה בעת קבלת אורחים וכיבוד האבות. התה מעולם לא היה רק משקה; הוא היה דרך להעביר את הלב."
+    },
+    {
+     "h": "המהלך הבסיסי של הדארייה",
+     "p": "ראשית, מרתיחים את המים ומחממים את הקומקום והכוסות במים חמים. שמים את העלים בקומקום המחומם, יוצקים מים בטמפרטורה המתאימה ומניחים לתה להיחלט. בעת המזיגה, מחלקים כמויות קטנות לסירוגין בין הכוסות, כך שלכל כוס יהיה חוזק אחיד."
+    },
+    {
+     "h": "רוח האירוח",
+     "p": "לב הדארייה הוא הגישה, לא הטכניקה. המארח מכין הכול לפני שהאורח מתיישב ומגיש את הכוס בשתי ידיים. בזמן שהאורח שותה, המארח מדבר מעט ונשאר קשוב בשקט, כדי שהאורח יוכל להתרכז בארומה ובטעם."
+    },
+    {
+     "h": "דארייה יומיומי כיום",
+     "p": "כיום נהוג דארייה יומיומי פשוט. עם קומקום אחד וכמה כוסות בבית או בבית תה, אנשים חולקים תה כזמן של רוגע ושיחה. אם אתם מתחילים, די להקפיד על טמפרטורת המים וזמן החליטה כדי להגיש כוס טובה."
+    },
+    {
+     "h": "תה קוריאני לפי אזור",
+     "p": "בוסונג, האדונג וג'ג'ו הם אזורי התה הידועים ביותר בקוריאה. בוסונג אחראית לחלק גדול מהתה הירוק המקומי, האדונג ידועה בשדות תה בר לאורך נהר סומג'ין ובתה קלוּי בעבודת יד, וג'ג'ו באדמת אפר וולקני ובאקלים ימי. גם בתוך התה הירוק, המוצא והעיבוד משנים את הארומה, ולכן ציון האזור בעת הגשת התה מעשיר את השיחה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Charye, ritwal ng paghahain ng tsaa",
+     "p": "Ang Koreanong ritwal para sa mga ninuno na tinatawag na charye (차례) ay malawakang ipinaliliwanag bilang nagmula sa kaugaliang paghahain ng tsaa sa mga ninuno. Sa mga templo, korte, at tahanan ng mga iskolar sa Goryeo at Joseon, maingat na inihahanda ang tsaa sa pagtanggap ng mga panauhin at paggalang sa mga ninuno. Hindi kailanman naging inumin lamang ang tsaa; isa itong paraan ng pagpapahayag ng damdamin."
+    },
+    {
+     "h": "Ang pangunahing daloy ng darye",
+     "p": "Una, pakuluan ang tubig at painitin ang teapot at mga tasa gamit ang mainit na tubig. Ilagay ang mga dahon sa pinainit na pot, buhusan ng tubig na nasa tamang temperatura, at hayaang magbabad ang tsaa. Sa pagsasalin, salitan na maglagay ng kaunti sa bawat tasa upang pantay ang tapang ng bawat isa."
+    },
+    {
+     "h": "Ang diwa ng pagiging mapagpatuloy",
+     "p": "Ang puso ng darye ay ang saloobin, hindi ang teknik. Inihahanda ng punong-abala ang lahat bago pa umupo ang panauhin at inihahain ang tasa gamit ang dalawang kamay. Habang umiinom ang panauhin, kaunti lamang ang sinasabi ng punong-abala at tahimik na nagmamasid, upang makapagtuon ang panauhin sa halimuyak at lasa."
+    },
+    {
+     "h": "Pang-araw-araw na darye ngayon",
+     "p": "Ngayon, malawakang isinasagawa ang pinasimpleng pang-araw-araw na darye. Sa isang teapot at ilang tasa sa bahay o sa isang teahouse, pinagsasaluhan ng mga tao ang tsaa bilang panahon ng katahimikan at pag-uusap. Kung nagsisimula ka pa lamang, sapat na ang pagbibigay-pansin sa temperatura ng tubig at oras ng pagbababad upang makapaghain ng masarap na tasa."
+    },
+    {
+     "h": "Koreanong tsaa ayon sa rehiyon",
+     "p": "Ang Boseong, Hadong, at Jeju ang pinakakilalang lugar ng tsaa sa Korea. Malaking bahagi ng green tea sa bansa ang nagmumula sa Boseong, kilala ang Hadong sa mga ligaw na taniman ng tsaa sa tabi ng Ilog Seomjin at sa tsaang inihaw ng kamay, at ang Jeju sa lupang may abo ng bulkan at klimang pandagat. Kahit sa green tea, binabago ng pinagmulan at pagproseso ang halimuyak, kaya ang pagbanggit sa rehiyon habang naghahain ng tsaa ay nagpapayaman sa pag-uusap."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Charye, ibada ya kutoa chai",
+     "p": "Ibada ya mababu ya Kikorea iitwayo charye (차례) mara nyingi huelezwa kuwa ilitokana na desturi ya kuwatolea mababu chai. Katika mahekalu, ikulu na nyumba za wasomi wa Goryeo na Joseon, chai ilitayarishwa kwa uangalifu wakati wa kuwakaribisha wageni na kuwaheshimu mababu. Chai haikuwa kinywaji tu; ilikuwa njia ya kuwasilisha moyo wa mtu."
+    },
+    {
+     "h": "Mtiririko wa msingi wa darye",
+     "p": "Kwanza, chemsha maji na upashe birika la chai na vikombe kwa maji ya moto. Weka majani kwenye birika lililopashwa moto, mimina maji yenye joto linalofaa, na uiache chai ilowe. Unapomimina, badilisha kiasi kidogo kati ya vikombe ili kila kikombe kiwe na ukali sawa."
+    },
+    {
+     "h": "Roho ya ukarimu",
+     "p": "Kiini cha darye ni mtazamo, si mbinu. Mwenyeji huandaa kila kitu kabla mgeni hajakaa, na hutoa kikombe kwa mikono miwili. Mgeni anapokunywa, mwenyeji husema machache na hubaki makini kimya kimya, ili mgeni aweze kuzingatia harufu na ladha."
+    },
+    {
+     "h": "Darye ya kila siku leo",
+     "p": "Leo, darye rahisi ya kila siku inafanywa sana. Kwa birika moja la chai na vikombe vichache nyumbani au katika nyumba ya chai, watu hushiriki chai kama wakati wa utulivu na mazungumzo. Ukiwa unaanza, kuzingatia tu joto la maji na muda wa kuloweka kunatosha kutoa kikombe kizuri."
+    },
+    {
+     "h": "Chai ya Korea kwa maeneo",
+     "p": "Boseong, Hadong na Jeju ndiyo maeneo ya chai yanayojulikana zaidi nchini Korea. Boseong huchangia sehemu kubwa ya chai ya kijani ya ndani, Hadong inajulikana kwa mashamba ya chai ya porini kando ya Mto Seomjin na chai iliyokaangwa kwa mikono, na Jeju kwa udongo wa majivu ya volkeno na hali ya hewa ya baharini. Hata ndani ya chai ya kijani, asili na usindikaji hubadilisha harufu, hivyo kutaja eneo unapotoa chai huimarisha mazungumzo."
+    }
    ]
   },
   "cat": "ceremony",
@@ -610,7 +676,10 @@ window.TEAFaiCulture = [
    "fi": "Koreassa tee ja etiketti ovat pitkään olleet yhtä: esi-isille omistettua riittiä tarkoittava sana charye merkitsee kirjaimellisesti ”teeriittiä”. Tämä artikkeli käy läpi arkipäivän daryen kulun veden keittämisestä kupin tarjoamiseen kahdella kädellä.",
    "km": "នៅប្រទេសកូរ៉េ តែ និងសុជីវធម៌បានរួមគ្នាជាយូរមកហើយ៖ ពាក្យសម្រាប់ពិធីគោរពដូនតា គឺ ឆារីយេ មានន័យត្រង់ថា «ពិធីតែ»។ អត្ថបទនេះបង្ហាញពីលំហូរនៃតារីយេប្រចាំថ្ងៃ ចាប់ពីការដាំទឹក រហូតដល់ការជូនពែងដោយដៃទាំងពីរ។",
    "mn": "Солонгост цай ба ёс журам эртнээс нэгдмэл байв: өвөг дээдсийн тахилын ёсыг илэрхийлэх «чарйэ» гэдэг үг шууд утгаараа «цайны ёс» гэсэн үг. Энэ өгүүлэлд ус буцалгахаас эхлээд аягийг хоёр гараараа өргөх хүртэл өдөр тутмын дарьэгийн урсгалыг танилцуулна.",
-   "my": "ကိုရီးယားတွင် လက်ဖက်ရည်နှင့် ယဉ်ကျေးမှုသည် ကြာမြင့်စွာ တစ်ခုတည်း ဖြစ်ခဲ့သည်။ ဘိုးဘွားပူဇော်ပွဲကို ခေါ်သော ချာရဲ ဆိုသည့် စကားလုံးသည် စာသားအတိုင်း “လက်ဖက်ရည်ပူဇော်ပွဲ” ဟု အဓိပ္ပာယ်ရသည်။ ဤဆောင်းပါးတွင် ရေနွေးတည်ခြင်းမှ ခွက်ကို လက်နှစ်ဖက်ဖြင့် ဆက်ကပ်ခြင်းအထိ နေ့စဉ် ဒါရဲ၏ စီးဆင်းမှုကို လျှောက်လှမ်း ကြည့်ရှုထားသည်။"
+   "my": "ကိုရီးယားတွင် လက်ဖက်ရည်နှင့် ယဉ်ကျေးမှုသည် ကြာမြင့်စွာ တစ်ခုတည်း ဖြစ်ခဲ့သည်။ ဘိုးဘွားပူဇော်ပွဲကို ခေါ်သော ချာရဲ ဆိုသည့် စကားလုံးသည် စာသားအတိုင်း “လက်ဖက်ရည်ပူဇော်ပွဲ” ဟု အဓိပ္ပာယ်ရသည်။ ဤဆောင်းပါးတွင် ရေနွေးတည်ခြင်းမှ ခွက်ကို လက်နှစ်ဖက်ဖြင့် ဆက်ကပ်ခြင်းအထိ နေ့စဉ် ဒါရဲ၏ စီးဆင်းမှုကို လျှောက်လှမ်း ကြည့်ရှုထားသည်။",
+   "he": "בקוריאה, תה ונימוסים היו מאז ומתמיד דבר אחד: המילה לטקס אזכרת האבות, צ'ארייה, פירושה המילולי הוא 'טקס תה'. מאמר זה עוקב אחר מהלך הדארייה היומיומי, מהרתחת המים ועד הגשת הכוס בשתי ידיים.",
+   "tl": "Sa Korea, matagal nang magkaisa ang tsaa at etiketa: ang salita para sa ritwal para sa mga ninuno, charye, ay literal na nangangahulugang 'ritwal ng tsaa.' Tinatalakay ng artikulong ito ang daloy ng pang-araw-araw na darye, mula sa pagpapakulo ng tubig hanggang sa paghahain ng tasa gamit ang dalawang kamay.",
+   "sw": "Nchini Korea, chai na adabu vimekuwa kitu kimoja kwa muda mrefu: neno la ibada ya mababu, charye, kwa maana halisi ni ‘ibada ya chai.’ Makala hii inaeleza mtiririko wa darye ya kila siku, kuanzia kuchemsha maji hadi kutoa kikombe kwa mikono miwili."
   },
   "title": {
    "ar": "الدارييه الكورية — آداب تقديم الشاي",
@@ -641,7 +710,10 @@ window.TEAFaiCulture = [
    "fi": "Korealainen darye — teen tarjoamisen etiketti",
    "km": "តារីយេកូរ៉េ — សុជីវធម៌នៃការថ្វាយតែ",
    "mn": "Солонгос дарьэ — цай өргөх ёс",
-   "my": "ကိုရီးယား ဒါရဲ — လက်ဖက်ရည် ဆက်ကပ်ခြင်း၏ ယဉ်ကျေးမှု"
+   "my": "ကိုရီးယား ဒါရဲ — လက်ဖက်ရည် ဆက်ကပ်ခြင်း၏ ယဉ်ကျေးမှု",
+   "he": "הדארייה הקוריאני — נימוסי הגשת התה",
+   "tl": "Koreanong Darye — Ang Etiketa ng Paghahain ng Tsaa",
+   "sw": "Darye ya Korea — Adabu ya Kutoa Chai"
   }
  },
  {
@@ -1099,6 +1171,60 @@ window.TEAFaiCulture = [
      "h": "ကိန်းဂဏန်းများဖြင့် ဂုန်းဖူး လက်ဖက်ရည်",
      "p": "ဂုန်းဖူး ဖျော်နည်းတွင် ပုံမှန်အားဖြင့် ၁၀၀ မီလီလီတာခန့်ရှိ အိုးငယ် သို့မဟုတ် ဂိုက်ဝမ်၊ လက်ဖက်ရွက် များများနှင့် ၁၀-၃၀ စက္ကန့် တိုတောင်းသော နှပ်ရည်များကို အကြိမ်များစွာ မျှဝေသည်။ လက်ဖက်ရွက်များသည် အိုး၏ သုံးပုံတစ်ပုံမှ တစ်ဝက်အထိ မကြာခဏ ဖြည့်ထားပြီး ကောင်းသော အူလုံလက်ဖက်သည် နှပ်ရည် ငါးကြိမ် ခြောက်ကြိမ်နှင့်အထက် အနံ့ကို ထိန်းထားနိုင်သည်။ ပထမ နှပ်ရည်ကို လက်ဖက်ရွက်များကို နိုးထစေရန် ဆေးကြောရည်အဖြစ် မကြာခဏ စွန့်ပစ်သော်လည်း နူးညံ့သော လက်ဖက်များကို ပထမ လောင်းရည်မှစ၍ သောက်နိုင်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מולדת תה הגונגפו",
+     "p": "תה הגונגפו (工夫茶) התפתח בצ'אוג'ואו, גואנגדונג, ובאזור מינאן שבדרום פוג'יאן. רישומים מתקופת שושלת צ'ינג כבר מתארים את תה הגונגפו של צ'אוג'ואו, והסגנון השפיע עמוקות על מנהגי התה ברחבי סין וטאיוואן."
+    },
+    {
+     "h": "'גונגפו' פירושו זמן ודאגה",
+     "p": "כאן, גונגפו אינו אמנויות לחימה. פירושו הקדשת זמן ומיומנות למשהו. השם משקף את הדאגה המושקעת בכל שלב: בחירת עלים טובים, חימום המים וחליטה בחליטות קצרות וחוזרות."
+    },
+    {
+     "h": "כלים קטנים, תה חזק, סבבים רבים",
+     "p": "חליטת גונגפו משתמשת בקומקום בגודל כף היד או בגאיואן המלא בנדיבות בעלים, נחלט לזמן קצר וחוזר חמש פעמים ויותר. כל חליטה משתנה מעט בארומה ובטעם, וטעימת השינוי הזה סבב אחר סבב היא הנאת הסגנון."
+    },
+    {
+     "h": "תה גונגפו במספרים",
+     "p": "חליטת גונגפו משתמשת בדרך כלל בקומקום קטן או בגאיואן של כ-100 מ\"ל, בהרבה עלים ובחליטות קצרות של 10-30 שניות הנחלקות בסבבים רבים. העלים ממלאים לעתים קרובות שליש עד חצי מהכלי, ואולונג טוב שומר על הארומה שלו לאורך חמש או שש חליטות ויותר. החליטה הראשונה מושלכת לעתים קרובות כשטיפה להעיר את העלים, אם כי תה עדין עשוי להישתות מהמזיגה הראשונה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ang tahanan ng gongfu tea",
+     "p": "Nabuo ang gongfu tea (工夫茶) sa Chaozhou, Guangdong, at sa rehiyon ng Minnan sa timog Fujian. Inilalarawan na ng mga tala mula sa dinastiyang Qing ang gongfu tea ng Chaozhou, at malakas na naimpluwensiyahan ng estilong ito ang gawain ng tsaa sa buong China at Taiwan."
+    },
+    {
+     "h": "Ang 'gongfu' ay nangangahulugang panahon at pag-aalaga",
+     "p": "Dito, ang gongfu ay hindi nangangahulugang martial arts. Ibig sabihin nito ay paglalaan ng panahon at kasanayan sa isang bagay. Ipinapakita ng pangalan ang pag-aalagang ibinubuhos sa bawat hakbang: pagpili ng magagandang dahon, pagpapainit ng tubig, at pagtitimpla sa maiikli at paulit-ulit na pagbabad."
+    },
+    {
+     "h": "Maliliit na sisidlan, matapang na tsaa, maraming round",
+     "p": "Gumagamit ang pagtitimplang gongfu ng teapot o gaiwan na kasinlaki ng palad, na saganang nilalagyan ng mga dahon, saglit na ibinababad, at inuulit nang lima o higit pang beses. Bahagyang nagbabago ang halimuyak at lasa sa bawat pagbabad, at ang pagtikim sa pagbabagong iyon sa bawat round ang kasiyahan ng estilong ito."
+    },
+    {
+     "h": "Gongfu tea sa mga bilang",
+     "p": "Karaniwang gumagamit ang pagtitimplang gongfu ng maliit na pot o gaiwan na humigit-kumulang 100 ml, maraming dahon, at maiikling pagbabad na 10-30 segundo na pinagsasaluhan sa maraming round. Madalas punuin ng mga dahon ang ikatlo hanggang kalahati ng sisidlan, at pinananatili ng magandang oolong ang halimuyak nito sa lima o anim na pagbabad o higit pa. Madalas itinatapon ang unang pagbabad bilang banlaw upang gisingin ang mga dahon, bagaman maaaring inumin mula sa unang salin ang mga maselang tsaa."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Nyumbani kwa chai ya gongfu",
+     "p": "Chai ya gongfu (工夫茶) ilistawi Chaozhou, Guangdong, na eneo la Minnan kusini mwa Fujian. Kumbukumbu za nasaba ya Qing tayari zinaeleza chai ya gongfu ya Chaozhou, na mtindo huo umeathiri sana utamaduni wa chai kote China na Taiwan."
+    },
+    {
+     "h": "‘Gongfu’ humaanisha muda na uangalifu",
+     "p": "Hapa, gongfu haimaanishi sanaa za mapigano. Inamaanisha kujitolea muda na ujuzi kwa jambo fulani. Jina hilo linaakisi uangalifu unaowekwa katika kila hatua: kuchagua majani mazuri, kupasha maji, na kutengeneza kwa miloweko mifupi inayorudiwa."
+    },
+    {
+     "h": "Vyombo vidogo, chai kali, mizunguko mingi",
+     "p": "Utengenezaji wa gongfu hutumia birika la chai lenye ukubwa wa kiganja au gaiwan iliyojazwa majani kwa wingi, hulowekwa kwa muda mfupi na kurudiwa mara tano au zaidi. Kila mloweko hubadilika kidogo katika harufu na ladha, na kuonja mabadiliko hayo mzunguko baada ya mzunguko ndiyo furaha ya mtindo huo."
+    },
+    {
+     "h": "Chai ya gongfu kwa namba",
+     "p": "Utengenezaji wa gongfu kwa kawaida hutumia birika dogo au gaiwan ya takriban 100 ml, majani mengi, na miloweko mifupi ya sekunde 10-30 inayoshirikiwa kwa mizunguko mingi. Majani mara nyingi hujaza theluthi hadi nusu ya chombo, na oolong nzuri huhifadhi harufu yake kwa miloweko mitano au sita au zaidi. Mloweko wa kwanza mara nyingi humwagwa kama suuza ya kuamsha majani, ingawa chai nyororo zinaweza kunywewa kuanzia miminio la kwanza."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1138,7 +1264,10 @@ window.TEAFaiCulture = [
    "fi": "Chaozhoussa ja eteläisessä Fujianissa syntynyt gongfu-tee haudutetaan vahvana pikkuruisessa kannussa tai gaiwanissa ja jaetaan monena lyhyenä haudutuksena. Opi, mitä reiluuskannu ja tuoksukuppi tekevät ja miksi ”gongfu” tarkoittaa aikaa ja huolenpitoa.",
    "km": "កើតនៅឆាវចូវ និងភាគខាងត្បូងហ្វូជៀន តែហ្គុងហ្វូឆុងតែខ្លាំងក្នុងកំសៀវតូច ឬហ្គាយវ៉ាន់ ហើយចែករំលែកតាមការចាក់ខ្លីៗច្រើនលើក។ ស្វែងយល់ពីតួនាទីរបស់កែវចែកស្មើ និងពែងក្លិន ព្រមទាំងហេតុអ្វី «ហ្គុងហ្វូ» មានន័យថាពេលវេលា និងការយកចិត្តទុកដាក់។",
    "mn": "Чаожоу, өмнөд Фүжянаас төрсөн гунфу цай жижигхэн сав эсвэл гайваньд өтгөн цай хандуулж, олон богино хандуулалтаар хуваалцдаг. Шударга ёсны домбо, үнэртийн аяга юу хийдэг, «гунфу» яагаад цаг хугацаа, анхаарал халамж гэсэн утгатай болохыг мэдэж аваарай.",
-   "my": "ချောင်ကျိုးနှင့် ဖူကျန့်တောင်ပိုင်းတွင် မွေးဖွားခဲ့သော ဂုန်းဖူး လက်ဖက်ရည်သည် အိုးငယ်လေး သို့မဟုတ် ဂိုက်ဝမ်ထဲတွင် ပြင်းသော လက်ဖက်ရည်ကို ဖျော်၍ တိုတောင်းသော နှပ်ရည် အကြိမ်များစွာဖြင့် မျှဝေသည်။ တရားမျှတမှု ကရားနှင့် အနံ့ခွက်တို့ မည်သည့်အလုပ်လုပ်သည်နှင့် “ဂုန်းဖူး” ဟူသည် အချိန်နှင့် ဂရုစိုက်မှုကို အဘယ်ကြောင့် ဆိုလိုသည်ကို လေ့လာပါ။"
+   "my": "ချောင်ကျိုးနှင့် ဖူကျန့်တောင်ပိုင်းတွင် မွေးဖွားခဲ့သော ဂုန်းဖူး လက်ဖက်ရည်သည် အိုးငယ်လေး သို့မဟုတ် ဂိုက်ဝမ်ထဲတွင် ပြင်းသော လက်ဖက်ရည်ကို ဖျော်၍ တိုတောင်းသော နှပ်ရည် အကြိမ်များစွာဖြင့် မျှဝေသည်။ တရားမျှတမှု ကရားနှင့် အနံ့ခွက်တို့ မည်သည့်အလုပ်လုပ်သည်နှင့် “ဂုန်းဖူး” ဟူသည် အချိန်နှင့် ဂရုစိုက်မှုကို အဘယ်ကြောင့် ဆိုလိုသည်ကို လေ့လာပါ။",
+   "he": "שנולד בצ'אוג'ואו ובדרום פוג'יאן, תה הגונגפו חולט תה חזק בקומקום זעיר או בגאיואן וחולק אותו בחליטות קצרות רבות. למדו מה עושים קנקן ההוגנות וכוס הארומה, ומדוע 'גונגפו' פירושו זמן ודאגה.",
+   "tl": "Ipinanganak sa Chaozhou at timog Fujian, ang gongfu tea ay nagtitimpla ng matapang na tsaa sa maliit na pot o gaiwan at pinagsasaluhan ito sa maraming maiikling pagbabad. Alamin kung ano ang ginagawa ng fairness pitcher at aroma cup, at kung bakit ang 'gongfu' ay nangangahulugang panahon at pag-aalaga.",
+   "sw": "Iliyozaliwa Chaozhou na kusini mwa Fujian, chai ya gongfu hutengeneza chai kali katika birika dogo sana au gaiwan na kuishiriki kwa miloweko mingi mifupi. Jifunze kazi ya jagi la haki na kikombe cha harufu, na kwa nini ‘gongfu’ humaanisha muda na uangalifu."
   },
   "title": {
    "ar": "شاي غونغ فو الصيني — أباريق صغيرة ونقعات كثيرة",
@@ -1169,7 +1298,10 @@ window.TEAFaiCulture = [
    "fi": "Kiinalainen gongfu-tee — pieniä kannuja, monta haudutusta",
    "km": "តែហ្គុងហ្វូចិន — កំសៀវតូច ចាក់ច្រើនលើក",
    "mn": "Хятад гунфу цай — жижиг сав, олон удаагийн хандуулалт",
-   "my": "တရုတ် ဂုန်းဖူး လက်ဖက်ရည် — အိုးငယ်များ၊ နှပ်ရည် အကြိမ်များစွာ"
+   "my": "တရုတ် ဂုန်းဖူး လက်ဖက်ရည် — အိုးငယ်များ၊ နှပ်ရည် အကြိမ်များစွာ",
+   "he": "תה גונגפו סיני — קומקומים קטנים, חליטות רבות",
+   "tl": "Intsik na Gongfu Tea — Maliliit na Pot, Maraming Pagbabad",
+   "sw": "Chai ya Gongfu ya China — Birika Dogo, Miloweko Mingi"
   }
  },
  {
@@ -1743,6 +1875,72 @@ window.TEAFaiCulture = [
      "h": "ခွက်တစ်ခွက်တွင် မတ်ချာ မည်မျှရှိသနည်း",
      "p": "ဆာဒိုတွင် မတ်ချာ ခွက်တစ်ခွက်သည် ပုံမှန်အားဖြင့် အမှုန့် ၁.၅-၂ ဂရမ်ကို ၇၀-၈၀°C ရေ ၆၀-၈၀ မီလီလီတာတွင် မွှေသည်။ ပျစ်သော ကိုအီချာသည် ရေပိုနည်းပြီး ဆန်ပြုတ်ကဲ့သို့ နီးပါး ဖြစ်လာကာ ကျဲသော အူဆူချာကို အမြှုပ်ပေါ့ပေါ့လေး ဖြစ်အောင် မွှေသည်။ ချာဆဲန်သည် ခွဲထားသော ဝါးဖြစ်ပြီး ပုံသဏ္ဌာန် ထိန်းထားနိုင်ရန် အသုံးပြုပြီးနောက် ဆေးကြော၍ စင်ပေါ်တွင် အခြောက်ခံပါ။"
     }
+   ],
+   "he": [
+    {
+     "h": "הקצפת מאצ'ה בקערה",
+     "p": "בסאדו, אבקת מאצ'ה מונחת בקערת תה (צ'אוואן), מוסיפים מים חמים ומקציפים את התה במטרפת במבוק (צ'אסן) עד שהוא מקציף. המארח מכין תה מול כל אורח, וממתק עונתי מוגש תחילה כדי לאזן את מרירות המאצ'ה."
+    },
+    {
+     "h": "סן נו ריקיו והוואבי",
+     "p": "לסן נו ריקיו, מאסטר התה מהמאה ה-16, מיוחסת שלמות סגנון הוואבי של התה — מציאת יופי בפשטות ובאי-שלמות. במקום כלים מפוארים, הוא העריך קערות כפריות וחדרי תה קטנים, והסאדו התגבש כדרך של משמעת נפשית."
+    },
+    {
+     "h": "איצ'י-גו איצ'י-אה",
+     "p": "הביטוי היקר איצ'י-גו איצ'י-אה (一期一會) פירושו שמפגש זה יקרה רק פעם אחת בחיים. המארח משקיע דאגה מלאה באירוע שלעולם לא יחזור, והאורח מקבל את הדאגה הזו בהכרת תודה, ומתענג על הקערה האחת."
+    },
+    {
+     "h": "נימוסים בסיסיים לאורחים",
+     "p": "עם קבלת הקערה, האורח קד קידה קלה, ואז מסובב את הקערה מעט על כף היד כדי לא לשתות מחזיתה המעוטרת. לאחר הסיום, האורח מנגב את השפה, מתפעל מהקערה ומודה למארח. הכרת מהלך פשוט זה דייה לחוויה ראשונה."
+    },
+    {
+     "h": "כמה מאצ'ה בקערה",
+     "p": "קערת מאצ'ה בסאדו מקציפה בדרך כלל 1.5-2 גרם אבקה ב-60-80 מ\"ל מים בטמפרטורה של 70-80 מעלות צלזיוס. קויצ'ה סמיך משתמש בפחות מים והופך כמעט דמוי דייסה, בעוד אוסוצ'ה דליל מוקצף לקצף קל. הצ'אסן עשוי במבוק מפוצל; שטפו אותו וייבשו אותו על מעמד לאחר השימוש כדי שישמור על צורתו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Paghahalo ng matcha sa mangkok",
+     "p": "Sa sadō, inilalagay ang pulbos na matcha sa mangkok ng tsaa (chawan), dinaragdagan ng mainit na tubig, at hinahalo ang tsaa gamit ang bambong panghalo (chasen) hanggang sa bumula. Inihahanda ng punong-abala ang tsaa sa harap ng bawat panauhin, at unang inihahain ang pana-panahong matamis upang balansehin ang pait ng matcha."
+    },
+    {
+     "h": "Si Sen no Rikyū at ang wabi",
+     "p": "Si Sen no Rikyū, ang master ng tsaa noong ika-16 na siglo, ang kinikilalang nagperpekto sa estilong wabi ng tsaa — ang paghahanap ng kagandahan sa kasimplehan at di-kasakdalan. Sa halip na mararangyang kagamitan, pinahalagahan niya ang mga payak na mangkok at maliliit na silid-tsaa, at nabuo ang sadō bilang landas ng disiplina ng isip."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Ang pinahahalagahang pariralang ichi-go ichi-e (一期一會) ay nangangahulugang minsan lamang sa buong buhay mangyayari ang pagkikitang ito. Ibinubuhos ng punong-abala ang buong pag-aalaga sa isang okasyong hindi na mauulit, at tinatanggap ng panauhin ang pag-aalagang iyon nang may pasasalamat, habang nilalasap ang nag-iisang mangkok."
+    },
+    {
+     "h": "Pangunahing asal para sa mga panauhin",
+     "p": "Sa pagtanggap ng mangkok, bahagyang yumuyuko ang panauhin, pagkatapos ay bahagyang iniikot ang mangkok sa palad upang hindi uminom mula sa pinalamutiang harapan nito. Pagkatapos uminom, pinupunasan ng panauhin ang labi ng mangkok, hinahangaan ang mangkok, at nagpapasalamat sa punong-abala. Sapat na ang kaalaman sa simpleng daloy na ito para sa unang karanasan."
+    },
+    {
+     "h": "Gaano karaming matcha sa isang mangkok",
+     "p": "Ang isang mangkok ng matcha sa sadō ay karaniwang naghahalo ng 1.5-2 g ng pulbos sa 60-80 ml ng tubig na nasa 70-80°C. Ang makapal na koicha ay gumagamit ng mas kaunting tubig at halos nagiging parang lugaw, samantalang ang manipis na usucha ay hinahalo hanggang sa maging magaan ang bula. Ang chasen ay biyak na kawayan; banlawan ito at patuyuin sa patungan pagkatapos gamitin upang mapanatili ang hugis nito."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kupiga matcha katika bakuli",
+     "p": "Katika sadō, matcha ya unga huwekwa katika bakuli la chai (chawan), maji ya moto huongezwa, na chai hupigwa kwa kipigo cha mianzi (chasen) hadi itoe povu. Mwenyeji hutayarisha chai mbele ya kila mgeni, na kitamu cha msimu hutolewa kwanza kusawazisha uchungu wa matcha."
+    },
+    {
+     "h": "Sen no Rikyū na wabi",
+     "p": "Sen no Rikyū, bwana wa chai wa karne ya 16, anasifiwa kwa kukamilisha mtindo wa wabi wa chai — kupata uzuri katika urahisi na kutokamilika. Badala ya vyombo vya kifahari, alithamini bakuli za kienyeji na vyumba vidogo vya chai, na sadō ikachukua umbo kama njia ya nidhamu ya akili."
+    },
+    {
+     "h": "Ichi-go ichi-e",
+     "p": "Msemo unaothaminiwa ichi-go ichi-e (一期一會) humaanisha mkutano huu utatokea mara moja tu maishani. Mwenyeji huweka uangalifu kamili katika tukio ambalo halitarudiwa kamwe, na mgeni hupokea uangalifu huo kwa shukrani, akifurahia bakuli hilo moja."
+    },
+    {
+     "h": "Adabu za msingi kwa wageni",
+     "p": "Anapopokea bakuli, mgeni huinama kidogo, kisha hulizungusha bakuli kidogo kiganjani ili asinywe kutoka mbele yake iliyopambwa. Baada ya kumaliza, mgeni hufuta ukingo, hulitazama bakuli kwa kuvutiwa, na humshukuru mwenyeji. Kujua mtiririko huu rahisi kunatosha kabisa kwa uzoefu wa kwanza."
+    },
+    {
+     "h": "Matcha kiasi gani katika bakuli",
+     "p": "Bakuli la matcha katika sadō kwa kawaida hupiga g 1.5-2 za unga katika ml 60-80 za maji yenye joto la 70-80°C. Koicha nene hutumia maji machache na huwa karibu kama uji, ilhali usucha nyepesi hupigwa hadi povu jepesi. Chasen ni mianzi iliyopasuliwa; isuuze na uikaushe kwenye kisimamio baada ya kutumia ili ihifadhi umbo lake."
+    }
    ]
   },
   "cat": "ceremony",
@@ -1781,7 +1979,10 @@ window.TEAFaiCulture = [
    "fi": "Japanilaisessa sadōssa matcha vispataan teekulhossa ja tarjoillaan jokaiselle vieraalle. Tämä artikkeli esittelee Sen no Rikyūn wabi-estetiikan, ichi-go ichi-en hengen ja aloittelijoiden peruskäytöstavat vieraana.",
    "km": "នៅក្នុងសាដូជប៉ុន តែម៉ាចាត្រូវបានវាយក្នុងចានតែ ហើយជូនភ្ញៀវម្នាក់ៗ។ អត្ថបទនេះណែនាំពីសោភ័ណភាពវ៉ាប៊ីរបស់ សេន ណូ រីគ្យូ ស្មារតីអ៊ីឈី-ហ្គោ អ៊ីឈី-អេ និងសុជីវធម៌ជាមូលដ្ឋានសម្រាប់ភ្ញៀវថ្មី។",
    "mn": "Япон садод матчыг цайны аяганд хутгаж, зочин бүрд барина. Энэ өгүүлэлд Сэн но Рикюгийн ваби гоо зүй, ичи-го ичи-э сэтгэл, эхлэгчдэд зориулсан зочны үндсэн ёсыг танилцуулна.",
-   "my": "ဂျပန် ဆာဒိုတွင် မတ်ချာကို လက်ဖက်ခွက်ထဲ၌ မွှေ၍ ဧည့်သည်တိုင်းအား ဆက်ကပ်သည်။ ဤဆောင်းပါးတွင် ဆဲန် နို ရီကျူ၏ ဝါဘီ အလှအပ၊ အိချိ-ဂို အိချိ-အဲ စိတ်ဓာတ်နှင့် စတင်သူများအတွက် အခြေခံ ဧည့်သည် ကျင့်ဝတ်များကို မိတ်ဆက်ထားသည်။"
+   "my": "ဂျပန် ဆာဒိုတွင် မတ်ချာကို လက်ဖက်ခွက်ထဲ၌ မွှေ၍ ဧည့်သည်တိုင်းအား ဆက်ကပ်သည်။ ဤဆောင်းပါးတွင် ဆဲန် နို ရီကျူ၏ ဝါဘီ အလှအပ၊ အိချိ-ဂို အိချိ-အဲ စိတ်ဓာတ်နှင့် စတင်သူများအတွက် အခြေခံ ဧည့်သည် ကျင့်ဝတ်များကို မိတ်ဆက်ထားသည်။",
+   "he": "בסאדו היפני, מאצ'ה מוקצף בקערת תה ומוגש לכל אורח. מאמר זה מציג את אסתטיקת הוואבי של סן נו ריקיו, את רוח האיצ'י-גו איצ'י-אה ואת נימוסי האורח הבסיסיים למתחילים.",
+   "tl": "Sa Hapones na sadō, hinahalo ang matcha sa isang mangkok ng tsaa at inihahain sa bawat panauhin. Ipinakikilala ng artikulong ito ang estetika ng wabi ni Sen no Rikyū, ang diwa ng ichi-go ichi-e, at ang pangunahing asal ng panauhin para sa mga baguhan.",
+   "sw": "Katika sadō ya Kijapani, matcha hupigwa katika bakuli la chai na kutolewa kwa kila mgeni. Makala hii inatambulisha uzuri wa wabi wa Sen no Rikyū, roho ya ichi-go ichi-e, na adabu za msingi za mgeni kwa wanaoanza."
   },
   "title": {
    "ar": "السادو اليابانية — كوب واحد ولقاء واحد",
@@ -1812,7 +2013,10 @@ window.TEAFaiCulture = [
    "fi": "Japanilainen sadō — yksi kuppi, yksi kohtaaminen",
    "km": "សាដូជប៉ុន — មួយពែង មួយជំនួប",
    "mn": "Япон садо — нэг аяга, нэг уулзалт",
-   "my": "ဂျပန် ဆာဒို — ခွက်တစ်ခွက်၊ တွေ့ဆုံမှုတစ်ခု"
+   "my": "ဂျပန် ဆာဒို — ခွက်တစ်ခွက်၊ တွေ့ဆုံမှုတစ်ခု",
+   "he": "הסאדו היפני — כוס אחת, מפגש אחד",
+   "tl": "Hapones na Sadō — Isang Tasa, Isang Pagkikita",
+   "sw": "Sadō ya Japani — Kikombe Kimoja, Mkutano Mmoja"
   }
  },
  {
@@ -2386,6 +2590,72 @@ window.TEAFaiCulture = [
      "h": "တောင်မြင့် လက်ဖက်ဟု မည်သည်ကို သတ်မှတ်သနည်း",
      "p": "ထိုင်ဝမ် တောင်မြင့် အူလုံလက်ဖက်ဟူသည် ပုံမှန်အားဖြင့် ၁,၀၀၀ မီတာခန့်အထက်တွင် စိုက်ပျိုးသော လက်ဖက်ကို ဆိုလိုပြီး အလီရှန်၊ လီရှန်နှင့် ဒါယူလင်းကဲ့သို့သော ဒေသများမှ ဖြစ်သည်။ နေ့နှင့်ည ကွာခြားမှု ကြီးမားသော ပိုမြင့်ပြီး ပိုအေးသော ဥယျာဉ်များသည် ကြီးထွားမှုကို နှေးကွေးစေပြီး အရသာရှိသော နက်ရှိုင်းမှုနှင့် ပန်းရနံ့ကို အားပေးလေ့ရှိသည်။ သို့သော် အမြင့်တစ်ခုတည်းက အရည်အသွေးကို မဆုံးဖြတ်ပါ။ မျိုးကွဲ၊ ပြုပြင်ပုံနှင့် လှော်ခြင်းတို့သည်လည်း အတူတူပင် အရေးကြီးသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "לאורן צ'ה, תה שנחלק לאט",
+     "p": "לאורן צ'ה (老人茶, 'תה הזקנים') היה המנהג היומיומי של אנשים מבוגרים שהתאספו תחת עצים או גגות כדי לחלוט אולונג חזק בקומקום קטן ולחלוק אותו לאט. המילה 'זקנים' נושאת גישה: תה לעולם אינו נחפז."
+    },
+    {
+     "h": "אל בית אמנות התה",
+     "p": "כאשר כלכלת טאיוואן צמחה בשנות ה-70 וה-80, בתי תה המוקדשים לתה — צ'איגואן — התרבו, ודרך הלאורן צ'ה זוקקה ל'אמנות תה' רשמית. כיום בתי תה אלה הם המקום שבו מבקרים חווים לרוב אולונג טאיוואני."
+    },
+    {
+     "h": "הארומה תחילה, עם כוס הניחוח",
+     "p": "אמנות התה הטאיוואנית ידועה בהתענגות על הארומה לפני הטעם. תה חלוט נמזג תחילה לכוס ניחוח גבוהה (ונשיאנגביי), ואז מועבר לכוס השתייה; האורח מרים אז את כוס הניחוח המרוקנת ושואף את הניחוח שנותר מאחור — אמצעי ליהנות במלואו מארומת האולונג העשירה."
+    },
+    {
+     "h": "קומקום ג'ישה קטן, לגימות מרוכזות",
+     "p": "הן לאורן צ'ה והן אמנות התה משתמשים בקומקום חרס ג'ישה קטן המלא בנדיבות בעלים, נחלט בחליטות קצרות וחוזרות. הכוסות זעירות אך כל לגימה מרוכזת, וחלוקת האופן שבו הטעם משתנה לאורך החליטות היא שמחת האולונג הטאיוואני."
+    },
+    {
+     "h": "מה נחשב תה הרים גבוהים",
+     "p": "אולונג הרים גבוהים טאיוואני פירושו בדרך כלל תה שגודל מעל כ-1,000 מ', מאזורים כגון אלישאן, לישאן ודאיוּלינג. גנים גבוהים וקרירים יותר עם הפרשים גדולים בין יום ללילה מאטים את הגדילה ונוטים להעדיף עומק מלוח וארומה פרחונית. הגובה לבדו אינו קובע איכות, עם זאת; הזן, העיבוד והקלייה חשובים לא פחות."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Laoren cha, tsaang pinagsasaluhan nang dahan-dahan",
+     "p": "Ang laoren cha (老人茶, 'tsaa ng matatanda') ang pang-araw-araw na kaugalian ng matatandang nagtitipon sa ilalim ng mga puno o alero upang magtimpla ng matapang na oolong sa maliit na pot at pagsaluhan ito nang dahan-dahan. Ang salitang 'matatanda' ay may dalang saloobin: hindi kailanman minamadali ang tsaa."
+    },
+    {
+     "h": "Patungo sa bahay-sining ng tsaa",
+     "p": "Habang lumalago ang ekonomiya ng Taiwan noong dekada 1970 at 1980, dumami ang mga teahouse na nakalaan sa tsaa — chayiguan — at pinino ang paraan ng laoren cha tungo sa pormal na 'sining ng tsaa.' Ngayon, sa mga teahouse na ito pinakadalas maranasan ng mga bisita ang oolong ng Taiwan."
+    },
+    {
+     "h": "Halimuyak muna, gamit ang scent cup",
+     "p": "Kilala ang sining ng tsaa sa Taiwan sa paglasap muna ng halimuyak bago ang lasa. Unang isinasalin ang tinimplang tsaa sa mataas na scent cup (wenxiangbei), pagkatapos ay inililipat sa tasang inuman; itataas naman ng panauhin ang nabakanteng scent cup at lalasapin sa paglanghap ang halimuyak na naiwan — isang paraan upang lubos na maenjoy ang mayamang halimuyak ng oolong."
+    },
+    {
+     "h": "Maliit na pot na zisha, masinsing mga lagok",
+     "p": "Gumagamit ang laoren cha at sining ng tsaa ng maliit na pot na luwad na zisha na saganang nilalagyan ng mga dahon at tinimpla sa maiikli at paulit-ulit na pagbabad. Maliliit ang mga tasa ngunit masinsin ang bawat lagok, at ang pagbabahagi kung paano nagbabago ang lasa sa bawat pagbabad ang kagalakan ng oolong ng Taiwan."
+    },
+    {
+     "h": "Ano ang itinuturing na tsaang mataas na bundok",
+     "p": "Ang oolong na mataas na bundok ng Taiwan ay karaniwang nangangahulugang tsaang itinanim sa taas na humigit-kumulang 1,000 m, mula sa mga lugar tulad ng Alishan, Lishan, at Dayuling. Ang mas mataas at mas malamig na hardin na may malaking pagkakaiba ng temperatura sa araw at gabi ay nagpapabagal sa paglaki at karaniwang nagbibigay ng malinamnam na lalim at halimuyak ng bulaklak. Gayunman, hindi lamang taas ang nagpapasya sa kalidad; mahalaga rin ang cultivar, pagproseso, at pag-ihaw."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Laoren cha, chai inayoshirikiwa polepole",
+     "p": "Laoren cha (老人茶, ‘chai ya wazee’) ilikuwa desturi ya kila siku ya wazee kukusanyika chini ya miti au mapaa kutengeneza oolong kali katika birika dogo na kuishiriki polepole. Neno ‘wazee’ hubeba mtazamo: chai haiharakishwi kamwe."
+    },
+    {
+     "h": "Kuingia nyumba ya sanaa ya chai",
+     "p": "Uchumi wa Taiwan ulipokua katika miaka ya 1970 na 1980, nyumba za chai zilizojitolea kwa chai — chayiguan — ziliongezeka, na njia ya laoren cha ikasafishwa kuwa ‘sanaa ya chai’ rasmi. Leo nyumba hizi za chai ndipo wageni mara nyingi hupata uzoefu wa oolong ya Taiwan."
+    },
+    {
+     "h": "Harufu kwanza, kwa kikombe cha harufu",
+     "p": "Sanaa ya chai ya Taiwan inajulikana kwa kufurahia harufu kabla ya ladha. Chai iliyotengenezwa humiminwa kwanza katika kikombe kirefu cha harufu (wenxiangbei), kisha huhamishiwa kwenye kikombe cha kunywea; kisha mgeni huinua kikombe cha harufu kilichoachwa tupu na kuvuta harufu iliyobaki — kifaa cha kufurahia kikamilifu harufu tajiri ya oolong."
+    },
+    {
+     "h": "Birika dogo la zisha, mafundo yaliyokolea",
+     "p": "Laoren cha na sanaa ya chai vyote hutumia birika dogo la udongo wa zisha lililojazwa majani kwa wingi, hutengenezwa kwa miloweko mifupi inayorudiwa. Vikombe ni vidogo sana lakini kila fundo limekolea, na kushiriki jinsi ladha inavyobadilika katika miloweko ndiyo furaha ya oolong ya Taiwan."
+    },
+    {
+     "h": "Ni nini kinachohesabika kama chai ya milima mirefu",
+     "p": "Oolong ya milima mirefu ya Taiwan kwa kawaida humaanisha chai inayolimwa juu ya takriban m 1,000, kutoka maeneo kama Alishan, Lishan na Dayuling. Mashamba ya juu zaidi, yenye baridi zaidi na mabadiliko makubwa ya joto kati ya mchana na usiku hupunguza ukuaji na huelekea kupendelea kina cha ladha tamu ya nyama na harufu ya maua. Urefu pekee hauamui ubora, hata hivyo; aina ya mmea, usindikaji na ukaangaji ni muhimu vilevile."
+    }
    ]
   },
   "cat": "ceremony",
@@ -2425,7 +2695,10 @@ window.TEAFaiCulture = [
    "fi": "Taiwanissa vanhukset kokoontuivat aikoinaan jakamaan vahvaa oolongia pikkuruisista savikannuista — tapa nimeltä laoren cha, joka kasvoi tämän päivän teetaidehuoneiksi. Tutustu tuoksukupilla tehtävään, tuoksu edellä kulkevaan rituaaliin.",
    "km": "នៅតៃវ៉ាន់ មនុស្សចាស់ធ្លាប់ជួបជុំគ្នាចែករំលែកតែអ៊ូឡុងខ្លាំងពីកំសៀវដីឥដ្ឋតូចៗ — ទំនៀមហៅថា ឡាវរ៉េនឆា ដែលបានរីកចម្រើនទៅជាហាងសិល្បៈតែសព្វថ្ងៃ។ ស្វែងយល់ពីពិធីផ្ដោតលើក្លិនមុន ដោយប្រើពែងក្លិន។",
    "mn": "Тайваньд ахмадууд жижиг шавар савнаас өтгөн улонг хуваалцахаар цуглардаг байсан бөгөөд лаожэнь ча гэж нэрлэдэг энэ заншил өнөөгийн цайны урлагийн газрууд болон хөгжсөн. Үнэртийн аяга ашигладаг үнэртийг түрүүнд тавих ёсыг нээгээрэй.",
-   "my": "ထိုင်ဝမ်တွင် သက်ကြီးရွယ်အိုများသည် တစ်ချိန်က မြေအိုးငယ်များမှ ပြင်းသော အူလုံလက်ဖက်ရည်ကို မျှဝေရန် စုဝေးခဲ့ကြသည်။ လောက်ရန် ချာ ဟု ခေါ်သော ထိုထုံးတမ်းသည် ယနေ့ လက်ဖက်ရည် အနုပညာ ဆိုင်များအဖြစ် ကြီးထွားလာခဲ့သည်။ အနံ့ခွက်ကို အသုံးပြုသော အနံ့ဦးစား ဓလေ့ကို ရှာဖွေပါ။"
+   "my": "ထိုင်ဝမ်တွင် သက်ကြီးရွယ်အိုများသည် တစ်ချိန်က မြေအိုးငယ်များမှ ပြင်းသော အူလုံလက်ဖက်ရည်ကို မျှဝေရန် စုဝေးခဲ့ကြသည်။ လောက်ရန် ချာ ဟု ခေါ်သော ထိုထုံးတမ်းသည် ယနေ့ လက်ဖက်ရည် အနုပညာ ဆိုင်များအဖြစ် ကြီးထွားလာခဲ့သည်။ အနံ့ခွက်ကို အသုံးပြုသော အနံ့ဦးစား ဓလေ့ကို ရှာဖွေပါ။",
+   "he": "בטאיוואן, זקנים נהגו להתאסף ולחלוק אולונג חזק מקומקומי חרס זעירים — מנהג הנקרא לאורן צ'ה שהתפתח לבתי אמנות התה של היום. גלו את הטקס ששם את הארומה ראשונה באמצעות כוס הניחוח.",
+   "tl": "Sa Taiwan, dating nagtitipon ang matatanda upang pagsaluhan ang matapang na oolong mula sa maliliit na pot na luwad — kaugaliang tinatawag na laoren cha na naging mga bahay-sining ng tsaa ngayon. Tuklasin ang ritwal na inuuna ang halimuyak gamit ang scent cup.",
+   "sw": "Nchini Taiwan, wazee zamani walikusanyika kushiriki oolong kali kutoka birika dogo za udongo — desturi iitwayo laoren cha iliyokua na kuwa nyumba za sanaa ya chai za leo. Gundua ibada ya harufu kwanza inayotumia kikombe cha harufu."
   },
   "title": {
    "ar": "فن الشاي التايواني — من لاورين تشا إلى بيت الشاي",
@@ -2456,7 +2729,10 @@ window.TEAFaiCulture = [
    "fi": "Taiwanilainen teetaide — laoren chasta teehuoneeseen",
    "km": "សិល្បៈតែតៃវ៉ាន់ — ពីឡាវរ៉េនឆា ដល់ហាងតែ",
    "mn": "Тайваний цайны урлаг — лаожэнь чагаас цайны газар хүртэл",
-   "my": "ထိုင်ဝမ် လက်ဖက်ရည် အနုပညာ — လောက်ရန် ချာမှ လက်ဖက်ရည်ဆိုင်အထိ"
+   "my": "ထိုင်ဝမ် လက်ဖက်ရည် အနုပညာ — လောက်ရန် ချာမှ လက်ဖက်ရည်ဆိုင်အထိ",
+   "he": "אמנות התה הטאיוואנית — מלאורן צ'ה ועד בית התה",
+   "tl": "Sining ng Tsaa sa Taiwan — Mula Laoren Cha hanggang Teahouse",
+   "sw": "Sanaa ya Chai ya Taiwan — Kutoka Laoren Cha hadi Nyumba ya Chai"
   }
  },
  {
@@ -3030,6 +3306,72 @@ window.TEAFaiCulture = [
      "h": "ကိန်းဂဏန်းများဖြင့် ဗြိတိသျှ လက်ဖက်ရည်",
      "p": "ကျယ်ကျယ်ပြန့်ပြန့် ကိုးကားသော ကိန်းဂဏန်းတစ်ခုအရ ဗြိတိသျှ လက်ဖက်ရည် သောက်သုံးမှုသည် တစ်နေ့လျှင် ခွက်ပေါင်း သန်း ၁၀၀ ခန့် ရှိသည်။ နေ့လယ်ခင်း လက်ဖက်ရည်သည် ၁၈၄၀ ပြည့်နှစ်များတွင် ညစာမတိုင်မီ ထိန်းထားရန် တစ်စုံတစ်ခု လိုချင်သော ဘက်ဖို့ဒ် မြို့စားကတော်ဖြင့် စတင်ခဲ့သည်ဟု ဆိုကြသည်။ လက်ဖက်နက်ကို ပုံမှန်အားဖြင့် ဆူပွက်နေသော ရေဖြင့် ၃-၅ မိနစ် ပြင်းစွာ ဖျော်ပြီး နို့သည် ၎င်း၏ ဖန်မှုကို နူးညံ့စေသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "כיצד החל תה אחר הצהריים",
+     "p": "בבריטניה של אמצע המאה ה-19, המנהג לשתות תה עם אוכל קל בין ארוחת הצהריים לארוחת ערב מאוחרת התפשט בחברה האריסטוקרטית, וזהו, כך נאמר, מקור תה אחר הצהריים. תה שחור נחלט חזק בקומקום, נמזג לכוסות ומסתיים בחלב וסוכר לפי הטעם. חליטה חלבית וחזקה זו הפכה לדרך השתייה האופיינית של בריטניה."
+    },
+    {
+     "h": "שלוש הקומות, לפי הסדר",
+     "p": "במלונות ובחדרי תה, תה אחר הצהריים מגיע בדרך כלל על מעמד בן שלוש קומות. הסדר הרגיל הוא להתחיל בכריכים מלוחים כגון מלפפון בקומה התחתונה, לעבור לסקונס עם שמנת קרושה וריבה באמצע, ולסיים בעוגות ומאפים קטנים למעלה. האם השמנת או הריבה הולכות על הסקון תחילה היא יריבות אזורית ידידותית בפני עצמה."
+    },
+    {
+     "h": "חלב תחילה, או תה תחילה?",
+     "p": "בבריטניה מתנהל ויכוח ארוך וטוב-מזג בשאלה האם החלב צריך להיכנס לכוס לפני התה או אחריו. נאמר שהכנסת חלב תחילה הגנה על כוסות חרסינה עדינות מההלם של תה חם. אף דרך אינה שגויה; לכל בית פשוט יש את ההרגל שלו."
+    },
+    {
+     "h": "הפסקת התה היומיומית",
+     "p": "בנפרד מתה אחר הצהריים הרשמי, הפסקת התה הקצרה שזורה בחיי היומיום הבריטיים. עצירת העבודה לספל תה בשקית עם חלב היא סימן קטן שהגיע הזמן לנוח. הצעת כוס תה למבקר תחילה היא גם מחווה בסיסית של אירוח בריטי."
+    },
+    {
+     "h": "תה בריטי במספרים",
+     "p": "נתון מצוטט בהרחבה מעמיד את שתיית התה הבריטית על כ-100 מיליון כוסות ביום. נאמר שתה אחר הצהריים החל בשנות ה-40 של המאה ה-19 עם דוכסית בדפורד, שרצתה משהו שיחזיק אותה עד ארוחת הערב. תה שחור נחלט בדרך כלל חזק במים רותחים במשך 3-5 דקות, והחלב מרכך את העפיצות שלו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Paano nagsimula ang afternoon tea",
+     "p": "Sa Britain noong kalagitnaan ng ika-19 na siglo, lumaganap sa aristokratikong lipunan ang kaugaliang uminom ng tsaa kasama ng magaan na pagkain sa pagitan ng tanghalian at huling hapunan, at sinasabing ito ang pinagmulan ng afternoon tea. Matapang na tinimpla ang black tea sa teapot, isinasalin sa mga tasa, at tinatapos ng gatas at asukal ayon sa panlasa. Ang magatas at matapang na timplang ito ang naging katangiang paraan ng Britain sa pag-inom ng tsaa."
+    },
+    {
+     "h": "Ang tatlong patong, ayon sa pagkakasunod",
+     "p": "Sa mga hotel at tea room, karaniwang dumarating ang afternoon tea sa patungang may tatlong patong. Ang karaniwang pagkakasunod ay magsimula sa malalasang sandwich tulad ng pipino sa ibabang patong, lumipat sa mga scone na may clotted cream at jam sa gitna, at magtapos sa mga cake at maliliit na pastry sa itaas. Kung cream o jam ang mauunang ilagay sa scone ay isa nang palakaibigang tunggalian ng mga rehiyon."
+    },
+    {
+     "h": "Gatas muna, o tsaa muna?",
+     "p": "May matagal nang palakaibigang debate ang Britain kung dapat bang ilagay muna ang gatas sa tasa bago ang tsaa o pagkatapos nito. Sinasabing ang paglalagay muna ng gatas ay nagpoprotekta sa maselang tasang porselana mula sa biglang init ng tsaa. Walang mali sa alinmang paraan; bawat sambahayan ay may sarili lamang na nakagawian."
+    },
+    {
+     "h": "Ang pang-araw-araw na tea break",
+     "p": "Bukod sa pormal na afternoon tea, nakahabi sa pang-araw-araw na buhay sa Britain ang maikling tea break. Ang paghinto sa trabaho para sa isang mug ng tsaang nasa bag na may gatas ay maliit na hudyat na oras na para magpahinga. Ang pag-aalok muna ng tasa ng tsaa sa bisita ay pangunahing kilos din ng pagiging mapagpatuloy ng mga British."
+    },
+    {
+     "h": "Tsaa sa Britain sa mga bilang",
+     "p": "Ayon sa malawakang binabanggit na bilang, humigit-kumulang 100 milyong tasa bawat araw ang iniinom na tsaa sa Britain. Sinasabing nagsimula ang afternoon tea noong dekada 1840 kay Duchess of Bedford, na nais ng makakain bago ang hapunan. Karaniwang matapang na tinimpla ang black tea gamit ang kumukulong tubig sa loob ng 3-5 minuto, at pinapalambot ng gatas ang pagkaastringente nito."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Jinsi chai ya mchana ilivyoanza",
+     "p": "Katika Uingereza ya katikati ya karne ya 19, desturi ya kunywa chai na chakula chepesi kati ya chakula cha mchana na chakula cha jioni cha kuchelewa ilienea katika jamii ya wakuu, na inasemekana hii ndiyo asili ya chai ya mchana. Chai nyeusi hutengenezwa kali katika birika la chai, humiminwa vikombeni, na humaliziwa kwa maziwa na sukari kulingana na ladha. Kinywaji hiki chenye maziwa na nguvu kikawa njia maarufu ya Uingereza ya kunywa chai."
+    },
+    {
+     "h": "Ngazi tatu, kwa mpangilio",
+     "p": "Katika hoteli na vyumba vya chai, chai ya mchana kwa kawaida huja kwenye kisimamio cha ngazi tatu. Mpangilio wa kawaida ni kuanza na sandwichi za chumvi kama za tango kwenye ngazi ya chini, kuendelea na scones zenye krimu iliyoganda na jamu katikati, na kumaliza na keki na vitafunwa vidogo juu. Ikiwa krimu au jamu huenda kwanza kwenye scone ni ushindani wa kirafiki wa kimaeneo wenyewe."
+    },
+    {
+     "h": "Maziwa kwanza, au chai kwanza?",
+     "p": "Uingereza ina mjadala wa muda mrefu, wa kirafiki kuhusu ikiwa maziwa yanapaswa kuingia kikombeni kabla ya chai au baada yake. Kuweka maziwa kwanza inasemekana kulilinda vikombe nyororo vya porcelaini dhidi ya mshtuko wa chai ya moto. Hakuna njia iliyo mbaya; kila kaya ina tabia yake tu."
+    },
+    {
+     "h": "Mapumziko ya chai ya kila siku",
+     "p": "Mbali na chai rasmi ya mchana, mapumziko mafupi ya chai yamefumwa katika maisha ya kila siku ya Uingereza. Kusitisha kazi kwa kikombe kikubwa cha chai ya mfuko yenye maziwa ni ishara ndogo kwamba ni wakati wa kupumzika. Kumpa mgeni kikombe cha chai kwanza pia ni ishara ya msingi ya ukarimu wa Uingereza."
+    },
+    {
+     "h": "Chai ya Uingereza kwa namba",
+     "p": "Takwimu inayotajwa sana huweka unywaji wa chai wa Uingereza kuwa takriban vikombe milioni 100 kwa siku. Chai ya mchana inasemekana ilianza katika miaka ya 1840 na Duchess of Bedford, aliyetaka kitu cha kumshikilia kabla ya chakula cha jioni. Chai nyeusi kwa kawaida hutengenezwa kali kwa maji yanayochemka kwa dakika 3-5, na maziwa hupunguza ukakasi wake."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3069,7 +3411,10 @@ window.TEAFaiCulture = [
    "fi": "Kannussa haudutettu vahva musta tee maidon ja sokerin kera sekä kolmikerroksinen voileipien, skonssien ja kakkujen rituaali — ja arkinen teetauko.",
    "km": "តែខ្មៅខ្លាំងឆុងក្នុងកំសៀវ ជូនជាមួយទឹកដោះគោ និងស្ករ និងពិធីបីជាន់នៃនំសាំងវិច ស្កូន និងនំខេក — ព្រមទាំងការសម្រាកផឹកតែប្រចាំថ្ងៃ។",
    "mn": "Саванд хандуулсан өтгөн хар цайг сүү, элсэн чихэртэй барих, сэндвич, скон, бялууны гурван давхар ёс — мөн өдөр тутмын цайны завсарлага.",
-   "my": "အိုးထဲတွင် ပြင်းစွာ ဖျော်ထားသော လက်ဖက်နက်၊ နို့နှင့် သကြားဖြင့် ဆက်ကပ်ပြီး အသားညှပ်ပေါင်မုန့်များ၊ စကုန်းများနှင့် ကိတ်မုန့်များ၏ သုံးဆင့် ဓလေ့ — ထို့အပြင် နေ့စဉ် လက်ဖက်ရည် အနားယူချိန်။"
+   "my": "အိုးထဲတွင် ပြင်းစွာ ဖျော်ထားသော လက်ဖက်နက်၊ နို့နှင့် သကြားဖြင့် ဆက်ကပ်ပြီး အသားညှပ်ပေါင်မုန့်များ၊ စကုန်းများနှင့် ကိတ်မုန့်များ၏ သုံးဆင့် ဓလေ့ — ထို့အပြင် နေ့စဉ် လက်ဖက်ရည် အနားယူချိန်။",
+   "he": "תה שחור חזק חלוט בקומקום, מוגש עם חלב וסוכר, והטקס בן שלוש הקומות של כריכים, סקונס ועוגות — ועוד הפסקת התה היומיומית.",
+   "tl": "Matapang na black tea na tinimpla sa pot, inihain kasama ng gatas at asukal, at ang ritwal na tatlong patong ng mga sandwich, scone, at cake — kasama ang pang-araw-araw na tea break.",
+   "sw": "Chai nyeusi kali iliyotengenezwa katika birika, inayotolewa na maziwa na sukari, na ibada ya ngazi tatu ya sandwichi, scones na keki — pamoja na mapumziko ya chai ya kila siku."
   },
   "title": {
    "ar": "شاي ما بعد الظهيرة البريطاني",
@@ -3100,7 +3445,10 @@ window.TEAFaiCulture = [
    "fi": "Brittiläinen iltapäivätee",
    "km": "តែរសៀលអង់គ្លេស",
    "mn": "Британийн үдээс хойшхи цай",
-   "my": "ဗြိတိသျှ နေ့လယ်ခင်း လက်ဖက်ရည်"
+   "my": "ဗြိတိသျှ နေ့လယ်ခင်း လက်ဖက်ရည်",
+   "he": "תה אחר הצהריים הבריטי",
+   "tl": "British Afternoon Tea",
+   "sw": "Chai ya Mchana ya Uingereza"
   }
  },
  {
@@ -3674,6 +4022,72 @@ window.TEAFaiCulture = [
      "h": "ကိန်းဂဏန်းများဖြင့် တူရကီ လက်ဖက်ရည်",
      "p": "တူရကီယေးသည် တစ်ဦးချင်း လက်ဖက်ရည် သုံးစွဲမှုတွင် မကြာခဏ ပထမနေရာ ရရှိပြီး တစ်နှစ်လျှင် တစ်ဦးလျှင် ၃ ကီလိုဂရမ်အထက် ကိန်းဂဏန်းများ ရှိသည်။ ထုတ်လုပ်မှုသည် ပင်လယ်နက်ကမ်းရိုးတန်းရှိ ရီဇေတွင် ဗဟိုပြုသည်။ ပြင်းသော လက်ဖက်ရည်ကို အရသာအတိုင်း ရေနွေးဖြင့် ကျဲစေသောကြောင့် ဧည့်သည်တိုင်း၏ ဖန်ခွက်ကို ၎င်းတို့ နှစ်သက်သော ပြင်းအားသို့ ချိန်ညှိနိုင်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "הצ'אידנליק: קומקום בשתי קומות",
+     "p": "תה טורקי נעשה בצ'אידנליק, זוג קומקומים מוערמים. מים רותחים בקומקום התחתון; חלק מהם מרטיב את העלים בקומקום העליון הקטן יותר, שאז נחלט לאט באדים לתרכיז חזק. התרכיז נמזג לכוס וממולא במים חמים מהקומקום התחתון, כך שכל שותה יכול להתאים את החוזק לטעמו."
+    },
+    {
+     "h": "כוסות צבעוני ללא ידיות",
+     "p": "התה מוגש בכוסות זכוכית קטנות ללא ידיות. צורתן המצומצת, דמוית הצבעוני, מציגה את צבעו האדום העמוק של התה, והזכוכית הדקה מרגישה פריכה על השפתיים. סוכר מגיע בדרך כלל כקוביות בצד ולא מעורבב עבורכם, עם תחתית וכפית קטנה."
+    },
+    {
+     "h": "אומת התה הצמאה בעולם",
+     "p": "טורקיה נמנית עם המדינות בעלות צריכת התה הגבוהה ביותר לאדם בעולם. אזור ריזה על חוף הים השחור הוא אזור הגידול הידוע ביותר שלה ומספק חלק גדול מהתה הנשתה בבית. בבתים רבים הקומקום נשאר על הכיריים מארוחת הבוקר עד שעות הלילה המאוחרות."
+    },
+    {
+     "h": "סמל של אירוח",
+     "p": "בין אם אתם קונים משהו בחנות, מבקרים במשרד או מגיעים לביתו של מישהו בפעם הראשונה, כוס תה מופיעה תחילה. הצעת תה היא קבלת הפנים הבסיסית ביותר והאות לתחילת השיחה — כוס קטנה וחמה המחברת אנשים."
+    },
+    {
+     "h": "תה טורקי במספרים",
+     "p": "טורקיה מדורגת לעתים קרובות ראשונה בצריכת תה לאדם, עם נתונים מעל 3 ק\"ג לאדם בשנה. הייצור מתרכז בריזה על חוף הים השחור. מכיוון שתה חזק מדולל במים חמים לפי הטעם, ניתן להתאים את כוסו של כל אורח לחוזק המועדף עליו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ang çaydanlık: teapot na may dalawang palapag",
+     "p": "Ginagawa ang Turkish tea sa çaydanlık, isang patong-patong na pares ng mga takure. Kumukulo ang tubig sa ibabang pot; ang ilan dito ay nagbabasa sa mga dahon sa mas maliit na itaas na pot, na pagkatapos ay dahan-dahang tinimpla sa singaw tungo sa matapang na concentrate. Isinasalin ang concentrate sa baso at dinaragdagan ng mainit na tubig mula sa ibabang pot, upang maayos ng bawat umiinom ang tapang ayon sa panlasa."
+    },
+    {
+     "h": "Mga basong tulip na walang hawakan",
+     "p": "Inihahain ang tsaa sa maliliit na basong walang hawakan. Ipinakikita ng kanilang masikip at hugis-tulip na anyo ang malalim na pulang kulay ng tsaa, at malutong ang pakiramdam ng manipis na baso sa labi. Karaniwang dumarating ang asukal bilang mga cube sa tabi sa halip na hinalo na para sa iyo, kasama ng platito at maliit na kutsara."
+    },
+    {
+     "h": "Ang bansang pinakauhaw sa tsaa sa mundo",
+     "p": "Kabilang ang Türkiye sa mga bansang may pinakamataas na konsumo ng tsaa bawat tao sa mundo. Ang rehiyon ng Rize sa baybayin ng Black Sea ang pinakakilalang taniman nito at nagsusuplay ng malaking bahagi ng tsaang iniinom sa bansa. Sa maraming sambahayan, nananatili ang takure sa kalan mula almusal hanggang hatinggabi."
+    },
+    {
+     "h": "Simbolo ng pagiging mapagpatuloy",
+     "p": "Bumibili ka man sa tindahan, bumibisita sa opisina, o dumarating sa bahay ng isang tao sa unang pagkakataon, unang lumilitaw ang isang baso ng tsaa. Ang pag-aalok ng tsaa ang pinakapangunahing pagbati at hudyat para magsimula ang pag-uusap — isang maliit at mainit na basong nag-uugnay sa mga tao."
+    },
+    {
+     "h": "Turkish tea sa mga bilang",
+     "p": "Madalas nangunguna ang Türkiye sa konsumo ng tsaa bawat tao, na may mga bilang na higit sa 3 kg bawat tao bawat taon. Nakasentro ang produksiyon sa Rize sa baybayin ng Black Sea. Dahil hinahaluan ng mainit na tubig ang matapang na tsaa ayon sa panlasa, maaaring ayusin ang baso ng bawat panauhin ayon sa gusto nilang tapang."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Çaydanlık: birika la chai la ghorofa mbili",
+     "p": "Chai ya Uturuki hutengenezwa katika çaydanlık, jozi ya birika zilizopangwa juu kwa juu. Maji huchemka katika birika la chini; baadhi yake hulowesha majani katika birika dogo la juu, ambalo kisha hutengeneza polepole katika mvuke kuwa mkusanyiko mkali. Mkusanyiko humiminwa katika glasi na kujazwa kwa maji ya moto kutoka birika la chini, hivyo kila mnywaji anaweza kurekebisha ukali kulingana na ladha."
+    },
+    {
+     "h": "Glasi za tulip zisizo na vipini",
+     "p": "Chai hutolewa katika vikombe vidogo vya glasi visivyo na vipini. Umbo lake lililobanwa, linalofanana na tulip, huonyesha rangi nyekundu nzito ya chai, na glasi nyembamba huhisi kali midomoni. Sukari kwa kawaida huja kama vipande pembeni badala ya kukorogwa kwa ajili yako, pamoja na kisahani na kijiko kidogo."
+    },
+    {
+     "h": "Taifa lenye kiu zaidi ya chai duniani",
+     "p": "Türkiye huhesabika miongoni mwa nchi zenye matumizi makubwa zaidi ya chai kwa kila mtu duniani. Eneo la Rize kwenye pwani ya Bahari Nyeusi ndilo eneo lake la kilimo linalojulikana zaidi na hutoa sehemu kubwa ya chai inayonywewa nyumbani. Katika kaya nyingi birika hubaki jikoni kutoka kifungua kinywa hadi usiku sana."
+    },
+    {
+     "h": "Ishara ya ukarimu",
+     "p": "Iwe unanunua kitu dukani, unatembelea ofisi, au unafika nyumbani kwa mtu kwa mara ya kwanza, glasi ya chai huonekana kwanza. Kutoa chai ndiyo ukaribisho wa msingi zaidi na ishara ya mazungumzo kuanza — glasi ndogo, yenye moto inayowaunganisha watu."
+    },
+    {
+     "h": "Chai ya Uturuki kwa namba",
+     "p": "Türkiye mara nyingi huorodheshwa wa kwanza katika matumizi ya chai kwa kila mtu, kwa takwimu zaidi ya kg 3 kwa mtu kwa mwaka. Uzalishaji hujikita Rize kwenye pwani ya Bahari Nyeusi. Kwa sababu chai kali hupunguzwa kwa maji ya moto kulingana na ladha, glasi ya kila mgeni inaweza kurekebishwa kwa ukali anaopendelea."
+    }
    ]
   },
   "cat": "ceremony",
@@ -3712,7 +4126,10 @@ window.TEAFaiCulture = [
    "fi": "Vahvana päällekkäisessä çaydanlıkissa haudutettu tee, jota säädetään kuumalla vedellä ja tarjoillaan sokeripalojen kera kahvattomissa tulppaanilaseissa — vieraanvaraisuutta maassa, jossa teen kulutus henkeä kohti on maailman korkein.",
    "km": "តែឆុងខ្លាំងក្នុងឆាយដានលឹកដាក់ត្រួតគ្នា កែសម្រួលដោយទឹកក្ដៅ ហើយជូនជាមួយដុំស្ករក្នុងកែវរាងផ្កាទូលីបគ្មានដៃកាន់ — ការទទួលភ្ញៀវក្នុងប្រទេសដែលមានការប្រើប្រាស់តែក្នុងមនុស្សម្នាក់ខ្ពស់បំផុតក្នុងពិភពលោក។",
    "mn": "Давхарласан чайданлыкт өтгөн хандуулж, халуун усаар тохируулан, бариулгүй алтанзул хэлбэрт шилэнд элсэн чихрийн шоотой барих цай — хүн амд ногдох цайны хэрэглээ дэлхийд хамгийн өндөр орны зочломтгой байдал.",
-   "my": "အထပ်လိုက် ချိုင်ဒါလစ်ထဲတွင် ပြင်းစွာ ဖျော်ထားသော လက်ဖက်ရည်၊ ရေနွေးဖြင့် ချိန်ညှိပြီး လက်ကိုင်မပါသော ကျူးလစ်ဖန်ခွက်များတွင် သကြားခဲများဖြင့် ဆက်ကပ်သည် — တစ်ဦးချင်း လက်ဖက်ရည် သုံးစွဲမှု ကမ္ဘာ့အမြင့်ဆုံး နိုင်ငံတစ်ခုတွင် ဧည့်ဝတ်ပြုခြင်း။"
+   "my": "အထပ်လိုက် ချိုင်ဒါလစ်ထဲတွင် ပြင်းစွာ ဖျော်ထားသော လက်ဖက်ရည်၊ ရေနွေးဖြင့် ချိန်ညှိပြီး လက်ကိုင်မပါသော ကျူးလစ်ဖန်ခွက်များတွင် သကြားခဲများဖြင့် ဆက်ကပ်သည် — တစ်ဦးချင်း လက်ဖက်ရည် သုံးစွဲမှု ကမ္ဘာ့အမြင့်ဆုံး နိုင်ငံတစ်ခုတွင် ဧည့်ဝတ်ပြုခြင်း။",
+   "he": "תה חלוט חזק בצ'אידנליק מוערם, מותאם במים חמים ומוגש עם קוביות סוכר בכוסות צבעוני ללא ידיות — אירוח במדינה עם צריכת התה הגבוהה בעולם לאדם.",
+   "tl": "Tsaang matapang na tinimpla sa patong-patong na çaydanlık, inaayos gamit ang mainit na tubig, at inihahain kasama ng mga cube ng asukal sa mga basong tulip na walang hawakan — pagiging mapagpatuloy sa bansang may pinakamataas na konsumo ng tsaa bawat tao sa mundo.",
+   "sw": "Chai iliyotengenezwa kali katika çaydanlık iliyopangwa juu kwa juu, hurekebishwa kwa maji ya moto, na kutolewa na vipande vya sukari katika glasi za tulip zisizo na vipini — ukarimu katika nchi yenye matumizi makubwa zaidi ya chai kwa kila mtu duniani."
   },
   "title": {
    "ar": "الشاي التركي (تشاي)",
@@ -3743,7 +4160,10 @@ window.TEAFaiCulture = [
    "fi": "Turkkilainen çay",
    "km": "ឆាយទួរគី",
    "mn": "Турк чай",
-   "my": "တူရကီ ချိုင်"
+   "my": "တူရကီ ချိုင်",
+   "he": "הצ'אי הטורקי",
+   "tl": "Turkish Çay",
+   "sw": "Çay ya Uturuki"
   }
  },
  {
@@ -4317,6 +4737,72 @@ window.TEAFaiCulture = [
      "h": "အတာယ်ထဲသို့ မည်သည်တို့ ပါဝင်သနည်း",
      "p": "မော်ရိုကို အတာယ်သည် တရုတ် လက်ဖက်စိမ်း၊ မကြာခဏ သေနတ်ဆေး ပုံစံကို လတ်ဆတ်သော ပူဒီနာနှင့် သကြား များများဖြင့် ဖျော်သည်။ ၎င်းသည် သိသိသာသာ ချိုပြီး အမြင့်မှ လောင်းခြင်းက အမြှုပ်ထစေကာ လက်ဖက်ရည်ကို အနည်းငယ် အေးစေပြီး အနံ့ကို ပျံ့နှံ့စေသည်။ ဧည့်သည်အား ကမ်းလှမ်းသော ဖန်ခွက် သုံးခွက်သည် ဘဝ၊ အချစ်နှင့် သေခြင်းဟူသော စကားပုံ အဓိပ္ပာယ်များကို ဆောင်ထားသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "תה ירוק עם נענע וסוכר",
+     "p": "האטאי המרוקאי נעשה בדרך כלל עם תה ירוק סיני מסוג גאנפאודר כבסיס, חלוט בקומקום עם עלי נענע טריים וכמות נדיבה של סוכר. הטעם הוא שילוב של ניחוח נענע קריר ומתיקות חזקה, נשתה עם הארוחות או אחריהן כמרענן. הוא מוגש בכוסות קטנות ומעוטרות."
+    },
+    {
+     "h": "המזיגה הגבוהה והקצף",
+     "p": "האטאי נמזג כאשר הקומקום מוחזק גבוה מעל הכוס, בזרם דק. זה מקפל אוויר לתוך התה כך שקצף עדין שוקע למעלה, וקצף טוב הוא סימן לקומקום עשוי היטב. המזיגה הגבוהה עצמה היא מופע קטן לאורח — ביטוי של דאגה."
+    },
+    {
+     "h": "שלוש כוסות לאורח",
+     "p": "מרוקו ידועה במנהג להציע לאורח עד שלוש כוסות תה. זמן שתיית התה הוא זמן של קבלת פנים, ולכן סיום כוס אחת ועזיבה מיד עלולים לפספס את מטרת הטקס. פתגם מייחס משמעויות לשלוש הכוסות — עדינות כמו החיים, חוזק כמו האהבה, מרירות כמו המוות."
+    },
+    {
+     "h": "אירוח לאורך כל היום",
+     "p": "האטאי מופיע לא רק לאורחים אלא בארוחות משפחתיות, במהלך מיקוח בחנויות ובשיחות ארוכות עם חברים. התה מוכן ונמזג בדרך כלל על ידי ראש המשפחה או המארח, משום שהכנתו בעצמך היא סימן של כבוד. במרוקו, קומקום תה הוא הזמנה להיכנס ולנוח."
+    },
+    {
+     "h": "מה נכנס לאטאי",
+     "p": "האטאי המרוקאי חולט תה ירוק סיני, לעתים קרובות בסגנון גאנפאודר, עם נענע טרייה והרבה סוכר. הוא מתוק במיוחד, ומזיגה מגובה מעלה קצף, מקררת את התה מעט ומפזרת את הארומה. שלוש הכוסות המוצעות לאורח נושאות משמעויות פתגמיות של חיים, אהבה ומוות."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Green tea na may mint at asukal",
+     "p": "Karaniwang ginagawa ang Moroccan atay gamit ang Intsik na gunpowder green tea bilang base, tinimpla sa pot kasama ng sariwang dahon ng mint at maraming asukal. Ang lasa ay pagsasama ng malamig na halimuyak ng mint at matinding tamis, iniinom kasama ng pagkain o pagkatapos bilang pampalamig. Inihahain ito sa maliliit at pinalamutiang baso."
+    },
+    {
+     "h": "Ang mataas na pagsasalin at ang bula",
+     "p": "Isinasalin ang atay habang hawak ang pot nang mataas sa ibabaw ng baso, sa manipis na agos. Nagpapasok ito ng hangin sa tsaa kaya namumuo ang pinong bula sa ibabaw, at ang magandang bula ang tanda ng maayos na pagkakagawa ng pot. Ang mataas na pagsasalin mismo ay maliit na pagtatanghal para sa panauhin — pagpapahayag ng pag-aalaga."
+    },
+    {
+     "h": "Tatlong baso para sa panauhin",
+     "p": "Kilala ang Morocco sa kaugaliang pag-aalok sa panauhin ng hanggang tatlong baso ng tsaa. Ang panahong ginugugol sa pag-inom ng tsaa ay panahong ginugugol sa pagtanggap, kaya ang pag-ubos ng isang baso at pag-alis kaagad ay maaaring makaligtaan ang layunin ng ritwal. May kasabihang nagbibigay ng kahulugan sa tatlong baso — banayad tulad ng buhay, malakas tulad ng pag-ibig, mapait tulad ng kamatayan."
+    },
+    {
+     "h": "Pagiging mapagpatuloy buong araw",
+     "p": "Lumilitaw ang atay hindi lamang para sa mga panauhin kundi sa mga pagkain ng pamilya, sa tawaran sa mga tindahan, at sa mahahabang pag-uusap kasama ng mga kaibigan. Karaniwang inihahanda at isinasalin ang tsaa ng pinuno ng sambahayan o ng punong-abala, dahil ang paggawa nito mismo ay tanda ng paggalang. Sa Morocco, ang isang pot ng tsaa ay paanyayang pumasok at magpahinga."
+    },
+    {
+     "h": "Ano ang laman ng atay",
+     "p": "Tinitimpla ng Moroccan atay ang Intsik na green tea, madalas na estilong gunpowder, kasama ng sariwang mint at maraming asukal. Kapansin-pansin itong matamis, at ang pagsasalin mula sa taas ay nagpapaangat ng bula, bahagyang nagpapalamig sa tsaa, at nagpapakalat ng halimuyak. Ang tatlong basong iniaalok sa panauhin ay may kasabihang kahulugan ng buhay, pag-ibig, at kamatayan."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Chai ya kijani yenye mnanaa na sukari",
+     "p": "Atay ya Morocco kwa kawaida hutengenezwa kwa chai ya kijani ya Kichina ya gunpowder kama msingi, hutengenezwa birikani na majani mabichi ya mnanaa na kiasi kikubwa cha sukari. Ladha ni mchanganyiko wa harufu baridi ya mnanaa na utamu mkali, hunywewa na milo au baadaye kama kiburudisho. Hutolewa katika glasi ndogo, zilizopambwa."
+    },
+    {
+     "h": "Umiminaji wa juu na povu",
+     "p": "Atay humiminwa birika likishikwa juu sana ya glasi, kwa mkondo mwembamba. Hii huingiza hewa ndani ya chai hivyo povu laini hukaa juu, na povu zuri ni ishara ya birika lililotengenezwa vizuri. Umiminaji wa juu wenyewe ni onyesho dogo kwa mgeni — usemi wa uangalifu."
+    },
+    {
+     "h": "Glasi tatu kwa mgeni",
+     "p": "Morocco inajulikana kwa desturi ya kumpa mgeni hadi glasi tatu za chai. Muda unaotumiwa kunywa chai ni muda unaotumiwa kukaribishwa, hivyo kumaliza glasi moja na kuondoka mara moja kunaweza kukosa maana ya ibada hiyo. Msemo huambatanisha maana na glasi tatu — upole kama maisha, nguvu kama upendo, uchungu kama kifo."
+    },
+    {
+     "h": "Ukarimu siku nzima",
+     "p": "Atay huonekana si kwa wageni tu bali katika milo ya familia, wakati wa kupatana bei madukani, na katika mazungumzo marefu na marafiki. Chai kwa kawaida huandaliwa na kumiminwa na mkuu wa kaya au mwenyeji, kwa sababu kuitengeneza mwenyewe ni alama ya heshima. Nchini Morocco, birika la chai ni mwaliko wa kuingia na kupumzika."
+    },
+    {
+     "h": "Ni nini kinachoingia katika atay",
+     "p": "Atay ya Morocco hutengeneza chai ya kijani ya Kichina, mara nyingi ya mtindo wa gunpowder, na mnanaa mbichi na sukari nyingi. Ni tamu sana, na kumimina kutoka juu hutoa povu, hupooza chai kidogo na hueneza harufu. Glasi tatu zinazotolewa kwa mgeni hubeba maana za methali za maisha, upendo na kifo."
+    }
    ]
   },
   "cat": "ceremony",
@@ -4355,7 +4841,10 @@ window.TEAFaiCulture = [
    "fi": "Vihreää teetä tuoreella mintulla ja sokerilla, kaadettuna korkealta vaahdon nostamiseksi — Marokon tervetulorituaali, joka tunnetaan vieraalle tarjotuista kolmesta lasista.",
    "km": "តែបៃតងជាមួយជីអង្កាមស្រស់ និងស្ករ ចាក់ពីកម្ពស់ដើម្បីលើកពពុះ — ពិធីស្វាគមន៍របស់ម៉ារ៉ុក ល្បីដោយកែវបីដែលជូនភ្ញៀវ។",
    "mn": "Шинэ гаа, элсэн чихэртэй ногоон цайг хөөс үүсгэхийн тулд өндрөөс цутгадаг — зочинд санал болгодог гурван шилээрээ алдартай Мароккогийн угталтын ёс.",
-   "my": "လတ်ဆတ်သော ပူဒီနာနှင့် သကြားပါသော လက်ဖက်စိမ်း၊ အမြှုပ်ထစေရန် အမြင့်မှ လောင်းသည် — ဧည့်သည်အား ကမ်းလှမ်းသော ဖန်ခွက် သုံးခွက်အတွက် ကျော်ကြားသော မော်ရိုကို၏ ကြိုဆိုမှု ဓလေ့။"
+   "my": "လတ်ဆတ်သော ပူဒီနာနှင့် သကြားပါသော လက်ဖက်စိမ်း၊ အမြှုပ်ထစေရန် အမြင့်မှ လောင်းသည် — ဧည့်သည်အား ကမ်းလှမ်းသော ဖန်ခွက် သုံးခွက်အတွက် ကျော်ကြားသော မော်ရိုကို၏ ကြိုဆိုမှု ဓလေ့။",
+   "he": "תה ירוק עם נענע טרייה וסוכר, נמזג מגובה כדי להעלות קצף — טקס קבלת הפנים של מרוקו, המפורסם בשלוש הכוסות המוצעות לאורח.",
+   "tl": "Green tea na may sariwang mint at asukal, isinasalin mula sa taas upang magkaroon ng bula — ritwal ng pagtanggap ng Morocco, kilala sa tatlong basong iniaalok sa panauhin.",
+   "sw": "Chai ya kijani yenye mnanaa mbichi na sukari, humiminwa kutoka juu ili kutoa povu — ibada ya Morocco ya ukaribisho, maarufu kwa glasi tatu zinazotolewa kwa mgeni."
   },
   "title": {
    "ar": "الأتاي المغربي",
@@ -4386,7 +4875,10 @@ window.TEAFaiCulture = [
    "fi": "Marokkolainen atay",
    "km": "អាតាយម៉ារ៉ុក",
    "mn": "Марокко атай",
-   "my": "မော်ရိုကို အတာယ်"
+   "my": "မော်ရိုကို အတာယ်",
+   "he": "האטאי המרוקאי",
+   "tl": "Moroccan Atay",
+   "sw": "Atay ya Morocco"
   }
  },
  {
@@ -4960,6 +5452,72 @@ window.TEAFaiCulture = [
      "h": "ဆမိုဗာတစ်လုံး၏ အတွင်းပိုင်း",
      "p": "ရိုးရာ ဆမိုဗာတစ်ခုသည် အလယ်မီးခိုးခေါင်းတိုင်ထဲရှိ မီးသွေးဖြင့် ရေကို အပူပေးပြီး အပေါ်တွင် ပြင်းသော လက်ဖက်ရည် အနှစ်ရည် အိုးတစ်လုံးကို နွေးအောင် ထိန်းထားသည်။ ဆက်ကပ်ရန် အနှစ်ရည် အနည်းငယ်သည် ဖန်ခွက်ထဲသို့ ဝင်ပြီး ဆမိုဗာမှ ရေနွေးဖြင့် ကျဲစေသည်။ ယနေ့တွင် လျှပ်စစ် ဆမိုဗာများ အများအားဖြင့် တွေ့ရပြီး ရထားတွဲထဲရှိ ရေနွေးအိုးသည် ၎င်း၏ ဆင်းသက်လာသူဖြစ်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "הסמובר: קומקום שמרתיח את עצמו",
+     "p": "סמובר הוא כלי מתכת המרתיח מים ושומר אותם חמים; שמו עצמו נושא את המשמעות הרוסית של \"מרתיח את עצמו\". באופן מסורתי הוא הוסק בעץ או בפחם; כיום גרסאות חשמליות נפוצות. עם סמובר במרכז השולחן, המשפחה והאורחים היו מתאספים סביבו ומבלים שעות ארוכות על תה."
+    },
+    {
+     "h": "זאוורקה: תרכיז חזק, מדולל",
+     "p": "השיטה הרוסית מתחילה בזאוורקה — עלי תה חלוטים חזק מאוד בקומקום קטן לתרכיז. להגשה, יוצקים מעט זאוורקה לכוס וממלאים אותה במים חמים מהסמובר, ומתאימים את החוזק לטעמכם. חולטים פעם אחת, ואנשים רבים יכולים ליהנות מתה במשך שעות, כל אחד בחוזק המועדף עליו."
+    },
+    {
+     "h": "ריבה, וסוכר בין השיניים",
+     "p": "רוסים לוקחים באופן מסורתי כף ריבה (וארנייה) לצד התה שלהם, או מערבבים אותה פנימה. מנהג ישן יותר היה להחזיק קוביית סוכר בין השיניים וללגום את התה דרכה, ולתת למתיקות לחלחל מעט מעט. מריר ומתוק נהנים יחד, במינונים קטנים — תרבות תה שעוצבה על ידי מדינה קרה."
+    },
+    {
+     "h": "הסמובר על הפסים",
+     "p": "במדינה עצומה כמו רוסיה, רכבות למרחקים ארוכים היו חלק מהחיים, והתה היה בן לוויתן. ברכבות, התה הוגש בכוסות שהושמו במחזיקי מתכת הנקראים פודסטאקאניק, כדי שהמשקה לא יישפך כשהקרון התנדנד — דימוי שהפך לאייקוני. גם כיום, כוס תה חמה מנחמת נוסעים בנסיעות הרכבת הארוכות של רוסיה."
+    },
+    {
+     "h": "בתוך סמובר",
+     "p": "סמובר מסורתי מחמם מים בפחם בארובה מרכזית, עם קומקום תרכיז תה חזק הנשמר חם למעלה. להגשה, מעט תרכיז נכנס לכוס ומדולל במים חמים מהסמובר. סמוברים חשמליים נפוצים כיום, ודוד המים החמים בקרון רכבת הוא צאצאו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ang samovar: takureng nagpapakulo sa sarili",
+     "p": "Ang samovar ay sisidlang metal na nagpapakulo ng tubig at nagpapanatili nitong mainit; ang pangalan mismo nito ay may dalang kahulugang Ruso na \"sariling kumukulo.\" Ayon sa tradisyon, pinapagana ito ng kahoy o uling; ngayon ay karaniwan na ang mga de-kuryenteng bersiyon. Kapag nasa gitna ng mesa ang samovar, nagtitipon sa paligid nito ang pamilya at mga panauhin at gumugugol ng mahabang oras sa tsaa."
+    },
+    {
+     "h": "Zavarka: matapang na concentrate, hinahaluan",
+     "p": "Nagsisimula ang paraang Ruso sa zavarka — mga dahon ng tsaang napakatapang na tinimpla sa maliit na pot tungo sa concentrate. Sa paghahain, magsasalin ka ng kaunting zavarka sa tasa at dadagdagan ito ng mainit na tubig mula sa samovar, inaayos ang tapang ayon sa sarili mong panlasa. Minsan lamang magtimpla, at maraming tao ang makakaenjoy ng tsaa nang ilang oras, bawat isa sa gusto nilang tapang."
+    },
+    {
+     "h": "Jam, at asukal sa pagitan ng ngipin",
+     "p": "Ayon sa tradisyon, kumukuha ang mga Ruso ng isang kutsarang jam (varenye) kasama ng kanilang tsaa, o hinahalo ito. Ang mas lumang kaugalian ay hawakan ang cube ng asukal sa pagitan ng ngipin at higupin ang tsaa sa pamamagitan nito, hinahayaang unti-unting pumasok ang tamis. Mapait at matamis na pinagsasaluhan, sa maliliit na dami — kulturang tsaa na hinubog ng malamig na bansa."
+    },
+    {
+     "h": "Ang samovar sa riles",
+     "p": "Sa bansang kasinglawak ng Russia, bahagi ng buhay ang mahahabang paglalakbay sa tren, at kasama nila ang tsaa. Sa mga tren, inihahain ang tsaa sa mga basong nakalagay sa mga lalagyang metal na tinatawag na podstakannik, upang hindi matapon ang inumin habang umuuga ang bagon — larawang naging iconic. Kahit ngayon, pinapagaan ng mainit na baso ng tsaa ang mga pasahero sa mahahabang paglalakbay sa riles ng Russia."
+    },
+    {
+     "h": "Sa loob ng samovar",
+     "p": "Pinaiinit ng tradisyonal na samovar ang tubig gamit ang uling sa gitnang tsimenea, habang pinananatiling mainit sa itaas ang pot ng matapang na concentrate ng tsaa. Sa paghahain, kaunting concentrate ang inilalagay sa baso at hinahaluan ng mainit na tubig mula sa samovar. Karaniwan na ngayon ang mga de-kuryenteng samovar, at ang boiler ng mainit na tubig sa bagon ng tren ang inapo nito."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Samovar: birika linalojichemsha lenyewe",
+     "p": "Samovar ni chombo cha chuma kinachochemsha maji na kuyaweka moto; jina lake lenyewe hubeba maana ya Kirusi ya ‘kujichemsha.’ Kijadi iliwashwa kwa kuni au mkaa; leo matoleo ya umeme ni ya kawaida. Samovar ikiwa katikati ya meza, familia na wageni wangekusanyika kuizunguka na kutumia saa nyingi wakinywa chai."
+    },
+    {
+     "h": "Zavarka: mkusanyiko mkali, hupunguzwa",
+     "p": "Njia ya Kirusi huanza na zavarka — majani ya chai yaliyotengenezwa kali sana katika birika dogo kuwa mkusanyiko. Kutoa, unamimina zavarka kidogo kikombeni na kuijaza kwa maji ya moto kutoka samovar, ukirekebisha ukali kulingana na ladha yako. Tengeneza mara moja, na watu wengi wanaweza kufurahia chai kwa saa nyingi, kila mmoja kwa ukali anaopendelea."
+    },
+    {
+     "h": "Jamu, na sukari kati ya meno",
+     "p": "Warusi kijadi huchukua kijiko cha jamu (varenye) pamoja na chai yao, au huikoroga ndani. Desturi ya zamani ilikuwa kushika kipande cha sukari kati ya meno na kunywa chai kupitia kwake, kuruhusu utamu uingie kidogo kidogo. Uchungu na utamu kufurahiwa pamoja, kwa kiasi kidogo — utamaduni wa chai ulioumbwa na nchi yenye baridi."
+    },
+    {
+     "h": "Samovar kwenye reli",
+     "p": "Katika nchi kubwa kama Urusi, treni za masafa marefu zilikuwa sehemu ya maisha, na chai ilikuwa mwandani wao. Kwenye treni, chai ilitolewa katika glasi zilizowekwa katika vishikio vya chuma viitwavyo podstakannik, ili kinywaji kisimwagike behewa linapoyumba — taswira iliyokuwa maarufu. Hata leo, glasi ya moto ya chai huwafariji abiria katika safari ndefu za reli za Urusi."
+    },
+    {
+     "h": "Ndani ya samovar",
+     "p": "Samovar ya jadi hupasha maji kwa mkaa katika bomba la moshi la katikati, birika la mkusanyiko mkali wa chai likiwekwa moto juu. Kutoa, mkusanyiko kidogo huenda glasi na hupunguzwa kwa maji ya moto kutoka samovar. Samovar za umeme ni za kawaida leo, na boiler ya maji ya moto katika behewa la treni ni mrithi wake."
+    }
    ]
   },
   "cat": "ceremony",
@@ -4998,7 +5556,10 @@ window.TEAFaiCulture = [
    "fi": "Samovaarissa kiehuvana pidetty vesi, vahva zavarka-tiiviste laimennettuna maun mukaan — Venäjän teetapa hillon sivussa, sokeripalat hampaiden välissä ja samovaari pitkien junamatkojen seuralaisena.",
    "km": "ទឹករក្សាឱ្យពុះក្នុងសាម៉ូវ៉ារ តែខាប់ហ្សាវ៉ារកាខ្លាំងរំលាយតាមចំណូលចិត្ត — វិធីតែរបស់រុស្ស៊ី ជាមួយយ៉ែមនៅខាង ដុំស្កររវាងធ្មេញ និងសាម៉ូវ៉ារជាដៃគូនៃការធ្វើដំណើររថភ្លើងវែង។",
    "mn": "Самоварт буцалж байдаг ус, амтанд тааруулан шингэлдэг өтгөн заварка ханд — хажууд нь чанамал, шүдний хооронд элсэн чихрийн шоо, урт галт тэрэгний аяллын хань самовар бүхий Оросын цайны арга.",
-   "my": "ဆမိုဗာထဲတွင် ဆူပွက်နေအောင် ထိန်းထားသော ရေ၊ အရသာအတိုင်း ကျဲစေသော ပြင်းသည့် ဇာဗာကာ အနှစ်ရည် — ဘေးတွင် ယိုပါပြီး သွားများကြားတွင် သကြားခဲများနှင့် ရထားခရီးရှည်များ၏ အဖော်အဖြစ် ဆမိုဗာပါသော ရုရှား၏ လက်ဖက်ရည် နည်းလမ်း။"
+   "my": "ဆမိုဗာထဲတွင် ဆူပွက်နေအောင် ထိန်းထားသော ရေ၊ အရသာအတိုင်း ကျဲစေသော ပြင်းသည့် ဇာဗာကာ အနှစ်ရည် — ဘေးတွင် ယိုပါပြီး သွားများကြားတွင် သကြားခဲများနှင့် ရထားခရီးရှည်များ၏ အဖော်အဖြစ် ဆမိုဗာပါသော ရုရှား၏ လက်ဖက်ရည် နည်းလမ်း။",
+   "he": "מים נשמרים רותחים בסמובר, תרכיז זאוורקה חזק מדולל לפי הטעם — דרך התה של רוסיה, עם ריבה בצד, קוביות סוכר בין השיניים, והסמובר כבן לוויה לנסיעות רכבת ארוכות.",
+   "tl": "Tubig na pinananatiling kumukulo sa samovar, matapang na concentrate na zavarka na hinahaluan ayon sa panlasa — paraan ng tsaa ng Russia, na may jam sa tabi, mga cube ng asukal sa pagitan ng ngipin, at ang samovar bilang kasama sa mahahabang paglalakbay sa tren.",
+   "sw": "Maji yanayowekwa yakichemka katika samovar, mkusanyiko mkali wa zavarka hupunguzwa kulingana na ladha — njia ya Urusi ya chai, na jamu pembeni, vipande vya sukari kati ya meno, na samovar kama mwandani wa safari ndefu za treni."
   },
   "title": {
    "ar": "الساموفار الروسي",
@@ -5029,7 +5590,10 @@ window.TEAFaiCulture = [
    "fi": "Venäjän samovaari",
    "km": "សាម៉ូវ៉ាររុស្ស៊ី",
    "mn": "Оросын самовар",
-   "my": "ရုရှား၏ ဆမိုဗာ"
+   "my": "ရုရှား၏ ဆမိုဗာ",
+   "he": "הסמובר של רוסיה",
+   "tl": "Ang Samovar ng Russia",
+   "sw": "Samovar ya Urusi"
   }
  },
  {
@@ -7079,6 +7643,240 @@ window.TEAFaiCulture = [
      "h": "ပမာဏအလိုက် လက်ဖက်အသုံးအဆောင်ကို ရွေးချယ်ခြင်း",
      "p": "ပမာဏသည် အရသာကို ပုံဖော်သည်။ တစ်ယောက်တည်း ဂုန်းဖူး ဖျော်ရန်အတွက် ၁၀၀-၁၅၀ မီလီလီတာသည် ကောင်းစွာ အလုပ်လုပ်သည်။ လူနှစ်ဦးအတွက် ၁၅၀-၂၀၀ မီလီလီတာ။ အိတ်လက်ဖက်နက်အတွက် လက်ဖက်အိုးတစ်လုံးသည် ၄၀၀-၆၀၀ မီလီလီတာတွင် သက်တောင့်သက်သာ ရှိသည်။ ရေ ၁၀၀ မီလီလီတာလျှင် လက်ဖက်ရွက် ၂-၃ ဂရမ်ခန့် အသုံးပြုပြီး ပြင်းအား ညီမျှအောင် ထိန်းထားရန် အိုးအရွယ်အစားနှင့် အရွက်ကို အချိုးကျ ချိန်ညှိပါ။ ဂိုက်ဝမ် သို့မဟုတ် အိုးငယ်တစ်လုံးဖြင့် စတင်၍ သင် အများဆုံး သောက်သော လက်ဖက်များအတွက် အပိုင်းများ ထပ်ထည့်ခြင်းက ကုန်ကျစရိတ်များသော အမှားများကို ရှောင်ရှားသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מדוע יש כל כך הרבה דרכים לחלוט תה?",
+     "p": "אותם עלים טועמים אחרת בכלים שונים. כל כלי מחזיק חום אחרת, נותן לעלים מקום שונה להיפתח ומסנן בדרכו שלו — כך שכל תרבות תה פיתחה את הכלי שהתאים לתה שלה. מדריך זה עובר על כלי החליטה שאנשים אכן משתמשים בהם כיום, לפי סדר הפופולריות."
+    },
+    {
+     "h": "1. הספל ומסננת התה — הכוס הנפוצה מכולן",
+     "p": "יותר תה נחלט כנראה בספל מאשר בכל דבר אחר. מסננת סל התלויה בתוך ספל, מלאה בעלים ומורמת כשהחליטה מוכנה, פשוטה לשטיפה ומדויקת לכוס אחת; שקית התה היא הרחבה של אותו רעיון. עלים הדחוסים למסננת כדור קטנה אינם יכולים להיפתח כראוי, ולכן לעלים רופפים סל מרווח הממלא את הספל הוא הכלי הטוב יותר. לרוב האנשים המתחילים תה עלים רופפים בבית או ליד שולחן, זהו כלי התה הראשון שבבעלותם."
+    },
+    {
+     "h": "2. הקומקום — קומקום לחלוקה",
+     "p": "הקומקום המערבי הוא לב תרבות התה השחור: גוף חרסינה או פלדה עם מסננת מובנית, החולט כמה כוסות בבת אחת לחלוקה, לעתים תחת כיסוי תה לשמירת חום. הקומקומים הגדולים של תה אחר הצהריים האנגלי הם הדוגמה הקלאסית. העלים שוחים בחופשיות בקומקום, כך שהטעם יוצא אחיד, והוא מצטיין כשדרושות כוסות רבות. הפשרה היא הנפח — זה עולם שונה מחליטת גונגפו, שבה קומקום קטן אחד נחלט מחדש פעמים רבות לאדם אחד או שניים."
+    },
+    {
+     "h": "3. הגאיואן — הכלי הבסיסי של התה הסיני",
+     "p": "מכסה, קערה ותחתית: הגאיואן הוא כלי החליטה הבסיסי ביותר בתה הסיני. הטו את המכסה ומזגו דרך הרווח, והוא יכול לחלוט כמעט הכול — אולונג, ירוק, לבן או תה שחור. הרמת המכסה להריח את הארומה עליו היא חלק מאופן שיפוט התה, ומכיוון שהגאיואן מציג את טעם התה מבלי להוסיף משלו, הוא גם הכלי התקני לטעימה ולהערכה. קל לשטוף אותו, אך מלאו אותו רק כ-80 אחוז בהתחלה — גאיואן מלא על גדותיו חם לאחיזה."
+    },
+    {
+     "h": "שימוש בגאיואן — חימום, מזיגה והחום",
+     "p": "שלושת חלקי הגאיואן נושאים סמליות עתיקה: המכסה הוא השמים, התחתית היא הארץ, והקערה ביניהם היא האדם — מכאן שמו האחר, קערת שלושת הכוחות (三才碗). לחליטה, תחילה מחממים את הגאיואן במים חמים ומשליכים אותם, ואז מוסיפים את העלים; כשליש מנפח הקערה הוא כמות התחלה טובה. יוצקים את המים, מכסים, חולטים לזמן קצר ומסירים כל קצף מהמשטח בעזרת המכסה. למזיגה, מטים את המכסה לפתיחת רווח קטן, מחזיקים את שפת הקערה בין האגודל לאמה כאשר האצבע המורה לוחצת את המכסה למקומו, ומטים את שורש כף היד — הנוזל זורם החוצה בעוד העלים נשארים מאחורי המכסה. אם הוא מרגיש חם מדי לאחיזה, הסיבה הרגילה היא מילוי יתר: מלאו רק עד כ-80 אחוז, ואם הוא עדיין חם, הרימו את כל הגאיואן בתחתיתו. גאיואן ששפתו מתרחבת מעט החוצה גם נשאר קריר יותר בקצות האצבעות, מה שהופך אותו לכלי טוב למתחילים. קל לשטיפה ופתוח לצפייה כשהעלים נפרשים, הגאיואן הוא הכלי הראשון המומלץ ביותר מכולם."
+    },
+    {
+     "h": "4. הפיאו יי ביי — סינון בלחיצת כפתור",
+     "p": "הפיאו יי ביי (飄逸杯) הוא כלי חליטה מודרני מטאיוואן. עלים ומים נכנסים לתא העליון; כשהחליטה מוכנה, לחיצת כפתור מנקזת את הנוזל דרך מסנן לכוס או למגיש שמתחת, ומשאירה את העלים מאחור. מכיוון שהעלים והמים נפרדים בדיוק ברגע הנבחר, חליטת יתר כמעט בלתי אפשרית, ושגרת הכפתור האחד מתאימה לשולחן כמו למטבח. היושב בין טקס תה הגונגפו לפשרת שקית התה, הוא פופולרי במיוחד בקרב מתחילי עלים רופפים."
+    },
+    {
+     "h": "5. הפרנץ' פרס — כלי קפה שחולט תה",
+     "p": "הפרנץ' פרס תוכנן לקפה אך נמצא בשימוש רחב לתה. עלים ומים חמים נחים בכוס הזכוכית, ואז הבוכנה — מוט עם מסנן מתכת עדין — נלחצת כדי להצמיד את העלים לתחתית. קיבולתו הגדולה הופכת אותו לנוח לתה קר ולחליטות צמחים בכמות. אזהרה אחת: גם כשהם לחוצים למטה, העלים נשארים במגע עם המים וממשיכים לחלוט, לכן מזגו הכול לקומקום או לכוסות אחרות מיד לאחר החליטה, או שהכוס האחרונה הופכת מרירה."
+    },
+    {
+     "h": "6. קומקום הג'ישה — חרס שזוכר תה",
+     "p": "קומקום הג'ישה הוא קומקום קטן העשוי מהחרס הסגול (紫砂) של יישינג, סין. כשהוא לא מזוגג, נקבוביות החרס העדינות סופגות מעט מארומת התה בכל חליטה, ונאמר שקומקום בשימוש טוב מעגל את טעם התה שלו עם הזמן. אותה ספיגה פירושה שקומקום אחד צריך להיות מוקדש למשפחת תה אחת — אולונג באחד, פו-אר באחר. גודלם הקטן מתאים לתה הנחלט פעמים רבות, ושותים מסורים שומרים קומקום נפרד לכל מועדף."
+    },
+    {
+     "h": "7. קיוסו והוהין — כלים לתה ירוק יפני",
+     "p": "הקיוסו (急須) הוא קומקום יפני ליד אחת עם ידית צדדית, מעוצב סביב סנצ'ה וגיוקורו — תה ירוק הנחלט לזמן קצר במים קרירים יותר — ולרבים יש רשת עדינה מובנית בפיה לתפיסת העלים הקטנים. ההוהין (宝瓶) הוא קיוסו ללא ידית, מוחזק בכף היד למזיגה; מכיוון שהחום מגיע ליד ישירות, הוא עוזר לשפוט את טמפרטורת המים, והוא אהוב לחליטת גיוקורו משובח."
+    },
+    {
+     "h": "8. הטטסובין — קומקום ברזל למים, לא לתה",
+     "p": "הטטסובין היפני (鉄瓶) הוא, באופן קפדני, כלל לא כלי חליטה אלא קומקום ברזל יצוק להרתחת מים. הברזל הכבד שלו מחזיק חום בצורה מצוינת, ולמים מקומקום ברזל יש מוניטין ארוך של רכות. גרסאות מצופות אמייל נמכרות לחליטה, אך בטטסובין לא מצופה הברזל פוגש את הטנינים של התה ומשנה את הטעם — הכלל הקלאסי הוא להרתיח בו מים ולחלוט במשהו אחר."
+    },
+    {
+     "h": "9. כלי מאצ'ה — צ'אוואן, צ'אסן, צ'אשאקו",
+     "p": "מאצ'ה אינו נחלט אלא מוקצף, ולכן כליו שונים. האבקה נכנסת לצ'אוואן רחב ועמוק (קערת תה), וצ'אסן — מטרפה החצובה מפיסת במבוק אחת המפוצלת לשיניים עדינות — מקציף אותו לקצף חלק. צ'אשאקו, כף במבוק דקה, מודד את האבקה, ומסננת קטנה מרחיקה גושים. הקערה היא גם כלי החליטה וגם כוס השתייה."
+    },
+    {
+     "h": "10. קנקן ההוגנות והכוס — חלוקה והרחה",
+     "p": "הגונג דאו ביי, או קנקן ההוגנות, מקבל את התה החלוט מהקומקום תחילה, מאזן את חוזקו לפני שהוא נמזג לכוסות — הוגן לכל שותה, כפי שהשם מבטיח, כך שהכוס הראשונה והאחרונה טועמות אותו דבר. בשירות גונגפו טאיוואני, כוס ארומה גבוהה להרחה מזווגת עם כוס השתייה הקטנה שאליה היא נמזגת. גם הכוסות עצמן חשובות: כוסות קטנות ודקות אוספות ארומה, ופנים לבן מראה את צבעו האמיתי של הנוזל."
+    },
+    {
+     "h": "11. בקבוק החליטה הקרה — חליטה בהמתנה",
+     "p": "בקבוק עם מסננת במכסהו, מלא בעלים ובמים קרים ונשאר במקרר כמה שעות, עושה תה בחליטה קרה. ללא מים חמים מעורבים, המרירות נשארת נמוכה והמתיקות והארומה באות קדימה — מועדף קיץ לתה ירוק, אולונג וצמחים. זה פחות כלי חליטה ויותר דרך המתנה, אך זוהי שיטה אמיתית עם טיפול משלה בזמן ובטמפרטורה."
+    },
+    {
+     "h": "החומר משנה את הטעם — חרסינה וזכוכית",
+     "p": "לחרסינה משטח חלק ולא סופג, כך ששום דבר מהתה האחרון אינו נשאר בכוס הבאה — החומר הסלחני ביותר למתחיל החולט סוגי תה רבים בכלי אחד. זכוכית מאפשרת לצפות בצבע הנוזל ובעלים נפרשים, הנאה עם תה ירוק ותה פורח, אך היא מאבדת חום מהר והתה מתקרר מהר. באשר לאילו תה מתאימים להם: חרסינה אינה גונבת ארומה, ולכן היא בטוחה לכל דבר, מתה ירוק, לבן וצהוב עדין ועד תה שחור ואולונג. זכוכית במיטבה עם תה ירוק ולבן ותה פורח, שם צפייה בעלים נפתחים ובצבע מתפתח היא חצי ההנאה; שמירת החום החלשה שלה הופכת אותה להתאמה פחות טובה לאולונג ולתה כהה, הזקוקים למים שיישארו חמים."
+    },
+    {
+     "h": "החומר משנה את הטעם — חרסינה קשה וחרס",
+     "p": "גם בקרב קרמיקה, עובי וטמפרטורת שריפה קובעים עד כמה כלי מחזיק חום. כלים דקים ושרופים קשה כגון חרסינה קשה, חרסינה ואיסטון הם קלים, אך החום בורח מהר והתה מתקרר מהר. זה מתאים לתה הנחלט לזמן קצר בטמפרטורות נמוכות יותר, כמו תה ירוק או אולונג מחומצן קלות, שארומתו מתחדדת כשהנוזל מתקרר מעט. חרס עבה וכבד, אבן חרס וקרמיקה, לעומת זאת, מחזיקים חום זמן רב ושומרים את התה חם. הם מתאימים לתה שחור חלוט חזק במים רותחים, לאולונג קלוי מאוד ומחומצן מאוד, ולפו-אר. ככל שתה זקוק לטמפרטורת חליטה גבוהה זמן רב יותר, כך כלי עבה טוב יותר; ככל שיש לחלוט אותו בעדינות בטמפרטורה נמוכה, כך כלי דק טוב יותר."
+    },
+    {
+     "h": "החומר משנה את הטעם — חרס ג'ישה וברזל",
+     "p": "חרס ג'ישה סופג ארומה ולכן שייך למשפחת תה אחת; חוזקו של הברזל הוא הרתחת מים. בסופו של דבר, לכל חומר יש תפקיד משלו: ניטרליות החרסינה נושאת טעם בנאמנות, הזכוכית נותנת את הנאת הצפייה, הג'ישה גדל עם התה שלו, והברזל אחראי על המים. איזה תה, באיזו סביבה, קובע את החומר. ג'ישה מחזיק חום היטב ושומר ארומה, ולכן הוא מזדווג בצורה הטובה ביותר עם תה הנחלט חם ולעתים קרובות — אולונג ותה כהה כגון פו-אר — בעוד שלתה ירוק ולבן, שניחוחו העדין הוא כל העניין, החרס לוקח יותר מדי ממנו. ברזל אינו באמת חומר חליטה כלל, אך המים הרכים מקומקום ברזל הם בסיס טוב לכל שש משפחות התה; בקומקום ברזל מצופה אמייל המשמש לחליטה, תה שחור וכהה חלוט חזק הוא ההתאמה הבטוחה ביותר."
+    },
+    {
+     "h": "כיצד גודל וצורה משפיעים על הכוס",
+     "p": "קומקום קטן שומר על יחס עלים-מים גבוה, ומרכז ארומה — הצורה הנכונה לחליטת גונגפו ולחליטות קצרות רבות. קומקום גדול חולט כמות נדיבה בבת אחת לשולחן שותים. בדקו גם את הפרטים המעשיים: פיה החותכת את הזרם בנקיות ומכסה המתאים היטב חשובים כמו המראה. כוסות עוקבות אחר אותו היגיון — כוסות קטנות ודקות אוספות ארומה ומאפשרות להרגיש את טמפרטורת כל לגימה."
+    },
+    {
+     "h": "בחירת כלי התה הראשון שלכם",
+     "p": "התחילו בגאיואן חרסינה או בקומקום חרסינה קטן של כ-100–150 מ\"ל ושתי כוסות. החומר הניטרלי מציג כל תה כפי שהוא, והטיפול קל. אם הפרדת עלים ומים בדיוק חשובה ביותר, פיאו יי ביי הוא בחירה ראשונה טובה; אם פשטות כוס אחת מנצחת, עשו אותה מסננת סל. מאוחר יותר, ככל שעולם התה שלכם מתרחב, הוספת כלי ייעודי כמו קומקום ג'ישה למשפחת תה אחת היא אחת ההנאות השקטות של התחביב."
+    },
+    {
+     "h": "בחירת כלי תה לפי נפח",
+     "p": "הנפח מעצב טעם. לחליטת גונגפו לבד, 100-150 מ\"ל עובד היטב; לשני אנשים, 150-200 מ\"ל; קומקום לתה שחור בשקיות נוח ב-400-600 מ\"ל. השתמשו בכ-2-3 גרם עלים ל-100 מ\"ל מים והתאימו את העלים לגודל הכלי כדי לשמור על חוזק אחיד. התחלה בגאיואן אחד או בקומקום קטן והוספת כלים לתה שאתם שותים ביותר נמנעת מטעויות יקרות."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Bakit napakaraming paraan ng pagtimpla ng tsaa?",
+     "p": "Iba ang lasa ng parehong mga dahon sa iba't ibang sisidlan. Iba-iba ang paghawak ng bawat kasangkapan sa init, iba ang ibinibigay nitong espasyo para bumuka ang mga dahon, at iba ang paraan ng pagsasala — kaya bawat kultura ng tsaa ay nakabuo ng sisidlang bagay sa tsaa nito. Tinatalakay ng gabay na ito ang mga pantimplang aktuwal na ginagamit ng mga tao ngayon, ayon sa kasikatan."
+    },
+    {
+     "h": "1. Ang mug at tea infuser — ang pinakakaraniwang tasa sa lahat",
+     "p": "Malamang na mas maraming tsaa ang tinimpla sa mug kaysa sa anumang iba. Ang basket infuser na nakabitin sa loob ng mug, nilagyan ng mga dahon at inaalis kapag tapos na ang timpla, ay madaling hugasan at eksakto para sa isang tasa; ang tea bag ay karugtong ng parehong ideya. Hindi makabubuka nang maayos ang mga dahong siksik sa maliit na ball infuser, kaya para sa loose leaf, mas mahusay na kasangkapan ang maluwang na basket na pumupuno sa mug. Para sa karamihan ng mga nagsisimula ng loose-leaf tea sa bahay o sa desk, ito ang unang kagamitan sa tsaang pag-aari nila."
+    },
+    {
+     "h": "2. Ang teapot — pot para sa pagbabahagi",
+     "p": "Ang Kanluraning teapot ang puso ng kultura ng black tea: katawang porselana o bakal na may built-in na salaan, nagtitimpla ng ilang tasa nang sabay-sabay upang pagsaluhan, minsan sa ilalim ng tea cosy upang manatiling mainit. Ang malalaking pot ng English afternoon tea ang klasikong halimbawa. Malayang lumalangoy ang mga dahon sa pot, kaya pantay ang lasa, at namumukod ito kapag maraming tasa ang kailangan. Ang kapalit ay dami — ibang mundo ito mula sa pagtitimplang gongfu, kung saan ang isang maliit na pot ay paulit-ulit na ibinababad nang maraming beses para sa isa o dalawang tao."
+    },
+    {
+     "h": "3. Ang gaiwan — ang pangunahing sisidlan ng Intsik na tsaa",
+     "p": "Takip, mangkok, at platito: ang gaiwan ang pinakapangunahing pantimpla sa Intsik na tsaa. Ikiling ang takip at isalin sa puwang, at maaari itong magtimpla ng halos anumang bagay — oolong, green, white, o black tea. Bahagi ng paghusga sa tsaa ang pag-angat ng takip upang amuyin ang halimuyak dito, at dahil ipinakikita ng gaiwan ang lasa ng tsaa nang walang idinaragdag na sarili, ito rin ang pamantayang sisidlan para sa pagtikim at pagsusuri. Madali itong hugasan, ngunit punuin lamang ito nang humigit-kumulang 80 porsiyento sa simula — mainit hawakan ang punong-punong gaiwan."
+    },
+    {
+     "h": "Paggamit ng gaiwan — pagpapainit, pagsasalin, at ang init",
+     "p": "May lumang simbolismo ang tatlong piraso ng gaiwan: ang takip ay langit, ang platito ay lupa, at ang mangkok sa pagitan nila ay ang tao — kaya ang isa pa nitong pangalan ay mangkok ng tatlong kapangyarihan (三才碗). Sa pagtimpla, painitin muna ang gaiwan gamit ang mainit na tubig at itapon ito, pagkatapos ay ilagay ang mga dahon; humigit-kumulang ikatlo ng dami ng mangkok ang magandang panimulang dami. Ibuhos ang tubig, takpan, saglit na ibabad, at salain ang anumang bula sa ibabaw gamit ang takip. Sa pagsasalin, ikiling ang takip upang magbukas ng maliit na puwang, hawakan ang labi ng mangkok sa pagitan ng hinlalaki at gitnang daliri habang pinipindot ng hintuturo ang takip sa lugar, at ikiling ang pulso — dadaloy palabas ang likido habang nananatili ang mga dahon sa likod ng takip. Kung masyadong mainit itong hawakan, ang karaniwang dahilan ay sobrang pagpuno: punuin lamang hanggang humigit-kumulang 80 porsiyento, at kung mainit pa rin, iangat ang buong gaiwan sa platito nito. Ang gaiwan na bahagyang bumubuka palabas ang labi ay nananatili ring mas malamig sa dulo ng daliri, kaya maganda itong piraso para sa baguhan. Madaling hugasan at bukas na mapapanood habang bumubuka ang mga dahon, ang gaiwan ang pinaka-inirerekomendang unang sisidlan sa lahat."
+    },
+    {
+     "h": "4. Ang piao yi bei — pagsasala sa pagpindot ng buton",
+     "p": "Ang piao yi bei (飄逸杯) ay modernong pantimpla mula sa Taiwan. Inilalagay ang mga dahon at tubig sa itaas na silid; kapag handa na ang timpla, ang pagpindot ng buton ay magpapatulo ng likido sa salaan patungo sa tasa o server sa ibaba, na iniiwan ang mga dahon. Dahil naghihiwalay ang dahon at tubig sa eksaktong piniling sandali, halos imposibleng sumobra ang pagbabad, at ang rutinang isang pindot ay bagay sa desk gayundin sa kusina. Nasa pagitan ng ritwal ng gongfu tea at kompromiso ng tea bag, lalo itong sikat sa mga baguhan sa loose-leaf."
+    },
+    {
+     "h": "5. Ang French press — kasangkapan sa kape na nagtitimpla ng tsaa",
+     "p": "Dinisenyo ang French press para sa kape ngunit malawakang ginagamit para sa tsaa. Nananatili ang mga dahon at mainit na tubig sa basong beaker, pagkatapos ay pinipindot ang plunger — baras na may pinong salaan na metal — upang idiin ang mga dahon sa ilalim. Ang malaking kapasidad nito ay ginagawa itong maginhawa para sa iced tea at herbal tea sa maramihan. Isang babala: kahit nakadiin, nananatiling nakadikit ang mga dahon sa tubig at patuloy na naglalabas, kaya ibuhos ang lahat sa ibang pot o mga tasa kaagad pagkatapos timplahin, o magiging mapait ang huling tasa."
+    },
+    {
+     "h": "6. Ang pot na zisha — luwad na naaalala ang tsaa",
+     "p": "Ang pot na zisha ay maliit na teapot na gawa sa lilang luwad (紫砂) ng Yixing, China. Dahil walang glaze, sinisipsip ng pinong butas ng luwad ang kaunting halimuyak ng tsaa sa bawat timpla, at sinasabing ang madalas gamiting pot ay nagpapalambot sa lasa ng tsaa nito sa paglipas ng panahon. Ibig sabihin ng parehong pagsipsip, dapat ilaan ang isang pot sa isang pamilya ng tsaa — oolong sa isa, puerh sa isa pa. Ang maliit na laki nila ay bagay sa mga tsaang maraming beses tinimpla, at ang masugid na umiinom ay nagpapanatili ng hiwalay na pot para sa bawat paborito."
+    },
+    {
+     "h": "7. Kyusu at houhin — mga sisidlan para sa Hapones na green tea",
+     "p": "Ang kyusu (急須) ay Hapones na pot na ginagamit ng isang kamay na may hawakan sa gilid, hinubog para sa sencha at gyokuro — mga green tea na saglit tinimpla sa mas malamig na tubig — at marami ang may pinong mesh na built-in sa nguso upang salain ang maliliit na dahon. Ang houhin (宝瓶) ay kyusu na walang hawakan, kinakalong sa palad upang isalin; dahil direktang umaabot ang init sa kamay, nakatutulong ito sa paghusga ng temperatura ng tubig, at minamahal ito sa pagtimpla ng pinong gyokuro."
+    },
+    {
+     "h": "8. Ang tetsubin — takureng bakal para sa tubig, hindi tsaa",
+     "p": "Ang tetsubin (鉄瓶) ng Japan ay, sa mahigpit na salita, hindi pantimpla kundi takureng cast-iron para sa pagpapakulo ng tubig. Napakahusay na hinahawakan ng mabigat nitong bakal ang init, at matagal nang may reputasyon ang tubig mula sa takureng bakal na malambot. May ibinebentang mga bersiyong may enamel lining para sa pagtimpla, ngunit sa tetsubin na walang lining, nakikipagtagpo ang bakal sa mga tannin ng tsaa at binabago ang lasa — ang klasikong tuntunin ay magpakulo ng tubig dito, at magtimpla sa ibang bagay."
+    },
+    {
+     "h": "9. Mga kagamitan sa matcha — chawan, chasen, chashaku",
+     "p": "Hindi ibinababad ang matcha kundi hinahalo, kaya iba ang mga kasangkapan nito. Inilalagay ang pulbos sa malapad at malalim na chawan (mangkok ng tsaa), at ang chasen — panghalong inukit mula sa isang piraso ng kawayang biniyak sa pinong mga ngipin — ang humahalo nito tungo sa makinis na bula. Ang chashaku, payat na pangkuhang kawayan, ang sumusukat sa pulbos, at pinipigilan ng maliit na salaan ang mga buo. Ang mangkok ay kapwa sisidlang pantimpla at tasang inuman."
+    },
+    {
+     "h": "10. Ang fairness pitcher at ang tasa — pagbabahagi at pag-amoy",
+     "p": "Tinatatanggap muna ng gong dao bei, o fairness pitcher, ang tinimplang tsaa mula sa pot, pinapantay ang tapang nito bago isalin sa mga tasa — patas sa bawat umiinom, gaya ng ipinapangako ng pangalan, kaya pareho ang lasa ng unang tasa at huli. Sa serbisyo ng gongfu sa Taiwan, ang mataas na aroma cup para sa pag-amoy ay ipinapares sa maliit na tasang inuman na pinagsasalinan nito. Mahalaga rin ang mga tasa mismo: tinipon ng maliliit at manipis na tasa ang halimuyak, at ipinakikita ng puting loob ang tunay na kulay ng likido."
+    },
+    {
+     "h": "11. Ang bote ng cold-brew — pagtimpla sa pamamagitan ng paghihintay",
+     "p": "Ang bote na may salaan sa takip, nilagyan ng mga dahon at malamig na tubig at iniwan sa refrigerator nang ilang oras, ay gumagawa ng cold-brew tea. Dahil walang mainit na tubig, nananatiling mababa ang pait at lumalabas ang tamis at halimuyak — paborito sa tag-init para sa green tea, oolong, at mga herbal. Hindi ito gaanong pantimpla kundi paraan ng paghihintay, ngunit tunay itong metodo na may sarili nitong paghawak sa oras at temperatura."
+    },
+    {
+     "h": "Binabago ng materyal ang lasa — porselana at salamin",
+     "p": "Ang porselana ay may makinis at hindi sumisipsip na ibabaw, kaya walang natitira mula sa nakaraang tsaa sa susunod na tasa — ang pinakapagpaparaya na materyal para sa baguhang nagtitimpla ng maraming uri ng tsaa sa isang sisidlan. Hinahayaan ka ng salamin na panoorin ang kulay ng likido at pagbuka ng mga dahon, kasiyahang kasama ng green tea at flowering tea, ngunit mabilis itong nawawalan ng init at mabilis lumamig ang tsaa. Kung aling tsaa ang bagay sa kanila: hindi nagnanakaw ng halimuyak ang porselana, kaya ligtas ito para sa lahat mula sa maselang green, white, at yellow tea hanggang black tea at oolong. Pinakamahusay ang salamin sa green at white tea at flowering tea, kung saan kalahati ng kasiyahan ang panonood sa pagbuka ng mga dahon at pagbuo ng kulay; ang mahinang pagpapanatili nito ng init ay ginagawa itong hindi gaanong bagay sa oolong at dark tea, na kailangang manatiling mainit ang tubig."
+    },
+    {
+     "h": "Binabago ng materyal ang lasa — matigas na porselana at earthenware",
+     "p": "Kahit sa mga seramika, ang kapal at temperatura ng pagluluto ang nagpapasya kung gaano kahusay humawak ng init ang sisidlan. Ang manipis at matigas na nilutong ware tulad ng hard porcelain, porselana, at Eastone ay magaan, ngunit mabilis makatakas ang init at mabilis lumamig ang tsaa. Bagay iyon sa mga tsaang saglit tinimpla sa mas mababang temperatura, tulad ng green tea o bahagyang na-oxidize na oolong, na tumatalas ang halimuyak habang bahagyang lumalamig ang likido. Ang makapal at mabigat na earthenware, stoneware, at seramika, sa kabilang banda, ay matagal humawak ng init at pinananatiling mainit ang tsaa. Bagay sila sa black tea na matapang tinimpla gamit ang kumukulong tubig, lubos na inihaw at lubos na na-oxidize na oolong, at pu-erh. Habang mas matagal nangangailangan ang tsaa ng mataas na temperatura ng paglalabas, mas mahusay ang makapal na sisidlan; habang mas maselan itong kailangang timplahin sa mababang temperatura, mas mahusay ang manipis."
+    },
+    {
+     "h": "Binabago ng materyal ang lasa — luwad na zisha at bakal",
+     "p": "Sumisipsip ng halimuyak ang luwad na zisha kaya nabibilang ito sa isang pamilya ng tsaa; ang lakas ng bakal ay pagpapakulo ng tubig. Sa huli, bawat materyal ay may sarili nitong trabaho: tapat na dinadala ng neutralidad ng porselana ang lasa, ibinibigay ng salamin ang kasiyahan ng panonood, lumalaki ang zisha kasama ng tsaa nito, at ang bakal ang namamahala sa tubig. Kung aling tsaa, sa aling tagpo, ang nagpapasya sa materyal. Mahusay humawak ng init ang zisha at nagpapanatili ng halimuyak, kaya pinakamahusay itong ipinapares sa mga tsaang mainit at madalas tinimpla — oolong at dark tea tulad ng puerh — samantalang para sa green at white tea, na ang maselang amoy ang buong punto, masyadong maraming kinukuha ang luwad. Hindi talaga materyal na pantimpla ang bakal, ngunit ang malambot na tubig mula sa takureng bakal ay magandang base para sa lahat ng anim na pamilya ng tsaa; sa pot na bakal na may enamel lining na ginagamit sa pagtimpla, ang matapang na tinimplang black at dark tea ang pinakaligtas na pares."
+    },
+    {
+     "h": "Paano nakaaapekto ang laki at hugis sa tasa",
+     "p": "Pinananatili ng maliit na pot na mataas ang ratio ng dahon sa tubig, na nagpapasinsin ng halimuyak — tamang hugis para sa pagtitimplang gongfu at maraming maiikling pagbabad. Nagtitimpla ang malaking pot ng saganang dami nang sabay-sabay para sa mesa ng mga umiinom. Suriin din ang praktikal na detalye: ang ngusong malinis na pumuputol sa agos at takip na maayos ang pagkakabit ay kasinghalaga ng hitsura. Sumusunod ang mga tasa sa parehong lohika — tinipon ng maliliit at manipis na tasa ang halimuyak at hinahayaan kang maramdaman ang temperatura ng bawat lagok."
+    },
+    {
+     "h": "Pagpili ng iyong unang kagamitan sa tsaa",
+     "p": "Magsimula sa gaiwan na porselana o maliit na pot na porselana na humigit-kumulang 100–150 ml at dalawang tasa. Ipinakikita ng neutral na materyal ang bawat tsaa kung ano ito, at madali ang pangangalaga. Kung pinakamahalaga ang eksaktong paghihiwalay ng dahon at tubig, magandang unang pagpipilian ang piao yi bei; kung mananalo ang kasimplehan ng isang tasa, gawin itong basket infuser. Kalaunan, habang lumalawak ang mundo mo ng tsaa, ang pagdaragdag ng nakalaang sisidlan tulad ng pot na zisha para sa isang pamilya ng tsaa ay isa sa tahimik na kasiyahan ng libangan."
+    },
+    {
+     "h": "Pagpili ng kagamitan sa tsaa ayon sa dami",
+     "p": "Hinuhubog ng dami ang lasa. Para sa solo na pagtitimplang gongfu, mahusay ang 100-150 ml; para sa dalawang tao, 150-200 ml; ang teapot para sa black tea na nasa bag ay komportable sa 400-600 ml. Gumamit ng humigit-kumulang 2-3 g ng dahon bawat 100 ml ng tubig at i-scale ang dahon kasama ng laki ng sisidlan upang mapanatiling pantay ang tapang. Ang pagsisimula sa isang gaiwan o maliit na pot at pagdaragdag ng mga piraso para sa mga tsaang pinakamadalas mong inumin ay umiiwas sa magastos na pagkakamali."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kwa nini kuna njia nyingi za kutengeneza chai?",
+     "p": "Majani yaleyale huonja tofauti katika vyombo tofauti. Kila kifaa hushika joto tofauti, huwapa majani kiasi tofauti cha nafasi ya kufunguka, na huchuja kwa njia yake — hivyo kila utamaduni wa chai ulikuza chombo kilichofaa chai yake. Mwongozo huu hupitia vitengenezaji watu wanavyotumia kweli leo, kwa mpangilio wa umaarufu."
+    },
+    {
+     "h": "1. Kikombe kikubwa na kichujio cha chai — kikombe cha kawaida zaidi kuliko vyote",
+     "p": "Chai nyingi labda hutengenezwa katika kikombe kikubwa kuliko kitu kingine chochote. Kichujio cha kikapu kinachoning’inizwa ndani ya kikombe kikubwa, kilichojazwa majani na kuinuliwa mtengenezo unapomalizika, ni rahisi kuosha na sahihi kwa kikombe kimoja; mfuko wa chai ni mwendelezo wa wazo hilohilo. Majani yaliyobanwa katika kichujio kidogo cha mpira hayawezi kufunguka vizuri, hivyo kwa majani huru kikapu chenye nafasi kinachojaza kikombe kikubwa ni kifaa bora. Kwa watu wengi wanaoanza chai ya majani huru nyumbani au mezani, hiki ndicho chombo cha kwanza cha chai wanachomiliki."
+    },
+    {
+     "h": "2. Birika la chai — birika la kushiriki",
+     "p": "Birika la chai la Magharibi ndio kiini cha utamaduni wa chai nyeusi: mwili wa porcelaini au chuma wenye kichujio kilichojengwa ndani, hutengeneza vikombe kadhaa mara moja kushirikiwa, wakati mwingine chini ya kifuniko cha chai ili kuweka joto. Birika kubwa za chai ya mchana ya Kiingereza ni mfano wa kawaida. Majani huogelea kwa uhuru birikani, hivyo ladha hutoka sawa, na huangaza vikombe vingi vinapohitajika. Mbadala ni ujazo — ni ulimwengu tofauti na utengenezaji wa gongfu, ambapo birika moja dogo hulowekwa tena mara nyingi kwa mtu mmoja au wawili."
+    },
+    {
+     "h": "3. Gaiwan — chombo cha msingi cha chai ya Kichina",
+     "p": "Kifuniko, bakuli na kisahani: gaiwan ndicho kitengenezaji cha msingi zaidi katika chai ya Kichina. Inamisha kifuniko na umimine kupitia pengo, na inaweza kutengeneza karibu chochote — oolong, chai ya kijani, nyeupe au nyeusi. Kuinua kifuniko kunusa harufu iliyo juu yake ni sehemu ya jinsi chai inavyohukumiwa, na kwa sababu gaiwan huonyesha ladha ya chai bila kuongeza chochote chake, pia ni chombo cha kawaida cha kuonja na kutathmini. Ni rahisi kuosha, lakini ijaze takriban asilimia 80 tu mwanzoni — gaiwan iliyojaa pomoni ni moto kushika."
+    },
+    {
+     "h": "Kutumia gaiwan — kupasha, kumimina, na joto",
+     "p": "Vipande vitatu vya gaiwan hubeba ishara ya zamani: kifuniko ni mbingu, kisahani ni dunia, na bakuli kati yao ni mtu — hivyo jina lake jingine, bakuli la nguvu tatu (三才碗). Kutengeneza, kwanza pasha gaiwan kwa maji ya moto na uyamwage, kisha ongeza majani; takriban theluthi ya ujazo wa bakuli ni kiasi kizuri cha kuanzia. Mimina maji, funika, loweka kwa muda mfupi, na ondoa povu lolote kutoka juu kwa kifuniko. Kumimina, inamisha kifuniko kufungua pengo dogo, shika ukingo wa bakuli kati ya kidole gumba na kidole cha kati huku kidole cha shahada kikibonyeza kifuniko mahali pake, na inamisha kifundo cha mkono — kioevu hutiririka nje huku majani yakibaki nyuma ya kifuniko. Ikiwa inahisi moto sana kushika, sababu ya kawaida ni kujaza kupita kiasi: jaza takriban asilimia 80 tu, na ikiwa bado ni moto, inua gaiwan yote kwa kisahani chake. Gaiwan ambayo ukingo wake hutoka nje kidogo pia hubaki baridi zaidi kwenye ncha za vidole, jambo linaloifanya kuwa kipande kizuri cha wanaoanza. Rahisi kuosha na wazi kutazama majani yanapofunguka, gaiwan ndicho chombo cha kwanza kinachopendekezwa zaidi kuliko vyote."
+    },
+    {
+     "h": "4. Piao yi bei — kuchuja kwa kubonyeza kitufe",
+     "p": "Piao yi bei (飄逸杯) ni kitengenezaji cha kisasa kutoka Taiwan. Majani na maji huenda katika chumba cha juu; mtengenezo unapokuwa tayari, kubonyeza kitufe humwaga kioevu kupitia kichujio hadi kikombeni au kitumizi chini, kikiacha majani nyuma. Kwa sababu majani na maji hutengana wakati uliochaguliwa hasa, kuloweka kupita kiasi karibu haiwezekani, na utaratibu wa kitufe kimoja unafaa mezani kama jikoni. Ikiwa kati ya ibada ya chai ya gongfu na maelewano ya mfuko wa chai, ni maarufu hasa kwa wanaoanza majani huru."
+    },
+    {
+     "h": "5. French press — kifaa cha kahawa kinachotengeneza chai",
+     "p": "French press ilibuniwa kwa kahawa lakini hutumiwa sana kwa chai. Majani na maji ya moto hukaa katika chombo cha glasi, kisha kibonyezi — fimbo yenye kichujio laini cha chuma — hubonyezwa kubana majani chini. Uwezo wake mkubwa huifanya ifae kwa chai ya barafu na chai za mitishamba kwa wingi. Tahadhari moja: hata ikibonyezwa chini, majani hubaki yakigusa maji na huendelea kutoa, hivyo mimina kila kitu katika birika lingine au vikombe mara tu inapotengenezwa, au kikombe cha mwisho huwa kichungu."
+    },
+    {
+     "h": "6. Birika la zisha — udongo unaokumbuka chai",
+     "p": "Birika la zisha ni birika dogo la chai lililotengenezwa kwa udongo wa zambarau (紫砂) wa Yixing, China. Ukiwa haujawekwa glaze, vinyweleo laini vya udongo huchukua harufu kidogo ya chai kwa kila mtengenezo, na birika lililotumiwa vizuri inasemekana huzungusha ladha ya chai yake baada ya muda. Ufyonzaji huohuo humaanisha birika moja linapaswa kujitolea kwa familia moja ya chai — oolong katika moja, puerh katika nyingine. Ukubwa wao mdogo unafaa chai zinazotengenezwa mara nyingi, na wanywaji waliojitolea huweka birika tofauti kwa kila kipenzi."
+    },
+    {
+     "h": "7. Kyusu na houhin — vyombo vya chai ya kijani ya Kijapani",
+     "p": "Kyusu (急須) ni birika la Kijapani la mkono mmoja lenye mpini wa pembeni, lililoundwa karibu na sencha na gyokuro — chai za kijani zinazotengenezwa kwa muda mfupi katika maji baridi zaidi — na nyingi zina wavu laini uliojengwa ndani ya mdomo wa kumiminia kukamata majani madogo. Houhin (宝瓶) ni kyusu isiyo na mpini, hushikwa kiganjani kumimina; kwa sababu joto hufika mkononi moja kwa moja, husaidia kuhukumu joto la maji, na hupendwa kwa kutengeneza gyokuro nzuri."
+    },
+    {
+     "h": "8. Tetsubin — birika la chuma la maji, si chai",
+     "p": "Tetsubin ya Japani (鉄瓶) ni, kwa usahihi, si kitengenezaji kabisa bali birika la chuma cha kutupwa la kuchemsha maji. Chuma chake kizito hushika joto vizuri sana, na maji kutoka birika la chuma yana sifa ya muda mrefu ya ulaini. Matoleo yaliyowekwa enamel huuzwa kwa kutengeneza, lakini katika tetsubin isiyo na enamel chuma hukutana na tannini za chai na hubadilisha ladha — kanuni ya kawaida ni kuchemsha maji ndani yake, na kutengeneza katika kitu kingine."
+    },
+    {
+     "h": "9. Vyombo vya matcha — chawan, chasen, chashaku",
+     "p": "Matcha hailowekwi bali hupigwa, hivyo vifaa vyake ni tofauti. Unga huenda katika chawan pana, yenye kina (bakuli la chai), na chasen — kipigo kilichochongwa kutoka kipande kimoja cha mianzi kilichopasuliwa kuwa meno laini — huipiga kuwa povu laini. Chashaku, kijiko chembamba cha mianzi, hupima unga, na kichujio kidogo huweka mabonge nje. Bakuli ni chombo cha kutengeneza na kikombe cha kunywea."
+    },
+    {
+     "h": "10. Jagi la haki na kikombe — kushiriki na kunusa",
+     "p": "Gong dao bei, au jagi la haki, hupokea chai iliyotengenezwa kutoka birikani kwanza, kusawazisha ukali wake kabla haijamiminwa vikombeni — haki kwa kila mnywaji, kama jina linavyoahidi, hivyo kikombe cha kwanza na cha mwisho huonja sawa. Katika huduma ya gongfu ya Taiwan, kikombe kirefu cha harufu cha kunusa huunganishwa na kikombe kidogo cha kunywea kinachomiminwa ndani yake. Vikombe vyenyewe pia ni muhimu: vikombe vidogo, vyembamba hukusanya harufu, na sehemu ya ndani nyeupe huonyesha rangi halisi ya kioevu."
+    },
+    {
+     "h": "11. Chupa ya kutengeneza kwa baridi — kutengeneza kwa kusubiri",
+     "p": "Chupa yenye kichujio katika kifuniko chake, iliyojazwa majani na maji baridi na kuachwa kwenye jokofu kwa saa chache, hutengeneza chai iliyotengenezwa kwa baridi. Bila maji ya moto kuhusika, uchungu hubaki mdogo na utamu na harufu huja mbele — kipenzi cha kiangazi kwa chai ya kijani, oolong na za mitishamba. Ni kitengenezaji kidogo kuliko njia ya kusubiri, lakini ni njia halisi yenye ushughulikiaji wake wa muda na joto."
+    },
+    {
+     "h": "Nyenzo hubadilisha ladha — porcelaini na glasi",
+     "p": "Porcelaini ina uso laini, usiofyonza, hivyo hakuna chochote cha chai iliyopita kinachobaki katika kikombe kinachofuata — nyenzo inayovumilia zaidi kwa mwanzilishi anayetengeneza aina nyingi za chai katika chombo kimoja. Glasi hukuruhusu kutazama rangi ya kioevu na majani yakifunguka, furaha na chai za kijani na chai za maua, lakini hupoteza joto haraka na chai hupoa haraka. Kuhusu chai zipi zinafaa: porcelaini haiibi harufu, hivyo ni salama kwa kila kitu kutoka chai nyororo za kijani, nyeupe na njano hadi chai nyeusi na oolong. Glasi iko bora zaidi na chai za kijani na nyeupe na chai za maua, ambapo kutazama majani yakifunguka na rangi ikistawi ni nusu ya furaha; uhifadhi wake dhaifu wa joto huifanya kuwa mechi mbaya zaidi kwa oolong na chai nyeusi nzito, ambazo zinahitaji maji yabaki moto."
+    },
+    {
+     "h": "Nyenzo hubadilisha ladha — porcelaini ngumu na vyombo vya udongo",
+     "p": "Hata miongoni mwa kauri, unene na joto la kuchoma huamua jinsi chombo kinavyoshika joto. Vyombo vyembamba, vilivyochomwa kwa ugumu kama porcelaini ngumu, porcelaini na Eastone ni vyepesi, lakini joto hutoka haraka na chai hupoa haraka. Hiyo inafaa chai zinazotengenezwa kwa muda mfupi kwa joto la chini, kama chai ya kijani au oolong iliyooksidishwa kidogo, ambayo harufu yake hunolewa kioevu kinapopoa kidogo. Vyombo vizito, vizito vya udongo, jiwe na kauri, kwa upande mwingine, hushika joto kwa muda mrefu na huweka chai moto. Vinafaa chai nyeusi iliyotengenezwa kali kwa maji yanayochemka, oolong iliyokaangwa sana, iliyooksidishwa sana, na pu-erh. Kadiri chai inavyohitaji joto kubwa la utoaji kwa muda mrefu, ndivyo chombo kinene kilivyo bora; kadiri inavyopaswa kutengenezwa kwa unyenyekevu kwa joto la chini, ndivyo chembamba kilivyo bora."
+    },
+    {
+     "h": "Nyenzo hubadilisha ladha — udongo wa zisha na chuma",
+     "p": "Udongo wa zisha hufyonza harufu na hivyo ni wa familia moja ya chai; nguvu ya chuma ni kuchemsha maji. Mwishoni, kila nyenzo ina kazi yake: kutokuwa na upande wa porcelaini hubeba ladha kwa uaminifu, glasi hutoa furaha ya kutazama, zisha hukua na chai yake, na chuma hushughulikia maji. Chai gani, katika mazingira gani, huamua nyenzo. Zisha hushika joto vizuri na huhifadhi harufu, hivyo huoanisha bora na chai zinazotengenezwa moto na mara nyingi — oolong na chai nyeusi nzito kama puerh — ilhali kwa chai za kijani na nyeupe, ambazo harufu yao nyororo ndiyo maana nzima, udongo huchukua mengi yake. Chuma si nyenzo ya kutengeneza kweli kabisa, lakini maji laini kutoka birika la chuma ni msingi mzuri kwa familia zote sita za chai; katika birika la chuma lililowekwa enamel linalotumiwa kutengeneza, chai nyeusi na nyeusi nzito zilizotengenezwa kali ndiyo mechi salama zaidi."
+    },
+    {
+     "h": "Jinsi ukubwa na umbo huathiri kikombe",
+     "p": "Birika dogo huweka uwiano wa majani kwa maji juu, hukoleza harufu — umbo sahihi kwa utengenezaji wa gongfu na miloweko mingi mifupi. Birika kubwa hutengeneza kiasi kikubwa mara moja kwa meza ya wanywaji. Angalia maelezo ya vitendo pia: mdomo wa kumiminia unaokata mkondo kwa usafi na kifuniko kinachofaa vizuri ni muhimu kama muonekano. Vikombe hufuata mantiki ileile — vikombe vidogo, vyembamba hukusanya harufu na hukuruhusu kuhisi joto la kila fundo."
+    },
+    {
+     "h": "Kuchagua chombo chako cha kwanza cha chai",
+     "p": "Anza na gaiwan ya porcelaini au birika dogo la porcelaini la takriban 100–150 ml na vikombe viwili. Nyenzo isiyo na upande huonyesha kila chai kama ilivyo, na utunzaji ni rahisi. Ikiwa kutenganisha majani na maji kwa usahihi ni muhimu zaidi, piao yi bei ni chaguo zuri la kwanza; ikiwa urahisi wa kikombe kimoja hushinda, ifanye kichujio cha kikapu. Baadaye, ulimwengu wako wa chai unapopanuka, kuongeza chombo kilichojitolea kama birika la zisha kwa familia moja ya chai ni moja ya furaha tulivu za hobby."
+    },
+    {
+     "h": "Kuchagua vyombo vya chai kwa ujazo",
+     "p": "Ujazo huunda ladha. Kwa utengenezaji wa gongfu wa peke yako, 100-150 ml hufanya kazi vizuri; kwa watu wawili, 150-200 ml; birika la chai la chai nyeusi ya mfuko ni rahisi kwa 400-600 ml. Tumia takriban g 2-3 za majani kwa kila ml 100 za maji na upime majani kwa ukubwa wa chombo ili kuweka ukali sawa. Kuanza na gaiwan moja au birika dogo na kuongeza vipande kwa chai unazokunywa zaidi huepusha makosa ya gharama."
+    }
    ]
   },
   "cat": "ware",
@@ -7171,7 +7969,10 @@ window.TEAFaiCulture = [
    "fi": "Mukista ja hauduttimesta gaiwaniin, zisha-kannuun, piao yi beihen ja ranskalaispuristimeen — jokainen astia teen hauduttamiseen suosion järjestyksessä, plus kuinka materiaali ja koko muuttavat kupillista ja kuinka valita ensimmäinen kappaleesi.",
    "km": "ពីកែវធំ និងឧបករណ៍ត្រាំ ដល់ហ្គាយវ៉ាន់ កំសៀវហ្សីសា ព្យាវអ៊ីបី និងឧបករណ៍ចុចបារាំង — ឧបករណ៍គ្រប់ប្រភេទសម្រាប់ឆុងតែ តាមលំដាប់ប្រជាប្រិយភាព ព្រមទាំងរបៀបដែលសម្ភារៈ និងទំហំផ្លាស់ប្ដូរពែង និងរបៀបជ្រើសរើសឧបករណ៍ដំបូងរបស់អ្នក។",
    "mn": "Аяга, хандуулалтын шүүлтүүрээс гайвань, цзыша сав, пяои бэй, франц пресс хүртэл — цай хандуулах сав бүрийг алдартай байдлын дарааллаар, мөн материал, хэмжээ аягийг хэрхэн өөрчилдөг, анхны хэрэгслээ хэрхэн сонгохыг танилцуулна.",
-   "my": "ခွက်ကြီးနှင့် စစ်ထုတ်ကိရိယာမှ ဂိုက်ဝမ်၊ ဇီရှာ အိုး၊ ပျောင်ယီပေနှင့် ပြင်သစ် ဖိစက်အထိ — လက်ဖက်ရည် ဖျော်ရန် အိုးတိုင်းကို လူကြိုက်များမှု အစီအစဉ်ဖြင့်၊ ထို့အပြင် ပစ္စည်းနှင့် အရွယ်အစားက ခွက်ကို မည်သို့ ပြောင်းလဲသည်နှင့် သင်၏ ပထမအပိုင်းကို မည်သို့ ရွေးချယ်ရမည်တို့ ပါဝင်သည်။"
+   "my": "ခွက်ကြီးနှင့် စစ်ထုတ်ကိရိယာမှ ဂိုက်ဝမ်၊ ဇီရှာ အိုး၊ ပျောင်ယီပေနှင့် ပြင်သစ် ဖိစက်အထိ — လက်ဖက်ရည် ဖျော်ရန် အိုးတိုင်းကို လူကြိုက်များမှု အစီအစဉ်ဖြင့်၊ ထို့အပြင် ပစ္စည်းနှင့် အရွယ်အစားက ခွက်ကို မည်သို့ ပြောင်းလဲသည်နှင့် သင်၏ ပထမအပိုင်းကို မည်သို့ ရွေးချယ်ရမည်တို့ ပါဝင်သည်။",
+   "he": "מהספל והמסננת ועד הגאיואן, קומקום הג'ישה, הפיאו יי ביי והפרנץ' פרס — כל כלי לחליטת תה, לפי סדר הפופולריות, ועוד כיצד חומר וגודל משנים את הכוס וכיצד לבחור את הכלי הראשון שלכם.",
+   "tl": "Mula sa mug at infuser hanggang sa gaiwan, pot na zisha, piao yi bei, at French press — bawat sisidlan para sa pagtimpla ng tsaa, ayon sa kasikatan, kasama kung paano binabago ng materyal at laki ang tasa at kung paano pipiliin ang iyong unang piraso.",
+   "sw": "Kutoka kikombe kikubwa na kichujio hadi gaiwan, birika la zisha, piao yi bei na French press — kila chombo cha kutengeneza chai, kwa mpangilio wa umaarufu, pamoja na jinsi nyenzo na ukubwa hubadilisha kikombe na jinsi ya kuchagua kipande chako cha kwanza."
   },
   "title": {
    "ar": "أدوات الشاي كلها — كل إناء لتحضير الشاي",
@@ -7200,7 +8001,10 @@ window.TEAFaiCulture = [
    "fi": "Teevälineet kaikki — jokainen astia teen hauduttamiseen",
    "km": "ឧបករណ៍តែទាំងអស់ — ឧបករណ៍គ្រប់ប្រភេទសម្រាប់ឆុងតែ",
    "mn": "Цайны хэрэгсэл, бүгд — цай хандуулах сав бүр",
-   "my": "လက်ဖက်အသုံးအဆောင်၊ အားလုံး — လက်ဖက်ရည် ဖျော်ရန် အိုးတိုင်း"
+   "my": "လက်ဖက်အသုံးအဆောင်၊ အားလုံး — လက်ဖက်ရည် ဖျော်ရန် အိုးတိုင်း",
+   "he": "כלי תה, כולם — כל כלי לחליטת תה",
+   "tl": "Mga Kagamitan sa Tsaa, Lahat-lahat — Bawat Sisidlan para sa Pagtimpla ng Tsaa",
+   "sw": "Vyombo vya Chai, Vyote — Kila Chombo cha Kutengeneza Chai"
   }
  },
  {
@@ -7662,6 +8466,60 @@ window.TEAFaiCulture = [
      "h": "အနည်းဆုံး စတင်အစုံ",
      "p": "ဂုန်းဖူး အစုံအပြည့်အစုံကို တစ်ပြိုင်နက် မလိုအပ်ပါ။ ဂိုက်ဝမ် သို့မဟုတ် အိုးငယ်တစ်လုံး၊ တရားမျှတမှု ခွက်အစား ဖန်ကရားငယ်တစ်လုံး၊ ခွက် နှစ်ခွက် သို့မဟုတ် သုံးခွက်နှင့် ရေဖမ်းရန် ပန်းကန်လုံးတစ်လုံးသည် စတင်ရန် လုံလောက်သည်။ လက်ဖက်ဗန်းသည် အဆင်ပြေသော်လည်း နက်သော ဗန်းတစ်ခုက ကောင်းစွာ အစားထိုးနိုင်သည်။ လက်ဖက်ဇွန်းကဲ့သို့သော လက်ဖက်ရွက် ကိရိယာများသည် လက်ဖက်ရွက်များကို မကြေမွစေဘဲ ရွှေ့ပြောင်းသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מגש תה וקנקן הוגנות",
+     "p": "מגש התה (צ'אפאן) הוא הלוח שעליו הכול יושב, בנוי עם ניקוז כך שמים הנשפכים על כלי התה זורמים למאגר מתחת. זה מאפשר לחמם ולשטוף כלים ממש במקום שבו אתם יושבים. קנקן ההוגנות (גונגדאוביי) הוא קנקן קטן המקבל את התה החלוט תחילה, מאזן את חוזקו לפני שהוא מחולק בין כוסות, כך שהכוס הראשונה שנמזגת טועמת כמו האחרונה."
+    },
+    {
+     "h": "כוס ארומה וכוס טעימה",
+     "p": "כוס הארומה היא כוס גבוהה וצרה: תה נמזג אליה תחילה, ואז מועבר לכוס הטעימה, ואתם מריחים את הניחוח שנותר בכוס הארומה הריקה. כוס הטעימה היא זו שממנה אתם באמת שותים. זיווג זה, שהתפרסם בטאיוואן, הוא דרך טובה להעריך את הניחוח השכבתי של תה אולונג."
+    },
+    {
+     "h": "כלים לטיפול בעלים",
+     "p": "מחזיק תה (צ'אהה) הוא צלחת קטנה דמוית כף להצגת העלים היבשים לאורחים והכוונתם לקומקום, בעוד כף תה (צ'אזה) מודדת ומזיזה את העלים. מחט תה מנקה עלים התקועים בפיה, ומלקחיים משמשים לטיפול בעלים ובכוסות חמות. כל כלי קטן, אך יחד הם שומרים על השולחן מסודר ולא נחפז."
+    },
+    {
+     "h": "סט התחלה מינימלי",
+     "p": "אינכם זקוקים לסט גונגפו מלא בבת אחת. גאיואן או קומקום קטן, קנקן זכוכית קטן במקום כוס הוגנות, שתי כוסות או שלוש, וקערה לתפיסת מים דייים להתחיל. מגש תה נוח אך מגש עמוק מחליף אותו היטב. כלי עלים כגון כף תה מזיזים עלים מבלי למעוך אותם."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Tea tray at fairness pitcher",
+     "p": "Ang tea tray (chapan) ang board na kinauupuan ng lahat, ginawa na may drainage upang ang tubig na ibinuhos sa mga kagamitan sa tsaa ay dumaloy pababa sa reservoir sa ibaba. Hinahayaan ka nitong painitin at banlawan ang mga sisidlan kung saan ka nakaupo. Ang fairness pitcher (gongdaobei) ay maliit na pitcher na unang tumatanggap ng tinimplang tsaa, pinapantay ang tapang nito bago hatiin sa mga tasa, upang pareho ang lasa ng unang tasang isinalin at huli."
+    },
+    {
+     "h": "Aroma cup at tasting cup",
+     "p": "Ang aroma cup ay mataas at makitid na tasa: unang isinasalin dito ang tsaa, pagkatapos ay inililipat sa tasting cup, at inaamoy mo ang halimuyak na naiwan sa walang lamang aroma cup. Ang tasting cup ang aktuwal mong iniinuman. Ang pares na ito, na pinasikat sa Taiwan, ay mahusay na paraan upang pahalagahan ang patong-patong na amoy ng mga oolong tea."
+    },
+    {
+     "h": "Mga kasangkapan sa paghawak ng mga dahon",
+     "p": "Ang tea holder (chahe) ay maliit na hugis-sandok na pinggan para sa pagpapakita ng tuyong mga dahon sa mga panauhin at paggabay sa kanila patungo sa pot, samantalang ang tea spoon (chaze) ang sumusukat at naglilipat ng mga dahon. Nililinis ng tea needle ang mga dahong nakabara sa nguso, at ginagamit ang mga sipit sa paghawak ng mga dahon at maiinit na tasa. Maliit ang bawat kasangkapan, ngunit magkakasama nilang pinananatiling maayos at hindi nagmamadali ang mesa."
+    },
+    {
+     "h": "Minimal na panimulang set",
+     "p": "Hindi mo kailangan ng buong set ng gongfu nang sabay-sabay. Sapat na upang magsimula ang gaiwan o maliit na pot, maliit na pitcher na salamin bilang kapalit ng fairness cup, dalawa o tatlong tasa, at mangkok upang saluhin ang tubig. Maginhawa ang tea tray ngunit mahusay na pamalit ang malalim na tray. Ang mga kasangkapan sa dahon tulad ng tea scoop ay naglilipat ng mga dahon nang hindi dinudurog ang mga ito."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Sinia ya chai na jagi la haki",
+     "p": "Sinia ya chai (chapan) ni ubao ambao kila kitu hukaa juu yake, umejengwa na mifereji ya maji hivyo maji yanayomiminwa juu ya vyombo vya chai hutiririka chini hadi hifadhi chini. Hiyo hukuruhusu kupasha na kusuuza vyombo mahali unapokaa. Jagi la haki (gongdaobei) ni jagi dogo linalopokea chai iliyotengenezwa kwanza, kusawazisha ukali wake kabla haijagawanywa miongoni mwa vikombe, hivyo kikombe cha kwanza kinachomiminwa huonja sawa na cha mwisho."
+    },
+    {
+     "h": "Kikombe cha harufu na kikombe cha kuonja",
+     "p": "Kikombe cha harufu ni kikombe kirefu, chembamba: chai humiminwa ndani yake kwanza, kisha huhamishiwa kwenye kikombe cha kuonja, na unanusa harufu iliyobaki katika kikombe tupu cha harufu. Kikombe cha kuonja ndicho unachokunywa kweli. Uoanishaji huu, ulioenezwa Taiwan, ni njia nzuri ya kufurahia harufu yenye tabaka za chai za oolong."
+    },
+    {
+     "h": "Vifaa vya kushughulikia majani",
+     "p": "Kishikilia chai (chahe) ni sahani ndogo yenye umbo la kijiko ya kuwasilisha majani makavu kwa wageni na kuyaongoza birikani, ilhali kijiko cha chai (chaze) hupima na kusogeza majani. Sindano ya chai husafisha majani yaliyokwama kwenye mdomo wa kumiminia, na koleo hutumiwa kushughulikia majani na vikombe vya moto. Kila kifaa ni kidogo, lakini pamoja huweka meza nadhifu na bila haraka."
+    },
+    {
+     "h": "Seti ndogo ya kuanzia",
+     "p": "Huhitaji seti kamili ya gongfu mara moja. Gaiwan au birika dogo, jagi dogo la glasi badala ya kikombe cha haki, vikombe viwili au vitatu, na bakuli la kukamata maji vinatosha kuanza. Sinia ya chai ni rahisi lakini sinia yenye kina hubadilisha vizuri. Vifaa vya majani kama kijiko cha chai husogeza majani bila kuyapondeza."
+    }
    ]
   },
   "cat": "ware",
@@ -7700,7 +8558,10 @@ window.TEAFaiCulture = [
    "fi": "Teetarjotin, reiluuskannu, tuoksukuppi ja maistelukuppi, teenpidike ja teeneula — tämä opas selittää jokaisen välineen gongfu-teepöydällä ja näyttää, kuinka koota yksinkertainen versio kotona.",
    "km": "ថាសតែ កែវចែកស្មើ ពែងក្លិន និងពែងភ្លក់ ចានដាក់ស្លឹកតែ និងម្ជុលតែ — មគ្គុទ្ទេសក៍នេះពន្យល់ឧបករណ៍នីមួយៗនៅលើតុតែហ្គុងហ្វូ និងបង្ហាញរបៀបរៀបចំប្រភេទសាមញ្ញនៅផ្ទះ។",
    "mn": "Цайны тавиур, шударга ёсны домбо, үнэртийн аяга, амталгааны аяга, цайны таваг, цайны зүү — энэ гарын авлага гунфу цайны ширээн дээрх хэрэгсэл бүрийг тайлбарлаж, гэртээ энгийн хувилбарыг хэрхэн бүрдүүлэхийг харуулна.",
-   "my": "လက်ဖက်ဗန်း၊ တရားမျှတမှု ကရား၊ အနံ့ခွက်နှင့် မြည်းစမ်းခွက်၊ လက်ဖက်ကိုင်ဆောင်နှင့် လက်ဖက်အပ် — ဤလမ်းညွှန်တွင် ဂုန်းဖူး လက်ဖက်စားပွဲပေါ်ရှိ ကိရိယာတိုင်းကို ရှင်းပြပြီး အိမ်တွင် ရိုးရှင်းသော ဗားရှင်းတစ်ခုကို မည်သို့ စုစည်းရမည်ကို ပြသထားသည်။"
+   "my": "လက်ဖက်ဗန်း၊ တရားမျှတမှု ကရား၊ အနံ့ခွက်နှင့် မြည်းစမ်းခွက်၊ လက်ဖက်ကိုင်ဆောင်နှင့် လက်ဖက်အပ် — ဤလမ်းညွှန်တွင် ဂုန်းဖူး လက်ဖက်စားပွဲပေါ်ရှိ ကိရိယာတိုင်းကို ရှင်းပြပြီး အိမ်တွင် ရိုးရှင်းသော ဗားရှင်းတစ်ခုကို မည်သို့ စုစည်းရမည်ကို ပြသထားသည်။",
+   "he": "מגש תה, קנקן הוגנות, כוס ארומה וכוס טעימה, מחזיק תה ומחט תה — מדריך זה מסביר כל כלי על שולחן תה הגונגפו ומראה כיצד להרכיב גרסה פשוטה בבית.",
+   "tl": "Tea tray, fairness pitcher, aroma cup at tasting cup, tea holder at tea needle — ipinaliliwanag ng gabay na ito ang bawat kasangkapan sa mesa ng gongfu tea at ipinakikita kung paano bumuo ng simpleng bersiyon sa bahay.",
+   "sw": "Sinia ya chai, jagi la haki, kikombe cha harufu na kikombe cha kuonja, kishikilia chai na sindano ya chai — mwongozo huu unaeleza kila kifaa kwenye meza ya chai ya gongfu na huonyesha jinsi ya kuweka toleo rahisi nyumbani."
   },
   "title": {
    "ar": "مجموعة شاي غونغ فو — أسماء كل أداة وأدوارها",
@@ -7731,7 +8592,10 @@ window.TEAFaiCulture = [
    "fi": "Gongfu-teesetti — jokaisen välineen nimet ja roolit",
    "km": "ឈុតតែហ្គុងហ្វូ — ឈ្មោះ និងតួនាទីរបស់ឧបករណ៍នីមួយៗ",
    "mn": "Гунфу цайны иж бүрдэл — хэрэгсэл бүрийн нэр, үүрэг",
-   "my": "ဂုန်းဖူး လက်ဖက်ရည် အစုံ — ကိရိယာတိုင်း၏ အမည်များနှင့် အခန်းကဏ္ဍများ"
+   "my": "ဂုန်းဖူး လက်ဖက်ရည် အစုံ — ကိရိယာတိုင်း၏ အမည်များနှင့် အခန်းကဏ္ဍများ",
+   "he": "סט תה הגונגפו — שמות ותפקידי כל כלי",
+   "tl": "Ang Set ng Gongfu Tea — Mga Pangalan at Tungkulin ng Bawat Kasangkapan",
+   "sw": "Seti ya Chai ya Gongfu — Majina na Majukumu ya Kila Kifaa"
   }
  },
  {
@@ -9842,6 +10706,231 @@ window.TEAFaiCulture = [
      "h": "ကြမ်းတမ်းသော အောက်ဆီဒေးရှင်း အပိုင်းအခြားများ",
      "p": "အောက်ဆီဒေးရှင်းကို မကြာခဏ ကြမ်းတမ်းစွာ ဖော်ပြကြသည်မှာ လက်ဖက်စိမ်း ၀%၊ လက်ဖက်ဖြူ ၅-၁၀%၊ လက်ဖက်ဝါ ၁၀-၂၀%၊ အူလုံ ၁၀-၇၀% နှင့် လက်ဖက်နက် ၈၀-၁၀၀% တို့ ဖြစ်သည်။ ၎င်းတို့သည် ပြုလုပ်သူနှင့် ဒေသအလိုက် ကွာခြားသော ခန့်မှန်း လမ်းညွှန်များဖြစ်ပြီး လက်ဖက်မည်း (အမှောင်) ကို အောက်ဆီဒေးရှင်းထက် အဏုဇီဝ အချဉ်ဖောက်ပြီးနောက် ဖြစ်စဉ်ဖြင့် အမျိုးအစား ခွဲခြားသည်။ အူလုံအတွင်း၌ လတ်ဆတ်ပြီး ရနံ့ရှိသော ပုံစံများသည် အနည်းငယ် အောက်ဆီဒိုက်ဖြစ်ပြီး အရှေ့တိုင်း အလှမယ် (အိုရီယန်တယ် ဗျူးတီ) သည် များစွာ ပိုမို အောက်ဆီဒိုက်ဖြစ်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "הכול מאותו צמח",
+     "p": "תה שנראים שונים לחלוטין — תה ירוק, תה שחור, אולונג — כולם מתחילים באותו מקום: עלי מין אחד, קמליה סיננסיס. זן, אדמה ועונת קטיף כולם מעצבים את הטעם, אך מה שקובע לאיזה סוג תה עלה הופך הוא בעיקר האופן שבו הוא מעובד לאחר הקציר."
+    },
+    {
+     "h": "החמצון הוא המפתח",
+     "p": "ברגע שעלה נקטף, החמצון מתחיל כאשר תרכובות בתוכו מגיבות עם האוויר. תה ירוק עוצר זאת מוקדם באידוי או בטיגון במחבת, ושומר על אופיו הטרי והירוק; תה שחור מגולגל ומחומצן במלואו, מה שנותן לו צבע חום-אדום וטעם עמוק יותר. אולונג עוצר איפשהו באמצע, ולכן הוא נקרא מחומצן חלקית."
+    },
+    {
+     "h": "ששת הסוגים במבט חטוף",
+     "p": "תה לבן הוא המעובד פחות מכולם — ניצנים צעירים פשוט נובלים ומיובשים, ולכן הוא מתחמצן רק מעט. תה צהוב נעשה בדומה לתה ירוק אך מוסיף שלב של ערימת העלים הלחים, המרכך את הטעם. תה כהה עובר תסיסה מיקרוביאלית לאחרית לאחר הכנתו, כאשר פו-אר הוא הדוגמה הידועה ביותר. יחד, ששת הסוגים הם ירוק, לבן, צהוב, אולונג, שחור ותה כהה."
+    },
+    {
+     "h": "מדוע משקאות צמחים אינם 'תה'",
+     "p": "משקאות יומיומיים רבים הנקראים תה — תה שעורה, רויבוס, קמומיל — אינם מכילים כלל עלי צמח תה. באופן קפדני הם חליטות צמחים או טיזאנים, קטגוריה נפרדת מתה אמיתי. זה אינו שיפוט על טעמם, רק הבדל במרכיבים, ובדיקת התווית היא הרגל טוב ההופך את עולם התה לברור יותר."
+    },
+    {
+     "h": "כל משפחה במבט חטוף",
+     "p": "ערכי הייחוס שהוצגו פעם בראש כל משפחה באנציקלופדיה, מקובצים כאן: חמצון, טמפרטורת מים, יחס עלים למים וזמן חליטה ראשונה לכל משפחה."
+    },
+    {
+     "h": "תה ירוק",
+     "p": [
+      "הכול מוכרע בתוך 24 שעות מהקטיף — מרוץ נגד הזמן.",
+      "חמצון 0% · מים 70~80℃ · עלים · מים 2~3g / 200ml · חליטה ראשונה 1 דקה 30 שניות"
+     ]
+    },
+    {
+     "h": "תה אולונג",
+     "p": [
+      "אמנות החמצון למחצה: עצירה בדיוק בנקודה שאתם רוצים.",
+      "חמצון 15–70% · מים 90~95℃ · עלים · מים 5~7g / 200ml · חליטה ראשונה 45 שניות"
+     ]
+    },
+    {
+     "h": "תה שחור",
+     "p": [
+      "מחומצן במלואו. הצבע האדום והחוזק לשאת חלב באים מכאן.",
+      "חמצון 80–95% · מים 95~100℃ · עלים · מים 3~5g / 200ml · חליטה ראשונה 3 דקות"
+     ]
+    },
+    {
+     "h": "תה כהה · פו-אר",
+     "p": [
+      "הזמן כאן אינו חיי מדף; הוא מרכיב.",
+      "חמצון תסיסה לאחרית · מים 100℃ · עלים · מים 5g / 100ml · חליטה ראשונה 20 שניות"
+     ]
+    },
+    {
+     "h": "תה לבן",
+     "p": [
+      "הנבל וייבש — זה הכול, ולכן איכות העלה נראית דרך ללא מגע.",
+      "חמצון 5–10% · מים 80~90℃ · עלים · מים 3~4g / 200ml · חליטה ראשונה 2 דקות"
+     ]
+    },
+    {
+     "h": "תה צהוב",
+     "p": [
+      "צעד נוסף אחד — הצהבה אטומה — נותן את המתיקות הרכה ביותר משש משפחות התה, והנדירה שבהן.",
+      "חמצון 10–20% · מים 80~85℃ · עלים · מים 3g / 200ml · חליטה ראשונה 1 דקה 30 שניות"
+     ]
+    },
+    {
+     "h": "תה יומיומי וצמחים",
+     "p": [
+      "דגנים, שורשים ופירות קלויים או מיובשים במקום שיח התה, ופרחים ועלים חלוטים כפי שהם — ללא קפאין, תמיד בהישג יד.",
+      "חמצון אין · ללא קפאין · מים 90~100℃ · עלים · מים 3g / 200ml · חליטה ראשונה 5 דקות"
+     ]
+    },
+    {
+     "h": "טווחי חמצון גסים",
+     "p": "חמצון מתואר לעתים קרובות בערך כתה ירוק 0%, לבן 5-10%, צהוב 10-20%, אולונג 10-70% ושחור 80-100%. אלה מדריכים מקורבים המשתנים לפי יצרן ואזור, ותה כהה מסווג לפי תסיסה מיקרוביאלית לאחרית ולא לפי חמצון. בתוך האולונג, סגנונות ריחניים טריים מתחמצנים קלות בעוד יופי מזרחי מתחמצן הרבה יותר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Lahat mula sa parehong halaman",
+     "p": "Ang mga tsaang tila lubos na magkaiba — green tea, black tea, oolong — ay lahat nagsisimula sa parehong lugar: ang mga dahon ng isang species, Camellia sinensis. Hinuhubog ng cultivar, lupa, at panahon ng pagpitas ang lasa, ngunit ang nagpapasya kung anong uri ng tsaa ang magiging dahon ay pangunahin kung paano ito pinoproseso pagkatapos ng ani."
+    },
+    {
+     "h": "Oxidation ang susi",
+     "p": "Kapag napitas ang dahon, nagsisimula ang oxidation habang tumutugon ang mga compound sa loob nito sa hangin. Pinipigilan ito nang maaga ng green tea sa pamamagitan ng pag-steam o pan-firing, na pinananatili ang sariwa at berdeng katangian nito; ang black tea ay iniikot at lubos na na-o-oxidize, na nagbibigay dito ng mapula-kayumangging kulay at mas malalim na lasa. Humihinto ang oolong sa pagitan, kaya tinatawag itong partially oxidized."
+    },
+    {
+     "h": "Ang anim na uri sa isang tingin",
+     "p": "Ang white tea ang pinakakaunting pinoproseso — ang mga batang usbong ay pinapatuyo lamang sa hangin at tinutuyo, kaya bahagya lamang itong na-o-oxidize. Ang yellow tea ay ginagawa nang halos tulad ng green tea ngunit nagdaragdag ng hakbang ng pagtatambak ng basang mga dahon, na nagpapalambot sa lasa. Dumaraan ang dark tea sa microbial post-fermentation pagkatapos itong gawin, na ang pu'er ang pinakakilalang halimbawa. Magkakasama, ang anim na uri ay green, white, yellow, oolong, black, at dark tea."
+    },
+    {
+     "h": "Bakit hindi 'tsaa' ang mga herbal na inumin",
+     "p": "Maraming pang-araw-araw na inuming tinatawag na tsaa — barley tea, rooibos, chamomile — ay walang anumang dahon ng halaman ng tsaa. Sa mahigpit na salita, sila ay mga herbal infusion o tisane, hiwalay na kategorya mula sa tunay na tsaa. Hindi iyon paghusga sa lasa nila, pagkakaiba lamang sa sangkap, at ang pagsuri sa label ay magandang ugaling nagpapalinaw sa mundo ng tsaa."
+    },
+    {
+     "h": "Bawat pamilya sa isang tingin",
+     "p": "Ang mga reference value na dating ipinakikita sa itaas ng bawat pamilya sa encyclopedia, tinipon dito: oxidation, temperatura ng tubig, ratio ng dahon sa tubig, at oras ng unang pagbabad para sa bawat pamilya."
+    },
+    {
+     "h": "Green tea",
+     "p": [
+      "Lahat ay napagpapasyahan sa loob ng 24 oras mula sa pagpitas — karera laban sa oras.",
+      "Oxidation 0% · Tubig 70~80℃ · Dahon · tubig 2~3g / 200ml · Unang pagbabad 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Oolong tea",
+     "p": [
+      "Ang sining ng semi-oxidation: paghinto sa eksaktong puntong gusto mo.",
+      "Oxidation 15–70% · Tubig 90~95℃ · Dahon · tubig 5~7g / 200ml · Unang pagbabad 45 sec"
+     ]
+    },
+    {
+     "h": "Black tea",
+     "p": [
+      "Lubos na na-oxidize. Ang pulang kulay at lakas na magdala ng gatas ay nagmumula rito.",
+      "Oxidation 80–95% · Tubig 95~100℃ · Dahon · tubig 3~5g / 200ml · Unang pagbabad 3 min"
+     ]
+    },
+    {
+     "h": "Dark tea · Pu-erh",
+     "p": [
+      "Ang oras dito ay hindi shelf life; isa itong sangkap.",
+      "Oxidation Post-fermented · Tubig 100℃ · Dahon · tubig 5g / 100ml · Unang pagbabad 20 sec"
+     ]
+    },
+    {
+     "h": "White tea",
+     "p": [
+      "Patuyuin sa hangin at tuyuin — iyon lamang, kaya lumilitaw nang hindi nagagalaw ang kalidad ng dahon.",
+      "Oxidation 5–10% · Tubig 80~90℃ · Dahon · tubig 3~4g / 200ml · Unang pagbabad 2 min"
+     ]
+    },
+    {
+     "h": "Yellow tea",
+     "p": [
+      "Isang karagdagang hakbang — sealed yellowing — ang nagbibigay ng pinakamalambot na tamis sa anim na pamilya ng tsaa, at ang pinakabihira sa kanila.",
+      "Oxidation 10–20% · Tubig 80~85℃ · Dahon · tubig 3g / 200ml · Unang pagbabad 1 min 30 sec"
+     ]
+    },
+    {
+     "h": "Pang-araw-araw at herbal tea",
+     "p": [
+      "Mga butil, ugat, at prutas na inihaw o tinuyo sa halip ng palumpong ng tsaa, at mga bulaklak at dahong ibinabad kung ano sila — walang caffeine, laging abot-kamay.",
+      "Oxidation Wala · walang caffeine · Tubig 90~100℃ · Dahon · tubig 3g / 200ml · Unang pagbabad 5 min"
+     ]
+    },
+    {
+     "h": "Magaspang na saklaw ng oxidation",
+     "p": "Madalas ilarawan nang magaspang ang oxidation bilang green tea 0%, white 5-10%, yellow 10-20%, oolong 10-70%, at black 80-100%. Tinatayang gabay ito na nag-iiba ayon sa gumagawa at rehiyon, at inuuri ang dark tea ayon sa microbial post-fermentation sa halip na oxidation. Sa loob ng oolong, bahagyang na-o-oxidize ang sariwa at mabangong estilo samantalang mas marami ang oxidation ng Oriental Beauty."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Yote kutoka mmea uleule",
+     "p": "Chai zinazoonekana tofauti kabisa — chai ya kijani, chai nyeusi, oolong — zote huanza mahali palepale: majani ya spishi moja, Camellia sinensis. Aina ya mmea, udongo, na msimu wa kuchuma vyote huunda ladha, lakini kinachoamua aina gani ya chai jani huwa ni hasa jinsi linavyosindikwa baada ya mavuno."
+    },
+    {
+     "h": "Uoksidishaji ndio ufunguo",
+     "p": "Jani linapochumwa, uoksidishaji huanza viambato vilivyo ndani yake vinapoitikia hewa. Chai ya kijani husimamisha hii mapema kwa kupika kwa mvuke au kukaanga sufuriani, ikihifadhi tabia yake safi, ya kijani; chai nyeusi huviringishwa na kuoksidishwa kikamilifu, ikiipa rangi nyekundu-kahawia na ladha nzito zaidi. Oolong husimama mahali katikati, ndiyo sababu inaitwa iliyooksidishwa kwa sehemu."
+    },
+    {
+     "h": "Aina sita kwa muhtasari",
+     "p": "Chai nyeupe ndiyo iliyosindikwa kidogo zaidi — machipukizi machanga hunyauka tu na kukaushwa, hivyo huoksidishwa kidogo tu. Chai ya njano hutengenezwa kama chai ya kijani lakini huongeza hatua ya kurundika majani yenye unyevu, ambayo hulainisha ladha. Chai nyeusi nzito hupitia uchachushaji wa baadaye wa vijidudu baada ya kutengenezwa, pu'er ikiwa mfano unaojulikana zaidi. Pamoja, aina sita ni chai ya kijani, nyeupe, njano, oolong, nyeusi, na nyeusi nzito."
+    },
+    {
+     "h": "Kwa nini vinywaji vya mitishamba si ‘chai’",
+     "p": "Vinywaji vingi vya kila siku viitwavyo chai — chai ya shayiri, rooibos, chamomile — havina majani ya mmea wa chai kabisa. Kwa usahihi ni vinywaji vya mitishamba au tisanes, kategoria tofauti na chai halisi. Hiyo si hukumu juu ya ladha yao, ni tofauti tu ya viambato, na kuangalia lebo ni tabia nzuri inayofanya ulimwengu wa chai kuwa wazi zaidi."
+    },
+    {
+     "h": "Kila familia kwa muhtasari",
+     "p": "Thamani za rejea zilizokuwa zikionyeshwa juu ya kila familia katika kamusi, zimekusanywa hapa: uoksidishaji, joto la maji, uwiano wa majani kwa maji na muda wa mloweko wa kwanza kwa kila familia."
+    },
+    {
+     "h": "Chai ya kijani",
+     "p": [
+      "Kila kitu huamuliwa ndani ya saa 24 za kuchuma — mbio dhidi ya muda.",
+      "Uoksidishaji 0% · Maji 70~80℃ · Majani · maji 2~3g / 200ml · Mloweko wa kwanza dakika 1 sekunde 30"
+     ]
+    },
+    {
+     "h": "Chai ya oolong",
+     "p": [
+      "Sanaa ya uoksidishaji nusu: kusimama hasa mahali unapotaka.",
+      "Uoksidishaji 15–70% · Maji 90~95℃ · Majani · maji 5~7g / 200ml · Mloweko wa kwanza sekunde 45"
+     ]
+    },
+    {
+     "h": "Chai nyeusi",
+     "p": [
+      "Imeoksidishwa kikamilifu. Rangi nyekundu na nguvu ya kubeba maziwa hutoka hapa.",
+      "Uoksidishaji 80–95% · Maji 95~100℃ · Majani · maji 3~5g / 200ml · Mloweko wa kwanza dakika 3"
+     ]
+    },
+    {
+     "h": "Chai nyeusi nzito · Pu-erh",
+     "p": [
+      "Muda si maisha ya rafu hapa; ni kiambato.",
+      "Uoksidishaji Imechachushwa baadaye · Maji 100℃ · Majani · maji 5g / 100ml · Mloweko wa kwanza sekunde 20"
+     ]
+    },
+    {
+     "h": "Chai nyeupe",
+     "p": [
+      "Nyauka na kausha — ndiyo yote, hivyo ubora wa jani huonekana bila kuguswa.",
+      "Uoksidishaji 5–10% · Maji 80~90℃ · Majani · maji 3~4g / 200ml · Mloweko wa kwanza dakika 2"
+     ]
+    },
+    {
+     "h": "Chai ya njano",
+     "p": [
+      "Hatua moja ya ziada — unjano uliofungwa — hutoa utamu laini zaidi wa familia sita za chai, na nadra zaidi kati yao.",
+      "Uoksidishaji 10–20% · Maji 80~85℃ · Majani · maji 3g / 200ml · Mloweko wa kwanza dakika 1 sekunde 30"
+     ]
+    },
+    {
+     "h": "Chai ya kila siku na ya mitishamba",
+     "p": [
+      "Nafaka, mizizi na matunda yaliyokaangwa au kukaushwa badala ya kichaka cha chai, na maua na majani yaliyolowekwa kama yalivyo — bila kafeini, daima karibu.",
+      "Uoksidishaji Hakuna · bila kafeini · Maji 90~100℃ · Majani · maji 3g / 200ml · Mloweko wa kwanza dakika 5"
+     ]
+    },
+    {
+     "h": "Masafa ya uoksidishaji ya takriban",
+     "p": "Uoksidishaji mara nyingi huelezwa kwa takriban kama chai ya kijani 0%, nyeupe 5-10%, njano 10-20%, oolong 10-70%, na nyeusi 80-100%. Hizi ni miongozo ya takriban inayobadilika kwa mtengenezaji na eneo, na chai nyeusi nzito huainishwa kwa uchachushaji wa baadaye wa vijidudu badala ya uoksidishaji. Ndani ya oolong, mitindo safi yenye harufu huoksidishwa kidogo ilhali Oriental Beauty huoksidishwa zaidi sana."
+    }
    ]
   },
   "cat": "basics",
@@ -9878,7 +10967,10 @@ window.TEAFaiCulture = [
    "fi": "Vihreästä teestä tummaan teehen jokainen aito tee alkaa saman teepensaan lehdestä. Tämä artikkeli selittää, kuinka hapettuminen ja valmistus jakavat ne kuuteen tyyppiin — ja miksi yrttihaudutukset eivät tiukasti ottaen ole teetä.",
    "km": "ពីតែបៃតងដល់តែខ្មៅងងឹត តែពិតគ្រប់ប្រភេទចាប់ផ្ដើមជាស្លឹកនៃដើមតែតែមួយ។ អត្ថបទនេះពន្យល់ពីរបៀបដែលការកត់សុី និងការកែច្នៃបែងចែកវាទៅជាប្រាំមួយប្រភេទ — និងហេតុអ្វីភេសជ្ជៈរុក្ខជាតិមិនមែនជាតែ និយាយឱ្យច្បាស់។",
    "mn": "Ногоон цайгаас бараан цай хүртэл жинхэнэ цай бүр нэг цайны ургамлын навчнаас эхэлдэг. Энэ өгүүлэлд исэлдэлт, боловсруулалт тэдгээрийг зургаан төрөлд хэрхэн хуваадгийг — мөн ургамлын хандуулалт яагаад хатуу утгаараа цай биш болохыг тайлбарлана.",
-   "my": "လက်ဖက်စိမ်းမှ လက်ဖက်မည်း (အမှောင်) အထိ စစ်မှန်သော လက်ဖက်တိုင်းသည် တူညီသော လက်ဖက်ပင်၏ အရွက်တစ်ရွက်အဖြစ် စတင်သည်။ ဤဆောင်းပါးတွင် အောက်ဆီဒေးရှင်းနှင့် ပြုပြင်ပုံတို့က ၎င်းတို့ကို အမျိုးအစား ခြောက်မျိုးအဖြစ် မည်သို့ ခွဲခြားသည်နှင့် ဆေးဖက်ဝင် နှပ်ရည်များသည် တင်းကျပ်စွာ ပြောရလျှင် လက်ဖက် မဟုတ်ကြောင်းကို ရှင်းပြထားသည်။"
+   "my": "လက်ဖက်စိမ်းမှ လက်ဖက်မည်း (အမှောင်) အထိ စစ်မှန်သော လက်ဖက်တိုင်းသည် တူညီသော လက်ဖက်ပင်၏ အရွက်တစ်ရွက်အဖြစ် စတင်သည်။ ဤဆောင်းပါးတွင် အောက်ဆီဒေးရှင်းနှင့် ပြုပြင်ပုံတို့က ၎င်းတို့ကို အမျိုးအစား ခြောက်မျိုးအဖြစ် မည်သို့ ခွဲခြားသည်နှင့် ဆေးဖက်ဝင် နှပ်ရည်များသည် တင်းကျပ်စွာ ပြောရလျှင် လက်ဖက် မဟုတ်ကြောင်းကို ရှင်းပြထားသည်။",
+   "he": "מתה ירוק ועד תה כהה, כל תה אמיתי מתחיל כעלה של אותו צמח תה. מאמר זה מסביר כיצד חמצון ועיבוד מחלקים אותם לשישה סוגים — ומדוע חליטות צמחים אינן, באופן קפדני, תה.",
+   "tl": "Mula green tea hanggang dark tea, bawat tunay na tsaa ay nagsisimula bilang dahon ng parehong halaman ng tsaa. Ipinaliliwanag ng artikulong ito kung paano sila hinahati ng oxidation at pagproseso sa anim na uri — at kung bakit ang mga herbal infusion ay hindi, sa mahigpit na salita, tsaa.",
+   "sw": "Kutoka chai ya kijani hadi chai nyeusi nzito, kila chai halisi huanza kama jani la mmea uleule wa chai. Makala hii inaeleza jinsi uoksidishaji na usindikaji huvigawanya kuwa aina sita — na kwa nini vinywaji vya mitishamba si, kwa usahihi, chai."
   },
   "title": {
    "ar": "أنواع الشاي الستة — ورقة واحدة وشايات كثيرة",
@@ -9909,7 +11001,10 @@ window.TEAFaiCulture = [
    "fi": "Kuusi teetyyppiä — yksi lehti, monta teetä",
    "km": "តែប្រាំមួយប្រភេទ — ស្លឹកមួយ តែជាច្រើន",
    "mn": "Цайны зургаан төрөл — нэг навч, олон цай",
-   "my": "လက်ဖက် အမျိုးအစား ခြောက်မျိုး — အရွက်တစ်ရွက်၊ လက်ဖက်များစွာ"
+   "my": "လက်ဖက် အမျိုးအစား ခြောက်မျိုး — အရွက်တစ်ရွက်၊ လက်ဖက်များစွာ",
+   "he": "ששת סוגי התה — עלה אחד, תה רבים",
+   "tl": "Ang Anim na Uri ng Tsaa — Isang Dahon, Maraming Tsaa",
+   "sw": "Aina Sita za Chai — Jani Moja, Chai Nyingi"
   }
  },
  {
@@ -10483,6 +11578,72 @@ window.TEAFaiCulture = [
      "h": "လက်ဖက်ရွက် မည်မျှရှိသနည်း",
      "p": "အရွက် ပမာဏသည် အပူချိန်နှင့် အချိန်ကဲ့သို့ပင် အရေးကြီးသည်။ အများအားဖြင့် အခြေခံမှာ ရေ ၂၀၀ မီလီလီတာလျှင် ၂-၃ ဂရမ် ဖြစ်သည်။ လက်ဖက်အိတ်တစ်အိတ်သည် ၂ ဂရမ်ခန့် ဖြစ်သည်။ တိုတောင်းပြီး ထပ်ခါထပ်ခါ ဂုန်းဖူး နှပ်ရည်များအတွက် အရွက်သည် ရေ ၁၀၀ မီလီလီတာလျှင် ၅ ဂရမ်ခန့်အထိ တက်နိုင်သည်။ လက်ဖက်တစ်မျိုး အားနည်းသည်ဟု ခံစားရပါက အရွက် အနည်းငယ် ပိုထည့်ခြင်းက ပိုကြာကြာ နှပ်ခြင်းထက် အပို ခါးသက်မှု ပိုနည်းစွာဖြင့် ၎င်းကို နက်ရှိုင်းစေလေ့ရှိသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מדוע הטמפרטורה משנה את הטעם",
+     "p": "ככל שהמים חמים יותר, כך התרכובות שבעלים מתמוססות מהר יותר ובאופן מלא יותר. במיוחד המרכיבים המרים והעפיצים יוצאים בקלות במים חמים מאוד, ולכן מזיגת מים רותחים על תה העשוי מעלים צעירים מביאה את המרירות קדימה לפני המתיקות והאומאמי. למים קרים מדי יש את הבעיה ההפוכה: הניחוח והטעם נשארים כלואים והכוס טעמה שטוח."
+    },
+    {
+     "h": "טמפרטורות מומלצות לפי סוג התה",
+     "p": "תה ירוק העשוי מעלים צעירים חולטים בדרך כלל ב־70–80°C, ותה ירוק משובח יותר דורש לעיתים מים קרים אף יותר. תה לבן ותה צהוב מתאימים ל־80–90°C, ואילו אולונג נפתח הכי טוב במים חמים של כ־90°C ומעלה. לתה שחור ולתה כהה יש עלים קשיחים ומחומצנים יותר, והם זקוקים למים ב־95–100°C, מיד לאחר הרתיחה, כדי להגיע לטעמם הטוב ביותר."
+    },
+    {
+     "h": "קירור מים בעזרת כד",
+     "p": "מזיגת מים שזה עתה רתחו לכד קירור או לכלי ריק מורידה את טמפרטורתם בכעשר מעלות בכל העברה. בלי מדחום, אפשר לכוון לפי מספר ההעברות או פשוט לתת למים לעמוד זמן קצר בלי מכסה. בתה ירוק, הסדר הבטוח הוא לקרר קודם את המים, ורק אז למזוג אותם על העלים."
+    },
+    {
+     "h": "הכלל לגבי זמן החליטה",
+     "p": "התחילו בקצר — כל תה נעשה מר וחריף אם הוא נחליט זמן רב מדי. בתה שחולטים כמה פעמים, כל חליטה ממצה פחות מקודמתה, ולכן האריכו מעט את הזמן בכל סבב, בכעשר עד עשרים שניות. אם כוס טעמה חזק מדי, קצרו את הזמן; אם היא חלשה מדי, האריכו אותו, וכך תמצאו את התקן שלכם."
+    },
+    {
+     "h": "כמה עלים",
+     "p": "כמות העלים חשובה לא פחות מהטמפרטורה ומהזמן. בסיס מקובל הוא 2-3 גרם ל־200 מ\"ל מים; שקית תה אחת היא כ־2 גרם. לחליטות גונגפו קצרות וחוזרות, כמות העלים יכולה לעלות לכ־5 גרם ל־100 מ\"ל. אם תה טעמו חלש, הוספת מעט יותר עלים מעמיקה אותו לרוב עם פחות מרירות נוספת מאשר הארכת החליטה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Bakit binabago ng temperatura ang lasa",
+     "p": "Habang mas mainit ang tubig, mas mabilis at mas ganap na natutunaw ang mga sangkap sa dahon. Lalo na ang mapapait at mapaklang sangkap ay madaling lumalabas sa napakainit na tubig, kaya kapag binuhusan ng kumukulong tubig ang tsaa mula sa murang dahon, nauuna ang pait bago ang tamis at umami. Kabaligtaran naman ang problema sa sobrang lamig na tubig: nakakulong ang bango at lasa, at nagiging matabang ang tasa."
+    },
+    {
+     "h": "Inirerekomendang temperatura ayon sa uri ng tsaa",
+     "p": "Ang green tea na gawa sa murang dahon ay karaniwang tinitimpla sa 70–80°C, at ang mas pinong green tea ay madalas nangangailangan ng mas malamig pang tubig. Ang white at yellow tea ay bagay sa 80–90°C, habang ang oolong ay pinakamahusay na bumubuka sa mainit na tubig na nasa 90°C pataas. Ang black at dark tea ay may mas matigas at mas oxidized na dahon at nangangailangan ng tubig na 95–100°C, katatapos lang kumulo, upang lumabas ang pinakamahusay nilang lasa."
+    },
+    {
+     "h": "Pagpapalamig ng tubig gamit ang pitsel",
+     "p": "Ang pagbuhos ng bagong kulong tubig sa cooling pitcher o walang lamang sisidlan ay nagpapababa ng temperatura nito nang humigit-kumulang sampung digri sa bawat salin. Kung walang thermometer, maaari mong ayusin ito sa bilang ng pagsasalin o hayaang nakabukas ang takip nang maikling panahon. Para sa green tea, ang ligtas na pagkakasunod ay palamigin muna ang tubig, saka ibuhos ito sa mga dahon."
+    },
+    {
+     "h": "Ang tuntunin sa oras ng pagbababad",
+     "p": "Magsimula nang maikli — anumang tsaa ay nagiging mapait at magaspang kung masyadong matagal ibabad. Sa mga tsaang ilang ulit tinitimpla, bawat timpla ay mas kaunti ang nakukuha kaysa nauna, kaya pahabain nang kaunti ang oras sa bawat round, nang mga sampu hanggang dalawampung segundo. Kung masyadong matapang ang tasa, paikliin ang oras; kung masyadong matabang, pahabain ito, at makikita mo ang sarili mong pamantayan."
+    },
+    {
+     "h": "Gaano karaming dahon",
+     "p": "Kasinghalaga ng temperatura at oras ang dami ng dahon. Karaniwang batayan ang 2-3 g bawat 200 ml ng tubig; ang isang tea bag ay humigit-kumulang 2 g. Para sa maikli at paulit-ulit na gongfu na pagtitimpla, maaaring umabot ang dahon sa mga 5 g bawat 100 ml. Kung matabang ang tsaa, ang pagdagdag ng kaunting dahon ay madalas nagpapalalim nito nang may mas kaunting dagdag na pait kaysa pagpapahaba ng pagbababad."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kwa nini joto hubadili ladha",
+     "p": "Kadiri maji yanavyokuwa na joto zaidi, ndivyo viambato vilivyomo majanini vinavyoyeyuka haraka na kwa ukamilifu zaidi. Hasa viambato vya uchungu na ukakasi hutoka kwa urahisi katika maji yenye joto sana, kwa hiyo kumwaga maji yanayochemka juu ya chai iliyotengenezwa kwa majani machanga huuleta uchungu mbele kabla ya utamu na ladha ya umami. Maji yaliyo baridi kupita kiasi yana tatizo lililo kinyume chake: harufu na ladha hubaki zimefungwa ndani na kikombe huwa na ladha isiyokolea."
+    },
+    {
+     "h": "Joto linalopendekezwa kwa kila aina ya chai",
+     "p": "Chai za kijani zilizotengenezwa kwa majani machanga kwa kawaida hutengenezwa kwa joto la 70–80°C, na chai za kijani bora zaidi mara nyingi huhitaji maji baridi zaidi. Chai nyeupe na za manjano hufaa kwa 80–90°C, ilhali oolong hufunguka vizuri zaidi katika maji yenye joto la takriban 90°C na zaidi. Chai nyeusi na chai nyeusi iliyokolea zina majani magumu zaidi na yaliyooksidishwa zaidi, na zinahitaji maji ya 95–100°C, yaliyo karibu kuchemka, ili ziwe na ladha bora zaidi."
+    },
+    {
+     "h": "Kupoza maji kwa birika",
+     "p": "Kumimina maji yaliyochemka hivi karibuni katika birika la kupozea au chombo kitupu hupunguza joto lake kwa takriban nyuzi kumi kila uhamishaji. Bila kipimajoto, unaweza kurekebisha kwa idadi ya uhamishaji au kuacha tu maji yakae kwa muda mfupi bila kifuniko. Kwa chai ya kijani, utaratibu salama ni kupoza maji kwanza, kisha kuyamwaga juu ya majani."
+    },
+    {
+     "h": "Kanuni ya muda wa kuloweka",
+     "p": "Anza kwa muda mfupi — chai yoyote huwa chungu na kali ikilowekwa kwa muda mrefu mno. Kwa chai zinazotengenezwa mara kadhaa, kila ulowekaji hutoa kidogo kuliko uliotangulia, kwa hiyo ongeza muda kidogo kila mzunguko, kwa takriban sekunde kumi hadi ishirini. Ikiwa kikombe kina ladha kali mno, punguza muda; ikiwa ni dhaifu mno, uongeze, na utapata kiwango chako mwenyewe."
+    },
+    {
+     "h": "Kiasi gani cha majani",
+     "p": "Kiasi cha majani ni muhimu kama joto na muda. Kiwango cha kawaida ni gramu 2-3 kwa mililita 200 za maji; mfuko mmoja wa chai ni takriban gramu 2. Kwa ulowekaji mfupi unaorudiwa wa gongfu, majani yanaweza kufikia takriban gramu 5 kwa mililita 100. Ikiwa chai ina ladha dhaifu, kuongeza majani kidogo mara nyingi huikoleza kwa uchungu mdogo wa ziada kuliko kuloweka kwa muda mrefu zaidi."
+    }
    ]
   },
   "cat": "basics",
@@ -10519,7 +11680,10 @@ window.TEAFaiCulture = [
    "fi": "Sama tee voi maistua täysin erilaiselta veden lämpötilasta ja haudutusajasta riippuen. Tämä opas kattaa suositellut lämpötilat teetyypeittäin, miksi liian kuuma vesi tekee teestä kitkerää, kuinka jäähdyttää vettä jäähdytyskannulla ja kuinka pidentää jokaista uudelleenhaudutusta.",
    "km": "តែដូចគ្នាអាចមានរសជាតិខុសគ្នាទាំងស្រុងអាស្រ័យលើសីតុណ្ហភាពទឹក និងពេលត្រាំ។ មគ្គុទ្ទេសក៍នេះគ្របដណ្ដប់សីតុណ្ហភាពណែនាំតាមប្រភេទតែ ហេតុអ្វីទឹកក្ដៅពេកធ្វើឱ្យតែល្វីង របៀបធ្វើឱ្យទឹកត្រជាក់ដោយកែវធ្វើត្រជាក់ និងរបៀបពន្យារការត្រាំម្ដងទៀតនីមួយៗ។",
    "mn": "Нэг цай усны халуун, хандуулах хугацаанаас хамааран эрс өөр амттай байж болно. Энэ гарын авлага цайны төрлөөр зөвлөдөг халуун, хэт халуун ус яагаад цайг гашуун болгодог, хөргөх домбоор усыг хэрхэн хөргөх, дахин хандуулалт бүрийг хэрхэн уртасгахыг хамарна.",
-   "my": "တူညီသော လက်ဖက်သည် ရေအပူချိန်နှင့် နှပ်ချိန်ပေါ် မူတည်၍ လုံးဝ ကွဲပြားသော အရသာ ရှိနိုင်သည်။ ဤလမ်းညွှန်တွင် လက်ဖက်အမျိုးအစားအလိုက် အကြံပြုထားသော အပူချိန်များ၊ အလွန်ပူသော ရေသည် လက်ဖက်ရည်ကို အဘယ်ကြောင့် ခါးသက်စေသည်၊ အအေးခံကရားဖြင့် ရေကို မည်သို့ အေးစေရမည်နှင့် ပြန်နှပ်တိုင်းကို မည်သို့ ရှည်စေရမည်တို့ကို ဖော်ပြထားသည်။"
+   "my": "တူညီသော လက်ဖက်သည် ရေအပူချိန်နှင့် နှပ်ချိန်ပေါ် မူတည်၍ လုံးဝ ကွဲပြားသော အရသာ ရှိနိုင်သည်။ ဤလမ်းညွှန်တွင် လက်ဖက်အမျိုးအစားအလိုက် အကြံပြုထားသော အပူချိန်များ၊ အလွန်ပူသော ရေသည် လက်ဖက်ရည်ကို အဘယ်ကြောင့် ခါးသက်စေသည်၊ အအေးခံကရားဖြင့် ရေကို မည်သို့ အေးစေရမည်နှင့် ပြန်နှပ်တိုင်းကို မည်သို့ ရှည်စေရမည်တို့ကို ဖော်ပြထားသည်။",
+   "he": "אותו תה יכול להיות בעל טעם שונה לחלוטין בהתאם לטמפרטורת המים ולזמן החליטה. מדריך זה עוסק בטמפרטורות המומלצות לפי סוג התה, מדוע מים חמים מדי הופכים את התה למר, כיצד מקררים מים בעזרת כד קירור, וכיצד מאריכים כל חליטה חוזרת.",
+   "tl": "Maaaring lubos na mag-iba ang lasa ng iisang tsaa depende sa temperatura ng tubig at oras ng pagbababad. Saklaw ng gabay na ito ang inirerekomendang temperatura ayon sa uri ng tsaa, kung bakit nagiging mapait ang tsaa sa sobrang init na tubig, kung paano palamigin ang tubig gamit ang cooling pitcher, at kung paano pahabain ang bawat muling pagbababad.",
+   "sw": "Chai ile ile inaweza kuwa na ladha tofauti kabisa kulingana na joto la maji na muda wa kuloweka. Mwongozo huu unaeleza joto linalopendekezwa kwa kila aina ya chai, kwa nini maji yenye joto kupita kiasi huifanya chai kuwa chungu, jinsi ya kupoza maji kwa birika la kupozea, na jinsi ya kuongeza muda wa kila ulowekaji unaofuata."
   },
   "title": {
    "ar": "درجة حرارة الماء ووقت النقع — الأساسيات",
@@ -10550,7 +11714,10 @@ window.TEAFaiCulture = [
    "fi": "Veden lämpötila ja haudutusaika — perusteet",
    "km": "សីតុណ្ហភាពទឹក និងពេលត្រាំ — មូលដ្ឋាន",
    "mn": "Усны халуун, хандуулах хугацаа — үндэс",
-   "my": "ရေအပူချိန်နှင့် နှပ်ချိန် — အခြေခံများ"
+   "my": "ရေအပူချိန်နှင့် နှပ်ချိန် — အခြေခံများ",
+   "he": "טמפרטורת המים וזמן החליטה — היסודות",
+   "tl": "Temperatura ng Tubig at Oras ng Pagbababad — Ang mga Batayan",
+   "sw": "Joto la Maji na Muda wa Kuloweka — Misingi"
   }
  },
  {
@@ -11240,6 +12407,84 @@ window.TEAFaiCulture = [
      "h": "ကိန်းဂဏန်းများဖြင့် ကဖိန်း",
      "p": "ကဖိန်းသည် လက်ဖက်နှင့် ဖျော်ပုံအလိုက် ကျယ်ကျယ်ပြန့်ပြန့် ကွာခြားသော်လည်း အများအားဖြင့် ကိုးကားသော အပိုင်းအခြားများမှာ လက်ဖက်နက် ၂၄၀ မီလီလီတာ ခွက်တစ်ခွက်အတွက် ၄၀-၇၀ မီလီဂရမ်ခန့်၊ လက်ဖက်စိမ်းအတွက် ၂၀-၄၅ မီလီဂရမ်နှင့် ကော်ဖီအတွက် ၈၀-၁၂၀ မီလီဂရမ် တို့ ဖြစ်သည်။ မတ်ချာသည် အရွက်တစ်ရွက်လုံးကို စားသုံးသောကြောင့် ခွက်တစ်ခွက်လျှင် ၆၀-၇၀ မီလီဂရမ်ခန့်အထိ ရောက်နိုင်သည်။ ဖျော်ပုံနှင့် တစ်ဦးချင်း တုံ့ပြန်မှု ကွာခြားသဖြင့် ၎င်းတို့ကို အကြွင်းမဲ့တန်ဖိုးများအဖြစ် မဟုတ်ဘဲ အတော်အတန် နှိုင်းယှဉ်မှုများအဖြစ် သတ်မှတ်ပါ။"
     }
+   ],
+   "he": [
+    {
+     "h": "כן, בתה יש קפאין",
+     "p": "בתה אכן יש קפאין, אם כי בכוס תה יש בדרך כלל פחות מאשר בכוס קפה. הכמות משתנה מאוד בהתאם לתה ולאופן החליטה — כוס חלוטה בחוזקה וכוס חלוטה בעדינות יכולות להיות שונות מאוד זו מזו. לכן 'בתה אין קפאין' אינו מדויק; 'לרוב עדין יותר מקפה' קרוב יותר לאמת."
+    },
+    {
+     "h": "התיאנין עושה את ההבדל",
+     "p": "התה מכיל גם חומצת אמינו הנקראת תיאנין, המרככת את ההשפעה הממריצה של הקפאין. לכן אנשים רבים מרגישים מרוכזים ברוגע לאחר תה, ולא מטולטלים בחדות כמו לאחר קפה. התיאנין הוא גם מקור לטעם האומאמי המלוח־עמוק, ולכן תהים עשירים בתיאנין — כמו תה ירוק משובח שגודל בצל — נוטים להיות גם בעלי טעם עמוק יותר."
+    },
+    {
+     "h": "באילו תהים יש יותר קפאין",
+     "p": "הקפאין נוטה להיות גבוה יותר בניצנים צעירים ובעלים צעירים, ולכן תהים עשירים בניצנים ומאצ'ה, הנצרכת כאבקת עלה שלם, מספקים יחסית יותר ממנו. תהים העשויים מגבעולים או מעלים גסים, ותהים קלויים, נוטים להכיל פחות. אותו תה גם משחרר יותר קפאין כאשר חולטים אותו זמן רב יותר במים חמים יותר."
+    },
+    {
+     "h": "בחירות טובות לערב",
+     "p": "אם אתם רגישים לקפאין, הוג'יצ'ה — קלוי ודל יותר בקפאין — הוא בחירה טובה לערב מבין התהים האמיתיים. תה שעורה, רויבוס, קמומיל וחליטות צמחים אחרות אינם מכילים קפאין כלל והם בחירה קלה ללילה. אם בכל זאת אתם רוצים תה אמיתי, חלטו אותו בעדינות ובכמות קטנה, והשאירו כמה שעות לפני השינה."
+    },
+    {
+     "h": "המיתוס על החליטה הראשונה",
+     "p": "הטענה שזריקת החליטה הראשונה מסירה את רוב הקפאין היא הגזמה. הקפאין אינו נשטף בשטיפה אחת; הוא ממשיך להתמוסס לאורך חליטות רבות. שטיפת העלים נועדה בעיקר להסיר אבק ולהעיר את העלים — לא דרך אמינה להוציא את הקפאין מהתה."
+    },
+    {
+     "h": "קפאין במספרים",
+     "p": "הקפאין משתנה מאוד לפי התה והחליטה, אך הטווחים המצוטטים בדרך כלל הם כ־40-70 מ\"ג לכוס תה שחור של 240 מ\"ל, 20-45 מ\"ג לתה ירוק, ו־80-120 מ\"ג לקפה. מאצ'ה יכולה להגיע לכ־60-70 מ\"ג לקערה משום שכל העלה נצרך. התייחסו למספרים אלה כהשוואות יחסיות, לא כערכים מוחלטים, שכן החליטה והתגובה האישית משתנות."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Oo, may caffeine ang tsaa",
+     "p": "May caffeine nga ang tsaa, bagaman karaniwang mas kaunti ang isang tasa ng tsaa kaysa isang tasa ng kape. Malaki ang pagkakaiba ng dami depende sa tsaa at paraan ng pagtitimpla — malaki ang maaaring ipagkaiba ng matapang na timpla at mahinang timpla. Kaya hindi tumpak ang 'walang caffeine ang tsaa'; mas malapit sa katotohanan ang 'madalas mas banayad kaysa kape'."
+    },
+    {
+     "h": "Ang theanine ang gumagawa ng pagkakaiba",
+     "p": "Mayroon ding amino acid ang tsaa na tinatawag na theanine, na nagpapahina sa nakapagpapasiglang epekto ng caffeine. Kaya maraming tao ang nakakaramdam ng mahinahong pagtuon pagkatapos uminom ng tsaa, sa halip na matinding pagkaalog gaya ng sa kape. Pinagmumulan din ang theanine ng malinamnam na umami, kaya ang mga tsaang mayaman sa theanine — tulad ng pinong shade-grown na green tea — ay karaniwang mas malalim din ang lasa."
+    },
+    {
+     "h": "Aling mga tsaa ang may mas maraming caffeine",
+     "p": "Karaniwang mas mataas ang caffeine sa murang usbong at murang dahon, kaya ang mga tsaang maraming usbong at ang matcha, na kinokonsumo bilang pulbos ng buong dahon, ay nagbibigay ng medyo mas marami nito. Ang mga tsaang gawa sa tangkay o magaspang na dahon, at ang mga inihaw na tsaa, ay karaniwang mas kaunti. Mas maraming caffeine din ang inilalabas ng iisang tsaa kapag mas matagal ibabad sa mas mainit na tubig."
+    },
+    {
+     "h": "Magagandang pagpipilian sa gabi",
+     "p": "Kung sensitibo ka sa caffeine, ang hojicha — inihaw at mas mababa ang caffeine — ay magandang pagpipilian sa gabi sa mga tunay na tsaa. Ang barley tea, rooibos, chamomile, at iba pang herbal infusion ay walang caffeine at madaling pagpipilian sa gabi. Kung gusto mo pa rin ng tunay na tsaa, timplahin itong mahina at kaunti, at maglaan ng ilang oras bago matulog."
+    },
+    {
+     "h": "Ang mito ng unang timpla",
+     "p": "Pagmamalabis ang pahayag na ang pagtatapon ng unang timpla ay nag-aalis ng karamihan sa caffeine. Hindi nahuhugasan ang caffeine sa isang banlaw lamang; patuloy itong natutunaw sa maraming timpla. Ang pagbanlaw sa mga dahon ay pangunahin para hugasan ang alikabok at gisingin ang mga dahon — hindi ito maaasahang paraan upang alisin ang caffeine sa iyong tsaa."
+    },
+    {
+     "h": "Caffeine sa mga bilang",
+     "p": "Malaki ang pagkakaiba ng caffeine ayon sa tsaa at pagtitimpla, ngunit karaniwang binabanggit na saklaw ang mga 40-70 mg para sa 240 ml na tasa ng black tea, 20-45 mg para sa green tea, at 80-120 mg para sa kape. Maaaring umabot ang matcha sa humigit-kumulang 60-70 mg bawat mangkok dahil buong dahon ang kinokonsumo. Ituring ang mga ito bilang relatibong paghahambing, hindi absolutong halaga, dahil nag-iiba ang pagtitimpla at indibidwal na reaksyon."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Ndiyo, chai ina kafeini",
+     "p": "Chai ina kafeini, ingawa kikombe cha chai kwa ujumla kina kidogo kuliko kikombe cha kahawa. Kiasi hutofautiana sana kulingana na chai na jinsi inavyotengenezwa — kikombe kilichotengenezwa kwa nguvu na kilichotengenezwa kwa upole vinaweza kutofautiana sana. Kwa hiyo kusema 'chai haina kafeini' si sahihi; 'mara nyingi ni laini kuliko kahawa' kunakaribia ukweli zaidi."
+    },
+    {
+     "h": "Theanine huleta tofauti",
+     "p": "Chai pia ina asidi amino inayoitwa theanine, ambayo hulainisha athari ya kuchochea ya kafeini. Ndiyo sababu watu wengi hujihisi wakiwa watulivu na wenye umakini baada ya chai badala ya kushtushwa vikali kama kwa kahawa. Theanine pia ni chanzo cha ladha tamu ya umami, kwa hiyo chai zenye theanine nyingi — kama chai bora za kijani zilizokuzwa kivulini — huwa na ladha nzito zaidi pia."
+    },
+    {
+     "h": "Chai zipi zina kafeini zaidi",
+     "p": "Kafeini huwa nyingi zaidi katika machipukizi machanga na majani machanga, kwa hiyo chai zenye machipukizi mengi na matcha, ambayo hutumiwa kama unga wa jani zima, hutoa kafeini nyingi kiasi. Chai zilizotengenezwa kwa mashina au majani mabaya, na chai zilizookwa, huwa na kidogo. Chai ile ile pia hutoa kafeini zaidi ikilowekwa kwa muda mrefu katika maji yenye joto zaidi."
+    },
+    {
+     "h": "Chaguo nzuri za jioni",
+     "p": "Ikiwa unaathiriwa na kafeini, hojicha — iliyookwa, na yenye kafeini kidogo — ni chaguo zuri la jioni miongoni mwa chai halisi. Chai ya shayiri, rooibos, chamomile, na vinywaji vingine vya mimea havina kafeini kabisa na ni chaguo rahisi usiku. Ikiwa bado unataka chai halisi, itengeneze ikiwa nyepesi na kidogo, na acha saa chache kabla ya kulala."
+    },
+    {
+     "h": "Hadithi ya ulowekaji wa kwanza",
+     "p": "Dai kwamba kumwaga ulowekaji wa kwanza huondoa kafeini nyingi ni kupita kiasi. Kafeini haitoki kwa suuza moja; huendelea kuyeyuka katika ulowekaji mwingi. Kusuza majani hasa ni kuosha vumbi na kuyaamsha majani — si njia ya kuaminika ya kuondoa kafeini katika chai yako."
+    },
+    {
+     "h": "Kafeini kwa namba",
+     "p": "Kafeini hutofautiana sana kulingana na chai na utengenezaji, lakini viwango vinavyotajwa mara nyingi ni takriban miligramu 40-70 kwa kikombe cha mililita 240 cha chai nyeusi, miligramu 20-45 kwa chai ya kijani, na miligramu 80-120 kwa kahawa. Matcha inaweza kufikia takriban miligramu 60-70 kwa bakuli kwa sababu jani zima hutumiwa. Vichukulie hivi kama ulinganisho wa uwiano, si viwango kamili, kwa kuwa utengenezaji na mwitikio wa mtu binafsi hutofautiana."
+    }
    ]
   },
   "cat": "basics",
@@ -11278,7 +12523,10 @@ window.TEAFaiCulture = [
    "fi": "Tee sisältää myös kofeiinia, mutta yleensä vähemmän kuin kahvi, ja aminohappo teaniini pehmentää sen vaikutusta. Tämä artikkeli selittää, missä teissä on enemmän kofeiinia, mitä juoda illalla ja totuuden ensimmäisestä haudutuksesta.",
    "km": "តែក៏មានកាហ្វេអ៊ីនដែរ ប៉ុន្តែជាធម្មតាតិចជាងកាហ្វេ ហើយអាស៊ីតអាមីណូធីអានីនធ្វើឱ្យឥទ្ធិពលរបស់វាស្រាល។ អត្ថបទនេះពន្យល់ថាតែណាមានកាហ្វេអ៊ីនច្រើនជាង អ្វីដែលត្រូវផឹកនៅពេលល្ងាច និងការពិតអំពីការចាក់លើកដំបូង។",
    "mn": "Цайнд ч кофеин байдаг ч ихэвчлэн кофегоос бага бөгөөд амин хүчил теанин түүний нөлөөг зөөлрүүлдэг. Энэ өгүүлэлд ямар цай илүү кофеинтой, орой юу уух, эхний хандуулалтын тухай үнэнийг тайлбарлана.",
-   "my": "လက်ဖက်ရည်တွင်လည်း ကဖိန်း ပါဝင်သော်လည်း ပုံမှန်အားဖြင့် ကော်ဖီထက် ပိုနည်းပြီး အမိုင်နိုအက်ဆစ် သီယာနင်က ၎င်း၏ သက်ရောက်မှုကို နူးညံ့စေသည်။ ဤဆောင်းပါးတွင် မည်သည့် လက်ဖက်များတွင် ကဖိန်း ပိုများသည်၊ ညနေခင်းတွင် မည်သည်ကို သောက်ရမည်နှင့် ပထမ နှပ်ရည်အကြောင်း အမှန်တရားကို ရှင်းပြထားသည်။"
+   "my": "လက်ဖက်ရည်တွင်လည်း ကဖိန်း ပါဝင်သော်လည်း ပုံမှန်အားဖြင့် ကော်ဖီထက် ပိုနည်းပြီး အမိုင်နိုအက်ဆစ် သီယာနင်က ၎င်း၏ သက်ရောက်မှုကို နူးညံ့စေသည်။ ဤဆောင်းပါးတွင် မည်သည့် လက်ဖက်များတွင် ကဖိန်း ပိုများသည်၊ ညနေခင်းတွင် မည်သည်ကို သောက်ရမည်နှင့် ပထမ နှပ်ရည်အကြောင်း အမှန်တရားကို ရှင်းပြထားသည်။",
+   "he": "גם בתה יש קפאין, אך בדרך כלל פחות מאשר בקפה, וחומצת האמינו תיאנין מרככת את השפעתו. מאמר זה מסביר אילו תהים מכילים יותר קפאין, מה כדאי לשתות בערב, ואת האמת על החליטה הראשונה.",
+   "tl": "May caffeine din ang tsaa, ngunit karaniwang mas kaunti kaysa kape, at pinahihina ng amino acid na theanine ang epekto nito. Ipinapaliwanag ng artikulong ito kung aling mga tsaa ang may mas maraming caffeine, ano ang mainam inumin sa gabi, at ang katotohanan tungkol sa unang timpla.",
+   "sw": "Chai pia ina kafeini, lakini kwa kawaida kidogo kuliko kahawa, na asidi amino theanine hulainisha athari yake. Makala hii inaeleza chai zipi zina kafeini zaidi, cha kunywa jioni, na ukweli kuhusu ulowekaji wa kwanza."
   },
   "title": {
    "ar": "الكافيين والثيانين — يقظة الشاي الهادئة",
@@ -11309,7 +12557,10 @@ window.TEAFaiCulture = [
    "fi": "Kofeiini ja teaniini — teen rauhallinen valppaus",
    "km": "កាហ្វេអ៊ីន និងធីអានីន — ភាពប្រុងប្រយ័ត្នស្ងប់របស់តែ",
    "mn": "Кофеин, теанин — цайны тайван сэргэг байдал",
-   "my": "ကဖိန်းနှင့် သီယာနင် — လက်ဖက်ရည်၏ ငြိမ်သက်သော နိုးကြားမှု"
+   "my": "ကဖိန်းနှင့် သီယာနင် — လက်ဖက်ရည်၏ ငြိမ်သက်သော နိုးကြားမှု",
+   "he": "קפאין ותיאנין — הערנות הרגועה של התה",
+   "tl": "Caffeine at Theanine — Ang Mahinahong Pagiging Alerto ng Tsaa",
+   "sw": "Kafeini na Theanine — Umakini Mtulivu wa Chai"
   }
  },
  {
@@ -11883,6 +13134,72 @@ window.TEAFaiCulture = [
      "h": "စိုထိုင်းဆနှင့် အပူချိန် ခံစားချက်",
      "p": "လက်ဖက်သည် ခြောက်သွေ့သော အခြေအနေများတွင် အကောင်းဆုံး ထိန်းထားနိုင်ပြီး စိုထိုင်းဆ ၅၀% အောက်ခန့် ဖြစ်ကာ ဖွင့်ထားသော လက်ဖက်စိမ်း သို့မဟုတ် မတ်ချာကို တစ်လ သို့မဟုတ် နှစ်လအတွင်း ကုန်ဆုံးစေရန် အကောင်းဆုံးဖြစ်သည်။ မတ်ချာကို ဖွင့်ပြီးနောက် မကြာခဏ ရေခဲသေတ္တာထဲတွင် ထားသော်လည်း ငွေ့ရည်ဖွဲ့ခြင်းကို ရှောင်ရှားရန် မဖွင့်မီ သံဘူးကို အခန်းအပူချိန်သို့ ရောက်စေပါ။ ပူအာကဲ့သို့ အသက်ကြီးစေရန် ရည်ရွယ်ထားသော လက်ဖက်များကို လေစီးဆင်းမှုကို လုံးဝ မတံဆိပ်ခတ်ဘဲ အနံ့များမှ ဝေးဝေး သိုလှောင်ထားသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "חמישה דברים שהתה אינו אוהב",
+     "p": "אור מקהה את צבע התה וניחוחו, ולחות מזמינה עובש וטעמי לוואי. מגע עם אוויר ממשיך את החמצון וגונב את הניחוח הטרי, ואילו עלים יבשים סופגים ריחות סביבתיים בקלות כזו שאחסון תה ליד תבלינים או קפה יפגע בו. גם טמפרטורות גבוהות גורמות לניחוח לדעוך מהר יותר."
+    },
+    {
+     "h": "מיכל ומקום — היסודות",
+     "p": "כלל האצבע הוא מיכל אטום ואטום לאור, הנשמר במקום קריר ויבש. חלוקת התה למיכלים קטנים פירושה שהמלאי העיקרי נפתח לעיתים רחוקות יותר, ולכן הוא נשאר ריחני זמן רב יותר. במטבחים הטמפרטורה והלחות משתנות והם מלאים בריחות מזון, ולכן ארון בחדר אחר הוא בית טוב יותר לתה שלכם."
+    },
+    {
+     "h": "אם מקררים, היזהרו",
+     "p": "תה ירוק ואולונג עדין שומרים על טריותם זמן רב יותר במקרר, כל עוד האטימה באמת אטומה לאוויר. אבל אם פותחים תה קר מיד, לחות מהאוויר מתעבה על העלים, ולכן תנו למיכל לחזור לטמפרטורת החדר לפני פתיחתו. לאחר הפתיחה, הימנעו מהעברת התה הלוך ושוב בין המקרר למדף — שמרו אותו בקירור וסיימו אותו במהירות סבירה."
+    },
+    {
+     "h": "כמה זמן כל סוג נשמר",
+     "p": "תה ירוק משתנה במהירות, ולכן מוטב לסיימו בתוך כמה חודשים מהפתיחה; תה שחור עמיד יותר ונשמר היטב שנה או שנתיים. אולונג קלוי יותר נשמר זמן רב יותר מאולונג ירוק יותר. תה כהה כמו פו־אר הוא היוצא מן הכלל: נהנים ממנו בשל האופן שבו הוא משתנה לאורך השנים בטמפרטורת החדר עם מעט זרימת אוויר, ולכן אוורור חשוב יותר מאטימה הרמטית."
+    },
+    {
+     "h": "תחושת לחות וטמפרטורה",
+     "p": "התה נשמר הכי טוב בתנאים יבשים, בערך מתחת ל־50% לחות, ותה ירוק או מאצ'ה שנפתחו מוטב לסיים בתוך חודש או חודשיים. מאצ'ה מקררים לעיתים קרובות לאחר הפתיחה, אך תנו לקופסה להגיע לטמפרטורת החדר לפני הפתיחה כדי למנוע התעבות. תהים המיועדים ליישון, כמו פו־אר, מאחסנים הרחק מריחות בלי לחסום לגמרי את זרימת האוויר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Limang bagay na ayaw ng tsaa",
+     "p": "Pinapapusyaw ng liwanag ang kulay at bango ng tsaa, at ang halumigmig ay nag-aanyaya ng amag at hindi magandang lasa. Ang pagkakadikit sa hangin ay nagpapatuloy sa oxidation at nagnanakaw ng sariwang amoy, habang ang tuyong dahon ay madaling sumipsip ng nakapaligid na amoy kaya ang pag-imbak ng tsaa katabi ng mga pampalasa o kape ay makasisira rito. Pinabibilis din ng mataas na temperatura ang pagkawala ng bango."
+    },
+    {
+     "h": "Lalagyan at lugar — ang mga batayan",
+     "p": "Ang pangkalahatang tuntunin ay lalagyang hindi natatagusan ng liwanag at hindi pinapasukan ng hangin, na iniimbak sa malamig at tuyong lugar. Ang paghahati ng tsaa sa maliliit na lalagyan ay nangangahulugang mas madalang buksan ang pangunahing stock, kaya mas matagal itong mananatiling mabango. Pabago-bago ang temperatura at halumigmig sa kusina at puno ito ng amoy ng pagkain, kaya mas mabuting tahanan ng iyong tsaa ang aparador sa ibang silid."
+    },
+    {
+     "h": "Kung ilalagay sa refrigerator, mag-ingat",
+     "p": "Mas matagal na nananatiling sariwa sa refrigerator ang green tea at maselang oolong, basta tunay na hindi pinapasukan ng hangin ang selyo. Ngunit kung bubuksan agad ang malamig na tsaa, namumuo ang halumigmig mula sa hangin sa mga dahon, kaya hayaang bumalik sa temperatura ng silid ang lalagyan bago buksan. Kapag nabuksan na, iwasang ilipat-lipat ang tsaa sa pagitan ng refrigerator at istante — panatilihin itong malamig at ubusin sa makatwirang bilis."
+    },
+    {
+     "h": "Gaano katagal tumatagal ang bawat uri",
+     "p": "Mabilis magbago ang green tea, kaya pinakamahusay itong ubusin sa loob ng ilang buwan mula pagbukas; mas matibay ang black tea at tumatagal nang maayos ng isa o dalawang taon. Mas matagal maimbak ang mas inihaw na oolong kaysa mas luntiang uri. Eksepsiyon ang dark tea tulad ng pu'er: tinatamasa ang mga ito dahil sa pagbabago nila sa paglipas ng mga taon sa temperatura ng silid na may kaunting daloy ng hangin, kaya mas mahalaga ang bentilasyon kaysa selyong hindi pinapasukan ng hangin."
+    },
+    {
+     "h": "Pakiramdam sa halumigmig at temperatura",
+     "p": "Pinakamahusay maimbak ang tsaa sa tuyong kalagayan, humigit-kumulang mas mababa sa 50% halumigmig, at ang nabuksang green tea o matcha ay pinakamahusay ubusin sa loob ng isa o dalawang buwan. Madalas inilalagay sa refrigerator ang matcha pagkatapos buksan, ngunit hayaang umabot sa temperatura ng silid ang lata bago buksan upang maiwasan ang condensation. Ang mga tsaang nakalaang patandain, tulad ng pu-erh, ay iniimbak na malayo sa amoy nang hindi ganap na sinasara ang daloy ng hangin."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Mambo matano ambayo chai haipendi",
+     "p": "Mwanga hufifisha rangi na harufu ya chai, na unyevu hualika ukungu na ladha mbaya. Kugusana na hewa huendeleza uoksidishaji na kuiba harufu safi, ilhali majani makavu hunyonya harufu za mazingira kwa urahisi kiasi kwamba kuhifadhi chai karibu na viungo au kahawa kutaichafua. Joto la juu pia hufanya harufu ififie haraka zaidi."
+    },
+    {
+     "h": "Chombo na mahali — misingi",
+     "p": "Kanuni ya jumla ni chombo kisichopenya mwanga, kisichopitisha hewa, kinachowekwa mahali penye ubaridi na ukavu. Kugawa chai katika vyombo vidogo humaanisha akiba kuu hufunguliwa mara chache zaidi, kwa hiyo hubaki na harufu nzuri kwa muda mrefu zaidi. Jikoni hubadilika joto na unyevu na hujaa harufu za chakula, kwa hiyo kabati katika chumba kingine ni makazi bora zaidi ya chai yako."
+    },
+    {
+     "h": "Ukiweka kwenye jokofu, kuwa mwangalifu",
+     "p": "Chai za kijani na oolong nyororo huhifadhi usafi wake kwa muda mrefu zaidi kwenye jokofu, mradi kifuniko hakipitishi hewa kweli. Lakini ukifungua chai baridi mara moja, unyevu kutoka hewani huganda juu ya majani, kwa hiyo acha chombo kirudi kwenye joto la chumba kabla ya kukifungua. Baada ya kufungua, epuka kuhamisha chai huku na kule kati ya jokofu na rafu — iweke ikiwa baridi na uimalize hivi karibuni kiasi."
+    },
+    {
+     "h": "Kila aina hudumu kwa muda gani",
+     "p": "Chai ya kijani hubadilika haraka, kwa hiyo ni bora kumalizwa ndani ya miezi michache baada ya kufunguliwa; chai nyeusi ni imara zaidi na hudumu vizuri kwa mwaka mmoja au miwili. Oolong zilizookwa sana huhifadhiwa kwa muda mrefu zaidi kuliko zilizo za kijani zaidi. Chai nyeusi iliyokolea kama pu'er ni tofauti: hufurahiwa kwa jinsi zinavyobadilika kwa miaka katika joto la chumba zikiwa na mtiririko fulani wa hewa, kwa hiyo uingizaji hewa ni muhimu zaidi kuliko kifuniko kisichopitisha hewa."
+    },
+    {
+     "h": "Hisia ya unyevu na joto",
+     "p": "Chai huhifadhiwa vizuri zaidi katika hali kavu, takriban chini ya unyevu wa 50%, na chai ya kijani iliyofunguliwa au matcha ni bora kumalizwa ndani ya mwezi mmoja au miwili. Matcha mara nyingi huwekwa kwenye jokofu baada ya kufunguliwa, lakini acha kopo lifike joto la chumba kabla ya kulifungua ili kuepuka mgando wa unyevu. Chai zinazokusudiwa kuzeeka, kama pu-erh, huhifadhiwa mbali na harufu bila kuziba mtiririko wa hewa kabisa."
+    }
    ]
   },
   "cat": "basics",
@@ -11919,7 +13236,10 @@ window.TEAFaiCulture = [
    "fi": "Tee on hauras valon, kosteuden, ilman, hajujen ja lämmön edessä. Tämä opas kattaa perussäännöt teen tuoreena pitämiseen, kuinka valita ilmatiivis astia, mitä varoa jäähdytyksessä ja tuntuman siitä, kuinka kauan kukin tyyppi säilyy.",
    "km": "តែផុយស្រួយចំពោះពន្លឺ សំណើម ខ្យល់ ក្លិន និងកម្ដៅ។ មគ្គុទ្ទេសក៍នេះគ្របដណ្ដប់ច្បាប់មូលដ្ឋានសម្រាប់រក្សាតែឱ្យស្រស់ របៀបជ្រើសរើសធុងបិទជិតខ្យល់ អ្វីដែលត្រូវប្រយ័ត្នជាមួយទូទឹកកក និងអារម្មណ៍ថាប្រភេទនីមួយៗរក្សាបានយូរប៉ុន្មាន។",
    "mn": "Цай гэрэл, чийг, агаар, үнэр, халууны өмнө эмзэг. Энэ гарын авлага цайг шинэхэн байлгах үндсэн дүрэм, битүүмжлэлтэй савыг хэрхэн сонгох, хөргөхөд юу анхаарах, төрөл бүр хэр удаан хадгалагдах мэдрэмжийг хамарна.",
-   "my": "လက်ဖက်သည် အလင်း၊ အစိုဓာတ်၊ လေ၊ အနံ့များနှင့် အပူ၏ ရှေ့တွင် ထိခိုက်လွယ်သည်။ ဤလမ်းညွှန်တွင် လက်ဖက်ကို လတ်ဆတ်အောင် ထိန်းထားရန် အခြေခံ စည်းမျဉ်းများ၊ လေလုံသော ကွန်တိန်နာကို မည်သို့ ရွေးချယ်ရမည်၊ ရေခဲသေတ္တာထဲတွင် ထားခြင်းနှင့် ပတ်သက်၍ မည်သည်ကို သတိထားရမည်နှင့် အမျိုးအစားတိုင်း မည်မျှကြာ ထိန်းထားနိုင်သည်ဟူသော ခံစားချက်တို့ကို ဖော်ပြထားသည်။"
+   "my": "လက်ဖက်သည် အလင်း၊ အစိုဓာတ်၊ လေ၊ အနံ့များနှင့် အပူ၏ ရှေ့တွင် ထိခိုက်လွယ်သည်။ ဤလမ်းညွှန်တွင် လက်ဖက်ကို လတ်ဆတ်အောင် ထိန်းထားရန် အခြေခံ စည်းမျဉ်းများ၊ လေလုံသော ကွန်တိန်နာကို မည်သို့ ရွေးချယ်ရမည်၊ ရေခဲသေတ္တာထဲတွင် ထားခြင်းနှင့် ပတ်သက်၍ မည်သည်ကို သတိထားရမည်နှင့် အမျိုးအစားတိုင်း မည်မျှကြာ ထိန်းထားနိုင်သည်ဟူသော ခံစားချက်တို့ကို ဖော်ပြထားသည်။",
+   "he": "התה שביר מול אור, לחות, אוויר, ריחות וחום. מדריך זה עוסק בכללי היסוד לשמירת טריות התה, כיצד לבחור מיכל אטום, למה לשים לב בקירור, ותחושה של כמה זמן כל סוג נשמר.",
+   "tl": "Marupok ang tsaa laban sa liwanag, halumigmig, hangin, amoy, at init. Saklaw ng gabay na ito ang mga pangunahing tuntunin upang manatiling sariwa ang tsaa, kung paano pumili ng lalagyang hindi pinapasukan ng hangin, ano ang dapat bantayan sa paglalagay sa refrigerator, at tantiya kung gaano katagal tumatagal ang bawat uri.",
+   "sw": "Chai ni dhaifu mbele ya mwanga, unyevu, hewa, harufu, na joto. Mwongozo huu unaeleza kanuni za msingi za kuiweka chai ikiwa safi, jinsi ya kuchagua chombo kisichopitisha hewa, cha kuangalia unapoiweka kwenye jokofu, na hisia ya muda ambao kila aina hudumu."
   },
   "title": {
    "ar": "كيفية تخزين الشاي — أبعده عن خمسة أشياء",
@@ -11950,7 +13270,10 @@ window.TEAFaiCulture = [
    "fi": "Kuinka säilyttää teetä — pysy erossa viidestä asiasta",
    "km": "របៀបរក្សាទុកតែ — ជៀសវាងរបស់ប្រាំយ៉ាង",
    "mn": "Цайг хэрхэн хадгалах вэ — таван зүйлээс хол байлга",
-   "my": "လက်ဖက်ကို မည်သို့ သိုလှောင်ရမည်နည်း — အရာငါးခုမှ ဝေးဝေးထားပါ"
+   "my": "လက်ဖက်ကို မည်သို့ သိုလှောင်ရမည်နည်း — အရာငါးခုမှ ဝေးဝေးထားပါ",
+   "he": "כיצד לאחסן תה — הרחיקו מחמישה דברים",
+   "tl": "Paano Mag-imbak ng Tsaa — Ilayo sa Limang Bagay",
+   "sw": "Jinsi ya Kuhifadhi Chai — Iepushe na Mambo Matano"
   }
  },
  {
@@ -12488,6 +13811,72 @@ window.TEAFaiCulture = [
      "h": "အနံ့ဖြင့် ဆုံးဖြတ်ခြင်း",
      "p": "အနံ့သည် ရက်စွဲမတိုင်မီ လာသည်။ ခြောက်သွေ့သော အရွက်များသည် မှိုနံ့ သို့မဟုတ် စိုစွတ်သော မှတ်ချက် မရှိဘဲ ကိုယ်တိုင်ကဲ့သို့ ဆက်လက် အနံ့ရှိပါက ပမာဏအနည်းငယ်ကို ဖျော်ခြင်းက အခြေအနေကို ပြောပြသည်။ သို့သော် အစိုဓာတ်ကြောင့် စုစည်းသွားသော သို့မဟုတ် မှို ပြသသော အရွက်များကို ရက်စွဲနှင့် မသက်ဆိုင်ဘဲ စွန့်ပစ်သင့်သည်။ ပုံနှိပ်ထားသော ရက်စွဲများသည် သင့်တော်သော သိုလှောင်မှုကို ယူဆသဖြင့် ညံ့ဖျင်းသော သိုလှောင်မှုသည် လက်ဖက်ကို ၎င်း၏ ရက်စွဲမတိုင်မီ ပျက်စီးစေနိုင်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "תאריך מכירה ותאריך שימוש אינם אותו דבר",
+     "p": "משנת 2023, קוריאה מסמנת מזון בתאריך שימוש (צריכה) במקום תאריך המכירה הישן. תאריך המכירה סימן כמה זמן מוצר יכול להישאר על המדף למכירה; תאריך השימוש מסמן כמה זמן הוא נשאר בטוח לאכילה כאשר מאחסנים אותו כמומלץ. תה הוא מזון יבש עם מעט מאוד לחות, ולכן הוא אינו מתקלקל ברגע שהתאריך עובר — בתה, התאריך המודפס קרוב יותר לתקופת 'טעם מיטבי' מאשר למועד אחרון לבטיחות. במילים אחרות, התאריך הוא מדריך למתי הניחוח והטעם בשיאם, לא קו הקובע אם לזרוק את התה."
+    },
+    {
+     "h": "כמה זמן כל סוג נשמר?",
+     "p": "תה ירוק ומאצ'ה נשמרים את הזמן הקצר ביותר: כחצי שנה עד שנה כשהם סגורים, ומוטב לסיימם בתוך כמה חודשים לאחר הפתיחה. תה שחור, שכבר מחומצן במלואו, מחזיק זמן רב יותר, שנה עד שנתיים. אולונג נשמר כּשנה, ואולונג קלוי מאוד נשמר אף זמן רב יותר. תה לבן ותה כהה כמו פו־אר נהנים מהם בדיוק בשל האופן שבו טעמם משתנה עם הגיל כאשר מאחסנים אותם היטב. תערובות צמחים ופירות מאבדות את ניחוחן בקלות רבה יותר, ולכן כוונו לכשנה."
+    },
+    {
+     "h": "עבר התאריך — האם עדיין אפשר לשתות?",
+     "p": "תה שעבר תאריכו המודפס אפשר בדרך כלל עדיין לשתות כל עוד אין עובש ואין ריח מוזר, אם כי הניחוח יהיה חלש יותר והטעם שטוח יותר מבעבר. מנגד, אם רואים עובש על העלים, או שהם מריחים מעופש ולח, זרקו אותם יהיה התאריך אשר יהיה. גם תה שספג לחות בטוח יותר לזרוק. לפני החליטה, הפכו להרגל להריח את העלים היבשים ולבדוק את צבעם."
+    },
+    {
+     "h": "לפני שזורקים תה ישן",
+     "p": "עלים שאיבדו את ניחוחם יכולים לקבל מחדש עומק קלוי אם מחממים אותם בעדינות במחבת יבשה — הוג'יצ'ה היפני עשוי בדיוק כך, בקליית סנצ'ה. את העלים שהתעוררו אפשר לשתות כמות שהם, לחלוט בחוזקה לבישול, או לשים יבשים בשקיות בד קטנות כמסיר ריחות לארונות נעליים ולמקרר; אפשר גם לחלוט אותם למי אמבטיה. אבל תה עם עובש אסור להשתמש בו לשום דבר — זרקו אותו מיד."
+    },
+    {
+     "h": "שיפוט לפי הניחוח",
+     "p": "הניחוח קודם לתאריך. אם עלים יבשים עדיין מריחים כמות שהם בלי נימה מעופשת או טחובה, חליטת כמות קטנה מגלה את מצבם. אבל עלים שנדבקו מלחות או שמראים עובש יש לזרוק בלי קשר לתאריך. תאריכים מודפסים מניחים אחסון נאות, ולכן אחסון גרוע יכול לקלקל תה לפני תאריכו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Hindi magkapareho ang sell-by at use-by",
+     "p": "Mula 2023, nilalagyan ng Korea ng use-by (pagkonsumo) na petsa ang pagkain sa halip na dating sell-by na petsa. Ipinapakita ng sell-by na petsa kung gaano katagal maaaring manatili ang produkto sa istante para ibenta; ipinapakita ng use-by na petsa kung gaano katagal ito ligtas kainin kapag iniimbak ayon sa tagubilin. Tuyong pagkain ang tsaa na napakakaunti ang halumigmig, kaya hindi ito nasisira sa sandaling lumampas ang petsa — para sa tsaa, ang nakalimbag na petsa ay mas malapit sa panahon ng 'pinakamahusay na lasa' kaysa takdang panahon ng kaligtasan. Sa madaling salita, gabay ang petsa kung kailan pinakamahusay ang bango at lasa, hindi hangganang nagpapasya kung itatapon ang tsaa."
+    },
+    {
+     "h": "Gaano katagal tumatagal ang bawat uri?",
+     "p": "Pinakamaikli ang itinatagal ng green tea at matcha: mga anim na buwan hanggang isang taon kung hindi pa nabubuksan, at pinakamahusay ubusin sa loob ng ilang buwan kapag nabuksan na. Mas matagal ang black tea, na ganap nang oxidized, nang isa hanggang dalawang taon. Nasa mga isang taon ang oolong, at mas matagal pa ang mabigat na inihaw na oolong. Ang white tea at dark tea tulad ng pu-erh ay tinatamasa mismo dahil sa pagbabago ng lasa nila sa pagtanda kapag maayos na iniimbak. Mas madaling mawala ang bango ng herb at fruit blend, kaya humigit-kumulang isang taon ang target."
+    },
+    {
+     "h": "Lumampas na sa petsa — maaari pa bang inumin?",
+     "p": "Karaniwang maaari pang inumin ang tsaang lumampas sa nakalimbag na petsa basta walang amag at walang kakaibang amoy, bagaman mas mahina ang bango at mas matabang ang lasa kaysa dati. Sa kabilang banda, kung may nakikitang amag sa dahon, o amoy amag at mamasa-masa ang mga ito, itapon ang mga ito anuman ang sabihin ng petsa. Mas ligtas ding itapon ang tsaang sumipsip ng halumigmig. Bago timplahin, gawing ugali ang pag-amoy sa tuyong dahon at pagsuri sa kulay nito."
+    },
+    {
+     "h": "Bago itapon ang lumang tsaa",
+     "p": "Ang dahong nawalan ng bango ay maaaring magkaroon muli ng inihaw na lalim kung dahan-dahang iinitin sa tuyong kawali — ganito mismo ginagawa ang hōjicha ng Japan, sa pag-ihaw ng sencha. Maaaring inumin ang nabuhay na dahon nang ganoon, timplahin nang matapang para sa pagluluto, o ilagay nang tuyo sa maliliit na supot na tela bilang pang-alis ng amoy para sa kabinet ng sapatos at refrigerator; maaari mo rin itong ibabad sa tubig na panligo. Ngunit hindi kailanman dapat gamitin sa anuman ang tsaang may amag — itapon ito agad."
+    },
+    {
+     "h": "Paghusga sa pamamagitan ng bango",
+     "p": "Nauuna ang bango kaysa petsa. Kung amoy pa rin ng sarili ang tuyong dahon nang walang amoy amag o mamasa-masa, ang pagtitimpla ng kaunting dami ay magsasabi ng kalagayan nito. Ngunit ang dahong namuo dahil sa halumigmig o may amag ay dapat itapon anuman ang petsa. Ipinapalagay ng nakalimbag na petsa ang wastong pag-iimbak, kaya maaaring masira ang tsaa bago ang petsa nito dahil sa mahinang pag-iimbak."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Tarehe ya kuuza na ya kutumia si kitu kimoja",
+     "p": "Tangu mwaka 2023, Korea imeweka lebo kwenye chakula yenye tarehe ya mwisho ya kutumia (matumizi) badala ya tarehe ya zamani ya mwisho ya kuuza. Tarehe ya mwisho ya kuuza ilionyesha muda ambao bidhaa inaweza kukaa rafu kwa kuuzwa; tarehe ya mwisho ya kutumia huonyesha muda ambao hubaki salama kuliwa inapohifadhiwa kama ilivyoelekezwa. Chai ni chakula kikavu chenye unyevu mdogo sana, kwa hiyo haiharibiki mara tu tarehe inapopita — kwa chai, tarehe iliyochapishwa inakaribia kipindi cha 'ladha bora zaidi' kuliko tarehe ya mwisho ya usalama. Kwa maneno mengine, tarehe ni mwongozo wa wakati harufu na ladha ziko bora zaidi, si mstari unaoamua kama chai itupwe."
+    },
+    {
+     "h": "Kila aina hudumu kwa muda gani?",
+     "p": "Chai ya kijani na matcha hudumu kwa muda mfupi zaidi: takriban miezi sita hadi mwaka mmoja bila kufunguliwa, na ni bora kumalizwa ndani ya miezi michache baada ya kufunguliwa. Chai nyeusi, ambayo tayari imeoksidishwa kabisa, hudumu kwa muda mrefu zaidi wa mwaka mmoja hadi miwili. Oolong hukaa takriban mwaka mmoja, na oolong zilizookwa sana hudumu kwa muda mrefu zaidi. Chai nyeupe na chai nyeusi iliyokolea kama pu-erh hufurahiwa hasa kwa jinsi ladha yao inavyobadilika kwa uzee zinapohifadhiwa vizuri. Mchanganyiko wa mimea na matunda hupoteza harufu yake kwa urahisi zaidi, kwa hiyo lenga takriban mwaka mmoja."
+    },
+    {
+     "h": "Imepita tarehe — bado ninaweza kuinywa?",
+     "p": "Chai iliyopita tarehe yake iliyochapishwa kwa kawaida bado inaweza kunywewa mradi hakuna ukungu na hakuna harufu ya ajabu, ingawa harufu itakuwa dhaifu zaidi na ladha isiyokolea kuliko awali. Kwa upande mwingine, ukiona ukungu juu ya majani, au yana harufu ya uvundo na unyevu, yatupie mbali chochote tarehe inachosema. Chai iliyonyonya unyevu pia ni salama zaidi kuitupa. Kabla ya kutengeneza, jizoeshe kunusa majani makavu na kukagua rangi yao."
+    },
+    {
+     "h": "Kabla ya kutupa chai ya zamani",
+     "p": "Majani yaliyopoteza harufu yake yanaweza kupata tena kina cha kuokwa ukiyapasha moto kwa upole katika kikaango kikavu — hōjicha ya Japan hutengenezwa hivi hasa, kwa kuoka sencha. Majani yaliyofufuliwa yanaweza kunywewa kama yalivyo, kutengenezwa kwa nguvu kwa kupikia, au kuwekwa yakiwa makavu katika mifuko midogo ya kitambaa kama kiondoa harufu kwa kabati za viatu na jokofu; unaweza pia kuyaloweka katika maji ya kuoga. Lakini chai yenye ukungu haipaswi kamwe kutumiwa kwa chochote — itupe mara moja."
+    },
+    {
+     "h": "Kuhukumu kwa harufu",
+     "p": "Harufu huja kabla ya tarehe. Ikiwa majani makavu bado yana harufu yake yenyewe bila dalili ya ukungu au uvundo, kutengeneza kiasi kidogo hukwambia hali yake. Lakini majani yaliyogandana kwa unyevu au yenye ukungu yanapaswa kutupwa bila kujali tarehe. Tarehe zilizochapishwa huchukulia uhifadhi unaofaa, kwa hiyo uhifadhi mbaya unaweza kuharibu chai kabla ya tarehe yake."
+    }
    ]
   },
   "cat": "basics",
@@ -12525,7 +13914,10 @@ window.TEAFaiCulture = [
    "fi": "Pakkaukseen painettu päivämäärä ei tarkoita, että sisällä olevan teen täytyy mennä roskiin. Tämä artikkeli selittää eron myynti- ja käyttöajankohdan välillä, kuinka kauan kunkin teetyypin maku kestää, kuinka tarkistaa päivämääränsä ohittanut tee ja tapoja käyttää vanhemmat lehdet loppuun ennen niiden pois heittämistä.",
    "km": "កាលបរិច្ឆេទបោះពុម្ពលើកញ្ចប់មិនមានន័យថា តែខាងក្នុងត្រូវចូលធុងសំរាមទេ។ អត្ថបទនេះពន្យល់ពីភាពខុសគ្នារវាងកាលបរិច្ឆេទលក់ និងកាលបរិច្ឆេទប្រើ រសជាតិរបស់តែប្រភេទនីមួយៗមានរយៈពេលយូរប៉ុន្មាន របៀបពិនិត្យតែហួសកាលបរិច្ឆេទ និងវិធីប្រើស្លឹកចាស់មុនពេលចោលវា។",
    "mn": "Сав баглаан дээр хэвлэсэн хугацаа доторх цайг хогийн саванд хаях ёстой гэсэн үг биш. Энэ өгүүлэлд зарах хугацаа, хэрэглэх хугацааны ялгаа, цайны төрөл бүрийн амт хэр удаан хадгалагддаг, хугацаа нь өнгөрсөн цайг хэрхэн шалгах, хаяхаас өмнө хуучин навчийг хэрэглэх арга замыг тайлбарлана.",
-   "my": "အထုပ်ပေါ်တွင် ပုံနှိပ်ထားသော ရက်စွဲတစ်ခုက အတွင်းရှိ လက်ဖက်ကို အမှိုက်ပုံးထဲသို့ ထည့်ရမည်ဟု မဆိုလိုပါ။ ဤဆောင်းပါးတွင် ရောင်းချရမည့် ရက်စွဲနှင့် စားသုံးရမည့် ရက်စွဲအကြား ကွာခြားမှု၊ လက်ဖက်အမျိုးအစားတိုင်း၏ အရသာ မည်မျှကြာ ကြာရှည်သည်၊ ရက်စွဲကျော်လွန်သွားသော လက်ဖက်ကို မည်သို့ စစ်ဆေးရမည်နှင့် အရွက်ဟောင်းများကို မစွန့်ပစ်မီ အသုံးပြုရန် နည်းလမ်းများကို ရှင်းပြထားသည်။"
+   "my": "အထုပ်ပေါ်တွင် ပုံနှိပ်ထားသော ရက်စွဲတစ်ခုက အတွင်းရှိ လက်ဖက်ကို အမှိုက်ပုံးထဲသို့ ထည့်ရမည်ဟု မဆိုလိုပါ။ ဤဆောင်းပါးတွင် ရောင်းချရမည့် ရက်စွဲနှင့် စားသုံးရမည့် ရက်စွဲအကြား ကွာခြားမှု၊ လက်ဖက်အမျိုးအစားတိုင်း၏ အရသာ မည်မျှကြာ ကြာရှည်သည်၊ ရက်စွဲကျော်လွန်သွားသော လက်ဖက်ကို မည်သို့ စစ်ဆေးရမည်နှင့် အရွက်ဟောင်းများကို မစွန့်ပစ်မီ အသုံးပြုရန် နည်းလမ်းများကို ရှင်းပြထားသည်။",
+   "he": "תאריך המודפס על האריזה אינו אומר שהתה שבפנים חייב להגיע לפח. מאמר זה מסביר את ההבדל בין תאריך מכירה לתאריך שימוש, כמה זמן נשמר טעמו של כל סוג תה, כיצד לבדוק תה שעבר תאריכו, ודרכים להשתמש בעלים ישנים לפני שזורקים אותם.",
+   "tl": "Ang petsang nakalimbag sa pakete ay hindi nangangahulugang kailangang itapon ang tsaa sa loob. Ipinapaliwanag ng artikulong ito ang pagkakaiba ng sell-by at use-by na petsa, gaano katagal tumatagal ang lasa ng bawat uri ng tsaa, kung paano suriin ang tsaang lumampas na sa petsa, at mga paraan upang maubos ang mas lumang dahon bago itapon.",
+   "sw": "Tarehe iliyochapishwa kwenye kifungashio haimaanishi chai iliyomo lazima iende kwenye pipa. Makala hii inaeleza tofauti kati ya tarehe ya mwisho ya kuuza na tarehe ya mwisho ya kutumia, muda ambao ladha ya kila aina ya chai hudumu, jinsi ya kukagua chai iliyopita tarehe yake, na njia za kutumia majani ya zamani kabla ya kuyatupa."
   },
   "title": {
    "ar": "مدة صلاحية الشاي — هل يجب رميه بعد التاريخ؟",
@@ -12554,7 +13946,10 @@ window.TEAFaiCulture = [
    "fi": "Teen säilyvyysaika — pitäisikö se heittää pois päivämäärän jälkeen?",
    "km": "អាយុកាលរក្សាទុករបស់តែ — តើអ្នកគួរចោលវាបន្ទាប់ពីកាលបរិច្ឆេទទេ?",
    "mn": "Цайны хадгалах хугацаа — хугацааны дараа хаях ёстой юу?",
-   "my": "လက်ဖက်၏ သက်တမ်း — ရက်စွဲပြီးနောက် ၎င်းကို စွန့်ပစ်ရမည်လား"
+   "my": "လက်ဖက်၏ သက်တမ်း — ရက်စွဲပြီးနောက် ၎င်းကို စွန့်ပစ်ရမည်လား",
+   "he": "חיי המדף של התה — האם לזרוק אותו לאחר התאריך?",
+   "tl": "Shelf Life ng Tsaa — Dapat Bang Itapon Pagkatapos ng Petsa?",
+   "sw": "Muda wa Kuhifadhi Chai — Je, Uitupilie Mbali Baada ya Tarehe?"
   }
  },
  {
@@ -13128,6 +14523,72 @@ window.TEAFaiCulture = [
      "h": "ဆုရ လက်ဖက်များကို မည်သို့ ဖတ်ရမည်နည်း",
      "p": "ပြိုင်ပွဲ ဆုတစ်ခုသည် ထိုနေ့တွင် တရားသူကြီး အဖွဲ့တစ်ဖွဲ့၏ စီရင်ချက်ဖြစ်ပြီး အရသာခံတိုင်းအတွက် အဆင့်သတ်မှတ်ချက် မဟုတ်ပါ။ အနိုင်ရသော လက်ဖက်များသည် မူလဒေသ၊ မျိုးကွဲနှင့် လက်မှုပညာအတွက် အသုံးဝင်သော ကိုးကားချက်တစ်ခု ဖြစ်သော်လည်း ဈေးနှုန်းတွင်လည်း ရှားပါးမှုနှင့် ဆု အပိုကြေး ပါဝင်သည်။ ရလဒ်ကို ချဲ့ကားပြောဆိုခြင်းကို ရှောင်ရှားရန် မည်သည့် အမျိုးအစားနှင့် မည်သည့်နှစ်၏ လက်ဖက် အနိုင်ရခဲ့သည်ကို စစ်ဆေးပါ။"
     }
+   ],
+   "he": [
+    {
+     "h": "מהו The Leafies?",
+     "p": "The Leafies הוא תחרות תה בינלאומית שהושקה ב־2022 על ידי UK Tea Academy, גוף בריטי לחינוך תה. בכל שנה מוגשים מאות תהים מרחבי העולם, וצוות שופטים מקצועיים מתעשיות ומרקעים תרבותיים שונים בוחר את הזוכים בסבבי טעימה עיוורת חוזרים. מעדניית היוקרה הבריטית Fortnum & Mason שותפה לפרסים, ותהים זוכים עשויים לזכות במקום על מדפיה או בתפריט תה המנחה שלה."
+    },
+    {
+     "h": "Best in Show 2026 — תה ירוק מאודה מיפן",
+     "p": "הכבוד העליון השנה, Best in Show, הלך לתה הירוק המאודה Kodama 'Special Edition' שייצרה Horiguchi Seicha (Wakoen) מקגושימה, יפן. אידוי הוא הדרך האופיינית להכנת תה ירוק יפני: העלים מקובעים בקיטור ולא בחום מחבת, מה ששומר על ניחוחם הירוק ועומק האומאמי שלהם חיים במיוחד."
+    },
+    {
+     "h": "התה השחור של טאיוואן מזנק קדימה",
+     "p": "Best of Black Teas הלך ל־Mi Ying Black Tea, שייצרה Fusensen מטאיוואן. החברה, שנוסדה בטאינאן ב־1985, יצרה תה שחור זה בניחוח דבש מעלים שגודלו בחואליין, במזרח טאיוואן. תהים טאיוואניים חלקו גם את פרס Best of Retail Teas, וטאיוואן לקחה הביתה שבע מדליות זהב, 22 כסף ו־26 ארד בפרסי השנה. תה שחור טאיוואני זכה לראשונה בפרס העליון של קטגוריה זו ב־2024, וב־2025 תה טאיוואני המשיך וזכה ב־Best in Show עצמו — רצף הצלחות שעדיין בעיצומו."
+    },
+    {
+     "h": "קטגוריות אחרות, והטקס שבפתח",
+     "p": "Best of Matcha הלך לאבקת התה האורגנית SAMIDORI של Furukawa Seicha מיפן, ו־Best of Botanicals לתה הצהוב Orchid Frost מ־Seven Teahouse בארצות הברית. טקס הפרסים מתקיים ב־22 בינואר 2027 בחנות הדגל של Fortnum & Mason בלונדון, ולמחרת תיערך טעימה של התהים זוכי מדליות הזהב."
+    },
+    {
+     "h": "כיצד לקרוא תהים זוכי פרסים",
+     "p": "פרס בתחרות הוא הכרעת צוות שיפוט אחד באותו יום, לא דירוג לכל חך. תהים זוכים הם מקור שימושי למקור, לזן ולמלאכה, אך המחיר נושא גם נדירות ופרמיית פרס. בדקו איזו קטגוריה ואיזו שנת תה זכו כדי לא להגזים בתוצאה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang The Leafies?",
+     "p": "Ang The Leafies ay internasyonal na kompetisyon ng tsaa na inilunsad noong 2022 ng UK Tea Academy, isang British na institusyong pang-edukasyon sa tsaa. Bawat taon, daan-daang tsaa mula sa buong mundo ang isinasali, at pumipili ng mga nagwagi ang panel ng propesyonal na hurado mula sa iba't ibang industriya at kulturang pinagmulan sa pamamagitan ng paulit-ulit na blind tasting. Nakikipagtulungan sa parangal ang British luxury grocer na Fortnum & Mason, at maaaring makakuha ng puwesto ang nagwaging tsaa sa mga istante nito o sa menu ng afternoon tea nito."
+    },
+    {
+     "h": "Best in Show 2026 — steamed green tea mula Japan",
+     "p": "Napunta ang pinakamataas na karangalan ngayong taon, ang Best in Show, sa Kodama 'Special Edition' steamed green tea na ginawa ng Horiguchi Seicha (Wakoen) ng Kagoshima, Japan. Ang pag-steam ang natatanging paraan ng paggawa ng Japanese green tea: inaayos ang dahon gamit ang singaw sa halip na init ng kawali, na nagpapanatiling lalong buhay ng luntiang bango at malinamnam na lalim nito."
+    },
+    {
+     "h": "Sumusulong ang black tea ng Taiwan",
+     "p": "Napunta ang Best of Black Teas sa Mi Ying Black Tea, na ginawa ng Fusensen ng Taiwan. Itinatag sa Tainan noong 1985, ginawa ng kompanya ang honey-scented black tea na ito mula sa dahong itinanim sa Hualien, sa silangang Taiwan. Ibinahagi rin ng mga tsaa ng Taiwan ang Best of Retail Teas award, at nag-uwi ang Taiwan ng pitong ginto, 22 pilak at 26 tansong medalya sa parangal ngayong taon. Unang nanalo ang Taiwanese black tea ng pinakamataas na premyo sa kategoryang ito noong 2024, at noong 2025 ay nagpatuloy ang Taiwanese tea upang kunin mismo ang Best in Show — isang sunod-sunod na tagumpay na patuloy pa ring malakas."
+    },
+    {
+     "h": "Ibang kategorya, at ang seremonyang darating",
+     "p": "Napunta ang Best of Matcha sa organic SAMIDORI powdered tea ng Furukawa Seicha mula Japan, at ang Best of Botanicals sa Orchid Frost yellow tea mula Seven Teahouse sa USA. Gaganapin ang seremonya ng parangal sa 22 January 2027 sa flagship store ng Fortnum & Mason sa London, na susundan kinabukasan ng pagtikim ng mga gold-medal na tsaa."
+    },
+    {
+     "h": "Paano basahin ang mga nagwaging tsaa",
+     "p": "Ang parangal sa kompetisyon ay pasya ng isang panel ng hurado sa araw na iyon, hindi ranggo para sa bawat panlasa. Kapaki-pakinabang na sanggunian ang nagwaging tsaa para sa pinagmulan, cultivar at pagkakagawa, ngunit dala rin ng presyo ang kakulangan at award premium. Suriin kung aling kategorya at aling taon ng tsaa ang nanalo upang maiwasang palakihin ang resulta."
+    }
+   ],
+   "sw": [
+    {
+     "h": "The Leafies ni nini?",
+     "p": "The Leafies ni mashindano ya kimataifa ya chai yaliyoanzishwa mwaka 2022 na UK Tea Academy, taasisi ya elimu ya chai ya Uingereza. Kila mwaka, mamia ya chai kutoka duniani kote huingizwa, na jopo la waamuzi wa kitaalamu kutoka sekta tofauti na asili tofauti za kitamaduni huchagua washindi kupitia mizunguko inayorudiwa ya kuonja bila kujua majina. Muuzaji wa vyakula vya kifahari wa Uingereza Fortnum & Mason hushirikiana na tuzo hizo, na chai zinazoshinda zinaweza kupata nafasi kwenye rafu zake au kwenye menyu yake ya chai ya alasiri."
+    },
+    {
+     "h": "Best in Show 2026 — chai ya kijani iliyovukizwa kutoka Japan",
+     "p": "Heshima ya juu zaidi ya mwaka huu, Best in Show, ilienda kwa chai ya kijani iliyovukizwa ya Kodama 'Special Edition' iliyotengenezwa na Horiguchi Seicha (Wakoen) ya Kagoshima, Japan. Kuvukiza ni njia mashuhuri ya kutengeneza chai ya kijani ya Japan: majani hurekebishwa kwa mvuke badala ya joto la kikaango, jambo linalohifadhi harufu yake ya kijani na kina chake kitamu kiwa hai hasa."
+    },
+    {
+     "h": "Chai nyeusi za Taiwan zasonga mbele",
+     "p": "Best of Black Teas ilienda kwa Mi Ying Black Tea, iliyotengenezwa na Fusensen ya Taiwan. Kampuni hiyo, iliyoanzishwa Tainan mwaka 1985, ilitengeneza chai hii nyeusi yenye harufu ya asali kutokana na majani yaliyokuzwa Hualien, mashariki mwa Taiwan. Chai za Taiwan pia zilishiriki tuzo ya Best of Retail Teas, na Taiwan ilichukua nyumbani medali saba za dhahabu, 22 za fedha na 26 za shaba katika tuzo za mwaka huu. Chai nyeusi ya Taiwan ilishinda kwa mara ya kwanza tuzo ya juu zaidi ya kategoria hii mwaka 2024, na mwaka 2025 chai ya Taiwan iliendelea kuchukua Best in Show yenyewe — mfululizo wa mafanikio ambao bado unaendelea kwa nguvu."
+    },
+    {
+     "h": "Kategoria nyingine, na sherehe inayokuja",
+     "p": "Best of Matcha ilienda kwa chai ya unga ya kikaboni SAMIDORI ya Furukawa Seicha kutoka Japan, na Best of Botanicals kwa chai ya manjano Orchid Frost kutoka Seven Teahouse nchini USA. Sherehe ya tuzo hufanyika tarehe 22 Januari 2027 katika duka kuu la Fortnum & Mason mjini London, ikifuatiwa siku inayofuata na uonjaji wa chai zilizoshinda medali za dhahabu."
+    },
+    {
+     "h": "Jinsi ya kusoma chai za tuzo",
+     "p": "Tuzo ya mashindano ni uamuzi wa jopo moja la waamuzi siku hiyo, si orodha ya ubora kwa kila ladha. Chai zinazoshinda ni rejea muhimu kwa asili, aina ya mmea na ufundi, lakini bei pia hubeba uhaba na nyongeza ya tuzo. Angalia ni kategoria gani na chai ya mwaka gani iliyoshinda ili kuepuka kukuza matokeo kupita kiasi."
+    }
    ]
   },
   "cat": "basics",
@@ -13167,7 +14628,10 @@ window.TEAFaiCulture = [
    "fi": "Tulokset ovat saapuneet The Leafies 2026:lle, UK Tea Academyn järjestämille kansainvälisille teepalkinnoille. Korkein kunnia meni höyrytetylle vihreälle teelle Kagoshimasta, Japanista, mustan teen palkinto hunajantuoksuiselle mustalle teelle Taiwanista — ja Taiwan kahmi kaikkiaan 55 mitalia, mukaan lukien seitsemän kultaa.",
    "km": "លទ្ធផលបានចេញសម្រាប់ The Leafies 2026 ពានរង្វាន់តែអន្តរជាតិដែលដំណើរការដោយ UK Tea Academy។ កិត្តិយសកំពូលបានទៅតែបៃតងចំហុយពីកាហ្គោស៊ីម៉ា ប្រទេសជប៉ុន ពានរង្វាន់តែខ្មៅទៅតែខ្មៅក្លិនទឹកឃ្មុំពីតៃវ៉ាន់ — ហើយតៃវ៉ាន់បានឈ្នះមេដាយ 55 សរុប រួមទាំងមាសប្រាំពីរ។",
    "mn": "Их Британийн Цайны академийн зохион байгуулдаг олон улсын цайны шагнал The Leafies 2026-ийн үр дүн гарлаа. Дээд хүндэтгэл Японы Кагошимагийн ууршуулсан ногоон цайнд, хар цайны шагнал Тайваний зөгийн бал үнэрт хар цайнд очсон — Тайвань долоон алт оролцуулан нийт 55 медаль авсан.",
-   "my": "ယူကေ လက်ဖက်ရည် အကယ်ဒမီက ကျင်းပသော နိုင်ငံတကာ လက်ဖက်ဆုများ၊ လီဖီစ် ၂၀၂၆ အတွက် ရလဒ်များ ထွက်လာပြီ။ ထိပ်တန်း ဂုဏ်ထူးသည် ဂျပန်နိုင်ငံ ကာဂိုရှီမာမှ ရေနွေးငွေ့ဖြင့် ပေါင်းထားသော လက်ဖက်စိမ်းတစ်မျိုးသို့ ရရှိခဲ့ပြီး လက်ဖက်နက် ဆုသည် ထိုင်ဝမ်မှ ပျားရည် ရနံ့ရှိသော လက်ဖက်နက်တစ်မျိုးသို့ ရရှိခဲ့သည် — ထိုင်ဝမ်သည် ရွှေတံဆိပ် ခုနစ်ခုအပါအဝင် ဆုတံဆိပ် ၅၅ ခုလုံးကို သိမ်းပိုက်ခဲ့သည်။"
+   "my": "ယူကေ လက်ဖက်ရည် အကယ်ဒမီက ကျင်းပသော နိုင်ငံတကာ လက်ဖက်ဆုများ၊ လီဖီစ် ၂၀၂၆ အတွက် ရလဒ်များ ထွက်လာပြီ။ ထိပ်တန်း ဂုဏ်ထူးသည် ဂျပန်နိုင်ငံ ကာဂိုရှီမာမှ ရေနွေးငွေ့ဖြင့် ပေါင်းထားသော လက်ဖက်စိမ်းတစ်မျိုးသို့ ရရှိခဲ့ပြီး လက်ဖက်နက် ဆုသည် ထိုင်ဝမ်မှ ပျားရည် ရနံ့ရှိသော လက်ဖက်နက်တစ်မျိုးသို့ ရရှိခဲ့သည် — ထိုင်ဝမ်သည် ရွှေတံဆိပ် ခုနစ်ခုအပါအဝင် ဆုတံဆိပ် ၅၅ ခုလုံးကို သိမ်းပိုက်ခဲ့သည်။",
+   "he": "התוצאות הגיעו עבור The Leafies 2026, פרסי התה הבינלאומיים שמפעילה UK Tea Academy. הכבוד העליון הלך לתה ירוק מאודה מקגושימה, יפן, פרס התה השחור לתה שחור בניחוח דבש מטאיוואן — וטאיוואן גרפה 55 מדליות בסך הכול, כולל שבע מדליות זהב.",
+   "tl": "Lumabas na ang resulta ng The Leafies 2026, ang internasyonal na parangal sa tsaa na pinapatakbo ng UK Tea Academy. Napunta ang pinakamataas na karangalan sa steamed green tea mula Kagoshima, Japan, ang premyo sa black tea sa honey-scented black tea mula Taiwan — at humakot ang Taiwan ng 55 medalya sa kabuuan, kabilang ang pitong ginto.",
+   "sw": "Matokeo yametoka kwa The Leafies 2026, tuzo za kimataifa za chai zinazoendeshwa na UK Tea Academy. Heshima ya juu zaidi ilienda kwa chai ya kijani iliyovukizwa kutoka Kagoshima, Japan, tuzo ya chai nyeusi kwa chai nyeusi yenye harufu ya asali kutoka Taiwan — na Taiwan ilishinda medali 55 kwa jumla, zikiwemo dhahabu saba."
   },
   "title": {
    "ar": "ذا ليفيز 2026 — أفضل شايات العالم لهذا العام",
@@ -13198,7 +14662,10 @@ window.TEAFaiCulture = [
    "fi": "The Leafies 2026 — maailman vuoden teet",
    "km": "The Leafies 2026 — តែរបស់ឆ្នាំពិភពលោក",
    "mn": "The Leafies 2026 — дэлхийн оны цайнууд",
-   "my": "လီဖီစ် ၂၀၂၆ — ကမ္ဘာ့ တစ်နှစ်တာအတွက် လက်ဖက်များ"
+   "my": "လီဖီစ် ၂၀၂၆ — ကမ္ဘာ့ တစ်နှစ်တာအတွက် လက်ဖက်များ",
+   "he": "The Leafies 2026 — תהי השנה בעולם",
+   "tl": "The Leafies 2026 — Ang mga Tsaa ng Taon sa Buong Mundo",
+   "sw": "The Leafies 2026 — Chai za Mwaka Duniani"
   }
  },
  {
@@ -13844,6 +15311,84 @@ window.TEAFaiCulture = [
      "h": "ဖိနှိပ်ထားသော ပုံသဏ္ဌာန်များကို ဖတ်ခြင်း",
      "p": "ပူအာကို အဝိုင်း ကိတ်များ (၃၅၇ ဂရမ်သည် ရိုးရာ အများအားဖြင့် အရွယ်အစားတစ်ခု ဖြစ်သည်)၊ အုတ်ခဲများနှင့် အသိုက်ပုံသဏ္ဌာန် တိုချာအဖြစ် ဖိနှိပ်ထားသည်။ ၃၅၇ ဂရမ် ကိတ် ခုနစ်ခုကို အတူတကွ စည်းထားခြင်းက ရိုးရာ ထုန်တစ်ခုကို ဖြစ်ပေါ်စေသည်။ ပုံသဏ္ဌာန်တစ်ခုတည်းက အရည်အသွေးကို အာမမခံပါ။ ကုန်ကြမ်း ပစ္စည်းနှင့် သိုလှောင်မှု အခြေအနေတို့က အရသာကို များစွာ ပိုမို ပုံဖော်သည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מהו תה פו־אר?",
+     "p": "פו־אר הוא תה כהה העשוי מצמחי תה בעלי עלים גדולים במחוז יונאן שבסין. חומר הבסיס שלו הוא מאוצ'ה — עלים הנקלים במחבת ואז מיובשים בשמש (שאיצ'ינג) — והתה ממשיך להשתנות לאחר מכן בתסיסה משנית המונעת על ידי מיקרובים. חלק גדול ממנו נדחס לצורות קומפקטיות: עוגות עגולות (בינגצ'ה), לבנים (ג'ואנצ'ה) וטואוצ'ה בצורת קערה. שׂישׁואנגבּאנּה, לינצאנג ואזור פו־אר הם אזורי הייצור הידועים ביותר שלו."
+    },
+    {
+     "h": "גולמי ובשל — שניהם פו־אר אמיתי",
+     "p": "פו־אר בא בשני סוגים. פו־אר גולמי (שנג) הוא מאוצ'ה דחוס או רופף, הנשאר להשתנות לאט לאורך שנים רבות. פו־אר בשל (שו) נעשה בוודוי, או 'ערימה רטובה', שיטה שפותחה בסביבות 1973 במפעלים כמו מפעל התה של קונמינג: המאוצ'ה נערם, מושקה במים ומכוסה כך שתסיסה מיקרוביאלית מתרחשת במהירות, ומקדימה את סוג השינוי שפו־אר גולמי זקוק לשנים כדי להגיע אליו. פו־אר בשל אינו חיקוי מזויף או נחות — הוא סוג אחר של פו־אר, שנעשה לטעם חלק ועמוק בזמן קצר יותר."
+    },
+    {
+     "h": "מתי 'ישן יותר טוב יותר' באמת מתקיים",
+     "p": "ליישון יש משמעות רק כאשר נקודת ההתחלה טובה. העלים חייבים להיות תקינים מלכתחילה, והתה חייב להיות מאוחסן בסביבה נקייה — מאווררת, אך לא לחה יתר על המידה — כדי שהזמן יהפוך לטעם. תה שקלט ריח עובש במחסן חם ולח אינו נעשה תה טוב יהיה גילו אשר יהיה. שפטו לפי מצב העלים ובהירות הניחוח והטעם בכוס, לא לפי השנה המודפסת על העטיפה או גודל המספר על תג המחיר."
+    },
+    {
+     "h": "האם פו־אר אמיתי צריך להריח כמו עובש?",
+     "p": "פו־אר מיושן היטב מריח עמוק ורך — כמו שיזף או פירות מיובשים, עץ ועשבי מרפא עדינים. ריח עובש חד, צורב באף, או ריח מחניק של מרתף לח, אינו אופי תסיסה; הוא סימן שהאחסון השתבש. אם רואים עובש לבן או ירוק על העלים, אל תשתו — זרקו. ניחוח מעט חריג ותה מקולקל הם שני דברים שונים."
+    },
+    {
+     "h": "טענות דיאטה וניקוי רעלים — כמה לסמוך עליהן",
+     "p": "אולי תשמעו שפו־אר יעיל במיוחד לדיאטה או לניקוי רעלים, אך בסופו של דבר הוא עוד תה עם קפאין, לא תרופה. כוס חמה לאחר ארוחה היא הרגל נאה, אך אין לצפות משום כוס תה לפעול כמו תרופה. והשטיפה הראשונה, הנקראת 'שטיפת התה', אינה נועדה להסיר רעל — היא שוטפת אבק ומעירה עלים דחוסים בחוזקה כדי שיוכלו להיפתח."
+    },
+    {
+     "h": "קריאת צורות דחוסות",
+     "p": "פו־אר נדחס לעוגות עגולות (357 גרם הוא גודל מסורתי מקובל), ללבנים ולטואוצ'ה בצורת קן. שבע עוגות של 357 גרם הכרוכות יחד יוצרות טונג מסורתי. הצורה לבדה אינה מבטיחה איכות; חומר הגלם ותנאי האחסון מעצבים את הטעם הרבה יותר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang pu-erh tea?",
+     "p": "Ang pu-erh ay dark tea na gawa sa malalaking dahon ng halamang tsaa sa Yunnan Province ng China. Ang base material nito ay maocha — dahong iniinit sa kawali at saka pinatutuyo sa araw (shaiqing) — at patuloy na nagbabago ang tsaa pagkatapos sa pamamagitan ng post-fermentation na pinapatakbo ng mga mikrobyo. Marami nito ang pinipisil sa siksik na hugis: bilog na cake (bingcha), brick (zhuancha), at hugis-mangkok na tuocha. Ang Xishuangbanna, Lincang, at Pu'er region ang pinakakilala nitong mga lugar na pinagmumulan."
+    },
+    {
+     "h": "Raw at ripe — parehong tunay na pu-erh",
+     "p": "Dalawang uri ang pu-erh. Ang raw (sheng) pu-erh ay maocha na pinisil o iniwang maluwag at hinayaang dahan-dahang magbago sa maraming taon. Ang ripe (shou) pu-erh ay ginagawa gamit ang wodui, o 'wet piling', paraang binuo noong mga 1973 sa mga pabrika tulad ng Kunming Tea Factory: tinatambak ang maocha, winisikan ng tubig, at tinatakpan upang mabilis na tumakbo ang microbial fermentation, na nagdadala ng uri ng pagbabagong kailangan ng raw pu-erh ng mga taon upang maabot. Hindi peke o mababang kopya ang ripe pu-erh — isa itong ibang uri ng pu-erh, na ginawa para sa makinis at malalim na lasa sa mas maikling panahon."
+    },
+    {
+     "h": "Kailan talaga totoo ang 'mas mahusay ang mas matanda'",
+     "p": "May kahulugan lamang ang pagtanda kapag maganda ang pinagsimulan. Dapat maayos ang dahon sa simula, at dapat iimbak ang tsaa sa malinis na kapaligiran — may bentilasyon, ngunit hindi sobrang mamasa-masa — upang maging lasa ang panahon. Ang tsaang nakakuha ng amoy amag sa mainit at mahalumigmig na bodega ay hindi nagiging magandang tsaa gaano man ito katanda. Humatol batay sa kalagayan ng dahon at linaw ng bango at lasa sa tasa, hindi sa taong nakalimbag sa balot o laki ng bilang sa price tag."
+    },
+    {
+     "h": "Dapat bang amoy amag ang tunay na pu-erh?",
+     "p": "Ang mahusay na pinatandang pu-erh ay amoy malalim at banayad — tulad ng jujube o pinatuyong prutas, kahoy, at banayad na halamang gamot. Ang matalas at nakatutusok sa ilong na amoy amag, o ang masikip na amoy ng mamasa-masang silong, ay hindi katangian ng fermentation; tanda ito na naging mali ang pag-iimbak. Kung may nakikita kang puti o luntiang amag sa dahon, huwag itong inumin — itapon ito. Magkaibang bagay ang medyo kakaibang bango at sirang tsaa."
+    },
+    {
+     "h": "Mga pahayag tungkol sa diyeta at detox — gaano dapat pagkatiwalaan",
+     "p": "Maaaring marinig mong lalong mabisa ang pu-erh para sa diyeta o detox, ngunit sa huli isa pa itong tsaang may caffeine, hindi gamot. Mainam na ugali ang mainit na tasa pagkatapos kumain, ngunit walang tasa ng tsaa ang dapat asahang gumana tulad ng gamot. At ang unang banlaw, na tinatawag na 'paghuhugas ng tsaa', ay hindi tungkol sa pag-aalis ng lason — binabanlawan nito ang alikabok at ginigising ang mahigpit na pinisil na dahon upang bumuka ang mga ito."
+    },
+    {
+     "h": "Pagbasa sa mga pinisil na hugis",
+     "p": "Pinipisil ang pu-erh sa bilog na cake (357 g ang tradisyonal na karaniwang laki), brick, at hugis-pugad na tuocha. Pitong 357 g na cake na pinagsama ay bumubuo ng tradisyonal na tong. Hindi ginagarantiya ng hugis lamang ang kalidad; mas hinuhubog ng hilaw na materyal at kalagayan ng pag-iimbak ang lasa."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Chai ya pu-erh ni nini?",
+     "p": "Pu-erh ni chai nyeusi iliyokolea iliyotengenezwa kwa mimea ya chai yenye majani makubwa katika Mkoa wa Yunnan nchini China. Malighafi yake ni maocha — majani yanayokaangwa kikaangoni kisha kukaushwa juani (shaiqing) — na chai huendelea kubadilika baadaye kupitia uchachushaji wa baadaye unaoendeshwa na vijidudu. Nyingi yake hubanwa katika maumbo madogo: keki za mviringo (bingcha), matofali (zhuancha), na tuocha yenye umbo la bakuli. Xishuangbanna, Lincang, na eneo la Pu'er ni maeneo yake ya uzalishaji yanayojulikana zaidi."
+    },
+    {
+     "h": "Mbichi na iliyoiva — zote mbili ni pu-erh halisi",
+     "p": "Pu-erh huja katika aina mbili. Pu-erh mbichi (sheng) ni maocha iliyobanwa au kuachwa ikiwa legevu na kuachwa ibadilike polepole kwa miaka mingi. Pu-erh iliyoiva (shou) hutengenezwa kwa wodui, au 'kurundika kwa unyevu', njia iliyoendelezwa karibu mwaka 1973 katika viwanda kama Kunming Tea Factory: maocha hurundikwa, hunyunyiziwa maji, na hufunikwa ili uchachushaji wa vijidudu uende haraka, ukileta mbele aina ya mabadiliko ambayo pu-erh mbichi inahitaji miaka kufikia. Pu-erh iliyoiva si bandia wala nakala duni — ni aina nyingine ya pu-erh, iliyotengenezwa kwa ladha laini, nzito katika muda mfupi zaidi."
+    },
+    {
+     "h": "Wakati 'ya zamani zaidi ni bora zaidi' inashikilia kweli",
+     "p": "Kuzeeka kuna maana tu wakati mwanzo ni mzuri. Majani lazima yawe mazima mwanzoni, na chai lazima ihifadhiwe katika mazingira safi — yenye uingizaji hewa, lakini si yenye unyevu kupita kiasi — ili muda ugeuke kuwa ladha. Chai iliyochukua harufu ya ukungu katika ghala yenye joto na unyevu haiwi chai nzuri haijalishi inazeeka kiasi gani. Hukumu kwa hali ya majani na uwazi wa harufu na ladha kikombeni, si kwa mwaka uliochapishwa kwenye kifungashio au ukubwa wa namba kwenye lebo ya bei."
+    },
+    {
+     "h": "Je, pu-erh halisi inapaswa kunuka ukungu?",
+     "p": "Pu-erh iliyozeeka vizuri hunuka kwa kina na upole — kama jujube au matunda yaliyokaushwa, mbao, na mimea laini ya dawa. Harufu kali ya ukungu inayochoma pua, au harufu ya kubanwa ya pishi yenye unyevu, si tabia ya uchachushaji; ni dalili kwamba uhifadhi ulienda vibaya. Ukiweza kuona ukungu mweupe au wa kijani juu ya majani, usiinywe — itupe. Harufu isiyo ya kawaida kidogo na chai iliyoharibika ni mambo mawili tofauti."
+    },
+    {
+     "h": "Madai ya kupunguza uzito na kuondoa sumu — uyaamini kiasi gani",
+     "p": "Unaweza kusikia kwamba pu-erh inafaa hasa kwa kupunguza uzito au kuondoa sumu, lakini mwishoni ni chai nyingine yenye kafeini ndani yake, si dawa. Kikombe chenye joto baada ya mlo ni tabia nzuri, lakini hakuna kikombe cha chai kinachopaswa kutarajiwa kufanya kazi kama dawa. Na suuza ya kwanza, inayoitwa 'kuosha chai', si kuhusu kuondoa sumu — huosha vumbi na kuamsha majani yaliyobanwa sana ili yaweze kufunguka."
+    },
+    {
+     "h": "Kusoma maumbo yaliyobanwa",
+     "p": "Pu-erh hubanwa katika keki za mviringo (gramu 357 ni ukubwa wa kawaida wa kitamaduni), matofali, na tuocha yenye umbo la kiota. Keki saba za gramu 357 zilizofungwa pamoja huunda tong ya kitamaduni. Umbo pekee halihakikishi ubora; malighafi na hali ya uhifadhi huunda ladha zaidi sana."
+    }
    ]
   },
   "cat": "basics",
@@ -13881,7 +15426,10 @@ window.TEAFaiCulture = [
    "fi": "Pu-erh houkuttelee enemmän huhuja kuin melkein mikään muu tee. Vanhempi on aina parempi, oikean pu-erhin pitäisi haista homeelta, se tekee ihmeitä laihdutukselle ja puhdistukselle — kuinka paljon siitä on totta? Raan ja kypsän pu-erhin erosta huonosti säilytetyn teen tunnistamiseen tämä artikkeli käy myytit läpi yksi kerrallaan.",
    "km": "តែភូអ៊ែរទាក់ទាញពាក្យចចាមអារ៉ាមច្រើនជាងតែស្ទើរតែគ្រប់ប្រភេទផ្សេងទៀត។ ចាស់ជាងតែល្អជាង តែភូអ៊ែរពិតគួរមានក្លិនផ្សិត វាមានប្រសិទ្ធភាពអស្ចារ្យសម្រាប់ការសម្រកទម្ងន់ និងការបន្សាបជាតិពុល — តើប៉ុន្មាននៃនោះជាការពិត? ពីភាពខុសគ្នារវាងតែភូអ៊ែរឆៅ និងទុំ ដល់ការសម្គាល់តែរក្សាទុកមិនល្អ អត្ថបទនេះរៀបចំទេវកថាម្ដងមួយៗ។",
    "mn": "Пуэр бараг өөр ямар ч цайгаас илүү цуурхал татдаг. Хуучин байх тусам үргэлж сайн, жинхэнэ пуэр хөгц үнэртэй байх ёстой, хоолны дэглэм, хоргүйжүүлэхэд гайхамшигтай ажилладаг — үүний хэр их нь үнэн бэ? Түүхий, боловсорсон пуэрийн ялгаанаас муу хадгалсан цайг таних хүртэл энэ өгүүлэл домгийг нэг нэгээр нь ангилна.",
-   "my": "ပူအာသည် အခြားမည်သည့် လက်ဖက်ထက်မဆို ကောလာဟလများကို ပိုမို ဆွဲဆောင်သည်။ ပိုဟောင်းလေ အမြဲတမ်း ပိုကောင်းလေ၊ စစ်မှန်သော ပူအာသည် မှိုနံ့ ရှိသင့်သည်၊ ၎င်းသည် ကိုယ်အလေးချိန် လျှော့ချခြင်းနှင့် အဆိပ်ထုတ်ခြင်းအတွက် အံ့ဖွယ်အမှုများ လုပ်ဆောင်သည် — ၎င်းအနက် မည်မျှ အမှန်နည်း။ အစိမ်းနှင့် မှည့်သော ပူအာအကြား ကွာခြားမှုမှ ညံ့ဖျင်းစွာ သိုလှောင်ထားသော လက်ဖက်ကို ရှာဖွေခြင်းအထိ ဤဆောင်းပါးတွင် ဒဏ္ဍာရီများကို တစ်ခုချင်းစီ စီစစ်ထားသည်။"
+   "my": "ပူအာသည် အခြားမည်သည့် လက်ဖက်ထက်မဆို ကောလာဟလများကို ပိုမို ဆွဲဆောင်သည်။ ပိုဟောင်းလေ အမြဲတမ်း ပိုကောင်းလေ၊ စစ်မှန်သော ပူအာသည် မှိုနံ့ ရှိသင့်သည်၊ ၎င်းသည် ကိုယ်အလေးချိန် လျှော့ချခြင်းနှင့် အဆိပ်ထုတ်ခြင်းအတွက် အံ့ဖွယ်အမှုများ လုပ်ဆောင်သည် — ၎င်းအနက် မည်မျှ အမှန်နည်း။ အစိမ်းနှင့် မှည့်သော ပူအာအကြား ကွာခြားမှုမှ ညံ့ဖျင်းစွာ သိုလှောင်ထားသော လက်ဖက်ကို ရှာဖွေခြင်းအထိ ဤဆောင်းပါးတွင် ဒဏ္ဍာရီများကို တစ်ခုချင်းစီ စီစစ်ထားသည်။",
+   "he": "פו־אר מושך יותר שמועות מכמעט כל תה אחר. ישן יותר תמיד טוב יותר, פו־אר אמיתי צריך להריח מעובש, הוא עושה פלאים לדיאטה ולניקוי רעלים — כמה מזה נכון? מההבדל בין פו־אר גולמי לבשל ועד זיהוי תה שאוחסן גרוע, מאמר זה ממיין את המיתוסים אחד־אחד.",
+   "tl": "Mas maraming tsismis ang naaakit ng pu-erh kaysa halos anumang ibang tsaa. Laging mas mahusay ang mas matanda, dapat amoy amag ang tunay na pu-erh, kahanga-hanga ito para sa diyeta at detox — gaano karami niyon ang totoo? Mula sa pagkakaiba ng raw at ripe na pu-erh hanggang sa pagtukoy ng masamang pagkaka-imbak na tsaa, inaayos ng artikulong ito ang mga mito nang isa-isa.",
+   "sw": "Pu-erh huvuta uvumi mwingi kuliko karibu chai nyingine yoyote. Ya zamani zaidi daima ni bora zaidi, pu-erh halisi inapaswa kunuka ukungu, hufanya maajabu kwa kupunguza uzito na kuondoa sumu — ni kiasi gani cha hayo ni kweli? Kuanzia tofauti kati ya pu-erh mbichi na iliyoiva hadi kutambua chai iliyohifadhiwa vibaya, makala hii hupanga hadithi hizo moja baada ya nyingine."
   },
   "title": {
    "ar": "شاي بوير: بين الأساطير والحقائق",
@@ -13910,7 +15458,10 @@ window.TEAFaiCulture = [
    "fi": "Pu-erh-tee: myytit ja tosiasiat",
    "km": "តែភូអ៊ែរ៖ ទេវកថា និងការពិត",
    "mn": "Пуэр цай: домог ба баримт",
-   "my": "ပူအာ လက်ဖက်- ဒဏ္ဍာရီများနှင့် အချက်အလက်များ"
+   "my": "ပူအာ လက်ဖက်- ဒဏ္ဍာရီများနှင့် အချက်အလက်များ",
+   "he": "תה פו־אר: מיתוסים ועובדות",
+   "tl": "Pu-erh Tea: Mga Mito at Katotohanan",
+   "sw": "Chai ya Pu-erh: Hadithi na Ukweli"
   }
  },
  {
@@ -14988,6 +16539,132 @@ window.TEAFaiCulture = [
      "h": "နို့သည် လက်ဖက်ရည်ကို အဘယ်ကြောင့် ပြောင်းလဲသနည်း",
      "p": "နို့ ပရိုတင်းများနှင့် အဆီသည် လက်ဖက် တန်နင်များနှင့် ချည်နှောင်ပြီး ဖန်မှုကို နူးညံ့စေကာ အနံ့ကို လုံးဝန်းစေသည်။ ထို့ကြောင့် ပြင်းပြီး တန်နင်များသော လက်ဖက်နက်များသည် နို့နှင့် ကောင်းစွာ တွဲဖက်ပြီး နူးညံ့သော လက်ဖက်စိမ်း သို့မဟုတ် လက်ဖက်ဖြူများသည် ၎င်းအောက်တွင် ၎င်းတို့၏ အနံ့ကို ဆုံးရှုံးသည်။ သကြားသည် ချိုစေရုံသာမက လက်ဖက်ရည် မည်မျှ ဖန်သည်ဟု ခံစားရသည်ကိုလည်း လျော့ကျစေသည်။"
     }
+   ],
+   "he": [
+    {
+     "h": "מהו תה חלב — צירוף אחד, וריאציות אינסופיות",
+     "p": "תה חלב הוא פשוט תה חזק עם חלב ומתיקות, אך אותו צירוף נעשה למשקה שונה בכל מדינה. האם החלב נכנס ראשון או אחרון, האם הוא חלב מאודה או טרי, האם תבלינים או מלח מצטרפים — כל בחירה משנה את הכוס לחלוטין. הצורה העתיקה ביותר היא תה החלב המלוח של נוודי מרכז אסיה, שרתחו תה לבנה עם חלב ושתו אותו כמעט כארוחה כאשר התה היה יקר. תהי החלב המתוקים של בתי הקפה כיום הם רק הפרק האחרון בסיפור הארוך ההוא. כלל אחד מתקיים בכל מקום: התה חייב להיות חלוט חזק מספיק כדי לעמוד מול החלב."
+    },
+    {
+     "h": "הונג קונג — תה גרב המשי וצ'ה צ'אן טנג",
+     "p": "תה החלב של הונג קונג בנוי על ערבוב וסינון. תערובת תה שחור הבנויה בעיקר על ציילון נחליטת בחוזקה רבה, ואז נמזגת הלוך ושוב דרך שק בד ארוך. המזיגה החוזרת מאווררת את התה ומרככת את מרקמו, ומשום שהבד המוכתם בתה דומה לגרב, המשקה זכה לשם 'תה חלב גרב משי'. משתמשים בו בחלב מאודה לא ממותק במקום חלב טרי, ו—נקודה שלעיתים מפספסים—המתיקות באה מסוכר, לא מהחלב; גם עם חלב מרוכז ממותק, תושבי הונג קונג מוסיפים רק מספיק לגוף ומשלימים את המתיקות בסוכר. Lan Fong Yuen, שנפתח ב־1952, נחשב לחלוץ השיטה, ויואניאנג, שבעה חלקי תה חלב לשלושה חלקי קפה, הוא החתימה האחרת של הצ'ה צ'אן טנג. במזנוני הונג קונג, זו עדיין כוס הבוקר ברירת המחדל."
+    },
+    {
+     "h": "טאיוואן — לידת תה הבועות",
+     "p": "בסוף שנות השמונים, טאיוואן לקחה את תה החלב לכיוון שונה לחלוטין: תה קר מנוער לקצף ומוגש עם פניני טפיוקה לעיסות — תה חלב פנינים. Chun Shui Tang בטאיצ'ונג ו־Hanlin Tea Room בטאינאן שניהם טוענים שהמציאו אותו, והוויכוח מעולם לא הוכרע, אך יהיה הראשון אשר יהיה, תה הבועות המשיך לכבוש תפריטי בתי קפה ברחבי העולם. בחירת רמת המתיקות והקרח, הקש הרחב ורשימה הולכת וגדלה של תוספות נעשו לזהותו של תה החלב הטאיוואני. תה שחור הוא הבסיס הקלאסי, אם כי גרסאות תה ירוק יסמין ואולונג נמצאות בכל מקום גם כן."
+    },
+    {
+     "h": "הודו — מסאלה צ'אי, מורתח עם תבלינים",
+     "p": "צ'אי הודי אינו נחליט; הוא מורתח. תה שחור חזק וזול כמו Assam CTC נכנס לסיר עם חלב ומים, יחד עם הל, ג'ינג'ר, קינמון וציפורן, והכול מובא לרתיחה גועשת יחד. לכל משק בית ודוכן יש תערובת התבלינים שלו, ואותה תערובת היא חתימתו. צ'איוואלה ברחוב מחזיקים את סיריהם פועלים כל היום, ומגישים כוסות קטנות או כוסות חרס לא מזוגגות הנקראות קולאד. בדרך כלל הוא ממותק בנדיבות וחלבי מספיק כדי להיחשב ארוחה קטנה. תרבות התה שנשתלה בעידן הקולוניאלי פגשה את תבליני הודו ונעשתה למשהו חדש לגמרי."
+    },
+    {
+     "h": "תאילנד ומלזיה — צ'ה ין וטה טאריק",
+     "p": "צ'ה ין של תאילנד מתחיל בתה חזק החלוט מתערובת תה תאילנדית, מעורבב עם חלב מרוכז ממותק, נמזג על כוס מלאה קרח, ומסתיים בציפה של חלב מאודה מעל. הזוהר הכתום שלו בא מתערובות תאילנדיות המוסיפות חומרי טעם כמו וניל לעלה, ומתיקותו העשירה נועדה לעמוד לצד אוכל חריף. טה טאריק של מלזיה, מילולית 'תה משוך', נעשה במזיגת תה חלב חם הלוך ושוב בין שני כלים מגובה, מה שבונה קצף ומביא אותו לטמפרטורת שתייה. הטכניקה צמחה בדוכני המאמאק שמפעילים רוכלים מוסלמים מהודו; ככל שהמשיכה ארוכה יותר, כך הקצף משיי יותר. שני המשקאות שמים את המתיקות העמוקה של חלב מרוכז במרכז."
+    },
+    {
+     "h": "בריטניה — חלב קודם, או תה קודם?",
+     "p": "בבריטניה, התקן הוא מעט חלב הנוסף לתה שחור — 'תה' שם פירושו בדרך כלל תה חלב, כה עמוק הוא שזור בחיי היומיום. הבחירה בין MIF (חלב קודם) ל־TIF (תה קודם) מלבה ויכוח כבר למעלה מ־150 שנה. החברה המלכותית לכימיה ייעצה פעם חלב קודם, משום שקזאין, רוב חלבון החלב, מתפרק מעל 75°C ויכול לשנות את הטעם. אין תשובה מוכרעת, עם זאת; רוב האנשים פשוט מכינים אותו כפי שגדלו איתו."
+    },
+    {
+     "h": "תה חלב מלכותי וערפל לונדון — תהי חלב של בתי קפה",
+     "p": "תה החלב המלכותי של יפן הלך בדרך ההפוכה מהכוס הבריטית. השם נרשם ונמכר על ידי Lipton ב־1965, והוגש לראשונה על ידי חברת השותפות של Lipton בקיוטו. במקום לחלוט תה ולהוסיף חלב, כמות קטנה של מים חולטת את העלים בחוזקה, חלב נוסף ומחומם יחד במחבת — או שהעלים מורתחים ישירות בחלב — ויוצרים משקה עשיר וקרמי בהרבה. למרות השם, אין לו קשר למלוכה. ערפל לונדון של קנדה הוא תה חלב שנולד בבית קפה והתחיל בוונקובר בשנות התשעים: ארל גריי עם חלב מוקצף באדים וסירופ וניל, כשה'ערפל' הוא הקצף החיוור של החלב המוקצף. להכנתו, צפו את הכוס בסירופ וניל, המסו סוכר בארל גריי חלוט בחוזקה, ואז מזגו חלב מחומם ביחס של שני חלקי חלב לחלק תה אחד, ועד חלקים שווים. אחריו באו וריאציות בשמות ערים, כמו ערפל סיאטל עם חלב סויה וסירופ אגוזי לוז, ערפל דבלין העשוי בתה ארוחת בוקר אירי, וערפל ויקטוריה עם לבנדר."
+    },
+    {
+     "h": "מלח וחמאה — מונגוליה וטיבט",
+     "p": "לא כל תה חלב מתוק. סואוטאי צאי של מונגוליה הוא תה לבנה מורתח עם חלב ומים, מתובל במלח, ולעיתים מועשר בדגן קלוי או בחמאה — מזון מחמם בערבה הקרה, הנשתה יותר כמזון מאשר כקינוח. תה החמאה של טיבט, פו צ'ה, נעשה בחביצת תה חזק עם חמאת יאק ומלח עד שהשומן מתחלב; בגובה רב אנשים עשויים לשתות עשרות כוסות ביום. בשניהם, מלח ושומן עשיר תופסים את מקום הסוכר, תזכורת שתה החלב התחיל כמחיה, לא כפינוק."
+    },
+    {
+     "h": "הכנה בבית — שלושה מתכוני ויקי",
+     "p": "לדרך הונג קונג, חלטו עלים מעורבבים בערך כפול מהרגיל, סננו אותם הלוך ושוב דרך בד או מסננת דקה, שימו חלב מאודה לא ממותק בכוס תחילה, מזגו את התה החם עליו, והמתיקו בסוכר. לשתי כוסות, 12 גרם עלים ב־500 מ\"ל מים עם 60–70 מ\"ל חלב מאודה לכוס עובדים היטב. תה חלב מלכותי עוקב אחר המתכון המובא בוויקיפדיה וב־Namu Wiki: הביאו 80–100 מ\"ל מים לרתיחה במחבת קטנה, הוסיפו 4–6 גרם עלים למשך 2–3 דקות, מזגו 80–200 מ\"ל חלב, חממו לאט על אש נמוכה, והסירו וסננו לפני שהחלב רותח — המשיכו לערבב כדי שהחלב לא ייתפס ויישרף. הגרסה הבריטית הפשוטה ביותר חולטת שקית תה אחת (3 גרם עלים) ב־200–300 מ\"ל מים רותחים למשך 3–4 דקות, ואז מוסיפה חלב וסוכר; בריטניה בערך תשעה חלקי תה לחלק חלב אחד, ואילו הטעם הקוריאני נע מ־1:1 עד 4:1. שמרו תה חלב ביתי במקרר ושתו אותו באותו יום, ואם הקפאין מפריע לכם, הגבילו אותו לשעות המוקדמות."
+    },
+    {
+     "h": "מדוע חלב משנה תה",
+     "p": "חלבוני החלב והשומן נקשרים לטאנינים שבתה, מרככים עפיצות ומעגלים ניחוח. לכן תה שחור חזק ועשיר בטאנינים משתלב היטב עם חלב, ואילו תה ירוק או לבן עדין מאבד את ניחוחו תחתיו. סוכר לא רק ממתיק אלא גם מפחית כמה עפיץ התה מרגיש."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang milk tea — isang pares, walang katapusang baryasyon",
+     "p": "Simpleng matapang na tsaa na may gatas at tamis ang milk tea, ngunit ang isang pares na iyon ay naging ibang inumin sa bawat bansa. Kung nauuna o nahuhuli ang gatas, kung evaporated milk o sariwa, kung sumasama ang pampalasa o asin — binabago ng bawat pagpipilian nang lubusan ang tasa. Ang pinakamatandang anyo ay ang maalat na milk tea ng mga nomad sa Central Asia, na nagpakulo ng brick tea kasama ng gatas at ininom ito halos bilang pagkain noong mahalaga ang tsaa. Ang matatamis na café milk tea ngayon ay pinakabagong kabanata lamang ng mahabang kuwentong iyon. Isang tuntunin ang umiiral saanman: dapat timplahin nang sapat na matapang ang tsaa upang makasabay sa gatas."
+    },
+    {
+     "h": "Hong Kong — silk-stocking tea at ang cha chaan teng",
+     "p": "Nakabatay ang Hong Kong milk tea sa paghahalo at pagsasala. Ang halo ng black tea na pangunahin nakabatay sa Ceylon ay tinitimpla nang napakatapang, saka ibinubuhos nang pabalik-balik sa mahabang supot na tela. Ang paulit-ulit na pagbuhos ay nagpapahangin sa tsaa at nagpapalambot ng tekstura nito, at dahil kahawig ng medyas ang telang nabahiran ng tsaa, nakakuha ang inumin ng pangalang 'silk-stocking milk tea'. Gumagamit ito ng evaporated milk na walang asukal sa halip na sariwang gatas, at — puntong madalas hindi napapansin — nagmumula ang tamis sa asukal, hindi sa gatas; kahit may sweetened condensed milk, sapat lamang para sa katawan ang idinaragdag ng mga taga-Hong Kong at pinupunan ng asukal ang tamis. Ang Lan Fong Yuen, na binuksan noong 1952, ang kinikilalang nagpasimula ng paraan, at ang yuanyang, pitong bahagi milk tea sa tatlong bahagi kape, ang isa pang natatanging inumin ng cha chaan teng. Sa mga diner ng Hong Kong, ito pa rin ang karaniwang tasa sa umaga."
+    },
+    {
+     "h": "Taiwan — ang kapanganakan ng bubble tea",
+     "p": "Noong huling bahagi ng 1980s, dinala ng Taiwan ang milk tea sa lubos na ibang direksiyon: iced tea na inalog hanggang bumula at inihain kasama ng malalambot na tapioca pearl — pearl milk tea. Parehong inaangkin ng Chun Shui Tang sa Taichung at Hanlin Tea Room sa Tainan na sila ang nag-imbento nito, at hindi pa nareresolba ang pagtatalo, ngunit sinuman ang nauna, patuloy na sinakop ng bubble tea ang mga menu ng café sa buong mundo. Ang pagpili ng antas ng tamis at yelo, ang malapad na straw, at ang patuloy na lumalaking listahan ng topping ang naging pagkakakilanlan ng Taiwanese milk tea. Black tea ang klasikong base, bagaman nasa lahat ng dako rin ang jasmine green tea at oolong na bersiyon."
+    },
+    {
+     "h": "India — masala chai, pinakulo kasama ng pampalasa",
+     "p": "Hindi ibinababad ang Indian chai; pinakukulo ito. Ang matapang at murang black tea tulad ng Assam CTC ay inilalagay sa kaldero kasama ng gatas at tubig, kasama ng cardamom, luya, cinnamon at cloves, at sabay-sabay pinakukulo ang lahat nang malakas. Bawat sambahayan at puwesto ay may sariling halo ng pampalasa, at ang halong iyon ang lagda nito. Pinananatiling umaandar ng mga street chaiwala ang kanilang kaldero buong araw, na naghahain ng maliliit na baso o hindi glazed na tasang luwad na tinatawag na kulhad. Karaniwan itong saganang pinatamis at sapat na magatas upang mabilang bilang maliit na pagkain. Nakipagtagpo ang kulturang tsaa na itinanim noong panahong kolonyal sa mga pampalasa ng India at naging lubos na bago."
+    },
+    {
+     "h": "Thailand at Malaysia — cha yen at teh tarik",
+     "p": "Nagsisimula ang cha yen ng Thailand sa matapang na tsaang tinimpla mula sa Thai tea mix, hinaluan ng sweetened condensed milk, ibinuhos sa tasang puno ng yelo, at tinapos ng lutang na evaporated milk sa ibabaw. Nagmumula ang kulay kahel nito sa Thai blend na nagdaragdag ng pampalasa tulad ng vanilla sa dahon, at ginawa ang mayaman nitong tamis upang makasabay sa maanghang na pagkain. Ang teh tarik ng Malaysia, literal na 'hinilang tsaa', ay ginagawa sa pagbuhos ng mainit na milk tea nang pabalik-balik sa pagitan ng dalawang sisidlan mula sa taas, na bumubuo ng bula at nagdadala nito sa temperaturang maiinom. Lumago ang teknik sa mga mamak stall na pinapatakbo ng Indian Muslim na tindero; habang mas mahaba ang paghila, mas makinis ang bula. Inilalagay ng parehong inumin sa gitna ang malalim na tamis ng condensed milk."
+    },
+    {
+     "h": "Britain — gatas muna, o tsaa muna?",
+     "p": "Sa Britain, pamantayan ang kaunting gatas na idinaragdag sa black tea — karaniwang nangangahulugang milk tea ang 'tea' doon, gayon kalalim itong nakaugnay sa pang-araw-araw na buhay. Ang pagpipilian sa pagitan ng MIF (milk in first) at TIF (tea in first) ay nagpasiklab ng debate nang mahigit 150 taon. Minsang ipinayo ng Royal Society of Chemistry ang gatas muna, dahil ang casein, karamihan ng protina ng gatas, ay nade-denature sa mahigit 75°C at maaaring magbago ng lasa. Gayunman, walang napagkasunduang sagot; karamihan ay ginagawa lamang ito sa paraang kinalakhan nila."
+    },
+    {
+     "h": "Royal milk tea at London fog — mga café milk tea",
+     "p": "Tumahak ang royal milk tea ng Japan sa kabaligtarang landas mula sa British na tasa. Inirehistro at ibinenta ng Lipton ang pangalan noong 1965, unang inihain ng kasosyong kompanya ng Lipton sa Kyoto. Sa halip na ibabad ang tsaa at dagdagan ng gatas, kaunting tubig ang nagtitimpla nang matapang sa dahon, idinaragdag ang gatas at sabay iniinit sa kawali — o direktang pinakukulo nang dahan-dahan ang dahon sa gatas — na gumagawa ng mas mayaman at mas creamy na inumin. Sa kabila ng pangalan, wala itong kinalaman sa royalty. Ang London fog ng Canada ay café-born na milk tea na nagsimula sa Vancouver noong 1990s: Earl Grey na may steamed milk at vanilla syrup, ang 'fog' ay ang maputlang bula ng steamed milk. Upang gawin ito, pahiran ang tasa ng vanilla syrup, tunawin ang asukal sa matapang na tinimplang Earl Grey, saka ibuhos ang ininit na gatas sa dalawang bahagi gatas sa isang bahagi tsaa, hanggang magkapantay. Sumunod ang mga baryanteng ipinangalan sa lungsod, tulad ng Seattle fog na may soy milk at hazelnut syrup, Dublin fog na gawa sa Irish breakfast tea, at Victoria fog na may lavender."
+    },
+    {
+     "h": "Asin at mantikilya — Mongolia at Tibet",
+     "p": "Hindi lahat ng milk tea ay matamis. Ang süütei tsai ng Mongolia ay brick tea na pinakulo kasama ng gatas at tubig, tinimplahan ng asin, at kung minsan pinayaman ng inihaw na butil o mantikilya — nakapagpapainit na pangunahing pagkain sa malamig na steppe, iniinom nang higit bilang pagkain kaysa panghimagas. Ang butter tea ng Tibet, po cha, ay ginagawa sa paghahalo nang malakas ng matapang na tsaa kasama ng yak butter at asin hanggang mag-emulsify ang taba; sa mataas na lugar maaaring uminom ang mga tao ng dose-dosenang tasa bawat araw. Sa pareho, pumapalit ang asin at mayamang taba sa asukal, paalala na nagsimula ang milk tea bilang sustansiya, hindi meryenda."
+    },
+    {
+     "h": "Paggawa nito sa bahay — tatlong wiki recipe",
+     "p": "Para sa paraang Hong Kong, timplahin ang pinaghalong dahon nang mga dalawang ulit na mas matapang kaysa karaniwan, salain ang mga ito nang pabalik-balik sa tela o pinong salaan, ilagay muna ang evaporated milk na walang asukal sa tasa, ibuhos ang mainit na tsaa dito, at patamisin ng asukal. Para sa dalawang tasa, mahusay ang 12g dahon sa 500ml tubig na may 60–70ml evaporated milk bawat tasa. Sumusunod ang royal milk tea sa recipe na dala ng Wikipedia at Namu Wiki: pakuluin ang 80–100ml tubig sa maliit na kawali, idagdag ang 4–6g dahon nang 2–3 minuto, ibuhos ang 80–200ml gatas, dahan-dahang initin sa mahinang apoy, at alisin at salain bago kumulo ang gatas — patuloy na haluin upang hindi dumikit at masunog ang gatas. Ang pinakasimpleng British na bersiyon ay nagbababad ng isang tea bag (3g dahon) sa 200–300ml kumukulong tubig nang 3–4 minuto, saka nagdaragdag ng gatas at asukal; mga siyam na bahagi tsaa sa isang bahagi gatas ang takbo sa Britain, habang ang panlasang Korean ay mula 1:1 hanggang 4:1. Panatilihing nakarefrigerator ang homemade milk tea at inumin ito sa parehong araw, at kung nakakaabala sa iyo ang caffeine, panatilihin ito sa mas maagang oras."
+    },
+    {
+     "h": "Bakit binabago ng gatas ang tsaa",
+     "p": "Ang protina at taba ng gatas ay bumibigkis sa tannin ng tsaa, na nagpapalambot ng paklang at nagpapabilog ng bango. Kaya mahusay ipares sa gatas ang matapang at matannin na black tea, habang nawawala ang bango ng maselang green o white tea sa ilalim nito. Hindi lamang nagpapatamis ang asukal kundi nagpapababa rin kung gaano kapaklang ang pakiramdam sa tsaa."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Chai ya maziwa ni nini — mchanganyiko mmoja, tofauti zisizo na mwisho",
+     "p": "Chai ya maziwa ni chai kali tu yenye maziwa na utamu, lakini mchanganyiko huo mmoja ukawa kinywaji tofauti katika kila nchi. Ikiwa maziwa huingia kwanza au mwisho, ikiwa ni maziwa yaliyovukizwa au mapya, ikiwa viungo au chumvi huungana — kila chaguo hubadili kikombe kabisa. Umbo la zamani zaidi ni chai ya maziwa yenye chumvi ya wahamaji wa Asia ya Kati, ambao walichemsha chai ya tofali na maziwa na kuinywa karibu kama mlo wakati chai ilikuwa ya thamani. Chai tamu za maziwa za mikahawa za leo ni sura ya hivi karibuni tu ya hadithi hiyo ndefu. Kanuni moja hushikilia kila mahali: chai lazima itengenezwe kwa nguvu ya kutosha kustahimili maziwa."
+    },
+    {
+     "h": "Hong Kong — chai ya soksi ya hariri na cha chaan teng",
+     "p": "Chai ya maziwa ya Hong Kong hujengwa juu ya kuchanganya na kuchuja. Mchanganyiko wa chai nyeusi uliojengwa hasa juu ya Ceylon hutengenezwa kwa nguvu sana, kisha humiminwa huku na kule kupitia mfuko mrefu wa kitambaa. Kumimina kunakorudiwa huingiza hewa kwenye chai na kulainisha umbile lake, na kwa sababu kitambaa kilichotiwa madoa na chai hufanana na soksi, kinywaji kilipata jina 'chai ya maziwa ya soksi ya hariri'. Hutumia maziwa yaliyovukizwa yasiyotiwa sukari badala ya maziwa mapya, na — jambo linalokosekana mara nyingi — utamu hutoka kwenye sukari, si kutoka kwenye maziwa; hata kwa maziwa yaliyokolea yaliyotiwa sukari, watu wa Hong Kong huongeza ya kutosha tu kwa mwili na kukamilisha utamu kwa sukari. Lan Fong Yuen, iliyofunguliwa mwaka 1952, inasifiwa kwa kuanzisha njia hiyo, na yuanyang, sehemu saba za chai ya maziwa kwa sehemu tatu za kahawa, ni kinywaji kingine mashuhuri cha cha chaan teng. Katika mikahawa ya Hong Kong, hii bado ni kikombe cha kawaida cha asubuhi."
+    },
+    {
+     "h": "Taiwan — kuzaliwa kwa chai ya viputo",
+     "p": "Mwishoni mwa miaka ya 1980, Taiwan ilichukua chai ya maziwa katika mwelekeo tofauti kabisa: chai yenye barafu iliyotikiswa hadi kuwa povu na kutolewa na lulu za tapioca zinazotafunika — chai ya maziwa ya lulu. Chun Shui Tang huko Taichung na Hanlin Tea Room huko Tainan zote hudai kuwa ziliivumbua, na hoja haijawahi kutatuliwa, lakini yeyote aliyekuwa wa kwanza, chai ya viputo iliendelea kutawala menyu za mikahawa duniani kote. Kuchagua kiwango chako cha utamu na barafu, mrija mpana, na orodha inayokua daima ya nyongeza za juu ikawa utambulisho wa chai ya maziwa ya Taiwan. Chai nyeusi ni msingi wa kawaida, ingawa aina za chai ya kijani ya jasmine na oolong ziko kila mahali pia."
+    },
+    {
+     "h": "India — masala chai, iliyochemshwa na viungo",
+     "p": "Chai ya India hailowekwi; huchemshwa. Chai nyeusi kali, isiyo ghali kama Assam CTC huingia sufuriani na maziwa na maji, pamoja na iliki, tangawizi, mdalasini na karafuu, na kila kitu huletwa kuchemka kwa nguvu pamoja. Kila kaya na kibanda kina mchanganyiko wake wa viungo, na mchanganyiko huo ndio alama yake. Wachai wa mitaani huweka sufuria zao zikiendelea siku nzima, wakitoa glasi ndogo au vikombe vya udongo visivyong'arishwa vinavyoitwa kulhad. Kwa kawaida hutiwa sukari kwa wingi na maziwa ya kutosha kuhesabiwa kama mlo mdogo. Utamaduni wa chai uliopandwa katika enzi ya ukoloni ulikutana na viungo vya India na kuwa kitu kipya kabisa."
+    },
+    {
+     "h": "Thailand na Malaysia — cha yen na teh tarik",
+     "p": "Cha yen ya Thailand huanza na chai kali iliyotengenezwa kwa mchanganyiko wa chai wa Thailand, hukorogwa na maziwa yaliyokolea yaliyotiwa sukari, humiminwa juu ya kikombe kilichojaa barafu, na humalizwa na maziwa yaliyovukizwa yanayoelea juu. Mwangaza wake wa machungwa hutoka kwenye michanganyiko ya Thailand inayoongeza vionjo kama vanilla kwenye jani, na utamu wake mzito hutengenezwa kusimama kando ya chakula chenye viungo vikali. Teh tarik ya Malaysia, kihalisi 'chai iliyovutwa', hutengenezwa kwa kumimina chai ya maziwa yenye joto huku na kule kati ya vyombo viwili kutoka juu, jambo linalojenga povu na kuileta kwenye joto la kunywa. Mbinu hiyo ilikua katika vibanda vya mamak vinavyoendeshwa na wachuuzi Waislamu wa India; kadiri uvutaji unavyokuwa mrefu zaidi, ndivyo povu linavyokuwa laini zaidi. Vinywaji vyote viwili huweka utamu mzito wa maziwa yaliyokolea katikati."
+    },
+    {
+     "h": "Uingereza — maziwa kwanza, au chai kwanza?",
+     "p": "Nchini Uingereza, kiwango ni maziwa kidogo yanayoongezwa kwenye chai nyeusi — 'chai' huko kwa kawaida humaanisha chai ya maziwa, kwa undani kiasi hicho imefumwa katika maisha ya kila siku. Chaguo kati ya MIF (maziwa kwanza) na TIF (chai kwanza) limechochea mjadala kwa zaidi ya miaka 150. Royal Society of Chemistry mara moja ilishauri maziwa kwanza, kwa sababu casein, protini nyingi ya maziwa, huharibika juu ya 75°C na inaweza kubadili ladha. Hakuna jibu lililotatuliwa, hata hivyo; watu wengi huitengeneza tu jinsi walivyokulia nayo."
+    },
+    {
+     "h": "Chai ya maziwa ya kifalme na London fog — chai za maziwa za mikahawa",
+     "p": "Chai ya maziwa ya kifalme ya Japan ilichukua njia iliyo kinyume na kikombe cha Uingereza. Jina lilisajiliwa na kuuzwa na Lipton mwaka 1965, ikitolewa kwa mara ya kwanza na kampuni mshirika ya Lipton huko Kyoto. Badala ya kuloweka chai na kuongeza maziwa, kiasi kidogo cha maji hutengeneza majani kwa nguvu, maziwa huongezwa na kupashwa joto pamoja kikaangoni — au majani huchemshwa moja kwa moja katika maziwa — na kutengeneza kinywaji chenye utajiri na krimu zaidi sana. Licha ya jina, haina uhusiano wowote na ufalme. London fog ya Canada ni chai ya maziwa iliyozaliwa mkahawani iliyoanza Vancouver katika miaka ya 1990: Earl Grey yenye maziwa yaliyovukizwa na sharubati ya vanilla, 'ukungu' ukiwa povu jepesi la maziwa yaliyovukizwa. Ili kuitengeneza, paka kikombe kwa sharubati ya vanilla, yeyusha sukari katika Earl Grey iliyotengenezwa kwa nguvu, kisha mimina maziwa yaliyopashwa joto kwa uwiano wa sehemu mbili za maziwa kwa sehemu moja ya chai, hadi sehemu sawa. Aina zenye majina ya miji zilifuata, kama Seattle fog yenye maziwa ya soya na sharubati ya hazelnut, Dublin fog iliyotengenezwa kwa chai ya kifungua kinywa ya Ireland, na Victoria fog yenye lavender."
+    },
+    {
+     "h": "Chumvi na siagi — Mongolia na Tibet",
+     "p": "Si chai zote za maziwa ni tamu. Süütei tsai ya Mongolia ni chai ya tofali iliyochemshwa na maziwa na maji, iliyotiwa chumvi, na wakati mwingine kuongezewa nafaka iliyookwa au siagi — chakula kikuu cha kupasha joto katika nyika baridi, kinachonywewa zaidi kama chakula kuliko kitindamlo. Chai ya siagi ya Tibet, po cha, hutengenezwa kwa kupiga chai kali na siagi ya yak na chumvi hadi mafuta yachanganyike; katika mwinuko wa juu watu wanaweza kunywa makumi ya vikombe kwa siku. Katika zote mbili, chumvi na mafuta mazito huchukua nafasi ya sukari, ukumbusho kwamba chai ya maziwa ilianza kama lishe, si kitamu."
+    },
+    {
+     "h": "Kuitengeneza nyumbani — mapishi matatu ya wiki",
+     "p": "Kwa njia ya Hong Kong, tengeneza majani yaliyochanganywa kwa nguvu takriban mara mbili ya kawaida, yachuje huku na kule kupitia kitambaa au kichujio laini, weka maziwa yaliyovukizwa yasiyotiwa sukari kikombeni kwanza, mimina chai yenye joto juu yake, na tia sukari. Kwa vikombe viwili, gramu 12 za majani katika mililita 500 za maji na mililita 60–70 za maziwa yaliyovukizwa kwa kikombe hufanya kazi vizuri. Chai ya maziwa ya kifalme hufuata mapishi yanayobebwa katika Wikipedia na Namu Wiki: chemsha mililita 80–100 za maji katika kikaango kidogo, ongeza gramu 4–6 za majani kwa dakika 2–3, mimina mililita 80–200 za maziwa, yapashe moto polepole kwa moto mdogo, na yatoe na kuchuja kabla maziwa hayajachemka — endelea kukoroga ili maziwa yasishike na kuungua. Aina rahisi zaidi ya Uingereza huloweka mfuko mmoja wa chai (gramu 3 za majani) katika mililita 200–300 za maji yanayochemka kwa dakika 3–4, kisha huongeza maziwa na sukari; Uingereza hutumia takriban sehemu tisa za chai kwa sehemu moja ya maziwa, ilhali ladha za Korea huenda kutoka 1:1 hadi 4:1. Weka chai ya maziwa iliyotengenezwa nyumbani kwenye jokofu na uinywe siku hiyo hiyo, na ikiwa kafeini inakusumbua, iweke katika saa za mapema zaidi."
+    },
+    {
+     "h": "Kwa nini maziwa hubadili chai",
+     "p": "Protini na mafuta ya maziwa hufungamana na tannins za chai, kulainisha ukakasi na kuizungusha harufu. Ndiyo sababu chai nyeusi kali, zenye tannin nyingi huendana vizuri na maziwa, ilhali chai nyororo za kijani au nyeupe hupoteza harufu yao chini yake. Sukari si tu hutia utamu bali pia hupunguza jinsi chai inavyohisiwa kuwa na ukakasi."
+    }
    ]
   },
   "cat": "basics",
@@ -15026,7 +16703,10 @@ window.TEAFaiCulture = [
    "fi": "Mustan teen ja maidon yksinkertainen pari muuttui Hongkongin silkkisukaksi, Taiwanin kuplateeksi, Intian masala chaiksi ja Mongolian suolatuksi maitoteeksi. Kierros maailman maitoteisiin, niiden tarinoihin ja siihen, kuinka tehdä niitä kotona.",
    "km": "ការផ្គូផ្គងសាមញ្ញនៃតែខ្មៅ និងទឹកដោះគោបានក្លាយជាតែស្រោមជើងសូត្រហុងកុង តែគុជតៃវ៉ាន់ ម៉ាសាឡាឆៃឥណ្ឌា និងតែទឹកដោះគោប្រៃម៉ុងហ្គោលី។ ដំណើរកម្សាន្តតែទឹកដោះគោពិភពលោក រឿងរបស់វា និងរបៀបធ្វើវានៅផ្ទះ។",
    "mn": "Хар цай, сүүний энгийн хослол Хонконгийн торгон оймсон цай, Тайваний бөмбөлөгт цай, Энэтхэгийн масала чай, Монголын давстай сүүтэй цай болсон. Дэлхийн сүүтэй цай, тэдгээрийн түүх, гэртээ хэрхэн хийх аялал.",
-   "my": "လက်ဖက်နက်နှင့် နို့၏ ရိုးရှင်းသော တွဲဖက်မှုသည် ဟောင်ကောင်၏ ပိုးခြေအိတ် လက်ဖက်ရည်၊ ထိုင်ဝမ်၏ ပူဖောင်း လက်ဖက်ရည်၊ အိန္ဒိယ၏ မဆလာ ချိုင်နှင့် မွန်ဂိုလီးယား၏ ဆားပါသော နို့လက်ဖက်ရည် ဖြစ်လာခဲ့သည်။ ကမ္ဘာ့ နို့လက်ဖက်ရည်များ၊ ၎င်းတို့၏ ဇာတ်လမ်းများနှင့် အိမ်တွင် ၎င်းတို့ကို မည်သို့ ပြုလုပ်ရမည်ဟူသော ခရီးစဉ်တစ်ခု။"
+   "my": "လက်ဖက်နက်နှင့် နို့၏ ရိုးရှင်းသော တွဲဖက်မှုသည် ဟောင်ကောင်၏ ပိုးခြေအိတ် လက်ဖက်ရည်၊ ထိုင်ဝမ်၏ ပူဖောင်း လက်ဖက်ရည်၊ အိန္ဒိယ၏ မဆလာ ချိုင်နှင့် မွန်ဂိုလီးယား၏ ဆားပါသော နို့လက်ဖက်ရည် ဖြစ်လာခဲ့သည်။ ကမ္ဘာ့ နို့လက်ဖက်ရည်များ၊ ၎င်းတို့၏ ဇာတ်လမ်းများနှင့် အိမ်တွင် ၎င်းတို့ကို မည်သို့ ပြုလုပ်ရမည်ဟူသော ခရီးစဉ်တစ်ခု။",
+   "he": "הצירוף הפשוט של תה שחור וחלב נעשה לתה גרב המשי של הונג קונג, תה הבועות של טאיוואן, מסאלה צ'אי של הודו ותה החלב המלוח של מונגוליה. סיור בתהי החלב בעולם, סיפוריהם, וכיצד להכין אותם בבית.",
+   "tl": "Ang simpleng pagpapares ng black tea at gatas ay naging silk-stocking tea ng Hong Kong, bubble tea ng Taiwan, masala chai ng India at maalat na milk tea ng Mongolia. Paglilibot sa mga milk tea ng mundo, kanilang mga kuwento, at kung paano gawin ang mga ito sa bahay.",
+   "sw": "Mchanganyiko rahisi wa chai nyeusi na maziwa ukawa chai ya soksi ya hariri ya Hong Kong, chai ya viputo ya Taiwan, masala chai ya India na chai ya maziwa yenye chumvi ya Mongolia. Ziara ya chai za maziwa za dunia, hadithi zao, na jinsi ya kuzitengeneza nyumbani."
   },
   "title": {
    "ar": "شايات الحليب حول العالم",
@@ -15055,7 +16735,10 @@ window.TEAFaiCulture = [
    "fi": "Maailman maitoteet",
    "km": "តែទឹកដោះគោពិភពលោក",
    "mn": "Дэлхийн сүүтэй цайнууд",
-   "my": "ကမ္ဘာ့ နို့လက်ဖက်ရည်များ"
+   "my": "ကမ္ဘာ့ နို့လက်ဖက်ရည်များ",
+   "he": "תהי החלב בעולם",
+   "tl": "Mga Milk Tea ng Mundo",
+   "sw": "Chai za Maziwa za Dunia"
   }
  },
  {
@@ -15701,6 +17384,84 @@ window.TEAFaiCulture = [
      "h": "အဆင့်များနှင့် ဈေးနှုန်း",
      "p": "အဆင့် အက္ခရာများသည် အရွက် အရွယ်အစားနှင့် အညွန့် အချိုးကို မှတ်တမ်းတင်သဖြင့် တူညီသော အဆင့်သည် မူလဒေသနှင့် ရိတ်သိမ်းချိန်အလိုက် ဈေးနှုန်းတွင် များစွာ ကွာခြားနိုင်သည်။ အညွန့်များသော အဆင့်များသည် ပစ္စည်းသည် ရှားပါးသောကြောင့် ပိုမို ကုန်ကျလေ့ရှိသော်လည်း ကျိုးပဲ့ထားသော အရွက် အဆင့်များသည် ပိုပြင်းသော ခွက်တစ်ခွက် လိုချင်သော သောက်သူများနှင့် သင့်တော်နိုင်သည်။ အဆင့်နှင့်အတူ မူလဒေသ၊ ရိတ်သိမ်းရာသီနှင့် ပြုပြင်ပုံကို ဖတ်ပါ။"
     }
+   ],
+   "he": [
+    {
+     "h": "דרגות מתארות את צורת העלה, לא את טעמו",
+     "p": "האותיות שעל אריזות תה שחור — Orange Pekoe, FOP, BOPF — הן 'דרגות' שהתגבשו בסחר התה הבריטי. דרגה כאן אינה דירוג איכות כמו גבוה, בינוני ונמוך; היא קוד לגודל העלה המוכן ולכמה ניצן צעיר (tip) מעורבב בו. עלים שלמים גדולים נמצאים בראש, עלים שבורים דק בתחתית. ל'Orange' אין קשר לפרי — הסיפור המסופר בהרחבה מייחס זאת לבית אורנז' ההולנדי."
+    },
+    {
+     "h": "סולם העלה השלם — OP עד SFTGFOP",
+     "p": "קו הבסיס הוא OP (Orange Pekoe), דרגת העלה השלם התקנית. כל אות נוספת מעלה את שיעור הניצנים ואת הזהירות במיון. FOP (Flowery Orange Pekoe) כולל ניצנים צעירים; ה־G ב־GFOP הוא Golden (קצות זהב), ה־T ב־TGFOP הוא Tippy (עשיר בקצות), ה־F ב־FTGFOP הוא Finest, וה־S ב־SFTGFOP הוא Special. 1 בסוף מסמן בדרך כלל את המנה הטובה יותר בתוך גן אחד. אבל סולם זה הוא בעיקר השיטה ההודית והסרי־לנקית — מחרוזת אותיות ארוכה יותר אינה פירושה אוטומטית תה טעים יותר."
+    },
+    {
+     "h": "דרגות עלה שבור — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) הוא עלה שלם שנשבר לקטן. קטנים עוד יותר באים BOPF (Broken Orange Pekoe Fannings), ואז Fannings, ואז Dust. עלים קטנים נחליטים מהר ובחוזקה, ולכן הם ממלאים שקיות תה, תהי חלב ותה שחור CTC. מדרגה נמוכה יותר אינה איכות גרועה יותר — היא תפקיד שונה: כאשר רוצים כוס חזקה בבוקר, עלה שבור הוא בדיוק הנכון."
+    },
+    {
+     "h": "כל מדינה כותבת זאת אחרת",
+     "p": "דרגות אותיות אלה מתרכזות באסאם ובדרג'ילינג מהודו ובתה שחור סרי־לנקי (ציילון). סין וטאיוואן שמות את סימניהן שלהן (דרגה מיוחדת, דרגה ראשונה) ואת שמות הזן והמקור תחילה; על תה ירוק מדברים לפי עונת הקטיף (לפני צ'ינגמינג, לפני הגשמים) והזן יותר מאשר לפי אותיות דרגה. ביפן, סוג התה עצמו — סנצ'ה, גיוקורו — הוא הסיווג. לכן קראו דרגות אותיות כשפת התה השחור, ומעל הכול תה שחור מדרום אסיה."
+    },
+    {
+     "h": "כיצד לקרוא סימן דרגה בחוכמה",
+     "p": "כאשר נתקלים בדרגה על אריזה, זכרו שלושה דברים. ראשית, דרגה מתארת את צורת העלה, לא הבטחת טעם. שנית, שני OP יכולים להיות בעלי טעם שונה מאוד בהתאם למקור ולעונת הקטיף (קטיף ראשון, קטיף שני). שלישית, התאימו את הגודל לאופן החליטה: דרגות עלה שלם לחליטת עלים רופפים איטית, דרגות שבורות ו־fannings לכוס מהירה וחזקה."
+    },
+    {
+     "h": "דרגות ומחיר",
+     "p": "אותיות דרגה מתעדות את גודל העלה ושיעור הניצנים, ולכן אותה דרגה יכולה להשתנות מאוד במחיר לפי מקור וזמן קציר. דרגות עשירות בניצנים נוטות לעלות יותר משום שהחומר נדיר, אך דרגות עלה שבור עשויות להתאים לשותים הרוצים כוס חזקה יותר. קראו מקור, עונת קציר ועיבוד לצד הדרגה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Inilalarawan ng mga grado ang hugis ng dahon, hindi ang lasa nito",
+     "p": "Ang mga titik sa pakete ng black tea — Orange Pekoe, FOP, BOPF — ay 'mga grado' na napagkasunduan sa British tea trade. Ang grado rito ay hindi ranggo ng kalidad tulad ng mataas, katamtaman at mababa; kodigo ito para sa laki ng ginawang dahon at kung gaano karaming murang usbong (tip) ang nakahalo. Nasa itaas ang malalaking buong dahon, nasa ibaba ang pinong basag na dahon. Walang kinalaman ang 'Orange' sa prutas — iniuugnay ito ng malawakang ikinukuwentong salaysay sa Dutch House of Orange."
+    },
+    {
+     "h": "Ang hagdan ng buong dahon — OP hanggang SFTGFOP",
+     "p": "Ang batayan ay OP (Orange Pekoe), ang pamantayang grado ng buong dahon. Bawat idinaragdag na titik ay nagpapataas ng bahagi ng usbong at pag-iingat sa pag-uuri. Kasama sa FOP (Flowery Orange Pekoe) ang murang usbong; ang G sa GFOP ay Golden (golden tips), ang T sa TGFOP ay Tippy (mayaman sa tips), ang F sa FTGFOP ay Finest, at ang S sa SFTGFOP ay Special. Karaniwang minamarkahan ng hulihang 1 ang mas mahusay na lote sa loob ng isang hardin. Ngunit pangunahing sistema ng India at Sri Lanka ang hagdang ito — hindi awtomatikong nangangahulugang mas masarap na tsaa ang mas mahabang hanay ng titik."
+    },
+    {
+     "h": "Mga grado ng basag na dahon — BOP, Fannings, Dust",
+     "p": "Ang BOP (Broken Orange Pekoe) ay buong dahong binasag nang maliit. Mas maliit pa ang BOPF (Broken Orange Pekoe Fannings), saka Fannings, saka Dust. Mabilis at matapang tumimpla ang maliliit na dahon, kaya pinupuno ng mga ito ang tea bag, milk tea at CTC black tea. Hindi mas masamang kalidad ang mas mababang baitang — ibang trabaho ito: kapag gusto mo ng matapang na tasa sa umaga, eksaktong tama ang basag na dahon."
+    },
+    {
+     "h": "Iba-iba ang pagsulat ng bawat bansa",
+     "p": "Nakasentro ang mga gradong titik na ito sa Assam at Darjeeling ng India at sa black tea ng Sri Lanka (Ceylon). Iniuuna ng China at Taiwan ang sarili nilang marka (special grade, first grade) at pangalan ng cultivar at pinagmulan; pinag-uusapan ang green tea ayon sa panahon ng pagpitas (bago ang Qingming, bago ang ulan) at cultivar higit kaysa titik ng grado. Sa Japan, ang uri mismo ng tsaa — sencha, gyokuro — ang klasipikasyon. Kaya basahin ang mga gradong titik bilang wika ng black tea, higit sa lahat ng South Asian black tea."
+    },
+    {
+     "h": "Paano basahin nang matalino ang marka ng grado",
+     "p": "Kapag nakakita ka ng grado sa pakete, tandaan ang tatlong bagay. Una, inilalarawan ng grado ang anyo ng dahon, hindi pangako ng lasa. Ikalawa, maaaring lubos na mag-iba ang lasa ng dalawang OP depende sa pinagmulan at panahon ng pagpitas (first flush, second flush). Ikatlo, itugma ang laki sa paraan ng pagtitimpla mo: grado ng buong dahon para sa mabagal na loose-leaf na pagtitimpla, basag at fannings na grado para sa mabilis at matapang na tasa."
+    },
+    {
+     "h": "Mga grado at presyo",
+     "p": "Itinatala ng mga titik ng grado ang laki ng dahon at bahagi ng usbong, kaya maaaring lubos na mag-iba ang presyo ng parehong grado ayon sa pinagmulan at panahon ng ani. Karaniwang mas mahal ang mga gradong maraming usbong dahil kakaunti ang materyal, ngunit maaaring bagay ang basag na dahong grado sa mga umiinom na gusto ng mas matapang na tasa. Basahin ang pinagmulan, panahon ng ani at pagproseso kasama ng grado."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Madaraja hueleza umbo la jani, si ladha yake",
+     "p": "Herufi zilizo kwenye vifungashio vya chai nyeusi — Orange Pekoe, FOP, BOPF — ni 'madaraja' yaliyokubaliwa katika biashara ya chai ya Uingereza. Daraja hapa si orodha ya ubora kama juu, kati na chini; ni msimbo wa ukubwa wa jani lililotengenezwa na kiasi cha chipukizi kichanga (ncha) kilichochanganywa ndani. Majani makubwa mazima hukaa juu, majani yaliyovunjwa laini hukaa chini. 'Orange' haina uhusiano wowote na tunda — hadithi inayosimuliwa sana huihusisha na Nyumba ya Orange ya Uholanzi."
+    },
+    {
+     "h": "Ngazi ya jani zima — OP hadi SFTGFOP",
+     "p": "Msingi ni OP (Orange Pekoe), daraja la kawaida la jani zima. Kila herufi inayoongezwa huinua sehemu ya machipukizi na uangalifu katika kupanga. FOP (Flowery Orange Pekoe) hujumuisha machipukizi machanga; G katika GFOP ni Golden (ncha za dhahabu), T katika TGFOP ni Tippy (yenye ncha nyingi), F katika FTGFOP ni Finest, na S katika SFTGFOP ni Special. 1 inayofuata mwishoni kwa kawaida huashiria kundi bora zaidi ndani ya shamba moja. Lakini ngazi hii hasa ni mfumo wa India na Sri Lanka — mfululizo mrefu zaidi wa herufi haimaanishi moja kwa moja chai yenye ladha zaidi."
+    },
+    {
+     "h": "Madaraja ya jani lililovunjwa — BOP, Fannings, Dust",
+     "p": "BOP (Broken Orange Pekoe) ni jani zima lililovunjwa dogo. Dogo zaidi huja BOPF (Broken Orange Pekoe Fannings), kisha Fannings, kisha Dust. Majani madogo huloweka haraka na kwa nguvu, kwa hiyo hujaza mifuko ya chai, chai za maziwa na chai nyeusi za CTC. Hatua ya chini si ubora mbaya zaidi — ni kazi tofauti: unapotaka kikombe kikali asubuhi, jani lililovunjwa ni sahihi kabisa."
+    },
+    {
+     "h": "Kila nchi huiandika tofauti",
+     "p": "Madaraja haya ya herufi huzingatia Assam na Darjeeling za India na chai nyeusi ya Sri Lanka (Ceylon). China na Taiwan huweka alama zao wenyewe (daraja maalum, daraja la kwanza) na majina ya aina ya mmea na asili mbele; chai za kijani huzungumziwa kwa msimu wa kuchuma (kabla ya Qingming, kabla ya mvua) na aina ya mmea zaidi kuliko kwa herufi za daraja. Nchini Japan, aina ya chai yenyewe — sencha, gyokuro — ndiyo uainishaji. Kwa hiyo soma madaraja ya herufi kama lugha ya chai nyeusi, zaidi ya yote chai nyeusi ya Asia Kusini."
+    },
+    {
+     "h": "Jinsi ya kusoma alama ya daraja kwa busara",
+     "p": "Unapokutana na daraja kwenye kifungashio, kumbuka mambo matatu. Kwanza, daraja hueleza umbo la jani, si ahadi ya ladha. Pili, OP mbili zinaweza kuwa na ladha tofauti sana kulingana na asili na msimu wa kuchuma (mchumo wa kwanza, mchumo wa pili). Tatu, linganisha ukubwa na jinsi unavyotengeneza: madaraja ya jani zima kwa utengenezaji wa polepole wa majani legevu, madaraja yaliyovunjwa na fannings kwa kikombe cha haraka, kikali."
+    },
+    {
+     "h": "Madaraja na bei",
+     "p": "Herufi za daraja hurekodi ukubwa wa jani na sehemu ya machipukizi, kwa hiyo daraja lile lile linaweza kutofautiana sana kwa bei kulingana na asili na wakati wa mavuno. Madaraja yenye machipukizi mengi huwa na gharama zaidi kwa sababu malighafi ni adimu, lakini madaraja ya jani lililovunjwa yanaweza kuwafaa wanywaji wanaotaka kikombe kikali zaidi. Soma asili, msimu wa mavuno na usindikaji pamoja na daraja."
+    }
    ]
   },
   "cat": "basics",
@@ -15740,7 +17501,10 @@ window.TEAFaiCulture = [
    "fi": "Mustan teen pakkausten OP, FOP ja BOPF eivät ole laatusijoituksia — ne kirjaavat lehtien koon ja silmujen osuuden. Tässä on kuinka lukea kirjaimet.",
    "km": "OP, FOP និង BOPF នៅលើកញ្ចប់តែខ្មៅមិនមែនជាចំណាត់ថ្នាក់គុណភាពទេ — វាកត់ត្រាទំហំស្លឹក និងចំណែកពន្លក។ នេះជារបៀបអានអក្សរ។",
    "mn": "Хар цайны сав баглаан дээрх OP, FOP, BOPF чанарын эрэмбэ биш — навчны хэмжээ, нахианы хувийг тэмдэглэдэг. Үсгийг хэрхэн уншихыг энд харуулна.",
-   "my": "လက်ဖက်နက် အထုပ်များပေါ်ရှိ အိုပီ၊ အက်ဖ်အိုပီနှင့် ဘီအိုပီအက်ဖ်တို့သည် အရည်အသွေး အဆင့်သတ်မှတ်ချက်များ မဟုတ်ပါ — ၎င်းတို့သည် အရွက် အရွယ်အစားနှင့် အညွန့်များ၏ အချိုးကို မှတ်တမ်းတင်ထားသည်။ အက္ခရာများကို မည်သို့ ဖတ်ရမည်ကို ဤနေရာတွင် ဖော်ပြထားသည်။"
+   "my": "လက်ဖက်နက် အထုပ်များပေါ်ရှိ အိုပီ၊ အက်ဖ်အိုပီနှင့် ဘီအိုပီအက်ဖ်တို့သည် အရည်အသွေး အဆင့်သတ်မှတ်ချက်များ မဟုတ်ပါ — ၎င်းတို့သည် အရွက် အရွယ်အစားနှင့် အညွန့်များ၏ အချိုးကို မှတ်တမ်းတင်ထားသည်။ အက္ခရာများကို မည်သို့ ဖတ်ရမည်ကို ဤနေရာတွင် ဖော်ပြထားသည်။",
+   "he": "ה־OP, FOP ו־BOPF שעל אריזות תה שחור אינם דירוגי איכות — הם מתעדים את גודל העלה ואת שיעור הניצנים. הנה כיצד לקרוא את האותיות.",
+   "tl": "Ang OP, FOP at BOPF sa mga pakete ng black tea ay hindi ranggo ng kalidad — itinatala ng mga ito ang laki ng dahon at bahagi ng usbong. Narito kung paano basahin ang mga titik.",
+   "sw": "OP, FOP na BOPF zilizo kwenye vifungashio vya chai nyeusi si orodha za ubora — hurekodi ukubwa wa jani na sehemu ya machipukizi. Hivi ndivyo jinsi ya kusoma herufi hizo."
   },
   "title": {
    "ar": "قراءة درجات الشاي — ما هي Orange Pekoe وBOPF؟",
@@ -15769,7 +17533,10 @@ window.TEAFaiCulture = [
    "fi": "Teeluokkien lukeminen — mitä ovat Orange Pekoe ja BOPF?",
    "km": "ការអានថ្នាក់តែ — Orange Pekoe និង BOPF ជាអ្វី?",
    "mn": "Цайны зэргийг унших — Orange Pekoe, BOPF гэж юу вэ?",
-   "my": "လက်ဖက် အဆင့်များကို ဖတ်ခြင်း — အော်ရန်ဂျ် ပီကိုနှင့် ဘီအိုပီအက်ဖ် ဆိုသည်မှာ အဘယ်နည်း"
+   "my": "လက်ဖက် အဆင့်များကို ဖတ်ခြင်း — အော်ရန်ဂျ် ပီကိုနှင့် ဘီအိုပီအက်ဖ် ဆိုသည်မှာ အဘယ်နည်း",
+   "he": "קריאת דרגות תה — מהם Orange Pekoe ו־BOPF?",
+   "tl": "Pagbasa ng mga Grado ng Tsaa — Ano ang Orange Pekoe at BOPF?",
+   "sw": "Kusoma Madaraja ya Chai — Orange Pekoe na BOPF ni Nini?"
   }
  },
  {
@@ -16223,6 +17990,60 @@ window.TEAFaiCulture = [
      "h": "比水温先看的东西",
      "p": "在讲究温度之前，先换水对比试试。同一种茶用自来水和矿泉水并排冲泡，哪边香气更清，往往立刻就能分辨。"
     }
+   ],
+   "he": [
+    {
+     "h": "מים קשים מקהים ניחוח",
+     "p": "מים קשים, עשירים בסידן ובמגנזיום, יכולים להקהות את ניחוח התה, לעכור את הנוזל או להשאיר משקע. מים מזוקקים כמעט בלי מינרלים יכולים להיות שטוחים בטעם, ולכן מים רכים במידה הם אמצע בטוח. אם מי הברז שלכם קשים, השוואתם למים מסוננים או מינרליים היא המבחן המהיר ביותר."
+    },
+    {
+     "h": "הסרת ריח כלור",
+     "p": "כלור במי ברז מסתיר את ניחוח התה. מתן למים לעמוד כ־30 דקות, או פשוט הבאתם לרתיחה, מסירים חלק גדול ממנו. גם כד סינון עובד היטב."
+    },
+    {
+     "h": "הרתחה חוזרת של מים",
+     "p": "הרתחת מים זמן רב או שוב ושוב מפחיתה חמצן מומס ומרכזת מינרלים, וגורמת לתה להיות כבד יותר בטעם. הרתיחו רק את מה שאתם צריכים, והתחילו במים טריים במקום להרתיח מחדש מים שהתקררו, לניחוח בהיר יותר."
+    },
+    {
+     "h": "בדקו מים לפני טמפרטורה",
+     "p": "לפני שמתעסקים בטמפרטורה מדויקת, חלטו את אותו תה זה לצד זה במי ברז ובמים מינרליים. איזה מהם נותן ניחוח בהיר יותר מתגלה בדרך כלל מיד."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Pinapapurol ng matigas na tubig ang bango",
+     "p": "Ang matigas na tubig, na mayaman sa calcium at magnesium, ay maaaring magpapurol ng bango ng tsaa, magpalabo ng inumin, o mag-iwan ng latak. Ang distilled water na halos walang mineral ay maaaring maging matabang, kaya ligtas na gitnang batayan ang katamtamang malambot na tubig. Kung matigas ang tubig mo sa gripo, ang paghahambing nito sa sinala o de-boteng tubig ang pinakamabilis na pagsubok."
+    },
+    {
+     "h": "Pag-aalis ng amoy chlorine",
+     "p": "Tinatatakpan ng chlorine sa tubig gripo ang bango ng tsaa. Ang pagpapatayo ng tubig nang mga 30 minuto, o simpleng pagpapakulo nito, ay nag-aalis ng marami nito. Mahusay ding gumagana ang filter pitcher."
+    },
+    {
+     "h": "Muling pagpapakulo ng tubig",
+     "p": "Ang pagpapakulo ng tubig nang matagal o paulit-ulit ay nagpapababa ng natunaw na oxygen at nagpapakonsentra ng mineral, na nagpapabigat ng lasa ng tsaa. Pakuluin lamang ang kailangan mo, at magsimula sa sariwang tubig sa halip na muling pakuluin ang lumamig na tubig para sa mas malinaw na bango."
+    },
+    {
+     "h": "Suriin ang tubig bago ang temperatura",
+     "p": "Bago mag-alala tungkol sa eksaktong temperatura, timplahin ang parehong tsaa nang magkatabi gamit ang tubig gripo at de-boteng tubig. Karaniwang agad na nagpapakita kung alin ang nagbibigay ng mas malinaw na bango."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Maji magumu hufifisha harufu",
+     "p": "Maji magumu, yenye kalsiamu na magnesiamu nyingi, yanaweza kufifisha harufu ya chai, kufanya kinywaji kiwe na mawingu, au kuacha mashapo. Maji yaliyosafishwa yenye madini karibu hakuna yanaweza kuwa na ladha isiyokolea, kwa hiyo maji laini kiasi ni mahali salama pa kati. Ikiwa maji yako ya bomba ni magumu, kuyalinganisha na maji yaliyochujwa au ya chupa ndiyo jaribio la haraka zaidi."
+    },
+    {
+     "h": "Kuondoa harufu ya klorini",
+     "p": "Klorini katika maji ya bomba hufunika harufu ya chai. Kuacha maji yakae kwa takriban dakika 30, au kuyachemsha tu, huondoa nyingi yake. Birika la kuchuja pia hufanya kazi vizuri."
+    },
+    {
+     "h": "Kuchemsha tena maji",
+     "p": "Kuchemsha maji kwa muda mrefu au mara kwa mara hupunguza oksijeni iliyoyeyuka na kukoleza madini, na kufanya chai iwe na ladha nzito zaidi. Chemsha tu unachohitaji, na anza na maji mapya badala ya kuchemsha tena maji yaliyopoa kwa harufu iliyo wazi zaidi."
+    },
+    {
+     "h": "Kagua maji kabla ya joto",
+     "p": "Kabla ya kusumbuana kuhusu joto kamili, tengeneza chai ile ile ubavu kwa ubavu kwa maji ya bomba na maji ya chupa. Ni yapi yanayotoa harufu iliyo wazi zaidi kwa kawaida hujionyesha mara moja."
+    }
    ]
   },
   "cat": "basics",
@@ -16257,7 +18078,10 @@ window.TEAFaiCulture = [
    "th": "ใบชาเดียวกันอาจจืดชืดหรือขุ่นได้ขึ้นอยู่กับน้ำ อธิบายความกระด้าง คลอรีน และการต้มน้ำที่เดือดแล้วซ้ำ",
    "tur": "Aynı yaprak, suya bağlı olarak donuklaşabilir veya bulanıklaşabilir. Sertlik, klor ve kaynamış suyu yeniden kaynatma anlatılıyor.",
    "vi": "Cùng một lá trà có thể trở nên nhạt hương hoặc đục tùy theo nước. Giải thích về độ cứng, clo và việc đun lại nước đã sôi.",
-   "zh-CN": "同一片叶子，依水不同香气会变钝或汤色浑浊。从硬度、氯到煮开的水再加热，整理选水的方法。"
+   "zh-CN": "同一片叶子，依水不同香气会变钝或汤色浑浊。从硬度、氯到煮开的水再加热，整理选水的方法。",
+   "he": "אותו עלה יכול להיעשות עמום או עכור בהתאם למים. קשיות, כלור וחימום חוזר של מים רתוחים, מוסברים.",
+   "tl": "Maaaring maging mapurol o malabo ang parehong dahon depende sa tubig. Ipinaliwanag ang katigasan, chlorine, at muling pagpapakulo ng pinakuluang tubig.",
+   "sw": "Jani lile lile linaweza kuwa butu au lenye mawingu kulingana na maji. Ugumu, klorini, na kupasha tena maji yaliyochemshwa, vimeelezwa."
   },
   "title": {
    "ar": "الماء يحدّد الطعم — العسر والكلور",
@@ -16284,7 +18108,10 @@ window.TEAFaiCulture = [
    "th": "น้ำกำหนดรสชาติ — ความกระด้างและคลอรีน",
    "tur": "Tadı Su Belirler — Sertlik ve Klor",
    "vi": "Nước quyết định hương vị — Độ cứng và clo",
-   "zh-CN": "水决定茶味 — 硬度与氯"
+   "zh-CN": "水决定茶味 — 硬度与氯",
+   "he": "המים קובעים את הטעם — קשיות וכלור",
+   "tl": "Tubig ang Nagpapasya ng Lasa — Katigasan at Chlorine",
+   "sw": "Maji Huamua Ladha — Ugumu na Klorini"
   }
  },
  {
@@ -16738,6 +18565,60 @@ window.TEAFaiCulture = [
      "h": "按用途挑选",
      "p": "直接点茶喝的抹茶选颜色和香气好的；拿铁或烘焙用的，即使有苦味也会被牛奶和糖掩盖，中等等级就足够。把昂贵的抹茶用在拿铁里，细腻的香气被遮住，常常很可惜。"
     }
+   ],
+   "he": [
+    {
+     "h": "אין דרגה רשמית",
+     "p": "ליפן אין מערכת דירוג מאצ'ה רשמית. Ceremonial, premium ו־culinary הם תוויות שיווק של מוכרים, והאיכות משתנה מאוד תחת אותה תווית. מקור, זן, זמן קציר ושיטת טחינה אומרים לכם יותר."
+    },
+    {
+     "h": "הצללה בונה אומאמי",
+     "p": "טנצ'ה, חומר הגלם למאצ'ה, מגודל בצל כ־20 יום לפני הקציר. חסימת האור מעלה כלורופיל וחומצות אמינו, ונותנת צבע ירוק עמוק וטעם מלוח־עמוק. הצללה ארוכה יותר נוטה לפירוש צבע עמוק יותר ופחות מרירות."
+    },
+    {
+     "h": "טחינה באבן וצבע",
+     "p": "טחינה מסורתית באבן מייצרת מעט חום ושומרת על הניחוח, אך היא איטית. מאצ'ה טובה היא ירוקה חיה ומתוקה בריחה; אבקה ישנה או באיכות נמוכה יותר נעשית צהבהבה ומרה. לאחר הפתיחה, קררו אותה וסיימו בתוך חודש או חודשיים."
+    },
+    {
+     "h": "התאימו את הדרגה לשימוש",
+     "p": "להקצפה ישירה, בחרו צבע חי וניחוח עדין. ללאטה ולאפייה, אבקה ברמת ביניים מספיקה משום שחלב וסוכר מכסים מרירות. שימוש במאצ'ה יקרה בלאטה מבזבז לעיתים קרובות את עדינותה."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Walang opisyal na grado",
+     "p": "Walang opisyal na sistema ng paggrado ng matcha ang Japan. Mga marketing label mula sa nagbebenta ang ceremonial, premium at culinary, at malaki ang pagkakaiba ng kalidad sa ilalim ng parehong label. Mas marami ang sinasabi ng pinagmulan, cultivar, panahon ng ani at paraan ng paggiling."
+    },
+    {
+     "h": "Bumubuo ng umami ang pagtatakip ng lilim",
+     "p": "Ang tencha, hilaw na materyal para sa matcha, ay itinatanim sa lilim nang humigit-kumulang 20 araw bago anihin. Ang pagharang sa liwanag ay nagpapataas ng chlorophyll at amino acid, na nagbibigay ng malalim na luntiang kulay at malinamnam na lasa. Karaniwang nangangahulugan ang mas mahabang pagtatakip ng lilim ng mas malalim na kulay at mas kaunting pait."
+    },
+    {
+     "h": "Paggiling sa bato at kulay",
+     "p": "Kaunting init ang nalilikha ng tradisyonal na paggiling sa bato at napapanatili ang bango, ngunit mabagal ito. Buhay na luntian at matamis ang amoy ng magandang matcha; nagiging madilaw at mapait ang luma o mas mababang kalidad na pulbos. Pagkatapos buksan, ilagay ito sa refrigerator at ubusin sa loob ng isa o dalawang buwan."
+    },
+    {
+     "h": "Itugma ang grado sa gamit",
+     "p": "Para sa direktang pag-whisk, pumili ng buhay na kulay at pinong bango. Para sa latte at pagbe-bake, sapat na ang katamtamang pulbos dahil tinatakpan ng gatas at asukal ang pait. Madalas na sinasayang ng paggamit ng mamahaling matcha sa latte ang kaselanan nito."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Hakuna daraja rasmi",
+     "p": "Japan haina mfumo rasmi wa kuweka madaraja ya matcha. Ceremonial, premium na culinary ni lebo za masoko kutoka kwa wauzaji, na ubora hutofautiana sana chini ya lebo ile ile. Asili, aina ya mmea, wakati wa mavuno na njia ya kusaga hukwambia zaidi."
+    },
+    {
+     "h": "Kivuli hujenga umami",
+     "p": "Tencha, malighafi ya matcha, hukuzwa kivulini kwa takriban siku 20 kabla ya mavuno. Kuzuia mwanga huinua klorofili na asidi amino, na kutoa rangi ya kijani nzito na ladha tamu. Kivuli kirefu zaidi huwa na maana ya rangi nzito zaidi na uchungu mdogo."
+    },
+    {
+     "h": "Kusaga kwa jiwe na rangi",
+     "p": "Kusaga kwa jiwe kwa kitamaduni hutoa joto kidogo na huhifadhi harufu, lakini ni polepole. Matcha nzuri ni ya kijani hai na yenye harufu tamu; unga wa zamani au wa ubora wa chini hugeuka manjano na kuwa mchungu. Baada ya kufungua, iweke kwenye jokofu na uimalize ndani ya mwezi mmoja au miwili."
+    },
+    {
+     "h": "Linganisha daraja na matumizi",
+     "p": "Kwa kupiga moja kwa moja, chagua rangi hai na harufu laini. Kwa latte na kuoka, unga wa kiwango cha kati unatosha kwa sababu maziwa na sukari hufunika uchungu. Kutumia matcha ghali katika latte mara nyingi hupoteza ulaini wake wa kipekee."
+    }
    ]
   },
   "cat": "basics",
@@ -16771,7 +18652,10 @@ window.TEAFaiCulture = [
    "th": "เซเรโมเนียลและคูลินารีไม่ใช่เกรดอย่างเป็นทางการ วิธีเลือกมัทฉะจากการพรางแสง การโม่ด้วยหิน สี และกลิ่นหอม",
    "tur": "Ceremonial ve culinary resmi sınıflar değildir. Gölgelendirme, taş değirmende öğütme, renk ve aromaya göre matcha nasıl seçilir.",
    "vi": "Ceremonial và culinary không phải là cấp độ chính thức. Cách chọn matcha theo che bóng, xay bằng cối đá, màu sắc và hương thơm.",
-   "zh-CN": "仪式级、烹饪级并不是官方等级。整理如何从遮光、石磨、颜色与香气挑选抹茶。"
+   "zh-CN": "仪式级、烹饪级并不是官方等级。整理如何从遮光、石磨、颜色与香气挑选抹茶。",
+   "he": "Ceremonial ו־culinary אינן דרגות רשמיות. כיצד לבחור מאצ'ה לפי הצללה, טחינה באבן, צבע וניחוח.",
+   "tl": "Hindi opisyal na grado ang ceremonial at culinary. Kung paano pumili ng matcha ayon sa pagtatakip ng lilim, paggiling sa bato, kulay at bango.",
+   "sw": "Ceremonial na culinary si madaraja rasmi. Jinsi ya kuchagua matcha kwa kivuli, kusaga kwa jiwe, rangi na harufu."
   },
   "title": {
    "ar": "قراءة درجات الماتشا — حقيقة «درجة الاحتفالات»",
@@ -16798,7 +18682,10 @@ window.TEAFaiCulture = [
    "th": "อ่านเกรดมัทฉะ — ความจริงเกี่ยวกับเซเรโมเนียล",
    "tur": "Matcha Sınıflarını Okumak — Ceremonial Hakkındaki Gerçek",
    "vi": "Đọc cấp độ matcha — Sự thật về ceremonial",
-   "zh-CN": "读懂抹茶等级 — “仪式级”的真相"
+   "zh-CN": "读懂抹茶等级 — “仪式级”的真相",
+   "he": "קריאת דרגות מאצ'ה — האמת על Ceremonial",
+   "tl": "Pagbasa ng mga Grado ng Matcha — Ang Katotohanan tungkol sa Ceremonial",
+   "sw": "Kusoma Madaraja ya Matcha — Ukweli Kuhusu Ceremonial"
   }
  },
  {
@@ -17252,6 +19139,60 @@ window.TEAFaiCulture = [
      "h": "单丛为什么有这么多种类",
      "p": "“凤凰单丛”后面的蜜兰香、鸭屎香、黄枝香等名字，并不是说茶里掺了花或果，而是形容茶叶本身的香气像什么。凤凰山一带许多茶树来自种子繁殖的群体种，每棵树的香气都略有不同。茶农会选出一棵香气出众的母树，把它的后代单独繁殖、单独制茶；“单丛”这个名字本身就带着“从一棵树出发”的意思。所以单丛与其说是一个宽泛的茶类，不如说是许多小品系的集合，每个品系按母树和香型命名。即使是同一香型，树龄、茶园海拔与土壤、采摘季节、氧化和焙火也会改变香气，再加上地名和传说中的别名，名单就越来越长。"
     }
+   ],
+   "he": [
+    {
+     "h": "החמצון קובע את הכיוון",
+     "p": "חמצון האולונג עוצר באמצע הדרך: חמצון קל נותן רעננות פרחונית וירוקה, ואילו חמצון כבד יותר מביא נימות פירותיות ודבשיות הקרובות לתה שחור. Oriental Beauty מתחמצן בחוזקה וטעמו דבש; Wenshan Baozhong מתחמצן בקלות ונשאר פרחוני ובהיר."
+    },
+    {
+     "h": "קלייה היא ציר שני",
+     "p": "בנפרד מהחמצון, קליית התה המוגמר משנה שוב את הטעם. קלייה קלה שומרת על ניחוח בהיר; קלייה כבדה יותר נעשית קלויה וכבדה ומשפרת את יכולת השמירה. תה סלע מוויי ואולונג דונגדינג מסורתי מראים אופי קלייה חזק."
+    },
+    {
+     "h": "קריאת התווית",
+     "p": "מונחים כמו ניחוח טרי, ניחוח עשיר, או קלוי בפחם רומזים לכיוון החמצון והקלייה. התחלה בסגנונות טריים ומעבר לקלויים אם אתם אוהבים טעמים קלויים היא דרך בטוחה."
+    },
+    {
+     "h": "מדוע יש כל כך הרבה סוגי דאנצונג?",
+     "p": "שמות כמו Milan Xiang, Yashi Xiang ו־Huangzhi Xiang לאחר “Phoenix Dancong” אינם פירושם שפרחים או פירות עורבבו פנימה. הם מתארים למה דומה ניחוחו של העלה עצמו. סביב הר פניקס, שיחי תה רבים באו מאוכלוסיות שהופצו מזרעים, ולכן עצים בודדים נבדלו מעט בריח. מגדלים בחרו עץ מצטיין, הפיצו את שושלתו בנפרד, ועיבדו אותו בפני עצמו; “Dancong” עצמו מעלה שיח יחיד. דאנצונג הוא אפוא פחות סוג תה רחב אחד ויותר משפחה של שושלות קטנות, שכל אחת נקראת על שם עץ האם שלה וסוג הניחוח שלה. גם בתוך סוג ניחוח אחד, גיל העץ, גובה, קרקע, עונת קטיף, חמצון וקלייה מזיזים את הניחוח, ואילו שמות מקומות וכינויים אגדיים מאריכים את הרשימה עוד יותר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Itinatakda ng oxidation ang direksiyon",
+     "p": "Humihinto sa kalagitnaan ang oxidation ng oolong: nagbibigay ang magaan na oxidation ng mabango at luntiang kasariwaan, habang nagdadala ang mas mabigat na oxidation ng prutas at pulot na nota na mas malapit sa black tea. Mabigat na nag-o-oxidize ang Oriental Beauty at lasang pulot; magaan na nag-o-oxidize ang Wenshan Baozhong at nananatiling mabango at malinaw."
+    },
+    {
+     "h": "Ikalawang axis ang pag-ihaw",
+     "p": "Hiwalay sa oxidation, muling binabago ng pag-ihaw sa tapos nang tsaa ang lasa. Pinananatili ng magaan na pag-ihaw na malinaw ang bango; nagiging inihaw at mabigat ang mas mabigat na pag-ihaw at pinabubuti ang kakayahang maimbak. Ipinapakita ng Wuyi rock tea at tradisyonal na Dongding oolong ang malakas na katangian ng pag-ihaw."
+    },
+    {
+     "h": "Pagbasa sa label",
+     "p": "Ang mga terminong tulad ng fresh-fragrant, rich-fragrant, o charcoal-roasted ay nagpapahiwatig ng direksiyon ng oxidation at pag-ihaw. Ligtas na landas ang pagsisimula sa sariwang estilo at paglipat patungo sa inihaw kung gusto mo ng inihaw na lasa."
+    },
+    {
+     "h": "Bakit napakaraming uri ng Dancong?",
+     "p": "Ang mga pangalang tulad ng Milan Xiang, Yashi Xiang, at Huangzhi Xiang pagkatapos ng “Phoenix Dancong” ay hindi nangangahulugang hinaluan ng bulaklak o prutas. Inilalarawan ng mga ito kung ano ang kahawig ng sariling bango ng dahon. Sa paligid ng Phoenix Mountain, maraming palumpong ng tsaa ang nagmula sa populasyong itinanim mula sa buto, kaya bahagyang nag-iba ang amoy ng indibidwal na puno. Pinili ng mga magsasaka ang natatanging puno, ipinalaganap nang hiwalay ang lahi nito, at pinroseso ito nang sarili; ang “Dancong” mismo ay nagpapahiwatig ng iisang palumpong. Kaya ang Dancong ay hindi gaanong isang malawak na uri ng tsaa kundi pamilya ng maliliit na lahi, bawat isa ay ipinangalan sa inang puno at uri ng bango nito. Kahit sa loob ng isang uri ng bango, binabago ng edad ng puno, taas, lupa, panahon ng pagpitas, oxidation, at pag-ihaw ang bango, habang pinahahaba pa ng pangalan ng lugar at maalamat na palayaw ang listahan."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Uoksidishaji huweka mwelekeo",
+     "p": "Uoksidishaji wa oolong husimama katikati: uoksidishaji mwepesi hutoa usafi wa maua, wa kijani, ilhali uoksidishaji mzito zaidi huleta ladha za matunda, za asali karibu na chai nyeusi. Oriental Beauty huoksidishwa sana na ina ladha ya asali; Wenshan Baozhong huoksidishwa kidogo na hubaki yenye harufu ya maua na wazi."
+    },
+    {
+     "h": "Kuoka ni mhimili wa pili",
+     "p": "Tofauti na uoksidishaji, kuoka chai iliyokamilika hubadili ladha tena. Kuoka kidogo huhifadhi harufu ikiwa wazi; kuoka sana hugeuka kuwa ya kuokwa na nzito na huboresha ubora wa kuhifadhi. Chai ya mwamba ya Wuyi na oolong ya kitamaduni ya Dongding huonyesha tabia kali ya kuokwa."
+    },
+    {
+     "h": "Kusoma lebo",
+     "p": "Maneno kama yenye harufu safi, yenye harufu nzito, au iliyookwa kwa mkaa hudokeza mwelekeo wa uoksidishaji na kuoka. Kuanza na mitindo safi na kusonga kuelekea iliyookwa ikiwa unapenda ladha za kuokwa ni njia salama."
+    },
+    {
+     "h": "Kwa nini kuna aina nyingi sana za Dancong?",
+     "p": "Majina kama Milan Xiang, Yashi Xiang, na Huangzhi Xiang baada ya “Phoenix Dancong” haimaanishi kwamba maua au matunda yalichanganywa ndani. Hueleza kile harufu ya jani lenyewe inafanana nacho. Karibu na Phoenix Mountain, vichaka vingi vya chai vilitoka katika idadi zilizozalishwa kwa mbegu, kwa hiyo miti binafsi ilitofautiana kidogo kwa harufu. Wakulima walichagua mti bora, wakazalisha ukoo wake kando, na kuusindika peke yake; “Dancong” yenyewe huibua kichaka kimoja. Dancong kwa hiyo si aina moja pana ya chai kuliko familia ya koo ndogo, kila moja ikipewa jina kwa mti wake mama na aina ya harufu. Hata ndani ya aina moja ya harufu, umri wa mti, mwinuko, udongo, msimu wa kuchuma, uoksidishaji, na kuoka hubadilisha harufu, ilhali majina ya mahali na majina ya utani ya hadithi hufanya orodha kuwa ndefu zaidi bado."
+    }
    ]
   },
   "cat": "basics",
@@ -17287,7 +19228,10 @@ window.TEAFaiCulture = [
    "th": "ชาอู่หลงครอบคลุมสเปกตรัมกว้างที่สุด ตั้งแต่สไตล์สดชื่นกลิ่นดอกไม้ถึงความเข้มข้นจากการคั่ว ตามระดับการออกซิไดซ์และการคั่ว",
    "tur": "Ulong çayı, oksidasyon ve kavurma düzeyine göre çiçeksi taze tarzlarından kavrulmuş yoğunluğa kadar en geniş yelpazeyi kapsar.",
    "vi": "Trà ô long trải rộng phổ rộng nhất, từ phong cách tươi mát hương hoa đến vị rang đậm đà, theo mức độ oxy hóa và rang.",
-   "zh-CN": "乌龙茶依氧化程度与焙火程度，从花香的清香到醇厚的浓香，幅度最宽。这是读懂这个谱系的方法。"
+   "zh-CN": "乌龙茶依氧化程度与焙火程度，从花香的清香到醇厚的浓香，幅度最宽。这是读懂这个谱系的方法。",
+   "he": "אולונג משתרע על הספקטרום הרחב ביותר, מסגנונות פרחוניים טריים ועד עושר קלוי, לפי רמת החמצון והקלייה.",
+   "tl": "Saklaw ng oolong ang pinakamalawak na spectrum, mula sa mabangong sariwang estilo hanggang sa inihaw na kayamanan, ayon sa antas ng oxidation at pag-ihaw.",
+   "sw": "Oolong huenea wigo mpana zaidi, kutoka mitindo safi yenye harufu ya maua hadi utajiri uliookwa, kwa kiwango cha uoksidishaji na kuoka."
   },
   "title": {
    "ar": "أكسدة الأولونغ وتحميصه — من الانتعاش إلى الغنى",
@@ -17314,7 +19258,10 @@ window.TEAFaiCulture = [
    "th": "การออกซิไดซ์และการคั่วชาอู่หลง — จากสดชื่นถึงเข้มข้น",
    "tur": "Ulong Çayında Oksidasyon ve Kavurma — Tazeden Yoğuna",
    "vi": "Oxy hóa và rang trà ô long — Từ tươi mát đến đậm đà",
-   "zh-CN": "乌龙茶的氧化与焙火 — 从清香到浓香"
+   "zh-CN": "乌龙茶的氧化与焙火 — 从清香到浓香",
+   "he": "חמצון וקליית אולונג — מטרי לעשיר",
+   "tl": "Oxidation at Pag-ihaw ng Oolong — Mula Sariwa hanggang Mayaman",
+   "sw": "Uoksidishaji na Kuoka Oolong — Kutoka Safi hadi Nzito"
   }
  },
  {
@@ -17668,6 +19615,48 @@ window.TEAFaiCulture = [
      "h": "加香茶与拼配茶",
      "p": "像茉莉绿茶这样以花香熏香的茶、混入水果和香草的茶，也算广义的拼配。在 TEAKIPEDIA 中，加入茶以外原料的茶归类为加香茶·拼配茶。"
     }
+   ],
+   "he": [
+    {
+     "h": "למה לערבב",
+     "p": "מטרת הערבוב היא עקביות ועיצוב: ערבוב מקורות שומר על טעם יציב משנה לשנה ומאזן בין חוזק, ארומה וצבע. אינגליש ברקפסט, למשל, משלב את גוף האסאם עם בהירות הציילון כדי לעמוד בפני חלב."
+    },
+    {
+     "h": "בסיס, אמצע, עליון",
+     "p": "נהוג לחשוב על תערובות כבסיס לגוף, אמצע למתיקות ועגלגלות, וחלק עליון לארומה פרחונית או פירותית. ארל גריי הוא תה מבושם, תה שחור בטעם ברגמוט, והוא שונה מערבוב העלים עצמם."
+    },
+    {
+     "h": "תה מבושם ותה מעורבב",
+     "p": "גם תה מבושם בפרחים, כמו תה ירוק ביסמין, ותה המעורבב עם פירות או עשבי תיבול נחשבים לתערובות במובן הרחב. טיקיפדיה מסווגת תה המכיל מרכיבים מעבר לעלה התה כתה מעורבב."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Bakit naghahalo",
+     "p": "Layunin ng paghahalo ang pagiging pare-pareho at disenyo: pinapanatili ng paghahalo ng mga pinagmulan na matatag ang lasa taon-taon at binabalanse ang lakas, aroma at kulay. Ang English Breakfast, halimbawa, ay pinagsasama ang katawan ng Assam at ang liwanag ng Ceylon upang kayanin nito ang gatas."
+    },
+    {
+     "h": "Base, gitna, itaas",
+     "p": "Madalas isipin ang mga halo bilang base para sa katawan, gitna para sa tamis at kabilugan, at itaas para sa aromang bulaklak o prutas. Ang Earl Grey ay isang scented tea, itim na tsaa na nilasahan ng bergamot, na naiiba sa paghahalo mismo ng mga dahon."
+    },
+    {
+     "h": "Mga scented at blended na tsaa",
+     "p": "Ang mga tsaa na pinabango ng bulaklak, tulad ng jasmine green tea, at mga tsaa na hinaluan ng prutas o halamang-gamot ay itinuturing ding mga halo sa malawak na kahulugan. Inuuri ng Teakipedia ang mga tsaa na may sangkap bukod sa dahon ng tsaa bilang blended teas."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kwa nini kuchanganya",
+     "p": "Kuchanganya kunalenga uthabiti na ubunifu: kuchanganya chai kutoka maeneo tofauti huweka ladha kuwa thabiti mwaka hadi mwaka na kusawazisha ukali, harufu na rangi. English Breakfast, kwa mfano, huchanganya uzito wa Assam na mng'ao wa Ceylon ili iweze kustahimili maziwa."
+    },
+    {
+     "h": "Msingi, kati, juu",
+     "p": "Michanganyiko mara nyingi hufikiriwa kuwa na msingi wa kutoa uzito, sehemu ya kati ya kutoa utamu na ulaini, na sehemu ya juu ya kutoa harufu ya maua au matunda. Earl Grey ni chai yenye harufu iliyoongezwa, chai nyeusi iliyotiwa harufu ya bergamot, ambayo hutofautiana na kuchanganya majani yenyewe."
+    },
+    {
+     "h": "Chai zenye harufu na zilizochanganywa",
+     "p": "Chai zilizotiwa harufu ya maua, kama chai ya kijani ya jasmine, na chai zilizochanganywa na matunda au mimea pia huhesabika kuwa michanganyiko kwa maana pana. Teakipedia huainisha chai zenye viambato zaidi ya jani la chai kuwa chai zilizochanganywa."
+    }
    ]
   },
   "cat": "basics",
@@ -17703,7 +19692,10 @@ window.TEAFaiCulture = [
    "th": "ตั้งแต่อิงลิชเบรกฟาสต์ถึงเอิร์ลเกรย์ การเบลนด์ออกแบบฐาน ชั้นกลาง และกลิ่นหอม ต่างจากชาแต่งกลิ่นอย่างไร",
    "tur": "English Breakfast'tan Earl Grey'e, harmanlama baz, orta ve aromayı tasarlar. Aromalandırılmış çaydan farkı.",
    "vi": "Từ English Breakfast đến Earl Grey, pha trộn thiết kế nền, tầng giữa và hương thơm. Nó khác với trà ướp hương như thế nào.",
-   "zh-CN": "从英式早餐茶到伯爵茶，拼配是基底、中段与香气的设计。也整理它与加香茶的区别。"
+   "zh-CN": "从英式早餐茶到伯爵茶，拼配是基底、中段与香气的设计。也整理它与加香茶的区别。",
+   "he": "מאינגליש ברקפסט ועד ארל גריי, ערבוב מעצב בסיס, אמצע וארומה. במה הוא שונה מתה מבושם.",
+   "tl": "Mula English Breakfast hanggang Earl Grey, dinidisenyo ng paghahalo ang base, gitna at aroma. Paano ito naiiba sa scented tea.",
+   "sw": "Kuanzia English Breakfast hadi Earl Grey, kuchanganya chai hubuni msingi, sehemu ya kati na harufu. Jinsi inavyotofautiana na chai yenye harufu iliyoongezwa."
   },
   "title": {
    "ar": "أساسيات الخلط — تصميم القاعدة والرائحة",
@@ -17730,7 +19722,10 @@ window.TEAFaiCulture = [
    "th": "พื้นฐานการเบลนด์ — ออกแบบฐานและกลิ่นหอม",
    "tur": "Harmanlamanın Temelleri — Baz ve Aroma Tasarlamak",
    "vi": "Cơ bản về pha trộn — Thiết kế nền và hương thơm",
-   "zh-CN": "拼配基础 — 基底与香气的设计"
+   "zh-CN": "拼配基础 — 基底与香气的设计",
+   "he": "יסודות הערבוב — עיצוב בסיס וארומה",
+   "tl": "Mga Batayan ng Paghahalo — Pagdidisenyo ng Base at Aroma",
+   "sw": "Misingi ya Kuchanganya Chai — Kubuni Msingi na Harufu"
   }
  },
  {
@@ -18084,6 +20079,48 @@ window.TEAFaiCulture = [
      "h": "卫生注意",
      "p": "冷水浸泡没有煮沸过程，卫生管理很重要。使用干净的容器和水，务必冷藏保存。放在室温太久的冷泡茶，倒掉更安全。"
     }
+   ],
+   "he": [
+    {
+     "h": "למה הטעם חלק יותר",
+     "p": "מים קרים ממצים תרכובות מרות ועפיצות לאט ובכמות קטנה, ולכן המתיקות והאומאמי בולטים. תה ירוק שהוא חריף כשהוא חם יכול להיות עדין בחליטה קרה, וגם מיצוי הקפאין נוטה להיות נמוך יותר מאשר במים חמים."
+    },
+    {
+     "h": "יחס וזמן",
+     "p": "קו הבסיס הוא כ־10 גרם עלים לליטר מים, במקרר 6–12 שעות. לתה ירוק מתאימות כ־6 שעות, לאולונג ולתה שחור 8–12; זמן ארוך בהרבה עלול להפוך את הטעם לכבד. לאחר הסינון, יש לשתות בתוך כיומיים."
+    },
+    {
+     "h": "היגיינה",
+     "p": "בחליטה קרה אין שלב הרתחה, ולכן ההיגיינה חשובה. השתמשו בכלים ובמים נקיים, ותמיד שמרו במקרר. השליכו תה בחליטה קרה שנשאר זמן רב בטמפרטורת החדר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Bakit mas makinis ang lasa nito",
+     "p": "Mabagal at kaunti lamang ang nakukuha ng malamig na tubig na mapait at nakakaasim na mga compound, kaya lumilitaw ang tamis at umami. Ang green tea na matapang kapag mainit ay maaaring maging banayad kapag cold-brewed, at kadalasan ay mas mababa rin ang nakukuhang caffeine kaysa sa mainit na tubig."
+    },
+    {
+     "h": "Proporsyon at oras",
+     "p": "Ang batayan ay humigit-kumulang 10 g ng dahon sa bawat litro ng tubig, pinalamig sa refrigerator nang 6-12 oras. Ang green tea ay angkop sa humigit-kumulang 6 na oras, ang oolong at black tea sa 8-12; ang mas matagal pa ay maaaring maging mabigat. Pagkatapos salain, inumin sa loob ng humigit-kumulang dalawang araw."
+    },
+    {
+     "h": "Kalinisan",
+     "p": "Walang pagpapakulo sa cold brewing, kaya mahalaga ang kalinisan. Gumamit ng malinis na lalagyan at tubig, at laging ilagay sa refrigerator. Itapon ang cold-brew tea na matagal na naiwan sa temperatura ng kuwarto."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kwa nini ladha yake ni laini zaidi",
+     "p": "Maji baridi hutoa viambato vyenye uchungu na ukakasi polepole na kwa kiasi kidogo, hivyo utamu na umami huonekana zaidi. Chai ya kijani ambayo ni kali ikiwa ya moto inaweza kuwa na ladha laini ikitengenezwa kwa maji baridi, na kafeini inayotolewa pia huwa kidogo kuliko kwa maji ya moto."
+    },
+    {
+     "h": "Uwiano na muda",
+     "p": "Kiwango cha kuanzia ni takribani gramu 10 za majani kwa lita moja ya maji, ikiwekwa kwenye jokofu kwa saa 6-12. Chai ya kijani inafaa kwa takribani saa 6, oolong na chai nyeusi saa 8-12; muda mrefu zaidi unaweza kuifanya kuwa nzito. Baada ya kuchuja, inywe ndani ya takribani siku mbili."
+    },
+    {
+     "h": "Usafi",
+     "p": "Kutengeneza chai kwa maji baridi hakuna hatua ya kuchemsha, hivyo usafi ni muhimu. Tumia vyombo na maji safi, na kila mara uiweke kwenye jokofu. Tupa chai iliyotengenezwa kwa maji baridi iliyoachwa kwenye joto la kawaida kwa muda mrefu."
+    }
    ]
   },
   "cat": "basics",
@@ -18117,7 +20154,10 @@ window.TEAFaiCulture = [
    "th": "น้ำเย็นสกัดความฝาดน้อยกว่าและความหวานมากกว่า เวลา อัตราส่วน และสุขอนามัยสำหรับการสกัดเย็น",
    "tur": "Soğuk su daha az burukluk ve daha fazla tatlılık çıkarır. Soğuk demleme için süre, oranlar ve hijyen.",
    "vi": "Nước lạnh chiết xuất ít vị chát hơn và nhiều vị ngọt hơn. Thời gian, tỷ lệ và vệ sinh cho ủ lạnh.",
-   "zh-CN": "用冷水长时间浸泡，涩味少、甜味突出。整理时间、比例到卫生等冷泡的基本。"
+   "zh-CN": "用冷水长时间浸泡，涩味少、甜味突出。整理时间、比例到卫生等冷泡的基本。",
+   "he": "מים קרים ממצים פחות עפיצות ויותר מתיקות. זמן, יחסים והיגיינה לחליטה קרה.",
+   "tl": "Mas kaunting pait na nakakaasim at mas maraming tamis ang nakukuha ng malamig na tubig. Oras, proporsyon at kalinisan para sa cold brewing.",
+   "sw": "Maji baridi hutoa ukakasi mdogo na utamu zaidi. Muda, uwiano na usafi kwa kutengeneza chai kwa maji baridi."
   },
   "title": {
    "ar": "علم النقع البارد للشاي",
@@ -18144,7 +20184,10 @@ window.TEAFaiCulture = [
    "th": "วิทยาศาสตร์ของชาสกัดเย็น",
    "tur": "Soğuk Demleme Çayın Bilimi",
    "vi": "Khoa học của trà ủ lạnh",
-   "zh-CN": "冷泡的科学 — 用冷水泡有什么不同"
+   "zh-CN": "冷泡的科学 — 用冷水泡有什么不同",
+   "he": "המדע של חליטת תה במים קרים",
+   "tl": "Ang Agham ng Cold Brew Tea",
+   "sw": "Sayansi ya Chai Inayotengenezwa kwa Maji Baridi"
   }
  },
  {
@@ -18498,6 +20541,48 @@ window.TEAFaiCulture = [
      "h": "单一产地与拼配",
      "p": "单一产地原样展现一个产地、一个茶园的个性，拼配则设计均匀的味道。想享受个性选单一产地，想每天喝到同样的味道选拼配。"
     }
+   ],
+   "he": [
+    {
+     "h": "מה הגובה מספר",
+     "p": "גנים גבוהים קרירים יותר, עם הבדלים גדולים בין יום ללילה, ולכן העלים גדלים לאט ונוטים לעומק מלוח־עשיר ולארומה עדינה. תה דרג'ילינג ותה ההרים הגבוהים של טאיוואן הם דוגמאות קלאסיות. הגובה הוא רק נטייה, עם זאת; עיבוד גרוע עדיין עלול לקלקל תה שגדל בגובה רב."
+    },
+    {
+     "h": "עונת קטיף",
+     "p": "עונת קטיף פירושה מועד הקטיף. קטיף ראשון של דרג'ילינג באביב הוא קל ופרחוני; קטיף שני בתחילת הקיץ מראה ניחוחות מוסקטל. קטיפים ראשונים כמו שינצ'ה יפני ותה סיני שלפני צ'ינגמינג הם נדירים, צלולים בארומה, ומחירם בהתאם."
+    },
+    {
+     "h": "מקור יחיד מול תערובת",
+     "p": "תה ממקור יחיד מראה מקום וגן אחד כפי שהם, בעוד תערובות מעצבות טעם עקבי. בחרו מקור יחיד לאופי, ותערובות לאמינות יומיומית."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang sinasabi ng altitude",
+     "p": "Mas malamig ang matataas na hardin at mas malaki ang pagbabago ng temperatura sa araw at gabi, kaya mabagal lumaki ang mga dahon at kadalasang may malalim na malasang lalim at pinong aroma. Klasikong halimbawa ang Darjeeling at mga high-mountain tea ng Taiwan. Tendensiya lamang ang altitude, gayunman; maaari pa ring masira ng mahinang pagproseso ang tsaa mula sa mataas na lugar."
+    },
+    {
+     "h": "Flush, ang panahon ng pag-ani",
+     "p": "Ang flush ay nangangahulugang panahon ng pag-ani. Ang Darjeeling first flush sa tagsibol ay magaan at mabango ng bulaklak; ang second flush sa maagang tag-init ay nagpapakita ng muscatel na nota. Ang mga unang pitas tulad ng Japanese shincha at Chinese pre-Qingming tea ay kakaunti, malinaw ang aroma, at presyohan nang naaayon."
+    },
+    {
+     "h": "Single origin laban sa blend",
+     "p": "Ipinapakita ng single-origin tea ang isang lugar at hardin kung ano ito, samantalang dinidisenyo ng mga blend ang pare-parehong lasa. Piliin ang single origin para sa karakter, at mga blend para sa pang-araw-araw na pagiging maaasahan."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Mwinuko unakuambia nini",
+     "p": "Mashamba ya juu ni baridi zaidi na yana tofauti kubwa za joto kati ya mchana na usiku, hivyo majani hukua polepole na huwa na kina cha ladha ya chumvi na harufu nyororo. Darjeeling na chai za milima mirefu za Taiwan ni mifano maarufu. Hata hivyo, mwinuko ni mwelekeo tu; usindikaji duni bado unaweza kuharibu chai iliyokuzwa juu."
+    },
+    {
+     "h": "Flush, msimu wa mavuno",
+     "p": "Flush humaanisha wakati wa mavuno. Flush ya kwanza ya Darjeeling wakati wa masika ni nyepesi na yenye harufu ya maua; flush ya pili mwanzoni mwa kiangazi huonyesha ladha ya muscatel. Mavuno ya kwanza kama shincha ya Japani na chai ya kabla ya Qingming ya China ni adimu, yana harufu safi, na bei yake huwa hivyo."
+    },
+    {
+     "h": "Asili moja dhidi ya mchanganyiko",
+     "p": "Chai ya asili moja huonyesha mahali pamoja na shamba moja kama ilivyo, ilhali michanganyiko hubuni ladha thabiti. Chagua asili moja kwa tabia yake ya kipekee, michanganyiko kwa uhakika wa kila siku."
+    }
    ]
   },
   "cat": "basics",
@@ -18532,7 +20617,10 @@ window.TEAFaiCulture = [
    "th": "ฉลากแหล่งกำเนิดช่วยให้คาดเดารสชาติได้ อธิบายความสูง ฟลัชการเก็บเกี่ยว และซิงเกิลออริจิน (single origin)",
    "tur": "Köken etiketleri tadı tahmin etmenizi sağlar. Rakım, hasat dönemi (flush) ve tek köken anlatılıyor.",
    "vi": "Nhãn nguồn gốc giúp bạn dự đoán hương vị. Giải thích độ cao, vụ hái và đơn nguồn gốc (single origin).",
-   "zh-CN": "读懂包装上的产地标注，就能推测味道。整理海拔、采摘时期（flush）、单一产地的含义。"
+   "zh-CN": "读懂包装上的产地标注，就能推测味道。整理海拔、采摘时期（flush）、单一产地的含义。",
+   "he": "תוויות מקור מאפשרות לחזות טעם. הסבר על גובה, עונת קטיף ומקור יחיד.",
+   "tl": "Hinahayaan ka ng mga label ng pinagmulan na mahulaan ang lasa. Ipinaliwanag ang altitude, flush ng pag-ani, at single origin.",
+   "sw": "Lebo za asili hukuwezesha kutabiri ladha. Mwinuko, mavuno ya msimu, na asili moja vimeelezwa."
   },
   "title": {
    "ar": "قراءة المنشأ — الارتفاع وموسم القطف والمنشأ الأحادي",
@@ -18559,7 +20647,10 @@ window.TEAFaiCulture = [
    "th": "อ่านแหล่งกำเนิด — ความสูง ฟลัช ซิงเกิลออริจิน",
    "tur": "Kökeni Okumak — Rakım, Hasat Dönemi, Tek Köken",
    "vi": "Đọc nguồn gốc — Độ cao, vụ hái, đơn nguồn gốc",
-   "zh-CN": "读懂产地 — 海拔、采摘季、单一产地"
+   "zh-CN": "读懂产地 — 海拔、采摘季、单一产地",
+   "he": "קריאת מקור — גובה, עונת קטיף, מקור יחיד",
+   "tl": "Pagbasa sa Pinagmulan — Altitude, Flush, Single Origin",
+   "sw": "Kusoma Asili — Mwinuko, Mavuno ya Msimu, Asili Moja"
   }
  },
  {
@@ -18913,6 +21004,48 @@ window.TEAFaiCulture = [
      "h": "对齐香气方向",
      "p": "花香茶配轻盈的沙拉或水果甜点，烟熏香茶配烤制食物，香草香茶配香料食物，方向相合。没有标准答案，从让茶香比食物轻一档或相近的感觉开始试试。"
     }
+   ],
+   "he": [
+    {
+     "h": "עפיצות חותכת שומן",
+     "p": "טאנינים בתה מנקים שומן מהחך, ולכן תה מלא גוף כמו פו־אר ואולונג מתאים לבשר עשיר ולאוכל מטוגן. המנהג הסיני להגיש תה עם דים סאם פועל לפי אותו היגיון."
+    },
+    {
+     "h": "תה חזק למתיקות",
+     "p": "עם קינוחים מתוקים, תה שחור חזק או אולונג קלוי מחזירים את האיזון. תה לבן וירוק עדינים, לעומת זאת, נעלמים מתחת לאוכל מתובל מאוד; שלבו אותם עם מנות קלות או תיהנו מהם לבד."
+    },
+    {
+     "h": "התאמת כיוון הארומה",
+     "p": "תה פרחוני מתאים לסלטים קלים ולקינוחי פירות, תה מעושן מתאים לאוכל על האש, ותה צמחים מתאים למנות מתובלות. אין תשובה אחת; התחילו בכך שארומת התה תהיה צעד אחד קלה יותר מהאוכל, או דומה לו."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Tinatanggal ng pagkaasim ang taba",
+     "p": "Nililinis ng mga tannin ng tsaa ang taba mula sa panlasa, kaya ang mga tsaa na may buong katawan tulad ng pu-erh at oolong ay angkop sa mamantikang karne at pritong pagkain. Sumusunod sa parehong lohika ang kaugaliang Tsino na maghain ng tsaa kasama ng dim sum."
+    },
+    {
+     "h": "Matapang na tsaa para sa tamis",
+     "p": "Sa matatamis na panghimagas, ibinabalik ng matapang na black tea o inihaw na oolong ang balanse. Ang pinong white at green tea, sa kabilang banda, ay nawawala sa ilalim ng pagkaing maraming pampalasa; ipares ang mga ito sa magagaan na putahe o inumin nang mag-isa."
+    },
+    {
+     "h": "Pagtutugma ng direksyon ng aroma",
+     "p": "Ang mga tsaa na mabango ng bulaklak ay angkop sa magagaan na salad at panghimagas na prutas, ang mausok na tsaa sa inihaw na pagkain, at ang herbal tea sa pagkaing may pampalasa. Walang iisang sagot; magsimula sa pagpapanatili na ang aroma ng tsaa ay isang hakbang na mas magaan kaysa, o katulad ng, pagkain."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Ukakasi huondoa mafuta",
+     "p": "Tanini za chai husafisha mafuta kutoka mdomoni, hivyo chai zenye uzito kamili kama pu-erh na oolong zinafaa nyama yenye mafuta na vyakula vya kukaanga. Desturi ya Wachina ya kutoa chai pamoja na dim sum hufuata mantiki ileile."
+    },
+    {
+     "h": "Chai kali kwa utamu",
+     "p": "Pamoja na vitamu, chai nyeusi kali au oolong iliyokaangwa hurejesha usawa. Kinyume chake, chai nyeupe na za kijani nyororo hupotea chini ya chakula kilichotiwa viungo vingi; ziunganishe na vyakula vyepesi au zifurahie zenyewe."
+    },
+    {
+     "h": "Kulinganisha mwelekeo wa harufu",
+     "p": "Chai za maua zinafaa saladi nyepesi na vitamu vya matunda, chai za moshi zinafaa vyakula vya kuchoma, na chai za mimea zinafaa vyakula vyenye viungo. Hakuna jibu moja; anza kwa kuweka harufu ya chai hatua moja nyepesi kuliko, au inayofanana na, chakula."
+    }
    ]
   },
   "cat": "basics",
@@ -18945,7 +21078,10 @@ window.TEAFaiCulture = [
    "th": "ชาฝาดสำหรับอาหารมันเข้มข้น ชาดำเข้มสำหรับของหวาน หลักการจับคู่และชุดผสมที่ควรหลีกเลี่ยง",
    "tur": "Zengin yemek için buruk çay, tatlı tatlılar için güçlü siyah çay: eşleştirme ilkeleri ve kaçınılması gereken kombinasyonlar.",
    "vi": "Trà chát cho món ăn béo, trà đen mạnh cho món tráng miệng ngọt: nguyên tắc kết hợp và những kết hợp cần tránh.",
-   "zh-CN": "油腻食物配涩味的茶，甜点配浓红茶：整理搭配的基本原则与应避免的组合。"
+   "zh-CN": "油腻食物配涩味的茶，甜点配浓红茶：整理搭配的基本原则与应避免的组合。",
+   "he": "תה עפיץ למזון עשיר, תה שחור חזק לקינוחים מתוקים: עקרונות שילוב ושילובים שכדאי להימנע מהם.",
+   "tl": "Tsaa na nakakaasim para sa mamantikang pagkain, matapang na black tea para sa matatamis na panghimagas: mga prinsipyo ng pagpapares at mga kombinasyong dapat iwasan.",
+   "sw": "Chai yenye ukakasi kwa chakula chenye mafuta, chai nyeusi kali kwa vitamu: kanuni za kuunganisha na michanganyiko ya kuepuka."
   },
   "title": {
    "ar": "مبادئ مرافقة الشاي للطعام",
@@ -18972,7 +21108,10 @@ window.TEAFaiCulture = [
    "th": "หลักการจับคู่ชากับอาหาร",
    "tur": "Çay ve Yemek Eşleştirmesinin İlkeleri",
    "vi": "Nguyên tắc kết hợp trà và món ăn",
-   "zh-CN": "茶与食物搭配的原则"
+   "zh-CN": "茶与食物搭配的原则",
+   "he": "עקרונות שילוב תה ואוכל",
+   "tl": "Mga Prinsipyo ng Pagpapares ng Tsaa at Pagkain",
+   "sw": "Kanuni za Kuunganisha Chai na Chakula"
   }
  },
  {
@@ -19326,6 +21465,48 @@ window.TEAFaiCulture = [
      "h": "孕期、哺乳与咖啡因",
      "p": "许多机构建议孕期咖啡因摄入上限为每天200毫克左右。两三杯红茶就可能达到这个范围，孕期、哺乳期应减少量并咨询医生。花草茶依种类也有孕期应避免的，需要确认。"
     }
+   ],
+   "he": [
+    {
+     "h": "מה ודאי ומה לא",
+     "p": "פוליפנולים בתה, כמו קטכינים, נחקרים רבות, אך לטענות שתה מונע או מטפל במחלות מסוימות חסרות לרוב ראיות מוצקות. מוטב להבין את התה בתפקידיו היומיומיים: שתייה, ערנות מקפאין ורענון החך לאחר הארוחות. היו ספקנים לגבי תה יקר הנמכר על בסיס טענות בריאותיות."
+    },
+    {
+     "h": "ספיגת ברזל ועיתוי הארוחות",
+     "p": "טאנינים בתה עלולים להפריע לספיגת ברזל מהצומח, ולכן אם אנמיה מדאיגה, הימנעו מתה חזק במהלך הארוחות או מיד אחריהן והשאירו הפסקה. מזונות עשירים בוויטמין C מפחיתים הפרעה זו."
+    },
+    {
+     "h": "היריון וקפאין",
+     "p": "גופי בריאות רבים ממליצים לשמור על פחות מכ־200 מ\"ג קפאין ביום במהלך ההיריון. שתי כוסות או שלוש של תה שחור יכולות להגיע לטווח זה, ולכן הפחיתו את הצריכה והתייעצו עם הרופא במהלך ההיריון וההנקה. יש להימנע גם מסוגים מסוימים של תה צמחים בהיריון, ולכן בדקו כל סוג."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang tiyak at ano ang hindi",
+     "p": "Malawakang pinag-aaralan ang mga polyphenol ng tsaa tulad ng catechins, ngunit karamihan sa mga sinasabing pumipigil o gumagamot ang tsaa ng partikular na sakit ay kulang sa matibay na ebidensiya. Pinakamainam na unawain ang tsaa para sa pang-araw-araw na tungkulin: hydration, pagiging alerto mula sa caffeine, at pag-refresh ng panlasa pagkatapos kumain. Magduda sa mamahaling tsaa na ibinebenta batay sa mga sinasabing benepisyo sa kalusugan."
+    },
+    {
+     "h": "Pagsipsip ng iron at oras ng pagkain",
+     "p": "Maaaring hadlangan ng mga tannin ng tsaa ang pagsipsip ng iron na mula sa halaman, kaya kung ikinababahala ang anemia, iwasan ang matapang na tsaa habang o kaagad pagkatapos kumain at maglaan ng pagitan. Binabawasan ng mga pagkaing may Vitamin C ang paghadlang na ito."
+    },
+    {
+     "h": "Pagbubuntis at caffeine",
+     "p": "Maraming awtoridad sa kalusugan ang nagpapayo na panatilihin ang caffeine sa ilalim ng humigit-kumulang 200 mg bawat araw sa panahon ng pagbubuntis. Ang dalawa o tatlong tasa ng black tea ay maaaring umabot sa saklaw na iyon, kaya bawasan ang iniinom at kumonsulta sa iyong doktor sa panahon ng pagbubuntis at pagpapasuso. Dapat ding iwasan ang ilang herbal tea sa pagbubuntis, kaya suriin ang bawat uri."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Kile kilicho hakika na kisicho hakika",
+     "p": "Polifenoli za chai kama katekini hufanyiwa utafiti mkubwa, lakini madai kwamba chai huzuia au kutibu magonjwa maalum mara nyingi hayana ushahidi thabiti. Chai hueleweka vyema zaidi kwa majukumu ya kila siku: kuongeza maji mwilini, kuamsha kwa kafeini, na kuburudisha mdomo baada ya milo. Kuwa na shaka na chai za bei ghali zinazouzwa kwa madai ya afya."
+    },
+    {
+     "h": "Ufyonzaji wa madini ya chuma na wakati wa mlo",
+     "p": "Tanini za chai zinaweza kuzuia ufyonzaji wa madini ya chuma yanayotokana na mimea, hivyo ikiwa upungufu wa damu ni wasiwasi, epuka chai kali wakati au mara tu baada ya milo na acha muda upite. Vyakula vyenye vitamini C hupunguza uzuiaji huu."
+    },
+    {
+     "h": "Ujauzito na kafeini",
+     "p": "Mashirika mengi ya afya hushauri kuweka kafeini chini ya takribani miligramu 200 kwa siku wakati wa ujauzito. Vikombe viwili au vitatu vya chai nyeusi vinaweza kufikia kiwango hicho, hivyo punguza unywaji na wasiliana na daktari wako wakati wa ujauzito na kunyonyesha. Baadhi ya chai za mimea pia zinapaswa kuepukwa wakati wa ujauzito, hivyo angalia kila aina."
+    }
    ]
   },
   "cat": "basics",
@@ -19358,7 +21539,10 @@ window.TEAFaiCulture = [
    "th": "ชาถูกขายเกินจริงเป็นเครื่องดื่มสุขภาพได้ง่าย คาเฟอีน การดูดซึมธาตุเหล็ก และการตั้งครรภ์ จัดเรียงตามระดับหลักฐาน",
    "tur": "Çay, sağlık içeceği olarak kolayca aşırı pazarlanır. Kafein, demir emilimi ve gebelik, kanıt düzeyine göre sıralanıyor.",
    "vi": "Trà dễ bị bán quá mức như thức uống sức khỏe. Caffeine, hấp thụ sắt và thai kỳ, sắp xếp theo mức độ bằng chứng.",
-   "zh-CN": "茶容易被夸大为健康饮品。从咖啡因、铁吸收到孕期摄入，按证据等级整理。"
+   "zh-CN": "茶容易被夸大为健康饮品。从咖啡因、铁吸收到孕期摄入，按证据等级整理。",
+   "he": "קל למכור תה בהגזמה כמשקה בריאות. קפאין, ספיגת ברזל והיריון, ממוינים לפי רמת הראיות.",
+   "tl": "Madaling maibenta nang sobra ang tsaa bilang inuming pangkalusugan. Caffeine, pagsipsip ng iron at pagbubuntis, inayos ayon sa antas ng ebidensiya.",
+   "sw": "Chai huuzwa kupita kiasi kwa urahisi kama kinywaji cha afya. Kafeini, ufyonzaji wa madini ya chuma na ujauzito, vimepangwa kulingana na kiwango cha ushahidi."
   },
   "title": {
    "ar": "الشاي والصحة — قراءة الادعاءات دون مبالغة",
@@ -19385,7 +21569,10 @@ window.TEAFaiCulture = [
    "th": "ชากับสุขภาพ — อ่านคำกล่าวอ้างโดยไม่เกินจริง",
    "tur": "Çay ve Sağlık — İddiaları Abartısız Okumak",
    "vi": "Trà và sức khỏe — Đọc các tuyên bố không cường điệu",
-   "zh-CN": "茶与健康 — 不夸张地读懂"
+   "zh-CN": "茶与健康 — 不夸张地读懂",
+   "he": "תה ובריאות — קריאת טענות בלי הייפ",
+   "tl": "Tsaa at Kalusugan — Pagbasa ng mga Sinasabi nang Walang Pagmamalabis",
+   "sw": "Chai na Afya — Kusoma Madai Bila Kuzidisha"
   }
  },
  {
@@ -19739,6 +21926,48 @@ window.TEAFaiCulture = [
      "h": "分辨价格贵的原因",
      "p": "茶价贵的原因有稀有原料、手工制茶、单一茶园、比赛获奖、包装与品牌等多种。分辨是喝过后味道上能接受的价格，还是为故事付费，后悔会减少。先用小包装对比多个产地比较好。"
     }
+   ],
+   "he": [
+    {
+     "h": "בדקו את מועד הקטיף",
+     "p": "לתה המונע מארומה, כמו תה ירוק ומאצ'ה, שנת הקטיף והעונה חשובות. תה מהאביב הזה ותה מהשנה שעברה שונים מאוד בארומה. תווית המציינת את מועד הקטיף גם מאותתת על ביטחון בטריות."
+    },
+    {
+     "h": "קראו מקור עם דרגה",
+     "p": "אותיות הדרגה מתארות את צורת העלה, ולכן קראו אותן עם המקור: OP מדרג'ילינג ו־OP מאסאם טעמם שונה לגמרי. תה שמקורו מעורפל ותיבולו כבד מתחרה לעיתים קרובות בארומה ולא בחומר הגלם."
+    },
+    {
+     "h": "למה המחירים שונים",
+     "p": "מחירים גבוהים יכולים לנבוע מחומר נדיר, עיבוד ידני, גנים יחידים, פרסים, או אריזה ומותג. שאלו אם המחיר הגיוני בכוס או רק בסיפור. התחלה עם חבילות קטנות ממקורות שונים היא ההשוואה הבטוחה ביותר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Suriin ang panahon ng pag-ani",
+     "p": "Para sa mga tsaa na nakabatay sa aroma tulad ng green tea at matcha, mahalaga ang taon at panahon ng pag-ani. Malaki ang pagkakaiba sa aroma ng tsaa ngayong tagsibol at ng nakaraang taon. Ang label na nagsasaad ng panahon ng pag-ani ay nagpapakita rin ng tiwala sa pagiging sariwa."
+    },
+    {
+     "h": "Basahin ang pinagmulan kasama ng grado",
+     "p": "Inilalarawan ng mga titik ng grado ang hugis ng dahon, kaya basahin ang mga ito kasama ng pinagmulan: ang OP mula sa Darjeeling at ang isa mula sa Assam ay lubos na magkaiba ang lasa. Ang mga tsaa na malabo ang pinagmulan at maraming pampalasa ay kadalasang nakikipagkumpitensya sa aroma sa halip na sa hilaw na materyal."
+    },
+    {
+     "h": "Bakit nagkakaiba ang presyo",
+     "p": "Maaaring magmula ang mataas na presyo sa kakaunting materyal, pagproseso gamit ang kamay, iisang hardin, mga parangal, o packaging at brand. Itanong kung makatuwiran ang presyo sa tasa o sa kuwento lamang. Ang pagsisimula sa maliliit na pakete mula sa iba't ibang pinagmulan ang pinakatiyak na paghahambing."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Angalia wakati wa mavuno",
+     "p": "Kwa chai zinazoongozwa na harufu kama chai ya kijani na matcha, mwaka na msimu wa mavuno ni muhimu. Chai ya masika haya na ya mwaka jana hutofautiana sana kwa harufu. Lebo inayotaja wakati wa mavuno pia huonyesha ujasiri kuhusu ubichi."
+    },
+    {
+     "h": "Soma asili pamoja na daraja",
+     "p": "Herufi za daraja huelezea umbo la jani, hivyo zisome pamoja na asili: OP kutoka Darjeeling na ile kutoka Assam zina ladha tofauti kabisa. Chai zenye asili isiyo wazi na harufu nyingi iliyoongezwa mara nyingi hushindana kwa harufu badala ya malighafi."
+    },
+    {
+     "h": "Kwa nini bei hutofautiana",
+     "p": "Bei za juu zinaweza kutokana na malighafi adimu, usindikaji wa mikono, mashamba moja, tuzo, au ufungaji na chapa. Uliza kama bei ina maana kikombeni au katika hadithi tu. Kuanza na pakiti ndogo kutoka maeneo tofauti ndiyo ulinganisho wa uhakika zaidi."
+    }
    ]
   },
   "cat": "basics",
@@ -19771,7 +22000,10 @@ window.TEAFaiCulture = [
    "th": "เวลาเก็บเกี่ยว แหล่งกำเนิด เกรด และการแต่งกลิ่น สิ่งที่ควรตรวจบนฉลากและเหตุที่ราคาต่างกัน",
    "tur": "Hasat zamanı, köken, sınıf ve tatlandırma: etikette ne kontrol edilmeli ve fiyatlar neden farklı.",
    "vi": "Thời điểm thu hái, nguồn gốc, cấp độ và hương liệu: những gì cần kiểm tra trên nhãn và vì sao giá khác nhau.",
-   "zh-CN": "从采摘时期、产地、等级到是否加香：包装上要确认什么，以及如何分辨价格贵的原因。"
+   "zh-CN": "从采摘时期、产地、等级到是否加香：包装上要确认什么，以及如何分辨价格贵的原因。",
+   "he": "מועד קטיף, מקור, דרגה ותיבול: מה לבדוק על התווית ולמה המחירים שונים.",
+   "tl": "Panahon ng pag-ani, pinagmulan, grado at pampalasa: ano ang dapat suriin sa label at bakit nagkakaiba ang presyo.",
+   "sw": "Wakati wa mavuno, asili, daraja na harufu iliyoongezwa: cha kuangalia kwenye lebo na kwa nini bei hutofautiana."
   },
   "title": {
    "ar": "شراء الشاي بحسب الملصق — تاريخ الحصاد والمنشأ",
@@ -19798,7 +22030,10 @@ window.TEAFaiCulture = [
    "th": "ซื้อชาจากฉลาก — วันเก็บเกี่ยวและแหล่งกำเนิด",
    "tur": "Etikete Göre Çay Satın Almak — Hasat Tarihi ve Köken",
    "vi": "Mua trà theo nhãn — Ngày thu hái và nguồn gốc",
-   "zh-CN": "看包装买茶 — 采摘日期与产地"
+   "zh-CN": "看包装买茶 — 采摘日期与产地",
+   "he": "קניית תה לפי התווית — תאריך קטיף ומקור",
+   "tl": "Pagbili ng Tsaa ayon sa Label — Petsa ng Pag-ani at Pinagmulan",
+   "sw": "Kununua Chai kwa Lebo — Tarehe ya Mavuno na Asili"
   }
  },
  {
@@ -20152,6 +22387,48 @@ window.TEAFaiCulture = [
      "h": "购买前的核查顺序",
      "p": "先看是否标明生产者、产地与采摘时间，再用小包装或试饮确认滋味。多比较几家卖同一款茶的价格，就能形成行情感。在为故事付钱之前，先确认滋味是否合自己的口味，是最可靠的辨别方法。"
     }
+   ],
+   "he": [
+    {
+     "h": "מאין מגיע המחיר",
+     "p": "מחירו של תה בנוי מחומר גלם נדיר, מועד קטיף וקטיף ידני, עיבוד זהיר, שם האזור והגן, אריזה והפצה. גם בתוך אזור אחד, עלי תחילת האביב וקטיפים מאוחרים, ניצנים ועלים בוגרים, שונים מאוד במחיר. מחיר גבוה לבדו אינו מבטיח טעם."
+    },
+    {
+     "h": "סימני זיוף והגזמה",
+     "p": "עצרו כשמקור מפורסם מודפס בגדול אך היצרן ותאריך הקטיף חסרים, או כש תה נחגג נמכר הרבה מתחת למחיר השוק הרגיל שלו. היזהרו גם כשמרבית המחיר נשענת על סיפורים שקשה לאמת, כמו גיל רב או פרסי תחרות. כך גם לגבי תה בעל ריח מכריע ועלים לא אחידים מאחורי תיאור מפואר."
+    },
+    {
+     "h": "בדיקות לפני קנייה",
+     "p": "חפשו תחילה את היצרן, המקור ותאריך הקטיף, ואז טעמו חבילה קטנה או דוגמית. השוואת אותו תה בין מוכרים בונה תחושה של המחיר המקובל. לפני שמשלמים על סיפור, וידוא שהטעם מתאים לחך שלכם הוא המבחן הבטוח ביותר."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Saan nagmumula ang presyo",
+     "p": "Binubuo ang presyo ng tsaa ng kakaunting hilaw na materyal, panahon ng pag-ani at pagpipitas gamit ang kamay, maingat na pagproseso, pangalan ng rehiyon at hardin, packaging at distribusyon. Kahit sa loob ng isang rehiyon, malaki ang pagkakaiba sa presyo ng mga dahon sa maagang tagsibol at huling ani, ng mga usbong at hinog na dahon. Hindi ginagarantiyahan ng mataas na presyo lamang ang lasa."
+    },
+    {
+     "h": "Mga palatandaan ng peke at pagmamalabis",
+     "p": "Huminto kapag malaki ang pagkakalimbag ng sikat na pinagmulan ngunit nawawala ang producer at petsa ng pag-ani, o kapag ang tanyag na tsaa ay ibinebenta nang mas mababa kaysa sa karaniwang presyo nito sa merkado. Mag-ingat din kapag karamihan sa presyo ay nakabatay sa mga kuwentong mahirap patunayan tulad ng napakatandang edad o mga parangal sa kompetisyon. Ganito rin sa tsaa na may napakatapang na amoy at hindi pantay-pantay na dahon sa likod ng maringal na paglalarawan."
+    },
+    {
+     "h": "Mga pagsusuri bago bumili",
+     "p": "Una, hanapin ang producer, pinagmulan at petsa ng pag-ani, pagkatapos ay tikman ang maliit na pakete o sample. Ang paghahambing ng parehong tsaa sa iba't ibang nagbebenta ay bumubuo ng pakiramdam sa umiiral na presyo. Bago magbayad para sa kuwento, ang pagtiyak na angkop ang lasa sa iyong sariling panlasa ang pinakatiyak na pagsubok."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Bei hutoka wapi",
+     "p": "Bei ya chai hujengwa kutokana na malighafi adimu, wakati wa mavuno na uchumaji wa mikono, usindikaji makini, jina la eneo na shamba, ufungaji na usambazaji. Hata ndani ya eneo moja, majani ya mwanzoni mwa masika na mavuno ya mwishoni, machipukizi na majani yaliyokomaa, hutofautiana sana kwa bei. Bei ya juu pekee haihakikishi ladha."
+    },
+    {
+     "h": "Dalili za bandia na kuzidisha",
+     "p": "Simama wakati asili maarufu imechapishwa kwa ukubwa lakini mtayarishaji na tarehe ya mavuno havipo, au wakati chai maarufu inauzwa kwa bei ya chini sana kuliko bei yake ya kawaida sokoni. Kuwa mwangalifu pia, wakati sehemu kubwa ya bei inategemea hadithi ngumu kuthibitisha kama umri mkubwa au tuzo za mashindano. Vivyo hivyo kwa chai yenye harufu kali kupita kiasi na majani yasiyolingana nyuma ya maelezo ya fahari."
+    },
+    {
+     "h": "Ukaguzi kabla ya kununua",
+     "p": "Kwanza tafuta mtayarishaji, asili na tarehe ya mavuno, kisha onja pakiti ndogo au sampuli. Kulinganisha chai ileile kwa wauzaji tofauti hujenga hisia ya bei inayotumika. Kabla ya kulipia hadithi, kuthibitisha kwamba ladha inafaa mdomo wako ndiyo mtihani wa uhakika zaidi."
+    }
    ]
   },
   "cat": "basics",
@@ -20184,7 +22461,10 @@ window.TEAFaiCulture = [
    "th": "ราคาชาประกอบด้วยอะไรบ้าง และลำดับการตรวจสอบง่าย ๆ เพื่อหลีกเลี่ยงของปลอมและการกล่าวเกินจริง",
    "tur": "Bir çayın fiyatını nelerin oluşturduğu ve sahte ürünler ile abartıdan kaçınmak için basit bir kontrol sırası.",
    "vi": "Điều gì tạo nên giá của trà và một trình tự kiểm tra đơn giản để tránh hàng giả và sự thổi phồng.",
-   "zh-CN": "梳理茶叶价格的构成，以及避开假冒与夸大宣传的核查顺序。"
+   "zh-CN": "梳理茶叶价格的构成，以及避开假冒与夸大宣传的核查顺序。",
+   "he": "ממה מורכב מחירו של תה, וסדר פשוט של בדיקות כדי להימנע מזיופים ומהגזמות.",
+   "tl": "Ano ang bumubuo sa presyo ng tsaa, at simpleng pagkakasunod-sunod ng mga pagsusuri upang maiwasan ang mga peke at pagmamalabis.",
+   "sw": "Ni nini kinachounda bei ya chai, na mpangilio rahisi wa ukaguzi ili kuepuka bandia na kuzidisha."
   },
   "title": {
    "ar": "السعر والتزييف — هل الشاي الغالي هو الحقيقي؟",
@@ -20211,7 +22491,10 @@ window.TEAFaiCulture = [
    "th": "ราคาและของปลอม — ชาแพงคือของแท้หรือไม่?",
    "tur": "Fiyat ve Sahte Ürünler — Pahalı Çay Gerçek Olan mı?",
    "vi": "Giá cả và hàng giả — Trà đắt có phải là trà thật không?",
-   "zh-CN": "价格与真伪辨别——贵的茶就是真的吗？"
+   "zh-CN": "价格与真伪辨别——贵的茶就是真的吗？",
+   "he": "מחיר וזיופים — האם תה יקר הוא הדבר האמיתי?",
+   "tl": "Presyo at mga Peke — Tunay ba ang Mamahaling Tsaa?",
+   "sw": "Bei na Bandia — Je, Chai ya Bei Ghali ni Halisi?"
   }
  },
  {
@@ -20565,6 +22848,48 @@ window.TEAFaiCulture = [
      "h": "购买与礼仪",
      "p": "与其一开始就买大包装，不如先买小包装回家再泡一次更稳妥。不要只看活动价，也要一起确认采摘时间与保存状态。品饮后道一声谢，在拥挤的展位为下一位客人让出位置，会让茶博会更愉快。"
     }
+   ],
+   "he": [
+    {
+     "h": "מה תמצאו",
+     "p": "בתערוכת תה אפשר לפגוש במקום אחד תה עלים מאזורים רבים, כלי תה, מאכלי תה ותוכניות תרבות. דוכנים רבים חולטים תה מאזורים שקשה לפגוש, כך שאפשר להשוות כמה סוגי תה בזמן קצר. שיחה ישירה עם יצרנים על קטיף ועיבוד היא הנאה גדולה נוספת של תערוכה."
+    },
+    {
+     "h": "סדר טעימה ורשימות",
+     "p": "התחילו בתה ירוק ולבן עדינים, ואז עברו לאולונג, לשחור ולכהה, כדי שארומות מוקדמות לא יסתירו מאוחרות יותר. שתו מים לעיתים קרובות, ורשמו מיד את השם, המקור והמחיר של תה שאהבתם. לגימות קטנות מספיקות; ככל ששותים יותר, קשה יותר להבחין בין טעמים."
+    },
+    {
+     "h": "קנייה ונימוסים",
+     "p": "במקום חבילה גדולה בבת אחת, חבילה קטנה לחליטה מחדש בבית בטוחה יותר. הסתכלו מעבר למחיר המבצע ובדקו יחד את תאריך הקטיף ותנאי האחסון. הודו לדוכן לאחר הטעימה, ובדוכנים צפופים, פינוי מקום למבקר הבא הופך את התערוכה למהנה יותר לכולם."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang makikita mo",
+     "p": "Sa tea expo, makikita mo sa isang lugar ang mga leaf tea mula sa maraming rehiyon, mga kagamitan sa tsaa, pagkaing may tsaa at mga programang pangkultura. Maraming booth ang nagtitimpla ng tsaa mula sa mga rehiyong mahirap makita, kaya maaari mong ihambing ang ilang tsaa sa maikling panahon. Ang direktang pakikipag-usap sa mga producer tungkol sa pag-ani at pagproseso ay isa pang malaking kasiyahan ng expo."
+    },
+    {
+     "h": "Pagkakasunod-sunod ng pagtikim at mga tala",
+     "p": "Magsimula sa pinong green at white tea, pagkatapos ay lumipat sa oolong, black at dark tea, upang hindi matakpan ng naunang aroma ang susunod. Uminom ng tubig nang madalas, at itala kaagad ang pangalan, pinagmulan at presyo ng mga tsaa na gusto mo. Sapat na ang maliliit na higop; habang mas marami kang iniinom, mas mahirap paghiwalayin ang mga lasa."
+    },
+    {
+     "h": "Pagbili at kagandahang-asal",
+     "p": "Sa halip na malaking pakete kaagad, mas ligtas ang maliit na pakete upang timplahin muli sa bahay. Tingnan nang higit pa sa presyo ng event at suriin nang magkasama ang petsa ng pag-ani at kondisyon ng pag-iimbak. Magpasalamat sa booth pagkatapos tumikim, at sa masisikip na booth, ang pagbibigay ng puwang sa susunod na bisita ay ginagawang mas kasiya-siya ang expo para sa lahat."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Utakachokuta",
+     "p": "Katika maonyesho ya chai unaweza kukutana na chai za majani kutoka maeneo mengi, vyombo vya chai, vyakula vya chai na programu za kitamaduni mahali pamoja. Vibanda vingi hutengeneza chai kutoka maeneo ambayo ni vigumu kukutana nayo, hivyo unaweza kulinganisha chai kadhaa kwa muda mfupi. Kuzungumza moja kwa moja na watayarishaji kuhusu mavuno na usindikaji ni furaha nyingine kubwa ya maonyesho."
+    },
+    {
+     "h": "Mpangilio wa kuonja na madokezo",
+     "p": "Anza na chai nyororo za kijani na nyeupe, kisha endelea kwa oolong, nyeusi na chai nyeusi zilizokomaa, ili harufu za awali zisifunike zinazofuata. Kunywa maji mara nyingi, na andika jina, asili na bei ya chai unazozipenda mara moja. Mafundo madogo yanatosha; kadiri unavyokunywa zaidi, ndivyo ladha zinavyokuwa ngumu kutofautisha."
+    },
+    {
+     "h": "Kununua na adabu",
+     "p": "Badala ya pakiti kubwa mara moja, pakiti ndogo ya kutengeneza tena nyumbani ni salama zaidi. Tazama zaidi ya bei ya tukio na angalia tarehe ya mavuno na hali ya uhifadhi pamoja. Shukuru kibanda baada ya kuonja, na katika vibanda vyenye watu wengi, kutoa nafasi kwa mgeni anayefuata hufanya maonyesho yafurahishe zaidi kwa kila mtu."
+    }
    ]
   },
   "cat": "basics",
@@ -20597,7 +22922,10 @@ window.TEAFaiCulture = [
    "th": "สิ่งที่ควรมองหาในงานแสดงชา ลำดับการชิม และวิธีซื้ออย่างดี",
    "tur": "Bir çay fuarında neye bakılacağı, hangi sırayla tadılacağı ve nasıl iyi satın alınacağı.",
    "vi": "Nên tìm gì tại hội chợ trà, nếm theo thứ tự nào và mua sắm sao cho hợp lý.",
-   "zh-CN": "梳理在茶博会上看什么、按什么顺序品饮、怎样购买更合适。"
+   "zh-CN": "梳理在茶博会上看什么、按什么顺序品饮、怎样购买更合适。",
+   "he": "מה לחפש בתערוכת תה, באיזה סדר לטעום, ואיך לקנות היטב.",
+   "tl": "Ano ang hahanapin sa tea expo, sa anong pagkakasunod-sunod titikim, at paano bumili nang mabuti.",
+   "sw": "Cha kutafuta katika maonyesho ya chai, kwa mpangilio gani kuonja, na jinsi ya kununua vizuri."
   },
   "title": {
    "ar": "الاستمتاع بمعرض الشاي — من التذوق إلى الشراء",
@@ -20624,7 +22952,10 @@ window.TEAFaiCulture = [
    "th": "การเพลิดเพลินกับงานแสดงชา — จากการชิมถึงการซื้อ",
    "tur": "Bir Çay Fuarının Keyfini Çıkarmak — Tadımdan Satın Almaya",
    "vi": "Thưởng thức hội chợ trà — Từ nếm thử đến mua sắm",
-   "zh-CN": "逛茶博会的方法——从品饮到购买"
+   "zh-CN": "逛茶博会的方法——从品饮到购买",
+   "he": "ליהנות מתערוכת תה — מטעימה לקנייה",
+   "tl": "Pag-enjoy sa Tea Expo — Mula Pagtikim hanggang Pagbili",
+   "sw": "Kufurahia Maonyesho ya Chai — Kutoka Kuonja hadi Kununua"
   }
  },
  {
@@ -21178,6 +23509,72 @@ window.TEAFaiCulture = [
      "h": "制作、饮用与保存",
      "p": "将加糖红茶或绿茶冷却，加入酵母与醋酸菌培养物及发酵液，覆以透气盖发酵数日。酸甜平衡后装瓶，有时加入水果或生姜二次发酵以产生气泡。将培养物分给邻里、延续各家发酵，是康普茶文化的另一特点，相同原料也能产生不同风味。它不是现泡茶，请在4–8℃冷饮；开瓶时放慢，以免气泡溢出。请冷藏并在开封后尽快饮用。置于温暖处发酵会继续，酸味与气泡都会增强。与丰盛食物、辛辣菜肴、沙拉很搭，酸味与气泡洗去油脂，清爽口腔。过甜的甜点可能与酸味相冲；作为发酵饮品可能含微量酒精，儿童与孕妇最好查看标签。"
     }
+   ],
+   "he": [
+    {
+     "h": "שם ומקורות",
+     "p": "קומבוצ'ה אינה תה הנחלט מעלים לשתייה מיידית, אלא תה שחור או ירוק ממותק המותסס בתרבית סימביוטית של שמרים וחיידקי חומצה אצטית. מקורה ממוקם לעיתים קרובות בצפון־מזרח סין או סביב ים בוהאי, אך התיעוד המוקדם דל מכדי לקבוע תאריך. טענות ששתו אותה סביב 220 לפני הספירה מוטב לקרוא כמסורת מאוחרת החוזרת בתיאורים כלליים ולא כהתחלה מתועדת. הרצף הברור יותר הוא הופעתה בכתיבה אירופית עד אמצע המאה התשע־עשרה, התפשטותה ברוסיה, במזרח אירופה ובגרמניה בתחילת המאה העשרים, ואופנת חליטה ביתית ביפן לאחר הופעת ספר פופולרי ב־1974. כיום מוצרים בבקבוקים והתססה ביתית מתקיימים יחד, ושושלת התרבית ושיטת הייצור מגדירות מוצר יותר מכל מקום מקור יחיד. נאמר לעיתים קרובות שהשם התבלבל עם קומבו־צ'ה יפנית, תה אצות; סיפור שרופא בשם קומבו הגיש תה לקיסר יפני ב־414 לספירה יש לקרוא כמסורת, לא כהיסטוריה מתועדת."
+    },
+    {
+     "h": "סביבת ההתססה",
+     "p": "לקומבוצ'ה, סביבת ההתססה פועלת ישירות יותר מהטרואר של גן תה. מקורו ודרגתו של תה הבסיס, כמות הסוכר, אופי המים והרכב המיקרוביאלי של התרבית יוצרים את יסוד הטעם. פתח כלי רחב חושף יותר שטח לחמצן, מעודד חיידקי חומצה אצטית ומעמיק את החומציות מהר יותר, בעוד טמפרטורות חמות מאיצות את חילוף החומרים של שמרים וחיידקים כאחד. קרום התאית הנוצר על פני השטח הוא מבנה שיוצרת התרבית; עוביו לבדו אינו מבטיח איכות. בהתססה שנייה עם פירות או ג'ינג'ר, מקורו ותכולת הסוכר של המרכיב הנוסף יוצרים שכבה נוספת. מוצרים בעלי אותו שם יכולים אפוא לנוע לכיווני טעם שונים למדי לפי תנאי חדר ההתססה."
+    },
+    {
+     "h": "ארומה וטעם",
+     "p": "קומבוצ'ה מותססת היטב מתחילה בחומציות המזכירה חומץ תפוחים, ואחריה מתיקות שיורית וארומת תה הבסיס, בעוד פחמן דו־חמצני דוקר קלות את הפה. בסיס תה שחור נוטה לתת צבע עמוק יותר ורושם עגלגל יותר, בעוד בסיס תה ירוק צלול ועשבוני יותר. כשמוסיפים פירות או ג'ינג'ר, מרכז הארומה עובר לאותו מרכיב, ולכן מוטב לשפוט תחילה את איזון ההתססה הראשונית. אם נשארת רק חומציות חומץ חדה, או אם מתיקות יושבת בכבדות מעליה, ההתססה נטתה רחוק מדי לכיוון אחד. עובש נראה לעין או ריח רקוב אינם עניין לשיפוט טעימה; יש להשליך מנה כזו."
+    },
+    {
+     "h": "הכימיה של ההתססה",
+     "p": "התססת קומבוצ'ה מחברת שני שלבי חילוף חומרים. שמרים מפרקים סוכרוז לגלוקוז ולפרוקטוז וממירים אותם לאתנול ולפחמן דו־חמצני; חיידקי חומצה אצטית וחיידקים אחרים מחמצנים אז את האתנול לחומצות אורגניות כמו חומצה אצטית וגלוקונית. כשהחומצות מצטברות, הסביבה נעשית חומצית יותר ומווסתת את קצב ההתססה ואת הקהילה המיקרוביאלית. חלק מהקפאין והפוליפנולים מתה הבסיס נשארים לאחר ההתססה, אך כמויותיהם תלויות בחומר הגלם ובדילול. מוצרים מסחריים עשויים להכיל כמות קטנה של אלכוהול, ואם ההתססה נמשכת לאחר הבקבוק, הגזיות, החומציות וריכוז האלכוהול יכולים כולם להשתנות."
+    },
+    {
+     "h": "הכנה, הגשה ושמירה",
+     "p": "תה שחור או ירוק ממותק מקורר, מחוסן בתרבית ובנוזל התחלה, מכוסה כך שאוויר יכול לעבור, ומותסס כמה ימים. כשהחומציות והמתיקות מאוזנות הוא מבוקבק, לפעמים עם פירות או ג'ינג'ר להתססה שנייה הבונה גזיות. שיתוף התרבית עם שכנים כדי שכל משק בית יוכל להמשיך את ההתססה שלו הוא חלק מתרבות הקומבוצ'ה, ואותם מרכיבים מניבים טעמים מעט שונים מבית לבית. הגישו קר ב־4–8 °C ופתחו את הבקבוק לאט כדי שהגזיות לא תתפרץ החוצה; שמרו במקרר ושתו מיד לאחר הפתיחה, כי בחום ההתססה נמשכת והחומציות והתסיסה גוברות. מזון עשיר, מנות חריפות וסלטים מתאימים לה היטב, שכן החמצמצות והתסיסה שוטפות שומן. כמשקה מותסס היא עשויה להכיל שמץ אלכוהול, ולכן מוטב לילדים ולנשים בהיריון לבדוק את התווית."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Pangalan at pinagmulan",
+     "p": "Ang kombucha ay hindi tsaa na tinimpla mula sa dahon para inumin kaagad, kundi pinatamis na black o green tea na pina-ferment ng symbiotic culture ng mga yeast at acetic-acid bacteria. Madalas ilagay ang pinagmulan nito sa hilagang-silangan ng China o sa paligid ng Bohai Sea, ngunit napakakaunti ng maagang dokumentasyon upang matukoy ang petsa. Ang mga sinasabing ininom ito noong humigit-kumulang 220 BCE ay pinakamainam basahin bilang huling tradisyon na inuulit sa pangkalahatang salaysay sa halip na dokumentadong simula. Ang mas malinaw na pagkakasunod-sunod ay ang paglitaw nito sa sulating Europeo pagsapit ng kalagitnaan ng ikalabinsiyam na siglo, ang pagkalat nito sa Russia, silangang Europa at Germany sa maagang ikadalawampung siglo, at ang moda ng pagtitimpla sa bahay sa Japan pagkatapos lumabas ang sikat na aklat noong 1974. Ngayon, magkasamang umiiral ang mga produktong nakabote at fermentation sa bahay, at ang lahi ng culture at paraan ng produksyon ang tumutukoy sa produkto nang higit kaysa sa anumang iisang lugar ng pinagmulan. Madalas sabihin na napagkamalan ang pangalan sa Japanese kombu-cha, kelp tea; ang kuwento na naghandog ang manggagamot na nagngangalang Kombu ng tsaa sa emperador ng Japan noong 414 CE ay dapat basahin bilang tradisyon, hindi dokumentadong kasaysayan."
+    },
+    {
+     "h": "Ang kapaligiran ng fermentation",
+     "p": "Para sa kombucha, mas direktang kumikilos ang kapaligiran ng fermentation kaysa sa terroir ng hardin ng tsaa. Ang pinagmulan at grado ng base tea, dami ng asukal, katangian ng tubig at komposisyong microbial ng culture ang bumubuo sa pundasyon ng lasa. Ang malapad na bibig ng lalagyan ay naglalantad ng mas maraming ibabaw sa oxygen, na humihikayat sa acetic-acid bacteria at nagpapalalim ng asim nang mas mabilis, habang pinabibilis ng mas maiinit na temperatura ang metabolismo ng mga yeast at bacteria. Ang cellulose pellicle na nabubuo sa ibabaw ay istrukturang ginawa ng culture; hindi ginagarantiyahan ng kapal nito lamang ang kalidad. Sa ikalawang fermentation na may prutas o luya, lumilikha ng isa pang patong ang pinagmulan at nilalamang asukal ng idinagdag na sangkap. Kaya ang mga produktong may parehong pangalan ay maaaring pumunta sa lubos na magkaibang direksyon ng lasa ayon sa kondisyon ng silid ng fermentation."
+    },
+    {
+     "h": "Aroma at lasa",
+     "p": "Nagsisimula ang mahusay na na-ferment na kombucha sa asim na nakapagpapaalala sa apple vinegar, na sinusundan ng natitirang tamis at aroma ng base tea, habang bahagyang tumutusok sa bibig ang carbon dioxide. Kadalasang nagbibigay ang black-tea base ng mas malalim na kulay at mas bilog na impresyon, samantalang mas malinaw at mas madamo ang green-tea base. Kapag nagdagdag ng prutas o luya, lumilipat ang sentro ng aroma patungo sa sangkap na iyon, kaya pinakamainam husgahan muna ang balanse ng pangunahing fermentation. Kung matalim na asim ng suka lamang ang natitira, o kung mabigat ang tamis sa ibabaw nito, lumihis nang sobra ang fermentation sa isang direksyon. Ang nakikitang amag o mabahong amoy ay hindi bagay para sa paghusga sa pagtikim; dapat itapon ang ganoong batch."
+    },
+    {
+     "h": "Ang kimika ng fermentation",
+     "p": "Pinagsasama ng fermentation ng kombucha ang dalawang yugto ng metabolismo. Hinahati ng mga yeast ang sucrose sa glucose at fructose at ginagawang ethanol at carbon dioxide ang mga ito; pagkatapos ay ino-oxidize ng acetic-acid at iba pang bacteria ang ethanol sa mga organic acid tulad ng acetic at gluconic acid. Habang naiipon ang mga acid, nagiging mas maasim ang kapaligiran at kinokontrol nito ang bilis ng fermentation at ang komunidad ng mikrobyo. Nananatili pagkatapos ng fermentation ang ilang caffeine at polyphenol mula sa base tea, ngunit nakadepende ang dami ng mga ito sa hilaw na materyal at dilution. Maaaring maglaman ang mga komersyal na produkto ng kaunting alcohol, at kung magpapatuloy ang fermentation pagkatapos ibote, maaaring magbago ang carbonation, asim at konsentrasyon ng alcohol."
+    },
+    {
+     "h": "Paggawa, paghahain at pag-iimbak",
+     "p": "Pinapalamig ang pinatamis na black o green tea, nilalagyan ng culture at starter liquid, tinatakpan upang makadaan ang hangin, at pina-ferment nang ilang araw. Kapag balanse na ang asim at tamis, ibinobote ito, kung minsan ay may prutas o luya para sa ikalawang fermentation na bumubuo ng carbonation. Bahagi ng kultura ng kombucha ang pagbabahagi ng culture sa mga kapitbahay upang maipagpatuloy ng bawat sambahayan ang sariling fermentation, at nagbibigay ang parehong sangkap ng bahagyang magkaibang lasa sa bawat bahay. Ihain nang malamig sa 4–8 °C at buksan ang bote nang dahan-dahan upang hindi biglang lumabas ang carbonation; panatilihin sa refrigerator at inumin kaagad pagkatapos buksan, dahil kung iiwang mainit, magpapatuloy ang fermentation at tataas ang asim at bula. Angkop dito ang mamantikang pagkain, maanghang na putahe at salad, dahil hinuhugasan ng asim at bula ang taba. Bilang fermented na inumin, maaari itong maglaman ng bahid ng alcohol, kaya mabuting suriin ng mga bata at buntis ang label."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Jina na asili",
+     "p": "Kombucha si chai inayotengenezwa kutoka majani kwa kunywa mara moja, bali chai nyeusi au ya kijani iliyotiwa sukari na kuchachushwa na utamaduni wa pamoja wa chachu na bakteria wa asidi asetiki. Asili yake mara nyingi huwekwa kaskazini-mashariki mwa China au karibu na Bahari ya Bohai, lakini nyaraka za awali ni chache mno kuweka tarehe. Madai kwamba ilinywewa karibu mwaka 220 KK ni bora yasomwe kama mapokeo ya baadaye yaliyorudiwa katika maelezo ya jumla badala ya mwanzo ulioandikwa. Mfululizo ulio wazi zaidi ni kuonekana kwake katika maandishi ya Ulaya katikati ya karne ya kumi na tisa, kuenea kwake kupitia Urusi, Ulaya Mashariki na Ujerumani mwanzoni mwa karne ya ishirini, na mtindo wa Kijapani wa kutengeneza nyumbani baada ya kitabu maarufu kuchapishwa mwaka 1974. Leo bidhaa za chupa na uchachushaji wa nyumbani huishi pamoja, na ukoo wa utamaduni na njia ya uzalishaji hufafanua bidhaa zaidi kuliko mahali popote pamoja pa asili. Jina mara nyingi husemekana lilichanganywa na kombu-cha ya Kijapani, chai ya mwani; hadithi kwamba daktari aitwaye Kombu aliwasilisha chai kwa mfalme wa Japani mwaka 414 BK inapaswa kusomwa kama mapokeo, si historia iliyoandikwa."
+    },
+    {
+     "h": "Mazingira ya uchachushaji",
+     "p": "Kwa kombucha, mazingira ya uchachushaji hufanya kazi moja kwa moja zaidi kuliko terroir ya shamba la chai. Asili na daraja la chai ya msingi, kiasi cha sukari, tabia ya maji na muundo wa vijidudu wa utamaduni huunda msingi wa ladha. Mdomo mpana wa chombo huonyesha uso zaidi kwa oksijeni, ukihimiza bakteria wa asidi asetiki na kuongeza uchachu haraka zaidi, ilhali joto la juu huharakisha metaboli ya chachu na bakteria wote. Utando wa selulosi unaounda juu ya uso ni muundo unaotengenezwa na utamaduni; unene wake pekee hauhakikishi ubora. Katika uchachushaji wa pili wenye matunda au tangawizi, asili na kiwango cha sukari cha kiambato kilichoongezwa huunda safu nyingine. Bidhaa zenye jina lilelile kwa hivyo zinaweza kwenda katika mwelekeo tofauti kabisa wa ladha kulingana na hali za chumba cha uchachushaji."
+    },
+    {
+     "h": "Harufu na ladha",
+     "p": "Kombucha iliyochachushwa vizuri huanza na uchachu unaokumbusha siki ya tufaha, ukifuatiwa na utamu uliobaki na harufu ya chai ya msingi, ilhali kaboni dioksidi huchoma mdomo kidogo. Msingi wa chai nyeusi huwa na rangi yenye kina zaidi na hisia ya ulaini, ilhali msingi wa chai ya kijani ni safi zaidi na wenye harufu ya majani. Wakati matunda au tangawizi huongezwa, kitovu cha harufu huhamia kwenye kiambato hicho, hivyo ni bora kuhukumu usawa wa uchachushaji wa kwanza kwanza. Ikiwa uchachu mkali wa siki tu unabaki, au ikiwa utamu unakaa kwa uzito juu yake, uchachushaji umeegemea mbali sana upande mmoja. Ukungu unaoonekana au harufu ya kuoza si jambo la kuhukumu kwa kuonja; kundi kama hilo linapaswa kutupwa."
+    },
+    {
+     "h": "Kemia ya uchachushaji",
+     "p": "Uchachushaji wa kombucha huunganisha hatua mbili za metaboli. Chachu hugawanya sukrosi kuwa glukosi na fruktozi na kuzibadilisha kuwa ethanoli na kaboni dioksidi; bakteria wa asidi asetiki na wengine kisha huoksidisha ethanoli kuwa asidi za kikaboni kama asidi asetiki na glukoniki. Asidi zinapoongezeka, mazingira huwa na asidi zaidi na hudhibiti kasi ya uchachushaji na jamii ya vijidudu. Baadhi ya kafeini na polifenoli kutoka chai ya msingi hubaki baada ya uchachushaji, lakini viwango vyake hutegemea malighafi na upunguzaji. Bidhaa za kibiashara zinaweza kuwa na kiasi kidogo cha alkoholi, na ikiwa uchachushaji unaendelea baada ya kuweka kwenye chupa, mapovu, uchachu na mkusanyiko wa alkoholi vyote vinaweza kubadilika."
+    },
+    {
+     "h": "Kutengeneza, kutoa na kuhifadhi",
+     "p": "Chai nyeusi au ya kijani iliyotiwa sukari hupozwa, hutiwa utamaduni na kioevu cha kuanzia, hufunikwa ili hewa ipitie, na huchachushwa kwa siku kadhaa. Uchachu na utamu vinaposawazika huwekwa kwenye chupa, wakati mwingine na matunda au tangawizi kwa uchachushaji wa pili unaojenga mapovu. Kushiriki utamaduni na majirani ili kila nyumba iweze kuendeleza uchachushaji wake ni sehemu ya utamaduni wa kombucha, na viambato vilevile hutoa ladha tofauti kidogo kutoka nyumba hadi nyumba. Itoe ikiwa baridi kwa 4–8 °C na ufungue chupa polepole ili mapovu yasitoke kwa nguvu; ihifadhi kwenye jokofu na uinywe muda mfupi baada ya kufungua, kwa sababu ikiachwa kwenye joto, uchachushaji unaendelea na uchachu na mapovu huongezeka. Chakula chenye mafuta, vyakula vyenye viungo na saladi vinafaa vizuri, kwani uchachu na mapovu huosha mafuta. Kama kinywaji kilichochachushwa kinaweza kuwa na kiasi kidogo cha alkoholi, hivyo watoto na wanawake wajawazito ni vyema waangalie lebo."
+    }
    ]
   },
   "cat": "basics",
@@ -21210,7 +23607,10 @@ window.TEAFaiCulture = [
    "th": "เครื่องดื่มหมักรสเปรี้ยว มีฟองก๊าซ ทำโดยหมักชาที่เติมน้ำตาลด้วยยีสต์และแบคทีเรียกรดอะซิติก",
    "tur": "Tatlandırılmış çayın mayalar ve asetik asit bakterileriyle fermente edilmesiyle yapılan, ekşimsi ve gazlı fermente bir içecek.",
    "vi": "Thức uống lên men chua, có ga, được làm bằng cách lên men trà có đường với nấm men và vi khuẩn axit axetic.",
-   "zh-CN": "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。"
+   "zh-CN": "用酵母与醋酸菌发酵甜茶制成的酸爽带气发酵饮料。",
+   "he": "משקה מותסס חמצמץ ומוגז העשוי מהתססת תה ממותק עם שמרים וחיידקי חומצה אצטית.",
+   "tl": "Maasim at may carbonation na fermented na inumin na ginawa sa pag-ferment ng pinatamis na tsaa gamit ang mga yeast at acetic-acid bacteria.",
+   "sw": "Kinywaji chenye uchachu na mapovu kinachotengenezwa kwa kuchachusha chai iliyotiwa sukari kwa chachu na bakteria wa asidi asetiki."
   },
   "title": {
    "ar": "الكومبوتشا — شاي مخمّر",
@@ -21237,7 +23637,10 @@ window.TEAFaiCulture = [
    "th": "คอมบูชา — ชาหมัก",
    "tur": "Kombucha — Fermente Çay",
    "vi": "Kombucha — Trà lên men",
-   "zh-CN": "康普茶——发酵的茶"
+   "zh-CN": "康普茶——发酵的茶",
+   "he": "קומבוצ'ה — תה מותסס",
+   "tl": "Kombucha — Tsaa, Pinaasim sa Fermentation",
+   "sw": "Kombucha — Chai, Iliyochachushwa"
   }
  }
 ];
