@@ -4387,7 +4387,7 @@
     };
     /* 2026-12-18 CHOI 지시: 한국어 상세는 아래 구조로 바꿉니다.
        산지 · 떼루아(- 산지 / - 떼루아),
-       역사 · 문화 · 이야깃거리(- 역사 / - 문화 / - 이야깃거리),
+       역사와 문화 · 이야깃거리(- 역사와 문화 / - 이야깃거리),
        제다 핵심 · 마시는 방법(- 제다 핵심 / - 우리기 포인트 / - 공부차 스타일로 마시기),
        향미와 감각 · 센서링(- 향미 / - 센서링 요소),
        성분과 화학 · 카페인(- 유효 성분 / - 화학적 요소 / - 카페인),
@@ -4479,13 +4479,12 @@
       var storyText = joinParts([item.story, rd && rd.story]);
       var historyStory;
       if (ko) {
-        var hc = bucket(historyText, [
-          /(문화|전통|풍습|의례|다도|축제|상징|생활|일상|즐겨|사랑받|공차|공물|접대|선물|사찰|궁중|손님|습관|인기|명성|유명해|알려지며|자리 잡|대표하는|도시의|지역의 자랑)/,
-          /$^/
-        ]);
+        /* 2026-12-18 CHOI 지시: 역사와 문화 · 이야깃거리(- 역사와 문화 /
+           - 이야깃거리) 두 소제목만 남기고, 기존 문화 내용은 역사와 문화
+           문단에 함께 옮겨 붙입니다. 문장 순서를 원래대로 이어 다듬어
+           역사 흐름과 문화 맥락이 끊기지 않게 합니다. */
         historyStory = joinParas([
-          paraKo("역사", hc[1]),
-          paraKo("문화", hc[0]),
+          paraKo("역사와 문화", historyText),
           paraKo("이야깃거리", storyText)
         ]);
       } else {
@@ -4494,7 +4493,7 @@
           para(rd && rd.history ? t("detail.anecdote") : t("detail.story"), storyText)
         ]);
       }
-      if (historyStory) details.push([ko ? "역사 · 문화 · 이야깃거리" : t("detail.historyStory"), historyStory]);
+      if (historyStory) details.push([ko ? "역사와 문화 · 이야깃거리" : t("detail.historyStory"), historyStory]);
 
       /* 2026-12-18 CHOI 지시: 이 섹션 안 순서는 제다 핵심 → 일반적으로
          우리는 포인트 → 공부차식으로 우리는 포인트입니다. 보강문
@@ -11684,7 +11683,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1206").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1210").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
