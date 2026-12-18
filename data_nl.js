@@ -1281,7 +1281,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lemongrass": {
     "name": "Citroengras",
-    "oneLine": "Een grasthee van gedroogde citroengras stengels en bladeren uit Thailand en Vietnam??citroen en citrus over een vleugje gember, verfrissend.",
+    "oneLine": "Een grasthee van gedroogde citroengras stengels en bladeren uit Thailand en Vietnam — citroen en citrus over een vleugje gember, verfrissend.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
