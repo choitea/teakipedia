@@ -563,7 +563,7 @@ window.TeaFaiSupabase = (function () {
     if (REF_ICONS[v]) return { key: v };
     return { key: "unknown", host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
   }
-  /* 푸터 통계 표 한 줄: 이름 | 숫자 | 나라들·경로 (2026-12-18 CHOI 그림 지시).
+  /* 푸터 통계 표 한 줄: 이름 | 숫자 | 나라들·경로 (2026-12-18 CHOI 그림 지시, 항목 사이는 가운뎃점 없이 띄움).
      네 줄 모두 같은 열 너비를 써서 줄간이 맞습니다. */
   function statRow(label, total, detail) {
     return '<span class="footer-stat-row"><span class="fs-label">' + label + '</span>' +
@@ -602,7 +602,7 @@ window.TeaFaiSupabase = (function () {
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
       /* 표 양식: 이름 | 숫자 | 경로 아이콘들 (2026-12-18 CHOI 그림 지시) */
-      var html = statRow(label, total.toLocaleString(), parts.join(" · "));
+      var html = statRow(label, total.toLocaleString(), parts.join(" &nbsp; "));
       var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
@@ -804,7 +804,7 @@ window.TeaFaiSupabase = (function () {
     }
     var parts = [flagIcon("KR") + " " + kr.toLocaleString()];
     for (var j = 0; j < rows.length; j++) parts.push(flagIcon(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
-    return parts.join(" · ");
+    return parts.join(" &nbsp; ");
   }
   function sumKnown(list, fallback) {
     if (!list) return Number(fallback || 0);
