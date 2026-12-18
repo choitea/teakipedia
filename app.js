@@ -4462,8 +4462,9 @@
          같은 순서·합침이 적용됩니다. */
       var rd = readingFor(item);
 
+      /* 2026-12-18 CHOI 지시: 산지 설명이 떼루아와 겹쳐도 "- 산지:"
+         소제목이 보이도록 산지 문단을 숨기지 않습니다. */
       var originPart = item.origin;
-      if (originPart && rd && rd.terroir && textOverlap(originPart, rd.terroir) >= 0.7) originPart = "";
       var originTerroir = ko ? joinParas([
         paraKo("산지", originPart),
         paraKo("떼루아", appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
@@ -11682,7 +11683,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1198").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1206").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
