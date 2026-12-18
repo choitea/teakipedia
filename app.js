@@ -107,7 +107,8 @@
     my: ["reading_my.js", "reading_my2.js"],
     km: ["reading_km.js", "reading_km2.js"],
     mn: "reading_mn.js",
-    "zh-TW": "reading_zh-tw.js"
+    "zh-TW": "reading_zh-tw.js",
+    yue: "reading_yue.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
@@ -2435,13 +2436,12 @@
   function readingFor(item) {
     if (lang === "ko") return readingBody(item, "ko");
     if (lang === "zh-CN") return readingBody(item, "zh-CN") || readingBody(item, "en");
-    /* 번체는 전용 팩 본문이 있으면 그것을, 없으면 간체 변환을 보여 줍니다.
-       광동어는 간체 읽을거리를 광동어 구어체로 바꿔 보여 줍니다 */
+    /* 번체·광동어는 전용 팩 본문이 있으면 그것을, 없으면 간체 변환을 보여 줍니다. */
     if (lang === "zh-TW") {
       return readingBody(item, "zh-TW") || hanConvBody(readingBody(item, "zh-CN")) || readingBody(item, "en");
     }
     if (lang === "yue") {
-      return hanConvBody(readingBody(item, "zh-CN")) || readingBody(item, "en");
+      return readingBody(item, "yue") || hanConvBody(readingBody(item, "zh-CN")) || readingBody(item, "en");
     }
     return readingBody(item, lang) || readingBody(item, "en");
   }
@@ -2914,7 +2914,7 @@
     if (lang === "en") return readingBody(item, "en");
     if (lang === "zh-CN") return readingBody(item, "zh-CN");
     if (lang === "zh-TW") return readingBody(item, "zh-TW") || hanConvBody(readingBody(item, "zh-CN"));
-    if (lang === "yue") return hanConvBody(readingBody(item, "zh-CN"));
+    if (lang === "yue") return readingBody(item, "yue") || hanConvBody(readingBody(item, "zh-CN"));
     return readingBody(item, lang);
   }
 
