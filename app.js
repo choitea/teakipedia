@@ -2280,11 +2280,11 @@
       '<figure class="tea-photo">' +
       '<span class="photo-circle detail-circle"><span class="detail-photo-bg" style="background-image:url(&quot;' +
       esc(photoSrc(p)) +
-      '&quot;);transform:scale(' + photoZoom(p) + ');transform-origin:' + fx + '% ' + fy + '%"></span>' +
+      '&quot;);--base-zoom:' + photoZoom(p) + ';transform-origin:' + fx + '% ' + fy + '%"></span>' +
       '<img class="direct-save-photo" data-save-photo="' + esc(item.id) +
       '" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="' +
       esc(item.name) +
-      '" width="560" height="560" /></span>' +
+      '" width="1120" height="1120" /><span class="detail-photo-mask" aria-hidden="true"></span></span>' +
       '<figcaption><span class="ph-tag">' +
       esc(tag) +
       "</span>" +
@@ -2318,18 +2318,18 @@
         .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     };
     var zoom = photoZoom(p);
-    var w = 920 * zoom, h = 920 * zoom;
+    var w = 2048 * zoom, h = 2048 * zoom;
     var fx = p.fx == null ? 0.5 : p.fx, fy = p.fy == null ? 0.5 : p.fy;
     var source = xmlEsc(photoSourceText(item));
     var svg =
-      '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="1070" viewBox="0 0 920 1070">' +
-      '<defs><clipPath id="c"><circle cx="460" cy="460" r="460"/></clipPath></defs>' +
-      '<g clip-path="url(#c)"><rect width="920" height="920" fill="#fff"/>' +
-      '<image x="' + (460 - fx * w) + '" y="' + (460 - fy * h) + '" width="' + w + '" height="' + h +
+      '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2048" height="2382" viewBox="0 0 2048 2382">' +
+      '<defs><clipPath id="c"><circle cx="1024" cy="1024" r="1024"/></clipPath></defs>' +
+      '<g clip-path="url(#c)"><rect width="2048" height="2048" fill="#fff"/>' +
+      '<image x="' + (1024 - fx * w) + '" y="' + (1024 - fy * h) + '" width="' + w + '" height="' + h +
       '" preserveAspectRatio="xMidYMid slice" href="' + xmlEsc(href) + '" xlink:href="' + xmlEsc(href) + '"/></g>' +
-      '<circle cx="460" cy="460" r="459" fill="none" stroke="rgba(90,90,90,0.35)" stroke-width="2"/>' +
-      '<rect x="180" y="958" width="560" height="74" rx="37" fill="#202622"/>' +
-      '<text x="460" y="1005" text-anchor="middle" font-family="sans-serif" font-size="36" font-weight="700" fill="#fff">' + source + '</text></svg>';
+      '<circle cx="1024" cy="1024" r="1022" fill="none" stroke="rgba(90,90,90,0.35)" stroke-width="4"/>' +
+      '<rect x="401" y="2133" width="1247" height="165" rx="82" fill="#202622"/>' +
+      '<text x="1024" y="2237" text-anchor="middle" font-family="sans-serif" font-size="80" font-weight="700" fill="#fff">' + source + '</text></svg>';
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
   function makeDirectSavePhoto(item) {
@@ -2341,7 +2341,7 @@
       img.crossOrigin = "anonymous";
       img.onload = function () {
         try {
-          var W = 920, H = 1070, cx = W / 2, cy = 460, d = 920;
+          var W = 2048, H = 2382, cx = W / 2, cy = 1024, d = 2048;
           var canvas = document.createElement("canvas");
           canvas.width = W;
           canvas.height = H;
@@ -2371,22 +2371,22 @@
           ctx.beginPath();
           ctx.arc(cx, cy, d / 2 - 1, 0, Math.PI * 2);
           ctx.strokeStyle = "rgba(90,90,90,0.35)";
-          ctx.lineWidth = 2;
+          ctx.lineWidth = 4;
           ctx.stroke();
           /* 출처 표기 알약 */
           var source = photoSourceText(item);
-          var size = 36;
+          var size = 80;
           ctx.font = "700 " + size + "px " + fontStack;
-          var lines = canvasWrap(ctx, source, 840, 2);
-          while (size > 26 && lines.some(function (ln) { return ctx.measureText(ln).width > 840; })) {
-            size -= 2;
+          var lines = canvasWrap(ctx, source, 1870, 2);
+          while (size > 58 && lines.some(function (ln) { return ctx.measureText(ln).width > 1870; })) {
+            size -= 4;
             ctx.font = "700 " + size + "px " + fontStack;
-            lines = canvasWrap(ctx, source, 840, 2);
+            lines = canvasWrap(ctx, source, 1870, 2);
           }
           var textW = Math.max.apply(null, lines.map(function (ln) { return ctx.measureText(ln).width; }));
-          var pillW = Math.min(880, Math.ceil(textW) + 64);
-          var pillH = lines.length * 44 + 30;
-          var pillX = (W - pillW) / 2, pillY = 995 - pillH / 2;
+          var pillW = Math.min(1958, Math.ceil(textW) + 142);
+          var pillH = lines.length * 98 + 67;
+          var pillX = (W - pillW) / 2, pillY = 2215 - pillH / 2;
           canvasRoundRect(ctx, pillX, pillY, pillW, pillH, pillH / 2);
           ctx.fillStyle = "#202622";
           ctx.fill();
@@ -2394,7 +2394,7 @@
           ctx.textAlign = "center";
           ctx.textBaseline = "middle";
           lines.forEach(function (ln, i) {
-            ctx.fillText(ln, cx, 995 + (i - (lines.length - 1) / 2) * 44);
+            ctx.fillText(ln, cx, 2215 + (i - (lines.length - 1) / 2) * 98);
           });
           resolve(canvas.toDataURL("image/png"));
         } catch (e) {
@@ -2445,6 +2445,82 @@
         a.remove();
       });
     });
+  }
+
+
+  /* 차 상세 사진 줌 (2026-12-19 테스터 피드백): 사진 레이어를 표시 크기보다
+     크게(4배) 렌더링해 두고 마스크를 덮으므로, 탭·핀치로 줌인해도
+     2048 원본 해상도가 그대로 살아납니다. */
+  if (typeof document !== "undefined" && !document.__teakipediaPhotoZoom) {
+    document.__teakipediaPhotoZoom = true;
+    var zoomState = new WeakMap();
+    function stageState(stage) {
+      var s = zoomState.get(stage);
+      if (!s) { s = { zoom: 1, panX: 0, panY: 0, pointers: {}, pinchDist: 0, moved: 0, downAt: 0 }; zoomState.set(stage, s); }
+      return s;
+    }
+    function applyZoom(stage, s) {
+      var r = stage.getBoundingClientRect();
+      var maxPan = r.width * Math.max(0, s.zoom - 1) / 2 + 40;
+      s.panX = Math.max(-maxPan, Math.min(maxPan, s.panX));
+      s.panY = Math.max(-maxPan, Math.min(maxPan, s.panY));
+      if (s.zoom <= 1.01) { s.zoom = 1; s.panX = 0; s.panY = 0; }
+      stage.style.setProperty("--user-zoom", s.zoom);
+      stage.style.setProperty("--pan-x", s.panX + "px");
+      stage.style.setProperty("--pan-y", s.panY + "px");
+      stage.classList.toggle("is-zoomed", s.zoom > 1.01);
+    }
+    document.addEventListener("pointerdown", function (e) {
+      var stage = e.target && e.target.closest ? e.target.closest(".detail-circle") : null;
+      if (!stage) return;
+      var s = stageState(stage);
+      s.pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+      s.moved = 0; s.downAt = Date.now();
+      var pts = Object.values(s.pointers);
+      if (pts.length === 2) {
+        s.pinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        stage.classList.add("is-pinching");
+      }
+      if (s.zoom > 1.01 || pts.length === 2) { try { stage.setPointerCapture(e.pointerId); } catch (err) {} }
+    });
+    document.addEventListener("pointermove", function (e) {
+      var stage = e.target && e.target.closest ? e.target.closest(".detail-circle") : null;
+      if (!stage) return;
+      var s = stageState(stage);
+      var prev = s.pointers[e.pointerId];
+      if (!prev) return;
+      var dx = e.clientX - prev.x, dy = e.clientY - prev.y;
+      s.moved += Math.abs(dx) + Math.abs(dy);
+      s.pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+      var pts = Object.values(s.pointers);
+      if (pts.length === 2 && s.pinchDist > 0) {
+        var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        s.zoom = Math.max(1, Math.min(4, s.zoom * dist / s.pinchDist));
+        s.pinchDist = dist;
+        s.panX += dx / 2; s.panY += dy / 2;
+        applyZoom(stage, s);
+        e.preventDefault();
+      } else if (pts.length === 1 && s.zoom > 1.01) {
+        s.panX += dx; s.panY += dy;
+        applyZoom(stage, s);
+        e.preventDefault();
+      }
+    }, { passive: false });
+    function endPointer(e) {
+      var stage = e.target && e.target.closest ? e.target.closest(".detail-circle") : null;
+      if (!stage) return;
+      var s = stageState(stage);
+      var wasPinch = Object.keys(s.pointers).length > 1;
+      delete s.pointers[e.pointerId];
+      if (Object.keys(s.pointers).length < 2) stage.classList.remove("is-pinching");
+      if (e.type === "pointerup" && !wasPinch && s.moved < 8 && Date.now() - s.downAt < 450) {
+        s.zoom = s.zoom > 1.01 ? 1 : 2.5;
+        s.panX = 0; s.panY = 0;
+        applyZoom(stage, s);
+      }
+    }
+    document.addEventListener("pointerup", endPointer);
+    document.addEventListener("pointercancel", endPointer);
   }
 
   /* 품종별 읽을거리 — reading.js 의 본문. 한국어는 TEAFaiReading,

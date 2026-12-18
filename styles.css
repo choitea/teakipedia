@@ -8579,3 +8579,95 @@ img[data-save-photo] {
 .tea-photo.save-ready .ph-tag {
   display: none;
 }
+
+/* 차 상세 사진 마스크 표시 (2026-12-19 CHOI): 2048 사진을 동그라미 안에
+   압축해 넣지 않고 크게 깐 뒤, 흰 바탕 마스크와 동그라미 테두리를
+   위에 덮어 동그라미 안 사진이 최대한 크고 선명하게 보이게 합니다.
+   작은 썸네일(카드 목록·오늘의 차·연관 차종)은 기존 방식 그대로입니다. */
+.tea-photo {
+  padding: 10px 10px 8px;
+}
+.detail-circle {
+  width: min(560px, 100%);
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fff;
+}
+.detail-photo-bg {
+  inset: 0;
+}
+.detail-photo-mask {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  pointer-events: none;
+  background: radial-gradient(circle closest-side at center, transparent 0, transparent calc(100% - 1px), #fff 100%);
+}
+.detail-photo-mask::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  box-sizing: border-box;
+}
+.tea-photo.save-ready {
+  padding: 10px 10px 8px;
+}
+.tea-photo.save-ready .detail-circle {
+  width: min(560px, 100%);
+  aspect-ratio: 2048 / 2382;
+}
+.tea-photo.save-ready .detail-photo-mask {
+  display: none;
+}
+
+/* 사진 레이어를 표시 크기의 4배로 렌더링해 축소해 두므로, 줌인해도
+   작은 컨테이너 크기로 래스터화된 SVG를 확대하는 흐림이 없습니다. */
+.detail-circle {
+  --user-zoom: 1;
+  --pan-x: 0px;
+  --pan-y: 0px;
+  touch-action: pan-y;
+  cursor: zoom-in;
+}
+.detail-circle.is-zoomed {
+  touch-action: none;
+  cursor: zoom-out;
+}
+.detail-photo-bg {
+  width: 400%;
+  height: 400%;
+  left: -150%;
+  top: -150%;
+  right: auto;
+  bottom: auto;
+  transform: translate(var(--pan-x), var(--pan-y)) scale(calc(0.25 * var(--base-zoom, 1.35) * var(--user-zoom)));
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+.detail-circle.is-pinching .detail-photo-bg {
+  transition: none;
+}
+.detail-circle .direct-save-photo {
+  background: transparent;
+  border: none;
+  opacity: 0;
+}
+.tea-photo.save-ready .detail-photo-bg {
+  display: block;
+}
+.tea-photo.save-ready .detail-circle {
+  aspect-ratio: 1 / 1;
+}
+.tea-photo.save-ready .detail-photo-mask {
+  display: block;
+}
+.tea-photo.save-ready .ph-tag {
+  display: inline-block;
+}
