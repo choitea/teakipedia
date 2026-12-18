@@ -90,7 +90,8 @@
     es: "reading_es.js",
     ru: "reading_ru.js",
     tur: "reading_tur.js",
-    it: "reading_it.js"
+    it: "reading_it.js",
+    ms: "reading_ms.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
