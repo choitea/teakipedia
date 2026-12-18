@@ -1599,7 +1599,7 @@ a {
   font-weight: 800;
   color: var(--ink-soft);
 }
-.footer-stat-row .fs-num { font-variant-numeric: tabular-nums; }
+.footer-stat-row .fs-num { font-variant-numeric: tabular-nums; text-align: right; }
 .footer-stat-row .fs-detail { min-width: 0; }
 
 .global-footer .footer-date strong,
