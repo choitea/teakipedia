@@ -4347,12 +4347,13 @@
   function teaDetailSections(item) {
     var details = [];
     if (item.kind === "group") {
+      /* 계열도 제다 핵심 → 우리기(일반·공부차식) 순서로 보여 줍니다. */
       details.push([t("detail.process"), item.process]);
+      if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
       details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
       if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
       if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
       if (item.keep) details.push([t("detail.keep"), item.keep]);
-      if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
     } else {
       /* CHOI가 정한 순서로 묶어 보여 줍니다:
          산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
@@ -4372,7 +4373,28 @@
       var historyStory = appendAdd(joinParts([rd && rd.history, item.story, rd && rd.story]), rd && rd.historyAdd);
       if (historyStory) details.push([t("detail.historyStory"), historyStory]);
 
-      var processBrew = appendAdd(joinParts([item.process, item.brewTip]), rd && rd.processAdd);
+      /* 2026-12-18 CHOI 지시: 이 섹션 안 순서는 제다 핵심 → 일반적으로
+         우리는 포인트 → 공부차식으로 우리는 포인트입니다. 보강문
+         (processAdd)은 제다·우리기·보관 문장이 섞여 있어, 그대로 끝에
+         붙이면 우리기 뒤에 다시 제다 핵심이 나옵니다. 문장 단위로 갈라
+         제다 문장은 제다 핵심 뒤에, 우리기 문장은 일반 우리기 뒤(공부차식
+         앞)에, 보관 문장은 아래 구매 요령·보관 방법 섹션 끝에 붙입니다. */
+      var brewParts = (item.brewTip || "").split("공부차식:");
+      var generalBrew = (brewParts[0] || "").trim();
+      var gongfuBrew = brewParts.length > 1 ? "공부차식:" + brewParts.slice(1).join("공부차식:") : "";
+      var addProcess = [], addBrew = [], addKeep = [];
+      splitSentences((rd && rd.processAdd) || "").forEach(function (sent) {
+        if (/(우리(?!나라)|우림|물 온도|온도에서|높은 온도|낮은 온도|냉침|추출|첫 포|두 번째 포|뚜껑을 덮|잔에|잔의|잔벽|잎량|투차|물줄기|그릇을|급스|개완|다관|따라내|붓|체에 치|차선|송곳|잎을 더 넣|잎을 넣|시간을 조절|담그|거름|건져|격불|끓여|달이|첫 잔|두 번째 잔|다음 잔|뒤 잔|잔이|잔에서|뜨거운 물|물을 부|물에 넣|찻잔|주전자|티팟|머그|유리잔|숙우|공도배)/.test(sent)) addBrew.push(sent);
+        else if (/(보관|개봉 후|개봉 뒤|밀봉)/.test(sent)) addKeep.push(sent);
+        else addProcess.push(sent);
+      });
+      var processBrew = appendAdd(
+        appendAdd(
+          appendAdd(item.process, addProcess.join(" ")),
+          appendAdd(generalBrew, addBrew.join(" "))
+        ),
+        gongfuBrew
+      );
       if (processBrew) details.push([t("detail.processBrew"), processBrew]);
 
       var sensory = rd && rd.sensory ? mergeInto(rd.sensory, item.flavor, true) : item.flavor;
@@ -4392,7 +4414,8 @@
          뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
       var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
       if (pairingText) details.push([t("detail.pairing"), pairingText]);
-      if (item.keep) details.push([t("detail.keep"), item.keep]);
+      var keepText = appendAdd(item.keep, addKeep.join(" "));
+      if (keepText) details.push([t("detail.keep"), keepText]);
     }
     return details.filter(function (d) { return !!d[1]; });
   }
