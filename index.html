@@ -697,8 +697,10 @@
           (function () {
             var now = new Date();
             var pad = function (n) { return String(n).padStart(2, "0"); };
+            var weekdays = ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"];
             document.querySelector(".footer-date-value").textContent =
-              now.getFullYear() + "-" + pad(now.getDate()) + "-" + pad(now.getMonth() + 1);
+              now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate()) +
+              " (" + weekdays[now.getDay()] + ")";
           })();
         </script>
         <div class="visit-stats" hidden></div>
