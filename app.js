@@ -103,7 +103,8 @@
     he: "reading_he.js",
     tl: "reading_tl.js",
     sw: "reading_sw.js",
-    ja: "reading_ja.js"
+    ja: "reading_ja.js",
+    my: "reading_my.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
