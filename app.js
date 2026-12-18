@@ -3718,6 +3718,14 @@
      길 때만 그 단어를 글자 단위로 나눕니다. */
   function canvasWrap(ctx, text, maxWidth, maxLines) {
     var src = String(text || "");
+    if (src.indexOf("\n") !== -1) {
+      var out = [];
+      src.split(/\n{2,}/).forEach(function (para, pi) {
+        if (pi) out.push("");
+        canvasWrap(ctx, para.replace(/\n/g, " "), maxWidth, maxLines).forEach(function (ln) { out.push(ln); });
+      });
+      return out.slice(0, maxLines);
+    }
     var breakable = /[ᄀ-ᇿ⺀-⻿　-〿぀-ヿㇰ-ㇿ㐀-䶿一-鿿ꀀ-꒏가-힣豈-﫿︰-﹏＀-￯฀-๿]/;
     /* 토큰: 공백 / 끊을 수 있는 글자 한 자 / 그 밖의 단어 조각
        (하이픈 뒤에서는 끊을 수 있게 조각을 나눕니다) */
@@ -4350,6 +4358,15 @@
   }
 
   /* 차 상세 섹션 — 화면 카드와 이미지 저장이 같은 순서·내용을 씁니다 */
+  /* 2026-12-18 CHOI 지시: 주의점은 음식 페어링 설명이 끝나면 한 줄 띄워서,
+     보관 방법은 구매 요령 설명이 끝나면 한 줄 띄워서 적습니다. */
+  function blankLineBeforeLabel(text, label) {
+    var s = String(text || "");
+    var i = s.indexOf(label);
+    if (i <= 0) return s;
+    return s.slice(0, i).replace(/\s+$/, "") + "\n\n" + s.slice(i);
+  }
+
   function teaDetailSections(item) {
     var details = [];
     if (item.kind === "group") {
@@ -4358,8 +4375,8 @@
       if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
       details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
       if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
-      if (item.pairing) details.push([t("detail.pairing"), item.pairing]);
-      if (item.keep) details.push([t("detail.keep"), item.keep]);
+      if (item.pairing) details.push([t("detail.pairing"), blankLineBeforeLabel(item.pairing, "주의점:")]);
+      if (item.keep) details.push([t("detail.keep"), blankLineBeforeLabel(item.keep, "보관 방법:")]);
     } else {
       /* CHOI가 정한 순서로 묶어 보여 줍니다:
          산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
@@ -4419,9 +4436,9 @@
       /* 음식 페어링 • 주의점(2026-12-18 CHOI 지시): 한국어는 앞부분에 어울리는 음식,
          뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
       var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
-      if (pairingText) details.push([t("detail.pairing"), pairingText]);
+      if (pairingText) details.push([t("detail.pairing"), blankLineBeforeLabel(pairingText, "주의점:")]);
       var keepText = appendAdd(item.keep, addKeep.join(" "));
-      if (keepText) details.push([t("detail.keep"), keepText]);
+      if (keepText) details.push([t("detail.keep"), blankLineBeforeLabel(keepText, "보관 방법:")]);
     }
     return details.filter(function (d) { return !!d[1]; });
   }
@@ -11520,7 +11537,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1170").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1180").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

@@ -1115,6 +1115,7 @@ a {
 
 .detail p {
   margin: 0;
+  white-space: pre-line;
   font-size: 13px;
   line-height: 1.68;
   color: var(--ink-soft);
