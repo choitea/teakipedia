@@ -3636,26 +3636,46 @@
     var note = count ? radarText(17).replace("{n}", count) : radarText(18);
     return { avg: avg, count: count, title: title, note: note };
   }
-  /* 티키피디아 기본 관능 평가표 — 전종 554종, 차 설명과 일반적으로 알려진
-     향미 특성을 근거로 산정한 값(sensory.js). 회원 평균과 구분해 먼저 보여 줍니다. */
-  function basicSensoryScores(item) {
-    var raw = (window.TEAFaiSensory || {})[item.id];
+  /* 티키피디아 관능 평가표 — 무카페인 제외 433종은 차종마다 세 번 평가해
+     평가 3개가 보이게 합니다(sensory.js). 기본(최종 검수) 1개에 추가 평가를
+     더하되, 회원 평균이 켜진 차(예: 철관음)는 추가 1개만, 회원 평가가 없는
+     차는 추가 2개를 보여 총 3개입니다. 무카페인은 기존 기본 1개 그대로입니다.
+     회원 평균은 아래에 기존대로 분리해 보여 줍니다. */
+  function sensoryScoresRaw(raw) {
     if (!raw || raw.length !== 12) return null;
     var ids = ["floral", "fruit", "medicinal", "roast", "grain", "herb",
       "sweet", "tangy", "umami", "bitter", "nutty", "refreshing"], out = {};
     ids.forEach(function (id, i) { out[id] = Math.max(0, Math.min(5, Number(raw[i]) || 0)); });
     return out;
   }
+  function basicSensoryScores(item) {
+    return sensoryScoresRaw((window.TEAFaiSensory || {})[item.id]);
+  }
+  function extraSensoryScores(item) {
+    var raw = (window.TEAFaiSensoryExtra || {})[item.id];
+    if (!Array.isArray(raw)) return [];
+    return raw.map(sensoryScoresRaw).filter(Boolean);
+  }
   function sensoryHtml(item) {
     var data = sensoryData(item);
     var basic = basicSensoryScores(item);
+    var extras = extraSensoryScores(item);
     var html = "";
     if (basic) {
       var caution = (item.id === "herb-iris" || item.id === "herb-freesia")
         ? " " + radarText(23) : "";
-      html += '<div class="detail sensory-detail sensory-basic"><h4>' + esc(radarText(20)) + "</h4>" +
+      var numbered = extras.length > 0;
+      html += '<div class="detail sensory-detail sensory-basic"><h4>' +
+        esc(radarText(20) + (numbered ? " 1" : "")) + "</h4>" +
         flavorRadarHtml(basic, false, null, true) +
         '<p class="sensory-note">' + esc(radarText(21) + caution) + "</p></div>";
+      var showExtras = data.count > 0 ? 1 : 2;
+      extras.slice(0, showExtras).forEach(function (scores, i) {
+        html += '<div class="detail sensory-detail sensory-basic"><h4>' +
+          esc(radarText(20) + " " + (i + 2)) + "</h4>" +
+          flavorRadarHtml(scores, false, null, true) +
+          '<p class="sensory-note">' + esc(radarText(21)) + "</p></div>";
+      });
     }
     html += '<div class="detail sensory-detail"><h4>' + esc(radarText(22)) + "</h4>" +
       flavorRadarHtml(data.avg, false, null, true) +
