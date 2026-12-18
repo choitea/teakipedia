@@ -1583,6 +1583,23 @@ a {
   color: var(--ink-soft);
   opacity: 1;
 }
+/* 푸터 통계 표: 이름 | 숫자 | 나라들·경로, 네 줄 열 너비 동일 (2026-12-18 CHOI 그림 지시) */
+.footer-stat-row {
+  display: grid;
+  grid-template-columns: 7.6em 3.4em minmax(0, 1fr);
+  column-gap: 0.6em;
+  align-items: start;
+  max-width: 36em;
+  margin: 0 auto;
+  text-align: left;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink-soft);
+}
+.footer-stat-row .fs-num { font-variant-numeric: tabular-nums; }
+.footer-stat-row .fs-detail { min-width: 0; }
+
 .global-footer .footer-date strong,
 .global-footer .visit-stats strong,
 .global-footer .referrer-stats strong,

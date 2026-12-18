@@ -563,6 +563,13 @@ window.TeaFaiSupabase = (function () {
     if (REF_ICONS[v]) return { key: v };
     return { key: "unknown", host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
   }
+  /* 푸터 통계 표 한 줄: 이름 | 숫자 | 나라들·경로 (2026-12-18 CHOI 그림 지시).
+     네 줄 모두 같은 열 너비를 써서 줄간이 맞습니다. */
+  function statRow(label, total, detail) {
+    return '<span class="footer-stat-row"><span class="fs-label">' + label + '</span>' +
+      '<span class="fs-num">' + total + '</span>' +
+      '<span class="fs-detail">' + (detail || "") + "</span></span>";
+  }
   /* 유입 경로별 개수(오늘·누적) — 모든 방문자에게 공개, 방문 통계 바로 밑에 아이콘으로 표시 (2026-12-18 CHOI 지시) */
   function fillReferrerLine(rpc, selector, label, expectedTotal) {
     return request("POST", rpc, {}, null, "return=representation").then(function (res) {
@@ -594,8 +601,8 @@ window.TeaFaiSupabase = (function () {
         var sub = m.p.host ? '<span class="ref-lang">' + m.p.host + "</span>" : "";
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
-      /* 방문 줄과 똑같은 양식: "오늘 유입 합계 (아이콘 숫자 · …)" (2026-12-15 CHOI 지시) */
-      var html = '<strong style="font-weight:800">' + label + " " + total.toLocaleString() + (parts.length ? "<br>(" + parts.join(" · ") + ")" : "") + "</strong>";
+      /* 표 양식: 이름 | 숫자 | 경로 아이콘들 (2026-12-18 CHOI 그림 지시) */
+      var html = statRow(label, total.toLocaleString(), parts.join(" · "));
       var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
@@ -797,7 +804,7 @@ window.TeaFaiSupabase = (function () {
     }
     var parts = [flagIcon("KR") + " " + kr.toLocaleString()];
     for (var j = 0; j < rows.length; j++) parts.push(flagIcon(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
-    return "<br>(" + parts.join(" · ") + ")";
+    return parts.join(" · ");
   }
   function sumKnown(list, fallback) {
     if (!list) return Number(fallback || 0);
@@ -812,14 +819,16 @@ window.TeaFaiSupabase = (function () {
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) throw new Error("v2");
       var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-      var html = '<strong style="font-weight:800">' + lab[1] + " " + sumKnown(res.data.today_by_country, res.data.today).toLocaleString() + countrySuffix(res.data.today_by_country) + "<br>" + lab[0] + " " + sumKnown(res.data.total_by_country, res.data.total).toLocaleString() + countrySuffix(res.data.total_by_country) + "</strong>";
+      var html = statRow(lab[1], sumKnown(res.data.today_by_country, res.data.today).toLocaleString(), countrySuffix(res.data.today_by_country)) +
+        statRow(lab[0], sumKnown(res.data.total_by_country, res.data.total).toLocaleString(), countrySuffix(res.data.total_by_country));
       var els = document.querySelectorAll(".visit-stats");
       for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
     }).catch(function () {
       return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
         if (!res || !res.ok || !res.data) return;
         var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-        var html = '<strong style="font-weight:800">' + lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString() + "</strong>";
+        var html = statRow(lab[1], Number(res.data.today || 0).toLocaleString(), "") +
+          statRow(lab[0], Number(res.data.total || 0).toLocaleString(), "");
         var els = document.querySelectorAll(".visit-stats");
         for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
       }).catch(function () {});
