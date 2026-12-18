@@ -4318,7 +4318,7 @@
           ctx.font = "700 34px " + fontStack;
           ctx.textAlign = "center";
           ctx.fillText(radarLabel(group), px + panelW / 2, y + 52);
-          var cx = px + panelW / 2, cy = y + 272, r = 104;
+          var cx = px + panelW / 2, cy = y + 272, r = 118;
           var pt = function (i, v) {
             var ang = (-90 + i * 60) * Math.PI / 180;
             return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
@@ -4371,11 +4371,11 @@
             else { lp = [vertex[0] - 12, vertex[1] + 10]; anchor = "right"; }
             var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
             var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
-            var available = (i === 0 || i === 3) ? panelW - 28 : panelW / 2 - 108;
-            var fontSize = radarFontSize(lines, available, 27, 18);
+            var available = (i === 0 || i === 3) ? panelW - 28 : panelW / 2 - 114;
+            var fontSize = radarFontSize(lines, available, 31, 16);
             ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
             /* 실제 글꼴 폭으로도 한 번 더 맞춰 옆 패널을 침범하지 않게 합니다. */
-            while (fontSize > 16 && Math.max.apply(null, lines.map(function (line) { return ctx.measureText(line).width; })) > available) {
+            while (fontSize > 14 && Math.max.apply(null, lines.map(function (line) { return ctx.measureText(line).width; })) > available) {
               fontSize -= 1;
               ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
             }
@@ -5654,7 +5654,7 @@
     return [cx + Math.cos(ang) * r * v / 5, cy + Math.sin(ang) * r * v / 5];
   }
   function radarSvg(group, scores, editable) {
-    var cx = 140, cy = 100, r = 50, html = "";
+    var cx = 140, cy = 100, r = 58, html = "";
     html += '<svg class="flavor-radar-svg" viewBox="0 0 280 200" role="img" aria-label="' + esc(radarLabel(group)) + '">';
     for (var step = 5; step >= 1; step--) {
       var pts = group.axes.map(function (_, i) {
@@ -5675,21 +5675,21 @@
       /* 글자는 꼭짓점에 붙인다: 위·아래는 꼭짓점 바로 위·아래 가운데,
          옆은 꼭짓점과 같은 높이에 두고 바깥쪽으로만 살짝 띄운다. */
       var vertex = radarPoint(cx, cy, r, i, 5), lp, anchor;
-      if (i === 0) { lp = [cx, vertex[1] - 12]; anchor = "middle"; }
-      else if (i === 3) { lp = [cx, vertex[1] + 13]; anchor = "middle"; }
+      if (i === 0) { lp = [cx, vertex[1] - 13]; anchor = "middle"; }
+      else if (i === 3) { lp = [cx, vertex[1] + 14]; anchor = "middle"; }
       else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
       else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
       var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
       var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
-      var available = (i === 0 || i === 3) ? 132 : 86;
-      var fontSize = radarFontSize(lines, available, 11, 7.5);
+      var available = (i === 0 || i === 3) ? 140 : 82;
+      var fontSize = radarFontSize(lines, available, 13, 7);
       var startDy = lines.length > 1 ? -fontSize * 0.58 : 0;
       html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) +
         '" text-anchor="' + anchor + '" dominant-baseline="middle" style="font-size:' + fontSize.toFixed(1) + 'px">' +
         lines.map(function (line, li) {
           return '<tspan x="' + lp[0].toFixed(1) + '" dy="' + (li === 0 ? startDy : fontSize * 1.16).toFixed(1) + '">' + esc(line) + '</tspan>';
         }).join("") + '</text>';
-      html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
+      html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.6"></circle>';
     });
     return html + "</svg>";
   }
