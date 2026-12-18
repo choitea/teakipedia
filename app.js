@@ -3878,7 +3878,12 @@
       var oneLines = canvasWrap(ctx, item.oneLine, CW, 10);
       var sections = teaDetailSections(item).map(function (d) {
         ctx.font = "400 34px " + fontStack;
-        return { title: d[0], lines: canvasWrap(ctx, d[1], CW, 200) };
+        var lines = [];
+        String(d[1] || "").split("\n\n").forEach(function (par, i) {
+          if (i) lines.push("");
+          lines = lines.concat(canvasWrap(ctx, par, CW, 200));
+        });
+        return { title: d[0], lines: lines };
       });
 
       var photoH = img ? 560 : 360;
@@ -4369,6 +4374,17 @@
 
   function teaDetailSections(item) {
     var details = [];
+    /* 2026-12-18 CHOI 지시: 합쳐진 섹션은 "산지: … / 떼루아: …"처럼
+       이름표를 붙인 문단으로 나누고, 문단 사이는 한 줄 띄웁니다.
+       산지·떼루아, 역사와 문화·이야기, 제다 핵심·우리기 포인트,
+       향미와 감각·센서링, 성분과 화학·카페인 모두 마찬가지입니다. */
+    var para = function (label, text) {
+      text = (text || "").trim();
+      return text ? label + ": " + text : "";
+    };
+    var joinParas = function (parts) {
+      return parts.filter(Boolean).join("\n\n");
+    };
     if (item.kind === "group") {
       /* 계열도 제다 핵심 → 우리기(일반·공부차식) 순서로 보여 줍니다. */
       details.push([t("detail.process"), item.process]);
@@ -4390,10 +4406,17 @@
 
       var originPart = item.origin;
       if (originPart && rd && rd.terroir && textOverlap(originPart, rd.terroir) >= 0.7) originPart = "";
-      var originTerroir = appendAdd(joinParts([originPart, rd && rd.terroir]), rd && rd.terroirAdd);
+      var originTerroir = joinParas([
+        para(t("detail.origin"), originPart),
+        para(t("detail.terroir"), appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
+      ]);
       if (originTerroir) details.push([t("detail.originTerroir"), originTerroir]);
 
-      var historyStory = appendAdd(joinParts([rd && rd.history, item.story, rd && rd.story]), rd && rd.historyAdd);
+      var historyStory = joinParas([
+        para(t("detail.history"), appendAdd(rd && rd.history, rd && rd.historyAdd)),
+        para(rd && rd.history ? t("detail.anecdote") : t("detail.story"),
+          joinParts([item.story, rd && rd.story]))
+      ]);
       if (historyStory) details.push([t("detail.historyStory"), historyStory]);
 
       /* 2026-12-18 CHOI 지시: 이 섹션 안 순서는 제다 핵심 → 일반적으로
@@ -4411,17 +4434,19 @@
         else if (/(보관|개봉 후|개봉 뒤|밀봉)/.test(sent)) addKeep.push(sent);
         else addProcess.push(sent);
       });
-      var processBrew = appendAdd(
-        appendAdd(
-          appendAdd(item.process, addProcess.join(" ")),
-          appendAdd(generalBrew, addBrew.join(" "))
-        ),
-        gongfuBrew
-      );
+      var processBrew = joinParas([
+        para(t("detail.process"), appendAdd(item.process, addProcess.join(" "))),
+        para(t("detail.brew"), appendAdd(generalBrew, addBrew.join(" "))),
+        gongfuBrew.trim()
+      ]);
       if (processBrew) details.push([t("detail.processBrew"), processBrew]);
 
-      var sensory = rd && rd.sensory ? mergeInto(rd.sensory, item.flavor, true) : item.flavor;
-      sensory = appendAdd(sensory, rd && rd.sensoryAdd);
+      var sensoryMain = appendAdd(rd && rd.sensory, rd && rd.sensoryAdd);
+      var sensory = joinParas([
+        para(t("detail.flavor"),
+          sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : ""),
+        para(t("detail.sensory"), sensoryMain || item.flavor)
+      ]);
       if (sensory) details.push([t("detail.sensory"), sensory]);
 
       var caffeineText = "";
@@ -4430,7 +4455,11 @@
         caffeineText = t("caf.label") + ": " + t("caf." + cf[0]) +
           (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
-      var chemistryCaffeine = joinParts([appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd), caffeineText]);
+      var chemistryCaffeine = joinParas([
+        para(t("detail.chemistry"),
+          appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd)),
+        caffeineText
+      ]);
       if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
 
       /* 음식 페어링 • 주의점(2026-12-18 CHOI 지시): 한국어는 앞부분에 어울리는 음식,
