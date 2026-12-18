@@ -11520,7 +11520,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1167").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1169").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

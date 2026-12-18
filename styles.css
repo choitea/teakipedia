@@ -1559,8 +1559,9 @@ a {
 
 .global-footer .visit-stats {
   font-size: 13.5px;
-  font-weight: 700;
-  opacity: 0.85;
+  font-weight: 800;
+  color: var(--ink-soft);
+  opacity: 1;
 }
 
 /* 유입 경로(관리자 기기에서만 채워짐) — 방문 통계 바로 밑 */
@@ -1576,13 +1577,14 @@ a {
 .global-footer .referrer-stats,
 .global-footer .referrer-stats-total {
   font-size: 13.5px;
-  font-weight: 700;
-  opacity: 0.85;
+  font-weight: 800;
+  color: var(--ink-soft);
+  opacity: 1;
 }
 .global-footer .visit-stats strong,
 .global-footer .referrer-stats strong,
 .global-footer .referrer-stats-total strong {
-  font-weight: 700;
+  font-weight: 800;
 }
 
 /* 방문 국가 국기 · 유입 플랫폼 아이콘(2026-12-14 CHOI 지시) */
