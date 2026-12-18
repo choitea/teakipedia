@@ -1559,6 +1559,7 @@ a {
 
 .global-footer .visit-stats {
   font-size: 13.5px;
+  font-weight: 700;
   opacity: 0.85;
 }
 
@@ -1575,7 +1576,13 @@ a {
 .global-footer .referrer-stats,
 .global-footer .referrer-stats-total {
   font-size: 13.5px;
+  font-weight: 700;
   opacity: 0.85;
+}
+.global-footer .visit-stats strong,
+.global-footer .referrer-stats strong,
+.global-footer .referrer-stats-total strong {
+  font-weight: 700;
 }
 
 /* 방문 국가 국기 · 유입 플랫폼 아이콘(2026-12-14 CHOI 지시) */
