@@ -1591,6 +1591,18 @@ a {
   color: var(--ink-soft);
 }
 
+/* 오늘 방문 윗줄 날짜(YYYY-DD-MM, 볼드체) */
+.footer-date {
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+/* 누적 유입과 개인정보처리방침 사이 빈 줄 한 칸 */
+.app-footer .privacy-link {
+  display: inline-block;
+  margin-top: 1.8em;
+}
+
 /* ---------- 개인정보처리방침 링크(전역 푸터 하나만) ---------- */
 .app-footer a {
   color: var(--ink-soft);

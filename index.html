@@ -31,7 +31,7 @@
       onload="this.onload=null;this.rel='stylesheet'"
     />
 
-    <link rel="stylesheet" href="styles.css?v=1159" />
+    <link rel="stylesheet" href="styles.css?v=1160" />
     <script>
       /* 화면 모드(라이트·다크·기기 설정)를 첫 화면이 그려지기 전에 적용해 깜빡임을 막습니다 */
       (function () {
@@ -692,11 +692,20 @@
       </section>
 
       <div class="app-footer global-footer">
+        <div class="footer-date"><strong class="footer-date-value"></strong></div>
+        <script>
+          (function () {
+            var now = new Date();
+            var pad = function (n) { return String(n).padStart(2, "0"); };
+            document.querySelector(".footer-date-value").textContent =
+              now.getFullYear() + "-" + pad(now.getDate()) + "-" + pad(now.getMonth() + 1);
+          })();
+        </script>
         <div class="visit-stats" hidden></div>
         <div class="referrer-stats" hidden></div>
         <div class="referrer-stats-total" hidden></div>
         <div class="gift-code-stats" hidden></div>
-        <a href="privacy.html" data-i18n="privacy.link">개인정보처리방침</a>
+        <a class="privacy-link" href="privacy.html" data-i18n="privacy.link">개인정보처리방침</a>
         <div class="biz-contact"><span data-i18n="footer.biz">비즈니스 문의</span>: <a href="mailto:teakipedia@gmail.com">teakipedia@gmail.com</a></div>
         <div class="biz-contact">© 2026 티키피디아 TEAKIPEDIA. All Rights Reserved.</div>
       </div>
