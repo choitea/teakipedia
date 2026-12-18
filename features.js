@@ -460,7 +460,10 @@
     da:{prep:"Fotogenkendelse er under forberedelse.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag, tehus-medlem 10/dag, producent-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
     fi:{prep:"Kuvantunnistus on valmisteilla.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä, teehuonejäsen 10/päivä, valmistajajäsen 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
     it:{prep:"Il riconoscimento fotografico è in preparazione.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno, sala da tè 10/giorno, produttore 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?"},
-    sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"}
+    sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"},
+    he:{prep:"זיהוי התמונות בהכנה.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, חבר אישי 5 ביום, בית תה 10 ביום, יצרן 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?"},
+    tl:{prep:"Inihahanda ang pagkilala sa larawan.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, personal na miyembro 5/araw, bahay-tsaa 10/araw, gumagawa 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"},
+    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?"}
   };
   /* 사진 인식 무료 안내 — 무료 하루 1회, 다우부터 하루 5회 */
   var CAM_LOCK_I18N = {
@@ -491,6 +494,9 @@
     fi:{title:"Ilmaisjäsenet saavat 1 käyttökerran päivässä",body:"Kuvantunnistus: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä."},
     it:{title:"I membri gratuiti hanno 1 utilizzo al giorno",body:"Riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno."},
     sv:{title:"Gratismedlemmar får 1 användning per dag",body:"Fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag."},
+    he:{title:"חברים חינמיים מקבלים שימוש אחד ביום",body:"זיהוי תמונות: חבר חינמי פעם ביום, חבר אישי 5 פעמים ביום."},
+    tl:{title:"Ang libreng miyembro ay may 1 gamit bawat araw",body:"Pagkilala sa larawan: libreng miyembro 1/araw, personal na miyembro 5/araw."},
+    sw:{title:"Wanachama wa bure hupata matumizi 1 kwa siku",body:"Utambuzi wa picha: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku."},
   };
 
   /* 구독료 인상 안내 (2027-02-01 인상, 2026-12-14 CHOI 확정) — 인상 전 가입자는
@@ -522,7 +528,10 @@
     da:{claim:"Lås denne pris fast",body:"Dette er lanceringpriser. Bliv medlem, før de almindelige priser træder i kraft, og behold dagens pris, så længe dit abonnement er aktivt. Lås den fast tidligt."},
     fi:{claim:"Lukitse tämä hinta",body:"Nämä ovat lanseeraushintoja. Liity ennen kuin normaalihinnat tulevat voimaan ja pidä tämän päivän hinta niin kauan kuin tilauksesi on voimassa. Lukitse se ajoissa."},
     it:{claim:"Blocca questo prezzo",body:"Questi sono prezzi di lancio. Iscriviti prima che entrino in vigore i prezzi regolari e mantieni il prezzo di oggi finché il tuo abbonamento resta attivo. Bloccalo in anticipo."},
-    sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."}
+    sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."},
+    he:{claim:"נעלו את המחיר הזה",body:"אלה מחירי השקה. הצטרפו לפני שהמחירים הרגילים ייכנסו לתוקף ושמרו על המחיר של היום כל עוד המנוי שלכם פעיל. נעלו אותו מוקדם."},
+    tl:{claim:"I-lock ang presyong ito",body:"Ito ay mga presyo sa paglulunsad. Sumali bago magkabisa ang regular na presyo at panatilihin ang presyo ngayon habang aktibo ang iyong subscription. I-lock ito nang maaga."},
+    sw:{claim:"Funga bei hii",body:"Hizi ni bei za uzinduzi. Jiunge kabla bei za kawaida hazijaanza kutumika na uendelee na bei ya leo maadamu usajili wako unaendelea. Ifunge mapema."}
   };
   function earlyPriceT(key) {
     var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;
@@ -1569,7 +1578,7 @@
     { hash: "d9d5d7b4b1a38ed2d1af85f11a025f44755334fd9fb155e0bf352628f6a152bf", expiresAt: 1798086240842 },
     { hash: "8d973d80e2daf456b4c46ee97934034d07dea62f00a92b4723bed0946ab56a64", expiresAt: 1798086240842 }
   ];
-  /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (27개 언어) */
+  /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (30개 언어) */
   var GIFT_CODE_TEXT = {
     "ko": [
       "증정 코드",
@@ -1813,6 +1822,33 @@
       "Koden kunde inte verifieras.",
       "Koden är ogiltig.",
       "Personligt medlemskap är aktiverat."
+    ],
+    "he": [
+      "קוד מתנה",
+      "הזינו את הקוד שקיבלתם כדי להפעיל חברות אישית.",
+      "קוד",
+      "הפעלת קוד",
+      "לא ניתן היה לאמת את הקוד.",
+      "הקוד אינו תקף.",
+      "החברות האישית הופעלה."
+    ],
+    "tl": [
+      "Gift code",
+      "Ilagay ang code na natanggap mo upang i-activate ang personal na membership.",
+      "Code",
+      "Gamitin ang code",
+      "Hindi ma-verify ang code.",
+      "Hindi wasto ang code.",
+      "Na-activate na ang personal na membership."
+    ],
+    "sw": [
+      "Msimbo wa zawadi",
+      "Weka msimbo uliopokea ili kuamilisha uanachama wa kibinafsi.",
+      "Msimbo",
+      "Tumia msimbo",
+      "Msimbo haukuweza kuthibitishwa.",
+      "Msimbo si sahihi.",
+      "Uanachama wa kibinafsi umeamilishwa."
     ]
   };
   function giftCodeText(index) {
