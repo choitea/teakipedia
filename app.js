@@ -82,7 +82,8 @@
      그 외 언어는 reading_<언어>.js로 따로 받아 TEAFaiReadingI18n에 얹습니다.
      번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
   var READING_PACKS = {
-    ar: "reading_ar.js"
+    ar: "reading_ar.js",
+    hi: "reading_hi.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
