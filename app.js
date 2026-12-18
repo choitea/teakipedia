@@ -168,7 +168,7 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js", "reading-i18n.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] }
+    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] }
   };
   var lazyState = {};
   var lazyWaiters = {};
