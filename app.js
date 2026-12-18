@@ -4391,7 +4391,7 @@
        제다 핵심 · 마시는 방법(- 제다 핵심 / - 우리기 포인트 / - 공부차 스타일로 마시기),
        향미와 감각 · 센서링(- 향미 / - 센서링 요소),
        성분과 화학 · 카페인(- 유효 성분 / - 화학적 요소 / - 카페인),
-       티타임 · 음식 페어링(- 티타임 페어링 / - 음식 페어링 / - 주의점),
+       음식 페어링 · 주의점(- 음식 페어링 / - 페어링 주의사항),
        구매 요령 · 보관 방법(- 구매 요령 / - 보관 방법).
        기존 본문 문장은 버리거나 새로 만들지 않고 주제별로 나눠 담습니다.
        다른 언어 제목·문단은 기존 그대로 둡니다. */
@@ -4411,16 +4411,17 @@
       });
       return out.map(function (a) { return a.join(" "); });
     };
+    /* 2026-12-18 CHOI 지시: 음식 페어링 · 주의점(- 음식 페어링 /
+       - 페어링 주의사항) 두 소제목만 남기고, 기존 티타임 페어링 내용은
+       음식 페어링 문단에 함께 옮겨 붙입니다. */
     var pairingKo = function (text) {
-      var parts = String(text || "").split("주의점:");
-      var main = bucket(parts[0], [
-        /(아침|오전|오후|저녁|밤에|식후|식전|간식|디저트|티타임|휴식|모임|손님|계절|여름|겨울|봄날|가을|한낮|새벽)/,
-        /$^/
-      ]);
+      var s = String(text || "");
+      var i = s.indexOf("주의점:");
+      var main = i >= 0 ? s.slice(0, i) : s;
+      var caution = i >= 0 ? s.slice(i + "주의점:".length).split("주의점:").join(" ") : "";
       return joinParas([
-        paraKo("티타임 페어링", main[0]),
-        paraKo("음식 페어링", main[1]),
-        paraKo("주의점", parts.slice(1).join("주의점:"))
+        paraKo("음식 페어링", main),
+        paraKo("페어링 주의사항", caution)
       ]);
     };
     var keepKo = function (text) {
@@ -4441,7 +4442,7 @@
         ])]);
         details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
         if (item.flavor) details.push(["향미와 감각 · 센서링", paraKo("향미", item.flavor)]);
-        if (item.pairing) details.push(["티타임 · 음식 페어링", pairingKo(item.pairing)]);
+        if (item.pairing) details.push(["음식 페어링 · 주의점", pairingKo(item.pairing)]);
         if (item.keep) details.push(["구매 요령 · 보관 방법", keepKo(item.keep)]);
       } else {
         details.push([t("detail.process"), item.process]);
@@ -4579,7 +4580,7 @@
          뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
       var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
       if (pairingText) details.push(ko
-        ? ["티타임 · 음식 페어링", pairingKo(pairingText)]
+        ? ["음식 페어링 · 주의점", pairingKo(pairingText)]
         : [t("detail.pairing"), blankLineBeforeLabel(pairingText, "주의점:")]);
       var keepText = appendAdd(item.keep, addKeep.join(" "));
       if (keepText) details.push(ko
