@@ -595,7 +595,7 @@ window.TeaFaiSupabase = (function () {
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
       /* 방문 줄과 똑같은 양식: "오늘 유입 합계 (아이콘 숫자 · …)" (2026-12-15 CHOI 지시) */
-      var html = '<strong style="font-weight:800">' + label + " " + total.toLocaleString() + (parts.length ? " (" + parts.join(" · ") + ")" : "") + "</strong>";
+      var html = '<strong style="font-weight:800">' + label + " " + total.toLocaleString() + (parts.length ? "<br>(" + parts.join(" · ") + ")" : "") + "</strong>";
       var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
@@ -797,7 +797,7 @@ window.TeaFaiSupabase = (function () {
     }
     var parts = [flagIcon("KR") + " " + kr.toLocaleString()];
     for (var j = 0; j < rows.length; j++) parts.push(flagIcon(rows[j].country) + " " + Number(rows[j].n || 0).toLocaleString());
-    return " (" + parts.join(" · ") + ")";
+    return "<br>(" + parts.join(" · ") + ")";
   }
   function sumKnown(list, fallback) {
     if (!list) return Number(fallback || 0);
