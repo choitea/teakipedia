@@ -4442,10 +4442,12 @@
       if (processBrew) details.push([t("detail.processBrew"), processBrew]);
 
       var sensoryMain = appendAdd(rd && rd.sensory, rd && rd.sensoryAdd);
+      /* 섹션 제목이 이미 detail.sensory라 본문 이름표로 다시 쓰지 않습니다
+         (제목과 중복 표시 방지, 2026-12-18 CHOI 지시). */
       var sensory = joinParas([
         para(t("detail.flavor"),
           sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : ""),
-        para(t("detail.sensory"), sensoryMain || item.flavor)
+        (sensoryMain || item.flavor || "").trim()
       ]);
       if (sensory) details.push([t("detail.sensory"), sensory]);
 
@@ -11566,7 +11568,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1180").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1185").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
