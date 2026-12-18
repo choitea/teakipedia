@@ -595,7 +595,7 @@ window.TeaFaiSupabase = (function () {
         parts.push('<span class="ref-item">' + (REF_ICONS[m.p.key] || REF_ICONS.unknown) + sub + " " + m.n.toLocaleString() + "</span>");
       }
       /* 방문 줄과 똑같은 양식: "오늘 유입 합계 (아이콘 숫자 · …)" (2026-12-15 CHOI 지시) */
-      var html = "<strong>" + label + " " + total.toLocaleString() + "</strong>" + (parts.length ? " (" + parts.join(" · ") + ")" : "");
+      var html = "<strong>" + label + " " + total.toLocaleString() + (parts.length ? " (" + parts.join(" · ") + ")" : "") + "</strong>";
       var els = document.querySelectorAll(selector);
       for (var j = 0; j < els.length; j++) { els[j].innerHTML = html; els[j].hidden = false; }
     }).catch(function () {});
@@ -812,14 +812,14 @@ window.TeaFaiSupabase = (function () {
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) throw new Error("v2");
       var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-      var html = "<strong>" + lab[1] + " " + sumKnown(res.data.today_by_country, res.data.today).toLocaleString() + "</strong>" + countrySuffix(res.data.today_by_country) + "<br>" + "<strong>" + lab[0] + " " + sumKnown(res.data.total_by_country, res.data.total).toLocaleString() + "</strong>" + countrySuffix(res.data.total_by_country);
+      var html = "<strong>" + lab[1] + " " + sumKnown(res.data.today_by_country, res.data.today).toLocaleString() + countrySuffix(res.data.today_by_country) + "<br>" + lab[0] + " " + sumKnown(res.data.total_by_country, res.data.total).toLocaleString() + countrySuffix(res.data.total_by_country) + "</strong>";
       var els = document.querySelectorAll(".visit-stats");
       for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
     }).catch(function () {
       return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
         if (!res || !res.ok || !res.data) return;
         var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
-        var html = "<strong>" + lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "</strong>" + "<br>" + "<strong>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString() + "</strong>";
+        var html = "<strong>" + lab[1] + " " + Number(res.data.today || 0).toLocaleString() + "<br>" + lab[0] + " " + Number(res.data.total || 0).toLocaleString() + "</strong>";
         var els = document.querySelectorAll(".visit-stats");
         for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
       }).catch(function () {});
