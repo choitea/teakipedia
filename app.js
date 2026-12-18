@@ -83,7 +83,8 @@
      번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
   var READING_PACKS = {
     ar: "reading_ar.js",
-    hi: ["reading_hi.js", "reading_hi2.js"]
+    hi: ["reading_hi.js", "reading_hi2.js"],
+    vi: "reading_vi.js"
   };
   var readingPackState = {};
   var readingPackWaiters = {};
