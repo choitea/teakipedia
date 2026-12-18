@@ -4385,14 +4385,72 @@
     var joinParas = function (parts) {
       return parts.filter(Boolean).join("\n\n");
     };
+    /* 2026-12-18 CHOI 지시: 한국어 상세는 아래 구조로 바꿉니다.
+       산지 · 떼루아(- 산지 / - 떼루아),
+       역사 · 문화 · 이야깃거리(- 역사 / - 문화 / - 이야깃거리),
+       제다 핵심 · 마시는 방법(- 제다 핵심 / - 우리기 포인트 / - 공부차 스타일로 마시기),
+       향미와 감각 · 센서링(- 맛과 향 / - 센서링 요소 / - 티 소믈리에처럼 마시기),
+       성분과 화학 · 카페인(- 유효 성분 / - 화학적 요소 / - 카페인),
+       티타임 · 음식 페어링(- 티타임 페어링 / - 음식 페어링 / - 주의점),
+       구매 요령 · 보관 방법(- 구매 요령 / - 보관 방법).
+       기존 본문 문장은 버리거나 새로 만들지 않고 주제별로 나눠 담습니다.
+       다른 언어 제목·문단은 기존 그대로 둡니다. */
+    var ko = lang === "ko";
+    var paraKo = function (label, text) {
+      text = (text || "").trim();
+      return text ? "- " + label + ": " + text : "";
+    };
+    /* 문장을 규칙 순서대로 나눕니다. 마지막 칸이 기본값입니다. */
+    var bucket = function (text, rules) {
+      var out = rules.map(function () { return []; });
+      splitSentences(text || "").forEach(function (sent) {
+        for (var i = 0; i < rules.length - 1; i++) {
+          if (rules[i].test(sent)) { out[i].push(sent); return; }
+        }
+        out[out.length - 1].push(sent);
+      });
+      return out.map(function (a) { return a.join(" "); });
+    };
+    var pairingKo = function (text) {
+      var parts = String(text || "").split("주의점:");
+      var main = bucket(parts[0], [
+        /(아침|오전|오후|저녁|밤에|식후|식전|간식|디저트|티타임|휴식|모임|손님|계절|여름|겨울|봄날|가을|한낮|새벽)/,
+        /$^/
+      ]);
+      return joinParas([
+        paraKo("티타임 페어링", main[0]),
+        paraKo("음식 페어링", main[1]),
+        paraKo("주의점", parts.slice(1).join("주의점:"))
+      ]);
+    };
+    var keepKo = function (text) {
+      var parts = String(text || "").split("보관 방법:");
+      return joinParas([
+        paraKo("구매 요령", (parts[0] || "").replace(/^\s*구매 요령:\s*/, "")),
+        paraKo("보관 방법", parts.slice(1).join("보관 방법:"))
+      ]);
+    };
     if (item.kind === "group") {
       /* 계열도 제다 핵심 → 우리기(일반·공부차식) 순서로 보여 줍니다. */
-      details.push([t("detail.process"), item.process]);
-      if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
-      details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
-      if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
-      if (item.pairing) details.push([t("detail.pairing"), blankLineBeforeLabel(item.pairing, "주의점:")]);
-      if (item.keep) details.push([t("detail.keep"), blankLineBeforeLabel(item.keep, "보관 방법:")]);
+      if (ko) {
+        var gBrew = (item.brewTip || "").split("공부차식:");
+        details.push(["제다 핵심 · 마시는 방법", joinParas([
+          paraKo("제다 핵심", item.process),
+          paraKo("우리기 포인트", gBrew[0]),
+          paraKo("공부차 스타일로 마시기", gBrew.slice(1).join("공부차식:"))
+        ])]);
+        details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
+        if (item.flavor) details.push(["향미와 감각 · 센서링", paraKo("맛과 향", item.flavor)]);
+        if (item.pairing) details.push(["티타임 · 음식 페어링", pairingKo(item.pairing)]);
+        if (item.keep) details.push(["구매 요령 · 보관 방법", keepKo(item.keep)]);
+      } else {
+        details.push([t("detail.process"), item.process]);
+        if (item.brewTip) details.push([t("detail.brew"), item.brewTip]);
+        details.push(["", (item.varieties || []).join(" · "), item.varieties || []]);
+        if (item.flavor) details.push([t("detail.flavor"), item.flavor]);
+        if (item.pairing) details.push([t("detail.pairing"), blankLineBeforeLabel(item.pairing, "주의점:")]);
+        if (item.keep) details.push([t("detail.keep"), blankLineBeforeLabel(item.keep, "보관 방법:")]);
+      }
     } else {
       /* CHOI가 정한 순서로 묶어 보여 줍니다:
          산지·떼루아 → 역사와 문화·이야기(이름과 유래 흡수) →
@@ -4406,18 +4464,35 @@
 
       var originPart = item.origin;
       if (originPart && rd && rd.terroir && textOverlap(originPart, rd.terroir) >= 0.7) originPart = "";
-      var originTerroir = joinParas([
+      var originTerroir = ko ? joinParas([
+        paraKo("산지", originPart),
+        paraKo("떼루아", appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
+      ]) : joinParas([
         para(t("detail.origin"), originPart),
         para(t("detail.terroir"), appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
       ]);
-      if (originTerroir) details.push([t("detail.originTerroir"), originTerroir]);
+      if (originTerroir) details.push([ko ? "산지 · 떼루아" : t("detail.originTerroir"), originTerroir]);
 
-      var historyStory = joinParas([
-        para(t("detail.history"), appendAdd(rd && rd.history, rd && rd.historyAdd)),
-        para(rd && rd.history ? t("detail.anecdote") : t("detail.story"),
-          joinParts([item.story, rd && rd.story]))
-      ]);
-      if (historyStory) details.push([t("detail.historyStory"), historyStory]);
+      var historyText = appendAdd(rd && rd.history, rd && rd.historyAdd);
+      var storyText = joinParts([item.story, rd && rd.story]);
+      var historyStory;
+      if (ko) {
+        var hc = bucket(historyText, [
+          /(문화|전통|풍습|의례|다도|축제|상징|생활|일상|즐겨|사랑받|공차|공물|접대|선물|사찰|궁중|손님|습관|인기|명성|유명해|알려지며|자리 잡|대표하는|도시의|지역의 자랑)/,
+          /$^/
+        ]);
+        historyStory = joinParas([
+          paraKo("역사", hc[1]),
+          paraKo("문화", hc[0]),
+          paraKo("이야깃거리", storyText)
+        ]);
+      } else {
+        historyStory = joinParas([
+          para(t("detail.history"), historyText),
+          para(rd && rd.history ? t("detail.anecdote") : t("detail.story"), storyText)
+        ]);
+      }
+      if (historyStory) details.push([ko ? "역사 · 문화 · 이야깃거리" : t("detail.historyStory"), historyStory]);
 
       /* 2026-12-18 CHOI 지시: 이 섹션 안 순서는 제다 핵심 → 일반적으로
          우리는 포인트 → 공부차식으로 우리는 포인트입니다. 보강문
@@ -4434,22 +4509,41 @@
         else if (/(보관|개봉 후|개봉 뒤|밀봉)/.test(sent)) addKeep.push(sent);
         else addProcess.push(sent);
       });
-      var processBrew = joinParas([
+      var processBrew = ko ? joinParas([
+        paraKo("제다 핵심", appendAdd(item.process, addProcess.join(" "))),
+        paraKo("우리기 포인트", appendAdd(generalBrew, addBrew.join(" "))),
+        paraKo("공부차 스타일로 마시기", gongfuBrew.replace(/^\s*공부차식:\s*/, ""))
+      ]) : joinParas([
         para(t("detail.process"), appendAdd(item.process, addProcess.join(" "))),
         para(t("detail.brew"), appendAdd(generalBrew, addBrew.join(" "))),
         gongfuBrew.trim()
       ]);
-      if (processBrew) details.push([t("detail.processBrew"), processBrew]);
+      if (processBrew) details.push([ko ? "제다 핵심 · 마시는 방법" : t("detail.processBrew"), processBrew]);
 
       var sensoryMain = appendAdd(rd && rd.sensory, rd && rd.sensoryAdd);
       /* 섹션 제목이 이미 detail.sensory라 본문 이름표로 다시 쓰지 않습니다
          (제목과 중복 표시 방지, 2026-12-18 CHOI 지시). */
-      var sensory = joinParas([
-        para(t("detail.flavor"),
-          sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : ""),
-        (sensoryMain || item.flavor || "").trim()
-      ]);
-      if (sensory) details.push([t("detail.sensory"), sensory]);
+      var sensory;
+      if (ko) {
+        var sb = bucket(sensoryMain || item.flavor || "", [
+          /(입안|여운|목넘김|목으로|식은 뒤|식으면|한 모금|끝맛|뒷맛|마실 때|마시면|삼킨|혀끝|혀에|입에 머금)/,
+          /(기준|평가|판단|수색|등급|신호|품질|마른 잎|잎의 모양|잎빛|솜털|부스러기|고르게|살펴|확인)/,
+          /$^/
+        ]);
+        var flavorNote = sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : "";
+        sensory = joinParas([
+          paraKo("맛과 향", appendAdd(flavorNote, sb[2])),
+          paraKo("센서링 요소", sb[1]),
+          paraKo("티 소믈리에처럼 마시기", sb[0])
+        ]);
+      } else {
+        sensory = joinParas([
+          para(t("detail.flavor"),
+            sensoryMain && item.flavor && textOverlap(item.flavor, sensoryMain) < 0.35 ? item.flavor : ""),
+          (sensoryMain || item.flavor || "").trim()
+        ]);
+      }
+      if (sensory) details.push([ko ? "향미와 감각 · 센서링" : t("detail.sensory"), sensory]);
 
       var caffeineText = "";
       if (item.caffeine) {
@@ -4457,19 +4551,37 @@
         caffeineText = t("caf.label") + ": " + t("caf." + cf[0]) +
           (cf[0] === "none" ? " · 0mg" : " · " + t("caf.range", { min: cf[1], max: cf[2] }));
       }
-      var chemistryCaffeine = joinParas([
-        para(t("detail.chemistry"),
-          appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd)),
-        caffeineText
-      ]);
-      if (chemistryCaffeine) details.push([t("detail.chemistryCaffeine"), chemistryCaffeine]);
+      var chemistryText = appendAdd((rd && rd.chemistry) || chemistryFallback(item), rd && rd.chemistryAdd);
+      var chemistryCaffeine;
+      if (ko) {
+        var cb = bucket(chemistryText, [
+          /카페인/,
+          /(카테킨|테아닌|아미노산|폴리페놀|리날로올|게라니올|플라보|안토시아닌|비타민|미네랄|휘발성|향기 성분|유효 성분|성분|당류|단백질|엽록소|탄닌|알칼로이드|사포닌|정유|유기산)/,
+          /$^/
+        ]);
+        chemistryCaffeine = joinParas([
+          paraKo("유효 성분", cb[1]),
+          paraKo("화학적 요소", cb[2]),
+          paraKo("카페인", appendAdd(caffeineText.replace(/^[^:]*:\s*/, ""), cb[0]))
+        ]);
+      } else {
+        chemistryCaffeine = joinParas([
+          para(t("detail.chemistry"), chemistryText),
+          caffeineText
+        ]);
+      }
+      if (chemistryCaffeine) details.push([ko ? "성분과 화학 · 카페인" : t("detail.chemistryCaffeine"), chemistryCaffeine]);
 
       /* 음식 페어링 • 주의점(2026-12-18 CHOI 지시): 한국어는 앞부분에 어울리는 음식,
          뒷부분(주의점:)에 맞지 않는 음식을 쓴 pairingKo 문단을 우선 보여 줍니다. */
       var pairingText = (lang === "ko" && rd && rd.pairingKo) ? rd.pairingKo : appendAdd(item.pairing, rd && rd.pairingAdd);
-      if (pairingText) details.push([t("detail.pairing"), blankLineBeforeLabel(pairingText, "주의점:")]);
+      if (pairingText) details.push(ko
+        ? ["티타임 · 음식 페어링", pairingKo(pairingText)]
+        : [t("detail.pairing"), blankLineBeforeLabel(pairingText, "주의점:")]);
       var keepText = appendAdd(item.keep, addKeep.join(" "));
-      if (keepText) details.push([t("detail.keep"), blankLineBeforeLabel(keepText, "보관 방법:")]);
+      if (keepText) details.push(ko
+        ? ["구매 요령 · 보관 방법", keepKo(keepText)]
+        : [t("detail.keep"), blankLineBeforeLabel(keepText, "보관 방법:")]);
     }
     return details.filter(function (d) { return !!d[1]; });
   }
@@ -11568,7 +11680,7 @@
         window.location.reload();
       });
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1185").then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1189").then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
