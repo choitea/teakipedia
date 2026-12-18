@@ -4365,12 +4365,13 @@
             ctx.strokeStyle = "#ffffff";
             ctx.lineWidth = 2;
             ctx.stroke();
-            if (i === 0) { lp = [cx, vertex[1] - 18]; anchor = "center"; }
+            if (i === 0) { lp = [cx, vertex[1] - 46]; anchor = "center"; }
             else if (i === 3) { lp = [cx, vertex[1] + 34]; anchor = "center"; }
             else if (vertex[0] > cx) { lp = [vertex[0] + 12, vertex[1] + 10]; anchor = "left"; }
             else { lp = [vertex[0] - 12, vertex[1] + 10]; anchor = "right"; }
             var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
-            var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
+            /* 항목명 줄 밑에 평균 점수 숫자를 따로 크게 둡니다. */
+            var lines = radarLabelLines(radarLabel(a));
             var available = (i === 0 || i === 3) ? panelW - 28 : panelW / 2 - 114;
             var fontSize = radarFontSize(lines, available, 31, 16);
             ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
@@ -4379,12 +4380,19 @@
               fontSize -= 1;
               ctx.font = "400 " + fontSize.toFixed(1) + "px " + fontStack;
             }
+            var numSize = Math.min(44, fontSize * 1.45);
+            var nameH = lines.length * fontSize * 1.16, totalH = nameH + numSize * 1.12;
+            var cyLabel = Math.max(y + totalH / 2 + 4, Math.min(y + panelH - totalH / 2 - 4, lp[1]));
+            var firstY = cyLabel - totalH / 2 + fontSize * 0.58;
             ctx.fillStyle = inkSoft;
             ctx.textAlign = anchor;
+            ctx.textBaseline = "middle";
             lines.forEach(function (line, li) {
-              var ly = lp[1] + (lines.length > 1 ? (li - 0.5) * fontSize * 1.16 : 0);
-              ctx.fillText(line, lp[0], ly);
+              ctx.fillText(line, lp[0], firstY + li * fontSize * 1.16);
             });
+            ctx.font = "700 " + numSize.toFixed(1) + "px " + fontStack;
+            ctx.fillStyle = ink;
+            ctx.fillText(vLabel, lp[0], firstY + (lines.length - 1) * fontSize * 1.16 + fontSize * 0.58 + numSize * 0.62);
           });
         });
         y += panelH + 16;
@@ -5675,20 +5683,26 @@
       /* 글자는 꼭짓점에 붙인다: 위·아래는 꼭짓점 바로 위·아래 가운데,
          옆은 꼭짓점과 같은 높이에 두고 바깥쪽으로만 살짝 띄운다. */
       var vertex = radarPoint(cx, cy, r, i, 5), lp, anchor;
-      if (i === 0) { lp = [cx, vertex[1] - 13]; anchor = "middle"; }
-      else if (i === 3) { lp = [cx, vertex[1] + 14]; anchor = "middle"; }
+      if (i === 0) { lp = [cx, vertex[1] - 16]; anchor = "middle"; }
+      else if (i === 3) { lp = [cx, vertex[1] + 22]; anchor = "middle"; }
       else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
       else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
       var vLabel = Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
-      var lines = radarLabelLines(radarLabel(a)); lines[lines.length - 1] += " " + vLabel;
+      /* 항목명 줄 밑에 평균 점수 숫자를 따로 크게 둡니다. */
+      var lines = radarLabelLines(radarLabel(a));
       var available = (i === 0 || i === 3) ? 140 : 82;
       var fontSize = radarFontSize(lines, available, 13, 7);
-      var startDy = lines.length > 1 ? -fontSize * 0.58 : 0;
-      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + lp[1].toFixed(1) +
+      var numSize = Math.min(18, fontSize * 1.45);
+      var nameH = lines.length * fontSize * 1.16, totalH = nameH + numSize * 1.12;
+      var cyLabel = Math.max(totalH / 2 + 1, Math.min(199 - totalH / 2, lp[1]));
+      var firstY = cyLabel - totalH / 2 + fontSize * 0.58;
+      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + firstY.toFixed(1) +
         '" text-anchor="' + anchor + '" dominant-baseline="middle" style="font-size:' + fontSize.toFixed(1) + 'px">' +
         lines.map(function (line, li) {
-          return '<tspan x="' + lp[0].toFixed(1) + '" dy="' + (li === 0 ? startDy : fontSize * 1.16).toFixed(1) + '">' + esc(line) + '</tspan>';
-        }).join("") + '</text>';
+          return '<tspan x="' + lp[0].toFixed(1) + '" dy="' + (li === 0 ? 0 : fontSize * 1.16).toFixed(1) + '">' + esc(line) + '</tspan>';
+        }).join("") +
+        '<tspan class="radar-score-num" x="' + lp[0].toFixed(1) + '" dy="' + (fontSize * 0.58 + numSize * 0.62).toFixed(1) +
+        '" style="font-size:' + numSize.toFixed(1) + 'px;font-weight:700">' + esc(vLabel) + '</tspan></text>';
       html += '<circle class="radar-dot" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.6"></circle>';
     });
     return html + "</svg>";
