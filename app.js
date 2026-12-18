@@ -230,12 +230,42 @@
       });
     });
   }
+  /* 지연 로딩 문구 — 30개 언어 전부 해당 언어로 (2026-12-19 번역 계속) */
   function lazyText(kind) {
-    if (lang === "ko")
-      return kind === "loading" ? "불러오는 중이에요…" :
-        kind === "failed" ? "내용을 불러오지 못했어요. 연결을 확인해 주세요." : "다시 시도";
-    return kind === "loading" ? "Loading…" :
-      kind === "failed" ? "Could not load this content. Please check your connection." : "Try again";
+    var map = {
+      ko: { loading: "불러오는 중이에요…", failed: "내용을 불러오지 못했어요. 연결을 확인해 주세요.", retry: "다시 시도" },
+      en: { loading: "Loading…", failed: "Could not load this content. Please check your connection.", retry: "Try again" },
+      "zh-CN": { loading: "加载中…", failed: "无法加载内容，请检查网络连接。", retry: "重试" },
+      "zh-TW": { loading: "載入中…", failed: "無法載入內容，請檢查網路連線。", retry: "重試" },
+      ja: { loading: "読み込み中…", failed: "内容を読み込めませんでした。接続を確認してください。", retry: "もう一度試す" },
+      hi: { loading: "लोड हो रहा है…", failed: "सामग्री लोड नहीं हो सकी। कृपया अपना कनेक्शन जाँचें।", retry: "फिर कोशिश करें" },
+      yue: { loading: "載入緊…", failed: "載入唔到內容，請檢查網絡連線。", retry: "再試一次" },
+      ar: { loading: "جارٍ التحميل…", failed: "تعذّر تحميل هذا المحتوى. يرجى التحقق من اتصالك.", retry: "حاول مرة أخرى" },
+      vi: { loading: "Đang tải…", failed: "Không thể tải nội dung này. Vui lòng kiểm tra kết nối của bạn.", retry: "Thử lại" },
+      fr: { loading: "Chargement…", failed: "Impossible de charger ce contenu. Veuillez vérifier votre connexion.", retry: "Réessayer" },
+      th: { loading: "กำลังโหลด…", failed: "โหลดเนื้อหานี้ไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อของคุณ", retry: "ลองอีกครั้ง" },
+      es: { loading: "Cargando…", failed: "No se pudo cargar este contenido. Comprueba tu conexión.", retry: "Intentar de nuevo" },
+      ru: { loading: "Загрузка…", failed: "Не удалось загрузить содержимое. Проверьте подключение.", retry: "Повторить" },
+      tur: { loading: "Yükleniyor…", failed: "Bu içerik yüklenemedi. Lütfen bağlantınızı kontrol edin.", retry: "Tekrar dene" },
+      it: { loading: "Caricamento…", failed: "Impossibile caricare questo contenuto. Controlla la tua connessione.", retry: "Riprova" },
+      ms: { loading: "Memuatkan…", failed: "Tidak dapat memuatkan kandungan ini. Sila semak sambungan anda.", retry: "Cuba lagi" },
+      sw: { loading: "Inapakia…", failed: "Haikuweza kupakia maudhui haya. Tafadhali angalia muunganisho wako.", retry: "Jaribu tena" },
+      my: { loading: "ဖွင့်နေသည်…", failed: "ဤအကြောင်းအရာကို ဖွင့်၍မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။", retry: "ထပ်စမ်းကြည့်ပါ" },
+      km: { loading: "កំពុងផ្ទុក…", failed: "មិនអាចផ្ទុកមាតិកានេះបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក។", retry: "សាកល្បងម្តងទៀត" },
+      mn: { loading: "Ачаалж байна…", failed: "Энэ агуулгыг ачаалж чадсангүй. Холболтоо шалгана уу.", retry: "Дахин оролдох" },
+      ind: { loading: "Memuat…", failed: "Tidak dapat memuat konten ini. Periksa koneksi Anda.", retry: "Coba lagi" },
+      tl: { loading: "Naglo-load…", failed: "Hindi ma-load ang content na ito. Pakisuri ang iyong koneksyon.", retry: "Subukan muli" },
+      pt: { loading: "Carregando…", failed: "Não foi possível carregar este conteúdo. Verifique sua conexão.", retry: "Tentar novamente" },
+      he: { loading: "טוען…", failed: "לא ניתן לטעון את התוכן הזה. בדקו את החיבור שלכם.", retry: "נסו שוב" },
+      de: { loading: "Wird geladen…", failed: "Dieser Inhalt konnte nicht geladen werden. Bitte prüfen Sie Ihre Verbindung.", retry: "Erneut versuchen" },
+      sv: { loading: "Laddar…", failed: "Det gick inte att ladda innehållet. Kontrollera din anslutning.", retry: "Försök igen" },
+      da: { loading: "Indlæser…", failed: "Kunne ikke indlæse dette indhold. Tjek din forbindelse.", retry: "Prøv igen" },
+      nl: { loading: "Laden…", failed: "Kan deze inhoud niet laden. Controleer uw verbinding.", retry: "Opnieuw proberen" },
+      pl: { loading: "Ładowanie…", failed: "Nie udało się wczytać tej treści. Sprawdź połączenie.", retry: "Spróbuj ponownie" },
+      fi: { loading: "Ladataan…", failed: "Sisältöä ei voitu ladata. Tarkista yhteytesi.", retry: "Yritä uudelleen" }
+    };
+    var m = map[lang] || map.en;
+    return m[kind] || map.en[kind] || "";
   }
   /* 지연 로딩 자리 표시 — 기존 빈 상태(.empty) 폼을 그대로 씁니다 */
   function lazyPlaceholderHtml(failed) {
@@ -3825,7 +3855,31 @@
       "zh-CN": { save: "保存", share: "分享", copied: "链接已复制", hint: "点保存按钮可将卡片保存为图片", saved: "卡片图片已保存", failed: "无法生成图片", locked: "茶友会员起可使用" },
       "zh-TW": { save: "儲存", share: "分享", copied: "連結已複製", hint: "點儲存按鈕可將卡片儲存為圖片", saved: "卡片圖片已儲存", failed: "無法產生圖片", locked: "茶友會員起可使用" },
       yue: { save: "儲存", share: "分享", copied: "連結複製咗", hint: "撳儲存掣可以將卡片儲存做圖片", saved: "卡片圖片儲存咗", failed: "整唔到圖片", locked: "茶友會員先可以用" },
-      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンを押すとカードを画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした", locked: "茶友会員から利用できます" }
+      ja: { save: "保存", share: "共有", copied: "リンクをコピーしました", hint: "保存ボタンを押すとカードを画像として保存できます", saved: "カード画像を保存しました", failed: "画像を作成できませんでした", locked: "茶友会員から利用できます" },
+      hi: { save: "सहेजें", share: "साझा करें", copied: "लिंक कॉपी हो गया", hint: "कार्ड को छवि के रूप में सहेजने के लिए सहेजें बटन दबाएँ", saved: "कार्ड छवि सहेज ली गई", failed: "छवि नहीं बन सकी", locked: "चाय मित्र योजना से उपलब्ध है" },
+      ar: { save: "حفظ", share: "مشاركة", copied: "تم نسخ الرابط", hint: "اضغط زر الحفظ لحفظ البطاقة كصورة", saved: "تم حفظ صورة البطاقة", failed: "تعذّر إنشاء الصورة", locked: "متاح من خطة صديق الشاي" },
+      vi: { save: "Lưu", share: "Chia sẻ", copied: "Đã sao chép liên kết", hint: "Nhấn nút Lưu để lưu thẻ dưới dạng hình ảnh", saved: "Đã lưu hình ảnh thẻ", failed: "Không thể tạo hình ảnh", locked: "Có sẵn từ gói Bạn trà" },
+      fr: { save: "Enregistrer", share: "Partager", copied: "Lien copié", hint: "Touchez le bouton Enregistrer pour enregistrer la carte en image", saved: "Image de la carte enregistrée", failed: "Impossible de créer l'image", locked: "Disponible dès le forfait Ami du Thé" },
+      th: { save: "บันทึก", share: "แชร์", copied: "คัดลอกลิงก์แล้ว", hint: "แตะปุ่มบันทึกเพื่อบันทึกการ์ดเป็นรูปภาพ", saved: "บันทึกรูปการ์ดแล้ว", failed: "สร้างรูปภาพไม่สำเร็จ", locked: "ใช้ได้ตั้งแต่แพ็กเกจเพื่อนชา" },
+      es: { save: "Guardar", share: "Compartir", copied: "Enlace copiado", hint: "Toca el botón Guardar para guardar la tarjeta como imagen", saved: "Imagen de la tarjeta guardada", failed: "No se pudo crear la imagen", locked: "Disponible desde el plan Amigo del Té" },
+      ru: { save: "Сохранить", share: "Поделиться", copied: "Ссылка скопирована", hint: "Нажмите кнопку «Сохранить», чтобы сохранить карточку как изображение", saved: "Изображение карточки сохранено", failed: "Не удалось создать изображение", locked: "Доступно с тарифа «Друг чая»" },
+      tur: { save: "Kaydet", share: "Paylaş", copied: "Bağlantı kopyalandı", hint: "Kartı resim olarak kaydetmek için Kaydet düğmesine dokunun", saved: "Kart resmi kaydedildi", failed: "Resim oluşturulamadı", locked: "Çay Dostu planından itibaren kullanılabilir" },
+      it: { save: "Salva", share: "Condividi", copied: "Link copiato", hint: "Tocca il pulsante Salva per salvare la scheda come immagine", saved: "Immagine della scheda salvata", failed: "Impossibile creare l'immagine", locked: "Disponibile dal piano Amico del Tè" },
+      ms: { save: "Simpan", share: "Kongsi", copied: "Pautan disalin", hint: "Ketik butang Simpan untuk menyimpan kad sebagai imej", saved: "Imej kad disimpan", failed: "Tidak dapat mencipta imej", locked: "Tersedia dari pelan Rakan Teh" },
+      sw: { save: "Hifadhi", share: "Shiriki", copied: "Kiungo kimenakiliwa", hint: "Gusa kitufe cha Hifadhi ili kuhifadhi kadi kama picha", saved: "Picha ya kadi imehifadhiwa", failed: "Haikuweza kuunda picha", locked: "Inapatikana kuanzia mpango wa Rafiki wa Chai" },
+      my: { save: "သိမ်းရန်", share: "မျှဝေရန်", copied: "လင့်ခ်ကို ကူးယူပြီး", hint: "ကတ်ကို ပုံအဖြစ် သိမ်းရန် သိမ်းရန် ခလုတ်ကို နှိပ်ပါ", saved: "ကတ်ပုံကို သိမ်းပြီး", failed: "ပုံကို ဖန်တီး၍မရပါ", locked: "လက်ဖက်ရည်မိတ်ဆွေ အစီအစဉ်မှစ၍ ရနိုင်သည်" },
+      km: { save: "រក្សាទុក", share: "ចែករំលែក", copied: "បានចម្លងតំណ", hint: "ចុចប៊ូតុងរក្សាទុក ដើម្បីរក្សាទុកកាតជាគំនូររូបភាព", saved: "បានរក្សាទុករូបភាពកាត", failed: "មិនអាចបង្កើតរូបភាពបានទេ", locked: "អាចប្រើបានចាប់ពីគម្រោង មិត្តតែ" },
+      mn: { save: "Хадгалах", share: "Хуваалцах", copied: "Холбоосыг хуулсан", hint: "Картыг зураг болгон хадгалахын тулд Хадгалах товчийг дарна уу", saved: "Картын зургийг хадгаллаа", failed: "Зургийг үүсгэж чадсангүй", locked: "Цайны найз багцаас ашиглах боломжтой" },
+      ind: { save: "Simpan", share: "Bagikan", copied: "Tautan disalin", hint: "Ketuk tombol Simpan untuk menyimpan kartu sebagai gambar", saved: "Gambar kartu tersimpan", failed: "Tidak dapat membuat gambar", locked: "Tersedia mulai paket Teman Teh" },
+      tl: { save: "I-save", share: "Ibahagi", copied: "Nakopya ang link", hint: "I-tap ang button na I-save para i-save ang card bilang larawan", saved: "Na-save ang larawan ng card", failed: "Hindi magawa ang larawan", locked: "Available mula sa planong Tea Friend" },
+      pt: { save: "Salvar", share: "Compartilhar", copied: "Link copiado", hint: "Toque no botão Salvar para salvar o cartão como imagem", saved: "Imagem do cartão salva", failed: "Não foi possível criar a imagem", locked: "Disponível a partir do plano Amigo do Chá" },
+      he: { save: "שמירה", share: "שיתוף", copied: "הקישור הועתק", hint: "הקישו על כפתור השמירה כדי לשמור את הכרטיס כתמונה", saved: "תמונת הכרטיס נשמרה", failed: "לא ניתן ליצור את התמונה", locked: "זמין מתוכנית ידיד תה" },
+      de: { save: "Speichern", share: "Teilen", copied: "Link kopiert", hint: "Tippen Sie auf „Speichern“, um die Karte als Bild zu speichern", saved: "Kartenbild gespeichert", failed: "Das Bild konnte nicht erstellt werden", locked: "Ab dem Tea-Friend-Tarif verfügbar" },
+      sv: { save: "Spara", share: "Dela", copied: "Länken har kopierats", hint: "Tryck på knappen Spara för att spara kortet som en bild", saved: "Kortbilden har sparats", failed: "Det gick inte att skapa bilden", locked: "Tillgängligt från Tevän-planen" },
+      da: { save: "Gem", share: "Del", copied: "Link kopieret", hint: "Tryk på Gem-knappen for at gemme kortet som billede", saved: "Kortbilledet er gemt", failed: "Kunne ikke oprette billedet", locked: "Tilgængelig fra Teven-planen" },
+      nl: { save: "Opslaan", share: "Delen", copied: "Link gekopieerd", hint: "Tik op de knop Opslaan om de kaart als afbeelding op te slaan", saved: "Kaartafbeelding opgeslagen", failed: "Kan de afbeelding niet maken", locked: "Beschikbaar vanaf het Theevriend-abonnement" },
+      pl: { save: "Zapisz", share: "Udostępnij", copied: "Skopiowano link", hint: "Dotknij przycisku Zapisz, aby zapisać kartę jako obraz", saved: "Zapisano obraz karty", failed: "Nie udało się utworzyć obrazu", locked: "Dostępne od planu Przyjaciel Herbaty" },
+      fi: { save: "Tallenna", share: "Jaa", copied: "Linkki kopioitu", hint: "Napauta Tallenna-painiketta tallentaaksesi kortin kuvana", saved: "Kortin kuva tallennettu", failed: "Kuvaa ei voitu luoda", locked: "Käytettävissä Tea Friend -tilauksesta alkaen" }
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -9105,7 +9159,7 @@
      starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
   var BANNERS_KEY = "teafai.banners.v1";
   var BANNERS = null;
-  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità" };
+  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità", sw: "Tangazo", my: "ကြော်ငြာ", km: "ផ្សាយពាណិជ្ជកម្ម", mn: "Зар", tl: "Patastas", pt: "Anúncio", he: "מודעה", de: "Werbung", sv: "Annons", da: "Annonce", nl: "Advertentie", pl: "Reklama", fi: "Mainos" };
 
   var RECRUIT_TEXT = {
     ko: { title: "광고사 모집 중", sub: "이 자리에 광고를 게재할 수 있습니다", size: "배너 이미지 1200 × 628 px" },
@@ -9124,7 +9178,20 @@
     fr: { title: "Annonceurs recherchés", sub: "Votre publicité peut apparaître ici", size: "Image de la bannière 1200 × 628 px" },
     ms: { title: "Pengiklan Diperlukan", sub: "Iklan anda boleh dipaparkan di sini", size: "Imej banner 1200 × 628 px" },
     ru: { title: "Приглашаем рекламодателей", sub: "Ваша реклама может быть размещена здесь", size: "Изображение баннера 1200 × 628 px" },
-    it: { title: "Cercasi inserzionisti", sub: "La tua pubblicità può apparire qui", size: "Immagine banner 1200 × 628 px" }
+    it: { title: "Cercasi inserzionisti", sub: "La tua pubblicità può apparire qui", size: "Immagine banner 1200 × 628 px" },
+    sw: { title: "Watafutwa Watangazaji", sub: "Tangazo lako linaweza kuwekwa hapa", size: "Picha ya bango 1200 × 628 px" },
+    my: { title: "ကြော်ငြာရှင်များ ဖိတ်ခေါ်ပါသည်", sub: "သင့်ကြော်ငြာကို ဤနေရာတွင် ထည့်နိုင်သည်", size: "ဘန်နာပုံ 1200 × 628 px" },
+    km: { title: "កំពុងស្វែងរកអ្នកផ្សាយពាណិជ្ជកម្ម", sub: "ការផ្សាយពាណិជ្ជកម្មរបស់អ្នកអាចដាក់នៅទីនេះ", size: "រូបភាពបដា 1200 × 628 px" },
+    mn: { title: "Зар сурталчлагчдыг урьж байна", sub: "Таны зар энд байрлаж болно", size: "Баннер зураг 1200 × 628 px" },
+    tl: { title: "Naghahanap ng mga Advertiser", sub: "Maaaring ilagay dito ang iyong ad", size: "Larawan ng banner 1200 × 628 px" },
+    pt: { title: "Procuram-se anunciantes", sub: "Seu anúncio pode ser colocado aqui", size: "Imagem do banner 1200 × 628 px" },
+    he: { title: "מחפשים מפרסמים", sub: "המודעה שלכם יכולה להופיע כאן", size: "תמונת באנר 1200 × 628 פיקסלים" },
+    de: { title: "Werbetreibende gesucht", sub: "Ihre Anzeige kann hier platziert werden", size: "Bannerbild 1200 × 628 px" },
+    sv: { title: "Annonsörer sökes", sub: "Din annons kan placeras här", size: "Bannerbild 1200 × 628 px" },
+    da: { title: "Annoncører søges", sub: "Din annonce kan placeres her", size: "Bannerbillede 1200 × 628 px" },
+    nl: { title: "Adverteerders gezocht", sub: "Uw advertentie kan hier worden geplaatst", size: "Bannerafbeelding 1200 × 628 px" },
+    pl: { title: "Poszukiwani reklamodawcy", sub: "Twoja reklama może się tu znaleźć", size: "Obraz banera 1200 × 628 px" },
+    fi: { title: "Mainostajia haetaan", sub: "Mainoksesi voi olla tässä", size: "Bannerikuva 1200 × 628 px" }
   };
 
   function loadBanners() {

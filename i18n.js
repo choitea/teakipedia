@@ -27629,7 +27629,17 @@ window.TEAFaiI18N = (function () {
     if (lang === "ja") return y + "年" + m + "月" + day + "日 " + WEEK.ja[w];
     if (lang === "zh-CN" || lang === "zh-TW" || lang === "yue")
       return y + "年" + m + "月" + day + "日 " + WEEK[lang][w];
-    return y + "년 " + m + "월 " + day + "일 " + WEEK.ko[w];
+    if (lang === "ko") return y + "년 " + m + "월 " + day + "일 " + WEEK.ko[w];
+    /* 나머지 23개 언어는 해당 언어 로캘로 (그레고리력·서양 숫자 고정:
+       ar-SA 이슬람력·th-TH 불력 연도가 섞이지 않게) */
+    try {
+      return new Intl.DateTimeFormat(LOCALE[lang] || lang, {
+        weekday: "long", year: "numeric", month: "long", day: "numeric",
+        calendar: "gregory", numberingSystem: "latn"
+      }).format(d);
+    } catch (e) {
+      return y + "-" + pad2(m) + "-" + pad2(day);
+    }
   }
 
   function fmtDateTime(lang, ts) {
@@ -27734,6 +27744,51 @@ window.TEAFaiI18N = (function () {
     if (lang === "sw") {
       if (m && s) return m + " dk " + s + " sek";
       if (m) return m + " dk";
+      return s + " sek";
+    }
+    if (lang === "pt") {
+      if (m && s) return m + " min " + s + " s";
+      if (m) return m + " min";
+      return s + " s";
+    }
+    if (lang === "pl") {
+      if (m && s) return m + " min " + s + " s";
+      if (m) return m + " min";
+      return s + " s";
+    }
+    if (lang === "nl") {
+      if (m && s) return m + " min " + s + " sec";
+      if (m) return m + " min";
+      return s + " sec";
+    }
+    if (lang === "mn") {
+      if (m && s) return m + " мин " + s + " сек";
+      if (m) return m + " мин";
+      return s + " сек";
+    }
+    if (lang === "my") {
+      if (m && s) return m + " မိနစ် " + s + " စက္ကန့်";
+      if (m) return m + " မိနစ်";
+      return s + " စက္ကန့်";
+    }
+    if (lang === "km") {
+      if (m && s) return m + " នាទី " + s + " វិនាទី";
+      if (m) return m + " នាទី";
+      return s + " វិនាទី";
+    }
+    if (lang === "da") {
+      if (m && s) return m + " min " + s + " sek";
+      if (m) return m + " min";
+      return s + " sek";
+    }
+    if (lang === "fi") {
+      if (m && s) return m + " min " + s + " s";
+      if (m) return m + " min";
+      return s + " s";
+    }
+    if (lang === "sv") {
+      if (m && s) return m + " min " + s + " sek";
+      if (m) return m + " min";
       return s + " sek";
     }
     if (m && s) return m + "분 " + s + "초";
