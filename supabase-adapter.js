@@ -563,7 +563,7 @@ window.TeaFaiSupabase = (function () {
     if (REF_ICONS[v]) return { key: v };
     return { key: "unknown", host: v.replace(/[<>&"]/g, "").split(".")[0].slice(0, 12) };
   }
-  /* 유입 경로별 개수(오늘·누적) — 관리자 기기에서만, 방문 통계 바로 밑에 아이콘으로 표시 */
+  /* 유입 경로별 개수(오늘·누적) — 모든 방문자에게 공개, 방문 통계 바로 밑에 아이콘으로 표시 (2026-12-18 CHOI 지시) */
   function fillReferrerLine(rpc, selector, label, expectedTotal) {
     return request("POST", rpc, {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) return;
@@ -601,7 +601,7 @@ window.TeaFaiSupabase = (function () {
     }).catch(function () {});
   }
   function fillReferrerStats() {
-    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
+    if (!isConfigured()) return Promise.resolve();
     /* 누적 RPC가 아직 없으면(SQL 미실행) 누적 줄만 숨긴 채 오늘 줄은 그대로 표시.
        오늘 유입은 오늘 방문 합계(국가 표시 합계)와 1:1로 맞추기 위해
        방문 통계를 함께 읽어 기대 합계를 넘깁니다. */
