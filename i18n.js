@@ -10,7 +10,7 @@ window.TEAFaiI18N = (function () {
 
   var STORE_KEY = "teafai.lang.v1";
   /* 표시 순서: 한국어~일본어는 고정, 그 뒤는 차 DB·차 상식 언급 빈도 순(인구는 보조 기준) */
-  var LANGS = ["ko","en","zh-CN","zh-TW","ja","yue","hi","si","vi","th","my","km","ind","ms","tl","bn","ar","he","tur","mn","sw","fr","it","ru","es","pt","de","nl","pl","sv","da","fi"];
+  var LANGS = ["ko","en","zh-CN","zh-TW","ja","yue","hi","si","vi","th","my","km","ind","ms","tl","bn","ar","he","tur","mn","sw","fr","es","pt","ru","it","de","nl","pl","sv","da","fi"];
   /* 버튼에는 국기와 짧은 이름을 함께 보여 줍니다(헤더 폭이 좁아 6글자까지) */
   var LABEL = { ko: "한국어", en: "ENGLISH", "zh-CN": "简体中文", "zh-TW": "繁體中文", ja: "日本語", yue: "廣東話", hi: "हिन्दी", si: "සිංහල", th: "ไทย", vi: "Tiếng Việt", ar: "العربية", ind: "Bahasa Indonesia", de: "Deutsch", tur: "Türkçe", it: "Italiano", es: "Español", fr: "Français", ms: "Bahasa Melayu", ru: "Русский", pt: "Português", pl: "Polski", nl: "Nederlands", mn: "Монгол", my: "မြန်မာ", km: "ខ្មែរ", da: "Dansk", fi: "Suomi", sv: "Svenska", he: "עברית", tl: "Tagalog", sw: "Kiswahili", bn: "বাংলা" };
   var FULL_LABEL = {
