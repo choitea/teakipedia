@@ -6677,6 +6677,59 @@ h3 {
   font-weight: 700;
 }
 
+/* 언어 선택만 2열로 (2026-12-19 CHOI) — 화면 모드·글자 크기 목록은 1열 유지.
+   순서는 기존 표시 순서 그대로 왼쪽→오른쪽으로 흐릅니다. */
+#langPickerList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+}
+
+#langPickerList .lang-row {
+  gap: 9px;
+  padding: 15px 14px;
+  font-size: 15.5px;
+  line-height: 1.3;
+  min-width: 0;
+}
+
+#langPickerList .lang-row:nth-child(odd) {
+  border-right: 1px solid rgba(229, 221, 203, 0.6);
+}
+
+#langPickerList .lang-row > span:not(.lang-row-check) {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+#langPickerList .lang-row-check {
+  flex: none;
+}
+
+:root[data-theme="dark"] #langPickerList .lang-row:nth-child(odd) {
+  border-right-color: rgba(57, 68, 59, 0.7);
+}
+
+@media (max-width: 359px) {
+  #langPickerList .lang-row {
+    gap: 7px;
+    padding: 14px 10px;
+    font-size: 14.5px;
+  }
+
+  #langPickerList .lang-row .lang-flag {
+    width: 21px;
+    height: 15px;
+  }
+}
+
+@media (min-width: 900px) {
+  #langPickerList .lang-row {
+    padding: 16px 20px;
+    font-size: 16.5px;
+  }
+}
+
 @media (max-width: 899px) {
   /* 헤더 한 줄: 브랜드 왼쪽, 언어 버튼 오른쪽 */
   .app-header {
