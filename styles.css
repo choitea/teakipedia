@@ -8854,3 +8854,19 @@ img[data-save-photo] {
     right: 12px;
   }
 }
+
+/* 태블릿 사진 경계선 수정 (2026-12-20 CHOI): 흰 그라데이션 마스크로
+   동그라미 밖을 덮는 방식은 태블릿처럼 표시 크기가 소수 픽셀로 떨어질 때
+   사각형 가장자리에 사진이 1px 선으로 새고, 줌인 때 흰 마스크 덩어리가
+   보일 수 있습니다. 사진 컨테이너 자체를 원형으로 잘라 동그라미 밖은
+   어떤 크기에서도 보이지 않게 하고, 마스크는 테두리만 남깁니다. */
+.detail-circle,
+.tea-photo.save-ready .detail-circle {
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  clip-path: circle(50% at 50% 50%);
+}
+.detail-photo-mask,
+.tea-photo.save-ready .detail-photo-mask {
+  background: transparent;
+}
