@@ -3681,6 +3681,7 @@
     });
   }
   window.addEventListener("popstate", function (e) {
+    if (window.__teafaiExiting) return;
     var st = e.state || {};
     if (st.teafaiTeaBack) {
       var back = st.teafaiTeaBack;
@@ -3703,7 +3704,9 @@
      바로 나가지 않고 "티키피디아에서 나가시겠습니까?" 대화창을 띄웁니다.
      가드 히스토리를 하나 쌓아 두고, 그 가드가 빠지는 순간(앱을 떠나려는
      뒤로 가기)에 대화창을 보여 줍니다. 취소하면 가드를 다시 쌓고,
-     나가기를 누르면 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다. */
+     나가기를 누르면 히스토리를 한 칸씩 되짚어 앱을 나갑니다.
+     (history.go(-2)는 남은 기록이 모자라면 아무 일도 하지 않고,
+      기록이 많으면 앱 안쪽에 떨어져 나가기가 안 되는 문제가 있었습니다) */
   function exitText(kind) {
     var map = {
       ko: { ask: "티키피디아에서 나가시겠습니까?", leave: "나가기", cancel: "취소" },
@@ -3743,6 +3746,23 @@
     return m[kind] || map.en[kind] || "";
   }
   var exitDialogOpen = false;
+  var exitConfirmed = false;
+  var exitStepTimer = null;
+  var exitSteps = 0;
+  /* 나가기 확정 후에는 popstate가 올 때마다 한 칸씩 더 뒤로 갑니다.
+     앱 첫 진입 기록을 넘어서면 앱을 떠나고, 더 갈 기록이 없으면
+     popstate가 오지 않으므로 잠시 뒤 창 닫기를 시도합니다. */
+  function exitStep() {
+    if (!exitConfirmed || exitSteps > 100) return;
+    exitSteps++;
+    if (exitStepTimer) clearTimeout(exitStepTimer);
+    exitStepTimer = setTimeout(function () {
+      try { window.close(); } catch (e) {}
+      exitConfirmed = false;
+      window.__teafaiExiting = false;
+    }, 600);
+    try { history.back(); } catch (e) {}
+  }
   function pushExitGuard() {
     try { history.pushState({ teafaiExitGuard: true }, ""); } catch (e) {}
   }
@@ -3774,9 +3794,10 @@
       });
       modal.querySelector("#exitLeave").addEventListener("click", function () {
         closeExitDialog();
-        /* 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다 */
-        history.go(-2);
-        setTimeout(function () { try { window.close(); } catch (e) {} }, 300);
+        exitConfirmed = true;
+        window.__teafaiExiting = true;
+        exitSteps = 0;
+        exitStep();
       });
     }
     modal.querySelector("#exitTitle").textContent = exitText("ask");
@@ -3788,6 +3809,7 @@
   }
   pushExitGuard();
   window.addEventListener("popstate", function (e) {
+    if (exitConfirmed) { exitStep(); return; }
     var st = e.state || {};
     if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
     if (location.hash) return;
