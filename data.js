@@ -4,12 +4,12 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 554종을 31개 언어로 수록
+   · 계열 9종 · 품종 554종을 32개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
 
-  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "si", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "it", "vi", "th", "ms", "pt", "pl", "nl", "mn", "my", "km", "da", "fi", "sv", "he", "tl", "sw"];
+  var LANGS = ["ko", "en", "zh-CN", "zh-TW", "ja", "yue", "si", "hi", "es", "ar", "fr", "ru", "ind", "de", "tur", "it", "vi", "th", "ms", "pt", "pl", "nl", "mn", "my", "km", "da", "fi", "sv", "he", "tl", "sw", "bn"];
 
   /* 광동어(yue)는 아직 차별 문구를 따로 쓰지 않았습니다. 번체 중국어 문구를 그대로 쓰고,
      없는 항목은 영어까지 내려갑니다(화면이 비지 않게). */
@@ -44,7 +44,8 @@ window.TEAFaiData = (function () {
     sv: ["sv", "en"],
     he: ["he", "en"],
     tl: ["tl", "en"],
-    sw: ["sw", "en"]
+    sw: ["sw", "en"],
+    bn: ["bn", "en"]
   };
 
   /* 계열 이름은 일본어를 따로 적어 둡니다(차별 설명은 영어로 내려갑니다) */
@@ -57620,7 +57621,7 @@ window.TEAFaiData = (function () {
     var langName = function (key) {
       return raw && raw[key] && raw[key].name ? raw[key].name : "";
     };
-    var byLang = { "lk": "si", "in": "hi", "th": "th", "vn": "vi", "eg": "ar", "sd": "ar", "ma": "ar", "tr": "tur", "ar": "es", "pe": "es", "fr": "fr", "my": "ms", "mx": "es", "idn": "ms", "cl": "es", "it": "it" };
+    var byLang = { "bd": "bn", "lk": "si", "in": "hi", "th": "th", "vn": "vi", "eg": "ar", "sd": "ar", "ma": "ar", "tr": "tur", "ar": "es", "pe": "es", "fr": "fr", "my": "ms", "mx": "es", "idn": "ms", "cl": "es", "it": "it" };
     if (byLang[code]) {
       var ln = langName(byLang[code]);
       if (ln) return ln;
