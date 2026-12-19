@@ -1,6 +1,6 @@
 /* ============================================================
    티키피디아(Teakipedia) — 화면 로직
-   · 오늘의 차 / 우림 타이머 / 차 백과 / 시음 노트
+   · 우림 타이머 / 차 백과 / 시음 노트
    ============================================================ */
 (function () {
   "use strict";
@@ -944,21 +944,6 @@
     "black-darjeeling-first", "black-assam", "blend-earlgrey",
     "dark-shou", "herb-rooibos"
   ];
-  var COLLECTIONS = [
-    { id: "starter", key: "begin.col.starter", ids: STARTER_IDS },
-    { id: "season", season: true },
-    { id: "morning", key: "begin.col.morning", trait: "t-morning" },
-    { id: "evening", key: "begin.col.evening", trait: "t-night", anyTrait: ["c-none", "c-low"] },
-    { id: "nocaf", key: "begin.col.nocaf", trait: "c-none" },
-    { id: "floral", key: "begin.col.floral", trait: "a-floral" },
-    { id: "meal", key: "begin.col.meal", trait: "p-meal" },
-    { id: "grain", key: "begin.col.grain", trait: "k-grain" },
-    { id: "milk", key: "begin.col.milk", trait: "s-milk" },
-    { id: "fruit", key: "begin.col.fruit", trait: "a-fruit" },
-    { id: "iced", key: "begin.col.iced", trait: "s-iced" }
-  ];
-  var beginnerState = { col: "starter" };
-
   function miniCardHtml(tea) {
     var src = tea.photo ? photoSrc(tea.photo) : "";
     return (
@@ -976,74 +961,6 @@
       btn.addEventListener("click", function () {
         openTeaInGuide(btn.getAttribute("data-minitea"));
       });
-    });
-  }
-
-  /* 계절 추천 — 한국 기준 계절에 어울리는 향미 태그로 고릅니다 */
-  function seasonInfo() {
-    var m = new Date().getMonth() + 1;
-    if (m >= 3 && m <= 5) return { key: "begin.col.seasonSpring", traits: ["a-floral", "a-grass"], groups: ["green", "white", "yellow"] };
-    if (m >= 6 && m <= 8) return { key: "begin.col.seasonSummer", traits: ["s-iced"], groups: null };
-    if (m >= 9 && m <= 11) return { key: "begin.col.seasonAutumn", traits: ["a-roast", "a-fruit"], groups: ["oolong", "black"] };
-    return { key: "begin.col.seasonWinter", traits: ["m-cozy"], groups: null };
-  }
-  function seasonTeas() {
-    var info = seasonInfo();
-    var list = D.teas.filter(function (tea) {
-      var hit = info.traits.some(function (tag) { return hasTrait(tea.id, tag); });
-      if (!hit) return false;
-      if (info.groups && info.groups.indexOf(tea.group) < 0) return false;
-      return true;
-    });
-    list.sort(function (a, b) {
-      return popularRank(POPULAR_TEA_RANK, a.id) - popularRank(POPULAR_TEA_RANK, b.id);
-    });
-    return list.slice(0, 12);
-  }
-
-  /* 오늘의 차 — 날짜 시드로 매일 같은 차, "다른 차 보기"로 랜덤 교체 */
-  var todayOverrideId = null;
-  function todayTea() {
-    if (todayOverrideId) {
-      var picked = D.byId(todayOverrideId);
-      if (picked) return picked;
-    }
-    var d = new Date();
-    var seed = d.getFullYear() * 372 + (d.getMonth() + 1) * 31 + d.getDate();
-    var x = seed;
-    x = (x * 1103515245 + 12345) % 2147483648;
-    x = (x * 1103515245 + 12345) % 2147483648;
-    return D.teas[x % D.teas.length];
-  }
-  function todayCardHtml() {
-    var tea = todayTea();
-    if (!tea) return "";
-    var src = tea.photo ? photoSrc(tea.photo) : "";
-    return (
-      '<div class="today-card">' +
-      '<button type="button" class="today-main" data-today-open="' + esc(tea.id) + '">' +
-      (src ? '<span class="photo-circle today-circle"><img data-save-photo="' + esc(tea.id) + '" src="' + esc(src) + '" alt="" loading="lazy"' + photoStyle(tea.photo) + '></span>' : "") +
-      '<span class="today-text"><small>' + esc(t("today.title")) + "</small><b>" +
-      esc(tea.name) + "</b><span>" + esc(tea.oneLine || "") + "</span></span></button>" +
-      '<button type="button" class="btn btn-outline today-another" data-today-random>' +
-      esc(t("today.another")) + "</button></div>"
-    );
-  }
-  function bindTodayCard(box) {
-    var open = $("[data-today-open]", box);
-    if (open) open.addEventListener("click", function () {
-      openTeaInGuide(open.getAttribute("data-today-open"));
-    });
-    var rnd = $("[data-today-random]", box);
-    if (rnd) rnd.addEventListener("click", function () {
-      var cur = todayTea();
-      var next = cur;
-      var guard = 0;
-      while (next && cur && next.id === cur.id && guard++ < 20) {
-        next = D.teas[Math.floor(Math.random() * D.teas.length)];
-      }
-      if (next) todayOverrideId = next.id;
-      renderBeginner();
     });
   }
 
@@ -1161,27 +1078,6 @@
     }
   }
 
-  function collectionTeas(col) {
-    var list;
-    if (col.season) return seasonTeas();
-    if (col.ids) {
-      list = col.ids
-        .map(function (id) { return D.byId(id); })
-        .filter(function (x) { return !!x; });
-    } else {
-      list = D.teas.filter(function (tea) {
-        if (!hasTrait(tea.id, col.trait)) return false;
-        if (!col.anyTrait) return true;
-        return col.anyTrait.some(function (tag) { return hasTrait(tea.id, tag); });
-      });
-      /* 태그에 맞는 차 중 널리 알려진 차부터 보여 줍니다 */
-      list.sort(function (a, b) {
-        return popularRank(POPULAR_TEA_RANK, a.id) - popularRank(POPULAR_TEA_RANK, b.id);
-      });
-    }
-    return list.slice(0, 12);
-  }
-
   /* 정렬 — 인기순은 널리 알려진 차부터 (목록 안에서는 가나다순 유지) */
   var SORT_KEY = "teafai.sort.v1";
   var POPULAR_TEA_IDS = [
@@ -1239,88 +1135,6 @@
         '<option value="popular">' + esc(t("sort.popular")) + "</option>";
       sel.value = pair[1];
     });
-  }
-
-  /* 차 백과 첫머리 — 처음이라면: 퀴즈 진입 + 상황별 큐레이션 */
-  function renderBeginner() {
-    var box = $("#beginnerBox");
-    if (!box) return;
-    /* 스마트렌즈에서 바로 연 차는 추천 영역 없이 그 차부터 보여 줍니다 */
-    if (guideState.focus) { box.hidden = true; box.innerHTML = ""; return; }
-    var show =
-      guideState.tab === "leaf" && !guideState.q.trim() && guideState.filter === "all" && !guideState.mark;
-    if (!show) {
-      /* 퀴즈 버튼 줄은 전체 카테고리에서만 보이게 (2026-12-16 CHOI) */
-      if (guideState.filter !== "all") { box.hidden = true; box.innerHTML = ""; return; }
-      /* 전체에서 검색·보유 필터 중에도 퀴즈 버튼만은 보이게 */
-      box.hidden = false;
-      box.innerHTML =
-        '<div class="begin-duo">' +
-        '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
-        esc(t("begin.quizCta")) +
-        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-        '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
-        esc(t("begin.examCta")) +
-        '</b></span><span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-        "</div>";
-      var qSolo = $("#beginQuiz", box);
-      if (qSolo) qSolo.addEventListener("click", openQuiz);
-      var qeSolo = $("#beginExam", box);
-      if (qeSolo) qeSolo.addEventListener("click", openExam);
-      return;
-    }
-    box.hidden = false;
-    var col =
-      COLLECTIONS.filter(function (c) { return c.id === beginnerState.col; })[0] ||
-      COLLECTIONS[0];
-    var teas = collectionTeas(col);
-    var html =
-      todayCardHtml() +
-      '<div class="begin-heads"><div class="begin-head"><h2>' +
-      esc(t("begin.title")) +
-      "</h2><p>" +
-      esc(t("begin.sub")) +
-      '</p></div><div class="begin-head"><h2>' +
-      esc(t("begin.examTitle")) +
-      "</h2><p>" +
-      esc(t("begin.examSub")) +
-      "</p></div></div>" +
-      '<div class="begin-duo">' +
-      '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
-      esc(t("begin.quizCta")) +
-      "</b></span>" +
-      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-      '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
-      esc(t("begin.examCta")) +
-      "</b></span>" +
-      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-      "</div>" +
-      '<div class="chip-row wrap begin-chips">';
-    COLLECTIONS.forEach(function (c) {
-      html +=
-        '<button type="button" class="chip small" data-col="' +
-        c.id +
-        '" aria-pressed="' +
-        String(c.id === col.id) +
-        '">' +
-        esc(c.season ? t(seasonInfo().key) : t(c.key)) +
-        "</button>";
-    });
-    html +=
-      '</div><div class="mini-strip">' + teas.map(miniCardHtml).join("") + "</div>";
-    box.innerHTML = html;
-    bindTodayCard(box);
-    var q = $("#beginQuiz", box);
-    if (q) q.addEventListener("click", openQuiz);
-    var qe = $("#beginExam", box);
-    if (qe) qe.addEventListener("click", openExam);
-    $$("[data-col]", box).forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        beginnerState.col = btn.getAttribute("data-col");
-        renderBeginner();
-      });
-    });
-    bindMiniCards(box);
   }
 
   /* 시음 노트 기반 추천 — 좋아한 차의 향미 태그·계열로 다음 차를 고릅니다 */
@@ -5066,7 +4880,6 @@
   function renderTeaList() {
     var list = $("#teaList");
     if (!list) return;
-    renderBeginner();
     var q = guideState.q.trim().toLowerCase();
     /* 중국 지명은 한자음, 대만 일반 지명은 원래 발음, 대만 고유 산지는 한자명으로 표기하되 반대 표기로 검색해도 찾도록 바꿔 줍니다 */
     [["쓰촨", "사천"], ["푸젠", "복건"], ["윈난", "운남"], ["광둥", "광동"], ["광시", "광서"],
@@ -8749,7 +8562,7 @@
     return "";
   }
 
-  /* 취향 태그가 겹치는 수 — 퀴즈 결과가 있으면 그 차, 없으면 오늘의 차 기준 */
+  /* 취향 태그가 겹치는 수 — 퀴즈 결과가 있으면 그 차 기준 */
   function tasteMatch(shop) {
     var mine = traitList(referenceTeaId());
     var n = 0;
