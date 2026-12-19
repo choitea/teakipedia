@@ -104,9 +104,9 @@
     tl: "reading_tl.js",
     sw: "reading_sw.js",
     ja: "reading_ja.js",
-    my: ["reading_my.js", "reading_my2.js"],
+    my: ["reading_my.js", "reading_my2.js", "reading_my3.js"],
     km: ["reading_km.js", "reading_km2.js"],
-    mn: "reading_mn.js",
+    mn: ["reading_mn.js", "reading_mn2.js"],
     "zh-TW": "reading_zh-tw.js",
     yue: "reading_yue.js"
   };
