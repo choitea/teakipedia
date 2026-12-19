@@ -1,4 +1,4 @@
-/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 260개 용어, 31개 언어 (광동어는 번체 표기를 따릅니다) */
+/* 차 용어사전 — 제법·찻잎·다법·다구·맛·보관 260개 용어, 32개 언어 (광동어는 번체 표기를 따릅니다) */
 window.TEAFaiGlossary = {
  "cats": [
   "make",
@@ -44,7 +44,8 @@ window.TEAFaiGlossary = {
     "fi": "Entsyymien pysäytys (kill-green)",
     "sv": "Avdödning av grönskan (kill-green)",
     "yue": "殺青",
-    "si": "හරිතය නැවැත්වීම"
+    "si": "හරිතය නැවැත්වීම",
+    "bn": "কিল-গ্রিন (সবুজ থামানো)"
    },
    "def": {
     "ko": "찻잎 속 효소를 열로 멈춰 산화를 막는 공정. 녹차는 증기로 찌거나 솥에서 덖어 살청하며, 이 단계가 차의 색과 향의 방향을 정합니다.",
@@ -77,7 +78,8 @@ window.TEAFaiGlossary = {
     "fi": "Tuoreiden lehtien kuumentaminen hapettumista edistävien entsyymien pysäyttämiseksi. Vihreä tee höyrytetään tai paahdetaan pannulla tässä vaiheessa, mikä määrää sen värin ja aromin suunnan.",
     "sv": "Upphettning av färska blad för att stoppa de enzymer som driver oxidationen. Grönt te ångas eller rostas i panna i detta steg, vilket avgör färgens och aromens riktning.",
     "yue": "以高溫加熱鮮葉，停止促使氧化嘅酵素作用。綠茶喺此步驟以蒸氣蒸或以鍋炒殺青，決定咗茶嘅顏色同香氣方向。",
-    "si": "ඔක්සිකරණය ඇති කරන එන්සයිම නැවැත්වීමට නැවුම් කොළ රත් කිරීමයි. හරිත තේ මෙම පියවරේදී වාෂ්පයෙන් හෝ තාච්චියේ බැදීමෙන් සකසන අතර, එමගින් එහි වර්ණය හා සුවඳ යන දිශාව තීරණය වේ."
+    "si": "ඔක්සිකරණය ඇති කරන එන්සයිම නැවැත්වීමට නැවුම් කොළ රත් කිරීමයි. හරිත තේ මෙම පියවරේදී වාෂ්පයෙන් හෝ තාච්චියේ බැදීමෙන් සකසන අතර, එමගින් එහි වර්ණය හා සුවඳ යන දිශාව තීරණය වේ.",
+    "bn": "তাজা পাতা গরম করে জারণ ঘটানো এনজাইমগুলোর কাজ থামিয়ে দেওয়া। এই ধাপে সবুজ চা ভাপে সেদ্ধ করা হয় বা কড়াইতে ভাজা হয়, যা এর রঙ ও সুগন্ধের দিক নির্ধারণ করে।"
    }
   },
   {
@@ -115,7 +117,8 @@ window.TEAFaiGlossary = {
     "fi": "Rullaus",
     "sv": "Rullning",
     "yue": "揉捻",
-    "si": "රෝල් කිරීම"
+    "si": "රෝල් කිරීම",
+    "bn": "রোলিং (মোচড়ানো)"
    },
    "def": {
     "ko": "잎을 비벼 말아 세포를 깨뜨리고 즙이 표면에 배어 나오게 하는 공정. 우롱의 구슬 모양과 홍차의 진한 맛이 여기서 옵니다.",
@@ -148,7 +151,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien kiertäminen ja rullaaminen niiden solujen rikkomiseksi ja nesteiden tuomiseksi pintaan. Se antaa oolongille sen rakeet ja mustalle teelle suuren osan sen voimakkuudesta.",
     "sv": "Att vrida och rulla bladen för att bryta deras celler och föra saften till ytan. Det ger oolong dess kulor och svart te mycket av dess styrka.",
     "yue": "將茶葉揉捻成形，使葉細胞破裂、茶汁附住喺表面。烏龍茶嘅粒狀外形同紅茶嘅濃厚味道都嚟自呢個步驟。",
-    "si": "කොළවල සෛල බිඳ යුෂ මතුපිටට ගෙන ඒමට කොළ ඇඹරීම හා රෝල් කිරීමයි. එය ඌලොං තේට කුඩා බෝල හැඩය ද කළු තේට බොහෝ ශක්තිය ද ලබා දෙයි."
+    "si": "කොළවල සෛල බිඳ යුෂ මතුපිටට ගෙන ඒමට කොළ ඇඹරීම හා රෝල් කිරීමයි. එය ඌලොං තේට කුඩා බෝල හැඩය ද කළු තේට බොහෝ ශක්තිය ද ලබා දෙයි.",
+    "bn": "পাতা মোচড়িয়ে ও গড়িয়ে তাদের কোষ ভেঙে রস পৃষ্ঠে আনা। এতে উলং চা দানার আকার পায় এবং কালো চা তার অনেকটা শক্তি পায়।"
    }
   },
   {
@@ -186,7 +190,8 @@ window.TEAFaiGlossary = {
     "fi": "Nuuduttaminen",
     "sv": "Vissnande",
     "yue": "萎凋",
-    "si": "මැලවීමට තැබීම"
+    "si": "මැලවීමට තැබීම",
+    "bn": "উইদারিং (শুকিয়ে নরম করা)"
    },
    "def": {
     "ko": "딴 잎을 펼쳐 수분을 날려 부드럽게 시들게 하는 공정. 향 성분이 만들어지기 시작하는 첫 단계입니다.",
@@ -219,7 +224,8 @@ window.TEAFaiGlossary = {
     "fi": "Poimittujen lehtien levittäminen, jotta ne menettävät kosteutta ja pehmenevät. Se on valmistuksen ensimmäinen vaihe, jossa aromiyhdisteet alkavat muodostua.",
     "sv": "Att breda ut plockade blad så att de förlorar fukt och mjuknar. Det är tillverkningens första steg, då aromämnen börjar bildas.",
     "yue": "將採下嘅茶葉攤放，使其失水、變軟。呢係製茶嘅第一步，香氣成分都從呢陣開始形成。",
-    "si": "කඩාගත් කොළ තෙතමනය අඩු වී මෘදු වන සේ විහිදුවා තැබීමයි. එය තේ සෑදීමේ පළමු පියවර වන අතර සුවඳ සංයෝග සෑදීමට පටන් ගන්නේ එවිටය."
+    "si": "කඩාගත් කොළ තෙතමනය අඩු වී මෘදු වන සේ විහිදුවා තැබීමයි. එය තේ සෑදීමේ පළමු පියවර වන අතර සුවඳ සංයෝග සෑදීමට පටන් ගන්නේ එවිටය.",
+    "bn": "তোলা পাতা ছড়িয়ে রেখে আর্দ্রতা কমিয়ে নরম করা। এটি প্রস্তুতির প্রথম ধাপ, যখন সুগন্ধি যৌগ তৈরি হতে শুরু করে।"
    }
   },
   {
@@ -257,7 +263,8 @@ window.TEAFaiGlossary = {
     "fi": "Auringossa nuuduttaminen",
     "sv": "Solvissnande",
     "yue": "曬青",
-    "si": "අව්වේ මැලවීම"
+    "si": "අව්වේ මැලවීම",
+    "bn": "রোদে উইদারিং"
    },
    "def": {
     "ko": "보이차에서 잎을 햇볕에 말려 시들게 하는 위조. 효소를 완전히 멈추지 않아 뒤의 후발효가 이어질 여지를 남깁니다.",
@@ -290,7 +297,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erh-lehtien nuuduttaminen auringossa. Entsyymejä ei pysäytetä kokonaan, mikä jättää tilaa myöhemmälle jälkikäymiselle.",
     "sv": "Att vissna pu-erh-blad i solen. Enzymerna stoppas inte helt, vilket lämnar utrymme för efterjäsning senare.",
     "yue": "將普洱茶嘅茶葉放喺陽光下萎凋。酵素作用冇被完全停止，為日後嘅後發酵留下空間。",
-    "si": "පූ-අර් කොළ අව්වේ මැලවීමට තැබීමයි. එන්සයිම සම්පූර්ණයෙන් නතර නොවන බැවින් පසුව පැසවීමට ඉඩ ඉතිරි වේ."
+    "si": "පූ-අර් කොළ අව්වේ මැලවීමට තැබීමයි. එන්සයිම සම්පූර්ණයෙන් නතර නොවන බැවින් පසුව පැසවීමට ඉඩ ඉතිරි වේ.",
+    "bn": "পু-এর চায়ের পাতা রোদে শুকিয়ে নরম করা। এনজাইম পুরোপুরি থামানো হয় না, ফলে পরে পোস্ট-ফারমেন্টেশনের সুযোগ থাকে।"
    }
   },
   {
@@ -328,7 +336,8 @@ window.TEAFaiGlossary = {
     "fi": "Zuoqing (ruhjeuttaminen)",
     "sv": "Zuoqing (krossning av kanterna)",
     "yue": "做青",
-    "si": "සුවෝචිං (තැළීම)"
+    "si": "සුවෝචිං (තැළීම)",
+    "bn": "জুওছিং (থেঁতলানো)"
    },
    "def": {
     "ko": "우롱차에서 잎을 흔들고 뒤집어 가장자리만 부분 산화시키는 공정. 꽃향과 단맛의 균형이 여기서 생깁니다.",
@@ -361,7 +370,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolongin valmistuksessa lehtien ravistelu ja kääntely niin, että vain niiden reunat ruhjoutuvat ja hapettuvat. Kukkaisaromin ja makeuden tasapaino syntyy tässä.",
     "sv": "Vid oolongtillverkning skakas och vänds bladen så att bara kanterna krossas och oxiderar. Balansen mellan blomarom och sötma föds här.",
     "yue": "烏龍茶製程中搖動、翻動茶葉，只讓葉緣碰撞受傷並氧化。花香同甜味嘅平衡就誕生於此。",
-    "si": "ඌලොං තේ සෑදීමේදී කොළවල දාර පමණක් තැළී ඔක්සිකරණය වන සේ කොළ සොලවා හැරවීමයි. මල් සුවඳ හා පැණි රසය අතර සමතුලිතතාව උපදින්නේ මෙතැනිනි."
+    "si": "ඌලොං තේ සෑදීමේදී කොළවල දාර පමණක් තැළී ඔක්සිකරණය වන සේ කොළ සොලවා හැරවීමයි. මල් සුවඳ හා පැණි රසය අතර සමතුලිතතාව උපදින්නේ මෙතැනිනි.",
+    "bn": "উলং চা তৈরিতে পাতা ঝাঁকিয়ে ও উল্টিয়ে শুধু কিনারা থেঁতলিয়ে জারিত করা। ফুলের সুগন্ধ ও মিষ্টত্বের ভারসাম্য এখানেই জন্ম নেয়।"
    }
   },
   {
@@ -399,7 +409,8 @@ window.TEAFaiGlossary = {
     "fi": "Langqing (lehtien ravistelu)",
     "sv": "Langqing (bladskakning)",
     "yue": "浪菁",
-    "si": "ලාංචිං (කොළ සෙලවීම)"
+    "si": "ලාංචිං (කොළ සෙලවීම)",
+    "bn": "লাংছিং (পাতা ঝাঁকানো)"
    },
    "def": {
     "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일. 주청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
@@ -432,7 +443,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien ravistelu taiwanilaisessa oolongin valmistuksessa hapettumisen edistämiseksi. Osa zuoqingia; lehtien reunat alkavat muuttua punertaviksi.",
     "sv": "Att skaka bladen vid taiwanesisk oolongtillverkning för att främja oxidationen. En del av zuoqing; bladkanterna börjar bli rödaktiga.",
     "yue": "台灣烏龍茶製程中搖動茶葉以促進氧化嘅工序，屬於做青嘅一部分；此時葉緣開始泛紅。",
-    "si": "ඔක්සිකරණය දිරිමත් කිරීමට තායිවාන ඌලොං තේ සෑදීමේදී කොළ සෙලවීමයි. එය සුවෝචිං ක්‍රියාවලියේ කොටසක් වන අතර කොළ දාර රතු පැහැයට හැරීමට පටන් ගනී."
+    "si": "ඔක්සිකරණය දිරිමත් කිරීමට තායිවාන ඌලොං තේ සෑදීමේදී කොළ සෙලවීමයි. එය සුවෝචිං ක්‍රියාවලියේ කොටසක් වන අතර කොළ දාර රතු පැහැයට හැරීමට පටන් ගනී.",
+    "bn": "তাইওয়ানি উলং চা তৈরিতে জারণকে উৎসাহিত করতে পাতা ঝাঁকানো। এটি জুওছিংয়ের অংশ; পাতার কিনারা লালচে হতে শুরু করে।"
    }
   },
   {
@@ -470,7 +482,8 @@ window.TEAFaiGlossary = {
     "fi": "Menhuang (suljettu kellastuttaminen)",
     "sv": "Menhuang (innesluten gulning)",
     "yue": "悶黃",
-    "si": "මෙන්හුවාං (වසා කහ කිරීම)"
+    "si": "මෙන්හුවාං (වසා කහ කිරීම)",
+    "bn": "মেনহুয়াং (মোড়ানো হলুদকরণ)"
    },
    "def": {
     "ko": "황차의 핵심 공정. 살청한 잎을 종이나 천에 싸서 따뜻하게 두어 노랗게 변하게 하며, 부드럽고 순한 단맛을 만듭니다.",
@@ -503,7 +516,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltaisen teen määrittävä vaihe. Entsyymipysäytetyt lehdet kääritään lämpiminä paperiin tai kankaaseen kellastumaan hitaasti, mikä antaa pehmeän, lempeän makeuden.",
     "sv": "Det avgörande steget för gult te. Blad vars enzymer avdödats lindas varma i papper eller tyg för att långsamt gulna, vilket ger en mjuk, mild sötma.",
     "yue": "黃茶嘅關鍵工序。將殺青後嘅茶葉趁熱用紙或布包覆，使其緩慢轉黃，形成柔和甘醇嘅甜味。",
-    "si": "කහ තේ නිර්වචනය කරන පියවරයි. හරිතය නැවැත්වූ කොළ කඩදාසි හෝ රෙදිවල උණුසුම්ව ඔතා සෙමින් කහ වීමට තබන අතර එමගින් මෘදු, සන්සුන් පැණි රසයක් ලැබේ."
+    "si": "කහ තේ නිර්වචනය කරන පියවරයි. හරිතය නැවැත්වූ කොළ කඩදාසි හෝ රෙදිවල උණුසුම්ව ඔතා සෙමින් කහ වීමට තබන අතර එමගින් මෘදු, සන්සුන් පැණි රසයක් ලැබේ.",
+    "bn": "হলুদ চায়ের বৈশিষ্ট্যপূর্ণ ধাপ। কিল-গ্রিন করা পাতা কাগজ বা কাপড়ে গরম অবস্থায় মুড়িয়ে ধীরে ধীরে হলুদ করা হয়, ফলে নরম ও মোলায়েম মিষ্টত্ব আসে।"
    }
   },
   {
@@ -541,7 +555,8 @@ window.TEAFaiGlossary = {
     "fi": "Wodui (märkäkasautus)",
     "sv": "Wodui (våtstapling)",
     "yue": "渥堆",
-    "si": "වෝඩුයි (තෙත් ගොඩගැසීම)"
+    "si": "වෝඩුයි (තෙත් ගොඩගැසීම)",
+    "bn": "ওদুই (ভেজা স্তূপকরণ)"
    },
    "def": {
     "ko": "숙차(익힌 보이차)를 빨리 익히는 공정. 모차를 쌓아 물을 뿌리고 덮어 두어 미생물 발효를 촉진합니다.",
@@ -574,7 +589,8 @@ window.TEAFaiGlossary = {
     "fi": "Kypsän pu-erhin taustalla oleva nopean ikäännyttämisen menetelmä. Maocha kasataan, sitä kastellaan vedellä ja peitetään, jotta mikrobit käyvät sen nopeasti.",
     "sv": "Den snabba lagringsprocess som ligger bakom mogen pu-erh. Maocha staplas, stänks med vatten och täcks så att mikrober jäser den snabbt.",
     "yue": "讓熟普洱茶快速陳化嘅工序。將毛茶堆積、灑水並覆蓋，使微生物迅速發酵。",
-    "si": "ඉදුණු පූ-අර් තේ පිටුපස ඇති වේගවත් වයස්ගත කිරීමේ ක්‍රියාවලියයි. මාවෝචා ගොඩගසා වතුර ඉස වසා තබන අතර ක්ෂුද්‍ර ජීවීන් එය වේගයෙන් පැසවයි."
+    "si": "ඉදුණු පූ-අර් තේ පිටුපස ඇති වේගවත් වයස්ගත කිරීමේ ක්‍රියාවලියයි. මාවෝචා ගොඩගසා වතුර ඉස වසා තබන අතර ක්ෂුද්‍ර ජීවීන් එය වේගයෙන් පැසවයි.",
+    "bn": "পাকা পু-এর চায়ের পেছনের দ্রুত বার্ধক্য প্রক্রিয়া। মাওচা স্তূপ করে পানি ছিটিয়ে ঢেকে রাখা হয়, যাতে অণুজীব দ্রুত গাঁজন ঘটায়।"
    }
   },
   {
@@ -612,7 +628,8 @@ window.TEAFaiGlossary = {
     "fi": "Käyminen",
     "sv": "Jäsning",
     "yue": "發酵",
-    "si": "පැසවීම"
+    "si": "පැසවීම",
+    "bn": "গাঁজন (ফারমেন্টেশন)"
    },
    "def": {
     "ko": "미생물이 물질을 바꾸는 과정. 차에서는 후발효를 가리킬 때가 많고, 홍차의 '발효'는 사실 산화를 관습적으로 부르는 말인 경우가 많습니다.",
@@ -645,7 +662,8 @@ window.TEAFaiGlossary = {
     "fi": "Mikrobien aiheuttama muutos. Teessä se tarkoittaa yleensä jälkikäymistä; mustan teen käyminen on tarkkaan ottaen hapettumista vakiintuneen kielenkäytön mukaan.",
     "sv": "Förändring driven av mikrober. I te betyder det oftast efterjäsning; svart teets jäsning är strängt taget oxidation enligt gammalt språkbruk.",
     "yue": "由微生物帶來嘅變化。喺茶入面通常指後發酵；而紅茶所講嘅「發酵」，嚴格嚟講係長久沿用落嚟嘅講法，實際上係氧化。",
-    "si": "ක්ෂුද්‍ර ජීවීන් නිසා සිදුවන වෙනසයි. තේ සම්බන්ධයෙන් එය සාමාන්‍යයෙන් අදහස් කරන්නේ පශ්චාත් පැසවීමයි; කළු තේවල පැසවීම යැයි කියන්නේ දැඩි ලෙස ගත් විට දිගුකාලීන ව්‍යවහාරය අනුව ඔක්සිකරණයයි."
+    "si": "ක්ෂුද්‍ර ජීවීන් නිසා සිදුවන වෙනසයි. තේ සම්බන්ධයෙන් එය සාමාන්‍යයෙන් අදහස් කරන්නේ පශ්චාත් පැසවීමයි; කළු තේවල පැසවීම යැයි කියන්නේ දැඩි ලෙස ගත් විට දිගුකාලීන ව්‍යවහාරය අනුව ඔක්සිකරණයයි.",
+    "bn": "অণুজীবের দ্বারা ঘটানো পরিবর্তন। চায়ের ক্ষেত্রে এটি সাধারণত পোস্ট-ফারমেন্টেশন বোঝায়; কালো চায়ের ‘গাঁজন’ কঠোর অর্থে দীর্ঘদিনের প্রচলিত কথায় জারণকেই বোঝায়।"
    }
   },
   {
@@ -683,7 +701,8 @@ window.TEAFaiGlossary = {
     "fi": "Hapettuminen",
     "sv": "Oxidation",
     "yue": "氧化",
-    "si": "ඔක්සිකරණය"
+    "si": "ඔක්සිකරණය",
+    "bn": "জারণ (অক্সিডেশন)"
    },
    "def": {
     "ko": "잎의 성분이 공기 중 산소와 만나 변하는 것. 홍차와 우롱의 색과 맛은 산화의 정도로 갈립니다.",
@@ -716,7 +735,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehden yhdisteiden muuttuminen niiden kohdatessa ilman hapen. Musta tee ja oolong erotetaan sen mukaan, kuinka pitkälle hapettuminen etenee.",
     "sv": "Bladämnen som förändras när de möter luftens syre. Svart te och oolong skiljs åt efter hur långt oxidationen går.",
     "yue": "茶葉成分接觸空氣中嘅氧氣而產生嘅變化。紅茶同烏龍茶正係依氧化程度嘅深淺嚟區分。",
-    "si": "වාතයේ ඇති ඔක්සිජන් සමඟ හමුවීමෙන් කොළවල සංයෝග වෙනස් වීමයි. කළු තේ හා ඌලොං තේ වෙන් වන්නේ මෙම ඔක්සිකරණය කොපමණ දුරට සිදුවේද යන්න අනුවය."
+    "si": "වාතයේ ඇති ඔක්සිජන් සමඟ හමුවීමෙන් කොළවල සංයෝග වෙනස් වීමයි. කළු තේ හා ඌලොං තේ වෙන් වන්නේ මෙම ඔක්සිකරණය කොපමණ දුරට සිදුවේද යන්න අනුවය.",
+    "bn": "বাতাসের অক্সিজেনের সংস্পর্শে পাতার যৌগের পরিবর্তন। এই জারণ কতদূর এগোয় তার ভিত্তিতে কালো চা ও উলং চা ভাগ করা হয়।"
    }
   },
   {
@@ -754,7 +774,8 @@ window.TEAFaiGlossary = {
     "fi": "Jälkikäyminen",
     "sv": "Efterjäsning",
     "yue": "後發酵",
-    "si": "පශ්චාත් පැසවීම"
+    "si": "පශ්චාත් පැසවීම",
+    "bn": "পোস্ট-ফারমেন্টেশন (পরবর্তী গাঁজন)"
    },
    "def": {
     "ko": "차를 다 만든 뒤에도 미생물이 계속 작용해 맛이 변해 가는 것. 보이차를 비롯한 흑차의 특징입니다.",
@@ -787,7 +808,8 @@ window.TEAFaiGlossary = {
     "fi": "Mikrobit jatkavat työtään valmiissa teessä ja muuttavat sen makua ajan myötä. Se määrittää pu-erhin ja muut tummat teet.",
     "sv": "Mikrober fortsätter att arbeta i det färdiga teet och förändrar smaken med tiden. Det definierar pu-erh och andra mörka teer.",
     "yue": "茶製成之後，微生物仍持續作用，使風味隨時間改變。呢係普洱茶及其他黑茶嘅特徵。",
-    "si": "නිමි තේ මත ක්ෂුද්‍ර ජීවීන් දිගටම ක්‍රියා කර කාලයත් සමඟ එහි රසය වෙනස් කිරීමයි. එය පූ-අර් හා අනෙකුත් අඳුරු තේ වර්ග නිර්වචනය කරයි."
+    "si": "නිමි තේ මත ක්ෂුද්‍ර ජීවීන් දිගටම ක්‍රියා කර කාලයත් සමඟ එහි රසය වෙනස් කිරීමයි. එය පූ-අර් හා අනෙකුත් අඳුරු තේ වර්ග නිර්වචනය කරයි.",
+    "bn": "তৈরি চায়ে অণুজীবের কাজ চলতে থাকা, যা সময়ের সঙ্গে স্বাদ বদলে দেয়। এটি পু-এর ও অন্যান্য গাঢ় চায়ের বৈশিষ্ট্য।"
    }
   },
   {
@@ -825,7 +847,8 @@ window.TEAFaiGlossary = {
     "fi": "Paahdaminen",
     "sv": "Rostning",
     "yue": "烘焙",
-    "si": "බැදීම"
+    "si": "බැදීම",
+    "bn": "রোস্টিং (ভাজা)"
    },
    "def": {
     "ko": "완성된 차를 다시 불에 구워 향을 깊게 하고 수분을 다잡는 공정. 우롱차의 개성을 좌우합니다.",
@@ -858,7 +881,8 @@ window.TEAFaiGlossary = {
     "fi": "Valmiin teen kuumentaminen uudelleen sen aromin syventämiseksi ja kosteuden tasaamiseksi. Se muovaa oolongien luonnetta.",
     "sv": "Att värma det färdiga teet igen för att fördjupa aromen och stabilisera fukten. Det formar oolongernas karaktär.",
     "yue": "將製好嘅茶再次以火烘焙，加深香氣並調整水分。佢塑造咗烏龍茶嘅個性。",
-    "si": "සුවඳ ගැඹුරු කිරීමට හා තෙතමනය ස්ථාවර කිරීමට නිමි තේ නැවත රත් කිරීමයි. එය ඌලොං තේවල ස්වභාවය හැඩගස්වයි."
+    "si": "සුවඳ ගැඹුරු කිරීමට හා තෙතමනය ස්ථාවර කිරීමට නිමි තේ නැවත රත් කිරීමයි. එය ඌලොං තේවල ස්වභාවය හැඩගස්වයි.",
+    "bn": "তৈরি চা আবার আগুনে দিয়ে সুগন্ধ গভীর করা ও আর্দ্রতা স্থির করা। এটি উলং চায়ের চরিত্র গড়ে তোলে।"
    }
   },
   {
@@ -896,7 +920,8 @@ window.TEAFaiGlossary = {
     "fi": "Hiilipaahdaminen",
     "sv": "Kolrostning",
     "yue": "炭焙",
-    "si": "අඟුරු මත බැදීම"
+    "si": "අඟුරු මත බැදීම",
+    "bn": "কাঠকয়লায় রোস্টিং"
    },
    "def": {
     "ko": "숯불로 천천히 굽는 전통 홍배. 무이암차와 동정 우롱의 깊은 불향이 여기서 납니다.",
@@ -929,7 +954,8 @@ window.TEAFaiGlossary = {
     "fi": "Hidas paahtaminen hiilillä, perinteinen tapa. Se antaa Wuyin kallioteelle ja Dong Ding -oolongille niiden syvän tulen aromin.",
     "sv": "Långsam rostning över kol, det traditionella sättet. Det ger Wuyis klippte och Dong Ding-oolong deras djupa eldarom.",
     "yue": "以炭火慢焙嘅傳統烘焙方式。武夷岩茶同凍頂烏龍深沉嘅火香便嚟自於此。",
-    "si": "සාම්ප්‍රදායික ක්‍රමය වන අඟුරු මත සෙමින් බැදීමයි. එය වූයි පර්වත තේට හා ඩොං ඩිං ඌලොං තේට ගැඹුරු ගිනි සුවඳ ලබා දෙයි."
+    "si": "සාම්ප්‍රදායික ක්‍රමය වන අඟුරු මත සෙමින් බැදීමයි. එය වූයි පර්වත තේට හා ඩොං ඩිං ඌලොං තේට ගැඹුරු ගිනි සුවඳ ලබා දෙයි.",
+    "bn": "ঐতিহ্যবাহী পদ্ধতিতে কাঠকয়লার ওপর ধীরে ভাজা। এতে উয়ি রক টি ও দং দিং উলং তাদের গভীর আগুনের সুগন্ধ পায়।"
    }
   },
   {
@@ -967,7 +993,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuivaaminen",
     "sv": "Torkning",
     "yue": "乾燥",
-    "si": "වියළීම"
+    "si": "වියළීම",
+    "bn": "শুকানো"
    },
    "def": {
     "ko": "잎의 수분을 기준 이하로 낮춰 보존성을 확보하는 마무리 공정. 덜 마르면 곰팡이가 피고, 지나치면 향이 달아납니다.",
@@ -1000,7 +1027,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehden kosteuden laskeminen asetetun tason alle, jotta tee säilyy. Liian vähän kutsuu hometta; liian paljon ajaa aromin pois.",
     "sv": "Att sänka bladets fukt under en bestämd nivå så att teet håller. För lite bjuder in mögel; för mycket driver bort aromen.",
     "yue": "將茶葉水分降到一定標準以下，使茶能保存。乾燥唔夠容易發霉，過度則會使香氣散失。",
-    "si": "තේ කල් තබාගත හැකි වන සේ කොළවල තෙතමනය නියමිත මට්ටමකට වඩා අඩු කිරීමයි. වියළීම අඩු වුවහොත් පුස් ඇති විය හැකි අතර වැඩි වුවහොත් සුවඳ ඉවත යයි."
+    "si": "තේ කල් තබාගත හැකි වන සේ කොළවල තෙතමනය නියමිත මට්ටමකට වඩා අඩු කිරීමයි. වියළීම අඩු වුවහොත් පුස් ඇති විය හැකි අතර වැඩි වුවහොත් සුවඳ ඉවත යයි.",
+    "bn": "চা সংরক্ষণের জন্য পাতার আর্দ্রতা নির্দিষ্ট মাত্রার নিচে নামানো। খুব কম শুকালে ছত্রাক ধরতে পারে; বেশি শুকালে সুগন্ধ উড়ে যায়।"
    }
   },
   {
@@ -1038,7 +1066,8 @@ window.TEAFaiGlossary = {
     "fi": "Höyryttäminen",
     "sv": "Ångning",
     "yue": "蒸青",
-    "si": "වාෂ්පයෙන් තැම්බීම"
+    "si": "වාෂ්පයෙන් තැම්බීම",
+    "bn": "ভাপে সেদ্ধ করা"
    },
    "def": {
     "ko": "증기로 살청하는 방식. 일본 센차와 중국 은시옥로처럼 맑고 푸른 향이 특징입니다.",
@@ -1071,7 +1100,8 @@ window.TEAFaiGlossary = {
     "fi": "Entsyymien pysäytys höyryllä. Se antaa japanilaiselle senchalle ja Kiinan Enshi Yululle niiden kirkkaan, vihreän aromin.",
     "sv": "Avdödning av enzymer med ånga. Det ger japansk sencha och Kinas Enshi Yulu deras klara, gröna arom.",
     "yue": "以蒸氣殺青嘅方式。日本煎茶同中國恩施玉露清新鮮綠嘅香氣正源於此。",
-    "si": "වාෂ්පයෙන් හරිතය නැවැත්වීමයි. එය ජපන් සෙන්චා තේට හා චීනයේ එන්ෂි යූලූ තේට පැහැදිලි හරිත සුවඳක් ලබා දෙයි."
+    "si": "වාෂ්පයෙන් හරිතය නැවැත්වීමයි. එය ජපන් සෙන්චා තේට හා චීනයේ එන්ෂි යූලූ තේට පැහැදිලි හරිත සුවඳක් ලබා දෙයි.",
+    "bn": "ভাপ দিয়ে কিল-গ্রিন করা। এতে জাপানি সেনচা ও চীনের এনশি ইউলু তাদের স্বচ্ছ সবুজ সুগন্ধ পায়।"
    }
   },
   {
@@ -1109,7 +1139,8 @@ window.TEAFaiGlossary = {
     "fi": "Pannupaahdaminen",
     "sv": "Pannrostning",
     "yue": "炒青",
-    "si": "තාච්චියේ බැදීම"
+    "si": "තාච්චියේ බැදීම",
+    "bn": "কড়াইতে ভাজা"
    },
    "def": {
     "ko": "뜨거운 솥에서 잎을 덖어 살청하는 방식. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
@@ -1142,7 +1173,8 @@ window.TEAFaiGlossary = {
     "fi": "Entsyymien pysäytys heittelemällä lehtiä kuumassa wokissa. Sillä tehdään vihreitä teitä, joissa on suolainen, kastanjamainen aromi, kuten Longjing.",
     "sv": "Avdödning av enzymer genom att slunga blad i en het wok. Det ger gröna teer med en mustig, kastanjelik arom, såsom Longjing.",
     "yue": "喺熱鍋中翻炒茶葉嚟殺青嘅方式。能做出帶有堅果般香氣嘅綠茶，例如龍井。",
-    "si": "උණුසුම් වොක් භාජනයක කොළ විසි කරමින් හරිතය නැවැත්වීමයි. ලොංජිං වැනි රසවත්, චෙස්නට් වැනි සුවඳක් ඇති හරිත තේ එමගින් සෑදේ."
+    "si": "උණුසුම් වොක් භාජනයක කොළ විසි කරමින් හරිතය නැවැත්වීමයි. ලොංජිං වැනි රසවත්, චෙස්නට් වැනි සුවඳක් ඇති හරිත තේ එමගින් සෑදේ.",
+    "bn": "গরম কড়াইতে পাতা নেড়েচেড়ে কিল-গ্রিন করা। এতে লংজিংয়ের মতো সুস্বাদু, বাদামের মতো সুগন্ধযুক্ত সবুজ চা তৈরি হয়।"
    }
   },
   {
@@ -1180,7 +1212,8 @@ window.TEAFaiGlossary = {
     "fi": "Deokeum (korealainen pannupaahdaminen)",
     "sv": "Deokeum (koreansk pannrostning)",
     "yue": "鍋炒",
-    "si": "ඩොක්උම් (කොරියානු තාච්චි බැදීම)"
+    "si": "ඩොක්උම් (කොරියානු තාච්චි බැදීම)",
+    "bn": "দকুম (কোরীয় কড়াই-ভাজা)"
    },
    "def": {
     "ko": "솥에서 차를 덖어 익히는 한국의 전통 제다법. 하동 잭살과 보성의 덖음차가 대표적입니다.",
@@ -1213,7 +1246,8 @@ window.TEAFaiGlossary = {
     "fi": "Korean perinteinen tapa paahtaa teetä padassa. Hadongin Jaksal ja Boseongin paahdetut teet ovat tunnetuimpia esimerkkejä.",
     "sv": "Koreas traditionella sätt att rosta te i en kittel. Hadongs Jaksal och Boseongs rostade teer är de mest kända exemplen.",
     "yue": "韓國喺鍋中炒製茶葉嘅傳統製茶法。河東嘅雀舌茶同寶城嘅鍋炒茶係最有名嘅例子。",
-    "si": "කොරියාවේ සාම්ප්‍රදායික ලෙස ලොකු භාජනයක තේ බැදීමේ ක්‍රමයයි. හඩොංහි ජක්සල් හා බෝසොංහි බැදූ තේ වඩාත් ප්‍රසිද්ධ උදාහරණ වේ."
+    "si": "කොරියාවේ සාම්ප්‍රදායික ලෙස ලොකු භාජනයක තේ බැදීමේ ක්‍රමයයි. හඩොංහි ජක්සල් හා බෝසොංහි බැදූ තේ වඩාත් ප්‍රසිද්ධ උදාහරණ වේ.",
+    "bn": "কড়াইতে চা ভাজার কোরিয়ার ঐতিহ্যবাহী পদ্ধতি। হাদংয়ের জাকসাল ও বোসংয়ের ভাজা চা এর সবচেয়ে পরিচিত উদাহরণ।"
    }
   },
   {
@@ -1251,7 +1285,8 @@ window.TEAFaiGlossary = {
     "fi": "Beopje (perinteinen valmistus)",
     "sv": "Beopje (traditionell beredning)",
     "yue": "法製",
-    "si": "බොප්ජේ (සාම්ප්‍රදායික සැකසීම)"
+    "si": "බොප්ජේ (සාම්ප්‍රදායික සැකසීම)",
+    "bn": "বপজে (ঐতিহ্যবাহী প্রস্তুতি)"
    },
    "def": {
     "ko": "차와 약재를 전통 방식대로 다듬고 가공하는 일. 여러 번 찌고 말리는 구증구포(九蒸九曝)가 대표적입니다.",
@@ -1284,7 +1319,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen ja lääkekasvien valmistaminen perinteisin menetelmin. Toistuva höyrytys ja kuivaus — klassisessa goryeo-menetelmässä yhdeksän kertaa — on tunnusomainen esimerkki.",
     "sv": "Att bereda te och medicinalväxter med traditionella metoder. Upprepad ångning och torkning — nio gånger i den klassiska goryeo-metoden — är det typiska exemplet.",
     "yue": "依傳統方法修治、加工茶同藥材。反覆蒸曬九次嘅「九蒸九曝」係最具代表性嘅例子。",
-    "si": "සාම්ප්‍රදායික ක්‍රමවලින් තේ හා ඖෂධීය පැළෑටි සැකසීමයි. සම්භාව්‍ය ගෝර්යෝ ක්‍රමයේ මෙන් නව වතාවක් වාෂ්පයෙන් තම්බා වියළීම එහි සංකේතාත්මක උදාහරණයයි."
+    "si": "සාම්ප්‍රදායික ක්‍රමවලින් තේ හා ඖෂධීය පැළෑටි සැකසීමයි. සම්භාව්‍ය ගෝර්යෝ ක්‍රමයේ මෙන් නව වතාවක් වාෂ්පයෙන් තම්බා වියළීම එහි සංකේතාත්මක උදාහරණයයි.",
+    "bn": "ঐতিহ্যবাহী পদ্ধতিতে চা ও ঔষধি ভেষজ প্রস্তুত করা। বারবার ভাপে সেদ্ধ ও শুকানো—ধ্রুপদি গোরিয়ো পদ্ধতিতে নয়বার—এর প্রতীকী উদাহরণ।"
    }
   },
   {
@@ -1322,7 +1358,8 @@ window.TEAFaiGlossary = {
     "fi": "Savustaminen",
     "sv": "Rökning",
     "yue": "燻煙",
-    "si": "දුම් ගැස්වීම"
+    "si": "දුම් ගැස්වීම",
+    "bn": "ধোঁয়া দেওয়া"
    },
    "def": {
     "ko": "소나무 장작 연기 등으로 잎에 연기 향을 입히는 것. 정산소종의 진한 훈연 향이 유명합니다.",
@@ -1355,7 +1392,8 @@ window.TEAFaiGlossary = {
     "fi": "Savun, usein mäntypuusta, annetaan imeytyä lehtiin. Zhengshan Xiaozhong (Lapsang Souchong) on siitä kuuluisa.",
     "sv": "Att låta rök, ofta från tallved, sätta sig i bladen. Zhengshan Xiaozhong (Lapsang Souchong) är känt för det.",
     "yue": "讓煙霧（常用松木煙）附住喺茶葉上。正山小種（拉普山小種）以濃郁嘅煙燻香聞名。",
-    "si": "බොහෝ විට පයින් දැවයෙන් එන දුම කොළවලට උරාගැනීමට සැලැස්වීමයි. ජෙංෂාන් ෂියාඕජොං හෙවත් ලැප්සාං සූචොං ඒ සඳහා ප්‍රසිද්ධය."
+    "si": "බොහෝ විට පයින් දැවයෙන් එන දුම කොළවලට උරාගැනීමට සැලැස්වීමයි. ජෙංෂාන් ෂියාඕජොං හෙවත් ලැප්සාං සූචොං ඒ සඳහා ප්‍රසිද්ධය.",
+    "bn": "প্রায়ই পাইন কাঠের ধোঁয়া পাতায় বসতে দেওয়া। ঝেংশান শিয়াওঝং (ল্যাপসাং সুচং) এর জন্য বিখ্যাত।"
    }
   },
   {
@@ -1393,7 +1431,8 @@ window.TEAFaiGlossary = {
     "fi": "Tuoksuttaminen",
     "sv": "Doftsättning",
     "yue": "加香",
-    "si": "සුවඳ එක් කිරීම"
+    "si": "සුවඳ එක් කිරීම",
+    "bn": "সুগন্ধি করা"
    },
    "def": {
     "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼 그레이는 베르가못 향을 더합니다.",
@@ -1426,7 +1465,8 @@ window.TEAFaiGlossary = {
     "fi": "Teelle annetaan kukkien tai hedelmien tuoksu. Jasmiinitee kerrostetaan kukilla, jotta tuoksu imeytyy; Earl Grey maustetaan bergamotilla.",
     "sv": "Att ge te doft av blommor eller frukt. Jasminté varvas med blommor så att doften sjunker in; Earl Grey smaksätts med bergamott.",
     "yue": "為茶增添花香或果香。茉莉花茶係將茶葉同花朵層層交疊使香氣滲入；伯爵茶則係添加佛手柑香氣。",
-    "si": "මල් හෝ පලතුරු සුවඳ තේට ලබා දීමයි. පිච්ච තේ සුවඳ උරාගැනෙන සේ මල් සමඟ තට්ටු කර තබන අතර අර්ල් ග්‍රේ තේට බර්ගමොට් රසය එක් කෙරේ."
+    "si": "මල් හෝ පලතුරු සුවඳ තේට ලබා දීමයි. පිච්ච තේ සුවඳ උරාගැනෙන සේ මල් සමඟ තට්ටු කර තබන අතර අර්ල් ග්‍රේ තේට බර්ගමොට් රසය එක් කෙරේ.",
+    "bn": "চায়ে ফুল বা ফলের গন্ধ দেওয়া। জুঁই চা ফুলের স্তরে রেখে গন্ধ শোষণ করানো হয়; আর্ল গ্রে বার্গামট দিয়ে সুগন্ধি করা হয়।"
    }
   },
   {
@@ -1464,7 +1504,8 @@ window.TEAFaiGlossary = {
     "fi": "Puristaminen",
     "sv": "Pressning",
     "yue": "緊壓",
-    "si": "තද කර හැඩගැන්වීම"
+    "si": "තද කර හැඩගැන්වීම",
+    "bn": "সংকোচন (চাপ দিয়ে জমাট করা)"
    },
    "def": {
     "ko": "잎을 틀에 넣고 눌러 병차·전차처럼 단단한 모양으로 만드는 것. 보관과 운반이 쉽고 숙성에도 유리합니다.",
@@ -1497,7 +1538,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien puristaminen muotissa tiiviiksi muodoiksi, kuten kakuiksi ja tiiliksi. Se helpottaa säilytystä ja kuljetusta ja sopii ikäännyttämiseen.",
     "sv": "Att pressa blad i en form till fasta former som kakor och tegel. Det underlättar lagring och transport och lämpar sig för lagring.",
     "yue": "將茶葉放入模具壓製成茶餅、茶磚等堅實形狀。便於保存同運輸，都啱陳放。",
-    "si": "කේක් හා ගඩොල් වැනි තද හැඩවලට අච්චුවක කොළ තද කිරීමයි. එමගින් ගබඩා කිරීම හා ප්‍රවාහනය පහසු වන අතර වයස්ගත කිරීමට ද සුදුසු වේ."
+    "si": "කේක් හා ගඩොල් වැනි තද හැඩවලට අච්චුවක කොළ තද කිරීමයි. එමගින් ගබඩා කිරීම හා ප්‍රවාහනය පහසු වන අතර වයස්ගත කිරීමට ද සුදුසු වේ.",
+    "bn": "ছাঁচে পাতা চাপ দিয়ে কেক ও ইটের মতো শক্ত আকার দেওয়া। এতে সংরক্ষণ ও পরিবহন সহজ হয় এবং বার্ধক্যের জন্য উপযোগী হয়।"
    }
   },
   {
@@ -1535,7 +1577,8 @@ window.TEAFaiGlossary = {
     "fi": "Poiminta",
     "sv": "Plockning",
     "yue": "採葉",
-    "si": "කොළ කැඩීම"
+    "si": "කොළ කැඩීම",
+    "bn": "পাতা তোলা"
    },
    "def": {
     "ko": "차나무에서 새싹과 잎을 따는 일. 따는 시기와 부위(일아이엽 등)에 따라 차의 등급과 맛이 달라져 제다의 첫 단계로 꼽힙니다.",
@@ -1568,7 +1611,8 @@ window.TEAFaiGlossary = {
     "fi": "Uusien silmujen ja lehtien poimiminen teepensaasta. Ajankohta ja poimittu osa (kuten yksi silmu ja yksi lehti) määräävät teen luokan ja maun, joten se on teen valmistuksen ensimmäinen vaihe.",
     "sv": "Att plocka nya knoppar och blad från tebusken. Tidpunkten och den plockade delen (till exempel en knopp och ett blad) avgör teets klass och smak, så det räknas som tetillverkningens första steg.",
     "yue": "從茶樹上採下新芽同葉嘅工作。採摘嘅時機同部位（一芽一葉等）決定茶嘅等級同味道，所以被視為製茶嘅第一步。",
-    "si": "තේ පඳුරෙන් නව අංකුර හා කොළ කඩාගැනීමයි. කඩන වේලාව හා කොටස, උදාහරණයක් ලෙස එක් අංකුරයක් හා එක් කොළයක්, තේවල ශ්‍රේණිය හා රසය තීරණය කරන බැවින් එය තේ සෑදීමේ පළමු පියවර ලෙස සැලකේ."
+    "si": "තේ පඳුරෙන් නව අංකුර හා කොළ කඩාගැනීමයි. කඩන වේලාව හා කොටස, උදාහරණයක් ලෙස එක් අංකුරයක් හා එක් කොළයක්, තේවල ශ්‍රේණිය හා රසය තීරණය කරන බැවින් එය තේ සෑදීමේ පළමු පියවර ලෙස සැලකේ.",
+    "bn": "চা গাছ থেকে নতুন কুঁড়ি ও পাতা তোলা। সময় এবং তোলা অংশ (যেমন একটি কুঁড়ি ও একটি পাতা) চায়ের মান ও স্বাদ নির্ধারণ করে, তাই এটিকে চা তৈরির প্রথম ধাপ ধরা হয়।"
    }
   },
   {
@@ -1606,7 +1650,8 @@ window.TEAFaiGlossary = {
     "fi": "Varjostaminen",
     "sv": "Skuggning",
     "yue": "遮光",
-    "si": "සෙවණ කිරීම"
+    "si": "සෙවණ කිරීම",
+    "bn": "ছায়া দেওয়া"
    },
    "def": {
     "ko": "수확 전 차밭에 차광막을 씌워 햇빛을 가리는 재배법. 빛이 줄면 잎에 감칠맛 성분(테아닌)이 더 쌓여 교쿠로와 말차(텐차)처럼 진한 감칠맛이 납니다.",
@@ -1639,7 +1684,8 @@ window.TEAFaiGlossary = {
     "fi": "Teepellon peittäminen varjostuskankaalla ennen sadonkorjuuta. Vähäisemmässä valossa lehtiin kertyy enemmän umamia antavaa aminohappoa teaniinia, mikä antaa gyokuron ja matchan (tencha) syvän umamin.",
     "sv": "Att täcka tefältet med skuggduk före skörd. Med mindre ljus samlar bladen mer av den mustiga aminosyran teanin, vilket ger gyokuro och matcha (tencha) deras djupa umami.",
     "yue": "採收前喺茶園覆上遮光網擋住陽光嘅栽培法。光照減少後，葉累積多啲鮮味成分（茶氨酸），形成玉露同抹茶（碾茶）咁樣濃郁嘅鮮味。",
-    "si": "අස්වැන්නට පෙර තේ වත්ත සෙවණ රෙදිවලින් වැසීමයි. ආලෝකය අඩු වීමෙන් කොළවල රසවත් ඇමයිනෝ අම්ලය වන තියානීන් වැඩිපුර එකතු වී ග්‍යෝකුරෝ හා මච්චා හෙවත් ටෙන්චා වල ගැඹුරු උමාමි රසය ඇති වේ."
+    "si": "අස්වැන්නට පෙර තේ වත්ත සෙවණ රෙදිවලින් වැසීමයි. ආලෝකය අඩු වීමෙන් කොළවල රසවත් ඇමයිනෝ අම්ලය වන තියානීන් වැඩිපුර එකතු වී ග්‍යෝකුරෝ හා මච්චා හෙවත් ටෙන්චා වල ගැඹුරු උමාමි රසය ඇති වේ.",
+    "bn": "ফসল তোলার আগে ছায়ার কাপড় দিয়ে চা বাগান ঢেকে রাখা। কম আলোতে পাতায় সুস্বাদু অ্যামিনো অ্যাসিড থিয়ানিন বেশি জমে, ফলে গিয়োকুরো ও মাচা (তেনচা)-র গভীর উমামি আসে।"
    }
   },
   {
@@ -1677,7 +1723,8 @@ window.TEAFaiGlossary = {
     "fi": "Yaoqing (ravistelu)",
     "sv": "Yaoqing (skakning)",
     "yue": "搖靑",
-    "si": "යාඕචිං (සෙලවීම)"
+    "si": "යාඕචිං (සෙලවීම)",
+    "bn": "ইয়াওছিং (ঝাঁকানো)"
    },
    "def": {
     "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
@@ -1710,7 +1757,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolongin keskeinen vaihe. Nuudutettuja lehtiä ravistellaan ja heitellään bambualustalla, jotta niiden reunat ruhjoutuvat; hapettuminen alkaa reunoilta ja kukkaisaromi kehittyy. Yhdessä zuoqingin ja langqingin kanssa se rakentaa oolongin tuoksun.",
     "sv": "Ett centralt oolongsteg. Vissnade blad skakas och slungas på en bambubricka så att kanterna krossas; oxidationen börjar vid kanterna och blomaromen utvecklas. Tillsammans med zuoqing och langqing bygger det oolongens doft.",
     "yue": "烏龍茶嘅核心工藝。把萎凋後嘅葉放喺竹篩上搖動翻動，使葉緣相互碰撞受傷，氧化便從葉緣開始，花香隨之產生。同做青、晾青一起構成烏龍香氣嘅嚟源。",
-    "si": "ඌලොං තේවල ප්‍රධාන පියවරකි. මැලවුණු කොළ උණ බම්බු තැටියක සොලවා විසි කරන අතර එවිට දාර තැළේ; එම දාරවලින් ඔක්සිකරණය පටන් ගෙන මල් සුවඳ වර්ධනය වේ. සුවෝචිං හා ලාංචිං සමඟ එක්ව එය ඌලොං සුවඳ ගොඩනගයි."
+    "si": "ඌලොං තේවල ප්‍රධාන පියවරකි. මැලවුණු කොළ උණ බම්බු තැටියක සොලවා විසි කරන අතර එවිට දාර තැළේ; එම දාරවලින් ඔක්සිකරණය පටන් ගෙන මල් සුවඳ වර්ධනය වේ. සුවෝචිං හා ලාංචිං සමඟ එක්ව එය ඌලොං සුවඳ ගොඩනගයි.",
+    "bn": "উলং চায়ের মূল ধাপ। উইদার করা পাতা বাঁশের ট্রেতে ঝাঁকিয়ে ও ছুড়ে দেওয়া হয় যাতে কিনারা থেঁতলে যায়; সেই কিনারা থেকে জারণ শুরু হয় এবং ফুলের সুগন্ধ বিকশিত হয়। জুওছিং ও লাংছিংয়ের সঙ্গে মিলে এটি উলংয়ের সুগন্ধ গড়ে।"
    }
   },
   {
@@ -1748,7 +1796,8 @@ window.TEAFaiGlossary = {
     "fi": "Beihuo (paahdaminen)",
     "sv": "Beihuo (rostning)",
     "yue": "焙火",
-    "si": "බෙයිහුවෝ (බැදීම)"
+    "si": "බෙයිහුවෝ (බැදීම)",
+    "bn": "বেইহুও (রোস্টিং)"
    },
    "def": {
     "ko": "우롱차와 일부 홍차를 약한 불로 구워 향과 맛을 다듬는 공정. 정도에 따라 약하게, 중간으로, 충분히로 나뉘며 구수한 불 향(배화향)이 생기고 차가 오래 갑니다.",
@@ -1781,7 +1830,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolongin ja joidenkin mustien teiden paahtaminen lempeällä tulella aromin ja maun hienostamiseksi. Se vaihtelee kevyestä keskivahvaan ja täyteen, antaa lämpimän paahdetun vivahteen (beihuo-aromi) ja auttaa teetä säilymään pidempään.",
     "sv": "Att rosta oolong och vissa svarta teer över mild eld för att förfina arom och smak. Den sträcker sig från lätt till medel och full, ger en varm rostad ton (beihuo-arom) och hjälper teet att hålla längre.",
     "yue": "把烏龍茶同部分紅茶用文火烘焙，修飾香氣同味道嘅工藝。按程度分輕火、中火、足火，會產生醇厚嘅火香（焙火香），都讓茶更耐存放。",
-    "si": "සුවඳ හා රසය පිරිපහදු කිරීමට ඌලොං හා සමහර කළු තේ මෘදු ගින්නේ බැදීමයි. එය සැහැල්ලු සිට මධ්‍යම හා සම්පූර්ණ දක්වා විහිදෙන අතර උණුසුම් බැදුණු සුවඳක් ලබා දී තේ වැඩි කාලයක් කල් තබාගැනීමට උපකාරී වේ."
+    "si": "සුවඳ හා රසය පිරිපහදු කිරීමට ඌලොං හා සමහර කළු තේ මෘදු ගින්නේ බැදීමයි. එය සැහැල්ලු සිට මධ්‍යම හා සම්පූර්ණ දක්වා විහිදෙන අතර උණුසුම් බැදුණු සුවඳක් ලබා දී තේ වැඩි කාලයක් කල් තබාගැනීමට උපකාරී වේ.",
+    "bn": "সুগন্ধ ও স্বাদ পরিশোধন করতে হালকা আগুনে উলং ও কিছু কালো চা ভাজা। এটি হালকা থেকে মাঝারি ও পূর্ণ মাত্রা পর্যন্ত হয়, উষ্ণ ভাজা গন্ধ (বেইহুও সুগন্ধ) দেয় এবং চা বেশি দিন রাখতে সাহায্য করে।"
    }
   },
   {
@@ -1819,7 +1869,8 @@ window.TEAFaiGlossary = {
     "fi": "Puolihapettuminen",
     "sv": "Halvfermentering",
     "yue": "半發酵",
-    "si": "අර්ධ පැසවීම"
+    "si": "අර්ධ පැසවීම",
+    "bn": "অর্ধ-গাঁজন"
    },
    "def": {
     "ko": "잎의 산화(발효)를 중간 정도에서 멈춘 것. 우롱차가 대표적이며, 녹차의 신선함과 홍차의 깊이 사이의 다채로운 향과 맛을 냅니다.",
@@ -1852,7 +1903,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehden hapettumisen (käymisen) pysäyttäminen puolivälissä. Oolong on klassinen esimerkki, ja se antaa monipuolisia aromeja ja makuja vihreän teen raikkauden ja mustan teen syvyyden välillä.",
     "sv": "Att stoppa bladets oxidation (jäsning) halvvägs. Oolong är det klassiska exemplet och ger varierade aromer och smaker mellan grönt teets friskhet och svart teets djup.",
     "yue": "把葉嘅氧化（發酵）停喺中間程度。以烏龍茶為代表，香氣同味道介於綠茶嘅清新同紅茶嘅醇厚之間，變化豐富。",
-    "si": "කොළවල ඔක්සිකරණය හෙවත් පැසවීම අඩක් දුරින් නැවැත්වීමයි. ඌලොං තේ සම්භාව්‍ය උදාහරණය වන අතර හරිත තේවල නැවුම් බව හා කළු තේවල ගැඹුර අතර විවිධ සුවඳ හා රස ලබා දෙයි."
+    "si": "කොළවල ඔක්සිකරණය හෙවත් පැසවීම අඩක් දුරින් නැවැත්වීමයි. ඌලොං තේ සම්භාව්‍ය උදාහරණය වන අතර හරිත තේවල නැවුම් බව හා කළු තේවල ගැඹුර අතර විවිධ සුවඳ හා රස ලබා දෙයි.",
+    "bn": "পাতার জারণ (গাঁজন) মাঝপথে থামিয়ে দেওয়া। উলং এর ধ্রুপদি উদাহরণ, যা সবুজ চায়ের সতেজতা ও কালো চায়ের গভীরতার মাঝে নানা সুগন্ধ ও স্বাদ দেয়।"
    }
   },
   {
@@ -1890,7 +1942,8 @@ window.TEAFaiGlossary = {
     "fi": "Kevyt hapettuminen",
     "sv": "Lätt fermentering",
     "yue": "輕發酵",
-    "si": "සැහැල්ලු පැසවීම"
+    "si": "සැහැල්ලු පැසවීම",
+    "bn": "হালকা গাঁজন"
    },
    "def": {
     "ko": "산화(발효)를 약하게만 진행한 것. 다즐링 퍼스트 플러시처럼 잎의 푸른 기운과 산뜻한 향을 남기려고 산화를 일찍 멈춥니다.",
@@ -1923,7 +1976,8 @@ window.TEAFaiGlossary = {
     "fi": "Hapettumisen (käymisen) annetaan edetä vain hieman. Hapettuminen pysäytetään varhain, kuten Darjeelingin ensimmäisessä sadossa, lehden vihreän raikkauden ja kirkkaan aromin säilyttämiseksi.",
     "sv": "Att låta oxidationen (jäsningen) gå bara lite. Oxidationen stoppas tidigt, som i Darjeeling first flush, för att bevara bladets gröna friskhet och ljusa arom.",
     "yue": "只讓氧化（發酵）輕微進行。像大吉嶺春摘茶咁樣早早停止氧化，保留葉嘅青翠氣息同清新香氣。",
-    "si": "ඔක්සිකරණය හෙවත් පැසවීම සුළු වශයෙන් පමණක් සිදුවීමට ඉඩ දීමයි. ඩාර්ජිලින් පළමු අස්වැන්නේ මෙන් ඔක්සිකරණය කලින් නතර කර කොළවල හරිත නැවුම් බව හා දීප්තිමත් සුවඳ රැකගැනේ."
+    "si": "ඔක්සිකරණය හෙවත් පැසවීම සුළු වශයෙන් පමණක් සිදුවීමට ඉඩ දීමයි. ඩාර්ජිලින් පළමු අස්වැන්නේ මෙන් ඔක්සිකරණය කලින් නතර කර කොළවල හරිත නැවුම් බව හා දීප්තිමත් සුවඳ රැකගැනේ.",
+    "bn": "জারণ (গাঁজন) কেবল সামান্য এগোতে দেওয়া। দার্জিলিং ফার্স্ট ফ্লাশের মতো জারণ আগেই থামিয়ে পাতার সবুজ সতেজতা ও উজ্জ্বল সুগন্ধ ধরে রাখা হয়।"
    }
   },
   {
@@ -1961,7 +2015,8 @@ window.TEAFaiGlossary = {
     "fi": "CTC (Crush, Tear, Curl)",
     "sv": "CTC (Crush, Tear, Curl)",
     "yue": "CTC（碎、撕、捲）",
-    "si": "සීටීසී (තලා, ඉරා, රෝල් කිරීම)"
+    "si": "සීටීසී (තලා, ඉරා, රෝල් කිරීම)",
+    "bn": "সিটিসি (ক্রাশ, টিয়ার, কার্ল)"
    },
    "def": {
     "ko": "Crush·Tear·Curl의 약자. 위조한 잎을 롤러로 부수고 찢어 둥글게 말아 작은 과립으로 만드는 홍차 제법으로, 짧은 시간에 진하게 우러나 티백과 밀크티에 널리 씁니다. 잎 모양을 살리는 오서독스 제법과 대비됩니다.",
@@ -1994,7 +2049,8 @@ window.TEAFaiGlossary = {
     "fi": "Lyhenne sanoista Crush, Tear, Curl (murskaa, revi, kiharra). Nuudutetut lehdet kulkevat telojen läpi, jotka murskaavat ja repivät ne pieniksi rakeiksi; tee hautuu vahvaksi ja nopeasti, joten sitä käytetään laajasti teepusseissa ja maitoteessä. Se eroaa ortodoksisesta menetelmästä, joka säilyttää lehden muodon.",
     "sv": "Förkortning för Crush, Tear, Curl (krossa, riv, rulla). Vissnade blad passerar valsar som krossar och river dem till små kulor; teet bryggs starkt och snabbt och används därför mycket till tepåsar och mjölkte. Det kontrasterar mot den ortodoxa metoden, som bevarar bladformen.",
     "yue": "Crush（碎）、Tear（撕）、Curl（捲）嘅縮寫。把萎凋葉通過滾筒壓碎、撕碎並捲成小顆粒，沖泡出湯快而濃，多用於茶包同奶茶。同保留葉形嘅傳統（Orthodox）製法相對。",
-    "si": "තලා, ඉරා, රෝල් කිරීම යන්නෙහි කෙටි නමයි. මැලවුණු කොළ රෝලර් හරහා යවා තලා ඉරා කුඩා බෝල බවට පත් කෙරේ; තේ ශක්තිමත්ව හා වේගයෙන් පෙරෙන බැවින් තේ බෑග් හා කිරි තේ සඳහා බහුලව භාවිත වේ. කොළ හැඩය රැකගන්නා සාම්ප්‍රදායික ක්‍රමයට එය වෙනස් වේ."
+    "si": "තලා, ඉරා, රෝල් කිරීම යන්නෙහි කෙටි නමයි. මැලවුණු කොළ රෝලර් හරහා යවා තලා ඉරා කුඩා බෝල බවට පත් කෙරේ; තේ ශක්තිමත්ව හා වේගයෙන් පෙරෙන බැවින් තේ බෑග් හා කිරි තේ සඳහා බහුලව භාවිත වේ. කොළ හැඩය රැකගන්නා සාම්ප්‍රදායික ක්‍රමයට එය වෙනස් වේ.",
+    "bn": "ক্রাশ, টিয়ার, কার্ল-এর সংক্ষিপ্ত রূপ। উইদার করা পাতা রোলারের মধ্য দিয়ে গিয়ে চূর্ণ ও ছিন্ন হয়ে ছোট দানায় পরিণত হয়; চা শক্তিশালী ও দ্রুত তৈরি হয়, তাই টি ব্যাগ ও দুধ চায়ে ব্যাপকভাবে ব্যবহৃত হয়। এটি পাতার আকার ধরে রাখা অর্থোডক্স পদ্ধতির বিপরীত।"
    }
   },
   {
@@ -2032,7 +2088,8 @@ window.TEAFaiGlossary = {
     "fi": "Ortodoksinen menetelmä",
     "sv": "Ortodox metod",
     "yue": "傳統製法（Orthodox）",
-    "si": "සාම්ප්‍රදායික ක්‍රමය"
+    "si": "සාම්ප්‍රදායික ක්‍රමය",
+    "bn": "অর্থোডক্স"
    },
    "def": {
     "ko": "롤러로 잎을 비벼 모양을 살리는 홍차의 정통 제법. 잎의 형태가 남아 우렸을 때 향이 섬세하며, 잎을 잘게 부수는 CTC 제법과 대비됩니다.",
@@ -2065,7 +2122,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen mustan teen valmistustapa, jossa lehdet rullataan teloilla niin, että ne säilyttävät muotonsa. Lehden muoto säilyy ja antaa herkän aromin haudutettaessa, toisin kuin CTC-menetelmä, joka leikkaa lehdet pieniksi paloiksi.",
     "sv": "Det traditionella sättet att göra svart te, där bladen rullas med valsar så att de behåller formen. Bladformen överlever och ger en delikat arom vid bryggning, i motsats till CTC-metoden som skär bladen i små bitar.",
     "yue": "用滾筒揉捻、保留葉形嘅紅茶傳統製法。葉形得以保留，沖泡時香氣細膩，同把葉切碎嘅 CTC 製法相對。",
-    "si": "කොළ හැඩය රැකෙන සේ රෝලර්වලින් රෝල් කර කළු තේ සෑදීමේ සාම්ප්‍රදායික ක්‍රමයයි. කොළ ආකාරය ඉතිරි වන බැවින් පෙරූ විට සියුම් සුවඳක් ලැබෙන අතර කොළ කුඩා කැබලිවලට කපන සීටීසී ක්‍රමයට එය වෙනස් වේ."
+    "si": "කොළ හැඩය රැකෙන සේ රෝලර්වලින් රෝල් කර කළු තේ සෑදීමේ සාම්ප්‍රදායික ක්‍රමයයි. කොළ ආකාරය ඉතිරි වන බැවින් පෙරූ විට සියුම් සුවඳක් ලැබෙන අතර කොළ කුඩා කැබලිවලට කපන සීටීසී ක්‍රමයට එය වෙනස් වේ.",
+    "bn": "কালো চা তৈরির ঐতিহ্যবাহী পদ্ধতি, যেখানে রোলার দিয়ে পাতা গড়িয়ে আকার ধরে রাখা হয়। পাতার আকার টিকে থাকে বলে তৈরি চায়ে সূক্ষ্ম সুগন্ধ আসে, যা পাতা ছোট টুকরো করে কাটা সিটিসি পদ্ধতির বিপরীত।"
    }
   },
   {
@@ -2103,7 +2161,8 @@ window.TEAFaiGlossary = {
     "fi": "Muottiin puristaminen",
     "sv": "Formpressning",
     "yue": "壓製",
-    "si": "තද කිරීම"
+    "si": "තද කිරීම",
+    "bn": "চাপ দেওয়া"
    },
    "def": {
     "ko": "찻잎을 틀에 넣고 눌러 모양을 굳히는 것. 흑차의 전차·병차나 장평수선처럼 덩어리 차를 만드는 데 쓰며, 긴압과 같은 공정을 가리킵니다.",
@@ -2136,7 +2195,8 @@ window.TEAFaiGlossary = {
     "fi": "Teenlehtien laittaminen muottiin ja puristaminen tiiviiksi. Sillä tehdään palateitä, kuten tumman teen tiiliä ja kakkuja sekä Zhangping Shuixiania, ja se tarkoittaa samaa prosessia kuin puristaminen (긴압).",
     "sv": "Att lägga teblad i en form och pressa dem fasta. Det ger klumpteer som mörkt te-tegel och kakor samt Zhangping Shuixian, och avser samma process som kompression (긴압).",
     "yue": "把茶葉放入模具壓緊成型。用於製作黑茶嘅磚茶、餅茶同漳平水仙等塊狀茶，同緊壓係同一道工藝。",
-    "si": "තේ කොළ අච්චුවකට දමා තදින් තද කිරීමයි. අඳුරු තේ ගඩොල් හා කේක් සහ ජාංපිං ෂුයිෂියාන් වැනි ගුලි තේ එමගින් සෑදෙන අතර එය තද කර හැඩගැන්වීමේ ක්‍රියාවලියටම යොමු වේ."
+    "si": "තේ කොළ අච්චුවකට දමා තදින් තද කිරීමයි. අඳුරු තේ ගඩොල් හා කේක් සහ ජාංපිං ෂුයිෂියාන් වැනි ගුලි තේ එමගින් සෑදෙන අතර එය තද කර හැඩගැන්වීමේ ක්‍රියාවලියටම යොමු වේ.",
+    "bn": "চা পাতা ছাঁচে রেখে শক্ত করে চাপ দেওয়া। এতে গাঢ় চায়ের ইট ও কেক এবং ঝাংপিং শুইশিয়ানের মতো জমাট চা তৈরি হয়, এবং এটি সংকোচন (긴압)-এর একই প্রক্রিয়াকে বোঝায়।"
    }
   },
   {
@@ -2174,7 +2234,8 @@ window.TEAFaiGlossary = {
     "fi": "Muotoon puristaminen",
     "sv": "Formpressning till platta blad",
     "yue": "壓型",
-    "si": "හැඩයට තද කිරීම"
+    "si": "හැඩයට තද කිරීම",
+    "bn": "আকার-চাপ"
    },
    "def": {
     "ko": "살청한 잎을 손바닥이나 틀로 눌러 납작한 모양으로 만드는 공정. 서호용정과 태평후괴가 대표적이며, 잎 모양을 균일하게 잡아 줍니다.",
@@ -2207,7 +2268,8 @@ window.TEAFaiGlossary = {
     "fi": "Entsyymipysäytettyjen lehtien puristaminen litteiksi kämmenellä tai muotilla. Xihu Longjing ja Taiping Houkui ovat klassisia esimerkkejä; se antaa lehdille tasaisen litteän muodon.",
     "sv": "Att pressa blad vars enzymer avdödats platta med handflatan eller en form. Xihu Longjing och Taiping Houkui är klassiska exempel; det ger bladen en enhetlig platt form.",
     "yue": "把殺青後嘅葉用手掌或模具壓成扁平形狀嘅工藝。西湖龍井同太平猴魁係代表，能讓葉形均勻平整。",
-    "si": "හරිතය නැවැත්වූ කොළ අත්ලෙන් හෝ අච්චුවකින් පැතලි ලෙස තද කිරීමයි. ෂීහූ ලොංජිං හා තායිපිං හවුකුයි සම්භාව්‍ය උදාහරණ වන අතර එමගින් කොළවලට ඒකාකාර පැතලි හැඩයක් ලැබේ."
+    "si": "හරිතය නැවැත්වූ කොළ අත්ලෙන් හෝ අච්චුවකින් පැතලි ලෙස තද කිරීමයි. ෂීහූ ලොංජිං හා තායිපිං හවුකුයි සම්භාව්‍ය උදාහරණ වන අතර එමගින් කොළවලට ඒකාකාර පැතලි හැඩයක් ලැබේ.",
+    "bn": "হাতের তালু বা ছাঁচ দিয়ে কিল-গ্রিন করা পাতা চ্যাপ্টা করে চাপ দেওয়া। শিহু লংজিং ও তাইপিং হৌকুই ধ্রুপদি উদাহরণ; এতে পাতা সমান চ্যাপ্টা আকার পায়।"
    }
   },
   {
@@ -2245,7 +2307,8 @@ window.TEAFaiGlossary = {
     "fi": "Muotoilu",
     "sv": "Formning",
     "yue": "整形",
-    "si": "හැඩගැන්වීම"
+    "si": "හැඩගැන්වීම",
+    "bn": "আকার দেওয়া"
    },
    "def": {
     "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정. 기문홍차의 가는 모습과 남경우화의 곧은 침 모양이 정형으로 완성됩니다.",
@@ -2278,7 +2341,8 @@ window.TEAFaiGlossary = {
     "fi": "Rullattujen lehtien viimeistely määrättyyn muotoon — ohueksi ja suoraksi tai pyöreäksi. Keemun-mustan teen solakka ulkonäkö ja Nanjing Yuhua -teen suora neulamuoto valmistuvat muotoilussa.",
     "sv": "Att avsluta rullade blad till en bestämd form — tunn och rak, eller rund. Keemun svart teets smala utseende och Nanjing Yuhua-teets raka nålform fullbordas genom formning.",
     "yue": "把揉捻後嘅葉修整成細直或圓潤等固定形狀嘅工藝。祁門紅茶嘅細條形同南京雨花茶嘅挺直針形都由整形完成。",
-    "si": "රෝල් කළ කොළ සිහින් හා කෙළින් හෝ රවුම් වැනි නියමිත හැඩයකට නිම කිරීමයි. කීමුන් කළු තේවල සිහින් පෙනුම හා නාන්ජිං යූහුවා තේවල කෙළින් ඉඳිකටු හැඩය හැඩගැන්වීමෙන් සම්පූර්ණ වේ."
+    "si": "රෝල් කළ කොළ සිහින් හා කෙළින් හෝ රවුම් වැනි නියමිත හැඩයකට නිම කිරීමයි. කීමුන් කළු තේවල සිහින් පෙනුම හා නාන්ජිං යූහුවා තේවල කෙළින් ඉඳිකටු හැඩය හැඩගැන්වීමෙන් සම්පූර්ණ වේ.",
+    "bn": "গড়ানো পাতাকে নির্দিষ্ট আকারে শেষ করা—পাতলা ও সোজা, বা গোল। কিমুন কালো চায়ের সরু চেহারা ও নানজিং ইউহুয়া চায়ের সোজা সুচের মতো আকার আকার দেওয়ার মাধ্যমেই সম্পূর্ণ হয়।"
    }
   },
   {
@@ -2316,7 +2380,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen kuivaus",
     "sv": "Första torkningen",
     "yue": "初乾",
-    "si": "පළමු වියළීම"
+    "si": "පළමු වියළීම",
+    "bn": "প্রথম শুকানো"
    },
    "def": {
     "ko": "제다에서 처음으로 잎을 말리는 단계. 수분을 크게 줄여 모양을 고정하고, 뒤의 재건(두 번째 건조)이나 덖음으로 이어집니다.",
@@ -2349,7 +2414,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen valmistuksen ensimmäinen kuivausvaihe. Se poistaa suuren osan kosteudesta ja kiinnittää muodon, johtaen toiseen kuivaukseen tai pannupaahdamiseen.",
     "sv": "Det första torkningssteget i tetillverkningen. Det tar bort mycket av fukten och fixerar formen och leder till en andra torkning eller pannrostning.",
     "yue": "製茶中第一次乾燥嘅階段。大幅減少水分、固定形狀，之後接第二次乾燥（復乾）或炒製。",
-    "si": "තේ සෑදීමේ පළමු වියළීමේ අවධියයි. එය තෙතමනයෙන් වැඩි කොටසක් ඉවත් කර හැඩය ස්ථාවර කර දෙවන වියළීමට හෝ තාච්චි බැදීමට මග පාදයි."
+    "si": "තේ සෑදීමේ පළමු වියළීමේ අවධියයි. එය තෙතමනයෙන් වැඩි කොටසක් ඉවත් කර හැඩය ස්ථාවර කර දෙවන වියළීමට හෝ තාච්චි බැදීමට මග පාදයි.",
+    "bn": "চা তৈরিতে শুকানোর প্রথম ধাপ। এটি বেশিরভাগ আর্দ্রতা দূর করে আকার স্থির করে এবং দ্বিতীয় শুকানো বা কড়াইতে ভাজার দিকে নিয়ে যায়।"
    }
   },
   {
@@ -2387,7 +2453,8 @@ window.TEAFaiGlossary = {
     "fi": "Toinen kuivaus",
     "sv": "Andra torkningen",
     "yue": "再乾",
-    "si": "දෙවන වියළීම"
+    "si": "දෙවන වියළීම",
+    "bn": "দ্বিতীয় শুকানো"
    },
    "def": {
     "ko": "초건을 마친 잎을 다시 한 번 건조하는 단계. 남은 수분을 고르게 빼 향을 안정시키고 보관이 잘되게 합니다.",
@@ -2420,7 +2487,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien kuivaaminen vielä kerran ensimmäisen kuivauksen jälkeen. Se vetää jäljellä olevan kosteuden tasaisesti pois, vakauttaa aromin ja auttaa teetä säilymään hyvin.",
     "sv": "Att torka bladen en gång till efter den första torkningen. Det drar ut den återstående fukten jämnt, stabiliserar aromen och hjälper teet att hålla väl.",
     "yue": "初乾後再乾燥一次嘅階段。均勻去除剩餘水分，穩定香氣，讓茶更耐存放。",
-    "si": "පළමු වියළීමෙන් පසු කොළ නැවත වියළීමයි. එය ඉතිරි තෙතමනය ඒකාකාරව ඉවත් කර සුවඳ ස්ථාවර කර තේ හොඳින් කල් තබාගැනීමට උපකාරී වේ."
+    "si": "පළමු වියළීමෙන් පසු කොළ නැවත වියළීමයි. එය ඉතිරි තෙතමනය ඒකාකාරව ඉවත් කර සුවඳ ස්ථාවර කර තේ හොඳින් කල් තබාගැනීමට උපකාරී වේ.",
+    "bn": "প্রথম শুকানোর পর পাতা আবার শুকানো। এটি অবশিষ্ট আর্দ্রতা সমানভাবে বের করে সুগন্ধ স্থিতিশীল করে এবং চা ভালোভাবে সংরক্ষণে সাহায্য করে।"
    }
   },
   {
@@ -2458,7 +2526,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen paahtaminen",
     "sv": "Första bakningen",
     "yue": "初烘",
-    "si": "පළමු පුළුස්සීම"
+    "si": "පළමු පුළුස්සීම",
+    "bn": "প্রথম বেকিং"
    },
    "def": {
     "ko": "준산은침 같은 황차에서 살청 뒤 처음 약한 불로 굽는 단계. 수분을 일부 줄인 뒤 종이에 싸서 민황으로 넘어갑니다.",
@@ -2491,7 +2560,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltaisissa teissä, kuten Junshan Yinzhenissä, ensimmäinen lempeä paahtaminen entsyymien pysäytyksen jälkeen. Se vähentää hieman kosteutta ennen kuin lehdet kääritään paperiin suljettua kellastuttamista (menhuang) varten.",
     "sv": "I gula teer som Junshan Yinzhen, den första milda bakningen efter avdödningen. Den minskar fukten något innan bladen lindas i papper för innesluten gulning (menhuang).",
     "yue": "君山銀針等黃茶喺殺青後第一次用文火烘焙嘅階段。先減少部分水分，再包入紙中進入悶黃。",
-    "si": "ජුන්ෂාන් යින්ජෙන් වැනි කහ තේවල හරිතය නැවැත්වීමෙන් පසු පළමු මෘදු පුළුස්සීමයි. වසා කහ කිරීම සඳහා කොළ කඩදාසිවල ඔතන්නට පෙර එය තෙතමනයෙන් කොටසක් අඩු කරයි."
+    "si": "ජුන්ෂාන් යින්ජෙන් වැනි කහ තේවල හරිතය නැවැත්වීමෙන් පසු පළමු මෘදු පුළුස්සීමයි. වසා කහ කිරීම සඳහා කොළ කඩදාසිවල ඔතන්නට පෙර එය තෙතමනයෙන් කොටසක් අඩු කරයි.",
+    "bn": "জুনশান ইনঝেনের মতো হলুদ চায়ে কিল-গ্রিনের পর প্রথম হালকা বেকিং। মোড়ানো হলুদকরণের (মেনহুয়াং) জন্য কাগজে মোড়ানোর আগে এটি কিছু আর্দ্রতা কমায়।"
    }
   },
   {
@@ -2529,7 +2599,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen kääriminen",
     "sv": "Första inlindningen",
     "yue": "初包",
-    "si": "පළමු ඔතීම"
+    "si": "පළමු ඔතීම",
+    "bn": "প্রথম মোড়ানো"
    },
    "def": {
     "ko": "황차에서 초홍한 잎을 종이에 싸서 따뜻하게 두는 첫 번째 싸둠. 민황이 시작되는 단계로, 잎이 노랗게 변하며 순한 맛이 생깁니다.",
@@ -2562,7 +2633,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltaisessa teessä ensimmäisen kerran paahdettujen lehtien ensimmäinen kääriminen paperiin lämpimänä lepäämään. Siitä suljettu kellastuttaminen (menhuang) alkaa; lehdet kellastuvat ja lempeä maku muodostuu.",
     "sv": "I gult te, den första inlindningen av förstbakade blad i papper för att vila varmt. Där börjar den inneslutna gulningen (menhuang); bladen gulnar och en mild smak bildas.",
     "yue": "黃茶中把初烘後嘅葉包入紙中保溫放置嘅第一次包裹。係悶黃開始嘅階段，葉變黃並產生醇同嘅味道。",
-    "si": "කහ තේවල පළමු වරට පුළුස්සූ කොළ කඩදාසිවල ඔතා උණුසුම්ව තැබීමයි. වසා කහ කිරීම ආරම්භ වන්නේ එතැනින් වන අතර කොළ කහ වී සන්සුන් රසයක් සෑදේ."
+    "si": "කහ තේවල පළමු වරට පුළුස්සූ කොළ කඩදාසිවල ඔතා උණුසුම්ව තැබීමයි. වසා කහ කිරීම ආරම්භ වන්නේ එතැනින් වන අතර කොළ කහ වී සන්සුන් රසයක් සෑදේ.",
+    "bn": "হলুদ চায়ে প্রথম বেক করা পাতা কাগজে মুড়িয়ে গরম অবস্থায় বিশ্রামে রাখা। এখানেই মোড়ানো হলুদকরণ (মেনহুয়াং) শুরু হয়; পাতা হলুদ হয় এবং মোলায়েম স্বাদ তৈরি হয়।"
    }
   },
   {
@@ -2600,7 +2672,8 @@ window.TEAFaiGlossary = {
     "fi": "Uudelleenpaahtaminen",
     "sv": "Ombakning",
     "yue": "復烘",
-    "si": "නැවත පුළුස්සීම"
+    "si": "නැවත පුළුස්සීම",
+    "bn": "পুনরায় বেকিং"
    },
    "def": {
     "ko": "민황을 거친 잎을 다시 굽는 단계. 초홍 뒤 초포(민황)를 마친 잎의 수분을 더 줄이고 향을 다듬어 재포로 이어집니다.",
@@ -2633,7 +2706,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien paahtaminen uudelleen suljetun kellastuttamisen jälkeen. Se vähentää edelleen ensimmäisen käärimisen (menhuang) päättäneiden lehtien kosteutta, hienostaa aromia ja johtaa toiseen käärimiseen.",
     "sv": "Att baka bladen igen efter den inneslutna gulningen. Det minskar ytterligare fukten i blad som avslutat den första inlindningen (menhuang), förfinar aromen och leder till den andra inlindningen.",
     "yue": "悶黃之後再次烘焙嘅階段。把完成初包（悶黃）嘅葉進一步減少水分、修飾香氣，再進入再包。",
-    "si": "වසා කහ කිරීමෙන් පසු කොළ නැවත පුළුස්සීමයි. පළමු ඔතීම අවසන් කළ කොළවල තෙතමනය තවදුරටත් අඩු කර සුවඳ පිරිපහදු කර දෙවන ඔතීමට මග පාදයි."
+    "si": "වසා කහ කිරීමෙන් පසු කොළ නැවත පුළුස්සීමයි. පළමු ඔතීම අවසන් කළ කොළවල තෙතමනය තවදුරටත් අඩු කර සුවඳ පිරිපහදු කර දෙවන ඔතීමට මග පාදයි.",
+    "bn": "মোড়ানো হলুদকরণের পর পাতা আবার বেক করা। এটি প্রথম মোড়ানো (মেনহুয়াং) শেষ করা পাতার আর্দ্রতা আরও কমায়, সুগন্ধ পরিশোধন করে এবং দ্বিতীয় মোড়ানোর দিকে নিয়ে যায়।"
    }
   },
   {
@@ -2671,7 +2745,8 @@ window.TEAFaiGlossary = {
     "fi": "Toinen kääriminen",
     "sv": "Andra inlindningen",
     "yue": "再包",
-    "si": "දෙවන ඔතීම"
+    "si": "දෙවන ඔතීම",
+    "bn": "দ্বিতীয় মোড়ানো"
    },
    "def": {
     "ko": "복홍을 마친 잎을 다시 종이에 싸 두는 단계. 민황을 한 번 더 진행해 황차 특유의 부드러운 단맛을 깊게 합니다.",
@@ -2704,7 +2779,8 @@ window.TEAFaiGlossary = {
     "fi": "Uudelleenpaahdettujen lehtien kääriminen paperiin vielä kerran. Suljettu kellastuttaminen etenee toisen kierroksen ja syventää keltaiselle teelle tyypillistä pehmeää makeutta.",
     "sv": "Att linda de ombakade bladen i papper en gång till. Den inneslutna gulningen går en andra omgång och fördjupar den mjuka sötma som är typisk för gult te.",
     "yue": "把復烘後嘅葉再次包入紙中嘅階段。悶黃再進行一輪，加深黃茶特有嘅柔和甜味。",
-    "si": "නැවත පුළුස්සූ කොළ කඩදාසිවල නැවත ඔතීමයි. වසා කහ කිරීම දෙවන වටයක් සිදු වී කහ තේට ආවේණික මෘදු පැණි රසය ගැඹුරු වේ."
+    "si": "නැවත පුළුස්සූ කොළ කඩදාසිවල නැවත ඔතීමයි. වසා කහ කිරීම දෙවන වටයක් සිදු වී කහ තේට ආවේණික මෘදු පැණි රසය ගැඹුරු වේ.",
+    "bn": "পুনরায় বেক করা পাতা আবার কাগজে মোড়ানো। মোড়ানো হলুদকরণ দ্বিতীয় দফা চলে, হলুদ চায়ের বৈশিষ্ট্যপূর্ণ নরম মিষ্টত্ব গভীর করে।"
    }
   },
   {
@@ -2742,7 +2818,8 @@ window.TEAFaiGlossary = {
     "fi": "Loppukuumentaminen",
     "sv": "Sluteldning",
     "yue": "足火",
-    "si": "අවසන් ගිනි තැබීම"
+    "si": "අවසන් ගිනි තැබීම",
+    "bn": "চূড়ান্ত আগুন"
    },
    "def": {
     "ko": "마지막에 충분히 불을 쐬어 건조를 마무리하는 공정. 준산은침의 마지막 단계로, 수분을 완전히 빼고 향을 고정합니다.",
@@ -2775,7 +2852,8 @@ window.TEAFaiGlossary = {
     "fi": "Päättävä vaihe, jossa lehdet kuumennetaan täysin kuivauksen viimeistelemiseksi. Se on Junshan Yinzhenin viimeinen vaihe, joka vetää kaiken kosteuden pois ja kiinnittää aromin.",
     "sv": "Det avslutande steget där bladen eldas fullt för att avsluta torkningen. Det är Junshan Yinzhenens sista steg, som drar ut all fukt och fixerar aromen.",
     "yue": "最後充分受火、完成乾燥嘅工藝。係君山銀針嘅最後一道工序，徹底去除水分並固定香氣。",
-    "si": "වියළීම නිම කිරීමට කොළ සම්පූර්ණයෙන් රත් කරන අවසන් පියවරයි. එය ජුන්ෂාන් යින්ජෙන් තේවල අවසන් අවධිය වන අතර සියලු තෙතමනය ඉවත් කර සුවඳ ස්ථාවර කරයි."
+    "si": "වියළීම නිම කිරීමට කොළ සම්පූර්ණයෙන් රත් කරන අවසන් පියවරයි. එය ජුන්ෂාන් යින්ජෙන් තේවල අවසන් අවධිය වන අතර සියලු තෙතමනය ඉවත් කර සුවඳ ස්ථාවර කරයි.",
+    "bn": "শুকানো শেষ করতে পাতা পুরোপুরি আগুনে দেওয়ার সমাপনী ধাপ। এটি জুনশান ইনঝেনের শেষ পর্যায়, সব আর্দ্রতা বের করে সুগন্ধ স্থির করে।"
    }
   },
   {
@@ -2813,7 +2891,8 @@ window.TEAFaiGlossary = {
     "fi": "Duimen (kasautus)",
     "sv": "Duimen (stapling)",
     "yue": "堆悶",
-    "si": "ඩුයිමෙන් (ගොඩගැසීම)"
+    "si": "ඩුයිමෙන් (ගොඩගැසීම)",
+    "bn": "দুইমেন (স্তূপকরণ)"
    },
    "def": {
     "ko": "육보차의 일차 가공 공정. 살청하고 처음 유념한 잎을 쌓아 덮어 두면 자체 열과 수분으로 잎이 무르게 익으며, 이후 다시 유념하고 건조합니다. 육보 특유의 부드러운 맛의 바탕이 됩니다.",
@@ -2846,7 +2925,8 @@ window.TEAFaiGlossary = {
     "fi": "Liubao-teen ensisijainen valmistusvaihe. Entsyymien pysäytyksen ja ensimmäisen rullauksen jälkeen lehdet kasataan ja peitetään; niiden oma lämpö ja kosteus pehmentävät ja lempeyttävät niitä ennen toista rullausta ja kuivausta. Se luo pohjan Liubaon pehmeälle maulle.",
     "sv": "Ett primärt bearbetningssteg för Liubao-te. Efter avdödning och en första rullning staplas och täcks bladen; deras egen värme och fukt mjukar och mildrar dem före en andra rullning och torkning. Det lägger grunden för Liubaos mjuka smak.",
     "yue": "六堡茶初製工藝。鮮葉殺青、初揉後堆積蓋住，靠自身嘅熱量同水分使葉變軟熟化，之後復揉、乾燥。呢係六堡茶醇同味道嘅基礎。",
-    "si": "ලියුබාඕ තේවල ප්‍රාථමික සැකසුම් පියවරකි. හරිතය නැවැත්වීමෙන් හා පළමු රෝල් කිරීමෙන් පසු කොළ ගොඩගසා වසා තබයි; ඒවායේම උණුසුම හා තෙතමනය දෙවන රෝල් කිරීමට හා වියළීමට පෙර කොළ මෘදු හා සන්සුන් කරයි. එය ලියුබාඕ තේවල සුමට රසයට පදනම දමයි."
+    "si": "ලියුබාඕ තේවල ප්‍රාථමික සැකසුම් පියවරකි. හරිතය නැවැත්වීමෙන් හා පළමු රෝල් කිරීමෙන් පසු කොළ ගොඩගසා වසා තබයි; ඒවායේම උණුසුම හා තෙතමනය දෙවන රෝල් කිරීමට හා වියළීමට පෙර කොළ මෘදු හා සන්සුන් කරයි. එය ලියුබාඕ තේවල සුමට රසයට පදනම දමයි.",
+    "bn": "লিউবাও চায়ের প্রাথমিক প্রক্রিয়াকরণের ধাপ। কিল-গ্রিন ও প্রথম রোলিংয়ের পর পাতা স্তূপ করে ঢেকে রাখা হয়; নিজেদের তাপ ও আর্দ্রতা দ্বিতীয় রোলিং ও শুকানোর আগে সেগুলোকে নরম ও মোলায়েম করে। এটি লিউবাওয়ের মসৃণ স্বাদের ভিত্তি তৈরি করে।"
    }
   },
   {
@@ -2884,7 +2964,8 @@ window.TEAFaiGlossary = {
     "fi": "Höyrypuristus",
     "sv": "Ångpressning",
     "yue": "蒸壓",
-    "si": "වාෂ්පයෙන් තද කිරීම"
+    "si": "වාෂ්පයෙන් තද කිරීම",
+    "bn": "ভাপ-চাপ"
    },
    "def": {
     "ko": "육보차 정제 공정. 악퇴를 마친 차를 증기로 쪄서 부드럽게 한 뒤 대나무 광주리에 눌러 담는 것으로, 광주리째 진화(숙성)시켜 출하합니다.",
@@ -2917,7 +2998,8 @@ window.TEAFaiGlossary = {
     "fi": "Liubao-teen jalostusvaihe. Märkäkasautuksen jälkeen tee höyrytetään pehmeäksi ja puristetaan bambukoreihin, joissa sitä ikäännytetään (chen hua) ennen lähetystä.",
     "sv": "Ett förädlingssteg för Liubao-te. Efter våtstaplingen ångas teet mjukt och pressas i bambukorgar, där det lagras (chen hua) före leverans.",
     "yue": "六堡茶精製工藝。渥堆後嘅茶用蒸汽蒸軟，再壓入竹簍中，連簍陳化後出廠。",
-    "si": "ලියුබාඕ තේවල පිරිපහදු කිරීමේ පියවරකි. තෙත් ගොඩගැසීමෙන් පසු තේ මෘදු වන සේ වාෂ්පයෙන් තම්බා උණ බම්බු කූඩවලට තද කරනු ලබන අතර යැවීමට පෙර එම කූඩවලම වයස්ගත කෙරේ."
+    "si": "ලියුබාඕ තේවල පිරිපහදු කිරීමේ පියවරකි. තෙත් ගොඩගැසීමෙන් පසු තේ මෘදු වන සේ වාෂ්පයෙන් තම්බා උණ බම්බු කූඩවලට තද කරනු ලබන අතර යැවීමට පෙර එම කූඩවලම වයස්ගත කෙරේ.",
+    "bn": "লিউবাও চায়ের পরিশোধন ধাপ। ভেজা স্তূপকরণের পর চা ভাপে নরম করে বাঁশের ঝুড়িতে চাপ দেওয়া হয়, যেখানে পাঠানোর আগে এটি বার্ধক্যপ্রাপ্ত (ছেন হুয়া) হয়।"
    }
   },
   {
@@ -2955,7 +3037,8 @@ window.TEAFaiGlossary = {
     "fi": "Banpian (lehtien erottelu)",
     "sv": "Banpian (bladseparering)",
     "yue": "扳片",
-    "si": "බාන්පියාන් (කොළ වෙන් කිරීම)"
+    "si": "බාන්පියාන් (කොළ වෙන් කිරීම)",
+    "bn": "বানপিয়ান (পাতা আলাদা করা)"
    },
    "def": {
     "ko": "육안과편의 첫 공정. 싹과 줄기를 떼어 내고 잎사귀(편)만 골라 남기는 일로, 잎만으로 만드는 과편차의 출발점입니다.",
@@ -2988,7 +3071,8 @@ window.TEAFaiGlossary = {
     "fi": "Lu'an Guapianin ensimmäinen vaihe. Silmut ja varret poistetaan ja vain lehtilavat (pian) säilytetään — pelkistä lehdistä tehdyn teen lähtökohta.",
     "sv": "Det första steget för Lu'an Guapian. Knoppar och stjälkar tas bort och bara bladskivorna (pian) behålls — startpunkten för detta te gjort enbart av blad.",
     "yue": "六安瓜片嘅第一道工藝。去掉芽同梗，只留下葉片（片），係呢款只用葉製成嘅茶嘅起點。",
-    "si": "ලූආන් ගුවාපියාන් තේවල පළමු පියවරයි. අංකුර හා කඳන් ඉවත් කර කොළ තල පමණක් රැකගැනේ; කොළවලින් පමණක් සෑදෙන මෙම තේවල ආරම්භය එයයි."
+    "si": "ලූආන් ගුවාපියාන් තේවල පළමු පියවරයි. අංකුර හා කඳන් ඉවත් කර කොළ තල පමණක් රැකගැනේ; කොළවලින් පමණක් සෑදෙන මෙම තේවල ආරම්භය එයයි.",
+    "bn": "লু'আন গুয়াপিয়ানের প্রথম ধাপ। কুঁড়ি ও ডাঁটা সরিয়ে শুধু পাতার ফলক (পিয়ান) রাখা হয়—শুধু পাতা দিয়ে তৈরি এই চায়ের সূচনা বিন্দু।"
    }
   },
   {
@@ -3026,7 +3110,8 @@ window.TEAFaiGlossary = {
     "fi": "Maohuo (ensimmäinen tuli)",
     "sv": "Maohuo (första elden)",
     "yue": "毛火",
-    "si": "මාවෝහුවෝ (පළමු ගින්න)"
+    "si": "මාවෝහුවෝ (පළමු ගින්න)",
+    "bn": "মাওহুও (প্রথম আগুন)"
    },
    "def": {
     "ko": "육안과편을 숯불로 구울 때의 첫 번째 불. 홍배의 첫 단계로, 잎의 수분을 줄이며 시작합니다.",
@@ -3059,7 +3144,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen Lu'an Guapianin hiilikuumennuksista. Se aloittaa paahtamisen (hongbei) ja vähentää lehtien kosteutta.",
     "sv": "Den första av kol-eldningarna för Lu'an Guapian. Den inleder rostningen (hongbei) och minskar bladens fukt.",
     "yue": "六安瓜片用炭火烘焙時嘅第一道火。係烘焙嘅第一階段，先減少葉嘅水分。",
-    "si": "ලූආන් ගුවාපියාන් සඳහා අඟුරු ගිනි තැබීම්වලින් පළමුවැන්නයි. එය බැදීම ආරම්භ කර කොළවල තෙතමනය අඩු කරයි."
+    "si": "ලූආන් ගුවාපියාන් සඳහා අඟුරු ගිනි තැබීම්වලින් පළමුවැන්නයි. එය බැදීම ආරම්භ කර කොළවල තෙතමනය අඩු කරයි.",
+    "bn": "লু'আন গুয়াপিয়ানের কাঠকয়লার আগুনগুলোর প্রথমটি। এটি রোস্টিং (হংবেই) শুরু করে পাতার আর্দ্রতা কমায়।"
    }
   },
   {
@@ -3097,7 +3183,8 @@ window.TEAFaiGlossary = {
     "fi": "Xiaohuo (pieni tuli)",
     "sv": "Xiaohuo (liten eld)",
     "yue": "小火",
-    "si": "ෂියාඕහුවෝ (කුඩා ගින්න)"
+    "si": "ෂියාඕහුවෝ (කුඩා ගින්න)",
+    "bn": "শিয়াওহুও (ছোট আগুন)"
    },
    "def": {
     "ko": "육안과편 홍배의 두 번째 불. 모화보다 약한 불로 천천히 말려 잎의 향을 끌어올립니다.",
@@ -3130,7 +3217,8 @@ window.TEAFaiGlossary = {
     "fi": "Toinen kuumennus Lu'an Guapianin paahtamisessa. Maohuota lempeämpi tuli kuivaa lehdet hitaasti ja nostaa niiden aromia.",
     "sv": "Den andra eldningen i Lu'an Guapians rostning. En mildare eld än maohuo torkar bladen långsamt och lyfter deras arom.",
     "yue": "六安瓜片烘焙嘅第二道火。比毛火更弱嘅火慢慢烘乾，提起葉嘅香氣。",
-    "si": "ලූආන් ගුවාපියාන් බැදීමේ දෙවන ගිනි තැබීමයි. මාවෝහුවෝට වඩා මෘදු ගින්නක් කොළ සෙමින් වියළා ඒවායේ සුවඳ ඉහළ නංවයි."
+    "si": "ලූආන් ගුවාපියාන් බැදීමේ දෙවන ගිනි තැබීමයි. මාවෝහුවෝට වඩා මෘදු ගින්නක් කොළ සෙමින් වියළා ඒවායේ සුවඳ ඉහළ නංවයි.",
+    "bn": "লু'আন গুয়াপিয়ানের রোস্টিংয়ে দ্বিতীয় আগুন। মাওহুওয়ের চেয়ে হালকা আগুন পাতা ধীরে শুকায় এবং সুগন্ধ বাড়ায়।"
    }
   },
   {
@@ -3168,7 +3256,8 @@ window.TEAFaiGlossary = {
     "fi": "Laohuo (vanha tuli)",
     "sv": "Laohuo (gammal eld)",
     "yue": "老火",
-    "si": "ලාඕහුවෝ (පැරණි ගින්න)"
+    "si": "ලාඕහුවෝ (පැරණි ගින්න)",
+    "bn": "লাওহুও (পুরনো আগুন)"
    },
    "def": {
     "ko": "육안과편 홍배의 마지막 불. 대나무 광주리에 잎을 담아 가장 센 숯불로 단번에 구워내 과편 특유의 향을 입힙니다.",
@@ -3201,7 +3290,8 @@ window.TEAFaiGlossary = {
     "fi": "Viimeinen kuumennus Lu'an Guapianin paahtamisessa. Bambukorissa olevat lehdet paahdetaan kerralla voimakkaimmalla hiilitulella, mikä antaa Guapianille sen tunnusomaisen aromin.",
     "sv": "Den sista eldningen i Lu'an Guapians rostning. Blad i en bambukorg rostas på en gång över den starkaste kolelden, vilket ger Guapian dess signaturarom.",
     "yue": "六安瓜片烘焙嘅最後一道火。把葉裝入竹籃，用最旺嘅炭火一次烘成，賦予瓜片特有嘅香氣。",
-    "si": "ලූආන් ගුවාපියාන් බැදීමේ අවසන් ගිනි තැබීමයි. උණ බම්බු කූඩයක ඇති කොළ ශක්තිමත්ම අඟුරු ගින්න මත එකවර බදින අතර ගුවාපියාන්ට ආවේණික සුවඳ ලැබේ."
+    "si": "ලූආන් ගුවාපියාන් බැදීමේ අවසන් ගිනි තැබීමයි. උණ බම්බු කූඩයක ඇති කොළ ශක්තිමත්ම අඟුරු ගින්න මත එකවර බදින අතර ගුවාපියාන්ට ආවේණික සුවඳ ලැබේ.",
+    "bn": "লু'আন গুয়াপিয়ানের রোস্টিংয়ে শেষ আগুন। বাঁশের ঝুড়ির পাতা সবচেয়ে শক্তিশালী কাঠকয়লার আগুনে একবারে ভাজা হয়, গুয়াপিয়ানকে তার স্বতন্ত্র সুগন্ধ দেয়।"
    }
   },
   {
@@ -3239,7 +3329,8 @@ window.TEAFaiGlossary = {
     "fi": "Fahua (kukinta)",
     "sv": "Fahua (blomning)",
     "yue": "發花",
-    "si": "ෆාහුවා (මල් පිපීම)"
+    "si": "ෆාහුවා (මල් පිපීම)",
+    "bn": "ফাহুয়া (ফুল ফোটা)"
    },
    "def": {
     "ko": "복전차 등 흑차를 일정한 온도와 습도에서 건조·숙성할 때 금화균이 꽃처럼 피어나는 공정. 금화가 많을수록 좋다고 보며, 부드럽고 순한 맛을 냅니다.",
@@ -3272,7 +3363,8 @@ window.TEAFaiGlossary = {
     "fi": "Tummissa teissä, kuten Fuzhuanissa, vaihe, jossa kultakukkasieni kukkii kuin kukat teen kuivuessa ja kypsyessä määrätyssä lämpötilassa ja kosteudessa. Mitä enemmän kultakukkia, sitä parempana sitä pidetään, ja ne antavat pehmeän, lempeän maun.",
     "sv": "I mörka teer som Fuzhuan, steget där guldblomssvampen blommar som blommor medan teet torkar och mognar vid bestämd temperatur och fuktighet. Fler guldblommor anses bättre, och de ger en mjuk, mild smak.",
     "yue": "茯磚茶等黑茶喺一定溫度同濕度下乾燥、陳化時，金花菌如花般綻放嘅工藝。金花越多越被認為品質越好，味道都更柔和醇順。",
-    "si": "ෆුජුවාන් වැනි අඳුරු තේවල නියමිත උෂ්ණත්වයක හා ආර්ද්‍රතාවයක තේ වියළී පරිණත වන අතර රන් මල් දිලීරය මල් මෙන් පිපෙන අවධියයි. රන් මල් වැඩි වීම වඩා හොඳ ලෙස සැලකෙන අතර ඒවා මෘදු, සන්සුන් රසයක් ලබා දෙයි."
+    "si": "ෆුජුවාන් වැනි අඳුරු තේවල නියමිත උෂ්ණත්වයක හා ආර්ද්‍රතාවයක තේ වියළී පරිණත වන අතර රන් මල් දිලීරය මල් මෙන් පිපෙන අවධියයි. රන් මල් වැඩි වීම වඩා හොඳ ලෙස සැලකෙන අතර ඒවා මෘදු, සන්සුන් රසයක් ලබා දෙයි.",
+    "bn": "ফুঝুয়ানের মতো গাঢ় চায়ে সেই পর্যায় যেখানে নির্দিষ্ট তাপমাত্রা ও আর্দ্রতায় চা শুকানো ও পরিপক্ব হওয়ার সময় সোনালি-ফুল ছত্রাক ফুলের মতো ফোটে। বেশি সোনালি ফুল ভালো বলে মনে করা হয়, এবং সেগুলো নরম, মোলায়েম স্বাদ দেয়।"
    }
   },
   {
@@ -3310,7 +3402,8 @@ window.TEAFaiGlossary = {
     "fi": "Kolme paahtoa, kolme rullausta",
     "sv": "Tre rostningar, tre rullningar",
     "yue": "三炒三揉",
-    "si": "තුන් වරක් බැදීම, තුන් වරක් රෝල් කිරීම"
+    "si": "තුන් වරක් බැදීම, තුන් වරක් රෝල් කිරීම",
+    "bn": "তিন ভাজা, তিন রোলিং"
    },
    "def": {
     "ko": "몽정감로 같은 고급 녹차의 전통 제법. 솥에서 세 번 덖고(삼초) 세 번 비비는(삼유) 과정을 거쳐 잎을 곱고 균일하게 만듭니다.",
@@ -3343,7 +3436,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen tekniikka hienoille vihreille teille, kuten Mengding Ganlulle. Lehdet pannupaahdetaan kolme kertaa (san chao) ja rullataan kolme kertaa (san rou), mikä tekee niistä hienoja ja tasaisia.",
     "sv": "En traditionell teknik för fina gröna teer som Mengding Ganlu. Bladen pannrostas tre gånger (san chao) och rullas tre gånger (san rou), vilket gör dem fina och jämna.",
     "yue": "蒙頂甘露等高級綠茶嘅傳統製法。喺鍋中炒三次（三炒）、揉三次（三揉），使葉細緻均勻。",
-    "si": "මෙංඩිං ගන්ලූ වැනි සියුම් හරිත තේ සඳහා සාම්ප්‍රදායික ක්‍රමයකි. කොළ තුන් වතාවක් තාච්චියේ බැද තුන් වතාවක් රෝල් කරන අතර එමගින් ඒවා සියුම් හා ඒකාකාර වේ."
+    "si": "මෙංඩිං ගන්ලූ වැනි සියුම් හරිත තේ සඳහා සාම්ප්‍රදායික ක්‍රමයකි. කොළ තුන් වතාවක් තාච්චියේ බැද තුන් වතාවක් රෝල් කරන අතර එමගින් ඒවා සියුම් හා ඒකාකාර වේ.",
+    "bn": "মেংদিং গানলুর মতো উৎকৃষ্ট সবুজ চায়ের ঐতিহ্যবাহী কৌশল। পাতা তিনবার কড়াইতে ভাজা (সান ছাও) ও তিনবার গড়ানো (সান রৌ) হয়, ফলে সূক্ষ্ম ও সমান হয়।"
    }
   },
   {
@@ -3381,7 +3475,8 @@ window.TEAFaiGlossary = {
     "fi": "Xunzhi (kukkatuoksuttaminen)",
     "sv": "Xunzhi (blomdoftsättning)",
     "yue": "窨製",
-    "si": "ෂුන්ජි (මල් සුවඳ ගැන්වීම)"
+    "si": "ෂුන්ජි (මල් සුවඳ ගැන්වීම)",
+    "bn": "শুনঝি (ফুলের সুগন্ধি করা)"
    },
    "def": {
     "ko": "찻잎과 생화를 층층이 겹쳐 쌓아 꽃향이 잎에 배게 하는 전통 가향법. 자스민차가 대표적이며, 꽃을 갈아 넣으며 여러 차례 반복하면 향이 깊어집니다.",
@@ -3414,7 +3509,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen tuoksuttamismenetelmä, jossa teenlehdet kerrostetaan tuoreilla kukilla, jotta lehdet imevät kukkaistuoksun. Jasmiinitee on klassinen esimerkki; prosessin toistaminen tuoreilla kukilla syventää tuoksua.",
     "sv": "Den traditionella doftsättningsmetoden där teblad varvas med färska blommor så att bladen absorberar blomdoften. Jasminté är det klassiska exemplet; att upprepa processen med färska blommor fördjupar doften.",
     "yue": "把茶葉同鮮花層層相疊、讓花香滲入葉嘅傳統加香法。茉莉花茶係代表，反覆更換鮮花多次窨製，香氣更深。",
-    "si": "කොළ මල් සුවඳ උරාගන්නා සේ තේ කොළ නැවුම් මල් සමඟ තට්ටු කර තැබීමේ සාම්ප්‍රදායික සුවඳ ගැන්වීමේ ක්‍රමයයි. පිච්ච තේ සම්භාව්‍ය උදාහරණය වන අතර නැවුම් මල් සමඟ ක්‍රියාවලිය නැවත කිරීමෙන් සුවඳ ගැඹුරු වේ."
+    "si": "කොළ මල් සුවඳ උරාගන්නා සේ තේ කොළ නැවුම් මල් සමඟ තට්ටු කර තැබීමේ සාම්ප්‍රදායික සුවඳ ගැන්වීමේ ක්‍රමයයි. පිච්ච තේ සම්භාව්‍ය උදාහරණය වන අතර නැවුම් මල් සමඟ ක්‍රියාවලිය නැවත කිරීමෙන් සුවඳ ගැඹුරු වේ.",
+    "bn": "তাজা ফুলের সঙ্গে চা পাতার স্তর সাজিয়ে পাতায় ফুলের গন্ধ শোষণ করানোর ঐতিহ্যবাহী সুগন্ধি পদ্ধতি। জুঁই চা ধ্রুপদি উদাহরণ; তাজা ফুল দিয়ে প্রক্রিয়াটি পুনরাবৃত্তি করলে সুগন্ধ গভীর হয়।"
    }
   },
   {
@@ -3452,7 +3548,8 @@ window.TEAFaiGlossary = {
     "fi": "Kivimylly",
     "sv": "Stenkvarn",
     "yue": "石碾",
-    "si": "ගල් මෝල"
+    "si": "ගල් මෝල",
+    "bn": "পাথরের জাঁতা"
    },
    "def": {
     "ko": "텐차를 가루로 가는 돌 맷돌. 천천히 갈아야 열이 오르지 않아 말차의 색과 향이 상하지 않으며, 한 시간에 수십 그램밖에 못 갈 만큼 느립니다.",
@@ -3485,7 +3582,8 @@ window.TEAFaiGlossary = {
     "fi": "Kivimylly, joka jauhaa tenchan jauheeksi. Hidas jauhaminen estää lämmön nousun, joten matchan väri ja aromi eivät vahingoitu — se on niin hidasta, että tunnissa jauhetaan vain muutama kymmenen grammaa.",
     "sv": "Stenkvarnen som mal tencha till pulver. Långsam malning hindrar värmen från att stiga, så matchans färg och arom skadas inte — det går så långsamt att bara några tiotal gram mals per timme.",
     "yue": "把碾茶磨成粉嘅石磨。慢磨先唔會升溫，抹茶嘅顏色同香氣先唔會受損；慢到每小時只能磨出幾十克。",
-    "si": "ටෙන්චා කුඩු බවට අඹරන ගල් මෝලයි. සෙමින් ඇඹරීමෙන් උණුසුම වැඩි වීම වළක්වන බැවින් මච්චා වර්ණයට හා සුවඳට හානි නොවේ; එය කොතරම් සෙමින් සිදුවේද යත් පැයකට අඹරන්නේ ග්‍රෑම් දස ගණනක් පමණි."
+    "si": "ටෙන්චා කුඩු බවට අඹරන ගල් මෝලයි. සෙමින් ඇඹරීමෙන් උණුසුම වැඩි වීම වළක්වන බැවින් මච්චා වර්ණයට හා සුවඳට හානි නොවේ; එය කොතරම් සෙමින් සිදුවේද යත් පැයකට අඹරන්නේ ග්‍රෑම් දස ගණනක් පමණි.",
+    "bn": "তেনচা গুঁড়ো করার পাথরের জাঁতা। ধীরে পেষণে তাপ বাড়ে না, ফলে মাচার রঙ ও সুগন্ধের ক্ষতি হয় না—এটি এত ধীর যে প্রতি ঘণ্টায় মাত্র কয়েক ডজন গ্রাম পেষণ করা যায়।"
    }
   },
   {
@@ -3523,7 +3621,8 @@ window.TEAFaiGlossary = {
     "fi": "Seitsemän tähden uuni",
     "sv": "Sjustjärnsspisen",
     "yue": "七星竈",
-    "si": "තාරකා හතේ උදුන"
+    "si": "තාරකා හතේ උදුන",
+    "bn": "সাত-তারা চুলা"
    },
    "def": {
     "ko": "안화 흑차를 소나무 연기로 건조할 때 쓰는 전통 화로. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
@@ -3556,7 +3655,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen uuni, jota käytetään Anhuan tumman teen kuivaamiseen männynsavulla. Seitsemän aukkoa säätelevät tulta ja savua, jotta lehdet saavat männynsavuaromin (song yan xiang).",
     "sv": "Den traditionella spis som används för att torka Anhua mörkt te med tallrök. Sju öppningar reglerar eld och rök så att bladen får en tallrökarom (song yan xiang).",
     "yue": "安化黑茶用松煙乾燥時嘅傳統竈。七個孔洞調節火同煙，讓葉帶上松煙香。",
-    "si": "පයින් දුමෙන් ආන්හුවා අඳුරු තේ වියළීමට භාවිත කරන සාම්ප්‍රදායික උදුනයි. විවර හතක් ගින්න හා දුම පාලනය කරන අතර කොළවලට පයින් දුම් සුවඳක් ලැබේ."
+    "si": "පයින් දුමෙන් ආන්හුවා අඳුරු තේ වියළීමට භාවිත කරන සාම්ප්‍රදායික උදුනයි. විවර හතක් ගින්න හා දුම පාලනය කරන අතර කොළවලට පයින් දුම් සුවඳක් ලැබේ.",
+    "bn": "পাইন ধোঁয়া দিয়ে আনহুয়া গাঢ় চা শুকাতে ব্যবহৃত ঐতিহ্যবাহী চুলা। সাতটি মুখ আগুন ও ধোঁয়া নিয়ন্ত্রণ করে যাতে পাতা পাইন-ধোঁয়ার সুগন্ধ (সং ইয়ান শিয়াং) পায়।"
    }
   },
   {
@@ -3594,7 +3694,8 @@ window.TEAFaiGlossary = {
     "fi": "Yksi silmu ja yksi lehti",
     "sv": "En knopp och ett blad",
     "yue": "一芽一葉",
-    "si": "එක් අංකුරයක් හා එක් කොළයක්"
+    "si": "එක් අංකුරයක් හා එක් කොළයක්",
+    "bn": "একটি কুঁড়ি ও একটি পাতা"
    },
    "def": {
     "ko": "싹 하나에 잎 하나를 딴 고급 채엽 기준. 어린잎의 부드러움과 또렷한 향을 함께 얻습니다.",
@@ -3627,7 +3728,8 @@ window.TEAFaiGlossary = {
     "fi": "Hieno poimintastandardi: yksi silmu ja yksi lehti. Se säilyttää nuoren kasvun herkkyyden ja kirkkaamman aromin.",
     "sv": "En fin plockningsstandard: en knopp med ett blad. Den bevarar det unga skottets spädhet med en klarare arom.",
     "yue": "只採一芽一葉嘅高級採摘標準。兼具嫩芽嘅柔嫩同更清晰嘅香氣。",
-    "si": "සියුම් කැඩීමේ ප්‍රමිතියකි: එක් කොළයක් සමඟ එක් අංකුරයකි. එය තරුණ දල්ලෙහි මෘදු බව පැහැදිලි සුවඳක් සමඟ රැකගනී."
+    "si": "සියුම් කැඩීමේ ප්‍රමිතියකි: එක් කොළයක් සමඟ එක් අංකුරයකි. එය තරුණ දල්ලෙහි මෘදු බව පැහැදිලි සුවඳක් සමඟ රැකගනී.",
+    "bn": "উৎকৃষ্ট পাতা তোলার মান: একটি পাতাসহ একটি কুঁড়ি। এটি তরুণ বৃদ্ধির কোমলতা ও স্পষ্ট সুগন্ধ ধরে রাখে।"
    }
   },
   {
@@ -3665,7 +3767,8 @@ window.TEAFaiGlossary = {
     "fi": "Yksittäinen silmu",
     "sv": "Enskild knopp",
     "yue": "單芽",
-    "si": "තනි අංකුරය"
+    "si": "තනි අංකුරය",
+    "bn": "একক কুঁড়ি"
    },
    "def": {
     "ko": "잎이 펴지기 전 싹만 딴 것. 백호은침처럼 귀하고 여린 맛이 납니다.",
@@ -3698,7 +3801,8 @@ window.TEAFaiGlossary = {
     "fi": "Vain avautumattoman silmun poimiminen. Siitä tehdään harvinaisia, herkkiä teitä, kuten Baihao Yinzhen (Silver Needle).",
     "sv": "Att plocka bara den oöppnade knoppen. Det ger sällsynta, delikata teer som Baihao Yinzhen (Silver Needle).",
     "yue": "只採摘尚未展開嘅茶芽。能做出白毫銀針呢類稀有而細緻嘅茶。",
-    "si": "නොපිපුණු අංකුරය පමණක් කැඩීමයි. බායිහාඕ යින්ජෙන් හෙවත් රිදී ඉඳිකටු වැනි දුර්ලභ, සියුම් තේ එමගින් සෑදේ."
+    "si": "නොපිපුණු අංකුරය පමණක් කැඩීමයි. බායිහාඕ යින්ජෙන් හෙවත් රිදී ඉඳිකටු වැනි දුර්ලභ, සියුම් තේ එමගින් සෑදේ.",
+    "bn": "শুধু না-ফোটা কুঁড়ি তোলা। এতে বাইহাও ইনঝেন (সিলভার নিডল)-এর মতো দুর্লভ, সূক্ষ্ম চা তৈরি হয়।"
    }
   },
   {
@@ -3736,7 +3840,8 @@ window.TEAFaiGlossary = {
     "fi": "Suurilehtinen lajike",
     "sv": "Storbladig sort",
     "yue": "大葉種",
-    "si": "විශාල කොළ ප්‍රභේදය"
+    "si": "විශාල කොළ ප්‍රභේදය",
+    "bn": "বড়-পাতার জাত"
    },
    "def": {
     "ko": "잎이 큰 차나무 품종군. 운남과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
@@ -3769,7 +3874,8 @@ window.TEAFaiGlossary = {
     "fi": "Suurilehtiset teelajikkeet, yleisiä Yunnanissa ja Assamissa. Niistä hautuu vahvoja, täyteläisiä teitä.",
     "sv": "Tesorter med stora blad, vanliga i Yunnan och Assam. De bryggs till starka, fylliga teer.",
     "yue": "葉片較大嘅茶樹品種羣，常見於雲南同阿薩姆。沖泡出嘅茶味道濃強、厚實。",
-    "si": "යුන්නාන් හා අසාම්හි බහුල විශාල කොළ ඇති තේ ප්‍රභේදයයි. ඒවා ශක්තිමත්, පූර්ණ රසැති තේ පෙරයි."
+    "si": "යුන්නාන් හා අසාම්හි බහුල විශාල කොළ ඇති තේ ප්‍රභේදයයි. ඒවා ශක්තිමත්, පූර්ණ රසැති තේ පෙරයි.",
+    "bn": "বড় পাতাযুক্ত চায়ের জাত, ইউনান ও আসামে সাধারণ। এগুলো শক্তিশালী, পূর্ণ দেহযুক্ত চা তৈরি করে।"
    }
   },
   {
@@ -3807,7 +3913,8 @@ window.TEAFaiGlossary = {
     "fi": "Pienilehtinen lajike",
     "sv": "Småbladig sort",
     "yue": "小葉種",
-    "si": "කුඩා කොළ ප්‍රභේදය"
+    "si": "කුඩා කොළ ප්‍රභේදය",
+    "bn": "ছোট-পাতার জাত"
    },
    "def": {
     "ko": "잎이 작은 차나무 품종군. 대만 우롱과 중국 강남의 녹차에 많고, 섬세한 향이 특징입니다.",
@@ -3840,7 +3947,8 @@ window.TEAFaiGlossary = {
     "fi": "Pienilehtiset teelajikkeet, yleisiä taiwanilaisissa oolongeissa ja Jiangnanin vihreissä teissä. Niitä arvostetaan herkästä aromista.",
     "sv": "Tesorter med små blad, vanliga i taiwanesiska oolonger och Jiangnans gröna teer. De prisas för delikat arom.",
     "yue": "葉片較小嘅茶樹品種羣，常見於台灣烏龍同江南綠茶。以細緻嘅香氣見長。",
-    "si": "තායිවාන ඌලොං හා ජියාංනාන් හරිත තේවල බහුල කුඩා කොළ ඇති තේ ප්‍රභේදයයි. සියුම් සුවඳ සඳහා ඒවා අගය කෙරේ."
+    "si": "තායිවාන ඌලොං හා ජියාංනාන් හරිත තේවල බහුල කුඩා කොළ ඇති තේ ප්‍රභේදයයි. සියුම් සුවඳ සඳහා ඒවා අගය කෙරේ.",
+    "bn": "ছোট পাতাযুক্ত চায়ের জাত, তাইওয়ানি উলং ও জিয়াংনান সবুজ চায়ে সাধারণ। সূক্ষ্ম সুগন্ধের জন্য এগুলো মূল্যবান।"
    }
   },
   {
@@ -3878,7 +3986,8 @@ window.TEAFaiGlossary = {
     "fi": "Assamica",
     "sv": "Assamica",
     "yue": "阿薩姆種",
-    "si": "අසාමිකා"
+    "si": "අසාමිකා",
+    "bn": "আসামিকা"
    },
    "def": {
     "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카). 인도 아쌈과 운남 차의 뿌리입니다.",
@@ -3911,7 +4020,8 @@ window.TEAFaiGlossary = {
     "fi": "Teekasvin suurilehtinen muunnos, Camellia sinensis var. assamica. Se on Assamin ja Yunnanin teiden juuri.",
     "sv": "Teplantans storbladiga varietet, Camellia sinensis var. assamica. Den är roten till Assam- och Yunnan-teerna.",
     "yue": "茶樹嘅大葉變種，學名 Camellia sinensis var. assamica。係阿薩姆茶同雲南茶嘅源頭。",
-    "si": "තේ ශාකයේ විශාල කොළ ප්‍රභේදයයි. එය අසාම් හා යුන්නාන් තේවල මූලය වේ."
+    "si": "තේ ශාකයේ විශාල කොළ ප්‍රභේදයයි. එය අසාම් හා යුන්නාන් තේවල මූලය වේ.",
+    "bn": "চা গাছের বড়-পাতার জাত, ক্যামেলিয়া সিনেনসিস ভার. আসামিকা। এটি আসাম ও ইউনান চায়ের মূল।"
    }
   },
   {
@@ -3949,7 +4059,8 @@ window.TEAFaiGlossary = {
     "fi": "Mingqian (ennen Qingmingiä)",
     "sv": "Mingqian (före Qingming)",
     "yue": "明前",
-    "si": "මිංචියාන් (චිංමිංට පෙර)"
+    "si": "මිංචියාන් (චිංමිංට පෙර)",
+    "bn": "মিংছিয়ান (ছিংমিংয়ের আগে)"
    },
    "def": {
     "ko": "청명(4월 초) 전에 딴 차. 겨울을 난 첫 싹이라 양이 적고 값이 높으며 맛이 여립니다.",
@@ -3982,7 +4093,8 @@ window.TEAFaiGlossary = {
     "fi": "Ennen huhtikuun alun Qingming-juhlaa poimittu tee. Talven jälkeiset ensimmäiset silmut ovat niukkoja, kalliita ja herkkiä.",
     "sv": "Te plockat före Qingming-festivalen i början av april. De första knopparna efter vintern är sällsynta, dyra och späda.",
     "yue": "喺清明（四月初）之前採製嘅茶。越冬後嘅第一批嫩芽產量稀少、價格高，味道細嫩。",
-    "si": "අප්‍රේල් මුල චිංමිං උත්සවයට පෙර කඩාගත් තේය. ශීත ඍතුවෙන් පසු පළමු අංකුර දුර්ලභ, මිල අධික හා මෘදුය."
+    "si": "අප්‍රේල් මුල චිංමිං උත්සවයට පෙර කඩාගත් තේය. ශීත ඍතුවෙන් පසු පළමු අංකුර දුර්ලභ, මිල අධික හා මෘදුය.",
+    "bn": "এপ্রিলের শুরুতে ছিংমিং উৎসবের আগে তোলা চা। শীতের পর প্রথম কুঁড়ি দুর্লভ, দামি ও কোমল।"
    }
   },
   {
@@ -4020,7 +4132,8 @@ window.TEAFaiGlossary = {
     "fi": "Yuqian (ennen Guyuta)",
     "sv": "Yuqian (före Guyu)",
     "yue": "雨前",
-    "si": "යූචියාන් (ගූයූට පෙර)"
+    "si": "යූචියාන් (ගූයූට පෙර)",
+    "bn": "ইউছিয়ান (গুইউয়ের আগে)"
    },
    "def": {
     "ko": "곡우 전에 딴 차를 가리키는 말로, 한국에서는 첫물차의 이름으로 널리 쓰입니다. 중국에서는 청명과 곡우 사이에 딴 차를 말합니다.",
@@ -4053,7 +4166,8 @@ window.TEAFaiGlossary = {
     "fi": "Ennen Guyuta (viljasadetta) poimittu tee. Koreassa sana nimeää itse ensimmäisen sadon; Kiinassa se tarkoittaa Qingmingin ja Guyun välillä poimittua teetä.",
     "sv": "Te plockat före Guyu (spannmålsregnet). I Korea betecknar ordet själva den första skörden; i Kina betyder det te plockat mellan Qingming och Guyu.",
     "yue": "喺穀雨之前採製嘅茶。喺韓國，呢個詞指嘅就係頭水茶本身；喺中國，則指清明到穀雨之間採製嘅茶。",
-    "si": "ගූයූ හෙවත් ධාන්ය වැස්සට පෙර කඩාගත් තේය. කොරියාවේ මෙම වචනය පළමු අස්වැන්නම නම් කරන අතර චීනයේ එය චිංමිං හා ගූයූ අතර කඩාගත් තේ අදහස් කරයි."
+    "si": "ගූයූ හෙවත් ධාන්ය වැස්සට පෙර කඩාගත් තේය. කොරියාවේ මෙම වචනය පළමු අස්වැන්නම නම් කරන අතර චීනයේ එය චිංමිං හා ගූයූ අතර කඩාගත් තේ අදහස් කරයි.",
+    "bn": "গুইউ (শস্য বৃষ্টি)-এর আগে তোলা চা। কোরিয়ায় শব্দটি ফার্স্ট ফ্লাশকেই বোঝায়; চীনে এটি ছিংমিং ও গুইউয়ের মধ্যে তোলা চা বোঝায়।"
    }
   },
   {
@@ -4091,7 +4205,8 @@ window.TEAFaiGlossary = {
     "fi": "Kevättee",
     "sv": "Vårte",
     "yue": "春茶",
-    "si": "වසන්ත තේ"
+    "si": "වසන්ත තේ",
+    "bn": "বসন্তের চা"
    },
    "def": {
     "ko": "봄에 딴 차의 총칭. 겨울 동안 뿌리에 쌓인 성분 덕에 향과 감칠맛이 가장 좋다고 여깁니다.",
@@ -4124,7 +4239,8 @@ window.TEAFaiGlossary = {
     "fi": "Yleisesti keväällä poimittu tee. Talven aikana varastoituneiden ravinteiden sanotaan antavan sille vuoden hienoimman aromin ja umamin.",
     "sv": "Te plockat på våren i allmänhet. Näring som lagrats över vintern sägs ge det årets finaste arom och umami.",
     "yue": "春季採製嘅茶嘅總稱。由於越冬期間根部儲存咗養分，一般認為佢嘅香氣同鮮甜味係全年最好嘅。",
-    "si": "සාමාන්‍යයෙන් වසන්තයේ කඩාගත් තේය. ශීත ඍතුව පුරා ගබඩා වූ පෝෂ්‍ය පදාර්ථ නිසා වසරේ හොඳම සුවඳ හා උමාමි රසය එයට ලැබෙන බව කියනු ලැබේ."
+    "si": "සාමාන්‍යයෙන් වසන්තයේ කඩාගත් තේය. ශීත ඍතුව පුරා ගබඩා වූ පෝෂ්‍ය පදාර්ථ නිසා වසරේ හොඳම සුවඳ හා උමාමි රසය එයට ලැබෙන බව කියනු ලැබේ.",
+    "bn": "সাধারণভাবে বসন্তে তোলা চা। শীতে সঞ্চিত পুষ্টি এটিকে বছরের সেরা সুগন্ধ ও উমামি দেয় বলে বলা হয়।"
    }
   },
   {
@@ -4162,7 +4278,8 @@ window.TEAFaiGlossary = {
     "fi": "Vanhojen puiden tee",
     "sv": "Gammalt träd-te",
     "yue": "古樹茶",
-    "si": "පැරණි ගස් තේ"
+    "si": "පැරණි ගස් තේ",
+    "bn": "পুরনো গাছের চা"
    },
    "def": {
     "ko": "수령이 오래된 차나무에서 딴 잎으로 만든 차. 보이차에서 귀하게 치며, 깊고 부드러운 맛을 냅니다.",
@@ -4195,7 +4312,8 @@ window.TEAFaiGlossary = {
     "fi": "Vanhoista, pitkäikäisistä teepuista tehty tee. Pu-erhissa arvostettu, se hautuu syväksi ja pehmeäksi.",
     "sv": "Te från gamla, långlivade teträd. Skattat i pu-erh bryggs det djupt och mjukt.",
     "yue": "以樹齡悠久嘅老茶樹茶葉製成嘅茶。喺普洱茶中備受珍視，味道深厚而滑順。",
-    "si": "පැරණි, දිගුකල් ජීවත් වූ තේ ගස්වලින් ලැබෙන තේය. පූ-අර්හි අගය කරන එය ගැඹුරු හා සුමට ලෙස පෙරේ."
+    "si": "පැරණි, දිගුකල් ජීවත් වූ තේ ගස්වලින් ලැබෙන තේය. පූ-අර්හි අගය කරන එය ගැඹුරු හා සුමට ලෙස පෙරේ.",
+    "bn": "পুরনো, দীর্ঘজীবী চা গাছের চা। পু-এর চায়ে মূল্যবান, এটি গভীর ও মসৃণ তৈরি হয়।"
    }
   },
   {
@@ -4233,7 +4351,8 @@ window.TEAFaiGlossary = {
     "fi": "Villitee",
     "sv": "Vilt te",
     "yue": "野生茶",
-    "si": "වන තේ"
+    "si": "වන තේ",
+    "bn": "বন্য চা"
    },
    "def": {
     "ko": "사람이 심지 않고 산에서 저절로 자란 차나무의 잎. 거칠지만 강한 개성을 지닙니다.",
@@ -4266,7 +4385,8 @@ window.TEAFaiGlossary = {
     "fi": "Vuorilla villeinä kasvaneiden, istuttamattomien teepuiden lehdet. Karkeareunainen, mutta voimakkaan luonteikas.",
     "sv": "Blad från teträd som vuxit vilt i bergen, oplanterade. Grovt i kanterna, men med stark karaktär.",
     "yue": "嚟自山中自然生長、非人工栽種嘅茶樹嘅茶葉。風味略帶粗獷，但個性強烈。",
-    "si": "වගා නොකර කඳුකරයේ වනාන්තරයේ වැවුණු තේ ගස්වල කොළය. රළු දාර ඇති නමුත් ශක්තිමත් ස්වභාවයක් ඇත."
+    "si": "වගා නොකර කඳුකරයේ වනාන්තරයේ වැවුණු තේ ගස්වල කොළය. රළු දාර ඇති නමුත් ශක්තිමත් ස්වභාවයක් ඇත.",
+    "bn": "পাহাড়ে বুনোভাবে বেড়ে ওঠা, রোপণ না করা চা গাছের পাতা। কিছুটা রুক্ষ, কিন্তু শক্তিশালী চরিত্রযুক্ত।"
    }
   },
   {
@@ -4304,7 +4424,8 @@ window.TEAFaiGlossary = {
     "fi": "Puutyyppi",
     "sv": "Trädtyp",
     "yue": "喬木",
-    "si": "ගස් ආකාරය"
+    "si": "ගස් ආකාරය",
+    "bn": "বৃক্ষ ধরন"
    },
    "def": {
     "ko": "크게 자라는 키 큰 차나무 형태. 운남 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
@@ -4337,7 +4458,8 @@ window.TEAFaiGlossary = {
     "fi": "Puiden tapaan korkeiksi kasvavat teepuut, yleisiä Yunnanin suurilehtisessä kannassa. Syvät juuret antavat paksun, painavan juoman.",
     "sv": "Teträd som växer höga som träd, vanliga bland Yunnans storbladiga bestånd. Djupa rötter ger en tjock, tung brygd.",
     "yue": "長成高大樹形嘅茶樹，常見於雲南大葉種。根系深，茶湯厚重有分量。",
-    "si": "ගස් මෙන් උසට වැවුණු තේ ගස්ය; යුන්නාන් විශාල කොළ තොග අතර බහුලය. ගැඹුරු මුල් නිසා ඝන, බරැති තේ දියරයක් ලැබේ."
+    "si": "ගස් මෙන් උසට වැවුණු තේ ගස්ය; යුන්නාන් විශාල කොළ තොග අතර බහුලය. ගැඹුරු මුල් නිසා ඝන, බරැති තේ දියරයක් ලැබේ.",
+    "bn": "গাছের মতো লম্বা করে বড় করা চা গাছ, ইউনানের বড়-পাতার মজুদের মধ্যে সাধারণ। গভীর শিকড় ঘন, ভারী লিকার দেয়।"
    }
   },
   {
@@ -4375,7 +4497,8 @@ window.TEAFaiGlossary = {
     "fi": "Pensastyyppi",
     "sv": "Busktyp",
     "yue": "灌木",
-    "si": "පඳුරු ආකාරය"
+    "si": "පඳුරු ආකාරය",
+    "bn": "ঝোপ ধরন"
    },
    "def": {
     "ko": "낮게 자라는 덤불형 차나무. 가지치기로 관리하기 쉬워 대부분의 다원이 이 형태입니다.",
@@ -4408,7 +4531,8 @@ window.TEAFaiGlossary = {
     "fi": "Matalana pensaana pidetty tee. Helppo leikata ja poimia, se on useimpien teepuutarhojen muoto.",
     "sv": "Te som hålls som en låg buske. Lätt att beskära och plocka, det är formen för de flesta teträdgårdar.",
     "yue": "保持低矮灌木形態嘅茶樹。易於修剪同採摘，大多數茶園都係呢種形態。",
-    "si": "පහත් පඳුරක් ලෙස තබාගත් තේය. කප්පාදු කිරීමට හා කැඩීමට පහසු බැවින් එය බොහෝ තේ වතුවල ආකාරය වේ."
+    "si": "පහත් පඳුරක් ලෙස තබාගත් තේය. කප්පාදු කිරීමට හා කැඩීමට පහසු බැවින් එය බොහෝ තේ වතුවල ආකාරය වේ.",
+    "bn": "নিচু ঝোপ হিসেবে রাখা চা। ছাঁটাই ও তোলা সহজ, এটি বেশিরভাগ চা বাগানের রূপ।"
    }
   },
   {
@@ -4446,7 +4570,8 @@ window.TEAFaiGlossary = {
     "fi": "Huangpian",
     "sv": "Huangpian",
     "yue": "黃片",
-    "si": "හුවාංපියාන්"
+    "si": "හුවාංපියාන්",
+    "bn": "হুয়াংপিয়ান"
    },
    "def": {
     "ko": "보이차를 고를 때 골라내는 크고 누런 잎. 따로 모으면 값싸고 단맛이 좋은 차가 됩니다.",
@@ -4479,7 +4604,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erhista erotellut isot, kellastuneet lehdet. Yksin kerättyinä niistä tulee edullinen, makea tee.",
     "sv": "De stora, gulnade bladen som sorterats ut ur pu-erh. Samlade för sig ger de ett billigt, sött te.",
     "yue": "從普洱茶中挑出嘅粗大、泛黃嘅葉片。單獨收集起來，係一種價格便宜、味道甘甜嘅茶。",
-    "si": "පූ-අර් තේවලින් වෙන් කරගත් විශාල, කහ වූ කොළය. ඒවා වෙනම එකතු කළ විට මිල අඩු, පැණි රසැති තේයක් සෑදේ."
+    "si": "පූ-අර් තේවලින් වෙන් කරගත් විශාල, කහ වූ කොළය. ඒවා වෙනම එකතු කළ විට මිල අඩු, පැණි රසැති තේයක් සෑදේ.",
+    "bn": "পু-এর থেকে বাছাই করা বড়, হলুদ হয়ে যাওয়া পাতা। আলাদাভাবে জড়ো করলে এগুলো সস্তা, মিষ্টি চা তৈরি করে।"
    }
   },
   {
@@ -4517,7 +4643,8 @@ window.TEAFaiGlossary = {
     "fi": "Cha Qing (teemateriaali)",
     "sv": "Cha Qing (tematerial)",
     "yue": "茶菁",
-    "si": "චා චිං (තේ ද්‍රව්‍යය)"
+    "si": "චා චිං (තේ ද්‍රව්‍යය)",
+    "bn": "ছা ছিং (চায়ের উপাদান)"
    },
    "def": {
     "ko": "대만에서 제다에 쓰는 생잎이나 모차를 이르는 말입니다.",
@@ -4550,7 +4677,8 @@ window.TEAFaiGlossary = {
     "fi": "Taiwanilainen termi tuoreelle lehdelle tai maochaalle, jota käytetään teen valmistuksen materiaalina.",
     "sv": "Den taiwanesiska termen för det färska bladet eller maocha som används som material för tetillverkning.",
     "yue": "台灣用語，指用來製茶嘅鮮葉或毛茶原料。",
-    "si": "තේ සෑදීම සඳහා ද්‍රව්‍යය ලෙස භාවිත කරන නැවුම් කොළ හෝ මාවෝචා සඳහා තායිවාන යෙදුමයි."
+    "si": "තේ සෑදීම සඳහා ද්‍රව්‍යය ලෙස භාවිත කරන නැවුම් කොළ හෝ මාවෝචා සඳහා තායිවාන යෙදුමයි.",
+    "bn": "চা তৈরির উপাদান হিসেবে ব্যবহৃত তাজা পাতা বা মাওচার তাইওয়ানি পরিভাষা।"
    }
   },
   {
@@ -4588,7 +4716,8 @@ window.TEAFaiGlossary = {
     "fi": "Maocha",
     "sv": "Maocha",
     "yue": "毛茶",
-    "si": "මාවෝචා"
+    "si": "මාවෝචා",
+    "bn": "মাওচা"
    },
    "def": {
     "ko": "일차 가공을 마친 거친 상태의 차. 정제와 긴압을 거치기 전의 보이차 원료가 대표적입니다.",
@@ -4621,7 +4750,8 @@ window.TEAFaiGlossary = {
     "fi": "Karkea, ensikäsitelty tee ennen jalostusta. Sekoitusta ja puristusta odottava pu-erh-materiaali on klassinen esimerkki.",
     "sv": "Grovt, primärbearbetat te före förädling. Pu-erh-materialet som väntar på blandning och pressning är det klassiska exemplet.",
     "yue": "經過初步加工、尚未精製嘅粗製茶。等待拼配同緊壓嘅普洱茶原料就係典型嘅例子。",
-    "si": "පිරිපහදු කිරීමට පෙර රළු, ප්‍රාථමික ලෙස සැකසූ තේය. මිශ්‍ර කිරීමට හා තද කිරීමට බලා සිටින පූ-අර් ද්‍රව්‍යය සම්භාව්‍ය උදාහරණයයි."
+    "si": "පිරිපහදු කිරීමට පෙර රළු, ප්‍රාථමික ලෙස සැකසූ තේය. මිශ්‍ර කිරීමට හා තද කිරීමට බලා සිටින පූ-අර් ද්‍රව්‍යය සම්භාව්‍ය උදාහරණයයි.",
+    "bn": "পরিশোধনের আগে রুক্ষ, প্রাথমিকভাবে প্রক্রিয়াজাত চা। মিশ্রণ ও চাপের অপেক্ষায় থাকা পু-এর উপাদান ধ্রুপদি উদাহরণ।"
    }
   },
   {
@@ -4659,7 +4789,8 @@ window.TEAFaiGlossary = {
     "fi": "Tuore lehti",
     "sv": "Färskt blad",
     "yue": "鮮葉",
-    "si": "නැවුම් කොළය"
+    "si": "නැවුම් කොළය",
+    "bn": "তাজা পাতা"
    },
    "def": {
     "ko": "막 딴 찻잎. 어떤 가공도 거치지 않은 싱싱한 잎을 말합니다.",
@@ -4692,7 +4823,8 @@ window.TEAFaiGlossary = {
     "fi": "Vastapoimitut teenlehdet, ennen mitään käsittelyä.",
     "sv": "Nyplockade teblad, före all bearbetning.",
     "yue": "剛採摘落嚟、尚未經過任何加工嘅茶葉。",
-    "si": "කිසිදු සැකසීමකට පෙර දැන් කඩාගත් තේ කොළය."
+    "si": "කිසිදු සැකසීමකට පෙර දැන් කඩාගත් තේ කොළය.",
+    "bn": "সদ্য তোলা চা পাতা, কোনো প্রক্রিয়াকরণের আগেই।"
    }
   },
   {
@@ -4730,7 +4862,8 @@ window.TEAFaiGlossary = {
     "fi": "Sejak (hieno luokka)",
     "sv": "Sejak (fin klass)",
     "yue": "細作",
-    "si": "සේජක් (සියුම් ශ්‍රේණිය)"
+    "si": "සේජක් (සියුම් ශ්‍රේණිය)",
+    "bn": "সেজাক (সূক্ষ্ম মান)"
    },
    "def": {
     "ko": "곡우 뒤에 딴 잎으로 만든 한국 녹차의 등급. 우전보다 잎이 조금 자랐지만 아직 여려, 향이 부드럽고 값이 합리적입니다.",
@@ -4763,7 +4896,8 @@ window.TEAFaiGlossary = {
     "fi": "Korealainen vihreän teen luokka, joka tehdään Gogu (viljasade) jälkeen poimituista lehdistä. Lehdet ovat hieman kasvaneempia kuin ujeonissa mutta yhä herkkiä, pehmeäaromisia ja kohtuuhintaisia.",
     "sv": "En koreansk grönt te-klass gjord av blad plockade efter Gogu (spannmålsregnet). Bladen är lite mer utvuxna än i ujeon men fortfarande späda, med mjuk arom och rimligt pris.",
     "yue": "用穀雨之後採嘅葉製成嘅韓國綠茶等級。葉比雨前茶稍長一啲，但仍鮮嫩，香氣柔和，價格都合理。",
-    "si": "ගෝගු හෙවත් ධාන්ය වැස්සෙන් පසු කඩාගත් කොළවලින් සෑදූ කොරියානු හරිත තේ ශ්‍රේණියකි. කොළ උජොන් තේට වඩා ටිකක් වැඩුණු නමුත් තවමත් මෘදු වන අතර මෘදු සුවඳක් හා සාධාරණ මිලක් ඇත."
+    "si": "ගෝගු හෙවත් ධාන්ය වැස්සෙන් පසු කඩාගත් කොළවලින් සෑදූ කොරියානු හරිත තේ ශ්‍රේණියකි. කොළ උජොන් තේට වඩා ටිකක් වැඩුණු නමුත් තවමත් මෘදු වන අතර මෘදු සුවඳක් හා සාධාරණ මිලක් ඇත.",
+    "bn": "গোগু (শস্য বৃষ্টি)-এর পর তোলা পাতা দিয়ে তৈরি কোরীয় সবুজ চায়ের মান। পাতা উজনের চেয়ে একটু বেশি বড় হলেও এখনো কোমল, নরম সুগন্ধ ও যুক্তিসংগত দামসহ।"
    }
   },
   {
@@ -4801,7 +4935,8 @@ window.TEAFaiGlossary = {
     "fi": "Jungjak (keskiluokka)",
     "sv": "Jungjak (medelklass)",
     "yue": "中作",
-    "si": "ජුංජක් (මධ්‍යම ශ්‍රේණිය)"
+    "si": "ජුංජක් (මධ්‍යම ශ්‍රේණිය)",
+    "bn": "জুংজাক (মাঝারি মান)"
    },
    "def": {
     "ko": "세작 뒤, 입하 무렵 딴 잎으로 만든 한국 녹차의 등급. 잎이 더 자라 맛이 진하고 구수해 일상 차로 널리 마십니다.",
@@ -4834,7 +4969,8 @@ window.TEAFaiGlossary = {
     "fi": "Korealainen vihreän teen luokka, joka tehdään sejakin jälkeen, Iphan (kesän alun) tienoilla poimituista lehdistä. Lehdet ovat kasvaneempia, antavat vahvemman, pähkinäisemmän maun, ja sitä juodaan laajasti arkiteenä.",
     "sv": "En koreansk grönt te-klass gjord av blad plockade efter sejak, omkring Ipha (sommarens början). Bladen är mer utvuxna, ger en starkare, nötigare smak och dricks mycket som vardagste.",
     "yue": "細作之後、立夏前後採嘅葉製成嘅韓國綠茶等級。葉長得更大，味道更濃更醇，常作日常茶飲。",
-    "si": "සේජක් තේට පසු, ඉප්හා හෙවත් ගිම්හානය ආරම්භය ආසන්නයේ කඩාගත් කොළවලින් සෑදූ කොරියානු හරිත තේ ශ්‍රේණියකි. කොළ වැඩිපුර වැඩුණු බැවින් ශක්තිමත්, ඇට වැනි රසයක් ලැබෙන අතර එය එදිනෙදා තේ ලෙස බහුලව බොනු ලැබේ."
+    "si": "සේජක් තේට පසු, ඉප්හා හෙවත් ගිම්හානය ආරම්භය ආසන්නයේ කඩාගත් කොළවලින් සෑදූ කොරියානු හරිත තේ ශ්‍රේණියකි. කොළ වැඩිපුර වැඩුණු බැවින් ශක්තිමත්, ඇට වැනි රසයක් ලැබෙන අතර එය එදිනෙදා තේ ලෙස බහුලව බොනු ලැබේ.",
+    "bn": "সেজাকের পর, ইপহার (গ্রীষ্মের শুরু) কাছাকাছি তোলা পাতা দিয়ে তৈরি কোরীয় সবুজ চায়ের মান। পাতা বেশি বড়, শক্তিশালী, বাদামের মতো স্বাদ দেয় এবং দৈনন্দিন চা হিসেবে ব্যাপকভাবে পান করা হয়।"
    }
   },
   {
@@ -4872,7 +5008,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen sato (First Flush)",
     "sv": "First Flush",
     "yue": "春摘（頭採）",
-    "si": "පළමු අස්වැන්න"
+    "si": "පළමු අස්වැන්න",
+    "bn": "ফার্স্ট ফ্লাশ"
    },
    "def": {
     "ko": "봄에 처음 돋은 새싹으로 만든 다즐링 홍차의 첫물차. 산화를 약하게 멈춰 푸른 잎 기운과 머스캣 같은 산뜻한 향이 나는 것으로 유명합니다.",
@@ -4905,7 +5042,8 @@ window.TEAFaiGlossary = {
     "fi": "Darjeeling-mustan teen ensimmäinen poiminta, tehty kevään ensimmäisistä silmuista. Hapettuminen pysäytetään kevyesti, joten se on kuuluisa vihreästä raikkaudestaan ja kirkkaasta, muscatel-aromistaan.",
     "sv": "Den första plockningen av Darjeeling svart te, gjord av vårens första knoppar. Oxidationen stoppas lätt, så det är känt för sin gröna friskhet och ljusa, muscatel-arom.",
     "yue": "用春天第一批新芽製成嘅大吉嶺紅茶頭採茶。氧化被輕輕止住，以青翠嘅鮮爽同麝香葡萄般嘅明快香氣住稱。",
-    "si": "වසන්තයේ පළමු අංකුරවලින් සෑදූ ඩාර්ජිලින් කළු තේවල පළමු කැඩීමයි. ඔක්සිකරණය සැහැල්ලුව නතර කරන බැවින් හරිත නැවුම් බව හා දීප්තිමත් මස්කටෙල් සුවඳ සඳහා එය ප්‍රසිද්ධය."
+    "si": "වසන්තයේ පළමු අංකුරවලින් සෑදූ ඩාර්ජිලින් කළු තේවල පළමු කැඩීමයි. ඔක්සිකරණය සැහැල්ලුව නතර කරන බැවින් හරිත නැවුම් බව හා දීප්තිමත් මස්කටෙල් සුවඳ සඳහා එය ප්‍රසිද්ධය.",
+    "bn": "দার্জিলিং কালো চায়ের প্রথম তোলা, বসন্তের প্রথম কুঁড়ি দিয়ে তৈরি। জারণ হালকাভাবে থামানো হয়, তাই এটি সবুজ সতেজতা ও উজ্জ্বল, মাসকাটেল সুগন্ধের জন্য বিখ্যাত।"
    }
   },
   {
@@ -4943,7 +5081,8 @@ window.TEAFaiGlossary = {
     "fi": "Huuhtelu",
     "sv": "Sköljning",
     "yue": "洗茶",
-    "si": "සේදීම"
+    "si": "සේදීම",
+    "bn": "ধুয়ে নেওয়া"
    },
    "def": {
     "ko": "본격적으로 우리기 전에 뜨거운 물로 잎을 한 번 헹구는 것. 먼지를 씻어 내고 잎을 깨워 향이 열리게 합니다.",
@@ -4976,7 +5115,8 @@ window.TEAFaiGlossary = {
     "fi": "Nopea kuuma huuhtelu ennen varsinaista haudutusta. Se pesee pölyn pois ja herättää lehdet, jotta niiden aromi avautuu.",
     "sv": "En snabb het sköljning före den egentliga bryggningen. Den tvättar bort damm och väcker bladen så att aromen öppnas.",
     "yue": "正式沖泡前先以熱水快速沖洗一次。可以洗去粉塵，並喚醒茶葉，使香氣展開。",
-    "si": "සැබෑ පෙරීමට පෙර උණුසුම් වතුරෙන් ඉක්මන් සේදීමකි. එය දූවිලි සෝදා කොළ අවදි කර ඒවායේ සුවඳ විවෘත කරයි."
+    "si": "සැබෑ පෙරීමට පෙර උණුසුම් වතුරෙන් ඉක්මන් සේදීමකි. එය දූවිලි සෝදා කොළ අවදි කර ඒවායේ සුවඳ විවෘත කරයි.",
+    "bn": "আসল তৈরির আগে গরম পানিতে দ্রুত ধুয়ে নেওয়া। এটি ধুলো ধুয়ে পাতা জাগিয়ে তোলে যাতে সুগন্ধ খোলে।"
    }
   },
   {
@@ -5014,7 +5154,8 @@ window.TEAFaiGlossary = {
     "fi": "Kupin lämmittäminen",
     "sv": "Uppvärmning av koppen",
     "yue": "溫杯",
-    "si": "කෝප්පය උණුසුම් කිරීම"
+    "si": "කෝප්පය උණුසුම් කිරීම",
+    "bn": "কাপ গরম করা"
    },
    "def": {
     "ko": "차를 붓기 전에 다구를 뜨거운 물로 데우는 것. 온도를 유지하고 마른 잎의 향을 확인하는 일을 겸합니다.",
@@ -5047,7 +5188,8 @@ window.TEAFaiGlossary = {
     "fi": "Astioiden lämmittäminen kuumalla vedellä ennen teen lisäämistä. Se säilyttää lämpötilan ja antaa haistaa kuivan lehden aromin.",
     "sv": "Att värma kärlen med hett vatten innan teet läggs i. Det håller temperaturen och låter en dofta det torra bladets arom.",
     "yue": "喺放入茶葉前先以熱水溫熱茶具。可以保持溫度，都能同時聞乾茶嘅香氣。",
-    "si": "තේ දමන්නට පෙර උණුසුම් වතුරෙන් භාජන උණුසුම් කිරීමයි. එය උෂ්ණත්වය රැකගෙන වියළි කොළවල සුවඳ ආඝ්‍රාණය කිරීමට ඉඩ දෙයි."
+    "si": "තේ දමන්නට පෙර උණුසුම් වතුරෙන් භාජන උණුසුම් කිරීමයි. එය උෂ්ණත්වය රැකගෙන වියළි කොළවල සුවඳ ආඝ්‍රාණය කිරීමට ඉඩ දෙයි.",
+    "bn": "চা ঢালার আগে গরম পানি দিয়ে পাত্র গরম করা। এটি তাপমাত্রা ধরে রাখে এবং শুকনো পাতার সুগন্ধ শুঁকতে দেয়।"
    }
   },
   {
@@ -5085,7 +5227,8 @@ window.TEAFaiGlossary = {
     "fi": "Kaataa ulos",
     "sv": "Hälla ut",
     "yue": "出湯",
-    "si": "වක් කිරීම"
+    "si": "වක් කිරීම",
+    "bn": "ঢেলে বের করা"
    },
    "def": {
     "ko": "우린 차를 다관이나 개완에서 공도배로 옮겨 담는 것. 이 순간을 놓치면 차가 과하게 우러납니다.",
@@ -5118,7 +5261,8 @@ window.TEAFaiGlossary = {
     "fi": "Haudutetun teen kaataminen kannusta tai gaiwanista reiluuskannuun. Jos hetki menee ohi, tee ylikypsyy.",
     "sv": "Att hälla det bryggda teet ur kannan eller gaiwanen i rättvisekannan. Missar man ögonblicket blir teet överbryggt.",
     "yue": "將泡好嘅茶湯從茶壺或蓋碗倒入公道杯。錯過呢個時機，茶就會浸過頭。",
-    "si": "පෙරූ තේ පෝච්චියෙන් හෝ ගායිවානයෙන් සාධාරණත්ව කෝප්පයට වක් කිරීමයි. මොහොත මග හැරුණහොත් තේ අධික ලෙස පෙරේ."
+    "si": "පෙරූ තේ පෝච්චියෙන් හෝ ගායිවානයෙන් සාධාරණත්ව කෝප්පයට වක් කිරීමයි. මොහොත මග හැරුණහොත් තේ අධික ලෙස පෙරේ.",
+    "bn": "তৈরি চা পাত্র বা গাইওয়ান থেকে ফেয়ারনেস পিচারে ঢালা। মুহূর্তটি মিস করলে চা বেশি ভিজে যায়।"
    }
   },
   {
@@ -5156,7 +5300,8 @@ window.TEAFaiGlossary = {
     "fi": "Korkea kaato",
     "sv": "Hög hällning",
     "yue": "高沖",
-    "si": "උසින් වක් කිරීම"
+    "si": "උසින් වක් කිරීම",
+    "bn": "উঁচু থেকে ঢালা"
    },
    "def": {
     "ko": "주전자를 높이 들어 물을 세게 붓는 법. 잎이 물살에 말리면서 향이 더 잘 오릅니다.",
@@ -5189,7 +5334,8 @@ window.TEAFaiGlossary = {
     "fi": "Veden kaataminen korkealta voimakkaana virtana. Lehdet pyörivät virrassa ja niiden aromi nousee.",
     "sv": "Att hälla vatten från högt i en stark stråle. Bladen rullar i strömmen och deras arom stiger.",
     "yue": "將水壺高舉、以強勁水流注水。茶葉喺水流中翻滾，香氣更易揚起。",
-    "si": "උසින් ශක්තිමත් ධාරාවකින් වතුර වක් කිරීමයි. කොළ ධාරාවේ රෝල් වන අතර ඒවායේ සුවඳ ඉහළ නැගේ."
+    "si": "උසින් ශක්තිමත් ධාරාවකින් වතුර වක් කිරීමයි. කොළ ධාරාවේ රෝල් වන අතර ඒවායේ සුවඳ ඉහළ නැගේ.",
+    "bn": "উঁচু থেকে শক্তিশালী ধারায় পানি ঢালা। স্রোতে পাতা গড়ায় এবং সুগন্ধ ওঠে।"
    }
   },
   {
@@ -5227,7 +5373,8 @@ window.TEAFaiGlossary = {
     "fi": "Diancha (vatkattu tee)",
     "sv": "Diancha (vispat te)",
     "yue": "點茶",
-    "si": "ඩියාන්චා (ගසා පෙණ නැංවූ තේ)"
+    "si": "ඩියාන්චා (ගසා පෙණ නැංවූ තේ)",
+    "bn": "দিয়ানছা (ফেটানো চা)"
    },
    "def": {
     "ko": "가루차를 뜨거운 물에 넣고 차선으로 휘저어 거품을 내 마시는 송나라의 방식. 일본 말차의 뿌리가 됐습니다.",
@@ -5260,7 +5407,8 @@ window.TEAFaiGlossary = {
     "fi": "Song-dynastian tapa: jauhetee vatkataan kuumassa vedessä vaahdoksi. Se on japanilaisen matcha-käytännön juuri.",
     "sv": "Songdynastins sätt: pulver-te vispas i hett vatten till skum. Det är roten till japansk matcha-praxis.",
     "yue": "宋代嘅飲茶方式：將茶粉加入熱水，用茶筅擊拂出泡沫。係日本抹茶嘅源頭。",
-    "si": "සොං රාජවංශ ක්‍රමයයි: කුඩු තේ උණුසුම් වතුරේ ගසා පෙණ නැංවීමයි. එය ජපන් මච්චා සම්ප්‍රදායේ මූලය වේ."
+    "si": "සොං රාජවංශ ක්‍රමයයි: කුඩු තේ උණුසුම් වතුරේ ගසා පෙණ නැංවීමයි. එය ජපන් මච්චා සම්ප්‍රදායේ මූලය වේ.",
+    "bn": "সং রাজবংশের পদ্ধতি: গুঁড়ো চা গরম পানিতে ফেটিয়ে ফেনা তৈরি করা। এটি জাপানি মাচা অনুশীলনের মূল।"
    }
   },
   {
@@ -5298,7 +5446,8 @@ window.TEAFaiGlossary = {
     "fi": "Jeoncha (keittäminen)",
     "sv": "Jeoncha (dekokt)",
     "yue": "煎茶",
-    "si": "ජොන්චා (තම්බා ගැනීම)"
+    "si": "ජොන්චා (තම්බා ගැනීම)",
+    "bn": "জুনছা (ক্বাথ করা)"
    },
    "def": {
     "ko": "잎을 물과 함께 끓여 마시는 옛 방식. 당나라 때의 기본 다법이었습니다.",
@@ -5331,7 +5480,8 @@ window.TEAFaiGlossary = {
     "fi": "Hauduttaminen keittämällä lehtiä vedessä. Se oli Tang-dynastian Kiinan vakiomenetelmä.",
     "sv": "Bryggning genom att sjuda bladen i vatten. Det var standardmetoden i Tangdynastins Kina.",
     "yue": "將茶葉放入水中煮住飲嘅沖泡方式。係唐代中國嘅標準飲茶法。",
-    "si": "කොළ වතුරේ තම්බා පෙරීමයි. එය ටාං රාජවංශ චීනයේ ප්‍රමිති ක්‍රමය විය."
+    "si": "කොළ වතුරේ තම්බා පෙරීමයි. එය ටාං රාජවංශ චීනයේ ප්‍රමිති ක්‍රමය විය.",
+    "bn": "পানিতে পাতা ফুটিয়ে চা তৈরি করা। এটি তাং রাজবংশের চীনের প্রমিত পদ্ধতি ছিল।"
    }
   },
   {
@@ -5369,7 +5519,8 @@ window.TEAFaiGlossary = {
     "fi": "Kylmähaudutus",
     "sv": "Kallbryggning",
     "yue": "冷浸",
-    "si": "සීතල වතුරේ පෙරීම"
+    "si": "සීතල වතුරේ පෙරීම",
+    "bn": "ঠান্ডা পানিতে ভেজানো"
    },
    "def": {
     "ko": "찬물에 잎을 오래 담가 우리는 법. 떫은맛이 줄고 단맛과 향이 또렷해집니다.",
@@ -5402,7 +5553,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien liottaminen kylmässä vedessä pitkään. Kitkeryys ja supistavuus väistyvät; makeus ja aromi tulevat esiin.",
     "sv": "Att låta blad dra i kallt vatten länge. Beska och strävhet försvinner; sötma och arom träder fram.",
     "yue": "將茶葉長時間浸喺凍水中。苦味同澀味減少，甜味同香氣更突出。",
-    "si": "කොළ සීතල වතුරේ දිගු වේලාවක් පොඟවා තැබීමයි. තිත්ත හා කහට රස අඩු වී පැණි රසය හා සුවඳ ඉදිරියට එයි."
+    "si": "කොළ සීතල වතුරේ දිගු වේලාවක් පොඟවා තැබීමයි. තිත්ත හා කහට රස අඩු වී පැණි රසය හා සුවඳ ඉදිරියට එයි.",
+    "bn": "দীর্ঘ সময় ঠান্ডা পানিতে পাতা ভিজিয়ে রাখা। তিক্ততা ও কষায় ভাব কমে যায়; মিষ্টত্ব ও সুগন্ধ এগিয়ে আসে।"
    }
   },
   {
@@ -5440,7 +5592,8 @@ window.TEAFaiGlossary = {
     "fi": "Gongfu-tee",
     "sv": "Gongfu-te",
     "yue": "功夫茶",
-    "si": "ගොංෆූ තේ"
+    "si": "ගොංෆූ තේ",
+    "bn": "গংফু চা"
    },
    "def": {
     "ko": "작은 다구로 짧게 여러 번 우리며 향과 맛의 변화를 즐기는 복건·조주 일대의 다법입니다.",
@@ -5473,7 +5626,8 @@ window.TEAFaiGlossary = {
     "fi": "Pienenä ja vahvana, lyhyinä toistuvina haudutuksina hauduttaminen aromin ja maun muutosten seuraamiseksi. Se on peräisin Fujianista ja Chaozhousta.",
     "sv": "Att brygga litet och starkt, i korta upprepade infusioner, för att följa hur arom och smak förändras. Det kommer från Fujian och Chaozhou.",
     "yue": "以小茶具濃泡、短時間多次沖泡，細細體會香氣同味道變化嘅泡法。源自福建同潮州。",
-    "si": "සුවඳ හා රසය වෙනස් වන ආකාරය අනුගමනය කිරීමට කුඩාවට හා ශක්තිමත්ව කෙටි නැවත පෙරීම්වලින් පෙරීමයි. එය ෆුජියාන් හා චාවෝජෝ ප්‍රදේශවලින් පැමිණේ."
+    "si": "සුවඳ හා රසය වෙනස් වන ආකාරය අනුගමනය කිරීමට කුඩාවට හා ශක්තිමත්ව කෙටි නැවත පෙරීම්වලින් පෙරීමයි. එය ෆුජියාන් හා චාවෝජෝ ප්‍රදේශවලින් පැමිණේ.",
+    "bn": "সুগন্ধ ও স্বাদ কীভাবে বদলায় তা অনুসরণ করতে ছোট ও শক্তিশালী করে, সংক্ষিপ্ত পুনরাবৃত্ত ভেজানোতে তৈরি করা। এটি ফুজিয়ান ও ছাওঝৌ থেকে এসেছে।"
    }
   },
   {
@@ -5511,7 +5665,8 @@ window.TEAFaiGlossary = {
     "fi": "Haudutus (infuusio)",
     "sv": "Infusion (bryggning)",
     "yue": "泡",
-    "si": "පෙරීම (එක් වරක්)"
+    "si": "පෙරීම (එක් වරක්)",
+    "bn": "ইনফিউশন (ভেজানো)"
    },
    "def": {
     "ko": "차를 한 번 우린 횟수를 세는 단위. '1포, 2포'처럼 쓰며, 포가 거듭될수록 맛이 달라집니다.",
@@ -5544,7 +5699,8 @@ window.TEAFaiGlossary = {
     "fi": "Haudutusten laskemisen yksikkö — ensimmäinen haudutus, toinen haudutus ja niin edelleen. Maku muuttuu jokaisella.",
     "sv": "Enheten för att räkna infusioner — första bryggningen, andra bryggningen och så vidare. Smaken förändras med varje.",
     "yue": "計算沖泡次數嘅單位——第一泡、第二泡，以此類推。每一泡嘅味道都有所唔同。",
-    "si": "පෙරීම් ගණන් කරන ඒකකයයි: පළමු පෙරීම, දෙවන පෙරීම ආදී වශයෙනි. සෑම එකකදීම රසය වෙනස් වේ."
+    "si": "පෙරීම් ගණන් කරන ඒකකයයි: පළමු පෙරීම, දෙවන පෙරීම ආදී වශයෙනි. සෑම එකකදීම රසය වෙනස් වේ.",
+    "bn": "ভেজানো গণনার একক—প্রথম ভেজানো, দ্বিতীয় ভেজানো ইত্যাদি। প্রতিটির সঙ্গে স্বাদ বদলায়।"
    }
   },
   {
@@ -5582,7 +5738,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuivahaudutus",
     "sv": "Torrbryggning",
     "yue": "乾泡",
-    "si": "වියළි පෙරීම"
+    "si": "වියළි පෙරීම",
+    "bn": "শুকনো পদ্ধতিতে তৈরি"
    },
    "def": {
     "ko": "물을 최소로 써서 다반 없이 깔끔하게 우리는 현대식 다법입니다.",
@@ -5615,7 +5772,8 @@ window.TEAFaiGlossary = {
     "fi": "Nykyaikainen, siisti tyyli, jossa käytetään hyvin vähän vettä eikä teetarjottinta.",
     "sv": "En modern, prydlig stil med mycket lite vatten och ingen tebricka.",
     "yue": "用水量好少、唔使茶盤嘅現代簡潔泡法。",
-    "si": "ඉතා අඩු වතුරක් භාවිත කරන, තේ තැටියක් නැති නවීන, පිළිවෙළැති ශෛලියකි."
+    "si": "ඉතා අඩු වතුරක් භාවිත කරන, තේ තැටියක් නැති නවීන, පිළිවෙළැති ශෛලියකි.",
+    "bn": "খুব কম পানি ব্যবহার করে ও চায়ের ট্রে ছাড়া আধুনিক, পরিচ্ছন্ন ধরন।"
    }
   },
   {
@@ -5653,7 +5811,8 @@ window.TEAFaiGlossary = {
     "fi": "Märkähaudutus",
     "sv": "Våtbryggning",
     "yue": "濕泡",
-    "si": "තෙත් පෙරීම"
+    "si": "තෙත් පෙරීම",
+    "bn": "ভেজা পদ্ধতিতে তৈরি"
    },
    "def": {
     "ko": "다반 위에서 물을 넉넉히 써 가며 우리는 전통식 다법입니다.",
@@ -5686,7 +5845,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen tyyli: hauduttaminen runsaalla vedellä teetarjottimen päällä, joka kerää ylivuodon.",
     "sv": "Den traditionella stilen: att brygga generöst med vatten över en tebricka som fångar överflödet.",
     "yue": "傳統泡法：喺能承接溢水嘅茶盤上，用水大方地沖泡。",
-    "si": "සාම්ප්‍රදායික ශෛලියයි: පිටාර ගලන වතුර අල්ලන තේ තැටියක් මත වතුර බහුලව භාවිත කර පෙරීමයි."
+    "si": "සාම්ප්‍රදායික ශෛලියයි: පිටාර ගලන වතුර අල්ලන තේ තැටියක් මත වතුර බහුලව භාවිත කර පෙරීමයි.",
+    "bn": "ঐতিহ্যবাহী ধরন: উপচে পড়া পানি ধরার চায়ের ট্রের ওপর উদারভাবে পানি দিয়ে তৈরি করা।"
    }
   },
   {
@@ -5724,7 +5884,8 @@ window.TEAFaiGlossary = {
     "fi": "Aromin haistaminen",
     "sv": "Dofta aromen",
     "yue": "聞香",
-    "si": "සුවඳ ආඝ්‍රාණය කිරීම"
+    "si": "සුවඳ ආඝ්‍රාණය කිරීම",
+    "bn": "সুগন্ধ শোঁকা"
    },
    "def": {
     "ko": "빈 잔이나 문향배에 남은 향을 맡아 차를 평가하는 일입니다.",
@@ -5757,7 +5918,8 @@ window.TEAFaiGlossary = {
     "fi": "Tyhjään kuppiin jääneen tai aromikupissa pidetyn aromin haistaminen osana teen arviointia.",
     "sv": "Att dofta aromen som blivit kvar i en tom kopp eller hålls i en aromkopp, som en del av bedömningen av ett te.",
     "yue": "聞空杯中殘留嘅香氣，或用聞香杯聞香，係品評茶葉嘅一環。",
-    "si": "තේ විනිශ්චය කිරීමේ කොටසක් ලෙස හිස් කෝප්පයක ඉතිරි වූ හෝ සුවඳ කෝප්පයක රැඳුණු සුවඳ ආඝ්‍රාණය කිරීමයි."
+    "si": "තේ විනිශ්චය කිරීමේ කොටසක් ලෙස හිස් කෝප්පයක ඉතිරි වූ හෝ සුවඳ කෝප්පයක රැඳුණු සුවඳ ආඝ්‍රාණය කිරීමයි.",
+    "bn": "চা বিচারের অংশ হিসেবে খালি কাপে থাকা বা সুগন্ধি কাপে ধরা সুগন্ধ শোঁকা।"
    }
   },
   {
@@ -5795,7 +5957,8 @@ window.TEAFaiGlossary = {
     "fi": "Maistaminen",
     "sv": "Provsmakning",
     "yue": "品茗",
-    "si": "රස බැලීම"
+    "si": "රස බැලීම",
+    "bn": "চেখে দেখা"
    },
    "def": {
     "ko": "차의 색·향·맛을 차례로 음미하고 평가하는 일입니다.",
@@ -5828,7 +5991,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen huolellinen maistaminen — väri, aromi ja maku vuorollaan — ja sen arvioiminen.",
     "sv": "Att smaka ett te uppmärksamt — färg, arom och smak i tur och ordning — och bedöma det.",
     "yue": "專注地品嚐茶葉——依序體會茶色、香氣同味道——並加以評判。",
-    "si": "වර්ණය, සුවඳ හා රසය පිළිවෙළින් සැලකිල්ලෙන් රස බලා තේ විනිශ්චය කිරීමයි."
+    "si": "වර්ණය, සුවඳ හා රසය පිළිවෙළින් සැලකිල්ලෙන් රස බලා තේ විනිශ්චය කිරීමයි.",
+    "bn": "মনোযোগ দিয়ে চা চেখে দেখা—পর্যায়ক্রমে রঙ, সুগন্ধ ও স্বাদ—এবং বিচার করা।"
    }
   },
   {
@@ -5866,7 +6030,8 @@ window.TEAFaiGlossary = {
     "fi": "Paksu tee (koicha)",
     "sv": "Tjockt te (koicha)",
     "yue": "濃茶",
-    "si": "ඝන තේ (කොයිචා)"
+    "si": "ඝන තේ (කොයිචා)",
+    "bn": "ঘন চা (কোইচা)"
    },
    "def": {
     "ko": "말차를 진하게 개어 마시는 것. 고이차라고도 하며, 다회에서 귀한 대접에 씁니다.",
@@ -5899,7 +6064,8 @@ window.TEAFaiGlossary = {
     "fi": "Paksuksi vatkattu matcha, japaniksi koicha. Teetilaisuudessa se tarjoillaan kunnioitettuna, muodollisena teenä.",
     "sv": "Matcha vispad tjock, kallad koicha på japanska. Vid tesammankomsten serveras den som det hedrade, formella teet.",
     "yue": "將抹茶調得好濃稠，日文叫做「濃茶」（koicha）。喺茶會中作為尊貴、正式嘅茶款待客人。",
-    "si": "ඝන ලෙස ගසා පෙණ නැංවූ මච්චාය; ජපන් භාෂාවෙන් කොයිචා කියනු ලැබේ. තේ රැස්වීමේදී එය ගෞරවනීය, විධිමත් තේ ලෙස පිළිගැන්වේ."
+    "si": "ඝන ලෙස ගසා පෙණ නැංවූ මච්චාය; ජපන් භාෂාවෙන් කොයිචා කියනු ලැබේ. තේ රැස්වීමේදී එය ගෞරවනීය, විධිමත් තේ ලෙස පිළිගැන්වේ.",
+    "bn": "ঘন করে ফেটানো মাচা, জাপানি ভাষায় কোইচা বলা হয়। চা সমাবেশে এটি সম্মানিত, আনুষ্ঠানিক চা হিসেবে পরিবেশন করা হয়।"
    }
   },
   {
@@ -5937,7 +6103,8 @@ window.TEAFaiGlossary = {
     "fi": "Gaiwan",
     "sv": "Gaiwan",
     "yue": "蓋碗",
-    "si": "ගායිවාන්"
+    "si": "ගායිවාන්",
+    "bn": "গাইওয়ান"
    },
    "def": {
     "ko": "뚜껑·몸체·받침 세 조각으로 된 중국식 다구. 우리는 것과 마시는 것을 겸하고, 잎이 펴지는 상태를 보기 쉽습니다.",
@@ -5970,7 +6137,8 @@ window.TEAFaiGlossary = {
     "fi": "Kiinalainen astia, jossa on kansi, kulho ja lautanen. Se hautuu ja tarjoilee kerralla ja antaa katsoa lehtien avautumista.",
     "sv": "Ett kinesiskt kärl med lock, skål och fat. Det brygger och serverar på en gång och låter en se bladen öppna sig.",
     "yue": "由蓋、碗、托三件組成嘅中國茶具。沖泡同飲兼備，仲能觀察茶葉舒展嘅樣子。",
-    "si": "පියන, බඳුන හා පීරිසියකින් සමන්විත චීන භාජනයකි. එය එකවර පෙරා පිළිගන්වන අතර කොළ විවෘත වන ආකාරය බැලීමට ඉඩ දෙයි."
+    "si": "පියන, බඳුන හා පීරිසියකින් සමන්විත චීන භාජනයකි. එය එකවර පෙරා පිළිගන්වන අතර කොළ විවෘත වන ආකාරය බැලීමට ඉඩ දෙයි.",
+    "bn": "ঢাকনা, বাটি ও পিরিচের চীনা পাত্র। এটি একই সঙ্গে তৈরি ও পরিবেশন করে, এবং পাতা খোলার সময় দেখতে দেয়।"
    }
   },
   {
@@ -6008,7 +6176,8 @@ window.TEAFaiGlossary = {
     "fi": "Reiluuskannu",
     "sv": "Rättvisekanna",
     "yue": "公道杯",
-    "si": "සාධාරණත්ව කෝප්පය"
+    "si": "සාධාරණත්ව කෝප්පය",
+    "bn": "ফেয়ারনেস পিচার"
    },
    "def": {
     "ko": "우린 차를 먼저 담아 농도를 고르게 맞춘 뒤 잔에 따르는 그릇입니다.",
@@ -6041,7 +6210,8 @@ window.TEAFaiGlossary = {
     "fi": "Kannu, johon haudutettu tee menee ensin, jotta jokainen kuppi kaatuu samalla vahvuudella.",
     "sv": "Kannan som det bryggda teet först hälls i, så att varje kopp får samma styrka.",
     "yue": "先將泡好嘅茶湯倒入其中，使每一杯倒出嘅濃度都一致嘅器具。",
-    "si": "සෑම කෝප්පයක්ම එකම ශක්තියෙන් වක් වන සේ පෙරූ තේ පළමුව දමන භාජනයයි."
+    "si": "සෑම කෝප්පයක්ම එකම ශක්තියෙන් වක් වන සේ පෙරූ තේ පළමුව දමන භාජනයයි.",
+    "bn": "যে জগে তৈরি চা প্রথমে ঢালা হয়, যাতে প্রতিটি কাপ একই শক্তিতে ঢালা যায়।"
    }
   },
   {
@@ -6079,7 +6249,8 @@ window.TEAFaiGlossary = {
     "fi": "Aromikuppi",
     "sv": "Aromkopp",
     "yue": "聞香杯",
-    "si": "සුවඳ කෝප්පය"
+    "si": "සුවඳ කෝප්පය",
+    "bn": "সুগন্ধি কাপ"
    },
    "def": {
     "ko": "길쭉한 모양으로 향을 모아 맡는 잔. 대만 공부 다법에서 품명배와 짝을 이룹니다.",
@@ -6112,7 +6283,8 @@ window.TEAFaiGlossary = {
     "fi": "Korkea, kapea kuppi, joka kerää aromin haistamista varten. Taiwanilaisessa gongfu-tarjoilussa se yhdistetään maistamiskuppiin.",
     "sv": "En hög, smal kopp som samlar arom för doftning. Vid taiwanesisk gongfu-servering paras den med provsmakningskoppen.",
     "yue": "高而窄、能聚攏香氣供人聞香嘅杯子。喺台灣功夫茶席中同品茗杯成對用。",
-    "si": "ආඝ්‍රාණය කිරීම සඳහා සුවඳ එකතු කරන උස, පටු කෝප්පයකි. තායිවාන ගොංෆූ පිළිගැන්වීමේදී එය රස බලන කෝප්පය සමඟ යොදා ගැනේ."
+    "si": "ආඝ්‍රාණය කිරීම සඳහා සුවඳ එකතු කරන උස, පටු කෝප්පයකි. තායිවාන ගොංෆූ පිළිගැන්වීමේදී එය රස බලන කෝප්පය සමඟ යොදා ගැනේ.",
+    "bn": "শোঁকার জন্য সুগন্ধ জড়ো করা লম্বা, সরু কাপ। তাইওয়ানি গংফু পরিবেশনে এটি চাখার কাপের সঙ্গে জোড়া হয়।"
    }
   },
   {
@@ -6150,7 +6322,8 @@ window.TEAFaiGlossary = {
     "fi": "Maistamiskuppi",
     "sv": "Provsmakningskopp",
     "yue": "品茗杯",
-    "si": "රස බලන කෝප්පය"
+    "si": "රස බලන කෝප්පය",
+    "bn": "চাখার কাপ"
    },
    "def": {
     "ko": "차를 마시며 맛을 보는 작은 잔입니다.",
@@ -6183,7 +6356,8 @@ window.TEAFaiGlossary = {
     "fi": "Pieni kuppi, josta todella juodaan ja jolla makua arvioidaan.",
     "sv": "Den lilla koppen man faktiskt dricker ur och bedömer smaken med.",
     "yue": "實際用來飲茶、品嚐味道嘅小杯子。",
-    "si": "ඇත්තටම බොන හා රසය විනිශ්චය කරන කුඩා කෝප්පයයි."
+    "si": "ඇත්තටම බොන හා රසය විනිශ්චය කරන කුඩා කෝප්පයයි.",
+    "bn": "ছোট কাপ যেখান থেকে সত্যিই পান করা হয় এবং স্বাদ বিচার করা হয়।"
    }
   },
   {
@@ -6221,7 +6395,8 @@ window.TEAFaiGlossary = {
     "fi": "Teelusikka (scoop)",
     "sv": "Temått",
     "yue": "茶則",
-    "si": "තේ හැන්ද"
+    "si": "තේ හැන්ද",
+    "bn": "চায়ের চামচ (স্কুপ)"
    },
    "def": {
     "ko": "찻잎의 양을 재어 다관에 넣는 도구. 대나무로 만든 것이 많습니다.",
@@ -6254,7 +6429,8 @@ window.TEAFaiGlossary = {
     "fi": "Työkalu lehtien mittaamiseen kannuun. Usein bambusta tehty.",
     "sv": "Ett verktyg för att mäta blad i kannan. Ofta gjort av bambu.",
     "yue": "量取茶葉放入壺中嘅工具。常用竹子製成。",
-    "si": "පෝච්චියට කොළ මැන දමන මෙවලමකි. බොහෝ විට උණ බම්බුවලින් සෑදේ."
+    "si": "පෝච්චියට කොළ මැන දමන මෙවලමකි. බොහෝ විට උණ බම්බුවලින් සෑදේ.",
+    "bn": "পাত্রে পাতা মাপার সরঞ্জাম। প্রায়ই বাঁশ দিয়ে তৈরি।"
    }
   },
   {
@@ -6292,7 +6468,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen esittelyalusta",
     "sv": "Tepresentationsfat",
     "yue": "茶荷",
-    "si": "තේ දරණය"
+    "si": "තේ දරණය",
+    "bn": "চা ধারক"
    },
    "def": {
     "ko": "잎을 담아 손님에게 먼저 보여 주고 다관에 옮기는 그릇. 잎의 모양과 향을 확인하는 자리입니다.",
@@ -6325,7 +6502,8 @@ window.TEAFaiGlossary = {
     "fi": "Pieni veneenmuotoinen alusta, joka esittelee lehdet vieraille ennen niiden laittamista kannuun, jotta niiden muotoa ja tuoksua voidaan katsoa.",
     "sv": "Ett litet båtformat fat som presenterar bladen för gästerna innan de läggs i kannan, för att se deras form och doft.",
     "yue": "小船形嘅器具，喺茶葉入壺前先盛住呈俾客人，讓人欣賞葉形並聞香。",
-    "si": "කොළ පෝච්චියට දමන්නට පෙර අමුත්තන්ට ඒවායේ හැඩය හා සුවඳ බැලීමට ඉදිරිපත් කරන කුඩා බෝට්ටු හැඩැති දරණයකි."
+    "si": "කොළ පෝච්චියට දමන්නට පෙර අමුත්තන්ට ඒවායේ හැඩය හා සුවඳ බැලීමට ඉදිරිපත් කරන කුඩා බෝට්ටු හැඩැති දරණයකි.",
+    "bn": "ছোট নৌকা-আকৃতির ধারক যা পাত্রে যাওয়ার আগে অতিথিদের পাতা উপস্থাপন করে, আকার ও গন্ধ দেখার জন্য।"
    }
   },
   {
@@ -6363,7 +6541,8 @@ window.TEAFaiGlossary = {
     "fi": "Teeliina",
     "sv": "Teteduk",
     "yue": "茶巾",
-    "si": "තේ රෙද්ද"
+    "si": "තේ රෙද්ද",
+    "bn": "চায়ের কাপড়"
    },
    "def": {
     "ko": "물기를 닦고 다구를 받치는 천입니다.",
@@ -6396,7 +6575,8 @@ window.TEAFaiGlossary = {
     "fi": "Liina tippojen pyyhkimiseen ja astioiden asettamiseen.",
     "sv": "Duken för att torka droppar och ställa kärl på.",
     "yue": "用來擦拭水滴、墊放茶具嘅布。",
-    "si": "බිංදු පිස දැමීමට හා භාජන තැබීමට භාවිත කරන රෙද්දයි."
+    "si": "බිංදු පිස දැමීමට හා භාජන තැබීමට භාවිත කරන රෙද්දයි.",
+    "bn": "ফোঁটা মোছা ও পাত্র রাখার কাপড়।"
    }
   },
   {
@@ -6434,7 +6614,8 @@ window.TEAFaiGlossary = {
     "fi": "Zisha-teekannu",
     "sv": "Zisha-tekanna",
     "yue": "紫砂壺",
-    "si": "ජිෂා තේ පෝච්චිය"
+    "si": "ජිෂා තේ පෝච්චිය",
+    "bn": "জিশা চায়ের পাত্র"
    },
    "def": {
     "ko": "강소 의흥의 자사 흙으로 만든 주전자. '숨 쉬는 흙'이라 불리며 우롱차와 보이차를 우릴 때 즐겨 씁니다.",
@@ -6467,7 +6648,8 @@ window.TEAFaiGlossary = {
     "fi": "Jiangsuun Yixingin violettisavesta tehty teekannu. Huokoisen saven sanotaan hengittävän, ja sitä suositaan oolongille ja pu-erhille.",
     "sv": "En tekanna av Yixing lila lera i Jiangsu. Den porösa leran sägs andas och föredras för oolong och pu-erh.",
     "yue": "以江蘇宜興紫砂泥製成嘅茶壺。陶土多孔，被認為能「呼吸」，啱沖泡烏龍茶同普洱茶。",
-    "si": "ජියාංසූහි යීෂිං දම් මැටිවලින් සෑදූ තේ පෝච්චියකි. සිදුරු ඇති මැටි හුස්ම ගන්නා බව කියනු ලබන අතර ඌලොං හා පූ-අර් තේ සඳහා එය ප්‍රිය කෙරේ."
+    "si": "ජියාංසූහි යීෂිං දම් මැටිවලින් සෑදූ තේ පෝච්චියකි. සිදුරු ඇති මැටි හුස්ම ගන්නා බව කියනු ලබන අතර ඌලොං හා පූ-අර් තේ සඳහා එය ප්‍රිය කෙරේ.",
+    "bn": "জিয়াংসুর ইশিং বেগুনি মাটির চায়ের পাত্র। ছিদ্রযুক্ত মাটি শ্বাস নেয় বলে বলা হয়, এবং উলং ও পু-এর জন্য এটি পছন্দের।"
    }
   },
   {
@@ -6505,7 +6687,8 @@ window.TEAFaiGlossary = {
     "fi": "Piyibei (helppokäyttöinen haudutuskuppi)",
     "sv": "Piyibei (lättbryggd kopp)",
     "yue": "飄逸杯",
-    "si": "පීයීබෙයි (පහසු පෙරන කෝප්පය)"
+    "si": "පීයීබෙයි (පහසු පෙරන කෝප්පය)",
+    "bn": "পিইবেই (সহজ তৈরির কাপ)"
    },
    "def": {
     "ko": "거름망이 달려 차를 쉽게 거를 수 있는 간편 다구. 사무실에서 쓰기 좋습니다.",
@@ -6538,7 +6721,8 @@ window.TEAFaiGlossary = {
     "fi": "Helppo haudutuskuppi, jossa on sisäänrakennettu siivilä, joka erotetaan painamalla tai nostamalla. Kätevä työpöydällä.",
     "sv": "En lätt bryggkopp med inbyggd sil som separeras genom tryck eller lyft. Praktisk vid skrivbordet.",
     "yue": "內置濾網、以按壓或提起方式分離茶湯嘅簡便沖泡杯。喺辦公桌上用好方便。",
-    "si": "ඇතුළත පෙරනයක් ඇති, තද කිරීමෙන් හෝ එසවීමෙන් වෙන් කරන පහසු පෙරන කෝප්පයකි. මේසයක් අසලදී පහසුය."
+    "si": "ඇතුළත පෙරනයක් ඇති, තද කිරීමෙන් හෝ එසවීමෙන් වෙන් කරන පහසු පෙරන කෝප්පයකි. මේසයක් අසලදී පහසුය.",
+    "bn": "অন্তর্নির্মিত ছাঁকনিসহ সহজ তৈরির কাপ, চাপ বা তোলার মাধ্যমে আলাদা করা হয়। ডেস্কে সুবিধাজনক।"
    }
   },
   {
@@ -6576,7 +6760,8 @@ window.TEAFaiGlossary = {
     "fi": "Tevispilä",
     "sv": "Tevisp",
     "yue": "茶筅",
-    "si": "තේ ගසනය"
+    "si": "තේ ගසනය",
+    "bn": "চায়ের ফেটানি (হুইস্ক)"
    },
    "def": {
     "ko": "말차를 휘저어 거품을 내는 대나무 솔. 일본 다도의 필수품입니다.",
@@ -6609,7 +6794,8 @@ window.TEAFaiGlossary = {
     "fi": "Bambuvispilä, joka vaahdottaa matchan. Välttämätön japanilaisessa teeseremoniassa.",
     "sv": "Bambuvispen som skummar matcha. Oumbärlig i den japanska teceremonin.",
     "yue": "用來擊拂抹茶打出泡沫嘅竹製刷子。係日本茶道唔可或缺嘅工具。",
-    "si": "මච්චා පෙණ නංවන උණ බම්බු ගසනයයි. ජපන් තේ උත්සවයට එය අත්‍යවශ්‍ය වේ."
+    "si": "මච්චා පෙණ නංවන උණ බම්බු ගසනයයි. ජපන් තේ උත්සවයට එය අත්‍යවශ්‍ය වේ.",
+    "bn": "মাচা ফেনা করা বাঁশের ফেটানি। জাপানি চা অনুষ্ঠানের জন্য অপরিহার্য।"
    }
   },
   {
@@ -6647,7 +6833,8 @@ window.TEAFaiGlossary = {
     "fi": "Jätevesikulho",
     "sv": "Spillskål",
     "yue": "水盂",
-    "si": "ඉවතලන වතුර බඳුන"
+    "si": "ඉවතලන වතුර බඳුන",
+    "bn": "বর্জ্য-পানির বাটি"
    },
    "def": {
     "ko": "헹군 물과 찌꺼기를 받는 그릇입니다.",
@@ -6680,7 +6867,8 @@ window.TEAFaiGlossary = {
     "fi": "Kulho, joka vastaanottaa huuhteluveden ja sakat tarjoilun aikana.",
     "sv": "Skålen som tar emot sköljvatten och bottensats under serveringen.",
     "yue": "喺茶席中承接沖洗用水同茶渣嘅碗。",
-    "si": "පිළිගැන්වීමේදී සේදූ වතුර හා රොඩු ලබන බඳුනයි."
+    "si": "පිළිගැන්වීමේදී සේදූ වතුර හා රොඩු ලබන බඳුනයි.",
+    "bn": "পরিবেশনের সময় ধোয়া পানি ও তলানি গ্রহণ করা বাটি।"
    }
   },
   {
@@ -6718,7 +6906,8 @@ window.TEAFaiGlossary = {
     "fi": "Teetarjotin",
     "sv": "Tebricka",
     "yue": "茶盤",
-    "si": "තේ තැටිය"
+    "si": "තේ තැටිය",
+    "bn": "চায়ের ট্রে"
    },
    "def": {
     "ko": "다구를 올려놓고 흘린 물을 받는 쟁반. 습포 다법의 기본입니다.",
@@ -6751,7 +6940,8 @@ window.TEAFaiGlossary = {
     "fi": "Tarjotin, joka pitää astiat ja kerää roiskuneen veden. Se on märkähaudutustyylin perusta.",
     "sv": "Brickan som håller kärlen och fångar spillt vatten. Den är grunden för våtbryggningsstilen.",
     "yue": "承放茶具並接住溢水嘅托盤。係濕泡泡法嘅基礎。",
-    "si": "භාජන දරාගෙන වැගිරුණු වතුර අල්ලන තැටියයි. එය තෙත් පෙරීමේ ශෛලියේ පදනම වේ."
+    "si": "භාජන දරාගෙන වැගිරුණු වතුර අල්ලන තැටියයි. එය තෙත් පෙරීමේ ශෛලියේ පදනම වේ.",
+    "bn": "পাত্র ধরে রাখা ও ছলকে পড়া পানি ধরা ট্রে। এটি ভেজা পদ্ধতিতে তৈরির ভিত্তি।"
    }
   },
   {
@@ -6789,7 +6979,8 @@ window.TEAFaiGlossary = {
     "fi": "Huigan (palaava makeus)",
     "sv": "Huigan (återvändande sötma)",
     "yue": "回甘",
-    "si": "හුයිගාන් (ආපසු එන පැණි රසය)"
+    "si": "හුයිගාන් (ආපසු එන පැණි රසය)",
+    "bn": "হুইগান (ফিরে আসা মিষ্টত্ব)"
    },
    "def": {
     "ko": "쓴맛이 지나간 뒤 입안에 단맛이 되돌아오는 느낌. 좋은 차의 기준으로 꼽습니다.",
@@ -6822,7 +7013,8 @@ window.TEAFaiGlossary = {
     "fi": "Makeus, joka palaa suuhun kitkeryyden väistyttyä. Sitä pidetään hyvän teen merkkinä.",
     "sv": "Sötma som återvänder till munnen efter att beskan passerat. Den anses vara ett tecken på gott te.",
     "yue": "苦味過後，甘甜重新返到口中嘅感覺。被視為好茶嘅標誌。",
-    "si": "තිත්ත රසය පහව ගිය පසු මුඛයට ආපසු එන පැණි රසයයි. එය හොඳ තේයක ලකුණක් ලෙස සැලකේ."
+    "si": "තිත්ත රසය පහව ගිය පසු මුඛයට ආපසු එන පැණි රසයයි. එය හොඳ තේයක ලකුණක් ලෙස සැලකේ.",
+    "bn": "তিক্ততা কেটে যাওয়ার পর মুখে ফিরে আসা মিষ্টত্ব। এটি ভালো চায়ের লক্ষণ হিসেবে ধরা হয়।"
    }
   },
   {
@@ -6860,7 +7052,8 @@ window.TEAFaiGlossary = {
     "fi": "Houyun (kurkkuresonanssi)",
     "sv": "Houyun (strupresonans)",
     "yue": "喉韻",
-    "si": "හවුයුන් (උගුරේ නාදය)"
+    "si": "හවුයුන් (උගුරේ නාදය)",
+    "bn": "হৌইউন (গলার অনুরণন)"
    },
    "def": {
     "ko": "목 뒤에서 길게 남는 여운. 무이암차에서는 이를 암운(巖韻)이라 부릅니다.",
@@ -6893,7 +7086,8 @@ window.TEAFaiGlossary = {
     "fi": "Resonanssi, joka viipyy kurkun takaosassa. Wuyin kallioteessä sitä kutsutaan kallioresonanssiksi.",
     "sv": "En resonans som dröjer kvar längst bak i strupen. I Wuyi klippte kallas den klippresonansen.",
     "yue": "喺喉頭深處久久唔散嘅餘韻。喺武夷岩茶中叫做「岩韻」。",
-    "si": "උගුරේ පිටුපස රැඳෙන නාදයකි. වූයි පර්වත තේවල එය පර්වත නාදය ලෙස හැඳින්වේ."
+    "si": "උගුරේ පිටුපස රැඳෙන නාදයකි. වූයි පර්වත තේවල එය පර්වත නාදය ලෙස හැඳින්වේ.",
+    "bn": "গলার পেছনে থেকে যাওয়া অনুরণন। উয়ি রক টিতে এটিকে ‘শিলা অনুরণন’ বলা হয়।"
    }
   },
   {
@@ -6931,7 +7125,8 @@ window.TEAFaiGlossary = {
     "fi": "Juoman väri",
     "sv": "Brygdens vattenfärg",
     "yue": "水色",
-    "si": "තේ දියරයේ වර්ණය"
+    "si": "තේ දියරයේ වර්ණය",
+    "bn": "চায়ের লিকারের রঙ"
    },
    "def": {
     "ko": "우린 찻물의 색. 차의 종류와 상태를 가늠하는 첫 단서입니다.",
@@ -6964,7 +7159,8 @@ window.TEAFaiGlossary = {
     "fi": "Haudutetun teejuoman väri. Se on ensimmäinen vihje teen lajista ja kunnosta.",
     "sv": "Färgen på den bryggda tebrygden. Den är den första ledtråden till teets sort och tillstånd.",
     "yue": "泡出嘅茶湯嘅顏色。係判斷茶嘅種類同狀態嘅第一個線索。",
-    "si": "පෙරූ තේ දියරයේ වර්ණයයි. එය තේ වර්ගය හා තත්ත්වය පිළිබඳ පළමු ඉඟිය වේ."
+    "si": "පෙරූ තේ දියරයේ වර්ණයයි. එය තේ වර්ගය හා තත්ත්වය පිළිබඳ පළමු ඉඟිය වේ.",
+    "bn": "তৈরি চায়ের লিকারের রঙ। এটি চায়ের ধরন ও অবস্থার প্রথম সূত্র।"
    }
   },
   {
@@ -7002,7 +7198,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtipohja (käytetyt lehdet)",
     "sv": "Bladbotten (använda blad)",
     "yue": "葉底",
-    "si": "කොළ පතුල (පෙරූ කොළ)"
+    "si": "කොළ පතුල (පෙරූ කොළ)",
+    "bn": "পাতার তলানি (ব্যবহৃত পাতা)"
    },
    "def": {
     "ko": "다 우린 뒤에 남은 젖은 잎. 잎의 크기와 부드러움으로 원료의 수준을 봅니다.",
@@ -7035,7 +7232,8 @@ window.TEAFaiGlossary = {
     "fi": "Haudutuksen jälkeen jääneet märät lehdet. Niiden koko ja notkeus osoittavat raaka-aineen laadun.",
     "sv": "De våta bladen som blir kvar efter bryggningen. Deras storlek och smidighet visar råvarans kvalitet.",
     "yue": "沖泡後留下嘅濕茶葉。從葉片嘅大小同柔軟度可以睇出原料嘅品質。",
-    "si": "පෙරීමෙන් පසු ඉතිරි වන තෙත් කොළය. ඒවායේ ප්‍රමාණය හා නම්‍යශීලී බව අමුද්‍රව්‍යවල ගුණාත්මක බව පෙන්වයි."
+    "si": "පෙරීමෙන් පසු ඉතිරි වන තෙත් කොළය. ඒවායේ ප්‍රමාණය හා නම්‍යශීලී බව අමුද්‍රව්‍යවල ගුණාත්මක බව පෙන්වයි.",
+    "bn": "তৈরির পর থাকা ভেজা পাতা। তাদের আকার ও নমনীয়তা কাঁচামালের মান দেখায়।"
    }
   },
   {
@@ -7073,7 +7271,8 @@ window.TEAFaiGlossary = {
     "fi": "Cha qi (tee-energia)",
     "sv": "Cha qi (teenergi)",
     "yue": "茶氣",
-    "si": "චා චී (තේ ශක්තිය)"
+    "si": "චා චී (තේ ශක්තිය)",
+    "bn": "ছা ছি (চায়ের শক্তি)"
    },
    "def": {
     "ko": "차를 마신 뒤 몸이 데워지고 기운이 도는 듯한 느낌을 이르는 말입니다.",
@@ -7106,7 +7305,8 @@ window.TEAFaiGlossary = {
     "fi": "Juomisen jälkeinen tunne lämmön leviämisestä ja energian liikkumisesta kehossa.",
     "sv": "Känslan efter drickande av värme som sprider sig och energi som rör sig genom kroppen.",
     "yue": "飲下茶後，感覺身體暖咗起來、氣息喺體內流動嘅嗰種感受。",
-    "si": "බීමෙන් පසු උණුසුම පැතිරී ශක්තිය ශරීරය පුරා ගමන් කරන බව දැනෙන හැඟීමයි."
+    "si": "බීමෙන් පසු උණුසුම පැතිරී ශක්තිය ශරීරය පුරා ගමන් කරන බව දැනෙන හැඟීමයි.",
+    "bn": "পান করার পর উষ্ণতা ছড়িয়ে পড়া ও শরীরে শক্তি চলাচলের অনুভূতি।"
    }
   },
   {
@@ -7144,7 +7344,8 @@ window.TEAFaiGlossary = {
     "fi": "Ikääntynyt aromi",
     "sv": "Lagrad arom",
     "yue": "陳香",
-    "si": "වයස්ගත සුවඳ"
+    "si": "වයස්ගත සුවඳ",
+    "bn": "বার্ধক্যপ্রাপ্ত সুগন্ধ"
    },
    "def": {
     "ko": "오래 묵은 차에서 나는 깊고 묵직한 향. 보이차 숙성의 지표로 꼽습니다.",
@@ -7177,7 +7378,8 @@ window.TEAFaiGlossary = {
     "fi": "Pitkään ikäännytetyn teen syvä, lempeä tuoksu. Se on kypsyneen pu-erhin vertailuaromi.",
     "sv": "Den djupa, milda doften av länge lagrat te. Den är riktmärkesaromen för mogen pu-erh.",
     "yue": "陳放多年嘅茶所散發嘅深沉醇厚香氣。係評判普洱茶陳化程度嘅基準香氣。",
-    "si": "දිගු කලක් වයස්ගත වූ තේවල ගැඹුරු, සන්සුන් සුවඳයි. එය පරිණත පූ-අර් තේවල මිනුම් සුවඳ වේ."
+    "si": "දිගු කලක් වයස්ගත වූ තේවල ගැඹුරු, සන්සුන් සුවඳයි. එය පරිණත පූ-අර් තේවල මිනුම් සුවඳ වේ.",
+    "bn": "দীর্ঘদিন বার্ধক্যপ্রাপ্ত চায়ের গভীর, মোলায়েম গন্ধ। এটি পরিপক্ব পু-এর মানদণ্ড সুগন্ধ।"
    }
   },
   {
@@ -7215,7 +7417,8 @@ window.TEAFaiGlossary = {
     "fi": "Orkidea-aromi",
     "sv": "Orkidéarom",
     "yue": "蘭香",
-    "si": "ඕකිඩ් සුවඳ"
+    "si": "ඕකිඩ් සුවඳ",
+    "bn": "অর্কিড সুগন্ধ"
    },
    "def": {
     "ko": "난초처럼 우아한 꽃향. 철관음과 단총에서 으뜸으로 치는 향입니다.",
@@ -7248,7 +7451,8 @@ window.TEAFaiGlossary = {
     "fi": "Elegantti kukkaistuoksu kuin orkidea. Se on Tieguanyinin ja Dancongin arvostettu aromi.",
     "sv": "En elegant blomdoft som orkidé. Det är Tieguanyins och Dancongs prisade arom.",
     "yue": "如蘭花般優雅嘅花香。係鐵觀音同單叢茶最受推崇嘅香氣。",
-    "si": "ඕකිඩ් මලක් වැනි අලංකාර මල් සුවඳකි. එය ටියේගුවාන්යින් හා ඩාන්චොං තේවල අගය කරන සුවඳ වේ."
+    "si": "ඕකිඩ් මලක් වැනි අලංකාර මල් සුවඳකි. එය ටියේගුවාන්යින් හා ඩාන්චොං තේවල අගය කරන සුවඳ වේ.",
+    "bn": "অর্কিডের মতো মার্জিত ফুলের গন্ধ। এটি তিয়েগুয়ানইন ও দানছংয়ের মূল্যবান সুগন্ধ।"
    }
   },
   {
@@ -7286,7 +7490,8 @@ window.TEAFaiGlossary = {
     "fi": "Hunaja-aromi",
     "sv": "Honungsarom",
     "yue": "蜜香",
-    "si": "මී පැණි සුවඳ"
+    "si": "මී පැණි සුවඳ",
+    "bn": "মধুর সুগন্ধ"
    },
    "def": {
     "ko": "꿀처럼 달콤한 향. 동방미인에서, 작은 벌레가 물어뜯은 잎에서 나는 향이 대표적입니다.",
@@ -7319,7 +7524,8 @@ window.TEAFaiGlossary = {
     "fi": "Makea tuoksu kuin hunaja. Kuuluisa tapaus on Oriental Beauty, jonka lehtiä lehtikirpat purevat.",
     "sv": "En söt doft som honung. Det berömda fallet är Oriental Beauty, vars blad bits av stritar.",
     "yue": "如蜂蜜般甜美嘅香氣。最有名嘅例子係東方美人，其茶葉曾被小綠葉蟬叮咬。",
-    "si": "මී පැණි වැනි පැණි රසැති සුවඳකි. ප්‍රසිද්ධ අවස්ථාව වන්නේ කොළ කෘමීන් විසින් සපා කෑ කොළ ඇති පෙරදිග සුන්දරිය තේය."
+    "si": "මී පැණි වැනි පැණි රසැති සුවඳකි. ප්‍රසිද්ධ අවස්ථාව වන්නේ කොළ කෘමීන් විසින් සපා කෑ කොළ ඇති පෙරදිග සුන්දරිය තේය.",
+    "bn": "মধুর মতো মিষ্টি গন্ধ। বিখ্যাত উদাহরণ ওরিয়েন্টাল বিউটি, যার পাতা পাতাফড়িং কামড়ায়।"
    }
   },
   {
@@ -7357,7 +7563,8 @@ window.TEAFaiGlossary = {
     "fi": "Puhdas, raikas aromi",
     "sv": "Ren, frisk arom",
     "yue": "清香",
-    "si": "පිරිසිදු, නැවුම් සුවඳ"
+    "si": "පිරිසිදු, නැවුම් සුවඳ",
+    "bn": "বিশুদ্ধ, সতেজ সুগন্ধ"
    },
    "def": {
     "ko": "맑고 가벼운 향의 계열. 가볍게 구운 우롱을 청향형이라 부릅니다.",
@@ -7390,7 +7597,8 @@ window.TEAFaiGlossary = {
     "fi": "Kirkas, kevyt aromityyli. Kevyesti paahdetut oolongit luokitellaan puhtaan aromin tyypiksi.",
     "sv": "En klar, lätt aromstil. Lätt rostade oolonger klassas som typen ren arom.",
     "yue": "清新輕盈嘅香氣類型。輕焙烏龍被歸為「清香型」。",
-    "si": "පැහැදිලි, සැහැල්ලු සුවඳ ශෛලියකි. සැහැල්ලුව බැදූ ඌලොං තේ පිරිසිදු සුවඳ වර්ගය ලෙස වර්ග කෙරේ."
+    "si": "පැහැදිලි, සැහැල්ලු සුවඳ ශෛලියකි. සැහැල්ලුව බැදූ ඌලොං තේ පිරිසිදු සුවඳ වර්ගය ලෙස වර්ග කෙරේ.",
+    "bn": "সুগন্ধের স্বচ্ছ, হালকা ধরন। হালকা ভাজা উলং ‘বিশুদ্ধ সুগন্ধ’ ধরনে শ্রেণিবদ্ধ।"
    }
   },
   {
@@ -7428,7 +7636,8 @@ window.TEAFaiGlossary = {
     "fi": "Täyteläinen aromi",
     "sv": "Rik arom",
     "yue": "濃香",
-    "si": "පොහොසත් සුවඳ"
+    "si": "පොහොසත් සුවඳ",
+    "bn": "সমৃদ্ধ সুগন্ধ"
    },
    "def": {
     "ko": "진하고 무겁게 구운 향의 계열. 전통 철관음의 맛이 이쪽입니다.",
@@ -7461,7 +7670,8 @@ window.TEAFaiGlossary = {
     "fi": "Raskas, syvästi paahdettu aromityyli — perinteisen Tieguanyinin maku.",
     "sv": "En tung, djupt rostad aromstil — smaken av traditionell Tieguanyin.",
     "yue": "濃重、深度烘焙嘅香氣類型——傳統鐵觀音嘅味道就係呢一型。",
-    "si": "බර, ගැඹුරින් බැදූ සුවඳ ශෛලියකි; සාම්ප්‍රදායික ටියේගුවාන්යින් තේවල රසයයි."
+    "si": "බර, ගැඹුරින් බැදූ සුවඳ ශෛලියකි; සාම්ප්‍රදායික ටියේගුවාන්යින් තේවල රසයයි.",
+    "bn": "ভারী, গভীরভাবে ভাজা সুগন্ধের ধরন—ঐতিহ্যবাহী তিয়েগুয়ানইনের স্বাদ।"
    }
   },
   {
@@ -7499,7 +7709,8 @@ window.TEAFaiGlossary = {
     "fi": "Kukkaisaromi",
     "sv": "Blomarom",
     "yue": "花香",
-    "si": "මල් සුවඳ"
+    "si": "මල් සුවඳ",
+    "bn": "ফুলের সুগন্ধ"
    },
    "def": {
     "ko": "꽃을 닮은 향 전반을 이르는 말입니다.",
@@ -7532,7 +7743,8 @@ window.TEAFaiGlossary = {
     "fi": "Mikä tahansa kukkia muistuttava tuoksu.",
     "sv": "Varje doft som påminner om blommor.",
     "yue": "泛指一切令人聯想到花朵嘅香氣。",
-    "si": "මල් සිහිගන්වන ඕනෑම සුවඳකි."
+    "si": "මල් සිහිගන්වන ඕනෑම සුවඳකි.",
+    "bn": "ফুলের কথা মনে করিয়ে দেওয়া যেকোনো গন্ধ।"
    }
   },
   {
@@ -7570,7 +7782,8 @@ window.TEAFaiGlossary = {
     "fi": "Hedelmäinen aromi",
     "sv": "Fruktig arom",
     "yue": "果香",
-    "si": "පලතුරු සුවඳ"
+    "si": "පලතුරු සුවඳ",
+    "bn": "ফলের সুগন্ধ"
    },
    "def": {
     "ko": "과일을 닮은 향. 홍차에서 나는 사과·복숭아 향이 예다.",
@@ -7603,7 +7816,8 @@ window.TEAFaiGlossary = {
     "fi": "Mikä tahansa hedelmää muistuttava tuoksu — esimerkiksi mustan teen omena- ja persikkavivahteet.",
     "sv": "Varje doft som påminner om frukt — till exempel svart teets äppel- och persikotoner.",
     "yue": "泛指令人聯想到水果嘅香氣——例如紅茶中嘅蘋果同水蜜桃香。",
-    "si": "පලතුරු සිහිගන්වන ඕනෑම සුවඳකි; උදාහරණයක් ලෙස කළු තේවල ඇපල් හා පීච් සටහන්ය."
+    "si": "පලතුරු සිහිගන්වන ඕනෑම සුවඳකි; උදාහරණයක් ලෙස කළු තේවල ඇපල් හා පීච් සටහන්ය.",
+    "bn": "ফলের কথা মনে করিয়ে দেওয়া যেকোনো গন্ধ—উদাহরণস্বরূপ কালো চায়ের আপেল ও পীচের নোট।"
    }
   },
   {
@@ -7641,7 +7855,8 @@ window.TEAFaiGlossary = {
     "fi": "Tulen aromi",
     "sv": "Eldarom",
     "yue": "炒香",
-    "si": "බැදුණු සුවඳ"
+    "si": "බැදුණු සුවඳ",
+    "bn": "ভাজা সুগন্ধ"
    },
    "def": {
     "ko": "솥에서 덖을 때 생기는 고소한 향. 초청 녹차에서 두드러집니다.",
@@ -7674,7 +7889,8 @@ window.TEAFaiGlossary = {
     "fi": "Suolainen tuoksu, joka syntyy wokissa pannupaahdamisen aikana. Se erottuu pannupaahdetuissa vihreissä teissä.",
     "sv": "Den mustiga doft som föds i woken under pannrostning. Den framträder i pannrostade gröna teer.",
     "yue": "鍋炒殺青時喺鍋中產生嘅香氣，帶有烘烤般嘅香味。喺炒青綠茶中特別明顯。",
-    "si": "තාච්චියේ බැදීමේදී වොක් භාජනය තුළ උපදින රසවත් සුවඳයි. තාච්චියේ බැදූ හරිත තේවල එය කැපී පෙනේ."
+    "si": "තාච්චියේ බැදීමේදී වොක් භාජනය තුළ උපදින රසවත් සුවඳයි. තාච්චියේ බැදූ හරිත තේවල එය කැපී පෙනේ.",
+    "bn": "কড়াইতে ভাজার সময় কড়াইয়ে জন্ম নেওয়া সুস্বাদু গন্ধ। কড়াইতে ভাজা সবুজ চায়ে এটি স্পষ্ট।"
    }
   },
   {
@@ -7712,7 +7928,8 @@ window.TEAFaiGlossary = {
     "fi": "Supistavuus",
     "sv": "Strävhet",
     "yue": "澀味",
-    "si": "කහට රසය"
+    "si": "කහට රසය",
+    "bn": "কষায় ভাব"
    },
    "def": {
     "ko": "입안이 오그라드는 떫은 느낌. 카테킨에서 오며, 지나치면 흠이 됩니다.",
@@ -7745,7 +7962,8 @@ window.TEAFaiGlossary = {
     "fi": "Suun kiristävä kuivuus, joka tulee katekiineista. Liiallisena se on vika.",
     "sv": "Den sammandragande torrheten i munnen, som kommer från katekiner. I överskott är den ett fel.",
     "yue": "口中乾澀收斂嘅感覺，嚟自兒茶素。過重時會被視為缺點。",
-    "si": "කැටචින් නිසා මුඛයේ ඇතිවන හැකිළෙන වියළි බවයි. අධික වුවහොත් එය දෝෂයකි."
+    "si": "කැටචින් නිසා මුඛයේ ඇතිවන හැකිළෙන වියළි බවයි. අධික වුවහොත් එය දෝෂයකි.",
+    "bn": "মুখে কুঁচকে যাওয়া শুষ্কতা, ক্যাটেচিন থেকে আসে। অতিরিক্ত হলে এটি ত্রুটি।"
    }
   },
   {
@@ -7783,7 +8001,8 @@ window.TEAFaiGlossary = {
     "fi": "Kitkeryys",
     "sv": "Beska",
     "yue": "苦味",
-    "si": "තිත්ත රසය"
+    "si": "තිත්ත රසය",
+    "bn": "তিক্ততা"
    },
    "def": {
     "ko": "쓴맛. 좋은 쓴맛은 회감으로 이어지고, 나쁜 쓴맛은 입에 오래 남습니다.",
@@ -7816,7 +8035,8 @@ window.TEAFaiGlossary = {
     "fi": "Kitkeryys. Hyvä kitkeryys muuttuu palaavaksi makeudeksi; huono jää kielelle.",
     "sv": "Beska. En god beska övergår i återvändande sötma; en dålig stannar på tungan.",
     "yue": "苦味。好嘅苦味會轉化為回甘；唔好嘅苦味則久久停留喺舌頭上。",
-    "si": "තිත්ත රසයයි. හොඳ තිත්ත රසයක් ආපසු එන පැණි රසයක් බවට හැරෙන අතර නරක එකක් දිව මත රැඳේ."
+    "si": "තිත්ත රසයයි. හොඳ තිත්ත රසයක් ආපසු එන පැණි රසයක් බවට හැරෙන අතර නරක එකක් දිව මත රැඳේ.",
+    "bn": "তিক্ত স্বাদ। ভালো তিক্ততা ফিরে আসা মিষ্টত্বে পরিণত হয়; খারাপটি জিভে থেকে যায়।"
    }
   },
   {
@@ -7854,7 +8074,8 @@ window.TEAFaiGlossary = {
     "fi": "Viipyvä aromi",
     "sv": "Dröjande arom",
     "yue": "殘香",
-    "si": "රැඳෙන සුවඳ"
+    "si": "රැඳෙන සුවඳ",
+    "bn": "থেকে যাওয়া সুগন্ধ"
    },
    "def": {
     "ko": "다 마신 빈 잔에 남는 향. 잔향이 길면 좋은 차로 꼽습니다.",
@@ -7887,7 +8108,8 @@ window.TEAFaiGlossary = {
     "fi": "Tyhjään kuppiin juomisen jälkeen jäänyt tuoksu. Pitkä kuppiaromi on hyvän teen merkki.",
     "sv": "Doften som blir kvar i den tomma koppen efter drickande. En lång kopparom är ett tecken på gott te.",
     "yue": "飲完後留喺空杯中嘅香氣。杯香持久係好茶嘅標誌。",
-    "si": "බීමෙන් පසු හිස් කෝප්පයේ ඉතිරි වන සුවඳයි. දිගු කෝප්ප සුවඳක් හොඳ තේයක ලකුණකි."
+    "si": "බීමෙන් පසු හිස් කෝප්පයේ ඉතිරි වන සුවඳයි. දිගු කෝප්ප සුවඳක් හොඳ තේයක ලකුණකි.",
+    "bn": "পান করার পর খালি কাপে থাকা গন্ধ। দীর্ঘ কাপের সুগন্ধ ভালো চায়ের লক্ষণ।"
    }
   },
   {
@@ -7925,7 +8147,8 @@ window.TEAFaiGlossary = {
     "fi": "Syljeneritys",
     "sv": "Salivflöde",
     "yue": "生津",
-    "si": "කෙළ ගැලීම"
+    "si": "කෙළ ගැලීම",
+    "bn": "লালা নিঃসরণ"
    },
    "def": {
     "ko": "차를 마신 뒤 입에 침이 고이는 현상. 회감과 함께 좋은 차의 신호로 봅니다.",
@@ -7958,7 +8181,8 @@ window.TEAFaiGlossary = {
     "fi": "Syljen virtaaminen kulauksen jälkeen. Yhdessä palaavan makeuden kanssa sitä pidetään hyvän teen merkkinä.",
     "sv": "Saliv som flödar efter en klunk. Tillsammans med återvändande sötma läses det som ett tecken på gott te.",
     "yue": "飲一口茶後口中生出唾液嘅現象。同回甘一樣，被視為好茶嘅徵兆。",
-    "si": "උගුරක් බීමෙන් පසු කෙළ ගැලීමයි. ආපසු එන පැණි රසය සමඟ එය හොඳ තේයක ලකුණක් ලෙස කියවනු ලැබේ."
+    "si": "උගුරක් බීමෙන් පසු කෙළ ගැලීමයි. ආපසු එන පැණි රසය සමඟ එය හොඳ තේයක ලකුණක් ලෙස කියවනු ලැබේ.",
+    "bn": "এক চুমুকের পর লালা প্রবাহিত হওয়া। ফিরে আসা মিষ্টত্বের সঙ্গে এটিকে ভালো চায়ের লক্ষণ হিসেবে পড়া হয়।"
    }
   },
   {
@@ -7996,7 +8220,8 @@ window.TEAFaiGlossary = {
     "fi": "Korkea aromi",
     "sv": "Hög arom",
     "yue": "高香",
-    "si": "උස් සුවඳ"
+    "si": "උස් සුවඳ",
+    "bn": "উচ্চ সুগন্ধ"
    },
    "def": {
     "ko": "또렷하게 치솟는 강한 향. 고산 우롱의 자랑입니다.",
@@ -8029,7 +8254,8 @@ window.TEAFaiGlossary = {
     "fi": "Vahva aromi, joka nousee selkeästi ja korkealle. Se on korkeiden vuorten oolongien ylpeys.",
     "sv": "En stark arom som stiger klart och högt. Den är högbergs-oolongernas stolthet.",
     "yue": "強烈而清晰高揚嘅香氣。係高山烏龍引以為傲之處。",
-    "si": "පැහැදිලිව හා උසට නැගෙන ශක්තිමත් සුවඳකි. එය උස් කඳු ඌලොං තේවල අභිමානය වේ."
+    "si": "පැහැදිලිව හා උසට නැගෙන ශක්තිමත් සුවඳකි. එය උස් කඳු ඌලොං තේවල අභිමානය වේ.",
+    "bn": "স্পষ্ট ও উঁচুতে ওঠা শক্তিশালী সুগন্ধ। এটি উঁচু পাহাড়ের উলংয়ের গর্ব।"
    }
   },
   {
@@ -8067,7 +8293,8 @@ window.TEAFaiGlossary = {
     "fi": "Ikäännyttäminen",
     "sv": "Lagring",
     "yue": "陳化",
-    "si": "වයස්ගත කිරීම"
+    "si": "වයස්ගත කිරීම",
+    "bn": "বার্ধক্য"
    },
    "def": {
     "ko": "차를 오래 두어 맛과 향이 깊어지는 변화. 보이차는 오래될수록 좋다는 '월진월향(越陳越香)'으로 통합니다.",
@@ -8100,7 +8327,8 @@ window.TEAFaiGlossary = {
     "fi": "Muutos, jonka myötä varastoitu tee syvenee maussa ja tuoksussa. Pu-erhin sanotaan paranevan iän myötä.",
     "sv": "Förändringen genom vilken lagrat te fördjupas i smak och doft. Pu-erh sägs förbättras med åldern.",
     "yue": "茶葉喺存放中風味同香氣變得更深厚嘅變化。普洱茶被認為越陳越香。",
-    "si": "ගබඩා කළ තේ රසයෙන් හා සුවඳින් ගැඹුරු වන වෙනසයි. පූ-අර් තේ වයසත් සමඟ දියුණු වන බව කියනු ලැබේ."
+    "si": "ගබඩා කළ තේ රසයෙන් හා සුවඳින් ගැඹුරු වන වෙනසයි. පූ-අර් තේ වයසත් සමඟ දියුණු වන බව කියනු ලැබේ.",
+    "bn": "সংরক্ষিত চা স্বাদ ও গন্ধে গভীর হওয়ার পরিবর্তন। পু-এর বয়সের সঙ্গে উন্নত হয় বলে বলা হয়।"
    }
   },
   {
@@ -8138,7 +8366,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuivasäilytys",
     "sv": "Torrlagring",
     "yue": "乾倉",
-    "si": "වියළි ගබඩා කිරීම"
+    "si": "වියළි ගබඩා කිරීම",
+    "bn": "শুকনো সংরক্ষণ"
    },
    "def": {
     "ko": "건조하고 통풍이 잘되는 곳에 차를 보관하는 방식. 변화가 느린 대신 향이 맑게 남습니다.",
@@ -8171,7 +8400,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen säilyttäminen kuivassa ja ilmastoidussa paikassa. Muutos on hidasta ja aromi pysyy puhtaana.",
     "sv": "Att lagra te torrt och ventilerat. Förändringen är långsam och aromen förblir ren.",
     "yue": "將茶存放喺乾燥通風之處。變化緩慢，香氣保持清爽。",
-    "si": "වියළි හා වාතාශ්‍රය ඇති තැනක තේ ගබඩා කිරීමයි. වෙනස සෙමින් සිදුවන අතර සුවඳ පිරිසිදුව පවතී."
+    "si": "වියළි හා වාතාශ්‍රය ඇති තැනක තේ ගබඩා කිරීමයි. වෙනස සෙමින් සිදුවන අතර සුවඳ පිරිසිදුව පවතී.",
+    "bn": "শুকনো ও বায়ুচলাচলযুক্ত জায়গায় চা সংরক্ষণ করা। পরিবর্তন ধীর, এবং সুগন্ধ পরিষ্কার থাকে।"
    }
   },
   {
@@ -8209,7 +8439,8 @@ window.TEAFaiGlossary = {
     "fi": "Märkäsäilytys",
     "sv": "Våtlagring",
     "yue": "濕倉",
-    "si": "තෙත් ගබඩා කිරීම"
+    "si": "තෙත් ගබඩා කිරීම",
+    "bn": "ভেজা সংরক্ষণ"
    },
    "def": {
     "ko": "습한 곳에 두어 숙성을 앞당기는 방식. 빠르지만 곰팡내가 밸 위험이 있습니다.",
@@ -8242,7 +8473,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen säilyttäminen kosteudessa sen ikääntymisen nopeuttamiseksi. Nopeaa, mutta siihen liittyy ummehtuneen maun riski.",
     "sv": "Att lagra te i fuktighet för att påskynda lagringen. Snabbt, men det riskerar en unken bismak.",
     "yue": "將茶存放喺潮濕環境中以加速陳化。速度快，但有沾染霉味嘅風險。",
-    "si": "වයස්ගත කිරීම වේගවත් කිරීමට ආර්ද්‍රතාවයේ තේ ගබඩා කිරීමයි. වේගවත් වුවත් පුස් ගඳක් ඇතිවීමේ අවදානම ඇත."
+    "si": "වයස්ගත කිරීම වේගවත් කිරීමට ආර්ද්‍රතාවයේ තේ ගබඩා කිරීමයි. වේගවත් වුවත් පුස් ගඳක් ඇතිවීමේ අවදානම ඇත.",
+    "bn": "বার্ধক্য ত্বরান্বিত করতে আর্দ্রতায় চা সংরক্ষণ করা। দ্রুত, কিন্তু স্যাঁতসেঁতে দূষণের ঝুঁকি থাকে।"
    }
   },
   {
@@ -8280,7 +8512,8 @@ window.TEAFaiGlossary = {
     "fi": "Sekoittaminen",
     "sv": "Blandning",
     "yue": "拼配",
-    "si": "මිශ්‍ර කිරීම"
+    "si": "මිශ්‍ර කිරීම",
+    "bn": "মিশ্রণ (ব্লেন্ডিং)"
    },
    "def": {
     "ko": "여러 차를 섞어 맛의 균형과 일관성을 맞추는 기술. 홍차 브랜드의 핵심 기법입니다.",
@@ -8313,7 +8546,8 @@ window.TEAFaiGlossary = {
     "fi": "Teiden sekoittaminen maun tasapainottamiseksi ja johdonmukaisena pitämiseksi. Se on mustan teen merkkien keskeinen taito.",
     "sv": "Att blanda teer för att balansera smaken och hålla den jämn. Det är kärnhantverket hos svart te-märkena.",
     "yue": "將多種茶混合，以平衡風味並保持一致性。係紅茶品牌嘅核心技藝。",
-    "si": "රසය සමතුලිත කිරීමට හා එය ස්ථාවරව තබාගැනීමට තේ මිශ්‍ර කිරීමයි. එය කළු තේ සන්නාමවල ප්‍රධාන ශිල්පය වේ."
+    "si": "රසය සමතුලිත කිරීමට හා එය ස්ථාවරව තබාගැනීමට තේ මිශ්‍ර කිරීමයි. එය කළු තේ සන්නාමවල ප්‍රධාන ශිල්පය වේ.",
+    "bn": "স্বাদের ভারসাম্য ও ধারাবাহিকতা রাখতে চা মেশানো। এটি কালো চায়ের ব্র্যান্ডগুলোর মূল কারুকাজ।"
    }
   },
   {
@@ -8351,7 +8585,8 @@ window.TEAFaiGlossary = {
     "fi": "Erikoisluokka",
     "sv": "Specialklass",
     "yue": "特級",
-    "si": "විශේෂ ශ්‍රේණිය"
+    "si": "විශේෂ ශ්‍රේණිය",
+    "bn": "বিশেষ মান"
    },
    "def": {
     "ko": "등급의 맨 위를 가리키는 말. 다만 기준이 나라와 차마다 달라, 이름만으로 차를 판단하기는 어렵습니다.",
@@ -8384,7 +8619,8 @@ window.TEAFaiGlossary = {
     "fi": "Luokitusasteikon huippu. Standardit eroavat maittain ja teittäin, joten pelkkä nimi ei voi arvioida teetä.",
     "sv": "Toppen av en klassificeringsskala. Standarder skiljer sig åt mellan länder och teer, så namnet ensamt kan inte bedöma ett te.",
     "yue": "等級標示中嘅最高級。但各國同各茶類嘅標準唔同，光憑名無法判斷一款茶嘅好壞。",
-    "si": "ශ්‍රේණිගත කිරීමේ පරිමාණයක ඉහළම තැනයි. රට හා තේ අනුව ප්‍රමිතීන් වෙනස් වන බැවින් නමෙන් පමණක් තේ විනිශ්චය කළ නොහැක."
+    "si": "ශ්‍රේණිගත කිරීමේ පරිමාණයක ඉහළම තැනයි. රට හා තේ අනුව ප්‍රමිතීන් වෙනස් වන බැවින් නමෙන් පමණක් තේ විනිශ්චය කළ නොහැක.",
+    "bn": "মান নির্ধারণের স্কেলের শীর্ষ। দেশ ও চা অনুযায়ী মান ভিন্ন, তাই শুধু নাম দিয়ে চা বিচার করা যায় না।"
    }
   },
   {
@@ -8422,7 +8658,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuuluisa tee",
     "sv": "Berömt te",
     "yue": "名茶",
-    "si": "ප්‍රසිද්ධ තේ"
+    "si": "ප්‍රසිද්ධ තේ",
+    "bn": "বিখ্যাত চা"
    },
    "def": {
     "ko": "이름난 산지의 이름난 차. 중국의 10대 명차 같은 목록으로 전해집니다.",
@@ -8455,7 +8692,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuuluisa tee kuuluisasta paikasta. Luettelot, kuten Kiinan kymmenen kuuluisaa teetä, kantavat nimiä eteenpäin.",
     "sv": "Ett berömt te från en berömd plats. Listor som Kinas tio berömda teer för namnen vidare.",
     "yue": "嚟自著名產地嘅著名茶葉。像「中國十大名茶」咁樣嘅名單把呢啲名流傳咗落嚟。",
-    "si": "ප්‍රසිද්ධ ස්ථානයකින් ලැබෙන ප්‍රසිද්ධ තේයකි. චීනයේ ප්‍රසිද්ධ තේ දහය වැනි ලැයිස්තු එම නම් ඉදිරියට ගෙන යයි."
+    "si": "ප්‍රසිද්ධ ස්ථානයකින් ලැබෙන ප්‍රසිද්ධ තේයකි. චීනයේ ප්‍රසිද්ධ තේ දහය වැනි ලැයිස්තු එම නම් ඉදිරියට ගෙන යයි.",
+    "bn": "বিখ্যাত জায়গার বিখ্যাত চা। চীনের দশটি বিখ্যাত চায়ের মতো তালিকা নামগুলো বহন করে।"
    }
   },
   {
@@ -8493,7 +8731,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen tie",
     "sv": "Teets väg",
     "yue": "茶道",
-    "si": "තේ මාර්ගය"
+    "si": "තේ මාර්ගය",
+    "bn": "চায়ের পথ"
    },
    "def": {
     "ko": "차를 대하는 예법과 정신 전반을 이르는 말. 나라마다 다른 다례 문화가 있습니다.",
@@ -8526,7 +8765,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen etiketti ja henki kokonaisuutena. Jokainen maa on kasvattanut oman teeseremoniakulttuurinsa.",
     "sv": "Teets etikett och anda som helhet. Varje land har vuxit fram sin egen teceremonikultur.",
     "yue": "泛指茶嘅禮儀同精神。各國都發展出自己嘅茶道文化。",
-    "si": "සමස්තයක් ලෙස තේවල ආචාර ධර්ම හා ආත්මයයි. සෑම රටක්ම තමන්ගේම තේ උත්සව සංස්කෘතියක් වර්ධනය කරගෙන ඇත."
+    "si": "සමස්තයක් ලෙස තේවල ආචාර ධර්ම හා ආත්මයයි. සෑම රටක්ම තමන්ගේම තේ උත්සව සංස්කෘතියක් වර්ධනය කරගෙන ඇත.",
+    "bn": "সামগ্রিকভাবে চায়ের শিষ্টাচার ও চেতনা। প্রতিটি দেশ নিজস্ব চা অনুষ্ঠান সংস্কৃতি গড়েছে।"
    }
   },
   {
@@ -8564,7 +8804,8 @@ window.TEAFaiGlossary = {
     "fi": "Teetaide",
     "sv": "Tekonst",
     "yue": "茶藝",
-    "si": "තේ කලාව"
+    "si": "තේ කලාව",
+    "bn": "চা শিল্প"
    },
    "def": {
     "ko": "차를 우리고 대접하는 기술과 예술. 대만에서 발달한 말입니다.",
@@ -8597,7 +8838,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen hauduttamisen ja tarjoilemisen taito ja taiteellisuus. Termi kehittyi Taiwanissa.",
     "sv": "Skickligheten och konstnärligheten i att brygga och servera te. Termen utvecklades i Taiwan.",
     "yue": "沖泡同奉茶嘅技藝同藝術。呢個詞喺台灣發展起來。",
-    "si": "තේ පෙරා පිළිගැන්වීමේ දක්ෂතාව හා කලාත්මක බවයි. මෙම යෙදුම තායිවානයේ වර්ධනය විය."
+    "si": "තේ පෙරා පිළිගැන්වීමේ දක්ෂතාව හා කලාත්මක බවයි. මෙම යෙදුම තායිවානයේ වර්ධනය විය.",
+    "bn": "চা তৈরি ও পরিবেশনের দক্ষতা ও শিল্পকলা। পরিভাষাটি তাইওয়ানে বিকশিত হয়েছে।"
    }
   },
   {
@@ -8635,7 +8877,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee ja zen yhtenä",
     "sv": "Te och zen som ett",
     "yue": "茶禪一味",
-    "si": "තේ හා සෙන් එකක් ලෙස"
+    "si": "තේ හා සෙන් එකක් ලෙස",
+    "bn": "চা ও জেন এক"
    },
    "def": {
     "ko": "'차와 선은 둘이 아니다'라는 말. 다도의 정신을 상징합니다.",
@@ -8668,7 +8911,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee ja zen ovat yksi maku — sanonta, joka symboloi teen tien henkeä.",
     "sv": "Te och zen är en smak — talesättet som symboliserar teets vägs anda.",
     "yue": "「茶同禪同一味」——象徵茶道精神嘅一句話。",
-    "si": "තේ හා සෙන් එකම රසයකි යන, තේ මාර්ගයේ ආත්මය සංකේතවත් කරන කියමනයි."
+    "si": "තේ හා සෙන් එකම රසයකි යන, තේ මාර්ගයේ ආත්මය සංකේතවත් කරන කියමනයි.",
+    "bn": "‘চা ও জেন এক স্বাদ’—চায়ের পথের চেতনার প্রতীক উক্তি।"
    }
   },
   {
@@ -8706,7 +8950,8 @@ window.TEAFaiGlossary = {
     "fi": "Verotee",
     "sv": "Tributte",
     "yue": "貢茶",
-    "si": "උපහාර තේ"
+    "si": "උපහාර තේ",
+    "bn": "শ্রদ্ধার্ঘ্য চা"
    },
    "def": {
     "ko": "황실에 바치던 최고급 차. 용정과 보이차의 옛 명성이 여기서 왔습니다.",
@@ -8739,7 +8984,8 @@ window.TEAFaiGlossary = {
     "fi": "Hienoimman teen lähettäminen keisarilliseen hoviin. Longjingin ja pu-erhin vanha maine kasvoi siitä.",
     "sv": "Det finaste teet som skickades till kejsarhovet. Longjings och pu-erhs gamla rykte växte ur det.",
     "yue": "進貢俾皇室嘅最頂級茶葉。龍井同普洱茶昔日嘅盛名便源於此。",
-    "si": "අධිරාජ්‍ය මාලිගයට යැවූ හොඳම තේය. ලොංජිං හා පූ-අර් තේවල පැරණි කීර්තිය එයින් වර්ධනය විය."
+    "si": "අධිරාජ්‍ය මාලිගයට යැවූ හොඳම තේය. ලොංජිං හා පූ-අර් තේවල පැරණි කීර්තිය එයින් වර්ධනය විය.",
+    "bn": "রাজকীয় দরবারে পাঠানো সেরা চা। লংজিং ও পু-এর পুরনো খ্যাতি এখান থেকে বেড়েছে।"
    }
   },
   {
@@ -8777,7 +9023,8 @@ window.TEAFaiGlossary = {
     "fi": "Irtotee",
     "sv": "Löste",
     "yue": "散茶",
-    "si": "ලිහිල් කොළ තේ"
+    "si": "ලිහිල් කොළ තේ",
+    "bn": "আলগা পাতার চা"
    },
    "def": {
     "ko": "눌러 굳히지 않은, 잎 그대로의 차입니다.",
@@ -8810,7 +9057,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee, joka on jätetty irtolehdiksi eikä koskaan puristettu muotoon.",
     "sv": "Te som lämnats som lösa blad, aldrig pressat till en form.",
     "yue": "保持散葉形態、從未壓製成形嘅茶。",
-    "si": "කිසිවිටෙක හැඩයකට තද නොකළ ලිහිල් කොළ ලෙස ඉතිරි කළ තේය."
+    "si": "කිසිවිටෙක හැඩයකට තද නොකළ ලිහිල් කොළ ලෙස ඉතිරි කළ තේය.",
+    "bn": "আলগা পাতা হিসেবে রাখা চা, কখনো আকারে চাপ দেওয়া হয়নি।"
    }
   },
   {
@@ -8848,7 +9096,8 @@ window.TEAFaiGlossary = {
     "fi": "Teekakku",
     "sv": "Tekaka",
     "yue": "餅茶",
-    "si": "තේ කේක්"
+    "si": "තේ කේක්",
+    "bn": "চায়ের কেক"
    },
    "def": {
     "ko": "잎을 둥근 떡 모양으로 눌러 굳힌 차. 보이차의 대표 형태입니다.",
@@ -8881,7 +9130,8 @@ window.TEAFaiGlossary = {
     "fi": "Pyöreäksi kakuksi puristetut lehdet. Se on pu-erhin klassinen muoto.",
     "sv": "Blad pressade till en rund kaka. Det är pu-erhs klassiska form.",
     "yue": "將茶葉壓製成圓餅形嘅茶。係普洱茶嘅經典形態。",
-    "si": "රවුම් කේක් එකකට තද කළ කොළය. එය පූ-අර් තේවල සම්භාව්‍ය ආකාරය වේ."
+    "si": "රවුම් කේක් එකකට තද කළ කොළය. එය පූ-අර් තේවල සම්භාව්‍ය ආකාරය වේ.",
+    "bn": "গোল কেকে চাপ দেওয়া পাতা। এটি পু-এর ধ্রুপদি রূপ।"
    }
   },
   {
@@ -8919,7 +9169,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuusi pääteeluokkaa",
     "sv": "Sex stora tekategorier",
     "yue": "六大茶類",
-    "si": "ප්‍රධාන තේ වර්ග හය"
+    "si": "ප්‍රධාන තේ වර්ග හය",
+    "bn": "ছয়টি প্রধান চায়ের শ্রেণি"
    },
    "def": {
     "ko": "차를 제법과 산화·발효 정도에 따라 나눈 여섯 갈래. 녹차·백차·황차·청차(우롱차)·홍차·흑차로 나뉘며, 중국 차 분류의 기본 틀입니다.",
@@ -8952,7 +9203,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuusi teeperhettä, jaettu sen mukaan, miten lehti valmistetaan ja kuinka pitkälle se hapettuu tai käy: vihreä, valkoinen, keltainen, oolong (qing), punainen (musta) ja tumma tee. Se on kiinalaisen teeluokituksen peruskehys.",
     "sv": "De sex tefamiljerna, indelade efter hur bladet tillverkas och hur långt det oxideras eller jäses: grönt, vitt, gult, oolong (qing), rött (svart) och mörkt te. Det är den grundläggande ramen för kinesisk teklassificering.",
     "yue": "依製法同氧化、發酵程度將茶分成嘅六大類：綠茶、白茶、黃茶、青茶（烏龍茶）、紅茶、黑茶，係中國茶分類嘅基本架構。",
-    "si": "කොළ සෑදෙන ආකාරය හා එය ඔක්සිකරණය හෝ පැසවීම කොපමණ දුරට සිදුවේද යන්න අනුව බෙදූ තේ පවුල් හයයි: හරිත, සුදු, කහ, ඌලොං හෙවත් චිං, රතු හෙවත් කළු සහ අඳුරු තේය. එය චීන තේ වර්ගීකරණයේ මූලික රාමුව වේ."
+    "si": "කොළ සෑදෙන ආකාරය හා එය ඔක්සිකරණය හෝ පැසවීම කොපමණ දුරට සිදුවේද යන්න අනුව බෙදූ තේ පවුල් හයයි: හරිත, සුදු, කහ, ඌලොං හෙවත් චිං, රතු හෙවත් කළු සහ අඳුරු තේය. එය චීන තේ වර්ගීකරණයේ මූලික රාමුව වේ.",
+    "bn": "পাতা কীভাবে তৈরি করা হয় এবং কতদূর জারিত বা গাঁজন করা হয় তার ভিত্তিতে ভাগ করা চায়ের ছয়টি পরিবার: সবুজ, সাদা, হলুদ, উলং (ছিং), লাল (কালো) এবং গাঢ় চা। এটি চীনা চা শ্রেণিবিন্যাসের মৌলিক কাঠামো।"
    }
   },
   {
@@ -8990,7 +9242,8 @@ window.TEAFaiGlossary = {
     "fi": "Kalliotee (yancha)",
     "sv": "Klippte (yancha)",
     "yue": "岩茶",
-    "si": "පර්වත තේ (යැන්චා)"
+    "si": "පර්වත තේ (යැන්චා)",
+    "bn": "রক টি (ইয়ানছা)"
    },
    "def": {
     "ko": "중국 복건성 무이산 바위 지대에서 자란 찻잎으로 만든 우롱차. 바위와 풍화토의 기운이 밴 '암운'이 특징이며, 대홍포가 대표적입니다.",
@@ -9023,7 +9276,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolong, joka on tehty Kiinan Fujianin Wuyi-vuorten kallioiden välissä kasvaneista lehdistä. Se tunnetaan kallioriimistä, kallioisesta, rapautuneesta maaperästä tulevasta mineraalisesta syvyydestä; Da Hong Pao on tunnetuin esimerkki.",
     "sv": "Oolong gjord av blad som vuxit bland klipporna i Wuyi-bergen i Fujian, Kina. Den är känd för klipprim, ett mineraliskt djup från den klippiga, vittrade jorden; Da Hong Pao är det mest kända exemplet.",
     "yue": "以生長於中國福建武夷山岩石地帶嘅茶葉製成嘅烏龍茶。以帶有岩石同風化土氣息嘅「岩韻」為特色，大紅袍係其代表。",
-    "si": "චීනයේ ෆුජියාන්හි වූයි කඳුකරයේ පර්වත අතර වැවුණු කොළවලින් සෑදූ ඌලොං තේය. පර්වතමය, කාලගුණයෙන් දිරූ පසෙන් ලැබෙන ඛනිජ ගැඹුර වන පර්වත රිද්මය සඳහා එය ප්‍රසිද්ධ අතර ඩා හොං පාවෝ වඩාත් ප්‍රසිද්ධ උදාහරණයයි."
+    "si": "චීනයේ ෆුජියාන්හි වූයි කඳුකරයේ පර්වත අතර වැවුණු කොළවලින් සෑදූ ඌලොං තේය. පර්වතමය, කාලගුණයෙන් දිරූ පසෙන් ලැබෙන ඛනිජ ගැඹුර වන පර්වත රිද්මය සඳහා එය ප්‍රසිද්ධ අතර ඩා හොං පාවෝ වඩාත් ප්‍රසිද්ධ උදාහරණයයි.",
+    "bn": "চীনের ফুজিয়ানের উয়ি পর্বতের পাথরের মধ্যে জন্মানো পাতা দিয়ে তৈরি উলং। এটি পাথুরে, ক্ষয়প্রাপ্ত মাটি থেকে খনিজ গভীরতা ‘শিলা ছন্দ’-এর জন্য পরিচিত; দা হং পাও সবচেয়ে পরিচিত উদাহরণ।"
    }
   },
   {
@@ -9061,7 +9315,8 @@ window.TEAFaiGlossary = {
     "fi": "Aromityyppi (xiangxing)",
     "sv": "Aromtyp (xiangxing)",
     "yue": "香型",
-    "si": "සුවඳ වර්ගය (ෂියාංෂිං)"
+    "si": "සුවඳ වර්ගය (ෂියාංෂිං)",
+    "bn": "সুগন্ধের ধরন (শিয়াংশিং)"
    },
    "def": {
     "ko": "차를 향의 유형으로 나누는 방식. 봉황단총은 밀란향·압시향·지란향처럼 향형으로 이름을 붙이며, 같은 품종이라도 향형이 다르면 다른 차로 취급합니다.",
@@ -9094,7 +9349,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen luokittelu sen aromityypin mukaan. Phoenix dancong -teet nimetään aromityypin mukaan — hunajaorkidea, ankanpaska, orkidea ja niin edelleen — ja saman lajikkeen mutta eri aromityypin teitä pidetään eri teinä.",
     "sv": "Att klassificera te efter dess aromtyp. Phoenix dancong-teer namnges efter aromtyp — honungsorkidé, ankbajs, orkidé och så vidare — och teer av samma sort men olika aromtyp behandlas som olika teer.",
     "yue": "依香氣類型為茶分類嘅方式。鳳凰單叢以蜜蘭香、鴨屎香、芝蘭香等香型命名，同一品種若香型唔同，都被視為唔同嘅茶。",
-    "si": "සුවඳ වර්ගය අනුව තේ වර්ගීකරණය කිරීමයි. ෆීනික්ස් ඩාන්චොං තේ මී පැණි ඕකිඩ්, තාරා අසූචි, ඕකිඩ් ආදී සුවඳ වර්ග අනුව නම් කරනු ලබන අතර එකම ප්‍රභේදයේ නමුත් වෙනස් සුවඳ වර්ග ඇති තේ වෙනස් තේ ලෙස සැලකේ."
+    "si": "සුවඳ වර්ගය අනුව තේ වර්ගීකරණය කිරීමයි. ෆීනික්ස් ඩාන්චොං තේ මී පැණි ඕකිඩ්, තාරා අසූචි, ඕකිඩ් ආදී සුවඳ වර්ග අනුව නම් කරනු ලබන අතර එකම ප්‍රභේදයේ නමුත් වෙනස් සුවඳ වර්ග ඇති තේ වෙනස් තේ ලෙස සැලකේ.",
+    "bn": "সুগন্ধের ধরন অনুযায়ী চা শ্রেণিবদ্ধ করা। ফিনিক্স দানছং চা সুগন্ধের ধরন অনুযায়ী নামকরণ করা হয়—মধু অর্কিড, হাঁসের বিষ্ঠা, অর্কিড ইত্যাদি—এবং একই জাতের কিন্তু ভিন্ন সুগন্ধের ধরনের চা ভিন্ন চা হিসেবে বিবেচিত হয়।"
    }
   },
   {
@@ -9132,7 +9388,8 @@ window.TEAFaiGlossary = {
     "fi": "Teetahna (chagao)",
     "sv": "Tepasta (chagao)",
     "yue": "茶膏",
-    "si": "තේ පේස්ට් (චාගාඕ)"
+    "si": "තේ පේස්ට් (චාගාඕ)",
+    "bn": "চায়ের পেস্ট (ছাগাও)"
    },
    "def": {
     "ko": "찻잎을 오래 달여 농축한 뒤 굳힌 고체 차. 물에 녹여 마시며, 보이차 차고가 유명합니다. 차의 성분을 응축한 형태라 소량으로도 진합니다.",
@@ -9165,7 +9422,8 @@ window.TEAFaiGlossary = {
     "fi": "Kiinteä tee, joka tehdään keittämällä lehtiä pitkään, tiivistämällä juoma ja antamalla sen hyytyä. Se liuotetaan kuumaan veteen juotavaksi; pu-erh-teetahna on kuuluisa laji, ja pieni määrä riittää pitkälle.",
     "sv": "Ett fast te gjort genom att sjuda blad länge, koncentrera brygden och låta den stelna. Den löses i hett vatten för att drickas; pu-erh-tepasta är den berömda sorten, och lite räcker långt.",
     "yue": "將茶葉長時間熬煮、濃縮後凝固而成嘅固體茶。溶於熱水飲，以普洱茶膏最為有名。因濃縮咗茶嘅成分，少量便好濃郁。",
-    "si": "කොළ දිගු වේලාවක් තම්බා දියරය සාන්ද්‍ර කර එය ඝන වීමට හැර සෑදූ ඝන තේයකි. එය උණුසුම් වතුරේ දියකර බොනු ලබන අතර පූ-අර් තේ පේස්ට් ප්‍රසිද්ධ වර්ගය වන අතර සුළු ප්‍රමාණයක් දිගු දුරක් යයි."
+    "si": "කොළ දිගු වේලාවක් තම්බා දියරය සාන්ද්‍ර කර එය ඝන වීමට හැර සෑදූ ඝන තේයකි. එය උණුසුම් වතුරේ දියකර බොනු ලබන අතර පූ-අර් තේ පේස්ට් ප්‍රසිද්ධ වර්ගය වන අතර සුළු ප්‍රමාණයක් දිගු දුරක් යයි.",
+    "bn": "দীর্ঘ সময় পাতা ফুটিয়ে, লিকার ঘন করে জমতে দিয়ে তৈরি কঠিন চা। এটি গরম পানিতে গুলে পান করা হয়; পু-এর চায়ের পেস্ট বিখ্যাত ধরন, এবং অল্পতেই অনেক হয়।"
    }
   },
   {
@@ -9203,7 +9461,8 @@ window.TEAFaiGlossary = {
     "fi": "Isojen puiden tee",
     "sv": "Stort träd-te",
     "yue": "大樹茶",
-    "si": "විශාල ගස් තේ"
+    "si": "විශාල ගස් තේ",
+    "bn": "বড় গাছের চা"
    },
    "def": {
     "ko": "수령이 오래된 큰 차나무에서 딴 찻잎으로 만든 차. 고수차보다는 젊지만 일반 재배 차나무보다 크고 뿌리가 깊어, 맛이 두텁다고 여겨집니다.",
@@ -9236,7 +9495,8 @@ window.TEAFaiGlossary = {
     "fi": "Suurten, vanhempien teepuiden lehdistä tehty tee. Puut ovat nuorempia kuin muinaiset vanhat puut mutta suurempia ja syväjuurisempia kuin tavalliset viljellyt pensaat, ja teetä arvostetaan täyteläisemmästä rungostaan.",
     "sv": "Te gjort av bladen från stora, äldre teträd. Träden är yngre än uråldriga gamla träd men större och djupare rotade än vanliga odlade buskar, och teet värderas för sin fylligare kropp.",
     "yue": "以樹齡較老嘅大茶樹茶葉製成嘅茶。樹齡唔及古樹，但比一般栽培茶樹更高大、根更深，味道被認為更醇厚。",
-    "si": "විශාල, පැරණි තේ ගස්වල කොළවලින් සෑදූ තේය. ගස් පැරණි ගස්වලට වඩා තරුණ නමුත් සාමාන්‍ය වගා කළ පඳුරුවලට වඩා විශාල හා ගැඹුරු මුල් ඇති අතර පූර්ණ රසය සඳහා තේ අගය කෙරේ."
+    "si": "විශාල, පැරණි තේ ගස්වල කොළවලින් සෑදූ තේය. ගස් පැරණි ගස්වලට වඩා තරුණ නමුත් සාමාන්‍ය වගා කළ පඳුරුවලට වඩා විශාල හා ගැඹුරු මුල් ඇති අතර පූර්ණ රසය සඳහා තේ අගය කෙරේ.",
+    "bn": "বড়, পুরনো চা গাছের পাতা দিয়ে তৈরি চা। গাছগুলো প্রাচীন ‘পুরনো গাছ’-এর চেয়ে কম বয়সী কিন্তু সাধারণ চাষ করা ঝোপের চেয়ে বড় ও গভীর শিকড়যুক্ত, এবং পূর্ণ দেহের জন্য চা মূল্যবান।"
    }
   },
   {
@@ -9274,7 +9534,8 @@ window.TEAFaiGlossary = {
     "fi": "Terassitee (viljelmätee)",
     "sv": "Terrasste (plantagete)",
     "yue": "臺地茶",
-    "si": "ටෙරස් (වතු) තේ"
+    "si": "ටෙරස් (වතු) තේ",
+    "bn": "সোপান (বাগান) চা"
    },
    "def": {
     "ko": "계단식 다원(대지)에서 재배한 차나무의 찻잎으로 만든 차. 고수차·대수차와 대비되는 말로, 수확량은 많지만 맛의 깊이는 상대적으로 얕다고 평가됩니다.",
@@ -9307,7 +9568,8 @@ window.TEAFaiGlossary = {
     "fi": "Terassoiduilla viljelmäpelloilla kasvavien pensaiden tee. Termiä käytetään vastakohtana vanhojen puiden ja isojen puiden teelle: sadot ovat suuria, mutta maun arvioidaan yleensä olevan vähemmän syvä.",
     "sv": "Te från buskar som växer på terrasserade plantagefält. Termen används i kontrast till gammalt träd- och stort träd-te: skördarna är stora, men smaken bedöms i allmänhet som mindre djup.",
     "yue": "以臺地茶園中栽培嘅茶樹茶葉製成嘅茶。同古樹茶、大樹茶相對而言，產量高，但味道嘅深度相對較淺。",
-    "si": "ටෙරස් වතු ක්ෂේත්‍රවල වැවුණු පඳුරුවලින් ලැබෙන තේය. මෙම යෙදුම පැරණි ගස් හා විශාල ගස් තේවලට වෙනස් ලෙස භාවිත වන අතර අස්වැන්න ඉහළ වුවත් රසය සාමාන්‍යයෙන් අඩු ගැඹුරු ලෙස විනිශ්චය කෙරේ."
+    "si": "ටෙරස් වතු ක්ෂේත්‍රවල වැවුණු පඳුරුවලින් ලැබෙන තේය. මෙම යෙදුම පැරණි ගස් හා විශාල ගස් තේවලට වෙනස් ලෙස භාවිත වන අතර අස්වැන්න ඉහළ වුවත් රසය සාමාන්‍යයෙන් අඩු ගැඹුරු ලෙස විනිශ්චය කෙරේ.",
+    "bn": "সোপানযুক্ত বাগানের জমিতে জন্মানো ঝোপের চা। পরিভাষাটি পুরনো গাছ ও বড় গাছের চায়ের বিপরীতে ব্যবহৃত হয়: ফলন বেশি, কিন্তু স্বাদ সাধারণত কম গভীর বলে বিচার করা হয়।"
    }
   },
   {
@@ -9345,7 +9607,8 @@ window.TEAFaiGlossary = {
     "fi": "Populaatiolajike",
     "sv": "Populationssort",
     "yue": "羣體種",
-    "si": "ජනගහන ප්‍රභේදය"
+    "si": "ජනගහන ප්‍රභේදය",
+    "bn": "জনসংখ্যা জাত"
    },
    "def": {
     "ko": "오랜 세월 씨앗으로 번식하며 한 지역에 적응한 재래 차나무 집단. 개체마다 성질이 조금씩 달라 맛에 개성이 있고, 무이암차·용정차 등의 바탕이 됩니다.",
@@ -9378,7 +9641,8 @@ window.TEAFaiGlossary = {
     "fi": "Perinteinen teekasvipopulaatio, jota on lisätty siemenistä sukupolvien ajan ja joka on sopeutunut yhteen paikkaan. Jokainen kasvi eroaa hieman, mikä antaa teelle yksilöllisyyttä; se on sellaisten teiden kuin Wuyin kallioteen ja Longjingin taustalla.",
     "sv": "En traditionell population av teplantor som förökats med frö i generationer och anpassats till en plats. Varje planta skiljer sig lite, vilket ger teet individualitet; den ligger bakom teer som Wuyi klippte och Longjing.",
     "yue": "長期以種子繁殖、適應當地環境嘅傳統茶樹羣體。每株性狀略有唔同，使茶富有個性，係武夷岩茶、龍井等茶嘅基礎。",
-    "si": "පරම්පරා ගණනාවක් බීජවලින් ව්‍යාප්ත වී එක් ස්ථානයකට අනුවර්තනය වූ සාම්ප්‍රදායික තේ ශාක ජනගහනයකි. සෑම ශාකයක්ම සුළු වශයෙන් වෙනස් වන බැවින් තේට අනන්‍යතාවක් ලැබෙන අතර වූයි පර්වත තේ හා ලොංජිං වැනි තේවල පදනම එය වේ."
+    "si": "පරම්පරා ගණනාවක් බීජවලින් ව්‍යාප්ත වී එක් ස්ථානයකට අනුවර්තනය වූ සාම්ප්‍රදායික තේ ශාක ජනගහනයකි. සෑම ශාකයක්ම සුළු වශයෙන් වෙනස් වන බැවින් තේට අනන්‍යතාවක් ලැබෙන අතර වූයි පර්වත තේ හා ලොංජිං වැනි තේවල පදනම එය වේ.",
+    "bn": "প্রজন্ম ধরে বীজ দ্বারা বংশবৃদ্ধি করা এবং এক জায়গায় অভিযোজিত চা গাছের ঐতিহ্যবাহী জনসংখ্যা। প্রতিটি গাছ সামান্য ভিন্ন, চায়ে ব্যক্তিত্ব দেয়; এটি উয়ি রক টি ও লংজিংয়ের মতো চায়ের ভিত্তি।"
    }
   },
   {
@@ -9416,7 +9680,8 @@ window.TEAFaiGlossary = {
     "fi": "Korkeiden vuorten tee",
     "sv": "Högbergste",
     "yue": "高山茶",
-    "si": "උස් කඳු තේ"
+    "si": "උස් කඳු තේ",
+    "bn": "উঁচু পাহাড়ের চা"
    },
    "def": {
     "ko": "해발이 높은 산지에서 자란 찻잎으로 만든 차. 서늘한 기후와 큰 일교차로 잎이 천천히 자라 향이 맑고 단맛이 좋다고 알려져 있습니다.",
@@ -9449,7 +9714,8 @@ window.TEAFaiGlossary = {
     "fi": "Korkealla vuorilla kasvaneista lehdistä tehty tee. Viileä ilmasto ja suuret päivän ja yön lämpötilaerot hidastavat kasvua, ja teetä arvostetaan kirkkaasta aromista ja luonnollisesta makeudesta.",
     "sv": "Te gjort av blad som vuxit högt i bergen. Det svala klimatet och stora temperaturskillnader mellan dag och natt bromsar tillväxten, och teet prisas för klar arom och naturlig sötma.",
     "yue": "以高海拔山地生長嘅茶葉製成嘅茶。涼爽嘅氣候同較大嘅日夜溫差使茶葉生長緩慢，香氣清雅、甘甜可口。",
-    "si": "කඳුකරයේ උසින් වැවුණු කොළවලින් සෑදූ තේය. සිසිල් දේශගුණය හා දිවා රාත්‍රී උෂ්ණත්වයේ විශාල වෙනස්කම් වර්ධනය මන්දගාමී කරන අතර පැහැදිලි සුවඳ හා ස්වාභාවික පැණි රසය සඳහා තේ අගය කෙරේ."
+    "si": "කඳුකරයේ උසින් වැවුණු කොළවලින් සෑදූ තේය. සිසිල් දේශගුණය හා දිවා රාත්‍රී උෂ්ණත්වයේ විශාල වෙනස්කම් වර්ධනය මන්දගාමී කරන අතර පැහැදිලි සුවඳ හා ස්වාභාවික පැණි රසය සඳහා තේ අගය කෙරේ.",
+    "bn": "পাহাড়ের উঁচুতে জন্মানো পাতা দিয়ে তৈরি চা। শীতল জলবায়ু ও দিন-রাতের তাপমাত্রার বড় পার্থক্য বৃদ্ধি ধীর করে, এবং স্বচ্ছ সুগন্ধ ও প্রাকৃতিক মিষ্টত্বের জন্য চা মূল্যবান।"
    }
   },
   {
@@ -9487,7 +9753,8 @@ window.TEAFaiGlossary = {
     "fi": "Poimintastandardi",
     "sv": "Plockningsstandard",
     "yue": "採摘標準",
-    "si": "කැඩීමේ ප්‍රමිතිය"
+    "si": "කැඩීමේ ප්‍රමිතිය",
+    "bn": "পাতা তোলার মান"
    },
    "def": {
     "ko": "찻잎을 딸 때 정하는 싹과 잎의 구성 기준. 일아이엽, 일아이이엽처럼 정하며, 기준이 엄격할수록 등급이 높고 맛이 섬세합니다.",
@@ -9520,7 +9787,8 @@ window.TEAFaiGlossary = {
     "fi": "Standardi sille, mitkä versot poimitaan — esimerkiksi yksi silmu ja yksi lehti tai yksi silmu ja kaksi lehteä. Mitä tiukempi standardi, sitä korkeampi luokka ja herkempi maku.",
     "sv": "Standarden för vilka skott som plockas — till exempel en knopp med ett blad, eller en knopp med två blad. Ju strängare standard, desto högre klass och delikatate smak.",
     "yue": "採摘茶葉時芽葉組成嘅標準，如一芽一葉、一芽二葉。標準越嚴格，等級越高，味道越細膩。",
-    "si": "කිනම් දලු කඩනු ලැබේද යන්න පිළිබඳ ප්‍රමිතියයි; උදාහරණයක් ලෙස එක් කොළයක් සමඟ එක් අංකුරයක් හෝ කොළ දෙකක් සමඟ එක් අංකුරයකි. ප්‍රමිතිය දැඩි වන තරමට ශ්‍රේණිය ඉහළ වන අතර රසය සියුම් වේ."
+    "si": "කිනම් දලු කඩනු ලැබේද යන්න පිළිබඳ ප්‍රමිතියයි; උදාහරණයක් ලෙස එක් කොළයක් සමඟ එක් අංකුරයක් හෝ කොළ දෙකක් සමඟ එක් අංකුරයකි. ප්‍රමිතිය දැඩි වන තරමට ශ්‍රේණිය ඉහළ වන අතර රසය සියුම් වේ.",
+    "bn": "কোন অঙ্কুর তোলা হবে তার মান—উদাহরণস্বরূপ একটি পাতাসহ একটি কুঁড়ি, বা দুটি পাতাসহ একটি কুঁড়ি। মান যত কঠোর, মান তত উঁচু এবং স্বাদ তত সূক্ষ্ম।"
    }
   },
   {
@@ -9558,7 +9826,8 @@ window.TEAFaiGlossary = {
     "fi": "Raaka ja kypsä pu-erh (Sheng ja shu)",
     "sv": "Rå och mogen pu-erh (Sheng och shu)",
     "yue": "生熟",
-    "si": "අමු හා ඉදුණු පූ-අර් (ෂෙං හා ෂූ)"
+    "si": "අමු හා ඉදුණු පූ-අර් (ෂෙං හා ෂූ)",
+    "bn": "কাঁচা ও পাকা পু-এর (শেং ও শু)"
    },
    "def": {
     "ko": "보이차의 두 갈래를 함께 이르는 말입니다. 생차는 쇄청한 잎을 눌러 천천히 후발효시키고, 숙차는 악퇴로 발효를 앞당겨 비교적 빨리 마실 수 있게 만듭니다.",
@@ -9591,7 +9860,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erhin kaksi lajia. Raaka (sheng) pu-erh puristetaan auringossa nuudutetuista lehdistä ja jälkikäy hitaasti vuosien ajan; kypsä (shou) pu-erh märkäkasataan käymisen nopeuttamiseksi, jotta sitä voidaan juoda nuorena.",
     "sv": "De två slagen av pu-erh. Rå (sheng) pu-erh pressas av solvissnade blad och efterjäser långsamt under år; mogen (shou) pu-erh våtstaplas för att påskynda jäsningen så att den kan drickas ung.",
     "yue": "普洱茶嘅兩個分支。生茶將曬青葉壓製後慢慢後發酵，熟茶則以渥堆加快發酵，使其能儘快飲。",
-    "si": "පූ-අර් තේ වර්ග දෙකයි. අමු හෙවත් ෂෙං පූ-අර් අව්වේ මැලවූ කොළවලින් තද කර වසර ගණනාවක් සෙමින් පශ්චාත් පැසවීමට ලක් වන අතර ඉදුණු හෙවත් ෂෞ පූ-අර් තරුණ වියේදීම බොත හැකි වන සේ පැසවීම වේගවත් කිරීමට තෙත් ගොඩගසනු ලැබේ."
+    "si": "පූ-අර් තේ වර්ග දෙකයි. අමු හෙවත් ෂෙං පූ-අර් අව්වේ මැලවූ කොළවලින් තද කර වසර ගණනාවක් සෙමින් පශ්චාත් පැසවීමට ලක් වන අතර ඉදුණු හෙවත් ෂෞ පූ-අර් තරුණ වියේදීම බොත හැකි වන සේ පැසවීම වේගවත් කිරීමට තෙත් ගොඩගසනු ලැබේ.",
+    "bn": "পু-এর দুই ধরন। কাঁচা (শেং) পু-এর রোদে উইদার করা পাতা থেকে চাপ দেওয়া হয় এবং বছর ধরে ধীরে পোস্ট-ফারমেন্ট হয়; পাকা (শৌ) পু-এর গাঁজন ত্বরান্বিত করতে ভেজা স্তূপ করা হয় যাতে কম বয়সে পান করা যায়।"
    }
   },
   {
@@ -9629,7 +9899,8 @@ window.TEAFaiGlossary = {
     "fi": "Hao-luokka ja yin-luokka",
     "sv": "Hao-klass och yin-klass",
     "yue": "號級·印級",
-    "si": "හාඕ ශ්‍රේණිය හා යින් ශ්‍රේණිය"
+    "si": "හාඕ ශ්‍රේණිය හා යින් ශ්‍රේණිය",
+    "bn": "হাও-মান ও ইন-মান"
    },
    "def": {
     "ko": "오래된 보이차의 시대 구분. 1950년대 이전의 차를 호급, 1950~60년대 인(印)자가 찍힌 포장의 차를 인급이라 하며, 수집 가치가 높습니다.",
@@ -9662,7 +9933,8 @@ window.TEAFaiGlossary = {
     "fi": "Aikakausiluokat vanhalle pu-erhille. Ennen 1950-lukua tehtyjä teitä kutsutaan hao-luokaksi ja 1950–60-lukujen teitä, joiden kääreissä on leimattu merkki, yin-luokaksi. Keräilijät arvostavat molempia suuresti.",
     "sv": "Epokklasser för gammal pu-erh. Teer från före 1950-talet kallas hao-klass, och de från 1950–60-talen, vars omslag bär ett stämplat tecken, yin-klass. Båda är högt skattade av samlare.",
     "yue": "老普洱茶嘅年代劃分。1950年代以前嘅茶稱號級，1950至60年代包裝上印有「印」字嘅茶稱印級，收藏價值好高。",
-    "si": "පැරණි පූ-අර් තේ සඳහා යුග ශ්‍රේණියි. 1950 දශකයට පෙර තේ හාඕ ශ්‍රේණිය ලෙසද, මුද්‍රිත අක්ෂරයක් ඇති ආවරණ ඇති 1950-60 දශකවල තේ යින් ශ්‍රේණිය ලෙසද හැඳින්වේ. දෙකම එකතු කරන්නන් විසින් ඉහළින් අගය කෙරේ."
+    "si": "පැරණි පූ-අර් තේ සඳහා යුග ශ්‍රේණියි. 1950 දශකයට පෙර තේ හාඕ ශ්‍රේණිය ලෙසද, මුද්‍රිත අක්ෂරයක් ඇති ආවරණ ඇති 1950-60 දශකවල තේ යින් ශ්‍රේණිය ලෙසද හැඳින්වේ. දෙකම එකතු කරන්නන් විසින් ඉහළින් අගය කෙරේ.",
+    "bn": "পুরনো পু-এর যুগভিত্তিক মান। 1950-এর দশকের আগের চাকে হাও-মান বলা হয়, এবং 1950–60-এর দশকের, যাদের মোড়কে ছাপ দেওয়া অক্ষর থাকে, ইন-মান। দুটোই সংগ্রাহকদের কাছে অত্যন্ত মূল্যবান।"
    }
   },
   {
@@ -9700,7 +9972,8 @@ window.TEAFaiGlossary = {
     "fi": "Reseptinumero (maihao)",
     "sv": "Receptnummer (maihao)",
     "yue": "嘜號",
-    "si": "වට්ටෝරු අංකය (මායිහාඕ)"
+    "si": "වට්ටෝරු අංකය (මායිහාඕ)",
+    "bn": "রেসিপি নম্বর (মাইহাও)"
    },
    "def": {
     "ko": "보이차 병차에 찍힌 네 자리 숫자. 앞 두 자리는 레시피가 정해진 해, 셋째 자리는 잎의 등급, 넷째 자리는 차창을 나타냅니다. 예: 7542.",
@@ -9733,7 +10006,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erh-kakkuun leimattu nelinumeroinen luku. Kaksi ensimmäistä numeroa antavat vuoden, jolloin resepti vahvistettiin, kolmas lehden luokan ja neljäs teetehtaan — esimerkiksi 7542.",
     "sv": "Det fyrsiffriga nummer som stämplats på en pu-erh-kaka. De två första siffrorna anger året då receptet fastställdes, den tredje bladklassen och den fjärde tefabriken — till exempel 7542.",
     "yue": "印喺普洱茶餅上嘅四位數字。前兩位係配方制定嘅年份，第三位係茶葉等級，第四位係茶廠。例如7542。",
-    "si": "පූ-අර් කේක් එකක මුද්‍රිත ඉලක්කම් හතරේ අංකයයි. පළමු ඉලක්කම් දෙකෙන් වට්ටෝරුව සකස් කළ වසරද, තුන්වැන්නෙන් කොළ ශ්‍රේණියද, හතරවැන්නෙන් තේ කර්මාන්ත ශාලාවද දැක්වේ; උදාහරණයක් ලෙස 7542 ය."
+    "si": "පූ-අර් කේක් එකක මුද්‍රිත ඉලක්කම් හතරේ අංකයයි. පළමු ඉලක්කම් දෙකෙන් වට්ටෝරුව සකස් කළ වසරද, තුන්වැන්නෙන් කොළ ශ්‍රේණියද, හතරවැන්නෙන් තේ කර්මාන්ත ශාලාවද දැක්වේ; උදාහරණයක් ලෙස 7542 ය.",
+    "bn": "পু-এর কেকে ছাপ দেওয়া চার অঙ্কের নম্বর। প্রথম দুটি অঙ্ক রেসিপি নির্ধারণের বছর, তৃতীয়টি পাতার মান এবং চতুর্থটি চা কারখানা নির্দেশ করে—উদাহরণস্বরূপ, 7542।"
    }
   },
   {
@@ -9771,7 +10045,8 @@ window.TEAFaiGlossary = {
     "fi": "Teepussi",
     "sv": "Tepåse",
     "yue": "袋泡茶",
-    "si": "තේ බෑගය"
+    "si": "තේ බෑගය",
+    "bn": "টি ব্যাগ"
    },
    "def": {
     "ko": "잘게 부순 찻잎을 작은 주머니에 담아 우려 마시는 형태. 간편하지만 잎이 잘게 부서져 향미의 층이 단순해지기 쉽습니다.",
@@ -9804,7 +10079,8 @@ window.TEAFaiGlossary = {
     "fi": "Pieneksi pussiksi suljettu hienoksi rikottu lehti hauduttamista varten. Kätevä, mutta koska lehti on rikottu pieneksi, maku on yleensä yksinkertaisempi kuin irtoteessä.",
     "sv": "Fint brutet blad förseglat i en liten påse för bryggning. Bekvämt, men eftersom bladet brutits smått tenderar smaken att vara enklare än löste.",
     "yue": "將切碎嘅茶葉裝入小袋中沖泡嘅形式。方便，但因茶葉細碎，味道層次容易變得簡單。",
-    "si": "පෙරීම සඳහා කුඩා මල්ලක මුද්‍රා තැබූ සියුම් ලෙස කැඩුණු කොළය. පහසු වුවත් කොළ කුඩාවට කැඩී ඇති බැවින් රසය ලිහිල් කොළ තේට වඩා සරල වීමට නැඹුරු වේ."
+    "si": "පෙරීම සඳහා කුඩා මල්ලක මුද්‍රා තැබූ සියුම් ලෙස කැඩුණු කොළය. පහසු වුවත් කොළ කුඩාවට කැඩී ඇති බැවින් රසය ලිහිල් කොළ තේට වඩා සරල වීමට නැඹුරු වේ.",
+    "bn": "তৈরির জন্য ছোট থলিতে সিল করা সূক্ষ্মভাবে ভাঙা পাতা। সুবিধাজনক, কিন্তু পাতা ছোট করে ভাঙা বলে স্বাদ আলগা পাতার চায়ের চেয়ে সরল হতে থাকে।"
    }
   },
   {
@@ -9842,7 +10118,8 @@ window.TEAFaiGlossary = {
     "fi": "Käsityökukkatee",
     "sv": "Hantverksblomte",
     "yue": "工藝花茶",
-    "si": "ශිල්පීය මල් තේ"
+    "si": "ශිල්පීය මල් තේ",
+    "bn": "কারুকাজ ফুলের চা"
    },
    "def": {
     "ko": "찻잎을 꽃과 함께 묶어 공처럼 만든 차. 뜨거운 물을 부으면 꽃이 피어오르듯 펼쳐져, 눈으로 즐기는 차로 사랑받습니다.",
@@ -9875,7 +10152,8 @@ window.TEAFaiGlossary = {
     "fi": "Kukkien kanssa yhteen sidotut teenlehdet palloksi. Kuumassa vedessä se avautuu kuin kukka puhkeaisi, joten sitä rakastetaan myös silmillä nautittavana teenä.",
     "sv": "Teblad bundna tillsammans med blommor till en boll. I hett vatten öppnas den som om en blomma slog ut, så den älskas som ett te att njuta även med ögonen.",
     "yue": "將茶葉同花一起紮成球形嘅茶。倒入熱水後如花朵綻放般展開，係用眼睛都能欣賞嘅茶，深受鍾意。",
-    "si": "මල් සමඟ බෝලයකට බැඳ ඇති තේ කොළය. උණුසුම් වතුරේ එය මලක් පිපෙන්නාක් මෙන් විවෘත වන බැවින් ඇස්වලින්ද විඳිය හැකි තේයක් ලෙස එයට ආදරය කෙරේ."
+    "si": "මල් සමඟ බෝලයකට බැඳ ඇති තේ කොළය. උණුසුම් වතුරේ එය මලක් පිපෙන්නාක් මෙන් විවෘත වන බැවින් ඇස්වලින්ද විඳිය හැකි තේයක් ලෙස එයට ආදරය කෙරේ.",
+    "bn": "ফুলের সঙ্গে একসঙ্গে বল আকারে বাঁধা চা পাতা। গরম পানিতে এটি ফুল ফোটার মতো খোলে, তাই চোখ দিয়েও উপভোগ করার চা হিসেবে প্রিয়।"
    }
   },
   {
@@ -9913,7 +10191,8 @@ window.TEAFaiGlossary = {
     "fi": "Luomutee",
     "sv": "Ekologiskt te",
     "yue": "有機茶",
-    "si": "කාබනික තේ"
+    "si": "කාබනික තේ",
+    "bn": "জৈব চা"
    },
    "def": {
     "ko": "화학 비료와 농약을 쓰지 않고 재배한 찻잎으로 만든 차. 인증 기관의 검사를 거쳐야 유기차로 표시할 수 있습니다.",
@@ -9946,7 +10225,8 @@ window.TEAFaiGlossary = {
     "fi": "Ilman kemiallisia lannoitteita tai torjunta-aineita kasvatetuista lehdistä tehty tee. Sitä saa merkitä luomuksi vasta tarkastuksen ja sertifioinnin jälkeen.",
     "sv": "Te gjort av blad odlade utan kemiska gödningsmedel eller bekämpningsmedel. Det får märkas ekologiskt först efter inspektion och certifiering.",
     "yue": "以唔施化肥、唔噴農藥栽培嘅茶葉製成嘅茶。一定要經過認證機構檢驗，先能標示為有機茶。",
-    "si": "රසායනික පොහොර හෝ පළිබෝධනාශක නොමැතිව වැවූ කොළවලින් සෑදූ තේය. පරීක්ෂා කර සහතික කිරීමෙන් පසුව පමණක් එය කාබනික ලෙස ලේබල් කළ හැක."
+    "si": "රසායනික පොහොර හෝ පළිබෝධනාශක නොමැතිව වැවූ කොළවලින් සෑදූ තේය. පරීක්ෂා කර සහතික කිරීමෙන් පසුව පමණක් එය කාබනික ලෙස ලේබල් කළ හැක.",
+    "bn": "রাসায়নিক সার বা কীটনাশক ছাড়া জন্মানো পাতা দিয়ে তৈরি চা। পরিদর্শন ও প্রত্যয়নের পরই কেবল জৈব হিসেবে লেবেল করা যায়।"
    }
   },
   {
@@ -9984,7 +10264,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen säilytys",
     "sv": "Teförvaring",
     "yue": "存茶",
-    "si": "තේ ගබඩා කිරීම"
+    "si": "තේ ගබඩා කිරීම",
+    "bn": "চা সংরক্ষণ"
    },
    "def": {
     "ko": "차를 빛·습기·냄새로부터 지켜 맛을 유지하는 일. 녹차는 밀봉해 서늘하게, 보이차는 통풍이 되는 곳에서 천천히 익히며, 차마다 알맞은 보관법과 유통기한이 다릅니다.",
@@ -10017,7 +10298,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen pitäminen poissa valosta, kosteudesta ja hajuista, jotta sen maku säilyy. Vihreä tee suljetaan ja pidetään viileänä, kun taas pu-erhia ikäännytetään hitaasti jonkin verran ilmavirtaa saaden; jokaisella teellä on oma asianmukainen säilytyksensä ja säilyvyysaikansa.",
     "sv": "Att hålla te borta från ljus, fukt och lukter så att smaken består. Grönt te förseglas och hålls svalt, medan pu-erh lagras långsamt med viss luftcirkulation; varje te har sin egen rätta förvaring och hållbarhetstid.",
     "yue": "讓茶遠離光線、濕氣同異味，以保持味道。綠茶密封後放喺陰涼處，普洱茶則喺通風處慢慢陳化；每種茶都有啱嘅保存方法同保質期。",
-    "si": "රසය පවතින සේ ආලෝකයෙන්, තෙතමනයෙන් හා ගඳවලින් ඈත්ව තේ තබාගැනීමයි. හරිත තේ මුද්‍රා තබා සිසිල්ව තබන අතර පූ-අර් තේ යම් වායු ප්‍රවාහයක් සමඟ සෙමින් වයස්ගත කෙරේ; සෑම තේයකටම තමන්ගේම නිසි ගබඩා කිරීමක් හා කල් ඉකුත්වීමේ කාලයක් ඇත."
+    "si": "රසය පවතින සේ ආලෝකයෙන්, තෙතමනයෙන් හා ගඳවලින් ඈත්ව තේ තබාගැනීමයි. හරිත තේ මුද්‍රා තබා සිසිල්ව තබන අතර පූ-අර් තේ යම් වායු ප්‍රවාහයක් සමඟ සෙමින් වයස්ගත කෙරේ; සෑම තේයකටම තමන්ගේම නිසි ගබඩා කිරීමක් හා කල් ඉකුත්වීමේ කාලයක් ඇත.",
+    "bn": "স্বাদ টিকে থাকতে আলো, আর্দ্রতা ও গন্ধ থেকে চা দূরে রাখা। সবুজ চা সিল করে ঠান্ডা রাখা হয়, আর পু-এর কিছু বায়ুপ্রবাহসহ ধীরে বার্ধক্যপ্রাপ্ত হয়; প্রতিটি চায়ের নিজস্ব যথাযথ সংরক্ষণ ও মেয়াদ আছে।"
    }
   },
   {
@@ -10053,7 +10335,8 @@ window.TEAFaiGlossary = {
     "fi": "Vastapoimittujen lehtien levittäminen ohuelti kosteuden tasaamiseksi ja niiden jäähdyttämiseksi ennen kuumentamista. West Lake Longjingissä tämä vaihe asettaa vihreän reunan, jotta aromi avautuu puhtaasti entsyymien pysäytyksessä.",
     "sv": "Att breda ut nyplockade blad tunt för att jämna ut fukten och låta dem svalna före eldning. I West Lake Longjing sätter detta steg den gröna kanten så att aromen öppnas rent vid fixeringen.",
     "yue": "將鮮葉薄攤，均勻散失水分並降溫嘅工序。西湖龍井喺炒製前經攤放，葉中水分均勻減少，青氣收斂，隨後殺青時香氣更清純。",
-    "si": "බැදීමට පෙර තෙතමනය ඒකාකාර කිරීමට හා සිසිල් වීමට ඉඩ දීමට නැවුම්ව කඩාගත් කොළ සිහින්ව විහිදුවීමයි. බටහිර විල ලොංජිංහි මෙම පියවර හරිත දාරය ස්ථාවර කරන අතර සුවඳ ස්ථාවර කිරීමේදී පැහැදිලිව විවෘත වේ."
+    "si": "බැදීමට පෙර තෙතමනය ඒකාකාර කිරීමට හා සිසිල් වීමට ඉඩ දීමට නැවුම්ව කඩාගත් කොළ සිහින්ව විහිදුවීමයි. බටහිර විල ලොංජිංහි මෙම පියවර හරිත දාරය ස්ථාවර කරන අතර සුවඳ ස්ථාවර කිරීමේදී පැහැදිලිව විවෘත වේ.",
+    "bn": "আগুনে দেওয়ার আগে আর্দ্রতা সমান করতে ও ঠান্ডা হতে সদ্য তোলা পাতা পাতলাভাবে ছড়ানো। ওয়েস্ট লেক লংজিংয়ে এই ধাপ সবুজ কিনারা স্থির করে যাতে স্থিরীকরণে সুগন্ধ পরিষ্কারভাবে খোলে।"
    },
    "id": "tanfang",
    "name": {
@@ -10087,7 +10370,8 @@ window.TEAFaiGlossary = {
     "fi": "Tanfang (levittäminen)",
     "sv": "Tanfang (utbredning)",
     "yue": "攤放",
-    "si": "ටාන්ෆාං (විහිදුවීම)"
+    "si": "ටාන්ෆාං (විහිදුවීම)",
+    "bn": "তানফাং (ছড়ানো)"
    },
    "script": "攤放"
   },
@@ -10124,7 +10408,8 @@ window.TEAFaiGlossary = {
     "fi": "Ensimmäinen pannupaahdaminen West Lake Longjingin valmistuksessa, jossa wokin lämpö pysäyttää entsyymit. Lehteä ravistellaan ja puristetaan litteäksi tässä, ja lämpötila ja käsityö asettavat värin ja paahdetun aromin pohjan.",
     "sv": "Den första pannrostningen vid West Lake Longjing-tillverkning, där wokvärmen stoppar enzymerna. Bladet skakas och pressas platt här, och temperaturen och handarbetet sätter grunden för färg och rostad arom.",
     "yue": "西湖龍井製作中以鍋嘅熱量使酵素失活嘅第一道炒製工序。喺此抖葉、壓葉使之扁平，溫度同手法嘅分寸決定葉色同炒香嘅基礎。",
-    "si": "වොක් උණුසුම එන්සයිම නතර කරන බටහිර විල ලොංජිං සෑදීමේ පළමු තාච්චි බැදීමයි. කොළ මෙහිදී සොලවා පැතලි ලෙස තද කරනු ලබන අතර උෂ්ණත්වය හා අත් වැඩ වර්ණය හා බැදුණු සුවඳෙහි පදනම සකසයි."
+    "si": "වොක් උණුසුම එන්සයිම නතර කරන බටහිර විල ලොංජිං සෑදීමේ පළමු තාච්චි බැදීමයි. කොළ මෙහිදී සොලවා පැතලි ලෙස තද කරනු ලබන අතර උෂ්ණත්වය හා අත් වැඩ වර්ණය හා බැදුණු සුවඳෙහි පදනම සකසයි.",
+    "bn": "ওয়েস্ট লেক লংজিং তৈরিতে প্রথম কড়াইতে ভাজা, যেখানে কড়াইয়ের তাপ এনজাইম থামায়। পাতা এখানে ঝাঁকিয়ে চ্যাপ্টা চাপ দেওয়া হয়, এবং তাপমাত্রা ও হাতের কাজ রঙ ও ভাজা সুগন্ধের ভিত্তি নির্ধারণ করে।"
    },
    "id": "qingguo",
    "name": {
@@ -10158,7 +10443,8 @@ window.TEAFaiGlossary = {
     "fi": "Qingguo (ensimmäinen pannupaahdaminen)",
     "sv": "Qingguo (första pannrostningen)",
     "yue": "青鍋",
-    "si": "චිංගුවෝ (පළමු තාච්චි බැදීම)"
+    "si": "චිංගුවෝ (පළමු තාච්චි බැදීම)",
+    "bn": "ছিংগুও (প্রথম কড়াইতে ভাজা)"
    },
    "script": "靑鍋"
   },
@@ -10195,7 +10481,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuumennettujen lehtien lepuuttaminen, jotta kosteus jakautuu tasaisesti jokaiseen lehteen. Longjing lepää qingguon jälkeen ennen huiguota; tasainen kosteus estää lehteä rikkoutumasta ja antaa litteän muodon asettua sujuvasti.",
     "sv": "Att vila eldade blad så att fukten omfördelas jämnt i varje blad. Longjing vilar efter qingguo före huiguo; jämn fukt hindrar bladet från att brytas och låter den platta formen sätta sig smidigt.",
     "yue": "將炒過嘅葉靜置，使葉內水分內外均勻分布嘅工序。西湖龍井青鍋後經返潮再進入輝鍋，水分均勻，葉片先唔易碎，扁平嘅形狀都更光滑。",
-    "si": "සෑම කොළයක් පුරාම තෙතමනය ඒකාකාරව නැවත බෙදී යන සේ බැදූ කොළ විවේක ගැනීමට තැබීමයි. ලොංජිං හුයිගුවෝට පෙර චිංගුවෝයෙන් පසු විවේක ගනී; ඒකාකාර තෙතමනය කොළ කැඩීම වළක්වා පැතලි හැඩය සුමටව සැකසීමට ඉඩ දෙයි."
+    "si": "සෑම කොළයක් පුරාම තෙතමනය ඒකාකාරව නැවත බෙදී යන සේ බැදූ කොළ විවේක ගැනීමට තැබීමයි. ලොංජිං හුයිගුවෝට පෙර චිංගුවෝයෙන් පසු විවේක ගනී; ඒකාකාර තෙතමනය කොළ කැඩීම වළක්වා පැතලි හැඩය සුමටව සැකසීමට ඉඩ දෙයි.",
+    "bn": "প্রতিটি পাতায় আর্দ্রতা সমানভাবে পুনর্বণ্টন হতে ভাজা পাতা বিশ্রামে রাখা। লংজিং ছিংগুওয়ের পর হুইগুওয়ের আগে বিশ্রাম নেয়; সমান আর্দ্রতা পাতা ভাঙা থেকে রক্ষা করে এবং চ্যাপ্টা আকার মসৃণভাবে স্থির হতে দেয়।"
    },
    "id": "huichao",
    "name": {
@@ -10229,7 +10516,8 @@ window.TEAFaiGlossary = {
     "fi": "Huichao (kosteuden tasaantuminen)",
     "sv": "Huichao (fuktutjämning)",
     "yue": "返潮",
-    "si": "හුයිචාවෝ (තෙතමනය ඒකාකාර කිරීම)"
+    "si": "හුයිචාවෝ (තෙතමනය ඒකාකාර කිරීම)",
+    "bn": "হুইছাও (আর্দ্রতা সমান করা)"
    },
    "script": "回潮"
   },
@@ -10266,7 +10554,8 @@ window.TEAFaiGlossary = {
     "fi": "Loppukuumentaminen West Lake Longjingin valmistuksessa. Matalalla wok-lämmöllä kymmenen nimettyä kädenliikettä — ravistelu, asettelu, puristaminen ja muut — litistävät lehden sileäksi, ajavat viimeisen kosteuden pois ja viimeistelevät paahdetun soija- ja kastanja-aromin.",
     "sv": "Sluteldningen vid West Lake Longjing-tillverkning. Över låg wokvärme plattar tio namngivna handrörelser — skakning, läggning, pressning och mer — bladet slätt, driver ut den sista fukten och fullbordar den rostade soja- och kastanjaromen.",
     "yue": "西湖龍井製作嘅最後一道炒製工序。喺低溫鍋中以抖、搭、捺等十大手法將葉片壓得扁平光滑，炒乾餘下嘅水分，完成炒豆同板栗般嘅香氣。",
-    "si": "බටහිර විල ලොංජිං සෑදීමේ අවසන් බැදීමයි. අඩු වොක් උණුසුම මත සෙලවීම, තැබීම, තද කිරීම ආදී නම් කළ අත් චලන දහයක් කොළ සුමටව පැතලි කර අවසන් තෙතමනය ඉවත් කර බැදුණු සෝයා හා චෙස්නට් සුවඳ සම්පූර්ණ කරයි."
+    "si": "බටහිර විල ලොංජිං සෑදීමේ අවසන් බැදීමයි. අඩු වොක් උණුසුම මත සෙලවීම, තැබීම, තද කිරීම ආදී නම් කළ අත් චලන දහයක් කොළ සුමටව පැතලි කර අවසන් තෙතමනය ඉවත් කර බැදුණු සෝයා හා චෙස්නට් සුවඳ සම්පූර්ණ කරයි.",
+    "bn": "ওয়েস্ট লেক লংজিং তৈরিতে চূড়ান্ত আগুন। কড়াইয়ের কম তাপে দশটি নামকরা হাতের নড়াচড়া—ঝাঁকানো, বিছানো, চাপ দেওয়া ইত্যাদি—পাতা মসৃণভাবে চ্যাপ্টা করে, শেষ আর্দ্রতা বের করে এবং ভাজা সয়াবিন ও বাদামের সুগন্ধ সম্পূর্ণ করে।"
    },
    "id": "huiguo",
    "name": {
@@ -10300,7 +10589,8 @@ window.TEAFaiGlossary = {
     "fi": "Huiguo (muotoilu ja loppukuumentaminen)",
     "sv": "Huiguo (formning och sluteldning)",
     "yue": "輝鍋",
-    "si": "හුයිගුවෝ (හැඩගැන්වීම හා අවසන් බැදීම)"
+    "si": "හුයිගුවෝ (හැඩගැන්වීම හා අවසන් බැදීම)",
+    "bn": "হুইগুও (আকার দেওয়া ও চূড়ান্ত আগুন)"
    },
    "script": "輝鍋"
   },
@@ -10337,7 +10627,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolong-lehtien kääriminen kankaaseen ja niiden toistuva vaivaaminen palloksi, sitten löysääminen. Tämä muodostaa Tieguanyinin ja Taiwanin korkeiden vuorten oolongin puolipallomuodon; mitä tiukempi rullaus, sitä pidempään aromi kestää haudutuksissa.",
     "sv": "Att linda oolongblad i tyg och upprepade gånger knåda dem till en boll, sedan lossa dem. Detta formar halvbollsformen hos Tieguanyin och Taiwans högbergs-oolong; ju tätare rullning, desto längre håller aromen över infusioner.",
     "yue": "將烏龍茶葉包入布中，反覆揉成球狀再鬆開嘅工序。鐵觀音同台灣高山烏龍嘅半球形葉底由此形成，捲得越緊，香氣越能封存，耐泡度都越高。",
-    "si": "ඌලොං කොළ රෙදිවල ඔතා නැවත නැවත බෝලයකට මිරිකා පසුව ලිහිල් කිරීමයි. මෙය ටියේගුවාන්යින් හා තායිවාන උස් කඳු ඌලොං තේවල අර්ධ බෝල හැඩය සාදන අතර රෝලය තද වන තරමට පෙරීම් පුරා සුවඳ දිගු කලක් පවතී."
+    "si": "ඌලොං කොළ රෙදිවල ඔතා නැවත නැවත බෝලයකට මිරිකා පසුව ලිහිල් කිරීමයි. මෙය ටියේගුවාන්යින් හා තායිවාන උස් කඳු ඌලොං තේවල අර්ධ බෝල හැඩය සාදන අතර රෝලය තද වන තරමට පෙරීම් පුරා සුවඳ දිගු කලක් පවතී.",
+    "bn": "উলং পাতা কাপড়ে মুড়িয়ে বারবার বল আকারে মথে তারপর আলগা করা। এটি তিয়েগুয়ানইন ও তাইওয়ান উঁচু পাহাড়ের উলংয়ের অর্ধ-বল আকার তৈরি করে; রোল যত শক্ত, ভেজানো জুড়ে সুগন্ধ তত দীর্ঘ থাকে।"
    },
    "id": "baorou",
    "name": {
@@ -10371,7 +10662,8 @@ window.TEAFaiGlossary = {
     "fi": "Baorou (kangaspallorullaus)",
     "sv": "Baorou (tygbollsrullning)",
     "yue": "包揉",
-    "si": "බාඕරෝ (රෙදි බෝල රෝල් කිරීම)"
+    "si": "බාඕරෝ (රෙදි බෝල රෝල් කිරීම)",
+    "bn": "বাওরৌ (কাপড়ের বল রোলিং)"
    },
    "script": "包揉"
   },
@@ -10408,7 +10700,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtitee, josta tulee matcha. Varjossa kasvatetut lehdet höyrytetään ja kuivataan, varret ja suonet poistetaan, ja tulos jauhetaan hienoksi — perinteisesti kivimyllyllä — matchaksi.",
     "sv": "Bladteet som blir matcha. Skuggodlade blad ångas och torkas, stjälkar och nerver tas bort, och resultatet mals fint — traditionellt på stenkvarn — till matcha.",
     "yue": "抹茶嘅原料葉茶。將遮光栽培嘅葉蒸後乾燥，去除莖同葉脈，再以石磨等磨細，便變成抹茶。",
-    "si": "මච්චා බවට පත්වන කොළ තේය. සෙවණේ වැවූ කොළ වාෂ්පයෙන් තම්බා වියළා කඳන් හා නහර ඉවත් කරනු ලබන අතර ප්‍රතිඵලය සාම්ප්‍රදායිකව ගල් මෝලක සියුම්ව අඹරා මච්චා බවට පත් කෙරේ."
+    "si": "මච්චා බවට පත්වන කොළ තේය. සෙවණේ වැවූ කොළ වාෂ්පයෙන් තම්බා වියළා කඳන් හා නහර ඉවත් කරනු ලබන අතර ප්‍රතිඵලය සාම්ප්‍රදායිකව ගල් මෝලක සියුම්ව අඹරා මච්චා බවට පත් කෙරේ.",
+    "bn": "যে পাতার চা মাচা হয়। ছায়ায় জন্মানো পাতা ভাপে সেদ্ধ ও শুকানো হয়, ডাঁটা ও শিরা সরানো হয়, এবং ফলাফল সূক্ষ্মভাবে পেষণ করা হয়—ঐতিহ্যগতভাবে পাথরের জাঁতায়—মাচায় পরিণত করতে।"
    },
    "id": "tencha",
    "name": {
@@ -10442,7 +10735,8 @@ window.TEAFaiGlossary = {
     "fi": "Tencha",
     "sv": "Tencha",
     "yue": "碾茶",
-    "si": "ටෙන්චා"
+    "si": "ටෙන්චා",
+    "bn": "তেনচা"
    },
    "script": "碾茶"
   },
@@ -10479,7 +10773,8 @@ window.TEAFaiGlossary = {
     "fi": "Hopeanvalkoinen nukka nuorissa silmuissa ja lehtien alapinnoilla. Se antaa Silver Needlelle ja Oriental Beautylle (Baihao-oolong) niiden nimet, ja runsas nukka kertoo nuorista silmuista tehdystä teestä.",
     "sv": "Det silvervita dunet på unga knoppar och bladens undersidor. Det ger Silver Needle och Oriental Beauty (Baihao-oolong) deras namn, och rikligt dun signalerar te gjort av unga knoppar.",
     "yue": "嫩芽同葉背上嘅銀白色茸毛。白毫銀針同東方美人（白毫烏龍）之名即源於此，茸毛越豐盛，越講明以嫩芽製茶。",
-    "si": "තරුණ අංකුර හා කොළ යටි පැත්තේ ඇති රිදී-සුදු ලොම්ය. එය රිදී ඉඳිකටු හා පෙරදිග සුන්දරිය හෙවත් බායිහාඕ ඌලොං තේවලට ඒවායේ නම් ලබා දෙන අතර බහුල ලොම් තරුණ අංකුරවලින් සෑදූ තේ සංඥා කරයි."
+    "si": "තරුණ අංකුර හා කොළ යටි පැත්තේ ඇති රිදී-සුදු ලොම්ය. එය රිදී ඉඳිකටු හා පෙරදිග සුන්දරිය හෙවත් බායිහාඕ ඌලොං තේවලට ඒවායේ නම් ලබා දෙන අතර බහුල ලොම් තරුණ අංකුරවලින් සෑදූ තේ සංඥා කරයි.",
+    "bn": "তরুণ কুঁড়ি ও পাতার নিচের দিকে রুপালি-সাদা রোঁয়া। এটি সিলভার নিডল ও ওরিয়েন্টাল বিউটি (বাইহাও উলং)-কে তাদের নাম দেয়, এবং প্রচুর রোঁয়া তরুণ কুঁড়ি দিয়ে তৈরি চায়ের ইঙ্গিত দেয়।"
    },
    "id": "baihao",
    "name": {
@@ -10513,7 +10808,8 @@ window.TEAFaiGlossary = {
     "fi": "Baihao (valkoinen nukka)",
     "sv": "Baihao (vit dun)",
     "yue": "白毫",
-    "si": "බායිහාඕ (සුදු ලොම්)"
+    "si": "බායිහාඕ (සුදු ලොම්)",
+    "bn": "বাইহাও (সাদা রোঁয়া)"
    },
    "script": "白毫"
   },
@@ -10550,7 +10846,8 @@ window.TEAFaiGlossary = {
     "fi": "Wuyin kallioteiden tunnusomainen viipyvä jälkimaku. Punaisista hiekkakivirotkoista, kallion varjosta ja purovedestä tulevaa mineraalista syvyyttä ja pitkää aromia kutsutaan kallion riimiksi — Da Hong Paon arvioinnin keskeinen standardi.",
     "sv": "Den utmärkande dröjande eftersmaken hos Wuyis klippteer. Det mineraliska djupet och den långa aromen från röda sandstensraviner, klippskugga och bäckvatten kallas klippans rim — en central standard för att bedöma Da Hong Pao.",
     "yue": "武夷巖茶特有嘅餘韻。紅色砂岩峽谷嘅巖蔭同溪水、緩慢生長帶來嘅礦物感回味同悠長香氣，被叫做巖韻，係判斷大紅袍嘅核心標準。",
-    "si": "වූයි පර්වත තේවල සුවිශේෂී රැඳෙන අවසානයයි. රතු වැලිගල් අගාධ, පර්වත සෙවණ හා ඇළ වතුරෙන් ලැබෙන ඛනිජ ගැඹුර හා දිගු සුවඳ පර්වතයේ රිද්මය ලෙස හැඳින්වෙන අතර ඩා හොං පාවෝ විනිශ්චය කිරීමේ ප්‍රධාන ප්‍රමිතියකි."
+    "si": "වූයි පර්වත තේවල සුවිශේෂී රැඳෙන අවසානයයි. රතු වැලිගල් අගාධ, පර්වත සෙවණ හා ඇළ වතුරෙන් ලැබෙන ඛනිජ ගැඹුර හා දිගු සුවඳ පර්වතයේ රිද්මය ලෙස හැඳින්වෙන අතර ඩා හොං පාවෝ විනිශ්චය කිරීමේ ප්‍රධාන ප්‍රමිතියකි.",
+    "bn": "উয়ি রক টির স্বতন্ত্র থেকে যাওয়া সমাপ্তি। লাল বেলেপাথরের খাত, পাথরের ছায়া ও ঝরনার পানি থেকে খনিজ গভীরতা ও দীর্ঘ সুগন্ধকে ‘পাথরের ছন্দ’ বলা হয়—দা হং পাও বিচারের মূল মান।"
    },
    "id": "yanyun",
    "name": {
@@ -10584,7 +10881,8 @@ window.TEAFaiGlossary = {
     "fi": "Yanyun (kallioriimi)",
     "sv": "Yanyun (klipprim)",
     "yue": "巖韻",
-    "si": "යැන්යුන් (පර්වත රිද්මය)"
+    "si": "යැන්යුන් (පර්වත රිද්මය)",
+    "bn": "ইয়ানইউন (শিলা ছন্দ)"
    },
    "script": "巖韻"
   },
@@ -10621,7 +10919,8 @@ window.TEAFaiGlossary = {
     "fi": "Pienten hyönteisten, kuten teelehtikirppujen, puremat lehdet. Oriental Beauty tarvitsee näitä puremia lehtiä hunaja-aromiinsa, joten se poimitaan kesällä ruiskuttamattomilta pelloilta, joilla lehtikirpat ovat aktiivisia.",
     "sv": "Blad bitna av små insekter som testritar. Oriental Beauty behöver dessa bitna blad för sin honungsarom, så den plockas på sommaren från obesprutade fält där stritarna är aktiva.",
     "yue": "被茶小綠葉蟬等小蟲叮咬而受傷嘅葉。東方美人須以呢種住葉製作先有蜜香，所以喺唔施農藥嘅茶園入面於葉蟬活動嘅夏季採收。",
-    "si": "තේ කොළ කෘමීන් වැනි කුඩා කෘමීන් විසින් සපා කෑ කොළය. පෙරදිග සුන්දරිය තේට මී පැණි සුවඳ සඳහා මෙම සපා කෑ කොළ අවශ්‍ය වන බැවින් කොළ කෘමීන් ක්‍රියාකාරී වන ඉසින නොකළ ක්ෂේත්‍රවලින් ගිම්හානයේදී එය කඩනු ලැබේ."
+    "si": "තේ කොළ කෘමීන් වැනි කුඩා කෘමීන් විසින් සපා කෑ කොළය. පෙරදිග සුන්දරිය තේට මී පැණි සුවඳ සඳහා මෙම සපා කෑ කොළ අවශ්‍ය වන බැවින් කොළ කෘමීන් ක්‍රියාකාරී වන ඉසින නොකළ ක්ෂේත්‍රවලින් ගිම්හානයේදී එය කඩනු ලැබේ.",
+    "bn": "চা পাতাফড়িংয়ের মতো ছোট পোকা দ্বারা কামড়ানো পাতা। ওরিয়েন্টাল বিউটির মধুর সুগন্ধের জন্য এই কামড়ানো পাতা দরকার, তাই গ্রীষ্মে কীটনাশক না ছিটানো ক্ষেত থেকে তোলা হয় যেখানে পাতাফড়িং সক্রিয়।"
    },
    "id": "zhuoye",
    "name": {
@@ -10655,7 +10954,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtikirpan purema lehti",
     "sv": "Blad bitet av stritar",
     "yue": "住葉",
-    "si": "කෘමීන් සපා කෑ කොළය"
+    "si": "කෘමීන් සපා කෑ කොළය",
+    "bn": "পাতাফড়িং-কামড়ানো পাতা"
    },
    "script": "着葉"
   },
@@ -10692,7 +10992,8 @@ window.TEAFaiGlossary = {
     "fi": "Laillisesti määritellyn West Lake Longjing -alueen viisi vyöhykettä: Shifeng, Longjing Village, Yunqi, Hupao ja Meijiawu. Vain tällä alueella tehtyä teetä saa kutsua West Lake Longjingiksi.",
     "sv": "De fem zonerna i det lagligt definierade West Lake Longjing-området: Shifeng, Longjing Village, Yunqi, Hupao och Meijiawu. Bara te gjort inom detta område får kallas West Lake Longjing.",
     "yue": "西湖龍井法定產區五大區域嘅簡稱：獅峰（獅）、龍井村（龍）、雲棲（雲）、虎跑（虎）、梅家塢（梅）。只有喺呢一範圍內製作嘅茶先能叫做西湖龍井。",
-    "si": "නීත්‍යානුකූලව නිර්වචනය කළ බටහිර විල ලොංජිං ප්‍රදේශයේ කලාප පහයි: ෂිෆෙං, ලොංජිං ගම්මානය, යුන්චි, හූපාඕ හා මෙයිජියාවූය. මෙම ප්‍රදේශය තුළ සෑදූ තේ පමණක් බටහිර විල ලොංජිං ලෙස හැඳින්විය හැක."
+    "si": "නීත්‍යානුකූලව නිර්වචනය කළ බටහිර විල ලොංජිං ප්‍රදේශයේ කලාප පහයි: ෂිෆෙං, ලොංජිං ගම්මානය, යුන්චි, හූපාඕ හා මෙයිජියාවූය. මෙම ප්‍රදේශය තුළ සෑදූ තේ පමණක් බටහිර විල ලොංජිං ලෙස හැඳින්විය හැක.",
+    "bn": "আইনগতভাবে সংজ্ঞায়িত ওয়েস্ট লেক লংজিং এলাকার পাঁচটি অঞ্চল: শিফেং, লংজিং গ্রাম, ইউনছি, হুপাও এবং মেইজিয়াউ। শুধু এই এলাকার ভেতরে তৈরি চাকে ওয়েস্ট লেক লংজিং বলা যায়।"
    },
    "id": "shilongyunhumei",
    "name": {
@@ -10726,7 +11027,8 @@ window.TEAFaiGlossary = {
     "fi": "Shilongyunhumei (viisi Longjing-aluetta)",
     "sv": "Shilongyunhumei (fem Longjing-zoner)",
     "yue": "獅龍雲虎梅",
-    "si": "ෂිලොංයුන්හූමෙයි (ලොංජිං කලාප පහ)"
+    "si": "ෂිලොංයුන්හූමෙයි (ලොංජිං කලාප පහ)",
+    "bn": "শিলংইউনহুমেই (পাঁচটি লংজিং অঞ্চল)"
    },
    "script": "獅龍雲虎梅"
   },
@@ -10763,7 +11065,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen stimuloiva alkaloidi. Se keskittyy silmuihin ja nuoriin lehtiin, ja varjossa kasvatetut tai silmupitoiset teet hautuvat yleensä vahvemmiksi. Paahtaminen poistaa osan siitä, mutta paahdetut teet, kuten hojicha, sisältävät yhä kofeiinia.",
     "sv": "Teets stimulerande alkaloid. Den koncentreras i knoppar och unga blad, och skuggade eller knopprika teer bryggs oftast starkare. Rostning tar bort en del, men rostade teer som hojicha innehåller fortfarande koffein.",
     "yue": "茶中嘅提神成分，多集中於芽頭同嫩葉。遮蔭栽培或以芽為主嘅茶，茶湯中嘅咖啡因濃度往往較高。焙炒嘅熱量會使其略有減少，但焙茶等炒製茶中仍含有咖啡因。",
-    "si": "තේවල ඇති උත්තේජක ඇල්කලොයිඩයයි. එය අංකුර හා තරුණ කොළවල සාන්ද්‍ර වන අතර සෙවණේ වැවූ හෝ අංකුර බහුල තේ ශක්තිමත්ව පෙරීමට නැඹුරු වේ. බැදීමෙන් එයින් කොටසක් ඉවත් වුවත් හොජිචා වැනි බැදූ තේවල තවමත් කැෆේන් ඇත."
+    "si": "තේවල ඇති උත්තේජක ඇල්කලොයිඩයයි. එය අංකුර හා තරුණ කොළවල සාන්ද්‍ර වන අතර සෙවණේ වැවූ හෝ අංකුර බහුල තේ ශක්තිමත්ව පෙරීමට නැඹුරු වේ. බැදීමෙන් එයින් කොටසක් ඉවත් වුවත් හොජිචා වැනි බැදූ තේවල තවමත් කැෆේන් ඇත.",
+    "bn": "চায়ের উদ্দীপক অ্যালকালয়েড। এটি কুঁড়ি ও তরুণ পাতায় ঘনীভূত হয়, এবং ছায়ায় জন্মানো বা কুঁড়ি-প্রধান চা শক্তিশালী তৈরি হতে থাকে। ভাজলে কিছুটা দূর হয়, কিন্তু হোজিচার মতো ভাজা চায়েও ক্যাফেইন থাকে।"
    },
    "id": "caffeine",
    "name": {
@@ -10797,7 +11100,8 @@ window.TEAFaiGlossary = {
     "fi": "Kofeiini",
     "sv": "Koffein",
     "yue": "咖啡因",
-    "si": "කැෆේන්"
+    "si": "කැෆේන්",
+    "bn": "ক্যাফেইন"
    },
    "script": "咖啡因"
   },
@@ -10834,7 +11138,8 @@ window.TEAFaiGlossary = {
     "fi": "Pääasialliset teepolyfenolit vihreän teen supistavuuden ja kitkeryyden taustalla. Entsyymien pysäytys säilyttää ne; hapettuminen, kuten mustassa teessä, muuttaa ne teaflaviineiksi ja pehmentää purevuutta. Auringossa kasvaneissa lehdissä niitä on yleensä enemmän.",
     "sv": "De huvudsakliga tepolyfenolerna bakom grönt teets strävhet och beska. Fixeringen bevarar dem; oxidation, som i svart te, omvandlar dem till teaflaviner och mjukar upp bettet. Solodlade blad bär oftast mer.",
     "yue": "茶多酚嘅主要成分，係綠茶澀味同苦味嘅嚟源。殺青可較完整地保留兒茶素；如紅茶般氧化後則轉化為茶黃素等，澀感趨於圓潤。日照充足嘅葉片中含量往往較高。",
-    "si": "හරිත තේවල කහට හා තිත්ත රසය පිටුපස ඇති ප්‍රධාන තේ පොලිෆෙනෝලය. ස්ථාවර කිරීම ඒවා රැකගන්නා අතර කළු තේවල මෙන් ඔක්සිකරණය ඒවා තියාෆ්ලැවින් බවට පරිවර්තනය කර රළු බව මෘදු කරයි. අව්වේ වැවුණු කොළ වැඩිපුර දැරීමට නැඹුරු වේ."
+    "si": "හරිත තේවල කහට හා තිත්ත රසය පිටුපස ඇති ප්‍රධාන තේ පොලිෆෙනෝලය. ස්ථාවර කිරීම ඒවා රැකගන්නා අතර කළු තේවල මෙන් ඔක්සිකරණය ඒවා තියාෆ්ලැවින් බවට පරිවර්තනය කර රළු බව මෘදු කරයි. අව්වේ වැවුණු කොළ වැඩිපුර දැරීමට නැඹුරු වේ.",
+    "bn": "সবুজ চায়ের কষায় ভাব ও তিক্ততার পেছনের প্রধান চা পলিফেনল। স্থিরীকরণ সেগুলো সংরক্ষণ করে; কালো চায়ের মতো জারণ সেগুলোকে থিয়াফ্ল্যাভিনে রূপান্তরিত করে কামড় নরম করে। রোদে জন্মানো পাতায় বেশি থাকতে থাকে।"
    },
    "id": "catechin",
    "name": {
@@ -10868,7 +11173,8 @@ window.TEAFaiGlossary = {
     "fi": "Katekiinit",
     "sv": "Katekiner",
     "yue": "兒茶素",
-    "si": "කැටචින්"
+    "si": "කැටචින්",
+    "bn": "ক্যাটেচিন"
    },
    "script": "兒茶素"
   },
@@ -10905,7 +11211,8 @@ window.TEAFaiGlossary = {
     "fi": "Teelle ominainen aminohappo, sen umamin ja makeuden taustalla. Juurissa muodostunut ja versoihin kulkeutunut, se kertyy pensaiden varjostuessa, mikä selittää gyokuron ja matchan syvän umamin.",
     "sv": "En aminosyra som är karakteristisk för te och ligger bakom dess umami och sötma. Bildad i rötterna och förd till skotten ackumuleras den när buskar skuggas, vilket förklarar gyokuros och matchans djupa umami.",
     "yue": "茶中特有嘅氨基酸，係鮮味同甜味嘅嚟源。佢喺根部合成後輸送到新梢，遮蔭栽培可減少光照分解，使其喺葉中積累多啲，係玉露同抹茶濃郁鮮味嘅關鍵成分。",
-    "si": "උමාමි හා පැණි රසයට පදනම් වන තේට ආවේණික ඇමයිනෝ අම්ලයකි. මුල්වල සෑදී දලුවලට ගෙන යනු ලබන එය පඳුරු සෙවණ කළ විට එකතු වන අතර ග්‍යෝකුරෝ හා මච්චා වල ගැඹුරු උමාමි රසය පැහැදිලි කරයි."
+    "si": "උමාමි හා පැණි රසයට පදනම් වන තේට ආවේණික ඇමයිනෝ අම්ලයකි. මුල්වල සෑදී දලුවලට ගෙන යනු ලබන එය පඳුරු සෙවණ කළ විට එකතු වන අතර ග්‍යෝකුරෝ හා මච්චා වල ගැඹුරු උමාමි රසය පැහැදිලි කරයි.",
+    "bn": "চায়ের বৈশিষ্ট্যপূর্ণ অ্যামিনো অ্যাসিড, এর উমামি ও মিষ্টত্বের ভিত্তি। শিকড়ে তৈরি হয়ে অঙ্কুরে বাহিত হয়, ঝোপ ছায়ায় রাখলে জমে, যা গিয়োকুরো ও মাচার গভীর উমামি ব্যাখ্যা করে।"
    },
    "id": "theanine",
    "name": {
@@ -10939,7 +11246,8 @@ window.TEAFaiGlossary = {
     "fi": "Teaniini",
     "sv": "Teanin",
     "yue": "茶氨酸",
-    "si": "තියානීන්"
+    "si": "තියානීන්",
+    "bn": "থিয়ানিন"
    },
    "script": "茶氨酸"
   },
@@ -10976,7 +11284,8 @@ window.TEAFaiGlossary = {
     "fi": "Yhdisteryhmä, teaniini etunenässä, joka antaa umamin ja makeuden. Niiden osuus on suurempi alkukevään versoissa ja varjostetuissa lehdissä, mikä pehmentää katekiinin supistavuutta; kuumennettaessa ne reagoivat myös sokereiden kanssa muodostaen paahdettuja aromeja.",
     "sv": "Gruppen av föreningar, ledd av teanin, som ger umami och sötma. Deras andel är högre i tidiga vårskott och skuggade blad, vilket mjukar upp katekinets strävhet; vid eldning reagerar de också med socker och bildar rostade aromer.",
     "yue": "以茶氨酸為代表、帶來鮮味同甜味嘅成分羣。早春嫩芽同遮蔭葉中比例較高，能壓住兒茶素嘅澀感使味道圓潤；炒製時仲會同糖反應，生成焙炒香氣。",
-    "si": "තියානීන් ප්‍රමුඛව උමාමි හා පැණි රසය ලබා දෙන සංයෝග සමූහයයි. මුල් වසන්ත දලුවල හා සෙවණේ වැවූ කොළවල ඒවායේ කොටස වැඩි වන අතර කැටචින් කහට රසය මෘදු කරයි; බැදීමේදී ඒවා සීනි සමඟ ප්‍රතික්‍රියා කර බැදුණු සුවඳ සාදයි."
+    "si": "තියානීන් ප්‍රමුඛව උමාමි හා පැණි රසය ලබා දෙන සංයෝග සමූහයයි. මුල් වසන්ත දලුවල හා සෙවණේ වැවූ කොළවල ඒවායේ කොටස වැඩි වන අතර කැටචින් කහට රසය මෘදු කරයි; බැදීමේදී ඒවා සීනි සමඟ ප්‍රතික්‍රියා කර බැදුණු සුවඳ සාදයි.",
+    "bn": "থিয়ানিনের নেতৃত্বে যৌগের দল যা উমামি ও মিষ্টত্ব দেয়। বসন্তের শুরুর অঙ্কুর ও ছায়ার পাতায় তাদের অনুপাত বেশি, ক্যাটেচিনের কষায় ভাব নরম করে; আগুনে দেওয়ার সময় সেগুলো চিনির সঙ্গে বিক্রিয়া করে ভাজা সুগন্ধও তৈরি করে।"
    },
    "id": "amino-acid",
    "name": {
@@ -11010,7 +11319,8 @@ window.TEAFaiGlossary = {
     "fi": "Aminohapot",
     "sv": "Aminosyror",
     "yue": "氨基酸",
-    "si": "ඇමයිනෝ අම්ල"
+    "si": "ඇමයිනෝ අම්ල",
+    "bn": "অ্যামিনো অ্যাসিড"
    },
    "script": "氨基酸"
   },
@@ -11047,7 +11357,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehden hapettavien entsyymien pysäyttäminen lämmöllä — entsyymipysäytyksen tarkoitus. Höyrytettynä tai pannupaahdettuna vihreä tee säilyttää värinsä ja katekiininsa vasta, kun entsyymit ovat inaktiivisia; viivästys antaa lehden punastua ja muuttua karkeaksi.",
     "sv": "Att stoppa bladets oxidativa enzymer med värme — syftet med avdödningen. Ångat eller pannrostat behåller grönt te sin färg och sina katekiner först när enzymerna är inaktiva; fördröjning låter bladet rodna och bli grovt.",
     "yue": "以熱量停止茶葉中氧化酵素嘅作用，即殺青嘅目的。無論蒸青仲係炒青，酵素失活後綠茶嘅色澤同兒茶素先能保住；失活太遲，葉片會發紅，青氣同澀味都會變粗。",
-    "si": "උණුසුමෙන් කොළවල ඔක්සිකාරක එන්සයිම නැවැත්වීමයි; හරිතය නැවැත්වීමේ අරමුණ එයයි. වාෂ්පයෙන් තැම්බුවත් තාච්චියේ බැද්දත් එන්සයිම අක්‍රිය වූ පසුව පමණක් හරිත තේ එහි වර්ණය හා කැටචින් රැකගන්නා අතර ප්‍රමාදය කොළ රතු වී රළු වීමට ඉඩ දෙයි."
+    "si": "උණුසුමෙන් කොළවල ඔක්සිකාරක එන්සයිම නැවැත්වීමයි; හරිතය නැවැත්වීමේ අරමුණ එයයි. වාෂ්පයෙන් තැම්බුවත් තාච්චියේ බැද්දත් එන්සයිම අක්‍රිය වූ පසුව පමණක් හරිත තේ එහි වර්ණය හා කැටචින් රැකගන්නා අතර ප්‍රමාදය කොළ රතු වී රළු වීමට ඉඩ දෙයි.",
+    "bn": "তাপ দিয়ে পাতার জারণ এনজাইম থামানো—কিল-গ্রিনের উদ্দেশ্য। ভাপে সেদ্ধ বা কড়াইতে ভাজা যাই হোক, এনজাইম নিষ্ক্রিয় হলেই সবুজ চা রঙ ও ক্যাটেচিন ধরে রাখে; দেরি হলে পাতা লাল হয়ে কঠোর হয়।"
    },
    "id": "enzyme-inactivation",
    "name": {
@@ -11081,7 +11392,8 @@ window.TEAFaiGlossary = {
     "fi": "Entsyymien inaktivointi",
     "sv": "Enzyminaktivering",
     "yue": "酵素失活",
-    "si": "එන්සයිම අක්‍රිය කිරීම"
+    "si": "එන්සයිම අක්‍රිය කිරීම",
+    "bn": "এনজাইম নিষ্ক্রিয়করণ"
    },
    "script": "酵素失活"
   },
@@ -11118,7 +11430,8 @@ window.TEAFaiGlossary = {
     "fi": "Liemimäinen suolaisuus aminohapoista, kuten teaniinista. Se erottuu varjostetussa gyokurossa ja matchassa sekä alkukevään silmuteissä, ja viileämpi vesi vetää sen esiin ennen supistavuutta.",
     "sv": "Den buljonglika mustigheten från aminosyror som teanin. Den framträder i skuggad gyokuro och matcha samt i tidiga vårknoppteer, och svalare vatten drar ut den före strävheten.",
     "yue": "茶氨酸等氨基酸帶來嘅、如湯汁般充盈口腔嘅味道。喺遮蔭栽培嘅玉露、抹茶同早春芽茶中尤為明顯；降低水溫時，鮮味會先於澀味溶出。",
-    "si": "තියානීන් වැනි ඇමයිනෝ අම්ලවලින් ලැබෙන සුප් වැනි රසවත් බවයි. සෙවණේ වැවූ ග්‍යෝකුරෝ හා මච්චා වල සහ මුල් වසන්ත අංකුර තේවල එය කැපී පෙනෙන අතර සිසිල් වතුර කහට රසයට පෙර එය ඉවතට ගනී."
+    "si": "තියානීන් වැනි ඇමයිනෝ අම්ලවලින් ලැබෙන සුප් වැනි රසවත් බවයි. සෙවණේ වැවූ ග්‍යෝකුරෝ හා මච්චා වල සහ මුල් වසන්ත අංකුර තේවල එය කැපී පෙනෙන අතර සිසිල් වතුර කහට රසයට පෙර එය ඉවතට ගනී.",
+    "bn": "থিয়ানিনের মতো অ্যামিনো অ্যাসিড থেকে ঝোলের মতো সুস্বাদু ভাব। ছায়ার গিয়োকুরো ও মাচা এবং বসন্তের শুরুর কুঁড়ির চায়ে এটি স্পষ্ট, এবং ঠান্ডা পানি কষায় ভাবের আগে এটি বের করে।"
    },
    "id": "umami",
    "name": {
@@ -11152,7 +11465,8 @@ window.TEAFaiGlossary = {
     "fi": "Umami",
     "sv": "Umami",
     "yue": "鮮味",
-    "si": "උමාමි"
+    "si": "උමාමි",
+    "bn": "উমামি"
    },
    "script": "鮮味"
   },
@@ -11189,7 +11503,8 @@ window.TEAFaiGlossary = {
     "fi": "Katekiineista tuleva kiristävä tuntemus. Tasapainossa se antaa kupille ääriviivat ja puhtaan jälkimaun; liiallisena se tuntuu karkealta ja kuivattavalta. Auringossa kasvattaminen, kuuma vesi ja pitkä haudutus vahvistavat sitä, kun taas aminohappopitoiset teet pehmentävät sitä.",
     "sv": "Den sammandragande känslan från katekiner. I balans ger den koppen kontur och en ren eftersmak; i överskott känns den grov och uttorkande. Solodling, hett vatten och lång bryggning förstärker den, medan aminosyrarika teer mjukar upp den.",
     "yue": "兒茶素使口腔黏膜收斂嘅感官。適度時能立起味道輪廓、收尾乾淨，過強則粗糙發乾。日照栽培、高水溫同久泡會使其增強，氨基酸豐富嘅茶中則顯得圓潤。",
-    "si": "කැටචින් නිසා ඇතිවන හැකිළෙන සංවේදනයයි. සමතුලිතතාවයේදී එය කෝප්පයට හැඩයක් හා පිරිසිදු අවසානයක් ලබා දෙන අතර අධික වුවහොත් රළු හා වියළි ලෙස දැනේ. අව්වේ වැවීම, උණුසුම් වතුර හා දිගු පොඟවීම එය ශක්තිමත් කරන අතර ඇමයිනෝ අම්ල බහුල තේ එය මෘදු කරයි."
+    "si": "කැටචින් නිසා ඇතිවන හැකිළෙන සංවේදනයයි. සමතුලිතතාවයේදී එය කෝප්පයට හැඩයක් හා පිරිසිදු අවසානයක් ලබා දෙන අතර අධික වුවහොත් රළු හා වියළි ලෙස දැනේ. අව්වේ වැවීම, උණුසුම් වතුර හා දිගු පොඟවීම එය ශක්තිමත් කරන අතර ඇමයිනෝ අම්ල බහුල තේ එය මෘදු කරයි.",
+    "bn": "ক্যাটেচিন থেকে কুঁচকে যাওয়ার অনুভূতি। ভারসাম্যে এটি কাপকে রূপরেখা ও পরিষ্কার সমাপ্তি দেয়; অতিরিক্ত হলে কঠোর ও শুকনো লাগে। রোদে জন্মানো, গরম পানি ও দীর্ঘ ভেজানো এটিকে শক্তিশালী করে, আর অ্যামিনো অ্যাসিড-সমৃদ্ধ চা নরম করে।"
    },
    "id": "astringency-sensation",
    "name": {
@@ -11223,7 +11538,8 @@ window.TEAFaiGlossary = {
     "fi": "Supistavuus (tuntemus)",
     "sv": "Strävhet (känsla)",
     "yue": "澀味",
-    "si": "කහට සංවේදනය"
+    "si": "කහට සංවේදනය",
+    "bn": "কষায় অনুভূতি"
    },
    "script": "澁味"
   },
@@ -11260,7 +11576,8 @@ window.TEAFaiGlossary = {
     "fi": "Nielemisen jälkeen jäävä aromi ja maku. Sen luonne eroaa teittäin — palaava makeus, viipyvä tuoksu, Wuyi-teiden kallioriimi — ja se on keskeinen laatustandardi. Lyhyt, vetinen jälkimaku viittaa lehden tai haudutuksen ongelmiin.",
     "sv": "Aromen och smaken som blir kvar efter sväljning. Dess karaktär skiljer sig mellan teer — återvändande sötma, en dröjande doft, Wuyi-teernas klipprim — och den är en central kvalitetsstandard. En kort, vattnig eftersmak pekar på problem med blad eller bryggning.",
     "yue": "吞嚥後仍留喺口中嘅香氣同味道。回甘、後韻、巖茶嘅巖韻各有性格，係判斷品質嘅重要標準。餘韻短而帶水味，往往提示原料或沖泡有問題。",
-    "si": "ගිල දැමීමෙන් පසු ඉතිරි වන සුවඳ හා රසයයි. එහි ස්වභාවය තේ අනුව වෙනස් වේ: ආපසු එන පැණි රසය, රැඳෙන සුවඳ, වූයි තේවල පර්වත රිද්මය ආදී වශයෙන් වන අතර එය ප්‍රධාන ගුණාත්මක ප්‍රමිතියකි. කෙටි, වතුර වැනි අවසානයක් කොළ හෝ පෙරීමේ ගැටලු පෙන්වයි."
+    "si": "ගිල දැමීමෙන් පසු ඉතිරි වන සුවඳ හා රසයයි. එහි ස්වභාවය තේ අනුව වෙනස් වේ: ආපසු එන පැණි රසය, රැඳෙන සුවඳ, වූයි තේවල පර්වත රිද්මය ආදී වශයෙන් වන අතර එය ප්‍රධාන ගුණාත්මක ප්‍රමිතියකි. කෙටි, වතුර වැනි අවසානයක් කොළ හෝ පෙරීමේ ගැටලු පෙන්වයි.",
+    "bn": "গিলে ফেলার পর থাকা সুগন্ধ ও স্বাদ। চা অনুযায়ী এর চরিত্র ভিন্ন—ফিরে আসা মিষ্টত্ব, থেকে যাওয়া গন্ধ, উয়ি চায়ের শিলা ছন্দ—এবং এটি মানের মূল মান। সংক্ষিপ্ত, পানসে সমাপ্তি পাতা বা তৈরির সমস্যার দিকে ইঙ্গিত করে।"
    },
    "id": "lingering-finish",
    "name": {
@@ -11294,7 +11611,8 @@ window.TEAFaiGlossary = {
     "fi": "Viipyvä jälkimaku",
     "sv": "Dröjande eftersmak",
     "yue": "餘韻",
-    "si": "රැඳෙන අවසානය"
+    "si": "රැඳෙන අවසානය",
+    "bn": "থেকে যাওয়া সমাপ্তি"
    },
    "script": "餘韻"
   },
@@ -11331,7 +11649,8 @@ window.TEAFaiGlossary = {
     "fi": "Juoman paino ja rakenne suussa. Lehtipitoiset ja enemmän hapettuneet teet tuntuvat yleensä täyteläisemmiltä, silmupitoiset herkät teet kevyemmiltä. Runko ja aromin vahvuus ovat erillisiä ominaisuuksia ja niitä tulisi arvioida yhdessä.",
     "sv": "Brygdens vikt och textur i munnen. Bladrika och mer oxiderade teer känns oftast fylligare, knopprika delikata teer lättare. Kropp och aromstyrka är skilda egenskaper och bör bedömas tillsammans.",
     "yue": "茶湯喺口中嘅重量同質感。以葉為主、氧化程度較高嘅茶湯體較厚，以芽為主嘅細膩茶則較輕。湯體同香氣強度係兩返事，應一併考察。",
-    "si": "මුඛයේ තේ දියරයේ බර හා වයනයයි. කොළ බහුල හා වැඩිපුර ඔක්සිකරණය වූ තේ පූර්ණ ලෙස දැනීමට නැඹුරු වන අතර අංකුර බහුල සියුම් තේ සැහැල්ලු ලෙස දැනේ. ශරීරය හා සුවඳ ශක්තිය වෙනස් ගුණාංග වන අතර එකට විනිශ්චය කළ යුතුය."
+    "si": "මුඛයේ තේ දියරයේ බර හා වයනයයි. කොළ බහුල හා වැඩිපුර ඔක්සිකරණය වූ තේ පූර්ණ ලෙස දැනීමට නැඹුරු වන අතර අංකුර බහුල සියුම් තේ සැහැල්ලු ලෙස දැනේ. ශරීරය හා සුවඳ ශක්තිය වෙනස් ගුණාංග වන අතර එකට විනිශ්චය කළ යුතුය.",
+    "bn": "মুখে লিকারের ওজন ও গঠন। পাতা-প্রধান ও বেশি জারিত চা পূর্ণ লাগতে থাকে, কুঁড়ি-প্রধান সূক্ষ্ম চা হালকা। দেহ ও সুগন্ধের শক্তি আলাদা গুণ এবং একসঙ্গে বিচার করা উচিত।"
    },
    "id": "body",
    "name": {
@@ -11365,7 +11684,8 @@ window.TEAFaiGlossary = {
     "fi": "Runko",
     "sv": "Kropp",
     "yue": "湯體",
-    "si": "ශරීරය"
+    "si": "ශරීරය",
+    "bn": "দেহ (বডি)"
    },
    "script": "湯體"
   },
@@ -11402,7 +11722,8 @@ window.TEAFaiGlossary = {
     "fi": "Nimi Huangshan Maofengin nuorimmille ennen Qingmingiä poimituille silmuille, joita verrataan lootuksen sydämeen. Se merkitsee sekä erikoisluokan poimintastandardia että varhaisimmalle kevätpoiminnalle annettua arvoa.",
     "sv": "Namnet på Huangshan Maofengs yngsta knoppar före Qingming, liknade vid ett lotushjärta. Det markerar både specialklassens plockningsstandard och värdet som sätts på den tidigaste vårplockningen.",
     "yue": "黃山毛峰中對清明前最嫩芽頭嘅稱呼，取蓮心之喻。佢既指特級毛峰嘅採摘標準，都體現早春採摘嘅價值。",
-    "si": "නෙළුම් හදවතකට සමාන කළ හුවාංෂාන් මාවෝෆෙං තේවල ලාබාලතම චිංමිංට පෙර අංකුර සඳහා නමයි. එය විශේෂ ශ්‍රේණියේ කැඩීමේ ප්‍රමිතිය හා මුල්ම වසන්ත කැඩීමට දෙන වටිනාකම යන දෙකම සලකුණු කරයි."
+    "si": "නෙළුම් හදවතකට සමාන කළ හුවාංෂාන් මාවෝෆෙං තේවල ලාබාලතම චිංමිංට පෙර අංකුර සඳහා නමයි. එය විශේෂ ශ්‍රේණියේ කැඩීමේ ප්‍රමිතිය හා මුල්ම වසන්ත කැඩීමට දෙන වටිනාකම යන දෙකම සලකුණු කරයි.",
+    "bn": "হুয়াংশান মাওফেংয়ের সবচেয়ে তরুণ ছিংমিং-পূর্ব কুঁড়ির নাম, পদ্ম হৃদয়ের সঙ্গে তুলনা করা হয়। এটি বিশেষ মানের পাতা তোলার মান এবং বসন্তের সবচেয়ে শুরুর তোলার মূল্য দুটোই নির্দেশ করে।"
    },
    "id": "lianxin",
    "name": {
@@ -11436,7 +11757,8 @@ window.TEAFaiGlossary = {
     "fi": "Lianxin (lootuksen sydän)",
     "sv": "Lianxin (lotushjärta)",
     "yue": "蓮心",
-    "si": "ලියාන්ෂින් (නෙළුම් හදවත)"
+    "si": "ලියාන්ෂින් (නෙළුම් හදවත)",
+    "bn": "লিয়ানশিন (পদ্ম হৃদয়)"
    },
    "script": "蓮心"
   },
@@ -11473,7 +11795,8 @@ window.TEAFaiGlossary = {
     "fi": "Japanin vakiolajike vihreälle teelle. Tasainen silmujen puhkeaminen, vakaa sato ja tasapainoinen umamin ja supistavuuden profiili tekivät siitä senchan vertailulajikkeen, vaikka yhteen lajikkeeseen luottaminen herättää huolta pakkasesta ja taudeista.",
     "sv": "Japans standardsort för grönt te. Jämn knoppning, stabil skörd och en balanserad umami-strävhetsprofil gjorde den till referenssorten för sencha, även om beroende av en sort väcker oro för frost och sjukdomar.",
     "yue": "日本綠茶栽培嘅代表品種。發芽整齊、產量穩定，鮮味同澀味平衡佳，變成煎茶嘅基準品種而廣植；但單一品種佔比過高，抗霜同抗病方面嘅擔憂都隨之而嚟。",
-    "si": "ජපානයේ ප්‍රමිති හරිත තේ ප්‍රභේදයයි. ඒකාකාර අංකුර දැමීම, ස්ථාවර අස්වැන්න හා සමතුලිත උමාමි-කහට පැතිකඩ එය සෙන්චා සඳහා යොමු ප්‍රභේදය බවට පත් කළ නමුත් එක් ප්‍රභේදයක් මත යැපීම හිම හා රෝග පිළිබඳ සැලකිල්ල වැඩි කරයි."
+    "si": "ජපානයේ ප්‍රමිති හරිත තේ ප්‍රභේදයයි. ඒකාකාර අංකුර දැමීම, ස්ථාවර අස්වැන්න හා සමතුලිත උමාමි-කහට පැතිකඩ එය සෙන්චා සඳහා යොමු ප්‍රභේදය බවට පත් කළ නමුත් එක් ප්‍රභේදයක් මත යැපීම හිම හා රෝග පිළිබඳ සැලකිල්ල වැඩි කරයි.",
+    "bn": "জাপানের প্রমিত সবুজ চায়ের জাত। সমান কুঁড়ি ফোটা, স্থিতিশীল ফলন ও ভারসাম্যপূর্ণ উমামি-কষায় প্রোফাইল এটিকে সেনচার রেফারেন্স জাত করেছে, যদিও একটি জাতের ওপর নির্ভরতা তুষারপাত ও রোগের উদ্বেগ বাড়ায়।"
    },
    "id": "yabukita",
    "name": {
@@ -11507,7 +11830,8 @@ window.TEAFaiGlossary = {
     "fi": "Yabukita",
     "sv": "Yabukita",
     "yue": "藪北",
-    "si": "යාබුකිතා"
+    "si": "යාබුකිතා",
+    "bn": "ইয়াবুকিতা"
    },
    "script": "藪北"
   },
@@ -11544,7 +11868,8 @@ window.TEAFaiGlossary = {
     "fi": "Suojajärjestelmä, joka varaa nimen määritellystä alkuperästä peräisin oleville tuotteille. Sellaisissa teissä kuin West Lake Longjing, Huangshan Maofeng ja Xinyang Maojian laillinen alue sekä poiminta- ja valmistusstandardit on vahvistettu, joten alkuperämerkintä voidaan tarkistaa niitä vasten.",
     "sv": "Ett skyddssystem som reserverar ett namn för produkter från ett definierat ursprung. För teer som West Lake Longjing, Huangshan Maofeng och Xinyang Maojian är det lagliga området samt plocknings- och bearbetningsstandarder fastställda, så ursprungsmärkningen kan kontrolleras mot dem.",
     "yue": "保護特定產地產品專有名嘅制度。如西湖龍井、黃山毛峰、信陽毛尖，法定產區同採摘、製茶標準均有明文規定，可據此核對產地標識。同名而異地者，唔視為同一種茶。",
-    "si": "නිර්වචනය කළ සම්භවයකින් ලැබෙන නිෂ්පාදන සඳහා නමක් වෙන් කරන ආරක්ෂණ ක්‍රමයකි. බටහිර විල ලොංජිං, හුවාංෂාන් මාවෝෆෙං හා ෂින්යාං මාවෝජියාන් වැනි තේ සඳහා නීත්‍යානුකූල ප්‍රදේශය හා කැඩීමේ සහ සැකසීමේ ප්‍රමිතීන් ස්ථාවර කර ඇති බැවින් සම්භව ලේබලය ඒවාට එරෙහිව පරීක්ෂා කළ හැක."
+    "si": "නිර්වචනය කළ සම්භවයකින් ලැබෙන නිෂ්පාදන සඳහා නමක් වෙන් කරන ආරක්ෂණ ක්‍රමයකි. බටහිර විල ලොංජිං, හුවාංෂාන් මාවෝෆෙං හා ෂින්යාං මාවෝජියාන් වැනි තේ සඳහා නීත්‍යානුකූල ප්‍රදේශය හා කැඩීමේ සහ සැකසීමේ ප්‍රමිතීන් ස්ථාවර කර ඇති බැවින් සම්භව ලේබලය ඒවාට එරෙහිව පරීක්ෂා කළ හැක.",
+    "bn": "সংজ্ঞায়িত উৎসের পণ্যের জন্য নাম সংরক্ষণ করা সুরক্ষা ব্যবস্থা। ওয়েস্ট লেক লংজিং, হুয়াংশান মাওফেং ও শিনইয়াং মাওজিয়ানের মতো চায়ের জন্য আইনি এলাকা এবং পাতা তোলা ও প্রক্রিয়াকরণের মান স্থির, তাই উৎস লেবেল সেগুলোর বিরুদ্ধে যাচাই করা যায়।"
    },
    "id": "geographical-indication",
    "name": {
@@ -11578,7 +11903,8 @@ window.TEAFaiGlossary = {
     "fi": "Maantieteellinen merkintä",
     "sv": "Geografisk beteckning",
     "yue": "地理標誌",
-    "si": "භූගෝලීය දර්ශකය"
+    "si": "භූගෝලීය දර්ශකය",
+    "bn": "ভৌগোলিক নির্দেশক"
    },
    "script": "地理標誌"
   },
@@ -11615,7 +11941,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltapunainen pigmentti, joka muodostuu katekiinien yhdistyessä mustan teen hapettumisen aikana. Se vaikuttaa juoman kirkkauteen ja pirteään supistavuuteen, joten se toimii koostumuksellisena perustana mustan teen eloisuuden arvioinnille.",
     "sv": "Ett gulrött pigment som bildas när katekiner förenas under svart teets oxidation. Det bidrar till brygdens ljushet och en pigg strävhet, så det tjänar som sammansättningsgrund för att bedöma ett svart teets livlighet.",
     "yue": "紅茶氧化過程中兒茶素結合生成嘅黃紅色素。佢關係到湯色嘅明亮同爽利嘅澀感，係判斷紅茶活力嘅成分依據。",
-    "si": "කළු තේ ඔක්සිකරණයේදී කැටචින් එකතු වූ විට සෑදෙන කහ-රතු වර්ණකයයි. එය දියරයේ දීප්තියට හා තියුණු කහට රසයකට දායක වන බැවින් කළු තේයක ජීව ගුණය විනිශ්චය කිරීමේ සංයුති පදනමක් ලෙස එය සේවය කරයි."
+    "si": "කළු තේ ඔක්සිකරණයේදී කැටචින් එකතු වූ විට සෑදෙන කහ-රතු වර්ණකයයි. එය දියරයේ දීප්තියට හා තියුණු කහට රසයකට දායක වන බැවින් කළු තේයක ජීව ගුණය විනිශ්චය කිරීමේ සංයුති පදනමක් ලෙස එය සේවය කරයි.",
+    "bn": "কালো চায়ের জারণের সময় ক্যাটেচিন মিলে তৈরি হলুদ-লাল রঞ্জক। এটি লিকারের উজ্জ্বলতা ও সতেজ কষায় ভাবে অবদান রাখে, তাই কালো চায়ের প্রাণবন্ততা বিচারের গঠনগত ভিত্তি হিসেবে কাজ করে।"
    },
    "id": "theaflavin",
    "name": {
@@ -11649,7 +11976,8 @@ window.TEAFaiGlossary = {
     "fi": "Teaflaviini",
     "sv": "Teaflavin",
     "yue": "茶黃素",
-    "si": "තියාෆ්ලැවින්"
+    "si": "තියාෆ්ලැවින්",
+    "bn": "থিয়াফ্ল্যাভিন"
    },
    "script": "茶黃素"
   },
@@ -11686,7 +12014,8 @@ window.TEAFaiGlossary = {
     "fi": "Punaruskeiden pigmenttien perhe, joka muodostuu mustan teen hapettumisen edetessä pidemmälle. Ne vaikuttavat juoman syvyyteen ja sen painoon suussa, ja niiden tasapaino teaflaviinien kanssa muovaa mustan teen vaikutelmaa.",
     "sv": "En familj av rödbruna pigment som bildas när svart teets oxidation går längre. De bidrar till brygdens djup och dess vikt i munnen, och deras balans med teaflaviner formar intrycket av ett svart te.",
     "yue": "紅茶氧化進一步進行時生成嘅紅褐色素羣。佢關係到湯色嘅深度同口腔中嘅厚重感，同茶黃素嘅平衡左右紅茶嘅印象。",
-    "si": "කළු තේ ඔක්සිකරණය තවදුරටත් සිදුවන විට සෑදෙන රතු-දුඹුරු වර්ණක පවුලකි. ඒවා දියරයේ ගැඹුරට හා මුඛයේ එහි බරට දායක වන අතර තියාෆ්ලැවින් සමඟ ඒවායේ සමතුලිතතාව කළු තේයක හැඟීම හැඩගස්වයි."
+    "si": "කළු තේ ඔක්සිකරණය තවදුරටත් සිදුවන විට සෑදෙන රතු-දුඹුරු වර්ණක පවුලකි. ඒවා දියරයේ ගැඹුරට හා මුඛයේ එහි බරට දායක වන අතර තියාෆ්ලැවින් සමඟ ඒවායේ සමතුලිතතාව කළු තේයක හැඟීම හැඩගස්වයි.",
+    "bn": "কালো চায়ের জারণ আরও এগোলে তৈরি লালচে-বাদামি রঞ্জকের পরিবার। সেগুলো লিকারের গভীরতা ও মুখে ওজনে অবদান রাখে, এবং থিয়াফ্ল্যাভিনের সঙ্গে ভারসাম্য কালো চায়ের ধারণা গড়ে।"
    },
    "id": "thearubigin",
    "name": {
@@ -11720,7 +12049,8 @@ window.TEAFaiGlossary = {
     "fi": "Tearubigiini",
     "sv": "Tearubigin",
     "yue": "茶紅素",
-    "si": "තියාරුබිජින්"
+    "si": "තියාරුබිජින්",
+    "bn": "থিয়ারুবিজিন"
    },
    "script": "茶紅素"
   },
@@ -11757,7 +12087,8 @@ window.TEAFaiGlossary = {
     "fi": "Määrä, johon lehden yhdisteet ovat hapettuneet entsyymitoiminnalla. Se on akseli, joka erottaa tuoksuvat paahdetuista oolongeista, ja se erotetaan käymisasteesta, jossa mikro-organismit ovat mukana.",
     "sv": "Den utsträckning i vilken föreningar i bladet oxiderats genom enzymverkan. Det är axeln som skiljer doftande från rostade oolonger, och den skiljs från jäsningsgraden, där mikroorganismer deltar.",
     "yue": "指茶葉成分喺酵素作用下氧化到何種程度。佢係區分烏龍茶清香同濃香嘅軸線，並同微生物參與嘅發酵程度相區別。",
-    "si": "එන්සයිම ක්‍රියාවෙන් කොළයේ සංයෝග ඔක්සිකරණය වී ඇති ප්‍රමාණයයි. සුවඳැති ඌලොං හා බැදූ ඌලොං වෙන් කරන අක්ෂය එය වන අතර ක්ෂුද්‍ර ජීවීන් සහභාගී වන පැසවීමේ ප්‍රමාණයෙන් එය වෙන් කෙරේ."
+    "si": "එන්සයිම ක්‍රියාවෙන් කොළයේ සංයෝග ඔක්සිකරණය වී ඇති ප්‍රමාණයයි. සුවඳැති ඌලොං හා බැදූ ඌලොං වෙන් කරන අක්ෂය එය වන අතර ක්ෂුද්‍ර ජීවීන් සහභාගී වන පැසවීමේ ප්‍රමාණයෙන් එය වෙන් කෙරේ.",
+    "bn": "এনজাইমের ক্রিয়ায় পাতার যৌগ কতটা জারিত হয়েছে। এটি সুগন্ধি ও ভাজা উলং আলাদা করার অক্ষ, এবং গাঁজনের মাত্রা থেকে আলাদা, যেখানে অণুজীব অংশ নেয়।"
    },
    "id": "oxidation-degree",
    "name": {
@@ -11791,7 +12122,8 @@ window.TEAFaiGlossary = {
     "fi": "Hapettumisaste",
     "sv": "Oxidationsgrad",
     "yue": "氧化程度",
-    "si": "ඔක්සිකරණයේ ප්‍රමාණය"
+    "si": "ඔක්සිකරණයේ ප්‍රමාණය",
+    "bn": "জারণের মাত্রা"
    },
    "script": "氧化程度"
   },
@@ -11828,7 +12160,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen tuntoaistimus suussa, kuten sen paksuus, pehmeys ja tapa, jolla supistavuus kiristää. Sitä käytetään rungon ja supistavuuden kuvaamiseen yhdessä, erillään maun lajeista.",
     "sv": "Det taktila intrycket av te i munnen, såsom dess tjocklek, mjukhet och sättet strävheten drar åt. Det används för att beskriva kropp och strävhet tillsammans, skilt från smaksorter.",
     "yue": "茶湯喺口腔中嘅觸覺印象，如厚度、順滑程度以及澀感收緊嘅方式。佢用於喺味道種類之外，一併講明茶體同收斂性。",
-    "si": "ඝනකම, සුමට බව හා කහට රසය තද වන ආකාරය වැනි මුඛයේ තේ පිළිබඳ ස්පර්ශ හැඟීමයි. රස වර්ගවලින් වෙන්ව ශරීරය හා කහට රසය එකට විස්තර කිරීමට එය භාවිත වේ."
+    "si": "ඝනකම, සුමට බව හා කහට රසය තද වන ආකාරය වැනි මුඛයේ තේ පිළිබඳ ස්පර්ශ හැඟීමයි. රස වර්ගවලින් වෙන්ව ශරීරය හා කහට රසය එකට විස්තර කිරීමට එය භාවිත වේ.",
+    "bn": "মুখে চায়ের স্পর্শগত ধারণা, যেমন ঘনত্ব, মসৃণতা ও কষায় ভাব শক্ত হওয়ার ধরন। স্বাদের ধরন থেকে আলাদা, দেহ ও কষায় ভাব একসঙ্গে বর্ণনা করতে ব্যবহৃত হয়।"
    },
    "id": "mouthfeel",
    "name": {
@@ -11862,7 +12195,8 @@ window.TEAFaiGlossary = {
     "fi": "Suutuntuma",
     "sv": "Munkänsla",
     "yue": "口感",
-    "si": "මුඛ හැඟීම"
+    "si": "මුඛ හැඟීම",
+    "bn": "মুখের অনুভূতি"
    },
    "script": "口感"
   },
@@ -11899,7 +12233,8 @@ window.TEAFaiGlossary = {
     "fi": "Teenmaistamistermi haudutetun juoman värille, merkitykseltään sama kuin juoman väri kiinalaisessa maistamisessa. Sen kirkkaus, loisto ja sameuden aste luetaan yhdessä valmistuksen ja säilytyksen arvioimiseksi.",
     "sv": "En teprovningsterm för den bryggda brygdens färg, samma i betydelse som brygdens färg i kinesisk provning. Dess klarhet, ljushet och grad av grumlighet läses tillsammans för att bedöma bearbetning och lagring.",
     "yue": "審評術語，指沖泡後茶湯嘅顏色，同水色同義。透過觀察清澈度、明亮度同渾濁程度，判斷製作同貯藏狀態。",
-    "si": "පෙරූ දියරයේ වර්ණය සඳහා තේ රස බැලීමේ යෙදුමකි; චීන රස බැලීමේ දියර වර්ණයට අර්ථයෙන් සමානය. සැකසීම හා ගබඩා කිරීම විනිශ්චය කිරීමට එහි පැහැදිලි බව, දීප්තිය හා බොර වීමේ ප්‍රමාණය එකට කියවනු ලැබේ."
+    "si": "පෙරූ දියරයේ වර්ණය සඳහා තේ රස බැලීමේ යෙදුමකි; චීන රස බැලීමේ දියර වර්ණයට අර්ථයෙන් සමානය. සැකසීම හා ගබඩා කිරීම විනිශ්චය කිරීමට එහි පැහැදිලි බව, දීප්තිය හා බොර වීමේ ප්‍රමාණය එකට කියවනු ලැබේ.",
+    "bn": "তৈরি লিকারের রঙের চা-চাখার পরিভাষা, চীনা চাখায় লিকারের রঙের একই অর্থ। প্রক্রিয়াকরণ ও সংরক্ষণ বিচার করতে স্বচ্ছতা, উজ্জ্বলতা ও ঘোলাটে ভাবের মাত্রা একসঙ্গে পড়া হয়।"
    },
    "id": "liquor-colour",
    "name": {
@@ -11933,7 +12268,8 @@ window.TEAFaiGlossary = {
     "fi": "Juoman väri",
     "sv": "Brygdens färg",
     "yue": "湯色",
-    "si": "දියර වර්ණය"
+    "si": "දියර වර්ණය",
+    "bn": "লিকারের রঙ"
    },
    "script": "湯色"
   },
@@ -11970,7 +12306,8 @@ window.TEAFaiGlossary = {
     "fi": "Tuntemus suun ja kurkun kirkkaudesta ja virkistymisestä teen juomisen jälkeen. Se eroaa qingxiangista, joka nimeää aromilajin, ja sitä käytetään palaavan makeuden kanssa jälkimaun kuvaamiseen.",
     "sv": "Känslan av att mun och strupe känns klara och uppfriskade efter att ha druckit te. Den skiljer sig från qingxiang, som namnger en aromsort, och används med återvändande sötma för att beskriva eftersmaken.",
     "yue": "飲茶後口腔同喉嚨感到清爽潔淨嘅感覺。佢同指香氣種類嘅清香唔同，常同回甘一併用於講明尾韻。",
-    "si": "තේ බීමෙන් පසු මුඛය හා උගුර පැහැදිලි හා ප්‍රබෝධමත් ලෙස දැනෙන සංවේදනයයි. සුවඳ වර්ගයක් නම් කරන චිංෂියාංවලින් එය වෙනස් වන අතර අවසානය විස්තර කිරීමට ආපසු එන පැණි රසය සමඟ භාවිත වේ."
+    "si": "තේ බීමෙන් පසු මුඛය හා උගුර පැහැදිලි හා ප්‍රබෝධමත් ලෙස දැනෙන සංවේදනයයි. සුවඳ වර්ගයක් නම් කරන චිංෂියාංවලින් එය වෙනස් වන අතර අවසානය විස්තර කිරීමට ආපසු එන පැණි රසය සමඟ භාවිත වේ.",
+    "bn": "চা পান করার পর মুখ ও গলা পরিষ্কার ও সতেজ লাগার অনুভূতি। এটি ছিংশিয়াং থেকে ভিন্ন, যা সুগন্ধের ধরন বোঝায়, এবং সমাপ্তি বর্ণনা করতে ফিরে আসা মিষ্টত্বের সঙ্গে ব্যবহৃত হয়।"
    },
    "id": "cooling-sensation",
    "name": {
@@ -12004,7 +12341,8 @@ window.TEAFaiGlossary = {
     "fi": "Viilentävä tuntemus",
     "sv": "Svalkande känsla",
     "yue": "清涼感",
-    "si": "සිසිල් සංවේදනය"
+    "si": "සිසිල් සංවේදනය",
+    "bn": "শীতল অনুভূতি"
    },
    "script": "清涼感"
   },
@@ -12041,7 +12379,8 @@ window.TEAFaiGlossary = {
     "fi": "Karkea aromi, joka muistuttaa raakoja vihreitä lehtiä ja korostuu, kun entsyymien pysäytys tai hapettuminen on riittämätöntä. Se erotetaan raikkaasta ruohoisesta aromista ja toimii valmistusvirheen merkkinä.",
     "sv": "En grov arom som liknar omogna gröna blad, framträdande när fixering eller oxidation är otillräcklig. Den skiljs från en frisk gräsig arom och tjänar som signal om ett bearbetningsfel.",
     "yue": "類似未熟青葉嘅粗糙氣味，喺殺青或氧化唔夠時尤為明顯。佢同清新嘅青草香相區別，係判斷製作缺陷嘅信號。",
-    "si": "ස්ථාවර කිරීම හෝ ඔක්සිකරණය ප්‍රමාණවත් නොවූ විට කැපී පෙනෙන නොඉදුණු හරිත කොළවලට සමාන රළු සුවඳකි. නැවුම් තණකොළ සුවඳකින් එය වෙන් කෙරෙන අතර සැකසීමේ දෝෂයක සංඥාවක් ලෙස සේවය කරයි."
+    "si": "ස්ථාවර කිරීම හෝ ඔක්සිකරණය ප්‍රමාණවත් නොවූ විට කැපී පෙනෙන නොඉදුණු හරිත කොළවලට සමාන රළු සුවඳකි. නැවුම් තණකොළ සුවඳකින් එය වෙන් කෙරෙන අතර සැකසීමේ දෝෂයක සංඥාවක් ලෙස සේවය කරයි.",
+    "bn": "অপরিপক্ব সবুজ পাতার মতো রুক্ষ সুগন্ধ, স্থিরীকরণ বা জারণ অপর্যাপ্ত হলে স্পষ্ট। এটি সতেজ ঘাসের সুগন্ধ থেকে আলাদা এবং প্রক্রিয়াকরণ ত্রুটির সংকেত হিসেবে কাজ করে।"
    },
    "id": "green-note",
    "name": {
@@ -12075,7 +12414,8 @@ window.TEAFaiGlossary = {
     "fi": "Vihreä vivahde",
     "sv": "Grön ton",
     "yue": "青氣",
-    "si": "හරිත සටහන"
+    "si": "හරිත සටහන",
+    "bn": "সবুজ নোট"
    },
    "script": "青氣"
   },
@@ -12112,7 +12452,8 @@ window.TEAFaiGlossary = {
     "fi": "Varsien, keltaisten lehtien ja rikkonaisen lehden poimiminen pois ja teen jakaminen koon ja muodon mukaan. Se on luokittelun edellytys, ja lehden tasaisuus vaikuttaa myös haudutettuun tulokseen.",
     "sv": "Arbetet att plocka bort stjälkar, gula blad och brutet blad och dela teet efter storlek och form. Det är en förutsättning för klassificering, och bladets enhetlighet påverkar också det bryggda resultatet.",
     "yue": "挑出茶梗、黃片同碎葉，並按大小同形狀分開嘅工序。佢係分級嘅前提，葉片嘅均勻程度都會影響沖泡結果。",
-    "si": "කඳන්, කහ කොළ හා කැඩුණු කොළ ඉවත් කර ප්‍රමාණය හා හැඩය අනුව තේ බෙදීමේ කාර්යයයි. එය ශ්‍රේණිගත කිරීමේ පූර්ව කොන්දේසියක් වන අතර කොළවල ඒකාකාර බව පෙරූ ප්‍රතිඵලයටද බලපායි."
+    "si": "කඳන්, කහ කොළ හා කැඩුණු කොළ ඉවත් කර ප්‍රමාණය හා හැඩය අනුව තේ බෙදීමේ කාර්යයයි. එය ශ්‍රේණිගත කිරීමේ පූර්ව කොන්දේසියක් වන අතර කොළවල ඒකාකාර බව පෙරූ ප්‍රතිඵලයටද බලපායි.",
+    "bn": "ডাঁটা, হলুদ পাতা ও ভাঙা পাতা বেছে বের করে আকার ও আকৃতি অনুযায়ী চা ভাগ করার কাজ। এটি মান নির্ধারণের পূর্বশর্ত, এবং পাতার সমরূপতা তৈরি ফলাফলকেও প্রভাবিত করে।"
    },
    "id": "sorting",
    "name": {
@@ -12146,7 +12487,8 @@ window.TEAFaiGlossary = {
     "fi": "Lajittelu",
     "sv": "Sortering",
     "yue": "揀選",
-    "si": "වර්ග කිරීම"
+    "si": "වර්ග කිරීම",
+    "bn": "বাছাই"
    },
    "script": "揀剔"
   },
@@ -12183,7 +12525,8 @@ window.TEAFaiGlossary = {
     "fi": "Teekasvilaji, jonka ominaisuudet säilytetään viljelyllä ja valinnalla. Lajikkeet jakautuvat siemenistä lisättyihin populaatioihin ja kasvullisesti lisättyihin klooneihin, ja ne erotetaan paikan nimistä ja tuotenimistä.",
     "sv": "En sorts teplanta vars egenskaper upprätthålls genom odling och urval. Sorter delas in i fröförökade populationer och vegetativt förökade kloner, och skiljs från platsnamn och produktnamn.",
     "yue": "經栽培同選育、性狀得以延續嘅茶樹種類。分為種子繁殖嘅羣體種同扦插繁殖嘅無性系品種，並同產地名、商品名相區別。",
-    "si": "වගාව හා තේරීම හරහා ලක්ෂණ පවත්වාගෙන යන තේ ශාක වර්ගයකි. ප්‍රභේද බීජවලින් ව්‍යාප්ත වන ජනගහන හා වර්ධක ලෙස ව්‍යාප්ත වන ක්ලෝන ලෙස බෙදෙන අතර ස්ථාන නම් හා නිෂ්පාදන නම්වලින් වෙන් කෙරේ."
+    "si": "වගාව හා තේරීම හරහා ලක්ෂණ පවත්වාගෙන යන තේ ශාක වර්ගයකි. ප්‍රභේද බීජවලින් ව්‍යාප්ත වන ජනගහන හා වර්ධක ලෙස ව්‍යාප්ත වන ක්ලෝන ලෙස බෙදෙන අතර ස්ථාන නම් හා නිෂ්පාදන නම්වලින් වෙන් කෙරේ.",
+    "bn": "চাষ ও নির্বাচনের মাধ্যমে বৈশিষ্ট্য বজায় রাখা চা গাছের ধরন। জাত বীজ-বংশবৃদ্ধ জনসংখ্যা ও অঙ্গজ বংশবৃদ্ধ ক্লোনে ভাগ হয়, এবং জায়গার নাম ও পণ্যের নাম থেকে আলাদা।"
    },
    "id": "cultivar",
    "name": {
@@ -12217,7 +12560,8 @@ window.TEAFaiGlossary = {
     "fi": "Lajike",
     "sv": "Sort",
     "yue": "品種",
-    "si": "ප්‍රභේදය"
+    "si": "ප්‍රභේදය",
+    "bn": "জাত (কাল্টিভার)"
    },
    "script": "品種"
   },
@@ -12254,7 +12598,8 @@ window.TEAFaiGlossary = {
     "fi": "Intialaisessa ja srilankalaisessa mustassa teessä jako sen vuodenajan mukaan, jolloin uudet versot ilmestyvät ja poimitaan. Sitä käytetään selittämään, miten aromi ja runko muuttuvat vuodenajoittain, kuten ensimmäisessä ja toisessa sadossa.",
     "sv": "I indiskt och srilankesiskt svart te, en indelning efter säsongen då nya skott framträder och plockas. Den används för att förklara hur arom och kropp förändras med säsongen, som i first flush och second flush.",
     "yue": "喺印度、斯里蘭卡紅茶中，指新芽萌發並採摘嘅季節劃分。用於講明頭春、夏摘等唔同季節香氣同茶體嘅變化。",
-    "si": "ඉන්දියානු හා ශ්‍රී ලංකා කළු තේවල නව දලු මතුවී කඩනු ලබන ඍතුව අනුව බෙදීමකි. පළමු අස්වැන්න හා දෙවන අස්වැන්නෙහි මෙන් ඍතුව අනුව සුවඳ හා ශරීරය වෙනස් වන ආකාරය පැහැදිලි කිරීමට එය භාවිත වේ."
+    "si": "ඉන්දියානු හා ශ්‍රී ලංකා කළු තේවල නව දලු මතුවී කඩනු ලබන ඍතුව අනුව බෙදීමකි. පළමු අස්වැන්න හා දෙවන අස්වැන්නෙහි මෙන් ඍතුව අනුව සුවඳ හා ශරීරය වෙනස් වන ආකාරය පැහැදිලි කිරීමට එය භාවිත වේ.",
+    "bn": "ভারতীয় ও শ্রীলঙ্কান কালো চায়ে নতুন অঙ্কুর বের হওয়া ও তোলার ঋতু অনুযায়ী বিভাজন। ফার্স্ট ফ্লাশ ও সেকেন্ড ফ্লাশের মতো ঋতু অনুযায়ী সুগন্ধ ও দেহ কীভাবে বদলায় তা ব্যাখ্যা করতে ব্যবহৃত হয়।"
    },
    "id": "flush",
    "name": {
@@ -12288,7 +12633,8 @@ window.TEAFaiGlossary = {
     "fi": "Sato (flush)",
     "sv": "Flush",
     "yue": "採摘季",
-    "si": "අස්වැන්න"
+    "si": "අස්වැන්න",
+    "bn": "ফ্লাশ"
    },
    "script": "flush"
   },
@@ -12325,7 +12671,8 @@ window.TEAFaiGlossary = {
     "fi": "Luokittelutermi intialaisessa ja srilankalaisessa mustassa teessä, joka tarkoittaa kokolehtiteetä. Nimellä ei ole mitään tekemistä appelsiinihedelmän kanssa, ja luokka luokittelee lehden koon ja muodon eikä maun paremmuutta.",
     "sv": "En klassificeringsterm i indiskt och srilankesiskt svart te som betecknar helbladste. Namnet har ingenting med apelsinfrukten att göra, och klassen klassificerar bladstorlek och form snarare än smakens överlägsenhet.",
     "yue": "印度、斯里蘭卡紅茶嘅分級術語，指整葉形態嘅茶葉。該名同橙子無關，等級劃分嘅係葉片大小同形態，而唔係味道優劣。",
-    "si": "සම්පූර්ණ කොළ තේ දැක්වෙන ඉන්දියානු හා ශ්‍රී ලංකා කළු තේවල ශ්‍රේණිගත කිරීමේ යෙදුමකි. නමට දොඩම් පලතුර සමඟ කිසිදු සම්බන්ධයක් නැති අතර ශ්‍රේණිය රසයේ උසස් බවට වඩා කොළ ප්‍රමාණය හා හැඩය වර්ගීකරණය කරයි."
+    "si": "සම්පූර්ණ කොළ තේ දැක්වෙන ඉන්දියානු හා ශ්‍රී ලංකා කළු තේවල ශ්‍රේණිගත කිරීමේ යෙදුමකි. නමට දොඩම් පලතුර සමඟ කිසිදු සම්බන්ධයක් නැති අතර ශ්‍රේණිය රසයේ උසස් බවට වඩා කොළ ප්‍රමාණය හා හැඩය වර්ගීකරණය කරයි.",
+    "bn": "ভারতীয় ও শ্রীলঙ্কান কালো চায়ে আস্ত পাতার চা বোঝানো মান নির্ধারণের পরিভাষা। নামের সঙ্গে কমলা ফলের কোনো সম্পর্ক নেই, এবং মান স্বাদের শ্রেষ্ঠত্বের বদলে পাতার আকার ও আকৃতি শ্রেণিবদ্ধ করে।"
    },
    "id": "orange-pekoe",
    "name": {
@@ -12359,7 +12706,8 @@ window.TEAFaiGlossary = {
     "fi": "Orange Pekoe",
     "sv": "Orange Pekoe",
     "yue": "橙白毫",
-    "si": "ඔරේන්ජ් පෙකෝ"
+    "si": "ඔරේන්ජ් පෙකෝ",
+    "bn": "অরেঞ্জ পেকো"
    },
    "script": "Orange Pekoe"
   },
@@ -12396,7 +12744,8 @@ window.TEAFaiGlossary = {
     "fi": "Pääasiassa Italian Calabrian rannikolla kasvatettu sitrus; sen kuoresta kylmäpuristettu öljy on Earl Greyn maustamisen ydin. Hedelmäliha on hapanta ja kitkerää, joten sitä käytetään mausteaineena eikä syödä tuoreena.",
     "sv": "En citrus som främst odlas på Calabriens kust i Italien; oljan som kallpressas ur dess skal är kärnan i Earl Grey-smaksättningen. Fruktköttet är surt och beskt, så den används som smaksättningsmaterial snarare än äts färsk.",
     "yue": "主要產於意大利卡拉布里亞沿岸嘅柑橘，果皮冷壓取得嘅精油係伯爵茶調香嘅核心。果肉酸苦，多用作香料原料而唔係鮮食。",
-    "si": "ප්‍රධාන වශයෙන් ඉතාලියේ කැලබ්‍රියා වෙරළේ වැවෙන පැඟිරි වර්ගයකි; එහි පොත්තෙන් සීතලෙන් මිරිකා ගත් තෙල් අර්ල් ග්‍රේ රස ගැන්වීමේ හරය වේ. මදය ඇඹුල් හා තිත්ත බැවින් නැවුම්ව අනුභව කිරීමට වඩා රස ගැන්වීමේ ද්‍රව්‍යයක් ලෙස එය භාවිත වේ."
+    "si": "ප්‍රධාන වශයෙන් ඉතාලියේ කැලබ්‍රියා වෙරළේ වැවෙන පැඟිරි වර්ගයකි; එහි පොත්තෙන් සීතලෙන් මිරිකා ගත් තෙල් අර්ල් ග්‍රේ රස ගැන්වීමේ හරය වේ. මදය ඇඹුල් හා තිත්ත බැවින් නැවුම්ව අනුභව කිරීමට වඩා රස ගැන්වීමේ ද්‍රව්‍යයක් ලෙස එය භාවිත වේ.",
+    "bn": "প্রধানত ইতালির ক্যালাব্রিয়া উপকূলে জন্মানো সাইট্রাস; খোসা থেকে ঠান্ডা চাপে বের করা তেল আর্ল গ্রে সুগন্ধির মূল। শাঁস টক ও তিক্ত, তাই তাজা খাওয়ার বদলে সুগন্ধি উপাদান হিসেবে ব্যবহৃত হয়।"
    },
    "id": "bergamot",
    "name": {
@@ -12430,7 +12779,8 @@ window.TEAFaiGlossary = {
     "fi": "Bergamotti",
     "sv": "Bergamott",
     "yue": "佛手柑",
-    "si": "බර්ගමොට්"
+    "si": "බර්ගමොට්",
+    "bn": "বার্গামট"
    },
    "script": "Citrus bergamia"
   },
@@ -12467,7 +12817,8 @@ window.TEAFaiGlossary = {
     "fi": "Kasviyhdisteiden perhe, jossa on useita fenolirenkaita; teessä se sisältää katekiinit ja teaflaviinit ja on supistavuuden, juoman värin ja hapettumisen värimuutoksen taustalla.",
     "sv": "En familj av växtföreningar med flera fenolringar; i te inkluderar den katekiner och teaflaviner och ligger bakom strävhet, brygdens färg och färgförändring vid oxidation.",
     "yue": "含多個酚羥基嘅植物成分總稱，茶中包括兒茶素、茶黃素等，係澀感、湯色及氧化變色嘅基礎。",
-    "si": "බහු ෆෙනෝල් වළලු ඇති ශාක සංයෝග පවුලකි; තේවල එයට කැටචින් හා තියාෆ්ලැවින් ඇතුළත් වන අතර කහට රසය, දියර වර්ණය හා ඔක්සිකරණයේදී වර්ණ වෙනසට පදනම් වේ."
+    "si": "බහු ෆෙනෝල් වළලු ඇති ශාක සංයෝග පවුලකි; තේවල එයට කැටචින් හා තියාෆ්ලැවින් ඇතුළත් වන අතර කහට රසය, දියර වර්ණය හා ඔක්සිකරණයේදී වර්ණ වෙනසට පදනම් වේ.",
+    "bn": "একাধিক ফেনল বলয়যুক্ত উদ্ভিদ যৌগের পরিবার; চায়ে এতে ক্যাটেচিন ও থিয়াফ্ল্যাভিন অন্তর্ভুক্ত, এবং কষায় ভাব, লিকারের রঙ ও জারণে রঙ বদলের ভিত্তি।"
    },
    "id": "polyphenol",
    "name": {
@@ -12501,7 +12852,8 @@ window.TEAFaiGlossary = {
     "fi": "Polyfenoli",
     "sv": "Polyfenol",
     "yue": "多酚",
-    "si": "පොලිෆෙනෝල්"
+    "si": "පොලිෆෙනෝල්",
+    "bn": "পলিফেনল"
    },
    "script": "Polyphenol"
   },
@@ -12538,7 +12890,8 @@ window.TEAFaiGlossary = {
     "fi": "Polyfenolien haara, joka osallistuu kukkien ja lehtien väriin sekä kitkeryyteen ja supistavuuteen; teekatekiinit ja kukkien antosyaanit ovat tyypillisiä esimerkkejä.",
     "sv": "En gren av polyfenoler som deltar i blom- och bladfärg samt beska och strävhet; tekatekiner och blommors antocyaniner är typiska exempel.",
     "yue": "多酚嘅一支，同花葉顏色及苦澀味有關，茶嘅兒茶素、花茶嘅花青素係其代表。",
-    "si": "මල් හා කොළ වර්ණයට සහ තිත්ත හා කහට රසයට සම්බන්ධ පොලිෆෙනෝල ශාඛාවකි; තේ කැටචින් හා මල් ඇන්තොසියානින් සාමාන්‍ය උදාහරණ වේ."
+    "si": "මල් හා කොළ වර්ණයට සහ තිත්ත හා කහට රසයට සම්බන්ධ පොලිෆෙනෝල ශාඛාවකි; තේ කැටචින් හා මල් ඇන්තොසියානින් සාමාන්‍ය උදාහරණ වේ.",
+    "bn": "ফুল ও পাতার রঙ এবং তিক্ততা ও কষায় ভাবে জড়িত পলিফেনলের শাখা; চায়ের ক্যাটেচিন ও ফুলের অ্যান্থোসায়ানিন সাধারণ উদাহরণ।"
    },
    "id": "flavonoid",
    "name": {
@@ -12572,7 +12925,8 @@ window.TEAFaiGlossary = {
     "fi": "Flavonoidi",
     "sv": "Flavonoid",
     "yue": "黃酮類",
-    "si": "ෆ්ලේවනොයිඩ්"
+    "si": "ෆ්ලේවනොයිඩ්",
+    "bn": "ফ্ল্যাভোনয়েড"
    },
    "script": "Flavonoid"
   },
@@ -12609,7 +12963,8 @@ window.TEAFaiGlossary = {
     "fi": "Vesiliukoinen pigmentti, joka antaa kukille ja hedelmille niiden punaiset ja violetit värit; se muuttuu punaiseksi hapossa ja siniseksi emäksessä, joten juoman väri muuttuu veden mukana.",
     "sv": "Ett vattenlösligt pigment som ger blommor och frukt deras röda och lila färger; det blir rött i syra och blått i alkali, så brygdens färg skiftar med vattnet.",
     "yue": "賦予花果紅紫色嘅水溶性色素，酸性呈紅、鹼性呈藍，茶湯顏色隨水質而變。",
-    "si": "මල් හා පලතුරුවලට රතු හා දම් වර්ණ ලබා දෙන ජලයේ දියවන වර්ණකයයි; අම්ලයේදී එය රතු වන අතර ක්ෂාරයේදී නිල් වන බැවින් දියර වර්ණය වතුර සමඟ වෙනස් වේ."
+    "si": "මල් හා පලතුරුවලට රතු හා දම් වර්ණ ලබා දෙන ජලයේ දියවන වර්ණකයයි; අම්ලයේදී එය රතු වන අතර ක්ෂාරයේදී නිල් වන බැවින් දියර වර්ණය වතුර සමඟ වෙනස් වේ.",
+    "bn": "ফুল ও ফলকে লাল ও বেগুনি রঙ দেওয়া পানিতে দ্রবণীয় রঞ্জক; অ্যাসিডে লাল ও ক্ষারে নীল হয়, তাই পানির সঙ্গে লিকারের রঙ বদলায়।"
    },
    "id": "anthocyanin",
    "name": {
@@ -12643,7 +12998,8 @@ window.TEAFaiGlossary = {
     "fi": "Antosyaani",
     "sv": "Antocyanin",
     "yue": "花青素",
-    "si": "ඇන්තොසියානින්"
+    "si": "ඇන්තොසියානින්",
+    "bn": "অ্যান্থোসায়ানিন"
    },
    "script": "Anthocyanin"
   },
@@ -12680,7 +13036,8 @@ window.TEAFaiGlossary = {
     "fi": "Vedessä vaahtoavat glykosidit, jotka liittyvät sellaisten lääkekasvien kuin sanqin ja jiaogulanin kitkeryyteen; jotkin ovat ärsyttäviä, joten määrällä on merkitystä.",
     "sv": "Glykosider som skummar i vatten, kopplade till beskan hos medicinalmaterial som sanqi och jiaogulan; vissa är irriterande, så mängden spelar roll.",
     "yue": "溶於水起泡嘅苷類成分，同三七、絞股藍等藥材嘅苦味有關，部分有刺激性，需控制用量。",
-    "si": "වතුරේ පෙණ නංවන ග්ලයිකොසයිඩ් වන අතර සාන්චි හා ජියාවෝගුලාන් වැනි ඖෂධීය ද්‍රව්‍යවල තිත්ත රසයට සම්බන්ධ වේ; සමහරක් උත්තේජක බැවින් ප්‍රමාණය වැදගත් වේ."
+    "si": "වතුරේ පෙණ නංවන ග්ලයිකොසයිඩ් වන අතර සාන්චි හා ජියාවෝගුලාන් වැනි ඖෂධීය ද්‍රව්‍යවල තිත්ත රසයට සම්බන්ධ වේ; සමහරක් උත්තේජක බැවින් ප්‍රමාණය වැදගත් වේ.",
+    "bn": "পানিতে ফেনা করা গ্লাইকোসাইড, সানছি ও জিয়াওগুলানের মতো ঔষধি উপাদানের তিক্ততার সঙ্গে যুক্ত; কিছু বিরক্তিকর, তাই পরিমাণ গুরুত্বপূর্ণ।"
    },
    "id": "saponin",
    "name": {
@@ -12714,7 +13071,8 @@ window.TEAFaiGlossary = {
     "fi": "Saponiini",
     "sv": "Saponin",
     "yue": "皁苷",
-    "si": "සැපෝනින්"
+    "si": "සැපෝනින්",
+    "bn": "স্যাপোনিন"
    },
    "script": "Saponin"
   },
@@ -12751,7 +13109,8 @@ window.TEAFaiGlossary = {
     "fi": "Typpeä sisältävät kasviyhdisteet ryhmänä; teekofeiini kuuluu tähän. Monet maistuvat kitkeriltä ja vaikuttavat voimakkaasti, joten pitoisuus on otettava huomioon.",
     "sv": "Kvävehaltiga växtföreningar som klass; tekoffein hör hit. Många smakar beskt och verkar starkt, så innehållet måste beaktas.",
     "yue": "含氮植物成分嘅總稱，茶嘅咖啡因即屬此類。多帶苦味且生理作用較強，需留意含量。",
-    "si": "සමස්තයක් ලෙස නයිට්‍රජන් අඩංගු ශාක සංයෝගය; තේ කැෆේන් මෙයට අයත් වේ. බොහෝ ඒවා තිත්ත රසැති අතර ශක්තිමත්ව ක්‍රියා කරන බැවින් අන්තර්ගතය සැලකිල්ලට ගත යුතුය."
+    "si": "සමස්තයක් ලෙස නයිට්‍රජන් අඩංගු ශාක සංයෝගය; තේ කැෆේන් මෙයට අයත් වේ. බොහෝ ඒවා තිත්ත රසැති අතර ශක්තිමත්ව ක්‍රියා කරන බැවින් අන්තර්ගතය සැලකිල්ලට ගත යුතුය.",
+    "bn": "শ্রেণি হিসেবে নাইট্রোজেনযুক্ত উদ্ভিদ যৌগ; চায়ের ক্যাফেইন এখানে পড়ে। অনেকের স্বাদ তিক্ত ও ক্রিয়া শক্তিশালী, তাই পরিমাণ বিবেচনা করতে হয়।"
    },
    "id": "alkaloid",
    "name": {
@@ -12785,7 +13144,8 @@ window.TEAFaiGlossary = {
     "fi": "Alkaloidi",
     "sv": "Alkaloid",
     "yue": "生物鹼",
-    "si": "ඇල්කලොයිඩ්"
+    "si": "ඇල්කලොයිඩ්",
+    "bn": "অ্যালকালয়েড"
    },
    "script": "Alkaloid"
   },
@@ -12822,7 +13182,8 @@ window.TEAFaiGlossary = {
     "fi": "Kasvin haihtuva aromaattinen seos, keskeinen kukka- ja yrttiteen aromille; se on herkkä lämmölle ja ilmalle, joten pitkä keittäminen ajaa tuoksun pois.",
     "sv": "Den flyktiga aromatiska blandningen från en växt, central för blom- och örtteets arom; den är känslig för värme och luft, så lång kokning driver bort doften.",
     "yue": "植物中揮發性香氣成分嘅混合物，係花茶、草本茶香氣嘅核心，怕熱怕空氣，久煮香氣散失。",
-    "si": "ශාකයකින් ලැබෙන වාෂ්පශීලී සුවඳ මිශ්‍රණය වන අතර මල් හා පැළෑටි තේ සුවඳට කේන්ද්‍රීය වේ; උණුසුමට හා වාතයට එය බිඳෙනසුලු බැවින් දිගු වේලාවක් තැම්බීමෙන් සුවඳ ඉවත යයි."
+    "si": "ශාකයකින් ලැබෙන වාෂ්පශීලී සුවඳ මිශ්‍රණය වන අතර මල් හා පැළෑටි තේ සුවඳට කේන්ද්‍රීය වේ; උණුසුමට හා වාතයට එය බිඳෙනසුලු බැවින් දිගු වේලාවක් තැම්බීමෙන් සුවඳ ඉවත යයි.",
+    "bn": "উদ্ভিদ থেকে উদ্বায়ী সুগন্ধি মিশ্রণ, ফুল ও ভেষজ চায়ের সুগন্ধের কেন্দ্র; তাপ ও বাতাসে ভঙ্গুর, তাই দীর্ঘ ফোটানো গন্ধ উড়িয়ে দেয়।"
    },
    "id": "essential-oil",
    "name": {
@@ -12856,7 +13217,8 @@ window.TEAFaiGlossary = {
     "fi": "Eteerinen öljy",
     "sv": "Eterisk olja",
     "yue": "精油",
-    "si": "අත්‍යවශ්‍ය තෙල්"
+    "si": "අත්‍යවශ්‍ය තෙල්",
+    "bn": "অপরিহার্য তেল"
    },
    "script": "Essential oil"
   },
@@ -12893,7 +13255,8 @@ window.TEAFaiGlossary = {
     "fi": "Kukkais- ja sitrusvivahteinen terpeenialkoholi, yksi oolongin sekä jasmiini- ja ruusukukkateiden keskeisistä aromiyhdisteistä.",
     "sv": "En terpenalkohol med blom- och citrustoner, en av de centrala aromföreningarna i oolong och i jasmin- och rosblomteer.",
     "yue": "帶花香同柑橘香嘅萜烯醇，係烏龍茶及茉莉、玫瑰等花茶香氣嘅主要成分之一。",
-    "si": "මල් හා පැඟිරි සටහන් ඇති ටර්පීන් ඇල්කොහොලයක් වන අතර ඌලොං සහ පිච්ච හා රෝස මල් තේවල ප්‍රධාන සුවඳ සංයෝගවලින් එකකි."
+    "si": "මල් හා පැඟිරි සටහන් ඇති ටර්පීන් ඇල්කොහොලයක් වන අතර ඌලොං සහ පිච්ච හා රෝස මල් තේවල ප්‍රධාන සුවඳ සංයෝගවලින් එකකි.",
+    "bn": "ফুল ও সাইট্রাস নোটসহ টারপিন অ্যালকোহল, উলং এবং জুঁই ও গোলাপ ফুলের চায়ে মূল সুগন্ধি যৌগগুলোর একটি।"
    },
    "id": "linalool",
    "name": {
@@ -12927,7 +13290,8 @@ window.TEAFaiGlossary = {
     "fi": "Linalooli",
     "sv": "Linalool",
     "yue": "芳樟醇",
-    "si": "ලිනලූල්"
+    "si": "ලිනලූල්",
+    "bn": "লিনালুল"
    },
    "script": "Linalool"
   },
@@ -12964,7 +13328,8 @@ window.TEAFaiGlossary = {
     "fi": "Ruusumainen terpeenialkoholi, joka muodostaa osan ruusukukkateen sekä joidenkin mustien ja oolong-teiden kukkaisaromista.",
     "sv": "En roslik terpenalkohol som utgör en del av blomaromen hos rosblomte och vissa svarta och oolong-teer.",
     "yue": "似玫瑰香嘅萜烯醇，係玫瑰花茶及部分紅茶、烏龍茶花香嘅基礎。",
-    "si": "රෝස මල් තේවල සහ සමහර කළු හා ඌලොං තේවල මල් සුවඳෙහි කොටසක් සාදන රෝස වැනි ටර්පීන් ඇල්කොහොලයකි."
+    "si": "රෝස මල් තේවල සහ සමහර කළු හා ඌලොං තේවල මල් සුවඳෙහි කොටසක් සාදන රෝස වැනි ටර්පීන් ඇල්කොහොලයකි.",
+    "bn": "গোলাপের মতো টারপিন অ্যালকোহল যা গোলাপ ফুলের চা এবং কিছু কালো ও উলং চায়ের ফুলের সুগন্ধের অংশ।"
    },
    "id": "geraniol",
    "name": {
@@ -12998,7 +13363,8 @@ window.TEAFaiGlossary = {
     "fi": "Geranioli",
     "sv": "Geraniol",
     "yue": "香葉醇",
-    "si": "ජෙරනියෝල්"
+    "si": "ජෙරනියෝල්",
+    "bn": "জেরানিওল"
    },
    "script": "Geraniol"
   },
@@ -13035,7 +13401,8 @@ window.TEAFaiGlossary = {
     "fi": "Sitruunantuoksuinen aldehydi, sitruunaruohon ja sitruunaperheen materiaalien keskeinen aromiyhdiste.",
     "sv": "En citronduftande aldehyd, den centrala aromföreningen i citrongräs och citronfamiljens material.",
     "yue": "帶檸檬香嘅醛類，係檸檬草及檸檬類材料香氣嘅核心成分。",
-    "si": "ලෙමන් සුවඳැති ඇල්ඩිහයිඩයක් වන අතර ලෙමන්ග්‍රාස් හා ලෙමන් පවුලේ ද්‍රව්‍යවල කේන්ද්‍රීය සුවඳ සංයෝගයයි."
+    "si": "ලෙමන් සුවඳැති ඇල්ඩිහයිඩයක් වන අතර ලෙමන්ග්‍රාස් හා ලෙමන් පවුලේ ද්‍රව්‍යවල කේන්ද්‍රීය සුවඳ සංයෝගයයි.",
+    "bn": "লেবুর গন্ধযুক্ত অ্যালডিহাইড, লেমনগ্রাস ও লেবু পরিবারের উপাদানের কেন্দ্রীয় সুগন্ধি যৌগ।"
    },
    "id": "citral",
    "name": {
@@ -13069,7 +13436,8 @@ window.TEAFaiGlossary = {
     "fi": "Sitraali",
     "sv": "Citral",
     "yue": "檸檬醛",
-    "si": "සිට්‍රල්"
+    "si": "සිට්‍රල්",
+    "bn": "সিট্রাল"
    },
    "script": "Citral"
   },
@@ -13106,7 +13474,8 @@ window.TEAFaiGlossary = {
     "fi": "Sitruskuoren aromin pääterpeeni, joka antaa chenpin, sitruunan ja yuzu-materiaalien raikkaan tuoksun.",
     "sv": "Huvudterpenen i citrusskalets arom, som ger den friska doften hos chenpi, citron och yuzu-material.",
     "yue": "柑橘皮香氣嘅主要萜烯，構成陳皮、檸檬、柚子等柑橘材料嘅清新香氣。",
-    "si": "පැඟිරි පොතු සුවඳෙහි ප්‍රධාන ටර්පීනය වන අතර චෙන්පි, ලෙමන් හා යූසු ද්‍රව්‍යවල නැවුම් සුවඳ ලබා දෙයි."
+    "si": "පැඟිරි පොතු සුවඳෙහි ප්‍රධාන ටර්පීනය වන අතර චෙන්පි, ලෙමන් හා යූසු ද්‍රව්‍යවල නැවුම් සුවඳ ලබා දෙයි.",
+    "bn": "সাইট্রাস খোসার সুগন্ধের প্রধান টারপিন, ছেনপি, লেবু ও ইউজু উপাদানের সতেজ গন্ধ দেয়।"
    },
    "id": "limonene",
    "name": {
@@ -13140,7 +13509,8 @@ window.TEAFaiGlossary = {
     "fi": "Limoneeni",
     "sv": "Limonen",
     "yue": "檸檬烯",
-    "si": "ලිමොනීන්"
+    "si": "ලිමොනීන්",
+    "bn": "লিমোনিন"
    },
    "script": "Limonene"
   },
@@ -13177,7 +13547,8 @@ window.TEAFaiGlossary = {
     "fi": "Kasvihapot, kuten sitruuna- ja omenahappo, ryhmänä, jotka antavat hedelmäteille niiden happamuuden ja raikkauden; liiallisina ne voivat ärsyttää vatsaa.",
     "sv": "Växtsyror som citronsyra och äppelsyra som klass, som ger fruktteer deras syrlighet och friskhet; i överskott kan de irritera magen.",
     "yue": "檸檬酸、蘋果酸等植物酸嘅總稱，構成水果茶嘅酸味同清爽感，過量可能刺激胃部。",
-    "si": "සමස්තයක් ලෙස සිට්‍රික් හා මැලික් අම්ල වැනි ශාක අම්ල වන අතර පලතුරු තේවලට ඇඹුල් රසය හා නැවුම් බව ලබා දෙයි; අධික වුවහොත් ආමාශය උත්තේජනය කළ හැක."
+    "si": "සමස්තයක් ලෙස සිට්‍රික් හා මැලික් අම්ල වැනි ශාක අම්ල වන අතර පලතුරු තේවලට ඇඹුල් රසය හා නැවුම් බව ලබා දෙයි; අධික වුවහොත් ආමාශය උත්තේජනය කළ හැක.",
+    "bn": "শ্রেণি হিসেবে সাইট্রিক ও ম্যালিক অ্যাসিডের মতো উদ্ভিদ অ্যাসিড, ফলের চায়ে টক ভাব ও সতেজতা দেয়; অতিরিক্ত হলে পেটে জ্বালা করতে পারে।"
    },
    "id": "organic-acid",
    "name": {
@@ -13211,7 +13582,8 @@ window.TEAFaiGlossary = {
     "fi": "Orgaaninen happo",
     "sv": "Organisk syra",
     "yue": "有機酸",
-    "si": "කාබනික අම්ලය"
+    "si": "කාබනික අම්ලය",
+    "bn": "জৈব অ্যাসিড"
    },
    "script": "Organic acid"
   },
@@ -13248,7 +13620,8 @@ window.TEAFaiGlossary = {
     "fi": "Hedelmän kuoressa ja ytimessä runsaana oleva liukoinen kuitu, joka lisää pehmeää runkoa orapihlaja- ja sitrushaudukkeisiin.",
     "sv": "En löslig fiber riklig i fruktskal och märg, som ger mjuk kropp åt hagtorns- och citrusinfusioner.",
     "yue": "果皮同果瓤中豐富嘅水溶性膳食纖維，為山楂、柑橘類茶湯增添柔和質感。",
-    "si": "පලතුරු පොතු හා මදයේ බහුල දියවන තන්තු වන අතර හොතෝර්න් හා පැඟිරි පෙරීම්වලට මෘදු ශරීරයක් එක් කරයි."
+    "si": "පලතුරු පොතු හා මදයේ බහුල දියවන තන්තු වන අතර හොතෝර්න් හා පැඟිරි පෙරීම්වලට මෘදු ශරීරයක් එක් කරයි.",
+    "bn": "ফলের খোসা ও মজ্জায় প্রচুর দ্রবণীয় আঁশ, হথর্ন ও সাইট্রাস ভেজানোতে নরম দেহ যোগ করে।"
    },
    "id": "pectin",
    "name": {
@@ -13282,7 +13655,8 @@ window.TEAFaiGlossary = {
     "fi": "Pektiini",
     "sv": "Pektin",
     "yue": "果膠",
-    "si": "පෙක්ටින්"
+    "si": "පෙක්ටින්",
+    "bn": "পেকটিন"
    },
    "script": "Pectin"
   },
@@ -13319,7 +13693,8 @@ window.TEAFaiGlossary = {
     "fi": "Proteiinia sitovat polyfenolit, jotka aiheuttavat supistavuutta; teessä ne ovat pääasiassa katekiineja, ja pitkä haudutus vahvistaa supistavuutta.",
     "sv": "Polyfenoler som binder protein och orsakar strävhet; i te är de huvudsakligen katekiner, och lång bryggning förstärker strävheten.",
     "yue": "同蛋白質結合產生澀感嘅多酚總稱，茶中以兒茶素類為主，久泡澀感增強。",
-    "si": "ප්‍රෝටීන් බැඳ කහට රසය ඇති කරන පොලිෆෙනෝලය; තේවල ඒවා ප්‍රධාන වශයෙන් කැටචින් වන අතර දිගු පොඟවීම කහට රසය ශක්තිමත් කරයි."
+    "si": "ප්‍රෝටීන් බැඳ කහට රසය ඇති කරන පොලිෆෙනෝලය; තේවල ඒවා ප්‍රධාන වශයෙන් කැටචින් වන අතර දිගු පොඟවීම කහට රසය ශක්තිමත් කරයි.",
+    "bn": "প্রোটিনের সঙ্গে বাঁধা ও কষায় ভাব ঘটানো পলিফেনল; চায়ে সেগুলো প্রধানত ক্যাটেচিন, এবং দীর্ঘ ভেজানো কষায় ভাব শক্তিশালী করে।"
    },
    "id": "tannin",
    "name": {
@@ -13353,7 +13728,8 @@ window.TEAFaiGlossary = {
     "fi": "Tanniini",
     "sv": "Tannin",
     "yue": "單寧",
-    "si": "ටැනින්"
+    "si": "ටැනින්",
+    "bn": "ট্যানিন"
    },
    "script": "Tannin"
   },
@@ -13390,7 +13766,8 @@ window.TEAFaiGlossary = {
     "fi": "Kahvissa ja kuusamassa runsas fenolihappo, joka vaikuttaa kitkeryyteen ja supistavuuteen; se on lämpöherkkä ja vähenee pitkässä keittämisessä.",
     "sv": "En fenolsyra riklig i kaffe och kaprifol, som bidrar till beska och strävhet; den är värmekänslig och minskar vid lång kokning.",
     "yue": "咖啡、金銀花等富含嘅酚酸，同苦澀味有關，怕熱，久煮會減少。",
-    "si": "කෝපි හා හනීසකල්හි බහුල ෆෙනෝලික් අම්ලයක් වන අතර තිත්ත හා කහට රසයට දායක වේ; එය උණුසුමට සංවේදී වන අතර දිගු තැම්බීමෙන් අඩු වේ."
+    "si": "කෝපි හා හනීසකල්හි බහුල ෆෙනෝලික් අම්ලයක් වන අතර තිත්ත හා කහට රසයට දායක වේ; එය උණුසුමට සංවේදී වන අතර දිගු තැම්බීමෙන් අඩු වේ.",
+    "bn": "কফি ও হানিসাকলে প্রচুর ফেনোলিক অ্যাসিড, তিক্ততা ও কষায় ভাবে অবদান রাখে; তাপ-সংবেদনশীল এবং দীর্ঘ ফোটানোতে কমে।"
    },
    "id": "chlorogenic-acid",
    "name": {
@@ -13424,7 +13801,8 @@ window.TEAFaiGlossary = {
     "fi": "Klorogeenihappo",
     "sv": "Klorogensyra",
     "yue": "綠原酸",
-    "si": "ක්ලෝරොජනික් අම්ලය"
+    "si": "ක්ලෝරොජනික් අම්ලය",
+    "bn": "ক্লোরোজেনিক অ্যাসিড"
    },
    "script": "Chlorogenic acid"
   },
@@ -13461,7 +13839,8 @@ window.TEAFaiGlossary = {
     "fi": "Yksittäisen pensaan lehdistä erikseen tehty tee. Kuten Fenghuang Dancongissa, jokaisella puulla on oma arominsa, joten lehdet käsitellään puu puulta ja luokitellaan tuoksutyypin mukaan.",
     "sv": "Te gjort separat av bladen från en enda buske. Som hos Fenghuang Dancong har varje träd sin egen arom, så bladen bearbetas träd för träd och klassas efter dofttyp.",
     "yue": "指採自單株茶樹、單獨製作嘅茶。如鳳凰單叢，每株香氣唔同，因而按株採製，並以香型區分。",
-    "si": "තනි පඳුරක කොළවලින් වෙනම සෑදූ තේය. ෆෙංහුවාං ඩාන්චොංහි මෙන් සෑම ගසකටම තමන්ගේම සුවඳක් ඇති බැවින් කොළ ගසින් ගසට සකසා සුවඳ වර්ගය අනුව වර්ග කෙරේ."
+    "si": "තනි පඳුරක කොළවලින් වෙනම සෑදූ තේය. ෆෙංහුවාං ඩාන්චොංහි මෙන් සෑම ගසකටම තමන්ගේම සුවඳක් ඇති බැවින් කොළ ගසින් ගසට සකසා සුවඳ වර්ගය අනුව වර්ග කෙරේ.",
+    "bn": "একটি ঝোপের পাতা থেকে আলাদাভাবে তৈরি চা। ফেংহুয়াং দানছংয়ের মতো প্রতিটি গাছের নিজস্ব সুগন্ধ আছে, তাই পাতা গাছ অনুযায়ী প্রক্রিয়াজাত ও সুগন্ধের ধরন অনুযায়ী শ্রেণিবদ্ধ করা হয়।"
    },
    "id": "dancong",
    "name": {
@@ -13495,7 +13874,8 @@ window.TEAFaiGlossary = {
     "fi": "Dancong (yksittäinen pensas)",
     "sv": "Dancong (enbuske)",
     "yue": "單叢",
-    "si": "ඩාන්චොං (තනි පඳුර)"
+    "si": "ඩාන්චොං (තනි පඳුර)",
+    "bn": "দানছং (একক ঝোপ)"
    },
    "script": "單叢"
   },
@@ -13532,7 +13912,8 @@ window.TEAFaiGlossary = {
     "fi": "Kiinan läntisille ja pohjoisille raja-alueille toimitettu tee. Suuri osa siitä oli tummaa teetä, joka puristettiin kovaksi säilytystä ja kuljetusta varten, ja siitä tuli päivittäinen juoma Tiibetissä, Mongoliassa ja lähialueilla.",
     "sv": "Te som levererades till Kinas västra och norra gränsregioner. Mycket av det var mörkt te pressat hårt för lagring och transport, och det blev en daglig dryck i Tibet, Mongoliet och närliggande områden.",
     "yue": "指供應中國西部同北部邊疆地區嘅茶。多為壓製緊實、便於儲存運輸嘅黑茶，變成西藏、蒙古等地日常飲品。",
-    "si": "චීනයේ බටහිර හා උතුරු දේශසීමා ප්‍රදේශවලට සපයනු ලැබූ තේය. ඉන් වැඩි කොටසක් ගබඩා කිරීම හා ප්‍රවාහනය සඳහා තදින් තද කළ අඳුරු තේ වූ අතර ටිබෙටය, මොංගෝලියාව හා ආසන්න ප්‍රදේශවල එදිනෙදා බීමක් බවට පත් විය."
+    "si": "චීනයේ බටහිර හා උතුරු දේශසීමා ප්‍රදේශවලට සපයනු ලැබූ තේය. ඉන් වැඩි කොටසක් ගබඩා කිරීම හා ප්‍රවාහනය සඳහා තදින් තද කළ අඳුරු තේ වූ අතර ටිබෙටය, මොංගෝලියාව හා ආසන්න ප්‍රදේශවල එදිනෙදා බීමක් බවට පත් විය.",
+    "bn": "চীনের পশ্চিম ও উত্তর সীমান্ত অঞ্চলে সরবরাহ করা চা। এর বেশিরভাগই সংরক্ষণ ও পরিবহনের জন্য শক্ত করে চাপ দেওয়া গাঢ় চা ছিল, তিব্বত, মঙ্গোলিয়া ও কাছাকাছি এলাকায় দৈনন্দিন পানীয় হয়ে ওঠে।"
    },
    "id": "biancha",
    "name": {
@@ -13566,7 +13947,8 @@ window.TEAFaiGlossary = {
     "fi": "Rajatee (biancha)",
     "sv": "Gränste (biancha)",
     "yue": "邊茶",
-    "si": "දේශසීමා තේ (බියාන්චා)"
+    "si": "දේශසීමා තේ (බියාන්චා)",
+    "bn": "সীমান্ত চা (বিয়ানছা)"
    },
    "script": "邊茶"
   },
@@ -13603,7 +13985,8 @@ window.TEAFaiGlossary = {
     "fi": "Puutarhan ympärillä olevan metsä- ja maaperäekologian huomioon ottaen kasvatettu tee. Yhtä sertifiointistandardia ei ole, joten todelliset käytännöt vaihtelevat tuottajittain.",
     "sv": "Te odlat med hänsyn till skogs- och markekologin runt trädgården. Det finns ingen enda certifieringsstandard, så de faktiska metoderna varierar mellan producenter.",
     "yue": "指注重茶園周邊森林同泥土生態而栽培嘅茶。並無統一認證標準，實際做法因生產者而異。",
-    "si": "වත්ත වටා ඇති වනාන්තරය හා පසෙහි පරිසරය කෙරෙහි අවධානය යොමු කර වැවූ තේය. තනි සහතික කිරීමේ ප්‍රමිතියක් නැති බැවින් සැබෑ පිළිවෙත් නිෂ්පාදකයා අනුව වෙනස් වේ."
+    "si": "වත්ත වටා ඇති වනාන්තරය හා පසෙහි පරිසරය කෙරෙහි අවධානය යොමු කර වැවූ තේය. තනි සහතික කිරීමේ ප්‍රමිතියක් නැති බැවින් සැබෑ පිළිවෙත් නිෂ්පාදකයා අනුව වෙනස් වේ.",
+    "bn": "বাগানের চারপাশের বন ও মাটির বাস্তুতন্ত্রের প্রতি মনোযোগ দিয়ে জন্মানো চা। একক প্রত্যয়ন মান নেই, তাই প্রকৃত অনুশীলন উৎপাদক অনুযায়ী ভিন্ন।"
    },
    "id": "ecological-tea",
    "name": {
@@ -13637,7 +14020,8 @@ window.TEAFaiGlossary = {
     "fi": "Ekologinen tee",
     "sv": "Te från ekologisk odling",
     "yue": "生態茶",
-    "si": "පාරිසරික තේ"
+    "si": "පාරිසරික තේ",
+    "bn": "পরিবেশগত চা"
    },
    "script": "生態茶"
   },
@@ -13674,7 +14058,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee, jonka keskeiset vaiheet, kuten pannupaahdaminen ja rullaus, tehdään käsin. Se ei ole luonnostaan parempaa tai huonompaa kuin koneella tehty tee; pienet erät ja taitava harkinta ovat sen tunnusmerkkejä.",
     "sv": "Te vars centrala steg, som pannrostning och rullning, görs för hand. Det är inte i sig bättre eller sämre än maskintillverkat te; små satser och skickligt omdöme är dess kännetecken.",
     "yue": "指殺青、揉捻等關鍵工序以手工完成嘅茶。同機製茶並無絕對優劣，特點係小批量同熟練嘅判斷。",
-    "si": "තාච්චියේ බැදීම හා රෝල් කිරීම වැනි ප්‍රධාන පියවර අතින් කරන තේය. එය යන්ත්‍රයෙන් සෑදූ තේට වඩා සහජයෙන්ම හොඳ හෝ නරක නොවන අතර කුඩා කාණ්ඩ හා දක්ෂ විනිශ්චය එහි ලකුණු වේ."
+    "si": "තාච්චියේ බැදීම හා රෝල් කිරීම වැනි ප්‍රධාන පියවර අතින් කරන තේය. එය යන්ත්‍රයෙන් සෑදූ තේට වඩා සහජයෙන්ම හොඳ හෝ නරක නොවන අතර කුඩා කාණ්ඩ හා දක්ෂ විනිශ්චය එහි ලකුණු වේ.",
+    "bn": "যে চায়ের কড়াইতে ভাজা ও রোলিংয়ের মতো মূল ধাপ হাতে করা হয়। এটি স্বভাবতই যন্ত্রে তৈরি চায়ের চেয়ে ভালো বা খারাপ নয়; ছোট ব্যাচ ও দক্ষ বিচার এর বৈশিষ্ট্য।"
    },
    "id": "handmade-tea",
    "name": {
@@ -13708,7 +14093,8 @@ window.TEAFaiGlossary = {
     "fi": "Käsityötee",
     "sv": "Hantverkste",
     "yue": "手工茶",
-    "si": "අතින් සෑදූ තේ"
+    "si": "අතින් සෑදූ තේ",
+    "bn": "হাতে তৈরি চা"
    },
    "script": "手工茶"
   },
@@ -13745,7 +14131,8 @@ window.TEAFaiGlossary = {
     "fi": "Suomumainen tuppi, joka käärii uuden silmun. Yunnanin suurilehtisessä teessä tupet itse kerätään ya bao -teen tekemiseksi, joka tunnistetaan nukkaisesta silmumaisesta muodosta.",
     "sv": "Det fjällika höljet som lindar en ny knopp. I Yunnans storbladiga te samlas själva höljena för att göra ya bao-te, igenkännbart på sin duniga knopplika form.",
     "yue": "指包裹新芽嘅鱗片狀外殼。雲南大葉種中都有收集芽苞製成嘅芽苞茶，可憑多毫嘅芽狀外形辨認。",
-    "si": "නව අංකුරයක් ඔතන කොරපොතු වැනි ආවරණයයි. යුන්නාන් විශාල කොළ තේවල ආවරණම එකතු කර යා බාඕ තේ සාදනු ලබන අතර එහි ලොම් සහිත අංකුර වැනි හැඩයෙන් එය හඳුනාගත හැක."
+    "si": "නව අංකුරයක් ඔතන කොරපොතු වැනි ආවරණයයි. යුන්නාන් විශාල කොළ තේවල ආවරණම එකතු කර යා බාඕ තේ සාදනු ලබන අතර එහි ලොම් සහිත අංකුර වැනි හැඩයෙන් එය හඳුනාගත හැක.",
+    "bn": "নতুন কুঁড়ি মোড়ানো আঁশের মতো খাপ। ইউনানের বড়-পাতার চায়ে খাপগুলোই সংগ্রহ করে ইয়া বাও চা তৈরি করা হয়, রোঁয়াযুক্ত কুঁড়ির মতো আকারে চেনা যায়।"
    },
    "id": "ya-bao",
    "name": {
@@ -13779,7 +14166,8 @@ window.TEAFaiGlossary = {
     "fi": "Silmun suomu (ya bao)",
     "sv": "Knoppfjäll (ya bao)",
     "yue": "芽苞",
-    "si": "අංකුර කොරපොත්ත (යා බාඕ)"
+    "si": "අංකුර කොරපොත්ත (යා බාඕ)",
+    "bn": "কুঁড়ির আঁশ (ইয়া বাও)"
    },
    "script": "芽苞"
   },
@@ -13816,7 +14204,8 @@ window.TEAFaiGlossary = {
     "fi": "Jiangsuun Yixingin zisha-mineraalisavesta tehty kivitavara. Sen hienojen huokosten sanotaan pitävän tee-aromia, ja sitä käytetään laajasti zisha-teekannuihin.",
     "sv": "Stengods gjort av zisha-minerallera från Yixing, Jiangsu. Dess fina porer sägs hålla tearom, och den används mycket till zisha-tekannor.",
     "yue": "指以江蘇宜興紫砂礦料製成嘅陶器。因有細微氣孔、據講能留住茶香，廣泛用作紫砂壺材料。",
-    "si": "ජියාංසූහි යීෂිංහි ජිෂා ඛනිජ මැටිවලින් සෑදූ ගල් භාණ්ඩය. එහි සියුම් සිදුරු තේ සුවඳ රඳවාගන්නා බව කියනු ලබන අතර ජිෂා තේ පෝච්චි සඳහා එය බහුලව භාවිත වේ."
+    "si": "ජියාංසූහි යීෂිංහි ජිෂා ඛනිජ මැටිවලින් සෑදූ ගල් භාණ්ඩය. එහි සියුම් සිදුරු තේ සුවඳ රඳවාගන්නා බව කියනු ලබන අතර ජිෂා තේ පෝච්චි සඳහා එය බහුලව භාවිත වේ.",
+    "bn": "জিয়াংসুর ইশিং থেকে জিশা খনিজ মাটি দিয়ে তৈরি পাথরের পাত্র। সূক্ষ্ম ছিদ্র চায়ের সুগন্ধ ধরে রাখে বলে বলা হয়, এবং জিশা চায়ের পাত্রে ব্যাপকভাবে ব্যবহৃত হয়।"
    },
    "id": "yixing-zisha",
    "name": {
@@ -13850,7 +14239,8 @@ window.TEAFaiGlossary = {
     "fi": "Yixing-zisha-savi",
     "sv": "Yixing zisha-lera",
     "yue": "宜興紫砂",
-    "si": "යීෂිං ජිෂා මැටි"
+    "si": "යීෂිං ජිෂා මැටි",
+    "bn": "ইশিং জিশা মাটি"
    },
    "script": "宜興紫砂"
   },
@@ -13887,7 +14277,8 @@ window.TEAFaiGlossary = {
     "fi": "Teekasvi, jossa on violetinsävyiset lehdet, tai niistä tehty tee. Antosyaanipitoisina lehdet ja juoma voivat näyttää violetin sävyn.",
     "sv": "En teplanta med lila-tonade blad, eller te gjort av dem. Rika på antocyaniner kan bladen och brygden visa en violett nyans.",
     "yue": "指葉片呈紫色嘅茶樹或以其製成嘅茶。富含花青素，葉片同茶湯可帶紫色。",
-    "si": "දම් පැහැති කොළ ඇති තේ ශාකයක් හෝ ඒවායින් සෑදූ තේය. ඇන්තොසියානින් බහුල බැවින් කොළ හා දියරය දම් පැහැයක් පෙන්විය හැක."
+    "si": "දම් පැහැති කොළ ඇති තේ ශාකයක් හෝ ඒවායින් සෑදූ තේය. ඇන්තොසියානින් බහුල බැවින් කොළ හා දියරය දම් පැහැයක් පෙන්විය හැක.",
+    "bn": "বেগুনি আভাযুক্ত পাতার চা গাছ, বা সেগুলো দিয়ে তৈরি চা। অ্যান্থোসায়ানিনে সমৃদ্ধ, পাতা ও লিকার বেগুনি আভা দেখাতে পারে।"
    },
    "id": "purple-tea",
    "name": {
@@ -13921,7 +14312,8 @@ window.TEAFaiGlossary = {
     "fi": "Violetti tee",
     "sv": "Lila te",
     "yue": "紫茶",
-    "si": "දම් තේ"
+    "si": "දම් තේ",
+    "bn": "বেগুনি চা"
    },
    "script": "紫茶"
   },
@@ -13958,7 +14350,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee, jonka makua säädetään lisäämällä lehtiin kukkia, hedelmiä tai mausteita. Se menee päällekkäin tuoksutettujen ja sekoitettujen teiden kanssa, joten ainesosaluettelon tarkistaminen on viisasta.",
     "sv": "Te vars smak justeras genom att tillsätta blommor, frukt eller smaksättningar till bladen. Det överlappar med doftsatta och blandade teer, så att kontrollera ingrediensförteckningen är klokt.",
     "yue": "指喺茶葉中加入花、果或香料以調整風味嘅茶。同花茶、拼配茶概念重疊，建議查睇配料標註。",
-    "si": "කොළවලට මල්, පලතුරු හෝ රසකාරක එක් කිරීමෙන් රසය සකස් කළ තේය. එය සුවඳ ගැන්වූ හා මිශ්‍ර කළ තේ සමඟ අතිච්ඡාදනය වන බැවින් අමුද්‍රව්‍ය ලේබලය පරීක්ෂා කිරීම නුවණැතිය."
+    "si": "කොළවලට මල්, පලතුරු හෝ රසකාරක එක් කිරීමෙන් රසය සකස් කළ තේය. එය සුවඳ ගැන්වූ හා මිශ්‍ර කළ තේ සමඟ අතිච්ඡාදනය වන බැවින් අමුද්‍රව්‍ය ලේබලය පරීක්ෂා කිරීම නුවණැතිය.",
+    "bn": "পাতায় ফুল, ফল বা স্বাদ যোগ করে স্বাদ সামঞ্জস্য করা চা। এটি সুগন্ধি ও মিশ্রিত চায়ের সঙ্গে মিলে যায়, তাই উপাদানের লেবেল যাচাই করা বুদ্ধিমানের কাজ।"
    },
    "id": "flavoured-tea",
    "name": {
@@ -13992,7 +14385,8 @@ window.TEAFaiGlossary = {
     "fi": "Maustettu tee",
     "sv": "Smaksatt te",
     "yue": "調味茶",
-    "si": "රස ගැන්වූ තේ"
+    "si": "රස ගැන්වූ තේ",
+    "bn": "স্বাদযুক্ত চা"
    },
    "script": "調味茶"
   },
@@ -14029,7 +14423,8 @@ window.TEAFaiGlossary = {
     "fi": "Näyttely, jossa esitellään ja käydään kauppaa teellä ja teeastioilla. Tuotantoalueet ja merkit kokoontuvat maistamisiin ja liiketapaamisiin, usein teekulttuuritapahtumien yhteydessä.",
     "sv": "En utställning som visar och handlar med te och teutensilier. Produktionsregioner och märken samlas för provsmakningar och affärssamtal, ofta tillsammans med tekulturevenemang.",
     "yue": "指展覽同交易茶葉同茶具嘅博覽會。產區同品牌匯聚，進行品鑑同洽談，都常伴有茶文化活動。",
-    "si": "තේ හා තේ භාණ්ඩ ප්‍රදර්ශනය කර වෙළඳාම් කරන ප්‍රදර්ශනයකි. නිෂ්පාදන ප්‍රදේශ හා සන්නාම රස බැලීම් හා ව්‍යාපාරික සාකච්ඡා සඳහා එක්රැස් වන අතර බොහෝ විට තේ සංස්කෘතික උත්සවද සමඟ පැවැත්වේ."
+    "si": "තේ හා තේ භාණ්ඩ ප්‍රදර්ශනය කර වෙළඳාම් කරන ප්‍රදර්ශනයකි. නිෂ්පාදන ප්‍රදේශ හා සන්නාම රස බැලීම් හා ව්‍යාපාරික සාකච්ඡා සඳහා එක්රැස් වන අතර බොහෝ විට තේ සංස්කෘතික උත්සවද සමඟ පැවැත්වේ.",
+    "bn": "চা ও চায়ের পাত্র প্রদর্শন ও বাণিজ্যের প্রদর্শনী। উৎপাদন অঞ্চল ও ব্র্যান্ড চাখা ও ব্যবসায়িক আলোচনার জন্য জড়ো হয়, প্রায়ই চা-সংস্কৃতি অনুষ্ঠানের পাশাপাশি।"
    },
    "id": "tea-expo",
    "name": {
@@ -14063,7 +14458,8 @@ window.TEAFaiGlossary = {
     "fi": "Teemessut",
     "sv": "Temässa",
     "yue": "茶博會",
-    "si": "තේ ප්‍රදර්ශනය"
+    "si": "තේ ප්‍රදර්ශනය",
+    "bn": "চা প্রদর্শনী"
    },
    "script": "茶博會"
   },
@@ -14100,7 +14496,8 @@ window.TEAFaiGlossary = {
     "fi": "Pohjalehti ennen kukilla tuoksuttamista. Jasmiiniteelle ja vastaaville valitaan pohjaksi vihreä tee, joka imee tuoksua hyvin, ja se kerrostetaan kukilla tuoksun siirtämiseksi.",
     "sv": "Basbladet före doftsättning med blommor. För jasminté och liknande väljs ett grönt te som absorberar doft väl som bas och varvas med blommor för att överföra doften.",
     "yue": "指窨花之前嘅茶坯。如茉莉花茶會選用吸香性好嘅綠茶作坯，同鮮花層疊以吸附香氣。",
-    "si": "මල්වලින් සුවඳ ගන්වන්නට පෙර පාදක කොළය. පිච්ච තේ හා සමාන තේ සඳහා සුවඳ හොඳින් උරාගන්නා හරිත තේයක් පාදකය ලෙස තෝරා සුවඳ මාරු කිරීමට මල් සමඟ තට්ටු කර තබනු ලැබේ."
+    "si": "මල්වලින් සුවඳ ගන්වන්නට පෙර පාදක කොළය. පිච්ච තේ හා සමාන තේ සඳහා සුවඳ හොඳින් උරාගන්නා හරිත තේයක් පාදකය ලෙස තෝරා සුවඳ මාරු කිරීමට මල් සමඟ තට්ටු කර තබනු ලැබේ.",
+    "bn": "ফুল দিয়ে সুগন্ধি করার আগে ভিত্তি পাতা। জুঁই চা ও অনুরূপের জন্য সুগন্ধ ভালোভাবে শোষণ করা সবুজ চা ভিত্তি হিসেবে বেছে ফুলের স্তরে রেখে গন্ধ স্থানান্তর করা হয়।"
    },
    "id": "huacha-pei",
    "name": {
@@ -14134,7 +14531,8 @@ window.TEAFaiGlossary = {
     "fi": "Tuoksuttamisen pohjatee (huacha pei)",
     "sv": "Doftsättningsbaste (huacha pei)",
     "yue": "花茶坯",
-    "si": "සුවඳ ගැන්වීමේ පාදක තේ (හුවාචා පෙයි)"
+    "si": "සුවඳ ගැන්වීමේ පාදක තේ (හුවාචා පෙයි)",
+    "bn": "সুগন্ধি করার ভিত্তি চা (হুয়াছা পেই)"
    },
    "script": "花茶坯"
   },
@@ -14171,7 +14569,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee, joka tehdään pitämällä lehtiä typpi-ilmakehässä ilman happea niiden gamma-aminovoihappo- (GABA) pitoisuuden nostamiseksi. Menetelmän tiedetään kehitetyn Taiwanissa.",
     "sv": "Te gjort genom att hålla blad i kväveatmosfär utan syre för att höja deras halt av gamma-aminosmörsyra (GABA). Metoden är känd för att ha utvecklats i Taiwan.",
     "yue": "指喺充氮隔氧環境中放置鮮葉、提高γ-氨基丁酸（GABA）含量嘅茶。據知該製法源於台灣。",
-    "si": "ගාමා-ඇමිනොබියුටිරික් අම්ලය හෙවත් ගාබා අන්තර්ගතය වැඩි කිරීමට ඔක්සිජන් නොමැතිව නයිට්‍රජන් වායුගෝලයක කොළ තබාගැනීමෙන් සෑදූ තේය. මෙම ක්‍රමය තායිවානයේ වර්ධනය වූ බව ප්‍රසිද්ධය."
+    "si": "ගාමා-ඇමිනොබියුටිරික් අම්ලය හෙවත් ගාබා අන්තර්ගතය වැඩි කිරීමට ඔක්සිජන් නොමැතිව නයිට්‍රජන් වායුගෝලයක කොළ තබාගැනීමෙන් සෑදූ තේය. මෙම ක්‍රමය තායිවානයේ වර්ධනය වූ බව ප්‍රසිද්ධය.",
+    "bn": "গামা-অ্যামিনোবিউটারিক অ্যাসিড (গাবা) পরিমাণ বাড়াতে অক্সিজেন ছাড়া নাইট্রোজেন বায়ুমণ্ডলে পাতা রেখে তৈরি চা। পদ্ধতিটি তাইওয়ানে বিকশিত বলে জানা যায়।"
    },
    "id": "gaba-tea",
    "name": {
@@ -14205,7 +14604,8 @@ window.TEAFaiGlossary = {
     "fi": "GABA-tee",
     "sv": "GABA-te",
     "yue": "GABA茶",
-    "si": "ගාබා තේ"
+    "si": "ගාබා තේ",
+    "bn": "গাবা চা"
    },
    "script": "GABA茶"
   },
@@ -14242,7 +14642,8 @@ window.TEAFaiGlossary = {
     "fi": "Valtion omistamassa metsässä kasvavien puiden tee. Termiä käytetään Yunnanin Pu'er-alueilla, joilla pääsyä ja poimintaa usein rajoitetaan.",
     "sv": "Te från träd som växer inne i statligt ägd skog. Termen används i Yunnans Pu'er-regioner, där tillträde och plockning ofta är begränsade.",
     "yue": "指採自國有林內茶樹嘅茶。多用於雲南普洱茶產區，入山同採摘常受限制。",
-    "si": "රාජ්‍ය සතු වනාන්තරය තුළ වැවෙන ගස්වලින් ලැබෙන තේය. මෙම යෙදුම යුන්නාන් පූඅර් ප්‍රදේශවල භාවිත වන අතර එහි ප්‍රවේශය හා කැඩීම බොහෝ විට සීමා කෙරේ."
+    "si": "රාජ්‍ය සතු වනාන්තරය තුළ වැවෙන ගස්වලින් ලැබෙන තේය. මෙම යෙදුම යුන්නාන් පූඅර් ප්‍රදේශවල භාවිත වන අතර එහි ප්‍රවේශය හා කැඩීම බොහෝ විට සීමා කෙරේ.",
+    "bn": "রাষ্ট্রীয় মালিকানাধীন বনের ভেতরে জন্মানো গাছের চা। পরিভাষাটি ইউনানের পু'এর অঞ্চলে ব্যবহৃত হয়, যেখানে প্রবেশ ও তোলা প্রায়ই সীমাবদ্ধ।"
    },
    "id": "state-forest-tea",
    "name": {
@@ -14276,7 +14677,8 @@ window.TEAFaiGlossary = {
     "fi": "Valtiometsän tee",
     "sv": "Statsskogste",
     "yue": "國有林",
-    "si": "රාජ්‍ය වනාන්තර තේ"
+    "si": "රාජ්‍ය වනාන්තර තේ",
+    "bn": "রাষ্ট্রীয় বনের চা"
    },
    "script": "國有林"
   },
@@ -14313,7 +14715,8 @@ window.TEAFaiGlossary = {
     "fi": "Musta tee, jonka loppukuivaus tehdään auringossa kuuman ilman sijaan. Yleinen Yunnanissa, sen sanotaan säilyttävän pehmeämmän aromin.",
     "sv": "Svart te vars sluttorkning görs i solen i stället för med varm luft. Vanligt i Yunnan sägs det bevara en mjukare arom.",
     "yue": "指紅茶製作後以日曬完成最後乾燥嘅茶。雲南常見，據講香氣較熱風乾燥更柔和。",
-    "si": "උණුසුම් වාතයෙන් නොව අව්වේ අවසන් වියළීම කරන කළු තේය. යුන්නාන්හි බහුල එය මෘදු සුවඳක් රැකගන්නා බව කියනු ලැබේ."
+    "si": "උණුසුම් වාතයෙන් නොව අව්වේ අවසන් වියළීම කරන කළු තේය. යුන්නාන්හි බහුල එය මෘදු සුවඳක් රැකගන්නා බව කියනු ලැබේ.",
+    "bn": "যে কালো চায়ের চূড়ান্ত শুকানো গরম বাতাসের বদলে রোদে করা হয়। ইউনানে সাধারণ, নরম সুগন্ধ ধরে রাখে বলে বলা হয়।"
    },
    "id": "shai-hong",
    "name": {
@@ -14347,7 +14750,8 @@ window.TEAFaiGlossary = {
     "fi": "Auringossa kuivattu musta tee (shai hong)",
     "sv": "Soltorkat svart te (shai hong)",
     "yue": "曬紅",
-    "si": "අව්වේ වියළූ කළු තේ (ෂායි හොං)"
+    "si": "අව්වේ වියළූ කළු තේ (ෂායි හොං)",
+    "bn": "রোদে শুকানো কালো চা (শাই হং)"
    },
    "script": "曬紅"
   },
@@ -14384,7 +14788,8 @@ window.TEAFaiGlossary = {
     "fi": "Bambutuubiin pakattu tai siinä paahdettu tee. Yunnanin etnisten ryhmien keskuudessa periytynyt, siinä on lempeä bambun tuoksu.",
     "sv": "Te packat eller rostat inne i ett bamburör. Nedärvt bland etniska grupper i Yunnan bär det en mild bambudoft.",
     "yue": "指將茶葉填入竹筒壓製或烘烤製成嘅茶。流傳於雲南少數民族地區，帶有淡淡竹香。",
-    "si": "උණ බම්බු නළයක් තුළ ඇසුරුම් කළ හෝ බැදූ තේය. යුන්නාන්හි ජනවාර්ගික කණ්ඩායම් අතර පැවත එන එය මෘදු උණ බම්බු සුවඳක් දරයි."
+    "si": "උණ බම්බු නළයක් තුළ ඇසුරුම් කළ හෝ බැදූ තේය. යුන්නාන්හි ජනවාර්ගික කණ්ඩායම් අතර පැවත එන එය මෘදු උණ බම්බු සුවඳක් දරයි.",
+    "bn": "বাঁশের নলের ভেতরে ভরা বা ভাজা চা। ইউনানের জাতিগত গোষ্ঠীর মধ্যে প্রচলিত, হালকা বাঁশের সুগন্ধ বহন করে।"
    },
    "id": "bamboo-tube-tea",
    "name": {
@@ -14418,7 +14823,8 @@ window.TEAFaiGlossary = {
     "fi": "Bambutuubitee",
     "sv": "Bamburörste",
     "yue": "竹筒茶",
-    "si": "උණ බම්බු නළ තේ"
+    "si": "උණ බම්බු නළ තේ",
+    "bn": "বাঁশের নলের চা"
    },
    "script": "竹筒茶"
   },
@@ -14455,7 +14861,8 @@ window.TEAFaiGlossary = {
     "fi": "Nimi vihreille teille, jotka tehdään nukkaisista silmuista, joilla on huippumainen muoto. Huangshan Maofeng on tunnetuin, ja useat alueet käyttävät samaa nimeä.",
     "sv": "Ett namn för gröna teer gjorda av duniga knoppar med toppform. Huangshan Maofeng är mest känt, och flera regioner använder samma namn.",
     "yue": "指以多毫嫩芽製成、形如峰尖嘅綠茶之名。黃山毛峰最具代表性，多地都有同名茶。",
-    "si": "ලොම් සහිත අංකුරවලින් සෑදූ කඳු මුදුන් හැඩැති හරිත තේ සඳහා නමකි. හුවාංෂාන් මාවෝෆෙං වඩාත් ප්‍රසිද්ධ අතර ප්‍රදේශ කිහිපයක් එකම නම භාවිත කරයි."
+    "si": "ලොම් සහිත අංකුරවලින් සෑදූ කඳු මුදුන් හැඩැති හරිත තේ සඳහා නමකි. හුවාංෂාන් මාවෝෆෙං වඩාත් ප්‍රසිද්ධ අතර ප්‍රදේශ කිහිපයක් එකම නම භාවිත කරයි.",
+    "bn": "শিখর আকারের রোঁয়াযুক্ত কুঁড়ি দিয়ে তৈরি সবুজ চায়ের নাম। হুয়াংশান মাওফেং সবচেয়ে পরিচিত, এবং কয়েকটি অঞ্চল একই নাম ব্যবহার করে।"
    },
    "id": "maofeng",
    "name": {
@@ -14489,7 +14896,8 @@ window.TEAFaiGlossary = {
     "fi": "Maofeng (nukkainen huippu)",
     "sv": "Maofeng (dunig topp)",
     "yue": "毛峰",
-    "si": "මාවෝෆෙං (ලොම් සහිත කඳු මුදුන)"
+    "si": "මාවෝෆෙං (ලොම් සහිත කඳු මුදුන)",
+    "bn": "মাওফেং (রোঁয়াযুক্ত শিখর)"
    },
    "script": "毛峰"
   },
@@ -14526,7 +14934,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuivattu, ikääntynyt mandariinin kuori; Guangdongin Chachi-mandariineista tehty Xinhui-chenpi on tunnetuin. Pidempi ikäännyttäminen pehmentää aromia, ja Guang-chenpi määritellään vähintään kolmen vuoden ikäännyttämisellä.",
     "sv": "Torkat, lagrat mandarinskal; Xinhui chenpi från Guangdongs Chachi-mandariner är mest känt. Längre lagring mjukar upp aromen, och Guang chenpi definieras av minst tre års lagring.",
     "yue": "曬乾陳化嘅橘皮，以廣東新會茶枝柑皮製成嘅新會陳皮最具代表性。陳化越久香氣越柔和，廣陳皮以陳化三年以上為標準。",
-    "si": "වියළූ, වයස්ගත වූ ටැංජරීන් පොත්තය; ගුවාංඩොං චාචි මැන්ඩරින්වලින් ලැබෙන ෂින්හුයි චෙන්පි වඩාත් ප්‍රසිද්ධය. දිගු වයස්ගත කිරීම සුවඳ මෘදු කරන අතර ගුවාං චෙන්පි අවම වශයෙන් වසර තුනක වයස්ගත කිරීමෙන් නිර්වචනය වේ."
+    "si": "වියළූ, වයස්ගත වූ ටැංජරීන් පොත්තය; ගුවාංඩොං චාචි මැන්ඩරින්වලින් ලැබෙන ෂින්හුයි චෙන්පි වඩාත් ප්‍රසිද්ධය. දිගු වයස්ගත කිරීම සුවඳ මෘදු කරන අතර ගුවාං චෙන්පි අවම වශයෙන් වසර තුනක වයස්ගත කිරීමෙන් නිර්වචනය වේ.",
+    "bn": "শুকনো, বার্ধক্যপ্রাপ্ত ট্যাঞ্জারিনের খোসা; গুয়াংদং ছাছি ম্যান্ডারিন থেকে শিনহুই ছেনপি সবচেয়ে পরিচিত। দীর্ঘ বার্ধক্য সুগন্ধ নরম করে, এবং গুয়াং ছেনপি কমপক্ষে তিন বছরের বার্ধক্য দ্বারা সংজ্ঞায়িত।"
    },
    "id": "chenpi",
    "name": {
@@ -14560,7 +14969,8 @@ window.TEAFaiGlossary = {
     "fi": "Chenpi (ikääntynyt mandariinin kuori)",
     "sv": "Chenpi (lagrat mandarinskal)",
     "yue": "陳皮",
-    "si": "චෙන්පි (වයස්ගත වූ ටැංජරීන් පොත්ත)"
+    "si": "චෙන්පි (වයස්ගත වූ ටැංජරීන් පොත්ත)",
+    "bn": "ছেনপি (বার্ধক্যপ্রাপ্ত ট্যাঞ্জারিনের খোসা)"
    },
    "script": "陳皮"
   },
@@ -14597,7 +15007,8 @@ window.TEAFaiGlossary = {
     "fi": "Japaninkuusaman kuivatut kukkanuput; valkoiset kukat muuttuvat keltaisiksi, mistä nimi kulta- ja hopeakukka. Klorogeenihappopitoisuus toimii laadun merkkinä.",
     "sv": "Torkade blomknoppar av japansk kaprifol; de vita blommorna blir gula, därav guld- och silverblomma. Klorogensyrahalten tjänar som kvalitetsmarkör.",
     "yue": "忍冬嘅花蕾乾品，初開白色後轉黃色，故名金銀花。綠原酸含量係其品質指標。",
-    "si": "ජපන් හනීසකල්හි වියළූ මල් අංකුරය; සුදු මල් කහ පැහැයට හැරෙන බැවින් රන්-රිදී මල යන නම ලැබේ. ක්ලෝරොජනික් අම්ල අන්තර්ගතය ගුණාත්මක සලකුණක් ලෙස සේවය කරයි."
+    "si": "ජපන් හනීසකල්හි වියළූ මල් අංකුරය; සුදු මල් කහ පැහැයට හැරෙන බැවින් රන්-රිදී මල යන නම ලැබේ. ක්ලෝරොජනික් අම්ල අන්තර්ගතය ගුණාත්මක සලකුණක් ලෙස සේවය කරයි.",
+    "bn": "জাপানি হানিসাকলের শুকনো ফুলের কুঁড়ি; সাদা ফুল হলুদ হয়, তাই ‘সোনা-রুপার ফুল’। ক্লোরোজেনিক অ্যাসিডের পরিমাণ মানের চিহ্ন হিসেবে কাজ করে।"
    },
    "id": "jinyinhua",
    "name": {
@@ -14631,7 +15042,8 @@ window.TEAFaiGlossary = {
     "fi": "Jinyinhua (kuusaman kukka)",
     "sv": "Jinyinhua (kaprifolblomma)",
     "yue": "金銀花",
-    "si": "ජින්යින්හුවා (හනීසකල් මල)"
+    "si": "ජින්යින්හුවා (හනීසකල් මල)",
+    "bn": "জিনইনহুয়া (হানিসাকল ফুল)"
    },
    "script": "金銀花"
   },
@@ -14668,7 +15080,8 @@ window.TEAFaiGlossary = {
     "fi": "Yhteisnimi voimakkaasti kitkerille lehdille, jotka rullataan naulamuotoihin. Hainanin suurilehtinen kuding (orjanlaakerikasvien heimo) ja Sichuanin pienilehtinen kuding (oliivikasvien heimo) ovat eri lajeja, joten materiaalin tarkistaminen on tärkeää.",
     "sv": "Ett samlingsnamn för intensivt beska blad rullade till spikformer. Hainans storbladiga kuding (järneksfamiljen) och Sichuans småbladiga kuding (olivfamiljen) är olika arter, så att kontrollera materialet spelar roll.",
     "yue": "味極苦嘅葉片捲成釘狀之茶嘅統稱。海南大葉苦丁（冬青科）同四川小葉苦丁（木樨科）種屬唔同，確認原料好重要。",
-    "si": "ඇණ හැඩවලට රෝල් කළ දැඩි තිත්ත කොළ සඳහා සාමූහික නමකි. හයිනාන් විශාල කොළ කූඩිං (හොලි පවුල) හා සිචුවාන් කුඩා කොළ කූඩිං (ඔලිව් පවුල) වෙනස් විශේෂ වන බැවින් ද්‍රව්‍යය පරීක්ෂා කිරීම වැදගත් වේ."
+    "si": "ඇණ හැඩවලට රෝල් කළ දැඩි තිත්ත කොළ සඳහා සාමූහික නමකි. හයිනාන් විශාල කොළ කූඩිං (හොලි පවුල) හා සිචුවාන් කුඩා කොළ කූඩිං (ඔලිව් පවුල) වෙනස් විශේෂ වන බැවින් ද්‍රව්‍යය පරීක්ෂා කිරීම වැදගත් වේ.",
+    "bn": "পেরেক আকারে গড়ানো অত্যন্ত তিক্ত পাতার সমষ্টিগত নাম। হাইনান বড়-পাতার কুদিং (হলি পরিবার) ও সিচুয়ান ছোট-পাতার কুদিং (জলপাই পরিবার) ভিন্ন প্রজাতি, তাই উপাদান যাচাই গুরুত্বপূর্ণ।"
    },
    "id": "kuding",
    "name": {
@@ -14702,7 +15115,8 @@ window.TEAFaiGlossary = {
     "fi": "Kuding (kitkerä naulatee)",
     "sv": "Kuding (beskt spikte)",
     "yue": "苦丁",
-    "si": "කූඩිං (තිත්ත ඇණ තේ)"
+    "si": "කූඩිං (තිත්ත ඇණ තේ)",
+    "bn": "কুদিং (তিক্ত পেরেক চা)"
    },
    "script": "苦丁"
   },
@@ -14739,7 +15153,8 @@ window.TEAFaiGlossary = {
     "fi": "Apocynum venetum -kasvin lehdistä tehty tee, jota kasvatetaan kuivassa Luoteis-Kiinassa, kuten Xinjiangissa. Flavonoidipitoinen, mutta sydän- tai verenpainelääkkeitä käyttävien tulisi olla varovaisia.",
     "sv": "Te gjort av bladen från Apocynum venetum, odlad i torra nordvästra Kina som Xinjiang. Rik på flavonoider, men de som tar hjärt- eller blodtrycksmedicin bör vara försiktiga.",
     "yue": "以夾竹桃科羅布麻葉製成嘅茶，產於新疆等乾燥嘅西北地區。富含黃酮類，服用心臟、血壓藥物者需留意。",
-    "si": "ෂින්ජියාං වැනි වියළි වයඹ චීනයේ වැවෙන ඇපොසයිනම් වෙනෙටම් ශාකයේ කොළවලින් සෑදූ තේය. ෆ්ලේවනොයිඩ් බහුල වුවත් හෘද හෝ රුධිර පීඩන ඖෂධ ගන්නා අය සැලකිලිමත් විය යුතුය."
+    "si": "ෂින්ජියාං වැනි වියළි වයඹ චීනයේ වැවෙන ඇපොසයිනම් වෙනෙටම් ශාකයේ කොළවලින් සෑදූ තේය. ෆ්ලේවනොයිඩ් බහුල වුවත් හෘද හෝ රුධිර පීඩන ඖෂධ ගන්නා අය සැලකිලිමත් විය යුතුය.",
+    "bn": "শিনজিয়াংয়ের মতো শুষ্ক উত্তর-পশ্চিম চীনে জন্মানো অ্যাপোসাইনাম ভেনেটামের পাতা দিয়ে তৈরি চা। ফ্ল্যাভোনয়েডে সমৃদ্ধ, কিন্তু হৃদরোগ বা রক্তচাপের ওষুধ গ্রহণকারীদের সতর্ক থাকা উচিত।"
    },
    "id": "luobuma",
    "name": {
@@ -14773,7 +15188,8 @@ window.TEAFaiGlossary = {
     "fi": "Luobuma (koiranhamppulehti)",
     "sv": "Luobuma (hundbaneblad)",
     "yue": "羅布麻",
-    "si": "ලුවෝබුමා (බල්ලා විෂ කොළය)"
+    "si": "ලුවෝබුමා (බල්ලා විෂ කොළය)",
+    "bn": "লুওবুমা (ডগবেইন পাতা)"
    },
    "script": "羅布麻"
   },
@@ -14810,7 +15226,8 @@ window.TEAFaiGlossary = {
     "fi": "Yhdiste, joka on suolattujen kirsikankukkien ja -lehtien makean tuoksun taustalla. Pieninä määrinä aromina nautittu; liiallinen määrä voi rasittaa maksaa, joten pikkelöityjä kukkia ja lehtiä käytetään säästeliäästi.",
     "sv": "Föreningen bakom den söta doften hos inlagda körsbärsblommor och blad. Njutet i små mängder som arom; överskott kan belasta levern, så inläggningar används sparsamt.",
     "yue": "構成櫻花、櫻葉醃製品甜香嘅成分。少量可賞其香，過量可能增加肝臟負擔，故醃製品用量宜少。",
-    "si": "අච්චාරු දමන ලද චෙරි මල් හා කොළවල පැණි රසැති සුවඳ පිටුපස ඇති සංයෝගයයි. කුඩා ප්‍රමාණවලින් සුවඳ ලෙස විඳිනු ලබන අතර අධික වීම අක්මාවට බරක් විය හැකි බැවින් අච්චාරු අරපිරිමැස්මෙන් භාවිත කෙරේ."
+    "si": "අච්චාරු දමන ලද චෙරි මල් හා කොළවල පැණි රසැති සුවඳ පිටුපස ඇති සංයෝගයයි. කුඩා ප්‍රමාණවලින් සුවඳ ලෙස විඳිනු ලබන අතර අධික වීම අක්මාවට බරක් විය හැකි බැවින් අච්චාරු අරපිරිමැස්මෙන් භාවිත කෙරේ.",
+    "bn": "আচার করা চেরি ফুল ও পাতার মিষ্টি গন্ধের পেছনের যৌগ। সুগন্ধ হিসেবে অল্প পরিমাণে উপভোগ করা হয়; অতিরিক্ত যকৃতের ওপর চাপ দিতে পারে, তাই আচার অল্প ব্যবহার করা হয়।"
    },
    "id": "coumarin",
    "name": {
@@ -14844,7 +15261,8 @@ window.TEAFaiGlossary = {
     "fi": "Kumariini",
     "sv": "Kumarin",
     "yue": "香豆素",
-    "si": "කූමරින්"
+    "si": "කූමරින්",
+    "bn": "কুমারিন"
    },
    "script": "香豆素"
   },
@@ -14881,7 +15299,8 @@ window.TEAFaiGlossary = {
     "fi": "Sitrusytimessä runsas flavonoidi, joka muodostaa chenpin ja kuivatun sitruunan lempeän kitkeryyden ja rungon taustan.",
     "sv": "En flavonoid riklig i citrusmärg, som bildar bakgrunden till den milda beskan och kroppen i chenpi och torkad citron.",
     "yue": "柑橘皮白瓤中豐富嘅黃酮類，係陳皮同乾檸檬微苦味道同質感嘅背景。",
-    "si": "පැඟිරි මදයේ බහුල ෆ්ලේවනොයිඩයක් වන අතර චෙන්පි හා වියළූ ලෙමන්හි මෘදු තිත්ත රසය හා ශරීරයෙහි පසුබිම සාදයි."
+    "si": "පැඟිරි මදයේ බහුල ෆ්ලේවනොයිඩයක් වන අතර චෙන්පි හා වියළූ ලෙමන්හි මෘදු තිත්ත රසය හා ශරීරයෙහි පසුබිම සාදයි.",
+    "bn": "সাইট্রাসের মজ্জায় প্রচুর ফ্ল্যাভোনয়েড, ছেনপি ও শুকনো লেবুতে হালকা তিক্ততা ও দেহের পটভূমি তৈরি করে।"
    },
    "id": "hesperidin",
    "name": {
@@ -14915,7 +15334,8 @@ window.TEAFaiGlossary = {
     "fi": "Hesperidiini",
     "sv": "Hesperidin",
     "yue": "橙皮苷",
-    "si": "හෙස්පෙරිඩින්"
+    "si": "හෙස්පෙරිඩින්",
+    "bn": "হেসপেরিডিন"
    },
    "script": "橙皮苷"
   },
@@ -14952,7 +15372,8 @@ window.TEAFaiGlossary = {
     "fi": "Tattarissa, kuusamassa ja luobumassa esiintyvä flavonoidiglykosidi, joka vaikuttaa lievään kitkeryyteen ja väriin.",
     "sv": "En flavonoidglykosid som finns i bovete, kaprifol och luobuma och bidrar till mild beska och färg.",
     "yue": "蕎麥、金銀花、羅布麻等所含嘅黃酮苷，係淡淡苦味同色澤嘅背景。",
-    "si": "බක්වීට්, හනීසකල් හා ලුවෝබුමාහි දක්නට ලැබෙන ෆ්ලේවනොයිඩ් ග්ලයිකොසයිඩයක් වන අතර මෘදු තිත්ත රසයට හා වර්ණයට දායක වේ."
+    "si": "බක්වීට්, හනීසකල් හා ලුවෝබුමාහි දක්නට ලැබෙන ෆ්ලේවනොයිඩ් ග්ලයිකොසයිඩයක් වන අතර මෘදු තිත්ත රසයට හා වර්ණයට දායක වේ.",
+    "bn": "বাকহুইট, হানিসাকল ও লুওবুমায় পাওয়া ফ্ল্যাভোনয়েড গ্লাইকোসাইড, হালকা তিক্ততা ও রঙে অবদান রাখে।"
    },
    "id": "rutin",
    "name": {
@@ -14986,7 +15407,8 @@ window.TEAFaiGlossary = {
     "fi": "Rutiini",
     "sv": "Rutin",
     "yue": "蘆丁",
-    "si": "රූටින්"
+    "si": "රූටින්",
+    "bn": "রুটিন"
    },
    "script": "蘆丁"
   },
@@ -15023,7 +15445,8 @@ window.TEAFaiGlossary = {
     "fi": "Rypäleissä ja tamarindissa runsas orgaaninen happo, joka muodostaa tamarindin kirpeyden ytimen; sokerit pyöristävät happamuuden.",
     "sv": "En organisk syra riklig i druvor och tamarind, som bildar kärnan i tamarindens syrlighet; socker rundar av syran.",
     "yue": "葡萄同羅望子中豐富嘅有機酸，構成羅望子酸味嘅核心，同糖共同使酸味圓潤。",
-    "si": "මිදි හා සියඹලාහි බහුල කාබනික අම්ලයක් වන අතර සියඹලාහි ඇඹුල් රසයේ හරය සාදයි; සීනි ඇඹුල් බව වටකුරු කරයි."
+    "si": "මිදි හා සියඹලාහි බහුල කාබනික අම්ලයක් වන අතර සියඹලාහි ඇඹුල් රසයේ හරය සාදයි; සීනි ඇඹුල් බව වටකුරු කරයි.",
+    "bn": "আঙুর ও তেঁতুলে প্রচুর জৈব অ্যাসিড, তেঁতুলের টক ভাবের মূল তৈরি করে; চিনি টক ভাব গোল করে।"
    },
    "id": "tartaric-acid",
    "name": {
@@ -15057,7 +15480,8 @@ window.TEAFaiGlossary = {
     "fi": "Viinihappo",
     "sv": "Vinsyra",
     "yue": "酒石酸",
-    "si": "ටාටරික් අම්ලය"
+    "si": "ටාටරික් අම්ලය",
+    "bn": "টারটারিক অ্যাসিড"
    },
    "script": "酒石酸"
   },
@@ -15094,7 +15518,8 @@ window.TEAFaiGlossary = {
     "fi": "Kukonharjan ja punajuuren punainen pigmentti, antosyaaneista eroava pigmenttijärjestelmä. Lämmölle ja valolle herkkänä se haalistuu pitkässä haudutuksessa.",
     "sv": "Det röda pigmentet hos tuppkam och rödbeta, ett pigmentsystem skilt från antocyaniner. Känsligt för värme och ljus bleknar det vid lång bryggning.",
     "yue": "雞冠花、甜菜等嘅紅色色素，同花青素係唔同嘅色素體系。對熱同光敏感，久泡易褪色。",
-    "si": "කොක්ස්කොම්බ් හා බීට්වල රතු වර්ණකය වන අතර ඇන්තොසියානින්වලින් වෙනස් වර්ණක ක්‍රමයකි. උණුසුමට හා ආලෝකයට සංවේදී එය දිගු පොඟවීමෙන් මැකී යයි."
+    "si": "කොක්ස්කොම්බ් හා බීට්වල රතු වර්ණකය වන අතර ඇන්තොසියානින්වලින් වෙනස් වර්ණක ක්‍රමයකි. උණුසුමට හා ආලෝකයට සංවේදී එය දිගු පොඟවීමෙන් මැකී යයි.",
+    "bn": "মোরগঝুঁটি ও বিটের লাল রঞ্জক, অ্যান্থোসায়ানিন থেকে ভিন্ন রঞ্জক ব্যবস্থা। তাপ ও আলোতে সংবেদনশীল, দীর্ঘ ভেজানোতে ম্লান হয়।"
    },
    "id": "betalain",
    "name": {
@@ -15128,7 +15553,8 @@ window.TEAFaiGlossary = {
     "fi": "Betalaani",
     "sv": "Betalain",
     "yue": "甜菜色素",
-    "si": "බීටලේන්"
+    "si": "බීටලේන්",
+    "bn": "বেটালাইন"
    },
    "script": "甜菜色素"
   },
@@ -15165,7 +15591,8 @@ window.TEAFaiGlossary = {
     "fi": "Aromiyhdiste, joka on orvokin puuterisen kukkaistuoksun taustalla ja muodostuu karotenoidien hajoamisessa.",
     "sv": "Aromföreningen bakom luktviolens pudriga blomdoft, bildad genom karotenoidnedbrytning.",
     "yue": "構成香堇菜粉質花香嘅香氣成分，由類胡蘿蔔素分解產生。",
-    "si": "කැරොටිනොයිඩ් බිඳවැටීමෙන් සෑදෙන පැණි රසැති වයලට් මලෙහි කුඩු වැනි මල් සුවඳ පිටුපස ඇති සුවඳ සංයෝගයයි."
+    "si": "කැරොටිනොයිඩ් බිඳවැටීමෙන් සෑදෙන පැණි රසැති වයලට් මලෙහි කුඩු වැනි මල් සුවඳ පිටුපස ඇති සුවඳ සංයෝගයයි.",
+    "bn": "মিষ্টি ভায়োলেটের পাউডারি ফুলের গন্ধের পেছনের সুগন্ধি যৌগ, ক্যারোটিনয়েড ভাঙনে তৈরি।"
    },
    "id": "ionone",
    "name": {
@@ -15199,7 +15626,8 @@ window.TEAFaiGlossary = {
     "fi": "Iononi",
     "sv": "Jonon",
     "yue": "紫羅蘭酮",
-    "si": "අයනෝන්"
+    "si": "අයනෝන්",
+    "bn": "আয়োনোন"
    },
    "script": "紫羅蘭酮"
   },
@@ -15236,7 +15664,8 @@ window.TEAFaiGlossary = {
     "fi": "Tee, jonka entsyymit pysäytetään niin, että hapettuminen tuskin etenee. Höyrytettynä tai pannupaahdettuna se antaa kirkkaan vihreän juoman ja raikkaan, kasvismaisen aromin.",
     "sv": "Te vars enzymer stoppas genom avdödning så att oxidationen knappt går vidare. Ångat eller pannrostat ger det en klar grön brygd och en frisk, vegetabilisk arom.",
     "yue": "透過殺青使酵素失活、幾乎阻止氧化嘅茶。以蒸氣蒸或以鍋炒製成，湯色清綠，香氣清新。",
-    "si": "හරිතය නැවැත්වීමෙන් එන්සයිම නතර කර ඔක්සිකරණය යන්තම් සිදුවන තේය. වාෂ්පයෙන් තැම්බූ හෝ තාච්චියේ බැදූ එය පැහැදිලි හරිත දියරයක් හා නැවුම් එළවළු වැනි සුවඳක් ලබා දෙයි."
+    "si": "හරිතය නැවැත්වීමෙන් එන්සයිම නතර කර ඔක්සිකරණය යන්තම් සිදුවන තේය. වාෂ්පයෙන් තැම්බූ හෝ තාච්චියේ බැදූ එය පැහැදිලි හරිත දියරයක් හා නැවුම් එළවළු වැනි සුවඳක් ලබා දෙයි.",
+    "bn": "যে চায়ের এনজাইম কিল-গ্রিন দ্বারা থামানো হয় যাতে জারণ প্রায় এগোয় না। ভাপে সেদ্ধ বা কড়াইতে ভাজা, স্বচ্ছ সবুজ লিকার ও সতেজ, উদ্ভিজ্জ সুগন্ধ দেয়।"
    },
    "id": "green-tea",
    "name": {
@@ -15270,7 +15699,8 @@ window.TEAFaiGlossary = {
     "fi": "Vihreä tee",
     "sv": "Grönt te",
     "yue": "綠茶",
-    "si": "හරිත තේ"
+    "si": "හරිත තේ",
+    "bn": "সবুজ চা"
    },
    "script": "綠茶"
   },
@@ -15307,7 +15737,8 @@ window.TEAFaiGlossary = {
     "fi": "Mahdollisimman vähän käsitelty tee, pääasiassa nuudutettu ja kuivattu. Nukkaiset silmut ja lehdet kuivataan sellaisinaan, mikä antaa pehmeän, herkän maun, jota voidaan myös ikäännyttää.",
     "sv": "Te bearbetat så lite som möjligt, huvudsakligen vissnat och torkat. Duniga knoppar och blad torkas som de är, vilket ger en mjuk, delikat smak som också kan lagras.",
     "yue": "以萎凋同乾燥為主、加工最少嘅茶。帶毫嘅芽葉直接乾燥，味道柔和清淡，都可長期陳放。",
-    "si": "ප්‍රධාන වශයෙන් මැලවීමට තබා වියළීමෙන් හැකි තරම් අඩුවෙන් සැකසූ තේය. ලොම් සහිත අංකුර හා කොළ ඇති ආකාරයෙන්ම වියළනු ලබන අතර වයස්ගත කළ හැකි මෘදු, සියුම් රසයක් ලබා දෙයි."
+    "si": "ප්‍රධාන වශයෙන් මැලවීමට තබා වියළීමෙන් හැකි තරම් අඩුවෙන් සැකසූ තේය. ලොම් සහිත අංකුර හා කොළ ඇති ආකාරයෙන්ම වියළනු ලබන අතර වයස්ගත කළ හැකි මෘදු, සියුම් රසයක් ලබා දෙයි.",
+    "bn": "যতটা সম্ভব কম প্রক্রিয়াজাত চা, প্রধানত উইদার ও শুকানো। রোঁয়াযুক্ত কুঁড়ি ও পাতা যেমন আছে তেমন শুকানো হয়, নরম, সূক্ষ্ম স্বাদ দেয় যা বার্ধক্যপ্রাপ্তও হতে পারে।"
    },
    "id": "white-tea",
    "name": {
@@ -15341,7 +15772,8 @@ window.TEAFaiGlossary = {
     "fi": "Valkoinen tee",
     "sv": "Vitt te",
     "yue": "白茶",
-    "si": "සුදු තේ"
+    "si": "සුදු තේ",
+    "bn": "সাদা চা"
    },
    "script": "白茶"
   },
@@ -15378,7 +15810,8 @@ window.TEAFaiGlossary = {
     "fi": "Paljon vihreän teen tapaan tehty tee, mutta lisätyllä menhuang-vaiheella. Lämpimänä ja kosteana käärittyinä lehdet kellastuvat ruohoisten vivahteiden pehmentyessä lempeäksi makeudeksi.",
     "sv": "Te gjort mycket som grönt te men med ett tillagt menhuang-steg. Lindade varma och fuktiga gulnar bladen när gräsiga toner mjuknar till mild sötma.",
     "yue": "製法同綠茶相近，但多咗悶黃一步。喺溫濕狀態下包裹，茶葉變黃，青氣減弱，甜味更柔和。",
-    "si": "හරිත තේ මෙන්ම බොහෝ දුරට සෑදූ නමුත් මෙන්හුවාං පියවරක් එක් කළ තේය. උණුසුම් හා තෙත් ලෙස ඔතා තැබූ විට කොළ කහ වන අතර තණකොළ සටහන් සන්සුන් පැණි රසයක් බවට මෘදු වේ."
+    "si": "හරිත තේ මෙන්ම බොහෝ දුරට සෑදූ නමුත් මෙන්හුවාං පියවරක් එක් කළ තේය. උණුසුම් හා තෙත් ලෙස ඔතා තැබූ විට කොළ කහ වන අතර තණකොළ සටහන් සන්සුන් පැණි රසයක් බවට මෘදු වේ.",
+    "bn": "সবুজ চায়ের মতোই তৈরি কিন্তু অতিরিক্ত মেনহুয়াং ধাপসহ চা। গরম ও আর্দ্র মুড়িয়ে পাতা হলুদ হয় যখন ঘাসের নোট মোলায়েম মিষ্টত্বে নরম হয়।"
    },
    "id": "yellow-tea",
    "name": {
@@ -15412,7 +15845,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltainen tee",
     "sv": "Gult te",
     "yue": "黃茶",
-    "si": "කහ තේ"
+    "si": "කහ තේ",
+    "bn": "হলুদ চা"
    },
    "script": "黃茶"
   },
@@ -15449,7 +15883,8 @@ window.TEAFaiGlossary = {
     "fi": "Osittain hapettunut tee, jota kutsutaan myös qingchaksi. Lehtien reunojen ruhjeuttaminen ja hapettumisen pysäyttäminen antavat vaihteluvälin kirkkaasta kukkaisaromista syviin paahdettuihin vivahteisiin.",
     "sv": "Delvis oxiderat te, också kallat qingcha. Att krossa bladkanterna och sedan stoppa oxidationen ger ett spann från klar blomarom till djupa rostade toner.",
     "yue": "部分氧化嘅青茶。透過做青使葉緣氧化，再以殺青停止，香氣可從清花香到濃焙火香，跨度好大。",
-    "si": "අර්ධ වශයෙන් ඔක්සිකරණය වූ තේ වන අතර චිංචා ලෙසද හැඳින්වේ. කොළ දාර තලා පසුව ඔක්සිකරණය නැවැත්වීමෙන් පැහැදිලි මල් සුවඳේ සිට ගැඹුරු බැදුණු සටහන් දක්වා පරාසයක් ලැබේ."
+    "si": "අර්ධ වශයෙන් ඔක්සිකරණය වූ තේ වන අතර චිංචා ලෙසද හැඳින්වේ. කොළ දාර තලා පසුව ඔක්සිකරණය නැවැත්වීමෙන් පැහැදිලි මල් සුවඳේ සිට ගැඹුරු බැදුණු සටහන් දක්වා පරාසයක් ලැබේ.",
+    "bn": "আংশিক জারিত চা, ছিংছাও বলা হয়। পাতার কিনারা থেঁতলিয়ে তারপর জারণ থামালে স্বচ্ছ ফুলের সুগন্ধ থেকে গভীর ভাজা নোট পর্যন্ত পরিসর পাওয়া যায়।"
    },
    "id": "oolong-tea",
    "name": {
@@ -15483,7 +15918,8 @@ window.TEAFaiGlossary = {
     "fi": "Oolong-tee",
     "sv": "Oolong-te",
     "yue": "烏龍茶",
-    "si": "ඌලොං තේ"
+    "si": "ඌලොං තේ",
+    "bn": "উলং চা"
    },
    "script": "烏龍茶"
   },
@@ -15520,7 +15956,8 @@ window.TEAFaiGlossary = {
     "fi": "Lehtien täysin hapettamalla tehty tee. Juoma muuttuu punaiseksi, mistä kiinalainen nimi hongcha, kun taas englanti nimeää sen mustaksi teeksi kuivan lehden mukaan.",
     "sv": "Te gjort genom att oxidera bladen fullt. Brygden blir röd, därav det kinesiska namnet hongcha, medan engelskan kallar det svart te efter det torra bladet.",
     "yue": "使茶葉充分氧化嘅茶。氧化後湯色變紅，故中文稱紅茶；英語則按乾茶顏色稱 black tea。",
-    "si": "කොළ සම්පූර්ණයෙන් ඔක්සිකරණය කිරීමෙන් සෑදූ තේය. දියරය රතු පැහැයට හැරෙන බැවින් චීන නම හොංචා වන අතර ඉංග්‍රීසි භාෂාව වියළි කොළය අනුව එය කළු තේ ලෙස නම් කරයි."
+    "si": "කොළ සම්පූර්ණයෙන් ඔක්සිකරණය කිරීමෙන් සෑදූ තේය. දියරය රතු පැහැයට හැරෙන බැවින් චීන නම හොංචා වන අතර ඉංග්‍රීසි භාෂාව වියළි කොළය අනුව එය කළු තේ ලෙස නම් කරයි.",
+    "bn": "পাতা পুরোপুরি জারিত করে তৈরি চা। লিকার লাল হয়, তাই চীনা নাম হংছা, আর ইংরেজিতে শুকনো পাতার নামে ব্ল্যাক টি বলা হয়।"
    },
    "id": "black-tea",
    "name": {
@@ -15554,7 +15991,8 @@ window.TEAFaiGlossary = {
     "fi": "Musta tee",
     "sv": "Svart te",
     "yue": "紅茶",
-    "si": "කළු තේ"
+    "si": "කළු තේ",
+    "bn": "কালো চা"
    },
    "script": "紅茶"
   },
@@ -15591,7 +16029,8 @@ window.TEAFaiGlossary = {
     "fi": "Mikrobien muovaama jälkikäynyt tee. Menetelmät, kuten wodui, antavat tumman juoman ja syvän maun; kypsä pu-erh ja Anhuan tumma tee kuuluvat tähän.",
     "sv": "Efterjäst te format av mikrober. Processer som wodui ger en mörk brygd och djup smak; mogen pu-erh och Anhua mörkt te hör hit.",
     "yue": "經微生物參與嘅後發酵茶。渥堆等工藝形成深色湯色同醇厚味道，普洱熟茶、安化黑茶等屬此類。",
-    "si": "ක්ෂුද්‍ර ජීවීන් විසින් හැඩගැන්වූ පශ්චාත් පැසවූ තේය. වෝඩුයි වැනි ක්‍රියාවලි අඳුරු දියරයක් හා ගැඹුරු රසයක් ලබා දෙන අතර ඉදුණු පූ-අර් හා ආන්හුවා අඳුරු තේ මෙයට අයත් වේ."
+    "si": "ක්ෂුද්‍ර ජීවීන් විසින් හැඩගැන්වූ පශ්චාත් පැසවූ තේය. වෝඩුයි වැනි ක්‍රියාවලි අඳුරු දියරයක් හා ගැඹුරු රසයක් ලබා දෙන අතර ඉදුණු පූ-අර් හා ආන්හුවා අඳුරු තේ මෙයට අයත් වේ.",
+    "bn": "অণুজীব দ্বারা গঠিত পোস্ট-ফারমেন্টেড চা। ওদুইয়ের মতো প্রক্রিয়া গাঢ় লিকার ও গভীর স্বাদ দেয়; পাকা পু-এর ও আনহুয়া গাঢ় চা এখানে পড়ে।"
    },
    "id": "dark-tea",
    "name": {
@@ -15625,7 +16064,8 @@ window.TEAFaiGlossary = {
     "fi": "Tumma tee",
     "sv": "Mörkt te",
     "yue": "黑茶",
-    "si": "අඳුරු තේ"
+    "si": "අඳුරු තේ",
+    "bn": "গাঢ় চা"
    },
    "script": "黑茶"
   },
@@ -15662,7 +16102,8 @@ window.TEAFaiGlossary = {
     "fi": "Hienoksi jauheeksi jauhettu vihreä tee. Koska koko lehti nautitaan suspensiona, se vatkataan matchan tapaan tai käytetään ruoka-aineena.",
     "sv": "Grönt te malt till ett fint pulver. Eftersom hela bladet konsumeras i suspension vispas det som matcha eller används som livsmedelsingrediens.",
     "yue": "將綠茶細磨成粉嘅形態。因整葉隨水飲，可像抹茶一樣點茶，都可作食品原料。",
-    "si": "සියුම් කුඩු බවට ඇඹරූ හරිත තේය. සම්පූර්ණ කොළය අත්හිටුවීමකින් අනුභව කරන බැවින් එය මච්චා මෙන් ගසා පෙණ නංවනු ලැබේ හෝ ආහාර අමුද්‍රව්‍යයක් ලෙස භාවිත වේ."
+    "si": "සියුම් කුඩු බවට ඇඹරූ හරිත තේය. සම්පූර්ණ කොළය අත්හිටුවීමකින් අනුභව කරන බැවින් එය මච්චා මෙන් ගසා පෙණ නංවනු ලැබේ හෝ ආහාර අමුද්‍රව්‍යයක් ලෙස භාවිත වේ.",
+    "bn": "সূক্ষ্ম গুঁড়োয় পেষণ করা সবুজ চা। আস্ত পাতা ভাসমান অবস্থায় খাওয়া হয় বলে মাচার মতো ফেটানো হয় বা খাদ্য উপাদান হিসেবে ব্যবহৃত হয়।"
    },
    "id": "green-tea-powder",
    "name": {
@@ -15696,7 +16137,8 @@ window.TEAFaiGlossary = {
     "fi": "Vihreän teen jauhe",
     "sv": "Grönt te-pulver",
     "yue": "綠茶粉",
-    "si": "හරිත තේ කුඩු"
+    "si": "හරිත තේ කුඩු",
+    "bn": "সবুজ চায়ের গুঁড়ো"
    },
    "script": "綠茶粉"
   },
@@ -15733,7 +16175,8 @@ window.TEAFaiGlossary = {
     "fi": "Vihreän teen tekeminen muotoilemalla lehdet neuloiksi, kierteiksi tai litteiksi lavoiksi. Muoto voi kertoa alkuperästä ja laadusta, ja avautuva lehti on osa nautintoa.",
     "sv": "Att göra grönt te genom att forma bladen till nålar, spiraler eller platta blad. Formen kan signalera ursprung och kvalitet, och det utslagna bladet är en del av njutningen.",
     "yue": "將綠茶做成針形、螺形、扁形等形狀嘅製法。外形可顯示產地同品質，沖泡時葉片展開都係觀賞嘅一部分。",
-    "si": "කොළ ඉඳිකටු, සර්පිලාකාර හෝ පැතලි තල බවට හැඩගැන්වීමෙන් හරිත තේ සෑදීමයි. හැඩය සම්භවය හා ගුණාත්මක බව සංඥා කළ හැකි අතර විවෘත වන කොළය සතුටෙහි කොටසකි."
+    "si": "කොළ ඉඳිකටු, සර්පිලාකාර හෝ පැතලි තල බවට හැඩගැන්වීමෙන් හරිත තේ සෑදීමයි. හැඩය සම්භවය හා ගුණාත්මක බව සංඥා කළ හැකි අතර විවෘත වන කොළය සතුටෙහි කොටසකි.",
+    "bn": "পাতাকে সুচ, সর্পিল বা চ্যাপ্টা ফলকে আকার দিয়ে সবুজ চা তৈরি করা। আকার উৎস ও মানের ইঙ্গিত দিতে পারে, এবং খুলে যাওয়া পাতা আনন্দের অংশ।"
    },
    "id": "shaped-green-tea",
    "name": {
@@ -15767,7 +16210,8 @@ window.TEAFaiGlossary = {
     "fi": "Muotoiltu vihreä tee",
     "sv": "Format grönt te",
     "yue": "綠茶造型",
-    "si": "හැඩගැන්වූ හරිත තේ"
+    "si": "හැඩගැන්වූ හරිත තේ",
+    "bn": "আকারযুক্ত সবুজ চা"
    },
    "script": "綠茶造型"
   },
@@ -15804,7 +16248,8 @@ window.TEAFaiGlossary = {
     "fi": "Ampelopsisin, viiniköynnöskasvien heimoon kuuluvan köynnöksen, nuorista lehdistä ja varsista tehty juoma, ei teekasvista. Se on flavonoidipitoinen, joka näkyy valkoisena jauheena, eikä siinä ole kofeiinia.",
     "sv": "En dryck gjord av unga blad och stjälkar från Ampelopsis, en ranka i vinfamiljen, inte teplanta. Den är rik på flavonoider som framträder som vitt pulver och har inget koffein.",
     "yue": "用葡萄科藤本植物顯齒蛇葡萄嘅嫩葉同莖製成嘅飲品，並唔係茶樹葉。表面白色粉狀黃酮類較多，唔含咖啡因。",
-    "si": "තේ ශාකය නොව මිදි පවුලේ වැලක් වන ඇම්පෙලොප්සිස්හි තරුණ කොළ හා කඳන්වලින් සෑදූ බීමකි. සුදු කුඩු ලෙස දිස්වන ෆ්ලේවනොයිඩ්වලින් එය පොහොසත් වන අතර කැෆේන් නැත."
+    "si": "තේ ශාකය නොව මිදි පවුලේ වැලක් වන ඇම්පෙලොප්සිස්හි තරුණ කොළ හා කඳන්වලින් සෑදූ බීමකි. සුදු කුඩු ලෙස දිස්වන ෆ්ලේවනොයිඩ්වලින් එය පොහොසත් වන අතර කැෆේන් නැත.",
+    "bn": "চা গাছ নয়, আঙুর পরিবারের লতা অ্যাম্পেলোপসিসের তরুণ পাতা ও ডাঁটা দিয়ে তৈরি পানীয়। সাদা গুঁড়ো হিসেবে দেখা দেওয়া ফ্ল্যাভোনয়েডে সমৃদ্ধ এবং ক্যাফেইন নেই।"
    },
    "id": "vine-tea",
    "name": {
@@ -15838,7 +16283,8 @@ window.TEAFaiGlossary = {
     "fi": "Köynnöstee",
     "sv": "Rankte",
     "yue": "藤茶",
-    "si": "වැල් තේ"
+    "si": "වැල් තේ",
+    "bn": "লতা চা"
    },
    "script": "藤茶"
   },
@@ -15875,7 +16321,8 @@ window.TEAFaiGlossary = {
     "fi": "Ruusukasvien heimoon kuuluvan Rubus-kasvin nuorista lehdistä tehty juoma. Luonnollisesti makeat yhdisteet saavat sen maistumaan makealta ilman sokeria, eikä se sisällä kofeiinia.",
     "sv": "En dryck gjord av unga blad från en Rubus-planta i rosfamiljen. Naturligt söta föreningar får den att smaka sött utan socker, och den innehåller inget koffein.",
     "yue": "用薔薇科懸鉤子屬植物嫩葉製成嘅飲品。天然甜味成分較多，唔加糖都甜，唔含咖啡因。",
-    "si": "රෝස පවුලේ රූබස් ශාකයක තරුණ කොළවලින් සෑදූ බීමකි. ස්වාභාවික පැණි රසැති සංයෝග නිසා සීනි නොමැතිව පැණි රස දැනෙන අතර එහි කැෆේන් අඩංගු නොවේ."
+    "si": "රෝස පවුලේ රූබස් ශාකයක තරුණ කොළවලින් සෑදූ බීමකි. ස්වාභාවික පැණි රසැති සංයෝග නිසා සීනි නොමැතිව පැණි රස දැනෙන අතර එහි කැෆේන් අඩංගු නොවේ.",
+    "bn": "গোলাপ পরিবারের রুবাস গাছের তরুণ পাতা দিয়ে তৈরি পানীয়। প্রাকৃতিক মিষ্টি যৌগ চিনি ছাড়া মিষ্টি স্বাদ দেয়, এবং ক্যাফেইন নেই।"
    },
    "id": "sweet-tea-rubus",
    "name": {
@@ -15909,7 +16356,8 @@ window.TEAFaiGlossary = {
     "fi": "Makea tee (Rubus)",
     "sv": "Sött te (Rubus)",
     "yue": "莓茶",
-    "si": "පැණි රසැති තේ (රූබස්)"
+    "si": "පැණි රසැති තේ (රූබස්)",
+    "bn": "মিষ্টি চা (রুবাস)"
    },
    "script": "莓茶"
   },
@@ -15946,7 +16394,8 @@ window.TEAFaiGlossary = {
     "fi": "Seleenipitoisessa maaperässä kasvatettu tee, jotta lehdet keräävät seleeniä. Hubein Enshi on tunnettu alkuperä, ja pitoisuudet vaihtelevat maaperän ja kasvuolosuhteiden mukaan.",
     "sv": "Te odlat i selenrik jord så att bladen ackumulerar selen. Enshi i Hubei är ett känt ursprung, och nivåerna varierar med jord och odlingsförhållanden.",
     "yue": "指生長喺富硒泥土中、葉片積累硒嘅茶。湖北恩施等係知名產地，含量隨泥土同栽培條件而異。",
-    "si": "කොළ සෙලේනියම් එකතු කරන සේ සෙලේනියම් බහුල පසෙහි වැවූ තේය. හුබෙයිහි එන්ෂි ප්‍රසිද්ධ සම්භවයක් වන අතර මට්ටම් පස හා වර්ධන තත්ත්වයන් අනුව වෙනස් වේ."
+    "si": "කොළ සෙලේනියම් එකතු කරන සේ සෙලේනියම් බහුල පසෙහි වැවූ තේය. හුබෙයිහි එන්ෂි ප්‍රසිද්ධ සම්භවයක් වන අතර මට්ටම් පස හා වර්ධන තත්ත්වයන් අනුව වෙනස් වේ.",
+    "bn": "সেলেনিয়াম-সমৃদ্ধ মাটিতে জন্মানো চা যাতে পাতা সেলেনিয়াম জমায়। হুবেইয়ের এনশি পরিচিত উৎস, এবং মাত্রা মাটি ও জন্মানোর অবস্থা অনুযায়ী ভিন্ন।"
    },
    "id": "selenium-rich-tea",
    "name": {
@@ -15980,7 +16429,8 @@ window.TEAFaiGlossary = {
     "fi": "Seleenipitoinen tee",
     "sv": "Selenrikt te",
     "yue": "富硒茶",
-    "si": "සෙලේනියම් බහුල තේ"
+    "si": "සෙලේනියම් බහුල තේ",
+    "bn": "সেলেনিয়াম-সমৃদ্ধ চা"
    },
    "script": "富硒茶"
   },
@@ -16017,7 +16467,8 @@ window.TEAFaiGlossary = {
     "fi": "Vanha kiinalainen teekauppa- ja valmistustalo, joka osti, käsitteli ja vei teetä. Kuten hao-luokan pu-erhissa, talon nimi saattoi merkitä laatua ja aikakautta.",
     "sv": "Ett gammalt kinesiskt tehandels- och bearbetningshus som köpte, bearbetade och exporterade te. Som hos hao-klass pu-erh kunde husets namn markera kvalitet och epok.",
     "yue": "舊時中國收購、加工並出口茶葉嘅茶商行號。如號級普洱茶，商號名都可變成品質同時代嘅標誌。",
-    "si": "තේ මිලදී ගෙන සකසා අපනයනය කළ පැරණි චීන තේ වෙළඳ හා සැකසුම් ආයතනයකි. හාඕ ශ්‍රේණියේ පූ-අර්හි මෙන් ආයතනයේ නම ගුණාත්මක බව හා යුගය සලකුණු කළ හැක."
+    "si": "තේ මිලදී ගෙන සකසා අපනයනය කළ පැරණි චීන තේ වෙළඳ හා සැකසුම් ආයතනයකි. හාඕ ශ්‍රේණියේ පූ-අර්හි මෙන් ආයතනයේ නම ගුණාත්මක බව හා යුගය සලකුණු කළ හැක.",
+    "bn": "চা কিনে, প্রক্রিয়াজাত করে রপ্তানি করা পুরনো চীনা চা বাণিজ্য ও প্রক্রিয়াকরণ প্রতিষ্ঠান। হাও-মানের পু-এর মতো প্রতিষ্ঠানের নাম মান ও যুগ চিহ্নিত করতে পারত।"
    },
    "id": "hua-cha-hao",
    "name": {
@@ -16051,7 +16502,8 @@ window.TEAFaiGlossary = {
     "fi": "Hua cha hao",
     "sv": "Hua cha hao",
     "yue": "華茶號",
-    "si": "හුවා චා හාඕ"
+    "si": "හුවා චා හාඕ",
+    "bn": "হুয়া ছা হাও"
    },
    "script": "華茶號"
   },
@@ -16088,7 +16540,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erh-alkuperä Lancangissa, Yunnanissa, tunnettu metsässä kasvavista vanhoista teepuista. Se kirjattiin UNESCO:n maailmanperintökohteeksi vuonna 2023.",
     "sv": "Ett pu-erh-ursprung i Lancang, Yunnan, känt för gamla teträd som växer inne i skog. Det skrevs in som UNESCO-världsarv 2023.",
     "yue": "雲南瀾滄嘅普洱茶產地，以古茶樹同森林共生嘅古茶林聞名。2023年列入聯合國教科文組織世界遺產。",
-    "si": "වනාන්තරය තුළ වැවෙන පැරණි තේ ගස් සඳහා ප්‍රසිද්ධ යුන්නාන්හි ලාන්චාංහි පූ-අර් සම්භවයකි. එය 2023 දී යුනෙස්කෝ ලෝක උරුම ස්ථානයක් ලෙස ලියාපදිංචි විය."
+    "si": "වනාන්තරය තුළ වැවෙන පැරණි තේ ගස් සඳහා ප්‍රසිද්ධ යුන්නාන්හි ලාන්චාංහි පූ-අර් සම්භවයකි. එය 2023 දී යුනෙස්කෝ ලෝක උරුම ස්ථානයක් ලෙස ලියාපදිංචි විය.",
+    "bn": "ইউনানের লানছাংয়ে পু-এর উৎস, বনের ভেতরে জন্মানো পুরনো চা গাছের জন্য পরিচিত। 2023 সালে ইউনেস্কো বিশ্ব ঐতিহ্য স্থান হিসেবে অন্তর্ভুক্ত হয়।"
    },
    "id": "jingmai-mountain",
    "name": {
@@ -16122,7 +16575,8 @@ window.TEAFaiGlossary = {
     "fi": "Jingmai-vuori",
     "sv": "Jingmai-berget",
     "yue": "景邁山",
-    "si": "ජිංමායි කන්ද"
+    "si": "ජිංමායි කන්ද",
+    "bn": "জিংমাই পর্বত"
    },
    "script": "景邁山"
   },
@@ -16159,7 +16613,8 @@ window.TEAFaiGlossary = {
     "fi": "Pu-erh- ja mustan teen alue Länsi-Yunnanissa. Tunnettu Mengkun suurilehtisestä teestä ja kyläteistä, kuten Bingdaosta ja Xiguista, se edustaa Mekongin länsipuolisia teen alkuperiä.",
     "sv": "En pu-erh- och svart te-region i västra Yunnan. Känd för Mengku storbladste och byteer som Bingdao och Xigui representerar den teursprung väster om Mekong.",
     "yue": "雲南西部嘅普洱茶同紅茶產地。以勐庫大葉種及冰島、昔歸等村寨茶聞名，係瀾滄江以西茶產區嘅代表。",
-    "si": "බටහිර යුන්නාන්හි පූ-අර් හා කළු තේ ප්‍රදේශයකි. මෙංකූ විශාල කොළ තේ හා බිංදාඕ හා ෂිගුයි වැනි ගම්මාන තේ සඳහා ප්‍රසිද්ධ එය මීකොං ගඟට බටහිරින් ඇති තේ සම්භවයන් නියෝජනය කරයි."
+    "si": "බටහිර යුන්නාන්හි පූ-අර් හා කළු තේ ප්‍රදේශයකි. මෙංකූ විශාල කොළ තේ හා බිංදාඕ හා ෂිගුයි වැනි ගම්මාන තේ සඳහා ප්‍රසිද්ධ එය මීකොං ගඟට බටහිරින් ඇති තේ සම්භවයන් නියෝජනය කරයි.",
+    "bn": "পশ্চিম ইউনানে পু-এর ও কালো চায়ের অঞ্চল। মেংকু বড়-পাতার চা এবং বিংদাও ও শিগুইয়ের মতো গ্রামের চায়ের জন্য পরিচিত, মেকংয়ের পশ্চিমের চা উৎসের প্রতিনিধিত্ব করে।"
    },
    "id": "lincang",
    "name": {
@@ -16193,7 +16648,8 @@ window.TEAFaiGlossary = {
     "fi": "Lincang",
     "sv": "Lincang",
     "yue": "臨滄",
-    "si": "ලින්චාං"
+    "si": "ලින්චාං",
+    "bn": "লিনছাং"
    },
    "script": "臨滄"
   },
@@ -16232,7 +16688,8 @@ window.TEAFaiGlossary = {
     "fi": "Bianxiao (rajamyyntitee)",
     "sv": "Bianxiao (gränsförsäljningste)",
     "yue": "邊銷",
-    "si": "බියාන්ෂියාඕ (දේශසීමා විකුණුම් තේ)"
+    "si": "බියාන්ෂියාඕ (දේශසීමා විකුණුම් තේ)",
+    "bn": "বিয়ানশিয়াও (সীমান্ত-বিক্রির চা)"
    },
    "def": {
     "en": "Tea produced for sale to China's border and pastoral regions, often as pressed dark tea that travels and keeps well. It is a distribution category, not a processing style.",
@@ -16265,7 +16722,8 @@ window.TEAFaiGlossary = {
     "fi": "Kiinan raja- ja paimentolaisalueille myyntiin tuotettu tee, usein puristettuna tummana teenä, joka matkustaa ja säilyy hyvin. Se on jakeluluokka, ei valmistustyyli.",
     "sv": "Te producerat för försäljning till Kinas gräns- och pastoralregioner, ofta som pressat mörkt te som reser och håller väl. Det är en distributionskategori, inte en bearbetningsstil.",
     "yue": "指銷往中國邊疆同牧區等地嘅茶葉，係流通上嘅分類。多為便於運輸同保存嘅緊壓黑茶，並唔表示某種製茶工藝。",
-    "si": "චීනයේ දේශසීමා හා එඬේර ප්‍රදේශවලට විකිණීම සඳහා නිෂ්පාදනය කළ තේ වන අතර බොහෝ විට හොඳින් ගමන් කරන හා කල් පවතින තද කළ අඳුරු තේ ලෙසය. එය සැකසුම් ශෛලියක් නොව බෙදාහැරීමේ වර්ගයකි."
+    "si": "චීනයේ දේශසීමා හා එඬේර ප්‍රදේශවලට විකිණීම සඳහා නිෂ්පාදනය කළ තේ වන අතර බොහෝ විට හොඳින් ගමන් කරන හා කල් පවතින තද කළ අඳුරු තේ ලෙසය. එය සැකසුම් ශෛලියක් නොව බෙදාහැරීමේ වර්ගයකි.",
+    "bn": "চীনের সীমান্ত ও পশুপালন অঞ্চলে বিক্রির জন্য উৎপাদিত চা, প্রায়ই ভালোভাবে ভ্রমণ ও সংরক্ষণযোগ্য চাপ দেওয়া গাঢ় চা হিসেবে। এটি বিতরণ শ্রেণি, প্রক্রিয়াকরণ ধরন নয়।"
    }
   },
   {
@@ -16303,7 +16761,8 @@ window.TEAFaiGlossary = {
     "fi": "Dianhong",
     "sv": "Dianhong",
     "yue": "滇紅",
-    "si": "ඩියාන්හොං"
+    "si": "ඩියාන්හොං",
+    "bn": "দিয়ানহং"
    },
    "def": {
     "en": "Black tea from Yunnan, made mainly from large-leaf cultivars. Golden buds, a malty sweetness and a thick body are its familiar marks.",
@@ -16336,7 +16795,8 @@ window.TEAFaiGlossary = {
     "fi": "Yunnanista peräisin oleva musta tee, tehty pääasiassa suurilehtisistä lajikkeista. Kultaiset silmut, maltaan makeus ja paksu runko ovat sen tuttuja merkkejä.",
     "sv": "Svart te från Yunnan, gjort huvudsakligen av storbladiga sorter. Gyllene knoppar, en maltig sötma och tjock kropp är dess välkända märken.",
     "yue": "雲南以大葉種為主製成嘅紅茶，以金毫、麥芽般甜香同醇厚口感住稱。",
-    "si": "ප්‍රධාන වශයෙන් විශාල කොළ ප්‍රභේදවලින් සෑදූ යුන්නාන්හි කළු තේය. රන්වන් අංකුර, මෝල්ට් වැනි පැණි රසය හා ඝන ශරීරය එහි හුරුපුරුදු ලකුණු වේ."
+    "si": "ප්‍රධාන වශයෙන් විශාල කොළ ප්‍රභේදවලින් සෑදූ යුන්නාන්හි කළු තේය. රන්වන් අංකුර, මෝල්ට් වැනි පැණි රසය හා ඝන ශරීරය එහි හුරුපුරුදු ලකුණු වේ.",
+    "bn": "ইউনানের কালো চা, প্রধানত বড়-পাতার জাত দিয়ে তৈরি। সোনালি কুঁড়ি, মল্টি মিষ্টত্ব ও ঘন দেহ এর পরিচিত চিহ্ন।"
    }
   },
   {
@@ -16374,7 +16834,8 @@ window.TEAFaiGlossary = {
     "fi": "Fu'an",
     "sv": "Fu'an",
     "yue": "福安",
-    "si": "ෆූආන්"
+    "si": "ෆූආන්",
+    "bn": "ফু'আন"
    },
    "def": {
     "en": "A tea origin in northeastern Fujian, long known for white tea and for cultivars such as Fuding Dabaicha's neighbour varieties grown across the region.",
@@ -16407,7 +16868,8 @@ window.TEAFaiGlossary = {
     "fi": "Teen alkuperä Koillis-Fujianissa, pitkään tunnettu valkoisesta teestä ja sellaisista lajikkeista kuin Fuding Dabaichan naapurilajikkeet, joita kasvatetaan koko alueella.",
     "sv": "Ett teursprung i nordöstra Fujian, länge känt för vitt te och för sorter som Fuding Dabaichas grannsorter odlade över regionen.",
     "yue": "福建東北部茶產地，長期以白茶聞名，福鼎大白茶等鄰近品種喺呢一帶廣泛栽培。",
-    "si": "සුදු තේ සඳහා සහ ප්‍රදේශය පුරා වැවෙන ෆුඩිං ඩාබායිචාහි අසල්වැසි ප්‍රභේද වැනි ප්‍රභේද සඳහා දිගු කලක් ප්‍රසිද්ධ වූ ඊසානදිග ෆුජියාන්හි තේ සම්භවයකි."
+    "si": "සුදු තේ සඳහා සහ ප්‍රදේශය පුරා වැවෙන ෆුඩිං ඩාබායිචාහි අසල්වැසි ප්‍රභේද වැනි ප්‍රභේද සඳහා දිගු කලක් ප්‍රසිද්ධ වූ ඊසානදිග ෆුජියාන්හි තේ සම්භවයකි.",
+    "bn": "উত্তর-পূর্ব ফুজিয়ানে চায়ের উৎস, সাদা চা এবং অঞ্চল জুড়ে জন্মানো ফুদিং দাবাইছার প্রতিবেশী জাতের মতো জাতের জন্য দীর্ঘদিন পরিচিত।"
    }
   },
   {
@@ -16443,7 +16905,8 @@ window.TEAFaiGlossary = {
     "fi": "Muuntunut lehti kukan tai kukinnon tyvessä. Pallohäntäkasvissa värilliset, paperimaiset suojuslehdet, eivät terälehdet, antavat kukkapäälle sen kestävän värin.",
     "sv": "Ett modifierat blad vid basen av en blomma eller blomställning. Hos klotamarant ger de färgade, papperslika högbladen, inte kronbladen, blomsterhuvudet dess bestående färg.",
     "yue": "花或花序基部嘅變態葉。千日紅花序持久嘅色彩嚟自帶色嘅乾苞片，而唔係花瓣。",
-    "si": "මලක හෝ මල් පොකුරක පාදයේ ඇති වෙනස් වූ කොළයකි. ග්ලෝබ් ඇමරන්ත්හි වර්ණවත්, කඩදාසි වැනි ආවරණ පත්‍ර මිස පෙති නොව මල් හිසට එහි දිගුකාලීන වර්ණය ලබා දෙයි."
+    "si": "මලක හෝ මල් පොකුරක පාදයේ ඇති වෙනස් වූ කොළයකි. ග්ලෝබ් ඇමරන්ත්හි වර්ණවත්, කඩදාසි වැනි ආවරණ පත්‍ර මිස පෙති නොව මල් හිසට එහි දිගුකාලීන වර්ණය ලබා දෙයි.",
+    "bn": "ফুল বা পুষ্পমঞ্জরির গোড়ায় রূপান্তরিত পাতা। গ্লোব অ্যামারান্থে পাপড়ি নয়, রঙিন, কাগজের মতো মঞ্জরীপত্র ফুলের মাথাকে স্থায়ী রঙ দেয়।"
    },
    "id": "bract",
    "name": {
@@ -16477,7 +16940,8 @@ window.TEAFaiGlossary = {
     "fi": "Suojuslehti",
     "sv": "Högblad",
     "yue": "苞片",
-    "si": "මල් ආවරණ පත්‍රය"
+    "si": "මල් ආවරණ පත්‍රය",
+    "bn": "মঞ্জরীপত্র (ব্র্যাক্ট)"
    },
    "script": "苞葉"
   },
@@ -16514,7 +16978,8 @@ window.TEAFaiGlossary = {
     "fi": "Gomphrena globosa, revonhäntäkasvien heimon kasvi, jonka kuivatut kukkapäät säilyttävät värinsä. Punainen pigmentti on suojuslehtien betalaania, ei antosyaania.",
     "sv": "Gomphrena globosa, en växt i amarantfamiljen vars torkade blomsterhuvuden behåller färgen. Det röda pigmentet är betalain i högbladen, inte antocyanin.",
     "yue": "莧科植物 Gomphrena globosa，乾花序色彩持久。紅色素係苞片中嘅甜菜紅素，而唔係花青素。",
-    "si": "වියළූ මල් හිස් ඒවායේ වර්ණය රැකගන්නා ඇමරන්ත් පවුලේ ශාකයක් වන ගොම්ෆ්‍රීනා ග්ලොබෝසාය. රතු වර්ණකය ආවරණ පත්‍රවල ඇති බීටලේන් මිස ඇන්තොසියානින් නොවේ."
+    "si": "වියළූ මල් හිස් ඒවායේ වර්ණය රැකගන්නා ඇමරන්ත් පවුලේ ශාකයක් වන ගොම්ෆ්‍රීනා ග්ලොබෝසාය. රතු වර්ණකය ආවරණ පත්‍රවල ඇති බීටලේන් මිස ඇන්තොසියානින් නොවේ.",
+    "bn": "গমফ্রেনা গ্লোবোসা, অ্যামারান্থ পরিবারের গাছ যার শুকনো ফুলের মাথা রঙ ধরে রাখে। লাল রঞ্জক মঞ্জরীপত্রে বেটালাইন, অ্যান্থোসায়ানিন নয়।"
    },
    "id": "globe-amaranth",
    "name": {
@@ -16548,7 +17013,8 @@ window.TEAFaiGlossary = {
     "fi": "Pallohäntä",
     "sv": "Klotamarant",
     "yue": "千日紅",
-    "si": "ග්ලෝබ් ඇමරන්ත්"
+    "si": "ග්ලෝබ් ඇමරන්ත්",
+    "bn": "গ্লোব অ্যামারান্থ"
    },
    "script": "千日紅"
   },
@@ -16585,7 +17051,8 @@ window.TEAFaiGlossary = {
     "fi": "Kasviyhdiste, joka voi vapauttaa vetysyanidia kudoksen murskautuessa tai sulaessa. Siksi siemenet, ytimet ja nuoret lehdet on erotettava teessä käytetyistä osista.",
     "sv": "En växtförening som kan frigöra vätecyanid när vävnad krossas eller smälts. Det är därför frön, kärnor och unga blad måste skiljas från de delar som används som te.",
     "yue": "組織被壓碎或消化時可能釋放氰化氫嘅植物成分。呢正係種子、果核同嫩葉須同作茶部位區分嘅原因。",
-    "si": "පටක තලා දැමූ විට හෝ දිරවූ විට හයිඩ්‍රජන් සයනයිඩ් මුදා හැරිය හැකි ශාක සංයෝගයකි. බීජ, ඇට හා තරුණ කොළ තේ ලෙස භාවිත කරන කොටස්වලින් වෙන් කළ යුත්තේ එබැවිනි."
+    "si": "පටක තලා දැමූ විට හෝ දිරවූ විට හයිඩ්‍රජන් සයනයිඩ් මුදා හැරිය හැකි ශාක සංයෝගයකි. බීජ, ඇට හා තරුණ කොළ තේ ලෙස භාවිත කරන කොටස්වලින් වෙන් කළ යුත්තේ එබැවිනි.",
+    "bn": "উদ্ভিদ যৌগ যা টিস্যু চূর্ণ বা হজম হলে হাইড্রোজেন সায়ানাইড ছাড়তে পারে। এ কারণে বীজ, শাঁস ও তরুণ পাতাকে চা হিসেবে ব্যবহৃত অংশ থেকে আলাদা করতে হয়।"
    },
    "id": "cyanogenic-glycoside",
    "name": {
@@ -16619,7 +17086,8 @@ window.TEAFaiGlossary = {
     "fi": "Syanogeeninen glykosidi",
     "sv": "Cyanogen glykosid",
     "yue": "氰苷",
-    "si": "සයනොජනික් ග්ලයිකොසයිඩ්"
+    "si": "සයනොජනික් ග්ලයිකොසයිඩ්",
+    "bn": "সায়ানোজেনিক গ্লাইকোসাইড"
    },
    "script": "氰苷"
   },
@@ -16656,7 +17124,8 @@ window.TEAFaiGlossary = {
     "fi": "Suuri kasviyhdisteiden perhe, joka on rakennettu kuudesta isopreeniyksiköstä, mukaan lukien ursolihappo ja monet saponiinit. Useimmat liukenevat huonosti veteen, joten keite sisältää vain rajoitetun määrän.",
     "sv": "En stor familj av växtföreningar byggda av sex isoprenenheter, inklusive ursolsyra och många saponiner. De flesta löser sig dåligt i vatten, så en dekokt bär bara en begränsad mängd.",
     "yue": "由六個異戊二烯單位構成嘅一大類植物成分，熊果酸同好多皁苷屬此類。多難溶於水，煎煮帶出嘅量有限。",
-    "si": "අයිසොප්‍රීන් ඒකක හයකින් ගොඩනැගුණු විශාල ශාක සංයෝග පවුලක් වන අතර උර්සොලික් අම්ලය හා බොහෝ සැපෝනින් ඇතුළත් වේ. බොහෝ ඒවා වතුරේ දුර්වල ලෙස දියවන බැවින් කසායක් සීමිත ප්‍රමාණයක් පමණක් දරයි."
+    "si": "අයිසොප්‍රීන් ඒකක හයකින් ගොඩනැගුණු විශාල ශාක සංයෝග පවුලක් වන අතර උර්සොලික් අම්ලය හා බොහෝ සැපෝනින් ඇතුළත් වේ. බොහෝ ඒවා වතුරේ දුර්වල ලෙස දියවන බැවින් කසායක් සීමිත ප්‍රමාණයක් පමණක් දරයි.",
+    "bn": "ছয়টি আইসোপ্রিন একক দিয়ে তৈরি উদ্ভিদ যৌগের বড় পরিবার, উরসোলিক অ্যাসিড ও অনেক স্যাপোনিনসহ। বেশিরভাগ পানিতে খারাপভাবে দ্রবীভূত হয়, তাই ক্বাথ কেবল সীমিত পরিমাণ বহন করে।"
    },
    "id": "triterpene",
    "name": {
@@ -16690,7 +17159,8 @@ window.TEAFaiGlossary = {
     "fi": "Triterpeeni",
     "sv": "Triterpen",
     "yue": "三萜",
-    "si": "ට්‍රයිටර්පීන්"
+    "si": "ට්‍රයිටර්පීන්",
+    "bn": "ট্রাইটারপিন"
    },
    "script": "三萜"
   },
@@ -16727,7 +17197,8 @@ window.TEAFaiGlossary = {
     "fi": "Loquatin lehdissä, omenankuoressa ja monissa yrteissä esiintyvä triterpeeni. Siitä tehtyjä uutetutkimuksia ei voida lukea suoraan teekupillisen vaikutuksina.",
     "sv": "En triterpen som finns i loquatblad, äppelskal och många örter. Extraktstudier om den kan inte läsas direkt som effekter av en kopp te.",
     "yue": "存在於枇杷葉、蘋果皮等多種植物中嘅三萜。提取物研究結果唔可以直接等同於一杯茶嘅效果。",
-    "si": "ලොකට් කොළ, ඇපල් පොතු හා බොහෝ පැළෑටිවල දක්නට ලැබෙන ට්‍රයිටර්පීනයකි. ඒ පිළිබඳ සාර අධ්‍යයන තේ කෝප්පයක බලපෑම් ලෙස සෘජුවම කියවිය නොහැක."
+    "si": "ලොකට් කොළ, ඇපල් පොතු හා බොහෝ පැළෑටිවල දක්නට ලැබෙන ට්‍රයිටර්පීනයකි. ඒ පිළිබඳ සාර අධ්‍යයන තේ කෝප්පයක බලපෑම් ලෙස සෘජුවම කියවිය නොහැක.",
+    "bn": "লোকোয়াট পাতা, আপেলের খোসা ও অনেক ভেষজে পাওয়া ট্রাইটারপিন। এর ওপর নির্যাস গবেষণা সরাসরি এক কাপ চায়ের প্রভাব হিসেবে পড়া যায় না।"
    },
    "id": "ursolic-acid",
    "name": {
@@ -16761,7 +17232,8 @@ window.TEAFaiGlossary = {
     "fi": "Ursolihappo",
     "sv": "Ursolsyra",
     "yue": "熊果酸",
-    "si": "උර්සොලික් අම්ලය"
+    "si": "උර්සොලික් අම්ලය",
+    "bn": "উরসোলিক অ্যাসিড"
    },
    "script": "熊果酸"
   },
@@ -16798,7 +17270,8 @@ window.TEAFaiGlossary = {
     "fi": "Keltaisista punaisiin kasvipigmentit, joiden hajoamistuotteita ovat iononit, osmanthuksen ja orvokin aprikoosimaiset aromiyhdisteet.",
     "sv": "Gula till röda växtpigment vars nedbrytningsprodukter inkluderar jononer, de aprikoslika aromföreningarna hos osmanthus och viol.",
     "yue": "呈黃色至紅色嘅植物色素，其分解產物紫羅蘭酮類構成桂花同紫羅蘭嘅杏子般香氣。",
-    "si": "බිඳවැටීමේ නිෂ්පාදනවලට ඔස්මන්තස් හා වයලට් මලෙහි ඇප්‍රිකොට් වැනි සුවඳ සංයෝග වන අයනෝන් ඇතුළත් වන කහ සිට රතු දක්වා ශාක වර්ණකය."
+    "si": "බිඳවැටීමේ නිෂ්පාදනවලට ඔස්මන්තස් හා වයලට් මලෙහි ඇප්‍රිකොට් වැනි සුවඳ සංයෝග වන අයනෝන් ඇතුළත් වන කහ සිට රතු දක්වා ශාක වර්ණකය.",
+    "bn": "হলুদ থেকে লাল উদ্ভিদ রঞ্জক যাদের ভাঙন পণ্যের মধ্যে আয়োনোন অন্তর্ভুক্ত, অসম্যান্থাস ও ভায়োলেটের এপ্রিকটের মতো সুগন্ধি যৌগ।"
    },
    "id": "carotenoid",
    "name": {
@@ -16832,7 +17305,8 @@ window.TEAFaiGlossary = {
     "fi": "Karotenoidi",
     "sv": "Karotenoid",
     "yue": "類胡蘿蔔素",
-    "si": "කැරොටිනොයිඩ්"
+    "si": "කැරොටිනොයිඩ්",
+    "bn": "ক্যারোটিনয়েড"
    },
    "script": "類胡蘿蔔素"
   },
@@ -16869,7 +17343,8 @@ window.TEAFaiGlossary = {
     "fi": "Jiaogulanin (Gynostemma) dammaraanityyppiset saponiinit. Jotkin muistuttavat ginsengin saponiineja rakenteeltaan tai vastaavat niitä, mikä on kemiallinen vertailu, ei todiste samasta vaikutuksesta.",
     "sv": "Dammaran-typ saponinerna hos jiaogulan (Gynostemma). Vissa liknar eller matchar ginsengsaponiner i struktur, vilket är en kemisk jämförelse, inte bevis för samma effekt.",
     "yue": "絞股藍嘅達瑪烷型皁苷。部分同人參皁苷結構相同或相似，只係化學比較，並唔係功效相同嘅證據。",
-    "si": "ජියාවෝගුලාන් හෙවත් ගයිනොස්ටෙමාහි ඩැමරේන් වර්ගයේ සැපෝනින්ය. සමහරක් ව්‍යුහයෙන් ජින්සෙන් සැපෝනින්වලට සමාන හෝ ගැලපෙන අතර එය එකම බලපෑම පිළිබඳ සාක්ෂියක් නොව රසායනික සංසන්දනයකි."
+    "si": "ජියාවෝගුලාන් හෙවත් ගයිනොස්ටෙමාහි ඩැමරේන් වර්ගයේ සැපෝනින්ය. සමහරක් ව්‍යුහයෙන් ජින්සෙන් සැපෝනින්වලට සමාන හෝ ගැලපෙන අතර එය එකම බලපෑම පිළිබඳ සාක්ෂියක් නොව රසායනික සංසන්දනයකි.",
+    "bn": "জিয়াওগুলান (জাইনোস্টেমা)-এর দাম্মারেন ধরনের স্যাপোনিন। কিছু গঠনে জিনসেং স্যাপোনিনের মতো বা মিলে যায়, যা রাসায়নিক তুলনা, একই প্রভাবের প্রমাণ নয়।"
    },
    "id": "gypenoside",
    "name": {
@@ -16903,7 +17378,8 @@ window.TEAFaiGlossary = {
     "fi": "Gypenosidi",
     "sv": "Gypenosid",
     "yue": "絞股藍皁苷",
-    "si": "ජිපෙනොසයිඩ්"
+    "si": "ජිපෙනොසයිඩ්",
+    "bn": "জিপেনোসাইড"
    },
    "script": "絞股藍皂苷"
   },
@@ -16940,7 +17416,8 @@ window.TEAFaiGlossary = {
     "fi": "Fenolinen aromiyhdiste, joka hallitsee oregaanoöljyä. Meiramia erottaa sen johtuminen sen sijaan terpinen-4-olista ja cis-sabineenihydraatista.",
     "sv": "En fenolisk aromförening som dominerar oreganoolja. Mejram skiljs genom att i stället ledas av terpinen-4-ol och cis-sabinenhydrat.",
     "yue": "牛至精油嘅主要酚類香氣成分。馬鬱蘭則以松油烯-4-醇同順式檜烯水合物為主，可由此區分。",
-    "si": "ඔරෙගානෝ තෙල් ආධිපත්‍යය දරන ෆෙනෝලික් සුවඳ සංයෝගයකි. මාර්ජොරම් ඒ වෙනුවට ටර්පිනෙන්-4-ඕල් හා සිස්-සැබිනීන් හයිඩ්‍රේට් විසින් ප්‍රමුඛ වීමෙන් වෙන් කෙරේ."
+    "si": "ඔරෙගානෝ තෙල් ආධිපත්‍යය දරන ෆෙනෝලික් සුවඳ සංයෝගයකි. මාර්ජොරම් ඒ වෙනුවට ටර්පිනෙන්-4-ඕල් හා සිස්-සැබිනීන් හයිඩ්‍රේට් විසින් ප්‍රමුඛ වීමෙන් වෙන් කෙරේ.",
+    "bn": "অরেগানো তেলে প্রাধান্য পাওয়া ফেনোলিক সুগন্ধি যৌগ। মারজোরাম বরং টারপিনেন-4-অল ও সিস-স্যাবিনিন হাইড্রেট দ্বারা পরিচালিত হয়ে আলাদা।"
    },
    "id": "carvacrol",
    "name": {
@@ -16974,7 +17451,8 @@ window.TEAFaiGlossary = {
     "fi": "Karvakroli",
     "sv": "Karvakrol",
     "yue": "香芹酚",
-    "si": "කාර්වැක්‍රෝල්"
+    "si": "කාර්වැක්‍රෝල්",
+    "bn": "কারভাক্রল"
    },
    "script": "香芹酚"
   },
@@ -17011,7 +17489,8 @@ window.TEAFaiGlossary = {
     "fi": "Monoterpeeni männynneulasten hartsimaisen tuoksun taustalla. Se on haihtuva, joten tuoreet ja kuivatut neulaset sekä lyhyet ja pitkät keitteet tuoksuvat varsin erilaisilta.",
     "sv": "En monoterpen bakom tallbarrens hartsiga doft. Den är flyktig, så färska och torkade barr, och korta och långa dekokter, doftar ganska olika.",
     "yue": "構成松針松脂香嘅單萜。揮發性強，鮮葉同乾葉、短煎同久煎嘅香氣差別明顯。",
-    "si": "පයින් ඉඳිකටුවල දුම්මල වැනි සුවඳ පිටුපස ඇති මොනොටර්පීනයකි. එය වාෂ්පශීලී බැවින් නැවුම් හා වියළූ ඉඳිකටු සහ කෙටි හා දිගු කසාය ඉතා වෙනස් ලෙස සුවඳ දැනේ."
+    "si": "පයින් ඉඳිකටුවල දුම්මල වැනි සුවඳ පිටුපස ඇති මොනොටර්පීනයකි. එය වාෂ්පශීලී බැවින් නැවුම් හා වියළූ ඉඳිකටු සහ කෙටි හා දිගු කසාය ඉතා වෙනස් ලෙස සුවඳ දැනේ.",
+    "bn": "পাইন সূচের রজনযুক্ত গন্ধের পেছনের মনোটারপিন। এটি উদ্বায়ী, তাই তাজা ও শুকনো সূচ এবং সংক্ষিপ্ত ও দীর্ঘ ক্বাথের গন্ধ বেশ ভিন্ন।"
    },
    "id": "alpha-pinene",
    "name": {
@@ -17045,7 +17524,8 @@ window.TEAFaiGlossary = {
     "fi": "Alfa-pineeni",
     "sv": "Alfa-pinen",
     "yue": "α-蒎烯",
-    "si": "ඇල්ෆා-පිනීන්"
+    "si": "ඇල්ෆා-පිනීන්",
+    "bn": "আলফা-পাইনিন"
    },
    "script": "α-蒎烯"
   },
@@ -17082,7 +17562,8 @@ window.TEAFaiGlossary = {
     "fi": "Korealaiselle väinönputkelle (Angelica gigas) ominainen kumariini, joka erottaa sen kemian kiinalaisesta väinönputkesta, joka keskittyy ferulihappoon ja ligustilidiin.",
     "sv": "En kumarin karakteristisk för koreansk angelica (Angelica gigas), som skiljer dess kemi från kinesisk angelica, som centreras på ferulsyra och ligustilid.",
     "yue": "參當歸（Angelica gigas）嘅代表性香豆素，其成分構成唔同於以阿魏酸同藁本內酯為主嘅中國當歸。",
-    "si": "කොරියානු ඇන්ජලිකා හෙවත් ඇන්ජලිකා ගිගාස්ට ආවේණික කූමරින් එකක් වන අතර ෆෙරුලික් අම්ලය හා ලිගුස්ටිලයිඩ් කේන්ද්‍ර කරගත් චීන ඇන්ජලිකාවලින් එහි රසායනය වෙන් කරයි."
+    "si": "කොරියානු ඇන්ජලිකා හෙවත් ඇන්ජලිකා ගිගාස්ට ආවේණික කූමරින් එකක් වන අතර ෆෙරුලික් අම්ලය හා ලිගුස්ටිලයිඩ් කේන්ද්‍ර කරගත් චීන ඇන්ජලිකාවලින් එහි රසායනය වෙන් කරයි.",
+    "bn": "কোরীয় অ্যাঞ্জেলিকা (অ্যাঞ্জেলিকা জাইগাস)-এর বৈশিষ্ট্যপূর্ণ কুমারিন, ফেরুলিক অ্যাসিড ও লিগাস্টিলাইড কেন্দ্রিক চীনা অ্যাঞ্জেলিকা থেকে এর রসায়ন আলাদা করে।"
    },
    "id": "decursin",
    "name": {
@@ -17116,7 +17597,8 @@ window.TEAFaiGlossary = {
     "fi": "Dekursiini",
     "sv": "Dekursin",
     "yue": "紫花前胡素",
-    "si": "ඩෙකර්සින්"
+    "si": "ඩෙකර්සින්",
+    "bn": "ডেকারসিন"
    },
    "script": "紫花前胡素"
   },
@@ -17153,7 +17635,8 @@ window.TEAFaiGlossary = {
     "fi": "Haihtuva ftalidi, joka antaa kiinalaiselle väinönputkelle (Angelica sinensis) suuren osan sen lämpimästä, sellerimäisestä aromista; se muuttuu kuivauksessa ja säilytyksessä.",
     "sv": "En flyktig ftalid som ger kinesisk angelica (Angelica sinensis) mycket av dess varma, sellerilika arom; den förändras med torkning och lagring.",
     "yue": "賦予中國當歸（Angelica sinensis）溫暖芹菜般香氣嘅揮發性苯酞成分，會隨乾燥同保存而變化。",
-    "si": "චීන ඇන්ජලිකා හෙවත් ඇන්ජලිකා සයිනෙන්සිස්ට එහි උණුසුම්, සැල්දිරි වැනි සුවඳෙන් වැඩි කොටසක් ලබා දෙන වාෂ්පශීලී තැලයිඩයකි; එය වියළීම හා ගබඩා කිරීම සමඟ වෙනස් වේ."
+    "si": "චීන ඇන්ජලිකා හෙවත් ඇන්ජලිකා සයිනෙන්සිස්ට එහි උණුසුම්, සැල්දිරි වැනි සුවඳෙන් වැඩි කොටසක් ලබා දෙන වාෂ්පශීලී තැලයිඩයකි; එය වියළීම හා ගබඩා කිරීම සමඟ වෙනස් වේ.",
+    "bn": "উদ্বায়ী ফ্যাথালাইড যা চীনা অ্যাঞ্জেলিকা (অ্যাঞ্জেলিকা সিনেনসিস)-কে উষ্ণ, সেলারির মতো সুগন্ধের অনেকটা দেয়; শুকানো ও সংরক্ষণের সঙ্গে বদলায়।"
    },
    "id": "ligustilide",
    "name": {
@@ -17187,7 +17670,8 @@ window.TEAFaiGlossary = {
     "fi": "Ligustilidi",
     "sv": "Ligustilid",
     "yue": "藁本內酯",
-    "si": "ලිගුස්ටිලයිඩ්"
+    "si": "ලිගුස්ටිලයිඩ්",
+    "bn": "লিগাস্টিলাইড"
    },
    "script": "藁本內酯"
   },
@@ -17224,7 +17708,8 @@ window.TEAFaiGlossary = {
     "fi": "Taiwanilainen teelajike, jota kutsutaan myös Ruanzhiksi ja jota arvostetaan kukkaisaromista kevyesti hapettuneissa teissä, kuten Wenshan Baozhongissa ja korkeiden vuorten oolongissa.",
     "sv": "En taiwanesisk tesort, också kallad Ruanzhi, prisad för blomarom i lätt oxiderade teer som Wenshan Baozhong och högbergs-oolong.",
     "yue": "台灣茶樹品種，又稱軟枝，喺文山包種同高山烏龍等輕氧化茶中以花香住稱。",
-    "si": "රුවාන්ජි ලෙසද හැඳින්වෙන තායිවාන තේ ප්‍රභේදයක් වන අතර වෙන්ෂාන් බාඕජොං හා උස් කඳු ඌලොං වැනි සැහැල්ලුව ඔක්සිකරණය වූ තේවල මල් සුවඳ සඳහා අගය කෙරේ."
+    "si": "රුවාන්ජි ලෙසද හැඳින්වෙන තායිවාන තේ ප්‍රභේදයක් වන අතර වෙන්ෂාන් බාඕජොං හා උස් කඳු ඌලොං වැනි සැහැල්ලුව ඔක්සිකරණය වූ තේවල මල් සුවඳ සඳහා අගය කෙරේ.",
+    "bn": "তাইওয়ানি চায়ের জাত, রুয়ানঝিও বলা হয়, ওয়েনশান বাওঝং ও উঁচু পাহাড়ের উলংয়ের মতো হালকা জারিত চায়ে ফুলের সুগন্ধের জন্য মূল্যবান।"
    },
    "id": "qingxin-oolong",
    "name": {
@@ -17258,7 +17743,8 @@ window.TEAFaiGlossary = {
     "fi": "Qingxin-oolong",
     "sv": "Qingxin-oolong",
     "yue": "青心烏龍",
-    "si": "චිංෂින් ඌලොං"
+    "si": "චිංෂින් ඌලොං",
+    "bn": "ছিংশিন উলং"
    },
    "script": "青心烏龍"
   },
@@ -17295,7 +17781,8 @@ window.TEAFaiGlossary = {
     "fi": "Sennan lehden stimuloivat laksatiiviset glykosidit. Suolistobakteerit muuttavat ne aktiiviseen muotoon, joten vaikutus viivästyy ja toistuvat annokset voivat helposti muuttua yliannostukseksi.",
     "sv": "De stimulerande laxerande glykosiderna i sennablad. Tarmbakterier omvandlar dem till den aktiva formen, så effekten fördröjs och upprepade doser kan lätt bli en överdos.",
     "yue": "番瀉葉嘅刺激性瀉藥苷類。由大腸細菌轉化為活性形式，作用延遲，短間隔重複服用易致過量。",
-    "si": "සෙනා කොළවල උත්තේජක විරේක ග්ලයිකොසයිඩ්ය. බඩවැල් බැක්ටීරියා ඒවා ක්‍රියාකාරී ආකාරයට පරිවර්තනය කරන බැවින් බලපෑම ප්‍රමාද වන අතර නැවත නැවත මාත්‍රා පහසුවෙන් අධික මාත්‍රාවක් බවට පත් විය හැක."
+    "si": "සෙනා කොළවල උත්තේජක විරේක ග්ලයිකොසයිඩ්ය. බඩවැල් බැක්ටීරියා ඒවා ක්‍රියාකාරී ආකාරයට පරිවර්තනය කරන බැවින් බලපෑම ප්‍රමාද වන අතර නැවත නැවත මාත්‍රා පහසුවෙන් අධික මාත්‍රාවක් බවට පත් විය හැක.",
+    "bn": "সেনা পাতার উদ্দীপক-রেচক গ্লাইকোসাইড। অন্ত্রের ব্যাকটেরিয়া সেগুলোকে সক্রিয় রূপে রূপান্তরিত করে, তাই প্রভাব বিলম্বিত এবং পুনরাবৃত্ত মাত্রা সহজে অতিমাত্রা হতে পারে।"
    },
    "id": "sennoside",
    "name": {
@@ -17329,7 +17816,8 @@ window.TEAFaiGlossary = {
     "fi": "Sennosidi",
     "sv": "Sennosid",
     "yue": "番瀉苷",
-    "si": "සෙනොසයිඩ්"
+    "si": "සෙනොසයිඩ්",
+    "bn": "সেনোসাইড"
    },
    "script": "番瀉苷"
   },
@@ -17366,7 +17854,8 @@ window.TEAFaiGlossary = {
     "fi": "Cinnamomum verum, pääasiassa Sri Lankasta; ohut sisäkuori rullattu moniin kerroksiin, paljon vähemmän kumariinia kuin kassiassa.",
     "sv": "Cinnamomum verum, främst från Sri Lanka; tunt innerbark rullat i många lager, med långt mindre kumarin än kassia.",
     "yue": "主要產於斯里蘭卡嘅 Cinnamomum verum，薄內皮多層捲製，香豆素含量遠低於桂皮。",
-    "si": "ප්‍රධාන වශයෙන් ශ්‍රී ලංකාවෙන් ලැබෙන සිනමෝමම් වේරම්ය; බොහෝ තට්ටුවල රෝල් කළ සිහින් ඇතුළු පොත්තක් ඇති අතර කැසියාවට වඩා බොහෝ අඩු කූමරින් ඇත."
+    "si": "ප්‍රධාන වශයෙන් ශ්‍රී ලංකාවෙන් ලැබෙන සිනමෝමම් වේරම්ය; බොහෝ තට්ටුවල රෝල් කළ සිහින් ඇතුළු පොත්තක් ඇති අතර කැසියාවට වඩා බොහෝ අඩු කූමරින් ඇත.",
+    "bn": "সিনামোমাম ভেরাম, প্রধানত শ্রীলঙ্কা থেকে; অনেক স্তরে গড়ানো পাতলা ভেতরের ছাল, ক্যাসিয়ার চেয়ে অনেক কম কুমারিনসহ।"
    },
    "id": "ceylon-cinnamon",
    "name": {
@@ -17400,7 +17889,8 @@ window.TEAFaiGlossary = {
     "fi": "Ceyloninkaneli",
     "sv": "Ceylonkanel",
     "yue": "錫蘭肉桂",
-    "si": "ලංකා කුරුඳු"
+    "si": "ලංකා කුරුඳු",
+    "bn": "সিলন দারুচিনি"
    },
    "script": "錫蘭肉桂"
   },
@@ -17437,7 +17927,8 @@ window.TEAFaiGlossary = {
     "fi": "Cinnamomum cassia ja sukulaiset, myydään paksuna yksikerroksisena kuorena. Sen kumariinipitoisuus on paljon korkeampi kuin ceyloninkanelissa, joten saannin arviointi eroaa lajeittain.",
     "sv": "Cinnamomum cassia och släktingar, sålda som tjock enlagersbark. Dess kumarinhalt är mycket högre än Ceylonkanel, så intagsbedömningen skiljer sig åt mellan arter.",
     "yue": "Cinnamomum cassia 等以厚單層樹皮流通嘅肉桂類。香豆素遠高於錫蘭肉桂，攝入量判斷因種而異。",
-    "si": "ඝන තනි තට්ටු පොත්ත ලෙස විකුණනු ලබන සිනමෝමම් කැසියා හා ඥාතීන්ය. එහි කූමරින් අන්තර්ගතය ලංකා කුරුඳුවලට වඩා බොහෝ වැඩි බැවින් ආහාරයට ගැනීම පිළිබඳ විනිශ්චය විශේෂය අනුව වෙනස් වේ."
+    "si": "ඝන තනි තට්ටු පොත්ත ලෙස විකුණනු ලබන සිනමෝමම් කැසියා හා ඥාතීන්ය. එහි කූමරින් අන්තර්ගතය ලංකා කුරුඳුවලට වඩා බොහෝ වැඩි බැවින් ආහාරයට ගැනීම පිළිබඳ විනිශ්චය විශේෂය අනුව වෙනස් වේ.",
+    "bn": "সিনামোমাম ক্যাসিয়া ও আত্মীয়, পুরু একক-স্তরের ছাল হিসেবে বিক্রি হয়। এর কুমারিনের পরিমাণ সিলন দারুচিনির চেয়ে অনেক বেশি, তাই গ্রহণের বিচার প্রজাতি অনুযায়ী ভিন্ন।"
    },
    "id": "cassia",
    "name": {
@@ -17471,7 +17962,8 @@ window.TEAFaiGlossary = {
     "fi": "Kassia",
     "sv": "Kassia",
     "yue": "桂皮",
-    "si": "කැසියා"
+    "si": "කැසියා",
+    "bn": "ক্যাসিয়া"
    },
    "script": "桂皮"
   },
@@ -17508,7 +18000,8 @@ window.TEAFaiGlossary = {
     "fi": "Kanelinkuoren pääaromiyhdiste, joka antaa sen lämpimän, makean poltteen. Se on haihtuva, joten vanha, hienoksi jauhettu kaneli menettää tuoksunsa ensin.",
     "sv": "Huvudaromföreningen i kanelbark, som ger dess varma, söta hetta. Den är flyktig, så gammal, fint mald kanel förlorar doften först.",
     "yue": "肉桂皮嘅主要香氣成分，帶來溫暖甘甜嘅辛香。具揮發性，陳舊嘅肉桂粉先失去香氣。",
-    "si": "කුරුඳු පොත්තෙහි ප්‍රධාන සුවඳ සංයෝගය වන අතර එහි උණුසුම්, පැණි රසැති උණුසුම ලබා දෙයි. එය වාෂ්පශීලී බැවින් පැරණි, සියුම්ව ඇඹරූ කුරුඳු පළමුව සුවඳ අහිමි වේ."
+    "si": "කුරුඳු පොත්තෙහි ප්‍රධාන සුවඳ සංයෝගය වන අතර එහි උණුසුම්, පැණි රසැති උණුසුම ලබා දෙයි. එය වාෂ්පශීලී බැවින් පැරණි, සියුම්ව ඇඹරූ කුරුඳු පළමුව සුවඳ අහිමි වේ.",
+    "bn": "দারুচিনির ছালের প্রধান সুগন্ধি যৌগ, উষ্ণ, মিষ্টি তাপ দেয়। এটি উদ্বায়ী, তাই পুরনো, সূক্ষ্মভাবে পেষণ করা দারুচিনি প্রথমে গন্ধ হারায়।"
    },
    "id": "cinnamaldehyde",
    "name": {
@@ -17542,7 +18035,8 @@ window.TEAFaiGlossary = {
     "fi": "Kinnamaldehydi",
     "sv": "Kinnamaldehyd",
     "yue": "肉桂醛",
-    "si": "සිනමැල්ඩිහයිඩ්"
+    "si": "සිනමැල්ඩිහයිඩ්",
+    "bn": "সিনাম্যালডিহাইড"
    },
    "script": "肉桂醛"
   },
@@ -17579,7 +18073,8 @@ window.TEAFaiGlossary = {
     "fi": "Juoma, joka tehdään kaatamalla kuumaa vettä kattilaan jääneen käristyneen riisin päälle. Nurungji on itse käristynyt riisi; sungnyung on siitä vedetty paahteinen juoma.",
     "sv": "Drycken gjord genom att hälla hett vatten över skållat ris som blivit kvar i grytan. Nurungji är själva det skållade riset; sungnyung är den rostiga brygd som dras ur det.",
     "yue": "往鍋底鍋巴上沖熱水製成嘅飲品。鍋巴係焦飯本身，鍋巴湯則係從中泡出嘅焦香湯水。",
-    "si": "භාජනයේ ඉතිරි වූ පිළිස්සුණු බත් මත උණුසුම් වතුර වක් කිරීමෙන් සෑදූ බීමයි. නූරුංජි යනු පිළිස්සුණු බතම වන අතර සුංන්‍යුං යනු එයින් ලබාගත් බැදුණු දියරයයි."
+    "si": "භාජනයේ ඉතිරි වූ පිළිස්සුණු බත් මත උණුසුම් වතුර වක් කිරීමෙන් සෑදූ බීමයි. නූරුංජි යනු පිළිස්සුණු බතම වන අතර සුංන්‍යුං යනු එයින් ලබාගත් බැදුණු දියරයයි.",
+    "bn": "পাত্রে থাকা পোড়া ভাতে গরম পানি ঢেলে তৈরি পানীয়। নুরুংজি পোড়া ভাত নিজেই; সুংনিউং তা থেকে টানা ভাজা লিকার।"
    },
    "id": "sungnyung",
    "name": {
@@ -17613,7 +18108,8 @@ window.TEAFaiGlossary = {
     "fi": "Sungnyung",
     "sv": "Sungnyung",
     "yue": "鍋巴湯",
-    "si": "සුංන්‍යුං"
+    "si": "සුංන්‍යුං",
+    "bn": "সুংনিউং"
    },
    "script": "鍋巴湯"
   },
@@ -17652,7 +18148,8 @@ window.TEAFaiGlossary = {
     "fi": "Grayanotoksiini",
     "sv": "Grayanotoxin",
     "yue": "木藜蘆毒素",
-    "si": "ග්‍රේයානොටොක්සින්"
+    "si": "ග්‍රේයානොටොක්සින්",
+    "bn": "গ্রায়ানোটক্সিন"
    },
    "def": {
     "ko": "진달래·철쭉 등 진달래과 식물에 들어 있는 독성 디테르페노이드입니다. 꿀이나 꽃을 많이 섭취하면 어지럼·구토·혈압 저하를 일으킬 수 있어 재료 확인이 중요합니다.",
@@ -17685,7 +18182,8 @@ window.TEAFaiGlossary = {
     "fi": "Myrkyllinen diterpenoidi alppiruusukasveissa, kuten atsaleassa. Sen hunaja tai kukat runsaasti nautittuina voivat aiheuttaa huimausta, oksentelua ja verenpaineen laskua, joten raaka-aineen tunnistaminen on tärkeää.",
     "sv": "Giftig diterpenoid i växter av rododendronfamiljen, såsom azalea. Honung eller blommor i större mängd kan ge yrsel, kräkningar och blodtrycksfall, så det är viktigt att känna igen materialet.",
     "yue": "杜鵑花等杜鵑花科植物所含嘅有毒二萜類化合物。大量食佢嘅蜜糖或花，可能會頭暈、嘔吐同血壓下降，所以認清材料好重要。",
-    "si": "ඇසේලියා වැනි රොඩොඩෙන්ඩ්‍රන් පවුලේ ශාකවල ඇති විෂ සහිත ඩයිටර්පෙනොයිඩයකි. ප්‍රමාණයෙන් ගත් මී පැණි හෝ මල් කරකැවිල්ල, වමනය හා අඩු රුධිර පීඩනය ඇති කළ හැකි බැවින් ද්‍රව්‍යය හඳුනාගැනීම වැදගත් වේ."
+    "si": "ඇසේලියා වැනි රොඩොඩෙන්ඩ්‍රන් පවුලේ ශාකවල ඇති විෂ සහිත ඩයිටර්පෙනොයිඩයකි. ප්‍රමාණයෙන් ගත් මී පැණි හෝ මල් කරකැවිල්ල, වමනය හා අඩු රුධිර පීඩනය ඇති කළ හැකි බැවින් ද්‍රව්‍යය හඳුනාගැනීම වැදගත් වේ.",
+    "bn": "অ্যাজেলিয়ার মতো রডোডেনড্রন পরিবারের গাছে বিষাক্ত ডাইটারপিনয়েড। পরিমাণে নেওয়া মধু বা ফুল মাথা ঘোরা, বমি ও নিম্ন রক্তচাপ ঘটাতে পারে, তাই উপাদান শনাক্ত করা গুরুত্বপূর্ণ।"
    }
   },
   {
@@ -17723,7 +18221,8 @@ window.TEAFaiGlossary = {
     "fi": "Sotoloni",
     "sv": "Sotolon",
     "yue": "葫蘆巴內酯",
-    "si": "සොටොලෝන්"
+    "si": "සොටොලෝන්",
+    "bn": "সোটোলোন"
    },
    "def": {
     "ko": "호로파·메이플시럽 등에서 나는 카라멜·메이플 같은 달콤한 향의 중심 성분입니다. 아주 적은 양으로도 향이 강하게 느껴집니다.",
@@ -17756,7 +18255,8 @@ window.TEAFaiGlossary = {
     "fi": "Yhdiste sarviapilan ja vaahterasiirapin karamellimaisen, vaahteraisen makean tuoksun takana. Jo hyvin pieni määrä tuoksuu voimakkaasti.",
     "sv": "Föreningen bakom den karamell- och lönnlika söta aromen i bockhornsklöver och lönnsirap. Även en mycket liten mängd doftar starkt.",
     "yue": "葫蘆巴、楓糖漿等焦糖同楓糖咁嘅甜香嘅核心成分。就算份量極少，香氣都好明顯。",
-    "si": "මහදුරු හා මේපල් සිරප්වල කැරමල් හා මේපල් වැනි පැණි රසැති සුවඳ පිටුපස ඇති සංයෝගයයි. ඉතා සුළු ප්‍රමාණයක් වුවත් ශක්තිමත්ව සුවඳ දැනේ."
+    "si": "මහදුරු හා මේපල් සිරප්වල කැරමල් හා මේපල් වැනි පැණි රසැති සුවඳ පිටුපස ඇති සංයෝගයයි. ඉතා සුළු ප්‍රමාණයක් වුවත් ශක්තිමත්ව සුවඳ දැනේ.",
+    "bn": "মেথি ও ম্যাপল সিরাপের ক্যারামেল ও ম্যাপলের মতো মিষ্টি সুগন্ধের পেছনের যৌগ। সামান্য পরিমাণেও গন্ধ শক্তিশালী।"
    }
   },
   {
@@ -17794,7 +18294,8 @@ window.TEAFaiGlossary = {
     "fi": "Anetoli",
     "sv": "Anetol",
     "yue": "茴香腦",
-    "si": "ඇනෙතෝල්"
+    "si": "ඇනෙතෝල්",
+    "bn": "অ্যানেথোল"
    },
    "def": {
     "ko": "회향·아니스·팔각의 달콤한 향을 만드는 성분입니다. 물에 잘 녹지 않아 차에서는 향이 은은하게 퍼집니다.",
@@ -17827,7 +18328,8 @@ window.TEAFaiGlossary = {
     "fi": "Yhdiste, joka antaa fenkolille, anikselle ja tähtianikselle niiden makean tuoksun. Se liukenee huonosti veteen, joten sen tuoksu leviää teessä pehmeästi.",
     "sv": "Föreningen som ger fänkål, anis och stjärnanis deras söta arom. Den löser sig dåligt i vatten, så dess doft sprider sig mjukt i teet.",
     "yue": "畀茴香、茴芹同八角甜香嘅成分。佢唔易溶於水，所以喺茶入面香氣散發得比較柔和。",
-    "si": "මහදුරු, ඇනීස් හා තරු ඇනීස්වලට ඒවායේ පැණි රසැති සුවඳ ලබා දෙන සංයෝගයයි. එය වතුරේ දුර්වල ලෙස දියවන බැවින් එහි සුවඳ තේවල මෘදුව පැතිරේ."
+    "si": "මහදුරු, ඇනීස් හා තරු ඇනීස්වලට ඒවායේ පැණි රසැති සුවඳ ලබා දෙන සංයෝගයයි. එය වතුරේ දුර්වල ලෙස දියවන බැවින් එහි සුවඳ තේවල මෘදුව පැතිරේ.",
+    "bn": "যে যৌগ মৌরি, অ্যানিস ও স্টার অ্যানিসকে মিষ্টি সুগন্ধ দেয়। এটি পানিতে খারাপভাবে দ্রবীভূত হয়, তাই চায়ে গন্ধ আলতোভাবে ছড়ায়।"
    }
   },
   {
@@ -17865,7 +18367,8 @@ window.TEAFaiGlossary = {
     "fi": "Ternatiini",
     "sv": "Ternatin",
     "yue": "蝶豆花素",
-    "si": "ටර්නැටින්"
+    "si": "ටර්නැටින්",
+    "bn": "টারনাটিন"
    },
    "def": {
     "ko": "나비콩꽃(버터플라이피)의 파란색을 만드는 안토시아닌 색소입니다. 산성에서는 보라·분홍으로 색이 바뀝니다.",
@@ -17898,7 +18401,8 @@ window.TEAFaiGlossary = {
     "fi": "Antosyaanipigmentti, joka tekee perhosherneen kukista sinisiä. Hapossa väri muuttuu violetin ja vaaleanpunaisen suuntaan.",
     "sv": "Antocyaninpigmentet som gör fjärilsärtans blommor blå. I syra skiftar färgen mot lila och rosa.",
     "yue": "令蝶豆花呈藍色嘅花青素色素。遇酸嗰陣顏色會轉向紫色同粉紅色。",
-    "si": "සමනල කඩල මල් නිල් කරන ඇන්තොසියානින් වර්ණකයයි. අම්ලයේදී එහි වර්ණය දම් හා රෝස පැහැය දෙසට වෙනස් වේ."
+    "si": "සමනල කඩල මල් නිල් කරන ඇන්තොසියානින් වර්ණකයයි. අම්ලයේදී එහි වර්ණය දම් හා රෝස පැහැය දෙසට වෙනස් වේ.",
+    "bn": "অপরাজিতা ফুলকে নীল করা অ্যান্থোসায়ানিন রঞ্জক। অ্যাসিডে রঙ বেগুনি ও গোলাপির দিকে সরে যায়।"
    }
   },
   {
@@ -17936,7 +18440,8 @@ window.TEAFaiGlossary = {
     "fi": "Inuliini",
     "sv": "Inulin",
     "yue": "菊粉",
-    "si": "ඉනුලින්"
+    "si": "ඉනුලින්",
+    "bn": "ইনুলিন"
    },
    "def": {
     "ko": "치커리·우엉·민들레 뿌리에 많은 수용성 식이섬유입니다. 단맛이 약하게 나고 국물을 부드럽게 하며, 많이 마시면 속이 더부룩할 수 있습니다.",
@@ -17969,7 +18474,8 @@ window.TEAFaiGlossary = {
     "fi": "Liukoinen ravintokuitu, jota on runsaasti sikurin, takiaisen ja voikukan juurissa. Maistuu hieman makealta ja pehmentää juomaa, vaikka liika määrä voi aiheuttaa turvotusta.",
     "sv": "Löslig kostfiber som finns rikligt i rötter av cikoria, kardborre och maskros. Smakar svagt sött och mjukar upp brygden, även om för mycket kan ge uppblåsthet.",
     "yue": "菊苣、牛蒡同蒲公英根入面豐富嘅可溶性膳食纖維。帶淡淡甜味，令茶湯更柔和，但飲多咗可能腹脹。",
-    "si": "චිකරි, බර්ඩොක් හා ඩැන්ඩලියන් මුල්වල බහුල දියවන ආහාර තන්තුය. එය යන්තම් පැණි රස දැනෙන අතර පෙරීම මෘදු කරන නමුත් අධික වීම බඩ පිපීම ඇති කළ හැක."
+    "si": "චිකරි, බර්ඩොක් හා ඩැන්ඩලියන් මුල්වල බහුල දියවන ආහාර තන්තුය. එය යන්තම් පැණි රස දැනෙන අතර පෙරීම මෘදු කරන නමුත් අධික වීම බඩ පිපීම ඇති කළ හැක.",
+    "bn": "চিকোরি, বারডক ও ড্যান্ডেলিয়ন শিকড়ে প্রচুর দ্রবণীয় খাদ্য আঁশ। স্বাদ হালকা মিষ্টি ও তৈরি পানীয় নরম করে, যদিও অতিরিক্ত পেট ফাঁপা ঘটাতে পারে।"
    }
   },
   {
@@ -18007,7 +18513,8 @@ window.TEAFaiGlossary = {
     "fi": "Galaktomannaani",
     "sv": "Galaktomannan",
     "yue": "半乳甘露聚糖",
-    "si": "ගැලැක්ටොමැනන්"
+    "si": "ගැලැක්ටොමැනන්",
+    "bn": "গ্যালাক্টোম্যানান"
    },
    "def": {
     "ko": "호로파·구아 씨앗 등에 들어 있는 점성이 있는 다당류입니다. 물에 녹으면 차의 질감을 걸쭉하고 부드럽게 만듭니다.",
@@ -18040,7 +18547,8 @@ window.TEAFaiGlossary = {
     "fi": "Viskoosi polysakkaridi sarviapilan ja guarin siemenissä. Veteen liuenneena se tekee juomasta paksumman ja sileämmän.",
     "sv": "Trögflytande polysackarid i frön av bockhornsklöver och guar. Upplöst i vatten gör den brygden tjockare och slätare i texturen.",
     "yue": "葫蘆巴、瓜爾豆等種子入面嘅黏性多醣。溶於水之後令茶湯質地更濃稠柔滑。",
-    "si": "මහදුරු හා ගුවාර් බීජවල ඇති ඇලෙනසුලු පොලිසැකරයිඩයකි. වතුරේ දිය වූ විට එය පෙරීම ඝන හා වයනයෙන් සුමට කරයි."
+    "si": "මහදුරු හා ගුවාර් බීජවල ඇති ඇලෙනසුලු පොලිසැකරයිඩයකි. වතුරේ දිය වූ විට එය පෙරීම ඝන හා වයනයෙන් සුමට කරයි.",
+    "bn": "মেথি ও গুয়ার বীজে সান্দ্র পলিস্যাকারাইড। পানিতে দ্রবীভূত হলে তৈরি পানীয় ঘন ও গঠনে মসৃণ করে।"
    }
   },
   {
@@ -18078,7 +18586,8 @@ window.TEAFaiGlossary = {
     "fi": "Verbascosidi",
     "sv": "Verbascosid",
     "yue": "毛蕊花糖苷",
-    "si": "වර්බස්කොසයිඩ්"
+    "si": "වර්බස්කොසයිඩ්",
+    "bn": "ভারবাস্কোসাইড"
    },
    "def": {
     "ko": "레몬버베나·올리브잎 등에 들어 있는 페닐에타노이드 배당체입니다. 옅은 쓴맛과 떫은맛의 배경이 됩니다.",
@@ -18111,7 +18620,8 @@ window.TEAFaiGlossary = {
     "fi": "Fenyylitanoidiglykosidi sitruunaverbenassa ja oliivinlehdissä. Se muodostaa osan miedon kitkeryyden ja supistavuuden taustasta.",
     "sv": "En fenyletanoidglykosid i citronverbena och olivblad. Den utgör en del av bakgrunden till mild bitterhet och strävhet.",
     "yue": "檸檬馬鞭草、橄欖葉等入面嘅苯乙醇苷類。係淡淡苦味同澀味嘅背景之一。",
-    "si": "ලෙමන් වර්බීනා හා ඔලිව් කොළවල දක්නට ලැබෙන ෆෙනිලෙතනොයිඩ් ග්ලයිකොසයිඩයකි. එය මෘදු තිත්ත හා කහට රසයෙහි පසුබිමෙහි කොටසක් සාදයි."
+    "si": "ලෙමන් වර්බීනා හා ඔලිව් කොළවල දක්නට ලැබෙන ෆෙනිලෙතනොයිඩ් ග්ලයිකොසයිඩයකි. එය මෘදු තිත්ත හා කහට රසයෙහි පසුබිමෙහි කොටසක් සාදයි.",
+    "bn": "লেবু ভারবেনা ও জলপাই পাতায় পাওয়া ফেনাইলেথানয়েড গ্লাইকোসাইড। এটি হালকা তিক্ততা ও কষায় ভাবের পটভূমির অংশ।"
    }
   },
   {
@@ -18149,7 +18659,8 @@ window.TEAFaiGlossary = {
     "fi": "Apigeniini",
     "sv": "Apigenin",
     "yue": "芹菜素",
-    "si": "ඇපිජෙනින්"
+    "si": "ඇපිජෙනින්",
+    "bn": "অ্যাপিজেনিন"
    },
    "def": {
     "ko": "캐모마일·파슬리 등에 들어 있는 플라보노이드입니다. 옅은 노란빛과 쓴맛의 배경이 됩니다.",
@@ -18182,7 +18693,8 @@ window.TEAFaiGlossary = {
     "fi": "Flavonoidi kamomillassa ja persiljassa. Se myötävaikuttaa vaaleankeltaiseen sävyyn ja mietoon kitkeryyteen.",
     "sv": "En flavonoid i kamomill och persilja. Den bidrar till den blekgula tonen och milda bitterheten.",
     "yue": "洋甘菊、歐芹等入面嘅黃酮類。係淡淡黃色同苦味嘅背景之一。",
-    "si": "කැමොමයිල් හා පාස්ලිවල දක්නට ලැබෙන ෆ්ලේවනොයිඩයකි. එය ලා කහ පැහැයට හා මෘදු තිත්ත රසයට දායක වේ."
+    "si": "කැමොමයිල් හා පාස්ලිවල දක්නට ලැබෙන ෆ්ලේවනොයිඩයකි. එය ලා කහ පැහැයට හා මෘදු තිත්ත රසයට දායක වේ.",
+    "bn": "ক্যামোমাইল ও পার্সলেতে পাওয়া ফ্ল্যাভোনয়েড। এটি ফ্যাকাশে হলুদ আভা ও হালকা তিক্ততায় অবদান রাখে।"
    }
   },
   {
@@ -18220,7 +18732,8 @@ window.TEAFaiGlossary = {
     "fi": "Luteoliini",
     "sv": "Luteolin",
     "yue": "木犀草素",
-    "si": "ලුටියොලින්"
+    "si": "ලුටියොලින්",
+    "bn": "লুটিওলিন"
    },
    "def": {
     "ko": "국화·셀러리·들깨 등에 들어 있는 플라보노이드입니다. 노란빛 색소이기도 해 차의 색과 쓴맛에 영향을 줍니다.",
@@ -18253,7 +18766,8 @@ window.TEAFaiGlossary = {
     "fi": "Flavonoidi krysanteemissa, sellerissä ja perillassa. Se on myös keltainen pigmentti, joka vaikuttaa juoman väriin ja kitkeryyteen.",
     "sv": "En flavonoid i krysantemum, selleri och perilla. Den är också ett gult pigment som påverkar brygdens färg och bitterhet.",
     "yue": "菊花、芹菜、紫蘇等入面嘅黃酮類。佢亦係黃色色素，會影響茶湯嘅顏色同苦味。",
-    "si": "ක්‍රිසන්තමම්, සැල්දිරි හා පෙරිල්ලාහි දක්නට ලැබෙන ෆ්ලේවනොයිඩයකි. එය කහ වර්ණකයක්ද වන අතර පෙරීමේ වර්ණයට හා තිත්ත රසයට බලපායි."
+    "si": "ක්‍රිසන්තමම්, සැල්දිරි හා පෙරිල්ලාහි දක්නට ලැබෙන ෆ්ලේවනොයිඩයකි. එය කහ වර්ණකයක්ද වන අතර පෙරීමේ වර්ණයට හා තිත්ත රසයට බලපායි.",
+    "bn": "চন্দ্রমল্লিকা, সেলারি ও পেরিলায় পাওয়া ফ্ল্যাভোনয়েড। এটি হলুদ রঞ্জকও, তৈরি পানীয়ের রঙ ও তিক্ততাকে প্রভাবিত করে।"
    }
   },
   {
@@ -18291,7 +18805,8 @@ window.TEAFaiGlossary = {
     "fi": "Seskviterpeenilaktoni",
     "sv": "Seskviterpenlakton",
     "yue": "倍半萜內酯",
-    "si": "සෙස්ක්විටර්පීන් ලැක්ටෝන්"
+    "si": "සෙස්ක්විටර්පීන් ලැක්ටෝන්",
+    "bn": "সেসকুইটারপিন ল্যাক্টোন"
    },
    "def": {
     "ko": "민들레·치커리·국화과 식물에 많은 쓴맛 성분 무리입니다. 차의 쌉싸름한 맛을 만드는 대표 성분입니다.",
@@ -18324,7 +18839,8 @@ window.TEAFaiGlossary = {
     "fi": "Kitkerien yhdisteiden ryhmä, yleinen voikukassa, sikurissa ja muissa asterikasveissa. Ne ovat juoman kitkerän maun pääasiallinen lähde.",
     "sv": "En grupp bittra föreningar som är vanlig i maskros, cikoria och andra korgblommiga växter. De är en huvudkälla till brygdens bittra smak.",
     "yue": "蒲公英、菊苣等菊科植物入面常見嘅苦味成分群。係茶湯苦味嘅主要來源之一。",
-    "si": "ඩැන්ඩලියන්, චිකරි හා අනෙකුත් ඇස්ටර් පවුලේ ශාකවල බහුල තිත්ත සංයෝග සමූහයකි. ඒවා පෙරීමේ තිත්ත රසයේ ප්‍රධාන මූලාශ්‍රයකි."
+    "si": "ඩැන්ඩලියන්, චිකරි හා අනෙකුත් ඇස්ටර් පවුලේ ශාකවල බහුල තිත්ත සංයෝග සමූහයකි. ඒවා පෙරීමේ තිත්ත රසයේ ප්‍රධාන මූලාශ්‍රයකි.",
+    "bn": "ড্যান্ডেলিয়ন, চিকোরি ও অন্যান্য অ্যাস্টার পরিবারের গাছে সাধারণ তিক্ত যৌগের দল। সেগুলো তৈরি পানীয়ের তিক্ত স্বাদের প্রধান উৎস।"
    }
   },
   {
@@ -18362,7 +18878,8 @@ window.TEAFaiGlossary = {
     "fi": "Fagopyriini",
     "sv": "Fagopyrin",
     "yue": "蕎麥素",
-    "si": "ෆැගොපිරින්"
+    "si": "ෆැගොපිරින්",
+    "bn": "ফ্যাগোপাইরিন"
    },
    "def": {
     "ko": "메밀에 들어 있는 붉은빛 색소 성분입니다. 양이 많을 때 강한 햇빛을 받으면 피부가 예민해질 수 있어 과량은 피하는 편이 좋습니다.",
@@ -18395,7 +18912,8 @@ window.TEAFaiGlossary = {
     "fi": "Punertava pigmenttiyhdiste tattarissa. Suurena määränä voimakkaan auringon kanssa se voi tehdä ihosta herkän, joten liiallisuutta on syytä välttää.",
     "sv": "Rödaktig pigmentförening i bovete. I stor mängd tillsammans med stark sol kan den göra huden känslig, så övermått bör undvikas.",
     "yue": "蕎麥入面帶紅色嘅色素成分。攝取量大又遇強光嗰陣可能令皮膚敏感，所以最好避免過量。",
-    "si": "බක්වීට්හි ඇති රතු පැහැති වර්ණක සංයෝගයකි. විශාල ප්‍රමාණවලින් ශක්තිමත් හිරු එළිය සමඟ එක් වූ විට එය සම සංවේදී කළ හැකි බැවින් අධික වීම වළක්වා ගැනීම හොඳය."
+    "si": "බක්වීට්හි ඇති රතු පැහැති වර්ණක සංයෝගයකි. විශාල ප්‍රමාණවලින් ශක්තිමත් හිරු එළිය සමඟ එක් වූ විට එය සම සංවේදී කළ හැකි බැවින් අධික වීම වළක්වා ගැනීම හොඳය.",
+    "bn": "বাকহুইটে লালচে রঞ্জক যৌগ। বড় পরিমাণে শক্তিশালী সূর্যালোকের সঙ্গে মিললে ত্বক সংবেদনশীল করতে পারে, তাই অতিরিক্ত এড়ানো ভালো।"
    }
   },
   {
@@ -18433,7 +18951,8 @@ window.TEAFaiGlossary = {
     "fi": "Diosgeniini",
     "sv": "Diosgenin",
     "yue": "薯蕷皂苷元",
-    "si": "ඩයොස්ජෙනින්"
+    "si": "ඩයොස්ජෙනින්",
+    "bn": "ডায়োসজেনিন"
    },
    "def": {
     "ko": "호로파·마(야생 얌) 등에 들어 있는 스테로이드 사포닌의 바탕 성분입니다. 쓴맛과 거품이 이는 성질의 배경이 됩니다.",
@@ -18466,7 +18985,8 @@ window.TEAFaiGlossary = {
     "fi": "Sarviapilan ja villijamsin steroidisaponiinien perusyhdiste. Se on niiden kitkeryyden ja vaahtoavuuden taustalla.",
     "sv": "Basföreningen i steroidsaponiner i bockhornsklöver och vild jams. Den ligger till grund för deras bitterhet och skumbildning.",
     "yue": "葫蘆巴、野山藥等入面甾體皂苷嘅基礎成分。係佢哋苦味同起泡性質嘅背景。",
-    "si": "මහදුරු හා වන යැම්හි ස්ටෙරොයිඩ් සැපෝනින්වල පාදක සංයෝගයයි. එය ඒවායේ තිත්ත රසයට හා පෙණ නැංවීමේ ගුණයට පදනම් වේ."
+    "si": "මහදුරු හා වන යැම්හි ස්ටෙරොයිඩ් සැපෝනින්වල පාදක සංයෝගයයි. එය ඒවායේ තිත්ත රසයට හා පෙණ නැංවීමේ ගුණයට පදනම් වේ.",
+    "bn": "মেথি ও বন্য ইয়ামে স্টেরয়েড স্যাপোনিনের ভিত্তি যৌগ। এটি তাদের তিক্ততা ও ফেনা করার গুণের ভিত্তি।"
    }
   }
  ]
