@@ -22,14 +22,7 @@
 
     <!-- 폰트: Pretendard 동적 서브셋(필요한 글리프만 내려받음, font-display: swap).
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
-    <link
-      rel="stylesheet"
-      media="print"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-      onload="this.onload=null;this.media='all'"
-    />
 
     <link rel="stylesheet" href="styles.css?v=1183" />
     <!-- 데이터·스크립트는 미리 받지 않습니다. 첫 화면(껍데기)이 먼저 뜨고,
@@ -922,15 +915,27 @@
             }
           }, wait);
           Promise.all([
-            load("supabase-adapter.js?v=1174"),
             load("i18n.js?v=1217"),
             load("data.js?v=1920")
           ])
-            .then(function () { return load("app.js?v=1236"); })
+            .then(function () { return load("app.js?v=1237"); })
             .then(function () {
-              var idle = window.requestIdleCallback || function (fn) { setTimeout(fn, 300); };
+              var idle = window.requestIdleCallback
+                ? function (fn) { window.requestIdleCallback(fn, { timeout: 2000 }); }
+                : function (fn) { setTimeout(fn, 300); };
               idle(function () {
-                Promise.all([load("sensory.js?v=1"), load("features.js?v=1030")]).then(function () {
+                /* 웹폰트와 서버·관능·스토어 기능은 첫 화면이 뜬 뒤 한가할 때
+                   받습니다. 데이터 파일과 대역폭을 두고 다투지 않게 합니다. */
+                var font = document.createElement("link");
+                font.rel = "stylesheet";
+                font.href = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";
+                document.head.appendChild(font);
+                Promise.all([
+                  load("supabase-adapter.js?v=1174"),
+                  load("sensory.js?v=1"),
+                  load("features.js?v=1030")
+                ]).then(function () {
+                  if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshSensory) window.TeaFaiApp.refreshSensory();
                   if (window.TeaFaiExtra && window.TeaFaiExtra.init) window.TeaFaiExtra.init();
                 });

@@ -4850,7 +4850,7 @@
     var lead = isGroup
       ? '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>"
       : item.photo
-        ? '<span class="tea-thumb"><img data-save-photo="' + esc(item.id) + '" src="' + esc(thumbSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
+        ? '<span class="tea-thumb"><img data-save-photo="' + esc(item.id) + '" src="' + esc(thumbSrc(item.photo)) + '" alt="" loading="lazy" decoding="async" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
@@ -11578,7 +11578,8 @@
       return cafeState.region;
     },
     feature: FEATURE,
-    refreshSensory: refreshSensory
+    refreshSensory: refreshSensory,
+    loadMarkCounts: loadMarkCounts
   };
   try {
     Object.defineProperty(window.TeaFaiApp, "view", {
