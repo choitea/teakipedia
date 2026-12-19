@@ -3773,28 +3773,48 @@
      스크립트 닫기를 막습니다(첫 기록에서 history.back()도 무동작).
      앱(TWA·PWA)을 실제로 끝내는 것은 기록이 없을 때의 기기 뒤로
      가기뿐이므로, 닫기가 막히면 가드를 다시 쌓지 않고 종료를
-     무장한 채 안내를 띄웁니다. 이어서 뒤로 가기를 한 번 더 누르면
-     그대로 나갑니다. 무장은 시간으로 풀지 않습니다(3.5초 안에 뒤로
-     가기를 누르지 않으면 가드가 복원돼 대화창이 다시 뜨는 순환이
-     됐습니다). 화면을 다시 눌러 머물겠다는 뜻이 보일 때만 가드를
-     복원합니다. */
+     무장합니다. 이어서 뒤로 가기를 한 번 더 누르면 그대로 나갑니다.
+     무장 뒤에는 안내 토스트를 띄우지 않습니다(기존 질문 문구를 다시
+     보여주면 대화창이 또 뜬 것처럼 보여 헷갈렸습니다). 무장은
+     시간으로 풀지 않고, 빈 화면을 눌러도 풀지 않습니다(토스트를
+     보고 화면을 누르면 가드가 복원돼 다음 뒤로 가기에서 대화창이
+     다시 뜨는 순환이 됐습니다). 탭·버튼·입력칸처럼 머물겠다는
+     조작을 할 때만 가드를 복원합니다. 나가기 확정 표시는
+     sessionStorage에 잠시 남겨, 되짚는 도중 이전 티키피디아
+     문서로 넘어가도 그 문서가 가드를 쌓지 않고 계속 나가게 합니다. */
+  var EXIT_FLAG_KEY = "teafai.exiting.v1";
+  function exitFlagSet() {
+    try { sessionStorage.setItem(EXIT_FLAG_KEY, String(Date.now())); } catch (e) {}
+  }
+  function exitFlagClear() {
+    try { sessionStorage.removeItem(EXIT_FLAG_KEY); } catch (e) {}
+  }
+  function exitFlagFresh() {
+    try {
+      var t = Number(sessionStorage.getItem(EXIT_FLAG_KEY) || 0);
+      return t > 0 && Date.now() - t < 8000;
+    } catch (e) { return false; }
+  }
   function exitFinish() {
     exitConfirmed = false;
     window.__teafaiExiting = false;
     try { window.close(); } catch (e) {}
-    setTimeout(function () {
-      if (exitDialogOpen || exitConfirmed) return;
-      exitArmed = true;
-      toast(exitText("ask"));
-    }, 300);
+    if (exitDialogOpen || exitConfirmed) return;
+    exitArmed = true;
+    exitFlagClear();
   }
-  function exitDisarm() {
+  function exitDisarm(e) {
     if (!exitArmed) return;
+    /* 빈 화면·토스트를 누른 것은 머물겠다는 뜻이 아닙니다.
+       탭·버튼·링크·입력칸을 눌렀을 때만 가드를 복원합니다. */
+    var t = e && e.target;
+    if (!t || !t.closest ||
+        !t.closest("button, a, input, select, textarea, [role='button']")) return;
     exitArmed = false;
+    exitFlagClear();
     pushExitGuard();
   }
   document.addEventListener("pointerdown", exitDisarm, true);
-  document.addEventListener("keydown", exitDisarm, true);
   function exitStep() {
     if (!exitConfirmed || exitSteps > 100) return;
     exitSteps++;
@@ -3829,12 +3849,18 @@
         "</div>";
       document.body.appendChild(modal);
       modal.querySelectorAll("[data-exit-cancel]").forEach(function (el) {
-        el.addEventListener("click", closeExitDialog);
+        el.addEventListener("click", function () {
+          exitFlagClear();
+          closeExitDialog();
+        });
       });
       modal.querySelector("#exitLeave").addEventListener("click", function () {
         closeExitDialog();
+        exitFlagSet();
         if (history.length <= 1) {
           try { window.close(); } catch (e) {}
+          exitArmed = true;
+          exitFlagClear();
           return;
         }
         exitConfirmed = true;
@@ -3850,10 +3876,33 @@
     document.body.classList.add("modal-open");
     exitDialogOpen = true;
   }
-  pushExitGuard();
+  function exitResume() {
+    if (exitConfirmed || exitArmed || exitDialogOpen) return;
+    if (!exitFlagFresh()) return;
+    exitConfirmed = true;
+    window.__teafaiExiting = true;
+    exitSteps = 0;
+    setTimeout(exitStep, 50);
+  }
+  if (exitFlagFresh()) {
+    /* 나가기를 확정한 뒤 되짚어 온 이전 티키피디아 문서입니다.
+       가드를 쌓지 않고 계속 나갑니다. */
+    exitResume();
+  } else {
+    pushExitGuard();
+  }
+  window.addEventListener("pageshow", function (e) {
+    if (e && e.persisted) exitResume();
+  });
   window.addEventListener("popstate", function (e) {
     if (exitConfirmed) { exitStep(); return; }
-    if (exitArmed) return;
+    if (exitArmed) {
+      /* 무장했는데 내부 기록이 남아 있으면 바닥까지 계속 되짚습니다.
+         바닥이면 history.back()은 무동작이고, 다음 기기 뒤로 가기가
+         앱을 끝냅니다. */
+      try { history.back(); } catch (err) {}
+      return;
+    }
     var st = e.state || {};
     if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
     /* 해시(#guide 등)로 들어온 첫 화면도 여기로 옵니다. 예전에는
