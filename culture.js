@@ -14433,7 +14433,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-storage",
   "img": "images/culture/basics-storage.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "الشاي هش أمام الضوء والرطوبة والهواء والروائح والحرارة. يغطي هذا الدليل القواعد الأساسية للحفاظ على الشاي طازجًا، وكيفية اختيار وعاء محكم الإغلاق، وما يجب الانتباه له مع التبريد، وإحساسًا بمدة بقاء كل نوع.",
