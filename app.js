@@ -10318,7 +10318,57 @@
     return t("comm.typeReview");
   }
 
-  function postHtml(p) {
+  /* 내 시음 리뷰 중 같은 차가 여러 건이면 평가표를 하나로 합쳐 평균으로
+     보여 줍니다(CHOI 지시, 철관음 (안계) 리뷰 2건 스크린샷).
+     가장 최근 글에만 평균 평가표(소수)를 달고, 나머지 같은 차 글은
+     본문·좋아요·삭제는 그대로 두되 평가표만 겹쳐 보여주지 않습니다.
+     신고로 숨긴 글은 평균에서 빼고, 차 상세 관능 평가표의 전체 평균
+     계산은 기존 그대로입니다. */
+  function postRadarTeaKey(p) {
+    if (p.teaId) return "tea:" + p.teaId;
+    if (p.bagId) return "bag:" + p.bagId;
+    var name = String(p.teaName || "").trim();
+    if (!name) return "";
+    var teas = D.teas || [];
+    for (var i = 0; i < teas.length; i++) {
+      if (teas[i].name === name) return "tea:" + teas[i].id;
+    }
+    return "name:" + name;
+  }
+  function isMineForRadar(p) {
+    return isMyPost(p) ||
+      (isOwnerDevice() && String(p.nickname || "").trim() === "관리자");
+  }
+  function myPostRadarGroups(hiddenIds) {
+    var groups = {}, byPostId = {};
+    /* allPosts()는 최신순이라, 그룹에서 처음 만난 글이 가장 최근 글입니다 */
+    allPosts().forEach(function (p) {
+      if (!p || p.seed || p.type !== "review") return;
+      if (isPostHidden(p.id, hiddenIds)) return;
+      if (!isMineForRadar(p)) return;
+      var key = postRadarTeaKey(p);
+      if (!key) return;
+      var scores = normRadar(p.radar, p.flavors);
+      var has = Object.keys(scores).some(function (k) { return scores[k] > 0; });
+      if (!has) return;
+      var g = groups[key];
+      if (!g) g = groups[key] = { count: 0, sum: {}, avg: {}, primaryId: p.id };
+      g.count++;
+      Object.keys(scores).forEach(function (k) {
+        g.sum[k] = (g.sum[k] || 0) + scores[k];
+      });
+      byPostId[p.id] = g;
+    });
+    Object.keys(groups).forEach(function (key) {
+      var g = groups[key];
+      RADAR_GROUPS.forEach(function (grp) { grp.axes.forEach(function (a) {
+        g.avg[a.id] = g.count ? (g.sum[a.id] || 0) / g.count : 0;
+      }); });
+    });
+    return byPostId;
+  }
+
+  function postHtml(p, radarGroup) {
     var react = loadReactions()[p.id] || {};
     var likeN = (p.likes || 0) + (react.like ? 1 : 0);
     var helpN = (p.helpful || 0) + (react.help ? 1 : 0);
@@ -10332,6 +10382,22 @@
     if (p.imagePath && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.postPhotoUrl === "function")
       photoSrc = window.TeaFaiSupabase.postPhotoUrl(p.imagePath);
     else if (p.imageData) photoSrc = p.imageData;
+    var radarBlock;
+    if (radarGroup && radarGroup.count > 1) {
+      radarBlock = radarGroup.primaryId === p.id
+        ? flavorRadarHtml(radarGroup.avg, false, null, true) +
+          '<p class="sensory-note">' +
+          esc(radarText(17).replace("{n}", radarGroup.count)) + "</p>"
+        : "";
+    } else if (radarHas(p.radar)) {
+      radarBlock = flavorRadarHtml(p.radar, false);
+    } else if (normFlavors(p.flavors).length) {
+      radarBlock = '<div class="rec-tags">' + normFlavors(p.flavors).map(function (f) {
+        return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
+      }).join("") + "</div>";
+    } else {
+      radarBlock = "";
+    }
     return (
       '<article class="post' +
       (p.type === "notice" ? " notice" : "") +
@@ -10357,13 +10423,7 @@
       '<p class="post-body">' +
       esc(pv("body", p.body)).replace(/\n/g, "<br />") +
       "</p>" +
-      (radarHas(p.radar)
-        ? flavorRadarHtml(p.radar, false)
-        : normFlavors(p.flavors).length
-          ? '<div class="rec-tags">' + normFlavors(p.flavors).map(function (f) {
-              return '<span class="rec-tag">' + esc(t("flavor." + f)) + "</span>";
-            }).join("") + "</div>"
-          : "") +
+      radarBlock +
       (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
       '<div class="post-foot"><span class="post-nick">' +
       esc(pv("nickname", p.nickname)) +
@@ -10541,7 +10601,10 @@
       renderHiddenNote(hiddenIds);
       return;
     }
-    list.innerHTML = posts.map(postHtml).join("");
+    var radarGroups = myPostRadarGroups(hiddenIds);
+    list.innerHTML = posts.map(function (p) {
+      return postHtml(p, radarGroups[p.id]);
+    }).join("");
     renderHiddenNote(hiddenIds);
   }
 
