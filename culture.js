@@ -19247,7 +19247,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-grades",
   "img": "images/culture/basics-grades.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "black-assam",
    "black-assam-ctc",
