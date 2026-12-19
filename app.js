@@ -3757,7 +3757,6 @@
   var exitConfirmed = false;
   var exitArmed = false;
   var exitStepTimer = null;
-  var exitArmTimer = null;
   var exitSteps = 0;
   /* 나가기 확정 후에는 popstate가 올 때마다 한 칸씩 더 뒤로 갑니다.
      이전 페이지가 있으면 그쪽으로 나가고, 앱 첫 진입 기록이 바닥이면
@@ -3767,7 +3766,10 @@
      앱(TWA·PWA)을 실제로 끝내는 것은 기록이 없을 때의 기기 뒤로
      가기뿐이므로, 닫기가 막히면 가드를 다시 쌓지 않고 종료를
      무장한 채 안내를 띄웁니다. 이어서 뒤로 가기를 한 번 더 누르면
-     그대로 나가고, 누르지 않으면 잠시 뒤 가드를 복원합니다. */
+     그대로 나갑니다. 무장은 시간으로 풀지 않습니다(3.5초 안에 뒤로
+     가기를 누르지 않으면 가드가 복원돼 대화창이 다시 뜨는 순환이
+     됐습니다). 화면을 다시 눌러 머물겠다는 뜻이 보일 때만 가드를
+     복원합니다. */
   function exitFinish() {
     exitConfirmed = false;
     window.__teafaiExiting = false;
@@ -3776,14 +3778,15 @@
       if (exitDialogOpen || exitConfirmed) return;
       exitArmed = true;
       toast(exitText("ask"));
-      if (exitArmTimer) clearTimeout(exitArmTimer);
-      exitArmTimer = setTimeout(function () {
-        if (!exitArmed) return;
-        exitArmed = false;
-        pushExitGuard();
-      }, 3500);
     }, 300);
   }
+  function exitDisarm() {
+    if (!exitArmed) return;
+    exitArmed = false;
+    pushExitGuard();
+  }
+  document.addEventListener("pointerdown", exitDisarm, true);
+  document.addEventListener("keydown", exitDisarm, true);
   function exitStep() {
     if (!exitConfirmed || exitSteps > 100) return;
     exitSteps++;
@@ -3845,7 +3848,8 @@
     if (exitArmed) return;
     var st = e.state || {};
     if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
-    if (location.hash) return;
+    /* 해시(#guide 등)로 들어온 첫 화면도 여기로 옵니다. 예전에는
+       해시가 있으면 그냥 돌아가 가드만 소모되고 대화창이 안 떴습니다. */
     /* 앱을 떠나려는 뒤로 가기 — 가드를 다시 쌓고 종료를 확인합니다 */
     pushExitGuard();
     showExitDialog();
