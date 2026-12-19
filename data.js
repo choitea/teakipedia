@@ -5482,7 +5482,7 @@ window.TEAFaiData = (function () {
         "스콘, 살구·복숭아 타르트, 구운 닭, 견과 쿠키가 어울립니다. 꽃·우디 향과 달콤한 여운이 버터 풍미를 부드럽게 받쳐 주고, 다즐링보다 묵직한 바디가 고기 요리와도 어긋나지 않습니다. 향이 센 매운 양념은 섬세한 꽃향을 덮으니 피하세요.",
         "약 90도에서 3분 우리세요. 우유 없이 마셔야 꽃 향이 살아나고, 오래 우리면 떫음이 앞설 수 있습니다. 공부차식: 개완이나 작은 다관(100~120ml)에 잎 4~5g을 넣고 90~100℃ 물로 첫 포를 20~40초 우려 공도배(숙우)에 모아 잔에 나누세요. 이후 포마다 15~30초씩 늘려 3~5포까지 마시면 서양식으로 한 번에 우릴 때보다 향의 층이 또렷해집니다.",
         "구매 요령: 구매 시 플러시와 다원명을 확인하세요. 잎 상태와 향, 포장의 밀봉 상태도 함께 확인하세요. 보관 방법: 약점은 꽃 향의 휘발과 습기입니다. 밀봉해 서늘하고 어두운 곳에 두세요.",
-        "강그라 캉그라 히마찰프라데시 인도 홍차 정통 제다 GI"
+        "캉그라 캉그라 히마찰프라데시 인도 홍차 정통 제다 GI"
       ],
       en: [
         "Kangra",
@@ -33202,84 +33202,84 @@ window.TEAFaiData = (function () {
     },
     "x": {
       "ko": [
-          "아쌈을 중심으로 케냐·르완다·실론 잎을 섞어 목표 맛을 맞추는 블렌딩이 핵심입니다. 잘게 부순 잎을 써서 빠르게 진하게 우러나게 하고, 해마다 달라지는 수확을 비율 조정으로 맞춥니다.",
-          "아이리쉬 브렉퍼스트는 고정 레시피가 아니라 아쌈을 앞세운 진한 방향의 이름입니다. 아일랜드 안에서는 그저 진한 차로 통하는 경우가 많습니다."
+          "화약차(주차) 녹차를 베이스로 신선한 스피어민트와 설탕을 더하는 것이 핵심입니다. 홍차가 아니라 녹차 베이스이며, 박하는 건조 허브가 아니라 생잎을 씁니다.",
+          "주전자를 높이 들어 작은 잔에 부어 거품을 내는 것이 마그레브식 환대의 형식입니다. 단맛과 박하 향, 녹차의 떫음이 균형을 이루는지가 좋은 잔의 기준입니다."
         ],
       "en": [
-          "The core is blending: Assam at the centre, with Kenyan, Rwandan or Ceylon leaf mixed to hit a target taste. Broken leaf extracts strong and fast, and proportions are adjusted for each year's harvest.",
-          "Irish Breakfast is not a fixed recipe but a name for a strong, Assam-forward direction. Within Ireland it is often simply a good strong cup."
+          "The core is gunpowder green tea with fresh spearmint and sugar. It is a green-tea base, not black tea, and the mint is fresh leaf rather than dried herb.",
+          "Pouring from a height into small glasses to raise a froth is the Maghrebi form of hospitality. Balance among sweetness, mint aroma and the green tea's astringency is the mark of a good glass."
         ],
       "zh-CN": [
-          "核心是拼配：以阿萨姆为中心，混入肯尼亚、卢旺达或锡兰叶以达到目标味道。碎叶萃取快而浓，比例随每年收成调整。",
-          "爱尔兰早餐茶不是固定配方，而是以阿萨姆为先的浓强方向之名。在爱尔兰国内往往只是一杯浓茶。"
+          "核心是以珠茶绿茶为底，加入新鲜留兰香薄荷与糖。这是绿茶底，不是红茶；薄荷用鲜叶而非干草药。",
+          "高冲入小杯起泡是马格里布式的待客形式。甜味、薄荷香与绿茶涩感是否平衡，是判断一杯好坏的标准。"
         ],
       "zh-TW": [
-          "核心是拼配：以阿薩姆為中心，混入肯亞、盧安達或錫蘭葉以達到目標味道。碎葉萃取快而濃，比例隨每年收成調整。",
-          "愛爾蘭早餐茶不是固定配方，而是以阿薩姆為先的濃強方向之名。在愛爾蘭國內往往只是一杯濃茶。"
+          "核心是以珠茶綠茶為底，加入新鮮綠薄荷與糖。這是綠茶底，不是紅茶；薄荷用鮮葉而非乾草藥。",
+          "高沖入小杯起泡是馬格里布式的待客形式。甜味、薄荷香與綠茶澀感是否平衡，是判斷一杯好壞的標準。"
         ]
     },
     "ko": {
       "name": "마그레브 (모로코 민트)",
-      "oneLine": "아쌈을 앞세워 진하게 설계한 홍차 블렌드로, 깊은 몰트 향이 우유를 넣어도 남습니다.",
+      "oneLine": "화약차 녹차에 신선한 박하와 설탕을 더해 높이 부어 거품을 내는 마그레브의 민트차 — 뜨겁게 마셔도 박하의 청량함이 살아 있습니다.",
       "oxidation": "약 5% (녹차 베이스)",
       "ratioNote": "200ml에 4g, 박하 한 줌·설탕은 취향껏",
       "rounds": "3회",
       "steepBasis": "85도에서 2분, 박하와 설탕을 넣고 다시 1분. 주전자를 높이 들어 부어 거품을 냅니다.",
-      "origin": "아일랜드의 진한 차 취향에서 나온 블렌드 이름입니다. 원료는 아쌈을 중심으로 케냐·르완다·실론 잎이 섞이며 고정 레시피는 없습니다.",
+      "origin": "모로코·알제리·튀니지 등 마그레브 지역의 민트차입니다. 베이스는 중국 화약차(주차) 녹차이며, 현지에서 딴 신선한 스피어민트와 설탕을 더합니다.",
       "process": "화약차를 짧게 우리고 박하·설탕을 더한 뒤 높이 부어 섞습니다.",
       "story": "19세기 이후 유럽을 거쳐 들어온 중국 녹차가 모로코의 민트차로 자리 잡았습니다.",
-      "flavor": "짙은 수색과 몰트 향, 또렷한 떫음이 특징입니다. 우유를 넣으면 질감이 부드러워지고 몰트의 단맛이 앞으로 나옵니다.",
+      "flavor": "박하의 맑고 달큰한 향이 먼저 오르고, 녹차의 풀 향과 떫음이 아래에서 골격을 만들며, 진한 단맛이 전체를 둥글게 감쌉니다.",
       "pairing": "꿀이나 설탕을 곁들인 단 과자, 쿠스쿠스 요리, 양고기 요리와 어울립니다. 박하의 청량함과 진한 단맛이 기름진 식사 뒤 입안을 시원하게 씻어 주고, 녹차의 풀 향이 민트 아래에서 균형을 잡아 줍니다. 섬세한 생선 요리와는 민트 향이 앞섭니다.",
-      "brewTip": "95~100℃에서 약 4분 우리세요. 우유를 넣을 계획이면 시간을 늘리기보다 잎을 조금 더 넣는 편이 쓴맛을 줄입니다. 공부차식: 개완이나 작은 다관(110~130ml)에 잎 3~4g을 넣고 85~95℃ 물로 세차 없이 첫 포를 20~40초 우려 공도배(숙우)에 모아 잔에 나누세요. 가향은 첫 포의 향이 가장 화사하니 이후 포마다 15~30초씩 늘려 3~4포까지 마시는 것이 좋습니다.",
-      "keep": "구매 요령: 베이스 차의 종류와 가향 재료·향료 표기, 제조일을 확인하고, 향이 지나치게 강하지 않으며 재료 상태가 고른 제품을 고르세요. 개봉 뒤 빨리 마실 수 있는 양만 사세요. 보관 방법: 습기와 냄새를 피해 밀봉해 두세요. 잘게 부순 잎은 향이 빨리 평평해지므로 개봉 후 오래 두지 않는 편이 좋습니다.",
+      "brewTip": "85℃에서 짧게 우리고 박하는 마지막에 넣어 향을 살리세요. 주전자를 높이 들어 부으면 거품이 생기고 설탕이 고르게 섞입니다. 공부차식: 작은 다관에 화약차 3~4g을 넣고 80~85℃ 물로 첫 포를 20~30초 우려 공도배(숙우)에 모아 잔에 나누세요. 박하와 설탕은 잔마다 취향껏 더하시면 됩니다.",
+      "keep": "구매 요령: 베이스 차의 종류와 가향 재료·향료 표기, 제조일을 확인하고, 향이 지나치게 강하지 않으며 재료 상태가 고른 제품을 고르세요. 개봉 뒤 빨리 마실 수 있는 양만 사세요. 보관 방법: 습기와 냄새를 피해 밀봉해 두세요. 박하는 마실 때마다 신선한 잎을 쓰세요.",
       "keywords": "모로코 민트 모로코 민트티 박하 화약차 마그레브"
     },
     "en": {
       "name": "Maghreb (Moroccan Mint)",
-      "oneLine": "A black-tea blend designed strong with Assam in front; its deep malt remains even with milk.",
+      "oneLine": "Maghrebi mint tea: Chinese gunpowder green tea poured from a height with fresh mint and sugar — cool mint over deep sweetness, refreshing even hot.",
       "oxidation": "about 5% (green base)",
       "ratioNote": "4 g to 200 ml; a handful of mint and sugar to taste",
       "rounds": "3 infusions",
       "steepBasis": "85 °C for 2 minutes, then mint and sugar for another minute; pour high to froth.",
-      "origin": "A blend name from Ireland's taste for strong tea. Assam is central, mixed with Kenyan, Rwandan or Ceylon leaf, with no fixed recipe.",
+      "origin": "Morocco, Algeria and Tunisia, on a Chinese gunpowder green-tea base with fresh local spearmint and sugar.",
       "process": "Gunpowder brewed briefly, mint and sugar added, then poured from a height.",
       "story": "Chinese green tea arrived via Europe from the 19th century and became Morocco's mint tea.",
-      "flavor": "Deep colour, malt aroma and clear astringency. With milk the texture softens and malt sweetness comes forward.",
+      "flavor": "Cool mint, deep sugar and green-tea grass — refreshing even served hot.",
       "pairing": "Sweet pastries with honey or sugar, couscous dishes and lamb suit it. The mint's coolness and deep sugar rinse the palate refreshingly after a rich meal, while the green tea's grass note balances beneath the mint. Beside delicate fish, the mint takes the lead.",
-      "brewTip": "Brew about four minutes at 95–100 °C. If taking milk, add a little more leaf rather than extending time, to limit bitterness.",
-      "keep": "Keep sealed away from moisture and odours. Broken leaf loses aroma quickly, so do not keep it long after opening.",
+      "brewTip": "Brew briefly at 85 °C and add the mint last so its aroma survives. Pouring from a height froths the tea and mixes the sugar evenly.",
+      "keep": "Keep sealed away from moisture and odours. Use fresh mint each time.",
       "keywords": "Moroccan mint tea gunpowder Maghreb spearmint"
     },
     "zh-CN": {
       "name": "马格里布（摩洛哥薄荷）",
-      "oneLine": "以阿萨姆为先、设计浓强的红茶拼配，深沉麦芽香加奶后仍在。",
+      "oneLine": "马格里布薄荷茶：中国珠茶加鲜薄荷与糖，高冲起泡——薄荷清凉压住浓甜，热饮也爽口。",
       "oxidation": "约5%（绿茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖随口味",
       "rounds": "3泡",
       "steepBasis": "85度泡2分钟，加薄荷与糖再泡1分钟，高冲起泡。",
-      "origin": "源自爱尔兰浓茶口味的拼配名称。以阿萨姆为中心，混肯尼亚、卢旺达或锡兰叶，无固定配方。",
+      "origin": "摩洛哥、阿尔及利亚、突尼斯，茶底为中国浙江珠茶绿茶，加当地鲜薄荷与糖。",
       "process": "珠茶短泡后加薄荷与糖，再高冲混合。",
       "story": "19世纪后经欧洲传入的中国绿茶，成为摩洛哥的薄荷茶。",
-      "flavor": "汤色深、麦芽香、涩感分明。加奶后质地变柔，麦芽甜向前。",
+      "flavor": "薄荷清凉、甜度高，带绿茶青草香。",
       "pairing": "蜂蜜或糖的甜味糕点、古斯米菜肴和羊肉都很适合。薄荷的清凉与深厚的糖分在丰盛一餐后清爽地漱清口腔，绿茶的青草气息在薄荷之下平衡。在精致鱼类旁，薄荷会占上风。",
-      "brewTip": "以95~100℃泡约四分钟。若加奶，宜多投茶而非延长时间，以减少苦味。",
-      "keep": "密封避潮、避异味。碎叶香气散失快，开封后不宜久存。",
+      "brewTip": "85度短泡，薄荷最后放，保留香气。高冲可起泡并让糖混合均匀。",
+      "keep": "密封避潮、避异味。薄荷宜现摘现用。",
       "keywords": "摩洛哥薄荷茶 珠茶 马格里布 薄荷"
     },
     "zh-TW": {
       "name": "馬格里布（摩洛哥薄荷）",
-      "oneLine": "以阿薩姆為先、設計濃強的紅茶拼配，深沉麥芽香加奶後仍在。",
+      "oneLine": "馬格里布薄荷茶：中國珠茶加鮮薄荷與糖，高沖起泡——薄荷清涼壓住濃甜，熱飲也爽口。",
       "oxidation": "約5%（綠茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖隨口味",
       "rounds": "3泡",
       "steepBasis": "85度泡2分鐘，加薄荷與糖再泡1分鐘，高衝起泡。",
-      "origin": "源自愛爾蘭濃茶口味的拼配名稱。以阿薩姆為中心，混肯亞、盧安達或錫蘭葉，無固定配方。",
+      "origin": "摩洛哥、阿爾及利亞、突尼西亞，茶底為中國浙江珠茶綠茶，加當地鮮薄荷與糖。",
       "process": "珠茶短泡後加薄荷與糖，再高衝混合。",
       "story": "19世紀後經歐洲傳入的中國綠茶，成為摩洛哥的薄荷茶。",
-      "flavor": "湯色深、麥芽香、澀感分明。加奶後質地變柔，麥芽甜向前。",
+      "flavor": "薄荷清涼、甜度高，帶綠茶青草香。",
       "pairing": "淋上蜂蜜或糖的甜點心、庫斯庫斯料理和羊肉都很合適。薄荷的清涼與深沉的糖分能在豐盛的一餐後清新地洗淨味蕾,綠茶的青草香在薄荷之下取得平衡。在精緻的魚旁,薄荷會佔上風。",
-      "brewTip": "以95~100℃泡約四分鐘。若加奶，宜多投茶而非延長時間，以減少苦味。",
-      "keep": "密封避潮、避異味。碎葉香氣散失快，開封後不宜久存。",
+      "brewTip": "85度短泡，薄荷最後放，保留香氣。高沖可起泡並讓糖混合均勻。",
+      "keep": "密封避潮、避異味。薄荷宜現摘現用。",
       "keywords": "摩洛哥薄荷茶 珠茶 馬格里布 薄荷"
     },
     "originCountryCode": "ma"
@@ -47099,7 +47099,7 @@ window.TEAFaiData = (function () {
   "x": {
     "ko": [
       "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
-      "히마찰 프라데시 차의 중심은 강그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 강그라를 비롯한 주 전체 산지를 묶은 것입니다."
+      "히마찰 프라데시 차의 중심은 캉그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 캉그라를 비롯한 주 전체 산지를 묶은 것입니다."
     ],
     "en": [
       "Orthodox black-tea making: withering, rolling, oxidation, drying.",
@@ -47116,14 +47116,14 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "히마찰 프라데시",
-    "oneLine": "눈 산맥 아래 강그라 계곡을 중심으로 한 히말라야 서쪽의 홍차 — 꽃 향과 부드러운 단맛입니다.",
+    "oneLine": "눈 산맥 아래 캉그라 계곡을 중심으로 한 히말라야 서쪽의 홍차 — 꽃 향과 부드러운 단맛입니다.",
     "oxidation": "100%",
     "ratioNote": "200ml에 3g",
     "rounds": "2회",
     "steepBasis": "95도에서 3분, 두 번째도 3분.",
-    "origin": "인도 히마찰 프라데시 강그라 계곡과 만디 일대, 다울라다르 산맥 남쪽 기슭입니다.",
+    "origin": "인도 히마찰 프라데시 캉그라 계곡과 만디 일대, 다울라다르 산맥 남쪽 기슭입니다.",
     "process": "위조 → 유념 → 산화 → 건조의 정통 홍차 제법으로 만듭니다.",
-    "story": "히마찰 프라데시 차의 중심은 강그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 강그라를 비롯한 주 전체 산지를 묶은 것입니다.",
+    "story": "히마찰 프라데시 차의 중심은 캉그라 계곡입니다. 19세기 영국인이 차를 심은 뒤 지진과 쇠퇴를 겪었지만, 전량 정통 제다로 만드는 잎차로 다시 이름을 얻었습니다. 이 항목은 캉그라를 비롯한 주 전체 산지를 묶은 것입니다.",
     "flavor": "꽃과 마른 나무 향, 맥아의 단맛과 달콤한 여운. 다즐링보다 온순한 향.",
     "pairing": "스콘, 살구·복숭아 타르트, 견과 쿠키와 잘 맞습니다. 꽃 향과 달콤한 여운이 버터 풍미를 부드럽게 받쳐 줍니다. 향이 센 매운 양념은 섬세한 꽃향을 덮으니 피하세요.",
     "brewTip": "95도에서 3분. 첫물은 향이 가장 맑으니 시간을 지키세요. 공부차식: 개완이나 작은 다관(100~120ml)에 잎 4~5g을 넣고 90~100℃ 물로 첫 포를 20~40초 우려 공도배(숙우)에 모아 잔에 나누세요. 이후 포마다 15~30초씩 늘려 3~5포까지 마시면 서양식으로 한 번에 우릴 때보다 향의 층이 또렷해집니다.",
