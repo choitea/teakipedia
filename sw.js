@@ -2,8 +2,11 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v1920";
+var CACHE = "teafai-v1921";
 var DATA_PREFIX = "data/";
+/* 배포로 CACHE가 바뀌어도 지우지 않는 런타임 캐시 — 언어팩·지연 로딩 파일이
+   배포마다 다시 받아지지 않게 따로 둡니다 */
+var RUNTIME = "teafai-runtime-v1";
 var ASSETS = [
   "./",
   "./index.html",
@@ -61,9 +64,7 @@ self.addEventListener("install", function (event) {
     caches
       .open(CACHE)
       .then(function (cache) {
-        return cache.addAll(
-          ASSETS.map(function (u) { return new Request(u, { cache: "reload" }); })
-        );
+        return cache.addAll(ASSETS);
       })
       .then(function () {
         return self.skipWaiting();
@@ -78,7 +79,7 @@ self.addEventListener("activate", function (event) {
       .then(function (keys) {
         return Promise.all(
           keys.map(function (key) {
-            if (key !== CACHE) return caches.delete(key);
+            if (key !== CACHE && key !== RUNTIME) return caches.delete(key);
             return null;
           })
         );
@@ -108,7 +109,7 @@ self.addEventListener("fetch", function (event) {
   // 파트너·추천 데이터는 stale-while-revalidate (프리캐시에는 넣지 않습니다)
   if (url.pathname.indexOf(DATA_PREFIX) >= 0) {
     event.respondWith(
-      caches.open(CACHE).then(function (cache) {
+      caches.open(RUNTIME).then(function (cache) {
         return cache.match(req).then(function (hit) {
           var fresh = fetch(req, { cache: "no-store" })
             .then(function (res) {
@@ -133,13 +134,39 @@ self.addEventListener("fetch", function (event) {
   // 캐시를 먼저 주어 재방문 때 네트워크 확인 없이 바로 뜨게 합니다.
   if (url.searchParams.has("v")) {
     event.respondWith(
-      caches.open(CACHE).then(function (cache) {
+      caches.match(req).then(function (hit) {
+        if (hit) return hit;
+        return fetch(req).then(function (res) {
+          if (res && res.status === 200 && res.type === "basic") {
+            var copy = res.clone();
+            caches.open(RUNTIME).then(function (cache) { cache.put(req, copy); });
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
+  // 언어팩·지연 로딩 파일은 캐시를 먼저 주고 뒤에서 갱신합니다.
+  // 프리캐시에는 없으며, 런타임 캐시에 남아 배포가 잦아도 다시 받지 않습니다.
+  if (/\/(data_[a-z-]+|reading([_-][a-z0-9-]+)?|culture|glossary)\.js$/.test(url.pathname)) {
+    event.respondWith(
+      caches.open(RUNTIME).then(function (cache) {
         return cache.match(req).then(function (hit) {
-          if (hit) return hit;
-          return fetch(req).then(function (res) {
-            if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
-            return res;
-          });
+          var fresh = fetch(req, { cache: "no-cache" })
+            .then(function (res) {
+              if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
+              return res;
+            })
+            .catch(function () {
+              return hit || Response.error();
+            });
+          if (hit) {
+            event.waitUntil(fresh);
+            return hit;
+          }
+          return fresh;
         });
       })
     );
@@ -154,7 +181,7 @@ self.addEventListener("fetch", function (event) {
       .then(function (res) {
         if (res && res.status === 200 && res.type === "basic") {
           var copy = res.clone();
-          caches.open(CACHE).then(function (cache) {
+          caches.open(RUNTIME).then(function (cache) {
             cache.put(req, copy);
           });
         }
