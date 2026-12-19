@@ -434,38 +434,38 @@
      키가 아직 없으면 함수가 not_configured를 돌려주고 "준비 중" 안내가
      나옵니다. */
   var CAM_I18N = {
-    ko:{prep:"사진 인식은 준비 중이에요.",tip:"포장의 글자·라벨·로고가 잘 보이게 찍어주세요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 무료 회원 하루 1회, 다우 회원 5회, 다실 회원 10회, 다원 회원 15회까지 쓸 수 있어요.",remain:"오늘 남은 횟수: {n}회",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?"},
-    en:{prep:"Photo recognition is being prepared.",tip:"Please take the photo so the text, label, and logo on the package are clearly visible.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Free 1/day, Tea Friend 5/day, Tea House 10/day, Maker 15/day.",remain:"Remaining today: {n}",ocr:"Text read from the photo",cand:"Is this the tea?"},
-    "zh-CN":{prep:"照片识别正在准备中。",tip:"请拍摄时让包装上的文字、标签和标志清晰可见。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：免费会员每天1次，个人会员5次，茶馆会员10次，制茶会员15次。",remain:"今天剩余次数：{n}次",ocr:"从照片中读取的文字",cand:"是这款茶吗？"},
-    "zh-TW":{prep:"照片辨識正在準備中。",tip:"請拍攝時讓包裝上的文字、標籤和標誌清晰可見。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：免費會員每天1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今天剩餘次數：{n}次",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？"},
-    ja:{prep:"写真認識は準備中です。",tip:"パッケージの文字・ラベル・ロゴがはっきり見えるように撮影してください。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は無料会員1日1回、個人会員5回、茶館会員10回、メーカー会員15回まで使えます。",remain:"本日の残り回数：{n}回",ocr:"写真から読み取った文字",cand:"このお茶ですか？"},
-    yue:{prep:"相片辨識準備緊。",tip:"影相嗰陣，請令包裝上面嘅文字、標籤同標誌清晰可見。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：免費會員每日1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今日剩餘次數：{n}次",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？"},
-    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है।",tip:"कृपया फ़ोटो ऐसे लें कि पैकेज पर लिखा टेक्स्ट, लेबल और लोगो साफ़ दिखे।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: मुफ़्त सदस्य 1/दिन, व्यक्तिगत सदस्य 5/दिन, चायघर सदस्य 10/दिन, निर्माता सदस्य 15/दिन।",remain:"आज शेष: {n} बार",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?"},
-    th:{prep:"การจดจำภาพกำลังเตรียมอยู่",tip:"โปรดถ่ายภาพให้เห็นตัวอักษร ฉลาก และโลโก้บนบรรจุภัณฑ์ชัดเจน",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกฟรี 1 ครั้ง/วัน สมาชิกส่วนบุคคล 5 ครั้ง/วัน สมาชิกร้านชา 10 ครั้ง/วัน สมาชิกผู้ผลิต 15 ครั้ง/วัน",remain:"เหลือวันนี้: {n} ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?"},
-    vi:{prep:"Nhận diện ảnh đang được chuẩn bị.",tip:"Hãy chụp sao cho chữ, nhãn và logo trên bao bì hiện rõ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên miễn phí 1 lần/ngày, thành viên cá nhân 5 lần/ngày, thành viên quán trà 10 lần/ngày, thành viên nhà sản xuất 15 lần/ngày.",remain:"Còn lại hôm nay: {n} lần",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?"},
-    ar:{prep:"التعرف على الصور قيد التحضير.",tip:"يرجى التقاط الصورة بحيث يظهر النص والملصق والشعار على العبوة بوضوح.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو المجاني مرة واحدة يوميًا، العضو الشخصي 5 مرات، عضو بيت الشاي 10 مرة، عضو الصانع 15 مرة.",remain:"المتبقي اليوم: {n} مرة",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟"},
-    ind:{prep:"Pengenalan foto sedang disiapkan.",tip:"Ambil foto agar teks, label, dan logo pada kemasan terlihat jelas.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota gratis 1 kali/hari, anggota personal 5 kali/hari, anggota kedai teh 10 kali/hari, anggota produsen 15 kali/hari.",remain:"Sisa hari ini: {n} kali",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?"},
-    tur:{prep:"Fotoğraf tanıma hazırlanıyor.",tip:"Lütfen fotoğrafı, ambalajdaki yazı, etiket ve logo net görünecek şekilde çekin.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: ücretsiz üye günde 1, kişisel üye 5, çay evi üyesi 10, üretici üye 15.",remain:"Bugün kalan: {n} hak",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?"},
-    es:{prep:"El reconocimiento de fotos se está preparando.",tip:"Toma la foto de modo que el texto, la etiqueta y el logotipo del envase se vean con claridad.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro gratuito 1/día, miembro personal 5/día, casa de té 10/día, productor 15/día.",remain:"Restantes hoy: {n}",ocr:"Texto leído de la foto",cand:"¿Es este té?"},
-    fr:{prep:"La reconnaissance photo est en préparation.",tip:"Prenez la photo de façon à ce que le texte, l'étiquette et le logo de l'emballage soient bien visibles.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre gratuit 1/jour, membre personnel 5/jour, maison de thé 10/jour, producteur 15/jour.",remain:"Restant aujourd'hui : {n}",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?"},
-    ms:{prep:"Pengecaman foto sedang disediakan.",tip:"Ambil foto supaya teks, label dan logo pada bungkusan kelihatan jelas.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli percuma 1 kali/hari, ahli peribadi 5 kali/hari, ahli rumah teh 10 kali/hari, ahli pengeluar 15 kali/hari.",remain:"Baki hari ini: {n} kali",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?"},
-    de:{prep:"Die Fotoerkennung wird vorbereitet.",tip:"Bitte fotografieren Sie so, dass Text, Etikett und Logo auf der Verpackung gut sichtbar sind.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: kostenloses Mitglied 1/Tag, persönliches Mitglied 5/Tag, Teehaus-Mitglied 10/Tag, Hersteller-Mitglied 15/Tag.",remain:"Heute übrig: {n}",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?"},
-    ru:{prep:"Распознавание по фото готовится.",tip:"Сфотографируйте так, чтобы текст, этикетка и логотип на упаковке были хорошо видны.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: бесплатный участник — 1 раз в день, личный участник — 5 раз, чайный дом — 10, производитель — 15.",remain:"Осталось сегодня: {n}",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?"},
-    pt:{prep:"O reconhecimento de fotos está sendo preparado.",tip:"Tire a foto de forma que o texto, o rótulo e o logotipo da embalagem fiquem bem visíveis.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro gratuito 1/dia, membro pessoal 5/dia, casa de chá 10/dia, produtor 15/dia.",remain:"Restantes hoje: {n}",ocr:"Texto lido da foto",cand:"É este chá?"},
-    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu.",tip:"Zrób zdjęcie tak, aby tekst, etykieta i logo na opakowaniu były wyraźnie widoczne.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek bezpłatny 1 dziennie, członek osobisty 5 dziennie, herbaciarnia 10 dziennie, producent 15 dziennie.",remain:"Pozostało dziś: {n}",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?"},
-    nl:{prep:"Fotoherkenning wordt voorbereid.",tip:"Maak de foto zo dat de tekst, het etiket en het logo op de verpakking goed zichtbaar zijn.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: gratis lid 1 per dag, persoonlijk lid 5 per dag, theehuis-lid 10 per dag, producent-lid 15 per dag.",remain:"Vandaag over: {n}",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?"},
-    mn:{prep:"Зураг таних функц бэлтгэгдэж байна.",tip:"Савлагаан дээрх бичиг, шошго, лого тодорхой харагдахаар зураг аваарай.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: үнэгүй гишүүн өдөрт 1, хувийн гишүүн 5, цайны газар 10, үйлдвэрлэгч 15.",remain:"Өнөөдөр үлдсэн: {n}",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?"},
-    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။",tip:"ထုပ်ပိုးမှုပေါ်ရှိ စာသား၊ တံဆိပ်နှင့် လိုဂိုတို့ ရှင်းလင်းစွာ မြင်ရအောင် ဓာတ်ပုံရိုက်ပါ။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- အခမဲ့အသင်းဝင် တစ်နေ့ ၁ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင် ၅ ကြိမ်၊ လက်ဖက်ရည်ဆိုင် အသင်းဝင် ၁၀ ကြိမ်၊ ထုတ်လုပ်သူ အသင်းဝင် ၁၅ ကြိမ်။",remain:"ယနေ့ ကျန်ရှိသည်: {n} ကြိမ်",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?"},
-    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។",tip:"សូមថតរូបឱ្យអក្សរ ស្លាក និងនិមិត្តសញ្ញានៅលើកញ្ចប់មើលឃើញច្បាស់។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ ហាងតែ ១០ ដង/ថ្ងៃ អ្នកផលិត ១៥ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?"},
-    da:{prep:"Fotogenkendelse er under forberedelse.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag, tehus-medlem 10/dag, producent-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?"},
-    fi:{prep:"Kuvantunnistus on valmisteilla.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä, teehuonejäsen 10/päivä, valmistajajäsen 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?"},
-    it:{prep:"Il riconoscimento fotografico è in preparazione.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno, sala da tè 10/giorno, produttore 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?"},
-    sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"},
-    he:{prep:"זיהוי התמונות בהכנה.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, חבר אישי 5 ביום, בית תה 10 ביום, יצרן 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?"},
-    tl:{prep:"Inihahanda ang pagkilala sa larawan.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, personal na miyembro 5/araw, bahay-tsaa 10/araw, gumagawa 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"},
-    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?"},
-    si:{"cand":"මෙය එම තේ වර්ගයද?","limit":"ඔබ අද ඡායාරූප හඳුනා ගැනීමේ සීමාව භාවිතා කර ඇත. කරුණාකර හෙට නැවත උත්සාහ කරන්න.","ocr":"ඡායාරූපයෙන් කියවූ පෙළ","prep":"ඡායාරූප හඳුනා ගැනීම සූදානම් කරමින් පවතී.","privacy":"ඔබේ ඡායාරූපය හඳුනා ගැනීම සඳහා පමණක් භාවිතා කරන අතර ගබඩා නොකෙරේ. ඡායාරූප හඳුනා ගැනීමේ සීමා: නොමිලේ දිනකට 1, තේ මිතුරා දිනකට 5, තේ ශාලාව දිනකට 10, තේ වත්ත දිනකට 15.","remain":"අද ඉතිරි: {n}","tip":"කරුණාකර ඇසුරුමේ පෙළ, ලේබලය සහ ලාංඡනය පැහැදිලිව පෙනෙන පරිදි ඡායාරූපය ගන්න."},
-    bn:{"prep":"ছবি শনাক্তকরণ প্রস্তুত করা হচ্ছে।","tip":"অনুগ্রহ করে এমনভাবে ছবি তুলুন যাতে প্যাকেজের লেখা, লেবেল ও লোগো স্পষ্ট দেখা যায়।","limit":"আজকের ছবি শনাক্তকরণের সীমা শেষ হয়ে গেছে। অনুগ্রহ করে আগামীকাল আবার চেষ্টা করুন।","privacy":"আপনার ছবি শুধু শনাক্তকরণের জন্যই ব্যবহৃত হয় এবং সংরক্ষণ করা হয় না। ছবি শনাক্তকরণের সীমা: ফ্রি প্রতিদিন 1 বার, চা বন্ধু প্রতিদিন 5 বার, চা-ঘর প্রতিদিন 10 বার, নির্মাতা প্রতিদিন 15 বার।","remain":"আজ বাকি: {n}","ocr":"ছবি থেকে পড়া লেখা","cand":"এটাই কি সেই চা?"}
+    ko:{prep:"사진 인식은 준비 중이에요.",tip:"포장의 글자·라벨·로고가 잘 보이게 찍어주세요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 무료 회원 하루 1회, 다우 회원 5회, 다실 회원 10회, 다원 회원 15회까지 쓸 수 있어요.",remain:"오늘 남은 횟수: {n}회",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?",trans:"내 언어로 번역",similar:"비슷한 차 선택"},
+    en:{prep:"Photo recognition is being prepared.",tip:"Please take the photo so the text, label, and logo on the package are clearly visible.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Free 1/day, Tea Friend 5/day, Tea House 10/day, Maker 15/day.",remain:"Remaining today: {n}",ocr:"Text read from the photo",cand:"Is this the tea?",trans:"Translated for you",similar:"Similar teas"},
+    "zh-CN":{prep:"照片识别正在准备中。",tip:"请拍摄时让包装上的文字、标签和标志清晰可见。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：免费会员每天1次，个人会员5次，茶馆会员10次，制茶会员15次。",remain:"今天剩余次数：{n}次",ocr:"从照片中读取的文字",cand:"是这款茶吗？",trans:"译成你的语言",similar:"相似的茶"},
+    "zh-TW":{prep:"照片辨識正在準備中。",tip:"請拍攝時讓包裝上的文字、標籤和標誌清晰可見。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：免費會員每天1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今天剩餘次數：{n}次",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？",trans:"譯成你的語言",similar:"相似的茶"},
+    ja:{prep:"写真認識は準備中です。",tip:"パッケージの文字・ラベル・ロゴがはっきり見えるように撮影してください。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は無料会員1日1回、個人会員5回、茶館会員10回、メーカー会員15回まで使えます。",remain:"本日の残り回数：{n}回",ocr:"写真から読み取った文字",cand:"このお茶ですか？",trans:"あなたの言語に翻訳",similar:"似ているお茶"},
+    yue:{prep:"相片辨識準備緊。",tip:"影相嗰陣，請令包裝上面嘅文字、標籤同標誌清晰可見。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：免費會員每日1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今日剩餘次數：{n}次",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？",trans:"譯做你嘅語言",similar:"相似嘅茶"},
+    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है।",tip:"कृपया फ़ोटो ऐसे लें कि पैकेज पर लिखा टेक्स्ट, लेबल और लोगो साफ़ दिखे।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: मुफ़्त सदस्य 1/दिन, व्यक्तिगत सदस्य 5/दिन, चायघर सदस्य 10/दिन, निर्माता सदस्य 15/दिन।",remain:"आज शेष: {n} बार",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?",trans:"आपकी भाषा में अनुवाद",similar:"मिलती-जुलती चाय"},
+    th:{prep:"การจดจำภาพกำลังเตรียมอยู่",tip:"โปรดถ่ายภาพให้เห็นตัวอักษร ฉลาก และโลโก้บนบรรจุภัณฑ์ชัดเจน",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกฟรี 1 ครั้ง/วัน สมาชิกส่วนบุคคล 5 ครั้ง/วัน สมาชิกร้านชา 10 ครั้ง/วัน สมาชิกผู้ผลิต 15 ครั้ง/วัน",remain:"เหลือวันนี้: {n} ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?",trans:"แปลเป็นภาษาของคุณ",similar:"ชาที่คล้ายกัน"},
+    vi:{prep:"Nhận diện ảnh đang được chuẩn bị.",tip:"Hãy chụp sao cho chữ, nhãn và logo trên bao bì hiện rõ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên miễn phí 1 lần/ngày, thành viên cá nhân 5 lần/ngày, thành viên quán trà 10 lần/ngày, thành viên nhà sản xuất 15 lần/ngày.",remain:"Còn lại hôm nay: {n} lần",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?",trans:"Dịch sang ngôn ngữ của bạn",similar:"Trà tương tự"},
+    ar:{prep:"التعرف على الصور قيد التحضير.",tip:"يرجى التقاط الصورة بحيث يظهر النص والملصق والشعار على العبوة بوضوح.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو المجاني مرة واحدة يوميًا، العضو الشخصي 5 مرات، عضو بيت الشاي 10 مرة، عضو الصانع 15 مرة.",remain:"المتبقي اليوم: {n} مرة",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟",trans:"مترجم إلى لغتك",similar:"شاي مشابه"},
+    ind:{prep:"Pengenalan foto sedang disiapkan.",tip:"Ambil foto agar teks, label, dan logo pada kemasan terlihat jelas.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota gratis 1 kali/hari, anggota personal 5 kali/hari, anggota kedai teh 10 kali/hari, anggota produsen 15 kali/hari.",remain:"Sisa hari ini: {n} kali",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?",trans:"Diterjemahkan ke bahasamu",similar:"Teh serupa"},
+    tur:{prep:"Fotoğraf tanıma hazırlanıyor.",tip:"Lütfen fotoğrafı, ambalajdaki yazı, etiket ve logo net görünecek şekilde çekin.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: ücretsiz üye günde 1, kişisel üye 5, çay evi üyesi 10, üretici üye 15.",remain:"Bugün kalan: {n} hak",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?",trans:"Dilinde çeviri",similar:"Benzer çaylar"},
+    es:{prep:"El reconocimiento de fotos se está preparando.",tip:"Toma la foto de modo que el texto, la etiqueta y el logotipo del envase se vean con claridad.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro gratuito 1/día, miembro personal 5/día, casa de té 10/día, productor 15/día.",remain:"Restantes hoy: {n}",ocr:"Texto leído de la foto",cand:"¿Es este té?",trans:"Traducido a tu idioma",similar:"Tés similares"},
+    fr:{prep:"La reconnaissance photo est en préparation.",tip:"Prenez la photo de façon à ce que le texte, l'étiquette et le logo de l'emballage soient bien visibles.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre gratuit 1/jour, membre personnel 5/jour, maison de thé 10/jour, producteur 15/jour.",remain:"Restant aujourd'hui : {n}",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?",trans:"Traduit dans votre langue",similar:"Thés similaires"},
+    ms:{prep:"Pengecaman foto sedang disediakan.",tip:"Ambil foto supaya teks, label dan logo pada bungkusan kelihatan jelas.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli percuma 1 kali/hari, ahli peribadi 5 kali/hari, ahli rumah teh 10 kali/hari, ahli pengeluar 15 kali/hari.",remain:"Baki hari ini: {n} kali",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?",trans:"Diterjemah ke bahasa anda",similar:"Teh yang serupa"},
+    de:{prep:"Die Fotoerkennung wird vorbereitet.",tip:"Bitte fotografieren Sie so, dass Text, Etikett und Logo auf der Verpackung gut sichtbar sind.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: kostenloses Mitglied 1/Tag, persönliches Mitglied 5/Tag, Teehaus-Mitglied 10/Tag, Hersteller-Mitglied 15/Tag.",remain:"Heute übrig: {n}",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?",trans:"In Ihre Sprache übersetzt",similar:"Ähnliche Tees"},
+    ru:{prep:"Распознавание по фото готовится.",tip:"Сфотографируйте так, чтобы текст, этикетка и логотип на упаковке были хорошо видны.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: бесплатный участник — 1 раз в день, личный участник — 5 раз, чайный дом — 10, производитель — 15.",remain:"Осталось сегодня: {n}",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?",trans:"Перевод на ваш язык",similar:"Похожие чаи"},
+    pt:{prep:"O reconhecimento de fotos está sendo preparado.",tip:"Tire a foto de forma que o texto, o rótulo e o logotipo da embalagem fiquem bem visíveis.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro gratuito 1/dia, membro pessoal 5/dia, casa de chá 10/dia, produtor 15/dia.",remain:"Restantes hoje: {n}",ocr:"Texto lido da foto",cand:"É este chá?",trans:"Traduzido para o seu idioma",similar:"Chás semelhantes"},
+    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu.",tip:"Zrób zdjęcie tak, aby tekst, etykieta i logo na opakowaniu były wyraźnie widoczne.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek bezpłatny 1 dziennie, członek osobisty 5 dziennie, herbaciarnia 10 dziennie, producent 15 dziennie.",remain:"Pozostało dziś: {n}",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?",trans:"Przetłumaczono na twój język",similar:"Podobne herbaty"},
+    nl:{prep:"Fotoherkenning wordt voorbereid.",tip:"Maak de foto zo dat de tekst, het etiket en het logo op de verpakking goed zichtbaar zijn.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: gratis lid 1 per dag, persoonlijk lid 5 per dag, theehuis-lid 10 per dag, producent-lid 15 per dag.",remain:"Vandaag over: {n}",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?",trans:"Vertaald naar jouw taal",similar:"Vergelijkbare theeën"},
+    mn:{prep:"Зураг таних функц бэлтгэгдэж байна.",tip:"Савлагаан дээрх бичиг, шошго, лого тодорхой харагдахаар зураг аваарай.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: үнэгүй гишүүн өдөрт 1, хувийн гишүүн 5, цайны газар 10, үйлдвэрлэгч 15.",remain:"Өнөөдөр үлдсэн: {n}",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?",trans:"Таны хэл рүү орчуулсан",similar:"Төстэй цайнууд"},
+    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။",tip:"ထုပ်ပိုးမှုပေါ်ရှိ စာသား၊ တံဆိပ်နှင့် လိုဂိုတို့ ရှင်းလင်းစွာ မြင်ရအောင် ဓာတ်ပုံရိုက်ပါ။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- အခမဲ့အသင်းဝင် တစ်နေ့ ၁ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင် ၅ ကြိမ်၊ လက်ဖက်ရည်ဆိုင် အသင်းဝင် ၁၀ ကြိမ်၊ ထုတ်လုပ်သူ အသင်းဝင် ၁၅ ကြိမ်။",remain:"ယနေ့ ကျန်ရှိသည်: {n} ကြိမ်",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?",trans:"သင့်ဘာသာသို့ ဘာသာပြန်ပြီး",similar:"ဆင်တူသော လက်ဖက်ရည်များ"},
+    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។",tip:"សូមថតរូបឱ្យអក្សរ ស្លាក និងនិមិត្តសញ្ញានៅលើកញ្ចប់មើលឃើញច្បាស់។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ ហាងតែ ១០ ដង/ថ្ងៃ អ្នកផលិត ១៥ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?",trans:"បកប្រែជាភាសារបស់អ្នក",similar:"តែស្រដៀងគ្នា"},
+    da:{prep:"Fotogenkendelse er under forberedelse.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag, tehus-medlem 10/dag, producent-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?",trans:"Oversat til dit sprog",similar:"Lignende teer"},
+    fi:{prep:"Kuvantunnistus on valmisteilla.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä, teehuonejäsen 10/päivä, valmistajajäsen 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?",trans:"Käännetty kielellesi",similar:"Samankaltaiset teet"},
+    it:{prep:"Il riconoscimento fotografico è in preparazione.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno, sala da tè 10/giorno, produttore 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?",trans:"Tradotto nella tua lingua",similar:"Tè simili"},
+    sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?",trans:"Översatt till ditt språk",similar:"Liknande teer"},
+    he:{prep:"זיהוי התמונות בהכנה.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, חבר אישי 5 ביום, בית תה 10 ביום, יצרן 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?",trans:"מתורגם לשפה שלך",similar:"תה דומה"},
+    tl:{prep:"Inihahanda ang pagkilala sa larawan.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, personal na miyembro 5/araw, bahay-tsaa 10/araw, gumagawa 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?",trans:"Isinalin sa iyong wika",similar:"Magkatulad na tsaa"},
+    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?",trans:"Imetafsiriwa kwa lugha yako",similar:"Chai zinazofanana"},
+    si:{"cand":"මෙය එම තේ වර්ගයද?","limit":"ඔබ අද ඡායාරූප හඳුනා ගැනීමේ සීමාව භාවිතා කර ඇත. කරුණාකර හෙට නැවත උත්සාහ කරන්න.","ocr":"ඡායාරූපයෙන් කියවූ පෙළ","prep":"ඡායාරූප හඳුනා ගැනීම සූදානම් කරමින් පවතී.","privacy":"ඔබේ ඡායාරූපය හඳුනා ගැනීම සඳහා පමණක් භාවිතා කරන අතර ගබඩා නොකෙරේ. ඡායාරූප හඳුනා ගැනීමේ සීමා: නොමිලේ දිනකට 1, තේ මිතුරා දිනකට 5, තේ ශාලාව දිනකට 10, තේ වත්ත දිනකට 15.","remain":"අද ඉතිරි: {n}","tip":"කරුණාකර ඇසුරුමේ පෙළ, ලේබලය සහ ලාංඡනය පැහැදිලිව පෙනෙන පරිදි ඡායාරූපය ගන්න.",trans:"ඔබේ භාෂාවට පරිවර්තනය කර ඇත",similar:"සමාන තේ වර්ග"},
+    bn:{"prep":"ছবি শনাক্তকরণ প্রস্তুত করা হচ্ছে।","tip":"অনুগ্রহ করে এমনভাবে ছবি তুলুন যাতে প্যাকেজের লেখা, লেবেল ও লোগো স্পষ্ট দেখা যায়।","limit":"আজকের ছবি শনাক্তকরণের সীমা শেষ হয়ে গেছে। অনুগ্রহ করে আগামীকাল আবার চেষ্টা করুন।","privacy":"আপনার ছবি শুধু শনাক্তকরণের জন্যই ব্যবহৃত হয় এবং সংরক্ষণ করা হয় না। ছবি শনাক্তকরণের সীমা: ফ্রি প্রতিদিন 1 বার, চা বন্ধু প্রতিদিন 5 বার, চা-ঘর প্রতিদিন 10 বার, নির্মাতা প্রতিদিন 15 বার।","remain":"আজ বাকি: {n}","ocr":"ছবি থেকে পড়া লেখা","cand":"এটাই কি সেই চা?",trans:"আপনার ভাষায় অনুবাদ করা হয়েছে",similar:"একই ধরনের চা"}
   };
   /* 사진 인식 무료 안내 — 무료 하루 1회, 다우부터 하루 5회 */
   var CAM_LOCK_I18N = {
@@ -719,6 +719,59 @@
       items: itemScored.slice(0, 3).map(function (x) { return x.item; })
     };
   }
+
+  /* 번역·인식 결과가 보이차처럼 넓은 이름이면 보이 생차·보이 숙차 같은
+     비슷한 차를 선택지로 보여 줍니다. 누르면 DB 상세로 이어집니다. */
+  function camSimilar(texts, match) {
+    var hay = camNorm((texts || []).join(" "));
+    if (!hay) return [];
+    var exclude = {};
+    ((match && match.teas) || []).forEach(function (tea) { exclude[tea.id] = 1; });
+    var scored = [];
+    (D.teas || []).forEach(function (tea) {
+      if (exclude[tea.id]) return;
+      var score = 0;
+      String(tea.name || "").split(/[\s()·\/-]+/).forEach(function (tok) {
+        var tt = camNorm(tok);
+        if (tt.length < 2) return;
+        var core = tt.replace(/차$/, "");
+        if (hay.indexOf(tt) >= 0) score += tt.length * 3;
+        else if (core.length >= 2 && hay.indexOf(core) >= 0) score += core.length * 2;
+      });
+      [tea.hz, tea.hs].concat(tea.alias || []).forEach(function (n) {
+        var nn = camNorm(n);
+        if (nn.length >= 2 && hay.indexOf(nn) >= 0) score += 10;
+      });
+      if (score >= 4) scored.push({ tea: tea, score: score, len: camNorm(tea.name).length });
+    });
+    scored.sort(function (a, b) { return b.score - a.score || a.len - b.len; });
+    return scored.slice(0, 6).map(function (x) { return x.tea; });
+  }
+  function camTeaBtn(tea) {
+    var teaImg = tea.photo && tea.photo.f ? "images/teas-thumb/" + tea.photo.f : "";
+    return '<button type="button" class="lens-hit" data-cam-tea="' + esc(tea.id) +
+      '" style="width:100%;text-align:left;cursor:pointer">' +
+      '<span class="store-thumb' + (teaImg ? " has-photo" : "") + '" aria-hidden="true">' +
+      esc(tea.hanja || "茶") +
+      (teaImg ? '<img data-save-photo="' + esc(tea.id) + '" src="' + esc(teaImg) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
+      "</span>" +
+      '<span class="lh-text"><b>' + esc(tea.name) + "</b><em>" +
+      esc(tea.groupName || "") + "</em></span></button>";
+  }
+  /* 원문이 DB 차 이름·한자와 정확히 같으면 번역 대신 DB 표기를 씁니다.
+     예: 蒙頂甘露 → 몽정감로 */
+  function camDbName(text) {
+    var nn = camNorm(text);
+    if (nn.length < 2) return "";
+    var found = "";
+    (D.teas || []).forEach(function (tea) {
+      if (found) return;
+      [tea.name, tea.hz, tea.hs].concat(tea.alias || []).forEach(function (n) {
+        if (!found && camNorm(n) === nn) found = tea.name;
+      });
+    });
+    return found;
+  }
   /* 기기에서 축소·재인코딩해 EXIF(위치 등)를 제거한 base64를 만듭니다 */
   function camShrink(file) {
     return new Promise(function (resolve) {
@@ -758,7 +811,7 @@
           Authorization: "Bearer " + cfg.anonKey,
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({ image: b64 }),
+        body: JSON.stringify({ image: b64, target: lang() }),
         signal: ctrl ? ctrl.signal : undefined
       }).then(function (res) {
         if (timer) clearTimeout(timer);
@@ -768,7 +821,13 @@
           camCountUp();
           apiUsageRecord();
           var texts = (data.texts || []).concat(data.logos || [], data.labels || []);
-          return { state: "ok", texts: data.texts || [], match: camMatch(texts) };
+          var match = camMatch(texts);
+          var translations = (data.translations || []).filter(function (x) {
+            return x && x.translated && camNorm(x.translated) !== camNorm(x.source);
+          });
+          var simTexts = texts.concat(translations.map(function (x) { return x.translated; }));
+          return { state: "ok", texts: data.texts || [], translations: translations,
+            match: match, similar: camSimilar(simTexts, match) };
         });
       }).catch(function () {
         if (timer) clearTimeout(timer);
@@ -862,6 +921,12 @@
           html += '<p class="lens-note"><b>' + esc(camT("ocr")) + "</b><br>" +
             esc(cam.texts.slice(0, 6).join(" · ")) + "</p>";
         }
+        if (cam.translations && cam.translations.length) {
+          html += '<p class="lens-note"><b>' + esc(camT("trans")) + "</b><br>" +
+            cam.translations.slice(0, 6).map(function (x) {
+              return esc(x.source) + " → " + esc(camDbName(x.source) || x.translated);
+            }).join("<br>") + "</p>";
+        }
         var m = cam.match || { teas: [], items: [] };
         if (m.teas.length || m.items.length) {
           html += '<p class="lens-note"><b>' + esc(camT("cand")) + "</b></p>";
@@ -885,6 +950,13 @@
               '<span class="lh-text"><b>' + esc(item.title) + "</b><em>" +
               esc(item.badge || "") + "</em></span></button>";
           }).join("");
+          if (cam.similar && cam.similar.length) {
+            html += '<p class="lens-note"><b>' + esc(camT("similar")) + "</b></p>";
+            html += cam.similar.map(camTeaBtn).join("");
+          }
+        } else if (cam.similar && cam.similar.length) {
+          html += '<p class="lens-note"><b>' + esc(camT("similar")) + "</b></p>";
+          html += cam.similar.map(camTeaBtn).join("");
         } else {
           html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>" +
             '<button class="lens-btn" type="button" data-cam-request style="margin-top:8px">' +
