@@ -13650,7 +13650,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-caffeine",
   "img": "images/culture/basics-caffeine.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-hojicha"
   ],
