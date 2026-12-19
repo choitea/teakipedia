@@ -1942,7 +1942,11 @@
     var W = list.clientWidth;
     if (!W) return;
     masonryListW = W;
-    var cols = viewMode() === "grid2" ? 2 : 3;
+    /* 카드 형태는 너비와 무관하게 큰 동그라미 사진 카드로 통일하고
+       (2026-12-19 CHOI), 열 수만 너비에 맞춰 늘립니다 */
+    var cols = viewMode() === "grid2"
+      ? Math.max(2, Math.min(4, Math.floor((W + 16) / 340)))
+      : Math.max(3, Math.min(6, Math.floor((W + 16) / 230)));
     var gap = 16;
     var colW = Math.floor((W - gap * (cols - 1)) / cols);
     list.classList.add("masonry");
