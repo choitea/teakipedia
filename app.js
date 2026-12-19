@@ -3755,20 +3755,40 @@
   }
   var exitDialogOpen = false;
   var exitConfirmed = false;
+  var exitArmed = false;
   var exitStepTimer = null;
+  var exitArmTimer = null;
   var exitSteps = 0;
   /* 나가기 확정 후에는 popstate가 올 때마다 한 칸씩 더 뒤로 갑니다.
-     앱 첫 진입 기록을 넘어서면 앱을 떠나고, 더 갈 기록이 없으면
-     popstate가 오지 않으므로 잠시 뒤 창 닫기를 시도합니다. */
+     이전 페이지가 있으면 그쪽으로 나가고, 앱 첫 진입 기록이 바닥이면
+     더 갈 곳이 없어 popstate가 오지 않습니다. 그때 window.close()를
+     시도하지만, 가드 기록 때문에 히스토리가 2칸 이상이라 크롬은
+     스크립트 닫기를 막습니다(첫 기록에서 history.back()도 무동작).
+     앱(TWA·PWA)을 실제로 끝내는 것은 기록이 없을 때의 기기 뒤로
+     가기뿐이므로, 닫기가 막히면 가드를 다시 쌓지 않고 종료를
+     무장한 채 안내를 띄웁니다. 이어서 뒤로 가기를 한 번 더 누르면
+     그대로 나가고, 누르지 않으면 잠시 뒤 가드를 복원합니다. */
+  function exitFinish() {
+    exitConfirmed = false;
+    window.__teafaiExiting = false;
+    try { window.close(); } catch (e) {}
+    setTimeout(function () {
+      if (exitDialogOpen || exitConfirmed) return;
+      exitArmed = true;
+      toast(exitText("ask"));
+      if (exitArmTimer) clearTimeout(exitArmTimer);
+      exitArmTimer = setTimeout(function () {
+        if (!exitArmed) return;
+        exitArmed = false;
+        pushExitGuard();
+      }, 3500);
+    }, 300);
+  }
   function exitStep() {
     if (!exitConfirmed || exitSteps > 100) return;
     exitSteps++;
     if (exitStepTimer) clearTimeout(exitStepTimer);
-    exitStepTimer = setTimeout(function () {
-      try { window.close(); } catch (e) {}
-      exitConfirmed = false;
-      window.__teafaiExiting = false;
-    }, 600);
+    exitStepTimer = setTimeout(exitFinish, 800);
     try { history.back(); } catch (e) {}
   }
   function pushExitGuard() {
@@ -3802,6 +3822,10 @@
       });
       modal.querySelector("#exitLeave").addEventListener("click", function () {
         closeExitDialog();
+        if (history.length <= 1) {
+          try { window.close(); } catch (e) {}
+          return;
+        }
         exitConfirmed = true;
         window.__teafaiExiting = true;
         exitSteps = 0;
@@ -3818,6 +3842,7 @@
   pushExitGuard();
   window.addEventListener("popstate", function (e) {
     if (exitConfirmed) { exitStep(); return; }
+    if (exitArmed) return;
     var st = e.state || {};
     if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
     if (location.hash) return;
