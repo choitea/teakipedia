@@ -15214,7 +15214,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-shelf-life",
   "img": "images/culture/basics-shelf-life.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sencha",
    "green-matcha"
