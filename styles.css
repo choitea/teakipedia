@@ -7513,10 +7513,16 @@ h3 {
 #splash .sp-mark { animation: spPulse 1.6s ease-in-out infinite; }
 #splash .sp-name { color: #eae5d3; font-size: 30px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.1; }
 #splash .sp-sub { color: #d7a05b; font-size: 13px; font-weight: 600; letter-spacing: 0.42em; margin-left: 0.42em; }
+#splash .sp-loading { color: #cfd8c8; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; margin-top: 6px; }
+#splash .sp-dots span { opacity: 0.25; animation: spDot 1.2s ease-in-out infinite; }
+#splash .sp-dots span:nth-child(2) { animation-delay: 0.2s; }
+#splash .sp-dots span:nth-child(3) { animation-delay: 0.4s; }
 @keyframes spPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+@keyframes spDot { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   #splash { transition: none; }
   #splash .sp-mark { animation: none; }
+  #splash .sp-dots span { animation: none; opacity: 1; }
 }
 
 /* 파트너 업로드 열기 버튼 (v213) */
