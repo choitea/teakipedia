@@ -2478,6 +2478,10 @@
       var item = D.byId(img.getAttribute("data-save-photo"));
       if (!item) return;
       e.preventDefault();
+      /* 그림 길게 눌러 다운로드는 관리자 기기만 (2026-12-19 CHOI).
+         비관리자(무료·구독 회원 포함)는 기본 메뉴도 다운로드도 없이 막습니다.
+         카드 저장·공유(다우부터)는 별도 기능이라 그대로 둡니다. */
+      if (!isOwnerDevice()) return;
       makeDirectSavePhoto(item).then(function (url) {
         if (!url) return;
         var a = document.createElement("a");
