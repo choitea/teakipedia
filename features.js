@@ -57,8 +57,8 @@
     {
       id: "milk-hongkong",
       q: "홍콩 밀크티",
-      title: { ko: "홍콩식 밀크티 (완제품·분말)", en: "Hong Kong style milk tea", "zh-CN": "港式奶茶", "zh-TW": "港式奶茶", ja: "香港式ミルクティー", yue: "港式奶茶（現成·粉）" },
-      note: { ko: "진한 홍차에 연유를 넣은 홍콩식", en: "Strong black tea with evaporated milk", "zh-CN": "浓红茶加淡奶", "zh-TW": "濃紅茶加淡奶", yue: "濃紅茶加淡奶嘅港式" },
+      title: { ko: "홍콩식 밀크티 (완제품·분말)", en: "Hong Kong style milk tea", "zh-CN": "港式奶茶", "zh-TW": "港式奶茶", ja: "香港式ミルクティー", yue: "港式奶茶（現成·粉）", si: "හොංකොං විලාසයේ කිරි තේ" },
+      note: { ko: "진한 홍차에 연유를 넣은 홍콩식", en: "Strong black tea with evaporated milk", "zh-CN": "浓红茶加淡奶", "zh-TW": "濃紅茶加淡奶", yue: "濃紅茶加淡奶嘅港式", si: "වාෂ්පීකරණය කළ කිරි සමඟ ශක්තිමත් කළු තේ" },
       url: "https://link.coupang.com/a/iR15M5wWbI",
       price: 6080,
       thumb: "images/store/fin-milk-hongkong.jpg"
@@ -66,8 +66,8 @@
     {
       id: "milk-powder",
       q: "밀크티 파우더",
-      title: { ko: "밀크티 파우더·베이스", en: "Milk tea powder or base", "zh-CN": "奶茶粉·基底", "zh-TW": "奶茶粉·基底", ja: "ミルクティーパウダー", yue: "奶茶粉·基底" },
-      note: { ko: "집에서 밀크티 만들 때 쓰는 베이스", en: "For making milk tea at home", "zh-CN": "在家做奶茶用", "zh-TW": "在家做奶茶用", yue: "喺屋企整奶茶用嘅基底" },
+      title: { ko: "밀크티 파우더·베이스", en: "Milk tea powder or base", "zh-CN": "奶茶粉·基底", "zh-TW": "奶茶粉·基底", ja: "ミルクティーパウダー", yue: "奶茶粉·基底", si: "කිරි තේ කුඩු හෝ පාදම" },
+      note: { ko: "집에서 밀크티 만들 때 쓰는 베이스", en: "For making milk tea at home", "zh-CN": "在家做奶茶用", "zh-TW": "在家做奶茶用", yue: "喺屋企整奶茶用嘅基底", si: "නිවසේ කිරි තේ සෑදීම සඳහා" },
       url: "https://link.coupang.com/a/iR162uSjtI",
       price: 5780,
       thumb: "images/store/fin-milk-powder.jpg"
@@ -75,8 +75,8 @@
     {
       id: "milk-tapioca",
       q: "타피오카 펄",
-      title: { ko: "타피오카 펄 (버블티)", en: "Tapioca pearls for bubble tea", "zh-CN": "珍珠粉圆", "zh-TW": "珍珠粉圓", ja: "タピオカパール", yue: "珍珠（珍珠奶茶用）" },
-      note: { ko: "버블티용 펄", en: "Pearls for bubble tea", "zh-CN": "做珍珠奶茶用", "zh-TW": "做珍珠奶茶用", yue: "整珍珠奶茶用嘅珍珠" },
+      title: { ko: "타피오카 펄 (버블티)", en: "Tapioca pearls for bubble tea", "zh-CN": "珍珠粉圆", "zh-TW": "珍珠粉圓", ja: "タピオカパール", yue: "珍珠（珍珠奶茶用）", si: "බුබුළු තේ සඳහා ටැපියෝකා ඇට" },
+      note: { ko: "버블티용 펄", en: "Pearls for bubble tea", "zh-CN": "做珍珠奶茶用", "zh-TW": "做珍珠奶茶用", yue: "整珍珠奶茶用嘅珍珠", si: "බුබුළු තේ සඳහා ඇට" },
       url: "https://link.coupang.com/a/iR18jIvX3s",
       price: 8700,
       thumb: "images/store/fin-milk-tapioca.jpg"
@@ -84,8 +84,8 @@
     {
       id: "milk-evap",
       q: "연유",
-      title: { ko: "연유 (홍콩 밀크티용)", en: "Evaporated milk", "zh-CN": "淡奶", "zh-TW": "淡奶", ja: "エバミルク", yue: "淡奶（港式奶茶用）" },
-      note: { ko: "홍콩 밀크티의 진한 맛", en: "The body of Hong Kong milk tea", "zh-CN": "港式奶茶的厚度", "zh-TW": "港式奶茶的厚度", yue: "港式奶茶嘅厚度" },
+      title: { ko: "연유 (홍콩 밀크티용)", en: "Evaporated milk", "zh-CN": "淡奶", "zh-TW": "淡奶", ja: "エバミルク", yue: "淡奶（港式奶茶用）", si: "වාෂ්පීකරණය කළ කිරි" },
+      note: { ko: "홍콩 밀크티의 진한 맛", en: "The body of Hong Kong milk tea", "zh-CN": "港式奶茶的厚度", "zh-TW": "港式奶茶的厚度", yue: "港式奶茶嘅厚度", si: "හොංකොං කිරි තේ හි ශරීරය" },
       url: "https://link.coupang.com/a/iR19scSVy0",
       price: 5400,
       thumb: "images/store/fin-milk-evap.jpg"
@@ -93,8 +93,8 @@
     {
       id: "black-ceylon-bag",
       q: "실론 홍차 티백",
-      title: { ko: "실론 홍차 티백 (대용량)", en: "Ceylon black tea bags, large pack", "zh-CN": "锡兰红茶茶包（大包装）", "zh-TW": "錫蘭紅茶茶包（大包裝）", ja: "セイロン紅茶ティーバッグ", yue: "錫蘭紅茶茶包（大包）" },
-      note: { ko: "밀크티 베이스로 좋은 진한 홍차", en: "A strong tea for milk tea", "zh-CN": "适合做奶茶基底", "zh-TW": "適合做奶茶基底", yue: "啱做奶茶基底嘅濃紅茶" },
+      title: { ko: "실론 홍차 티백 (대용량)", en: "Ceylon black tea bags, large pack", "zh-CN": "锡兰红茶茶包（大包装）", "zh-TW": "錫蘭紅茶茶包（大包裝）", ja: "セイロン紅茶ティーバッグ", yue: "錫蘭紅茶茶包（大包）", si: "ලංකා කළු තේ බෑග්, විශාල ඇසුරුම" },
+      note: { ko: "밀크티 베이스로 좋은 진한 홍차", en: "A strong tea for milk tea", "zh-CN": "适合做奶茶基底", "zh-TW": "適合做奶茶基底", yue: "啱做奶茶基底嘅濃紅茶", si: "කිරි තේ සඳහා ශක්තිමත් තේ වර්ගයක්" },
       url: "https://link.coupang.com/a/iR2aEhJymG",
       price: 18900,
       thumb: "images/store/fin-black-ceylon-bag.jpg"
@@ -102,8 +102,8 @@
     {
       id: "black-assam-bag",
       q: "아쌈 홍차",
-      title: { ko: "아쌈 홍차", en: "Assam black tea", "zh-CN": "阿萨姆红茶", "zh-TW": "阿薩姆紅茶", ja: "アッサム紅茶", yue: "阿薩姆紅茶" },
-      note: { ko: "몰트 향이 진한 홍차", en: "Malty and full", "zh-CN": "麦芽香浓", "zh-TW": "麥芽香濃", yue: "麥芽香濃嘅紅茶" },
+      title: { ko: "아쌈 홍차", en: "Assam black tea", "zh-CN": "阿萨姆红茶", "zh-TW": "阿薩姆紅茶", ja: "アッサム紅茶", yue: "阿薩姆紅茶", si: "අසාම් කළු තේ" },
+      note: { ko: "몰트 향이 진한 홍차", en: "Malty and full", "zh-CN": "麦芽香浓", "zh-TW": "麥芽香濃", yue: "麥芽香濃嘅紅茶", si: "මෝල්ට් රස සහ පිරුණු" },
       url: "https://link.coupang.com/a/iR2bNt6k2e",
       price: 8900,
       thumb: "images/store/fin-black-assam-bag.jpg"
@@ -111,8 +111,8 @@
     {
       id: "black-earlgrey-bulk",
       q: "얼그레이 티백",
-      title: { ko: "얼그레이 티백 (대용량)", en: "Earl Grey tea bags, large pack", "zh-CN": "伯爵茶包（大包装）", "zh-TW": "伯爵茶包（大包裝）", ja: "アールグレイ ティーバッグ", yue: "伯爵茶包（大包）" },
-      note: { ko: "매일 마시는 베르가못 홍차", en: "Everyday bergamot black tea", "zh-CN": "日常佛手柑红茶", "zh-TW": "日常佛手柑紅茶", yue: "日日飲嘅佛手柑紅茶" },
+      title: { ko: "얼그레이 티백 (대용량)", en: "Earl Grey tea bags, large pack", "zh-CN": "伯爵茶包（大包装）", "zh-TW": "伯爵茶包（大包裝）", ja: "アールグレイ ティーバッグ", yue: "伯爵茶包（大包）", si: "අර්ල් ග්‍රේ තේ බෑග්, විශාල ඇසුරුම" },
+      note: { ko: "매일 마시는 베르가못 홍차", en: "Everyday bergamot black tea", "zh-CN": "日常佛手柑红茶", "zh-TW": "日常佛手柑紅茶", yue: "日日飲嘅佛手柑紅茶", si: "එදිනෙදා බර්ගමොට් කළු තේ" },
       url: "https://link.coupang.com/a/iR2cSQYflY",
       price: 24900,
       thumb: "images/store/fin-black-earlgrey-bulk.jpg"
@@ -120,8 +120,8 @@
     {
       id: "black-chai",
       q: "마살라 차이",
-      title: { ko: "마살라 차이 (향신료 홍차)", en: "Masala chai", "zh-CN": "玛萨拉香料红茶", "zh-TW": "瑪薩拉香料紅茶", ja: "マサラチャイ", yue: "瑪薩拉香料茶" },
-      note: { ko: "우유와 향신료를 넣어 끓이는 인도 홍차", en: "Indian spiced milk tea", "zh-CN": "印度香料奶茶", "zh-TW": "印度香料奶茶", yue: "加奶同香料一齊煲嘅印度紅茶" },
+      title: { ko: "마살라 차이 (향신료 홍차)", en: "Masala chai", "zh-CN": "玛萨拉香料红茶", "zh-TW": "瑪薩拉香料紅茶", ja: "マサラチャイ", yue: "瑪薩拉香料茶", si: "මසාලා චායි" },
+      note: { ko: "우유와 향신료를 넣어 끓이는 인도 홍차", en: "Indian spiced milk tea", "zh-CN": "印度香料奶茶", "zh-TW": "印度香料奶茶", yue: "加奶同香料一齊煲嘅印度紅茶", si: "ඉන්දියානු කුළුබඩු කිරි තේ" },
       url: "https://link.coupang.com/a/iR2dTAmlAO",
       price: 14400,
       thumb: "images/store/fin-black-chai.jpg"
@@ -463,7 +463,8 @@
     sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?"},
     he:{prep:"זיהוי התמונות בהכנה.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, חבר אישי 5 ביום, בית תה 10 ביום, יצרן 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?"},
     tl:{prep:"Inihahanda ang pagkilala sa larawan.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, personal na miyembro 5/araw, bahay-tsaa 10/araw, gumagawa 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?"},
-    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?"}
+    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?"},
+    si:{"cand":"මෙය එම තේ වර්ගයද?","limit":"ඔබ අද ඡායාරූප හඳුනා ගැනීමේ සීමාව භාවිතා කර ඇත. කරුණාකර හෙට නැවත උත්සාහ කරන්න.","ocr":"ඡායාරූපයෙන් කියවූ පෙළ","prep":"ඡායාරූප හඳුනා ගැනීම සූදානම් කරමින් පවතී.","privacy":"ඔබේ ඡායාරූපය හඳුනා ගැනීම සඳහා පමණක් භාවිතා කරන අතර ගබඩා නොකෙරේ. ඡායාරූප හඳුනා ගැනීමේ සීමා: නොමිලේ දිනකට 1, තේ මිතුරා දිනකට 5, තේ ශාලාව දිනකට 10, තේ වත්ත දිනකට 15.","remain":"අද ඉතිරි: {n}","tip":"කරුණාකර ඇසුරුමේ පෙළ, ලේබලය සහ ලාංඡනය පැහැදිලිව පෙනෙන පරිදි ඡායාරූපය ගන්න."}
   };
   /* 사진 인식 무료 안내 — 무료 하루 1회, 다우부터 하루 5회 */
   var CAM_LOCK_I18N = {
@@ -497,6 +498,7 @@
     he:{title:"חברים חינמיים מקבלים שימוש אחד ביום",body:"זיהוי תמונות: חבר חינמי פעם ביום, חבר אישי 5 פעמים ביום."},
     tl:{title:"Ang libreng miyembro ay may 1 gamit bawat araw",body:"Pagkilala sa larawan: libreng miyembro 1/araw, personal na miyembro 5/araw."},
     sw:{title:"Wanachama wa bure hupata matumizi 1 kwa siku",body:"Utambuzi wa picha: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku."},
+    si:{"body":"ඡායාරූප හඳුනා ගැනීම දිනකට එක් වරක් නොමිලේය; තේ මිතුරා සාමාජිකයන්ට දිනකට 5 වතාවක් ලැබේ.","title":"නොමිලේ සාමාජිකයන්ට දිනකට 1 වතාවක් ලැබේ"}
   };
 
   /* 구독료 인상 안내 (2027-02-01 인상, 2026-12-14 CHOI 확정) — 인상 전 가입자는
@@ -531,7 +533,8 @@
     sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."},
     he:{claim:"נעלו את המחיר הזה",body:"אלה מחירי השקה. הצטרפו לפני שהמחירים הרגילים ייכנסו לתוקף ושמרו על המחיר של היום כל עוד המנוי שלכם פעיל. נעלו אותו מוקדם."},
     tl:{claim:"I-lock ang presyong ito",body:"Ito ay mga presyo sa paglulunsad. Sumali bago magkabisa ang regular na presyo at panatilihin ang presyo ngayon habang aktibo ang iyong subscription. I-lock ito nang maaga."},
-    sw:{claim:"Funga bei hii",body:"Hizi ni bei za uzinduzi. Jiunge kabla bei za kawaida hazijaanza kutumika na uendelee na bei ya leo maadamu usajili wako unaendelea. Ifunge mapema."}
+    sw:{claim:"Funga bei hii",body:"Hizi ni bei za uzinduzi. Jiunge kabla bei za kawaida hazijaanza kutumika na uendelee na bei ya leo maadamu usajili wako unaendelea. Ifunge mapema."},
+    si:{"body":"දායකත්ව මිල ගණන් 2027 පෙබරවාරි 1 වන දින තරමක් ඉහළ යයි: පුද්ගලික මාසයකට ₩3,900 (වසරකට ₩39,000), තේ ශාලාව මාසයකට ₩15,900 (වසරකට ₩159,000), තේ වත්ත මාසයකට ₩27,900 (වසරකට ₩279,000). දැන් දායක වී ඔබේ දායකත්වය ක්‍රියාත්මකව පවතින තාක් අද මිල තබා ගන්න. එය කලින් තහවුරු කර ගන්න!","claim":"මෙම මිල තහවුරු කර ගන්න"}
   };
   function earlyPriceT(key) {
     var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;
@@ -1579,7 +1582,7 @@
     { hash: "8d973d80e2daf456b4c46ee97934034d07dea62f00a92b4723bed0946ab56a64", expiresAt: 1798086240842 },
     { hash: "2e424ae55e81b1b0371d5a3186544beeb1738e96190f392af7f6c73d7ea3c707", expiresAt: 1798187310977 }
   ];
-  /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (30개 언어) */
+  /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (31개 언어) */
   var GIFT_CODE_TEXT = {
     "ko": [
       "증정 코드",
@@ -1850,7 +1853,8 @@
       "Msimbo haukuweza kuthibitishwa.",
       "Msimbo si sahihi.",
       "Uanachama wa kibinafsi umeamilishwa."
-    ]
+    ],
+    "si": ["තෑගි කේතය","තේ මිතුරා සාමාජිකත්වය අගුළු හැරීමට ඔබේ කේතය ඇතුළත් කරන්න.","කේතය","කේතය යොදන්න","කේතය තහවුරු කළ නොහැකි විය.","එම කේතය වලංගු නැත.","තේ මිතුරා සාමාජිකත්වය අගුළු හැර ඇත."]
   };
   function giftCodeText(index) {
     var texts = GIFT_CODE_TEXT[lang()] || GIFT_CODE_TEXT.en;
@@ -2642,7 +2646,7 @@
   var TZ_COUNTRY = {
     "Asia/Seoul": "KR", "Asia/Shanghai": "CN", "Asia/Chongqing": "CN",
     "Asia/Taipei": "TW", "Asia/Hong_Kong": "HK", "Asia/Tokyo": "JP",
-    "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Bangkok": "TH",
+    "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Colombo": "LK", "Asia/Bangkok": "TH",
     "Asia/Ho_Chi_Minh": "VN", "Asia/Saigon": "VN", "Asia/Jakarta": "ID",
     "Asia/Kuala_Lumpur": "MY", "Asia/Singapore": "SG", "Asia/Manila": "PH",
     "Asia/Dubai": "AE", "Europe/Istanbul": "TR", "Asia/Istanbul": "TR",
