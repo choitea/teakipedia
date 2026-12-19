@@ -11,12 +11,6 @@ var ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=1183",
-  "./i18n.js?v=1217",
-  "./supabase-adapter.js?v=1174",
-  "./data.js?v=1920",
-  "./sensory.js?v=1",
-  "./app.js?v=1229",
-  "./features.js?v=1029",
   "./manifest.webmanifest",
   "./privacy.html",
   "./icons/icon-192.png",
@@ -59,16 +53,43 @@ var ASSETS = [
   "./icons/flags/bn.svg",
 ];
 
+/* 이전 캐시에 이미 있는 버전 파일은 네트워크로 다시 받지 않고
+   런타임 캐시로 옮겨 둡니다. 배포마다 큰 파일을 재다운로드하지 않기 위해서입니다. */
+var MIGRATE = [
+  "./i18n.js?v=1217",
+  "./supabase-adapter.js?v=1174",
+  "./data.js?v=1920",
+  "./sensory.js?v=1",
+  "./features.js?v=1029"
+];
+
 self.addEventListener("install", function (event) {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then(function (cache) {
-        return cache.addAll(ASSETS);
+    Promise.all([
+      caches.open(CACHE).then(function (cache) {
+        return Promise.all(
+          ASSETS.map(function (asset) {
+            if (asset.indexOf("?v=") >= 0) {
+              return caches.match(asset).then(function (hit) {
+                return hit ? cache.put(asset, hit) : cache.add(asset);
+              });
+            }
+            return cache.add(asset);
+          })
+        );
+      }),
+      caches.open(RUNTIME).then(function (runtime) {
+        return Promise.all(
+          MIGRATE.map(function (asset) {
+            return caches.match(asset).then(function (hit) {
+              return hit ? runtime.put(asset, hit) : null;
+            });
+          })
+        );
       })
-      .then(function () {
-        return self.skipWaiting();
-      })
+    ]).then(function () {
+      return self.skipWaiting();
+    })
   );
 });
 
