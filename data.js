@@ -17670,7 +17670,7 @@ window.TEAFaiData = (function () {
     {
       id: "green-tianmuhu-baicha",
       group: "green",
-      alias: ["천목호백차", "천목호 백차", "백엽 녹차", "강소 녹차"],
+      alias: ["천목호백", "천목호백차", "백엽 녹차", "강소 녹차"],
       h: "湖",
       hz: "天目湖白茶",
       hs: "天目湖白茶",
@@ -17683,7 +17683,7 @@ window.TEAFaiData = (function () {
       s: [60, 45, 60],
       ox: 0,
       ko: [
-        "천목호백",
+        "천목호 백차",
         "강소 율양의 백엽 녹차로, 감칠맛과 밤향, 거위황색 수색이 특징입니다.",
         "0%",
         "150ml에 3g",
