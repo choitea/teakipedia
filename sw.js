@@ -2,7 +2,7 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v1933";
+var CACHE = "teafai-v1934";
 var DATA_PREFIX = "data/";
 /* 배포로 CACHE가 바뀌어도 지우지 않는 런타임 캐시 — 언어팩·지연 로딩 파일이
    배포마다 다시 받아지지 않게 따로 둡니다 */
@@ -60,7 +60,7 @@ var MIGRATE = [
   "./supabase-adapter.js?v=1174",
   "./data.js?v=1920",
   "./sensory.js?v=1",
-  "./features.js?v=1029"
+  "./features.js?v=1030"
 ];
 
 self.addEventListener("install", function (event) {
@@ -175,7 +175,7 @@ self.addEventListener("fetch", function (event) {
     event.respondWith(
       caches.open(RUNTIME).then(function (cache) {
         return cache.match(req).then(function (hit) {
-          var fresh = fetch(req, { cache: "no-cache" })
+          var fresh = fetch(req, { cache: "default" })
             .then(function (res) {
               if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
               return res;
@@ -201,7 +201,7 @@ self.addEventListener("fetch", function (event) {
     event.respondWith(
       caches.open(RUNTIME).then(function (cache) {
         return cache.match(req).then(function (hit) {
-          var fresh = fetch(req, { cache: "no-cache" })
+          var fresh = fetch(req, { cache: "default" })
             .then(function (res) {
               if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
               return res;

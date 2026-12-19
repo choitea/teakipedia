@@ -462,7 +462,7 @@
     }
     if (view === "community") { renderCommRecordsEntry(); renderPostList(); }
     if (view === "store") renderStore();
-    if (view === "culture") renderCulture();
+    if (view === "culture") { loadNewsData(); renderCulture(); }
     if (view === "guide") {
       renderTeaList();
       renderBagList();
@@ -4766,6 +4766,66 @@
     return '<p class="tea-maker">' + label + "</p>";
   }
 
+
+  /* 상세 본문은 카드를 펼칠 때만 만듭니다. 접힌 카드 554장 전부에
+     상세 HTML을 미리 넣으면 안 보이는 DOM이 수만 개 생겨 첫 로딩과
+     스크롤이 무거워지고 기기가 뜨거워집니다 (2026-12-19 전수 점검). */
+  function teaMoreInnerHtml(item) {
+    var isGroup = item.kind === "group";
+    var details = teaDetailSections(item);
+    var detailHtml = details
+      .map(function (d) {
+        if (!d[1]) return "";
+        if (!d[0]) return '<div class="detail"><div class="tags">' + (d[2] || []).map(function (v) {
+          return '<span class="tag">' + esc(v) + "</span>";
+        }).join("") + "</div></div>";
+        return '<div class="detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
+      })
+      .join("");
+    return (
+      (isGroup ? "" : teaPhotoHtml(item)) +
+      (isGroup ? "" : makerProvidedHtml(item)) +
+      (isGroup ? "" : marksHtml(item)) +
+      detailHtml +
+      (isGroup ? "" : '<div data-sensory-slot="' + item.id + '"></div>') +
+      (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
+      (isGroup ? "" : myRecordHtml(item)) +
+      (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
+      (isGroup || !hasDirectStore(item)
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-store-tea="' +
+          item.id +
+          '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
+          esc(t("store.forTea")) +
+          "</button>") +
+      (isGroup
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-tea-reviews="' +
+          item.id +
+          '">' +
+          esc(t("detail.reviews")) +
+          "</button>") +
+      /* 기록 추가는 아래쪽 내 기록 섹션에 묻히지 않게 버튼 묶음에 둡니다.
+         무료 회원은 내 기록 섹션의 잠금 카드가 그대로 안내합니다. */
+      (isGroup || memberLocked()
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
+          item.id +
+          '">' +
+          esc(t("records.addTea")) +
+          "</button>" +
+          '<div data-rec-form-slot></div>') +
+      '<button class="btn btn-dark btn-block" type="button" data-timer="' +
+      item.id +
+      '">' +
+      esc(t("guide.toTimer")) +
+      "</button>" +
+      '<p class="card-save-hint">' +
+      esc(cardSaveText("hint")) +
+      "</p>" 
+    );
+  }
+
   function cardHtml(item) {
     var open = guideState.open === item.id;
     var isGroup = item.kind === "group";
@@ -4785,18 +4845,6 @@
       var cf2 = item.caffeine;
       facts.push([t("caf.label"), cf2[0] === "none" ? t("caf.none") : t("caf." + cf2[0]) + " " + cf2[1] + "~" + cf2[2] + "mg"]);
     }
-
-    var details = teaDetailSections(item);
-
-    var detailHtml = details
-      .map(function (d) {
-        if (!d[1]) return "";
-        if (!d[0]) return '<div class="detail"><div class="tags">' + (d[2] || []).map(function (v) {
-          return '<span class="tag">' + esc(v) + "</span>";
-        }).join("") + "</div></div>";
-        return '<div class="detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
-      })
-      .join("");
 
     /* 계열 카드는 사진이 없으니 한자 배지를, 품종 카드는 실제 찻잎 사진을 씁니다 */
     var lead = isGroup
@@ -4870,47 +4918,8 @@
         .join("") +
       "</div>" +
       "</button>" +
-      '<div class="tea-more"><div><div class="tea-more-inner">' +
-      (isGroup ? "" : teaPhotoHtml(item)) +
-      (isGroup ? "" : makerProvidedHtml(item)) +
-      (isGroup ? "" : marksHtml(item)) +
-      detailHtml +
-      (isGroup ? "" : '<div data-sensory-slot="' + item.id + '"></div>') +
-      (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
-      (isGroup ? "" : myRecordHtml(item)) +
-      (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
-      (isGroup || !hasDirectStore(item)
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-store-tea="' +
-          item.id +
-          '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
-          esc(t("store.forTea")) +
-          "</button>") +
-      (isGroup
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-tea-reviews="' +
-          item.id +
-          '">' +
-          esc(t("detail.reviews")) +
-          "</button>") +
-      /* 기록 추가는 아래쪽 내 기록 섹션에 묻히지 않게 버튼 묶음에 둡니다.
-         무료 회원은 내 기록 섹션의 잠금 카드가 그대로 안내합니다. */
-      (isGroup || memberLocked()
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
-          item.id +
-          '">' +
-          esc(t("records.addTea")) +
-          "</button>" +
-          '<div data-rec-form-slot></div>') +
-      '<button class="btn btn-dark btn-block" type="button" data-timer="' +
-      item.id +
-      '">' +
-      esc(t("guide.toTimer")) +
-      "</button>" +
-      '<p class="card-save-hint">' +
-      esc(cardSaveText("hint")) +
-      "</p>" +
+      '<div class="tea-more"><div><div class="tea-more-inner" data-detail-slot="' + item.id + '">' +
+      (open ? teaMoreInnerHtml(item) : "") +
       "</div></div></div>" +
       "</article>"
     );
@@ -4951,6 +4960,35 @@
     if (q) q.addEventListener("click", openQuiz);
     var qe = $("#beginExam", box);
     if (qe) qe.addEventListener("click", openExam);
+  }
+
+
+  /* 펼친 카드의 상세 본문을 그때 만들어 넣고, 안쪽 버튼들을 연결합니다 */
+  function fillTeaDetail(card) {
+    if (!card) return;
+    var slot = card.querySelector("[data-detail-slot]");
+    if (!slot || slot.getAttribute("data-filled")) return;
+    var item = D.byId(slot.getAttribute("data-detail-slot"));
+    if (!item) return;
+    slot.setAttribute("data-filled", "1");
+    slot.innerHTML = teaMoreInnerHtml(item);
+    bindRecordControls(card);
+    bindMarkControls(card);
+    $$("[data-timer]", card).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var tid = btn.getAttribute("data-timer");
+        setTimerTea(tid, 1);
+        go("timer");
+        toast(t("toast.toTimer", { name: D.byId(tid).name }));
+      });
+    });
+    $$("[data-store-tea]", card).forEach(function (btn) {
+      btn.addEventListener("click", function () { openStoreFor(btn.getAttribute("data-store-tea")); });
+    });
+    $$("[data-tea-reviews]", card).forEach(function (btn) {
+      btn.addEventListener("click", function () { openTeaReviews(btn.getAttribute("data-tea-reviews")); });
+    });
+    if (markCountsLoaded) paintMarkCounts(item.id);
   }
 
   function renderTeaList() {
@@ -5093,6 +5131,7 @@
         }
         guideState.open = id;
         ensureReadingForGuide();
+        fillTeaDetail(card);
         fillSensory(card);
         fillRelated(card);
         prepareOpenTeaPhoto(card);
@@ -5140,7 +5179,7 @@
       });
     });
 
-    if (guideState.open) { var openCard = list.querySelector('[data-tea="' + guideState.open + '"]'); fillSensory(openCard); fillRelated(openCard); prepareOpenTeaPhoto(openCard); }
+    if (guideState.open) { var openCard = list.querySelector('[data-tea="' + guideState.open + '"]'); fillTeaDetail(openCard); fillSensory(openCard); fillRelated(openCard); prepareOpenTeaPhoto(openCard); }
     watchTeaMasonry(list);
     updateChipSpy();
   }
@@ -8584,7 +8623,9 @@
     renderRegionChips();
     renderPartnerShops();
     renderHomeShops();
-    renderTeaList();
+    /* 차 목록은 여기서 다시 그리지 않습니다. 파트너 데이터가 도착할 때마다
+       554장 목록을 통째로 다시 만드는 중복 렌더링이었고, 상세의 구매·
+       찻집 블록은 카드를 펼칠 때 최신 데이터로 만들어집니다 */
     renderDoneExtra();
     if (currentView === "quiz") renderQuiz();
   }
@@ -9175,7 +9216,10 @@
     return data;
   }
 
+  var newsLoadStarted = false;
   function loadNewsData() {
+    if (newsLoadStarted) return;
+    newsLoadStarted = true;
     var seed = seedJson() || {};
     NEWS = capNews(cacheOrSeed(NEWS_KEY, seed.news));
     if (!("fetch" in window) || location.protocol === "file:") return;
@@ -11854,7 +11898,8 @@
     bindNoteCustom();
     loadPartnerData();
     loadFeatureData();
-    loadNewsData();
+    /* 뉴스(data/news.json 약 417KB)는 차 상식 화면에서만 쓰므로
+       첫 진입 때 받지 않고 그 화면에 처음 들어갈 때 받습니다 */
     loadBanners();
     if (window.TeaFaiExtra) window.TeaFaiExtra.init();
 
