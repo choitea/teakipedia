@@ -12741,7 +12741,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-temp-time",
   "img": "images/culture/basics-temp-time.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "يمكن أن يختلف مذاق الشاي نفسه تمامًا بحسب درجة حرارة الماء ووقت النقع. يغطي هذا الدليل درجات الحرارة الموصى بها حسب نوع الشاي، ولماذا يجعل الماء الساخن جدًا الشاي مرًا، وكيفية تبريد الماء بإبريق تبريد، وكيفية إطالة كل إعادة نقع.",
