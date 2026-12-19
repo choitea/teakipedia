@@ -11495,6 +11495,7 @@
       ) {
         window.TeaFaiSupabase.uploadBizCert(certFile, applyCert.dataUrl).then(function (up) {
           if (up && up.ok) app.bizCertPath = up.path;
+          else toast(t("apply.bizCertBad") + (certFile.name ? " (" + certFile.name + ")" : ""));
           proceed();
         });
       } else {

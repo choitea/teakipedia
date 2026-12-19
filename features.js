@@ -2351,6 +2351,17 @@
     });
   }
   function readShopPhoto(file, done) {
+    /* 형식이 맞지 않는 사진은 조용히 빼지 않고 파일명과 함께 안내합니다 */
+    if (!file || (file.type || "").indexOf("image/") !== 0) {
+      toast(t("upload.shopPhotoBad") + (file && file.name ? " (" + file.name + ")" : ""));
+      done(null);
+      return;
+    }
+    if (file.size > 10 * 1024 * 1024) {
+      toast(t("apply.bizCertBig") + (file.name ? " (" + file.name + ")" : ""));
+      done(null);
+      return;
+    }
     var url = URL.createObjectURL(file);
     var image = new Image();
     image.onload = function () {
@@ -2370,6 +2381,7 @@
     };
     image.onerror = function () {
       URL.revokeObjectURL(url);
+      toast(t("upload.shopPhotoBad") + (file.name ? " (" + file.name + ")" : ""));
       done(null);
     };
     image.src = url;
@@ -2445,6 +2457,7 @@
         chain = chain.then(function () {
           return window.TeaFaiSupabase.uploadShopPhoto(item.file, item.dataUrl).then(function (up) {
             if (up && up.ok) entry.photos.push(up.path);
+            else toast(t("upload.shopFail") + (item.file && item.file.name ? " (" + item.file.name + ")" : ""));
           });
         });
       });

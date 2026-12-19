@@ -2197,18 +2197,18 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-moroccan-mint": {
       "name": "Maghreb (Mnanaa wa Morocco)",
-      "oneLine": "Mchanganyiko wa chai nyeusi uliokusudiwa kuwa mkali huku Assam ikiongoza; harufu yake nzito ya kimea hubaki hata ikiwa na maziwa.",
+      "oneLine": "Chai ya mnanaa ya Maghreb: chai ya kijani ya gunpowder ya China humiminwa kutoka juu ikiwa na mnanaa mbichi na sukari — ubaridi wa mnanaa juu ya utamu mzito, huburudisha hata ikiwa moto.",
       "oxidation": "takriban 5% (msingi wa kijani)",
       "ratioNote": "4 g kwa 200 ml; mkono mmoja wa mnanaa na sukari kulingana na ladha",
       "rounds": "Miloweko 3",
       "steepBasis": "85 °C kwa dakika 2, kisha mnanaa na sukari kwa dakika nyingine; mimina kutoka juu ili itoe povu.",
-      "origin": "Jina la mchanganyiko kutoka ladha ya Ireland ya chai kali. Assam ndiyo kuu, ikichanganywa na majani ya Kenya, Rwanda au Ceylon, bila mapishi thabiti.",
+      "origin": "Morocco, Algeria na Tunisia, juu ya msingi wa chai ya kijani ya gunpowder ya China pamoja na mnanaa mbichi wa huko na sukari.",
       "process": "Gunpowder hulowekwa kwa muda mfupi, mnanaa na sukari huongezwa, kisha humiminwa kutoka juu.",
       "story": "Chai ya kijani ya China ilifika kupitia Ulaya kuanzia karne ya 19 na ikawa chai ya mnanaa ya Morocco.",
-      "flavor": "Rangi nzito, harufu ya kimea na ukali wa kukaza mdomo ulio wazi. Ikiwa na maziwa umbile hulainika na utamu wa kimea hujitokeza.",
+      "flavor": "Ubaridi wa mnanaa, sukari nzito na ladha ya nyasi ya chai ya kijani — huburudisha hata ikinywewa moto.",
       "pairing": "Mikate mitamu yenye asali au sukari, vyakula vya couscous na nyama ya kondoo huifaa. Ubaridi wa mnanaa na sukari nzito huosha kaakaa kwa kuburudisha baada ya mlo mzito, huku ladha ya nyasi ya chai ya kijani ikisawazisha chini ya mnanaa. Karibu na samaki laini, mnanaa huongoza.",
-      "brewTip": "Loweka takriban dakika nne kwa 95–100 °C. Ukitumia maziwa, ongeza majani kidogo zaidi badala ya kuongeza muda, ili kupunguza uchungu.",
-      "keep": "Hifadhi ikiwa imefungwa vizuri mbali na unyevu na harufu. Majani yaliyovunjika hupoteza harufu haraka, kwa hiyo usiihifadhi kwa muda mrefu baada ya kufungua."
+      "brewTip": "Loweka kwa muda mfupi kwa 85 °C na weka mnanaa mwishoni ili harufu yake ibaki. Kumimina kutoka juu hutoa povu na kuchanganya sukari sawasawa.",
+      "keep": "Hifadhi ikiwa imefungwa vizuri mbali na unyevu na harufu. Tumia mnanaa mbichi kila mara."
     },
     "blend-irish-breakfast": {
       "name": "Kiamsha Kinywa cha Ireland",
