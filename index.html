@@ -719,21 +719,31 @@
       </section>
 
       <div class="app-footer global-footer">
-        <div class="footer-date"><strong class="footer-date-value"></strong> <small class="footer-date-zone">대한민국 표준시 기준</small></div>
+        <div class="footer-date"><strong class="footer-date-value" style="font-variant-numeric:tabular-nums"></strong> <small class="footer-date-zone">대한민국 표준시 기준</small></div>
         <script>
           (function () {
-            var parts = new Intl.DateTimeFormat("ko-KR", {
+            var el = document.querySelector(".footer-date-value");
+            var fmt = new Intl.DateTimeFormat("ko-KR", {
               timeZone: "Asia/Seoul",
               year: "numeric",
               month: "2-digit",
               day: "2-digit",
-              weekday: "long"
-            }).formatToParts(new Date());
-            var value = {};
-            parts.forEach(function (part) { value[part.type] = part.value; });
-            document.querySelector(".footer-date-value").textContent =
-              value.year + "-" + value.month + "-" + value.day +
-              " (" + value.weekday + ")";
+              weekday: "long",
+              hour: "2-digit",
+              minute: "2-digit",
+              second: "2-digit",
+              hourCycle: "h23"
+            });
+            function tick() {
+              var value = {};
+              fmt.formatToParts(new Date()).forEach(function (part) { value[part.type] = part.value; });
+              el.textContent =
+                value.year + "-" + value.month + "-" + value.day +
+                " (" + value.weekday + ") " +
+                value.hour + ":" + value.minute + ":" + value.second;
+            }
+            tick();
+            setInterval(tick, 1000);
           })();
         </script>
         <div class="visit-stats" style="font-weight:800" hidden></div>
