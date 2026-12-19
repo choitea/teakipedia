@@ -11960,7 +11960,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-six-types",
   "img": "images/culture/basics-six-types.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "من الشاي الأخضر إلى الشاي الداكن، كل شاي حقيقي يبدأ كورقة من نبتة الشاي نفسها. يشرح هذا المقال كيف تقسمها الأكسدة والمعالجة إلى ستة أنواع — ولماذا لا تُعد المشروبات العشبية، بالمعنى الدقيق، شايًا.",
