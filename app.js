@@ -4908,9 +4908,47 @@
     );
   }
 
+  /* 차 백과 첫머리 — 나에게 맞는 차 10문항 + 차 퀴즈 진입만 (오늘의 차·입문추천은 삭제 유지) */
+  function renderBeginner() {
+    var box = $("#beginnerBox");
+    if (!box) return;
+    if (guideState.focus) { box.hidden = true; box.innerHTML = ""; return; }
+    if (guideState.filter !== "all") { box.hidden = true; box.innerHTML = ""; return; }
+    var full =
+      guideState.tab === "leaf" && !guideState.q.trim() && !guideState.mark;
+    box.hidden = false;
+    box.innerHTML =
+      (full
+        ? '<div class="begin-heads"><div class="begin-head"><h2>' +
+          esc(t("begin.title")) +
+          "</h2><p>" +
+          esc(t("begin.sub")) +
+          '</p></div><div class="begin-head"><h2>' +
+          esc(t("begin.examTitle")) +
+          "</h2><p>" +
+          esc(t("begin.examSub")) +
+          "</p></div></div>"
+        : "") +
+      '<div class="begin-duo">' +
+      '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
+      esc(t("begin.quizCta")) +
+      "</b></span>" +
+      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+      '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
+      esc(t("begin.examCta")) +
+      "</b></span>" +
+      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
+      "</div>";
+    var q = $("#beginQuiz", box);
+    if (q) q.addEventListener("click", openQuiz);
+    var qe = $("#beginExam", box);
+    if (qe) qe.addEventListener("click", openExam);
+  }
+
   function renderTeaList() {
     var list = $("#teaList");
     if (!list) return;
+    renderBeginner();
     var q = guideState.q.trim().toLowerCase();
     /* 중국 지명은 한자음, 대만 일반 지명은 원래 발음, 대만 고유 산지는 한자명으로 표기하되 반대 표기로 검색해도 찾도록 바꿔 줍니다 */
     [["쓰촨", "사천"], ["푸젠", "복건"], ["윈난", "운남"], ["광둥", "광동"], ["광시", "광서"],
