@@ -12023,12 +12023,12 @@
     }
   }
 
-  /* 로딩 화면: 최소 0.65초는 브랜드를 보여 주고, 준비가 끝나면 부드럽게 걷습니다 */
+  /* 로딩 화면: 최소 0.25초만 브랜드를 보여 주고, 준비가 끝나면 부드럽게 걷습니다 */
   function hideSplash() {
     var el = document.getElementById("splash");
     if (!el) return;
     var elapsed = Date.now() - (window.__splashT0 || 0);
-    var wait = Math.max(0, 650 - elapsed);
+    var wait = Math.max(0, 250 - elapsed);
     setTimeout(function () {
       if (!el.parentNode) return;
       el.classList.add("splash-hide");

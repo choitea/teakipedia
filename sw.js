@@ -2,18 +2,18 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v1919";
+var CACHE = "teafai-v1920";
 var DATA_PREFIX = "data/";
 var ASSETS = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./i18n.js",
-  "./supabase-adapter.js",
-  "./data.js",
-  "./sensory.js",
-  "./app.js",
-  "./features.js",
+  "./styles.css?v=1183",
+  "./i18n.js?v=1217",
+  "./supabase-adapter.js?v=1174",
+  "./data.js?v=1920",
+  "./sensory.js?v=1",
+  "./app.js?v=1229",
+  "./features.js?v=1029",
   "./manifest.webmanifest",
   "./privacy.html",
   "./icons/icon-192.png",
@@ -61,7 +61,9 @@ self.addEventListener("install", function (event) {
     caches
       .open(CACHE)
       .then(function (cache) {
-        return cache.addAll(ASSETS);
+        return cache.addAll(
+          ASSETS.map(function (u) { return new Request(u, { cache: "reload" }); })
+        );
       })
       .then(function () {
         return self.skipWaiting();
@@ -127,7 +129,24 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
-  // 화면 이동과 앱 파일은 네트워크 먼저, 실패하면 캐시.
+  // 버전 쿼리(?v=)가 붙은 파일은 내용이 바뀌면 숫자가 바뀌므로
+  // 캐시를 먼저 주어 재방문 때 네트워크 확인 없이 바로 뜨게 합니다.
+  if (url.searchParams.has("v")) {
+    event.respondWith(
+      caches.open(CACHE).then(function (cache) {
+        return cache.match(req).then(function (hit) {
+          if (hit) return hit;
+          return fetch(req).then(function (res) {
+            if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
+            return res;
+          });
+        });
+      })
+    );
+    return;
+  }
+
+  // 화면 이동과 버전 없는 앱 파일은 네트워크 먼저, 실패하면 캐시.
   // 지연 로딩 파일(culture·glossary·reading·언어팩)도 여기서 캐시되어
   // 한 번 받은 뒤에는 오프라인·재방문에서 그대로 동작합니다.
   event.respondWith(
