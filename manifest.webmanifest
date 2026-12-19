@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#F7F3EB",
-  "theme_color": "#243E32",
+  "background_color": "#1B3B2B",
+  "theme_color": "#1B3B2B",
   "categories": [
     "food",
     "lifestyle",
