@@ -945,7 +945,7 @@
     "dark-shou", "herb-rooibos"
   ];
   function miniCardHtml(tea) {
-    var src = tea.photo ? photoSrc(tea.photo) : "";
+    var src = tea.photo ? thumbSrc(tea.photo) : "";
     return (
       '<button type="button" class="mini-card" data-minitea="' +
       esc(tea.id) +
@@ -2057,6 +2057,15 @@
     /* f가 http(s) 주소면 자유 라이선스 원본(Wikimedia 등)을 그대로 씁니다 */
     if (/^(https?:\/\/|data:)/.test(photo.f)) return photo.f;
     return "images/teas/" + photo.f;
+  }
+
+  /* 목록·작은 카드용 썸네일 (2026-12-19 CHOI): 목록에서는 480px 작은
+     파일을 먼저 보여주고, 차를 눌러 들어간 상세·줌인·저장에서는 기존
+     2048px 큰 사진을 씁니다. 썸네일 img도 data-save-photo를 그대로 달아
+     우클릭·길게 누르기 금지 등 사진 보호가 똑같이 적용됩니다. */
+  function thumbSrc(photo) {
+    if (!photo || /^(https?:\/\/|data:)/.test(photo.f)) return photoSrc(photo);
+    return "images/teas-thumb/" + photo.f;
   }
 
   /* 사진별 맞춤 확대 — 흰 여백이 많은 사진은 PHOTOS의 z(배율)와
@@ -3534,7 +3543,7 @@
       rel.map(function (r) {
         var x = r.tea;
         var thumb = x.photo
-          ? '<img data-save-photo="' + esc(x.id) + '" src="' + esc(photoSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44"' + photoStyle(x.photo) + ' />'
+          ? '<img data-save-photo="' + esc(x.id) + '" src="' + esc(thumbSrc(x.photo)) + '" alt="" loading="lazy" width="44" height="44"' + photoStyle(x.photo) + ' />'
           : '<span class="rel-glyph" style="background:' + x.accentSoft + ";color:" + x.accent + '">' + esc(x.hanja) + "</span>";
         return (
           '<button type="button" class="rel-card" data-rel-open="' + esc(x.id) + '">' +
@@ -3672,7 +3681,6 @@
     });
   }
   window.addEventListener("popstate", function (e) {
-    if (window.__teafaiExiting) return;
     var st = e.state || {};
     if (st.teafaiTeaBack) {
       var back = st.teafaiTeaBack;
@@ -3695,9 +3703,7 @@
      바로 나가지 않고 "티키피디아에서 나가시겠습니까?" 대화창을 띄웁니다.
      가드 히스토리를 하나 쌓아 두고, 그 가드가 빠지는 순간(앱을 떠나려는
      뒤로 가기)에 대화창을 보여 줍니다. 취소하면 가드를 다시 쌓고,
-     나가기를 누르면 히스토리를 한 칸씩 되짚어 앱을 나갑니다.
-     (history.go(-2)는 남은 기록이 모자라면 아무 일도 하지 않고,
-      기록이 많으면 앱 안쪽에 떨어져 나가기가 안 되는 문제가 있었습니다) */
+     나가기를 누르면 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다. */
   function exitText(kind) {
     var map = {
       ko: { ask: "티키피디아에서 나가시겠습니까?", leave: "나가기", cancel: "취소" },
@@ -3737,23 +3743,6 @@
     return m[kind] || map.en[kind] || "";
   }
   var exitDialogOpen = false;
-  var exitConfirmed = false;
-  var exitStepTimer = null;
-  var exitSteps = 0;
-  /* 나가기 확정 후에는 popstate가 올 때마다 한 칸씩 더 뒤로 갑니다.
-     앱 첫 진입 기록을 넘어서면 앱을 떠나고, 더 갈 기록이 없으면
-     popstate가 오지 않으므로 잠시 뒤 창 닫기를 시도합니다. */
-  function exitStep() {
-    if (!exitConfirmed || exitSteps > 100) return;
-    exitSteps++;
-    if (exitStepTimer) clearTimeout(exitStepTimer);
-    exitStepTimer = setTimeout(function () {
-      try { window.close(); } catch (e) {}
-      exitConfirmed = false;
-      window.__teafaiExiting = false;
-    }, 600);
-    try { history.back(); } catch (e) {}
-  }
   function pushExitGuard() {
     try { history.pushState({ teafaiExitGuard: true }, ""); } catch (e) {}
   }
@@ -3785,10 +3774,9 @@
       });
       modal.querySelector("#exitLeave").addEventListener("click", function () {
         closeExitDialog();
-        exitConfirmed = true;
-        window.__teafaiExiting = true;
-        exitSteps = 0;
-        exitStep();
+        /* 가드와 첫 진입 기록을 함께 넘어 앱을 나갑니다 */
+        history.go(-2);
+        setTimeout(function () { try { window.close(); } catch (e) {} }, 300);
       });
     }
     modal.querySelector("#exitTitle").textContent = exitText("ask");
@@ -3800,7 +3788,6 @@
   }
   pushExitGuard();
   window.addEventListener("popstate", function (e) {
-    if (exitConfirmed) { exitStep(); return; }
     var st = e.state || {};
     if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
     if (location.hash) return;
@@ -4785,7 +4772,7 @@
     var lead = isGroup
       ? '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>"
       : item.photo
-        ? '<span class="tea-thumb"><img data-save-photo="' + esc(item.id) + '" src="' + esc(photoSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
+        ? '<span class="tea-thumb"><img data-save-photo="' + esc(item.id) + '" src="' + esc(thumbSrc(item.photo)) + '" alt="" loading="lazy" width="54" height="54"' + photoStyle(item.photo) + ' />' + markDotsHtml(item) + "</span>"
         : '<span class="tea-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja) + "</span>";
 
     var country = isGroup ? "" : countryName(item);
@@ -8238,8 +8225,8 @@
     var origin = tea.origin || "";
     if (!opt.best) origin = shortText(origin, 90);
     var headMedia = tea.photo
-      ? '<span class="qr-photo"><img src="' +
-        esc(photoSrc(tea.photo)) +
+      ? '<span class="qr-photo"><img data-save-photo="' + esc(tea.id) + '" src="' +
+        esc(thumbSrc(tea.photo)) +
         '" alt="" loading="lazy" width="46" height="46"' + photoStyle(tea.photo) + ' /></span>'
       : '<span class="qr-glyph" style="background:' +
         tea.accent +

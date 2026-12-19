@@ -929,7 +929,7 @@
             .then(function () {
               var idle = window.requestIdleCallback || function (fn) { setTimeout(fn, 300); };
               idle(function () {
-                Promise.all([load("sensory.js?v=1"), load("features.js?v=1029")]).then(function () {
+                Promise.all([load("sensory.js?v=1"), load("features.js?v=1030")]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshSensory) window.TeaFaiApp.refreshSensory();
                   if (window.TeaFaiExtra && window.TeaFaiExtra.init) window.TeaFaiExtra.init();
                 });

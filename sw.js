@@ -194,6 +194,32 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
+  // 목록 썸네일은 캐시를 먼저 주고 뒤에서 갱신합니다. 한 번 받은 썸네일은
+  // 재방문 때 네트워크를 기다리지 않고 바로 뜨고, 배포가 있어도 런타임
+  // 캐시에 남아 다시 받지 않습니다.
+  if (url.pathname.indexOf("/images/teas-thumb/") >= 0) {
+    event.respondWith(
+      caches.open(RUNTIME).then(function (cache) {
+        return cache.match(req).then(function (hit) {
+          var fresh = fetch(req, { cache: "no-cache" })
+            .then(function (res) {
+              if (res && res.status === 200 && res.type === "basic") cache.put(req, res.clone());
+              return res;
+            })
+            .catch(function () {
+              return hit || Response.error();
+            });
+          if (hit) {
+            event.waitUntil(fresh);
+            return hit;
+          }
+          return fresh;
+        });
+      })
+    );
+    return;
+  }
+
   // 화면 이동과 버전 없는 앱 파일은 네트워크 먼저, 실패하면 캐시.
   // 지연 로딩 파일(culture·glossary·reading·언어팩)도 여기서 캐시되어
   // 한 번 받은 뒤에는 오프라인·재방문에서 그대로 동작합니다.

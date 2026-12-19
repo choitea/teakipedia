@@ -866,12 +866,12 @@
         if (m.teas.length || m.items.length) {
           html += '<p class="lens-note"><b>' + esc(camT("cand")) + "</b></p>";
           html += m.teas.map(function (tea) {
-            var teaImg = tea.photo && tea.photo.f ? "images/teas/" + tea.photo.f : "";
+            var teaImg = tea.photo && tea.photo.f ? "images/teas-thumb/" + tea.photo.f : "";
             return '<button type="button" class="lens-hit" data-cam-tea="' + esc(tea.id) +
               '" style="width:100%;text-align:left;cursor:pointer">' +
               '<span class="store-thumb' + (teaImg ? " has-photo" : "") + '" aria-hidden="true">' +
               esc(tea.hanja || "茶") +
-              (teaImg ? '<img src="' + esc(teaImg) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
+              (teaImg ? '<img data-save-photo="' + esc(tea.id) + '" src="' + esc(teaImg) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
               "</span>" +
               '<span class="lh-text"><b>' + esc(tea.name) + "</b><em>" +
               esc(tea.groupName || "") + "</em></span></button>";
