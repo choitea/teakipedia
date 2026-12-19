@@ -6391,11 +6391,51 @@
     return { choices: opts, answer: opts.indexOf(correct) };
   }
 
-  /* 2026-12-17 CHOI 재편성: 산지·떼루아, 역사와 문화 이야기, 제다 핵심·우리기
-     포인트, 향미와 감각, 성분과 화학·카페인, 음식 페어링 각 1문제,
-     용어사전 상식 2문제, 차 상식 2문제. 총 10문제, 출제 순서는 랜덤. */
-  var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat4", "exam.cat5",
-    "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat8", "exam.cat10", "exam.cat10"];
+  /* 2026-12-20 CHOI 재편성: 떼루아, 이야깃거리, 제다 핵심,
+     우리기 포인트와 공부차 스타일로 마시기, 향미, 화학적 요소,
+     음식 페어링 각 1문제, 용어사전 2문제, 차상식 카드 1문제.
+     총 10문제, 출제 순서는 무작위. 데이터는 모든 찻잎(554종)이다. */
+  var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat4", "exam.cat4",
+    "exam.cat5", "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat8", "exam.cat10"];
+  /* 화학적 요소·차상식 카드 발췌 문항 문구 — 32개 언어 전부 */
+  var EXAM_STEMS = {
+    ko: { chem: "{name}의 화학적 요소 설명으로 맞는 것은?", culture: "다음 내용은 어느 차 상식 카드에서 발췌한 것일까요?" },
+    en: { chem: "Which statement about the chemical elements of {name} is correct?", culture: "From which tea-basics card is the following excerpt taken?" },
+    "zh-CN": { chem: "关于{name}化学要素的说明，正确的是？", culture: "以下内容摘自哪一张茶常识卡片？" },
+    "zh-TW": { chem: "關於{name}化學要素的說明，正確的是？", culture: "以下內容摘自哪一張茶常識卡片？" },
+    ja: { chem: "{name}の化学的要素の説明として正しいのは？", culture: "次の内容はどの茶の常識カードから抜粋したものでしょうか？" },
+    yue: { chem: "關於{name}化學要素嘅說明，邊個啱？", culture: "以下內容係摘自邊張茶常識卡？" },
+    hi: { chem: "{name} के रासायनिक तत्वों के बारे में कौन-सा कथन सही है?", culture: "निम्नलिखित अंश किस चाय-ज्ञान कार्ड से लिया गया है?" },
+    si: { chem: "{name} හි රසායනික මූලද්‍රව්‍ය ගැන නිවැරදි ප්‍රකාශය කුමක්ද?", culture: "පහත උපුටනය කුමන තේ දැනුම කාඩ්පතෙන් ගත් එකක්ද?" },
+    vi: { chem: "Phát biểu nào về yếu tố hóa học của {name} là đúng?", culture: "Đoạn trích sau được lấy từ thẻ kiến thức trà nào?" },
+    th: { chem: "ข้อใดถูกต้องเกี่ยวกับองค์ประกอบทางเคมีของ {name}?", culture: "ข้อความต่อไปนี้คัดมาจากการ์ดความรู้เรื่องชาใบใด?" },
+    my: { chem: "{name} ၏ ဓာတုဒြပ်စင်များအကြောင်း မည်သည့်ဖော်ပြချက်မှန်သနည်း?", culture: "အောက်ပါစာပိုဒ်ကို မည်သည့်လက်ဖက်ရည်ဗဟုသုတကတ်မှ ကောက်နုတ်ထားသနည်း?" },
+    km: { chem: "តើសេចក្តីថ្លែងណាមួយអំពីធាតុគីមីនៃ {name} ត្រឹមត្រូវ?", culture: "អត្ថបទខាងក្រោមដកស្រង់ពីកាតចំណេះដឹងតែមួយណា?" },
+    ind: { chem: "Pernyataan mana tentang unsur kimia {name} yang benar?", culture: "Kutipan berikut diambil dari kartu pengetahuan teh yang mana?" },
+    ms: { chem: "Pernyataan manakah tentang unsur kimia {name} yang betul?", culture: "Petikan berikut diambil daripada kad pengetahuan teh yang mana?" },
+    tl: { chem: "Aling pahayag tungkol sa mga elementong kemikal ng {name} ang tama?", culture: "Sa aling card ng kaalaman tungkol sa tsaa kinuha ang sumusunod na sipi?" },
+    bn: { chem: "{name}-এর রাসায়নিক উপাদান সম্পর্কে কোন বক্তব্যটি সঠিক?", culture: "নিম্নলিখিত অংশটি কোন চা-জ্ঞান কার্ড থেকে নেওয়া হয়েছে?" },
+    ar: { chem: "أي عبارة عن العناصر الكيميائية في {name} صحيحة؟", culture: "من أي بطاقة لمعارف الشاي أُخذ المقتطف التالي؟" },
+    he: { chem: "איזו קביעה על היסודות הכימיים של {name} נכונה?", culture: "מאיזה כרטיס ידע על תה נלקח הקטע הבא?" },
+    tur: { chem: "{name} çayının kimyasal unsurlarıyla ilgili hangi ifade doğrudur?", culture: "Aşağıdaki alıntı hangi çay bilgisi kartından alınmıştır?" },
+    mn: { chem: "{name}-ийн химийн элементийн тухай аль мэдэгдэл зөв бэ?", culture: "Дараах ишлэлийг аль цайны мэдлэгийн картаас авсан бэ?" },
+    sw: { chem: "Kauli ipi kuhusu elementi za kikemikali za {name} ni sahihi?", culture: "Dondoo lifuatalo limetolewa kwenye kadi ipi ya maarifa ya chai?" },
+    fr: { chem: "Quelle affirmation sur les éléments chimiques de {name} est correcte ?", culture: "De quelle carte de connaissances sur le thé l'extrait suivant est-il tiré ?" },
+    es: { chem: "¿Qué afirmación sobre los elementos químicos de {name} es correcta?", culture: "¿De qué tarjeta de conocimientos sobre el té se ha extraído el siguiente fragmento?" },
+    pt: { chem: "Qual afirmação sobre os elementos químicos de {name} está correta?", culture: "De qual cartão de conhecimentos sobre chá foi retirado o trecho a seguir?" },
+    ru: { chem: "Какое утверждение о химических элементах чая {name} верно?", culture: "Из какой карточки чайных знаний взят следующий отрывок?" },
+    it: { chem: "Quale affermazione sugli elementi chimici di {name} è corretta?", culture: "Da quale scheda di conoscenze sul tè è tratto il seguente estratto?" },
+    de: { chem: "Welche Aussage über die chemischen Elemente von {name} ist richtig?", culture: "Von welcher Teewissenskarte stammt der folgende Auszug?" },
+    nl: { chem: "Welke uitspraak over de chemische elementen van {name} is juist?", culture: "Van welke theekenniskaart is het volgende fragment afkomstig?" },
+    pl: { chem: "Które stwierdzenie o pierwiastkach chemicznych herbaty {name} jest prawdziwe?", culture: "Z której karty wiedzy o herbacie pochodzi poniższy fragment?" },
+    sv: { chem: "Vilket påstående om de kemiska elementen i {name} är riktigt?", culture: "Från vilket tekunskapskort är följande utdrag hämtat?" },
+    da: { chem: "Hvilken påstand om de kemiske elementer i {name} er korrekt?", culture: "Fra hvilket tevidenkort er følgende uddrag taget?" },
+    fi: { chem: "Mikä väite teen {name} kemiallisista alkuaineista on oikea?", culture: "Mistä tietokortista seuraava katkelma on otettu?" }
+  };
+  function examStem(kind, name) {
+    var m = EXAM_STEMS[lang] || EXAM_STEMS.en;
+    return String(m[kind] || "").replace("{name}", name || "");
+  }
 
   /* 데이터로 만들 수 없는 카테고리(떼루아·이름의 유래·차 상식)는 고정 문제은행에서
      하나를 골라 출제합니다. 없는 언어는 영어 본문으로 내려갑니다. */
@@ -7585,10 +7625,10 @@
       var raw = localStorage.getItem(EXAM_RECENT_KEY);
       var data = raw ? JSON.parse(raw) : null;
       if (data && typeof data === "object") {
-        return { bank: data.bank || {}, teas: data.teas || [], terms: data.terms || [] };
+        return { bank: data.bank || {}, teas: data.teas || [], terms: data.terms || [], culture: data.culture || [] };
       }
     } catch (e) { /* 저장소를 못 쓰는 환경에서는 기록 없이 출제 */ }
-    return { bank: {}, teas: [], terms: [] };
+    return { bank: {}, teas: [], terms: [], culture: [] };
   }
   function examRecentSave(recent, qs) {
     qs.forEach(function (q) {
@@ -7600,11 +7640,13 @@
       }
       if (q.teaId && recent.teas.indexOf(q.teaId) < 0) recent.teas.push(q.teaId);
       if (q.termId && recent.terms.indexOf(q.termId) < 0) recent.terms.push(q.termId);
+      if (q.cultureId && recent.culture.indexOf(q.cultureId) < 0) recent.culture.push(q.cultureId);
     });
     /* 2026-12-17 CHOI: 차종이 552종으로 늘어난 만큼 문제은행 후보와
        최근 회피 범위도 함께 넓혀 같은 문제가 늦게 반복되게 합니다. */
     if (recent.teas.length > 240) recent.teas.splice(0, recent.teas.length - 240);
     if (recent.terms.length > 120) recent.terms.splice(0, recent.terms.length - 120);
+    if (recent.culture.length > 20) recent.culture.splice(0, recent.culture.length - 20);
     try { localStorage.setItem(EXAM_RECENT_KEY, JSON.stringify(recent)); } catch (e) { /* 무시 */ }
   }
 
@@ -7626,13 +7668,9 @@
   }
 
   function buildExam() {
-    /* 2026-12-16 CHOI: 퀴즈 문제는 고정 문제은행이 아니라 잎차 전체
-       데이터에서 도출합니다. 무카페인(121종)을 뺀 잎차·기타 431종이
-       모든 문제의 후보이며, 새 차종이 추가되면 자동으로 후보에 들어갑니다.
-       2026-12-17에는 우리기 포인트·향미 읽을거리·대표 설명·분류 판별
-       유형을 더해 같은 차종에서도 만들 수 있는 문항 수를 늘렸습니다. */
-    var EXAM_LEAF = { green: 1, white: 1, yellow: 1, oolong: 1, black: 1, dark: 1, blend: 1, etc: 1 };
-    var teas = D.teas.filter(function (x) { return EXAM_LEAF[x.group]; });
+    /* 2026-12-20 CHOI: 퀴즈 데이터는 모든 찻잎(무카페인 포함 554종)이다.
+       새 차종이 추가되면 자동으로 후보에 들어갑니다. */
+    var teas = D.teas.slice();
     var qs = [];
     var used = {};
     var recent = examRecentLoad();
@@ -7759,6 +7797,11 @@
       return examPickSentence(x, [rd && rd.sensory, x.flavor], null) ||
         examPickClause(x, [rd && rd.sensory, x.flavor], null);
     }
+    function examChemistryVal(x) {
+      var rd = readingExact(x);
+      return examPickSentence(x, [rd && rd.chemistry], null) ||
+        examPickClause(x, [rd && rd.chemistry], null);
+    }
     /* 이름 유래 문장이 없는 차는 원산지 언어 표기(한자·원어 이름)로 출제합니다.
        제시한 이름과 같은 표기는 정답이 될 수 없습니다. */
     function examNotationVal(x) {
@@ -7775,7 +7818,7 @@
     function extractQ(catIx, stemKey, valFn, notationStemKey) {
       var pool = [];
       teas.forEach(function (x) {
-        if (!EXAM_LEAF[x.group] || used[x.id]) return;
+        if (used[x.id]) return;
         var v = valFn(x);
         if (v && v.length >= 8) { pool.push({ tea: x, val: v }); return; }
         if (notationStemKey) {
@@ -7792,7 +7835,7 @@
         if (cand.notationField) {
           /* 표기 문제: 같은 표기 칸의 다른 차 표기를 오답으로 */
           var nCands = teas.filter(function (x) {
-            return EXAM_LEAF[x.group] && x.id !== tea.id && x[cand.notationField] &&
+            return x.id !== tea.id && x[cand.notationField] &&
               x[cand.notationField] !== correct &&
               teaNames(tea).indexOf(x[cand.notationField]) < 0;
           }).sort(function (a, b) {
@@ -7840,7 +7883,8 @@
         if (distractors.length < 3) continue;
         var made = examChoices(correct, distractors.slice(0, 3));
         used[tea.id] = 1;
-        qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
+        qs.push({ cat: EXAM_CATS[catIx],
+          stem: stemKey === "__chem" ? examStem("chem", tea.name) : t(stemKey, { name: tea.name }),
           choices: made.choices, answer: made.answer, explain: tea.oneLine, teaId: tea.id });
         return true;
       }
@@ -7911,15 +7955,12 @@
     if (!extractQ(0, "exam.qTerroir", examTerroirVal)) fieldQ(0, "exam.qTerroir", "origin");
     /* ② 역사와 문화 이야기 — 모든 잎차의 역사·이야기 데이터에서 추출 */
     if (!extractQ(1, "exam.qStory", examHistoryVal)) fieldQ(1, "exam.qStory", "story");
-    /* ③ 제다 핵심·우리기 포인트 — 제다 핵심, 우리기 포인트,
-       우림 온도·시간을 번갈아 냅니다. 온도·시간 오답은 정답과
-       가까운 수치로 만듭니다. */
-    var cat4Roll = Math.random();
-    if (cat4Roll < 1 / 3) {
-      fieldQ(2, "exam.qProcess", "process");
-    } else if (cat4Roll < 2 / 3) {
-      if (!fieldQ(2, "exam.qBrewTip", "brewTip")) fieldQ(2, "exam.qProcess", "process");
-    } else {
+    /* ③ 제다 핵심 — 모든 찻잎의 제다 핵심 데이터에서 */
+    fieldQ(2, "exam.qProcess", "process");
+    /* ④ 우리기 포인트와 공부차 스타일로 마시기 — brewTip 본문에
+       일반 우리기 포인트와 공부차식 문단이 함께 들어 있습니다.
+       실패하면 우림 온도·시간으로 보완합니다. */
+    if (!fieldQ(3, "exam.qBrewTip", "brewTip")) {
       var tea4 = freshTea();
       if (tea4 && tea4.tempRange && tea4.steeps && tea4.steeps.length) {
         var nums = String(tea4.tempRange).match(/\d+/g) || [];
@@ -7937,22 +7978,19 @@
           .filter(function (v, ix, arr) { return v !== myPair && arr.indexOf(v) === ix; });
         if (variants.length >= 3) {
           var made4 = examChoices(myPair, examSample(variants, 3));
-          qs.push({ cat: EXAM_CATS[2], stem: t("exam.qTempTime", { name: tea4.name }),
+          qs.push({ cat: EXAM_CATS[3], stem: t("exam.qTempTime", { name: tea4.name }),
             choices: made4.choices, answer: made4.answer, explain: tea4.oneLine, teaId: tea4.id });
-        } else {
-          fieldQ(2, "exam.qProcess", "process");
         }
-      } else {
-        fieldQ(2, "exam.qProcess", "process");
       }
     }
-    /* ④ 향미와 감각 — 향미 필드와 읽을거리의 감각 섹션을 번갈아 냅니다 */
-    if (Math.random() < 0.5 || !extractQ(3, "exam.qFlavor", examSensoryVal)) {
-      fieldQ(3, "exam.qFlavor", "flavor");
+    /* ⑤ 향미 — 향미 필드와 읽을거리의 감각 섹션을 번갈아 냅니다 */
+    if (Math.random() < 0.5 || !extractQ(4, "exam.qFlavor", examSensoryVal)) {
+      fieldQ(4, "exam.qFlavor", "flavor");
     }
-    /* ⑤ 성분과 화학·카페인 — 오답은 정답과 가까운 수치 범위 */
-    var tea6 = freshTea();
-    if (tea6 && tea6.caffeine) {
+    /* ⑥ 화학적 요소 — 읽을거리 성분·화학 문장과 카페인 수치를 번갈아 냅니다 */
+    function caffeineQ() {
+      var tea6 = freshTea();
+      if (!tea6 || !tea6.caffeine) return false;
       var cLo = tea6.caffeine[0] === "none" ? 0 : tea6.caffeine[1];
       var cHi = tea6.caffeine[0] === "none" ? 0 : tea6.caffeine[2];
       function cafText(a, b) { return a === 0 && b === 0 ? "0mg" : a + "~" + b + "mg"; }
@@ -7964,15 +8002,20 @@
         if (tx !== myCaf && cVars.indexOf(tx) < 0) cVars.push(tx);
       });
       if (cLo === 0 && cHi === 0) cVars = ["5~15mg", "10~20mg", "20~30mg"];
-      if (cVars.length >= 3) {
-        var made6 = examChoices(myCaf, examSample(cVars, 3));
-        qs.push({ cat: EXAM_CATS[4], stem: t("exam.qCaffeine", { name: tea6.name }),
-          choices: made6.choices, answer: made6.answer, explain: tea6.oneLine, teaId: tea6.id });
-      }
+      if (cVars.length < 3) return false;
+      var made6 = examChoices(myCaf, examSample(cVars, 3));
+      qs.push({ cat: EXAM_CATS[5], stem: t("exam.qCaffeine", { name: tea6.name }),
+        choices: made6.choices, answer: made6.answer, explain: tea6.oneLine, teaId: tea6.id });
+      return true;
     }
-    /* ⑥ 음식 페어링 */
-    fieldQ(5, "exam.qPairing", "pairing");
-    /* ⑦⑧ 용어사전 상식 두 문제 — 용어명을 제시하고 맞는 설명을 고르기.
+    if (Math.random() < 0.5) {
+      if (!extractQ(5, "__chem", examChemistryVal)) caffeineQ();
+    } else if (!caffeineQ()) {
+      extractQ(5, "__chem", examChemistryVal);
+    }
+    /* ⑦ 음식 페어링 */
+    fieldQ(6, "exam.qPairing", "pairing");
+    /* ⑧⑨ 용어사전 두 문제 — 용어명을 제시하고 맞는 설명을 고르기.
        오답은 같은 분류 용어의 설명에서, 설명에 용어명이 들어간 항목은 제외합니다.
        두 문제는 서로 다른 용어로 냅니다. */
     function glossaryQ(catIx) {
@@ -8032,128 +8075,60 @@
         return;
       }
     }
-    glossaryQ(6);
     glossaryQ(7);
-    /* ⑨⑩ 차 상식 — 고정 문제은행이 아니라 잎차 전체 데이터의
-       분류·원산지·보관·우리기·대표 설명에서 도출해 서로 다른 유형으로
-       두 문제를 냅니다. 분류 판별 유형까지 더해 문항 후보를 넓혔습니다. */
-    function dataBasicsQ(catIx, excludeType) {
-      var types = examShuffle(["group", "country", "keep", "brewTip", "desc", "outlier", "sameGroup"])
-        .filter(function (tp) { return tp !== excludeType; });
-      for (var ti2 = 0; ti2 < types.length; ti2++) {
-        var type = types[ti2];
-        if (type === "keep" || type === "brewTip") {
-          if (fieldQ(catIx, type === "keep" ? "exam.qKeep" : "exam.qBrewTip", type)) return type;
-          continue;
-        }
-        if (type === "desc" || type === "outlier" || type === "sameGroup") {
-          var namePool = examShuffle(teas.filter(function (x) { return !used[x.id]; }));
-          namePool.sort(function (a, b) {
-            var ra = recent.teas.indexOf(a.id) < 0 ? 0 : 1;
-            var rb = recent.teas.indexOf(b.id) < 0 ? 0 : 1;
-            return ra - rb;
-          });
-          for (var ni = 0; ni < namePool.length; ni++) {
-            var teaN = namePool[ni];
-            var groupName = teaN.groupName || "";
-            /* 차 이름에 분류명이 들어가면 분류 판별 정답이 드러나므로 제외합니다 */
-            if (!groupName || teaN.name.indexOf(groupName) >= 0) continue;
-            var same = teas.filter(function (x) {
-              return x.id !== teaN.id && x.group === teaN.group &&
-                x.name.indexOf(groupName) < 0;
-            });
-            var other = teas.filter(function (x) {
-              return x.id !== teaN.id && x.group !== teaN.group &&
-                x.name.indexOf(groupName) < 0;
-            });
-            if (type === "desc") {
-              if (!teaN.oneLine || examMentionsName(teaN.oneLine, teaNames(teaN))) continue;
-              var descDistractors = examSample(
-                same.length >= 3 ? same : teas.filter(function (x) { return x.id !== teaN.id; }), 3)
-                .map(function (x) { return x.name; });
-              if (descDistractors.length < 3 || descDistractors.indexOf(teaN.name) >= 0) continue;
-              var madeDesc = examChoices(teaN.name, descDistractors);
-              used[teaN.id] = 1;
-              qs.push({ cat: EXAM_CATS[catIx], stem: t("exam.qDesc"), body: teaN.oneLine,
-                choices: madeDesc.choices, answer: madeDesc.answer,
-                explain: teaN.oneLine, teaId: teaN.id });
-              return type;
-            }
-            if (type === "outlier") {
-              var targetGroups = D.groups.filter(function (g) {
-                return EXAM_LEAF[g.id] && g.id !== teaN.group && g.name &&
-                  teaN.name.indexOf(g.name) < 0;
-              });
-              if (!targetGroups.length) continue;
-              var targetGroup = examSample(targetGroups, 1)[0];
-              var targetTeas = teas.filter(function (x) {
-                return x.group === targetGroup.id &&
-                  x.name.indexOf(targetGroup.name) < 0;
-              });
-              if (targetTeas.length < 3) continue;
-              var outlierChoices = examSample(targetTeas, 3).map(function (x) { return x.name; });
-              var madeOutlier = examChoices(teaN.name, outlierChoices);
-              used[teaN.id] = 1;
-              qs.push({ cat: EXAM_CATS[catIx],
-                stem: t("exam.qOutlier", { group: targetGroup.name }),
-                choices: madeOutlier.choices, answer: madeOutlier.answer,
-                explain: teaN.oneLine, teaId: teaN.id });
-              return type;
-            }
-            if (!same.length || other.length < 3) continue;
-            var sameChoice = examSample(same, 1)[0];
-            var otherChoices = examSample(other, 3).map(function (x) { return x.name; });
-            var madeSame = examChoices(sameChoice.name, otherChoices);
-            used[teaN.id] = 1;
-            used[sameChoice.id] = 1;
-            qs.push({ cat: EXAM_CATS[catIx],
-              stem: t("exam.qSameGroup", { name: teaN.name }),
-              choices: madeSame.choices, answer: madeSame.answer,
-              explain: sameChoice.oneLine, teaId: teaN.id });
-            return type;
-          }
-          continue;
-        }
-        var pool = examShuffle(teas.filter(function (x) { return !used[x.id]; }));
-        pool.sort(function (a, b) {
-          var ra = recent.teas.indexOf(a.id) < 0 ? 0 : 1;
-          var rb = recent.teas.indexOf(b.id) < 0 ? 0 : 1;
-          return ra - rb;
-        });
-        for (var pi = 0; pi < pool.length; pi++) {
-          var tea = pool[pi];
-          var correct = "", distractors = [], stemKey = "";
-          if (type === "group") {
-            correct = tea.groupName; stemKey = "exam.qGroup";
-            /* 이름에 분류명이 들어간 차는 정답이 드러나므로 제외합니다 */
-            if (!correct || tea.name.indexOf(correct) >= 0) continue;
-            distractors = examSample(D.groups.filter(function (g) {
-              return EXAM_LEAF[g.id] && g.name && g.name !== correct;
-            }), 3).map(function (g) { return g.name; });
-          } else {
-            correct = (tea.country && (tea.country[lang] || tea.country.en)) || "";
-            stemKey = "exam.qCountry";
-            if (!correct || tea.name.indexOf(correct) >= 0) continue;
-            var seenCountry = {};
-            teas.forEach(function (x) {
-              var c = x.country && (x.country[lang] || x.country.en);
-              if (c && c !== correct) seenCountry[c] = 1;
-            });
-            distractors = examSample(Object.keys(seenCountry), 3);
-          }
-          if (distractors.length < 3) continue;
-          var madeB = examChoices(correct, distractors);
-          used[tea.id] = 1;
-          qs.push({ cat: EXAM_CATS[catIx], stem: t(stemKey, { name: tea.name }),
-            choices: madeB.choices, answer: madeB.answer, explain: tea.oneLine, teaId: tea.id });
-          return type;
-        }
+    glossaryQ(8);
+    /* ⑩ 차상식 카드 — 모든 카드(31편) 중 한 카드의 본문에서 발췌해
+       어느 카드인지 고르게 합니다. 발췌문에 카드 제목 조각이 들어가
+       정답이 드러나는 문장은 후보에서 제외합니다. */
+    (function cultureCardQ() {
+      var arts = (window.TEAFaiCulture || []).slice();
+      if (arts.length < 4) return;
+      function artBody(art) {
+        return (art.body && (art.body[lang] ||
+          (lang === "yue" ? art.body["zh-TW"] : null) ||
+          ((lang === "yue" || lang === "zh-TW") ? art.body["zh-CN"] : null) ||
+          (lang === "ko" ? art.body.ko : art.body.en || art.body.ko))) || [];
       }
-      return "";
-    }
-    var basicsType9 = dataBasicsQ(8, "");
-    dataBasicsQ(9, basicsType9);
-    /* 출제 순서는 랜덤 (2026-12-17 CHOI) */
+      var order = examShuffle(arts);
+      order.sort(function (a, b) {
+        var ra = recent.culture.indexOf(a.id) < 0 ? 0 : 1;
+        var rb = recent.culture.indexOf(b.id) < 0 ? 0 : 1;
+        return ra - rb;
+      });
+      for (var ai = 0; ai < order.length; ai++) {
+        var art = order[ai];
+        var title = cultureField(art.title);
+        if (!title) continue;
+        var texts = [];
+        artBody(art).forEach(function (sec) {
+          var ps = Array.isArray(sec.p) ? sec.p : [sec.p];
+          ps.forEach(function (tx) { if (tx) texts.push(hanConv(tx)); });
+        });
+        var sents = [];
+        texts.forEach(function (tx) {
+          examSentences(tx).forEach(function (sent) {
+            if (sent.length >= 30 && sent.length <= 220 &&
+                !examMentionsName(sent, [title])) sents.push(sent);
+          });
+        });
+        if (!sents.length) continue;
+        var excerpt = sents[Math.floor(Math.random() * sents.length)];
+        var others = examShuffle(arts.filter(function (x) { return x.id !== art.id; }));
+        var distractors = [];
+        others.forEach(function (x) {
+          var tx = cultureField(x.title);
+          if (distractors.length < 3 && tx && tx !== title &&
+              distractors.indexOf(tx) < 0) distractors.push(tx);
+        });
+        if (distractors.length < 3) continue;
+        var madeC = examChoices(title, distractors);
+        qs.push({ cat: EXAM_CATS[9], stem: examStem("culture"), body: excerpt,
+          choices: madeC.choices, answer: madeC.answer, explain: title,
+          cultureId: art.id });
+        return;
+      }
+    })();
+    /* 출제 순서는 무작위 (2026-12-20 CHOI) */
     qs = examShuffle(qs);
     examRecentSave(recent, qs);
     return qs;
@@ -8165,11 +8140,11 @@
   }
 
   function startExam() {
-    if (!lazyLoaded("reading") || !lazyLoaded("glossary")) {
-      /* 퀴즈는 읽을거리와 용어사전에서 출제하므로 시작할 때 먼저 받습니다 */
+    if (!lazyLoaded("reading") || !lazyLoaded("glossary") || !lazyLoaded("culture")) {
+      /* 퀴즈는 읽을거리·용어사전·차상식 카드에서 출제하므로 시작할 때 먼저 받습니다 */
       var body = $("#examBody");
       if (body) body.innerHTML = lazyPlaceholderHtml(false);
-      ensureLazyAll(["reading", "glossary"], function () {
+      ensureLazyAll(["reading", "glossary", "culture"], function () {
         if (currentView === "exam") startExam();
       }, function () {
         if (currentView !== "exam" || !body) return;
