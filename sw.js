@@ -2,7 +2,7 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v1932";
+var CACHE = "teafai-v1933";
 var DATA_PREFIX = "data/";
 /* 배포로 CACHE가 바뀌어도 지우지 않는 런타임 캐시 — 언어팩·지연 로딩 파일이
    배포마다 다시 받아지지 않게 따로 둡니다 */
@@ -194,10 +194,10 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
-  // 목록 썸네일은 캐시를 먼저 주고 뒤에서 갱신합니다. 한 번 받은 썸네일은
+  // 목록 썸네일과 상세 큰 사진은 캐시를 먼저 주고 뒤에서 갱신합니다. 한 번 받은 사진은
   // 재방문 때 네트워크를 기다리지 않고 바로 뜨고, 배포가 있어도 런타임
   // 캐시에 남아 다시 받지 않습니다.
-  if (url.pathname.indexOf("/images/teas-thumb/") >= 0) {
+  if (url.pathname.indexOf("/images/teas-thumb/") >= 0 || url.pathname.indexOf("/images/teas/") >= 0) {
     event.respondWith(
       caches.open(RUNTIME).then(function (cache) {
         return cache.match(req).then(function (hit) {

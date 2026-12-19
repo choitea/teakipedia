@@ -2147,9 +2147,13 @@
     var fy = p.fy == null ? 50 : Math.round(p.fy * 100);
     return (
       '<figure class="tea-photo">' +
-      '<span class="photo-circle detail-circle"><span class="detail-photo-bg" style="background-image:url(&quot;' +
+      /* 큰 사진 주소는 data-bg에만 둡니다. 접힌 카드 554장에 background-image를
+         바로 넣으면 보이지도 않는 2048px 사진(장당 약 1.8MB)을 전부 받으려 해
+         첫 로딩이 수십 초로 늘어납니다. 카드를 펼칠 때 prepareOpenTeaPhoto가
+         그 한 장만 배경으로 겁니다 (2026-12-19 CHOI 로딩 보고). */
+      '<span class="photo-circle detail-circle"><span class="detail-photo-bg" data-bg="' +
       esc(photoSrc(p)) +
-      '&quot;);--base-zoom:' + photoZoom(p) + ';transform-origin:' + fx + '% ' + fy + '%"></span>' +
+      '" style="--base-zoom:' + photoZoom(p) + ';transform-origin:' + fx + '% ' + fy + '%"></span>' +
       '<img class="direct-save-photo" data-save-photo="' + esc(item.id) +
       '" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="' +
       esc(item.name) +
@@ -2292,6 +2296,10 @@
   }
   function prepareOpenTeaPhoto(card) {
     if (!card) return;
+    var bg = card.querySelector(".detail-photo-bg[data-bg]");
+    if (bg && !bg.style.backgroundImage) {
+      bg.style.backgroundImage = 'url("' + bg.getAttribute("data-bg") + '")';
+    }
     var img = card.querySelector(".tea-photo img[data-save-photo]");
     if (img) prepareDirectSavePhoto(img);
   }
