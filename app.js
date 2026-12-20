@@ -9553,6 +9553,9 @@
      항목: {id, img, url, alt:{ko,en,...}, placement:"store"|"guide", starts, ends, sponsor}
      starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
   var BANNERS_KEY = "teafai.banners.v1";
+  /* 프로덕션 신청 전까지 광고 모집 화면을 모두 없앤다 (2026-12-20 CHOI 지시).
+     신청 후 다시 붙일 때 이 값만 true로 돌리면 된다. */
+  var BANNERS_ENABLED = false;
   var BANNERS = null;
   var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità", sw: "Tangazo", my: "ကြော်ငြာ", km: "ផ្សាយពាណិជ្ជកម្ម", mn: "Зар", tl: "Patastas", pt: "Anúncio", he: "מודעה", de: "Werbung", sv: "Annons", da: "Annonce", nl: "Advertentie", pl: "Reklama", fi: "Mainos", si: "වෙළඳ දැන්වීම", bn: "বিজ্ঞাপন" };
 
@@ -9592,6 +9595,12 @@
   };
 
   function loadBanners() {
+    if (!BANNERS_ENABLED) {
+      BANNERS = null;
+      try { localStorage.removeItem(BANNERS_KEY); } catch (e) {}
+      renderBanners();
+      return;
+    }
     try {
       var raw = localStorage.getItem(BANNERS_KEY);
       if (raw) BANNERS = JSON.parse(raw);
@@ -9622,6 +9631,13 @@
   }
 
   function renderBanners() {
+    if (!BANNERS_ENABLED) {
+      document.querySelectorAll(".ad-slot").forEach(function (slot) {
+        slot.hidden = true;
+        slot.innerHTML = "";
+      });
+      return;
+    }
     [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotGuide3", "guide3"], ["#adSlotGuide4", "guide4"], ["#adSlotGuide5", "guide5"], ["#adSlotGuide6", "guide6"], ["#adSlotGuide7", "guide7"], ["#adSlotGuide9", "guide9"], ["#adSlotGuide10", "guide10"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
