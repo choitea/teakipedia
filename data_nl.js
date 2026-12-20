@@ -9,7 +9,7 @@ window.TEAFaiDataNl = (function () {
   var TEAS = {
   "green-longjing": {
     "name": "Longjing van het Westmeer",
-    "oneLine": "China's meest gevierde groene thee, ooit een keizer's favoriete platte bladeren gefixeerd in een wok, bloeiend met geroosterde boon en kastanje over een heldere zoetheid.",
+    "oneLine": "China's meest gevierde groene thee, ooit een keizer's favoriete platte bladeren gefixeerd in een wok — bloeiend met geroosterde boon en kastanje over een heldere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml; in een glas eerst water",
     "rounds": "3–4 treksels",
@@ -39,7 +39,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-maofeng": {
     "name": "Huangshan Maofeng",
-    "oneLine": "Een relatief jonge beroemde thee van mistige Huangshan geelgroene bladeren geven zachte geroosterde noten, orchidee frisheid en een lange umami.",
+    "oneLine": "Een relatief jonge beroemde thee van mistige Huangshan geelgroene bladeren geven zachte geroosterde noten — orchidee frisheid en een lange umami.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -54,7 +54,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-sencha": {
     "name": "Sencha",
-    "oneLine": "Japan's dagelijkse thee, 60% van de groene thee drinkende bladeren mengen zeewier aroma en umami met een lichte wrangheid.",
+    "oneLine": "Japan's dagelijkse thee — 60% van de groene thee drinkende bladeren mengen zeewier aroma en umami met een lichte wrangheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml; giet eerst bij 70 °C",
     "rounds": "3 treksels",
@@ -69,7 +69,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-gyokuro": {
     "name": "Gyokuro",
-    "oneLine": "Schaduwde meer dan 20 dagen en noemden 'jade dew' diepe-groene naalden gieten miso-en-dashi umami met een romige textuur.",
+    "oneLine": "Schaduwthee — meer dan 20 dagen beschaduwd en 'jade dew' genoemd, met diepgroene naalden die miso-en-dashi-umami gieten met een romige textuur.",
     "oxidation": "0%",
     "ratioNote": "5 g op 40 ml veel blad, zeer weinig water",
     "rounds": "3 treksels",
@@ -99,7 +99,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jeju": {
     "name": "Ujeon (Jeju)",
-    "oneLine": "Jeju's eerste blad voor Grain Rain, uit tuinen die in 1979 begonnen zijn vulkanische grond en zeewind geven frisse groene tonen en toast die zacht.",
+    "oneLine": "Jeju's eerste blad voor Grain Rain — uit tuinen die in 1979 begonnen zijn vulkanische grond en zeewind geven frisse groene tonen en toast die zacht.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -129,7 +129,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-peony": {
     "name": "Witte Pioen (Bai Mu Dan)",
-    "oneLine": "Een knop en twee bladeren als een pioentje in bloei witte bloemen en hooi ontmoeten licht datum zoetheid, met meer lichaam dan Zilvernaald.",
+    "oneLine": "Een knop en twee bladeren als een pioentje in bloei witte bloemen en hooi ontmoeten licht datum zoetheid — met meer lichaam dan Zilvernaald.",
     "oxidation": "8%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "4–5 treksels",
@@ -144,7 +144,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-shoumei": {
     "name": "Shou Mei",
-    "oneLine": "Een blad-voorwaartse witte thee vernoemd naar de wenkbrauwen van een oude man, lang gehouden en gesmolten hooi, dadels en rijp fruit in een diepe abrikozentreksel.",
+    "oneLine": "Een blad-voorwaartse witte thee vernoemd naar de wenkbrauwen van een oude man — lang gehouden en gesmolten hooi, dadels en rijp fruit in een diepe abrikozentreksel.",
     "oxidation": "10%",
     "ratioNote": "4 g op 200 ml; 5 g op 500 ml bij het sudderen",
     "rounds": "4–5 treksels",
@@ -159,7 +159,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-aged": {
     "name": "Verouderde witte thee",
-    "oneLine": "Fujian is een jaar oud wit Een jaar een thee, drie een medicijn, zeven een schat de tijd schrijft data, kruiden en gedroogd fruit in een diepe amber treksel.",
+    "oneLine": "Fujian is een jaar oud wit Een jaar een thee, drie een medicijn — zeven een schat de tijd schrijft data, kruiden en gedroogd fruit in een diepe amber treksel.",
     "oxidation": "15%",
     "ratioNote": "5 g op 200 ml; 5 g op 500 ml bij het sudderen",
     "rounds": "5 of meer treksels",
@@ -174,7 +174,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-gongmei": {
     "name": "Gong Mei",
-    "oneLine": "Een cai cha witte thee staan tussen witte Peony en Shou Mei hooi en rustige bloemen omlijst een dadelachtige zoetheid duidelijker dan Shou Mei's.",
+    "oneLine": "Een cai cha-witte thee — staat tussen Witte Pioen en Shou Mei, met hooi en rustige bloemen om een dadelachtige zoetheid, duidelijker dan die van Shou Mei.",
     "oxidation": "10%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "4–5 treksels",
@@ -189,7 +189,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-luanguapian": {
     "name": "Lu'an Guapian",
-    "oneLine": "De enige groene thee gemaakt van alleen blad, knoppen en stengels verwijderde platte meloen-zaad bladeren geven geroosterde kastanje, een dik lichaam en zoetheid.",
+    "oneLine": "De enige groene thee gemaakt van alleen blad — knoppen en stengels verwijderde platte meloen-zaad bladeren geven geroosterde kastanje, een dik lichaam en zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -204,7 +204,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-houkui": {
     "name": "Taiping Houkui",
-    "oneLine": "China's grootste groene thee, geperst in doek en gaas op een raster. Zelfs een palmblad geeft orchidee en lichte umami zonder bitterheid.",
+    "oneLine": "China's grootste groene thee, geperst in doek en gaas op een raster — Zelfs een palmblad geeft orchidee en lichte umami zonder bitterheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -219,7 +219,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-maojian": {
     "name": "Xinyang Maojian",
-    "oneLine": "Henan's beroemde thee, gouden medaillist op de Panama 1915Pacifische tentoonstelling Pacific bladeren met naald-rechte stijgen met gras, kastanje en levendige wrangheid.",
+    "oneLine": "Henan's beroemde thee — gouden medaillist op de Panama 1915Pacifische tentoonstelling Pacific bladeren met naald-rechte stijgen met gras, kastanje en levendige wrangheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -234,7 +234,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-lushan": {
     "name": "Lushan Yunwu",
-    "oneLine": "Thee van Berg Lu, meer dan 190 dagen per jaar miste dunne, malse bladeren gefixeerd langzaam geven zacht gras en umami met weinig wrangheid.",
+    "oneLine": "Thee van Berg Lu, meer dan 190 dagen per jaar miste dunne — malse bladeren gefixeerd langzaam geven zacht gras en umami met weinig wrangheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -249,7 +249,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-hojicha": {
     "name": "Hōjicha",
-    "oneLine": "Geboren in de jaren 1920 Kyoto, sencha geroosterde harde hitte bij 200 °C brengt geroosterd graan, karamel en hout, met bijna geen bitterheid.",
+    "oneLine": "Geboren in de jaren 1920 Kyoto — sencha geroosterde harde hitte bij 200 °C brengt geroosterd graan, karamel en hout, met bijna geen bitterheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 130 ml",
     "rounds": "2–3 treksels",
@@ -264,7 +264,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-genmaicha": {
     "name": "Genmaicha",
-    "oneLine": "Edo huishoudens breidden hun thee uit met geroosterde bruine rijst en popcorn nootachtigheid over sencha's groene rand.",
+    "oneLine": "Sencha met geroosterde bruine rijst — Edo-huishoudens breidden hun thee ermee uit, met popcorn-nootachtigheid over de groene rand van sencha.",
     "oxidation": "0%",
     "ratioNote": "3 g op 130 ml (inclusief rijst)",
     "rounds": "2–3 treksels",
@@ -309,7 +309,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jungjak": {
     "name": "Jungjak",
-    "oneLine": "De derde klas, de 'middenmus', geplukt als bladeren dikker na de vroege zomer een hete, korte fixeren paren toast met wrangheid in diepgroene treksel.",
+    "oneLine": "De derde klas, de 'middenmus', geplukt als bladeren dikker na de vroege zomer een hete — korte fixeren paren toast met wrangheid in diepgroene treksel.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -324,7 +324,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-daejak": {
     "name": "Daejak",
-    "oneLine": "De laatste pluk grade, de 'grote mus' van de zomer na Grain in Ear, grof blad, toast en duidelijke wrangheid die verzacht als de beker koelt.",
+    "oneLine": "De laatste pluk grade, de 'grote mus' van de zomer na Grain in Ear — grof blad, toast en duidelijke wrangheid die verzacht als de beker koelt.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml; goed laten sudderen",
     "rounds": "2–3 treksels",
@@ -339,7 +339,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jukro": {
     "name": "Jukro",
-    "oneLine": "Wild Hadong blad draaide meer dan 300 keer met de hand in een ijzeren pot diepe umami en een bloementoon blijven duidelijk, met weinig wrangheid.",
+    "oneLine": "Wild Hadong blad draaide meer dan 300 keer met de hand in een ijzeren pot diepe umami en een bloementoon blijven duidelijk — met weinig wrangheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -354,7 +354,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-junshan": {
     "name": "Junshan Yinzhen",
-    "oneLine": "De geel-thee zilveren naald van een Dongting eiland, ooit meer waard dan goud waard dan papier-gele knoppen staan in het glas met maïs-en-boter zoetheid.",
+    "oneLine": "De geel-thee zilveren naald van een Dongting eiland — ooit meer waard dan goud waard dan papier-gele knoppen staan in het glas met maïs-en-boter zoetheid.",
     "oxidation": "10%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -369,7 +369,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-mengding": {
     "name": "Mengding Huangya",
-    "oneLine": "Onder China's oudste beroemde thee, van een berg geplant in de Western Han gestapeld, gegeelde knoppen geven maïs, boter en een zachte zoetheid.",
+    "oneLine": "Onder China's oudste beroemde thee, van een berg geplant in de Western Han gestapeld — gegeelde knoppen geven maïs, boter en een zachte zoetheid.",
     "oxidation": "15%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -384,7 +384,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-huoshan": {
     "name": "Huoshan Huangya",
-    "oneLine": "Een Ming tribute thee van Huoshan's bamboebossen licht gefixeerd, vergelde bladeren geven zacht graan en zoetheid met een zwakke wrangheid.",
+    "oneLine": "Een Ming tribute thee van Huoshan's bamboebossen licht gefixeerd — vergelde bladeren geven zacht graan en zoetheid met een zwakke wrangheid.",
     "oxidation": "15%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -414,7 +414,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dahongpao": {
     "name": "Da Hong Pao (Wuyi)",
-    "oneLine": "Wuyi rock thee van de rood-roken legende en klif moeder struiken geroosterde bladeren drie tot zes keer over houtskool laat cacao, natte rots en een lange nasmaak.",
+    "oneLine": "Wuyi rock thee van de rood-roken legende en klif moeder struiken geroosterde bladeren drie tot zes keer over houtskool laat cacao — natte rots en een lange nasmaak.",
     "oxidation": "55%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 treksels",
@@ -459,7 +459,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-alishan": {
     "name": "Hooggebergte-oolong (Alishan)",
-    "oneLine": "Alishan hoge-berg oolong, verspreid in de jaren 1980 thee boom en dikke bladeren geven orchidee, room en groene appel over een heldere, lange zoetheid.",
+    "oneLine": "Alishan hoge-berg oolong, verspreid in de jaren 1980 thee boom en dikke bladeren geven orchidee — room en groene appel over een heldere, lange zoetheid.",
     "oxidation": "20%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "6–8 treksels",
@@ -504,7 +504,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-jin-xuan": {
     "name": "Jin Xuan",
-    "oneLine": "Taiwan's TTE's No. 12, geregistreerd in 1981, het blad zelf geeft melk en room met jasmijn, sluitend in afgeronde zoetheid.",
+    "oneLine": "Taiwan's TTE's No. 12, geregistreerd in 1981 — het blad zelf geeft melk en room met jasmijn, sluitend in afgeronde zoetheid.",
     "oxidation": "15–20%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -534,7 +534,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-darjeeling-first": {
     "name": "Darjeeling First Flush",
-    "oneLine": "De 'champagne van thee' voor het eerst uit mistige tuinen op 2000 m in de Himalaya laat groene druiven, muskaat en witte bloemen licht bloeien.",
+    "oneLine": "De 'champagne van thee' voor het eerst uit mistige tuinen op 2000 m in de Himalaya laat groene druiven — muskaat en witte bloemen licht bloeien.",
     "oxidation": "85%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -549,7 +549,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-assam": {
     "name": "Assam Orthodox",
-    "oneLine": "Grootbladige thee uit de Brahmaputra vlakte, 's werelds grootste zwarte thee regio.Mout, honing en rozijnen in een dik lichaam, de ruggengraat van melkthee.",
+    "oneLine": "Grootbladige thee uit de Brahmaputra vlakte, 's werelds grootste zwarte thee regio.Mout — honing en rozijnen in een dik lichaam, de ruggengraat van melkthee.",
     "oxidation": "95%",
     "ratioNote": "5 g op 200 ml; 5 g op 150 ml voor melkthee",
     "rounds": "1–2 treksels",
@@ -564,7 +564,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-assam-ctc": {
     "name": "Assam CTC",
-    "oneLine": "CTC zwarte thee, begonnen met de eerste machine op Amgoorie in 1930",
+    "oneLine": "CTC zwarte thee — begonnen met de eerste machine op Amgoorie in 1930",
     "oxidation": "95%",
     "ratioNote": "3 tot 150 ml; 3 tot 200 ml recht",
     "rounds": "1–2 treksels",
@@ -579,7 +579,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-nilgiri": {
     "name": "Nilgiri",
-    "oneLine": "Zwarte thee uit de Blue-gebergte, waar de eerste commerciële tuinen in 1859 werden geopend.De citrus-en-munt koelte zit helder over een zachte mout.",
+    "oneLine": "Zwarte thee uit de Blue-gebergte — waar de eerste commerciële tuinen in 1859 werden geopend.De citrus-en-munt koelte zit helder over een zachte mout.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -594,7 +594,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
-    "oneLine": "De 'champagne van Ceylon' uit de hoogste tuinen op 1.800 m koele lucht houdt citrus, witte bloemen en een vleugje munt helder en delicaat.",
+    "oneLine": "De 'champagne van Ceylon' uit de hoogste tuinen op 1.800 m koele lucht houdt citrus — witte bloemen en een vleugje munt helder en delicaat.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -609,7 +609,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-udapussellawa": {
     "name": "Uda Pussellawa",
-    "oneLine": "Thee uit de kleinste van de zeven districten van Ceylon, koelseizoen roos en lichte citrus over een medium lichaam met een heldere nasmaak.",
+    "oneLine": "Thee uit de kleinste van de zeven districten van Ceylon — koelseizoen roos en lichte citrus over een medium lichaam met een heldere nasmaak.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -639,7 +639,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-dimbula": {
     "name": "Dimbula",
-    "oneLine": "Een pilaar van Engels ontbijt blendt uit Ceylons centrale hooglanden bloem, citrus en mout in balans, met matige wrangheid.",
+    "oneLine": "Een pilaar van Engels ontbijt blendt uit Ceylons centrale hooglanden bloem — citrus en mout in balans, met matige wrangheid.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -654,7 +654,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-sabaragamuwa": {
     "name": "Sabaragamuwa",
-    "oneLine": "Een Ceylon thee uit het vochtig zuidwesten laagland, het blad hield zacht en rijp fruit en honing zitten rond in een zacht lichaam.",
+    "oneLine": "Een Ceylon thee uit het vochtig zuidwesten laagland — het blad hield zacht en rijp fruit en honing zitten rond in een zacht lichaam.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -669,7 +669,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-kandy": {
     "name": "Kandy",
-    "oneLine": "Waar Ceylon thee begon, met Taylor's eerste commerciële beplanting in 1867 geven de middelgrote bladeren zachte mout en bloemen met weinig wrangheid.",
+    "oneLine": "Waar Ceylon thee begon — met Taylor's eerste commerciële beplanting in 1867 geven de middelgrote bladeren zachte mout en bloemen met weinig wrangheid.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -699,7 +699,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-keemun": {
     "name": "Keemun",
-    "oneLine": "Een van 's werelds drie grote zwarte thee's, gemaakt uit 1875 met een Fujiaanse methode, bloeit fijn gerolde bladeren met roos, orchidee en donkere chocolade in een lange nasmaak.",
+    "oneLine": "Een van 's werelds drie grote zwarte thee's, gemaakt uit 1875 met een Fujiaanse methode — bloeit fijn gerolde bladeren met roos, orchidee en donkere chocolade in een lange nasmaak.",
     "oxidation": "90%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "1–2 treksels",
@@ -714,7 +714,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-lapsang": {
     "name": "Lapsang Souchong",
-    "oneLine": "De zwarte thee geboren toen blad geoxideerd tijdens een vlucht van soldaten en werd haastig gedroogd over de pijnbomen rook, teer en gedroogd fruit, diep en zwaar.",
+    "oneLine": "De zwarte thee geboren toen blad geoxideerd tijdens een vlucht van soldaten en werd haastig gedroogd over de pijnbomen rook — teer en gedroogd fruit, diep en zwaar.",
     "oxidation": "95%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -729,7 +729,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-jinjunmei": {
     "name": "Jin Jun Mei",
-    "oneLine": "Een kostbare zwarte thee gemaakt in 2005 van Lapsang lente knoppen alleen al geen rook, dus honing, witte bloemen en gedroogde abrikozen verblijf, met een zachte, lange zoetheid.",
+    "oneLine": "Een kostbare zwarte thee gemaakt in 2005 van Lapsang lente knoppen alleen al geen rook — dus honing, witte bloemen en gedroogde abrikozen verblijf, met een zachte, lange zoetheid.",
     "oxidation": "85%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "2 treksels",
@@ -744,7 +744,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-dianhong": {
     "name": "Dianhong",
-    "oneLine": "Een jonge Yunnan grootbladige zwarte thee die voor het eerst in Fengqing in 1939 werd gemaakt.De lange oxidatie brengt gouden knoppen, honing en gedroogde pruimen in een dik lichaam.",
+    "oneLine": "Een jonge Yunnan grootbladige zwarte thee die voor het eerst in Fengqing in 1939 werd gemaakt.De lange oxidatie brengt gouden knoppen — honing en gedroogde pruimen in een dik lichaam.",
     "oxidation": "95%",
     "ratioNote": "5 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -759,7 +759,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-masala": {
     "name": "Masala Chai",
-    "oneLine": "De chai-wallah's alledaagse beker, vestigde zich in koloniaal India. Sterke Assam CTC gekookt met gember, kardemom, kaneel en melk, warm en rond.",
+    "oneLine": "De chai-wallah's alledaagse beker, vestigde zich in koloniaal India — Sterke Assam CTC gekookt met gember, kardemom, kaneel en melk, warm en rond.",
     "oxidation": "95%",
     "ratioNote": "5 g op 150 ml, vervolgens halve melk",
     "rounds": "Eén kookketel",
@@ -789,7 +789,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-nepal": {
     "name": "Ilam (Nepal)",
-    "oneLine": "Een hooggroeid zwart uit Nepal's Ilam, net naast Darjeeling, kleine boerderij bladeren bloeien licht met bloemen, groene druif en muskaat.",
+    "oneLine": "Een hooggroeid zwart uit Nepal's Ilam, net naast Darjeeling — kleine boerderij bladeren bloeien licht met bloemen, groene druif en muskaat.",
     "oxidation": "90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -804,7 +804,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-kenya": {
     "name": "CTC (Kenia)",
-    "oneLine": "CTC uit equatorial Kenia, een van 's werelds top drie zwarte-thee-exporteurs, versnipperd blad met dieprode treksel, sterke mout en melkdichte sterkte.",
+    "oneLine": "CTC uit equatorial Kenia, een van 's werelds top drie zwarte-thee-exporteurs — versnipperd blad met dieprode treksel, sterke mout en melkdichte sterkte.",
     "oxidation": "95%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -819,7 +819,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-jaksal": {
     "name": "Jaksal (Hadong)",
-    "oneLine": "Jaksal, Hadong groen blad volledig geoxideerd op de hellingen van de Berg Jiri zijn dialect naam voor jong blad dragen honing, gedroogd fruit en zachte mout.",
+    "oneLine": "Jaksal, Hadong groen blad volledig geoxideerd op de hellingen van de Berg Jiri zijn dialect naam voor jong blad dragen honing — gedroogd fruit en zachte mout.",
     "oxidation": "90%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "1–2 treksels",
@@ -834,7 +834,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-ruby18": {
     "name": "Sun Moon Lake (Zon-Maanmeer)",
-    "oneLine": "Zon-Maanmeer's Ruby, Taiwanese wilde thee gekruist met Birmese assamica en lang geoxideerd groot blad uitademen munt, kaneel en nootmuskaat, lang in nasmaak.",
+    "oneLine": "Zon-Maanmeer's Ruby — Taiwanese wilde thee gekruist met Birmese assamica en lang geoxideerd groot blad uitademen munt, kaneel en nootmuskaat, lang in nasmaak.",
     "oxidation": "95%",
     "ratioNote": "5 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -849,7 +849,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-kangra": {
     "name": "Kangra",
-    "oneLine": "Thee van de besneeuwde hellingen van Kangra, de 'vallei der goden', alleen gemaakt volgens de orthodoxe methode, met bloemen en droog hout over een zoete nasmaak, zachter dan Darjeeling.",
+    "oneLine": "Thee van de besneeuwde hellingen van Kangra, de 'vallei der goden' — alleen gemaakt volgens de orthodoxe methode, met bloemen en droog hout over een zoete nasmaak, zachter dan Darjeeling.",
     "oxidation": "ongeveer 90%",
     "ratioNote": "2.5–3 g op 250 ml",
     "rounds": "2–3 treksels",
@@ -864,7 +864,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-munnar": {
     "name": "Munnar",
-    "oneLine": "Zwarte thee van Munnar in de Westelijke Ghats bij 950–2,600 m een schone biscuit-en-malt neus, gouden treksel met een oranje diepte, en een stevige sterkte over een afgerond lichaam.",
+    "oneLine": "Zwarte thee van Munnar in de Westelijke Ghats bij 950–2,600 m een schone biscuit-en-malt neus — gouden treksel met een oranje diepte, en een stevige sterkte over een afgerond lichaam.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "2.5 g op 250 ml",
     "rounds": "2–3 treksels",
@@ -879,7 +879,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-sheng": {
     "name": "Sheng Pu-erh (rauw)",
-    "oneLine": "Yunnan sheng pu-erh, eens Qing eerbetoon gedrukt en gerijpt, het rijpt van gedroogd fruit en honing naar dadels, kruiden en oud hout.",
+    "oneLine": "Yunnan sheng pu-erh, eens Qing eerbetoon gedrukt en gerijpt — het rijpt van gedroogd fruit en honing naar dadels, kruiden en oud hout.",
     "oxidation": "Gegist · rauw",
     "ratioNote": "5 g op 100 ml in een gaiwan; één keer spoelen",
     "rounds": "8 of meer treksels",
@@ -894,7 +894,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-shou": {
     "name": "Shou Pu-erh (gerijpt)",
-    "oneLine": "Shou pu-erh gerijpt van tevoren door nat stapelen (wo dui), ontwikkeld in Kunming in 1973. Aarde, dadels en paddenstoel met een zachte zoetheid, niet lang wachten.",
+    "oneLine": "Shou pu-erh gerijpt van tevoren door nat stapelen (wo dui) — ontwikkeld in Kunming in 1973. Aarde, dadels en paddenstoel met een zachte zoetheid, niet lang wachten.",
     "oxidation": "Gegist · rijp",
     "ratioNote": "5 g op 100 ml; tweemaal spoelen",
     "rounds": "8 of meer treksels",
@@ -924,7 +924,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-liubao": {
     "name": "Liu Bao",
-    "oneLine": "Guangxi's Liu Bao, een van China's 24 beroemde thee in de Qing oud in bamboe manden voor paddestoel, betelnoot en zachte zoetheid.",
+    "oneLine": "Guangxi's Liu Bao — een van China's 24 beroemde thee in de Qing oud in bamboe manden voor paddestoel, betelnoot en zachte zoetheid.",
     "oxidation": "Post-gefermenteerd",
     "ratioNote": "5 g op 150 ml",
     "rounds": "6 of meer treksels",
@@ -954,7 +954,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-earlgrey": {
     "name": "Earl Grey",
-    "oneLine": "De originele gearomatiseerde zwarte thee, doordrenkt in de jaren 1830 Earl Grey legende",
+    "oneLine": "De originele gearomatiseerde zwarte thee — doordrenkt in de jaren 1830 Earl Grey legende",
     "oxidation": "95%",
     "ratioNote": "1 deel blad tot 60 water — 3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -969,7 +969,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-ladygrey": {
     "name": "Lady Grey",
-    "oneLine": "De zachtere variant, genoemd naar de gravin Grey Bergamot, vergezeld door citroen en sinaasappelschil en bloemen, met een lichte zoetheid.",
+    "oneLine": "De zachtere variant, genoemd naar de gravin Grey Bergamot — vergezeld door citroen en sinaasappelschil en bloemen, met een lichte zoetheid.",
     "oxidation": "95%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -984,7 +984,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-englishbreakfast": {
     "name": "English Breakfast",
-    "oneLine": "De sterke blend vestigde zich op 19e-eeuwse Britse ontbijttafels • Assam, Ceylon en Keemun in mout, honing en gedroogd fruit, staande tot melk.",
+    "oneLine": "De sterke blend vestigde zich op 19e-eeuwse Britse ontbijttafels • Assam — Ceylon en Keemun in mout, honing en gedroogd fruit, staande tot melk.",
     "oxidation": "95%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -999,7 +999,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-jasmine": {
     "name": "Jasmijnthee",
-    "oneLine": "Jasmijnthee, begonnen in het lied en geperfectioneerd in Qing Fujian",
+    "oneLine": "Jasmijnthee — begonnen in het lied en geperfectioneerd in Qing Fujian",
     "oxidation": "90% (groene basis)",
     "ratioNote": "4 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -1014,7 +1014,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-hongkong": {
     "name": "Hongkong-blend",
-    "oneLine": "Een Hong Kong melkthee blend voornamelijk gebouwd op Ceylon zwarte thee - met ongezoete verdampte melk wordt het de beroemde Hong Kong melk thee (zeil kous melk thee).",
+    "oneLine": "Een Hong Kong melkthee blend voornamelijk gebouwd op Ceylon zwarte thee — met ongezoete verdampte melk wordt het de beroemde Hong Kong melk thee (zeil kous melk thee).",
     "oxidation": "95%",
     "ratioNote": "8 g op 200 ml; melk naar smaak",
     "rounds": "Eén biertje.",
@@ -1029,7 +1029,7 @@ window.TEAFaiDataNl = (function () {
   },
   "fruit-daechu": {
     "name": "Dadelthee",
-    "oneLine": "Een Koreaanse winterthee van geroosterde gedroogde dadels, beroemd uit Gyeongsan en Boeun dadelzoetheid, een licht verschroeide toon en een zacht lichaam.",
+    "oneLine": "Een Koreaanse winterthee van geroosterde gedroogde dadels — beroemd uit Gyeongsan en Boeun dadelzoetheid, een licht verschroeide toon en een zacht lichaam.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "5–6 dadels of 2 lepels cheong tot 200 ml",
     "rounds": "Eén brouwsel (cheong kan worden aangevuld)",
@@ -1043,7 +1043,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-ginger": {
     "name": "Gemberthee",
-    "oneLine": "Een traditionele bewaarplaats van dun gesneden gember in honing, uit Korea en China en schone peperige hitte verpakt in honing zoetheid.",
+    "oneLine": "Een traditionele bewaarplaats van dun gesneden gember in honing — uit Korea en China en schone peperige hitte verpakt in honing zoetheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 lepels cheong tot 200 ml",
     "rounds": "Eén biertje.",
@@ -1071,7 +1071,7 @@ window.TEAFaiDataNl = (function () {
   },
   "fruit-omija": {
     "name": "Schisandrathee (omija)",
-    "oneLine": "Schisandra thee van September-rode bessen van Mungyeong en Jeongseon zuur, zoet, bitter, zout en scherp gelaagd in een kopje.",
+    "oneLine": "Schisandra thee van September-rode bessen van Mungyeong en Jeongseon zuur — zoet, bitter, zout en scherp gelaagd in een kopje.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 lepels cheong tot 200 ml; koud water werkt ook",
     "rounds": "Eén biertje.",
@@ -1085,7 +1085,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-ssanghwa": {
     "name": "Ssanghwa-thee",
-    "oneLine": "Een traditionele Koreaanse versiering van negen kruiden, van pioenachtige en rehmannia tot astragalus en engelenwortels diep, zwaar, bitter en zoet tegelijk.",
+    "oneLine": "Een traditionele Koreaanse versiering van negen kruiden — van pioenachtige en rehmannia tot astragalus en engelenwortels diep, zwaar, bitter en zoet tegelijk.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "Eén verpakking van 200 ml, zoals is",
     "rounds": "Eén biertje.",
@@ -1127,7 +1127,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-persimmon": {
     "name": "Kakibladthee",
-    "oneLine": "Een Koreaanse blad thee van vroeg-zomer persimmon bladeren, gestoomd of gedroogd licht gras en zoetheid met weinig wrangheid.",
+    "oneLine": "Een Koreaanse blad thee van vroeg-zomer persimmon bladeren — gestoomd of gedroogd licht gras en zoetheid met weinig wrangheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -1155,7 +1155,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lotus": {
     "name": "Lotusbladthee",
-    "oneLine": "Een geurige bladthee van gedroogde zomer lotus bladeren groen aroma en een zwakke bitterheid met een koelende, schone nasmaak.",
+    "oneLine": "Een geurige bladthee van gedroogde zomer lotus bladeren groen aroma en een zwakke bitterheid met een koelende — schone nasmaak.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -1169,7 +1169,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-balloonflower": {
     "name": "Ballonbloemwortelthee",
-    "oneLine": "Een traditionele wortelthee van gedroogde herfstballon-bloem wortel, gedecoreerd licht bitterheid, zoetheid en de wortel's eigen diepe aroma.",
+    "oneLine": "Een traditionele wortelthee van gedroogde herfstballon-bloem wortel — gedecoreerd licht bitterheid, zoetheid en de wortel's eigen diepe aroma.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -1197,7 +1197,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-chamomile": {
     "name": "Kamille",
-    "oneLine": "Een bloemthee van gedroogde kamille uit Egypte, Duitsland en daarbuiten appel, honing en hooi, zacht en licht zoet.",
+    "oneLine": "Een bloemthee van gedroogde kamille uit Egypte — Duitsland en daarbuiten appel, honing en hooi, zacht en licht zoet.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g (een theelepel bloemen) tot 200 ml",
     "rounds": "1–2 treksels",
@@ -1239,7 +1239,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-rooibos": {
     "name": "Rooibos",
-    "oneLine": "Zuid-Afrika's rode struik van de Cederberg, de naald bladeren gefermenteerde vanille, vijgen en honing zoetheid die ook neemt melk.",
+    "oneLine": "Zuid-Afrika's rode struik van de Cederberg — de naald bladeren gefermenteerde vanille, vijgen en honing zoetheid die ook neemt melk.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -1253,7 +1253,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-mate": {
     "name": "Yerba Mate",
-    "oneLine": "Zuid-Amerika's partner, gedeeld van een kalebas door een metalen rietje gras, hooi en lichte rook met een bittere nasmaak.",
+    "oneLine": "Zuid-Amerika's partner, gedeeld van een kalebas door een metalen rietje gras — hooi en lichte rook met een bittere nasmaak.",
     "oxidation": "Geen · bevat cafeïne",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 treksels",
@@ -1267,7 +1267,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lavender": {
     "name": "Lavendel",
-    "oneLine": "Een bloemthee van Provence's paarse lavendel, gedroogd, zo gearomatiseerd met lavendel, honing en lichte citrus dat een beetje is genoeg.",
+    "oneLine": "Een bloemthee van Provence's paarse lavendel, gedroogd — zo gearomatiseerd met lavendel, honing en lichte citrus dat een beetje is genoeg.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "1 g op 200 ml",
     "rounds": "Eén treksel",
@@ -1295,7 +1295,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-chrysanthemum": {
     "name": "Chrysantthee",
-    "oneLine": "De bloemthee van Hong Kong's Theehuizen en kruidentheewinkels droogde Hangzhou chrysanten doordrenkt en zachtjes gezoet met rotssuiker.",
+    "oneLine": "De bloemthee van Hong Kongs theehuizen en kruidentheewinkels — gedroogde Hangzhou-chrysanten, getrokken en zachtjes gezoet met rotssuiker.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g (6–8 bloemen) tot 200 ml",
     "rounds": "2 treksels",
@@ -1309,7 +1309,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-thainguyen": {
     "name": "Thai Nguyen",
-    "oneLine": "De groene thee van Thai Nguyen, die Vietnam haar 'eerste beroemde thee' noemt, in de pan gefixeerd en met de hand getwisted, met een geroosterd groen aroma en een nasmaak die verandert van wrang naar zoet.",
+    "oneLine": "De groene thee van Thai Nguyen, die Vietnam haar 'eerste beroemde thee' noemt — in de pan gefixeerd en met de hand getwisted, met een geroosterd groen aroma en een nasmaak die verandert van wrang naar zoet.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1324,7 +1324,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-cuiyu": {
     "name": "Cui Yu-oolong (Taiwan)",
-    "oneLine": "Cui Yu, de cultivar Taiwan's Tea Research and Extension Station genoemd in 1981 als TTES No. 13 Een wilde witte bloem geur van betelnoot bloem en gardenia die vult de neus, over een licht, schone zoetheid.",
+    "oneLine": "Cui Yu, de cultivar Taiwan's Tea Research and Extension Station genoemd in 1981 als TTES No. 13 Een wilde witte bloem geur van betelnoot bloem en gardenia die vult de neus — over een licht, schone zoetheid.",
     "oxidation": "ongeveer 18%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "4 treksels",
@@ -1354,7 +1354,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-yulan": {
     "name": "Yulan",
-    "oneLine": "De street-corner geur van Taiwan, witte Michaelia bloesems gearomatiseerd op Oolong: een zoete, eenvoudige bloementoon die licht over een schone thee smaak rust.",
+    "oneLine": "De street-corner geur van Taiwan, witte Michaelia bloesems gearomatiseerd op Oolong — een zoete, eenvoudige bloementoon die licht over een schone thee smaak rust.",
     "oxidation": "ongeveer 20%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "4 treksels",
@@ -1384,7 +1384,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-bailin": {
     "name": "Bailin Gongfu",
-    "oneLine": "Een zwarte thee van Fuding, de thuisbasis van witte thee, goudkleurige bladeren die geroosterde zoete aardappel, karamel en honing zetten.",
+    "oneLine": "Een zwarte thee van Fuding, de thuisbasis van witte thee — goudkleurige bladeren die geroosterde zoete aardappel, karamel en honing zetten.",
     "oxidation": "95%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 treksels",
@@ -1399,7 +1399,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-huangguanyin": {
     "name": "Huang Guanyin",
-    "oneLine": "Een ololong cultivar gekruist van Tieguanyin en Huangdan Tieguanyin's heldere orchidee geur met Huangdan's rijke diepte, gemaakt zowel als Wuyi rock thee en in Anxi stijl.",
+    "oneLine": "Een ololong cultivar gekruist van Tieguanyin en Huangdan Tieguanyin's heldere orchidee geur met Huangdan's rijke diepte — gemaakt zowel als Wuyi rock thee en in Anxi stijl.",
     "oxidation": "ongeveer 50%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "8+ treksels",
@@ -1414,7 +1414,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yuhua": {
     "name": "Yuhua uit Nanjing",
-    "oneLine": "Nanjing's naaldvormige groene thee, gemaakt ter nagedachtenis aan martelaren en dunne, rechte dennennaald bladeren met een heldere, verfrissende grassende geur en een zachte zoetheid.",
+    "oneLine": "Nanjing's naaldvormige groene thee, gemaakt ter nagedachtenis aan martelaren en dunne — rechte dennennaald bladeren met een heldere, verfrissende grassende geur en een zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml; lage temperatuur is de hele truc",
     "rounds": "3–4 treksels",
@@ -1429,7 +1429,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-yinjunmei": {
     "name": "Yin Jun Mei",
-    "oneLine": "Geboren in 2005 samen met Jin Jun Mei in het Wuyi gebergte een knop met een blad, en geen rook, dus een zachte honing-en-vruchten zoetheid komt door.",
+    "oneLine": "Geboren in 2005 samen met Jin Jun Mei in het Wuyi gebergte een knop met een blad — en geen rook, dus een zachte honing-en-vruchten zoetheid komt door.",
     "oxidation": "85%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "2 treksels",
@@ -1444,7 +1444,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-bitan": {
     "name": "Bitan Piaoxue (jasmijn)",
-    "oneLine": "Sichuan's jasmijnthee, witte bloemblaadjes drijvend als sneeuw over een jade-groen zwembad.Versheid van Emei groene thee onder een diepe bloemengeur.",
+    "oneLine": "Sichuan's jasmijnthee — witte bloemblaadjes drijvend als sneeuw over een jade-groen zwembad.Versheid van Emei groene thee onder een diepe bloemengeur.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3 treksels",
@@ -1474,7 +1474,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-enshi-yulu": {
     "name": "Enshi Yulu",
-    "oneLine": "Enshi Yulu, Hubei's gestoomd groen sinds de Qing Gestoomd en gedraaid in naalden voor hartige umami en een zeewier rand.",
+    "oneLine": "Enshi Yulu — Hubei's gestoomd groen sinds de Qing Gestoomd en gedraaid in naalden voor hartige umami en een zeewier rand.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1489,7 +1489,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-anji-baipian": {
     "name": "Anji Bai Cha",
-    "oneLine": "Anji Bai Cha, een groene thee ondanks zijn 'witte' naam, afkomstig van de lente-pale Baiye 1 cultivar, rijk aan umami met bijna geen wrangheid.",
+    "oneLine": "Anji Bai Cha, een groene thee ondanks zijn 'witte' naam — afkomstig van de lente-pale Baiye 1 cultivar, rijk aan umami met bijna geen wrangheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1504,7 +1504,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-gougunao": {
     "name": "Gougunao",
-    "oneLine": "Gougunao, zei goud te hebben gewonnen op de Panamese expositie van 1915 Panama, fijne bladeren uit een mistige Jiangxi vallei, orchideeëngeurend en zacht zoet.",
+    "oneLine": "Gougunao, zei goud te hebben gewonnen op de Panamese expositie van 1915 Panama — fijne bladeren uit een mistige Jiangxi vallei, orchideeëngeurend en zacht zoet.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1519,7 +1519,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wuyuan-mingmei": {
     "name": "Wuyuan Mingmei",
-    "oneLine": "Wuyuan Mingmei, gemaakt in 1958 en gerangschikt onder China's beroemde thee \" wenkbrauw gekrulde bladeren met zacht gras en kastanje zoetheid.",
+    "oneLine": "Wuyuan Mingmei — gemaakt in 1958 en gerangschikt onder China's beroemde thee \" wenkbrauw gekrulde bladeren met zacht gras en kastanje zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1534,7 +1534,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-mengding-ganlu": {
     "name": "Mengding Ganlu",
-    "oneLine": "Mengding Ganlu, eerbetoon thee sinds de Tang gefixeerd en gerold drie keer in een fijne krul van kastanje en soja roosteren.",
+    "oneLine": "Mengding Ganlu — eerbetoon thee sinds de Tang gefixeerd en gerold drie keer in een fijne krul van kastanje en soja roosteren.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1564,7 +1564,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-huiming": {
     "name": "Huiming Tea",
-    "oneLine": "Huiming, direct genoemd naar de Zhejiang bergtempel waar het begon teder knoppen gefixeerd laag voor zwakke bloemen, gras en schone zoetheid.",
+    "oneLine": "Huiming, direct genoemd naar de Zhejiang bergtempel waar het begon teder knoppen gefixeerd laag voor zwakke bloemen — gras en schone zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1579,7 +1579,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-boseong": {
     "name": "Groene thee uit Boseong",
-    "oneLine": "Groene thee uit Boseong, Korea's breedste theevelden geplukt uit de lente door Daejak, geroosterd en grasachtig met zoetheid achter.",
+    "oneLine": "Groene thee uit Boseong, Korea's breedste theevelden geplukt uit de lente door Daejak — geroosterd en grasachtig met zoetheid achter.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -1639,7 +1639,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-dafo-longjing": {
     "name": "Dafo Longjing",
-    "oneLine": "Een Longjing uit Xinchang, Zhejiang, eerder geplukt dan Westmeer's handgeperst platte bladeren geven geroosterde-bean toastiness en licht zoetheid.",
+    "oneLine": "Een Longjing uit Xinchang, Zhejiang — eerder geplukt dan Westmeer's handgeperst platte bladeren geven geroosterde-bean toastiness en licht zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1669,7 +1669,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-xingongyi": {
     "name": "Witte thee, nieuwe stijl",
-    "oneLine": "Een nieuw ambacht geboren in Fuding in 1968, zijn lichte roll het wakker maken van de aroma \"zachte wit-thee zoetheid gelaagd met bloemen en een flauwe toast.",
+    "oneLine": "Een nieuw ambacht geboren in Fuding in 1968 — zijn lichte roll het wakker maken van de aroma \"zachte wit-thee zoetheid gelaagd met bloemen en een flauwe toast.",
     "oxidation": "ongeveer 20%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1684,7 +1684,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-yueguangbai": {
     "name": "Maanlicht-wit (Yue Guang Bai)",
-    "oneLine": "Een Yunnan grootbladige witte thee die aan de ene kant bleek droogt, donker aan de andere kant, gedroogd fruit en honing zoetheid in een zachte, bleke apricot treksel.",
+    "oneLine": "Een Yunnan grootbladige witte thee die aan de ene kant bleek droogt — donker aan de andere kant, gedroogd fruit en honing zoetheid in een zachte, bleke apricot treksel.",
     "oxidation": "ongeveer 15%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "4 treksels",
@@ -1699,7 +1699,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-lingyun-baihao": {
     "name": "Lingyun Baihao",
-    "oneLine": "Een witte thee van Guangxi's Lingyun, gemaakt van knoppen dik met witte donzen zachte bloemen, een vleugje gras en lichte zoetheid, schoon tot het einde.",
+    "oneLine": "Een witte thee van Guangxi's Lingyun — gemaakt van knoppen dik met witte donzen zachte bloemen, een vleugje gras en lichte zoetheid, schoon tot het einde.",
     "oxidation": "ongeveer 10%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1714,7 +1714,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-beigang-maojian": {
     "name": "Beigang Maojian",
-    "oneLine": "Een kleine gele thee van Dongtingmeer's westkust, gestapeld na fixeren om zichzelf te geel, zachte graan zoetheid, minder wrang dan groene thee.",
+    "oneLine": "Een kleine gele thee van Dongtingmeer's westkust — gestapeld na fixeren om zichzelf te geel, zachte graan zoetheid, minder wrang dan groene thee.",
     "oxidation": "ongeveer 12%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -1759,7 +1759,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-wanxi-huangdacha": {
     "name": "Wanxi Huangda-thee",
-    "oneLine": "Western Anhui's grote, grofbladige gele thee, gemaakt om gekookt te worden in een pot, geroosterd brood en sterke zoetheid die zelfs met melk.",
+    "oneLine": "Western Anhui's grote, grofbladige gele thee — gemaakt om gekookt te worden in een pot, geroosterd brood en sterke zoetheid die zelfs met melk.",
     "oxidation": "ongeveer 20%",
     "ratioNote": "5 g op 200 ml",
     "rounds": "3 treksels",
@@ -1789,7 +1789,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-rougui": {
     "name": "Wuyi Rougui",
-    "oneLine": "De Wuyi rockthee vernoemd naar kaneelschors, houtskool gebakken in rondes kaneel en kruidnagel kruidnagel over diepe zoetheid met een lange nasmaak.",
+    "oneLine": "De Wuyi rockthee vernoemd naar kaneelschors — houtskool gebakken in rondes kaneel en kruidnagel kruidnagel over diepe zoetheid met een lange nasmaak.",
     "oxidation": "ongeveer 50%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "8+ treksels",
@@ -1804,7 +1804,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-shuixian": {
     "name": "Wuyi Shuixian",
-    "oneLine": "Wuyi's grootbladige oolong, mossier hoe ouder de struik groeit orchidee over hout en mos, met een gebakken zoetheid die duurt.",
+    "oneLine": "Wuyi's grootbladige oolong — mossier hoe ouder de struik groeit orchidee over hout en mos, met een gebakken zoetheid die duurt.",
     "oxidation": "ongeveer 50%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "9 + treksels",
@@ -1849,7 +1849,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-lishan": {
     "name": "Hooggebergte-oolong (Lishan)",
-    "oneLine": "Hoog-berg thee geteeld tussen boomgaarden op 2000 m, waar brede dag-nacht schommels verdikken het blad rijp fruit, bloemen en zachte zoetheid.",
+    "oneLine": "Hoog-berg thee geteeld tussen boomgaarden op 2000 m — waar brede dag-nacht schommels verdikken het blad rijp fruit, bloemen en zachte zoetheid.",
     "oxidation": "ongeveer 20%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "8 treksels",
@@ -1864,7 +1864,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "Een van de vier beroemde thee van Anxi. Anxi's Huangdan oolong, bijgenaamd 'hemel-doordringende geur', licht geoxideerd blad dat een romige geur, bloemen en lichte zoetheid verspreidt.",
+    "oneLine": "Een van de vier beroemde thee van Anxi — Anxi's Huangdan oolong, bijgenaamd 'hemel-doordringende geur', licht geoxideerd blad dat een romige geur, bloemen en lichte zoetheid verspreidt.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "6 treksels",
@@ -1879,7 +1879,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-benshan": {
     "name": "Benshan-oolong",
-    "oneLine": "Een van de vier beroemde thee van Anxi. De lichtere Anxi oolong genaamd Tieguanyin's jongere broer broertje en zusje en gras met lichte zoetheid, gemakkelijk van de eerste slok tot de laatste.",
+    "oneLine": "Een van de vier beroemde thee van Anxi — De lichtere Anxi oolong genaamd Tieguanyin's jongere broer broertje en zusje en gras met lichte zoetheid, gemakkelijk van de eerste slok tot de laatste.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "7 treksels",
@@ -1894,7 +1894,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-foshou": {
     "name": "Yongchun Foshou",
-    "oneLine": "Yongchun's oolong, gemaakt van bladeren zo breed als een Boeddha's hand yuja. zoete peer en persimmon fruit, zacht-bodied met weinig wrangheid.",
+    "oneLine": "Yongchun's oolong, gemaakt van bladeren zo breed als een Boeddha's hand yuja — zoete peer en persimmon fruit, zacht-bodied met weinig wrangheid.",
     "oxidation": "ongeveer 40%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "7 treksels",
@@ -1909,7 +1909,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-muzha-tieguanyin": {
     "name": "Tieguanyin (Muzha)",
-    "oneLine": "Muzha's Tieguanyin, houtskool-gebakken lang en vaak sinds het einde van de 19e eeuw Breekbaar fruit en karamel zoetheid met een lichte char op het einde.",
+    "oneLine": "Muzha's Tieguanyin — houtskool-gebakken lang en vaak sinds het einde van de 19e eeuw Breekbaar fruit en karamel zoetheid met een lichte char op het einde.",
     "oxidation": "ongeveer 45%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "8 treksels",
@@ -1924,7 +1924,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-milan": {
     "name": "Mi Lan Xiang Dancong (honingorchidee)",
-    "oneLine": "De meest geplante Phoenix dancong aroma, honing gelegd over orchidee een volledig lichaam met zijn zoete geur in een lange nasmaak.",
+    "oneLine": "De meest geplante Phoenix dancong aroma — honing gelegd over orchidee een volledig lichaam met zijn zoete geur in een lange nasmaak.",
     "oxidation": "ongeveer 45%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "10+ treksels",
@@ -1939,7 +1939,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-yashixiang": {
     "name": "Ya Shi Xiang",
-    "oneLine": "Een Phoenix dancong wiens ruwe naam een 'zilverbloem' aroma verbergt, koele lelietje-van-dalen-bloemen en heldere zoetheid, lang in de nasmaak.",
+    "oneLine": "Een Phoenix dancong wiens ruwe naam een 'zilverbloem' aroma verbergt — koele lelietje-van-dalen-bloemen en heldere zoetheid, lang in de nasmaak.",
     "oxidation": "ongeveer 45%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "10+ treksels",
@@ -1954,7 +1954,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-hongshui": {
     "name": "Hong Shui-oolong",
-    "oneLine": "Taiwan's oudere ololong stijl, geoxideerd tot ongeveer 60% en gebakken rijp fruit, honing en een gebakken noot over een rode treksel, bijna zwart-thee donker.",
+    "oneLine": "Taiwan's oudere ololong stijl, geoxideerd tot ongeveer 60% en gebakken rijp fruit — honing en een gebakken noot over een rode treksel, bijna zwart-thee donker.",
     "oxidation": "ongeveer 60%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "7 treksels",
@@ -1969,7 +1969,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-thai-doi": {
     "name": "Oolong van Doi Mae Salong",
-    "oneLine": "Noord-Thailand's oolong, geworteld in Taiwanese methoden en zaailingen Lichte bloemen en zoetheid, zachter dan Taiwan's hoge bergbekers.",
+    "oneLine": "Noord-Thailand's oolong — geworteld in Taiwanese methoden en zaailingen Lichte bloemen en zoetheid, zachter dan Taiwan's hoge bergbekers.",
     "oxidation": "ongeveer 25%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "6 treksels",
@@ -1984,7 +1984,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-vietnam-mocchau": {
     "name": "Oolong uit Moc Chau",
-    "oneLine": "Oolong van Vietnam's Moc Chau plateau, waar de Franse voor het eerst geplant thee gras, lichte bloemen en schone zoetheid, frisser dan Taiwan's.",
+    "oneLine": "Oolong van Vietnam's Moc Chau plateau — waar de Franse voor het eerst geplant thee gras, lichte bloemen en schone zoetheid, frisser dan Taiwan's.",
     "oxidation": "ongeveer 30%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "5 treksels",
@@ -1999,7 +1999,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-lapsang-unsmoked": {
     "name": "Zhengshan Xiaozhong (ongerookt)",
-    "oneLine": "Zhengshan Xiaozhong droogde alleen over houtskool, zonder dennenrook, gedroogd fruit, honing en bloemen tonen schoon op zijn plaats.",
+    "oneLine": "Zhengshan Xiaozhong droogde alleen over houtskool — zonder dennenrook, gedroogd fruit, honing en bloemen tonen schoon op zijn plaats.",
     "oxidation": "ongeveer 90%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -2014,7 +2014,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-yingde": {
     "name": "Yingde",
-    "oneLine": "Yingde zwarte thee gebouwd op Guangdong grootbladsterk mout, honing en rood fruit in een donkere treksel dat levendig blijft met melk.",
+    "oneLine": "Yingde zwarte thee gebouwd op Guangdong grootbladsterk mout — honing en rood fruit in een donkere treksel dat levendig blijft met melk.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "3 g op 200 ml; 5 g op 150 ml voor melkthee",
     "rounds": "3 treksels",
@@ -2029,7 +2029,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-rize": {
     "name": "Rize Çay",
-    "oneLine": "Türkiye's dagelijkse thee van Rize op de Zwarte Zee.Mout en gebakken brood gezet sterk in een klein tulpglas van dieprode treksel.",
+    "oneLine": "Türkiye's dagelijkse thee van Rize aan de Zwarte Zee — mout en gebakken brood, sterk gezet, in een klein tulpglas met dieprood aftreksel.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "2 treksels",
@@ -2044,7 +2044,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-cameron": {
     "name": "Cameron Highlands (Teh Hitam)",
-    "oneLine": "Zwarte thee uit MaleisiŽ's Cameron Highlands, waar één landgoed sinds 1929 thee en toast heeft geteeld in een donkere treksel gemaakt voor melk.",
+    "oneLine": "Zwarte thee uit MaleisiŽ's Cameron Highlands — waar één landgoed sinds 1929 thee en toast heeft geteeld in een donkere treksel gemaakt voor melk.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -2059,7 +2059,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-rwanda": {
     "name": "Zwarte thee (Rwanda)",
-    "oneLine": "Rwandese zwarte thee groeide langzaam in mistige heuvels op 1.600 m en mout met een heldere rand in een dieprode treksel, zachter dan Keniaanse thee.",
+    "oneLine": "Rwandese zwarte thee groeide langzaam in mistige heuvels op 1.600 m en mout met een heldere rand in een dieprode treksel — zachter dan Keniaanse thee.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -2074,7 +2074,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-dooars": {
     "name": "Dooars",
-    "oneLine": "De sterke gewoon geteelde thee tussen Darjeeling en Assam mout en toast met een eerlijke grip, gemaakt voor een melkachtig ontbijtbekertje.",
+    "oneLine": "De sterke gewoon geteelde thee tussen Darjeeling en Assam mout en toast met een eerlijke grip — gemaakt voor een melkachtig ontbijtbekertje.",
     "oxidation": "ongeveer 92%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -2089,7 +2089,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-fuzhuan": {
     "name": "Fu-baksteenthee",
-    "oneLine": "De bakstenen thee met gele 'gouden bloemen' bloeien binnen in de paddestoel, aarde en graan over een zachte, ronde zoetheid, gladder hoe meer bloemen.",
+    "oneLine": "De bakstenen thee met gele 'gouden bloemen' bloeien binnen in de paddestoel — aarde en graan over een zachte, ronde zoetheid, gladder hoe meer bloemen.",
     "oxidation": "na gefermenteerd",
     "ratioNote": "5 g op 150 ml; één keer spoelen",
     "rounds": "8 treksels",
@@ -2104,7 +2104,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-qianliang": {
     "name": "Qianliang-thee",
-    "oneLine": "Een lange log van thee geperst in bamboe, genoemd naar zijn oude duizend-lange gewicht gesneden en gezet, het geeft bamboe, aarde en diepe zoetheid, zachter met leeftijd.",
+    "oneLine": "Een lange log van thee geperst in bamboe — genoemd naar zijn oude duizend-lange gewicht gesneden en gezet, het geeft bamboe, aarde en diepe zoetheid, zachter met leeftijd.",
     "oxidation": "na gefermenteerd",
     "ratioNote": "5 g op 150 ml; één keer spoelen",
     "rounds": "8 treksels",
@@ -2119,7 +2119,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-kangzhuan": {
     "name": "Kangzhuan-thee",
-    "oneLine": "Ya'an's hardgeperste baksteen, ooit op weg naar Tibet aarde en graan met een sterke, licht ruwe zoetheid die boter of melk verzacht.",
+    "oneLine": "Ya'an's hardgeperste baksteen — ooit op weg naar Tibet aarde en graan met een sterke, licht ruwe zoetheid die boter of melk verzacht.",
     "oxidation": "na gefermenteerd",
     "ratioNote": "5 g op 150 ml; één keer spoelen",
     "rounds": "7 treksels",
@@ -2134,7 +2134,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
-    "oneLine": "Hubei's groene baksteen- thee uit Zhaoliqiao, ooit verhandeld naar Mongolië en Rusland oud bakstenen geven aarde, graan en een kalme, zachte zoetheid.",
+    "oneLine": "Hubei's groene baksteen- thee uit Zhaoliqiao — ooit verhandeld naar Mongolië en Rusland oud bakstenen geven aarde, graan en een kalme, zachte zoetheid.",
     "oxidation": "na gefermenteerd",
     "ratioNote": "5 g op 150 ml; één keer spoelen",
     "rounds": "7 treksels",
@@ -2149,7 +2149,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-tianjian": {
     "name": "Tianjian-thee",
-    "oneLine": "Anhua's top-grade donkere thee, los gelaten zodat de bladvorm overleeft rook en aarde met datum-achtige zoetheid, lichter en frisser dan geperste thee.",
+    "oneLine": "Anhua's top-grade donkere thee — los gelaten zodat de bladvorm overleeft rook en aarde met datum-achtige zoetheid, lichter en frisser dan geperste thee.",
     "oxidation": "na gefermenteerd",
     "ratioNote": "5 g op 150 ml; één keer spoelen",
     "rounds": "8 treksels",
@@ -2179,7 +2179,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (Marokkaanse munt)",
-    "oneLine": "De muntthee van de Maghreb, Chinees buskruit gegoten van een hoogte met verse munt en suiker koele munt over diepe zoetheid, verfrissend zelfs warm.",
+    "oneLine": "De muntthee van de Maghreb — Chinees buskruit gegoten van een hoogte met verse munt en suiker koele munt over diepe zoetheid, verfrissend zelfs warm.",
     "oxidation": "ongeveer 5% (groene base)",
     "ratioNote": "4 g op 200 ml; een handvol munt en suiker naar smaak",
     "rounds": "3 treksels",
@@ -2194,7 +2194,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",
-    "oneLine": "De sterkste van het ontbijt blendt, gewogen naar Assam en diepe mout en kleur die romig worden op het moment dat melk gaat in.",
+    "oneLine": "De sterkste van het ontbijt blendt — gewogen naar Assam en diepe mout en kleur die romig worden op het moment dat melk gaat in.",
     "oxidation": "ongeveer 95%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "3 treksels",
@@ -2209,7 +2209,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-cassia-seed": {
     "name": "Cassiazaadthee",
-    "oneLine": "Een cafeïnevrij avondbekertje geroosterd cassia zaadje, geroosterde grenen toast en een zwakke bitterheid, sluitend met een beetje zoetheid.",
+    "oneLine": "Een cafeïnevrij avondbekertje geroosterd cassia zaadje — geroosterde grenen toast en een zwakke bitterheid, sluitend met een beetje zoetheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -2239,7 +2239,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-gugija": {
     "name": "Gojibessenthee",
-    "oneLine": "Gedroogde goji bessen uit bekende bronnen zoals Cheongyang en Ningxia, geroken effen licht zoetheid en gedroogd fruit aroma in een lichtgele treksel.",
+    "oneLine": "Gedroogde goji bessen uit bekende bronnen zoals Cheongyang en Ningxia — geroken effen licht zoetheid en gedroogd fruit aroma in een lichtgele treksel.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -2269,7 +2269,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-chunseol": {
     "name": "Chunseol",
-    "oneLine": "Een in de pan gefixeerd thee uit de wilde struiken van de Mt. Mudeung, door schilder Heo Baek-ryeon genoemd, bloeit zachte vroege lentebladeren met een frisse groene geur en zachte zoetheid.",
+    "oneLine": "Een in de pan gefixeerd thee uit de wilde struiken van de Mt — Mudeung, door schilder Heo Baek-ryeon genoemd, bloeit zachte vroege lentebladeren met een frisse groene geur en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -2284,7 +2284,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tencha": {
     "name": "Tencha",
-    "oneLine": "Schaduwde, gestoomde blad voordat het is stenig-ondoordringbaar in matcha diepe umami gecondenseerd in een levendig groen blad met een zeewier rand.",
+    "oneLine": "Schaduwde — gestoomde blad voordat het is stenig-ondoordringbaar in matcha diepe umami gecondenseerd in een levendig groen blad met een zeewier rand.",
     "oxidation": "0%",
     "ratioNote": "3 g op 100 ml",
     "rounds": "3 treksels",
@@ -2299,7 +2299,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-funmatsu": {
     "name": "Funmatsu (sencha in poeder)",
-    "oneLine": "Ongeschadeerde sencha gemalen fijn en geroerd recht in het water, het blad en alle Sencha's groene geur en zachte bitterheid geleverd in volle.",
+    "oneLine": "Ongeschadeerde sencha gemalen fijn en geroerd recht in het water — het blad en alle Sencha's groene geur en zachte bitterheid geleverd in volle.",
     "oxidation": "0%",
     "ratioNote": "1.5 g op 150 ml",
     "rounds": "1 portie",
@@ -2314,7 +2314,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-konacha": {
     "name": "Konacha",
-    "oneLine": "De knoppen en fragmenten uitgezeefd van het maken van gyokuro en sencha te zetten snel en vet, met een donkere treksel en een bittere rand.",
+    "oneLine": "De knoppen en fragmenten uitgezeefd van het maken van gyokuro en sencha te zetten snel en vet — met een donkere treksel en een bittere rand.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 treksels",
@@ -2329,7 +2329,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-darjeeling": {
     "name": "Witte Darjeeling-thee",
-    "oneLine": "Tender knoppen uit Darjeeling tuinen bij 1,000–2,000 m, gedroogd als ze zijn met geen rollen zachte bloemen, een muskaat hint en schone zoetheid.",
+    "oneLine": "Tender knoppen uit Darjeeling tuinen bij 1,000–2,000 m — gedroogd als ze zijn met geen rollen zachte bloemen, een muskaat hint en schone zoetheid.",
     "oxidation": "Ongeveer 8%",
     "ratioNote": "2.5 g op 200 ml",
     "rounds": "2 treksels",
@@ -2344,7 +2344,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-qilai": {
     "name": "Hooggebergte-oolong van Qilai",
-    "oneLine": "Een laat ontdekte Taiwanese hoge berg Oolong van Mt. Qilai's wolken boven de 2000 m heldere bloemen, romige zachtheid en een koele zoetheid.",
+    "oneLine": "Een laat ontdekte Taiwanese hoge berg Oolong van Mt — Qilai's wolken boven de 2000 m heldere bloemen, romige zachtheid en een koele zoetheid.",
     "oxidation": "20%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "6–7 treksels",
@@ -2359,7 +2359,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-honey": {
     "name": "Oolong met honinggeur",
-    "oneLine": "Een Taiwanese bal-gerold oolong van bladspringer-gebeten bladeren in ongesprayde tuinen.Honey, rijpe perzik en bloemen in een lange zoetheid.",
+    "oneLine": "Een Taiwanese bal-gerold oolong van bladspringer-gebeten bladeren in ongesprayde tuinen.Honey — rijpe perzik en bloemen in een lange zoetheid.",
     "oxidation": "50%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "5–6 treksels",
@@ -2374,7 +2374,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-red": {
     "name": "Rode oolong",
-    "oneLine": "Een nieuwe oolong geboren in Luye, Taitung in de jaren 2000, geoxideerd bijna tot zwarte thee en bal-gerold rijp fruit, honing en geroosterde graan in een rode-amber treksel.",
+    "oneLine": "Een nieuwe oolong geboren in Luye, Taitung in de jaren 2000 — geoxideerd bijna tot zwarte thee en bal-gerold rijp fruit, honing en geroosterde graan in een rode-amber treksel.",
     "oxidation": "ongeveer 75%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "6–7 treksels",
@@ -2389,7 +2389,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-qilan": {
     "name": "Qilan",
-    "oneLine": "Een orchidee genaamd cultivar gemaakt in zowel Wuyi en Zuid-Fujian stijlen en schone orchideeën en kruidentonen over lichte gebraden en zoetheid.",
+    "oneLine": "Een naar orchidee genoemde cultivar — gemaakt in zowel Wuyi- als Zuid-Fujian-stijl, met schone orchidee- en kruidentonen over lichte roostering en zoetheid.",
     "oxidation": "45%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "7–8 treksels",
@@ -2404,7 +2404,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-meizhan": {
     "name": "Meizhan",
-    "oneLine": "Een klassieke Fujian cultivar zei te ruiken van pruimenbloesem, ook gemaakt in zwarte en groene thee. Pruim-bloesem bloemen, licht fruit en zachte zoetheid.",
+    "oneLine": "Een klassieke Fujian cultivar zei te ruiken van pruimenbloesem, ook gemaakt in zwarte en groene thee — Pruim-bloesem bloemen, licht fruit en zachte zoetheid.",
     "oxidation": "40%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "6–7 treksels",
@@ -2419,7 +2419,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-tieluohan": {
     "name": "Tie Luo Han",
-    "oneLine": "Telde tot de oudste van Wuyi's vier grote mingcong geneeskrachtige kruiden, mineralen en geroosterde graan met een dikke, gewichtige zoetheid.",
+    "oneLine": "Telde tot de oudste van Wuyi's vier grote mingcong geneeskrachtige kruiden — mineralen en geroosterde graan met een dikke, gewichtige zoetheid.",
     "oxidation": "55%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "7–8 treksels",
@@ -2434,7 +2434,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-baijiguan": {
     "name": "Bai Ji Guan",
-    "oneLine": "Een Wuyi mingcong wiens lichtgele witte knoppen opvallen in een oogopslag, licht geroosterd om ze helder te houden, een lichte kruidentoon en koele zoetheid.",
+    "oneLine": "Een Wuyi mingcong wiens lichtgele witte knoppen opvallen in een oogopslag — licht geroosterd om ze helder te houden, een lichte kruidentoon en koele zoetheid.",
     "oxidation": "40%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "6–7 treksels",
@@ -2449,7 +2449,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-shuijingui": {
     "name": "Shui Jin Gui",
-    "oneLine": "Een Wuyi mingcong vernoemd naar een overstroomde struik patroon als een schildpad shell en zachte bloemen en gebraden over een ronde, zachte zoetheid.",
+    "oneLine": "Een Wuyi mingcong vernoemd naar een overstroomde struik patroon als een schildpad shell en zachte bloemen en gebraden over een ronde — zachte zoetheid.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "7–8 treksels",
@@ -2464,7 +2464,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-bantianyao": {
     "name": "Ban Tian Yao",
-    "oneLine": "Een Wuyi mingcong van struiken aan de taille van een klif, tussen hemel en aarde uitgesproken rock karakter, gebraden en diepe zoetheid in een lange nasmaak.",
+    "oneLine": "Een Wuyi mingcong van struiken aan de taille van een klif — tussen hemel en aarde uitgesproken rock karakter, gebraden en diepe zoetheid in een lange nasmaak.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml",
     "rounds": "7–8 treksels",
@@ -2479,7 +2479,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhangping": {
     "name": "Zhangping Shuixian",
-    "oneLine": "Een zeldzame geperste oolong Shuixiaanse blad in vierkante mallen en verpakt in papier en orchidee en een koele groene noot met heldere zoetheid in helder goud.",
+    "oneLine": "Een zeldzame geperste oolong — Shuixian-blad in vierkante mallen geperst en in papier verpakt, met orchidee en een koele groene noot en heldere zoetheid in helder goud.",
     "oxidation": "30%",
     "ratioNote": "6 g op 150 ml",
     "rounds": "6–7 treksels",
@@ -2509,7 +2509,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-darjeeling": {
     "name": "Darjeeling-oolong",
-    "oneLine": "Een kleine-partij Darjeeling stijl, zwarte-thee blad gestopt bij gedeeltelijke oxidatie en muskaat druif, abrikozen en bloemen, licht en helder in een heldere messing treksel.",
+    "oneLine": "Een kleine-partij Darjeeling stijl, zwarte-thee blad gestopt bij gedeeltelijke oxidatie en muskaat druif — abrikozen en bloemen, licht en helder in een heldere messing treksel.",
     "oxidation": "40%",
     "ratioNote": "5 g op 150 ml",
     "rounds": "4–5 treksels",
@@ -2524,7 +2524,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-huangzhi": {
     "name": "Huangzhi Xiang Dancong",
-    "oneLine": "Een enkele-struik Phoenix dancong wiens gardenia geur afkomstig is van het blad zelf, nooit bloemen toegevoegd aan zoete gardenia en rijp fruit met een schone nasmaak.",
+    "oneLine": "Een enkele-struik Phoenix dancong wiens gardenia geur afkomstig is van het blad zelf — nooit bloemen toegevoegd aan zoete gardenia en rijp fruit met een schone nasmaak.",
     "oxidation": "ongeveer 40%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 9 treksels",
@@ -2539,7 +2539,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-moli": {
     "name": "Moli Xiang Dancong",
-    "oneLine": "Een enkele-struik Phoenix dancong wiens jasmine geur afkomstig is van het blad zelf, nooit bloemen toegevoegd aan zoete jasmine en rijp fruit met een schone nasmaak.",
+    "oneLine": "Een enkele-struik Phoenix dancong wiens jasmine geur afkomstig is van het blad zelf — nooit bloemen toegevoegd aan zoete jasmine en rijp fruit met een schone nasmaak.",
     "oxidation": "ongeveer 40%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 9 treksels",
@@ -2554,7 +2554,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-yangmei": {
     "name": "Yangmei Xiang Dancong",
-    "oneLine": "Een enkele-struik Phoenix dancong wiens bayberry geur afkomstig is van het blad zelf, nooit bloemen toegevoegd aan zoete bayberry en rijp fruit met een schone nasmaak.",
+    "oneLine": "Een enkele-struik Phoenix dancong wiens bayberry geur afkomstig is van het blad zelf — nooit bloemen toegevoegd aan zoete bayberry en rijp fruit met een schone nasmaak.",
     "oxidation": "ongeveer 40%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 9 treksels",
@@ -2569,7 +2569,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-huangcha": {
     "name": "Huangcha Xiang Dancong",
-    "oneLine": "Een enkele-struik Phoenix dancong wiens yellow tea geur afkomstig is van het blad zelf, nooit bloemen toegevoegd aan zoete yellow tea en rijp fruit met een schone nasmaak.",
+    "oneLine": "Een enkele-struik Phoenix dancong wiens yellow tea geur afkomstig is van het blad zelf — nooit bloemen toegevoegd aan zoete yellow tea en rijp fruit met een schone nasmaak.",
     "oxidation": "ongeveer 40%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 9 treksels",
@@ -2599,7 +2599,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-rougui": {
     "name": "Rougui Xiang Dancong",
-    "oneLine": "Een Phoenix dancong met een natuurlijke kaneeltoon, niet gerelateerd aan Wuyi's Rougui cultivar en warme kruiden en lichte gebraden in een volledig lichaam met een lange nasmaak.",
+    "oneLine": "Een Phoenix dancong met een natuurlijke kaneeltoon — niet gerelateerd aan Wuyi's Rougui cultivar en warme kruiden en lichte gebraden in een volledig lichaam met een lange nasmaak.",
     "oxidation": "ongeveer 50%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 9 treksels",
@@ -2614,7 +2614,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-guihua": {
     "name": "Guihua Xiang Dancong",
-    "oneLine": "Een natuurlijk aromatype waarvan de osmanthus geur zich in het blad zelf bevindt, in tegenstelling tot bloem-geblakerde olongs en zoete bloesem boven abrikozen, met een schone nasmaak.",
+    "oneLine": "Een natuurlijk aromatype waarvan de osmanthus geur zich in het blad zelf bevindt — in tegenstelling tot bloem-geblakerde olongs en zoete bloesem boven abrikozen, met een schone nasmaak.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "5 g in een gaiwan van 120 ml",
     "rounds": "rond 8 treksels",
@@ -2659,7 +2659,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-tongtian": {
     "name": "Tongtian Xiang Dancong",
-    "oneLine": "Een Phoenix dancong genaamd 'de hemel reikend' voor een aroma dat hoog en sterk stijgt bloemen golf vanaf het eerste treksel, helder en frisse, met een schone nasmaak.",
+    "oneLine": "Een Phoenix dancong genaamd 'de hemel reikend' voor een aroma dat hoog en sterk stijgt bloemen golf vanaf het eerste treksel — helder en frisse, met een schone nasmaak.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "5 g in een gaiwan van 120 ml",
     "rounds": "rond 10 treksels",
@@ -2674,7 +2674,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-youhua": {
     "name": "Youhua Xiang Dancong",
-    "oneLine": "Een Phoenix dancong vernoemd naar de frisse geur van de lente pomelo bloesem.Pomelo en citrus bloemen over een licht lichaam en een duidelijke, schone zoetheid.",
+    "oneLine": "Een Phoenix dancong vernoemd naar de frisse geur van de lente pomelo bloesem.Pomelo en citrus bloemen over een licht lichaam en een duidelijke — schone zoetheid.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "5 g in een gaiwan van 120 ml",
     "rounds": "rond 8 treksels",
@@ -2689,7 +2689,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-songzhong": {
     "name": "Song Zhong Dancong",
-    "oneLine": "Een old-bush Phoenix dancong van Wudong's hoogten, zei af te dalen van de Song-dynastie planten en diepe bloemen over gewichtige zoetheid en een lange nasmaak.",
+    "oneLine": "Een old-bush Phoenix dancong van Wudong's hoogten — zei af te dalen van de Song-dynastie planten en diepe bloemen over gewichtige zoetheid en een lange nasmaak.",
     "oxidation": "ongeveer 45%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 10 treksels",
@@ -2719,7 +2719,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-dawuye": {
     "name": "Da Wu Ye Dancong",
-    "oneLine": "Een grote, donkere dancong lijn die houdt zijn aroma zelfs over het ijs wanneer gezet dikke en dichte bloemen, zwaar lichaam, een sterke zoete terugkeer na bitterheid.",
+    "oneLine": "Een grote, donkere dancong lijn die houdt zijn aroma zelfs over het ijs wanneer gezet dikke en dichte bloemen — zwaar lichaam, een sterke zoete terugkeer na bitterheid.",
     "oxidation": "ongeveer 50%",
     "ratioNote": "6 g in een gaiwan van 120 ml",
     "rounds": "rond 10 treksels",
@@ -2749,7 +2749,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-ceylon": {
     "name": "Ceylon-oolong",
-    "oneLine": "Een kleine-partij oolong gemaakt naast zwarte thee in Uva en andere tuinen in de buurt van 1.200 m duidelijke citrus en bloemen met lichte honing over een helder frame.",
+    "oneLine": "Een oolong in kleine partijen — gemaakt naast zwarte thee in Uva en andere tuinen nabij 1.200 m, met duidelijke citrus en bloemen en lichte honing over een helder frame.",
     "oxidation": "Ongeveer 30%",
     "ratioNote": "5 g op 150 ml",
     "rounds": "5 treksels",
@@ -2764,7 +2764,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-chuanhong": {
     "name": "Chuanhong",
-    "oneLine": "Sichuan's gongfu zwarte thee van Yibin, staand met Keemun en Dianhong, zijn all-bud Jinya het vlaggenschip Rose aroma en een volledig lichaam, dan rollen zoetheid.",
+    "oneLine": "Sichuan's gongfu zwarte thee van Yibin, staand met Keemun en Dianhong — zijn all-bud Jinya het vlaggenschip Rose aroma en een volledig lichaam, dan rollen zoetheid.",
     "oxidation": "90%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "1–2 treksels",
@@ -2779,7 +2779,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-jiuqu": {
     "name": "Jiuqu Hongmei",
-    "oneLine": "Hangzhou's andere gezicht, Longjing-familie blad gemaakt van zwarte thee, vernoemd naar zijn rood-plum vorm, een cacao noot, gedroogd-fruit zoetheid en zachte bloemen.",
+    "oneLine": "Hangzhou's andere gezicht, Longjing-familie blad gemaakt van zwarte thee — vernoemd naar zijn rood-plum vorm, een cacao noot, gedroogd-fruit zoetheid en zachte bloemen.",
     "oxidation": "Ongeveer 85%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "1–2 treksels",
@@ -2794,7 +2794,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-mizhuan": {
     "name": "Mizhuan",
-    "oneLine": "Hubei zwart-thee stof gestoomd en geperst in een baksteen om te houden voor jaren sterke mout en aardse hartigheid die neemt melk of zout ook.",
+    "oneLine": "Hubei-theestof van zwarte thee — gestoomd en in een baksteen geperst om jaren te bewaren, met sterke mout en aardse hartigheid die ook melk of zout neemt.",
     "oxidation": "95%",
     "ratioNote": "5 g (gebroken uit de baksteen) tot 300 ml",
     "rounds": "1–2 treksels",
@@ -2809,7 +2809,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-hongyun": {
     "name": "Hong Yun",
-    "oneLine": "Zon-Maanmeer zwarte thee van Hong Yun (TTES No.21), een assamica × Keemun kruist de pomelo en bloemen in een zoet-zure vruchtlijn die verschilt van Hong Yu.",
+    "oneLine": "Zon-Maanmeer zwarte thee van Hong Yun (TTES No.21) — een assamica × Keemun kruist de pomelo en bloemen in een zoet-zure vruchtlijn die verschilt van Hong Yu.",
     "oxidation": "95%",
     "ratioNote": "5 g op 200 ml",
     "rounds": "1–2 treksels",
@@ -2824,7 +2824,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-ziya": {
     "name": "Ziya Shancha",
-    "oneLine": "Een gewaardeerde, kleine-output Zon-Maanmeer zwarte thee uit de paarse knoppen van de inheemse Taiwanese bergthee, wilde honing, kruiden en gedroogd fruit, ruw en lang.",
+    "oneLine": "Een gewaardeerde, kleine-output Zon-Maanmeer zwarte thee uit de paarse knoppen van de inheemse Taiwanese bergthee — wilde honing, kruiden en gedroogd fruit, ruw en lang.",
     "oxidation": "Ongeveer 90%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3 treksels",
@@ -2839,7 +2839,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-jasmine": {
     "name": "Oolong Jasmijndrakenparels",
-    "oneLine": "Jasmine drakenparels zijn meestal op groen gebaseerd; Taiwan's zeldzame versie rolt een oolong base en heldere jasmijn en zachte zoetheid in een bleke crème treksel.",
+    "oneLine": "Jasmine drakenparels zijn meestal op groen gebaseerd — Taiwan's zeldzame versie rolt een oolong base en heldere jasmijn en zachte zoetheid in een bleke crème treksel.",
     "oxidation": "Ongeveer 20%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3 of meer treksels",
@@ -2854,7 +2854,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-licorice": {
     "name": "Zoethoutwortelthee",
-    "oneLine": "Likeurwortel, een nietje van kruidenrecepten, thuis gedecocteerd, duidelijk zoet zonder suiker, zijn natuurlijke zoetheid en zwakke aardigheid eindigen zacht.",
+    "oneLine": "Likeurwortel, een nietje van kruidenrecepten, thuis gedecocteerd — duidelijk zoet zonder suiker, zijn natuurlijke zoetheid en zwakke aardigheid eindigen zacht.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 300 ml",
     "rounds": "1 afkooksel",
@@ -2869,7 +2869,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-deodeok": {
     "name": "Deodeokwortelthee",
-    "oneLine": "Bergdeodeok wortel, gedroogd en gehouden voor het afkoken van een bitterzoete aroma als ballon-bloem wortel, gelaagd met geroosterde zoetheid en een warm lichaam.",
+    "oneLine": "Bergdeodeok wortel, gedroogd en gehouden voor het afkoken van een bitterzoete aroma als ballon-bloem wortel — gelaagd met geroosterde zoetheid en een warm lichaam.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 300 ml",
     "rounds": "1 afkooksel",
@@ -2884,7 +2884,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-jerusalemartichoke": {
     "name": "Aardpeerthee",
-    "oneLine": "Een herfstknol thee die groeit toastier hoe dieper het roostert, gemakkelijk te drinken als water gesneden, gedroogd en geroosterd, het laat een geroosterde geur, licht zoetheid en een schone nasmaak.",
+    "oneLine": "Een herfstknol thee die groeit toastier hoe dieper het roostert — gemakkelijk te drinken als water gesneden, gedroogd en geroosterd, het laat een geroosterde geur, licht zoetheid en een schone nasmaak.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -2899,7 +2899,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-eucommia": {
     "name": "Eucommia-bastthee",
-    "oneLine": "Thee van de eucommia boom, wiens gepelde schors strekt zich uit tot rubberige draden, gesneden en gesmolten, het smaakt bittere en gewichtige, met een rustige houtachtige geur.",
+    "oneLine": "Thee van de eucommia boom, wiens gepelde schors strekt zich uit tot rubberige draden — gesneden en gesmolten, het smaakt bittere en gewichtige, met een rustige houtachtige geur.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 300 ml",
     "rounds": "1 treksel",
@@ -2914,7 +2914,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-maesil": {
     "name": "Groene pruimenthee",
-    "oneLine": "Een Koreaanse klassieker van vroeg-zomer groene-plum cheong geroerd in het water een taart eerste noot loopt in een zoete nasmaak, in een lichtgouden treksel.",
+    "oneLine": "Een Koreaanse klassieker van vroeg-zomer groene-plum cheong geroerd in het water een taart eerste noot loopt in een zoete nasmaak — in een lichtgouden treksel.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "20 g cheong tot 200 ml",
     "rounds": "1 treksel",
@@ -2944,7 +2944,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-reishi": {
     "name": "Reishi-paddenstoelenthee",
-    "oneLine": "Reishi, lang gewaardeerd als een kruid van langlevendheid, dun gesneden en gesmolten diepbruine treksel, sterke bitterheid en houtachtige, aardse tonen.",
+    "oneLine": "Reishi, lang gewaardeerd als een kruid van langlevendheid — dun gesneden en gesmolten diepbruine treksel, sterke bitterheid en houtachtige, aardse tonen.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "10 g op 500 ml",
     "rounds": "2 decokaties",
@@ -2959,7 +2959,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-coix": {
     "name": "Jobstranenthee",
-    "oneLine": "Geroosterde Job's tranen, beroemd als vending-machine yulmu thee en het vullen als een korrelige geur en lichte zoetheid in een dikke beker.",
+    "oneLine": "Geroosterde Job's tranen — beroemd als vending-machine yulmu thee en het vullen als een korrelige geur en lichte zoetheid in een dikke beker.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "10 g op 200 ml",
     "rounds": "2 treksels",
@@ -2974,7 +2974,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-ginseng": {
     "name": "Ginsengthee",
-    "oneLine": "Ginseng van Geumsan en Punggi, gesneden dun, gedroogd en gedecocteerd licht amberkleurige treksel met bitterezoete smaak en aardse diepte.",
+    "oneLine": "Ginseng van Geumsan en Punggi, gesneden dun — gedroogd en gedecocteerd licht amberkleurige treksel met bitterezoete smaak en aardse diepte.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -2989,7 +2989,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-grapefruit": {
     "name": "Grapefruitthee",
-    "oneLine": "De yuja-cheong methode toegepast op grapefruit in Koreaanse cafés",
+    "oneLine": "Grapefruitthee volgens de yuja-cheong-methode — toegepast op grapefruit in Koreaanse cafés.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 el siroop tot 200 ml",
     "rounds": "1 portie",
@@ -3004,7 +3004,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-swordbean": {
     "name": "Zwaardbonenthee",
-    "oneLine": "Zwaardbonen van lange mes-achtige peulen, gesneden, geroosterd en gezet duidelijke treksel met een nootachtige boon geur en lichte zoetheid.",
+    "oneLine": "Zwaardbonen van lange mes-achtige peulen, gesneden — geroosterd en gezet duidelijke treksel met een nootachtige boon geur en lichte zoetheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 treksels",
@@ -3064,7 +3064,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-raisintree": {
     "name": "Oosterse rozijnenboomthee",
-    "oneLine": "Raisin-boom vruchten lang gedecocteerd thuis in Korea, vaak gezocht de ochtend na het drinken van een zachte zoetheid, een houtachtige noot en een zachte nasmaak.",
+    "oneLine": "Raisin-boom vruchten lang gedecocteerd thuis in Korea — vaak gezocht de ochtend na het drinken van een zachte zoetheid, een houtachtige noot en een zachte nasmaak.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "10 g fruit tot 300 ml",
     "rounds": "1 afkooksel",
@@ -3079,7 +3079,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-redginseng": {
     "name": "Rode ginsengthee",
-    "oneLine": "Rode ginseng Ginseng gestoomd en gedroogd tot roodachtig",
+    "oneLine": "Rode ginsengthee — ginseng gestoomd en gedroogd tot roodachtig.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g plakjes tot 200 ml",
     "rounds": "1 afkooksel",
@@ -3094,7 +3094,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-astragalus": {
     "name": "Astragalusthee",
-    "oneLine": "Astragalus wortel, bekend van samgyetang, gedroogd en gedecocteerd op zijn eigen milde zoetheid, boon-achtige nootachtigheid en zachte aardigheid.",
+    "oneLine": "Astragalus wortel, bekend van samgyetang — gedroogd en gedecocteerd op zijn eigen milde zoetheid, boon-achtige nootachtigheid en zachte aardigheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "5 g wortel tot 200 ml",
     "rounds": "1 afkooksel",
@@ -3109,7 +3109,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-sipjeondaebotang": {
     "name": "Sipjeon Daebotang",
-    "oneLine": "Een klassieke tien-herb formule van de Song-dynastie oorsprong Sagunja en Samul kruiden plus astragalus en kaneel bitterzoet, verzacht door zoethout en warme kaneel.",
+    "oneLine": "Een klassieke tien-herb formule van de Song-dynastie oorsprong Sagunja en Samul kruiden plus astragalus en kaneel bitterzoet — verzacht door zoethout en warme kaneel.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "60 g kruiden tot 1000 ml water",
     "rounds": "1 afkooksel",
@@ -3124,7 +3124,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lemonbalm": {
     "name": "Citroenmelisse",
-    "oneLine": "Citroenbalsem, een munt-familie kruid uit de Middellandse Zee kust te wrijven een blad en citroen barst uit; in de beker, zachte citrus en lichte zoetheid.",
+    "oneLine": "Citroenbalsem, een munt-familie kruid uit de Middellandse Zee kust te wrijven een blad en citroen barst uit — in de beker, zachte citrus en lichte zoetheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3139,7 +3139,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-rosemary": {
     "name": "Rozemarijn",
-    "oneLine": "Rozemarijn uit de Middellandse Zee kliffen Trekken de naalden en een pijnboomachtige frisheid stijgt, met een bracing bittere rand.",
+    "oneLine": "Rozemarijn uit de Middellandse Zee kliffen Trekken de naalden en een pijnboomachtige frisheid stijgt — met een bracing bittere rand.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3154,7 +3154,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-basil": {
     "name": "Zoete basilicum",
-    "oneLine": "Zoete basilicum, geboren in India Een kruidnagel-achtige zoete kruiden aroma bloeit in warm water, waardoor een lichte zoetheid.",
+    "oneLine": "Zoete basilicum — geboren in India Een kruidnagel-achtige zoete kruiden aroma bloeit in warm water, waardoor een lichte zoetheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3184,7 +3184,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-purple": {
     "name": "Paarse thee uit Kenia",
-    "oneLine": "Kenia's nieuwe cultivar met paarse bladeren, rijk aan anthocyanen, laag in wrangheid, een zacht-brouwende zwarte thee.",
+    "oneLine": "Kenia's nieuwe cultivar met paarse bladeren — rijk aan anthocyanen, laag in wrangheid, een zacht-brouwende zwarte thee.",
     "oxidation": "volledig geoxideerd",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3214,7 +3214,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-awabancha": {
     "name": "Awa Bancha",
-    "oneLine": "Japan's melkgegiste thee na gefermenteerde thee, zomerblaadjes uit de regio Awa van Tokushima, gekookt en met een verfrissende zuurtegraad.",
+    "oneLine": "Japan's melkgegiste thee na gefermenteerde thee — zomerblaadjes uit de regio Awa van Tokushima, gekookt en met een verfrissende zuurtegraad.",
     "oxidation": "Post-gefermenteerd · lactaatfermentatie",
     "ratioNote": "3 g op 300 ml",
     "rounds": "2 treksels",
@@ -3229,7 +3229,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-guifei": {
     "name": "Guifei-oolong",
-    "oneLine": "Oriental Beauty's nichtje een Dong Ding-stijl oolong van bladspringer-gebitten bladeren, diep geoxideerd en geroosterd, met honing en rijp fruit aroma.",
+    "oneLine": "Oriental Beauty's nichtje een Dong Ding-stijl oolong van bladspringer-gebitten bladeren — diep geoxideerd en geroosterd, met honing en rijp fruit aroma.",
     "oxidation": "Mediumzware oxidatie · geroosterd",
     "ratioNote": "4 g op 200 ml",
     "rounds": "3 treksels",
@@ -3244,7 +3244,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-zhenghe": {
     "name": "Zhenghe Gongfu",
-    "oneLine": "De grootbladige gongfu zwarte thee van Fujian's Zhenghe met Bailin en Tanyang, een van de drie grote Min Hong gongfu thee; rijk en vol.",
+    "oneLine": "De grootbladige gongfu zwarte thee van Fujian's Zhenghe met Bailin en Tanyang, een van de drie grote Min Hong gongfu thee — rijk en vol.",
     "oxidation": "volledig geoxideerd",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3259,7 +3259,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-tanyang": {
     "name": "Tanyang Gongfu",
-    "oneLine": "De gongfu zwarte thee van Fujian's Tanyang dorp met Bailin en Zhenghe, een van de drie grote Min Hong gongfu thee; honing-zoete en zachte.",
+    "oneLine": "De gongfu zwarte thee van Fujian's Tanyang dorp met Bailin en Zhenghe, een van de drie grote Min Hong gongfu thee — honing-zoete en zachte.",
     "oxidation": "volledig geoxideerd",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3304,7 +3304,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-moringa": {
     "name": "Moringa",
-    "oneLine": "De gedroogde bladeren van de 'wonderboom' een groene, groene thee-achtige beker met een lichte mosterdachtige beet, nu een wereldwijd wellness blad.",
+    "oneLine": "De gedroogde bladeren van de 'wonderboom' een groene — groene thee-achtige beker met een lichte mosterdachtige beet, nu een wereldwijd wellness blad.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3319,7 +3319,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-honeybush": {
     "name": "Honeybush (honingbos)",
-    "oneLine": "Rooibos's zus thee Een struik van Zuid-Afrika's fynbos, met een honing-zoete geur en een zachte, ronde smaak.",
+    "oneLine": "Rooibos's zus thee Een struik van Zuid-Afrika's fynbos — met een honing-zoete geur en een zachte, ronde smaak.",
     "oxidation": "Geoxideerd · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3334,7 +3334,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-blackberryleaf": {
     "name": "Bramenblad",
-    "oneLine": "Het basisblad van de Europese tisanes een zachte zoetheid en zacht lichaam dat nacht mengsels draagt.",
+    "oneLine": "Het basisblad van Europese tisanes — een zachte zoetheid en zacht lichaam dat nachtelijke mengsels draagt.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3349,7 +3349,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lemonmyrtle": {
     "name": "Citroenmirte",
-    "oneLine": "Een blad dat meer citroen bevat dan citroen, de gedroogde bladeren van een Australische regenwoudboom die barst van de heldere citrale geur.",
+    "oneLine": "Een blad dat meer citroen bevat dan citroen — de gedroogde bladeren van een Australische regenwoudboom die barst van de heldere citrale geur.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3379,7 +3379,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-echinacea": {
     "name": "Echinacea (zonnehoed)",
-    "oneLine": "De paarse coneflower van de Noord-Amerikaanse prairie, het hoofdkruid van seizoensgebonden mengsels, wortels en bloemen, sudmered samen.",
+    "oneLine": "De paarse coneflower van de Noord-Amerikaanse prairie — het hoofdkruid van seizoensgebonden mengsels, wortels en bloemen, sudmered samen.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3409,7 +3409,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-valerian": {
     "name": "Valeriaanwortel",
-    "oneLine": "De gedroogde wortel van valeriaan, gesmolten in een thee, de diepe, aardse wortel in het centrum van de slaap van de wereld combineert.",
+    "oneLine": "De gedroogde wortel van valeriaan, gesmolten in een thee — de diepe, aardse wortel in het centrum van de slaap van de wereld combineert.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3424,7 +3424,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-sunflower": {
     "name": "Zonnebloemblaadjes",
-    "oneLine": "Blaadjes die gele zonneschijn gieten in combineert de kleur partner van blauwe korenbloem, met een heldere, lichte smaak van hun eigen.",
+    "oneLine": "Blaadjes die gele zonneschijn gieten in combineert de kleur partner van blauwe korenbloem — met een heldere, lichte smaak van hun eigen.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3439,7 +3439,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-safflower": {
     "name": "Saffloer",
-    "oneLine": "De oranje bloem wordt ook wel honghwa genoemd een bloemblaadje dat geel-oranje kleur leent om te mengen, en op zijn eigen een heldere, zachte beker.",
+    "oneLine": "De oranje bloem wordt ook wel honghwa genoemd een bloemblaadje dat geel-oranje kleur leent om te mengen — en op zijn eigen een heldere, zachte beker.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3454,7 +3454,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-mallow": {
     "name": "Kaasjeskruid",
-    "oneLine": "De door violet geperfectioneerde bloem die Europeaan kleurt, vermengt zijn mucilagetrek tot een zachte, rustgevende beker met een heldere, zachte smaak.",
+    "oneLine": "De door violet geperfectioneerde bloem die Europeaan kleurt — vermengt zijn mucilagetrek tot een zachte, rustgevende beker met een heldere, zachte smaak.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3469,7 +3469,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-jasmine": {
     "name": "Jasmijn",
-    "oneLine": "De witte bloem wiens geur 's nachts dieper wordt, beroemd om de geurende groene thee, en alleen al geroken geeft het een heldere, zoete geur zonder cafeïne.",
+    "oneLine": "De witte bloem wiens geur 's nachts dieper wordt — beroemd om de geurende groene thee, en alleen al geroken geeft het een heldere, zoete geur zonder cafeïne.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3484,7 +3484,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-orangeblossom": {
     "name": "Sinaasappelbloesem",
-    "oneLine": "De witte bloem van de bittere sinaasappelboom, een mediterrane bloemthee met een elegante neroli-achtige witte bloemgeur.",
+    "oneLine": "De witte bloem van de bittere sinaasappelboom — een mediterrane bloemthee met een elegante neroli-achtige witte bloemgeur.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3514,7 +3514,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-cornflower": {
     "name": "Korenbloem",
-    "oneLine": "De blauwe bloem van de korenvelden, de kenmerkende bloemblaadje van Earl Grey combineert, en op zijn eigen een licht kopje met een zachte grasachtige zoetheid.",
+    "oneLine": "De blauwe bloem van de korenvelden, de kenmerkende bloemblaadje van Earl Grey combineert — en op zijn eigen een licht kopje met een zachte grasachtige zoetheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3529,7 +3529,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-pandanus": {
     "name": "Pandanus (pandanblad)",
-    "oneLine": "Zuidoost-Azië's 'vanille' Pandan bladeren getrokken in een tropische thee met een zoete geur van vanille, kokosnoot en vers gekookte rijst.",
+    "oneLine": "Zuidoost-Azië's 'vanille' Pandan bladeren getrokken in een tropische thee met een zoete geur van vanille — kokosnoot en vers gekookte rijst.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g (2–3 bladeren) tot 200 ml",
     "rounds": "2 treksels",
@@ -3544,7 +3544,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-elderflower": {
     "name": "Vlierbloesem",
-    "oneLine": "Romige clusters van kleine bloesems uit de late lente.Een Europese bloemthee met een zoete, muscat-grape geur.",
+    "oneLine": "Romige clusters van kleine bloesems uit de late lente.Een Europese bloemthee met een zoete — muscat-grape geur.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3559,7 +3559,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-rosehip": {
     "name": "Rozenbottel",
-    "oneLine": "De vrucht bleef achter na de roos vervaagt, gedroogd voor thee, robijnrood en lang gewaardeerd als een bron van vitamine C.",
+    "oneLine": "De vrucht bleef achter na de roos vervaagt — gedroogd voor thee, robijnrood en lang gewaardeerd als een bron van vitamine C.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3619,7 +3619,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-tulsi": {
     "name": "Tulsi (heilige basilicum)",
-    "oneLine": "Tulsi, India's heilige heilige basilicum dieper dan zoete basilicum, peperig en warm, met een lichte zoetheid die kalm blijft.",
+    "oneLine": "Tulsi, India's heilige heilige basilicum dieper dan zoete basilicum — peperig en warm, met een lichte zoetheid die kalm blijft.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3634,7 +3634,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-fennel": {
     "name": "Venkel",
-    "oneLine": "Venkelzaden uit de Middellandse Zee Huixiang in het Chinees een anijs-achtige zoetheid die wraps de mond zacht.",
+    "oneLine": "Venkelzaden uit de Middellandse Zee — Huixiang in het Chinees, met een anijsachtige zoetheid die de mond zacht omhult.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3649,7 +3649,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-anise": {
     "name": "Anijs",
-    "oneLine": "Anijs, een klein zaadje van Egypte's Nijl banken genaamd yanson thuis, de zoethout-zoete aroma verspreidt zacht.",
+    "oneLine": "Anijs, een klein zaadje van Egypte's Nijl banken genaamd yanson thuis — de zoethout-zoete aroma verspreidt zacht.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3664,7 +3664,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-marigold": {
     "name": "Goudsbloem",
-    "oneLine": "Marigold, de gouden bloem van Mexico's Day of the Dead Trek de bloemblaadjes voor een honing-zoete, warme bloembeker.",
+    "oneLine": "Marigold, de gouden bloem van Mexico's Day of the Dead Trek de bloemblaadjes voor een honing-zoete — warme bloembeker.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g (2–3 bloemen) tot 200 ml",
     "rounds": "2 treksels",
@@ -3679,7 +3679,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-sage": {
     "name": "Salie",
-    "oneLine": "Salie Türkiye drinkt het als adaçayı zilverachtige bladeren die in aardse diepte trekken met een mint-achtige frisheid.",
+    "oneLine": "Salie, in Türkiye gedronken als adaçayı — zilverachtige bladeren die trekken in aardse diepte met een muntachtige frisheid.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3694,7 +3694,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lemonverbena": {
     "name": "Citroenverbena",
-    "oneLine": "Lemon verbena uit Zuid-Amerika zelfs gedroogd, de bladeren houden een citroen-druppel intensiteit; een geliefde avondbeker.",
+    "oneLine": "Lemon verbena uit Zuid-Amerika zelfs gedroogd, de bladeren houden een citroen-druppel intensiteit — een geliefde avondbeker.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 treksels",
@@ -3709,7 +3709,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-saffron": {
     "name": "Saffraan",
-    "oneLine": "Saffraan, de stigma's van de paarse krokodillen geven een paar draden gouden treksel en honing aroma; de prieste kruid per gewicht.",
+    "oneLine": "Saffraan, de stigma's van de paarse krokodillen geven een paar draden gouden treksel en honing aroma — de prieste kruid per gewicht.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "0.1 g (10–15 draden) tot 200 ml",
     "rounds": "1 treksel",
@@ -3724,7 +3724,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-fenugreek": {
     "name": "Fenugriek",
-    "oneLine": "Fenegriekzaden De methi van India geroosterd, ze ruiken naar ahornsiroop; een zaadthee met bitterheid eerst en een nootachtige nasmaak.",
+    "oneLine": "Fenegriekzaden De methi van India geroosterd, ze ruiken naar ahornsiroop — een zaadthee met bitterheid eerst en een nootachtige nasmaak.",
     "oxidation": "geen · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 treksels",
@@ -3769,7 +3769,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tamaryokucha": {
     "name": "Tamaryokucha (Ureshino)",
-    "oneLine": "De gestoomde groene thee van Ureshino in Saga, gerold in afgeronde komma krullen in plaats van rechte naalden, de bladeren langzaam openen, zodat de zoetheid duurt door verschillende treksels.",
+    "oneLine": "De gestoomde groene thee van Ureshino in Saga, gerold in afgeronde komma krullen in plaats van rechte naalden — de bladeren langzaam openen, zodat de zoetheid duurt door verschillende treksels.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -3784,7 +3784,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-maoxie": {
     "name": "Maoxie-oolong (Anxi)",
-    "oneLine": "Een van Anxi's vier beroemde thee: een cultivar met donzige scheuten en bladranden gekarteld in krab-klauw bochten, vandaar 'haarige krab'. Een jasmijnachtige bloem en een heldere zoetheid.",
+    "oneLine": "Een van Anxi's vier beroemde thee — een cultivar met donzige scheuten en bladranden gekarteld in krab-klauw bochten, vandaar 'haarige krab'. Een jasmijnachtige bloem en een heldere zoetheid.",
     "oxidation": "ongeveer 20%",
     "ratioNote": "4 g op 150 ml",
     "rounds": "6–7 treksels",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Een rijpe pu-erh-tuo uit Xiaguan, gemaakt voor export naar Frankrijk, bekend om ronde zoetheid en gekaramelliseerd fermentatiearoma.",
+    "oneLine": "Een rijpe pu-erh-tuo uit Xiaguan, gemaakt voor export naar Frankrijk — bekend om ronde zoetheid en gekaramelliseerd fermentatiearoma.",
     "oxidation": "nagefermenteerd",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Een grootbladige pu-erh uit Menghai, Xishuangbanna, Yunnan, bekend om kracht en duidelijke terugkerende zoetheid.",
+    "oneLine": "Een grootbladige pu-erh uit Menghai, Xishuangbanna — Yunnan, bekend om kracht en duidelijke terugkerende zoetheid.",
     "oxidation": "nagefermenteerd",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanese baozhong van de cultivar Qingxin Oolong, licht geoxideerd en in repen gerold, met heldere floralen van orchidee en gardenia.",
+    "oneLine": "Taiwanese baozhong van de cultivar Qingxin Oolong — licht geoxideerd en in repen gerold, met heldere floralen van orchidee en gardenia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "De naam voor de fijnste kwaliteit Witte Pioenroos: een grote, volle knop van het vroege voorjaar met één klein blad dat net begint te openen.",
+    "oneLine": "De naam voor de fijnste kwaliteit Witte Pioenroos — een grote, volle knop van het vroege voorjaar met één klein blad dat net begint te openen.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4–5 g op 150 ml",
     "rounds": "5–6 treksels",
@@ -3879,7 +3879,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Een witte thee met heldere orchideeachtige geur, gemaakt door de knoppen en jonge bladeren van de grootbladige cultivar Shuixian, beter bekend als oolongcultivar, te verwelken en te drogen.",
+    "oneLine": "Een witte thee met heldere orchideeachtige geur — gemaakt door de knoppen en jonge bladeren van de grootbladige cultivar Shuixian, beter bekend als oolongcultivar, te verwelken en te drogen.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "5–6 treksels",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Een witte thee van de cultivar Jiulong Dabai uit het district Songxi in Fujian, bekend om grote volle knoppen, dicht zilveren dons, helder bloemaroma en zoetheid.",
+    "oneLine": "Een witte thee van de cultivar Jiulong Dabai uit het district Songxi in Fujian — bekend om grote volle knoppen, dicht zilveren dons, helder bloemaroma en zoetheid.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4–5 g op 150 ml",
     "rounds": "4–6 treksels",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Gele thee uit Dawu",
-    "oneLine": "Een nieuwe gele thee uit het district Dawu in Hubei, gemaakt van zomer- en herfstbladeren; drievoudig vergelen geeft honingaroma en zachte zoetheid.",
+    "oneLine": "Een nieuwe gele thee uit het district Dawu in Hubei, gemaakt van zomer- en herfstbladeren — drievoudig vergelen geeft honingaroma en zachte zoetheid.",
     "oxidation": "ca. 20%",
     "ratioNote": "3–4 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Gouden knoppen van de cultivar Huangjinya, geplukt vóór Qingming, met heldere zoetheid en umami en heel weinig bitterheid.",
+    "oneLine": "Gouden knoppen van de cultivar Huangjinya — geplukt vóór Qingming, met heldere zoetheid en umami en heel weinig bitterheid.",
     "oxidation": "ca. 10%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 treksels",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Gele thee uit Zhaoqing",
-    "oneLine": "Een gele thee uit de warme, vochtige uitlopers van Zhaoqing in Guangdong, door menhuang vergeeld tot een gouden treksel met zachte zoetheid en de warmte van gekookt graan.",
+    "oneLine": "Een gele thee uit de warme, vochtige uitlopers van Zhaoqing in Guangdong — door menhuang vergeeld tot een gouden treksel met zachte zoetheid en de warmte van gekookt graan.",
     "oxidation": "15%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 treksels",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-sylhet": {
     "name": "Sylhet-thee CTC",
-    "oneLine": "Zwarte thee uit Sylhet in het Surma-dal, met moutaroma, een dikke body en stevige astringentie, geschikt voor melkachtige, zoete doodh cha.",
+    "oneLine": "Zwarte thee uit Sylhet in het Surma-dal, met moutaroma — een dikke body en stevige astringentie, geschikt voor melkachtige, zoete doodh cha.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-lahijan": {
     "name": "Lahijan-thee",
-    "oneLine": "Iraanse zwarte thee uit Lahijan aan de Kaspische kust, met zachte mout, lichte astringentie en een rustige zoetheid in de afdronk.",
+    "oneLine": "Iraanse zwarte thee uit Lahijan aan de Kaspische kust — met zachte mout, lichte astringentie en een rustige zoetheid in de afdronk.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-gaba": {
     "name": "GABA-oolong",
-    "oneLine": "Een Taiwanese oolong waarvan het GABA-gehalte door anaerobe behandeling is verhoogd, gekenmerkt door zoetheid van rijp fruit en een zachte, ronde slok.",
+    "oneLine": "Een Taiwanese oolong waarvan het GABA-gehalte door anaerobe behandeling is verhoogd — gekenmerkt door zoetheid van rijp fruit en een zachte, ronde slok.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 zettingen",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Een moderne gekweekte Wuyi-bergthee met roosachtige bloemen, ontstaan door cultivar, schudden en roosteren in plaats van door geuren.",
+    "oneLine": "Een moderne gekweekte Wuyi-bergthee met roosachtige bloemen — ontstaan door cultivar, schudden en roosteren in plaats van door geuren.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Een sterk aromatische cultivar gekweekt uit Tie Guan Yin en Huang Dan, gemaakt volgens Wuyi-bergtheemethoden, met pioenachtige bloemen en ronde zoetheid.",
+    "oneLine": "Een sterk aromatische cultivar gekweekt uit Tie Guan Yin en Huang Dan — gemaakt volgens Wuyi-bergtheemethoden, met pioenachtige bloemen en ronde zoetheid.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Een Wuyi-bergthee bekend als een lijn uit de Da Hong Pao-moederstruikgroep, gericht op een dikke body, diepe bergrijm en een lange geroosterde afdronk.",
+    "oneLine": "Een Wuyi-bergthee bekend als een lijn uit de Da Hong Pao-moederstruikgroep — gericht op een dikke body, diepe bergrijm en een lange geroosterde afdronk.",
     "oxidation": "55%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Een Wuyi-bergthee die wordt besproken als één lijn uit de Da Hong Pao-moederstruikgroep, gericht op balans van bloemen, bergmineralen en dikke zoetheid.",
+    "oneLine": "Een Wuyi-bergthee die wordt besproken als één lijn uit de Da Hong Pao-moederstruikgroep — gericht op balans van bloemen, bergmineralen en dikke zoetheid.",
     "oxidation": "55%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Een traditionele Wuyi-bergthee van een benoemde struik, met kleine puntige bladeren en zeer late uitloop, een geroosterde oolong anders dan Koreaanse jakseol-groene thee.",
+    "oneLine": "Een traditionele Wuyi-bergthee van een benoemde struik — met kleine puntige bladeren en zeer late uitloop, een geroosterde oolong anders dan Koreaanse jakseol-groene thee.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Een Wuyi-bergthee van cultivar 305, geselecteerd uit nakomelingen van Huang Jin Gui, met zoete bloemig-fruitige geur over een zachte bergtoon.",
+    "oneLine": "Een Wuyi-bergthee van cultivar 305, geselecteerd uit nakomelingen van Huang Jin Gui — met zoete bloemig-fruitige geur over een zachte bergtoon.",
     "oxidation": "50%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Een Phoenix dan cong-geurtype gekenmerkt door heldere gemberbloemengeur met een lichte warme rand.",
+    "oneLine": "Een Phoenix dan cong-geurtype — gekenmerkt door heldere gemberbloemengeur met een lichte warme rand.",
     "oxidation": "45%",
     "ratioNote": "6 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Xue Pian Dan Cong",
-    "oneLine": "De seizoensnaam voor Phoenix dan cong gemaakt van winterblad na het Begin van de Winter, gekenmerkt door hoge geur en een lichte smaak.",
+    "oneLine": "De seizoensnaam voor Phoenix dan cong gemaakt van winterblad na het Begin van de Winter — gekenmerkt door hoge geur en een lichte smaak.",
     "oxidation": "40%",
     "ratioNote": "6 g op 110 ml in een gaiwan",
     "rounds": "6–8 zettingen",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Georgische amberthee",
-    "oneLine": "Een moderne gedeeltelijk geoxideerde thee van West-Georgisch blad, gekenmerkt door amberkleurige thee en honingachtige zoetheid.",
+    "oneLine": "Een moderne gedeeltelijk geoxideerde thee van West-Georgisch blad — gekenmerkt door amberkleurige thee en honingachtige zoetheid.",
     "oxidation": "55%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 zettingen",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Een laaggelegen oolong uit het dorp Gangkou aan de zuidpunt van Taiwan, gekenmerkt door terugkerende zoetheid na bitterheid en een geroosterde toets.",
+    "oneLine": "Een laaggelegen oolong uit het dorp Gangkou aan de zuidpunt van Taiwan — gekenmerkt door terugkerende zoetheid na bitterheid en een geroosterde toets.",
     "oxidation": "50%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 zettingen",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-guranse": {
     "name": "Guranse Nepal-oolong",
-    "oneLine": "Een gedeeltelijk geoxideerde bladthee van het landgoed Guranse in Dhankuta, Nepal, met bloemen, muskaatachtig fruit en honingachtige zoetheid in een heldere lijn.",
+    "oneLine": "Een gedeeltelijk geoxideerde bladthee van het landgoed Guranse in Dhankuta — Nepal, met bloemen, muskaatachtig fruit en honingachtige zoetheid in een heldere lijn.",
     "oxidation": "40%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 zettingen",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Een cultivar-oolong uit Pinghe in Fujian, genoemd naar zijn witgroene knoppen en orchideegeur, helder en zoet.",
+    "oneLine": "Een cultivar-oolong uit Pinghe in Fujian — genoemd naar zijn witgroene knoppen en orchideegeur, helder en zoet.",
     "oxidation": "35%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 zettingen",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-jianou": {
     "name": "Jian'ou-oolong",
-    "oneLine": "Een regionale oolong uit Jian'ou in Noord-Fujian, met geroosterde graantoets, bloemige en fruitige tonen en een dikke body.",
+    "oneLine": "Een regionale oolong uit Jian'ou in Noord-Fujian — met geroosterde graantoets, bloemige en fruitige tonen en een dikke body.",
     "oxidation": "55%",
     "ratioNote": "7 g op 110 ml in een gaiwan",
     "rounds": "8–10 zettingen",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-gaba": {
     "name": "GABA-groene thee",
-    "oneLine": "Groene thee waarvan de GABA door anaerobe stikstofbehandeling is verhoogd, met grasachtig aroma, zachte zuurgraad en afgeronde zoetheid.",
+    "oneLine": "Groene thee waarvan de GABA door anaerobe stikstofbehandeling is verhoogd — met grasachtig aroma, zachte zuurgraad en afgeronde zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Japans alledaagse groene thee van grote laat geplukte bladeren, licht en geroosterd naast een maaltijd.",
+    "oneLine": "Japans alledaagse groene thee van grote laat geplukte bladeren — licht en geroosterd naast een maaltijd.",
     "oxidation": "0%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Japanse groene thee gemaakt van stengels, niet van bladeren, met weinig astringentie en een zachte romige zoetheid.",
+    "oneLine": "Japanse groene thee gemaakt van stengels — niet van bladeren, met weinig astringentie en een zachte romige zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "De algemene naam voor groene thee van Yunnan-materiaal met groot blad, met een dikke body en diep grasachtig-bloemig aroma.",
+    "oneLine": "De algemene naam voor groene thee van Yunnan-materiaal met groot blad — met een dikke body en diep grasachtig-bloemig aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Taiwanese Zi Juan-groene thee",
-    "oneLine": "Groene thee geteeld in Taiwan van de in Yunnan gekweekte Zi Juan-cultivar, met paars blad, bloemig aroma en een vleugje fruit.",
+    "oneLine": "Groene thee geteeld in Taiwan van de in Yunnan gekweekte Zi Juan-cultivar — met paars blad, bloemig aroma en een vleugje fruit.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Een regionale thee van Ishikawa gemaakt door stengels te roosteren in plaats van blad, met geroosterd aroma en zachte zoetheid.",
+    "oneLine": "Een regionale thee van Ishikawa gemaakt door stengels te roosteren in plaats van blad — met geroosterd aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Groene thee die de Chan-traditie van de Jingshan-tempel bij Hangzhou draagt, met helder grasachtig aroma en zachte zoetheid.",
+    "oneLine": "Groene thee die de Chan-traditie van de Jingshan-tempel bij Hangzhou draagt — met helder grasachtig aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Groene thee van jonge knoppen van Tianzun Rock in Tonglu, Zhejiang, met een zuiver hoog aroma en zachte zoetheid.",
+    "oneLine": "Groene thee van jonge knoppen van Tianzun Rock in Tonglu — Zhejiang, met een zuiver hoog aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 zettingen",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-kolkhida": {
     "name": "Kolkhida Georgische groene thee",
-    "oneLine": "Georgische groene thee van de Kolkheti-vlakte aan de Zwarte Zee, met zacht gras en citrusachtige helderheid.",
+    "oneLine": "Georgische groene thee van de Kolkheti-vlakte aan de Zwarte Zee — met zacht gras en citrusachtige helderheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zettingen",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-trasen": {
     "name": "West Lake-lotusthee",
-    "oneLine": "Een Vietnamese gearomatiseerde thee: groene thee geparfumeerd met de meeldraden van de Bach Diep-lotus uit het West Lake in Hanoi, zacht geurend.",
+    "oneLine": "Een Vietnamese gearomatiseerde thee — groene thee geparfumeerd met de meeldraden van de Bach Diep-lotus uit het West Lake in Hanoi, zacht geurend.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-ankang": {
     "name": "Ankang seleenrijke groene thee",
-    "oneLine": "Groene thee uit de seleenrijke bodems van Ankang in Shaanxi, met een helder aroma en zachte zoetheid.",
+    "oneLine": "Groene thee uit de seleenrijke bodems van Ankang in Shaanxi — met een helder aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Groene thee van de Huangjin-cultivar uit Baojing, Hunan, met opvallende umami en zoetheid in vroege voorjaarsknoppen.",
+    "oneLine": "Groene thee van de Huangjin-cultivar uit Baojing — Hunan, met opvallende umami en zoetheid in vroege voorjaarsknoppen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-fenggang": {
     "name": "Fenggang zink-seleenthee",
-    "oneLine": "Groene thee uit Fenggang, Guizhou, vernoemd naar de zink-seleenbodem, met een heldere en zachte hooglandsmaak.",
+    "oneLine": "Groene thee uit Fenggang, Guizhou — vernoemd naar de zink-seleenbodem, met een heldere en zachte hooglandsmaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Maojian groene thee uit Guzhang in de Wuling-bergen van Hunan, met donzige knoppen, helder aroma en umami.",
+    "oneLine": "Maojian groene thee uit Guzhang in de Wuling-bergen van Hunan — met donzige knoppen, helder aroma en umami.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Groene thee van Yunwu Shan, Guiding, Guizhou, een als tribuut vermelde herkomst met helder aroma en zachte zoetheid.",
+    "oneLine": "Groene thee van Yunwu Shan, Guiding, Guizhou — een als tribuut vermelde herkomst met helder aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-hainan": {
     "name": "Hainan groene thee",
-    "oneLine": "Groene thee uit de omgeving van Wuzhishan op tropisch Hainan, met uitgesproken grootbladig gras en een stevige smaak.",
+    "oneLine": "Groene thee uit de omgeving van Wuzhishan op tropisch Hainan — met uitgesproken grootbladig gras en een stevige smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Een platte knopgroene thee van Mount Mengding, Sichuan, met zilverkleurig dons, helder aroma en zachte zoetheid.",
+    "oneLine": "Een platte knopgroene thee van Mount Mengding — Sichuan, met zilverkleurig dons, helder aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 zetsels",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Gedroogde slapende winterknoppen van Yunnan-theebomen, met dennen-, hars- en honingnoten en zeer weinig wrangheid.",
+    "oneLine": "Gedroogde slapende winterknoppen van Yunnan-theebomen — met dennen-, hars- en honingnoten en zeer weinig wrangheid.",
     "oxidation": "5%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "4–6 zetsels",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-zijuan": {
     "name": "Zi Juan witte thee",
-    "oneLine": "Een witte thee van Zi Juan, een in Yunnan gekweekte cultivar met paarse knoppen en bladeren, die bloemen en druifachtig fruit toont.",
+    "oneLine": "Een witte thee van Zi Juan — een in Yunnan gekweekte cultivar met paarse knoppen en bladeren, die bloemen en druifachtig fruit toont.",
     "oxidation": "8%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–5 zetsels",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Ceylon Silver Tips",
-    "oneLine": "Een Sri Lankaanse witte thee van alleen knoppen, met heldere honing- en bloemige noten en bijna geen wrangheid.",
+    "oneLine": "Een Sri Lankaanse witte thee van alleen knoppen — met heldere honing- en bloemige noten en bijna geen wrangheid.",
     "oxidation": "5%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 zetsels",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-malawi-antlers": {
     "name": "Malawi Satemwa Antlers White",
-    "oneLine": "Een witte thee van jonge stengels en knoppen van Satemwa Estate in Malawi, met honing, vanilleachtige zoetheid en houtig aroma.",
+    "oneLine": "Een witte thee van jonge stengels en knoppen van Satemwa Estate in Malawi — met honing, vanilleachtige zoetheid en houtig aroma.",
     "oxidation": "8%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–5 zetsels",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-suoi-giang": {
     "name": "Suoi Giang Wild Silver Tips",
-    "oneLine": "Een witte thee van de knoppen van oude Shan Tuyet-bomen in het hoogland van Suoi Giang in Vietnam, met wildebloemenaroma en langzaam opbouwende zoetheid.",
+    "oneLine": "Een witte thee van de knoppen van oude Shan Tuyet-bomen in het hoogland van Suoi Giang in Vietnam — met wildebloemenaroma en langzaam opbouwende zoetheid.",
     "oxidation": "5%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–5 zetsels",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-chenpi": {
     "name": "Chen Pi witte thee",
-    "oneLine": "Een melange van gerijpte mandarijnenschil en witte thee, samen gezet zodat heldere schilgeur de zoetheid van witte thee overlapt. De foto toont een kleine geperste mini-cakestijl; hij wordt ook los gemaakt zonder persing, maar hier is bewust een foto van een geperste cake gebruikt.",
+    "oneLine": "Een melange van gerijpte mandarijnenschil en witte thee, samen gezet zodat heldere schilgeur de zoetheid van witte thee overlapt. De foto toont een kleine geperste mini-cakestijl — hij wordt ook los gemaakt zonder persing, maar hier is bewust een foto van een geperste cake gebruikt.",
     "oxidation": "10%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "3–5 zetsels",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Een Fujian witte thee van in de winter geplukte bladeren, verwelkt en gedroogd, die ronde, diepe zoetheid geeft uit grof blad.",
+    "oneLine": "Een Fujian witte thee van in de winter geplukte bladeren — verwelkt en gedroogd, die ronde, diepe zoetheid geeft uit grof blad.",
     "oxidation": "10%",
     "ratioNote": "4 g op 200 ml",
     "rounds": "3–5 zetsels",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-hadong": {
     "name": "Hadong Hwangcha",
-    "oneLine": "Een Koreaanse geoxideerde gele thee uit Hadong onder Jirisan, met geroosterd graan, ronde zoetheid en lage wrangheid.",
+    "oneLine": "Een Koreaanse geoxideerde gele thee uit Hadong onder Jirisan — met geroosterd graan, ronde zoetheid en lage wrangheid.",
     "oxidation": "15%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 zetsels",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Een gele thee van knoppen uit de omgeving van Mount Mogan, Zhejiang, vergeeld tot een gouden likeur met kastanje-en-maïszoetheid en stille bloemen.",
+    "oneLine": "Een gele thee van knoppen uit de omgeving van Mount Mogan — Zhejiang, vergeeld tot een gouden likeur met kastanje-en-maïszoetheid en stille bloemen.",
     "oxidation": "10%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 zetsels",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-zijuan": {
     "name": "Zi Juan zwarte thee",
-    "oneLine": "Zwarte thee van het paarse blad van Yunnans Zijuan-cultivar, met druivenschil, bloemen en een zacht zurige zoetheid.",
+    "oneLine": "Zwarte thee van het paarse blad van Yunnans Zijuan-cultivar — met druivenschil, bloemen en een zacht zurige zoetheid.",
     "oxidation": "90%",
     "ratioNote": "5 g op 100 ml",
     "rounds": "5–7 zetsels",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-nuomixiang": {
     "name": "Nuo Mi Xiang Pu'er",
-    "oneLine": "Yunnan rijpe pu'er met toegevoegde nuo mi xiang-bladgeur; kleefrijstaroma over de zachte zoetheid van de rijpe thee.",
+    "oneLine": "Yunnan rijpe pu'er met toegevoegde nuo mi xiang-bladgeur — kleefrijstaroma over de zachte zoetheid van de rijpe thee.",
     "oxidation": "Nagefermenteerd · rijp",
     "ratioNote": "7 g op 100 ml, één spoeling",
     "rounds": "6–8 zetsels",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Natuurlijk samengeklonterde klonten uit rijpe pu'er-hoopfermentatie, die langzaam opengaan met diepe, aanhoudende zoetheid.",
+    "oneLine": "Natuurlijk samengeklonterde klonten uit rijpe pu'er-hoopfermentatie — die langzaam opengaan met diepe, aanhoudende zoetheid.",
     "oxidation": "Nagefermenteerd · rijp",
     "ratioNote": "7 g op 100 ml, één spoeling",
     "rounds": "8–10 zetsels",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Grote volwassen bladeren uit pu'er-sortering, met lage bitterheid en volle, aanhoudende zoetheid.",
+    "oneLine": "Grote volwassen bladeren uit pu'er-sortering — met lage bitterheid en volle, aanhoudende zoetheid.",
     "oxidation": "Nagefermenteerd · rauw",
     "ratioNote": "7 g op 100 ml, één spoeling",
     "rounds": "8–10 zetsels",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Gerijpte pu'er uit Yunnan, gevuld in een kleine groene Xinhui-mandarijn en gedroogd; heldere schilgeur boven de zoetheid van gerijpte thee.",
+    "oneLine": "Gerijpte pu'er uit Yunnan, gevuld in een kleine groene Xinhui-mandarijn en gedroogd — heldere schilgeur boven de zoetheid van gerijpte thee.",
     "oxidation": "Nagefermenteerd · gerijpt",
     "ratioNote": "Eén stuk (ongeveer 7 g) op 200 ml, één spoeling",
     "rounds": "6–8 infusies",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Een nagefermenteerde thee uit Otoyo, Kochi, gemaakt door schimmel- en daarna melkzuurfermentatie, zacht zuur en mild.",
+    "oneLine": "Een nagefermenteerde thee uit Otoyo, Kochi — gemaakt door schimmel- en daarna melkzuurfermentatie, zacht zuur en mild.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Een donkere thee uit Anhui, gerijpt in bamboemanden, diep en zacht, waarvan de handelsnaam zorgvuldige controle van de herkomst vraagt.",
+    "oneLine": "Een donkere thee uit Anhui, gerijpt in bamboemanden — diep en zacht, waarvan de handelsnaam zorgvuldige controle van de herkomst vraagt.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 150 ml",
     "rounds": "6 of meer infusies",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Een donkere thee uit het Luxi-gebied van Qimen, gerijpt in met bamboegras beklede manden, met betelnootachtig aroma en zachte zoetheid.",
+    "oneLine": "Een donkere thee uit het Luxi-gebied van Qimen — gerijpt in met bamboegras beklede manden, met betelnootachtig aroma en zachte zoetheid.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 150 ml",
     "rounds": "6 of meer infusies",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "De melkzuurgefermenteerde thee van het De'ang-volk in Yunnan, gefermenteerd begraven in bamboebuizen, zowel gebrouwen om te drinken als gegeten als gerecht.",
+    "oneLine": "De melkzuurgefermenteerde thee van het De'ang-volk in Yunnan — gefermenteerd begraven in bamboebuizen, zowel gebrouwen om te drinken als gegeten als gerecht.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Donkere Anhua-thee uit Hunan, geperst tot een steen, met dennenrook, dadelachtige zoetheid en een zware body.",
+    "oneLine": "Donkere Anhua-thee uit Hunan, geperst tot een steen — met dennenrook, dadelachtige zoetheid en een zware body.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 150 ml",
     "rounds": "6 of meer infusies",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Dunne-plak donkere thee uit Qujiang in Hunan, genoemd in Tang- en Vijf Dynastieën-verslagen, met lichte dennenrook en zachte zoetheid.",
+    "oneLine": "Dunne-plak donkere thee uit Qujiang in Hunan — genoemd in Tang- en Vijf Dynastieën-verslagen, met lichte dennenrook en zachte zoetheid.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 150 ml",
     "rounds": "6 of meer infusies",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-buckwheat": {
     "name": "Boekweitthee",
-    "oneLine": "Een aftreksel van geroosterde boekweitzaden, gekenmerkt door hartig graanaroma en zoetheid achter lichte bitterheid.",
+    "oneLine": "Een aftreksel van geroosterde boekweitzaden — gekenmerkt door hartig graanaroma en zoetheid achter lichte bitterheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "5 g op 300 ml",
     "rounds": "3–4 infusies",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Een vervangingsthee uit Zuidwest-China van Litsea-bladeren, gekenmerkt door koel aroma en lange zoetheid.",
+    "oneLine": "Een vervangingsthee uit Zuidwest-China van Litsea-bladeren — gekenmerkt door koel aroma en lange zoetheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g op 300 ml",
     "rounds": "3–4 infusies",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-baisha": {
     "name": "Baisha Groene Thee",
-    "oneLine": "Een groene thee geteeld onder de tropische zon van Hainan, met een krachtige smaak en een heldere terugkerende zoetheid.",
+    "oneLine": "Een groene thee geteeld onder de tropische zon van Hainan — met een krachtige smaak en een heldere terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Een beroemde thee uit Sichuan, gemaakt van kleine, platte jonge knoppen in de vorm van een mussentong.",
+    "oneLine": "Een beroemde thee uit Sichuan, gemaakt van kleine — platte jonge knoppen in de vorm van een mussentong.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Een groene thee uit Chongqing van Banan, gemaakt als naaldvormige scheuten met zilveren dons.",
+    "oneLine": "Een groene thee uit Chongqing van Banan — gemaakt als naaldvormige scheuten met zilveren dons.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-baohong": {
     "name": "Baohong Thee",
-    "oneLine": "Een groene thee met klein tot middelgroot blad van de Baohong-berg, Yiliang, Yunnan, met een Ming-Qing-tribuutverslag.",
+    "oneLine": "Een groene thee met klein tot middelgroot blad van de Baohong-berg — Yiliang, Yunnan, met een Ming-Qing-tribuutverslag.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Een groene thee uit Zhejiang van Changshan met opvallende zilveren dons en een heldere, frisse smaak.",
+    "oneLine": "Een groene thee uit Zhejiang van Changshan met opvallende zilveren dons en een heldere — frisse smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Een grootbladige hongqing groene thee van de Cangshan-uitlopers in Dali, met sneeuwachtige dons en rijk aroma.",
+    "oneLine": "Een grootbladige hongqing groene thee van de Cangshan-uitlopers in Dali — met sneeuwachtige dons en rijk aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Een groene thee in Maojian-stijl uit Caihua in Wufeng, Hubei, met helder aroma en terugkerende zoetheid.",
+    "oneLine": "Een groene thee in Maojian-stijl uit Caihua in Wufeng — Hubei, met helder aroma en terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-duobei": {
     "name": "Duobei Thee",
-    "oneLine": "Een hoogland groene thee uit Guizhou: diep grassig aroma, heldere astringentie, daarna terugkerende zoetheid.",
+    "oneLine": "Een hoogland groene thee uit Guizhou — diep grassig aroma, heldere astringentie, daarna terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-dali-gantong": {
     "name": "Dali Gantong Thee",
-    "oneLine": "Een groene thee van rond de Gantong-tempel in Dali, Yunnan, met bloemennoten en een lange nasmaak.",
+    "oneLine": "Een groene thee van rond de Gantong-tempel in Dali — Yunnan, met bloemennoten en een lange nasmaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Een groene thee uit Hanzhong, Shaanxi, met wenkbrauwgebogen blad en kastanjearoma.",
+    "oneLine": "Een groene thee uit Hanzhong, Shaanxi — met wenkbrauwgebogen blad en kastanjearoma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "De hoogste kwaliteit van Anhui's Dafang-familie, platgedrukt en in de pan gebakken.",
+    "oneLine": "De hoogste kwaliteit van Anhui's Dafang-familie — platgedrukt en in de pan gebakken.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Een noordelijke groene thee uit Shandong: dik blad, geroosterd aroma en uithoudingsvermogen.",
+    "oneLine": "Een noordelijke groene thee uit Shandong — dik blad, geroosterd aroma en uithoudingsvermogen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Een groene thee uit de Yaoli-bergen van Fuliang, Jiangxi, met helder bloemig aroma, zachte zoetheid en een schone afdronk.",
+    "oneLine": "Een groene thee uit de Yaoli-bergen van Fuliang — Jiangxi, met helder bloemig aroma, zachte zoetheid en een schone afdronk.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Een groene thee van donzige jonge knoppen op de Yunwu-berg, Guiding, Guizhou, met heldere zoetheid en een gladde textuur.",
+    "oneLine": "Een groene thee van donzige jonge knoppen op de Yunwu-berg — Guiding, Guizhou, met heldere zoetheid en een gladde textuur.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Een groene thee van de Guzhu-berg, Changxing, Zhejiang, met paarsachtige jonge scheuten, helder orchideeachtig aroma en een lange zoete nasmaak.",
+    "oneLine": "Een groene thee van de Guzhu-berg, Changxing, Zhejiang — met paarsachtige jonge scheuten, helder orchideeachtig aroma en een lange zoete nasmaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Gaoqiao Zilvertop",
-    "oneLine": "Een groene thee uit Hunan van Gaoqiao, met naaldachtige scheuten in staande zilveren dons, helder hoog aroma en zachte zoetheid.",
+    "oneLine": "Een groene thee uit Hunan van Gaoqiao — met naaldachtige scheuten in staande zilveren dons, helder hoog aroma en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Een platte groene thee uit het Gelao-bergdistrict van Daozhen, Guizhou, met jadekleurig blad, berggrassigheid en zachte zoetheid.",
+    "oneLine": "Een platte groene thee uit het Gelao-bergdistrict van Daozhen — Guizhou, met jadekleurig blad, berggrassigheid en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Een hooggebergte groene thee van de hellingen van de Huanggang-berg in Jiangxi, met jadethee en een helder, blijvend groen aroma.",
+    "oneLine": "Een hooggebergte groene thee van de hellingen van de Huanggang-berg in Jiangxi — met jadethee en een helder, blijvend groen aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Een groene thee uit de Dabie-uitlopers van Hong'an, Hubei, met slank naaldachtig blad, helder groen aroma en volle zoetheid.",
+    "oneLine": "Een groene thee uit de Dabie-uitlopers van Hong'an — Hubei, met slank naaldachtig blad, helder groen aroma en volle zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jietan-green": {
     "name": "Jietan Groene Thee",
-    "oneLine": "Een historische beroemde thee van de berg Jietan in Yuanling, Hunan, met kastanjeachtige nootachtigheid en een lange, terugkerende zoetheid.",
+    "oneLine": "Een historische beroemde thee van de berg Jietan in Yuanling — Hunan, met kastanjeachtige nootachtigheid en een lange, terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Jiangshan Groene Pioen",
-    "oneLine": "Een groene thee uit het Xianxia-gebergte in Jiangshan, Zhejiang, waarvan de scheuten in water opengaan als pioenen, met een helder aroma.",
+    "oneLine": "Een groene thee uit het Xianxia-gebergte in Jiangshan — Zhejiang, waarvan de scheuten in water opengaan als pioenen, met een helder aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jiukeng": {
     "name": "Jiukeng Thee",
-    "oneLine": "Een historische beroemde thee uit Jiukeng in Chun'an, Zhejiang, met keurig groen aroma, zachte zoetheid, en zijn status als thuis van de Jiukeng-cultivar.",
+    "oneLine": "Een historische beroemde thee uit Jiukeng in Chun'an, Zhejiang — met keurig groen aroma, zachte zoetheid, en zijn status als thuis van de Jiukeng-cultivar.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Jiuhua Boeddhistische Thee",
-    "oneLine": "Een groene thee van de berg Jiuhua, Anhui, gemaakt in plat-rechte en strengvormen, met bloemig, helder of kastanjearoma en zuivere zoetheid.",
+    "oneLine": "Een groene thee van de berg Jiuhua, Anhui — gemaakt in plat-rechte en strengvormen, met bloemig, helder of kastanjearoma en zuivere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Jingting Groene Sneeuw",
-    "oneLine": "Een gebakken groene thee van de berg Jingting, Xuancheng, Anhui, genoemd naar donzige knoppen die als sneeuw in het kopje drijven.",
+    "oneLine": "Een gebakken groene thee van de berg Jingting, Xuancheng — Anhui, genoemd naar donzige knoppen die als sneeuw in het kopje drijven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jingan-baicha": {
     "name": "Jing'an Witblad Groene Thee",
-    "oneLine": "Een witbladige groene thee uit Jing'an, Jiangxi: 'witte thee' genoemd vanwege zijn bleke lentebladeren, maar gemaakt als groene thee.",
+    "oneLine": "Een witbladige groene thee uit Jing'an, Jiangxi — 'witte thee' genoemd vanwege zijn bleke lentebladeren, maar gemaakt als groene thee.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Jingxian Orchideegeur Thee",
-    "oneLine": "Een groene thee uit het district Jing, Anhui, genoemd naar de eigen orchideegeur van het blad en gevormd als borduurschaarbladen.",
+    "oneLine": "Een groene thee uit het district Jing, Anhui — genoemd naar de eigen orchideegeur van het blad en gevormd als borduurschaarbladen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Een platte groene thee die in de jaren 1980 in Zhenjiang, Jiangsu, werd gecreëerd, met platte rechte knoppen en helder, hoog aroma.",
+    "oneLine": "Een platte groene thee die in de jaren 1980 in Zhenjiang — Jiangsu, werd gecreëerd, met platte rechte knoppen en helder, hoog aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jintan-queshe": {
     "name": "Jintan Mussentong",
-    "oneLine": "Een platte in de pan gebakken groene thee uit Jintan, Jiangsu, waarvan de kleine platte knoppen een helder groen aroma en zachte zoetheid geven.",
+    "oneLine": "Een platte in de pan gebakken groene thee uit Jintan, Jiangsu — waarvan de kleine platte knoppen een helder groen aroma en zachte zoetheid geven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Een in de pan gebakken groene thee uit Jinggangshan, Jiangxi, met haakgebogen strengen, zichtbaar dons, helder aroma en een zoete, zachte smaak.",
+    "oneLine": "Een in de pan gebakken groene thee uit Jinggangshan, Jiangxi — met haakgebogen strengen, zichtbaar dons, helder aroma en een zoete, zachte smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Een naaldvormige groene thee uit Kaihua, Zhejiang, met rechtopstaande knoppen, driegroene kleur en helder, hoog bloemig aroma.",
+    "oneLine": "Een naaldvormige groene thee uit Kaihua, Zhejiang — met rechtopstaande knoppen, driegroene kleur en helder, hoog bloemig aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-kanghe": {
     "name": "Kanghe Thee",
-    "oneLine": "Een groene thee uit Kanghe, Heyuan, Guangdong, met helder aroma gelaagd door het bakken, en een zuivere, zachte smaak met terugkerende zoetheid.",
+    "oneLine": "Een groene thee uit Kanghe, Heyuan, Guangdong — met helder aroma gelaagd door het bakken, en een zuivere, zachte smaak met terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Een groene thee in Maofeng-stijl uit Lanxi, Zhejiang, met orchideeachtige vorm, zoet orchideearoma en zoet-frisse smaak.",
+    "oneLine": "Een groene thee in Maofeng-stijl uit Lanxi, Zhejiang — met orchideeachtige vorm, zoet orchideearoma en zoet-frisse smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Leishan Zilveren Balthee",
-    "oneLine": "Een balvormige groene thee uit Leishan, Guizhou; de met dons bedekte bal gaat langzaam open met helder aroma en terugkerende zoetheid.",
+    "oneLine": "Een balvormige groene thee uit Leishan, Guizhou — de met dons bedekte bal gaat langzaam open met helder aroma en terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–4 infusies",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-liping-queshe": {
     "name": "Liping Mussentong",
-    "oneLine": "Een platte groene thee van enkele knoppen uit Liping, Guizhou, met heldere grasachtige frisheid, zwakke bloemen en lichte zoetheid.",
+    "oneLine": "Een platte groene thee van enkele knoppen uit Liping — Guizhou, met heldere grasachtige frisheid, zwakke bloemen en lichte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Een lentegroene thee uit Yizheng, Yangzhou, Jiangsu, waarvan de dunne gebogen wilgenscheutbladeren helder en kastanjearoma met zachte zoetheid geven.",
+    "oneLine": "Een lentegroene thee uit Yizheng, Yangzhou, Jiangsu — waarvan de dunne gebogen wilgenscheutbladeren helder en kastanjearoma met zachte zoetheid geven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-magu": {
     "name": "Magu Thee",
-    "oneLine": "Een groene thee rond de berg Magu, Nancheng, Jiangxi, met strakke donzige strengen, fris zuiver aroma en volle zachte smaak.",
+    "oneLine": "Een groene thee rond de berg Magu, Nancheng, Jiangxi — met strakke donzige strengen, fris zuiver aroma en volle zachte smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–4 infusies",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Een platte groene thee aan de voet van de berg Mao, Jurong, Jiangsu, waarvan de platte rechte bladeren helder en zwak bloemig aroma met zuivere zoetheid geven.",
+    "oneLine": "Een platte groene thee aan de voet van de berg Mao, Jurong, Jiangsu — waarvan de platte rechte bladeren helder en zwak bloemig aroma met zuivere zoetheid geven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Een platte groene thee van platte rechte knoppen uit Meitan, Guizhou, met kastanjearoma, rijke hartige diepte en zachte zoetheid.",
+    "oneLine": "Een platte groene thee van platte rechte knoppen uit Meitan — Guizhou, met kastanjearoma, rijke hartige diepte en zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Nanyue Wolken-Mist Thee",
-    "oneLine": "Een in de pan gebakken groene thee van de berg Heng, Hunan, met kastanjearoma gelaagd met orchidee, een heldere likeur en lange terugkerende zoetheid.",
+    "oneLine": "Een in de pan gebakken groene thee van de berg Heng, Hunan — met kastanjearoma gelaagd met orchidee, een heldere likeur en lange terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–4 infusies",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Ningqiang Mussentong",
-    "oneLine": "Een mussentong in de pan gebakken groene thee uit Ningqiang, Shaanxi, met hoog aroma en een zachte, zoete smaak.",
+    "oneLine": "Een mussentong in de pan gebakken groene thee uit Ningqiang — Shaanxi, met hoog aroma en een zachte, zoete smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Pingli Nuwa Thee",
-    "oneLine": "Een groene-theemerk uit Pingli, Shaanxi, in Yinfeng-, Yunwu- en Maojian-lijnen, met hoog, blijvend aroma.",
+    "oneLine": "Een groene-theemerk uit Pingli, Shaanxi — in Yinfeng-, Yunwu- en Maojian-lijnen, met hoog, blijvend aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Pingshui Rizhu Thee",
-    "oneLine": "Een historische beroemde thee uit Pingshui, Shaoxing, Zhejiang, knopgerold met kastanjearoma en lange zoetheid.",
+    "oneLine": "Een historische beroemde thee uit Pingshui — Shaoxing, Zhejiang, knopgerold met kastanjearoma en lange zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–4 infusies",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Pujiang Mussentong",
-    "oneLine": "Een mussentong in de pan gebakken groene thee uit Pujiang, Sichuan, met smaragdgroene kleur, hoog aroma en een zachte, levendige smaak.",
+    "oneLine": "Een mussentong in de pan gebakken groene thee uit Pujiang — Sichuan, met smaragdgroene kleur, hoog aroma en een zachte, levendige smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-putuo-focha": {
     "name": "Putuo Boeddha Thee",
-    "oneLine": "Een groene thee van de berg Putuo, Zhoushan, Zhejiang, met een gebogen spiraalwenkbrauwvorm, zichtbaar dons en een zuivere frisse smaak.",
+    "oneLine": "Een groene thee van de berg Putuo, Zhoushan, Zhejiang — met een gebogen spiraalwenkbrauwvorm, zichtbaar dons en een zuivere frisse smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Qiandao Jadeblad",
-    "oneLine": "Een platte groene thee rond het Qiandao-meer, Chun'an, Zhejiang, met stevige donzige knoppen en een volle, zachte hartige smaak.",
+    "oneLine": "Een platte groene thee rond het Qiandao-meer, Chun'an — Zhejiang, met stevige donzige knoppen en een volle, zachte hartige smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Qingcheng Sneeuwknop",
-    "oneLine": "Een groene thee van donzige knoppen van de berg Qingcheng, Sichuan, met een heldere likeur, hoog aroma en aanhoudende zoetheid.",
+    "oneLine": "Een groene thee van donzige knoppen van de berg Qingcheng — Sichuan, met een heldere likeur, hoog aroma en aanhoudende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-quxiang-simian": {
     "name": "Quxiang Zijdevlok Thee",
-    "oneLine": "Een groene thee uit Zigui, Hubei, met strakke elegante donzige strengen, zuiver bloemig aroma en zoetheid.",
+    "oneLine": "Een groene thee uit Zigui, Hubei — met strakke elegante donzige strengen, zuiver bloemig aroma en zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Een platte berggroene thee uit Wucheng, Jinhua, Zhejiang, met bamboebladvorm en -aroma en een volle zoete smaak.",
+    "oneLine": "Een platte berggroene thee uit Wucheng, Jinhua — Zhejiang, met bamboebladvorm en -aroma en een volle zoete smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-rizhao": {
     "name": "Rizhao Groene Thee",
-    "oneLine": "Een noordelijke groene thee van de kust van Shandong; dikke bladeren geven kastanjearoma en diepe hartigheid die bij herhaalde infusies behouden blijven.",
+    "oneLine": "Een noordelijke groene thee van de kust van Shandong — dikke bladeren geven kastanjearoma en diepe hartigheid die bij herhaalde infusies behouden blijven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shuangjinglv": {
     "name": "Shuangjing Groen",
-    "oneLine": "Een historische thee uit Jiangxi, vermeld in Song-literatuur, met gekrulde donzige bladeren en een heldere, beheerste smaak.",
+    "oneLine": "Een historische thee uit Jiangxi, vermeld in Song-literatuur — met gekrulde donzige bladeren en een heldere, beheerste smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shuiman": {
     "name": "Shuiman Groene Thee",
-    "oneLine": "Een grootbladige groene thee uit het tropische hoogland van Wuzhishan, Hainan, met fris aroma, heldere zoetheid en een verkoelende afdronk.",
+    "oneLine": "Een grootbladige groene thee uit het tropische hoogland van Wuzhishan — Hainan, met fris aroma, heldere zoetheid en een verkoelende afdronk.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Een wenkbrauwvormige beroemde thee uit Shangrao, Jiangxi; donzige gebogen scheuten geven een heldere, zachte zoetheid.",
+    "oneLine": "Een wenkbrauwvormige beroemde thee uit Shangrao, Jiangxi — donzige gebogen scheuten geven een heldere, zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Shaowu Suitong Thee",
-    "oneLine": "Een groene thee uit Shaowu, Fujian; fijne nette groene bladeren geven een helder aroma en een volle maar zachte smaak.",
+    "oneLine": "Een groene thee uit Shaowu, Fujian — fijne nette groene bladeren geven een helder aroma en een volle maar zachte smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Een rondgerolde groene thee uit Shengzhou, Zhejiang, met een rijpachtige glans en een rijke, zachte smaak.",
+    "oneLine": "Een rondgerolde groene thee uit Shengzhou — Zhejiang, met een rijpachtige glans en een rijke, zachte smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shiqian-tai": {
     "name": "Shiqian Tai Thee",
-    "oneLine": "Een platte groene thee van de lokale Tai-cultivar van Shiqian, Guizhou, met aroma van jonge kastanje en heldere zoetheid.",
+    "oneLine": "Een platte groene thee van de lokale Tai-cultivar van Shiqian — Guizhou, met aroma van jonge kastanje en heldere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Een naar orchidee geurende groene thee uit Shucheng, Anhui, waarvan de verbonden knop en bladeren op een kleine orchidee lijken.",
+    "oneLine": "Een naar orchidee geurende groene thee uit Shucheng — Anhui, waarvan de verbonden knop en bladeren op een kleine orchidee lijken.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Een groene thee uit Songyang, Zhejiang, met gehaakte zilverbewaasde strengen en rijk kastanjearoma.",
+    "oneLine": "Een groene thee uit Songyang, Zhejiang — met gehaakte zilverbewaasde strengen en rijk kastanjearoma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Een hooggebergte groene thee van de berg Tianmu, met rechte strengen, helder of bloemig aroma en frisse, zachte zoetheid.",
+    "oneLine": "Een hooggebergte groene thee van de berg Tianmu — met rechte strengen, helder of bloemig aroma en frisse, zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Tianmuhu Witbladige Thee",
-    "oneLine": "Een witbladige groene thee uit Liyang, Jiangsu, gekenmerkt door hartigheid, kastanjearoma en ganzengroene infusie.",
+    "oneLine": "Een witbladige groene thee uit Liyang, Jiangsu — gekenmerkt door hartigheid, kastanjearoma en ganzengroene infusie.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Een zwaardknop groene thee van de berg Tianzhu, Anhui, gekenmerkt door wit dons en orchideearoma.",
+    "oneLine": "Een zwaardknop groene thee van de berg Tianzhu — Anhui, gekenmerkt door wit dons en orchideearoma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Een in de pan gebrande groene thee uit Taishun, Zhejiang, gekenmerkt door zuiver aroma dat meerdere infusies aanhoudt.",
+    "oneLine": "Een in de pan gebrande groene thee uit Taishun — Zhejiang, gekenmerkt door zuiver aroma dat meerdere infusies aanhoudt.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Een noordelijke groene thee aan de voet van de berg Tai, Shandong, gekenmerkt door kastanjearoma en volle smaak.",
+    "oneLine": "Een noordelijke groene thee aan de voet van de berg Tai — Shandong, gekenmerkt door kastanjearoma en volle smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Een platte groene thee van de berg Tongbai, Henan, gekenmerkt door de gladde jadeblad-vorm en kastanje-orchideearoma.",
+    "oneLine": "Een platte groene thee van de berg Tongbai, Henan — gekenmerkt door de gladde jadeblad-vorm en kastanje-orchideearoma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Een gebakken groene thee van de berg Longmian, Tongcheng, Anhui, met orchideearoma bereikt zonder toegevoegde bloemen en een terugkerende zoetheid.",
+    "oneLine": "Een gebakken groene thee van de berg Longmian, Tongcheng, Anhui — met orchideearoma bereikt zonder toegevoegde bloemen en een terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-tunlv": {
     "name": "Tun Groene Thee",
-    "oneLine": "De naam voor in de pan gebrande groene theeën uit Huizhou die via Tunxi worden verfijnd en verscheept, gekenmerkt door dikke smaak, kastanjearoma en uithoudingsvermogen.",
+    "oneLine": "De naam voor in de pan gebrande groene theeën uit Huizhou die via Tunxi worden verfijnd en verscheept — gekenmerkt door dikke smaak, kastanjearoma en uithoudingsvermogen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wanghai": {
     "name": "Wanghai Bergthee",
-    "oneLine": "Een moderne beroemde thee van Ninghai, Zhejiang, beoordeeld op haar drie groenen en aroma van jonge kastanje.",
+    "oneLine": "Een moderne beroemde thee van Ninghai, Zhejiang — beoordeeld op haar drie groenen en aroma van jonge kastanje.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wenjun": {
     "name": "Wenjun Groene Thee",
-    "oneLine": "Een gekrulde groene thee uit Qionglai, Sichuan, met wit dons, teer aroma en zachte terugkerende zoetheid.",
+    "oneLine": "Een gekrulde groene thee uit Qionglai, Sichuan — met wit dons, teer aroma en zachte terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Een in de pan gebrande groene thee van Wuyuan, Jiangxi, met rechtopstaande strengen, helder kastanjearoma en zuivere zoetheid.",
+    "oneLine": "Een in de pan gebrande groene thee van Wuyuan, Jiangxi — met rechtopstaande strengen, helder kastanjearoma en zuivere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Een platte groene thee gemaakt van de extra vroege Wuniu-cultivar van Yongjia, Zhejiang, met de frisse zoetheid van een pluk vóór Qingming.",
+    "oneLine": "Een platte groene thee gemaakt van de extra vroege Wuniu-cultivar van Yongjia — Zhejiang, met de frisse zoetheid van een pluk vóór Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wudang-dao": {
     "name": "Wudang Dao Thee",
-    "oneLine": "Een regionaal-merk groene thee uit het gebied van het Wudang-gebergte van Shiyan, Hubei, met hoog aroma en een stevige bergsmaak.",
+    "oneLine": "Een regionaal-merk groene thee uit het gebied van het Wudang-gebergte van Shiyan — Hubei, met hoog aroma en een stevige bergsmaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Een maojian-stijl groene thee uit Wufeng, Hubei, waarvan de donzige puntige knoppen kastanjearoma en heldere zoetheid geven.",
+    "oneLine": "Een maojian-stijl groene thee uit Wufeng, Hubei — waarvan de donzige puntige knoppen kastanjearoma en heldere zoetheid geven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Wujiatai Groene Thee",
-    "oneLine": "Een groene thee met tribuutafstamming uit Wujiatai, Xuan'en, Hubei, waarvan de nette strengen rijp kastanjearoma en lange zoetheid geven.",
+    "oneLine": "Een groene thee met tribuutafstamming uit Wujiatai, Xuan'en — Hubei, waarvan de nette strengen rijp kastanjearoma en lange zoetheid geven.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Een naaldvormige groene thee gecreëerd in 1994 in Wuyi, Zhejiang, met orchidee en zachte kastanjetonen.",
+    "oneLine": "Een naaldvormige groene thee gecreëerd in 1994 in Wuyi — Zhejiang, met orchidee en zachte kastanjetonen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Een halfgebrande, halfgebakken streng groene thee uit Yiling, Yichang in Hubei, met smaragdgroen blad en terugkerende zoetheid.",
+    "oneLine": "Een halfgebrande, halfgebakken streng groene thee uit Yiling — Yichang in Hubei, met smaragdgroen blad en terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Een gestoomde groene thee van de berg Yuquan, Dangyang in Hubei, met handpalm-platte bladeren en heldere zoetheid.",
+    "oneLine": "Een gestoomde groene thee van de berg Yuquan — Dangyang in Hubei, met handpalm-platte bladeren en heldere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-xiaokeng": {
     "name": "Xiaokeng Groene Thee",
-    "oneLine": "Een groene thee met geografische aanduiding op dorpsniveau uit Xiaokeng, Guichi in Anhui, gecentreerd rond kastanjearoma.",
+    "oneLine": "Een groene thee met geografische aanduiding op dorpsniveau uit Xiaokeng — Guichi in Anhui, gecentreerd rond kastanjearoma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Een platte groene thee uit de stad Shiji, Chuzhou in Anhui, met wit dons en zuiver bloemig aroma.",
+    "oneLine": "Een platte groene thee uit de stad Shiji — Chuzhou in Anhui, met wit dons en zuiver bloemig aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 infusies",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Een groene thee uit Yuexi, Anhui, gekenmerkt door een knop met aangehechte bladeren die zich als een orchidee openen en een heldere bloemengeur.",
+    "oneLine": "Een groene thee uit Yuexi, Anhui — gekenmerkt door een knop met aangehechte bladeren die zich als een orchidee openen en een heldere bloemengeur.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Een groene thee in Maofeng-stijl van de berg Yandang, Zhejiang, gekenmerkt door de heldere geur en zoetheid van donzige knoppen die op vulkanisch gesteente groeien.",
+    "oneLine": "Een groene thee in Maofeng-stijl van de berg Yandang, Zhejiang — gekenmerkt door de heldere geur en zoetheid van donzige knoppen die op vulkanisch gesteente groeien.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Yangxian Sneeuwknop",
-    "oneLine": "Een knoppenthee genoemd naar Yangxian, de oude naam van Yixing; een modern gecreëerde beroemde thee, gekenmerkt door zilverkleurig dons en een helder, elegant aroma.",
+    "oneLine": "Een knoppenthee genoemd naar Yangxian, de oude naam van Yixing — een modern gecreëerde beroemde thee, gekenmerkt door zilverkleurig dons en een helder, elegant aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Een groene thee van de berg Yangyan in Linhai, Zhejiang, gekenmerkt door gehaakte bladeren en een hoog, aanhoudend aroma van jong blad.",
+    "oneLine": "Een groene thee van de berg Yangyan in Linhai, Zhejiang — gekenmerkt door gehaakte bladeren en een hoog, aanhoudend aroma van jong blad.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yibin-zao": {
     "name": "Yibin Vroege Lentethee",
-    "oneLine": "Een vroege lentegroene thee uit Yibin, Sichuan, gekenmerkt door plukken vóór andere districten en de frisheid van malse knoppen.",
+    "oneLine": "Een vroege lentegroene thee uit Yibin, Sichuan — gekenmerkt door plukken vóór andere districten en de frisheid van malse knoppen.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Een rechte, licht afgeplatte groene thee uit Langxi, Anhui, met een zuiver fris aroma en zachte, terugkerende zoetheid.",
+    "oneLine": "Een rechte, licht afgeplatte groene thee uit Langxi — Anhui, met een zuiver fris aroma en zachte, terugkerende zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Yingshan Wolkenmistthee",
-    "oneLine": "Een groene thee uit Yingshan op de zuidelijke Dabie-hellingen, gemaakt als rechte knoppen of slanke krullen naargelang de kwaliteit.",
+    "oneLine": "Een groene thee uit Yingshan op de zuidelijke Dabie-hellingen — gemaakt als rechte knoppen of slanke krullen naargelang de kwaliteit.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Een naaldvormige groene thee uit Yongchuan, Chongqing, met rechte, slanke knoppen en heldere zoetheid.",
+    "oneLine": "Een naaldvormige groene thee uit Yongchuan — Chongqing, met rechte, slanke knoppen en heldere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Een korrelvormige groene thee uit Yongxi, Jingxian, Anhui, strak gerold met een volle, verfrissende smaak.",
+    "oneLine": "Een korrelvormige groene thee uit Yongxi — Jingxian, Anhui, strak gerold met een volle, verfrissende smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Zheng'an Witbladige Groene Thee (Guizhou)",
-    "oneLine": "Een witbladige groene thee uit Zheng'an, Guizhou: baicha genoemd maar als groene thee gemaakt, met zachte zoetheid.",
+    "oneLine": "Een witbladige groene thee uit Zheng'an, Guizhou — baicha genoemd maar als groene thee gemaakt, met zachte zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Zhaoping Zilversparthee",
-    "oneLine": "Een platgevormde groene thee uit Zhaoping, Guangxi, mals groen dat door wit dons heen schijnt, met zuiver aroma en lange zoetheid.",
+    "oneLine": "Een platgevormde groene thee uit Zhaoping, Guangxi — mals groen dat door wit dons heen schijnt, met zuiver aroma en lange zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-zhuji-majian": {
     "name": "Zhuji Majian-thee",
-    "oneLine": "Een zwaardvormige groene thee uit Zhejiang, gecreëerd in de jaren 1990, met kastanjegeur, frisse zoetheid en het onderwaterbos-effect in glas.",
+    "oneLine": "Een zwaardvormige groene thee uit Zhejiang, gecreëerd in de jaren 1990 — met kastanjegeur, frisse zoetheid en het onderwaterbos-effect in glas.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Een maofeng groene thee die in 1974 in Meitan, Guizhou werd ontwikkeld, met zilverkleurig dons, rechte knoppen en zuivere frisse zoetheid.",
+    "oneLine": "Een maofeng groene thee die in 1974 in Meitan, Guizhou werd ontwikkeld — met zilverkleurig dons, rechte knoppen en zuivere frisse zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Een maojian groene thee uit Ziyang, Shaanxi, bepaald door seleenrijke bodems, diepe kastanjegeur en een geconcentreerde maar niet-wrange smaak.",
+    "oneLine": "Een maojian groene thee uit Ziyang, Shaanxi, bepaald door seleenrijke bodems — diepe kastanjegeur en een geconcentreerde maar niet-wrange smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Een maofeng groene thee uit Fengming, Ya'an, Sichuan, met zilverkleurige knoppen, jonge kastanjegeur en een frisse pittige smaak.",
+    "oneLine": "Een maofeng groene thee uit Fengming, Ya'an, Sichuan — met zilverkleurige knoppen, jonge kastanjegeur en een frisse pittige smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-emei-xueya": {
     "name": "Emei Sneeuwknop",
-    "oneLine": "Een sneeuwknop-groene thee van hooggebergteknoppen van de berg Emei, gekenmerkt door zilverkleurig dons en heldere zoetheid.",
+    "oneLine": "Een sneeuwknop-groene thee van hooggebergteknoppen van de berg Emei — gekenmerkt door zilverkleurig dons en heldere zoetheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Anhua Dennennaald",
-    "oneLine": "Een naaldvormige groene thee die in 1959 werd gecreëerd in Anhua, een district voor donkere thee, gekenmerkt door rechte bladeren en een volle, zoete smaak.",
+    "oneLine": "Een naaldvormige groene thee die in 1959 werd gecreëerd in Anhua — een district voor donkere thee, gekenmerkt door rechte bladeren en een volle, zoete smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 150 ml",
     "rounds": "3–4 aftreksels",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Beiyuan Oolong",
-    "oneLine": "Een oolong met geografische aanduiding uit Jian'ou, Fujian, die de plaatsnaam van de Song Beiyuan-eretheethee erft, met rustige roostering en afgeronde zoetheid.",
+    "oneLine": "Een oolong met geografische aanduiding uit Jian'ou, Fujian — die de plaatsnaam van de Song Beiyuan-eretheethee erft, met rustige roostering en afgeronde zoetheid.",
     "oxidation": "55%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Changtai Tianzhuyan-cha",
-    "oneLine": "Een oolong met geografische aanduiding uit Changtai, Fujian, genoemd naar de plaatsnaam Tianzhuyan, gemaakt in vormen van heldere bloemen tot geroosterde diepte.",
+    "oneLine": "Een oolong met geografische aanduiding uit Changtai, Fujian — genoemd naar de plaatsnaam Tianzhuyan, gemaakt in vormen van heldere bloemen tot geroosterde diepte.",
     "oxidation": "50%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-cuilan": {
     "name": "Cuilan Oolong",
-    "oneLine": "Een Qingxin-hooggebergteoolong uit Cuilan in de grotere Lishan-regio van Taiwan, met heldere orchideegeur en afgeronde zoetheid.",
+    "oneLine": "Een Qingxin-hooggebergteoolong uit Cuilan in de grotere Lishan-regio van Taiwan — met heldere orchideegeur en afgeronde zoetheid.",
     "oxidation": "20%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dabu": {
     "name": "Dabu Oolong",
-    "oneLine": "Een oolong met geografische aanduiding uit het district Dabu, Meizhou, Guangdong, met een stevige body, geur van rijp fruit en aanhoudende zoetheid.",
+    "oneLine": "Een oolong met geografische aanduiding uit het district Dabu — Meizhou, Guangdong, met een stevige body, geur van rijp fruit en aanhoudende zoetheid.",
     "oxidation": "45%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "5–7 aftreksels",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Bairuixiang Dancong",
-    "oneLine": "Een zeldzaam Phoenix dancong-aromatype, gekenmerkt door zoete witte-bloemengeur die wordt vergeleken met daphne en heldere zoetheid.",
+    "oneLine": "Een zeldzaam Phoenix dancong-aromatype — gekenmerkt door zoete witte-bloemengeur die wordt vergeleken met daphne en heldere zoetheid.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Huizhou Yan-cha",
-    "oneLine": "Een oolong in rotstheestijl, gemaakt van Wuyi-cultivars in Huidong, Guangdong, met roosteringsgeur en een stevig kader.",
+    "oneLine": "Een oolong in rotstheestijl, gemaakt van Wuyi-cultivars in Huidong — Guangdong, met roosteringsgeur en een stevig kader.",
     "oxidation": "50%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Een Fujian-cultivarthee, gekruist uit Tieguanyin en Huangdan, gekenmerkt door heldere bloemen en een goudkleurige thee.",
+    "oneLine": "Een Fujian-cultivarthee, gekruist uit Tieguanyin en Huangdan — gekenmerkt door heldere bloemen en een goudkleurige thee.",
     "oxidation": "30%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-longzhou": {
     "name": "Longzhou Oolong",
-    "oneLine": "Een moderne regionale oolong, gemaakt van Jin Xuan in Longzhou, Guangxi, met zachte bloemen en ronde zoetheid.",
+    "oneLine": "Een moderne regionale oolong, gemaakt van Jin Xuan in Longzhou — Guangxi, met zachte bloemen en ronde zoetheid.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "5–7 aftreksels",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Een oolong als publiek merk uit het tulou-landschap van Nanjing, Fujian, gecentreerd op de geurige Dangui-cultivar.",
+    "oneLine": "Een oolong als publiek merk uit het tulou-landschap van Nanjing — Fujian, gecentreerd op de geurige Dangui-cultivar.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "5–7 aftreksels",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (Wuyi-rotsoolong)",
-    "oneLine": "Shi Ru, een benoemde Wuyi-struik met een zachte, afgeronde textuur en lange terugkerende zoetheid boven een geroosterd kader.",
+    "oneLine": "Shi Ru, een benoemde Wuyi-struik met een zachte — afgeronde textuur en lange terugkerende zoetheid boven een geroosterd kader.",
     "oxidation": "55%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 aftreksels",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Shaxian Hongbian-cha",
-    "oneLine": "Een historische oolong uit Shaxian, Fujian, bekend om de rode bladrand en bloemig, fruitig, honingachtig aroma.",
+    "oneLine": "Een historische oolong uit Shaxian, Fujian — bekend om de rode bladrand en bloemig, fruitig, honingachtig aroma.",
     "oxidation": "35%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "5–7 aftreksels",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-tengchong": {
     "name": "Tengchong Oolong",
-    "oneLine": "Een oolong uit het vulkanische hoogland van Tengchong, Yunnan, die Qingxin-bloemen gelaagd legt boven rijke zoetheid en body.",
+    "oneLine": "Een oolong uit het vulkanische hoogland van Tengchong — Yunnan, die Qingxin-bloemen gelaagd legt boven rijke zoetheid en body.",
     "oxidation": "45%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "5–7 aftreksels",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-xiyan": {
     "name": "Xiyan-oolong",
-    "oneLine": "Een regionale oolong van de berg Xiyan in Fenglang, Dabu, Guangdong, gekenmerkt door bloemen- en honingaroma, zachte zoetheid en terugkerende zoetheid.",
+    "oneLine": "Een regionale oolong van de berg Xiyan in Fenglang, Dabu, Guangdong — gekenmerkt door bloemen- en honingaroma, zachte zoetheid en terugkerende zoetheid.",
     "oxidation": "45%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Yanping-oolong",
-    "oneLine": "Een oolong uit Yanping, Nanping, Fujian, die de naam van tribuutthee draagt, met rijke zoetheid en uithoudingsvermogen over meerdere infusies.",
+    "oneLine": "Een oolong uit Yanping, Nanping, Fujian, die de naam van tribuutthee draagt — met rijke zoetheid en uithoudingsvermogen over meerdere infusies.",
     "oxidation": "50%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Yulanxiang-dancong",
-    "oneLine": "Een geurtype van Fenghuang-dancong met een heldere, magnolia-achtige bloemengeur, honingzoetheid en een lange afdronk.",
+    "oneLine": "Een geurtype van Fenghuang-dancong met een heldere — magnolia-achtige bloemengeur, honingzoetheid en een lange afdronk.",
     "oxidation": "35%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Yongfu-oolong",
-    "oneLine": "Een heldere, bloemige oolong in de stijl van Taiwanese hooggebergte-thee, gemaakt in de hoge tuinen van Yongfu, Zhangping, Fujian.",
+    "oneLine": "Een heldere, bloemige oolong in de stijl van Taiwanese hooggebergte-thee — gemaakt in de hoge tuinen van Yongfu, Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Zhao'an-baxian",
-    "oneLine": "Een Minnan-oolong van de Baxian-cultivar die in Zhao'an is veredeld, gekenmerkt door een hoog, helder cultivargeur en snel terugkerende zoetheid.",
+    "oneLine": "Een Minnan-oolong van de Baxian-cultivar die in Zhao'an is veredeld — gekenmerkt door een hoog, helder cultivargeur en snel terugkerende zoetheid.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Zhengzhai-thee",
-    "oneLine": "Een regionale oolong uit Xianyou, Fujian, overgeleverd onder de naam van de Zheng-clan, gekenmerkt door een helder aftreksel en zacht uitwaaierend aroma.",
+    "oneLine": "Een regionale oolong uit Xianyou, Fujian, overgeleverd onder de naam van de Zheng-clan — gekenmerkt door een helder aftreksel en zacht uitwaaierend aroma.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou-liuxiang",
-    "oneLine": "Een traditionele Minnan-oolong, voltooid door mengen en verfijnen in de Zhangzhou-theefabriek, met bloemengeur die lang onder de roostering stroomt.",
+    "oneLine": "Een traditionele Minnan-oolong, voltooid door mengen en verfijnen in de Zhangzhou-theefabriek — met bloemengeur die lang onder de roostering stroomt.",
     "oxidation": "35%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou-sezhong",
-    "oneLine": "Een oolong uit Zuid-Fujian, gemengd uit meerdere cultivars voor evenwicht en consistentie, met bloemen en roostering over ronde zoetheid.",
+    "oneLine": "Een oolong uit Zuid-Fujian, gemengd uit meerdere cultivars voor evenwicht en consistentie — met bloemen en roostering over ronde zoetheid.",
     "oxidation": "45%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou-yizhichun",
-    "oneLine": "Een Minnan-oolong, voltooid door mengen in de Zhangzhou-theefabriek, gekenmerkt door heldere bloemengeur en lente-theefrisheid.",
+    "oneLine": "Een Minnan-oolong, voltooid door mengen in de Zhangzhou-theefabriek — gekenmerkt door heldere bloemengeur en lente-theefrisheid.",
     "oxidation": "30%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-aijiao": {
     "name": "Aijiao-oolong",
-    "oneLine": "Een oolong van een oude, laag groeiende cultivar uit Noord-Fujian, gekenmerkt door bloemen- en fruitaroma en dikke zoetheid.",
+    "oneLine": "Een oolong van een oude, laag groeiende cultivar uit Noord-Fujian — gekenmerkt door bloemen- en fruitaroma en dikke zoetheid.",
     "oxidation": "40%",
     "ratioNote": "5 g op 110 ml in een gaiwan",
     "rounds": "6–8 infusies",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES nr. 23)",
-    "oneLine": "Een kleinbladige cultivar voor zwarte thee, in Taiwan veredeld uit Qimen-zaad, met bloemen- en fruitaroma en helder oranjerood aftreksel.",
+    "oneLine": "Een kleinbladige cultivar voor zwarte thee — in Taiwan veredeld uit Qimen-zaad, met bloemen- en fruitaroma en helder oranjerood aftreksel.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang-hong",
-    "oneLine": "Zwarte thee uit Xinyang, thuisbasis van Maojian-groene thee, met helder bloemenaroma en gladde zoetheid.",
+    "oneLine": "Zwarte thee uit Xinyang, thuisbasis van Maojian-groene thee — met helder bloemenaroma en gladde zoetheid.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong nr. 1",
-    "oneLine": "Een cultivar voor zwarte thee van Assam-afstamming uit Yingde, Guangdong, een stevige volle kop met een bloemige lift.",
+    "oneLine": "Een cultivar voor zwarte thee van Assam-afstamming uit Yingde — Guangdong, een stevige volle kop met een bloemige lift.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong nr. 9",
-    "oneLine": "De kenmerkende grootbladige cultivar van Yingde-zwarte thee, met gouden knoppen en honingzoetheid.",
+    "oneLine": "De kenmerkende grootbladige cultivar van Yingde-zwarte thee — met gouden knoppen en honingzoetheid.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataNl = (function () {
   },
   "white-baijian": {
     "name": "Baijian-witte thee",
-    "oneLine": "Een witte thee van de grote enkele knoppen van Yunnan Jinggu Dabai, gekenmerkt door puntige, wit bedonste toppen en heldere zoetheid.",
+    "oneLine": "Een witte thee van de grote enkele knoppen van Yunnan Jinggu Dabai — gekenmerkt door puntige, wit bedonste toppen en heldere zoetheid.",
     "oxidation": "5%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataNl = (function () {
   },
   "yellow-dayeqing": {
     "name": "Dayeqing-gele thee",
-    "oneLine": "Een grootbladige gele thee uit Guangdong, geel geworden tot een gouden aftreksel met roostering van gekookt graan en zachte zoetheid.",
+    "oneLine": "Een grootbladige gele thee uit Guangdong — geel geworden tot een gouden aftreksel met roostering van gekookt graan en zachte zoetheid.",
     "oxidation": "15%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Hubei Qingzhuan baksteenthee",
-    "oneLine": "Qingzhuan baksteenthee uit Hubei, geperst uit lao qing cha, met geroosterd aroma, zware body en stille zoetheid.",
+    "oneLine": "Qingzhuan baksteenthee uit Hubei, geperst uit lao qing cha — met geroosterd aroma, zware body en stille zoetheid.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 200 ml",
     "rounds": "5–7 infusies",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-jietan-hei": {
     "name": "Jietan donkere thee",
-    "oneLine": "Een donkere thee, in hopen gefermenteerd uit blad rond Jietan in Yuanling, Hunan, gecentreerd rond gerijpt aroma, houtachtige zoetheid als van jujube en een dikke body.",
+    "oneLine": "Een donkere thee, in hopen gefermenteerd uit blad rond Jietan in Yuanling — Hunan, gecentreerd rond gerijpt aroma, houtachtige zoetheid als van jujube en een dikke body.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 200 ml",
     "rounds": "5–7 infusies",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-pukeng": {
     "name": "Pukeng donkere thee",
-    "oneLine": "Een donkere thee uit de omgeving van het dorp Pukeng, Shitan Town, Qingyuan, Guangdong, waarvan het opnieuw stomen en de hoopfermentatie heldere zoetheid en gerijpt aroma geven.",
+    "oneLine": "Een donkere thee uit de omgeving van het dorp Pukeng, Shitan Town, Qingyuan — Guangdong, waarvan het opnieuw stomen en de hoopfermentatie heldere zoetheid en gerijpt aroma geven.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 200 ml",
     "rounds": "5–7 infusies",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-sheqian": {
     "name": "Sheqian donkere thee van vroeg voorjaar",
-    "oneLine": "Blad van vroeg in het voorjaar, geplukt vóór de she-dag in de lente en gemaakt volgens de methode voor donkere thee, dat de helderheid van jong blad behoudt onder de zachtheid van fermentatie.",
+    "oneLine": "Blad van vroeg in het voorjaar, geplukt vóór de she-dag in de lente en gemaakt volgens de methode voor donkere thee — dat de helderheid van jong blad behoudt onder de zachtheid van fermentatie.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 200 ml",
     "rounds": "5–7 infusies",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-bianzi": {
     "name": "Gevlochten pu'er-thee",
-    "oneLine": "Pu'er-blad tot een vlecht gevlochten; de smaak hangt niet af van de vorm maar van de vraag of het basisblad rauw of rijp is.",
+    "oneLine": "Pu'er-blad tot een vlecht gevlochten — de smaak hangt niet af van de vorm maar van de vraag of het basisblad rauw of rijp is.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 110 ml",
     "rounds": "6–8 infusies",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-bazi": {
     "name": "Gebundelde pu'er-thee",
-    "oneLine": "Pu'er-blad tot bundels gebonden; de smaak hangt niet af van de vorm maar van de vraag of het basisblad rauw of rijp is.",
+    "oneLine": "Pu'er-blad tot bundels gebonden — de smaak hangt niet af van de vorm maar van de vraag of het basisblad rauw of rijp is.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 110 ml",
     "rounds": "6–8 infusies",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-dahonggan": {
     "name": "Dahonggan citrus-pu'er",
-    "oneLine": "Citrus-pu'er verpakt in rijpe rode mandarijnenschil, die zoet schilaroma over de ronde zoetheid van rijpe pu'er legt.",
+    "oneLine": "Citrus-pu'er verpakt in rijpe rode mandarijnenschil — die zoet schilaroma over de ronde zoetheid van rijpe pu'er legt.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "8 g op 200 ml",
     "rounds": "5–7 infusies",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-jingua-gong": {
     "name": "Jingua Gong pu'er in meloenvorm",
-    "oneLine": "Pu'er uit Yunnan samengeperst in een meloenvorm, gemaakt in zowel rauwe als rijpe versies met zeer verschillende infusie en astringentie.",
+    "oneLine": "Pu'er uit Yunnan samengeperst in een meloenvorm — gemaakt in zowel rauwe als rijpe versies met zeer verschillende infusie en astringentie.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "7 g op 100 ml",
     "rounds": "6–8 infusies",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-suiyinzi": {
     "name": "Suiyinzi rijpe pu'er-klompjes",
-    "oneLine": "Kleine bijgesneden klompjes die tijdens de hoopfermentatie van rijpe pu'er ontstaan, met een donkere infusie en zoetheid als van jujube die langzaam opent.",
+    "oneLine": "Kleine bijgesneden klompjes die tijdens de hoopfermentatie van rijpe pu'er ontstaan — met een donkere infusie en zoetheid als van jujube die langzaam opent.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "7 g op 100 ml",
     "rounds": "6–8 infusies",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Een geparfumeerde thee die rijk parfum van witte champaca in groene thee draagt, met romig zoete bloemen over een heldere infusie.",
+    "oneLine": "Een geparfumeerde thee die rijk parfum van witte champaca in groene thee draagt — met romig zoete bloemen over een heldere infusie.",
     "oxidation": "0% (basis van groene thee)",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3 infusies",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lily": {
     "name": "Leliebloementhee",
-    "oneLine": "Een infusie van gedroogde leliebloemblaadjes, gekenmerkt door zachte bloemengeur en zachte zoetheid.",
+    "oneLine": "Een infusie van gedroogde leliebloemblaadjes — gekenmerkt door zachte bloemengeur en zachte zoetheid.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Een cafeïnevrije kruideninfusie van gedroogde bloesems van de bittere sinaasappel, helder en klaar met zachte bitterheid die zoet wordt.",
+    "oneLine": "Een cafeïnevrije kruideninfusie van gedroogde bloesems van de bittere sinaasappel — helder en klaar met zachte bitterheid die zoet wordt.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3 infusies",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-azalea": {
     "name": "Azaleabloementhee",
-    "oneLine": "Een lentebloementhee van gedroogde eetbare azalea, gekenmerkt door bleekroze infusie en zachte bloemengeur.",
+    "oneLine": "Een lentebloementhee van gedroogde eetbare azalea — gekenmerkt door bleekroze infusie en zachte bloemengeur.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-senna": {
     "name": "Sennabladthee",
-    "oneLine": "Een medicinaal materiaal van gedroogde sennablaadjes; drink hem niet als alledaagse drank en controleer eerst de waarschuwingen.",
+    "oneLine": "Een medicinaal materiaal van gedroogde sennablaadjes — drink hem niet als alledaagse drank en controleer eerst de waarschuwingen.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 250 ml",
     "rounds": "1 infusie (alleen indien nodig)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Hongqiaomei bloementhee",
-    "oneLine": "Gedroogde kleine roze bloemhoofdjes waar men van geniet om kleur en vorm; bevestiging van de wetenschappelijke naam is inconsistent.",
+    "oneLine": "Gedroogde kleine roze bloemhoofdjes waar men van geniet om kleur en vorm — bevestiging van de wetenschappelijke naam is inconsistent.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-jiaogulan": {
     "name": "Jiaogulanthee",
-    "oneLine": "Een vervangingsthee van gedroogde jiaogulanbladeren en -stengels, gekenmerkt door zoetheid die achter zwakke bitterheid cirkelt.",
+    "oneLine": "Een vervangingsthee van gedroogde jiaogulanbladeren en -stengels — gekenmerkt door zoetheid die achter zwakke bitterheid cirkelt.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-honeysuckle": {
     "name": "Kamperfoeliebloementhee",
-    "oneLine": "Gedroogde kamperfoelieknoppen, gekenmerkt door honingachtige bloemengeur en lichte bitterheid.",
+    "oneLine": "Gedroogde kamperfoelieknoppen — gekenmerkt door honingachtige bloemengeur en lichte bitterheid.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-calendula": {
     "name": "Calendulabloementhee",
-    "oneLine": "Een bloementhee van gedroogde calendulabloemblaadjes, gekenmerkt door gouden infusie en lichte bitterheid.",
+    "oneLine": "Een bloementhee van gedroogde calendulabloemblaadjes — gekenmerkt door gouden infusie en lichte bitterheid.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-carnation": {
     "name": "Anjerbloementhee",
-    "oneLine": "Een bloementhee van gedroogde eetbare anjerbloemblaadjes, gekenmerkt door bleekroze infusie en zachte geur.",
+    "oneLine": "Een bloementhee van gedroogde eetbare anjerbloemblaadjes — gekenmerkt door bleekroze infusie en zachte geur.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-kuding": {
     "name": "Kudingthee",
-    "oneLine": "Een bladvervanging met sterke bitterheid en zoetheid erachter, klein en kort getrokken.",
+    "oneLine": "Een bladvervanging met sterke bitterheid en zoetheid erachter — klein en kort getrokken.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "2 g op 250 ml",
     "rounds": "3 infusies",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Thee van lotuspluimpjes",
-    "oneLine": "Een vervangingsthee van gedroogde groene lotuspluimpjes, gekenmerkt door heldere bitterheid en zoetheid erachter.",
+    "oneLine": "Een vervangingsthee van gedroogde groene lotuspluimpjes — gekenmerkt door heldere bitterheid en zoetheid erachter.",
     "oxidation": "Niet van toepassing (kruiden)",
     "ratioNote": "1 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-luobuma": {
     "name": "Luobumathee",
-    "oneLine": "Een luobumabladvervanging uit de regio Xinjiang, gekenmerkt door groen aroma en eenvoudige zwakke zoetheid.",
+    "oneLine": "Een luobumabladvervanging uit de regio Xinjiang — gekenmerkt door groen aroma en eenvoudige zwakke zoetheid.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "3 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-peony-flower": {
     "name": "Pioenroosbloementhee",
-    "oneLine": "Een bloementhee van hele gedroogde pioenroos, gekenmerkt door honingachtige geur en heldere zoetheid.",
+    "oneLine": "Een bloementhee van hele gedroogde pioenroos — gekenmerkt door honingachtige geur en heldere zoetheid.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-lemon-slice": {
     "name": "Thee van gedroogde citroen",
-    "oneLine": "Een infusie van dunne gedroogde citroenschijfjes, gekenmerkt door zuurheid en schilaroma.",
+    "oneLine": "Een infusie van dunne gedroogde citroenschijfjes — gekenmerkt door zuurheid en schilaroma.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "5 g (ongeveer 2 schijfjes) op 300 ml",
     "rounds": "2–3 infusies",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-apple-blossom": {
     "name": "Appelbloesemthee",
-    "oneLine": "Een bloementhee van gedroogde lente-appelknoppen, gekenmerkt door zachte geur en appelachtige zoetheid.",
+    "oneLine": "Een bloementhee van gedroogde lente-appelknoppen — gekenmerkt door zachte geur en appelachtige zoetheid.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-hawthorn": {
     "name": "Meidoornthee",
-    "oneLine": "Een vervangingsthee van gedroogde meidoornvrucht die wordt gekookt, gekenmerkt door zoetzure rode smaak.",
+    "oneLine": "Een vervangingsthee van gedroogde meidoornvrucht die wordt gekookt — gekenmerkt door zoetzure rode smaak.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "10 g op 500 ml",
     "rounds": "2 infusies",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Gezouten olijf gewikkeld in Xinhui chenpi en gerijpt, gekenmerkt door zoutzure citrusgeur.",
+    "oneLine": "Gezouten olijf gewikkeld in Xinhui chenpi en gerijpt — gekenmerkt door zoutzure citrusgeur.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "1 stuk (ongeveer 8 g) op 800 ml",
     "rounds": "2 infusies",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Sanqi-bloementhee",
-    "oneLine": "Een vervangende thee van gedroogde sanqi-knoppen uit Yunnan, gekenmerkt door een ginsengachtige geur en zoetheid achter de bitterheid.",
+    "oneLine": "Een vervangende thee van gedroogde sanqi-knoppen uit Yunnan — gekenmerkt door een ginsengachtige geur en zoetheid achter de bitterheid.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-peach-blossom": {
     "name": "Perzikbloesemthee",
-    "oneLine": "Een bloementhee van gedroogde lichtroze perzikbloesem, gekenmerkt door een zachte lentegeur en een eenvoudige smaak.",
+    "oneLine": "Een bloementhee van gedroogde lichtroze perzikbloesem — gekenmerkt door een zachte lentegeur en een eenvoudige smaak.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Xinhui Chenpi",
-    "oneLine": "Lang gedroogde en gerijpte mandarijnenschil, gekenmerkt door de geconcentreerde citrusgeur van de chazhi-gan-schil uit Xinhui.",
+    "oneLine": "Lang gedroogde en gerijpte mandarijnenschil — gekenmerkt door de geconcentreerde citrusgeur van de chazhi-gan-schil uit Xinhui.",
     "oxidation": "Niet van toepassing (ingrediënt / kruideninfusie)",
     "ratioNote": "3 g (één stuk) op 500 ml",
     "rounds": "2 infusies",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-china-rose": {
     "name": "Chinese rozenthee",
-    "oneLine": "Gedroogde knoppen van de Chinese roos (Rosa chinensis), een herhaaldelijk bloeiende roos, die een helder rozenaroma geeft met zachte zoetheid en lichte bitterheid.",
+    "oneLine": "Gedroogde knoppen van de Chinese roos (Rosa chinensis) — een herhaaldelijk bloeiende roos, die een helder rozenaroma geeft met zachte zoetheid en lichte bitterheid.",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "3 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Bamboebladthee",
-    "oneLine": "Gedroogde jonge bamboebladeren, een cafeïnevrije infusie met een groene, grassige geur en heldere, milde zoetheid. Het is een andere plant dan de medicinale danzhuye (Lophatherum).",
+    "oneLine": "Gedroogde jonge bamboebladeren, een cafeïnevrije infusie met een groene, grassige geur en heldere, milde zoetheid — Het is een andere plant dan de medicinale danzhuye (Lophatherum).",
     "oxidation": "Niet van toepassing (kruideninfusie)",
     "ratioNote": "3 g op 300 ml",
     "rounds": "2–3 infusies",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-zhulanhua": {
     "name": "Zhulan-bloementhee",
-    "oneLine": "Groene thee uit Shexian, geparfumeerd met zhulan-bloemen, elegante kleine gele bloesems boven een heldere groene smaak.",
+    "oneLine": "Groene thee uit Shexian, geparfumeerd met zhulan-bloemen — elegante kleine gele bloesems boven een heldere groene smaak.",
     "oxidation": "0% (basis van groene thee)",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-malawi": {
     "name": "Malawi zwarte thee",
-    "oneLine": "Zwarte thee uit de oudste continu werkende commerciële thee-industrie van Afrika, diep van drank en levendig van kracht.",
+    "oneLine": "Zwarte thee uit de oudste continu werkende commerciële thee-industrie van Afrika — diep van drank en levendig van kracht.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "1–2 infusies",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-java": {
     "name": "Java zwarte thee",
-    "oneLine": "Orthodoxe zwarte thee uit het Priangan-hoogland van West-Java, met mout en gedroogd fruit boven een schone levendigheid.",
+    "oneLine": "Orthodoxe zwarte thee uit het Priangan-hoogland van West-Java — met mout en gedroogd fruit boven een schone levendigheid.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Een oolong-cultivar uit Luoyan, Anxi; de representatieve thee die ervan wordt gemaakt is Huang Jin Gui.",
+    "oneLine": "Een oolong-cultivar uit Luoyan, Anxi — de representatieve thee die ervan wordt gemaakt is Huang Jin Gui.",
     "oxidation": "ongeveer 35%",
     "ratioNote": "7 g in een gaiwan van 110 ml",
     "rounds": "6 infusies",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Een Taiwanese landras-cultivar, stuifmeelouder van Jin Xuan en zaadouder van Cuiyu, aan de wortel van de Taiwanese oolong-veredeling.",
+    "oneLine": "Een Taiwanese landras-cultivar — stuifmeelouder van Jin Xuan en zaadouder van Cuiyu, aan de wortel van de Taiwanese oolong-veredeling.",
     "oxidation": "ongeveer 25%",
     "ratioNote": "5 g in 150 ml",
     "rounds": "5 infusies",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-peach-oolong": {
     "name": "Perzikoolong",
-    "oneLine": "Taiwanese oolong, geparfumeerd met perzik en gemengd met gedroogde perzikstukjes, waarbij rijpe witte-perzikzoetheid zich verspreidt over lichte bloemen.",
+    "oneLine": "Taiwanese oolong, geparfumeerd met perzik en gemengd met gedroogde perzikstukjes — waarbij rijpe witte-perzikzoetheid zich verspreidt over lichte bloemen.",
     "oxidation": "ongeveer 20–40% (afhankelijk van de basis)",
     "ratioNote": "3 g op 200 ml",
     "rounds": "3–4 infusies",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataNl = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Yuzu Pu'er",
-    "oneLine": "Rijpe pu'er, geparfumeerd met yuzuschil, waarvan het bitterzoete heldere parfum zich in lagen legt over de zoetheid van rijpe thee.",
+    "oneLine": "Rijpe pu'er, geparfumeerd met yuzuschil — waarvan het bitterzoete heldere parfum zich in lagen legt over de zoetheid van rijpe thee.",
     "oxidation": "Nagefermenteerd · rijp",
     "ratioNote": "5 g op 200 ml, één spoeling",
     "rounds": "6–8 infusies",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-azores": {
     "name": "Azoren zwarte thee",
-    "oneLine": "Zwarte thee van São Miguel, een vulkanisch Atlantisch eiland, met een heldere drank en zachte moutzoetheid.",
+    "oneLine": "Zwarte thee van São Miguel, een vulkanisch Atlantisch eiland — met een heldere drank en zachte moutzoetheid.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-krasnodar": {
     "name": "Krasnodar zwarte thee",
-    "oneLine": "Zwarte thee uit het district Sochi aan de Zwarte Zee, met een diepe drank, hartig moutaroma en duidelijke astringentie.",
+    "oneLine": "Zwarte thee uit het district Sochi aan de Zwarte Zee — met een diepe drank, hartig moutaroma en duidelijke astringentie.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-lankaran": {
     "name": "Lankaran zwarte thee",
-    "oneLine": "Zwarte thee uit Lankaran aan de Kaspische kust, met een diepe drank, moutzoetheid en een stevige body.",
+    "oneLine": "Zwarte thee uit Lankaran aan de Kaspische kust — met een diepe drank, moutzoetheid en een stevige body.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black-charleston": {
     "name": "Charleston zwarte thee",
-    "oneLine": "Zwarte thee geteeld op Wadmalaw Island in de Verenigde Staten, met een heldere drank en zachte moutzoetheid.",
+    "oneLine": "Zwarte thee geteeld op Wadmalaw Island in de Verenigde Staten — met een heldere drank en zachte moutzoetheid.",
     "oxidation": "100%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataNl = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Een infusie van gedroogde koffiekersenschil en -pulp, zuur en zoet als rozijnen en hibiscus.",
+    "oneLine": "Een infusie van gedroogde koffiekersenschil en -pulp — zuur en zoet als rozijnen en hibiscus.",
     "oxidation": "Geen oxidatie · weinig cafeïne",
     "ratioNote": "5 g op 200 ml",
     "rounds": "2 infusies",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-dandelion": {
     "name": "Paardenbloemthee",
-    "oneLine": "Geroosterde paardenbloemwortel of gedroogd blad geïnfuseerd, hartig roostaroma en bitterheid.",
+    "oneLine": "Geroosterde paardenbloemwortel of gedroogd blad geïnfuseerd — hartig roostaroma en bitterheid.",
     "oxidation": "Geen oxidatie · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-mogwa": {
     "name": "Kweepeerthee",
-    "oneLine": "Koreaanse winterdrank van kweepeer bewaard in honing of suiker, heet opgelost; sterke geur, zoetzuur.",
+    "oneLine": "Koreaanse winterdrank van kweepeer bewaard in honing of suiker, heet opgelost — sterke geur, zoetzuur.",
     "oxidation": "Geen oxidatie · cafeïnevrij",
     "ratioNote": "2 eetlepels siroop op 200 ml",
     "rounds": "1 portie",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-pine": {
     "name": "Dennennaaldthee",
-    "oneLine": "Gedroogde dennenscheuten geïnfuseerd, heldere dennengeur en eenvoudige smaak.",
+    "oneLine": "Gedroogde dennenscheuten geïnfuseerd — heldere dennengeur en eenvoudige smaak.",
     "oxidation": "Geen oxidatie · cafeïnevrij",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2 infusies",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Een Japanse stengelthee van gyokuro- en fijne sencha-stengels, zoet en zacht hartig met weinig bitterheid.",
+    "oneLine": "Een Japanse stengelthee van gyokuro- en fijne sencha-stengels — zoet en zacht hartig met weinig bitterheid.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Een donkere thee uit Asahi, Toyama, schimmelgefermenteerd van zomerbladeren, daarna gekookt en tot schuim geklopt.",
+    "oneLine": "Een donkere thee uit Asahi, Toyama — schimmelgefermenteerd van zomerbladeren, daarna gekookt en tot schuim geklopt.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 300 ml",
     "rounds": "2 porties",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataNl = (function () {
   },
   "green-sayama": {
     "name": "Sayama-thee",
-    "oneLine": "Sencha van dikke bladeren in zuidwestelijk Saitama, gekenmerkt door sterke laatste verhitting en een krachtige smaak.",
+    "oneLine": "Sencha van dikke bladeren in zuidwestelijk Saitama — gekenmerkt door sterke laatste verhitting en een krachtige smaak.",
     "oxidation": "0%",
     "ratioNote": "3 g op 200 ml",
     "rounds": "2–3 infusies",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-geranium": {
     "name": "Geranium",
-    "oneLine": "Geurig geraniumblad getrokken, roos, citroen en kruidige frisheid; geen echte Geranium.",
+    "oneLine": "Geurig geraniumblad getrokken, roos, citroen en kruidige frisheid — geen echte Geranium.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g (2–3 bladeren) op 200 ml",
     "rounds": "2 aftreksels",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Aangebrande potrijst gekookt tot een drank, geroosterde-rijsthartigheid en milde zoetheid.",
+    "oneLine": "Aangebrande potrijst gekookt tot een drank — geroosterde-rijsthartigheid en milde zoetheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "30 g nurungji op 500 ml",
     "rounds": "2 aftreksels",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-angelica": {
     "name": "Engelwortel",
-    "oneLine": "Afkooksel van engelwortel, zoet scherp kruidig aroma; soortonderscheid vereist.",
+    "oneLine": "Afkooksel van engelwortel, zoet scherp kruidig aroma — soortonderscheid vereist.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "5 g op 500 ml",
     "rounds": "2 aftreksels",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-camellia": {
     "name": "Camelia",
-    "oneLine": "Gedroogde cameliabloesem getrokken, lichtroze aftreksel en mild bloemaroma; geen bladthee.",
+    "oneLine": "Gedroogde cameliabloesem getrokken, lichtroze aftreksel en mild bloemaroma — geen bladthee.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g (2–3 bloesems) op 300 ml",
     "rounds": "2 aftreksels",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-magnolia": {
     "name": "Magnolia",
-    "oneLine": "Gedroogde magnoliaknoppen getrokken, scherp koel bloemaroma.",
+    "oneLine": "Gedroogde magnoliaknoppen getrokken — scherp koel bloemaroma.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g (3–4 knoppen) op 300 ml",
     "rounds": "2 aftreksels",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-cherryblossom": {
     "name": "Kersenbloesem",
-    "oneLine": "In zout ingelegde kersenbloesem geopend met heet water, lichtroze bloem en milde zoutheid.",
+    "oneLine": "In zout ingelegde kersenbloesem geopend met heet water — lichtroze bloem en milde zoutheid.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g ingelegde bloesems (2–3 bloemen) op 200 ml",
     "rounds": "2 aftreksels",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-loquat": {
     "name": "Loquat",
-    "oneLine": "Gedroogd loquatblad afgekookt, eenvoudige heldere smaak met lichte bitterheid erachter.",
+    "oneLine": "Gedroogd loquatblad afgekookt — eenvoudige heldere smaak met lichte bitterheid erachter.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g op 500 ml",
     "rounds": "2 aftreksels",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-cinnamon": {
     "name": "Kaneel",
-    "oneLine": "Kaneelbast afgekookt, zoet scherp aroma; cassia en Ceylon zijn verschillende soorten.",
+    "oneLine": "Kaneelbast afgekookt, zoet scherp aroma — cassia en Ceylon zijn verschillende soorten.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "5 g (één stokje) op 500 ml",
     "rounds": "2 aftreksels",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-tamarind": {
     "name": "Tamarinde",
-    "oneLine": "Tamarindepulp opgelost in water, zuur eerst en zoetheid erachter.",
+    "oneLine": "Tamarindepulp opgelost in water — zuur eerst en zoetheid erachter.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "10 g pulp op 500 ml",
     "rounds": "2 aftreksels",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-marjoram": {
     "name": "Marjolein",
-    "oneLine": "Marjoleinblad getrokken, zoet warm kruidig aroma; een andere soort dan oregano.",
+    "oneLine": "Marjoleinblad getrokken, zoet warm kruidig aroma — een andere soort dan oregano.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 200 ml",
     "rounds": "2 aftreksels",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-acacia": {
     "name": "Acacia",
-    "oneLine": "Gedroogde Robinia-bloemen getrokken, honingachtig zoet bloemaroma; geen echte Acacia.",
+    "oneLine": "Gedroogde Robinia-bloemen getrokken, honingachtig zoet bloemaroma — geen echte Acacia.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2 aftreksels",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-edelweiss": {
     "name": "Edelweiss",
-    "oneLine": "Gekweekte edelweissbloemen getrokken, eenvoudige heldere smaak met lichte bloemtonen.",
+    "oneLine": "Gekweekte edelweissbloemen getrokken — eenvoudige heldere smaak met lichte bloemtonen.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g op 300 ml",
     "rounds": "2 aftreksels",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanthus",
-    "oneLine": "Alleen osmanthusbloemen getrokken, abrikoos- en perzikachtig zoet bloemaroma.",
+    "oneLine": "Alleen osmanthusbloemen getrokken — abrikoos- en perzikachtig zoet bloemaroma.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g bloesem (2 tl) op 300 ml",
     "rounds": "3 aftreksels",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-celosia": {
     "name": "Celosia",
-    "oneLine": "Gedroogde celosiabloemen getrokken, lichtroze aftreksel, heldere eenvoudige smaak.",
+    "oneLine": "Gedroogde celosiabloemen getrokken — lichtroze aftreksel, heldere eenvoudige smaak.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "3 g bloesem op 300 ml",
     "rounds": "3 aftreksels",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-violet": {
     "name": "Viooltje",
-    "oneLine": "Gedroogde viooltjesbloemen getrokken, violet aftreksel dat met zuur roze wordt.",
+    "oneLine": "Gedroogde viooltjesbloemen getrokken — violet aftreksel dat met zuur roze wordt.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g bloesem op 300 ml",
     "rounds": "3 aftreksels",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-iris": {
     "name": "Iris",
-    "oneLine": "Iris wordt niet algemeen als thee gedronken; deze vermelding is voor encyclopedische registratie.",
+    "oneLine": "Iris wordt niet algemeen als thee gedronken — deze vermelding is voor encyclopedische registratie.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g bloesem op 300 ml",
     "rounds": "2 aftreksels",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-pansy": {
     "name": "Driekleurig viooltje",
-    "oneLine": "Voor voedsel geteelde viooltjesbloemen getrokken, kleurinteresse en mild aroma.",
+    "oneLine": "Voor voedsel geteelde viooltjesbloemen getrokken — kleurinteresse en mild aroma.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g bloesem op 300 ml",
     "rounds": "3 aftreksels",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataNl = (function () {
   },
   "herb-freesia": {
     "name": "Freesia",
-    "oneLine": "Freesia wordt niet algemeen als thee gedronken; deze vermelding is voor encyclopedische registratie.",
+    "oneLine": "Freesia wordt niet algemeen als thee gedronken — deze vermelding is voor encyclopedische registratie.",
     "oxidation": "Geen · cafeïnevrij",
     "ratioNote": "2 g bloesem op 300 ml",
     "rounds": "2 aftreksels",
@@ -8660,7 +8660,7 @@ window.TEAFaiDataNl = (function () {
   },
   "oolong": {
     "name": "Oolongthee",
-    "oneLine": "De kunst van half-oxideren: stoppen op precies het punt dat je wilt.",
+    "oneLine": "De kunst van half-oxideren — stoppen op precies het punt dat je wilt.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g op 110 ml in een gaiwan; 5 g op 300 ml in een westerse kop",
     "rounds": "7–10 treksels",
@@ -8680,7 +8680,7 @@ window.TEAFaiDataNl = (function () {
   },
   "black": {
     "name": "Zwarte thee",
-    "oneLine": "Volledig geoxideerd. De rode kleur en de kracht om melk te dragen komen hiervandaan.",
+    "oneLine": "Volledig geoxideerd — De rode kleur en de kracht om melk te dragen komen hiervandaan.",
     "oxidation": "80–95%",
     "ratioNote": "Voor melkthee gebruik je 5 g op 200 ml voor een sterker kopje",
     "rounds": "1–2 treksels",
@@ -8701,7 +8701,7 @@ window.TEAFaiDataNl = (function () {
   },
   "dark": {
     "name": "Donkere thee · Pu-erh",
-    "oneLine": "Tijd is hier geen houdbaarheid; het is een ingrediënt.",
+    "oneLine": "Tijd is hier geen houdbaarheid — het is een ingrediënt.",
     "oxidation": "Nagefermenteerd",
     "ratioNote": "5 g op 100 ml in een gaiwan of Yixing-pot; één of twee keer spoelen",
     "rounds": "8 of meer treksels",
