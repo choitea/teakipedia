@@ -468,6 +468,7 @@
       renderBagList();
     }
     if (view === "records") renderRecords();
+    if (view === "timer") unlockAudio();
   }
 
   $$(".tab").forEach(function (tab) {
@@ -1555,7 +1556,8 @@
      화면이 꺼진 상태에서도 완료음이 울립니다. 파일을 받지 못한 경우에만
      아래 기존 캐논 합성음으로 대신 울립니다 (2026-12-20 교체). */
   var alarmBuffer = null;
-  var alarmLoading = false;
+  var alarmLoadPromise = null;
+  var alarmPlaySeq = 0;
   var alarmSource = null;
   var alarmGain = null;
   var alarmLoopTimer = null;
@@ -1570,33 +1572,51 @@
   }
 
   function loadTimerAlarm() {
-    if (alarmBuffer || alarmLoading || !timer.audio) return;
-    alarmLoading = true;
-    var script = document.createElement("script");
-    script.src = "timer-alarm.js?v=1";
-    script.onload = function () {
-      try {
-        var data = window.TEAKIPEDIA_TIMER_ALARM || "";
-        var b64 = data.slice(data.indexOf(",") + 1);
-        var bin = window.atob(b64);
-        var bytes = new Uint8Array(bin.length);
-        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        var done = function (buffer) {
-          alarmBuffer = buffer;
-          alarmLoading = false;
-        };
-        var fail = function () { alarmLoading = false; };
-        var p = timer.audio.decodeAudioData(bytes.buffer, done, fail);
-        if (p && p.catch) p.catch(fail);
-      } catch (e) {
-        alarmLoading = false;
+    if (alarmBuffer) return Promise.resolve(alarmBuffer);
+    if (alarmLoadPromise) return alarmLoadPromise;
+    if (!timer.audio) return Promise.resolve(null);
+    alarmLoadPromise = new Promise(function (resolve) {
+      var settled = false;
+      function done(buffer) {
+        if (settled) return;
+        settled = true;
+        alarmBuffer = buffer || null;
+        if (!alarmBuffer) alarmLoadPromise = null;
+        resolve(alarmBuffer);
       }
-    };
-    script.onerror = function () { alarmLoading = false; };
-    document.head.appendChild(script);
+      function fail() {
+        if (settled) return;
+        settled = true;
+        alarmLoadPromise = null;
+        resolve(null);
+      }
+      var script = document.createElement("script");
+      /* v=1로 한 번이라도 잘못 잡힌 캐시가 있으면 그대로 남으므로,
+         새 주소로 강제 갱신해 실제 알람 파일을 다시 받습니다. */
+      script.src = "timer-alarm.js?v=2";
+      script.onload = function () {
+        try {
+          var data = window.TEAKIPEDIA_TIMER_ALARM || "";
+          var comma = data.indexOf(",");
+          if (comma < 0) { fail(); return; }
+          var bin = window.atob(data.slice(comma + 1));
+          var bytes = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          var p = timer.audio.decodeAudioData(bytes.buffer, done, fail);
+          if (p && p.then) p.then(done, fail);
+        } catch (e) {
+          fail();
+        }
+      };
+      script.onerror = fail;
+      document.head.appendChild(script);
+    });
+    return alarmLoadPromise;
   }
 
   function stopTimerAlarm() {
+    /* 로딩을 기다리던 미리듣기·완료 알람도 함께 취소합니다 */
+    alarmPlaySeq += 1;
     var wasRinging = alarmRinging;
     alarmRinging = false;
     if (alarmLoopTimer) {
@@ -1625,9 +1645,10 @@
     } catch (e) {}
   }
 
-  function playChime(long) {
+  function playChime(long, allowFallback) {
     if (timer.muted) return;
     stopTimerAlarm();
+    var playSeq = ++alarmPlaySeq;
     try {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
@@ -1663,7 +1684,17 @@
         }
         return;
       }
-      loadTimerAlarm();
+      if (!allowFallback) {
+        if (long) {
+          alarmRinging = true;
+          renderAlarmStop();
+        }
+        loadTimerAlarm().then(function (buffer) {
+          if (playSeq !== alarmPlaySeq || timer.muted) return;
+          playChime(long, !buffer);
+        });
+        return;
+      }
 
       /* 리미터는 최대 출력 바로 아래에서만 잡습니다. 세게 걸면 커진 소리가
          다시 눌려 버립니다 (2026-12-10: 소리 3배 추가 상향에 맞춰 천장을 올림) */
@@ -12198,7 +12229,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1212", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1958", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
