@@ -1514,11 +1514,10 @@
   }
 
   function planBoxHtml(plan) {
-    var feats = [
-      "member." + plan + "F1",
-      "member." + plan + "F2",
-      "member." + plan + "F3"
-    ];
+    /* 등급 설명 최종 문구 (2026-12-20 CHOI): 다우 7줄·다실 3줄·다원 4줄 */
+    var counts = { personal: 7, teahouse: 3, maker: 4 };
+    var feats = [];
+    for (var fi = 1; fi <= (counts[plan] || 3); fi++) feats.push("member." + plan + "F" + fi);
     return (
       '<div class="plan-box' +
       (plan === "maker" ? " biz" : "") +
@@ -2113,13 +2112,13 @@
           "</p></div>") +
       '<div class="plan-box free-box"><div class="pb-top"><b>' +
       esc(t("member.free")) +
-      '</b></div><ul><li>' +
-      esc(t("member.freeF1")) +
-      "</li><li>" +
-      esc(t("member.freeF2")) +
-      "</li><li>" +
-      esc(t("member.freeF3")) +
-      "</li></ul></div>" +
+      '</b></div><ul>' +
+      [1, 2, 3, 4, 5]
+        .map(function (fi) {
+          return "<li>" + esc(t("member.freeF" + fi)) + "</li>";
+        })
+        .join("") +
+      "</ul></div>" +
       '<div class="billing-toggle" role="group" aria-label="' +
       esc(t("member.billingMonthly")) +
       " / " +
