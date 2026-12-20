@@ -2657,7 +2657,9 @@ html[lang="zh-TW"] .quiz-q {
 }
 
 .sc-mapname {
+  font-family: var(--sans);
   font-size: 11px;
+  letter-spacing: -0.01em;
   font-weight: 600;
   color: var(--ink-soft);
 }
