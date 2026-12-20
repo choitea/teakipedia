@@ -9029,19 +9029,6 @@
     var name = l10n(shop.name);
     var menu = shop.menus || [];
     var phone = shop.phone || null;
-    var secondBtn = phone
-      ? '<a class="sc-btn" href="tel:' +
-        esc(phone.tel) +
-        '" aria-label="' +
-        esc(l10n(shop.phoneNote) || t("shop.call")) +
-        '"><svg width="14" height="14"><use href="#ic-sound"/></svg>' +
-        esc(t("shop.call")) +
-        "</a>"
-      : '<a class="sc-btn" href="' +
-        esc(shop.placeUrl || mapHref(shop)) +
-        '" target="_blank" rel="noopener"><svg width="14" height="14"><use href="#ic-globe"/></svg>' +
-        esc(t("shop.place")) +
-        "</a>";
 
     var hoursRows = WEEK_ORDER.map(function (day) {
       var span = (shop.hours || {})[day];
@@ -9141,16 +9128,6 @@
       "</div>" +
       /* 고정 매장은 카드 앞면에 지도 핀 링크(네이버·카카오·구글)를 바로 보여 줍니다 */
       (shop.pinned && mapLinks ? '<div class="sc-maps sc-maps-top">' + mapLinks + "</div>" : "") +
-      '<div class="sc-actions">' +
-      '<a class="sc-btn primary" href="' +
-      esc(mapHref(shop)) +
-      '" target="_blank" rel="noopener" aria-label="' +
-      esc(t("shop.mapAria", { name: name })) +
-      '"><svg width="14" height="14"><use href="#ic-globe"/></svg>' +
-      esc(t("shop.map")) +
-      "</a>" +
-      secondBtn +
-      "</div>" +
       '<div class="sc-more" data-more="' +
       esc(shop.slug) +
       '">' +
