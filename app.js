@@ -9044,25 +9044,6 @@
       );
     }).join("");
 
-    var maps = shop.maps || {};
-    var mapLinks = [
-      ["naver", "NAVER"],
-      ["kakao", "Kakao"],
-      ["google", "Google"]
-    ]
-      .filter(function (m) {
-        return maps[m[0]];
-      })
-      .map(function (m) {
-        return (
-          '<a class="sc-maplink" href="' +
-          esc(maps[m[0]]) +
-          '" target="_blank" rel="noopener">' +
-          esc(m[1]) +
-          "</a>"
-        );
-      })
-      .join("");
 
     var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 5);
     return (
@@ -9126,8 +9107,6 @@
         })
         .join("") +
       "</div>" +
-      /* 고정 매장은 카드 앞면에 지도 핀 링크(네이버·카카오·구글)를 바로 보여 줍니다 */
-      (shop.pinned && mapLinks ? '<div class="sc-maps sc-maps-top">' + mapLinks + "</div>" : "") +
       '<div class="sc-more" data-more="' +
       esc(shop.slug) +
       '">' +
@@ -9157,7 +9136,6 @@
       "<br />" +
       esc(l10n(shop.near)) +
       "</p>" +
-      (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
       (phone ? '<p class="sc-note">' + esc(phone.display) + "</p>" : "") +
       "</div>" +
       "</article>"
