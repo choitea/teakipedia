@@ -1355,6 +1355,7 @@
     circle.style.strokeDashoffset = timer.done ? "0" : String(-RING_C * clamp(progress, 0, 1));
     circle.style.stroke = timer.done ? "#B97A3D" : view.accent;
 
+    renderAlarmStop();
     var startBtn = $("#startBtn");
     if (timer.done) startBtn.textContent = timer.steep < maxSteep() ? t("btn.next") : t("btn.again");
     else if (timer.running) startBtn.textContent = t("btn.pause");
@@ -1515,9 +1516,12 @@
     timer.running = false;
     timer.done = true;
     stopTick();
-    releaseWakeLock();
     renderTimerText();
     playChime(true);
+    /* 알람은 끄기 버튼이나 뒤로 가기 전까지 계속 울리므로,
+       울리는 동안은 화면이 꺼지지 않게 Wake Lock을 유지합니다 */
+    if (timer.muted) releaseWakeLock();
+    else requestWakeLock();
     if (navigator.vibrate) {
       try {
         navigator.vibrate([90, 70, 90]);
@@ -1553,6 +1557,17 @@
   var alarmBuffer = null;
   var alarmLoading = false;
   var alarmSource = null;
+  var alarmGain = null;
+  var alarmLoopTimer = null;
+  var alarmRinging = false;
+
+  /* 동그라미 안 알람 끄기 버튼은 알람이 울릴 때만 보입니다 */
+  function renderAlarmStop() {
+    var btn = $("#alarmStopBtn");
+    if (!btn) return;
+    btn.hidden = !alarmRinging;
+    if (alarmRinging) btn.textContent = t("timer.stopAlarm");
+  }
 
   function loadTimerAlarm() {
     if (alarmBuffer || alarmLoading || !timer.audio) return;
@@ -1582,9 +1597,22 @@
   }
 
   function stopTimerAlarm() {
-    if (!alarmSource) return;
-    try { alarmSource.stop(); } catch (e) {}
-    alarmSource = null;
+    var wasRinging = alarmRinging;
+    alarmRinging = false;
+    if (alarmLoopTimer) {
+      window.clearInterval(alarmLoopTimer);
+      alarmLoopTimer = null;
+    }
+    if (alarmSource) {
+      try { alarmSource.stop(); } catch (e) {}
+      alarmSource = null;
+    }
+    if (alarmGain) {
+      try { alarmGain.disconnect(); } catch (e) {}
+      alarmGain = null;
+    }
+    if (wasRinging && !timer.running) releaseWakeLock();
+    renderAlarmStop();
   }
 
   function unlockAudio() {
@@ -1612,10 +1640,17 @@
         var source = ctx.createBufferSource();
         var gain = ctx.createGain();
         source.buffer = alarmBuffer;
+        /* 완료 알람은 끄기 버튼이나 뒤로 가기 전까지 계속 반복됩니다 */
+        source.loop = !!long;
         gain.gain.setValueAtTime(1, now);
         source.connect(gain);
         gain.connect(ctx.destination);
         alarmSource = source;
+        alarmGain = gain;
+        if (long) {
+          alarmRinging = true;
+          renderAlarmStop();
+        }
         source.onended = function () {
           if (alarmSource === source) alarmSource = null;
         };
@@ -1638,7 +1673,10 @@
       out.ratio.value = 20;
       out.attack.value = 0.002;
       out.release.value = 0.18;
-      out.connect(ctx.destination);
+      alarmGain = ctx.createGain();
+      alarmGain.gain.setValueAtTime(1, now);
+      out.connect(alarmGain);
+      alarmGain.connect(ctx.destination);
 
       function bell(freq, start, peak, dur) {
         var osc = ctx.createOscillator();
@@ -1679,8 +1717,17 @@
       }
 
       if (long) {
+        alarmRinging = true;
+        renderAlarmStop();
         playPhrase(now, 16);
         playPhrase(now + 16 * STEP + 0.4, 16);
+        /* 폴백 합성음도 끄기 버튼이나 뒤로 가기 전까지 계속 반복됩니다 */
+        alarmLoopTimer = window.setInterval(function () {
+          if (!alarmRinging) return;
+          var base = ctx.currentTime + 0.03;
+          playPhrase(base, 16);
+          playPhrase(base + 16 * STEP + 0.4, 16);
+        }, (16 * STEP + 0.4) * 2 * 1000);
       } else {
         playPhrase(now, 8);
       }
@@ -1744,6 +1791,19 @@
         renderAutoInc();
       });
     }
+    var alarmStopBtn = $("#alarmStopBtn");
+    if (alarmStopBtn) {
+      alarmStopBtn.addEventListener("click", function () {
+        stopTimerAlarm();
+        if (navigator.vibrate) {
+          try { navigator.vibrate(0); } catch (e) {}
+        }
+      });
+    }
+    /* 뒤로 가기를 누르면 울리던 알람을 멈춥니다 */
+    window.addEventListener("popstate", function () {
+      if (alarmRinging) stopTimerAlarm();
+    });
     $("#muteToggle").addEventListener("click", function () {
       timer.muted = !timer.muted;
       storeSet(MUTE_KEY, timer.muted);

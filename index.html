@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1184" />
+    <link rel="stylesheet" href="styles.css?v=1185" />
     <!-- 데이터·스크립트는 미리 받지 않습니다. 첫 화면(껍데기)이 먼저 뜨고,
          본문 끝 부트 로더가 필요한 파일을 그때 받아 화면을 채웁니다. -->
     <script>
@@ -485,6 +485,7 @@
               <div class="ring-time" id="ringTime" role="timer" aria-live="off">01:30</div>
               <div class="ring-tea" id="ringTea">녹차 · 1포</div>
               <div class="ring-state" id="ringState" data-i18n="state.ready">준비</div>
+              <button class="alarm-stop-btn" id="alarmStopBtn" type="button" data-i18n="timer.stopAlarm" hidden>알람 끄기</button>
             </div>
           </div>
         </div>
@@ -936,10 +937,10 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1220"),
+            load("i18n.js?v=1221"),
             load("data.js?v=1950")
           ])
-            .then(function () { return load("app.js?v=1246"); })
+            .then(function () { return load("app.js?v=1247"); })
             .then(function () {
               var idle = window.requestIdleCallback
                 ? function (fn) { window.requestIdleCallback(fn, { timeout: 2000 }); }

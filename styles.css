@@ -688,6 +688,29 @@ a {
   color: var(--amber);
 }
 
+/* 동그라미 안 알람 끄기 버튼 — 알람이 울릴 때만 나타납니다 */
+.alarm-stop-btn {
+  position: absolute;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 999px;
+  background: var(--amber);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 10px 18px;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.alarm-stop-btn[hidden] {
+  display: none;
+}
+
 .steep-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
