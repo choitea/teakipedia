@@ -343,7 +343,7 @@ window.TEAFaiDataJa = (function () {
   var TEAS = {
     "dark-xiaofa-tuo": {
       "name": "销法沱",
-      "oneLine": "フランス輸出向けに作られた下関のプーアル熟茶・沱茶で、丸い甘みとキャラメルのような熟成香が特徴です。",
+      "oneLine": "フランス輸出向けに作られた下関のプーアル熟茶・沱茶 — 丸い甘みとキャラメルのような熟成香が特徴です。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1〜2回",
       "rounds": "8煎",
@@ -359,7 +359,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-menghai": {
       "name": "勐海",
-      "oneLine": "雲南・西双版納の勐海県の大葉種プーアル茶で、力強さと明瞭な回甘が特徴です。",
+      "oneLine": "雲南・西双版納の勐海県の大葉種プーアル茶 — 力強さと明瞭な回甘が特徴です。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5–8 g、洗茶1〜2回",
       "rounds": "10煎",
@@ -375,7 +375,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-tea-flower": {
       "name": "茶の花",
-      "oneLine": "茶樹の花を乾かして淹れるお茶。蜂蜜や花粉のような香り、やさしい甘み、少量のカフェインを含みます。",
+      "oneLine": "茶樹の花を乾かして淹れるお茶 — 蜂蜜や花粉のような香り、やさしい甘み、少量のカフェインを含みます。",
       "oxidation": "無発酵・カフェイン少なめ",
       "ratioNote": "200 mlに2〜3 g",
       "rounds": "2〜3煎",
@@ -391,7 +391,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-qingxin-baozhong": {
       "name": "青心包種茶",
-      "oneLine": "青心烏龍品種を軽く酸化させ、条形に揉んだ台湾の包種茶。蘭や梔子のような澄んだ花香が特徴です。",
+      "oneLine": "青心烏龍品種を軽く酸化させ、条形に揉んだ台湾の包種茶 — 蘭や梔子のような澄んだ花香が特徴です。",
       "oxidation": "8–12%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4",
@@ -407,7 +407,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-moli": {
       "name": "茉莉香単叢",
-      "oneLine": "花を加えず、ジャスミンの香りが葉そのものから出る鳳凰単叢の香型。甘い香りと澄んだ余韻が特徴です。",
+      "oneLine": "花を加えず、ジャスミンの香りが葉そのものから出る鳳凰単叢の香型 — 甘い香りと澄んだ余韻が特徴です。",
       "oxidation": "約40%",
       "ratioNote": "120 ml蓋碗に6 g",
       "rounds": "9煎前後",
@@ -423,7 +423,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-yangmei": {
       "name": "楊梅香単叢",
-      "oneLine": "花を加えず、ヤマモモの香りが葉そのものから出る鳳凰単叢の香型。甘い香りと澄んだ余韻が特徴です。",
+      "oneLine": "花を加えず、ヤマモモの香りが葉そのものから出る鳳凰単叢の香型 — 甘い香りと澄んだ余韻が特徴です。",
       "oxidation": "約40%",
       "ratioNote": "120 ml蓋碗に6 g",
       "rounds": "9煎前後",
@@ -439,7 +439,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-huangcha": {
       "name": "黄茶香単叢",
-      "oneLine": "花を加えず、黄茶の香りが葉そのものから出る鳳凰単叢の香型。甘い香りと澄んだ余韻が特徴です。",
+      "oneLine": "花を加えず、黄茶の香りが葉そのものから出る鳳凰単叢の香型 — 甘い香りと澄んだ余韻が特徴です。",
       "oxidation": "約40%",
       "ratioNote": "120 ml蓋碗に6 g",
       "rounds": "9煎前後",
@@ -455,7 +455,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-mudanwang": {
       "name": "牡丹王",
-      "oneLine": "白牡丹の最上級の呼び名で、大きくふっくらした早春の芽に、開き始めた小さな葉が一枚つく。",
+      "oneLine": "白牡丹の最上級の呼び名 — 大きくふっくらした早春の芽に、開き始めた小さな葉が一枚つく。",
       "oxidation": "約5–10%",
       "ratioNote": "150 mlに4–5 g",
       "rounds": "5–6煎",
@@ -471,7 +471,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-shuixian-bai": {
       "name": "水仙白",
-      "oneLine": "烏龍茶品種として知られる大葉種・水仙の芽と若葉を萎凋・乾燥させた、澄んだ蘭のような香りの白茶。",
+      "oneLine": "烏龍茶品種として知られる大葉種・水仙の芽と若葉を萎凋・乾燥させた — 澄んだ蘭のような香りの白茶。",
       "oxidation": "約5–10%",
       "ratioNote": "200 mlに4 g",
       "rounds": "5–6煎",
@@ -487,7 +487,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-songxi-jiulong-dabai": {
       "name": "松溪九龍大白",
-      "oneLine": "福建省松溪県の九龍大白品種の白茶で、大きくふっくらした芽、密な銀色の産毛、澄んだ花香と甘みで知られる。",
+      "oneLine": "福建省松溪県の九龍大白品種の白茶 — 大きくふっくらした芽、密な銀色の産毛、澄んだ花香と甘みで知られる。",
       "oxidation": "約5–10%",
       "ratioNote": "150 mlに4–5 g",
       "rounds": "4–6煎",
@@ -503,7 +503,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-dawu-huangcha": {
       "name": "大悟黄茶",
-      "oneLine": "湖北省大悟県の新しい黄茶で、夏秋の葉を使い、三度の悶黄（もんこう）で蜂蜜のような香りと柔らかな甘みを出す。",
+      "oneLine": "湖北省大悟県の新しい黄茶 — 夏秋の葉を使い、三度の悶黄（もんこう）で蜂蜜のような香りと柔らかな甘みを出す。",
       "oxidation": "約20%",
       "ratioNote": "150 mlに3–4 g",
       "rounds": "3–4煎",
@@ -519,7 +519,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-mingqian-huangjinya": {
       "name": "明前黄金芽",
-      "oneLine": "清明前に摘んだ黄金芽品種の金色の芽で、澄んだ甘みとうまみがあり、苦みはごく少ない。",
+      "oneLine": "清明前に摘んだ黄金芽品種の金色の芽 — 澄んだ甘みとうまみがあり、苦みはごく少ない。",
       "oxidation": "約10%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -535,7 +535,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-zhaoqing": {
       "name": "肇慶黄茶",
-      "oneLine": "広東省肇慶の温暖で湿った山麓の黄茶。悶黄で金色の茶湯になり、柔らかな甘みと炊いた穀物の温かさがある。",
+      "oneLine": "広東省肇慶の温暖で湿った山麓の黄茶 — 悶黄で金色の茶湯になり、柔らかな甘みと炊いた穀物の温かさがある。",
       "oxidation": "15%",
       "ratioNote": "200 mlに3 g",
       "rounds": "3–4煎",
@@ -551,7 +551,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-longjing": {
       "name": "西湖龍井茶",
-      "oneLine": "中国十大銘茶の筆頭に数えられる西湖の釜炒り緑茶。平たく整えた葉から、炒った大豆や栗の香ばしさと澄んだ甘みが広がります。",
+      "oneLine": "中国十大銘茶の筆頭に数えられる西湖の釜炒り緑茶 — 平たく整えた葉から、炒った大豆や栗の香ばしさと澄んだ甘みが広がります。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml。グラスでは先に湯を注ぐ",
       "rounds": "3〜4煎",
@@ -566,7 +566,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-biluochun": {
       "name": "碧螺春",
-      "oneLine": "早春の洞庭山の芽から作る細く巻いた緑茶。産毛のある新芽と、澄んだ花や果物の香りで知られます。",
+      "oneLine": "早春の洞庭山の芽から作る細く巻いた緑茶 — 産毛のある新芽と、澄んだ花や果物の香りで知られます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml。低温が最大のコツ",
       "rounds": "3〜4煎",
@@ -581,7 +581,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-maofeng": {
       "name": "黄山毛峰",
-      "oneLine": "霧深い黄山の比較的新しい銘茶。黄緑色の葉から、やわらかな焙煎の香り、蘭のような爽やかさ、長く続く旨みが得られます。",
+      "oneLine": "霧深い黄山の比較的新しい銘茶 — 黄緑色の葉から、やわらかな焙煎の香り、蘭のような爽やかさ、長く続く旨みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -596,7 +596,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-sencha": {
       "name": "煎茶",
-      "oneLine": "日本の日常のお茶で、緑茶消費の60%を占めます。蒸した葉が海苔のような香りと旨みに軽い渋みを合わせます。",
+      "oneLine": "日本の日常のお茶 — 緑茶消費の60%を占めます。蒸した葉が海苔のような香りと旨みに軽い渋みを合わせます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml。1煎目は70 °Cで",
       "rounds": "3煎",
@@ -611,7 +611,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gyokuro": {
       "name": "玉露",
-      "oneLine": "20日以上遮光して育て、「玉の露」と名付けられたお茶。濃緑の針状の葉から、味噌や出汁のような旨みとクリーミーな口当たりが広がります。",
+      "oneLine": "20日以上遮光して育て、「玉の露」と名付けられたお茶 — 濃緑の針状の葉から、味噌や出汁のような旨みとクリーミーな口当たりが広がります。",
       "oxidation": "0%",
       "ratioNote": "5 gに40 ml。葉は多め、湯はごく少なめ",
       "rounds": "3煎",
@@ -626,7 +626,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-matcha": {
       "name": "抹茶",
-      "oneLine": "遮光栽培した碾茶を細かく挽き、湯の中で点てるお茶。濃い緑色で、旨みが際立ちます。",
+      "oneLine": "遮光栽培した碾茶を細かく挽き、湯の中で点てるお茶。濃い緑色 — 旨みが際立ちます。",
       "oxidation": "0%",
       "ratioNote": "薄茶は2 gに60 ml、濃茶は4 gに60 ml",
       "rounds": "1碗",
@@ -641,7 +641,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jeju": {
       "name": "ウジョン（済州）",
-      "oneLine": "1979年に始まった茶園で摘む、穀雨前の済州の一番葉。火山性の土壌と海風が、若々しい緑の香りと香ばしさに穏やかな余韻を与えます。",
+      "oneLine": "1979年に始まった茶園で摘む、穀雨前の済州の一番葉 — 火山性の土壌と海風が、若々しい緑の香りと香ばしさに穏やかな余韻を与えます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -656,7 +656,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-silverneedle": {
       "name": "白毫銀針",
-      "oneLine": "福鼎と政和の芽だけから作る白茶。萎凋と乾燥を経て、銀色の産毛をまとい、澄んだ甘みを持ちます。",
+      "oneLine": "福鼎と政和の芽だけから作る白茶 — 萎凋と乾燥を経て、銀色の産毛をまとい、澄んだ甘みを持ちます。",
       "oxidation": "5%",
       "ratioNote": "3 gに200 ml",
       "rounds": "4〜5煎",
@@ -671,7 +671,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-peony": {
       "name": "白牡丹",
-      "oneLine": "一芽二葉が牡丹の花のように開く白茶。白い花と干し草の香りに軽やかななつめの甘みが重なり、銀針よりもコクがあります。",
+      "oneLine": "一芽二葉が牡丹の花のように開く白茶 — 白い花と干し草の香りに軽やかななつめの甘みが重なり、銀針よりもコクがあります。",
       "oxidation": "8%",
       "ratioNote": "4 gに200 ml",
       "rounds": "4〜5煎",
@@ -686,7 +686,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-shoumei": {
       "name": "寿眉",
-      "oneLine": "福建白茶の葉を主体とする等級。干し草となつめの甘みが濃い黄色の水色に現れ、保管して熟成させるのに向きます。",
+      "oneLine": "福建白茶の葉を主体とする等級 — 干し草となつめの甘みが濃い黄色の水色に現れ、保管して熟成させるのに向きます。",
       "oxidation": "10%",
       "ratioNote": "4 gに200 ml。煮出す場合は5 gに500 ml",
       "rounds": "4〜5煎",
@@ -701,7 +701,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-aged": {
       "name": "老白茶",
-      "oneLine": "3年以上熟成させた福建の白茶。琥珀色の水色に、なつめ、ドライフルーツ、薬草の香りと丸みのある甘みが重なります。",
+      "oneLine": "3年以上熟成させた福建の白茶 — 琥珀色の水色に、なつめ、ドライフルーツ、薬草の香りと丸みのある甘みが重なります。",
       "oxidation": "15%",
       "ratioNote": "5 gに200 ml。煮出す場合は5 gに500 ml",
       "rounds": "5煎以上",
@@ -716,7 +716,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-gongmei": {
       "name": "貢眉",
-      "oneLine": "菜茶の実生株の柔らかい新梢から作る福建の白茶。干し草と花の香りの後に、なつめのような甘みが続きます。",
+      "oneLine": "菜茶の実生株の柔らかい新梢から作る福建の白茶 — 干し草と花の香りの後に、なつめのような甘みが続きます。",
       "oxidation": "10%",
       "ratioNote": "4 gに200 ml",
       "rounds": "4〜5煎",
@@ -731,7 +731,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-luanguapian": {
       "name": "六安瓜片",
-      "oneLine": "芽と茎を取り除き、葉だけで作る唯一の緑茶。瓜の種のように平たい葉から、炒った栗の香り、厚みのあるコク、甘みが得られます。",
+      "oneLine": "芽と茎を取り除き、葉だけで作る唯一の緑茶 — 瓜の種のように平たい葉から、炒った栗の香り、厚みのあるコク、甘みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -746,7 +746,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-houkui": {
       "name": "太平猴魁",
-      "oneLine": "布と網で押さえて格子模様を付けた中国最大の緑茶。手のひらほどの大きな葉でも、苦みなく蘭の香りと軽い旨みが得られます。",
+      "oneLine": "布と網で押さえて格子模様を付けた中国最大の緑茶 — 手のひらほどの大きな葉でも、苦みなく蘭の香りと軽い旨みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -761,7 +761,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-maojian": {
       "name": "信陽毛尖",
-      "oneLine": "1915年のパナマ・太平洋万国博覧会で金賞を取った河南の銘茶。針のようにまっすぐな葉から、若草、栗の香りと生き生きした渋みが立ちます。",
+      "oneLine": "1915年のパナマ・太平洋万国博覧会で金賞を取った河南の銘茶 — 針のようにまっすぐな葉から、若草、栗の香りと生き生きした渋みが立ちます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -776,7 +776,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-lushan": {
       "name": "廬山雲霧",
-      "oneLine": "江西省廬山の霧の地域で作る釜炒り緑茶。産毛のある葉、澄んだ水色、旨みが特徴です。",
+      "oneLine": "江西省廬山の霧の地域で作る釜炒り緑茶 — 産毛のある葉、澄んだ水色、旨みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -791,7 +791,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-hojicha": {
       "name": "ほうじ茶",
-      "oneLine": "1920年代の京都で生まれ、煎茶を強く焙じたお茶。200 °C近くの熱が炒った穀物、キャラメル、木の香りをもたらし、苦みはほとんどありません。",
+      "oneLine": "1920年代の京都で生まれ、煎茶を強く焙じたお茶 — 200 °C近くの熱が炒った穀物、キャラメル、木の香りをもたらし、苦みはほとんどありません。",
       "oxidation": "0%",
       "ratioNote": "3 gに130 ml",
       "rounds": "2〜3煎",
@@ -806,7 +806,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-genmaicha": {
       "name": "玄米茶",
-      "oneLine": "緑茶と炒った米を合わせた日本のブレンド茶。若草の緑茶の土台に、焦がしたご飯の香ばしさが重なります。",
+      "oneLine": "緑茶と炒った米を合わせた日本のブレンド茶 — 若草の緑茶の土台に、焦がしたご飯の香ばしさが重なります。",
       "oxidation": "0%",
       "ratioNote": "3 gに130 ml（米を含む）",
       "rounds": "2〜3煎",
@@ -821,7 +821,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-hadong": {
       "name": "ウジョン（河東）",
-      "oneLine": "新羅時代から茶の産地である河東の、穀雨前の最も早い葉。智異山の野生的な茶園が、若葉の香り、香ばしさ、長い旨みを与えます。",
+      "oneLine": "新羅時代から茶の産地である河東の、穀雨前の最も早い葉 — 智異山の野生的な茶園が、若葉の香り、香ばしさ、長い旨みを与えます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -836,7 +836,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-sejak": {
       "name": "細雀（セジャク）",
-      "oneLine": "穀雨後に摘んだ葉で作る韓国緑茶の等級。ウジョンよりも若草と香ばしさが強く現れます。",
+      "oneLine": "穀雨後に摘んだ葉で作る韓国緑茶の等級 — ウジョンよりも若草と香ばしさが強く現れます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -851,7 +851,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jungjak": {
       "name": "中雀（チュンジャク）",
-      "oneLine": "5月に摘む一芽三葉で作る韓国緑茶の等級。香ばしい香りとはっきりした渋みが一体となります。",
+      "oneLine": "5月に摘む一芽三葉で作る韓国緑茶の等級 — 香ばしい香りとはっきりした渋みが一体となります。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -866,7 +866,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-daejak": {
       "name": "大雀（テジャク）",
-      "oneLine": "初夏の粗い葉で作る韓国緑茶の最後の摘採等級。香ばしさとはっきりした渋みが特徴です。",
+      "oneLine": "初夏の粗い葉で作る韓国緑茶の最後の摘採等級 — 香ばしさとはっきりした渋みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml。煮出してもよい",
       "rounds": "2〜3煎",
@@ -881,7 +881,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jukro": {
       "name": "竹露（チュンノ）",
-      "oneLine": "河東の野生的な茶園で作る釜炒り緑茶。「竹の露」の名を持ち、花の香りとやわらかな旨みがあります。",
+      "oneLine": "河東の野生的な茶園で作る釜炒り緑茶 — 「竹の露」の名を持ち、花の香りとやわらかな旨みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -896,7 +896,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-junshan": {
       "name": "君山銀針",
-      "oneLine": "洞庭湖の君山島の芽だけから作る黄茶。紙で包んで黄変させた金色の芽が、澄んだ杏色の水色となめらかな甘みを与えます。",
+      "oneLine": "洞庭湖の君山島の芽だけから作る黄茶 — 紙で包んで黄変させた金色の芽が、澄んだ杏色の水色となめらかな甘みを与えます。",
       "oxidation": "10%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -911,7 +911,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-mengding": {
       "name": "蒙頂黄芽",
-      "oneLine": "四川省蒙頂山の芽の黄茶。紙で包んで黄変させた芽が、甘いトウモロコシとバターの香りにやわらかな旨みを合わせます。",
+      "oneLine": "四川省蒙頂山の芽の黄茶 — 紙で包んで黄変させた芽が、甘いトウモロコシとバターの香りにやわらかな旨みを合わせます。",
       "oxidation": "15%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -926,7 +926,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-huoshan": {
       "name": "霍山黄芽",
-      "oneLine": "安徽省霍山の黄茶。軽く黄変させた葉が、澄んだ黄緑色の水色に穀物の香りと旨み、ほのかな渋みを与えます。",
+      "oneLine": "安徽省霍山の黄茶 — 軽く黄変させた葉が、澄んだ黄緑色の水色に穀物の香りと旨み、ほのかな渋みを与えます。",
       "oxidation": "15%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -941,7 +941,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-tieguanyin": {
       "name": "安渓鉄観音",
-      "oneLine": "蘭のような花の香りと、何煎も続く甘みを持つ安渓の鉄観音品種の烏龍茶。",
+      "oneLine": "蘭のような花の香りと — 何煎も続く甘みを持つ安渓の鉄観音品種の烏龍茶。",
       "oxidation": "30%",
       "ratioNote": "蓋碗で7 gに110 ml",
       "rounds": "7〜8煎",
@@ -956,7 +956,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dahongpao": {
       "name": "大紅袍（武夷）",
-      "oneLine": "崖の微気候と焙煎で定まる、武夷岩茶を代表する烏龍茶",
+      "oneLine": "崖の微気候と焙煎で定まる — 武夷岩茶を代表する烏龍茶",
       "oxidation": "55%",
       "ratioNote": "蓋碗で7 gに110 ml",
       "rounds": "8〜10煎",
@@ -971,7 +971,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong": {
       "name": "鳳凰単叢",
-      "oneLine": "鳳凰山の古木から株ごとに作る烏龍茶。香型ごとにクチナシ、蘭、はちみつの香りがはっきりと現れ、戻ってくる甘みがあります。",
+      "oneLine": "鳳凰山の古木から株ごとに作る烏龍茶 — 香型ごとにクチナシ、蘭、はちみつの香りがはっきりと現れ、戻ってくる甘みがあります。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で7 gに110 ml",
       "rounds": "10煎以上",
@@ -986,7 +986,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dongding": {
       "name": "凍頂烏龍茶",
-      "oneLine": "台湾鹿谷の凍頂山の中焙煎烏龍茶。青心の蘭の香りと炒った穀物の温かさが、やわらかな甘みの上で調和します。",
+      "oneLine": "台湾鹿谷の凍頂山の中焙煎烏龍茶 — 青心の蘭の香りと炒った穀物の温かさが、やわらかな甘みの上で調和します。",
       "oxidation": "25%",
       "ratioNote": "6 gに150 ml",
       "rounds": "6〜8煎",
@@ -1001,7 +1001,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-alishan": {
       "name": "阿里山高山烏龍茶",
-      "oneLine": "標高1,000 m以上で育つ、嘉義県の広域阿里山地区の清香高山烏龍茶。蘭のような花の香り、澄んで長い甘み、少ない渋みが特徴です。",
+      "oneLine": "標高1,000 m以上で育つ、嘉義県の広域阿里山地区の清香高山烏龍茶 — 蘭のような花の香り、澄んで長い甘み、少ない渋みが特徴です。",
       "oxidation": "20%",
       "ratioNote": "6 gに150 ml",
       "rounds": "6〜8煎",
@@ -1016,7 +1016,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-beauty": {
       "name": "東方美人",
-      "oneLine": "ウンカに噛まれた新芽による、はちみつのような甘みと果実味を持つ台湾の白毫烏龍。",
+      "oneLine": "ウンカに噛まれた新芽による — はちみつのような甘みと果実味を持つ台湾の白毫烏龍。",
       "oxidation": "60%",
       "ratioNote": "150 mlに6 g",
       "rounds": "5〜6回",
@@ -1031,7 +1031,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-si-ji-chun": {
       "name": "四季春",
-      "oneLine": "1985年に木柵で選抜された台湾の烏龍茶品種。軽発酵の葉からクチナシとジャスミンの花香と軽い甘みが出る。",
+      "oneLine": "1985年に木柵で選抜された台湾の烏龍茶品種 — 軽発酵の葉からクチナシとジャスミンの花香と軽い甘みが出る。",
       "oxidation": "15〜20%",
       "ratioNote": "150 mlに4 g",
       "rounds": "3〜4回",
@@ -1046,7 +1046,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-jin-xuan": {
       "name": "金萱",
-      "oneLine": "1981年登録の台湾・茶業改良場12号の烏龍茶。葉そのものからミルクとクリーム、花香と丸い甘みが出る。",
+      "oneLine": "1981年登録の台湾・茶業改良場12号の烏龍茶 — 葉そのものからミルクとクリーム、花香と丸い甘みが出る。",
       "oxidation": "15〜20%",
       "ratioNote": "150 mlに4 g",
       "rounds": "3〜4回",
@@ -1061,7 +1061,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-pouchong": {
       "name": "文山包種茶",
-      "oneLine": "発酵度わずか8〜12%の条形烏龍茶で、澄んだ甘みの上に蘭やクチナシのような花香がある。",
+      "oneLine": "発酵度わずか8〜12%の条形烏龍茶 — 澄んだ甘みの上に蘭やクチナシのような花香がある。",
       "oxidation": "8〜12%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3回",
@@ -1076,7 +1076,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-darjeeling-first": {
       "name": "ダージリン ファーストフラッシュ",
-      "oneLine": "休眠後の春の最初の新芽から作る、明るく花香のあるダージリン紅茶。",
+      "oneLine": "休眠後の春の最初の新芽から作る — 明るく花香のあるダージリン紅茶。",
       "oxidation": "85%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1091,7 +1091,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-assam": {
       "name": "アッサム オーソドックス",
-      "oneLine": "ブラマプトラ低地の大葉種から作る紅茶。厚いコクの上にモルト、はちみつ、レーズンがあり、オーソドックスとCTCの二つの製法がある。",
+      "oneLine": "ブラマプトラ低地の大葉種から作る紅茶 — 厚いコクの上にモルト、はちみつ、レーズンがあり、オーソドックスとCTCの二つの製法がある。",
       "oxidation": "95%",
       "ratioNote": "200 mlに5 g、ミルクティーは150 mlに5 g",
       "rounds": "1〜2回",
@@ -1106,7 +1106,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-assam-ctc": {
       "name": "アッサム CTC",
-      "oneLine": "粒状の葉が濃い赤と力強いモルトを抽出し、ミルクとスパイスの中でも中心を保つアッサム紅茶。",
+      "oneLine": "粒状の葉が濃い赤と力強いモルトを抽出し — ミルクとスパイスの中でも中心を保つアッサム紅茶。",
       "oxidation": "95%",
       "ratioNote": "150 mlに3 g、ストレートは200 mlに3 g",
       "rounds": "1〜2回",
@@ -1122,7 +1122,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-nilgiri": {
       "name": "ニルギリ",
-      "oneLine": "標高1,000〜2,500メートルの茶園から作る紅茶で、明るい柑橘と花の香り、澄んだ後味がある。",
+      "oneLine": "標高1,000〜2,500メートルの茶園から作る紅茶 — 明るい柑橘と花の香り、澄んだ後味がある。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1137,7 +1137,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-nuwaraeliya": {
       "name": "ヌワラエリヤ",
-      "oneLine": "平均標高約2,000メートルの地区から作る紅茶で、淡い金色の水色と繊細な花の香りがある。",
+      "oneLine": "平均標高約2,000メートルの地区から作る紅茶 — 淡い金色の水色と繊細な花の香りがある。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1152,7 +1152,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-udapussellawa": {
       "name": "ウダプッセラワ",
-      "oneLine": "セイロン7地区で最も小さい地区の紅茶。ピンクがかった水色、ほのかなバラ、中程度のコクがある。",
+      "oneLine": "セイロン7地区で最も小さい地区の紅茶 — ピンクがかった水色、ほのかなバラ、中程度のコクがある。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1167,7 +1167,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-uva": {
       "name": "ウバ",
-      "oneLine": "東斜面の高地紅茶で、7〜9月の乾季の涼やかな香りと鮮やかな渋みが特徴である。",
+      "oneLine": "東斜面の高地紅茶 — 7〜9月の乾季の涼やかな香りと鮮やかな渋みが特徴である。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1182,7 +1182,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-dimbula": {
       "name": "ディンブラ",
-      "oneLine": "金色がかったオレンジの水色と丸いバランスを持つ、スリランカ高地のオーソドックス紅茶。",
+      "oneLine": "金色がかったオレンジの水色と丸いバランスを持つ — スリランカ高地のオーソドックス紅茶。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1197,7 +1197,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-sabaragamuwa": {
       "name": "サバラガムワ",
-      "oneLine": "湿潤な南西低地のセイロン紅茶。濃い赤みのある水色、キャラメルと熟した果実の甘み、丸いコクがある。",
+      "oneLine": "湿潤な南西低地のセイロン紅茶 — 濃い赤みのある水色、キャラメルと熟した果実の甘み、丸いコクがある。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1212,7 +1212,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-kandy": {
       "name": "キャンディ",
-      "oneLine": "銅色の水色としっかりしたコクを持つスリランカ中地紅茶で、セイロン茶産業が始まった地区の茶である。",
+      "oneLine": "銅色の水色としっかりしたコクを持つスリランカ中地紅茶 — セイロン茶産業が始まった地区の茶である。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1227,7 +1227,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-ruhuna": {
       "name": "ルフナ",
-      "oneLine": "南部低地のセイロン紅茶。濃い赤の水色、幅のあるモルト、ミルクに負けないしっかりした渋みがある。",
+      "oneLine": "南部低地のセイロン紅茶 — 濃い赤の水色、幅のあるモルト、ミルクに負けないしっかりした渋みがある。",
       "oxidation": "90%",
       "ratioNote": "200 mlに4 g",
       "rounds": "1〜2回",
@@ -1242,7 +1242,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-keemun": {
       "name": "祁門紅茶（キームン）",
-      "oneLine": "1875年頃に安徽省祁門で、福建から伝わった製法で初めて作られた工夫紅茶。細く揉まれた葉から祁門香のバラ、蘭、はちみつが重なって開く。",
+      "oneLine": "1875年頃に安徽省祁門 — 福建から伝わった製法で初めて作られた工夫紅茶。細く揉まれた葉から祁門香のバラ、蘭、はちみつが重なって開く。",
       "oxidation": "90%",
       "ratioNote": "150 mlに3 g",
       "rounds": "1〜2回",
@@ -1257,7 +1257,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-lapsang": {
       "name": "正山小種（ラプサンスーチョン）",
-      "oneLine": "武夷山・桐木関の小種紅茶で、十分に発酵させ松の煙で乾燥させるため、燻香がドライフルーツの甘みに重なる。",
+      "oneLine": "武夷山・桐木関の小種紅茶 — 十分に発酵させ松の煙で乾燥させるため、燻香がドライフルーツの甘みに重なる。",
       "oxidation": "95%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1272,7 +1272,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-jinjunmei": {
       "name": "金駿眉",
-      "oneLine": "桐木関の菜茶の芽だけで作る紅茶で、煙を使わず、はちみつのような香りが特徴である。",
+      "oneLine": "桐木関の菜茶の芽だけで作る紅茶 — 煙を使わず、はちみつのような香りが特徴である。",
       "oxidation": "85%",
       "ratioNote": "150 mlに3 g",
       "rounds": "2回",
@@ -1287,7 +1287,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-dianhong": {
       "name": "滇紅（雲南紅茶）",
-      "oneLine": "雲南大葉種から作る紅茶で、金色の芽、はちみつのような香り、厚いコクが特徴である。",
+      "oneLine": "雲南大葉種から作る紅茶 — 金色の芽、はちみつのような香り、厚いコクが特徴である。",
       "oxidation": "95%",
       "ratioNote": "200 mlに5 g",
       "rounds": "1〜2回",
@@ -1302,7 +1302,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-masala": {
       "name": "マサラチャイ",
-      "oneLine": "紅茶をミルク、砂糖、スパイスと煮出したインドのブレンドで、生姜とカルダモンが重なる。",
+      "oneLine": "紅茶をミルク、砂糖、スパイスと煮出したインドのブレンド — 生姜とカルダモンが重なる。",
       "oxidation": "95%",
       "ratioNote": "150 mlに5 g、その後ミルク半量",
       "rounds": "煮出し1回",
@@ -1317,7 +1317,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-sikkim": {
       "name": "テミ（シッキム）",
-      "oneLine": "シッキムのテミ茶園のオーソドックス紅茶で、やわらかなコクの上に白い花と軽いマスカットが穏やかに開く。",
+      "oneLine": "シッキムのテミ茶園のオーソドックス紅茶 — やわらかなコクの上に白い花と軽いマスカットが穏やかに開く。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1332,7 +1332,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-nepal": {
       "name": "イラム（ネパール）",
-      "oneLine": "イラムを中心とする東部丘陵のオーソドックス紅茶で、フラッシュごとの違いがはっきりしている。",
+      "oneLine": "イラムを中心とする東部丘陵のオーソドックス紅茶 — フラッシュごとの違いがはっきりしている。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2回",
@@ -1347,7 +1347,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-kenya": {
       "name": "CTC（ケニア）",
-      "oneLine": "赤道直下の高地のCTC紅茶で、赤い水色、モルト、ミルクに負けない鮮やかな渋みがある。",
+      "oneLine": "赤道直下の高地のCTC紅茶 — 赤い水色、モルト、ミルクに負けない鮮やかな渋みがある。",
       "oxidation": "95%",
       "ratioNote": "200 mlに4 g",
       "rounds": "1〜2回",
@@ -1362,7 +1362,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-jaksal": {
       "name": "チャクサル（河東）",
-      "oneLine": "智異山の斜面、河東で小葉の原料を発酵させた紅茶で、やわらかな渋みの上にはちみつ、ドライフルーツ、モルトがある。",
+      "oneLine": "智異山の斜面、河東で小葉の原料を発酵させた紅茶 — やわらかな渋みの上にはちみつ、ドライフルーツ、モルトがある。",
       "oxidation": "90%",
       "ratioNote": "150 mlに3 g",
       "rounds": "1〜2回",
@@ -1377,7 +1377,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-ruby18": {
       "name": "日月潭紅茶",
-      "oneLine": "台湾茶18号品種の日月潭紅茶で、ミントとシナモンのようなスパイスが特徴である。",
+      "oneLine": "台湾茶18号品種の日月潭紅茶 — ミントとシナモンのようなスパイスが特徴である。",
       "oxidation": "95%",
       "ratioNote": "200 mlに5 g",
       "rounds": "1〜2回",
@@ -1392,7 +1392,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-kangra": {
       "name": "カングラ",
-      "oneLine": "ダウラダール山脈の麓のオーソドックス紅茶で、穏やかで甘い後味の上に花と乾いた木の香りがある。",
+      "oneLine": "ダウラダール山脈の麓のオーソドックス紅茶 — 穏やかで甘い後味の上に花と乾いた木の香りがある。",
       "oxidation": "約90%",
       "ratioNote": "250 mlに2.5〜3 g",
       "rounds": "2〜3回",
@@ -1407,7 +1407,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-munnar": {
       "name": "ムンナール",
-      "oneLine": "南インド・西ガーツ山脈の高地紅茶で、ビスケットとモルトの香り、金色の水色、丸いコクの上に鮮やかな強さがある。",
+      "oneLine": "南インド・西ガーツ山脈の高地紅茶 — ビスケットとモルトの香り、金色の水色、丸いコクの上に鮮やかな強さがある。",
       "oxidation": "約95%",
       "ratioNote": "250 mlに2.5 g",
       "rounds": "2〜3回",
@@ -1422,7 +1422,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-sheng": {
       "name": "生普洱（プーアル生茶）",
-      "oneLine": "雲南大葉茶の晒青毛茶を圧縮したもので、若い花香と渋みが保存中にドライフルーツと薬草へ熟成する。",
+      "oneLine": "雲南大葉茶の晒青毛茶を圧縮したもの — 若い花香と渋みが保存中にドライフルーツと薬草へ熟成する。",
       "oxidation": "後発酵・生茶",
       "ratioNote": "蓋碗100 mlに5 g、洗茶1回",
       "rounds": "8回以上",
@@ -1437,7 +1437,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-shou": {
       "name": "熟普洱（プーアル熟茶）",
-      "oneLine": "渥堆発酵によってやわらかく濃くなった雲南大葉種のプーアル茶。",
+      "oneLine": "雲南大葉種のプーアル茶 — 渥堆発酵によってやわらかく濃くなった。",
       "oxidation": "後発酵・熟茶",
       "ratioNote": "100 mlに5 g、洗茶2回",
       "rounds": "8回以上",
@@ -1452,7 +1452,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-anhua": {
       "name": "安化黒茶",
-      "oneLine": "湖南省安化の黒茶の総称で、松の煙、なつめのような香り、やわらかな甘みが特徴である。",
+      "oneLine": "湖南省安化の黒茶の総称 — 松の煙、なつめのような香り、やわらかな甘みが特徴である。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6回以上",
@@ -1467,7 +1467,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-liubao": {
       "name": "六堡茶",
-      "oneLine": "広西・六堡の黒茶で、ビンロウジの香りを持つ赤く濃く熟成したまろやかな一杯で評価される。",
+      "oneLine": "広西・六堡の黒茶 — ビンロウジの香りを持つ赤く濃く熟成したまろやかな一杯で評価される。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6回以上",
@@ -1482,7 +1482,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-cheongtaejeon": {
       "name": "青苔銭",
-      "oneLine": "長興で復活した硬貨型の発酵茶で、土や薬草、なつめを思わせる温かな香りが特徴です。",
+      "oneLine": "長興で復活した硬貨型の発酵茶 — 土や薬草、なつめを思わせる温かな香りが特徴です。",
       "oxidation": "後発酵",
       "ratioNote": "1枚（5 g）に200 ml",
       "rounds": "3煎以上",
@@ -1497,7 +1497,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-earlgrey": {
       "name": "アールグレイ",
-      "oneLine": "ベルガモットオイルで香りづけした紅茶の総称で、柑橘と花の香りを紅茶のコクが下から支えるブレンドです。",
+      "oneLine": "ベルガモットオイルで香りづけした紅茶の総称 — 柑橘と花の香りを紅茶のコクが下から支えるブレンドです。",
       "oxidation": "95%",
       "ratioNote": "茶葉1に対して湯60 ― 3 gに200 ml",
       "rounds": "1〜2煎",
@@ -1512,7 +1512,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-ladygrey": {
       "name": "レディグレイ",
-      "oneLine": "アールグレイより柔らかく設計された着香紅茶で、ベルガモットにレモンとオレンジの果皮を加えています。",
+      "oneLine": "アールグレイより柔らかく設計された着香紅茶 — ベルガモットにレモンとオレンジの果皮を加えています。",
       "oxidation": "95%",
       "ratioNote": "3 gに200 ml",
       "rounds": "1〜2煎",
@@ -1527,7 +1527,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-englishbreakfast": {
       "name": "イングリッシュ・ブレックファスト",
-      "oneLine": "ミルクを入れても風味が残るよう設計された、モルトとコクを中心とする濃い紅茶ブレンドです。",
+      "oneLine": "ミルクを入れても風味が残るよう設計された — モルトとコクを中心とする濃い紅茶ブレンドです。",
       "oxidation": "95%",
       "ratioNote": "4 gに200 ml",
       "rounds": "1〜2煎",
@@ -1542,7 +1542,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-jasmine": {
       "name": "ジャスミン緑茶",
-      "oneLine": "ジャスミンの花で香りづけした緑茶で、旨みの上に甘い白い花の香りが重なります。",
+      "oneLine": "ジャスミンの花で香りづけした緑茶 — 旨みの上に甘い白い花の香りが重なります。",
       "oxidation": "90%（緑茶ベース）",
       "ratioNote": "4 gに200 ml",
       "rounds": "1〜2煎",
@@ -1557,7 +1557,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-hongkong": {
       "name": "香港ブレンド",
-      "oneLine": "香港式ミルクティーのベースで、等級の異なるセイロン茶を濃く淹れ、エバミルクを合わせます。",
+      "oneLine": "香港式ミルクティーのベース — 等級の異なるセイロン茶を濃く淹れ、エバミルクを合わせます。",
       "oxidation": "95%",
       "ratioNote": "8 gに200 ml。ミルクは好みで",
       "rounds": "1回抽出",
@@ -1572,7 +1572,7 @@ window.TEAFaiDataJa = (function () {
     },
     "fruit-daechu": {
       "name": "なつめ茶",
-      "oneLine": "乾燥なつめを煮出すか、なつめのシロップ漬け（チョング）で作る韓国の冬の飲み物で、濃縮された果実の甘みと丸みのあるコクが特徴です。",
+      "oneLine": "乾燥なつめを煮出すか、なつめのシロップ漬け（チョング）で作る韓国の冬の飲み物 — 濃縮された果実の甘みと丸みのあるコクが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "なつめ5〜6個、またはチョング大さじ2杯に200 ml",
       "rounds": "1回抽出（チョングは湯を足せる）",
@@ -1587,7 +1587,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-ginger": {
       "name": "しょうが茶",
-      "oneLine": "はちみつに漬けたしょうが、または煮出したしょうがで作る飲み物で、辛い熱感と甘みの緊張感が特徴です。",
+      "oneLine": "はちみつに漬けたしょうが、または煮出したしょうがで作る飲み物 — 辛い熱感と甘みの緊張感が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "チョング大さじ2杯に200 ml",
       "rounds": "1回抽出",
@@ -1602,7 +1602,7 @@ window.TEAFaiDataJa = (function () {
     },
     "fruit-yuja": {
       "name": "柚子茶",
-      "oneLine": "柚子を丸ごと蜂蜜に漬けて作る冬の飲み物で、柑橘の果皮の香りと明るい酸味が特徴です。",
+      "oneLine": "柚子を丸ごと蜂蜜に漬けて作る冬の飲み物 — 柑橘の果皮の香りと明るい酸味が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "チョング大さじ2杯に200 ml",
       "rounds": "1回抽出",
@@ -1617,7 +1617,7 @@ window.TEAFaiDataJa = (function () {
     },
     "fruit-omija": {
       "name": "五味子茶",
-      "oneLine": "赤い五味子の実を抽出するかチョングにして作る飲み物で、澄んだ酸味と赤い水色が特徴です。",
+      "oneLine": "赤い五味子の実を抽出するかチョングにして作る飲み物 — 澄んだ酸味と赤い水色が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "チョング大さじ2杯に200 ml。冷水でもよい",
       "rounds": "1回抽出",
@@ -1632,7 +1632,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-ssanghwa": {
       "name": "双和茶",
-      "oneLine": "9種類の生薬を煎じた薬膳茶で、苦みと甘みが深く重厚に重なるのが特徴です。",
+      "oneLine": "9種類の生薬を煎じた薬膳茶 — 苦みと甘みが深く重厚に重なるのが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlのパック1つをそのまま",
       "rounds": "1回抽出",
@@ -1647,7 +1647,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-dunggulle": {
       "name": "アマドコロ茶",
-      "oneLine": "乾燥して炒ったアマドコロの根茎で作る根茶で、香ばしい香り、ほのかな甘み、水のように軽い口当たりが特徴です。",
+      "oneLine": "乾燥して炒ったアマドコロの根茎で作る根茶 — 香ばしい香り、ほのかな甘み、水のように軽い口当たりが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 gに200 ml",
       "rounds": "2煎",
@@ -1662,7 +1662,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-barley": {
       "name": "麦茶",
-      "oneLine": "炒った大麦を水で煮出す日常の飲み物で、香ばしい香りとすっきりした後味が特徴です。",
+      "oneLine": "炒った大麦を水で煮出す日常の飲み物 — 香ばしい香りとすっきりした後味が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "炒った大麦20 gに1 L",
       "rounds": "1回煮出して一日中飲む",
@@ -1677,7 +1677,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-persimmon": {
       "name": "柿の葉茶",
-      "oneLine": "初夏の柿の葉を蒸すか乾燥させて作る葉茶で、ほのかな青い香り、甘み、少ない渋みが特徴です。",
+      "oneLine": "初夏の柿の葉を蒸すか乾燥させて作る葉茶 — ほのかな青い香り、甘み、少ない渋みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 gに200 ml",
       "rounds": "2煎",
@@ -1692,7 +1692,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-mulberry": {
       "name": "桑の葉茶",
-      "oneLine": "乾燥して炒った桑の葉で作る葉茶で、香ばしさ、ほのかな甘み、すっきりした後味が特徴です。",
+      "oneLine": "乾燥して炒った桑の葉で作る葉茶 — 香ばしさ、ほのかな甘み、すっきりした後味が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 gに200 ml",
       "rounds": "2煎",
@@ -1707,7 +1707,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lotus": {
       "name": "蓮の葉茶",
-      "oneLine": "乾燥した夏の蓮の葉で作る葉茶で、青い香りとほのかな苦みが口の中を整えます。",
+      "oneLine": "乾燥した夏の蓮の葉で作る葉茶 — 青い香りとほのかな苦みが口の中を整えます。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "2 gに200 ml",
       "rounds": "2煎",
@@ -1722,7 +1722,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-balloonflower": {
       "name": "桔梗茶",
-      "oneLine": "乾燥した桔梗の根を煮出す根茶で、ほのかな苦み、甘み、深い根の香りが特徴です。",
+      "oneLine": "乾燥した桔梗の根を煮出す根茶 — ほのかな苦み、甘み、深い根の香りが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "5 gに200 ml",
       "rounds": "2煎",
@@ -1737,7 +1737,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-mugwort": {
       "name": "よもぎ茶",
-      "oneLine": "乾燥した春のよもぎの若芽で作る季節の葉茶で、青い香りとほのかな苦みが特徴です。",
+      "oneLine": "乾燥した春のよもぎの若芽で作る季節の葉茶 — 青い香りとほのかな苦みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "2 gに200 ml",
       "rounds": "2煎",
@@ -1752,7 +1752,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-chamomile": {
       "name": "カモミール",
-      "oneLine": "乾燥したジャーマンカモミールで作る花茶で、リンゴ、はちみつ、干し草の香りと柔らかな甘みが特徴です。",
+      "oneLine": "乾燥したジャーマンカモミールで作る花茶 — リンゴ、はちみつ、干し草の香りと柔らかな甘みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "2 g（花小さじ1杯）に200 ml",
       "rounds": "1〜2煎",
@@ -1767,7 +1767,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-peppermint": {
       "name": "ペパーミント",
-      "oneLine": "乾燥したペパーミントの葉で作るハーブティーで、メントールの清涼感とすっきりした後味が特徴です。",
+      "oneLine": "乾燥したペパーミントの葉で作るハーブティー — メントールの清涼感とすっきりした後味が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "2 gに200 ml",
       "rounds": "1〜2煎",
@@ -1782,7 +1782,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-hibiscus": {
       "name": "ハイビスカス",
-      "oneLine": "乾燥したローゼルの萼で作る赤い飲み物で、爽やかな酸味と深紅の水色が特徴です。",
+      "oneLine": "乾燥したローゼルの萼で作る赤い飲み物 — 爽やかな酸味と深紅の水色が特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 gに200 ml",
       "rounds": "1〜2煎",
@@ -1797,7 +1797,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-rooibos": {
       "name": "ルイボス",
-      "oneLine": "南アフリカ・セダーバーグの低木の葉を酸化させて作る飲み物で、柔らかな甘みと少ない渋みが特徴です。",
+      "oneLine": "南アフリカ・セダーバーグの低木の葉を酸化させて作る飲み物 — 柔らかな甘みと少ない渋みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 gに200 ml",
       "rounds": "2煎",
@@ -1812,7 +1812,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-mate": {
       "name": "マテ茶",
-      "oneLine": "乾燥したモチノキ科の葉で作るカフェインを含む南米の飲み物で、瓢箪型の容器から金属製ストローで分け合って飲みます。",
+      "oneLine": "乾燥したモチノキ科の葉で作るカフェインを含む南米の飲み物 — 瓢箪型の容器から金属製ストローで分け合って飲みます。",
       "oxidation": "なし・カフェインを含む",
       "ratioNote": "3 gに200 ml",
       "rounds": "2〜3煎",
@@ -1827,7 +1827,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lavender": {
       "name": "ラベンダー",
-      "oneLine": "乾燥したラベンダーのつぼみで作る花茶で、香りが強いため少量で十分です。",
+      "oneLine": "乾燥したラベンダーのつぼみで作る花茶 — 香りが強いため少量で十分です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "1 gに200 ml",
       "rounds": "1煎",
@@ -1842,7 +1842,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lemongrass": {
       "name": "レモングラス",
-      "oneLine": "乾燥したレモングラスの茎と葉で作る草茶で、レモンを使わずに柑橘の香りがするのが特徴です。",
+      "oneLine": "乾燥したレモングラスの茎と葉で作る草茶 — レモンを使わずに柑橘の香りがするのが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "2 gに200 ml",
       "rounds": "2煎",
@@ -1857,7 +1857,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-chrysanthemum": {
       "name": "菊花茶",
-      "oneLine": "乾燥した菊の花で作る花茶で、澄んだ花の香りとほのかな甘みが特徴です。",
+      "oneLine": "乾燥した菊の花で作る花茶 — 澄んだ花の香りとほのかな甘みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "3 g（6〜8輪）に200 ml",
       "rounds": "2煎",
@@ -1872,7 +1872,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-thainguyen": {
       "name": "タイグエン",
-      "oneLine": "ベトナム・タイグエン産の緑茶で、釜炒りして鉤型に撚り、炒った香りと、渋みから甘みへ返る余韻が特徴です。",
+      "oneLine": "ベトナム・タイグエン産の緑茶 — 釜炒りして鉤型に撚り、炒った香りと、渋みから甘みへ返る余韻が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3煎",
@@ -1887,7 +1887,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tamaryokucha": {
       "name": "玉緑茶（嬉野）",
-      "oneLine": "まっすぐに伸ばさず丸く撚った日本の蒸し緑茶で、ゆっくり開き、甘みと旨みが長く続きます。",
+      "oneLine": "まっすぐに伸ばさず丸く撚った日本の蒸し緑茶 — ゆっくり開き、甘みと旨みが長く続きます。",
       "oxidation": "0%",
       "ratioNote": "3 gに150 ml",
       "rounds": "3〜4煎",
@@ -1902,7 +1902,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-cuiyu": {
       "name": "翠玉烏龍茶（台湾）",
-      "oneLine": "1981年に台茶13号と命名された台湾の品種茶で、強い檳榔の花と梔子の香り、軽く澄んだ甘みが特徴です。",
+      "oneLine": "1981年に台茶13号と命名された台湾の品種茶 — 強い檳榔の花と梔子の香り、軽く澄んだ甘みが特徴です。",
       "oxidation": "約18%",
       "ratioNote": "4 gに150 ml",
       "rounds": "4煎",
@@ -1917,7 +1917,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-jinmaohou": {
       "name": "金毛猴（ゴールデンモンキー）",
-      "oneLine": "金色の産毛のある芽の割合が高い福建省の工夫紅茶で、柔らかなココア、はちみつ、焼き芋のような甘みが特徴です。",
+      "oneLine": "金色の産毛のある芽の割合が高い福建省の工夫紅茶 — 柔らかなココア、はちみつ、焼き芋のような甘みが特徴です。",
       "oxidation": "95%",
       "ratioNote": "3 gに200 ml",
       "rounds": "2〜3煎",
@@ -1932,7 +1932,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-maoxie": {
       "name": "毛蟹",
-      "oneLine": "安渓の四大名茶の一つに数えられる品種茶で、産毛のある若葉、蟹の爪のような鋸歯、ジャスミンのような香りが特徴です。",
+      "oneLine": "安渓の四大名茶の一つに数えられる品種茶 — 産毛のある若葉、蟹の爪のような鋸歯、ジャスミンのような香りが特徴です。",
       "oxidation": "約20%",
       "ratioNote": "4 gに150 ml",
       "rounds": "6〜7煎",
@@ -1947,7 +1947,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-yulan": {
       "name": "玉蘭烏龍",
-      "oneLine": "軽く発酵させた烏龍茶に白いミケリア（玉蘭花）の香りを移した台湾の花茶で、甘い花の香りがすっきりした甘みに重なります。",
+      "oneLine": "軽く発酵させた烏龍茶に白いミケリア（玉蘭花）の香りを移した台湾の花茶 — 甘い花の香りがすっきりした甘みに重なります。",
       "oxidation": "約20%",
       "ratioNote": "150 mlに4 g",
       "rounds": "4煎",
@@ -1962,7 +1962,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-new-vithanakande": {
       "name": "ニューヴィサナカンデ",
-      "oneLine": "ラトナプラ近郊の名高い低地茶園で作られるセイロン紅茶で、丸みのある深いチョコレート、キャラメル、蜂蜜の甘みが特徴です。",
+      "oneLine": "ラトナプラ近郊の名高い低地茶園で作られるセイロン紅茶 — 丸みのある深いチョコレート、キャラメル、蜂蜜の甘みが特徴です。",
       "oxidation": "90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "1〜2煎",
@@ -1977,7 +1977,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-bailin": {
       "name": "白琳功夫紅茶",
-      "oneLine": "白茶の産地である福建省福鼎の功夫紅茶で、金色の芽から焼き芋、キャラメル、蜂蜜の甘みが生まれます。",
+      "oneLine": "白茶の産地である福建省福鼎の功夫紅茶 — 金色の芽から焼き芋、キャラメル、蜂蜜の甘みが生まれます。",
       "oxidation": "95%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -1992,7 +1992,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-huangguanyin": {
       "name": "黄観音",
-      "oneLine": "鉄観音と黄旦を交配した品種茶で、澄んだ蘭の香りと豊かな甘みを併せ持ち、武夷岩茶または安渓式烏龍茶として作られます。",
+      "oneLine": "鉄観音と黄旦を交配した品種茶 — 澄んだ蘭の香りと豊かな甘みを併せ持ち、武夷岩茶または安渓式烏龍茶として作られます。",
       "oxidation": "約50%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "8煎以上",
@@ -2007,7 +2007,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yuhua": {
       "name": "南京雨花茶",
-      "oneLine": "南京の針状緑茶で、まっすぐな松葉のような茶葉から澄んだ青い香りと柔らかな甘みが生まれます。",
+      "oneLine": "南京の針状緑茶 — まっすぐな松葉のような茶葉から澄んだ青い香りと柔らかな甘みが生まれます。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g。低温が最大のコツです",
       "rounds": "3〜4煎",
@@ -2022,7 +2022,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-yinjunmei": {
       "name": "銀駿眉",
-      "oneLine": "2005年に金駿眉とともに生まれた武夷紅茶で、一芽一葉を松煙で燻さずに作り、蜂蜜と果物の甘みが特徴です。",
+      "oneLine": "2005年に金駿眉とともに生まれた武夷紅茶 — 一芽一葉を松煙で燻さずに作り、蜂蜜と果物の甘みが特徴です。",
       "oxidation": "85%",
       "ratioNote": "150 mlに3 g",
       "rounds": "2煎",
@@ -2037,7 +2037,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-bitan": {
       "name": "碧潭飄雪（ジャスミン）",
-      "oneLine": "峨眉山の春摘み緑茶にジャスミンの香りを移した四川の花茶で、花びらを残して翡翠色の水面に浮かべます。",
+      "oneLine": "峨眉山の春摘み緑茶にジャスミンの香りを移した四川の花茶 — 花びらを残して翡翠色の水面に浮かべます。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "3煎",
@@ -2052,7 +2052,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-sylhet": {
       "name": "シレットCTC",
-      "oneLine": "スルマ渓谷のシレット産紅茶で、麦芽の香り、厚いボディ、しっかりした渋みがあり、ミルクと砂糖を入れたドゥドチャに適しています。",
+      "oneLine": "スルマ渓谷のシレット産紅茶 — 麦芽の香り、厚いボディ、しっかりした渋みがあり、ミルクと砂糖を入れたドゥドチャに適しています。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2068,7 +2068,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-lahijan": {
       "name": "ラヒジャン紅茶",
-      "oneLine": "カスピ海沿岸ラヒジャン産のイラン紅茶で、柔らかな麦芽の香り、軽い渋み、余韻の静かな甘みが特徴です。",
+      "oneLine": "カスピ海沿岸ラヒジャン産のイラン紅茶 — 柔らかな麦芽の香り、軽い渋み、余韻の静かな甘みが特徴です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2084,7 +2084,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-gaba": {
       "name": "GABA烏龍茶",
-      "oneLine": "嫌気処理でGABA含有量を高めた台湾烏龍茶で、熟した果物の甘みと柔らかく丸い喉越しが特徴です。",
+      "oneLine": "嫌気処理でGABA含有量を高めた台湾烏龍茶 — 熟した果物の甘みと柔らかく丸い喉越しが特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗110 mlに5 g",
       "rounds": "6〜8煎",
@@ -2100,7 +2100,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-huangmeigui": {
       "name": "黄玫瑰",
-      "oneLine": "バラのような花の香りを持つ現代育成品種の武夷岩茶で、香り付けではなく品種、揺青、焙煎によって生まれます。",
+      "oneLine": "バラのような花の香りを持つ現代育成品種の武夷岩茶 — 香り付けではなく品種、揺青、焙煎によって生まれます。",
       "oxidation": "50%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2116,7 +2116,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-jinmudan": {
       "name": "金牡丹",
-      "oneLine": "鉄観音と黄旦から育成された香り高い品種で、武夷岩茶の製法で作られ、牡丹のような花の香りと丸い甘みが特徴です。",
+      "oneLine": "鉄観音と黄旦から育成された香り高い品種 — 武夷岩茶の製法で作られ、牡丹のような花の香りと丸い甘みが特徴です。",
       "oxidation": "50%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2132,7 +2132,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-beidou": {
       "name": "北斗",
-      "oneLine": "大紅袍母樹群から分かれた系統として知られる武夷岩茶で、厚いボディ、深い岩韻、長い焙煎の余韻が中心です。",
+      "oneLine": "大紅袍母樹群から分かれた系統として知られる武夷岩茶 — 厚いボディ、深い岩韻、長い焙煎の余韻が中心です。",
       "oxidation": "55%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2148,7 +2148,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-qidan": {
       "name": "奇丹",
-      "oneLine": "大紅袍母樹群から分かれた単一系統として論じられる武夷岩茶で、花の香り、岩のミネラル、厚い甘みのバランスが中心です。",
+      "oneLine": "大紅袍母樹群から分かれた単一系統として論じられる武夷岩茶 — 花の香り、岩のミネラル、厚い甘みのバランスが中心です。",
       "oxidation": "55%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2164,7 +2164,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-queshe": {
       "name": "雀舌（武夷）",
-      "oneLine": "小さく尖った葉と非常に遅い萌芽が特徴の伝統的な名叢武夷岩茶で、韓国の雀舌緑茶とは異なる焙煎烏龍茶です。",
+      "oneLine": "小さく尖った葉と非常に遅い萌芽が特徴の伝統的な名叢武夷岩茶 — 韓国の雀舌緑茶とは異なる焙煎烏龍茶です。",
       "oxidation": "50%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2180,7 +2180,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-ruixiang": {
       "name": "瑞香",
-      "oneLine": "黄観音の後代から選ばれた品種305による武夷岩茶で、甘い花と果実の香りが柔らかな岩のニュアンスの上に乗ります。",
+      "oneLine": "黄観音の後代から選ばれた品種305による武夷岩茶 — 甘い花と果実の香りが柔らかな岩のニュアンスの上に乗ります。",
       "oxidation": "50%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2196,7 +2196,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-jianghua": {
       "name": "姜花香単欉",
-      "oneLine": "澄んだ生姜の花の香りにかすかな温かみの縁取りを持つ、鳳凰単欉の香型です。",
+      "oneLine": "澄んだ生姜の花の香りにかすかな温かみの縁取りを持つ — 鳳凰単欉の香型です。",
       "oxidation": "45%",
       "ratioNote": "蓋碗110 mlに6 g",
       "rounds": "8〜10煎",
@@ -2212,7 +2212,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-xuepian": {
       "name": "雪片単欉",
-      "oneLine": "立冬後の冬の茶葉で作る鳳凰単欉の季節名で、高い香りと軽い味わいが特徴です。",
+      "oneLine": "立冬後の冬の茶葉で作る鳳凰単欉の季節名 — 高い香りと軽い味わいが特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗110 mlに6 g",
       "rounds": "6〜8煎",
@@ -2228,7 +2228,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-georgian-amber": {
       "name": "ジョージアン・アンバー",
-      "oneLine": "ジョージア西部産の茶葉で作る現代の部分発酵茶で、琥珀色の水色と蜂蜜のような甘みが特徴です。",
+      "oneLine": "ジョージア西部産の茶葉で作る現代の部分発酵茶 — 琥珀色の水色と蜂蜜のような甘みが特徴です。",
       "oxidation": "55%",
       "ratioNote": "200 mlに3 g",
       "rounds": "3〜4煎",
@@ -2244,7 +2244,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-gangkou": {
       "name": "港口茶",
-      "oneLine": "台湾南端の港口村産の低地烏龍茶で、苦みの後の回甘と香ばしい焙煎が特徴です。",
+      "oneLine": "台湾南端の港口村産の低地烏龍茶 — 苦みの後の回甘と香ばしい焙煎が特徴です。",
       "oxidation": "50%",
       "ratioNote": "蓋碗110 mlに5 g",
       "rounds": "6〜8煎",
@@ -2260,7 +2260,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-guranse": {
       "name": "グランセ・ネパール烏龍",
-      "oneLine": "ネパール・ダンクタのグランセ茶園産の部分発酵葉茶で、花の香り、マスカットのような果実味、蜂蜜のような甘みが澄んだ線で続きます。",
+      "oneLine": "ネパール・ダンクタのグランセ茶園産の部分発酵葉茶 — 花の香り、マスカットのような果実味、蜂蜜のような甘みが澄んだ線で続きます。",
       "oxidation": "40%",
       "ratioNote": "200 mlに3 g",
       "rounds": "3〜4煎",
@@ -2276,7 +2276,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-baiyaqilan": {
       "name": "白芽奇蘭",
-      "oneLine": "福建省平和県産の品種烏龍茶で、白みがかった緑色の芽と蘭の香りにちなんで名付けられ、澄んで甘い味わいです。",
+      "oneLine": "福建省平和県産の品種烏龍茶 — 白みがかった緑色の芽と蘭の香りにちなんで名付けられ、澄んで甘い味わいです。",
       "oxidation": "35%",
       "ratioNote": "蓋碗110 mlに5 g",
       "rounds": "6〜8煎",
@@ -2292,7 +2292,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-jianou": {
       "name": "建甌烏龍",
-      "oneLine": "福建省北部の建甌産の地域烏龍茶で、炒った穀物の香ばしさ、花と果実のニュアンス、厚いボディが特徴です。",
+      "oneLine": "福建省北部の建甌産の地域烏龍茶 — 炒った穀物の香ばしさ、花と果実のニュアンス、厚いボディが特徴です。",
       "oxidation": "55%",
       "ratioNote": "蓋碗110 mlに7 g",
       "rounds": "8〜10煎",
@@ -2308,7 +2308,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gaba": {
       "name": "GABA緑茶",
-      "oneLine": "窒素による嫌気処理でGABAを高めた緑茶で、青い香り、穏やかな酸味、丸い甘みが特徴です。",
+      "oneLine": "窒素による嫌気処理でGABAを高めた緑茶 — 青い香り、穏やかな酸味、丸い甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2324,7 +2324,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-bancha": {
       "name": "番茶",
-      "oneLine": "大きく遅く摘んだ葉で作る日本の日常の緑茶で、食事の横で軽く香ばしい味わいです。",
+      "oneLine": "大きく遅く摘んだ葉で作る日本の日常の緑茶 — 食事の横で軽く香ばしい味わいです。",
       "oxidation": "0%",
       "ratioNote": "200 mlに4 g",
       "rounds": "2〜3煎",
@@ -2340,7 +2340,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kukicha": {
       "name": "茎茶",
-      "oneLine": "葉ではなく茎で作る日本の緑茶で、渋みが少なく、柔らかくクリーミーな甘みが特徴です。",
+      "oneLine": "葉ではなく茎で作る日本の緑茶 — 渋みが少なく、柔らかくクリーミーな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2356,7 +2356,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-dianlv": {
       "name": "滇緑",
-      "oneLine": "雲南の大葉種原料で作る緑茶の総称で、厚いボディと深い青草・花の香りが特徴です。",
+      "oneLine": "雲南の大葉種原料で作る緑茶の総称 — 厚いボディと深い青草・花の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2372,7 +2372,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zijuan-taiwan": {
       "name": "台湾紫娟緑茶",
-      "oneLine": "雲南で育成された紫娟品種を台湾で栽培して作る緑茶で、紫色の葉、花の香り、かすかな果実味が特徴です。",
+      "oneLine": "雲南で育成された紫娟品種を台湾で栽培して作る緑茶 — 紫色の葉、花の香り、かすかな果実味が特徴です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2388,7 +2388,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zijuan-yunnan": {
       "name": "雲南紫娟緑茶",
-      "oneLine": "紫娟品種の故郷である雲南産の緑茶で、花の香りを持つ紫色の葉の後ろに大葉種の重みがあります。",
+      "oneLine": "紫娟品種の故郷である雲南産の緑茶 — 花の香りを持つ紫色の葉の後ろに大葉種の重みがあります。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2〜3煎",
@@ -2404,7 +2404,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-aracha": {
       "name": "荒茶",
-      "oneLine": "選別と仕上げ前の粗茶で、葉の大きさは不揃いですが、作りたての茶の新鮮さが十分に生きています。",
+      "oneLine": "選別と仕上げ前の粗茶 — 葉の大きさは不揃いですが、作りたての茶の新鮮さが十分に生きています。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3煎",
@@ -2420,7 +2420,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-fukamushi": {
       "name": "深蒸し煎茶",
-      "oneLine": "通常よりはるかに長く蒸した煎茶で、葉が細かく砕け、濁った水色、深い旨み、穏やかな渋みが生まれます。",
+      "oneLine": "通常よりはるかに長く蒸した煎茶 — 葉が細かく砕け、濁った水色、深い旨み、穏やかな渋みが生まれます。",
       "oxidation": "0%",
       "ratioNote": "150 mlに4 g",
       "rounds": "3煎",
@@ -2436,7 +2436,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shincha": {
       "name": "新茶",
-      "oneLine": "春の一番葉から作る日本の新茶。摘みたての葉の明るい香りとうま味を、短い季節だけ楽しめます。",
+      "oneLine": "春の一番葉から作る日本の新茶 — 摘みたての葉の明るい香りとうま味を、短い季節だけ楽しめます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -2452,7 +2452,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kaga-boucha": {
       "name": "加賀棒茶",
-      "oneLine": "石川県の地域茶で、葉ではなく茎を焙じて作り、香ばしい香りと柔らかな甘みがあります。",
+      "oneLine": "石川県の地域茶 — 葉ではなく茎を焙じて作り、香ばしい香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／200 ml",
       "rounds": "2–3煎",
@@ -2468,7 +2468,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jingshan": {
       "name": "径山禅茶",
-      "oneLine": "杭州近郊の径山寺の禅の伝統を受け継ぐ緑茶で、澄んだ青い香りと柔らかな甘みがあります。",
+      "oneLine": "杭州近郊の径山寺の禅の伝統を受け継ぐ緑茶 — 澄んだ青い香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／200 ml",
       "rounds": "2–3煎",
@@ -2484,7 +2484,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tianzun-gongya": {
       "name": "天尊貢芽",
-      "oneLine": "浙江省桐廬の天尊岩から生まれる若芽の緑茶で、清らかな高い香りと柔らかな甘みがあります。",
+      "oneLine": "浙江省桐廬の天尊岩から生まれる若芽の緑茶 — 清らかな高い香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／200 ml",
       "rounds": "2–3煎",
@@ -2500,7 +2500,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kolkhida": {
       "name": "コルヒダ・ジョージア緑茶",
-      "oneLine": "黒海沿岸のコルヘティ平原から生まれるジョージアの緑茶で、柔らかな青い香りと柑橘のような明るさがあります。",
+      "oneLine": "黒海沿岸のコルヘティ平原から生まれるジョージアの緑茶 — 柔らかな青い香りと柑橘のような明るさがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2516,7 +2516,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-trasen": {
       "name": "西湖蓮茶（チャーセン）",
-      "oneLine": "ベトナムの香り付け茶で、ハノイ西湖のバクディエップ蓮の雄しべで緑茶に香りを付け、柔らかく芳しい茶です。",
+      "oneLine": "ベトナムの香り付け茶 — ハノイ西湖のバクディエップ蓮の雄しべで緑茶に香りを付け、柔らかく芳しい茶です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2532,7 +2532,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-ankang": {
       "name": "安康セレン富化緑茶",
-      "oneLine": "陝西省安康のセレンに富む土壌から生まれる緑茶で、澄んだ香りと柔らかな甘みがあります。",
+      "oneLine": "陝西省安康のセレンに富む土壌から生まれる緑茶 — 澄んだ香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2548,7 +2548,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-baojing-huangjin": {
       "name": "保靖黄金茶",
-      "oneLine": "湖南省保靖の黄金品種から作る緑茶で、早春の芽に際立ったうま味と甘みがあります。",
+      "oneLine": "湖南省保靖の黄金品種から作る緑茶 — 早春の芽に際立ったうま味と甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2564,7 +2564,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-fenggang": {
       "name": "鳳岡亜鉛セレン茶",
-      "oneLine": "貴州省鳳岡の緑茶で、亜鉛・セレンを含む土壌にちなんで名付けられ、澄んで柔らかな高地の味わいがあります。",
+      "oneLine": "貴州省鳳岡の緑茶 — 亜鉛・セレンを含む土壌にちなんで名付けられ、澄んで柔らかな高地の味わいがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2580,7 +2580,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-guzhang-maojian": {
       "name": "古丈毛尖",
-      "oneLine": "湖南省武陵山脈の古丈から生まれる毛尖緑茶で、産毛のある芽、澄んだ香りとうま味があります。",
+      "oneLine": "湖南省武陵山脈の古丈から生まれる毛尖緑茶 — 産毛のある芽、澄んだ香りとうま味があります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2596,7 +2596,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-guiding-yunwu": {
       "name": "貴定雲霧茶",
-      "oneLine": "貴州省貴定の雲霧山から生まれる緑茶で、貢茶の記録がある産地の澄んだ香りと柔らかな甘みがあります。",
+      "oneLine": "貴州省貴定の雲霧山から生まれる緑茶 — 貢茶の記録がある産地の澄んだ香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2612,7 +2612,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-hainan": {
       "name": "海南緑茶",
-      "oneLine": "熱帯の海南島、五指山周辺から生まれる緑茶で、大葉種らしい力強い青い香りとしっかりした味わいがあります。",
+      "oneLine": "熱帯の海南島、五指山周辺から生まれる緑茶 — 大葉種らしい力強い青い香りとしっかりした味わいがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2628,7 +2628,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-mengding-shihua": {
       "name": "蒙頂石花",
-      "oneLine": "四川省蒙頂山から生まれる扁平な芽の緑茶で、銀色の産毛、澄んだ香りと柔らかな甘みがあります。",
+      "oneLine": "四川省蒙頂山から生まれる扁平な芽の緑茶 — 銀色の産毛、澄んだ香りと柔らかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2644,7 +2644,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-songluo": {
       "name": "松羅茶",
-      "oneLine": "安徽省休寧の松羅山から生まれる釜炒り緑茶で、巻いた葉、炒りの香りと豊かな味わいがあります。",
+      "oneLine": "安徽省休寧の松羅山から生まれる釜炒り緑茶 — 巻いた葉、炒りの香りと豊かな味わいがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -2660,7 +2660,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-yabao": {
       "name": "芽苞（ヤーバオ）",
-      "oneLine": "雲南の茶樹の冬の休眠芽を乾燥させたもので、松、樹脂、蜂蜜の香りがあり、渋みはほとんどありません。",
+      "oneLine": "雲南の茶樹の冬の休眠芽を乾燥させたもの — 松、樹脂、蜂蜜の香りがあり、渋みはほとんどありません。",
       "oxidation": "5%",
       "ratioNote": "3 g／200 ml",
       "rounds": "4–6煎",
@@ -2676,7 +2676,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-zijuan": {
       "name": "紫娟白茶",
-      "oneLine": "紫色の芽と葉を持つ雲南育成品種、紫娟から作る白茶で、花の香りとブドウのような果実味が現れます。",
+      "oneLine": "紫色の芽と葉を持つ雲南育成品種、紫娟から作る白茶 — 花の香りとブドウのような果実味が現れます。",
       "oxidation": "8%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–5煎",
@@ -2692,7 +2692,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-ceylon-silver-tips": {
       "name": "セイロン・シルバーティップス",
-      "oneLine": "芽だけから作るスリランカの白茶で、澄んだ蜂蜜と花の香りがあり、渋みはほとんどありません。",
+      "oneLine": "芽だけから作るスリランカの白茶 — 澄んだ蜂蜜と花の香りがあり、渋みはほとんどありません。",
       "oxidation": "5%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–4煎",
@@ -2708,7 +2708,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-malawi-antlers": {
       "name": "マラウイ・サテムワ・アントラーズ白茶",
-      "oneLine": "マラウイのサテムワ茶園の若い茎と芽から作る白茶で、蜂蜜、バニラのような甘みと木の香りがあります。",
+      "oneLine": "マラウイのサテムワ茶園の若い茎と芽から作る白茶 — 蜂蜜、バニラのような甘みと木の香りがあります。",
       "oxidation": "8%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–5煎",
@@ -2724,7 +2724,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-suoi-giang": {
       "name": "スオイザン野生シルバーティップス",
-      "oneLine": "ベトナムのスオイザン高地にある古いシャントゥエット樹の芽から作る白茶で、野の花の香りとゆっくり増す甘みがあります。",
+      "oneLine": "ベトナムのスオイザン高地にある古いシャントゥエット樹の芽から作る白茶 — 野の花の香りとゆっくり増す甘みがあります。",
       "oxidation": "5%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–5煎",
@@ -2740,7 +2740,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-chenpi": {
       "name": "陳皮白茶",
-      "oneLine": "熟成させたミカンの皮と白茶のブレンドで、一緒に淹れると明るい皮の香りと白茶の甘みが重なります。写真は小さな圧縮ミニケーキ型で、圧縮しない散茶でも作られますが、ここではあえて圧縮ケーキの写真を使っています。",
+      "oneLine": "熟成させたミカンの皮と白茶のブレンド — 一緒に淹れると明るい皮の香りと白茶の甘みが重なります。写真は小さな圧縮ミニケーキ型で、圧縮しない散茶でも作られますが、ここではあえて圧縮ケーキの写真を使っています。",
       "oxidation": "10%",
       "ratioNote": "4 g／200 ml",
       "rounds": "3–5煎",
@@ -2756,7 +2756,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-dongpian": {
       "name": "冬片",
-      "oneLine": "冬に摘んだ葉を萎凋して乾燥させた福建省の白茶で、粗い葉から丸く深い甘みが得られます。",
+      "oneLine": "冬に摘んだ葉を萎凋して乾燥させた福建省の白茶 — 粗い葉から丸く深い甘みが得られます。",
       "oxidation": "10%",
       "ratioNote": "4 g／200 ml",
       "rounds": "3–5煎",
@@ -2772,7 +2772,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-hadong": {
       "name": "ハドン黄茶",
-      "oneLine": "智異山の麓、河東から生まれる韓国の酸化黄茶で、焙じた穀物の香り、丸い甘みと少ない渋みがあります。",
+      "oneLine": "智異山の麓、河東から生まれる韓国の酸化黄茶 — 焙じた穀物の香り、丸い甘みと少ない渋みがあります。",
       "oxidation": "15%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–4煎",
@@ -2788,7 +2788,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-mogan-huangya": {
       "name": "莫干黄芽",
-      "oneLine": "浙江省莫干山周辺の芽から作る黄茶で、黄変により金色の水色となり、栗とトウモロコシの甘みと静かな花の香りがあります。",
+      "oneLine": "浙江省莫干山周辺の芽から作る黄茶 — 黄変により金色の水色となり、栗とトウモロコシの甘みと静かな花の香りがあります。",
       "oxidation": "10%",
       "ratioNote": "3 g／200 ml",
       "rounds": "3–4煎",
@@ -2804,7 +2804,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-zijuan": {
       "name": "紫娟紅茶",
-      "oneLine": "雲南省の紫娟品種の紫色の葉から作る紅茶で、ブドウの皮、花の香りと穏やかに酸味のある甘みがあります。",
+      "oneLine": "雲南省の紫娟品種の紫色の葉から作る紅茶 — ブドウの皮、花の香りと穏やかに酸味のある甘みがあります。",
       "oxidation": "90%",
       "ratioNote": "5 g／100 ml",
       "rounds": "5–7煎",
@@ -2820,7 +2820,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-tongmu-yecha": {
       "name": "桐木野生芽紅茶",
-      "oneLine": "武夷山の桐木の野生の芽から作る紅茶で、燻煙せず、花、蜂蜜、竜眼の甘みがあります。",
+      "oneLine": "武夷山の桐木の野生の芽から作る紅茶 — 燻煙せず、花、蜂蜜、竜眼の甘みがあります。",
       "oxidation": "95%",
       "ratioNote": "5 g／100 ml",
       "rounds": "5–7煎",
@@ -2836,7 +2836,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-shaihong": {
       "name": "曬紅（シャイホン）",
-      "oneLine": "高温乾燥ではなく天日乾燥した雲南大葉種の紅茶で、柔らかな蜂蜜とドライフルーツの香りがあり、保存中に変化する余地があります。",
+      "oneLine": "高温乾燥ではなく天日乾燥した雲南大葉種の紅茶 — 柔らかな蜂蜜とドライフルーツの香りがあり、保存中に変化する余地があります。",
       "oxidation": "90%",
       "ratioNote": "5 g／100 ml",
       "rounds": "6–8煎",
@@ -2852,7 +2852,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-shan-state": {
       "name": "シャン州古樹紅茶",
-      "oneLine": "ミャンマーのシャン州の古樹から作る紅茶で、麦芽、干しイチジク、蜂蜜のような甘みと厚いボディがあります。",
+      "oneLine": "ミャンマーのシャン州の古樹から作る紅茶 — 麦芽、干しイチジク、蜂蜜のような甘みと厚いボディがあります。",
       "oxidation": "100%",
       "ratioNote": "5 g／100 ml",
       "rounds": "5–7煎",
@@ -2868,7 +2868,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-wakocha": {
       "name": "和紅茶（べにふうき）",
-      "oneLine": "べにふうき品種から作る和紅茶で、蜂蜜、花、核果の香りと柔らかな甘みがある日本の紅茶です。",
+      "oneLine": "べにふうき品種から作る和紅茶 — 蜂蜜、花、核果の香りと柔らかな甘みがある日本の紅茶です。",
       "oxidation": "100%",
       "ratioNote": "3 g／200 ml",
       "rounds": "2–3煎",
@@ -2884,7 +2884,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-huhong": {
       "name": "湖紅工夫",
-      "oneLine": "湖南省の工夫紅茶で、中国の伝統による麦芽とカラメルの香り、澄んだ強さと甘い余韻があります。",
+      "oneLine": "湖南省の工夫紅茶 — 中国の伝統による麦芽とカラメルの香り、澄んだ強さと甘い余韻があります。",
       "oxidation": "100%",
       "ratioNote": "5 g／100 ml",
       "rounds": "5–7煎",
@@ -2900,7 +2900,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-shaanxi": {
       "name": "陝西紅茶",
-      "oneLine": "陝西省南部秦嶺山脈から生まれる紅茶で、栗と蜂蜜の甘みにかすかな花の香りがあり、柔らかく北方的です。",
+      "oneLine": "陝西省南部秦嶺山脈から生まれる紅茶 — 栗と蜂蜜の甘みにかすかな花の香りがあり、柔らかく北方的です。",
       "oxidation": "100%",
       "ratioNote": "3 g／200 ml",
       "rounds": "2–3煎",
@@ -2916,7 +2916,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-yihong": {
       "name": "宜紅工夫",
-      "oneLine": "湖北省宜昌と恩施から生まれる工夫紅茶で、蜂蜜と蘭の香り、明るい赤い水色と穏やかな渋みがあります。",
+      "oneLine": "湖北省宜昌と恩施から生まれる工夫紅茶 — 蜂蜜と蘭の香り、明るい赤い水色と穏やかな渋みがあります。",
       "oxidation": "100%",
       "ratioNote": "5 g／100 ml",
       "rounds": "5–7煎",
@@ -2932,7 +2932,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-nuomixiang": {
       "name": "糯米香プーアル茶",
-      "oneLine": "糯米香の葉で香りづけした雲南の熟プーアル茶。熟茶のやわらかな甘みの上に、もち米のような香りが重なります。",
+      "oneLine": "糯米香の葉で香りづけした雲南の熟プーアル茶 — 熟茶のやわらかな甘みの上に、もち米のような香りが重なります。",
       "oxidation": "後発酵・熟茶",
       "ratioNote": "100 mlに7 g、洗茶1回",
       "rounds": "6–8煎",
@@ -2948,7 +2948,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-laochatou": {
       "name": "老茶頭",
-      "oneLine": "熟プーアル茶の渥堆発酵で自然に固まった塊。ゆっくり開き、深く長く続く甘みを出します。",
+      "oneLine": "熟プーアル茶の渥堆発酵で自然に固まった塊 — ゆっくり開き、深く長く続く甘みを出します。",
       "oxidation": "後発酵・熟茶",
       "ratioNote": "100 mlに7 g、洗茶1回",
       "rounds": "8–10煎",
@@ -2964,7 +2964,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-huangpian": {
       "name": "黄片",
-      "oneLine": "プーアル茶の選別で分けられる大きな成熟葉。苦みが少なく、豊かで長く続く甘みがあります。",
+      "oneLine": "プーアル茶の選別で分けられる大きな成熟葉 — 苦みが少なく、豊かで長く続く甘みがあります。",
       "oxidation": "後発酵・生茶",
       "ratioNote": "100 mlに7 g、洗茶1回",
       "rounds": "8–10煎",
@@ -2980,7 +2980,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-xiaoqinggan": {
       "name": "小青柑",
-      "oneLine": "小さな青い新会柑橘に雲南の熟プーアル茶を詰めて乾燥させたもの。熟茶の甘みの上に、爽やかな果皮の香りがのります。",
+      "oneLine": "小さな青い新会柑橘に雲南の熟プーアル茶を詰めて乾燥させたもの — 熟茶の甘みの上に、爽やかな果皮の香りがのります。",
       "oxidation": "後発酵・熟茶",
       "ratioNote": "200 mlに1個（約7 g）、洗茶1回",
       "rounds": "6–8煎",
@@ -2996,7 +2996,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-goishicha": {
       "name": "碁石茶",
-      "oneLine": "高知県大豊町で作られる後発酵茶。かびによる発酵の後に乳酸発酵させ、やさしい酸味とやわらかさがあります。",
+      "oneLine": "高知県大豊町で作られる後発酵茶 — かびによる発酵の後に乳酸発酵させ、やさしい酸味とやわらかさがあります。",
       "oxidation": "後発酵",
       "ratioNote": "300 mlに5 g",
       "rounds": "2–3煎",
@@ -3012,7 +3012,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-liuan": {
       "name": "六安黒茶",
-      "oneLine": "竹の籠で熟成させる安徽の黒茶。深くやわらかですが、取引名から産地を慎重に確認する必要があります。",
+      "oneLine": "竹の籠で熟成させる安徽の黒茶 — 深くやわらかですが、取引名から産地を慎重に確認する必要があります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6煎以上",
@@ -3028,7 +3028,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-ancha": {
       "name": "安茶",
-      "oneLine": "祁門の芦渓一帯の黒茶。竹の笹で裏打ちした籠で熟成させ、檳榔のような香りとやわらかな甘みがあります。",
+      "oneLine": "祁門の芦渓一帯の黒茶 — 竹の笹で裏打ちした籠で熟成させ、檳榔のような香りとやわらかな甘みがあります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6煎以上",
@@ -3044,7 +3044,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-deang-suancha": {
       "name": "徳昂酸茶",
-      "oneLine": "雲南の徳昂族の乳酸発酵茶。竹筒に入れて埋め、発酵させます。淹れて飲むほか、料理として食べることもあります。",
+      "oneLine": "雲南の徳昂族の乳酸発酵茶 — 竹筒に入れて埋め、発酵させます。淹れて飲むほか、料理として食べることもあります。",
       "oxidation": "後発酵",
       "ratioNote": "300 mlに5 g",
       "rounds": "2–3煎",
@@ -3060,7 +3060,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-heizhuan": {
       "name": "黒磚茶",
-      "oneLine": "湖南・安化の黒茶を磚形に圧縮したもの。松の煙、なつめのような甘み、重みのある口当たりがあります。",
+      "oneLine": "湖南・安化の黒茶を磚形に圧縮したもの — 松の煙、なつめのような甘み、重みのある口当たりがあります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6煎以上",
@@ -3076,7 +3076,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-qujiang-baopian": {
       "name": "渠江薄片",
-      "oneLine": "湖南・渠江の薄いシート状の黒茶。唐・五代の記録に名があり、軽い松の煙とやわらかな甘みがあります。",
+      "oneLine": "湖南・渠江の薄いシート状の黒茶 — 唐・五代の記録に名があり、軽い松の煙とやわらかな甘みがあります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g",
       "rounds": "6煎以上",
@@ -3092,7 +3092,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-buckwheat": {
       "name": "そば茶",
-      "oneLine": "焙煎したそばの実の浸出液。香ばしい穀物の香りと、軽い苦みの後ろにある甘みが特徴です。",
+      "oneLine": "焙煎したそばの実の浸出液 — 香ばしい穀物の香りと、軽い苦みの後ろにある甘みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに5 g",
       "rounds": "3–4煎",
@@ -3108,7 +3108,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-laoyingcha": {
       "name": "老鷹茶",
-      "oneLine": "中国南西部の代用茶で、クスノキ科（リトセア）の葉を用います。涼やかな香りと長く続く甘みが特徴です。",
+      "oneLine": "中国南西部の代用茶 — クスノキ科（リトセア）の葉を用います。涼やかな香りと長く続く甘みが特徴です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに3 g",
       "rounds": "3–4煎",
@@ -3124,7 +3124,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-baimaohou": {
       "name": "白毛猴",
-      "oneLine": "白茶でよく知られる政和の緑茶。巻いた葉に白い産毛の衣を保っています。",
+      "oneLine": "白茶でよく知られる政和の緑茶 — 巻いた葉に白い産毛の衣を保っています。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3140,7 +3140,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-baisha": {
       "name": "白沙緑茶",
-      "oneLine": "海南の熱帯の太陽の下で育つ緑茶。力強い味と澄んだ回甘があります。",
+      "oneLine": "海南の熱帯の太陽の下で育つ緑茶 — 力強い味と澄んだ回甘があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3156,7 +3156,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-bashan-queshe": {
       "name": "巴山雀舌",
-      "oneLine": "雀の舌のような形をした、小さく平たい若芽で作る四川の名茶。",
+      "oneLine": "雀の舌のような形をした — 小さく平たい若芽で作る四川の名茶。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3172,7 +3172,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-banan-yinzhen": {
       "name": "巴南銀針",
-      "oneLine": "巴南産の重慶緑茶。銀色の産毛を持つ針形の新芽として作られます。",
+      "oneLine": "巴南産の重慶緑茶 — 銀色の産毛を持つ針形の新芽として作られます。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3188,7 +3188,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-baohong": {
       "name": "宝洪茶",
-      "oneLine": "雲南省宜良県宝洪山の中小葉種緑茶。明・清代の貢茶の記録があります。",
+      "oneLine": "雲南省宜良県宝洪山の中小葉種緑茶 — 明・清代の貢茶の記録があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3204,7 +3204,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-changshan-yinhao": {
       "name": "常山銀毫",
-      "oneLine": "銀色の産毛が目立つ常山産の浙江緑茶。澄んで爽やかな味です。",
+      "oneLine": "銀色の産毛が目立つ常山産の浙江緑茶 — 澄んで爽やかな味です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3220,7 +3220,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-cangshan-xuelv": {
       "name": "蒼山雪緑",
-      "oneLine": "大理・蒼山の麓の大葉種烘青緑茶。雪のような産毛と豊かな香りがあります。",
+      "oneLine": "大理・蒼山の麓の大葉種烘青緑茶 — 雪のような産毛と豊かな香りがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3236,7 +3236,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-caihua-maojian": {
       "name": "采花毛尖",
-      "oneLine": "湖北省五峰・采花の毛尖式緑茶。澄んだ香りと回甘があります。",
+      "oneLine": "湖北省五峰・采花の毛尖式緑茶 — 澄んだ香りと回甘があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3252,7 +3252,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-duobei": {
       "name": "朵貝茶",
-      "oneLine": "貴州高地の緑茶。深い草の香り、澄んだ渋み、その後の回甘。",
+      "oneLine": "貴州高地の緑茶 — 深い草の香り、澄んだ渋み、その後の回甘。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3268,7 +3268,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-dali-gantong": {
       "name": "大理感通茶",
-      "oneLine": "雲南省大理の感通寺周辺の緑茶。花の香りと長い余韻があります。",
+      "oneLine": "雲南省大理の感通寺周辺の緑茶 — 花の香りと長い余韻があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3284,7 +3284,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-dingjun-mingmei": {
       "name": "定軍茗眉",
-      "oneLine": "眉のように曲がった葉と栗の香りを持つ、陝西省漢中の緑茶。",
+      "oneLine": "眉のように曲がった葉と栗の香りを持つ — 陝西省漢中の緑茶。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3300,7 +3300,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-dinggudafang": {
       "name": "頂谷大方",
-      "oneLine": "安徽の大方系統の最高等級。平らに押し、釜炒りします。",
+      "oneLine": "安徽の大方系統の最高等級 — 平らに押し、釜炒りします。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3316,7 +3316,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-fulaiqing": {
       "name": "浮来青",
-      "oneLine": "山東北部の緑茶。厚い葉、香ばしい香り、持続力があります。",
+      "oneLine": "山東北部の緑茶 — 厚い葉、香ばしい香り、持続力があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3332,7 +3332,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-fuyao-xianzhi": {
       "name": "浮瑶仙芝",
-      "oneLine": "江西省浮梁・瑶里の山地の緑茶。澄んだ花の香り、やわらかな甘み、すっきりした後味があります。",
+      "oneLine": "江西省浮梁・瑶里の山地の緑茶 — 澄んだ花の香り、やわらかな甘み、すっきりした後味があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3348,7 +3348,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-guiding-xueya": {
       "name": "貴定雪芽",
-      "oneLine": "貴州省貴定県雲霧山の産毛のある若芽の緑茶。澄んだ甘みとなめらかな口当たりがあります。",
+      "oneLine": "貴州省貴定県雲霧山の産毛のある若芽の緑茶 — 澄んだ甘みとなめらかな口当たりがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3364,7 +3364,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-guzhu-zisun": {
       "name": "顧渚紫笋",
-      "oneLine": "浙江省長興県顧渚山の緑茶。紫がかった若芽、澄んだ蘭のような香り、長く続く甘い余韻があります。",
+      "oneLine": "浙江省長興県顧渚山の緑茶 — 紫がかった若芽、澄んだ蘭のような香り、長く続く甘い余韻があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3380,7 +3380,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gaoqiao-yinfeng": {
       "name": "高橋銀峰",
-      "oneLine": "高橋産の湖南緑茶。銀色の産毛が立った針形の新芽、澄んで高い香り、やわらかな甘みがあります。",
+      "oneLine": "高橋産の湖南緑茶 — 銀色の産毛が立った針形の新芽、澄んで高い香り、やわらかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3396,7 +3396,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gelao-yucui": {
       "name": "仡佬玉翠",
-      "oneLine": "貴州省道真の仡佬族山地の平たい緑茶。玉色の葉、山の草の香り、やわらかな甘みがあります。",
+      "oneLine": "貴州省道真の仡佬族山地の平たい緑茶 — 玉色の葉、山の草の香り、やわらかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3412,7 +3412,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-huanggangshan-yulv": {
       "name": "黄崗山玉緑",
-      "oneLine": "江西省黄崗山の斜面の高山緑茶。玉色の茶液と澄んで長く続く緑の香りがあります。",
+      "oneLine": "江西省黄崗山の斜面の高山緑茶 — 玉色の茶液と澄んで長く続く緑の香りがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -3428,7 +3428,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-hongan-laojunmei": {
       "name": "紅安老君眉",
-      "oneLine": "湖北省紅安の大別山麓で作られる緑茶。細い針状の茶葉、澄んだ青い香りと豊かな甘みが特徴です。",
+      "oneLine": "湖北省紅安の大別山麓で作られる緑茶 — 細い針状の茶葉、澄んだ青い香りと豊かな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3444,7 +3444,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jietan-green": {
       "name": "碣灘緑茶",
-      "oneLine": "湖南省沅陵の碣灘山で作られる歴史ある名茶。栗のような香ばしさと長く続く回甘が特徴です。",
+      "oneLine": "湖南省沅陵の碣灘山で作られる歴史ある名茶 — 栗のような香ばしさと長く続く回甘が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "3–4煎",
@@ -3460,7 +3460,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jiangshan-lvmudan": {
       "name": "江山緑牡丹",
-      "oneLine": "浙江省江山の仙霞山脈で作られる緑茶。水の中で芽が牡丹のように開き、澄んだ香りが楽しめます。",
+      "oneLine": "浙江省江山の仙霞山脈で作られる緑茶 — 水の中で芽が牡丹のように開き、澄んだ香りが楽しめます。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "3–4煎",
@@ -3476,7 +3476,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jiukeng": {
       "name": "鳩坑茶",
-      "oneLine": "浙江省淳安の鳩坑で作られる歴史ある名茶。整った青い香りと柔らかな甘みを持ち、鳩坑品種の故郷としても知られます。",
+      "oneLine": "浙江省淳安の鳩坑で作られる歴史ある名茶 — 整った青い香りと柔らかな甘みを持ち、鳩坑品種の故郷としても知られます。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3492,7 +3492,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jiuhua-focha": {
       "name": "九華仏茶",
-      "oneLine": "安徽省の九華山で作られる緑茶。扁直形と条形があり、花香、清香、栗香と澄んだ甘みが楽しめます。",
+      "oneLine": "安徽省の九華山で作られる緑茶 — 扁直形と条形があり、花香、清香、栗香と澄んだ甘みが楽しめます。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3508,7 +3508,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jingting-lvxue": {
       "name": "敬亭緑雪",
-      "oneLine": "安徽省宣城の敬亭山で作られる烘青緑茶。産毛のある芽が杯の中で雪のように漂うことから名付けられました。",
+      "oneLine": "安徽省宣城の敬亭山で作られる烘青緑茶 — 産毛のある芽が杯の中で雪のように漂うことから名付けられました。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3524,7 +3524,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jingan-baicha": {
       "name": "靖安白葉緑茶",
-      "oneLine": "江西省靖安の白葉緑茶。春の淡い葉色から「白茶」と呼ばれますが、緑茶として製茶されます。",
+      "oneLine": "江西省靖安の白葉緑茶 — 春の淡い葉色から「白茶」と呼ばれますが、緑茶として製茶されます。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3540,7 +3540,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jingxian-lanxiang": {
       "name": "涇県蘭香茶",
-      "oneLine": "安徽省涇県の緑茶。葉自体の蘭の香りにちなんで名付けられ、刺繍鋏の刃のような形をしています。",
+      "oneLine": "安徽省涇県の緑茶 — 葉自体の蘭の香りにちなんで名付けられ、刺繍鋏の刃のような形をしています。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3556,7 +3556,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jinshan-cuiya": {
       "name": "金山翠芽",
-      "oneLine": "1980年代に江蘇省鎮江で生まれた扁形緑茶。平たくまっすぐな芽と澄んで高い香りが特徴です。",
+      "oneLine": "1980年代に江蘇省鎮江で生まれた扁形緑茶 — 平たくまっすぐな芽と澄んで高い香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3572,7 +3572,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jintan-queshe": {
       "name": "金壇雀舌",
-      "oneLine": "江蘇省金壇の扁形炒青緑茶。小さく平たい芽から澄んだ青い香りと柔らかな甘みが得られます。",
+      "oneLine": "江蘇省金壇の扁形炒青緑茶 — 小さく平たい芽から澄んだ青い香りと柔らかな甘みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3588,7 +3588,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-jinggang-cuilv": {
       "name": "井岡翠緑",
-      "oneLine": "江西省井岡山の炒青緑茶。鉤状に曲がった条、見える産毛、澄んだ香りと甘くまろやかな味わいが特徴です。",
+      "oneLine": "江西省井岡山の炒青緑茶 — 鉤状に曲がった条、見える産毛、澄んだ香りと甘くまろやかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3604,7 +3604,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kaihua-longding": {
       "name": "開化龍頂",
-      "oneLine": "浙江省開化の針形緑茶。直立する芽、三緑の色合い、澄んで高い花香が特徴です。",
+      "oneLine": "浙江省開化の針形緑茶 — 直立する芽、三緑の色合い、澄んで高い花香が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3620,7 +3620,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kanghe": {
       "name": "康禾茶",
-      "oneLine": "広東省河源の康禾で作られる緑茶。炒り香が重なる澄んだ香りと、回甘のある澄んでまろやかな味わいが特徴です。",
+      "oneLine": "広東省河源の康禾で作られる緑茶 — 炒り香が重なる澄んだ香りと、回甘のある澄んでまろやかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "3–4煎",
@@ -3636,7 +3636,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-lanxi-maofeng": {
       "name": "蘭渓毛峰",
-      "oneLine": "浙江省蘭渓の毛峰式緑茶。蘭のような形、甘い蘭の香りと甘く新鮮な味わいが特徴です。",
+      "oneLine": "浙江省蘭渓の毛峰式緑茶 — 蘭のような形、甘い蘭の香りと甘く新鮮な味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3652,7 +3652,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-leishan-yinqiu": {
       "name": "雷山銀球茶",
-      "oneLine": "貴州省雷山の球形緑茶。産毛に覆われた球がゆっくり開き、澄んだ香りと回甘が楽しめます。",
+      "oneLine": "貴州省雷山の球形緑茶 — 産毛に覆われた球がゆっくり開き、澄んだ香りと回甘が楽しめます。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–4煎",
@@ -3668,7 +3668,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-liping-queshe": {
       "name": "黎平雀舌",
-      "oneLine": "貴州省黎平の単芽による扁形緑茶。澄んだ草の新鮮さ、かすかな花香と軽い甘みが特徴です。",
+      "oneLine": "貴州省黎平の単芽による扁形緑茶 — 澄んだ草の新鮮さ、かすかな花香と軽い甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3684,7 +3684,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-lvyangchun": {
       "name": "緑楊春",
-      "oneLine": "江蘇省揚州の儀征で作られる春の緑茶。薄く曲がった柳の芽のような葉から、澄んだ香りと栗香、まろやかな甘みが得られます。",
+      "oneLine": "江蘇省揚州の儀征で作られる春の緑茶 — 薄く曲がった柳の芽のような葉から、澄んだ香りと栗香、まろやかな甘みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3700,7 +3700,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-magu": {
       "name": "麻姑茶",
-      "oneLine": "江西省南城の麻姑山周辺で作られる緑茶。締まった産毛のある条、新鮮で澄んだ香りと豊かでまろやかな味わいが特徴です。",
+      "oneLine": "江西省南城の麻姑山周辺で作られる緑茶 — 締まった産毛のある条、新鮮で澄んだ香りと豊かでまろやかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–4煎",
@@ -3716,7 +3716,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-maoshan-changqing": {
       "name": "茅山長青",
-      "oneLine": "江蘇省句容、茅山の麓で作られる扁形緑茶。平たくまっすぐな葉から澄んだ香りとかすかな花香、澄んだ甘みが得られます。",
+      "oneLine": "江蘇省句容、茅山の麓で作られる扁形緑茶 — 平たくまっすぐな葉から澄んだ香りとかすかな花香、澄んだ甘みが得られます。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3732,7 +3732,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-meitan-cuiya": {
       "name": "湄潭翠芽",
-      "oneLine": "貴州省湄潭の平たくまっすぐな芽による扁形緑茶。栗香、豊かな旨みの奥行きとまろやかな甘みが特徴です。",
+      "oneLine": "貴州省湄潭の平たくまっすぐな芽による扁形緑茶 — 栗香、豊かな旨みの奥行きとまろやかな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3748,7 +3748,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-nanyue-yunwu": {
       "name": "南岳雲霧茶",
-      "oneLine": "湖南省衡山の炒青緑茶。栗香に蘭香が重なり、水色は澄み、回甘が長く続きます。",
+      "oneLine": "湖南省衡山の炒青緑茶 — 栗香に蘭香が重なり、水色は澄み、回甘が長く続きます。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–4煎",
@@ -3764,7 +3764,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-ningqiang-queshe": {
       "name": "寧強雀舌",
-      "oneLine": "陝西省寧強の雀舌形炒青緑茶。高い香りとまろやかで甘い味わいが特徴です。",
+      "oneLine": "陝西省寧強の雀舌形炒青緑茶 — 高い香りとまろやかで甘い味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3780,7 +3780,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-pingli-nuwa": {
       "name": "平利女媧茶",
-      "oneLine": "陝西省平利の緑茶ブランド。銀峰、雲霧、毛尖のラインがあり、高く長く続く香りが特徴です。",
+      "oneLine": "陝西省平利の緑茶ブランド — 銀峰、雲霧、毛尖のラインがあり、高く長く続く香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3796,7 +3796,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-pingshui-rizhu": {
       "name": "平水日鑄茶",
-      "oneLine": "浙江省紹興の平水で作られる歴史ある名茶。芽のように巻かれ、栗香と長い甘みがあります。",
+      "oneLine": "浙江省紹興の平水で作られる歴史ある名茶 — 芽のように巻かれ、栗香と長い甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–4煎",
@@ -3812,7 +3812,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-pujiang-queshe": {
       "name": "蒲江雀舌",
-      "oneLine": "四川省蒲江の雀舌形炒青緑茶。翡翠色、高い香りとまろやかで爽やかな味わいが特徴です。",
+      "oneLine": "四川省蒲江の雀舌形炒青緑茶 — 翡翠色、高い香りとまろやかで爽やかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3828,7 +3828,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-putuo-focha": {
       "name": "普陀仏茶",
-      "oneLine": "浙江省舟山の普陀山で作られる緑茶。曲がった螺眉形、見える産毛と澄んで新鮮な味わいが特徴です。",
+      "oneLine": "浙江省舟山の普陀山で作られる緑茶 — 曲がった螺眉形、見える産毛と澄んで新鮮な味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3844,7 +3844,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-qiandao-yuye": {
       "name": "千島玉葉",
-      "oneLine": "浙江省淳安、千島湖周辺の扁形緑茶。太く産毛のある芽と、豊かでまろやかな旨みのある味わいが特徴です。",
+      "oneLine": "浙江省淳安、千島湖周辺の扁形緑茶 — 太く産毛のある芽と、豊かでまろやかな旨みのある味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3860,7 +3860,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-qingcheng-xueya": {
       "name": "青城雪芽",
-      "oneLine": "四川省青城山の産毛のある芽による緑茶。澄んだ水色、高い香りと残る甘みが特徴です。",
+      "oneLine": "四川省青城山の産毛のある芽による緑茶 — 澄んだ水色、高い香りと残る甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3876,7 +3876,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-quxiang-simian": {
       "name": "屈郷糸綿茶",
-      "oneLine": "湖北省秭帰の緑茶。締まって優美な産毛のある条、澄んだ花香と甘みが特徴です。",
+      "oneLine": "湖北省秭帰の緑茶 — 締まって優美な産毛のある条、澄んだ花香と甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：200 ml",
       "rounds": "2–3煎",
@@ -3892,7 +3892,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-ruoyang-longzhen": {
       "name": "若陽龍珍",
-      "oneLine": "浙江省金華市婺城区の山地で作られる扁形緑茶。竹の葉のような形と香り、豊かで甘い味わいが特徴です。",
+      "oneLine": "浙江省金華市婺城区の山地で作られる扁形緑茶 — 竹の葉のような形と香り、豊かで甘い味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3908,7 +3908,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-rizhao": {
       "name": "日照緑茶",
-      "oneLine": "山東省沿岸の北方緑茶。厚い葉から栗香と深い旨みが得られ、繰り返し淹れても持ちます。",
+      "oneLine": "山東省沿岸の北方緑茶 — 厚い葉から栗香と深い旨みが得られ、繰り返し淹れても持ちます。",
       "oxidation": "0%",
       "ratioNote": "3 g：150 ml",
       "rounds": "3–4煎",
@@ -3924,7 +3924,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shuangjinglv": {
       "name": "双井緑茶",
-      "oneLine": "宋代の文献に記録された江西の歴史ある茶で、丸く巻いた白毫のある葉と、澄んで落ち着いた味わいが特徴です。",
+      "oneLine": "宋代の文献に記録された江西の歴史ある茶 — 丸く巻いた白毫のある葉と、澄んで落ち着いた味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -3940,7 +3940,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shuiman": {
       "name": "水満緑茶",
-      "oneLine": "海南・五指山の熱帯高地で作られる大葉種の緑茶で、爽やかな香り、澄んだ甘み、涼やかな後味が特徴です。",
+      "oneLine": "海南・五指山の熱帯高地で作られる大葉種の緑茶 — 爽やかな香り、澄んだ甘み、涼やかな後味が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -3956,7 +3956,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shangrao-baimei": {
       "name": "上饒白眉",
-      "oneLine": "江西・上饒の眉形の名茶で、白毫のある曲がった新芽が澄んで柔らかな甘みをもたらします。",
+      "oneLine": "江西・上饒の眉形の名茶 — 白毫のある曲がった新芽が澄んで柔らかな甘みをもたらします。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -3972,7 +3972,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shaowu-suitong": {
       "name": "邵武碎銅茶",
-      "oneLine": "福建・邵武の緑茶で、細く整った緑の葉から澄んだ香りと、ふくよかでまろやかな味わいが生まれます。",
+      "oneLine": "福建・邵武の緑茶 — 細く整った緑の葉から澄んだ香りと、ふくよかでまろやかな味わいが生まれます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -3988,7 +3988,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shengzhou-huibai": {
       "name": "嵊州輝白",
-      "oneLine": "浙江・嵊州の丸く揉んだ緑茶で、霜のようなつやと豊かでまろやかな味わいが特徴です。",
+      "oneLine": "浙江・嵊州の丸く揉んだ緑茶 — 霜のようなつやと豊かでまろやかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4004,7 +4004,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shiqian-tai": {
       "name": "石阡苔茶",
-      "oneLine": "貴州・石阡の在来苔茶品種による扁平な緑茶で、若栗の香りと澄んだ甘みが特徴です。",
+      "oneLine": "貴州・石阡の在来苔茶品種による扁平な緑茶 — 若栗の香りと澄んだ甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4020,7 +4020,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shucheng-xiaolanhua": {
       "name": "舒城小蘭花",
-      "oneLine": "安徽・舒城の蘭の香りがする緑茶で、つながった芽と葉が小さな蘭に似ています。",
+      "oneLine": "安徽・舒城の蘭の香りがする緑茶 — つながった芽と葉が小さな蘭に似ています。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4036,7 +4036,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-songyang-yinhou": {
       "name": "松陽銀猴",
-      "oneLine": "浙江・松陽の緑茶で、鉤形に曲がり銀色の白毫をまとった条と、豊かな栗の香りが特徴です。",
+      "oneLine": "浙江・松陽の緑茶 — 鉤形に曲がり銀色の白毫をまとった条と、豊かな栗の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4052,7 +4052,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tianmu-qingding": {
       "name": "天目青頂",
-      "oneLine": "天目山の高山緑茶で、まっすぐな条、澄んだ香りまたは花の香り、爽やかでまろやかな甘みが特徴です。",
+      "oneLine": "天目山の高山緑茶 — まっすぐな条、澄んだ香りまたは花の香り、爽やかでまろやかな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4068,7 +4068,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tianmuhu-baicha": {
       "name": "天目湖白茶",
-      "oneLine": "江蘇・溧陽の白葉緑茶で、うま味、栗の香り、鵝黄色の水色が特徴です。",
+      "oneLine": "江蘇・溧陽の白葉緑茶 — うま味、栗の香り、鵝黄色の水色が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4084,7 +4084,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tianzhu-jianhao": {
       "name": "天柱剣毫",
-      "oneLine": "安徽・天柱山の剣芽緑茶で、白毫と蘭の香りが特徴です。",
+      "oneLine": "安徽・天柱山の剣芽緑茶 — 白毫と蘭の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4100,7 +4100,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-taishun-sanbeixiang": {
       "name": "泰順三杯香",
-      "oneLine": "浙江・泰順の釜炒り緑茶で、数煎にわたって続く清らかな香りが特徴です。",
+      "oneLine": "浙江・泰順の釜炒り緑茶 — 数煎にわたって続く清らかな香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4116,7 +4116,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-taishan-nver": {
       "name": "泰山女児茶",
-      "oneLine": "山東・泰山のふもとの北方緑茶で、栗の香りとふくよかな味わいが特徴です。",
+      "oneLine": "山東・泰山のふもとの北方緑茶 — 栗の香りとふくよかな味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4132,7 +4132,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tongbai-yuye": {
       "name": "桐柏玉葉",
-      "oneLine": "河南・桐柏山の扁平な緑茶で、滑らかな玉葉形と栗・蘭の香りが特徴です。",
+      "oneLine": "河南・桐柏山の扁平な緑茶 — 滑らかな玉葉形と栗・蘭の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4148,7 +4148,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tongcheng-xiaohua": {
       "name": "桐城小花",
-      "oneLine": "安徽・桐城、龍眠山の焙煎緑茶で、花を加えずに得られる蘭の香りと戻る甘みが特徴です。",
+      "oneLine": "安徽・桐城、龍眠山の焙煎緑茶 — 花を加えずに得られる蘭の香りと戻る甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4164,7 +4164,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tunlv": {
       "name": "屯緑",
-      "oneLine": "屯渓を経て精製・出荷される徽州の釜炒り緑茶の総称で、厚みのある味、栗の香り、持続力が特徴です。",
+      "oneLine": "屯渓を経て精製・出荷される徽州の釜炒り緑茶の総称 — 厚みのある味、栗の香り、持続力が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4180,7 +4180,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wanghai": {
       "name": "望海茶",
-      "oneLine": "浙江・寧海の現代名茶で、三緑と若栗の香りで判断されます。",
+      "oneLine": "浙江・寧海の現代名茶 — 三緑と若栗の香りで判断されます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4196,7 +4196,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wenjun": {
       "name": "文君緑茶",
-      "oneLine": "四川・邛崍の丸く巻いた緑茶で、白毫、柔らかな香り、まろやかな戻る甘みが特徴です。",
+      "oneLine": "四川・邛崍の丸く巻いた緑茶 — 白毫、柔らかな香り、まろやかな戻る甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4212,7 +4212,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wuyuan-xianzhi": {
       "name": "婺源仙枝",
-      "oneLine": "江西・婺源の釜炒り緑茶で、まっすぐ立った条、澄んだ栗の香り、清らかな甘みが特徴です。",
+      "oneLine": "江西・婺源の釜炒り緑茶 — まっすぐ立った条、澄んだ栗の香り、清らかな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4228,7 +4228,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wuniuzao": {
       "name": "烏牛早",
-      "oneLine": "浙江・永嘉の極早生烏牛品種で作る扁平な緑茶で、清明前摘採の爽やかな甘みが特徴です。",
+      "oneLine": "浙江・永嘉の極早生烏牛品種で作る扁平な緑茶 — 清明前摘採の爽やかな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4244,7 +4244,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wudang-dao": {
       "name": "武当道茶",
-      "oneLine": "湖北・十堰、武当山地域の地域ブランド緑茶で、高い香りとしっかりした山の味わいが特徴です。",
+      "oneLine": "湖北・十堰、武当山地域の地域ブランド緑茶 — 高い香りとしっかりした山の味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4260,7 +4260,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wufeng-maojian": {
       "name": "五峰毛尖",
-      "oneLine": "湖北・五峰の毛尖式緑茶で、白毫のある尖った芽が栗の香りと澄んだ甘みをもたらします。",
+      "oneLine": "湖北・五峰の毛尖式緑茶 — 白毫のある尖った芽が栗の香りと澄んだ甘みをもたらします。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4276,7 +4276,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wujiatai-gong": {
       "name": "伍家台貢茶",
-      "oneLine": "湖北・宣恩、伍家台の貢茶の系譜を引く緑茶で、整った条が熟した栗の香りと長い甘みをもたらします。",
+      "oneLine": "湖北・宣恩、伍家台の貢茶の系譜を引く緑茶 — 整った条が熟した栗の香りと長い甘みをもたらします。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4292,7 +4292,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wuyang-chunyu": {
       "name": "武陽春雨",
-      "oneLine": "1994年に浙江・武義で創作された針形緑茶で、蘭と穏やかな栗のニュアンスがあります。",
+      "oneLine": "1994年に浙江・武義で創作された針形緑茶 — 蘭と穏やかな栗のニュアンスがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4308,7 +4308,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-xiazhou-bifeng": {
       "name": "峡州碧峰",
-      "oneLine": "湖北・宜昌市夷陵区の半炒半焙の条形緑茶で、翡翠色の葉と戻る甘みが特徴です。",
+      "oneLine": "湖北・宜昌市夷陵区の半炒半焙の条形緑茶 — 翡翠色の葉と戻る甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4324,7 +4324,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-xianrenzhang": {
       "name": "仙人掌茶",
-      "oneLine": "湖北・当陽、玉泉山の蒸し緑茶で、手のひらのように平たい葉と澄んだ甘みが特徴です。",
+      "oneLine": "湖北・当陽、玉泉山の蒸し緑茶 — 手のひらのように平たい葉と澄んだ甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4340,7 +4340,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-xiaokeng": {
       "name": "霄坑緑茶",
-      "oneLine": "安徽・貴池、霄坑の村レベルの地理的表示緑茶で、栗の香りが中心です。",
+      "oneLine": "安徽・貴池、霄坑の村レベルの地理的表示緑茶 — 栗の香りが中心です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4356,7 +4356,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-xijian-chunxue": {
       "name": "西澗春雪",
-      "oneLine": "安徽・滁州市施集鎮の扁平な緑茶で、白毫と清らかな花の香りが特徴です。",
+      "oneLine": "安徽・滁州市施集鎮の扁平な緑茶 — 白毫と清らかな花の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4372,7 +4372,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yuexi-cuilan": {
       "name": "岳西翠蘭",
-      "oneLine": "安徽・岳西の緑茶で、蘭のように開くつながった芽と葉、澄んだ花の香りが特徴です。",
+      "oneLine": "安徽・岳西の緑茶 — 蘭のように開くつながった芽と葉、澄んだ花の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4388,7 +4388,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yandang-maofeng": {
       "name": "雁蕩毛峰",
-      "oneLine": "浙江・雁蕩山の毛峰式緑茶で、火山岩で育った白毫のある芽の澄んだ香りと甘みが特徴です。",
+      "oneLine": "浙江・雁蕩山の毛峰式緑茶 — 火山岩で育った白毫のある芽の澄んだ香りと甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4404,7 +4404,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yangxian-xueya": {
       "name": "陽羨雪芽",
-      "oneLine": "宜興の旧名・陽羨にちなんだ芽茶で、銀色の白毫と澄んで上品な香りが特徴の現代創作名茶です。",
+      "oneLine": "宜興の旧名・陽羨にちなんだ芽茶 — 銀色の白毫と澄んで上品な香りが特徴の現代創作名茶です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3～4煎",
@@ -4420,7 +4420,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yangyan-gouqing": {
       "name": "洋岩勾青",
-      "oneLine": "浙江省臨海市の洋岩山で作られる緑茶で、鉤状に曲がった葉と高く長く続く若葉の香りが特徴です。",
+      "oneLine": "浙江省臨海市の洋岩山で作られる緑茶 — 鉤状に曲がった葉と高く長く続く若葉の香りが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4436,7 +4436,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yibin-zao": {
       "name": "宜賓早茶",
-      "oneLine": "四川省宜賓の早春緑茶で、他産地より早い摘採と柔らかい芽の新鮮さが特徴です。",
+      "oneLine": "四川省宜賓の早春緑茶 — 他産地より早い摘採と柔らかい芽の新鮮さが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4452,7 +4452,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yashan-ruicaokui": {
       "name": "雅山瑞草魁",
-      "oneLine": "安徽省郎渓のまっすぐでやや扁平な緑茶で、清らかな新鮮な香りとまろやかな回甘があります。",
+      "oneLine": "安徽省郎渓のまっすぐでやや扁平な緑茶 — 清らかな新鮮な香りとまろやかな回甘があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4468,7 +4468,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yingshan-yunwu": {
       "name": "英山雲霧茶",
-      "oneLine": "大別山南麓の英山の緑茶で、等級によりまっすぐな芽または細い巻き状に作られます。",
+      "oneLine": "大別山南麓の英山の緑茶 — 等級によりまっすぐな芽または細い巻き状に作られます。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4484,7 +4484,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yongchuan-xiuya": {
       "name": "永川秀芽",
-      "oneLine": "重慶市永川の針状緑茶で、まっすぐ細い芽と澄んだ甘さが特徴です。",
+      "oneLine": "重慶市永川の針状緑茶 — まっすぐ細い芽と澄んだ甘さが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4500,7 +4500,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-yongxi-huoqing": {
       "name": "涌渓火青",
-      "oneLine": "安徽省涇県涌渓の粒状緑茶で、固く揉まれ、豊かで爽やかな味わいがあります。",
+      "oneLine": "安徽省涇県涌渓の粒状緑茶 — 固く揉まれ、豊かで爽やかな味わいがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4516,7 +4516,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zhengan-baicha": {
       "name": "正安白茶（貴州）",
-      "oneLine": "貴州省正安の白葉緑茶で、白茶と呼ばれますが緑茶として作られ、柔らかな甘さがあります。",
+      "oneLine": "貴州省正安の白葉緑茶 — 白茶と呼ばれますが緑茶として作られ、柔らかな甘さがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4532,7 +4532,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zhaoping-yinshan": {
       "name": "昭平銀杉茶",
-      "oneLine": "広西チワン族自治区昭平の扁平な緑茶で、白毫の間から柔らかな緑が見え、清らかな香りと長く続く甘さがあります。",
+      "oneLine": "広西チワン族自治区昭平の扁平な緑茶 — 白毫の間から柔らかな緑が見え、清らかな香りと長く続く甘さがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4548,7 +4548,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zhuji-majian": {
       "name": "諸曁馬剣茶",
-      "oneLine": "1990年代に生まれた剣状の浙江省緑茶で、栗の香り、新鮮な甘さ、ガラスでの「水中森林」の効果があります。",
+      "oneLine": "1990年代に生まれた剣状の浙江省緑茶 — 栗の香り、新鮮な甘さ、ガラスでの「水中森林」の効果があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4564,7 +4564,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zunyi-maofeng": {
       "name": "遵義毛峰",
-      "oneLine": "1974年に貴州省湄潭で開発された毛峰緑茶で、銀毫、まっすぐな芽、清らかで新鮮な甘さがあります。",
+      "oneLine": "1974年に貴州省湄潭で開発された毛峰緑茶 — 銀毫、まっすぐな芽、清らかで新鮮な甘さがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4580,7 +4580,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-ziyang-maojian": {
       "name": "紫陽毛尖",
-      "oneLine": "陝西省紫陽の毛尖緑茶で、セレンに富む土壌、深い栗の香り、濃厚でありながら渋みのない味わいが特徴です。",
+      "oneLine": "陝西省紫陽の毛尖緑茶 — セレンに富む土壌、深い栗の香り、濃厚でありながら渋みのない味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4596,7 +4596,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-emei-maofeng": {
       "name": "峨眉毛峰",
-      "oneLine": "四川省雅安市鳳鳴の毛峰緑茶で、銀色の芽、若い栗の香り、新鮮で爽快な味わいがあります。",
+      "oneLine": "四川省雅安市鳳鳴の毛峰緑茶 — 銀色の芽、若い栗の香り、新鮮で爽快な味わいがあります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4612,7 +4612,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-emei-xueya": {
       "name": "峨眉雪芽",
-      "oneLine": "峨眉山の高山の芽で作る雪芽緑茶で、銀色の白毫と澄んだ甘さが特徴です。",
+      "oneLine": "峨眉山の高山の芽で作る雪芽緑茶 — 銀色の白毫と澄んだ甘さが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4628,7 +4628,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-anhua-songzhen": {
       "name": "安化松針",
-      "oneLine": "黒茶の産地である安化で1959年に生まれた針状緑茶で、まっすぐな葉と豊かで甘い味わいが特徴です。",
+      "oneLine": "黒茶の産地である安化で1959年に生まれた針状緑茶 — まっすぐな葉と豊かで甘い味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3–4煎",
@@ -4644,7 +4644,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-beiyuan-gong": {
       "name": "北苑烏龍",
-      "oneLine": "福建省建甌の地理的表示烏龍茶で、宋代の北苑貢茶の地名を受け継ぎ、穏やかな焙煎香と丸みのある甘さがあります。",
+      "oneLine": "福建省建甌の地理的表示烏龍茶 — 宋代の北苑貢茶の地名を受け継ぎ、穏やかな焙煎香と丸みのある甘さがあります。",
       "oxidation": "55%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4660,7 +4660,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-changtai-tianzhuyan": {
       "name": "長泰天柱岩茶",
-      "oneLine": "福建省長泰の地理的表示烏龍茶で、天柱岩の地名にちなみ、清らかな花香から香ばしい深みまで様々な形で作られます。",
+      "oneLine": "福建省長泰の地理的表示烏龍茶 — 天柱岩の地名にちなみ、清らかな花香から香ばしい深みまで様々な形で作られます。",
       "oxidation": "50%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4676,7 +4676,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-cuilan": {
       "name": "翠巒烏龍",
-      "oneLine": "台湾の広域梨山地域にある翠巒の青心高山烏龍で、清らかな蘭の香りと丸みのある甘さがあります。",
+      "oneLine": "台湾の広域梨山地域にある翠巒の青心高山烏龍 — 清らかな蘭の香りと丸みのある甘さがあります。",
       "oxidation": "20%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4692,7 +4692,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dabu": {
       "name": "大埔烏龍",
-      "oneLine": "広東省梅州市大埔県の地理的表示烏龍茶で、しっかりしたボディ、熟した果実の香り、長く残る甘さがあります。",
+      "oneLine": "広東省梅州市大埔県の地理的表示烏龍茶 — しっかりしたボディ、熟した果実の香り、長く残る甘さがあります。",
       "oxidation": "45%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "5–7煎",
@@ -4708,7 +4708,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-bairuixiang": {
       "name": "白瑞香単欉",
-      "oneLine": "珍しい鳳凰単欉の香型で、沈丁花にたとえられる甘い白い花の香りと澄んだ甘さが特徴です。",
+      "oneLine": "珍しい鳳凰単欉の香型 — 沈丁花にたとえられる甘い白い花の香りと澄んだ甘さが特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4724,7 +4724,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-huizhou-yan": {
       "name": "恵州岩茶",
-      "oneLine": "広東省恵東で武夷品種から作る岩茶風烏龍茶で、焙煎香としっかりした骨格があります。",
+      "oneLine": "広東省恵東で武夷品種から作る岩茶風烏龍茶 — 焙煎香としっかりした骨格があります。",
       "oxidation": "50%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4740,7 +4740,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-jinguanyin": {
       "name": "金観音",
-      "oneLine": "鉄観音と黄旦を交配した福建の品種茶で、明るい花香と黄金色の水色が特徴です。",
+      "oneLine": "鉄観音と黄旦を交配した福建の品種茶 — 明るい花香と黄金色の水色が特徴です。",
       "oxidation": "30%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4756,7 +4756,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-longzhou": {
       "name": "竜州烏龍",
-      "oneLine": "広西チワン族自治区竜州で金萱から作る現代の地域烏龍茶で、柔らかな花香と丸みのある甘さがあります。",
+      "oneLine": "広西チワン族自治区竜州で金萱から作る現代の地域烏龍茶 — 柔らかな花香と丸みのある甘さがあります。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "5–7煎",
@@ -4772,7 +4772,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-nanjing-tulou": {
       "name": "南靖土楼茶",
-      "oneLine": "福建省南靖の土楼景観から生まれた公共ブランド烏龍茶で、香り高い丹桂品種が中心です。",
+      "oneLine": "福建省南靖の土楼景観から生まれた公共ブランド烏龍茶 — 香り高い丹桂品種が中心です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "5–7煎",
@@ -4788,7 +4788,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-shiru": {
       "name": "石乳（武夷岩烏龍）",
-      "oneLine": "石乳は武夷の名叢で、焙煎の骨格の上に柔らかく丸みのある質感と長く続く回甘があります。",
+      "oneLine": "石乳は武夷の名叢 — 焙煎の骨格の上に柔らかく丸みのある質感と長く続く回甘があります。",
       "oxidation": "55%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4804,7 +4804,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-shaxian-hongbian": {
       "name": "沙県紅辺茶",
-      "oneLine": "福建省沙県の歴史ある烏龍茶で、赤い葉縁と花・果実・蜂蜜の香りで知られます。",
+      "oneLine": "福建省沙県の歴史ある烏龍茶 — 赤い葉縁と花・果実・蜂蜜の香りで知られます。",
       "oxidation": "35%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "5–7煎",
@@ -4820,7 +4820,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-tengchong": {
       "name": "騰衝烏龍",
-      "oneLine": "雲南省騰衝の火山高原の烏龍茶で、青心の花香を豊かな甘さとボディの上に重ねます。",
+      "oneLine": "雲南省騰衝の火山高原の烏龍茶 — 青心の花香を豊かな甘さとボディの上に重ねます。",
       "oxidation": "45%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "5–7煎",
@@ -4836,7 +4836,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-xiyan": {
       "name": "西岩烏龍",
-      "oneLine": "広東省大埔県楓朗鎮の西岩山の地域烏龍茶で、花と蜂蜜の香り、まろやかな甘さ、回甘が特徴です。",
+      "oneLine": "広東省大埔県楓朗鎮の西岩山の地域烏龍茶 — 花と蜂蜜の香り、まろやかな甘さ、回甘が特徴です。",
       "oxidation": "45%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4852,7 +4852,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-yanping-gong": {
       "name": "延平烏龍",
-      "oneLine": "福建省南平市延平の烏龍茶で、貢茶の名を担い、豊かな甘さと煎を重ねる持続力があります。",
+      "oneLine": "福建省南平市延平の烏龍茶 — 貢茶の名を担い、豊かな甘さと煎を重ねる持続力があります。",
       "oxidation": "50%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4868,7 +4868,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-yulanxiang": {
       "name": "玉蘭香単欉",
-      "oneLine": "清らかなモクレンのような花香、蜂蜜の甘さ、長い余韻を持つ鳳凰単欉の香型です。",
+      "oneLine": "清らかなモクレンのような花香 — 蜂蜜の甘さ、長い余韻を持つ鳳凰単欉の香型です。",
       "oxidation": "35%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4884,7 +4884,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-yongfu-gaoshan": {
       "name": "永福烏龍",
-      "oneLine": "福建省漳平市永福の高地茶園で台湾高山式に作る、清らかで花香のある烏龍茶です。",
+      "oneLine": "福建省漳平市永福の高地茶園で台湾高山式に作る — 清らかで花香のある烏龍茶です。",
       "oxidation": "25%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4900,7 +4900,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhaoan-baxian": {
       "name": "詔安八仙",
-      "oneLine": "詔安で育成された八仙品種による閩南烏龍茶で、高く清らかな品種香と速い回甘が特徴です。",
+      "oneLine": "詔安で育成された八仙品種による閩南烏龍茶 — 高く清らかな品種香と速い回甘が特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で110 mlに5 g",
       "rounds": "6–8煎",
@@ -4916,7 +4916,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhengzhai": {
       "name": "鄭宅茶",
-      "oneLine": "福建省仙遊で鄭氏の名のもとに受け継がれてきた地方の烏龍茶で、澄んだ水色と穏やかに広がる香りが特徴です。",
+      "oneLine": "福建省仙遊で鄭氏の名のもとに受け継がれてきた地方の烏龍茶 — 澄んだ水色と穏やかに広がる香りが特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -4932,7 +4932,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhangzhou-liuxiang": {
       "name": "漳州留香",
-      "oneLine": "漳州茶廠でブレンドと精製を経て完成する閩南の伝統的な烏龍茶で、焙煎香の下に花の香りが長く流れます。",
+      "oneLine": "漳州茶廠でブレンドと精製を経て完成する閩南の伝統的な烏龍茶 — 焙煎香の下に花の香りが長く流れます。",
       "oxidation": "35%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -4948,7 +4948,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhangzhou-sezhong": {
       "name": "漳州色種",
-      "oneLine": "バランスと安定感のために複数品種をブレンドした福建省南部の烏龍茶で、まろやかな甘みの上に花と焙煎の香りが重なります。",
+      "oneLine": "バランスと安定感のために複数品種をブレンドした福建省南部の烏龍茶 — まろやかな甘みの上に花と焙煎の香りが重なります。",
       "oxidation": "45%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -4964,7 +4964,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhangzhou-yizhichun": {
       "name": "漳州一枝春",
-      "oneLine": "漳州茶廠でブレンドして完成させる閩南の烏龍茶で、澄んだ花の香りと春茶らしい爽やかさが特徴です。",
+      "oneLine": "漳州茶廠でブレンドして完成させる閩南の烏龍茶 — 澄んだ花の香りと春茶らしい爽やかさが特徴です。",
       "oxidation": "30%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -4980,7 +4980,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-aijiao": {
       "name": "矮脚烏龍茶",
-      "oneLine": "福建省北部に伝わる背の低い古い品種の烏龍茶で、花と果実の香りと濃厚な甘みが特徴です。",
+      "oneLine": "福建省北部に伝わる背の低い古い品種の烏龍茶 — 花と果実の香りと濃厚な甘みが特徴です。",
       "oxidation": "40%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -4996,7 +4996,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-baimajunhong": {
       "name": "白馬駿紅",
-      "oneLine": "海南省白馬嶺の熱帯の丘陵で作られる紅茶で、花と果実の香り、澄んだ甘み、明るい紅色の水色が特徴です。",
+      "oneLine": "海南省白馬嶺の熱帯の丘陵で作られる紅茶 — 花と果実の香り、澄んだ甘み、明るい紅色の水色が特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5012,7 +5012,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-chigan-xiaozhong": {
       "name": "赤甘小種",
-      "oneLine": "武夷山桐木で作られる燻製していない小種紅茶で、蜂蜜や竜眼のような甘みと橙紅色の水色が特徴です。",
+      "oneLine": "武夷山桐木で作られる燻製していない小種紅茶 — 蜂蜜や竜眼のような甘みと橙紅色の水色が特徴です。",
       "oxidation": "100%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "5–7煎",
@@ -5028,7 +5028,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-guzhu-hong": {
       "name": "顧渚紅",
-      "oneLine": "顧渚紫笋の故郷である顧渚山の紅茶で、蜂蜜のような甘み、澄んだ花の香り、軽やかな口当たりが特徴です。",
+      "oneLine": "顧渚紫笋の故郷である顧渚山の紅茶 — 蜂蜜のような甘み、澄んだ花の香り、軽やかな口当たりが特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5044,7 +5044,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-hehong": {
       "name": "河紅茶",
-      "oneLine": "江西省鉛山県河口の歴史ある工夫紅茶で、澄んだ花と果実の香りと、甘くまろやかな味わいが特徴です。",
+      "oneLine": "江西省鉛山県河口の歴史ある工夫紅茶 — 澄んだ花と果実の香りと、甘くまろやかな味わいが特徴です。",
       "oxidation": "100%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "5–7煎",
@@ -5060,7 +5060,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-lichuan-hong": {
       "name": "利川紅",
-      "oneLine": "湖北省利川の高地の茶園で作られる工夫紅茶で、花と蜂蜜の香りがあり、水色は冷めると濁ります。",
+      "oneLine": "湖北省利川の高地の茶園で作られる工夫紅茶 — 花と蜂蜜の香りがあり、水色は冷めると濁ります。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5076,7 +5076,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-muzi-apo": {
       "name": "木子阿婆茶",
-      "oneLine": "広西チワン族自治区貴港市木子一帯の民間紅茶で、豊かな花と果実の香りと滑らかな甘みが特徴です。",
+      "oneLine": "広西チワン族自治区貴港市木子一帯の民間紅茶 — 豊かな花と果実の香りと滑らかな甘みが特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5092,7 +5092,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-ninghong-gongfu": {
       "name": "寧紅工夫",
-      "oneLine": "江西省修水県の歴史ある工夫紅茶で、細い葉、澄んだ甘い香り、明るい紅色の水色が特徴です。",
+      "oneLine": "江西省修水県の歴史ある工夫紅茶 — 細い葉、澄んだ甘い香り、明るい紅色の水色が特徴です。",
       "oxidation": "100%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "5–7煎",
@@ -5108,7 +5108,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-shaxian-gongfu": {
       "name": "沙県工夫茶",
-      "oneLine": "福建省沙県の小葉工夫紅茶で、澄んだ花と果実の香り、蜂蜜のような甘み、金色の縁のある紅色の水色が特徴です。",
+      "oneLine": "福建省沙県の小葉工夫紅茶 — 澄んだ花と果実の香り、蜂蜜のような甘み、金色の縁のある紅色の水色が特徴です。",
       "oxidation": "100%",
       "ratioNote": "蓋碗で茶葉5 gに湯110 ml",
       "rounds": "5–7煎",
@@ -5124,7 +5124,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-taiping-kuihong": {
       "name": "太平魁紅",
-      "oneLine": "黄山の太平猴魁の丘陵で採れる柿大葉種の紅茶で、花と蜂蜜の香りと豊かな甘みが特徴です。",
+      "oneLine": "黄山の太平猴魁の丘陵で採れる柿大葉種の紅茶 — 花と蜂蜜の香りと豊かな甘みが特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5140,7 +5140,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-qiyun": {
       "name": "祁韻（TTES No.23）",
-      "oneLine": "台湾で祁門の種子から育てられた小葉の紅茶品種で、花と果実の香りと明るい橙紅色の水色が特徴です。",
+      "oneLine": "台湾で祁門の種子から育てられた小葉の紅茶品種 — 花と果実の香りと明るい橙紅色の水色が特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5156,7 +5156,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-xinyang-hong": {
       "name": "信陽紅",
-      "oneLine": "毛尖緑茶の故郷である信陽の紅茶で、澄んだ花の香りと滑らかな甘みが特徴です。",
+      "oneLine": "毛尖緑茶の故郷である信陽の紅茶 — 澄んだ花の香りと滑らかな甘みが特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5172,7 +5172,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-yinghong-1": {
       "name": "英紅1号",
-      "oneLine": "広東省英徳のアッサム系統の紅茶品種で、しっかりと豊かな口当たりに花の香りが立ちます。",
+      "oneLine": "広東省英徳のアッサム系統の紅茶品種 — しっかりと豊かな口当たりに花の香りが立ちます。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5188,7 +5188,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-yinghong-9": {
       "name": "英紅9号",
-      "oneLine": "英徳紅茶を代表する大葉品種で、金色の芽と蜂蜜のような甘みが特徴です。",
+      "oneLine": "英徳紅茶を代表する大葉品種 — 金色の芽と蜂蜜のような甘みが特徴です。",
       "oxidation": "100%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "2–3煎",
@@ -5204,7 +5204,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-baijian": {
       "name": "白尖白茶",
-      "oneLine": "雲南省景谷大白の大きな単芽から作られる白茶で、白い産毛に覆われた尖った芽先と澄んだ甘みが特徴です。",
+      "oneLine": "雲南省景谷大白の大きな単芽から作られる白茶 — 白い産毛に覆われた尖った芽先と澄んだ甘みが特徴です。",
       "oxidation": "5%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5220,7 +5220,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-dayeqing": {
       "name": "大葉青黄茶",
-      "oneLine": "広東省の大葉黄茶で、悶黄により金色の水色となり、炊いた穀物の香ばしさと柔らかな甘みがあります。",
+      "oneLine": "広東省の大葉黄茶 — 悶黄により金色の水色となり、炊いた穀物の香ばしさと柔らかな甘みがあります。",
       "oxidation": "15%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5236,7 +5236,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-haimagong": {
       "name": "海馬宮黄茶",
-      "oneLine": "貴州省大方県海馬宮の黄茶で、若葉を密封して悶黄し、澄んだ花の香りとまろやかな甘みがあります。",
+      "oneLine": "貴州省大方県海馬宮の黄茶 — 若葉を密封して悶黄し、澄んだ花の香りとまろやかな甘みがあります。",
       "oxidation": "10%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5252,7 +5252,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-pingjiang-yan": {
       "name": "平江燻製黄茶",
-      "oneLine": "湖南省平江県の燻製黄茶で、松の煙が密封悶黄によるまろやかな甘みの上に重なります。",
+      "oneLine": "湖南省平江県の燻製黄茶 — 松の煙が密封悶黄によるまろやかな甘みの上に重なります。",
       "oxidation": "15%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5268,7 +5268,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-yueyang-huangya": {
       "name": "岳陽黄芽",
-      "oneLine": "洞庭湖畔の岳陽で作られる黄芽茶で、若い芽を悶黄し、明るい金色の水色と澄んだ甘みがあります。",
+      "oneLine": "洞庭湖畔の岳陽で作られる黄芽茶 — 若い芽を悶黄し、明るい金色の水色と澄んだ甘みがあります。",
       "oxidation": "10%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5284,7 +5284,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-emei-huangya": {
       "name": "峨眉黄芽",
-      "oneLine": "四川省峨眉山の黄芽茶で、雲に覆われた高地の茶園の芽を悶黄し、澄んで柔らかな甘みがあります。",
+      "oneLine": "四川省峨眉山の黄芽茶 — 雲に覆われた高地の茶園の芽を悶黄し、澄んで柔らかな甘みがあります。",
       "oxidation": "10%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5300,7 +5300,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-zhonghuang-1": {
       "name": "中黄1号黄葉品種茶",
-      "oneLine": "葉が黄色く育つ品種・中黄1号から作られる黄茶で、甘みが多く渋みは少ないものです。",
+      "oneLine": "葉が黄色く育つ品種・中黄1号から作られる黄茶 — 甘みが多く渋みは少ないものです。",
       "oxidation": "10%",
       "ratioNote": "茶葉3 gに湯200 ml",
       "rounds": "3–4煎",
@@ -5316,7 +5316,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-hubei-qingzhuan": {
       "name": "湖北青磚茶",
-      "oneLine": "老青茶を圧縮した湖北省の青磚茶で、香ばしい香り、重厚な口当たり、静かな甘みがあります。",
+      "oneLine": "老青茶を圧縮した湖北省の青磚茶 — 香ばしい香り、重厚な口当たり、静かな甘みがあります。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯200 ml",
       "rounds": "5–7煎",
@@ -5332,7 +5332,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-huazhuan": {
       "name": "安化花磚茶",
-      "oneLine": "湖南省安化県の模様入り磚茶で、模様のある表面、ナツメのような甘み、濃厚な口当たりを持つ黒茶です。",
+      "oneLine": "湖南省安化県の模様入り磚茶 — 模様のある表面、ナツメのような甘み、濃厚な口当たりを持つ黒茶です。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯200 ml",
       "rounds": "5–7煎",
@@ -5348,7 +5348,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-jietan-hei": {
       "name": "界壇黒茶",
-      "oneLine": "湖南省沅陵県界壇周辺の葉を堆積発酵させた黒茶で、熟成香、木やナツメのような甘み、濃厚な口当たりが中心です。",
+      "oneLine": "湖南省沅陵県界壇周辺の葉を堆積発酵させた黒茶 — 熟成香、木やナツメのような甘み、濃厚な口当たりが中心です。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯200 ml",
       "rounds": "5–7煎",
@@ -5364,7 +5364,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-pukeng": {
       "name": "蒲坑黒茶",
-      "oneLine": "広東省清遠市石潭鎮蒲坑村周辺の黒茶で、再び蒸すことと堆積発酵により、澄んだ甘みと熟成香があります。",
+      "oneLine": "広東省清遠市石潭鎮蒲坑村周辺の黒茶 — 再び蒸すことと堆積発酵により、澄んだ甘みと熟成香があります。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯200 ml",
       "rounds": "5–7煎",
@@ -5380,7 +5380,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-sheqian": {
       "name": "社前早春黒茶",
-      "oneLine": "春の社の日より前に摘んだ早春の葉を黒茶の方法で作り、発酵の柔らかさの下に若葉の澄みを保ちます。",
+      "oneLine": "春の社の日より前に摘んだ早春の葉を黒茶の方法で作り — 発酵の柔らかさの下に若葉の澄みを保ちます。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯200 ml",
       "rounds": "5–7煎",
@@ -5396,7 +5396,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-bianzi": {
       "name": "編み込みプーアル茶",
-      "oneLine": "プーアル茶の葉を三つ編みに編んだもので、味は形ではなく、土台の葉が生茶か熟茶かで決まります。",
+      "oneLine": "プーアル茶の葉を三つ編みに編んだもの — 味は形ではなく、土台の葉が生茶か熟茶かで決まります。",
       "oxidation": "後発酵",
       "ratioNote": "茶葉5 gに湯110 ml",
       "rounds": "6–8煎",
@@ -5412,7 +5412,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-bazi": {
       "name": "束ねプーアル茶（把子茶）",
-      "oneLine": "プーアル茶の葉を束ねたもので、味わいは形ではなく、原料が生茶か熟茶かで決まります。",
+      "oneLine": "プーアル茶の葉を束ねたもの — 味わいは形ではなく、原料が生茶か熟茶かで決まります。",
       "oxidation": "後発酵",
       "ratioNote": "110 mlに対して5 g",
       "rounds": "6–8煎",
@@ -5428,7 +5428,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-dahonggan": {
       "name": "大紅柑柑橘プーアル茶",
-      "oneLine": "熟した赤いみかんの皮に詰めた柑橘プーアル茶で、熟プーアルの丸い甘みに甘い皮の香りが重なります。",
+      "oneLine": "熟した赤いみかんの皮に詰めた柑橘プーアル茶 — 熟プーアルの丸い甘みに甘い皮の香りが重なります。",
       "oxidation": "後発酵",
       "ratioNote": "200 mlに対して8 g",
       "rounds": "5–7煎",
@@ -5444,7 +5444,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-jingua-gong": {
       "name": "金瓜貢メロン型プーアル茶",
-      "oneLine": "雲南プーアルをメロンの形に圧縮したもので、生茶と熟茶の両方が作られ、水色と渋みは大きく異なります。",
+      "oneLine": "雲南プーアルをメロンの形に圧縮したもの — 生茶と熟茶の両方が作られ、水色と渋みは大きく異なります。",
       "oxidation": "後発酵",
       "ratioNote": "100 mlに対して7 g",
       "rounds": "6–8煎",
@@ -5460,7 +5460,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-suiyinzi": {
       "name": "碎銀子熟プーアル茶の塊",
-      "oneLine": "熟プーアルの渥堆発酵の過程でできる小さく整えられた塊で、濃い水色となつめのような甘みがゆっくり開きます。",
+      "oneLine": "熟プーアルの渥堆発酵の過程でできる小さく整えられた塊 — 濃い水色となつめのような甘みがゆっくり開きます。",
       "oxidation": "後発酵",
       "ratioNote": "100 mlに対して7 g",
       "rounds": "6–8煎",
@@ -5476,7 +5476,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-bailanhua": {
       "name": "白玉蘭花茶",
-      "oneLine": "濃厚な白いチャンパカの香りを緑茶に移した花茶で、澄んだ水色の上にクリーミーで甘い花の香りが広がります。",
+      "oneLine": "濃厚な白いチャンパカの香りを緑茶に移した花茶 — 澄んだ水色の上にクリーミーで甘い花の香りが広がります。",
       "oxidation": "0%（緑茶ベース）",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "3煎",
@@ -5492,7 +5492,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lily": {
       "name": "百合花茶",
-      "oneLine": "乾燥した百合の花びらの浸出液で、穏やかな花の香りと柔らかな甘みが特徴です。",
+      "oneLine": "乾燥した百合の花びらの浸出液 — 穏やかな花の香りと柔らかな甘みが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5508,7 +5508,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-daidaihua": {
       "name": "代代花茶",
-      "oneLine": "乾燥したビターオレンジの花のカフェインフリーのハーブ浸出液で、明るく澄んでいて、穏やかな苦みが甘みに変わります。",
+      "oneLine": "乾燥したビターオレンジの花のカフェインフリーのハーブ浸出液 — 明るく澄んでいて、穏やかな苦みが甘みに変わります。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "3煎",
@@ -5524,7 +5524,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-azalea": {
       "name": "杜鵑花茶",
-      "oneLine": "乾燥した食用ツツジの春の花茶で、淡いピンク色の水色と穏やかな花の香りが特徴です。",
+      "oneLine": "乾燥した食用ツツジの春の花茶 — 淡いピンク色の水色と穏やかな花の香りが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5540,7 +5540,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-senna": {
       "name": "センナ葉茶",
-      "oneLine": "乾燥したセンナの小葉の薬用素材です。日常の飲み物として飲まず、まず注意事項を確認してください。",
+      "oneLine": "乾燥したセンナの小葉の薬用素材です — 日常の飲み物として飲まず、まず注意事項を確認してください。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "250 mlに対して2 g",
       "rounds": "1煎（必要なときのみ）",
@@ -5556,7 +5556,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-hongqiaomei": {
       "name": "紅橋梅花茶",
-      "oneLine": "色と形を楽しむ乾燥した小さなピンク色の花の頭で、学名の確認は一致していません。",
+      "oneLine": "色と形を楽しむ乾燥した小さなピンク色の花の頭 — 学名の確認は一致していません。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5572,7 +5572,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-jiaogulan": {
       "name": "絞股藍茶",
-      "oneLine": "乾燥した絞股藍の葉と茎の代替茶で、かすかな苦みの後ろに甘みが回ることが特徴です。",
+      "oneLine": "乾燥した絞股藍の葉と茎の代替茶 — かすかな苦みの後ろに甘みが回ることが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "2–3煎",
@@ -5588,7 +5588,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-honeysuckle": {
       "name": "金銀花茶",
-      "oneLine": "乾燥したスイカズラのつぼみで、蜂蜜のような花の香りと軽い苦みが特徴です。",
+      "oneLine": "乾燥したスイカズラのつぼみ — 蜂蜜のような花の香りと軽い苦みが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5604,7 +5604,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-calendula": {
       "name": "カレンデュラ花茶",
-      "oneLine": "乾燥したカレンデュラの花びらの花茶で、金色の水色と軽い苦みが特徴です。",
+      "oneLine": "乾燥したカレンデュラの花びらの花茶 — 金色の水色と軽い苦みが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5620,7 +5620,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-carnation": {
       "name": "カーネーション花茶",
-      "oneLine": "乾燥した食用カーネーションの花びらの花茶で、淡いピンク色の水色と穏やかな香りが特徴です。",
+      "oneLine": "乾燥した食用カーネーションの花びらの花茶 — 淡いピンク色の水色と穏やかな香りが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5636,7 +5636,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-kuding": {
       "name": "苦丁茶",
-      "oneLine": "強い苦みと後ろの甘みを持つ葉の代替茶で、少量を短く浸します。",
+      "oneLine": "強い苦みと後ろの甘みを持つ葉の代替茶 — 少量を短く浸します。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "250 mlに対して2 g",
       "rounds": "3煎",
@@ -5652,7 +5652,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lotus-seed-heart": {
       "name": "蓮子心茶",
-      "oneLine": "乾燥した緑色の蓮の胚芽の代替茶で、澄んだ苦みと後ろの甘みが特徴です。",
+      "oneLine": "乾燥した緑色の蓮の胚芽の代替茶 — 澄んだ苦みと後ろの甘みが特徴です。",
       "oxidation": "対象外（ハーブ）",
       "ratioNote": "200 mlに対して1 g",
       "rounds": "2–3煎",
@@ -5668,7 +5668,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-luobuma": {
       "name": "羅布麻茶",
-      "oneLine": "新疆地域の羅布麻の葉の代替茶で、青い香りと素朴なかすかな甘みが特徴です。",
+      "oneLine": "新疆地域の羅布麻の葉の代替茶 — 青い香りと素朴なかすかな甘みが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して3 g",
       "rounds": "2–3煎",
@@ -5684,7 +5684,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-peony-flower": {
       "name": "牡丹花茶",
-      "oneLine": "丸ごと乾燥させた牡丹の花茶で、蜂蜜のような香りと澄んだ甘みが特徴です。",
+      "oneLine": "丸ごと乾燥させた牡丹の花茶 — 蜂蜜のような香りと澄んだ甘みが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5700,7 +5700,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lemon-slice": {
       "name": "乾燥レモン茶",
-      "oneLine": "薄く乾燥させたレモンスライスの浸出液で、酸味と皮の香りが特徴です。",
+      "oneLine": "薄く乾燥させたレモンスライスの浸出液 — 酸味と皮の香りが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して5 g（約2枚）",
       "rounds": "2–3煎",
@@ -5716,7 +5716,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-apple-blossom": {
       "name": "リンゴ花茶",
-      "oneLine": "乾燥した春のリンゴのつぼみの花茶で、穏やかな香りとリンゴのような甘みが特徴です。",
+      "oneLine": "乾燥した春のリンゴのつぼみの花茶 — 穏やかな香りとリンゴのような甘みが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5732,7 +5732,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-hawthorn": {
       "name": "山査子茶",
-      "oneLine": "乾燥したサンザシの実を煮た代替茶で、甘酸っぱい赤い味が特徴です。",
+      "oneLine": "乾燥したサンザシの実を煮た代替茶 — 甘酸っぱい赤い味が特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "500 mlに対して10 g",
       "rounds": "2煎",
@@ -5748,7 +5748,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-sanbaozha": {
       "name": "三宝札",
-      "oneLine": "塩漬けオリーブを新会陳皮で包んで熟成させたもので、塩辛く酸っぱい柑橘の香りが特徴です。",
+      "oneLine": "塩漬けオリーブを新会陳皮で包んで熟成させたもの — 塩辛く酸っぱい柑橘の香りが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "800 mlに対して1個（約8 g）",
       "rounds": "2煎",
@@ -5764,7 +5764,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-sanqi-flower": {
       "name": "三七花茶",
-      "oneLine": "乾燥した雲南三七のつぼみの代替茶で、高麗人参のような香りと苦みの後ろの甘みが特徴です。",
+      "oneLine": "乾燥した雲南三七のつぼみの代替茶 — 高麗人参のような香りと苦みの後ろの甘みが特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5780,7 +5780,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-peach-blossom": {
       "name": "桃花茶",
-      "oneLine": "乾燥した淡いピンク色の桃の花の花茶で、穏やかな春の香りと素朴な味が特徴です。",
+      "oneLine": "乾燥した淡いピンク色の桃の花の花茶 — 穏やかな春の香りと素朴な味が特徴です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して2 g",
       "rounds": "2–3煎",
@@ -5796,7 +5796,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-xinhui-chenpi": {
       "name": "新会陳皮",
-      "oneLine": "長く乾燥・熟成させたみかんの皮で、新会茶枝柑の皮の濃縮された柑橘の香りが特徴です。",
+      "oneLine": "長く乾燥・熟成させたみかんの皮 — 新会茶枝柑の皮の濃縮された柑橘の香りが特徴です。",
       "oxidation": "対象外（原材料／ハーブ浸出液）",
       "ratioNote": "500 mlに対して3 g（1枚）",
       "rounds": "2煎",
@@ -5812,7 +5812,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-china-rose": {
       "name": "月季花茶",
-      "oneLine": "四季咲きのバラである月季（Rosa chinensis）の乾燥したつぼみで、澄んだバラの香り、穏やかな甘み、軽い苦みがあります。",
+      "oneLine": "四季咲きのバラである月季（Rosa chinensis）の乾燥したつぼみ — 澄んだバラの香り、穏やかな甘み、軽い苦みがあります。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して3 g",
       "rounds": "2–3煎",
@@ -5828,7 +5828,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-bamboo-leaf": {
       "name": "竹葉茶",
-      "oneLine": "乾燥した若い竹の葉で、緑の草のような香りと澄んだ穏やかな甘みを持つカフェインフリーの浸出液です。薬用の淡竹葉（Lophatherum）とは異なる植物です。",
+      "oneLine": "乾燥した若い竹の葉 — 緑の草のような香りと澄んだ穏やかな甘みを持つカフェインフリーの浸出液です。薬用の淡竹葉（Lophatherum）とは異なる植物です。",
       "oxidation": "対象外（ハーブ浸出液）",
       "ratioNote": "300 mlに対して3 g",
       "rounds": "2–3煎",
@@ -5844,7 +5844,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-zhulanhua": {
       "name": "珠蘭花茶",
-      "oneLine": "珠蘭の花で香りづけした歙県緑茶で、澄んだ緑茶の味の上に上品な小さな黄色い花が広がります。",
+      "oneLine": "珠蘭の花で香りづけした歙県緑茶 — 澄んだ緑茶の味の上に上品な小さな黄色い花が広がります。",
       "oxidation": "0%（緑茶ベース）",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "3–4煎",
@@ -5860,7 +5860,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-malawi": {
       "name": "マラウイ紅茶",
-      "oneLine": "アフリカで最も古く継続して操業している商業茶産業の紅茶で、水色が濃く、力強さが爽やかです。",
+      "oneLine": "アフリカで最も古く継続して操業している商業茶産業の紅茶 — 水色が濃く、力強さが爽やかです。",
       "oxidation": "100%",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "1–2煎",
@@ -5876,7 +5876,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-java": {
       "name": "ジャワ紅茶",
-      "oneLine": "西ジャワのプリアンガン高地のオーソドックス紅茶で、澄んだ爽やかさの上にモルトとドライフルーツがあります。",
+      "oneLine": "西ジャワのプリアンガン高地のオーソドックス紅茶 — 澄んだ爽やかさの上にモルトとドライフルーツがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに対して3 g",
       "rounds": "2–3煎",
@@ -5892,7 +5892,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-zhuyeqing": {
       "name": "竹葉青",
-      "oneLine": "峨眉山の緑茶で、竹の葉のように平らで真っ直ぐに炒られ、栗のような香ばしさと澄んだ回甘があります。",
+      "oneLine": "峨眉山の緑茶 — 竹の葉のように平らで真っ直ぐに炒られ、栗のような香ばしさと澄んだ回甘があります。",
       "oxidation": "0%",
       "ratioNote": "150 mlに対して3 g",
       "rounds": "3煎",
@@ -5907,7 +5907,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-enshi-yulu": {
       "name": "恩施玉露",
-      "oneLine": "湖北省恩施の蒸し製緑茶で、針のような茶葉から海苔を思わせる香りと旨みの深さが感じられます。",
+      "oneLine": "湖北省恩施の蒸し製緑茶 — 針のような茶葉から海苔を思わせる香りと旨みの深さが感じられます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5922,7 +5922,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-anji-baipian": {
       "name": "安吉白片",
-      "oneLine": "1981年に生まれた、半分を炒り、半分を烘焙で仕上げる安吉の緑茶で、白い白毫とやや平たい葉が特徴です。",
+      "oneLine": "1981年に生まれた、半分を炒り、半分を烘焙で仕上げる安吉の緑茶 — 白い白毫とやや平たい葉が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5937,7 +5937,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gougunao": {
       "name": "狗牯脳",
-      "oneLine": "江西省遂川の狗牯脳山の緑茶で、蘭のような花の香りとやわらかな甘みが特徴です。",
+      "oneLine": "江西省遂川の狗牯脳山の緑茶 — 蘭のような花の香りとやわらかな甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5952,7 +5952,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-wuyuan-mingmei": {
       "name": "婺源茗眉",
-      "oneLine": "1958年に婺源で生まれた眉形の炒り製緑茶で、繊細な緑の香りとやわらかな甘みがあります。",
+      "oneLine": "1958年に婺源で生まれた眉形の炒り製緑茶 — 繊細な緑の香りとやわらかな甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5967,7 +5967,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-mengding-ganlu": {
       "name": "蒙頂甘露",
-      "oneLine": "蒙頂山の炒り製緑茶で、炒りと揉捻を三度繰り返し、栗と豆の香ばしさと澄んだ回甘があります。",
+      "oneLine": "蒙頂山の炒り製緑茶 — 炒りと揉捻を三度繰り返し、栗と豆の香ばしさと澄んだ回甘があります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5982,7 +5982,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-hanzhong-xianhao": {
       "name": "漢中仙毫",
-      "oneLine": "陝西省漢中の緑茶で、長い冬の後の厚みのある春葉から若草、花、長く続く甘みが生まれます。",
+      "oneLine": "陝西省漢中の緑茶 — 長い冬の後の厚みのある春葉から若草、花、長く続く甘みが生まれます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -5997,7 +5997,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-huiming": {
       "name": "恵明茶",
-      "oneLine": "景寧の赤木山の炒り製緑茶で、蘭のような花の香りと澄んだ旨みの甘さが特徴です。",
+      "oneLine": "景寧の赤木山の炒り製緑茶 — 蘭のような花の香りと澄んだ旨みの甘さが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6012,7 +6012,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-boseong": {
       "name": "宝城緑茶",
-      "oneLine": "韓国初の地理的表示に登録された宝城の緑茶で、摘採時期の等級によって旨みとコクが変わります。",
+      "oneLine": "韓国初の地理的表示に登録された宝城の緑茶 — 摘採時期の等級によって旨みとコクが変わります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3–4煎",
@@ -6027,7 +6027,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-sanxia-biluochun": {
       "name": "碧螺春（三峡）",
-      "oneLine": "台湾・三峡の螺旋状に揉んだ炒り製緑茶で、青心柑仔から作られ、澄んだ緑の香りと緑豆のような甘みがあります。",
+      "oneLine": "台湾・三峡の螺旋状に揉んだ炒り製緑茶 — 青心柑仔から作られ、澄んだ緑の香りと緑豆のような甘みがあります。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6042,7 +6042,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kabusecha": {
       "name": "かぶせ茶",
-      "oneLine": "収穫前1〜2週間遮光する日本の緑茶で、煎茶と玉露の間に位置し、旨みと甘みが前に出ます。",
+      "oneLine": "収穫前1〜2週間遮光する日本の緑茶 — 煎茶と玉露の間に位置し、旨みと甘みが前に出ます。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6057,7 +6057,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-kamairicha": {
       "name": "釜炒り茶",
-      "oneLine": "蒸し茶が主流の日本に残る九州の炒り製緑茶で、香ばしい釜香と軽い甘みが特徴です。",
+      "oneLine": "蒸し茶が主流の日本に残る九州の炒り製緑茶 — 香ばしい釜香と軽い甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6072,7 +6072,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-dafo-longjing": {
       "name": "大仏龍井",
-      "oneLine": "浙江省新昌の平たい炒り製緑茶で、豆や栗のような香ばしさと軽い甘みが特徴です。",
+      "oneLine": "浙江省新昌の平たい炒り製緑茶 — 豆や栗のような香ばしさと軽い甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-laoshan": {
       "name": "嶗山緑茶",
-      "oneLine": "青島・嶗山の炒り製緑茶で、えんどう豆のような香ばしさ、濃い甘み、長い耐泡性が特徴です。",
+      "oneLine": "青島・嶗山の炒り製緑茶 — えんどう豆のような香ばしさ、濃い甘み、長い耐泡性が特徴です。",
       "oxidation": "0%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6102,7 +6102,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-xingongyi": {
       "name": "新工藝白茶",
-      "oneLine": "1968年に福鼎で生まれた白茶で、萎凋の後に軽い揉捻を加え、やさしい甘みに花とほのかな香ばしさが重なります。",
+      "oneLine": "1968年に福鼎で生まれた白茶 — 萎凋の後に軽い揉捻を加え、やさしい甘みに花とほのかな香ばしさが重なります。",
       "oxidation": "約20%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6117,7 +6117,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-yueguangbai": {
       "name": "月光白",
-      "oneLine": "雲南省の大葉種白茶で、葉の片面は淡く、もう片面は濃く乾き、ドライフルーツとはちみつの甘みがあります。",
+      "oneLine": "雲南省の大葉種白茶 — 葉の片面は淡く、もう片面は濃く乾き、ドライフルーツとはちみつの甘みがあります。",
       "oxidation": "約15%",
       "ratioNote": "4 g／150 ml",
       "rounds": "4煎",
@@ -6132,7 +6132,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-lingyun-baihao": {
       "name": "凌雲白毫",
-      "oneLine": "広西・凌雲の白毫の多い大葉種の芽から作る白茶で、白い花の香りと軽く澄んだ甘みがあります。",
+      "oneLine": "広西・凌雲の白毫の多い大葉種の芽から作る白茶 — 白い花の香りと軽く澄んだ甘みがあります。",
       "oxidation": "約10%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6147,7 +6147,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-beigang-maojian": {
       "name": "北港毛尖",
-      "oneLine": "岳陽・北港の条状の小黄茶で、澄んだ香り、金色の水色、ふくよかで丸い甘みがあります。",
+      "oneLine": "岳陽・北港の条状の小黄茶 — 澄んだ香り、金色の水色、ふくよかで丸い甘みがあります。",
       "oxidation": "約12%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6162,7 +6162,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-weishan-maojian": {
       "name": "溈山毛尖",
-      "oneLine": "寧郷・溈山の小黄茶で、黄変の後に煙で燻し、黄の中に緑が見え、穀物の甘みが下支えします。",
+      "oneLine": "寧郷・溈山の小黄茶 — 黄変の後に煙で燻し、黄の中に緑が見え、穀物の甘みが下支えします。",
       "oxidation": "約15%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6177,7 +6177,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-wenzhou-huangtang": {
       "name": "平陽黄湯",
-      "oneLine": "九度の黄変と九度の烘焙で作る平陽の小黄茶で、杏黄色の水色とスイートコーンのような穀物の香りがあります。",
+      "oneLine": "九度の黄変と九度の烘焙で作る平陽の小黄茶 — 杏黄色の水色とスイートコーンのような穀物の香りがあります。",
       "oxidation": "約12%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6192,7 +6192,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-wanxi-huangdacha": {
       "name": "皖西黄大茶",
-      "oneLine": "安徽省西部の大葉種黄茶で、成熟した葉と長い茎から作られ、炒った穀物の香ばしさと濃い甘みがあります。",
+      "oneLine": "安徽省西部の大葉種黄茶 — 成熟した葉と長い茎から作られ、炒った穀物の香ばしさと濃い甘みがあります。",
       "oxidation": "約20%",
       "ratioNote": "5 g／200 ml",
       "rounds": "3煎",
@@ -6207,7 +6207,7 @@ window.TEAFaiDataJa = (function () {
     },
     "yellow-yuanan-luyuan": {
       "name": "遠安鹿苑茶",
-      "oneLine": "鹿苑寺周辺の黄茶で、輪のように巻いた葉、杏黄色の水色、穀物と栗の甘みがあります。",
+      "oneLine": "鹿苑寺周辺の黄茶 — 輪のように巻いた葉、杏黄色の水色、穀物と栗の甘みがあります。",
       "oxidation": "約15%",
       "ratioNote": "3 g／150 ml",
       "rounds": "3煎",
@@ -6222,7 +6222,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-rougui": {
       "name": "武夷肉桂",
-      "oneLine": "シナモンのようなスパイス、炭火焙煎の甘み、岩韻の重みのある余韻を持つ武夷岩茶です。",
+      "oneLine": "シナモンのようなスパイス、炭火焙煎の甘み — 岩韻の重みのある余韻を持つ武夷岩茶です。",
       "oxidation": "約50%",
       "ratioNote": "7 g／蓋碗110 ml",
       "rounds": "8以上煎",
@@ -6237,7 +6237,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-laocong-shuixian": {
       "name": "老叢水仙",
-      "oneLine": "古い水仙の茶樹から作る武夷岩烏龍で、苔や木を思わせる叢味の上に蘭の香りがあり、何煎も保つ厚みのある水色が特徴です。",
+      "oneLine": "古い水仙の茶樹から作る武夷岩烏龍 — 苔や木を思わせる叢味の上に蘭の香りがあり、何煎も保つ厚みのある水色が特徴です。",
       "oxidation": "約50%",
       "ratioNote": "7 g／蓋碗110 ml",
       "rounds": "10以上煎",
@@ -6253,7 +6253,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-shuixian": {
       "name": "武夷水仙",
-      "oneLine": "武夷の大葉種品種から作る岩烏龍で、焙煎の甘みの上に蘭の香りがあり、厚みのある水色と長い余韻が特徴です。",
+      "oneLine": "武夷の大葉種品種から作る岩烏龍 — 焙煎の甘みの上に蘭の香りがあり、厚みのある水色と長い余韻が特徴です。",
       "oxidation": "約50%",
       "ratioNote": "7 g／蓋碗110 ml",
       "rounds": "9以上煎",
@@ -6268,7 +6268,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dayuling": {
       "name": "高山烏龍（大禹嶺）",
-      "oneLine": "標高2,200 mを超える冷涼な高地の球状に揉んだ青心烏龍で、澄んだ花の香りと清涼感のある甘みが特徴です。",
+      "oneLine": "標高2,200 mを超える冷涼な高地の球状に揉んだ青心烏龍 — 澄んだ花の香りと清涼感のある甘みが特徴です。",
       "oxidation": "約20%",
       "ratioNote": "6 g／150 ml",
       "rounds": "8煎",
@@ -6283,7 +6283,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-shanlinxi": {
       "name": "高山烏龍（杉林渓）",
-      "oneLine": "杉林と霧の高山地区の球状に揉んだ青心烏龍で、澄んだ花の香りとすっきりした甘みが特徴です。",
+      "oneLine": "杉林と霧の高山地区の球状に揉んだ青心烏龍 — 澄んだ花の香りとすっきりした甘みが特徴です。",
       "oxidation": "約20%",
       "ratioNote": "6 g／150 ml",
       "rounds": "7煎",
@@ -6298,7 +6298,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-fenghuang-gaoshan": {
       "name": "鳳凰高山烏龍",
-      "oneLine": "台湾・鹿谷の鳳凰山の高山烏龍で、凍頂の故郷の村から生まれる澄んだ花の香りとやわらかな甘みが特徴です。",
+      "oneLine": "台湾・鹿谷の鳳凰山の高山烏龍 — 凍頂の故郷の村から生まれる澄んだ花の香りとやわらかな甘みが特徴です。",
       "oxidation": "約20%",
       "ratioNote": "6 g／150 ml",
       "rounds": "6–7煎",
@@ -6314,7 +6314,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-lishan": {
       "name": "高山烏龍（梨山）",
-      "oneLine": "台中市和平区梨山の青心烏龍高山茶で、軽い酸化による花と果実の香りと澄んだ甘みがあります。",
+      "oneLine": "台中市和平区梨山の青心烏龍高山茶 — 軽い酸化による花と果実の香りと澄んだ甘みがあります。",
       "oxidation": "約20%",
       "ratioNote": "6 g／150 ml",
       "rounds": "8煎",
@@ -6329,7 +6329,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-huangjingui": {
       "name": "黄金桂",
-      "oneLine": "黄旦品種から作る安渓烏龍で、金色の水色と強い金木犀のような花の香りが特徴です。",
+      "oneLine": "黄旦品種から作る安渓烏龍 — 金色の水色と強い金木犀のような花の香りが特徴です。",
       "oxidation": "約35%",
       "ratioNote": "7 g／蓋碗110 ml",
       "rounds": "6煎",
@@ -6344,7 +6344,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-huangdan": {
       "name": "黄旦",
-      "oneLine": "安渓・羅岩の烏龍品種で、これから作る代表的な茶が黄金桂です。",
+      "oneLine": "安渓・羅岩の烏龍品種 — これから作る代表的な茶が黄金桂です。",
       "oxidation": "約35%",
       "ratioNote": "7 g／蓋碗110 ml",
       "rounds": "6煎",
@@ -6360,7 +6360,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-yingzhi-hongxin": {
       "name": "硬枝紅心",
-      "oneLine": "台湾の在来品種で、金萱の花粉親、翠玉の種子親であり、台湾烏龍の育種の根幹にあります。",
+      "oneLine": "台湾の在来品種 — 金萱の花粉親、翠玉の種子親であり、台湾烏龍の育種の根幹にあります。",
       "oxidation": "約25%",
       "ratioNote": "5 g／150 ml",
       "rounds": "5煎",
@@ -6376,7 +6376,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-benshan": {
       "name": "本山烏龍",
-      "oneLine": "本山品種から作る軽やかな安渓烏龍で、ほのかな蘭の香りと澄んだ甘みがあります。",
+      "oneLine": "本山品種から作る軽やかな安渓烏龍 — ほのかな蘭の香りと澄んだ甘みがあります。",
       "oxidation": "約35%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "7煎",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-foshou": {
       "name": "永春仏手",
-      "oneLine": "手のひらほど大きな葉から作る永春の烏龍で、仏手柑の香りに梨と柿の甘い果実感が重なります。",
+      "oneLine": "手のひらほど大きな葉から作る永春の烏龍 — 仏手柑の香りに梨と柿の甘い果実感が重なります。",
       "oxidation": "約40%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "7煎",
@@ -6406,7 +6406,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-muzha-tieguanyin": {
       "name": "鉄観音（木柵）",
-      "oneLine": "炭火で繰り返し焙煎した木柵の鉄観音で、炒った果物とキャラメルの香り、深い甘みと長い喉越しの余韻があります。",
+      "oneLine": "炭火で繰り返し焙煎した木柵の鉄観音 — 炒った果物とキャラメルの香り、深い甘みと長い喉越しの余韻があります。",
       "oxidation": "約45%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "8煎",
@@ -6421,7 +6421,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-milan": {
       "name": "蜜蘭香単叢",
-      "oneLine": "最も広く植えられている鳳凰単叢の香型で、蘭の香りにはちみつのような甘みが重なり、回甘が長く続きます。",
+      "oneLine": "最も広く植えられている鳳凰単叢の香型 — 蘭の香りにはちみつのような甘みが重なり、回甘が長く続きます。",
       "oxidation": "約45%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "10煎以上",
@@ -6436,7 +6436,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-yashixiang": {
       "name": "鴨屎香",
-      "oneLine": "粗野な名前の陰に「銀花」の香りを隠した鳳凰単叢で、涼やかなスイカズラの花香と明るい甘み、長い余韻があります。",
+      "oneLine": "粗野な名前の陰に「銀花」の香りを隠した鳳凰単叢 — 涼やかなスイカズラの花香と明るい甘み、長い余韻があります。",
       "oxidation": "約45%",
       "ratioNote": "110 mlの蓋碗に7 g",
       "rounds": "10煎以上",
@@ -6451,7 +6451,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-hongshui": {
       "name": "紅水烏龍",
-      "oneLine": "深く発酵させ炭火で焙煎した台湾の伝統的な凍頂様式で、熟した果物とはちみつの香り、赤みを帯びた水色が特徴です。",
+      "oneLine": "深く発酵させ炭火で焙煎した台湾の伝統的な凍頂様式 — 熟した果物とはちみつの香り、赤みを帯びた水色が特徴です。",
       "oxidation": "約60%",
       "ratioNote": "150 mlに6 g",
       "rounds": "7煎",
@@ -6466,7 +6466,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-thai-doi": {
       "name": "ドイメーサロン烏龍",
-      "oneLine": "タイ北部の高地に根づいた、台湾の品種と製法による烏龍で、軽い花香とやわらかな甘みがあります。",
+      "oneLine": "タイ北部の高地に根づいた、台湾の品種と製法による烏龍 — 軽い花香とやわらかな甘みがあります。",
       "oxidation": "約25%",
       "ratioNote": "150 mlに6 g",
       "rounds": "6煎",
@@ -6481,7 +6481,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-vietnam-mocchau": {
       "name": "モクチャウ烏龍",
-      "oneLine": "ベトナムのモクチャウ高原で台湾品種から作る烏龍で、若草と軽い花香、澄んだ甘みがあります。",
+      "oneLine": "ベトナムのモクチャウ高原で台湾品種から作る烏龍 — 若草と軽い花香、澄んだ甘みがあります。",
       "oxidation": "約30%",
       "ratioNote": "150 mlに6 g",
       "rounds": "5煎",
@@ -6496,7 +6496,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-lapsang-unsmoked": {
       "name": "正山小種（非燻製）",
-      "oneLine": "松煙を取り除いた桐木関の非燻製正山小種で、ドライフルーツ、はちみつ、花の香りが澄んで現れます。",
+      "oneLine": "松煙を取り除いた桐木関の非燻製正山小種 — ドライフルーツ、はちみつ、花の香りが澄んで現れます。",
       "oxidation": "約90%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3煎",
@@ -6511,7 +6511,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-yingde": {
       "name": "英徳",
-      "oneLine": "広東省の英徳大葉種から作る紅茶で、モルト、はちみつ、赤い果物の香りが濃い水色の中に鮮やかに現れます。",
+      "oneLine": "広東省の英徳大葉種から作る紅茶 — モルト、はちみつ、赤い果物の香りが濃い水色の中に鮮やかに現れます。",
       "oxidation": "約95%",
       "ratioNote": "200 mlに3 g、ミルクティーには150 mlに5 g",
       "rounds": "3煎",
@@ -6526,7 +6526,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-rize": {
       "name": "リゼ・チャイ",
-      "oneLine": "黒海沿岸のリゼ産紅茶で、モルトと焼きたてパンの香りが深い赤色の水色に収まっています。",
+      "oneLine": "黒海沿岸のリゼ産紅茶 — モルトと焼きたてパンの香りが深い赤色の水色に収まっています。",
       "oxidation": "約95%",
       "ratioNote": "150 mlに4 g",
       "rounds": "2煎",
@@ -6541,7 +6541,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-cameron": {
       "name": "キャメロンハイランド（テ・ヒタム）",
-      "oneLine": "マレーシアのキャメロンハイランド産紅茶（テ・ヒタム）で、モルトと炒った穀物の香りが濃い水色に現れます。",
+      "oneLine": "マレーシアのキャメロンハイランド産紅茶（テ・ヒタム） — モルトと炒った穀物の香りが濃い水色に現れます。",
       "oxidation": "約95%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -6556,7 +6556,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-rwanda": {
       "name": "ルワンダ紅茶CTC",
-      "oneLine": "東アフリカ高地の紅茶で、モルトに明るい切れ味があり、深い赤色の水色が特徴です。",
+      "oneLine": "東アフリカ高地の紅茶 — モルトに明るい切れ味があり、深い赤色の水色が特徴です。",
       "oxidation": "約95%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -6571,7 +6571,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-dooars": {
       "name": "ドゥアーズCTC",
-      "oneLine": "ダージリンの麓の平原産CTC紅茶で、モルトとトーストの香りが濃い水色に現れ、ミルクによく合います。",
+      "oneLine": "ダージリンの麓の平原産CTC紅茶 — モルトとトーストの香りが濃い水色に現れ、ミルクによく合います。",
       "oxidation": "約92%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -6586,7 +6586,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-fuzhuan": {
       "name": "茯磚茶",
-      "oneLine": "内部に黄色い金花を持つ後発酵の磚茶で、きのこと穀物の香り、丸みのある甘みが特徴です。",
+      "oneLine": "内部に黄色い金花を持つ後発酵の磚茶 — きのこと穀物の香り、丸みのある甘みが特徴です。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1回",
       "rounds": "8煎",
@@ -6601,7 +6601,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-qianliang": {
       "name": "千両茶",
-      "oneLine": "竹で包んだ長い丸太状に圧製した安化黒茶で、切り分けて淹れると竹と土の香り、厚い甘みが得られます。",
+      "oneLine": "竹で包んだ長い丸太状に圧製した安化黒茶 — 切り分けて淹れると竹と土の香り、厚い甘みが得られます。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1回",
       "rounds": "8煎",
@@ -6616,7 +6616,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-kangzhuan": {
       "name": "康磚茶",
-      "oneLine": "かつてチベットへ向かった四川省雅安の圧製黒茶で、土と穀物の香り、バターでやわらぐ厚い甘みがあります。",
+      "oneLine": "かつてチベットへ向かった四川省雅安の圧製黒茶 — 土と穀物の香り、バターでやわらぐ厚い甘みがあります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1回",
       "rounds": "7煎",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-laoqingzhuan": {
       "name": "老青磚",
-      "oneLine": "湖北省の青磚茶の系統に属する磚黒茶で、穏やかな土と穀物の香り、やわらかな甘みがあります。",
+      "oneLine": "湖北省の青磚茶の系統に属する磚黒茶 — 穏やかな土と穀物の香り、やわらかな甘みがあります。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1回",
       "rounds": "7煎",
@@ -6646,7 +6646,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-tianjian": {
       "name": "天尖茶",
-      "oneLine": "安化黒茶の最上級の散茶で、軽い松煙とナツメのような甘み、澄んだ水色が特徴です。",
+      "oneLine": "安化黒茶の最上級の散茶 — 軽い松煙とナツメのような甘み、澄んだ水色が特徴です。",
       "oxidation": "後発酵",
       "ratioNote": "150 mlに5 g、洗茶1回",
       "rounds": "8煎",
@@ -6661,7 +6661,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-guihua": {
       "name": "桂花茶",
-      "oneLine": "秋の金木犀を重ねて香りづけした茶で、アプリコットと桃のような甘い花香が中心です。",
+      "oneLine": "秋の金木犀を重ねて香りづけした茶 — アプリコットと桃のような甘い花香が中心です。",
       "oxidation": "約60%（ベースによる）",
       "ratioNote": "200 mlに3 g",
       "rounds": "3煎",
@@ -6676,7 +6676,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-peach-oolong": {
       "name": "白桃烏龍",
-      "oneLine": "桃で香りづけし、乾燥桃の小片をブレンドした台湾烏龍で、軽い花香の上に熟した白桃の甘みが広がります。",
+      "oneLine": "桃で香りづけし、乾燥桃の小片をブレンドした台湾烏龍 — 軽い花香の上に熟した白桃の甘みが広がります。",
       "oxidation": "約20–40%（ベースによる）",
       "ratioNote": "200 mlに3 g",
       "rounds": "3–4煎",
@@ -6692,7 +6692,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-yuzu-puer": {
       "name": "柚子プーアル",
-      "oneLine": "柚子の皮で香りづけした熟プーアルで、ほろ苦く明るい香りが熟茶の甘みに重なります。",
+      "oneLine": "柚子の皮で香りづけした熟プーアル — ほろ苦く明るい香りが熟茶の甘みに重なります。",
       "oxidation": "後発酵・熟茶",
       "ratioNote": "200 mlに5 g、洗茶1回",
       "rounds": "6–8煎",
@@ -6708,7 +6708,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-moroccan-mint": {
       "name": "マグレブ（モロッカンミント）",
-      "oneLine": "アッサムを前に濃く設計された紅茶ブレンドで、ミルクを加えても深いモルトが残ります。",
+      "oneLine": "アッサムを前に濃く設計された紅茶ブレンド — ミルクを加えても深いモルトが残ります。",
       "oxidation": "約5%（緑茶ベース）",
       "ratioNote": "200 mlに4 g、ミントひとつかみと好みの量の砂糖",
       "rounds": "3煎",
@@ -6723,7 +6723,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend-irish-breakfast": {
       "name": "アイリッシュブレックファスト",
-      "oneLine": "朝食ブレンドの中で最も濃く、アッサムに比重を置いたもので、深いモルトと色があり、ミルクを入れた瞬間にクリーミーになります。",
+      "oneLine": "朝食ブレンドの中で最も濃く、アッサムに比重を置いたもの — 深いモルトと色があり、ミルクを入れた瞬間にクリーミーになります。",
       "oxidation": "約95%",
       "ratioNote": "200 mlに4 g",
       "rounds": "3煎",
@@ -6738,7 +6738,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-cassia-seed": {
       "name": "決明子茶",
-      "oneLine": "炒った決明子を淹れたカフェインフリーの飲み物で、炒った穀物の香ばしさ、ほのかな苦み、最後に少しの甘みがあります。",
+      "oneLine": "炒った決明子を淹れたカフェインフリーの飲み物 — 炒った穀物の香ばしさ、ほのかな苦み、最後に少しの甘みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -6753,7 +6753,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-burdock": {
       "name": "ごぼう茶",
-      "oneLine": "ごぼうの根を薄く切り、乾燥させて炒り、カフェインフリーで淹れたもので、炒った土の香り、静かな甘み、穏やかな苦い余韻があります。",
+      "oneLine": "ごぼうの根を薄く切り、乾燥させて炒り、カフェインフリーで淹れたもの — 炒った土の香り、静かな甘み、穏やかな苦い余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -6768,7 +6768,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-gugija": {
       "name": "クコの実茶",
-      "oneLine": "乾燥クコの実を浸したカフェインフリーの飲み物で、穏やかな甘みとドライフルーツの香り、淡い黄色の水色があります。",
+      "oneLine": "乾燥クコの実を浸したカフェインフリーの飲み物 — 穏やかな甘みとドライフルーツの香り、淡い黄色の水色があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -6783,7 +6783,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-cornsilk": {
       "name": "とうもろこしのひげ茶",
-      "oneLine": "とうもろこしのひげを乾燥させて炒り、カフェインフリーの夏の飲み物として淹れたもので、とうもろこしを茹でた湯のような香ばしい穀物の香りと穏やかな甘みがあります。",
+      "oneLine": "とうもろこしのひげを乾燥させて炒り、カフェインフリーの夏の飲み物として淹れたもの — とうもろこしを茹でた湯のような香ばしい穀物の香りと穏やかな甘みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -6798,7 +6798,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-chunseol": {
       "name": "春雪",
-      "oneLine": "無等山の三梅茶園の春一番の新芽から作る釜炒り緑茶で、澄んだ爽やかな香りとやさしい甘みが特徴です。",
+      "oneLine": "無等山の三梅茶園の春一番の新芽から作る釜炒り緑茶 — 澄んだ爽やかな香りとやさしい甘みが特徴です。",
       "oxidation": "0%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3煎",
@@ -6813,7 +6813,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-tencha": {
       "name": "碾茶",
-      "oneLine": "抹茶の原料となる挽く前の葉で、被覆栽培し、蒸して揉まずに乾燥させたもので、深い緑色と濃い旨みがあります。",
+      "oneLine": "抹茶の原料となる挽く前の葉 — 被覆栽培し、蒸して揉まずに乾燥させたもので、深い緑色と濃い旨みがあります。",
       "oxidation": "0%",
       "ratioNote": "100 mlに3 g",
       "rounds": "3煎",
@@ -6828,7 +6828,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-funmatsu": {
       "name": "粉末煎茶",
-      "oneLine": "煎茶を細かく挽いて湯に懸濁させ、葉ごと飲むもので、強い青い香りと苦みが得られます。",
+      "oneLine": "煎茶を細かく挽いて湯に懸濁させ、葉ごと飲むもの — 強い青い香りと苦みが得られます。",
       "oxidation": "0%",
       "ratioNote": "150 mlに1.5 g",
       "rounds": "1回分",
@@ -6843,7 +6843,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-konacha": {
       "name": "粉茶",
-      "oneLine": "煎茶や玉露の仕上げでふるい分けられた葉の断片で、速く濃く抽出され、苦みの効いた後味が残ります。",
+      "oneLine": "煎茶や玉露の仕上げでふるい分けられた葉の断片 — 速く濃く抽出され、苦みの効いた後味が残ります。",
       "oxidation": "0%",
       "ratioNote": "150mlに3g",
       "rounds": "3煎",
@@ -6858,7 +6858,7 @@ window.TEAFaiDataJa = (function () {
     },
     "white-darjeeling": {
       "name": "ダージリン白茶",
-      "oneLine": "ダージリンの高地茶園で若い芽をそのまま乾燥させた白茶で、白い花の香り、澄んだ甘み、かすかなマスカットの気配があります。",
+      "oneLine": "ダージリンの高地茶園で若い芽をそのまま乾燥させた白茶 — 白い花の香り、澄んだ甘み、かすかなマスカットの気配があります。",
       "oxidation": "約8%",
       "ratioNote": "200mlに2.5g",
       "rounds": "2煎",
@@ -6873,7 +6873,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-qilai": {
       "name": "奇萊高山烏龍茶",
-      "oneLine": "標高1,400–2,060mの奇萊山一帯で作られる台湾の高山烏龍茶で、澄んだ花の香りと清涼感のある甘みがあります。",
+      "oneLine": "標高1,400–2,060mの奇萊山一帯で作られる台湾の高山烏龍茶 — 澄んだ花の香りと清涼感のある甘みがあります。",
       "oxidation": "20%",
       "ratioNote": "150mlに6g",
       "rounds": "6–7煎",
@@ -6888,7 +6888,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-honey": {
       "name": "蜜香烏龍茶",
-      "oneLine": "ウンカに噛まれた葉から作る台湾の球状烏龍茶で、はちみつと熟した桃の香りがします。名称は品種ではなく製法を指します。",
+      "oneLine": "ウンカに噛まれた葉から作る台湾の球状烏龍茶 — はちみつと熟した桃の香りがします。名称は品種ではなく製法を指します。",
       "oxidation": "50%",
       "ratioNote": "150mlに6g",
       "rounds": "5–6煎",
@@ -6903,7 +6903,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-red": {
       "name": "紅烏龍茶",
-      "oneLine": "2008年に台東県鹿野で開発された高度に酸化した烏龍茶で、熟した果物、はちみつ、炒った穀物の甘みがあります。名称は品種ではなく製法を指します。",
+      "oneLine": "2008年に台東県鹿野で開発された高度に酸化した烏龍茶 — 熟した果物、はちみつ、炒った穀物の甘みがあります。名称は品種ではなく製法を指します。",
       "oxidation": "約75%",
       "ratioNote": "150mlに6g",
       "rounds": "6–7煎",
@@ -6918,7 +6918,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-qilan": {
       "name": "奇蘭",
-      "oneLine": "蘭の香りにちなんで名付けられた現代の選抜品種で、平和の清香タイプと武夷岩茶タイプがはっきり分かれて販売されます。",
+      "oneLine": "蘭の香りにちなんで名付けられた現代の選抜品種 — 平和の清香タイプと武夷岩茶タイプがはっきり分かれて販売されます。",
       "oxidation": "45%",
       "ratioNote": "110mlに7g",
       "rounds": "7–8煎",
@@ -6933,7 +6933,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-meizhan": {
       "name": "梅占",
-      "oneLine": "安渓原産の品種で、烏龍茶、紅茶、緑茶に使えます。ここでは梅の花の香りの烏龍茶です。",
+      "oneLine": "安渓原産の品種 — 烏龍茶、紅茶、緑茶に使えます。ここでは梅の花の香りの烏龍茶です。",
       "oxidation": "40%",
       "ratioNote": "110mlに7g",
       "rounds": "6–7煎",
@@ -6948,7 +6948,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-tieluohan": {
       "name": "鉄羅漢",
-      "oneLine": "伝統的な四大名叢の中で最も古いとされる武夷岩茶で、薬草の香りと重みのある甘みがあります。",
+      "oneLine": "伝統的な四大名叢の中で最も古いとされる武夷岩茶 — 薬草の香りと重みのある甘みがあります。",
       "oxidation": "55%",
       "ratioNote": "110mlに7g",
       "rounds": "7–8煎",
@@ -6963,7 +6963,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-baijiguan": {
       "name": "白鶏冠",
-      "oneLine": "伝統的な四大名叢の一つで、淡い芽と軽い焙煎から澄んだ花の香りがする岩茶です。",
+      "oneLine": "伝統的な四大名叢の一つ — 淡い芽と軽い焙煎から澄んだ花の香りがする岩茶です。",
       "oxidation": "40%",
       "ratioNote": "110mlに7g",
       "rounds": "6–7煎",
@@ -6978,7 +6978,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-shuijingui": {
       "name": "水金亀",
-      "oneLine": "伝統的な四大名叢の一つで、やわらかな花の香りと丸くやさしい甘みのある武夷岩茶です。",
+      "oneLine": "伝統的な四大名叢の一つ — やわらかな花の香りと丸くやさしい甘みのある武夷岩茶です。",
       "oxidation": "50%",
       "ratioNote": "110mlに7g",
       "rounds": "7–8煎",
@@ -6993,7 +6993,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-bantianyao": {
       "name": "半天妖",
-      "oneLine": "武夷の崖の中腹から生まれた名叢烏龍茶で、蘭とはちみつの香り、ミネラルの岩韻、長い余韻があります。",
+      "oneLine": "武夷の崖の中腹から生まれた名叢烏龍茶 — 蘭とはちみつの香り、ミネラルの岩韻、長い余韻があります。",
       "oxidation": "50%",
       "ratioNote": "110mlに7g",
       "rounds": "7–8煎",
@@ -7008,7 +7008,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-zhangping": {
       "name": "漳平水仙",
-      "oneLine": "水仙の葉を四角い紙包みの餅に圧縮した珍しい烏龍茶で、蘭の香りと澄んだ甘みがあります。",
+      "oneLine": "水仙の葉を四角い紙包みの餅に圧縮した珍しい烏龍茶 — 蘭の香りと澄んだ甘みがあります。",
       "oxidation": "30%",
       "ratioNote": "150mlに6g",
       "rounds": "6–7煎",
@@ -7023,7 +7023,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-yunnan": {
       "name": "雲南烏龍茶",
-      "oneLine": "プーアル茶の故郷雲南で台湾の製法で作る烏龍茶で、深い甘み、花の香り、厚いコクがあります。",
+      "oneLine": "プーアル茶の故郷雲南で台湾の製法で作る烏龍茶 — 深い甘み、花の香り、厚いコクがあります。",
       "oxidation": "30%",
       "ratioNote": "150mlに6g",
       "rounds": "5–6煎",
@@ -7038,7 +7038,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-darjeeling": {
       "name": "ダージリン烏龍茶",
-      "oneLine": "ダージリンの茶園の少量ロット烏龍茶で、酸化を途中で止め、マスカットのブドウ、アプリコット、花の香りがあります。",
+      "oneLine": "ダージリンの茶園の少量ロット烏龍茶 — 酸化を途中で止め、マスカットのブドウ、アプリコット、花の香りがあります。",
       "oxidation": "40%",
       "ratioNote": "150mlに5g",
       "rounds": "4–5煎",
@@ -7053,7 +7053,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-huangzhi": {
       "name": "黄枝香単叢",
-      "oneLine": "クチナシの香りが葉自体から来る鳳凰単叢の香型で、甘い花の香りとすっきりした後味があります。",
+      "oneLine": "クチナシの香りが葉自体から来る鳳凰単叢の香型 — 甘い花の香りとすっきりした後味があります。",
       "oxidation": "約40%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約9煎",
@@ -7068,7 +7068,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-xingren": {
       "name": "杏仁香単叢",
-      "oneLine": "炒ったアーモンドにちなんで名付けられた鳳凰単叢の香型で、ナッツの香りは葉自体から来て、アーモンドは加えられていません。",
+      "oneLine": "炒ったアーモンドにちなんで名付けられた鳳凰単叢の香型 — ナッツの香りは葉自体から来て、アーモンドは加えられていません。",
       "oxidation": "約45%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約8煎",
@@ -7083,7 +7083,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-rougui": {
       "name": "肉桂香単叢",
-      "oneLine": "温かなシナモンのようなスパイスにちなんで名付けられた鳳凰単叢の香型で、シナモンは加えられておらず、武夷肉桂とは無関係です。",
+      "oneLine": "温かなシナモンのようなスパイスにちなんで名付けられた鳳凰単叢の香型 — シナモンは加えられておらず、武夷肉桂とは無関係です。",
       "oxidation": "約50%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約9煎",
@@ -7098,7 +7098,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-guihua": {
       "name": "桂花香単叢",
-      "oneLine": "キンモクセイの花にちなんで名付けられた鳳凰単叢の香型で、甘い花の香りは葉から来て、花は加えられていません。",
+      "oneLine": "キンモクセイの花にちなんで名付けられた鳳凰単叢の香型 — 甘い花の香りは葉から来て、花は加えられていません。",
       "oxidation": "約35%",
       "ratioNote": "120mlの蓋碗に5g",
       "rounds": "約8煎",
@@ -7113,7 +7113,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-zhilan": {
       "name": "芝蘭香単叢",
-      "oneLine": "芝蘭の蘭の香りにちなんで名付けられた鳳凰単叢の香型で、上品な花の香りは葉から来て、蘭は加えられていません。",
+      "oneLine": "芝蘭の蘭の香りにちなんで名付けられた鳳凰単叢の香型 — 上品な花の香りは葉から来て、蘭は加えられていません。",
       "oxidation": "約40%",
       "ratioNote": "120mlの蓋碗に5g",
       "rounds": "約10煎",
@@ -7128,7 +7128,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-yelai": {
       "name": "夜来香単叢",
-      "oneLine": "夜に咲く夜来花にちなんで名付けられた鳳凰単叢の香型で、濃密な甘みは葉から来て、花は加えられていません。",
+      "oneLine": "夜に咲く夜来花にちなんで名付けられた鳳凰単叢の香型 — 濃密な甘みは葉から来て、花は加えられていません。",
       "oxidation": "約40%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約9煎",
@@ -7143,7 +7143,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-tongtian": {
       "name": "通天香単叢",
-      "oneLine": "生姜の花の香型の鳳凰単叢で、加えた材料ではなく比喩で名付けられ、高く立ち上る花の香りと澄んだ甘みがあります。",
+      "oneLine": "生姜の花の香型の鳳凰単叢 — 加えた材料ではなく比喩で名付けられ、高く立ち上る花の香りと澄んだ甘みがあります。",
       "oxidation": "約35%",
       "ratioNote": "120mlの蓋碗に5g",
       "rounds": "約10煎",
@@ -7158,7 +7158,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-youhua": {
       "name": "柚花香単叢",
-      "oneLine": "文旦の花のような香りにちなんで名付けられた鳳凰単叢で、花は加えられておらず、明るい柑橘の花の香りとはっきりした甘みが特徴です。",
+      "oneLine": "文旦の花のような香りにちなんで名付けられた鳳凰単叢 — 花は加えられておらず、明るい柑橘の花の香りとはっきりした甘みが特徴です。",
       "oxidation": "約35%",
       "ratioNote": "120mlの蓋碗に5g",
       "rounds": "約8煎",
@@ -7173,7 +7173,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-songzhong": {
       "name": "宋種単叢",
-      "oneLine": "烏崠高地の古い母樹系統で、クチナシのような黄枝香タイプ。深い花の香り、強い戻ってくる甘み、持続性で判断されます。",
+      "oneLine": "烏崠高地の古い母樹系統 — クチナシのような黄枝香タイプ。深い花の香り、強い戻ってくる甘み、持続性で判断されます。",
       "oxidation": "約45%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約10煎",
@@ -7188,7 +7188,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-baxian": {
       "name": "八仙単叢",
-      "oneLine": "蘭のような芝蘭香タイプの鳳凰単叢で、生き残った8本の挿し木から名付けられ、澄んで高い香りと均一な甘みがあります。",
+      "oneLine": "蘭のような芝蘭香タイプの鳳凰単叢 — 生き残った8本の挿し木から名付けられ、澄んで高い香りと均一な甘みがあります。",
       "oxidation": "約40%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約9煎",
@@ -7203,7 +7203,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-dancong-dawuye": {
       "name": "大烏葉単叢",
-      "oneLine": "アーモンドのような杏仁香タイプの鳳凰単叢で、大きな濃い葉から名付けられ、豊かな香りとコク、苦みの後に戻る甘みがあります。",
+      "oneLine": "アーモンドのような杏仁香タイプの鳳凰単叢 — 大きな濃い葉から名付けられ、豊かな香りとコク、苦みの後に戻る甘みがあります。",
       "oxidation": "約50%",
       "ratioNote": "120mlの蓋碗に6g",
       "rounds": "約10煎",
@@ -7248,7 +7248,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-chuanhong": {
       "name": "川紅",
-      "oneLine": "宜賓の四川工夫紅茶：橙とキャラメル、花の香り、その後に戻ってくる甘み。",
+      "oneLine": "宜賓の四川工夫紅茶：橙とキャラメル — 花の香り、その後に戻ってくる甘み。",
       "oxidation": "90%",
       "ratioNote": "150mlに3g",
       "rounds": "1–2煎",
@@ -7263,7 +7263,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-jiuqu": {
       "name": "九曲紅梅",
-      "oneLine": "龍井茶系統の葉から作る杭州の紅茶：梅の花、はちみつ、ドライフルーツの甘み。",
+      "oneLine": "龍井茶系統の葉から作る杭州の紅茶：梅の花 — はちみつ、ドライフルーツの甘み。",
       "oxidation": "約85%",
       "ratioNote": "150mlに3g",
       "rounds": "1–2煎",
@@ -7278,7 +7278,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-mizhuan": {
       "name": "米磚",
-      "oneLine": "湖北の圧縮紅茶：紅茶の断片と粉を蒸して磚にし、水色が深く旨みがあります。",
+      "oneLine": "湖北の圧縮紅茶：紅茶の断片と粉を蒸して磚にし — 水色が深く旨みがあります。",
       "oxidation": "95%",
       "ratioNote": "300mlに5g（磚から割ったもの）",
       "rounds": "1–2煎",
@@ -7293,7 +7293,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-hongyun": {
       "name": "紅韻",
-      "oneLine": "紅韻品種（TTES No. 21）の日月潭紅茶で、柑橘と文旦の花を中心に甘酸っぱい果物の味わいがあります。",
+      "oneLine": "紅韻品種（TTES No. 21）の日月潭紅茶 — 柑橘と文旦の花を中心に甘酸っぱい果物の味わいがあります。",
       "oxidation": "95%",
       "ratioNote": "200mlに5g",
       "rounds": "1–2煎",
@@ -7308,7 +7308,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-ziya": {
       "name": "紫芽山茶",
-      "oneLine": "台湾在来山茶の紫色の芽から作る紅茶で、野生のはちみつ、薬草、ドライフルーツの香りと長い余韻があります。",
+      "oneLine": "台湾在来山茶の紫色の芽から作る紅茶 — 野生のはちみつ、薬草、ドライフルーツの香りと長い余韻があります。",
       "oxidation": "約90%",
       "ratioNote": "200 mlに3 g",
       "rounds": "3煎",
@@ -7323,7 +7323,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-jasmine": {
       "name": "ジャスミン龍珠烏龍",
-      "oneLine": "軽く酸化させた台湾烏龍茶を真珠状に丸め、新鮮なジャスミンの花で香り付けしたお茶です。",
+      "oneLine": "軽く酸化させた台湾烏龍茶を真珠状に丸め — 新鮮なジャスミンの花で香り付けしたお茶です。",
       "oxidation": "約20%",
       "ratioNote": "150 mlに3 g",
       "rounds": "3煎以上",
@@ -7338,7 +7338,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-licorice": {
       "name": "甘草茶",
-      "oneLine": "甘草の根と根茎を煮出したカフェインフリーの飲み物で、砂糖なしでもはっきりした自然な甘みと、かすかな土の香りがあります。",
+      "oneLine": "甘草の根と根茎を煮出したカフェインフリーの飲み物 — 砂糖なしでもはっきりした自然な甘みと、かすかな土の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに5 g",
       "rounds": "煎じ1回",
@@ -7353,7 +7353,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-deodeok": {
       "name": "トドク（ツルニンジン）茶",
-      "oneLine": "山の根菜であるトドクを乾燥させて煮出したカフェインフリーの飲み物で、キキョウに似た苦い香り、香ばしい甘み、温かみのある厚みがあります。",
+      "oneLine": "山の根菜であるトドクを乾燥させて煮出したカフェインフリーの飲み物 — キキョウに似た苦い香り、香ばしい甘み、温かみのある厚みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに5 g",
       "rounds": "煎じ1回",
@@ -7368,7 +7368,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-jerusalemartichoke": {
       "name": "菊芋茶",
-      "oneLine": "菊芋を薄く切って乾燥させ、焙煎したカフェインフリーの飲み物で、香ばしい焙煎香、穏やかな甘み、すっきりした余韻があります。",
+      "oneLine": "菊芋を薄く切って乾燥させ、焙煎したカフェインフリーの飲み物 — 香ばしい焙煎香、穏やかな甘み、すっきりした余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-eucommia": {
       "name": "杜仲茶",
-      "oneLine": "杜仲の樹皮を小さく切って煮出したカフェインフリーの薬茶で、苦みのある重厚な味わいとかすかな木の香りがあります。",
+      "oneLine": "杜仲の樹皮を小さく切って煮出したカフェインフリーの薬茶 — 苦みのある重厚な味わいとかすかな木の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに5 g",
       "rounds": "1煎",
@@ -7398,7 +7398,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-maesil": {
       "name": "青梅茶",
-      "oneLine": "初夏の青梅を砂糖に漬けた梅シロップ（メシルチョン）を水で割ったカフェインフリーの飲み物で、酸味から甘みへとつながります。",
+      "oneLine": "初夏の青梅を砂糖に漬けた梅シロップ（メシルチョン）を水で割ったカフェインフリーの飲み物 — 酸味から甘みへとつながります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlにシロップ20 g",
       "rounds": "1煎",
@@ -7413,7 +7413,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-bittermelon": {
       "name": "ゴーヤ茶",
-      "oneLine": "ゴーヤの実を薄く切って乾燥させたカフェインフリーの飲み物で、澄んだ苦みと香ばしい余韻があり、焙煎すると苦みが和らぎます。",
+      "oneLine": "ゴーヤの実を薄く切って乾燥させたカフェインフリーの飲み物 — 澄んだ苦みと香ばしい余韻があり、焙煎すると苦みが和らぎます。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7428,7 +7428,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-reishi": {
       "name": "霊芝茶",
-      "oneLine": "霊芝を薄く切って乾燥させ、煮出したカフェインフリーの飲み物で、濃い茶色の水色、強い苦み、木や土の香りがあります。",
+      "oneLine": "霊芝を薄く切って乾燥させ、煮出したカフェインフリーの飲み物 — 濃い茶色の水色、強い苦み、木や土の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "500 mlに10 g",
       "rounds": "煎じ2回",
@@ -7443,7 +7443,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-coix": {
       "name": "ハトムギ茶",
-      "oneLine": "ハトムギを焙煎して煮出すか、焙煎粉末を水に溶いたカフェインフリーの穀物飲料で、香ばしい香り、穏やかな甘み、とろみのある質感があります。",
+      "oneLine": "ハトムギを焙煎して煮出すか、焙煎粉末を水に溶いたカフェインフリーの穀物飲料 — 香ばしい香り、穏やかな甘み、とろみのある質感があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに10 g",
       "rounds": "2煎",
@@ -7458,7 +7458,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-ginseng": {
       "name": "高麗人参茶",
-      "oneLine": "高麗人参を薄く切って乾燥させ、煮出したカフェインフリーの飲み物で、淡い黄褐色の水色、苦みのある甘み、深い土の香りがあります。",
+      "oneLine": "高麗人参を薄く切って乾燥させ、煮出したカフェインフリーの飲み物 — 淡い黄褐色の水色、苦みのある甘み、深い土の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -7473,7 +7473,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-grapefruit": {
       "name": "グレープフルーツ茶",
-      "oneLine": "グレープフルーツを砂糖に漬けたシロップを水で割ったカフェインフリーの果物飲料で、淡いピンク色の水色、鮮やかな酸味、苦い余韻があります。",
+      "oneLine": "グレープフルーツを砂糖に漬けたシロップを水で割ったカフェインフリーの果物飲料 — 淡いピンク色の水色、鮮やかな酸味、苦い余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlにシロップ大さじ2",
       "rounds": "1杯分",
@@ -7488,7 +7488,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-swordbean": {
       "name": "ナタマメ茶",
-      "oneLine": "ナタマメを切って焙煎し、煮出したカフェインフリーの飲み物で、澄んだ水色、香ばしい豆の香り、穏やかな甘みがあります。",
+      "oneLine": "ナタマメを切って焙煎し、煮出したカフェインフリーの飲み物 — 澄んだ水色、香ばしい豆の香り、穏やかな甘みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -7503,7 +7503,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-greentangerine": {
       "name": "青みかん茶",
-      "oneLine": "済州の未熟な青みかんを砂糖に漬けたシロップを水で割ったカフェインフリーの飲み物で、澄んだ酸味と皮の香りが甘みより先に広がります。",
+      "oneLine": "済州の未熟な青みかんを砂糖に漬けたシロップを水で割ったカフェインフリーの飲み物 — 澄んだ酸味と皮の香りが甘みより先に広がります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlにシロップ大さじ2–3",
       "rounds": "1杯",
@@ -7518,7 +7518,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-chicory": {
       "name": "チコリ根茶",
-      "oneLine": "チコリの根を焙煎して淹れたカフェインフリーの飲み物で、焙煎した苦み、土の香り、コーヒーのような余韻があります。",
+      "oneLine": "チコリの根を焙煎して淹れたカフェインフリーの飲み物 — 焙煎した苦み、土の香り、コーヒーのような余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -7533,7 +7533,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-redbean": {
       "name": "小豆茶",
-      "oneLine": "小豆を焙煎して淹れたカフェインフリーの飲み物で、焙煎穀物の香ばしさ、素朴さ、穏やかな甘みが落ち着いた余韻を残します。",
+      "oneLine": "小豆を焙煎して淹れたカフェインフリーの飲み物 — 焙煎穀物の香ばしさ、素朴さ、穏やかな甘みが落ち着いた余韻を残します。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -7548,7 +7548,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-raisintree": {
       "name": "ケンポナシ茶",
-      "oneLine": "ケンポナシの果柄と果実を乾燥させて煮出したカフェインフリーの飲み物で、静かな甘みと柔らかな木の香りがあります。",
+      "oneLine": "ケンポナシの果柄と果実を乾燥させて煮出したカフェインフリーの飲み物 — 静かな甘みと柔らかな木の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "300 mlに果実10 g",
       "rounds": "煎じ1回",
@@ -7563,7 +7563,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-redginseng": {
       "name": "紅参茶",
-      "oneLine": "人参を蒸して赤くなるまで乾燥させた紅参を煮出したカフェインフリーの飲み物で、苦みの後に甘みと土の香りが深い余韻を残します。",
+      "oneLine": "人参を蒸して赤くなるまで乾燥させた紅参を煮出したカフェインフリーの飲み物 — 苦みの後に甘みと土の香りが深い余韻を残します。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlにスライス5 g",
       "rounds": "煎じ1回",
@@ -7578,7 +7578,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-astragalus": {
       "name": "黄耆茶",
-      "oneLine": "黄耆の根を乾燥させて煮出したカフェインフリーの飲み物で、静かな甘み、豆のような香ばしさ、柔らかな土の香りがある落ち着いた一杯です。",
+      "oneLine": "黄耆の根を乾燥させて煮出したカフェインフリーの飲み物 — 静かな甘み、豆のような香ばしさ、柔らかな土の香りがある落ち着いた一杯です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに根5 g",
       "rounds": "煎じ1回",
@@ -7593,7 +7593,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-sipjeondaebotang": {
       "name": "十全大補湯",
-      "oneLine": "四君子湯と四物湯に黄耆と桂皮を組み合わせた十種の生薬の煎じ薬で、お茶ではなく処方による飲み物です。",
+      "oneLine": "四君子湯と四物湯に黄耆と桂皮を組み合わせた十種の生薬の煎じ薬 — お茶ではなく処方による飲み物です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "水1000 mlに生薬60 g",
       "rounds": "煎じ1回",
@@ -7608,7 +7608,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lemonbalm": {
       "name": "レモンバーム",
-      "oneLine": "地中海沿岸原産のシソ科ハーブ、レモンバームの葉を乾燥させて淹れたカフェインフリーの飲み物で、レモンのような柑橘の香りと穏やかな甘みがあります。",
+      "oneLine": "地中海沿岸原産のシソ科ハーブ、レモンバームの葉を乾燥させて淹れたカフェインフリーの飲み物 — レモンのような柑橘の香りと穏やかな甘みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-rosemary": {
       "name": "ローズマリー",
-      "oneLine": "地中海沿岸原産のローズマリーの針状の葉を乾燥させて淹れたカフェインフリーの飲み物で、松のような爽やかな香りと苦い余韻があります。",
+      "oneLine": "地中海沿岸原産のローズマリーの針状の葉を乾燥させて淹れたカフェインフリーの飲み物 — 松のような爽やかな香りと苦い余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7638,7 +7638,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-basil": {
       "name": "スイートバジル",
-      "oneLine": "スイートバジルの葉を乾燥させて淹れたカフェインフリーの飲み物で、湯の中でクローブのような甘い香辛料の香りが広がり、穏やかな甘みが残ります。",
+      "oneLine": "スイートバジルの葉を乾燥させて淹れたカフェインフリーの飲み物 — 湯の中でクローブのような甘い香辛料の香りが広がり、穏やかな甘みが残ります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7653,7 +7653,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-gunpowder": {
       "name": "ガンパウダー",
-      "oneLine": "きつく丸めた丸い粒状に仕上げた中国の釜炒り緑茶で、豊かな草の香りと澄んだ苦みがあります。",
+      "oneLine": "きつく丸めた丸い粒状に仕上げた中国の釜炒り緑茶 — 豊かな草の香りと澄んだ苦みがあります。",
       "oxidation": "なし・釜炒り",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -7668,7 +7668,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-purple": {
       "name": "ケニアパープル茶",
-      "oneLine": "ケニアの紫葉品種TRFK 306/1から作る紅茶で、柔らかな渋みと赤みを帯びた水色があります。",
+      "oneLine": "ケニアの紫葉品種TRFK 306/1から作る紅茶 — 柔らかな渋みと赤みを帯びた水色があります。",
       "oxidation": "完全酸化",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7683,7 +7683,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shantuyet": {
       "name": "シャントゥエット",
-      "oneLine": "ベトナム北部高地の古樹から作る釜炒り緑茶で、白い産毛と長く続く戻りの甘みが特徴です。",
+      "oneLine": "ベトナム北部高地の古樹から作る釜炒り緑茶 — 白い産毛と長く続く戻りの甘みが特徴です。",
       "oxidation": "なし・釜炒り",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -7698,7 +7698,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-awabancha": {
       "name": "阿波晩茶",
-      "oneLine": "徳島の後発酵茶で、夏の葉を煮て乳酸菌で発酵させます。爽やかな酸味が決め手です。",
+      "oneLine": "徳島の後発酵茶 — 夏の葉を煮て乳酸菌で発酵させます。爽やかな酸味が決め手です。",
       "oxidation": "後発酵・乳酸発酵",
       "ratioNote": "300 mlに3 g",
       "rounds": "2煎",
@@ -7713,7 +7713,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong-guifei": {
       "name": "貴妃烏龍",
-      "oneLine": "ウンカに噛まれた葉を凍頂式に球状に丸めて焙煎したお茶で、厚みのある味わいの上に、はちみつと熟した果物の香りが重なります。",
+      "oneLine": "ウンカに噛まれた葉を凍頂式に球状に丸めて焙煎したお茶 — 厚みのある味わいの上に、はちみつと熟した果物の香りが重なります。",
       "oxidation": "中〜強酸化・焙煎",
       "ratioNote": "200 mlに4 g",
       "rounds": "3煎",
@@ -7728,7 +7728,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-zhenghe": {
       "name": "政和工夫",
-      "oneLine": "福建・政和の大葉種工夫紅茶で、白琳、坦洋と並ぶ閩紅工夫三大茶の一つです。豊かで重厚な味わいがあります。",
+      "oneLine": "福建・政和の大葉種工夫紅茶 — 白琳、坦洋と並ぶ閩紅工夫三大茶の一つです。豊かで重厚な味わいがあります。",
       "oxidation": "完全酸化",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7743,7 +7743,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-tanyang": {
       "name": "坦洋工夫",
-      "oneLine": "福建・福安市坦洋村の工夫紅茶で、白琳、政和と並ぶ閩紅工夫三大茶の一つです。はちみつのような甘みと柔らかさがあります。",
+      "oneLine": "福建・福安市坦洋村の工夫紅茶 — 白琳、政和と並ぶ閩紅工夫三大茶の一つです。はちみつのような甘みと柔らかさがあります。",
       "oxidation": "完全酸化",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7758,7 +7758,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-duyun": {
       "name": "都匀毛尖",
-      "oneLine": "貴州・都匀の釜炒り緑茶で、釣り針のように曲がった若芽と、長く続く戻りの甘みがあります。",
+      "oneLine": "貴州・都匀の釜炒り緑茶 — 釣り針のように曲がった若芽と、長く続く戻りの甘みがあります。",
       "oxidation": "なし・釜炒り",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -7773,7 +7773,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-ashwagandha": {
       "name": "アシュワガンダ",
-      "oneLine": "アシュワガンダの根を乾燥させて煮出したカフェインフリーのお茶で、土を思わせる苦みが中心となり、ミルクで煮出すとまろやかでうまみのある味わいになります。",
+      "oneLine": "アシュワガンダの根を乾燥させて煮出したカフェインフリーのお茶 — 土を思わせる苦みが中心となり、ミルクで煮出すとまろやかでうまみのある味わいになります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7788,7 +7788,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-moringa": {
       "name": "モリンガ",
-      "oneLine": "モリンガの葉を乾燥させて淹れるカフェインフリーのお茶で、緑茶のような青い味わいに、わずかにマスタードのような辛みがあります。",
+      "oneLine": "モリンガの葉を乾燥させて淹れるカフェインフリーのお茶 — 緑茶のような青い味わいに、わずかにマスタードのような辛みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7803,7 +7803,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-honeybush": {
       "name": "ハニーブッシュ",
-      "oneLine": "南アフリカのフィンボスに生える低木ハニーブッシュを発酵・乾燥させたカフェインフリーのお茶で、蜂蜜のような甘い香りとまろやかな味わいがあります。",
+      "oneLine": "南アフリカのフィンボスに生える低木ハニーブッシュを発酵・乾燥させたカフェインフリーのお茶 — 蜂蜜のような甘い香りとまろやかな味わいがあります。",
       "oxidation": "酸化・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -7818,7 +7818,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-blackberryleaf": {
       "name": "ブラックベリーの葉",
-      "oneLine": "ブラックベリーの葉を乾燥させて淹れるカフェインフリーのお茶で、静かな甘みとまろやかなコク、軽い渋みがあります。",
+      "oneLine": "ブラックベリーの葉を乾燥させて淹れるカフェインフリーのお茶 — 静かな甘みとまろやかなコク、軽い渋みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7833,7 +7833,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lemonmyrtle": {
       "name": "レモンマートル",
-      "oneLine": "オーストラリアの熱帯雨林の木であるレモンマートルの葉を乾燥させて淹れるカフェインフリーのお茶で、レモンの皮のような澄んだ強い柑橘の香りがあります。",
+      "oneLine": "オーストラリアの熱帯雨林の木であるレモンマートルの葉を乾燥させて淹れるカフェインフリーのお茶 — レモンの皮のような澄んだ強い柑橘の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7848,7 +7848,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-nettle": {
       "name": "ネトル",
-      "oneLine": "若いネトルの葉を乾燥させて淹れるカフェインフリーのお茶で、乾燥させることで刺すような刺激がなくなり、ほうれん草のような青い味わいになります。",
+      "oneLine": "若いネトルの葉を乾燥させて淹れるカフェインフリーのお茶 — 乾燥させることで刺すような刺激がなくなり、ほうれん草のような青い味わいになります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-echinacea": {
       "name": "エキナセア",
-      "oneLine": "北アメリカの大草原のエキナセアの花・葉・根を乾燥させて煮出すカフェインフリーのお茶で、土のような青い香りと苦みに、わずかにピリッとした余韻があります。",
+      "oneLine": "北アメリカの大草原のエキナセアの花・葉・根を乾燥させて煮出すカフェインフリーのお茶 — 土のような青い香りと苦みに、わずかにピリッとした余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7878,7 +7878,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-passionflower": {
       "name": "パッションフラワー",
-      "oneLine": "パッションフラワーの葉とつるを乾燥させて淹れるカフェインフリーのお茶で、穏やかな青い香りに苦く土のような余韻があります。",
+      "oneLine": "パッションフラワーの葉とつるを乾燥させて淹れるカフェインフリーのお茶 — 穏やかな青い香りに苦く土のような余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7893,7 +7893,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-valerian": {
       "name": "バレリアンの根",
-      "oneLine": "バレリアンの根を乾燥させて煮出すカフェインフリーのお茶で、深い土や木のような香りと苦みがあり、他のハーブとブレンドされることが多いです。",
+      "oneLine": "バレリアンの根を乾燥させて煮出すカフェインフリーのお茶 — 深い土や木のような香りと苦みがあり、他のハーブとブレンドされることが多いです。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7908,7 +7908,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-sunflower": {
       "name": "ひまわりの花びら",
-      "oneLine": "ひまわりの花びらを乾燥させて淹れるカフェインフリーのお茶で、澄んだ軽い青い香りと穏やかな甘みがあり、ブレンドに黄色を添えます。",
+      "oneLine": "ひまわりの花びらを乾燥させて淹れるカフェインフリーのお茶 — 澄んだ軽い青い香りと穏やかな甘みがあり、ブレンドに黄色を添えます。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7923,7 +7923,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-safflower": {
       "name": "紅花",
-      "oneLine": "紅花とも呼ばれるベニバナの花びらを乾燥させて淹れるカフェインフリーのお茶で、澄んだ穏やかな青い花の香りと穏やかな甘みがあり、ブレンドに黄橙色を添えます。",
+      "oneLine": "紅花とも呼ばれるベニバナの花びらを乾燥させて淹れるカフェインフリーのお茶 — 澄んだ穏やかな青い花の香りと穏やかな甘みがあり、ブレンドに黄橙色を添えます。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7938,7 +7938,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-mallow": {
       "name": "マロウ",
-      "oneLine": "マロウの花と葉を乾燥させて淹れるカフェインフリーのお茶で、紫の花びらが水色を染め、粘液質がまろやかな口当たりを生みます。",
+      "oneLine": "マロウの花と葉を乾燥させて淹れるカフェインフリーのお茶 — 紫の花びらが水色を染め、粘液質がまろやかな口当たりを生みます。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7953,7 +7953,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-jasmine": {
       "name": "ジャスミンの花",
-      "oneLine": "ジャスミンのつぼみを乾燥させて淹れるカフェインフリーのお茶で、澄んだ甘い白い花の香りがあります。ジャスミンで香り付けしたジャスミン緑茶とは異なります。",
+      "oneLine": "ジャスミンのつぼみを乾燥させて淹れるカフェインフリーのお茶 — 澄んだ甘い白い花の香りがあります。ジャスミンで香り付けしたジャスミン緑茶とは異なります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7968,7 +7968,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-orangeblossom": {
       "name": "オレンジブロッサム",
-      "oneLine": "ビターオレンジの木の白い花を乾燥させて淹れるカフェインフリーのお茶で、ネロリのような上品な白い花の香りがカップいっぱいに広がります。",
+      "oneLine": "ビターオレンジの木の白い花を乾燥させて淹れるカフェインフリーのお茶 — ネロリのような上品な白い花の香りがカップいっぱいに広がります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7983,7 +7983,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-linden": {
       "name": "リンデン",
-      "oneLine": "乾燥させたリンデンの花と苞を淹れるヨーロッパのティザンヌで、丸みのある蜂蜜のような花の香りがあります。",
+      "oneLine": "乾燥させたリンデンの花と苞を淹れるヨーロッパのティザンヌ — 丸みのある蜂蜜のような花の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -7998,7 +7998,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-cornflower": {
       "name": "コーンフラワー",
-      "oneLine": "ヨーロッパの麦畑の青い花びらで、ブレンドでは色の目印として使われ、単独では軽く青い味わいです。",
+      "oneLine": "ヨーロッパの麦畑の青い花びら — ブレンドでは色の目印として使われ、単独では軽く青い味わいです。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8013,7 +8013,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-pandanus": {
       "name": "パンダナス（パンダンリーフ）",
-      "oneLine": "東南アジアの台所で使われる乾燥パンダンリーフで、バニラ・ココナッツ・炊きたてのご飯のような甘さが中心です。",
+      "oneLine": "東南アジアの台所で使われる乾燥パンダンリーフ — バニラ・ココナッツ・炊きたてのご飯のような甘さが中心です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g（2–3枚）",
       "rounds": "2煎",
@@ -8028,7 +8028,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-elderflower": {
       "name": "エルダーフラワー",
-      "oneLine": "晩春のエルダーの花を乾燥させたもので、澄んだマスカットのような花の甘さがあります。",
+      "oneLine": "晩春のエルダーの花を乾燥させたもの — 澄んだマスカットのような花の甘さがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8043,7 +8043,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-rosehip": {
       "name": "ローズヒップ",
-      "oneLine": "バラの実を乾燥させたもので、きりっとした酸味と赤橙色の水色があります。",
+      "oneLine": "バラの実を乾燥させたもの — きりっとした酸味と赤橙色の水色があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8058,7 +8058,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-spearmint": {
       "name": "スペアミント",
-      "oneLine": "カルボンが中心のまろやかで甘いミントの葉茶で、ペパーミントよりも丸みのある清涼感があります。",
+      "oneLine": "カルボンが中心のまろやかで甘いミントの葉茶 — ペパーミントよりも丸みのある清涼感があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8073,7 +8073,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-wintermelon": {
       "name": "冬瓜茶",
-      "oneLine": "冬瓜糖のブロックを水に溶かす台湾の昔ながらの飲み物で、キャラメルの甘さが中心です。",
+      "oneLine": "冬瓜糖のブロックを水に溶かす台湾の昔ながらの飲み物 — キャラメルの甘さが中心です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "水500 mlに冬瓜ブロック60 g",
       "rounds": "1煎",
@@ -8088,7 +8088,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-thyme": {
       "name": "タイム",
-      "oneLine": "地中海のタイム（Thymus vulgaris）を抽出したもので、ピリッとして温かみがあり、韓国の百里香とは異なる種です。",
+      "oneLine": "地中海のタイム（Thymus vulgaris）を抽出したもの — ピリッとして温かみがあり、韓国の百里香とは異なる種です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8103,7 +8103,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-tulsi": {
       "name": "トゥルシー（ホーリーバジル）",
-      "oneLine": "乾燥させたトゥルシー（ホーリーバジル）の葉を抽出したもので、クローブや胡椒のような辛みが中心です。",
+      "oneLine": "乾燥させたトゥルシー（ホーリーバジル）の葉を抽出したもの — クローブや胡椒のような辛みが中心です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8118,7 +8118,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-fennel": {
       "name": "フェンネル",
-      "oneLine": "フェンネルの種を抽出したもので、まろやかで甘いアニスやリコリスのような香りがあります。",
+      "oneLine": "フェンネルの種を抽出したもの — まろやかで甘いアニスやリコリスのような香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8133,7 +8133,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-anise": {
       "name": "アニス",
-      "oneLine": "アニスの種を抽出したもので、リコリスのように甘くまろやかです。スターアニスとは異なる植物です。",
+      "oneLine": "アニスの種を抽出したもの — リコリスのように甘くまろやかです。スターアニスとは異なる植物です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8148,7 +8148,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-marigold": {
       "name": "マリーゴールド",
-      "oneLine": "金色の花を抽出したもので、Tagetesとカレンデュラは異なる植物のため、学名を確認してください。",
+      "oneLine": "金色の花を抽出したもの — Tagetesとカレンデュラは異なる植物のため、学名を確認してください。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g（2–3輪）",
       "rounds": "2煎",
@@ -8163,7 +8163,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-sage": {
       "name": "セージ",
-      "oneLine": "地中海のセージの葉を抽出したもので、土のような香りと爽やかさのあるドライな一杯です。",
+      "oneLine": "地中海のセージの葉を抽出したもの — 土のような香りと爽やかさのあるドライな一杯です。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8178,7 +8178,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-lemonverbena": {
       "name": "レモンバーベナ",
-      "oneLine": "南アメリカのレモンバーベナの葉を抽出したもので、レモンドロップのような強い柑橘の香りがあります。",
+      "oneLine": "南アメリカのレモンバーベナの葉を抽出したもの — レモンドロップのような強い柑橘の香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに2 g",
       "rounds": "2煎",
@@ -8193,7 +8193,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-saffron": {
       "name": "サフラン",
-      "oneLine": "乾燥させたクロッカスの雌しべを数本抽出したもので、金色で蜂蜜と干し草のような香りがあります。",
+      "oneLine": "乾燥させたクロッカスの雌しべを数本抽出したもの — 金色で蜂蜜と干し草のような香りがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに0.1 g（10–15本）",
       "rounds": "1煎",
@@ -8208,7 +8208,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-fenugreek": {
       "name": "フェヌグリーク",
-      "oneLine": "フェヌグリークの種を炒って煮出したもので、メープルのような香りに苦みとナッツのような余韻があります。",
+      "oneLine": "フェヌグリークの種を炒って煮出したもの — メープルのような香りに苦みとナッツのような余韻があります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8223,7 +8223,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-rose": {
       "name": "バラのつぼみ茶",
-      "oneLine": "乾燥させたバラのつぼみを抽出したもので、澄んだバラの香りと穏やかな甘みがあります。",
+      "oneLine": "乾燥させたバラのつぼみを抽出したもの — 澄んだバラの香りと穏やかな甘みがあります。",
       "oxidation": "なし・カフェインフリー",
       "ratioNote": "200 mlに4 g",
       "rounds": "2煎",
@@ -8238,7 +8238,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-butterflypea": {
       "name": "バタフライピー",
-      "oneLine": "青い花を浸した飲み物で、酸で紫に変わる色が主役です。",
+      "oneLine": "青い花を浸した飲み物 — 酸で紫に変わる色が主役です。",
       "oxidation": "なし・カフェインなし",
       "ratioNote": "200 mlに花5–6輪",
       "rounds": "2煎",
@@ -8253,7 +8253,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-azores": {
       "name": "アゾレス紅茶",
-      "oneLine": "大西洋の火山島サンミゲル島の紅茶で、澄んだ水色とやさしい麦芽の甘みがあります。",
+      "oneLine": "大西洋の火山島サンミゲル島の紅茶 — 澄んだ水色とやさしい麦芽の甘みがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8269,7 +8269,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-krasnodar": {
       "name": "クラスノダール紅茶",
-      "oneLine": "黒海沿岸ソチ地区の紅茶で、濃い水色、香ばしい麦芽の香り、はっきりした渋みがあります。",
+      "oneLine": "黒海沿岸ソチ地区の紅茶 — 濃い水色、香ばしい麦芽の香り、はっきりした渋みがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8285,7 +8285,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-lankaran": {
       "name": "ランカラン紅茶",
-      "oneLine": "カスピ海沿岸ランカランの紅茶で、濃い水色、麦芽の甘み、しっかりしたボディがあります。",
+      "oneLine": "カスピ海沿岸ランカランの紅茶 — 濃い水色、麦芽の甘み、しっかりしたボディがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8301,7 +8301,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-charleston": {
       "name": "チャールストン紅茶",
-      "oneLine": "アメリカのワドマロー島で育てられる紅茶で、澄んだ水色とやさしい麦芽の甘みがあります。",
+      "oneLine": "アメリカのワドマロー島で育てられる紅茶 — 澄んだ水色とやさしい麦芽の甘みがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8317,7 +8317,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-cascara": {
       "name": "カスカラ",
-      "oneLine": "乾燥させたコーヒーチェリーの皮と果肉を浸した飲み物で、レーズンやハイビスカスのような酸味と甘みがあります。",
+      "oneLine": "乾燥させたコーヒーチェリーの皮と果肉を浸した飲み物 — レーズンやハイビスカスのような酸味と甘みがあります。",
       "oxidation": "酸化なし・カフェイン少なめ",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -8333,7 +8333,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-dandelion": {
       "name": "タンポポ茶",
-      "oneLine": "焙煎したタンポポの根や乾燥した葉を浸した飲み物で、香ばしい焙煎香と苦みがあります。",
+      "oneLine": "焙煎したタンポポの根や乾燥した葉を浸した飲み物 — 香ばしい焙煎香と苦みがあります。",
       "oxidation": "酸化なし・カフェインなし",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8349,7 +8349,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-mogwa": {
       "name": "カリン茶（モグァ）",
-      "oneLine": "カリンのはちみつ漬けや砂糖漬けを熱湯に溶かす韓国の冬の飲み物で、香りが強く、甘酸っぱい味わいです。",
+      "oneLine": "カリンのはちみつ漬けや砂糖漬けを熱湯に溶かす韓国の冬の飲み物 — 香りが強く、甘酸っぱい味わいです。",
       "oxidation": "酸化なし・カフェインなし",
       "ratioNote": "200 mlにシロップ大さじ2",
       "rounds": "1回分",
@@ -8365,7 +8365,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-pine": {
       "name": "松葉茶",
-      "oneLine": "乾燥させた松の新芽を浸した飲み物で、澄んだ松の香りと淡泊な味わいがあります。",
+      "oneLine": "乾燥させた松の新芽を浸した飲み物 — 澄んだ松の香りと淡泊な味わいがあります。",
       "oxidation": "酸化なし・カフェインなし",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8381,7 +8381,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-karigane": {
       "name": "雁ヶ音（かりがね）",
-      "oneLine": "玉露や上質な煎茶の茎から作る日本の茎茶で、甘くやさしい旨みがあり、苦みは少ない茶です。",
+      "oneLine": "玉露や上質な煎茶の茎から作る日本の茎茶 — 甘くやさしい旨みがあり、苦みは少ない茶です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -8397,7 +8397,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark-batabata": {
       "name": "バタバタ茶",
-      "oneLine": "富山県朝日町の黒茶で、夏の葉をカビ発酵させ、煮出して泡立てて飲みます。",
+      "oneLine": "富山県朝日町の黒茶 — 夏の葉をカビ発酵させ、煮出して泡立てて飲みます。",
       "oxidation": "後発酵",
       "ratioNote": "300 mlに5 g",
       "rounds": "2回分",
@@ -8413,7 +8413,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-sayama": {
       "name": "狭山茶",
-      "oneLine": "埼玉県南西部の厚い葉から作る煎茶で、強い仕上げ火入れと力強い味わいが特徴です。",
+      "oneLine": "埼玉県南西部の厚い葉から作る煎茶 — 強い仕上げ火入れと力強い味わいが特徴です。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -8429,7 +8429,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-misiones": {
       "name": "ミシオネス紅茶",
-      "oneLine": "アルゼンチン北東部ミシオネス州の紅茶で、南米を代表する葉茶産地から生まれる濃い水色と麦芽の甘みがあります。",
+      "oneLine": "アルゼンチン北東部ミシオネス州の紅茶 — 南米を代表する葉茶産地から生まれる濃い水色と麦芽の甘みがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8445,7 +8445,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-arunachal": {
       "name": "アルナーチャル・プラデーシュ紅茶",
-      "oneLine": "インド最東端で最も早く日が昇る州の紅茶で、アッサムに隣接する丘陵から生まれる澄んでやさしい葉です。",
+      "oneLine": "インド最東端で最も早く日が昇る州の紅茶 — アッサムに隣接する丘陵から生まれる澄んでやさしい葉です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8461,7 +8461,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-bihar": {
       "name": "ビハール紅茶 CTC",
-      "oneLine": "ガンジス平原のキシャンガンジ産CTC紅茶で、ミルクやスパイスにも負けない強さとしっかりした味わいがあります。",
+      "oneLine": "ガンジス平原のキシャンガンジ産CTC紅茶 — ミルクやスパイスにも負けない強さとしっかりした味わいがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8477,7 +8477,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-himachal": {
       "name": "ヒマーチャル・プラデーシュ紅茶",
-      "oneLine": "雪の山並みの下に広がるカングラ渓谷を中心とする西ヒマラヤの紅茶で、花の香りとやさしい甘みがあります。",
+      "oneLine": "雪の山並みの下に広がるカングラ渓谷を中心とする西ヒマラヤの紅茶 — 花の香りとやさしい甘みがあります。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8493,7 +8493,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-meghalaya": {
       "name": "メーガーラヤ紅茶",
-      "oneLine": "「雲の住処」メーガーラヤの丘陵の紅茶で、地球でも最も雨の多い土地の一つから生まれる澄んだ葉です。",
+      "oneLine": "「雲の住処」メーガーラヤの丘陵の紅茶 — 地球でも最も雨の多い土地の一つから生まれる澄んだ葉です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8509,7 +8509,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-mizoram": {
       "name": "ミゾラム紅茶",
-      "oneLine": "ミャンマー国境に接するミゾラムの山地の紅茶で、小規模生産者が作る澄んだ花の香りの葉です。",
+      "oneLine": "ミャンマー国境に接するミゾラムの山地の紅茶 — 小規模生産者が作る澄んだ花の香りの葉です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8525,7 +8525,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-nagaland": {
       "name": "ナガランド紅茶",
-      "oneLine": "ナガ丘陵の紅茶で、小規模生産者が有機で育てる澄んだ花の香りの葉です。",
+      "oneLine": "ナガ丘陵の紅茶 — 小規模生産者が有機で育てる澄んだ花の香りの葉です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8541,7 +8541,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-tripura": {
       "name": "トリプラ紅茶 CTC",
-      "oneLine": "バングラデシュ国境の低い丘陵産CTC紅茶で、1世紀の歴史を持つ茶の土地から生まれる濃くしっかりした味わいです。",
+      "oneLine": "バングラデシュ国境の低い丘陵産CTC紅茶 — 1世紀の歴史を持つ茶の土地から生まれる濃くしっかりした味わいです。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8557,7 +8557,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black-uttarakhand": {
       "name": "ウッタラーカンド紅茶",
-      "oneLine": "ガンジス川が始まるウッタラーカンドの紅茶で、よみがえったヒマラヤ高地の茶園から生まれる澄んだ花の香りの葉です。",
+      "oneLine": "ガンジス川が始まるウッタラーカンドの紅茶 — よみがえったヒマラヤ高地の茶園から生まれる澄んだ花の香りの葉です。",
       "oxidation": "100%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8573,7 +8573,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-uji": {
       "name": "宇治茶",
-      "oneLine": "京都南部の宇治川の霧に育まれた香り高い銘茶で、「香りは宇治」と称される日本三大茶の一つです。",
+      "oneLine": "京都南部の宇治川の霧に育まれた香り高い銘茶 — 「香りは宇治」と称される日本三大茶の一つです。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -8589,7 +8589,7 @@ window.TEAFaiDataJa = (function () {
     },
     "green-shizuoka": {
       "name": "静岡茶",
-      "oneLine": "日本の茶生産の中心地から生まれる鮮やかな色の煎茶で、「色は静岡」と称される日本三大茶の一つです。",
+      "oneLine": "日本の茶生産の中心地から生まれる鮮やかな色の煎茶 — 「色は静岡」と称される日本三大茶の一つです。",
       "oxidation": "0%",
       "ratioNote": "200 mlに3 g",
       "rounds": "2–3煎",
@@ -8605,7 +8605,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-geranium": {
       "name": "ゼラニウム",
-      "oneLine": "香りのあるゼラニウムの葉を浸した飲み物で、バラ、レモン、ハーブの爽やかさがあります。本物のフウロソウ属ではありません。",
+      "oneLine": "香りのあるゼラニウムの葉を浸した飲み物 — バラ、レモン、ハーブの爽やかさがあります。本物のフウロソウ属ではありません。",
       "oxidation": "なし・カフェインなし",
       "ratioNote": "200 mlに2 g（葉2–3枚）",
       "rounds": "2煎",
@@ -8621,7 +8621,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-yaupon": {
       "name": "ヤポン",
-      "oneLine": "北米の先住民族が長く飲んできたカフェインを含むモチノキの葉茶で、マテの近縁種であり、青い香りとやさしい甘みがあり渋みは少ない茶です。",
+      "oneLine": "北米の先住民族が長く飲んできたカフェインを含むモチノキの葉茶 — マテの近縁種であり、青い香りとやさしい甘みがあり渋みは少ない茶です。",
       "oxidation": "なし・カフェインを含む",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8637,7 +8637,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-guayusa": {
       "name": "グアユサ",
-      "oneLine": "エクアドル・アマゾンのカフェインを含む葉茶で、マテやヤポンの近縁種であり、渋みがなくまろやかでやさしい甘みがあります。",
+      "oneLine": "エクアドル・アマゾンのカフェインを含む葉茶 — マテやヤポンの近縁種であり、渋みがなくまろやかでやさしい甘みがあります。",
       "oxidation": "なし・カフェイン多め",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8653,7 +8653,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-coffee-leaf": {
       "name": "コーヒーリーフティー",
-      "oneLine": "豆ではなくコーヒーの葉で淹れる茶で、コーヒーの風味はほとんどなく、緑茶のような澄んだ青い甘みがあります。",
+      "oneLine": "豆ではなくコーヒーの葉で淹れる茶 — コーヒーの風味はほとんどなく、緑茶のような澄んだ青い甘みがあります。",
       "oxidation": "なし・カフェイン少なめ",
       "ratioNote": "200 mlに3 g",
       "rounds": "2煎",
@@ -8669,7 +8669,7 @@ window.TEAFaiDataJa = (function () {
     },
     "etc-cacao": {
       "name": "カカオティー",
-      "oneLine": "カカオの殻やカカオニブで淹れる茶で、香ばしいチョコレートのような香りがあり、甘みはほとんどなくカフェインも少ない茶です。",
+      "oneLine": "カカオの殻やカカオニブで淹れる茶 — 香ばしいチョコレートのような香りがあり、甘みはほとんどなくカフェインも少ない茶です。",
       "oxidation": "なし・カフェイン少なめ",
       "ratioNote": "200 mlに5 g",
       "rounds": "2煎",
@@ -8685,7 +8685,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-nurungji": {
       "name": "ヌルンジ",
-      "oneLine": "鍋で焦がしたご飯を煮出した飲み物で、焼き米の香ばしさと穏やかな甘みがあります。",
+      "oneLine": "鍋で焦がしたご飯を煮出した飲み物 — 焼き米の香ばしさと穏やかな甘みがあります。",
       "oxidation": "なし・カフェインなし",
       "ratioNote": "500 mlにヌルンジ30 g",
       "rounds": "2煎",
@@ -8701,7 +8701,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-angelica": {
       "name": "アンジェリカ",
-      "oneLine": "アンジェリカの根の煎じ茶で、甘く刺激的なハーブの香りがあります。種の区別が必要です。",
+      "oneLine": "アンジェリカの根の煎じ茶 — 甘く刺激的なハーブの香りがあります。種の区別が必要です。",
       "oxidation": "なし・カフェインなし",
       "ratioNote": "500 mlに5 g",
       "rounds": "2煎",
@@ -8717,7 +8717,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-camellia": {
       "name": "椿",
-      "oneLine": "乾燥させた椿の花を浸した飲み物で、淡いピンク色の水色とやさしい花の香りがあります。葉茶ではありません。",
+      "oneLine": "乾燥させた椿の花を浸した飲み物 — 淡いピンク色の水色とやさしい花の香りがあります。葉茶ではありません。",
       "oxidation": "なし・カフェインなし",
       "ratioNote": "300 mlに2 g（花2–3輪）",
       "rounds": "2煎",
@@ -8733,7 +8733,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-magnolia": {
       "name": "木蓮",
-      "oneLine": "乾燥させた木蓮のつぼみを淹れ、清涼感のあるピリッとした花の香りが楽しめる。",
+      "oneLine": "乾燥させた木蓮のつぼみを淹れ — 清涼感のあるピリッとした花の香りが楽しめる。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "2 g（3–4個のつぼみ）に対して300 ml",
       "rounds": "2煎",
@@ -8749,7 +8749,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-cherryblossom": {
       "name": "桜花",
-      "oneLine": "塩漬け桜を湯で開かせ、淡い桃色の花と穏やかな塩味が楽しめる。",
+      "oneLine": "塩漬け桜を湯で開かせ — 淡い桃色の花と穏やかな塩味が楽しめる。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "塩漬け花3 g（2–3輪）に対して200 ml",
       "rounds": "2煎",
@@ -8765,7 +8765,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-loquat": {
       "name": "枇杷",
-      "oneLine": "乾燥させた枇杷の葉を煎じ、素朴で澄んだ味わいの奥にわずかな苦みがある。",
+      "oneLine": "乾燥させた枇杷の葉を煎じ — 素朴で澄んだ味わいの奥にわずかな苦みがある。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "3 gに対して500 ml",
       "rounds": "2煎",
@@ -8781,7 +8781,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-cinnamon": {
       "name": "シナモン",
-      "oneLine": "シナモンの樹皮を煎じ、甘くピリッとした香りがする。カシアとセイロンは異なる種である。",
+      "oneLine": "シナモンの樹皮を煎じ、甘くピリッとした香りがする — カシアとセイロンは異なる種である。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "5 g（スティック1本）に対して500 ml",
       "rounds": "2煎",
@@ -8797,7 +8797,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-tamarind": {
       "name": "タマリンド",
-      "oneLine": "タマリンドの果肉を水に溶かし、まず酸味が来て後から甘みが広がる。",
+      "oneLine": "タマリンドの果肉を水に溶かし — まず酸味が来て後から甘みが広がる。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "果肉10 gに対して500 ml",
       "rounds": "2煎",
@@ -8813,7 +8813,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-marjoram": {
       "name": "マジョラム",
-      "oneLine": "マジョラムの葉を淹れ、甘く温かみのあるハーブの香りがする。オレガノとは異なる種である。",
+      "oneLine": "マジョラムの葉を淹れ、甘く温かみのあるハーブの香りがする — オレガノとは異なる種である。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "2 gに対して200 ml",
       "rounds": "2煎",
@@ -8829,7 +8829,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-acacia": {
       "name": "アカシア",
-      "oneLine": "乾燥させたニセアカシアの花を淹れ、はちみつのような甘い花の香りがする。本来のアカシアではない。",
+      "oneLine": "乾燥させたニセアカシアの花を淹れ、はちみつのような甘い花の香りがする — 本来のアカシアではない。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "2 gに対して300 ml",
       "rounds": "2煎",
@@ -8845,7 +8845,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-edelweiss": {
       "name": "エーデルワイス",
-      "oneLine": "栽培されたエーデルワイスの花を淹れ、素朴で澄んだ味わいに軽い花の香りがある。",
+      "oneLine": "栽培されたエーデルワイスの花を淹れ — 素朴で澄んだ味わいに軽い花の香りがある。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "2 gに対して300 ml",
       "rounds": "2煎",
@@ -8861,7 +8861,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-osmanthus": {
       "name": "金木犀",
-      "oneLine": "金木犀の花だけを淹れ、杏や桃のような甘い花の香りがする。",
+      "oneLine": "金木犀の花だけを淹れ — 杏や桃のような甘い花の香りがする。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花2 g（小さじ2杯）に対して300 ml",
       "rounds": "3煎",
@@ -8877,7 +8877,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-celosia": {
       "name": "ケイトウ",
-      "oneLine": "乾燥させたケイトウの花を淹れ、淡い桃色の茶液で澄んだ素朴な味わいである。",
+      "oneLine": "乾燥させたケイトウの花を淹れ — 淡い桃色の茶液で澄んだ素朴な味わいである。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花3 gに対して300 ml",
       "rounds": "3煎",
@@ -8893,7 +8893,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-violet": {
       "name": "スミレ",
-      "oneLine": "乾燥させたスミレの花を淹れ、紫色の茶液が酸で桃色に変化する。",
+      "oneLine": "乾燥させたスミレの花を淹れ — 紫色の茶液が酸で桃色に変化する。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花2 gに対して300 ml",
       "rounds": "3煎",
@@ -8909,7 +8909,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-iris": {
       "name": "アイリス",
-      "oneLine": "アイリスは通常お茶として飲まれず、本項目は百科事典的な記録のためのものである。",
+      "oneLine": "アイリスは通常お茶として飲まれず — 本項目は百科事典的な記録のためのものである。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花2 gに対して300 ml",
       "rounds": "2煎",
@@ -8925,7 +8925,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-pansy": {
       "name": "パンジー",
-      "oneLine": "食用栽培されたパンジーの花を淹れ、色の面白さと穏やかな香りが楽しめる。",
+      "oneLine": "食用栽培されたパンジーの花を淹れ — 色の面白さと穏やかな香りが楽しめる。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花2 gに対して300 ml",
       "rounds": "3煎",
@@ -8941,7 +8941,7 @@ window.TEAFaiDataJa = (function () {
     },
     "herb-freesia": {
       "name": "フリージア",
-      "oneLine": "フリージアは通常お茶として飲まれず、本項目は百科事典的な記録のためのものである。",
+      "oneLine": "フリージアは通常お茶として飲まれず — 本項目は百科事典的な記録のためのものである。",
       "oxidation": "なし · カフェインフリー",
       "ratioNote": "花2 gに対して300 ml",
       "rounds": "2煎",
@@ -9012,7 +9012,7 @@ window.TEAFaiDataJa = (function () {
     },
     "oolong": {
       "name": "烏龍茶",
-      "oneLine": "半発酵の技：ちょうど望むところで止めること。",
+      "oneLine": "半発酵の茶 — ちょうど望むところで止める技。",
       "oxidation": "15–70%",
       "ratioNote": "蓋碗では110 mlに5–7 g、西洋式のカップでは300 mlに5 g",
       "rounds": "7–10煎",
@@ -9030,7 +9030,7 @@ window.TEAFaiDataJa = (function () {
     },
     "black": {
       "name": "紅茶",
-      "oneLine": "完全に酸化させた茶。赤い色と、ミルクを受け止める強さはここから生まれる。",
+      "oneLine": "完全に酸化させた茶 — 赤い色と、ミルクを受け止める強さはここから生まれる。",
       "oxidation": "80–95%",
       "ratioNote": "ミルクティーには、濃いめに200 mlに5 gを使う",
       "rounds": "1–2煎",
@@ -9049,7 +9049,7 @@ window.TEAFaiDataJa = (function () {
     },
     "dark": {
       "name": "黒茶・プーアル茶",
-      "oneLine": "ここでは時間は賞味期限ではなく、材料である。",
+      "oneLine": "ここでは時間は賞味期限ではなく — 材料である。",
       "oxidation": "後発酵",
       "ratioNote": "蓋碗または宜興の急須で100 mlに5 g、洗茶を1、2回行う",
       "rounds": "8煎以上",
@@ -9067,7 +9067,7 @@ window.TEAFaiDataJa = (function () {
     },
     "blend": {
       "name": "花茶・ブレンド茶",
-      "oneLine": "異なる茶園の葉を混ぜる、あるいは香りをつけて、ひとつの完成した味わいを作る。",
+      "oneLine": "異なる茶園の葉を混ぜる — あるいは香りをつけて、ひとつの完成した味わいを作る。",
       "oxidation": "ベースにより異なる",
       "ratioNote": "200 mlに2–3 g——ティーバッグ約1個分",
       "rounds": "1–2煎",
@@ -9159,4 +9159,4 @@ window.TEAFaiDataJa = (function () {
 })();
 
 /* i18n-polish overlay (2026-12-18): 미진한 번역 필드·원산지명 보완 */
-(function(){var D=window.TEAFaiData;if(!D)return;var F={};var C={};var G={"green":{"brewTip":"沸騰したお湯を一度別のカップに移すと、80℃ほどになります。葉を入れたら離れず、時間が来た瞬間に取り出してください。","flavor":"アミノ酸の旨み、カテキンのほのかな渋み、クロロフィルの青々しさが釣り合うと、「口の中に春がある」と言われます。釜炒りは炒り大豆や焼いた穀物寄り、蒸しは海藻や刈りたての草寄りです。","keep":"賞味期限より製造日を見てください。理想は製造から6か月以内、開封から1か月以内。遮光・窒素充填のアルミ袋を選び、小さな密閉缶に入れて冷蔵庫の野菜室など、においのない場所で保存します。","keywords":"龍井茶 煎茶 抹茶 河東 宝城 済州 雨前 細雀 釜炒り 蒸し 旨み longjing sencha matcha","name":"緑茶","oneLine":"すべては摘んでから24時間以内に決まる——時間との競争です。","oxidation":"0%","pairing":"刺身、寿司、白身魚の焼き物、ナムル、豆腐。脂の多い肉やクリームたっぷりのデザートとはぶつかります。合わせるなら、ナッツや薬果のような低脂肪の甘いものがよいでしょう。","process":"萎凋 → 殺青（釜炒りまたは蒸し）→ 揉捻 → 乾燥。酸化の工程はありません。釜炒りは香ばしくナッツのような甘みを、蒸しは海藻のような香りと旨みを残します。","ratioNote":"150mlに2〜3g——小さじ山盛りより少し多め","rounds":"3〜4煎","steepBasis":"基本は、1煎目1〜1分半、2煎目30秒、3煎目1分。時間が来たらすぐに葉を取り出します。","varieties":["西湖龍井","煎茶・抹茶・玉露","河東・宝城・済州の緑茶"]},"white":{"brewTip":"葉が浮くので、先にお湯を注いでから葉を入れるか、30秒後に茶さじでそっと混ぜます。白毫銀針は80〜85℃、寿眉は90℃が向いています。","flavor":"水色はごく淡い杏色で、香りはスズランやライラックに近いもの。渋みはほとんどなく、甘みが長く続きます。1〜2年でナツメや蜂蜜、3年から薬香、5〜7年で深い琥珀色になります。","keep":"直射日光を避け、湿度50〜60%の常温で。冷蔵庫は湿気・におい・開けるたびの結露があるので避けてください。初心者は密封が安全です。名前より葉を見て、銀色の産毛と均一な色を確かめましょう。","keywords":"白毫銀針 白牡丹 寿眉 貢眉 老白茶 月光白 政和 福鼎 ナツメ 薬香 silver needle","name":"白茶","oneLine":"萎凋して乾かすだけ——だから葉の質がそのまま表れます。","oxidation":"5〜10%","pairing":"白毫銀針にはナッツ、ナツメ、栗。白牡丹には淡白な魚や鶏肉。寿眉にはチヂミ、揚げ物、肉。熟成白茶をナツメと陳皮で煮出せば、冬の夜を温めます。","process":"萎凋 → 乾燥。揉捻も殺青も、意図的な酸化もありません。24〜48時間の自然萎凋のあと、40〜50℃の低温でゆっくり乾かし、保存中もごく緩やかな酸化が続きます。","ratioNote":"白毫銀針は3g、寿眉のように葉が厚いものは4g","rounds":"4〜5煎","steepBasis":"基本は、1煎目1分半〜2分、2煎目1分、3煎目2分。苦みはゆっくりしか出ません。","varieties":["白毫銀針（芽のみ）","白牡丹（一芯二葉）","寿眉・貢眉（葉）","雲南月光白"]},"yellow":{"brewTip":"80〜85℃。沸騰したお湯を直接注がず、一度別のカップに移します。葉が浮いたら、30秒後にそっと沈めてください。","flavor":"緑茶の清々しさと白茶のやわらかさが出会う味。炒った穀物、バター、茹でとうもろこしで、渋みはほとんどありません。水色は淡い黄色です。","keep":"開封から1か月以内。黄変した葉は湿気を嫌うので、密封して冷やし、密封したまま常温に戻してください。","keywords":"黄茶 悶黄 君山銀針 蒙頂黄芽 霍山 六大茶類 希少","name":"黄茶","oneLine":"密封して黄変させる一工程が、六大茶類で最もやわらかな甘みと、最も希少な存在を生みます。","oxidation":"10〜20%","pairing":"蒸し魚、お粥、卵料理、銀杏、ナッツ。辛い食べ物は香りを埋めてしまいます。","process":"殺青（釜炒りまたは蒸し）→ 悶黄（密封黄変）→ 乾燥。殺青した葉を温かいうちに積んで自ら黄変させます。その休ませる工程こそが黄茶を作ります。","ratioNote":"200mlに3g、グラスでは先にお湯を","rounds":"3〜4煎","steepBasis":"基本は80〜85℃で1〜1分半、次に1分、次に1〜1分半。熱すぎると黄変の甘みが消えます。","varieties":["君山銀針（君山島）","蒙頂黄芽（四川・蒙頂山）","霍山黄芽（安徽・霍山）"]},"oolong":{"brewTip":"1煎目は洗茶として捨てます。ほこりを落とし、葉を温めます。固く丸まった茶は1煎目でしっかり開く必要があるので、30秒〜1分置いてください。","flavor":"東方美人は蜂蜜と熟した桃、高山茶は蘭とクリームのような清涼感、武夷岩茶はミネラルな「岩韻」の上に炒った穀物とカカオ、鉄観音は蘭の香りと最後にほのかな渋み。","keep":"酸化の軽いタイプは開封後密封して冷蔵または冷凍。強く焙煎した武夷岩茶や伝統的な鉄観音は常温でよく保ちます。使い終わった葉はその日のうちに再び淹れてください。","keywords":"東方美人 高山茶 阿里山 杉林渓 梨山 武夷岩茶 大紅袍 鉄観音 揺青 焙煎 岩韻","name":"烏龍茶","oneLine":"半発酵の芸術——ちょうど望むところで止めることです。","oxidation":"15〜70%","pairing":"焼き肉、チーズ、果物。烏龍ミルクティーは鉄観音8gを200ml・95℃で4分、牛乳150ml。烏龍ハイボールは烏龍茶60ml、ウイスキー45ml、ソーダ90ml。","process":"萎凋 → 揺青（4〜8回以上）→ 殺青 → 揉捻 → 乾燥 → 焙煎。葉同士が擦れて傷ついた縁から酸化する「緑葉紅鑲辺」が烏龍茶の核心です。","ratioNote":"蓋碗110mlに5〜7g、西洋式カップ300mlに5g","rounds":"7〜10煎","steepBasis":"基本は1煎目30秒〜1分、その後20秒、30秒、45秒と少しずつ長く。短く何度もが原則です。","varieties":["東方美人","台湾高山茶（阿里山・杉林渓・梨山）","武夷岩茶（大紅袍・水仙・肉桂）","安渓鉄観音"]},"black":{"brewTip":"お湯は沸きたてでなければなりません。5分を超えると渋みが急に増すので、時間通りに葉を取り出してください。ティーバッグは入れたらかき混ぜないでください。","flavor":"ダージリンはぶどう、花、杏。アッサムはモルトと重いボディ。ウバはメントールのような清涼感。祁門はバラ、蘭、ダークチョコレート。ラプサンスーチョンは松煙の香りです。","keep":"製造日を確認し、1年を目安に。光・空気・においを避ける不透明な密封缶に入れ、スパイスやコーヒーから離してください。","keywords":"ダージリン アッサム ウバ 祁門 ラプサンスーチョン ゴールデンチップ CTC オーソドックス ミルクティー スコーン 煙","name":"紅茶","oneLine":"完全に酸化させた茶。赤い色と、ミルクを受け止める力はここから生まれます。","oxidation":"80〜95%","pairing":"ダージリンにはスコーンとフルーツタルト。アッサムにはクリームチーズベーグル、バタートースト、チョコレートケーキ。祁門にはダークチョコレート。","process":"萎凋 → 揉捻 → 酸化（22〜26℃、湿度90%で2〜4時間）→ 乾燥（100℃以上の熱風で水分3%まで）。要は揉捻です。細胞を壊してカテキンを酸素に触れさせます。","ratioNote":"ミルクティーには200mlに5gで濃いめに","rounds":"1〜2煎","steepBasis":"基本は3〜5分、1〜2煎。2煎目は同じ葉で1分長く。3煎目からは渋みが香りを上回ります。","varieties":["ダージリン（マスカテル）","アッサム（モルト、CTC）","ウバ（清涼感）","祁門","ラプサンスーチョン（燻製）"]},"dark":{"brewTip":"葉が固く圧されているので、沸騰したお湯と何煎も必要です。餅茶をナイフで削らず、茶針で筋に沿ってほぐしてください。","flavor":"茶褐素が作る土のような香りの奥に、ナツメのような甘みとやわらかな質感があります。生茶は5年でドライフルーツと蜂蜜、10年でナツメと薬草、20年で漢方薬局と古い木の引き出しのようになります。","keep":"20〜25℃、湿度60〜70%、空気が動き異臭のない場所。冷蔵庫は絶対に避けてください。生茶は少し空気を好み、熟茶は密封できます。","keywords":"プーアル 生茶 熟茶 渥堆 茶褐素 勐海 易武 景邁 六堡 宜興 洗茶 食後","name":"黒茶・プーアル茶","oneLine":"ここでは時間は賞味期限ではなく、材料です。","oxidation":"後発酵","pairing":"こってりした食事、中華料理、肉のあとによく合います。空腹時は避け、食後30分が心地よいでしょう。濃い熟茶に牛乳と練乳を加えればプーアルミルクティーになります。","process":"生茶：萎凋 → 殺青 → 揉捻 → 乾燥 → 圧製、その後自然な後発酵。熟茶は渥堆を加えます。水分30〜40%に湿らせた葉を1メートル積み、50〜65℃で40〜70日発酵させます。","ratioNote":"蓋碗または宜興壺100mlに5g、洗茶1〜2回","rounds":"8煎以上","steepBasis":"基本は1煎目15〜20秒、その後5秒ずつ長くして8〜10煎。沸騰したお湯で10〜20秒、1〜2回洗茶します。","varieties":["生プーアルと熟プーアル","勐海・易武・景邁","六堡茶","千両茶"]},"blend":{"brewTip":"バッグを水に浸けっぱなしにせず、時間通りに取り出してください。でないと香りが鈍くなります。","flavor":"ベース茶が骨格を作り、ベルガモット、花、果物がその上に重なります。ブレンドは単一茶園の個性より、バランスと安定を目指します。","keep":"香りが要です。暗くにおいのない場所に密閉し、香り付けブレンドは開封から3〜6か月以内に飲んでください。","keywords":"ブレンド アールグレイ ブレックファスト 花茶 香り付け ミルクティー ベース","name":"花茶・ブレンド茶","oneLine":"違う茶園の葉を混ぜ——あるいは香り付けして——一つの完成した味を作ります。","oxidation":"ベースにより異なる","pairing":"ミルクティーやデザートと幅広く合います。強く香り付けしたブレンドは、食べ物なしでそれだけで完成します。","process":"ブレンドは産地や等級の違う葉を比率で混ぜ、香り付けは花・果物・香料を重ねます。両方を使う茶も多くあります。アールグレイと朝食ブレンドが古典です。","ratioNote":"200mlに2〜3g——ティーバッグ約1個分","rounds":"1〜2煎","steepBasis":"ベース茶から始めます。紅茶ベースは95℃で3分、緑茶ベースは80℃で2分。","varieties":["アールグレイ","イングリッシュブレックファスト","香港ブレンド"]}};D.TEAS.forEach(function(t){var o=F[t.id];if(o){t["ja"]=t["ja"]||{};Object.assign(t["ja"],o)}});if(D.GROUPS)D.GROUPS.forEach(function(g){var o=G[g.id];if(o)g["ja"]=o});if(D.origin)Object.keys(D.origin).forEach(function(id){var c=D.origin[id];if(c&&C[c.code])c["ja"]=C[c.code]});})();
+(function(){var D=window.TEAFaiData;if(!D)return;var F={};var C={};var G={"green":{"brewTip":"沸騰したお湯を一度別のカップに移すと、80℃ほどになります。葉を入れたら離れず、時間が来た瞬間に取り出してください。","flavor":"アミノ酸の旨み、カテキンのほのかな渋み、クロロフィルの青々しさが釣り合うと、「口の中に春がある」と言われます。釜炒りは炒り大豆や焼いた穀物寄り、蒸しは海藻や刈りたての草寄りです。","keep":"賞味期限より製造日を見てください。理想は製造から6か月以内、開封から1か月以内。遮光・窒素充填のアルミ袋を選び、小さな密閉缶に入れて冷蔵庫の野菜室など、においのない場所で保存します。","keywords":"龍井茶 煎茶 抹茶 河東 宝城 済州 雨前 細雀 釜炒り 蒸し 旨み longjing sencha matcha","name":"緑茶","oneLine":"すべては摘んでから24時間以内に決まる——時間との競争です。","oxidation":"0%","pairing":"刺身、寿司、白身魚の焼き物、ナムル、豆腐。脂の多い肉やクリームたっぷりのデザートとはぶつかります。合わせるなら、ナッツや薬果のような低脂肪の甘いものがよいでしょう。","process":"萎凋 → 殺青（釜炒りまたは蒸し）→ 揉捻 → 乾燥。酸化の工程はありません。釜炒りは香ばしくナッツのような甘みを、蒸しは海藻のような香りと旨みを残します。","ratioNote":"150mlに2〜3g——小さじ山盛りより少し多め","rounds":"3〜4煎","steepBasis":"基本は、1煎目1〜1分半、2煎目30秒、3煎目1分。時間が来たらすぐに葉を取り出します。","varieties":["西湖龍井","煎茶・抹茶・玉露","河東・宝城・済州の緑茶"]},"white":{"brewTip":"葉が浮くので、先にお湯を注いでから葉を入れるか、30秒後に茶さじでそっと混ぜます。白毫銀針は80〜85℃、寿眉は90℃が向いています。","flavor":"水色はごく淡い杏色で、香りはスズランやライラックに近いもの。渋みはほとんどなく、甘みが長く続きます。1〜2年でナツメや蜂蜜、3年から薬香、5〜7年で深い琥珀色になります。","keep":"直射日光を避け、湿度50〜60%の常温で。冷蔵庫は湿気・におい・開けるたびの結露があるので避けてください。初心者は密封が安全です。名前より葉を見て、銀色の産毛と均一な色を確かめましょう。","keywords":"白毫銀針 白牡丹 寿眉 貢眉 老白茶 月光白 政和 福鼎 ナツメ 薬香 silver needle","name":"白茶","oneLine":"萎凋して乾かすだけ——だから葉の質がそのまま表れます。","oxidation":"5〜10%","pairing":"白毫銀針にはナッツ、ナツメ、栗。白牡丹には淡白な魚や鶏肉。寿眉にはチヂミ、揚げ物、肉。熟成白茶をナツメと陳皮で煮出せば、冬の夜を温めます。","process":"萎凋 → 乾燥。揉捻も殺青も、意図的な酸化もありません。24〜48時間の自然萎凋のあと、40〜50℃の低温でゆっくり乾かし、保存中もごく緩やかな酸化が続きます。","ratioNote":"白毫銀針は3g、寿眉のように葉が厚いものは4g","rounds":"4〜5煎","steepBasis":"基本は、1煎目1分半〜2分、2煎目1分、3煎目2分。苦みはゆっくりしか出ません。","varieties":["白毫銀針（芽のみ）","白牡丹（一芯二葉）","寿眉・貢眉（葉）","雲南月光白"]},"yellow":{"brewTip":"80〜85℃。沸騰したお湯を直接注がず、一度別のカップに移します。葉が浮いたら、30秒後にそっと沈めてください。","flavor":"緑茶の清々しさと白茶のやわらかさが出会う味。炒った穀物、バター、茹でとうもろこしで、渋みはほとんどありません。水色は淡い黄色です。","keep":"開封から1か月以内。黄変した葉は湿気を嫌うので、密封して冷やし、密封したまま常温に戻してください。","keywords":"黄茶 悶黄 君山銀針 蒙頂黄芽 霍山 六大茶類 希少","name":"黄茶","oneLine":"密封して黄変させる一工程が — 六大茶類で最もやわらかな甘みと、最も希少な存在を生みます。","oxidation":"10〜20%","pairing":"蒸し魚、お粥、卵料理、銀杏、ナッツ。辛い食べ物は香りを埋めてしまいます。","process":"殺青（釜炒りまたは蒸し）→ 悶黄（密封黄変）→ 乾燥。殺青した葉を温かいうちに積んで自ら黄変させます。その休ませる工程こそが黄茶を作ります。","ratioNote":"200mlに3g、グラスでは先にお湯を","rounds":"3〜4煎","steepBasis":"基本は80〜85℃で1〜1分半、次に1分、次に1〜1分半。熱すぎると黄変の甘みが消えます。","varieties":["君山銀針（君山島）","蒙頂黄芽（四川・蒙頂山）","霍山黄芽（安徽・霍山）"]},"oolong":{"brewTip":"1煎目は洗茶として捨てます。ほこりを落とし、葉を温めます。固く丸まった茶は1煎目でしっかり開く必要があるので、30秒〜1分置いてください。","flavor":"東方美人は蜂蜜と熟した桃、高山茶は蘭とクリームのような清涼感、武夷岩茶はミネラルな「岩韻」の上に炒った穀物とカカオ、鉄観音は蘭の香りと最後にほのかな渋み。","keep":"酸化の軽いタイプは開封後密封して冷蔵または冷凍。強く焙煎した武夷岩茶や伝統的な鉄観音は常温でよく保ちます。使い終わった葉はその日のうちに再び淹れてください。","keywords":"東方美人 高山茶 阿里山 杉林渓 梨山 武夷岩茶 大紅袍 鉄観音 揺青 焙煎 岩韻","name":"烏龍茶","oneLine":"半発酵の芸術——ちょうど望むところで止めることです。","oxidation":"15〜70%","pairing":"焼き肉、チーズ、果物。烏龍ミルクティーは鉄観音8gを200ml・95℃で4分、牛乳150ml。烏龍ハイボールは烏龍茶60ml、ウイスキー45ml、ソーダ90ml。","process":"萎凋 → 揺青（4〜8回以上）→ 殺青 → 揉捻 → 乾燥 → 焙煎。葉同士が擦れて傷ついた縁から酸化する「緑葉紅鑲辺」が烏龍茶の核心です。","ratioNote":"蓋碗110mlに5〜7g、西洋式カップ300mlに5g","rounds":"7〜10煎","steepBasis":"基本は1煎目30秒〜1分、その後20秒、30秒、45秒と少しずつ長く。短く何度もが原則です。","varieties":["東方美人","台湾高山茶（阿里山・杉林渓・梨山）","武夷岩茶（大紅袍・水仙・肉桂）","安渓鉄観音"]},"black":{"brewTip":"お湯は沸きたてでなければなりません。5分を超えると渋みが急に増すので、時間通りに葉を取り出してください。ティーバッグは入れたらかき混ぜないでください。","flavor":"ダージリンはぶどう、花、杏。アッサムはモルトと重いボディ。ウバはメントールのような清涼感。祁門はバラ、蘭、ダークチョコレート。ラプサンスーチョンは松煙の香りです。","keep":"製造日を確認し、1年を目安に。光・空気・においを避ける不透明な密封缶に入れ、スパイスやコーヒーから離してください。","keywords":"ダージリン アッサム ウバ 祁門 ラプサンスーチョン ゴールデンチップ CTC オーソドックス ミルクティー スコーン 煙","name":"紅茶","oneLine":"完全に酸化させた茶 — 赤い色と、ミルクを受け止める力はここから生まれます。","oxidation":"80〜95%","pairing":"ダージリンにはスコーンとフルーツタルト。アッサムにはクリームチーズベーグル、バタートースト、チョコレートケーキ。祁門にはダークチョコレート。","process":"萎凋 → 揉捻 → 酸化（22〜26℃、湿度90%で2〜4時間）→ 乾燥（100℃以上の熱風で水分3%まで）。要は揉捻です。細胞を壊してカテキンを酸素に触れさせます。","ratioNote":"ミルクティーには200mlに5gで濃いめに","rounds":"1〜2煎","steepBasis":"基本は3〜5分、1〜2煎。2煎目は同じ葉で1分長く。3煎目からは渋みが香りを上回ります。","varieties":["ダージリン（マスカテル）","アッサム（モルト、CTC）","ウバ（清涼感）","祁門","ラプサンスーチョン（燻製）"]},"dark":{"brewTip":"葉が固く圧されているので、沸騰したお湯と何煎も必要です。餅茶をナイフで削らず、茶針で筋に沿ってほぐしてください。","flavor":"茶褐素が作る土のような香りの奥に、ナツメのような甘みとやわらかな質感があります。生茶は5年でドライフルーツと蜂蜜、10年でナツメと薬草、20年で漢方薬局と古い木の引き出しのようになります。","keep":"20〜25℃、湿度60〜70%、空気が動き異臭のない場所。冷蔵庫は絶対に避けてください。生茶は少し空気を好み、熟茶は密封できます。","keywords":"プーアル 生茶 熟茶 渥堆 茶褐素 勐海 易武 景邁 六堡 宜興 洗茶 食後","name":"黒茶・プーアル茶","oneLine":"ここでは時間は賞味期限ではなく — 材料です。","oxidation":"後発酵","pairing":"こってりした食事、中華料理、肉のあとによく合います。空腹時は避け、食後30分が心地よいでしょう。濃い熟茶に牛乳と練乳を加えればプーアルミルクティーになります。","process":"生茶：萎凋 → 殺青 → 揉捻 → 乾燥 → 圧製、その後自然な後発酵。熟茶は渥堆を加えます。水分30〜40%に湿らせた葉を1メートル積み、50〜65℃で40〜70日発酵させます。","ratioNote":"蓋碗または宜興壺100mlに5g、洗茶1〜2回","rounds":"8煎以上","steepBasis":"基本は1煎目15〜20秒、その後5秒ずつ長くして8〜10煎。沸騰したお湯で10〜20秒、1〜2回洗茶します。","varieties":["生プーアルと熟プーアル","勐海・易武・景邁","六堡茶","千両茶"]},"blend":{"brewTip":"バッグを水に浸けっぱなしにせず、時間通りに取り出してください。でないと香りが鈍くなります。","flavor":"ベース茶が骨格を作り、ベルガモット、花、果物がその上に重なります。ブレンドは単一茶園の個性より、バランスと安定を目指します。","keep":"香りが要です。暗くにおいのない場所に密閉し、香り付けブレンドは開封から3〜6か月以内に飲んでください。","keywords":"ブレンド アールグレイ ブレックファスト 花茶 香り付け ミルクティー ベース","name":"花茶・ブレンド茶","oneLine":"違う茶園の葉を混ぜ——あるいは香り付けして——一つの完成した味を作ります。","oxidation":"ベースにより異なる","pairing":"ミルクティーやデザートと幅広く合います。強く香り付けしたブレンドは、食べ物なしでそれだけで完成します。","process":"ブレンドは産地や等級の違う葉を比率で混ぜ、香り付けは花・果物・香料を重ねます。両方を使う茶も多くあります。アールグレイと朝食ブレンドが古典です。","ratioNote":"200mlに2〜3g——ティーバッグ約1個分","rounds":"1〜2煎","steepBasis":"ベース茶から始めます。紅茶ベースは95℃で3分、緑茶ベースは80℃で2分。","varieties":["アールグレイ","イングリッシュブレックファスト","香港ブレンド"]}};D.TEAS.forEach(function(t){var o=F[t.id];if(o){t["ja"]=t["ja"]||{};Object.assign(t["ja"],o)}});if(D.GROUPS)D.GROUPS.forEach(function(g){var o=G[g.id];if(o)g["ja"]=o});if(D.origin)Object.keys(D.origin).forEach(function(id){var c=D.origin[id];if(c&&C[c.code])c["ja"]=C[c.code]});})();
