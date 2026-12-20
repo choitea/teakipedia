@@ -3942,7 +3942,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-maoxie": {
     "name": "Maoxie",
-    "oneLine": "Anxi'nin dört ünlü çayından biri: tüylü tomurcukları ve yengeç kıskacı gibi kıvrılan testere kenarları olan kültivar, bu yüzden 'tüylü yengeç' denir. Yasemin benzeri çiçek kokusu ve berrak bir tatlılık.",
+    "oneLine": "Anxi'nin dört ünlü çayından biri — tüylü tomurcukları ve yengeç kıskacı gibi kıvrılan testere kenarları olan kültivar, bu yüzden 'tüylü yengeç' denir. Yasemin benzeri çiçek kokusu ve berrak bir tatlılık.",
     "oxidation": "yaklaşık %20",
     "ratioNote": "150 ml'ye 4 g",
     "rounds": "6–7 demleme",
@@ -3958,7 +3958,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Dawu Sarı Çayı",
-    "oneLine": "Hubei, Dawu ilçesinden, yaz ve sonbahar yapraklarından yapılan yeni bir sarı çay; üçlü sarartma bal aroması ve yumuşak bir tatlılık verir.",
+    "oneLine": "Hubei, Dawu ilçesinden, yaz ve sonbahar yapraklarından yapılan yeni bir sarı çay — üçlü sarartma bal aroması ve yumuşak bir tatlılık verir.",
     "oxidation": "yaklaşık 20%",
     "ratioNote": "150 ml'ye 3–4 g",
     "rounds": "3–4 demleme",
@@ -3974,7 +3974,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Zhaoqing Sarı Çayı",
-    "oneLine": "Guangdong'da Zhaoqing'in sıcak, nemli eteklerinden, menhuang ile altın bir deme sarartılan, yumuşak tatlılık ve pişmiş tahıl sıcaklığı taşıyan bir sarı çay.",
+    "oneLine": "Guangdong'da Zhaoqing'in sıcak, nemli eteklerinden — menhuang ile altın bir deme sarartılan, yumuşak tatlılık ve pişmiş tahıl sıcaklığı taşıyan bir sarı çay.",
     "oxidation": "15%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -3990,7 +3990,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Qingming'den önce toplanan Huangjinya çeşidinin altın tomurcukları; net tatlılık ve umami, çok az acılık.",
+    "oneLine": "Qingming'den önce toplanan Huangjinya çeşidinin altın tomurcukları — net tatlılık ve umami, çok az acılık.",
     "oxidation": "yaklaşık 10%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4006,7 +4006,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Fransa'ya ihracat için yapılan Xiaguan olgun pu-erh tuo'su; yuvarlak tatlılığı ve karamelimsi fermente aromasıyla bilinir.",
+    "oneLine": "Fransa'ya ihracat için yapılan Xiaguan olgun pu-erh tuo'su — yuvarlak tatlılığı ve karamelimsi fermente aromasıyla bilinir.",
     "oxidation": "sonradan fermente",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -4022,7 +4022,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Yunnan, Xishuangbanna, Menghai'den iri yapraklı pu-erh; gücü ve belirgin geri dönen tatlılığıyla bilinir.",
+    "oneLine": "Yunnan, Xishuangbanna, Menghai'den iri yapraklı pu-erh — gücü ve belirgin geri dönen tatlılığıyla bilinir.",
     "oxidation": "sonradan fermente",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -4054,7 +4054,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Qingxin Oolong çeşidinden Tayvan baozhong'u; hafif oksitlenmiş ve şerit hâlinde kıvrılmış, orkide ve gardenyayı andıran berrak çiçeksi aromayla.",
+    "oneLine": "Qingxin Oolong çeşidinden Tayvan baozhong'u — hafif oksitlenmiş ve şerit hâlinde kıvrılmış, orkide ve gardenyayı andıran berrak çiçeksi aromayla.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -4070,7 +4070,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Beyaz Şakayık'ın en iyi kalitesinin adı: açılmaya yeni başlayan tek küçük yaprağıyla iri, dolgun bir erken ilkbahar tomurcuğu.",
+    "oneLine": "Beyaz Şakayık'ın en iyi kalitesinin adı — açılmaya yeni başlayan tek küçük yaprağıyla iri, dolgun bir erken ilkbahar tomurcuğu.",
     "oxidation": "yaklaşık 5–10%",
     "ratioNote": "150 ml'ye 4–5 g",
     "rounds": "5–6 demleme",
@@ -4086,7 +4086,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Daha çok bir oolong çeşidi olarak bilinen iri yapraklı Shuixian çeşidinin tomurcuk ve genç yapraklarının soldurulup kurutulmasıyla yapılan, net orkide benzeri kokulu bir beyaz çay.",
+    "oneLine": "Daha çok bir oolong çeşidi olarak bilinen iri yapraklı Shuixian çeşidinin tomurcuk ve genç yapraklarının soldurulup kurutulmasıyla yapılan — net orkide benzeri kokulu bir beyaz çay.",
     "oxidation": "yaklaşık 5–10%",
     "ratioNote": "200 ml'ye 4 g",
     "rounds": "5–6 demleme",
@@ -4102,7 +4102,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Fujian, Songxi ilçesinin Jiulong Dabai çeşidinden, iri dolgun tomurcukları, yoğun gümüşi tüyleri, net çiçek aroması ve tatlılığıyla bilinen bir beyaz çay.",
+    "oneLine": "Fujian, Songxi ilçesinin Jiulong Dabai çeşidinden, iri dolgun tomurcukları — yoğun gümüşi tüyleri, net çiçek aroması ve tatlılığıyla bilinen bir beyaz çay.",
     "oxidation": "yaklaşık 5–10%",
     "ratioNote": "150 ml'ye 4–5 g",
     "rounds": "4–6 demleme",
@@ -4118,7 +4118,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-sylhet": {
     "name": "Sylhet Çayı CTC",
-    "oneLine": "Surma vadisindeki Sylhet'ten, malt aroması, yoğun gövdesi ve sütlü, tatlı doodh cha'ya uygun belirgin burukluğuyla siyah çay.",
+    "oneLine": "Surma vadisindeki Sylhet'ten, malt aroması — yoğun gövdesi ve sütlü, tatlı doodh cha'ya uygun belirgin burukluğuyla siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4134,7 +4134,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-lahijan": {
     "name": "Lahijan Çayı",
-    "oneLine": "Hazar kıyısındaki Lahijan'dan, yumuşak maltı, hafif burukluğu ve bitişteki sessiz tatlılığıyla İran siyah çayı.",
+    "oneLine": "Hazar kıyısındaki Lahijan'dan, yumuşak maltı — hafif burukluğu ve bitişteki sessiz tatlılığıyla İran siyah çayı.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4150,7 +4150,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-gaba": {
     "name": "GABA Oolong",
-    "oneLine": "Anaerobik işlemle GABA içeriği artırılan, olgun meyve tatlılığı ve yumuşak, yuvarlak içimiyle belirgin bir Tayvan oolongu.",
+    "oneLine": "Anaerobik işlemle GABA içeriği artırılan — olgun meyve tatlılığı ve yumuşak, yuvarlak içimiyle belirgin bir Tayvan oolongu.",
     "oxidation": "40%",
     "ratioNote": "gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -4166,7 +4166,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Koku verme yoluyla değil, çeşit, sallama ve kavurma yoluyla yaratılan, gül benzeri çiçekleriyle modern ıslah edilmiş bir Wuyi kaya çayı.",
+    "oneLine": "Koku verme yoluyla değil, çeşit, sallama ve kavurma yoluyla yaratılan — gül benzeri çiçekleriyle modern ıslah edilmiş bir Wuyi kaya çayı.",
     "oxidation": "50%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4182,7 +4182,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Tie Guan Yin ve Huang Dan'dan ıslah edilen, Wuyi kaya çayı yöntemleriyle üretilen, şakayık benzeri çiçekleri ve yuvarlak tatlılığıyla yüksek aromalı bir çeşit.",
+    "oneLine": "Tie Guan Yin ve Huang Dan'dan ıslah edilen, Wuyi kaya çayı yöntemleriyle üretilen — şakayık benzeri çiçekleri ve yuvarlak tatlılığıyla yüksek aromalı bir çeşit.",
     "oxidation": "50%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4198,7 +4198,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Da Hong Pao ana çalı grubundan bir hat olarak bilinen, yoğun gövde, derin kaya uyumu ve uzun kavurma bitişi merkezli bir Wuyi kaya çayı.",
+    "oneLine": "Da Hong Pao ana çalı grubundan bir hat olarak bilinen — yoğun gövde, derin kaya uyumu ve uzun kavurma bitişi merkezli bir Wuyi kaya çayı.",
     "oxidation": "55%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4214,7 +4214,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Da Hong Pao ana çalı grubundan tek bir hat olarak tartışılan, çiçekler, kaya minerali ve yoğun tatlılık dengesi merkezli bir Wuyi kaya çayı.",
+    "oneLine": "Da Hong Pao ana çalı grubundan tek bir hat olarak tartışılan — çiçekler, kaya minerali ve yoğun tatlılık dengesi merkezli bir Wuyi kaya çayı.",
     "oxidation": "55%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4230,7 +4230,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Küçük sivri yaprakları ve çok geç sürgün vermesiyle geleneksel adlandırılmış çalı Wuyi kaya çayı, Kore jakseol yeşil çayına benzemeyen kavrulmuş bir oolong.",
+    "oneLine": "Küçük sivri yaprakları ve çok geç sürgün vermesiyle geleneksel adlandırılmış çalı Wuyi kaya çayı — Kore jakseol yeşil çayına benzemeyen kavrulmuş bir oolong.",
     "oxidation": "50%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4246,7 +4246,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Huang Jin Gui dölünden seçilen 305 çeşidinden, yumuşak bir kaya notasının üzerinde tatlı çiçeksi-meyvemsi kokusuyla bir Wuyi kaya çayı.",
+    "oneLine": "Huang Jin Gui dölünden seçilen 305 çeşidinden — yumuşak bir kaya notasının üzerinde tatlı çiçeksi-meyvemsi kokusuyla bir Wuyi kaya çayı.",
     "oxidation": "50%",
     "ratioNote": "gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4262,7 +4262,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Hafif sıcak bir kenarla berrak zencefil çiçeği kokusuyla belirgin bir Phoenix dan cong aroma tipi.",
+    "oneLine": "Bir Phoenix dan cong aroma tipi — hafif sıcak bir kenarla berrak zencefil çiçeği kokusuyla belirgin.",
     "oxidation": "45%",
     "ratioNote": "gaiwan'da 110 ml'ye 6 g",
     "rounds": "8–10 demleme",
@@ -4278,7 +4278,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Xue Pian Dan Cong",
-    "oneLine": "Kışın Başlangıcı'ndan sonra kış yaprağından yapılan Phoenix dan cong'un mevsimsel adı; yüksek kokusu ve hafif tadıyla ayırt edilir.",
+    "oneLine": "Kışın Başlangıcı'ndan sonra kış yaprağından yapılan Phoenix dan cong'un mevsimsel adı — yüksek kokusu ve hafif tadıyla ayırt edilir.",
     "oxidation": "40%",
     "ratioNote": "Gaiwan'da 110 ml'ye 6 g",
     "rounds": "6–8 demleme",
@@ -4294,7 +4294,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Gürcü Kehribar Çayı",
-    "oneLine": "Batı Gürcistan yaprağından yapılan modern, kısmen oksitlenmiş bir çay; kehribar likörü ve ballı tatlılığıyla ayırt edilir.",
+    "oneLine": "Batı Gürcistan yaprağından yapılan modern, kısmen oksitlenmiş bir çay — kehribar likörü ve ballı tatlılığıyla ayırt edilir.",
     "oxidation": "55%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4310,7 +4310,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Tayvan'ın güney ucundaki Gangkou köyünden alçak rakımlı bir oolong; acılıktan sonra dönen tatlılığı ve kavrulmuş kavurmasıyla ayırt edilir.",
+    "oneLine": "Tayvan'ın güney ucundaki Gangkou köyünden alçak rakımlı bir oolong — acılıktan sonra dönen tatlılığı ve kavrulmuş kavurmasıyla ayırt edilir.",
     "oxidation": "50%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -4326,7 +4326,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-guranse": {
     "name": "Guranse Nepal Oolong",
-    "oneLine": "Nepal Dhankuta'daki Guranse çiftliğinden kısmen oksitlenmiş yaprak çayı; berrak bir çizgide çiçekler, misket benzeri meyve ve ballı tatlılıkla.",
+    "oneLine": "Nepal Dhankuta'daki Guranse çiftliğinden kısmen oksitlenmiş yaprak çayı — berrak bir çizgide çiçekler, misket benzeri meyve ve ballı tatlılıkla.",
     "oxidation": "40%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4342,7 +4342,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Fujian Pinghe'den, beyazımsı yeşil tomurcukları ve orkide kokusuyla adlandırılan, berrak ve tatlı bir çeşit oolong'u.",
+    "oneLine": "Fujian Pinghe'den, beyazımsı yeşil tomurcukları ve orkide kokusuyla adlandırılan — berrak ve tatlı bir çeşit oolong'u.",
     "oxidation": "35%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -4358,7 +4358,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-jianou": {
     "name": "Jian'ou Oolong",
-    "oneLine": "Kuzey Fujian Jian'ou'dan bölgesel bir oolong; kavrulmuş tahıl kavrulmuşluğu, çiçeksi ve meyveli notalar ve kalın bir gövdeyle.",
+    "oneLine": "Kuzey Fujian Jian'ou'dan bölgesel bir oolong — kavrulmuş tahıl kavrulmuşluğu, çiçeksi ve meyveli notalar ve kalın bir gövdeyle.",
     "oxidation": "55%",
     "ratioNote": "Gaiwan'da 110 ml'ye 7 g",
     "rounds": "8–10 demleme",
@@ -4374,7 +4374,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-gaba": {
     "name": "GABA Yeşil Çayı",
-    "oneLine": "GABA'sı azot anaerobik işlemle yükseltilen yeşil çay; çimensi aroma, nazik asitlik ve yuvarlanmış tatlılıkla.",
+    "oneLine": "GABA'sı azot anaerobik işlemle yükseltilen yeşil çay — çimensi aroma, nazik asitlik ve yuvarlanmış tatlılıkla.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4390,7 +4390,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Büyük geç toplanmış yapraklardan Japonya'nın günlük yeşil çayı; yemeğin yanında hafif ve kavrulmuş.",
+    "oneLine": "Büyük geç toplanmış yapraklardan Japonya'nın günlük yeşil çayı — yemeğin yanında hafif ve kavrulmuş.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 4 g",
     "rounds": "2–3 demleme",
@@ -4406,7 +4406,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Yapraktan değil saplardan yapılan Japon yeşil çayı; az burukluk ve yumuşak kremsi tatlılıkla.",
+    "oneLine": "Yapraktan değil saplardan yapılan Japon yeşil çayı — az burukluk ve yumuşak kremsi tatlılıkla.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4422,7 +4422,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "Yunnan büyük yapraklı malzemesinden yeşil çayın genel adı; kalın gövde ve derin çimensi-çiçeksi aromayla.",
+    "oneLine": "Yunnan büyük yapraklı malzemesinden yeşil çayın genel adı — kalın gövde ve derin çimensi-çiçeksi aromayla.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4438,7 +4438,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Tayvan Zi Juan Yeşil Çayı",
-    "oneLine": "Yunnan'da ıslah edilen Zi Juan çeşidinden Tayvan'da yetiştirilen, mor yapraklı, çiçek kokulu ve hafif meyvemsi yeşil çay.",
+    "oneLine": "Yunnan'da ıslah edilen Zi Juan çeşidinden Tayvan'da yetiştirilen — mor yapraklı, çiçek kokulu ve hafif meyvemsi yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4454,7 +4454,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zijuan-yunnan": {
     "name": "Yunnan Zi Juan Yeşil Çayı",
-    "oneLine": "Zi Juan çeşidinin vatanı Yunnan'dan, arkasında büyük yaprağın ağırlığını taşıyan çiçeksi mor yapraklı yeşil çay.",
+    "oneLine": "Zi Juan çeşidinin vatanı Yunnan'dan — arkasında büyük yaprağın ağırlığını taşıyan çiçeksi mor yapraklı yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4518,7 +4518,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Yaprak yerine sapların kavrulmasıyla yapılan, kavrulmuş aroma ve yumuşak tatlılık taşıyan Ishikawa yöresel çayı.",
+    "oneLine": "Yaprak yerine sapların kavrulmasıyla yapılan — kavrulmuş aroma ve yumuşak tatlılık taşıyan Ishikawa yöresel çayı.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4534,7 +4534,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Hangzhou yakınındaki Jingshan Tapınağı'nın Chan geleneğini taşıyan, berrak çimen aroması ve yumuşak tatlılığı olan yeşil çay.",
+    "oneLine": "Hangzhou yakınındaki Jingshan Tapınağı'nın Chan geleneğini taşıyan — berrak çimen aroması ve yumuşak tatlılığı olan yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4550,7 +4550,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Zhejiang Tonglu'daki Tianzun Kayası'ndan, temiz yüksek aroma ve yumuşak tatlılığı olan genç tomurcuk yeşil çayı.",
+    "oneLine": "Zhejiang Tonglu'daki Tianzun Kayası'ndan — temiz yüksek aroma ve yumuşak tatlılığı olan genç tomurcuk yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -4566,7 +4566,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-kolkhida": {
     "name": "Kolkhida Gürcü Yeşil Çayı",
-    "oneLine": "Karadeniz'deki Kolkheti ovasından, yumuşak çimen ve narenciyeyi andıran parlaklığı olan Gürcü yeşil çayı.",
+    "oneLine": "Karadeniz'deki Kolkheti ovasından — yumuşak çimen ve narenciyeyi andıran parlaklığı olan Gürcü yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4582,7 +4582,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-trasen": {
     "name": "Batı Gölü Nilüfer Çayı",
-    "oneLine": "Vietnam'ın kokulu çayı: Hanoi'deki Batı Gölü'nün Bach Diep nilüferinin erkek organlarıyla kokulandırılmış, yumuşak kokulu yeşil çay.",
+    "oneLine": "Vietnam'ın kokulu çayı — Hanoi'deki Batı Gölü'nün Bach Diep nilüferinin erkek organlarıyla kokulandırılmış, yumuşak kokulu yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4598,7 +4598,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-ankang": {
     "name": "Ankang Selenyum Bakımından Zengin Yeşil Çay",
-    "oneLine": "Shaanxi'nin selenyum bakımından zengin topraklarından Ankang'dan, berrak aromalı ve yumuşak tatlılığa sahip yeşil çay.",
+    "oneLine": "Shaanxi'nin selenyum bakımından zengin topraklarından Ankang'dan — berrak aromalı ve yumuşak tatlılığa sahip yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4614,7 +4614,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Hunan'ın Baojing bölgesindeki Huangjin çeşidinden, erken ilkbahar tomurcuklarında öne çıkan umami ve tatlılığa sahip yeşil çay.",
+    "oneLine": "Hunan'ın Baojing bölgesindeki Huangjin çeşidinden — erken ilkbahar tomurcuklarında öne çıkan umami ve tatlılığa sahip yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4630,7 +4630,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-fenggang": {
     "name": "Fenggang Çinko-Selenyum Çayı",
-    "oneLine": "Guizhou'nun Fenggang bölgesinden, adını çinko-selenyum toprağından alan, berrak ve yumuşak yayla tadına sahip yeşil çay.",
+    "oneLine": "Guizhou'nun Fenggang bölgesinden — adını çinko-selenyum toprağından alan, berrak ve yumuşak yayla tadına sahip yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4646,7 +4646,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Hunan'ın Wuling Dağları'ndaki Guzhang'dan, tüylü tomurcukları, berrak aroması ve umamisi olan Maojian yeşil çayı.",
+    "oneLine": "Hunan'ın Wuling Dağları'ndaki Guzhang'dan — tüylü tomurcukları, berrak aroması ve umamisi olan Maojian yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4662,7 +4662,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Guizhou, Guiding, Yunwu Shan'dan, berrak aromalı ve yumuşak tatlılığa sahip, haraç kayıtlarında yer alan bir menşeiden yeşil çay.",
+    "oneLine": "Guizhou, Guiding, Yunwu Shan'dan, berrak aromalı ve yumuşak tatlılığa sahip — haraç kayıtlarında yer alan bir menşeiden yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4678,7 +4678,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-hainan": {
     "name": "Hainan Yeşil Çayı",
-    "oneLine": "Tropikal Hainan'daki Wuzhishan çevresinden, cesur büyük yapraklı çimen ve tok tada sahip yeşil çay.",
+    "oneLine": "Tropikal Hainan'daki Wuzhishan çevresinden — cesur büyük yapraklı çimen ve tok tada sahip yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4694,7 +4694,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Sichuan, Mengding Dağı'ndan, gümüşi tüyü, berrak aroması ve yumuşak tatlılığı olan düz tomurcuklu yeşil çay.",
+    "oneLine": "Sichuan, Mengding Dağı'ndan, gümüşi tüyü — berrak aroması ve yumuşak tatlılığı olan düz tomurcuklu yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4726,7 +4726,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Yunnan çay ağaçlarının kurutulmuş kış uyku tomurcukları; çam, reçine ve bal notaları ile çok az burukluk.",
+    "oneLine": "Yunnan çay ağaçlarının kurutulmuş kış uyku tomurcukları — çam, reçine ve bal notaları ile çok az burukluk.",
     "oxidation": "5%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "4–6 demleme",
@@ -4742,7 +4742,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-zijuan": {
     "name": "Zi Juan Beyaz Çayı",
-    "oneLine": "Mor tomurcuk ve yaprakları olan, Yunnan'da ıslah edilmiş Zi Juan çeşidinden, çiçeksilik ve üzüm benzeri meyve gösteren beyaz çay.",
+    "oneLine": "Mor tomurcuk ve yaprakları olan, Yunnan'da ıslah edilmiş Zi Juan çeşidinden — çiçeksilik ve üzüm benzeri meyve gösteren beyaz çay.",
     "oxidation": "8%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–5 demleme",
@@ -4758,7 +4758,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Ceylon Silver Tips",
-    "oneLine": "Yalnızca tomurcuklardan yapılan, berrak bal ve çiçek notalarına sahip, neredeyse hiç burukluğu olmayan bir Sri Lanka beyaz çayı.",
+    "oneLine": "Yalnızca tomurcuklardan yapılan, berrak bal ve çiçek notalarına sahip — neredeyse hiç burukluğu olmayan bir Sri Lanka beyaz çayı.",
     "oxidation": "5%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4774,7 +4774,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-malawi-antlers": {
     "name": "Malawi Satemwa Antlers White",
-    "oneLine": "Malawi'deki Satemwa Bahçesi'nden genç saplar ve tomurcuklarla yapılan, bal, vanilyamsı tatlılık ve odunsu aromaya sahip bir beyaz çay.",
+    "oneLine": "Malawi'deki Satemwa Bahçesi'nden genç saplar ve tomurcuklarla yapılan — bal, vanilyamsı tatlılık ve odunsu aromaya sahip bir beyaz çay.",
     "oxidation": "8%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–5 demleme",
@@ -4790,7 +4790,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-suoi-giang": {
     "name": "Suoi Giang Wild Silver Tips",
-    "oneLine": "Vietnam'ın Suoi Giang yaylalarındaki yaşlı Shan Tuyet ağaçlarının tomurcuklarından yapılan, kır çiçeği aromasına ve yavaşça artan tatlılığa sahip bir beyaz çay.",
+    "oneLine": "Vietnam'ın Suoi Giang yaylalarındaki yaşlı Shan Tuyet ağaçlarının tomurcuklarından yapılan — kır çiçeği aromasına ve yavaşça artan tatlılığa sahip bir beyaz çay.",
     "oxidation": "5%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–5 demleme",
@@ -4806,7 +4806,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-chenpi": {
     "name": "Chen Pi White Tea",
-    "oneLine": "Yaşlandırılmış mandalina kabuğu ile beyaz çayın harmanı; birlikte demlendiğinde parlak kabuk kokusu beyaz çay tatlılığıyla üst üste biner. Fotoğraf küçük sıkıştırılmış mini kek tarzını gösterir; sıkıştırılmadan gevşek olarak da yapılır, ancak burada bilinçli olarak sıkıştırılmış kek fotoğrafı kullanılmıştır.",
+    "oneLine": "Yaşlandırılmış mandalina kabuğu ile beyaz çayın harmanı; birlikte demlendiğinde parlak kabuk kokusu beyaz çay tatlılığıyla üst üste biner. Fotoğraf küçük sıkıştırılmış mini kek tarzını gösterir — sıkıştırılmadan gevşek olarak da yapılır, ancak burada bilinçli olarak sıkıştırılmış kek fotoğrafı kullanılmıştır.",
     "oxidation": "10%",
     "ratioNote": "200 ml'ye 4 g",
     "rounds": "3–5 demleme",
@@ -4822,7 +4822,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Kışın toplanan yaprakların soldurulup kurutulmasıyla yapılan, kaba yapraktan yuvarlak, derin tatlılık veren bir Fujian beyaz çayı.",
+    "oneLine": "Kışın toplanan yaprakların soldurulup kurutulmasıyla yapılan — kaba yapraktan yuvarlak, derin tatlılık veren bir Fujian beyaz çayı.",
     "oxidation": "10%",
     "ratioNote": "200 ml'ye 4 g",
     "rounds": "3–5 demleme",
@@ -4838,7 +4838,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-hadong": {
     "name": "Hadong Hwangcha",
-    "oneLine": "Jirisan altındaki Hadong'dan, kavrulmuş tahıl, yuvarlak tatlılık ve düşük burukluğa sahip okside bir Kore sarı çayı.",
+    "oneLine": "Jirisan altındaki Hadong'dan, kavrulmuş tahıl — yuvarlak tatlılık ve düşük burukluğa sahip okside bir Kore sarı çayı.",
     "oxidation": "15%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4854,7 +4854,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Zhejiang, Mogan Dağı çevresinden tomurcuklarla yapılan, altın rengi deme sarartılmış, kestane ve mısır tatlılığı ile sessiz çiçeksi notalara sahip bir sarı çay.",
+    "oneLine": "Zhejiang, Mogan Dağı çevresinden tomurcuklarla yapılan — altın rengi deme sarartılmış, kestane ve mısır tatlılığı ile sessiz çiçeksi notalara sahip bir sarı çay.",
     "oxidation": "10%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -4870,7 +4870,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-zijuan": {
     "name": "Zi Juan Black Tea",
-    "oneLine": "Yunnan'ın Zijuan çeşidinin mor yaprağından yapılan, üzüm kabuğu, çiçekler ve hafif ekşimsi tatlılığa sahip siyah çay.",
+    "oneLine": "Yunnan'ın Zijuan çeşidinin mor yaprağından yapılan — üzüm kabuğu, çiçekler ve hafif ekşimsi tatlılığa sahip siyah çay.",
     "oxidation": "90%",
     "ratioNote": "100 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -4998,7 +4998,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-nuomixiang": {
     "name": "Nuo Mi Xiang Pu'er",
-    "oneLine": "Nuo mi xiang yaprağıyla kokulandırılmış Yunnan olgun pu'er'i; olgun çayın yumuşak tatlılığı üzerinde yapışkan pirinç aroması.",
+    "oneLine": "Nuo mi xiang yaprağıyla kokulandırılmış Yunnan olgun pu'er'i — olgun çayın yumuşak tatlılığı üzerinde yapışkan pirinç aroması.",
     "oxidation": "Post-fermented · ripe",
     "ratioNote": "100 ml'ye 7 g, bir durulama",
     "rounds": "6–8 demleme",
@@ -5014,7 +5014,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Olgun pu'er yığın fermantasyonu sırasında doğal olarak topaklanan parçalar; yavaş açılır ve derin, kalıcı tatlılık verir.",
+    "oneLine": "Olgun pu'er yığın fermantasyonu sırasında doğal olarak topaklanan parçalar — yavaş açılır ve derin, kalıcı tatlılık verir.",
     "oxidation": "Post-fermented · ripe",
     "ratioNote": "100 ml'ye 7 g, bir durulama",
     "rounds": "8–10 demleme",
@@ -5030,7 +5030,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Pu'er ayıklamasından elde edilen büyük, olgun yapraklar; düşük acılık ve dolgun, kalıcı tatlılık.",
+    "oneLine": "Pu'er ayıklamasından elde edilen büyük, olgun yapraklar — düşük acılık ve dolgun, kalıcı tatlılık.",
     "oxidation": "Post-fermented · raw",
     "ratioNote": "100 ml'ye 7 g, bir durulama",
     "rounds": "8–10 demleme",
@@ -5046,7 +5046,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Küçük yeşil Xinhui mandalinasının içine doldurulup kurutulan Yunnan olgun pu'er'i; olgun çay tatlılığı üzerinde parlak kabuk kokusu.",
+    "oneLine": "Küçük yeşil Xinhui mandalinasının içine doldurulup kurutulan Yunnan olgun pu'er'i — olgun çay tatlılığı üzerinde parlak kabuk kokusu.",
     "oxidation": "Post-fermented · ripe",
     "ratioNote": "200 ml'ye bir parça (yaklaşık 7 g), bir durulama",
     "rounds": "6–8 demleme",
@@ -5062,7 +5062,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Kochi'ye bağlı Otoyo'dan, önce küf ardından laktik asit fermantasyonuyla üretilen, hafif ekşi ve yumuşak son-fermente çay.",
+    "oneLine": "Kochi'ye bağlı Otoyo'dan — önce küf ardından laktik asit fermantasyonuyla üretilen, hafif ekşi ve yumuşak son-fermente çay.",
     "oxidation": "Post-fermented",
     "ratioNote": "300 ml'ye 5 g",
     "rounds": "2–3 demleme",
@@ -5078,7 +5078,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Bambu sepetlerde yıllandırılan, derin ve yumuşak Anhui koyu çayı; ticari adı, kökenin dikkatle kontrol edilmesini gerektirir.",
+    "oneLine": "Bambu sepetlerde yıllandırılan, derin ve yumuşak Anhui koyu çayı — ticari adı, kökenin dikkatle kontrol edilmesini gerektirir.",
     "oxidation": "Post-fermented",
     "ratioNote": "150 ml'ye 5 g",
     "rounds": "6 veya daha fazla demleme",
@@ -5094,7 +5094,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Qimen'in Luxi bölgesinden, bambu sazıyla kaplı sepetlerde yıllandırılan, areka cevizi benzeri aroması ve yumuşak tatlılığıyla koyu çay.",
+    "oneLine": "Qimen'in Luxi bölgesinden, bambu sazıyla kaplı sepetlerde yıllandırılan — areka cevizi benzeri aroması ve yumuşak tatlılığıyla koyu çay.",
     "oxidation": "Post-fermented",
     "ratioNote": "150 ml'ye 5 g",
     "rounds": "6 veya daha fazla demleme",
@@ -5110,7 +5110,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "Yunnan'ın De'ang halkının laktik fermente çayı; bambu tüplerde gömülerek fermente edilir, hem demlenip içilir hem de yemek olarak yenir.",
+    "oneLine": "Yunnan'ın De'ang halkının laktik fermente çayı — bambu tüplerde gömülerek fermente edilir, hem demlenip içilir hem de yemek olarak yenir.",
     "oxidation": "Post-fermented",
     "ratioNote": "300 ml'ye 5 g",
     "rounds": "2–3 demleme",
@@ -5126,7 +5126,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Hunan'ın Anhua koyu çayının tuğla hâlinde basılmış hâli; çam dumanı, hurma benzeri tatlılık ve ağır gövdeye sahiptir.",
+    "oneLine": "Hunan'ın Anhua koyu çayının tuğla hâlinde basılmış hâli — çam dumanı, hurma benzeri tatlılık ve ağır gövdeye sahiptir.",
     "oxidation": "Post-fermented",
     "ratioNote": "150 ml'ye 5 g",
     "rounds": "6 veya daha fazla demleme",
@@ -5142,7 +5142,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Hunan'ın Qujiang bölgesinden ince yaprak hâlinde koyu çay; Tang ve Beş Hanedan kayıtlarında adı geçer, hafif çam dumanı ve yumuşak tatlılığa sahiptir.",
+    "oneLine": "Hunan'ın Qujiang bölgesinden ince yaprak hâlinde koyu çay — Tang ve Beş Hanedan kayıtlarında adı geçer, hafif çam dumanı ve yumuşak tatlılığa sahiptir.",
     "oxidation": "Post-fermented",
     "ratioNote": "150 ml'ye 5 g",
     "rounds": "6 veya daha fazla demleme",
@@ -5158,7 +5158,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-buckwheat": {
     "name": "Karabuğday Çayı",
-    "oneLine": "Kavrulmuş karabuğday tohumlarının demlemesi; iştah açıcı tahıl aroması ve hafif acılığın ardındaki tatlılıkla öne çıkar.",
+    "oneLine": "Kavrulmuş karabuğday tohumlarının demlemesi — iştah açıcı tahıl aroması ve hafif acılığın ardındaki tatlılıkla öne çıkar.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 5 g",
     "rounds": "3–4 demleme",
@@ -5174,7 +5174,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Litsea yapraklarından güneybatı Çin ikame çayı; serin aroma ve uzun tatlılıkla öne çıkar.",
+    "oneLine": "Litsea yapraklarından güneybatı Çin ikame çayı — serin aroma ve uzun tatlılıkla öne çıkar.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5206,7 +5206,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-baisha": {
     "name": "Baisha Yeşil Çayı",
-    "oneLine": "Hainan'ın tropikal güneşi altında yetiştirilen, cesur tada ve berrak geri dönen tatlılığa sahip yeşil çay.",
+    "oneLine": "Hainan'ın tropikal güneşi altında yetiştirilen — cesur tada ve berrak geri dönen tatlılığa sahip yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5222,7 +5222,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Serçe dili şeklinde küçük, düz genç tomurcuklardan yapılan ünlü Sichuan çayı.",
+    "oneLine": "Serçe dili şeklinde küçük — düz genç tomurcuklardan yapılan ünlü Sichuan çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5238,7 +5238,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Banan'dan, gümüş tüylü iğne biçimli sürgünler hâlinde hazırlanan bir Chongqing yeşil çayı.",
+    "oneLine": "Banan'dan — gümüş tüylü iğne biçimli sürgünler hâlinde hazırlanan bir Chongqing yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5254,7 +5254,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-baohong": {
     "name": "Baohong Tea",
-    "oneLine": "Yunnan, Yiliang'daki Baohong Dağı'ndan, Ming-Qing dönemine ait haraç kaydına sahip küçük-orta yapraklı bir yeşil çay.",
+    "oneLine": "Yunnan, Yiliang'daki Baohong Dağı'ndan — Ming-Qing dönemine ait haraç kaydına sahip küçük-orta yapraklı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5270,7 +5270,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Changshan'dan, belirgin gümüş tüyleri ve berrak, taze tadıyla bir Zhejiang yeşil çayı.",
+    "oneLine": "Changshan'dan, belirgin gümüş tüyleri ve berrak — taze tadıyla bir Zhejiang yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5286,7 +5286,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Dali'deki Cangshan eteklerinden, kar benzeri tüyleri ve zengin aromasıyla büyük yapraklı bir hongqing yeşil çayı.",
+    "oneLine": "Dali'deki Cangshan eteklerinden — kar benzeri tüyleri ve zengin aromasıyla büyük yapraklı bir hongqing yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5302,7 +5302,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Hubei, Wufeng'deki Caihua'dan, berrak aroması ve geri dönen tatlılığıyla Maojian tarzı bir yeşil çay.",
+    "oneLine": "Hubei, Wufeng'deki Caihua'dan — berrak aroması ve geri dönen tatlılığıyla Maojian tarzı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5318,7 +5318,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-duobei": {
     "name": "Duobei Tea",
-    "oneLine": "Bir Guizhou yayla yeşil çayı: derin otsu aroma, berrak burukluk, ardından geri dönen tatlılık.",
+    "oneLine": "Bir Guizhou yayla yeşil çayı — derin otsu aroma, berrak burukluk, ardından geri dönen tatlılık.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5334,7 +5334,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-dali-gantong": {
     "name": "Dali Gantong Tea",
-    "oneLine": "Yunnan, Dali'deki Gantong Tapınağı çevresinden, çiçeksi notaları ve uzun art tadıyla bir yeşil çay.",
+    "oneLine": "Yunnan, Dali'deki Gantong Tapınağı çevresinden — çiçeksi notaları ve uzun art tadıyla bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5350,7 +5350,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Kaş gibi kıvrılmış yaprağı ve kestane aromasıyla bir Hanzhong, Shaanxi yeşil çayı.",
+    "oneLine": "Kaş gibi kıvrılmış yaprağı ve kestane aromasıyla bir Hanzhong — Shaanxi yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5366,7 +5366,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "Anhui'nin Dafang ailesinin en yüksek derecesi, düz bastırılmış ve tavada kavrulmuş.",
+    "oneLine": "Anhui'nin Dafang ailesinin en yüksek derecesi — düz bastırılmış ve tavada kavrulmuş.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5382,7 +5382,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Bir kuzey Shandong yeşil çayı: kalın yaprak, kavrulmuş aroma ve dayanıklılık.",
+    "oneLine": "Bir kuzey Shandong yeşil çayı — kalın yaprak, kavrulmuş aroma ve dayanıklılık.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5398,7 +5398,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Jiangxi, Fuliang'ın Yaoli dağlarından, berrak çiçek aroması, yumuşak tatlılığı ve temiz bitişiyle öne çıkan bir yeşil çay.",
+    "oneLine": "Jiangxi, Fuliang'ın Yaoli dağlarından, berrak çiçek aroması — yumuşak tatlılığı ve temiz bitişiyle öne çıkan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5414,7 +5414,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Guizhou, Guiding'deki Yunwu Dağı'ndan, tüylü genç tomurcuklardan üretilen, berrak tatlılığı ve pürüzsüz dokusuyla öne çıkan bir yeşil çay.",
+    "oneLine": "Guizhou, Guiding'deki Yunwu Dağı'ndan, tüylü genç tomurcuklardan üretilen — berrak tatlılığı ve pürüzsüz dokusuyla öne çıkan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5430,7 +5430,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Zhejiang, Changxing'deki Guzhu Dağı'ndan, morumsu genç sürgünleri, berrak orkide benzeri aroması ve uzun tatlı bitişiyle öne çıkan bir yeşil çay.",
+    "oneLine": "Zhejiang, Changxing'deki Guzhu Dağı'ndan, morumsu genç sürgünleri — berrak orkide benzeri aroması ve uzun tatlı bitişiyle öne çıkan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5446,7 +5446,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Gaoqiao'nun Gümüş Zirvesi",
-    "oneLine": "Gaoqiao'dan, dik duran gümüş tüyler içinde iğne benzeri sürgünleri, berrak ve yüksek aroması ve yumuşak tatlılığıyla öne çıkan bir Hunan yeşil çayı.",
+    "oneLine": "Gaoqiao'dan, dik duran gümüş tüyler içinde iğne benzeri sürgünleri — berrak ve yüksek aroması ve yumuşak tatlılığıyla öne çıkan bir Hunan yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5462,7 +5462,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Guizhou, Daozhen'in Gelao dağ bölgesinden, yeşim renkli yaprağı, dağ çimenliği ve yumuşak tatlılığıyla öne çıkan yassı bir yeşil çay.",
+    "oneLine": "Guizhou, Daozhen'in Gelao dağ bölgesinden, yeşim renkli yaprağı — dağ çimenliği ve yumuşak tatlılığıyla öne çıkan yassı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5478,7 +5478,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Jiangxi'deki Huanggang Dağı'nın yamaçlarından, yeşim likörü ve berrak, kalıcı yeşil aromasıyla öne çıkan yüksek dağ yeşil çayı.",
+    "oneLine": "Jiangxi'deki Huanggang Dağı'nın yamaçlarından — yeşim likörü ve berrak, kalıcı yeşil aromasıyla öne çıkan yüksek dağ yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5494,7 +5494,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Hubei, Hong'an'ın Dabie eteklerinden, ince iğne benzeri yaprağı, berrak yeşil aroması ve dolgun tatlılığıyla öne çıkan bir yeşil çay.",
+    "oneLine": "Hubei, Hong'an'ın Dabie eteklerinden, ince iğne benzeri yaprağı — berrak yeşil aroması ve dolgun tatlılığıyla öne çıkan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5510,7 +5510,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jietan-green": {
     "name": "Jietan Yeşil Çayı",
-    "oneLine": "Hunan, Yuanling'deki Jietan Dağı'ndan, kestane fındıksılığı ve uzun geri dönen tatlılığıyla öne çıkan tarihi ünlü bir çay.",
+    "oneLine": "Hunan, Yuanling'deki Jietan Dağı'ndan — kestane fındıksılığı ve uzun geri dönen tatlılığıyla öne çıkan tarihi ünlü bir çay.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5526,7 +5526,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Jiangshan Yeşil Şakayığı",
-    "oneLine": "Zhejiang, Jiangshan'daki Xianxia sıradağlarından, sürgünleri suda şakayık gibi açılan ve berrak aromalı bir yeşil çay.",
+    "oneLine": "Zhejiang, Jiangshan'daki Xianxia sıradağlarından — sürgünleri suda şakayık gibi açılan ve berrak aromalı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5542,7 +5542,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jiukeng": {
     "name": "Jiukeng Çayı",
-    "oneLine": "Zhejiang, Chun'an'daki Jiukeng'den, düzenli yeşil aroması, yumuşak tatlılığı ve Jiukeng çeşidinin evi olma statüsüyle öne çıkan tarihi ünlü bir çay.",
+    "oneLine": "Zhejiang, Chun'an'daki Jiukeng'den, düzenli yeşil aroması — yumuşak tatlılığı ve Jiukeng çeşidinin evi olma statüsüyle öne çıkan tarihi ünlü bir çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5558,7 +5558,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Jiuhua Budist Çayı",
-    "oneLine": "Anhui'deki Jiuhua Dağı'ndan, düz-düzgün ve şerit biçimlerinde üretilen; çiçeksi, berrak ya da kestane aromalı ve temiz tatlılığa sahip bir yeşil çaydır.",
+    "oneLine": "Anhui'deki Jiuhua Dağı'ndan, düz-düzgün ve şerit biçimlerinde üretilen — çiçeksi, berrak ya da kestane aromalı ve temiz tatlılığa sahip bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5574,7 +5574,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Jingting Yeşil Kar",
-    "oneLine": "Anhui, Xuancheng'deki Jingting Dağı'ndan, fincanda kar gibi süzülen tüylü tomurcuklarıyla adını alan, fırınlanmış bir yeşil çaydır.",
+    "oneLine": "Anhui, Xuancheng'deki Jingting Dağı'ndan — fincanda kar gibi süzülen tüylü tomurcuklarıyla adını alan, fırınlanmış bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5590,7 +5590,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jingan-baicha": {
     "name": "Jing'an Beyaz Yapraklı Yeşil Çay",
-    "oneLine": "Jiangxi, Jing'an'dan beyaz yapraklı bir yeşil çay: soluk ilkbahar yaprakları nedeniyle 'beyaz çay' diye anılır, ancak yeşil çay olarak üretilir.",
+    "oneLine": "Jiangxi, Jing'an'dan beyaz yapraklı bir yeşil çay — soluk ilkbahar yaprakları nedeniyle 'beyaz çay' diye anılır, ancak yeşil çay olarak üretilir.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5606,7 +5606,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Jingxian Orkide Kokulu Çay",
-    "oneLine": "Anhui, Jing ilçesinden, adını yaprağın kendi orkide kokusundan alan ve nakış makası ağızları gibi şekillendirilen bir yeşil çaydır.",
+    "oneLine": "Anhui, Jing ilçesinden — adını yaprağın kendi orkide kokusundan alan ve nakış makası ağızları gibi şekillendirilen bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5622,7 +5622,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "1980'lerde Jiangsu, Zhenjiang'da oluşturulan, düz ve düzgün tomurcuklara ve berrak, yüksek aromaya sahip düz bir yeşil çaydır.",
+    "oneLine": "1980'lerde Jiangsu, Zhenjiang'da oluşturulan — düz ve düzgün tomurcuklara ve berrak, yüksek aromaya sahip düz bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5638,7 +5638,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jintan-queshe": {
     "name": "Jintan Serçe Dili",
-    "oneLine": "Jiangsu, Jintan'dan, küçük düz tomurcukları berrak yeşil aroma ve yumuşak tatlılık veren düz, tavada kavrulmuş bir yeşil çaydır.",
+    "oneLine": "Jiangsu, Jintan'dan — küçük düz tomurcukları berrak yeşil aroma ve yumuşak tatlılık veren düz, tavada kavrulmuş bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5654,7 +5654,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Jiangxi, Jinggangshan'dan, kanca kıvrımlı telleri, belirgin tüyleri, berrak aroması ve tatlı, yumuşak tadıyla tavada kavrulmuş bir yeşil çaydır.",
+    "oneLine": "Jiangxi, Jinggangshan'dan, kanca kıvrımlı telleri, belirgin tüyleri — berrak aroması ve tatlı, yumuşak tadıyla tavada kavrulmuş bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5670,7 +5670,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Zhejiang, Kaihua'dan, dik tomurcukları, üç yeşil rengi ve berrak, yüksek çiçeksi aromasıyla iğne biçimli bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Kaihua'dan, dik tomurcukları, üç yeşil rengi ve berrak — yüksek çiçeksi aromasıyla iğne biçimli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5686,7 +5686,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-kanghe": {
     "name": "Kanghe Çayı",
-    "oneLine": "Guangdong, Heyuan, Kanghe'den, kavurmayla katmanlanan berrak aroması ve geri dönen tatlılığa sahip temiz, yumuşak tadıyla bir yeşil çaydır.",
+    "oneLine": "Guangdong, Heyuan, Kanghe'den — kavurmayla katmanlanan berrak aroması ve geri dönen tatlılığa sahip temiz, yumuşak tadıyla bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5702,7 +5702,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Zhejiang, Lanxi'den, orkide benzeri biçimi, tatlı orkide aroması ve tatlı-taze tadıyla Maofeng tarzı bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Lanxi'den, orkide benzeri biçimi — tatlı orkide aroması ve tatlı-taze tadıyla Maofeng tarzı bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5718,7 +5718,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Leishan Gümüş Top Çayı",
-    "oneLine": "Guizhou'nun Leishan bölgesinden top biçiminde bir yeşil çaydır; tüylerle kaplı top yavaşça açılır, berrak aroması ve geri dönen tatlılığı vardır.",
+    "oneLine": "Guizhou'nun Leishan bölgesinden top biçiminde bir yeşil çaydır — tüylerle kaplı top yavaşça açılır, berrak aroması ve geri dönen tatlılığı vardır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–4 demleme",
@@ -5734,7 +5734,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-liping-queshe": {
     "name": "Liping Serçe Dili",
-    "oneLine": "Guizhou'nun Liping bölgesinden, berrak otsu tazeliği, hafif çiçeksi notaları ve hafif tatlılığı olan, tek tomurcuklardan yapılmış düz bir yeşil çaydır.",
+    "oneLine": "Guizhou'nun Liping bölgesinden, berrak otsu tazeliği — hafif çiçeksi notaları ve hafif tatlılığı olan, tek tomurcuklardan yapılmış düz bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5750,7 +5750,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Jiangsu, Yangzhou, Yizheng'den bir bahar yeşil çayıdır; ince, kıvrımlı söğüt sürgünü yaprakları berrak ve kestane aroması ile yumuşak tatlılık verir.",
+    "oneLine": "Jiangsu, Yangzhou, Yizheng'den bir bahar yeşil çayıdır — ince, kıvrımlı söğüt sürgünü yaprakları berrak ve kestane aroması ile yumuşak tatlılık verir.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5766,7 +5766,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-magu": {
     "name": "Magu Çayı",
-    "oneLine": "Jiangxi, Nancheng, Magu Dağı çevresinden, sıkı tüylü şeritleri, taze berrak aroması ve dolgun yumuşak tadı olan bir yeşil çaydır.",
+    "oneLine": "Jiangxi, Nancheng, Magu Dağı çevresinden, sıkı tüylü şeritleri — taze berrak aroması ve dolgun yumuşak tadı olan bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–4 demleme",
@@ -5782,7 +5782,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Jiangsu, Jurong, Mao Dağı eteğinden düz bir yeşil çaydır; düz doğru yaprakları berrak ve hafif çiçeksi aroma ile temiz tatlılık verir.",
+    "oneLine": "Jiangsu, Jurong, Mao Dağı eteğinden düz bir yeşil çaydır — düz doğru yaprakları berrak ve hafif çiçeksi aroma ile temiz tatlılık verir.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5798,7 +5798,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Guizhou'nun Meitan bölgesinden, düz doğru tomurcuklardan yapılmış, kestane aromalı, zengin lezzet derinliğine ve yumuşak tatlılığa sahip düz bir yeşil çaydır.",
+    "oneLine": "Guizhou'nun Meitan bölgesinden, düz doğru tomurcuklardan yapılmış — kestane aromalı, zengin lezzet derinliğine ve yumuşak tatlılığa sahip düz bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5814,7 +5814,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Nanyue Bulut-Sis Çayı",
-    "oneLine": "Hunan, Heng Dağı'ndan, orkideyle katmanlaşmış kestane aroması, berrak likörü ve uzun geri dönen tatlılığı olan tavada kavrulmuş bir yeşil çaydır.",
+    "oneLine": "Hunan, Heng Dağı'ndan, orkideyle katmanlaşmış kestane aroması — berrak likörü ve uzun geri dönen tatlılığı olan tavada kavrulmuş bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–4 demleme",
@@ -5830,7 +5830,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Ningqiang Serçe Dili",
-    "oneLine": "Shaanxi'nin Ningqiang bölgesinden, yüksek aromalı ve yumuşak, tatlı tada sahip serçe dili tavada kavrulmuş yeşil çaydır.",
+    "oneLine": "Shaanxi'nin Ningqiang bölgesinden, yüksek aromalı ve yumuşak — tatlı tada sahip serçe dili tavada kavrulmuş yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5846,7 +5846,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Pingli Nuwa Çayı",
-    "oneLine": "Shaanxi'nin Pingli bölgesinden, Yinfeng, Yunwu ve Maojian hatlarında, yüksek, kalıcı aromalı bir yeşil çay markasıdır.",
+    "oneLine": "Shaanxi'nin Pingli bölgesinden, Yinfeng — Yunwu ve Maojian hatlarında, yüksek, kalıcı aromalı bir yeşil çay markasıdır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5862,7 +5862,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Pingshui Rizhu Çayı",
-    "oneLine": "Zhejiang, Shaoxing, Pingshui'den, tomurcuk hâlinde yuvarlanmış, kestane aromalı ve uzun tatlılıklı tarihî ünlü bir çaydır.",
+    "oneLine": "Zhejiang, Shaoxing, Pingshui'den, tomurcuk hâlinde yuvarlanmış — kestane aromalı ve uzun tatlılıklı tarihî ünlü bir çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–4 demleme",
@@ -5878,7 +5878,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Pujiang Serçe Dili",
-    "oneLine": "Sichuan'ın Pujiang bölgesinden, zümrüt rengi, yüksek aroması ve yumuşak, canlı tadıyla öne çıkan serçe dili biçiminde tavada kavrulmuş bir yeşil çaydır.",
+    "oneLine": "Sichuan'ın Pujiang bölgesinden, zümrüt rengi, yüksek aroması ve yumuşak — canlı tadıyla öne çıkan serçe dili biçiminde tavada kavrulmuş bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5894,7 +5894,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-putuo-focha": {
     "name": "Putuo Buda Çayı",
-    "oneLine": "Zhejiang, Zhoushan'daki Putuo Dağı'ndan, kıvrımlı spiral kaş biçimi, belirgin tüyleri ve temiz, taze tadıyla öne çıkan bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Zhoushan'daki Putuo Dağı'ndan, kıvrımlı spiral kaş biçimi — belirgin tüyleri ve temiz, taze tadıyla öne çıkan bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5910,7 +5910,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Qiandao Yeşim Yaprağı",
-    "oneLine": "Zhejiang, Chun'an'daki Qiandao Gölü çevresinden, kalın tüylü tomurcukları ve dolgun, yumuşak lezzetli tadıyla öne çıkan düz bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Chun'an'daki Qiandao Gölü çevresinden — kalın tüylü tomurcukları ve dolgun, yumuşak lezzetli tadıyla öne çıkan düz bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5926,7 +5926,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Qingcheng Kar Tomurcuğu",
-    "oneLine": "Sichuan'daki Qingcheng Dağı'ndan, berrak likörü, yüksek aroması ve kalıcı tatlılığıyla öne çıkan tüylü tomurcuklardan yapılmış bir yeşil çaydır.",
+    "oneLine": "Sichuan'daki Qingcheng Dağı'ndan, berrak likörü — yüksek aroması ve kalıcı tatlılığıyla öne çıkan tüylü tomurcuklardan yapılmış bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5942,7 +5942,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-quxiang-simian": {
     "name": "Quxiang İpek Pamuğu Çayı",
-    "oneLine": "Hubei, Zigui'den, sıkı ve zarif tüylü telleri, temiz çiçek aroması ve tatlılığıyla öne çıkan bir yeşil çaydır.",
+    "oneLine": "Hubei, Zigui'den, sıkı ve zarif tüylü telleri — temiz çiçek aroması ve tatlılığıyla öne çıkan bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -5958,7 +5958,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Zhejiang, Jinhua'ya bağlı Wucheng'den, bambu yaprağı biçimi ve aroması ile dolgun tatlı tadıyla öne çıkan düz bir dağ yeşil çayıdır.",
+    "oneLine": "Zhejiang, Jinhua'ya bağlı Wucheng'den — bambu yaprağı biçimi ve aroması ile dolgun tatlı tadıyla öne çıkan düz bir dağ yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5974,7 +5974,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-rizhao": {
     "name": "Rizhao Yeşil Çayı",
-    "oneLine": "Shandong kıyısından kuzeyli bir yeşil çaydır; kalın yapraklar, tekrarlanan demlemelere dayanan kestane aroması ve derin lezzet verir.",
+    "oneLine": "Shandong kıyısından kuzeyli bir yeşil çaydır — kalın yapraklar, tekrarlanan demlemelere dayanan kestane aroması ve derin lezzet verir.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -5990,7 +5990,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shuangjinglv": {
     "name": "Shuangjing Yeşili",
-    "oneLine": "Song edebiyatında kayıtlı tarihî bir Jiangxi çayıdır; kıvrılmış tüylü yaprakları ve berrak, sakin bir tadı vardır.",
+    "oneLine": "Song edebiyatında kayıtlı tarihî bir Jiangxi çayıdır — kıvrılmış tüylü yaprakları ve berrak, sakin bir tadı vardır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6006,7 +6006,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shuiman": {
     "name": "Shuiman Yeşil Çayı",
-    "oneLine": "Hainan, Wuzhishan'ın tropikal yaylalarından, taze aroması, berrak tatlılığı ve serinletici bitişiyle öne çıkan iri yapraklı bir yeşil çaydır.",
+    "oneLine": "Hainan, Wuzhishan'ın tropikal yaylalarından, taze aroması — berrak tatlılığı ve serinletici bitişiyle öne çıkan iri yapraklı bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6022,7 +6022,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Jiangxi, Shangrao'dan kaş biçimli ünlü bir çaydır; tüylü kıvrımlı sürgünler berrak, yumuşak bir tatlılık verir.",
+    "oneLine": "Jiangxi, Shangrao'dan kaş biçimli ünlü bir çaydır — tüylü kıvrımlı sürgünler berrak, yumuşak bir tatlılık verir.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6038,7 +6038,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Shaowu Suitong Çayı",
-    "oneLine": "Fujian, Shaowu'dan bir yeşil çay; ince ve düzgün yeşil yaprakları berrak bir aroma ile dolgun ama yumuşak bir tat verir.",
+    "oneLine": "Fujian, Shaowu'dan bir yeşil çay — ince ve düzgün yeşil yaprakları berrak bir aroma ile dolgun ama yumuşak bir tat verir.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6054,7 +6054,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Zhejiang, Shengzhou'dan, kırağı benzeri bir parlaklığa ve zengin, yumuşak bir tada sahip, yuvarlak kıvrılmış bir yeşil çay.",
+    "oneLine": "Zhejiang, Shengzhou'dan, kırağı benzeri bir parlaklığa ve zengin — yumuşak bir tada sahip, yuvarlak kıvrılmış bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6070,7 +6070,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shiqian-tai": {
     "name": "Shiqian Tai Çayı",
-    "oneLine": "Guizhou, Shiqian'ın yerel Tai çeşidinden, genç kestane aroması ve berrak tatlılığı olan yassı bir yeşil çay.",
+    "oneLine": "Guizhou, Shiqian'ın yerel Tai çeşidinden — genç kestane aroması ve berrak tatlılığı olan yassı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6086,7 +6086,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Anhui, Shucheng'den, birleşik tomurcuk ve yaprakları küçük bir orkideye benzeyen, orkide kokulu bir yeşil çay.",
+    "oneLine": "Anhui, Shucheng'den — birleşik tomurcuk ve yaprakları küçük bir orkideye benzeyen, orkide kokulu bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6102,7 +6102,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Zhejiang, Songyang'dan, kancalı ve gümüş tüylü telleri ile zengin kestane aroması olan bir yeşil çay.",
+    "oneLine": "Zhejiang, Songyang'dan — kancalı ve gümüş tüylü telleri ile zengin kestane aroması olan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6118,7 +6118,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Tianmu Dağı'ndan, düz telleri, berrak ya da çiçeksi aroması ve taze, yumuşak tatlılığı olan yüksek dağ yeşil çayı.",
+    "oneLine": "Tianmu Dağı'ndan, düz telleri — berrak ya da çiçeksi aroması ve taze, yumuşak tatlılığı olan yüksek dağ yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6134,7 +6134,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Tianmuhu Beyaz Yapraklı Çay",
-    "oneLine": "Jiangsu, Liyang'dan, lezzetlilik, kestane aroması ve kaz sarısı dem rengiyle öne çıkan beyaz yapraklı bir yeşil çay.",
+    "oneLine": "Jiangsu, Liyang'dan, lezzetlilik — kestane aroması ve kaz sarısı dem rengiyle öne çıkan beyaz yapraklı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6150,7 +6150,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Anhui, Tianzhu Dağı'ndan, beyaz tüy ve orkide aromasıyla öne çıkan kılıç tomurcuklu bir yeşil çay.",
+    "oneLine": "Anhui, Tianzhu Dağı'ndan — beyaz tüy ve orkide aromasıyla öne çıkan kılıç tomurcuklu bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6166,7 +6166,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Zhejiang, Taishun'dan, birkaç demleme boyunca süren temiz aromasıyla öne çıkan tavada kavrulmuş bir yeşil çay.",
+    "oneLine": "Zhejiang, Taishun'dan — birkaç demleme boyunca süren temiz aromasıyla öne çıkan tavada kavrulmuş bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6182,7 +6182,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Shandong, Tai Dağı eteğinden, kestane aroması ve dolgun tadıyla öne çıkan kuzeyli bir yeşil çay.",
+    "oneLine": "Shandong, Tai Dağı eteğinden — kestane aroması ve dolgun tadıyla öne çıkan kuzeyli bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6198,7 +6198,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Henan'daki Tongbai Dağı'ndan, pürüzsüz yeşim yaprağı biçimi ile kestane-orkide aromasıyla öne çıkan yassı bir yeşil çay.",
+    "oneLine": "Henan'daki Tongbai Dağı'ndan — pürüzsüz yeşim yaprağı biçimi ile kestane-orkide aromasıyla öne çıkan yassı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6214,7 +6214,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Anhui, Tongcheng'deki Longmian Dağı'ndan, çiçek eklenmeden elde edilen orkide aroması ve geri dönen tatlılığıyla fırınlanmış bir yeşil çay.",
+    "oneLine": "Anhui, Tongcheng'deki Longmian Dağı'ndan — çiçek eklenmeden elde edilen orkide aroması ve geri dönen tatlılığıyla fırınlanmış bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6230,7 +6230,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-tunlv": {
     "name": "Tun Yeşil Çayı",
-    "oneLine": "Tunxi üzerinden rafine edilip sevk edilen Huizhou tavada kavrulmuş yeşil çaylarının adıdır; yoğun lezzeti, kestane aroması ve dayanıklılığıyla öne çıkar.",
+    "oneLine": "Tunxi üzerinden rafine edilip sevk edilen Huizhou tavada kavrulmuş yeşil çaylarının adıdır — yoğun lezzeti, kestane aroması ve dayanıklılığıyla öne çıkar.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6246,7 +6246,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wanghai": {
     "name": "Wanghai Dağ Çayı",
-    "oneLine": "Zhejiang, Ninghai'nin, üç yeşili ve genç kestane aromasıyla değerlendirilen modern ünlü bir çayı.",
+    "oneLine": "Zhejiang, Ninghai'nin — üç yeşili ve genç kestane aromasıyla değerlendirilen modern ünlü bir çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6262,7 +6262,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wenjun": {
     "name": "Wenjun Yeşil Çayı",
-    "oneLine": "Sichuan, Qionglai'den, beyaz tüyleri, körpe aroması ve yumuşak geri dönen tatlılığıyla kıvrılmış bir yeşil çay.",
+    "oneLine": "Sichuan, Qionglai'den, beyaz tüyleri — körpe aroması ve yumuşak geri dönen tatlılığıyla kıvrılmış bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6278,7 +6278,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Jiangxi, Wuyuan'ın, dik şeritleri, berrak kestane aroması ve temiz tatlılığıyla tavada kavrulmuş bir yeşil çayı.",
+    "oneLine": "Jiangxi, Wuyuan'ın, dik şeritleri — berrak kestane aroması ve temiz tatlılığıyla tavada kavrulmuş bir yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6294,7 +6294,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Zhejiang, Yongjia'nın çok erken Wuniu çeşidinden yapılan, Qingming öncesi toplamanın taze tatlılığına sahip yassı bir yeşil çay.",
+    "oneLine": "Zhejiang, Yongjia'nın çok erken Wuniu çeşidinden yapılan — Qingming öncesi toplamanın taze tatlılığına sahip yassı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6310,7 +6310,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wudang-dao": {
     "name": "Wudang Dao Çayı",
-    "oneLine": "Hubei, Shiyan'ın Wudang Dağları bölgesinden, yüksek aroması ve sağlam dağ lezzetiyle bölgesel markalı bir yeşil çay.",
+    "oneLine": "Hubei, Shiyan'ın Wudang Dağları bölgesinden — yüksek aroması ve sağlam dağ lezzetiyle bölgesel markalı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6326,7 +6326,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Hubei, Wufeng'den, tüylü sivri tomurcukları kestane aroması ve berrak tatlılık veren maojian tarzı bir yeşil çay.",
+    "oneLine": "Hubei, Wufeng'den — tüylü sivri tomurcukları kestane aroması ve berrak tatlılık veren maojian tarzı bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6342,7 +6342,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Wujiatai Yeşil Çayı",
-    "oneLine": "Hubei, Xuan'en, Wujiatai'den, düzgün şeritleri olgun kestane aroması ve uzun tatlılık veren haraç soyundan bir yeşil çay.",
+    "oneLine": "Hubei, Xuan'en, Wujiatai'den — düzgün şeritleri olgun kestane aroması ve uzun tatlılık veren haraç soyundan bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6358,7 +6358,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "1994 yılında Zhejiang, Wuyi'de oluşturulan, orkide ve hafif kestane notalarına sahip iğne biçimli bir yeşil çaydır.",
+    "oneLine": "1994 yılında Zhejiang, Wuyi'de oluşturulan — orkide ve hafif kestane notalarına sahip iğne biçimli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6374,7 +6374,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Hubei, Yichang, Yiling'den, zümrüt yapraklı ve geri dönen tatlılığa sahip, yarı kavrulmuş yarı fırınlanmış şerit yeşil çaydır.",
+    "oneLine": "Hubei, Yichang, Yiling'den, zümrüt yapraklı ve geri dönen tatlılığa sahip — yarı kavrulmuş yarı fırınlanmış şerit yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6390,7 +6390,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Hubei, Dangyang, Yuquan Dağı'ndan, avuç içi gibi düz yapraklara ve berrak tatlılığa sahip buharda işlenmiş bir yeşil çaydır.",
+    "oneLine": "Hubei, Dangyang, Yuquan Dağı'ndan — avuç içi gibi düz yapraklara ve berrak tatlılığa sahip buharda işlenmiş bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6406,7 +6406,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-xiaokeng": {
     "name": "Xiaokeng Yeşil Çayı",
-    "oneLine": "Anhui, Guichi, Xiaokeng'den, kestane aroması merkezli, köy düzeyinde coğrafi işaretli bir yeşil çaydır.",
+    "oneLine": "Anhui, Guichi, Xiaokeng'den, kestane aroması merkezli — köy düzeyinde coğrafi işaretli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6422,7 +6422,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Anhui, Chuzhou, Shiji Kasabası'ndan, beyaz tüylere ve temiz çiçek aromasına sahip düz bir yeşil çaydır.",
+    "oneLine": "Anhui, Chuzhou, Shiji Kasabası'ndan — beyaz tüylere ve temiz çiçek aromasına sahip düz bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6438,7 +6438,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Anhui, Yuexi'den, orkide gibi açılan birleşik tomurcuk ve yaprakları ile berrak çiçek kokusuyla ayırt edilen bir yeşil çaydır.",
+    "oneLine": "Anhui, Yuexi'den — orkide gibi açılan birleşik tomurcuk ve yaprakları ile berrak çiçek kokusuyla ayırt edilen bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6454,7 +6454,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Zhejiang, Yandang Dağı'ndan, volkanik kayada yetişen tüylü tomurcukların berrak aroması ve tatlılığıyla ayırt edilen Maofeng tarzı bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Yandang Dağı'ndan — volkanik kayada yetişen tüylü tomurcukların berrak aroması ve tatlılığıyla ayırt edilen Maofeng tarzı bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6470,7 +6470,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Yangxian Kar Tomurcuğu",
-    "oneLine": "Adını Yixing'in eski adı Yangxian'dan alan bir tomurcuk çayıdır; gümüşi tüyleri ve berrak, zarif aromasıyla ayırt edilen modern dönemde oluşturulmuş ünlü bir çaydır.",
+    "oneLine": "Adını Yixing'in eski adı Yangxian'dan alan bir tomurcuk çayıdır — gümüşi tüyleri ve berrak, zarif aromasıyla ayırt edilen modern dönemde oluşturulmuş ünlü bir çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6486,7 +6486,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Zhejiang, Linhai, Yangyan Dağı'ndan, kancalı yaprakları ve yüksek, kalıcı genç yaprak aromasıyla ayırt edilen bir yeşil çaydır.",
+    "oneLine": "Zhejiang, Linhai, Yangyan Dağı'ndan, kancalı yaprakları ve yüksek — kalıcı genç yaprak aromasıyla ayırt edilen bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6502,7 +6502,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yibin-zao": {
     "name": "Yibin Erken İlkbahar Çayı",
-    "oneLine": "Sichuan, Yibin'den, diğer bölgelerden önce toplanması ve narin tomurcukların tazeliğiyle ayırt edilen erken ilkbahar yeşil çayıdır.",
+    "oneLine": "Sichuan, Yibin'den — diğer bölgelerden önce toplanması ve narin tomurcukların tazeliğiyle ayırt edilen erken ilkbahar yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6518,7 +6518,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Anhui, Langxi'den, temiz ve taze kokusu ile yumuşak, geri dönen tatlılığı olan, düz ve hafif yassılaştırılmış bir yeşil çaydır.",
+    "oneLine": "Anhui, Langxi'den, temiz ve taze kokusu ile yumuşak — geri dönen tatlılığı olan, düz ve hafif yassılaştırılmış bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6534,7 +6534,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Yingshan Bulut Sisi Çayı",
-    "oneLine": "Güney Dabie yamaçlarındaki Yingshan'dan gelen, kaliteye göre düz tomurcuklar veya ince kıvrımlar hâlinde hazırlanan bir yeşil çaydır.",
+    "oneLine": "Güney Dabie yamaçlarındaki Yingshan'dan gelen — kaliteye göre düz tomurcuklar veya ince kıvrımlar hâlinde hazırlanan bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6550,7 +6550,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Chongqing, Yongchuan'dan, düz ve ince tomurcukları ile berrak tatlılığı olan, iğne biçimli bir yeşil çaydır.",
+    "oneLine": "Chongqing, Yongchuan'dan — düz ve ince tomurcukları ile berrak tatlılığı olan, iğne biçimli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6566,7 +6566,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Anhui, Jingxian, Yongxi'den, sıkıca yuvarlanmış, dolgun ve ferahlatıcı tadıyla topak biçimli bir yeşil çaydır.",
+    "oneLine": "Anhui, Jingxian, Yongxi'den, sıkıca yuvarlanmış — dolgun ve ferahlatıcı tadıyla topak biçimli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6582,7 +6582,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Zheng'an Beyaz Yapraklı Yeşil (Guizhou)",
-    "oneLine": "Guizhou, Zheng'an'dan beyaz yapraklı bir yeşil çay: baicha olarak adlandırılır ancak yeşil çay olarak hazırlanır ve yumuşak bir tatlılığı vardır.",
+    "oneLine": "Guizhou, Zheng'an'dan beyaz yapraklı bir yeşil çay — baicha olarak adlandırılır ancak yeşil çay olarak hazırlanır ve yumuşak bir tatlılığı vardır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6598,7 +6598,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Zhaoping Gümüş Köknar Çayı",
-    "oneLine": "Guangxi, Zhaoping'den, beyaz tüyler arasından narin yeşili görünen, temiz kokulu ve uzun tatlılıklı, yassı biçimli bir yeşil çaydır.",
+    "oneLine": "Guangxi, Zhaoping'den, beyaz tüyler arasından narin yeşili görünen — temiz kokulu ve uzun tatlılıklı, yassı biçimli bir yeşil çaydır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6614,7 +6614,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zhuji-majian": {
     "name": "Zhuji Majian Çayı",
-    "oneLine": "1990'larda yaratılan, kestane kokusu, taze tatlılığı ve camda su altı ormanı etkisiyle kılıç biçimli bir Zhejiang yeşil çayıdır.",
+    "oneLine": "1990'larda yaratılan, kestane kokusu — taze tatlılığı ve camda su altı ormanı etkisiyle kılıç biçimli bir Zhejiang yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6630,7 +6630,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "1974'te Guizhou, Meitan'da geliştirilen, gümüş tüyleri, düz tomurcukları ve temiz, taze tatlılığıyla bir maofeng yeşil çayıdır.",
+    "oneLine": "1974'te Guizhou, Meitan'da geliştirilen, gümüş tüyleri — düz tomurcukları ve temiz, taze tatlılığıyla bir maofeng yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6646,7 +6646,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Shaanxi, Ziyang'dan, selenyum bakımından zengin toprakları, derin kestane kokusu ve yoğun ama buruk olmayan tadıyla tanımlanan bir maojian yeşil çayıdır.",
+    "oneLine": "Shaanxi, Ziyang'dan, selenyum bakımından zengin toprakları — derin kestane kokusu ve yoğun ama buruk olmayan tadıyla tanımlanan bir maojian yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6662,7 +6662,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Sichuan, Ya'an, Fengming'den, gümüş tomurcukları, genç kestane kokusu ve taze, canlı tadıyla bir maofeng yeşil çayıdır.",
+    "oneLine": "Sichuan, Ya'an, Fengming'den, gümüş tomurcukları — genç kestane kokusu ve taze, canlı tadıyla bir maofeng yeşil çayıdır.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6678,7 +6678,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-emei-xueya": {
     "name": "Emei Kar Tomurcuğu",
-    "oneLine": "Emei Dağı'nın yüksek dağ tomurcuklarından, gümüşi tüyleri ve berrak tatlılığıyla öne çıkan bir kar tomurcuğu yeşil çayı.",
+    "oneLine": "Emei Dağı'nın yüksek dağ tomurcuklarından — gümüşi tüyleri ve berrak tatlılığıyla öne çıkan bir kar tomurcuğu yeşil çayı.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6694,7 +6694,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Anhua Çam İğnesi",
-    "oneLine": "Bir koyu çay bölgesi olan Anhua'da 1959 yılında yaratılan, düz yaprakları ve dolgun, tatlı tadıyla öne çıkan iğne biçimli bir yeşil çay.",
+    "oneLine": "Bir koyu çay bölgesi olan Anhua'da 1959 yılında yaratılan — düz yaprakları ve dolgun, tatlı tadıyla öne çıkan iğne biçimli bir yeşil çay.",
     "oxidation": "0%",
     "ratioNote": "150 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -6710,7 +6710,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Beiyuan Oolong",
-    "oneLine": "Fujian'ın Jian'ou kentinden, Song Beiyuan haraç çayının yer adını miras alan, sakin kavurma ve yuvarlak tatlılığa sahip coğrafi işaretli bir oolong.",
+    "oneLine": "Fujian'ın Jian'ou kentinden, Song Beiyuan haraç çayının yer adını miras alan — sakin kavurma ve yuvarlak tatlılığa sahip coğrafi işaretli bir oolong.",
     "oxidation": "55%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6726,7 +6726,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Changtai Tianzhuyan Cha",
-    "oneLine": "Fujian'ın Changtai kentinden, adını Tianzhuyan yer adından alan, berrak çiçeklerden kavrulmuş derinliğe kadar biçimlerde yapılan coğrafi işaretli bir oolong.",
+    "oneLine": "Fujian'ın Changtai kentinden, adını Tianzhuyan yer adından alan — berrak çiçeklerden kavrulmuş derinliğe kadar biçimlerde yapılan coğrafi işaretli bir oolong.",
     "oxidation": "50%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6742,7 +6742,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-cuilan": {
     "name": "Cuilan Oolong",
-    "oneLine": "Tayvan'ın geniş Lishan bölgesindeki Cuilan'dan, berrak orkide kokusu ve yuvarlak tatlılığa sahip bir Qingxin yüksek dağ oolong'u.",
+    "oneLine": "Tayvan'ın geniş Lishan bölgesindeki Cuilan'dan — berrak orkide kokusu ve yuvarlak tatlılığa sahip bir Qingxin yüksek dağ oolong'u.",
     "oxidation": "20%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6758,7 +6758,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-dabu": {
     "name": "Dabu Oolong",
-    "oneLine": "Guangdong, Meizhou, Dabu İlçesi'nden, sağlam gövde, olgun meyve kokusu ve kalıcı tatlılığa sahip coğrafi işaretli bir oolong.",
+    "oneLine": "Guangdong, Meizhou, Dabu İlçesi'nden, sağlam gövde — olgun meyve kokusu ve kalıcı tatlılığa sahip coğrafi işaretli bir oolong.",
     "oxidation": "45%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -6774,7 +6774,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Bairuixiang Dancong",
-    "oneLine": "Daphne'ye benzetilen tatlı beyaz çiçek kokusu ve berrak tatlılığıyla öne çıkan nadir bir Phoenix dancong aroma tipi.",
+    "oneLine": "Nadir bir Phoenix dancong aroma tipi — Daphne'ye benzetilen tatlı beyaz çiçek kokusu ve berrak tatlılığıyla öne çıkan.",
     "oxidation": "40%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6790,7 +6790,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Huizhou Yan Cha",
-    "oneLine": "Guangdong, Huidong'da Wuyi çeşitlerinden yapılan, kavurma kokusu ve sağlam bir çerçeveye sahip kaya çayı tarzında bir oolong.",
+    "oneLine": "Guangdong, Huidong'da Wuyi çeşitlerinden yapılan — kavurma kokusu ve sağlam bir çerçeveye sahip kaya çayı tarzında bir oolong.",
     "oxidation": "50%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6806,7 +6806,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Tieguanyin ve Huangdan'dan çaprazlanan, parlak çiçekler ve altın bir likörle öne çıkan bir Fujian çeşit çayı.",
+    "oneLine": "Tieguanyin ve Huangdan'dan çaprazlanan — parlak çiçekler ve altın bir likörle öne çıkan bir Fujian çeşit çayı.",
     "oxidation": "30%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6822,7 +6822,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-longzhou": {
     "name": "Longzhou Oolong",
-    "oneLine": "Guangxi, Longzhou'da Jin Xuan'dan yapılan, yumuşak çiçekler ve yuvarlak tatlılığa sahip modern bir bölgesel oolong.",
+    "oneLine": "Guangxi, Longzhou'da Jin Xuan'dan yapılan — yumuşak çiçekler ve yuvarlak tatlılığa sahip modern bir bölgesel oolong.",
     "oxidation": "40%",
     "ratioNote": "Bir gaiwan'da 110 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -6838,7 +6838,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Fujian, Nanjing'in tulou peyzajından, kokulu Dangui çeşidini merkez alan kamu markası bir oolong.",
+    "oneLine": "Fujian, Nanjing'in tulou peyzajından — kokulu Dangui çeşidini merkez alan kamu markası bir oolong.",
     "oxidation": "40%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -6854,7 +6854,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (Wuyi Kaya Oolong'u)",
-    "oneLine": "Kavrulmuş bir çerçeve üzerinde yumuşak, yuvarlak bir doku ve uzun geri dönen tatlılık taşıyan Wuyi isimli çalısı Shi Ru.",
+    "oneLine": "Kavrulmuş bir çerçeve üzerinde yumuşak — yuvarlak bir doku ve uzun geri dönen tatlılık taşıyan Wuyi isimli çalısı Shi Ru.",
     "oxidation": "55%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6870,7 +6870,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Shaxian Hongbian Çayı",
-    "oneLine": "Kırmızı yaprak kenarı ve çiçeksi, meyvemsi, ballı aromasıyla bilinen, Fujian, Shaxian'dan tarihî bir oolong.",
+    "oneLine": "Kırmızı yaprak kenarı ve çiçeksi, meyvemsi — ballı aromasıyla bilinen, Fujian, Shaxian'dan tarihî bir oolong.",
     "oxidation": "35%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -6886,7 +6886,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-tengchong": {
     "name": "Tengchong Oolong'u",
-    "oneLine": "Yunnan, Tengchong'un volkanik yaylasından, Qingxin çiçeksi notalarını zengin tatlılık ve gövde üzerine katmanlayan bir oolong.",
+    "oneLine": "Yunnan, Tengchong'un volkanik yaylasından — Qingxin çiçeksi notalarını zengin tatlılık ve gövde üzerine katmanlayan bir oolong.",
     "oxidation": "45%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -6902,7 +6902,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-xiyan": {
     "name": "Xiyan Oolong'u",
-    "oneLine": "Guangdong, Dabu, Fenglang, Xiyan Dağı'ndan, çiçek-bal aroması, yumuşak tatlılık ve geri dönen tatlılıkla belirgin bölgesel bir oolong.",
+    "oneLine": "Guangdong, Dabu, Fenglang, Xiyan Dağı'ndan, çiçek-bal aroması — yumuşak tatlılık ve geri dönen tatlılıkla belirgin bölgesel bir oolong.",
     "oxidation": "45%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6918,7 +6918,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Yanping Oolong'u",
-    "oneLine": "Fujian, Nanping, Yanping'den, haraç çayı adını taşıyan, zengin tatlılık ve demlemeler boyunca dayanıklılık gösteren bir oolong.",
+    "oneLine": "Fujian, Nanping, Yanping'den, haraç çayı adını taşıyan — zengin tatlılık ve demlemeler boyunca dayanıklılık gösteren bir oolong.",
     "oxidation": "50%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6934,7 +6934,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Yulanxiang Dancong",
-    "oneLine": "Berrak manolya benzeri çiçek kokusu, ballı tatlılık ve uzun bitiş taşıyan bir Fenghuang Dancong koku tipi.",
+    "oneLine": "Berrak manolya benzeri çiçek kokusu — ballı tatlılık ve uzun bitiş taşıyan bir Fenghuang Dancong koku tipi.",
     "oxidation": "35%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6950,7 +6950,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Yongfu Oolong'u",
-    "oneLine": "Fujian, Zhangping, Yongfu'nun yüksek bahçelerinde Tayvan yüksek dağ tarzında yapılan berrak, çiçeksi bir oolong.",
+    "oneLine": "Fujian, Zhangping — Yongfu'nun yüksek bahçelerinde Tayvan yüksek dağ tarzında yapılan berrak, çiçeksi bir oolong.",
     "oxidation": "25%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6966,7 +6966,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Zhao'an Baxian",
-    "oneLine": "Zhao'an'da ıslah edilen Baxian çeşidinden, yüksek, berrak çeşit aroması ve hızlı geri dönen tatlılıkla belirgin bir Minnan oolong'u.",
+    "oneLine": "Zhao'an'da ıslah edilen Baxian çeşidinden, yüksek — berrak çeşit aroması ve hızlı geri dönen tatlılıkla belirgin bir Minnan oolong'u.",
     "oxidation": "40%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6982,7 +6982,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Zhengzhai Çayı",
-    "oneLine": "Fujian, Xianyou'dan, Zheng boyunun adıyla aktarılan, berrak dem ve nazikçe yayılan aromayla belirgin bölgesel bir oolong.",
+    "oneLine": "Fujian, Xianyou'dan, Zheng boyunun adıyla aktarılan — berrak dem ve nazikçe yayılan aromayla belirgin bölgesel bir oolong.",
     "oxidation": "40%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -6998,7 +6998,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou Liuxiang",
-    "oneLine": "Zhangzhou Çay Fabrikası'nda harmanlanıp rafine edilerek tamamlanan geleneksel bir Minnan oolong çayı; kavurma aromasının altında uzun süre akan çiçek kokusu taşır.",
+    "oneLine": "Zhangzhou Çay Fabrikası'nda harmanlanıp rafine edilerek tamamlanan geleneksel bir Minnan oolong çayı — kavurma aromasının altında uzun süre akan çiçek kokusu taşır.",
     "oxidation": "35%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7014,7 +7014,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou Sezhong",
-    "oneLine": "Denge ve tutarlılık için birkaç çeşitten harmanlanan güney Fujian oolong çayı; yuvarlak tatlılığın üzerinde çiçek ve kavurma aromaları taşır.",
+    "oneLine": "Denge ve tutarlılık için birkaç çeşitten harmanlanan güney Fujian oolong çayı — yuvarlak tatlılığın üzerinde çiçek ve kavurma aromaları taşır.",
     "oxidation": "45%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7030,7 +7030,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou Yizhichun",
-    "oneLine": "Zhangzhou Çay Fabrikası'nda harmanlanarak tamamlanan bir Minnan oolong çayı; berrak çiçek kokusu ve bahar çayı tazeliğiyle öne çıkar.",
+    "oneLine": "Zhangzhou Çay Fabrikası'nda harmanlanarak tamamlanan bir Minnan oolong çayı — berrak çiçek kokusu ve bahar çayı tazeliğiyle öne çıkar.",
     "oxidation": "30%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7046,7 +7046,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-aijiao": {
     "name": "Aijiao Oolong",
-    "oneLine": "Eski, alçak büyüyen kuzey Fujian çeşidinden bir oolong; çiçek-meyve aroması ve yoğun tatlılığıyla öne çıkar.",
+    "oneLine": "Eski, alçak büyüyen kuzey Fujian çeşidinden bir oolong — çiçek-meyve aroması ve yoğun tatlılığıyla öne çıkar.",
     "oxidation": "40%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7206,7 +7206,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES No.23)",
-    "oneLine": "Tayvan'da Qimen tohumundan yetiştirilen küçük yapraklı bir siyah çay çeşidi, çiçeksi-meyvemsi aroma ve parlak turuncu-kırmızı likörle.",
+    "oneLine": "Tayvan'da Qimen tohumundan yetiştirilen küçük yapraklı bir siyah çay çeşidi — çiçeksi-meyvemsi aroma ve parlak turuncu-kırmızı likörle.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7222,7 +7222,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Maojian yeşil çayının yurdu Xinyang'dan, berrak çiçeksi aroma ve pürüzsüz tatlılıkla siyah çay.",
+    "oneLine": "Maojian yeşil çayının yurdu Xinyang'dan — berrak çiçeksi aroma ve pürüzsüz tatlılıkla siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7238,7 +7238,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong No.1",
-    "oneLine": "Guangdong, Yingde'den Assam soyundan bir siyah çay çeşidi, çiçeksi bir yükselişle sert, dolgun bir fincan.",
+    "oneLine": "Guangdong, Yingde'den Assam soyundan bir siyah çay çeşidi — çiçeksi bir yükselişle sert, dolgun bir fincan.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7254,7 +7254,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong No.9",
-    "oneLine": "Yingde siyah çayının simgesel büyük yapraklı çeşidi, altın tomurcuklar ve ballı tatlılıkla.",
+    "oneLine": "Yingde siyah çayının simgesel büyük yapraklı çeşidi — altın tomurcuklar ve ballı tatlılıkla.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7270,7 +7270,7 @@ window.TEAFaiDataTur = (function () {
   },
   "white-baijian": {
     "name": "Baijian Beyaz Çayı",
-    "oneLine": "Yunnan Jinggu Dabai'nin büyük tek tomurcuklarından bir beyaz çay, sivri beyaz tüylü uçları ve berrak tatlılığıyla öne çıkar.",
+    "oneLine": "Yunnan Jinggu Dabai'nin büyük tek tomurcuklarından bir beyaz çay — sivri beyaz tüylü uçları ve berrak tatlılığıyla öne çıkar.",
     "oxidation": "5%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -7286,7 +7286,7 @@ window.TEAFaiDataTur = (function () {
   },
   "yellow-dayeqing": {
     "name": "Dayeqing Sarı Çayı",
-    "oneLine": "Guangdong büyük yapraklı bir sarı çay, altın liköre sarartılmış, pişmiş tahıl kavrukluğu ve yumuşak tatlılıkla.",
+    "oneLine": "Guangdong büyük yapraklı bir sarı çay — altın liköre sarartılmış, pişmiş tahıl kavrukluğu ve yumuşak tatlılıkla.",
     "oxidation": "15%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -7382,7 +7382,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Hubei Qingzhuan Tuğla Çayı",
-    "oneLine": "Lao qing cha'dan preslenen, kavruk aroma, ağır gövde ve sakin tatlılığa sahip Hubei'den Qingzhuan tuğla çayı.",
+    "oneLine": "Lao qing cha'dan preslenen, kavruk aroma — ağır gövde ve sakin tatlılığa sahip Hubei'den Qingzhuan tuğla çayı.",
     "oxidation": "Post-fermented",
     "ratioNote": "200 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -7414,7 +7414,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-jietan-hei": {
     "name": "Jietan Koyu Çayı",
-    "oneLine": "Hunan, Yuanling'deki Jietan çevresindeki yapraktan yığın fermente edilen, yaşlanmış aroma, odunsu hünnap benzeri tatlılık ve yoğun gövde merkezli koyu bir çay.",
+    "oneLine": "Hunan, Yuanling'deki Jietan çevresindeki yapraktan yığın fermente edilen — yaşlanmış aroma, odunsu hünnap benzeri tatlılık ve yoğun gövde merkezli koyu bir çay.",
     "oxidation": "Post-fermented",
     "ratioNote": "200 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -7430,7 +7430,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-pukeng": {
     "name": "Pukeng Koyu Çayı",
-    "oneLine": "Guangdong, Qingyuan, Shitan Kasabası, Pukeng Köyü çevresinden, yeniden buharlama ve yığın fermantasyonu berrak tatlılık ve yaşlanmış aroma veren koyu bir çay.",
+    "oneLine": "Guangdong, Qingyuan, Shitan Kasabası, Pukeng Köyü çevresinden — yeniden buharlama ve yığın fermantasyonu berrak tatlılık ve yaşlanmış aroma veren koyu bir çay.",
     "oxidation": "Post-fermented",
     "ratioNote": "200 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -7446,7 +7446,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-sheqian": {
     "name": "Sheqian Erken İlkbahar Koyu Çayı",
-    "oneLine": "İlkbahar she gününden önce toplanan ve koyu çay yöntemiyle yapılan erken ilkbahar yaprağı, fermantasyon yumuşaklığının altında genç yaprak berraklığını korur.",
+    "oneLine": "İlkbahar she gününden önce toplanan ve koyu çay yöntemiyle yapılan erken ilkbahar yaprağı — fermantasyon yumuşaklığının altında genç yaprak berraklığını korur.",
     "oxidation": "Post-fermented",
     "ratioNote": "200 ml'ye 5 g",
     "rounds": "5–7 demleme",
@@ -7462,7 +7462,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-bianzi": {
     "name": "Örgü Pu'er Çayı",
-    "oneLine": "Örgü halinde örülmüş Pu'er yaprağı; tat şekle değil, baz yaprağın çiğ mi yoksa olgun mu olduğuna bağlıdır.",
+    "oneLine": "Örgü halinde örülmüş Pu'er yaprağı — tat şekle değil, baz yaprağın çiğ mi yoksa olgun mu olduğuna bağlıdır.",
     "oxidation": "Post-fermented",
     "ratioNote": "110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7478,7 +7478,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-bazi": {
     "name": "Demet Pu'er Çayı",
-    "oneLine": "Demetler hâlinde bağlanmış Pu'er yaprağı; tadı şekline değil, temel yaprağın ham mı olgun mu olduğuna bağlıdır.",
+    "oneLine": "Demetler hâlinde bağlanmış Pu'er yaprağı — tadı şekline değil, temel yaprağın ham mı olgun mu olduğuna bağlıdır.",
     "oxidation": "Post-fermented",
     "ratioNote": "110 ml'ye 5 g",
     "rounds": "6–8 demleme",
@@ -7494,7 +7494,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-dahonggan": {
     "name": "Dahonggan Narenciye Pu'er",
-    "oneLine": "Olgun kırmızı mandalina kabuğuna doldurulmuş narenciye pu'er; olgun pu'er'in yuvarlak tatlılığı üzerine tatlı kabuk aroması katmanlanır.",
+    "oneLine": "Olgun kırmızı mandalina kabuğuna doldurulmuş narenciye pu'er — olgun pu'er'in yuvarlak tatlılığı üzerine tatlı kabuk aroması katmanlanır.",
     "oxidation": "Post-fermented",
     "ratioNote": "200 ml'ye 8 g",
     "rounds": "5–7 demleme",
@@ -7510,7 +7510,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-jingua-gong": {
     "name": "Jingua Gong Kavun Biçimli Pu'er",
-    "oneLine": "Kavun biçiminde preslenmiş Yunnan pu'er; hem ham hem olgun çeşitleri yapılır ve dem ile buruklukları çok farklıdır.",
+    "oneLine": "Kavun biçiminde preslenmiş Yunnan pu'er — hem ham hem olgun çeşitleri yapılır ve dem ile buruklukları çok farklıdır.",
     "oxidation": "Post-fermented",
     "ratioNote": "100 ml'ye 7 g",
     "rounds": "6–8 demleme",
@@ -7526,7 +7526,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-suiyinzi": {
     "name": "Suiyinzi Olgun Pu'er Parçacıkları",
-    "oneLine": "Olgun pu'er yığın fermantasyonu sırasında oluşan küçük, ayıklanmış topaklar; koyu bir dem ve yavaş açılan hünnap benzeri tatlılık verir.",
+    "oneLine": "Olgun pu'er yığın fermantasyonu sırasında oluşan küçük, ayıklanmış topaklar — koyu bir dem ve yavaş açılan hünnap benzeri tatlılık verir.",
     "oxidation": "Post-fermented",
     "ratioNote": "100 ml'ye 7 g",
     "rounds": "6–8 demleme",
@@ -7542,7 +7542,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Yeşil çaya zengin beyaz champaca parfümü taşıyan kokulu bir çay; berrak bir demin üzerinde kremamsı tatlı çiçeksilik.",
+    "oneLine": "Yeşil çaya zengin beyaz champaca parfümü taşıyan kokulu bir çay — berrak bir demin üzerinde kremamsı tatlı çiçeksilik.",
     "oxidation": "0% (green tea base)",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3 demleme",
@@ -7558,7 +7558,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-lily": {
     "name": "Zambak Çiçeği Çayı",
-    "oneLine": "Kurutulmuş zambak taç yapraklarının demlemesi; yumuşak çiçek kokusu ve hafif tatlılıkla belirginleşir.",
+    "oneLine": "Kurutulmuş zambak taç yapraklarının demlemesi — yumuşak çiçek kokusu ve hafif tatlılıkla belirginleşir.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7574,7 +7574,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Kurutulmuş acı portakal çiçeklerinin kafeinsiz bitkisel demlemesi; tatlıya dönen yumuşak acılıkla parlak ve berrak.",
+    "oneLine": "Kurutulmuş acı portakal çiçeklerinin kafeinsiz bitkisel demlemesi — tatlıya dönen yumuşak acılıkla parlak ve berrak.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3 demleme",
@@ -7590,7 +7590,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-azalea": {
     "name": "Açelya Çiçeği Çayı",
-    "oneLine": "Kurutulmuş yenilebilir açelyanın ilkbahar çiçeği çayı; soluk pembe dem ve yumuşak çiçek kokusuyla belirginleşir.",
+    "oneLine": "Kurutulmuş yenilebilir açelyanın ilkbahar çiçeği çayı — soluk pembe dem ve yumuşak çiçek kokusuyla belirginleşir.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7606,7 +7606,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-senna": {
     "name": "Sinameki Yaprağı Çayı",
-    "oneLine": "Kurutulmuş sinameki yaprakçıklarının tıbbi malzemesi; günlük içecek olarak içmeyiniz ve önce uyarıları kontrol ediniz.",
+    "oneLine": "Kurutulmuş sinameki yaprakçıklarının tıbbi malzemesi — günlük içecek olarak içmeyiniz ve önce uyarıları kontrol ediniz.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "250 ml'ye 2 g",
     "rounds": "1 demleme (yalnızca gerektiğinde)",
@@ -7622,7 +7622,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Hongqiaomei Çiçeği Çayı",
-    "oneLine": "Rengi ve biçimi için tüketilen kurutulmuş küçük pembe çiçek başları; bilimsel ad doğrulaması tutarsızdır.",
+    "oneLine": "Rengi ve biçimi için tüketilen kurutulmuş küçük pembe çiçek başları — bilimsel ad doğrulaması tutarsızdır.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7638,7 +7638,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-jiaogulan": {
     "name": "Jiaogulan Çayı",
-    "oneLine": "Kurutulmuş jiaogulan yaprak ve saplarından yapılan, hafif acılığın ardında dolaşan tatlılıkla öne çıkan bir ikame çaydır.",
+    "oneLine": "Kurutulmuş jiaogulan yaprak ve saplarından yapılan — hafif acılığın ardında dolaşan tatlılıkla öne çıkan bir ikame çaydır.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7654,7 +7654,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-calendula": {
     "name": "Calendula Çiçeği Çayı",
-    "oneLine": "Kurutulmuş calendula taç yapraklarından yapılan, altın rengi dem ve hafif acılıkla öne çıkan bir çiçek çayıdır.",
+    "oneLine": "Kurutulmuş calendula taç yapraklarından yapılan — altın rengi dem ve hafif acılıkla öne çıkan bir çiçek çayıdır.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7670,7 +7670,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-carnation": {
     "name": "Karanfil Çiçeği Çayı",
-    "oneLine": "Kurutulmuş yenilebilir karanfil taç yapraklarından yapılan, soluk pembe dem ve nazik kokuyla öne çıkan bir çiçek çayıdır.",
+    "oneLine": "Kurutulmuş yenilebilir karanfil taç yapraklarından yapılan — soluk pembe dem ve nazik kokuyla öne çıkan bir çiçek çayıdır.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7686,7 +7686,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-kuding": {
     "name": "Kuding Çayı",
-    "oneLine": "Güçlü acılığı ve ardında tatlılığı olan, az miktarda ve kısa demlenen bir yaprak ikamesidir.",
+    "oneLine": "Güçlü acılığı ve ardında tatlılığı olan — az miktarda ve kısa demlenen bir yaprak ikamesidir.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "250 ml'ye 2 g",
     "rounds": "3 demleme",
@@ -7702,7 +7702,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Lotus Plumule Çayı",
-    "oneLine": "Kurutulmuş yeşil lotus plumulelerinden yapılan, berrak acılık ve ardında tatlılıkla öne çıkan bir ikame çaydır.",
+    "oneLine": "Kurutulmuş yeşil lotus plumulelerinden yapılan — berrak acılık ve ardında tatlılıkla öne çıkan bir ikame çaydır.",
     "oxidation": "Not applicable (herbal)",
     "ratioNote": "200 ml'ye 1 g",
     "rounds": "2–3 demleme",
@@ -7718,7 +7718,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-luobuma": {
     "name": "Luobuma Çayı",
-    "oneLine": "Xinjiang bölgesinden bir luobuma yaprağı ikamesi olup yeşil aroma ve sade, hafif tatlılıkla öne çıkar.",
+    "oneLine": "Xinjiang bölgesinden bir luobuma yaprağı ikamesi olup yeşil aroma ve sade — hafif tatlılıkla öne çıkar.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7734,7 +7734,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-peony-flower": {
     "name": "Şakayık Çiçeği Çayı",
-    "oneLine": "Bütün kurutulmuş şakayıktan yapılan, bal benzeri koku ve berrak tatlılıkla öne çıkan bir çiçek çayıdır.",
+    "oneLine": "Bütün kurutulmuş şakayıktan yapılan — bal benzeri koku ve berrak tatlılıkla öne çıkan bir çiçek çayıdır.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7750,7 +7750,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-lemon-slice": {
     "name": "Kurutulmuş Limon Çayı",
-    "oneLine": "İnce kurutulmuş limon dilimlerinden yapılan, ekşilik ve kabuk aromasıyla öne çıkan bir demlemedir.",
+    "oneLine": "İnce kurutulmuş limon dilimlerinden yapılan — ekşilik ve kabuk aromasıyla öne çıkan bir demlemedir.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 5 g (yaklaşık 2 dilim)",
     "rounds": "2–3 demleme",
@@ -7766,7 +7766,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-apple-blossom": {
     "name": "Elma Çiçeği Çayı",
-    "oneLine": "Kurutulmuş ilkbahar elma tomurcuklarından yapılan, nazik koku ve elma benzeri tatlılıkla öne çıkan bir çiçek çayıdır.",
+    "oneLine": "Kurutulmuş ilkbahar elma tomurcuklarından yapılan — nazik koku ve elma benzeri tatlılıkla öne çıkan bir çiçek çayıdır.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7782,7 +7782,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-hawthorn": {
     "name": "Alıç Çayı",
-    "oneLine": "Kurutulmuş alıç meyvesinin kaynatılmasıyla yapılan, tatlı-ekşi kırmızı tadıyla öne çıkan bir ikame çaydır.",
+    "oneLine": "Kurutulmuş alıç meyvesinin kaynatılmasıyla yapılan — tatlı-ekşi kırmızı tadıyla öne çıkan bir ikame çaydır.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "500 ml'ye 10 g",
     "rounds": "2 demleme",
@@ -7798,7 +7798,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Xinhui chenpi'ye sarılıp yıllandırılan tuzlu zeytin; tuzlu-ekşi narenciye kokusuyla öne çıkar.",
+    "oneLine": "Xinhui chenpi'ye sarılıp yıllandırılan tuzlu zeytin — tuzlu-ekşi narenciye kokusuyla öne çıkar.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "800 ml'ye 1 adet (yaklaşık 8 g)",
     "rounds": "2 demleme",
@@ -7814,7 +7814,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Sanqi Çiçeği Çayı",
-    "oneLine": "Kurutulmuş Yunnan sanqi tomurcuklarından yapılan, ginsengi andıran kokusu ve acılığının ardındaki tatlılığıyla öne çıkan bir çay ikamesidir.",
+    "oneLine": "Kurutulmuş Yunnan sanqi tomurcuklarından yapılan — ginsengi andıran kokusu ve acılığının ardındaki tatlılığıyla öne çıkan bir çay ikamesidir.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7830,7 +7830,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-peach-blossom": {
     "name": "Şeftali Çiçeği Çayı",
-    "oneLine": "Kurutulmuş soluk pembe şeftali çiçeğinden yapılan, hafif bahar kokusu ve sade tadıyla öne çıkan bir çiçek çayıdır.",
+    "oneLine": "Kurutulmuş soluk pembe şeftali çiçeğinden yapılan — hafif bahar kokusu ve sade tadıyla öne çıkan bir çiçek çayıdır.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2–3 demleme",
@@ -7846,7 +7846,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Xinhui Chenpi",
-    "oneLine": "Kurutulup uzun süre yıllandırılan mandalina kabuğu; Xinhui chazhi-gan kabuğunun yoğun narenciye kokusuyla öne çıkar.",
+    "oneLine": "Kurutulup uzun süre yıllandırılan mandalina kabuğu — Xinhui chazhi-gan kabuğunun yoğun narenciye kokusuyla öne çıkar.",
     "oxidation": "Not applicable (ingredient / herbal infusion)",
     "ratioNote": "500 ml'ye 3 g (bir parça)",
     "rounds": "2 demleme",
@@ -7862,7 +7862,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-china-rose": {
     "name": "Çin Gülü Çayı",
-    "oneLine": "Tekrar tekrar çiçek açan bir gül olan Çin gülünün (Rosa chinensis) kurutulmuş tomurcukları; berrak bir gül aroması, hafif tatlılık ve hafif acılık verir.",
+    "oneLine": "Tekrar tekrar çiçek açan bir gül olan Çin gülünün (Rosa chinensis) kurutulmuş tomurcukları — berrak bir gül aroması, hafif tatlılık ve hafif acılık verir.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7878,7 +7878,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Bambu Yaprağı Çayı",
-    "oneLine": "Kurutulmuş genç bambu yaprakları; yeşil, çimensi kokusu ve berrak, hafif tatlılığıyla kafeinsiz bir demlemedir. Tıbbi danzhuye'den (Lophatherum) farklı bir bitkidir.",
+    "oneLine": "Kurutulmuş genç bambu yaprakları — yeşil, çimensi kokusu ve berrak, hafif tatlılığıyla kafeinsiz bir demlemedir. Tıbbi danzhuye'den (Lophatherum) farklı bir bitkidir.",
     "oxidation": "Not applicable (herbal infusion)",
     "ratioNote": "300 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7894,7 +7894,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-zhulanhua": {
     "name": "Zhulan Çiçeği Çayı",
-    "oneLine": "Zhulan çiçekleriyle kokulandırılmış Shexian yeşil çayı; berrak yeşil tadın üzerinde zarif, minik sarı çiçekler.",
+    "oneLine": "Zhulan çiçekleriyle kokulandırılmış Shexian yeşil çayı — berrak yeşil tadın üzerinde zarif, minik sarı çiçekler.",
     "oxidation": "0% (green tea base)",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -7910,7 +7910,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-malawi": {
     "name": "Malavi Siyah Çayı",
-    "oneLine": "Afrika'nın kesintisiz faaliyet gösteren en eski ticari çay endüstrisinden siyah çay; demi derin, gücü canlıdır.",
+    "oneLine": "Afrika'nın kesintisiz faaliyet gösteren en eski ticari çay endüstrisinden siyah çay — demi derin, gücü canlıdır.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "1–2 demleme",
@@ -7926,7 +7926,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-java": {
     "name": "Java Siyah Çayı",
-    "oneLine": "Batı Java'nın Priangan yaylalarından ortodoks siyah çay; temiz canlılığın üzerinde malt ve kuru meyve.",
+    "oneLine": "Batı Java'nın Priangan yaylalarından ortodoks siyah çay — temiz canlılığın üzerinde malt ve kuru meyve.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -7974,7 +7974,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Anxi'nin Luoyan bölgesinden bir oolong çeşidi; ondan yapılan temsilî çay Huang Jin Gui'dir.",
+    "oneLine": "Anxi'nin Luoyan bölgesinden bir oolong çeşidi — ondan yapılan temsilî çay Huang Jin Gui'dir.",
     "oxidation": "about 35%",
     "ratioNote": "110 ml gaiwan'da 7 g",
     "rounds": "6 demleme",
@@ -7990,7 +7990,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Jin Xuan'ın polen ebeveyni ve Cuiyu'nun tohum ebeveyni olan Tayvanlı bir yerel çeşit; Tayvan oolong ıslahının kökeninde yer alır.",
+    "oneLine": "Jin Xuan'ın polen ebeveyni ve Cuiyu'nun tohum ebeveyni olan Tayvanlı bir yerel çeşit — Tayvan oolong ıslahının kökeninde yer alır.",
     "oxidation": "about 25%",
     "ratioNote": "150 ml'ye 5 g",
     "rounds": "5 demleme",
@@ -8006,7 +8006,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-peach-oolong": {
     "name": "Şeftali Oolongu",
-    "oneLine": "Şeftaliyle kokulandırılıp kuru şeftali parçalarıyla harmanlanan Tayvan oolongu; hafif çiçeksi notaların üzerinde olgun beyaz şeftali tatlılığı yayılır.",
+    "oneLine": "Şeftaliyle kokulandırılıp kuru şeftali parçalarıyla harmanlanan Tayvan oolongu — hafif çiçeksi notaların üzerinde olgun beyaz şeftali tatlılığı yayılır.",
     "oxidation": "about 20–40% (depends on base)",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3–4 demleme",
@@ -8022,7 +8022,7 @@ window.TEAFaiDataTur = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Yuzu Pu'er",
-    "oneLine": "Yuzu kabuğuyla kokulandırılmış olgun pu'er; acı-tatlı, parlak kokusu olgun çay tatlılığının üzerine katmanlanır.",
+    "oneLine": "Yuzu kabuğuyla kokulandırılmış olgun pu'er — acı-tatlı, parlak kokusu olgun çay tatlılığının üzerine katmanlanır.",
     "oxidation": "Post-fermented · ripe",
     "ratioNote": "200 ml'ye 5 g, bir durulama",
     "rounds": "6–8 demleme",
@@ -8038,7 +8038,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-azores": {
     "name": "Azorlar Siyah Çayı",
-    "oneLine": "Volkanik bir Atlantik adası olan São Miguel'den, berrak dem suyu ve yumuşak malt tatlılığı olan siyah çay.",
+    "oneLine": "Volkanik bir Atlantik adası olan São Miguel'den — berrak dem suyu ve yumuşak malt tatlılığı olan siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8054,7 +8054,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-krasnodar": {
     "name": "Krasnodar Siyah Çayı",
-    "oneLine": "Karadeniz kıyısındaki Soçi bölgesinden, koyu dem suyu, lezzetli malt aroması ve berrak burukluğu olan siyah çay.",
+    "oneLine": "Karadeniz kıyısındaki Soçi bölgesinden, koyu dem suyu — lezzetli malt aroması ve berrak burukluğu olan siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8070,7 +8070,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-lankaran": {
     "name": "Lenkeran Siyah Çayı",
-    "oneLine": "Hazar kıyısındaki Lenkeran'dan, koyu dem suyu, malt tatlılığı ve sağlam gövdesi olan siyah çay.",
+    "oneLine": "Hazar kıyısındaki Lenkeran'dan, koyu dem suyu — malt tatlılığı ve sağlam gövdesi olan siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8086,7 +8086,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black-charleston": {
     "name": "Charleston Siyah Çayı",
-    "oneLine": "Amerika Birleşik Devletleri'nde Wadmalaw Adası'nda yetiştirilen, berrak dem suyu ve yumuşak malt tatlılığı olan siyah çay.",
+    "oneLine": "Amerika Birleşik Devletleri'nde Wadmalaw Adası'nda yetiştirilen — berrak dem suyu ve yumuşak malt tatlılığı olan siyah çay.",
     "oxidation": "100%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8102,7 +8102,7 @@ window.TEAFaiDataTur = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Kuru kahve kirazı kabuğu ve posasının demlemesi; kuru üzüm ve hibiskus gibi ekşi-tatlı.",
+    "oneLine": "Kuru kahve kirazı kabuğu ve posasının demlemesi — kuru üzüm ve hibiskus gibi ekşi-tatlı.",
     "oxidation": "No oxidation · low caffeine",
     "ratioNote": "200 ml'ye 5 g",
     "rounds": "2 demleme",
@@ -8118,7 +8118,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-dandelion": {
     "name": "Karahindiba Çayı",
-    "oneLine": "Kavrulmuş karahindiba kökü veya kurutulmuş yaprağı demlenir; iştah açıcı kavurma aroması ve acılığı vardır.",
+    "oneLine": "Kavrulmuş karahindiba kökü veya kurutulmuş yaprağı demlenir — iştah açıcı kavurma aroması ve acılığı vardır.",
     "oxidation": "No oxidation · caffeine-free",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8134,7 +8134,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-mogwa": {
     "name": "Ayva Çayı",
-    "oneLine": "Balda veya şekerde bekletilmiş ayvanın sıcak suda çözdürüldüğü Kore kış içeceği; güçlü aromalı, tatlı-ekşidir.",
+    "oneLine": "Balda veya şekerde bekletilmiş ayvanın sıcak suda çözdürüldüğü Kore kış içeceği — güçlü aromalı, tatlı-ekşidir.",
     "oxidation": "No oxidation · caffeine-free",
     "ratioNote": "200 ml'ye 2 yemek kaşığı şurup",
     "rounds": "1 porsiyon",
@@ -8150,7 +8150,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-pine": {
     "name": "Çam İğnesi Çayı",
-    "oneLine": "Kurutulmuş çam sürgünleri demlenir; berrak çam aroması ve sade bir tadı vardır.",
+    "oneLine": "Kurutulmuş çam sürgünleri demlenir — berrak çam aroması ve sade bir tadı vardır.",
     "oxidation": "No oxidation · caffeine-free",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2 demleme",
@@ -8166,7 +8166,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Gyokuro ve kaliteli sencha saplarından yapılan Japon sap çayı; tatlı ve yumuşak iştah açıcı, acılığı azdır.",
+    "oneLine": "Gyokuro ve kaliteli sencha saplarından yapılan Japon sap çayı — tatlı ve yumuşak iştah açıcı, acılığı azdır.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -8182,7 +8182,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Toyama, Asahi'den, yaz yapraklarından küfle fermente edilen, ardından kaynatılıp köpürene kadar çırpılan koyu çay.",
+    "oneLine": "Toyama, Asahi'den, yaz yapraklarından küfle fermente edilen — ardından kaynatılıp köpürene kadar çırpılan koyu çay.",
     "oxidation": "Post-fermented",
     "ratioNote": "300 ml'ye 5 g",
     "rounds": "2 porsiyon",
@@ -8198,7 +8198,7 @@ window.TEAFaiDataTur = (function () {
   },
   "green-sayama": {
     "name": "Sayama Çayı",
-    "oneLine": "Saitama'nın güneybatısındaki kalın yapraklardan yapılan, güçlü son kavurma ve kuvvetli tadıyla öne çıkan sencha.",
+    "oneLine": "Saitama'nın güneybatısındaki kalın yapraklardan yapılan — güçlü son kavurma ve kuvvetli tadıyla öne çıkan sencha.",
     "oxidation": "0%",
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "2–3 demleme",
@@ -8390,7 +8390,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-geranium": {
     "name": "Sardunya",
-    "oneLine": "Kokulu sardunya yaprağı demlenir; gül, limon ve bitkisel ferahlık; gerçek Geranium değildir.",
+    "oneLine": "Kokulu sardunya yaprağı demlenir — gül, limon ve bitkisel ferahlık; gerçek Geranium değildir.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "200 ml'ye 2 g (2–3 yaprak)",
     "rounds": "2 demleme",
@@ -8470,7 +8470,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Kızarmış tencere dibi pirincin kaynatılmasıyla yapılan içecek; kavrulmuş pirinç lezzeti ve yumuşak tatlılık.",
+    "oneLine": "Kızarmış tencere dibi pirincin kaynatılmasıyla yapılan içecek — kavrulmuş pirinç lezzeti ve yumuşak tatlılık.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "500 ml'ye 30 g nurungji",
     "rounds": "2 demleme",
@@ -8486,7 +8486,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-angelica": {
     "name": "Melekotu",
-    "oneLine": "Melekotu kökü kaynatması, tatlı ve keskin bitkisel aroma; tür ayrımı gerekir.",
+    "oneLine": "Melekotu kökü kaynatması, tatlı ve keskin bitkisel aroma — tür ayrımı gerekir.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "500 ml'ye 5 g",
     "rounds": "2 demleme",
@@ -8502,7 +8502,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-cinnamon": {
     "name": "Tarçın",
-    "oneLine": "Kaynatılan tarçın kabuğu, tatlı ve keskin aroma; cassia ile Seylan farklı türlerdir.",
+    "oneLine": "Kaynatılan tarçın kabuğu, tatlı ve keskin aroma — cassia ile Seylan farklı türlerdir.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "500 ml'ye 5 g (bir çubuk)",
     "rounds": "2 demleme",
@@ -8518,7 +8518,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-tamarind": {
     "name": "Demirhindi",
-    "oneLine": "Suda eritilen demirhindi posası; önce mayhoşluk, arkada tatlılık.",
+    "oneLine": "Suda eritilen demirhindi posası — önce mayhoşluk, arkada tatlılık.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "500 ml'ye 10 g posa",
     "rounds": "2 demleme",
@@ -8534,7 +8534,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-marjoram": {
     "name": "Mercanköşk",
-    "oneLine": "Demlenen mercanköşk yaprağı, tatlı ve sıcak bitkisel aroma; kekikten farklı bir türdür.",
+    "oneLine": "Demlenen mercanköşk yaprağı, tatlı ve sıcak bitkisel aroma — kekikten farklı bir türdür.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "200 ml'ye 2 g",
     "rounds": "2 demleme",
@@ -8550,7 +8550,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-acacia": {
     "name": "Akasya",
-    "oneLine": "Demlenen kurutulmuş Robinia çiçekleri, balımsı tatlı çiçek aroması; gerçek Acacia değildir.",
+    "oneLine": "Demlenen kurutulmuş Robinia çiçekleri, balımsı tatlı çiçek aroması — gerçek Acacia değildir.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2 demleme",
@@ -8566,7 +8566,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-edelweiss": {
     "name": "Edelweiss",
-    "oneLine": "Demlenen kültür edelweiss çiçekleri, hafif çiçek notalarıyla sade ve berrak tat.",
+    "oneLine": "Demlenen kültür edelweiss çiçekleri — hafif çiçek notalarıyla sade ve berrak tat.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "300 ml'ye 2 g",
     "rounds": "2 demleme",
@@ -8582,7 +8582,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanthus",
-    "oneLine": "Tek başına demlenen osmanthus çiçekleri, kayısı ve şeftaliye benzer tatlı çiçek aroması.",
+    "oneLine": "Tek başına demlenen osmanthus çiçekleri — kayısı ve şeftaliye benzer tatlı çiçek aroması.",
     "oxidation": "Yok · kafeinsiz",
     "ratioNote": "300 ml'ye 2 g çiçek (2 tsp)",
     "rounds": "3 demleme",
@@ -8598,7 +8598,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-celosia": {
     "name": "Horozibiği",
-    "oneLine": "Kurutulmuş horozibiği çiçekleri demlenir; soluk pembe likör, berrak ve sade bir tat verir.",
+    "oneLine": "Kurutulmuş horozibiği çiçekleri demlenir — soluk pembe likör, berrak ve sade bir tat verir.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 3 g çiçek",
     "rounds": "3 demleme",
@@ -8614,7 +8614,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-violet": {
     "name": "Menekşe",
-    "oneLine": "Kurutulmuş menekşe çiçekleri demlenir; asitle pembeye dönen menekşe rengi likör verir.",
+    "oneLine": "Kurutulmuş menekşe çiçekleri demlenir — asitle pembeye dönen menekşe rengi likör verir.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 2 g çiçek",
     "rounds": "3 demleme",
@@ -8630,7 +8630,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-iris": {
     "name": "Süsen",
-    "oneLine": "Süsen yaygın olarak çay olarak içilmez; bu kayıt ansiklopedik amaçlıdır.",
+    "oneLine": "Süsen yaygın olarak çay olarak içilmez — bu kayıt ansiklopedik amaçlıdır.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 2 g çiçek",
     "rounds": "2 demleme",
@@ -8646,7 +8646,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-pansy": {
     "name": "Hercai Menekşe",
-    "oneLine": "Gıda amaçlı yetiştirilen hercai menekşe çiçekleri demlenir; renk ilgisi ve hafif aroma verir.",
+    "oneLine": "Gıda amaçlı yetiştirilen hercai menekşe çiçekleri demlenir — renk ilgisi ve hafif aroma verir.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 2 g çiçek",
     "rounds": "3 demleme",
@@ -8662,7 +8662,7 @@ window.TEAFaiDataTur = (function () {
   },
   "herb-freesia": {
     "name": "Frezya",
-    "oneLine": "Frezya yaygın olarak çay olarak içilmez; bu kayıt ansiklopedik amaçlıdır.",
+    "oneLine": "Frezya yaygın olarak çay olarak içilmez — bu kayıt ansiklopedik amaçlıdır.",
     "oxidation": "None · caffeine-free",
     "ratioNote": "300 ml'ye 2 g çiçek",
     "rounds": "2 demleme",
@@ -8739,7 +8739,7 @@ window.TEAFaiDataTur = (function () {
   },
   "oolong": {
     "name": "Oolong çayı",
-    "oneLine": "Yarı oksidasyon sanatı: tam istediğiniz noktada durmak.",
+    "oneLine": "Yarı oksidasyon sanatı — tam istediğiniz noktada durmak.",
     "oxidation": "15–70%",
     "ratioNote": "Gaiwan'da 110 ml'ye 5–7 g; Batı usulü fincanda 300 ml'ye 5 g",
     "rounds": "7–10 demleme",
@@ -8759,7 +8759,7 @@ window.TEAFaiDataTur = (function () {
   },
   "black": {
     "name": "Siyah çay",
-    "oneLine": "Tamamen okside edilmiş. Kırmızı renk ve sütü taşıma gücü buradan gelir.",
+    "oneLine": "Tamamen okside edilmiş — Kırmızı renk ve sütü taşıma gücü buradan gelir.",
     "oxidation": "80–95%",
     "ratioNote": "Sütlü çay için, daha koyu bir fincan için 200 ml'ye 5 g kullanın",
     "rounds": "1–2 demleme",
@@ -8780,7 +8780,7 @@ window.TEAFaiDataTur = (function () {
   },
   "dark": {
     "name": "Koyu çay · Pu-erh",
-    "oneLine": "Burada zaman bir raf ömrü değildir; bir malzemedir.",
+    "oneLine": "Burada zaman bir raf ömrü değildir — bir malzemedir.",
     "oxidation": "Sonradan fermente edilmiş",
     "ratioNote": "Gaiwan veya Yixing demlikte 100 ml'ye 5 g; bir veya iki kez durulayın",
     "rounds": "8 veya daha fazla demleme",

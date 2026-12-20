@@ -3957,7 +3957,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-maoxie": {
     "name": "Ô long Maoxie (An Khê)",
-    "oneLine": "Một trong bốn danh trà của An Khê: giống có búp non phủ lông tơ và mép lá răng cưa cong như càng cua, vì thế gọi là 'cua lông'. Hương hoa nhài và vị ngọt trong.",
+    "oneLine": "Một trong bốn danh trà của An Khê — giống có búp non phủ lông tơ và mép lá răng cưa cong như càng cua, vì thế gọi là 'cua lông'. Hương hoa nhài và vị ngọt trong.",
     "oxidation": "khoảng 20%",
     "ratioNote": "4 g cho 150 ml",
     "rounds": "6–7 lần pha",
@@ -3973,7 +3973,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Hoàng trà Đại Ngộ",
-    "oneLine": "Hoàng trà mới từ huyện Đại Ngộ, Hồ Bắc, làm từ lá hè và thu; ủ vàng ba lần cho hương mật ong và vị ngọt mềm.",
+    "oneLine": "Hoàng trà mới từ huyện Đại Ngộ, Hồ Bắc, làm từ lá hè và thu — ủ vàng ba lần cho hương mật ong và vị ngọt mềm.",
     "oxidation": "khoảng 20%",
     "ratioNote": "3–4 g cho 150 ml",
     "rounds": "3–4 lần pha",
@@ -3989,7 +3989,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Hoàng trà Triệu Khánh",
-    "oneLine": "Hoàng trà từ chân đồi ấm ẩm của Triệu Khánh ở Quảng Đông, ủ vàng bằng muộn hoàng (menhuang) cho nước trà vàng óng, vị ngọt mềm và ấm áp như ngũ cốc nấu chín.",
+    "oneLine": "Hoàng trà từ chân đồi ấm ẩm của Triệu Khánh ở Quảng Đông — ủ vàng bằng muộn hoàng (menhuang) cho nước trà vàng óng, vị ngọt mềm và ấm áp như ngũ cốc nấu chín.",
     "oxidation": "15%",
     "ratioNote": "3 g cho 200 ml",
     "rounds": "3–4 lần pha",
@@ -4005,7 +4005,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Minh Tiền Hoàng Kim Nha",
-    "oneLine": "Búp vàng của giống Hoàng Kim Nha hái trước Thanh Minh, vị ngọt trong và umami, rất ít đắng.",
+    "oneLine": "Búp vàng của giống Hoàng Kim Nha hái trước Thanh Minh — vị ngọt trong và umami, rất ít đắng.",
     "oxidation": "khoảng 10%",
     "ratioNote": "3 g cho 150 ml",
     "rounds": "3–4 lần pha",
@@ -4021,7 +4021,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Tuo pu-erh chín của Hạ Quan làm để xuất khẩu sang Pháp, nổi tiếng với vị ngọt tròn và hương lên men như caramel.",
+    "oneLine": "Tuo pu-erh chín của Hạ Quan làm để xuất khẩu sang Pháp — nổi tiếng với vị ngọt tròn và hương lên men như caramel.",
     "oxidation": "hậu lên men",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -4037,7 +4037,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Pu-erh lá lớn từ Mạnh Hải, Tây Song Bản Nạp, Vân Nam, nổi tiếng mạnh và hồi ngọt rõ.",
+    "oneLine": "Pu-erh lá lớn từ Mạnh Hải, Tây Song Bản Nạp — Vân Nam, nổi tiếng mạnh và hồi ngọt rõ.",
     "oxidation": "hậu lên men",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -4069,7 +4069,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Baozhong Đài Loan từ giống Qingxin Oolong, oxy hóa nhẹ và vo thành sợi, hương hoa trong trẻo như lan và dành dành.",
+    "oneLine": "Baozhong Đài Loan từ giống Qingxin Oolong — oxy hóa nhẹ và vo thành sợi, hương hoa trong trẻo như lan và dành dành.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -4085,7 +4085,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-mudanwang": {
     "name": "Mẫu Đơn Vương",
-    "oneLine": "Tên gọi cho hạng cao nhất của Bạch Mẫu Đơn: búp đầu xuân lớn, mập với một lá nhỏ vừa bắt đầu mở.",
+    "oneLine": "Tên gọi cho hạng cao nhất của Bạch Mẫu Đơn — búp đầu xuân lớn, mập với một lá nhỏ vừa bắt đầu mở.",
     "oxidation": "khoảng 5–10%",
     "ratioNote": "4–5 g cho 150 ml",
     "rounds": "5–6 lần pha",
@@ -4101,7 +4101,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-shuixian-bai": {
     "name": "Thủy Tiên Bạch",
-    "oneLine": "Bạch trà hương hoa rõ như lan, làm bằng cách làm héo và sấy búp cùng lá non của giống Thủy Tiên lá lớn, vốn nổi tiếng hơn như giống ô long.",
+    "oneLine": "Bạch trà hương hoa rõ như lan — làm bằng cách làm héo và sấy búp cùng lá non của giống Thủy Tiên lá lớn, vốn nổi tiếng hơn như giống ô long.",
     "oxidation": "khoảng 5–10%",
     "ratioNote": "4 g cho 200 ml",
     "rounds": "5–6 lần pha",
@@ -4117,7 +4117,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Tùng Khê Cửu Long Đại Bạch",
-    "oneLine": "Bạch trà từ giống Cửu Long Đại Bạch của huyện Tùng Khê, Phúc Kiến, nổi tiếng với búp lớn mập, lông tơ bạc dày, hương hoa trong và vị ngọt.",
+    "oneLine": "Bạch trà từ giống Cửu Long Đại Bạch của huyện Tùng Khê — Phúc Kiến, nổi tiếng với búp lớn mập, lông tơ bạc dày, hương hoa trong và vị ngọt.",
     "oxidation": "khoảng 5–10%",
     "ratioNote": "4–5 g cho 150 ml",
     "rounds": "4–6 lần pha",
@@ -4149,7 +4149,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-azores": {
       "name": "Trà đen Azores",
-      "oneLine": "Trà đen từ São Miguel, một hòn đảo núi lửa ở Đại Tây Dương, với nước trà trong và vị ngọt mạch nha mềm.",
+      "oneLine": "Trà đen từ São Miguel, một hòn đảo núi lửa ở Đại Tây Dương — với nước trà trong và vị ngọt mạch nha mềm.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -4197,7 +4197,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-charleston": {
       "name": "Trà đen Charleston",
-      "oneLine": "Trà đen trồng trên đảo Wadmalaw ở Hoa Kỳ, với nước trà trong và vị ngọt mạch nha mềm.",
+      "oneLine": "Trà đen trồng trên đảo Wadmalaw ở Hoa Kỳ — với nước trà trong và vị ngọt mạch nha mềm.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -4293,7 +4293,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-java": {
       "name": "Trà đen Java",
-      "oneLine": "Trà đen orthodox từ cao nguyên Priangan ở Tây Java, với hương mạch nha và trái cây khô trên nền vị chát thanh, sảng khoái.",
+      "oneLine": "Trà đen orthodox từ cao nguyên Priangan ở Tây Java — với hương mạch nha và trái cây khô trên nền vị chát thanh, sảng khoái.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4309,7 +4309,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-krasnodar": {
       "name": "Trà đen Krasnodar",
-      "oneLine": "Trà đen từ quận Sochi bên Biển Đen, với nước trà đậm, hương mạch nha đậm đà và vị chát rõ.",
+      "oneLine": "Trà đen từ quận Sochi bên Biển Đen — với nước trà đậm, hương mạch nha đậm đà và vị chát rõ.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -4325,7 +4325,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-lahijan": {
       "name": "Trà Lahijan",
-      "oneLine": "Trà đen Iran từ Lahijan trên bờ biển Caspi, với hương mạch nha mềm, vị chát nhẹ và vị ngọt lặng lẽ ở hậu vị.",
+      "oneLine": "Trà đen Iran từ Lahijan trên bờ biển Caspi — với hương mạch nha mềm, vị chát nhẹ và vị ngọt lặng lẽ ở hậu vị.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4341,7 +4341,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-lankaran": {
       "name": "Trà đen Lankaran",
-      "oneLine": "Trà đen từ Lankaran trên bờ biển Caspi, với nước trà đậm, vị ngọt mạch nha và thể chất chắc.",
+      "oneLine": "Trà đen từ Lankaran trên bờ biển Caspi — với nước trà đậm, vị ngọt mạch nha và thể chất chắc.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -4373,7 +4373,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-malawi": {
       "name": "Trà đen Malawi",
-      "oneLine": "Trà đen từ ngành trà thương mại hoạt động liên tục lâu đời nhất châu Phi, nước trà đậm và vị mạnh sảng khoái.",
+      "oneLine": "Trà đen từ ngành trà thương mại hoạt động liên tục lâu đời nhất châu Phi — nước trà đậm và vị mạnh sảng khoái.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "1–2 lần pha",
@@ -4485,7 +4485,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-qiyun": {
       "name": "Kỳ Vận (Qiyun, TTES No.23)",
-      "oneLine": "Giống trà đen lá nhỏ được gây dựng ở Đài Loan từ hạt Kỳ Môn, với hương hoa–trái cây và nước trà đỏ cam sáng.",
+      "oneLine": "Giống trà đen lá nhỏ được gây dựng ở Đài Loan từ hạt Kỳ Môn — với hương hoa–trái cây và nước trà đỏ cam sáng.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4565,7 +4565,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-sylhet": {
       "name": "Trà Sylhet CTC",
-      "oneLine": "Trà đen từ Sylhet ở thung lũng Surma, với hương mạch nha, thể chất dày và vị chát chắc, hợp với doodh cha ngọt sữa.",
+      "oneLine": "Trà đen từ Sylhet ở thung lũng Surma, với hương mạch nha — thể chất dày và vị chát chắc, hợp với doodh cha ngọt sữa.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4661,7 +4661,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-xinyang-hong": {
       "name": "Tín Dương Hồng (Xinyang Hong)",
-      "oneLine": "Trà đen từ Tín Dương, quê hương của trà xanh Mao Tiêm, với hương hoa trong trẻo và vị ngọt mượt mà.",
+      "oneLine": "Trà đen từ Tín Dương, quê hương của trà xanh Mao Tiêm — với hương hoa trong trẻo và vị ngọt mượt mà.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4693,7 +4693,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-yinghong-1": {
       "name": "Anh Hồng số 1 (Yinghong No.1)",
-      "oneLine": "Một giống trà đen thuộc dòng Assam từ Anh Đức, Quảng Đông, nước trà đậm chắc, đầy đặn với hương hoa nâng đỡ.",
+      "oneLine": "Một giống trà đen thuộc dòng Assam từ Anh Đức — Quảng Đông, nước trà đậm chắc, đầy đặn với hương hoa nâng đỡ.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4709,7 +4709,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-yinghong-9": {
       "name": "Anh Hồng số 9 (Yinghong No.9)",
-      "oneLine": "Giống lá lớn tiêu biểu của trà đen Anh Đức, với búp vàng và vị ngọt như mật ong.",
+      "oneLine": "Giống lá lớn tiêu biểu của trà đen Anh Đức — với búp vàng và vị ngọt như mật ong.",
       "oxidation": "100%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -4725,7 +4725,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black-zijuan": {
       "name": "Trà đen Tử Quyên (Zi Juan)",
-      "oneLine": "Trà đen từ lá tím của giống Tử Quyên ở Vân Nam, với hương vỏ nho, hoa và vị ngọt hơi chua dịu.",
+      "oneLine": "Trà đen từ lá tím của giống Tử Quyên ở Vân Nam — với hương vỏ nho, hoa và vị ngọt hơi chua dịu.",
       "oxidation": "90%",
       "ratioNote": "5 g cho 100 ml",
       "rounds": "5–7 lần pha",
@@ -4741,7 +4741,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-bailanhua": {
       "name": "Trà hoa Bạch Ngọc Lan (Baiyulan Hua Cha)",
-      "oneLine": "Một loại trà ướp hương mang hương thơm đậm của hoa ngọc lan trắng vào trà xanh, với hương hoa ngọt kem trên nền nước trà trong.",
+      "oneLine": "Một loại trà ướp hương mang hương thơm đậm của hoa ngọc lan trắng vào trà xanh — với hương hoa ngọt kem trên nền nước trà trong.",
       "oxidation": "0% (nền trà xanh)",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3 lần pha",
@@ -4757,7 +4757,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-daidaihua": {
       "name": "Trà hoa Đại Đại (Daidaihua Cha)",
-      "oneLine": "Một loại trà thảo mộc không caffeine từ hoa cam đắng khô, tươi sáng và trong trẻo với vị đắng dịu chuyển thành ngọt.",
+      "oneLine": "Một loại trà thảo mộc không caffeine từ hoa cam đắng khô — tươi sáng và trong trẻo với vị đắng dịu chuyển thành ngọt.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3 lần pha",
@@ -4773,7 +4773,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-peach-oolong": {
       "name": "Trà Ô Long Đào (Peach Oolong)",
-      "oneLine": "Trà ô long Đài Loan ướp hương đào và trộn miếng đào khô, vị ngọt đào trắng chín lan tỏa trên nền hương hoa nhẹ.",
+      "oneLine": "Trà ô long Đài Loan ướp hương đào và trộn miếng đào khô — vị ngọt đào trắng chín lan tỏa trên nền hương hoa nhẹ.",
       "oxidation": "khoảng 20–40% (tùy trà nền)",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -4789,7 +4789,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-yuzu-puer": {
       "name": "Trà Phổ Nhĩ Yuzu (Yuzu Pu'er)",
-      "oneLine": "Trà phổ nhĩ chín ướp vỏ yuzu, hương thơm chua ngọt tươi sáng chồng lên vị ngọt của trà chín.",
+      "oneLine": "Trà phổ nhĩ chín ướp vỏ yuzu — hương thơm chua ngọt tươi sáng chồng lên vị ngọt của trà chín.",
       "oxidation": "Hậu lên men · trà chín",
       "ratioNote": "5 g cho 200 ml, tráng trà một lần",
       "rounds": "6–8 lần pha",
@@ -4805,7 +4805,7 @@ window.TEAFaiDataVi = (function () {
   },
   "blend-zhulanhua": {
       "name": "Trà Hoa Châu Lan (Zhulan Flower Tea)",
-      "oneLine": "Trà xanh Hấp Huyện ướp hoa châu lan, những bông hoa vàng nhỏ thanh nhã trên vị xanh trong trẻo.",
+      "oneLine": "Trà xanh Hấp Huyện ướp hoa châu lan — những bông hoa vàng nhỏ thanh nhã trên vị xanh trong trẻo.",
       "oxidation": "0% (trà nền xanh)",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -4821,7 +4821,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-ancha": {
       "name": "An Trà (An Cha)",
-      "oneLine": "Trà đen từ vùng Lư Khê của Kỳ Môn, ủ trong giỏ lót lá trúc diệp, hương như cau và vị ngọt dịu.",
+      "oneLine": "Trà đen từ vùng Lư Khê của Kỳ Môn — ủ trong giỏ lót lá trúc diệp, hương như cau và vị ngọt dịu.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 150 ml",
       "rounds": "6 lần pha trở lên",
@@ -4837,7 +4837,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-batabata": {
       "name": "Trà Batabatacha",
-      "oneLine": "Trà đen từ Asahi, Toyama, lên men bằng nấm mốc từ lá mùa hè, rồi đun sôi và đánh thành bọt.",
+      "oneLine": "Trà đen từ Asahi, Toyama — lên men bằng nấm mốc từ lá mùa hè, rồi đun sôi và đánh thành bọt.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 300 ml",
       "rounds": "2 lần dùng",
@@ -4853,7 +4853,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-bazi": {
       "name": "Trà Phổ Nhĩ Bó (Bazi)",
-      "oneLine": "Lá phổ nhĩ buộc thành bó; vị phụ thuộc không phải vào hình dáng mà vào việc lá nền là trà sống hay trà chín.",
+      "oneLine": "Lá phổ nhĩ buộc thành bó — vị phụ thuộc không phải vào hình dáng mà vào việc lá nền là trà sống hay trà chín.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 110 ml",
       "rounds": "6–8 lần pha",
@@ -4869,7 +4869,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-bianzi": {
       "name": "Trà Phổ Nhĩ Tết Bím (Bianzi)",
-      "oneLine": "Lá phổ nhĩ tết thành bím; vị phụ thuộc không phải vào hình dáng mà vào việc lá nền là trà sống hay trà chín.",
+      "oneLine": "Lá phổ nhĩ tết thành bím — vị phụ thuộc không phải vào hình dáng mà vào việc lá nền là trà sống hay trà chín.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 110 ml",
       "rounds": "6–8 lần pha",
@@ -4885,7 +4885,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-dahonggan": {
       "name": "Trà Phổ Nhĩ Quýt Đại Hồng Cam (Dahonggan)",
-      "oneLine": "Trà phổ nhĩ quýt đựng trong vỏ quýt đỏ chín, hương vỏ ngọt chồng lên vị ngọt tròn của phổ nhĩ chín.",
+      "oneLine": "Trà phổ nhĩ quýt đựng trong vỏ quýt đỏ chín — hương vỏ ngọt chồng lên vị ngọt tròn của phổ nhĩ chín.",
       "oxidation": "Hậu lên men",
       "ratioNote": "8 g cho 200 ml",
       "rounds": "5–7 lần pha",
@@ -4901,7 +4901,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-deang-suancha": {
       "name": "Trà Chua Đức Ngang (De'ang Suan Cha)",
-      "oneLine": "Trà lên men lactic của người Đức Ngang ở Vân Nam, lên men chôn trong ống tre, vừa pha uống vừa ăn như món ăn.",
+      "oneLine": "Trà lên men lactic của người Đức Ngang ở Vân Nam — lên men chôn trong ống tre, vừa pha uống vừa ăn như món ăn.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -4917,7 +4917,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-goishicha": {
       "name": "Trà Goishicha",
-      "oneLine": "Trà hậu lên men từ Otoyo, Kochi, làm bằng lên men nấm mốc rồi lên men axit lactic, chua dịu và mềm.",
+      "oneLine": "Trà hậu lên men từ Otoyo, Kochi — làm bằng lên men nấm mốc rồi lên men axit lactic, chua dịu và mềm.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -4933,7 +4933,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-heizhuan": {
       "name": "Hắc Chuyên (Hei Zhuan)",
-      "oneLine": "Trà đen An Hóa, Hồ Nam, ép thành bánh gạch, có hương khói thông, vị ngọt như táo tàu và thể chất đậm nặng.",
+      "oneLine": "Trà đen An Hóa, Hồ Nam, ép thành bánh gạch — có hương khói thông, vị ngọt như táo tàu và thể chất đậm nặng.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "5 g cho 150 ml",
       "rounds": "6 lần pha trở lên",
@@ -4949,7 +4949,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-huangpian": {
       "name": "Hoàng Phiến (Huang Pian)",
-      "oneLine": "Lá lớn trưởng thành tách ra khi phân loại phổ nhĩ, ít đắng và ngọt đầy đặn, bền lâu.",
+      "oneLine": "Lá lớn trưởng thành tách ra khi phân loại phổ nhĩ — ít đắng và ngọt đầy đặn, bền lâu.",
       "oxidation": "Lên men sau · sống",
       "ratioNote": "7 g cho 100 ml, tráng trà 1 lần",
       "rounds": "8–10 lần pha",
@@ -4981,7 +4981,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-hubei-qingzhuan": {
       "name": "Trà Bánh Thanh Chuyên Hồ Bắc (Hubei Qingzhuan)",
-      "oneLine": "Trà bánh thanh chuyên từ Hồ Bắc, ép từ lão thanh trà, có hương rang nướng, thể chất nặng và vị ngọt trầm lặng.",
+      "oneLine": "Trà bánh thanh chuyên từ Hồ Bắc, ép từ lão thanh trà — có hương rang nướng, thể chất nặng và vị ngọt trầm lặng.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "5 g cho 200 ml",
       "rounds": "5–7 lần pha",
@@ -4997,7 +4997,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-jietan-hei": {
       "name": "Trà Đen Giới Đàm (Jietan)",
-      "oneLine": "Trà đen lên men ủ đống từ lá quanh Giới Đàm ở Nguyên Lăng, Hồ Nam, lấy hương lão, vị ngọt gỗ như táo tàu và thể chất dày làm trung tâm.",
+      "oneLine": "Trà đen lên men ủ đống từ lá quanh Giới Đàm ở Nguyên Lăng — Hồ Nam, lấy hương lão, vị ngọt gỗ như táo tàu và thể chất dày làm trung tâm.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "5 g cho 200 ml",
       "rounds": "5–7 lần pha",
@@ -5013,7 +5013,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-jingua-gong": {
       "name": "Phổ Nhĩ Kim Qua Cống (Jingua Gong)",
-      "oneLine": "Phổ nhĩ Vân Nam nén thành hình quả dưa, có cả bản sống và bản chín với nước trà và vị chát rất khác nhau.",
+      "oneLine": "Phổ nhĩ Vân Nam nén thành hình quả dưa — có cả bản sống và bản chín với nước trà và vị chát rất khác nhau.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "7 g cho 100 ml",
       "rounds": "6–8 lần pha",
@@ -5029,7 +5029,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-laochatou": {
       "name": "Lão Trà Đầu (Lao Cha Tou)",
-      "oneLine": "Những cục vón tự nhiên từ quá trình lên men ủ đống phổ nhĩ chín, mở chậm với vị ngọt sâu, bền lâu.",
+      "oneLine": "Những cục vón tự nhiên từ quá trình lên men ủ đống phổ nhĩ chín — mở chậm với vị ngọt sâu, bền lâu.",
       "oxidation": "Lên men sau · chín",
       "ratioNote": "7 g cho 100 ml, tráng trà 1 lần",
       "rounds": "8–10 lần pha",
@@ -5045,7 +5045,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-liuan": {
       "name": "Lục An Hắc Trà (Liu An Hei Cha)",
-      "oneLine": "Trà đen An Huy lão hóa trong giỏ tre, sâu và mềm, mà tên thương mại của nó đòi hỏi kiểm tra nguồn gốc cẩn thận.",
+      "oneLine": "Trà đen An Huy lão hóa trong giỏ tre, sâu và mềm — mà tên thương mại của nó đòi hỏi kiểm tra nguồn gốc cẩn thận.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "5 g cho 150 ml",
       "rounds": "6 lần pha trở lên",
@@ -5061,7 +5061,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-nuomixiang": {
       "name": "Phổ Nhĩ Nọa Mễ Hương (Nuo Mi Xiang)",
-      "oneLine": "Phổ nhĩ chín Vân Nam thêm lá nọa mễ hương tạo hương; hương nếp phủ trên vị ngọt mềm của trà chín.",
+      "oneLine": "Phổ nhĩ chín Vân Nam thêm lá nọa mễ hương tạo hương — hương nếp phủ trên vị ngọt mềm của trà chín.",
       "oxidation": "Lên men sau · chín",
       "ratioNote": "7 g cho 100 ml, tráng trà 1 lần",
       "rounds": "6–8 lần pha",
@@ -5077,7 +5077,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-pukeng": {
       "name": "Trà Đen Bồ Khanh (Pukeng)",
-      "oneLine": "Trà đen từ quanh thôn Bồ Khanh, trấn Thạch Đàm, Thanh Viễn, Quảng Đông, mà việc hấp lại và lên men ủ đống cho vị ngọt trong và hương lão.",
+      "oneLine": "Trà đen từ quanh thôn Bồ Khanh, trấn Thạch Đàm, Thanh Viễn — Quảng Đông, mà việc hấp lại và lên men ủ đống cho vị ngọt trong và hương lão.",
       "oxidation": "Lên men sau (hậu lên men)",
       "ratioNote": "5 g cho 200 ml",
       "rounds": "5–7 lần pha",
@@ -5093,7 +5093,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-qujiang-baopian": {
       "name": "Khúc Giang Bạc Phiến (Qu Jiang Bao Pian)",
-      "oneLine": "Trà đen dạng phiến mỏng của Khúc Giang, Hồ Nam, từng được nhắc trong ghi chép thời Đường và Ngũ Đại, thoảng khói thông nhẹ và vị ngọt dịu.",
+      "oneLine": "Trà đen dạng phiến mỏng của Khúc Giang, Hồ Nam — từng được nhắc trong ghi chép thời Đường và Ngũ Đại, thoảng khói thông nhẹ và vị ngọt dịu.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 150 ml",
       "rounds": "6 lần pha trở lên",
@@ -5109,7 +5109,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-sheqian": {
       "name": "Trà đen Xã Tiền đầu xuân (Sheqian)",
-      "oneLine": "Lá đầu xuân hái trước ngày xuân xã, làm theo phương pháp trà đen, giữ được sự trong trẻo của lá non dưới vị mềm của lên men.",
+      "oneLine": "Lá đầu xuân hái trước ngày xuân xã, làm theo phương pháp trà đen — giữ được sự trong trẻo của lá non dưới vị mềm của lên men.",
       "oxidation": "Hậu lên men",
       "ratioNote": "5 g cho 200 ml",
       "rounds": "5–7 lần pha",
@@ -5125,7 +5125,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-suiyinzi": {
       "name": "Toái Ngân Tử Phổ Nhĩ chín (Suiyinzi)",
-      "oneLine": "Những cục nhỏ được tỉa từ khối kết tụ hình thành trong quá trình ủ đống Phổ Nhĩ chín, cho nước trà đậm và vị ngọt như táo tàu mở ra chậm rãi.",
+      "oneLine": "Những cục nhỏ được tỉa từ khối kết tụ hình thành trong quá trình ủ đống Phổ Nhĩ chín — cho nước trà đậm và vị ngọt như táo tàu mở ra chậm rãi.",
       "oxidation": "Hậu lên men",
       "ratioNote": "7 g cho 100 ml",
       "rounds": "6–8 lần pha",
@@ -5141,7 +5141,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark-xiaoqinggan": {
       "name": "Tiểu Thanh Cam (Xiao Qing Gan)",
-      "oneLine": "Phổ Nhĩ chín Vân Nam nhồi trong quả quýt xanh nhỏ Tân Hội rồi sấy khô; hương vỏ tươi sáng trên vị ngọt của trà chín.",
+      "oneLine": "Phổ Nhĩ chín Vân Nam nhồi trong quả quýt xanh nhỏ Tân Hội rồi sấy khô — hương vỏ tươi sáng trên vị ngọt của trà chín.",
       "oxidation": "Hậu lên men · trà chín",
       "ratioNote": "Một quả (khoảng 7 g) cho 200 ml, tráng một lần",
       "rounds": "6–8 lần pha",
@@ -5173,7 +5173,7 @@ window.TEAFaiDataVi = (function () {
   },
   "etc-cascara": {
       "name": "Cascara",
-      "oneLine": "Thức uống ngâm từ vỏ và thịt quả cà phê sấy khô, chua ngọt như nho khô và hoa bụt giấm.",
+      "oneLine": "Thức uống ngâm từ vỏ và thịt quả cà phê sấy khô — chua ngọt như nho khô và hoa bụt giấm.",
       "oxidation": "Không oxy hóa · ít caffeine",
       "ratioNote": "5 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -5237,7 +5237,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-anhua-songzhen": {
       "name": "An Hóa Tùng Châm (Anhua Songzhen)",
-      "oneLine": "Trà xanh dạng kim được tạo ra năm 1959 ở An Hóa, một vùng trà đen, nổi bật với lá thẳng và vị đầy đặn, ngọt.",
+      "oneLine": "Trà xanh dạng kim được tạo ra năm 1959 ở An Hóa — một vùng trà đen, nổi bật với lá thẳng và vị đầy đặn, ngọt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5253,7 +5253,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-ankang": {
       "name": "Trà xanh giàu selen An Khang (Ankang)",
-      "oneLine": "Trà xanh từ vùng đất giàu selen ở An Khang, Thiểm Tây, hương thơm trong trẻo và vị ngọt dịu.",
+      "oneLine": "Trà xanh từ vùng đất giàu selen ở An Khang — Thiểm Tây, hương thơm trong trẻo và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5301,7 +5301,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-baisha": {
       "name": "Trà xanh Bạch Sa (Baisha)",
-      "oneLine": "Trà xanh trồng dưới nắng nhiệt đới Hải Nam, vị đậm đà và ngọt hậu rõ rệt.",
+      "oneLine": "Trà xanh trồng dưới nắng nhiệt đới Hải Nam — vị đậm đà và ngọt hậu rõ rệt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5317,7 +5317,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-banan-yinzhen": {
       "name": "Ba Nam Ngân Châm (Banan Yinzhen)",
-      "oneLine": "Trà xanh Trùng Khánh từ Ba Nam, làm thành búp hình kim phủ lông tơ bạc.",
+      "oneLine": "Trà xanh Trùng Khánh từ Ba Nam — làm thành búp hình kim phủ lông tơ bạc.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5333,7 +5333,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-bancha": {
       "name": "Bancha",
-      "oneLine": "Trà xanh hằng ngày của Nhật Bản từ lá lớn hái muộn, nhẹ và thơm rang bên bữa ăn.",
+      "oneLine": "Trà xanh hằng ngày của Nhật Bản từ lá lớn hái muộn — nhẹ và thơm rang bên bữa ăn.",
       "oxidation": "0%",
       "ratioNote": "4 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -5349,7 +5349,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-baohong": {
       "name": "Trà Bảo Hồng (Baohong)",
-      "oneLine": "Trà xanh lá nhỏ đến trung bình từ núi Bảo Hồng, Nghi Lương, Vân Nam, có ghi chép cống phẩm Minh–Thanh.",
+      "oneLine": "Trà xanh lá nhỏ đến trung bình từ núi Bảo Hồng — Nghi Lương, Vân Nam, có ghi chép cống phẩm Minh–Thanh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5365,7 +5365,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-baojing-huangjin": {
       "name": "Bảo Tĩnh Hoàng Kim Trà (Bao Jing Huang Jin Cha)",
-      "oneLine": "Trà xanh từ giống Hoàng Kim của Bảo Tĩnh, Hồ Nam, nổi bật vị umami và ngọt ở búp đầu xuân.",
+      "oneLine": "Trà xanh từ giống Hoàng Kim của Bảo Tĩnh — Hồ Nam, nổi bật vị umami và ngọt ở búp đầu xuân.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5381,7 +5381,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-bashan-queshe": {
       "name": "Ba Sơn Tước Thiệt (Bashan Queshe)",
-      "oneLine": "Trà danh tiếng Tứ Xuyên làm từ búp non nhỏ, phẳng như lưỡi chim sẻ.",
+      "oneLine": "Trà danh tiếng Tứ Xuyên làm từ búp non nhỏ — phẳng như lưỡi chim sẻ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5397,7 +5397,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-caihua-maojian": {
       "name": "Thái Hoa Mao Tiêm (Caihua Maojian)",
-      "oneLine": "Trà xanh kiểu Mao Tiêm từ Thái Hoa ở Ngũ Phong, Hồ Bắc, hương trong và ngọt hậu.",
+      "oneLine": "Trà xanh kiểu Mao Tiêm từ Thái Hoa ở Ngũ Phong — Hồ Bắc, hương trong và ngọt hậu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5413,7 +5413,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-cangshan-xuelv": {
       "name": "Thương Sơn Tuyết Lục (Cangshan Xuelv)",
-      "oneLine": "Trà xanh hongqing lá lớn từ chân núi Thương Sơn ở Đại Lý, có lông tơ trắng như tuyết và hương thơm đậm đà.",
+      "oneLine": "Trà xanh hongqing lá lớn từ chân núi Thương Sơn ở Đại Lý — có lông tơ trắng như tuyết và hương thơm đậm đà.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5429,7 +5429,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-changshan-yinhao": {
       "name": "Thường Sơn Ngân Hào (Changshan Yinhao)",
-      "oneLine": "Trà xanh Chiết Giang từ Thường Sơn với lông tơ bạc nổi bật và vị trong, tươi.",
+      "oneLine": "Trà xanh Chiết Giang từ Thường Sơn — với lông tơ bạc nổi bật và vị trong, tươi.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5445,7 +5445,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-dali-gantong": {
       "name": "Trà Cảm Thông Đại Lý (Dali Gantong)",
-      "oneLine": "Trà xanh quanh chùa Cảm Thông ở Đại Lý, Vân Nam, với hương hoa và hậu vị dài.",
+      "oneLine": "Trà xanh quanh chùa Cảm Thông ở Đại Lý — Vân Nam, với hương hoa và hậu vị dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5461,7 +5461,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-dianlv": {
       "name": "Điền Lục (Dian Lv)",
-      "oneLine": "Tên gọi chung cho trà xanh từ nguyên liệu lá lớn Vân Nam, thân trà dày và hương cỏ-hoa sâu.",
+      "oneLine": "Tên gọi chung cho trà xanh từ nguyên liệu lá lớn Vân Nam — thân trà dày và hương cỏ-hoa sâu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -5477,7 +5477,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-dinggudafang": {
       "name": "Đỉnh Cốc Đại Phương (Dinggu Dafang)",
-      "oneLine": "Cấp cao nhất của dòng Đại Phương An Huy, ép phẳng và sao chảo.",
+      "oneLine": "Cấp cao nhất của dòng Đại Phương An Huy — ép phẳng và sao chảo.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5493,7 +5493,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-dingjun-mingmei": {
       "name": "Định Quân Minh Mi (Dingjun Mingmei)",
-      "oneLine": "Trà xanh Hán Trung, Thiểm Tây với lá cong như lông mày và hương hạt dẻ.",
+      "oneLine": "Trà xanh Hán Trung — Thiểm Tây với lá cong như lông mày và hương hạt dẻ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5509,7 +5509,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-duobei": {
       "name": "Trà Đô Bối (Duobei)",
-      "oneLine": "Trà xanh vùng cao Quý Châu: hương cỏ sâu, chát rõ, rồi hậu ngọt trở lại.",
+      "oneLine": "Trà xanh vùng cao Quý Châu — hương cỏ sâu, chát rõ, rồi hậu ngọt trở lại.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5525,7 +5525,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-emei-maofeng": {
       "name": "Nga Mi Mao Phong (Emei Maofeng)",
-      "oneLine": "Trà xanh mao phong từ Phượng Minh, Nhã An, Tứ Xuyên, với búp bạc, hương hạt dẻ non và vị tươi sảng khoái.",
+      "oneLine": "Trà xanh mao phong từ Phượng Minh, Nhã An — Tứ Xuyên, với búp bạc, hương hạt dẻ non và vị tươi sảng khoái.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5541,7 +5541,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-emei-xueya": {
       "name": "Nga Mi Tuyết Nha (Emei Xueya)",
-      "oneLine": "Trà xanh tuyết nha từ búp núi cao núi Nga Mi, nổi bật lông tơ bạc và vị ngọt trong.",
+      "oneLine": "Trà xanh tuyết nha từ búp núi cao núi Nga Mi — nổi bật lông tơ bạc và vị ngọt trong.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5557,7 +5557,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-fenggang": {
       "name": "Trà Kẽm-Selen Phượng Cương (Fenggang Zinc-Selenium)",
-      "oneLine": "Trà xanh từ Phượng Cương, Quý Châu, đặt tên theo đất kẽm-selen, với vị vùng cao trong và mềm.",
+      "oneLine": "Trà xanh từ Phượng Cương, Quý Châu — đặt tên theo đất kẽm-selen, với vị vùng cao trong và mềm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5589,7 +5589,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-fulaiqing": {
       "name": "Trà xanh Fulaiqing",
-      "oneLine": "Trà xanh miền bắc Sơn Đông: lá dày, hương rang thơm và bền vị.",
+      "oneLine": "Trà xanh miền bắc Sơn Đông — lá dày, hương rang thơm và bền vị.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5605,7 +5605,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-fuyao-xianzhi": {
       "name": "Trà xanh Fuyao Xianzhi",
-      "oneLine": "Trà xanh từ vùng núi Yaoli ở Fuliang, Giang Tây, với hương hoa trong trẻo, vị ngọt dịu và hậu vị sạch.",
+      "oneLine": "Trà xanh từ vùng núi Yaoli ở Fuliang, Giang Tây — với hương hoa trong trẻo, vị ngọt dịu và hậu vị sạch.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5621,7 +5621,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-gaba": {
       "name": "Trà xanh GABA",
-      "oneLine": "Trà xanh có hàm lượng GABA được nâng cao nhờ xử lý kỵ khí bằng nitơ, với hương cỏ, vị chua nhẹ và vị ngọt tròn đầy.",
+      "oneLine": "Trà xanh có hàm lượng GABA được nâng cao nhờ xử lý kỵ khí bằng nitơ — với hương cỏ, vị chua nhẹ và vị ngọt tròn đầy.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -5637,7 +5637,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-gaoqiao-yinfeng": {
       "name": "Đỉnh Bạc Gaoqiao (Gaoqiao Yinfeng)",
-      "oneLine": "Trà xanh Hồ Nam từ Gaoqiao, với búp hình kim phủ lông tơ bạc dựng đứng, hương cao trong trẻo và vị ngọt dịu.",
+      "oneLine": "Trà xanh Hồ Nam từ Gaoqiao — với búp hình kim phủ lông tơ bạc dựng đứng, hương cao trong trẻo và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5653,7 +5653,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-gelao-yucui": {
       "name": "Trà xanh Gelao Yucui",
-      "oneLine": "Trà xanh dẹt từ vùng núi Gelao ở Daozhen, Quý Châu, với lá màu ngọc, hương cỏ núi và vị ngọt dịu.",
+      "oneLine": "Trà xanh dẹt từ vùng núi Gelao ở Daozhen — Quý Châu, với lá màu ngọc, hương cỏ núi và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5669,7 +5669,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-guiding-xueya": {
       "name": "Trà xanh Guiding Xueya",
-      "oneLine": "Trà xanh từ búp non phủ lông tơ trên núi Yunwu, Guiding, Quý Châu, với vị ngọt trong trẻo và kết cấu mượt mà.",
+      "oneLine": "Trà xanh từ búp non phủ lông tơ trên núi Yunwu — Guiding, Quý Châu, với vị ngọt trong trẻo và kết cấu mượt mà.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5685,7 +5685,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-guiding-yunwu": {
       "name": "Trà xanh Guiding Yun Wu",
-      "oneLine": "Trà xanh từ Yunwu Shan, Guiding, Quý Châu, vùng trà có ghi chép cống phẩm, với hương trong trẻo và vị ngọt dịu.",
+      "oneLine": "Trà xanh từ Yunwu Shan, Guiding, Quý Châu — vùng trà có ghi chép cống phẩm, với hương trong trẻo và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5701,7 +5701,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-guzhang-maojian": {
       "name": "Mao Tiêm Cổ Trượng (Gu Zhang Mao Jian)",
-      "oneLine": "Trà xanh Maojian từ Guzhang trong dãy Wuling của Hồ Nam, với búp phủ lông tơ, hương trong trẻo và vị umami.",
+      "oneLine": "Trà xanh Maojian từ Guzhang trong dãy Wuling của Hồ Nam — với búp phủ lông tơ, hương trong trẻo và vị umami.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5717,7 +5717,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-guzhu-zisun": {
       "name": "Trà xanh Guzhu Zisun",
-      "oneLine": "Trà xanh từ núi Guzhu, Changxing, Chiết Giang, với búp non ánh tím, hương trong trẻo như lan và hậu vị ngọt kéo dài.",
+      "oneLine": "Trà xanh từ núi Guzhu, Changxing, Chiết Giang — với búp non ánh tím, hương trong trẻo như lan và hậu vị ngọt kéo dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5733,7 +5733,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-hainan": {
       "name": "Trà xanh Hải Nam (Hainan)",
-      "oneLine": "Trà xanh quanh Ngũ Chỉ Sơn trên đảo nhiệt đới Hải Nam, hương cỏ của lá lớn mạnh mẽ và vị chắc.",
+      "oneLine": "Trà xanh quanh Ngũ Chỉ Sơn trên đảo nhiệt đới Hải Nam — hương cỏ của lá lớn mạnh mẽ và vị chắc.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5749,7 +5749,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-hongan-laojunmei": {
       "name": "Hồng An Lão Quân Mi (Hong'an Laojunmei)",
-      "oneLine": "Trà xanh từ chân núi Đại Biệt ở Hồng An, Hồ Bắc, lá thon như kim, hương xanh trong và vị ngọt đầy đặn.",
+      "oneLine": "Trà xanh từ chân núi Đại Biệt ở Hồng An — Hồ Bắc, lá thon như kim, hương xanh trong và vị ngọt đầy đặn.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5765,7 +5765,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-huanggangshan-yulv": {
       "name": "Hoàng Cương Sơn Ngọc Lục (Huanggangshan Yulv)",
-      "oneLine": "Trà xanh núi cao từ sườn núi Hoàng Cương ở Giang Tây, nước trà như ngọc và hương xanh trong, bền.",
+      "oneLine": "Trà xanh núi cao từ sườn núi Hoàng Cương ở Giang Tây — nước trà như ngọc và hương xanh trong, bền.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5781,7 +5781,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jiangshan-lvmudan": {
       "name": "Giang Sơn Lục Mẫu Đơn (Jiangshan Lü Mudan)",
-      "oneLine": "Trà xanh từ dãy Tiên Hà ở Giang Sơn, Chiết Giang, búp nở như hoa mẫu đơn trong nước, hương trong.",
+      "oneLine": "Trà xanh từ dãy Tiên Hà ở Giang Sơn — Chiết Giang, búp nở như hoa mẫu đơn trong nước, hương trong.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -5797,7 +5797,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jietan-green": {
       "name": "Giới Đàm Lục (Jietan)",
-      "oneLine": "Danh trà lịch sử từ núi Giới Đàm ở Nguyên Lăng, Hồ Nam, vị hạt dẻ bùi và hậu ngọt dài.",
+      "oneLine": "Danh trà lịch sử từ núi Giới Đàm ở Nguyên Lăng — Hồ Nam, vị hạt dẻ bùi và hậu ngọt dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -5813,7 +5813,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jingan-baicha": {
       "name": "Tĩnh An Bạch Diệp Lục (Jing'an Baicha)",
-      "oneLine": "Trà xanh lá trắng từ Tĩnh An, Giang Tây: gọi là 'bạch trà' vì lá xuân nhạt màu, nhưng chế biến như trà xanh.",
+      "oneLine": "Trà xanh lá trắng từ Tĩnh An, Giang Tây — gọi là 'bạch trà' vì lá xuân nhạt màu, nhưng chế biến như trà xanh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5829,7 +5829,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jinggang-cuilv": {
       "name": "Tỉnh Cương Thúy Lục (Jinggang Cuilv)",
-      "oneLine": "Trà xanh sao chảo từ Tỉnh Cương Sơn, Giang Tây, sợi cong như móc, lông tơ rõ, hương trong và vị ngọt dịu.",
+      "oneLine": "Trà xanh sao chảo từ Tỉnh Cương Sơn, Giang Tây — sợi cong như móc, lông tơ rõ, hương trong và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5845,7 +5845,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jingshan": {
       "name": "Kính Sơn Thiền Trà (Jingshan Chan Cha)",
-      "oneLine": "Trà xanh mang truyền thống Thiền của chùa Kính Sơn gần Hàng Châu, hương cỏ trong và vị ngọt mềm.",
+      "oneLine": "Trà xanh mang truyền thống Thiền của chùa Kính Sơn gần Hàng Châu — hương cỏ trong và vị ngọt mềm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -5861,7 +5861,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jingting-lvxue": {
       "name": "Kính Đình Lục Tuyết (Jingting Lüxue)",
-      "oneLine": "Trà xanh sấy từ núi Kính Đình, Tuyên Thành, An Huy, đặt tên theo búp lông tơ trôi trong chén như tuyết.",
+      "oneLine": "Trà xanh sấy từ núi Kính Đình, Tuyên Thành — An Huy, đặt tên theo búp lông tơ trôi trong chén như tuyết.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5877,7 +5877,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jingxian-lanxiang": {
       "name": "Kính huyện Lan Hương (Jingxian Lanxiang)",
-      "oneLine": "Trà xanh từ huyện Kính, An Huy, đặt tên theo hương lan tự thân của lá và tạo hình như lưỡi kéo thêu.",
+      "oneLine": "Trà xanh từ huyện Kính, An Huy — đặt tên theo hương lan tự thân của lá và tạo hình như lưỡi kéo thêu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5893,7 +5893,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jinshan-cuiya": {
       "name": "Kim Sơn Thúy Nha (Jinshan Cuiya)",
-      "oneLine": "Trà xanh dẹt được tạo ra ở Trấn Giang, Giang Tô vào những năm 1980, với búp dẹt thẳng và hương thanh cao.",
+      "oneLine": "Trà xanh dẹt được tạo ra ở Trấn Giang — Giang Tô vào những năm 1980, với búp dẹt thẳng và hương thanh cao.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5909,7 +5909,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jintan-queshe": {
       "name": "Kim Đàn Tước Thiệt (Jintan Queshe)",
-      "oneLine": "Trà xanh sao chảo dẹt từ Kim Đàn, Giang Tô, búp nhỏ dẹt cho hương xanh thanh và vị ngọt dịu.",
+      "oneLine": "Trà xanh sao chảo dẹt từ Kim Đàn, Giang Tô — búp nhỏ dẹt cho hương xanh thanh và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5925,7 +5925,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jiuhua-focha": {
       "name": "Cửu Hoa Phật Trà (Jiuhua Focha)",
-      "oneLine": "Trà xanh từ núi Cửu Hoa, An Huy, làm ở dạng dẹt thẳng và dạng sợi, với hương hoa, hương thanh hoặc hương hạt dẻ và vị ngọt sạch.",
+      "oneLine": "Trà xanh từ núi Cửu Hoa, An Huy, làm ở dạng dẹt thẳng và dạng sợi — với hương hoa, hương thanh hoặc hương hạt dẻ và vị ngọt sạch.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5941,7 +5941,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-jiukeng": {
       "name": "Cửu Khanh Trà (Jiukeng)",
-      "oneLine": "Danh trà lịch sử từ Cửu Khanh ở Thuần An, Chiết Giang, với hương xanh gọn gàng, vị ngọt dịu, và vị thế quê hương giống Cửu Khanh.",
+      "oneLine": "Danh trà lịch sử từ Cửu Khanh ở Thuần An, Chiết Giang — với hương xanh gọn gàng, vị ngọt dịu, và vị thế quê hương giống Cửu Khanh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5957,7 +5957,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-kaga-boucha": {
       "name": "Kaga Bōcha (trà cọng rang Kaga)",
-      "oneLine": "Trà vùng Ishikawa làm bằng cách rang cọng thay vì lá, với hương rang thơm và vị ngọt dịu.",
+      "oneLine": "Trà vùng Ishikawa làm bằng cách rang cọng thay vì lá — với hương rang thơm và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -5973,7 +5973,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-kaihua-longding": {
       "name": "Khai Hóa Long Đỉnh (Kaihua Longding)",
-      "oneLine": "Trà xanh dạng kim từ Khai Hóa, Chiết Giang, với búp dựng, màu ba xanh và hương hoa thanh cao.",
+      "oneLine": "Trà xanh dạng kim từ Khai Hóa, Chiết Giang — với búp dựng, màu ba xanh và hương hoa thanh cao.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -5989,7 +5989,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-kanghe": {
       "name": "Khang Hòa Trà (Kanghe)",
-      "oneLine": "Trà xanh từ Khang Hòa, Hà Nguyên, Quảng Đông, với hương thanh xếp lớp bởi lửa sao, và vị sạch, êm với hậu ngọt.",
+      "oneLine": "Trà xanh từ Khang Hòa, Hà Nguyên, Quảng Đông — với hương thanh xếp lớp bởi lửa sao, và vị sạch, êm với hậu ngọt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -6005,7 +6005,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-karigane": {
       "name": "Karigane (trà cọng cao cấp)",
-      "oneLine": "Trà cọng Nhật Bản từ cọng gyokuro và sencha cao cấp, ngọt và umami dịu với ít đắng.",
+      "oneLine": "Trà cọng Nhật Bản từ cọng gyokuro và sencha cao cấp — ngọt và umami dịu với ít đắng.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6021,7 +6021,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-kolkhida": {
       "name": "Kolkhida trà xanh Georgia",
-      "oneLine": "Trà xanh Georgia từ đồng bằng Kolkheti bên Biển Đen, với cỏ dịu và độ sáng như cam quýt.",
+      "oneLine": "Trà xanh Georgia từ đồng bằng Kolkheti bên Biển Đen — với cỏ dịu và độ sáng như cam quýt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6037,7 +6037,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-kukicha": {
       "name": "Kukicha (trà cọng)",
-      "oneLine": "Trà xanh Nhật Bản làm từ cọng, không phải lá, với ít chát và vị ngọt kem dịu.",
+      "oneLine": "Trà xanh Nhật Bản làm từ cọng — không phải lá, với ít chát và vị ngọt kem dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6053,7 +6053,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-lanxi-maofeng": {
       "name": "Lan Khê Mao Phong (Lanxi Maofeng)",
-      "oneLine": "Trà xanh kiểu Mao Phong của Lan Khê, Chiết Giang, dáng lá như hoa lan, hương lan ngọt và vị ngọt thanh tươi mát.",
+      "oneLine": "Trà xanh kiểu Mao Phong của Lan Khê, Chiết Giang — dáng lá như hoa lan, hương lan ngọt và vị ngọt thanh tươi mát.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6069,7 +6069,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-leishan-yinqiu": {
       "name": "Lôi Sơn Ngân Cầu (Leishan Silver Ball Tea)",
-      "oneLine": "Trà xanh vo viên của Lôi Sơn, Quý Châu; viên trà phủ lông tơ mở ra chậm rãi, hương thanh và hậu vị ngọt trở lại.",
+      "oneLine": "Trà xanh vo viên của Lôi Sơn, Quý Châu — viên trà phủ lông tơ mở ra chậm rãi, hương thanh và hậu vị ngọt trở lại.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–4 lần pha",
@@ -6085,7 +6085,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-liping-queshe": {
       "name": "Lệ Bình Tước Thiệt (Liping Sparrow Tongue)",
-      "oneLine": "Trà xanh ép phẳng từ búp đơn của Lệ Bình, Quý Châu, tươi mát mùi cỏ thanh, thoảng hương hoa và ngọt nhẹ.",
+      "oneLine": "Trà xanh ép phẳng từ búp đơn của Lệ Bình — Quý Châu, tươi mát mùi cỏ thanh, thoảng hương hoa và ngọt nhẹ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6101,7 +6101,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-lvyangchun": {
       "name": "Lục Dương Xuân (Lvyangchun)",
-      "oneLine": "Trà xanh mùa xuân của Nghi Chinh, Dương Châu, Giang Tô, lá mỏng cong như chồi liễu cho hương thanh và hương hạt dẻ cùng vị ngọt êm.",
+      "oneLine": "Trà xanh mùa xuân của Nghi Chinh, Dương Châu, Giang Tô — lá mỏng cong như chồi liễu cho hương thanh và hương hạt dẻ cùng vị ngọt êm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6117,7 +6117,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-magu": {
       "name": "Ma Cô (Magu Tea)",
-      "oneLine": "Trà xanh quanh núi Ma Cô, Nam Thành, Giang Tây, sợi trà săn chắc phủ lông tơ, hương tươi sạch và vị đầy đặn êm dịu.",
+      "oneLine": "Trà xanh quanh núi Ma Cô, Nam Thành, Giang Tây — sợi trà săn chắc phủ lông tơ, hương tươi sạch và vị đầy đặn êm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–4 lần pha",
@@ -6133,7 +6133,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-maoshan-changqing": {
       "name": "Mao Sơn Trường Thanh (Maoshan Changqing)",
-      "oneLine": "Trà xanh ép phẳng dưới chân núi Mao, Cú Dung, Giang Tô, lá phẳng thẳng cho hương thanh thoảng hoa và vị ngọt sạch.",
+      "oneLine": "Trà xanh ép phẳng dưới chân núi Mao, Cú Dung — Giang Tô, lá phẳng thẳng cho hương thanh thoảng hoa và vị ngọt sạch.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6149,7 +6149,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-meitan-cuiya": {
       "name": "Mi Đàm Thúy Nha (Meitan Cuiya)",
-      "oneLine": "Trà xanh ép phẳng từ búp phẳng thẳng của Mi Đàm, Quý Châu, hương hạt dẻ, chiều sâu đậm đà phong phú và vị ngọt êm.",
+      "oneLine": "Trà xanh ép phẳng từ búp phẳng thẳng của Mi Đàm — Quý Châu, hương hạt dẻ, chiều sâu đậm đà phong phú và vị ngọt êm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6165,7 +6165,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-mengding-shihua": {
       "name": "Mông Đỉnh Thạch Hoa (Meng Ding Shi Hua)",
-      "oneLine": "Trà xanh búp ép phẳng của núi Mông Đỉnh, Tứ Xuyên, lông tơ ánh bạc, hương thanh và vị ngọt dịu.",
+      "oneLine": "Trà xanh búp ép phẳng của núi Mông Đỉnh — Tứ Xuyên, lông tơ ánh bạc, hương thanh và vị ngọt dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6181,7 +6181,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-nanyue-yunwu": {
       "name": "Nam Nhạc Vân Vụ (Nanyue Yunwu)",
-      "oneLine": "Trà xanh sao chảo của núi Hành, Hồ Nam, hương hạt dẻ xếp lớp với hương lan, nước trà trong và hậu vị ngọt dài.",
+      "oneLine": "Trà xanh sao chảo của núi Hành, Hồ Nam — hương hạt dẻ xếp lớp với hương lan, nước trà trong và hậu vị ngọt dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–4 lần pha",
@@ -6197,7 +6197,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-ningqiang-queshe": {
       "name": "Ninh Cường Tước Thiệt (Ningqiang Queshe)",
-      "oneLine": "Trà xanh sao chảo dáng lưỡi chim sẻ của Ninh Cường, Thiểm Tây, hương cao và vị êm ngọt.",
+      "oneLine": "Trà xanh sao chảo dáng lưỡi chim sẻ của Ninh Cường — Thiểm Tây, hương cao và vị êm ngọt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6213,7 +6213,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-pingli-nuwa": {
       "name": "Trà Nữ Oa Bình Lợi (Pingli Nuwa)",
-      "oneLine": "Thương hiệu trà xanh của Bình Lợi, Thiểm Tây, gồm các dòng Ngân Phong, Vân Vụ và Mao Tiêm, hương cao và bền.",
+      "oneLine": "Thương hiệu trà xanh của Bình Lợi, Thiểm Tây — gồm các dòng Ngân Phong, Vân Vụ và Mao Tiêm, hương cao và bền.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6229,7 +6229,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-pingshui-rizhu": {
       "name": "Trà Bình Thủy Nhật Chử (Pingshui Rizhu)",
-      "oneLine": "Danh trà lịch sử của Bình Thủy, Thiệu Hưng, Chiết Giang, búp cuốn chặt, hương hạt dẻ và hậu ngọt dài.",
+      "oneLine": "Danh trà lịch sử của Bình Thủy, Thiệu Hưng — Chiết Giang, búp cuốn chặt, hương hạt dẻ và hậu ngọt dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–4 lần pha",
@@ -6245,7 +6245,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-pujiang-queshe": {
       "name": "Bồ Giang Tước Thiệt (Pujiang Queshe)",
-      "oneLine": "Trà xanh sao chảo hình lưỡi chim sẻ của Bồ Giang, Tứ Xuyên, sắc xanh ngọc, hương cao và vị êm mà sảng khoái.",
+      "oneLine": "Trà xanh sao chảo hình lưỡi chim sẻ của Bồ Giang — Tứ Xuyên, sắc xanh ngọc, hương cao và vị êm mà sảng khoái.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6261,7 +6261,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-putuo-focha": {
       "name": "Trà Phật Phổ Đà (Putuo Focha)",
-      "oneLine": "Trà xanh của núi Phổ Đà, Chu Sơn, Chiết Giang, hình mày xoắn cong, lông tơ rõ và vị tươi sạch.",
+      "oneLine": "Trà xanh của núi Phổ Đà, Chu Sơn, Chiết Giang — hình mày xoắn cong, lông tơ rõ và vị tươi sạch.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6277,7 +6277,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-qiandao-yuye": {
       "name": "Thiên Đảo Ngọc Diệp (Qiandao Yuye)",
-      "oneLine": "Trà xanh dẹt quanh hồ Thiên Đảo, Thuần An, Chiết Giang, búp căng phủ lông tơ và vị đậm đà, êm dịu, ngọt sâu.",
+      "oneLine": "Trà xanh dẹt quanh hồ Thiên Đảo, Thuần An — Chiết Giang, búp căng phủ lông tơ và vị đậm đà, êm dịu, ngọt sâu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6293,7 +6293,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-qingcheng-xueya": {
       "name": "Thanh Thành Tuyết Nha (Qingcheng Xueya)",
-      "oneLine": "Trà xanh búp phủ lông tơ của núi Thanh Thành, Tứ Xuyên, nước trong, hương cao và hậu ngọt vương vấn.",
+      "oneLine": "Trà xanh búp phủ lông tơ của núi Thanh Thành — Tứ Xuyên, nước trong, hương cao và hậu ngọt vương vấn.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6309,7 +6309,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-quxiang-simian": {
       "name": "Khuất Hương Ty Miên (Quxiang Simian)",
-      "oneLine": "Trà xanh của Tỷ Quy, Hồ Bắc, sợi mảnh chặt thanh thoát phủ lông tơ, hương hoa sạch và vị ngọt.",
+      "oneLine": "Trà xanh của Tỷ Quy, Hồ Bắc — sợi mảnh chặt thanh thoát phủ lông tơ, hương hoa sạch và vị ngọt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6325,7 +6325,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-rizhao": {
       "name": "Trà xanh Nhật Chiếu (Rizhao)",
-      "oneLine": "Trà xanh phương bắc từ bờ biển Sơn Đông; lá dày cho hương hạt dẻ và độ đậm đà sâu, giữ vị qua nhiều lượt pha.",
+      "oneLine": "Trà xanh phương bắc từ bờ biển Sơn Đông — lá dày cho hương hạt dẻ và độ đậm đà sâu, giữ vị qua nhiều lượt pha.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6341,7 +6341,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-ruoyang-longzhen": {
       "name": "Nhược Dương Long Trân (Ruoyang Longzhen)",
-      "oneLine": "Trà xanh núi dẹt của Vụ Thành, Kim Hoa, Chiết Giang, hình và hương lá trúc, vị đầy đặn ngọt ngào.",
+      "oneLine": "Trà xanh núi dẹt của Vụ Thành, Kim Hoa — Chiết Giang, hình và hương lá trúc, vị đầy đặn ngọt ngào.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6357,7 +6357,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-sayama": {
       "name": "Trà Sayama",
-      "oneLine": "Sencha từ lá dày ở tây nam Saitama, nổi bật bởi lần sao lửa cuối mạnh và vị đậm đà, mạnh mẽ.",
+      "oneLine": "Sencha từ lá dày ở tây nam Saitama — nổi bật bởi lần sao lửa cuối mạnh và vị đậm đà, mạnh mẽ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6373,7 +6373,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shangrao-baimei": {
       "name": "Thượng Nhiêu Bạch Mi (Shangrao Baimei)",
-      "oneLine": "Trà danh tiếng hình lông mày của Thượng Nhiêu, Giang Tây; búp cong phủ lông tơ cho vị ngọt trong trẻo, mềm mại.",
+      "oneLine": "Trà danh tiếng hình lông mày của Thượng Nhiêu, Giang Tây — búp cong phủ lông tơ cho vị ngọt trong trẻo, mềm mại.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6389,7 +6389,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shaowu-suitong": {
       "name": "Trà Thiệu Vũ Toái Đồng (Shaowu Suitong)",
-      "oneLine": "Trà xanh của Thiệu Vũ, Phúc Kiến; lá xanh nhỏ gọn cho hương trong trẻo và vị đầy đặn mà êm dịu.",
+      "oneLine": "Trà xanh của Thiệu Vũ, Phúc Kiến — lá xanh nhỏ gọn cho hương trong trẻo và vị đầy đặn mà êm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6405,7 +6405,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shengzhou-huibai": {
       "name": "Thịnh Châu Hôi Bạch (Shengzhou Huibai)",
-      "oneLine": "Trà xanh vò tròn của Thịnh Châu, Chiết Giang, có ánh sương phủ và vị đậm đà, êm dịu.",
+      "oneLine": "Trà xanh vò tròn của Thịnh Châu — Chiết Giang, có ánh sương phủ và vị đậm đà, êm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6437,7 +6437,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shiqian-tai": {
       "name": "Trà Đài Thạch Thiên (Shiqian Tai)",
-      "oneLine": "Trà xanh ép dẹt từ giống Đài bản địa của Thạch Thiên, Quý Châu, có hương hạt dẻ non và vị ngọt trong trẻo.",
+      "oneLine": "Trà xanh ép dẹt từ giống Đài bản địa của Thạch Thiên — Quý Châu, có hương hạt dẻ non và vị ngọt trong trẻo.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6469,7 +6469,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shuangjinglv": {
       "name": "Song Tỉnh Lục (Shuangjing Green)",
-      "oneLine": "Trà lịch sử của Giang Tây được ghi trong văn chương thời Tống, lá cong phủ lông tơ và hương vị trong trẻo, điềm đạm.",
+      "oneLine": "Trà lịch sử của Giang Tây được ghi trong văn chương thời Tống — lá cong phủ lông tơ và hương vị trong trẻo, điềm đạm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6485,7 +6485,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shucheng-xiaolanhua": {
       "name": "Thư Thành Tiểu Lan Hoa (Shucheng Xiaolanhua)",
-      "oneLine": "Trà xanh hương lan của Thư Thành, An Huy, búp và lá liền nhau trông như một bông lan nhỏ.",
+      "oneLine": "Trà xanh hương lan của Thư Thành, An Huy — búp và lá liền nhau trông như một bông lan nhỏ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6501,7 +6501,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-shuiman": {
       "name": "Trà xanh Thủy Mãn (Shuiman)",
-      "oneLine": "Trà xanh lá lớn từ vùng cao nhiệt đới Ngũ Chỉ Sơn, Hải Nam, hương tươi, ngọt trong và hậu vị mát lạnh.",
+      "oneLine": "Trà xanh lá lớn từ vùng cao nhiệt đới Ngũ Chỉ Sơn — Hải Nam, hương tươi, ngọt trong và hậu vị mát lạnh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6533,7 +6533,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-songyang-yinhou": {
       "name": "Tùng Dương Ngân Hầu (Songyang Yinhou)",
-      "oneLine": "Trà xanh từ Tùng Dương, Chiết Giang, sợi cong như móc phủ lông tơ bạc và hương hạt dẻ đậm đà.",
+      "oneLine": "Trà xanh từ Tùng Dương, Chiết Giang — sợi cong như móc phủ lông tơ bạc và hương hạt dẻ đậm đà.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6549,7 +6549,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-taishan-nver": {
       "name": "Thái Sơn Nữ Nhi (Taishan Nver)",
-      "oneLine": "Trà xanh phương bắc từ chân núi Thái Sơn, Sơn Đông, nổi bật hương hạt dẻ và vị đầy đặn.",
+      "oneLine": "Trà xanh phương bắc từ chân núi Thái Sơn — Sơn Đông, nổi bật hương hạt dẻ và vị đầy đặn.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6565,7 +6565,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-taishun-sanbeixiang": {
       "name": "Thái Thuận Tam Bôi Hương (Taishun Sanbeixiang)",
-      "oneLine": "Trà xanh sao chảo từ Thái Thuận, Chiết Giang, nổi bật hương sạch bền qua nhiều lần pha.",
+      "oneLine": "Trà xanh sao chảo từ Thái Thuận — Chiết Giang, nổi bật hương sạch bền qua nhiều lần pha.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6581,7 +6581,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tianmu-qingding": {
       "name": "Thiên Mục Thanh Đỉnh (Tianmu Qingding)",
-      "oneLine": "Trà xanh núi cao từ núi Thiên Mục, sợi thẳng, hương trong hoặc hương hoa và ngọt tươi êm.",
+      "oneLine": "Trà xanh núi cao từ núi Thiên Mục — sợi thẳng, hương trong hoặc hương hoa và ngọt tươi êm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6597,7 +6597,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tianmuhu-baicha": {
       "name": "Trà lá trắng hồ Thiên Mục (Tianmuhu)",
-      "oneLine": "Trà xanh lá trắng từ Lật Dương, Giang Tô, nổi bật vị umami, hương hạt dẻ và nước vàng ngỗng.",
+      "oneLine": "Trà xanh lá trắng từ Lật Dương, Giang Tô — nổi bật vị umami, hương hạt dẻ và nước vàng ngỗng.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6613,7 +6613,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tianzhu-jianhao": {
       "name": "Thiên Trụ Kiếm Hào (Tianzhu Jianhao)",
-      "oneLine": "Trà xanh búp kiếm từ núi Thiên Trụ, An Huy, nổi bật lông tơ trắng và hương lan.",
+      "oneLine": "Trà xanh búp kiếm từ núi Thiên Trụ — An Huy, nổi bật lông tơ trắng và hương lan.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6629,7 +6629,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tianzun-gongya": {
       "name": "Thiên Tôn Cống Nha (Tianzun Gongya)",
-      "oneLine": "Trà xanh búp non từ đá Thiên Tôn ở Đồng Lư, Chiết Giang, hương cao sạch và ngọt mềm.",
+      "oneLine": "Trà xanh búp non từ đá Thiên Tôn ở Đồng Lư — Chiết Giang, hương cao sạch và ngọt mềm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -6645,7 +6645,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tongbai-yuye": {
       "name": "Đồng Bách Ngọc Diệp (Tongbai Yuye)",
-      "oneLine": "Trà xanh dẹt từ núi Đồng Bách, Hà Nam, nổi bật dáng lá ngọc mịn và hương hạt dẻ–lan.",
+      "oneLine": "Trà xanh dẹt từ núi Đồng Bách, Hà Nam — nổi bật dáng lá ngọc mịn và hương hạt dẻ–lan.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6661,7 +6661,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tongcheng-xiaohua": {
       "name": "Đồng Thành Tiểu Hoa (Tongcheng Xiaohua)",
-      "oneLine": "Trà xanh sấy từ núi Long Miên, Đồng Thành, An Huy, hương lan đạt được không thêm hoa và hồi ngọt.",
+      "oneLine": "Trà xanh sấy từ núi Long Miên, Đồng Thành — An Huy, hương lan đạt được không thêm hoa và hồi ngọt.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6677,7 +6677,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-trasen": {
       "name": "Trà sen Hồ Tây",
-      "oneLine": "Trà ướp hương Việt Nam: trà xanh ướp gạo sen Bách Diệp Hồ Tây ở Hà Nội, thơm dịu.",
+      "oneLine": "Trà ướp hương Việt Nam — trà xanh ướp gạo sen Bách Diệp Hồ Tây ở Hà Nội, thơm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6693,7 +6693,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-tunlv": {
       "name": "Trà xanh Đồn Lục (Tun Lv)",
-      "oneLine": "Tên gọi các loại trà xanh sao chảo vùng Huy Châu được tinh chế và vận chuyển qua Đồn Khê, nổi bật vị đậm, hương hạt dẻ và độ bền nước.",
+      "oneLine": "Tên gọi các loại trà xanh sao chảo vùng Huy Châu được tinh chế và vận chuyển qua Đồn Khê — nổi bật vị đậm, hương hạt dẻ và độ bền nước.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6725,7 +6725,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wanghai": {
       "name": "Trà núi Vọng Hải (Wanghai)",
-      "oneLine": "Danh trà hiện đại của Ninh Hải, Chiết Giang, được đánh giá qua ba sắc xanh và hương hạt dẻ non.",
+      "oneLine": "Danh trà hiện đại của Ninh Hải, Chiết Giang — được đánh giá qua ba sắc xanh và hương hạt dẻ non.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6741,7 +6741,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wenjun": {
       "name": "Trà xanh Văn Quân (Wenjun)",
-      "oneLine": "Trà xanh sợi xoăn từ Cùng Lai, Tứ Xuyên, với lông tơ trắng, hương non và hậu ngọt êm dịu.",
+      "oneLine": "Trà xanh sợi xoăn từ Cùng Lai, Tứ Xuyên — với lông tơ trắng, hương non và hậu ngọt êm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6757,7 +6757,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wudang-dao": {
       "name": "Trà Đạo Võ Đang (Wudang Dao)",
-      "oneLine": "Trà xanh thương hiệu vùng từ khu vực núi Võ Đang ở Thập Yển, Hồ Bắc, hương cao và vị núi chắc.",
+      "oneLine": "Trà xanh thương hiệu vùng từ khu vực núi Võ Đang ở Thập Yển — Hồ Bắc, hương cao và vị núi chắc.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6773,7 +6773,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wufeng-maojian": {
       "name": "Ngũ Phong Mao Tiêm (Wufeng Maojian)",
-      "oneLine": "Trà xanh kiểu mao tiêm từ Ngũ Phong, Hồ Bắc, búp nhọn nhiều lông tơ cho hương hạt dẻ và vị ngọt trong trẻo.",
+      "oneLine": "Trà xanh kiểu mao tiêm từ Ngũ Phong, Hồ Bắc — búp nhọn nhiều lông tơ cho hương hạt dẻ và vị ngọt trong trẻo.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6789,7 +6789,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wujiatai-gong": {
       "name": "Trà xanh Ngũ Gia Đài (Wujiatai)",
-      "oneLine": "Trà xanh dòng cống phẩm từ Ngũ Gia Đài, Tuyên Ân, Hồ Bắc, sợi gọn gàng cho hương hạt dẻ chín và vị ngọt dài.",
+      "oneLine": "Trà xanh dòng cống phẩm từ Ngũ Gia Đài, Tuyên Ân — Hồ Bắc, sợi gọn gàng cho hương hạt dẻ chín và vị ngọt dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6805,7 +6805,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wuniuzao": {
       "name": "Ô Ngưu Tảo (Wuniu Zao)",
-      "oneLine": "Trà xanh dẹt làm từ giống Ô Ngưu cực sớm của Vĩnh Gia, Chiết Giang, với vị ngọt tươi của vụ hái trước Thanh Minh.",
+      "oneLine": "Trà xanh dẹt làm từ giống Ô Ngưu cực sớm của Vĩnh Gia — Chiết Giang, với vị ngọt tươi của vụ hái trước Thanh Minh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6821,7 +6821,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wuyang-chunyu": {
       "name": "Vũ Dương Xuân Vũ (Wuyang Chunyu)",
-      "oneLine": "Trà xanh dạng kim được tạo ra năm 1994 ở Vũ Nghĩa, Chiết Giang, với hương hoa lan và hạt dẻ dịu.",
+      "oneLine": "Trà xanh dạng kim được tạo ra năm 1994 ở Vũ Nghĩa — Chiết Giang, với hương hoa lan và hạt dẻ dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6837,7 +6837,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-wuyuan-xianzhi": {
       "name": "Vụ Nguyên Tiên Chi (Wuyuan Xianzhi)",
-      "oneLine": "Trà xanh sao chảo của Vụ Nguyên, Giang Tây, sợi thẳng đứng, hương hạt dẻ trong và vị ngọt sạch.",
+      "oneLine": "Trà xanh sao chảo của Vụ Nguyên, Giang Tây — sợi thẳng đứng, hương hạt dẻ trong và vị ngọt sạch.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6853,7 +6853,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-xianrenzhang": {
       "name": "Tiên Nhân Chưởng (Xianrenzhang)",
-      "oneLine": "Trà xanh hấp từ núi Ngọc Tuyền, Đương Dương ở Hồ Bắc, với lá dẹt như lòng bàn tay và vị ngọt trong trẻo.",
+      "oneLine": "Trà xanh hấp từ núi Ngọc Tuyền, Đương Dương ở Hồ Bắc — với lá dẹt như lòng bàn tay và vị ngọt trong trẻo.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6869,7 +6869,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-xiaokeng": {
       "name": "Trà xanh Tiểu Khanh (Xiaokeng)",
-      "oneLine": "Trà xanh chỉ dẫn địa lý cấp thôn từ Tiểu Khanh, Quý Trì ở An Huy, lấy hương hạt dẻ làm trung tâm.",
+      "oneLine": "Trà xanh chỉ dẫn địa lý cấp thôn từ Tiểu Khanh — Quý Trì ở An Huy, lấy hương hạt dẻ làm trung tâm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6885,7 +6885,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-xiazhou-bifeng": {
       "name": "Hạp Châu Bích Phong (Xiazhou Bifeng)",
-      "oneLine": "Trà xanh dạng sợi nửa sao nửa sấy từ Di Lăng, Nghi Xương ở Hồ Bắc, với lá ngọc lục bảo và hậu ngọt trở lại.",
+      "oneLine": "Trà xanh dạng sợi nửa sao nửa sấy từ Di Lăng — Nghi Xương ở Hồ Bắc, với lá ngọc lục bảo và hậu ngọt trở lại.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6901,7 +6901,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-xijian-chunxue": {
       "name": "Tây Giản Xuân Tuyết (Xijian Chunxue)",
-      "oneLine": "Trà xanh dẹt từ trấn Thi Tập, Trừ Châu ở An Huy, với lông tơ trắng và hương hoa trong trẻo.",
+      "oneLine": "Trà xanh dẹt từ trấn Thi Tập, Trừ Châu ở An Huy — với lông tơ trắng và hương hoa trong trẻo.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6917,7 +6917,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yandang-maofeng": {
       "name": "Nhạn Đãng Mao Phong (Yandang Maofeng)",
-      "oneLine": "Trà xanh kiểu Mao Phong từ núi Nhạn Đãng, Chiết Giang, nổi bật bởi hương trong trẻo và vị ngọt của búp lông tơ mọc trên đá núi lửa.",
+      "oneLine": "Trà xanh kiểu Mao Phong từ núi Nhạn Đãng, Chiết Giang — nổi bật bởi hương trong trẻo và vị ngọt của búp lông tơ mọc trên đá núi lửa.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6933,7 +6933,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yangxian-xueya": {
       "name": "Dương Tiện Tuyết Nha (Yangxian Xueya)",
-      "oneLine": "Trà búp mang tên Dương Tiện, tên cũ của Nghi Hưng; một danh trà sáng tạo hiện đại nổi bật bởi lông tơ bạc và hương trong trẻo, thanh nhã.",
+      "oneLine": "Trà búp mang tên Dương Tiện, tên cũ của Nghi Hưng — một danh trà sáng tạo hiện đại nổi bật bởi lông tơ bạc và hương trong trẻo, thanh nhã.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6949,7 +6949,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yangyan-gouqing": {
       "name": "Dương Nham Câu Thanh (Yangyan Gouqing)",
-      "oneLine": "Trà xanh từ núi Dương Nham ở Lâm Hải, Chiết Giang, nổi bật bởi lá cong móc và hương lá non cao, bền.",
+      "oneLine": "Trà xanh từ núi Dương Nham ở Lâm Hải — Chiết Giang, nổi bật bởi lá cong móc và hương lá non cao, bền.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6965,7 +6965,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yashan-ruicaokui": {
       "name": "Nha Sơn Thụy Thảo Khôi (Yashan Ruicaokui)",
-      "oneLine": "Trà xanh thẳng, hơi dẹt từ Lang Khê, An Huy, với hương tươi trong trẻo và hậu ngọt êm dịu.",
+      "oneLine": "Trà xanh thẳng, hơi dẹt từ Lang Khê — An Huy, với hương tươi trong trẻo và hậu ngọt êm dịu.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6981,7 +6981,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yibin-zao": {
       "name": "Trà đầu xuân Nghi Tân (Yibin Early Spring Tea)",
-      "oneLine": "Trà xanh đầu xuân từ Nghi Tân, Tứ Xuyên, nổi bật bởi hái sớm hơn các vùng khác và sự tươi mới của búp non.",
+      "oneLine": "Trà xanh đầu xuân từ Nghi Tân, Tứ Xuyên — nổi bật bởi hái sớm hơn các vùng khác và sự tươi mới của búp non.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -6997,7 +6997,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yingshan-yunwu": {
       "name": "Trà Vân Vụ Anh Sơn (Yingshan Cloud Mist Tea)",
-      "oneLine": "Trà xanh từ Anh Sơn trên sườn nam Đại Biệt, được làm thành búp thẳng hoặc sợi xoăn mảnh tùy hạng.",
+      "oneLine": "Trà xanh từ Anh Sơn trên sườn nam Đại Biệt — được làm thành búp thẳng hoặc sợi xoăn mảnh tùy hạng.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7013,7 +7013,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yongchuan-xiuya": {
       "name": "Vĩnh Xuyên Tú Nha (Yongchuan Xiuya)",
-      "oneLine": "Trà xanh hình kim của Vĩnh Xuyên, Trùng Khánh, với búp thẳng mảnh và vị ngọt thanh rõ.",
+      "oneLine": "Trà xanh hình kim của Vĩnh Xuyên — Trùng Khánh, với búp thẳng mảnh và vị ngọt thanh rõ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7029,7 +7029,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yongxi-huoqing": {
       "name": "Dũng Khê Hỏa Thanh (Yongxi Huoqing)",
-      "oneLine": "Trà xanh dạng viên của Dũng Khê, Kính huyện, An Huy, vo chặt với vị tươi đầy đặn.",
+      "oneLine": "Trà xanh dạng viên của Dũng Khê — Kính huyện, An Huy, vo chặt với vị tươi đầy đặn.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7045,7 +7045,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-yuexi-cuilan": {
       "name": "Nhạc Tây Thúy Lan (Yuexi Cuilan)",
-      "oneLine": "Trà xanh của Nhạc Tây, An Huy, nổi bật với búp và lá liền nhau mở như hoa lan cùng hương hoa thanh rõ.",
+      "oneLine": "Trà xanh của Nhạc Tây, An Huy — nổi bật với búp và lá liền nhau mở như hoa lan cùng hương hoa thanh rõ.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7061,7 +7061,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-zhaoping-yinshan": {
       "name": "Trà Chiêu Bình Ngân Sam (Zhaoping Yinshan)",
-      "oneLine": "Trà xanh dạng dẹt của Chiêu Bình, Quảng Tây, màu xanh non hiện qua lông tơ trắng, hương thanh và ngọt dài.",
+      "oneLine": "Trà xanh dạng dẹt của Chiêu Bình, Quảng Tây — màu xanh non hiện qua lông tơ trắng, hương thanh và ngọt dài.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7077,7 +7077,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-zhengan-baicha": {
       "name": "Trà xanh lá trắng Chính An (Zheng'an Baicha, Quý Châu)",
-      "oneLine": "Trà xanh lá trắng của Chính An, Quý Châu: gọi là bạch trà nhưng làm theo trà xanh, với vị ngọt mềm.",
+      "oneLine": "Trà xanh lá trắng của Chính An, Quý Châu — gọi là bạch trà nhưng làm theo trà xanh, với vị ngọt mềm.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7093,7 +7093,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-zhuji-majian": {
       "name": "Trà Chư Kỵ Mã Kiếm (Zhuji Majian)",
-      "oneLine": "Trà xanh Chiết Giang hình kiếm được tạo ra vào thập niên 1990, với hương hạt dẻ, vị ngọt tươi và hiệu ứng rừng dưới nước trong ly.",
+      "oneLine": "Trà xanh Chiết Giang hình kiếm được tạo ra vào thập niên 1990 — với hương hạt dẻ, vị ngọt tươi và hiệu ứng rừng dưới nước trong ly.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7109,7 +7109,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-zijuan-taiwan": {
       "name": "Trà xanh Tử Quyên Đài Loan (Taiwan Zi Juan)",
-      "oneLine": "Trà xanh trồng ở Đài Loan từ giống Tử Quyên lai tạo ở Vân Nam, với lá tím, hương hoa và chút trái cây.",
+      "oneLine": "Trà xanh trồng ở Đài Loan từ giống Tử Quyên lai tạo ở Vân Nam — với lá tím, hương hoa và chút trái cây.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7141,7 +7141,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-ziyang-maojian": {
       "name": "Tử Dương Mao Tiêm (Ziyang Maojian)",
-      "oneLine": "Trà xanh mao tiêm của Tử Dương, Thiểm Tây, đặc trưng bởi đất giàu selen, hương hạt dẻ sâu và vị đậm mà không chát.",
+      "oneLine": "Trà xanh mao tiêm của Tử Dương, Thiểm Tây — đặc trưng bởi đất giàu selen, hương hạt dẻ sâu và vị đậm mà không chát.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7157,7 +7157,7 @@ window.TEAFaiDataVi = (function () {
   },
   "green-zunyi-maofeng": {
       "name": "Tuân Nghĩa Mao Phong (Zunyi Maofeng)",
-      "oneLine": "Trà xanh mao phong phát triển ở Mi Đàm, Quý Châu vào năm 1974, với lông tơ bạc, búp thẳng và vị ngọt tươi thanh.",
+      "oneLine": "Trà xanh mao phong phát triển ở Mi Đàm — Quý Châu vào năm 1974, với lông tơ bạc, búp thẳng và vị ngọt tươi thanh.",
       "oxidation": "0%",
       "ratioNote": "3 g cho 150 ml",
       "rounds": "3–4 lần pha",
@@ -7173,7 +7173,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-acacia": {
       "name": "Hoa keo trắng (Acacia)",
-      "oneLine": "Hoa Robinia khô hãm nước, hương hoa ngọt như mật ong; không phải cây keo Acacia thật.",
+      "oneLine": "Hoa Robinia khô hãm nước, hương hoa ngọt như mật ong — không phải cây keo Acacia thật.",
       "oxidation": "Không · không caffeine",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2 lần pha",
@@ -7189,7 +7189,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-angelica": {
       "name": "Đương quy (Angelica)",
-      "oneLine": "Rễ đương quy sắc nước, hương thảo mộc ngọt và cay nồng; cần phân biệt rõ loài.",
+      "oneLine": "Rễ đương quy sắc nước, hương thảo mộc ngọt và cay nồng — cần phân biệt rõ loài.",
       "oxidation": "Không · không caffeine",
       "ratioNote": "5 g cho 500 ml",
       "rounds": "2 lần pha",
@@ -7205,7 +7205,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-apple-blossom": {
       "name": "Trà hoa táo",
-      "oneLine": "Trà hoa làm từ nụ táo mùa xuân phơi khô, nổi bật với hương thơm dịu và vị ngọt giống táo.",
+      "oneLine": "Trà hoa làm từ nụ táo mùa xuân phơi khô — nổi bật với hương thơm dịu và vị ngọt giống táo.",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7221,7 +7221,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-azalea": {
       "name": "Trà hoa đỗ quyên",
-      "oneLine": "Trà hoa mùa xuân từ hoa đỗ quyên ăn được phơi khô, nổi bật với nước trà hồng nhạt và hương hoa dịu.",
+      "oneLine": "Trà hoa mùa xuân từ hoa đỗ quyên ăn được phơi khô — nổi bật với nước trà hồng nhạt và hương hoa dịu.",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7237,7 +7237,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-bamboo-leaf": {
       "name": "Trà lá tre",
-      "oneLine": "Lá tre non phơi khô, thức uống không caffeine có hương xanh cỏ cây và vị ngọt trong, dịu. Đây là loài khác với đạm trúc diệp dùng làm thuốc (Lophatherum).",
+      "oneLine": "Lá tre non phơi khô, thức uống không caffeine có hương xanh cỏ cây và vị ngọt trong, dịu — Đây là loài khác với đạm trúc diệp dùng làm thuốc (Lophatherum).",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "3 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7253,7 +7253,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-buckwheat": {
       "name": "Trà kiều mạch",
-      "oneLine": "Thức uống từ hạt kiều mạch rang, nổi bật với hương ngũ cốc thơm bùi và vị ngọt sau chút đắng nhẹ.",
+      "oneLine": "Thức uống từ hạt kiều mạch rang — nổi bật với hương ngũ cốc thơm bùi và vị ngọt sau chút đắng nhẹ.",
       "oxidation": "Không · không caffeine",
       "ratioNote": "5 g cho 300 ml",
       "rounds": "3–4 lần pha",
@@ -7269,7 +7269,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-calendula": {
       "name": "Trà hoa cúc xu xi (Calendula)",
-      "oneLine": "Trà hoa từ cánh cúc xu xi phơi khô, nổi bật với nước trà vàng óng và vị đắng nhẹ.",
+      "oneLine": "Trà hoa từ cánh cúc xu xi phơi khô — nổi bật với nước trà vàng óng và vị đắng nhẹ.",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7285,7 +7285,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-carnation": {
       "name": "Trà hoa cẩm chướng",
-      "oneLine": "Trà hoa từ cánh cẩm chướng ăn được phơi khô, nổi bật với nước trà hồng nhạt và hương thơm dịu.",
+      "oneLine": "Trà hoa từ cánh cẩm chướng ăn được phơi khô — nổi bật với nước trà hồng nhạt và hương thơm dịu.",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7301,7 +7301,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-celosia": {
       "name": "Hoa mào gà (Celosia)",
-      "oneLine": "Hoa mào gà khô hãm nước, nước trà hồng nhạt, vị thanh nhẹ trong trẻo.",
+      "oneLine": "Hoa mào gà khô hãm nước — nước trà hồng nhạt, vị thanh nhẹ trong trẻo.",
       "oxidation": "Không · không caffeine",
       "ratioNote": "3 g hoa cho 300 ml",
       "rounds": "3 lần pha",
@@ -7317,7 +7317,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-china-rose": {
       "name": "Trà hoa hồng Trung Quốc (nguyệt quý)",
-      "oneLine": "Nụ khô của hoa hồng Trung Quốc (Rosa chinensis), loài hồng nở nhiều lần, cho hương hồng trong trẻo với vị ngọt dịu và đắng nhẹ.",
+      "oneLine": "Nụ khô của hoa hồng Trung Quốc (Rosa chinensis) — loài hồng nở nhiều lần, cho hương hồng trong trẻo với vị ngọt dịu và đắng nhẹ.",
       "oxidation": "Không áp dụng (trà thảo mộc)",
       "ratioNote": "3 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7333,7 +7333,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-cinnamon": {
       "name": "Quế",
-      "oneLine": "Vỏ quế sắc uống, hương ngọt cay nồng; quế cassia và quế Ceylon là hai loài khác nhau.",
+      "oneLine": "Vỏ quế sắc uống, hương ngọt cay nồng — quế cassia và quế Ceylon là hai loài khác nhau.",
       "oxidation": "Không có · không chứa caffeine",
       "ratioNote": "5 g (một thanh) cho 500 ml",
       "rounds": "2 lần pha",
@@ -7349,7 +7349,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-dandelion": {
       "name": "Trà bồ công anh",
-      "oneLine": "Rễ bồ công anh rang hoặc lá khô hãm uống, hương rang bùi và vị đắng.",
+      "oneLine": "Rễ bồ công anh rang hoặc lá khô hãm uống — hương rang bùi và vị đắng.",
       "oxidation": "Không oxy hóa · không chứa caffeine",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -7365,7 +7365,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-edelweiss": {
       "name": "Hoa nhung tuyết (Edelweiss)",
-      "oneLine": "Hoa nhung tuyết trồng hãm uống, vị thanh nhạt với hương hoa nhẹ.",
+      "oneLine": "Hoa nhung tuyết trồng hãm uống — vị thanh nhạt với hương hoa nhẹ.",
       "oxidation": "Không có · không chứa caffeine",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2 lần pha",
@@ -7381,7 +7381,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-freesia": {
       "name": "Hoa lan Nam Phi (Freesia)",
-      "oneLine": "Hoa lan Nam Phi không thường được uống như trà; mục này chỉ để ghi chép bách khoa.",
+      "oneLine": "Hoa lan Nam Phi không thường được uống như trà — mục này chỉ để ghi chép bách khoa.",
       "oxidation": "Không có · không chứa caffeine",
       "ratioNote": "2 g hoa cho 300 ml",
       "rounds": "2 lần pha",
@@ -7397,7 +7397,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-geranium": {
       "name": "Phong lữ thơm (Geranium)",
-      "oneLine": "Lá phong lữ thơm hãm uống, tươi mát hương hoa hồng, chanh và thảo mộc; không phải Geranium thật.",
+      "oneLine": "Lá phong lữ thơm hãm uống, tươi mát hương hoa hồng, chanh và thảo mộc — không phải Geranium thật.",
       "oxidation": "Không có · không chứa caffeine",
       "ratioNote": "2 g (2–3 lá) cho 200 ml",
       "rounds": "2 lần pha",
@@ -7413,7 +7413,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-hawthorn": {
       "name": "Trà sơn tra",
-      "oneLine": "Trà thay thế từ quả sơn tra khô đun sôi, nổi bật vị đỏ chua ngọt.",
+      "oneLine": "Trà thay thế từ quả sơn tra khô đun sôi — nổi bật vị đỏ chua ngọt.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "10 g cho 500 ml",
       "rounds": "2 lần pha",
@@ -7429,7 +7429,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-hongqiaomei": {
       "name": "Trà hoa hồng kiều mai (Hongqiaomei)",
-      "oneLine": "Đầu hoa nhỏ màu hồng khô được thưởng thức vì màu sắc và hình dáng; việc xác nhận tên khoa học chưa thống nhất.",
+      "oneLine": "Đầu hoa nhỏ màu hồng khô được thưởng thức vì màu sắc và hình dáng — việc xác nhận tên khoa học chưa thống nhất.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7445,7 +7445,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-iris": {
       "name": "Hoa diên vĩ (Iris)",
-      "oneLine": "Hoa diên vĩ không thường được uống như trà; mục này chỉ để ghi chép bách khoa.",
+      "oneLine": "Hoa diên vĩ không thường được uống như trà — mục này chỉ để ghi chép bách khoa.",
       "oxidation": "Không có · không chứa caffeine",
       "ratioNote": "2 g hoa cho 300 ml",
       "rounds": "2 lần pha",
@@ -7461,7 +7461,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-jiaogulan": {
       "name": "Trà giảo cổ lam (Jiaogulan)",
-      "oneLine": "Trà thay thế từ lá và thân giảo cổ lam khô, nổi bật vị ngọt vòng lại sau vị đắng nhẹ.",
+      "oneLine": "Trà thay thế từ lá và thân giảo cổ lam khô — nổi bật vị ngọt vòng lại sau vị đắng nhẹ.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7477,7 +7477,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-kuding": {
       "name": "Trà khổ đinh (Kuding)",
-      "oneLine": "Trà thay thế từ lá có vị đắng mạnh và vị ngọt theo sau, hãm lượng nhỏ và ngắn.",
+      "oneLine": "Trà thay thế từ lá có vị đắng mạnh và vị ngọt theo sau — hãm lượng nhỏ và ngắn.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "2 g cho 250 ml",
       "rounds": "3 lần pha",
@@ -7493,7 +7493,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-laoyingcha": {
       "name": "Trà Lão Ưng (Lao Ying Cha)",
-      "oneLine": "Trà thay thế từ lá Litsea ở tây nam Trung Quốc, nổi bật với hương mát và vị ngọt kéo dài.",
+      "oneLine": "Trà thay thế từ lá Litsea ở tây nam Trung Quốc — nổi bật với hương mát và vị ngọt kéo dài.",
       "oxidation": "Không · không chứa caffeine",
       "ratioNote": "3 g cho 300 ml",
       "rounds": "3–4 lần pha",
@@ -7509,7 +7509,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-lemon-slice": {
       "name": "Trà Chanh Sấy Khô",
-      "oneLine": "Nước hãm từ lát chanh mỏng sấy khô, nổi bật với vị chua và hương vỏ chanh.",
+      "oneLine": "Nước hãm từ lát chanh mỏng sấy khô — nổi bật với vị chua và hương vỏ chanh.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "5 g (khoảng 2 lát) cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7525,7 +7525,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-lily": {
       "name": "Trà Hoa Bách Hợp",
-      "oneLine": "Nước hãm từ cánh bách hợp sấy khô, nổi bật với hương hoa dịu và vị ngọt mềm.",
+      "oneLine": "Nước hãm từ cánh bách hợp sấy khô — nổi bật với hương hoa dịu và vị ngọt mềm.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7541,7 +7541,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-lotus-seed-heart": {
       "name": "Trà Tâm Sen",
-      "oneLine": "Trà thay thế từ tâm sen xanh sấy khô, nổi bật với vị đắng rõ và ngọt ở hậu vị.",
+      "oneLine": "Trà thay thế từ tâm sen xanh sấy khô — nổi bật với vị đắng rõ và ngọt ở hậu vị.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "1 g cho 200 ml",
       "rounds": "2–3 lần pha",
@@ -7557,7 +7557,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-luobuma": {
       "name": "Trà La Bố Ma (Luobuma)",
-      "oneLine": "Trà thay thế từ lá la bố ma vùng Tân Cương, nổi bật với hương xanh và vị ngọt nhẹ mộc mạc.",
+      "oneLine": "Trà thay thế từ lá la bố ma vùng Tân Cương — nổi bật với hương xanh và vị ngọt nhẹ mộc mạc.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "3 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7573,7 +7573,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-marjoram": {
       "name": "Kinh Giới Ngọt (Marjoram)",
-      "oneLine": "Lá kinh giới ngọt hãm nước, hương thảo mộc ấm ngọt; là loài khác với oregano.",
+      "oneLine": "Lá kinh giới ngọt hãm nước, hương thảo mộc ấm ngọt — là loài khác với oregano.",
       "oxidation": "Không · không chứa caffeine",
       "ratioNote": "2 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -7589,7 +7589,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-mogwa": {
       "name": "Trà Mộc Qua (Mogwa)",
-      "oneLine": "Đồ uống mùa đông Hàn Quốc từ mộc qua ngâm mật ong hoặc đường, pha nóng; hương mạnh, chua ngọt.",
+      "oneLine": "Đồ uống mùa đông Hàn Quốc từ mộc qua ngâm mật ong hoặc đường, pha nóng — hương mạnh, chua ngọt.",
       "oxidation": "Không oxy hóa · không chứa caffeine",
       "ratioNote": "2 muỗng canh siro cho 200 ml",
       "rounds": "1 lần pha",
@@ -7605,7 +7605,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-nurungji": {
       "name": "Cơm Cháy (Nurungji)",
-      "oneLine": "Cơm cháy đáy nồi nấu thành đồ uống, vị gạo rang thơm bùi và ngọt dịu.",
+      "oneLine": "Cơm cháy đáy nồi nấu thành đồ uống — vị gạo rang thơm bùi và ngọt dịu.",
       "oxidation": "Không · không chứa caffeine",
       "ratioNote": "30 g nurungji cho 500 ml",
       "rounds": "2 lần pha",
@@ -7621,7 +7621,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-osmanthus": {
       "name": "Hoa Mộc Tê (Osmanthus)",
-      "oneLine": "Chỉ hãm hoa mộc tê, hương hoa ngọt giống mơ và đào.",
+      "oneLine": "Chỉ hãm hoa mộc tê — hương hoa ngọt giống mơ và đào.",
       "oxidation": "Không · không chứa caffeine",
       "ratioNote": "2 g hoa (2 muỗng cà phê) cho 300 ml",
       "rounds": "3 lần pha",
@@ -7637,7 +7637,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-pansy": {
       "name": "Hoa Păng Xê (Pansy)",
-      "oneLine": "Hoa păng xê trồng làm thực phẩm hãm nước, thú vị ở màu sắc và hương dịu.",
+      "oneLine": "Hoa păng xê trồng làm thực phẩm hãm nước — thú vị ở màu sắc và hương dịu.",
       "oxidation": "Không · không chứa caffeine",
       "ratioNote": "2 g hoa cho 300 ml",
       "rounds": "3 lần pha",
@@ -7653,7 +7653,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-peach-blossom": {
       "name": "Trà hoa đào",
-      "oneLine": "Trà hoa làm từ hoa đào khô màu hồng nhạt, nổi bật với hương xuân dịu nhẹ và vị thanh nhạt.",
+      "oneLine": "Trà hoa làm từ hoa đào khô màu hồng nhạt — nổi bật với hương xuân dịu nhẹ và vị thanh nhạt.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7669,7 +7669,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-peony-flower": {
       "name": "Trà hoa mẫu đơn",
-      "oneLine": "Trà hoa làm từ hoa mẫu đơn khô nguyên bông, nổi bật với hương thơm như mật ong và vị ngọt thanh.",
+      "oneLine": "Trà hoa làm từ hoa mẫu đơn khô nguyên bông — nổi bật với hương thơm như mật ong và vị ngọt thanh.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7685,7 +7685,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-pine": {
       "name": "Trà lá thông",
-      "oneLine": "Chồi thông khô đem hãm, hương thông trong trẻo và vị thanh nhạt.",
+      "oneLine": "Chồi thông khô đem hãm — hương thông trong trẻo và vị thanh nhạt.",
       "oxidation": "Không oxy hóa · không caffeine",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "2 lần pha",
@@ -7701,7 +7701,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-sanbaozha": {
       "name": "Tam bảo trát (Sanbao Zha)",
-      "oneLine": "Ô liu muối bọc trong trần bì Tân Hội rồi ủ lâu năm, nổi bật với hương cam quýt mặn chua.",
+      "oneLine": "Ô liu muối bọc trong trần bì Tân Hội rồi ủ lâu năm — nổi bật với hương cam quýt mặn chua.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "1 miếng (khoảng 8 g) cho 800 ml",
       "rounds": "2 lần pha",
@@ -7717,7 +7717,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-sanqi-flower": {
       "name": "Trà hoa tam thất (Sanqi)",
-      "oneLine": "Trà thay thế làm từ nụ tam thất Vân Nam khô, nổi bật với hương như nhân sâm và vị ngọt sau vị đắng.",
+      "oneLine": "Trà thay thế làm từ nụ tam thất Vân Nam khô — nổi bật với hương như nhân sâm và vị ngọt sau vị đắng.",
       "oxidation": "Không áp dụng (nước hãm thảo mộc)",
       "ratioNote": "2 g cho 300 ml",
       "rounds": "2–3 lần pha",
@@ -7733,7 +7733,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-senna": {
       "name": "Trà lá phan tả diệp (Senna)",
-      "oneLine": "Dược liệu làm từ lá chét phan tả diệp khô; không uống như thức uống hằng ngày và hãy kiểm tra các lưu ý trước.",
+      "oneLine": "Dược liệu làm từ lá chét phan tả diệp khô — không uống như thức uống hằng ngày và hãy kiểm tra các lưu ý trước.",
       "oxidation": "Không áp dụng (thảo mộc)",
       "ratioNote": "2 g cho 250 ml",
       "rounds": "1 lần pha (chỉ khi cần)",
@@ -7749,7 +7749,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-tamarind": {
       "name": "Me",
-      "oneLine": "Phần thịt quả me hòa trong nước, vị chua đến trước và vị ngọt theo sau.",
+      "oneLine": "Phần thịt quả me hòa trong nước — vị chua đến trước và vị ngọt theo sau.",
       "oxidation": "Không có · không caffeine",
       "ratioNote": "10 g phần thịt quả cho 500 ml",
       "rounds": "2 lần pha",
@@ -7765,7 +7765,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-violet": {
       "name": "Hoa violet",
-      "oneLine": "Hoa violet khô đem hãm, nước trà tím chuyển sang hồng khi gặp axit.",
+      "oneLine": "Hoa violet khô đem hãm — nước trà tím chuyển sang hồng khi gặp axit.",
       "oxidation": "Không có · không caffeine",
       "ratioNote": "2 g hoa cho 300 ml",
       "rounds": "3 lần pha",
@@ -7781,7 +7781,7 @@ window.TEAFaiDataVi = (function () {
   },
   "herb-xinhui-chenpi": {
       "name": "Trần bì Tân Hội (Xinhui Chenpi)",
-      "oneLine": "Vỏ quýt phơi khô và ủ lâu năm, nổi bật với hương cam quýt cô đặc của vỏ quýt trà chi cam Tân Hội.",
+      "oneLine": "Vỏ quýt phơi khô và ủ lâu năm — nổi bật với hương cam quýt cô đặc của vỏ quýt trà chi cam Tân Hội.",
       "oxidation": "Không áp dụng (nguyên liệu / nước hãm thảo mộc)",
       "ratioNote": "3 g (một miếng) cho 500 ml",
       "rounds": "2 lần pha",
@@ -7797,7 +7797,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-aijiao": {
       "name": "Ô long ải cước (Aijiao Oolong)",
-      "oneLine": "Trà ô long từ giống cây cổ, thấp ở miền Bắc Phúc Kiến, nổi bật với hương hoa trái và vị ngọt đậm đà.",
+      "oneLine": "Trà ô long từ giống cây cổ, thấp ở miền Bắc Phúc Kiến — nổi bật với hương hoa trái và vị ngọt đậm đà.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -7813,7 +7813,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-baiyaqilan": {
       "name": "Bạch Nha Kỳ Lan (Bai Ya Qi Lan)",
-      "oneLine": "Trà ô long giống trà từ Pinghe, Phúc Kiến, được đặt tên theo búp non xanh trắng và hương lan, trong trẻo và ngọt dịu.",
+      "oneLine": "Trà ô long giống trà từ Pinghe, Phúc Kiến — được đặt tên theo búp non xanh trắng và hương lan, trong trẻo và ngọt dịu.",
       "oxidation": "35%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7829,7 +7829,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-beidou": {
       "name": "Bắc Đẩu (Bei Dou)",
-      "oneLine": "Trà đá Vũ Di được biết đến là dòng từ nhóm cây mẹ Đại Hồng Bào, nổi bật với thể trà dày, vận đá sâu và hậu rang dài.",
+      "oneLine": "Trà đá Vũ Di được biết đến là dòng từ nhóm cây mẹ Đại Hồng Bào — nổi bật với thể trà dày, vận đá sâu và hậu rang dài.",
       "oxidation": "55%",
       "ratioNote": "7 g cho 110 ml, pha bằng khải",
       "rounds": "8–10 lần pha",
@@ -7845,7 +7845,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-beiyuan-gong": {
       "name": "Ô long Bắc Uyển (Beiyuan Oolong)",
-      "oneLine": "Ô long chỉ dẫn địa lý từ Jian'ou, Phúc Kiến, kế thừa địa danh trà cống Bắc Uyển thời Tống, với hương rang điềm tĩnh và vị ngọt tròn.",
+      "oneLine": "Ô long chỉ dẫn địa lý từ Jian'ou, Phúc Kiến — kế thừa địa danh trà cống Bắc Uyển thời Tống, với hương rang điềm tĩnh và vị ngọt tròn.",
       "oxidation": "55%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7861,7 +7861,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-changtai-tianzhuyan": {
       "name": "Trà Thiên Trụ Nham Trường Thái (Changtai Tianzhuyan Cha)",
-      "oneLine": "Ô long chỉ dẫn địa lý từ Changtai, Phúc Kiến, đặt tên theo địa danh Tianzhuyan, làm theo các dạng từ hương hoa trong trẻo đến chiều sâu rang thơm.",
+      "oneLine": "Ô long chỉ dẫn địa lý từ Changtai, Phúc Kiến, đặt tên theo địa danh Tianzhuyan — làm theo các dạng từ hương hoa trong trẻo đến chiều sâu rang thơm.",
       "oxidation": "50%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7877,7 +7877,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-cuilan": {
       "name": "Ô long Thúy Loan (Cuilan Oolong)",
-      "oneLine": "Ô long Thanh Tâm vùng núi cao từ Cuilan thuộc khu vực Lishan mở rộng của Đài Loan, hương lan trong trẻo và ngọt tròn.",
+      "oneLine": "Ô long Thanh Tâm vùng núi cao từ Cuilan thuộc khu vực Lishan mở rộng của Đài Loan — hương lan trong trẻo và ngọt tròn.",
       "oxidation": "20%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7893,7 +7893,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-dabu": {
       "name": "Ô long Đại Bộ (Dabu Oolong)",
-      "oneLine": "Ô long chỉ dẫn địa lý từ huyện Dabu, Meizhou, Quảng Đông, thể trà chắc, hương trái cây chín và ngọt lưu lâu.",
+      "oneLine": "Ô long chỉ dẫn địa lý từ huyện Dabu, Meizhou — Quảng Đông, thể trà chắc, hương trái cây chín và ngọt lưu lâu.",
       "oxidation": "45%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "5–7 lần pha",
@@ -7909,7 +7909,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-dancong-bairuixiang": {
       "name": "Đơn tùng Bạch Thụy Hương (Bairuixiang Dancong)",
-      "oneLine": "Loại hương đơn tùng Phượng Hoàng hiếm, nổi bật hương hoa trắng ngọt được ví như hoa thụy hương và vị ngọt trong.",
+      "oneLine": "Loại hương đơn tùng Phượng Hoàng hiếm — nổi bật hương hoa trắng ngọt được ví như hoa thụy hương và vị ngọt trong.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7925,7 +7925,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-dancong-jianghua": {
       "name": "Đơn tùng Khương Hoa Hương (Jiang Hua Xiang Dan Cong)",
-      "oneLine": "Loại hương đơn tùng Phượng Hoàng nổi bật hương hoa gừng trong trẻo với cạnh ấm nhẹ.",
+      "oneLine": "Loại hương đơn tùng Phượng Hoàng — nổi bật hương hoa gừng trong trẻo với cạnh ấm nhẹ.",
       "oxidation": "45%",
       "ratioNote": "6 g cho 110 ml, pha bằng khải",
       "rounds": "8–10 lần pha",
@@ -7941,7 +7941,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-dancong-xuepian": {
       "name": "Đơn tùng Tuyết Phiến (Xue Pian Dan Cong)",
-      "oneLine": "Tên mùa vụ của đơn tùng Phượng Hoàng làm từ lá đông sau Lập Đông, nổi bật hương cao và vị nhẹ.",
+      "oneLine": "Tên mùa vụ của đơn tùng Phượng Hoàng làm từ lá đông sau Lập Đông — nổi bật hương cao và vị nhẹ.",
       "oxidation": "40%",
       "ratioNote": "6 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7957,7 +7957,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-dancong-yulanxiang": {
       "name": "Đơn tùng Ngọc Lan Hương (Yulanxiang Dancong)",
-      "oneLine": "Loại hương đơn tùng Phượng Hoàng với hương hoa như ngọc lan trong trẻo, ngọt mật ong và hậu vị dài.",
+      "oneLine": "Loại hương đơn tùng Phượng Hoàng với hương hoa như ngọc lan trong trẻo — ngọt mật ong và hậu vị dài.",
       "oxidation": "35%",
       "ratioNote": "5 g cho 110 ml, pha bằng khải",
       "rounds": "6–8 lần pha",
@@ -7989,7 +7989,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-gaba": {
       "name": "Trà ô long GABA",
-      "oneLine": "Trà ô long Đài Loan có hàm lượng GABA được nâng lên bằng xử lý kỵ khí, nổi bật với vị ngọt trái cây chín và cảm giác nuốt mềm, tròn.",
+      "oneLine": "Trà ô long Đài Loan có hàm lượng GABA được nâng lên bằng xử lý kỵ khí — nổi bật với vị ngọt trái cây chín và cảm giác nuốt mềm, tròn.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml trong ấm gaiwan",
       "rounds": "6–8 lần pha",
@@ -8005,7 +8005,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-gangkou": {
       "name": "Cảng Khẩu Trà (Gang Kou Cha)",
-      "oneLine": "Trà ô long độ cao thấp từ làng Cảng Khẩu ở cực nam Đài Loan, nổi bật với vị ngọt hồi lại sau đắng và hương rang nướng thơm.",
+      "oneLine": "Trà ô long độ cao thấp từ làng Cảng Khẩu ở cực nam Đài Loan — nổi bật với vị ngọt hồi lại sau đắng và hương rang nướng thơm.",
       "oxidation": "50%",
       "ratioNote": "5 g cho 110 ml trong ấm gaiwan",
       "rounds": "6–8 lần pha",
@@ -8021,7 +8021,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-georgian-amber": {
       "name": "Trà hổ phách Gruzia (Georgian Amber Tea)",
-      "oneLine": "Trà oxy hóa một phần hiện đại từ lá miền tây Gruzia, nổi bật với nước trà màu hổ phách và vị ngọt mật ong.",
+      "oneLine": "Trà oxy hóa một phần hiện đại từ lá miền tây Gruzia — nổi bật với nước trà màu hổ phách và vị ngọt mật ong.",
       "oxidation": "55%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8037,7 +8037,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-guranse": {
       "name": "Trà ô long Guranse Nepal",
-      "oneLine": "Trà lá oxy hóa một phần từ điền trang Guranse ở Dhankuta, Nepal, với hoa, trái cây giống muscat và vị ngọt mật ong theo một đường nét trong trẻo.",
+      "oneLine": "Trà lá oxy hóa một phần từ điền trang Guranse ở Dhankuta, Nepal — với hoa, trái cây giống muscat và vị ngọt mật ong theo một đường nét trong trẻo.",
       "oxidation": "40%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8053,7 +8053,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-huangdan": {
       "name": "Hoàng Đán (Huang Dan)",
-      "oneLine": "Giống ô long từ La Nham, An Khê; trà đại diện làm từ nó là Hoàng Kim Quế.",
+      "oneLine": "Giống ô long từ La Nham, An Khê — trà đại diện làm từ nó là Hoàng Kim Quế.",
       "oxidation": "khoảng 35%",
       "ratioNote": "7 g trong ấm gaiwan 110 ml",
       "rounds": "6 lần pha",
@@ -8069,7 +8069,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-huangmeigui": {
       "name": "Hoàng Mân Côi (Huang Mei Gui)",
-      "oneLine": "Trà đá Vũ Di lai tạo hiện đại với hoa giống hoa hồng, được tạo bởi giống, lắc và rang chứ không phải ướp hương.",
+      "oneLine": "Trà đá Vũ Di lai tạo hiện đại với hoa giống hoa hồng — được tạo bởi giống, lắc và rang chứ không phải ướp hương.",
       "oxidation": "50%",
       "ratioNote": "7 g cho 110 ml trong ấm gaiwan",
       "rounds": "8–10 lần pha",
@@ -8085,7 +8085,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-huizhou-yan": {
       "name": "Huệ Châu Nham Trà (Huizhou Yan Cha)",
-      "oneLine": "Trà ô long phong cách trà đá làm từ giống Vũ Di ở Huệ Đông, Quảng Đông, với hương rang và khung chắc.",
+      "oneLine": "Trà ô long phong cách trà đá làm từ giống Vũ Di ở Huệ Đông — Quảng Đông, với hương rang và khung chắc.",
       "oxidation": "50%",
       "ratioNote": "5 g cho 110 ml trong ấm gaiwan",
       "rounds": "6–8 lần pha",
@@ -8101,7 +8101,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-jianou": {
       "name": "Trà ô long Kiến Âu (Jian'ou Oolong)",
-      "oneLine": "Trà ô long vùng từ Kiến Âu ở bắc Phúc Kiến, với hương nướng thơm ngũ cốc rang, hương hoa và trái cây, và thể chất dày.",
+      "oneLine": "Trà ô long vùng từ Kiến Âu ở bắc Phúc Kiến — với hương nướng thơm ngũ cốc rang, hương hoa và trái cây, và thể chất dày.",
       "oxidation": "55%",
       "ratioNote": "7 g cho 110 ml trong ấm gaiwan",
       "rounds": "8–10 lần pha",
@@ -8117,7 +8117,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-jinguanyin": {
       "name": "Kim Quan Âm (Jin Guanyin)",
-      "oneLine": "Trà giống Phúc Kiến lai từ Thiết Quan Âm và Hoàng Đán, nổi bật với hoa sáng và nước trà vàng.",
+      "oneLine": "Trà giống Phúc Kiến lai từ Thiết Quan Âm và Hoàng Đán — nổi bật với hoa sáng và nước trà vàng.",
       "oxidation": "30%",
       "ratioNote": "5 g cho 110 ml trong ấm gaiwan",
       "rounds": "6–8 lần pha",
@@ -8133,7 +8133,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-jinmudan": {
       "name": "Kim Mẫu Đơn (Jin Mu Dan)",
-      "oneLine": "Giống trà hương thơm cao được lai tạo từ Thiết Quan Âm và Hoàng Đán, chế biến theo phương pháp nham trà Vũ Di, mang hương hoa như mẫu đơn và vị ngọt tròn đầy.",
+      "oneLine": "Giống trà hương thơm cao được lai tạo từ Thiết Quan Âm và Hoàng Đán — chế biến theo phương pháp nham trà Vũ Di, mang hương hoa như mẫu đơn và vị ngọt tròn đầy.",
       "oxidation": "50%",
       "ratioNote": "7 g cho 110 ml, dùng chén khải",
       "rounds": "8–10 lần pha",
@@ -8165,7 +8165,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-longzhou": {
       "name": "Ô long Long Châu (Longzhou Oolong)",
-      "oneLine": "Ô long vùng miền hiện đại làm từ Kim Tuyên ở Long Châu, Quảng Tây, với hương hoa dịu và vị ngọt tròn đầy.",
+      "oneLine": "Ô long vùng miền hiện đại làm từ Kim Tuyên ở Long Châu — Quảng Tây, với hương hoa dịu và vị ngọt tròn đầy.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml, dùng chén khải",
       "rounds": "5–7 lần pha",
@@ -8181,7 +8181,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-nanjing-tulou": {
       "name": "Nam Tĩnh Thổ Lâu (Nanjing Tulou)",
-      "oneLine": "Ô long thương hiệu công cộng từ vùng cảnh quan thổ lâu ở Nam Tĩnh, Phúc Kiến, tập trung vào giống Đan Quế thơm ngát.",
+      "oneLine": "Ô long thương hiệu công cộng từ vùng cảnh quan thổ lâu ở Nam Tĩnh — Phúc Kiến, tập trung vào giống Đan Quế thơm ngát.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml, dùng chén khải",
       "rounds": "5–7 lần pha",
@@ -8197,7 +8197,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-qidan": {
       "name": "Kỳ Đan (Qi Dan)",
-      "oneLine": "Nham trà Vũ Di được thảo luận như một dòng đơn từ nhóm cây mẹ Đại Hồng Bào, tập trung vào sự cân bằng giữa hương hoa, vị khoáng đá và vị ngọt đậm đà.",
+      "oneLine": "Nham trà Vũ Di được thảo luận như một dòng đơn từ nhóm cây mẹ Đại Hồng Bào — tập trung vào sự cân bằng giữa hương hoa, vị khoáng đá và vị ngọt đậm đà.",
       "oxidation": "55%",
       "ratioNote": "7 g cho 110 ml, dùng chén khải",
       "rounds": "8–10 lần pha",
@@ -8213,7 +8213,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-queshe": {
       "name": "Tước Thiệt (Que She, Vũ Di)",
-      "oneLine": "Nham trà Vũ Di truyền thống từ cây danh tiếng, lá nhỏ nhọn và nảy mầm rất muộn, một loại ô long rang khác với trà xanh jakseol của Hàn Quốc.",
+      "oneLine": "Nham trà Vũ Di truyền thống từ cây danh tiếng — lá nhỏ nhọn và nảy mầm rất muộn, một loại ô long rang khác với trà xanh jakseol của Hàn Quốc.",
       "oxidation": "50%",
       "ratioNote": "7 g cho 110 ml, dùng chén khải",
       "rounds": "8–10 lần pha",
@@ -8229,7 +8229,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-ruixiang": {
       "name": "Thụy Hương (Rui Xiang)",
-      "oneLine": "Nham trà Vũ Di từ giống 305, được chọn lọc từ hậu duệ Hoàng Kim Quế, với hương hoa quả ngọt ngào trên nền vị đá dịu.",
+      "oneLine": "Nham trà Vũ Di từ giống 305, được chọn lọc từ hậu duệ Hoàng Kim Quế — với hương hoa quả ngọt ngào trên nền vị đá dịu.",
       "oxidation": "50%",
       "ratioNote": "7 g cho 110 ml, dùng chén khải",
       "rounds": "8–10 lần pha",
@@ -8245,7 +8245,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-shaxian-hongbian": {
       "name": "Trà Hồng Biên Sa Huyện (Shaxian Hongbian Cha)",
-      "oneLine": "Ô long lịch sử từ Sa Huyện, Phúc Kiến, nổi tiếng với viền lá đỏ và hương hoa, trái cây, mật ong.",
+      "oneLine": "Ô long lịch sử từ Sa Huyện, Phúc Kiến — nổi tiếng với viền lá đỏ và hương hoa, trái cây, mật ong.",
       "oxidation": "35%",
       "ratioNote": "5 g cho 110 ml, dùng chén khải",
       "rounds": "5–7 lần pha",
@@ -8261,7 +8261,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-shiru": {
       "name": "Thạch Nhũ (Shiru, ô long nham Vũ Di)",
-      "oneLine": "Thạch Nhũ, cây danh tiếng Vũ Di với kết cấu mềm mại, tròn đầy và vị ngọt hồi kéo dài trên khung rang.",
+      "oneLine": "Thạch Nhũ, cây danh tiếng Vũ Di với kết cấu mềm mại — tròn đầy và vị ngọt hồi kéo dài trên khung rang.",
       "oxidation": "55%",
       "ratioNote": "5 g cho 110 ml, dùng chén khải",
       "rounds": "6–8 lần pha",
@@ -8277,7 +8277,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-tengchong": {
       "name": "Ô long Đằng Xung (Tengchong Oolong)",
-      "oneLine": "Ô long từ cao nguyên núi lửa Đằng Xung, Vân Nam, xếp lớp hương hoa Thanh Tâm trên vị ngọt đậm đà và thể chất.",
+      "oneLine": "Ô long từ cao nguyên núi lửa Đằng Xung, Vân Nam — xếp lớp hương hoa Thanh Tâm trên vị ngọt đậm đà và thể chất.",
       "oxidation": "45%",
       "ratioNote": "5 g cho 110 ml, dùng chén khải",
       "rounds": "5–7 lần pha",
@@ -8293,7 +8293,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-xiyan": {
       "name": "Ô long Tây Nham (Xiyan Oolong)",
-      "oneLine": "Ô long địa phương từ núi Tây Nham, Phong Lang, Đại Phố, Quảng Đông, nổi bật với hương hoa-mật, vị ngọt dịu êm và hậu ngọt hồi cam.",
+      "oneLine": "Ô long địa phương từ núi Tây Nham, Phong Lang, Đại Phố — Quảng Đông, nổi bật với hương hoa-mật, vị ngọt dịu êm và hậu ngọt hồi cam.",
       "oxidation": "45%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8309,7 +8309,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-yanping-gong": {
       "name": "Ô long Diên Bình (Yanping Oolong)",
-      "oneLine": "Ô long từ Diên Bình, Nam Bình, Phúc Kiến, mang tên trà cống phẩm, với vị ngọt đậm đà và độ bền qua nhiều lần pha.",
+      "oneLine": "Ô long từ Diên Bình, Nam Bình, Phúc Kiến — mang tên trà cống phẩm, với vị ngọt đậm đà và độ bền qua nhiều lần pha.",
       "oxidation": "50%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8325,7 +8325,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-yingzhi-hongxin": {
       "name": "Ngạnh Chi Hồng Tâm (Yingzhi Hongxin)",
-      "oneLine": "Giống bản địa Đài Loan, là cây bố cho phấn của Kim Tuyên và cây mẹ cho hạt của Thúy Ngọc, nằm ở gốc rễ công tác lai tạo ô long Đài Loan.",
+      "oneLine": "Giống bản địa Đài Loan, là cây bố cho phấn của Kim Tuyên và cây mẹ cho hạt của Thúy Ngọc — nằm ở gốc rễ công tác lai tạo ô long Đài Loan.",
       "oxidation": "khoảng 25%",
       "ratioNote": "5 g cho 150 ml",
       "rounds": "5 lần pha",
@@ -8341,7 +8341,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-yongfu-gaoshan": {
       "name": "Ô long Vĩnh Phúc (Yongfu Oolong)",
-      "oneLine": "Ô long thanh sạch, thơm hoa, làm theo phong cách trà cao sơn Đài Loan tại các vườn cao ở Vĩnh Phúc, Chương Bình, Phúc Kiến.",
+      "oneLine": "Ô long thanh sạch, thơm hoa — làm theo phong cách trà cao sơn Đài Loan tại các vườn cao ở Vĩnh Phúc, Chương Bình, Phúc Kiến.",
       "oxidation": "25%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8357,7 +8357,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
       "name": "Chương Châu Lưu Hương (Zhangzhou Liuxiang)",
-      "oneLine": "Ô long Mân Nam truyền thống được hoàn thiện bằng phối trộn và tinh chế tại Nhà máy Trà Chương Châu, với hương hoa chảy dài bên dưới hương rang.",
+      "oneLine": "Ô long Mân Nam truyền thống được hoàn thiện bằng phối trộn và tinh chế tại Nhà máy Trà Chương Châu — với hương hoa chảy dài bên dưới hương rang.",
       "oxidation": "35%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8373,7 +8373,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-zhangzhou-sezhong": {
       "name": "Chương Châu Sắc Chủng (Zhangzhou Sezhong)",
-      "oneLine": "Ô long nam Phúc Kiến phối trộn từ nhiều giống để đạt cân bằng và ổn định, với hương hoa và hương rang trên nền vị ngọt tròn trịa.",
+      "oneLine": "Ô long nam Phúc Kiến phối trộn từ nhiều giống để đạt cân bằng và ổn định — với hương hoa và hương rang trên nền vị ngọt tròn trịa.",
       "oxidation": "45%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8389,7 +8389,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
       "name": "Chương Châu Nhất Chi Xuân (Zhangzhou Yizhichun)",
-      "oneLine": "Ô long Mân Nam được hoàn thiện bằng phối trộn tại Nhà máy Trà Chương Châu, nổi bật với hương hoa thanh sạch và độ tươi của trà xuân.",
+      "oneLine": "Ô long Mân Nam được hoàn thiện bằng phối trộn tại Nhà máy Trà Chương Châu — nổi bật với hương hoa thanh sạch và độ tươi của trà xuân.",
       "oxidation": "30%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8405,7 +8405,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-zhaoan-baxian": {
       "name": "Triệu An Bát Tiên (Zhao'an Baxian)",
-      "oneLine": "Ô long Mân Nam từ giống Bát Tiên lai tạo ở Triệu An, nổi bật với hương giống cao, thanh sạch và hậu ngọt hồi cam nhanh.",
+      "oneLine": "Ô long Mân Nam từ giống Bát Tiên lai tạo ở Triệu An — nổi bật với hương giống cao, thanh sạch và hậu ngọt hồi cam nhanh.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8421,7 +8421,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong-zhengzhai": {
       "name": "Trà Trịnh Trạch (Zhengzhai Tea)",
-      "oneLine": "Ô long địa phương từ Tiên Du, Phúc Kiến, lưu truyền dưới tên dòng họ Trịnh, nổi bật với nước trà trong và hương lan tỏa nhẹ nhàng.",
+      "oneLine": "Ô long địa phương từ Tiên Du, Phúc Kiến — lưu truyền dưới tên dòng họ Trịnh, nổi bật với nước trà trong và hương lan tỏa nhẹ nhàng.",
       "oxidation": "40%",
       "ratioNote": "5 g cho 110 ml trong chén khải (gaiwan)",
       "rounds": "6–8 lần pha",
@@ -8437,7 +8437,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-baijian": {
       "name": "Bạch trà Bạch Tiêm (Baijian White Tea)",
-      "oneLine": "Bạch trà từ búp đơn lớn của giống Cảnh Cốc Đại Bạch Vân Nam, nổi bật với đầu búp nhọn phủ lông trắng và vị ngọt thanh sạch.",
+      "oneLine": "Bạch trà từ búp đơn lớn của giống Cảnh Cốc Đại Bạch Vân Nam — nổi bật với đầu búp nhọn phủ lông trắng và vị ngọt thanh sạch.",
       "oxidation": "5%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8453,7 +8453,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-ceylon-silver-tips": {
       "name": "Trà trắng Ceylon Silver Tips",
-      "oneLine": "Trà trắng Sri Lanka chỉ làm từ búp, hương mật ong và hoa thanh khiết, hầu như không chát.",
+      "oneLine": "Trà trắng Sri Lanka chỉ làm từ búp — hương mật ong và hoa thanh khiết, hầu như không chát.",
       "oxidation": "5%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8469,7 +8469,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-chenpi": {
       "name": "Trà trắng trần bì (Chen Pi)",
-      "oneLine": "Hỗn hợp vỏ quýt ủ lâu năm và trà trắng, pha cùng nhau để hương vỏ tươi sáng chồng lên vị ngọt của trà trắng. Ảnh minh họa dạng bánh nén nhỏ; trà cũng được làm dạng rời không nén, nhưng ở đây cố ý dùng ảnh bánh nén.",
+      "oneLine": "Hỗn hợp vỏ quýt ủ lâu năm và trà trắng, pha cùng nhau để hương vỏ tươi sáng chồng lên vị ngọt của trà trắng. Ảnh minh họa dạng bánh nén nhỏ — trà cũng được làm dạng rời không nén, nhưng ở đây cố ý dùng ảnh bánh nén.",
       "oxidation": "10%",
       "ratioNote": "4 g cho 200 ml",
       "rounds": "3–5 lần pha",
@@ -8485,7 +8485,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-dongpian": {
       "name": "Trà trắng Đông phiến (Dong Pian)",
-      "oneLine": "Trà trắng Phúc Kiến từ lá hái mùa đông, làm héo và sấy khô, cho vị ngọt tròn, sâu từ lá thô.",
+      "oneLine": "Trà trắng Phúc Kiến từ lá hái mùa đông — làm héo và sấy khô, cho vị ngọt tròn, sâu từ lá thô.",
       "oxidation": "10%",
       "ratioNote": "4 g cho 200 ml",
       "rounds": "3–5 lần pha",
@@ -8501,7 +8501,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-malawi-antlers": {
       "name": "Trà trắng Malawi Satemwa Antlers",
-      "oneLine": "Trà trắng từ cành non và búp của Đồn điền Satemwa ở Malawi, với mật ong, vị ngọt tựa vani và hương gỗ.",
+      "oneLine": "Trà trắng từ cành non và búp của Đồn điền Satemwa ở Malawi — với mật ong, vị ngọt tựa vani và hương gỗ.",
       "oxidation": "8%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–5 lần pha",
@@ -8517,7 +8517,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-suoi-giang": {
       "name": "Trà trắng Suối Giàng Wild Silver Tips",
-      "oneLine": "Trà trắng từ búp của những cây Shan Tuyết cổ thụ trên vùng cao Suối Giàng của Việt Nam, hương hoa dại và vị ngọt dâng lên chậm rãi.",
+      "oneLine": "Trà trắng từ búp của những cây Shan Tuyết cổ thụ trên vùng cao Suối Giàng của Việt Nam — hương hoa dại và vị ngọt dâng lên chậm rãi.",
       "oxidation": "5%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–5 lần pha",
@@ -8533,7 +8533,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-yabao": {
       "name": "Trà trắng Nha bào (Ya Bao)",
-      "oneLine": "Búp ngủ đông sấy khô của cây trà Vân Nam, hương thông, nhựa cây và mật ong, rất ít chát.",
+      "oneLine": "Búp ngủ đông sấy khô của cây trà Vân Nam — hương thông, nhựa cây và mật ong, rất ít chát.",
       "oxidation": "5%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "4–6 lần pha",
@@ -8549,7 +8549,7 @@ window.TEAFaiDataVi = (function () {
   },
   "white-zijuan": {
       "name": "Trà trắng Tử quyên (Zi Juan)",
-      "oneLine": "Trà trắng từ Tử Quyên, giống trà lai tạo ở Vân Nam có búp và lá tím, hương hoa và trái cây tựa nho.",
+      "oneLine": "Trà trắng từ Tử Quyên — giống trà lai tạo ở Vân Nam có búp và lá tím, hương hoa và trái cây tựa nho.",
       "oxidation": "8%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–5 lần pha",
@@ -8565,7 +8565,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-dayeqing": {
       "name": "Trà vàng Đại diệp thanh (Dayeqing)",
-      "oneLine": "Trà vàng lá lớn Quảng Đông, được làm vàng cho nước trà vàng óng với hương ngũ cốc chín nướng và vị ngọt dịu.",
+      "oneLine": "Trà vàng lá lớn Quảng Đông — được làm vàng cho nước trà vàng óng với hương ngũ cốc chín nướng và vị ngọt dịu.",
       "oxidation": "15%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8597,7 +8597,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-hadong": {
       "name": "Trà vàng Hadong Hwangcha",
-      "oneLine": "Trà vàng oxy hóa Hàn Quốc từ Hadong dưới chân núi Jirisan, hương ngũ cốc nướng, vị ngọt tròn và ít chát.",
+      "oneLine": "Trà vàng oxy hóa Hàn Quốc từ Hadong dưới chân núi Jirisan — hương ngũ cốc nướng, vị ngọt tròn và ít chát.",
       "oxidation": "15%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8629,7 +8629,7 @@ window.TEAFaiDataVi = (function () {
   },
   "yellow-mogan-huangya": {
       "name": "Mạc Can Hoàng Nha (Mo Gan Huang Ya)",
-      "oneLine": "Trà vàng làm từ búp quanh núi Mạc Can, Chiết Giang, ủ vàng cho nước trà ánh vàng, vị ngọt như hạt dẻ và ngô cùng hương hoa lặng lẽ.",
+      "oneLine": "Trà vàng làm từ búp quanh núi Mạc Can, Chiết Giang — ủ vàng cho nước trà ánh vàng, vị ngọt như hạt dẻ và ngô cùng hương hoa lặng lẽ.",
       "oxidation": "10%",
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3–4 lần pha",
@@ -8754,7 +8754,7 @@ window.TEAFaiDataVi = (function () {
   },
   "oolong": {
     "name": "Trà ô long",
-    "oneLine": "Nghệ thuật bán oxy hóa: dừng lại đúng tại điểm bạn muốn.",
+    "oneLine": "Nghệ thuật bán oxy hóa — dừng lại đúng tại điểm bạn muốn.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g cho 110 ml trong chén khải; 5 g cho 300 ml trong tách kiểu phương Tây",
     "rounds": "7–10 lần pha",
@@ -8774,7 +8774,7 @@ window.TEAFaiDataVi = (function () {
   },
   "black": {
     "name": "Hồng trà",
-    "oneLine": "Oxy hóa hoàn toàn. Màu đỏ và độ đậm đủ sức mang theo sữa đều đến từ đây.",
+    "oneLine": "Oxy hóa hoàn toàn — Màu đỏ và độ đậm đủ sức mang theo sữa đều đến từ đây.",
     "oxidation": "80–95%",
     "ratioNote": "Cho trà sữa, dùng 5 g cho 200 ml để có tách trà đậm hơn",
     "rounds": "1–2 lần pha",
@@ -8795,7 +8795,7 @@ window.TEAFaiDataVi = (function () {
   },
   "dark": {
     "name": "Trà đen · Phổ Nhĩ",
-    "oneLine": "Ở đây thời gian không phải hạn sử dụng; nó là một nguyên liệu.",
+    "oneLine": "Ở đây thời gian không phải hạn sử dụng — nó là một nguyên liệu.",
     "oxidation": "Lên men sau",
     "ratioNote": "5 g cho 100 ml trong chén khải hoặc ấm Tử Sa; tráng một hoặc hai lần",
     "rounds": "8 lần pha trở lên",

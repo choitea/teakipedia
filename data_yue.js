@@ -5246,7 +5246,7 @@ window.TEAFaiDataYue = (function () {
  "green-tamaryokucha": {
   "t": {
    "name": "玉綠茶（嬉野）",
-   "oneLine": "佐賀嬉野嘅蒸青綠茶，茶葉唔拉直、捲成勾玉咁嘅彎，慢慢先散開，所以沖幾泡都仲有甜味。",
+   "oneLine": "佐賀嬉野嘅蒸青綠茶，茶葉唔拉直、捲成勾玉咁嘅彎——慢慢先散開，所以沖幾泡都仲有甜味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
    "rounds": "3~4泡",
@@ -5290,7 +5290,7 @@ window.TEAFaiDataYue = (function () {
  "dark-xiaofa-tuo": {
  "t": {
   "name": "銷法沱",
-  "oneLine": "為出口法國而製嘅下關普洱熟茶沱茶，以圓潤甜味同焦糖咁嘅陳香做特徵。",
+  "oneLine": "為出口法國而製嘅下關普洱熟茶沱茶——以圓潤甜味同焦糖咁嘅陳香做特徵。",
   "oxidation": "後發酵",
   "ratioNote": "150毫升配5克，洗茶一至兩次",
   "rounds": "8泡",
@@ -5310,7 +5310,7 @@ window.TEAFaiDataYue = (function () {
   "dark-menghai": {
     "t": {
       "name": "勐海",
-      "oneLine": "雲南西雙版納勐海縣嘅大葉種普洱茶，以茶氣強、回甘清楚做特徵。",
+      "oneLine": "雲南西雙版納勐海縣嘅大葉種普洱茶——以茶氣強、回甘清楚做特徵。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5~8克，洗茶一至兩次",
       "rounds": "10泡",
@@ -5352,7 +5352,7 @@ window.TEAFaiDataYue = (function () {
   "oolong-qingxin-baozhong": {
     "t": {
       "name": "青心包種茶",
-      "oneLine": "用青心烏龍品種輕氧化、條形揉捻做嘅台灣包種茶，有蘭花、梔子咁清澈嘅花香。",
+      "oneLine": "用青心烏龍品種輕氧化、條形揉捻做嘅台灣包種茶——有蘭花、梔子咁清澈嘅花香。",
       "oxidation": "8–12%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4",
@@ -5390,7 +5390,7 @@ window.TEAFaiDataYue = (function () {
  "white-shuixian-bai": {
   "t": {
    "name": "水仙白",
-   "oneLine": "用烏龍品種出名嘅大葉種水仙芽葉萎凋乾燥做嘅白茶，蘭花香清清楚楚。",
+   "oneLine": "用烏龍品種出名嘅大葉種水仙芽葉萎凋乾燥做嘅白茶——蘭花香清清楚楚。",
    "oxidation": "約5~10%",
    "ratioNote": "200毫升配4克",
    "rounds": "5~6泡",
@@ -5410,7 +5410,7 @@ window.TEAFaiDataYue = (function () {
  "white-songxi-jiulong-dabai": {
   "t": {
    "name": "松溪九龍大白",
-   "oneLine": "福建松溪縣九龍大白品種嘅白茶，以大粒飽滿芽頭、密銀毫、清花香同甜味出名。",
+   "oneLine": "福建松溪縣九龍大白品種嘅白茶——以大粒飽滿芽頭、密銀毫、清花香同甜味出名。",
    "oxidation": "約5~10%",
    "ratioNote": "150毫升配4~5克",
    "rounds": "4~6泡",
@@ -5430,7 +5430,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-dawu-huangcha": {
   "t": {
    "name": "大悟黃茶",
-   "oneLine": "湖北大悟縣新出嘅黃茶，用夏秋葉做，三次悶黃帶嚟蜜香同柔和甜味。",
+   "oneLine": "湖北大悟縣新出嘅黃茶，用夏秋葉做——三次悶黃帶嚟蜜香同柔和甜味。",
    "oxidation": "約20%",
    "ratioNote": "150毫升配3~4克",
    "rounds": "3~4泡",
@@ -5450,7 +5450,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-mingqian-huangjinya": {
   "t": {
    "name": "明前黃金芽",
-   "oneLine": "清明前摘嘅黃金芽品種金黃芽頭，甜味同鮮味清清楚楚，苦味好少。",
+   "oneLine": "清明前摘嘅黃金芽品種金黃芽頭——甜味同鮮味清清楚楚，苦味好少。",
    "oxidation": "約10%",
    "ratioNote": "150毫升配3克",
    "rounds": "3~4泡",
@@ -5470,7 +5470,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-zhaoqing": {
   "t": {
    "name": "肇慶黃茶",
-   "oneLine": "廣東肇慶溫暖潮濕山麓嘅黃茶，悶黃之後湯色金黃，甜味柔和，帶煮穀物嘅暖香。",
+   "oneLine": "廣東肇慶溫暖潮濕山麓嘅黃茶——悶黃之後湯色金黃，甜味柔和，帶煮穀物嘅暖香。",
    "oxidation": "15%",
    "ratioNote": "200毫升配3克",
    "rounds": "3~4泡",
@@ -5490,7 +5490,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-gaba": {
  "t": {
   "name": "加巴烏龍",
-  "oneLine": "用無氧處理提升加巴含量嘅台灣烏龍，以熟果咁嘅甜味同柔順口感做特點。",
+  "oneLine": "用無氧處理提升加巴含量嘅台灣烏龍——以熟果咁嘅甜味同柔順口感做特點。",
   "oxidation": "40%",
   "ratioNote": "蓋碗110毫升配5克",
   "rounds": "6~8泡",
@@ -5510,7 +5510,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-huangmeigui": {
  "t": {
   "name": "黃玫瑰",
-  "oneLine": "有玫瑰咁嘅花香嘅現代選育武夷岩茶，香氣嚟自品種、搖菁同焙火，唔係窨花。",
+  "oneLine": "有玫瑰咁嘅花香嘅現代選育武夷岩茶——香氣嚟自品種、搖菁同焙火，唔係窨花。",
   "oxidation": "50%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5530,7 +5530,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-jinmudan": {
  "t": {
   "name": "金牡丹",
-  "oneLine": "鐵觀音同黃旦雜交嘅高香品種，用武夷岩茶工藝製作，有牡丹咁嘅花香同圓潤甜味。",
+  "oneLine": "鐵觀音同黃旦雜交嘅高香品種——用武夷岩茶工藝製作，有牡丹咁嘅花香同圓潤甜味。",
   "oxidation": "50%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5550,7 +5550,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-beidou": {
  "t": {
   "name": "北斗",
-  "oneLine": "據講係大紅袍母樹系統延續品系嘅武夷岩茶，以厚湯體、深岩韻同長焙香餘韻做中心。",
+  "oneLine": "據講係大紅袍母樹系統延續品系嘅武夷岩茶——以厚湯體、深岩韻同長焙香餘韻做中心。",
   "oxidation": "55%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5570,7 +5570,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-qidan": {
  "t": {
   "name": "奇丹",
-  "oneLine": "被視為大紅袍母樹群體單品系嘅武夷岩茶，以花香、岩韻同厚甜平衡做中心。",
+  "oneLine": "被視為大紅袍母樹群體單品系嘅武夷岩茶——以花香、岩韻同厚甜平衡做中心。",
   "oxidation": "55%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5590,7 +5590,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-queshe": {
  "t": {
   "name": "雀舌（武夷岩茶）",
-  "oneLine": "細而尖嘅葉、發芽好遲嘅傳統名叢武夷岩茶，係同韓國綠茶作舌唔同嘅焙火烏龍。",
+  "oneLine": "細而尖嘅葉、發芽好遲嘅傳統名叢武夷岩茶——係同韓國綠茶作舌唔同嘅焙火烏龍。",
   "oxidation": "50%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5610,7 +5610,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-ruixiang": {
  "t": {
   "name": "瑞香",
-  "oneLine": "用黃金桂後代選育出嚟嘅305品種整嘅武夷岩茶，甜潤花果香同柔和岩韻係佢嘅特點。",
+  "oneLine": "用黃金桂後代選育出嚟嘅305品種整嘅武夷岩茶——甜潤花果香同柔和岩韻係佢嘅特點。",
   "oxidation": "50%",
   "ratioNote": "蓋碗110毫升配7克",
   "rounds": "8~10泡",
@@ -5630,7 +5630,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-dancong-jianghua": {
  "t": {
   "name": "薑花香單叢",
-  "oneLine": "鳳凰單叢香型之一，以好似薑花嘅清澈花香同淡淡辛感為特點。",
+  "oneLine": "鳳凰單叢香型之一——以好似薑花嘅清澈花香同淡淡辛感為特點。",
   "oxidation": "45%",
   "ratioNote": "蓋碗110毫升配6克",
   "rounds": "8~10泡",
@@ -5650,7 +5650,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-dancong-xuepian": {
  "t": {
   "name": "雪片單叢",
-  "oneLine": "立冬之後用冬葉整嘅鳳凰單叢嘅季節名稱，以高香同輕盈滋味為特點。",
+  "oneLine": "立冬之後用冬葉整嘅鳳凰單叢嘅季節名稱——以高香同輕盈滋味為特點。",
   "oxidation": "40%",
   "ratioNote": "蓋碗110毫升配6克",
   "rounds": "6~8泡",
@@ -5670,7 +5670,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-georgian-amber": {
  "t": {
   "name": "格魯吉亞琥珀茶",
-  "oneLine": "用格魯吉亞西部葉子整嘅現代部分氧化茶，以琥珀色湯同蜂蜜咁嘅甜味為特點。",
+  "oneLine": "用格魯吉亞西部葉子整嘅現代部分氧化茶——以琥珀色湯同蜂蜜咁嘅甜味為特點。",
   "oxidation": "55%",
   "ratioNote": "200毫升配3克",
   "rounds": "3~4泡",
@@ -5694,7 +5694,7 @@ window.TEAFaiDataYue = (function () {
   "keep": "弱點係氧氣同潮氣。應該密封放喺陰涼乾燥處，開封之後數月內飲用。",
   "keywords": "加巴綠茶 GABA 日本 厭氧 氮氣",
   "name": "加巴綠茶",
-  "oneLine": "用充氮厭氧處理提高加巴嘅綠茶，草香疊住淡淡酸感同圓潤甘甜。",
+  "oneLine": "用充氮厭氧處理提高加巴嘅綠茶——草香疊住淡淡酸感同圓潤甘甜。",
   "origin": "製法喺日本開發，台灣等地都有製作。最好同時確認原產地、品種同處理條件。",
   "oxidation": "0%",
   "pairing": "配清淡嘅年糕、堅果同溫和嘅起司都啱。圓潤嘅甜味同微酸可以收拾堅果類零食嘅油潤。重香料食物旁邊佢細膩嘅酸感會被蓋住，最好單獨飲。",
@@ -5714,7 +5714,7 @@ window.TEAFaiDataYue = (function () {
   "keep": "花香清澈，怕氧氣同潮氣。密封放喺乾燥處，開封之後最好盡快飲完。",
   "keywords": "白芽奇蘭 平和縣 福建 蘭花香 烏龍",
   "name": "白芽奇蘭",
-  "oneLine": "福建平和縣嘅品種烏龍，因為白綠色嫩芽同蘭花香得名，清澈而甜潤。",
+  "oneLine": "福建平和縣嘅品種烏龍——因為白綠色嫩芽同蘭花香得名，清澈而甜潤。",
   "origin": "福建漳州平和縣，大芹山腳下崎嶺鄉彭溪村一帶係原產地。地理標誌名稱同平和所產相聯繫。",
   "oxidation": "35%",
   "pairing": "啱配清淡水果塔、白年糕等味道乾淨嘅點心，蘭花香唔會被遮蓋，甜味貫通。重味或者辛辣食物會蓋住細膩香氣，應該避開。",
@@ -5734,7 +5734,7 @@ window.TEAFaiDataYue = (function () {
   "keep": "密封放喺乾燥處。吸潮會令烘烤香變濁，淨係剩返苦味。",
   "keywords": "港口茶 廣東 英德 烏龍 焙火 地方茶",
   "name": "港口茶",
-  "oneLine": "台灣最南端港口村嘅低海拔烏龍，以苦後回甘同烘烤香做特點。",
+  "oneLine": "台灣最南端港口村嘅低海拔烏龍——以苦後回甘同烘烤香做特點。",
   "origin": "台灣屏東縣滿州鄉港口村，生長喺面向太平洋海風同冬季落山風嘅低丘。",
   "oxidation": "50%",
   "pairing": "啱配烤年糕、堅果、清淡餃子等烘烤清淡嘅食物，焙香同烤味重疊，甜味收尾清口。重香料食物會蓋住烘烤香，應該避開。",
@@ -5754,7 +5754,7 @@ window.TEAFaiDataYue = (function () {
   "keep": "清澈花香怕氧氣同潮氣。密封放喺乾燥處，開封之後最好喺香氣變淡之前飲完。",
   "keywords": "古蘭塞 尼泊爾烏龍 伊拉姆 喜馬拉雅 花香",
   "name": "古蘭塞尼泊爾烏龍",
-  "oneLine": "尼泊爾丹庫塔古蘭塞茶園嘅部分氧化葉茶，花香、麝香葡萄咁嘅果氣同蜂蜜咁嘅甜味清澈綿長。",
+  "oneLine": "尼泊爾丹庫塔古蘭塞茶園嘅部分氧化葉茶——花香、麝香葡萄咁嘅果氣同蜂蜜咁嘅甜味清澈綿長。",
   "origin": "尼泊爾東部丹庫塔希勒嘅古蘭塞茶園，海拔約1,000至2,200公尺。同伊拉姆係唔同產區，茶園名即係指明來源。",
   "oxidation": "40%",
   "pairing": "啱配原味海綿蛋糕、清爽水果同清淡餅乾，花香唔會被遮蓋，甜味互相襯托。重香料食物會蓋住清澈香氣，應該避開。",
@@ -5774,7 +5774,7 @@ window.TEAFaiDataYue = (function () {
   "keep": "怕潮氣。密封放喺乾燥處，烘烤滋味可以久存；受潮就會產生陳味。",
   "keywords": "建甌烏龍 北苑貢茶 福建 焙火 歷史",
   "name": "建甌烏龍",
-  "oneLine": "福建北部建甌嘅地方烏龍，以烤穀物咁嘅烘烤香、花果氣息同厚實湯體做特點。",
+  "oneLine": "福建北部建甌嘅地方烏龍——以烤穀物咁嘅烘烤香、花果氣息同厚實湯體做特點。",
   "origin": "福建北部建甌一帶，即係古建州嘅閩北茶區。請同時確認矮腳烏龍、水仙、肉桂等品種標註。",
   "oxidation": "55%",
   "pairing": "啱配大醬菜餚、烤肉、黑巧克力等深沉鹹鮮嘅味道，焙香同厚實湯體唔輸濃味。酸味重嘅食物會破壞平衡，應該避開。",
@@ -5790,7 +5790,7 @@ window.TEAFaiDataYue = (function () {
  "green-bancha": {
  "t": {
   "name": "番茶",
-  "oneLine": "用遲摘嘅大葉做嘅日本日常綠茶，輕盈帶穀香，好啱佐餐。",
+  "oneLine": "用遲摘嘅大葉做嘅日本日常綠茶——輕盈帶穀香，好啱佐餐。",
   "oxidation": "0%",
   "ratioNote": "200毫升用4克",
   "rounds": "2~3泡",
@@ -5810,7 +5810,7 @@ window.TEAFaiDataYue = (function () {
  "green-kukicha": {
  "t": {
   "name": "莖茶",
-  "oneLine": "用莖唔係用葉做嘅日本綠茶，澀味弱，奶油咁嘅甘甜淡淡咁展開。",
+  "oneLine": "用莖唔係用葉做嘅日本綠茶——澀味弱，奶油咁嘅甘甜淡淡咁展開。",
   "oxidation": "0%",
   "ratioNote": "200毫升用3克",
   "rounds": "2~3泡",
@@ -5830,7 +5830,7 @@ window.TEAFaiDataYue = (function () {
  "green-dianlv": {
  "t": {
   "name": "滇綠",
-  "oneLine": "用雲南大葉種做嘅綠茶總稱，湯體厚重，草香同花香濃郁。",
+  "oneLine": "用雲南大葉種做嘅綠茶總稱——湯體厚重，草香同花香濃郁。",
   "oxidation": "0%",
   "ratioNote": "200毫升用3克",
   "rounds": "2~3泡",
@@ -5850,7 +5850,7 @@ window.TEAFaiDataYue = (function () {
  "green-zijuan-taiwan": {
  "t": {
   "name": "台灣紫娟綠茶",
-  "oneLine": "喺台灣栽培雲南育成嘅紫娟品種所做嘅綠茶，紫葉、花香同果感係佢嘅特徵。",
+  "oneLine": "喺台灣栽培雲南育成嘅紫娟品種所做嘅綠茶——紫葉、花香同果感係佢嘅特徵。",
   "oxidation": "0%",
   "ratioNote": "200毫升用3克",
   "rounds": "2~3泡",
@@ -5950,7 +5950,7 @@ window.TEAFaiDataYue = (function () {
  "green-kaga-boucha": {
   "t": {
    "name": "加賀棒茶",
-   "oneLine": "石川縣地方茶，炒嘅係茶莖而唔係葉片，以穀香同柔和甜味做特徵。",
+   "oneLine": "石川縣地方茶，炒嘅係茶莖而唔係葉片——以穀香同柔和甜味做特徵。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -5970,7 +5970,7 @@ window.TEAFaiDataYue = (function () {
  "green-jingshan": {
   "t": {
    "name": "徑山禪茶",
-   "oneLine": "承載住杭州徑山寺禪茶傳統嘅綠茶，以清澈青草香同柔和甜味做特徵。",
+   "oneLine": "承載住杭州徑山寺禪茶傳統嘅綠茶——以清澈青草香同柔和甜味做特徵。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -5990,7 +5990,7 @@ window.TEAFaiDataYue = (function () {
  "green-tianzun-gongya": {
   "t": {
    "name": "天尊貢芽",
-   "oneLine": "浙江桐廬天尊岩嘅嫩芽綠茶，以清高香氣同柔和甜味做特徵。",
+   "oneLine": "浙江桐廬天尊岩嘅嫩芽綠茶——以清高香氣同柔和甜味做特徵。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -6010,7 +6010,7 @@ window.TEAFaiDataYue = (function () {
  "green-kolkhida": {
   "t": {
    "name": "科爾基斯綠茶",
-   "oneLine": "黑海沿岸科爾基斯平原嘅格魯吉亞綠茶，以柔和草香同柑橘咁嘅明亮做特徵。",
+   "oneLine": "黑海沿岸科爾基斯平原嘅格魯吉亞綠茶——以柔和草香同柑橘咁嘅明亮做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6030,7 +6030,7 @@ window.TEAFaiDataYue = (function () {
  "green-trasen": {
   "t": {
    "name": "西湖蓮花茶",
-   "oneLine": "用河內西湖百葉蓮花蕊幫綠茶窨香嘅越南花茶，蓮香幽幽。",
+   "oneLine": "用河內西湖百葉蓮花蕊幫綠茶窨香嘅越南花茶——蓮香幽幽。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6050,7 +6050,7 @@ window.TEAFaiDataYue = (function () {
  "green-ankang": {
   "t": {
    "name": "安康富硒茶",
-   "oneLine": "產於陝西安康富硒土壤嘅綠茶，以香氣清新、滋味甘醇做特徵。",
+   "oneLine": "產於陝西安康富硒土壤嘅綠茶——以香氣清新、滋味甘醇做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6070,7 +6070,7 @@ window.TEAFaiDataYue = (function () {
  "green-baojing-huangjin": {
   "t": {
    "name": "保靖黃金茶",
-   "oneLine": "以湖南保靖黃金茶品種整成嘅綠茶，早春嫩芽嘅鮮味同甜味突出。",
+   "oneLine": "以湖南保靖黃金茶品種整成嘅綠茶——早春嫩芽嘅鮮味同甜味突出。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6090,7 +6090,7 @@ window.TEAFaiDataYue = (function () {
  "green-fenggang": {
   "t": {
    "name": "鳳岡鋅硒茶",
-   "oneLine": "係以貴州鳳岡鋅硒土壤出名嘅綠茶，清爽柔和嘅高原葉滋味係佢嘅特徵。",
+   "oneLine": "係以貴州鳳岡鋅硒土壤出名嘅綠茶——清爽柔和嘅高原葉滋味係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6107,7 +6107,7 @@ window.TEAFaiDataYue = (function () {
  "green-guzhang-maojian": {
   "t": {
    "name": "古丈毛尖",
-   "oneLine": "湖南古丈武陵山區嘅毛尖綠茶，帶毫嫩芽嘅清香同鮮味係佢嘅特徵。",
+   "oneLine": "湖南古丈武陵山區嘅毛尖綠茶——帶毫嫩芽嘅清香同鮮味係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6127,7 +6127,7 @@ window.TEAFaiDataYue = (function () {
  "green-guiding-yunwu": {
   "t": {
    "name": "貴定雲霧茶",
-   "oneLine": "貴州貴定雲霧山嘅綠茶，有貢茶記錄嘅產地，清香同柔和甜味係佢嘅特徵。",
+   "oneLine": "貴州貴定雲霧山嘅綠茶——有貢茶記錄嘅產地，清香同柔和甜味係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6147,7 +6147,7 @@ window.TEAFaiDataYue = (function () {
  "green-hainan": {
   "t": {
    "name": "海南綠茶",
-   "oneLine": "熱帶島嶼海南五指山一帶嘅綠茶，大葉種濃郁草香同明快滋味係佢嘅特徵。",
+   "oneLine": "熱帶島嶼海南五指山一帶嘅綠茶——大葉種濃郁草香同明快滋味係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataYue = (function () {
  "green-mengding-shihua": {
   "t": {
    "name": "蒙頂石花",
-   "oneLine": "四川蒙頂山嘅扁形芽茶，白毫隱隱約約，清香柔甜。",
+   "oneLine": "四川蒙頂山嘅扁形芽茶——白毫隱隱約約，清香柔甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6187,7 +6187,7 @@ window.TEAFaiDataYue = (function () {
  "green-songluo": {
   "t": {
    "name": "松蘿茶",
-   "oneLine": "安徽休寧松蘿山嘅炒菁綠茶，捲曲葉形，炒香濃味。",
+   "oneLine": "安徽休寧松蘿山嘅炒菁綠茶——捲曲葉形，炒香濃味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6207,7 +6207,7 @@ window.TEAFaiDataYue = (function () {
  "white-yabao": {
   "t": {
    "name": "芽苞",
-   "oneLine": "雲南茶樹冬天休眠芽苞乾燥而成，有松木、樹脂同蜂蜜香，澀感好弱。",
+   "oneLine": "雲南茶樹冬天休眠芽苞乾燥而成——有松木、樹脂同蜂蜜香，澀感好弱。",
    "oxidation": "5%",
    "ratioNote": "200毫升配3公克",
    "rounds": "4~6泡",
@@ -6227,7 +6227,7 @@ window.TEAFaiDataYue = (function () {
  "white-zijuan": {
   "t": {
    "name": "紫娟白茶",
-   "oneLine": "用芽葉呈紫色嘅雲南育成品種紫娟做成嘅白茶，有花香同葡萄咁嘅果香。",
+   "oneLine": "用芽葉呈紫色嘅雲南育成品種紫娟做成嘅白茶——有花香同葡萄咁嘅果香。",
    "oxidation": "8%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~5泡",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataYue = (function () {
  "white-ceylon-silver-tips": {
   "t": {
    "name": "錫蘭銀尖",
-   "oneLine": "斯里蘭卡只用芽頭乾燥嘅白茶，蜂蜜同花香清澈，差唔多冇澀感。",
+   "oneLine": "斯里蘭卡只用芽頭乾燥嘅白茶——蜂蜜同花香清澈，差唔多冇澀感。",
    "oxidation": "5%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -6267,7 +6267,7 @@ window.TEAFaiDataYue = (function () {
  "white-malawi-antlers": {
   "t": {
    "name": "馬拉威鹿角白茶",
-   "oneLine": "用馬拉維薩泰姆瓦茶園嘅嫩莖同芽做成嘅白茶，有蜂蜜、香草咁嘅甜味同木質香。",
+   "oneLine": "用馬拉維薩泰姆瓦茶園嘅嫩莖同芽做成嘅白茶——有蜂蜜、香草咁嘅甜味同木質香。",
    "oxidation": "8%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~5泡",
@@ -6287,7 +6287,7 @@ window.TEAFaiDataYue = (function () {
  "white-suoi-giang": {
   "t": {
    "name": "綏江野生銀尖白茶",
-   "oneLine": "用越南綏江高山老雪茶樹嘅芽做成嘅白茶，有野花香，甜味會慢慢湧出嚟。",
+   "oneLine": "用越南綏江高山老雪茶樹嘅芽做成嘅白茶——有野花香，甜味會慢慢湧出嚟。",
    "oxidation": "5%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~5泡",
@@ -6307,7 +6307,7 @@ window.TEAFaiDataYue = (function () {
  "white-chenpi": {
   "t": {
    "name": "陳皮白茶",
-   "oneLine": "陳化橘皮同白茶一齊泡嘅拼配茶，柑皮清新嘅香同白茶嘅甜疊埋一齊。相入面係小緊壓餅茶嘅樣；都可以唔緊壓做成散茶，呢度特登揀咗緊壓嘅相。",
+   "oneLine": "陳化橘皮同白茶一齊泡嘅拼配茶，柑皮清新嘅香同白茶嘅甜疊埋一齊。相入面係小緊壓餅茶嘅樣——都可以唔緊壓做成散茶，呢度特登揀咗緊壓嘅相。",
    "oxidation": "10%",
    "ratioNote": "200毫升配4公克",
    "rounds": "3~5泡",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataYue = (function () {
  "white-dongpian": {
   "t": {
    "name": "冬片",
-   "oneLine": "用冬季採摘嘅福建白茶葉萎凋乾燥而成，粗葉帶嚟圓潤深甜。",
+   "oneLine": "用冬季採摘嘅福建白茶葉萎凋乾燥而成——粗葉帶嚟圓潤深甜。",
    "oxidation": "10%",
    "ratioNote": "200毫升配4公克",
    "rounds": "3~5泡",
@@ -6347,7 +6347,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-hadong": {
   "t": {
    "name": "河東黃茶",
-   "oneLine": "智異山腳河東氧化製成嘅韓國黃茶，特點係炒穀香、圓潤甜味同少澀。",
+   "oneLine": "智異山腳河東氧化製成嘅韓國黃茶——特點係炒穀香、圓潤甜味同少澀。",
    "oxidation": "15%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -6367,7 +6367,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-mogan-huangya": {
   "t": {
    "name": "莫干黃芽",
-   "oneLine": "浙江莫干山一帶芽葉經悶黃嘅黃茶，湯黃，帶栗子玉米咁嘅甜香同淡淡花香。",
+   "oneLine": "浙江莫干山一帶芽葉經悶黃嘅黃茶——湯黃，帶栗子玉米咁嘅甜香同淡淡花香。",
    "oxidation": "10%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -6387,7 +6387,7 @@ window.TEAFaiDataYue = (function () {
  "black-zijuan": {
   "t": {
    "name": "紫娟紅茶",
-   "oneLine": "用雲南紫娟品種紫葉做嘅紅茶，葡萄皮同花香交織，帶輕微果酸嘅甜潤。",
+   "oneLine": "用雲南紫娟品種紫葉做嘅紅茶——葡萄皮同花香交織，帶輕微果酸嘅甜潤。",
    "oxidation": "90%",
    "ratioNote": "100毫升配5公克",
    "rounds": "5~7泡",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataYue = (function () {
  "black-tongmu-yecha": {
   "t": {
    "name": "桐木野茶",
-   "oneLine": "用武夷山桐木關野茶芽做嘅紅茶，唔熏煙，留住花香、蜂蜜同桂圓咁嘅甜。",
+   "oneLine": "用武夷山桐木關野茶芽做嘅紅茶——唔熏煙，留住花香、蜂蜜同桂圓咁嘅甜。",
    "oxidation": "95%",
    "ratioNote": "100毫升配5公克",
    "rounds": "5~7泡",
@@ -6427,7 +6427,7 @@ window.TEAFaiDataYue = (function () {
  "black-shaihong": {
   "t": {
    "name": "曬紅",
-   "oneLine": "雲南大葉種紅茶用日曬代替高溫烘乾，蜂蜜同乾果香柔和，存放入面有變化嘅餘地。",
+   "oneLine": "雲南大葉種紅茶用日曬代替高溫烘乾——蜂蜜同乾果香柔和，存放入面有變化嘅餘地。",
    "oxidation": "90%",
    "ratioNote": "100毫升配5公克",
    "rounds": "6~8泡",
@@ -6447,7 +6447,7 @@ window.TEAFaiDataYue = (function () {
  "black-shan-state": {
   "t": {
    "name": "撣邦古樹紅茶",
-   "oneLine": "緬甸撣邦古茶樹葉氧化嘅紅茶，有麥芽、乾無花果同蜂蜜甜，湯體厚實。",
+   "oneLine": "緬甸撣邦古茶樹葉氧化嘅紅茶——有麥芽、乾無花果同蜂蜜甜，湯體厚實。",
    "oxidation": "100%",
    "ratioNote": "100毫升配5公克",
    "rounds": "5~7泡",
@@ -6467,7 +6467,7 @@ window.TEAFaiDataYue = (function () {
  "black-wakocha": {
   "t": {
    "name": "和紅茶",
-   "oneLine": "日本國產紅茶和紅茶入面嘅紅富貴品種，有蜂蜜、花香同核果香，甜味柔和。",
+   "oneLine": "日本國產紅茶和紅茶入面嘅紅富貴品種——有蜂蜜、花香同核果香，甜味柔和。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataYue = (function () {
  "black-huhong": {
   "t": {
    "name": "湖紅工夫",
-   "oneLine": "湖南工夫紅茶，麥芽同焦糖香，味道明快有力，尾段會回甜。",
+   "oneLine": "湖南工夫紅茶，麥芽同焦糖香——味道明快有力，尾段會回甜。",
    "oxidation": "100%",
    "ratioNote": "100毫升配5公克",
    "rounds": "5~7泡",
@@ -6507,7 +6507,7 @@ window.TEAFaiDataYue = (function () {
  "black-shaanxi": {
   "t": {
    "name": "陝西紅茶",
-   "oneLine": "陝西南部秦嶺山區嘅紅茶，有栗子同蜂蜜咁嘅甜，仲有淡淡花香，係柔和嘅北方山地紅茶。",
+   "oneLine": "陝西南部秦嶺山區嘅紅茶，有栗子同蜂蜜咁嘅甜——仲有淡淡花香，係柔和嘅北方山地紅茶。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -6527,7 +6527,7 @@ window.TEAFaiDataYue = (function () {
  "black-yihong": {
   "t": {
    "name": "宜紅工夫",
-   "oneLine": "湖北宜昌、恩施嘅工夫紅茶，有蜜香同蘭花香，茶湯紅艷透亮，澀感溫和。",
+   "oneLine": "湖北宜昌、恩施嘅工夫紅茶——有蜜香同蘭花香，茶湯紅艷透亮，澀感溫和。",
    "oxidation": "100%",
    "ratioNote": "100毫升配5公克",
    "rounds": "5~7泡",
@@ -6547,7 +6547,7 @@ window.TEAFaiDataYue = (function () {
  "dark-ancha": {
   "t": {
    "name": "安茶",
-   "oneLine": "祁門蘆溪一帶嘅黑茶，喺襯箬葉嘅竹籃入面陳化，帶檳榔咁嘅香氣同柔和甜味。",
+   "oneLine": "祁門蘆溪一帶嘅黑茶——喺襯箬葉嘅竹籃入面陳化，帶檳榔咁嘅香氣同柔和甜味。",
    "oxidation": "後發酵",
    "ratioNote": "150毫升配5公克",
    "rounds": "6泡以上",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataYue = (function () {
  "dark-goishicha": {
   "t": {
    "name": "碁石茶",
-   "oneLine": "高知縣大豐嘅後發酵茶，經黴菌同乳酸發酵，酸味柔和。",
+   "oneLine": "高知縣大豐嘅後發酵茶——經黴菌同乳酸發酵，酸味柔和。",
    "oxidation": "後發酵",
    "ratioNote": "300毫升配5公克",
    "rounds": "2~3泡",
@@ -6587,7 +6587,7 @@ window.TEAFaiDataYue = (function () {
  "dark-huangpian": {
   "t": {
    "name": "黃片",
-   "oneLine": "普洱茶分揀出嚟大而成熟嘅葉片，苦味低，甜味同湯身都飽滿。",
+   "oneLine": "普洱茶分揀出嚟大而成熟嘅葉片——苦味低，甜味同湯身都飽滿。",
    "oxidation": "後發酵 · 生茶",
    "ratioNote": "100毫升配7公克，洗茶1次",
    "rounds": "8~10泡",
@@ -6607,7 +6607,7 @@ window.TEAFaiDataYue = (function () {
  "dark-laochatou": {
   "t": {
    "name": "老茶頭",
-   "oneLine": "熟普渥堆入面自然結成嘅團塊，化開得慢，甜味濃又持久。",
+   "oneLine": "熟普渥堆入面自然結成嘅團塊——化開得慢，甜味濃又持久。",
    "oxidation": "後發酵 · 熟茶",
    "ratioNote": "100毫升配7公克，洗茶1次",
    "rounds": "8~10泡",
@@ -6627,7 +6627,7 @@ window.TEAFaiDataYue = (function () {
  "dark-liuan": {
   "t": {
    "name": "六安黑茶",
-   "oneLine": "安徽黑茶，裝入竹籃陳化，味道沉穩柔和，買嗰陣要核對名稱同實際產地。",
+   "oneLine": "安徽黑茶，裝入竹籃陳化——味道沉穩柔和，買嗰陣要核對名稱同實際產地。",
    "oxidation": "後發酵",
    "ratioNote": "150毫升配5公克",
    "rounds": "6泡以上",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataYue = (function () {
  "dark-nuomixiang": {
   "t": {
    "name": "糯米香普洱",
-   "oneLine": "加入咗糯米香葉香氣嘅雲南熟普，糯米飯咁嘅香同熟茶柔和嘅甜疊埋一齊。",
+   "oneLine": "加入咗糯米香葉香氣嘅雲南熟普——糯米飯咁嘅香同熟茶柔和嘅甜疊埋一齊。",
    "oxidation": "後發酵 · 熟茶",
    "ratioNote": "100毫升配7公克，洗茶1次",
    "rounds": "6~8泡",
@@ -6667,7 +6667,7 @@ window.TEAFaiDataYue = (function () {
  "dark-xiaoqinggan": {
   "t": {
    "name": "小青柑",
-   "oneLine": "將雲南熟普填入新會小青柑乾燥而成嘅茶，青柑皮清新嘅香同熟茶嘅甜疊埋一齊。",
+   "oneLine": "將雲南熟普填入新會小青柑乾燥而成嘅茶——青柑皮清新嘅香同熟茶嘅甜疊埋一齊。",
    "oxidation": "後發酵 · 熟茶",
    "ratioNote": "200毫升配1個（約7公克），洗茶1次",
    "rounds": "6~8泡",
@@ -6687,7 +6687,7 @@ window.TEAFaiDataYue = (function () {
  "dark-deang-suancha": {
   "t": {
    "name": "德昂酸茶",
-   "oneLine": "雲南德昂族嘅乳酸發酵茶，裝入竹筒埋入土入面發酵，既可以沖嚟飲，又可以當菜食。",
+   "oneLine": "雲南德昂族嘅乳酸發酵茶——裝入竹筒埋入土入面發酵，既可以沖嚟飲，又可以當菜食。",
    "oxidation": "後發酵",
    "ratioNote": "300毫升配5公克",
    "rounds": "2~3泡",
@@ -6707,7 +6707,7 @@ window.TEAFaiDataYue = (function () {
  "dark-heizhuan": {
   "t": {
    "name": "黑磚茶",
-   "oneLine": "湖南安化黑茶壓成嘅磚形茶，松煙香、棗子咁嘅甜味同厚重湯體係佢嘅特點。",
+   "oneLine": "湖南安化黑茶壓成嘅磚形茶——松煙香、棗子咁嘅甜味同厚重湯體係佢嘅特點。",
    "oxidation": "後發酵",
    "ratioNote": "150毫升配5公克",
    "rounds": "6泡或以上",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataYue = (function () {
  "dark-qujiang-baopian": {
   "t": {
    "name": "渠江薄片",
-   "oneLine": "湖南渠江一帶嘅薄片形黑茶，唐、五代記載入面已經有佢個名，松煙香清淡，甜味柔和。",
+   "oneLine": "湖南渠江一帶嘅薄片形黑茶——唐、五代記載入面已經有佢個名，松煙香清淡，甜味柔和。",
    "oxidation": "後發酵",
    "ratioNote": "150毫升配5公克",
    "rounds": "6泡或以上",
@@ -6747,7 +6747,7 @@ window.TEAFaiDataYue = (function () {
  "herb-buckwheat": {
   "t": {
    "name": "苦蕎茶",
-   "oneLine": "烘焙蕎麥種子沖泡嘅代用茶，特徵係香醇穀物香，同淡淡苦味之後嘅甜味。",
+   "oneLine": "烘焙蕎麥種子沖泡嘅代用茶——特徵係香醇穀物香，同淡淡苦味之後嘅甜味。",
    "oxidation": "唔發酵 · 無咖啡因",
    "ratioNote": "300毫升配5公克",
    "rounds": "3~4泡",
@@ -6767,7 +6767,7 @@ window.TEAFaiDataYue = (function () {
  "herb-laoyingcha": {
   "t": {
    "name": "老鷹茶",
-   "oneLine": "樟科木薑子屬葉製作嘅西南代用茶，特徵係清涼香氣同長甜味。",
+   "oneLine": "樟科木薑子屬葉製作嘅西南代用茶——特徵係清涼香氣同長甜味。",
    "oxidation": "唔發酵 · 無咖啡因",
    "ratioNote": "300毫升配3公克",
    "rounds": "3~4泡",
@@ -6787,7 +6787,7 @@ window.TEAFaiDataYue = (function () {
  "green-baimaohou": {
   "t": {
    "name": "白毛猴",
-   "oneLine": "白茶之鄉政和製嘅綠茶，捲曲葉披住白毫，形狀令人印象深刻。",
+   "oneLine": "白茶之鄉政和製嘅綠茶——捲曲葉披住白毫，形狀令人印象深刻。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataYue = (function () {
  "green-baisha": {
   "t": {
    "name": "白沙綠茶",
-   "oneLine": "熱帶海南陽光下生長嘅綠茶，滋味濃厚，回甘分明。",
+   "oneLine": "熱帶海南陽光下生長嘅綠茶——滋味濃厚，回甘分明。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6827,7 +6827,7 @@ window.TEAFaiDataYue = (function () {
  "green-bashan-queshe": {
   "t": {
    "name": "巴山雀舌",
-   "oneLine": "用形似雀舌嘅細而扁嫩芽製成嘅四川名茶。",
+   "oneLine": "四川名茶——用形似雀舌嘅細而扁嫩芽製成。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6847,7 +6847,7 @@ window.TEAFaiDataYue = (function () {
  "green-banan-yinzhen": {
   "t": {
    "name": "巴南銀針",
-   "oneLine": "用帶銀色白毫嘅針形芽葉製成嘅重慶巴南綠茶。",
+   "oneLine": "重慶巴南綠茶——用帶銀色白毫嘅針形芽葉製成。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6867,7 +6867,7 @@ window.TEAFaiDataYue = (function () {
  "green-baohong": {
   "t": {
    "name": "寶洪茶",
-   "oneLine": "雲南宜良寶洪山嘅中小葉種綠茶，有明清貢茶嘅記錄。",
+   "oneLine": "雲南宜良寶洪山嘅中小葉種綠茶——有明清貢茶嘅記錄。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataYue = (function () {
  "green-changshan-yinhao": {
   "t": {
    "name": "常山銀毫",
-   "oneLine": "浙江常山嘅綠茶，銀色白毫好明顯，味道清新。",
+   "oneLine": "浙江常山嘅綠茶——銀色白毫好明顯，味道清新。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6907,7 +6907,7 @@ window.TEAFaiDataYue = (function () {
  "green-cangshan-xuelv": {
   "t": {
    "name": "蒼山雪綠",
-   "oneLine": "大理蒼山山麓嘅大葉種烘菁綠茶，白毫好似雪咁，香氣馥郁。",
+   "oneLine": "大理蒼山山麓嘅大葉種烘菁綠茶——白毫好似雪咁，香氣馥郁。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6927,7 +6927,7 @@ window.TEAFaiDataYue = (function () {
  "green-caihua-maojian": {
   "t": {
    "name": "採花毛尖",
-   "oneLine": "湖北五峰採花嘅毛尖型綠茶，香氣清澈，回甘綿長。",
+   "oneLine": "湖北五峰採花嘅毛尖型綠茶——香氣清澈，回甘綿長。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6947,7 +6947,7 @@ window.TEAFaiDataYue = (function () {
  "green-duobei": {
   "t": {
    "name": "朵貝茶",
-   "oneLine": "貴州高原綠茶，青草香濃，澀感清晰，跟住有回甘。",
+   "oneLine": "貴州高原綠茶，青草香濃——澀感清晰，跟住有回甘。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6967,7 +6967,7 @@ window.TEAFaiDataYue = (function () {
  "green-dali-gantong": {
   "t": {
    "name": "大理感通茶",
-   "oneLine": "雲南大理感通寺一帶嘅綠茶，花香同回甘悠長。",
+   "oneLine": "雲南大理感通寺一帶嘅綠茶——花香同回甘悠長。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -6987,7 +6987,7 @@ window.TEAFaiDataYue = (function () {
  "green-dingjun-mingmei": {
   "t": {
    "name": "定軍茗眉",
-   "oneLine": "陝西漢中綠茶，葉形彎曲好似眉咁，栗香係特徵。",
+   "oneLine": "陝西漢中綠茶——葉形彎曲好似眉咁，栗香係特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7007,7 +7007,7 @@ window.TEAFaiDataYue = (function () {
  "green-dinggudafang": {
   "t": {
    "name": "頂谷大方",
-   "oneLine": "安徽大方茶一系嘅最高等級，壓扁炒製嘅綠茶。",
+   "oneLine": "安徽大方茶一系嘅最高等級——壓扁炒製嘅綠茶。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7027,7 +7027,7 @@ window.TEAFaiDataYue = (function () {
  "green-fulaiqing": {
   "t": {
    "name": "浮來青",
-   "oneLine": "北方山東綠茶，厚葉、熟香同耐泡係特徵。",
+   "oneLine": "北方山東綠茶——厚葉、熟香同耐泡係特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataYue = (function () {
  "green-fuyao-xianzhi": {
   "t": {
    "name": "浮瑤仙芝",
-   "oneLine": "江西浮梁瑤里山區嘅綠茶，清澈花香、柔和甜味同乾淨收尾係佢嘅特徵。",
+   "oneLine": "江西浮梁瑤里山區嘅綠茶——清澈花香、柔和甜味同乾淨收尾係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7067,7 +7067,7 @@ window.TEAFaiDataYue = (function () {
  "green-guiding-xueya": {
   "t": {
    "name": "貴定雪芽",
-   "oneLine": "貴州貴定雲霧山多毫嫩芽製成嘅綠茶，清甜同順滑口感係佢嘅特徵。",
+   "oneLine": "貴州貴定雲霧山多毫嫩芽製成嘅綠茶——清甜同順滑口感係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7087,7 +7087,7 @@ window.TEAFaiDataYue = (function () {
  "green-gaoqiao-yinfeng": {
   "t": {
    "name": "高橋銀峰",
-   "oneLine": "湖南高橋嘅綠茶，銀毫豎起嘅針形芽梢、清高香氣同柔和甜味，係佢嘅特徵。",
+   "oneLine": "湖南高橋嘅綠茶——銀毫豎起嘅針形芽梢、清高香氣同柔和甜味，係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7107,7 +7107,7 @@ window.TEAFaiDataYue = (function () {
  "green-gelao-yucui": {
   "t": {
    "name": "仡佬玉翠",
-   "oneLine": "貴州道真仡佬族山區嘅扁形綠茶，玉色葉、山野草香同柔和甜味，係佢嘅特徵。",
+   "oneLine": "貴州道真仡佬族山區嘅扁形綠茶——玉色葉、山野草香同柔和甜味，係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataYue = (function () {
  "green-guzhu-zisun": {
   "t": {
    "name": "顧渚紫筍",
-   "oneLine": "浙江長興顧渚山嘅綠茶，帶紫色嫩芽、好似蘭花咁清香，甜味餘韻又長，呢啲就係佢嘅特徵。",
+   "oneLine": "浙江長興顧渚山嘅綠茶，帶紫色嫩芽、好似蘭花咁清香——甜味餘韻又長，呢啲就係佢嘅特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7147,7 +7147,7 @@ window.TEAFaiDataYue = (function () {
  "green-hongan-laojunmei": {
   "t": {
    "name": "紅安老君眉",
-   "oneLine": "湖北紅安大別山麓嘅綠茶，條索細直好似針咁，清香清純，甜味醇厚。",
+   "oneLine": "湖北紅安大別山麓嘅綠茶——條索細直好似針咁，清香清純，甜味醇厚。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7167,7 +7167,7 @@ window.TEAFaiDataYue = (function () {
  "green-huanggangshan-yulv": {
   "t": {
    "name": "黃崗山玉綠",
-   "oneLine": "江西黃崗山麓嘅高山綠茶，湯色好似玉咁，清香持久。",
+   "oneLine": "江西黃崗山麓嘅高山綠茶——湯色好似玉咁，清香持久。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7187,7 +7187,7 @@ window.TEAFaiDataYue = (function () {
  "green-jiangshan-lvmudan": {
   "t": {
    "name": "江山綠牡丹",
-   "oneLine": "浙江江山仙霞嶺嘅綠茶，芽葉喺水入面好似牡丹咁舒展，香氣清純。",
+   "oneLine": "浙江江山仙霞嶺嘅綠茶——芽葉喺水入面好似牡丹咁舒展，香氣清純。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -7207,7 +7207,7 @@ window.TEAFaiDataYue = (function () {
  "green-jietan-green": {
   "t": {
    "name": "碣灘綠茶",
-   "oneLine": "湖南沅陵碣灘山嘅歷史名茶，栗香明顯，回甘悠長。",
+   "oneLine": "湖南沅陵碣灘山嘅歷史名茶——栗香明顯，回甘悠長。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -7227,7 +7227,7 @@ window.TEAFaiDataYue = (function () {
  "green-jingting-lvxue": {
   "t": {
    "name": "敬亭綠雪",
-   "oneLine": "安徽宣城敬亭山嘅烘青綠茶，披毫芽葉喺杯入面好似雪咁飄浮，所以有呢個名。",
+   "oneLine": "安徽宣城敬亭山嘅烘青綠茶——披毫芽葉喺杯入面好似雪咁飄浮，所以有呢個名。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7247,7 +7247,7 @@ window.TEAFaiDataYue = (function () {
  "green-jiuhua-focha": {
   "t": {
    "name": "九華佛茶",
-   "oneLine": "安徽九華山嘅綠茶，分扁直型同條型，花香、清香或者栗香同清甜滋味，係佢嘅特點。",
+   "oneLine": "安徽九華山嘅綠茶，分扁直型同條型——花香、清香或者栗香同清甜滋味，係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7267,7 +7267,7 @@ window.TEAFaiDataYue = (function () {
  "green-jiukeng": {
   "t": {
    "name": "鳩坑茶",
-   "oneLine": "浙江淳安鳩坑嘅歷史名茶，清香整齊，甜味柔和，而且係鳩坑種嘅故鄉。",
+   "oneLine": "浙江淳安鳩坑嘅歷史名茶——清香整齊，甜味柔和，而且係鳩坑種嘅故鄉。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataYue = (function () {
  "green-jingan-baicha": {
   "t": {
    "name": "靖安白茶",
-   "oneLine": "江西靖安嘅白葉綠茶，個名叫白茶，但做法係綠茶，春天啲葉發白嘅白化現象就係佢嘅特點。",
+   "oneLine": "江西靖安嘅白葉綠茶，個名叫白茶——但做法係綠茶，春天啲葉發白嘅白化現象就係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7307,7 +7307,7 @@ window.TEAFaiDataYue = (function () {
  "green-jingxian-lanxiang": {
   "t": {
    "name": "涇縣蘭香茶",
-   "oneLine": "安徽涇縣嘅綠茶，繡剪形外形同茶葉本身嘅蘭花香就係佢個名嘅由來。",
+   "oneLine": "安徽涇縣嘅綠茶——繡剪形外形同茶葉本身嘅蘭花香就係佢個名嘅由來。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7327,7 +7327,7 @@ window.TEAFaiDataYue = (function () {
  "green-jinshan-cuiya": {
   "t": {
    "name": "金山翠芽",
-   "oneLine": "江蘇鎮江喺二十世紀八十年代創制嘅扁形綠茶，扁平挺直嘅芽葉同清高香氣係佢嘅特點。",
+   "oneLine": "江蘇鎮江喺二十世紀八十年代創制嘅扁形綠茶——扁平挺直嘅芽葉同清高香氣係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7347,7 +7347,7 @@ window.TEAFaiDataYue = (function () {
  "green-jintan-queshe": {
   "t": {
    "name": "金壇雀舌",
-   "oneLine": "江蘇金壇嘅扁形炒青綠茶，細而扁嘅芽葉帶嚟清香同柔和嘅甘甜。",
+   "oneLine": "江蘇金壇嘅扁形炒青綠茶——細而扁嘅芽葉帶嚟清香同柔和嘅甘甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataYue = (function () {
  "green-jinggang-cuilv": {
   "t": {
    "name": "井岡翠綠",
-   "oneLine": "江西井岡山嘅炒青綠茶，條索彎曲如鉤、白毫顯露，清香同甘醇滋味係佢嘅特點。",
+   "oneLine": "江西井岡山嘅炒青綠茶——條索彎曲如鉤、白毫顯露，清香同甘醇滋味係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7387,7 +7387,7 @@ window.TEAFaiDataYue = (function () {
  "green-kaihua-longding": {
   "t": {
    "name": "開化龍頂",
-   "oneLine": "浙江開化嘅針形綠茶，芽頭挺直、三綠色澤同清高花香係佢嘅特點。",
+   "oneLine": "浙江開化嘅針形綠茶——芽頭挺直、三綠色澤同清高花香係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7407,7 +7407,7 @@ window.TEAFaiDataYue = (function () {
  "green-kanghe": {
   "t": {
    "name": "康禾茶",
-   "oneLine": "廣東河源康禾嘅綠茶，清香疊炒香，清醇滋味同回甘係佢嘅特點。",
+   "oneLine": "廣東河源康禾嘅綠茶，清香疊炒香——清醇滋味同回甘係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -7427,7 +7427,7 @@ window.TEAFaiDataYue = (function () {
  "green-lanxi-maofeng": {
   "t": {
    "name": "蘭溪毛峰",
-   "oneLine": "浙江蘭溪嘅毛峰型綠茶，蘭花形、甜蘭香同甘鮮味係佢嘅特點。",
+   "oneLine": "浙江蘭溪嘅毛峰型綠茶——蘭花形、甜蘭香同甘鮮味係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataYue = (function () {
  "green-leishan-yinqiu": {
   "t": {
    "name": "雷山銀球茶",
-   "oneLine": "貴州雷山嘅球形綠茶，覆毫茶球緩緩舒展，清香同回甘延續。",
+   "oneLine": "貴州雷山嘅球形綠茶——覆毫茶球緩緩舒展，清香同回甘延續。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~4泡",
@@ -7467,7 +7467,7 @@ window.TEAFaiDataYue = (function () {
  "green-liping-queshe": {
   "t": {
    "name": "黎平雀舌",
-   "oneLine": "貴州黎平單芽壓扁製成嘅扁形綠茶，清香清爽，帶淡淡花香同輕盈甘甜。",
+   "oneLine": "貴州黎平單芽壓扁製成嘅扁形綠茶——清香清爽，帶淡淡花香同輕盈甘甜。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7487,7 +7487,7 @@ window.TEAFaiDataYue = (function () {
  "green-lvyangchun": {
   "t": {
    "name": "綠楊春",
-   "oneLine": "係江蘇揚州儀征嘅春綠茶，細細哋又微微彎嘅新柳形芽葉，帶嚟清香、栗香同醇和甘甜。",
+   "oneLine": "係江蘇揚州儀征嘅春綠茶——細細哋又微微彎嘅新柳形芽葉，帶嚟清香、栗香同醇和甘甜。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7507,7 +7507,7 @@ window.TEAFaiDataYue = (function () {
  "green-magu": {
   "t": {
    "name": "麻姑茶",
-   "oneLine": "係江西南城麻姑山一帶嘅綠茶，條索緊結多毫，香氣鮮爽乾淨，滋味醇厚甘爽。",
+   "oneLine": "係江西南城麻姑山一帶嘅綠茶——條索緊結多毫，香氣鮮爽乾淨，滋味醇厚甘爽。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~4泡",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataYue = (function () {
  "green-maoshan-changqing": {
   "t": {
    "name": "茅山長青",
-   "oneLine": "係江蘇句容茅山腳下嘅扁形綠茶，扁直芽葉帶嚟清香、淡淡花香同清爽甘甜。",
+   "oneLine": "係江蘇句容茅山腳下嘅扁形綠茶——扁直芽葉帶嚟清香、淡淡花香同清爽甘甜。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7547,7 +7547,7 @@ window.TEAFaiDataYue = (function () {
  "green-meitan-cuiya": {
   "t": {
    "name": "湄潭翠芽",
-   "oneLine": "係貴州湄潭扁直芽葉製成嘅扁形綠茶，栗香鮮明，鮮味濃郁，甘甜醇和。",
+   "oneLine": "係貴州湄潭扁直芽葉製成嘅扁形綠茶——栗香鮮明，鮮味濃郁，甘甜醇和。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7567,7 +7567,7 @@ window.TEAFaiDataYue = (function () {
  "green-nanyue-yunwu": {
   "t": {
    "name": "南嶽雲霧茶",
-   "oneLine": "係湖南衡山嘅炒青綠茶，栗香疊加蘭花香，湯色清澈，回甘悠長。",
+   "oneLine": "係湖南衡山嘅炒青綠茶——栗香疊加蘭花香，湯色清澈，回甘悠長。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~4泡",
@@ -7587,7 +7587,7 @@ window.TEAFaiDataYue = (function () {
  "green-ningqiang-queshe": {
   "t": {
    "name": "寧強雀舌",
-   "oneLine": "係陝西寧強嘅雀舌形炒青綠茶，香氣高長，滋味醇爽甘甜。",
+   "oneLine": "係陝西寧強嘅雀舌形炒青綠茶——香氣高長，滋味醇爽甘甜。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataYue = (function () {
  "green-pingli-nuwa": {
   "t": {
    "name": "平利女媧茶",
-   "oneLine": "係陝西平利嘅綠茶品牌，分銀峰、雲霧、毛尖三類，香氣高長。",
+   "oneLine": "係陝西平利嘅綠茶品牌——分銀峰、雲霧、毛尖三類，香氣高長。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7627,7 +7627,7 @@ window.TEAFaiDataYue = (function () {
  "green-pingshui-rizhu": {
   "t": {
    "name": "平水日鑄茶",
-   "oneLine": "係浙江紹興平水嘅歷史名茶，花蕾形捲曲，栗香同悠長甘甜係佢嘅特點。",
+   "oneLine": "係浙江紹興平水嘅歷史名茶——花蕾形捲曲，栗香同悠長甘甜係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~4泡",
@@ -7647,7 +7647,7 @@ window.TEAFaiDataYue = (function () {
  "green-pujiang-queshe": {
   "t": {
    "name": "蒲江雀舌",
-   "oneLine": "係四川蒲江嘅雀舌形炒青綠茶，色翠香高，滋味醇和鮮爽。",
+   "oneLine": "係四川蒲江嘅雀舌形炒青綠茶——色翠香高，滋味醇和鮮爽。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7667,7 +7667,7 @@ window.TEAFaiDataYue = (function () {
  "green-putuo-focha": {
   "t": {
    "name": "普陀佛茶",
-   "oneLine": "係浙江舟山普陀山嘅綠茶，外形似螺似眉、白毫顯露，滋味清爽鮮醇。",
+   "oneLine": "係浙江舟山普陀山嘅綠茶——外形似螺似眉、白毫顯露，滋味清爽鮮醇。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataYue = (function () {
  "green-qiandao-yuye": {
   "t": {
    "name": "千島玉葉",
-   "oneLine": "浙江淳安千島湖一帶嘅扁形綠茶，芽壯多毫，滋味濃醇鮮爽。",
+   "oneLine": "浙江淳安千島湖一帶嘅扁形綠茶——芽壯多毫，滋味濃醇鮮爽。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7707,7 +7707,7 @@ window.TEAFaiDataYue = (function () {
  "green-qingcheng-xueya": {
   "t": {
    "name": "青城雪芽",
-   "oneLine": "四川青城山多毫芽葉整成嘅綠茶，湯色清澈、香氣高長、回甘明顯。",
+   "oneLine": "四川青城山多毫芽葉整成嘅綠茶——湯色清澈、香氣高長、回甘明顯。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7727,7 +7727,7 @@ window.TEAFaiDataYue = (function () {
  "green-quxiang-simian": {
   "t": {
    "name": "屈鄉絲綿茶",
-   "oneLine": "湖北秭歸嘅綠茶，條索緊秀披毫，清花香同甘甜係佢嘅特點。",
+   "oneLine": "湖北秭歸嘅綠茶，條索緊秀披毫——清花香同甘甜係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -7747,7 +7747,7 @@ window.TEAFaiDataYue = (function () {
  "green-rizhao": {
   "t": {
    "name": "日照綠茶",
-   "oneLine": "山東海邊嘅北方綠茶，厚實葉片沖出栗香同濃郁鮮味，多次沖泡滋味仲喺度。",
+   "oneLine": "山東海邊嘅北方綠茶——厚實葉片沖出栗香同濃郁鮮味，多次沖泡滋味仲喺度。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataYue = (function () {
  "green-ruoyang-longzhen": {
   "t": {
    "name": "箬陽龍珍",
-   "oneLine": "浙江金華婺城區嘅扁形高山綠茶，箬葉形、箬葉香，滋味醇厚甘爽。",
+   "oneLine": "浙江金華婺城區嘅扁形高山綠茶——箬葉形、箬葉香，滋味醇厚甘爽。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7787,7 +7787,7 @@ window.TEAFaiDataYue = (function () {
  "green-shangrao-baimei": {
   "t": {
    "name": "上饒白眉",
-   "oneLine": "江西上饒嘅眉形名茶，披毫嘅彎曲芽葉帶嚟清澈柔和嘅甜味。",
+   "oneLine": "江西上饒嘅眉形名茶——披毫嘅彎曲芽葉帶嚟清澈柔和嘅甜味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7807,7 +7807,7 @@ window.TEAFaiDataYue = (function () {
  "green-shaowu-suitong": {
   "t": {
    "name": "邵武碎銅茶",
-   "oneLine": "福建邵武嘅綠茶，細秀綠潤嘅葉片帶嚟清香同濃醇滋味。",
+   "oneLine": "福建邵武嘅綠茶——細秀綠潤嘅葉片帶嚟清香同濃醇滋味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7827,7 +7827,7 @@ window.TEAFaiDataYue = (function () {
  "green-shengzhou-huibai": {
   "t": {
    "name": "嵊州輝白",
-   "oneLine": "浙江嵊州嘅圓形綠茶，葉片捲曲帶霜光，滋味濃醇。",
+   "oneLine": "浙江嵊州嘅圓形綠茶——葉片捲曲帶霜光，滋味濃醇。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataYue = (function () {
  "green-shuangjinglv": {
   "t": {
    "name": "雙井綠",
-   "oneLine": "見於宋代文獻嘅江西歷史名茶，捲曲顯毫，滋味清正端莊。",
+   "oneLine": "見於宋代文獻嘅江西歷史名茶——捲曲顯毫，滋味清正端莊。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7867,7 +7867,7 @@ window.TEAFaiDataYue = (function () {
  "green-shuiman": {
   "t": {
    "name": "水滿茶",
-   "oneLine": "海南五指山熱帶高山嘅大葉種綠茶，清香鮮活，甜味明朗，回味清涼。",
+   "oneLine": "海南五指山熱帶高山嘅大葉種綠茶——清香鮮活，甜味明朗，回味清涼。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7887,7 +7887,7 @@ window.TEAFaiDataYue = (function () {
  "green-shiqian-tai": {
   "t": {
    "name": "石阡苔茶",
-   "oneLine": "係用貴州石阡本地苔茶品種做嘅扁形綠茶，有嫩栗香，甜味好分明。",
+   "oneLine": "係用貴州石阡本地苔茶品種做嘅扁形綠茶——有嫩栗香，甜味好分明。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7907,7 +7907,7 @@ window.TEAFaiDataYue = (function () {
  "green-shucheng-xiaolanhua": {
   "t": {
    "name": "舒城小蘭花",
-   "oneLine": "係安徽舒城嘅蘭香綠茶，芽葉連埋一齊好似小蘭花咁，清幽花香係佢嘅特色。",
+   "oneLine": "係安徽舒城嘅蘭香綠茶——芽葉連埋一齊好似小蘭花咁，清幽花香係佢嘅特色。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataYue = (function () {
  "green-songyang-yinhou": {
   "t": {
    "name": "松陽銀猴",
-   "oneLine": "係浙江松陽嘅綠茶，條索彎曲披住銀毫，栗香好濃郁。",
+   "oneLine": "係浙江松陽嘅綠茶——條索彎曲披住銀毫，栗香好濃郁。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7947,7 +7947,7 @@ window.TEAFaiDataYue = (function () {
  "green-tianmu-qingding": {
   "t": {
    "name": "天目青頂",
-   "oneLine": "係天目山高山綠茶，條索挺直，清香或者花香好顯，滋味鮮醇帶甜。",
+   "oneLine": "係天目山高山綠茶，條索挺直——清香或者花香好顯，滋味鮮醇帶甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7967,7 +7967,7 @@ window.TEAFaiDataYue = (function () {
  "green-tianmuhu-baicha": {
   "t": {
    "name": "天目湖白茶",
-   "oneLine": "係江蘇溧陽嘅白葉綠茶，以鮮味、栗香同鵝黃湯色做特徵。",
+   "oneLine": "係江蘇溧陽嘅白葉綠茶——以鮮味、栗香同鵝黃湯色做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -7987,7 +7987,7 @@ window.TEAFaiDataYue = (function () {
  "green-tianzhu-jianhao": {
   "t": {
    "name": "天柱劍毫",
-   "oneLine": "係安徽天柱山嘅劍形芽綠茶，以白毫同蘭香做特徵。",
+   "oneLine": "係安徽天柱山嘅劍形芽綠茶——以白毫同蘭香做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataYue = (function () {
  "green-taishun-sanbeixiang": {
   "t": {
    "name": "泰順三杯香",
-   "oneLine": "係浙江泰順嘅炒菁綠茶，以幾泡都延續嘅清香做特徵。",
+   "oneLine": "係浙江泰順嘅炒菁綠茶——以幾泡都延續嘅清香做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8027,7 +8027,7 @@ window.TEAFaiDataYue = (function () {
  "green-taishan-nver": {
   "t": {
    "name": "泰山女兒茶",
-   "oneLine": "係山東泰山腳下嘅北方綠茶，以栗香同濃厚滋味做特徵。",
+   "oneLine": "係山東泰山腳下嘅北方綠茶——以栗香同濃厚滋味做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8047,7 +8047,7 @@ window.TEAFaiDataYue = (function () {
  "green-tongbai-yuye": {
   "t": {
    "name": "桐柏玉葉",
-   "oneLine": "係河南桐柏山嘅扁形綠茶，以光滑玉葉形同栗香蘭香做特徵。",
+   "oneLine": "係河南桐柏山嘅扁形綠茶——以光滑玉葉形同栗香蘭香做特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8067,7 +8067,7 @@ window.TEAFaiDataYue = (function () {
  "green-tongcheng-xiaohua": {
   "t": {
    "name": "桐城小花",
-   "oneLine": "係安徽桐城龍眠山嘅烘青綠茶，唔加花但有蘭香，回甘好明顯。",
+   "oneLine": "係安徽桐城龍眠山嘅烘青綠茶——唔加花但有蘭香，回甘好明顯。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8087,7 +8087,7 @@ window.TEAFaiDataYue = (function () {
  "green-tunlv": {
   "t": {
    "name": "屯綠",
-   "oneLine": "徽州炒青綠茶喺屯溪精製外銷嗰陣用嘅名，特點係滋味厚實、有栗香，同埋好耐泡。",
+   "oneLine": "徽州炒青綠茶喺屯溪精製外銷嗰陣用嘅名——特點係滋味厚實、有栗香，同埋好耐泡。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8107,7 +8107,7 @@ window.TEAFaiDataYue = (function () {
  "green-wanghai": {
   "t": {
    "name": "望海茶",
-   "oneLine": "浙江寧海嘅現代名茶，以三綠同嫩栗香做標準。",
+   "oneLine": "浙江寧海嘅現代名茶——以三綠同嫩栗香做標準。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8127,7 +8127,7 @@ window.TEAFaiDataYue = (function () {
  "green-wenjun": {
   "t": {
    "name": "文君綠茶",
-   "oneLine": "四川邛崍嘅卷曲形綠茶，特點係白毫、嫩香，同埋醇和回甘。",
+   "oneLine": "四川邛崍嘅卷曲形綠茶——特點係白毫、嫩香，同埋醇和回甘。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8147,7 +8147,7 @@ window.TEAFaiDataYue = (function () {
  "green-wuyuan-xianzhi": {
   "t": {
    "name": "婺源仙枝",
-   "oneLine": "江西婺源嘅炒青綠茶，條索挺直，特點係清栗香同乾淨甘甜。",
+   "oneLine": "江西婺源嘅炒青綠茶——條索挺直，特點係清栗香同乾淨甘甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8167,7 +8167,7 @@ window.TEAFaiDataYue = (function () {
  "green-wuniuzao": {
   "t": {
    "name": "烏牛早",
-   "oneLine": "用浙江永嘉烏牛特早生品種製成嘅扁形綠茶，帶住清明前初春嘅新鮮甘甜。",
+   "oneLine": "用浙江永嘉烏牛特早生品種製成嘅扁形綠茶——帶住清明前初春嘅新鮮甘甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8187,7 +8187,7 @@ window.TEAFaiDataYue = (function () {
  "green-wudang-dao": {
   "t": {
    "name": "武當道茶",
-   "oneLine": "湖北十堰武當山一帶嘅區域品牌綠茶，特點係高香同山茶嘅厚實滋味。",
+   "oneLine": "湖北十堰武當山一帶嘅區域品牌綠茶——特點係高香同山茶嘅厚實滋味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8207,7 +8207,7 @@ window.TEAFaiDataYue = (function () {
  "green-wufeng-maojian": {
   "t": {
    "name": "五峰毛尖",
-   "oneLine": "湖北五峰嘅毛尖型綠茶，白毫顯露嘅尖芽帶嚟栗香同清甜。",
+   "oneLine": "湖北五峰嘅毛尖型綠茶——白毫顯露嘅尖芽帶嚟栗香同清甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8227,7 +8227,7 @@ window.TEAFaiDataYue = (function () {
  "green-wujiatai-gong": {
   "t": {
    "name": "伍家台貢茶",
-   "oneLine": "湖北宣恩伍家台嘅貢茶類綠茶，端正條索帶嚟熟栗香同綿長甘甜。",
+   "oneLine": "湖北宣恩伍家台嘅貢茶類綠茶——端正條索帶嚟熟栗香同綿長甘甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataYue = (function () {
  "green-wuyang-chunyu": {
   "t": {
    "name": "武陽春雨",
-   "oneLine": "1994年研製嘅浙江武義針形綠茶，有蘭香同淡淡栗香。",
+   "oneLine": "1994年研製嘅浙江武義針形綠茶——有蘭香同淡淡栗香。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8267,7 +8267,7 @@ window.TEAFaiDataYue = (function () {
  "green-xiazhou-bifeng": {
   "t": {
    "name": "峽州碧峰",
-   "oneLine": "湖北宜昌夷陵區嘅半烘炒條形綠茶，葉色翠綠、回甘明顯。",
+   "oneLine": "湖北宜昌夷陵區嘅半烘炒條形綠茶——葉色翠綠、回甘明顯。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8287,7 +8287,7 @@ window.TEAFaiDataYue = (function () {
  "green-xianrenzhang": {
   "t": {
    "name": "仙人掌茶",
-   "oneLine": "湖北當陽玉泉山嘅蒸菁綠茶，葉片扁平好似手掌咁，滋味清甜。",
+   "oneLine": "湖北當陽玉泉山嘅蒸菁綠茶——葉片扁平好似手掌咁，滋味清甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8307,7 +8307,7 @@ window.TEAFaiDataYue = (function () {
  "green-xiaokeng": {
   "t": {
    "name": "霄坑綠茶",
-   "oneLine": "安徽貴池霄坑村嘅村級地理標誌綠茶，以栗香為核心。",
+   "oneLine": "安徽貴池霄坑村嘅村級地理標誌綠茶——以栗香為核心。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataYue = (function () {
  "green-xijian-chunxue": {
   "t": {
    "name": "西澗春雪",
-   "oneLine": "安徽滁州施集鎮嘅扁形綠茶，白毫顯露、花香清雅。",
+   "oneLine": "安徽滁州施集鎮嘅扁形綠茶——白毫顯露、花香清雅。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8347,7 +8347,7 @@ window.TEAFaiDataYue = (function () {
  "green-yuexi-cuilan": {
   "t": {
    "name": "岳西翠蘭",
-   "oneLine": "安徽岳西綠茶，芽葉相連舒展好似蘭花咁，清雅花香係佢嘅標誌。",
+   "oneLine": "安徽岳西綠茶，芽葉相連舒展好似蘭花咁——清雅花香係佢嘅標誌。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8367,7 +8367,7 @@ window.TEAFaiDataYue = (function () {
  "green-yandang-maofeng": {
   "t": {
    "name": "雁蕩毛峰",
-   "oneLine": "浙江雁蕩山嘅毛峰型綠茶，火山岩地形上面生長嘅白毫芽清香甘甜。",
+   "oneLine": "浙江雁蕩山嘅毛峰型綠茶——火山岩地形上面生長嘅白毫芽清香甘甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8387,7 +8387,7 @@ window.TEAFaiDataYue = (function () {
  "green-yangxian-xueya": {
   "t": {
    "name": "陽羨雪芽",
-   "oneLine": "以宜興古稱陽羨為名嘅芽茶，係現代新創名茶，銀白毫毛同清雅香氣係佢嘅標誌。",
+   "oneLine": "以宜興古稱陽羨為名嘅芽茶——係現代新創名茶，銀白毫毛同清雅香氣係佢嘅標誌。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataYue = (function () {
  "green-yangyan-gouqing": {
   "t": {
    "name": "羊岩勾青",
-   "oneLine": "浙江臨海羊岩山綠茶，好似鉤咁彎曲嘅葉形同高而持久嘅嫩香係佢嘅標誌。",
+   "oneLine": "浙江臨海羊岩山綠茶——好似鉤咁彎曲嘅葉形同高而持久嘅嫩香係佢嘅標誌。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8427,7 +8427,7 @@ window.TEAFaiDataYue = (function () {
  "green-yibin-zao": {
   "t": {
    "name": "宜賓早茶",
-   "oneLine": "四川宜賓嘅早春綠茶，採摘早過其他產區，嫩芽嘅新鮮係佢嘅特色。",
+   "oneLine": "四川宜賓嘅早春綠茶——採摘早過其他產區，嫩芽嘅新鮮係佢嘅特色。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8447,7 +8447,7 @@ window.TEAFaiDataYue = (function () {
  "green-yashan-ruicaokui": {
   "t": {
    "name": "鴉山瑞草魁",
-   "oneLine": "安徽郎溪挺直略扁嘅綠茶，清香鮮醇，回甘明顯。",
+   "oneLine": "安徽郎溪挺直略扁嘅綠茶——清香鮮醇，回甘明顯。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8467,7 +8467,7 @@ window.TEAFaiDataYue = (function () {
  "green-yingshan-yunwu": {
   "t": {
    "name": "英山雲霧茶",
-   "oneLine": "大別山南麓英山嘅綠茶，按等級分為挺直芽形同細秀蜷曲形。",
+   "oneLine": "大別山南麓英山嘅綠茶——按等級分為挺直芽形同細秀蜷曲形。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataYue = (function () {
  "green-anhua-songzhen": {
   "t": {
    "name": "安化松針",
-   "oneLine": "1959年喺黑茶產區安化創製嘅針形綠茶，以挺直葉片同濃厚甜味為特徵。",
+   "oneLine": "1959年喺黑茶產區安化創製嘅針形綠茶——以挺直葉片同濃厚甜味為特徵。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8507,7 +8507,7 @@ window.TEAFaiDataYue = (function () {
  "green-emei-maofeng": {
   "t": {
    "name": "峨眉毛峰",
-   "oneLine": "四川雅安鳳鳴嘅毛峰型綠茶，銀芽、嫩栗香同鮮爽滋味係佢嘅特點。",
+   "oneLine": "四川雅安鳳鳴嘅毛峰型綠茶——銀芽、嫩栗香同鮮爽滋味係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8527,7 +8527,7 @@ window.TEAFaiDataYue = (function () {
  "green-emei-xueya": {
   "t": {
    "name": "峨眉雪芽",
-   "oneLine": "以峨眉山高山嫩芽製成嘅雪芽型綠茶，銀白茸毛同清甜係佢嘅標誌。",
+   "oneLine": "以峨眉山高山嫩芽製成嘅雪芽型綠茶——銀白茸毛同清甜係佢嘅標誌。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8547,7 +8547,7 @@ window.TEAFaiDataYue = (function () {
  "green-yongchuan-xiuya": {
   "t": {
    "name": "永川秀芽",
-   "oneLine": "重慶永川嘅針形綠茶，芽形挺直好似支針咁，清甜好明顯。",
+   "oneLine": "重慶永川嘅針形綠茶——芽形挺直好似支針咁，清甜好明顯。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataYue = (function () {
  "green-yongxi-huoqing": {
   "t": {
    "name": "湧溪火青",
-   "oneLine": "安徽涇縣湧溪嘅顆粒形綠茶，顆粒緊結，滋味濃爽。",
+   "oneLine": "安徽涇縣湧溪嘅顆粒形綠茶——顆粒緊結，滋味濃爽。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8587,7 +8587,7 @@ window.TEAFaiDataYue = (function () {
  "green-zhaoping-yinshan": {
   "t": {
    "name": "昭平銀杉茶",
-   "oneLine": "廣西昭平嘅扁形綠茶，白毫之間透出嫩綠，香氣清純、回甘悠長。",
+   "oneLine": "廣西昭平嘅扁形綠茶——白毫之間透出嫩綠，香氣清純、回甘悠長。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8607,7 +8607,7 @@ window.TEAFaiDataYue = (function () {
  "green-zhengan-baicha": {
   "t": {
    "name": "正安白茶",
-   "oneLine": "貴州正安嘅白葉綠茶，名叫白茶，工藝就係綠茶，滋味柔和清甜。",
+   "oneLine": "貴州正安嘅白葉綠茶，名叫白茶——工藝就係綠茶，滋味柔和清甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8627,7 +8627,7 @@ window.TEAFaiDataYue = (function () {
  "green-zhuji-majian": {
   "t": {
    "name": "諸暨馬劍",
-   "oneLine": "20世紀90年代創製嘅浙江諸暨劍形綠茶，栗香、鮮甜同杯中海底森林係佢嘅特點。",
+   "oneLine": "20世紀90年代創製嘅浙江諸暨劍形綠茶——栗香、鮮甜同杯中海底森林係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8647,7 +8647,7 @@ window.TEAFaiDataYue = (function () {
  "green-ziyang-maojian": {
   "t": {
    "name": "紫陽毛尖",
-   "oneLine": "陝西紫陽嘅毛尖型綠茶，以富硒土壤、濃郁栗香同濃而唔澀嘅滋味為特點。",
+   "oneLine": "陝西紫陽嘅毛尖型綠茶——以富硒土壤、濃郁栗香同濃而唔澀嘅滋味為特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8667,7 +8667,7 @@ window.TEAFaiDataYue = (function () {
  "green-zunyi-maofeng": {
   "t": {
    "name": "遵義毛峰茶",
-   "oneLine": "1974年喺貴州湄潭研製嘅毛峰型綠茶，銀毫、挺直芽頭同清鮮甘甜係佢嘅特點。",
+   "oneLine": "1974年喺貴州湄潭研製嘅毛峰型綠茶——銀毫、挺直芽頭同清鮮甘甜係佢嘅特點。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3公克",
    "rounds": "3~4泡",
@@ -8687,7 +8687,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-beiyuan-gong": {
   "t": {
    "name": "北苑貢茶",
-   "oneLine": "係福建建甌嘅地理標誌烏龍，承襲宋代北苑貢茶嘅產地名，焙火香沉穩、甜味圓潤。",
+   "oneLine": "係福建建甌嘅地理標誌烏龍——承襲宋代北苑貢茶嘅產地名，焙火香沉穩、甜味圓潤。",
    "oxidation": "55%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8707,7 +8707,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-changtai-tianzhuyan": {
   "t": {
    "name": "長泰天竺岩茶",
-   "oneLine": "係福建長泰區嘅地理標誌烏龍，名稱嚟自天竺岩地名，分清澈花香到烘烤深韻等類型。",
+   "oneLine": "係福建長泰區嘅地理標誌烏龍——名稱嚟自天竺岩地名，分清澈花香到烘烤深韻等類型。",
    "oxidation": "50%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8727,7 +8727,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-cuilan": {
   "t": {
    "name": "翠巒烏龍",
-   "oneLine": "係台灣大梨山茶區翠巒產地嘅青心烏龍高山茶，以清澈蘭香同圓潤甜感為特點。",
+   "oneLine": "係台灣大梨山茶區翠巒產地嘅青心烏龍高山茶——以清澈蘭香同圓潤甜感為特點。",
    "oxidation": "20%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8747,7 +8747,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-dabu": {
   "t": {
    "name": "大埔烏龍茶",
-   "oneLine": "係廣東梅州大埔縣嘅地理標誌烏龍，以紮實茶體、熟果香同尾段甜味為特點。",
+   "oneLine": "係廣東梅州大埔縣嘅地理標誌烏龍——以紮實茶體、熟果香同尾段甜味為特點。",
    "oxidation": "45%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -8767,7 +8767,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-dancong-bairuixiang": {
   "t": {
    "name": "單叢 (白瑞香)",
-   "oneLine": "係鳳凰單叢入面比較少見嘅香型，以近似瑞香花嘅甜潤白花香同乾淨甜感為特點。",
+   "oneLine": "係鳳凰單叢入面比較少見嘅香型——以近似瑞香花嘅甜潤白花香同乾淨甜感為特點。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8787,7 +8787,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-huizhou-yan": {
   "t": {
    "name": "惠州岩茶",
-   "oneLine": "係廣東惠東以武夷品種製作嘅岩茶式烏龍，以焙火香同扎實骨架為特點。",
+   "oneLine": "係廣東惠東以武夷品種製作嘅岩茶式烏龍——以焙火香同扎實骨架為特點。",
    "oxidation": "50%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8807,7 +8807,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-jinguanyin": {
   "t": {
    "name": "金觀音",
-   "oneLine": "係鐵觀音同黃旦雜交嘅福建品種茶，以明艷花香同金黃湯色為特點。",
+   "oneLine": "係鐵觀音同黃旦雜交嘅福建品種茶——以明艷花香同金黃湯色為特點。",
    "oxidation": "30%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8827,7 +8827,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-longzhou": {
   "t": {
    "name": "龍州烏龍茶",
-   "oneLine": "係以廣西龍州金萱製成嘅現代地方烏龍，花香柔和，甜味圓潤。",
+   "oneLine": "係以廣西龍州金萱製成嘅現代地方烏龍——花香柔和，甜味圓潤。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -8847,7 +8847,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-nanjing-tulou": {
   "t": {
    "name": "南靖土樓茶",
-   "oneLine": "係福建南靖土樓景觀嘅公共品牌烏龍，以高香品種丹桂為核心。",
+   "oneLine": "係福建南靖土樓景觀嘅公共品牌烏龍——以高香品種丹桂為核心。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -8867,7 +8867,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-shiru": {
   "t": {
    "name": "石乳",
-   "oneLine": "係武夷名叢石乳，焙火骨架上面質感柔滑圓潤，回甘悠長。",
+   "oneLine": "係武夷名叢石乳——焙火骨架上面質感柔滑圓潤，回甘悠長。",
    "oxidation": "55%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8887,7 +8887,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-shaxian-hongbian": {
   "t": {
    "name": "沙縣紅邊茶",
-   "oneLine": "福建沙縣嘅歷史烏龍，特徵係葉底有紅邊，仲有花果蜜香。",
+   "oneLine": "福建沙縣嘅歷史烏龍——特徵係葉底有紅邊，仲有花果蜜香。",
    "oxidation": "35%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -8907,7 +8907,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-tengchong": {
   "t": {
    "name": "騰衝烏龍茶",
-   "oneLine": "雲南騰沖火山高原烏龍，青心烏龍花香疊加豐厚甜味同茶體。",
+   "oneLine": "雲南騰沖火山高原烏龍——青心烏龍花香疊加豐厚甜味同茶體。",
    "oxidation": "45%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -8927,7 +8927,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-xiyan": {
   "t": {
    "name": "西岩烏龍茶",
-   "oneLine": "產自廣東大埔楓朗西岩山嘅地方烏龍，特點係花蜜香、甘潤滋味同回甘。",
+   "oneLine": "產自廣東大埔楓朗西岩山嘅地方烏龍——特點係花蜜香、甘潤滋味同回甘。",
    "oxidation": "45%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8947,7 +8947,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-yanping-gong": {
   "t": {
    "name": "延平貢茶",
-   "oneLine": "福建南平延平嘅烏龍，承襲貢茶個名，特點係醇厚甘甜同耐泡。",
+   "oneLine": "福建南平延平嘅烏龍——承襲貢茶個名，特點係醇厚甘甜同耐泡。",
    "oxidation": "50%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8967,7 +8967,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-dancong-yulanxiang": {
   "t": {
    "name": "玉蘭香單叢",
-   "oneLine": "帶清澈玉蘭咁嘅花香嘅鳳凰單叢香型，特點係蜜甜同長餘韻。",
+   "oneLine": "帶清澈玉蘭咁嘅花香嘅鳳凰單叢香型——特點係蜜甜同長餘韻。",
    "oxidation": "35%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -8987,7 +8987,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-yongfu-gaoshan": {
   "t": {
    "name": "永福高山茶",
-   "oneLine": "喺福建漳平永福高地用台灣高山茶方式製成嘅清澈花香烏龍。",
+   "oneLine": "清澈花香烏龍——喺福建漳平永福高地用台灣高山茶方式製成。",
    "oxidation": "25%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9007,7 +9007,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-zhaoan-baxian": {
   "t": {
    "name": "詔安八仙",
-   "oneLine": "用詔安選育嘅八仙品種製成嘅閩南烏龍，品種香高而清，回甘快。",
+   "oneLine": "用詔安選育嘅八仙品種製成嘅閩南烏龍——品種香高而清，回甘快。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9027,7 +9027,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-zhengzhai": {
   "t": {
    "name": "鄭宅茶",
-   "oneLine": "出自福建仙遊、以鄭氏個名流傳嘅地方烏龍，湯色清澈，香氣慢慢擴散。",
+   "oneLine": "出自福建仙遊、以鄭氏個名流傳嘅地方烏龍——湯色清澈，香氣慢慢擴散。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9047,7 +9047,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-zhangzhou-liuxiang": {
   "t": {
    "name": "漳州流香",
-   "oneLine": "由漳州茶廠拼配精製完成嘅傳統閩南烏龍，焙火香下面花香綿長。",
+   "oneLine": "由漳州茶廠拼配精製完成嘅傳統閩南烏龍——焙火香下面花香綿長。",
    "oxidation": "35%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9067,7 +9067,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-zhangzhou-sezhong": {
   "t": {
    "name": "漳州色種",
-   "oneLine": "用多個品種拼配、追求均衡同穩定性嘅閩南烏龍，花香同焙火香疊喺圓潤甜味之上。",
+   "oneLine": "用多個品種拼配、追求均衡同穩定性嘅閩南烏龍——花香同焙火香疊喺圓潤甜味之上。",
    "oxidation": "45%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9087,7 +9087,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-zhangzhou-yizhichun": {
   "t": {
    "name": "漳州一枝春",
-   "oneLine": "係由漳州茶廠拼配完成嘅閩南烏龍，花香清澈，帶有春茶嘅新鮮感。",
+   "oneLine": "係由漳州茶廠拼配完成嘅閩南烏龍——花香清澈，帶有春茶嘅新鮮感。",
    "oxidation": "30%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9107,7 +9107,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-aijiao": {
   "t": {
    "name": "矮腳烏龍",
-   "oneLine": "用低矮生長嘅閩北古老品種製成嘅烏龍，花果香同厚重甜味係佢嘅特徵。",
+   "oneLine": "用低矮生長嘅閩北古老品種製成嘅烏龍——花果香同厚重甜味係佢嘅特徵。",
    "oxidation": "40%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "6~8泡",
@@ -9127,7 +9127,7 @@ window.TEAFaiDataYue = (function () {
  "black-baimajunhong": {
   "t": {
    "name": "白馬駿紅",
-   "oneLine": "海南白馬嶺熱帶山地紅茶，有花果香同清晰甜味，湯色紅亮。",
+   "oneLine": "海南白馬嶺熱帶山地紅茶——有花果香同清晰甜味，湯色紅亮。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9147,7 +9147,7 @@ window.TEAFaiDataYue = (function () {
  "black-chigan-xiaozhong": {
   "t": {
    "name": "赤甘小種",
-   "oneLine": "武夷山桐木嘅無煙小種紅茶，有蜜香同桂圓咁嘅甜香，湯色橙紅。",
+   "oneLine": "武夷山桐木嘅無煙小種紅茶——有蜜香同桂圓咁嘅甜香，湯色橙紅。",
    "oxidation": "100%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -9167,7 +9167,7 @@ window.TEAFaiDataYue = (function () {
  "black-guzhu-hong": {
   "t": {
    "name": "顧渚紅",
-   "oneLine": "顧渚紫笋產地顧渚山製作嘅紅茶，有蜜甜同清透花香，湯體輕盈。",
+   "oneLine": "顧渚紫笋產地顧渚山製作嘅紅茶——有蜜甜同清透花香，湯體輕盈。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9187,7 +9187,7 @@ window.TEAFaiDataYue = (function () {
  "black-hehong": {
   "t": {
    "name": "河紅茶",
-   "oneLine": "江西鉛山河口嘅歷史工夫紅茶，有清透花果香同甜潤茶湯。",
+   "oneLine": "江西鉛山河口嘅歷史工夫紅茶——有清透花果香同甜潤茶湯。",
    "oxidation": "100%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -9207,7 +9207,7 @@ window.TEAFaiDataYue = (function () {
  "black-lichuan-hong": {
   "t": {
    "name": "利川紅",
-   "oneLine": "湖北利川高山產區嘅工夫紅茶，花蜜香上面疊住放涼變渾嘅冷後渾。",
+   "oneLine": "湖北利川高山產區嘅工夫紅茶——花蜜香上面疊住放涼變渾嘅冷後渾。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9227,7 +9227,7 @@ window.TEAFaiDataYue = (function () {
  "black-muzi-apo": {
   "t": {
    "name": "木梓阿婆茶",
-   "oneLine": "廣西貴港木梓嘅民間紅茶，花果香濃郁、甜味柔和係佢嘅特點。",
+   "oneLine": "廣西貴港木梓嘅民間紅茶——花果香濃郁、甜味柔和係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9247,7 +9247,7 @@ window.TEAFaiDataYue = (function () {
  "black-ninghong-gongfu": {
   "t": {
    "name": "寧紅工夫",
-   "oneLine": "江西修水嘅歷史工夫紅茶，條索細緊、甜香清澈、湯色紅亮係佢嘅特點。",
+   "oneLine": "江西修水嘅歷史工夫紅茶——條索細緊、甜香清澈、湯色紅亮係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -9267,7 +9267,7 @@ window.TEAFaiDataYue = (function () {
  "black-shaxian-gongfu": {
   "t": {
    "name": "沙縣工夫茶",
-   "oneLine": "福建沙縣嘅小葉種工夫紅茶，清澈花果香、蜜甜同金邊紅湯係佢嘅特點。",
+   "oneLine": "福建沙縣嘅小葉種工夫紅茶——清澈花果香、蜜甜同金邊紅湯係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "蓋碗110毫升配5公克",
    "rounds": "5~7泡",
@@ -9287,7 +9287,7 @@ window.TEAFaiDataYue = (function () {
  "black-taiping-kuihong": {
   "t": {
    "name": "太平魁紅",
-   "oneLine": "喺太平猴魁產地黃山，用柿大茶葉整嘅紅茶，花蜜香同醇厚甜味係佢嘅特點。",
+   "oneLine": "喺太平猴魁產地黃山，用柿大茶葉整嘅紅茶——花蜜香同醇厚甜味係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9307,7 +9307,7 @@ window.TEAFaiDataYue = (function () {
  "black-qiyun": {
   "t": {
    "name": "祁韻（臺茶23號）",
-   "oneLine": "由祁門系種子喺臺灣培育嘅小葉種紅茶品種，花果香同橙紅湯色係佢嘅特點。",
+   "oneLine": "由祁門系種子喺臺灣培育嘅小葉種紅茶品種——花果香同橙紅湯色係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9327,7 +9327,7 @@ window.TEAFaiDataYue = (function () {
  "black-xinyang-hong": {
   "t": {
    "name": "信陽紅",
-   "oneLine": "毛尖綠茶產地信陽出產嘅紅茶，清澈花香同柔和甜味係佢嘅特點。",
+   "oneLine": "毛尖綠茶產地信陽出產嘅紅茶——清澈花香同柔和甜味係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9347,7 +9347,7 @@ window.TEAFaiDataYue = (function () {
  "black-yinghong-1": {
   "t": {
    "name": "英紅1號",
-   "oneLine": "廣東英德嘅阿薩姆系大葉種品種紅茶，茶湯濃厚，花香疊加喺入面。",
+   "oneLine": "廣東英德嘅阿薩姆系大葉種品種紅茶——茶湯濃厚，花香疊加喺入面。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9367,7 +9367,7 @@ window.TEAFaiDataYue = (function () {
  "black-yinghong-9": {
   "t": {
    "name": "英紅9號",
-   "oneLine": "英德紅茶嘅代表大葉種品種，金芽同蜂蜜、番薯咁嘅甜香係佢嘅特點。",
+   "oneLine": "英德紅茶嘅代表大葉種品種——金芽同蜂蜜、番薯咁嘅甜香係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9387,7 +9387,7 @@ window.TEAFaiDataYue = (function () {
  "white-baijian": {
   "t": {
    "name": "白尖",
-   "oneLine": "用雲南景谷大白茶粗壯單芽整嘅白茶，以覆毫嘅白色尖端同清澈甜味為特徵。",
+   "oneLine": "用雲南景谷大白茶粗壯單芽整嘅白茶——以覆毫嘅白色尖端同清澈甜味為特徵。",
    "oxidation": "5%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9407,7 +9407,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-dayeqing": {
   "t": {
    "name": "大葉青",
-   "oneLine": "廣東大葉經悶黃嘅黃大茶，湯黃，帶熟穀物炒香同柔和甜味。",
+   "oneLine": "廣東大葉經悶黃嘅黃大茶——湯黃，帶熟穀物炒香同柔和甜味。",
    "oxidation": "15%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9427,7 +9427,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-haimagong": {
   "t": {
    "name": "海馬宮茶",
-   "oneLine": "貴州大方海馬宮嘅黃茶，嫩葉經悶黃，花香清新，甜味圓潤。",
+   "oneLine": "貴州大方海馬宮嘅黃茶——嫩葉經悶黃，花香清新，甜味圓潤。",
    "oxidation": "10%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9447,7 +9447,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-pingjiang-yan": {
   "t": {
    "name": "平江煙茶",
-   "oneLine": "湖南平江嘅煙燻黃茶，悶黃嘅圓潤甜味上面疊加松煙香。",
+   "oneLine": "湖南平江嘅煙燻黃茶——悶黃嘅圓潤甜味上面疊加松煙香。",
    "oxidation": "15%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9467,7 +9467,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-yueyang-huangya": {
   "t": {
    "name": "岳陽黃芽",
-   "oneLine": "洞庭湖畔岳陽嘅黃芽茶，嫩芽悶黃，湯色明黃，甜味清爽。",
+   "oneLine": "洞庭湖畔岳陽嘅黃芽茶——嫩芽悶黃，湯色明黃，甜味清爽。",
    "oxidation": "10%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9487,7 +9487,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-emei-huangya": {
   "t": {
    "name": "峨眉黃芽",
-   "oneLine": "四川峨眉山嘅黃芽茶，雲霧高山嘅芽經悶黃之後，甜味清潤又柔和。",
+   "oneLine": "四川峨眉山嘅黃芽茶——雲霧高山嘅芽經悶黃之後，甜味清潤又柔和。",
    "oxidation": "10%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9507,7 +9507,7 @@ window.TEAFaiDataYue = (function () {
  "yellow-zhonghuang-1": {
   "t": {
    "name": "中黃一號",
-   "oneLine": "用葉片本身發黃嘅黃葉品種中黃一號整嘅黃茶，甜味足、澀感弱。",
+   "oneLine": "用葉片本身發黃嘅黃葉品種中黃一號整嘅黃茶——甜味足、澀感弱。",
    "oxidation": "10%",
    "ratioNote": "200毫升水配3公克",
    "rounds": "3~4泡",
@@ -9527,7 +9527,7 @@ window.TEAFaiDataYue = (function () {
  "dark-hubei-qingzhuan": {
   "t": {
    "name": "湖北青磚",
-   "oneLine": "湖北用老青茶壓成嘅青磚茶，醇香、湯體厚重，甜味含蓄。",
+   "oneLine": "湖北用老青茶壓成嘅青磚茶——醇香、湯體厚重，甜味含蓄。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配5公克",
    "rounds": "5~7泡",
@@ -9547,7 +9547,7 @@ window.TEAFaiDataYue = (function () {
  "dark-huazhuan": {
   "t": {
    "name": "安化花磚",
-   "oneLine": "湖南安化嘅花紋磚茶，磚面花紋、紅棗咁嘅甜味同厚重湯體係佢嘅特點。",
+   "oneLine": "湖南安化嘅花紋磚茶——磚面花紋、紅棗咁嘅甜味同厚重湯體係佢嘅特點。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配5公克",
    "rounds": "5~7泡",
@@ -9567,7 +9567,7 @@ window.TEAFaiDataYue = (function () {
  "dark-jietan-hei": {
   "t": {
    "name": "碣灘黑茶",
-   "oneLine": "用湖南沅陵碣灘一帶茶葉渥堆整成嘅黑茶，以陳香、木香紅棗咁嘅甜味同厚重茶體為中心。",
+   "oneLine": "用湖南沅陵碣灘一帶茶葉渥堆整成嘅黑茶——以陳香、木香紅棗咁嘅甜味同厚重茶體為中心。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配5公克",
    "rounds": "5~7泡",
@@ -9587,7 +9587,7 @@ window.TEAFaiDataYue = (function () {
  "dark-pukeng": {
   "t": {
    "name": "蒲坑茶",
-   "oneLine": "廣東清遠石潭鎮蒲坑村一帶嘅黑茶，復蒸同渥堆嘅製法帶嚟清爽甜味同陳香。",
+   "oneLine": "廣東清遠石潭鎮蒲坑村一帶嘅黑茶——復蒸同渥堆嘅製法帶嚟清爽甜味同陳香。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配5公克",
    "rounds": "5~7泡",
@@ -9607,7 +9607,7 @@ window.TEAFaiDataYue = (function () {
  "dark-sheqian": {
   "t": {
    "name": "社前茶",
-   "oneLine": "春社日之前採摘嘅早春葉按黑茶工藝整成，發酵嘅柔和之下留有嫩葉嘅清亮。",
+   "oneLine": "春社日之前採摘嘅早春葉按黑茶工藝整成——發酵嘅柔和之下留有嫩葉嘅清亮。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配5公克",
    "rounds": "5~7泡",
@@ -9627,7 +9627,7 @@ window.TEAFaiDataYue = (function () {
  "dark-bianzi": {
   "t": {
    "name": "辮子茶",
-   "oneLine": "將普洱茶葉編成辮子嘅茶，滋味唔取決於造型，而係取決於原料係生茶定熟茶。",
+   "oneLine": "將普洱茶葉編成辮子嘅茶——滋味唔取決於造型，而係取決於原料係生茶定熟茶。",
    "oxidation": "後發酵",
    "ratioNote": "110毫升水配5公克",
    "rounds": "6~8泡",
@@ -9647,7 +9647,7 @@ window.TEAFaiDataYue = (function () {
  "dark-bazi": {
   "t": {
    "name": "把子茶",
-   "oneLine": "將普洱茶葉紮成一把把嘅茶，滋味唔取決於造型，而係取決於原料係生茶定熟茶。",
+   "oneLine": "將普洱茶葉紮成一把把嘅茶——滋味唔取決於造型，而係取決於原料係生茶定熟茶。",
    "oxidation": "後發酵",
    "ratioNote": "110毫升水配5公克",
    "rounds": "6~8泡",
@@ -9667,7 +9667,7 @@ window.TEAFaiDataYue = (function () {
  "dark-dahonggan": {
   "t": {
    "name": "大紅柑",
-   "oneLine": "將熟普洱裝入成熟紅柑皮嘅柑普茶，柑皮甜香同熟茶圓潤甜味交疊。",
+   "oneLine": "將熟普洱裝入成熟紅柑皮嘅柑普茶——柑皮甜香同熟茶圓潤甜味交疊。",
    "oxidation": "後發酵",
    "ratioNote": "200毫升水配8公克",
    "rounds": "5~7泡",
@@ -9687,7 +9687,7 @@ window.TEAFaiDataYue = (function () {
  "blend-bailanhua": {
   "t": {
    "name": "白玉蘭花茶",
-   "oneLine": "將白蘭花濃香窨入綠茶嘅花茶，奶油咁柔甜嘅花香疊喺清澈茶湯上面。",
+   "oneLine": "將白蘭花濃香窨入綠茶嘅花茶——奶油咁柔甜嘅花香疊喺清澈茶湯上面。",
    "oxidation": "0%（綠茶茶坯）",
    "ratioNote": "200毫升配3公克",
    "rounds": "3泡",
@@ -9707,7 +9707,7 @@ window.TEAFaiDataYue = (function () {
  "blend-daidaihua": {
   "t": {
    "name": "玳玳花茶",
-   "oneLine": "用乾咗嘅玳玳花直接沖嘅花草茶，柑橘花清新明亮，疊住淡淡苦味，之後轉甜。",
+   "oneLine": "用乾咗嘅玳玳花直接沖嘅花草茶——柑橘花清新明亮，疊住淡淡苦味，之後轉甜。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配3公克",
    "rounds": "3泡",
@@ -9727,7 +9727,7 @@ window.TEAFaiDataYue = (function () {
  "dark-jingua-gong": {
   "t": {
    "name": "金瓜貢茶",
-   "oneLine": "壓成瓜形嘅雲南普洱茶，有生茶型同熟茶型，湯色同澀感分別好明顯。",
+   "oneLine": "壓成瓜形嘅雲南普洱茶——有生茶型同熟茶型，湯色同澀感分別好明顯。",
    "oxidation": "後發酵",
    "ratioNote": "100毫升水配7公克",
    "rounds": "6~8泡",
@@ -9747,7 +9747,7 @@ window.TEAFaiDataYue = (function () {
  "dark-suiyinzi": {
   "t": {
    "name": "碎銀子",
-   "oneLine": "熟普洱渥堆嗰陣結成嘅茶塊修整而成，湯色深，紅棗咁嘅甜味會慢慢出嚟。",
+   "oneLine": "熟普洱渥堆嗰陣結成嘅茶塊修整而成——湯色深，紅棗咁嘅甜味會慢慢出嚟。",
    "oxidation": "後發酵",
    "ratioNote": "100毫升水配7公克",
    "rounds": "6~8泡",
@@ -9767,7 +9767,7 @@ window.TEAFaiDataYue = (function () {
  "herb-azalea": {
   "t": {
    "name": "杜鵑花茶",
-   "oneLine": "食用杜鵑花曬乾沖嘅春季花茶，特點係淡粉色湯色同含蓄嘅花香。",
+   "oneLine": "食用杜鵑花曬乾沖嘅春季花茶——特點係淡粉色湯色同含蓄嘅花香。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配2公克",
    "rounds": "2~3泡",
@@ -9787,7 +9787,7 @@ window.TEAFaiDataYue = (function () {
  "herb-calendula": {
   "t": {
    "name": "金盞花茶",
-   "oneLine": "金盞花瓣曬乾嘅花茶，特點係金色湯色同淡淡苦味。",
+   "oneLine": "金盞花瓣曬乾嘅花茶——特點係金色湯色同淡淡苦味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配2公克",
    "rounds": "2~3泡",
@@ -9807,7 +9807,7 @@ window.TEAFaiDataYue = (function () {
  "herb-hongqiaomei": {
   "t": {
    "name": "紅巧梅茶",
-   "oneLine": "細細個粉色花頭曬乾嘅花茶原料，欣賞顏色形態係佢嘅特點；學名確認唔一致。",
+   "oneLine": "細細個粉色花頭曬乾嘅花茶原料，欣賞顏色形態係佢嘅特點——學名確認唔一致。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配2公克",
    "rounds": "2~3泡",
@@ -9827,7 +9827,7 @@ window.TEAFaiDataYue = (function () {
  "herb-jiaogulan": {
   "t": {
    "name": "絞股藍茶",
-   "oneLine": "絞股藍葉莖曬乾嘅代用茶，特點係淡淡苦味之後，甜味會回轉。",
+   "oneLine": "絞股藍葉莖曬乾嘅代用茶——特點係淡淡苦味之後，甜味會回轉。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -9847,7 +9847,7 @@ window.TEAFaiDataYue = (function () {
  "herb-lily": {
   "t": {
    "name": "百合花茶",
-   "oneLine": "用乾百合花瓣沖嘅代用茶，特點係含蓄嘅花香同柔和嘅甜味。",
+   "oneLine": "用乾百合花瓣沖嘅代用茶——特點係含蓄嘅花香同柔和嘅甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配2公克",
    "rounds": "2~3泡",
@@ -9867,7 +9867,7 @@ window.TEAFaiDataYue = (function () {
  "herb-senna": {
   "t": {
    "name": "番瀉葉",
-   "oneLine": "番瀉葉曬乾嘅藥用原料，唔好當日常飲品，要先睇清楚注意事項。",
+   "oneLine": "番瀉葉曬乾嘅藥用原料——唔好當日常飲品，要先睇清楚注意事項。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "250毫升配2公克",
    "rounds": "1泡（只係需要嗰陣）",
@@ -9887,7 +9887,7 @@ window.TEAFaiDataYue = (function () {
  "herb-carnation": {
   "t": {
    "name": "康乃馨茶",
-   "oneLine": "將食用康乃馨花瓣曬乾整成嘅花茶，特色係淡粉色茶湯同含蓄嘅花香。",
+   "oneLine": "將食用康乃馨花瓣曬乾整成嘅花茶——特色係淡粉色茶湯同含蓄嘅花香。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配2公克",
    "rounds": "2~3泡",
@@ -9907,7 +9907,7 @@ window.TEAFaiDataYue = (function () {
  "herb-kuding": {
   "t": {
    "name": "苦丁茶",
-   "oneLine": "苦味好強、之後甜味會返嚟嘅葉代用茶，特色係少量短時間咁泡。",
+   "oneLine": "苦味好強、之後甜味會返嚟嘅葉代用茶——特色係少量短時間咁泡。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "250毫升配2公克",
    "rounds": "3泡",
@@ -9927,7 +9927,7 @@ window.TEAFaiDataYue = (function () {
  "herb-lotus-seed-heart": {
   "t": {
    "name": "蓮子芯茶",
-   "oneLine": "將蓮子入面嘅綠心曬乾整成嘅代用茶，特色係鮮明苦味之後有甜味。",
+   "oneLine": "將蓮子入面嘅綠心曬乾整成嘅代用茶——特色係鮮明苦味之後有甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "200毫升配1公克",
    "rounds": "2~3泡",
@@ -9947,7 +9947,7 @@ window.TEAFaiDataYue = (function () {
  "herb-luobuma": {
   "t": {
    "name": "羅布麻茶",
-   "oneLine": "新疆一帶羅布麻葉整嘅代用茶，特色係青草香同清淡含蓄嘅甜味。",
+   "oneLine": "新疆一帶羅布麻葉整嘅代用茶——特色係青草香同清淡含蓄嘅甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配3公克",
    "rounds": "2~3泡",
@@ -9967,7 +9967,7 @@ window.TEAFaiDataYue = (function () {
  "herb-peony-flower": {
   "t": {
    "name": "牡丹花茶",
-   "oneLine": "將牡丹成朵花曬乾整嘅花茶，特色係蜜糖咁嘅花香同清澈嘅甜味。",
+   "oneLine": "將牡丹成朵花曬乾整嘅花茶——特色係蜜糖咁嘅花香同清澈嘅甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配2公克",
    "rounds": "2~3泡",
@@ -9987,7 +9987,7 @@ window.TEAFaiDataYue = (function () {
  "herb-lemon-slice": {
   "t": {
    "name": "檸檬片茶",
-   "oneLine": "將檸檬切薄片曬乾沖泡嘅代用茶，特色係酸味同果皮香。",
+   "oneLine": "將檸檬切薄片曬乾沖泡嘅代用茶——特色係酸味同果皮香。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配5公克（約2片）",
    "rounds": "2~3泡",
@@ -10007,7 +10007,7 @@ window.TEAFaiDataYue = (function () {
  "herb-apple-blossom": {
   "t": {
    "name": "蘋果花茶",
-   "oneLine": "將春天蘋果花苞曬乾整嘅花茶，特色係含蓄花香同蘋果咁嘅甜味。",
+   "oneLine": "將春天蘋果花苞曬乾整嘅花茶——特色係含蓄花香同蘋果咁嘅甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配2公克",
    "rounds": "2~3泡",
@@ -10027,7 +10027,7 @@ window.TEAFaiDataYue = (function () {
  "herb-hawthorn": {
   "t": {
    "name": "山楂乾茶",
-   "oneLine": "將乾山楂果實煲嚟飲嘅代用茶，特色係酸甜嘅紅色味道。",
+   "oneLine": "將乾山楂果實煲嚟飲嘅代用茶——特色係酸甜嘅紅色味道。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "500毫升配10公克",
    "rounds": "2泡",
@@ -10047,7 +10047,7 @@ window.TEAFaiDataYue = (function () {
  "herb-sanbaozha": {
   "t": {
    "name": "三寶扎",
-   "oneLine": "新會陳皮包住醃橄欖陳化嘅加工品，特色係鹹酸柑橘香。",
+   "oneLine": "新會陳皮包住醃橄欖陳化嘅加工品——特色係鹹酸柑橘香。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "800毫升配1個（約8公克）",
    "rounds": "2泡",
@@ -10067,7 +10067,7 @@ window.TEAFaiDataYue = (function () {
  "herb-sanqi-flower": {
   "t": {
    "name": "三七花茶",
-   "oneLine": "將雲南三七花苞曬乾整嘅代用茶，特色係人參咁嘅香氣同苦後甜味。",
+   "oneLine": "將雲南三七花苞曬乾整嘅代用茶——特色係人參咁嘅香氣同苦後甜味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配2公克",
    "rounds": "2~3泡",
@@ -10087,7 +10087,7 @@ window.TEAFaiDataYue = (function () {
  "herb-peach-blossom": {
   "t": {
    "name": "桃花茶",
-   "oneLine": "淡粉色桃花曬乾整成嘅花茶，特徵係含蓄嘅春花香同清淡嘅味道。",
+   "oneLine": "淡粉色桃花曬乾整成嘅花茶——特徵係含蓄嘅春花香同清淡嘅味道。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配2公克",
    "rounds": "2~3泡",
@@ -10107,7 +10107,7 @@ window.TEAFaiDataYue = (function () {
  "herb-xinhui-chenpi": {
   "t": {
    "name": "新會陳皮",
-   "oneLine": "柑橘皮曬乾再久陳嘅原料，特徵係新會茶枝柑皮濃縮嘅柑橘香。",
+   "oneLine": "柑橘皮曬乾再久陳嘅原料——特徵係新會茶枝柑皮濃縮嘅柑橘香。",
    "oxidation": "唔適用（原料·代用茶）",
    "ratioNote": "500毫升配3公克（一片）",
    "rounds": "2泡",
@@ -10127,7 +10127,7 @@ window.TEAFaiDataYue = (function () {
  "herb-china-rose": {
   "t": {
    "name": "月季花茶",
-   "oneLine": "四季都開花嘅中國月季（Rosa chinensis）花苞曬乾整成嘅代用茶，有清楚嘅玫瑰香，帶住溫和嘅甜味同輕微苦味。",
+   "oneLine": "四季都開花嘅中國月季（Rosa chinensis）花苞曬乾整成嘅代用茶——有清楚嘅玫瑰香，帶住溫和嘅甜味同輕微苦味。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配3公克",
    "rounds": "2~3泡",
@@ -10147,7 +10147,7 @@ window.TEAFaiDataYue = (function () {
  "herb-bamboo-leaf": {
   "t": {
    "name": "竹葉茶",
-   "oneLine": "嫩竹葉曬乾整成嘅代用茶，有青草香同清澈溫和嘅甜味，唔含咖啡因。佢同藥材淡竹葉（Lophatherum）係唔同植物。",
+   "oneLine": "嫩竹葉曬乾整成嘅代用茶，有青草香同清澈溫和嘅甜味，唔含咖啡因——佢同藥材淡竹葉（Lophatherum）係唔同植物。",
    "oxidation": "唔適用（代用茶）",
    "ratioNote": "300毫升配3公克",
    "rounds": "2~3泡",
@@ -10167,7 +10167,7 @@ window.TEAFaiDataYue = (function () {
  "blend-zhulanhua": {
   "t": {
    "name": "珠蘭花茶",
-   "oneLine": "安徽歙縣綠茶窨入珠蘭花香嘅花茶，細小黃花優雅嘅香氣疊喺清爽綠茶味上面。",
+   "oneLine": "安徽歙縣綠茶窨入珠蘭花香嘅花茶——細小黃花優雅嘅香氣疊喺清爽綠茶味上面。",
    "oxidation": "0%（綠茶底）",
    "ratioNote": "200毫升配3公克",
    "rounds": "3~4泡",
@@ -10187,7 +10187,7 @@ window.TEAFaiDataYue = (function () {
  "black-malawi": {
   "t": {
    "name": "馬拉威紅茶",
-   "oneLine": "嚟自非洲最悠久、持續有商業茶產業嘅國家嘅紅茶，茶湯濃，力量清楚。",
+   "oneLine": "嚟自非洲最悠久、持續有商業茶產業嘅國家嘅紅茶——茶湯濃，力量清楚。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "1~2泡",
@@ -10207,7 +10207,7 @@ window.TEAFaiDataYue = (function () {
  "black-java": {
   "t": {
    "name": "爪哇紅茶",
-   "oneLine": "西爪哇普里昂安高地嘅正統紅茶，麥芽同乾果香疊住清爽嘅收斂感。",
+   "oneLine": "西爪哇普里昂安高地嘅正統紅茶——麥芽同乾果香疊住清爽嘅收斂感。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -10227,7 +10227,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-laocong-shuixian": {
   "t": {
    "name": "老枞水仙",
-   "oneLine": "用老水仙茶樹鮮葉整成嘅武夷巖茶，蘭香之下係苔蘚同木質嘅叢味，水感厚又耐泡。",
+   "oneLine": "用老水仙茶樹鮮葉整成嘅武夷巖茶——蘭香之下係苔蘚同木質嘅叢味，水感厚又耐泡。",
    "oxidation": "大約50%",
    "ratioNote": "110毫升蓋碗配7克",
    "rounds": "10泡以上",
@@ -10247,7 +10247,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-fenghuang-gaoshan": {
   "t": {
    "name": "鳳凰高山烏龍",
-   "oneLine": "台灣鹿谷鳳凰山一帶嘅高山烏龍，喺凍頂烏龍故鄉鳳凰村以清澈花香同柔和甘甜見長。",
+   "oneLine": "台灣鹿谷鳳凰山一帶嘅高山烏龍——喺凍頂烏龍故鄉鳳凰村以清澈花香同柔和甘甜見長。",
    "oxidation": "大約20%",
    "ratioNote": "150毫升配6克",
    "rounds": "6~7泡",
@@ -10267,7 +10267,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-huangdan": {
   "t": {
    "name": "黃旦",
-   "oneLine": "安溪羅岩原產烏龍品種，用佢整成嘅代表茶係黃金桂。",
+   "oneLine": "安溪羅岩原產烏龍品種——用佢整成嘅代表茶係黃金桂。",
    "oxidation": "大約35%",
    "ratioNote": "110毫升蓋碗配7克",
    "rounds": "6泡",
@@ -10287,7 +10287,7 @@ window.TEAFaiDataYue = (function () {
  "oolong-yingzhi-hongxin": {
   "t": {
    "name": "硬枝紅心",
-   "oneLine": "臺灣地方品種，係金萱嘅父本、翠玉嘅母本，係臺灣烏龍育種嘅根。",
+   "oneLine": "臺灣地方品種，係金萱嘅父本、翠玉嘅母本——係臺灣烏龍育種嘅根。",
    "oxidation": "約25%",
    "ratioNote": "150毫升配5克",
    "rounds": "5泡",
@@ -10307,7 +10307,7 @@ window.TEAFaiDataYue = (function () {
  "blend-peach-oolong": {
   "t": {
    "name": "蜜桃烏龍",
-   "oneLine": "台灣烏龍加入桃香並添加桃乾嘅花果茶，熟透白桃嘅甜香漫過清亮花香。",
+   "oneLine": "台灣烏龍加入桃香並添加桃乾嘅花果茶——熟透白桃嘅甜香漫過清亮花香。",
    "oxidation": "約20~40%（隨茶坯）",
    "ratioNote": "200毫升配3克",
    "rounds": "3~4泡",
@@ -10327,7 +10327,7 @@ window.TEAFaiDataYue = (function () {
  "blend-yuzu-puer": {
   "t": {
    "name": "柚子普洱",
-   "oneLine": "熟普添入柚子皮香氣嘅賦香茶，微苦清亮嘅柚子香疊喺熟茶甜味上面。",
+   "oneLine": "熟普添入柚子皮香氣嘅賦香茶——微苦清亮嘅柚子香疊喺熟茶甜味上面。",
    "oxidation": "後發酵 · 熟茶",
    "ratioNote": "200毫升配5公克，洗茶1次",
    "rounds": "6~8泡",
@@ -10347,7 +10347,7 @@ window.TEAFaiDataYue = (function () {
  "black-azores": {
   "t": {
    "name": "亞速爾紅茶",
-   "oneLine": "嚟自大西洋火山島聖米格爾嘅紅茶，茶湯清澈，麥芽甜柔和。",
+   "oneLine": "嚟自大西洋火山島聖米格爾嘅紅茶——茶湯清澈，麥芽甜柔和。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10367,7 +10367,7 @@ window.TEAFaiDataYue = (function () {
  "black-krasnodar": {
   "t": {
    "name": "克拉斯諾達爾紅茶",
-   "oneLine": "嚟自黑海沿岸索契一帶嘅紅茶，茶湯濃深，麥芽醇香，澀感清晰。",
+   "oneLine": "嚟自黑海沿岸索契一帶嘅紅茶——茶湯濃深，麥芽醇香，澀感清晰。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10387,7 +10387,7 @@ window.TEAFaiDataYue = (function () {
  "black-lankaran": {
   "t": {
    "name": "連科蘭紅茶",
-   "oneLine": "嚟自裏海沿岸連科蘭嘅紅茶，茶湯濃深，麥芽甜，茶體扎實。",
+   "oneLine": "嚟自裏海沿岸連科蘭嘅紅茶——茶湯濃深，麥芽甜，茶體扎實。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10407,7 +10407,7 @@ window.TEAFaiDataYue = (function () {
  "black-charleston": {
   "t": {
    "name": "查爾斯頓紅茶",
-   "oneLine": "產於美國瓦德馬洛島嘅紅茶，茶湯清澈，麥芽甜柔和。",
+   "oneLine": "產於美國瓦德馬洛島嘅紅茶——茶湯清澈，麥芽甜柔和。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10427,7 +10427,7 @@ window.TEAFaiDataYue = (function () {
  "etc-cascara": {
   "t": {
    "name": "咖啡果皮茶",
-   "oneLine": "用咖啡果皮同果肉曬乾沖泡，帶葡萄乾同洛神花般酸甜嘅浸出液。",
+   "oneLine": "用咖啡果皮同果肉曬乾沖泡——帶葡萄乾同洛神花般酸甜嘅浸出液。",
    "oxidation": "冇氧化 · 咖啡因少",
    "ratioNote": "200毫升配5公克",
    "rounds": "2泡",
@@ -10447,7 +10447,7 @@ window.TEAFaiDataYue = (function () {
  "herb-dandelion": {
   "t": {
    "name": "蒲公英茶",
-   "oneLine": "蒲公英根烘焙或者葉晾乾沖飲，醇香烘焙氣同苦味為特徵。",
+   "oneLine": "蒲公英根烘焙或者葉晾乾沖飲——醇香烘焙氣同苦味為特徵。",
    "oxidation": "冇氧化 · 冇咖啡因",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10467,7 +10467,7 @@ window.TEAFaiDataYue = (function () {
  "herb-mogwa": {
   "t": {
    "name": "木瓜茶",
-   "oneLine": "木瓜用蜂蜜、糖醃漬後熱水沖開嘅韓國冬季飲品，濃香酸甜為特徵。",
+   "oneLine": "木瓜用蜂蜜、糖醃漬後熱水沖開嘅韓國冬季飲品——濃香酸甜為特徵。",
    "oxidation": "冇氧化 · 冇咖啡因",
    "ratioNote": "200毫升配2大勺糖漿",
    "rounds": "1次",
@@ -10487,7 +10487,7 @@ window.TEAFaiDataYue = (function () {
  "herb-pine": {
   "t": {
    "name": "松葉茶",
-   "oneLine": "將松樹嘅新梢晾乾嚟沖嚟飲，特點係松香好清透，味道好清淡。",
+   "oneLine": "將松樹嘅新梢晾乾嚟沖嚟飲——特點係松香好清透，味道好清淡。",
    "oxidation": "無氧化 · 無咖啡因",
    "ratioNote": "200毫升配3公克",
    "rounds": "2泡",
@@ -10507,7 +10507,7 @@ window.TEAFaiDataYue = (function () {
  "green-karigane": {
   "t": {
    "name": "雁音茶",
-   "oneLine": "收集玉露同高級煎茶嘅茶莖嚟整嘅日本莖茶，冇苦味，甘甜又有柔和嘅鮮味。",
+   "oneLine": "收集玉露同高級煎茶嘅茶莖嚟整嘅日本莖茶——冇苦味，甘甜又有柔和嘅鮮味。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -10527,7 +10527,7 @@ window.TEAFaiDataYue = (function () {
  "dark-batabata": {
   "t": {
    "name": "巴塔巴塔茶",
-   "oneLine": "富山朝日嘅黑茶，夏葉經過霉菌後發酵，煮完打泡嚟飲。",
+   "oneLine": "富山朝日嘅黑茶——夏葉經過霉菌後發酵，煮完打泡嚟飲。",
    "oxidation": "後發酵",
    "ratioNote": "300毫升配5公克",
    "rounds": "2次",
@@ -10547,7 +10547,7 @@ window.TEAFaiDataYue = (function () {
  "green-sayama": {
   "t": {
    "name": "狹山茶",
-   "oneLine": "用埼玉西南部厚葉整嘅煎茶，特點係強火焙香同有力嘅滋味。",
+   "oneLine": "用埼玉西南部厚葉整嘅煎茶——特點係強火焙香同有力嘅滋味。",
    "oxidation": "0%",
    "ratioNote": "200毫升配3公克",
    "rounds": "2~3泡",
@@ -10867,7 +10867,7 @@ window.TEAFaiDataYue = (function () {
  "herb-geranium": {
   "t": {
    "name": "香葉天竺葵茶",
-   "oneLine": "香葉天竺葵葉沖飲，玫瑰、檸檬同草本清涼展開；唔係真正老鸛草屬。",
+   "oneLine": "香葉天竺葵葉沖飲，玫瑰、檸檬同草本清涼展開——唔係真正老鸛草屬。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "200毫升配2公克（2~3片葉）",
    "rounds": "2泡",
@@ -10887,7 +10887,7 @@ window.TEAFaiDataYue = (function () {
  "herb-acacia": {
   "t": {
    "name": "刺槐花",
-   "oneLine": "刺槐花晾乾沖嚟飲，蜜糖咁嘅甜花香清透咁展開；唔係真金合歡屬。",
+   "oneLine": "刺槐花晾乾沖嚟飲，蜜糖咁嘅甜花香清透咁展開——唔係真金合歡屬。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配2公克",
    "rounds": "2泡",
@@ -10907,7 +10907,7 @@ window.TEAFaiDataYue = (function () {
  "herb-angelica": {
   "t": {
    "name": "當歸",
-   "oneLine": "當歸根煎出嚟飲，特點係甜辛嘅藥草香，要分清楚物種。",
+   "oneLine": "當歸根煎出嚟飲——特點係甜辛嘅藥草香，要分清楚物種。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "500毫升配5公克",
    "rounds": "2泡",
@@ -10927,7 +10927,7 @@ window.TEAFaiDataYue = (function () {
  "herb-celosia": {
   "t": {
    "name": "雞冠花",
-   "oneLine": "雞冠花晾乾沖嚟飲，特點係淡粉色湯色同清透清淡嘅味道。",
+   "oneLine": "雞冠花晾乾沖嚟飲——特點係淡粉色湯色同清透清淡嘅味道。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花3公克",
    "rounds": "3泡",
@@ -10947,7 +10947,7 @@ window.TEAFaiDataYue = (function () {
  "herb-cinnamon": {
   "t": {
    "name": "肉桂",
-   "oneLine": "肉桂皮煎出嚟飲，以甜辛香氣為中心；桂皮同錫蘭肉桂係唔同種。",
+   "oneLine": "肉桂皮煎出嚟飲，以甜辛香氣為中心——桂皮同錫蘭肉桂係唔同種。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "500毫升配5公克（一碌桂皮）",
    "rounds": "2泡",
@@ -10967,7 +10967,7 @@ window.TEAFaiDataYue = (function () {
  "herb-edelweiss": {
   "t": {
    "name": "雪絨花",
-   "oneLine": "栽培雪絨花沖嚟飲，清淡明淨嘅味道同淡淡嘅花香。",
+   "oneLine": "栽培雪絨花沖嚟飲——清淡明淨嘅味道同淡淡嘅花香。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配2公克",
    "rounds": "2泡",
@@ -10987,7 +10987,7 @@ window.TEAFaiDataYue = (function () {
  "herb-marjoram": {
   "t": {
    "name": "馬鬱蘭",
-   "oneLine": "馬郁蘭葉沖嚟飲，甜暖嘅草本香淡淡咁展開；同牛至係唔同種。",
+   "oneLine": "馬郁蘭葉沖嚟飲，甜暖嘅草本香淡淡咁展開——同牛至係唔同種。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "200毫升配2公克",
    "rounds": "2泡",
@@ -11007,7 +11007,7 @@ window.TEAFaiDataYue = (function () {
  "herb-nurungji": {
   "t": {
    "name": "鍋巴",
-   "oneLine": "用鍋底焦咗嘅飯煮出嚟嘅飲品，特點係烘米嘅醇香同淡淡嘅甜味。",
+   "oneLine": "用鍋底焦咗嘅飯煮出嚟嘅飲品——特點係烘米嘅醇香同淡淡嘅甜味。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "500毫升配鍋巴30公克",
    "rounds": "2泡",
@@ -11027,7 +11027,7 @@ window.TEAFaiDataYue = (function () {
  "herb-osmanthus": {
   "t": {
    "name": "桂花",
-   "oneLine": "桂花單獨沖嚟飲，杏桃咁嘅甜花香滿溢。",
+   "oneLine": "桂花單獨沖嚟飲——杏桃咁嘅甜花香滿溢。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花2公克（約2小匙）",
    "rounds": "3泡",
@@ -11047,7 +11047,7 @@ window.TEAFaiDataYue = (function () {
  "herb-tamarind": {
   "t": {
    "name": "羅望子",
-   "oneLine": "羅望子果肉沖水溶解，酸味喺前面，甜味喺後面。",
+   "oneLine": "羅望子果肉沖水溶解——酸味喺前面，甜味喺後面。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "500毫升配果肉10公克",
    "rounds": "2泡",
@@ -11067,7 +11067,7 @@ window.TEAFaiDataYue = (function () {
  "herb-violet": {
   "t": {
    "name": "紫花地丁",
-   "oneLine": "堇菜花晾乾沖嚟飲，紫色湯色加酸會變粉色。",
+   "oneLine": "堇菜花晾乾沖嚟飲——紫色湯色加酸會變粉色。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花2公克",
    "rounds": "3泡",
@@ -11087,7 +11087,7 @@ window.TEAFaiDataYue = (function () {
  "herb-iris": {
   "t": {
    "name": "鳶尾",
-   "oneLine": "鳶尾唔係平時用嚟泡茶嘅花，呢條只係百科記錄嚟嘅。",
+   "oneLine": "鳶尾唔係平時用嚟泡茶嘅花——呢條只係百科記錄嚟嘅。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花2公克",
    "rounds": "2泡",
@@ -11107,7 +11107,7 @@ window.TEAFaiDataYue = (function () {
  "herb-pansy": {
   "t": {
    "name": "三色堇",
-   "oneLine": "用食用栽培嘅三色堇花沖嚟飲，特色係顏色好玩，又有淡淡嘅香氣。",
+   "oneLine": "用食用栽培嘅三色堇花沖嚟飲——特色係顏色好玩，又有淡淡嘅香氣。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花2公克",
    "rounds": "3泡",
@@ -11127,7 +11127,7 @@ window.TEAFaiDataYue = (function () {
  "herb-freesia": {
   "t": {
    "name": "香雪蘭",
-   "oneLine": "香雪蘭唔係平時用嚟泡茶嘅花，呢條只係百科記錄嚟嘅。",
+   "oneLine": "香雪蘭唔係平時用嚟泡茶嘅花——呢條只係百科記錄嚟嘅。",
    "oxidation": "唔發酵 · 冇咖啡因",
    "ratioNote": "300毫升配花2公克",
    "rounds": "2泡",
