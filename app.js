@@ -1420,6 +1420,7 @@
   }
 
   function resetTimer(keepAdjust) {
+    stopTimerAlarm();
     stopTick();
     timer.running = false;
     timer.done = false;
@@ -1479,6 +1480,7 @@
 
   function startTimer() {
     if (timer.running) return;
+    stopTimerAlarm();
     if (timer.done) {
       timer.done = false;
       if (timer.steep < maxSteep()) timer.steep += 1;
@@ -1541,18 +1543,63 @@
     renderTimerText();
   }
 
-  /* ---- Web Audio: 은은한 종소리 ---- */
+  /* ---- Web Audio: 우림 타이머 완료음 ---- */
+  /* 완료음은 CHOI가 고른 Afternoon Tea 1번 편집본(timer-alarm.js, 약 20초,
+     페이드인 1.6초·페이드아웃 8초)입니다. 파일이 커서 첫 화면에서는 받지
+     않고 타이머를 시작할 때 한 번만 지연 로딩해 디코딩해 둡니다. 시작
+     버튼을 누른 시점에 오디오를 열어 두고 Wake Lock으로 화면 꺼짐을 막으므로
+     화면이 꺼진 상태에서도 완료음이 울립니다. 파일을 받지 못한 경우에만
+     아래 기존 캐논 합성음으로 대신 울립니다 (2026-12-20 교체). */
+  var alarmBuffer = null;
+  var alarmLoading = false;
+  var alarmSource = null;
+
+  function loadTimerAlarm() {
+    if (alarmBuffer || alarmLoading || !timer.audio) return;
+    alarmLoading = true;
+    var script = document.createElement("script");
+    script.src = "timer-alarm.js?v=1";
+    script.onload = function () {
+      try {
+        var data = window.TEAKIPEDIA_TIMER_ALARM || "";
+        var b64 = data.slice(data.indexOf(",") + 1);
+        var bin = window.atob(b64);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        var done = function (buffer) {
+          alarmBuffer = buffer;
+          alarmLoading = false;
+        };
+        var fail = function () { alarmLoading = false; };
+        var p = timer.audio.decodeAudioData(bytes.buffer, done, fail);
+        if (p && p.catch) p.catch(fail);
+      } catch (e) {
+        alarmLoading = false;
+      }
+    };
+    script.onerror = function () { alarmLoading = false; };
+    document.head.appendChild(script);
+  }
+
+  function stopTimerAlarm() {
+    if (!alarmSource) return;
+    try { alarmSource.stop(); } catch (e) {}
+    alarmSource = null;
+  }
+
   function unlockAudio() {
     try {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
       if (!timer.audio) timer.audio = new AC();
       if (timer.audio.state === "suspended") timer.audio.resume();
+      loadTimerAlarm();
     } catch (e) {}
   }
 
   function playChime(long) {
     if (timer.muted) return;
+    stopTimerAlarm();
     try {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
@@ -1560,6 +1607,28 @@
       var ctx = timer.audio;
       if (ctx.state === "suspended") ctx.resume();
       var now = ctx.currentTime + 0.03;
+
+      if (alarmBuffer) {
+        var source = ctx.createBufferSource();
+        var gain = ctx.createGain();
+        source.buffer = alarmBuffer;
+        gain.gain.setValueAtTime(1, now);
+        source.connect(gain);
+        gain.connect(ctx.destination);
+        alarmSource = source;
+        source.onended = function () {
+          if (alarmSource === source) alarmSource = null;
+        };
+        source.start(now);
+        if (!long) {
+          /* 알림음 미리듣기는 6초만 들려주고 서서히 줄입니다 */
+          gain.gain.setValueAtTime(1, now + 5);
+          gain.gain.linearRampToValueAtTime(0.0001, now + 6);
+          source.stop(now + 6.05);
+        }
+        return;
+      }
+      loadTimerAlarm();
 
       /* 리미터는 최대 출력 바로 아래에서만 잡습니다. 세게 걸면 커진 소리가
          다시 눌려 버립니다 (2026-12-10: 소리 3배 추가 상향에 맞춰 천장을 올림) */
@@ -1679,7 +1748,8 @@
       timer.muted = !timer.muted;
       storeSet(MUTE_KEY, timer.muted);
       renderMute();
-      if (!timer.muted) playChime();
+      if (timer.muted) stopTimerAlarm();
+      else playChime();
     });
 
     document.addEventListener("visibilitychange", function () {
