@@ -8984,6 +8984,8 @@
   function shopStatus(shop) {
     var clock = seoulClock();
     var span = (shop.hours || {})[DAY_KEYS[clock.day]];
+    /* 영업시간 정보가 아예 없는 매장은 휴무로 단정하지 않습니다 */
+    if (!span && !WEEK_ORDER.some(function (day) { return (shop.hours || {})[day]; })) return { key: "" };
     if (!span) return { key: "closedToday" };
     var m = /^(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})$/.exec(String(span));
     if (!m) return { key: "" };
@@ -9056,13 +9058,26 @@
       .join("");
   }
 
+  /* 입점 매장 카드 틀 — 홍콩티 기준 하나로 통일 (2026-12-21 CHOI 지시).
+     모든 입점 매장이 이 함수 하나로 그려지며, 구성·순서·표시 방식이 같다:
+     사진(최대 5장) → 배지·영업 상태 → 이름 → 지역·가까운 역 → 소개 →
+     대표메뉴(최대 10종, 2열) → 영업시간 → 메뉴판 사진 → 오시는 길 주소 →
+     네이버지도·카카오맵·구글맵 아이콘 버튼 → 전화번호.
+     매장별 실제 정보만 각자 것을 쓰고, 없는 정보는 그 칸만 비워 틀이 깨지지 않게 한다. */
   function shopCardHtml(shop) {
     var st = shopStatus(shop);
     var stateText = st.key ? t("shop." + st.key, st.time ? { time: st.time } : null) : "";
     var stateCls = st.key === "open" ? " is-open" : "";
     var name = l10n(shop.name);
-    var menu = shop.menus || [];
+    var menu = (shop.menus || []).slice(0, 10);
     var phone = shop.phone || null;
+    var regionLine = [l10n(shop.region), l10n(shop.near)].filter(Boolean).join(" · ");
+    var desc = l10n(shop.desc);
+    var address = l10n(shop.address);
+    var near = l10n(shop.near);
+    var hasHours = WEEK_ORDER.some(function (day) {
+      return (shop.hours || {})[day];
+    });
 
     var hoursRows = WEEK_ORDER.map(function (day) {
       var span = (shop.hours || {})[day];
@@ -9079,9 +9094,12 @@
     }).join("");
 
     var maps = shop.maps || {};
+    if (!maps.naver && !maps.kakao && !maps.google && shop.placeUrl) maps = { naver: shop.placeUrl };
     var mapLinks = mapAppLinks(maps);
 
-    var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 5);
+    var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : [])
+      .filter(Boolean)
+      .slice(0, 5);
     return (
       '<article class="shop-card" data-slug="' +
       esc(shop.slug) +
@@ -9120,37 +9138,33 @@
       '<b class="sc-name">' +
       esc(name) +
       "</b>" +
-      '<span class="sc-region">' +
-      esc(l10n(shop.region)) +
-      " · " +
-      esc(l10n(shop.near)) +
-      "</span>" +
-      '<p class="sc-desc">' +
-      linkify(esc(l10n(shop.desc))) +
-      "</p>" +
+      (regionLine ? '<span class="sc-region">' + esc(regionLine) + "</span>" : "") +
+      (desc ? '<p class="sc-desc">' + linkify(esc(desc)) + "</p>" : "") +
       (menu.length
-        ? '<div class="sc-signature" style="grid-template-rows:auto repeat(' + Math.ceil(menu.length / 2) + ',auto)"><h4 class="sc-menu-title">' + esc(t("shop.menu")) + "</h4>"
-        : '<div class="sc-signature">') +
-      menu
-        .map(function (m) {
-          return (
-            '<span class="sc-menu-item"><span>' +
-            esc(l10n(m.name)) +
-            "</span><b>" +
-            esc(m.price == null ? t("shop.priceUnknown") : won(m.price)) +
-            "</b></span>"
-          );
-        })
-        .join("") +
-      "</div>" +
+        ? '<div class="sc-signature" style="grid-template-rows:auto repeat(' +
+          Math.ceil(menu.length / 2) +
+          ',auto)"><h4 class="sc-menu-title">' +
+          esc(t("shop.menu")) +
+          "</h4>" +
+          menu
+            .map(function (m) {
+              return (
+                '<span class="sc-menu-item"><span>' +
+                esc(l10n(m.name)) +
+                "</span><b>" +
+                esc(m.price == null ? t("shop.priceUnknown") : won(m.price)) +
+                "</b></span>"
+              );
+            })
+            .join("") +
+          "</div>"
+        : "") +
       '<div class="sc-more" data-more="' +
       esc(shop.slug) +
       '">' +
-      "<h4>" +
-      esc(t("shop.hours")) +
-      "</h4><ul class=\"sc-hours\">" +
-      hoursRows +
-      "</ul>" +
+      (hasHours
+        ? "<h4>" + esc(t("shop.hours")) + '</h4><ul class="sc-hours">' + hoursRows + "</ul>"
+        : "") +
       (shop.hoursNote ? '<p class="sc-note">' + esc(l10n(shop.hoursNote)) + "</p>" : "") +
       (shop.menuPhoto
         ? "<h4>" +
@@ -9165,15 +9179,23 @@
           esc(t("shop.menuZoom")) +
           "</p>"
         : "") +
-      "<h4>" +
-      esc(t("shop.address")) +
-      "</h4><p class=\"sc-addr\">" +
-      esc(l10n(shop.address)) +
-      "<br />" +
-      esc(l10n(shop.near)) +
-      "</p>" +
+      (address || near
+        ? "<h4>" +
+          esc(t("shop.address")) +
+          '</h4><p class="sc-addr">' +
+          esc(address) +
+          (address && near ? "<br />" : "") +
+          esc(near) +
+          "</p>"
+        : "") +
       (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
-      (phone ? '<p class="sc-note">' + esc(phone.display) + "</p>" : "") +
+      (phone && phone.display
+        ? '<p class="sc-note">' +
+          (phone.tel
+            ? '<a href="tel:' + esc(phone.tel) + '">' + esc(phone.display) + "</a>"
+            : esc(phone.display)) +
+          "</p>"
+        : "") +
       "</div>" +
       "</article>"
     );
