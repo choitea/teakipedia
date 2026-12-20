@@ -1364,15 +1364,15 @@
   function rank() {
     return memberState().rank || 0;
   }
-  /* 개인 회원 이상 — 파트너 목록·지도 열람 */
+  /* 다우 회원 이상 — 파트너 목록·지도 열람 */
   function unlocked() {
     return rank() >= 1;
   }
-  /* 찻집 회원 이상 — 매장 정보·메뉴 업로드 */
+  /* 다실 회원 이상 — 매장 정보·메뉴 업로드 */
   function canUploadShop() {
     return rank() >= 2;
   }
-  /* 제조사 회원 — 자사 제품 업로드 */
+  /* 다원 회원 — 자사 제품 업로드 */
   function shopPhotoMax() {
     return canUploadProduct() ? 5 : 3;
   }
@@ -1549,7 +1549,7 @@
   }
 
   /* 소유자 전용 잠금 해제: 헤더 브랜드를 5번 연속 탭하면 코드 입력창이 열리고,
-     코드가 맞으면 이 기기에서 제조사 회원(전 권한)으로 고정됩니다.
+     코드가 맞으면 이 기기에서 다원 회원(전 권한)으로 고정됩니다.
      checkPurchases는 구매가 있을 때만 상태를 쓰므로 소유자 상태를 덮지 않습니다. */
   (function ownerUnlock() {
     try {
@@ -1592,8 +1592,8 @@
      보여 줍니다. 켜지면 파트너 목록이 잠기고 요금제에 구독 버튼이 붙습니다. */
 
   /* 소유자 전용 등급 테스트: 관리자 코드 인증된 기기에서만 회원 패널에
-     버튼이 보이고, 누를 때마다 무료 → 개인 → 찻집 → 제조사 순으로
-     로컬 등급이 바뀝니다. 결제 창·잠금 동작 테스트용이며, 제조사로
+     버튼이 보이고, 누를 때마다 비구독 회원 → 다우 회원 → 다실 회원 → 다원 회원 순으로
+     로컬 등급이 바뀝니다. 결제 창·잠금 동작 테스트용이며, 다원 회원으로
      돌아오면 소유자 고정 상태로 복원됩니다. 일반 사용자에게는 안 보입니다. */
   function isOwnerDevice() {
     try {
@@ -1604,14 +1604,14 @@
     return st.source === "owner" || st.source === "owner-test";
   }
   var GRADE_TEST_ORDER = ["none", "personal", "teahouse", "maker"];
-  var GRADE_TEST_LABEL = { none: "비구독", personal: "다우", teahouse: "다실", maker: "다원" };
+  var GRADE_TEST_LABEL = { none: "비구독 회원", personal: "다우 회원", teahouse: "다실 회원", maker: "다원 회원" };
   function gradeTestHtml() {
     if (!isOwnerDevice()) return "";
     var cur = memberState().plan;
     return (
       '<div class="lock-card" style="margin-top:12px"><h3>내 권한 스위치 (소유자 전용)</h3>' +
       "<p>현재 등급: <b>" + GRADE_TEST_LABEL[cur] + "</b>. 아래 버튼으로 내 권한을 바로 바꿀 수 있습니다. " +
-      "무료로 내리면 커뮤니티·내 기록 잠금과 구독 버튼이 보여 결제 창을 테스트할 수 있습니다.</p>" +
+      "비구독 회원으로 내리면 커뮤니티·내 기록 잠금과 구독 버튼이 보여 결제 창을 테스트할 수 있습니다.</p>" +
       '<div class="billing-toggle" role="group" aria-label="내 권한 스위치">' +
       GRADE_TEST_ORDER.map(function (plan) {
         return (
@@ -1648,7 +1648,7 @@
 
   /* 소유자 기기는 처음 한 번 비구독(무료) 상태로 시작해 잠금·구독 버튼·
      결제 창을 바로 테스트할 수 있게 합니다. 등급 테스트 버튼으로 바꾼
-     등급은 그대로 유지되며, 제조사로 되돌리면 소유자 고정으로 복원됩니다. */
+     등급은 그대로 유지되며, 다원 회원으로 되돌리면 소유자 고정으로 복원됩니다. */
   function applyGradeTestDefault() {
     if (!isOwnerDevice()) return;
     var flag = null;
@@ -2198,7 +2198,7 @@
     renderPartnerMap();
   }
 
-  /* ---------------- 찻집 회원 · 제조사 회원 업로드 ---------------- */
+  /* ---------------- 다실 회원 · 다원 회원 업로드 ---------------- */
   function renderUploads() {
     var mount = $("#bizMount");
     if (!mount) return;
