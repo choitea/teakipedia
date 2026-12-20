@@ -2637,6 +2637,7 @@ html[lang="zh-TW"] .quiz-q {
 
 .sc-maps {
   display: flex;
+  justify-content: flex-end;
   gap: 16px;
   margin-top: 10px;
 }
