@@ -11368,9 +11368,8 @@
             "</b><em>" +
             esc(t("apply.planMonthly", { price: wonPlain(plan.price) })) +
             "</em></span>" +
-            '<span class="plan-sum">' +
-            esc(l10n(plan.summary)) +
-            "</span><ul>" +
+            (l10n(plan.summary) ? '<span class="plan-sum">' + esc(l10n(plan.summary)) + "</span>" : "") +
+            "<ul>" +
             (plan.features || [])
               .map(function (f) {
                 return "<li>" + esc(l10n(f)) + "</li>";

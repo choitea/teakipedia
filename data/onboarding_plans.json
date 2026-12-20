@@ -1,356 +1,739 @@
 {
- "version": 3,
- "updated": "2026-12-02",
- "currency": "KRW",
- "billing": "monthly",
- "_editGuide": {
-  "ko": "입점·회원 등급 문구는 이 파일만 고치면 앱에 바로 반영됩니다. plans[].price 에 월 금액(원)을, features 에 혜택 문구를 넣으세요. 오픈 무료 기간에는 promotion.active 를 true 로 두고 text 를 채우면 신청 화면 상단에 무료 안내가 표시됩니다. 계좌번호·개인 전화번호는 이 파일에 넣지 않습니다.",
-  "en": "Edit only this file to change listing and membership wording. Set plans[].price in KRW per month and write benefits in features. During the free launch period keep promotion.active true with text filled so the free notice shows at the top of the application sheet. Never put bank account numbers or personal phone numbers in this file."
- },
- "title": {
-  "ko": "회원 등급 · 입점 안내",
-  "en": "Membership and listing",
-  "zh-CN": "会员等级 · 入驻说明",
-  "zh-TW": "會員等級 · 入駐說明",
-  "ja": "会員ランク・入店のご案内",
-  "yue": "會員等級 · 入駐介紹"
- },
- "lead": {
-  "ko": "입점 신청은 무료입니다. 아래 세 등급은 Google Play 정기구독으로 이용할 수 있으며, 신청서를 보내 주시면 확인 뒤 연락드립니다.",
-  "en": "Applying is free. The three tiers below are available as Google Play subscriptions; send the form and we will get back to you after a check.",
-  "zh-CN": "入驻申请免费。以下三个等级可通过 Google Play 订阅使用，发送申请表后我们会确认并联系您。",
-  "zh-TW": "入駐申請免費。以下三個等級可透過 Google Play 訂閱使用，發送申請表後我們會確認並聯繫您。",
-  "ja": "入店申請は無料です。下の3ランクは Google Play の定期購読でご利用いただけます。申請書をお送りいただければ確認後にご連絡します。",
-  "yue": "申請入駐係免費。下面三個等級可以用 Google Play 訂閱，send 張申請表過嚟，我哋睇完會搵你。"
- },
- "vatNote": {
-  "ko": "표시 금액은 부가세 별도입니다.",
-  "en": "Prices exclude VAT.",
-  "zh-CN": "所示金额不含增值税。",
-  "zh-TW": "所示金額不含營業稅。",
-  "ja": "表示金額は税別です。",
-  "yue": "價錢未計稅。"
- },
- "plans": [
-  {
-   "id": "personal",
-   "name": {
-    "ko": "다우 회원",
-    "en": "Tea Friend",
-    "zh-CN": "茶友会员",
-    "zh-TW": "茶友會員",
-    "ja": "茶友会員",
-    "yue": "茶友會員"
-   },
-   "price": 1900,
-   "period": {
-    "ko": "월",
-    "en": "per month",
-    "zh-CN": "每月",
-    "zh-TW": "每月",
-    "ja": "月額",
-    "yue": "每月"
-   },
-   "summary": {
-    "ko": "커뮤니티, 입점 파트너 지도·정보·메뉴 열람",
-    "en": "Community, partner map, info and menus",
-    "zh-CN": "社区，入驻合作方地图·信息·菜单",
-    "zh-TW": "社區，入駐合作方地圖·資訊·菜單",
-    "ja": "コミュニティ、入店パートナーの地図・情報・メニュー",
-    "yue": "社區，入駐夥伴地圖·資料·菜單"
-   },
-   "features": [
+  "version": 3,
+  "updated": "2026-12-21",
+  "currency": "KRW",
+  "billing": "monthly",
+  "_editGuide": {
+    "ko": "입점·회원 등급 문구는 이 파일만 고치면 앱에 바로 반영됩니다. plans[].price 에 월 금액(원)을, features 에 혜택 문구를 넣으세요. 오픈 무료 기간에는 promotion.active 를 true 로 두고 text 를 채우면 신청 화면 상단에 무료 안내가 표시됩니다. 계좌번호·개인 전화번호는 이 파일에 넣지 않습니다.",
+    "en": "Edit only this file to change listing and membership wording. Set plans[].price in KRW per month and write benefits in features. During the free launch period keep promotion.active true with text filled so the free notice shows at the top of the application sheet. Never put bank account numbers or personal phone numbers in this file."
+  },
+  "title": {
+    "ko": "회원 등급 · 입점 안내",
+    "en": "Membership and listing",
+    "zh-CN": "会员等级 · 入驻说明",
+    "zh-TW": "會員等級 · 入駐說明",
+    "ja": "会員ランク・入店のご案内",
+    "yue": "會員等級 · 入駐介紹"
+  },
+  "lead": {
+    "ko": "입점 신청은 무료입니다. 아래 세 등급은 Google Play 정기구독으로 이용할 수 있으며, 신청서를 보내 주시면 확인 뒤 연락드립니다.",
+    "en": "Applying is free. The three tiers below are available as Google Play subscriptions; send the form and we will get back to you after a check.",
+    "zh-CN": "入驻申请免费。以下三个等级可通过 Google Play 订阅使用，发送申请表后我们会确认并联系您。",
+    "zh-TW": "入駐申請免費。以下三個等級可透過 Google Play 訂閱使用，發送申請表後我們會確認並聯繫您。",
+    "ja": "入店申請は無料です。下の3ランクは Google Play の定期購読でご利用いただけます。申請書をお送りいただければ確認後にご連絡します。",
+    "yue": "申請入駐係免費。下面三個等級可以用 Google Play 訂閱，send 張申請表過嚟，我哋睇完會搵你。"
+  },
+  "vatNote": {
+    "ko": "표시 금액은 부가세 별도입니다.",
+    "en": "Prices exclude VAT.",
+    "zh-CN": "所示金额不含增值税。",
+    "zh-TW": "所示金額不含營業稅。",
+    "ja": "表示金額は税別です。",
+    "yue": "價錢未計稅。"
+  },
+  "plans": [
     {
-     "ko": "커뮤니티 글 읽기와 쓰기",
-     "en": "Read and post in the community",
-     "zh-CN": "在社区阅读和发帖",
-     "zh-TW": "在社區閱讀和發帖",
-     "ja": "コミュニティの閲覧と投稿",
-     "yue": "喺社區睇同出帖"
+      "id": "personal",
+      "name": {
+        "ko": "다우 회원",
+        "en": "Tea Friend",
+        "zh-CN": "茶友会员",
+        "zh-TW": "茶友會員",
+        "ja": "茶友会員",
+        "yue": "茶友會員"
+      },
+      "price": 1900,
+      "period": {
+        "ko": "월",
+        "en": "per month",
+        "zh-CN": "每月",
+        "zh-TW": "每月",
+        "ja": "月額",
+        "yue": "每月"
+      },
+      "summary": {},
+      "features": [
+        {
+          "ko": "찻잎 카드 저장 가능",
+          "en": "Save tea leaf cards",
+          "zh-CN": "可保存茶叶卡片",
+          "zh-TW": "可儲存茶葉卡片",
+          "ja": "茶葉カードを保存可能",
+          "hi": "चाय पत्ती कार्ड सहेज सकते हैं",
+          "si": "තේ කොළ කාඩ්පත සුරැකිය හැකිය",
+          "vi": "Có thể lưu thẻ lá trà",
+          "th": "สามารถบันทึกการ์ดใบชาได้",
+          "my": "လက်ဖက်ရွက်ကတ်များကို သိမ်းဆည်းနိုင်ပါသည်",
+          "km": "អាចរក្សាទុកកាតស្លឹកតែបាន",
+          "ind": "Dapat menyimpan kartu daun teh",
+          "ms": "Boleh menyimpan kad daun teh",
+          "tl": "Maaaring i-save ang mga card ng dahon ng tsaa",
+          "bn": "চা পাতার কার্ড সংরক্ষণ করা যাবে",
+          "ar": "يمكن حفظ بطاقات أوراق الشاي",
+          "he": "ניתן לשמור כרטיסי עלי תה",
+          "tur": "Çay yaprağı kartlarını kaydedebilirsiniz",
+          "mn": "Цайны навчны картыг хадгалах боломжтой",
+          "sw": "Unaweza kuhifadhi kadi za majani ya chai",
+          "fr": "Vous pouvez enregistrer des cartes de feuilles de thé",
+          "es": "Puedes guardar tarjetas de hojas de té",
+          "pt": "Pode guardar cartões de folhas de chá",
+          "ru": "Вы можете сохранять карточки чайных листьев",
+          "it": "Puoi salvare schede delle foglie di tè",
+          "de": "Teeblatt-Karten speichern",
+          "nl": "Theebladkaarten opslaan",
+          "pl": "Zapisywanie kart liści herbaty",
+          "sv": "Spara tebladskort",
+          "da": "Gem tebladskort",
+          "fi": "Teenlehtikorttien tallentaminen",
+          "yue": "可儲存茶葉卡"
+        },
+        {
+          "ko": "커뮤니티 사용 가능",
+          "en": "Community available",
+          "zh-CN": "可使用社区",
+          "zh-TW": "可使用社群",
+          "ja": "コミュニティを利用可能",
+          "hi": "समुदाय का उपयोग कर सकते हैं",
+          "si": "ප්‍රජාව භාවිත කළ හැකිය",
+          "vi": "Có thể dùng cộng đồng",
+          "th": "สามารถใช้ชุมชนได้",
+          "my": "အသိုင်းအဝိုင်းကို အသုံးပြုနိုင်ပါသည်",
+          "km": "អាចប្រើសហគមន៍បាន",
+          "ind": "Dapat menggunakan komunitas",
+          "ms": "Boleh menggunakan komuniti",
+          "tl": "Maaaring gamitin ang komunidad",
+          "bn": "কমিউনিটি ব্যবহার করা যাবে",
+          "ar": "يمكن استخدام المجتمع",
+          "he": "ניתן להשתמש בקהילה",
+          "tur": "Topluluğu kullanabilirsiniz",
+          "mn": "Нийгэмлэгийг ашиглах боломжтой",
+          "sw": "Unaweza kutumia jumuiya",
+          "fr": "Vous pouvez utiliser la communauté",
+          "es": "Puedes usar la comunidad",
+          "pt": "Pode usar a comunidade",
+          "ru": "Вы можете пользоваться сообществом",
+          "it": "Puoi usare la community",
+          "de": "Community verfügbar",
+          "nl": "Community beschikbaar",
+          "pl": "Społeczność dostępna",
+          "sv": "Community tillgänglig",
+          "da": "Fællesskab tilgængeligt",
+          "fi": "Yhteisö käytettävissä",
+          "yue": "可使用社群"
+        },
+        {
+          "ko": "차 시음 기록 (리뷰) 작성 가능",
+          "en": "Write tea tasting records (reviews)",
+          "zh-CN": "可撰写品茶记录（评价）",
+          "zh-TW": "可撰寫品茶記錄（評價）",
+          "ja": "お茶の試飲記録（レビュー）を作成可能",
+          "hi": "चाय चखने का रिकॉर्ड (समीक्षा) लिख सकते हैं",
+          "si": "තේ රස බැලීමේ වාර්තාව (සමාලෝචනය) ලිවිය හැකිය",
+          "vi": "Có thể viết hồ sơ nếm trà (đánh giá)",
+          "th": "สามารถเขียนบันทึกการชิมชา (รีวิว) ได้",
+          "my": "လက်ဖက်ရည် မြည်းစမ်းမှတ်တမ်း (သုံးသပ်ချက်) ရေးသားနိုင်ပါသည်",
+          "km": "អាចសរសេរកំណត់ត្រាភ្លក់តែ (ការវាយតម្លៃ) បាន",
+          "ind": "Dapat menulis catatan mencicipi teh (ulasan)",
+          "ms": "Boleh menulis rekod merasa teh (ulasan)",
+          "tl": "Maaaring sumulat ng mga tala sa pagtikim ng tsaa (review)",
+          "bn": "চা আস্বাদনের রেকর্ড (রিভিউ) লেখা যাবে",
+          "ar": "يمكن كتابة سجلات تذوق الشاي (مراجعات)",
+          "he": "ניתן לכתוב רישומי טעימת תה (ביקורות)",
+          "tur": "Çay tadım kayıtları (yorumları) yazabilirsiniz",
+          "mn": "Цай амталсан бүртгэл (сэтгэгдэл) бичих боломжтой",
+          "sw": "Unaweza kuandika kumbukumbu za kuonja chai (maoni)",
+          "fr": "Vous pouvez rédiger des notes de dégustation de thé (avis)",
+          "es": "Puedes escribir registros de cata de té (reseñas)",
+          "pt": "Pode escrever registos de degustação de chá (avaliações)",
+          "ru": "Вы можете писать записи о дегустации чая (отзывы)",
+          "it": "Puoi scrivere note di degustazione del tè (recensioni)",
+          "de": "Tee-Verkostungsaufzeichnungen (Bewertungen) schreiben",
+          "nl": "Theeproeverijverslagen (recensies) schrijven",
+          "pl": "Pisanie zapisów degustacji herbaty (recenzji)",
+          "sv": "Skriva teprovningsanteckningar (recensioner)",
+          "da": "Skriv tesmagningsoptegnelser (anmeldelser)",
+          "fi": "Teemaistelumuiistiinpanojen (arvostelujen) kirjoittaminen",
+          "yue": "可撰寫品茶記錄（評價）"
+        },
+        {
+          "ko": "관능 평가표 작성 가능",
+          "en": "Fill in the sensory evaluation chart",
+          "zh-CN": "可填写感官评价表",
+          "zh-TW": "可填寫感官評價表",
+          "ja": "官能評価表を作成可能",
+          "hi": "संवेदी मूल्यांकन तालिका बना सकते हैं",
+          "si": "සංවේදී ඇගයීම් වගුව සකස් කළ හැකිය",
+          "vi": "Có thể lập bảng đánh giá cảm quan",
+          "th": "สามารถจัดทำตารางประเมินทางประสาทสัมผัสได้",
+          "my": "အာရုံခံအကဲဖြတ်ဇယားများ ရေးသားနိုင်ပါသည်",
+          "km": "អាចបំពេញតារាងវាយតម្លៃតាមអារម្មណ៍បាន",
+          "ind": "Dapat membuat bagan evaluasi sensorik",
+          "ms": "Boleh membuat carta penilaian deria",
+          "tl": "Maaaring gumawa ng sensory evaluation chart",
+          "bn": "সংবেদনশীল মূল্যায়ন চার্ট তৈরি করা যাবে",
+          "ar": "يمكن إعداد جدول التقييم الحسي",
+          "he": "ניתן ליצור טבלת הערכה חושית",
+          "tur": "Duyusal değerlendirme tablosu oluşturabilirsiniz",
+          "mn": "Мэдрэхүйн үнэлгээний хүснэгт үүсгэх боломжтой",
+          "sw": "Unaweza kuunda jedwali la tathmini ya hisi",
+          "fr": "Vous pouvez créer un tableau d’évaluation sensorielle",
+          "es": "Puedes crear una tabla de evaluación sensorial",
+          "pt": "Pode criar um quadro de avaliação sensorial",
+          "ru": "Вы можете создавать таблицу сенсорной оценки",
+          "it": "Puoi creare una tabella di valutazione sensoriale",
+          "de": "Sensorik-Bewertungsdiagramm ausfüllen",
+          "nl": "Sensorisch beoordelingsschema invullen",
+          "pl": "Wypełnianie wykresu oceny sensorycznej",
+          "sv": "Fylla i sensoriskt bedömningsdiagram",
+          "da": "Udfyld sensorisk vurderingsdiagram",
+          "fi": "Aistinvaraisen arviointikaavion täyttäminen",
+          "yue": "可填寫感官評價表"
+        },
+        {
+          "ko": "찻집 (다실 회원, 다원 회원) 검색 가능",
+          "en": "Search tea houses (Tea Room and Tea Garden members)",
+          "zh-CN": "可搜索茶馆（茶室会员、茶园会员）",
+          "zh-TW": "可搜尋茶館（茶室會員、茶園會員）",
+          "ja": "茶館（茶室会員、茶園会員）を検索可能",
+          "hi": "चायघर (चाय कक्ष सदस्य, चाय बागान सदस्य) खोज सकते हैं",
+          "si": "තේ නිවස (තේ කාමර සාමාජික, තේ උයන සාමාජික) සෙවිය හැකිය",
+          "vi": "Có thể tìm kiếm quán trà (thành viên Phòng Trà, thành viên Vườn Trà)",
+          "th": "สามารถค้นหาร้านชา (สมาชิกห้องชา สมาชิกสวนชา) ได้",
+          "my": "လက်ဖက်ရည်ဆိုင်များ (Tea Room အဖွဲ့ဝင်များ၊ Tea Garden အဖွဲ့ဝင်များ) ကို ရှာဖွေနိုင်ပါသည်",
+          "km": "អាចស្វែងរកហាងតែ (សមាជិក Tea Room, សមាជិក Tea Garden) បាន",
+          "ind": "Dapat mencari kedai teh (anggota Tea Room, anggota Tea Garden)",
+          "ms": "Boleh mencari kedai teh (ahli Tea Room, ahli Tea Garden)",
+          "tl": "Maaaring maghanap ng mga tea house (miyembro ng Tea Room, miyembro ng Tea Garden)",
+          "bn": "চায়ের দোকান (Tea Room সদস্য, Tea Garden সদস্য) অনুসন্ধান করা যাবে",
+          "ar": "يمكن البحث عن بيوت الشاي (أعضاء Tea Room، أعضاء Tea Garden)",
+          "he": "ניתן לחפש בתי תה (חברי Tea Room, חברי Tea Garden)",
+          "tur": "Çayevlerini (Çay Odası üyeleri, Çay Bahçesi üyeleri) arayabilirsiniz",
+          "mn": "Цайны газруудыг (Цайны өрөө гишүүд, Цайны цэцэрлэг гишүүд) хайх боломжтой",
+          "sw": "Unaweza kutafuta maduka ya chai (wanachama wa Tea Room, wanachama wa Tea Garden)",
+          "fr": "Vous pouvez rechercher des maisons de thé (membres Tea Room, membres Tea Garden)",
+          "es": "Puedes buscar casas de té (miembros Tea Room, miembros Tea Garden)",
+          "pt": "Pode pesquisar casas de chá (membros Tea Room, membros Tea Garden)",
+          "ru": "Вы можете искать чайные дома (участники Tea Room, участники Tea Garden)",
+          "it": "Puoi cercare case da tè (membri Tea Room, membri Tea Garden)",
+          "de": "Teestuben (Tea-Room- und Tea-Garden-Mitglieder) suchen",
+          "nl": "Theehuizen (Tea Room- en Tea Garden-leden) zoeken",
+          "pl": "Wyszukiwanie herbaciarni (członków Tea Room i Tea Garden)",
+          "sv": "Söka tehus (Tea Room- och Tea Garden-medlemmar)",
+          "da": "Søg tehuse (Tea Room- og Tea Garden-medlemmer)",
+          "fi": "Teehuoneiden (Tea Room- ja Tea Garden -jäsenet) hakeminen",
+          "yue": "可搜尋茶館（茶室會員、茶園會員）"
+        },
+        {
+          "ko": "차 백과 DB, 티백, 완제품 검색 및 찻잎 포장지 번역 스마트 카메라 하루 5회 무료 사용 가능",
+          "en": "Smart Camera for searching the tea encyclopedia DB, tea bags, and finished products and translating tea leaf packaging: free to use 5 times per day",
+          "zh-CN": "可免费使用智能相机，每天5次，用于搜索茶叶百科数据库、茶包、成品并翻译茶叶包装",
+          "zh-TW": "可免費使用智慧相機，每天5次，用於搜尋茶葉百科資料庫、茶包、成品並翻譯茶葉包裝",
+          "ja": "茶百科DB、ティーバッグ、完成品の検索および茶葉パッケージ翻訳スマートカメラを1日5回無料で利用可能",
+          "hi": "चाय विश्वकोश DB, टी बैग, तैयार उत्पादों की खोज और चाय पत्ती पैकेजिंग अनुवाद स्मार्ट कैमरा दिन में 5 बार मुफ़्त उपयोग कर सकते हैं",
+          "si": "තේ විශ්වකෝෂ DB, තේ බෑග්, නිමි නිෂ්පාදන සෙවීම සහ තේ කොළ ඇසුරුම් පරිවර්තන ස්මාර්ට් කැමරාව දිනකට 5 වරක් නොමිලේ භාවිත කළ හැකිය",
+          "vi": "Có thể dùng miễn phí máy ảnh thông minh 5 lần/ngày để tìm kiếm cơ sở dữ liệu bách khoa trà, túi trà, sản phẩm hoàn thiện và dịch bao bì lá trà",
+          "th": "สามารถใช้กล้องอัจฉริยะฟรีวันละ 5 ครั้ง เพื่อค้นหาฐานข้อมูลสารานุกรมชา ถุงชา ผลิตภัณฑ์สำเร็จรูป และแปลบรรจุภัณฑ์ใบชาได้",
+          "my": "လက်ဖက်ရည် စွယ်စုံကျမ်း DB၊ လက်ဖက်ရည်အိတ်နှင့် အသင့်ထုပ်ပိုးထားသော ထုတ်ကုန်များကို ရှာဖွေခြင်းနှင့် လက်ဖက်ရွက်ထုပ်ပိုးမှု ဘာသာပြန် စမတ်ကင်မရာကို တစ်နေ့လျှင် 5 ကြိမ် အခမဲ့ အသုံးပြုနိုင်ပါသည်",
+          "km": "អាចប្រើការស្វែងរកក្នុង DB សព្វវចនាធិប្បាយតែ កញ្ចប់តែ និងផលិតផលសម្រេច និងកាមេរ៉ាឆ្លាតវៃបកប្រែការវេចខ្ចប់ស្លឹកតែដោយឥតគិតថ្លៃ 5 ដងក្នុងមួយថ្ងៃបាន",
+          "ind": "Dapat menggunakan pencarian DB ensiklopedia teh, kantong teh, dan produk jadi serta kamera pintar penerjemah kemasan daun teh secara gratis 5 kali sehari",
+          "ms": "Boleh menggunakan carian DB ensiklopedia teh, uncang teh dan produk siap serta kamera pintar penterjemah pembungkusan daun teh secara percuma 5 kali sehari",
+          "tl": "Maaaring gamitin nang libre nang 5 beses bawat araw ang paghahanap sa DB ng ensiklopedya ng tsaa, tea bag, at tapos na produkto at ang smart camera na nagsasalin ng packaging ng dahon ng tsaa",
+          "bn": "চায়ের বিশ্বকোষ DB, টি ব্যাগ ও তৈরি পণ্য অনুসন্ধান এবং চা পাতার প্যাকেজিং অনুবাদকারী স্মার্ট ক্যামেরা প্রতিদিন 5 বার বিনামূল্যে ব্যবহার করা যাবে",
+          "ar": "يمكن استخدام البحث في قاعدة بيانات موسوعة الشاي وأكياس الشاي والمنتجات الجاهزة والكاميرا الذكية لترجمة عبوات أوراق الشاي مجانًا 5 مرات يوميًا",
+          "he": "ניתן להשתמש בחיפוש ב-DB של אנציקלופדיית התה, שקיות תה ומוצרים מוגמרים ובמצלמה החכמה לתרגום אריזות עלי תה בחינם 5 פעמים ביום",
+          "tur": "Çay ansiklopedisi veritabanında, çay poşetlerinde ve hazır ürünlerde arama yapma ve çay yaprağı ambalajını çeviren akıllı kamerayı günde 5 kez ücretsiz kullanabilirsiniz",
+          "mn": "Цайны нэвтэрхий толийн мэдээллийн сан, ууттай цай, бэлэн бүтээгдэхүүн хайх болон цайны навчны сав баглааг орчуулдаг ухаалаг камерыг өдөрт 5 удаа үнэгүй ашиглах боломжтой",
+          "sw": "Unaweza kutafuta katika hifadhidata ya ensaiklopidia ya chai, mifuko ya chai na bidhaa zilizokamilika, na kutumia kamera mahiri inayotafsiri vifungashio vya majani ya chai mara 5 kwa siku bila malipo",
+          "fr": "Vous pouvez rechercher dans la base de données de l’encyclopédie du thé, les sachets de thé et les produits finis, et utiliser gratuitement 5 fois par jour l’appareil photo intelligent qui traduit les emballages de feuilles de thé",
+          "es": "Puedes buscar en la base de datos de la enciclopedia del té, bolsitas de té y productos terminados, y usar gratis 5 veces al día la cámara inteligente que traduce envases de hojas de té",
+          "pt": "Pode pesquisar na base de dados da enciclopédia do chá, saquinhos de chá e produtos acabados, e usar gratuitamente 5 vezes por dia a câmera inteligente que traduz embalagens de folhas de chá",
+          "ru": "Вы можете искать по базе данных энциклопедии чая, чайным пакетикам и готовой продукции и бесплатно пользоваться умной камерой, переводящей упаковку чайных листьев, 5 раз в день",
+          "it": "Puoi cercare nel database dell’enciclopedia del tè, bustine di tè e prodotti finiti, e usare gratuitamente 5 volte al giorno la fotocamera intelligente che traduce le confezioni di foglie di tè",
+          "de": "Smart Camera zum Suchen in der Tee-Enzyklopädie-Datenbank, nach Teebeuteln und Fertigprodukten sowie zum Übersetzen von Teeblatt-Verpackungen: 5× pro Tag kostenlos verfügbar",
+          "nl": "Smart Camera om te zoeken in de thee-encyclopediedatabase, naar theezakjes en afgewerkte producten en om theebladverpakkingen te vertalen: 5× per dag gratis beschikbaar",
+          "pl": "Smart Camera do wyszukiwania w bazie encyklopedii herbaty, torebek herbaty i gotowych produktów oraz tłumaczenia opakowań liści herbaty: 5× dziennie za darmo",
+          "sv": "Smart Camera för att söka i teencyklopedins databas, efter tepåsar och färdiga produkter samt översätta tebladsförpackningar: 5× per dag gratis",
+          "da": "Smart Camera til at søge i teencyklopædiens database, efter teposer og færdige produkter samt oversætte tebladsemballage: 5× om dagen gratis",
+          "fi": "Smart Camera teetietosanakirjan tietokannan, teepussien ja valmiiden tuotteiden hakuun sekä teenlehtipakkausten kääntämiseen: 5× päivässä ilmaiseksi",
+          "yue": "可免費使用智能相機，每日5次，搜尋茶百科資料庫、茶包、成品及翻譯茶葉包裝"
+        },
+        {
+          "ko": "(비구독 회원의 권한을 포함합니다.)",
+          "en": "(Includes non-subscriber member benefits.)",
+          "zh-CN": "（包含非订阅会员的权限。）",
+          "zh-TW": "（包含非訂閱會員的權限。）",
+          "ja": "（非購読会員の権限を含みます。）",
+          "hi": "(गैर-सदस्यता वाले सदस्य के अधिकार शामिल हैं।)",
+          "si": "(දායක නොවන සාමාජිකයාගේ අයිතිවාසිකම් ඇතුළත් වේ.)",
+          "vi": "(Bao gồm quyền của thành viên không đăng ký.)",
+          "th": "(รวมสิทธิ์ของสมาชิกที่ไม่ได้สมัครสมาชิก)",
+          "my": "(စာရင်းမသွင်းထားသော အဖွဲ့ဝင်၏ အခွင့်အရေးများ ပါဝင်ပါသည်။)",
+          "km": "(រួមបញ្ចូលសិទ្ធិរបស់សមាជិកដែលមិនបានជាវ។)",
+          "ind": "(Termasuk hak anggota non-pelanggan.)",
+          "ms": "(Termasuk hak ahli bukan pelanggan.)",
+          "tl": "(Kasama ang mga karapatan ng miyembrong hindi subscriber.)",
+          "bn": "(অ-গ্রাহক সদস্যের অধিকার অন্তর্ভুক্ত।)",
+          "ar": "(يشمل حقوق العضو غير المشترك.)",
+          "he": "(כולל את זכויות החבר שאינו מנוי.)",
+          "tur": "(Abone olmayan üyenin yetkilerini içerir.)",
+          "mn": "(Захиалгагүй гишүүний эрхийг багтаана.)",
+          "sw": "(Inajumuisha haki za mwanachama asiye na usajili.)",
+          "fr": "(Inclut les droits des membres non abonnés.)",
+          "es": "(Incluye los derechos de los miembros no suscriptores.)",
+          "pt": "(Inclui os direitos dos membros não assinantes.)",
+          "ru": "(Включает права участника без подписки.)",
+          "it": "(Include i diritti dei membri non abbonati.)",
+          "de": "(Enthält die Vorteile für Mitglieder ohne Abonnement.)",
+          "nl": "(Inclusief de voordelen voor leden zonder abonnement.)",
+          "pl": "(Obejmuje uprawnienia członków bez subskrypcji.)",
+          "sv": "(Inkluderar förmånerna för medlemmar utan prenumeration.)",
+          "da": "(Inkluderer fordelene for medlemmer uden abonnement.)",
+          "fi": "(Sisältää ei-tilaajajäsenten edut.)",
+          "yue": "（包括非訂閱會員嘅權限。）"
+        }
+      ]
     },
     {
-     "ko": "입점 파트너 지도·정보·메뉴 열람",
-     "en": "Partner maps, shop info and menus",
-     "zh-CN": "查看入驻合作方地图·信息·菜单",
-     "zh-TW": "查看入駐合作方地圖·資訊·菜單",
-     "ja": "入店パートナーの地図・情報・メニュー閲覧",
-     "yue": "睇入駐夥伴地圖·資料·菜單"
+      "id": "teahouse",
+      "name": {
+        "ko": "다실 회원",
+        "en": "Tea Room",
+        "zh-CN": "茶室会员",
+        "zh-TW": "茶室會員",
+        "ja": "茶室会員",
+        "yue": "茶室會員"
+      },
+      "price": 11900,
+      "period": {
+        "ko": "월",
+        "en": "per month",
+        "zh-CN": "每月",
+        "zh-TW": "每月",
+        "ja": "月額",
+        "yue": "每月"
+      },
+      "summary": {},
+      "features": [
+        {
+          "ko": "내 매장 위치, 사진, 메뉴, 기타 사항을 지도에 등록 가능",
+          "en": "Register my shop's location, photos, menu, and other details on the map",
+          "zh-CN": "可在地图上登记我的店铺位置、照片、菜单及其他信息",
+          "zh-TW": "可在地圖上登記我的店舖位置、照片、菜單及其他資訊",
+          "ja": "自分の店舗の位置、写真、メニュー、その他事項を地図に登録可能",
+          "hi": "अपनी दुकान का स्थान, फोटो, मेनू और अन्य विवरण मानचित्र पर दर्ज कर सकते हैं",
+          "si": "මගේ වෙළඳසැලේ පිහිටීම, ඡායාරූප, මෙනුව සහ අනෙකුත් කරුණු සිතියමේ ලියාපදිංචි කළ හැකිය",
+          "vi": "Có thể đăng ký vị trí, ảnh, thực đơn và các thông tin khác của cửa hàng của tôi trên bản đồ",
+          "th": "สามารถลงทะเบียนตำแหน่ง รูปภาพ เมนู และรายละเอียดอื่น ๆ ของร้านของฉันบนแผนที่ได้",
+          "my": "ကျွန်ုပ်၏ဆိုင် တည်နေရာ၊ ဓာတ်ပုံများ၊ မီနူးနှင့် အခြားအသေးစိတ်အချက်အလက်များကို မြေပုံပေါ်တွင် မှတ်ပုံတင်နိုင်ပါသည်",
+          "km": "អាចចុះឈ្មោះទីតាំងហាង រូបថត ម៉ឺនុយ និងព័ត៌មានផ្សេងទៀតរបស់ខ្ញុំនៅលើផែនទីបាន",
+          "ind": "Dapat mendaftarkan lokasi, foto, menu, dan detail lain toko saya di peta",
+          "ms": "Boleh mendaftarkan lokasi, foto, menu dan butiran lain kedai saya pada peta",
+          "tl": "Maaaring irehistro sa mapa ang lokasyon, mga larawan, menu, at iba pang detalye ng aking tindahan",
+          "bn": "আমার দোকানের অবস্থান, ছবি, মেনু ও অন্যান্য বিবরণ মানচিত্রে নিবন্ধন করা যাবে",
+          "ar": "يمكن تسجيل موقع متجري وصوره وقائمته وتفاصيل أخرى على الخريطة",
+          "he": "ניתן לרשום במפה את מיקום החנות שלי, תמונות, תפריט ופרטים נוספים",
+          "tur": "Mağazanızın konumunu, fotoğraflarını, menüsünü ve diğer bilgilerini haritaya kaydedebilirsiniz",
+          "mn": "Өөрийн дэлгүүрийн байршил, зураг, цэс болон бусад мэдээллийг газрын зурагт бүртгэх боломжтой",
+          "sw": "Unaweza kusajili eneo, picha, menyu na maelezo mengine ya duka lako kwenye ramani",
+          "fr": "Vous pouvez enregistrer l’emplacement, les photos, le menu et d’autres informations de votre boutique sur la carte",
+          "es": "Puedes registrar la ubicación, fotos, menú y otros datos de tu tienda en el mapa",
+          "pt": "Pode registar a localização, fotos, menu e outras informações da sua loja no mapa",
+          "ru": "Вы можете зарегистрировать местоположение, фотографии, меню и другие сведения о своём магазине на карте",
+          "it": "Puoi registrare posizione, foto, menu e altre informazioni del tuo negozio sulla mappa",
+          "de": "Standort, Fotos, Menü und weitere Details meines Geschäfts auf der Karte eintragen",
+          "nl": "Locatie, foto's, menu en andere gegevens van mijn zaak op de kaart registreren",
+          "pl": "Rejestrowanie na mapie lokalizacji, zdjęć, menu i innych szczegółów mojego lokalu",
+          "sv": "Registrera min butiks plats, foton, meny och andra uppgifter på kartan",
+          "da": "Registrer min butiks placering, fotos, menu og andre oplysninger på kortet",
+          "fi": "Liikkeeni sijainnin, kuvien, menun ja muiden tietojen rekisteröiminen kartalle",
+          "yue": "可喺地圖登記我嘅店舖位置、相片、餐牌及其他事項"
+        },
+        {
+          "ko": "차 백과 DB, 티백, 완제품 검색 및 찻잎 포장지 번역 스마트 카메라 하루 10회 무료 사용 가능",
+          "en": "Smart Camera for searching the tea encyclopedia DB, tea bags, and finished products and translating tea leaf packaging: free to use 10 times per day",
+          "zh-CN": "可免费使用智能相机，每天10次，用于搜索茶叶百科数据库、茶包、成品并翻译茶叶包装",
+          "zh-TW": "可免費使用智慧相機，每天10次，用於搜尋茶葉百科資料庫、茶包、成品並翻譯茶葉包裝",
+          "ja": "茶百科DB、ティーバッグ、完成品の検索および茶葉パッケージ翻訳スマートカメラを1日10回無料で利用可能",
+          "hi": "चाय विश्वकोश DB, टी बैग, तैयार उत्पादों की खोज और चाय पत्ती पैकेजिंग अनुवाद स्मार्ट कैमरा दिन में 10 बार मुफ़्त उपयोग कर सकते हैं",
+          "si": "තේ විශ්වකෝෂ DB, තේ බෑග්, නිමි නිෂ්පාදන සෙවීම සහ තේ කොළ ඇසුරුම් පරිවර්තන ස්මාර්ට් කැමරාව දිනකට 10 වරක් නොමිලේ භාවිත කළ හැකිය",
+          "vi": "Có thể dùng miễn phí máy ảnh thông minh 10 lần/ngày để tìm kiếm cơ sở dữ liệu bách khoa trà, túi trà, sản phẩm hoàn thiện và dịch bao bì lá trà",
+          "th": "สามารถใช้กล้องอัจฉริยะฟรีวันละ 10 ครั้ง เพื่อค้นหาฐานข้อมูลสารานุกรมชา ถุงชา ผลิตภัณฑ์สำเร็จรูป และแปลบรรจุภัณฑ์ใบชาได้",
+          "my": "လက်ဖက်ရည် စွယ်စုံကျမ်း DB၊ လက်ဖက်ရည်အိတ်နှင့် အသင့်ထုပ်ပိုးထားသော ထုတ်ကုန်များကို ရှာဖွေခြင်းနှင့် လက်ဖက်ရွက်ထုပ်ပိုးမှု ဘာသာပြန် စမတ်ကင်မရာကို တစ်နေ့လျှင် 10 ကြိမ် အခမဲ့ အသုံးပြုနိုင်ပါသည်",
+          "km": "អាចប្រើការស្វែងរកក្នុង DB សព្វវចនាធិប្បាយតែ កញ្ចប់តែ និងផលិតផលសម្រេច និងកាមេរ៉ាឆ្លាតវៃបកប្រែការវេចខ្ចប់ស្លឹកតែដោយឥតគិតថ្លៃ 10 ដងក្នុងមួយថ្ងៃបាន",
+          "ind": "Dapat menggunakan pencarian DB ensiklopedia teh, kantong teh, dan produk jadi serta kamera pintar penerjemah kemasan daun teh secara gratis 10 kali sehari",
+          "ms": "Boleh menggunakan carian DB ensiklopedia teh, uncang teh dan produk siap serta kamera pintar penterjemah pembungkusan daun teh secara percuma 10 kali sehari",
+          "tl": "Maaaring gamitin nang libre nang 10 beses bawat araw ang paghahanap sa DB ng ensiklopedya ng tsaa, tea bag, at tapos na produkto at ang smart camera na nagsasalin ng packaging ng dahon ng tsaa",
+          "bn": "চায়ের বিশ্বকোষ DB, টি ব্যাগ ও তৈরি পণ্য অনুসন্ধান এবং চা পাতার প্যাকেজিং অনুবাদকারী স্মার্ট ক্যামেরা প্রতিদিন 10 বার বিনামূল্যে ব্যবহার করা যাবে",
+          "ar": "يمكن استخدام البحث في قاعدة بيانات موسوعة الشاي وأكياس الشاي والمنتجات الجاهزة والكاميرا الذكية لترجمة عبوات أوراق الشاي مجانًا 10 مرات يوميًا",
+          "he": "ניתן להשתמש בחיפוש ב-DB של אנציקלופדיית התה, שקיות תה ומוצרים מוגמרים ובמצלמה החכמה לתרגום אריזות עלי תה בחינם 10 פעמים ביום",
+          "tur": "Çay ansiklopedisi veritabanında, çay poşetlerinde ve hazır ürünlerde arama yapma ve çay yaprağı ambalajını çeviren akıllı kamerayı günde 10 kez ücretsiz kullanabilirsiniz",
+          "mn": "Цайны нэвтэрхий толийн мэдээллийн сан, ууттай цай, бэлэн бүтээгдэхүүн хайх болон цайны навчны сав баглааг орчуулдаг ухаалаг камерыг өдөрт 10 удаа үнэгүй ашиглах боломжтой",
+          "sw": "Unaweza kutafuta katika hifadhidata ya ensaiklopidia ya chai, mifuko ya chai na bidhaa zilizokamilika, na kutumia kamera mahiri inayotafsiri vifungashio vya majani ya chai mara 10 kwa siku bila malipo",
+          "fr": "Vous pouvez rechercher dans la base de données de l’encyclopédie du thé, les sachets de thé et les produits finis, et utiliser gratuitement 10 fois par jour l’appareil photo intelligent qui traduit les emballages de feuilles de thé",
+          "es": "Puedes buscar en la base de datos de la enciclopedia del té, bolsitas de té y productos terminados, y usar gratis 10 veces al día la cámara inteligente que traduce envases de hojas de té",
+          "pt": "Pode pesquisar na base de dados da enciclopédia do chá, saquinhos de chá e produtos acabados, e usar gratuitamente 10 vezes por dia a câmera inteligente que traduz embalagens de folhas de chá",
+          "ru": "Вы можете искать по базе данных энциклопедии чая, чайным пакетикам и готовой продукции и бесплатно пользоваться умной камерой, переводящей упаковку чайных листьев, 10 раз в день",
+          "it": "Puoi cercare nel database dell’enciclopedia del tè, bustine di tè e prodotti finiti, e usare gratuitamente 10 volte al giorno la fotocamera intelligente che traduce le confezioni di foglie di tè",
+          "de": "Smart Camera zum Suchen in der Tee-Enzyklopädie-Datenbank, nach Teebeuteln und Fertigprodukten sowie zum Übersetzen von Teeblatt-Verpackungen: 10× pro Tag kostenlos verfügbar",
+          "nl": "Smart Camera om te zoeken in de thee-encyclopediedatabase, naar theezakjes en afgewerkte producten en om theebladverpakkingen te vertalen: 10× per dag gratis beschikbaar",
+          "pl": "Smart Camera do wyszukiwania w bazie encyklopedii herbaty, torebek herbaty i gotowych produktów oraz tłumaczenia opakowań liści herbaty: 10× dziennie za darmo",
+          "sv": "Smart Camera för att söka i teencyklopedins databas, efter tepåsar och färdiga produkter samt översätta tebladsförpackningar: 10× per dag gratis",
+          "da": "Smart Camera til at søge i teencyklopædiens database, efter teposer og færdige produkter samt oversætte tebladsemballage: 10× om dagen gratis",
+          "fi": "Smart Camera teetietosanakirjan tietokannan, teepussien ja valmiiden tuotteiden hakuun sekä teenlehtipakkausten kääntämiseen: 10× päivässä ilmaiseksi",
+          "yue": "可免費使用智能相機，每日10次，搜尋茶百科資料庫、茶包、成品及翻譯茶葉包裝"
+        },
+        {
+          "ko": "(다우 회원의 권한을 포함합니다.)",
+          "en": "(Includes Tea Friend member benefits.)",
+          "zh-CN": "（包含茶友会员的权限。）",
+          "zh-TW": "（包含茶友會員的權限。）",
+          "ja": "（茶友会員の権限を含みます。）",
+          "hi": "(चाय मित्र सदस्य के अधिकार शामिल हैं।)",
+          "si": "(තේ මිතුරු සාමාජිකයාගේ අයිතිවාසිකම් ඇතුළත් වේ.)",
+          "vi": "(Bao gồm quyền của thành viên Bạn Trà.)",
+          "th": "(รวมสิทธิ์ของสมาชิกเพื่อนชา)",
+          "my": "(Tea Friend အဖွဲ့ဝင်၏ အခွင့်အရေးများ ပါဝင်ပါသည်။)",
+          "km": "(រួមបញ្ចូលសិទ្ធិរបស់សមាជិក Tea Friend។)",
+          "ind": "(Termasuk hak anggota Tea Friend.)",
+          "ms": "(Termasuk hak ahli Tea Friend.)",
+          "tl": "(Kasama ang mga karapatan ng miyembro ng Tea Friend.)",
+          "bn": "(Tea Friend সদস্যের অধিকার অন্তর্ভুক্ত।)",
+          "ar": "(يشمل حقوق عضو Tea Friend.)",
+          "he": "(כולל את זכויות חבר Tea Friend.)",
+          "tur": "(Çay Dostu üyesinin yetkilerini içerir.)",
+          "mn": "(Цайны найз гишүүний эрхийг багтаана.)",
+          "sw": "(Inajumuisha haki za mwanachama wa Tea Friend.)",
+          "fr": "(Inclut les droits des membres Tea Friend.)",
+          "es": "(Incluye los derechos de los miembros Tea Friend.)",
+          "pt": "(Inclui os direitos dos membros Tea Friend.)",
+          "ru": "(Включает права участника Tea Friend.)",
+          "it": "(Include i diritti dei membri Tea Friend.)",
+          "de": "(Enthält die Vorteile der Tea-Friend-Mitgliedschaft.)",
+          "nl": "(Inclusief de voordelen van het Tea Friend-lidmaatschap.)",
+          "pl": "(Obejmuje uprawnienia członkostwa Tea Friend.)",
+          "sv": "(Inkluderar förmånerna för Tea Friend-medlemskap.)",
+          "da": "(Inkluderer fordelene ved Tea Friend-medlemskab.)",
+          "fi": "(Sisältää Tea Friend -jäsenyyden edut.)",
+          "yue": "（包括茶友會員嘅權限。）"
+        }
+      ]
     },
     {
-     "ko": "파트너 제품 검색",
-     "en": "Partner product search",
-     "zh-CN": "搜索合作方产品",
-     "zh-TW": "搜尋合作方產品",
-     "ja": "パートナー商品の検索",
-     "yue": "搜尋夥伴產品"
+      "id": "maker",
+      "name": {
+        "ko": "다원 회원",
+        "en": "Tea Garden",
+        "zh-CN": "茶园会员",
+        "zh-TW": "茶園會員",
+        "ja": "茶園会員",
+        "yue": "茶園會員"
+      },
+      "price": 21900,
+      "period": {
+        "ko": "월",
+        "en": "per month",
+        "zh-CN": "每月",
+        "zh-TW": "每月",
+        "ja": "月額",
+        "yue": "每月"
+      },
+      "summary": {},
+      "features": [
+        {
+          "ko": "내 제품을 스토어에 업로드 하고 내 판매 링크로 연결 가능",
+          "en": "Upload my products to the store and link them to my sales link",
+          "zh-CN": "可将我的产品上传至商店，并链接到我的销售链接",
+          "zh-TW": "可將我的產品上傳至商店，並連結到我的銷售連結",
+          "ja": "自分の製品をストアにアップロードし、自分の販売リンクへ接続可能",
+          "hi": "अपने उत्पाद स्टोर पर अपलोड करके अपने बिक्री लिंक से जोड़ सकते हैं",
+          "si": "මගේ නිෂ්පාදන වෙළඳසැලට උඩුගත කර මගේ විකුණුම් සබැඳියට සම්බන්ධ කළ හැකිය",
+          "vi": "Có thể tải sản phẩm của tôi lên cửa hàng và liên kết tới liên kết bán hàng của tôi",
+          "th": "สามารถอัปโหลดผลิตภัณฑ์ของฉันไปยังร้านค้าและเชื่อมโยงไปยังลิงก์การขายของฉันได้",
+          "my": "ကျွန်ုပ်၏ထုတ်ကုန်များကို စတိုးဆိုင်တွင် တင်နိုင်ပြီး ကျွန်ုပ်၏အရောင်းလင့်ခ်သို့ ချိတ်ဆက်နိုင်ပါသည်",
+          "km": "អាចបង្ហោះផលិតផលរបស់ខ្ញុំទៅហាង និងភ្ជាប់ទៅតំណលក់របស់ខ្ញុំបាន",
+          "ind": "Dapat mengunggah produk saya ke toko dan menautkannya ke tautan penjualan saya",
+          "ms": "Boleh memuat naik produk saya ke kedai dan memautkannya ke pautan jualan saya",
+          "tl": "Maaaring i-upload ang aking mga produkto sa tindahan at i-link ang mga ito sa aking sales link",
+          "bn": "আমার পণ্য স্টোরে আপলোড করে আমার বিক্রির লিঙ্কের সঙ্গে যুক্ত করা যাবে",
+          "ar": "يمكن تحميل منتجاتي إلى المتجر وربطها برابط البيع الخاص بي",
+          "he": "ניתן להעלות את המוצרים שלי לחנות ולקשר אותם לקישור המכירה שלי",
+          "tur": "Ürünlerinizi mağazaya yükleyip kendi satış bağlantınıza bağlayabilirsiniz",
+          "mn": "Өөрийн бүтээгдэхүүнийг дэлгүүрт оруулж, өөрийн борлуулалтын холбоостой холбогдуулах боломжтой",
+          "sw": "Unaweza kupakia bidhaa zako dukani na kuziunganisha na kiungo chako cha mauzo",
+          "fr": "Vous pouvez téléverser vos produits dans la boutique et les relier à votre lien de vente",
+          "es": "Puedes subir tus productos a la tienda y enlazarlos a tu enlace de venta",
+          "pt": "Pode carregar os seus produtos na loja e ligá-los ao seu link de venda",
+          "ru": "Вы можете загружать свои товары в магазин и связывать их со своей ссылкой для продажи",
+          "it": "Puoi caricare i tuoi prodotti nel negozio e collegarli al tuo link di vendita",
+          "de": "Meine Produkte im Store hochladen und mit meinem Verkaufslink verknüpfen",
+          "nl": "Mijn producten in de Store uploaden en koppelen aan mijn verkoop link",
+          "pl": "Przesyłanie moich produktów do sklepu i łączenie ich z moim linkiem sprzedażowym",
+          "sv": "Ladda upp mina produkter i butiken och länka dem till min försäljningslänk",
+          "da": "Upload mine produkter i butikken og link dem til mit salgslink",
+          "fi": "Tuotteideni lataaminen kauppaan ja linkittäminen myyntilinkkiini",
+          "yue": "可將我嘅產品上載到商店，並連結到我嘅銷售連結"
+        },
+        {
+          "ko": "내 제품을 차 백과 DB에 업로드 요청 가능",
+          "en": "Request upload of my products to the tea encyclopedia DB",
+          "zh-CN": "可申请将我的产品上传至茶叶百科数据库",
+          "zh-TW": "可申請將我的產品上傳至茶葉百科資料庫",
+          "ja": "自分の製品を茶百科DBへアップロード申請可能",
+          "hi": "अपने उत्पाद को चाय विश्वकोश DB में अपलोड करने का अनुरोध कर सकते हैं",
+          "si": "මගේ නිෂ්පාදන තේ විශ්වකෝෂ DB වෙත උඩුගත කිරීමට ඉල්ලුම් කළ හැකිය",
+          "vi": "Có thể yêu cầu tải sản phẩm của tôi lên cơ sở dữ liệu bách khoa trà",
+          "th": "สามารถขออัปโหลดผลิตภัณฑ์ของฉันไปยังฐานข้อมูลสารานุกรมชาได้",
+          "my": "ကျွန်ုပ်၏ထုတ်ကုန်များကို လက်ဖက်ရည် စွယ်စုံကျမ်း DB သို့ တင်ရန် တောင်းဆိုနိုင်ပါသည်",
+          "km": "អាចស្នើបង្ហោះផលិតផលរបស់ខ្ញុំទៅ DB សព្វវចនាធិប្បាយតែបាន",
+          "ind": "Dapat meminta pengunggahan produk saya ke DB ensiklopedia teh",
+          "ms": "Boleh meminta muat naik produk saya ke DB ensiklopedia teh",
+          "tl": "Maaaring humiling na i-upload ang aking mga produkto sa DB ng ensiklopedya ng tsaa",
+          "bn": "আমার পণ্য চায়ের বিশ্বকোষ DB-তে আপলোডের অনুরোধ করা যাবে",
+          "ar": "يمكن طلب تحميل منتجاتي إلى قاعدة بيانات موسوعة الشاي",
+          "he": "ניתן לבקש להעלות את המוצרים שלי ל-DB של אנציקלופדיית התה",
+          "tur": "Ürününüzün çay ansiklopedisi veritabanına yüklenmesini talep edebilirsiniz",
+          "mn": "Өөрийн бүтээгдэхүүнийг цайны нэвтэрхий толийн мэдээллийн санд оруулах хүсэлт гаргах боломжтой",
+          "sw": "Unaweza kuomba bidhaa yako ipakiwe katika hifadhidata ya ensaiklopidia ya chai",
+          "fr": "Vous pouvez demander le téléversement de votre produit dans la base de données de l’encyclopédie du thé",
+          "es": "Puedes solicitar que tu producto se suba a la base de datos de la enciclopedia del té",
+          "pt": "Pode solicitar o carregamento do seu produto na base de dados da enciclopédia do chá",
+          "ru": "Вы можете запросить загрузку своего товара в базу данных энциклопедии чая",
+          "it": "Puoi richiedere il caricamento del tuo prodotto nel database dell’enciclopedia del tè",
+          "de": "Hochladen meiner Produkte in die Tee-Enzyklopädie-Datenbank anfragen",
+          "nl": "Aanvragen om mijn producten naar de thee-encyclopediedatabase te uploaden",
+          "pl": "Możliwość zgłoszenia prośby o przesłanie moich produktów do bazy encyklopedii herbaty",
+          "sv": "Begära uppladdning av mina produkter till teencyklopedins databas",
+          "da": "Anmod om upload af mine produkter til teencyklopædiens database",
+          "fi": "Pyyntö tuotteideni lataamisesta teetietosanakirjan tietokantaan",
+          "yue": "可申請將我嘅產品上載到茶百科資料庫"
+        },
+        {
+          "ko": "차 백과 DB, 티백, 완제품 검색 및 찻잎 포장지 번역 스마트 카메라 하루 15회 무료 사용 가능",
+          "en": "Smart Camera for searching the tea encyclopedia DB, tea bags, and finished products and translating tea leaf packaging: free to use 15 times per day",
+          "zh-CN": "可免费使用智能相机，每天15次，用于搜索茶叶百科数据库、茶包、成品并翻译茶叶包装",
+          "zh-TW": "可免費使用智慧相機，每天15次，用於搜尋茶葉百科資料庫、茶包、成品並翻譯茶葉包裝",
+          "ja": "茶百科DB、ティーバッグ、完成品の検索および茶葉パッケージ翻訳スマートカメラを1日15回無料で利用可能",
+          "hi": "चाय विश्वकोश DB, टी बैग, तैयार उत्पादों की खोज और चाय पत्ती पैकेजिंग अनुवाद स्मार्ट कैमरा दिन में 15 बार मुफ़्त उपयोग कर सकते हैं",
+          "si": "තේ විශ්වකෝෂ DB, තේ බෑග්, නිමි නිෂ්පාදන සෙවීම සහ තේ කොළ ඇසුරුම් පරිවර්තන ස්මාර්ට් කැමරාව දිනකට 15 වරක් නොමිලේ භාවිත කළ හැකිය",
+          "vi": "Có thể dùng miễn phí máy ảnh thông minh 15 lần/ngày để tìm kiếm cơ sở dữ liệu bách khoa trà, túi trà, sản phẩm hoàn thiện và dịch bao bì lá trà",
+          "th": "สามารถใช้กล้องอัจฉริยะฟรีวันละ 15 ครั้ง เพื่อค้นหาฐานข้อมูลสารานุกรมชา ถุงชา ผลิตภัณฑ์สำเร็จรูป และแปลบรรจุภัณฑ์ใบชาได้",
+          "my": "လက်ဖက်ရည် စွယ်စုံကျမ်း DB၊ လက်ဖက်ရည်အိတ်နှင့် အသင့်ထုပ်ပိုးထားသော ထုတ်ကုန်များကို ရှာဖွေခြင်းနှင့် လက်ဖက်ရွက်ထုပ်ပိုးမှု ဘာသာပြန် စမတ်ကင်မရာကို တစ်နေ့လျှင် 15 ကြိမ် အခမဲ့ အသုံးပြုနိုင်ပါသည်",
+          "km": "អាចប្រើការស្វែងរកក្នុង DB សព្វវចនាធិប្បាយតែ កញ្ចប់តែ និងផលិតផលសម្រេច និងកាមេរ៉ាឆ្លាតវៃបកប្រែការវេចខ្ចប់ស្លឹកតែដោយឥតគិតថ្លៃ 15 ដងក្នុងមួយថ្ងៃបាន",
+          "ind": "Dapat menggunakan pencarian DB ensiklopedia teh, kantong teh, dan produk jadi serta kamera pintar penerjemah kemasan daun teh secara gratis 15 kali sehari",
+          "ms": "Boleh menggunakan carian DB ensiklopedia teh, uncang teh dan produk siap serta kamera pintar penterjemah pembungkusan daun teh secara percuma 15 kali sehari",
+          "tl": "Maaaring gamitin nang libre nang 15 beses bawat araw ang paghahanap sa DB ng ensiklopedya ng tsaa, tea bag, at tapos na produkto at ang smart camera na nagsasalin ng packaging ng dahon ng tsaa",
+          "bn": "চায়ের বিশ্বকোষ DB, টি ব্যাগ ও তৈরি পণ্য অনুসন্ধান এবং চা পাতার প্যাকেজিং অনুবাদকারী স্মার্ট ক্যামেরা প্রতিদিন 15 বার বিনামূল্যে ব্যবহার করা যাবে",
+          "ar": "يمكن استخدام البحث في قاعدة بيانات موسوعة الشاي وأكياس الشاي والمنتجات الجاهزة والكاميرا الذكية لترجمة عبوات أوراق الشاي مجانًا 15 مرة يوميًا",
+          "he": "ניתן להשתמש בחיפוש ב-DB של אנציקלופדיית התה, שקיות תה ומוצרים מוגמרים ובמצלמה החכמה לתרגום אריזות עלי תה בחינם 15 פעמים ביום",
+          "tur": "Çay ansiklopedisi veritabanında, çay poşetlerinde ve hazır ürünlerde arama yapma ve çay yaprağı ambalajını çeviren akıllı kamerayı günde 15 kez ücretsiz kullanabilirsiniz",
+          "mn": "Цайны нэвтэрхий толийн мэдээллийн сан, ууттай цай, бэлэн бүтээгдэхүүн хайх болон цайны навчны сав баглааг орчуулдаг ухаалаг камерыг өдөрт 15 удаа үнэгүй ашиглах боломжтой",
+          "sw": "Unaweza kutafuta katika hifadhidata ya ensaiklopidia ya chai, mifuko ya chai na bidhaa zilizokamilika, na kutumia kamera mahiri inayotafsiri vifungashio vya majani ya chai mara 15 kwa siku bila malipo",
+          "fr": "Vous pouvez rechercher dans la base de données de l’encyclopédie du thé, les sachets de thé et les produits finis, et utiliser gratuitement 15 fois par jour l’appareil photo intelligent qui traduit les emballages de feuilles de thé",
+          "es": "Puedes buscar en la base de datos de la enciclopedia del té, bolsitas de té y productos terminados, y usar gratis 15 veces al día la cámara inteligente que traduce envases de hojas de té",
+          "pt": "Pode pesquisar na base de dados da enciclopédia do chá, saquinhos de chá e produtos acabados, e usar gratuitamente 15 vezes por dia a câmera inteligente que traduz embalagens de folhas de chá",
+          "ru": "Вы можете искать по базе данных энциклопедии чая, чайным пакетикам и готовой продукции и бесплатно пользоваться умной камерой, переводящей упаковку чайных листьев, 15 раз в день",
+          "it": "Puoi cercare nel database dell’enciclopedia del tè, bustine di tè e prodotti finiti, e usare gratuitamente 15 volte al giorno la fotocamera intelligente che traduce le confezioni di foglie di tè",
+          "de": "Smart Camera zum Suchen in der Tee-Enzyklopädie-Datenbank, nach Teebeuteln und Fertigprodukten sowie zum Übersetzen von Teeblatt-Verpackungen: 15× pro Tag kostenlos verfügbar",
+          "nl": "Smart Camera om te zoeken in de thee-encyclopediedatabase, naar theezakjes en afgewerkte producten en om theebladverpakkingen te vertalen: 15× per dag gratis beschikbaar",
+          "pl": "Smart Camera do wyszukiwania w bazie encyklopedii herbaty, torebek herbaty i gotowych produktów oraz tłumaczenia opakowań liści herbaty: 15× dziennie za darmo",
+          "sv": "Smart Camera för att söka i teencyklopedins databas, efter tepåsar och färdiga produkter samt översätta tebladsförpackningar: 15× per dag gratis",
+          "da": "Smart Camera til at søge i teencyklopædiens database, efter teposer og færdige produkter samt oversætte tebladsemballage: 15× om dagen gratis",
+          "fi": "Smart Camera teetietosanakirjan tietokannan, teepussien ja valmiiden tuotteiden hakuun sekä teenlehtipakkausten kääntämiseen: 15× päivässä ilmaiseksi",
+          "yue": "可免費使用智能相機，每日15次，搜尋茶百科資料庫、茶包、成品及翻譯茶葉包裝"
+        },
+        {
+          "ko": "(다실 회원의 권한을 포함합니다.)",
+          "en": "(Includes Tea Room member benefits.)",
+          "zh-CN": "（包含茶室会员的权限。）",
+          "zh-TW": "（包含茶室會員的權限。）",
+          "ja": "（茶室会員の権限を含みます。）",
+          "hi": "(चाय कक्ष सदस्य के अधिकार शामिल हैं।)",
+          "si": "(තේ කාමර සාමාජිකයාගේ අයිතිවාසිකම් ඇතුළත් වේ.)",
+          "vi": "(Bao gồm quyền của thành viên Phòng Trà.)",
+          "th": "(รวมสิทธิ์ของสมาชิกห้องชา)",
+          "my": "(Tea Room အဖွဲ့ဝင်၏ အခွင့်အရေးများ ပါဝင်ပါသည်။)",
+          "km": "(រួមបញ្ចូលសិទ្ធិរបស់សមាជិក Tea Room។)",
+          "ind": "(Termasuk hak anggota Tea Room.)",
+          "ms": "(Termasuk hak ahli Tea Room.)",
+          "tl": "(Kasama ang mga karapatan ng miyembro ng Tea Room.)",
+          "bn": "(Tea Room সদস্যের অধিকার অন্তর্ভুক্ত।)",
+          "ar": "(يشمل حقوق عضو Tea Room.)",
+          "he": "(כולל את זכויות חבר Tea Room.)",
+          "tur": "(Çay Odası üyesinin yetkilerini içerir.)",
+          "mn": "(Цайны өрөө гишүүний эрхийг багтаана.)",
+          "sw": "(Inajumuisha haki za mwanachama wa Tea Room.)",
+          "fr": "(Inclut les droits des membres Tea Room.)",
+          "es": "(Incluye los derechos de los miembros Tea Room.)",
+          "pt": "(Inclui os direitos dos membros Tea Room.)",
+          "ru": "(Включает права участника Tea Room.)",
+          "it": "(Include i diritti dei membri Tea Room.)",
+          "de": "(Enthält die Vorteile der Tea-Room-Mitgliedschaft.)",
+          "nl": "(Inclusief de voordelen van het Tea Room-lidmaatschap.)",
+          "pl": "(Obejmuje uprawnienia członkostwa Tea Room.)",
+          "sv": "(Inkluderar förmånerna för Tea Room-medlemskap.)",
+          "da": "(Inkluderer fordelene ved Tea Room-medlemskab.)",
+          "fi": "(Sisältää Tea Room -jäsenyyden edut.)",
+          "yue": "（包括茶室會員嘅權限。）"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "teahouse",
-   "name": {
-    "ko": "다실 회원",
-    "en": "Tea Room",
-    "zh-CN": "茶室会员",
-    "zh-TW": "茶室會員",
-    "ja": "茶室会員",
-    "yue": "茶室會員"
-   },
-   "price": 11900,
-   "period": {
-    "ko": "월",
-    "en": "per month",
-    "zh-CN": "每月",
-    "zh-TW": "每月",
-    "ja": "月額",
-    "yue": "每月"
-   },
-   "summary": {
-    "ko": "다우 회원 전체 + 파트너 목록·지도에 내 매장 노출",
-    "en": "Everything in Tea Friend + your shop on the partner list and map",
-    "zh-CN": "茶友会员全部 + 在合作名单·地图展示我的门店",
-    "zh-TW": "茶友會員全部 + 在合作名單·地圖展示我的店家",
-    "ja": "茶友会員のすべて + パートナー一覧・地図に自店を掲載",
-    "yue": "茶友會員全部 + 喺夥伴名單·地圖展示我嘅舖頭"
-   },
-   "features": [
-    {
-     "ko": "다우 회원의 모든 기능",
-     "en": "Everything in Tea Friend",
-     "zh-CN": "茶友会员的全部功能",
-     "zh-TW": "茶友會員的全部功能",
-     "ja": "茶友会員のすべての機能",
-     "yue": "茶友會員嘅全部功能"
-    },
-    {
-     "ko": "파트너 목록·지도에 내 매장 노출",
-     "en": "Your shop in the partner list and map",
-     "zh-CN": "在合作店列表与地图展示我的门店",
-     "zh-TW": "在合作店列表與地圖展示我的門店",
-     "ja": "パートナー一覧・地図に自分の店を掲載",
-     "yue": "我間舖喺名單同地圖見到"
-    },
-    {
-     "ko": "매장 위치·정보·메뉴 직접 업로드",
-     "en": "Upload your location, details and menu",
-     "zh-CN": "直接上传门店位置、信息与菜单",
-     "zh-TW": "直接上傳門店位置、資訊與菜單",
-     "ja": "店舗の場所・情報・メニューを登録",
-     "yue": "自己上傳舖頭位置、資料同菜單"
+  ],
+  "promotion": {
+    "active": true,
+    "text": {
+      "ko": "오픈 기념 무료 — 지금 신청하시면 입점·등록 비용이 없습니다.",
+      "en": "Free during launch — applying and listing cost nothing right now.",
+      "zh-CN": "上线纪念免费 — 现在申请，入驻·登记不收费。",
+      "zh-TW": "上線紀念免費 — 現在申請，入駐·登記不收費。",
+      "ja": "オープン記念 無料 — 今お申し込みなら入店・登録の費用はかかりません。",
+      "yue": "開張免費 — 而家申請入駐同登記都唔使錢。"
     }
-   ]
   },
-  {
-   "id": "maker",
-   "name": {
-    "ko": "다원 회원",
-    "en": "Tea Garden",
-    "zh-CN": "茶园会员",
-    "zh-TW": "茶園會員",
-    "ja": "茶園会員",
-    "yue": "茶園會員"
-   },
-   "price": 21900,
-   "period": {
-    "ko": "월",
-    "en": "per month",
-    "zh-CN": "每月",
-    "zh-TW": "每月",
-    "ja": "月額",
-    "yue": "每月"
-   },
-   "summary": {
-    "ko": "다실 회원 전체 + 자사 제품(찻잎·티백·다구) 등록",
-    "en": "Everything in Tea Room + register your products (leaf tea, tea bags, teaware)",
-    "zh-CN": "茶室会员全部 + 登记自家产品（散茶·茶包·茶具）",
-    "zh-TW": "茶室會員全部 + 登記自家產品（散茶·茶包·茶具）",
-    "ja": "茶室会員のすべて + 自社商品（リーフティー・ティーバッグ・茶器）の登録",
-    "yue": "茶室會員全部 + 登記自家產品（茶葉·茶包·茶具）"
-   },
-   "features": [
+  "steps": [
     {
-     "ko": "다실 회원의 모든 기능",
-     "en": "Everything in Tea Room",
-     "zh-CN": "茶室会员的全部功能",
-     "zh-TW": "茶室會員的全部功能",
-     "ja": "茶室会員のすべての機能",
-     "yue": "茶室會員嘅全部功能"
+      "id": "apply",
+      "no": "1",
+      "title": {
+        "ko": "신청 접수",
+        "en": "Application received",
+        "zh-CN": "提交申请",
+        "zh-TW": "提交申請",
+        "ja": "お申し込み受け付け",
+        "yue": "收到申請"
+      },
+      "desc": {
+        "ko": "아래 신청서를 보내 주시면 접수 내용을 확인합니다.",
+        "en": "Send the form below and we confirm what we received.",
+        "zh-CN": "发送下方申请表，我们会确认接收内容。",
+        "zh-TW": "發送下方申請表，我們會確認接收內容。",
+        "ja": "下の申請書をお送りください。受け付けた内容を確認します。",
+        "yue": "send 下面張申請表過嚟，我哋會睇返收到嘅嘢。"
+      }
     },
     {
-     "ko": "자사 제품(찻잎·티백·다구) 등록",
-     "en": "Register your tea, tea bags and teaware",
-     "zh-CN": "登记自家产品（茶叶·茶包·茶具）",
-     "zh-TW": "登記自家產品（茶葉·茶包·茶具）",
-     "ja": "自社製品（茶葉・ティーバッグ・茶器）の登録",
-     "yue": "登記自家產品（茶葉、茶包、茶具）"
+      "id": "review",
+      "no": "2",
+      "title": {
+        "ko": "검수",
+        "en": "Review",
+        "zh-CN": "审核",
+        "zh-TW": "審核",
+        "ja": "確認",
+        "yue": "審核"
+      },
+      "desc": {
+        "ko": "매장 정보와 지도 링크를 확인하고 회신합니다. 오픈 기간에는 이 단계까지 무료입니다.",
+        "en": "We check the shop details and map link, then reply. This step is free during the launch period.",
+        "zh-CN": "确认门店信息与地图链接后回复您。上线期间此步骤免费。",
+        "zh-TW": "確認門店資訊與地圖連結後回覆您。上線期間此步驟免費。",
+        "ja": "店舗情報と地図リンクを確認してご連絡します。オープン期間はここまで無料です。",
+        "yue": "我哋睇下舖頭資料同地圖連結，再覆你。開張期間呢步免費。"
+      }
     },
     {
-     "ko": "제품 정보를 앱 데이터베이스에 직접 올림",
-     "en": "Products added to the app database",
-     "zh-CN": "产品信息直接上传至应用数据库",
-     "zh-TW": "產品資訊直接上傳至應用資料庫",
-     "ja": "製品情報をアプリのデータベースに登録",
-     "yue": "產品資料直接入應用資料庫"
+      "id": "publish",
+      "no": "3",
+      "title": {
+        "ko": "무료 등록",
+        "en": "Listed free",
+        "zh-CN": "免费登记",
+        "zh-TW": "免費登記",
+        "ja": "無料で掲載",
+        "yue": "免費登記"
+      },
+      "desc": {
+        "ko": "승인되면 파트너 목록에 매장을 올려 드립니다. 오픈 기간에는 비용이 없습니다.",
+        "en": "Once approved your shop goes into the partner list, at no cost during the launch period.",
+        "zh-CN": "通过后会将门店列入合作店列表，上线期间不收费。",
+        "zh-TW": "通過後會將門店列入合作店列表，上線期間不收費。",
+        "ja": "承認されるとパートナー一覧に店舗を掲載します。オープン期間は費用がかかりません。",
+        "yue": "批咗就會幫你間舖擺上合作舖頭名單，開張期間唔使錢。"
+      }
+    },
+    {
+      "id": "billing",
+      "no": "4",
+      "title": {
+        "ko": "유료 전환 안내",
+        "en": "Paid tiers later",
+        "zh-CN": "付费转换说明",
+        "zh-TW": "付費轉換說明",
+        "ja": "有料化のご案内",
+        "yue": "幾時收費會通知"
+      },
+      "desc": {
+        "ko": "유료 회원 등급이 열리면 희망하실 때 Google Play 정기구독으로 전환하실 수 있습니다.",
+        "en": "When paid tiers open you can switch to a Google Play subscription whenever you want.",
+        "zh-CN": "付费会员等级开放后，可按需要转换为 Google Play 定期订阅。",
+        "zh-TW": "付費會員等級開放後，可按需要轉換為 Google Play 定期訂閱。",
+        "ja": "有料ランクが始まったら、ご希望のときに Google Play の定期購読へ切り替えられます。",
+        "yue": "收費等級一開，你幾時想轉都可以轉去 Google Play 定期訂閱。"
+      }
     }
-   ]
-  }
- ],
- "promotion": {
-  "active": true,
-  "text": {
-   "ko": "오픈 기념 무료 — 지금 신청하시면 입점·등록 비용이 없습니다.",
-   "en": "Free during launch — applying and listing cost nothing right now.",
-   "zh-CN": "上线纪念免费 — 现在申请，入驻·登记不收费。",
-   "zh-TW": "上線紀念免費 — 現在申請，入駐·登記不收費。",
-   "ja": "オープン記念 無料 — 今お申し込みなら入店・登録の費用はかかりません。",
-   "yue": "開張免費 — 而家申請入駐同登記都唔使錢。"
-  }
- },
- "steps": [
-  {
-   "id": "apply",
-   "no": "1",
-   "title": {
-    "ko": "신청 접수",
-    "en": "Application received",
-    "zh-CN": "提交申请",
-    "zh-TW": "提交申請",
-    "ja": "お申し込み受け付け",
-    "yue": "收到申請"
-   },
-   "desc": {
-    "ko": "아래 신청서를 보내 주시면 접수 내용을 확인합니다.",
-    "en": "Send the form below and we confirm what we received.",
-    "zh-CN": "发送下方申请表，我们会确认接收内容。",
-    "zh-TW": "發送下方申請表，我們會確認接收內容。",
-    "ja": "下の申請書をお送りください。受け付けた内容を確認します。",
-    "yue": "send 下面張申請表過嚟，我哋會睇返收到嘅嘢。"
-   }
+  ],
+  "paymentNote": {
+    "ko": "회원 등급은 Google Play 인앱 정기구독으로 이용합니다. 앱에는 계좌번호를 표시하지 않습니다.",
+    "en": "Membership tiers are used through Google Play in-app subscriptions. No account number is shown in the app.",
+    "zh-CN": "会员等级通过 Google Play 应用内订阅使用。应用内不显示账户号码。",
+    "zh-TW": "會員等級透過 Google Play 應用內訂閱使用。應用內不顯示帳戶號碼。",
+    "ja": "会員ランクは Google Play のアプリ内定期購読でご利用いただけます。アプリに口座番号は表示しません。",
+    "yue": "會員等級用 Google Play 應用內訂閱。應用度唔會顯示銀行帳戶號碼。"
   },
-  {
-   "id": "review",
-   "no": "2",
-   "title": {
-    "ko": "검수",
-    "en": "Review",
-    "zh-CN": "审核",
-    "zh-TW": "審核",
-    "ja": "確認",
-    "yue": "審核"
-   },
-   "desc": {
-    "ko": "매장 정보와 지도 링크를 확인하고 회신합니다. 오픈 기간에는 이 단계까지 무료입니다.",
-    "en": "We check the shop details and map link, then reply. This step is free during the launch period.",
-    "zh-CN": "确认门店信息与地图链接后回复您。上线期间此步骤免费。",
-    "zh-TW": "確認門店資訊與地圖連結後回覆您。上線期間此步驟免費。",
-    "ja": "店舗情報と地図リンクを確認してご連絡します。オープン期間はここまで無料です。",
-    "yue": "我哋睇下舖頭資料同地圖連結，再覆你。開張期間呢步免費。"
-   }
-  },
-  {
-   "id": "publish",
-   "no": "3",
-   "title": {
-    "ko": "무료 등록",
-    "en": "Listed free",
-    "zh-CN": "免费登记",
-    "zh-TW": "免費登記",
-    "ja": "無料で掲載",
-    "yue": "免費登記"
-   },
-   "desc": {
-    "ko": "승인되면 파트너 목록에 매장을 올려 드립니다. 오픈 기간에는 비용이 없습니다.",
-    "en": "Once approved your shop goes into the partner list, at no cost during the launch period.",
-    "zh-CN": "通过后会将门店列入合作店列表，上线期间不收费。",
-    "zh-TW": "通過後會將門店列入合作店列表，上線期間不收費。",
-    "ja": "承認されるとパートナー一覧に店舗を掲載します。オープン期間は費用がかかりません。",
-    "yue": "批咗就會幫你間舖擺上合作舖頭名單，開張期間唔使錢。"
-   }
-  },
-  {
-   "id": "billing",
-   "no": "4",
-   "title": {
-    "ko": "유료 전환 안내",
-    "en": "Paid tiers later",
-    "zh-CN": "付费转换说明",
-    "zh-TW": "付費轉換說明",
-    "ja": "有料化のご案内",
-    "yue": "幾時收費會通知"
-   },
-   "desc": {
-    "ko": "유료 회원 등급이 열리면 희망하실 때 Google Play 정기구독으로 전환하실 수 있습니다.",
-    "en": "When paid tiers open you can switch to a Google Play subscription whenever you want.",
-    "zh-CN": "付费会员等级开放后，可按需要转换为 Google Play 定期订阅。",
-    "zh-TW": "付費會員等級開放後，可按需要轉換為 Google Play 定期訂閱。",
-    "ja": "有料ランクが始まったら、ご希望のときに Google Play の定期購読へ切り替えられます。",
-    "yue": "收費等級一開，你幾時想轉都可以轉去 Google Play 定期訂閱。"
-   }
-  }
- ],
- "paymentNote": {
-  "ko": "회원 등급은 Google Play 인앱 정기구독으로 이용합니다. 앱에는 계좌번호를 표시하지 않습니다.",
-  "en": "Membership tiers are used through Google Play in-app subscriptions. No account number is shown in the app.",
-  "zh-CN": "会员等级通过 Google Play 应用内订阅使用。应用内不显示账户号码。",
-  "zh-TW": "會員等級透過 Google Play 應用內訂閱使用。應用內不顯示帳戶號碼。",
-  "ja": "会員ランクは Google Play のアプリ内定期購読でご利用いただけます。アプリに口座番号は表示しません。",
-  "yue": "會員等級用 Google Play 應用內訂閱。應用度唔會顯示銀行帳戶號碼。"
- },
- "contactEmail": "teakipedia@gmail.com",
- "faq": [
-  {
-   "q": {
-    "ko": "지금 입점하면 돈을 내나요?",
-    "en": "Do I pay to list now?",
-    "zh-CN": "现在入驻要付费吗？",
-    "zh-TW": "現在入駐要付費嗎？",
-    "ja": "今入店するのに費用はかかりますか？",
-    "yue": "而家入駐使唔使畀錢？"
-   },
-   "a": {
-    "ko": "아니요. 입점 신청과 등록은 무료입니다. 매장 노출·제품 등록 같은 회원 기능은 Google Play 정기구독으로 이용합니다.",
-    "en": "No. Applying and listing are free. Member features such as shop exposure and product registration are used through a Google Play subscription.",
-    "zh-CN": "不用。入驻申请与登记免费。门店展示、产品登记等会员功能通过 Google Play 订阅使用。",
-    "zh-TW": "不用。入駐申請與登記免費。店家展示、產品登記等會員功能透過 Google Play 訂閱使用。",
-    "ja": "いいえ。入店申請・登録は無料です。店舗掲載・商品登録などの会員機能は Google Play の定期購読でご利用いただけます。",
-    "yue": "唔使。申請入駐同登記係免費。舖頭展示、產品登記呢啲會員功能就用 Google Play 訂閱。"
-   }
-  },
-  {
-   "q": {
-    "ko": "회원 등급은 어떻게 이용하나요?",
-    "en": "How do I use a membership tier?",
-    "zh-CN": "会员等级如何使用？",
-    "zh-TW": "會員等級如何使用？",
-    "ja": "会員ランクはどうやって使いますか？",
-    "yue": "會員等級點樣用？"
-   },
-   "a": {
-    "ko": "파트너 화면에서 Google Play 정기구독으로 바로 이용할 수 있습니다.",
-    "en": "You can start right away with a Google Play subscription on the Partner screen.",
-    "zh-CN": "在合作伙伴页面通过 Google Play 订阅即可立即使用。",
-    "zh-TW": "在合作夥伴頁面透過 Google Play 訂閱即可立即使用。",
-    "ja": "パートナー画面で Google Play の定期購読ですぐにご利用いただけます。",
-    "yue": "喺夥伴頁面用 Google Play 訂閱就即刻用到。"
-   }
-  },
-  {
-   "q": {
-    "ko": "등급을 나중에 바꿀 수 있나요?",
-    "en": "Can I change tiers later?",
-    "zh-CN": "之后可以更换等级吗？",
-    "zh-TW": "之後可以更換等級嗎？",
-    "ja": "あとでランクを変えられますか？",
-    "yue": "第時可以轉等級嗎？"
-   },
-   "a": {
-    "ko": "네. Google Play 구독 관리에서 언제든 바꿀 수 있습니다.",
-    "en": "Yes. You can change it anytime in your Google Play subscription settings.",
-    "zh-CN": "可以。随时可在 Google Play 订阅管理中更改。",
-    "zh-TW": "可以。隨時可在 Google Play 訂閱管理中更改。",
-    "ja": "はい。Google Play の定期購読管理でいつでも変更できます。",
-    "yue": "可以。隨時喺 Google Play 訂閱管理度改。"
-   }
-  }
- ]
+  "contactEmail": "teakipedia@gmail.com",
+  "faq": [
+    {
+      "q": {
+        "ko": "지금 입점하면 돈을 내나요?",
+        "en": "Do I pay to list now?",
+        "zh-CN": "现在入驻要付费吗？",
+        "zh-TW": "現在入駐要付費嗎？",
+        "ja": "今入店するのに費用はかかりますか？",
+        "yue": "而家入駐使唔使畀錢？"
+      },
+      "a": {
+        "ko": "아니요. 입점 신청과 등록은 무료입니다. 매장 노출·제품 등록 같은 회원 기능은 Google Play 정기구독으로 이용합니다.",
+        "en": "No. Applying and listing are free. Member features such as shop exposure and product registration are used through a Google Play subscription.",
+        "zh-CN": "不用。入驻申请与登记免费。门店展示、产品登记等会员功能通过 Google Play 订阅使用。",
+        "zh-TW": "不用。入駐申請與登記免費。店家展示、產品登記等會員功能透過 Google Play 訂閱使用。",
+        "ja": "いいえ。入店申請・登録は無料です。店舗掲載・商品登録などの会員機能は Google Play の定期購読でご利用いただけます。",
+        "yue": "唔使。申請入駐同登記係免費。舖頭展示、產品登記呢啲會員功能就用 Google Play 訂閱。"
+      }
+    },
+    {
+      "q": {
+        "ko": "회원 등급은 어떻게 이용하나요?",
+        "en": "How do I use a membership tier?",
+        "zh-CN": "会员等级如何使用？",
+        "zh-TW": "會員等級如何使用？",
+        "ja": "会員ランクはどうやって使いますか？",
+        "yue": "會員等級點樣用？"
+      },
+      "a": {
+        "ko": "파트너 화면에서 Google Play 정기구독으로 바로 이용할 수 있습니다.",
+        "en": "You can start right away with a Google Play subscription on the Partner screen.",
+        "zh-CN": "在合作伙伴页面通过 Google Play 订阅即可立即使用。",
+        "zh-TW": "在合作夥伴頁面透過 Google Play 訂閱即可立即使用。",
+        "ja": "パートナー画面で Google Play の定期購読ですぐにご利用いただけます。",
+        "yue": "喺夥伴頁面用 Google Play 訂閱就即刻用到。"
+      }
+    },
+    {
+      "q": {
+        "ko": "등급을 나중에 바꿀 수 있나요?",
+        "en": "Can I change tiers later?",
+        "zh-CN": "之后可以更换等级吗？",
+        "zh-TW": "之後可以更換等級嗎？",
+        "ja": "あとでランクを変えられますか？",
+        "yue": "第時可以轉等級嗎？"
+      },
+      "a": {
+        "ko": "네. Google Play 구독 관리에서 언제든 바꿀 수 있습니다.",
+        "en": "Yes. You can change it anytime in your Google Play subscription settings.",
+        "zh-CN": "可以。随时可在 Google Play 订阅管理中更改。",
+        "zh-TW": "可以。隨時可在 Google Play 訂閱管理中更改。",
+        "ja": "はい。Google Play の定期購読管理でいつでも変更できます。",
+        "yue": "可以。隨時喺 Google Play 訂閱管理度改。"
+      }
+    }
+  ]
 }
