@@ -9135,15 +9135,10 @@
       esc(t("shop.map")) +
       "</a>" +
       secondBtn +
-      '<button class="sc-btn ghost" type="button" data-shop-more="' +
-      esc(shop.slug) +
-      '" aria-expanded="false">' +
-      esc(t("shop.detail")) +
-      "</button>" +
       "</div>" +
       '<div class="sc-more" data-more="' +
       esc(shop.slug) +
-      '" hidden>' +
+      '">' +
       "<h4>" +
       esc(t("shop.hours")) +
       "</h4><ul class=\"sc-hours\">" +
@@ -9177,28 +9172,8 @@
     );
   }
 
-  function bindShop(root) {
-    $$("[data-shop-more]", root).forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var slug = btn.getAttribute("data-shop-more");
-        var panel = root.querySelector('[data-more="' + slug + '"]');
-        if (!panel) return;
-        var wasOpen = !panel.hidden;
-        $$("[data-more]", root).forEach(function (p) {
-          p.hidden = true;
-        });
-        $$("[data-shop-more]", root).forEach(function (b) {
-          b.textContent = t("shop.detail");
-          b.setAttribute("aria-expanded", "false");
-        });
-        if (!wasOpen) {
-          panel.hidden = false;
-          btn.textContent = t("shop.collapse");
-          btn.setAttribute("aria-expanded", "true");
-        }
-      });
-    });
-  }
+  /* 자세히 버튼 없이 매장 내용을 항상 펼쳐 보여 줍니다 (2026-12-20 CHOI 지시) */
+  function bindShop(root) {}
 
   function renderHomeShops() {
     var head = $("#shopHead");
@@ -10127,8 +10102,6 @@
     pendingShopSlug = null;
     var main = $("#partnerMain");
     if (main && main.hidden && main.contains(card)) return;
-    var btn = card.querySelector('[data-shop-more="' + slug + '"]');
-    if (btn) btn.click();
     setTimeout(function () {
       card.scrollIntoView({ block: "start", behavior: "smooth" });
     }, 60);
@@ -10176,7 +10149,6 @@
   }
 
   function cafeCardHtml(cafe) {
-    var open = cafeState.open === cafe.slug;
     var st = shopStatus(cafe);
     var stateText = st.key ? t("shop." + st.key, st.time ? { time: st.time } : null) : "";
     var stateCls = st.key === "open" ? " is-open" : "";
@@ -10222,9 +10194,7 @@
       })
       .join("");
     return (
-      '<article class="cafe-card' +
-      (open ? " open" : "") +
-      '" data-cafe="' +
+      '<article class="cafe-card open" data-cafe="' +
       esc(cafe.slug) +
       '">' +
       '<div class="cf-top"><span class="cf-cat' +
@@ -10257,19 +10227,10 @@
       '" target="_blank" rel="noopener"><svg width="14" height="14"><use href="#ic-pin"/></svg>' +
       esc(t("cafe.map")) +
       "</a>" +
-      '<button class="sc-btn ghost" type="button" data-cafe-more="' +
-      esc(cafe.slug) +
-      '" aria-expanded="' +
-      open +
-      '">' +
-      esc(open ? t("cafe.collapse") : t("cafe.detail")) +
-      "</button>" +
       "</div>" +
       '<div class="sc-more" data-cafe-panel="' +
       esc(cafe.slug) +
-      '"' +
-      (open ? "" : " hidden") +
-      ">" +
+      '">' +
       "<h4>" +
       esc(t("cafe.hours")) +
       "</h4><ul class=\"sc-hours\">" +
