@@ -2637,16 +2637,27 @@ html[lang="zh-TW"] .quiz-q {
 
 .sc-maps {
   display: flex;
-  gap: 6px;
-  margin-top: 8px;
+  gap: 16px;
+  margin-top: 10px;
 }
 
 .sc-maplink {
-  padding: 5px 9px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--paper);
-  font-size: 10.8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.sc-maplink svg {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.sc-mapname {
+  font-size: 11px;
   font-weight: 600;
   color: var(--ink-soft);
 }

@@ -9022,6 +9022,40 @@
     return (shop.maps && (shop.maps.naver || shop.maps.kakao || shop.maps.google)) || shop.placeUrl || "";
   }
 
+  /* 지도 앱 아이콘 버튼 (2026-12-21 CHOI 지시: 네이버지도·카카오맵·구글맵 아이콘 + 밑에 이름) */
+  var MAP_APP_ICONS = {
+    naver:
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#03c75a"/><path d="M15 35V13h5.2l7.6 12.4V13H33v22h-5.2l-7.6-12.4V35z" fill="#fff"/></svg>',
+    kakao:
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fee500"/><path d="M24 7c6.6 0 12 5.2 12 11.7C36 27.5 24 41 24 41S12 27.5 12 18.7C12 12.2 17.4 7 24 7z" fill="#2d6cdf"/><circle cx="24" cy="18.5" r="5" fill="#fff"/></svg>',
+    google:
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fff"/><path d="M11 48V22l13 8v18z" fill="#34a853"/><path d="M24 30l13-8v26H24z" fill="#fbbc04" opacity=".85"/><path d="M11 22l13-7 13 7-13 8z" fill="#e8f0fe"/><path d="M24 6c5.2 0 9.5 4.1 9.5 9.2C33.5 22.4 24 33 24 33S14.5 22.4 14.5 15.2C14.5 10.1 18.8 6 24 6z" fill="#ea4335"/><circle cx="24" cy="15.5" r="4" fill="#7b1f16"/></svg>'
+  };
+  function mapAppLinks(links) {
+    return [
+      ["naver", "네이버지도"],
+      ["kakao", "카카오맵"],
+      ["google", "구글맵"]
+    ]
+      .filter(function (m) {
+        return links[m[0]];
+      })
+      .map(function (m) {
+        return (
+          '<a class="sc-maplink" href="' +
+          esc(links[m[0]]) +
+          '" target="_blank" rel="noopener" aria-label="' +
+          esc(m[1]) +
+          '">' +
+          MAP_APP_ICONS[m[0]] +
+          '<span class="sc-mapname">' +
+          esc(m[1]) +
+          "</span></a>"
+        );
+      })
+      .join("");
+  }
+
   function shopCardHtml(shop) {
     var st = shopStatus(shop);
     var stateText = st.key ? t("shop." + st.key, st.time ? { time: st.time } : null) : "";
@@ -9045,24 +9079,7 @@
     }).join("");
 
     var maps = shop.maps || {};
-    var mapLinks = [
-      ["naver", "NAVER"],
-      ["kakao", "Kakao"],
-      ["google", "Google"]
-    ]
-      .filter(function (m) {
-        return maps[m[0]];
-      })
-      .map(function (m) {
-        return (
-          '<a class="sc-maplink" href="' +
-          esc(maps[m[0]]) +
-          '" target="_blank" rel="noopener">' +
-          esc(m[1]) +
-          "</a>"
-        );
-      })
-      .join("");
+    var mapLinks = mapAppLinks(maps);
 
     var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 5);
     return (
@@ -10165,24 +10182,7 @@
       );
     }).join("");
     var links = cafe.links || {};
-    var mapLinks = [
-      ["naver", "NAVER"],
-      ["kakao", "Kakao"],
-      ["google", "Google"]
-    ]
-      .filter(function (m) {
-        return links[m[0]];
-      })
-      .map(function (m) {
-        return (
-          '<a class="sc-maplink" href="' +
-          esc(links[m[0]]) +
-          '" target="_blank" rel="noopener">' +
-          esc(m[1]) +
-          "</a>"
-        );
-      })
-      .join("");
+    var mapLinks = mapAppLinks(links);
     return (
       '<article class="cafe-card open" data-cafe="' +
       esc(cafe.slug) +
