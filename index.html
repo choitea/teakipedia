@@ -150,6 +150,7 @@
         if (el && lang && map[lang]) el.textContent = map[lang];
       })();
       setTimeout(function () {
+        if (window.__teafaiBootFailed) return;
         var el = document.getElementById("splash");
         if (el && el.parentNode) { el.style.opacity = "0"; el.style.pointerEvents = "none"; setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 450); }
       }, 3000);
@@ -968,10 +969,88 @@
           return new Promise(function (resolve) {
             var s = document.createElement("script");
             s.src = src;
-            s.onload = resolve;
-            s.onerror = resolve;
+            s.onload = function () { resolve(true); };
+            s.onerror = function () { resolve(false); };
             document.head.appendChild(s);
           });
+        }
+        /* 껍데기는 떴는데 데이터·앱 파일을 받지 못하면(처음 접속이
+           오프라인이거나 캐시가 비어 있는 경우) 빈 화면 대신 안내
+           화면으로 덮습니다. 캐시가 있어 오프라인에서도 파일이
+           열리면 이 안내는 뜨지 않습니다. 문구는 32개 언어입니다. */
+        function showOffline() {
+          if (window.__teafaiBootFailed) return;
+          window.__teafaiBootFailed = true;
+          var map = {"ko": ["인터넷 연결이 없어요", "처음 한 번은 온라인에서 열어야 차 백과를 이 기기에 받아 둘 수 있어요. 인터넷에 연결한 뒤 다시 시도해 주세요.", "다시 시도"], "en": ["No internet connection", "Please open TEAKIPEDIA online once so the tea encyclopedia can be saved on this device. Connect to the internet and try again.", "Try again"], "zh-CN": ["没有网络连接", "首次使用时请先联网打开一次，茶叶百科才能保存到此设备。连接网络后请重试。", "重试"], "zh-TW": ["沒有網路連線", "首次使用時請先連網開啟一次，茶葉百科才能儲存到此裝置。連線後請重試。", "重試"], "ja": ["インターネットに接続されていません", "初回はオンラインで一度開くと、茶百科がこの端末に保存されます。接続してからもう一度お試しください。", "再試行"], "hi": ["इंटरनेट कनेक्शन नहीं है", "पहली बार ऑनलाइन खोलें ताकि चाय विश्वकोश इस डिवाइस पर सहेजा जा सके। कनेक्ट करके फिर कोशिश करें।", "फिर कोशिश करें"], "yue": ["冇網絡連接", "第一次請先連網開啟一次，茶葉百科先可以儲存到呢部裝置。連接後請再試。", "再試"], "si": ["අන්තර්ජාල සම්බන්ධතාවක් නැත", "තේ විශ්වකෝෂය මෙම උපාංගයේ සුරැකීමට පළමු වරට මාර්ගගතව විවෘත කරන්න. සම්බන්ධ වී නැවත උත්සාහ කරන්න.", "නැවත උත්සාහ කරන්න"], "ar": ["لا يوجد اتصال بالإنترنت", "افتح التطبيق عبر الإنترنت مرة واحدة أولًا حتى تُحفظ موسوعة الشاي على هذا الجهاز. اتصل بالإنترنت ثم حاول مرة أخرى.", "حاول مرة أخرى"], "vi": ["Không có kết nối internet", "Hãy mở trực tuyến một lần đầu tiên để bách khoa trà được lưu trên thiết bị này. Kết nối rồi thử lại.", "Thử lại"], "fr": ["Pas de connexion Internet", "Ouvrez l'application en ligne une première fois pour enregistrer l'encyclopédie du thé sur cet appareil. Connectez-vous puis réessayez.", "Réessayer"], "th": ["ไม่มีการเชื่อมต่ออินเทอร์เน็ต", "โปรดเปิดแบบออนไลน์ครั้งแรกเพื่อให้สารานุกรมชาถูกบันทึกในอุปกรณ์นี้ เชื่อมต่อแล้วลองอีกครั้ง", "ลองอีกครั้ง"], "es": ["Sin conexión a Internet", "Ábrela en línea una primera vez para guardar la enciclopedia del té en este dispositivo. Conéctate e inténtalo de nuevo.", "Intentar de nuevo"], "ru": ["Нет подключения к Интернету", "Откройте приложение один раз онлайн, чтобы энциклопедия чая сохранилась на этом устройстве. Подключитесь и попробуйте снова.", "Попробовать снова"], "tur": ["İnternet bağlantısı yok", "Çay ansiklopedisinin bu cihaza kaydedilmesi için ilk kez çevrimiçi açın. Bağlanıp tekrar deneyin.", "Tekrar dene"], "it": ["Nessuna connessione Internet", "Aprila online una prima volta per salvare l'enciclopedia del tè su questo dispositivo. Connettiti e riprova.", "Riprova"], "ms": ["Tiada sambungan internet", "Buka dalam talian buat kali pertama supaya ensiklopedia teh disimpan pada peranti ini. Sambung dan cuba lagi.", "Cuba lagi"], "sw": ["Hakuna muunganisho wa intaneti", "Ifungue mtandaoni mara ya kwanza ili ensaiklopidia ya chai ihifadhiwe kwenye kifaa hiki. Unganisha kisha jaribu tena.", "Jaribu tena"], "my": ["အင်တာနက် ချိတ်ဆက်မှု မရှိပါ", "လက်ဖက်ရည် စွယ်စုံကျမ်းကို ဤစက်တွင် သိမ်းဆည်းနိုင်ရန် ပထမဆုံးအကြိမ် အွန်လိုင်းဖြင့် ဖွင့်ပါ။ ချိတ်ဆက်ပြီး ထပ်ကြိုးစားပါ။", "ထပ်ကြိုးစားပါ"], "km": ["គ្មានការតភ្ជាប់អ៊ីនធឺណិតទេ", "សូមបើកតាមអនឡាញជាលើកដំបូង ដើម្បីរក្សាទុកសព្វវចនាធិប្បាយតែនៅលើឧបករណ៍នេះ។ ភ្ជាប់ហើយព្យាយាមម្តងទៀត។", "ព្យាយាមម្តងទៀត"], "mn": ["Интернэт холболт алга", "Цайны нэвтэрхий толийг энэ төхөөрөмжид хадгалахын тулд эхлээд нэг удаа онлайнаар нээнэ үү. Холбогдоод дахин оролдоно уу.", "Дахин оролдох"], "ind": ["Tidak ada koneksi internet", "Buka secara online untuk pertama kali agar ensiklopedia teh tersimpan di perangkat ini. Sambungkan lalu coba lagi.", "Coba lagi"], "tl": ["Walang koneksyon sa internet", "Buksan muna ito online sa unang pagkakataon upang mai-save ang ensiklopedya ng tsaa sa device na ito. Kumonekta at subukang muli.", "Subukang muli"], "pt": ["Sem conexão com a internet", "Abra online uma primeira vez para guardar a enciclopédia do chá neste dispositivo. Conecte-se e tente novamente.", "Tentar novamente"], "he": ["אין חיבור לאינטרנט", "פתחו את האפליקציה מחוברים לאינטרנט בפעם הראשונה כדי שאנציקלופדיית התה תישמר במכשיר זה. התחברו ונסו שוב.", "נסו שוב"], "de": ["Keine Internetverbindung", "Öffnen Sie die App beim ersten Mal online, damit die Tee-Enzyklopädie auf diesem Gerät gespeichert wird. Verbinden Sie sich und versuchen Sie es erneut.", "Erneut versuchen"], "sv": ["Ingen internetanslutning", "Öppna den online en första gång så att teencyklopedin sparas på den här enheten. Anslut och försök igen.", "Försök igen"], "da": ["Ingen internetforbindelse", "Åbn den online første gang, så teencyklopædien gemmes på denne enhed. Opret forbindelse, og prøv igen.", "Prøv igen"], "nl": ["Geen internetverbinding", "Open de app de eerste keer online, zodat de thee-encyclopedie op dit apparaat wordt opgeslagen. Maak verbinding en probeer het opnieuw.", "Opnieuw proberen"], "pl": ["Brak połączenia z internetem", "Otwórz aplikację po raz pierwszy online, aby encyklopedia herbaty zapisała się na tym urządzeniu. Połącz się i spróbuj ponownie.", "Spróbuj ponownie"], "fi": ["Ei internetyhteyttä", "Avaa sovellus ensimmäisen kerran verkossa, jotta teetietosanakirja tallentuu tälle laitteelle. Yhdistä ja yritä uudelleen.", "Yritä uudelleen"], "bn": ["ইন্টারনেট সংযোগ নেই", "চায়ের বিশ্বকোষ এই ডিভাইসে সংরক্ষণ করতে প্রথমবার অনলাইনে খুলুন। সংযোগ করে আবার চেষ্টা করুন।", "আবার চেষ্টা করুন"]};
+
+        function norm(raw) {
+          if (!raw) return null;
+          var v = String(raw).trim().toLowerCase();
+          if (v === "yue" || v.indexOf("yue-") === 0 || v === "zh-hk" || v === "zh-mo") return "yue";
+          if (v.indexOf("zh-tw") === 0 || v.indexOf("zh-hant") === 0) return "zh-TW";
+          if (v.indexOf("zh") === 0) return "zh-CN";
+          if (v === "tr" || v.indexOf("tr-") === 0 || v === "tur" || v.indexOf("tur-") === 0) return "tur";
+          if (v === "id" || v === "in" || v === "ind" || v.indexOf("id-") === 0 || v.indexOf("ind-") === 0) return "ind";
+          if (v === "fil" || v.indexOf("fil-") === 0) return "tl";
+          if (v === "iw" || v.indexOf("iw-") === 0) return "he";
+          var base = v.split(/[-_]/)[0];
+          return map[base] ? base : null;
+        }
+        function pickLang() {
+          var lang = null;
+          try { lang = norm(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+          if (!lang) {
+            try {
+              var raw = window.localStorage.getItem("teafai.lang.v1");
+              if (raw) { try { raw = JSON.parse(raw); } catch (e2) {} lang = norm(raw); }
+            } catch (e) {}
+          }
+          if (!lang) {
+            var list = (window.navigator.languages && window.navigator.languages.length) ? window.navigator.languages : [window.navigator.language];
+            for (var i = 0; i < list.length && !lang; i++) lang = norm(list[i]);
+          }
+          return lang || "ko";
+        }
+
+          var lang = pickLang();
+          var t = map[lang] || map.ko;
+          var box = document.createElement("div");
+          box.id = "offlineNotice";
+          box.setAttribute("role", "alert");
+          if (lang === "ar" || lang === "he") box.dir = "rtl";
+          box.style.cssText = "position:fixed;inset:0;z-index:300;background:#1b3b2b;color:#f7f3eb;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans KR','Malgun Gothic',sans-serif";
+          var mark = document.createElement("div");
+          mark.textContent = "茶";
+          mark.setAttribute("aria-hidden", "true");
+          mark.style.cssText = "font-size:64px;line-height:1;color:#cfe3d2";
+          var name = document.createElement("div");
+          name.textContent = "티키피디아";
+          name.style.cssText = "margin-top:14px;font-size:26px;font-weight:800";
+          var sub = document.createElement("div");
+          sub.textContent = "TEAKIPEDIA";
+          sub.style.cssText = "margin-top:2px;font-size:12px;letter-spacing:.42em;text-indent:.42em;color:#b9d2be";
+          var title = document.createElement("div");
+          title.textContent = t[0];
+          title.style.cssText = "margin-top:34px;font-size:21px;font-weight:800;line-height:1.4";
+          var body = document.createElement("div");
+          body.textContent = t[1];
+          body.style.cssText = "margin-top:12px;max-width:420px;font-size:15px;line-height:1.65;color:#dce9de";
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = t[2];
+          btn.style.cssText = "margin-top:28px;min-width:180px;min-height:52px;padding:13px 28px;border:0;border-radius:999px;background:#f7f3eb;color:#1b3b2b;font:inherit;font-size:16px;font-weight:800;cursor:pointer";
+          btn.addEventListener("click", function () { location.reload(); });
+          box.appendChild(mark);
+          box.appendChild(name);
+          box.appendChild(sub);
+          box.appendChild(title);
+          box.appendChild(body);
+          box.appendChild(btn);
+          document.body.appendChild(box);
+          var splash = document.getElementById("splash");
+          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+          /* 연결이 돌아오면 알아서 다시 엽니다 */
+          window.addEventListener("online", function () { location.reload(); });
         }
         function start() {
           /* 껍데기가 그려졌으면 스플래시를 걷고, 데이터는 뒤에서 채웁니다 */
@@ -988,8 +1067,12 @@
             load("i18n.js?v=1221"),
             load("data.js?v=1950")
           ])
-            .then(function () { return load("app.js?v=1250"); })
-            .then(function () {
+            .then(function (ok) {
+              if (ok.indexOf(false) >= 0) { showOffline(); return false; }
+              return load("app.js?v=1250");
+            })
+            .then(function (ok) {
+              if (ok === false) { showOffline(); return; }
               var idle = window.requestIdleCallback
                 ? function (fn) { window.requestIdleCallback(fn, { timeout: 2000 }); }
                 : function (fn) { setTimeout(fn, 300); };
