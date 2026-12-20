@@ -183,7 +183,7 @@ window.TEAFaiI18N = (function () {
       "rel.dark": "흑차 계열", "rel.set": "명차 묶음", "rel.mate": "마테 계열", "rel.etc": "기타 계열",
       "tab.notes": "시음 노트",
       "a11y.tabbar": "주요 화면",
-      "title.home": "티키피디아 — 차 백과 & 우림 타이머",
+      "title.home": "티키피디아 - 찻잎 백과·도감·커뮤니티",
       "title.timer": "우림 타이머 — 티키피디아",
       "title.guide": "차 백과 — 티키피디아",
       "title.culture": "차 문화 — 티키피디아",
