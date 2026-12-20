@@ -8,7 +8,7 @@ window.TEAFaiDataIt = (function () {
   var TEAS = {
   "green-longjing": {
     "name": "Longjing del Lago dell'Ovest",
-    "oneLine": "Il tè verde più celebrato della Cina, un tempo preferito di un imperatore: foglie piatte tostate nel wok, che si aprono in fagioli tostati e castagna su una dolcezza limpida.",
+    "oneLine": "Il tè verde più celebrato della Cina, un tempo preferito di un imperatore — foglie piatte tostate nel wok, che si aprono in fagioli tostati e castagna su una dolcezza limpida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml; in un bicchiere, prima l'acqua",
     "rounds": "3–4 infusioni",
@@ -23,7 +23,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-biluochun": {
     "name": "Biluochun",
-    "oneLine": "Un famoso tè di gemme primaverili del Dongting, rinominato dall'imperatore Kangxi: foglie arrotolate a chiocciola si aprono in pesca e albicocca su una dolcezza fresca.",
+    "oneLine": "Un famoso tè di gemme primaverili del Dongting, rinominato dall'imperatore Kangxi — foglie arrotolate a chiocciola si aprono in pesca e albicocca su una dolcezza fresca.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml; la bassa temperatura è tutto il segreto",
     "rounds": "3–4 infusioni",
@@ -38,7 +38,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-maofeng": {
     "name": "Huangshan Maofeng",
-    "oneLine": "Un tè famoso relativamente giovane, dalle nebbie dello Huangshan: foglie giallo-verdi danno morbide note tostate, freschezza di orchidea e un umami lungo.",
+    "oneLine": "Un tè famoso relativamente giovane, dalle nebbie dello Huangshan — foglie giallo-verdi danno morbide note tostate, freschezza di orchidea e un umami lungo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -53,7 +53,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-sencha": {
     "name": "Sencha",
-    "oneLine": "Il tè quotidiano del Giappone, il 60% del suo consumo di tè verde: foglie cotte al vapore uniscono aroma di alga e umami a una leggera astringenza.",
+    "oneLine": "Il tè quotidiano del Giappone, il 60% del suo consumo di tè verde — foglie cotte al vapore uniscono aroma di alga e umami a una leggera astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml; prima infusione a 70 °C",
     "rounds": "3 infusioni",
@@ -68,7 +68,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gyokuro": {
     "name": "Gyokuro",
-    "oneLine": "Ombreggiato per oltre 20 giorni e chiamato «rugiada di giada»: aghi verde scuro sprigionano umami di miso e dashi con una consistenza cremosa.",
+    "oneLine": "Ombreggiato per oltre 20 giorni e chiamato «rugiada di giada» — aghi verde scuro sprigionano umami di miso e dashi con una consistenza cremosa.",
     "oxidation": "0%",
     "ratioNote": "5 g per 40 ml: molta foglia, pochissima acqua",
     "rounds": "3 infusioni",
@@ -83,7 +83,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-matcha": {
     "name": "Matcha",
-    "oneLine": "La foglia intera, macinata a pietra a soli 40 g all'ora: schiuma verde vivace su umami profondo, con una punta amara nel finale.",
+    "oneLine": "La foglia intera, macinata a pietra a soli 40 g all'ora — schiuma verde vivace su umami profondo, con una punta amara nel finale.",
     "oxidation": "0%",
     "ratioNote": "2 g per 60 ml per l'usucha; 4 g per 60 ml per il koicha",
     "rounds": "Una ciotola",
@@ -98,7 +98,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jeju": {
     "name": "Ujeon (Jeju)",
-    "oneLine": "La prima foglia di Jeju prima della Pioggia dei Cereali, da giardini iniziati nel 1979: suolo vulcanico e vento marino danno fresche note verdi e tostate che si ammorbidiscono dolcemente.",
+    "oneLine": "La prima foglia di Jeju prima della Pioggia dei Cereali, da giardini iniziati nel 1979 — suolo vulcanico e vento marino danno fresche note verdi e tostate che si ammorbidiscono dolcemente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -113,7 +113,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-silverneedle": {
     "name": "Ago d'Argento",
-    "oneLine": "Il tè bianco nella sua forma più pura, solo gemme, mai tostato né arrotolato: profumo di mughetto e una lunga dolcezza senza astringenza sotto una peluria argentata.",
+    "oneLine": "Il tè bianco nella sua forma più pura, solo gemme, mai tostato né arrotolato — profumo di mughetto e una lunga dolcezza senza astringenza sotto una peluria argentata.",
     "oxidation": "5%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "4–5 infusioni",
@@ -128,7 +128,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-peony": {
     "name": "Peonia Bianca",
-    "oneLine": "Una gemma e due foglie come una peonia in fiore: fiori bianchi e fieno incontrano una leggera dolcezza di dattero, con più corpo dell'Ago d'Argento.",
+    "oneLine": "Una gemma e due foglie come una peonia in fiore — fiori bianchi e fieno incontrano una leggera dolcezza di dattero, con più corpo dell'Ago d'Argento.",
     "oxidation": "8%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "4–5 infusioni",
@@ -143,7 +143,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-shoumei": {
     "name": "Shou Mei",
-    "oneLine": "Un tè bianco dominato dalla foglia, dal nome delle sopracciglia di un vecchio, a lungo conservato e fatto sobbollire: fieno, datteri e frutta matura in un liquore albicocca profondo.",
+    "oneLine": "Un tè bianco dominato dalla foglia, dal nome delle sopracciglia di un vecchio, a lungo conservato e fatto sobbollire — fieno, datteri e frutta matura in un liquore albicocca profondo.",
     "oxidation": "10%",
     "ratioNote": "4 g per 200 ml; 5 g per 500 ml quando sobbolle",
     "rounds": "4–5 infusioni",
@@ -158,7 +158,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-aged": {
     "name": "Tè Bianco Invecchiato",
-    "oneLine": "Il bianco invecchiato del Fujian: un anno un tè, tre una medicina, sette un tesoro; il tempo scrive datteri, erbe e frutta secca in un liquore ambra profondo.",
+    "oneLine": "Il bianco invecchiato del Fujian: un anno un tè, tre una medicina, sette un tesoro — il tempo scrive datteri, erbe e frutta secca in un liquore ambra profondo.",
     "oxidation": "15%",
     "ratioNote": "5 g per 200 ml; 5 g per 500 ml quando sobbolle",
     "rounds": "5 o più infusioni",
@@ -173,7 +173,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-gongmei": {
     "name": "Gong Mei",
-    "oneLine": "Un tè bianco cai cha tra la Peonia Bianca e lo Shou Mei: fieno e fiori quieti incorniciano una dolcezza di dattero più chiara di quella dello Shou Mei.",
+    "oneLine": "Un tè bianco cai cha tra la Peonia Bianca e lo Shou Mei — fieno e fiori quieti incorniciano una dolcezza di dattero più chiara di quella dello Shou Mei.",
     "oxidation": "10%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "4–5 infusioni",
@@ -188,7 +188,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-luanguapian": {
     "name": "Lu'an Guapian",
-    "oneLine": "L'unico tè verde fatto di sola foglia, senza gemme né gambi: foglie piatte a seme di melone danno castagna tostata, corpo denso e dolcezza.",
+    "oneLine": "L'unico tè verde fatto di sola foglia, senza gemme né gambi — foglie piatte a seme di melone danno castagna tostata, corpo denso e dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -203,7 +203,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-houkui": {
     "name": "Taiping Houkui",
-    "oneLine": "Il tè verde più grande della Cina, pressato in stoffa e rete fino a una griglia: anche una foglia grande come un palmo dà orchidea e leggero umami senza amarezza.",
+    "oneLine": "Il tè verde più grande della Cina, pressato in stoffa e rete fino a una griglia — anche una foglia grande come un palmo dà orchidea e leggero umami senza amarezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -218,7 +218,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-maojian": {
     "name": "Xinyang Maojian",
-    "oneLine": "Il famoso tè dello Henan, medaglia d'oro all'esposizione Panama–Pacifico del 1915: foglie dritte come aghi si levano con erba, castagna e vivace astringenza.",
+    "oneLine": "Il famoso tè dello Henan, medaglia d'oro all'esposizione Panama–Pacifico del 1915 — foglie dritte come aghi si levano con erba, castagna e vivace astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -233,7 +233,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-lushan": {
     "name": "Lushan Yunwu",
-    "oneLine": "Tè del monte Lu, nella nebbia per oltre 190 giorni all'anno: foglie sottili e tenere, tostate lentamente, danno erba morbida e umami con poca astringenza.",
+    "oneLine": "Tè del monte Lu, nella nebbia per oltre 190 giorni all'anno — foglie sottili e tenere, tostate lentamente, danno erba morbida e umami con poca astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -248,7 +248,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-hojicha": {
     "name": "Hojicha",
-    "oneLine": "Nato nella Kyoto degli anni 1920, sencha tostato forte: un calore vicino ai 200 °C porta cereali tostati, caramello e legno, quasi senza amarezza.",
+    "oneLine": "Nato nella Kyoto degli anni 1920, sencha tostato forte — un calore vicino ai 200 °C porta cereali tostati, caramello e legno, quasi senza amarezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 130 ml",
     "rounds": "2–3 infusioni",
@@ -263,7 +263,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-genmaicha": {
     "name": "Genmaicha",
-    "oneLine": "Le famiglie dell'Edo allungavano il tè con riso integrale tostato: nocciolato di riso bruciacchiato e popcorn sulla punta verde del sencha.",
+    "oneLine": "Le famiglie dell'Edo allungavano il tè con riso integrale tostato — nocciolato di riso bruciacchiato e popcorn sulla punta verde del sencha.",
     "oxidation": "0%",
     "ratioNote": "3 g per 130 ml (riso incluso)",
     "rounds": "2–3 infusioni",
@@ -278,7 +278,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-hadong": {
     "name": "Ujeon (Hadong)",
-    "oneLine": "Hadong, distretto del tè fin dal Silla, e la sua foglia più precoce prima della Pioggia dei Cereali: giardini selvatici del Jirisan danno foglia fresca, tostatura e un umami lungo.",
+    "oneLine": "Hadong, distretto del tè fin dal Silla, e la sua foglia più precoce prima della Pioggia dei Cereali — giardini selvatici del Jirisan danno foglia fresca, tostatura e un umami lungo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -293,7 +293,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-sejak": {
     "name": "Sejak",
-    "oneLine": "La seconda raccolta dopo la Pioggia dei Cereali, tenera come la lingua di un passero: erba e tostatura più forti dell'ujeon, in chiusura una leggera astringenza.",
+    "oneLine": "La seconda raccolta dopo la Pioggia dei Cereali, tenera come la lingua di un passero — erba e tostatura più forti dell'ujeon, in chiusura una leggera astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -308,7 +308,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jungjak": {
     "name": "Jungjak",
-    "oneLine": "La terza qualità, il «passero di mezzo», raccolto quando le foglie si ispessiscono dopo l'inizio dell'estate: una tostatura calda e breve unisce tostatura e astringenza in un liquore verde profondo.",
+    "oneLine": "La terza qualità, il «passero di mezzo», raccolto quando le foglie si ispessiscono dopo l'inizio dell'estate — una tostatura calda e breve unisce tostatura e astringenza in un liquore verde profondo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -323,7 +323,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-daejak": {
     "name": "Daejak",
-    "oneLine": "L'ultima qualità di raccolta, il «passero grande» dell'estate dopo il Grano in Spiga: foglia grossa, tostatura e chiara astringenza che si ammorbidisce man mano che la tazza si raffredda.",
+    "oneLine": "L'ultima qualità di raccolta, il «passero grande» dell'estate dopo il Grano in Spiga — foglia grossa, tostatura e chiara astringenza che si ammorbidisce man mano che la tazza si raffredda.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml; buono fatto sobbollire",
     "rounds": "2–3 infusioni",
@@ -338,7 +338,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jukro": {
     "name": "Jukro",
-    "oneLine": "Foglia selvatica di Hadong girata più di 300 volte a mano in una pentola di ferro: umami profondo e una nota floreale restano chiari, con poca astringenza.",
+    "oneLine": "Foglia selvatica di Hadong girata più di 300 volte a mano in una pentola di ferro — umami profondo e una nota floreale restano chiari, con poca astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -353,7 +353,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-junshan": {
     "name": "Junshan Yinzhen",
-    "oneLine": "L'ago d'argento del tè giallo, da un'isola del Dongting, un tempo valeva più dell'oro: gemme ingiallite nella carta stanno in piedi nel bicchiere con una dolcezza di mais e burro.",
+    "oneLine": "L'ago d'argento del tè giallo, da un'isola del Dongting, un tempo valeva più dell'oro — gemme ingiallite nella carta stanno in piedi nel bicchiere con una dolcezza di mais e burro.",
     "oxidation": "10%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -368,7 +368,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-mengding": {
     "name": "Mengding Huangya",
-    "oneLine": "Tra i più antichi tè famosi della Cina, da una montagna piantata negli Han occidentali: gemme ammucchiate e ingiallite danno mais, burro e una dolcezza morbida.",
+    "oneLine": "Tra i più antichi tè famosi della Cina, da una montagna piantata negli Han occidentali — gemme ammucchiate e ingiallite danno mais, burro e una dolcezza morbida.",
     "oxidation": "15%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -383,7 +383,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-huoshan": {
     "name": "Huoshan Huangya",
-    "oneLine": "Un tè tributo dei Ming dai boschetti di bambù di Huoshan: foglie leggermente tostate e ingiallite danno cereali morbidi e dolcezza con una tenue astringenza.",
+    "oneLine": "Un tè tributo dei Ming dai boschetti di bambù di Huoshan — foglie leggermente tostate e ingiallite danno cereali morbidi e dolcezza con una tenue astringenza.",
     "oxidation": "15%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -398,7 +398,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-tieguanyin": {
     "name": "Tieguanyin di Anxi",
-    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong di riferimento di Anxi, ricondotto a un cespuglio trovato vicino a un tempio di Guanyin: semisfere strette danno orchidea e giglio, cremosità e dolcezza che ritorna.",
+    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong di riferimento di Anxi, ricondotto a un cespuglio trovato vicino a un tempio di Guanyin — semisfere strette danno orchidea e giglio, cremosità e dolcezza che ritorna.",
     "oxidation": "30%",
     "ratioNote": "7 g per 110 ml in un gaiwan",
     "rounds": "7–8 infusioni",
@@ -413,7 +413,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dahongpao": {
     "name": "Da Hong Pao (Wuyi)",
-    "oneLine": "Tè di roccia di Wuyi, della leggenda della veste rossa e dei cespugli madre sulla scogliera: foglie tostate da tre a sei volte sul carbone lasciano cacao, roccia bagnata e un finale lungo.",
+    "oneLine": "Tè di roccia di Wuyi, della leggenda della veste rossa e dei cespugli madre sulla scogliera — foglie tostate da tre a sei volte sul carbone lasciano cacao, roccia bagnata e un finale lungo.",
     "oxidation": "55%",
     "ratioNote": "7 g per 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -428,7 +428,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong": {
     "name": "Dancong della Fenice",
-    "oneLine": "I vecchi cespugli del monte della Fenice, ognuno lavorato separatamente: un cespuglio, un aroma di fiori bianchi, gardenia e miele, in chiusura la dolcezza che ritorna.",
+    "oneLine": "I vecchi cespugli del monte della Fenice, ognuno lavorato separatamente — un cespuglio, un aroma di fiori bianchi, gardenia e miele, in chiusura la dolcezza che ritorna.",
     "oxidation": "40%",
     "ratioNote": "7 g per 110 ml in un gaiwan",
     "rounds": "10 o più infusioni",
@@ -443,7 +443,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dongding": {
     "name": "Dong Ding",
-    "oneLine": "L'oolong taiwanese a media tostatura, ricondotto a 36 piantine di Wuyi portate nel 1855: cereali tostati, castagna e orchidea in equilibrio su una dolcezza morbida.",
+    "oneLine": "L'oolong taiwanese a media tostatura, ricondotto a 36 piantine di Wuyi portate nel 1855 — cereali tostati, castagna e orchidea in equilibrio su una dolcezza morbida.",
     "oxidation": "25%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–8 infusioni",
@@ -458,7 +458,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-alishan": {
     "name": "Oolong di Alta Montagna (Alishan)",
-    "oneLine": "Oolong di alta montagna dell'Alishan, diffusosi nel boom del tè degli anni 1980: foglie spesse danno orchidea, panna e mela verde su una dolcezza chiara e lunga.",
+    "oneLine": "Oolong di alta montagna dell'Alishan, diffusosi nel boom del tè degli anni 1980 — foglie spesse danno orchidea, panna e mela verde su una dolcezza chiara e lunga.",
     "oxidation": "20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–8 infusioni",
@@ -473,7 +473,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-beauty": {
     "name": "Bellezza Orientale",
-    "oneLine": "L'oolong dalle punte bianche che si dice la regina Vittoria abbia chiamato Bellezza Orientale: foglie morse dalla cicalina danno miele, pesca matura e rosa con una dolcezza rotonda.",
+    "oneLine": "L'oolong dalle punte bianche che si dice la regina Vittoria abbia chiamato Bellezza Orientale — foglie morse dalla cicalina danno miele, pesca matura e rosa con una dolcezza rotonda.",
     "oxidation": "60%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "5–6 infusioni",
@@ -488,7 +488,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-si-ji-chun": {
     "name": "Si Ji Chun",
-    "oneLine": "Dal nome di un albero di Muzha trovato per caso che germogliava tutto l'anno: foglie leggermente ossidate danno fiori di gardenia e gelsomino con una leggera dolcezza.",
+    "oneLine": "Dal nome di un albero di Muzha trovato per caso che germogliava tutto l'anno — foglie leggermente ossidate danno fiori di gardenia e gelsomino con una leggera dolcezza.",
     "oxidation": "15–20%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -503,7 +503,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-jin-xuan": {
     "name": "Jin Xuan",
-    "oneLine": "Il TTES n. 12 di Taiwan, registrato nel 1981: la foglia stessa dà latte e panna con gelsomino, in chiusura una dolcezza rotonda.",
+    "oneLine": "Il TTES n. 12 di Taiwan, registrato nel 1981 — la foglia stessa dà latte e panna con gelsomino, in chiusura una dolcezza rotonda.",
     "oxidation": "15–20%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -518,7 +518,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-pouchong": {
     "name": "Pouchong di Wen Shan",
-    "oneLine": "L'oolong leggero di Wen Shan, dal nome della carta che un tempo ne avvolgeva il profumo: un'ossidazione vicina al tè verde mantiene orchidea e gardenia chiare e leggere.",
+    "oneLine": "L'oolong leggero di Wen Shan, dal nome della carta che un tempo ne avvolgeva il profumo — un'ossidazione vicina al tè verde mantiene orchidea e gardenia chiare e leggere.",
     "oxidation": "8–12%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -533,7 +533,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-darjeeling-first": {
     "name": "Darjeeling Prima Raccolta",
-    "oneLine": "La prima raccolta «champagne del tè» da giardini nebbiosi a 2.000 m nell'Himalaya: una bassa ossidazione lascia fiorire leggeri uva verde, moscato e fiori bianchi.",
+    "oneLine": "La prima raccolta «champagne del tè» da giardini nebbiosi a 2.000 m nell'Himalaya — una bassa ossidazione lascia fiorire leggeri uva verde, moscato e fiori bianchi.",
     "oxidation": "85%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -548,7 +548,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-assam": {
     "name": "Assam Ortodosso",
-    "oneLine": "Tè a foglia grande dalla pianura del Brahmaputra, la più grande regione di tè nero del mondo: malto, miele e uvetta in un corpo denso, la spina dorsale del tè al latte.",
+    "oneLine": "Tè a foglia grande dalla pianura del Brahmaputra, la più grande regione di tè nero del mondo — malto, miele e uvetta in un corpo denso, la spina dorsale del tè al latte.",
     "oxidation": "95%",
     "ratioNote": "5 g per 200 ml; 5 g per 150 ml per il tè al latte",
     "rounds": "1–2 infusioni",
@@ -563,7 +563,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-assam-ctc": {
     "name": "Assam CTC",
-    "oneLine": "Tè nero CTC, iniziato con la prima macchina ad Amgoorie nel 1930: foglia in granuli che infonde un rosso profondo e un malto deciso che tiene testa a latte e spezie.",
+    "oneLine": "Tè nero CTC, iniziato con la prima macchina ad Amgoorie nel 1930 — foglia in granuli che infonde un rosso profondo e un malto deciso che tiene testa a latte e spezie.",
     "oxidation": "95%",
     "ratioNote": "3 g per 150 ml; 3 g per 200 ml liscio",
     "rounds": "1–2 infusioni",
@@ -578,7 +578,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-nilgiri": {
     "name": "Nilgiri",
-    "oneLine": "Tè nero dai Monti Azzurri, dove i primi giardini commerciali aprirono nel 1859: una freschezza di agrumi e menta sta chiara su un malto morbido.",
+    "oneLine": "Tè nero dai Monti Azzurri, dove i primi giardini commerciali aprirono nel 1859 — una freschezza di agrumi e menta sta chiara su un malto morbido.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -593,7 +593,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
-    "oneLine": "Lo «champagne di Ceylon» dai suoi giardini più alti a 1.800 m: l'aria fresca mantiene agrumi, fiori bianchi e un tocco di menta luminosi e delicati.",
+    "oneLine": "Lo «champagne di Ceylon» dai suoi giardini più alti a 1.800 m — l'aria fresca mantiene agrumi, fiori bianchi e un tocco di menta luminosi e delicati.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -608,7 +608,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-udapussellawa": {
     "name": "Uda Pussellawa",
-    "oneLine": "Tè dal più piccolo dei sette distretti di Ceylon: rosa della stagione fresca e leggeri agrumi su un corpo medio dal finale luminoso.",
+    "oneLine": "Tè dal più piccolo dei sette distretti di Ceylon — rosa della stagione fresca e leggeri agrumi su un corpo medio dal finale luminoso.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -623,7 +623,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-uva": {
     "name": "Uva",
-    "oneLine": "Uva, dove si incontrano entrambi i monsoni, al meglio nella stagione secca da luglio a settembre: freschezza di mentolo ed eucalipto arriva con astringenza nel finale.",
+    "oneLine": "Uva, dove si incontrano entrambi i monsoni, al meglio nella stagione secca da luglio a settembre — freschezza di mentolo ed eucalipto arriva con astringenza nel finale.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -638,7 +638,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-dimbula": {
     "name": "Dimbula",
-    "oneLine": "Un pilastro delle miscele per la colazione inglese, dalle alture centrali di Ceylon: fiore, agrumi e malto in equilibrio, con moderata astringenza.",
+    "oneLine": "Un pilastro delle miscele per la colazione inglese, dalle alture centrali di Ceylon — fiore, agrumi e malto in equilibrio, con moderata astringenza.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -653,7 +653,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-sabaragamuwa": {
     "name": "Sabaragamuwa",
-    "oneLine": "Un tè di Ceylon dall'umida pianura del sud-ovest, con la foglia mantenuta morbida: frutta matura e miele stanno rotondi in un corpo morbido.",
+    "oneLine": "Un tè di Ceylon dall'umida pianura del sud-ovest, con la foglia mantenuta morbida — frutta matura e miele stanno rotondi in un corpo morbido.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -668,7 +668,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-kandy": {
     "name": "Kandy",
-    "oneLine": "Dove iniziò il tè di Ceylon, con la prima piantagione commerciale di Taylor nel 1867: foglie di media altitudine danno malto morbido e fiori con poca astringenza.",
+    "oneLine": "Dove iniziò il tè di Ceylon, con la prima piantagione commerciale di Taylor nel 1867 — foglie di media altitudine danno malto morbido e fiori con poca astringenza.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -683,7 +683,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-ruhuna": {
     "name": "Ruhuna",
-    "oneLine": "Un tè di Ceylon della pianura meridionale, ossidato in fretta nel caldo: il liquore più scuro, malto ampio e forte astringenza fatti per il tè al latte.",
+    "oneLine": "Un tè di Ceylon della pianura meridionale, ossidato in fretta nel caldo — il liquore più scuro, malto ampio e forte astringenza fatti per il tè al latte.",
     "oxidation": "90%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -698,7 +698,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-keemun": {
     "name": "Keemun",
-    "oneLine": "Uno dei tre grandi tè neri del mondo, prodotto dal 1875 con un metodo del Fujian: foglie finemente arrotolate si aprono in rosa, orchidea e cioccolato fondente in un finale lungo.",
+    "oneLine": "Uno dei tre grandi tè neri del mondo, prodotto dal 1875 con un metodo del Fujian — foglie finemente arrotolate si aprono in rosa, orchidea e cioccolato fondente in un finale lungo.",
     "oxidation": "90%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "1–2 infusioni",
@@ -713,7 +713,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-lapsang": {
     "name": "Lapsang Souchong",
-    "oneLine": "Il tè nero nato quando la foglia si ossidò durante una fuga dai soldati e fu essiccata in fretta sul pino: fumo di pino, catrame e frutta secca, profondo e pesante.",
+    "oneLine": "Il tè nero nato quando la foglia si ossidò durante una fuga dai soldati e fu essiccata in fretta sul pino — fumo di pino, catrame e frutta secca, profondo e pesante.",
     "oxidation": "95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -728,7 +728,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-jinjunmei": {
     "name": "Jin Jun Mei",
-    "oneLine": "Un prezioso tè nero creato nel 2005 dalle sole gemme primaverili del Lapsang: niente fumo, così restano miele, fiori bianchi e albicocca secca, con una dolcezza morbida e lunga.",
+    "oneLine": "Un prezioso tè nero creato nel 2005 dalle sole gemme primaverili del Lapsang — niente fumo, così restano miele, fiori bianchi e albicocca secca, con una dolcezza morbida e lunga.",
     "oxidation": "85%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "2 infusioni",
@@ -743,7 +743,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-dianhong": {
     "name": "Dianhong",
-    "oneLine": "Un giovane tè nero a foglia grande dello Yunnan, prodotto per la prima volta a Fengqing nel 1939: una lunga ossidazione porta gemme dorate, miele e prugna secca in un corpo denso.",
+    "oneLine": "Un giovane tè nero a foglia grande dello Yunnan, prodotto per la prima volta a Fengqing nel 1939 — una lunga ossidazione porta gemme dorate, miele e prugna secca in un corpo denso.",
     "oxidation": "95%",
     "ratioNote": "5 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -758,7 +758,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-masala": {
     "name": "Masala Chai",
-    "oneLine": "La tazza quotidiana del chai-wallah, affermata nell'India coloniale: forte Assam CTC bollito con zenzero, cardamomo, cannella e latte, caldo e rotondo.",
+    "oneLine": "La tazza quotidiana del chai-wallah, affermata nell'India coloniale — forte Assam CTC bollito con zenzero, cardamomo, cannella e latte, caldo e rotondo.",
     "oxidation": "95%",
     "ratioNote": "5 g per 150 ml, poi metà latte",
     "rounds": "Una bollitura",
@@ -773,7 +773,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-sikkim": {
     "name": "Temi (Sikkim)",
-    "oneLine": "Dall'unico giardino del Sikkim, nel primo Stato indiano interamente biologico: le altezze himalayane fioriscono di fiori e leggero moscato su un corpo morbido.",
+    "oneLine": "Dall'unico giardino del Sikkim, nel primo Stato indiano interamente biologico — le altezze himalayane fioriscono di fiori e leggero moscato su un corpo morbido.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -788,7 +788,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-nepal": {
     "name": "Ilam (Nepal)",
-    "oneLine": "Un tè nero d'altura di Ilam, in Nepal, proprio accanto a Darjeeling: foglie di piccole fattorie che fioriscono lievemente di fiori, uva verde e moscato.",
+    "oneLine": "Un tè nero d'altura di Ilam, in Nepal, proprio accanto a Darjeeling — foglie di piccole fattorie che fioriscono lievemente di fiori, uva verde e moscato.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -803,7 +803,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-kenya": {
     "name": "CTC (Kenya)",
-    "oneLine": "CTC del Kenya equatoriale, uno dei tre maggiori esportatori mondiali di tè nero: foglia sminuzzata che dà un infuso rosso intenso, malto forte e una forza che regge il latte.",
+    "oneLine": "CTC del Kenya equatoriale, uno dei tre maggiori esportatori mondiali di tè nero — foglia sminuzzata che dà un infuso rosso intenso, malto forte e una forza che regge il latte.",
     "oxidation": "95%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -818,7 +818,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-jaksal": {
     "name": "Jaksal (Hadong)",
-    "oneLine": "Jaksal, foglia verde di Hadong completamente ossidata sui pendii del monte Jiri: il suo nome dialettale per la foglia giovane porta miele, frutta secca e malto morbido.",
+    "oneLine": "Jaksal, foglia verde di Hadong completamente ossidata sui pendii del monte Jiri — il suo nome dialettale per la foglia giovane porta miele, frutta secca e malto morbido.",
     "oxidation": "90%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "1–2 infusioni",
@@ -833,7 +833,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-ruby18": {
     "name": "Lago del Sole e della Luna",
-    "oneLine": "Il Ruby del Lago del Sole e della Luna, incrocio tra tè selvatico taiwanese e assamica birmana: foglia grande a lunga ossidazione che esala menta, cannella e noce moscata, con finale lungo.",
+    "oneLine": "Il Ruby del Lago del Sole e della Luna, incrocio tra tè selvatico taiwanese e assamica birmana — foglia grande a lunga ossidazione che esala menta, cannella e noce moscata, con finale lungo.",
     "oxidation": "95%",
     "ratioNote": "5 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -848,7 +848,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-kangra": {
     "name": "Kangra",
-    "oneLine": "Tè dei pendii alimentati dalla neve di Kangra, la «valle degli dei»: prodotto solo con il metodo ortodosso, fiori e legno secco su un finale dolce, più delicato del Darjeeling.",
+    "oneLine": "Tè dei pendii alimentati dalla neve di Kangra, la «valle degli dei» — prodotto solo con il metodo ortodosso, fiori e legno secco su un finale dolce, più delicato del Darjeeling.",
     "oxidation": "circa 90%",
     "ratioNote": "2,5–3 g per 250 ml",
     "rounds": "2–3 infusioni",
@@ -863,7 +863,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-munnar": {
     "name": "Munnar",
-    "oneLine": "Tè nero di Munnar, nei Ghati occidentali, a 950–2.600 m: profumo pulito di biscotto e malto, infuso dorato con fondo aranciato e forza vivace su un corpo rotondo.",
+    "oneLine": "Tè nero di Munnar, nei Ghati occidentali, a 950–2.600 m — profumo pulito di biscotto e malto, infuso dorato con fondo aranciato e forza vivace su un corpo rotondo.",
     "oxidation": "circa 95%",
     "ratioNote": "2,5 g per 250 ml",
     "rounds": "2–3 infusioni",
@@ -878,7 +878,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-sheng": {
     "name": "Sheng Pu-erh",
-    "oneLine": "Sheng pu-erh dello Yunnan, un tempo tributo dei Qing: pressato e invecchiato, matura da frutta secca e miele verso datteri, erbe e legno vecchio.",
+    "oneLine": "Sheng pu-erh dello Yunnan, un tempo tributo dei Qing — pressato e invecchiato, matura da frutta secca e miele verso datteri, erbe e legno vecchio.",
     "oxidation": "Post-fermentato · crudo",
     "ratioNote": "5 g per 100 ml in un gaiwan; risciacquare una volta",
     "rounds": "8 o più infusioni",
@@ -893,7 +893,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-shou": {
     "name": "Shou Pu-erh",
-    "oneLine": "Shou pu-erh maturato in anticipo con il wo dui, sviluppato a Kunming nel 1973: terra, datteri e fungo con una dolcezza morbida, senza lunga attesa.",
+    "oneLine": "Shou pu-erh maturato in anticipo con il wo dui, sviluppato a Kunming nel 1973 — terra, datteri e fungo con una dolcezza morbida, senza lunga attesa.",
     "oxidation": "Post-fermentato · maturo",
     "ratioNote": "5 g per 100 ml; risciacquare due volte",
     "rounds": "8 o più infusioni",
@@ -908,7 +908,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-anhua": {
     "name": "Tè scuro di Anhua",
-    "oneLine": "Tè scuro di Anhua, patria del tè di frontiera Ming–Qing e famoso per i suoi tronchi da mille liang: essiccato al fumo di pino, per fumo, datteri ed erbe profonde.",
+    "oneLine": "Tè scuro di Anhua, patria del tè di frontiera Ming–Qing e famoso per i suoi tronchi da mille liang — essiccato al fumo di pino, per fumo, datteri ed erbe profonde.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -923,7 +923,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-liubao": {
     "name": "Liu Bao",
-    "oneLine": "Il Liu Bao del Guangxi, annoverato tra i 24 tè famosi della Cina in epoca Qing: invecchiato in cesti di bambù, per fungo, noce di betel e dolcezza morbida.",
+    "oneLine": "Il Liu Bao del Guangxi, annoverato tra i 24 tè famosi della Cina in epoca Qing — invecchiato in cesti di bambù, per fungo, noce di betel e dolcezza morbida.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -938,7 +938,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-cheongtaejeon": {
     "name": "Cheongtaejeon",
-    "oneLine": "Cheongtaejeon, tè scuro coreano fatto rivivere a Jangheung nella forma di moneta di epoca Joseon: cotto a vapore, pressato e fermentato, per terra calda, erbe e datteri.",
+    "oneLine": "Cheongtaejeon, tè scuro coreano fatto rivivere a Jangheung nella forma di moneta di epoca Joseon — cotto a vapore, pressato e fermentato, per terra calda, erbe e datteri.",
     "oxidation": "Post-fermentato",
     "ratioNote": "Una moneta (5 g) per 200 ml",
     "rounds": "3 o più infusioni",
@@ -953,7 +953,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-earlgrey": {
     "name": "Earl Grey",
-    "oneLine": "Il tè nero profumato originale, immerso nella leggenda dell'Earl Grey degli anni 1830: bergamotto calabrese che fiorisce in agrumi e fiori.",
+    "oneLine": "Il tè nero profumato originale, immerso nella leggenda dell'Earl Grey degli anni 1830 — bergamotto calabrese che fiorisce in agrumi e fiori.",
     "oxidation": "95%",
     "ratioNote": "1 parte di foglia per 60 di acqua — 3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -968,7 +968,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-ladygrey": {
     "name": "Lady Grey",
-    "oneLine": "La variazione più morbida, intitolata alla contessa Grey: bergamotto unito a scorza di limone e arancia e fiori, con una leggera dolcezza.",
+    "oneLine": "La variazione più morbida, intitolata alla contessa Grey — bergamotto unito a scorza di limone e arancia e fiori, con una leggera dolcezza.",
     "oxidation": "95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -983,7 +983,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-englishbreakfast": {
     "name": "English Breakfast",
-    "oneLine": "La miscela forte stabilitasi sulle tavole della colazione britannica del XIX secolo: Assam, Ceylon e Keemun in malto, miele e frutta secca, che regge il latte.",
+    "oneLine": "La miscela forte stabilitasi sulle tavole della colazione britannica del XIX secolo — Assam, Ceylon e Keemun in malto, miele e frutta secca, che regge il latte.",
     "oxidation": "95%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -998,7 +998,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-jasmine": {
     "name": "Tè al gelsomino",
-    "oneLine": "Tè al gelsomino, iniziato sotto i Song e perfezionato nel Fujian dei Qing: fiori delle notti estive stratificati più e più volte sull'umami morbido del tè verde.",
+    "oneLine": "Tè al gelsomino, iniziato sotto i Song e perfezionato nel Fujian dei Qing — fiori delle notti estive stratificati più e più volte sull'umami morbido del tè verde.",
     "oxidation": "90% (base verde)",
     "ratioNote": "4 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -1013,7 +1013,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-hongkong": {
     "name": "Miscela di Hong Kong",
-    "oneLine": "Una miscela per il tè al latte di Hong Kong, basata soprattutto su tè nero di Ceylon: con latte evaporato non zuccherato diventa il famoso tè al latte di Hong Kong (tè al latte calza di seta).",
+    "oneLine": "Una miscela per il tè al latte di Hong Kong, basata soprattutto su tè nero di Ceylon — con latte evaporato non zuccherato diventa il famoso tè al latte di Hong Kong (tè al latte calza di seta).",
     "oxidation": "95%",
     "ratioNote": "8 g per 200 ml; latte a piacere",
     "rounds": "Una preparazione",
@@ -1028,7 +1028,7 @@ window.TEAFaiDataIt = (function () {
   },
   "fruit-daechu": {
     "name": "Tè di giuggiole",
-    "oneLine": "Un tè invernale coreano di giuggiole secche sobbollite, famoso da Gyeongsan e Boeun: dolcezza di giuggiola, una leggera nota tostata e corpo morbido.",
+    "oneLine": "Un tè invernale coreano di giuggiole secche sobbollite, famoso da Gyeongsan e Boeun — dolcezza di giuggiola, una leggera nota tostata e corpo morbido.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "5–6 giuggiole o 2 cucchiai di cheong per 200 ml",
     "rounds": "Una preparazione (il cheong si può rabboccare)",
@@ -1042,7 +1042,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-ginger": {
     "name": "Tè allo zenzero",
-    "oneLine": "Una conserva tradizionale di zenzero tagliato sottile nel miele, dalla Corea e dalla Cina: calore pepato pulito avvolto nella dolcezza del miele.",
+    "oneLine": "Una conserva tradizionale di zenzero tagliato sottile nel miele, dalla Corea e dalla Cina — calore pepato pulito avvolto nella dolcezza del miele.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 cucchiai di cheong per 200 ml",
     "rounds": "Una preparazione",
@@ -1056,7 +1056,7 @@ window.TEAFaiDataIt = (function () {
   },
   "fruit-yuja": {
     "name": "Tè al cedro",
-    "oneLine": "Un tè invernale di cedro di tardo autunno da Goheung e Wando, conservato con tutta la scorza nel miele: aroma di scorza di agrumi e acidità pulita.",
+    "oneLine": "Un tè invernale di cedro di tardo autunno da Goheung e Wando, conservato con tutta la scorza nel miele — aroma di scorza di agrumi e acidità pulita.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 cucchiai di cheong per 200 ml",
     "rounds": "Una preparazione",
@@ -1070,7 +1070,7 @@ window.TEAFaiDataIt = (function () {
   },
   "fruit-omija": {
     "name": "Tè di schisandra",
-    "oneLine": "Tè di schisandra da bacche rosse di settembre di Mungyeong e Jeongseon: acido, dolce, amaro, salato e pungente stratificati in una tazza.",
+    "oneLine": "Tè di schisandra da bacche rosse di settembre di Mungyeong e Jeongseon — acido, dolce, amaro, salato e pungente stratificati in una tazza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 cucchiai di cheong per 200 ml; va bene anche l'acqua fredda",
     "rounds": "Una preparazione",
@@ -1084,7 +1084,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-ssanghwa": {
     "name": "Tè ssanghwa",
-    "oneLine": "Un decotto tradizionale coreano di nove erbe, da peonia e rehmannia ad astragalo e angelica: profondo, pesante, amaro e dolce insieme.",
+    "oneLine": "Un decotto tradizionale coreano di nove erbe, da peonia e rehmannia ad astragalo e angelica — profondo, pesante, amaro e dolce insieme.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "Una confezione da 200 ml, così com'è",
     "rounds": "Una preparazione",
@@ -1098,7 +1098,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-dunggulle": {
     "name": "Tè di sigillo di Salomone",
-    "oneLine": "Radice tostata di sigillo di Salomone, scavata in autunno ed essiccata: nocciolato di cereali tostati e leggera dolcezza al posto del caffè.",
+    "oneLine": "Radice tostata di sigillo di Salomone, scavata in autunno ed essiccata — nocciolato di cereali tostati e leggera dolcezza al posto del caffè.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1112,7 +1112,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-barley": {
     "name": "Tè d'orzo",
-    "oneLine": "Il tè quotidiano della Corea, orzo non decorticato tostato, bollito e bevuto come acqua: aroma di cereali tostati con finale pulito, tutto il giorno.",
+    "oneLine": "Il tè quotidiano della Corea, orzo non decorticato tostato, bollito e bevuto come acqua — aroma di cereali tostati con finale pulito, tutto il giorno.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "20 g di orzo tostato per 1 L",
     "rounds": "Una bollitura, bevuta durante la giornata",
@@ -1126,7 +1126,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-persimmon": {
     "name": "Tè di foglie di cachi",
-    "oneLine": "Un tè coreano di foglie di cachi di inizio estate, cotte a vapore o essiccate: erba leggera e dolcezza con poca astringenza.",
+    "oneLine": "Un tè coreano di foglie di cachi di inizio estate, cotte a vapore o essiccate — erba leggera e dolcezza con poca astringenza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1140,7 +1140,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-mulberry": {
     "name": "Tè di foglie di gelso",
-    "oneLine": "Un tè di foglie di gelso di tarda primavera, essiccate e tostate in Corea e in Cina: nocciolato di foglia tostata e dolcezza leggera e morbida.",
+    "oneLine": "Un tè di foglie di gelso di tarda primavera, essiccate e tostate in Corea e in Cina — nocciolato di foglia tostata e dolcezza leggera e morbida.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1154,7 +1154,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lotus": {
     "name": "Tè di foglie di loto",
-    "oneLine": "Un profumato tè di foglie di loto estive essiccate: aroma verde e lieve amarezza con finale rinfrescante e pulito.",
+    "oneLine": "Un profumato tè di foglie di loto estive essiccate — aroma verde e lieve amarezza con finale rinfrescante e pulito.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1168,7 +1168,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-balloonflower": {
     "name": "Tè di radice di platycodon",
-    "oneLine": "Un tradizionale tè di radice di platycodon autunnale essiccata, in decotto: leggera amarezza, dolcezza e l'aroma profondo proprio della radice.",
+    "oneLine": "Un tradizionale tè di radice di platycodon autunnale essiccata, in decotto — leggera amarezza, dolcezza e l'aroma profondo proprio della radice.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1182,7 +1182,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-mugwort": {
     "name": "Tè di artemisia",
-    "oneLine": "La tazza della primavera: giovane artemisia di marzo–aprile, essiccata e infusa: aroma verde e lieve amarezza, profumata bevuta calda.",
+    "oneLine": "La tazza della primavera: giovane artemisia di marzo–aprile, essiccata e infusa — aroma verde e lieve amarezza, profumata bevuta calda.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1196,7 +1196,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-chamomile": {
     "name": "Camomilla",
-    "oneLine": "Un tè di fiori di camomilla essiccata dall'Egitto, dalla Germania e oltre: mela, miele e fieno, morbido e lievemente dolce.",
+    "oneLine": "Un tè di fiori di camomilla essiccata dall'Egitto, dalla Germania e oltre — mela, miele e fieno, morbido e lievemente dolce.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g (un cucchiaino di fiori) per 200 ml",
     "rounds": "1–2 infusioni",
@@ -1210,7 +1210,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-peppermint": {
     "name": "Menta piperita",
-    "oneLine": "Un tè alle erbe di foglie di menta essiccate dall'Europa e dall'America: fresca freschezza di mentolo, senza astringenza.",
+    "oneLine": "Un tè alle erbe di foglie di menta essiccate dall'Europa e dall'America — fresca freschezza di mentolo, senza astringenza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -1224,7 +1224,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-hibiscus": {
     "name": "Ibisco",
-    "oneLine": "Un tè rosso di calici essiccati di rosella: acidità aspra di frutti di bosco e infuso rosso intenso, che brillano al massimo serviti freddi.",
+    "oneLine": "Un tè rosso di calici essiccati di rosella — acidità aspra di frutti di bosco e infuso rosso intenso, che brillano al massimo serviti freddi.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -1238,7 +1238,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-rooibos": {
     "name": "Rooibos",
-    "oneLine": "Il cespuglio rosso del Sudafrica, dal Cederberg, con foglie ad ago fermentate: vaniglia, fico e dolcezza di miele, che accoglie anche il latte.",
+    "oneLine": "Il cespuglio rosso del Sudafrica, dal Cederberg, con foglie ad ago fermentate — vaniglia, fico e dolcezza di miele, che accoglie anche il latte.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1252,7 +1252,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-mate": {
     "name": "Yerba mate",
-    "oneLine": "Il mate del Sudamerica, condiviso da una zucca con una cannuccia di metallo: erba, fieno e leggero fumo con finale amaro.",
+    "oneLine": "Il mate del Sudamerica, condiviso da una zucca con una cannuccia di metallo — erba, fieno e leggero fumo con finale amaro.",
     "oxidation": "Nessuna · contiene caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -1266,7 +1266,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lavender": {
     "name": "Lavanda",
-    "oneLine": "Un tè di fiori della lavanda viola della Provenza, essiccata: così profumato di lavanda, miele e leggero agrume che poco basta.",
+    "oneLine": "Un tè di fiori della lavanda viola della Provenza, essiccata — così profumato di lavanda, miele e leggero agrume che poco basta.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "1 g per 200 ml",
     "rounds": "Una infusione",
@@ -1280,7 +1280,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lemongrass": {
     "name": "Citronella",
-    "oneLine": "Un tè d'erba di steli e foglie essiccati di citronella dalla Thailandia e dal Vietnam: limone e agrumi su un accenno di zenzero, rinfrescante.",
+    "oneLine": "Un tè d'erba di steli e foglie essiccati di citronella dalla Thailandia e dal Vietnam — limone e agrumi su un accenno di zenzero, rinfrescante.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -1294,7 +1294,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-chrysanthemum": {
     "name": "Tè di crisantemo",
-    "oneLine": "Il tè di fiori delle case da tè e dei negozi di erboristeria di Hong Kong: crisantemi essiccati di Hangzhou infusi e dolcificati delicatamente con zucchero candito.",
+    "oneLine": "Il tè di fiori delle case da tè e dei negozi di erboristeria di Hong Kong — crisantemi essiccati di Hangzhou infusi e dolcificati delicatamente con zucchero candito.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g (6–8 fiori) per 200 ml",
     "rounds": "2 infusioni",
@@ -1308,7 +1308,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-thainguyen": {
     "name": "Thai Nguyen",
-    "oneLine": "Il tè verde di Thai Nguyen, che il Vietnam chiama il suo «primo tè famoso»: tostato in padella e attorcigliato a mano, con aroma verde tostato e finale che passa da astringente a dolce.",
+    "oneLine": "Il tè verde di Thai Nguyen, che il Vietnam chiama il suo «primo tè famoso» — tostato in padella e attorcigliato a mano, con aroma verde tostato e finale che passa da astringente a dolce.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1323,7 +1323,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-cuiyu": {
     "name": "Oolong Cui Yu (Taiwan)",
-    "oneLine": "Cui Yu, la cultivar che la Stazione di ricerca ed estensione del tè di Taiwan nominò nel 1981 come TTES n. 13: un profumo selvatico di fiori bianchi, di fiore di noce di betel e gardenia, che riempie il naso, su una dolcezza leggera e pulita.",
+    "oneLine": "Cui Yu, la cultivar che la Stazione di ricerca ed estensione del tè di Taiwan nominò nel 1981 come TTES n. 13 — un profumo selvatico di fiori bianchi, di fiore di noce di betel e gardenia, che riempie il naso, su una dolcezza leggera e pulita.",
     "oxidation": "circa 18%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "4 infusioni",
@@ -1338,7 +1338,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Scimmia Dorata)",
-    "oneLine": "Un tè nero del Fujian i cui boccioli dorati e lanuginosi si arricciano come la zampa di una scimmia: cacao, miele e patata dolce arrosto su un corpo morbido e rotondo.",
+    "oneLine": "Un tè nero del Fujian i cui boccioli dorati e lanuginosi si arricciano come la zampa di una scimmia — cacao, miele e patata dolce arrosto su un corpo morbido e rotondo.",
     "oxidation": "95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -1353,7 +1353,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-yulan": {
     "name": "Yulan",
-    "oneLine": "Il profumo degli angoli di strada di Taiwan: fiori bianchi di michelia profumati sull'oolong, una nota floreale dolce e semplice che riposa leggera su un pulito sapore di tè.",
+    "oneLine": "Il profumo degli angoli di strada di Taiwan — fiori bianchi di michelia profumati sull'oolong, una nota floreale dolce e semplice che riposa leggera su un pulito sapore di tè.",
     "oxidation": "circa 20%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "4 infusioni",
@@ -1368,7 +1368,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-new-vithanakande": {
     "name": "New Vithanakande",
-    "oneLine": "Una famosa tenuta di bassa quota presso Ratnapura, la città delle gemme: cioccolato dolce-amaro, caramello e miele su un corpo rotondo e pieno.",
+    "oneLine": "Una famosa tenuta di bassa quota presso Ratnapura, la città delle gemme — cioccolato dolce-amaro, caramello e miele su un corpo rotondo e pieno.",
     "oxidation": "90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -1383,7 +1383,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-bailin": {
     "name": "Bailin Gongfu",
-    "oneLine": "Un tè nero di Fuding, patria del tè bianco: foglie dalle punte dorate che danno patata dolce arrosto, caramello e miele.",
+    "oneLine": "Un tè nero di Fuding, patria del tè bianco — foglie dalle punte dorate che danno patata dolce arrosto, caramello e miele.",
     "oxidation": "95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -1398,7 +1398,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-huangguanyin": {
     "name": "Huang Guanyin",
-    "oneLine": "Una cultivar di oolong incrociata da Tieguanyin e Huangdan: la chiara fragranza di orchidea del Tieguanyin con la ricca profondità dello Huangdan, prodotto sia come tè di roccia Wuyi sia in stile Anxi.",
+    "oneLine": "Una cultivar di oolong incrociata da Tieguanyin e Huangdan — la chiara fragranza di orchidea del Tieguanyin con la ricca profondità dello Huangdan, prodotto sia come tè di roccia Wuyi sia in stile Anxi.",
     "oxidation": "circa 50%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "8+ infusioni",
@@ -1413,7 +1413,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yuhua": {
     "name": "Nanjing Yuhua",
-    "oneLine": "Il tè verde a forma di ago di Nanjing, creato in memoria dei martiri: foglie sottili e dritte come aghi di pino, con chiaro e rinfrescante profumo erbaceo e dolcezza morbida.",
+    "oneLine": "Il tè verde a forma di ago di Nanjing, creato in memoria dei martiri — foglie sottili e dritte come aghi di pino, con chiaro e rinfrescante profumo erbaceo e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml; la bassa temperatura è tutto il trucco",
     "rounds": "3–4 infusioni",
@@ -1428,7 +1428,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-yinjunmei": {
     "name": "Yin Jun Mei",
-    "oneLine": "Nato nel 2005 insieme al Jin Jun Mei sui monti Wuyi: un bocciolo con una foglia, e niente fumo, così emerge una morbida dolcezza di miele e frutta.",
+    "oneLine": "Nato nel 2005 insieme al Jin Jun Mei sui monti Wuyi — un bocciolo con una foglia, e niente fumo, così emerge una morbida dolcezza di miele e frutta.",
     "oxidation": "85%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "2 infusioni",
@@ -1443,7 +1443,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-bitan": {
     "name": "Bitan Piaoxue (Gelsomino)",
-    "oneLine": "Il tè al gelsomino del Sichuan, petali bianchi che derivano come neve su uno stagno verde giada: la freschezza del tè verde di Emei sotto un profondo profumo floreale.",
+    "oneLine": "Il tè al gelsomino del Sichuan, petali bianchi che derivano come neve su uno stagno verde giada — la freschezza del tè verde di Emei sotto un profondo profumo floreale.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
@@ -1458,7 +1458,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zhuyeqing": {
     "name": "Zhu Ye Qing",
-    "oneLine": "Zhu Ye Qing, iniziato sul monte Emei nel 1964: boccioli pre-Qingming fissati piatti come foglie di bambù, con leggero aroma d'erba e dolcezza pulita.",
+    "oneLine": "Zhu Ye Qing, iniziato sul monte Emei nel 1964 — boccioli pre-Qingming fissati piatti come foglie di bambù, con leggero aroma d'erba e dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1473,7 +1473,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-enshi-yulu": {
     "name": "Enshi Yulu",
-    "oneLine": "Enshi Yulu, tè verde al vapore dello Hubei fin dai Qing: cotto a vapore e attorcigliato in aghi, per umami sapido e un margine di alghe.",
+    "oneLine": "Enshi Yulu, tè verde al vapore dello Hubei fin dai Qing — cotto a vapore e attorcigliato in aghi, per umami sapido e un margine di alghe.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1488,7 +1488,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-anji-baipian": {
     "name": "Anji Bai Cha",
-    "oneLine": "Anji Bai Cha, un tè verde nonostante il nome «bianco»: dalla cultivar Baiye 1, pallida in primavera, ricco di umami con quasi nessuna astringenza.",
+    "oneLine": "Anji Bai Cha, un tè verde nonostante il nome «bianco» — dalla cultivar Baiye 1, pallida in primavera, ricco di umami con quasi nessuna astringenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1503,7 +1503,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gougunao": {
     "name": "Gougunao",
-    "oneLine": "Gougunao, che si dice abbia vinto l'oro all'esposizione di Panama del 1915: foglie fini da una valle nebbiosa dello Jiangxi, profumate di orchidea e delicatamente dolci.",
+    "oneLine": "Gougunao, che si dice abbia vinto l'oro all'esposizione di Panama del 1915 — foglie fini da una valle nebbiosa dello Jiangxi, profumate di orchidea e delicatamente dolci.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1518,7 +1518,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wuyuan-mingmei": {
     "name": "Wuyuan Mingmei",
-    "oneLine": "Wuyuan Mingmei, creato nel 1958 e annoverato tra i tè famosi della Cina: foglie arrotolate a forma di sopracciglio, con erba delicata e dolcezza di castagna.",
+    "oneLine": "Wuyuan Mingmei, creato nel 1958 e annoverato tra i tè famosi della Cina — foglie arrotolate a forma di sopracciglio, con erba delicata e dolcezza di castagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1533,7 +1533,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-mengding-ganlu": {
     "name": "Mengding Ganlu",
-    "oneLine": "Mengding Ganlu, tè tributo fin dai Tang: tostato e arrotolato tre volte in un ricciolo fine, con note tostate di castagna e soia.",
+    "oneLine": "Mengding Ganlu, tè tributo fin dai Tang — tostato e arrotolato tre volte in un ricciolo fine, con note tostate di castagna e soia.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1548,7 +1548,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-hanzhong-xianhao": {
     "name": "Hanzhong Xianhao",
-    "oneLine": "Hanzhong Xianhao, dal limite settentrionale delle terre del tè in Cina: foglia primaverile spessa dopo un lungo inverno, con erba, fiori e dolcezza persistente.",
+    "oneLine": "Hanzhong Xianhao, dal limite settentrionale delle terre del tè in Cina — foglia primaverile spessa dopo un lungo inverno, con erba, fiori e dolcezza persistente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1563,7 +1563,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-huiming": {
     "name": "Tè Huiming",
-    "oneLine": "Huiming, che prende direttamente il nome dal tempio di montagna dello Zhejiang dove nacque: gemme tenere tostate a bassa temperatura, con fiori delicati, erba e dolcezza pulita.",
+    "oneLine": "Huiming, che prende direttamente il nome dal tempio di montagna dello Zhejiang dove nacque — gemme tenere tostate a bassa temperatura, con fiori delicati, erba e dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1578,7 +1578,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-boseong": {
     "name": "Tè verde di Boseong",
-    "oneLine": "Tè verde di Boseong, le più estese piantagioni di tè della Corea: raccolto dalla primavera al daejak, tostato ed erbaceo con dolcezza sullo sfondo.",
+    "oneLine": "Tè verde di Boseong, le più estese piantagioni di tè della Corea — raccolto dalla primavera al daejak, tostato ed erbaceo con dolcezza sullo sfondo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -1593,7 +1593,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-sanxia-biluochun": {
     "name": "Biluochun (Sanxia)",
-    "oneLine": "Il tè verde di Sanxia, che porta a Taiwan dagli anni 1940 il nome del Biluochun di Dongting, Jiangsu: foglie a spirale con erba verde e delicata dolcezza fruttata.",
+    "oneLine": "Il tè verde di Sanxia, che porta a Taiwan dagli anni 1940 il nome del Biluochun di Dongting, Jiangsu — foglie a spirale con erba verde e delicata dolcezza fruttata.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1608,7 +1608,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kabusecha": {
     "name": "Kabusecha",
-    "oneLine": "Kabusecha, tra sencha e gyokuro, ombreggiato appena una o due settimane: l'ombra esalta l'umami, stratificando note di alga su una profonda dolcezza.",
+    "oneLine": "Kabusecha, tra sencha e gyokuro, ombreggiato appena una o due settimane — l'ombra esalta l'umami, stratificando note di alga su una profonda dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1623,7 +1623,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kamairicha": {
     "name": "Kamairicha",
-    "oneLine": "Una rarità nel Giappone dei tè al vapore: tè verde del Kyushu tostato nel wok, con tostatura di cereali e leggera dolcezza, senza nota di alga.",
+    "oneLine": "Una rarità nel Giappone dei tè al vapore — tè verde del Kyushu tostato nel wok, con tostatura di cereali e leggera dolcezza, senza nota di alga.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1638,7 +1638,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-dafo-longjing": {
     "name": "Dafo Longjing",
-    "oneLine": "Un Longjing di Xinchang, Zhejiang, raccolto prima di quello del Lago dell'Ovest: foglie appiattite a mano che danno tostatura di fagioli e leggera dolcezza.",
+    "oneLine": "Un Longjing di Xinchang, Zhejiang, raccolto prima di quello del Lago dell'Ovest — foglie appiattite a mano che danno tostatura di fagioli e leggera dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1653,7 +1653,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-laoshan": {
     "name": "Tè verde di Laoshan",
-    "oneLine": "Dal limite settentrionale delle terre del tè in Cina, foglie spesse cresciute nel vento marino e nel suolo granitico: tostatura e dolcezza solida per molte infusioni.",
+    "oneLine": "Dal limite settentrionale delle terre del tè in Cina, foglie spesse cresciute nel vento marino e nel suolo granitico — tostatura e dolcezza solida per molte infusioni.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1668,7 +1668,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-xingongyi": {
     "name": "Tè bianco Nuova Tecnica",
-    "oneLine": "Una nuova tecnica nata a Fuding nel 1968, il cui leggero arrotolamento risveglia l'aroma: dolcezza delicata da tè bianco stratificata con fiori e una lieve tostatura.",
+    "oneLine": "Una nuova tecnica nata a Fuding nel 1968, il cui leggero arrotolamento risveglia l'aroma — dolcezza delicata da tè bianco stratificata con fiori e una lieve tostatura.",
     "oxidation": "circa 20%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1683,7 +1683,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-yueguangbai": {
     "name": "Bianco Chiaro di Luna",
-    "oneLine": "Un tè bianco dello Yunnan a foglia grande, che essicca chiaro da un lato e scuro dall'altro: frutta essiccata e dolcezza di miele in un liquore morbido, albicocca pallido.",
+    "oneLine": "Un tè bianco dello Yunnan a foglia grande, che essicca chiaro da un lato e scuro dall'altro — frutta essiccata e dolcezza di miele in un liquore morbido, albicocca pallido.",
     "oxidation": "circa 15%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "4 infusioni",
@@ -1698,7 +1698,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-lingyun-baihao": {
     "name": "Lingyun Baihao",
-    "oneLine": "Un tè bianco di Lingyun, nel Guangxi, fatto di gemme folte di peluria bianca: fiori delicati, un accenno di erba e leggera dolcezza, pulito fino alla fine.",
+    "oneLine": "Un tè bianco di Lingyun, nel Guangxi, fatto di gemme folte di peluria bianca — fiori delicati, un accenno di erba e leggera dolcezza, pulito fino alla fine.",
     "oxidation": "circa 10%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1713,7 +1713,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-beigang-maojian": {
     "name": "Beigang Maojian",
-    "oneLine": "Un piccolo tè giallo della sponda occidentale del lago Dongting, ammassato dopo la tostatura per ingiallirsi: dolcezza delicata di cereali, meno astringente del tè verde.",
+    "oneLine": "Un piccolo tè giallo della sponda occidentale del lago Dongting, ammassato dopo la tostatura per ingiallirsi — dolcezza delicata di cereali, meno astringente del tè verde.",
     "oxidation": "circa 12%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1728,7 +1728,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-weishan-maojian": {
     "name": "Weishan Maojian",
-    "oneLine": "Un tè giallo dell'Hunan proveniente da Weishan, leggermente sfiorato dal fumo di pino nell'essiccazione finale: dolcezza di cereali con un filo di fumo e poca astringenza.",
+    "oneLine": "Un tè giallo dell'Hunan proveniente da Weishan, leggermente sfiorato dal fumo di pino nell'essiccazione finale — dolcezza di cereali con un filo di fumo e poca astringenza.",
     "oxidation": "circa 15%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1743,7 +1743,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-wenzhou-huangtang": {
     "name": "Pingyang Huangtang",
-    "oneLine": "Un tè giallo di Pingyang registrato come tributo Qing, con ingiallimento breve: cereali delicati, fiori lievi e leggera dolcezza, vicino al verde.",
+    "oneLine": "Un tè giallo di Pingyang registrato come tributo Qing, con ingiallimento breve — cereali delicati, fiori lievi e leggera dolcezza, vicino al verde.",
     "oxidation": "circa 12%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1758,7 +1758,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-wanxi-huangdacha": {
     "name": "Tè Wanxi Huangda",
-    "oneLine": "Il tè giallo dell'Anhui occidentale, a foglia grande e grossolana, fatto per essere bollito in pentola: tostatura e dolcezza forte che regge anche con il latte.",
+    "oneLine": "Il tè giallo dell'Anhui occidentale, a foglia grande e grossolana, fatto per essere bollito in pentola — tostatura e dolcezza forte che regge anche con il latte.",
     "oxidation": "circa 20%",
     "ratioNote": "5 g per 200 ml",
     "rounds": "3 infusioni",
@@ -1773,7 +1773,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-yuanan-luyuan": {
     "name": "Tè Yu'an Luyuan",
-    "oneLine": "Un tè giallo dell'Hubei proveniente dal tempio Luyuan, registrato nell'era Qianlong: filamenti fini arrotolati che danno cereali delicati, fiori e dolcezza pulita.",
+    "oneLine": "Un tè giallo dell'Hubei proveniente dal tempio Luyuan, registrato nell'era Qianlong — filamenti fini arrotolati che danno cereali delicati, fiori e dolcezza pulita.",
     "oxidation": "circa 15%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -1788,7 +1788,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-rougui": {
     "name": "Wuyi Rougui",
-    "oneLine": "Il tè di roccia di Wuyi che prende il nome dalla corteccia di cannella, cotto al carbone in più passaggi: spezie di cannella e chiodi di garofano su dolcezza profonda con lungo finale.",
+    "oneLine": "Il tè di roccia di Wuyi che prende il nome dalla corteccia di cannella, cotto al carbone in più passaggi — spezie di cannella e chiodi di garofano su dolcezza profonda con lungo finale.",
     "oxidation": "circa 50%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "8+ infusioni",
@@ -1803,7 +1803,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-shuixian": {
     "name": "Wuyi Shuixian",
-    "oneLine": "L'oolong a foglia grande di Wuyi, più muschioso man mano che l'arbusto invecchia: orchidea su legno e muschio, con una dolcezza cotta che dura.",
+    "oneLine": "L'oolong a foglia grande di Wuyi, più muschioso man mano che l'arbusto invecchia — orchidea su legno e muschio, con una dolcezza cotta che dura.",
     "oxidation": "circa 50%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "9+ infusioni",
@@ -1818,7 +1818,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dayuling": {
     "name": "Oolong di alta montagna (Dayuling)",
-    "oneLine": "Foglia spessa, cresciuta lentamente nelle terre del tè più alte di Taiwan a 2.300 m: fiori chiari e dolcezza fresca in un liquore oro pallido, quasi senza astringenza.",
+    "oneLine": "Foglia spessa, cresciuta lentamente nelle terre del tè più alte di Taiwan a 2.300 m — fiori chiari e dolcezza fresca in un liquore oro pallido, quasi senza astringenza.",
     "oxidation": "circa 20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "8 infusioni",
@@ -1833,7 +1833,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-shanlinxi": {
     "name": "Oolong di alta montagna (Shanlinxi)",
-    "oneLine": "Tè di alta montagna da appezzamenti tra foresta di cedri e nebbia a 1.600 m: fiori chiari, un po' di erba e dolcezza pulita, fresco in tazza.",
+    "oneLine": "Tè di alta montagna da appezzamenti tra foresta di cedri e nebbia a 1.600 m — fiori chiari, un po' di erba e dolcezza pulita, fresco in tazza.",
     "oxidation": "circa 20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "7 infusioni",
@@ -1848,7 +1848,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-lishan": {
     "name": "Oolong di alta montagna (Lishan)",
-    "oneLine": "Tè di alta montagna coltivato tra frutteti a 2.000 m, dove ampie escursioni tra giorno e notte ispessiscono la foglia: frutta matura, fiori e dolcezza delicata.",
+    "oneLine": "Tè di alta montagna coltivato tra frutteti a 2.000 m, dove ampie escursioni tra giorno e notte ispessiscono la foglia — frutta matura, fiori e dolcezza delicata.",
     "oxidation": "circa 20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "8 infusioni",
@@ -1863,7 +1863,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-huangjingui": {
     "name": "Huang Jin Gui",
-    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong Huangdan di Anxi, soprannominato «profumo che trafigge il cielo»: foglia leggermente ossidata che diffonde un aroma cremoso, fiori e leggera dolcezza.",
+    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong Huangdan di Anxi, soprannominato «profumo che trafigge il cielo» — foglia leggermente ossidata che diffonde un aroma cremoso, fiori e leggera dolcezza.",
     "oxidation": "circa 35%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "6 infusioni",
@@ -1878,7 +1878,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-benshan": {
     "name": "Oolong Benshan",
-    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong di Anxi più leggero, detto il fratello minore del Tieguanyin: orchidea lieve ed erba con leggera dolcezza, facile dal primo all'ultimo sorso.",
+    "oneLine": "Uno dei quattro tè famosi di Anxi. L'oolong di Anxi più leggero, detto il fratello minore del Tieguanyin — orchidea lieve ed erba con leggera dolcezza, facile dal primo all'ultimo sorso.",
     "oxidation": "circa 35%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "7 infusioni",
@@ -1893,7 +1893,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-foshou": {
     "name": "Yongchun Foshou",
-    "oneLine": "L'oolong di Yongchun, prodotto da foglie larghe quanto un cedro mano di Buddha: dolce frutta di pera e cachi, corpo morbido con poca astringenza.",
+    "oneLine": "L'oolong di Yongchun, prodotto da foglie larghe quanto un cedro mano di Buddha — dolce frutta di pera e cachi, corpo morbido con poca astringenza.",
     "oxidation": "circa 40%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "7 infusioni",
@@ -1908,7 +1908,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-muzha-tieguanyin": {
     "name": "Tieguanyin (Muzha)",
-    "oneLine": "Il Tieguanyin di Muzha, cotto al carbone a lungo e spesso fin dalla fine del XIX secolo: frutta tostata e dolcezza di caramello con una leggera nota bruciata alla fine.",
+    "oneLine": "Il Tieguanyin di Muzha, cotto al carbone a lungo e spesso fin dalla fine del XIX secolo — frutta tostata e dolcezza di caramello con una leggera nota bruciata alla fine.",
     "oxidation": "circa 45%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "8 infusioni",
@@ -1923,7 +1923,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-milan": {
     "name": "Mi Lan Xiang Dancong",
-    "oneLine": "L'aroma dancong della Fenice più ampiamente piantato, miele steso su orchidea: un corpo pieno che porta la sua dolce fragranza in un lungo finale.",
+    "oneLine": "L'aroma dancong della Fenice più ampiamente piantato, miele steso su orchidea — un corpo pieno che porta la sua dolce fragranza in un lungo finale.",
     "oxidation": "circa 45%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "10+ infusioni",
@@ -1938,7 +1938,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-yashixiang": {
     "name": "Ya Shi Xiang",
-    "oneLine": "Un dancong della Fenice il cui nome rozzo nasconde un aroma di «fiore d'argento»: fiori freschi di mughetto e dolcezza luminosa, lunga nel finale.",
+    "oneLine": "Un dancong della Fenice il cui nome rozzo nasconde un aroma di «fiore d'argento» — fiori freschi di mughetto e dolcezza luminosa, lunga nel finale.",
     "oxidation": "circa 45%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "10+ infusioni",
@@ -1953,7 +1953,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-hongshui": {
     "name": "Oolong Hong Shui",
-    "oneLine": "Lo stile oolong più antico di Taiwan, ossidato intorno al 60% e cotto: frutta matura, miele e una nota cotta su un liquore rosso, quasi scuro come tè nero.",
+    "oneLine": "Lo stile oolong più antico di Taiwan, ossidato intorno al 60% e cotto — frutta matura, miele e una nota cotta su un liquore rosso, quasi scuro come tè nero.",
     "oxidation": "circa 60%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "7 infusioni",
@@ -1968,7 +1968,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-thai-doi": {
     "name": "Oolong Doi Mae Salong",
-    "oneLine": "L'oolong della Thailandia settentrionale, radicato in metodi e piantine taiwanesi: fiori leggeri e dolcezza, più morbido delle tazze di alta montagna di Taiwan.",
+    "oneLine": "L'oolong della Thailandia settentrionale, radicato in metodi e piantine taiwanesi — fiori leggeri e dolcezza, più morbido delle tazze di alta montagna di Taiwan.",
     "oxidation": "circa 25%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6 infusioni",
@@ -1983,7 +1983,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-vietnam-mocchau": {
     "name": "Oolong Moc Chau",
-    "oneLine": "Oolong dall'altopiano vietnamita di Moc Chau, dove i francesi piantarono per primi il tè: erba, fiori leggeri e dolcezza pulita, più fresco di quello di Taiwan.",
+    "oneLine": "Oolong dall'altopiano vietnamita di Moc Chau, dove i francesi piantarono per primi il tè — erba, fiori leggeri e dolcezza pulita, più fresco di quello di Taiwan.",
     "oxidation": "circa 30%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "5 infusioni",
@@ -1998,7 +1998,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-lapsang-unsmoked": {
     "name": "Zhengshan Xiaozhong (non affumicato)",
-    "oneLine": "Zhengshan Xiaozhong essiccato solo al carbone, senza fumo di pino: frutta essiccata, miele e fiori si mostrano puliti al suo posto.",
+    "oneLine": "Zhengshan Xiaozhong essiccato solo al carbone, senza fumo di pino — frutta essiccata, miele e fiori si mostrano puliti al suo posto.",
     "oxidation": "circa 90%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -2013,7 +2013,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-yingde": {
     "name": "Yingde",
-    "oneLine": "Tè nero Yingde costruito sulla forza della foglia grande del Guangdong: malto, miele e frutta rossa in un liquore scuro che resta vivace con il latte.",
+    "oneLine": "Tè nero Yingde costruito sulla forza della foglia grande del Guangdong — malto, miele e frutta rossa in un liquore scuro che resta vivace con il latte.",
     "oxidation": "circa 95%",
     "ratioNote": "3 g per 200 ml; 5 g per 150 ml per il tè al latte",
     "rounds": "3 infusioni",
@@ -2028,7 +2028,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-rize": {
     "name": "Rize Cay",
-    "oneLine": "Il tè quotidiano della Turchia, da Rize sul Mar Nero: malto e pane cotto preparati forti in un piccolo bicchiere a tulipano di liquore rosso profondo.",
+    "oneLine": "Il tè quotidiano della Turchia, da Rize sul Mar Nero — malto e pane cotto preparati forti in un piccolo bicchiere a tulipano di liquore rosso profondo.",
     "oxidation": "circa 95%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "2 infusioni",
@@ -2043,7 +2043,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-cameron": {
     "name": "Cameron Highlands (Teh Hitam)",
-    "oneLine": "Tè nero dalle Cameron Highlands in Malesia, dove una tenuta coltiva tè dal 1929: malto e toast in un liquore scuro fatto per il latte.",
+    "oneLine": "Tè nero dalle Cameron Highlands in Malesia, dove una tenuta coltiva tè dal 1929 — malto e toast in un liquore scuro fatto per il latte.",
     "oxidation": "circa 95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2058,7 +2058,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-rwanda": {
     "name": "Tè nero (Ruanda)",
-    "oneLine": "Tè nero ruandese cresciuto lentamente in colline nebbiose a 1.600 m: malto con un bordo luminoso in un liquore rosso profondo, più morbido del tè keniota.",
+    "oneLine": "Tè nero ruandese cresciuto lentamente in colline nebbiose a 1.600 m — malto con un bordo luminoso in un liquore rosso profondo, più morbido del tè keniota.",
     "oxidation": "circa 95%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2073,7 +2073,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-dooars": {
     "name": "Dooars",
-    "oneLine": "Il tè forte di pianura tra Darjeeling e Assam: malto e toast con una discreta presa, fatto per una tazza da colazione con latte.",
+    "oneLine": "Il tè forte di pianura tra Darjeeling e Assam — malto e toast con una discreta presa, fatto per una tazza da colazione con latte.",
     "oxidation": "circa 92%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2088,7 +2088,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-fuzhuan": {
     "name": "Tè in mattone Fu",
-    "oneLine": "Il tè in mattone con «fiori d'oro» gialli che sbocciano all'interno: funghi, terra e cereali su una dolcezza morbida e rotonda, più liscio quanti più fiori ci sono.",
+    "oneLine": "Il tè in mattone con «fiori d'oro» gialli che sbocciano all'interno — funghi, terra e cereali su una dolcezza morbida e rotonda, più liscio quanti più fiori ci sono.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g per 150 ml; sciacquare una volta",
     "rounds": "8 infusioni",
@@ -2103,7 +2103,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-qianliang": {
     "name": "Tè Qianliang",
-    "oneLine": "Un lungo tronco di tè pressato nel bambù, che prende il nome dal suo antico peso di mille liang: tagliato e infuso, dà bambù, terra e dolcezza profonda, più morbido con l'età.",
+    "oneLine": "Un lungo tronco di tè pressato nel bambù, che prende il nome dal suo antico peso di mille liang — tagliato e infuso, dà bambù, terra e dolcezza profonda, più morbido con l'età.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g per 150 ml; sciacquare una volta",
     "rounds": "8 infusioni",
@@ -2118,7 +2118,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-kangzhuan": {
     "name": "Tè Kangzhuan",
-    "oneLine": "Il mattone duramente pressato di Ya'an, un tempo destinato al Tibet: terra e cereali con una dolcezza forte, leggermente ruvida, che burro o latte ammorbidiscono.",
+    "oneLine": "Il mattone duramente pressato di Ya'an, un tempo destinato al Tibet — terra e cereali con una dolcezza forte, leggermente ruvida, che burro o latte ammorbidiscono.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g per 150 ml; sciacquare una volta",
     "rounds": "7 infusioni",
@@ -2133,7 +2133,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
-    "oneLine": "Il tè in mattone verde dell'Hubei proveniente da Zhaoliqiao, un tempo commerciato verso Mongolia e Russia: mattoni invecchiati che danno terra, cereali e una dolcezza calma e morbida.",
+    "oneLine": "Il tè in mattone verde dell'Hubei proveniente da Zhaoliqiao, un tempo commerciato verso Mongolia e Russia — mattoni invecchiati che danno terra, cereali e una dolcezza calma e morbida.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g per 150 ml; sciacquare una volta",
     "rounds": "7 infusioni",
@@ -2148,7 +2148,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-tianjian": {
     "name": "Tè Tianjian",
-    "oneLine": "Il tè scuro di prima qualità di Anhua, lasciato sciolto così che la forma della foglia sopravviva: fumo e terra con dolcezza di dattero, più leggero e fresco del tè pressato.",
+    "oneLine": "Il tè scuro di prima qualità di Anhua, lasciato sciolto così che la forma della foglia sopravviva — fumo e terra con dolcezza di dattero, più leggero e fresco del tè pressato.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g per 150 ml; sciacquare una volta",
     "rounds": "8 infusioni",
@@ -2163,7 +2163,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-guihua": {
     "name": "Tè all'osmanto",
-    "oneLine": "Tè profumato stratificando più e più volte fiori autunnali di osmanto nella foglia: fiori di albicocca e pesca su dolcezza morbida.",
+    "oneLine": "Tè profumato stratificando più e più volte fiori autunnali di osmanto nella foglia — fiori di albicocca e pesca su dolcezza morbida.",
     "oxidation": "circa 60% (dipende dalla base)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
@@ -2178,7 +2178,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-moroccan-mint": {
     "name": "Maghreb (menta marocchina)",
-    "oneLine": "Il tè alla menta del Maghreb, gunpowder cinese versato dall'alto con menta fresca e zucchero: menta fresca su dolcezza profonda, rinfrescante anche caldo.",
+    "oneLine": "Il tè alla menta del Maghreb, gunpowder cinese versato dall'alto con menta fresca e zucchero — menta fresca su dolcezza profonda, rinfrescante anche caldo.",
     "oxidation": "circa 5% (base verde)",
     "ratioNote": "4 g per 200 ml; una manciata di menta e zucchero a piacere",
     "rounds": "3 infusioni",
@@ -2193,7 +2193,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",
-    "oneLine": "La più forte delle miscele da colazione, sbilanciata verso l'Assam: malto e colore profondi che diventano cremosi appena entra il latte.",
+    "oneLine": "La più forte delle miscele da colazione, sbilanciata verso l'Assam — malto e colore profondi che diventano cremosi appena entra il latte.",
     "oxidation": "circa 95%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "3 infusioni",
@@ -2208,7 +2208,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-cassia-seed": {
     "name": "Tè di semi di cassia",
-    "oneLine": "Una tazza serale senza caffeina di semi di cassia tostati: tostatura di cereali e una lieve amarezza, che si chiude con un po' di dolcezza.",
+    "oneLine": "Una tazza serale senza caffeina di semi di cassia tostati — tostatura di cereali e una lieve amarezza, che si chiude con un po' di dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2223,7 +2223,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-burdock": {
     "name": "Tè di bardana",
-    "oneLine": "Tè senza caffeina di radice di bardana, affettata, essiccata e tostata: terrosità tostata e dolcezza quieta con un mite finale amaro.",
+    "oneLine": "Tè senza caffeina di radice di bardana, affettata, essiccata e tostata — terrosità tostata e dolcezza quieta con un mite finale amaro.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2238,7 +2238,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-gugija": {
     "name": "Tè alle bacche di goji",
-    "oneLine": "Bacche di goji essiccate di zone rinomate come Cheongyang e Ningxia, infuse da sole: dolcezza leggera e aroma di frutta secca in un liquore giallo pallido.",
+    "oneLine": "Bacche di goji essiccate di zone rinomate come Cheongyang e Ningxia, infuse da sole — dolcezza leggera e aroma di frutta secca in un liquore giallo pallido.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2253,7 +2253,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-cornsilk": {
     "name": "Tè alla barba di mais",
-    "oneLine": "Una tazza estiva di barba di mais essiccata e tostata: cereale tostato come l'acqua di cottura del mais, dolcezza leggera e finale pulito.",
+    "oneLine": "Una tazza estiva di barba di mais essiccata e tostata — cereale tostato come l'acqua di cottura del mais, dolcezza leggera e finale pulito.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2268,7 +2268,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-chunseol": {
     "name": "Chunseol",
-    "oneLine": "Un tè tostato in padella dai cespugli selvatici del monte Mudeung, chiamato così dal pittore Heo Baek-ryeon: le tenere foglie di inizio primavera sbocciano con un fresco profumo verde e una dolcezza delicata.",
+    "oneLine": "Un tè tostato in padella dai cespugli selvatici del monte Mudeung, chiamato così dal pittore Heo Baek-ryeon — le tenere foglie di inizio primavera sbocciano con un fresco profumo verde e una dolcezza delicata.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -2283,7 +2283,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tencha": {
     "name": "Tencha",
-    "oneLine": "Foglia ombreggiata e cotta al vapore prima di essere macinata a pietra in matcha: umami profondo concentrato in una foglia verde vivace con una nota di alga.",
+    "oneLine": "Foglia ombreggiata e cotta al vapore prima di essere macinata a pietra in matcha — umami profondo concentrato in una foglia verde vivace con una nota di alga.",
     "oxidation": "0%",
     "ratioNote": "3 g per 100 ml",
     "rounds": "3 infusioni",
@@ -2298,7 +2298,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-funmatsu": {
     "name": "Funmatsu (sencha in polvere)",
-    "oneLine": "Sencha non ombreggiato macinato fine e mescolato direttamente nell'acqua, foglia compresa: il profumo verde e l'amaro delicato del sencha in pieno.",
+    "oneLine": "Sencha non ombreggiato macinato fine e mescolato direttamente nell'acqua, foglia compresa — il profumo verde e l'amaro delicato del sencha in pieno.",
     "oxidation": "0%",
     "ratioNote": "1,5 g per 150 ml",
     "rounds": "1 porzione",
@@ -2313,7 +2313,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-konacha": {
     "name": "Konacha",
-    "oneLine": "I germogli e i frammenti setacciati dalla produzione di gyokuro e sencha: infusione rapida e decisa, con liquore scuro e un filo amaro.",
+    "oneLine": "I germogli e i frammenti setacciati dalla produzione di gyokuro e sencha — infusione rapida e decisa, con liquore scuro e un filo amaro.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -2328,7 +2328,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-darjeeling": {
     "name": "Tè bianco del Darjeeling",
-    "oneLine": "Germogli teneri dei giardini del Darjeeling a 1.000–2.000 m, essiccati così come sono senza arrotolamento: fiori morbidi, un accenno di moscato e dolcezza pulita.",
+    "oneLine": "Germogli teneri dei giardini del Darjeeling a 1.000–2.000 m, essiccati così come sono senza arrotolamento — fiori morbidi, un accenno di moscato e dolcezza pulita.",
     "oxidation": "Circa 8%",
     "ratioNote": "2,5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2343,7 +2343,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-qilai": {
     "name": "Oolong d'alta montagna Qilai",
-    "oneLine": "Un oolong taiwanese d'alta montagna scoperto tardi, tra le nuvole del monte Qilai sopra i 2.000 m: fiori limpidi, morbidezza cremosa e dolcezza fresca.",
+    "oneLine": "Un oolong taiwanese d'alta montagna scoperto tardi, tra le nuvole del monte Qilai sopra i 2.000 m — fiori limpidi, morbidezza cremosa e dolcezza fresca.",
     "oxidation": "20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–7 infusioni",
@@ -2358,7 +2358,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-honey": {
     "name": "Oolong al profumo di miele",
-    "oneLine": "Un oolong taiwanese arrotolato in palline, da foglie morse dalle cicaline in giardini non trattati: miele, pesca matura e fiori in una dolcezza lunga.",
+    "oneLine": "Un oolong taiwanese arrotolato in palline, da foglie morse dalle cicaline in giardini non trattati — miele, pesca matura e fiori in una dolcezza lunga.",
     "oxidation": "50%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "5–6 infusioni",
@@ -2373,7 +2373,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-red": {
     "name": "Oolong rosso",
-    "oneLine": "Un nuovo oolong nato a Luye, Taitung, negli anni 2000, ossidato quasi come un tè nero e arrotolato in palline: frutta matura, miele e cereale tostato in un liquore rosso ambrato.",
+    "oneLine": "Un nuovo oolong nato a Luye, Taitung, negli anni 2000, ossidato quasi come un tè nero e arrotolato in palline — frutta matura, miele e cereale tostato in un liquore rosso ambrato.",
     "oxidation": "circa 75%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–7 infusioni",
@@ -2388,7 +2388,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-qilan": {
     "name": "Qilan",
-    "oneLine": "Una cultivar dal nome di orchidea prodotta sia nello stile Wuyi sia in quello del Fujian meridionale: note limpide di orchidea ed erbe su tostatura leggera e dolcezza.",
+    "oneLine": "Una cultivar dal nome di orchidea prodotta sia nello stile Wuyi sia in quello del Fujian meridionale — note limpide di orchidea ed erbe su tostatura leggera e dolcezza.",
     "oxidation": "45%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "7–8 infusioni",
@@ -2403,7 +2403,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-meizhan": {
     "name": "Meizhan",
-    "oneLine": "Una classica cultivar del Fujian che si dice profumi di fiori di prugno, prodotta anche come tè nero e verde: fiori di prugno, frutta leggera e dolcezza morbida.",
+    "oneLine": "Una classica cultivar del Fujian che si dice profumi di fiori di prugno, prodotta anche come tè nero e verde — fiori di prugno, frutta leggera e dolcezza morbida.",
     "oxidation": "40%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "6–7 infusioni",
@@ -2418,7 +2418,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-tieluohan": {
     "name": "Tie Luo Han",
-    "oneLine": "Annoverato tra i più antichi dei quattro grandi mingcong di Wuyi: erbe medicinali, minerali e cereale tostato con una dolcezza densa e ponderata.",
+    "oneLine": "Annoverato tra i più antichi dei quattro grandi mingcong di Wuyi — erbe medicinali, minerali e cereale tostato con una dolcezza densa e ponderata.",
     "oxidation": "55%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "7–8 infusioni",
@@ -2433,7 +2433,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-baijiguan": {
     "name": "Bai Ji Guan",
-    "oneLine": "Un mingcong di Wuyi i cui germogli giallo-bianco pallido spiccano a prima vista, tostato leggermente per conservarli: fiori limpidi, una tenue nota erbacea e dolcezza fresca.",
+    "oneLine": "Un mingcong di Wuyi i cui germogli giallo-bianco pallido spiccano a prima vista, tostato leggermente per conservarli — fiori limpidi, una tenue nota erbacea e dolcezza fresca.",
     "oxidation": "40%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "6–7 infusioni",
@@ -2448,7 +2448,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-shuijingui": {
     "name": "Shui Jin Gui",
-    "oneLine": "Un mingcong di Wuyi chiamato così per un cespuglio travolto da un'alluvione, con foglie disegnate come un guscio di tartaruga: fiori morbidi e tostatura su una dolcezza rotonda e delicata.",
+    "oneLine": "Un mingcong di Wuyi chiamato così per un cespuglio travolto da un'alluvione, con foglie disegnate come un guscio di tartaruga — fiori morbidi e tostatura su una dolcezza rotonda e delicata.",
     "oxidation": "50%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "7–8 infusioni",
@@ -2463,7 +2463,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-bantianyao": {
     "name": "Ban Tian Yao",
-    "oneLine": "Un mingcong di Wuyi da cespugli alla vita di una scogliera, tra cielo e terra: carattere di roccia pronunciato, tostatura e dolcezza profonda in un lungo finale.",
+    "oneLine": "Un mingcong di Wuyi da cespugli alla vita di una scogliera, tra cielo e terra — carattere di roccia pronunciato, tostatura e dolcezza profonda in un lungo finale.",
     "oxidation": "50%",
     "ratioNote": "7 g per 110 ml",
     "rounds": "7–8 infusioni",
@@ -2478,7 +2478,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhangping": {
     "name": "Shuixian di Zhangping",
-    "oneLine": "Un raro oolong pressato: foglia Shuixian in stampi quadrati e avvolta nella carta, orchidea e una fresca nota verde con dolcezza limpida in oro luminoso.",
+    "oneLine": "Un raro oolong pressato — foglia Shuixian in stampi quadrati e avvolta nella carta, orchidea e una fresca nota verde con dolcezza limpida in oro luminoso.",
     "oxidation": "30%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–7 infusioni",
@@ -2493,7 +2493,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-yunnan": {
     "name": "Oolong dello Yunnan",
-    "oneLine": "Tè a foglia grande dello Yunnan, patria del pu'er, arrotolato in palline nel panno alla maniera taiwanese: malto profondo e dolcezza di miele sotto i fiori, con corpo denso.",
+    "oneLine": "Tè a foglia grande dello Yunnan, patria del pu'er, arrotolato in palline nel panno alla maniera taiwanese — malto profondo e dolcezza di miele sotto i fiori, con corpo denso.",
     "oxidation": "30%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "5–6 infusioni",
@@ -2508,7 +2508,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-darjeeling": {
     "name": "Oolong del Darjeeling",
-    "oneLine": "Uno stile del Darjeeling in piccoli lotti, foglia da tè nero fermata a ossidazione parziale: uva moscato, albicocca e fiori, leggero e limpido in un liquore ottone luminoso.",
+    "oneLine": "Uno stile del Darjeeling in piccoli lotti, foglia da tè nero fermata a ossidazione parziale — uva moscato, albicocca e fiori, leggero e limpido in un liquore ottone luminoso.",
     "oxidation": "40%",
     "ratioNote": "5 g per 150 ml",
     "rounds": "4–5 infusioni",
@@ -2523,7 +2523,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-huangzhi": {
     "name": "Huangzhi Xiang Dancong",
-    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di gardenia viene dalla foglia stessa, mai da fiori aggiunti: gardenia dolce e frutta matura con finale pulito.",
+    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di gardenia viene dalla foglia stessa, mai da fiori aggiunti — gardenia dolce e frutta matura con finale pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2538,7 +2538,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-moli": {
     "name": "Moli Xiang Dancong",
-    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di jasmine viene dalla foglia stessa, mai da fiori aggiunti: jasmine dolce e frutta matura con finale pulito.",
+    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di jasmine viene dalla foglia stessa, mai da fiori aggiunti — jasmine dolce e frutta matura con finale pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2553,7 +2553,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-yangmei": {
     "name": "Yangmei Xiang Dancong",
-    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di bayberry viene dalla foglia stessa, mai da fiori aggiunti: bayberry dolce e frutta matura con finale pulito.",
+    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di bayberry viene dalla foglia stessa, mai da fiori aggiunti — bayberry dolce e frutta matura con finale pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2568,7 +2568,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-huangcha": {
     "name": "Huangcha Xiang Dancong",
-    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di yellow tea viene dalla foglia stessa, mai da fiori aggiunti: yellow tea dolce e frutta matura con finale pulito.",
+    "oneLine": "Un dancong Phoenix da singolo cespuglio il cui profumo di yellow tea viene dalla foglia stessa, mai da fiori aggiunti — yellow tea dolce e frutta matura con finale pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2583,7 +2583,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-xingren": {
     "name": "Xingren Xiang Dancong",
-    "oneLine": "Un dancong Phoenix da singolo cespuglio chiamato così per la mandorla tostata: frutta secca tostata che da un breve filo amaro passa alla dolcezza, con deglutizione morbida.",
+    "oneLine": "Un dancong Phoenix da singolo cespuglio chiamato così per la mandorla tostata — frutta secca tostata che da un breve filo amaro passa alla dolcezza, con deglutizione morbida.",
     "oxidation": "circa 45%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 8 infusioni",
@@ -2598,7 +2598,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-rougui": {
     "name": "Rougui Xiang Dancong",
-    "oneLine": "Un dancong Phoenix con una naturale nota di cannella, senza relazione con la cultivar Rougui di Wuyi: spezia calda e tostatura leggera in un corpo pieno con lungo finale.",
+    "oneLine": "Un dancong Phoenix con una naturale nota di cannella, senza relazione con la cultivar Rougui di Wuyi — spezia calda e tostatura leggera in un corpo pieno con lungo finale.",
     "oxidation": "circa 50%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2613,7 +2613,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-guihua": {
     "name": "Guihua Xiang Dancong",
-    "oneLine": "Un tipo aromatico naturale il cui profumo di osmanto è nella foglia stessa, a differenza degli oolong miscelati con fiori: fiore dolce su albicocca, con finale pulito.",
+    "oneLine": "Un tipo aromatico naturale il cui profumo di osmanto è nella foglia stessa, a differenza degli oolong miscelati con fiori — fiore dolce su albicocca, con finale pulito.",
     "oxidation": "circa 35%",
     "ratioNote": "5 g in un gaiwan da 120 ml",
     "rounds": "circa 8 infusioni",
@@ -2628,7 +2628,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-zhilan": {
     "name": "Zhilan Xiang Dancong",
-    "oneLine": "Un dancong da singolo cespuglio annoverato tra i tipi aromatici più fini per il suo profumo di orchidea zhilan: aroma di orchidea raffinato, dolcezza delicata, lungo finale pulito.",
+    "oneLine": "Un dancong da singolo cespuglio annoverato tra i tipi aromatici più fini per il suo profumo di orchidea zhilan — aroma di orchidea raffinato, dolcezza delicata, lungo finale pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "5 g in un gaiwan da 120 ml",
     "rounds": "circa 10 infusioni",
@@ -2643,7 +2643,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-yelai": {
     "name": "Yelai Xiang Dancong",
-    "oneLine": "Un dancong Phoenix con una dolcezza densa come il fiore yelai che sboccia di notte: aroma di fiore notturno e finale mielato, eppure retrogusto pulito.",
+    "oneLine": "Un dancong Phoenix con una dolcezza densa come il fiore yelai che sboccia di notte — aroma di fiore notturno e finale mielato, eppure retrogusto pulito.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2658,7 +2658,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-tongtian": {
     "name": "Tongtian Xiang Dancong",
-    "oneLine": "Un dancong Phoenix chiamato «che raggiunge il cielo» per un aroma che sale alto e forte: i fiori irrompono dalla prima infusione, luminosi e croccanti, con finale pulito.",
+    "oneLine": "Un dancong Phoenix chiamato «che raggiunge il cielo» per un aroma che sale alto e forte — i fiori irrompono dalla prima infusione, luminosi e croccanti, con finale pulito.",
     "oxidation": "circa 35%",
     "ratioNote": "5 g in un gaiwan da 120 ml",
     "rounds": "circa 10 infusioni",
@@ -2673,7 +2673,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-youhua": {
     "name": "Youhua Xiang Dancong",
-    "oneLine": "Un dancong Phoenix chiamato così per il fresco profumo dei fiori primaverili di pomelo: pomelo e fiori di agrumi su corpo leggero e una dolcezza distinta e pulita.",
+    "oneLine": "Un dancong Phoenix chiamato così per il fresco profumo dei fiori primaverili di pomelo — pomelo e fiori di agrumi su corpo leggero e una dolcezza distinta e pulita.",
     "oxidation": "circa 35%",
     "ratioNote": "5 g in un gaiwan da 120 ml",
     "rounds": "circa 8 infusioni",
@@ -2688,7 +2688,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-songzhong": {
     "name": "Song Zhong Dancong",
-    "oneLine": "Un dancong Phoenix da cespugli vecchi delle alture di Wudong, che si dice discenda da piantagioni della dinastia Song: fiori profondi su dolcezza ponderata e lungo finale.",
+    "oneLine": "Un dancong Phoenix da cespugli vecchi delle alture di Wudong, che si dice discenda da piantagioni della dinastia Song — fiori profondi su dolcezza ponderata e lungo finale.",
     "oxidation": "circa 45%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 10 infusioni",
@@ -2703,7 +2703,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-baxian": {
     "name": "Baxian Dancong",
-    "oneLine": "Un dancong Phoenix a foglia grande e morbida, chiamato così per gli Otto Immortali: fiori morbidi e limpidi e una dolcezza generosa e uniforme dalle foglie grandi.",
+    "oneLine": "Un dancong Phoenix a foglia grande e morbida, chiamato così per gli Otto Immortali — fiori morbidi e limpidi e una dolcezza generosa e uniforme dalle foglie grandi.",
     "oxidation": "circa 40%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 9 infusioni",
@@ -2718,7 +2718,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-dawuye": {
     "name": "Da Wu Ye Dancong",
-    "oneLine": "Una linea dancong a foglia grande e scura che mantiene l'aroma anche sul ghiaccio quando preparata densa: fiori densi, corpo pesante, forte ritorno dolce dopo l'amaro.",
+    "oneLine": "Una linea dancong a foglia grande e scura che mantiene l'aroma anche sul ghiaccio quando preparata densa — fiori densi, corpo pesante, forte ritorno dolce dopo l'amaro.",
     "oxidation": "circa 50%",
     "ratioNote": "6 g in un gaiwan da 120 ml",
     "rounds": "circa 10 infusioni",
@@ -2733,7 +2733,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-assam": {
     "name": "Oolong di Assam",
-    "oneLine": "Uno stile più nuovo dai giardini del Brahmaputra in Assam, foglia da tè nero fermata a metà ossidazione: malto, miele e cereale tostato stratificati con fiori da oolong.",
+    "oneLine": "Uno stile più nuovo dai giardini del Brahmaputra in Assam, foglia da tè nero fermata a metà ossidazione — malto, miele e cereale tostato stratificati con fiori da oolong.",
     "oxidation": "Circa 40%",
     "ratioNote": "5 g per 150 ml",
     "rounds": "5 infusioni",
@@ -2748,7 +2748,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-ceylon": {
     "name": "Oolong di Ceylon",
-    "oneLine": "Un oolong in piccoli lotti prodotto accanto al tè nero a Uva e in altri giardini vicino a 1.200 m: agrumi limpidi e fiori con miele leggero su una struttura luminosa.",
+    "oneLine": "Un oolong in piccoli lotti prodotto accanto al tè nero a Uva e in altri giardini vicino a 1.200 m — agrumi limpidi e fiori con miele leggero su una struttura luminosa.",
     "oxidation": "Circa 30%",
     "ratioNote": "5 g per 150 ml",
     "rounds": "5 infusioni",
@@ -2763,7 +2763,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-chuanhong": {
     "name": "Chuanhong",
-    "oneLine": "Il tè nero gongfu del Sichuan da Yibin, accanto a Keemun e Dianhong, con il suo Jinya di soli germogli come punta di diamante: aroma di rosa e corpo pieno, poi dolcezza che rotola.",
+    "oneLine": "Il tè nero gongfu del Sichuan da Yibin, accanto a Keemun e Dianhong, con il suo Jinya di soli germogli come punta di diamante — aroma di rosa e corpo pieno, poi dolcezza che rotola.",
     "oxidation": "90%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "1–2 infusioni",
@@ -2778,7 +2778,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-jiuqu": {
     "name": "Jiuqu Hongmei",
-    "oneLine": "L'altro volto di Hangzhou: foglia della famiglia Longjing prodotta come tè nero, chiamata così per la sua forma di prugna rossa, nota di cacao, dolcezza di frutta secca e fiori morbidi.",
+    "oneLine": "L'altro volto di Hangzhou — foglia della famiglia Longjing prodotta come tè nero, chiamata così per la sua forma di prugna rossa, nota di cacao, dolcezza di frutta secca e fiori morbidi.",
     "oxidation": "Circa 85%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "1–2 infusioni",
@@ -2793,7 +2793,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-mizhuan": {
     "name": "Mizhuan",
-    "oneLine": "Polvere di tè nero dello Hubei cotta al vapore e pressata in un mattone da conservare per anni: malto forte e sapidità terrosa che accoglie anche latte o sale.",
+    "oneLine": "Polvere di tè nero dello Hubei cotta al vapore e pressata in un mattone da conservare per anni — malto forte e sapidità terrosa che accoglie anche latte o sale.",
     "oxidation": "95%",
     "ratioNote": "5 g (staccati dal mattone) per 300 ml",
     "rounds": "1–2 infusioni",
@@ -2808,7 +2808,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-hongyun": {
     "name": "Hong Yun",
-    "oneLine": "Tè nero del Lago Sole Luna da Hong Yun (TTES n. 21), un incrocio assamica × Keemun: pomelo e fiori in una linea fruttata agrodolce distinta da Hong Yu.",
+    "oneLine": "Tè nero del Lago Sole Luna da Hong Yun (TTES n. 21), un incrocio assamica × Keemun — pomelo e fiori in una linea fruttata agrodolce distinta da Hong Yu.",
     "oxidation": "95%",
     "ratioNote": "5 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -2823,7 +2823,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-ziya": {
     "name": "Ziya Shancha",
-    "oneLine": "Un pregiato tè nero del Lago Sole Luna, di piccola produzione, dai germogli viola del tè di montagna taiwanese nativo: miele selvatico, erbe e frutta secca, ruvido e lungo.",
+    "oneLine": "Un pregiato tè nero del Lago Sole Luna, di piccola produzione, dai germogli viola del tè di montagna taiwanese nativo — miele selvatico, erbe e frutta secca, ruvido e lungo.",
     "oxidation": "Circa 90%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
@@ -2838,7 +2838,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-jasmine": {
     "name": "Oolong Perle di Drago al Gelsomino",
-    "oneLine": "Le perle di drago al gelsomino sono di solito a base verde; la rara versione taiwanese arrotola una base oolong: gelsomino limpido e dolcezza delicata in un liquore crema pallido.",
+    "oneLine": "Le perle di drago al gelsomino sono di solito a base verde — la rara versione taiwanese arrotola una base oolong: gelsomino limpido e dolcezza delicata in un liquore crema pallido.",
     "oxidation": "Circa 20%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 o più infusioni",
@@ -2853,7 +2853,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-licorice": {
     "name": "Tè alla radice di liquirizia",
-    "oneLine": "Radice di liquirizia, un pilastro delle prescrizioni erboristiche, decotta in casa: nettamente dolce senza zucchero, la sua dolcezza naturale e tenue terrosità finiscono morbide.",
+    "oneLine": "Radice di liquirizia, un pilastro delle prescrizioni erboristiche, decotta in casa — nettamente dolce senza zucchero, la sua dolcezza naturale e tenue terrosità finiscono morbide.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 300 ml",
     "rounds": "1 decotto",
@@ -2868,7 +2868,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-deodeok": {
     "name": "Tè alla radice di deodeok",
-    "oneLine": "Radice di deodeok di montagna, essiccata e conservata per il decotto: un aroma dolce-amaro come la radice di campanula, stratificato con dolcezza tostata e corpo caldo.",
+    "oneLine": "Radice di deodeok di montagna, essiccata e conservata per il decotto — un aroma dolce-amaro come la radice di campanula, stratificato con dolcezza tostata e corpo caldo.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 300 ml",
     "rounds": "1 decotto",
@@ -2883,7 +2883,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-jerusalemartichoke": {
     "name": "Tè al topinambur",
-    "oneLine": "Un tè di tubero autunnale che diventa più tostato quanto più profonda è la tostatura, facile da bere come acqua: affettato, essiccato e tostato, lascia profumo tostato, dolcezza leggera e finale pulito.",
+    "oneLine": "Un tè di tubero autunnale che diventa più tostato quanto più profonda è la tostatura, facile da bere come acqua — affettato, essiccato e tostato, lascia profumo tostato, dolcezza leggera e finale pulito.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2898,7 +2898,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-eucommia": {
     "name": "Tè alla corteccia di eucommia",
-    "oneLine": "Tè dell'albero di eucommia, la cui corteccia sbucciata si allunga in fili gommosi: tagliata e fatta sobbollire, ha un gusto dal filo amaro e ponderato, con un quieto profumo legnoso.",
+    "oneLine": "Tè dell'albero di eucommia, la cui corteccia sbucciata si allunga in fili gommosi — tagliata e fatta sobbollire, ha un gusto dal filo amaro e ponderato, con un quieto profumo legnoso.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 300 ml",
     "rounds": "1 infusione",
@@ -2913,7 +2913,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-maesil": {
     "name": "Tè alla prugna verde",
-    "oneLine": "Un classico coreano di cheong di prugne verdi di inizio estate mescolato nell'acqua: una prima nota acidula scorre in un finale dolce, in un liquore oro pallido.",
+    "oneLine": "Un classico coreano di cheong di prugne verdi di inizio estate mescolato nell'acqua — una prima nota acidula scorre in un finale dolce, in un liquore oro pallido.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "20 g di cheong per 200 ml",
     "rounds": "1 infusione",
@@ -2928,7 +2928,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-bittermelon": {
     "name": "Tè al melone amaro",
-    "oneLine": "Melone amaro estivo del sud e di Jeju, affettato sottile ed essiccato: un amaro limpido con coda tostata, ammorbidito dalla tostatura.",
+    "oneLine": "Melone amaro estivo del sud e di Jeju, affettato sottile ed essiccato — un amaro limpido con coda tostata, ammorbidito dalla tostatura.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2943,7 +2943,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-reishi": {
     "name": "Tè al fungo reishi",
-    "oneLine": "Reishi, a lungo pregiato come erba della longevità, affettato sottile e fatto sobbollire: liquore marrone profondo, amaro forte e note legnose e terrose.",
+    "oneLine": "Reishi, a lungo pregiato come erba della longevità, affettato sottile e fatto sobbollire — liquore marrone profondo, amaro forte e note legnose e terrose.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "10 g per 500 ml",
     "rounds": "2 decotti",
@@ -2958,7 +2958,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-coix": {
     "name": "Tè alle lacrime di Giobbe",
-    "oneLine": "Lacrime di Giobbe tostate, famose come tè yulmu dei distributori automatici e sazianti come un cereale: profumo di frutta secca e dolcezza leggera in una tazza densa.",
+    "oneLine": "Lacrime di Giobbe tostate, famose come tè yulmu dei distributori automatici e sazianti come un cereale — profumo di frutta secca e dolcezza leggera in una tazza densa.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "10 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2973,7 +2973,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-ginseng": {
     "name": "Tè al ginseng",
-    "oneLine": "Ginseng di Geumsan e Punggi, affettato sottile, essiccato e decotto: liquore ambrato pallido con gusto dolce-amaro e profondità terrosa.",
+    "oneLine": "Ginseng di Geumsan e Punggi, affettato sottile, essiccato e decotto — liquore ambrato pallido con gusto dolce-amaro e profondità terrosa.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -2988,7 +2988,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-grapefruit": {
     "name": "Tè al pompelmo",
-    "oneLine": "Il metodo dello yuja-cheong applicato al pompelmo nei caffè coreani: liquore rosa pallido, acidità luminosa e un finale nettamente amaro.",
+    "oneLine": "Il metodo dello yuja-cheong applicato al pompelmo nei caffè coreani — liquore rosa pallido, acidità luminosa e un finale nettamente amaro.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 cucchiai di sciroppo per 200 ml",
     "rounds": "1 porzione",
@@ -3003,7 +3003,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-swordbean": {
     "name": "Tè ai fagioli spada",
-    "oneLine": "Fagioli spada da lunghi baccelli simili a coltelli, affettati, tostati e preparati: liquore limpido con profumo di fagiolo e frutta secca e dolcezza leggera.",
+    "oneLine": "Fagioli spada da lunghi baccelli simili a coltelli, affettati, tostati e preparati — liquore limpido con profumo di fagiolo e frutta secca e dolcezza leggera.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3018,7 +3018,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-greentangerine": {
     "name": "Tè al mandarino verde",
-    "oneLine": "Mandarini verdi acerbi di Jeju zuccherati in una conserva, più affilati del tè al mandarino maturo: acidità luminosa e aroma di buccia, poi dolcezza.",
+    "oneLine": "Mandarini verdi acerbi di Jeju zuccherati in una conserva, più affilati del tè al mandarino maturo — acidità luminosa e aroma di buccia, poi dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2–3 cucchiai di conserva per 200 ml",
     "rounds": "1 tazza",
@@ -3033,7 +3033,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-chicory": {
     "name": "Tè alla radice di cicoria",
-    "oneLine": "Radice di cicoria tostata, a lungo bevuta in Francia e in Europa come sostituto del caffè: amaro tostato, terrosità e finale simile al caffè.",
+    "oneLine": "Radice di cicoria tostata, a lungo bevuta in Francia e in Europa come sostituto del caffè — amaro tostato, terrosità e finale simile al caffè.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3048,7 +3048,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-redbean": {
     "name": "Tè di fagioli rossi",
-    "oneLine": "Fagioli azuki tostati infusi come un tè di cereali, più intenso e scuro se bollito: note tostate di nocciola, corpo semplice e leggera dolcezza.",
+    "oneLine": "Fagioli azuki tostati infusi come un tè di cereali, più intenso e scuro se bollito — note tostate di nocciola, corpo semplice e leggera dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3063,7 +3063,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-raisintree": {
     "name": "Tè di albero dell'uva passa orientale",
-    "oneLine": "Frutto dell'albero dell'uva passa a lungo decotto in casa in Corea, spesso cercato il mattino dopo aver bevuto: dolcezza delicata, nota legnosa e finale morbido.",
+    "oneLine": "Frutto dell'albero dell'uva passa a lungo decotto in casa in Corea, spesso cercato il mattino dopo aver bevuto — dolcezza delicata, nota legnosa e finale morbido.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "10 g di frutto per 300 ml",
     "rounds": "1 decotto",
@@ -3093,7 +3093,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-astragalus": {
     "name": "Tè di astragalo",
-    "oneLine": "Radice di astragalo, familiare dal samgyetang, essiccata e decotta da sola: dolcezza mite, nota di nocciola simile ai fagioli e morbida terrosità.",
+    "oneLine": "Radice di astragalo, familiare dal samgyetang, essiccata e decotta da sola — dolcezza mite, nota di nocciola simile ai fagioli e morbida terrosità.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5 g di radice per 200 ml",
     "rounds": "1 decotto",
@@ -3123,7 +3123,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lemonbalm": {
     "name": "Melissa",
-    "oneLine": "Melissa, un'erba della famiglia della menta originaria delle coste del Mediterraneo: strofinate una foglia e il limone esplode; in tazza, agrumi morbidi e leggera dolcezza.",
+    "oneLine": "Melissa, un'erba della famiglia della menta originaria delle coste del Mediterraneo — strofinate una foglia e il limone esplode; in tazza, agrumi morbidi e leggera dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3138,7 +3138,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-rosemary": {
     "name": "Rosmarino",
-    "oneLine": "Rosmarino delle scogliere marine del Mediterraneo: mettete in infusione gli aghi e sale una freschezza simile al pino, con un tonificante bordo amaro.",
+    "oneLine": "Rosmarino delle scogliere marine del Mediterraneo — mettete in infusione gli aghi e sale una freschezza simile al pino, con un tonificante bordo amaro.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3153,7 +3153,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-basil": {
     "name": "Basilico dolce",
-    "oneLine": "Basilico dolce, nato in India: un aroma di spezia dolce simile ai chiodi di garofano sboccia in acqua calda, lasciando una leggera dolcezza.",
+    "oneLine": "Basilico dolce, nato in India — un aroma di spezia dolce simile ai chiodi di garofano sboccia in acqua calda, lasciando una leggera dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3168,7 +3168,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gunpowder": {
     "name": "Gunpowder",
-    "oneLine": "Un tè verde cinese arrotolato in piccole palline, così chiamato per la somiglianza con i grani di polvere da sparo, e il tè verde da esportazione diventato la base del tè alla menta del Maghreb.",
+    "oneLine": "Un tè verde cinese arrotolato in piccole palline, così chiamato per la somiglianza con i grani di polvere da sparo — e il tè verde da esportazione diventato la base del tè alla menta del Maghreb.",
     "oxidation": "Nessuna · tostato in padella",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -3183,7 +3183,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-purple": {
     "name": "Tè viola del Kenya",
-    "oneLine": "La nuova cultivar del Kenya dalle foglie viola: ricca di antocianine, poco astringente, un tè nero dall'infusione morbida.",
+    "oneLine": "La nuova cultivar del Kenya dalle foglie viola — ricca di antocianine, poco astringente, un tè nero dall'infusione morbida.",
     "oxidation": "Completamente ossidato",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3198,7 +3198,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shantuyet": {
     "name": "Shan Tuyet",
-    "oneLine": "Tè di alberi antichi degli altopiani di Ha Giang, in Vietnam: gemme di alberi secolari coperte di peluria bianco neve; un ricco e dolce tè verde di montagna.",
+    "oneLine": "Tè di alberi antichi degli altopiani di Ha Giang, in Vietnam — gemme di alberi secolari coperte di peluria bianco neve; un ricco e dolce tè verde di montagna.",
     "oxidation": "Nessuna · tostato in padella",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -3213,7 +3213,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-awabancha": {
     "name": "Awa Bancha",
-    "oneLine": "Il tè post-fermentato giapponese a fermentazione lattica: foglie estive della regione di Awa, a Tokushima, bollite e fermentate in barile, con una rinfrescante acidità.",
+    "oneLine": "Il tè post-fermentato giapponese a fermentazione lattica — foglie estive della regione di Awa, a Tokushima, bollite e fermentate in barile, con una rinfrescante acidità.",
     "oxidation": "Post-fermentato · fermentazione lattica",
     "ratioNote": "3 g per 300 ml",
     "rounds": "2 infusioni",
@@ -3228,7 +3228,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-guifei": {
     "name": "Oolong Guifei",
-    "oneLine": "Cugino dell'Oriental Beauty: un oolong in stile Dong Ding da foglie morse dalle cicaline, profondamente ossidato e tostato, con aroma di miele e frutta matura.",
+    "oneLine": "Cugino dell'Oriental Beauty — un oolong in stile Dong Ding da foglie morse dalle cicaline, profondamente ossidato e tostato, con aroma di miele e frutta matura.",
     "oxidation": "Ossidazione medio-pesante · tostato",
     "ratioNote": "4 g per 200 ml",
     "rounds": "3 infusioni",
@@ -3243,7 +3243,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-zhenghe": {
     "name": "Zhenghe Gongfu",
-    "oneLine": "Il tè nero gongfu a foglia grande di Zhenghe, nel Fujian: con Bailin e Tanyang, uno dei tre grandi tè gongfu Min Hong; ricco e corposo.",
+    "oneLine": "Il tè nero gongfu a foglia grande di Zhenghe, nel Fujian — con Bailin e Tanyang, uno dei tre grandi tè gongfu Min Hong; ricco e corposo.",
     "oxidation": "Completamente ossidato",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3258,7 +3258,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-tanyang": {
     "name": "Tanyang Gongfu",
-    "oneLine": "Il tè nero gongfu del villaggio di Tanyang, nel Fujian: con Bailin e Zhenghe, uno dei tre grandi tè gongfu Min Hong; dolce come il miele e morbido.",
+    "oneLine": "Il tè nero gongfu del villaggio di Tanyang, nel Fujian — con Bailin e Zhenghe, uno dei tre grandi tè gongfu Min Hong; dolce come il miele e morbido.",
     "oxidation": "Completamente ossidato",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3273,7 +3273,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-duyun": {
     "name": "Duyun Maojian",
-    "oneLine": "Il famoso tè di Duyun, nel Guizhou: giovani gemme arricciate come ami da pesca, con aroma ricco e finale dolce; uno dei dieci grandi tè della Cina.",
+    "oneLine": "Il famoso tè di Duyun, nel Guizhou — giovani gemme arricciate come ami da pesca, con aroma ricco e finale dolce; uno dei dieci grandi tè della Cina.",
     "oxidation": "Nessuna · tostato in padella",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -3288,7 +3288,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-ashwagandha": {
     "name": "Ashwagandha",
-    "oneLine": "La radice simbolo dell'Ayurveda, sobbollita in un tè: l'adattogeno di punta delle miscele benessere in tutto il mondo, spesso decotto nel latte.",
+    "oneLine": "La radice simbolo dell'Ayurveda, sobbollita in un tè — l'adattogeno di punta delle miscele benessere in tutto il mondo, spesso decotto nel latte.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3303,7 +3303,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-moringa": {
     "name": "Moringa",
-    "oneLine": "Le foglie essiccate dell'«albero miracoloso»: una tazza verde, simile al tè verde, con un leggero morso di senape, oggi foglia benessere in tutto il mondo.",
+    "oneLine": "Le foglie essiccate dell'«albero miracoloso» — una tazza verde, simile al tè verde, con un leggero morso di senape, oggi foglia benessere in tutto il mondo.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3318,7 +3318,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-honeybush": {
     "name": "Honeybush",
-    "oneLine": "Il tè sorella del rooibos: un arbusto del fynbos del Sudafrica, con profumo dolce di miele e gusto morbido e rotondo.",
+    "oneLine": "Il tè sorella del rooibos — un arbusto del fynbos del Sudafrica, con profumo dolce di miele e gusto morbido e rotondo.",
     "oxidation": "Ossidato · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3333,7 +3333,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-blackberryleaf": {
     "name": "Foglia di mora",
-    "oneLine": "La foglia base delle tisane europee: una dolcezza delicata e un corpo morbido che sostiene le miscele serali.",
+    "oneLine": "La foglia base delle tisane europee — una dolcezza delicata e un corpo morbido che sostiene le miscele serali.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3348,7 +3348,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lemonmyrtle": {
     "name": "Mirto limone",
-    "oneLine": "Una foglia più limonosa del limone: le foglie essiccate di un albero della foresta pluviale australiana, che esplodono di limpido profumo di citrale.",
+    "oneLine": "Una foglia più limonosa del limone — le foglie essiccate di un albero della foresta pluviale australiana, che esplodono di limpido profumo di citrale.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3363,7 +3363,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-nettle": {
     "name": "Ortica",
-    "oneLine": "Le foglie dell'ortica pungente, essiccate: l'essiccazione toglie il bruciore e lascia una tisana verde, simile agli spinaci.",
+    "oneLine": "Le foglie dell'ortica pungente, essiccate — l'essiccazione toglie il bruciore e lascia una tisana verde, simile agli spinaci.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3378,7 +3378,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-echinacea": {
     "name": "Echinacea",
-    "oneLine": "L'echinacea viola della prateria nordamericana: l'erba di punta delle miscele stagionali, radici e fiori sobbolliti insieme.",
+    "oneLine": "L'echinacea viola della prateria nordamericana — l'erba di punta delle miscele stagionali, radici e fiori sobbolliti insieme.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3393,7 +3393,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-passionflower": {
     "name": "Passiflora",
-    "oneLine": "Le foglie e i tralci essiccati della passiflora: un'erba serale che è protagonista delle miscele per il sonno di Twinings.",
+    "oneLine": "Le foglie e i tralci essiccati della passiflora — un'erba serale che è protagonista delle miscele per il sonno di Twinings.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3408,7 +3408,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-valerian": {
     "name": "Radice di valeriana",
-    "oneLine": "La radice essiccata della valeriana, sobbollita in un tè: la radice profonda e terrosa al centro delle miscele per il sonno di tutto il mondo.",
+    "oneLine": "La radice essiccata della valeriana, sobbollita in un tè — la radice profonda e terrosa al centro delle miscele per il sonno di tutto il mondo.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3423,7 +3423,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-sunflower": {
     "name": "Petali di girasole",
-    "oneLine": "Petali che versano sole giallo nelle miscele: il partner di colore del fiordaliso blu, con un gusto proprio limpido e leggero.",
+    "oneLine": "Petali che versano sole giallo nelle miscele — il partner di colore del fiordaliso blu, con un gusto proprio limpido e leggero.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3438,7 +3438,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-safflower": {
     "name": "Cartamo",
-    "oneLine": "Il fiore arancione chiamato anche honghwa: un petalo che dona colore giallo-arancione alle miscele, e da solo una tazza limpida e delicata.",
+    "oneLine": "Il fiore arancione chiamato anche honghwa — un petalo che dona colore giallo-arancione alle miscele, e da solo una tazza limpida e delicata.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3453,7 +3453,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-mallow": {
     "name": "Malva",
-    "oneLine": "Il fiore dai petali violetti che colora le miscele europee: la sua mucillagine si infonde in una tazza morbida e lenitiva dal gusto limpido e delicato.",
+    "oneLine": "Il fiore dai petali violetti che colora le miscele europee — la sua mucillagine si infonde in una tazza morbida e lenitiva dal gusto limpido e delicato.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3468,7 +3468,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-jasmine": {
     "name": "Gelsomino",
-    "oneLine": "Il fiore bianco il cui profumo si intensifica di notte: famoso per profumare il tè verde, infuso da solo dà una fragranza limpida e dolce senza caffeina.",
+    "oneLine": "Il fiore bianco il cui profumo si intensifica di notte — famoso per profumare il tè verde, infuso da solo dà una fragranza limpida e dolce senza caffeina.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3483,7 +3483,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-orangeblossom": {
     "name": "Fiori d'arancio",
-    "oneLine": "Il fiore bianco dell'arancio amaro: un tè di fiori mediterraneo con un elegante profumo floreale bianco simile al neroli.",
+    "oneLine": "Il fiore bianco dell'arancio amaro — un tè di fiori mediterraneo con un elegante profumo floreale bianco simile al neroli.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3498,7 +3498,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-linden": {
     "name": "Tiglio",
-    "oneLine": "Il fiore che lenisce le serate europee: fiori di tiglio dal morbido profumo di miele, il classico fiore della tisana della buonanotte.",
+    "oneLine": "Il fiore che lenisce le serate europee — fiori di tiglio dal morbido profumo di miele, il classico fiore della tisana della buonanotte.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3513,7 +3513,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-cornflower": {
     "name": "Fiordaliso",
-    "oneLine": "Il fiore blu dei campi di grano: il petalo distintivo delle miscele Earl Grey, e da solo una tazza leggera con una delicata dolcezza erbacea.",
+    "oneLine": "Il fiore blu dei campi di grano — il petalo distintivo delle miscele Earl Grey, e da solo una tazza leggera con una delicata dolcezza erbacea.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3528,7 +3528,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-pandanus": {
     "name": "Pandan (foglia di pandan)",
-    "oneLine": "La «vaniglia» del Sud-est asiatico: le foglie di pandan si infondono in un tè tropicale dal dolce profumo di vaniglia, cocco e riso appena cotto.",
+    "oneLine": "La «vaniglia» del Sud-est asiatico — le foglie di pandan si infondono in un tè tropicale dal dolce profumo di vaniglia, cocco e riso appena cotto.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g (2–3 foglie) per 200 ml",
     "rounds": "2 infusioni",
@@ -3543,7 +3543,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-elderflower": {
     "name": "Fiori di sambuco",
-    "oneLine": "Grappoli cremosi di minuscoli fiori di fine primavera: un tè di fiori europeo con una dolce fragranza di uva moscato.",
+    "oneLine": "Grappoli cremosi di minuscoli fiori di fine primavera — un tè di fiori europeo con una dolce fragranza di uva moscato.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3558,7 +3558,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-rosehip": {
     "name": "Rosa canina",
-    "oneLine": "Il frutto rimasto dopo che la rosa sfiorisce, essiccato per il tè: acidulo, rosso rubino e a lungo apprezzato come fonte di vitamina C.",
+    "oneLine": "Il frutto rimasto dopo che la rosa sfiorisce, essiccato per il tè — acidulo, rosso rubino e a lungo apprezzato come fonte di vitamina C.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3573,7 +3573,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-spearmint": {
     "name": "Menta verde",
-    "oneLine": "Una menta più morbida e dolce della menta piperita: le foglie essiccate di menta verde si infondono in una tazza delicatamente rinfrescante profumata di carvone.",
+    "oneLine": "Una menta più morbida e dolce della menta piperita — le foglie essiccate di menta verde si infondono in una tazza delicatamente rinfrescante profumata di carvone.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3588,7 +3588,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-wintermelon": {
     "name": "Tè di melone invernale",
-    "oneLine": "La bevanda estiva all'antica di Taiwan: melone invernale sobbollito con zucchero fino a diventare un mattone, sciolto in acqua e servito freddo, dolce con aroma di caramello.",
+    "oneLine": "La bevanda estiva all'antica di Taiwan — melone invernale sobbollito con zucchero fino a diventare un mattone, sciolto in acqua e servito freddo, dolce con aroma di caramello.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "60 g di mattone di melone invernale per 500 ml d'acqua",
     "rounds": "1 infusione",
@@ -3603,7 +3603,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-thyme": {
     "name": "Timo",
-    "oneLine": "Timo dalle fessure rocciose del Mediterraneo: la Corea lo chiama baekrihyang, l'erba il cui profumo viaggia per cento ri; infuso, diffonde un aroma caldo e pepato.",
+    "oneLine": "Timo dalle fessure rocciose del Mediterraneo — la Corea lo chiama baekrihyang, l'erba il cui profumo viaggia per cento ri; infuso, diffonde un aroma caldo e pepato.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3618,7 +3618,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-tulsi": {
     "name": "Tulsi (basilico sacro)",
-    "oneLine": "Tulsi, il basilico sacro dell'India: più profondo del basilico dolce, pepato e caldo, con una leggera dolcezza che si posa con calma.",
+    "oneLine": "Tulsi, il basilico sacro dell'India — più profondo del basilico dolce, pepato e caldo, con una leggera dolcezza che si posa con calma.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3633,7 +3633,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-fennel": {
     "name": "Finocchio",
-    "oneLine": "Semi di finocchio dal Mediterraneo, huixiang in cinese: una dolcezza simile all'anice che avvolge morbidamente il palato.",
+    "oneLine": "Semi di finocchio dal Mediterraneo, huixiang in cinese — una dolcezza simile all'anice che avvolge morbidamente il palato.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3648,7 +3648,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-anise": {
     "name": "Anice",
-    "oneLine": "Anice, un piccolo seme dalle rive del Nilo in Egitto, chiamato yansoon in patria: il suo aroma dolce di liquirizia si diffonde morbidamente.",
+    "oneLine": "Anice, un piccolo seme dalle rive del Nilo in Egitto, chiamato yansoon in patria — il suo aroma dolce di liquirizia si diffonde morbidamente.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3663,7 +3663,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-marigold": {
     "name": "Tagete",
-    "oneLine": "Tagete, il fiore dorato del Giorno dei Morti in Messico: mettete in infusione i petali per una tazza floreale calda e dolce come il miele.",
+    "oneLine": "Tagete, il fiore dorato del Giorno dei Morti in Messico — mettete in infusione i petali per una tazza floreale calda e dolce come il miele.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g (2–3 fiori) per 200 ml",
     "rounds": "2 infusioni",
@@ -3693,7 +3693,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lemonverbena": {
     "name": "Verbena limone",
-    "oneLine": "Verbena limone dal Sud America: anche essiccate, le foglie mantengono un'intensità di caramella al limone; un'amata tazza serale.",
+    "oneLine": "Verbena limone dal Sud America — anche essiccate, le foglie mantengono un'intensità di caramella al limone; un'amata tazza serale.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3708,7 +3708,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-saffron": {
     "name": "Zafferano",
-    "oneLine": "Zafferano, gli stimmi del croco viola: pochi fili danno un infuso dorato e un aroma di miele; la spezia più costosa al peso.",
+    "oneLine": "Zafferano, gli stimmi del croco viola — pochi fili danno un infuso dorato e un aroma di miele; la spezia più costosa al peso.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "0,1 g (10–15 fili) per 200 ml",
     "rounds": "1 infusione",
@@ -3723,7 +3723,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-fenugreek": {
     "name": "Fieno greco",
-    "oneLine": "Semi di fieno greco, il methi dell'India: tostati, profumano di sciroppo d'acero; un tè di semi con amaro in apertura e finale di nocciola.",
+    "oneLine": "Semi di fieno greco, il methi dell'India — tostati, profumano di sciroppo d'acero; un tè di semi con amaro in apertura e finale di nocciola.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3738,7 +3738,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-rose": {
     "name": "Tè di boccioli di rosa",
-    "oneLine": "Boccioli di rosa da Pingyin, Shandong: mettete in infusione i boccioli essiccati e sboccia un ricco aroma di rosa, con una leggera dolcezza.",
+    "oneLine": "Boccioli di rosa da Pingyin, Shandong — mettete in infusione i boccioli essiccati e sboccia un ricco aroma di rosa, con una leggera dolcezza.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "4 g per 200 ml",
     "rounds": "2 infusioni",
@@ -3753,7 +3753,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-butterflypea": {
     "name": "Clitoria",
-    "oneLine": "Fiori di clitoria dalla Thailandia e dal Sud-est asiatico: le antocianine tingono la tazza di blu, e una spruzzata di limone la rende viola.",
+    "oneLine": "Fiori di clitoria dalla Thailandia e dal Sud-est asiatico — le antocianine tingono la tazza di blu, e una spruzzata di limone la rende viola.",
     "oxidation": "nessuna · senza caffeina",
     "ratioNote": "5–6 fiori per 200 ml",
     "rounds": "2 infusioni",
@@ -3768,7 +3768,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tamaryokucha": {
     "name": "Tamaryokucha (Ureshino)",
-    "oneLine": "Il tè verde cotto a vapore di Ureshino, a Saga, arrotolato in riccioli rotondi a virgola invece di aghi dritti: le foglie si aprono lentamente, così la dolcezza dura per diverse infusioni.",
+    "oneLine": "Il tè verde cotto a vapore di Ureshino, a Saga, arrotolato in riccioli rotondi a virgola invece di aghi dritti — le foglie si aprono lentamente, così la dolcezza dura per diverse infusioni.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -3783,7 +3783,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-maoxie": {
     "name": "Oolong Maoxie (Anxi)",
-    "oneLine": "Uno dei quattro tè famosi di Anxi: una cultivar con germogli pelosi e bordi fogliari dentati in curve a chela di granchio, da cui «granchio peloso». Un fiore simile al gelsomino e una limpida dolcezza.",
+    "oneLine": "Uno dei quattro tè famosi di Anxi — una cultivar con germogli pelosi e bordi fogliari dentati in curve a chela di granchio, da cui «granchio peloso». Un fiore simile al gelsomino e una limpida dolcezza.",
     "oxidation": "circa 20%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "6–7 infusioni",
@@ -3798,7 +3798,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Un tuo di pu-erh maturo di Xiaguan creato per l'esportazione in Francia, noto per dolcezza rotonda e aroma fermentato di caramello.",
+    "oneLine": "Un tuo di pu-erh maturo di Xiaguan creato per l'esportazione in Francia — noto per dolcezza rotonda e aroma fermentato di caramello.",
     "oxidation": "post-fermentato",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3814,7 +3814,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Un pu-erh a foglia grande di Menghai, Xishuangbanna, Yunnan, noto per forza e dolcezza che ritorna.",
+    "oneLine": "Un pu-erh a foglia grande di Menghai — Xishuangbanna, Yunnan, noto per forza e dolcezza che ritorna.",
     "oxidation": "post-fermentato",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3846,7 +3846,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Baozhong taiwanese della cultivar Qingxin Oolong, leggermente ossidato e arrotolato a strisce, con floreali chiari di orchidea e gardenia.",
+    "oneLine": "Baozhong taiwanese della cultivar Qingxin Oolong — leggermente ossidato e arrotolato a strisce, con floreali chiari di orchidea e gardenia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3862,7 +3862,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Il nome del grado più fine della Peonia Bianca: una gemma grande e carnosa di inizio primavera con una fogliolina che comincia appena ad aprirsi.",
+    "oneLine": "Il nome del grado più fine della Peonia Bianca — una gemma grande e carnosa di inizio primavera con una fogliolina che comincia appena ad aprirsi.",
     "oxidation": "≈5–10%",
     "ratioNote": "4–5 g per 150 ml",
     "rounds": "5–6 infusioni",
@@ -3878,7 +3878,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Un tè bianco dal limpido profumo di orchidea, fatto appassendo ed essiccando gemme e giovani foglie della cultivar a foglia grande Shuixian, più nota come cultivar da oolong.",
+    "oneLine": "Un tè bianco dal limpido profumo di orchidea — fatto appassendo ed essiccando gemme e giovani foglie della cultivar a foglia grande Shuixian, più nota come cultivar da oolong.",
     "oxidation": "≈5–10%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "5–6 infusioni",
@@ -3894,7 +3894,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Un tè bianco della cultivar Jiulong Dabai della contea di Songxi, nel Fujian, noto per gemme grandi e carnose, densa peluria argentata, limpido aroma floreale e dolcezza.",
+    "oneLine": "Un tè bianco della cultivar Jiulong Dabai della contea di Songxi, nel Fujian — noto per gemme grandi e carnose, densa peluria argentata, limpido aroma floreale e dolcezza.",
     "oxidation": "≈5–10%",
     "ratioNote": "4–5 g per 150 ml",
     "rounds": "4–6 infusioni",
@@ -3910,7 +3910,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Dawu Huangcha (tè giallo di Dawu)",
-    "oneLine": "Un nuovo tè giallo della contea di Dawu, nello Hubei, fatto con foglie estive e autunnali; il triplo ingiallimento gli dà aroma di miele e una dolcezza morbida.",
+    "oneLine": "Un nuovo tè giallo della contea di Dawu, nello Hubei, fatto con foglie estive e autunnali — il triplo ingiallimento gli dà aroma di miele e una dolcezza morbida.",
     "oxidation": "≈20%",
     "ratioNote": "3–4 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -3926,7 +3926,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Gemme dorate della cultivar Huangjinya raccolte prima del Qingming, con dolcezza limpida e umami e pochissimo amaro.",
+    "oneLine": "Gemme dorate della cultivar Huangjinya raccolte prima del Qingming — con dolcezza limpida e umami e pochissimo amaro.",
     "oxidation": "≈10%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -3942,7 +3942,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Zhaoqing Huangcha (tè giallo di Zhaoqing)",
-    "oneLine": "Un tè giallo delle calde e umide pendici di Zhaoqing, nel Guangdong, ingiallito con il menhuang fino a un liquore dorato dalla dolcezza morbida e dal calore di cereale cotto.",
+    "oneLine": "Un tè giallo delle calde e umide pendici di Zhaoqing, nel Guangdong — ingiallito con il menhuang fino a un liquore dorato dalla dolcezza morbida e dal calore di cereale cotto.",
     "oxidation": "15%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -3958,7 +3958,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-sylhet": {
     "name": "Tè CTC di Sylhet",
-    "oneLine": "Tè nero di Sylhet, nella valle del Surma, con aroma di malto, corpo denso e astringenza decisa, adatto al doodh cha lattiginoso e dolce.",
+    "oneLine": "Tè nero di Sylhet, nella valle del Surma, con aroma di malto — corpo denso e astringenza decisa, adatto al doodh cha lattiginoso e dolce.",
     "oxidation": "100%",
     "ratioNote": "3 g su 200 ml",
     "rounds": "2–3 infusioni",
@@ -3974,7 +3974,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-lahijan": {
     "name": "Tè di Lahijan",
-    "oneLine": "Tè nero iraniano di Lahijan, sulla costa del Caspio, con malto morbido, astringenza leggera e una dolcezza discreta nel finale.",
+    "oneLine": "Tè nero iraniano di Lahijan, sulla costa del Caspio — con malto morbido, astringenza leggera e una dolcezza discreta nel finale.",
     "oxidation": "100%",
     "ratioNote": "3 g su 200 ml",
     "rounds": "2–3 infusioni",
@@ -3990,7 +3990,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-gaba": {
     "name": "Oolong GABA",
-    "oneLine": "Un oolong di Taiwan il cui contenuto di GABA è aumentato mediante trattamento anaerobico, caratterizzato da dolcezza di frutta matura e da una deglutizione morbida e rotonda.",
+    "oneLine": "Un oolong di Taiwan il cui contenuto di GABA è aumentato mediante trattamento anaerobico — caratterizzato da dolcezza di frutta matura e da una deglutizione morbida e rotonda.",
     "oxidation": "40%",
     "ratioNote": "5 g su 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -4006,7 +4006,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Un moderno tè di roccia di Wuyi da cultivar selezionata, con fiori simili alla rosa, creati da cultivar, scuotimento e tostatura, non da aromatizzazione.",
+    "oneLine": "Un moderno tè di roccia di Wuyi da cultivar selezionata — con fiori simili alla rosa, creati da cultivar, scuotimento e tostatura, non da aromatizzazione.",
     "oxidation": "50%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4022,7 +4022,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Una cultivar molto aromatica selezionata da Tie Guan Yin e Huang Dan, lavorata con metodi del tè di roccia di Wuyi, con fiori simili alla peonia e dolcezza rotonda.",
+    "oneLine": "Una cultivar molto aromatica selezionata da Tie Guan Yin e Huang Dan — lavorata con metodi del tè di roccia di Wuyi, con fiori simili alla peonia e dolcezza rotonda.",
     "oxidation": "50%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4038,7 +4038,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Un tè di roccia di Wuyi noto come linea proveniente dal gruppo di piante madri Da Hong Pao, incentrato su corpo denso, profonda rima di roccia e lungo finale tostato.",
+    "oneLine": "Un tè di roccia di Wuyi noto come linea proveniente dal gruppo di piante madri Da Hong Pao — incentrato su corpo denso, profonda rima di roccia e lungo finale tostato.",
     "oxidation": "55%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4054,7 +4054,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Un tè di roccia di Wuyi discusso come linea singola del gruppo di piante madri Da Hong Pao, incentrato sull'equilibrio tra fiori, mineralità di roccia e dolcezza densa.",
+    "oneLine": "Un tè di roccia di Wuyi discusso come linea singola del gruppo di piante madri Da Hong Pao — incentrato sull'equilibrio tra fiori, mineralità di roccia e dolcezza densa.",
     "oxidation": "55%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4070,7 +4070,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Un tradizionale tè di roccia di Wuyi da pianta nominata, con piccole foglie appuntite e germogliamento molto tardivo, un oolong tostato diverso dal tè verde coreano jakseol.",
+    "oneLine": "Un tradizionale tè di roccia di Wuyi da pianta nominata — con piccole foglie appuntite e germogliamento molto tardivo, un oolong tostato diverso dal tè verde coreano jakseol.",
     "oxidation": "50%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4086,7 +4086,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Un tè di roccia di Wuyi dalla cultivar 305, selezionata dalla progenie di Huang Jin Gui, con dolce fragranza floreale-fruttata sopra una morbida nota di roccia.",
+    "oneLine": "Un tè di roccia di Wuyi dalla cultivar 305, selezionata dalla progenie di Huang Jin Gui — con dolce fragranza floreale-fruttata sopra una morbida nota di roccia.",
     "oxidation": "50%",
     "ratioNote": "7 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4102,7 +4102,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Un tipo aromatico di dan cong Phoenix caratterizzato da chiara fragranza di fiore di zenzero con un lieve bordo caldo.",
+    "oneLine": "Un tipo aromatico di dan cong Phoenix — caratterizzato da chiara fragranza di fiore di zenzero con un lieve bordo caldo.",
     "oxidation": "45%",
     "ratioNote": "6 g su 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4118,7 +4118,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Dan Cong Xue Pian",
-    "oneLine": "Il nome stagionale del dan cong di Phoenix ottenuto dalle foglie invernali raccolte dopo l'Inizio dell'Inverno, caratterizzato da un profumo intenso e da un gusto leggero.",
+    "oneLine": "Il nome stagionale del dan cong di Phoenix ottenuto dalle foglie invernali raccolte dopo l'Inizio dell'Inverno — caratterizzato da un profumo intenso e da un gusto leggero.",
     "oxidation": "40%",
     "ratioNote": "6 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -4134,7 +4134,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Tè Ambra Georgiano",
-    "oneLine": "Un moderno tè parzialmente ossidato ottenuto da foglie della Georgia occidentale, caratterizzato da un liquore color ambra e da una dolcezza mielata.",
+    "oneLine": "Un moderno tè parzialmente ossidato ottenuto da foglie della Georgia occidentale — caratterizzato da un liquore color ambra e da una dolcezza mielata.",
     "oxidation": "55%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -4150,7 +4150,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Un oolong di bassa quota del villaggio di Gangkou, all'estremità meridionale di Taiwan, caratterizzato da una dolcezza di ritorno dopo l'amaro e da una tostatura fragrante.",
+    "oneLine": "Un oolong di bassa quota del villaggio di Gangkou, all'estremità meridionale di Taiwan — caratterizzato da una dolcezza di ritorno dopo l'amaro e da una tostatura fragrante.",
     "oxidation": "50%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -4166,7 +4166,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-guranse": {
     "name": "Oolong Guranse del Nepal",
-    "oneLine": "Un tè in foglia parzialmente ossidato della tenuta Guranse a Dhankuta, in Nepal, con fiori, frutta simile al moscato e dolcezza mielata in una linea limpida.",
+    "oneLine": "Un tè in foglia parzialmente ossidato della tenuta Guranse a Dhankuta — in Nepal, con fiori, frutta simile al moscato e dolcezza mielata in una linea limpida.",
     "oxidation": "40%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -4182,7 +4182,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Un oolong di cultivar di Pinghe, nel Fujian, chiamato così per le gemme verde-biancastre e il profumo di orchidea, limpido e dolce.",
+    "oneLine": "Un oolong di cultivar di Pinghe, nel Fujian — chiamato così per le gemme verde-biancastre e il profumo di orchidea, limpido e dolce.",
     "oxidation": "35%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -4198,7 +4198,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-jianou": {
     "name": "Oolong di Jian'ou",
-    "oneLine": "Un oolong regionale di Jian'ou, nel Fujian settentrionale, con tostatura di cereali arrostiti, note floreali e fruttate e un corpo denso.",
+    "oneLine": "Un oolong regionale di Jian'ou, nel Fujian settentrionale — con tostatura di cereali arrostiti, note floreali e fruttate e un corpo denso.",
     "oxidation": "55%",
     "ratioNote": "7 g per 110 ml in un gaiwan",
     "rounds": "8–10 infusioni",
@@ -4214,7 +4214,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gaba": {
     "name": "Tè Verde GABA",
-    "oneLine": "Tè verde il cui GABA viene aumentato con un trattamento anaerobico in azoto, con aroma erbaceo, acidità delicata e dolcezza rotonda.",
+    "oneLine": "Tè verde il cui GABA viene aumentato con un trattamento anaerobico in azoto — con aroma erbaceo, acidità delicata e dolcezza rotonda.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4230,7 +4230,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Il tè verde quotidiano giapponese ottenuto da grandi foglie raccolte tardivamente, leggero e tostato accanto a un pasto.",
+    "oneLine": "Il tè verde quotidiano giapponese ottenuto da grandi foglie raccolte tardivamente — leggero e tostato accanto a un pasto.",
     "oxidation": "0%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4246,7 +4246,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Tè verde giapponese ottenuto dai gambi, non dalle foglie, con poca astringenza e una morbida dolcezza cremosa.",
+    "oneLine": "Tè verde giapponese ottenuto dai gambi — non dalle foglie, con poca astringenza e una morbida dolcezza cremosa.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4262,7 +4262,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "Il nome generale del tè verde ottenuto da materiale a foglia grande dello Yunnan, con corpo denso e profondo aroma erbaceo-floreale.",
+    "oneLine": "Il nome generale del tè verde ottenuto da materiale a foglia grande dello Yunnan — con corpo denso e profondo aroma erbaceo-floreale.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4278,7 +4278,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Tè verde Zi Juan di Taiwan",
-    "oneLine": "Tè verde coltivato a Taiwan a partire dalla cultivar Zi Juan selezionata nello Yunnan, con foglia viola, aroma floreale e un accenno di frutta.",
+    "oneLine": "Tè verde coltivato a Taiwan a partire dalla cultivar Zi Juan selezionata nello Yunnan — con foglia viola, aroma floreale e un accenno di frutta.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4294,7 +4294,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zijuan-yunnan": {
     "name": "Tè verde Zi Juan dello Yunnan",
-    "oneLine": "Tè verde dello Yunnan, patria della cultivar Zi Juan: foglia viola floreale sostenuta dalla pienezza delle foglie grandi.",
+    "oneLine": "Tè verde dello Yunnan, patria della cultivar Zi Juan — foglia viola floreale sostenuta dalla pienezza delle foglie grandi.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4310,7 +4310,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-aracha": {
     "name": "Aracha",
-    "oneLine": "Tè grezzo prima della selezione e della rifinitura: foglie irregolari, ma con tutta la freschezza del tè appena prodotto.",
+    "oneLine": "Tè grezzo prima della selezione e della rifinitura — foglie irregolari, ma con tutta la freschezza del tè appena prodotto.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -4326,7 +4326,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-fukamushi": {
     "name": "Sencha fukamushi",
-    "oneLine": "Sencha vaporizzato molto più a lungo del solito: la foglia si rompe finemente, dando un liquore torbido, umami profondo e astringenza delicata.",
+    "oneLine": "Sencha vaporizzato molto più a lungo del solito — la foglia si rompe finemente, dando un liquore torbido, umami profondo e astringenza delicata.",
     "oxidation": "0%",
     "ratioNote": "4 g per 150 ml",
     "rounds": "3 infusioni",
@@ -4342,7 +4342,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shincha": {
     "name": "Shincha",
-    "oneLine": "Il tè nuovo del Giappone, dalle prime foglie di primavera: aroma luminoso e umami della foglia appena colta, solo per una breve stagione.",
+    "oneLine": "Il tè nuovo del Giappone, dalle prime foglie di primavera — aroma luminoso e umami della foglia appena colta, solo per una breve stagione.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3 infusioni",
@@ -4358,7 +4358,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga bōcha",
-    "oneLine": "Tè regionale di Ishikawa ottenuto tostando gli steli anziché le foglie, con aroma tostato e dolcezza morbida.",
+    "oneLine": "Tè regionale di Ishikawa ottenuto tostando gli steli anziché le foglie — con aroma tostato e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4374,7 +4374,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jingshan": {
     "name": "Tè Chan di Jingshan",
-    "oneLine": "Tè verde che porta la tradizione Chan del Tempio Jingshan vicino a Hangzhou, con aroma erbaceo limpido e dolcezza morbida.",
+    "oneLine": "Tè verde che porta la tradizione Chan del Tempio Jingshan vicino a Hangzhou — con aroma erbaceo limpido e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4390,7 +4390,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Tè verde di giovani germogli dalla Roccia Tianzun a Tonglu, Zhejiang, con aroma alto e pulito e dolcezza morbida.",
+    "oneLine": "Tè verde di giovani germogli dalla Roccia Tianzun a Tonglu — Zhejiang, con aroma alto e pulito e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4406,7 +4406,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kolkhida": {
     "name": "Tè verde georgiano Kolkhida",
-    "oneLine": "Tè verde georgiano della pianura della Colchide sul Mar Nero, con erba morbida e luminosità agrumata.",
+    "oneLine": "Tè verde georgiano della pianura della Colchide sul Mar Nero — con erba morbida e luminosità agrumata.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4422,7 +4422,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-trasen": {
     "name": "Tè al loto del Lago dell'Ovest",
-    "oneLine": "Tè profumato vietnamita: tè verde profumato con gli stami del loto Bach Diep del Lago dell'Ovest ad Hanoi, delicatamente fragrante.",
+    "oneLine": "Tè profumato vietnamita — tè verde profumato con gli stami del loto Bach Diep del Lago dell'Ovest ad Hanoi, delicatamente fragrante.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4438,7 +4438,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-ankang": {
     "name": "Tè verde ricco di selenio di Ankang",
-    "oneLine": "Tè verde dei suoli ricchi di selenio di Ankang, nello Shaanxi, dall'aroma limpido e dalla dolcezza morbida.",
+    "oneLine": "Tè verde dei suoli ricchi di selenio di Ankang — nello Shaanxi, dall'aroma limpido e dalla dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4454,7 +4454,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Tè verde della cultivar Huangjin di Baojing, nello Hunan, con umami e dolcezza spiccati nelle gemme di inizio primavera.",
+    "oneLine": "Tè verde della cultivar Huangjin di Baojing, nello Hunan — con umami e dolcezza spiccati nelle gemme di inizio primavera.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4470,7 +4470,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-fenggang": {
     "name": "Tè allo zinco e selenio di Fenggang",
-    "oneLine": "Tè verde di Fenggang, nel Guizhou, così chiamato per il suolo ricco di zinco e selenio, dal gusto d'alta quota limpido e morbido.",
+    "oneLine": "Tè verde di Fenggang, nel Guizhou — così chiamato per il suolo ricco di zinco e selenio, dal gusto d'alta quota limpido e morbido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4486,7 +4486,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Tè verde Maojian di Guzhang, nei monti Wuling dello Hunan, con gemme lanuginose, aroma limpido e umami.",
+    "oneLine": "Tè verde Maojian di Guzhang, nei monti Wuling dello Hunan — con gemme lanuginose, aroma limpido e umami.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4502,7 +4502,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Tè verde dello Yunwu Shan, a Guiding, nel Guizhou, origine ricordata tra i tributi, dall'aroma limpido e dalla dolcezza morbida.",
+    "oneLine": "Tè verde dello Yunwu Shan, a Guiding, nel Guizhou — origine ricordata tra i tributi, dall'aroma limpido e dalla dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4518,7 +4518,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-hainan": {
     "name": "Tè verde di Hainan",
-    "oneLine": "Tè verde dei dintorni del Wuzhishan, nella tropicale Hainan, con erba decisa di foglia grande e gusto fermo.",
+    "oneLine": "Tè verde dei dintorni del Wuzhishan — nella tropicale Hainan, con erba decisa di foglia grande e gusto fermo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4534,7 +4534,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Tè verde di gemme piatte del monte Mengding, nel Sichuan, con lanugine argentata, aroma limpido e dolcezza morbida.",
+    "oneLine": "Tè verde di gemme piatte del monte Mengding — nel Sichuan, con lanugine argentata, aroma limpido e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4550,7 +4550,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-songluo": {
     "name": "Song Luo Cha",
-    "oneLine": "Tè verde fissato in padella del monte Songluo, Xiuning, Anhui: foglia arricciata, aroma tostato e gusto pieno.",
+    "oneLine": "Tè verde fissato in padella del monte Songluo, Xiuning, Anhui — foglia arricciata, aroma tostato e gusto pieno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -4566,7 +4566,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Gemme dormienti invernali essiccate di piante di tè dello Yunnan, con note di pino, resina e miele e pochissima astringenza.",
+    "oneLine": "Gemme dormienti invernali essiccate di piante di tè dello Yunnan — con note di pino, resina e miele e pochissima astringenza.",
     "oxidation": "5%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "4–6 infusioni",
@@ -4582,7 +4582,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-zijuan": {
     "name": "Tè bianco Zi Juan",
-    "oneLine": "Tè bianco da Zi Juan, cultivar selezionata nello Yunnan con gemme e foglie viola, che mostra fiori e frutto simile all'uva.",
+    "oneLine": "Tè bianco da Zi Juan, cultivar selezionata nello Yunnan con gemme e foglie viola — che mostra fiori e frutto simile all'uva.",
     "oxidation": "8%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–5 infusioni",
@@ -4598,7 +4598,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Ceylon Silver Tips",
-    "oneLine": "Un tè bianco dello Sri Lanka fatto di sole gemme, con note limpide di miele e fiori e quasi nessuna astringenza.",
+    "oneLine": "Un tè bianco dello Sri Lanka fatto di sole gemme — con note limpide di miele e fiori e quasi nessuna astringenza.",
     "oxidation": "5%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -4614,7 +4614,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-malawi-antlers": {
     "name": "Malawi Satemwa Antlers White",
-    "oneLine": "Un tè bianco di giovani steli e gemme della tenuta Satemwa, in Malawi, con miele, dolcezza simile alla vaniglia e aroma legnoso.",
+    "oneLine": "Un tè bianco di giovani steli e gemme della tenuta Satemwa — in Malawi, con miele, dolcezza simile alla vaniglia e aroma legnoso.",
     "oxidation": "8%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–5 infusioni",
@@ -4630,7 +4630,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-suoi-giang": {
     "name": "Suoi Giang Wild Silver Tips",
-    "oneLine": "Un tè bianco dalle gemme di vecchi alberi Shan Tuyet negli altipiani di Suoi Giang, in Vietnam, con aroma di fiori selvatici e dolcezza che si sviluppa lentamente.",
+    "oneLine": "Un tè bianco dalle gemme di vecchi alberi Shan Tuyet negli altipiani di Suoi Giang — in Vietnam, con aroma di fiori selvatici e dolcezza che si sviluppa lentamente.",
     "oxidation": "5%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–5 infusioni",
@@ -4646,7 +4646,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-chenpi": {
     "name": "Chen Pi White Tea",
-    "oneLine": "Una miscela di scorza di mandarino invecchiata e tè bianco, infusi insieme così che il profumo luminoso della scorza si sovrapponga alla dolcezza del tè bianco. La foto mostra un piccolo formato compresso a mini-torta; si produce anche sfuso, senza compressione, ma qui è stata deliberatamente usata una foto di torta compressa.",
+    "oneLine": "Una miscela di scorza di mandarino invecchiata e tè bianco, infusi insieme così che il profumo luminoso della scorza si sovrapponga alla dolcezza del tè bianco. La foto mostra un piccolo formato compresso a mini-torta — si produce anche sfuso, senza compressione, ma qui è stata deliberatamente usata una foto di torta compressa.",
     "oxidation": "10%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "3–5 infusioni",
@@ -4662,7 +4662,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Un tè bianco del Fujian da foglie raccolte in inverno, appassite ed essiccate, che dà una dolcezza rotonda e profonda da foglie grossolane.",
+    "oneLine": "Un tè bianco del Fujian da foglie raccolte in inverno — appassite ed essiccate, che dà una dolcezza rotonda e profonda da foglie grossolane.",
     "oxidation": "10%",
     "ratioNote": "4 g per 200 ml",
     "rounds": "3–5 infusioni",
@@ -4678,7 +4678,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-hadong": {
     "name": "Hadong Hwangcha",
-    "oneLine": "Un tè giallo coreano ossidato di Hadong, sotto il Jirisan, con cereali tostati, dolcezza rotonda e bassa astringenza.",
+    "oneLine": "Un tè giallo coreano ossidato di Hadong, sotto il Jirisan — con cereali tostati, dolcezza rotonda e bassa astringenza.",
     "oxidation": "15%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -4694,7 +4694,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Un tè giallo di gemme dai dintorni del monte Mogan, nello Zhejiang, ingiallito fino a un liquore dorato con dolcezza di castagna e mais e quiete note floreali.",
+    "oneLine": "Un tè giallo di gemme dai dintorni del monte Mogan, nello Zhejiang — ingiallito fino a un liquore dorato con dolcezza di castagna e mais e quiete note floreali.",
     "oxidation": "10%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -4710,7 +4710,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-zijuan": {
     "name": "Zi Juan Black Tea",
-    "oneLine": "Tè nero dalla foglia viola della cultivar Zijuan dello Yunnan, con buccia d'uva, fiori e una dolcezza delicatamente acidula.",
+    "oneLine": "Tè nero dalla foglia viola della cultivar Zijuan dello Yunnan — con buccia d'uva, fiori e una dolcezza delicatamente acidula.",
     "oxidation": "90%",
     "ratioNote": "5 g per 100 ml",
     "rounds": "5–7 infusioni",
@@ -4758,7 +4758,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-shan-state": {
     "name": "Tè rosso di alberi antichi dello Stato Shan",
-    "oneLine": "Tè nero da alberi antichi dello Stato Shan, in Myanmar: malto, fico secco, dolcezza mielata e corpo denso.",
+    "oneLine": "Tè nero da alberi antichi dello Stato Shan, in Myanmar — malto, fico secco, dolcezza mielata e corpo denso.",
     "oxidation": "100%",
     "ratioNote": "5 g per 100 ml",
     "rounds": "5–7 infusioni",
@@ -4774,7 +4774,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-wakocha": {
     "name": "Wakocha (Benifuuki)",
-    "oneLine": "Wakocha della cultivar Benifuuki: tè nero giapponese con miele, fiori, frutta a nocciolo e dolcezza morbida.",
+    "oneLine": "Wakocha della cultivar Benifuuki — tè nero giapponese con miele, fiori, frutta a nocciolo e dolcezza morbida.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4790,7 +4790,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-huhong": {
     "name": "Hu Hong Gong Fu",
-    "oneLine": "Tè nero gongfu dello Hunan: aroma di malto e caramello, intensità limpida e finale dolce nella tradizione cinese.",
+    "oneLine": "Tè nero gongfu dello Hunan — aroma di malto e caramello, intensità limpida e finale dolce nella tradizione cinese.",
     "oxidation": "100%",
     "ratioNote": "5 g per 100 ml",
     "rounds": "5–7 infusioni",
@@ -4806,7 +4806,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-shaanxi": {
     "name": "Tè nero dello Shaanxi",
-    "oneLine": "Tè nero dai monti Qinling, nello Shaanxi meridionale: castagna e dolcezza di miele con fiori lievi, morbido e settentrionale.",
+    "oneLine": "Tè nero dai monti Qinling, nello Shaanxi meridionale — castagna e dolcezza di miele con fiori lievi, morbido e settentrionale.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -4822,7 +4822,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-yihong": {
     "name": "Yi Hong Gong Fu",
-    "oneLine": "Tè nero gongfu di Yichang ed Enshi, nello Hubei: aroma di miele e orchidea, liquore rosso luminoso e astringenza delicata.",
+    "oneLine": "Tè nero gongfu di Yichang ed Enshi, nello Hubei — aroma di miele e orchidea, liquore rosso luminoso e astringenza delicata.",
     "oxidation": "100%",
     "ratioNote": "5 g per 100 ml",
     "rounds": "5–7 infusioni",
@@ -4838,7 +4838,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-nuomixiang": {
     "name": "Pu'er Nuo Mi Xiang",
-    "oneLine": "Pu'er maturo dello Yunnan con aggiunta di foglia nuo mi xiang; aroma di riso glutinoso sulla morbida dolcezza del tè maturo.",
+    "oneLine": "Pu'er maturo dello Yunnan con aggiunta di foglia nuo mi xiang — aroma di riso glutinoso sulla morbida dolcezza del tè maturo.",
     "oxidation": "Post-fermentato · maturo",
     "ratioNote": "7 g per 100 ml, un risciacquo",
     "rounds": "6–8 infusioni",
@@ -4854,7 +4854,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Grumi formatisi naturalmente nella fermentazione in cumulo del pu'er maturo, che si aprono lentamente con dolcezza profonda e duratura.",
+    "oneLine": "Grumi formatisi naturalmente nella fermentazione in cumulo del pu'er maturo — che si aprono lentamente con dolcezza profonda e duratura.",
     "oxidation": "Post-fermentato · maturo",
     "ratioNote": "7 g per 100 ml, un risciacquo",
     "rounds": "8–10 infusioni",
@@ -4870,7 +4870,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Foglie grandi e mature dalla selezione del pu'er, con amarezza bassa e dolcezza piena e duratura.",
+    "oneLine": "Foglie grandi e mature dalla selezione del pu'er — con amarezza bassa e dolcezza piena e duratura.",
     "oxidation": "Post-fermentato · crudo",
     "ratioNote": "7 g per 100 ml, un risciacquo",
     "rounds": "8–10 infusioni",
@@ -4886,7 +4886,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Pu'er maturo dello Yunnan inserito in un piccolo mandarino verde di Xinhui ed essiccato; profumo luminoso di buccia sulla dolcezza del tè maturo.",
+    "oneLine": "Pu'er maturo dello Yunnan inserito in un piccolo mandarino verde di Xinhui ed essiccato — profumo luminoso di buccia sulla dolcezza del tè maturo.",
     "oxidation": "Post-fermentato · maturo",
     "ratioNote": "Un pezzo (circa 7 g) per 200 ml, un risciacquo",
     "rounds": "6–8 infusioni",
@@ -4902,7 +4902,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Tè post-fermentato di Otoyo, Kochi, prodotto mediante fermentazione prima con muffe e poi lattica, delicatamente acidulo e morbido.",
+    "oneLine": "Tè post-fermentato di Otoyo, Kochi — prodotto mediante fermentazione prima con muffe e poi lattica, delicatamente acidulo e morbido.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -4918,7 +4918,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Un tè scuro dell'Anhui invecchiato in cesti di bambù, profondo e morbido, il cui nome commerciale richiede un attento controllo dell'origine.",
+    "oneLine": "Un tè scuro dell'Anhui invecchiato in cesti di bambù — profondo e morbido, il cui nome commerciale richiede un attento controllo dell'origine.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -4934,7 +4934,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Un tè scuro della zona di Luxi, a Qimen, invecchiato in cesti foderati di foglie di carice di bambù, con aroma simile alla noce di betel e dolcezza morbida.",
+    "oneLine": "Un tè scuro della zona di Luxi, a Qimen — invecchiato in cesti foderati di foglie di carice di bambù, con aroma simile alla noce di betel e dolcezza morbida.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -4950,7 +4950,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "Il tè a fermentazione lattica del popolo De'ang dello Yunnan, fermentato sepolto in tubi di bambù, sia infuso da bere sia mangiato come piatto.",
+    "oneLine": "Il tè a fermentazione lattica del popolo De'ang dello Yunnan — fermentato sepolto in tubi di bambù, sia infuso da bere sia mangiato come piatto.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -4966,7 +4966,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Tè scuro di Anhua, nello Hunan, pressato in mattonella, con fumo di pino, dolcezza simile al dattero e corpo pesante.",
+    "oneLine": "Tè scuro di Anhua, nello Hunan, pressato in mattonella — con fumo di pino, dolcezza simile al dattero e corpo pesante.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -4982,7 +4982,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Tè scuro in fogli sottili di Qujiang, nello Hunan, nominato in documenti delle dinastie Tang e delle Cinque Dinastie, con leggero fumo di pino e dolcezza morbida.",
+    "oneLine": "Tè scuro in fogli sottili di Qujiang, nello Hunan — nominato in documenti delle dinastie Tang e delle Cinque Dinastie, con leggero fumo di pino e dolcezza morbida.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 150 ml",
     "rounds": "6 o più infusioni",
@@ -4998,7 +4998,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-buckwheat": {
     "name": "Tè di grano saraceno",
-    "oneLine": "Un'infusione di semi di grano saraceno tostati, caratterizzata da aroma di cereale saporito e dolcezza dietro una leggera amarezza.",
+    "oneLine": "Un'infusione di semi di grano saraceno tostati — caratterizzata da aroma di cereale saporito e dolcezza dietro una leggera amarezza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "5 g per 300 ml",
     "rounds": "3–4 infusioni",
@@ -5014,7 +5014,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Un tè sostitutivo della Cina sud-occidentale a base di foglie di Litsea, caratterizzato da aroma fresco e lunga dolcezza.",
+    "oneLine": "Un tè sostitutivo della Cina sud-occidentale a base di foglie di Litsea — caratterizzato da aroma fresco e lunga dolcezza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 300 ml",
     "rounds": "3–4 infusioni",
@@ -5030,7 +5030,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-baimaohou": {
     "name": "Bai Mao Hou",
-    "oneLine": "Un tè verde di Zhenghe, città più nota per il tè bianco: le sue foglie arricciate conservano una peluria bianca.",
+    "oneLine": "Un tè verde di Zhenghe, città più nota per il tè bianco — le sue foglie arricciate conservano una peluria bianca.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5046,7 +5046,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-baisha": {
     "name": "Tè verde di Baisha",
-    "oneLine": "Un tè verde coltivato sotto il sole tropicale di Hainan, dal gusto deciso e con una limpida dolcezza di ritorno.",
+    "oneLine": "Un tè verde coltivato sotto il sole tropicale di Hainan — dal gusto deciso e con una limpida dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5062,7 +5062,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Un famoso tè del Sichuan prodotto da piccole gemme giovani piatte a forma di lingua di passero.",
+    "oneLine": "Un famoso tè del Sichuan — prodotto da piccole gemme giovani piatte a forma di lingua di passero.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5078,7 +5078,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Un tè verde di Chongqing, proveniente da Banan, formato da germogli a forma di ago ricoperti di peluria argentea.",
+    "oneLine": "Un tè verde di Chongqing, proveniente da Banan — formato da germogli a forma di ago ricoperti di peluria argentea.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5094,7 +5094,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-baohong": {
     "name": "Tè Baohong",
-    "oneLine": "Un tè verde a foglia piccola o media del monte Baohong, a Yiliang, Yunnan, con una testimonianza di tributo risalente alle dinastie Ming e Qing.",
+    "oneLine": "Un tè verde a foglia piccola o media del monte Baohong, a Yiliang — Yunnan, con una testimonianza di tributo risalente alle dinastie Ming e Qing.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5110,7 +5110,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Un tè verde dello Zhejiang, proveniente da Changshan, con evidente peluria argentea e gusto chiaro e fresco.",
+    "oneLine": "Un tè verde dello Zhejiang, proveniente da Changshan — con evidente peluria argentea e gusto chiaro e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5126,7 +5126,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Un tè verde hongqing a foglia grande dalle pendici del Cangshan a Dali, con peluria simile a neve e aroma ricco.",
+    "oneLine": "Un tè verde hongqing a foglia grande dalle pendici del Cangshan a Dali — con peluria simile a neve e aroma ricco.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5142,7 +5142,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Un tè verde in stile Maojian proveniente da Caihua, a Wufeng, Hubei, con aroma chiaro e dolcezza di ritorno.",
+    "oneLine": "Un tè verde in stile Maojian proveniente da Caihua — a Wufeng, Hubei, con aroma chiaro e dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5158,7 +5158,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-duobei": {
     "name": "Tè Duobei",
-    "oneLine": "Un tè verde degli altopiani del Guizhou: aroma erbaceo profondo, astringenza chiara, poi dolcezza di ritorno.",
+    "oneLine": "Un tè verde degli altopiani del Guizhou — aroma erbaceo profondo, astringenza chiara, poi dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5174,7 +5174,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-dali-gantong": {
     "name": "Tè Gantong di Dali",
-    "oneLine": "Un tè verde proveniente dai dintorni del tempio Gantong a Dali, Yunnan, con note floreali e lungo retrogusto.",
+    "oneLine": "Un tè verde proveniente dai dintorni del tempio Gantong a Dali — Yunnan, con note floreali e lungo retrogusto.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5190,7 +5190,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Un tè verde di Hanzhong, Shaanxi, con foglia curvata come un sopracciglio e aroma di castagna.",
+    "oneLine": "Un tè verde di Hanzhong, Shaanxi — con foglia curvata come un sopracciglio e aroma di castagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5206,7 +5206,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "La qualità più alta della famiglia Dafang dell'Anhui, pressata in forma piatta e tostata in padella.",
+    "oneLine": "La qualità più alta della famiglia Dafang dell'Anhui — pressata in forma piatta e tostata in padella.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5222,7 +5222,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Un tè verde dello Shandong settentrionale: foglia spessa, aroma tostato e buona tenuta.",
+    "oneLine": "Un tè verde dello Shandong settentrionale — foglia spessa, aroma tostato e buona tenuta.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5238,7 +5238,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Un tè verde dei monti di Yaoli, a Fuliang, Jiangxi, con un limpido aroma floreale, una dolcezza morbida e un finale pulito.",
+    "oneLine": "Un tè verde dei monti di Yaoli, a Fuliang, Jiangxi — con un limpido aroma floreale, una dolcezza morbida e un finale pulito.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5254,7 +5254,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Un tè verde da giovani germogli lanuginosi del monte Yunwu, a Guiding, Guizhou, con una limpida dolcezza e una consistenza morbida.",
+    "oneLine": "Un tè verde da giovani germogli lanuginosi del monte Yunwu — a Guiding, Guizhou, con una limpida dolcezza e una consistenza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5270,7 +5270,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Un tè verde del monte Guzhu, a Changxing, Zhejiang, con giovani germogli purpurei, un limpido aroma che ricorda l'orchidea e un lungo retrogusto dolce.",
+    "oneLine": "Un tè verde del monte Guzhu, a Changxing, Zhejiang — con giovani germogli purpurei, un limpido aroma che ricorda l'orchidea e un lungo retrogusto dolce.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5286,7 +5286,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Picco d'Argento di Gaoqiao",
-    "oneLine": "Un tè verde dello Hunan proveniente da Gaoqiao, con germogli a forma di ago rivestiti di lanugine argentata eretta, un limpido aroma alto e una dolcezza morbida.",
+    "oneLine": "Un tè verde dello Hunan proveniente da Gaoqiao — con germogli a forma di ago rivestiti di lanugine argentata eretta, un limpido aroma alto e una dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5302,7 +5302,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Un tè verde piatto del distretto montano Gelao di Daozhen, Guizhou, con foglia color giada, erbaceità di montagna e dolcezza morbida.",
+    "oneLine": "Un tè verde piatto del distretto montano Gelao di Daozhen — Guizhou, con foglia color giada, erbaceità di montagna e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5318,7 +5318,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Un tè verde d'alta montagna dai pendii del monte Huanggang nello Jiangxi, con liquore color giada e un aroma verde limpido e persistente.",
+    "oneLine": "Un tè verde d'alta montagna dai pendii del monte Huanggang nello Jiangxi — con liquore color giada e un aroma verde limpido e persistente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5334,7 +5334,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Un tè verde delle propaggini Dabie di Hong'an, Hubei, con foglia sottile a forma di ago, limpido aroma verde e dolcezza piena.",
+    "oneLine": "Un tè verde delle propaggini Dabie di Hong'an, Hubei — con foglia sottile a forma di ago, limpido aroma verde e dolcezza piena.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5350,7 +5350,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jietan-green": {
     "name": "Tè Verde Jietan",
-    "oneLine": "Un celebre tè storico del monte Jietan a Yuanling, Hunan, con nocciolatura di castagna e una lunga dolcezza di ritorno.",
+    "oneLine": "Un celebre tè storico del monte Jietan a Yuanling — Hunan, con nocciolatura di castagna e una lunga dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -5366,7 +5366,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Peonia Verde di Jiangshan",
-    "oneLine": "Un tè verde della catena Xianxia a Jiangshan, Zhejiang, i cui germogli si aprono come peonie in acqua, con un aroma limpido.",
+    "oneLine": "Un tè verde della catena Xianxia a Jiangshan, Zhejiang — i cui germogli si aprono come peonie in acqua, con un aroma limpido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -5382,7 +5382,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jiukeng": {
     "name": "Tè Jiukeng",
-    "oneLine": "Un celebre tè storico di Jiukeng a Chun'an, Zhejiang, con un ordinato aroma verde, una dolcezza morbida e il suo status di patria della cultivar Jiukeng.",
+    "oneLine": "Un celebre tè storico di Jiukeng a Chun'an, Zhejiang — con un ordinato aroma verde, una dolcezza morbida e il suo status di patria della cultivar Jiukeng.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5398,7 +5398,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Tè buddista di Jiuhua",
-    "oneLine": "Tè verde del monte Jiuhua, nell'Anhui, in forma piatta e diritta o a striscia, con aroma floreale, limpido o di castagna e una dolcezza pulita.",
+    "oneLine": "Tè verde del monte Jiuhua, nell'Anhui, in forma piatta e diritta o a striscia — con aroma floreale, limpido o di castagna e una dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5414,7 +5414,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Neve Verde di Jingting",
-    "oneLine": "Tè verde essiccato al forno del monte Jingting, a Xuancheng, nell'Anhui, così chiamato per le gemme pelose che fluttuano nella tazza come neve.",
+    "oneLine": "Tè verde essiccato al forno del monte Jingting, a Xuancheng — nell'Anhui, così chiamato per le gemme pelose che fluttuano nella tazza come neve.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5430,7 +5430,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jingan-baicha": {
     "name": "Tè verde a foglia bianca di Jing'an",
-    "oneLine": "Tè verde a foglia bianca di Jing'an, nel Jiangxi: chiamato «tè bianco» per le foglie primaverili pallide, ma lavorato come tè verde.",
+    "oneLine": "Tè verde a foglia bianca di Jing'an, nel Jiangxi — chiamato «tè bianco» per le foglie primaverili pallide, ma lavorato come tè verde.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5446,7 +5446,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Tè profumo d'orchidea di Jingxian",
-    "oneLine": "Tè verde della contea di Jing, nell'Anhui, così chiamato per la fragranza d'orchidea propria della foglia e modellato come lame di forbici da ricamo.",
+    "oneLine": "Tè verde della contea di Jing, nell'Anhui — così chiamato per la fragranza d'orchidea propria della foglia e modellato come lame di forbici da ricamo.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5462,7 +5462,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Tè verde piatto creato a Zhenjiang, nel Jiangsu, negli anni Ottanta, con gemme piatte e dritte e aroma limpido e intenso.",
+    "oneLine": "Tè verde piatto creato a Zhenjiang, nel Jiangsu — negli anni Ottanta, con gemme piatte e dritte e aroma limpido e intenso.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5478,7 +5478,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jintan-queshe": {
     "name": "Lingua di Passero di Jintan",
-    "oneLine": "Tè verde piatto tostato in padella di Jintan, nel Jiangsu, le cui piccole gemme piatte danno un aroma verde limpido e una dolcezza morbida.",
+    "oneLine": "Tè verde piatto tostato in padella di Jintan, nel Jiangsu — le cui piccole gemme piatte danno un aroma verde limpido e una dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5494,7 +5494,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Tè verde tostato in padella di Jinggangshan, nel Jiangxi, con fili ricurvi a uncino, peluria visibile, aroma limpido e gusto dolce e morbido.",
+    "oneLine": "Tè verde tostato in padella di Jinggangshan, nel Jiangxi — con fili ricurvi a uncino, peluria visibile, aroma limpido e gusto dolce e morbido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5510,7 +5510,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Tè verde ad ago di Kaihua, nello Zhejiang, con gemme dritte, colore dei tre verdi e aroma floreale limpido e intenso.",
+    "oneLine": "Tè verde ad ago di Kaihua, nello Zhejiang — con gemme dritte, colore dei tre verdi e aroma floreale limpido e intenso.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5526,7 +5526,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-kanghe": {
     "name": "Tè di Kanghe",
-    "oneLine": "Tè verde di Kanghe, a Heyuan, nel Guangdong, con aroma limpido stratificato dalla tostatura e gusto pulito e morbido con dolcezza che ritorna.",
+    "oneLine": "Tè verde di Kanghe, a Heyuan, nel Guangdong — con aroma limpido stratificato dalla tostatura e gusto pulito e morbido con dolcezza che ritorna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -5542,7 +5542,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Tè verde in stile Maofeng di Lanxi, nello Zhejiang, con forma simile a orchidea, dolce aroma d'orchidea e gusto dolce e fresco.",
+    "oneLine": "Tè verde in stile Maofeng di Lanxi, nello Zhejiang — con forma simile a orchidea, dolce aroma d'orchidea e gusto dolce e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5558,7 +5558,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Tè Sfera d'Argento di Leishan",
-    "oneLine": "Un tè verde a forma di sfera di Leishan, nel Guizhou; la sfera ricoperta di lanugine si apre lentamente, con aroma limpido e dolcezza che ritorna.",
+    "oneLine": "Un tè verde a forma di sfera di Leishan, nel Guizhou — la sfera ricoperta di lanugine si apre lentamente, con aroma limpido e dolcezza che ritorna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–4 infusioni",
@@ -5574,7 +5574,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-liping-queshe": {
     "name": "Lingua di Passero di Liping",
-    "oneLine": "Un tè verde piatto di gemme singole di Liping, nel Guizhou, con freschezza erbacea limpida, lievi note floreali e dolcezza leggera.",
+    "oneLine": "Un tè verde piatto di gemme singole di Liping, nel Guizhou — con freschezza erbacea limpida, lievi note floreali e dolcezza leggera.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5590,7 +5590,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Un tè verde primaverile di Yizheng, Yangzhou, nel Jiangsu, le cui foglie sottili e curve a forma di germoglio di salice danno un aroma limpido e di castagna, con dolcezza morbida.",
+    "oneLine": "Un tè verde primaverile di Yizheng, Yangzhou, nel Jiangsu — le cui foglie sottili e curve a forma di germoglio di salice danno un aroma limpido e di castagna, con dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5606,7 +5606,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-magu": {
     "name": "Tè Magu",
-    "oneLine": "Un tè verde dei dintorni del monte Magu, a Nancheng, nel Jiangxi, con fili stretti e lanuginosi, aroma fresco e pulito e gusto pieno e morbido.",
+    "oneLine": "Un tè verde dei dintorni del monte Magu, a Nancheng, nel Jiangxi — con fili stretti e lanuginosi, aroma fresco e pulito e gusto pieno e morbido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–4 infusioni",
@@ -5622,7 +5622,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Un tè verde piatto ai piedi del monte Mao, a Jurong, nel Jiangsu, le cui foglie piatte e dritte danno un aroma limpido e lievemente floreale, con dolcezza pulita.",
+    "oneLine": "Un tè verde piatto ai piedi del monte Mao, a Jurong, nel Jiangsu — le cui foglie piatte e dritte danno un aroma limpido e lievemente floreale, con dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5638,7 +5638,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Un tè verde piatto di gemme piatte e dritte di Meitan, nel Guizhou, con aroma di castagna, ricca profondità sapida e dolcezza morbida.",
+    "oneLine": "Un tè verde piatto di gemme piatte e dritte di Meitan — nel Guizhou, con aroma di castagna, ricca profondità sapida e dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5654,7 +5654,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Tè delle Nuvole e della Nebbia di Nanyue",
-    "oneLine": "Un tè verde tostato in padella del monte Heng, nello Hunan, con aroma di castagna stratificato con orchidea, liquore limpido e lunga dolcezza che ritorna.",
+    "oneLine": "Un tè verde tostato in padella del monte Heng, nello Hunan — con aroma di castagna stratificato con orchidea, liquore limpido e lunga dolcezza che ritorna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–4 infusioni",
@@ -5670,7 +5670,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Lingua di Passero di Ningqiang",
-    "oneLine": "Un tè verde tostato in padella a lingua di passero di Ningqiang, nello Shaanxi, con aroma intenso e gusto morbido e dolce.",
+    "oneLine": "Un tè verde tostato in padella a lingua di passero di Ningqiang — nello Shaanxi, con aroma intenso e gusto morbido e dolce.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5686,7 +5686,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Tè Nuwa di Pingli",
-    "oneLine": "Un marchio di tè verde di Pingli, nello Shaanxi, nelle linee Yinfeng, Yunwu e Maojian, con aroma intenso e persistente.",
+    "oneLine": "Un marchio di tè verde di Pingli, nello Shaanxi — nelle linee Yinfeng, Yunwu e Maojian, con aroma intenso e persistente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5702,7 +5702,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Tè Pingshui Rizhu",
-    "oneLine": "Un famoso tè storico di Pingshui, Shaoxing, nello Zhejiang, arrotolato a gemma, con aroma di castagna e lunga dolcezza.",
+    "oneLine": "Un famoso tè storico di Pingshui, Shaoxing — nello Zhejiang, arrotolato a gemma, con aroma di castagna e lunga dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–4 infusioni",
@@ -5718,7 +5718,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Lingua di Passero di Pujiang",
-    "oneLine": "Un tè verde tostato in padella a forma di lingua di passero, proveniente da Pujiang, nel Sichuan, dal colore smeraldo, dal profumo intenso e dal gusto morbido e vivace.",
+    "oneLine": "Un tè verde tostato in padella a forma di lingua di passero — proveniente da Pujiang, nel Sichuan, dal colore smeraldo, dal profumo intenso e dal gusto morbido e vivace.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5734,7 +5734,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-putuo-focha": {
     "name": "Tè del Buddha di Putuo",
-    "oneLine": "Un tè verde del monte Putuo, a Zhoushan, nello Zhejiang, dalla forma curva a sopracciglio a spirale, con peluria visibile e un gusto pulito e fresco.",
+    "oneLine": "Un tè verde del monte Putuo, a Zhoushan, nello Zhejiang — dalla forma curva a sopracciglio a spirale, con peluria visibile e un gusto pulito e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5750,7 +5750,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Foglia di Giada di Qiandao",
-    "oneLine": "Un tè verde piatto dei dintorni del lago Qiandao, a Chun'an, nello Zhejiang, con gemme robuste e pelose e un gusto pieno, morbido e sapido.",
+    "oneLine": "Un tè verde piatto dei dintorni del lago Qiandao, a Chun'an — nello Zhejiang, con gemme robuste e pelose e un gusto pieno, morbido e sapido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5766,7 +5766,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Gemma di Neve di Qingcheng",
-    "oneLine": "Un tè verde di gemme pelose del monte Qingcheng, nel Sichuan, dal liquore limpido, dall'aroma intenso e dalla dolcezza persistente.",
+    "oneLine": "Un tè verde di gemme pelose del monte Qingcheng, nel Sichuan — dal liquore limpido, dall'aroma intenso e dalla dolcezza persistente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5782,7 +5782,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-quxiang-simian": {
     "name": "Tè Fiocco di Seta di Quxiang",
-    "oneLine": "Un tè verde di Zigui, nell'Hubei, con fili pelosi compatti ed eleganti, aroma floreale pulito e dolcezza.",
+    "oneLine": "Un tè verde di Zigui, nell'Hubei — con fili pelosi compatti ed eleganti, aroma floreale pulito e dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -5798,7 +5798,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Un tè verde di montagna piatto di Wucheng, a Jinhua, nello Zhejiang, con forma e aroma di foglia di bambù e gusto pieno e dolce.",
+    "oneLine": "Un tè verde di montagna piatto di Wucheng, a Jinhua — nello Zhejiang, con forma e aroma di foglia di bambù e gusto pieno e dolce.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5814,7 +5814,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-rizhao": {
     "name": "Tè Verde di Rizhao",
-    "oneLine": "Un tè verde settentrionale della costa dello Shandong; le foglie spesse danno aroma di castagna e profonda sapidità che resistono a infusioni ripetute.",
+    "oneLine": "Un tè verde settentrionale della costa dello Shandong — le foglie spesse danno aroma di castagna e profonda sapidità che resistono a infusioni ripetute.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5830,7 +5830,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shuangjinglv": {
     "name": "Verde di Shuangjing",
-    "oneLine": "Uno storico tè dello Jiangxi registrato nella letteratura Song, con foglie pelose arricciate e un sapore limpido e composto.",
+    "oneLine": "Uno storico tè dello Jiangxi registrato nella letteratura Song — con foglie pelose arricciate e un sapore limpido e composto.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5846,7 +5846,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shuiman": {
     "name": "Tè Verde di Shuiman",
-    "oneLine": "Un tè verde a foglia grande degli altopiani tropicali di Wuzhishan, a Hainan, con aroma fresco, dolcezza pulita e finale rinfrescante.",
+    "oneLine": "Un tè verde a foglia grande degli altopiani tropicali di Wuzhishan — a Hainan, con aroma fresco, dolcezza pulita e finale rinfrescante.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5862,7 +5862,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Un celebre tè a forma di sopracciglio di Shangrao, nello Jiangxi; germogli curvi e pelosi danno una dolcezza pulita e delicata.",
+    "oneLine": "Un celebre tè a forma di sopracciglio di Shangrao, nello Jiangxi — germogli curvi e pelosi danno una dolcezza pulita e delicata.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5878,7 +5878,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Tè Shaowu Suitong",
-    "oneLine": "Un tè verde di Shaowu, nel Fujian; foglie verdi fini e ordinate danno un aroma limpido e un gusto pieno ma morbido.",
+    "oneLine": "Un tè verde di Shaowu, nel Fujian — foglie verdi fini e ordinate danno un aroma limpido e un gusto pieno ma morbido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5894,7 +5894,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Un tè verde arrotolato a pallina di Shengzhou, nello Zhejiang, con una lucentezza simile a brina e un gusto ricco e morbido.",
+    "oneLine": "Un tè verde arrotolato a pallina di Shengzhou — nello Zhejiang, con una lucentezza simile a brina e un gusto ricco e morbido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5910,7 +5910,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shiqian-tai": {
     "name": "Tè Shiqian Tai",
-    "oneLine": "Un tè verde piatto della cultivar locale Tai di Shiqian, nel Guizhou, con aroma di castagna giovane e dolcezza limpida.",
+    "oneLine": "Un tè verde piatto della cultivar locale Tai di Shiqian — nel Guizhou, con aroma di castagna giovane e dolcezza limpida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5926,7 +5926,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Un tè verde dal profumo di orchidea di Shucheng, nell'Anhui, la cui gemma unita alle foglie ricorda una piccola orchidea.",
+    "oneLine": "Un tè verde dal profumo di orchidea di Shucheng — nell'Anhui, la cui gemma unita alle foglie ricorda una piccola orchidea.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5942,7 +5942,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Un tè verde di Songyang, nello Zhejiang, con fili ricurvi coperti di lanugine argentata e ricco aroma di castagna.",
+    "oneLine": "Un tè verde di Songyang, nello Zhejiang — con fili ricurvi coperti di lanugine argentata e ricco aroma di castagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5958,7 +5958,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Un tè verde di alta montagna del monte Tianmu, con fili diritti, aroma limpido o floreale e dolcezza fresca e morbida.",
+    "oneLine": "Un tè verde di alta montagna del monte Tianmu — con fili diritti, aroma limpido o floreale e dolcezza fresca e morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5974,7 +5974,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Tè a foglia bianca del lago Tianmu",
-    "oneLine": "Un tè verde a foglia bianca di Liyang, nel Jiangsu, caratterizzato da sapidità, aroma di castagna e infuso giallo oca.",
+    "oneLine": "Un tè verde a foglia bianca di Liyang, nel Jiangsu — caratterizzato da sapidità, aroma di castagna e infuso giallo oca.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -5990,7 +5990,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Un tè verde a gemma di spada del monte Tianzhu, nell'Anhui, caratterizzato da lanugine bianca e aroma di orchidea.",
+    "oneLine": "Un tè verde a gemma di spada del monte Tianzhu — nell'Anhui, caratterizzato da lanugine bianca e aroma di orchidea.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6006,7 +6006,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Un tè verde tostato in padella di Taishun, nello Zhejiang, caratterizzato da un aroma pulito che dura per diverse infusioni.",
+    "oneLine": "Un tè verde tostato in padella di Taishun, nello Zhejiang — caratterizzato da un aroma pulito che dura per diverse infusioni.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6022,7 +6022,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Un tè verde settentrionale ai piedi del monte Tai, nello Shandong, caratterizzato da aroma di castagna e gusto pieno.",
+    "oneLine": "Un tè verde settentrionale ai piedi del monte Tai — nello Shandong, caratterizzato da aroma di castagna e gusto pieno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6038,7 +6038,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Tè verde piatto del monte Tongbai, nello Henan, caratterizzato dalla forma liscia a foglia di giada e dal profumo di castagna e orchidea.",
+    "oneLine": "Tè verde piatto del monte Tongbai, nello Henan — caratterizzato dalla forma liscia a foglia di giada e dal profumo di castagna e orchidea.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6054,7 +6054,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Tè verde essiccato del monte Longmian, Tongcheng, Anhui, con profumo di orchidea ottenuto senza fiori aggiunti e dolcezza di ritorno.",
+    "oneLine": "Tè verde essiccato del monte Longmian, Tongcheng, Anhui — con profumo di orchidea ottenuto senza fiori aggiunti e dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6070,7 +6070,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-tunlv": {
     "name": "Tè verde Tun",
-    "oneLine": "Nome dei tè verdi cotti in padella di Huizhou raffinati e spediti tramite Tunxi, caratterizzati da gusto corposo, profumo di castagna e resistenza.",
+    "oneLine": "Nome dei tè verdi cotti in padella di Huizhou raffinati e spediti tramite Tunxi — caratterizzati da gusto corposo, profumo di castagna e resistenza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6086,7 +6086,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wanghai": {
     "name": "Tè del monte Wanghai",
-    "oneLine": "Famoso tè moderno di Ninghai, Zhejiang, giudicato dai suoi tre verdi e dal profumo di castagna giovane.",
+    "oneLine": "Famoso tè moderno di Ninghai, Zhejiang — giudicato dai suoi tre verdi e dal profumo di castagna giovane.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6102,7 +6102,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wenjun": {
     "name": "Tè verde Wenjun",
-    "oneLine": "Tè verde arricciato di Qionglai, Sichuan, con peluria bianca, profumo tenero e morbida dolcezza di ritorno.",
+    "oneLine": "Tè verde arricciato di Qionglai, Sichuan — con peluria bianca, profumo tenero e morbida dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6118,7 +6118,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Tè verde cotto in padella di Wuyuan, Jiangxi, con fili eretti, chiaro profumo di castagna e dolcezza pulita.",
+    "oneLine": "Tè verde cotto in padella di Wuyuan, Jiangxi — con fili eretti, chiaro profumo di castagna e dolcezza pulita.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6134,7 +6134,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Tè verde piatto prodotto dalla cultivar precocissima Wuniu di Yongjia, Zhejiang, con la fresca dolcezza di una raccolta prima di Qingming.",
+    "oneLine": "Tè verde piatto prodotto dalla cultivar precocissima Wuniu di Yongjia — Zhejiang, con la fresca dolcezza di una raccolta prima di Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6150,7 +6150,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wudang-dao": {
     "name": "Tè Dao di Wudang",
-    "oneLine": "Tè verde a marchio regionale dell'area dei monti Wudang di Shiyan, Hubei, con profumo alto e saldo gusto di montagna.",
+    "oneLine": "Tè verde a marchio regionale dell'area dei monti Wudang di Shiyan — Hubei, con profumo alto e saldo gusto di montagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6166,7 +6166,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Tè verde in stile maojian di Wufeng, Hubei, le cui gemme appuntite e pelose danno profumo di castagna e dolcezza limpida.",
+    "oneLine": "Tè verde in stile maojian di Wufeng, Hubei — le cui gemme appuntite e pelose danno profumo di castagna e dolcezza limpida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6182,7 +6182,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Tè verde Wujiatai",
-    "oneLine": "Tè verde di lignaggio tributario di Wujiatai, Xuan'en, Hubei, i cui fili ordinati danno profumo di castagna matura e lunga dolcezza.",
+    "oneLine": "Tè verde di lignaggio tributario di Wujiatai, Xuan'en — Hubei, i cui fili ordinati danno profumo di castagna matura e lunga dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6198,7 +6198,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Un tè verde a forma di ago creato nel 1994 a Wuyi, nello Zhejiang, con note di orchidea e di delicata castagna.",
+    "oneLine": "Un tè verde a forma di ago creato nel 1994 a Wuyi — nello Zhejiang, con note di orchidea e di delicata castagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6214,7 +6214,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Un tè verde a foglia arrotolata a strisce, metà tostato in padella e metà essiccato al forno, proveniente da Yiling, Yichang, nello Hubei, con foglia verde smeraldo e dolcezza di ritorno.",
+    "oneLine": "Un tè verde a foglia arrotolata a strisce, metà tostato in padella e metà essiccato al forno — proveniente da Yiling, Yichang, nello Hubei, con foglia verde smeraldo e dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6230,7 +6230,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Un tè verde cotto al vapore proveniente dal Monte Yuquan, a Dangyang, nello Hubei, con foglie piatte come un palmo e una dolcezza limpida.",
+    "oneLine": "Un tè verde cotto al vapore proveniente dal Monte Yuquan — a Dangyang, nello Hubei, con foglie piatte come un palmo e una dolcezza limpida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6246,7 +6246,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-xiaokeng": {
     "name": "Tè verde Xiaokeng",
-    "oneLine": "Un tè verde a indicazione geografica di livello di villaggio proveniente da Xiaokeng, Guichi, nell'Anhui, incentrato sull'aroma di castagna.",
+    "oneLine": "Un tè verde a indicazione geografica di livello di villaggio proveniente da Xiaokeng — Guichi, nell'Anhui, incentrato sull'aroma di castagna.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6262,7 +6262,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Un tè verde piatto proveniente dalla città di Shiji, Chuzhou, nell'Anhui, con peluria bianca e aroma floreale pulito.",
+    "oneLine": "Un tè verde piatto proveniente dalla città di Shiji — Chuzhou, nell'Anhui, con peluria bianca e aroma floreale pulito.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6278,7 +6278,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Un tè verde proveniente da Yuexi, nell'Anhui, caratterizzato da una gemma unita alle foglie che si aprono come un'orchidea e da un profumo floreale limpido.",
+    "oneLine": "Un tè verde proveniente da Yuexi, nell'Anhui — caratterizzato da una gemma unita alle foglie che si aprono come un'orchidea e da un profumo floreale limpido.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6294,7 +6294,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Un tè verde in stile Maofeng proveniente dal Monte Yandang, nello Zhejiang, caratterizzato dall'aroma limpido e dalla dolcezza di gemme pelose cresciute su roccia vulcanica.",
+    "oneLine": "Un tè verde in stile Maofeng proveniente dal Monte Yandang, nello Zhejiang — caratterizzato dall'aroma limpido e dalla dolcezza di gemme pelose cresciute su roccia vulcanica.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6310,7 +6310,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Gemma di neve Yangxian",
-    "oneLine": "Un tè di gemme che prende il nome da Yangxian, antico nome di Yixing; un famoso tè di creazione moderna caratterizzato da peluria argentea e da un aroma limpido ed elegante.",
+    "oneLine": "Un tè di gemme che prende il nome da Yangxian, antico nome di Yixing — un famoso tè di creazione moderna caratterizzato da peluria argentea e da un aroma limpido ed elegante.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6326,7 +6326,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Un tè verde proveniente dal Monte Yangyan a Linhai, nello Zhejiang, caratterizzato da foglie uncinate e da un aroma intenso e persistente di foglia giovane.",
+    "oneLine": "Un tè verde proveniente dal Monte Yangyan a Linhai, nello Zhejiang — caratterizzato da foglie uncinate e da un aroma intenso e persistente di foglia giovane.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6342,7 +6342,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yibin-zao": {
     "name": "Tè primaverile precoce di Yibin",
-    "oneLine": "Un tè verde di inizio primavera proveniente da Yibin, nel Sichuan, caratterizzato da una raccolta anticipata rispetto ad altri distretti e dalla freschezza delle gemme tenere.",
+    "oneLine": "Un tè verde di inizio primavera proveniente da Yibin, nel Sichuan — caratterizzato da una raccolta anticipata rispetto ad altri distretti e dalla freschezza delle gemme tenere.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6358,7 +6358,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Un tè verde diritto e leggermente appiattito di Langxi, Anhui, dall'aroma fresco e pulito e dalla morbida dolcezza di ritorno.",
+    "oneLine": "Un tè verde diritto e leggermente appiattito di Langxi — Anhui, dall'aroma fresco e pulito e dalla morbida dolcezza di ritorno.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6374,7 +6374,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Tè Nebbia e Nuvole di Yingshan",
-    "oneLine": "Un tè verde di Yingshan, sui versanti meridionali dei Dabie, lavorato come gemme diritte o sottili riccioli a seconda della qualità.",
+    "oneLine": "Un tè verde di Yingshan, sui versanti meridionali dei Dabie — lavorato come gemme diritte o sottili riccioli a seconda della qualità.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6390,7 +6390,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Un tè verde a forma di ago di Yongchuan, Chongqing, con gemme diritte e sottili e una limpida dolcezza.",
+    "oneLine": "Un tè verde a forma di ago di Yongchuan — Chongqing, con gemme diritte e sottili e una limpida dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6406,7 +6406,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Un tè verde a forma di pallina di Yongxi, Jingxian, Anhui, arrotolato stretto, dal gusto pieno e rinfrescante.",
+    "oneLine": "Un tè verde a forma di pallina di Yongxi, Jingxian — Anhui, arrotolato stretto, dal gusto pieno e rinfrescante.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6422,7 +6422,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Verde a Foglia Bianca di Zheng'an (Guizhou)",
-    "oneLine": "Un tè verde a foglia bianca di Zheng'an, Guizhou: chiamato baicha ma lavorato come tè verde, dalla dolcezza morbida.",
+    "oneLine": "Un tè verde a foglia bianca di Zheng'an, Guizhou — chiamato baicha ma lavorato come tè verde, dalla dolcezza morbida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6438,7 +6438,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Tè Abete Argentato di Zhaoping",
-    "oneLine": "Un tè verde piatto di Zhaoping, Guangxi, verde tenero che traspare attraverso la peluria bianca, dall'aroma pulito e dalla lunga dolcezza.",
+    "oneLine": "Un tè verde piatto di Zhaoping, Guangxi — verde tenero che traspare attraverso la peluria bianca, dall'aroma pulito e dalla lunga dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6454,7 +6454,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zhuji-majian": {
     "name": "Tè Majian di Zhuji",
-    "oneLine": "Un tè verde dello Zhejiang a forma di spada creato negli anni '90, con aroma di castagna, fresca dolcezza e l'effetto foresta sommersa nel vetro.",
+    "oneLine": "Un tè verde dello Zhejiang a forma di spada creato negli anni '90 — con aroma di castagna, fresca dolcezza e l'effetto foresta sommersa nel vetro.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6470,7 +6470,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Un tè verde maofeng sviluppato a Meitan, Guizhou nel 1974, con peluria argentata, gemme diritte e pulita e fresca dolcezza.",
+    "oneLine": "Un tè verde maofeng sviluppato a Meitan, Guizhou nel 1974 — con peluria argentata, gemme diritte e pulita e fresca dolcezza.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6486,7 +6486,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Un tè verde maojian di Ziyang, Shaanxi, definito da suoli ricchi di selenio, profondo aroma di castagna e un gusto concentrato eppure non astringente.",
+    "oneLine": "Un tè verde maojian di Ziyang, Shaanxi, definito da suoli ricchi di selenio — profondo aroma di castagna e un gusto concentrato eppure non astringente.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6502,7 +6502,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Un tè verde maofeng di Fengming, Ya'an, Sichuan, con gemme argentate, giovane aroma di castagna e un gusto fresco e vivace.",
+    "oneLine": "Un tè verde maofeng di Fengming, Ya'an, Sichuan — con gemme argentate, giovane aroma di castagna e un gusto fresco e vivace.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6518,7 +6518,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-emei-xueya": {
     "name": "Gemma di neve del Monte Emei",
-    "oneLine": "Un tè verde a gemma di neve, ottenuto dalle gemme d'alta montagna del Monte Emei, caratterizzato da una peluria argentata e da una dolcezza limpida.",
+    "oneLine": "Un tè verde a gemma di neve, ottenuto dalle gemme d'alta montagna del Monte Emei — caratterizzato da una peluria argentata e da una dolcezza limpida.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6534,7 +6534,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Ago di pino di Anhua",
-    "oneLine": "Un tè verde a forma di ago creato nel 1959 ad Anhua, distretto dei tè scuri, caratterizzato da foglie dritte e da un gusto pieno e dolce.",
+    "oneLine": "Un tè verde a forma di ago creato nel 1959 ad Anhua — distretto dei tè scuri, caratterizzato da foglie dritte e da un gusto pieno e dolce.",
     "oxidation": "0%",
     "ratioNote": "3 g per 150 ml",
     "rounds": "3–4 infusioni",
@@ -6550,7 +6550,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Oolong di Beiyuan",
-    "oneLine": "Un oolong a indicazione geografica di Jian'ou, nel Fujian, che eredita il nome del tè tributo Beiyuan della dinastia Song, con tostatura calma e dolcezza rotonda.",
+    "oneLine": "Un oolong a indicazione geografica di Jian'ou, nel Fujian — che eredita il nome del tè tributo Beiyuan della dinastia Song, con tostatura calma e dolcezza rotonda.",
     "oxidation": "55%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6566,7 +6566,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Tè Tianzhuyan di Changtai",
-    "oneLine": "Un oolong a indicazione geografica di Changtai, nel Fujian, che prende il nome dalla località di Tianzhuyan e viene prodotto in forme che vanno dai fiori limpidi alla profondità tostata.",
+    "oneLine": "Un oolong a indicazione geografica di Changtai, nel Fujian — che prende il nome dalla località di Tianzhuyan e viene prodotto in forme che vanno dai fiori limpidi alla profondità tostata.",
     "oxidation": "50%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6582,7 +6582,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-cuilan": {
     "name": "Oolong di Cuilan",
-    "oneLine": "Un oolong d'alta montagna Qingxin di Cuilan, nella più ampia regione di Lishan a Taiwan, con un limpido profumo di orchidea e una dolcezza rotonda.",
+    "oneLine": "Un oolong d'alta montagna Qingxin di Cuilan — nella più ampia regione di Lishan a Taiwan, con un limpido profumo di orchidea e una dolcezza rotonda.",
     "oxidation": "20%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6598,7 +6598,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dabu": {
     "name": "Oolong di Dabu",
-    "oneLine": "Un oolong a indicazione geografica della contea di Dabu, a Meizhou, nel Guangdong, con corpo saldo, profumo di frutta matura e dolcezza persistente.",
+    "oneLine": "Un oolong a indicazione geografica della contea di Dabu, a Meizhou — nel Guangdong, con corpo saldo, profumo di frutta matura e dolcezza persistente.",
     "oxidation": "45%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -6614,7 +6614,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Dancong Bairuixiang",
-    "oneLine": "Un raro tipo aromatico di dancong Phoenix, caratterizzato da un dolce profumo di fiori bianchi paragonato alla dafne e da una dolcezza limpida.",
+    "oneLine": "Un raro tipo aromatico di dancong Phoenix — caratterizzato da un dolce profumo di fiori bianchi paragonato alla dafne e da una dolcezza limpida.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6630,7 +6630,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Tè Yan di Huizhou",
-    "oneLine": "Un oolong in stile tè di roccia prodotto da cultivar di Wuyi a Huidong, nel Guangdong, con fragranza tostata e struttura salda.",
+    "oneLine": "Un oolong in stile tè di roccia prodotto da cultivar di Wuyi a Huidong — nel Guangdong, con fragranza tostata e struttura salda.",
     "oxidation": "50%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6646,7 +6646,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Un tè di cultivar del Fujian ottenuto incrociando Tieguanyin e Huangdan, caratterizzato da fiori luminosi e liquore dorato.",
+    "oneLine": "Un tè di cultivar del Fujian ottenuto incrociando Tieguanyin e Huangdan — caratterizzato da fiori luminosi e liquore dorato.",
     "oxidation": "30%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6662,7 +6662,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-longzhou": {
     "name": "Oolong di Longzhou",
-    "oneLine": "Un moderno oolong regionale prodotto da Jin Xuan a Longzhou, nel Guangxi, con fiori delicati e dolcezza rotonda.",
+    "oneLine": "Un moderno oolong regionale prodotto da Jin Xuan a Longzhou — nel Guangxi, con fiori delicati e dolcezza rotonda.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -6678,7 +6678,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Un oolong di marchio pubblico dal paesaggio dei tulou di Nanjing, nel Fujian, incentrato sull'aromatica cultivar Dangui.",
+    "oneLine": "Un oolong di marchio pubblico dal paesaggio dei tulou di Nanjing — nel Fujian, incentrato sull'aromatica cultivar Dangui.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "5–7 infusioni",
@@ -6694,7 +6694,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (oolong di roccia di Wuyi)",
-    "oneLine": "Shi Ru, un cespuglio nominato di Wuyi dalla consistenza morbida e rotonda e dal lungo ritorno dolce su una struttura tostata.",
+    "oneLine": "Shi Ru, un cespuglio nominato di Wuyi — dalla consistenza morbida e rotonda e dal lungo ritorno dolce su una struttura tostata.",
     "oxidation": "55%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6710,7 +6710,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Shaxian Hongbian Cha",
-    "oneLine": "Un oolong storico di Shaxian, nel Fujian, noto per il bordo rosso delle foglie e l'aroma floreale, fruttato e mielato.",
+    "oneLine": "Un oolong storico di Shaxian, nel Fujian — noto per il bordo rosso delle foglie e l'aroma floreale, fruttato e mielato.",
     "oxidation": "35%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "5–7 infusioni",
@@ -6726,7 +6726,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-tengchong": {
     "name": "Oolong di Tengchong",
-    "oneLine": "Un oolong dall'altopiano vulcanico di Tengchong, nello Yunnan, che sovrappone note floreali di Qingxin a ricca dolcezza e corpo.",
+    "oneLine": "Un oolong dall'altopiano vulcanico di Tengchong — nello Yunnan, che sovrappone note floreali di Qingxin a ricca dolcezza e corpo.",
     "oxidation": "45%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "5–7 infusioni",
@@ -6742,7 +6742,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-xiyan": {
     "name": "Oolong di Xiyan",
-    "oneLine": "Un oolong regionale del monte Xiyan, Fenglang, Dabu, Guangdong, caratterizzato da aroma floreale e mielato, dolcezza morbida e ritorno dolce.",
+    "oneLine": "Un oolong regionale del monte Xiyan, Fenglang, Dabu, Guangdong — caratterizzato da aroma floreale e mielato, dolcezza morbida e ritorno dolce.",
     "oxidation": "45%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6758,7 +6758,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Oolong di Yanping",
-    "oneLine": "Un oolong di Yanping, Nanping, Fujian, che porta il nome del tè tributo, con ricca dolcezza e resistenza alle infusioni.",
+    "oneLine": "Un oolong di Yanping, Nanping, Fujian — che porta il nome del tè tributo, con ricca dolcezza e resistenza alle infusioni.",
     "oxidation": "50%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6774,7 +6774,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Yulanxiang Dancong",
-    "oneLine": "Un tipo di fragranza Fenghuang Dancong con limpido profumo floreale simile a magnolia, dolcezza mielata e lungo finale.",
+    "oneLine": "Un tipo di fragranza Fenghuang Dancong con limpido profumo floreale simile a magnolia — dolcezza mielata e lungo finale.",
     "oxidation": "35%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6790,7 +6790,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Oolong di Yongfu",
-    "oneLine": "Un oolong limpido e floreale prodotto nello stile dell'alta montagna di Taiwan nei giardini alti di Yongfu, Zhangping, Fujian.",
+    "oneLine": "Un oolong limpido e floreale prodotto nello stile dell'alta montagna di Taiwan nei giardini alti di Yongfu — Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6806,7 +6806,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Zhao'an Baxian",
-    "oneLine": "Un oolong del Minnan dalla cultivar Baxian selezionata a Zhao'an, caratterizzato da aroma di cultivar alto e limpido e rapido ritorno dolce.",
+    "oneLine": "Un oolong del Minnan dalla cultivar Baxian selezionata a Zhao'an — caratterizzato da aroma di cultivar alto e limpido e rapido ritorno dolce.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6822,7 +6822,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Tè Zhengzhai",
-    "oneLine": "Un oolong regionale di Xianyou, nel Fujian, tramandato sotto il nome del clan Zheng, caratterizzato da liquore limpido e aroma che si diffonde dolcemente.",
+    "oneLine": "Un oolong regionale di Xianyou, nel Fujian, tramandato sotto il nome del clan Zheng — caratterizzato da liquore limpido e aroma che si diffonde dolcemente.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in un gaiwan",
     "rounds": "6–8 infusioni",
@@ -6838,7 +6838,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou Liuxiang",
-    "oneLine": "Un oolong tradizionale del Minnan, completato mediante miscelazione e raffinazione nella fabbrica del tè di Zhangzhou, con un profumo floreale che scorre a lungo sotto la tostatura.",
+    "oneLine": "Un oolong tradizionale del Minnan, completato mediante miscelazione e raffinazione nella fabbrica del tè di Zhangzhou — con un profumo floreale che scorre a lungo sotto la tostatura.",
     "oxidation": "35%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6854,7 +6854,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou Sezhong",
-    "oneLine": "Un oolong del Fujian meridionale miscelato da diverse cultivar per equilibrio e costanza, con fiori e tostatura sopra una dolcezza rotonda.",
+    "oneLine": "Un oolong del Fujian meridionale miscelato da diverse cultivar per equilibrio e costanza — con fiori e tostatura sopra una dolcezza rotonda.",
     "oxidation": "45%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6870,7 +6870,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou Yizhichun",
-    "oneLine": "Un oolong del Minnan completato mediante miscelazione nella fabbrica del tè di Zhangzhou, caratterizzato da un chiaro profumo floreale e dalla freschezza del tè primaverile.",
+    "oneLine": "Un oolong del Minnan completato mediante miscelazione nella fabbrica del tè di Zhangzhou — caratterizzato da un chiaro profumo floreale e dalla freschezza del tè primaverile.",
     "oxidation": "30%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6886,7 +6886,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-aijiao": {
     "name": "Oolong Aijiao",
-    "oneLine": "Un oolong da un'antica cultivar bassa del Fujian settentrionale, caratterizzato da aroma floreale-fruttato e dolcezza densa.",
+    "oneLine": "Un oolong da un'antica cultivar bassa del Fujian settentrionale — caratterizzato da aroma floreale-fruttato e dolcezza densa.",
     "oxidation": "40%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "6–8 infusioni",
@@ -6902,7 +6902,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-baimajunhong": {
     "name": "Baima Junhong",
-    "oneLine": "Tè nero delle colline tropicali di Baimailing, a Hainan: aroma floreale-fruttato, dolcezza limpida e infuso rosso brillante.",
+    "oneLine": "Tè nero delle colline tropicali di Baimailing, a Hainan — aroma floreale-fruttato, dolcezza limpida e infuso rosso brillante.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -6918,7 +6918,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-chigan-xiaozhong": {
     "name": "Chigan Xiaozhong",
-    "oneLine": "Tè nero xiaozhong non affumicato di Tongmu, nei monti Wuyi: dolcezza di miele e longan, infuso rosso-arancio.",
+    "oneLine": "Tè nero xiaozhong non affumicato di Tongmu, nei monti Wuyi — dolcezza di miele e longan, infuso rosso-arancio.",
     "oxidation": "100%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -6934,7 +6934,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-guzhu-hong": {
     "name": "Guzhu Hong",
-    "oneLine": "Tè nero del monte Guzhu, patria del Guzhu Zisun: dolcezza di miele, chiaro aroma floreale e corpo leggero.",
+    "oneLine": "Tè nero del monte Guzhu, patria del Guzhu Zisun — dolcezza di miele, chiaro aroma floreale e corpo leggero.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -6950,7 +6950,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-hehong": {
     "name": "He Hong Cha",
-    "oneLine": "Storico tè nero gongfu di Hekou, Yanshan, Jiangxi: chiaro aroma floreale-fruttato e tazza dolce e morbida.",
+    "oneLine": "Storico tè nero gongfu di Hekou, Yanshan, Jiangxi — chiaro aroma floreale-fruttato e tazza dolce e morbida.",
     "oxidation": "100%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -6966,7 +6966,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-lichuan-hong": {
     "name": "Lichuan Hong",
-    "oneLine": "Tè nero gongfu degli alti giardini di Lichuan, Hubei: aroma floreale e di miele, con un infuso che si intorbidisce raffreddandosi.",
+    "oneLine": "Tè nero gongfu degli alti giardini di Lichuan, Hubei — aroma floreale e di miele, con un infuso che si intorbidisce raffreddandosi.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -6982,7 +6982,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-muzi-apo": {
     "name": "Muzi Apo Cha",
-    "oneLine": "Un tè nero popolare di Muzi, a Guigang, Guangxi: ricco aroma floreale-fruttato e dolcezza morbida.",
+    "oneLine": "Un tè nero popolare di Muzi, a Guigang, Guangxi — ricco aroma floreale-fruttato e dolcezza morbida.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -6998,7 +6998,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-ninghong-gongfu": {
     "name": "Ninghong Gongfu",
-    "oneLine": "Uno storico tè nero gongfu di Xiushui, nel Jiangxi: foglia slanciata, aroma dolce e limpido e liquore rosso brillante.",
+    "oneLine": "Uno storico tè nero gongfu di Xiushui, nel Jiangxi — foglia slanciata, aroma dolce e limpido e liquore rosso brillante.",
     "oxidation": "100%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -7014,7 +7014,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-shaxian-gongfu": {
     "name": "Shaxian Gongfu Cha",
-    "oneLine": "Tè nero gongfu a foglia piccola di Shaxian, nel Fujian: aroma floreale-fruttato limpido, dolcezza mielata e liquore rosso dal bordo dorato.",
+    "oneLine": "Tè nero gongfu a foglia piccola di Shaxian, nel Fujian — aroma floreale-fruttato limpido, dolcezza mielata e liquore rosso dal bordo dorato.",
     "oxidation": "100%",
     "ratioNote": "5 g per 110 ml in gaiwan",
     "rounds": "5–7 infusioni",
@@ -7030,7 +7030,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-taiping-kuihong": {
     "name": "Taiping Kuihong",
-    "oneLine": "Tè nero da foglia Shida delle colline del Taiping Houkui, a Huangshan: aroma floreale e di miele e dolcezza piena.",
+    "oneLine": "Tè nero da foglia Shida delle colline del Taiping Houkui, a Huangshan — aroma floreale e di miele e dolcezza piena.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7046,7 +7046,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES n. 23)",
-    "oneLine": "Una cultivar taiwanese di tè nero a foglia piccola, selezionata da seme di Qimen, con aroma floreale-fruttato e liquore arancio-rosso brillante.",
+    "oneLine": "Una cultivar taiwanese di tè nero a foglia piccola — selezionata da seme di Qimen, con aroma floreale-fruttato e liquore arancio-rosso brillante.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7062,7 +7062,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Tè nero di Xinyang, patria del tè verde Maojian, con aroma floreale limpido e dolcezza vellutata.",
+    "oneLine": "Tè nero di Xinyang, patria del tè verde Maojian — con aroma floreale limpido e dolcezza vellutata.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7078,7 +7078,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong n. 1",
-    "oneLine": "Una cultivar di tè nero di discendenza Assam di Yingde, nel Guangdong: tazza decisa e piena con una nota floreale.",
+    "oneLine": "Una cultivar di tè nero di discendenza Assam di Yingde, nel Guangdong — tazza decisa e piena con una nota floreale.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7094,7 +7094,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong n. 9",
-    "oneLine": "La cultivar a foglia grande simbolo del tè nero di Yingde, con gemme dorate e dolcezza mielata.",
+    "oneLine": "La cultivar a foglia grande simbolo del tè nero di Yingde — con gemme dorate e dolcezza mielata.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7110,7 +7110,7 @@ window.TEAFaiDataIt = (function () {
   },
   "white-baijian": {
     "name": "Tè bianco Baijian",
-    "oneLine": "Un tè bianco dalle grandi gemme singole del Jinggu Dabai dello Yunnan, caratterizzato da punte appuntite coperte di peluria bianca e dolcezza limpida.",
+    "oneLine": "Un tè bianco dalle grandi gemme singole del Jinggu Dabai dello Yunnan — caratterizzato da punte appuntite coperte di peluria bianca e dolcezza limpida.",
     "oxidation": "5%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7126,7 +7126,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-dayeqing": {
     "name": "Tè giallo Dayeqing",
-    "oneLine": "Un tè giallo a foglia grande del Guangdong, ingiallito fino a un liquore dorato con tostatura di cereali cotti e dolcezza morbida.",
+    "oneLine": "Un tè giallo a foglia grande del Guangdong — ingiallito fino a un liquore dorato con tostatura di cereali cotti e dolcezza morbida.",
     "oxidation": "15%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7142,7 +7142,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-haimagong": {
     "name": "Tè giallo Haima Gong",
-    "oneLine": "Un tè giallo di Haima Gong, a Dafang, nel Guizhou: foglia giovane, ingiallita in ambiente sigillato, con fiori limpidi e dolcezza rotonda.",
+    "oneLine": "Un tè giallo di Haima Gong, a Dafang, nel Guizhou — foglia giovane, ingiallita in ambiente sigillato, con fiori limpidi e dolcezza rotonda.",
     "oxidation": "10%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7158,7 +7158,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-pingjiang-yan": {
     "name": "Tè giallo affumicato di Pingjiang",
-    "oneLine": "Un tè giallo affumicato di Pingjiang, nello Hunan: il fumo di pino si sovrappone alla dolcezza rotonda dell'ingiallimento sigillato.",
+    "oneLine": "Un tè giallo affumicato di Pingjiang, nello Hunan — il fumo di pino si sovrappone alla dolcezza rotonda dell'ingiallimento sigillato.",
     "oxidation": "15%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7174,7 +7174,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-yueyang-huangya": {
     "name": "Tè di gemme gialle Yueyang Huangya",
-    "oneLine": "Un tè di gemme gialle di Yueyang, accanto al lago Dongting: gemme giovani ingiallite per un liquore dorato luminoso e una dolcezza limpida.",
+    "oneLine": "Un tè di gemme gialle di Yueyang, accanto al lago Dongting — gemme giovani ingiallite per un liquore dorato luminoso e una dolcezza limpida.",
     "oxidation": "10%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7190,7 +7190,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-emei-huangya": {
     "name": "Tè di gemme gialle Emei Huangya",
-    "oneLine": "Un tè di gemme gialle del monte Emei, nel Sichuan: gemme da giardini d'alta quota avvolti dalle nubi, ingiallite per una dolcezza limpida e morbida.",
+    "oneLine": "Un tè di gemme gialle del monte Emei, nel Sichuan — gemme da giardini d'alta quota avvolti dalle nubi, ingiallite per una dolcezza limpida e morbida.",
     "oxidation": "10%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7206,7 +7206,7 @@ window.TEAFaiDataIt = (function () {
   },
   "yellow-zhonghuang-1": {
     "name": "Tè della cultivar a foglia gialla Zhonghuang n. 1",
-    "oneLine": "Tè giallo prodotto con Zhonghuang n. 1, una cultivar le cui foglie crescono gialle: molta dolcezza, poca astringenza.",
+    "oneLine": "Tè giallo prodotto con Zhonghuang n. 1, una cultivar le cui foglie crescono gialle — molta dolcezza, poca astringenza.",
     "oxidation": "10%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7222,7 +7222,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Tè in mattonella Qingzhuan dello Hubei",
-    "oneLine": "Tè in mattonella Qingzhuan dello Hubei, pressato da lao qing cha, con aroma tostato, corpo pesante e dolcezza discreta.",
+    "oneLine": "Tè in mattonella Qingzhuan dello Hubei — pressato da lao qing cha, con aroma tostato, corpo pesante e dolcezza discreta.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7238,7 +7238,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-huazhuan": {
     "name": "Tè in mattonella decorata Huazhuan di Anhua",
-    "oneLine": "Il tè in mattonella decorata di Anhua, nello Hunan: un tè scuro con superficie decorata, dolcezza simile al dattero e corpo denso.",
+    "oneLine": "Il tè in mattonella decorata di Anhua, nello Hunan — un tè scuro con superficie decorata, dolcezza simile al dattero e corpo denso.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7254,7 +7254,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-jietan-hei": {
     "name": "Tè scuro di Jietan",
-    "oneLine": "Un tè scuro fermentato in cumulo da foglie intorno a Jietan, a Yuanling, nello Hunan, centrato su aroma invecchiato, dolcezza legnosa simile alla giuggiola e corpo denso.",
+    "oneLine": "Un tè scuro fermentato in cumulo da foglie intorno a Jietan, a Yuanling — nello Hunan, centrato su aroma invecchiato, dolcezza legnosa simile alla giuggiola e corpo denso.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7270,7 +7270,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-pukeng": {
     "name": "Tè scuro di Pukeng",
-    "oneLine": "Un tè scuro dei dintorni del villaggio di Pukeng, città di Shitan, Qingyuan, Guangdong, la cui seconda cottura al vapore e fermentazione in cumulo danno dolcezza limpida e aroma invecchiato.",
+    "oneLine": "Un tè scuro dei dintorni del villaggio di Pukeng, città di Shitan, Qingyuan — Guangdong, la cui seconda cottura al vapore e fermentazione in cumulo danno dolcezza limpida e aroma invecchiato.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7286,7 +7286,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-sheqian": {
     "name": "Tè scuro di inizio primavera Sheqian",
-    "oneLine": "Foglie di inizio primavera raccolte prima del giorno she primaverile e prodotte con il metodo del tè scuro, conservando la limpidezza della foglia giovane sotto la morbidezza della fermentazione.",
+    "oneLine": "Foglie di inizio primavera raccolte prima del giorno she primaverile e prodotte con il metodo del tè scuro — conservando la limpidezza della foglia giovane sotto la morbidezza della fermentazione.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7302,7 +7302,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-bianzi": {
     "name": "Tè Pu'er intrecciato",
-    "oneLine": "Foglie di Pu'er intrecciate a treccia; il gusto dipende non dalla forma ma dal fatto che la foglia di base sia cruda o matura.",
+    "oneLine": "Foglie di Pu'er intrecciate a treccia — il gusto dipende non dalla forma ma dal fatto che la foglia di base sia cruda o matura.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 110 ml",
     "rounds": "6–8 infusioni",
@@ -7318,7 +7318,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-bazi": {
     "name": "Tè pu'er in fasci",
-    "oneLine": "Foglie di pu'er legate in fasci; il gusto dipende non dalla forma, ma dal fatto che la foglia di base sia cruda o matura.",
+    "oneLine": "Foglie di pu'er legate in fasci — il gusto dipende non dalla forma, ma dal fatto che la foglia di base sia cruda o matura.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 110 ml",
     "rounds": "6–8 infusioni",
@@ -7334,7 +7334,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-dahonggan": {
     "name": "Pu'er agli agrumi Dahonggan",
-    "oneLine": "Pu'er agli agrumi racchiuso in una scorza di mandarino rosso maturo, che sovrappone il dolce aroma della scorza alla rotonda dolcezza del pu'er maturo.",
+    "oneLine": "Pu'er agli agrumi racchiuso in una scorza di mandarino rosso maturo — che sovrappone il dolce aroma della scorza alla rotonda dolcezza del pu'er maturo.",
     "oxidation": "Post-fermentato",
     "ratioNote": "8 g per 200 ml",
     "rounds": "5–7 infusioni",
@@ -7350,7 +7350,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-jingua-gong": {
     "name": "Pu'er a forma di melone Jingua Gong",
-    "oneLine": "Pu'er dello Yunnan compresso a forma di melone, prodotto sia nella versione cruda sia in quella matura, con liquore e astringenza molto diversi.",
+    "oneLine": "Pu'er dello Yunnan compresso a forma di melone — prodotto sia nella versione cruda sia in quella matura, con liquore e astringenza molto diversi.",
     "oxidation": "Post-fermentato",
     "ratioNote": "7 g per 100 ml",
     "rounds": "6–8 infusioni",
@@ -7366,7 +7366,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-suiyinzi": {
     "name": "Pepite di pu'er maturo Suiyinzi",
-    "oneLine": "Piccoli grumi rifilati formatisi durante la fermentazione in cumulo del pu'er maturo, che danno un liquore scuro e una dolcezza simile alla giuggiola e si aprono lentamente.",
+    "oneLine": "Piccoli grumi rifilati formatisi durante la fermentazione in cumulo del pu'er maturo — che danno un liquore scuro e una dolcezza simile alla giuggiola e si aprono lentamente.",
     "oxidation": "Post-fermentato",
     "ratioNote": "7 g per 100 ml",
     "rounds": "6–8 infusioni",
@@ -7382,7 +7382,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Un tè profumato che porta il ricco profumo della champaca bianca nel tè verde, con note floreali cremose e dolci sopra un liquore limpido.",
+    "oneLine": "Un tè profumato che porta il ricco profumo della champaca bianca nel tè verde — con note floreali cremose e dolci sopra un liquore limpido.",
     "oxidation": "0% (base di tè verde)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
@@ -7398,7 +7398,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lily": {
     "name": "Tisana di fiori di giglio",
-    "oneLine": "Un infuso di petali di giglio essiccati, caratterizzato da un delicato profumo floreale e da una morbida dolcezza.",
+    "oneLine": "Un infuso di petali di giglio essiccati — caratterizzato da un delicato profumo floreale e da una morbida dolcezza.",
     "oxidation": "Non applicabile (infuso erboristico)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7414,7 +7414,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Un infuso erboristico senza caffeina di fiori d'arancio amaro essiccati, luminoso e limpido, con una delicata amarezza che si trasforma in dolcezza.",
+    "oneLine": "Un infuso erboristico senza caffeina di fiori d'arancio amaro essiccati — luminoso e limpido, con una delicata amarezza che si trasforma in dolcezza.",
     "oxidation": "Non applicabile (infuso erboristico)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
@@ -7430,7 +7430,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-azalea": {
     "name": "Tisana di fiori di azalea",
-    "oneLine": "Una tisana primaverile di azalea commestibile essiccata, caratterizzata da un liquore rosa pallido e da un delicato profumo floreale.",
+    "oneLine": "Una tisana primaverile di azalea commestibile essiccata — caratterizzata da un liquore rosa pallido e da un delicato profumo floreale.",
     "oxidation": "Non applicabile (infuso erboristico)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7446,7 +7446,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-senna": {
     "name": "Tisana di foglie di senna",
-    "oneLine": "Un materiale medicinale di foglioline di senna essiccate; non bevetela come bevanda quotidiana e controllate prima le avvertenze.",
+    "oneLine": "Un materiale medicinale di foglioline di senna essiccate — non bevetela come bevanda quotidiana e controllate prima le avvertenze.",
     "oxidation": "Non applicabile (infuso erboristico)",
     "ratioNote": "2 g per 250 ml",
     "rounds": "1 infusione (solo quando necessario)",
@@ -7462,7 +7462,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Tisana di fiori Hongqiaomei",
-    "oneLine": "Piccoli capolini rosa essiccati apprezzati per colore e forma; la conferma del nome scientifico non è coerente.",
+    "oneLine": "Piccoli capolini rosa essiccati apprezzati per colore e forma — la conferma del nome scientifico non è coerente.",
     "oxidation": "Non applicabile (infuso erboristico)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7478,7 +7478,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-jiaogulan": {
     "name": "Tè di jiaogulan",
-    "oneLine": "Un infuso sostitutivo di foglie e steli essiccati di jiaogulan, caratterizzato da una dolcezza che si attarda dietro una lieve amarezza.",
+    "oneLine": "Un infuso sostitutivo di foglie e steli essiccati di jiaogulan — caratterizzato da una dolcezza che si attarda dietro una lieve amarezza.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7494,7 +7494,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-honeysuckle": {
     "name": "Tisana ai fiori di caprifoglio",
-    "oneLine": "Boccioli essiccati di caprifoglio, caratterizzati da un profumo floreale simile al miele e da una lieve amarezza.",
+    "oneLine": "Boccioli essiccati di caprifoglio — caratterizzati da un profumo floreale simile al miele e da una lieve amarezza.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7510,7 +7510,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-calendula": {
     "name": "Tisana ai fiori di calendula",
-    "oneLine": "Una tisana di petali essiccati di calendula, caratterizzata da un infuso dorato e da una lieve amarezza.",
+    "oneLine": "Una tisana di petali essiccati di calendula — caratterizzata da un infuso dorato e da una lieve amarezza.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7526,7 +7526,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-carnation": {
     "name": "Tisana ai fiori di garofano",
-    "oneLine": "Una tisana di petali essiccati di garofano commestibile, caratterizzata da un infuso rosa pallido e da un profumo delicato.",
+    "oneLine": "Una tisana di petali essiccati di garofano commestibile — caratterizzata da un infuso rosa pallido e da un profumo delicato.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7542,7 +7542,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-kuding": {
     "name": "Tè kuding",
-    "oneLine": "Un sostituto in foglia dall'amarezza intensa e dalla dolcezza in secondo piano, da infondere in piccole quantità e per poco tempo.",
+    "oneLine": "Un sostituto in foglia dall'amarezza intensa e dalla dolcezza in secondo piano — da infondere in piccole quantità e per poco tempo.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "2 g per 250 ml",
     "rounds": "3 infusioni",
@@ -7558,7 +7558,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Tisana alla plumula di loto",
-    "oneLine": "Un infuso sostitutivo di plumule verdi essiccate di loto, caratterizzato da un'amarezza netta e da una dolcezza in secondo piano.",
+    "oneLine": "Un infuso sostitutivo di plumule verdi essiccate di loto — caratterizzato da un'amarezza netta e da una dolcezza in secondo piano.",
     "oxidation": "Non applicabile (tisana)",
     "ratioNote": "1 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7574,7 +7574,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-luobuma": {
     "name": "Tè di luobuma",
-    "oneLine": "Un sostituto in foglia di luobuma della regione dello Xinjiang, caratterizzato da aroma verde e da una semplice, lieve dolcezza.",
+    "oneLine": "Un sostituto in foglia di luobuma della regione dello Xinjiang — caratterizzato da aroma verde e da una semplice, lieve dolcezza.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "3 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7590,7 +7590,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-peony-flower": {
     "name": "Tisana ai fiori di peonia",
-    "oneLine": "Una tisana di peonia intera essiccata, caratterizzata da un profumo simile al miele e da una dolcezza limpida.",
+    "oneLine": "Una tisana di peonia intera essiccata — caratterizzata da un profumo simile al miele e da una dolcezza limpida.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7606,7 +7606,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-lemon-slice": {
     "name": "Tisana al limone essiccato",
-    "oneLine": "Un infuso di sottili fette di limone essiccate, caratterizzato da acidità e aroma di scorza.",
+    "oneLine": "Un infuso di sottili fette di limone essiccate — caratterizzato da acidità e aroma di scorza.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "5 g (circa 2 fette) per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7622,7 +7622,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-apple-blossom": {
     "name": "Tisana ai fiori di melo",
-    "oneLine": "Una tisana di boccioli primaverili essiccati di melo, caratterizzata da un profumo delicato e da una dolcezza simile alla mela.",
+    "oneLine": "Una tisana di boccioli primaverili essiccati di melo — caratterizzata da un profumo delicato e da una dolcezza simile alla mela.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7638,7 +7638,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-hawthorn": {
     "name": "Tè di biancospino",
-    "oneLine": "Un sostituto del tè ottenuto da frutti secchi di biancospino bolliti, dal caratteristico gusto rosso dolce e acidulo.",
+    "oneLine": "Un sostituto del tè ottenuto da frutti secchi di biancospino bolliti — dal caratteristico gusto rosso dolce e acidulo.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "10 g per 500 ml",
     "rounds": "2 infusioni",
@@ -7654,7 +7654,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao zha",
-    "oneLine": "Oliva salata avvolta nel chenpi di Xinhui e invecchiata, dal caratteristico profumo agrumato salato e acidulo.",
+    "oneLine": "Oliva salata avvolta nel chenpi di Xinhui e invecchiata — dal caratteristico profumo agrumato salato e acidulo.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "1 pezzo (circa 8 g) per 800 ml",
     "rounds": "2 infusioni",
@@ -7670,7 +7670,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Tè ai fiori di sanqi",
-    "oneLine": "Un sostituto del tè ottenuto da boccioli secchi di sanqi dello Yunnan, dal profumo simile al ginseng e dalla dolcezza che segue l'amaro.",
+    "oneLine": "Un sostituto del tè ottenuto da boccioli secchi di sanqi dello Yunnan — dal profumo simile al ginseng e dalla dolcezza che segue l'amaro.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7686,7 +7686,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-peach-blossom": {
     "name": "Tè ai fiori di pesco",
-    "oneLine": "Un tè ai fiori ottenuto da fiori di pesco essiccati di un rosa pallido, dal delicato profumo primaverile e dal gusto semplice.",
+    "oneLine": "Un tè ai fiori ottenuto da fiori di pesco essiccati di un rosa pallido — dal delicato profumo primaverile e dal gusto semplice.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7702,7 +7702,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Chenpi di Xinhui",
-    "oneLine": "Buccia di mandarino essiccata e invecchiata a lungo, dal concentrato profumo agrumato della buccia di chazhi-gan di Xinhui.",
+    "oneLine": "Buccia di mandarino essiccata e invecchiata a lungo — dal concentrato profumo agrumato della buccia di chazhi-gan di Xinhui.",
     "oxidation": "Non applicabile (ingrediente / infuso di erbe)",
     "ratioNote": "3 g (un pezzo) per 500 ml",
     "rounds": "2 infusioni",
@@ -7718,7 +7718,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-china-rose": {
     "name": "Tè alla rosa cinese",
-    "oneLine": "Boccioli essiccati della rosa cinese (Rosa chinensis), una rosa rifiorente, che danno un limpido aroma di rosa con delicata dolcezza e leggero amaro.",
+    "oneLine": "Boccioli essiccati della rosa cinese (Rosa chinensis) — una rosa rifiorente, che danno un limpido aroma di rosa con delicata dolcezza e leggero amaro.",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "3 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7734,7 +7734,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Tè alle foglie di bambù",
-    "oneLine": "Giovani foglie di bambù essiccate, un infuso senza caffeina dal profumo verde ed erbaceo e dalla limpida, delicata dolcezza. È una pianta diversa dal danzhuye medicinale (Lophatherum).",
+    "oneLine": "Giovani foglie di bambù essiccate, un infuso senza caffeina dal profumo verde ed erbaceo e dalla limpida, delicata dolcezza — È una pianta diversa dal danzhuye medicinale (Lophatherum).",
     "oxidation": "Non applicabile (infuso di erbe)",
     "ratioNote": "3 g per 300 ml",
     "rounds": "2–3 infusioni",
@@ -7750,7 +7750,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-zhulanhua": {
     "name": "Tè ai fiori di zhulan",
-    "oneLine": "Tè verde di Shexian profumato con fiori di zhulan, eleganti minuscoli fiori gialli sopra un limpido gusto verde.",
+    "oneLine": "Tè verde di Shexian profumato con fiori di zhulan — eleganti minuscoli fiori gialli sopra un limpido gusto verde.",
     "oxidation": "0% (base di tè verde)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7766,7 +7766,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-malawi": {
     "name": "Tè nero del Malawi",
-    "oneLine": "Tè nero dell'industria commerciale del tè in attività continua più antica dell'Africa, dal liquore profondo e dalla forza vivace.",
+    "oneLine": "Tè nero dell'industria commerciale del tè in attività continua più antica dell'Africa — dal liquore profondo e dalla forza vivace.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "1–2 infusioni",
@@ -7782,7 +7782,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-java": {
     "name": "Tè nero di Giava",
-    "oneLine": "Tè nero ortodosso degli altopiani del Priangan, a Giava Occidentale, con malto e frutta secca sopra una pulita vivacità.",
+    "oneLine": "Tè nero ortodosso degli altopiani del Priangan — a Giava Occidentale, con malto e frutta secca sopra una pulita vivacità.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -7798,7 +7798,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-laocong-shuixian": {
     "name": "Lao Cong Shuixian",
-    "oneLine": "Oolong di roccia del Wuyi da vecchi cespugli di Shuixian: orchidea su un cong wei muschioso e legnoso, con un liquore denso che regge molte infusioni.",
+    "oneLine": "Oolong di roccia del Wuyi da vecchi cespugli di Shuixian — orchidea su un cong wei muschioso e legnoso, con un liquore denso che regge molte infusioni.",
     "oxidation": "circa 50%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "10+ infusioni",
@@ -7814,7 +7814,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-fenghuang-gaoshan": {
     "name": "Oolong d'alta montagna di Fenghuang",
-    "oneLine": "Oolong d'alta montagna dal monte Fenghuang a Lugu, Taiwan: floreale limpido e dolcezza morbida dal villaggio d'origine del Dong Ding.",
+    "oneLine": "Oolong d'alta montagna dal monte Fenghuang a Lugu, Taiwan — floreale limpido e dolcezza morbida dal villaggio d'origine del Dong Ding.",
     "oxidation": "circa 20%",
     "ratioNote": "6 g per 150 ml",
     "rounds": "6–7 infusioni",
@@ -7830,7 +7830,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Una cultivar oolong di Luoyan, Anxi; il tè rappresentativo che se ne ricava è l'Huang Jin Gui.",
+    "oneLine": "Una cultivar oolong di Luoyan, Anxi — il tè rappresentativo che se ne ricava è l'Huang Jin Gui.",
     "oxidation": "circa 35%",
     "ratioNote": "7 g in un gaiwan da 110 ml",
     "rounds": "6 infusioni",
@@ -7846,7 +7846,7 @@ window.TEAFaiDataIt = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Una cultivar tradizionale taiwanese, genitore pollinico del Jin Xuan e genitore seminale del Cuiyu, alla radice della selezione degli oolong di Taiwan.",
+    "oneLine": "Una cultivar tradizionale taiwanese — genitore pollinico del Jin Xuan e genitore seminale del Cuiyu, alla radice della selezione degli oolong di Taiwan.",
     "oxidation": "circa 25%",
     "ratioNote": "5 g in 150 ml",
     "rounds": "5 infusioni",
@@ -7862,7 +7862,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-peach-oolong": {
     "name": "Oolong alla pesca",
-    "oneLine": "Oolong di Taiwan aromatizzato alla pesca e miscelato con pezzi di pesca essiccata: la dolcezza matura della pesca bianca si diffonde su un floreale leggero.",
+    "oneLine": "Oolong di Taiwan aromatizzato alla pesca e miscelato con pezzi di pesca essiccata — la dolcezza matura della pesca bianca si diffonde su un floreale leggero.",
     "oxidation": "circa 20–40% (a seconda della base)",
     "ratioNote": "3 g per 200 ml",
     "rounds": "3–4 infusioni",
@@ -7878,7 +7878,7 @@ window.TEAFaiDataIt = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Pu'er allo yuzu",
-    "oneLine": "Pu'er maturo aromatizzato con scorza di yuzu: il suo profumo agrodolce e luminoso si stratifica sulla dolcezza del tè maturo.",
+    "oneLine": "Pu'er maturo aromatizzato con scorza di yuzu — il suo profumo agrodolce e luminoso si stratifica sulla dolcezza del tè maturo.",
     "oxidation": "Post-fermentato · maturo",
     "ratioNote": "5 g per 200 ml, un risciacquo",
     "rounds": "6–8 infusioni",
@@ -7894,7 +7894,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-azores": {
     "name": "Tè nero delle Azzorre",
-    "oneLine": "Tè nero di São Miguel, isola vulcanica atlantica, con liquore limpido e morbida dolcezza di malto.",
+    "oneLine": "Tè nero di São Miguel, isola vulcanica atlantica — con liquore limpido e morbida dolcezza di malto.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7910,7 +7910,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-krasnodar": {
     "name": "Tè nero di Krasnodar",
-    "oneLine": "Tè nero del distretto di Soči sul Mar Nero, con liquore intenso, aroma sapido di malto e astringenza limpida.",
+    "oneLine": "Tè nero del distretto di Soči sul Mar Nero — con liquore intenso, aroma sapido di malto e astringenza limpida.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7926,7 +7926,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-lankaran": {
     "name": "Tè nero di Lankaran",
-    "oneLine": "Tè nero di Lankaran sulla costa del Caspio, con liquore intenso, dolcezza di malto e corpo saldo.",
+    "oneLine": "Tè nero di Lankaran sulla costa del Caspio — con liquore intenso, dolcezza di malto e corpo saldo.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7942,7 +7942,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-charleston": {
     "name": "Tè nero di Charleston",
-    "oneLine": "Tè nero coltivato sull'isola di Wadmalaw negli Stati Uniti, con liquore limpido e morbida dolcezza di malto.",
+    "oneLine": "Tè nero coltivato sull'isola di Wadmalaw negli Stati Uniti — con liquore limpido e morbida dolcezza di malto.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7958,7 +7958,7 @@ window.TEAFaiDataIt = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Infusione di buccia e polpa essiccata di ciliegia di caffè, acidula e dolce come uvetta e ibisco.",
+    "oneLine": "Infusione di buccia e polpa essiccata di ciliegia di caffè — acidula e dolce come uvetta e ibisco.",
     "oxidation": "Nessuna ossidazione · poca caffeina",
     "ratioNote": "5 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7974,7 +7974,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-dandelion": {
     "name": "Tisana di tarassaco",
-    "oneLine": "Radice di tarassaco tostata o foglie essiccate in infusione, con aroma tostato sapido e amaro.",
+    "oneLine": "Radice di tarassaco tostata o foglie essiccate in infusione — con aroma tostato sapido e amaro.",
     "oxidation": "Nessuna ossidazione · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -7990,7 +7990,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-mogwa": {
     "name": "Tisana alla mela cotogna",
-    "oneLine": "Bevanda invernale coreana a base di mela cotogna conservata in miele o zucchero e sciolta calda; aroma intenso, dolce-acidula.",
+    "oneLine": "Bevanda invernale coreana a base di mela cotogna conservata in miele o zucchero e sciolta calda — aroma intenso, dolce-acidula.",
     "oxidation": "Nessuna ossidazione · senza caffeina",
     "ratioNote": "2 cucchiai di sciroppo per 200 ml",
     "rounds": "1 porzione",
@@ -8006,7 +8006,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-pine": {
     "name": "Tisana agli aghi di pino",
-    "oneLine": "Germogli di pino essiccati in infusione, con limpido aroma di pino e gusto semplice.",
+    "oneLine": "Germogli di pino essiccati in infusione — con limpido aroma di pino e gusto semplice.",
     "oxidation": "Nessuna ossidazione · senza caffeina",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -8022,7 +8022,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Tè giapponese di steli di gyokuro e sencha pregiato, dolce e delicatamente sapido, con poco amaro.",
+    "oneLine": "Tè giapponese di steli di gyokuro e sencha pregiato — dolce e delicatamente sapido, con poco amaro.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -8038,7 +8038,7 @@ window.TEAFaiDataIt = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Tè scuro di Asahi, Toyama, fermentato con muffe da foglie estive, poi bollito e montato a schiuma con la frusta.",
+    "oneLine": "Tè scuro di Asahi, Toyama, fermentato con muffe da foglie estive — poi bollito e montato a schiuma con la frusta.",
     "oxidation": "Post-fermentato",
     "ratioNote": "5 g per 300 ml",
     "rounds": "2 porzioni",
@@ -8054,7 +8054,7 @@ window.TEAFaiDataIt = (function () {
   },
   "green-sayama": {
     "name": "Tè Sayama",
-    "oneLine": "Sencha da foglie spesse del sud-ovest di Saitama, caratterizzato da intensa tostatura finale e gusto deciso.",
+    "oneLine": "Sencha da foglie spesse del sud-ovest di Saitama — caratterizzato da intensa tostatura finale e gusto deciso.",
     "oxidation": "0%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2–3 infusioni",
@@ -8070,7 +8070,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-misiones": {
     "name": "Tè nero di Misiones",
-    "oneLine": "Tè nero della provincia di Misiones, nell'Argentina nord-orientale: infuso intenso e dolcezza di malto dalla regione rappresentativa del Sud America per il tè in foglia.",
+    "oneLine": "Tè nero della provincia di Misiones, nell'Argentina nord-orientale — infuso intenso e dolcezza di malto dalla regione rappresentativa del Sud America per il tè in foglia.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -8086,7 +8086,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-arunachal": {
     "name": "Tè nero dell'Arunachal Pradesh",
-    "oneLine": "Tè nero dallo stato più orientale dell'India, dove sorge per primo il sole: foglia pulita e morbida dalle colline accanto all'Assam.",
+    "oneLine": "Tè nero dallo stato più orientale dell'India, dove sorge per primo il sole — foglia pulita e morbida dalle colline accanto all'Assam.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -8102,7 +8102,7 @@ window.TEAFaiDataIt = (function () {
   },
   "black-bihar": {
     "name": "Tè nero CTC del Bihar",
-    "oneLine": "Tè nero CTC di Kishanganj, nella pianura del Gange: forte e deciso, capace di reggere latte e spezie.",
+    "oneLine": "Tè nero CTC di Kishanganj, nella pianura del Gange — forte e deciso, capace di reggere latte e spezie.",
     "oxidation": "100%",
     "ratioNote": "3 g per 200 ml",
     "rounds": "2 infusioni",
@@ -8246,7 +8246,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-geranium": {
     "name": "Geranio",
-    "oneLine": "Infusione di foglie di geranio profumato, rosa, limone e freschezza erbacea; non è il vero Geranium.",
+    "oneLine": "Infusione di foglie di geranio profumato, rosa, limone e freschezza erbacea — non è il vero Geranium.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g (2–3 foglie) per 200 ml",
     "rounds": "2 infusioni",
@@ -8326,7 +8326,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Riso croccante della pentola bollito come bevanda, sapidità di riso tostato e dolcezza delicata.",
+    "oneLine": "Riso croccante della pentola bollito come bevanda — sapidità di riso tostato e dolcezza delicata.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "30 g di nurungji per 500 ml",
     "rounds": "2 infusioni",
@@ -8342,7 +8342,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-angelica": {
     "name": "Angelica",
-    "oneLine": "Decotto di radice di angelica, dolce aroma erbaceo pungente; è necessaria la distinzione della specie.",
+    "oneLine": "Decotto di radice di angelica, dolce aroma erbaceo pungente — è necessaria la distinzione della specie.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "5 g per 500 ml",
     "rounds": "2 infusioni",
@@ -8358,7 +8358,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-camellia": {
     "name": "Camelia",
-    "oneLine": "Fiore di camelia essiccato in infusione, liquore rosa pallido e delicato aroma floreale; non è tè di foglie.",
+    "oneLine": "Fiore di camelia essiccato in infusione, liquore rosa pallido e delicato aroma floreale — non è tè di foglie.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g (2–3 fiori) per 300 ml",
     "rounds": "2 infusioni",
@@ -8374,7 +8374,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-magnolia": {
     "name": "Magnolia",
-    "oneLine": "Boccioli di magnolia essiccati in infusione, aroma floreale pungente e fresco.",
+    "oneLine": "Boccioli di magnolia essiccati in infusione — aroma floreale pungente e fresco.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g (3–4 boccioli) per 300 ml",
     "rounds": "2 infusioni",
@@ -8390,7 +8390,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-cherryblossom": {
     "name": "Fiore di ciliegio",
-    "oneLine": "Fiore di ciliegio marinato in sale che si apre con acqua calda, fiore rosa pallido e delicata sapidità.",
+    "oneLine": "Fiore di ciliegio marinato in sale che si apre con acqua calda — fiore rosa pallido e delicata sapidità.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g di fiori marinati (2–3 fiori) per 200 ml",
     "rounds": "2 infusioni",
@@ -8406,7 +8406,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-loquat": {
     "name": "Nespolo",
-    "oneLine": "Foglia di nespolo essiccata in decotto, gusto semplice e limpido con leggera amarezza sul fondo.",
+    "oneLine": "Foglia di nespolo essiccata in decotto — gusto semplice e limpido con leggera amarezza sul fondo.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g per 500 ml",
     "rounds": "2 infusioni",
@@ -8422,7 +8422,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-cinnamon": {
     "name": "Cannella",
-    "oneLine": "Corteccia di cannella in decotto, dolce aroma pungente; cassia e cannella di Ceylon sono specie diverse.",
+    "oneLine": "Corteccia di cannella in decotto, dolce aroma pungente — cassia e cannella di Ceylon sono specie diverse.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "5 g (una stecca) per 500 ml",
     "rounds": "2 infusioni",
@@ -8438,7 +8438,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-tamarind": {
     "name": "Tamarindo",
-    "oneLine": "Polpa di tamarindo sciolta in acqua, prima l'acidità e poi la dolcezza.",
+    "oneLine": "Polpa di tamarindo sciolta in acqua — prima l'acidità e poi la dolcezza.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "10 g di polpa per 500 ml",
     "rounds": "2 infusioni",
@@ -8454,7 +8454,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-marjoram": {
     "name": "Maggiorana",
-    "oneLine": "Foglie di maggiorana in infusione, aroma erbaceo dolce e caldo; specie diversa dall'origano.",
+    "oneLine": "Foglie di maggiorana in infusione, aroma erbaceo dolce e caldo — specie diversa dall'origano.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 200 ml",
     "rounds": "2 infusioni",
@@ -8470,7 +8470,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-acacia": {
     "name": "Acacia",
-    "oneLine": "Fiori essiccati di robinia in infusione, dolce aroma floreale simile al miele; non è una vera acacia.",
+    "oneLine": "Fiori essiccati di robinia in infusione, dolce aroma floreale simile al miele — non è una vera acacia.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2 infusioni",
@@ -8486,7 +8486,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-edelweiss": {
     "name": "Stella alpina",
-    "oneLine": "Fiori di stella alpina coltivata in infusione, gusto delicato e limpido con leggere note floreali.",
+    "oneLine": "Fiori di stella alpina coltivata in infusione — gusto delicato e limpido con leggere note floreali.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g per 300 ml",
     "rounds": "2 infusioni",
@@ -8502,7 +8502,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanto",
-    "oneLine": "Soli fiori di osmanto in infusione, dolce aroma floreale simile ad albicocca e pesca.",
+    "oneLine": "Soli fiori di osmanto in infusione — dolce aroma floreale simile ad albicocca e pesca.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g di fiori (2 cucchiaini) per 300 ml",
     "rounds": "3 infusioni",
@@ -8518,7 +8518,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-celosia": {
     "name": "Celosia",
-    "oneLine": "Fiori essiccati di celosia in infusione, liquore rosa chiaro, gusto limpido e delicato.",
+    "oneLine": "Fiori essiccati di celosia in infusione — liquore rosa chiaro, gusto limpido e delicato.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "3 g di fiori per 300 ml",
     "rounds": "3 infusioni",
@@ -8534,7 +8534,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-violet": {
     "name": "Violetta",
-    "oneLine": "Fiori essiccati di violetta in infusione, liquore viola che con l'acido vira al rosa.",
+    "oneLine": "Fiori essiccati di violetta in infusione — liquore viola che con l'acido vira al rosa.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g di fiori per 300 ml",
     "rounds": "3 infusioni",
@@ -8550,7 +8550,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-iris": {
     "name": "Iris",
-    "oneLine": "L'iris non si beve abitualmente come tisana; questa voce è presente a scopo enciclopedico.",
+    "oneLine": "L'iris non si beve abitualmente come tisana — questa voce è presente a scopo enciclopedico.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g di fiori per 300 ml",
     "rounds": "2 infusioni",
@@ -8566,7 +8566,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-pansy": {
     "name": "Viola del pensiero",
-    "oneLine": "Fiori di viola del pensiero coltivati per uso alimentare in infusione, colore interessante e aroma delicato.",
+    "oneLine": "Fiori di viola del pensiero coltivati per uso alimentare in infusione — colore interessante e aroma delicato.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g di fiori per 300 ml",
     "rounds": "3 infusioni",
@@ -8582,7 +8582,7 @@ window.TEAFaiDataIt = (function () {
   },
   "herb-freesia": {
     "name": "Fresia",
-    "oneLine": "La fresia non si beve abitualmente come tisana; questa voce è presente a scopo enciclopedico.",
+    "oneLine": "La fresia non si beve abitualmente come tisana — questa voce è presente a scopo enciclopedico.",
     "oxidation": "Nessuna · senza caffeina",
     "ratioNote": "2 g di fiori per 300 ml",
     "rounds": "2 infusioni",
@@ -8605,7 +8605,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "Controlla la data di produzione e ragiona in termini di un anno. Una scatola opaca e sigillata, lontana da luce, aria e odori, e lontana da spezie o caffè.",
     "keywords": "darjeeling assam uva keemun lapsang souchong golden tips CTC orthodox milk tea scone smoke tè nero moscato malto affumicato tè al latte",
     "name": "Tè nero",
-    "oneLine": "Completamente ossidato. Il colore rosso e la forza per reggere il latte vengono da qui.",
+    "oneLine": "Completamente ossidato — Il colore rosso e la forza per reggere il latte vengono da qui.",
     "oxidation": "80–95%",
     "pairing": "Darjeeling con scone e crostate di frutta; Assam con bagel al formaggio cremoso, toast imburrati e torta al cioccolato; Keemun con cioccolato fondente.",
     "process": "Appassimento → arrotolamento → ossidazione (22–26 °C al 90% di umidità per 2–4 ore) → essiccazione (aria calda sopra i 100 °C fino al 3% di umidità). È tutto nell'arrotolamento: rompere le cellule così che le catechine incontrino l'ossigeno.",
@@ -8645,7 +8645,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "20–25 °C, 60–70% di umidità, in un luogo con circolazione d'aria e senza odori estranei. Mai in frigorifero. Allo sheng piace un po' d'aria; lo shou può essere sigillato.",
     "keywords": "pu-erh sheng shou wo dui theabrownin menghai yiwu jingmai liubao yixing rinse after meal tè scuro post-fermentato risciacquo dopo pasto",
     "name": "Tè scuro · Pu-erh",
-    "oneLine": "Qui il tempo non è una scadenza; è un ingrediente.",
+    "oneLine": "Qui il tempo non è una scadenza — è un ingrediente.",
     "oxidation": "Post-fermentato",
     "pairing": "Buono dopo pasti ricchi, cucina cinese e carne. Evita lo stomaco vuoto; 30 minuti dopo aver mangiato è confortevole. Aggiungi latte e latte condensato a uno shou forte e diventa tè pu-erh al latte.",
     "process": "Sheng: appassimento → fissaggio → arrotolamento → essiccazione → pressatura, poi post-fermentazione naturale. Lo shou aggiunge il wo dui: la foglia inumidita al 30–40% di umidità viene ammucchiata alta un metro e fermentata a 50–65 °C per 40–70 giorni.",
@@ -8703,7 +8703,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "Guarda la data di produzione piuttosto che quella di scadenza. Idealmente entro 6 mesi dalla produzione e un mese dall'apertura. Scegli una busta di alluminio che blocchi la luce e sia sigillata in azoto, poi conservala in una piccola scatola ermetica nel cassetto delle verdure del frigorifero, senza odori.",
     "keywords": "longjing sencha matcha hadong boseong jeju ujeon sejack pan-fired steamed umami tè verde padella vapore",
     "name": "Tè verde",
-    "oneLine": "Tutto si decide nelle 24 ore dopo la raccolta: è una corsa contro il tempo.",
+    "oneLine": "Tutto si decide nelle 24 ore dopo la raccolta — è una corsa contro il tempo.",
     "oxidation": "0%",
     "pairing": "Sashimi, sushi, pesce bianco alla griglia, erbe namul e tofu. Si scontra con la carne grassa e i dolci ricchi di crema; se vuoi qualcosa da accompagnare, scegli una dolcezza povera di grassi, come frutta secca o yakgwa.",
     "process": "Appassimento → fissaggio (in padella o a vapore) → arrotolamento → essiccazione. Non c'è una fase di ossidazione. Il fissaggio in padella lascia una dolcezza tostata, da frutta secca; il vapore lascia un aroma di alga e un umami saporito.",
@@ -8722,7 +8722,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "Gli stili leggermente ossidati vanno sigillati e refrigerati o congelati dopo l'apertura; il tè di roccia di Wuyi molto tostato e il Tieguanyin tradizionale si conservano bene a temperatura ambiente. Reinfondi le foglie usate entro la giornata.",
     "keywords": "oriental beauty high mountain alishan shanlinxi lishan wuyi rock da hong pao tieguanyin bruising roasting rock rhyme oolong alta montagna roccia tostatura ammaccatura",
     "name": "Tè oolong",
-    "oneLine": "L'arte della semi-ossidazione: fermarsi esattamente al punto desiderato.",
+    "oneLine": "L'arte della semi-ossidazione — fermarsi esattamente al punto desiderato.",
     "oxidation": "15–70%",
     "pairing": "Carne alla griglia, formaggio e frutta. Tè oolong al latte: 8 g di Tieguanyin in 200 ml a 95 °C per 4 minuti, poi 150 ml di latte. Highball all'oolong: 60 ml di oolong, 45 ml di whisky, 90 ml di soda.",
     "process": "Appassimento → ammaccatura (da quattro a otto giri o più) → fissaggio → arrotolamento → essiccazione → tostatura. I bordi della foglia si ossidano dove le foglie si ammaccano tra loro — «foglia verde, bordo rosso» — ed è il cuore dell'oolong.",
@@ -8742,7 +8742,7 @@ window.TEAFaiDataIt = (function () {
     "keep": "A temperatura ambiente, lontano dal sole diretto, con il 50–60% di umidità. Evita il frigorifero: umidità, odori e condensa ogni volta che lo apri. Per un principiante, sigillato è più sicuro. Guarda la foglia piuttosto che il nome: peluria argentata, colore uniforme.",
     "keywords": "silver needle white peony shou mei gong mei aged white moonlight zhenghe fuding date medicinal tè bianco ago d'argento peonia bianca dattero medicinale",
     "name": "Tè bianco",
-    "oneLine": "Appassire ed essiccare: è tutto, così la qualità della foglia si mostra intatta.",
+    "oneLine": "Appassire ed essiccare — è tutto, così la qualità della foglia si mostra intatta.",
     "oxidation": "5–10%",
     "pairing": "Ago d'Argento con frutta secca, datteri e castagne; Peonia Bianca con pesce leggero e pollo; Shou Mei con frittelle, fritti e carne. Fai sobbollire il tè bianco invecchiato con datteri e scorza di mandarino essiccata e riscalderà una serata d'inverno.",
     "process": "Appassimento → essiccazione. Niente arrotolamento, niente fissaggio, niente ossidazione deliberata. Dopo 24–48 ore di appassimento naturale la foglia viene essiccata lentamente a bassa temperatura, 40–50 °C, e un'ossidazione lentissima continua durante la conservazione.",

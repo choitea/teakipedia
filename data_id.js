@@ -3957,7 +3957,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-maoxie": {
     "name": "Oolong Maoxie (Anxi)",
-    "oneLine": "Salah satu dari empat teh termasyhur Anxi: kultivar dengan tunas berbulu dan tepi daun bergerigi melengkung seperti capit kepiting, karena itu disebut 'kepiting berbulu'. Aroma mirip melati dan manis jernih.",
+    "oneLine": "Salah satu dari empat teh termasyhur Anxi — kultivar dengan tunas berbulu dan tepi daun bergerigi melengkung seperti capit kepiting, karena itu disebut 'kepiting berbulu'. Aroma mirip melati dan manis jernih.",
     "oxidation": "sekitar 20%",
     "ratioNote": "4 g untuk 150 ml",
     "rounds": "6–7 seduhan",
@@ -3973,7 +3973,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Dawu Yellow Tea",
-    "oneLine": "Teh kuning baru dari Kabupaten Dawu, Hubei, dibuat dari daun musim panas dan musim gugur; penguningan tiga kali memberi aroma madu dan manis lembut.",
+    "oneLine": "Teh kuning baru dari Kabupaten Dawu, Hubei, dibuat dari daun musim panas dan musim gugur — penguningan tiga kali memberi aroma madu dan manis lembut.",
     "oxidation": "sekitar 20%",
     "ratioNote": "3–4 g untuk 150 ml",
     "rounds": "3–4 seduhan",
@@ -3989,7 +3989,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Zhaoqing Yellow Tea",
-    "oneLine": "Teh kuning dari kaki bukit Zhaoqing yang hangat dan lembap di Guangdong, dikuningkan dengan menhuang menjadi seduhan keemasan dengan manis lembut dan kehangatan biji-bijian matang.",
+    "oneLine": "Teh kuning dari kaki bukit Zhaoqing yang hangat dan lembap di Guangdong — dikuningkan dengan menhuang menjadi seduhan keemasan dengan manis lembut dan kehangatan biji-bijian matang.",
     "oxidation": "15%",
     "ratioNote": "3 g untuk 200 ml",
     "rounds": "3–4 seduhan",
@@ -4005,7 +4005,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Kuncup emas kultivar Huangjinya yang dipetik sebelum Qingming, dengan manis jernih dan umami serta sangat sedikit pahit.",
+    "oneLine": "Kuncup emas kultivar Huangjinya yang dipetik sebelum Qingming — dengan manis jernih dan umami serta sangat sedikit pahit.",
     "oxidation": "sekitar 10%",
     "ratioNote": "3 g untuk 150 ml",
     "rounds": "3–4 seduhan",
@@ -4021,7 +4021,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Tuo pu-erh matang dari Xiaguan yang dibuat untuk ekspor ke Prancis, dikenal karena manis bulat dan aroma fermentasi seperti karamel.",
+    "oneLine": "Tuo pu-erh matang dari Xiaguan yang dibuat untuk ekspor ke Prancis — dikenal karena manis bulat dan aroma fermentasi seperti karamel.",
     "oxidation": "pascafermentasi",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -4037,7 +4037,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Pu-erh daun besar dari Menghai, Xishuangbanna, Yunnan, dikenal kuat dengan manis yang kembali jelas.",
+    "oneLine": "Pu-erh daun besar dari Menghai, Xishuangbanna — Yunnan, dikenal kuat dengan manis yang kembali jelas.",
     "oxidation": "pascafermentasi",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -4069,7 +4069,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Baozhong Taiwan dari kultivar Qingxin Oolong, teroksidasi ringan dan digulung memanjang, dengan floral jernih bak anggrek dan gardenia.",
+    "oneLine": "Baozhong Taiwan dari kultivar Qingxin Oolong — teroksidasi ringan dan digulung memanjang, dengan floral jernih bak anggrek dan gardenia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -4085,7 +4085,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Nama untuk kelas terbaik White Peony: kuncup awal musim semi yang besar dan gemuk dengan satu daun kecil yang baru mulai membuka.",
+    "oneLine": "Nama untuk kelas terbaik White Peony — kuncup awal musim semi yang besar dan gemuk dengan satu daun kecil yang baru mulai membuka.",
     "oxidation": "sekitar 5–10%",
     "ratioNote": "4–5 g untuk 150 ml",
     "rounds": "5–6 seduhan",
@@ -4101,7 +4101,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Teh putih beraroma bunga jernih seperti anggrek, dibuat dengan melayukan dan mengeringkan kuncup dan daun muda kultivar Shuixian berdaun besar, yang lebih dikenal sebagai kultivar oolong.",
+    "oneLine": "Teh putih beraroma bunga jernih seperti anggrek — dibuat dengan melayukan dan mengeringkan kuncup dan daun muda kultivar Shuixian berdaun besar, yang lebih dikenal sebagai kultivar oolong.",
     "oxidation": "sekitar 5–10%",
     "ratioNote": "4 g untuk 200 ml",
     "rounds": "5–6 seduhan",
@@ -4117,7 +4117,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Teh putih dari kultivar Jiulong Dabai Kabupaten Songxi, Fujian, dikenal karena kuncup besar gemuk, bulu halus perak padat, aroma bunga jernih, dan manis.",
+    "oneLine": "Teh putih dari kultivar Jiulong Dabai Kabupaten Songxi, Fujian — dikenal karena kuncup besar gemuk, bulu halus perak padat, aroma bunga jernih, dan manis.",
     "oxidation": "sekitar 5–10%",
     "ratioNote": "4–5 g untuk 150 ml",
     "rounds": "4–6 seduhan",
@@ -4133,7 +4133,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-sylhet": {
       "name": "Sylhet Tea CTC",
-      "oneLine": "Teh hitam dari Sylhet di lembah Surma, dengan aroma malt, body yang tebal, dan rasa sepat yang tegas sehingga cocok untuk doodh cha yang milky dan manis.",
+      "oneLine": "Teh hitam dari Sylhet di lembah Surma, dengan aroma malt — body yang tebal, dan rasa sepat yang tegas sehingga cocok untuk doodh cha yang milky dan manis.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4149,7 +4149,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-lahijan": {
       "name": "Lahijan Tea",
-      "oneLine": "Teh hitam Iran dari Lahijan di pantai Kaspia, dengan malt yang lembut, rasa sepat yang ringan, dan manis tenang di akhir.",
+      "oneLine": "Teh hitam Iran dari Lahijan di pantai Kaspia — dengan malt yang lembut, rasa sepat yang ringan, dan manis tenang di akhir.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4165,7 +4165,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-gaba": {
       "name": "GABA Oolong",
-      "oneLine": "Oolong Taiwan yang kandungan GABA-nya ditingkatkan melalui perlakuan anaerobik, ditandai manis buah matang dan rasa lembut yang bulat saat ditelan.",
+      "oneLine": "Oolong Taiwan yang kandungan GABA-nya ditingkatkan melalui perlakuan anaerobik — ditandai manis buah matang dan rasa lembut yang bulat saat ditelan.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -4181,7 +4181,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-huangmeigui": {
       "name": "Huang Mei Gui",
-      "oneLine": "Teh batu Wuyi hasil pemuliaan modern dengan bunga mirip mawar, diciptakan melalui kultivar, pengguncangan, dan pemanggangan, bukan melalui pewangian.",
+      "oneLine": "Teh batu Wuyi hasil pemuliaan modern dengan bunga mirip mawar — diciptakan melalui kultivar, pengguncangan, dan pemanggangan, bukan melalui pewangian.",
       "oxidation": "50%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4197,7 +4197,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-jinmudan": {
       "name": "Jin Mu Dan",
-      "oneLine": "Kultivar beraroma tinggi hasil persilangan Tie Guan Yin dan Huang Dan, dibuat dengan metode teh batu Wuyi, dengan bunga mirip peony dan manis yang bulat.",
+      "oneLine": "Kultivar beraroma tinggi hasil persilangan Tie Guan Yin dan Huang Dan — dibuat dengan metode teh batu Wuyi, dengan bunga mirip peony dan manis yang bulat.",
       "oxidation": "50%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4213,7 +4213,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-beidou": {
       "name": "Bei Dou",
-      "oneLine": "Teh batu Wuyi yang dikenal sebagai garis keturunan dari kelompok semak induk Da Hong Pao, berpusat pada body tebal, rasa batu yang dalam, dan akhir panggang yang panjang.",
+      "oneLine": "Teh batu Wuyi yang dikenal sebagai garis keturunan dari kelompok semak induk Da Hong Pao — berpusat pada body tebal, rasa batu yang dalam, dan akhir panggang yang panjang.",
       "oxidation": "55%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4229,7 +4229,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-qidan": {
       "name": "Qi Dan",
-      "oneLine": "Teh batu Wuyi yang dibahas sebagai garis tunggal dari kelompok semak induk Da Hong Pao, berpusat pada keseimbangan bunga, mineral batu, dan manis yang tebal.",
+      "oneLine": "Teh batu Wuyi yang dibahas sebagai garis tunggal dari kelompok semak induk Da Hong Pao — berpusat pada keseimbangan bunga, mineral batu, dan manis yang tebal.",
       "oxidation": "55%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4245,7 +4245,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-queshe": {
       "name": "Que She (Wuyi)",
-      "oneLine": "Teh batu Wuyi semak bernama tradisional berdaun kecil runcing dan bertunas sangat lambat, oolong panggang yang berbeda dari teh hijau jakseol Korea.",
+      "oneLine": "Teh batu Wuyi semak bernama tradisional berdaun kecil runcing dan bertunas sangat lambat — oolong panggang yang berbeda dari teh hijau jakseol Korea.",
       "oxidation": "50%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4261,7 +4261,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-ruixiang": {
       "name": "Rui Xiang",
-      "oneLine": "Teh batu Wuyi dari kultivar 305, dipilih dari keturunan Huang Jin Gui, dengan aroma bunga-buah manis di atas nuansa batu yang lembut.",
+      "oneLine": "Teh batu Wuyi dari kultivar 305, dipilih dari keturunan Huang Jin Gui — dengan aroma bunga-buah manis di atas nuansa batu yang lembut.",
       "oxidation": "50%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4277,7 +4277,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-dancong-jianghua": {
       "name": "Jiang Hua Xiang Dan Cong",
-      "oneLine": "Tipe aroma dan cong Phoenix yang ditandai aroma bunga jahe yang jernih dengan tepi hangat yang samar.",
+      "oneLine": "Tipe aroma dan cong Phoenix — ditandai aroma bunga jahe yang jernih dengan tepi hangat yang samar.",
       "oxidation": "45%",
       "ratioNote": "6 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4293,7 +4293,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-dancong-xuepian": {
       "name": "Xue Pian Dan Cong",
-      "oneLine": "Nama musiman untuk dan cong Phoenix yang dibuat dari daun musim dingin setelah Awal Musim Dingin, ditandai aroma tinggi dan rasa yang ringan.",
+      "oneLine": "Nama musiman untuk dan cong Phoenix yang dibuat dari daun musim dingin setelah Awal Musim Dingin — ditandai aroma tinggi dan rasa yang ringan.",
       "oxidation": "40%",
       "ratioNote": "6 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -4309,7 +4309,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-georgian-amber": {
       "name": "Teh Amber Georgia",
-      "oneLine": "Teh modern teroksidasi sebagian dari daun Georgia barat, ditandai cairan amber dan rasa manis seperti madu.",
+      "oneLine": "Teh modern teroksidasi sebagian dari daun Georgia barat — ditandai cairan amber dan rasa manis seperti madu.",
       "oxidation": "55%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduh",
@@ -4325,7 +4325,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-gangkou": {
       "name": "Gang Kou Cha",
-      "oneLine": "Oolong dataran rendah dari desa Gangkou di ujung selatan Taiwan, ditandai rasa manis yang kembali setelah pahit dan sangrai panggang.",
+      "oneLine": "Oolong dataran rendah dari desa Gangkou di ujung selatan Taiwan — ditandai rasa manis yang kembali setelah pahit dan sangrai panggang.",
       "oxidation": "50%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -4341,7 +4341,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-guranse": {
       "name": "Guranse Nepal Oolong",
-      "oneLine": "Teh daun teroksidasi sebagian dari perkebunan Guranse di Dhankuta, Nepal, dengan bunga, buah seperti muscat, dan rasa manis madu dalam garis yang jernih.",
+      "oneLine": "Teh daun teroksidasi sebagian dari perkebunan Guranse di Dhankuta — Nepal, dengan bunga, buah seperti muscat, dan rasa manis madu dalam garis yang jernih.",
       "oxidation": "40%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduh",
@@ -4357,7 +4357,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-baiyaqilan": {
       "name": "Bai Ya Qi Lan",
-      "oneLine": "Oolong kultivar dari Pinghe di Fujian, dinamai dari kuncupnya yang hijau keputihan dan aroma anggrek, jernih dan manis.",
+      "oneLine": "Oolong kultivar dari Pinghe di Fujian — dinamai dari kuncupnya yang hijau keputihan dan aroma anggrek, jernih dan manis.",
       "oxidation": "35%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -4373,7 +4373,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-jianou": {
       "name": "Jian'ou Oolong",
-      "oneLine": "Oolong regional dari Jian'ou di Fujian utara, dengan rasa panggang biji-bijian sangrai, catatan bunga dan buah, serta badan yang tebal.",
+      "oneLine": "Oolong regional dari Jian'ou di Fujian utara — dengan rasa panggang biji-bijian sangrai, catatan bunga dan buah, serta badan yang tebal.",
       "oxidation": "55%",
       "ratioNote": "7 g untuk 110 ml dalam gaiwan",
       "rounds": "8–10 kali seduh",
@@ -4389,7 +4389,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-gaba": {
       "name": "Teh Hijau GABA",
-      "oneLine": "Teh hijau yang GABA-nya ditingkatkan dengan perlakuan anaerob nitrogen, dengan aroma rumput, keasaman lembut, dan rasa manis bulat.",
+      "oneLine": "Teh hijau yang GABA-nya ditingkatkan dengan perlakuan anaerob nitrogen — dengan aroma rumput, keasaman lembut, dan rasa manis bulat.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4405,7 +4405,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-bancha": {
       "name": "Bancha",
-      "oneLine": "Teh hijau sehari-hari Jepang dari daun besar yang dipetik terlambat, ringan dan panggang di samping makanan.",
+      "oneLine": "Teh hijau sehari-hari Jepang dari daun besar yang dipetik terlambat — ringan dan panggang di samping makanan.",
       "oxidation": "0%",
       "ratioNote": "4 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4421,7 +4421,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-kukicha": {
       "name": "Kukicha",
-      "oneLine": "Teh hijau Jepang yang dibuat dari batang, bukan daun, dengan sedikit sepat dan rasa manis lembut seperti krim.",
+      "oneLine": "Teh hijau Jepang yang dibuat dari batang, bukan daun — dengan sedikit sepat dan rasa manis lembut seperti krim.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4437,7 +4437,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-dianlv": {
       "name": "Dian Lv",
-      "oneLine": "Nama umum untuk teh hijau dari bahan daun besar Yunnan, dengan badan tebal dan aroma rumput-bunga yang dalam.",
+      "oneLine": "Nama umum untuk teh hijau dari bahan daun besar Yunnan — dengan badan tebal dan aroma rumput-bunga yang dalam.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4453,7 +4453,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-zijuan-taiwan": {
       "name": "Taiwan Zi Juan Green",
-      "oneLine": "Teh hijau yang ditanam di Taiwan dari kultivar Zi Juan hasil pemuliaan Yunnan, dengan daun ungu, aroma bunga, dan sentuhan buah.",
+      "oneLine": "Teh hijau yang ditanam di Taiwan dari kultivar Zi Juan hasil pemuliaan Yunnan — dengan daun ungu, aroma bunga, dan sentuhan buah.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4533,7 +4533,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-kaga-boucha": {
       "name": "Kaga Boucha",
-      "oneLine": "Teh daerah Ishikawa yang dibuat dengan memanggang batang, bukan daun, dengan aroma panggang dan rasa manis yang lembut.",
+      "oneLine": "Teh daerah Ishikawa yang dibuat dengan memanggang batang — bukan daun, dengan aroma panggang dan rasa manis yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4549,7 +4549,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jingshan": {
       "name": "Jingshan Chan Cha",
-      "oneLine": "Teh hijau yang membawa tradisi Chan dari Kuil Jingshan dekat Hangzhou, dengan aroma rumput yang jernih dan rasa manis yang lembut.",
+      "oneLine": "Teh hijau yang membawa tradisi Chan dari Kuil Jingshan dekat Hangzhou — dengan aroma rumput yang jernih dan rasa manis yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4565,7 +4565,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tianzun-gongya": {
       "name": "Tianzun Gongya",
-      "oneLine": "Teh hijau kuncup muda dari Tianzun Rock di Tonglu, Zhejiang, dengan aroma tinggi yang bersih dan rasa manis yang lembut.",
+      "oneLine": "Teh hijau kuncup muda dari Tianzun Rock di Tonglu — Zhejiang, dengan aroma tinggi yang bersih dan rasa manis yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -4581,7 +4581,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-kolkhida": {
       "name": "Kolkhida Georgian Green",
-      "oneLine": "Teh hijau Georgia dari dataran Kolkheti di Laut Hitam, dengan rumput lembut dan kecerahan mirip jeruk.",
+      "oneLine": "Teh hijau Georgia dari dataran Kolkheti di Laut Hitam — dengan rumput lembut dan kecerahan mirip jeruk.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -4597,7 +4597,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-trasen": {
       "name": "West Lake Lotus Tea",
-      "oneLine": "Teh beraroma Vietnam: teh hijau yang diberi aroma benang sari teratai Bach Diep dari Danau Barat di Hanoi, harum lembut.",
+      "oneLine": "Teh beraroma Vietnam — teh hijau yang diberi aroma benang sari teratai Bach Diep dari Danau Barat di Hanoi, harum lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -4613,7 +4613,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-ankang": {
       "name": "Teh Hijau Ankang Kaya Selenium",
-      "oneLine": "Teh hijau dari tanah kaya selenium di Ankang, Shaanxi, dengan aroma jernih dan rasa manis yang lembut.",
+      "oneLine": "Teh hijau dari tanah kaya selenium di Ankang — Shaanxi, dengan aroma jernih dan rasa manis yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4629,7 +4629,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-baojing-huangjin": {
       "name": "Bao Jing Huang Jin Cha",
-      "oneLine": "Teh hijau dari kultivar Huangjin asal Baojing, Hunan, dengan umami dan rasa manis yang menonjol pada pucuk awal musim semi.",
+      "oneLine": "Teh hijau dari kultivar Huangjin asal Baojing, Hunan — dengan umami dan rasa manis yang menonjol pada pucuk awal musim semi.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4645,7 +4645,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-fenggang": {
       "name": "Teh Seng-Selenium Fenggang",
-      "oneLine": "Teh hijau dari Fenggang, Guizhou, dinamai menurut tanah seng-seleniumnya, dengan rasa dataran tinggi yang jernih dan lembut.",
+      "oneLine": "Teh hijau dari Fenggang, Guizhou, dinamai menurut tanah seng-seleniumnya — dengan rasa dataran tinggi yang jernih dan lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4661,7 +4661,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-guzhang-maojian": {
       "name": "Gu Zhang Mao Jian",
-      "oneLine": "Teh hijau Maojian dari Guzhang di Pegunungan Wuling, Hunan, dengan pucuk berbulu halus, aroma jernih, dan umami.",
+      "oneLine": "Teh hijau Maojian dari Guzhang di Pegunungan Wuling — Hunan, dengan pucuk berbulu halus, aroma jernih, dan umami.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4677,7 +4677,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-guiding-yunwu": {
       "name": "Guiding Yun Wu",
-      "oneLine": "Teh hijau dari Yunwu Shan, Guiding, Guizhou, daerah asal tercatat sebagai teh upeti dengan aroma jernih dan manis lembut.",
+      "oneLine": "Teh hijau dari Yunwu Shan, Guiding, Guizhou — daerah asal tercatat sebagai teh upeti dengan aroma jernih dan manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4693,7 +4693,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-hainan": {
       "name": "Teh Hijau Hainan",
-      "oneLine": "Teh hijau dari sekitar Wuzhishan di Hainan yang tropis, dengan aroma rumput daun besar yang tegas dan rasa yang mantap.",
+      "oneLine": "Teh hijau dari sekitar Wuzhishan di Hainan yang tropis — dengan aroma rumput daun besar yang tegas dan rasa yang mantap.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4709,7 +4709,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-mengding-shihua": {
       "name": "Meng Ding Shi Hua",
-      "oneLine": "Teh hijau pucuk pipih dari Gunung Mengding, Sichuan, dengan bulu halus keperakan, aroma jernih, dan manis lembut.",
+      "oneLine": "Teh hijau pucuk pipih dari Gunung Mengding, Sichuan — dengan bulu halus keperakan, aroma jernih, dan manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -4741,7 +4741,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-yabao": {
       "name": "Ya Bao",
-      "oneLine": "Pucuk dorman musim dingin kering dari pohon teh Yunnan, dengan nuansa pinus, resin, dan madu serta rasa sepat yang sangat sedikit.",
+      "oneLine": "Pucuk dorman musim dingin kering dari pohon teh Yunnan — dengan nuansa pinus, resin, dan madu serta rasa sepat yang sangat sedikit.",
       "oxidation": "5%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "4–6 seduhan",
@@ -4757,7 +4757,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-zijuan": {
       "name": "Teh Putih Zi Juan",
-      "oneLine": "Teh putih dari Zi Juan, kultivar hasil pemuliaan Yunnan dengan pucuk dan daun ungu, menampilkan aroma bunga dan buah mirip anggur.",
+      "oneLine": "Teh putih dari Zi Juan, kultivar hasil pemuliaan Yunnan dengan pucuk dan daun ungu — menampilkan aroma bunga dan buah mirip anggur.",
       "oxidation": "8%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–5 seduhan",
@@ -4773,7 +4773,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-ceylon-silver-tips": {
       "name": "Ceylon Silver Tips",
-      "oneLine": "Teh putih Sri Lanka yang hanya terbuat dari kuncup, dengan aroma madu dan bunga yang jernih serta hampir tanpa rasa sepat.",
+      "oneLine": "Teh putih Sri Lanka yang hanya terbuat dari kuncup — dengan aroma madu dan bunga yang jernih serta hampir tanpa rasa sepat.",
       "oxidation": "5%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali penyeduhan",
@@ -4789,7 +4789,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-malawi-antlers": {
       "name": "Malawi Satemwa Antlers White",
-      "oneLine": "Teh putih dari batang muda dan kuncup dari Perkebunan Satemwa di Malawi, dengan madu, rasa manis seperti vanila, dan aroma kayu.",
+      "oneLine": "Teh putih dari batang muda dan kuncup dari Perkebunan Satemwa di Malawi — dengan madu, rasa manis seperti vanila, dan aroma kayu.",
       "oxidation": "8%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–5 kali penyeduhan",
@@ -4805,7 +4805,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-suoi-giang": {
       "name": "Suoi Giang Wild Silver Tips",
-      "oneLine": "Teh putih dari kuncup pohon tua Shan Tuyet di dataran tinggi Suoi Giang, Vietnam, dengan aroma bunga liar dan rasa manis yang perlahan terbangun.",
+      "oneLine": "Teh putih dari kuncup pohon tua Shan Tuyet di dataran tinggi Suoi Giang — Vietnam, dengan aroma bunga liar dan rasa manis yang perlahan terbangun.",
       "oxidation": "5%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–5 kali penyeduhan",
@@ -4821,7 +4821,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-chenpi": {
       "name": "Chen Pi White Tea",
-      "oneLine": "Campuran kulit jeruk mandarin yang sudah dituakan dan teh putih, diseduh bersama sehingga aroma kulit yang cerah tumpang tindih dengan rasa manis teh putih. Foto menunjukkan gaya kue mini padat kecil; teh ini juga dibuat lepas tanpa pemadatan, tetapi foto kue padat sengaja digunakan di sini.",
+      "oneLine": "Campuran kulit jeruk mandarin yang sudah dituakan dan teh putih, diseduh bersama sehingga aroma kulit yang cerah tumpang tindih dengan rasa manis teh putih. Foto menunjukkan gaya kue mini padat kecil — teh ini juga dibuat lepas tanpa pemadatan, tetapi foto kue padat sengaja digunakan di sini.",
       "oxidation": "10%",
       "ratioNote": "4 g untuk 200 ml",
       "rounds": "3–5 kali penyeduhan",
@@ -4837,7 +4837,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-dongpian": {
       "name": "Dong Pian",
-      "oneLine": "Teh putih Fujian dari daun yang dipetik di musim dingin, dilayukan dan dikeringkan, memberikan rasa manis bulat dan dalam dari daun kasar.",
+      "oneLine": "Teh putih Fujian dari daun yang dipetik di musim dingin — dilayukan dan dikeringkan, memberikan rasa manis bulat dan dalam dari daun kasar.",
       "oxidation": "10%",
       "ratioNote": "4 g untuk 200 ml",
       "rounds": "3–5 kali penyeduhan",
@@ -4853,7 +4853,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-hadong": {
       "name": "Hadong Hwangcha",
-      "oneLine": "Teh kuning teroksidasi Korea dari Hadong di bawah Jirisan, dengan biji-bijian panggang, rasa manis bulat, dan rasa sepat rendah.",
+      "oneLine": "Teh kuning teroksidasi Korea dari Hadong di bawah Jirisan — dengan biji-bijian panggang, rasa manis bulat, dan rasa sepat rendah.",
       "oxidation": "15%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali penyeduhan",
@@ -4869,7 +4869,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-mogan-huangya": {
       "name": "Mo Gan Huang Ya",
-      "oneLine": "Teh kuning dari kuncup dari sekitar Gunung Mogan, Zhejiang, yang dikuningkan menjadi seduhan keemasan dengan rasa manis kastanye dan jagung serta bunga yang tenang.",
+      "oneLine": "Teh kuning dari kuncup dari sekitar Gunung Mogan, Zhejiang — yang dikuningkan menjadi seduhan keemasan dengan rasa manis kastanye dan jagung serta bunga yang tenang.",
       "oxidation": "10%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali penyeduhan",
@@ -4885,7 +4885,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-zijuan": {
       "name": "Zi Juan Black Tea",
-      "oneLine": "Teh hitam dari daun ungu kultivar Zijuan Yunnan, dengan kulit anggur, bunga, dan rasa manis yang sedikit asam.",
+      "oneLine": "Teh hitam dari daun ungu kultivar Zijuan Yunnan — dengan kulit anggur, bunga, dan rasa manis yang sedikit asam.",
       "oxidation": "90%",
       "ratioNote": "5 g untuk 100 ml",
       "rounds": "5–7 kali penyeduhan",
@@ -5013,7 +5013,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-nuomixiang": {
       "name": "Nuo Mi Xiang Pu'er",
-      "oneLine": "Pu'er matang Yunnan dengan tambahan daun nuo mi xiang pemberi aroma; aroma beras ketan di atas kemanisan lembut teh matang.",
+      "oneLine": "Pu'er matang Yunnan dengan tambahan daun nuo mi xiang pemberi aroma — aroma beras ketan di atas kemanisan lembut teh matang.",
       "oxidation": "Pascafermentasi · matang",
       "ratioNote": "7 g untuk 100 ml, satu kali bilasan",
       "rounds": "6–8 kali seduhan",
@@ -5029,7 +5029,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-laochatou": {
       "name": "Lao Cha Tou",
-      "oneLine": "Gumpalan yang terbentuk alami dari fermentasi tumpukan pu'er matang, membuka perlahan dengan kemanisan pekat yang tahan lama.",
+      "oneLine": "Gumpalan yang terbentuk alami dari fermentasi tumpukan pu'er matang — membuka perlahan dengan kemanisan pekat yang tahan lama.",
       "oxidation": "Pascafermentasi · matang",
       "ratioNote": "7 g untuk 100 ml, satu kali bilasan",
       "rounds": "8–10 kali seduhan",
@@ -5045,7 +5045,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-huangpian": {
       "name": "Huang Pian",
-      "oneLine": "Daun besar yang matang dari penyortiran pu'er, dengan rasa pahit rendah dan kemanisan penuh yang tahan lama.",
+      "oneLine": "Daun besar yang matang dari penyortiran pu'er — dengan rasa pahit rendah dan kemanisan penuh yang tahan lama.",
       "oxidation": "Pascafermentasi · mentah",
       "ratioNote": "7 g untuk 100 ml, satu kali bilasan",
       "rounds": "8–10 kali seduhan",
@@ -5061,7 +5061,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-xiaoqinggan": {
       "name": "Xiao Qing Gan",
-      "oneLine": "Pu'er matang Yunnan yang dimasukkan ke dalam jeruk mandarin kecil hijau Xinhui dan dikeringkan; aroma kulit cerah di atas kemanisan teh matang.",
+      "oneLine": "Pu'er matang Yunnan yang dimasukkan ke dalam jeruk mandarin kecil hijau Xinhui dan dikeringkan — aroma kulit cerah di atas kemanisan teh matang.",
       "oxidation": "Pascafermentasi · matang",
       "ratioNote": "Satu buah (sekitar 7 g) untuk 200 ml, satu kali bilasan",
       "rounds": "6–8 kali seduhan",
@@ -5077,7 +5077,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-goishicha": {
       "name": "Goishicha",
-      "oneLine": "Teh pascafermentasi dari Otoyo, Kochi, dibuat dengan fermentasi jamur lalu asam laktat, asam lembut dan halus.",
+      "oneLine": "Teh pascafermentasi dari Otoyo, Kochi — dibuat dengan fermentasi jamur lalu asam laktat, asam lembut dan halus.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -5093,7 +5093,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-liuan": {
       "name": "Liu An Hei Cha",
-      "oneLine": "Teh hitam Anhui yang dituakan dalam keranjang bambu, dalam dan lembut, yang nama dagangnya perlu diperiksa asal-usulnya dengan cermat.",
+      "oneLine": "Teh hitam Anhui yang dituakan dalam keranjang bambu — dalam dan lembut, yang nama dagangnya perlu diperiksa asal-usulnya dengan cermat.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 150 ml",
       "rounds": "6 seduhan atau lebih",
@@ -5109,7 +5109,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-ancha": {
       "name": "An Cha",
-      "oneLine": "Teh hitam dari daerah Luxi di Qimen, dituakan dalam keranjang berlapis daun bambu sedge dengan aroma mirip pinang dan manis lembut.",
+      "oneLine": "Teh hitam dari daerah Luxi di Qimen — dituakan dalam keranjang berlapis daun bambu sedge dengan aroma mirip pinang dan manis lembut.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 150 ml",
       "rounds": "6 seduhan atau lebih",
@@ -5125,7 +5125,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-deang-suancha": {
       "name": "De'ang Suan Cha",
-      "oneLine": "Teh fermentasi asam laktat masyarakat De'ang di Yunnan, difermentasi terkubur dalam tabung bambu, diseduh untuk diminum sekaligus dimakan sebagai hidangan.",
+      "oneLine": "Teh fermentasi asam laktat masyarakat De'ang di Yunnan — difermentasi terkubur dalam tabung bambu, diseduh untuk diminum sekaligus dimakan sebagai hidangan.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 300 ml",
       "rounds": "2–3 seduhan",
@@ -5141,7 +5141,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-heizhuan": {
       "name": "Hei Zhuan",
-      "oneLine": "Teh hitam Anhua dari Hunan yang ditekan menjadi bata, dengan asap pinus, manis mirip kurma, dan tubuh yang berat.",
+      "oneLine": "Teh hitam Anhua dari Hunan yang ditekan menjadi bata — dengan asap pinus, manis mirip kurma, dan tubuh yang berat.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 150 ml",
       "rounds": "6 seduhan atau lebih",
@@ -5157,7 +5157,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-qujiang-baopian": {
       "name": "Qu Jiang Bao Pian",
-      "oneLine": "Teh hitam lembaran tipis dari Qujiang di Hunan, disebut dalam catatan Dinasti Tang dan Lima Dinasti, dengan asap pinus ringan dan manis lembut.",
+      "oneLine": "Teh hitam lembaran tipis dari Qujiang di Hunan — disebut dalam catatan Dinasti Tang dan Lima Dinasti, dengan asap pinus ringan dan manis lembut.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 150 ml",
       "rounds": "6 seduhan atau lebih",
@@ -5173,7 +5173,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-buckwheat": {
       "name": "Buckwheat Tea",
-      "oneLine": "Seduhan biji buckwheat sangrai, ditandai aroma biji-bijian gurih dan manis di balik pahit ringan.",
+      "oneLine": "Seduhan biji buckwheat sangrai — ditandai aroma biji-bijian gurih dan manis di balik pahit ringan.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "5 g untuk 300 ml",
       "rounds": "3–4 seduhan",
@@ -5189,7 +5189,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-laoyingcha": {
       "name": "Lao Ying Cha",
-      "oneLine": "Teh pengganti dari Tiongkok barat daya yang terbuat dari daun Litsea, ditandai aroma sejuk dan manis yang panjang.",
+      "oneLine": "Teh pengganti dari Tiongkok barat daya yang terbuat dari daun Litsea — ditandai aroma sejuk dan manis yang panjang.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "3 g untuk 300 ml",
       "rounds": "3–4 seduhan",
@@ -5221,7 +5221,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-baisha": {
       "name": "Baisha Green Tea",
-      "oneLine": "Teh hijau yang ditanam di bawah matahari tropis Hainan, dengan rasa berani dan manis kembali yang jernih.",
+      "oneLine": "Teh hijau yang ditanam di bawah matahari tropis Hainan — dengan rasa berani dan manis kembali yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -5237,7 +5237,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-bashan-queshe": {
       "name": "Bashan Queshe",
-      "oneLine": "Teh terkenal Sichuan yang dibuat dari kuncup muda kecil dan pipih berbentuk lidah burung pipit.",
+      "oneLine": "Teh terkenal Sichuan — dibuat dari kuncup muda kecil dan pipih berbentuk lidah burung pipit.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -5253,7 +5253,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-banan-yinzhen": {
       "name": "Banan Yinzhen",
-      "oneLine": "Teh hijau Chongqing dari Banan, dibuat sebagai pucuk berbentuk jarum berbulu halus keperakan.",
+      "oneLine": "Teh hijau Chongqing dari Banan — dibuat sebagai pucuk berbentuk jarum berbulu halus keperakan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5269,7 +5269,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-baohong": {
       "name": "Baohong Tea",
-      "oneLine": "Teh hijau berdaun kecil hingga sedang dari Gunung Baohong, Yiliang, Yunnan, dengan catatan teh persembahan pada masa Ming-Qing.",
+      "oneLine": "Teh hijau berdaun kecil hingga sedang dari Gunung Baohong — Yiliang, Yunnan, dengan catatan teh persembahan pada masa Ming-Qing.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5285,7 +5285,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-changshan-yinhao": {
       "name": "Changshan Yinhao",
-      "oneLine": "Teh hijau Zhejiang dari Changshan dengan bulu halus keperakan yang mencolok dan rasa jernih yang segar.",
+      "oneLine": "Teh hijau Zhejiang dari Changshan — dengan bulu halus keperakan yang mencolok dan rasa jernih yang segar.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5301,7 +5301,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-cangshan-xuelv": {
       "name": "Cangshan Xuelv",
-      "oneLine": "Teh hijau hongqing berdaun besar dari kaki Gunung Cangshan di Dali, dengan bulu halus seperti salju dan aroma yang kaya.",
+      "oneLine": "Teh hijau hongqing berdaun besar dari kaki Gunung Cangshan di Dali — dengan bulu halus seperti salju dan aroma yang kaya.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5317,7 +5317,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-caihua-maojian": {
       "name": "Caihua Maojian",
-      "oneLine": "Teh hijau gaya Maojian dari Caihua di Wufeng, Hubei, dengan aroma jernih dan manis yang kembali.",
+      "oneLine": "Teh hijau gaya Maojian dari Caihua di Wufeng — Hubei, dengan aroma jernih dan manis yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5333,7 +5333,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-duobei": {
       "name": "Duobei Tea",
-      "oneLine": "Teh hijau dataran tinggi Guizhou: aroma rumput yang dalam, rasa sepat yang jernih, lalu manis yang kembali.",
+      "oneLine": "Teh hijau dataran tinggi Guizhou — aroma rumput yang dalam, rasa sepat yang jernih, lalu manis yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5349,7 +5349,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-dali-gantong": {
       "name": "Dali Gantong Tea",
-      "oneLine": "Teh hijau dari sekitar Kuil Gantong di Dali, Yunnan, dengan nuansa bunga dan akhir rasa yang panjang.",
+      "oneLine": "Teh hijau dari sekitar Kuil Gantong di Dali — Yunnan, dengan nuansa bunga dan akhir rasa yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5365,7 +5365,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-dingjun-mingmei": {
       "name": "Dingjun Mingmei",
-      "oneLine": "Teh hijau Hanzhong, Shaanxi, dengan daun melengkung seperti alis dan aroma kastanye.",
+      "oneLine": "Teh hijau Hanzhong, Shaanxi — dengan daun melengkung seperti alis dan aroma kastanye.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5381,7 +5381,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-dinggudafang": {
       "name": "Dinggu Dafang",
-      "oneLine": "Mutu tertinggi dari keluarga Dafang Anhui, ditekan pipih dan disangrai di wajan.",
+      "oneLine": "Mutu tertinggi dari keluarga Dafang Anhui — ditekan pipih dan disangrai di wajan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5397,7 +5397,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-fulaiqing": {
       "name": "Fulaiqing",
-      "oneLine": "Teh hijau Shandong utara: daun tebal, aroma panggang, dan daya tahan seduhan.",
+      "oneLine": "Teh hijau Shandong utara — daun tebal, aroma panggang, dan daya tahan seduhan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -5413,7 +5413,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-fuyao-xianzhi": {
       "name": "Fuyao Xianzhi",
-      "oneLine": "Teh hijau dari pegunungan Yaoli di Fuliang, Jiangxi, dengan aroma bunga yang jernih, rasa manis lembut, dan akhir rasa yang bersih.",
+      "oneLine": "Teh hijau dari pegunungan Yaoli di Fuliang, Jiangxi — dengan aroma bunga yang jernih, rasa manis lembut, dan akhir rasa yang bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5429,7 +5429,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-guiding-xueya": {
       "name": "Guiding Xueya",
-      "oneLine": "Teh hijau dari kuncup muda berbulu halus di Gunung Yunwu, Guiding, Guizhou, dengan rasa manis jernih dan tekstur lembut.",
+      "oneLine": "Teh hijau dari kuncup muda berbulu halus di Gunung Yunwu — Guiding, Guizhou, dengan rasa manis jernih dan tekstur lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5445,7 +5445,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-guzhu-zisun": {
       "name": "Guzhu Zisun",
-      "oneLine": "Teh hijau dari Gunung Guzhu, Changxing, Zhejiang, dengan pucuk muda keunguan, aroma jernih mirip anggrek, dan rasa manis akhir yang panjang.",
+      "oneLine": "Teh hijau dari Gunung Guzhu, Changxing, Zhejiang — dengan pucuk muda keunguan, aroma jernih mirip anggrek, dan rasa manis akhir yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5461,7 +5461,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-gaoqiao-yinfeng": {
       "name": "Puncak Perak Gaoqiao",
-      "oneLine": "Teh hijau Hunan dari Gaoqiao, dengan pucuk mirip jarum dalam bulu halus perak yang tegak, aroma tinggi yang jernih, dan rasa manis lembut.",
+      "oneLine": "Teh hijau Hunan dari Gaoqiao — dengan pucuk mirip jarum dalam bulu halus perak yang tegak, aroma tinggi yang jernih, dan rasa manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5477,7 +5477,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-gelao-yucui": {
       "name": "Gelao Yucui",
-      "oneLine": "Teh hijau pipih dari daerah pegunungan Gelao di Daozhen, Guizhou, dengan daun berwarna giok, aroma rumput pegunungan, dan rasa manis lembut.",
+      "oneLine": "Teh hijau pipih dari daerah pegunungan Gelao di Daozhen — Guizhou, dengan daun berwarna giok, aroma rumput pegunungan, dan rasa manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5493,7 +5493,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-huanggangshan-yulv": {
       "name": "Huanggangshan Yulv",
-      "oneLine": "Teh hijau gunung tinggi dari lereng Gunung Huanggang di Jiangxi, dengan air seduhan berwarna giok dan aroma hijau jernih yang bertahan lama.",
+      "oneLine": "Teh hijau gunung tinggi dari lereng Gunung Huanggang di Jiangxi — dengan air seduhan berwarna giok dan aroma hijau jernih yang bertahan lama.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5509,7 +5509,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-hongan-laojunmei": {
       "name": "Hong'an Laojunmei",
-      "oneLine": "Teh hijau dari kaki bukit Dabie di Hong'an, Hubei, dengan daun ramping mirip jarum, aroma hijau jernih, dan rasa manis penuh.",
+      "oneLine": "Teh hijau dari kaki bukit Dabie di Hong'an, Hubei — dengan daun ramping mirip jarum, aroma hijau jernih, dan rasa manis penuh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5525,7 +5525,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jietan-green": {
       "name": "Teh Hijau Jietan",
-      "oneLine": "Teh terkenal bersejarah dari Gunung Jietan di Yuanling, Hunan, dengan aroma kacang kastanye dan rasa manis kembali yang panjang.",
+      "oneLine": "Teh terkenal bersejarah dari Gunung Jietan di Yuanling — Hunan, dengan aroma kacang kastanye dan rasa manis kembali yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduh",
@@ -5541,7 +5541,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jiangshan-lvmudan": {
       "name": "Peony Hijau Jiangshan",
-      "oneLine": "Teh hijau dari jajaran Xianxia di Jiangshan, Zhejiang, yang pucuknya membuka seperti peony di dalam air, dengan aroma jernih.",
+      "oneLine": "Teh hijau dari jajaran Xianxia di Jiangshan, Zhejiang — yang pucuknya membuka seperti peony di dalam air, dengan aroma jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduh",
@@ -5557,7 +5557,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jiukeng": {
       "name": "Teh Jiukeng",
-      "oneLine": "Teh terkenal bersejarah dari Jiukeng di Chun'an, Zhejiang, dengan aroma hijau rapi, rasa manis lembut, dan statusnya sebagai kampung halaman kultivar Jiukeng.",
+      "oneLine": "Teh terkenal bersejarah dari Jiukeng di Chun'an, Zhejiang — dengan aroma hijau rapi, rasa manis lembut, dan statusnya sebagai kampung halaman kultivar Jiukeng.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5573,7 +5573,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jiuhua-focha": {
       "name": "Teh Buddha Jiuhua",
-      "oneLine": "Teh hijau dari Gunung Jiuhua, Anhui, dibuat dalam bentuk pipih lurus dan batang, dengan aroma bunga, jernih, atau kastanye serta rasa manis yang bersih.",
+      "oneLine": "Teh hijau dari Gunung Jiuhua, Anhui, dibuat dalam bentuk pipih lurus dan batang — dengan aroma bunga, jernih, atau kastanye serta rasa manis yang bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5589,7 +5589,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jingting-lvxue": {
       "name": "Salju Hijau Jingting",
-      "oneLine": "Teh hijau panggang dari Gunung Jingting, Xuancheng, Anhui, dinamai demikian karena kuncup berbulu halus yang melayang di cangkir seperti salju.",
+      "oneLine": "Teh hijau panggang dari Gunung Jingting, Xuancheng, Anhui — dinamai demikian karena kuncup berbulu halus yang melayang di cangkir seperti salju.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5605,7 +5605,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jingan-baicha": {
       "name": "Teh Hijau Daun Putih Jing'an",
-      "oneLine": "Teh hijau daun putih dari Jing'an, Jiangxi: disebut 'teh putih' karena daun musim seminya yang pucat, tetapi dibuat sebagai teh hijau.",
+      "oneLine": "Teh hijau daun putih dari Jing'an, Jiangxi — disebut 'teh putih' karena daun musim seminya yang pucat, tetapi dibuat sebagai teh hijau.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5621,7 +5621,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jingxian-lanxiang": {
       "name": "Teh Aroma Anggrek Jingxian",
-      "oneLine": "Teh hijau dari Kabupaten Jing, Anhui, dinamai demikian karena aroma anggrek alami daunnya dan dibentuk seperti bilah gunting sulam.",
+      "oneLine": "Teh hijau dari Kabupaten Jing, Anhui — dinamai demikian karena aroma anggrek alami daunnya dan dibentuk seperti bilah gunting sulam.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5637,7 +5637,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jinshan-cuiya": {
       "name": "Jinshan Cuiya",
-      "oneLine": "Teh hijau pipih yang diciptakan di Zhenjiang, Jiangsu, pada 1980-an, dengan kuncup pipih lurus dan aroma jernih yang tinggi.",
+      "oneLine": "Teh hijau pipih yang diciptakan di Zhenjiang, Jiangsu — pada 1980-an, dengan kuncup pipih lurus dan aroma jernih yang tinggi.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5653,7 +5653,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jintan-queshe": {
       "name": "Lidah Burung Pipit Jintan",
-      "oneLine": "Teh hijau pipih sangrai wajan dari Jintan, Jiangsu, yang kuncup pipih kecilnya memberi aroma hijau jernih dan rasa manis lembut.",
+      "oneLine": "Teh hijau pipih sangrai wajan dari Jintan, Jiangsu — yang kuncup pipih kecilnya memberi aroma hijau jernih dan rasa manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5669,7 +5669,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-jinggang-cuilv": {
       "name": "Jinggang Cuilv",
-      "oneLine": "Teh hijau sangrai wajan dari Jinggangshan, Jiangxi, dengan untaian melengkung seperti kait, bulu halus yang tampak, aroma jernih, dan rasa manis lembut.",
+      "oneLine": "Teh hijau sangrai wajan dari Jinggangshan, Jiangxi — dengan untaian melengkung seperti kait, bulu halus yang tampak, aroma jernih, dan rasa manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5685,7 +5685,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-kaihua-longding": {
       "name": "Kaihua Longding",
-      "oneLine": "Teh hijau berbentuk jarum dari Kaihua, Zhejiang, dengan kuncup tegak, warna tiga hijau, dan aroma bunga jernih yang tinggi.",
+      "oneLine": "Teh hijau berbentuk jarum dari Kaihua, Zhejiang — dengan kuncup tegak, warna tiga hijau, dan aroma bunga jernih yang tinggi.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5701,7 +5701,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-kanghe": {
       "name": "Teh Kanghe",
-      "oneLine": "Teh hijau dari Kanghe, Heyuan, Guangdong, dengan aroma jernih berlapis sangrai, dan rasa bersih lembut dengan rasa manis yang kembali.",
+      "oneLine": "Teh hijau dari Kanghe, Heyuan, Guangdong — dengan aroma jernih berlapis sangrai, dan rasa bersih lembut dengan rasa manis yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduh",
@@ -5717,7 +5717,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-lanxi-maofeng": {
       "name": "Lanxi Maofeng",
-      "oneLine": "Teh hijau gaya Maofeng dari Lanxi, Zhejiang, dengan bentuk seperti anggrek, aroma anggrek manis, dan rasa manis segar.",
+      "oneLine": "Teh hijau gaya Maofeng dari Lanxi, Zhejiang — dengan bentuk seperti anggrek, aroma anggrek manis, dan rasa manis segar.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5733,7 +5733,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-leishan-yinqiu": {
       "name": "Teh Bola Perak Leishan",
-      "oneLine": "Teh hijau berbentuk bola dari Leishan, Guizhou; bola berbulu halus ini terbuka perlahan dengan aroma jernih dan rasa manis yang kembali.",
+      "oneLine": "Teh hijau berbentuk bola dari Leishan, Guizhou — bola berbulu halus ini terbuka perlahan dengan aroma jernih dan rasa manis yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–4 kali seduh",
@@ -5749,7 +5749,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-liping-queshe": {
       "name": "Lidah Burung Pipit Liping",
-      "oneLine": "Teh hijau pipih dari kuncup tunggal asal Liping, Guizhou, dengan kesegaran rumput yang jernih, bunga samar, dan manis ringan.",
+      "oneLine": "Teh hijau pipih dari kuncup tunggal asal Liping, Guizhou — dengan kesegaran rumput yang jernih, bunga samar, dan manis ringan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5765,7 +5765,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-lvyangchun": {
       "name": "Lvyangchun",
-      "oneLine": "Teh hijau musim semi dari Yizheng, Yangzhou, Jiangsu, yang daunnya tipis melengkung seperti tunas willow memberi aroma jernih dan kastanye dengan manis lembut.",
+      "oneLine": "Teh hijau musim semi dari Yizheng, Yangzhou, Jiangsu — yang daunnya tipis melengkung seperti tunas willow memberi aroma jernih dan kastanye dengan manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5781,7 +5781,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-magu": {
       "name": "Teh Magu",
-      "oneLine": "Teh hijau dari sekitar Gunung Magu, Nancheng, Jiangxi, dengan untaian rapat berbulu halus, aroma segar bersih, dan rasa lembut penuh.",
+      "oneLine": "Teh hijau dari sekitar Gunung Magu, Nancheng, Jiangxi — dengan untaian rapat berbulu halus, aroma segar bersih, dan rasa lembut penuh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–4 kali seduh",
@@ -5797,7 +5797,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-maoshan-changqing": {
       "name": "Maoshan Changqing",
-      "oneLine": "Teh hijau pipih dari kaki Gunung Mao, Jurong, Jiangsu, yang daunnya pipih lurus memberi aroma jernih dan bunga samar dengan manis bersih.",
+      "oneLine": "Teh hijau pipih dari kaki Gunung Mao, Jurong, Jiangsu — yang daunnya pipih lurus memberi aroma jernih dan bunga samar dengan manis bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5813,7 +5813,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-meitan-cuiya": {
       "name": "Meitan Cuiya",
-      "oneLine": "Teh hijau pipih dari kuncup pipih lurus asal Meitan, Guizhou, dengan aroma kastanye, kedalaman gurih kaya, dan manis lembut.",
+      "oneLine": "Teh hijau pipih dari kuncup pipih lurus asal Meitan — Guizhou, dengan aroma kastanye, kedalaman gurih kaya, dan manis lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5829,7 +5829,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-nanyue-yunwu": {
       "name": "Teh Awan-Kabut Nanyue",
-      "oneLine": "Teh hijau sangrai wajan dari Gunung Heng, Hunan, dengan aroma kastanye berlapis anggrek, seduhan jernih, dan manis kembali yang panjang.",
+      "oneLine": "Teh hijau sangrai wajan dari Gunung Heng, Hunan — dengan aroma kastanye berlapis anggrek, seduhan jernih, dan manis kembali yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–4 kali seduh",
@@ -5845,7 +5845,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-ningqiang-queshe": {
       "name": "Lidah Burung Pipit Ningqiang",
-      "oneLine": "Teh hijau sangrai wajan lidah burung pipit dari Ningqiang, Shaanxi, dengan aroma tinggi dan rasa lembut manis.",
+      "oneLine": "Teh hijau sangrai wajan lidah burung pipit dari Ningqiang — Shaanxi, dengan aroma tinggi dan rasa lembut manis.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5861,7 +5861,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-pingli-nuwa": {
       "name": "Teh Nuwa Pingli",
-      "oneLine": "Merek teh hijau dari Pingli, Shaanxi, dalam lini Yinfeng, Yunwu, dan Maojian, dengan aroma tinggi yang tahan lama.",
+      "oneLine": "Merek teh hijau dari Pingli, Shaanxi, dalam lini Yinfeng — Yunwu, dan Maojian, dengan aroma tinggi yang tahan lama.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5877,7 +5877,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-pingshui-rizhu": {
       "name": "Teh Rizhu Pingshui",
-      "oneLine": "Teh terkenal bersejarah dari Pingshui, Shaoxing, Zhejiang, digulung seperti kuncup dengan aroma kastanye dan manis panjang.",
+      "oneLine": "Teh terkenal bersejarah dari Pingshui, Shaoxing — Zhejiang, digulung seperti kuncup dengan aroma kastanye dan manis panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–4 kali seduh",
@@ -5893,7 +5893,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-pujiang-queshe": {
       "name": "Pujiang Sparrow Tongue",
-      "oneLine": "Teh hijau sangrai wajan berbentuk lidah burung pipit dari Pujiang, Sichuan, berwarna zamrud, beraroma tinggi, dan bercita rasa lembut serta menyegarkan.",
+      "oneLine": "Teh hijau sangrai wajan berbentuk lidah burung pipit dari Pujiang — Sichuan, berwarna zamrud, beraroma tinggi, dan bercita rasa lembut serta menyegarkan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5909,7 +5909,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-putuo-focha": {
       "name": "Putuo Buddha Tea",
-      "oneLine": "Teh hijau dari Gunung Putuo, Zhoushan, Zhejiang, berbentuk alis spiral melengkung, berbulu halus yang terlihat, dan bercita rasa bersih serta segar.",
+      "oneLine": "Teh hijau dari Gunung Putuo, Zhoushan, Zhejiang — berbentuk alis spiral melengkung, berbulu halus yang terlihat, dan bercita rasa bersih serta segar.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5925,7 +5925,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-qiandao-yuye": {
       "name": "Qiandao Jade Leaf",
-      "oneLine": "Teh hijau pipih dari sekitar Danau Qiandao, Chun'an, Zhejiang, dengan kuncup gemuk berbulu halus dan rasa gurih penuh yang lembut.",
+      "oneLine": "Teh hijau pipih dari sekitar Danau Qiandao, Chun'an — Zhejiang, dengan kuncup gemuk berbulu halus dan rasa gurih penuh yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5941,7 +5941,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-qingcheng-xueya": {
       "name": "Qingcheng Snow Bud",
-      "oneLine": "Teh hijau dari kuncup berbulu halus dari Gunung Qingcheng, Sichuan, dengan seduhan jernih, aroma tinggi, dan manis yang tertinggal.",
+      "oneLine": "Teh hijau dari kuncup berbulu halus dari Gunung Qingcheng — Sichuan, dengan seduhan jernih, aroma tinggi, dan manis yang tertinggal.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5957,7 +5957,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-quxiang-simian": {
       "name": "Quxiang Silk-Floss Tea",
-      "oneLine": "Teh hijau dari Zigui, Hubei, dengan untaian berbulu halus yang rapat dan anggun, aroma bunga yang bersih, dan rasa manis.",
+      "oneLine": "Teh hijau dari Zigui, Hubei — dengan untaian berbulu halus yang rapat dan anggun, aroma bunga yang bersih, dan rasa manis.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -5973,7 +5973,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-ruoyang-longzhen": {
       "name": "Ruoyang Longzhen",
-      "oneLine": "Teh hijau gunung pipih dari Wucheng, Jinhua, Zhejiang, dengan bentuk dan aroma daun bambu serta rasa manis yang penuh.",
+      "oneLine": "Teh hijau gunung pipih dari Wucheng, Jinhua, Zhejiang — dengan bentuk dan aroma daun bambu serta rasa manis yang penuh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -5989,7 +5989,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-rizhao": {
       "name": "Rizhao Green Tea",
-      "oneLine": "Teh hijau utara dari pesisir Shandong; daun tebalnya menghasilkan aroma kastanye dan gurih mendalam yang tahan diseduh berulang kali.",
+      "oneLine": "Teh hijau utara dari pesisir Shandong — daun tebalnya menghasilkan aroma kastanye dan gurih mendalam yang tahan diseduh berulang kali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -6005,7 +6005,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shuangjinglv": {
       "name": "Shuangjing Green",
-      "oneLine": "Teh bersejarah Jiangxi yang tercatat dalam literatur Song, dengan daun keriting berbulu halus dan cita rasa jernih yang tenang.",
+      "oneLine": "Teh bersejarah Jiangxi yang tercatat dalam literatur Song — dengan daun keriting berbulu halus dan cita rasa jernih yang tenang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -6021,7 +6021,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shuiman": {
       "name": "Shuiman Green Tea",
-      "oneLine": "Teh hijau berdaun besar dari dataran tinggi tropis Wuzhishan, Hainan, dengan aroma segar, manis jernih, dan akhir yang menyejukkan.",
+      "oneLine": "Teh hijau berdaun besar dari dataran tinggi tropis Wuzhishan — Hainan, dengan aroma segar, manis jernih, dan akhir yang menyejukkan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -6037,7 +6037,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shangrao-baimei": {
       "name": "Shangrao Baimei",
-      "oneLine": "Teh terkenal berbentuk alis dari Shangrao, Jiangxi; pucuk melengkung berbulu halus menghasilkan manis lembut yang jernih.",
+      "oneLine": "Teh terkenal berbentuk alis dari Shangrao, Jiangxi — pucuk melengkung berbulu halus menghasilkan manis lembut yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduh",
@@ -6053,7 +6053,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shaowu-suitong": {
       "name": "Teh Shaowu Suitong",
-      "oneLine": "Teh hijau dari Shaowu, Fujian; daun hijaunya yang halus dan rapi menghasilkan aroma jernih serta rasa penuh tetapi lembut.",
+      "oneLine": "Teh hijau dari Shaowu, Fujian — daun hijaunya yang halus dan rapi menghasilkan aroma jernih serta rasa penuh tetapi lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6069,7 +6069,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shengzhou-huibai": {
       "name": "Shengzhou Huibai",
-      "oneLine": "Teh hijau gulungan bulat dari Shengzhou, Zhejiang, dengan kilau seperti embun beku serta rasa kaya dan lembut.",
+      "oneLine": "Teh hijau gulungan bulat dari Shengzhou, Zhejiang — dengan kilau seperti embun beku serta rasa kaya dan lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6085,7 +6085,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shiqian-tai": {
       "name": "Teh Tai Shiqian",
-      "oneLine": "Teh hijau pipih dari kultivar lokal Tai di Shiqian, Guizhou, dengan aroma kastanye muda dan manis yang jernih.",
+      "oneLine": "Teh hijau pipih dari kultivar lokal Tai di Shiqian — Guizhou, dengan aroma kastanye muda dan manis yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6101,7 +6101,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-shucheng-xiaolanhua": {
       "name": "Shucheng Xiaolanhua",
-      "oneLine": "Teh hijau beraroma anggrek dari Shucheng, Anhui, yang kuncup dan daunnya yang menyatu menyerupai anggrek kecil.",
+      "oneLine": "Teh hijau beraroma anggrek dari Shucheng, Anhui — yang kuncup dan daunnya yang menyatu menyerupai anggrek kecil.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6117,7 +6117,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-songyang-yinhou": {
       "name": "Songyang Yinhou",
-      "oneLine": "Teh hijau dari Songyang, Zhejiang, dengan helai melengkung berbulu perak dan aroma kastanye yang kaya.",
+      "oneLine": "Teh hijau dari Songyang, Zhejiang — dengan helai melengkung berbulu perak dan aroma kastanye yang kaya.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6133,7 +6133,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tianmu-qingding": {
       "name": "Tianmu Qingding",
-      "oneLine": "Teh hijau gunung tinggi dari Gunung Tianmu, dengan helai lurus, aroma jernih atau bunga, serta manis segar yang lembut.",
+      "oneLine": "Teh hijau gunung tinggi dari Gunung Tianmu — dengan helai lurus, aroma jernih atau bunga, serta manis segar yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6149,7 +6149,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tianmuhu-baicha": {
       "name": "Teh Daun Putih Tianmuhu",
-      "oneLine": "Teh hijau daun putih dari Liyang, Jiangsu, ditandai rasa gurih, aroma kastanye, dan seduhan kuning angsa.",
+      "oneLine": "Teh hijau daun putih dari Liyang, Jiangsu — ditandai rasa gurih, aroma kastanye, dan seduhan kuning angsa.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6165,7 +6165,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tianzhu-jianhao": {
       "name": "Tianzhu Jianhao",
-      "oneLine": "Teh hijau kuncup pedang dari Gunung Tianzhu, Anhui, ditandai bulu putih dan aroma anggrek.",
+      "oneLine": "Teh hijau kuncup pedang dari Gunung Tianzhu — Anhui, ditandai bulu putih dan aroma anggrek.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6181,7 +6181,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-taishun-sanbeixiang": {
       "name": "Taishun Sanbeixiang",
-      "oneLine": "Teh hijau goreng wajan dari Taishun, Zhejiang, ditandai aroma bersih yang bertahan melalui beberapa seduhan.",
+      "oneLine": "Teh hijau goreng wajan dari Taishun, Zhejiang — ditandai aroma bersih yang bertahan melalui beberapa seduhan.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6197,7 +6197,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-taishan-nver": {
       "name": "Taishan Nver",
-      "oneLine": "Teh hijau utara dari kaki Gunung Tai, Shandong, ditandai aroma kastanye dan rasa penuh.",
+      "oneLine": "Teh hijau utara dari kaki Gunung Tai — Shandong, ditandai aroma kastanye dan rasa penuh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6213,7 +6213,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tongbai-yuye": {
       "name": "Tongbai Yuye",
-      "oneLine": "Teh hijau pipih dari Gunung Tongbai, Henan, yang menonjol dengan bentuk daun gioknya yang halus serta aroma kastanye dan anggrek.",
+      "oneLine": "Teh hijau pipih dari Gunung Tongbai, Henan — yang menonjol dengan bentuk daun gioknya yang halus serta aroma kastanye dan anggrek.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6229,7 +6229,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tongcheng-xiaohua": {
       "name": "Tongcheng Xiaohua",
-      "oneLine": "Teh hijau panggang dari Gunung Longmian, Tongcheng, Anhui, dengan aroma anggrek yang dicapai tanpa bunga tambahan dan manis yang kembali.",
+      "oneLine": "Teh hijau panggang dari Gunung Longmian, Tongcheng, Anhui — dengan aroma anggrek yang dicapai tanpa bunga tambahan dan manis yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6245,7 +6245,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-tunlv": {
       "name": "Tun Green Tea",
-      "oneLine": "Nama untuk teh hijau sangrai wajan Huizhou yang dimurnikan dan dikirim melalui Tunxi, yang menonjol dengan rasa tebal, aroma kastanye, dan daya tahan seduhannya.",
+      "oneLine": "Nama untuk teh hijau sangrai wajan Huizhou yang dimurnikan dan dikirim melalui Tunxi — yang menonjol dengan rasa tebal, aroma kastanye, dan daya tahan seduhannya.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6261,7 +6261,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wanghai": {
       "name": "Wanghai Mountain Tea",
-      "oneLine": "Teh terkenal modern dari Ninghai, Zhejiang, yang dinilai dari tiga hijaunya dan aroma kastanye mudanya.",
+      "oneLine": "Teh terkenal modern dari Ninghai, Zhejiang — yang dinilai dari tiga hijaunya dan aroma kastanye mudanya.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6277,7 +6277,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wenjun": {
       "name": "Wenjun Green Tea",
-      "oneLine": "Teh hijau keriting dari Qionglai, Sichuan, dengan bulu putih, aroma lembut, dan manis lembut yang kembali.",
+      "oneLine": "Teh hijau keriting dari Qionglai, Sichuan — dengan bulu putih, aroma lembut, dan manis lembut yang kembali.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6293,7 +6293,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wuyuan-xianzhi": {
       "name": "Wuyuan Xianzhi",
-      "oneLine": "Teh hijau sangrai wajan dari Wuyuan, Jiangxi, dengan untaian tegak, aroma kastanye jernih, dan manis bersih.",
+      "oneLine": "Teh hijau sangrai wajan dari Wuyuan, Jiangxi — dengan untaian tegak, aroma kastanye jernih, dan manis bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6309,7 +6309,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wuniuzao": {
       "name": "Wuniu Zao",
-      "oneLine": "Teh hijau pipih yang dibuat dari kultivar Wuniu yang sangat awal dari Yongjia, Zhejiang, dengan manis segar petikan sebelum Qingming.",
+      "oneLine": "Teh hijau pipih yang dibuat dari kultivar Wuniu yang sangat awal dari Yongjia — Zhejiang, dengan manis segar petikan sebelum Qingming.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6325,7 +6325,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wudang-dao": {
       "name": "Wudang Dao Tea",
-      "oneLine": "Teh hijau merek daerah dari kawasan Pegunungan Wudang di Shiyan, Hubei, dengan aroma tinggi dan rasa gunung yang kokoh.",
+      "oneLine": "Teh hijau merek daerah dari kawasan Pegunungan Wudang di Shiyan — Hubei, dengan aroma tinggi dan rasa gunung yang kokoh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6341,7 +6341,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wufeng-maojian": {
       "name": "Wufeng Maojian",
-      "oneLine": "Teh hijau bergaya maojian dari Wufeng, Hubei, yang kuncup runcing berbulu halusnya memberi aroma kastanye dan manis jernih.",
+      "oneLine": "Teh hijau bergaya maojian dari Wufeng, Hubei — yang kuncup runcing berbulu halusnya memberi aroma kastanye dan manis jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6357,7 +6357,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wujiatai-gong": {
       "name": "Wujiatai Green Tea",
-      "oneLine": "Teh hijau keturunan upeti dari Wujiatai, Xuan'en, Hubei, yang untaian rapinya memberi aroma kastanye matang dan manis yang panjang.",
+      "oneLine": "Teh hijau keturunan upeti dari Wujiatai, Xuan'en, Hubei — yang untaian rapinya memberi aroma kastanye matang dan manis yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6373,7 +6373,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-wuyang-chunyu": {
       "name": "Wuyang Chunyu",
-      "oneLine": "Teh hijau berbentuk jarum yang diciptakan pada 1994 di Wuyi, Zhejiang, dengan aroma anggrek dan kastanye yang lembut.",
+      "oneLine": "Teh hijau berbentuk jarum yang diciptakan pada 1994 di Wuyi — Zhejiang, dengan aroma anggrek dan kastanye yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6389,7 +6389,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-xiazhou-bifeng": {
       "name": "Xiazhou Bifeng",
-      "oneLine": "Teh hijau berbentuk bilah setengah disangrai dan setengah dipanggang dari Yiling, Yichang di Hubei, dengan daun hijau zamrud dan rasa manis yang kembali muncul.",
+      "oneLine": "Teh hijau berbentuk bilah setengah disangrai dan setengah dipanggang dari Yiling — Yichang di Hubei, dengan daun hijau zamrud dan rasa manis yang kembali muncul.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6405,7 +6405,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-xianrenzhang": {
       "name": "Xianrenzhang",
-      "oneLine": "Teh hijau kukus dari Gunung Yuquan, Dangyang di Hubei, dengan daun pipih seperti telapak tangan dan rasa manis yang jernih.",
+      "oneLine": "Teh hijau kukus dari Gunung Yuquan, Dangyang di Hubei — dengan daun pipih seperti telapak tangan dan rasa manis yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6421,7 +6421,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-xiaokeng": {
       "name": "Teh Hijau Xiaokeng",
-      "oneLine": "Teh hijau indikasi geografis tingkat desa dari Xiaokeng, Guichi di Anhui, yang berpusat pada aroma kastanye.",
+      "oneLine": "Teh hijau indikasi geografis tingkat desa dari Xiaokeng — Guichi di Anhui, yang berpusat pada aroma kastanye.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6437,7 +6437,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-xijian-chunxue": {
       "name": "Xijian Chunxue",
-      "oneLine": "Teh hijau pipih dari Kota Shiji, Chuzhou di Anhui, dengan bulu putih dan aroma bunga yang bersih.",
+      "oneLine": "Teh hijau pipih dari Kota Shiji, Chuzhou di Anhui — dengan bulu putih dan aroma bunga yang bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6453,7 +6453,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yuexi-cuilan": {
       "name": "Yuexi Cuilan",
-      "oneLine": "Teh hijau dari Yuexi, Anhui, yang ditandai kuncup dan daun yang menyatu dan terbuka seperti anggrek serta aroma bunga yang jernih.",
+      "oneLine": "Teh hijau dari Yuexi, Anhui — yang ditandai kuncup dan daun yang menyatu dan terbuka seperti anggrek serta aroma bunga yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6469,7 +6469,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yandang-maofeng": {
       "name": "Yandang Maofeng",
-      "oneLine": "Teh hijau gaya Maofeng dari Gunung Yandang, Zhejiang, yang ditandai aroma jernih dan rasa manis kuncup berbulu halus yang tumbuh di batuan vulkanik.",
+      "oneLine": "Teh hijau gaya Maofeng dari Gunung Yandang, Zhejiang — yang ditandai aroma jernih dan rasa manis kuncup berbulu halus yang tumbuh di batuan vulkanik.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6485,7 +6485,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yangxian-xueya": {
       "name": "Kuncup Salju Yangxian",
-      "oneLine": "Teh kuncup yang dinamai menurut Yangxian, nama lama Yixing; teh terkenal ciptaan modern yang ditandai bulu halus keperakan dan aroma jernih yang anggun.",
+      "oneLine": "Teh kuncup yang dinamai menurut Yangxian, nama lama Yixing — teh terkenal ciptaan modern yang ditandai bulu halus keperakan dan aroma jernih yang anggun.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6501,7 +6501,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yangyan-gouqing": {
       "name": "Yangyan Gouqing",
-      "oneLine": "Teh hijau dari Gunung Yangyan di Linhai, Zhejiang, yang ditandai daun melengkung seperti kait dan aroma daun muda yang tinggi dan tahan lama.",
+      "oneLine": "Teh hijau dari Gunung Yangyan di Linhai, Zhejiang — yang ditandai daun melengkung seperti kait dan aroma daun muda yang tinggi dan tahan lama.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6517,7 +6517,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yibin-zao": {
       "name": "Teh Awal Musim Semi Yibin",
-      "oneLine": "Teh hijau awal musim semi dari Yibin, Sichuan, yang ditandai pemetikan lebih awal daripada distrik lain dan kesegaran kuncup yang lembut.",
+      "oneLine": "Teh hijau awal musim semi dari Yibin, Sichuan — yang ditandai pemetikan lebih awal daripada distrik lain dan kesegaran kuncup yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 seduhan",
@@ -6533,7 +6533,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yashan-ruicaokui": {
       "name": "Yashan Ruicaokui",
-      "oneLine": "Teh hijau lurus dan sedikit pipih dari Langxi, Anhui, dengan aroma segar yang bersih dan rasa manis akhir yang lembut.",
+      "oneLine": "Teh hijau lurus dan sedikit pipih dari Langxi, Anhui — dengan aroma segar yang bersih dan rasa manis akhir yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6549,7 +6549,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yingshan-yunwu": {
       "name": "Teh Kabut Awan Yingshan",
-      "oneLine": "Teh hijau dari Yingshan di lereng selatan Dabie, dibuat sebagai kuncup lurus atau gulungan ramping menurut mutunya.",
+      "oneLine": "Teh hijau dari Yingshan di lereng selatan Dabie — dibuat sebagai kuncup lurus atau gulungan ramping menurut mutunya.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6565,7 +6565,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yongchuan-xiuya": {
       "name": "Yongchuan Xiuya",
-      "oneLine": "Teh hijau berbentuk jarum dari Yongchuan, Chongqing, dengan kuncup lurus dan ramping serta rasa manis yang jernih.",
+      "oneLine": "Teh hijau berbentuk jarum dari Yongchuan, Chongqing — dengan kuncup lurus dan ramping serta rasa manis yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6581,7 +6581,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-yongxi-huoqing": {
       "name": "Yongxi Huoqing",
-      "oneLine": "Teh hijau berbentuk pelet dari Yongxi, Jingxian, Anhui, tergulung rapat dengan rasa menyegarkan yang penuh.",
+      "oneLine": "Teh hijau berbentuk pelet dari Yongxi, Jingxian — Anhui, tergulung rapat dengan rasa menyegarkan yang penuh.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6597,7 +6597,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-zhengan-baicha": {
       "name": "Hijau Daun Putih Zheng'an (Guizhou)",
-      "oneLine": "Teh hijau daun putih dari Zheng'an, Guizhou: disebut baicha tetapi dibuat sebagai teh hijau, dengan rasa manis yang lembut.",
+      "oneLine": "Teh hijau daun putih dari Zheng'an, Guizhou — disebut baicha tetapi dibuat sebagai teh hijau, dengan rasa manis yang lembut.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6613,7 +6613,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-zhaoping-yinshan": {
       "name": "Teh Cemara Perak Zhaoping",
-      "oneLine": "Teh hijau berbentuk pipih dari Zhaoping, Guangxi, hijau lembut yang tampak menembus bulu putih, dengan aroma bersih dan rasa manis yang panjang.",
+      "oneLine": "Teh hijau berbentuk pipih dari Zhaoping, Guangxi — hijau lembut yang tampak menembus bulu putih, dengan aroma bersih dan rasa manis yang panjang.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6629,7 +6629,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-zhuji-majian": {
       "name": "Teh Majian Zhuji",
-      "oneLine": "Teh hijau Zhejiang berbentuk pedang yang diciptakan pada tahun 1990-an, dengan aroma kastanye, rasa manis segar, dan efek hutan bawah air dalam gelas.",
+      "oneLine": "Teh hijau Zhejiang berbentuk pedang yang diciptakan pada tahun 1990-an — dengan aroma kastanye, rasa manis segar, dan efek hutan bawah air dalam gelas.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6645,7 +6645,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-zunyi-maofeng": {
       "name": "Zunyi Maofeng",
-      "oneLine": "Teh hijau maofeng yang dikembangkan di Meitan, Guizhou pada tahun 1974, dengan bulu perak, kuncup lurus, dan rasa manis segar yang bersih.",
+      "oneLine": "Teh hijau maofeng yang dikembangkan di Meitan, Guizhou pada tahun 1974 — dengan bulu perak, kuncup lurus, dan rasa manis segar yang bersih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6661,7 +6661,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-ziyang-maojian": {
       "name": "Ziyang Maojian",
-      "oneLine": "Teh hijau maojian dari Ziyang, Shaanxi, yang ditentukan oleh tanah kaya selenium, aroma kastanye yang dalam, dan rasa pekat namun tidak sepat.",
+      "oneLine": "Teh hijau maojian dari Ziyang, Shaanxi, yang ditentukan oleh tanah kaya selenium — aroma kastanye yang dalam, dan rasa pekat namun tidak sepat.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6677,7 +6677,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-emei-maofeng": {
       "name": "Emei Maofeng",
-      "oneLine": "Teh hijau maofeng dari Fengming, Ya'an, Sichuan, dengan kuncup perak, aroma kastanye muda, dan rasa segar yang hidup.",
+      "oneLine": "Teh hijau maofeng dari Fengming, Ya'an, Sichuan — dengan kuncup perak, aroma kastanye muda, dan rasa segar yang hidup.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6693,7 +6693,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-emei-xueya": {
       "name": "Tunas Salju Emei",
-      "oneLine": "Teh hijau tunas salju dari kuncup pegunungan tinggi Gunung Emei, ditandai bulu halus keperakan dan rasa manis yang jernih.",
+      "oneLine": "Teh hijau tunas salju dari kuncup pegunungan tinggi Gunung Emei — ditandai bulu halus keperakan dan rasa manis yang jernih.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6709,7 +6709,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-anhua-songzhen": {
       "name": "Jarum Pinus Anhua",
-      "oneLine": "Teh hijau berbentuk jarum yang diciptakan pada 1959 di Anhua, daerah teh gelap, ditandai daun lurus dan rasa penuh yang manis.",
+      "oneLine": "Teh hijau berbentuk jarum yang diciptakan pada 1959 di Anhua — daerah teh gelap, ditandai daun lurus dan rasa penuh yang manis.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 150 ml",
       "rounds": "3–4 kali seduhan",
@@ -6725,7 +6725,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-beiyuan-gong": {
       "name": "Beiyuan Oolong",
-      "oneLine": "Teh oolong berindikasi geografis dari Jian'ou, Fujian, mewarisi nama tempat teh upeti Beiyuan pada masa Dinasti Song, dengan sangrai yang tenang dan rasa manis membulat.",
+      "oneLine": "Teh oolong berindikasi geografis dari Jian'ou, Fujian — mewarisi nama tempat teh upeti Beiyuan pada masa Dinasti Song, dengan sangrai yang tenang dan rasa manis membulat.",
       "oxidation": "55%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6741,7 +6741,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-changtai-tianzhuyan": {
       "name": "Changtai Tianzhuyan Cha",
-      "oneLine": "Teh oolong berindikasi geografis dari Changtai, Fujian, dinamai menurut nama tempat Tianzhuyan, dibuat dalam bentuk mulai dari bunga jernih hingga kedalaman sangrai.",
+      "oneLine": "Teh oolong berindikasi geografis dari Changtai, Fujian — dinamai menurut nama tempat Tianzhuyan, dibuat dalam bentuk mulai dari bunga jernih hingga kedalaman sangrai.",
       "oxidation": "50%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6757,7 +6757,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-cuilan": {
       "name": "Cuilan Oolong",
-      "oneLine": "Teh oolong Qingxin pegunungan tinggi dari Cuilan di kawasan Lishan raya, Taiwan, dengan aroma anggrek yang jernih dan rasa manis membulat.",
+      "oneLine": "Teh oolong Qingxin pegunungan tinggi dari Cuilan di kawasan Lishan raya — Taiwan, dengan aroma anggrek yang jernih dan rasa manis membulat.",
       "oxidation": "20%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6773,7 +6773,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-dabu": {
       "name": "Dabu Oolong",
-      "oneLine": "Teh oolong berindikasi geografis dari Kabupaten Dabu, Meizhou, Guangdong, dengan tubuh yang kokoh, aroma buah matang, dan rasa manis yang bertahan lama.",
+      "oneLine": "Teh oolong berindikasi geografis dari Kabupaten Dabu, Meizhou — Guangdong, dengan tubuh yang kokoh, aroma buah matang, dan rasa manis yang bertahan lama.",
       "oxidation": "45%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "5–7 kali seduhan",
@@ -6789,7 +6789,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-dancong-bairuixiang": {
       "name": "Bairuixiang Dancong",
-      "oneLine": "Jenis aroma dancong Phoenix yang langka, ditandai aroma bunga putih manis yang diibaratkan daphne dan rasa manis yang jernih.",
+      "oneLine": "Jenis aroma dancong Phoenix yang langka — ditandai aroma bunga putih manis yang diibaratkan daphne dan rasa manis yang jernih.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6805,7 +6805,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-huizhou-yan": {
       "name": "Huizhou Yan Cha",
-      "oneLine": "Teh oolong bergaya teh batu yang dibuat dari kultivar Wuyi di Huidong, Guangdong, dengan keharuman sangrai dan kerangka rasa yang kokoh.",
+      "oneLine": "Teh oolong bergaya teh batu yang dibuat dari kultivar Wuyi di Huidong — Guangdong, dengan keharuman sangrai dan kerangka rasa yang kokoh.",
       "oxidation": "50%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6821,7 +6821,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-jinguanyin": {
       "name": "Jin Guanyin",
-      "oneLine": "Teh kultivar Fujian hasil persilangan Tieguanyin dan Huangdan, ditandai aroma bunga cerah dan cairan keemasan.",
+      "oneLine": "Teh kultivar Fujian hasil persilangan Tieguanyin dan Huangdan — ditandai aroma bunga cerah dan cairan keemasan.",
       "oxidation": "30%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -6837,7 +6837,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-longzhou": {
       "name": "Longzhou Oolong",
-      "oneLine": "Teh oolong daerah modern yang dibuat dari Jin Xuan di Longzhou, Guangxi, dengan aroma bunga lembut dan rasa manis membulat.",
+      "oneLine": "Teh oolong daerah modern yang dibuat dari Jin Xuan di Longzhou — Guangxi, dengan aroma bunga lembut dan rasa manis membulat.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "5–7 kali seduhan",
@@ -6853,7 +6853,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-nanjing-tulou": {
       "name": "Nanjing Tulou",
-      "oneLine": "Oolong merek publik dari lanskap tulou di Nanjing, Fujian, yang berpusat pada kultivar Dangui yang harum.",
+      "oneLine": "Oolong merek publik dari lanskap tulou di Nanjing — Fujian, yang berpusat pada kultivar Dangui yang harum.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "5–7 kali seduh",
@@ -6869,7 +6869,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-shiru": {
       "name": "Shiru (Oolong Batu Wuyi)",
-      "oneLine": "Shi Ru, semak bernama Wuyi dengan tekstur lembut dan bulat serta manis balik yang panjang di atas kerangka panggang.",
+      "oneLine": "Shi Ru, semak bernama Wuyi — dengan tekstur lembut dan bulat serta manis balik yang panjang di atas kerangka panggang.",
       "oxidation": "55%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6885,7 +6885,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-shaxian-hongbian": {
       "name": "Shaxian Hongbian Cha",
-      "oneLine": "Oolong bersejarah dari Shaxian, Fujian, yang dikenal karena tepi daunnya yang merah serta aroma bunga, buah, dan madu.",
+      "oneLine": "Oolong bersejarah dari Shaxian, Fujian — yang dikenal karena tepi daunnya yang merah serta aroma bunga, buah, dan madu.",
       "oxidation": "35%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "5–7 kali seduh",
@@ -6901,7 +6901,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-tengchong": {
       "name": "Tengchong Oolong",
-      "oneLine": "Oolong dari dataran tinggi vulkanik Tengchong, Yunnan, yang melapisi bunga Qingxin di atas manis kaya dan badan yang penuh.",
+      "oneLine": "Oolong dari dataran tinggi vulkanik Tengchong, Yunnan — yang melapisi bunga Qingxin di atas manis kaya dan badan yang penuh.",
       "oxidation": "45%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "5–7 kali seduh",
@@ -6917,7 +6917,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-xiyan": {
       "name": "Xiyan Oolong",
-      "oneLine": "Oolong regional dari Gunung Xiyan, Fenglang, Dabu, Guangdong, yang ditandai aroma bunga-madu, manis lembut, dan manis balik.",
+      "oneLine": "Oolong regional dari Gunung Xiyan, Fenglang, Dabu — Guangdong, yang ditandai aroma bunga-madu, manis lembut, dan manis balik.",
       "oxidation": "45%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6933,7 +6933,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-yanping-gong": {
       "name": "Yanping Oolong",
-      "oneLine": "Oolong dari Yanping, Nanping, Fujian, yang menyandang nama teh upeti, dengan manis kaya dan daya tahan melalui berbagai seduhan.",
+      "oneLine": "Oolong dari Yanping, Nanping, Fujian, yang menyandang nama teh upeti — dengan manis kaya dan daya tahan melalui berbagai seduhan.",
       "oxidation": "50%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6949,7 +6949,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-dancong-yulanxiang": {
       "name": "Yulanxiang Dancong",
-      "oneLine": "Jenis aroma Fenghuang Dancong dengan aroma bunga jernih mirip magnolia, manis madu, dan akhir rasa panjang.",
+      "oneLine": "Jenis aroma Fenghuang Dancong dengan aroma bunga jernih mirip magnolia — manis madu, dan akhir rasa panjang.",
       "oxidation": "35%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6965,7 +6965,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-yongfu-gaoshan": {
       "name": "Yongfu Oolong",
-      "oneLine": "Oolong jernih beraroma bunga yang dibuat dengan gaya pegunungan tinggi Taiwan di kebun tinggi Yongfu, Zhangping, Fujian.",
+      "oneLine": "Oolong jernih beraroma bunga yang dibuat dengan gaya pegunungan tinggi Taiwan di kebun tinggi Yongfu — Zhangping, Fujian.",
       "oxidation": "25%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6981,7 +6981,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-zhaoan-baxian": {
       "name": "Zhao'an Baxian",
-      "oneLine": "Oolong Minnan dari kultivar Baxian yang dibudidayakan di Zhao'an, ditandai aroma kultivar tinggi dan jernih serta manis balik yang cepat.",
+      "oneLine": "Oolong Minnan dari kultivar Baxian yang dibudidayakan di Zhao'an — ditandai aroma kultivar tinggi dan jernih serta manis balik yang cepat.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -6997,7 +6997,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-zhengzhai": {
       "name": "Teh Zhengzhai",
-      "oneLine": "Oolong regional dari Xianyou, Fujian, yang diwariskan dengan nama marga Zheng, ditandai cairan jernih dan aroma yang menyebar lembut.",
+      "oneLine": "Oolong regional dari Xianyou, Fujian — yang diwariskan dengan nama marga Zheng, ditandai cairan jernih dan aroma yang menyebar lembut.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduh",
@@ -7013,7 +7013,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
       "name": "Zhangzhou Liuxiang",
-      "oneLine": "Oolong tradisional Minnan yang diselesaikan melalui pencampuran dan penyempurnaan di Pabrik Teh Zhangzhou, dengan aroma bunga yang mengalir panjang di bawah aroma panggangnya.",
+      "oneLine": "Oolong tradisional Minnan yang diselesaikan melalui pencampuran dan penyempurnaan di Pabrik Teh Zhangzhou — dengan aroma bunga yang mengalir panjang di bawah aroma panggangnya.",
       "oxidation": "35%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -7029,7 +7029,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-zhangzhou-sezhong": {
       "name": "Zhangzhou Sezhong",
-      "oneLine": "Oolong Fujian selatan yang dicampur dari beberapa kultivar demi keseimbangan dan konsistensi, dengan aroma bunga dan panggang di atas rasa manis yang bulat.",
+      "oneLine": "Oolong Fujian selatan yang dicampur dari beberapa kultivar demi keseimbangan dan konsistensi — dengan aroma bunga dan panggang di atas rasa manis yang bulat.",
       "oxidation": "45%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -7045,7 +7045,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
       "name": "Zhangzhou Yizhichun",
-      "oneLine": "Oolong Minnan yang diselesaikan melalui pencampuran di Pabrik Teh Zhangzhou, ditandai aroma bunga yang jernih dan kesegaran teh musim semi.",
+      "oneLine": "Oolong Minnan yang diselesaikan melalui pencampuran di Pabrik Teh Zhangzhou — ditandai aroma bunga yang jernih dan kesegaran teh musim semi.",
       "oxidation": "30%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -7061,7 +7061,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-aijiao": {
       "name": "Aijiao Oolong",
-      "oneLine": "Oolong dari kultivar tua bertumbuh rendah di Fujian utara, ditandai aroma bunga-buah dan rasa manis yang kental.",
+      "oneLine": "Oolong dari kultivar tua bertumbuh rendah di Fujian utara — ditandai aroma bunga-buah dan rasa manis yang kental.",
       "oxidation": "40%",
       "ratioNote": "5 g untuk 110 ml dalam gaiwan",
       "rounds": "6–8 kali seduhan",
@@ -7221,7 +7221,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-qiyun": {
       "name": "Qiyun (TTES No.23)",
-      "oneLine": "Kultivar teh hitam daun kecil yang dibudidayakan di Taiwan dari benih Qimen, dengan aroma bunga-buah dan seduhan oranye-merah cerah.",
+      "oneLine": "Kultivar teh hitam daun kecil yang dibudidayakan di Taiwan dari benih Qimen — dengan aroma bunga-buah dan seduhan oranye-merah cerah.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 seduhan",
@@ -7237,7 +7237,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-xinyang-hong": {
       "name": "Xinyang Hong",
-      "oneLine": "Teh hitam dari Xinyang, rumah teh hijau Maojian, dengan aroma bunga jernih dan manis yang halus.",
+      "oneLine": "Teh hitam dari Xinyang, rumah teh hijau Maojian — dengan aroma bunga jernih dan manis yang halus.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 seduhan",
@@ -7253,7 +7253,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-yinghong-1": {
       "name": "Yinghong No.1",
-      "oneLine": "Kultivar teh hitam keturunan Assam dari Yingde, Guangdong, seduhan penuh yang mantap dengan angkatan aroma bunga.",
+      "oneLine": "Kultivar teh hitam keturunan Assam dari Yingde — Guangdong, seduhan penuh yang mantap dengan angkatan aroma bunga.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 seduhan",
@@ -7269,7 +7269,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-yinghong-9": {
       "name": "Yinghong No.9",
-      "oneLine": "Kultivar daun besar khas teh hitam Yingde, dengan kuncup keemasan dan manis seperti madu.",
+      "oneLine": "Kultivar daun besar khas teh hitam Yingde — dengan kuncup keemasan dan manis seperti madu.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 seduhan",
@@ -7285,7 +7285,7 @@ window.TEAFaiDataId = (function () {
   },
   "white-baijian": {
       "name": "Teh Putih Baijian",
-      "oneLine": "Teh putih dari kuncup tunggal besar Yunnan Jinggu Dabai, ditandai ujung runcing berbulu putih dan manis jernih.",
+      "oneLine": "Teh putih dari kuncup tunggal besar Yunnan Jinggu Dabai — ditandai ujung runcing berbulu putih dan manis jernih.",
       "oxidation": "5%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 seduhan",
@@ -7301,7 +7301,7 @@ window.TEAFaiDataId = (function () {
   },
   "yellow-dayeqing": {
       "name": "Teh Kuning Dayeqing",
-      "oneLine": "Teh kuning daun besar Guangdong, dikuningkan menjadi seduhan keemasan dengan aroma panggang biji-bijian masak dan manis lembut.",
+      "oneLine": "Teh kuning daun besar Guangdong — dikuningkan menjadi seduhan keemasan dengan aroma panggang biji-bijian masak dan manis lembut.",
       "oxidation": "15%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 seduhan",
@@ -7397,7 +7397,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-hubei-qingzhuan": {
       "name": "Teh Bata Qingzhuan Hubei",
-      "oneLine": "Teh bata Qingzhuan dari Hubei, ditekan dari lao qing cha, dengan aroma panggang, tubuh berat, dan manis yang tenang.",
+      "oneLine": "Teh bata Qingzhuan dari Hubei, ditekan dari lao qing cha — dengan aroma panggang, tubuh berat, dan manis yang tenang.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 200 ml",
       "rounds": "5–7 kali seduhan",
@@ -7429,7 +7429,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-jietan-hei": {
       "name": "Teh Gelap Jietan",
-      "oneLine": "Teh gelap yang difermentasi tumpuk dari daun di sekitar Jietan di Yuanling, Hunan, berpusat pada aroma tua, manis kayu seperti jujube, dan tubuh kental.",
+      "oneLine": "Teh gelap yang difermentasi tumpuk dari daun di sekitar Jietan di Yuanling — Hunan, berpusat pada aroma tua, manis kayu seperti jujube, dan tubuh kental.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 200 ml",
       "rounds": "5–7 kali seduhan",
@@ -7445,7 +7445,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-pukeng": {
       "name": "Teh Gelap Pukeng",
-      "oneLine": "Teh gelap dari sekitar Desa Pukeng, Kota Shitan, Qingyuan, Guangdong, yang pengukusan ulang dan fermentasi tumpuknya memberi manis jernih dan aroma tua.",
+      "oneLine": "Teh gelap dari sekitar Desa Pukeng, Kota Shitan, Qingyuan, Guangdong — yang pengukusan ulang dan fermentasi tumpuknya memberi manis jernih dan aroma tua.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 200 ml",
       "rounds": "5–7 kali seduhan",
@@ -7461,7 +7461,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-sheqian": {
       "name": "Teh Gelap Awal Musim Semi Sheqian",
-      "oneLine": "Daun awal musim semi dipetik sebelum hari she musim semi dan dibuat dengan cara teh gelap, menjaga kejernihan daun muda di bawah kelembutan fermentasi.",
+      "oneLine": "Daun awal musim semi dipetik sebelum hari she musim semi dan dibuat dengan cara teh gelap — menjaga kejernihan daun muda di bawah kelembutan fermentasi.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 200 ml",
       "rounds": "5–7 kali seduhan",
@@ -7477,7 +7477,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-bianzi": {
       "name": "Teh Pu'er Kepang",
-      "oneLine": "Daun Pu'er dijalin menjadi kepang; rasanya bergantung bukan pada bentuknya melainkan apakah daun dasarnya mentah atau matang.",
+      "oneLine": "Daun Pu'er dijalin menjadi kepang — rasanya bergantung bukan pada bentuknya melainkan apakah daun dasarnya mentah atau matang.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 110 ml",
       "rounds": "6–8 kali seduhan",
@@ -7493,7 +7493,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-bazi": {
       "name": "Teh Pu'er Ikat",
-      "oneLine": "Daun pu'er yang diikat menjadi bundel; rasanya bergantung bukan pada bentuknya, melainkan pada apakah daun dasarnya mentah atau matang.",
+      "oneLine": "Daun pu'er yang diikat menjadi bundel — rasanya bergantung bukan pada bentuknya, melainkan pada apakah daun dasarnya mentah atau matang.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 110 ml",
       "rounds": "6–8 kali seduhan",
@@ -7509,7 +7509,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-dahonggan": {
       "name": "Pu'er Jeruk Dahonggan",
-      "oneLine": "Pu'er jeruk yang dikemas dalam kulit mandarin merah matang, melapiskan aroma kulit manis di atas manis bulat pu'er matang.",
+      "oneLine": "Pu'er jeruk yang dikemas dalam kulit mandarin merah matang — melapiskan aroma kulit manis di atas manis bulat pu'er matang.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "8 g untuk 200 ml",
       "rounds": "5–7 kali seduhan",
@@ -7525,7 +7525,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-jingua-gong": {
       "name": "Pu'er Bentuk Melon Jingua Gong",
-      "oneLine": "Pu'er Yunnan yang dipadatkan menjadi bentuk melon, dibuat dalam versi mentah dan matang dengan cairan dan rasa sepat yang sangat berbeda.",
+      "oneLine": "Pu'er Yunnan yang dipadatkan menjadi bentuk melon — dibuat dalam versi mentah dan matang dengan cairan dan rasa sepat yang sangat berbeda.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "7 g untuk 100 ml",
       "rounds": "6–8 kali seduhan",
@@ -7541,7 +7541,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-suiyinzi": {
       "name": "Gumpalan Pu'er Matang Suiyinzi",
-      "oneLine": "Gumpalan kecil yang dipangkas terbentuk selama fermentasi tumpukan pu'er matang, memberi cairan gelap dan manis seperti jujube yang membuka perlahan.",
+      "oneLine": "Gumpalan kecil yang dipangkas terbentuk selama fermentasi tumpukan pu'er matang — memberi cairan gelap dan manis seperti jujube yang membuka perlahan.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "7 g untuk 100 ml",
       "rounds": "6–8 kali seduhan",
@@ -7557,7 +7557,7 @@ window.TEAFaiDataId = (function () {
   },
   "blend-bailanhua": {
       "name": "Baiyulan Hua Cha",
-      "oneLine": "Teh beraroma yang membawa parfum champaca putih kaya ke dalam teh hijau, dengan bunga manis creamy di atas cairan jernih.",
+      "oneLine": "Teh beraroma yang membawa parfum champaca putih kaya ke dalam teh hijau — dengan bunga manis creamy di atas cairan jernih.",
       "oxidation": "0% (basis teh hijau)",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3 kali seduhan",
@@ -7573,7 +7573,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-lily": {
       "name": "Teh Bunga Lili",
-      "oneLine": "Seduhan kelopak lili kering, ditandai aroma bunga lembut dan manis halus.",
+      "oneLine": "Seduhan kelopak lili kering — ditandai aroma bunga lembut dan manis halus.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7589,7 +7589,7 @@ window.TEAFaiDataId = (function () {
   },
   "blend-daidaihua": {
       "name": "Daidaihua Cha",
-      "oneLine": "Seduhan herbal tanpa kafein dari bunga jeruk pahit kering, cerah dan jernih dengan pahit lembut yang berubah manis.",
+      "oneLine": "Seduhan herbal tanpa kafein dari bunga jeruk pahit kering — cerah dan jernih dengan pahit lembut yang berubah manis.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3 kali seduhan",
@@ -7605,7 +7605,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-azalea": {
       "name": "Teh Bunga Azalea",
-      "oneLine": "Teh bunga musim semi dari azalea yang dapat dimakan kering, ditandai cairan merah muda pucat dan aroma bunga lembut.",
+      "oneLine": "Teh bunga musim semi dari azalea yang dapat dimakan kering — ditandai cairan merah muda pucat dan aroma bunga lembut.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7621,7 +7621,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-senna": {
       "name": "Teh Daun Senna",
-      "oneLine": "Bahan obat dari anak daun senna kering; jangan minum sebagai minuman sehari-hari dan periksa peringatan terlebih dahulu.",
+      "oneLine": "Bahan obat dari anak daun senna kering — jangan minum sebagai minuman sehari-hari dan periksa peringatan terlebih dahulu.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 250 ml",
       "rounds": "1 kali seduhan (hanya bila diperlukan)",
@@ -7637,7 +7637,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-hongqiaomei": {
       "name": "Teh Bunga Hongqiaomei",
-      "oneLine": "Kepala bunga merah muda kecil kering yang dinikmati untuk warna dan bentuknya; konfirmasi nama ilmiah tidak konsisten.",
+      "oneLine": "Kepala bunga merah muda kecil kering yang dinikmati untuk warna dan bentuknya — konfirmasi nama ilmiah tidak konsisten.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7653,7 +7653,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-jiaogulan": {
       "name": "Teh Jiaogulan",
-      "oneLine": "Teh pengganti dari daun dan batang jiaogulan kering, ditandai rasa manis yang berputar di balik kepahitan samar.",
+      "oneLine": "Teh pengganti dari daun dan batang jiaogulan kering — ditandai rasa manis yang berputar di balik kepahitan samar.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7669,7 +7669,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-calendula": {
       "name": "Teh Bunga Calendula",
-      "oneLine": "Teh bunga dari kelopak calendula kering, ditandai warna seduhan keemasan dan kepahitan ringan.",
+      "oneLine": "Teh bunga dari kelopak calendula kering — ditandai warna seduhan keemasan dan kepahitan ringan.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7685,7 +7685,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-carnation": {
       "name": "Teh Bunga Anyelir",
-      "oneLine": "Teh bunga dari kelopak anyelir kering yang dapat dimakan, ditandai seduhan merah muda pucat dan aroma lembut.",
+      "oneLine": "Teh bunga dari kelopak anyelir kering yang dapat dimakan — ditandai seduhan merah muda pucat dan aroma lembut.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7701,7 +7701,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-kuding": {
       "name": "Teh Kuding",
-      "oneLine": "Teh pengganti daun dengan kepahitan kuat dan rasa manis di belakang, diseduh sedikit dan singkat.",
+      "oneLine": "Teh pengganti daun dengan kepahitan kuat dan rasa manis di belakang — diseduh sedikit dan singkat.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "2 g untuk 250 ml",
       "rounds": "3 kali seduhan",
@@ -7717,7 +7717,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-lotus-seed-heart": {
       "name": "Teh Plumula Teratai",
-      "oneLine": "Teh pengganti dari plumula teratai hijau kering, ditandai kepahitan jernih dan rasa manis di belakang.",
+      "oneLine": "Teh pengganti dari plumula teratai hijau kering — ditandai kepahitan jernih dan rasa manis di belakang.",
       "oxidation": "Tidak berlaku (herbal)",
       "ratioNote": "1 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7733,7 +7733,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-luobuma": {
       "name": "Teh Luobuma",
-      "oneLine": "Teh pengganti daun luobuma dari wilayah Xinjiang, ditandai aroma hijau dan rasa manis samar yang sederhana.",
+      "oneLine": "Teh pengganti daun luobuma dari wilayah Xinjiang — ditandai aroma hijau dan rasa manis samar yang sederhana.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "3 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7749,7 +7749,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-peony-flower": {
       "name": "Teh Bunga Peony",
-      "oneLine": "Teh bunga dari peony kering utuh, ditandai aroma seperti madu dan rasa manis jernih.",
+      "oneLine": "Teh bunga dari peony kering utuh — ditandai aroma seperti madu dan rasa manis jernih.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7765,7 +7765,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-lemon-slice": {
       "name": "Teh Lemon Kering",
-      "oneLine": "Seduhan irisan lemon kering tipis, ditandai rasa asam dan aroma kulit.",
+      "oneLine": "Seduhan irisan lemon kering tipis — ditandai rasa asam dan aroma kulit.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "5 g (sekitar 2 irisan) untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7781,7 +7781,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-apple-blossom": {
       "name": "Teh Bunga Apel",
-      "oneLine": "Teh bunga dari kuncup apel musim semi kering, ditandai aroma lembut dan rasa manis seperti apel.",
+      "oneLine": "Teh bunga dari kuncup apel musim semi kering — ditandai aroma lembut dan rasa manis seperti apel.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7797,7 +7797,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-hawthorn": {
       "name": "Teh Hawthorn",
-      "oneLine": "Teh pengganti dari buah hawthorn kering yang direbus, ditandai rasa merah asam-manis.",
+      "oneLine": "Teh pengganti dari buah hawthorn kering yang direbus — ditandai rasa merah asam-manis.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "10 g untuk 500 ml",
       "rounds": "2 kali seduhan",
@@ -7813,7 +7813,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-sanbaozha": {
       "name": "Sanbao Zha",
-      "oneLine": "Zaitun asin yang dibungkus chenpi Xinhui lalu diperam, ditandai aroma jeruk asin-asam.",
+      "oneLine": "Zaitun asin yang dibungkus chenpi Xinhui lalu diperam — ditandai aroma jeruk asin-asam.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "1 buah (sekitar 8 g) untuk 800 ml",
       "rounds": "2 kali seduhan",
@@ -7829,7 +7829,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-sanqi-flower": {
       "name": "Teh Bunga Sanqi",
-      "oneLine": "Teh pengganti dari kuncup sanqi Yunnan yang dikeringkan, ditandai aroma mirip ginseng dan rasa manis di balik kepahitan.",
+      "oneLine": "Teh pengganti dari kuncup sanqi Yunnan yang dikeringkan — ditandai aroma mirip ginseng dan rasa manis di balik kepahitan.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7845,7 +7845,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-peach-blossom": {
       "name": "Teh Bunga Persik",
-      "oneLine": "Teh bunga dari bunga persik merah muda pucat yang dikeringkan, ditandai aroma musim semi yang lembut dan rasa yang sederhana.",
+      "oneLine": "Teh bunga dari bunga persik merah muda pucat yang dikeringkan — ditandai aroma musim semi yang lembut dan rasa yang sederhana.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7861,7 +7861,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-xinhui-chenpi": {
       "name": "Chenpi Xinhui",
-      "oneLine": "Kulit jeruk keprok yang dikeringkan dan diperam lama, ditandai aroma jeruk pekat dari kulit chazhi-gan Xinhui.",
+      "oneLine": "Kulit jeruk keprok yang dikeringkan dan diperam lama — ditandai aroma jeruk pekat dari kulit chazhi-gan Xinhui.",
       "oxidation": "Tidak berlaku (bahan / seduhan herbal)",
       "ratioNote": "3 g (satu potong) untuk 500 ml",
       "rounds": "2 kali seduhan",
@@ -7877,7 +7877,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-china-rose": {
       "name": "Teh Mawar Tiongkok",
-      "oneLine": "Kuncup kering mawar Tiongkok (Rosa chinensis), mawar yang berbunga berulang, menghasilkan aroma mawar yang jernih dengan rasa manis lembut dan kepahitan ringan.",
+      "oneLine": "Kuncup kering mawar Tiongkok (Rosa chinensis), mawar yang berbunga berulang — menghasilkan aroma mawar yang jernih dengan rasa manis lembut dan kepahitan ringan.",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "3 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7893,7 +7893,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-bamboo-leaf": {
       "name": "Teh Daun Bambu",
-      "oneLine": "Daun bambu muda yang dikeringkan, seduhan bebas kafeina beraroma hijau seperti rumput dan rasa manis lembut yang jernih. Tanamannya berbeda dari danzhuye obat (Lophatherum).",
+      "oneLine": "Daun bambu muda yang dikeringkan, seduhan bebas kafeina beraroma hijau seperti rumput dan rasa manis lembut yang jernih — Tanamannya berbeda dari danzhuye obat (Lophatherum).",
       "oxidation": "Tidak berlaku (seduhan herbal)",
       "ratioNote": "3 g untuk 300 ml",
       "rounds": "2–3 kali seduhan",
@@ -7909,7 +7909,7 @@ window.TEAFaiDataId = (function () {
   },
   "blend-zhulanhua": {
       "name": "Teh Bunga Zhulan",
-      "oneLine": "Teh hijau Shexian yang diberi aroma bunga zhulan, bunga kuning kecil yang anggun di atas rasa hijau yang jernih.",
+      "oneLine": "Teh hijau Shexian yang diberi aroma bunga zhulan — bunga kuning kecil yang anggun di atas rasa hijau yang jernih.",
       "oxidation": "0% (basis teh hijau)",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduhan",
@@ -7925,7 +7925,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-malawi": {
       "name": "Teh Hitam Malawi",
-      "oneLine": "Teh hitam dari industri teh komersial tertua di Afrika yang masih beroperasi terus-menerus, cairannya pekat dan kekuatannya tegas.",
+      "oneLine": "Teh hitam dari industri teh komersial tertua di Afrika yang masih beroperasi terus-menerus — cairannya pekat dan kekuatannya tegas.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "1–2 kali seduhan",
@@ -7941,7 +7941,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-java": {
       "name": "Teh Hitam Jawa",
-      "oneLine": "Teh hitam ortodoks dari dataran tinggi Priangan di Jawa Barat, dengan malt dan buah kering di atas ketegasan yang bersih.",
+      "oneLine": "Teh hitam ortodoks dari dataran tinggi Priangan di Jawa Barat — dengan malt dan buah kering di atas ketegasan yang bersih.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduhan",
@@ -7989,7 +7989,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-huangdan": {
       "name": "Huang Dan",
-      "oneLine": "Kultivar oolong dari Luoyan, Anxi; teh perwakilan yang dibuat darinya adalah Huang Jin Gui.",
+      "oneLine": "Kultivar oolong dari Luoyan, Anxi — teh perwakilan yang dibuat darinya adalah Huang Jin Gui.",
       "oxidation": "sekitar 35%",
       "ratioNote": "7 g dalam gaiwan 110 ml",
       "rounds": "6 kali seduhan",
@@ -8005,7 +8005,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong-yingzhi-hongxin": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "Kultivar lokal Taiwan, induk serbuk sari Jin Xuan dan induk biji Cuiyu, yang menjadi akar pemuliaan oolong Taiwan.",
+      "oneLine": "Kultivar lokal Taiwan, induk serbuk sari Jin Xuan dan induk biji Cuiyu — yang menjadi akar pemuliaan oolong Taiwan.",
       "oxidation": "sekitar 25%",
       "ratioNote": "5 g dalam 150 ml",
       "rounds": "5 kali seduhan",
@@ -8021,7 +8021,7 @@ window.TEAFaiDataId = (function () {
   },
   "blend-peach-oolong": {
       "name": "Oolong Persik",
-      "oneLine": "Oolong Taiwan yang diberi aroma persik dan dicampur potongan persik kering, rasa manis persik putih matang menyebar di atas aroma bunga yang ringan.",
+      "oneLine": "Oolong Taiwan yang diberi aroma persik dan dicampur potongan persik kering — rasa manis persik putih matang menyebar di atas aroma bunga yang ringan.",
       "oxidation": "sekitar 20–40% (bergantung pada bahan dasar)",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3–4 kali seduhan",
@@ -8037,7 +8037,7 @@ window.TEAFaiDataId = (function () {
   },
   "blend-yuzu-puer": {
       "name": "Pu'er Yuzu",
-      "oneLine": "Pu'er matang yang diberi aroma kulit yuzu, wangi pahit-manisnya yang cerah berlapis di atas rasa manis teh matang.",
+      "oneLine": "Pu'er matang yang diberi aroma kulit yuzu — wangi pahit-manisnya yang cerah berlapis di atas rasa manis teh matang.",
       "oxidation": "Pascafermentasi · matang",
       "ratioNote": "5 g untuk 200 ml, satu kali pembilasan",
       "rounds": "6–8 kali seduhan",
@@ -8053,7 +8053,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-azores": {
       "name": "Teh Hitam Azores",
-      "oneLine": "Teh hitam dari São Miguel, pulau vulkanik di Atlantik, dengan warna seduhan jernih dan rasa manis malt yang lembut.",
+      "oneLine": "Teh hitam dari São Miguel, pulau vulkanik di Atlantik — dengan warna seduhan jernih dan rasa manis malt yang lembut.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8069,7 +8069,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-krasnodar": {
       "name": "Teh Hitam Krasnodar",
-      "oneLine": "Teh hitam dari daerah Sochi di Laut Hitam, dengan warna seduhan pekat, aroma malt gurih, dan rasa sepat yang jelas.",
+      "oneLine": "Teh hitam dari daerah Sochi di Laut Hitam — dengan warna seduhan pekat, aroma malt gurih, dan rasa sepat yang jelas.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8085,7 +8085,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-lankaran": {
       "name": "Teh Hitam Lankaran",
-      "oneLine": "Teh hitam dari Lankaran di pesisir Kaspia, dengan warna seduhan pekat, rasa manis malt, dan tubuh rasa yang kokoh.",
+      "oneLine": "Teh hitam dari Lankaran di pesisir Kaspia — dengan warna seduhan pekat, rasa manis malt, dan tubuh rasa yang kokoh.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8101,7 +8101,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-charleston": {
       "name": "Teh Hitam Charleston",
-      "oneLine": "Teh hitam yang ditanam di Pulau Wadmalaw di Amerika Serikat, dengan warna seduhan jernih dan rasa manis malt yang lembut.",
+      "oneLine": "Teh hitam yang ditanam di Pulau Wadmalaw di Amerika Serikat — dengan warna seduhan jernih dan rasa manis malt yang lembut.",
       "oxidation": "100%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8117,7 +8117,7 @@ window.TEAFaiDataId = (function () {
   },
   "etc-cascara": {
       "name": "Cascara",
-      "oneLine": "Seduhan kulit dan daging buah ceri kopi kering, asam dan manis seperti kismis dan hibiskus.",
+      "oneLine": "Seduhan kulit dan daging buah ceri kopi kering — asam dan manis seperti kismis dan hibiskus.",
       "oxidation": "Tanpa oksidasi · rendah kafeina",
       "ratioNote": "5 g untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8133,7 +8133,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-dandelion": {
       "name": "Teh Dandelion",
-      "oneLine": "Akar dandelion sangrai atau daun kering yang diseduh, dengan aroma sangrai gurih dan rasa pahit.",
+      "oneLine": "Akar dandelion sangrai atau daun kering yang diseduh — dengan aroma sangrai gurih dan rasa pahit.",
       "oxidation": "Tanpa oksidasi · bebas kafeina",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduh",
@@ -8149,7 +8149,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-mogwa": {
       "name": "Teh Kwins",
-      "oneLine": "Minuman musim dingin Korea dari buah kwins yang diawetkan dalam madu atau gula, dilarutkan dalam air panas; aromanya kuat, manis-asam.",
+      "oneLine": "Minuman musim dingin Korea dari buah kwins yang diawetkan dalam madu atau gula, dilarutkan dalam air panas — aromanya kuat, manis-asam.",
       "oxidation": "Tanpa oksidasi · bebas kafeina",
       "ratioNote": "2 sdm sirup untuk 200 ml",
       "rounds": "1 sajian",
@@ -8165,7 +8165,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-pine": {
       "name": "Teh Jarum Pinus",
-      "oneLine": "Pucuk pinus kering yang diseduh, dengan aroma pinus yang jernih dan rasa yang sederhana.",
+      "oneLine": "Pucuk pinus kering yang diseduh — dengan aroma pinus yang jernih dan rasa yang sederhana.",
       "oxidation": "Tanpa oksidasi · bebas kafeina",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2 kali seduh",
@@ -8181,7 +8181,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-karigane": {
       "name": "Karigane",
-      "oneLine": "Teh batang Jepang dari batang gyokuro dan sencha bermutu tinggi, manis dan gurih lembut dengan sedikit rasa pahit.",
+      "oneLine": "Teh batang Jepang dari batang gyokuro dan sencha bermutu tinggi — manis dan gurih lembut dengan sedikit rasa pahit.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -8197,7 +8197,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark-batabata": {
       "name": "Batabatacha",
-      "oneLine": "Teh gelap dari Asahi, Toyama, yang difermentasi jamur dari daun musim panas, lalu direbus dan dikocok hingga berbusa.",
+      "oneLine": "Teh gelap dari Asahi, Toyama — yang difermentasi jamur dari daun musim panas, lalu direbus dan dikocok hingga berbusa.",
       "oxidation": "Pascafermentasi",
       "ratioNote": "5 g untuk 300 ml",
       "rounds": "2 sajian",
@@ -8213,7 +8213,7 @@ window.TEAFaiDataId = (function () {
   },
   "green-sayama": {
       "name": "Teh Sayama",
-      "oneLine": "Sencha dari daun tebal di barat daya Saitama, ditandai penyangraian akhir yang kuat dan rasa yang tegas.",
+      "oneLine": "Sencha dari daun tebal di barat daya Saitama — ditandai penyangraian akhir yang kuat dan rasa yang tegas.",
       "oxidation": "0%",
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "2–3 kali seduh",
@@ -8405,7 +8405,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-geranium": {
       "name": "Geranium",
-      "oneLine": "Daun geranium wangi yang diseduh, kesegaran mawar, lemon, dan herbal; bukan Geranium sejati.",
+      "oneLine": "Daun geranium wangi yang diseduh, kesegaran mawar, lemon, dan herbal — bukan Geranium sejati.",
       "oxidation": "Tidak ada · bebas kafein",
       "ratioNote": "2 g (2–3 lembar daun) untuk 200 ml",
       "rounds": "2 kali seduhan",
@@ -8485,7 +8485,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-nurungji": {
       "name": "Nurungji",
-      "oneLine": "Nasi kerak panci yang direbus menjadi minuman, dengan gurih nasi panggang dan manis yang lembut.",
+      "oneLine": "Nasi kerak panci yang direbus menjadi minuman — dengan gurih nasi panggang dan manis yang lembut.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "30 g nurungji untuk 500 ml",
       "rounds": "2 kali seduh",
@@ -8501,7 +8501,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-angelica": {
       "name": "Angelica",
-      "oneLine": "Rebusan akar angelica, aroma herbal manis dan pedas tajam; perlu membedakan spesiesnya.",
+      "oneLine": "Rebusan akar angelica, aroma herbal manis dan pedas tajam — perlu membedakan spesiesnya.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "5 g untuk 500 ml",
       "rounds": "2 kali seduh",
@@ -8517,7 +8517,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-cinnamon": {
       "name": "Kayu Manis",
-      "oneLine": "Kulit kayu manis yang direbus, aroma manis dan pedas tajam; cassia dan Ceylon adalah spesies yang berbeda.",
+      "oneLine": "Kulit kayu manis yang direbus, aroma manis dan pedas tajam — cassia dan Ceylon adalah spesies yang berbeda.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "5 g (satu batang) untuk 500 ml",
       "rounds": "2 kali seduh",
@@ -8533,7 +8533,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-tamarind": {
       "name": "Asam Jawa",
-      "oneLine": "Daging buah asam jawa yang dilarutkan dalam air, rasa asam di depan dan manis di belakang.",
+      "oneLine": "Daging buah asam jawa yang dilarutkan dalam air — rasa asam di depan dan manis di belakang.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "10 g daging buah untuk 500 ml",
       "rounds": "2 kali seduh",
@@ -8549,7 +8549,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-marjoram": {
       "name": "Marjoram",
-      "oneLine": "Daun marjoram yang diseduh, aroma herbal manis dan hangat; spesies yang berbeda dari oregano.",
+      "oneLine": "Daun marjoram yang diseduh, aroma herbal manis dan hangat — spesies yang berbeda dari oregano.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "2 g untuk 200 ml",
       "rounds": "2 kali seduh",
@@ -8565,7 +8565,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-acacia": {
       "name": "Akasia",
-      "oneLine": "Bunga Robinia kering yang diseduh, aroma bunga manis seperti madu; bukan Acacia sejati.",
+      "oneLine": "Bunga Robinia kering yang diseduh, aroma bunga manis seperti madu — bukan Acacia sejati.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2 kali seduh",
@@ -8581,7 +8581,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-edelweiss": {
       "name": "Edelweiss",
-      "oneLine": "Bunga edelweiss budidaya yang diseduh, rasa sederhana dan jernih dengan sentuhan bunga yang ringan.",
+      "oneLine": "Bunga edelweiss budidaya yang diseduh — rasa sederhana dan jernih dengan sentuhan bunga yang ringan.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "2 g untuk 300 ml",
       "rounds": "2 kali seduh",
@@ -8597,7 +8597,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-osmanthus": {
       "name": "Osmanthus",
-      "oneLine": "Bunga osmanthus saja yang diseduh, aroma bunga manis mirip aprikot dan persik.",
+      "oneLine": "Bunga osmanthus saja yang diseduh — aroma bunga manis mirip aprikot dan persik.",
       "oxidation": "Tanpa oksidasi · tanpa kafein",
       "ratioNote": "2 g bunga (2 sdt) untuk 300 ml",
       "rounds": "3 kali seduh",
@@ -8613,7 +8613,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-celosia": {
       "name": "Celosia",
-      "oneLine": "Bunga celosia kering yang diseduh, menghasilkan air seduhan merah muda pucat dengan rasa jernih dan sederhana.",
+      "oneLine": "Bunga celosia kering yang diseduh — menghasilkan air seduhan merah muda pucat dengan rasa jernih dan sederhana.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "3 g bunga untuk 300 ml",
       "rounds": "3 kali seduhan",
@@ -8629,7 +8629,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-violet": {
       "name": "Violet",
-      "oneLine": "Bunga violet kering yang diseduh, menghasilkan air seduhan ungu yang berubah menjadi merah muda saat terkena asam.",
+      "oneLine": "Bunga violet kering yang diseduh — menghasilkan air seduhan ungu yang berubah menjadi merah muda saat terkena asam.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "2 g bunga untuk 300 ml",
       "rounds": "3 kali seduhan",
@@ -8645,7 +8645,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-iris": {
       "name": "Iris",
-      "oneLine": "Iris tidak umum diminum sebagai teh; entri ini dibuat untuk catatan ensiklopedis.",
+      "oneLine": "Iris tidak umum diminum sebagai teh — entri ini dibuat untuk catatan ensiklopedis.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "2 g bunga untuk 300 ml",
       "rounds": "2 kali seduhan",
@@ -8661,7 +8661,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-pansy": {
       "name": "Pansy",
-      "oneLine": "Bunga pansy yang dibudidayakan untuk pangan dan diseduh, dengan warna menarik dan aroma lembut.",
+      "oneLine": "Bunga pansy yang dibudidayakan untuk pangan dan diseduh — dengan warna menarik dan aroma lembut.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "2 g bunga untuk 300 ml",
       "rounds": "3 kali seduhan",
@@ -8677,7 +8677,7 @@ window.TEAFaiDataId = (function () {
   },
   "herb-freesia": {
       "name": "Freesia",
-      "oneLine": "Freesia tidak umum diminum sebagai teh; entri ini dibuat untuk catatan ensiklopedis.",
+      "oneLine": "Freesia tidak umum diminum sebagai teh — entri ini dibuat untuk catatan ensiklopedis.",
       "oxidation": "Tidak ada · bebas kafeina",
       "ratioNote": "2 g bunga untuk 300 ml",
       "rounds": "2 kali seduhan",
@@ -8693,7 +8693,7 @@ window.TEAFaiDataId = (function () {
   },
   "black-assam-ctc": {
       "name": "Assam CTC",
-      "oneLine": "Teh hitam Assam berdaun granula yang diseduh menghasilkan warna merah pekat dan rasa malt yang kuat, tetap terasa jelas meski dicampur susu dan rempah.",
+      "oneLine": "Teh hitam Assam berdaun granula yang diseduh menghasilkan warna merah pekat dan rasa malt yang kuat — tetap terasa jelas meski dicampur susu dan rempah.",
       "oxidation": "95%",
       "ratioNote": "3 g untuk 150 ml; 3 g untuk 200 ml tanpa campuran",
       "rounds": "1–2 kali seduhan",
@@ -8770,7 +8770,7 @@ window.TEAFaiDataId = (function () {
   },
   "oolong": {
     "name": "Teh Oolong",
-    "oneLine": "Seni oksidasi sebagian: berhenti tepat pada titik yang Anda inginkan.",
+    "oneLine": "Seni oksidasi sebagian — berhenti tepat pada titik yang Anda inginkan.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g untuk 110 ml dalam gaiwan; 5 g untuk 300 ml dalam cangkir gaya Barat",
     "rounds": "7–10 seduhan",
@@ -8790,7 +8790,7 @@ window.TEAFaiDataId = (function () {
   },
   "black": {
     "name": "Teh Hitam",
-    "oneLine": "Teroksidasi penuh. Warna merah dan kekuatan untuk menahan susu berasal dari sini.",
+    "oneLine": "Teroksidasi penuh — Warna merah dan kekuatan untuk menahan susu berasal dari sini.",
     "oxidation": "80–95%",
     "ratioNote": "Untuk teh susu, gunakan 5 g untuk 200 ml agar lebih pekat",
     "rounds": "1–2 seduhan",
@@ -8811,7 +8811,7 @@ window.TEAFaiDataId = (function () {
   },
   "dark": {
     "name": "Teh Gelap · Pu-erh",
-    "oneLine": "Waktu di sini bukanlah masa simpan; waktu adalah bahan.",
+    "oneLine": "Waktu di sini bukanlah masa simpan — waktu adalah bahan.",
     "oxidation": "Pasca-fermentasi",
     "ratioNote": "5 g untuk 100 ml dalam gaiwan atau teko Yixing; bilas sekali atau dua kali",
     "rounds": "8 seduhan atau lebih",
