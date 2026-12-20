@@ -1014,7 +1014,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-hongkong": {
     "name": "Blend de Hong Kong",
-    "oneLine": "Um blend de chá com leite de Hong Kong construído principalmente sobre chá preto do Ceilão - com leite evaporado sem açúcar vira o famoso chá com leite de Hong Kong (chá com leite meia de seda).",
+    "oneLine": "Um blend de chá com leite de Hong Kong construído principalmente sobre chá preto do Ceilão — com leite evaporado sem açúcar vira o famoso chá com leite de Hong Kong (chá com leite meia de seda).",
     "oxidation": "95%",
     "ratioNote": "8 g para 200 ml; leite a gosto",
     "rounds": "Um preparo",
@@ -3784,7 +3784,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-maoxie": {
     "name": "Oolong Maoxie (Anxi)",
-    "oneLine": "Um quatro chás famosos Anxi: cultivar brotos penugem e bordas folha serrilhadas curvas garra caranguejo, daí 'caranguejo peludo'. Flor como jasmim e doçura clara.",
+    "oneLine": "Um quatro chás famosos Anxi — cultivar brotos penugem e bordas folha serrilhadas curvas garra caranguejo, daí 'caranguejo peludo'. Flor como jasmim e doçura clara.",
     "oxidation": "cerca de 20%",
     "ratioNote": "4 g para 150 ml",
     "rounds": "6–7 infusões",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Chá Amarelo de Dawu",
-    "oneLine": "Um novo chá amarelo do condado de Dawu, Hubei, feito com folhas de verão e outono; o amarelamento triplo dá aroma de mel e doçura suave.",
+    "oneLine": "Um novo chá amarelo do condado de Dawu, Hubei, feito com folhas de verão e outono — o amarelamento triplo dá aroma de mel e doçura suave.",
     "oxidation": "cerca de 20%",
     "ratioNote": "3–4 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Chá Amarelo de Zhaoqing",
-    "oneLine": "Um chá amarelo das encostas quentes e úmidas de Zhaoqing, em Guangdong, amarelado por menhuang até um licor dourado com doçura suave e calor de grão cozido.",
+    "oneLine": "Um chá amarelo das encostas quentes e úmidas de Zhaoqing, em Guangdong — amarelado por menhuang até um licor dourado com doçura suave e calor de grão cozido.",
     "oxidation": "15%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -3831,7 +3831,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Brotos dourados da cultivar Huangjinya colhidos antes de Qingming, com doçura e umami claros e muito pouco amargor.",
+    "oneLine": "Brotos dourados da cultivar Huangjinya colhidos antes de Qingming — com doçura e umami claros e muito pouco amargor.",
     "oxidation": "cerca de 10%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Um tuo de pu-erh maduro de Xiaguan criado para exportação para a França, conhecido pela doçura redonda e aroma fermentado de caramelo.",
+    "oneLine": "Um tuo de pu-erh maduro de Xiaguan criado para exportação para a França — conhecido pela doçura redonda e aroma fermentado de caramelo.",
     "oxidation": "pós-fermentado",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Um pu-erh de folha grande de Menghai, Xishuangbanna, Yunnan, conhecido pela força e doçura que retorna.",
+    "oneLine": "Um pu-erh de folha grande de Menghai — Xishuangbanna, Yunnan, conhecido pela força e doçura que retorna.",
     "oxidation": "pós-fermentado",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Baozhong taiwanês da cultivar Qingxin Oolong, levemente oxidado e enrolado em tiras, com florais claros de orquídea e gardênia.",
+    "oneLine": "Baozhong taiwanês da cultivar Qingxin Oolong — levemente oxidado e enrolado em tiras, com florais claros de orquídea e gardênia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "O nome da melhor classificação da Peônia Branca: um broto grande e carnudo do início da primavera com uma folha pequena começando a abrir.",
+    "oneLine": "O nome da melhor classificação da Peônia Branca — um broto grande e carnudo do início da primavera com uma folha pequena começando a abrir.",
     "oxidation": "cerca de 5–10%",
     "ratioNote": "4–5 g para 150 ml",
     "rounds": "5–6 infusões",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Um chá branco de fragrância clara semelhante a orquídea, feito murchando e secando brotos e folhas jovens da cultivar de folha grande Shuixian, mais conhecida como cultivar de oolong.",
+    "oneLine": "Um chá branco de fragrância clara semelhante a orquídea — feito murchando e secando brotos e folhas jovens da cultivar de folha grande Shuixian, mais conhecida como cultivar de oolong.",
     "oxidation": "cerca de 5–10%",
     "ratioNote": "4 g para 200 ml",
     "rounds": "5–6 infusões",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Um chá branco da cultivar Jiulong Dabai do condado de Songxi, Fujian, conhecido por brotos grandes e carnudos, penugem prateada densa, aroma floral claro e doçura.",
+    "oneLine": "Um chá branco da cultivar Jiulong Dabai do condado de Songxi, Fujian — conhecido por brotos grandes e carnudos, penugem prateada densa, aroma floral claro e doçura.",
     "oxidation": "cerca de 5–10%",
     "ratioNote": "4–5 g para 150 ml",
     "rounds": "4–6 infusões",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-sylhet": {
     "name": "Chá Sylhet CTC",
-    "oneLine": "Chá preto de Sylhet, no vale do Surma, com aroma de malte, corpo espesso e adstringência firme, adequado ao doodh cha leitoso e doce.",
+    "oneLine": "Chá preto de Sylhet, no vale do Surma, com aroma de malte — corpo espesso e adstringência firme, adequado ao doodh cha leitoso e doce.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-lahijan": {
     "name": "Chá Lahijan",
-    "oneLine": "Chá preto iraniano de Lahijan, na costa do Cáspio, com malte suave, adstringência leve e uma doçura tranquila no final.",
+    "oneLine": "Chá preto iraniano de Lahijan, na costa do Cáspio — com malte suave, adstringência leve e uma doçura tranquila no final.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-gaba": {
     "name": "Oolong GABA",
-    "oneLine": "Um oolong de Taiwan cujo teor de GABA é elevado por tratamento anaeróbico, marcado por doçura de fruta madura e um gole suave e redondo.",
+    "oneLine": "Um oolong de Taiwan cujo teor de GABA é elevado por tratamento anaeróbico — marcado por doçura de fruta madura e um gole suave e redondo.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em gaiwan",
     "rounds": "6–8 infusões",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Um chá de rocha de Wuyi de cultivar moderno, com flores que lembram rosa, criado por cultivar, agitação e torra, e não por aromatização.",
+    "oneLine": "Um chá de rocha de Wuyi de cultivar moderno — com flores que lembram rosa, criado por cultivar, agitação e torra, e não por aromatização.",
     "oxidation": "50%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Uma cultivar muito aromática, obtida do cruzamento de Tie Guan Yin com Huang Dan, feita pelos métodos do chá de rocha de Wuyi, com flores de peônia e doçura redonda.",
+    "oneLine": "Uma cultivar muito aromática, obtida do cruzamento de Tie Guan Yin com Huang Dan — feita pelos métodos do chá de rocha de Wuyi, com flores de peônia e doçura redonda.",
     "oxidation": "50%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Um chá de rocha de Wuyi conhecido como linhagem do grupo de arbustos-mãe do Da Hong Pao, centrado em corpo espesso, rima de rocha profunda e final longo de torra.",
+    "oneLine": "Um chá de rocha de Wuyi conhecido como linhagem do grupo de arbustos-mãe do Da Hong Pao — centrado em corpo espesso, rima de rocha profunda e final longo de torra.",
     "oxidation": "55%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Um chá de rocha de Wuyi discutido como linhagem única do grupo de arbustos-mãe do Da Hong Pao, centrado no equilíbrio entre flores, mineral de rocha e doçura espessa.",
+    "oneLine": "Um chá de rocha de Wuyi discutido como linhagem única do grupo de arbustos-mãe do Da Hong Pao — centrado no equilíbrio entre flores, mineral de rocha e doçura espessa.",
     "oxidation": "55%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Um tradicional chá de rocha de Wuyi de arbusto nomeado, de folhas pequenas e pontudas e brotação muito tardia, um oolong tostado diferente do chá verde coreano jakseol.",
+    "oneLine": "Um tradicional chá de rocha de Wuyi de arbusto nomeado — de folhas pequenas e pontudas e brotação muito tardia, um oolong tostado diferente do chá verde coreano jakseol.",
     "oxidation": "50%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Um chá de rocha de Wuyi da cultivar 305, selecionada da descendência de Huang Jin Gui, com fragrância doce floral-frutada sobre uma nota suave de rocha.",
+    "oneLine": "Um chá de rocha de Wuyi da cultivar 305, selecionada da descendência de Huang Jin Gui — com fragrância doce floral-frutada sobre uma nota suave de rocha.",
     "oxidation": "50%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Dan Cong Jiang Hua Xiang",
-    "oneLine": "Um tipo de aroma de dan cong da Fênix marcado por fragrância límpida de flor de gengibre com uma leve borda quente.",
+    "oneLine": "Um tipo de aroma de dan cong da Fênix — marcado por fragrância límpida de flor de gengibre com uma leve borda quente.",
     "oxidation": "45%",
     "ratioNote": "6 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Dan Cong Xue Pian",
-    "oneLine": "O nome sazonal do dan cong da Fênix feito com folha de inverno após o Início do Inverno, marcado por fragrância alta e sabor leve.",
+    "oneLine": "O nome sazonal do dan cong da Fênix feito com folha de inverno após o Início do Inverno — marcado por fragrância alta e sabor leve.",
     "oxidation": "40%",
     "ratioNote": "6 g para 110 ml em gaiwan",
     "rounds": "6–8 infusões",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Chá Âmbar Georgiano",
-    "oneLine": "Um chá moderno parcialmente oxidado de folha do oeste da Geórgia, marcado por licor âmbar e doçura de mel.",
+    "oneLine": "Um chá moderno parcialmente oxidado de folha do oeste da Geórgia — marcado por licor âmbar e doçura de mel.",
     "oxidation": "55%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Um oolong de baixa altitude da aldeia de Gangkou, na ponta sul de Taiwan, marcado por doçura que retorna após o amargor e torra tostada.",
+    "oneLine": "Um oolong de baixa altitude da aldeia de Gangkou — na ponta sul de Taiwan, marcado por doçura que retorna após o amargor e torra tostada.",
     "oxidation": "50%",
     "ratioNote": "5 g para 110 ml em gaiwan",
     "rounds": "6–8 infusões",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-guranse": {
     "name": "Oolong Guranse do Nepal",
-    "oneLine": "Um chá de folha parcialmente oxidado da propriedade Guranse em Dhankuta, Nepal, com flores, fruta que lembra moscatel e doçura de mel em linha límpida.",
+    "oneLine": "Um chá de folha parcialmente oxidado da propriedade Guranse em Dhankuta — Nepal, com flores, fruta que lembra moscatel e doçura de mel em linha límpida.",
     "oxidation": "40%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Um oolong de cultivar de Pinghe, em Fujian, nomeado por seus brotos verde-esbranquiçados e fragrância de orquídea, límpido e doce.",
+    "oneLine": "Um oolong de cultivar de Pinghe, em Fujian — nomeado por seus brotos verde-esbranquiçados e fragrância de orquídea, límpido e doce.",
     "oxidation": "35%",
     "ratioNote": "5 g para 110 ml em gaiwan",
     "rounds": "6–8 infusões",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-jianou": {
     "name": "Oolong Jian'ou",
-    "oneLine": "Um oolong regional de Jian'ou, no norte de Fujian, com tostado de cereais torrados, notas florais e frutadas, e corpo espesso.",
+    "oneLine": "Um oolong regional de Jian'ou, no norte de Fujian — com tostado de cereais torrados, notas florais e frutadas, e corpo espesso.",
     "oxidation": "55%",
     "ratioNote": "7 g para 110 ml em gaiwan",
     "rounds": "8–10 infusões",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-gaba": {
     "name": "Chá Verde GABA",
-    "oneLine": "Chá verde cujo GABA é elevado por tratamento anaeróbico com nitrogênio, com aroma herbáceo, acidez suave e doçura arredondada.",
+    "oneLine": "Chá verde cujo GABA é elevado por tratamento anaeróbico com nitrogênio — com aroma herbáceo, acidez suave e doçura arredondada.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "O chá verde cotidiano do Japão, de folhas grandes colhidas tarde, leve e tostado ao lado de uma refeição.",
+    "oneLine": "O chá verde cotidiano do Japão — de folhas grandes colhidas tarde, leve e tostado ao lado de uma refeição.",
     "oxidation": "0%",
     "ratioNote": "4 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Chá verde japonês feito de talos, não de folhas, com pouca adstringência e uma doçura cremosa suave.",
+    "oneLine": "Chá verde japonês feito de talos, não de folhas — com pouca adstringência e uma doçura cremosa suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "O nome geral do chá verde de material de folha grande de Yunnan, com corpo espesso e aroma herbáceo-floral profundo.",
+    "oneLine": "O nome geral do chá verde de material de folha grande de Yunnan — com corpo espesso e aroma herbáceo-floral profundo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Verde Zi Juan de Taiwan",
-    "oneLine": "Chá verde cultivado em Taiwan a partir da cultivar Zi Juan, melhorada em Yunnan, com folha roxa, aroma floral e um toque de fruta.",
+    "oneLine": "Chá verde cultivado em Taiwan a partir da cultivar Zi Juan — melhorada em Yunnan, com folha roxa, aroma floral e um toque de fruta.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Um chá regional de Ishikawa feito torrando talos em vez de folha, com aroma tostado e doçura suave.",
+    "oneLine": "Um chá regional de Ishikawa feito torrando talos em vez de folha — com aroma tostado e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Chá verde que carrega a tradição Chan do Templo Jingshan, perto de Hangzhou, com aroma herbáceo límpido e doçura suave.",
+    "oneLine": "Chá verde que carrega a tradição Chan do Templo Jingshan — perto de Hangzhou, com aroma herbáceo límpido e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Chá verde de broto jovem da Rocha Tianzun, em Tonglu, Zhejiang, com aroma alto e limpo e doçura suave.",
+    "oneLine": "Chá verde de broto jovem da Rocha Tianzun — em Tonglu, Zhejiang, com aroma alto e limpo e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-kolkhida": {
     "name": "Verde Georgiano Kolkhida",
-    "oneLine": "Chá verde georgiano da planície de Kolkheti, no Mar Negro, com erva suave e brilho que lembra cítricos.",
+    "oneLine": "Chá verde georgiano da planície de Kolkheti — no Mar Negro, com erva suave e brilho que lembra cítricos.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-trasen": {
     "name": "Chá de Lótus do Lago Oeste",
-    "oneLine": "Um chá aromatizado vietnamita: chá verde perfumado com os estames do lótus Bach Diep do Lago Oeste, em Hanói, de fragrância suave.",
+    "oneLine": "Um chá aromatizado vietnamita — chá verde perfumado com os estames do lótus Bach Diep do Lago Oeste, em Hanói, de fragrância suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-ankang": {
     "name": "Chá Verde de Ankang Rico em Selênio",
-    "oneLine": "Chá verde dos solos ricos em selênio de Ankang, em Shaanxi, com aroma límpido e doçura suave.",
+    "oneLine": "Chá verde dos solos ricos em selênio de Ankang — em Shaanxi, com aroma límpido e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Chá verde da cultivar Huangjin de Baojing, Hunan, com umami e doçura marcantes nos brotos do início da primavera.",
+    "oneLine": "Chá verde da cultivar Huangjin de Baojing, Hunan — com umami e doçura marcantes nos brotos do início da primavera.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-fenggang": {
     "name": "Chá de Fenggang com Zinco e Selênio",
-    "oneLine": "Chá verde de Fenggang, Guizhou, nomeado por seu solo com zinco e selênio, com um sabor de altitude límpido e suave.",
+    "oneLine": "Chá verde de Fenggang, Guizhou — nomeado por seu solo com zinco e selênio, com um sabor de altitude límpido e suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Chá verde Maojian de Guzhang, nas montanhas Wuling de Hunan, com brotos cobertos de penugem, aroma límpido e umami.",
+    "oneLine": "Chá verde Maojian de Guzhang, nas montanhas Wuling de Hunan — com brotos cobertos de penugem, aroma límpido e umami.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Chá verde de Yunwu Shan, Guiding, Guizhou, uma origem registrada como tributo, com aroma límpido e doçura suave.",
+    "oneLine": "Chá verde de Yunwu Shan, Guiding, Guizhou — uma origem registrada como tributo, com aroma límpido e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-hainan": {
     "name": "Chá Verde de Hainan",
-    "oneLine": "Chá verde dos arredores de Wuzhishan, na tropical Hainan, com grama intensa de folha grande e sabor firme.",
+    "oneLine": "Chá verde dos arredores de Wuzhishan — na tropical Hainan, com grama intensa de folha grande e sabor firme.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Um chá verde de brotos achatados do monte Mengding, Sichuan, com penugem prateada, aroma límpido e doçura suave.",
+    "oneLine": "Um chá verde de brotos achatados do monte Mengding — Sichuan, com penugem prateada, aroma límpido e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Brotos dormentes de inverno secos de árvores de chá de Yunnan, com notas de pinho, resina e mel e muito pouca adstringência.",
+    "oneLine": "Brotos dormentes de inverno secos de árvores de chá de Yunnan — com notas de pinho, resina e mel e muito pouca adstringência.",
     "oxidation": "5%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "4–6 infusões",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-zijuan": {
     "name": "Chá Branco Zi Juan",
-    "oneLine": "Um chá branco de Zi Juan, cultivar criada em Yunnan com brotos e folhas roxos, que mostra flores e fruta que lembra uva.",
+    "oneLine": "Um chá branco de Zi Juan — cultivar criada em Yunnan com brotos e folhas roxos, que mostra flores e fruta que lembra uva.",
     "oxidation": "8%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–5 infusões",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Silver Tips do Ceilão",
-    "oneLine": "Um chá branco do Sri Lanka feito só de brotos, com notas límpidas de mel e flores e quase nenhuma adstringência.",
+    "oneLine": "Um chá branco do Sri Lanka feito só de brotos — com notas límpidas de mel e flores e quase nenhuma adstringência.",
     "oxidation": "5%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-malawi-antlers": {
     "name": "Chá Branco Antlers Satemwa do Malawi",
-    "oneLine": "Um chá branco de talos jovens e brotos da Fazenda Satemwa, no Malawi, com mel, doçura que lembra baunilha e aroma amadeirado.",
+    "oneLine": "Um chá branco de talos jovens e brotos da Fazenda Satemwa — no Malawi, com mel, doçura que lembra baunilha e aroma amadeirado.",
     "oxidation": "8%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–5 infusões",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-suoi-giang": {
     "name": "Silver Tips Silvestres de Suoi Giang",
-    "oneLine": "Um chá branco dos brotos de árvores antigas Shan Tuyet das terras altas de Suoi Giang, no Vietnã, com aroma de flores silvestres e doçura que cresce devagar.",
+    "oneLine": "Um chá branco dos brotos de árvores antigas Shan Tuyet das terras altas de Suoi Giang — no Vietnã, com aroma de flores silvestres e doçura que cresce devagar.",
     "oxidation": "5%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–5 infusões",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-chenpi": {
     "name": "Chá Branco Chen Pi",
-    "oneLine": "Uma mistura de casca de tangerina envelhecida e chá branco, preparada junta para que o perfume vivo da casca se sobreponha à doçura do chá branco. A foto mostra um estilo de mini-bolo comprimido; ele também é feito solto, sem compressão, mas uma foto de bolo comprimido foi usada deliberadamente aqui.",
+    "oneLine": "Uma mistura de casca de tangerina envelhecida e chá branco, preparada junta para que o perfume vivo da casca se sobreponha à doçura do chá branco. A foto mostra um estilo de mini-bolo comprimido — ele também é feito solto, sem compressão, mas uma foto de bolo comprimido foi usada deliberadamente aqui.",
     "oxidation": "10%",
     "ratioNote": "4 g para 200 ml",
     "rounds": "3–5 infusões",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Um chá branco de Fujian feito de folhas colhidas no inverno, murchadas e secas, que dá uma doçura redonda e profunda a partir de folha grosseira.",
+    "oneLine": "Um chá branco de Fujian feito de folhas colhidas no inverno — murchadas e secas, que dá uma doçura redonda e profunda a partir de folha grosseira.",
     "oxidation": "10%",
     "ratioNote": "4 g para 200 ml",
     "rounds": "3–5 infusões",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-hadong": {
     "name": "Hwangcha de Hadong",
-    "oneLine": "Um chá amarelo coreano oxidado de Hadong, abaixo do Jirisan, com grão tostado, doçura redonda e baixa adstringência.",
+    "oneLine": "Um chá amarelo coreano oxidado de Hadong — abaixo do Jirisan, com grão tostado, doçura redonda e baixa adstringência.",
     "oxidation": "15%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Um chá amarelo de brotos dos arredores do monte Mogan, Zhejiang, amarelado até uma infusão dourada com doçura de castanha e milho e flores discretas.",
+    "oneLine": "Um chá amarelo de brotos dos arredores do monte Mogan, Zhejiang — amarelado até uma infusão dourada com doçura de castanha e milho e flores discretas.",
     "oxidation": "10%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-zijuan": {
     "name": "Chá Preto Zi Juan",
-    "oneLine": "Chá preto da folha roxa da cultivar Zijuan de Yunnan, com casca de uva, flores e uma doçura levemente ácida.",
+    "oneLine": "Chá preto da folha roxa da cultivar Zijuan de Yunnan — com casca de uva, flores e uma doçura levemente ácida.",
     "oxidation": "90%",
     "ratioNote": "5 g para 100 ml",
     "rounds": "5–7 infusões",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-nuomixiang": {
     "name": "Pu'er Nuo Mi Xiang",
-    "oneLine": "Pu'er maduro de Yunnan com perfume de folha de nuo mi xiang adicionado; aroma de arroz glutinoso sobre a doçura suave do chá maduro.",
+    "oneLine": "Pu'er maduro de Yunnan com perfume de folha de nuo mi xiang adicionado — aroma de arroz glutinoso sobre a doçura suave do chá maduro.",
     "oxidation": "Pós-fermentado · maduro",
     "ratioNote": "7 g para 100 ml, um enxágue",
     "rounds": "6–8 infusões",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Grânulos naturalmente aglomerados da fermentação em pilha do pu'er maduro, que se abrem devagar com doçura profunda e duradoura.",
+    "oneLine": "Grânulos naturalmente aglomerados da fermentação em pilha do pu'er maduro — que se abrem devagar com doçura profunda e duradoura.",
     "oxidation": "Pós-fermentado · maduro",
     "ratioNote": "7 g para 100 ml, um enxágue",
     "rounds": "8–10 infusões",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Folhas grandes e maduras da separação do pu'er, com baixo amargor e doçura plena e duradoura.",
+    "oneLine": "Folhas grandes e maduras da separação do pu'er — com baixo amargor e doçura plena e duradoura.",
     "oxidation": "Pós-fermentado · cru",
     "ratioNote": "7 g para 100 ml, um enxágue",
     "rounds": "8–10 infusões",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Pu'er maduro de Yunnan recheado em uma pequena tangerina verde de Xinhui e seco; aroma vivo da casca sobre a doçura do chá maduro.",
+    "oneLine": "Pu'er maduro de Yunnan recheado em uma pequena tangerina verde de Xinhui e seco — aroma vivo da casca sobre a doçura do chá maduro.",
     "oxidation": "Pós-fermentado · maduro",
     "ratioNote": "Uma peça (cerca de 7 g) para 200 ml, um enxágue",
     "rounds": "6–8 infusões",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Um chá pós-fermentado de Otoyo, Kochi, feito por fermentação com mofo e depois com ácido láctico, levemente ácido e macio.",
+    "oneLine": "Um chá pós-fermentado de Otoyo, Kochi — feito por fermentação com mofo e depois com ácido láctico, levemente ácido e macio.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Um chá escuro de Anhui envelhecido em cestas de bambu, profundo e macio, cujo nome comercial exige uma verificação cuidadosa da origem.",
+    "oneLine": "Um chá escuro de Anhui envelhecido em cestas de bambu — profundo e macio, cujo nome comercial exige uma verificação cuidadosa da origem.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 150 ml",
     "rounds": "6 ou mais infusões",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Um chá escuro da região de Luxi, em Qimen, envelhecido em cestas forradas com junco de bambu, com aroma que lembra noz de bétele e doçura macia.",
+    "oneLine": "Um chá escuro da região de Luxi, em Qimen — envelhecido em cestas forradas com junco de bambu, com aroma que lembra noz de bétele e doçura macia.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 150 ml",
     "rounds": "6 ou mais infusões",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "O chá de fermentação láctica do povo De'ang de Yunnan, fermentado enterrado em tubos de bambu, tanto preparado para beber quanto comido como prato.",
+    "oneLine": "O chá de fermentação láctica do povo De'ang de Yunnan — fermentado enterrado em tubos de bambu, tanto preparado para beber quanto comido como prato.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Chá escuro de Anhua, em Hunan, prensado em tijolo, com fumaça de pinho, doçura que lembra tâmara e corpo pesado.",
+    "oneLine": "Chá escuro de Anhua, em Hunan, prensado em tijolo — com fumaça de pinho, doçura que lembra tâmara e corpo pesado.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 150 ml",
     "rounds": "6 ou mais infusões",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Chá escuro em lâminas finas de Qujiang, em Hunan, citado em registros das dinastias Tang e Cinco Dinastias, com leve fumaça de pinho e doçura macia.",
+    "oneLine": "Chá escuro em lâminas finas de Qujiang, em Hunan — citado em registros das dinastias Tang e Cinco Dinastias, com leve fumaça de pinho e doçura macia.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 150 ml",
     "rounds": "6 ou mais infusões",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-buckwheat": {
     "name": "Chá de trigo-sarraceno",
-    "oneLine": "Uma infusão de sementes torradas de trigo-sarraceno, marcada por aroma saboroso de grão e doçura atrás de um leve amargor.",
+    "oneLine": "Uma infusão de sementes torradas de trigo-sarraceno — marcada por aroma saboroso de grão e doçura atrás de um leve amargor.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "5 g para 300 ml",
     "rounds": "3–4 infusões",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Um chá substituto do sudoeste da China, de folhas de Litsea, marcado por aroma fresco e doçura longa.",
+    "oneLine": "Um chá substituto do sudoeste da China — de folhas de Litsea, marcado por aroma fresco e doçura longa.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "3 g para 300 ml",
     "rounds": "3–4 infusões",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-baisha": {
     "name": "Chá verde de Baisha",
-    "oneLine": "Um chá verde cultivado sob o sol tropical de Hainan, com sabor marcante e uma doçura de retorno clara.",
+    "oneLine": "Um chá verde cultivado sob o sol tropical de Hainan — com sabor marcante e uma doçura de retorno clara.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Um chá famoso de Sichuan feito com pequenos brotos jovens achatados, em forma de língua de pardal.",
+    "oneLine": "Um chá famoso de Sichuan feito com pequenos brotos jovens achatados — em forma de língua de pardal.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Um chá verde de Chongqing, de Banan, feito como brotos em forma de agulha com penugem prateada.",
+    "oneLine": "Um chá verde de Chongqing, de Banan — feito como brotos em forma de agulha com penugem prateada.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-baohong": {
     "name": "Chá Baohong",
-    "oneLine": "Um chá verde de folha pequena a média da montanha Baohong, Yiliang, Yunnan, com registro de tributo das dinastias Ming e Qing.",
+    "oneLine": "Um chá verde de folha pequena a média da montanha Baohong — Yiliang, Yunnan, com registro de tributo das dinastias Ming e Qing.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Um chá verde de Zhejiang, de Changshan, com penugem prateada bem visível e sabor limpo e fresco.",
+    "oneLine": "Um chá verde de Zhejiang, de Changshan — com penugem prateada bem visível e sabor limpo e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Um chá verde hongqing de folha grande das encostas de Cangshan, em Dali, com penugem que lembra neve e aroma rico.",
+    "oneLine": "Um chá verde hongqing de folha grande das encostas de Cangshan — em Dali, com penugem que lembra neve e aroma rico.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Um chá verde em estilo Maojian de Caihua, em Wufeng, Hubei, com aroma limpo e doçura de retorno.",
+    "oneLine": "Um chá verde em estilo Maojian de Caihua — em Wufeng, Hubei, com aroma limpo e doçura de retorno.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-duobei": {
     "name": "Chá Duobei",
-    "oneLine": "Um chá verde das terras altas de Guizhou: aroma herbáceo profundo, adstringência limpa, depois doçura de retorno.",
+    "oneLine": "Um chá verde das terras altas de Guizhou — aroma herbáceo profundo, adstringência limpa, depois doçura de retorno.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-dali-gantong": {
     "name": "Chá Gantong de Dali",
-    "oneLine": "Um chá verde dos arredores do templo Gantong, em Dali, Yunnan, com notas florais e retrogosto longo.",
+    "oneLine": "Um chá verde dos arredores do templo Gantong — em Dali, Yunnan, com notas florais e retrogosto longo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Um chá verde de Hanzhong, Shaanxi, com folha curvada como sobrancelha e aroma de castanha.",
+    "oneLine": "Um chá verde de Hanzhong, Shaanxi — com folha curvada como sobrancelha e aroma de castanha.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "A classificação mais alta da família Dafang de Anhui, prensada achatada e frita na panela.",
+    "oneLine": "A classificação mais alta da família Dafang de Anhui — prensada achatada e frita na panela.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Um chá verde do norte de Shandong: folha grossa, aroma tostado e persistência.",
+    "oneLine": "Um chá verde do norte de Shandong — folha grossa, aroma tostado e persistência.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Um chá verde das montanhas Yaoli de Fuliang, Jiangxi, com aroma floral limpo, doçura macia e final limpo.",
+    "oneLine": "Um chá verde das montanhas Yaoli de Fuliang — Jiangxi, com aroma floral limpo, doçura macia e final limpo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Um chá verde de brotos jovens penugentos da montanha Yunwu, Guiding, Guizhou, com doçura limpa e textura macia.",
+    "oneLine": "Um chá verde de brotos jovens penugentos da montanha Yunwu — Guiding, Guizhou, com doçura limpa e textura macia.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Um chá verde da montanha Guzhu, Changxing, Zhejiang, com brotos jovens arroxeados, aroma limpo que lembra orquídea e retrogosto doce longo.",
+    "oneLine": "Um chá verde da montanha Guzhu, Changxing, Zhejiang — com brotos jovens arroxeados, aroma limpo que lembra orquídea e retrogosto doce longo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Pico de Prata de Gaoqiao",
-    "oneLine": "Um chá verde de Hunan, de Gaoqiao, com brotos em forma de agulha em penugem prateada ereta, aroma alto e limpo e doçura macia.",
+    "oneLine": "Um chá verde de Hunan, de Gaoqiao — com brotos em forma de agulha em penugem prateada ereta, aroma alto e limpo e doçura macia.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Um chá verde achatado do distrito montanhoso Gelao de Daozhen, Guizhou, com folha cor de jade, herbáceo de montanha e doçura macia.",
+    "oneLine": "Um chá verde achatado do distrito montanhoso Gelao de Daozhen — Guizhou, com folha cor de jade, herbáceo de montanha e doçura macia.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Um chá verde de alta montanha das encostas da montanha Huanggang, em Jiangxi, com licor de jade e aroma verde limpo e duradouro.",
+    "oneLine": "Um chá verde de alta montanha das encostas da montanha Huanggang — em Jiangxi, com licor de jade e aroma verde limpo e duradouro.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Um chá verde das encostas Dabie de Hong'an, Hubei, com folha fina em forma de agulha, aroma verde limpo e doçura cheia.",
+    "oneLine": "Um chá verde das encostas Dabie de Hong'an, Hubei — com folha fina em forma de agulha, aroma verde limpo e doçura cheia.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jietan-green": {
     "name": "Chá Verde Jietan",
-    "oneLine": "Um chá famoso histórico do Monte Jietan, em Yuanling, Hunan, com nota de castanha e doçura prolongada que retorna.",
+    "oneLine": "Um chá famoso histórico do Monte Jietan, em Yuanling — Hunan, com nota de castanha e doçura prolongada que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Peônia Verde de Jiangshan",
-    "oneLine": "Um chá verde da cordilheira Xianxia, em Jiangshan, Zhejiang, cujos brotos se abrem como peônias na água, com aroma límpido.",
+    "oneLine": "Um chá verde da cordilheira Xianxia, em Jiangshan — Zhejiang, cujos brotos se abrem como peônias na água, com aroma límpido.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jiukeng": {
     "name": "Chá Jiukeng",
-    "oneLine": "Um chá famoso histórico de Jiukeng, em Chun'an, Zhejiang, com aroma verde arrumado, doçura suave e seu status como terra natal da cultivar Jiukeng.",
+    "oneLine": "Um chá famoso histórico de Jiukeng, em Chun'an, Zhejiang — com aroma verde arrumado, doçura suave e seu status como terra natal da cultivar Jiukeng.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Chá Budista de Jiuhua",
-    "oneLine": "Um chá verde do Monte Jiuhua, Anhui, feito em formas plana-reta e em tiras, com aroma floral, límpido ou de castanha e doçura limpa.",
+    "oneLine": "Um chá verde do Monte Jiuhua, Anhui, feito em formas plana-reta e em tiras — com aroma floral, límpido ou de castanha e doçura limpa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Neve Verde de Jingting",
-    "oneLine": "Um chá verde assado do Monte Jingting, Xuancheng, Anhui, nomeado pelos brotos penugentos que flutuam na xícara como neve.",
+    "oneLine": "Um chá verde assado do Monte Jingting, Xuancheng — Anhui, nomeado pelos brotos penugentos que flutuam na xícara como neve.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jingan-baicha": {
     "name": "Chá Verde de Folha Branca de Jing'an",
-    "oneLine": "Um chá verde de folha branca de Jing'an, Jiangxi: chamado de 'chá branco' por suas folhas pálidas de primavera, mas feito como chá verde.",
+    "oneLine": "Um chá verde de folha branca de Jing'an, Jiangxi — chamado de 'chá branco' por suas folhas pálidas de primavera, mas feito como chá verde.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Chá Fragrância de Orquídea de Jingxian",
-    "oneLine": "Um chá verde do condado de Jing, Anhui, nomeado pela própria fragrância de orquídea da folha e moldado como lâminas de tesoura de bordado.",
+    "oneLine": "Um chá verde do condado de Jing, Anhui — nomeado pela própria fragrância de orquídea da folha e moldado como lâminas de tesoura de bordado.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Um chá verde plano criado em Zhenjiang, Jiangsu, na década de 1980, com brotos planos e retos e aroma límpido e alto.",
+    "oneLine": "Um chá verde plano criado em Zhenjiang, Jiangsu — na década de 1980, com brotos planos e retos e aroma límpido e alto.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jintan-queshe": {
     "name": "Língua de Pardal de Jintan",
-    "oneLine": "Um chá verde plano tostado na panela de Jintan, Jiangsu, cujos pequenos brotos planos dão aroma verde límpido e doçura suave.",
+    "oneLine": "Um chá verde plano tostado na panela de Jintan, Jiangsu — cujos pequenos brotos planos dão aroma verde límpido e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Um chá verde tostado na panela de Jinggangshan, Jiangxi, com tiras curvadas em gancho, penugem visível, aroma límpido e sabor doce e suave.",
+    "oneLine": "Um chá verde tostado na panela de Jinggangshan, Jiangxi — com tiras curvadas em gancho, penugem visível, aroma límpido e sabor doce e suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Um chá verde em forma de agulha de Kaihua, Zhejiang, com brotos eretos, cor três-verdes e aroma floral límpido e alto.",
+    "oneLine": "Um chá verde em forma de agulha de Kaihua, Zhejiang — com brotos eretos, cor três-verdes e aroma floral límpido e alto.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-kanghe": {
     "name": "Chá Kanghe",
-    "oneLine": "Um chá verde de Kanghe, Heyuan, Guangdong, com aroma límpido em camadas pela tostagem, e sabor limpo e suave com doçura que retorna.",
+    "oneLine": "Um chá verde de Kanghe, Heyuan, Guangdong — com aroma límpido em camadas pela tostagem, e sabor limpo e suave com doçura que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Um chá verde estilo Maofeng de Lanxi, Zhejiang, com forma semelhante à orquídea, aroma doce de orquídea e sabor doce e fresco.",
+    "oneLine": "Um chá verde estilo Maofeng de Lanxi, Zhejiang — com forma semelhante à orquídea, aroma doce de orquídea e sabor doce e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Chá Bola de Prata de Leishan",
-    "oneLine": "Um chá verde em forma de bola de Leishan, Guizhou; a bola coberta de penugem abre lentamente com aroma límpido e doçura que retorna.",
+    "oneLine": "Um chá verde em forma de bola de Leishan, Guizhou — a bola coberta de penugem abre lentamente com aroma límpido e doçura que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–4 infusões",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-liping-queshe": {
     "name": "Língua de Pardal de Liping",
-    "oneLine": "Um chá verde plano de brotos únicos de Liping, Guizhou, com frescor herbáceo límpido, florais tênues e leve doçura.",
+    "oneLine": "Um chá verde plano de brotos únicos de Liping — Guizhou, com frescor herbáceo límpido, florais tênues e leve doçura.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Um chá verde de primavera de Yizheng, Yangzhou, Jiangsu, cujas folhas finas e curvadas como broto de salgueiro dão aroma límpido e de castanha com doçura suave.",
+    "oneLine": "Um chá verde de primavera de Yizheng, Yangzhou, Jiangsu — cujas folhas finas e curvadas como broto de salgueiro dão aroma límpido e de castanha com doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-magu": {
     "name": "Chá Magu",
-    "oneLine": "Um chá verde ao redor do Monte Magu, Nancheng, Jiangxi, com tiras penugentas apertadas, aroma fresco e limpo e sabor pleno e suave.",
+    "oneLine": "Um chá verde ao redor do Monte Magu, Nancheng, Jiangxi — com tiras penugentas apertadas, aroma fresco e limpo e sabor pleno e suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–4 infusões",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Um chá verde plano do sopé do Monte Mao, Jurong, Jiangsu, cujas folhas planas e retas dão aroma límpido e floral tênue com doçura limpa.",
+    "oneLine": "Um chá verde plano do sopé do Monte Mao, Jurong, Jiangsu — cujas folhas planas e retas dão aroma límpido e floral tênue com doçura limpa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Um chá verde plano de brotos planos e retos de Meitan, Guizhou, com aroma de castanha, rica profundidade umami e doçura suave.",
+    "oneLine": "Um chá verde plano de brotos planos e retos de Meitan — Guizhou, com aroma de castanha, rica profundidade umami e doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Chá Nuvem-Névoa de Nanyue",
-    "oneLine": "Um chá verde tostado na panela do Monte Heng, Hunan, com aroma de castanha em camadas com orquídea, licor límpido e longa doçura que retorna.",
+    "oneLine": "Um chá verde tostado na panela do Monte Heng, Hunan — com aroma de castanha em camadas com orquídea, licor límpido e longa doçura que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–4 infusões",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Língua de Pardal de Ningqiang",
-    "oneLine": "Um chá verde língua-de-pardal tostado na panela de Ningqiang, Shaanxi, com aroma alto e sabor suave e doce.",
+    "oneLine": "Um chá verde língua-de-pardal tostado na panela de Ningqiang — Shaanxi, com aroma alto e sabor suave e doce.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Chá Nuwa de Pingli",
-    "oneLine": "Uma marca de chá verde de Pingli, Shaanxi, nas linhas Yinfeng, Yunwu e Maojian, com aroma alto e duradouro.",
+    "oneLine": "Uma marca de chá verde de Pingli, Shaanxi — nas linhas Yinfeng, Yunwu e Maojian, com aroma alto e duradouro.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Chá Rizhu de Pingshui",
-    "oneLine": "Um chá famoso histórico de Pingshui, Shaoxing, Zhejiang, enrolado como broto com aroma de castanha e longa doçura.",
+    "oneLine": "Um chá famoso histórico de Pingshui, Shaoxing — Zhejiang, enrolado como broto com aroma de castanha e longa doçura.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–4 infusões",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Língua de Pardal de Pujiang",
-    "oneLine": "Um chá verde língua-de-pardal tostado na panela de Pujiang, Sichuan, com cor esmeralda, aroma alto e sabor suave e vivo.",
+    "oneLine": "Um chá verde língua-de-pardal tostado na panela de Pujiang — Sichuan, com cor esmeralda, aroma alto e sabor suave e vivo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-putuo-focha": {
     "name": "Chá Buda de Putuo",
-    "oneLine": "Um chá verde do Monte Putuo, Zhoushan, Zhejiang, com forma curvada de sobrancelha espiral, penugem visível e sabor limpo e fresco.",
+    "oneLine": "Um chá verde do Monte Putuo, Zhoushan, Zhejiang — com forma curvada de sobrancelha espiral, penugem visível e sabor limpo e fresco.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Folha de Jade de Qiandao",
-    "oneLine": "Um chá verde plano ao redor do Lago Qiandao, Chun'an, Zhejiang, com brotos penugentos robustos e sabor umami pleno e suave.",
+    "oneLine": "Um chá verde plano ao redor do Lago Qiandao, Chun'an — Zhejiang, com brotos penugentos robustos e sabor umami pleno e suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Broto de Neve de Qingcheng",
-    "oneLine": "Um chá verde de brotos penugentos do Monte Qingcheng, Sichuan, com licor límpido, aroma alto e doçura persistente.",
+    "oneLine": "Um chá verde de brotos penugentos do Monte Qingcheng — Sichuan, com licor límpido, aroma alto e doçura persistente.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-quxiang-simian": {
     "name": "Chá Floco de Seda Quxiang",
-    "oneLine": "Um chá verde de Zigui, Hubei, com tiras penugentas apertadas e elegantes, aroma floral limpo e doçura.",
+    "oneLine": "Um chá verde de Zigui, Hubei — com tiras penugentas apertadas e elegantes, aroma floral limpo e doçura.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Um chá verde plano de montanha de Wucheng, Jinhua, Zhejiang, com forma e aroma de folha de bambu e sabor pleno e doce.",
+    "oneLine": "Um chá verde plano de montanha de Wucheng, Jinhua — Zhejiang, com forma e aroma de folha de bambu e sabor pleno e doce.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-rizhao": {
     "name": "Chá Verde de Rizhao",
-    "oneLine": "Um chá verde do norte, da costa de Shandong; as folhas grossas dão aroma de castanha e um umami profundo que se mantêm em infusões repetidas.",
+    "oneLine": "Um chá verde do norte, da costa de Shandong — as folhas grossas dão aroma de castanha e um umami profundo que se mantêm em infusões repetidas.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shuangjinglv": {
     "name": "Shuangjing Verde",
-    "oneLine": "Um chá histórico de Jiangxi registrado na literatura Song, com folhas encrespadas e cobertas de penugem e um sabor límpido e sereno.",
+    "oneLine": "Um chá histórico de Jiangxi registrado na literatura Song — com folhas encrespadas e cobertas de penugem e um sabor límpido e sereno.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shuiman": {
     "name": "Chá Verde de Shuiman",
-    "oneLine": "Um chá verde de folhas grandes das terras altas tropicais de Wuzhishan, Hainan, com aroma fresco, doçura límpida e final refrescante.",
+    "oneLine": "Um chá verde de folhas grandes das terras altas tropicais de Wuzhishan — Hainan, com aroma fresco, doçura límpida e final refrescante.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Um famoso chá em forma de sobrancelha de Shangrao, Jiangxi; brotos curvos com penugem dão uma doçura límpida e suave.",
+    "oneLine": "Um famoso chá em forma de sobrancelha de Shangrao, Jiangxi — brotos curvos com penugem dão uma doçura límpida e suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Chá Shaowu Suitong",
-    "oneLine": "Um chá verde de Shaowu, Fujian; folhas verdes finas e bem-arrumadas dão um aroma límpido e um sabor encorpado, mas macio.",
+    "oneLine": "Um chá verde de Shaowu, Fujian — folhas verdes finas e bem-arrumadas dão um aroma límpido e um sabor encorpado, mas macio.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Um chá verde enrolado em bolinhas de Shengzhou, Zhejiang, com brilho semelhante a geada e sabor rico e macio.",
+    "oneLine": "Um chá verde enrolado em bolinhas de Shengzhou — Zhejiang, com brilho semelhante a geada e sabor rico e macio.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shiqian-tai": {
     "name": "Chá Shiqian Tai",
-    "oneLine": "Um chá verde plano da cultivar local Tai de Shiqian, Guizhou, com aroma de castanha jovem e doçura límpida.",
+    "oneLine": "Um chá verde plano da cultivar local Tai de Shiqian — Guizhou, com aroma de castanha jovem e doçura límpida.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Um chá verde com aroma de orquídea de Shucheng, Anhui, cujo broto e folhas unidos lembram uma pequena orquídea.",
+    "oneLine": "Um chá verde com aroma de orquídea de Shucheng — Anhui, cujo broto e folhas unidos lembram uma pequena orquídea.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Um chá verde de Songyang, Zhejiang, com fios curvos como gancho e penugem prateada e rico aroma de castanha.",
+    "oneLine": "Um chá verde de Songyang, Zhejiang — com fios curvos como gancho e penugem prateada e rico aroma de castanha.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Um chá verde de alta montanha do monte Tianmu, com fios retos, aroma límpido ou floral e doçura fresca e macia.",
+    "oneLine": "Um chá verde de alta montanha do monte Tianmu — com fios retos, aroma límpido ou floral e doçura fresca e macia.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Chá de Folha Branca de Tianmuhu",
-    "oneLine": "Um chá verde de folha branca de Liyang, Jiangsu, marcado por umami, aroma de castanha e infusão amarelo-ganso.",
+    "oneLine": "Um chá verde de folha branca de Liyang, Jiangsu — marcado por umami, aroma de castanha e infusão amarelo-ganso.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Um chá verde de broto-espada do monte Tianzhu, Anhui, marcado por penugem branca e aroma de orquídea.",
+    "oneLine": "Um chá verde de broto-espada do monte Tianzhu — Anhui, marcado por penugem branca e aroma de orquídea.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Um chá verde tostado na frigideira de Taishun, Zhejiang, marcado por um aroma limpo que dura várias infusões.",
+    "oneLine": "Um chá verde tostado na frigideira de Taishun — Zhejiang, marcado por um aroma limpo que dura várias infusões.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Um chá verde do norte, do pé do monte Tai, Shandong, marcado por aroma de castanha e sabor encorpado.",
+    "oneLine": "Um chá verde do norte, do pé do monte Tai — Shandong, marcado por aroma de castanha e sabor encorpado.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Um chá verde plano do monte Tongbai, Henan, marcado por sua forma lisa de folha de jade e aroma de castanha e orquídea.",
+    "oneLine": "Um chá verde plano do monte Tongbai, Henan — marcado por sua forma lisa de folha de jade e aroma de castanha e orquídea.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Um chá verde assado do monte Longmian, Tongcheng, Anhui, com aroma de orquídea obtido sem flores adicionadas e uma doçura que retorna.",
+    "oneLine": "Um chá verde assado do monte Longmian, Tongcheng, Anhui — com aroma de orquídea obtido sem flores adicionadas e uma doçura que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-tunlv": {
     "name": "Chá Verde Tun",
-    "oneLine": "O nome dos chás verdes tostados na frigideira de Huizhou, refinados e despachados por Tunxi, marcados por sabor encorpado, aroma de castanha e resistência.",
+    "oneLine": "O nome dos chás verdes tostados na frigideira de Huizhou — refinados e despachados por Tunxi, marcados por sabor encorpado, aroma de castanha e resistência.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wanghai": {
     "name": "Chá da Montanha Wanghai",
-    "oneLine": "Um chá famoso moderno de Ninghai, Zhejiang, julgado por seus três verdes e aroma de castanha jovem.",
+    "oneLine": "Um chá famoso moderno de Ninghai, Zhejiang — julgado por seus três verdes e aroma de castanha jovem.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wenjun": {
     "name": "Chá Verde Wenjun",
-    "oneLine": "Um chá verde encrespado de Qionglai, Sichuan, com penugem branca, aroma tenro e doçura macia que retorna.",
+    "oneLine": "Um chá verde encrespado de Qionglai, Sichuan — com penugem branca, aroma tenro e doçura macia que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Um chá verde tostado na frigideira de Wuyuan, Jiangxi, com fios eretos, aroma límpido de castanha e doçura limpa.",
+    "oneLine": "Um chá verde tostado na frigideira de Wuyuan — Jiangxi, com fios eretos, aroma límpido de castanha e doçura limpa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Um chá verde plano feito da cultivar extraprecoce Wuniu de Yongjia, Zhejiang, com a doçura fresca de uma colheita anterior ao Qingming.",
+    "oneLine": "Um chá verde plano feito da cultivar extraprecoce Wuniu de Yongjia — Zhejiang, com a doçura fresca de uma colheita anterior ao Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wudang-dao": {
     "name": "Chá Dao de Wudang",
-    "oneLine": "Um chá verde de marca regional da área das montanhas Wudang de Shiyan, Hubei, com aroma alto e sabor firme de montanha.",
+    "oneLine": "Um chá verde de marca regional da área das montanhas Wudang de Shiyan — Hubei, com aroma alto e sabor firme de montanha.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Um chá verde em estilo maojian de Wufeng, Hubei, cujos brotos pontudos com penugem dão aroma de castanha e doçura límpida.",
+    "oneLine": "Um chá verde em estilo maojian de Wufeng, Hubei — cujos brotos pontudos com penugem dão aroma de castanha e doçura límpida.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Chá Verde de Wujiatai",
-    "oneLine": "Um chá verde de linhagem de tributo de Wujiatai, Xuan'en, Hubei, cujos fios bem-arrumados dão aroma de castanha madura e doçura longa.",
+    "oneLine": "Um chá verde de linhagem de tributo de Wujiatai, Xuan'en — Hubei, cujos fios bem-arrumados dão aroma de castanha madura e doçura longa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Um chá verde em forma de agulha criado em 1994 em Wuyi, Zhejiang, com notas de orquídea e castanha suave.",
+    "oneLine": "Um chá verde em forma de agulha criado em 1994 em Wuyi — Zhejiang, com notas de orquídea e castanha suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Um chá verde em fios, meio tostado na frigideira e meio assado, de Yiling, Yichang, em Hubei, com folha verde-esmeralda e doçura que retorna.",
+    "oneLine": "Um chá verde em fios, meio tostado na frigideira e meio assado — de Yiling, Yichang, em Hubei, com folha verde-esmeralda e doçura que retorna.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Um chá verde no vapor do monte Yuquan, Dangyang, em Hubei, com folhas planas como palma e doçura límpida.",
+    "oneLine": "Um chá verde no vapor do monte Yuquan, Dangyang — em Hubei, com folhas planas como palma e doçura límpida.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-xiaokeng": {
     "name": "Chá Verde de Xiaokeng",
-    "oneLine": "Um chá verde de indicação geográfica em nível de aldeia de Xiaokeng, Guichi, em Anhui, centrado no aroma de castanha.",
+    "oneLine": "Um chá verde de indicação geográfica em nível de aldeia de Xiaokeng — Guichi, em Anhui, centrado no aroma de castanha.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Um chá verde plano da cidade de Shiji, Chuzhou, em Anhui, com penugem branca e aroma floral limpo.",
+    "oneLine": "Um chá verde plano da cidade de Shiji — Chuzhou, em Anhui, com penugem branca e aroma floral limpo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Um chá verde de Yuexi, Anhui, marcado por um broto unido às folhas que se abre como uma orquídea e por um perfume floral límpido.",
+    "oneLine": "Um chá verde de Yuexi, Anhui — marcado por um broto unido às folhas que se abre como uma orquídea e por um perfume floral límpido.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Um chá verde estilo Maofeng do monte Yandang, Zhejiang, marcado pelo aroma límpido e pela doçura de brotos aveludados cultivados sobre rocha vulcânica.",
+    "oneLine": "Um chá verde estilo Maofeng do monte Yandang, Zhejiang — marcado pelo aroma límpido e pela doçura de brotos aveludados cultivados sobre rocha vulcânica.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Broto de Neve de Yangxian",
-    "oneLine": "Um chá de brotos batizado com o nome de Yangxian, o nome antigo de Yixing; um chá famoso de criação moderna, marcado pela penugem prateada e por um aroma límpido e elegante.",
+    "oneLine": "Um chá de brotos batizado com o nome de Yangxian, o nome antigo de Yixing — um chá famoso de criação moderna, marcado pela penugem prateada e por um aroma límpido e elegante.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Um chá verde do monte Yangyan em Linhai, Zhejiang, marcado por folhas em forma de gancho e por um aroma alto e duradouro de folha jovem.",
+    "oneLine": "Um chá verde do monte Yangyan em Linhai, Zhejiang — marcado por folhas em forma de gancho e por um aroma alto e duradouro de folha jovem.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yibin-zao": {
     "name": "Chá de Início de Primavera de Yibin",
-    "oneLine": "Um chá verde de início de primavera de Yibin, Sichuan, marcado pela colheita adiantada em relação a outros distritos e pelo frescor dos brotos tenros.",
+    "oneLine": "Um chá verde de início de primavera de Yibin, Sichuan — marcado pela colheita adiantada em relação a outros distritos e pelo frescor dos brotos tenros.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Um chá verde reto e levemente achatado de Langxi, Anhui, com aroma fresco e limpo e doçura de retorno suave.",
+    "oneLine": "Um chá verde reto e levemente achatado de Langxi — Anhui, com aroma fresco e limpo e doçura de retorno suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Chá Nuvem e Névoa de Yingshan",
-    "oneLine": "Um chá verde de Yingshan, nas encostas do sul de Dabie, feito como brotos retos ou cachos esguios conforme a classificação.",
+    "oneLine": "Um chá verde de Yingshan, nas encostas do sul de Dabie — feito como brotos retos ou cachos esguios conforme a classificação.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Um chá verde em forma de agulha de Yongchuan, Chongqing, com brotos retos e esguios e doçura límpida.",
+    "oneLine": "Um chá verde em forma de agulha de Yongchuan — Chongqing, com brotos retos e esguios e doçura límpida.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Um chá verde em forma de bolinha de Yongxi, Jingxian, Anhui, bem enrolado e com sabor pleno e refrescante.",
+    "oneLine": "Um chá verde em forma de bolinha de Yongxi — Jingxian, Anhui, bem enrolado e com sabor pleno e refrescante.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Folha Branca Verde de Zheng'an (Guizhou)",
-    "oneLine": "Um chá verde de folha branca de Zheng'an, Guizhou: chamado baicha, mas feito como chá verde, com doçura suave.",
+    "oneLine": "Um chá verde de folha branca de Zheng'an, Guizhou — chamado baicha, mas feito como chá verde, com doçura suave.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Chá Abeto Prateado de Zhaoping",
-    "oneLine": "Um chá verde achatado de Zhaoping, Guangxi, com verde tenro aparecendo através da penugem branca, aroma limpo e doçura longa.",
+    "oneLine": "Um chá verde achatado de Zhaoping, Guangxi — com verde tenro aparecendo através da penugem branca, aroma limpo e doçura longa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-zhuji-majian": {
     "name": "Chá Majian de Zhuji",
-    "oneLine": "Um chá verde de Zhejiang em forma de espada, criado nos anos 1990, com aroma de castanha, doçura fresca e o efeito de floresta subaquática no vidro.",
+    "oneLine": "Um chá verde de Zhejiang em forma de espada, criado nos anos 1990 — com aroma de castanha, doçura fresca e o efeito de floresta subaquática no vidro.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Um chá verde maofeng desenvolvido em Meitan, Guizhou, em 1974, com penugem prateada, brotos retos e doçura fresca e limpa.",
+    "oneLine": "Um chá verde maofeng desenvolvido em Meitan, Guizhou — em 1974, com penugem prateada, brotos retos e doçura fresca e limpa.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Um chá verde maojian de Ziyang, Shaanxi, definido por solos ricos em selênio, aroma profundo de castanha e sabor concentrado, mas sem adstringência.",
+    "oneLine": "Um chá verde maojian de Ziyang, Shaanxi, definido por solos ricos em selênio — aroma profundo de castanha e sabor concentrado, mas sem adstringência.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Um chá verde maofeng de Fengming, Ya'an, Sichuan, com brotos prateados, aroma jovem de castanha e sabor fresco e vivo.",
+    "oneLine": "Um chá verde maofeng de Fengming, Ya'an, Sichuan — com brotos prateados, aroma jovem de castanha e sabor fresco e vivo.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-emei-xueya": {
     "name": "Broto de Neve de Emei",
-    "oneLine": "Um chá verde broto de neve de brotos de alta montanha do monte Emei, marcado pela penugem prateada e pela doçura límpida.",
+    "oneLine": "Um chá verde broto de neve de brotos de alta montanha do monte Emei — marcado pela penugem prateada e pela doçura límpida.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Agulha de Pinheiro de Anhua",
-    "oneLine": "Um chá verde em forma de agulha criado em 1959 em Anhua, um distrito de chá escuro, marcado por folhas retas e sabor pleno e doce.",
+    "oneLine": "Um chá verde em forma de agulha criado em 1959 em Anhua — um distrito de chá escuro, marcado por folhas retas e sabor pleno e doce.",
     "oxidation": "0%",
     "ratioNote": "3 g para 150 ml",
     "rounds": "3–4 infusões",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Oolong Beiyuan",
-    "oneLine": "Um oolong de indicação geográfica de Jian'ou, Fujian, que herda o nome de lugar do chá tributo Beiyuan da dinastia Song, com torra calma e doçura arredondada.",
+    "oneLine": "Um oolong de indicação geográfica de Jian'ou, Fujian — que herda o nome de lugar do chá tributo Beiyuan da dinastia Song, com torra calma e doçura arredondada.",
     "oxidation": "55%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Chá Tianzhuyan de Changtai",
-    "oneLine": "Um oolong de indicação geográfica de Changtai, Fujian, batizado com o nome de lugar Tianzhuyan, feito em formas que vão de flores límpidas a profundidade tostada.",
+    "oneLine": "Um oolong de indicação geográfica de Changtai, Fujian — batizado com o nome de lugar Tianzhuyan, feito em formas que vão de flores límpidas a profundidade tostada.",
     "oxidation": "50%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-cuilan": {
     "name": "Oolong Cuilan",
-    "oneLine": "Um oolong Qingxin de alta montanha de Cuilan, na região ampliada de Lishan, em Taiwan, com perfume límpido de orquídea e doçura arredondada.",
+    "oneLine": "Um oolong Qingxin de alta montanha de Cuilan — na região ampliada de Lishan, em Taiwan, com perfume límpido de orquídea e doçura arredondada.",
     "oxidation": "20%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-dabu": {
     "name": "Oolong Dabu",
-    "oneLine": "Um oolong de indicação geográfica do condado de Dabu, Meizhou, Guangdong, com corpo firme, perfume de fruta madura e doçura persistente.",
+    "oneLine": "Um oolong de indicação geográfica do condado de Dabu, Meizhou — Guangdong, com corpo firme, perfume de fruta madura e doçura persistente.",
     "oxidation": "45%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "5–7 infusões",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Dancong Bairuixiang",
-    "oneLine": "Um tipo raro de aroma de dancong Phoenix, marcado por perfume doce de flores brancas comparado ao da dafne e por doçura límpida.",
+    "oneLine": "Um tipo raro de aroma de dancong Phoenix — marcado por perfume doce de flores brancas comparado ao da dafne e por doçura límpida.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Chá de Rocha Huizhou",
-    "oneLine": "Um oolong estilo chá de rocha feito de cultivares de Wuyi em Huidong, Guangdong, com fragrância de torra e estrutura firme.",
+    "oneLine": "Um oolong estilo chá de rocha feito de cultivares de Wuyi em Huidong — Guangdong, com fragrância de torra e estrutura firme.",
     "oxidation": "50%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Um chá de cultivar de Fujian cruzado de Tieguanyin e Huangdan, marcado por flores vivas e licor dourado.",
+    "oneLine": "Um chá de cultivar de Fujian cruzado de Tieguanyin e Huangdan — marcado por flores vivas e licor dourado.",
     "oxidation": "30%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-longzhou": {
     "name": "Oolong Longzhou",
-    "oneLine": "Um oolong regional moderno feito de Jin Xuan em Longzhou, Guangxi, com flores suaves e doçura redonda.",
+    "oneLine": "Um oolong regional moderno feito de Jin Xuan em Longzhou — Guangxi, com flores suaves e doçura redonda.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "5–7 infusões",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Um oolong de marca pública da paisagem tulou de Nanjing, Fujian, centrado na cultivar perfumada Dangui.",
+    "oneLine": "Um oolong de marca pública da paisagem tulou de Nanjing — Fujian, centrado na cultivar perfumada Dangui.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "5–7 infusões",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (Oolong de Rocha de Wuyi)",
-    "oneLine": "Shi Ru, um arbusto nomeado de Wuyi com textura suave e arredondada e longa doçura de retorno sobre uma estrutura torrada.",
+    "oneLine": "Shi Ru, um arbusto nomeado de Wuyi — com textura suave e arredondada e longa doçura de retorno sobre uma estrutura torrada.",
     "oxidation": "55%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Chá Hongbian de Shaxian",
-    "oneLine": "Um oolong histórico de Shaxian, Fujian, conhecido por sua borda vermelha da folha e aroma floral, frutado e de mel.",
+    "oneLine": "Um oolong histórico de Shaxian, Fujian — conhecido por sua borda vermelha da folha e aroma floral, frutado e de mel.",
     "oxidation": "35%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "5–7 infusões",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-tengchong": {
     "name": "Oolong Tengchong",
-    "oneLine": "Um oolong do planalto vulcânico de Tengchong, Yunnan, que coloca flores Qingxin em camadas sobre doçura e corpo ricos.",
+    "oneLine": "Um oolong do planalto vulcânico de Tengchong, Yunnan — que coloca flores Qingxin em camadas sobre doçura e corpo ricos.",
     "oxidation": "45%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "5–7 infusões",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-xiyan": {
     "name": "Oolong Xiyan",
-    "oneLine": "Um oolong regional do Monte Xiyan, em Fenglang, Dabu, Guangdong, marcado por aroma floral e de mel, doçura macia e doçura que retorna.",
+    "oneLine": "Um oolong regional do Monte Xiyan, em Fenglang, Dabu — Guangdong, marcado por aroma floral e de mel, doçura macia e doçura que retorna.",
     "oxidation": "45%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Oolong Yanping",
-    "oneLine": "Um oolong de Yanping, Nanping, Fujian, que carrega o nome de chá de tributo, com doçura rica e resistência ao longo das infusões.",
+    "oneLine": "Um oolong de Yanping, Nanping, Fujian — que carrega o nome de chá de tributo, com doçura rica e resistência ao longo das infusões.",
     "oxidation": "50%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Dancong Yulanxiang",
-    "oneLine": "Um tipo de fragrância do Dancong de Fenghuang, com perfume floral claro semelhante ao da magnólia, doçura de mel e final longo.",
+    "oneLine": "Um tipo de fragrância do Dancong de Fenghuang — com perfume floral claro semelhante ao da magnólia, doçura de mel e final longo.",
     "oxidation": "35%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Oolong Yongfu",
-    "oneLine": "Um oolong claro e floral, feito no estilo de alta montanha de Taiwan nos jardins altos de Yongfu, Zhangping, Fujian.",
+    "oneLine": "Um oolong claro e floral — feito no estilo de alta montanha de Taiwan nos jardins altos de Yongfu, Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Baxian de Zhao'an",
-    "oneLine": "Um oolong de Minnan da cultivar Baxian selecionada em Zhao'an, marcado por aroma de cultivar alto e claro e doçura que retorna rapidamente.",
+    "oneLine": "Um oolong de Minnan da cultivar Baxian selecionada em Zhao'an — marcado por aroma de cultivar alto e claro e doçura que retorna rapidamente.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Chá Zhengzhai",
-    "oneLine": "Um oolong regional de Xianyou, Fujian, transmitido sob o nome do clã Zheng, marcado por infusão clara e aroma que se espalha suavemente.",
+    "oneLine": "Um oolong regional de Xianyou, Fujian, transmitido sob o nome do clã Zheng — marcado por infusão clara e aroma que se espalha suavemente.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Liuxiang de Zhangzhou",
-    "oneLine": "Um oolong tradicional de Minnan concluído por mistura e refino na Fábrica de Chá de Zhangzhou, com perfume floral fluindo longamente sob a torra.",
+    "oneLine": "Um oolong tradicional de Minnan concluído por mistura e refino na Fábrica de Chá de Zhangzhou — com perfume floral fluindo longamente sob a torra.",
     "oxidation": "35%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Sezhong de Zhangzhou",
-    "oneLine": "Um oolong do sul de Fujian misturado a partir de várias cultivares em busca de equilíbrio e consistência, com flores e torra sobre doçura redonda.",
+    "oneLine": "Um oolong do sul de Fujian misturado a partir de várias cultivares em busca de equilíbrio e consistência — com flores e torra sobre doçura redonda.",
     "oxidation": "45%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Yizhichun de Zhangzhou",
-    "oneLine": "Um oolong de Minnan concluído por mistura na Fábrica de Chá de Zhangzhou, marcado por perfume floral claro e frescor de chá de primavera.",
+    "oneLine": "Um oolong de Minnan concluído por mistura na Fábrica de Chá de Zhangzhou — marcado por perfume floral claro e frescor de chá de primavera.",
     "oxidation": "30%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-aijiao": {
     "name": "Oolong Aijiao",
-    "oneLine": "Um oolong de uma cultivar antiga e baixa do norte de Fujian, marcado por aroma floral e frutado e doçura espessa.",
+    "oneLine": "Um oolong de uma cultivar antiga e baixa do norte de Fujian — marcado por aroma floral e frutado e doçura espessa.",
     "oxidation": "40%",
     "ratioNote": "5 g para 110 ml em um gaiwan",
     "rounds": "6–8 infusões",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES nº 23)",
-    "oneLine": "Uma cultivar de chá preto de folha pequena selecionada em Taiwan a partir de sementes de Qimen, com aroma floral e frutado e infusão vermelho-alaranjada e brilhante.",
+    "oneLine": "Uma cultivar de chá preto de folha pequena selecionada em Taiwan a partir de sementes de Qimen — com aroma floral e frutado e infusão vermelho-alaranjada e brilhante.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Chá preto de Xinyang, terra do chá verde Maojian, com aroma floral claro e doçura suave.",
+    "oneLine": "Chá preto de Xinyang, terra do chá verde Maojian — com aroma floral claro e doçura suave.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong nº 1",
-    "oneLine": "Uma cultivar de chá preto de linhagem Assam, de Yingde, Guangdong, uma xícara firme e encorpada com um toque floral.",
+    "oneLine": "Uma cultivar de chá preto de linhagem Assam, de Yingde — Guangdong, uma xícara firme e encorpada com um toque floral.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong nº 9",
-    "oneLine": "A cultivar característica de folha grande do chá preto de Yingde, com botões dourados e doçura de mel.",
+    "oneLine": "A cultivar característica de folha grande do chá preto de Yingde — com botões dourados e doçura de mel.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataPt = (function () {
   },
   "white-baijian": {
     "name": "Chá Branco Baijian",
-    "oneLine": "Um chá branco dos grandes botões únicos do Jinggu Dabai, de Yunnan, marcado por pontas pontiagudas cobertas de penugem branca e doçura clara.",
+    "oneLine": "Um chá branco dos grandes botões únicos do Jinggu Dabai — de Yunnan, marcado por pontas pontiagudas cobertas de penugem branca e doçura clara.",
     "oxidation": "5%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataPt = (function () {
   },
   "yellow-dayeqing": {
     "name": "Chá Amarelo Dayeqing",
-    "oneLine": "Um chá amarelo de folha grande de Guangdong, amarelado até uma infusão dourada, com tostado de grãos cozidos e doçura suave.",
+    "oneLine": "Um chá amarelo de folha grande de Guangdong — amarelado até uma infusão dourada, com tostado de grãos cozidos e doçura suave.",
     "oxidation": "15%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Chá em tijolo Qingzhuan de Hubei",
-    "oneLine": "Chá em tijolo Qingzhuan de Hubei, prensado a partir de lao qing cha, com aroma tostado, corpo pesado e doçura tranquila.",
+    "oneLine": "Chá em tijolo Qingzhuan de Hubei, prensado a partir de lao qing cha — com aroma tostado, corpo pesado e doçura tranquila.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 200 ml",
     "rounds": "5–7 infusões",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-jietan-hei": {
     "name": "Chá escuro Jietan",
-    "oneLine": "Chá escuro fermentado em pilha a partir de folhas dos arredores de Jietan, em Yuanling, Hunan, centrado em aroma envelhecido, doçura amadeirada de jujuba e corpo espesso.",
+    "oneLine": "Chá escuro fermentado em pilha a partir de folhas dos arredores de Jietan — em Yuanling, Hunan, centrado em aroma envelhecido, doçura amadeirada de jujuba e corpo espesso.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 200 ml",
     "rounds": "5–7 infusões",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-pukeng": {
     "name": "Chá escuro Pukeng",
-    "oneLine": "Chá escuro dos arredores da vila de Pukeng, cidade de Shitan, Qingyuan, Guangdong, cuja revaporização e fermentação em pilha proporcionam doçura clara e aroma envelhecido.",
+    "oneLine": "Chá escuro dos arredores da vila de Pukeng, cidade de Shitan, Qingyuan — Guangdong, cuja revaporização e fermentação em pilha proporcionam doçura clara e aroma envelhecido.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 200 ml",
     "rounds": "5–7 infusões",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-sheqian": {
     "name": "Chá escuro Sheqian do início da primavera",
-    "oneLine": "Folha do início da primavera colhida antes do dia she da primavera e feita pelo método do chá escuro, mantendo a clareza da folha jovem sob a maciez da fermentação.",
+    "oneLine": "Folha do início da primavera colhida antes do dia she da primavera e feita pelo método do chá escuro — mantendo a clareza da folha jovem sob a maciez da fermentação.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 200 ml",
     "rounds": "5–7 infusões",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-bianzi": {
     "name": "Chá Pu'er trançado",
-    "oneLine": "Folha de Pu'er trançada em forma de trança; o sabor depende não do formato, mas de a folha base ser crua ou madura.",
+    "oneLine": "Folha de Pu'er trançada em forma de trança — o sabor depende não do formato, mas de a folha base ser crua ou madura.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 110 ml",
     "rounds": "6–8 infusões",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-bazi": {
     "name": "Chá Pu'er em feixes",
-    "oneLine": "Folha de Pu'er amarrada em feixes; o sabor depende não do formato, mas de a folha base ser crua ou madura.",
+    "oneLine": "Folha de Pu'er amarrada em feixes — o sabor depende não do formato, mas de a folha base ser crua ou madura.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 110 ml",
     "rounds": "6–8 infusões",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-dahonggan": {
     "name": "Pu'er cítrico Dahonggan",
-    "oneLine": "Pu'er cítrico acondicionado em casca de tangerina vermelha madura, sobrepondo aroma doce de casca à doçura redonda do Pu'er maduro.",
+    "oneLine": "Pu'er cítrico acondicionado em casca de tangerina vermelha madura — sobrepondo aroma doce de casca à doçura redonda do Pu'er maduro.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "8 g para 200 ml",
     "rounds": "5–7 infusões",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-jingua-gong": {
     "name": "Pu'er em formato de melão Jingua Gong",
-    "oneLine": "Pu'er de Yunnan comprimido em formato de melão, feito em versões crua e madura com licor e adstringência muito diferentes.",
+    "oneLine": "Pu'er de Yunnan comprimido em formato de melão — feito em versões crua e madura com licor e adstringência muito diferentes.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "7 g para 100 ml",
     "rounds": "6–8 infusões",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-suiyinzi": {
     "name": "Nuggets de Pu'er maduro Suiyinzi",
-    "oneLine": "Pequenos grumos aparados formados durante a fermentação em pilha do Pu'er maduro, proporcionando licor escuro e doçura de jujuba que se abre lentamente.",
+    "oneLine": "Pequenos grumos aparados formados durante a fermentação em pilha do Pu'er maduro — proporcionando licor escuro e doçura de jujuba que se abre lentamente.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "7 g para 100 ml",
     "rounds": "6–8 infusões",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Chá perfumado que leva o rico perfume da champaca branca ao chá verde, com florais doces e cremosos sobre um licor claro.",
+    "oneLine": "Chá perfumado que leva o rico perfume da champaca branca ao chá verde — com florais doces e cremosos sobre um licor claro.",
     "oxidation": "0% (base de chá verde)",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3 infusões",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-lily": {
     "name": "Chá de flor de lírio",
-    "oneLine": "Infusão de pétalas secas de lírio, marcada por perfume floral delicado e doçura suave.",
+    "oneLine": "Infusão de pétalas secas de lírio — marcada por perfume floral delicado e doçura suave.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Infusão herbal sem cafeína de flores secas de laranja amarga, viva e clara, com amargor delicado que se torna doce.",
+    "oneLine": "Infusão herbal sem cafeína de flores secas de laranja amarga — viva e clara, com amargor delicado que se torna doce.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3 infusões",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-azalea": {
     "name": "Chá de flor de azaleia",
-    "oneLine": "Chá de flor de primavera de azaleia comestível seca, marcado por licor rosa pálido e perfume floral delicado.",
+    "oneLine": "Chá de flor de primavera de azaleia comestível seca — marcado por licor rosa pálido e perfume floral delicado.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-senna": {
     "name": "Chá de folha de sene",
-    "oneLine": "Material medicinal de folíolos secos de sene; não o beba como bebida cotidiana e verifique os cuidados primeiro.",
+    "oneLine": "Material medicinal de folíolos secos de sene — não o beba como bebida cotidiana e verifique os cuidados primeiro.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 250 ml",
     "rounds": "1 infusão (apenas quando necessário)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Chá de flor Hongqiaomei",
-    "oneLine": "Pequenas cabeças de flores rosas secas desfrutadas pela cor e forma; a confirmação do nome científico é inconsistente.",
+    "oneLine": "Pequenas cabeças de flores rosas secas desfrutadas pela cor e forma — a confirmação do nome científico é inconsistente.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-jiaogulan": {
     "name": "Chá Jiaogulan",
-    "oneLine": "Chá substituto de folhas e caules secos de jiaogulan, marcado por doçura que circula atrás de um leve amargor.",
+    "oneLine": "Chá substituto de folhas e caules secos de jiaogulan — marcado por doçura que circula atrás de um leve amargor.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-honeysuckle": {
     "name": "Chá de flor de madressilva",
-    "oneLine": "Botões secos de madressilva, marcados por perfume floral semelhante a mel e leve amargor.",
+    "oneLine": "Botões secos de madressilva — marcados por perfume floral semelhante a mel e leve amargor.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-calendula": {
     "name": "Chá de flor de calêndula",
-    "oneLine": "Chá de flor de pétalas secas de calêndula, marcado por licor dourado e leve amargor.",
+    "oneLine": "Chá de flor de pétalas secas de calêndula — marcado por licor dourado e leve amargor.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-carnation": {
     "name": "Chá de flor de cravo",
-    "oneLine": "Chá de flor de pétalas secas de cravo comestível, marcado por licor rosa pálido e perfume delicado.",
+    "oneLine": "Chá de flor de pétalas secas de cravo comestível — marcado por licor rosa pálido e perfume delicado.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-kuding": {
     "name": "Chá Kuding",
-    "oneLine": "Substituto de folha de forte amargor e doçura atrás, infundido em pequena quantidade e brevemente.",
+    "oneLine": "Substituto de folha de forte amargor e doçura atrás — infundido em pequena quantidade e brevemente.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "2 g para 250 ml",
     "rounds": "3 infusões",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Chá de plúmula de lótus",
-    "oneLine": "Chá substituto de plúmulas verdes secas de lótus, marcado por amargor claro e doçura atrás.",
+    "oneLine": "Chá substituto de plúmulas verdes secas de lótus — marcado por amargor claro e doçura atrás.",
     "oxidation": "Não aplicável (herbal)",
     "ratioNote": "1 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-luobuma": {
     "name": "Chá Luobuma",
-    "oneLine": "Substituto de folha de luobuma da região de Xinjiang, marcado por aroma verde e leve doçura simples.",
+    "oneLine": "Substituto de folha de luobuma da região de Xinjiang — marcado por aroma verde e leve doçura simples.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "3 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-peony-flower": {
     "name": "Chá de flor de peônia",
-    "oneLine": "Chá de flor de peônia inteira seca, marcado por perfume semelhante a mel e doçura clara.",
+    "oneLine": "Chá de flor de peônia inteira seca — marcado por perfume semelhante a mel e doçura clara.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-lemon-slice": {
     "name": "Chá de limão seco",
-    "oneLine": "Infusão de fatias finas de limão seco, marcada por acidez e aroma de casca.",
+    "oneLine": "Infusão de fatias finas de limão seco — marcada por acidez e aroma de casca.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "5 g (cerca de 2 fatias) para 300 ml",
     "rounds": "2–3 infusões",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-apple-blossom": {
     "name": "Chá de flor de macieira",
-    "oneLine": "Chá de flor de botões secos de macieira da primavera, marcado por perfume delicado e doçura semelhante à maçã.",
+    "oneLine": "Chá de flor de botões secos de macieira da primavera — marcado por perfume delicado e doçura semelhante à maçã.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-hawthorn": {
     "name": "Chá de espinheiro",
-    "oneLine": "Chá substituto de frutos secos de espinheiro fervidos, marcado por sabor vermelho agridoce.",
+    "oneLine": "Chá substituto de frutos secos de espinheiro fervidos — marcado por sabor vermelho agridoce.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "10 g para 500 ml",
     "rounds": "2 infusões",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Azeitona salgada envolvida em chenpi de Xinhui e envelhecida, marcada por perfume cítrico salgado-ácido.",
+    "oneLine": "Azeitona salgada envolvida em chenpi de Xinhui e envelhecida — marcada por perfume cítrico salgado-ácido.",
     "oxidation": "Não aplicável (infusão herbal)",
     "ratioNote": "1 peça (cerca de 8 g) para 800 ml",
     "rounds": "2 infusões",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Chá de Flor de Sanqi",
-    "oneLine": "Uma infusão substituta feita com botões secos de sanqi de Yunnan, marcada por aroma semelhante ao do ginseng e doçura por trás do amargor.",
+    "oneLine": "Uma infusão substituta feita com botões secos de sanqi de Yunnan — marcada por aroma semelhante ao do ginseng e doçura por trás do amargor.",
     "oxidation": "Não se aplica (infusão de ervas)",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-peach-blossom": {
     "name": "Chá de Flor de Pêssego",
-    "oneLine": "Um chá de flores feito com flores de pessegueiro secas de tom rosa-pálido, marcado por aroma suave de primavera e sabor simples.",
+    "oneLine": "Um chá de flores feito com flores de pessegueiro secas de tom rosa-pálido — marcado por aroma suave de primavera e sabor simples.",
     "oxidation": "Não se aplica (infusão de ervas)",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Chenpi de Xinhui",
-    "oneLine": "Casca de tangerina seca e envelhecida por longo tempo, marcada pelo aroma cítrico concentrado da casca de chazhi-gan de Xinhui.",
+    "oneLine": "Casca de tangerina seca e envelhecida por longo tempo — marcada pelo aroma cítrico concentrado da casca de chazhi-gan de Xinhui.",
     "oxidation": "Não se aplica (ingrediente / infusão de ervas)",
     "ratioNote": "3 g (um pedaço) para 500 ml",
     "rounds": "2 infusões",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-china-rose": {
     "name": "Chá de Rosa Chinesa",
-    "oneLine": "Botões secos da rosa chinesa (Rosa chinensis), uma rosa de floração repetida, que oferece aroma claro de rosa com doçura suave e leve amargor.",
+    "oneLine": "Botões secos da rosa chinesa (Rosa chinensis) — uma rosa de floração repetida, que oferece aroma claro de rosa com doçura suave e leve amargor.",
     "oxidation": "Não se aplica (infusão de ervas)",
     "ratioNote": "3 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Chá de Folha de Bambu",
-    "oneLine": "Folhas jovens secas de bambu, uma infusão sem cafeína de fragrância verde e herbácea e doçura límpida e suave. É uma planta diferente do danzhuye medicinal (Lophatherum).",
+    "oneLine": "Folhas jovens secas de bambu, uma infusão sem cafeína de fragrância verde e herbácea e doçura límpida e suave — É uma planta diferente do danzhuye medicinal (Lophatherum).",
     "oxidation": "Não se aplica (infusão de ervas)",
     "ratioNote": "3 g para 300 ml",
     "rounds": "2–3 infusões",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-zhulanhua": {
     "name": "Chá de Flor de Zhulan",
-    "oneLine": "Chá verde de Shexian aromatizado com flores de zhulan, pequenas flores amarelas elegantes sobre um sabor verde límpido.",
+    "oneLine": "Chá verde de Shexian aromatizado com flores de zhulan — pequenas flores amarelas elegantes sobre um sabor verde límpido.",
     "oxidation": "0% (base de chá verde)",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-malawi": {
     "name": "Chá Preto do Malawi",
-    "oneLine": "Chá preto da indústria comercial de chá em operação contínua mais antiga da África, profundo no licor e vigoroso na força.",
+    "oneLine": "Chá preto da indústria comercial de chá em operação contínua mais antiga da África — profundo no licor e vigoroso na força.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "1–2 infusões",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-java": {
     "name": "Chá Preto de Java",
-    "oneLine": "Chá preto ortodoxo das terras altas de Priangan, em Java Ocidental, com malte e frutas secas sobre um vigor limpo.",
+    "oneLine": "Chá preto ortodoxo das terras altas de Priangan — em Java Ocidental, com malte e frutas secas sobre um vigor limpo.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Uma cultivar de oolong de Luoyan, Anxi; o chá representativo feito a partir dela é o Huang Jin Gui.",
+    "oneLine": "Uma cultivar de oolong de Luoyan, Anxi — o chá representativo feito a partir dela é o Huang Jin Gui.",
     "oxidation": "cerca de 35%",
     "ratioNote": "7 g em gaiwan de 110 ml",
     "rounds": "6 infusões",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataPt = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Uma cultivar local taiwanesa, progenitora de pólen do Jin Xuan e progenitora de semente do Cuiyu, na raiz do melhoramento do oolong de Taiwan.",
+    "oneLine": "Uma cultivar local taiwanesa — progenitora de pólen do Jin Xuan e progenitora de semente do Cuiyu, na raiz do melhoramento do oolong de Taiwan.",
     "oxidation": "cerca de 25%",
     "ratioNote": "5 g em 150 ml",
     "rounds": "5 infusões",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-peach-oolong": {
     "name": "Oolong de Pêssego",
-    "oneLine": "Oolong de Taiwan aromatizado com pêssego e misturado com pedaços de pêssego seco, doçura madura de pêssego branco se espalhando sobre florais leves.",
+    "oneLine": "Oolong de Taiwan aromatizado com pêssego e misturado com pedaços de pêssego seco — doçura madura de pêssego branco se espalhando sobre florais leves.",
     "oxidation": "cerca de 20–40% (depende da base)",
     "ratioNote": "3 g para 200 ml",
     "rounds": "3–4 infusões",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataPt = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Pu'er de Yuzu",
-    "oneLine": "Pu'er maduro aromatizado com casca de yuzu, seu perfume brilhante agridoce sobre a doçura do chá maduro.",
+    "oneLine": "Pu'er maduro aromatizado com casca de yuzu — seu perfume brilhante agridoce sobre a doçura do chá maduro.",
     "oxidation": "Pós-fermentado · maduro",
     "ratioNote": "5 g para 200 ml, um enxágue",
     "rounds": "6–8 infusões",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-azores": {
     "name": "Chá Preto dos Açores",
-    "oneLine": "Chá preto de São Miguel, uma ilha vulcânica do Atlântico, com licor límpido e doçura suave de malte.",
+    "oneLine": "Chá preto de São Miguel, uma ilha vulcânica do Atlântico — com licor límpido e doçura suave de malte.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-krasnodar": {
     "name": "Chá Preto de Krasnodar",
-    "oneLine": "Chá preto do distrito de Sochi, no Mar Negro, com licor profundo, aroma saboroso de malte e adstringência clara.",
+    "oneLine": "Chá preto do distrito de Sochi, no Mar Negro — com licor profundo, aroma saboroso de malte e adstringência clara.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-lankaran": {
     "name": "Chá Preto de Lankaran",
-    "oneLine": "Chá preto de Lankaran, na costa do Cáspio, com licor profundo, doçura de malte e corpo firme.",
+    "oneLine": "Chá preto de Lankaran, na costa do Cáspio — com licor profundo, doçura de malte e corpo firme.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataPt = (function () {
   },
   "black-charleston": {
     "name": "Chá Preto de Charleston",
-    "oneLine": "Chá preto cultivado na Ilha Wadmalaw, nos Estados Unidos, com licor límpido e doçura suave de malte.",
+    "oneLine": "Chá preto cultivado na Ilha Wadmalaw — nos Estados Unidos, com licor límpido e doçura suave de malte.",
     "oxidation": "100%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataPt = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Uma infusão de casca e polpa secas da cereja do café, ácida e doce como passas e hibisco.",
+    "oneLine": "Uma infusão de casca e polpa secas da cereja do café — ácida e doce como passas e hibisco.",
     "oxidation": "Sem oxidação · baixa cafeína",
     "ratioNote": "5 g para 200 ml",
     "rounds": "2 infusões",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-dandelion": {
     "name": "Chá de Dente-de-leão",
-    "oneLine": "Raiz torrada de dente-de-leão ou folha seca em infusão, aroma saboroso de torra e amargor.",
+    "oneLine": "Raiz torrada de dente-de-leão ou folha seca em infusão — aroma saboroso de torra e amargor.",
     "oxidation": "Sem oxidação · sem cafeína",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-mogwa": {
     "name": "Chá de Marmelo",
-    "oneLine": "Bebida coreana de inverno de marmelo conservado em mel ou açúcar, dissolvido quente; aroma forte, agridoce.",
+    "oneLine": "Bebida coreana de inverno de marmelo conservado em mel ou açúcar, dissolvido quente — aroma forte, agridoce.",
     "oxidation": "Sem oxidação · sem cafeína",
     "ratioNote": "2 colheres de sopa de xarope para 200 ml",
     "rounds": "1 porção",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-pine": {
     "name": "Chá de Agulha de Pinheiro",
-    "oneLine": "Brotos secos de pinheiro em infusão, aroma límpido de pinheiro e sabor simples.",
+    "oneLine": "Brotos secos de pinheiro em infusão — aroma límpido de pinheiro e sabor simples.",
     "oxidation": "Sem oxidação · sem cafeína",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2 infusões",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Um chá japonês de caules de gyokuro e sencha fino, doce e suavemente saboroso, com pouco amargor.",
+    "oneLine": "Um chá japonês de caules de gyokuro e sencha fino — doce e suavemente saboroso, com pouco amargor.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataPt = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Um chá escuro de Asahi, Toyama, fermentado por mofo a partir de folhas de verão, depois fervido e batido até espumar.",
+    "oneLine": "Um chá escuro de Asahi, Toyama — fermentado por mofo a partir de folhas de verão, depois fervido e batido até espumar.",
     "oxidation": "Pós-fermentado",
     "ratioNote": "5 g para 300 ml",
     "rounds": "2 porções",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataPt = (function () {
   },
   "green-sayama": {
     "name": "Chá de Sayama",
-    "oneLine": "Sencha de folhas espessas no sudoeste de Saitama, marcado por forte torra final e sabor vigoroso.",
+    "oneLine": "Sencha de folhas espessas no sudoeste de Saitama — marcado por forte torra final e sabor vigoroso.",
     "oxidation": "0%",
     "ratioNote": "3 g para 200 ml",
     "rounds": "2–3 infusões",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-geranium": {
     "name": "Gerânio",
-    "oneLine": "Folha de gerânio perfumado em infusão, frescor de rosa, limão e ervas; não é o verdadeiro Geranium.",
+    "oneLine": "Folha de gerânio perfumado em infusão, frescor de rosa, limão e ervas — não é o verdadeiro Geranium.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g (2–3 folhas) para 200 ml",
     "rounds": "2 infusões",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Arroz raspado e tostado do fundo da panela fervido como bebida, com umami de arroz torrado e doçura suave.",
+    "oneLine": "Arroz raspado e tostado do fundo da panela fervido como bebida — com umami de arroz torrado e doçura suave.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "30 g de nurungji para 500 ml",
     "rounds": "2 infusões",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-angelica": {
     "name": "Angélica",
-    "oneLine": "Decocção de raiz de angélica, aroma herbáceo doce e picante; é preciso distinguir a espécie.",
+    "oneLine": "Decocção de raiz de angélica, aroma herbáceo doce e picante — é preciso distinguir a espécie.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "5 g para 500 ml",
     "rounds": "2 infusões",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-camellia": {
     "name": "Camélia",
-    "oneLine": "Flor de camélia seca em infusão, licor rosa-claro e aroma floral delicado; não é chá de folha.",
+    "oneLine": "Flor de camélia seca em infusão, licor rosa-claro e aroma floral delicado — não é chá de folha.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g (2–3 flores) para 300 ml",
     "rounds": "2 infusões",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-magnolia": {
     "name": "Magnólia",
-    "oneLine": "Botões secos de magnólia em infusão, aroma floral picante e fresco.",
+    "oneLine": "Botões secos de magnólia em infusão — aroma floral picante e fresco.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g (3–4 botões) para 300 ml",
     "rounds": "2 infusões",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-cherryblossom": {
     "name": "Flor de Cerejeira",
-    "oneLine": "Flor de cerejeira em conserva de sal que se abre com água quente, flor rosa-clara e leve salinidade.",
+    "oneLine": "Flor de cerejeira em conserva de sal que se abre com água quente — flor rosa-clara e leve salinidade.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "3 g de flores em conserva (2–3 flores) para 200 ml",
     "rounds": "2 infusões",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-loquat": {
     "name": "Nêspera",
-    "oneLine": "Folha seca de nêspera em decocção, sabor simples e límpido, com leve amargor ao fundo.",
+    "oneLine": "Folha seca de nêspera em decocção — sabor simples e límpido, com leve amargor ao fundo.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "3 g para 500 ml",
     "rounds": "2 infusões",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-cinnamon": {
     "name": "Canela",
-    "oneLine": "Canela em casca em decocção, aroma doce e picante; cássia e canela-do-Ceilão são espécies diferentes.",
+    "oneLine": "Canela em casca em decocção, aroma doce e picante — cássia e canela-do-Ceilão são espécies diferentes.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "5 g (um pau) para 500 ml",
     "rounds": "2 infusões",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-tamarind": {
     "name": "Tamarindo",
-    "oneLine": "Polpa de tamarindo dissolvida em água, acidez primeiro e doçura depois.",
+    "oneLine": "Polpa de tamarindo dissolvida em água — acidez primeiro e doçura depois.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "10 g de polpa para 500 ml",
     "rounds": "2 infusões",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-marjoram": {
     "name": "Manjerona",
-    "oneLine": "Folha de manjerona em infusão, aroma herbáceo doce e quente; uma espécie diferente do orégano.",
+    "oneLine": "Folha de manjerona em infusão, aroma herbáceo doce e quente — uma espécie diferente do orégano.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g para 200 ml",
     "rounds": "2 infusões",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-acacia": {
     "name": "Acácia",
-    "oneLine": "Flores secas de Robinia em infusão, aroma floral doce que lembra mel; não é a verdadeira Acacia.",
+    "oneLine": "Flores secas de Robinia em infusão, aroma floral doce que lembra mel — não é a verdadeira Acacia.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2 infusões",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-edelweiss": {
     "name": "Edelvais",
-    "oneLine": "Flores cultivadas de edelvais em infusão, sabor simples e límpido, com leves notas florais.",
+    "oneLine": "Flores cultivadas de edelvais em infusão — sabor simples e límpido, com leves notas florais.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g para 300 ml",
     "rounds": "2 infusões",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanto",
-    "oneLine": "Flores de osmanto sozinhas em infusão, aroma floral doce que lembra damasco e pêssego.",
+    "oneLine": "Flores de osmanto sozinhas em infusão — aroma floral doce que lembra damasco e pêssego.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g de flores (2 colheres de chá) para 300 ml",
     "rounds": "3 infusões",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-celosia": {
     "name": "Celósia",
-    "oneLine": "Flores secas de celósia em infusão, licor rosa-claro, sabor límpido e simples.",
+    "oneLine": "Flores secas de celósia em infusão — licor rosa-claro, sabor límpido e simples.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "3 g de flores para 300 ml",
     "rounds": "3 infusões",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-violet": {
     "name": "Violeta",
-    "oneLine": "Flores secas de violeta em infusão, licor violeta que fica rosa com ácido.",
+    "oneLine": "Flores secas de violeta em infusão — licor violeta que fica rosa com ácido.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g de flores para 300 ml",
     "rounds": "3 infusões",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-iris": {
     "name": "Íris",
-    "oneLine": "A íris não é comumente bebida como chá; este verbete é para registro enciclopédico.",
+    "oneLine": "A íris não é comumente bebida como chá — este verbete é para registro enciclopédico.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g de flores para 300 ml",
     "rounds": "2 infusões",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-pansy": {
     "name": "Amor-perfeito",
-    "oneLine": "Flores de amor-perfeito cultivadas para alimento em infusão, interesse pela cor e aroma delicado.",
+    "oneLine": "Flores de amor-perfeito cultivadas para alimento em infusão — interesse pela cor e aroma delicado.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g de flores para 300 ml",
     "rounds": "3 infusões",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataPt = (function () {
   },
   "herb-freesia": {
     "name": "Frésia",
-    "oneLine": "A frésia não é comumente bebida como chá; este verbete é para registro enciclopédico.",
+    "oneLine": "A frésia não é comumente bebida como chá — este verbete é para registro enciclopédico.",
     "oxidation": "Nenhuma · sem cafeína",
     "ratioNote": "2 g de flores para 300 ml",
     "rounds": "2 infusões",
@@ -8606,7 +8606,7 @@ window.TEAFaiDataPt = (function () {
     "keep": "Verifique a data de produção e pense em termos de um ano. Uma lata opaca e selada, longe de luz, ar e odores, e longe de especiarias ou café.",
     "keywords": "darjeeling assam uva keemun lapsang souchong golden tips CTC orthodox milk tea scone smoke chá preto moscatel malte defumado chá com leite",
     "name": "Chá preto",
-    "oneLine": "Totalmente oxidado. A cor vermelha e a força para sustentar o leite vêm daqui.",
+    "oneLine": "Totalmente oxidado — A cor vermelha e a força para sustentar o leite vêm daqui.",
     "oxidation": "80–95%",
     "pairing": "Darjeeling com scones e tortas de fruta; Assam com bagels de cream cheese, torrada amanteigada e bolo de chocolate; Keemun com chocolate amargo.",
     "process": "Murchamento → enrolamento → oxidação (22–26 °C a 90% de umidade por 2–4 horas) → secagem (ar quente acima de 100 °C até 3% de umidade). Tudo está no enrolamento: romper as células para as catequinas encontrarem o oxigênio.",
@@ -8646,7 +8646,7 @@ window.TEAFaiDataPt = (function () {
     "keep": "20–25 °C, 60–70% de umidade, num lugar com circulação de ar e sem odores estranhos. Nunca na geladeira. O sheng gosta de um pouco de ar; o shou pode ser selado.",
     "keywords": "pu-erh sheng shou wo dui theabrownin menghai yiwu jingmai liubao yixing rinse after meal chá escuro pós-fermentado enxágue depois da refeição",
     "name": "Chá escuro · Pu-erh",
-    "oneLine": "Aqui o tempo não é prazo de validade; é um ingrediente.",
+    "oneLine": "Aqui o tempo não é prazo de validade — é um ingrediente.",
     "oxidation": "Pós-fermentado",
     "pairing": "Bom depois de refeições ricas, comida chinesa e carne. Evite de estômago vazio; 30 minutos depois de comer é confortável. Adicione leite e leite condensado a um shou forte e ele vira chá pu-erh com leite.",
     "process": "Sheng: murchamento → fixação → enrolamento → secagem → prensagem, depois pós-fermentação natural. O shou adiciona o wo dui: folha umedecida a 30–40% de umidade é empilhada com um metro de altura e fermentada a 50–65 °C por 40–70 dias.",
@@ -8723,7 +8723,7 @@ window.TEAFaiDataPt = (function () {
     "keep": "Estilos levemente oxidados devem ser selados e refrigerados ou congelados após a abertura; chá de rocha de Wuyi bem torrado e Tieguanyin tradicional se guardam bem à temperatura ambiente. Reinfunda folhas usadas dentro do mesmo dia.",
     "keywords": "oriental beauty high mountain alishan shanlinxi lishan wuyi rock da hong pao tieguanyin bruising roasting rock rhyme oolong alta montanha rocha torra machucamento",
     "name": "Chá oolong",
-    "oneLine": "A arte da semioxidação: parar exatamente no ponto que você quer.",
+    "oneLine": "A arte da semioxidação — parar exatamente no ponto que você quer.",
     "oxidation": "15–70%",
     "pairing": "Carne grelhada, queijo e fruta. Chá oolong com leite: 8 g de Tieguanyin em 200 ml a 95 °C por 4 minutos, depois 150 ml de leite. Highball de oolong: 60 ml de oolong, 45 ml de uísque, 90 ml de água com gás.",
     "process": "Murchamento → machucamento (quatro a oito rodadas ou mais) → fixação → enrolamento → secagem → torra. As bordas da folha oxidam onde as folhas se machucam umas contra as outras — “folha verde, borda vermelha” — e esse é o coração do oolong.",

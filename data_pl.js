@@ -1014,7 +1014,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-hongkong": {
     "name": "Mieszanka hongkońska",
-    "oneLine": "Mieszanka herbaty z mlekiem w stylu hongkońskim zbudowana głównie na cejlońskiej czarnej herbacie - z niesłodzonym mlekiem skondensowanym staje się słynną hongkońską herbatą z mlekiem (herbata z mlekiem jedwabnej pończochy).",
+    "oneLine": "Mieszanka herbaty z mlekiem w stylu hongkońskim zbudowana głównie na cejlońskiej czarnej herbacie — z niesłodzonym mlekiem skondensowanym staje się słynną hongkońską herbatą z mlekiem (herbata z mlekiem jedwabnej pończochy).",
     "oxidation": "95%",
     "ratioNote": "8 g na 200 ml; mleko do smaku",
     "rounds": "Jedno parzenie",
@@ -3784,7 +3784,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-maoxie": {
     "name": "Maoxie",
-    "oneLine": "Jedna z czterech słynnych herbat Anxi: odmiana z meszkowatymi pędami i krawędziami liści ząbkowanymi w krzywe pazura kraba, stąd „włochaty krab”. Kwiat podobny jaśminowi i czysta słodycz.",
+    "oneLine": "Jedna z czterech słynnych herbat Anxi — odmiana z meszkowatymi pędami i krawędziami liści ząbkowanymi w krzywe pazura kraba, stąd „włochaty krab”. Kwiat podobny jaśminowi i czysta słodycz.",
     "oxidation": "około 20%",
     "ratioNote": "4 g na 150 ml",
     "rounds": "6–7 parzeń",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Tuo dojrzałego pu-erh z Xiaguan stworzone na eksport do Francji, znane z okrągłej słodyczy i karmelowego aromatu fermentacji.",
+    "oneLine": "Tuo dojrzałego pu-erh z Xiaguan stworzone na eksport do Francji — znane z okrągłej słodyczy i karmelowego aromatu fermentacji.",
     "oxidation": "postfermentowana",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Wielkolistny pu-erh z Menghai, Xishuangbanna, Yunnan, znany z siły i wyraźnej powracającej słodyczy.",
+    "oneLine": "Wielkolistny pu-erh z Menghai, Xishuangbanna — Yunnan, znany z siły i wyraźnej powracającej słodyczy.",
     "oxidation": "postfermentowana",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Tajwańskie baozhong z odmiany Qingxin Oolong, lekko utlenione i zwinięte w paski, o czystych nutach orchidei i gardenii.",
+    "oneLine": "Tajwańskie baozhong z odmiany Qingxin Oolong — lekko utlenione i zwinięte w paski, o czystych nutach orchidei i gardenii.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Nazwa najprzedniejszej klasy Białej Piwonii: duży, pulchny pąk wczesnej wiosny z jednym małym liściem, który dopiero zaczyna się otwierać.",
+    "oneLine": "Nazwa najprzedniejszej klasy Białej Piwonii — duży, pulchny pąk wczesnej wiosny z jednym małym liściem, który dopiero zaczyna się otwierać.",
     "oxidation": "około 5–10%",
     "ratioNote": "4–5 g na 150 ml",
     "rounds": "5–6 parzeń",
@@ -3879,7 +3879,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Biała herbata o czystym, orchideowym zapachu, z więdniętych i suszonych pąków oraz młodych liści wielkolistnej odmiany Shuixian, lepiej znanej jako odmiana oolong.",
+    "oneLine": "Biała herbata o czystym, orchideowym zapachu — z więdniętych i suszonych pąków oraz młodych liści wielkolistnej odmiany Shuixian, lepiej znanej jako odmiana oolong.",
     "oxidation": "około 5–10%",
     "ratioNote": "4 g na 200 ml",
     "rounds": "5–6 parzeń",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Biała herbata z odmiany Jiulong Dabai z powiatu Songxi w Fujian, znana z dużych pulchnych pąków, gęstego srebrnego meszku, czystego aromatu kwiatowego i słodyczy.",
+    "oneLine": "Biała herbata z odmiany Jiulong Dabai z powiatu Songxi w Fujian — znana z dużych pulchnych pąków, gęstego srebrnego meszku, czystego aromatu kwiatowego i słodyczy.",
     "oxidation": "około 5–10%",
     "ratioNote": "4–5 g na 150 ml",
     "rounds": "4–6 parzeń",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Żółta herbata z Dawu",
-    "oneLine": "Nowa żółta herbata z powiatu Dawu w Hubei, z liści letnich i jesiennych; potrójne żółknięcie daje miodowy aromat i miękką słodycz.",
+    "oneLine": "Nowa żółta herbata z powiatu Dawu w Hubei, z liści letnich i jesiennych — potrójne żółknięcie daje miodowy aromat i miękką słodycz.",
     "oxidation": "około 20%",
     "ratioNote": "3–4 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Złociste pąki odmiany Huangjinya zbierane przed Qingming, o czystej słodyczy i umami oraz bardzo niewielkiej goryczy.",
+    "oneLine": "Złociste pąki odmiany Huangjinya zbierane przed Qingming — o czystej słodyczy i umami oraz bardzo niewielkiej goryczy.",
     "oxidation": "około 10%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Żółta herbata z Zhaoqing",
-    "oneLine": "Żółta herbata z ciepłych, wilgotnych podnóży Zhaoqing w Guangdong, żółknięta przez menhuang do złocistego naparu o miękkiej słodyczy i cieple gotowanego zboża.",
+    "oneLine": "Żółta herbata z ciepłych, wilgotnych podnóży Zhaoqing w Guangdong — żółknięta przez menhuang do złocistego naparu o miękkiej słodyczy i cieple gotowanego zboża.",
     "oxidation": "15%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-sylhet": {
     "name": "Herbata Sylhet CTC",
-    "oneLine": "Czarna herbata z Sylhetu w dolinie Surmy, o słodowym aromacie, gęstej konsystencji i wyraźnej cierpkości, odpowiednia do mlecznej, słodkiej doodh cha.",
+    "oneLine": "Czarna herbata z Sylhetu w dolinie Surmy, o słodowym aromacie — gęstej konsystencji i wyraźnej cierpkości, odpowiednia do mlecznej, słodkiej doodh cha.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-lahijan": {
     "name": "Herbata Lahijan",
-    "oneLine": "Irańska czarna herbata z Lahijanu na wybrzeżu Morza Kaspijskiego, o łagodnym słodzie, lekkiej cierpkości i cichej słodyczy w finale.",
+    "oneLine": "Irańska czarna herbata z Lahijanu na wybrzeżu Morza Kaspijskiego — o łagodnym słodzie, lekkiej cierpkości i cichej słodyczy w finale.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-gaba": {
     "name": "Oolong GABA",
-    "oneLine": "Tajwański oolong, którego zawartość GABA zwiększa się obróbką beztlenową, o słodyczy dojrzałych owoców i miękkim, okrągłym przełykaniu.",
+    "oneLine": "Tajwański oolong, którego zawartość GABA zwiększa się obróbką beztlenową — o słodyczy dojrzałych owoców i miękkim, okrągłym przełykaniu.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Nowoczesna hodowlana herbata skalna Wuyi o różanych kwiatach, tworzona przez odmianę, potrząsanie i prażenie, a nie aromatyzowanie.",
+    "oneLine": "Nowoczesna hodowlana herbata skalna Wuyi o różanych kwiatach — tworzona przez odmianę, potrząsanie i prażenie, a nie aromatyzowanie.",
     "oxidation": "50%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Wysoce aromatyczna odmiana wyhodowana z Tie Guan Yin i Huang Dan, wytwarzana metodami herbaty skalnej Wuyi, o kwiatach przypominających piwonię i okrągłej słodyczy.",
+    "oneLine": "Wysoce aromatyczna odmiana wyhodowana z Tie Guan Yin i Huang Dan — wytwarzana metodami herbaty skalnej Wuyi, o kwiatach przypominających piwonię i okrągłej słodyczy.",
     "oxidation": "50%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Herbata skalna Wuyi znana jako linia z grupy krzewów matecznych Da Hong Pao, skupiona na gęstej konsystencji, głębokim skalnym rytmie i długim prażonym finale.",
+    "oneLine": "Herbata skalna Wuyi znana jako linia z grupy krzewów matecznych Da Hong Pao — skupiona na gęstej konsystencji, głębokim skalnym rytmie i długim prażonym finale.",
     "oxidation": "55%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Herbata skalna Wuyi omawiana jako pojedyncza linia z grupy krzewów matecznych Da Hong Pao, skupiona na równowadze kwiatów, skalnej mineralności i gęstej słodyczy.",
+    "oneLine": "Herbata skalna Wuyi omawiana jako pojedyncza linia z grupy krzewów matecznych Da Hong Pao — skupiona na równowadze kwiatów, skalnej mineralności i gęstej słodyczy.",
     "oxidation": "55%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Tradycyjna imienna herbata skalna Wuyi z małych spiczastych liści i bardzo późnego kiełkowania, prażony oolong odmienny od koreańskiej zielonej herbaty jakseol.",
+    "oneLine": "Tradycyjna imienna herbata skalna Wuyi z małych spiczastych liści i bardzo późnego kiełkowania — prażony oolong odmienny od koreańskiej zielonej herbaty jakseol.",
     "oxidation": "50%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Herbata skalna Wuyi z odmiany 305, wybranej z potomstwa Huang Jin Gui, o słodkim kwiatowo-owocowym zapachu nad miękką skalną nutą.",
+    "oneLine": "Herbata skalna Wuyi z odmiany 305, wybranej z potomstwa Huang Jin Gui — o słodkim kwiatowo-owocowym zapachu nad miękką skalną nutą.",
     "oxidation": "50%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Typ aromatyczny Phoenix dan cong oznaczony klarownym zapachem kwiatu imbiru z ledwie wyczuwalną ciepłą krawędzią.",
+    "oneLine": "Typ aromatyczny Phoenix dan cong — oznaczony klarownym zapachem kwiatu imbiru z ledwie wyczuwalną ciepłą krawędzią.",
     "oxidation": "45%",
     "ratioNote": "6 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Xue Pian Dan Cong",
-    "oneLine": "Sezonowa nazwa Phoenix dan cong wytwarzanej z zimowego liścia po Początku Zimy, oznaczona wysokim zapachem i lekkim smakiem.",
+    "oneLine": "Sezonowa nazwa Phoenix dan cong wytwarzanej z zimowego liścia po Początku Zimy — oznaczona wysokim zapachem i lekkim smakiem.",
     "oxidation": "40%",
     "ratioNote": "6 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Gruzińska herbata bursztynowa",
-    "oneLine": "Nowoczesna częściowo utleniona herbata z liści zachodniej Gruzji, oznaczona bursztynowym naparem i miodową słodyczą.",
+    "oneLine": "Nowoczesna częściowo utleniona herbata z liści zachodniej Gruzji — oznaczona bursztynowym naparem i miodową słodyczą.",
     "oxidation": "55%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Nizinny oolong ze wsi Gangkou na południowym krańcu Tajwanu, oznaczony powracającą słodyczą po goryczy i prażonym aromatem.",
+    "oneLine": "Nizinny oolong ze wsi Gangkou na południowym krańcu Tajwanu — oznaczony powracającą słodyczą po goryczy i prażonym aromatem.",
     "oxidation": "50%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-guranse": {
     "name": "Oolong Guranse Nepal",
-    "oneLine": "Częściowo utleniona herbata liściasta z plantacji Guranse w Dhankuta w Nepalu, o kwiatach, muskatowych owocach i miodowej słodyczy w klarownej linii.",
+    "oneLine": "Częściowo utleniona herbata liściasta z plantacji Guranse w Dhankuta w Nepalu — o kwiatach, muskatowych owocach i miodowej słodyczy w klarownej linii.",
     "oxidation": "40%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Odmianowy oolong z Pinghe w Fujianie, nazwany od białawych zielonych pąków i zapachu orchidei, klarowny i słodki.",
+    "oneLine": "Odmianowy oolong z Pinghe w Fujianie — nazwany od białawych zielonych pąków i zapachu orchidei, klarowny i słodki.",
     "oxidation": "35%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-jianou": {
     "name": "Oolong Jian'ou",
-    "oneLine": "Regionalny oolong z Jian'ou w północnym Fujianie, o prażonej zbożowej nutce, kwiatowych i owocowych nutach oraz gęstej konsystencji.",
+    "oneLine": "Regionalny oolong z Jian'ou w północnym Fujianie — o prażonej zbożowej nutce, kwiatowych i owocowych nutach oraz gęstej konsystencji.",
     "oxidation": "55%",
     "ratioNote": "7 g na 110 ml w gaiwanie",
     "rounds": "8–10 parzeń",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-gaba": {
     "name": "Zielona herbata GABA",
-    "oneLine": "Zielona herbata, której GABA podnosi się beztlenową obróbką azotową, o trawiastym aromacie, delikatnej kwaśności i zaokrąglonej słodyczy.",
+    "oneLine": "Zielona herbata, której GABA podnosi się beztlenową obróbką azotową — o trawiastym aromacie, delikatnej kwaśności i zaokrąglonej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Japońska codzienna zielona herbata z dużych późno zbieranych liści, lekka i prażona obok posiłku.",
+    "oneLine": "Japońska codzienna zielona herbata z dużych późno zbieranych liści — lekka i prażona obok posiłku.",
     "oxidation": "0%",
     "ratioNote": "4 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Japońska zielona herbata wytwarzana z łodyg, a nie liści, o niewielkiej cierpkości i miękkiej kremowej słodyczy.",
+    "oneLine": "Japońska zielona herbata wytwarzana z łodyg — a nie liści, o niewielkiej cierpkości i miękkiej kremowej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "Ogólna nazwa zielonej herbaty z materiału wielkolistnego z Yunnanu, o gęstej konsystencji i głębokim trawiasto-kwiatowym aromacie.",
+    "oneLine": "Ogólna nazwa zielonej herbaty z materiału wielkolistnego z Yunnanu — o gęstej konsystencji i głębokim trawiasto-kwiatowym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Tajwańska Zi Juan zielona",
-    "oneLine": "Zielona herbata uprawiana na Tajwanie z odmiany Zi Juan wyhodowanej w Yunnanie, o fioletowym liściu, kwiatowym aromacie i odrobinie owoców.",
+    "oneLine": "Zielona herbata uprawiana na Tajwanie z odmiany Zi Juan wyhodowanej w Yunnanie — o fioletowym liściu, kwiatowym aromacie i odrobinie owoców.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Regionalna herbata z Ishikawa wytwarzana przez prażenie łodyg zamiast liści, o prażonym aromacie i miękkiej słodyczy.",
+    "oneLine": "Regionalna herbata z Ishikawa wytwarzana przez prażenie łodyg zamiast liści — o prażonym aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Zielona herbata niosąca tradycję Chan świątyni Jingshan w pobliżu Hangzhou, o klarownym trawiastym aromacie i miękkiej słodyczy.",
+    "oneLine": "Zielona herbata niosąca tradycję Chan świątyni Jingshan w pobliżu Hangzhou — o klarownym trawiastym aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Zielona herbata z młodych pąków ze Skały Tianzun w Tonglu w Zhejiangu, o czystym wysokim aromacie i miękkiej słodyczy.",
+    "oneLine": "Zielona herbata z młodych pąków ze Skały Tianzun w Tonglu w Zhejiangu — o czystym wysokim aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-kolkhida": {
     "name": "Kolkhida gruzińska zielona",
-    "oneLine": "Gruzińska zielona herbata z równiny Kolkheti nad Morzem Czarnym, o miękkiej trawie i cytrusowej jasności.",
+    "oneLine": "Gruzińska zielona herbata z równiny Kolkheti nad Morzem Czarnym — o miękkiej trawie i cytrusowej jasności.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-trasen": {
     "name": "Herbata lotosowa z Jeziora Zachodniego",
-    "oneLine": "Wietnamska herbata aromatyzowana: zielona herbata nasycona zapachem pręcików lotosu Bach Diep z Jeziora Zachodniego w Hanoi, o delikatnym aromacie.",
+    "oneLine": "Wietnamska herbata aromatyzowana — zielona herbata nasycona zapachem pręcików lotosu Bach Diep z Jeziora Zachodniego w Hanoi, o delikatnym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-ankang": {
     "name": "Zielona herbata z Ankang bogata w selen",
-    "oneLine": "Zielona herbata z bogatych w selen gleb Ankang w Shaanxi, o klarownym aromacie i miękkiej słodyczy.",
+    "oneLine": "Zielona herbata z bogatych w selen gleb Ankang w Shaanxi — o klarownym aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Zielona herbata z odmiany Huangjin z Baojing w Hunan, o wyrazistym umami i słodyczy we wczesnowiosennych pąkach.",
+    "oneLine": "Zielona herbata z odmiany Huangjin z Baojing w Hunan — o wyrazistym umami i słodyczy we wczesnowiosennych pąkach.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-fenggang": {
     "name": "Herbata z Fenggang z cynkiem i selenem",
-    "oneLine": "Zielona herbata z Fenggang w Guizhou, nazwana od gleby z cynkiem i selenem, o klarownym i miękkim górskim smaku.",
+    "oneLine": "Zielona herbata z Fenggang w Guizhou — nazwana od gleby z cynkiem i selenem, o klarownym i miękkim górskim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Zielona herbata maojian z Guzhang w górach Wuling w Hunan, o omszonych pąkach, klarownym aromacie i umami.",
+    "oneLine": "Zielona herbata maojian z Guzhang w górach Wuling w Hunan — o omszonych pąkach, klarownym aromacie i umami.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Zielona herbata z Yunwu Shan, Guiding, Guizhou, pochodzenie odnotowane jako trybutarne, o klarownym aromacie i miękkiej słodyczy.",
+    "oneLine": "Zielona herbata z Yunwu Shan, Guiding, Guizhou — pochodzenie odnotowane jako trybutarne, o klarownym aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-hainan": {
     "name": "Zielona herbata z Hainan",
-    "oneLine": "Zielona herbata z okolic Wuzhishan na tropikalnym Hainan, o wyrazistej trawie wielkolistnej i zdecydowanym smaku.",
+    "oneLine": "Zielona herbata z okolic Wuzhishan na tropikalnym Hainan — o wyrazistej trawie wielkolistnej i zdecydowanym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Płaska zielona herbata pąkowa z góry Mengding w Sichuan, o srebrzystym meszku, klarownym aromacie i miękkiej słodyczy.",
+    "oneLine": "Płaska zielona herbata pąkowa z góry Mengding w Sichuan — o srebrzystym meszku, klarownym aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Suszone zimowe pąki w stanie spoczynku krzewów herbacianych z Yunnan, o nutach sosny, żywicy i miodu oraz bardzo niewielkiej cierpkości.",
+    "oneLine": "Suszone zimowe pąki w stanie spoczynku krzewów herbacianych z Yunnan — o nutach sosny, żywicy i miodu oraz bardzo niewielkiej cierpkości.",
     "oxidation": "5%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "4–6 parzeń",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-zijuan": {
     "name": "Biała herbata Zi Juan",
-    "oneLine": "Biała herbata z Zi Juan, odmiany wyhodowanej w Yunnan o purpurowych pąkach i liściach, ukazująca kwiaty i winogronowe owoce.",
+    "oneLine": "Biała herbata z Zi Juan — odmiany wyhodowanej w Yunnan o purpurowych pąkach i liściach, ukazująca kwiaty i winogronowe owoce.",
     "oxidation": "8%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–5 parzeń",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Cejlońskie Silver Tips",
-    "oneLine": "Lankijska biała herbata z samych pąków, o klarownych nutach miodu i kwiatów oraz prawie bez cierpkości.",
+    "oneLine": "Lankijska biała herbata z samych pąków — o klarownych nutach miodu i kwiatów oraz prawie bez cierpkości.",
     "oxidation": "5%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-malawi-antlers": {
     "name": "Biała herbata Malawi Satemwa Antlers",
-    "oneLine": "Biała herbata z młodych łodyg i pąków z plantacji Satemwa w Malawi, o miodzie, waniliowej słodyczy i drzewnym aromacie.",
+    "oneLine": "Biała herbata z młodych łodyg i pąków z plantacji Satemwa w Malawi — o miodzie, waniliowej słodyczy i drzewnym aromacie.",
     "oxidation": "8%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–5 parzeń",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-suoi-giang": {
     "name": "Dzikie Silver Tips z Suoi Giang",
-    "oneLine": "Biała herbata z pąków starych drzew Shan Tuyet w wietnamskich wyżynach Suoi Giang, o aromacie dzikich kwiatów i powoli narastającej słodyczy.",
+    "oneLine": "Biała herbata z pąków starych drzew Shan Tuyet w wietnamskich wyżynach Suoi Giang — o aromacie dzikich kwiatów i powoli narastającej słodyczy.",
     "oxidation": "5%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–5 parzeń",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-chenpi": {
     "name": "Biała herbata Chen Pi",
-    "oneLine": "Mieszanka dojrzałej skórki mandarynki i białej herbaty, parzonych razem, tak aby jasny zapach skórki łączył się ze słodyczą białej herbaty. Zdjęcie pokazuje mały sprasowany styl mini-ciastka; jest też robiona sypka bez sprasowywania, ale tutaj celowo użyto zdjęcia sprasowanego ciastka.",
+    "oneLine": "Mieszanka dojrzałej skórki mandarynki i białej herbaty, parzonych razem, tak aby jasny zapach skórki łączył się ze słodyczą białej herbaty. Zdjęcie pokazuje mały sprasowany styl mini-ciastka — jest też robiona sypka bez sprasowywania, ale tutaj celowo użyto zdjęcia sprasowanego ciastka.",
     "oxidation": "10%",
     "ratioNote": "4 g na 200 ml",
     "rounds": "3–5 parzeń",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Biała herbata z Fujian z liści zbieranych zimą, więdnących i suszonych, dająca zaokrągloną, głęboką słodycz z grubego liścia.",
+    "oneLine": "Biała herbata z Fujian z liści zbieranych zimą — więdnących i suszonych, dająca zaokrągloną, głęboką słodycz z grubego liścia.",
     "oxidation": "10%",
     "ratioNote": "4 g na 200 ml",
     "rounds": "3–5 parzeń",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-hadong": {
     "name": "Hwangcha z Hadong",
-    "oneLine": "Koreańska oksydowana żółta herbata z Hadong pod Jirisan, o prażonym ziarnie, zaokrąglonej słodyczy i niskiej cierpkości.",
+    "oneLine": "Koreańska oksydowana żółta herbata z Hadong pod Jirisan — o prażonym ziarnie, zaokrąglonej słodyczy i niskiej cierpkości.",
     "oxidation": "15%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Żółta herbata z pąków z okolic góry Mogan w Zhejiang, zażółcona do złotego naparu o słodyczy kasztana i kukurydzy oraz cichych kwiatach.",
+    "oneLine": "Żółta herbata z pąków z okolic góry Mogan w Zhejiang — zażółcona do złotego naparu o słodyczy kasztana i kukurydzy oraz cichych kwiatach.",
     "oxidation": "10%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-zijuan": {
     "name": "Czarna herbata Zi Juan",
-    "oneLine": "Czarna herbata z purpurowego liścia odmiany Zijuan z Yunnan, o skórce winogron, kwiatach i delikatnie kwaskowatej słodyczy.",
+    "oneLine": "Czarna herbata z purpurowego liścia odmiany Zijuan z Yunnan — o skórce winogron, kwiatach i delikatnie kwaskowatej słodyczy.",
     "oxidation": "90%",
     "ratioNote": "5 g na 100 ml",
     "rounds": "5–7 parzeń",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-nuomixiang": {
     "name": "Pu'er Nuo Mi Xiang",
-    "oneLine": "Dojrzała pu'er z Yunnan z dodatkiem zapachu liścia nuo mi xiang; aromat kleistego ryżu nad miękką słodyczą dojrzałej herbaty.",
+    "oneLine": "Dojrzała pu'er z Yunnan z dodatkiem zapachu liścia nuo mi xiang — aromat kleistego ryżu nad miękką słodyczą dojrzałej herbaty.",
     "oxidation": "Po fermentacji · dojrzała",
     "ratioNote": "7 g na 100 ml, jedno płukanie",
     "rounds": "6–8 parzeń",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Naturalnie zbrylone grudki z fermentacji na stosie dojrzałej pu'er, otwierające się powoli z głęboką, trwałą słodyczą.",
+    "oneLine": "Naturalnie zbrylone grudki z fermentacji na stosie dojrzałej pu'er — otwierające się powoli z głęboką, trwałą słodyczą.",
     "oxidation": "Po fermentacji · dojrzała",
     "ratioNote": "7 g na 100 ml, jedno płukanie",
     "rounds": "8–10 parzeń",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Duże dojrzałe liście z sortowania pu'er, o niskiej goryczce i pełnej, trwałej słodyczy.",
+    "oneLine": "Duże dojrzałe liście z sortowania pu'er — o niskiej goryczce i pełnej, trwałej słodyczy.",
     "oxidation": "Po fermentacji · surowa",
     "ratioNote": "7 g na 100 ml, jedno płukanie",
     "rounds": "8–10 parzeń",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Dojrzała herbata pu'er z Yunnanu nadziewana do małej zielonej mandarynki z Xinhui i suszona; jasny zapach skórki nad słodyczą dojrzałej herbaty.",
+    "oneLine": "Dojrzała herbata pu'er z Yunnanu nadziewana do małej zielonej mandarynki z Xinhui i suszona — jasny zapach skórki nad słodyczą dojrzałej herbaty.",
     "oxidation": "Postfermentowana · dojrzała",
     "ratioNote": "Jedna sztuka (około 7 g) na 200 ml, jedno płukanie",
     "rounds": "6–8 parzeń",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Postfermentowana herbata z Otoyo w prefekturze Kochi, wytwarzana przez fermentację pleśniową, a potem mlekową, łagodnie kwaśna i miękka.",
+    "oneLine": "Postfermentowana herbata z Otoyo w prefekturze Kochi — wytwarzana przez fermentację pleśniową, a potem mlekową, łagodnie kwaśna i miękka.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Ciemna herbata z Anhui dojrzewająca w bambusowych koszach, głęboka i miękka, której nazwa handlowa wymaga starannego sprawdzenia pochodzenia.",
+    "oneLine": "Ciemna herbata z Anhui dojrzewająca w bambusowych koszach — głęboka i miękka, której nazwa handlowa wymaga starannego sprawdzenia pochodzenia.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 150 ml",
     "rounds": "6 lub więcej parzeń",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Ciemna herbata z okolic Luxi w Qimen, dojrzewająca w koszach wyłożonych bambusową turzycą, o aromacie przypominającym orzech betelowy i miękkiej słodyczy.",
+    "oneLine": "Ciemna herbata z okolic Luxi w Qimen, dojrzewająca w koszach wyłożonych bambusową turzycą — o aromacie przypominającym orzech betelowy i miękkiej słodyczy.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 150 ml",
     "rounds": "6 lub więcej parzeń",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "Fermentowana mlekowo herbata ludu De'ang z Yunnanu, fermentowana zakopana w bambusowych tubach, zarówno parzona do picia, jak i jedzona jako danie.",
+    "oneLine": "Fermentowana mlekowo herbata ludu De'ang z Yunnanu — fermentowana zakopana w bambusowych tubach, zarówno parzona do picia, jak i jedzona jako danie.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Ciemna herbata Anhua z Hunanu prasowana w cegłę, z sosnowym dymem, słodyczą przypominającą daktyle i ciężkim ciałem.",
+    "oneLine": "Ciemna herbata Anhua z Hunanu prasowana w cegłę — z sosnowym dymem, słodyczą przypominającą daktyle i ciężkim ciałem.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 150 ml",
     "rounds": "6 lub więcej parzeń",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Cienka płatowa ciemna herbata z Qujiang w Hunanie, wymieniana w zapisach z czasów Tang i Pięciu Dynastii, z lekkim sosnowym dymem i miękką słodyczą.",
+    "oneLine": "Cienka płatowa ciemna herbata z Qujiang w Hunanie — wymieniana w zapisach z czasów Tang i Pięciu Dynastii, z lekkim sosnowym dymem i miękką słodyczą.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 150 ml",
     "rounds": "6 lub więcej parzeń",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-buckwheat": {
     "name": "Herbata gryczana",
-    "oneLine": "Napar z prażonych nasion gryki, cechujący się wytrawnym zbożowym aromatem i słodyczą za lekką goryczą.",
+    "oneLine": "Napar z prażonych nasion gryki — cechujący się wytrawnym zbożowym aromatem i słodyczą za lekką goryczą.",
     "oxidation": "Brak · bezkofeinowa",
     "ratioNote": "5 g na 300 ml",
     "rounds": "3–4 parzenia",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Południowo-zachodniochińska herbata zastępcza z liści Litsea, cechująca się chłodnym aromatem i długą słodyczą.",
+    "oneLine": "Południowo-zachodniochińska herbata zastępcza z liści Litsea — cechująca się chłodnym aromatem i długą słodyczą.",
     "oxidation": "Brak · bezkofeinowa",
     "ratioNote": "3 g na 300 ml",
     "rounds": "3–4 parzenia",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-baisha": {
     "name": "Zielona herbata Baisha",
-    "oneLine": "Zielona herbata uprawiana pod tropikalnym słońcem Hainanu, o wyrazistym smaku i klarownej powracającej słodyczy.",
+    "oneLine": "Zielona herbata uprawiana pod tropikalnym słońcem Hainanu — o wyrazistym smaku i klarownej powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Słynna herbata z Syczuanu wytwarzana z małych, płaskich młodych pąków w kształcie języka wróbla.",
+    "oneLine": "Słynna herbata z Syczuanu wytwarzana z małych — płaskich młodych pąków w kształcie języka wróbla.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Zielona herbata z Chongqingu z Banan, wytwarzana jako srebrnie meszkowate pędy w kształcie igieł.",
+    "oneLine": "Zielona herbata z Chongqingu z Banan — wytwarzana jako srebrnie meszkowate pędy w kształcie igieł.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-baohong": {
     "name": "Herbata Baohong",
-    "oneLine": "Zielona herbata o małych do średnich liściach z góry Baohong, Yiliang, Yunnan, z zapisem daniny z czasów Ming-Qing.",
+    "oneLine": "Zielona herbata o małych do średnich liściach z góry Baohong — Yiliang, Yunnan, z zapisem daniny z czasów Ming-Qing.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Zielona herbata z Zhejiang z Changshan o wyraźnym srebrnym meszku i klarownym, świeżym smaku.",
+    "oneLine": "Zielona herbata z Zhejiang z Changshan o wyraźnym srebrnym meszku i klarownym — świeżym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Wielkolistna zielona herbata hongqing z podnóża Cangshan w Dali, ze śnieżnym meszkiem i bogatym aromatem.",
+    "oneLine": "Wielkolistna zielona herbata hongqing z podnóża Cangshan w Dali — ze śnieżnym meszkiem i bogatym aromatem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Zielona herbata w stylu Maojian z Caihua w Wufeng, Hubei, o klarownym aromacie i powracającej słodyczy.",
+    "oneLine": "Zielona herbata w stylu Maojian z Caihua w Wufeng — Hubei, o klarownym aromacie i powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-duobei": {
     "name": "Herbata Duobei",
-    "oneLine": "Wyżynna zielona herbata z Guizhou: głęboki trawiasty aromat, klarowna cierpkość, potem powracająca słodycz.",
+    "oneLine": "Wyżynna zielona herbata z Guizhou — głęboki trawiasty aromat, klarowna cierpkość, potem powracająca słodycz.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-dali-gantong": {
     "name": "Herbata Dali Gantong",
-    "oneLine": "Zielona herbata z okolic świątyni Gantong w Dali, Yunnan, z kwiatowymi nutami i długim posmakiem.",
+    "oneLine": "Zielona herbata z okolic świątyni Gantong w Dali — Yunnan, z kwiatowymi nutami i długim posmakiem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Zielona herbata z Hanzhong, Shaanxi, o liściu zakrzywionym jak brew i aromacie kasztana.",
+    "oneLine": "Zielona herbata z Hanzhong, Shaanxi — o liściu zakrzywionym jak brew i aromacie kasztana.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "Najwyższa klasa rodziny Dafang z Anhui, prasowana na płasko i prażona na patelni.",
+    "oneLine": "Najwyższa klasa rodziny Dafang z Anhui — prasowana na płasko i prażona na patelni.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Północna zielona herbata z Szantungu: gruby liść, prażony aromat i wytrzymałość.",
+    "oneLine": "Północna zielona herbata z Szantungu — gruby liść, prażony aromat i wytrzymałość.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Zielona herbata z gór Yaoli w Fuliang, Jiangxi, o klarownym kwiatowym aromacie, miękkiej słodyczy i czystym finiszu.",
+    "oneLine": "Zielona herbata z gór Yaoli w Fuliang, Jiangxi — o klarownym kwiatowym aromacie, miękkiej słodyczy i czystym finiszu.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Zielona herbata z meszkowatych młodych pąków na górze Yunwu, Guiding, Guizhou, o klarownej słodyczy i gładkiej teksturze.",
+    "oneLine": "Zielona herbata z meszkowatych młodych pąków na górze Yunwu — Guiding, Guizhou, o klarownej słodyczy i gładkiej teksturze.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Zielona herbata z góry Guzhu, Changxing, Zhejiang, o purpurowawych młodych pędach, klarownym aromacie przypominającym orchideę i długim słodkim posmaku.",
+    "oneLine": "Zielona herbata z góry Guzhu, Changxing, Zhejiang — o purpurowawych młodych pędach, klarownym aromacie przypominającym orchideę i długim słodkim posmaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Srebrny Szczyt z Gaoqiao",
-    "oneLine": "Zielona herbata z Hunanu z Gaoqiao, o iglastych pędach w stojącym srebrnym meszku, klarownym wysokim aromacie i miękkiej słodyczy.",
+    "oneLine": "Zielona herbata z Hunanu z Gaoqiao — o iglastych pędach w stojącym srebrnym meszku, klarownym wysokim aromacie i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Płaska zielona herbata z górskiego okręgu Gelao w Daozhen, Guizhou, o nefrytowym liściu, górskiej trawiastości i miękkiej słodyczy.",
+    "oneLine": "Płaska zielona herbata z górskiego okręgu Gelao w Daozhen — Guizhou, o nefrytowym liściu, górskiej trawiastości i miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Wysokogórska zielona herbata ze stoków góry Huanggang w Jiangxi, o nefrytowym naparze i klarownym, trwałym zielonym aromacie.",
+    "oneLine": "Wysokogórska zielona herbata ze stoków góry Huanggang w Jiangxi — o nefrytowym naparze i klarownym, trwałym zielonym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Zielona herbata z podnóża Dabie w Hong'an, Hubei, o smukłym iglastym liściu, klarownym zielonym aromacie i pełnej słodyczy.",
+    "oneLine": "Zielona herbata z podnóża Dabie w Hong'an, Hubei — o smukłym iglastym liściu, klarownym zielonym aromacie i pełnej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jietan-green": {
     "name": "Zielona herbata Jietan",
-    "oneLine": "Historyczna słynna herbata z góry Jietan w Yuanling w Hunanie, o orzechowej nucie kasztana i długiej powracającej słodyczy.",
+    "oneLine": "Historyczna słynna herbata z góry Jietan w Yuanling w Hunanie — o orzechowej nucie kasztana i długiej powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 zaparzania",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Zielona piwonia Jiangshan",
-    "oneLine": "Zielona herbata z pasma Xianxia w Jiangshan w Zhejiangu, której pędy otwierają się w wodzie jak piwonie, o klarownym aromacie.",
+    "oneLine": "Zielona herbata z pasma Xianxia w Jiangshan w Zhejiangu — której pędy otwierają się w wodzie jak piwonie, o klarownym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 zaparzania",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jiukeng": {
     "name": "Herbata Jiukeng",
-    "oneLine": "Historyczna słynna herbata z Jiukeng w Chun'an w Zhejiangu, o schludnym zielonym aromacie, miękkiej słodyczy i statusie ojczyzny odmiany Jiukeng.",
+    "oneLine": "Historyczna słynna herbata z Jiukeng w Chun'an w Zhejiangu — o schludnym zielonym aromacie, miękkiej słodyczy i statusie ojczyzny odmiany Jiukeng.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Buddyjska herbata Jiuhua",
-    "oneLine": "Zielona herbata z góry Jiuhua w Anhui, wytwarzana w formie płasko-prostej i pasmowej, o kwiatowym, klarownym lub kasztanowym aromacie i czystej słodyczy.",
+    "oneLine": "Zielona herbata z góry Jiuhua w Anhui, wytwarzana w formie płasko-prostej i pasmowej — o kwiatowym, klarownym lub kasztanowym aromacie i czystej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Zielony śnieg Jingting",
-    "oneLine": "Pieczona zielona herbata z góry Jingting w Xuancheng w Anhui, nazwana tak od omszonych pąków dryfujących w filiżance jak śnieg.",
+    "oneLine": "Pieczona zielona herbata z góry Jingting w Xuancheng w Anhui — nazwana tak od omszonych pąków dryfujących w filiżance jak śnieg.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jingan-baicha": {
     "name": "Zielona herbata o białych liściach Jing'an",
-    "oneLine": "Zielona herbata o białych liściach z Jing'an w Jiangxi: nazywana „białą herbatą” od jasnych wiosennych liści, lecz wytwarzana jako zielona herbata.",
+    "oneLine": "Zielona herbata o białych liściach z Jing'an w Jiangxi — nazywana „białą herbatą” od jasnych wiosennych liści, lecz wytwarzana jako zielona herbata.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Herbata o zapachu orchidei Jingxian",
-    "oneLine": "Zielona herbata z powiatu Jing w Anhui, nazwana od własnego zapachu orchidei liścia i ukształtowana jak ostrza nożyczek do haftu.",
+    "oneLine": "Zielona herbata z powiatu Jing w Anhui — nazwana od własnego zapachu orchidei liścia i ukształtowana jak ostrza nożyczek do haftu.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Płaska zielona herbata stworzona w Zhenjiang w Jiangsu w latach 1980., o płaskich prostych pąkach i klarownym, wysokim aromacie.",
+    "oneLine": "Płaska zielona herbata stworzona w Zhenjiang w Jiangsu w latach 1980. — o płaskich prostych pąkach i klarownym, wysokim aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jintan-queshe": {
     "name": "Wróbli języczek Jintan",
-    "oneLine": "Płaska zielona herbata prażona na patelni z Jintan w Jiangsu, której małe płaskie pąki dają klarowny zielony aromat i miękką słodycz.",
+    "oneLine": "Płaska zielona herbata prażona na patelni z Jintan w Jiangsu — której małe płaskie pąki dają klarowny zielony aromat i miękką słodycz.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Zielona herbata prażona na patelni z Jinggangshan w Jiangxi, o haczykowato zakrzywionych pasmach, widocznym meszku, klarownym aromacie i słodkim, łagodnym smaku.",
+    "oneLine": "Zielona herbata prażona na patelni z Jinggangshan w Jiangxi — o haczykowato zakrzywionych pasmach, widocznym meszku, klarownym aromacie i słodkim, łagodnym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Igłowa zielona herbata z Kaihua w Zhejiangu, o pionowych pąkach, trójzielonej barwie oraz klarownym, wysokim kwiatowym aromacie.",
+    "oneLine": "Igłowa zielona herbata z Kaihua w Zhejiangu, o pionowych pąkach — trójzielonej barwie oraz klarownym, wysokim kwiatowym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-kanghe": {
     "name": "Herbata Kanghe",
-    "oneLine": "Zielona herbata z Kanghe, Heyuan, Guangdong, o klarownym aromacie warstwowanym prażeniem oraz czystym, łagodnym smaku z powracającą słodyczą.",
+    "oneLine": "Zielona herbata z Kanghe, Heyuan, Guangdong — o klarownym aromacie warstwowanym prażeniem oraz czystym, łagodnym smaku z powracającą słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 zaparzania",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Zielona herbata w stylu Maofeng z Lanxi w Zhejiangu, o kształcie przypominającym orchideę, słodkim aromacie orchidei i słodko-świeżym smaku.",
+    "oneLine": "Zielona herbata w stylu Maofeng z Lanxi w Zhejiangu — o kształcie przypominającym orchideę, słodkim aromacie orchidei i słodko-świeżym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Srebrna kulka Leishan",
-    "oneLine": "Kulista zielona herbata z Leishan w Guizhou; pokryta meszkiem kulka otwiera się powoli, z klarownym aromatem i powracającą słodyczą.",
+    "oneLine": "Kulista zielona herbata z Leishan w Guizhou — pokryta meszkiem kulka otwiera się powoli, z klarownym aromatem i powracającą słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–4 zaparzania",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-liping-queshe": {
     "name": "Wróbli języczek Liping",
-    "oneLine": "Płaska zielona herbata z pojedynczych pąków z Liping w Guizhou, o klarownej trawiastej świeżości, słabych kwiatach i lekkiej słodyczy.",
+    "oneLine": "Płaska zielona herbata z pojedynczych pąków z Liping w Guizhou — o klarownej trawiastej świeżości, słabych kwiatach i lekkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Wiosenna zielona herbata z Yizheng, Yangzhou, Jiangsu, której cienkie zakrzywione liście jak pędy wierzby dają klarowny i kasztanowy aromat z łagodną słodyczą.",
+    "oneLine": "Wiosenna zielona herbata z Yizheng, Yangzhou, Jiangsu — której cienkie zakrzywione liście jak pędy wierzby dają klarowny i kasztanowy aromat z łagodną słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-magu": {
     "name": "Herbata Magu",
-    "oneLine": "Zielona herbata z okolic góry Magu, Nancheng, Jiangxi, o ciasnych omszonych pasmach, świeżym czystym aromacie i pełnym łagodnym smaku.",
+    "oneLine": "Zielona herbata z okolic góry Magu, Nancheng, Jiangxi — o ciasnych omszonych pasmach, świeżym czystym aromacie i pełnym łagodnym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–4 zaparzania",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Płaska zielona herbata z podnóża góry Mao, Jurong, Jiangsu, której płaskie proste liście dają klarowny i słaby kwiatowy aromat z czystą słodyczą.",
+    "oneLine": "Płaska zielona herbata z podnóża góry Mao, Jurong, Jiangsu — której płaskie proste liście dają klarowny i słaby kwiatowy aromat z czystą słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Płaska zielona herbata z płaskich prostych pąków z Meitan w Guizhou, o aromacie kasztana, bogatej wytrawnej głębi i łagodnej słodyczy.",
+    "oneLine": "Płaska zielona herbata z płaskich prostych pąków z Meitan w Guizhou — o aromacie kasztana, bogatej wytrawnej głębi i łagodnej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Herbata chmur i mgły Nanyue",
-    "oneLine": "Zielona herbata prażona na patelni z góry Heng w Hunanie, o aromacie kasztana warstwowanym orchideą, klarownym naparze i długiej powracającej słodyczy.",
+    "oneLine": "Zielona herbata prażona na patelni z góry Heng w Hunanie — o aromacie kasztana warstwowanym orchideą, klarownym naparze i długiej powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–4 zaparzania",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Wróbli języczek Ningqiang",
-    "oneLine": "Zielona herbata prażona na patelni w formie wróblego języczka z Ningqiang w Shaanxi, o wysokim aromacie oraz łagodnym, słodkim smaku.",
+    "oneLine": "Zielona herbata prażona na patelni w formie wróblego języczka z Ningqiang w Shaanxi — o wysokim aromacie oraz łagodnym, słodkim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Herbata Nuwa z Pingli",
-    "oneLine": "Marka zielonej herbaty z Pingli w Shaanxi, w liniach Yinfeng, Yunwu i Maojian, o wysokim, trwałym aromacie.",
+    "oneLine": "Marka zielonej herbaty z Pingli w Shaanxi — w liniach Yinfeng, Yunwu i Maojian, o wysokim, trwałym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Herbata Pingshui Rizhu",
-    "oneLine": "Historyczna słynna herbata z Pingshui, Shaoxing, Zhejiang, zwijana jak pąk, o aromacie kasztana i długiej słodyczy.",
+    "oneLine": "Historyczna słynna herbata z Pingshui, Shaoxing — Zhejiang, zwijana jak pąk, o aromacie kasztana i długiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–4 zaparzania",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Wróbli języczek Pujiang",
-    "oneLine": "Zielona herbata prażona na patelni w formie wróblego języczka z Pujiang w Syczuanie, o szmaragdowej barwie, wysokim aromacie oraz łagodnym, rześkim smaku.",
+    "oneLine": "Zielona herbata prażona na patelni w formie wróblego języczka z Pujiang w Syczuanie — o szmaragdowej barwie, wysokim aromacie oraz łagodnym, rześkim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-putuo-focha": {
     "name": "Herbata Buddy Putuo",
-    "oneLine": "Zielona herbata z góry Putuo, Zhoushan, Zhejiang, o zakrzywionej formie spiralnej brwi, widocznym meszku i czystym świeżym smaku.",
+    "oneLine": "Zielona herbata z góry Putuo, Zhoushan, Zhejiang — o zakrzywionej formie spiralnej brwi, widocznym meszku i czystym świeżym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Jadeitowy liść Qiandao",
-    "oneLine": "Płaska zielona herbata z okolic jeziora Qiandao, Chun'an, Zhejiang, o krępych omszonych pąkach oraz pełnym, łagodnym wytrawnym smaku.",
+    "oneLine": "Płaska zielona herbata z okolic jeziora Qiandao, Chun'an — Zhejiang, o krępych omszonych pąkach oraz pełnym, łagodnym wytrawnym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Śnieżny pąk Qingcheng",
-    "oneLine": "Zielona herbata z omszonych pąków z góry Qingcheng w Syczuanie, o klarownym naparze, wysokim aromacie i utrzymującej się słodyczy.",
+    "oneLine": "Zielona herbata z omszonych pąków z góry Qingcheng w Syczuanie — o klarownym naparze, wysokim aromacie i utrzymującej się słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-quxiang-simian": {
     "name": "Herbata jedwabnego runa Quxiang",
-    "oneLine": "Zielona herbata z Zigui w Hubei, o ciasnych eleganckich omszonych pasmach, czystym kwiatowym aromacie i słodyczy.",
+    "oneLine": "Zielona herbata z Zigui w Hubei — o ciasnych eleganckich omszonych pasmach, czystym kwiatowym aromacie i słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 zaparzania",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Płaska górska zielona herbata z Wucheng, Jinhua, Zhejiang, o formie i aromacie liścia bambusa oraz pełnym słodkim smaku.",
+    "oneLine": "Płaska górska zielona herbata z Wucheng, Jinhua — Zhejiang, o formie i aromacie liścia bambusa oraz pełnym słodkim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 zaparzania",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-rizhao": {
     "name": "Zielona herbata Rizhao",
-    "oneLine": "Północna zielona herbata z wybrzeża Szantungu; grube liście dają kasztanowy aromat i głębokie umami, które utrzymują się przez kolejne parzenia.",
+    "oneLine": "Północna zielona herbata z wybrzeża Szantungu — grube liście dają kasztanowy aromat i głębokie umami, które utrzymują się przez kolejne parzenia.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shuangjinglv": {
     "name": "Zielona Shuangjing",
-    "oneLine": "Historyczna herbata z Jiangxi, opisywana w literaturze dynastii Song, o skręconych, omszonych liściach i klarownym, stonowanym smaku.",
+    "oneLine": "Historyczna herbata z Jiangxi, opisywana w literaturze dynastii Song — o skręconych, omszonych liściach i klarownym, stonowanym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shuiman": {
     "name": "Zielona herbata Shuiman",
-    "oneLine": "Wielkolistna zielona herbata z tropikalnych wyżyn Wuzhishan na Hajnan, o świeżym aromacie, klarownej słodyczy i chłodnym finiszu.",
+    "oneLine": "Wielkolistna zielona herbata z tropikalnych wyżyn Wuzhishan na Hajnan — o świeżym aromacie, klarownej słodyczy i chłodnym finiszu.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Słynna herbata w kształcie brwi z Shangrao w Jiangxi; omszone, zakrzywione pędy dają klarowną, miękką słodycz.",
+    "oneLine": "Słynna herbata w kształcie brwi z Shangrao w Jiangxi — omszone, zakrzywione pędy dają klarowną, miękką słodycz.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Herbata Shaowu Suitong",
-    "oneLine": "Zielona herbata z Shaowu w Fujian; drobne, zgrabne zielone liście dają klarowny aromat i pełny, a zarazem łagodny smak.",
+    "oneLine": "Zielona herbata z Shaowu w Fujian — drobne, zgrabne zielone liście dają klarowny aromat i pełny, a zarazem łagodny smak.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Okrągło zwijana zielona herbata z Shengzhou w Zhejiang, o szronowym połysku oraz bogatym, łagodnym smaku.",
+    "oneLine": "Okrągło zwijana zielona herbata z Shengzhou w Zhejiang — o szronowym połysku oraz bogatym, łagodnym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shiqian-tai": {
     "name": "Herbata Shiqian Tai",
-    "oneLine": "Płaska zielona herbata z lokalnej odmiany Tai z Shiqian w Guizhou, o aromacie młodego kasztana i klarownej słodyczy.",
+    "oneLine": "Płaska zielona herbata z lokalnej odmiany Tai z Shiqian w Guizhou — o aromacie młodego kasztana i klarownej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Zielona herbata o zapachu orchidei z Shucheng w Anhui, której połączone pąk i liście przypominają małą orchideę.",
+    "oneLine": "Zielona herbata o zapachu orchidei z Shucheng w Anhui — której połączone pąk i liście przypominają małą orchideę.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Zielona herbata z Songyang w Zhejiang, o haczykowatych, srebrzysto omszonych pasmach i bogatym kasztanowym aromacie.",
+    "oneLine": "Zielona herbata z Songyang w Zhejiang, o haczykowatych — srebrzysto omszonych pasmach i bogatym kasztanowym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Wysokogórska zielona herbata z góry Tianmu, o prostych pasmach, klarownym lub kwiatowym aromacie oraz świeżej, łagodnej słodyczy.",
+    "oneLine": "Wysokogórska zielona herbata z góry Tianmu, o prostych pasmach — klarownym lub kwiatowym aromacie oraz świeżej, łagodnej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Herbata białolistna Tianmuhu",
-    "oneLine": "Białolistna zielona herbata z Liyang w Jiangsu, wyróżniająca się umami, kasztanowym aromatem i naparem o barwie gęsiej żółci.",
+    "oneLine": "Białolistna zielona herbata z Liyang w Jiangsu — wyróżniająca się umami, kasztanowym aromatem i naparem o barwie gęsiej żółci.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Zielona herbata o pąkach jak miecze z góry Tianzhu w Anhui, wyróżniająca się białym meszkiem i aromatem orchidei.",
+    "oneLine": "Zielona herbata o pąkach jak miecze z góry Tianzhu w Anhui — wyróżniająca się białym meszkiem i aromatem orchidei.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Prażona na patelni zielona herbata z Taishun w Zhejiang, wyróżniająca się czystym aromatem utrzymującym się przez kilka parzeń.",
+    "oneLine": "Prażona na patelni zielona herbata z Taishun w Zhejiang — wyróżniająca się czystym aromatem utrzymującym się przez kilka parzeń.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Północna zielona herbata spod góry Tai w Szantungu, wyróżniająca się kasztanowym aromatem i pełnym smakiem.",
+    "oneLine": "Północna zielona herbata spod góry Tai w Szantungu — wyróżniająca się kasztanowym aromatem i pełnym smakiem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Płaska zielona herbata z góry Tongbai w Henan, wyróżniająca się gładkim kształtem nefrytowego liścia oraz kasztanowo-orchideowym aromatem.",
+    "oneLine": "Płaska zielona herbata z góry Tongbai w Henan — wyróżniająca się gładkim kształtem nefrytowego liścia oraz kasztanowo-orchideowym aromatem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Pieczona zielona herbata z góry Longmian, Tongcheng w Anhui, o aromacie orchidei osiąganym bez dodawania kwiatów i powracającej słodyczy.",
+    "oneLine": "Pieczona zielona herbata z góry Longmian, Tongcheng w Anhui — o aromacie orchidei osiąganym bez dodawania kwiatów i powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-tunlv": {
     "name": "Zielona herbata Tun",
-    "oneLine": "Nazwa prażonych na patelni zielonych herbat z Huizhou, rafinowanych i wysyłanych przez Tunxi, wyróżniających się gęstym smakiem, kasztanowym aromatem i wytrzymałością.",
+    "oneLine": "Nazwa prażonych na patelni zielonych herbat z Huizhou — rafinowanych i wysyłanych przez Tunxi, wyróżniających się gęstym smakiem, kasztanowym aromatem i wytrzymałością.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wanghai": {
     "name": "Herbata z góry Wanghai",
-    "oneLine": "Współczesna słynna herbata z Ninghai w Zhejiang, oceniana po trzech zieleniach i aromacie młodego kasztana.",
+    "oneLine": "Współczesna słynna herbata z Ninghai w Zhejiang — oceniana po trzech zieleniach i aromacie młodego kasztana.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wenjun": {
     "name": "Zielona herbata Wenjun",
-    "oneLine": "Skręcona zielona herbata z Qionglai w Syczuanie, o białym meszku, delikatnym aromacie i łagodnej powracającej słodyczy.",
+    "oneLine": "Skręcona zielona herbata z Qionglai w Syczuanie — o białym meszku, delikatnym aromacie i łagodnej powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Prażona na patelni zielona herbata z Wuyuan w Jiangxi, o wyprostowanych pasmach, klarownym kasztanowym aromacie i czystej słodyczy.",
+    "oneLine": "Prażona na patelni zielona herbata z Wuyuan w Jiangxi — o wyprostowanych pasmach, klarownym kasztanowym aromacie i czystej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Płaska zielona herbata wytwarzana z bardzo wczesnej odmiany Wuniu z Yongjia w Zhejiang, o świeżej słodyczy zbioru przed Qingming.",
+    "oneLine": "Płaska zielona herbata wytwarzana z bardzo wczesnej odmiany Wuniu z Yongjia w Zhejiang — o świeżej słodyczy zbioru przed Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wudang-dao": {
     "name": "Herbata Wudang Dao",
-    "oneLine": "Zielona herbata marki regionalnej z obszaru gór Wudang w Shiyan, Hubei, o wysokim aromacie i jędrnym górskim smaku.",
+    "oneLine": "Zielona herbata marki regionalnej z obszaru gór Wudang w Shiyan — Hubei, o wysokim aromacie i jędrnym górskim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Zielona herbata w stylu maojian z Wufeng w Hubei, której omszone spiczaste pąki dają kasztanowy aromat i klarowną słodycz.",
+    "oneLine": "Zielona herbata w stylu maojian z Wufeng w Hubei — której omszone spiczaste pąki dają kasztanowy aromat i klarowną słodycz.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Zielona herbata Wujiatai",
-    "oneLine": "Zielona herbata z linii trybutarnej z Wujiatai, Xuan'en w Hubei, której zgrabne pasma dają dojrzały kasztanowy aromat i długą słodycz.",
+    "oneLine": "Zielona herbata z linii trybutarnej z Wujiatai, Xuan'en w Hubei — której zgrabne pasma dają dojrzały kasztanowy aromat i długą słodycz.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Igłowa zielona herbata stworzona w 1994 roku w Wuyi w Zhejiang, o nutach orchidei i delikatnego kasztana.",
+    "oneLine": "Igłowa zielona herbata stworzona w 1994 roku w Wuyi w Zhejiang — o nutach orchidei i delikatnego kasztana.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Półprażona, półpieczona pasmowa zielona herbata z Yiling, Yichang w Hubei, o szmaragdowym liściu i powracającej słodyczy.",
+    "oneLine": "Półprażona, półpieczona pasmowa zielona herbata z Yiling — Yichang w Hubei, o szmaragdowym liściu i powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Parzona na parze zielona herbata z góry Yuquan, Dangyang w Hubei, o liściach płaskich jak dłoń i klarownej słodyczy.",
+    "oneLine": "Parzona na parze zielona herbata z góry Yuquan — Dangyang w Hubei, o liściach płaskich jak dłoń i klarownej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-xiaokeng": {
     "name": "Zielona herbata Xiaokeng",
-    "oneLine": "Zielona herbata o oznaczeniu geograficznym na poziomie wsi z Xiaokeng, Guichi w Anhui, skupiona wokół kasztanowego aromatu.",
+    "oneLine": "Zielona herbata o oznaczeniu geograficznym na poziomie wsi z Xiaokeng — Guichi w Anhui, skupiona wokół kasztanowego aromatu.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Płaska zielona herbata z miasta Shiji, Chuzhou w Anhui, o białym meszku i czystym kwiatowym aromacie.",
+    "oneLine": "Płaska zielona herbata z miasta Shiji — Chuzhou w Anhui, o białym meszku i czystym kwiatowym aromacie.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Zielona herbata z Yuexi w prowincji Anhui, wyróżniająca się połączonym pąkiem i liśćmi otwierającymi się jak orchidea oraz czystym kwiatowym zapachem.",
+    "oneLine": "Zielona herbata z Yuexi w prowincji Anhui — wyróżniająca się połączonym pąkiem i liśćmi otwierającymi się jak orchidea oraz czystym kwiatowym zapachem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Zielona herbata w stylu Maofeng z góry Yandang w prowincji Zhejiang, wyróżniająca się czystym aromatem i słodyczą omszonych pąków rosnących na skale wulkanicznej.",
+    "oneLine": "Zielona herbata w stylu Maofeng z góry Yandang w prowincji Zhejiang — wyróżniająca się czystym aromatem i słodyczą omszonych pąków rosnących na skale wulkanicznej.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Śnieżny Pąk Yangxian",
-    "oneLine": "Herbata z pąków nazwana od Yangxian, dawnej nazwy Yixing; współcześnie stworzona słynna herbata wyróżniająca się srebrzystym omszeniem i czystym, eleganckim aromatem.",
+    "oneLine": "Herbata z pąków nazwana od Yangxian, dawnej nazwy Yixing — współcześnie stworzona słynna herbata wyróżniająca się srebrzystym omszeniem i czystym, eleganckim aromatem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Zielona herbata z góry Yangyan w Linhai w prowincji Zhejiang, wyróżniająca się haczykowatymi liśćmi oraz wysokim, trwałym aromatem młodych liści.",
+    "oneLine": "Zielona herbata z góry Yangyan w Linhai w prowincji Zhejiang — wyróżniająca się haczykowatymi liśćmi oraz wysokim, trwałym aromatem młodych liści.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yibin-zao": {
     "name": "Wczesnowiosenna herbata z Yibin",
-    "oneLine": "Wczesnowiosenna zielona herbata z Yibin w prowincji Sichuan, wyróżniająca się zbiorem wyprzedzającym inne rejony i świeżością delikatnych pąków.",
+    "oneLine": "Wczesnowiosenna zielona herbata z Yibin w prowincji Sichuan — wyróżniająca się zbiorem wyprzedzającym inne rejony i świeżością delikatnych pąków.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Prosta, lekko spłaszczona zielona herbata z Langxi w prowincji Anhui, o czystym świeżym aromacie i łagodnej powracającej słodyczy.",
+    "oneLine": "Prosta, lekko spłaszczona zielona herbata z Langxi w prowincji Anhui — o czystym świeżym aromacie i łagodnej powracającej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Herbata Chmury i Mgły z Yingshan",
-    "oneLine": "Zielona herbata z Yingshan na południowych zboczach Dabie, wytwarzana jako proste pąki lub smukłe skręty w zależności od klasy.",
+    "oneLine": "Zielona herbata z Yingshan na południowych zboczach Dabie — wytwarzana jako proste pąki lub smukłe skręty w zależności od klasy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Igłokształtna zielona herbata z Yongchuan w Chongqing, o prostych, smukłych pąkach i czystej słodyczy.",
+    "oneLine": "Igłokształtna zielona herbata z Yongchuan w Chongqing — o prostych, smukłych pąkach i czystej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Kulkowata zielona herbata z Yongxi, Jingxian, w prowincji Anhui, ciasno zwinięta, o pełnym, orzeźwiającym smaku.",
+    "oneLine": "Kulkowata zielona herbata z Yongxi, Jingxian — w prowincji Anhui, ciasno zwinięta, o pełnym, orzeźwiającym smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Białolistna zieleń z Zheng'an (Guizhou)",
-    "oneLine": "Białolistna zielona herbata z Zheng'an w prowincji Guizhou: nazywana baicha, ale wytwarzana jako zielona herbata, o miękkiej słodyczy.",
+    "oneLine": "Białolistna zielona herbata z Zheng'an w prowincji Guizhou — nazywana baicha, ale wytwarzana jako zielona herbata, o miękkiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Srebrna Jodła z Zhaoping",
-    "oneLine": "Płaska zielona herbata z Zhaoping w regionie Guangxi, delikatna zieleń prześwitująca przez białe omszenie, o czystym aromacie i długiej słodyczy.",
+    "oneLine": "Płaska zielona herbata z Zhaoping w regionie Guangxi — delikatna zieleń prześwitująca przez białe omszenie, o czystym aromacie i długiej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-zhuji-majian": {
     "name": "Herbata Majian z Zhuji",
-    "oneLine": "Mieczokształtna zielona herbata z prowincji Zhejiang stworzona w latach 90. XX wieku, o aromacie kasztanów, świeżej słodyczy i efekcie podwodnego lasu w szklance.",
+    "oneLine": "Mieczokształtna zielona herbata z prowincji Zhejiang stworzona w latach 90. XX wieku — o aromacie kasztanów, świeżej słodyczy i efekcie podwodnego lasu w szklance.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Zielona herbata maofeng opracowana w Meitan w prowincji Guizhou w 1974 roku, o srebrnym omszeniu, prostych pąkach i czystej świeżej słodyczy.",
+    "oneLine": "Zielona herbata maofeng opracowana w Meitan w prowincji Guizhou w 1974 roku — o srebrnym omszeniu, prostych pąkach i czystej świeżej słodyczy.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Zielona herbata maojian z Ziyang w prowincji Shaanxi, określona przez bogate w selen gleby, głęboki aromat kasztanów i skoncentrowany, a zarazem niecierpki smak.",
+    "oneLine": "Zielona herbata maojian z Ziyang w prowincji Shaanxi — określona przez bogate w selen gleby, głęboki aromat kasztanów i skoncentrowany, a zarazem niecierpki smak.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Zielona herbata maofeng z Fengming, Ya'an, w prowincji Sichuan, o srebrnych pąkach, młodym aromacie kasztanów i świeżym, rześkim smaku.",
+    "oneLine": "Zielona herbata maofeng z Fengming, Ya'an, w prowincji Sichuan — o srebrnych pąkach, młodym aromacie kasztanów i świeżym, rześkim smaku.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-emei-xueya": {
     "name": "Śnieżny Pąk Emei",
-    "oneLine": "Zielona herbata śnieżny pąk z wysokogórskich pąków góry Emei, wyróżniająca się srebrzystym omszeniem i czystą słodyczą.",
+    "oneLine": "Zielona herbata śnieżny pąk z wysokogórskich pąków góry Emei — wyróżniająca się srebrzystym omszeniem i czystą słodyczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Sosnowa Igła z Anhua",
-    "oneLine": "Igłokształtna zielona herbata stworzona w 1959 roku w Anhua, rejonie ciemnej herbaty, wyróżniająca się prostymi liśćmi i pełnym, słodkim smakiem.",
+    "oneLine": "Igłokształtna zielona herbata stworzona w 1959 roku w Anhua — rejonie ciemnej herbaty, wyróżniająca się prostymi liśćmi i pełnym, słodkim smakiem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 150 ml",
     "rounds": "3–4 parzenia",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Oolong Beiyuan",
-    "oneLine": "Oolong o oznaczeniu geograficznym z Jian'ou w prowincji Fujian, dziedziczący nazwę miejsca herbaty daninnej Beiyuan z epoki Song, o spokojnym prażeniu i zaokrąglonej słodyczy.",
+    "oneLine": "Oolong o oznaczeniu geograficznym z Jian'ou w prowincji Fujian — dziedziczący nazwę miejsca herbaty daninnej Beiyuan z epoki Song, o spokojnym prażeniu i zaokrąglonej słodyczy.",
     "oxidation": "55%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Herbata Changtai Tianzhuyan",
-    "oneLine": "Oolong o oznaczeniu geograficznym z Changtai w prowincji Fujian, nazwany od nazwy miejsca Tianzhuyan, wytwarzany w formach od czystych kwiatów po tostową głębię.",
+    "oneLine": "Oolong o oznaczeniu geograficznym z Changtai w prowincji Fujian — nazwany od nazwy miejsca Tianzhuyan, wytwarzany w formach od czystych kwiatów po tostową głębię.",
     "oxidation": "50%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-cuilan": {
     "name": "Oolong Cuilan",
-    "oneLine": "Wysokogórski oolong Qingxin z Cuilan w szerszym regionie Lishan na Tajwanie, o czystym zapachu orchidei i zaokrąglonej słodyczy.",
+    "oneLine": "Wysokogórski oolong Qingxin z Cuilan w szerszym regionie Lishan na Tajwanie — o czystym zapachu orchidei i zaokrąglonej słodyczy.",
     "oxidation": "20%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-dabu": {
     "name": "Oolong Dabu",
-    "oneLine": "Oolong o oznaczeniu geograficznym z powiatu Dabu, Meizhou, w prowincji Guangdong, o mocnym ciele, zapachu dojrzałych owoców i utrzymującej się słodyczy.",
+    "oneLine": "Oolong o oznaczeniu geograficznym z powiatu Dabu, Meizhou — w prowincji Guangdong, o mocnym ciele, zapachu dojrzałych owoców i utrzymującej się słodyczy.",
     "oxidation": "45%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "5–7 parzeń",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Dancong Bairuixiang",
-    "oneLine": "Rzadki typ aromatu dancong Phoenix, wyróżniający się słodkim zapachem białych kwiatów porównywanym do wawrzynka i czystą słodyczą.",
+    "oneLine": "Rzadki typ aromatu dancong Phoenix — wyróżniający się słodkim zapachem białych kwiatów porównywanym do wawrzynka i czystą słodyczą.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Herbata Skalna Huizhou",
-    "oneLine": "Oolong w stylu herbaty skalnej wytwarzany z odmian Wuyi w Huidong w prowincji Guangdong, o zapachu prażenia i mocnej strukturze.",
+    "oneLine": "Oolong w stylu herbaty skalnej wytwarzany z odmian Wuyi w Huidong w prowincji Guangdong — o zapachu prażenia i mocnej strukturze.",
     "oxidation": "50%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Herbata odmianowa z Fujian skrzyżowana z Tieguanyin i Huangdan, wyróżniająca się jasnymi kwiatami i złotym naparem.",
+    "oneLine": "Herbata odmianowa z Fujian skrzyżowana z Tieguanyin i Huangdan — wyróżniająca się jasnymi kwiatami i złotym naparem.",
     "oxidation": "30%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-longzhou": {
     "name": "Oolong Longzhou",
-    "oneLine": "Współczesny regionalny oolong wytwarzany z Jin Xuan w Longzhou w regionie Guangxi, o miękkich kwiatach i okrągłej słodyczy.",
+    "oneLine": "Współczesny regionalny oolong wytwarzany z Jin Xuan w Longzhou w regionie Guangxi — o miękkich kwiatach i okrągłej słodyczy.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "5–7 parzeń",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Oolong marki publicznej z krajobrazu tulou w Nanjing w prowincji Fujian, skupiony wokół pachnącej odmiany Dangui.",
+    "oneLine": "Oolong marki publicznej z krajobrazu tulou w Nanjing w prowincji Fujian — skupiony wokół pachnącej odmiany Dangui.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "5–7 parzeń",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (skalny oolong Wuyi)",
-    "oneLine": "Shi Ru, nazwany krzew Wuyi o miękkiej, zaokrąglonej teksturze i długiej powracającej słodyczy nad prażoną strukturą.",
+    "oneLine": "Shi Ru, nazwany krzew Wuyi o miękkiej — zaokrąglonej teksturze i długiej powracającej słodyczy nad prażoną strukturą.",
     "oxidation": "55%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Herbata Shaxian Hongbian",
-    "oneLine": "Historyczny oolong z Shaxian w prowincji Fujian, znany z czerwonego brzegu liścia oraz kwiatowego, owocowego, miodowego aromatu.",
+    "oneLine": "Historyczny oolong z Shaxian w prowincji Fujian — znany z czerwonego brzegu liścia oraz kwiatowego, owocowego, miodowego aromatu.",
     "oxidation": "35%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "5–7 parzeń",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-tengchong": {
     "name": "Oolong Tengchong",
-    "oneLine": "Oolong z wulkanicznej wyżyny Tengchong w prowincji Yunnan, nawarstwiający kwiaty Qingxin nad bogatą słodyczą i ciałem.",
+    "oneLine": "Oolong z wulkanicznej wyżyny Tengchong w prowincji Yunnan — nawarstwiający kwiaty Qingxin nad bogatą słodyczą i ciałem.",
     "oxidation": "45%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "5–7 parzeń",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-xiyan": {
     "name": "Oolong Xiyan",
-    "oneLine": "Regionalny oolong z góry Xiyan w Fenglang, Dabu, w prowincji Guangdong, o kwiatowo-miodowym aromacie, łagodnej słodyczy i powracającej słodkości.",
+    "oneLine": "Regionalny oolong z góry Xiyan w Fenglang, Dabu, w prowincji Guangdong — o kwiatowo-miodowym aromacie, łagodnej słodyczy i powracającej słodkości.",
     "oxidation": "45%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Oolong Yanping",
-    "oneLine": "Oolong z Yanping, Nanping, w prowincji Fujian, noszący nazwę herbaty daninowej, o bogatej słodyczy i wytrzymałości w kolejnych parzeniach.",
+    "oneLine": "Oolong z Yanping, Nanping, w prowincji Fujian — noszący nazwę herbaty daninowej, o bogatej słodyczy i wytrzymałości w kolejnych parzeniach.",
     "oxidation": "50%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Dancong Yulanxiang",
-    "oneLine": "Typ zapachowy Fenghuang Dancong o wyraźnym kwiatowym zapachu przypominającym magnolię, miodowej słodyczy i długim finiszu.",
+    "oneLine": "Typ zapachowy Fenghuang Dancong o wyraźnym kwiatowym zapachu przypominającym magnolię — miodowej słodyczy i długim finiszu.",
     "oxidation": "35%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Oolong Yongfu",
-    "oneLine": "Czysty, kwiatowy oolong wytwarzany w stylu tajwańskiej herbaty wysokogórskiej w wysokich ogrodach Yongfu, Zhangping, Fujian.",
+    "oneLine": "Czysty, kwiatowy oolong wytwarzany w stylu tajwańskiej herbaty wysokogórskiej w wysokich ogrodach Yongfu — Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Baxian z Zhao'an",
-    "oneLine": "Oolong Minnan z odmiany Baxian wyhodowanej w Zhao'an, o wysokim, czystym aromacie odmianowym i szybko powracającej słodkości.",
+    "oneLine": "Oolong Minnan z odmiany Baxian wyhodowanej w Zhao'an — o wysokim, czystym aromacie odmianowym i szybko powracającej słodkości.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Herbata Zhengzhai",
-    "oneLine": "Regionalny oolong z Xianyou, Fujian, przekazywany pod nazwą rodu Zheng, o klarownym naparze i delikatnie rozchodzącym się aromacie.",
+    "oneLine": "Regionalny oolong z Xianyou, Fujian, przekazywany pod nazwą rodu Zheng — o klarownym naparze i delikatnie rozchodzącym się aromacie.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou Liuxiang",
-    "oneLine": "Tradycyjny oolong Minnan ukończony przez mieszanie i rafinację w Fabryce Herbaty Zhangzhou, o kwiatowym zapachu długo płynącym pod prażeniem.",
+    "oneLine": "Tradycyjny oolong Minnan ukończony przez mieszanie i rafinację w Fabryce Herbaty Zhangzhou — o kwiatowym zapachu długo płynącym pod prażeniem.",
     "oxidation": "35%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou Sezhong",
-    "oneLine": "Oolong z południowego Fujianu mieszany z kilku odmian dla równowagi i spójności, o kwiatach i prażeniu na tle okrągłej słodyczy.",
+    "oneLine": "Oolong z południowego Fujianu mieszany z kilku odmian dla równowagi i spójności — o kwiatach i prażeniu na tle okrągłej słodyczy.",
     "oxidation": "45%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou Yizhichun",
-    "oneLine": "Oolong Minnan ukończony przez mieszanie w Fabryce Herbaty Zhangzhou, o wyraźnym kwiatowym zapachu i świeżości wiosennej herbaty.",
+    "oneLine": "Oolong Minnan ukończony przez mieszanie w Fabryce Herbaty Zhangzhou — o wyraźnym kwiatowym zapachu i świeżości wiosennej herbaty.",
     "oxidation": "30%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-aijiao": {
     "name": "Oolong Aijiao",
-    "oneLine": "Oolong ze starej, nisko rosnącej odmiany północnego Fujianu, o kwiatowo-owocowym aromacie i gęstej słodyczy.",
+    "oneLine": "Oolong ze starej, nisko rosnącej odmiany północnego Fujianu — o kwiatowo-owocowym aromacie i gęstej słodyczy.",
     "oxidation": "40%",
     "ratioNote": "5 g na 110 ml w gaiwanie",
     "rounds": "6–8 parzeń",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES nr 23)",
-    "oneLine": "Drobnolistna odmiana czarnej herbaty wyhodowana na Tajwanie z nasion Qimen, o kwiatowo-owocowym aromacie i jasnym pomarańczowoczerwonym naparze.",
+    "oneLine": "Drobnolistna odmiana czarnej herbaty wyhodowana na Tajwanie z nasion Qimen — o kwiatowo-owocowym aromacie i jasnym pomarańczowoczerwonym naparze.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Czarna herbata z Xinyang, domu zielonej herbaty Maojian, o czystym kwiatowym aromacie i gładkiej słodyczy.",
+    "oneLine": "Czarna herbata z Xinyang, domu zielonej herbaty Maojian — o czystym kwiatowym aromacie i gładkiej słodyczy.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong nr 1",
-    "oneLine": "Odmiana czarnej herbaty o rodowodzie assamskim z Yingde, Guangdong, jędrny pełny napar z kwiatowym uniesieniem.",
+    "oneLine": "Odmiana czarnej herbaty o rodowodzie assamskim z Yingde — Guangdong, jędrny pełny napar z kwiatowym uniesieniem.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong nr 9",
-    "oneLine": "Charakterystyczna wielkolistna odmiana czarnej herbaty Yingde, o złotych pąkach i miodowej słodyczy.",
+    "oneLine": "Charakterystyczna wielkolistna odmiana czarnej herbaty Yingde — o złotych pąkach i miodowej słodyczy.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataPl = (function () {
   },
   "white-baijian": {
     "name": "Biała herbata Baijian",
-    "oneLine": "Biała herbata z dużych pojedynczych pąków Yunnan Jinggu Dabai, o szpiczastych końcówkach pokrytych białym meszkiem i czystej słodyczy.",
+    "oneLine": "Biała herbata z dużych pojedynczych pąków Yunnan Jinggu Dabai — o szpiczastych końcówkach pokrytych białym meszkiem i czystej słodyczy.",
     "oxidation": "5%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataPl = (function () {
   },
   "yellow-dayeqing": {
     "name": "Żółta herbata Dayeqing",
-    "oneLine": "Wielkolistna żółta herbata z Guangdongu, żółcona do złocistego naparu o przypieczoności gotowanego zboża i miękkiej słodyczy.",
+    "oneLine": "Wielkolistna żółta herbata z Guangdongu — żółcona do złocistego naparu o przypieczoności gotowanego zboża i miękkiej słodyczy.",
     "oxidation": "15%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Herbata ceglana Qingzhuan z Hubei",
-    "oneLine": "Herbata ceglana Qingzhuan z Hubei, prasowana z lao qing cha, o prażonym aromacie, ciężkim ciele i spokojnej słodyczy.",
+    "oneLine": "Herbata ceglana Qingzhuan z Hubei, prasowana z lao qing cha — o prażonym aromacie, ciężkim ciele i spokojnej słodyczy.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 200 ml",
     "rounds": "5–7 parzeń",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-jietan-hei": {
     "name": "Ciemna herbata Jietan",
-    "oneLine": "Ciemna herbata fermentowana w pryzmie z liści z okolic Jietan w Yuanling w Hunanie, skupiona na dojrzałym aromacie, drzewnej słodyczy przypominającej jujubę i gęstym ciele.",
+    "oneLine": "Ciemna herbata fermentowana w pryzmie z liści z okolic Jietan w Yuanling w Hunanie — skupiona na dojrzałym aromacie, drzewnej słodyczy przypominającej jujubę i gęstym ciele.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 200 ml",
     "rounds": "5–7 parzeń",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-pukeng": {
     "name": "Ciemna herbata Pukeng",
-    "oneLine": "Ciemna herbata z okolic wsi Pukeng, miasteczka Shitan, Qingyuan w Guangdongu, której ponowne parowanie i fermentacja w pryzmie dają czystą słodycz i dojrzały aromat.",
+    "oneLine": "Ciemna herbata z okolic wsi Pukeng, miasteczka Shitan, Qingyuan w Guangdongu — której ponowne parowanie i fermentacja w pryzmie dają czystą słodycz i dojrzały aromat.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 200 ml",
     "rounds": "5–7 parzeń",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-sheqian": {
     "name": "Ciemna herbata wczesnowiosenna Sheqian",
-    "oneLine": "Wczesnowiosenny liść zebrany przed wiosennym dniem she i wytworzony metodą ciemnej herbaty, zachowujący czystość młodego liścia pod miękkością fermentacji.",
+    "oneLine": "Wczesnowiosenny liść zebrany przed wiosennym dniem she i wytworzony metodą ciemnej herbaty — zachowujący czystość młodego liścia pod miękkością fermentacji.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 200 ml",
     "rounds": "5–7 parzeń",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-bianzi": {
     "name": "Spleciona herbata Pu'er",
-    "oneLine": "Liść pu'er spleciony w warkocz; smak zależy nie od kształtu, lecz od tego, czy podstawowy liść jest surowy, czy dojrzały.",
+    "oneLine": "Liść pu'er spleciony w warkocz — smak zależy nie od kształtu, lecz od tego, czy podstawowy liść jest surowy, czy dojrzały.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 110 ml",
     "rounds": "6–8 parzeń",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-bazi": {
     "name": "Herbata Pu'er w wiązkach",
-    "oneLine": "Liść pu'er związany w wiązki; smak zależy nie od kształtu, lecz od tego, czy podstawowy liść jest surowy, czy dojrzały.",
+    "oneLine": "Liść pu'er związany w wiązki — smak zależy nie od kształtu, lecz od tego, czy podstawowy liść jest surowy, czy dojrzały.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 110 ml",
     "rounds": "6–8 parzeń",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-dahonggan": {
     "name": "Cytrusowa pu'er Dahonggan",
-    "oneLine": "Cytrusowa pu'er zapakowana w dojrzałą czerwoną skórkę mandarynki, warstwująca słodki aromat skórki na okrągłej słodyczy dojrzałej pu'er.",
+    "oneLine": "Cytrusowa pu'er zapakowana w dojrzałą czerwoną skórkę mandarynki — warstwująca słodki aromat skórki na okrągłej słodyczy dojrzałej pu'er.",
     "oxidation": "Postfermentowana",
     "ratioNote": "8 g na 200 ml",
     "rounds": "5–7 parzeń",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-jingua-gong": {
     "name": "Pu'er w kształcie melona Jingua Gong",
-    "oneLine": "Pu'er z Yunnanu sprasowana w kształt melona, wytwarzana zarówno w wersji surowej, jak i dojrzałej, o bardzo różnym naparze i cierpkości.",
+    "oneLine": "Pu'er z Yunnanu sprasowana w kształt melona — wytwarzana zarówno w wersji surowej, jak i dojrzałej, o bardzo różnym naparze i cierpkości.",
     "oxidation": "Postfermentowana",
     "ratioNote": "7 g na 100 ml",
     "rounds": "6–8 parzeń",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-suiyinzi": {
     "name": "Granulki dojrzałej pu'er Suiyinzi",
-    "oneLine": "Małe przycięte grudki utworzone podczas fermentacji dojrzałej pu'er w pryzmie, dające ciemny napar i słodycz przypominającą jujubę, która otwiera się powoli.",
+    "oneLine": "Małe przycięte grudki utworzone podczas fermentacji dojrzałej pu'er w pryzmie — dające ciemny napar i słodycz przypominającą jujubę, która otwiera się powoli.",
     "oxidation": "Postfermentowana",
     "ratioNote": "7 g na 100 ml",
     "rounds": "6–8 parzeń",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Herbata aromatyzowana przenosząca bogaty zapach białego czampaka do zielonej herbaty, o kremowych słodkich kwiatach nad czystym naparem.",
+    "oneLine": "Herbata aromatyzowana przenosząca bogaty zapach białego czampaka do zielonej herbaty — o kremowych słodkich kwiatach nad czystym naparem.",
     "oxidation": "0% (baza zielonej herbaty)",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3 parzenia",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-lily": {
     "name": "Herbata z kwiatów lilii",
-    "oneLine": "Napar z suszonych płatków lilii, naznaczony delikatnym zapachem kwiatów i miękką słodyczą.",
+    "oneLine": "Napar z suszonych płatków lilii — naznaczony delikatnym zapachem kwiatów i miękką słodyczą.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Bezkofeinowy ziołowy napar z suszonych kwiatów gorzkiej pomarańczy, jasny i czysty, o delikatnej goryczy przechodzącej w słodycz.",
+    "oneLine": "Bezkofeinowy ziołowy napar z suszonych kwiatów gorzkiej pomarańczy — jasny i czysty, o delikatnej goryczy przechodzącej w słodycz.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3 parzenia",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-azalea": {
     "name": "Herbata z kwiatów azalii",
-    "oneLine": "Wiosenna herbata kwiatowa z suszonej jadalnej azalii, naznaczona jasnoróżowym naparem i delikatnym zapachem kwiatów.",
+    "oneLine": "Wiosenna herbata kwiatowa z suszonej jadalnej azalii — naznaczona jasnoróżowym naparem i delikatnym zapachem kwiatów.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-senna": {
     "name": "Herbata z liści senesu",
-    "oneLine": "Surowiec leczniczy z suszonych listków senesu; nie pij go jako codziennego napoju i najpierw sprawdź ostrzeżenia.",
+    "oneLine": "Surowiec leczniczy z suszonych listków senesu — nie pij go jako codziennego napoju i najpierw sprawdź ostrzeżenia.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 250 ml",
     "rounds": "1 parzenie (tylko gdy potrzebne)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Herbata z kwiatów Hongqiaomei",
-    "oneLine": "Suszone małe różowe główki kwiatów cenione za barwę i formę; potwierdzenie nazwy naukowej jest niespójne.",
+    "oneLine": "Suszone małe różowe główki kwiatów cenione za barwę i formę — potwierdzenie nazwy naukowej jest niespójne.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-jiaogulan": {
     "name": "Herbata Jiaogulan",
-    "oneLine": "Zamiennik herbaty z suszonych liści i łodyg jiaogulanu, naznaczony słodyczą krążącą za słabą goryczą.",
+    "oneLine": "Zamiennik herbaty z suszonych liści i łodyg jiaogulanu — naznaczony słodyczą krążącą za słabą goryczą.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-honeysuckle": {
     "name": "Herbata z kwiatów wiciokrzewu",
-    "oneLine": "Suszone pąki wiciokrzewu, naznaczone miodowym zapachem kwiatów i lekką goryczą.",
+    "oneLine": "Suszone pąki wiciokrzewu — naznaczone miodowym zapachem kwiatów i lekką goryczą.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-calendula": {
     "name": "Herbata z kwiatów nagietka",
-    "oneLine": "Herbata kwiatowa z suszonych płatków nagietka, naznaczona złotym naparem i lekką goryczą.",
+    "oneLine": "Herbata kwiatowa z suszonych płatków nagietka — naznaczona złotym naparem i lekką goryczą.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-carnation": {
     "name": "Herbata z kwiatów goździka",
-    "oneLine": "Herbata kwiatowa z suszonych jadalnych płatków goździka, naznaczona jasnoróżowym naparem i delikatnym zapachem.",
+    "oneLine": "Herbata kwiatowa z suszonych jadalnych płatków goździka — naznaczona jasnoróżowym naparem i delikatnym zapachem.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-kuding": {
     "name": "Herbata Kuding",
-    "oneLine": "Zamiennik liściowy o silnej goryczy i słodyczy z tyłu, parzony w małej ilości i krótko.",
+    "oneLine": "Zamiennik liściowy o silnej goryczy i słodyczy z tyłu — parzony w małej ilości i krótko.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "2 g na 250 ml",
     "rounds": "3 parzenia",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Herbata z zarodków lotosu",
-    "oneLine": "Zamiennik herbaty z suszonych zielonych zarodków lotosu, naznaczony czystą goryczą i słodyczą z tyłu.",
+    "oneLine": "Zamiennik herbaty z suszonych zielonych zarodków lotosu — naznaczony czystą goryczą i słodyczą z tyłu.",
     "oxidation": "Nie dotyczy (ziołowa)",
     "ratioNote": "1 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-luobuma": {
     "name": "Herbata Luobuma",
-    "oneLine": "Zamiennik liści luobumy z regionu Xinjiang, naznaczony zielonym aromatem i zwykłą słabą słodyczą.",
+    "oneLine": "Zamiennik liści luobumy z regionu Xinjiang — naznaczony zielonym aromatem i zwykłą słabą słodyczą.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "3 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-peony-flower": {
     "name": "Herbata z kwiatów piwonii",
-    "oneLine": "Herbata kwiatowa z całej suszonej piwonii, naznaczona miodowym zapachem i czystą słodyczą.",
+    "oneLine": "Herbata kwiatowa z całej suszonej piwonii — naznaczona miodowym zapachem i czystą słodyczą.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-lemon-slice": {
     "name": "Herbata z suszonej cytryny",
-    "oneLine": "Napar z cienkich suszonych plasterków cytryny, naznaczony kwaśnością i aromatem skórki.",
+    "oneLine": "Napar z cienkich suszonych plasterków cytryny — naznaczony kwaśnością i aromatem skórki.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "5 g (około 2 plasterki) na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-apple-blossom": {
     "name": "Herbata z kwiatów jabłoni",
-    "oneLine": "Herbata kwiatowa z suszonych wiosennych pąków jabłoni, naznaczona delikatnym zapachem i słodyczą przypominającą jabłko.",
+    "oneLine": "Herbata kwiatowa z suszonych wiosennych pąków jabłoni — naznaczona delikatnym zapachem i słodyczą przypominającą jabłko.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-hawthorn": {
     "name": "Herbata z głogu",
-    "oneLine": "Zamiennik herbaty z suszonych owoców głogu gotowanych, naznaczony słodko-kwaśnym czerwonym smakiem.",
+    "oneLine": "Zamiennik herbaty z suszonych owoców głogu gotowanych — naznaczony słodko-kwaśnym czerwonym smakiem.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "10 g na 500 ml",
     "rounds": "2 parzenia",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Solona oliwka owinięta w chenpi z Xinhui i dojrzewana, naznaczona słono-kwaśnym cytrusowym zapachem.",
+    "oneLine": "Solona oliwka owinięta w chenpi z Xinhui i dojrzewana — naznaczona słono-kwaśnym cytrusowym zapachem.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "1 sztuka (około 8 g) na 800 ml",
     "rounds": "2 parzenia",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Herbata z kwiatów sanqi",
-    "oneLine": "Zamiennik herbaty z suszonych pąków sanqi z Yunnanu, o zapachu podobnym do żeń-szenia i słodyczy ukrytej za goryczą.",
+    "oneLine": "Zamiennik herbaty z suszonych pąków sanqi z Yunnanu — o zapachu podobnym do żeń-szenia i słodyczy ukrytej za goryczą.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-peach-blossom": {
     "name": "Herbata z kwiatów brzoskwini",
-    "oneLine": "Herbata kwiatowa z suszonych jasnoróżowych kwiatów brzoskwini, o delikatnym wiosennym zapachu i prostym smaku.",
+    "oneLine": "Herbata kwiatowa z suszonych jasnoróżowych kwiatów brzoskwini — o delikatnym wiosennym zapachu i prostym smaku.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Xinhui Chenpi",
-    "oneLine": "Skórka mandarynki suszona i długo dojrzewająca, o skoncentrowanym cytrusowym zapachu skórki chazhi-gan z Xinhui.",
+    "oneLine": "Skórka mandarynki suszona i długo dojrzewająca — o skoncentrowanym cytrusowym zapachu skórki chazhi-gan z Xinhui.",
     "oxidation": "Nie dotyczy (składnik / napar ziołowy)",
     "ratioNote": "3 g (jeden kawałek) na 500 ml",
     "rounds": "2 parzenia",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-china-rose": {
     "name": "Herbata z róży chińskiej",
-    "oneLine": "Suszone pąki róży chińskiej (Rosa chinensis), róży powtarzającej kwitnienie, dające czysty różany aromat z delikatną słodyczą i lekką goryczą.",
+    "oneLine": "Suszone pąki róży chińskiej (Rosa chinensis), róży powtarzającej kwitnienie — dające czysty różany aromat z delikatną słodyczą i lekką goryczą.",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "3 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Herbata z liści bambusa",
-    "oneLine": "Suszone młode liście bambusa, bezkofeinowy napar o zielonym, trawiastym zapachu i jasnej, łagodnej słodyczy. To inna roślina niż lecznicza danzhuye (Lophatherum).",
+    "oneLine": "Suszone młode liście bambusa, bezkofeinowy napar o zielonym, trawiastym zapachu i jasnej, łagodnej słodyczy — To inna roślina niż lecznicza danzhuye (Lophatherum).",
     "oxidation": "Nie dotyczy (napar ziołowy)",
     "ratioNote": "3 g na 300 ml",
     "rounds": "2–3 parzenia",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-zhulanhua": {
     "name": "Herbata z kwiatów zhulan",
-    "oneLine": "Zielona herbata z Shexian aromatyzowana kwiatami zhulan, eleganckie drobne żółte kwiatki nad jasnym zielonym smakiem.",
+    "oneLine": "Zielona herbata z Shexian aromatyzowana kwiatami zhulan — eleganckie drobne żółte kwiatki nad jasnym zielonym smakiem.",
     "oxidation": "0% (baza zielonej herbaty)",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-malawi": {
     "name": "Czarna herbata z Malawi",
-    "oneLine": "Czarna herbata z najstarszego nieprzerwanie działającego komercyjnego przemysłu herbacianego w Afryce, o głębokim naparze i rześkiej mocy.",
+    "oneLine": "Czarna herbata z najstarszego nieprzerwanie działającego komercyjnego przemysłu herbacianego w Afryce — o głębokim naparze i rześkiej mocy.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "1–2 parzenia",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-java": {
     "name": "Czarna herbata z Jawy",
-    "oneLine": "Ortodoksyjna czarna herbata z wyżyn Priangan na Zachodniej Jawie, ze słodem i suszonymi owocami nad czystą rześkością.",
+    "oneLine": "Ortodoksyjna czarna herbata z wyżyn Priangan na Zachodniej Jawie — ze słodem i suszonymi owocami nad czystą rześkością.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Odmiana oolong z Luoyan w Anxi; reprezentatywna herbata z niej wytwarzana to Huang Jin Gui.",
+    "oneLine": "Odmiana oolong z Luoyan w Anxi — reprezentatywna herbata z niej wytwarzana to Huang Jin Gui.",
     "oxidation": "około 35%",
     "ratioNote": "7 g w gaiwanie 110 ml",
     "rounds": "6 parzeń",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Tajwańska odmiana miejscowa, rodzic pyłkowy Jin Xuan i rodzic nasienny Cuiyu, u korzeni tajwańskiej hodowli oolongu.",
+    "oneLine": "Tajwańska odmiana miejscowa — rodzic pyłkowy Jin Xuan i rodzic nasienny Cuiyu, u korzeni tajwańskiej hodowli oolongu.",
     "oxidation": "około 25%",
     "ratioNote": "5 g w 150 ml",
     "rounds": "5 parzeń",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-peach-oolong": {
     "name": "Oolong brzoskwiniowy",
-    "oneLine": "Tajwański oolong aromatyzowany brzoskwinią i mieszany z kawałkami suszonej brzoskwini, słodycz dojrzałej białej brzoskwini rozprzestrzeniająca się nad lekkimi kwiatami.",
+    "oneLine": "Tajwański oolong aromatyzowany brzoskwinią i mieszany z kawałkami suszonej brzoskwini — słodycz dojrzałej białej brzoskwini rozprzestrzeniająca się nad lekkimi kwiatami.",
     "oxidation": "około 20–40% (zależy od bazy)",
     "ratioNote": "3 g na 200 ml",
     "rounds": "3–4 parzenia",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataPl = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Pu'er yuzu",
-    "oneLine": "Dojrzały pu'er aromatyzowany skórką yuzu, jego gorzko-słodki jasny zapach nałożony na słodycz dojrzałej herbaty.",
+    "oneLine": "Dojrzały pu'er aromatyzowany skórką yuzu — jego gorzko-słodki jasny zapach nałożony na słodycz dojrzałej herbaty.",
     "oxidation": "Postfermentowana · dojrzała",
     "ratioNote": "5 g na 200 ml, jedno płukanie",
     "rounds": "6–8 parzeń",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-azores": {
     "name": "Czarna herbata z Azorów",
-    "oneLine": "Czarna herbata z São Miguel, wulkanicznej wyspy atlantyckiej, o jasnym naparze i miękkiej słodowej słodyczy.",
+    "oneLine": "Czarna herbata z São Miguel, wulkanicznej wyspy atlantyckiej — o jasnym naparze i miękkiej słodowej słodyczy.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-krasnodar": {
     "name": "Czarna herbata krasnodarska",
-    "oneLine": "Czarna herbata z rejonu Soczi nad Morzem Czarnym, o głębokim naparze, wytrawnym słodowym aromacie i wyraźnej cierpkości.",
+    "oneLine": "Czarna herbata z rejonu Soczi nad Morzem Czarnym — o głębokim naparze, wytrawnym słodowym aromacie i wyraźnej cierpkości.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-lankaran": {
     "name": "Czarna herbata z Lankaran",
-    "oneLine": "Czarna herbata z Lankaran na wybrzeżu Morza Kaspijskiego, o głębokim naparze, słodowej słodyczy i mocnym ciele.",
+    "oneLine": "Czarna herbata z Lankaran na wybrzeżu Morza Kaspijskiego — o głębokim naparze, słodowej słodyczy i mocnym ciele.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black-charleston": {
     "name": "Czarna herbata z Charleston",
-    "oneLine": "Czarna herbata uprawiana na wyspie Wadmalaw w Stanach Zjednoczonych, o jasnym naparze i miękkiej słodowej słodyczy.",
+    "oneLine": "Czarna herbata uprawiana na wyspie Wadmalaw w Stanach Zjednoczonych — o jasnym naparze i miękkiej słodowej słodyczy.",
     "oxidation": "100%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataPl = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Napar z suszonej skórki i miąższu wiśni kawowej, kwaśny i słodki jak rodzynki i hibiskus.",
+    "oneLine": "Napar z suszonej skórki i miąższu wiśni kawowej — kwaśny i słodki jak rodzynki i hibiskus.",
     "oxidation": "Bez utleniania · niska kofeina",
     "ratioNote": "5 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-dandelion": {
     "name": "Herbata z mniszka lekarskiego",
-    "oneLine": "Prażony korzeń mniszka lub suszony liść zaparzany, wytrawny aromat prażenia i gorycz.",
+    "oneLine": "Prażony korzeń mniszka lub suszony liść zaparzany — wytrawny aromat prażenia i gorycz.",
     "oxidation": "Bez utleniania · bezkofeinowa",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-mogwa": {
     "name": "Herbata pigwowa",
-    "oneLine": "Koreański zimowy napój z pigwy konserwowanej w miodzie lub cukrze, rozpuszczanej na gorąco; mocny aromat, słodko-kwaśna.",
+    "oneLine": "Koreański zimowy napój z pigwy konserwowanej w miodzie lub cukrze, rozpuszczanej na gorąco — mocny aromat, słodko-kwaśna.",
     "oxidation": "Bez utleniania · bezkofeinowa",
     "ratioNote": "2 tbsp syropu na 200 ml",
     "rounds": "1 porcja",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-pine": {
     "name": "Herbata z igieł sosnowych",
-    "oneLine": "Suszone pędy sosny zaparzane, jasny zapach sosny i prosty smak.",
+    "oneLine": "Suszone pędy sosny zaparzane — jasny zapach sosny i prosty smak.",
     "oxidation": "Bez utleniania · bezkofeinowa",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2 parzenia",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Japońska herbata łodygowa z łodyg gyokuro i delikatnej senchy, słodka i miękko wytrawna, z małą goryczą.",
+    "oneLine": "Japońska herbata łodygowa z łodyg gyokuro i delikatnej senchy — słodka i miękko wytrawna, z małą goryczą.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Ciemna herbata z Asahi w Toyamie, fermentowana pleśnią z letnich liści, potem gotowana i ubijana na pianę.",
+    "oneLine": "Ciemna herbata z Asahi w Toyamie — fermentowana pleśnią z letnich liści, potem gotowana i ubijana na pianę.",
     "oxidation": "Postfermentowana",
     "ratioNote": "5 g na 300 ml",
     "rounds": "2 porcje",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataPl = (function () {
   },
   "green-sayama": {
     "name": "Herbata Sayama",
-    "oneLine": "Sencha z grubych liści w południowo-zachodniej Saitamie, oznaczona mocnym końcowym prażeniem i silnym smakiem.",
+    "oneLine": "Sencha z grubych liści w południowo-zachodniej Saitamie — oznaczona mocnym końcowym prażeniem i silnym smakiem.",
     "oxidation": "0%",
     "ratioNote": "3 g na 200 ml",
     "rounds": "2–3 parzenia",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-geranium": {
     "name": "Geranium",
-    "oneLine": "Napar z liści pachnącego geranium, róża, cytryna i ziołowa świeżość; nie jest prawdziwym Geranium.",
+    "oneLine": "Napar z liści pachnącego geranium, róża, cytryna i ziołowa świeżość — nie jest prawdziwym Geranium.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g (2–3 liście) na 200 ml",
     "rounds": "2 parzenia",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Przypalony ryż z garnka ugotowany na napój, tostowa wytrawność ryżu i łagodna słodycz.",
+    "oneLine": "Przypalony ryż z garnka ugotowany na napój — tostowa wytrawność ryżu i łagodna słodycz.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "30 g nurungji na 500 ml",
     "rounds": "2 parzenia",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-angelica": {
     "name": "Dzięgiel",
-    "oneLine": "Odwar z korzenia dzięgla, słodki ostry ziołowy aromat; konieczne rozróżnienie gatunków.",
+    "oneLine": "Odwar z korzenia dzięgla, słodki ostry ziołowy aromat — konieczne rozróżnienie gatunków.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "5 g na 500 ml",
     "rounds": "2 parzenia",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-camellia": {
     "name": "Kamelia",
-    "oneLine": "Napar z suszonych kwiatów kamelii, bladoróżowy napar i łagodny kwiatowy aromat; nie jest herbatą liściastą.",
+    "oneLine": "Napar z suszonych kwiatów kamelii, bladoróżowy napar i łagodny kwiatowy aromat — nie jest herbatą liściastą.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g (2–3 kwiaty) na 300 ml",
     "rounds": "2 parzenia",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-magnolia": {
     "name": "Magnolia",
-    "oneLine": "Napar z suszonych pąków magnolii, ostry chłodny kwiatowy aromat.",
+    "oneLine": "Napar z suszonych pąków magnolii — ostry chłodny kwiatowy aromat.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g (3–4 pąki) na 300 ml",
     "rounds": "2 parzenia",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-cherryblossom": {
     "name": "Kwiat wiśni",
-    "oneLine": "Kwiat wiśni marynowany w soli, otwierany gorącą wodą, bladoróżowy kwiat i łagodna słoność.",
+    "oneLine": "Kwiat wiśni marynowany w soli — otwierany gorącą wodą, bladoróżowy kwiat i łagodna słoność.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "3 g marynowanych kwiatów (2–3 kwiaty) na 200 ml",
     "rounds": "2 parzenia",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-loquat": {
     "name": "Nieśplik",
-    "oneLine": "Odwar z suszonych liści nieśplika, prosty klarowny smak z lekką goryczą w tle.",
+    "oneLine": "Odwar z suszonych liści nieśplika — prosty klarowny smak z lekką goryczą w tle.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "3 g na 500 ml",
     "rounds": "2 parzenia",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-cinnamon": {
     "name": "Cynamon",
-    "oneLine": "Odwar z kory cynamonu, słodki ostry aromat; kasja i cynamon cejloński to różne gatunki.",
+    "oneLine": "Odwar z kory cynamonu, słodki ostry aromat — kasja i cynamon cejloński to różne gatunki.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "5 g (jedna laska) na 500 ml",
     "rounds": "2 parzenia",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-tamarind": {
     "name": "Tamaryndowiec",
-    "oneLine": "Miąższ tamaryndowca rozpuszczony w wodzie, najpierw kwasowość, potem słodycz.",
+    "oneLine": "Miąższ tamaryndowca rozpuszczony w wodzie — najpierw kwasowość, potem słodycz.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "10 g miąższu na 500 ml",
     "rounds": "2 parzenia",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-marjoram": {
     "name": "Majeranek",
-    "oneLine": "Napar z liści majeranku, słodki ciepły ziołowy aromat; inny gatunek niż oregano.",
+    "oneLine": "Napar z liści majeranku, słodki ciepły ziołowy aromat — inny gatunek niż oregano.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g na 200 ml",
     "rounds": "2 parzenia",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-acacia": {
     "name": "Akacja",
-    "oneLine": "Napar z suszonych kwiatów Robinia, miodowo słodki kwiatowy aromat; nie jest prawdziwą akacją.",
+    "oneLine": "Napar z suszonych kwiatów Robinia, miodowo słodki kwiatowy aromat — nie jest prawdziwą akacją.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2 parzenia",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-edelweiss": {
     "name": "Szarotka",
-    "oneLine": "Napar z uprawianych kwiatów szarotki, prosty klarowny smak z lekkimi nutami kwiatowymi.",
+    "oneLine": "Napar z uprawianych kwiatów szarotki — prosty klarowny smak z lekkimi nutami kwiatowymi.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g na 300 ml",
     "rounds": "2 parzenia",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmantus",
-    "oneLine": "Napar z samych kwiatów osmantusa, słodki kwiatowy aromat przypominający morelę i brzoskwinię.",
+    "oneLine": "Napar z samych kwiatów osmantusa — słodki kwiatowy aromat przypominający morelę i brzoskwinię.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g kwiatów (2 łyżeczki) na 300 ml",
     "rounds": "3 parzenia",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-celosia": {
     "name": "Celozja",
-    "oneLine": "Napar z suszonych kwiatów celozji, bladoróżowy napar, klarowny prosty smak.",
+    "oneLine": "Napar z suszonych kwiatów celozji — bladoróżowy napar, klarowny prosty smak.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "3 g kwiatów na 300 ml",
     "rounds": "3 parzenia",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-violet": {
     "name": "Fiołek",
-    "oneLine": "Napar z suszonych kwiatów fiołka, fioletowy napar zmieniający się w różowy pod wpływem kwasu.",
+    "oneLine": "Napar z suszonych kwiatów fiołka — fioletowy napar zmieniający się w różowy pod wpływem kwasu.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g kwiatów na 300 ml",
     "rounds": "3 parzenia",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-iris": {
     "name": "Irys",
-    "oneLine": "Irysa zwykle nie pija się jako herbaty; ten wpis służy zapisowi encyklopedycznemu.",
+    "oneLine": "Irysa zwykle nie pija się jako herbaty — ten wpis służy zapisowi encyklopedycznemu.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g kwiatów na 300 ml",
     "rounds": "2 parzenia",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-pansy": {
     "name": "Bratek",
-    "oneLine": "Napar z kwiatów bratka z uprawy spożywczej, ciekawa barwa i łagodny aromat.",
+    "oneLine": "Napar z kwiatów bratka z uprawy spożywczej — ciekawa barwa i łagodny aromat.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g kwiatów na 300 ml",
     "rounds": "3 parzenia",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataPl = (function () {
   },
   "herb-freesia": {
     "name": "Frezja",
-    "oneLine": "Frezji zwykle nie pija się jako herbaty; ten wpis służy zapisowi encyklopedycznemu.",
+    "oneLine": "Frezji zwykle nie pija się jako herbaty — ten wpis służy zapisowi encyklopedycznemu.",
     "oxidation": "Brak · bez kofeiny",
     "ratioNote": "2 g kwiatów na 300 ml",
     "rounds": "2 parzenia",
@@ -8660,7 +8660,7 @@ window.TEAFaiDataPl = (function () {
   },
   "oolong": {
     "name": "Herbata oolong",
-    "oneLine": "Sztuka częściowego utleniania: zatrzymać się dokładnie w pożądanym punkcie.",
+    "oneLine": "Sztuka częściowego utleniania — zatrzymać się dokładnie w pożądanym punkcie.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g na 110 ml w gaiwanie; 5 g na 300 ml w zachodniej filiżance",
     "rounds": "7–10 parzeń",
@@ -8680,7 +8680,7 @@ window.TEAFaiDataPl = (function () {
   },
   "black": {
     "name": "Herbata czarna",
-    "oneLine": "W pełni utleniona. Czerwony kolor i siła do niesienia mleka pochodzą stąd.",
+    "oneLine": "W pełni utleniona — Czerwony kolor i siła do niesienia mleka pochodzą stąd.",
     "oxidation": "80–95%",
     "ratioNote": "Do herbaty z mlekiem użyj 5 g na 200 ml dla mocniejszej filiżanki",
     "rounds": "1–2 parzenia",
@@ -8701,7 +8701,7 @@ window.TEAFaiDataPl = (function () {
   },
   "dark": {
     "name": "Herbata ciemna · Pu-erh",
-    "oneLine": "Czas nie jest tu okresem ważności; jest składnikiem.",
+    "oneLine": "Czas nie jest tu okresem ważności — jest składnikiem.",
     "oxidation": "Po fermentacji",
     "ratioNote": "5 g na 100 ml w gaiwanie lub czajniczku Yixing; przepłucz raz lub dwa razy",
     "rounds": "8 lub więcej parzeń",
