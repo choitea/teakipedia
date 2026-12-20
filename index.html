@@ -45,13 +45,40 @@
         try {
           var t = Number(sessionStorage.getItem("teafai.exiting.v1") || 0);
           if (t && Date.now() - t < 30000) return;
-          history.pushState({ teafaiExitGuard: true }, "");
+          var seq = 0;
+          function pushGuard() {
+            seq++;
+            window.__teafaiExitSeq = seq;
+            try {
+              history.pushState(
+                { teafaiExitGuard: true, teafaiExitSeq: seq }, "");
+            } catch (err) {}
+          }
+          pushGuard();
           window.__teafaiExitGuardEarly = true;
+          /* 크롬은 화면을 한 번도 누르지 않은 문서가 쌓은 기록을
+             뒤로 가기에서 건너뜁니다. 첫 화면에서 스크롤하거나
+             누르는 순간 가드를 한 겹 더 쌓으면 그 기록은 건너뛰어지지
+             않아, 첫 화면 뒤로 가기에서도 종료 대화창이 뜹니다. */
+          function activateOnce() {
+            document.removeEventListener("pointerdown", activateOnce, true);
+            document.removeEventListener("keydown", activateOnce, true);
+            /* 앱이 준비된 뒤의 첫 터치는 app.js 쪽이 가드를 쌓습니다.
+               여기서 표시를 남기면 app.js가 건너뛰어 버립니다. */
+            if (window.__teafaiExitReady) return;
+            if (window.__teafaiExitActivated) return;
+            window.__teafaiExitActivated = true;
+            pushGuard();
+          }
+          document.addEventListener("pointerdown", activateOnce, true);
+          document.addEventListener("keydown", activateOnce, true);
           window.addEventListener("popstate", function (e) {
             if (window.__teafaiExitReady) return;
             var st = (e && e.state) || {};
-            if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
-            try { history.pushState({ teafaiExitGuard: true }, ""); } catch (err) {}
+            if (st.teafaiTeaBack || st.teafaiTea) return;
+            if (st.teafaiExitGuard &&
+                (Number(st.teafaiExitSeq || 0) || 0) >= seq) return;
+            pushGuard();
             window.__teafaiExitDialogPending = true;
           });
         } catch (e) {}
@@ -961,7 +988,7 @@
             load("i18n.js?v=1221"),
             load("data.js?v=1950")
           ])
-            .then(function () { return load("app.js?v=1249"); })
+            .then(function () { return load("app.js?v=1250"); })
             .then(function () {
               var idle = window.requestIdleCallback
                 ? function (fn) { window.requestIdleCallback(fn, { timeout: 2000 }); }

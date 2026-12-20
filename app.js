@@ -4019,8 +4019,39 @@
     exitStepTimer = setTimeout(exitFinish, 800);
     try { history.back(); } catch (e) {}
   }
+  /* 가드마다 순번을 붙입니다. 첫 화면에서는 가드가 두 겹 쌓일 수 있어
+     (조기 가드 + 첫 터치 가드, 또는 옛 껍데기와 새 앱 파일이 섞인 경우)
+     뒤로 가기가 옛 가드 기록에 떨어지는데, 예전에는 그 기록을 그냥
+     지나쳐 대화창이 안 뜨고 가드만 소모됐습니다. 순번이 지금보다
+     작은 가드에 떨어지면 앱을 떠나려는 뒤로 가기로 봅니다. */
+  var exitSeq = Number(window.__teafaiExitSeq || 0) || 0;
   function pushExitGuard() {
-    try { history.pushState({ teafaiExitGuard: true }, ""); } catch (e) {}
+    exitSeq++;
+    window.__teafaiExitSeq = exitSeq;
+    try {
+      history.pushState({ teafaiExitGuard: true, teafaiExitSeq: exitSeq }, "");
+    } catch (e) {}
+  }
+  /* 크롬은 사용자가 화면을 한 번도 누르지 않은 문서가 쌓은 히스토리
+     기록을 뒤로 가기에서 건너뜁니다(history manipulation intervention).
+     그래서 앱을 열고 첫 화면(녹차 목록)에서 아무것도 누르지 않은 채
+     뒤로 가기를 누르면 가드를 건너뛰어 대화창 없이 나가 버리고,
+     메뉴를 한 번 눌러 본 다른 화면에서는 대화창이 떴습니다.
+     첫 터치·스크롤 시작·키 입력이 있을 때 그 순간 가드를 한 겹 더
+     쌓으면, 그 기록은 사용자 조작으로 쌓인 것이라 건너뛰어지지
+     않습니다. 조기 가드(index.html)가 이미 이 일을 했으면 건너뜁니다. */
+  function exitActivateOnce() {
+    if (window.__teafaiExitActivated) return;
+    window.__teafaiExitActivated = true;
+    document.removeEventListener("pointerdown", exitActivateOnce, true);
+    document.removeEventListener("keydown", exitActivateOnce, true);
+    if (exitConfirmed || exitArmed || exitDialogOpen) return;
+    if (exitFlagFresh()) return;
+    pushExitGuard();
+  }
+  if (!window.__teafaiExitActivated) {
+    document.addEventListener("pointerdown", exitActivateOnce, true);
+    document.addEventListener("keydown", exitActivateOnce, true);
   }
   function closeExitDialog() {
     var modal = $("#exitModal");
@@ -4114,7 +4145,18 @@
       return;
     }
     var st = e.state || {};
-    if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
+    if (st.teafaiTeaBack || st.teafaiTea) return;
+    if (st.teafaiExitGuard) {
+      var seq = Number(st.teafaiExitSeq || 0) || 0;
+      if (seq >= exitSeq) {
+        /* 앞으로 가기로 가드에 다시 온 경우입니다. */
+        exitSeq = seq;
+        window.__teafaiExitSeq = exitSeq;
+        return;
+      }
+      /* 뒤로 가기가 옛 가드 기록에 떨어졌습니다(첫 화면에서 가드가
+         두 겹 쌓인 경우). 가드만 소모하지 않고 종료를 확인합니다. */
+    }
     /* 해시(#guide 등)로 들어온 첫 화면도 여기로 옵니다. 예전에는
        해시가 있으면 그냥 돌아가 가드만 소모되고 대화창이 안 떴습니다. */
     /* 앱을 떠나려는 뒤로 가기 — 가드를 다시 쌓고 종료를 확인합니다 */
@@ -12278,7 +12320,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1959", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1960", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
