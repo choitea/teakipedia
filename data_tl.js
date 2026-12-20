@@ -114,7 +114,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-silverneedle": {
     "name": "Karayom na Pilak",
-    "oneLine": "Puting tsaa sa pinakadalisay nito, mga usbong lang, hindi kailanman ininit o inirolyo - liryo ng lambak na amoy at isang mahaba, walang pakla na tamis sa ilalim ng kulay-pilak.",
+    "oneLine": "Puting tsaa sa pinakadalisay nito, mga usbong lang, hindi kailanman ininit o inirolyo — liryo ng lambak na amoy at isang mahaba, walang pakla na tamis sa ilalim ng kulay-pilak.",
     "oxidation": "5%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "4–5 na pagbabad",
@@ -144,7 +144,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-shoumei": {
     "name": "Shou Mei",
-    "oneLine": "Isang dahon-pasulong na puting tsaa na pinangalanan para sa mga kilay ng isang matandang lalaki, matagal na itinatago at kumulo - dayami, datiles at hinog na prutas sa isang malalim na aprikot na likido.",
+    "oneLine": "Isang dahon-pasulong na puting tsaa na pinangalanan para sa mga kilay ng isang matandang lalaki, matagal na itinatago at kumulo — dayami, datiles at hinog na prutas sa isang malalim na aprikot na likido.",
     "oxidation": "10%",
     "ratioNote": "4 g sa 200 ml; 5 g sa 500 ml kapag kumukulo",
     "rounds": "4–5 na pagbabad",
@@ -189,7 +189,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-luanguapian": {
     "name": "Lu'an Guapian",
-    "oneLine": "Ang tanging berdeng tsaa na gawa sa dahon lamang, ang mga putot at tangkay ay inalis - ang mga flat melon-buto na dahon ay nagbibigay ng inihaw na kastanyas, isang makapal na katawan at tamis.",
+    "oneLine": "Ang tanging berdeng tsaa na gawa sa dahon lamang, ang mga putot at tangkay ay inalis — ang mga flat melon-buto na dahon ay nagbibigay ng inihaw na kastanyas, isang makapal na katawan at tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -204,7 +204,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-houkui": {
     "name": "Taiping Houkui",
-    "oneLine": "Ang pinakamalaking berdeng tsaa sa Tsina, na pinipindot sa tela at mesh sa isang grid - kahit na ang isang dahon na kasinglaki ng palm ay nagbibigay ng orkidyas at magaan na umami nang walang kapaitan.",
+    "oneLine": "Ang pinakamalaking berdeng tsaa sa Tsina, na pinipindot sa tela at mesh sa isang grid — kahit na ang isang dahon na kasinglaki ng palm ay nagbibigay ng orkidyas at magaan na umami nang walang kapaitan.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -309,7 +309,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jungjak": {
     "name": "Jungjak",
-    "oneLine": "Ang ikatlong baitang, ang 'middle sparrow', ay pinipitas habang lumakapal ang mga dahon pagkatapos ng unang bahagi ng tag-araw - isang mainit, maikling pag-init na mga pares ng tinusta na may pakla sa malalim na berdeng likido.",
+    "oneLine": "Ang ikatlong baitang, ang 'middle sparrow', ay pinipitas habang lumakapal ang mga dahon pagkatapos ng unang bahagi ng tag-araw — isang mainit, maikling pag-init na mga pares ng tinusta na may pakla sa malalim na berdeng likido.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3 pagbabad",
@@ -489,7 +489,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-si-ji-chun": {
     "name": "Si Ji Chun",
-    "oneLine": "Pinangalanan para sa isang pagkakataon na puno ng Muzha namumula sa buong taon - ang mga bahagyang na-na-oksida na dahon ay nagbibigay ng gardenia at hasmin mga bulaklak na may banayad na tamis.",
+    "oneLine": "Pinangalanan para sa isang pagkakataon na puno ng Muzha namumula sa buong taon — ang mga bahagyang na-na-oksida na dahon ay nagbibigay ng gardenia at hasmin mga bulaklak na may banayad na tamis.",
     "oxidation": "15–20%",
     "ratioNote": "4 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -534,7 +534,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-darjeeling-first": {
     "name": "Darjeeling, Unang Pitas",
-    "oneLine": "Ang 'champagne ng tsaa' ay unang nag-pitas mula sa maulap na hardin sa 2,000 m sa Himalaya - ang mababang oksidasyon ay nagbibigay-daan sa berdeng ubas, muscatel at puting bulaklak na bahagyang mamukadkad.",
+    "oneLine": "Ang 'champagne ng tsaa' ay unang nag-pitas mula sa maulap na hardin sa 2,000 m sa Himalaya — ang mababang oksidasyon ay nagbibigay-daan sa berdeng ubas, muscatel at puting bulaklak na bahagyang mamukadkad.",
     "oxidation": "85%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "1–2 na pagbabad",
@@ -729,7 +729,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-jinjunmei": {
     "name": "Jin Jun Mei",
-    "oneLine": "Isang mahalagang itim na tsaa na nilikha noong 2005 mula sa Lapsang tagsibol mga usbong lamang - walang usok, kaya ang pulot, puting bulaklak at pinatuyong aprikot ay manatili, na may malambot, mahabang tamis.",
+    "oneLine": "Isang mahalagang itim na tsaa na nilikha noong 2005 mula sa Lapsang tagsibol mga usbong lamang — walang usok, kaya ang pulot, puting bulaklak at pinatuyong aprikot ay manatili, na may malambot, mahabang tamis.",
     "oxidation": "85%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "2 pagbabad",
@@ -894,7 +894,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-shou": {
     "name": "Shou Pu-erh",
-    "oneLine": "Ang Shou pu-erh ay hininog nang maaga ng wo dui, na binuo sa Kunming noong 1973 - lupa, datiles at kabute na may malambot na tamis, walang mahabang paghihintay.",
+    "oneLine": "Ang Shou pu-erh ay hininog nang maaga ng wo dui, na binuo sa Kunming noong 1973 — lupa, datiles at kabute na may malambot na tamis, walang mahabang paghihintay.",
     "oxidation": "Pagkatapos ng permentasyon · hinog",
     "ratioNote": "5 g sa 100 ml; banlawan ng dalawang beses",
     "rounds": "8 o higit pang pagbabad",
@@ -984,7 +984,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-englishbreakfast": {
     "name": "English Breakfast",
-    "oneLine": "Ang malakas na timpla ay naayos sa ika-19 na siglong Britaniko na mga mesa ng almusal - Assam, Ceylon at Keemun sa malta, pulot at pinatuyong prutas, nakatayo sa gatas.",
+    "oneLine": "Ang malakas na timpla ay naayos sa ika-19 na siglong Britaniko na mga mesa ng almusal — Assam, Ceylon at Keemun sa malta, pulot at pinatuyong prutas, nakatayo sa gatas.",
     "oxidation": "95%",
     "ratioNote": "4 g sa 200 ml",
     "rounds": "1–2 na pagbabad",
@@ -1014,7 +1014,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-hongkong": {
     "name": "Pinaghalong Tsaa ng Hong Kong",
-    "oneLine": "Isang Hong Kong tsaang may gatas blend na pangunahing ginawa sa Ceylon itim na tsaa - na may unsweetened evaporated gatas, ito ang naging sikat na Hong Kong tsaang may gatas (silk stocking tsaang may gatas).",
+    "oneLine": "Isang Hong Kong tsaang may gatas blend na pangunahing ginawa sa Ceylon itim na tsaa — na may unsweetened evaporated gatas, ito ang naging sikat na Hong Kong tsaang may gatas (silk stocking tsaang may gatas).",
     "oxidation": "95%",
     "ratioNote": "8 g sa 200 ml; gatas sa panlasa",
     "rounds": "Isang timpla",
@@ -1155,7 +1155,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-lotus": {
     "name": "Tsaang Dahon ng Lotus",
-    "oneLine": "Isang mabangong dahon ng tsaa ng pinatuyong mga dahon ng lotus sa tag-init - berdeng bango at isang mahinang kapaitan na may malamig at malinis na pagtatapos.",
+    "oneLine": "Isang mabangong dahon ng tsaa ng pinatuyong mga dahon ng lotus sa tag-init — berdeng bango at isang mahinang kapaitan na may malamig at malinis na pagtatapos.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -1183,7 +1183,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-mugwort": {
     "name": "Tsaang Artemisa",
-    "oneLine": "Ang tasa ng tagsibol: batang Marso–Abril mugwort, tuyo at ibinabad - berdeng bango at isang mahinang kapaitan, mabango kapag lasing mainit-init.",
+    "oneLine": "Ang tasa ng tagsibol: batang Marso–Abril mugwort, tuyo at ibinabad — berdeng bango at isang mahinang kapaitan, mabango kapag lasing mainit-init.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -1197,7 +1197,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-chamomile": {
     "name": "Kamomila",
-    "oneLine": "Isang bulaklak na tsaa ng pinatuyong chamomile mula sa Ehipto, Germany at higit pa - mansanas, pulot at dayami, malambot at mahinang matamis.",
+    "oneLine": "Isang bulaklak na tsaa ng pinatuyong chamomile mula sa Ehipto, Germany at higit pa — mansanas, pulot at dayami, malambot at mahinang matamis.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g (isang kutsarita ng mga bulaklak) hanggang 200 ML",
     "rounds": "1–2 na pagbabad",
@@ -1239,7 +1239,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-rooibos": {
     "name": "Rooibos",
-    "oneLine": "Ang pulang palumpong Timog Aprika mula sa Cederberg, ang mga dahon ng karayom nito ay pinermenta - banilya, igos at pulot tamis na kumukuha din ng gatas.",
+    "oneLine": "Ang pulang palumpong Timog Aprika mula sa Cederberg, ang mga dahon ng karayom nito ay pinermenta — banilya, igos at pulot tamis na kumukuha din ng gatas.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -1744,7 +1744,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-wenzhou-huangtang": {
     "name": "Pingyang Huangtang",
-    "oneLine": "Isang Pingyang dilaw na tsaa ang naitala bilang Qing tribute, ang pagdidilaw nito ay pinananatiling maikli - malambot na butil, malabong bulaklak at mapusyaw na tamis, malapit sa berde.",
+    "oneLine": "Isang Pingyang dilaw na tsaa ang naitala bilang Qing tribute, ang pagdidilaw nito ay pinananatiling maikli — malambot na butil, malabong bulaklak at mapusyaw na tamis, malapit sa berde.",
     "oxidation": "mga 12%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3 pagbabad",
@@ -1849,7 +1849,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-lishan": {
     "name": "Tsaang Oolong ng Mataas na Bundok (Lishan)",
-    "oneLine": "Mataas-bundok tsaa na lumago sa mga halamanan sa 2,000 m, kung saan ang malawak na araw-gabi swings ay nagpapakapal ng dahon - hinog na prutas, bulaklak at malambot na tamis.",
+    "oneLine": "Mataas-bundok tsaa na lumago sa mga halamanan sa 2,000 m, kung saan ang malawak na araw-gabi swings ay nagpapakapal ng dahon — hinog na prutas, bulaklak at malambot na tamis.",
     "oxidation": "mga 20%",
     "ratioNote": "6 g sa 150 ml",
     "rounds": "8 pagbabad",
@@ -1924,7 +1924,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-milan": {
     "name": "Mi Lan Xiang Dancong",
-    "oneLine": "Ang pinaka-tinanim na Phoenix dancong bango, pulot na inilatag sa ibabaw ng orkidyas - isang buong katawan nagdadala ng matamis na halimuyak nito sa mahabang pagtatapos.",
+    "oneLine": "Ang pinaka-tinanim na Phoenix dancong bango, pulot na inilatag sa ibabaw ng orkidyas — isang buong katawan nagdadala ng matamis na halimuyak nito sa mahabang pagtatapos.",
     "oxidation": "mga 45%",
     "ratioNote": "7 g sa isang 110 ml na gaiwan",
     "rounds": "10+ na pagbabad",
@@ -2089,7 +2089,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-fuzhuan": {
     "name": "Tsaang Ladrilyong Fu",
-    "oneLine": "Ang brick tsaa na may dilaw na 'gintong mga bulaklak' namumulaklak sa loob - kabute, lupa at butil sa malambot, bilog na tamis, mas makinis ang mas maraming bulaklak.",
+    "oneLine": "Ang brick tsaa na may dilaw na 'gintong mga bulaklak' namumulaklak sa loob — kabute, lupa at butil sa malambot, bilog na tamis, mas makinis ang mas maraming bulaklak.",
     "oxidation": "pagkatapos ng permentasyon",
     "ratioNote": "5 g sa 150 ml; banlawan ng isang beses",
     "rounds": "8 pagbabad",
@@ -2299,7 +2299,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-funmatsu": {
     "name": "Funmatsu (Sencha na Pulbos)",
-    "oneLine": "Unshaded sencha ground pino at hinalo diretso sa tubig, dahon at lahat - ang berdeng pabango ni sencha at banayad na kapaitan ay inihatid nang buo.",
+    "oneLine": "Unshaded sencha ground pino at hinalo diretso sa tubig, dahon at lahat — ang berdeng pabango ni sencha at banayad na kapaitan ay inihatid nang buo.",
     "oxidation": "0%",
     "ratioNote": "1.5 g sa 150 ml",
     "rounds": "1 hain",
@@ -2644,7 +2644,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-yelai": {
     "name": "Yelai Xiang Dancong",
-    "oneLine": "Isang Phoenix dancong na may tamis na kasing siksik ng namumulaklak na bulaklak sa gabi - gabi-blossom na bango at may pulot-gatas, ngunit malinis na aftertaste.",
+    "oneLine": "Isang Phoenix dancong na may tamis na kasing siksik ng namumulaklak na bulaklak sa gabi — gabi-blossom na bango at may pulot-gatas, ngunit malinis na aftertaste.",
     "oxidation": "mga 40%",
     "ratioNote": "6 g sa isang 120 ml gaiwan",
     "rounds": "mga 9 pagbabad",
@@ -2659,7 +2659,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-tongtian": {
     "name": "Tongtian Xiang Dancong",
-    "oneLine": "Isang Phoenix dancong na pinangalanang 'reach ang sky' para sa isang bango na tumataas nang mataas at malakas - ang mga bulaklak ay umaakyat mula sa unang pagbabad, maliwanag at presko, na may malinis na pagtatapos.",
+    "oneLine": "Isang Phoenix dancong na pinangalanang 'reach ang sky' para sa isang bango na tumataas nang mataas at malakas — ang mga bulaklak ay umaakyat mula sa unang pagbabad, maliwanag at presko, na may malinis na pagtatapos.",
     "oxidation": "mga 35%",
     "ratioNote": "5 g sa isang 120 ml gaiwan",
     "rounds": "mga 10 pagbabad",
@@ -2674,7 +2674,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-youhua": {
     "name": "Youhua Xiang Dancong",
-    "oneLine": "Isang Phoenix dancong na pinangalanan para sariwang pabango ng tagsibol pomelo blossom - mga bulaklak ng pomelo at sitrus sa ibabaw ng isang magaan na katawan at isang kakaiba, malinis na tamis.",
+    "oneLine": "Isang Phoenix dancong na pinangalanan para sariwang pabango ng tagsibol pomelo blossom — mga bulaklak ng pomelo at sitrus sa ibabaw ng isang magaan na katawan at isang kakaiba, malinis na tamis.",
     "oxidation": "mga 35%",
     "ratioNote": "5 g sa isang 120 ml gaiwan",
     "rounds": "mga 8 pagbabad",
@@ -2734,7 +2734,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-assam": {
     "name": "Oolong na Assam",
-    "oneLine": "Isang mas bagong istilo mula sa mga hardin ng Brahmaputra ng Assam, ang dahon ng itim na tsaa ay huminto sa kalahating oksidasyon - malta, pulot at inihaw na butil na pinahiran ng mga oolong na bulaklak.",
+    "oneLine": "Isang mas bagong istilo mula sa mga hardin ng Brahmaputra ng Assam, ang dahon ng itim na tsaa ay huminto sa kalahating oksidasyon — malta, pulot at inihaw na butil na pinahiran ng mga oolong na bulaklak.",
     "oxidation": "mga 40%",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "5 pagbabad",
@@ -2899,7 +2899,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-eucommia": {
     "name": "Tsaang Balat ng Eucommia",
-    "oneLine": "Ang tsaa ng puno ng eucommia, na ang balat na binalatan ay umaabot sa rubbery na mga sinulid - pinutol at pinakuluan, ang lasa nito ay mapait at mabigat, na may tahimik na amoy na makahoy.",
+    "oneLine": "Ang tsaa ng puno ng eucommia, na ang balat na binalatan ay umaabot sa rubbery na mga sinulid — pinutol at pinakuluan, ang lasa nito ay mapait at mabigat, na may tahimik na amoy na makahoy.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "5 g sa 300 ml",
     "rounds": "1 pagbabad",
@@ -2914,7 +2914,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-maesil": {
     "name": "Tsaang Berdeng Plum",
-    "oneLine": "Isang Koreano klasiko ng maaga-tag-init berdeng-plum cheong na hinalo sa tubig - isang maasim na unang nota ay tumatakbo sa isang matamis na pagtatapos, sa isang maputlang gintong likido.",
+    "oneLine": "Isang Koreano klasiko ng maaga-tag-init berdeng-plum cheong na hinalo sa tubig — isang maasim na unang nota ay tumatakbo sa isang matamis na pagtatapos, sa isang maputlang gintong likido.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "20 g cheong hanggang 200 ml",
     "rounds": "1 pagbabad",
@@ -2944,7 +2944,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-reishi": {
     "name": "Tsaang Kabuteng Reishi",
-    "oneLine": "Reishi, matagal nang pinahahalagahan bilang isang damong may mahabang buhay, manipis na hiniwa at pinakuluang - malalim na kayumanggi na likido, malakas na kapaitan at makahoy, makalupang mga tala.",
+    "oneLine": "Reishi, matagal nang pinahahalagahan bilang isang damong may mahabang buhay, manipis na hiniwa at pinakuluang — malalim na kayumanggi na likido, malakas na kapaitan at makahoy, makalupang mga tala.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "10 g sa 500 ml",
     "rounds": "2 pakulo",
@@ -3064,7 +3064,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-raisintree": {
     "name": "Tsaang Oriental Raisin Tree",
-    "oneLine": "Ang prutas na puno ng pasas ay matagal nang na-decoct sa bahay sa Korea, madalas na hinahangad sa umaga pagkatapos uminom - banayad na tamis, isang makahoy na nota at isang malambot na pagtatapos.",
+    "oneLine": "Ang prutas na puno ng pasas ay matagal nang na-decoct sa bahay sa Korea, madalas na hinahangad sa umaga pagkatapos uminom — banayad na tamis, isang makahoy na nota at isang malambot na pagtatapos.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "10 g prutas hanggang 300 ml",
     "rounds": "1 pakulo",
@@ -3079,7 +3079,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-redginseng": {
     "name": "Tsaang Pulang Ginseng",
-    "oneLine": "Pulang ginseng - ginseng pinasingaw at tuyo na hanggang mamula-mula - decocted: kapaitan muna, pagkatapos ay tamis at lupa sa isang mahaba, malalim na pagtatapos.",
+    "oneLine": "Pulang ginseng — ginseng pinasingaw at tuyo na hanggang mamula-mula - decocted: kapaitan muna, pagkatapos ay tamis at lupa sa isang mahaba, malalim na pagtatapos.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "5 g hiwa hanggang 200 ML",
     "rounds": "1 pakulo",
@@ -3424,7 +3424,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-sunflower": {
     "name": "Talulot ng Girasol",
-    "oneLine": "Mga talulot nagbubuhos ng dilaw na sikat ng araw sa mga timpla - ang kapareha ng kulay ng asul na cornflower, na may sariling malinaw at magaan na lasa.",
+    "oneLine": "Mga talulot nagbubuhos ng dilaw na sikat ng araw sa mga timpla — ang kapareha ng kulay ng asul na cornflower, na may sariling malinaw at magaan na lasa.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3469,7 +3469,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-jasmine": {
     "name": "Hasmin",
-    "oneLine": "Ang puting bulaklak na ang pabango ay lumalalim sa gabi - sikat sa pag-amoy ng berdeng tsaa, at maasim nag-iisa ay nagbibigay ito ng malinaw, matamis na halimuyak na walang caffeine.",
+    "oneLine": "Ang puting bulaklak na ang pabango ay lumalalim sa gabi — sikat sa pag-amoy ng berdeng tsaa, at maasim nag-iisa ay nagbibigay ito ng malinaw, matamis na halimuyak na walang caffeine.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3514,7 +3514,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-cornflower": {
     "name": "Cornflower",
-    "oneLine": "Ang asul na bulaklak ng mga cornfield - ang natatanging petal ng Earl Grey ay naghahalo, at sarili nitong isang magaan na tasa na may banayad na damo na tamis.",
+    "oneLine": "Ang asul na bulaklak ng mga cornfield — ang natatanging petal ng Earl Grey ay naghahalo, at sarili nitong isang magaan na tasa na may banayad na damo na tamis.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3544,7 +3544,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-elderflower": {
     "name": "Bulaklak ng Elder",
-    "oneLine": "Mga makrema na kumpol ng maliliit na bulaklak mula sa huling bahagi ng tagsibol - isang Europeo bulaklak tsaa na may matamis, muscat-ubas na halimuyak.",
+    "oneLine": "Mga makrema na kumpol ng maliliit na bulaklak mula sa huling bahagi ng tagsibol — isang Europeo bulaklak tsaa na may matamis, muscat-ubas na halimuyak.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3574,7 +3574,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-spearmint": {
     "name": "Spearmint",
-    "oneLine": "Ang isang mas malambot, mas matamis na mint kaysa peppermint - ang pinatuyong spearmint ay nag-iiwan ng matarik sa isang malumanay nakalalamig tasa na may amoy na carvone.",
+    "oneLine": "Ang isang mas malambot, mas matamis na mint kaysa peppermint — ang pinatuyong spearmint ay nag-iiwan ng matarik sa isang malumanay nakalalamig tasa na may amoy na carvone.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3604,7 +3604,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-thyme": {
     "name": "Tomilyo",
-    "oneLine": "Thyme mula sa Mediterranean bato crevices - Tinatawag ito ng Korea na baekrihyang, ang halamang gamot na ang bango ay naglalakbay sa isang daang ri; ibinabad, ito ay kumakalat ng isang mainit-init, peppery bango.",
+    "oneLine": "Thyme mula sa Mediterranean bato crevices — Tinatawag ito ng Korea na baekrihyang, ang halamang gamot na ang bango ay naglalakbay sa isang daang ri; ibinabad, ito ay kumakalat ng isang mainit-init, peppery bango.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3694,7 +3694,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-lemonverbena": {
     "name": "Lemon Verbena",
-    "oneLine": "Limon verbena mula sa Timog Amerika - kahit na tuyo, ang mga dahon ay nagpapanatili ng intensity ng limon-drop; isang minamahal na tasa ng gabi.",
+    "oneLine": "Limon verbena mula sa Timog Amerika — kahit na tuyo, ang mga dahon ay nagpapanatili ng intensity ng limon-drop; isang minamahal na tasa ng gabi.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -3709,7 +3709,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-saffron": {
     "name": "Asapran",
-    "oneLine": "Saffron, ang mga stigmas ng lila na crocus - ang ilang mga thread ay nagbibigay ng gintong likido at honeyed bango; ang pinakamamahal na pampalasa ayon sa timbang.",
+    "oneLine": "Saffron, ang mga stigmas ng lila na crocus — ang ilang mga thread ay nagbibigay ng gintong likido at honeyed bango; ang pinakamamahal na pampalasa ayon sa timbang.",
     "oxidation": "wala · walang caffeine",
     "ratioNote": "0.1 g (10–15 thread) hanggang 200 ml",
     "rounds": "1 pagbabad",
@@ -3769,7 +3769,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tamaryokucha": {
     "name": "Tamaryokucha (Ureshino)",
-    "oneLine": "Ang pinasingaw na berdeng tsaa ng Ureshino sa Saga, na inirolyo sa mga bilugan na comma curl sa halip na mga tuwid na karayom - ang mga dahon ay bumubukas nang dahan-dahan, kaya ang tamis ay tumatagal sa pamamagitan ng ilang mga pagbabad.",
+    "oneLine": "Ang pinasingaw na berdeng tsaa ng Ureshino sa Saga, na inirolyo sa mga bilugan na comma curl sa halip na mga tuwid na karayom — ang mga dahon ay bumubukas nang dahan-dahan, kaya ang tamis ay tumatagal sa pamamagitan ng ilang mga pagbabad.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -3784,7 +3784,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-maoxie": {
     "name": "Oolong na Maoxie (Anxi)",
-    "oneLine": "Isa apat na sikat na tsaa ng Anxi: isang kultibar na may malalambot na mga sanga at mga gilid ng dahon na may ngiping kurbada ng crab-claw, kaya 'balbon alimango'. Isang mala-hasmin na bulaklak at malinaw na tamis.",
+    "oneLine": "Isa apat na sikat na tsaa ng Anxi — isang kultibar na may malalambot na mga sanga at mga gilid ng dahon na may ngiping kurbada ng crab-claw, kaya 'balbon alimango'. Isang mala-hasmin na bulaklak at malinaw na tamis.",
     "oxidation": "mga 20%",
     "ratioNote": "4 g sa 150 ml",
     "rounds": "6–7 na pagbabad",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Isang hinog na pu-erh tuo ng Xiaguan na ginawa para i-export sa France, kilala sa bilugang tamis at amoy-permentasyong parang karamelo.",
+    "oneLine": "Isang hinog na pu-erh tuo ng Xiaguan na ginawa para i-export sa France — kilala sa bilugang tamis at amoy-permentasyong parang karamelo.",
     "oxidation": "Pagkatapos ng permentasyon",
     "ratioNote": "5 g sa 150 ml; banlawan nang isa o dalawang beses",
     "rounds": "8 pagbabad",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Isang pu-erh na malalaki ang dahon mula sa Menghai County sa Xishuangbanna, Yunnan, kilala sa lakas at malinaw na bumabalik na tamis.",
+    "oneLine": "Isang pu-erh na malalaki ang dahon mula sa Menghai County sa Xishuangbanna — Yunnan, kilala sa lakas at malinaw na bumabalik na tamis.",
     "oxidation": "Pagkatapos ng permentasyon",
     "ratioNote": "5–8 g sa 150 ml; banlawan nang isang beses",
     "rounds": "10 pagbabad",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanese na baozhong na gawa sa cultivar na Qingxin Oolong, bahagyang na-oksida at nirolyong parang hibla, na may malinaw na amoy-bulaklak na parang orkidya at gardenia.",
+    "oneLine": "Taiwanese na baozhong na gawa sa cultivar na Qingxin Oolong — bahagyang na-oksida at nirolyong parang hibla, na may malinaw na amoy-bulaklak na parang orkidya at gardenia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Ang pangalan para sa pinakamahusay na grado ng White Peony: malaki at matabang usbong sa maagang tagsibol na may isang maliit na dahong nagsisimula pa lamang bumukas.",
+    "oneLine": "Ang pangalan para sa pinakamahusay na grado ng White Peony — malaki at matabang usbong sa maagang tagsibol na may isang maliit na dahong nagsisimula pa lamang bumukas.",
     "oxidation": "humigit-kumulang 5–10%",
     "ratioNote": "4–5 g sa 150 ml",
     "rounds": "5–6 pagbabad",
@@ -3879,7 +3879,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Isang puting tsaa na may malinaw na amoy na parang orkidya, gawa sa pagpapalanta at pagpapatuyo ng mga usbong at batang dahon ng cultivar na Shuixian na malalaki ang dahon, mas kilala bilang cultivar ng oolong.",
+    "oneLine": "Isang puting tsaa na may malinaw na amoy na parang orkidya — gawa sa pagpapalanta at pagpapatuyo ng mga usbong at batang dahon ng cultivar na Shuixian na malalaki ang dahon, mas kilala bilang cultivar ng oolong.",
     "oxidation": "humigit-kumulang 5–10%",
     "ratioNote": "4 g sa 200 ml",
     "rounds": "5–6 pagbabad",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Isang puting tsaa mula sa cultivar na Jiulong Dabai ng Songxi County, Fujian, kilala sa malalaki at matatabang usbong, makapal na pilak na balahibo, malinaw na amoy-bulaklak at tamis.",
+    "oneLine": "Isang puting tsaa mula sa cultivar na Jiulong Dabai ng Songxi County, Fujian — kilala sa malalaki at matatabang usbong, makapal na pilak na balahibo, malinaw na amoy-bulaklak at tamis.",
     "oxidation": "humigit-kumulang 5–10%",
     "ratioNote": "4–5 g sa 150 ml",
     "rounds": "4–6 pagbabad",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Dilaw na Tsaa ng Dawu",
-    "oneLine": "Isang bagong dilaw na tsaa mula sa Dawu County, Hubei, gawa sa dahon ng tag-init at taglagas; ang tatlong ulit na pagpapadilaw ay nagbibigay ng amoy-pulot at malambot na tamis.",
+    "oneLine": "Isang bagong dilaw na tsaa mula sa Dawu County, Hubei, gawa sa dahon ng tag-init at taglagas — ang tatlong ulit na pagpapadilaw ay nagbibigay ng amoy-pulot at malambot na tamis.",
     "oxidation": "humigit-kumulang 20%",
     "ratioNote": "3–4 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Gintong usbong ng cultivar na Huangjinya na pinipitas bago ang Qingming, na may malinaw na tamis at umami at napakakaunting pait.",
+    "oneLine": "Gintong usbong ng cultivar na Huangjinya na pinipitas bago ang Qingming — na may malinaw na tamis at umami at napakakaunting pait.",
     "oxidation": "humigit-kumulang 10%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Dilaw na Tsaa ng Zhaoqing",
-    "oneLine": "Isang dilaw na tsaa mula sa mainit at mahalumigmig na paanan ng Zhaoqing sa Guangdong, pinadilaw sa pamamagitan ng menhuang tungo sa gintong likido na may malambot na tamis at init ng lutong butil.",
+    "oneLine": "Isang dilaw na tsaa mula sa mainit at mahalumigmig na paanan ng Zhaoqing sa Guangdong — pinadilaw sa pamamagitan ng menhuang tungo sa gintong likido na may malambot na tamis at init ng lutong butil.",
     "oxidation": "15%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-sylhet": {
     "name": "Sylhet Tea CTC",
-    "oneLine": "Itim na tsaa mula sa Sylhet sa lambak ng Surma, na may amoy-malt, makapal na katawan at matatag na pakla na bagay sa gatas at matamis na doodh cha.",
+    "oneLine": "Itim na tsaa mula sa Sylhet sa lambak ng Surma, na may amoy-malt — makapal na katawan at matatag na pakla na bagay sa gatas at matamis na doodh cha.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-lahijan": {
     "name": "Tsaa ng Lahijan",
-    "oneLine": "Iranian na itim na tsaa mula sa Lahijan sa baybayin ng Caspian, na may malambot na malt, magaan na pakla at tahimik na tamis sa pagtatapos.",
+    "oneLine": "Iranian na itim na tsaa mula sa Lahijan sa baybayin ng Caspian — na may malambot na malt, magaan na pakla at tahimik na tamis sa pagtatapos.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-gaba": {
     "name": "GABA Oolong",
-    "oneLine": "Isang oolong ng Taiwan na pinataas ang nilalamang GABA sa pamamagitan ng anaerobic na paggamot, na may tamis ng hinog na prutas at malambot at bilugang paglunok.",
+    "oneLine": "Isang oolong ng Taiwan na pinataas ang nilalamang GABA sa pamamagitan ng anaerobic na paggamot — na may tamis ng hinog na prutas at malambot at bilugang paglunok.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 pagbabad",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Isang modernong pinalahing Wuyi rock tea na may bulaklak na parang rosas, nilikha ng cultivar, pag-alog at pag-iihaw sa halip na pagpapabango.",
+    "oneLine": "Isang modernong pinalahing Wuyi rock tea na may bulaklak na parang rosas — nilikha ng cultivar, pag-alog at pag-iihaw sa halip na pagpapabango.",
     "oxidation": "50%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Isang cultivar na mataas ang amoy, pinalahi mula sa Tie Guan Yin at Huang Dan, ginawa sa paraang Wuyi rock tea, na may bulaklak na parang peony at bilugang tamis.",
+    "oneLine": "Isang cultivar na mataas ang amoy, pinalahi mula sa Tie Guan Yin at Huang Dan — ginawa sa paraang Wuyi rock tea, na may bulaklak na parang peony at bilugang tamis.",
     "oxidation": "50%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Isang Wuyi rock tea na kilala bilang linya mula sa grupo ng inang palumpong ng Da Hong Pao, nakasentro sa makapal na katawan, malalim na rock rhyme at mahabang pagtatapos ng ihaw.",
+    "oneLine": "Isang Wuyi rock tea na kilala bilang linya mula sa grupo ng inang palumpong ng Da Hong Pao — nakasentro sa makapal na katawan, malalim na rock rhyme at mahabang pagtatapos ng ihaw.",
     "oxidation": "55%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Isang Wuyi rock tea na tinatalakay bilang iisang linya mula sa grupo ng inang palumpong ng Da Hong Pao, nakasentro sa balanse ng bulaklak, mineral ng bato at makapal na tamis.",
+    "oneLine": "Isang Wuyi rock tea na tinatalakay bilang iisang linya mula sa grupo ng inang palumpong ng Da Hong Pao — nakasentro sa balanse ng bulaklak, mineral ng bato at makapal na tamis.",
     "oxidation": "55%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Isang tradisyonal na pinangalanang palumpong na Wuyi rock tea na maliliit at matutulis ang dahon at napakahuling sumisibol, isang inihaw na oolong na hindi katulad ng Korean jakseol na berdeng tsaa.",
+    "oneLine": "Isang tradisyonal na pinangalanang palumpong na Wuyi rock tea na maliliit at matutulis ang dahon at napakahuling sumisibol — isang inihaw na oolong na hindi katulad ng Korean jakseol na berdeng tsaa.",
     "oxidation": "50%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Isang Wuyi rock tea mula sa cultivar 305, pinili mula sa supling ng Huang Jin Gui, na may matamis na amoy-bulaklak at prutas sa malambot na pahiwatig ng bato.",
+    "oneLine": "Isang Wuyi rock tea mula sa cultivar 305, pinili mula sa supling ng Huang Jin Gui — na may matamis na amoy-bulaklak at prutas sa malambot na pahiwatig ng bato.",
     "oxidation": "50%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Isang uri ng amoy ng Phoenix dan cong na may malinaw na bangong bulaklak ng luya na may mahinang mainit na gilid.",
+    "oneLine": "Isang uri ng amoy ng Phoenix dan cong — may malinaw na bangong bulaklak ng luya na may mahinang mainit na gilid.",
     "oxidation": "45%",
     "ratioNote": "6 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Xue Pian Dan Cong",
-    "oneLine": "Ang pana-panahong pangalan para sa Phoenix dan cong na gawa sa dahon ng taglamig pagkatapos ng Start of Winter, na may mataas na bango at magaan na lasa.",
+    "oneLine": "Ang pana-panahong pangalan para sa Phoenix dan cong na gawa sa dahon ng taglamig pagkatapos ng Start of Winter — na may mataas na bango at magaan na lasa.",
     "oxidation": "40%",
     "ratioNote": "6 g sa 110 ml sa gaiwan",
     "rounds": "6–8 pagbabad",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Tsaa Amber ng Georgia",
-    "oneLine": "Isang modernong bahagyang na-oksidang tsaa mula sa dahon ng kanlurang Georgia, na may amber na likido at tamis-pulot.",
+    "oneLine": "Isang modernong bahagyang na-oksidang tsaa mula sa dahon ng kanlurang Georgia — na may amber na likido at tamis-pulot.",
     "oxidation": "55%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Isang oolong mula sa mababang lugar, mula sa nayon ng Gangkou sa katimugang dulo ng Taiwan, na may bumabalik na tamis pagkatapos ng pait at tinustang ihaw.",
+    "oneLine": "Isang oolong mula sa mababang lugar, mula sa nayon ng Gangkou sa katimugang dulo ng Taiwan — na may bumabalik na tamis pagkatapos ng pait at tinustang ihaw.",
     "oxidation": "50%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 pagbabad",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-guranse": {
     "name": "Guranse Nepal Oolong",
-    "oneLine": "Isang bahagyang na-oksidang dahong tsaa mula sa estate ng Guranse sa Dhankuta, Nepal, na may bulaklak, prutas na parang muscat at tamis-pulot sa malinaw na linya.",
+    "oneLine": "Isang bahagyang na-oksidang dahong tsaa mula sa estate ng Guranse sa Dhankuta — Nepal, na may bulaklak, prutas na parang muscat at tamis-pulot sa malinaw na linya.",
     "oxidation": "40%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Isang cultivar na oolong mula sa Pinghe sa Fujian, pinangalanan para sa maputi-berdeng usbong at amoy-orkidya nito, malinaw at matamis.",
+    "oneLine": "Isang cultivar na oolong mula sa Pinghe sa Fujian — pinangalanan para sa maputi-berdeng usbong at amoy-orkidya nito, malinaw at matamis.",
     "oxidation": "35%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 pagbabad",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-jianou": {
     "name": "Jian'ou Oolong",
-    "oneLine": "Isang panrehiyong oolong mula sa Jian'ou sa hilagang Fujian, na may pagkatosta ng inihaw na butil, pahiwatig ng bulaklak at prutas, at makapal na katawan.",
+    "oneLine": "Isang panrehiyong oolong mula sa Jian'ou sa hilagang Fujian — na may pagkatosta ng inihaw na butil, pahiwatig ng bulaklak at prutas, at makapal na katawan.",
     "oxidation": "55%",
     "ratioNote": "7 g sa 110 ml sa gaiwan",
     "rounds": "8–10 pagbabad",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-gaba": {
     "name": "Berdeng Tsaa na GABA",
-    "oneLine": "Berdeng tsaa na pinataas ang GABA sa pamamagitan ng anaerobic na paggamot gamit ang nitrogen, na may amoy-damo, banayad na asim at bilugang tamis.",
+    "oneLine": "Berdeng tsaa na pinataas ang GABA sa pamamagitan ng anaerobic na paggamot gamit ang nitrogen — na may amoy-damo, banayad na asim at bilugang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Pang-araw-araw na berdeng tsaa ng Japan mula sa malalaking dahong huling pinipitas, magaan at tinusta sa tabi ng pagkain.",
+    "oneLine": "Pang-araw-araw na berdeng tsaa ng Japan mula sa malalaking dahong huling pinipitas — magaan at tinusta sa tabi ng pagkain.",
     "oxidation": "0%",
     "ratioNote": "4 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Japanese na berdeng tsaa na gawa sa tangkay, hindi dahon, na may kaunting pakla at malambot at creamy na tamis.",
+    "oneLine": "Japanese na berdeng tsaa na gawa sa tangkay — hindi dahon, na may kaunting pakla at malambot at creamy na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "Ang pangkalahatang pangalan para sa berdeng tsaa mula sa materyal ng Yunnan na malalaki ang dahon, na may makapal na katawan at malalim na amoy-damo at bulaklak.",
+    "oneLine": "Ang pangkalahatang pangalan para sa berdeng tsaa mula sa materyal ng Yunnan na malalaki ang dahon — na may makapal na katawan at malalim na amoy-damo at bulaklak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Berdeng Zi Juan ng Taiwan",
-    "oneLine": "Berdeng tsaa na itinanim sa Taiwan mula sa cultivar na Zi Juan na binuo sa Yunnan, na may lilang dahon, mabangong bulaklak at bahagyang prutas.",
+    "oneLine": "Berdeng tsaa na itinanim sa Taiwan mula sa cultivar na Zi Juan na binuo sa Yunnan — na may lilang dahon, mabangong bulaklak at bahagyang prutas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Rehiyonal na tsaa ng Ishikawa na ginawa sa pag-ihaw ng mga tangkay sa halip na dahon, na may inihaw na bango at malambot na tamis.",
+    "oneLine": "Rehiyonal na tsaa ng Ishikawa na ginawa sa pag-ihaw ng mga tangkay sa halip na dahon — na may inihaw na bango at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Berdeng tsaa na nagdadala ng tradisyong Chan ng Templo ng Jingshan malapit sa Hangzhou, na may malinaw na bango ng damo at malambot na tamis.",
+    "oneLine": "Berdeng tsaa na nagdadala ng tradisyong Chan ng Templo ng Jingshan malapit sa Hangzhou — na may malinaw na bango ng damo at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Berdeng tsaa ng murang usbong mula sa Tianzun Rock sa Tonglu, Zhejiang, na may malinis na mataas na bango at malambot na tamis.",
+    "oneLine": "Berdeng tsaa ng murang usbong mula sa Tianzun Rock sa Tonglu — Zhejiang, na may malinis na mataas na bango at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-kolkhida": {
     "name": "Berdeng Kolkhida ng Georgia",
-    "oneLine": "Berdeng tsaa ng Georgia mula sa kapatagan ng Kolkheti sa Dagat Itim, na may malambot na damo at liwanag na parang citrus.",
+    "oneLine": "Berdeng tsaa ng Georgia mula sa kapatagan ng Kolkheti sa Dagat Itim — na may malambot na damo at liwanag na parang citrus.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-trasen": {
     "name": "Tsaa ng Lotus ng Kanlurang Lawa",
-    "oneLine": "Mabangong tsaa ng Vietnam: berdeng tsaa na pinabango ng mga stamen ng lotus na Bach Diep ng Kanlurang Lawa sa Hanoi, na malambot ang bango.",
+    "oneLine": "Mabangong tsaa ng Vietnam — berdeng tsaa na pinabango ng mga stamen ng lotus na Bach Diep ng Kanlurang Lawa sa Hanoi, na malambot ang bango.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-ankang": {
     "name": "Berdeng Tsaa ng Ankang na Mayaman sa Selenium",
-    "oneLine": "Berdeng tsaa mula sa lupang mayaman sa selenium ng Ankang sa Shaanxi, na may malinaw na bango at malambot na tamis.",
+    "oneLine": "Berdeng tsaa mula sa lupang mayaman sa selenium ng Ankang sa Shaanxi — na may malinaw na bango at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Bao Jing Huang Jin Cha",
-    "oneLine": "Berdeng tsaa mula sa cultivar na Huangjin ng Baojing, Hunan, na may namumukod-tanging umami at tamis sa mga usbong ng maagang tagsibol.",
+    "oneLine": "Berdeng tsaa mula sa cultivar na Huangjin ng Baojing, Hunan — na may namumukod-tanging umami at tamis sa mga usbong ng maagang tagsibol.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-fenggang": {
     "name": "Tsaa ng Fenggang na may Zinc at Selenium",
-    "oneLine": "Berdeng tsaa mula sa Fenggang, Guizhou, na ipinangalan sa lupang may zinc at selenium nito, na may malinaw at malambot na lasa ng kabundukan.",
+    "oneLine": "Berdeng tsaa mula sa Fenggang, Guizhou — na ipinangalan sa lupang may zinc at selenium nito, na may malinaw at malambot na lasa ng kabundukan.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Gu Zhang Mao Jian",
-    "oneLine": "Berdeng tsaang Maojian mula sa Guzhang sa Kabundukan ng Wuling sa Hunan, na may mabalahibong usbong, malinaw na bango at umami.",
+    "oneLine": "Berdeng tsaang Maojian mula sa Guzhang sa Kabundukan ng Wuling sa Hunan — na may mabalahibong usbong, malinaw na bango at umami.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yun Wu",
-    "oneLine": "Berdeng tsaa mula sa Yunwu Shan, Guiding, Guizhou, isang pinagmulang may tala bilang handog na may malinaw na bango at malambot na tamis.",
+    "oneLine": "Berdeng tsaa mula sa Yunwu Shan, Guiding, Guizhou — isang pinagmulang may tala bilang handog na may malinaw na bango at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-hainan": {
     "name": "Berdeng Tsaa ng Hainan",
-    "oneLine": "Berdeng tsaa mula sa paligid ng Wuzhishan sa tropikal na Hainan, na may matapang na damo ng malaking dahon at matibay na lasa.",
+    "oneLine": "Berdeng tsaa mula sa paligid ng Wuzhishan sa tropikal na Hainan — na may matapang na damo ng malaking dahon at matibay na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-mengding-shihua": {
     "name": "Meng Ding Shi Hua",
-    "oneLine": "Patag na berdeng tsaa ng usbong mula sa Bundok Mengding, Sichuan, na may mala-pilak na balahibo, malinaw na bango at malambot na tamis.",
+    "oneLine": "Patag na berdeng tsaa ng usbong mula sa Bundok Mengding — Sichuan, na may mala-pilak na balahibo, malinaw na bango at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 pagbabad",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Pinatuyong natutulog na usbong sa taglamig ng mga puno ng tsaa sa Yunnan, na may bango ng pino, dagta at pulot at napakakaunting pakla.",
+    "oneLine": "Pinatuyong natutulog na usbong sa taglamig ng mga puno ng tsaa sa Yunnan — na may bango ng pino, dagta at pulot at napakakaunting pakla.",
     "oxidation": "5%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "4–6 pagbabad",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-zijuan": {
     "name": "Puting Tsaa na Zi Juan",
-    "oneLine": "Puting tsaa mula sa Zi Juan, cultivar na binuo sa Yunnan na may lilang usbong at dahon, na nagpapakita ng bulaklak at prutas na parang ubas.",
+    "oneLine": "Puting tsaa mula sa Zi Juan, cultivar na binuo sa Yunnan na may lilang usbong at dahon — na nagpapakita ng bulaklak at prutas na parang ubas.",
     "oxidation": "8%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–5 pagbabad",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Silver Tips ng Ceylon",
-    "oneLine": "Puting tsaa ng Sri Lanka na usbong lamang, na may malinaw na pulot at bango ng bulaklak at halos walang pakla.",
+    "oneLine": "Puting tsaa ng Sri Lanka na usbong lamang — na may malinaw na pulot at bango ng bulaklak at halos walang pakla.",
     "oxidation": "5%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-malawi-antlers": {
     "name": "Puting Antlers ng Satemwa, Malawi",
-    "oneLine": "Puting tsaa ng murang tangkay at usbong mula sa Satemwa Estate sa Malawi, na may pulot, tamis na parang vanilla at bango ng kahoy.",
+    "oneLine": "Puting tsaa ng murang tangkay at usbong mula sa Satemwa Estate sa Malawi — na may pulot, tamis na parang vanilla at bango ng kahoy.",
     "oxidation": "8%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–5 pagbabad",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-suoi-giang": {
     "name": "Wild Silver Tips ng Suoi Giang",
-    "oneLine": "Puting tsaa mula sa mga usbong ng matatandang puno ng Shan Tuyet sa kabundukan ng Suoi Giang sa Vietnam, na may bango ng ligaw na bulaklak at dahan-dahang nabubuong tamis.",
+    "oneLine": "Puting tsaa mula sa mga usbong ng matatandang puno ng Shan Tuyet sa kabundukan ng Suoi Giang sa Vietnam — na may bango ng ligaw na bulaklak at dahan-dahang nabubuong tamis.",
     "oxidation": "5%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–5 pagbabad",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-chenpi": {
     "name": "Puting Tsaa na Chen Pi",
-    "oneLine": "Halo ng pinatandang balat ng mandarin at puting tsaa, na sabay na tinatimpla upang sumama ang maliwanag na amoy ng balat sa tamis ng puting tsaa. Ipinapakita ng larawan ang maliit na pinisil na mini-cake na estilo; ginagawa rin ito nang maluwag nang walang pagpisil, ngunit sinadyang gumamit dito ng larawan ng pinisil na cake.",
+    "oneLine": "Halo ng pinatandang balat ng mandarin at puting tsaa, na sabay na tinatimpla upang sumama ang maliwanag na amoy ng balat sa tamis ng puting tsaa. Ipinapakita ng larawan ang maliit na pinisil na mini-cake na estilo — ginagawa rin ito nang maluwag nang walang pagpisil, ngunit sinadyang gumamit dito ng larawan ng pinisil na cake.",
     "oxidation": "10%",
     "ratioNote": "4 g sa 200 ml",
     "rounds": "3–5 pagbabad",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Puting tsaa ng Fujian mula sa mga dahong pinitas sa taglamig, nilanta at pinatuyo, na nagbibigay ng bilog at malalim na tamis mula sa magaspang na dahon.",
+    "oneLine": "Puting tsaa ng Fujian mula sa mga dahong pinitas sa taglamig — nilanta at pinatuyo, na nagbibigay ng bilog at malalim na tamis mula sa magaspang na dahon.",
     "oxidation": "10%",
     "ratioNote": "4 g sa 200 ml",
     "rounds": "3–5 pagbabad",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-hadong": {
     "name": "Hwangcha ng Hadong",
-    "oneLine": "Dilaw na tsaa ng Korea na na-oxidize mula sa Hadong sa ibaba ng Jirisan, na may inihaw na butil, bilog na tamis at mababang pakla.",
+    "oneLine": "Dilaw na tsaa ng Korea na na-oxidize mula sa Hadong sa ibaba ng Jirisan — na may inihaw na butil, bilog na tamis at mababang pakla.",
     "oxidation": "15%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mo Gan Huang Ya",
-    "oneLine": "Dilaw na tsaa ng mga usbong mula sa paligid ng Bundok Mogan, Zhejiang, na pinadilaw tungo sa gintong likido na may tamis ng kastanyas at mais at tahimik na bulaklak.",
+    "oneLine": "Dilaw na tsaa ng mga usbong mula sa paligid ng Bundok Mogan, Zhejiang — na pinadilaw tungo sa gintong likido na may tamis ng kastanyas at mais at tahimik na bulaklak.",
     "oxidation": "10%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-zijuan": {
     "name": "Itim na Tsaa na Zi Juan",
-    "oneLine": "Itim na tsaa mula sa lilang dahon ng cultivar na Zijuan ng Yunnan, na may balat ng ubas, bulaklak at banayad na maasim na tamis.",
+    "oneLine": "Itim na tsaa mula sa lilang dahon ng cultivar na Zijuan ng Yunnan — na may balat ng ubas, bulaklak at banayad na maasim na tamis.",
     "oxidation": "90%",
     "ratioNote": "5 g sa 100 ml",
     "rounds": "5–7 pagbabad",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-nuomixiang": {
     "name": "Nuo Mi Xiang Pu'er",
-    "oneLine": "Hinog na pu'er ng Yunnan na dinagdagan ng dahon ng nuo mi xiang; bango ng malagkit na kanin sa ibabaw ng malambot na tamis ng hinog na tsaa.",
+    "oneLine": "Hinog na pu'er ng Yunnan na dinagdagan ng dahon ng nuo mi xiang — bango ng malagkit na kanin sa ibabaw ng malambot na tamis ng hinog na tsaa.",
     "oxidation": "Pinaburo pagkatapos · hinog",
     "ratioNote": "7 g sa 100 ml, isang pagbanlaw",
     "rounds": "6–8 na pagbabad",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Mga kumpol na natural na nabuo mula sa pagbuburo sa bunton ng hinog na pu'er, dahan-dahang bumubukas na may malalim at matagal na tamis.",
+    "oneLine": "Mga kumpol na natural na nabuo mula sa pagbuburo sa bunton ng hinog na pu'er — dahan-dahang bumubukas na may malalim at matagal na tamis.",
     "oxidation": "Pinaburo pagkatapos · hinog",
     "ratioNote": "7 g sa 100 ml, isang pagbanlaw",
     "rounds": "8–10 na pagbabad",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Malalaki at hinog na dahon mula sa pagbubukod ng pu'er, na may mababang pait at buo at matagal na tamis.",
+    "oneLine": "Malalaki at hinog na dahon mula sa pagbubukod ng pu'er — na may mababang pait at buo at matagal na tamis.",
     "oxidation": "Pinaburo pagkatapos · hilaw",
     "ratioNote": "7 g sa 100 ml, isang pagbanlaw",
     "rounds": "8–10 na pagbabad",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Hinog na pu'er ng Yunnan na isiniksik sa maliit na berdeng mandarin ng Xinhui at pinatuyo; maliwanag na bango ng balat sa ibabaw ng tamis ng hinog na tsaa.",
+    "oneLine": "Hinog na pu'er ng Yunnan na isiniksik sa maliit na berdeng mandarin ng Xinhui at pinatuyo — maliwanag na bango ng balat sa ibabaw ng tamis ng hinog na tsaa.",
     "oxidation": "Pinaburo pagkatapos · hinog",
     "ratioNote": "Isang piraso (mga 7 g) sa 200 ml, isang pagbanlaw",
     "rounds": "6–8 na pagbabad",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Tsaang pinaburo pagkatapos mula sa Otoyo, Kochi, na ginawa sa pamamagitan ng amag at pagkatapos ay lactic acid na pagbuburo, banayad na maasim at malambot.",
+    "oneLine": "Tsaang pinaburo pagkatapos mula sa Otoyo, Kochi — na ginawa sa pamamagitan ng amag at pagkatapos ay lactic acid na pagbuburo, banayad na maasim at malambot.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 300 ml",
     "rounds": "2–3 na pagbabad",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Madilim na tsaa ng Anhui na pinatatanda sa mga basket na kawayan, malalim at malambot, na ang pangalang pangkalakal ay nangangailangan ng maingat na pagsuri sa pinagmulan.",
+    "oneLine": "Madilim na tsaa ng Anhui na pinatatanda sa mga basket na kawayan — malalim at malambot, na ang pangalang pangkalakal ay nangangailangan ng maingat na pagsuri sa pinagmulan.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "6 o higit pang pagbabad",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Madilim na tsaa mula sa lugar ng Luxi sa Qimen, pinatatanda sa mga basket na may lining na dahon ng bamboo-sedge, na may bango na parang bunga ng nga-nga at malambot na tamis.",
+    "oneLine": "Madilim na tsaa mula sa lugar ng Luxi sa Qimen — pinatatanda sa mga basket na may lining na dahon ng bamboo-sedge, na may bango na parang bunga ng nga-nga at malambot na tamis.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "6 o higit pang pagbabad",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "Tsaang binuro ng lactic acid ng mga De'ang ng Yunnan, binuburo nang nakabaon sa mga tubong kawayan, kapwa tinimpla upang inumin at kinakain bilang ulam.",
+    "oneLine": "Tsaang binuro ng lactic acid ng mga De'ang ng Yunnan — binuburo nang nakabaon sa mga tubong kawayan, kapwa tinimpla upang inumin at kinakain bilang ulam.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 300 ml",
     "rounds": "2–3 na pagbabad",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Madilim na tsaa ng Anhua mula sa Hunan na dinidiin bilang ladrilyo, na may usok ng pino, tamis na parang datiles at mabigat na katawan.",
+    "oneLine": "Madilim na tsaa ng Anhua mula sa Hunan na dinidiin bilang ladrilyo — na may usok ng pino, tamis na parang datiles at mabigat na katawan.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "6 o higit pang pagbabad",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Manipis na pirasong madilim na tsaa mula sa Qujiang sa Hunan, na pinangalanan sa mga tala ng Tang at Limang Dinastiya, na may magaan na usok ng pino at malambot na tamis.",
+    "oneLine": "Manipis na pirasong madilim na tsaa mula sa Qujiang sa Hunan — na pinangalanan sa mga tala ng Tang at Limang Dinastiya, na may magaan na usok ng pino at malambot na tamis.",
     "oxidation": "Pinaburo pagkatapos",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "6 o higit pang pagbabad",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-buckwheat": {
     "name": "Tsaa na Buckwheat",
-    "oneLine": "Pagbabad ng inihaw na buto ng buckwheat, na may malinamnam na bango ng butil at tamis sa likod ng magaan na pait.",
+    "oneLine": "Pagbabad ng inihaw na buto ng buckwheat — na may malinamnam na bango ng butil at tamis sa likod ng magaan na pait.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "5 g sa 300 ml",
     "rounds": "3–4 na pagbabad",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Pamalit na tsaa mula sa timog-kanlurang Tsina na gawa sa dahon ng Litsea, na may malamig na bango at mahabang tamis.",
+    "oneLine": "Pamalit na tsaa mula sa timog-kanlurang Tsina na gawa sa dahon ng Litsea — na may malamig na bango at mahabang tamis.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "3 g sa 300 ml",
     "rounds": "3–4 na pagbabad",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-baisha": {
     "name": "Berdeng Tsaa ng Baisha",
-    "oneLine": "Berdeng tsaang itinanim sa ilalim ng tropikal na araw ng Hainan, na may matapang na lasa at malinaw na bumabalik na tamis.",
+    "oneLine": "Berdeng tsaang itinanim sa ilalim ng tropikal na araw ng Hainan — na may matapang na lasa at malinaw na bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Sikat na tsaa ng Sichuan na ginawa mula sa maliliit at patag na murang usbong na hugis dila ng maya.",
+    "oneLine": "Sikat na tsaa ng Sichuan — ginawa mula sa maliliit at patag na murang usbong na hugis dila ng maya.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Berdeng tsaa ng Chongqing mula sa Banan, na ginawa bilang usbong na hugis karayom na may pilak na balahibo.",
+    "oneLine": "Berdeng tsaa ng Chongqing mula sa Banan — na ginawa bilang usbong na hugis karayom na may pilak na balahibo.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-baohong": {
     "name": "Tsaa na Baohong",
-    "oneLine": "Maliit hanggang katamtamang dahong berdeng tsaa mula sa Bundok Baohong, Yiliang, Yunnan, na may tala ng tributo noong Ming-Qing.",
+    "oneLine": "Maliit hanggang katamtamang dahong berdeng tsaa mula sa Bundok Baohong — Yiliang, Yunnan, na may tala ng tributo noong Ming-Qing.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Berdeng tsaa ng Zhejiang mula sa Changshan na may kapansin-pansing pilak na balahibo at malinaw at sariwang lasa.",
+    "oneLine": "Berdeng tsaa ng Zhejiang mula sa Changshan — may kapansin-pansing pilak na balahibo at malinaw at sariwang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Malaking dahong hongqing na berdeng tsaa mula sa paanan ng Cangshan sa Dali, na may balahibong parang niyebe at mayamang bango.",
+    "oneLine": "Malaking dahong hongqing na berdeng tsaa mula sa paanan ng Cangshan sa Dali — na may balahibong parang niyebe at mayamang bango.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Berdeng tsaa na istilong Maojian mula sa Caihua sa Wufeng, Hubei, na may malinaw na bango at bumabalik na tamis.",
+    "oneLine": "Berdeng tsaa na istilong Maojian mula sa Caihua sa Wufeng — Hubei, na may malinaw na bango at bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-duobei": {
     "name": "Tsaa na Duobei",
-    "oneLine": "Berdeng tsaa sa kabundukan ng Guizhou: malalim na bangong madamo, malinaw na pakla, pagkatapos ay bumabalik na tamis.",
+    "oneLine": "Berdeng tsaa sa kabundukan ng Guizhou — malalim na bangong madamo, malinaw na pakla, pagkatapos ay bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-dali-gantong": {
     "name": "Tsaa na Dali Gantong",
-    "oneLine": "Berdeng tsaa mula sa paligid ng Templo ng Gantong sa Dali, Yunnan, na may pahiwatig ng bulaklak at mahabang naiiwang lasa.",
+    "oneLine": "Berdeng tsaa mula sa paligid ng Templo ng Gantong sa Dali — Yunnan, na may pahiwatig ng bulaklak at mahabang naiiwang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Berdeng tsaa ng Hanzhong, Shaanxi na may dahong kulot na parang kilay at bango ng kastanyas.",
+    "oneLine": "Berdeng tsaa ng Hanzhong — Shaanxi na may dahong kulot na parang kilay at bango ng kastanyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "Pinakamataas na grado ng pamilya ng Dafang ng Anhui, dinidiin nang patag at iniinit sa kawali.",
+    "oneLine": "Pinakamataas na grado ng pamilya ng Dafang ng Anhui — dinidiin nang patag at iniinit sa kawali.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Berdeng tsaa sa hilagang Shandong: makapal na dahon, inihaw na bango at tibay.",
+    "oneLine": "Berdeng tsaa sa hilagang Shandong — makapal na dahon, inihaw na bango at tibay.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Isang berdeng tsaa mula sa kabundukan ng Yaoli sa Fuliang, Jiangxi, na may malinaw na halimuyak ng bulaklak, banayad na tamis, at malinis na pagtatapos.",
+    "oneLine": "Isang berdeng tsaa mula sa kabundukan ng Yaoli sa Fuliang, Jiangxi — na may malinaw na halimuyak ng bulaklak, banayad na tamis, at malinis na pagtatapos.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Isang berdeng tsaa mula sa malambot na batang usbong sa Bundok Yunwu, Guiding, Guizhou, na may malinaw na tamis at makinis na tekstura.",
+    "oneLine": "Isang berdeng tsaa mula sa malambot na batang usbong sa Bundok Yunwu — Guiding, Guizhou, na may malinaw na tamis at makinis na tekstura.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Isang berdeng tsaa mula sa Bundok Guzhu, Changxing, Zhejiang, na may mala-lilang batang usbong, malinaw na halimuyak na parang orkidya, at mahabang matamis na aftertaste.",
+    "oneLine": "Isang berdeng tsaa mula sa Bundok Guzhu, Changxing, Zhejiang — na may mala-lilang batang usbong, malinaw na halimuyak na parang orkidya, at mahabang matamis na aftertaste.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Silver Peak ng Gaoqiao",
-    "oneLine": "Isang berdeng tsaa ng Hunan mula sa Gaoqiao, na may mga usbong na parang karayom na may nakatayong pilak na balahibo, malinaw na mataas na halimuyak, at banayad na tamis.",
+    "oneLine": "Isang berdeng tsaa ng Hunan mula sa Gaoqiao — na may mga usbong na parang karayom na may nakatayong pilak na balahibo, malinaw na mataas na halimuyak, at banayad na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Isang patag na berdeng tsaa mula sa bulubunduking distrito ng Gelao sa Daozhen, Guizhou, na may dahong kulay-jade, halimuyak ng damo sa bundok, at banayad na tamis.",
+    "oneLine": "Isang patag na berdeng tsaa mula sa bulubunduking distrito ng Gelao sa Daozhen — Guizhou, na may dahong kulay-jade, halimuyak ng damo sa bundok, at banayad na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Isang berdeng tsaa mula sa mataas na bundok sa mga dalisdis ng Bundok Huanggang sa Jiangxi, na may likidong kulay-jade at malinaw, pangmatagalang berdeng halimuyak.",
+    "oneLine": "Isang berdeng tsaa mula sa mataas na bundok sa mga dalisdis ng Bundok Huanggang sa Jiangxi — na may likidong kulay-jade at malinaw, pangmatagalang berdeng halimuyak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Isang berdeng tsaa mula sa paanan ng Dabie sa Hong'an, Hubei, na may manipis na dahong parang karayom, malinaw na berdeng halimuyak, at buong tamis.",
+    "oneLine": "Isang berdeng tsaa mula sa paanan ng Dabie sa Hong'an, Hubei — na may manipis na dahong parang karayom, malinaw na berdeng halimuyak, at buong tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jietan-green": {
     "name": "Berdeng Tsaa ng Jietan",
-    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Bundok Jietan sa Yuanling, Hunan, na may pagka-maning kastanyas at mahabang bumabalik na tamis.",
+    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Bundok Jietan sa Yuanling — Hunan, na may pagka-maning kastanyas at mahabang bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 na timpla",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Berdeng Peony ng Jiangshan",
-    "oneLine": "Isang berdeng tsaa mula sa kabundukan ng Xianxia sa Jiangshan, Zhejiang, na ang mga usbong ay bumubuka na parang peony sa tubig, na may malinaw na halimuyak.",
+    "oneLine": "Isang berdeng tsaa mula sa kabundukan ng Xianxia sa Jiangshan — Zhejiang, na ang mga usbong ay bumubuka na parang peony sa tubig, na may malinaw na halimuyak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 na timpla",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jiukeng": {
     "name": "Tsaa ng Jiukeng",
-    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Jiukeng sa Chun'an, Zhejiang, na may maayos na berdeng halimuyak, banayad na tamis, at katayuan bilang tahanan ng uri ng Jiukeng.",
+    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Jiukeng sa Chun'an, Zhejiang — na may maayos na berdeng halimuyak, banayad na tamis, at katayuan bilang tahanan ng uri ng Jiukeng.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Buddhist Tea ng Jiuhua",
-    "oneLine": "Isang berdeng tsaa mula sa Bundok Jiuhua, Anhui, na ginagawa sa patag-tuwid at hiblang anyo, na may halimuyak ng bulaklak, malinaw o kastanyas, at malinis na tamis.",
+    "oneLine": "Isang berdeng tsaa mula sa Bundok Jiuhua, Anhui — na ginagawa sa patag-tuwid at hiblang anyo, na may halimuyak ng bulaklak, malinaw o kastanyas, at malinis na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Jingting Green Snow",
-    "oneLine": "Isang inihurnong berdeng tsaa mula sa Bundok Jingting, Xuancheng, Anhui, na pinangalanan dahil sa malalambot na usbong na lumulutang sa tasa na parang niyebe.",
+    "oneLine": "Isang inihurnong berdeng tsaa mula sa Bundok Jingting, Xuancheng — Anhui, na pinangalanan dahil sa malalambot na usbong na lumulutang sa tasa na parang niyebe.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jingan-baicha": {
     "name": "Jing'an White-Leaf Green Tea",
-    "oneLine": "Isang white-leaf na berdeng tsaa mula sa Jing'an, Jiangxi: tinatawag na 'white tea' dahil sa maputlang dahon nito sa tagsibol, ngunit ginagawa bilang berdeng tsaa.",
+    "oneLine": "Isang white-leaf na berdeng tsaa mula sa Jing'an, Jiangxi — tinatawag na 'white tea' dahil sa maputlang dahon nito sa tagsibol, ngunit ginagawa bilang berdeng tsaa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Jingxian Orchid-Fragrance Tea",
-    "oneLine": "Isang berdeng tsaa mula sa Jing County, Anhui, na pinangalanan dahil sa sariling halimuyak ng orkidya ng dahon at hinubog na parang talim ng gunting na pangburda.",
+    "oneLine": "Isang berdeng tsaa mula sa Jing County, Anhui — na pinangalanan dahil sa sariling halimuyak ng orkidya ng dahon at hinubog na parang talim ng gunting na pangburda.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Isang patag na berdeng tsaa na nilikha sa Zhenjiang, Jiangsu, noong dekada 1980, na may patag at tuwid na usbong at malinaw, mataas na halimuyak.",
+    "oneLine": "Isang patag na berdeng tsaa na nilikha sa Zhenjiang, Jiangsu — noong dekada 1980, na may patag at tuwid na usbong at malinaw, mataas na halimuyak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jintan-queshe": {
     "name": "Jintan Sparrow Tongue",
-    "oneLine": "Isang patag na berdeng tsaang iniinit sa kawali mula sa Jintan, Jiangsu, na ang maliliit na patag na usbong ay nagbibigay ng malinaw na berdeng halimuyak at banayad na tamis.",
+    "oneLine": "Isang patag na berdeng tsaang iniinit sa kawali mula sa Jintan, Jiangsu — na ang maliliit na patag na usbong ay nagbibigay ng malinaw na berdeng halimuyak at banayad na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Isang berdeng tsaang iniinit sa kawali mula sa Jinggangshan, Jiangxi, na may hiblang kulot na parang kawit, nakikitang balahibo, malinaw na halimuyak, at matamis, banayad na lasa.",
+    "oneLine": "Isang berdeng tsaang iniinit sa kawali mula sa Jinggangshan, Jiangxi — na may hiblang kulot na parang kawit, nakikitang balahibo, malinaw na halimuyak, at matamis, banayad na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Isang berdeng tsaang hugis-karayom mula sa Kaihua, Zhejiang, na may nakatayong usbong, tatlong-berdeng kulay, at malinaw, mataas na halimuyak ng bulaklak.",
+    "oneLine": "Isang berdeng tsaang hugis-karayom mula sa Kaihua, Zhejiang — na may nakatayong usbong, tatlong-berdeng kulay, at malinaw, mataas na halimuyak ng bulaklak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na timpla",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-kanghe": {
     "name": "Tsaa ng Kanghe",
-    "oneLine": "Isang berdeng tsaa mula sa Kanghe, Heyuan, Guangdong, na may malinaw na halimuyak na may patong mula sa pag-iinit, at malinis, banayad na lasang may bumabalik na tamis.",
+    "oneLine": "Isang berdeng tsaa mula sa Kanghe, Heyuan, Guangdong — na may malinaw na halimuyak na may patong mula sa pag-iinit, at malinis, banayad na lasang may bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 na timpla",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Isang berdeng tsaang estilong Maofeng mula sa Lanxi, Zhejiang, na may hugis-orkidya, matamis na halimuyak ng orkidya, at matamis-sariwang lasa.",
+    "oneLine": "Isang berdeng tsaang estilong Maofeng mula sa Lanxi, Zhejiang — na may hugis-orkidya, matamis na halimuyak ng orkidya, at matamis-sariwang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Leishan Silver Ball Tea",
-    "oneLine": "Isang berdeng tsaang hugis-bola mula sa Leishan, Guizhou; ang bolang nababalutan ng balahibo ay dahan-dahang bumubuka na may malinaw na halimuyak at bumabalik na tamis.",
+    "oneLine": "Isang berdeng tsaang hugis-bola mula sa Leishan, Guizhou — ang bolang nababalutan ng balahibo ay dahan-dahang bumubuka na may malinaw na halimuyak at bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–4 na timpla",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-liping-queshe": {
     "name": "Liping Sparrow Tongue",
-    "oneLine": "Isang patag na berdeng tsaa ng nag-iisang usbong mula sa Liping, Guizhou, na may malinaw na kasariwaang damo, mahinang bulaklak, at magaang tamis.",
+    "oneLine": "Isang patag na berdeng tsaa ng nag-iisang usbong mula sa Liping — Guizhou, na may malinaw na kasariwaang damo, mahinang bulaklak, at magaang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Isang berdeng tsaa ng tagsibol mula sa Yizheng, Yangzhou, Jiangsu, na ang manipis at kulot na dahong parang usbong ng willow ay nagbibigay ng malinaw at kastanyas na halimuyak na may banayad na tamis.",
+    "oneLine": "Isang berdeng tsaa ng tagsibol mula sa Yizheng, Yangzhou, Jiangsu — na ang manipis at kulot na dahong parang usbong ng willow ay nagbibigay ng malinaw at kastanyas na halimuyak na may banayad na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-magu": {
     "name": "Tsaa ng Magu",
-    "oneLine": "Isang berdeng tsaa mula sa paligid ng Bundok Magu, Nancheng, Jiangxi, na may mahigpit na malambot na hibla, sariwa at malinis na halimuyak, at buo at banayad na lasa.",
+    "oneLine": "Isang berdeng tsaa mula sa paligid ng Bundok Magu, Nancheng, Jiangxi — na may mahigpit na malambot na hibla, sariwa at malinis na halimuyak, at buo at banayad na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–4 na timpla",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Isang patag na berdeng tsaa mula sa paanan ng Bundok Mao, Jurong, Jiangsu, na ang patag at tuwid na dahon ay nagbibigay ng malinaw at mahinang halimuyak ng bulaklak na may malinis na tamis.",
+    "oneLine": "Isang patag na berdeng tsaa mula sa paanan ng Bundok Mao, Jurong, Jiangsu — na ang patag at tuwid na dahon ay nagbibigay ng malinaw at mahinang halimuyak ng bulaklak na may malinis na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Isang patag na berdeng tsaa ng patag at tuwid na usbong mula sa Meitan, Guizhou, na may halimuyak ng kastanyas, mayamang malinamnam na lalim, at banayad na tamis.",
+    "oneLine": "Isang patag na berdeng tsaa ng patag at tuwid na usbong mula sa Meitan — Guizhou, na may halimuyak ng kastanyas, mayamang malinamnam na lalim, at banayad na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Nanyue Cloud-Mist Tea",
-    "oneLine": "Isang berdeng tsaang iniinit sa kawali mula sa Bundok Heng, Hunan, na may halimuyak ng kastanyas na may patong na orkidya, malinaw na likido, at mahabang bumabalik na tamis.",
+    "oneLine": "Isang berdeng tsaang iniinit sa kawali mula sa Bundok Heng, Hunan — na may halimuyak ng kastanyas na may patong na orkidya, malinaw na likido, at mahabang bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–4 na timpla",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Ningqiang Sparrow Tongue",
-    "oneLine": "Isang berdeng tsaang sparrow-tongue na iniinit sa kawali mula sa Ningqiang, Shaanxi, na may mataas na halimuyak at banayad, matamis na lasa.",
+    "oneLine": "Isang berdeng tsaang sparrow-tongue na iniinit sa kawali mula sa Ningqiang — Shaanxi, na may mataas na halimuyak at banayad, matamis na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Pingli Nuwa Tea",
-    "oneLine": "Isang tatak ng berdeng tsaa mula sa Pingli, Shaanxi, sa mga linyang Yinfeng, Yunwu, at Maojian, na may mataas at pangmatagalang halimuyak.",
+    "oneLine": "Isang tatak ng berdeng tsaa mula sa Pingli, Shaanxi — sa mga linyang Yinfeng, Yunwu, at Maojian, na may mataas at pangmatagalang halimuyak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Pingshui Rizhu Tea",
-    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Pingshui, Shaoxing, Zhejiang, na ginulong na parang usbong na may halimuyak ng kastanyas at mahabang tamis.",
+    "oneLine": "Isang makasaysayang tanyag na tsaa mula sa Pingshui, Shaoxing — Zhejiang, na ginulong na parang usbong na may halimuyak ng kastanyas at mahabang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–4 na timpla",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Dilang Maya ng Pujiang",
-    "oneLine": "Isang berdeng tsaa na inihaw sa kawali na hugis-dilang maya mula sa Pujiang, Sichuan, na may esmeraldang kulay, matinding bango at malambot ngunit masiglang lasa.",
+    "oneLine": "Isang berdeng tsaa na inihaw sa kawali na hugis-dilang maya mula sa Pujiang — Sichuan, na may esmeraldang kulay, matinding bango at malambot ngunit masiglang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-putuo-focha": {
     "name": "Tsaa ng Buddha ng Putuo",
-    "oneLine": "Isang berdeng tsaa mula sa Bundok Putuo, Zhoushan, Zhejiang, na may kurbadong hugis-kilay na paikot, nakikitang balahibo at malinis na sariwang lasa.",
+    "oneLine": "Isang berdeng tsaa mula sa Bundok Putuo, Zhoushan, Zhejiang — na may kurbadong hugis-kilay na paikot, nakikitang balahibo at malinis na sariwang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Dahong Jade ng Qiandao",
-    "oneLine": "Isang patag na berdeng tsaa mula sa paligid ng Lawa ng Qiandao, Chun'an, Zhejiang, na may matatabang usbong na may balahibo at buo, malambot at malinamnam na lasa.",
+    "oneLine": "Isang patag na berdeng tsaa mula sa paligid ng Lawa ng Qiandao, Chun'an — Zhejiang, na may matatabang usbong na may balahibo at buo, malambot at malinamnam na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Usbong-Niyebe ng Qingcheng",
-    "oneLine": "Isang berdeng tsaa ng mga usbong na may balahibo mula sa Bundok Qingcheng, Sichuan, na may malinaw na likido, matinding bango at nagtatagal na tamis.",
+    "oneLine": "Isang berdeng tsaa ng mga usbong na may balahibo mula sa Bundok Qingcheng — Sichuan, na may malinaw na likido, matinding bango at nagtatagal na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-quxiang-simian": {
     "name": "Tsaa na Hiblang-Seda ng Quxiang",
-    "oneLine": "Isang berdeng tsaa mula sa Zigui, Hubei, na may mahigpit at eleganteng hiblang may balahibo, malinis na bangong bulaklak at tamis.",
+    "oneLine": "Isang berdeng tsaa mula sa Zigui, Hubei — na may mahigpit at eleganteng hiblang may balahibo, malinis na bangong bulaklak at tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Isang patag na berdeng tsaa ng bundok mula sa Wucheng, Jinhua, Zhejiang, na may hugis at bango ng dahon ng kawayan at buo at matamis na lasa.",
+    "oneLine": "Isang patag na berdeng tsaa ng bundok mula sa Wucheng, Jinhua — Zhejiang, na may hugis at bango ng dahon ng kawayan at buo at matamis na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-rizhao": {
     "name": "Berdeng Tsaa ng Rizhao",
-    "oneLine": "Isang hilagang berdeng tsaa mula sa baybayin ng Shandong; ang makakapal na dahon ay nagbibigay ng bango ng kastanyas at malalim na linamnam na nagtatagal sa paulit-ulit na pagbabad.",
+    "oneLine": "Isang hilagang berdeng tsaa mula sa baybayin ng Shandong — ang makakapal na dahon ay nagbibigay ng bango ng kastanyas at malalim na linamnam na nagtatagal sa paulit-ulit na pagbabad.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shuangjinglv": {
     "name": "Shuangjing Green",
-    "oneLine": "Isang makasaysayang tsaa ng Jiangxi na naitala sa panitikan ng Song, na may kulot na dahong may balahibo at malinaw at mahinahong lasa.",
+    "oneLine": "Isang makasaysayang tsaa ng Jiangxi na naitala sa panitikan ng Song — na may kulot na dahong may balahibo at malinaw at mahinahong lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shuiman": {
     "name": "Berdeng Tsaa ng Shuiman",
-    "oneLine": "Isang berdeng tsaa na malalaki ang dahon mula sa tropikal na kabundukan ng Wuzhishan, Hainan, na may sariwang bango, malinaw na tamis at nakapapalamig na pagtatapos.",
+    "oneLine": "Isang berdeng tsaa na malalaki ang dahon mula sa tropikal na kabundukan ng Wuzhishan — Hainan, na may sariwang bango, malinaw na tamis at nakapapalamig na pagtatapos.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Isang tanyag na tsaa na hugis-kilay mula sa Shangrao, Jiangxi; ang kurbadong usbong na may balahibo ay nagbibigay ng malinaw at malambot na tamis.",
+    "oneLine": "Isang tanyag na tsaa na hugis-kilay mula sa Shangrao, Jiangxi — ang kurbadong usbong na may balahibo ay nagbibigay ng malinaw at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Tsaa ng Shaowu Suitong",
-    "oneLine": "Isang berdeng tsaa mula sa Shaowu, Fujian; ang pino at maayos na berdeng dahon ay nagbibigay ng malinaw na bango at buo ngunit malambot na lasa.",
+    "oneLine": "Isang berdeng tsaa mula sa Shaowu, Fujian — ang pino at maayos na berdeng dahon ay nagbibigay ng malinaw na bango at buo ngunit malambot na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Isang berdeng tsaa na binilog sa pagrorolyo mula sa Shengzhou, Zhejiang, na may kinang na parang hamog na nagyelo at mayaman at malambot na lasa.",
+    "oneLine": "Isang berdeng tsaa na binilog sa pagrorolyo mula sa Shengzhou — Zhejiang, na may kinang na parang hamog na nagyelo at mayaman at malambot na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shiqian-tai": {
     "name": "Tsaa ng Shiqian Tai",
-    "oneLine": "Isang patag na berdeng tsaa mula sa lokal na kultibar na Tai ng Shiqian, Guizhou, na may bango ng batang kastanyas at malinaw na tamis.",
+    "oneLine": "Isang patag na berdeng tsaa mula sa lokal na kultibar na Tai ng Shiqian — Guizhou, na may bango ng batang kastanyas at malinaw na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Isang berdeng tsaa na may bango ng orkidyas mula sa Shucheng, Anhui, na ang magkadugtong na usbong at dahon ay kahawig ng maliit na orkidyas.",
+    "oneLine": "Isang berdeng tsaa na may bango ng orkidyas mula sa Shucheng — Anhui, na ang magkadugtong na usbong at dahon ay kahawig ng maliit na orkidyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Isang berdeng tsaa mula sa Songyang, Zhejiang, na may kawit na hiblang may pilak na balahibo at mayamang bango ng kastanyas.",
+    "oneLine": "Isang berdeng tsaa mula sa Songyang, Zhejiang — na may kawit na hiblang may pilak na balahibo at mayamang bango ng kastanyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Isang berdeng tsaa ng mataas na bundok mula sa Bundok Tianmu, na may tuwid na hibla, malinaw o bulaklak na bango at sariwa at malambot na tamis.",
+    "oneLine": "Isang berdeng tsaa ng mataas na bundok mula sa Bundok Tianmu — na may tuwid na hibla, malinaw o bulaklak na bango at sariwa at malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Tsaa na Puting-Dahon ng Tianmuhu",
-    "oneLine": "Isang berdeng tsaa na puting-dahon mula sa Liyang, Jiangsu, na tinatandaan ng linamnam, bango ng kastanyas at likidong dilaw na parang gansa.",
+    "oneLine": "Isang berdeng tsaa na puting-dahon mula sa Liyang, Jiangsu — na tinatandaan ng linamnam, bango ng kastanyas at likidong dilaw na parang gansa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Isang berdeng tsaa na usbong-espada mula sa Bundok Tianzhu, Anhui, na tinatandaan ng puting balahibo at bango ng orkidyas.",
+    "oneLine": "Isang berdeng tsaa na usbong-espada mula sa Bundok Tianzhu — Anhui, na tinatandaan ng puting balahibo at bango ng orkidyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Isang berdeng tsaa na inihaw sa kawali mula sa Taishun, Zhejiang, na tinatandaan ng malinis na bangong nagtatagal sa ilang pagbabad.",
+    "oneLine": "Isang berdeng tsaa na inihaw sa kawali mula sa Taishun — Zhejiang, na tinatandaan ng malinis na bangong nagtatagal sa ilang pagbabad.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Isang hilagang berdeng tsaa mula sa paanan ng Bundok Tai, Shandong, na tinatandaan ng bango ng kastanyas at buong lasa.",
+    "oneLine": "Isang hilagang berdeng tsaa mula sa paanan ng Bundok Tai — Shandong, na tinatandaan ng bango ng kastanyas at buong lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Isang patag na berdeng tsaa mula sa Bundok Tongbai, Henan, na tinatandaan ng makinis na hugis-dahong jade at bango ng kastanyas at orkidyas.",
+    "oneLine": "Isang patag na berdeng tsaa mula sa Bundok Tongbai, Henan — na tinatandaan ng makinis na hugis-dahong jade at bango ng kastanyas at orkidyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Isang inihurnong berdeng tsaa mula sa Bundok Longmian, Tongcheng, Anhui, na may bango ng orkidyas na nakakamit nang walang dagdag na bulaklak at bumabalik na tamis.",
+    "oneLine": "Isang inihurnong berdeng tsaa mula sa Bundok Longmian, Tongcheng, Anhui — na may bango ng orkidyas na nakakamit nang walang dagdag na bulaklak at bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-tunlv": {
     "name": "Berdeng Tsaa ng Tun",
-    "oneLine": "Ang pangalan para sa mga berdeng tsaa ng Huizhou na inihaw sa kawali na pinino at ipinadala sa pamamagitan ng Tunxi, na tinatandaan ng makapal na lasa, bango ng kastanyas at pagtatagal.",
+    "oneLine": "Ang pangalan para sa mga berdeng tsaa ng Huizhou na inihaw sa kawali na pinino at ipinadala sa pamamagitan ng Tunxi — na tinatandaan ng makapal na lasa, bango ng kastanyas at pagtatagal.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wanghai": {
     "name": "Tsaa ng Bundok Wanghai",
-    "oneLine": "Isang makabagong tanyag na tsaa ng Ninghai, Zhejiang, na hinuhusgahan sa tatlong berde at bango ng batang kastanyas nito.",
+    "oneLine": "Isang makabagong tanyag na tsaa ng Ninghai, Zhejiang — na hinuhusgahan sa tatlong berde at bango ng batang kastanyas nito.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wenjun": {
     "name": "Berdeng Tsaa ng Wenjun",
-    "oneLine": "Isang kulot na berdeng tsaa mula sa Qionglai, Sichuan, na may puting balahibo, malambot na bango at malambot na bumabalik na tamis.",
+    "oneLine": "Isang kulot na berdeng tsaa mula sa Qionglai, Sichuan — na may puting balahibo, malambot na bango at malambot na bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Isang berdeng tsaa na inihaw sa kawali ng Wuyuan, Jiangxi, na may nakatayong hibla, malinaw na bango ng kastanyas at malinis na tamis.",
+    "oneLine": "Isang berdeng tsaa na inihaw sa kawali ng Wuyuan, Jiangxi — na may nakatayong hibla, malinaw na bango ng kastanyas at malinis na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Isang patag na berdeng tsaa na gawa mula sa napakaagang kultibar na Wuniu ng Yongjia, Zhejiang, na may sariwang tamis ng pagpitas bago ang Qingming.",
+    "oneLine": "Isang patag na berdeng tsaa na gawa mula sa napakaagang kultibar na Wuniu ng Yongjia — Zhejiang, na may sariwang tamis ng pagpitas bago ang Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wudang-dao": {
     "name": "Tsaa ng Wudang Dao",
-    "oneLine": "Isang berdeng tsaa na rehiyonal na tatak mula sa lugar ng Kabundukan ng Wudang ng Shiyan, Hubei, na may matinding bango at matatag na lasa ng bundok.",
+    "oneLine": "Isang berdeng tsaa na rehiyonal na tatak mula sa lugar ng Kabundukan ng Wudang ng Shiyan — Hubei, na may matinding bango at matatag na lasa ng bundok.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Isang berdeng tsaa na estilong maojian mula sa Wufeng, Hubei, na ang matutulis na usbong na may balahibo ay nagbibigay ng bango ng kastanyas at malinaw na tamis.",
+    "oneLine": "Isang berdeng tsaa na estilong maojian mula sa Wufeng, Hubei — na ang matutulis na usbong na may balahibo ay nagbibigay ng bango ng kastanyas at malinaw na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Berdeng Tsaa ng Wujiatai",
-    "oneLine": "Isang berdeng tsaa na lahi ng tributo mula sa Wujiatai, Xuan'en, Hubei, na ang maayos na hibla ay nagbibigay ng hinog na bango ng kastanyas at mahabang tamis.",
+    "oneLine": "Isang berdeng tsaa na lahi ng tributo mula sa Wujiatai, Xuan'en — Hubei, na ang maayos na hibla ay nagbibigay ng hinog na bango ng kastanyas at mahabang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na pagbabad",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Isang tsaang berde na hugis-karayom na nilikha noong 1994 sa Wuyi, Zhejiang, na may halimuyak ng orkidyas at banayad na kastanyas.",
+    "oneLine": "Isang tsaang berde na hugis-karayom na nilikha noong 1994 sa Wuyi — Zhejiang, na may halimuyak ng orkidyas at banayad na kastanyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Isang tsaang berde na hugis-tiras, kalahating isinangag at kalahating inihurno, mula sa Yiling, Yichang sa Hubei, na may esmeraldang dahon at bumabalik na tamis.",
+    "oneLine": "Isang tsaang berde na hugis-tiras, kalahating isinangag at kalahating inihurno — mula sa Yiling, Yichang sa Hubei, na may esmeraldang dahon at bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Isang pinasingawang tsaang berde mula sa Mount Yuquan, Dangyang sa Hubei, na may dahong patag na parang palad at malinaw na tamis.",
+    "oneLine": "Isang pinasingawang tsaang berde mula sa Mount Yuquan — Dangyang sa Hubei, na may dahong patag na parang palad at malinaw na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-xiaokeng": {
     "name": "Tsaang Berde ng Xiaokeng",
-    "oneLine": "Isang tsaang berde na may heograpikal na indikasyon sa antas ng nayon mula sa Xiaokeng, Guichi sa Anhui, na nakasentro sa halimuyak ng kastanyas.",
+    "oneLine": "Isang tsaang berde na may heograpikal na indikasyon sa antas ng nayon mula sa Xiaokeng — Guichi sa Anhui, na nakasentro sa halimuyak ng kastanyas.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Isang patag na tsaang berde mula sa Shiji Town, Chuzhou sa Anhui, na may puting balahibo at malinis na halimuyak ng bulaklak.",
+    "oneLine": "Isang patag na tsaang berde mula sa Shiji Town — Chuzhou sa Anhui, na may puting balahibo at malinis na halimuyak ng bulaklak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Isang tsaang berde mula sa Yuexi, Anhui, na kilala sa magkadugtong na usbong at dahong bumubuka na parang orkidyas at malinaw na halimuyak ng bulaklak.",
+    "oneLine": "Isang tsaang berde mula sa Yuexi, Anhui — na kilala sa magkadugtong na usbong at dahong bumubuka na parang orkidyas at malinaw na halimuyak ng bulaklak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Isang tsaang berde na estilong Maofeng mula sa Mount Yandang, Zhejiang, na kilala sa malinaw na halimuyak at tamis ng mabalahibong usbong na tumubo sa batong bulkaniko.",
+    "oneLine": "Isang tsaang berde na estilong Maofeng mula sa Mount Yandang, Zhejiang — na kilala sa malinaw na halimuyak at tamis ng mabalahibong usbong na tumubo sa batong bulkaniko.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Usbong-Niyebe ng Yangxian",
-    "oneLine": "Isang tsaang usbong na ipinangalan sa Yangxian, ang lumang pangalan ng Yixing; isang modernong nilikhang tanyag na tsaa na kilala sa mala-pilak na balahibo at malinaw at eleganteng halimuyak.",
+    "oneLine": "Isang tsaang usbong na ipinangalan sa Yangxian, ang lumang pangalan ng Yixing — isang modernong nilikhang tanyag na tsaa na kilala sa mala-pilak na balahibo at malinaw at eleganteng halimuyak.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Isang tsaang berde mula sa Mount Yangyan sa Linhai, Zhejiang, na kilala sa mga dahong hugis-kawit at mataas at pangmatagalang halimuyak ng murang dahon.",
+    "oneLine": "Isang tsaang berde mula sa Mount Yangyan sa Linhai, Zhejiang — na kilala sa mga dahong hugis-kawit at mataas at pangmatagalang halimuyak ng murang dahon.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yibin-zao": {
     "name": "Tsaang Maagang Tagsibol ng Yibin",
-    "oneLine": "Isang tsaang berde sa maagang tagsibol mula sa Yibin, Sichuan, na kilala sa pag-ani nang mas maaga kaysa ibang distrito at sa kasariwaan ng murang usbong.",
+    "oneLine": "Isang tsaang berde sa maagang tagsibol mula sa Yibin, Sichuan — na kilala sa pag-ani nang mas maaga kaysa ibang distrito at sa kasariwaan ng murang usbong.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Isang tuwid at bahagyang patag na tsaang berde mula sa Langxi, Anhui, na may malinis na sariwang halimuyak at malambot na bumabalik na tamis.",
+    "oneLine": "Isang tuwid at bahagyang patag na tsaang berde mula sa Langxi — Anhui, na may malinis na sariwang halimuyak at malambot na bumabalik na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Tsaang Ulap at Hamog ng Yingshan",
-    "oneLine": "Isang tsaang berde mula sa Yingshan sa katimugang dalisdis ng Dabie, na ginagawa bilang tuwid na usbong o manipis na kulot ayon sa grado.",
+    "oneLine": "Isang tsaang berde mula sa Yingshan sa katimugang dalisdis ng Dabie — na ginagawa bilang tuwid na usbong o manipis na kulot ayon sa grado.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Isang tsaang berde na hugis-karayom mula sa Yongchuan, Chongqing, na may tuwid at manipis na usbong at malinaw na tamis.",
+    "oneLine": "Isang tsaang berde na hugis-karayom mula sa Yongchuan — Chongqing, na may tuwid at manipis na usbong at malinaw na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Isang tsaang berde na hugis-butil mula sa Yongxi, Jingxian, Anhui, na mahigpit na binilog at may buo at nakapagpapapreskong lasa.",
+    "oneLine": "Isang tsaang berde na hugis-butil mula sa Yongxi, Jingxian — Anhui, na mahigpit na binilog at may buo at nakapagpapapreskong lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Berdeng Puting-Dahon ng Zheng'an (Guizhou)",
-    "oneLine": "Isang tsaang berde na puting-dahon mula sa Zheng'an, Guizhou: tinatawag na baicha ngunit ginagawa bilang tsaang berde, na may malambot na tamis.",
+    "oneLine": "Isang tsaang berde na puting-dahon mula sa Zheng'an, Guizhou — tinatawag na baicha ngunit ginagawa bilang tsaang berde, na may malambot na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Tsaang Silver Fir ng Zhaoping",
-    "oneLine": "Isang patag na tsaang berde mula sa Zhaoping, Guangxi, na murang luntian ang lumilitaw sa puting balahibo, na may malinis na halimuyak at pangmatagalang tamis.",
+    "oneLine": "Isang patag na tsaang berde mula sa Zhaoping, Guangxi — na murang luntian ang lumilitaw sa puting balahibo, na may malinis na halimuyak at pangmatagalang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-zhuji-majian": {
     "name": "Tsaa ng Zhuji Majian",
-    "oneLine": "Isang tsaang berde ng Zhejiang na hugis-espada na nilikha noong dekada 1990, na may halimuyak ng kastanyas, sariwang tamis, at epektong kagubatan sa ilalim ng tubig sa baso.",
+    "oneLine": "Isang tsaang berde ng Zhejiang na hugis-espada na nilikha noong dekada 1990 — na may halimuyak ng kastanyas, sariwang tamis, at epektong kagubatan sa ilalim ng tubig sa baso.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Isang maofeng na tsaang berde na binuo sa Meitan, Guizhou noong 1974, na may mala-pilak na balahibo, tuwid na usbong, at malinis na sariwang tamis.",
+    "oneLine": "Isang maofeng na tsaang berde na binuo sa Meitan, Guizhou noong 1974 — na may mala-pilak na balahibo, tuwid na usbong, at malinis na sariwang tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Isang maojian na tsaang berde mula sa Ziyang, Shaanxi, na tinutukoy ng lupang mayaman sa selenium, malalim na halimuyak ng kastanyas, at konsentrado ngunit hindi mapaklang lasa.",
+    "oneLine": "Isang maojian na tsaang berde mula sa Ziyang, Shaanxi — na tinutukoy ng lupang mayaman sa selenium, malalim na halimuyak ng kastanyas, at konsentrado ngunit hindi mapaklang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Isang maofeng na tsaang berde mula sa Fengming, Ya'an, Sichuan, na may mala-pilak na usbong, murang halimuyak ng kastanyas, at sariwa at masiglang lasa.",
+    "oneLine": "Isang maofeng na tsaang berde mula sa Fengming, Ya'an, Sichuan — na may mala-pilak na usbong, murang halimuyak ng kastanyas, at sariwa at masiglang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-emei-xueya": {
     "name": "Usbong-Niyebe ng Emei",
-    "oneLine": "Isang tsaang berde na usbong-niyebe mula sa usbong sa mataas na bundok ng Mount Emei, na kilala sa mala-pilak na balahibo at malinaw na tamis.",
+    "oneLine": "Isang tsaang berde na usbong-niyebe mula sa usbong sa mataas na bundok ng Mount Emei — na kilala sa mala-pilak na balahibo at malinaw na tamis.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Karayom-Pino ng Anhua",
-    "oneLine": "Isang tsaang berde na hugis-karayom na nilikha noong 1959 sa Anhua, isang distrito ng maitim na tsaa, na kilala sa tuwid na dahon at buo at matamis na lasa.",
+    "oneLine": "Isang tsaang berde na hugis-karayom na nilikha noong 1959 sa Anhua — isang distrito ng maitim na tsaa, na kilala sa tuwid na dahon at buo at matamis na lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 150 ml",
     "rounds": "3–4 na salin",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Oolong ng Beiyuan",
-    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Jian'ou, Fujian, na nagmana ng pangalan ng lugar ng Song Beiyuan na tsaang tributo, na may mahinahong pagkasangag at bilog na tamis.",
+    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Jian'ou, Fujian — na nagmana ng pangalan ng lugar ng Song Beiyuan na tsaang tributo, na may mahinahong pagkasangag at bilog na tamis.",
     "oxidation": "55%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Tsaa ng Changtai Tianzhuyan",
-    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Changtai, Fujian, na ipinangalan sa pangalan ng lugar na Tianzhuyan, na ginagawa sa mga anyo mula malinaw na bulaklak hanggang sinangag na lalim.",
+    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Changtai, Fujian — na ipinangalan sa pangalan ng lugar na Tianzhuyan, na ginagawa sa mga anyo mula malinaw na bulaklak hanggang sinangag na lalim.",
     "oxidation": "50%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-cuilan": {
     "name": "Oolong ng Cuilan",
-    "oneLine": "Isang Qingxin na oolong mula sa mataas na bundok ng Cuilan sa mas malawak na rehiyon ng Lishan sa Taiwan, na may malinaw na halimuyak ng orkidyas at bilog na tamis.",
+    "oneLine": "Isang Qingxin na oolong mula sa mataas na bundok ng Cuilan sa mas malawak na rehiyon ng Lishan sa Taiwan — na may malinaw na halimuyak ng orkidyas at bilog na tamis.",
     "oxidation": "20%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dabu": {
     "name": "Oolong ng Dabu",
-    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Dabu County, Meizhou, Guangdong, na may matatag na katawan, halimuyak ng hinog na prutas, at pangmatagalang tamis.",
+    "oneLine": "Isang oolong na may heograpikal na indikasyon mula sa Dabu County, Meizhou — Guangdong, na may matatag na katawan, halimuyak ng hinog na prutas, at pangmatagalang tamis.",
     "oxidation": "45%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "5–7 na salin",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Bairuixiang Dancong",
-    "oneLine": "Isang bihirang uri ng halimuyak ng Phoenix dancong, na kilala sa matamis na halimuyak ng puting bulaklak na inihahalintulad sa daphne at malinaw na tamis.",
+    "oneLine": "Isang bihirang uri ng halimuyak ng Phoenix dancong — na kilala sa matamis na halimuyak ng puting bulaklak na inihahalintulad sa daphne at malinaw na tamis.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Tsaa ng Huizhou Yan",
-    "oneLine": "Isang oolong na estilong rock tea na ginawa mula sa mga kultibar ng Wuyi sa Huidong, Guangdong, na may halimuyak ng pagkasangag at matatag na balangkas.",
+    "oneLine": "Isang oolong na estilong rock tea na ginawa mula sa mga kultibar ng Wuyi sa Huidong — Guangdong, na may halimuyak ng pagkasangag at matatag na balangkas.",
     "oxidation": "50%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Isang tsaang kultibar ng Fujian na pinagkrus mula sa Tieguanyin at Huangdan, na kilala sa maliwanag na bulaklak at ginintuang likido.",
+    "oneLine": "Isang tsaang kultibar ng Fujian na pinagkrus mula sa Tieguanyin at Huangdan — na kilala sa maliwanag na bulaklak at ginintuang likido.",
     "oxidation": "30%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "6–8 na salin",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-longzhou": {
     "name": "Oolong ng Longzhou",
-    "oneLine": "Isang modernong rehiyonal na oolong na ginawa mula sa Jin Xuan sa Longzhou, Guangxi, na may malambot na bulaklak at bilog na tamis.",
+    "oneLine": "Isang modernong rehiyonal na oolong na ginawa mula sa Jin Xuan sa Longzhou — Guangxi, na may malambot na bulaklak at bilog na tamis.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa gaiwan",
     "rounds": "5–7 na salin",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Isang oolong na may pampublikong tatak mula sa tanawin ng tulou sa Nanjing, Fujian, na nakasentro sa mabangong cultivar na Dangui.",
+    "oneLine": "Isang oolong na may pampublikong tatak mula sa tanawin ng tulou sa Nanjing — Fujian, na nakasentro sa mabangong cultivar na Dangui.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "5–7 na pagbabad",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (Oolong na Bato ng Wuyi)",
-    "oneLine": "Ang Shi Ru, isang pinangalanang palumpong ng Wuyi na may malambot at bilugang tekstura at mahabang bumabalik na tamis sa ibabaw ng inihaw na balangkas.",
+    "oneLine": "Ang Shi Ru — isang pinangalanang palumpong ng Wuyi na may malambot at bilugang tekstura at mahabang bumabalik na tamis sa ibabaw ng inihaw na balangkas.",
     "oxidation": "55%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Shaxian Hongbian Cha",
-    "oneLine": "Isang makasaysayang oolong mula sa Shaxian, Fujian, na kilala sa pulang gilid ng dahon at mabangong bulaklak, prutas at pulot.",
+    "oneLine": "Isang makasaysayang oolong mula sa Shaxian, Fujian — na kilala sa pulang gilid ng dahon at mabangong bulaklak, prutas at pulot.",
     "oxidation": "35%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "5–7 na pagbabad",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-tengchong": {
     "name": "Tengchong Oolong",
-    "oneLine": "Isang oolong mula sa bulkanikong kabundukan ng Tengchong, Yunnan, na nagpapatong ng mga bulaklak ng Qingxin sa mayamang tamis at katawan.",
+    "oneLine": "Isang oolong mula sa bulkanikong kabundukan ng Tengchong — Yunnan, na nagpapatong ng mga bulaklak ng Qingxin sa mayamang tamis at katawan.",
     "oxidation": "45%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "5–7 na pagbabad",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-xiyan": {
     "name": "Xiyan Oolong",
-    "oneLine": "Isang panrehiyong oolong mula sa Mount Xiyan, Fenglang, Dabu, Guangdong, na may bango ng bulaklak at pulot, banayad na tamis at bumabalik na tamis.",
+    "oneLine": "Isang panrehiyong oolong mula sa Mount Xiyan, Fenglang, Dabu — Guangdong, na may bango ng bulaklak at pulot, banayad na tamis at bumabalik na tamis.",
     "oxidation": "45%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Yanping Oolong",
-    "oneLine": "Isang oolong mula sa Yanping, Nanping, Fujian, na dala ang pangalan ng tsaang handog, na may mayamang tamis at tibay sa mga pagbabad.",
+    "oneLine": "Isang oolong mula sa Yanping, Nanping, Fujian — na dala ang pangalan ng tsaang handog, na may mayamang tamis at tibay sa mga pagbabad.",
     "oxidation": "50%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Yulanxiang Dancong",
-    "oneLine": "Isang uri ng bango ng Fenghuang Dancong na may malinaw na amoy bulaklak na tulad ng magnolia, tamis na pulot at mahabang pagtatapos.",
+    "oneLine": "Isang uri ng bango ng Fenghuang Dancong na may malinaw na amoy bulaklak na tulad ng magnolia — tamis na pulot at mahabang pagtatapos.",
     "oxidation": "35%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Yongfu Oolong",
-    "oneLine": "Isang malinaw at mabangong bulaklak na oolong na ginawa sa estilo ng mataas na bundok ng Taiwan sa matataas na hardin ng Yongfu, Zhangping, Fujian.",
+    "oneLine": "Isang malinaw at mabangong bulaklak na oolong na ginawa sa estilo ng mataas na bundok ng Taiwan sa matataas na hardin ng Yongfu — Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Zhao'an Baxian",
-    "oneLine": "Isang oolong ng Minnan mula sa cultivar na Baxian na pinalaki sa Zhao'an, na may mataas at malinaw na bango ng cultivar at mabilis na bumabalik na tamis.",
+    "oneLine": "Isang oolong ng Minnan mula sa cultivar na Baxian na pinalaki sa Zhao'an — na may mataas at malinaw na bango ng cultivar at mabilis na bumabalik na tamis.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Zhengzhai Tea",
-    "oneLine": "Isang panrehiyong oolong mula sa Xianyou, Fujian, na ipinasa sa ilalim ng pangalan ng angkang Zheng, na may malinaw na likido at banayad na kumakalat na bango.",
+    "oneLine": "Isang panrehiyong oolong mula sa Xianyou, Fujian — na ipinasa sa ilalim ng pangalan ng angkang Zheng, na may malinaw na likido at banayad na kumakalat na bango.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou Liuxiang",
-    "oneLine": "Isang tradisyonal na oolong ng Minnan na kinukumpleto sa pamamagitan ng paghahalo at pagpipino sa Zhangzhou Tea Factory, na may amoy bulaklak na mahabang dumadaloy sa ilalim ng pag-ihaw.",
+    "oneLine": "Isang tradisyonal na oolong ng Minnan na kinukumpleto sa pamamagitan ng paghahalo at pagpipino sa Zhangzhou Tea Factory — na may amoy bulaklak na mahabang dumadaloy sa ilalim ng pag-ihaw.",
     "oxidation": "35%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou Sezhong",
-    "oneLine": "Isang oolong ng timog Fujian na hinahalo mula sa ilang cultivar para sa balanse at pagkakapare-pareho, na may mga bulaklak at pag-ihaw sa ibabaw ng bilog na tamis.",
+    "oneLine": "Isang oolong ng timog Fujian na hinahalo mula sa ilang cultivar para sa balanse at pagkakapare-pareho — na may mga bulaklak at pag-ihaw sa ibabaw ng bilog na tamis.",
     "oxidation": "45%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou Yizhichun",
-    "oneLine": "Isang oolong ng Minnan na kinukumpleto sa pamamagitan ng paghahalo sa Zhangzhou Tea Factory, na may malinaw na amoy bulaklak at kasariwaan ng tsaang tagsibol.",
+    "oneLine": "Isang oolong ng Minnan na kinukumpleto sa pamamagitan ng paghahalo sa Zhangzhou Tea Factory — na may malinaw na amoy bulaklak at kasariwaan ng tsaang tagsibol.",
     "oxidation": "30%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-aijiao": {
     "name": "Aijiao Oolong",
-    "oneLine": "Isang oolong mula sa luma at mababang tumutubong cultivar ng hilagang Fujian, na may bango ng bulaklak at prutas at makapal na tamis.",
+    "oneLine": "Isang oolong mula sa luma at mababang tumutubong cultivar ng hilagang Fujian — na may bango ng bulaklak at prutas at makapal na tamis.",
     "oxidation": "40%",
     "ratioNote": "5 g sa 110 ml sa isang gaiwan",
     "rounds": "6–8 na pagbabad",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES No.23)",
-    "oneLine": "Isang cultivar ng itim na tsaa na maliit ang dahon na pinalaki sa Taiwan mula sa binhing Qimen, na may bango ng bulaklak at prutas at maliwanag na kahel-pulang likido.",
+    "oneLine": "Isang cultivar ng itim na tsaa na maliit ang dahon na pinalaki sa Taiwan mula sa binhing Qimen — na may bango ng bulaklak at prutas at maliwanag na kahel-pulang likido.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Itim na tsaa mula sa Xinyang, tahanan ng berdeng tsaang Maojian, na may malinaw na bango ng bulaklak at makinis na tamis.",
+    "oneLine": "Itim na tsaa mula sa Xinyang, tahanan ng berdeng tsaang Maojian — na may malinaw na bango ng bulaklak at makinis na tamis.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong No.1",
-    "oneLine": "Isang cultivar ng itim na tsaa na may lahing Assam mula sa Yingde, Guangdong, isang matatag at buong tasa na may angat ng bulaklak.",
+    "oneLine": "Isang cultivar ng itim na tsaa na may lahing Assam mula sa Yingde — Guangdong, isang matatag at buong tasa na may angat ng bulaklak.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong No.9",
-    "oneLine": "Ang pangunahing cultivar na malaki ang dahon ng itim na tsaa ng Yingde, na may ginintuang usbong at tamis ng pulot.",
+    "oneLine": "Ang pangunahing cultivar na malaki ang dahon ng itim na tsaa ng Yingde — na may ginintuang usbong at tamis ng pulot.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na pagbabad",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataTl = (function () {
   },
   "white-baijian": {
     "name": "Puting Tsaa na Baijian",
-    "oneLine": "Isang puting tsaa mula sa malalaking iisang usbong ng Jinggu Dabai ng Yunnan, na may matulis na dulo na may puting himulmol at malinaw na tamis.",
+    "oneLine": "Isang puting tsaa mula sa malalaking iisang usbong ng Jinggu Dabai ng Yunnan — na may matulis na dulo na may puting himulmol at malinaw na tamis.",
     "oxidation": "5%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 na pagbabad",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataTl = (function () {
   },
   "yellow-dayeqing": {
     "name": "Dilaw na Tsaa na Dayeqing",
-    "oneLine": "Isang dilaw na tsaa na malaki ang dahon ng Guangdong, na pinadilaw hanggang ginintuang likido na may inihaw na lutong butil at malambot na tamis.",
+    "oneLine": "Isang dilaw na tsaa na malaki ang dahon ng Guangdong — na pinadilaw hanggang ginintuang likido na may inihaw na lutong butil at malambot na tamis.",
     "oxidation": "15%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 na pagbabad",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Hubei Qingzhuan na Tsaa na Ladrilyo",
-    "oneLine": "Qingzhuan na tsaang ladrilyo mula Hubei, pinisil mula sa lao qing cha, na may amoy-inihaw, mabigat na katawan at tahimik na tamis.",
+    "oneLine": "Qingzhuan na tsaang ladrilyo mula Hubei, pinisil mula sa lao qing cha — na may amoy-inihaw, mabigat na katawan at tahimik na tamis.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 200 ml",
     "rounds": "5–7 na timpla",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-jietan-hei": {
     "name": "Jietan na Madilim na Tsaa",
-    "oneLine": "Isang madilim na tsaa na pile-fermented mula sa dahon sa paligid ng Jietan sa Yuanling, Hunan, nakasentro sa amoy-luma, makahoy na tamis na parang jujube at makapal na katawan.",
+    "oneLine": "Isang madilim na tsaa na pile-fermented mula sa dahon sa paligid ng Jietan sa Yuanling — Hunan, nakasentro sa amoy-luma, makahoy na tamis na parang jujube at makapal na katawan.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 200 ml",
     "rounds": "5–7 na timpla",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-pukeng": {
     "name": "Pukeng na Madilim na Tsaa",
-    "oneLine": "Isang madilim na tsaa mula sa paligid ng Pukeng Village, Shitan Town, Qingyuan, Guangdong, na ang muling pagpapasingaw at pile fermentation ay nagbibigay ng malinaw na tamis at amoy-luma.",
+    "oneLine": "Isang madilim na tsaa mula sa paligid ng Pukeng Village, Shitan Town, Qingyuan — Guangdong, na ang muling pagpapasingaw at pile fermentation ay nagbibigay ng malinaw na tamis at amoy-luma.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 200 ml",
     "rounds": "5–7 na timpla",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-sheqian": {
     "name": "Sheqian na Madilim na Tsaa ng Maagang Tagsibol",
-    "oneLine": "Dahon ng maagang tagsibol na pinimitas bago ang araw ng she sa tagsibol at ginawa sa paraan ng madilim na tsaa, pinananatili ang linaw ng batang dahon sa ilalim ng lambot ng fermentasyon.",
+    "oneLine": "Dahon ng maagang tagsibol na pinimitas bago ang araw ng she sa tagsibol at ginawa sa paraan ng madilim na tsaa — pinananatili ang linaw ng batang dahon sa ilalim ng lambot ng fermentasyon.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 200 ml",
     "rounds": "5–7 na timpla",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-bianzi": {
     "name": "Tirintas na Pu'er Tea",
-    "oneLine": "Dahon ng pu'er na nilala bilang tirintas; nakasalalay ang lasa hindi sa hugis kundi sa kung hilaw o hinog ang batayang dahon.",
+    "oneLine": "Dahon ng pu'er na nilala bilang tirintas — nakasalalay ang lasa hindi sa hugis kundi sa kung hilaw o hinog ang batayang dahon.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 110 ml",
     "rounds": "6–8 na timpla",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-bazi": {
     "name": "Bungkos na Pu'er Tea",
-    "oneLine": "Dahon ng pu'er na tinali bilang mga bungkos; nakasalalay ang lasa hindi sa hugis kundi sa kung hilaw o hinog ang batayang dahon.",
+    "oneLine": "Dahon ng pu'er na tinali bilang mga bungkos — nakasalalay ang lasa hindi sa hugis kundi sa kung hilaw o hinog ang batayang dahon.",
     "oxidation": "Post-fermented",
     "ratioNote": "5 g sa 110 ml",
     "rounds": "6–8 na timpla",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-dahonggan": {
     "name": "Dahonggan na Citrus Pu'er",
-    "oneLine": "Citrus pu'er na nakalagay sa hinog na pulang balat ng mandarin, pinapatong ang matamis na amoy-balat sa bilog na tamis ng hinog na pu'er.",
+    "oneLine": "Citrus pu'er na nakalagay sa hinog na pulang balat ng mandarin — pinapatong ang matamis na amoy-balat sa bilog na tamis ng hinog na pu'er.",
     "oxidation": "Post-fermented",
     "ratioNote": "8 g sa 200 ml",
     "rounds": "5–7 na timpla",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-jingua-gong": {
     "name": "Jingua Gong na Pu'er na Hugis-Melon",
-    "oneLine": "Pu'er ng Yunnan na pinisil bilang hugis-melon, ginagawa sa parehong hilaw at hinog na bersyon na may napakaibang likido at pakla.",
+    "oneLine": "Pu'er ng Yunnan na pinisil bilang hugis-melon — ginagawa sa parehong hilaw at hinog na bersyon na may napakaibang likido at pakla.",
     "oxidation": "Post-fermented",
     "ratioNote": "7 g sa 100 ml",
     "rounds": "6–8 na timpla",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-suiyinzi": {
     "name": "Suiyinzi na Nuggets ng Hinog na Pu'er",
-    "oneLine": "Maliliit na tinabas na bukol na nabuo sa pile fermentation ng hinog na pu'er, nagbibigay ng madilim na likido at tamis na parang jujube na mabagal bumuka.",
+    "oneLine": "Maliliit na tinabas na bukol na nabuo sa pile fermentation ng hinog na pu'er — nagbibigay ng madilim na likido at tamis na parang jujube na mabagal bumuka.",
     "oxidation": "Post-fermented",
     "ratioNote": "7 g sa 100 ml",
     "rounds": "6–8 na timpla",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Isang mabangong tsaa na nagdadala ng mayamang pabango ng puting champaca sa berdeng tsaa, na may creamy at matamis na bulaklak sa ibabaw ng malinaw na likido.",
+    "oneLine": "Isang mabangong tsaa na nagdadala ng mayamang pabango ng puting champaca sa berdeng tsaa — na may creamy at matamis na bulaklak sa ibabaw ng malinaw na likido.",
     "oxidation": "0% (batayang berdeng tsaa)",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3 na timpla",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-lily": {
     "name": "Tsaa ng Bulaklak ng Lily",
-    "oneLine": "Isang inumin mula sa pinatuyong talulot ng lily, na minarkahan ng banayad na amoy-bulaklak at malambot na tamis.",
+    "oneLine": "Isang inumin mula sa pinatuyong talulot ng lily — na minarkahan ng banayad na amoy-bulaklak at malambot na tamis.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Isang herbal na inuming walang caffeine mula sa pinatuyong bulaklak ng bitter orange, maliwanag at malinaw na may banayad na pait na nagiging tamis.",
+    "oneLine": "Isang herbal na inuming walang caffeine mula sa pinatuyong bulaklak ng bitter orange — maliwanag at malinaw na may banayad na pait na nagiging tamis.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3 na timpla",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-azalea": {
     "name": "Tsaa ng Bulaklak ng Azalea",
-    "oneLine": "Isang tsaang bulaklak ng tagsibol mula sa pinatuyong nakakain na azalea, na minarkahan ng maputlang rosas na likido at banayad na amoy-bulaklak.",
+    "oneLine": "Isang tsaang bulaklak ng tagsibol mula sa pinatuyong nakakain na azalea — na minarkahan ng maputlang rosas na likido at banayad na amoy-bulaklak.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-senna": {
     "name": "Tsaa ng Dahon ng Senna",
-    "oneLine": "Isang materyal na panggamot mula sa pinatuyong maliliit na dahon ng senna; huwag itong inumin bilang pang-araw-araw na inumin at tingnan muna ang mga babala.",
+    "oneLine": "Isang materyal na panggamot mula sa pinatuyong maliliit na dahon ng senna — huwag itong inumin bilang pang-araw-araw na inumin at tingnan muna ang mga babala.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 250 ml",
     "rounds": "1 timpla (kapag kailangan lamang)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Hongqiaomei na Tsaa ng Bulaklak",
-    "oneLine": "Pinatuyong maliliit na rosas na ulo ng bulaklak na tinatamasa para sa kulay at anyo; hindi pare-pareho ang pagpapatunay ng siyentipikong pangalan.",
+    "oneLine": "Pinatuyong maliliit na rosas na ulo ng bulaklak na tinatamasa para sa kulay at anyo — hindi pare-pareho ang pagpapatunay ng siyentipikong pangalan.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-jiaogulan": {
     "name": "Jiaogulan Tea",
-    "oneLine": "Isang pamalit na tsaa mula sa pinatuyong dahon at tangkay ng jiaogulan, na minarkahan ng tamis na umiikot sa likod ng mahinang pait.",
+    "oneLine": "Isang pamalit na tsaa mula sa pinatuyong dahon at tangkay ng jiaogulan — na minarkahan ng tamis na umiikot sa likod ng mahinang pait.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-honeysuckle": {
     "name": "Tsaa ng Bulaklak ng Honeysuckle",
-    "oneLine": "Pinatuyong usbong ng honeysuckle, na minarkahan ng amoy-bulaklak na parang pulot at magaan na pait.",
+    "oneLine": "Pinatuyong usbong ng honeysuckle — na minarkahan ng amoy-bulaklak na parang pulot at magaan na pait.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-calendula": {
     "name": "Tsaa ng Bulaklak ng Calendula",
-    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong talulot ng calendula, na minarkahan ng gintong likido at magaan na pait.",
+    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong talulot ng calendula — na minarkahan ng gintong likido at magaan na pait.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-carnation": {
     "name": "Tsaa ng Bulaklak ng Carnation",
-    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong nakakain na talulot ng carnation, na minarkahan ng maputlang rosas na likido at banayad na amoy.",
+    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong nakakain na talulot ng carnation — na minarkahan ng maputlang rosas na likido at banayad na amoy.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-kuding": {
     "name": "Kuding Tea",
-    "oneLine": "Isang pamalit na dahon na may malakas na pait at tamis sa likod, ibinababad nang kaunti at maikli.",
+    "oneLine": "Isang pamalit na dahon na may malakas na pait at tamis sa likod — ibinababad nang kaunti at maikli.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "2 g sa 250 ml",
     "rounds": "3 na timpla",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Tsaa ng Plumule ng Lotus",
-    "oneLine": "Isang pamalit na tsaa mula sa pinatuyong berdeng plumule ng lotus, na minarkahan ng malinaw na pait at tamis sa likod.",
+    "oneLine": "Isang pamalit na tsaa mula sa pinatuyong berdeng plumule ng lotus — na minarkahan ng malinaw na pait at tamis sa likod.",
     "oxidation": "Hindi naaangkop (herbal)",
     "ratioNote": "1 g sa 200 ml",
     "rounds": "2–3 na timpla",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-luobuma": {
     "name": "Luobuma Tea",
-    "oneLine": "Isang pamalit na dahon ng luobuma mula sa rehiyon ng Xinjiang, na minarkahan ng berdeng amoy at payak na mahinang tamis.",
+    "oneLine": "Isang pamalit na dahon ng luobuma mula sa rehiyon ng Xinjiang — na minarkahan ng berdeng amoy at payak na mahinang tamis.",
     "oxidation": "Hindi naaangkop (herbal na inumin)",
     "ratioNote": "3 g sa 300 ml",
     "rounds": "2–3 na timpla",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-peony-flower": {
     "name": "Tsaa ng Bulaklak ng Peony",
-    "oneLine": "Isang tsaang bulaklak mula sa buong pinatuyong peony, na minarkahan ng amoy na parang pulot at malinaw na tamis.",
+    "oneLine": "Isang tsaang bulaklak mula sa buong pinatuyong peony — na minarkahan ng amoy na parang pulot at malinaw na tamis.",
     "oxidation": "Hindi naaangkop (herbal na inumin)",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2–3 na timpla",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-lemon-slice": {
     "name": "Tsaa ng Pinatuyong Lemon",
-    "oneLine": "Isang inumin mula sa manipis na pinatuyong hiwa ng lemon, na minarkahan ng asim at amoy-balat.",
+    "oneLine": "Isang inumin mula sa manipis na pinatuyong hiwa ng lemon — na minarkahan ng asim at amoy-balat.",
     "oxidation": "Hindi naaangkop (herbal na inumin)",
     "ratioNote": "5 g (humigit-kumulang 2 hiwa) sa 300 ml",
     "rounds": "2–3 na timpla",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-apple-blossom": {
     "name": "Tsaa ng Bulaklak ng Mansanas",
-    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong usbong ng mansanas sa tagsibol, na minarkahan ng banayad na amoy at tamis na parang mansanas.",
+    "oneLine": "Isang tsaang bulaklak mula sa pinatuyong usbong ng mansanas sa tagsibol — na minarkahan ng banayad na amoy at tamis na parang mansanas.",
     "oxidation": "Hindi naaangkop (herbal na inumin)",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2–3 na timpla",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-hawthorn": {
     "name": "Tsaa ng Hawthorn",
-    "oneLine": "Pamalit na tsaa mula sa pinatuyong bunga ng hawthorn na pinakuluan, na kilala sa matamis-maasim na pulang lasa.",
+    "oneLine": "Pamalit na tsaa mula sa pinatuyong bunga ng hawthorn na pinakuluan — na kilala sa matamis-maasim na pulang lasa.",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "10 g sa 500 ml",
     "rounds": "2 pagbabad",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Inasnang olibo na binalot sa chenpi ng Xinhui at pinatanda, na kilala sa maalat-maasim na bango ng sitrus.",
+    "oneLine": "Inasnang olibo na binalot sa chenpi ng Xinhui at pinatanda — na kilala sa maalat-maasim na bango ng sitrus.",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "1 piraso (mga 8 g) sa 800 ml",
     "rounds": "2 pagbabad",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Tsaa ng Bulaklak ng Sanqi",
-    "oneLine": "Pamalit na tsaa mula sa pinatuyong usbong ng sanqi ng Yunnan, na kilala sa bangong tulad ng ginseng at tamis sa likod ng pait.",
+    "oneLine": "Pamalit na tsaa mula sa pinatuyong usbong ng sanqi ng Yunnan — na kilala sa bangong tulad ng ginseng at tamis sa likod ng pait.",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2–3 pagbabad",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-peach-blossom": {
     "name": "Tsaa ng Bulaklak ng Melokoton",
-    "oneLine": "Tsaa ng bulaklak mula sa pinatuyong maputlang-rosas na bulaklak ng melokoton, na kilala sa banayad na bango ng tagsibol at simpleng lasa.",
+    "oneLine": "Tsaa ng bulaklak mula sa pinatuyong maputlang-rosas na bulaklak ng melokoton — na kilala sa banayad na bango ng tagsibol at simpleng lasa.",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2–3 pagbabad",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Chenpi ng Xinhui",
-    "oneLine": "Balat ng dalanghita na pinatuyo at pinatanda nang matagal, na kilala sa konsentradong bango ng sitrus ng balat ng chazhi-gan ng Xinhui.",
+    "oneLine": "Balat ng dalanghita na pinatuyo at pinatanda nang matagal — na kilala sa konsentradong bango ng sitrus ng balat ng chazhi-gan ng Xinhui.",
     "oxidation": "Hindi naaangkop (sangkap / halamang inumin)",
     "ratioNote": "3 g (isang piraso) sa 500 ml",
     "rounds": "2 pagbabad",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-china-rose": {
     "name": "Tsaa ng Rosas ng Tsina",
-    "oneLine": "Pinatuyong usbong ng rosas ng Tsina (Rosa chinensis), isang rosas na paulit-ulit namumulaklak, na nagbibigay ng malinaw na bango ng rosas na may banayad na tamis at bahagyang pait.",
+    "oneLine": "Pinatuyong usbong ng rosas ng Tsina (Rosa chinensis), isang rosas na paulit-ulit namumulaklak — na nagbibigay ng malinaw na bango ng rosas na may banayad na tamis at bahagyang pait.",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "3 g sa 300 ml",
     "rounds": "2–3 pagbabad",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Tsaa ng Dahon ng Kawayan",
-    "oneLine": "Pinatuyong murang dahon ng kawayan, inuming walang caffeine na may berde at madamong bango at malinaw at banayad na tamis. Ibang halaman ito kaysa nakapagpapagaling na danzhuye (Lophatherum).",
+    "oneLine": "Pinatuyong murang dahon ng kawayan, inuming walang caffeine na may berde at madamong bango at malinaw at banayad na tamis — Ibang halaman ito kaysa nakapagpapagaling na danzhuye (Lophatherum).",
     "oxidation": "Hindi naaangkop (halamang inumin)",
     "ratioNote": "3 g sa 300 ml",
     "rounds": "2–3 pagbabad",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-zhulanhua": {
     "name": "Tsaa ng Bulaklak ng Zhulan",
-    "oneLine": "Berdeng tsaa ng Shexian na binanguhan ng bulaklak ng zhulan, eleganteng maliliit na dilaw na bulaklak sa ibabaw ng malinaw na berdeng lasa.",
+    "oneLine": "Berdeng tsaa ng Shexian na binanguhan ng bulaklak ng zhulan — eleganteng maliliit na dilaw na bulaklak sa ibabaw ng malinaw na berdeng lasa.",
     "oxidation": "0% (base na berdeng tsaa)",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-malawi": {
     "name": "Itim na Tsaa ng Malawi",
-    "oneLine": "Itim na tsaa mula sa pinakamatandang patuloy na gumaganang komersyal na industriya ng tsaa ng Aprika, malalim ang likido at masigla ang lakas.",
+    "oneLine": "Itim na tsaa mula sa pinakamatandang patuloy na gumaganang komersyal na industriya ng tsaa ng Aprika — malalim ang likido at masigla ang lakas.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "1–2 pagbabad",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-java": {
     "name": "Itim na Tsaa ng Java",
-    "oneLine": "Orthodox na itim na tsaa mula sa kabundukan ng Priangan sa Kanlurang Java, na may malt at pinatuyong prutas sa ibabaw ng malinis na kasiglahan.",
+    "oneLine": "Orthodox na itim na tsaa mula sa kabundukan ng Priangan sa Kanlurang Java — na may malt at pinatuyong prutas sa ibabaw ng malinis na kasiglahan.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Cultivar ng oolong mula sa Luoyan, Anxi; ang kinatawang tsaa na ginawa mula rito ay Huang Jin Gui.",
+    "oneLine": "Cultivar ng oolong mula sa Luoyan, Anxi — ang kinatawang tsaa na ginawa mula rito ay Huang Jin Gui.",
     "oxidation": "mga 35%",
     "ratioNote": "7 g sa 110 ml na gaiwan",
     "rounds": "6 pagbabad",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Katutubong cultivar ng Taiwan, magulang na pollen ng Jin Xuan at magulang na binhi ng Cuiyu, sa ugat ng pagpaparami ng oolong ng Taiwan.",
+    "oneLine": "Katutubong cultivar ng Taiwan — magulang na pollen ng Jin Xuan at magulang na binhi ng Cuiyu, sa ugat ng pagpaparami ng oolong ng Taiwan.",
     "oxidation": "mga 25%",
     "ratioNote": "5 g sa 150 ml",
     "rounds": "5 pagbabad",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-peach-oolong": {
     "name": "Oolong ng Melokoton",
-    "oneLine": "Oolong ng Taiwan na binanguhan ng melokoton at hinaluan ng pinatuyong piraso ng melokoton, hinog na tamis ng puting melokoton na kumakalat sa ibabaw ng magaan na bulaklak.",
+    "oneLine": "Oolong ng Taiwan na binanguhan ng melokoton at hinaluan ng pinatuyong piraso ng melokoton — hinog na tamis ng puting melokoton na kumakalat sa ibabaw ng magaan na bulaklak.",
     "oxidation": "mga 20–40% (depende sa base)",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3–4 pagbabad",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataTl = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Yuzu Pu'er",
-    "oneLine": "Hinog na pu'er na binanguhan ng balat ng yuzu, ang mapait-matamis at maliwanag na pabango nito na nakapatong sa tamis ng hinog na tsaa.",
+    "oneLine": "Hinog na pu'er na binanguhan ng balat ng yuzu — ang mapait-matamis at maliwanag na pabango nito na nakapatong sa tamis ng hinog na tsaa.",
     "oxidation": "Pagkatapos ng fermentasyon · hinog",
     "ratioNote": "5 g sa 200 ml, isang banlaw",
     "rounds": "6–8 pagbabad",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-azores": {
     "name": "Itim na Tsaa ng Azores",
-    "oneLine": "Itim na tsaa mula sa São Miguel, bulkanikong isla sa Atlantiko, na may malinaw na likido at malambot na tamis ng malt.",
+    "oneLine": "Itim na tsaa mula sa São Miguel, bulkanikong isla sa Atlantiko — na may malinaw na likido at malambot na tamis ng malt.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-krasnodar": {
     "name": "Itim na Tsaa ng Krasnodar",
-    "oneLine": "Itim na tsaa mula sa distrito ng Sochi sa Dagat na Itim, na may malalim na likido, masarap na bango ng malt at malinaw na pakla.",
+    "oneLine": "Itim na tsaa mula sa distrito ng Sochi sa Dagat na Itim — na may malalim na likido, masarap na bango ng malt at malinaw na pakla.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-lankaran": {
     "name": "Itim na Tsaa ng Lankaran",
-    "oneLine": "Itim na tsaa mula sa Lankaran sa baybayin ng Caspian, na may malalim na likido, tamis ng malt at matatag na katawan.",
+    "oneLine": "Itim na tsaa mula sa Lankaran sa baybayin ng Caspian — na may malalim na likido, tamis ng malt at matatag na katawan.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black-charleston": {
     "name": "Itim na Tsaa ng Charleston",
-    "oneLine": "Itim na tsaa na itinanim sa Isla ng Wadmalaw sa Estados Unidos, na may malinaw na likido at malambot na tamis ng malt.",
+    "oneLine": "Itim na tsaa na itinanim sa Isla ng Wadmalaw sa Estados Unidos — na may malinaw na likido at malambot na tamis ng malt.",
     "oxidation": "100%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataTl = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Inumin mula sa pinatuyong balat at sapal ng bunga ng kape, maasim at matamis tulad ng pasas at gumamela.",
+    "oneLine": "Inumin mula sa pinatuyong balat at sapal ng bunga ng kape — maasim at matamis tulad ng pasas at gumamela.",
     "oxidation": "Walang oksihenasyon · mababang caffeine",
     "ratioNote": "5 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-dandelion": {
     "name": "Tsaa ng Dandelion",
-    "oneLine": "Inihaw na ugat ng dandelion o pinatuyong dahon na ibinabad, masarap na bango ng inihaw at pait.",
+    "oneLine": "Inihaw na ugat ng dandelion o pinatuyong dahon na ibinabad — masarap na bango ng inihaw at pait.",
     "oxidation": "Walang oksihenasyon · walang caffeine",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-mogwa": {
     "name": "Tsaa ng Quince",
-    "oneLine": "Inumin ng Korea sa taglamig mula sa quince na inimbak sa pulot o asukal, tinunaw nang mainit; malakas na bango, matamis-maasim.",
+    "oneLine": "Inumin ng Korea sa taglamig mula sa quince na inimbak sa pulot o asukal, tinunaw nang mainit — malakas na bango, matamis-maasim.",
     "oxidation": "Walang oksihenasyon · walang caffeine",
     "ratioNote": "2 tbsp syrup sa 200 ml",
     "rounds": "1 paghahain",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-pine": {
     "name": "Tsaa ng Dahon ng Pino",
-    "oneLine": "Pinatuyong usbong ng pino na ibinabad, malinaw na bango ng pino at simpleng lasa.",
+    "oneLine": "Pinatuyong usbong ng pino na ibinabad — malinaw na bango ng pino at simpleng lasa.",
     "oxidation": "Walang oksihenasyon · walang caffeine",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Tsaa ng tangkay ng Hapon mula sa tangkay ng gyokuro at pinong sencha, matamis at malambot na masarap na may kaunting pait.",
+    "oneLine": "Tsaa ng tangkay ng Hapon mula sa tangkay ng gyokuro at pinong sencha — matamis at malambot na masarap na may kaunting pait.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Madilim na tsaa mula sa Asahi, Toyama, na fermented ng amag mula sa dahon ng tag-init, pagkatapos ay pinakuluan at hinalo hanggang bumula.",
+    "oneLine": "Madilim na tsaa mula sa Asahi, Toyama — na fermented ng amag mula sa dahon ng tag-init, pagkatapos ay pinakuluan at hinalo hanggang bumula.",
     "oxidation": "Pagkatapos ng fermentasyon",
     "ratioNote": "5 g sa 300 ml",
     "rounds": "2 paghahain",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataTl = (function () {
   },
   "green-sayama": {
     "name": "Tsaa ng Sayama",
-    "oneLine": "Sencha mula sa makapal na dahon sa timog-kanlurang Saitama, na kilala sa malakas na panghuling pag-iihaw at masiglang lasa.",
+    "oneLine": "Sencha mula sa makapal na dahon sa timog-kanlurang Saitama — na kilala sa malakas na panghuling pag-iihaw at masiglang lasa.",
     "oxidation": "0%",
     "ratioNote": "3 g sa 200 ml",
     "rounds": "2–3 pagbabad",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-geranium": {
     "name": "Geranium",
-    "oneLine": "Ibinabad na dahon ng mabangong geranium, rosas, lemon at halamang kasariwaan; hindi tunay na Geranium.",
+    "oneLine": "Ibinabad na dahon ng mabangong geranium, rosas, lemon at halamang kasariwaan — hindi tunay na Geranium.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g (2–3 dahon) sa 200 ml",
     "rounds": "2 pagbabad",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Tutong na kanin sa palayok na pinakuluan bilang inumin, linamnam ng tostadong kanin at banayad na tamis.",
+    "oneLine": "Tutong na kanin sa palayok na pinakuluan bilang inumin — linamnam ng tostadong kanin at banayad na tamis.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "30 g nurungji sa 500 ml",
     "rounds": "2 pagbabad",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-angelica": {
     "name": "Angelica",
-    "oneLine": "Pinakuluang ugat ng angelica, matamis at maanghang na halamang bango; kailangan ang pagkakaiba ng espesye.",
+    "oneLine": "Pinakuluang ugat ng angelica, matamis at maanghang na halamang bango — kailangan ang pagkakaiba ng espesye.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "5 g sa 500 ml",
     "rounds": "2 pagbabad",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-camellia": {
     "name": "Camellia",
-    "oneLine": "Ibinabad na pinatuyong bulaklak ng camellia, maputlang rosas na likido at banayad na bango ng bulaklak; hindi dahon-tsaa.",
+    "oneLine": "Ibinabad na pinatuyong bulaklak ng camellia, maputlang rosas na likido at banayad na bango ng bulaklak — hindi dahon-tsaa.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g (2–3 bulaklak) sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-magnolia": {
     "name": "Magnolia",
-    "oneLine": "Ibinabad na pinatuyong usbong ng magnolia, maanghang at malamig na bango ng bulaklak.",
+    "oneLine": "Ibinabad na pinatuyong usbong ng magnolia — maanghang at malamig na bango ng bulaklak.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g (3–4 usbong) sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-cherryblossom": {
     "name": "Bulaklak ng Cherry",
-    "oneLine": "Bulaklak ng cherry na inatsara sa asin at binuksan ng mainit na tubig, maputlang rosas na bulaklak at banayad na alat.",
+    "oneLine": "Bulaklak ng cherry na inatsara sa asin at binuksan ng mainit na tubig — maputlang rosas na bulaklak at banayad na alat.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "3 g inatsarang bulaklak (2–3 bulaklak) sa 200 ml",
     "rounds": "2 pagbabad",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-loquat": {
     "name": "Loquat",
-    "oneLine": "Pinakuluang pinatuyong dahon ng loquat, payak at malinaw na lasa na may bahagyang pait sa dulo.",
+    "oneLine": "Pinakuluang pinatuyong dahon ng loquat — payak at malinaw na lasa na may bahagyang pait sa dulo.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "3 g sa 500 ml",
     "rounds": "2 pagbabad",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-cinnamon": {
     "name": "Kanela (Cinnamon)",
-    "oneLine": "Pinakuluang balat ng kanela, matamis at maanghang na bango; magkaibang espesye ang cassia at Ceylon.",
+    "oneLine": "Pinakuluang balat ng kanela, matamis at maanghang na bango — magkaibang espesye ang cassia at Ceylon.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "5 g (isang stick) sa 500 ml",
     "rounds": "2 pagbabad",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-tamarind": {
     "name": "Sampalok (Tamarind)",
-    "oneLine": "Laman ng sampalok na tinunaw sa tubig, asim muna at tamis sa dulo.",
+    "oneLine": "Laman ng sampalok na tinunaw sa tubig — asim muna at tamis sa dulo.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "10 g laman sa 500 ml",
     "rounds": "2 pagbabad",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-marjoram": {
     "name": "Marjoram",
-    "oneLine": "Ibinabad na dahon ng marjoram, matamis at mainit na halamang bango; ibang espesye kaysa oregano.",
+    "oneLine": "Ibinabad na dahon ng marjoram, matamis at mainit na halamang bango — ibang espesye kaysa oregano.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 200 ml",
     "rounds": "2 pagbabad",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-acacia": {
     "name": "Acacia",
-    "oneLine": "Ibinabad na pinatuyong bulaklak ng Robinia, matamis na bango ng bulaklak na tulad ng pulot; hindi tunay na Acacia.",
+    "oneLine": "Ibinabad na pinatuyong bulaklak ng Robinia, matamis na bango ng bulaklak na tulad ng pulot — hindi tunay na Acacia.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-edelweiss": {
     "name": "Edelweiss",
-    "oneLine": "Ibinabad na itinanim na bulaklak ng edelweiss, payak at malinaw na lasa na may magaan na pahiwatig ng bulaklak.",
+    "oneLine": "Ibinabad na itinanim na bulaklak ng edelweiss — payak at malinaw na lasa na may magaan na pahiwatig ng bulaklak.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanthus",
-    "oneLine": "Bulaklak ng osmanthus lamang na ibinabad, matamis na bango ng bulaklak na tulad ng aprikot at melokoton.",
+    "oneLine": "Bulaklak ng osmanthus lamang na ibinabad — matamis na bango ng bulaklak na tulad ng aprikot at melokoton.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g bulaklak (2 kutsarita) sa 300 ml",
     "rounds": "3 pagbabad",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-celosia": {
     "name": "Celosia",
-    "oneLine": "Ibinabad na pinatuyong bulaklak ng celosia, maputlang rosas na likido, malinaw at payak na lasa.",
+    "oneLine": "Ibinabad na pinatuyong bulaklak ng celosia — maputlang rosas na likido, malinaw at payak na lasa.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "3 g bulaklak sa 300 ml",
     "rounds": "3 pagbabad",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-violet": {
     "name": "Violeta",
-    "oneLine": "Ibinabad na pinatuyong bulaklak ng violeta, lilang likido na nagiging rosas sa asido.",
+    "oneLine": "Ibinabad na pinatuyong bulaklak ng violeta — lilang likido na nagiging rosas sa asido.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g bulaklak sa 300 ml",
     "rounds": "3 pagbabad",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-iris": {
     "name": "Iris",
-    "oneLine": "Hindi karaniwang iniinom bilang tsaa ang iris; ang talaang ito ay para sa talaang ensiklopediko.",
+    "oneLine": "Hindi karaniwang iniinom bilang tsaa ang iris — ang talaang ito ay para sa talaang ensiklopediko.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g bulaklak sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-pansy": {
     "name": "Pansy",
-    "oneLine": "Ibinabad na bulaklak ng pansy na itinanim para sa pagkain, interes sa kulay at banayad na bango.",
+    "oneLine": "Ibinabad na bulaklak ng pansy na itinanim para sa pagkain — interes sa kulay at banayad na bango.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g bulaklak sa 300 ml",
     "rounds": "3 pagbabad",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataTl = (function () {
   },
   "herb-freesia": {
     "name": "Freesia",
-    "oneLine": "Hindi karaniwang iniinom bilang tsaa ang freesia; ang talaang ito ay para sa talaang ensiklopediko.",
+    "oneLine": "Hindi karaniwang iniinom bilang tsaa ang freesia — ang talaang ito ay para sa talaang ensiklopediko.",
     "oxidation": "Wala · walang caffeine",
     "ratioNote": "2 g bulaklak sa 300 ml",
     "rounds": "2 pagbabad",
@@ -8602,7 +8602,7 @@ window.TEAFaiDataTl = (function () {
   var GROUPS = {
   "green": {
     "name": "Berdeng tsaa",
-    "oneLine": "Ang lahat ay napagpasyahan sa loob ng 24 na oras ng pagpili - isang karera laban sa oras.",
+    "oneLine": "Ang lahat ay napagpasyahan sa loob ng 24 na oras ng pagpili — isang karera laban sa oras.",
     "oxidation": "0%",
     "ratioNote": "2–3 g sa 150 ml — higit pa sa isang antas ng kutsarita",
     "rounds": "3–4 na pagbabad",
@@ -8660,7 +8660,7 @@ window.TEAFaiDataTl = (function () {
   },
   "oolong": {
     "name": "Tsaang oolong",
-    "oneLine": "Ang sining semi-oksidasyon: huminto sa eksaktong puntong gusto mo.",
+    "oneLine": "Ang sining semi-oksidasyon — huminto sa eksaktong puntong gusto mo.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g sa 110 ml sa isang gaiwan; 5 g sa 300 ml sa isang tasang Kanluranin",
     "rounds": "7–10 na pagbabad",
@@ -8680,7 +8680,7 @@ window.TEAFaiDataTl = (function () {
   },
   "black": {
     "name": "Itim na tsaa",
-    "oneLine": "Ganap na-oksida. Dito nanggagaling ang pulang kulay at ang lakas magdala ng gatas.",
+    "oneLine": "Ganap na-oksida — Dito nanggagaling ang pulang kulay at ang lakas magdala ng gatas.",
     "oxidation": "80–95%",
     "ratioNote": "Para sa tsaang may gatas, gumamit ng 5 g sa 200 ml para sa mas malakas na tasa",
     "rounds": "1–2 na pagbabad",
@@ -8701,7 +8701,7 @@ window.TEAFaiDataTl = (function () {
   },
   "dark": {
     "name": "Maitim na tsaa · Pu-erh",
-    "oneLine": "Ang oras ay hindi isang tagal ng pag-iimbak dito; ito ay isang sangkap.",
+    "oneLine": "Ang oras ay hindi isang tagal ng pag-iimbak dito — ito ay isang sangkap.",
     "oxidation": "Pagkatapos ng permentasyon",
     "ratioNote": "5 g sa 100 ml sa isang gaiwan o Yixing pot; banlawan ng isang beses o dalawang beses",
     "rounds": "8 o higit pang pagbabad",

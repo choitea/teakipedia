@@ -22,7 +22,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-biluochun": {
       "name": "Biluochun",
-      "oneLine": "Chai ya kijani nyembamba iliyoviringishwa kutoka machipukizi ya awali ya majira ya kuchipua ya Mlima Dongting, inayojulikana kwa machipukizi yenye vinyweleo laini na harufu safi ya maua na matunda.",
+      "oneLine": "Chai ya kijani nyembamba iliyoviringishwa kutoka machipukizi ya awali ya majira ya kuchipua ya Mlima Dongting — inayojulikana kwa machipukizi yenye vinyweleo laini na harufu safi ya maua na matunda.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150; joto la chini ndio ujanja wote",
       "rounds": "umwagaji 3–4",
@@ -82,7 +82,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-matcha": {
       "name": "Matcha",
-      "oneLine": "Tencha iliyokuzwa kivulini iliyosagwa vizuri na kupigwa kwenye maji, kijani kibichi yenye ladha tamu iliyotamkwa.",
+      "oneLine": "Tencha iliyokuzwa kivulini iliyosagwa vizuri na kupigwa kwenye maji — kijani kibichi yenye ladha tamu iliyotamkwa.",
       "oxidation": "0%",
       "ratioNote": "g 2 kwa ml 60 kwa usucha; g 4 kwa ml 60 kwa koicha",
       "rounds": "Bakuli moja",
@@ -112,7 +112,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-silverneedle": {
       "name": "Sindano ya Fedha",
-      "oneLine": "Chai nyeupe ya chipukizi pekee kutoka Fuding na Zhenghe, iliyonyanuka na kukaushwa, yenye vinyweleo vya fedha na utamu safi.",
+      "oneLine": "Chai nyeupe ya chipukizi pekee kutoka Fuding na Zhenghe — iliyonyanuka na kukaushwa, yenye vinyweleo vya fedha na utamu safi.",
       "oxidation": "5%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 4–5",
@@ -142,7 +142,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-shoumei": {
       "name": "Shou Mei",
-      "oneLine": "Daraja la chai nyeupe ya Fujian linalotegemea jani: utamu wa majani makavu na tende katika maji ya chai ya njano nzito, iliyotengenezwa kuhifadhiwa na kuzeeshwa.",
+      "oneLine": "Daraja la chai nyeupe ya Fujian linalotegemea jani — utamu wa majani makavu na tende katika maji ya chai ya njano nzito, iliyotengenezwa kuhifadhiwa na kuzeeshwa.",
       "oxidation": "10%",
       "ratioNote": "g 4 kwa ml 200; g 5 kwa ml 500 wakati wa kuchemsha polepole",
       "rounds": "umwagaji 4–5",
@@ -157,7 +157,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-aged": {
       "name": "Chai Nyeupe Iliyokomaa",
-      "oneLine": "Chai nyeupe ya Fujian iliyozeeshwa miaka mitatu au zaidi, yenye maji ya chai ya kaharabu ya jujube, matunda makavu na mimea juu ya utamu uliozunguka.",
+      "oneLine": "Chai nyeupe ya Fujian iliyozeeshwa miaka mitatu au zaidi — yenye maji ya chai ya kaharabu ya jujube, matunda makavu na mimea juu ya utamu uliozunguka.",
       "oxidation": "15%",
       "ratioNote": "g 5 kwa ml 200; g 5 kwa ml 500 wakati wa kuchemsha polepole",
       "rounds": "umwagaji 5 au zaidi",
@@ -172,7 +172,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-gongmei": {
       "name": "Gong Mei",
-      "oneLine": "Chai nyeupe ya Fujian kutoka machipukizi laini ya vichaka vya miche ya cai cha, yenye majani makavu na maua ikifuatiwa na utamu unaofanana na tende.",
+      "oneLine": "Chai nyeupe ya Fujian kutoka machipukizi laini ya vichaka vya miche ya cai cha — yenye majani makavu na maua ikifuatiwa na utamu unaofanana na tende.",
       "oxidation": "10%",
       "ratioNote": "g 4 kwa ml 200",
       "rounds": "umwagaji 4–5",
@@ -232,7 +232,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-lushan": {
       "name": "Lushan Yunwu",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka eneo la ukungu la Mlima Lu huko Jiangxi, inayojulikana kwa jani lenye vinyweleo laini, maji safi ya chai na umami.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka eneo la ukungu la Mlima Lu huko Jiangxi — inayojulikana kwa jani lenye vinyweleo laini, maji safi ya chai na umami.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3–4",
@@ -262,7 +262,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-genmaicha": {
       "name": "Genmaicha",
-      "oneLine": "Mchanganyiko wa Kijapani wa chai ya kijani na wali uliokaangwa, wenye ukaangaji wa wali ulioungua juu ya msingi wa kijani wenye nyasi.",
+      "oneLine": "Mchanganyiko wa Kijapani wa chai ya kijani na wali uliokaangwa — wenye ukaangaji wa wali ulioungua juu ya msingi wa kijani wenye nyasi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 130 (wali umejumuishwa)",
       "rounds": "umwagaji 2–3",
@@ -292,7 +292,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-sejak": {
       "name": "Sejak",
-      "oneLine": "Daraja la chai ya kijani ya Korea lililotengenezwa kwa jani lililochumwa baada ya Gogu, lenye nyasi na kukaanga vikali zaidi kuliko ujeon.",
+      "oneLine": "Daraja la chai ya kijani ya Korea lililotengenezwa kwa jani lililochumwa baada ya Gogu — lenye nyasi na kukaanga vikali zaidi kuliko ujeon.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3",
@@ -307,7 +307,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jungjak": {
       "name": "Jungjak",
-      "oneLine": "Daraja la chai ya kijani ya Korea lililotengenezwa kwa chipukizi kimoja na majani matatu yaliyochumwa Mei, lenye harufu ya kukaanga na ukakasi safi pamoja.",
+      "oneLine": "Daraja la chai ya kijani ya Korea lililotengenezwa kwa chipukizi kimoja na majani matatu yaliyochumwa Mei — lenye harufu ya kukaanga na ukakasi safi pamoja.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3",
@@ -322,7 +322,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-daejak": {
       "name": "Daejak",
-      "oneLine": "Daraja la mwisho la kuchuma chai ya kijani ya Korea, lililotengenezwa kwa jani korofi la awali ya majira ya joto, linalojulikana kwa kukaanga na ukakasi safi.",
+      "oneLine": "Daraja la mwisho la kuchuma chai ya kijani ya Korea — lililotengenezwa kwa jani korofi la awali ya majira ya joto, linalojulikana kwa kukaanga na ukakasi safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150; nzuri ikichemshwa polepole",
       "rounds": "umwagaji 2–3",
@@ -337,7 +337,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jukro": {
       "name": "Jukro",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kubwa kutoka bustani za mtindo wa porini za Hadong, yenye jina 'umande wa mianzi', yenye harufu ya maua na umami laini.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kubwa kutoka bustani za mtindo wa porini za Hadong — yenye jina 'umande wa mianzi', yenye harufu ya maua na umami laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3–4",
@@ -352,7 +352,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-junshan": {
       "name": "Junshan Yinzhen",
-      "oneLine": "Chai ya njano ya machipukizi pekee kutoka Kisiwa cha Junshan katika Ziwa Dongting: machipukizi ya dhahabu yaliyogeuzwa njano kwa karatasi, yanayotoa maji safi ya rangi ya aprikoti na utamu laini.",
+      "oneLine": "Chai ya njano ya machipukizi pekee kutoka Kisiwa cha Junshan katika Ziwa Dongting — machipukizi ya dhahabu yaliyogeuzwa njano kwa karatasi, yanayotoa maji safi ya rangi ya aprikoti na utamu laini.",
       "oxidation": "10%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "kuloweka mara 3",
@@ -367,7 +367,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-mengding": {
       "name": "Mengding Huangya",
-      "oneLine": "Chai ya njano ya machipukizi kutoka Mlima Mengding, Sichuan; machipukizi yaliyofungwa kwa karatasi na kugeuzwa njano hutoa mahindi matamu na siagi yenye umami laini.",
+      "oneLine": "Chai ya njano ya machipukizi kutoka Mlima Mengding, Sichuan — machipukizi yaliyofungwa kwa karatasi na kugeuzwa njano hutoa mahindi matamu na siagi yenye umami laini.",
       "oxidation": "15%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "kuloweka mara 3",
@@ -382,7 +382,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-huoshan": {
       "name": "Huoshan Huangya",
-      "oneLine": "Chai ya njano kutoka Huoshan, Anhui; jani lililogeuzwa njano kidogo hutoa harufu ya nafaka na umami yenye ukakasi hafifu katika maji safi ya njano-kijani.",
+      "oneLine": "Chai ya njano kutoka Huoshan, Anhui — jani lililogeuzwa njano kidogo hutoa harufu ya nafaka na umami yenye ukakasi hafifu katika maji safi ya njano-kijani.",
       "oxidation": "15%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "kuloweka mara 3",
@@ -397,7 +397,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-tieguanyin": {
       "name": "Anxi Tieguanyin",
-      "oneLine": "Oolong ya aina ya Anxi Tieguanyin yenye harufu ya maua kama okidi na utamu unaodumu katika kuloweka mara nyingi.",
+      "oneLine": "Oolong ya aina ya Anxi Tieguanyin — yenye harufu ya maua kama okidi na utamu unaodumu katika kuloweka mara nyingi.",
       "oxidation": "30%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "kuloweka mara 7–8",
@@ -412,7 +412,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dahongpao": {
       "name": "Da Hong Pao (Wuyi)",
-      "oneLine": "Oolong maarufu ya mwamba ya Wuyi, inayotambulishwa na hali ndogo ya hewa ya miteremko mikali na ukaangaji",
+      "oneLine": "Oolong maarufu ya mwamba ya Wuyi — inayotambulishwa na hali ndogo ya hewa ya miteremko mikali na ukaangaji",
       "oxidation": "55%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "kuloweka mara 8–10",
@@ -427,7 +427,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong": {
       "name": "Phoenix Dancong",
-      "oneLine": "Oolong inayotengenezwa kichaka kwa kichaka kutoka miti mikongwe ya Mlima Phoenix, kila aina ya harufu ikionyesha noti wazi za gardenia, okidi au asali zenye utamu unaorudi.",
+      "oneLine": "Oolong inayotengenezwa kichaka kwa kichaka kutoka miti mikongwe ya Mlima Phoenix — kila aina ya harufu ikionyesha noti wazi za gardenia, okidi au asali zenye utamu unaorudi.",
       "oxidation": "40%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "kuloweka mara 10 au zaidi",
@@ -442,7 +442,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dongding": {
       "name": "Dong Ding",
-      "oneLine": "Oolong iliyokaangwa kwa kiwango cha kati ya Mlima Dongding, Lugu, Taiwan: harufu ya okidi ya Qingxin na joto la nafaka iliyokaangwa vimesawazika juu ya utamu laini.",
+      "oneLine": "Oolong iliyokaangwa kwa kiwango cha kati ya Mlima Dongding, Lugu, Taiwan — harufu ya okidi ya Qingxin na joto la nafaka iliyokaangwa vimesawazika juu ya utamu laini.",
       "oxidation": "25%",
       "ratioNote": "g 6 kwa ml 150",
       "rounds": "kuloweka mara 6–8",
@@ -472,7 +472,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-beauty": {
       "name": "Uzuri wa Mashariki",
-      "oneLine": "Oolong ya Baihao ya Taiwan iliyojengwa juu ya machipukizi yaliyoumwa na wadudu wa majani yenye asali na matunda",
+      "oneLine": "Oolong ya Baihao ya Taiwan — iliyojengwa juu ya machipukizi yaliyoumwa na wadudu wa majani, yenye asali na matunda.",
       "oxidation": "60%",
       "ratioNote": "g 6 kwa ml 150",
       "rounds": "kuloweka mara 5–6",
@@ -487,7 +487,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-si-ji-chun": {
       "name": "Si Ji Chun",
-      "oneLine": "Aina ya oolong ya Taiwan iliyochaguliwa Muzha mwaka 1985; jani lililooksidishwa kidogo hutoa maua ya gardenia na yasmini yenye utamu mwepesi.",
+      "oneLine": "Aina ya oolong ya Taiwan iliyochaguliwa Muzha mwaka 1985 — jani lililooksidishwa kidogo hutoa maua ya gardenia na yasmini yenye utamu mwepesi.",
       "oxidation": "15–20%",
       "ratioNote": "g 4 kwa ml 150",
       "rounds": "kuloweka mara 3–4",
@@ -502,7 +502,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-jin-xuan": {
       "name": "Jin Xuan",
-      "oneLine": "Oolong ya TTES Na. 12 ya Taiwan, iliyosajiliwa mwaka 1981; jani lenyewe hutoa maziwa na krimu yenye maua na utamu wa mviringo.",
+      "oneLine": "Oolong ya TTES Na. 12 ya Taiwan, iliyosajiliwa mwaka 1981 — jani lenyewe hutoa maziwa na krimu yenye maua na utamu wa mviringo.",
       "oxidation": "15–20%",
       "ratioNote": "g 4 kwa ml 150",
       "rounds": "kuloweka mara 3–4",
@@ -517,7 +517,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-pouchong": {
       "name": "Wen Shan Pouchong",
-      "oneLine": "Oolong ya umbo la ukanda iliyooksidishwa kwa asilimia 8–12 tu, yenye maua kama okidi na gardenia juu ya utamu safi.",
+      "oneLine": "Oolong ya umbo la ukanda iliyooksidishwa kwa asilimia 8–12 tu — yenye maua kama okidi na gardenia juu ya utamu safi.",
       "oxidation": "8–12%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "kuloweka mara 3",
@@ -532,7 +532,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-darjeeling-first": {
       "name": "Darjeeling Mavuno ya Kwanza",
-      "oneLine": "Chai nyeusi ya Darjeeling angavu yenye maua kutoka machipukizi ya kwanza ya majira ya kuchipua baada ya kulala",
+      "oneLine": "Chai nyeusi ya Darjeeling — angavu yenye maua, kutoka machipukizi ya kwanza ya majira ya kuchipua baada ya kulala.",
       "oxidation": "85%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "kuloweka mara 1–2",
@@ -562,7 +562,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-assam-ctc": {
       "name": "Assam CTC",
-      "oneLine": "Chai nyeusi ya Assam ambayo jani lake la chembechembe hutengeneza rangi nyekundu ya kina na kimea kikali kinachohifadhi kiini chake kupitia maziwa na viungo.",
+      "oneLine": "Chai nyeusi ya Assam — jani lake la chembechembe hutengeneza rangi nyekundu ya kina, na kimea kikali kinachohifadhi kiini chake kupitia maziwa na viungo.",
       "oxidation": "95%",
       "ratioNote": "g 3 kwa ml 150; g 3 kwa ml 200 yenyewe",
       "rounds": "kuloweka mara 1–2",
@@ -577,7 +577,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-nilgiri": {
       "name": "Nilgiri",
-      "oneLine": "Chai nyeusi kutoka bustani za mita 1,000–2,500, yenye harufu angavu ya machungwa na maua na mwisho safi.",
+      "oneLine": "Chai nyeusi kutoka bustani za mita 1,000–2,500 — yenye harufu angavu ya machungwa na maua na mwisho safi.",
       "oxidation": "90%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "kuloweka mara 1–2",
@@ -592,7 +592,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-nuwaraeliya": {
       "name": "Nuwara Eliya",
-      "oneLine": "Chai nyeusi kutoka wilaya yenye wastani wa takriban mita 2,000, yenye maji hafifu ya dhahabu na harufu nyororo ya maua.",
+      "oneLine": "Chai nyeusi kutoka wilaya yenye wastani wa takriban mita 2,000 — yenye maji hafifu ya dhahabu na harufu nyororo ya maua.",
       "oxidation": "90%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "kuloweka mara 1–2",
@@ -622,7 +622,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-uva": {
       "name": "Uva",
-      "oneLine": "Chai nyeusi iliyokuzwa juu kutoka miteremko ya mashariki, inayotambulishwa na harufu yenye ubaridi na ukakasi wenye uhai wa msimu wa ukavu wa Julai–Septemba.",
+      "oneLine": "Chai nyeusi iliyokuzwa juu kutoka miteremko ya mashariki — inayotambulishwa na harufu yenye ubaridi na ukakasi wenye uhai wa msimu wa ukavu wa Julai–Septemba.",
       "oxidation": "90%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "kuloweka mara 1–2",
@@ -637,7 +637,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-dimbula": {
       "name": "Dimbula",
-      "oneLine": "Chai nyeusi ya orthodox ya Sri Lanka iliyokuzwa juu yenye maji ya machungwa ya dhahabu na usawaziko wa mviringo.",
+      "oneLine": "Chai nyeusi ya orthodox ya Sri Lanka iliyokuzwa juu — yenye maji ya machungwa ya dhahabu na usawaziko wa mviringo.",
       "oxidation": "90%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "kuloweka mara 1–2",
@@ -667,7 +667,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-kandy": {
       "name": "Kandy",
-      "oneLine": "Chai nyeusi ya Sri Lanka inayolimwa maeneo ya kati yenye kinywaji cha rangi ya shaba na mwili thabiti, kutoka wilaya ambako sekta ya Ceylon ilianza.",
+      "oneLine": "Chai nyeusi ya Sri Lanka inayolimwa maeneo ya kati yenye kinywaji cha rangi ya shaba na mwili thabiti — kutoka wilaya ambako sekta ya Ceylon ilianza.",
       "oxidation": "90%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -712,7 +712,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-lapsang": {
       "name": "Lapsang Souchong",
-      "oneLine": "Chai nyeusi ya souchong kutoka Tongmuguan katika Milima ya Wuyi, iliyooksidiwa kikamilifu na kukaushwa juu ya moshi wa msonobari ili harufu ya moshi iingiliane na utamu wa matunda yaliyokaushwa.",
+      "oneLine": "Chai nyeusi ya souchong kutoka Tongmuguan katika Milima ya Wuyi — iliyooksidiwa kikamilifu na kukaushwa juu ya moshi wa msonobari ili harufu ya moshi iingiliane na utamu wa matunda yaliyokaushwa.",
       "oxidation": "95%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -727,7 +727,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-jinjunmei": {
       "name": "Jin Jun Mei",
-      "oneLine": "Chai nyeusi ya vichipukizi pekee kutoka caicha ya Tongmuguan, inayotengenezwa bila moshi na kutambulika kwa harufu ya asali.",
+      "oneLine": "Chai nyeusi ya vichipukizi pekee kutoka caicha ya Tongmuguan — inayotengenezwa bila moshi na kutambulika kwa harufu ya asali.",
       "oxidation": "85%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mara 2 za kuandaa",
@@ -742,7 +742,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-dianhong": {
       "name": "Dianhong",
-      "oneLine": "Chai nyeusi kutoka aina ya majani makubwa ya Yunnan, inayotambulika kwa vichipukizi vya dhahabu, harufu ya asali na mwili mnene.",
+      "oneLine": "Chai nyeusi kutoka aina ya majani makubwa ya Yunnan — inayotambulika kwa vichipukizi vya dhahabu, harufu ya asali na mwili mnene.",
       "oxidation": "95%",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -757,7 +757,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-masala": {
       "name": "Masala Chai",
-      "oneLine": "Mchanganyiko wa Kihindi wa chai nyeusi inayochemshwa na maziwa, sukari na viungo, yenye tabaka za tangawizi na iliki.",
+      "oneLine": "Mchanganyiko wa Kihindi wa chai nyeusi inayochemshwa na maziwa — sukari na viungo, yenye tabaka za tangawizi na iliki.",
       "oxidation": "95%",
       "ratioNote": "5 g kwa 150 ml, kisha nusu maziwa",
       "rounds": "Kuchemsha mara moja",
@@ -787,7 +787,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-nepal": {
       "name": "Ilam (Nepal)",
-      "oneLine": "Chai nyeusi ya orthodox kutoka vilima vya mashariki vinavyolenga Ilam, yenye tofauti zilizo wazi kati ya misimu ya uchumaji.",
+      "oneLine": "Chai nyeusi ya orthodox kutoka vilima vya mashariki vinavyolenga Ilam — yenye tofauti zilizo wazi kati ya misimu ya uchumaji.",
       "oxidation": "90%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -802,7 +802,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-kenya": {
       "name": "CTC (Kenya)",
-      "oneLine": "Chai nyeusi ya CTC kutoka maeneo ya juu ya ikweta, yenye kinywaji chekundu, kimea na ukakasi wenye uhai unaostahimili maziwa.",
+      "oneLine": "Chai nyeusi ya CTC kutoka maeneo ya juu ya ikweta — yenye kinywaji chekundu, kimea na ukakasi wenye uhai unaostahimili maziwa.",
       "oxidation": "95%",
       "ratioNote": "4 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -832,7 +832,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-ruby18": {
       "name": "Sun Moon Lake",
-      "oneLine": "Chai nyeusi ya Sun Moon Lake kutoka aina ya Chai ya Taiwan Na. 18, inayotambulika kwa mnanaa na viungo kama mdalasini.",
+      "oneLine": "Chai nyeusi ya Sun Moon Lake kutoka aina ya Chai ya Taiwan Na. 18 — inayotambulika kwa mnanaa na viungo kama mdalasini.",
       "oxidation": "95%",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -877,7 +877,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-sheng": {
       "name": "Sheng Pu-erh",
-      "oneLine": "Maocha iliyokaushwa juani na kubanwa ya chai ya majani makubwa ya Yunnan, ambayo harufu yake ya ujana ya maua na ukakasi hukomaa wakati wa kuhifadhiwa kuelekea matunda yaliyokaushwa na mimea ya dawa.",
+      "oneLine": "Maocha iliyokaushwa juani na kubanwa ya chai ya majani makubwa ya Yunnan — ambayo harufu yake ya ujana ya maua na ukakasi hukomaa wakati wa kuhifadhiwa kuelekea matunda yaliyokaushwa na mimea ya dawa.",
       "oxidation": "Imechachushwa baadaye · mbichi",
       "ratioNote": "5 g kwa 100 ml katika gaiwan; suuza mara moja",
       "rounds": "Mara 8 au zaidi za kuandaa",
@@ -892,7 +892,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-shou": {
       "name": "Shou Pu-erh",
-      "oneLine": "Pu'er ya majani makubwa ya Yunnan inayotengenezwa kuwa laini na nyeusi kupitia uchachushaji wa kurundika",
+      "oneLine": "Pu'er ya majani makubwa ya Yunnan — inayotengenezwa kuwa laini na nyeusi kupitia uchachushaji wa kurundika.",
       "oxidation": "Imechachushwa baadaye · iliyoiva",
       "ratioNote": "5 g kwa 100 ml; suuza mara mbili",
       "rounds": "Mara 8 au zaidi za kuandaa",
@@ -907,7 +907,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-anhua": {
       "name": "Chai Nyeusi ya Anhua",
-      "oneLine": "Chai nyeusi ya pamoja ya Anhua huko Hunan, inayotambulika kwa moshi wa msonobari, harufu kama tende na utamu laini.",
+      "oneLine": "Chai nyeusi ya pamoja ya Anhua huko Hunan — inayotambulika kwa moshi wa msonobari, harufu kama tende na utamu laini.",
       "oxidation": "Imechachushwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Mara 6 au zaidi za kuandaa",
@@ -922,7 +922,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-liubao": {
       "name": "Liu Bao",
-      "oneLine": "Chai nyeusi ya Liubao huko Guangxi, inayohukumiwa kwa kikombe chekundu, chenye kina, kilichozeeka na laini chenye harufu ya popoo.",
+      "oneLine": "Chai nyeusi ya Liubao huko Guangxi, inayohukumiwa kwa kikombe chekundu — chenye kina, kilichozeeka na laini chenye harufu ya popoo.",
       "oxidation": "Imechachushwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Mara 6 au zaidi za kuandaa",
@@ -937,7 +937,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-cheongtaejeon": {
       "name": "Cheongtaejeon",
-      "oneLine": "Chai iliyochachushwa yenye umbo la sarafu iliyohuishwa huko Jangheung, yenye ladha za joto za udongo, mimea na tende nyekundu.",
+      "oneLine": "Chai iliyochachushwa yenye umbo la sarafu iliyohuishwa huko Jangheung — yenye ladha za joto za udongo, mimea na tende nyekundu.",
       "oxidation": "Imechachushwa baadaye",
       "ratioNote": "Sarafu moja (5 g) kwa 200 ml",
       "rounds": "Mara 3 au zaidi za kuandaa",
@@ -952,7 +952,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-earlgrey": {
       "name": "Earl Grey",
-      "oneLine": "Jina la kategoria la chai nyeusi yenye ladha ya mafuta ya bergamot, mchanganyiko ambao harufu ya machungwa na maua huungwa mkono chini na mwili wa chai nyeusi.",
+      "oneLine": "Jina la kategoria la chai nyeusi yenye ladha ya mafuta ya bergamot — mchanganyiko ambao harufu ya machungwa na maua huungwa mkono chini na mwili wa chai nyeusi.",
       "oxidation": "95%",
       "ratioNote": "Sehemu 1 ya majani kwa maji 60 — 3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuandaa",
@@ -967,7 +967,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-ladygrey": {
       "name": "Lady Grey",
-      "oneLine": "Chai nyeusi yenye ladha iliyobuniwa kuwa laini zaidi kuliko Earl Grey, ikiwa na maganda ya limau na machungwa yaliyoongezwa kwenye bergamot.",
+      "oneLine": "Chai nyeusi yenye ladha iliyobuniwa kuwa laini zaidi kuliko Earl Grey — ikiwa na maganda ya limau na machungwa yaliyoongezwa kwenye bergamot.",
       "oxidation": "95%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -982,7 +982,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-englishbreakfast": {
       "name": "Chai ya Kiamsha Kinywa ya Kiingereza",
-      "oneLine": "Mchanganyiko mkali wa chai nyeusi uliobuniwa kudumisha ladha yake ukiwa na maziwa, ukilenga ladha ya kimea na uzito.",
+      "oneLine": "Mchanganyiko mkali wa chai nyeusi uliobuniwa kudumisha ladha yake ukiwa na maziwa — ukilenga ladha ya kimea na uzito.",
       "oxidation": "95%",
       "ratioNote": "4 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -997,7 +997,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-jasmine": {
       "name": "Chai ya Kijani ya Yasmini",
-      "oneLine": "Chai ya kijani iliyotiwa harufu ya maua ya yasmini, harufu tamu ya maua meupe juu ya umami.",
+      "oneLine": "Chai ya kijani iliyotiwa harufu ya maua ya yasmini — harufu tamu ya maua meupe juu ya umami.",
       "oxidation": "90% (msingi wa kijani)",
       "ratioNote": "4 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -1012,7 +1012,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-hongkong": {
       "name": "Mchanganyiko wa Hong Kong",
-      "oneLine": "Msingi wa chai ya maziwa ya Hong Kong: chai za Ceylon zenye madaraja zinazotengenezwa kwa nguvu pamoja na maziwa yaliyopunguzwa maji.",
+      "oneLine": "Msingi wa chai ya maziwa ya Hong Kong — chai za Ceylon zenye madaraja zinazotengenezwa kwa nguvu pamoja na maziwa yaliyopunguzwa maji.",
       "oxidation": "95%",
       "ratioNote": "8 g kwa 200 ml; maziwa kulingana na ladha",
       "rounds": "Kutengeneza mara moja",
@@ -1027,7 +1027,7 @@ window.TEAFaiDataSw = (function () {
     },
     "fruit-daechu": {
       "name": "Chai ya Tende",
-      "oneLine": "Kinywaji cha majira ya baridi cha Korea cha tende za jujube zilizokaushwa zilizochemshwa polepole au cheong ya jujube, kinachojulikana kwa utamu wa matunda uliokolea na uzito wa mviringo.",
+      "oneLine": "Kinywaji cha majira ya baridi cha Korea cha tende za jujube zilizokaushwa zilizochemshwa polepole au cheong ya jujube — kinachojulikana kwa utamu wa matunda uliokolea na uzito wa mviringo.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "Tende 5–6 au vijiko 2 vya cheong kwa 200 ml",
       "rounds": "Kutengeneza mara moja (cheong inaweza kuongezewa)",
@@ -1042,7 +1042,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-ginger": {
       "name": "Chai ya Tangawizi",
-      "oneLine": "Kinywaji cha tangawizi iliyohifadhiwa katika asali au iliyochemshwa polepole, kinachofafanuliwa na mvutano kati ya joto kali na utamu.",
+      "oneLine": "Kinywaji cha tangawizi iliyohifadhiwa katika asali au iliyochemshwa polepole — kinachofafanuliwa na mvutano kati ya joto kali na utamu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "Vijiko 2 vya cheong kwa 200 ml",
       "rounds": "Kutengeneza mara moja",
@@ -1057,7 +1057,7 @@ window.TEAFaiDataSw = (function () {
     },
     "fruit-yuja": {
       "name": "Chai ya Yuja",
-      "oneLine": "Kinywaji cha majira ya baridi cha yuja nzima iliyohifadhiwa katika asali, kinachojulikana kwa harufu ya maganda ya machungwa na uchachu mkali.",
+      "oneLine": "Kinywaji cha majira ya baridi cha yuja nzima iliyohifadhiwa katika asali — kinachojulikana kwa harufu ya maganda ya machungwa na uchachu mkali.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "Vijiko 2 vya cheong kwa 200 ml",
       "rounds": "Kutengeneza mara moja",
@@ -1072,7 +1072,7 @@ window.TEAFaiDataSw = (function () {
     },
     "fruit-omija": {
       "name": "Chai ya Schisandra",
-      "oneLine": "Kinywaji cha beri nyekundu za schisandra, kilicholowekwa au kama cheong, kinachojulikana kwa uchachu ulio wazi na kinywaji chekundu.",
+      "oneLine": "Kinywaji cha beri nyekundu za schisandra — kilicholowekwa au kama cheong, kinachojulikana kwa uchachu ulio wazi na kinywaji chekundu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "Vijiko 2 vya cheong kwa 200 ml; maji baridi pia hufanya kazi",
       "rounds": "Kutengeneza mara moja",
@@ -1087,7 +1087,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-ssanghwa": {
       "name": "Chai ya Ssanghwa",
-      "oneLine": "Mchemsho wa mimea wa dawa tisa, unaojulikana kwa uchungu na utamu uliowekwa kwa kina na uzito.",
+      "oneLine": "Mchemsho wa mimea wa dawa tisa — unaojulikana kwa uchungu na utamu uliowekwa kwa kina na uzito.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "Pakiti moja ya 200 ml, kama ilivyo",
       "rounds": "Kutengeneza mara moja",
@@ -1102,7 +1102,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-dunggulle": {
       "name": "Chai ya Muhuri wa Suleimani",
-      "oneLine": "Chai ya mizizi ya rhizome ya Solomon's seal iliyokaushwa, iliyochomwa, inayojulikana kwa harufu yenye ladha ya kula, utamu hafifu na umbile jepesi kama maji.",
+      "oneLine": "Chai ya mizizi ya rhizome ya Solomon's seal iliyokaushwa, iliyochomwa — inayojulikana kwa harufu yenye ladha ya kula, utamu hafifu na umbile jepesi kama maji.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1117,7 +1117,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-barley": {
       "name": "Chai ya Shayiri",
-      "oneLine": "Kinywaji cha kila siku cha shayiri isiyo na maganda iliyochomwa iliyochemshwa majini, kinachojulikana kwa harufu yenye ladha ya kula na mwisho safi.",
+      "oneLine": "Kinywaji cha kila siku cha shayiri isiyo na maganda iliyochomwa iliyochemshwa majini — kinachojulikana kwa harufu yenye ladha ya kula na mwisho safi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "20 g ya shayiri iliyochomwa kwa 1 L",
       "rounds": "Kuchemsha mara moja, kunywa siku nzima",
@@ -1132,7 +1132,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-persimmon": {
       "name": "Chai ya Majani ya Persimmon",
-      "oneLine": "Chai ya majani ya majani ya persimmon ya mwanzoni mwa majira ya joto, yaliyopikwa kwa mvuke au kukaushwa, inayojulikana kwa harufu hafifu ya kijani, utamu na ukakasi mdogo.",
+      "oneLine": "Chai ya majani ya majani ya persimmon ya mwanzoni mwa majira ya joto — yaliyopikwa kwa mvuke au kukaushwa, inayojulikana kwa harufu hafifu ya kijani, utamu na ukakasi mdogo.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1147,7 +1147,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-mulberry": {
       "name": "Chai ya Majani ya Mforosadi",
-      "oneLine": "Chai ya majani ya majani ya mforosadi yaliyokaushwa, yaliyochomwa, inayojulikana kwa ladha ya kula, utamu hafifu na mwisho safi.",
+      "oneLine": "Chai ya majani ya majani ya mforosadi yaliyokaushwa — yaliyochomwa, inayojulikana kwa ladha ya kula, utamu hafifu na mwisho safi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1162,7 +1162,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lotus": {
       "name": "Chai ya Majani ya Yungiyungi",
-      "oneLine": "Chai ya majani ya majani ya yungiyungi ya majira ya joto yaliyokaushwa, inayojulikana kwa harufu ya kijani na uchungu hafifu unaosafisha kaakaa.",
+      "oneLine": "Chai ya majani ya majani ya yungiyungi ya majira ya joto yaliyokaushwa — inayojulikana kwa harufu ya kijani na uchungu hafifu unaosafisha kaakaa.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "2 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1177,7 +1177,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-balloonflower": {
       "name": "Chai ya Mizizi ya Ua la Puto",
-      "oneLine": "Chai ya mizizi ya mizizi ya ua la puto iliyokaushwa iliyochemshwa polepole, inayojulikana kwa uchungu hafifu, utamu na harufu nzito ya mizizi.",
+      "oneLine": "Chai ya mizizi ya mizizi ya ua la puto iliyokaushwa iliyochemshwa polepole — inayojulikana kwa uchungu hafifu, utamu na harufu nzito ya mizizi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1192,7 +1192,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-mugwort": {
       "name": "Chai ya Mugwort",
-      "oneLine": "Chai ya majani ya msimu ya machipukizi ya mugwort ya majira ya kuchipua yaliyokaushwa, inayojulikana kwa harufu ya kijani na uchungu hafifu.",
+      "oneLine": "Chai ya majani ya msimu ya machipukizi ya mugwort ya majira ya kuchipua yaliyokaushwa — inayojulikana kwa harufu ya kijani na uchungu hafifu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "2 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1207,7 +1207,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-chamomile": {
       "name": "Kamomili",
-      "oneLine": "Chai ya maua ya kamomili ya Kijerumani iliyokaushwa, inayojulikana kwa harufu ya tufaha, asali na majani makavu na utamu laini.",
+      "oneLine": "Chai ya maua ya kamomili ya Kijerumani iliyokaushwa — inayojulikana kwa harufu ya tufaha, asali na majani makavu na utamu laini.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "2 g (kijiko cha chai cha maua) kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -1222,7 +1222,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-peppermint": {
       "name": "Nanaa Kali",
-      "oneLine": "Chai ya mimea ya majani ya nanaa kali yaliyokaushwa, inayojulikana kwa ubaridi wa menthol na mwisho safi.",
+      "oneLine": "Chai ya mimea ya majani ya nanaa kali yaliyokaushwa — inayojulikana kwa ubaridi wa menthol na mwisho safi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "2 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -1237,7 +1237,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-hibiscus": {
       "name": "Hibiskasi",
-      "oneLine": "Kinywaji chekundu cha kaliksi za roselle zilizokaushwa, kinachojulikana kwa uchachu mkali na kinywaji chekundu kizito.",
+      "oneLine": "Kinywaji chekundu cha kaliksi za roselle zilizokaushwa — kinachojulikana kwa uchachu mkali na kinywaji chekundu kizito.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -1252,7 +1252,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-rooibos": {
       "name": "Rooibos",
-      "oneLine": "Kinywaji cha majani ya kichaka cha Cederberg yaliyooksidishwa kutoka Afrika Kusini, kinachojulikana kwa utamu laini na ukakasi mdogo.",
+      "oneLine": "Kinywaji cha majani ya kichaka cha Cederberg yaliyooksidishwa kutoka Afrika Kusini — kinachojulikana kwa utamu laini na ukakasi mdogo.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1267,7 +1267,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-mate": {
       "name": "Yerba Mate",
-      "oneLine": "Kinywaji cha Amerika Kusini chenye kafeini cha jani la familia ya holly lililokaushwa, kinachoshirikiwa kutoka kwenye kibuyu kupitia mrija wa chuma.",
+      "oneLine": "Kinywaji cha Amerika Kusini chenye kafeini cha jani la familia ya holly lililokaushwa — kinachoshirikiwa kutoka kwenye kibuyu kupitia mrija wa chuma.",
       "oxidation": "Hakuna · ina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -1282,7 +1282,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lavender": {
       "name": "Lavenda",
-      "oneLine": "Chai ya maua ya machipukizi ya lavenda yaliyokaushwa, yenye harufu kali kiasi kwamba kiasi kidogo kinatosha.",
+      "oneLine": "Chai ya maua ya machipukizi ya lavenda yaliyokaushwa — yenye harufu kali kiasi kwamba kiasi kidogo kinatosha.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "1 g kwa 200 ml",
       "rounds": "Kuloweka mara moja",
@@ -1297,7 +1297,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lemongrass": {
       "name": "Mchaichai",
-      "oneLine": "Chai ya nyasi ya mashina na majani ya mchaichai yaliyokaushwa, inayojulikana kwa harufu ya machungwa bila limau.",
+      "oneLine": "Chai ya nyasi ya mashina na majani ya mchaichai yaliyokaushwa — inayojulikana kwa harufu ya machungwa bila limau.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "2 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1312,7 +1312,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-chrysanthemum": {
       "name": "Chai ya Krisantemi",
-      "oneLine": "Chai ya maua ya krisantemi iliyokaushwa, inayojulikana kwa harufu iliyo wazi ya maua na utamu hafifu.",
+      "oneLine": "Chai ya maua ya krisantemi iliyokaushwa — inayojulikana kwa harufu iliyo wazi ya maua na utamu hafifu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g (maua 6–8) kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -1327,7 +1327,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-thainguyen": {
       "name": "Thai Nguyen",
-      "oneLine": "Chai ya kijani ya Vietnam kutoka Thai Nguyen, iliyochomwa kwenye kikaango na kusokotwa kuwa ndoano, yenye harufu ya kuchomwa na mwisho unaobadilika kutoka ukakasi hadi utamu.",
+      "oneLine": "Chai ya kijani ya Vietnam kutoka Thai Nguyen, iliyochomwa kwenye kikaango na kusokotwa kuwa ndoano — yenye harufu ya kuchomwa na mwisho unaobadilika kutoka ukakasi hadi utamu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mara 3 za kuloweka",
@@ -1342,7 +1342,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-cuiyu": {
       "name": "Oolong ya Cui Yu (Taiwan)",
-      "oneLine": "Chai ya aina ya Taiwan iliyopewa jina TTES No. 13 mwaka 1981, inayojulikana kwa harufu kali ya ua la betel-nut na gardenia juu ya utamu mwepesi, safi.",
+      "oneLine": "Chai ya aina ya Taiwan iliyopewa jina TTES No. 13 mwaka 1981 — inayojulikana kwa harufu kali ya ua la betel-nut na gardenia juu ya utamu mwepesi, safi.",
       "oxidation": "takriban 18%",
       "ratioNote": "4 g kwa 150 ml",
       "rounds": "Mara 4 za kuloweka",
@@ -1372,7 +1372,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-yulan": {
       "name": "Yulan",
-      "oneLine": "Chai yenye harufu ya Taiwan: harufu nyeupe ya Michelia iliyowekwa katika oolong iliyooksidishwa kidogo, ua tamu juu ya utamu safi.",
+      "oneLine": "Chai yenye harufu ya Taiwan — harufu nyeupe ya Michelia iliyowekwa katika oolong iliyooksidishwa kidogo, ua tamu juu ya utamu safi.",
       "oxidation": "takriban 20%",
       "ratioNote": "4 g kwa 150 ml",
       "rounds": "Mara 4 za kuloweka",
@@ -1417,7 +1417,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-huangguanyin": {
       "name": "Huang Guanyin",
-      "oneLine": "Chai ya aina iliyochanganywa kutoka Tieguanyin na Huangdan, ikiunganisha harufu safi ya okidi na utamu mzito, hutengenezwa kama chai ya mwamba ya Wuyi au oolong ya mtindo wa Anxi.",
+      "oneLine": "Chai ya aina iliyochanganywa kutoka Tieguanyin na Huangdan — ikiunganisha harufu safi ya okidi na utamu mzito, hutengenezwa kama chai ya mwamba ya Wuyi au oolong ya mtindo wa Anxi.",
       "oxidation": "takriban 50%",
       "ratioNote": "g 7 katika gaiwan ya ml 110",
       "rounds": "mimino 8+",
@@ -1432,7 +1432,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yuhua": {
       "name": "Nanjing Yuhua",
-      "oneLine": "Chai ya kijani ya Nanjing yenye umbo la sindano, yenye harufu safi ya majani mabichi na utamu laini kutoka kwa majani yaliyonyooka kama sindano za msonobari.",
+      "oneLine": "Chai ya kijani ya Nanjing yenye umbo la sindano — yenye harufu safi ya majani mabichi na utamu laini kutoka kwa majani yaliyonyooka kama sindano za msonobari.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150; joto la chini ndilo ujanja wote",
       "rounds": "mimino 3–4",
@@ -1462,7 +1462,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-bitan": {
       "name": "Bitan Piaoxue (Yasmini)",
-      "oneLine": "Chai yenye harufu ya Sichuan ya chai ya kijani ya masika ya Emei iliyotiwa harufu ya yasmini, petali zikiachwa ndani kuelea juu ya kinywaji cha kijani kama jade.",
+      "oneLine": "Chai yenye harufu ya Sichuan ya chai ya kijani ya masika ya Emei iliyotiwa harufu ya yasmini — petali zikiachwa ndani kuelea juu ya kinywaji cha kijani kama jade.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 3",
@@ -1477,7 +1477,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zhuyeqing": {
       "name": "Zhu Ye Qing",
-      "oneLine": "Chai ya kijani kutoka Mlima Emei, iliyokaangwa ikiwa tambarare na imenyooka kama majani ya mwanzi, yenye ladha ya kashewnati na utamu safi unaorudi.",
+      "oneLine": "Chai ya kijani kutoka Mlima Emei — iliyokaangwa ikiwa tambarare na imenyooka kama majani ya mwanzi, yenye ladha ya kashewnati na utamu safi unaorudi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1492,7 +1492,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-enshi-yulu": {
       "name": "Enshi Yulu",
-      "oneLine": "Chai ya kijani iliyosimamishwa kwa mvuke kutoka Enshi, Hubei, ambayo jani lake lenye umbo la sindano hutoa harufu kama mwani na kina cha ladha tamu ya umami.",
+      "oneLine": "Chai ya kijani iliyosimamishwa kwa mvuke kutoka Enshi, Hubei — ambayo jani lake lenye umbo la sindano hutoa harufu kama mwani na kina cha ladha tamu ya umami.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1507,7 +1507,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-anji-baipian": {
       "name": "Anji Bai Cha",
-      "oneLine": "Chai ya kijani ya Anji iliyokaangwa nusu na kuokwa nusu iliyoundwa mwaka 1981, inayotambulika kwa manyoya meupe na majani tambarare kidogo.",
+      "oneLine": "Chai ya kijani ya Anji iliyokaangwa nusu na kuokwa nusu iliyoundwa mwaka 1981 — inayotambulika kwa manyoya meupe na majani tambarare kidogo.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1522,7 +1522,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-gougunao": {
       "name": "Gougunao",
-      "oneLine": "Chai ya kijani kutoka Mlima Gougunao, Suichuan, Jiangxi, inayotambulika kwa harufu ya maua kama okidi na utamu laini.",
+      "oneLine": "Chai ya kijani kutoka Mlima Gougunao, Suichuan — Jiangxi, inayotambulika kwa harufu ya maua kama okidi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1537,7 +1537,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wuyuan-mingmei": {
       "name": "Wuyuan Mingmei",
-      "oneLine": "Chai ya kijani iliyokaangwa yenye umbo la nyusi iliyoundwa Wuyuan mwaka 1958, yenye harufu nyororo ya kijani na utamu laini.",
+      "oneLine": "Chai ya kijani iliyokaangwa yenye umbo la nyusi iliyoundwa Wuyuan mwaka 1958 — yenye harufu nyororo ya kijani na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1552,7 +1552,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-mengding-ganlu": {
       "name": "Mengding Ganlu",
-      "oneLine": "Chai ya kijani iliyokaangwa kutoka Mlima Mengding, iliyokaangwa na kusokotwa mara tatu, yenye ladha ya kashewnati na maharagwe na utamu safi unaorudi.",
+      "oneLine": "Chai ya kijani iliyokaangwa kutoka Mlima Mengding — iliyokaangwa na kusokotwa mara tatu, yenye ladha ya kashewnati na maharagwe na utamu safi unaorudi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1567,7 +1567,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-hanzhong-xianhao": {
       "name": "Hanzhong Xianhao",
-      "oneLine": "Chai ya kijani kutoka Hanzhong, Shaanxi, ambayo jani lake nene la masika baada ya majira marefu ya baridi hutoa majani, maua na utamu unaodumu.",
+      "oneLine": "Chai ya kijani kutoka Hanzhong, Shaanxi — ambayo jani lake nene la masika baada ya majira marefu ya baridi hutoa majani, maua na utamu unaodumu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1582,7 +1582,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-huiming": {
       "name": "Chai ya Huiming",
-      "oneLine": "Chai ya kijani iliyokaangwa kutoka Mlima Chimu, Jingning, inayotambulika kwa maua kama okidi na utamu safi wa umami.",
+      "oneLine": "Chai ya kijani iliyokaangwa kutoka Mlima Chimu — Jingning, inayotambulika kwa maua kama okidi na utamu safi wa umami.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1597,7 +1597,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-boseong": {
       "name": "Chai ya Kijani ya Boseong",
-      "oneLine": "Chai ya kijani ya Boseong, iliyosajiliwa kama dalili ya kwanza ya kijiografia ya Korea, ikitofautiana kwa umami na uzito kulingana na daraja la tarehe ya kuchuma.",
+      "oneLine": "Chai ya kijani ya Boseong, iliyosajiliwa kama dalili ya kwanza ya kijiografia ya Korea — ikitofautiana kwa umami na uzito kulingana na daraja la tarehe ya kuchuma.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -1612,7 +1612,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-sanxia-biluochun": {
       "name": "Biluochun (Sanxia)",
-      "oneLine": "Chai ya kijani iliyokaangwa iliyosokotwa kwa mizunguko kutoka Sanxia ya Taiwan, iliyotengenezwa kutoka Qingxin Ganzai, yenye harufu safi ya kijani na utamu wa maharagwe ya mung.",
+      "oneLine": "Chai ya kijani iliyokaangwa iliyosokotwa kwa mizunguko kutoka Sanxia ya Taiwan — iliyotengenezwa kutoka Qingxin Ganzai, yenye harufu safi ya kijani na utamu wa maharagwe ya mung.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1627,7 +1627,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kabusecha": {
       "name": "Kabusecha",
-      "oneLine": "Chai ya kijani ya Kijapani iliyotiwa kivuli wiki moja hadi mbili kabla ya mavuno, kati ya sencha na gyokuro, yenye umami na utamu mbele.",
+      "oneLine": "Chai ya kijani ya Kijapani iliyotiwa kivuli wiki moja hadi mbili kabla ya mavuno — kati ya sencha na gyokuro, yenye umami na utamu mbele.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1642,7 +1642,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kamairicha": {
       "name": "Kamairicha",
-      "oneLine": "Chai ya kijani iliyokaangwa iliyobaki Kyushu katika Japan ya chai iliyopikwa kwa mvuke, inayotambulika kwa harufu ya kuchomwa ya sufuria na utamu mwepesi.",
+      "oneLine": "Chai ya kijani iliyokaangwa iliyobaki Kyushu katika Japan ya chai iliyopikwa kwa mvuke — inayotambulika kwa harufu ya kuchomwa ya sufuria na utamu mwepesi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1657,7 +1657,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-dafo-longjing": {
       "name": "Dafo Longjing",
-      "oneLine": "Chai ya kijani tambarare iliyokaangwa kutoka Xinchang, Zhejiang, inayotambulika kwa kuchomwa kama maharagwe na kashewnati na utamu mwepesi.",
+      "oneLine": "Chai ya kijani tambarare iliyokaangwa kutoka Xinchang, Zhejiang — inayotambulika kwa kuchomwa kama maharagwe na kashewnati na utamu mwepesi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1672,7 +1672,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-laoshan": {
       "name": "Chai ya Kijani ya Laoshan",
-      "oneLine": "Chai ya kijani iliyokaangwa kutoka Laoshan, Qingdao, inayotambulika kwa kuchomwa kama njegere, utamu mzito na uimara mrefu.",
+      "oneLine": "Chai ya kijani iliyokaangwa kutoka Laoshan, Qingdao — inayotambulika kwa kuchomwa kama njegere, utamu mzito na uimara mrefu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1687,7 +1687,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-xingongyi": {
       "name": "Chai Nyeupe ya Mbinu Mpya",
-      "oneLine": "Chai nyeupe iliyoundwa Fuding mwaka 1968 kwa kuongeza kusokota kidogo baada ya kunyauka, ikiweka tabaka za maua na kuchomwa hafifu juu ya utamu laini.",
+      "oneLine": "Chai nyeupe iliyoundwa Fuding mwaka 1968 kwa kuongeza kusokota kidogo baada ya kunyauka — ikiweka tabaka za maua na kuchomwa hafifu juu ya utamu laini.",
       "oxidation": "takriban 20%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1702,7 +1702,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-yueguangbai": {
       "name": "Nyeupe ya Mwanga wa Mwezi",
-      "oneLine": "Chai nyeupe ya majani makubwa ya Yunnan ambayo jani lake hukauka likiwa jeupe upande mmoja na jeusi upande mwingine, yenye utamu wa matunda yaliyokaushwa na asali.",
+      "oneLine": "Chai nyeupe ya majani makubwa ya Yunnan ambayo jani lake hukauka likiwa jeupe upande mmoja na jeusi upande mwingine — yenye utamu wa matunda yaliyokaushwa na asali.",
       "oxidation": "takriban 15%",
       "ratioNote": "g 4 kwa ml 150",
       "rounds": "mimino 4",
@@ -1717,7 +1717,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-lingyun-baihao": {
       "name": "Lingyun Baihao",
-      "oneLine": "Chai nyeupe kutoka kwa machipukizi ya majani makubwa yenye manyoya huko Lingyun, Guangxi, yenye maua meupe na utamu mwepesi safi.",
+      "oneLine": "Chai nyeupe kutoka kwa machipukizi ya majani makubwa yenye manyoya huko Lingyun — Guangxi, yenye maua meupe na utamu mwepesi safi.",
       "oxidation": "takriban 10%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1732,7 +1732,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-beigang-maojian": {
       "name": "Beigang Maojian",
-      "oneLine": "Chai ndogo ya njano ya mtindo wa nyuzi kutoka Beigang, Yueyang, yenye harufu safi, kinywaji cha dhahabu na utamu kamili uliozunguka.",
+      "oneLine": "Chai ndogo ya njano ya mtindo wa nyuzi kutoka Beigang — Yueyang, yenye harufu safi, kinywaji cha dhahabu na utamu kamili uliozunguka.",
       "oxidation": "takriban 12%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1747,7 +1747,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-weishan-maojian": {
       "name": "Weishan Maojian",
-      "oneLine": "Chai ndogo ya njano kutoka Weishan, Ningxiang, iliyokaushwa kwa moshi baada ya kuwa njano, yenye kijani kinachoonekana kupitia njano na utamu wa nafaka chini yake.",
+      "oneLine": "Chai ndogo ya njano kutoka Weishan, Ningxiang, iliyokaushwa kwa moshi baada ya kuwa njano — yenye kijani kinachoonekana kupitia njano na utamu wa nafaka chini yake.",
       "oxidation": "takriban 15%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1762,7 +1762,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-wenzhou-huangtang": {
       "name": "Pingyang Huangtang",
-      "oneLine": "Chai ndogo ya njano ya Pingyang iliyotengenezwa kwa kuwa njano mara tisa na kuokwa mara tisa, yenye kinywaji cha njano ya aprikoti na harufu ya nafaka ya mahindi matamu.",
+      "oneLine": "Chai ndogo ya njano ya Pingyang iliyotengenezwa kwa kuwa njano mara tisa na kuokwa mara tisa — yenye kinywaji cha njano ya aprikoti na harufu ya nafaka ya mahindi matamu.",
       "oxidation": "takriban 12%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3",
@@ -1777,7 +1777,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-wanxi-huangdacha": {
       "name": "Chai ya Wanxi Huangda",
-      "oneLine": "Chai ya manjano yenye majani makubwa kutoka magharibi mwa Anhui, iliyotengenezwa kwa majani yaliyokomaa na mashina marefu, yenye harufu ya nafaka zilizokaangwa na utamu mzito.",
+      "oneLine": "Chai ya manjano yenye majani makubwa kutoka magharibi mwa Anhui — iliyotengenezwa kwa majani yaliyokomaa na mashina marefu, yenye harufu ya nafaka zilizokaangwa na utamu mzito.",
       "oxidation": "karibu 20%",
       "ratioNote": "5 g kwa ml 200",
       "rounds": "Mara 3 za kuloweka",
@@ -1792,7 +1792,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-yuanan-luyuan": {
       "name": "Chai ya Yu'an Luyuan",
-      "oneLine": "Chai ya manjano kutoka karibu na Hekalu la Luyuan, yenye majani yaliyojikunja kama pete, kinywaji cha rangi ya aprikoti-manjano na utamu wa nafaka na kashtanati.",
+      "oneLine": "Chai ya manjano kutoka karibu na Hekalu la Luyuan — yenye majani yaliyojikunja kama pete, kinywaji cha rangi ya aprikoti-manjano na utamu wa nafaka na kashtanati.",
       "oxidation": "karibu 15%",
       "ratioNote": "3 g kwa ml 150",
       "rounds": "Mara 3 za kuloweka",
@@ -1807,7 +1807,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-rougui": {
       "name": "Wuyi Rougui",
-      "oneLine": "Chai ya mwambani ya Wuyi yenye viungo vinavyofanana na mdalasini, utamu wa kuokwa kwa mkaa na mwisho mzito wa ladha ya mwamba.",
+      "oneLine": "Chai ya mwambani ya Wuyi yenye viungo vinavyofanana na mdalasini — utamu wa kuokwa kwa mkaa na mwisho mzito wa ladha ya mwamba.",
       "oxidation": "karibu 50%",
       "ratioNote": "7 g katika gaiwan ya ml 110",
       "rounds": "Mara 8+ za kuloweka",
@@ -1837,7 +1837,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dayuling": {
       "name": "Oolong ya Milima Mirefu (Dayuling)",
-      "oneLine": "Oolong ya Qingxin iliyosokotwa kuwa mipira kutoka nyanda za juu zenye baridi zaidi ya m 2,200, yenye harufu safi ya maua na utamu wa ubaridi.",
+      "oneLine": "Oolong ya Qingxin iliyosokotwa kuwa mipira kutoka nyanda za juu zenye baridi zaidi ya m 2,200 — yenye harufu safi ya maua na utamu wa ubaridi.",
       "oxidation": "karibu 20%",
       "ratioNote": "6 g kwa ml 150",
       "rounds": "Mara 8 za kuloweka",
@@ -1852,7 +1852,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-shanlinxi": {
       "name": "Oolong ya Milima Mirefu (Shanlinxi)",
-      "oneLine": "Oolong ya Qingxin iliyosokotwa kuwa mipira kutoka eneo la milima mirefu lenye msitu wa mierezi na ukungu, yenye maua safi na utamu safi.",
+      "oneLine": "Oolong ya Qingxin iliyosokotwa kuwa mipira kutoka eneo la milima mirefu lenye msitu wa mierezi na ukungu — yenye maua safi na utamu safi.",
       "oxidation": "karibu 20%",
       "ratioNote": "6 g kwa ml 150",
       "rounds": "Mara 7 za kuloweka",
@@ -1867,7 +1867,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-lishan": {
       "name": "Oolong ya Milima Mirefu (Lishan)",
-      "oneLine": "Chai ya milima mirefu ya Qingxin Oolong kutoka Lishan, Heping, Taichung, yenye harufu ya maua na matunda na utamu safi kutoka uoksidishaji mwepesi.",
+      "oneLine": "Chai ya milima mirefu ya Qingxin Oolong kutoka Lishan, Heping — Taichung, yenye harufu ya maua na matunda na utamu safi kutoka uoksidishaji mwepesi.",
       "oxidation": "karibu 20%",
       "ratioNote": "6 g kwa ml 150",
       "rounds": "Mara 8 za kuloweka",
@@ -1882,7 +1882,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-huangjingui": {
       "name": "Huang Jin Gui",
-      "oneLine": "Oolong ya Anxi iliyotengenezwa kutoka aina ya Huangdan, yenye kinywaji cha dhahabu na harufu kali ya maua inayofanana na osmanthus.",
+      "oneLine": "Oolong ya Anxi iliyotengenezwa kutoka aina ya Huangdan — yenye kinywaji cha dhahabu na harufu kali ya maua inayofanana na osmanthus.",
       "oxidation": "karibu 35%",
       "ratioNote": "7 g katika gaiwan ya ml 110",
       "rounds": "Mara 6 za kuloweka",
@@ -1897,7 +1897,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-benshan": {
       "name": "Oolong ya Benshan",
-      "oneLine": "Oolong nyepesi ya Anxi kutoka aina ya Benshan, yenye harufu hafifu ya okidi na utamu safi.",
+      "oneLine": "Oolong nyepesi ya Anxi kutoka aina ya Benshan — yenye harufu hafifu ya okidi na utamu safi.",
       "oxidation": "karibu 35%",
       "ratioNote": "7 g katika gaiwan ya ml 110",
       "rounds": "Mara 7 za kuloweka",
@@ -1987,7 +1987,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-thai-doi": {
       "name": "Oolong ya Doi Mae Salong",
-      "oneLine": "Oolong ya aina na mbinu za Taiwan iliyokita mizizi katika nyanda za juu za kaskazini mwa Thailand, yenye maua mepesi na utamu laini.",
+      "oneLine": "Oolong ya aina na mbinu za Taiwan iliyokita mizizi katika nyanda za juu za kaskazini mwa Thailand — yenye maua mepesi na utamu laini.",
       "oxidation": "karibu 25%",
       "ratioNote": "6 g kwa ml 150",
       "rounds": "Mara 6 za kuloweka",
@@ -2002,7 +2002,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-vietnam-mocchau": {
       "name": "Oolong ya Moc Chau",
-      "oneLine": "Oolong iliyotengenezwa kutoka aina za Taiwan kwenye uwanda wa juu wa Moc Chau wa Vietnam, yenye majani, maua mepesi na utamu safi.",
+      "oneLine": "Oolong iliyotengenezwa kutoka aina za Taiwan kwenye uwanda wa juu wa Moc Chau wa Vietnam — yenye majani, maua mepesi na utamu safi.",
       "oxidation": "karibu 30%",
       "ratioNote": "6 g kwa ml 150",
       "rounds": "Mara 5 za kuloweka",
@@ -2017,7 +2017,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-lapsang-unsmoked": {
       "name": "Zhengshan Xiaozhong (isiyofukizwa moshi)",
-      "oneLine": "Zhengshan Xiaozhong isiyofukizwa moshi kutoka Tongmuguan ikiwa moshi wa msonobari umeondolewa, ikionyesha matunda yaliyokaushwa, asali na maua kwa usafi.",
+      "oneLine": "Zhengshan Xiaozhong isiyofukizwa moshi kutoka Tongmuguan ikiwa moshi wa msonobari umeondolewa — ikionyesha matunda yaliyokaushwa, asali na maua kwa usafi.",
       "oxidation": "karibu 90%",
       "ratioNote": "3 g kwa ml 150",
       "rounds": "Mara 3 za kuloweka",
@@ -2032,7 +2032,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-yingde": {
       "name": "Yingde",
-      "oneLine": "Chai nyeusi kutoka jani kubwa la Yingde huko Guangdong, yenye kimea, asali na matunda mekundu yanayoonekana wazi katika kinywaji kilichokolea.",
+      "oneLine": "Chai nyeusi kutoka jani kubwa la Yingde huko Guangdong — yenye kimea, asali na matunda mekundu yanayoonekana wazi katika kinywaji kilichokolea.",
       "oxidation": "karibu 95%",
       "ratioNote": "3 g kwa ml 200; 5 g kwa ml 150 kwa chai ya maziwa",
       "rounds": "Mara 3 za kuloweka",
@@ -2047,7 +2047,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-rize": {
       "name": "Rize Cay",
-      "oneLine": "Chai nyeusi kutoka Rize kwenye pwani ya Bahari Nyeusi, yenye kimea na mkate uliookwa vilivyoshikiliwa katika kinywaji chekundu kilichokolea.",
+      "oneLine": "Chai nyeusi kutoka Rize kwenye pwani ya Bahari Nyeusi — yenye kimea na mkate uliookwa vilivyoshikiliwa katika kinywaji chekundu kilichokolea.",
       "oxidation": "karibu 95%",
       "ratioNote": "4 g kwa ml 150",
       "rounds": "Mara 2 za kuloweka",
@@ -2062,7 +2062,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-cameron": {
       "name": "Cameron Highlands (Teh Hitam)",
-      "oneLine": "Chai nyeusi (teh hitam) kutoka Nyanda za Juu za Cameron za Malaysia, yenye kimea na nafaka iliyochomwa katika kinywaji kilichokolea.",
+      "oneLine": "Chai nyeusi (teh hitam) kutoka Nyanda za Juu za Cameron za Malaysia — yenye kimea na nafaka iliyochomwa katika kinywaji kilichokolea.",
       "oxidation": "karibu 95%",
       "ratioNote": "3 g kwa ml 200",
       "rounds": "Mara 2 za kuloweka",
@@ -2077,7 +2077,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-rwanda": {
       "name": "Chai Nyeusi (Rwanda) CTC",
-      "oneLine": "Chai nyeusi ya nyanda za juu za Afrika Mashariki: kimea chenye ukingo angavu juu ya kinywaji chekundu kilichokolea.",
+      "oneLine": "Chai nyeusi ya nyanda za juu za Afrika Mashariki — kimea chenye ukingo angavu juu ya kinywaji chekundu kilichokolea.",
       "oxidation": "karibu 95%",
       "ratioNote": "3 g kwa ml 200",
       "rounds": "Mara 2 za kuloweka",
@@ -2092,7 +2092,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-dooars": {
       "name": "Dooars CTC",
-      "oneLine": "Chai nyeusi ya CTC kutoka tambarare zilizo chini ya Darjeeling: kimea na mkate uliookwa katika kinywaji kilichokolea kinachochukua maziwa vizuri.",
+      "oneLine": "Chai nyeusi ya CTC kutoka tambarare zilizo chini ya Darjeeling — kimea na mkate uliookwa katika kinywaji kilichokolea kinachochukua maziwa vizuri.",
       "oxidation": "karibu 92%",
       "ratioNote": "3 g kwa ml 200",
       "rounds": "Mara 2 za kuloweka",
@@ -2107,7 +2107,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-fuzhuan": {
       "name": "Chai ya Tofali ya Fu",
-      "oneLine": "Chai ya tofali iliyochachushwa baadaye yenye maua ya dhahabu ya manjano ndani, yenye harufu ya uyoga na nafaka na utamu wa mviringo.",
+      "oneLine": "Chai ya tofali iliyochachushwa baadaye yenye maua ya dhahabu ya manjano ndani — yenye harufu ya uyoga na nafaka na utamu wa mviringo.",
       "oxidation": "imechachushwa baadaye",
       "ratioNote": "5 g kwa ml 150; suuza mara moja",
       "rounds": "Mara 8 za kuloweka",
@@ -2122,7 +2122,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-qianliang": {
       "name": "Chai ya Qianliang",
-      "oneLine": "Chai nyeusi ya Anhua iliyobanwa kama gogo refu lililofungwa kwa mianzi; ikikatwa na kulowekwa, hutoa mianzi, udongo na utamu mzito.",
+      "oneLine": "Chai nyeusi ya Anhua iliyobanwa kama gogo refu lililofungwa kwa mianzi — ikikatwa na kulowekwa, hutoa mianzi, udongo na utamu mzito.",
       "oxidation": "imechachushwa baadaye",
       "ratioNote": "5 g kwa ml 150; suuza mara moja",
       "rounds": "Mara 8 za kuloweka",
@@ -2137,7 +2137,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-kangzhuan": {
       "name": "Chai ya Kangzhuan",
-      "oneLine": "Chai ya giza iliyobanwa kutoka Ya'an, Sichuan, iliyokuwa ikisafirishwa Tibet; ladha ya udongo na nafaka yenye utamu mzito unaolainishwa na siagi.",
+      "oneLine": "Chai ya giza iliyobanwa kutoka Ya'an, Sichuan, iliyokuwa ikisafirishwa Tibet — ladha ya udongo na nafaka yenye utamu mzito unaolainishwa na siagi.",
       "oxidation": "iliyochachushwa baadaye",
       "ratioNote": "5 g kwa 150 ml; suuza mara moja",
       "rounds": "Miloweko 7",
@@ -2152,7 +2152,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-laoqingzhuan": {
       "name": "Lao Qingzhuan",
-      "oneLine": "Chai ya giza ya tofali katika familia ya qingzhuan ya Hubei, yenye udongo na nafaka tulivu juu ya utamu laini.",
+      "oneLine": "Chai ya giza ya tofali katika familia ya qingzhuan ya Hubei — yenye udongo na nafaka tulivu juu ya utamu laini.",
       "oxidation": "iliyochachushwa baadaye",
       "ratioNote": "5 g kwa 150 ml; suuza mara moja",
       "rounds": "Miloweko 7",
@@ -2167,7 +2167,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-tianjian": {
       "name": "Chai ya Tianjian",
-      "oneLine": "Daraja la juu zaidi la majani huru ya chai ya giza ya Anhua, yenye moshi mwepesi wa msonobari na utamu kama wa tende katika kinywaji safi.",
+      "oneLine": "Daraja la juu zaidi la majani huru ya chai ya giza ya Anhua — yenye moshi mwepesi wa msonobari na utamu kama wa tende katika kinywaji safi.",
       "oxidation": "iliyochachushwa baadaye",
       "ratioNote": "5 g kwa 150 ml; suuza mara moja",
       "rounds": "Miloweko 8",
@@ -2182,7 +2182,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-guihua": {
       "name": "Chai ya Osmanthus",
-      "oneLine": "Chai iliyonukishwa kwa osmanthus ya vuli kwa kupangwa tabaka, yenye harufu tamu ya maua ya aprikoti na pichi katikati.",
+      "oneLine": "Chai iliyonukishwa kwa osmanthus ya vuli kwa kupangwa tabaka — yenye harufu tamu ya maua ya aprikoti na pichi katikati.",
       "oxidation": "takriban 60% (hutegemea msingi)",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Miloweko 3",
@@ -2227,7 +2227,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-cassia-seed": {
       "name": "Chai ya Mbegu za Cassia",
-      "oneLine": "Mbegu za cassia zilizokaangwa zikilowekwa kama kinywaji kisicho na kafeini, chenye ladha ya nafaka iliyokaangwa, uchungu hafifu na utamu kidogo mwishoni.",
+      "oneLine": "Mbegu za cassia zilizokaangwa zikilowekwa kama kinywaji kisicho na kafeini — chenye ladha ya nafaka iliyokaangwa, uchungu hafifu na utamu kidogo mwishoni.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Miloweko 2",
@@ -2242,7 +2242,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-burdock": {
       "name": "Chai ya Burdock",
-      "oneLine": "Mzizi wa burdock uliokatwa mwembamba, kukaushwa na kukaangwa, ukilowekwa bila kafeini wenye ladha ya udongo iliyokaangwa, utamu mtulivu na mwisho wa uchungu hafifu.",
+      "oneLine": "Mzizi wa burdock uliokatwa mwembamba, kukaushwa na kukaangwa — ukilowekwa bila kafeini wenye ladha ya udongo iliyokaangwa, utamu mtulivu na mwisho wa uchungu hafifu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Miloweko 2",
@@ -2257,7 +2257,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-gugija": {
       "name": "Chai ya Matunda ya Goji",
-      "oneLine": "Matunda makavu ya goji yaliyolowekwa bila kafeini, yenye utamu hafifu na harufu ya matunda makavu katika kinywaji cha manjano hafifu.",
+      "oneLine": "Matunda makavu ya goji yaliyolowekwa bila kafeini — yenye utamu hafifu na harufu ya matunda makavu katika kinywaji cha manjano hafifu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Miloweko 2",
@@ -2272,7 +2272,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-cornsilk": {
       "name": "Chai ya Nywele za Mahindi",
-      "oneLine": "Nywele za mahindi zilizokaushwa na kukaangwa, zikilowekwa bila kafeini kama kinywaji cha kiangazi chenye harufu ya nafaka yenye ladha ya chumvi ya maji ya kuchemshia mahindi na utamu hafifu.",
+      "oneLine": "Nywele za mahindi zilizokaushwa na kukaangwa — zikilowekwa bila kafeini kama kinywaji cha kiangazi chenye harufu ya nafaka yenye ladha ya chumvi ya maji ya kuchemshia mahindi na utamu hafifu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Miloweko 2",
@@ -2287,7 +2287,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-chunseol": {
       "name": "Chunseol",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutokana na machipukizi ya kwanza ya masika ya Samae Dawon kwenye Mlima Mudeung, yenye harufu safi nyepesi na utamu laini.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutokana na machipukizi ya kwanza ya masika ya Samae Dawon kwenye Mlima Mudeung — yenye harufu safi nyepesi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miloweko 3",
@@ -2302,7 +2302,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tencha": {
       "name": "Tencha",
-      "oneLine": "Jani lisilosagwa la matcha, lililolimwa kivulini, kukaushwa kwa mvuke na kukaushwa bila kusongwa, lenye rangi ya kijani nzito na ladha nzito ya umami.",
+      "oneLine": "Jani lisilosagwa la matcha, lililolimwa kivulini — kukaushwa kwa mvuke na kukaushwa bila kusongwa, lenye rangi ya kijani nzito na ladha nzito ya umami.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 100 ml",
       "rounds": "Miloweko 3",
@@ -2317,7 +2317,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-funmatsu": {
       "name": "Funmatsu (Sencha ya Unga)",
-      "oneLine": "Sencha iliyosagwa laini na kusimamishwa majini ili inywewe pamoja na jani lote, ikitoa harufu kali ya kijani na uchungu.",
+      "oneLine": "Sencha iliyosagwa laini na kusimamishwa majini ili inywewe pamoja na jani lote — ikitoa harufu kali ya kijani na uchungu.",
       "oxidation": "0%",
       "ratioNote": "1.5 g kwa 150 ml",
       "rounds": "Kipimo 1",
@@ -2332,7 +2332,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-konacha": {
       "name": "Konacha",
-      "oneLine": "Vipande vya majani vilivyochekechwa kutoka kusafisha sencha na gyokuro, vikiloweka haraka na kwa nguvu vyenye mwisho wenye ukingo wa uchungu.",
+      "oneLine": "Vipande vya majani vilivyochekechwa kutoka kusafisha sencha na gyokuro — vikiloweka haraka na kwa nguvu vyenye mwisho wenye ukingo wa uchungu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miloweko 3",
@@ -2347,7 +2347,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-darjeeling": {
       "name": "Chai Nyeupe ya Darjeeling",
-      "oneLine": "Chai nyeupe ya machipukizi machanga yaliyokaushwa kama yalivyo katika mashamba ya juu ya Darjeeling, yenye maua meupe, utamu safi na dalili hafifu ya muscatel.",
+      "oneLine": "Chai nyeupe ya machipukizi machanga yaliyokaushwa kama yalivyo katika mashamba ya juu ya Darjeeling — yenye maua meupe, utamu safi na dalili hafifu ya muscatel.",
       "oxidation": "Takriban 8%",
       "ratioNote": "2.5 g kwa 200 ml",
       "rounds": "Miloweko 2",
@@ -2362,7 +2362,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-qilai": {
       "name": "Oolong ya Mlima Mrefu ya Qilai",
-      "oneLine": "Oolong ya mlima mrefu ya Taiwan kutoka eneo la Mlima Qilai kwa 1,400–2,060 m, yenye maua safi na utamu wenye ubaridi.",
+      "oneLine": "Oolong ya mlima mrefu ya Taiwan kutoka eneo la Mlima Qilai kwa 1,400–2,060 m — yenye maua safi na utamu wenye ubaridi.",
       "oxidation": "20%",
       "ratioNote": "6 g kwa 150 ml",
       "rounds": "Miloweko 6–7",
@@ -2377,7 +2377,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-honey": {
       "name": "Oolong Yenye Harufu ya Asali",
-      "oneLine": "Oolong ya Taiwan iliyosongwa kuwa mpira kutokana na majani yaliyoumwa na wadudu warukaji wa majani, yenye harufu ya asali na pichi iliyoiva; jina huonyesha mbinu, si aina ya mmea.",
+      "oneLine": "Oolong ya Taiwan iliyosongwa kuwa mpira kutokana na majani yaliyoumwa na wadudu warukaji wa majani, yenye harufu ya asali na pichi iliyoiva — jina huonyesha mbinu, si aina ya mmea.",
       "oxidation": "50%",
       "ratioNote": "6 g kwa 150 ml",
       "rounds": "Miloweko 5–6",
@@ -2392,7 +2392,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-red": {
       "name": "Oolong Nyekundu",
-      "oneLine": "Oolong iliyooksidiwa sana iliyotengenezwa Luye, Taitung mwaka 2008, yenye matunda yaliyoiva, asali na utamu wa nafaka iliyokaangwa; jina huonyesha mbinu, si aina ya mmea.",
+      "oneLine": "Oolong iliyooksidiwa sana iliyotengenezwa Luye, Taitung mwaka 2008, yenye matunda yaliyoiva, asali na utamu wa nafaka iliyokaangwa — jina huonyesha mbinu, si aina ya mmea.",
       "oxidation": "takriban 75%",
       "ratioNote": "6 g kwa 150 ml",
       "rounds": "Miloweko 6–7",
@@ -2407,7 +2407,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-qilan": {
       "name": "Qilan",
-      "oneLine": "Aina ya kisasa iliyochaguliwa iliyopewa jina kwa harufu ya okidi, inayouzwa katika mitindo tofauti ya harufu safi ya Pinghe na chai ya mwamba ya Wuyi.",
+      "oneLine": "Aina ya kisasa iliyochaguliwa iliyopewa jina kwa harufu ya okidi — inayouzwa katika mitindo tofauti ya harufu safi ya Pinghe na chai ya mwamba ya Wuyi.",
       "oxidation": "45%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 7–8",
@@ -2422,7 +2422,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-meizhan": {
       "name": "Meizhan",
-      "oneLine": "Aina yenye asili ya Anxi, inayoweza kutumika kwa chai za oolong, nyeusi na kijani, hapa kama oolong yenye harufu ya maua ya plamu.",
+      "oneLine": "Aina yenye asili ya Anxi, inayoweza kutumika kwa chai za oolong — nyeusi na kijani, hapa kama oolong yenye harufu ya maua ya plamu.",
       "oxidation": "40%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 6–7",
@@ -2437,7 +2437,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-tieluohan": {
       "name": "Tie Luo Han",
-      "oneLine": "Chai ya mwamba ya Wuyi inayohesabiwa miongoni mwa vichaka vinne maarufu vya jadi vilivyo vya zamani zaidi, yenye harufu ya mimea ya dawa na utamu mzito.",
+      "oneLine": "Chai ya mwamba ya Wuyi inayohesabiwa miongoni mwa vichaka vinne maarufu vya jadi vilivyo vya zamani zaidi — yenye harufu ya mimea ya dawa na utamu mzito.",
       "oxidation": "55%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 7–8",
@@ -2452,7 +2452,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-baijiguan": {
       "name": "Bai Ji Guan",
-      "oneLine": "Moja ya vichaka vinne maarufu vya jadi, chai ya mwamba yenye maua safi kutokana na machipukizi meupe na ukaangaji mwepesi.",
+      "oneLine": "Moja ya vichaka vinne maarufu vya jadi — chai ya mwamba yenye maua safi kutokana na machipukizi meupe na ukaangaji mwepesi.",
       "oxidation": "40%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 6–7",
@@ -2467,7 +2467,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-shuijingui": {
       "name": "Shui Jin Gui",
-      "oneLine": "Moja ya vichaka vinne maarufu vya jadi, chai ya mwamba ya Wuyi yenye maua laini na utamu wa mviringo laini.",
+      "oneLine": "Moja ya vichaka vinne maarufu vya jadi — chai ya mwamba ya Wuyi yenye maua laini na utamu wa mviringo laini.",
       "oxidation": "50%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 7–8",
@@ -2482,7 +2482,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-bantianyao": {
       "name": "Ban Tian Yao",
-      "oneLine": "Oolong ya mingcong kutoka kiunoni mwa mwamba wa Wuyi, yenye ladha za okidi na asali, ladha ya madini ya mwamba na mwisho mrefu.",
+      "oneLine": "Oolong ya mingcong kutoka kiunoni mwa mwamba wa Wuyi — yenye ladha za okidi na asali, ladha ya madini ya mwamba na mwisho mrefu.",
       "oxidation": "50%",
       "ratioNote": "7 g kwa 110 ml",
       "rounds": "Miloweko 7–8",
@@ -2497,7 +2497,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhangping": {
       "name": "Zhangping Shuixian",
-      "oneLine": "Oolong adimu iliyobanwa ya majani ya Shuixian iliyowekwa katika keki za mraba zilizofungwa kwa karatasi, yenye harufu ya okidi na utamu safi.",
+      "oneLine": "Oolong adimu iliyobanwa ya majani ya Shuixian iliyowekwa katika keki za mraba zilizofungwa kwa karatasi — yenye harufu ya okidi na utamu safi.",
       "oxidation": "30%",
       "ratioNote": "6 g kwa 150 ml",
       "rounds": "Mimino 6–7",
@@ -2512,7 +2512,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-yunnan": {
       "name": "Oolong ya Yunnan",
-      "oneLine": "Oolong iliyotengenezwa kwa mbinu za Taiwan huko Yunnan, nyumbani kwa pu'er, yenye utamu mzito, maua na mwili mnene.",
+      "oneLine": "Oolong iliyotengenezwa kwa mbinu za Taiwan huko Yunnan — nyumbani kwa pu'er, yenye utamu mzito, maua na mwili mnene.",
       "oxidation": "30%",
       "ratioNote": "6 g kwa 150 ml",
       "rounds": "Mimino 5–6",
@@ -2527,7 +2527,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-darjeeling": {
       "name": "Oolong ya Darjeeling",
-      "oneLine": "Oolong ya kundi dogo kutoka bustani za Darjeeling, uoksidishaji umesimamishwa katikati, yenye noti za zabibu muscatel, aprikoti na maua.",
+      "oneLine": "Oolong ya kundi dogo kutoka bustani za Darjeeling — uoksidishaji umesimamishwa katikati, yenye noti za zabibu muscatel, aprikoti na maua.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Mimino 4–5",
@@ -2542,7 +2542,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-huangzhi": {
       "name": "Huangzhi Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya gardenia hutoka kwenye jani lenyewe, yenye maua matamu na mwisho safi.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya gardenia hutoka kwenye jani lenyewe — yenye maua matamu na mwisho safi.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2557,7 +2557,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-moli": {
       "name": "Moli Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya yasmini hutoka kwenye jani lenyewe, yenye maua matamu na mwisho safi.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya yasmini hutoka kwenye jani lenyewe — yenye maua matamu na mwisho safi.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2572,7 +2572,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-yangmei": {
       "name": "Yangmei Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya bayberry hutoka kwenye jani lenyewe, yenye maua matamu na mwisho safi.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya bayberry hutoka kwenye jani lenyewe — yenye maua matamu na mwisho safi.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2587,7 +2587,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-huangcha": {
       "name": "Huangcha Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya chai ya manjano hutoka kwenye jani lenyewe, yenye maua matamu na mwisho safi.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix ambayo harufu yake ya chai ya manjano hutoka kwenye jani lenyewe — yenye maua matamu na mwisho safi.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2602,7 +2602,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-xingren": {
       "name": "Xingren Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la lozi iliyochomwa, yenye harufu ya njugu kutoka kwenye jani lenyewe na bila lozi iliyoongezwa.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la lozi iliyochomwa — yenye harufu ya njugu kutoka kwenye jani lenyewe na bila lozi iliyoongezwa.",
       "oxidation": "takriban 45%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 8",
@@ -2617,7 +2617,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-rougui": {
       "name": "Rougui Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la kiungo chenye joto kinachofanana na mdalasini, bila mdalasini ulioongezwa na haihusiani na Rougui ya Wuyi.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la kiungo chenye joto kinachofanana na mdalasini — bila mdalasini ulioongezwa na haihusiani na Rougui ya Wuyi.",
       "oxidation": "takriban 50%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2632,7 +2632,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-guihua": {
       "name": "Guihua Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la ua la osmanthus, harufu yake tamu ya maua ikitoka kwenye jani bila maua yaliyoongezwa.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la ua la osmanthus — harufu yake tamu ya maua ikitoka kwenye jani bila maua yaliyoongezwa.",
       "oxidation": "takriban 35%",
       "ratioNote": "5 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 8",
@@ -2647,7 +2647,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-zhilan": {
       "name": "Zhilan Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la harufu ya okidi ya zhilan, harufu yake iliyosafishwa ya maua ikitoka kwenye jani bila okidi iliyoongezwa.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la harufu ya okidi ya zhilan — harufu yake iliyosafishwa ya maua ikitoka kwenye jani bila okidi iliyoongezwa.",
       "oxidation": "takriban 40%",
       "ratioNote": "5 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 10",
@@ -2662,7 +2662,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-yelai": {
       "name": "Yelai Xiang Dancong",
-      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la ua la yelai linalochanua usiku, utamu wake mnene ukitoka kwenye jani bila maua yaliyoongezwa.",
+      "oneLine": "Aina ya harufu ya dancong ya Phoenix iliyopewa jina la ua la yelai linalochanua usiku — utamu wake mnene ukitoka kwenye jani bila maua yaliyoongezwa.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2677,7 +2677,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-tongtian": {
       "name": "Tongtian Xiang Dancong",
-      "oneLine": "Dancong ya Phoenix ya aina ya harufu ya ua la tangawizi, iliyopewa jina kwa sitiari badala ya kiungo chochote kilichoongezwa, yenye harufu ya maua inayopanda juu na utamu safi.",
+      "oneLine": "Dancong ya Phoenix ya aina ya harufu ya ua la tangawizi — iliyopewa jina kwa sitiari badala ya kiungo chochote kilichoongezwa, yenye harufu ya maua inayopanda juu na utamu safi.",
       "oxidation": "takriban 35%",
       "ratioNote": "5 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 10",
@@ -2692,7 +2692,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-youhua": {
       "name": "Youhua Xiang Dancong",
-      "oneLine": "Dancong ya Phoenix iliyopewa jina la harufu inayofanana na ua la balungi, bila ua lililoongezwa, inayoonyeshwa na harufu angavu ya ua la machungwa na utamu tofauti.",
+      "oneLine": "Dancong ya Phoenix iliyopewa jina la harufu inayofanana na ua la balungi — bila ua lililoongezwa, inayoonyeshwa na harufu angavu ya ua la machungwa na utamu tofauti.",
       "oxidation": "takriban 35%",
       "ratioNote": "5 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 8",
@@ -2707,7 +2707,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-songzhong": {
       "name": "Song Zhong Dancong",
-      "oneLine": "Ukoo mkongwe wa kichaka mama kutoka miinuko ya Wudong, wa aina ya Huangzhi inayofanana na gardenia, unaohukumiwa kwa harufu nzito ya maua, utamu unaorudi wenye nguvu na uvumilivu.",
+      "oneLine": "Ukoo mkongwe wa kichaka mama kutoka miinuko ya Wudong — wa aina ya Huangzhi inayofanana na gardenia, unaohukumiwa kwa harufu nzito ya maua, utamu unaorudi wenye nguvu na uvumilivu.",
       "oxidation": "takriban 45%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 10",
@@ -2722,7 +2722,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-baxian": {
       "name": "Baxian Dancong",
-      "oneLine": "Dancong ya Phoenix ya aina ya Zhilan inayofanana na okidi, iliyopewa jina kutokana na vipandikizi vinane vilivyonusurika, yenye harufu safi ya juu na utamu ulio sawa.",
+      "oneLine": "Dancong ya Phoenix ya aina ya Zhilan inayofanana na okidi — iliyopewa jina kutokana na vipandikizi vinane vilivyonusurika, yenye harufu safi ya juu na utamu ulio sawa.",
       "oxidation": "takriban 40%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 9",
@@ -2737,7 +2737,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-dawuye": {
       "name": "Da Wu Ye Dancong",
-      "oneLine": "Dancong ya Phoenix ya aina ya Xingren inayofanana na lozi, iliyopewa jina la majani yake makubwa meusi, yenye harufu na mwili mzito na utamu unaorudi baada ya uchungu.",
+      "oneLine": "Dancong ya Phoenix ya aina ya Xingren inayofanana na lozi — iliyopewa jina la majani yake makubwa meusi, yenye harufu na mwili mzito na utamu unaorudi baada ya uchungu.",
       "oxidation": "takriban 50%",
       "ratioNote": "6 g katika gaiwan ya 120 ml",
       "rounds": "Mimino takriban 10",
@@ -2782,7 +2782,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-chuanhong": {
       "name": "Chuanhong",
-      "oneLine": "Chai nyeusi ya gongfu ya Sichuan kutoka Yibin: harufu ya machungwa-karameli na maua, kisha utamu unaorudi.",
+      "oneLine": "Chai nyeusi ya gongfu ya Sichuan kutoka Yibin — harufu ya machungwa-karameli na maua, kisha utamu unaorudi.",
       "oxidation": "90%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 1–2",
@@ -2797,7 +2797,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-jiuqu": {
       "name": "Jiuqu Hongmei",
-      "oneLine": "Chai nyeusi ya Hangzhou kutoka jani la familia ya Longjing: ua la plamu, asali na utamu wa matunda yaliyokaushwa.",
+      "oneLine": "Chai nyeusi ya Hangzhou kutoka jani la familia ya Longjing — ua la plamu, asali na utamu wa matunda yaliyokaushwa.",
       "oxidation": "Takriban 85%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 1–2",
@@ -2812,7 +2812,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-mizhuan": {
       "name": "Mizhuan",
-      "oneLine": "Chai nyeusi iliyobanwa ya Hubei: vipande vya chai nyeusi na vumbi vilivyopikwa kwa mvuke kuwa tofali, yenye kinywaji kizito na ladha ya chumvi.",
+      "oneLine": "Chai nyeusi iliyobanwa ya Hubei — vipande vya chai nyeusi na vumbi vilivyopikwa kwa mvuke kuwa tofali, yenye kinywaji kizito na ladha ya chumvi.",
       "oxidation": "95%",
       "ratioNote": "5 g (iliyovunjwa kutoka tofali) kwa 300 ml",
       "rounds": "Mimino 1–2",
@@ -2827,7 +2827,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-hongyun": {
       "name": "Hong Yun",
-      "oneLine": "Chai nyeusi ya Ziwa la Jua na Mwezi kutoka aina ya Hong Yun (TTES No. 21), iliyozingatia machungwa na ua la balungi yenye kaakaa ya matunda yenye utamu-uchachu.",
+      "oneLine": "Chai nyeusi ya Ziwa la Jua na Mwezi kutoka aina ya Hong Yun (TTES No. 21) — iliyozingatia machungwa na ua la balungi yenye kaakaa ya matunda yenye utamu-uchachu.",
       "oxidation": "95%",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Mimino 1–2",
@@ -2842,7 +2842,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-ziya": {
       "name": "Ziya Shancha",
-      "oneLine": "Chai nyeusi kutoka kwa machipukizi ya zambarau ya chai ya milimani asilia ya Taiwan, yenye asali ya mwituni, mimea ya harufu, matunda yaliyokaushwa na mwisho mrefu.",
+      "oneLine": "Chai nyeusi kutoka kwa machipukizi ya zambarau ya chai ya milimani asilia ya Taiwan — yenye asali ya mwituni, mimea ya harufu, matunda yaliyokaushwa na mwisho mrefu.",
       "oxidation": "Takriban 90%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 3",
@@ -2857,7 +2857,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-jasmine": {
       "name": "Oolong ya Lulu za Joka za Yasmini",
-      "oneLine": "Oolong ya Taiwan iliyooksidishwa kidogo, iliyokunjwa kuwa lulu na kunukishwa kwa maua mabichi ya yasmini.",
+      "oneLine": "Oolong ya Taiwan iliyooksidishwa kidogo — iliyokunjwa kuwa lulu na kunukishwa kwa maua mabichi ya yasmini.",
       "oxidation": "Takriban 20%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "Kutia maji mara 3 au zaidi",
@@ -2872,7 +2872,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-licorice": {
       "name": "Chai ya Mizizi ya Licorice",
-      "oneLine": "Mizizi na shina la chini ya ardhi la licorice huchemshwa kuwa kinywaji kisicho na kafeini ambacho utamu wake ni wazi bila sukari, wenye utamu wa asili na ladha hafifu ya udongo.",
+      "oneLine": "Mizizi na shina la chini ya ardhi la licorice huchemshwa kuwa kinywaji kisicho na kafeini ambacho utamu wake ni wazi bila sukari — wenye utamu wa asili na ladha hafifu ya udongo.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 300",
       "rounds": "Mchemsho 1",
@@ -2887,7 +2887,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-deodeok": {
       "name": "Chai ya Mizizi ya Deodeok",
-      "oneLine": "Deodeok, mboga ya mizizi ya milimani, hukaushwa na kuchemshwa bila kafeini, yenye harufu chungu inayofanana na kengele, utamu wa ladha na mwili wenye joto.",
+      "oneLine": "Deodeok, mboga ya mizizi ya milimani, hukaushwa na kuchemshwa bila kafeini — yenye harufu chungu inayofanana na kengele, utamu wa ladha na mwili wenye joto.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 300",
       "rounds": "Mchemsho 1",
@@ -2902,7 +2902,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-jerusalemartichoke": {
       "name": "Chai ya Jerusalem Artichoke",
-      "oneLine": "Jerusalem artichoke hukatwa nyembamba, kukaushwa na kukaangwa, hutengenezwa bila kafeini yenye harufu ya kukaanga yenye ladha, utamu mpole na mwisho safi.",
+      "oneLine": "Jerusalem artichoke hukatwa nyembamba, kukaushwa na kukaangwa — hutengenezwa bila kafeini yenye harufu ya kukaanga yenye ladha, utamu mpole na mwisho safi.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -2917,7 +2917,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-eucommia": {
       "name": "Chai ya Gome la Eucommia",
-      "oneLine": "Gome la eucommia hukatwa vidogo na kuchemshwa kama chai ya dawa isiyo na kafeini, yenye ladha chungu na nzito na harufu hafifu ya mbao.",
+      "oneLine": "Gome la eucommia hukatwa vidogo na kuchemshwa kama chai ya dawa isiyo na kafeini — yenye ladha chungu na nzito na harufu hafifu ya mbao.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 300",
       "rounds": "Kutia maji mara 1",
@@ -2932,7 +2932,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-maesil": {
       "name": "Chai ya Plamu za Kijani",
-      "oneLine": "Maesil-cheong, plamu za kijani zilizohifadhiwa kwenye sukari mwanzoni mwa kiangazi, huyeyushwa majini kuwa kinywaji kisicho na kafeini ambapo uchachu huongoza hadi utamu.",
+      "oneLine": "Maesil-cheong, plamu za kijani zilizohifadhiwa kwenye sukari mwanzoni mwa kiangazi — huyeyushwa majini kuwa kinywaji kisicho na kafeini ambapo uchachu huongoza hadi utamu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 20 za cheong kwa ml 200",
       "rounds": "Kutia maji mara 1",
@@ -2947,7 +2947,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-bittermelon": {
       "name": "Chai ya Bitter Melon",
-      "oneLine": "Tunda la bitter melon hukatwa nyembamba na kukaushwa, hutengenezwa bila kafeini lenye uchungu ulio wazi na mwisho wenye ladha; kukaanga hulainisha uchungu.",
+      "oneLine": "Tunda la bitter melon hukatwa nyembamba na kukaushwa, hutengenezwa bila kafeini lenye uchungu ulio wazi na mwisho wenye ladha — kukaanga hulainisha uchungu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -2962,7 +2962,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-reishi": {
       "name": "Chai ya Uyoga wa Reishi",
-      "oneLine": "Uyoga wa reishi hukatwa nyembamba, kukaushwa na kuchemshwa bila kafeini, wenye kinywaji cha kahawia ya kina, uchungu mkali na ladha za mbao na udongo.",
+      "oneLine": "Uyoga wa reishi hukatwa nyembamba, kukaushwa na kuchemshwa bila kafeini — wenye kinywaji cha kahawia ya kina, uchungu mkali na ladha za mbao na udongo.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 10 kwa ml 500",
       "rounds": "Mchemsho mara 2",
@@ -2977,7 +2977,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-coix": {
       "name": "Chai ya Job's Tears",
-      "oneLine": "Job's tears hukaangwa na kuchemshwa, au unga uliokaangwa hukorogwa majini, kinywaji cha nafaka kisicho na kafeini chenye harufu ya kukaanga, utamu mpole na umbile nene.",
+      "oneLine": "Job's tears hukaangwa na kuchemshwa, au unga uliokaangwa hukorogwa majini — kinywaji cha nafaka kisicho na kafeini chenye harufu ya kukaanga, utamu mpole na umbile nene.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 10 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -2992,7 +2992,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-ginseng": {
       "name": "Chai ya Ginseng",
-      "oneLine": "Ginseng hukatwa nyembamba, kukaushwa na kuchemshwa bila kafeini, yenye kinywaji cha manjano-kahawia chepesi, utamu chungu na ladha za kina za udongo.",
+      "oneLine": "Ginseng hukatwa nyembamba, kukaushwa na kuchemshwa bila kafeini — yenye kinywaji cha manjano-kahawia chepesi, utamu chungu na ladha za kina za udongo.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3007,7 +3007,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-grapefruit": {
       "name": "Chai ya Balungi (Grapefruit)",
-      "oneLine": "Balungi huhifadhiwa kwenye sukari kama cheong na kuyeyushwa majini, kinywaji cha matunda kisicho na kafeini chenye kinywaji cha waridi chepesi, uchachu angavu na mwisho chungu.",
+      "oneLine": "Balungi huhifadhiwa kwenye sukari kama cheong na kuyeyushwa majini — kinywaji cha matunda kisicho na kafeini chenye kinywaji cha waridi chepesi, uchachu angavu na mwisho chungu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "Vijiko 2 vya sharubati kwa ml 200",
       "rounds": "Mlo 1",
@@ -3022,7 +3022,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-swordbean": {
       "name": "Chai ya Maharagwe ya Upanga (Sword Bean)",
-      "oneLine": "Maharagwe ya upanga hukatwa, kukaangwa na kuchemshwa bila kafeini, yenye kinywaji safi, harufu ya maharagwe yenye ladha na utamu mpole.",
+      "oneLine": "Maharagwe ya upanga hukatwa, kukaangwa na kuchemshwa bila kafeini — yenye kinywaji safi, harufu ya maharagwe yenye ladha na utamu mpole.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3037,7 +3037,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-greentangerine": {
       "name": "Chai ya Chenza za Kijani",
-      "oneLine": "Chenza za kijani za Jeju ambazo hazijaiva huhifadhiwa kwenye sukari kama cheong na kuyeyushwa majini, kinywaji kisicho na kafeini chenye uchachu safi na harufu ya ganda kabla ya utamu.",
+      "oneLine": "Chenza za kijani za Jeju ambazo hazijaiva huhifadhiwa kwenye sukari kama cheong na kuyeyushwa majini — kinywaji kisicho na kafeini chenye uchachu safi na harufu ya ganda kabla ya utamu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "Vijiko 2–3 vya hifadhi kwa ml 200",
       "rounds": "Kikombe 1",
@@ -3052,7 +3052,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-chicory": {
       "name": "Chai ya Mizizi ya Chicory",
-      "oneLine": "Mizizi ya chicory hukaangwa na kutengenezwa bila kafeini, yenye uchungu wa kukaanga, harufu ya udongo na mwisho unaofanana na kahawa.",
+      "oneLine": "Mizizi ya chicory hukaangwa na kutengenezwa bila kafeini — yenye uchungu wa kukaanga, harufu ya udongo na mwisho unaofanana na kahawa.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3067,7 +3067,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-redbean": {
       "name": "Chai ya Maharagwe Mekundu",
-      "oneLine": "Maharagwe ya adzuki hukaangwa na kutengenezwa bila kafeini, yenye ladha ya nafaka iliyokaangwa, urahisi na utamu mpole katika mwisho mtulivu.",
+      "oneLine": "Maharagwe ya adzuki hukaangwa na kutengenezwa bila kafeini — yenye ladha ya nafaka iliyokaangwa, urahisi na utamu mpole katika mwisho mtulivu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3082,7 +3082,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-raisintree": {
       "name": "Chai ya Mti wa Zabibu Kavu wa Mashariki (Oriental Raisin Tree)",
-      "oneLine": "Mashina ya matunda na matunda ya mti wa zabibu kavu wa Mashariki hukaushwa na kuchemshwa bila kafeini, yenye utamu tulivu na harufu laini ya mbao.",
+      "oneLine": "Mashina ya matunda na matunda ya mti wa zabibu kavu wa Mashariki hukaushwa na kuchemshwa bila kafeini — yenye utamu tulivu na harufu laini ya mbao.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 10 za matunda kwa ml 300",
       "rounds": "Mchemsho 1",
@@ -3097,7 +3097,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-redginseng": {
       "name": "Chai ya Ginseng Nyekundu",
-      "oneLine": "Ginseng nyekundu, ginseng iliyovukizwa na kukaushwa hadi kuwa nyekundu, huchemshwa bila kafeini yenye uchungu unaofuatiwa na utamu na harufu ya udongo katika mwisho wa kina.",
+      "oneLine": "Ginseng nyekundu, ginseng iliyovukizwa na kukaushwa hadi kuwa nyekundu — huchemshwa bila kafeini yenye uchungu unaofuatiwa na utamu na harufu ya udongo katika mwisho wa kina.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 za vipande kwa ml 200",
       "rounds": "Mchemsho 1",
@@ -3112,7 +3112,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-astragalus": {
       "name": "Chai ya Astragalus",
-      "oneLine": "Mizizi ya astragalus hukaushwa na kuchemshwa bila kafeini, yenye utamu tulivu, ladha inayofanana na maharagwe na harufu laini ya udongo katika kikombe kitulivu.",
+      "oneLine": "Mizizi ya astragalus hukaushwa na kuchemshwa bila kafeini, yenye utamu tulivu — ladha inayofanana na maharagwe na harufu laini ya udongo katika kikombe kitulivu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 5 za mizizi kwa ml 200",
       "rounds": "Mchemsho 1",
@@ -3142,7 +3142,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lemonbalm": {
       "name": "Lemon Balm",
-      "oneLine": "Lemon balm, mmea wa familia ya mnanaa kutoka pwani ya Mediterania, majani hukaushwa na kutengenezwa bila kafeini yenye harufu ya machungwa inayofanana na limau na utamu mpole.",
+      "oneLine": "Lemon balm, mmea wa familia ya mnanaa kutoka pwani ya Mediterania — majani hukaushwa na kutengenezwa bila kafeini yenye harufu ya machungwa inayofanana na limau na utamu mpole.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3157,7 +3157,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-rosemary": {
       "name": "Rosemary",
-      "oneLine": "Majani ya sindano ya rosemary kutoka pwani ya Mediterania, hukaushwa na kutengenezwa bila kafeini yenye harufu ya kuburudisha inayofanana na msonobari na mwisho chungu.",
+      "oneLine": "Majani ya sindano ya rosemary kutoka pwani ya Mediterania — hukaushwa na kutengenezwa bila kafeini yenye harufu ya kuburudisha inayofanana na msonobari na mwisho chungu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3172,7 +3172,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-basil": {
       "name": "Basil Tamu (Sweet Basil)",
-      "oneLine": "Majani ya basil tamu hukaushwa na kutengenezwa bila kafeini, yenye harufu tamu ya viungo inayofanana na karafuu inayochana kwenye maji moto na utamu mpole unaobaki.",
+      "oneLine": "Majani ya basil tamu hukaushwa na kutengenezwa bila kafeini — yenye harufu tamu ya viungo inayofanana na karafuu inayochana kwenye maji moto na utamu mpole unaobaki.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3187,7 +3187,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-gunpowder": {
       "name": "Gunpowder",
-      "oneLine": "Chai ya kijani ya China iliyokaangwa kwenye sufuria na kukunjwa kuwa chembe ndogo za mviringo zilizobana, yenye harufu kamili ya nyasi na uchungu ulio wazi.",
+      "oneLine": "Chai ya kijani ya China iliyokaangwa kwenye sufuria na kukunjwa kuwa chembe ndogo za mviringo zilizobana — yenye harufu kamili ya nyasi na uchungu ulio wazi.",
       "oxidation": "Hakuna · imekaangwa kwenye sufuria",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2–3",
@@ -3202,7 +3202,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-purple": {
       "name": "Chai ya Zambarau ya Kenya",
-      "oneLine": "Chai nyeusi kutoka aina ya majani ya zambarau ya Kenya TRFK 306/1, yenye ukakasi laini na mwelekeo mwekundu kwenye kinywaji.",
+      "oneLine": "Chai nyeusi kutoka aina ya majani ya zambarau ya Kenya TRFK 306/1 — yenye ukakasi laini na mwelekeo mwekundu kwenye kinywaji.",
       "oxidation": "Imeoksidishwa kabisa",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3217,7 +3217,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shantuyet": {
       "name": "Shan Tuyet",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutoka kwa miti mikongwe ya nyanda za juu za kaskazini mwa Vietnam, inayotambulika kwa manyoya meupe na utamu unaorejea kwa muda mrefu.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutoka kwa miti mikongwe ya nyanda za juu za kaskazini mwa Vietnam — inayotambulika kwa manyoya meupe na utamu unaorejea kwa muda mrefu.",
       "oxidation": "Hakuna · iliyokaangwa kwenye sufuria",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2–3",
@@ -3232,7 +3232,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-awabancha": {
       "name": "Awa Bancha",
-      "oneLine": "Chai iliyochachushwa baada ya kutengenezwa kutoka Tokushima, inayotengenezwa kwa kuchemsha majani ya kiangazi na kuyachachusha kwa bakteria wa asidi ya maziwa; uchachu mbichi ndio sifa yake.",
+      "oneLine": "Chai iliyochachushwa baada ya kutengenezwa kutoka Tokushima, inayotengenezwa kwa kuchemsha majani ya kiangazi na kuyachachusha kwa bakteria wa asidi ya maziwa — uchachu mbichi ndio sifa yake.",
       "oxidation": "Imechachushwa baadaye · uchachushaji wa asidi ya maziwa",
       "ratioNote": "g 3 kwa ml 300",
       "rounds": "Kutia maji mara 2",
@@ -3292,7 +3292,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-duyun": {
       "name": "Duyun Maojian",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutoka Duyun, Guizhou, yenye machipukizi machanga yaliyopinda kama ndoana ya samaki na utamu unaorejea kwa muda mrefu.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye sufuria kutoka Duyun, Guizhou — yenye machipukizi machanga yaliyopinda kama ndoana ya samaki na utamu unaorejea kwa muda mrefu.",
       "oxidation": "Hakuna · iliyokaangwa kwenye sufuria",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2–3",
@@ -3307,7 +3307,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-ashwagandha": {
       "name": "Ashwagandha",
-      "oneLine": "Mzizi wa ashwagandha uliokaushwa na kuchemshwa polepole bila kafeini, ukizingatia uchungu wa udongo, na kugeuka kuwa laini na mtamu unapochemshwa polepole na maziwa.",
+      "oneLine": "Mzizi wa ashwagandha uliokaushwa na kuchemshwa polepole bila kafeini — ukizingatia uchungu wa udongo, na kugeuka kuwa laini na mtamu unapochemshwa polepole na maziwa.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3322,7 +3322,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-moringa": {
       "name": "Mlonge (Moringa)",
-      "oneLine": "Majani ya mlonge yaliyokaushwa na kutengenezwa bila kafeini, yenye ladha ya kijani kama ya chai ya kijani na ukali kidogo kama wa haradali.",
+      "oneLine": "Majani ya mlonge yaliyokaushwa na kutengenezwa bila kafeini — yenye ladha ya kijani kama ya chai ya kijani na ukali kidogo kama wa haradali.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3337,7 +3337,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-honeybush": {
       "name": "Kichaka cha Asali (Honeybush)",
-      "oneLine": "Honeybush, kichaka cha fynbos ya Afrika Kusini, kilichochachushwa na kukaushwa bila kafeini kikiwa na harufu tamu kama ya asali na ladha laini.",
+      "oneLine": "Honeybush, kichaka cha fynbos ya Afrika Kusini — kilichochachushwa na kukaushwa bila kafeini kikiwa na harufu tamu kama ya asali na ladha laini.",
       "oxidation": "Imeoksidishwa · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3352,7 +3352,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-blackberryleaf": {
       "name": "Jani la Blackberry",
-      "oneLine": "Majani ya blackberry yaliyokaushwa na kutengenezwa bila kafeini, yenye utamu mtulivu, mwili laini na ukali mwepesi.",
+      "oneLine": "Majani ya blackberry yaliyokaushwa na kutengenezwa bila kafeini — yenye utamu mtulivu, mwili laini na ukali mwepesi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3367,7 +3367,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lemonmyrtle": {
       "name": "Mirteli ya Ndimu (Lemon Myrtle)",
-      "oneLine": "Lemon myrtle, mti wa msitu wa mvua wa Australia, majani yake yamekaushwa na kutengenezwa bila kafeini yakiwa na harufu safi, kali ya machungwa kama ganda la ndimu.",
+      "oneLine": "Lemon myrtle, mti wa msitu wa mvua wa Australia — majani yake yamekaushwa na kutengenezwa bila kafeini yakiwa na harufu safi, kali ya machungwa kama ganda la ndimu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3382,7 +3382,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-nettle": {
       "name": "Kiwasu (Nettle)",
-      "oneLine": "Majani machanga ya kiwasu yaliyokaushwa na kutengenezwa bila kafeini; kukaushwa huondoa mwasho, na kutoa ladha ya kijani kama ya mchicha.",
+      "oneLine": "Majani machanga ya kiwasu yaliyokaushwa na kutengenezwa bila kafeini — kukaushwa huondoa mwasho, na kutoa ladha ya kijani kama ya mchicha.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3397,7 +3397,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-echinacea": {
       "name": "Echinacea",
-      "oneLine": "Ua, jani na mzizi wa echinacea kutoka nyika za Amerika Kaskazini, vilivyokaushwa na kuchemshwa polepole bila kafeini vikiwa na ladha ya majani ya udongo, uchungu na mwisho wenye kuwasha kidogo.",
+      "oneLine": "Ua, jani na mzizi wa echinacea kutoka nyika za Amerika Kaskazini — vilivyokaushwa na kuchemshwa polepole bila kafeini vikiwa na ladha ya majani ya udongo, uchungu na mwisho wenye kuwasha kidogo.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3412,7 +3412,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-passionflower": {
       "name": "Ua la Marakuya (Passionflower)",
-      "oneLine": "Majani na mzabibu wa passionflower vilivyokaushwa na kutengenezwa bila kafeini, vyenye harufu nyororo ya majani mabichi na mwisho mchungu, wa udongo.",
+      "oneLine": "Majani na mzabibu wa passionflower vilivyokaushwa na kutengenezwa bila kafeini — vyenye harufu nyororo ya majani mabichi na mwisho mchungu, wa udongo.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3427,7 +3427,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-valerian": {
       "name": "Mzizi wa Valerian",
-      "oneLine": "Mzizi wa valerian uliokaushwa na kuchemshwa polepole bila kafeini, wenye harufu nzito ya udongo na mbao na ladha chungu, mara nyingi huchanganywa na mitishamba mingine.",
+      "oneLine": "Mzizi wa valerian uliokaushwa na kuchemshwa polepole bila kafeini — wenye harufu nzito ya udongo na mbao na ladha chungu, mara nyingi huchanganywa na mitishamba mingine.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3442,7 +3442,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-sunflower": {
       "name": "Petali za Alizeti",
-      "oneLine": "Petali za alizeti zilizokaushwa na kutengenezwa bila kafeini, zenye harufu safi, nyepesi ya majani mabichi na utamu nyororo, zikiongeza rangi ya manjano kwenye mchanganyiko.",
+      "oneLine": "Petali za alizeti zilizokaushwa na kutengenezwa bila kafeini, zenye harufu safi — nyepesi ya majani mabichi na utamu nyororo, zikiongeza rangi ya manjano kwenye mchanganyiko.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3457,7 +3457,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-safflower": {
       "name": "Safflower (Honghwa)",
-      "oneLine": "Petali za safflower, pia huitwa honghwa, zilizokaushwa na kutengenezwa bila kafeini zikiwa na harufu safi, nyororo ya majani na maua na utamu nyororo, zikiongeza rangi ya manjano-chungwa kwenye mchanganyiko.",
+      "oneLine": "Petali za safflower, pia huitwa honghwa, zilizokaushwa na kutengenezwa bila kafeini zikiwa na harufu safi — nyororo ya majani na maua na utamu nyororo, zikiongeza rangi ya manjano-chungwa kwenye mchanganyiko.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3472,7 +3472,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-mallow": {
       "name": "Mallow",
-      "oneLine": "Maua na majani ya mallow yaliyokaushwa na kutengenezwa bila kafeini, petali za zambarau zikipa rangi kinywaji na ute ukitoa umbile laini.",
+      "oneLine": "Maua na majani ya mallow yaliyokaushwa na kutengenezwa bila kafeini — petali za zambarau zikipa rangi kinywaji na ute ukitoa umbile laini.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3487,7 +3487,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-jasmine": {
       "name": "Ua la Yasmini",
-      "oneLine": "Machipukizi ya yasmini yaliyokaushwa na kutengenezwa bila kafeini, yenye harufu safi, tamu ya ua jeupe. Hutofautiana na chai ya kijani ya yasmini iliyonukishwa kwa yasmini.",
+      "oneLine": "Machipukizi ya yasmini yaliyokaushwa na kutengenezwa bila kafeini, yenye harufu safi, tamu ya ua jeupe — Hutofautiana na chai ya kijani ya yasmini iliyonukishwa kwa yasmini.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3502,7 +3502,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-orangeblossom": {
       "name": "Ua la Mchungwa (Orange Blossom)",
-      "oneLine": "Maua meupe ya mti wa mchungwa mkali yaliyokaushwa na kutengenezwa bila kafeini, yenye harufu ya kifahari ya ua jeupe kama neroli inayoenea katika kikombe.",
+      "oneLine": "Maua meupe ya mti wa mchungwa mkali yaliyokaushwa na kutengenezwa bila kafeini — yenye harufu ya kifahari ya ua jeupe kama neroli inayoenea katika kikombe.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3517,7 +3517,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-linden": {
       "name": "Linden",
-      "oneLine": "Maua na majani ya mbawa ya linden yaliyokaushwa yakitengenezwa kama kinywaji cha mitishamba cha Ulaya, yenye harufu mviringo ya maua yenye asali.",
+      "oneLine": "Maua na majani ya mbawa ya linden yaliyokaushwa yakitengenezwa kama kinywaji cha mitishamba cha Ulaya — yenye harufu mviringo ya maua yenye asali.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3532,7 +3532,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-cornflower": {
       "name": "Ua la Cornflower",
-      "oneLine": "Petali za buluu kutoka mashamba ya nafaka ya Ulaya, zinazotumika kama alama ya rangi katika mchanganyiko na zikiwa nyepesi na za majani mabichi zenyewe.",
+      "oneLine": "Petali za buluu kutoka mashamba ya nafaka ya Ulaya — zinazotumika kama alama ya rangi katika mchanganyiko na zikiwa nyepesi na za majani mabichi zenyewe.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3547,7 +3547,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-pandanus": {
       "name": "Pandanus (Jani la Pandan)",
-      "oneLine": "Jani la pandan lililokaushwa kutoka jikoni za Asia ya Kusini-Mashariki, likizingatia utamu wa vanilla, nazi na mchele mbichi.",
+      "oneLine": "Jani la pandan lililokaushwa kutoka jikoni za Asia ya Kusini-Mashariki — likizingatia utamu wa vanilla, nazi na mchele mbichi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 3 (majani 2–3) kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3562,7 +3562,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-elderflower": {
       "name": "Ua la Elderflower",
-      "oneLine": "Maua ya elder ya mwishoni mwa majira ya kuchipua yaliyokaushwa, yenye utamu safi wa maua ya zabibu za muscat.",
+      "oneLine": "Maua ya elder ya mwishoni mwa majira ya kuchipua yaliyokaushwa — yenye utamu safi wa maua ya zabibu za muscat.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3577,7 +3577,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-rosehip": {
       "name": "Tunda la Waridi (Rosehip)",
-      "oneLine": "Tunda la waridi lililokaushwa lenye uchachu mkali na kinywaji cha nyekundu-chungwa.",
+      "oneLine": "Tunda la waridi lililokaushwa — lenye uchachu mkali na kinywaji cha nyekundu-chungwa.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3592,7 +3592,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-spearmint": {
       "name": "Mnanaa Mwororo (Spearmint)",
-      "oneLine": "Chai ya jani la mnanaa laini, tamu inayozingatia carvone, yenye ubaridi mviringo zaidi kuliko peppermint.",
+      "oneLine": "Chai ya jani la mnanaa laini, tamu inayozingatia carvone — yenye ubaridi mviringo zaidi kuliko peppermint.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3607,7 +3607,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-wintermelon": {
       "name": "Chai ya Tikiti la Majira ya Baridi (Winter Melon)",
-      "oneLine": "Kinywaji cha zamani cha Taiwan cha tofali la sukari ya tikiti la majira ya baridi lililoyeyushwa katika maji, likizingatia utamu wa karameli.",
+      "oneLine": "Kinywaji cha zamani cha Taiwan cha tofali la sukari ya tikiti la majira ya baridi lililoyeyushwa katika maji — likizingatia utamu wa karameli.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "g 60 za tofali la tikiti la majira ya baridi kwa ml 500 za maji",
       "rounds": "Kutia maji mara 1",
@@ -3622,7 +3622,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-thyme": {
       "name": "Timu (Thyme)",
-      "oneLine": "Timu ya Mediterania (Thymus vulgaris) iliyolowekwa, kali na yenye joto; aina tofauti na baekrihyang ya Korea.",
+      "oneLine": "Timu ya Mediterania (Thymus vulgaris) iliyolowekwa, kali na yenye joto — aina tofauti na baekrihyang ya Korea.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3637,7 +3637,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-tulsi": {
       "name": "Tulsi (Mrehani Mtakatifu)",
-      "oneLine": "Jani la tulsi (mrehani mtakatifu) lililokaushwa na kulowekwa, likizingatia ukali kama wa karafuu na pilipili.",
+      "oneLine": "Jani la tulsi (mrehani mtakatifu) lililokaushwa na kulowekwa — likizingatia ukali kama wa karafuu na pilipili.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kutia maji mara 2",
@@ -3652,7 +3652,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-fennel": {
       "name": "Shamari (Fennel)",
-      "oneLine": "Mbegu za shamari zilizolowekwa, zenye harufu laini tamu inayofanana na anise na sukari ya mizizi (liquorice).",
+      "oneLine": "Mbegu za shamari zilizolowekwa — zenye harufu laini tamu inayofanana na anise na sukari ya mizizi (liquorice).",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3667,7 +3667,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-anise": {
       "name": "Anise",
-      "oneLine": "Mbegu za anise zilizolowekwa, tamu kama liquorice na laini; ni mmea tofauti na star anise.",
+      "oneLine": "Mbegu za anise zilizolowekwa, tamu kama liquorice na laini — ni mmea tofauti na star anise.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3682,7 +3682,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-marigold": {
       "name": "Marigold",
-      "oneLine": "Maua ya dhahabu yaliyolowekwa; Tagetes na calendula ni mimea tofauti, hivyo angalia jina la kibotania.",
+      "oneLine": "Maua ya dhahabu yaliyolowekwa — Tagetes na calendula ni mimea tofauti, hivyo angalia jina la kibotania.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 (maua 2–3) kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3697,7 +3697,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-sage": {
       "name": "Sage",
-      "oneLine": "Jani la sage la Mediterania lililolowekwa, lenye ladha ya udongo na ubichi, kikombe kikavu.",
+      "oneLine": "Jani la sage la Mediterania lililolowekwa — lenye ladha ya udongo na ubichi, kikombe kikavu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3712,7 +3712,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lemonverbena": {
       "name": "Lemon Verbena",
-      "oneLine": "Jani la lemon verbena la Amerika Kusini lililolowekwa, lenye harufu kali ya machungwa kama pipi ya limau.",
+      "oneLine": "Jani la lemon verbena la Amerika Kusini lililolowekwa — lenye harufu kali ya machungwa kama pipi ya limau.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3727,7 +3727,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-saffron": {
       "name": "Zafarani (Saffron)",
-      "oneLine": "Nyuzinyuzi chache za stigma kavu za crocus zilizolowekwa, za dhahabu zenye harufu ya asali na majani makavu.",
+      "oneLine": "Nyuzinyuzi chache za stigma kavu za crocus zilizolowekwa — za dhahabu zenye harufu ya asali na majani makavu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 0.1 (nyuzi 10–15) kwa ml 200",
       "rounds": "mzunguko 1 wa kuloweka",
@@ -3742,7 +3742,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-fenugreek": {
       "name": "Uwatu (Fenugreek)",
-      "oneLine": "Mbegu za uwatu zilizokaangwa na kuchemshwa, zenye harufu kama maple pamoja na uchungu na mwisho wa karanga.",
+      "oneLine": "Mbegu za uwatu zilizokaangwa na kuchemshwa — zenye harufu kama maple pamoja na uchungu na mwisho wa karanga.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3757,7 +3757,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-rose": {
       "name": "Chai ya Vichipukizi vya Waridi",
-      "oneLine": "Vichipukizi vikavu vya waridi vilivyolowekwa, vyenye harufu safi ya waridi na utamu wa wastani.",
+      "oneLine": "Vichipukizi vikavu vya waridi vilivyolowekwa — vyenye harufu safi ya waridi na utamu wa wastani.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "g 4 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3772,7 +3772,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-butterflypea": {
       "name": "Butterfly Pea",
-      "oneLine": "Maua ya buluu yaliyolowekwa; rangi, inayobadilika kuwa zambarau inapokutana na asidi, ndiyo mhusika mkuu.",
+      "oneLine": "Maua ya buluu yaliyolowekwa — rangi, inayobadilika kuwa zambarau inapokutana na asidi, ndiyo mhusika mkuu.",
       "oxidation": "hakuna · haina kafeini",
       "ratioNote": "maua 5–6 kwa ml 200",
       "rounds": "mizunguko 2 ya kuloweka",
@@ -3787,7 +3787,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tamaryokucha": {
       "name": "Tamaryokucha (Ureshino)",
-      "oneLine": "Chai ya kijani ya Kijapani iliyoyeyushwa kwa mvuke na kujikunja kuwa mviringo badala ya kunyoshwa, ikifunguka polepole ikiwa na utamu na umami unaodumu.",
+      "oneLine": "Chai ya kijani ya Kijapani iliyoyeyushwa kwa mvuke na kujikunja kuwa mviringo badala ya kunyoshwa — ikifunguka polepole ikiwa na utamu na umami unaodumu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mizunguko 3–4 ya kuloweka",
@@ -3802,7 +3802,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-maoxie": {
       "name": "Maoxie",
-      "oneLine": "Chai ya aina moja inayohesabiwa miongoni mwa chai nne maarufu za Anxi, inayotambulika kwa majani machanga yenye manyoya, meno kama makucha ya kaa na harufu kama yasmini.",
+      "oneLine": "Chai ya aina moja inayohesabiwa miongoni mwa chai nne maarufu za Anxi — inayotambulika kwa majani machanga yenye manyoya, meno kama makucha ya kaa na harufu kama yasmini.",
       "oxidation": "takriban 20%",
       "ratioNote": "g 4 kwa ml 150",
       "rounds": "mizunguko 6–7 ya kuloweka",
@@ -3817,7 +3817,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-xiaofa-tuo": {
       "name": "Xiao Fa Tuo",
-      "oneLine": "Tuo ya pu-erh iliyokomaa ya Xiaguan iliyotengenezwa kwa kuuzwa Ufaransa, inayojulikana kwa utamu wa mviringo na harufu ya uchachushaji inayofanana na karameli.",
+      "oneLine": "Tuo ya pu-erh iliyokomaa ya Xiaguan iliyotengenezwa kwa kuuzwa Ufaransa — inayojulikana kwa utamu wa mviringo na harufu ya uchachushaji inayofanana na karameli.",
       "oxidation": "imechachushwa baadaye",
       "ratioNote": "g 5 kwa ml 150; suuza mara moja au mbili",
       "rounds": "umwagaji 8",
@@ -3833,7 +3833,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-menghai": {
       "name": "Menghai",
-      "oneLine": "Pu-erh ya majani makubwa kutoka Wilaya ya Menghai huko Xishuangbanna, Yunnan, inayojulikana kwa nguvu na utamu unaorudi ulio wazi.",
+      "oneLine": "Pu-erh ya majani makubwa kutoka Wilaya ya Menghai huko Xishuangbanna — Yunnan, inayojulikana kwa nguvu na utamu unaorudi ulio wazi.",
       "oxidation": "imechachushwa baadaye",
       "ratioNote": "g 5–8 kwa ml 150; suuza mara moja",
       "rounds": "umwagaji 10",
@@ -3865,7 +3865,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-qingxin-baozhong": {
       "name": "Qingxin Baozhong",
-      "oneLine": "Baozhong ya Taiwan inayotengenezwa kutokana na aina ya Qingxin Oolong, iliyooksidiwa kidogo na kuviringishwa kuwa mikanda mirefu, yenye maua safi yanayofanana na orchid na gardenia.",
+      "oneLine": "Baozhong ya Taiwan inayotengenezwa kutokana na aina ya Qingxin Oolong — iliyooksidiwa kidogo na kuviringishwa kuwa mikanda mirefu, yenye maua safi yanayofanana na orchid na gardenia.",
       "oxidation": "8–12%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3–4",
@@ -3881,7 +3881,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-mudanwang": {
       "name": "Mudan Wang",
-      "oneLine": "Jina la daraja bora zaidi la White Peony: chipukizi kubwa, lililonona la awali ya majira ya kuchipua lenye jani dogo moja linaloanza kufunguka.",
+      "oneLine": "Jina la daraja bora zaidi la White Peony — chipukizi kubwa, lililonona la awali ya majira ya kuchipua lenye jani dogo moja linaloanza kufunguka.",
       "oxidation": "takribani 5–10%",
       "ratioNote": "g 4–5 kwa ml 150",
       "rounds": "umwagaji 5–6",
@@ -3897,7 +3897,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-shuixian-bai": {
       "name": "Shuixian Bai",
-      "oneLine": "Chai nyeupe yenye harufu safi inayofanana na orchid, inayotengenezwa kwa kunyausha na kukausha machipukizi na majani machanga ya aina ya majani makubwa ya Shuixian, inayojulikana zaidi kama aina ya oolong.",
+      "oneLine": "Chai nyeupe yenye harufu safi inayofanana na orchid — inayotengenezwa kwa kunyausha na kukausha machipukizi na majani machanga ya aina ya majani makubwa ya Shuixian, inayojulikana zaidi kama aina ya oolong.",
       "oxidation": "takribani 5–10%",
       "ratioNote": "g 4 kwa ml 200",
       "rounds": "umwagaji 5–6",
@@ -3913,7 +3913,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-songxi-jiulong-dabai": {
       "name": "Songxi Jiulong Dabai",
-      "oneLine": "Chai nyeupe kutoka aina ya Jiulong Dabai ya Wilaya ya Songxi, Fujian, inayojulikana kwa machipukizi makubwa yaliyonona, vinyweleo vizito vya fedha, harufu safi ya maua na utamu.",
+      "oneLine": "Chai nyeupe kutoka aina ya Jiulong Dabai ya Wilaya ya Songxi, Fujian — inayojulikana kwa machipukizi makubwa yaliyonona, vinyweleo vizito vya fedha, harufu safi ya maua na utamu.",
       "oxidation": "takribani 5–10%",
       "ratioNote": "g 4–5 kwa ml 150",
       "rounds": "umwagaji 4–6",
@@ -3929,7 +3929,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-dawu-huangcha": {
       "name": "Chai ya Njano ya Dawu",
-      "oneLine": "Chai mpya ya njano kutoka Wilaya ya Dawu, Hubei, inayotengenezwa kutokana na majani ya kiangazi na vuli; kugeuza njano mara tatu hutoa harufu ya asali na utamu laini.",
+      "oneLine": "Chai mpya ya njano kutoka Wilaya ya Dawu, Hubei, inayotengenezwa kutokana na majani ya kiangazi na vuli — kugeuza njano mara tatu hutoa harufu ya asali na utamu laini.",
       "oxidation": "takribani 20%",
       "ratioNote": "g 3–4 kwa ml 150",
       "rounds": "umwagaji 3–4",
@@ -3945,7 +3945,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-mingqian-huangjinya": {
       "name": "Mingqian Huangjinya",
-      "oneLine": "Machipukizi ya dhahabu ya aina ya Huangjinya yanayochumwa kabla ya Qingming, yenye utamu safi na umami na uchungu mdogo sana.",
+      "oneLine": "Machipukizi ya dhahabu ya aina ya Huangjinya yanayochumwa kabla ya Qingming — yenye utamu safi na umami na uchungu mdogo sana.",
       "oxidation": "takribani 10%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "umwagaji 3–4",
@@ -3961,7 +3961,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-zhaoqing": {
       "name": "Chai ya Njano ya Zhaoqing",
-      "oneLine": "Chai ya njano kutoka miguu yenye joto na unyevu ya Zhaoqing huko Guangdong, iliyogeuzwa njano kwa menhuang hadi kinywaji cha dhahabu chenye utamu laini na joto la nafaka iliyopikwa.",
+      "oneLine": "Chai ya njano kutoka miguu yenye joto na unyevu ya Zhaoqing huko Guangdong — iliyogeuzwa njano kwa menhuang hadi kinywaji cha dhahabu chenye utamu laini na joto la nafaka iliyopikwa.",
       "oxidation": "15%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 3–4",
@@ -3977,7 +3977,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-sylhet": {
       "name": "Chai ya Sylhet CTC",
-      "oneLine": "Chai nyeusi kutoka Sylhet katika bonde la Surma, yenye harufu ya malt, mwili mzito na ukakasi thabiti unaofaa doodh cha yenye maziwa na utamu.",
+      "oneLine": "Chai nyeusi kutoka Sylhet katika bonde la Surma, yenye harufu ya malt — mwili mzito na ukakasi thabiti unaofaa doodh cha yenye maziwa na utamu.",
       "oxidation": "100%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -3993,7 +3993,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-lahijan": {
       "name": "Chai ya Lahijan",
-      "oneLine": "Chai nyeusi ya Iran kutoka Lahijan pwani ya Caspian, yenye malt laini, ukakasi mwepesi na utamu mtulivu mwishoni.",
+      "oneLine": "Chai nyeusi ya Iran kutoka Lahijan pwani ya Caspian — yenye malt laini, ukakasi mwepesi na utamu mtulivu mwishoni.",
       "oxidation": "100%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -4009,7 +4009,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-gaba": {
       "name": "GABA Oolong",
-      "oneLine": "Oolong ya Taiwan ambayo kiwango chake cha GABA huinuliwa kwa matibabu yasiyo na hewa, inayoashiriwa na utamu wa matunda yaliyoiva na umezaji laini wa mviringo.",
+      "oneLine": "Oolong ya Taiwan ambayo kiwango chake cha GABA huinuliwa kwa matibabu yasiyo na hewa — inayoashiriwa na utamu wa matunda yaliyoiva na umezaji laini wa mviringo.",
       "oxidation": "40%",
       "ratioNote": "g 5 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 6–8",
@@ -4025,7 +4025,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-huangmeigui": {
       "name": "Huang Mei Gui",
-      "oneLine": "Chai ya mwamba ya Wuyi iliyozalishwa kisasa yenye maua yanayofanana na waridi, iliyoundwa kwa aina, kutikisa na kukaanga badala ya kuongeza harufu.",
+      "oneLine": "Chai ya mwamba ya Wuyi iliyozalishwa kisasa yenye maua yanayofanana na waridi — iliyoundwa kwa aina, kutikisa na kukaanga badala ya kuongeza harufu.",
       "oxidation": "50%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4041,7 +4041,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-jinmudan": {
       "name": "Jin Mu Dan",
-      "oneLine": "Aina yenye harufu kali iliyozalishwa kutokana na Tie Guan Yin na Huang Dan, inayotengenezwa kwa njia za chai ya mwamba ya Wuyi, yenye maua yanayofanana na peony na utamu wa mviringo.",
+      "oneLine": "Aina yenye harufu kali iliyozalishwa kutokana na Tie Guan Yin na Huang Dan — inayotengenezwa kwa njia za chai ya mwamba ya Wuyi, yenye maua yanayofanana na peony na utamu wa mviringo.",
       "oxidation": "50%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4057,7 +4057,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-beidou": {
       "name": "Bei Dou",
-      "oneLine": "Chai ya mwamba ya Wuyi inayojulikana kama mstari kutoka kundi la vichaka mama vya Da Hong Pao, yenye kitovu katika mwili mzito, mdundo wa kina wa mwamba na mwisho mrefu wa ukaangaji.",
+      "oneLine": "Chai ya mwamba ya Wuyi inayojulikana kama mstari kutoka kundi la vichaka mama vya Da Hong Pao — yenye kitovu katika mwili mzito, mdundo wa kina wa mwamba na mwisho mrefu wa ukaangaji.",
       "oxidation": "55%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4073,7 +4073,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-qidan": {
       "name": "Qi Dan",
-      "oneLine": "Chai ya mwamba ya Wuyi inayojadiliwa kama mstari mmoja kutoka kundi la vichaka mama vya Da Hong Pao, yenye kitovu katika uwiano wa maua, madini ya mwamba na utamu mzito.",
+      "oneLine": "Chai ya mwamba ya Wuyi inayojadiliwa kama mstari mmoja kutoka kundi la vichaka mama vya Da Hong Pao — yenye kitovu katika uwiano wa maua, madini ya mwamba na utamu mzito.",
       "oxidation": "55%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4089,7 +4089,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-queshe": {
       "name": "Que She (Wuyi)",
-      "oneLine": "Chai ya mwamba ya Wuyi ya kichaka kilichotajwa jadi yenye majani madogo yenye ncha na uchipukaji wa kuchelewa sana, oolong iliyokaangwa tofauti na chai ya kijani ya jakseol ya Korea.",
+      "oneLine": "Chai ya mwamba ya Wuyi ya kichaka kilichotajwa jadi yenye majani madogo yenye ncha na uchipukaji wa kuchelewa sana — oolong iliyokaangwa tofauti na chai ya kijani ya jakseol ya Korea.",
       "oxidation": "50%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4105,7 +4105,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-ruixiang": {
       "name": "Rui Xiang",
-      "oneLine": "Chai ya mwamba ya Wuyi kutoka aina 305, iliyochaguliwa kutoka uzao wa Huang Jin Gui, yenye harufu tamu ya maua na matunda juu ya maelezo laini ya mwamba.",
+      "oneLine": "Chai ya mwamba ya Wuyi kutoka aina 305, iliyochaguliwa kutoka uzao wa Huang Jin Gui — yenye harufu tamu ya maua na matunda juu ya maelezo laini ya mwamba.",
       "oxidation": "50%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4121,7 +4121,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-jianghua": {
       "name": "Jiang Hua Xiang Dan Cong",
-      "oneLine": "Aina ya harufu ya Phoenix dan cong inayoashiriwa na harufu safi ya maua ya tangawizi yenye ukingo hafifu wa joto.",
+      "oneLine": "Aina ya harufu ya Phoenix dan cong — inayoashiriwa na harufu safi ya maua ya tangawizi yenye ukingo hafifu wa joto.",
       "oxidation": "45%",
       "ratioNote": "g 6 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4137,7 +4137,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-xuepian": {
       "name": "Xue Pian Dan Cong",
-      "oneLine": "Jina la msimu la Phoenix dan cong inayotengenezwa kutokana na jani la majira ya baridi baada ya Mwanzo wa Majira ya Baridi, inayoashiriwa na harufu kali na ladha nyepesi.",
+      "oneLine": "Jina la msimu la Phoenix dan cong inayotengenezwa kutokana na jani la majira ya baridi baada ya Mwanzo wa Majira ya Baridi — inayoashiriwa na harufu kali na ladha nyepesi.",
       "oxidation": "40%",
       "ratioNote": "g 6 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 6–8",
@@ -4153,7 +4153,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-georgian-amber": {
       "name": "Chai ya Kaharabu ya Georgia",
-      "oneLine": "Chai ya kisasa iliyooksidiwa kwa sehemu kutoka jani la magharibi mwa Georgia, inayoashiriwa na kinywaji cha kaharabu na utamu wa asali.",
+      "oneLine": "Chai ya kisasa iliyooksidiwa kwa sehemu kutoka jani la magharibi mwa Georgia — inayoashiriwa na kinywaji cha kaharabu na utamu wa asali.",
       "oxidation": "55%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 3–4",
@@ -4169,7 +4169,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-gangkou": {
       "name": "Gang Kou Cha",
-      "oneLine": "Oolong ya mwinuko wa chini kutoka kijiji cha Gangkou kwenye ncha ya kusini ya Taiwan, inayoashiriwa na utamu unaorudi baada ya uchungu na ukaangaji wa kuchoma.",
+      "oneLine": "Oolong ya mwinuko wa chini kutoka kijiji cha Gangkou kwenye ncha ya kusini ya Taiwan — inayoashiriwa na utamu unaorudi baada ya uchungu na ukaangaji wa kuchoma.",
       "oxidation": "50%",
       "ratioNote": "g 5 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 6–8",
@@ -4185,7 +4185,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-guranse": {
       "name": "Oolong ya Guranse ya Nepal",
-      "oneLine": "Chai ya majani iliyooksidiwa kwa sehemu kutoka shamba la Guranse huko Dhankuta, Nepal, yenye maua, matunda yanayofanana na muscat na utamu wa asali katika mstari safi.",
+      "oneLine": "Chai ya majani iliyooksidiwa kwa sehemu kutoka shamba la Guranse huko Dhankuta — Nepal, yenye maua, matunda yanayofanana na muscat na utamu wa asali katika mstari safi.",
       "oxidation": "40%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 3–4",
@@ -4201,7 +4201,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-baiyaqilan": {
       "name": "Bai Ya Qi Lan",
-      "oneLine": "Oolong ya aina kutoka Pinghe huko Fujian, iliyotajwa kwa machipukizi yake ya kijani-nyeupe na harufu ya orchid, safi na tamu.",
+      "oneLine": "Oolong ya aina kutoka Pinghe huko Fujian — iliyotajwa kwa machipukizi yake ya kijani-nyeupe na harufu ya orchid, safi na tamu.",
       "oxidation": "35%",
       "ratioNote": "g 5 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 6–8",
@@ -4217,7 +4217,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-jianou": {
       "name": "Oolong ya Jian'ou",
-      "oneLine": "Oolong ya eneo kutoka Jian'ou kaskazini mwa Fujian, yenye ukaangaji wa nafaka iliyokaangwa, maelezo ya maua na matunda, na mwili mzito.",
+      "oneLine": "Oolong ya eneo kutoka Jian'ou kaskazini mwa Fujian — yenye ukaangaji wa nafaka iliyokaangwa, maelezo ya maua na matunda, na mwili mzito.",
       "oxidation": "55%",
       "ratioNote": "g 7 kwa ml 110 katika gaiwan",
       "rounds": "umwagaji 8–10",
@@ -4233,7 +4233,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-gaba": {
       "name": "Chai ya Kijani ya GABA",
-      "oneLine": "Chai ya kijani ambayo GABA yake huinuliwa kwa matibabu yasiyo na hewa ya nitrojeni, yenye harufu ya majani, uchachu mpole na utamu wa mviringo.",
+      "oneLine": "Chai ya kijani ambayo GABA yake huinuliwa kwa matibabu yasiyo na hewa ya nitrojeni — yenye harufu ya majani, uchachu mpole na utamu wa mviringo.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -4249,7 +4249,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-bancha": {
       "name": "Bancha",
-      "oneLine": "Chai ya kijani ya kila siku ya Japani kutoka majani makubwa yaliyochumwa kuchelewa, nyepesi na ya kuchoma kando ya mlo.",
+      "oneLine": "Chai ya kijani ya kila siku ya Japani kutoka majani makubwa yaliyochumwa kuchelewa — nyepesi na ya kuchoma kando ya mlo.",
       "oxidation": "0%",
       "ratioNote": "g 4 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -4265,7 +4265,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kukicha": {
       "name": "Kukicha",
-      "oneLine": "Chai ya kijani ya Japani inayotengenezwa kutokana na mashina, si majani, yenye ukakasi mdogo na utamu laini wa krimu.",
+      "oneLine": "Chai ya kijani ya Japani inayotengenezwa kutokana na mashina — si majani, yenye ukakasi mdogo na utamu laini wa krimu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -4281,7 +4281,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-dianlv": {
       "name": "Dian Lv",
-      "oneLine": "Jina la jumla la chai ya kijani kutoka nyenzo za majani makubwa za Yunnan, yenye mwili mzito na harufu ya kina ya majani na maua.",
+      "oneLine": "Jina la jumla la chai ya kijani kutoka nyenzo za majani makubwa za Yunnan — yenye mwili mzito na harufu ya kina ya majani na maua.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "umwagaji 2–3",
@@ -4297,7 +4297,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zijuan-taiwan": {
       "name": "Chai ya Kijani ya Zi Juan ya Taiwan",
-      "oneLine": "Chai ya kijani inayolimwa Taiwan kutokana na aina ya Zi Juan iliyozalishwa Yunnan, yenye jani la zambarau, harufu ya maua na ladha kidogo ya matunda.",
+      "oneLine": "Chai ya kijani inayolimwa Taiwan kutokana na aina ya Zi Juan iliyozalishwa Yunnan — yenye jani la zambarau, harufu ya maua na ladha kidogo ya matunda.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 2–3",
@@ -4377,7 +4377,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kaga-boucha": {
       "name": "Kaga Boucha",
-      "oneLine": "Chai ya kikanda ya Ishikawa inayotengenezwa kwa kukaanga mashina badala ya jani, yenye harufu ya kukaanga na utamu laini.",
+      "oneLine": "Chai ya kikanda ya Ishikawa inayotengenezwa kwa kukaanga mashina badala ya jani — yenye harufu ya kukaanga na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 2–3",
@@ -4393,7 +4393,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jingshan": {
       "name": "Jingshan Chan Cha",
-      "oneLine": "Chai ya kijani yenye mapokeo ya Chan ya Hekalu la Jingshan karibu na Hangzhou, yenye harufu safi ya nyasi na utamu laini.",
+      "oneLine": "Chai ya kijani yenye mapokeo ya Chan ya Hekalu la Jingshan karibu na Hangzhou — yenye harufu safi ya nyasi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 2–3",
@@ -4409,7 +4409,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tianzun-gongya": {
       "name": "Tianzun Gongya",
-      "oneLine": "Chai ya kijani ya chipukizi changa kutoka Tianzun Rock huko Tonglu, Zhejiang, yenye harufu safi ya juu na utamu laini.",
+      "oneLine": "Chai ya kijani ya chipukizi changa kutoka Tianzun Rock huko Tonglu — Zhejiang, yenye harufu safi ya juu na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 2–3",
@@ -4425,7 +4425,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kolkhida": {
       "name": "Chai ya Kijani ya Kolkhida ya Georgia",
-      "oneLine": "Chai ya kijani ya Georgia kutoka uwanda wa Kolkheti kwenye Bahari Nyeusi, yenye nyasi laini na mwangavu kama machungwa.",
+      "oneLine": "Chai ya kijani ya Georgia kutoka uwanda wa Kolkheti kwenye Bahari Nyeusi — yenye nyasi laini na mwangavu kama machungwa.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4441,7 +4441,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-trasen": {
       "name": "Chai ya Yungiyungi ya Ziwa la Magharibi",
-      "oneLine": "Chai yenye harufu ya Vietnam: chai ya kijani yenye harufu ya stameni za yungiyungi la Bach Diep la Ziwa la Magharibi huko Hanoi, yenye harufu laini.",
+      "oneLine": "Chai yenye harufu ya Vietnam — chai ya kijani yenye harufu ya stameni za yungiyungi la Bach Diep la Ziwa la Magharibi huko Hanoi, yenye harufu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4457,7 +4457,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-ankang": {
       "name": "Chai ya Kijani ya Ankang Yenye Selenium Nyingi",
-      "oneLine": "Chai ya kijani kutoka udongo wenye selenium nyingi wa Ankang huko Shaanxi, yenye harufu safi na utamu laini.",
+      "oneLine": "Chai ya kijani kutoka udongo wenye selenium nyingi wa Ankang huko Shaanxi — yenye harufu safi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4473,7 +4473,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-baojing-huangjin": {
       "name": "Bao Jing Huang Jin Cha",
-      "oneLine": "Chai ya kijani kutoka aina ya Huangjin ya Baojing, Hunan, yenye umami na utamu unaojitokeza katika chipukizi za mapema za masika.",
+      "oneLine": "Chai ya kijani kutoka aina ya Huangjin ya Baojing, Hunan — yenye umami na utamu unaojitokeza katika chipukizi za mapema za masika.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4489,7 +4489,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-fenggang": {
       "name": "Chai ya Fenggang ya Zinki-Selenium",
-      "oneLine": "Chai ya kijani kutoka Fenggang, Guizhou, iliyopewa jina la udongo wake wa zinki-selenium, yenye ladha safi na laini ya nyanda za juu.",
+      "oneLine": "Chai ya kijani kutoka Fenggang, Guizhou — iliyopewa jina la udongo wake wa zinki-selenium, yenye ladha safi na laini ya nyanda za juu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4505,7 +4505,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-guzhang-maojian": {
       "name": "Gu Zhang Mao Jian",
-      "oneLine": "Chai ya kijani ya Maojian kutoka Guzhang katika Milima ya Wuling ya Hunan, yenye chipukizi zenye manyoya, harufu safi na umami.",
+      "oneLine": "Chai ya kijani ya Maojian kutoka Guzhang katika Milima ya Wuling ya Hunan — yenye chipukizi zenye manyoya, harufu safi na umami.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4521,7 +4521,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-guiding-yunwu": {
       "name": "Guiding Yun Wu",
-      "oneLine": "Chai ya kijani kutoka Yunwu Shan, Guiding, Guizhou, asili iliyoandikwa kama kodi yenye harufu safi na utamu laini.",
+      "oneLine": "Chai ya kijani kutoka Yunwu Shan, Guiding, Guizhou — asili iliyoandikwa kama kodi yenye harufu safi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4537,7 +4537,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-hainan": {
       "name": "Chai ya Kijani ya Hainan",
-      "oneLine": "Chai ya kijani kutoka karibu na Wuzhishan kwenye Hainan ya kitropiki, yenye nyasi kali ya jani kubwa na ladha thabiti.",
+      "oneLine": "Chai ya kijani kutoka karibu na Wuzhishan kwenye Hainan ya kitropiki — yenye nyasi kali ya jani kubwa na ladha thabiti.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4553,7 +4553,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-mengding-shihua": {
       "name": "Meng Ding Shi Hua",
-      "oneLine": "Chai ya kijani ya chipukizi bapa kutoka Mlima Mengding, Sichuan, yenye manyoya ya fedha, harufu safi na utamu laini.",
+      "oneLine": "Chai ya kijani ya chipukizi bapa kutoka Mlima Mengding — Sichuan, yenye manyoya ya fedha, harufu safi na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Mimino 3–4",
@@ -4585,7 +4585,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-yabao": {
       "name": "Ya Bao",
-      "oneLine": "Chipukizi kavu za usingizi za majira ya baridi za miti ya chai ya Yunnan, zenye noti za msonobari, utomvu na asali na ukakasi mdogo sana.",
+      "oneLine": "Chipukizi kavu za usingizi za majira ya baridi za miti ya chai ya Yunnan — zenye noti za msonobari, utomvu na asali na ukakasi mdogo sana.",
       "oxidation": "5%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 4–6",
@@ -4601,7 +4601,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-zijuan": {
       "name": "Chai Nyeupe ya Zi Juan",
-      "oneLine": "Chai nyeupe kutoka Zi Juan, aina iliyozalishwa Yunnan yenye chipukizi na majani ya zambarau, inayoonyesha maua na matunda kama zabibu.",
+      "oneLine": "Chai nyeupe kutoka Zi Juan — aina iliyozalishwa Yunnan yenye chipukizi na majani ya zambarau, inayoonyesha maua na matunda kama zabibu.",
       "oxidation": "8%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–5",
@@ -4617,7 +4617,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-ceylon-silver-tips": {
       "name": "Ncha za Fedha za Ceylon",
-      "oneLine": "Chai nyeupe ya Sri Lanka ya chipukizi pekee, yenye noti safi za asali na maua na karibu hakuna ukakasi.",
+      "oneLine": "Chai nyeupe ya Sri Lanka ya chipukizi pekee — yenye noti safi za asali na maua na karibu hakuna ukakasi.",
       "oxidation": "5%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–4",
@@ -4633,7 +4633,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-malawi-antlers": {
       "name": "Chai Nyeupe ya Pembe za Satemwa ya Malawi",
-      "oneLine": "Chai nyeupe ya mashina machanga na chipukizi kutoka Shamba la Satemwa huko Malawi, yenye asali, utamu kama vanila na harufu ya mbao.",
+      "oneLine": "Chai nyeupe ya mashina machanga na chipukizi kutoka Shamba la Satemwa huko Malawi — yenye asali, utamu kama vanila na harufu ya mbao.",
       "oxidation": "8%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–5",
@@ -4649,7 +4649,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-suoi-giang": {
       "name": "Ncha za Fedha za Mwitu za Suoi Giang",
-      "oneLine": "Chai nyeupe kutoka chipukizi za miti mikongwe ya Shan Tuyet katika nyanda za juu za Suoi Giang za Vietnam, yenye harufu ya maua ya mwituni na utamu unaojengwa polepole.",
+      "oneLine": "Chai nyeupe kutoka chipukizi za miti mikongwe ya Shan Tuyet katika nyanda za juu za Suoi Giang za Vietnam — yenye harufu ya maua ya mwituni na utamu unaojengwa polepole.",
       "oxidation": "5%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–5",
@@ -4665,7 +4665,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-chenpi": {
       "name": "Chai Nyeupe ya Chen Pi",
-      "oneLine": "Mchanganyiko wa ganda la mandarini lililokomaa na chai nyeupe, hutengenezwa pamoja ili harufu angavu ya ganda iingiliane na utamu wa chai nyeupe. Picha inaonyesha mtindo mdogo wa keki iliyobanwa; pia hutengenezwa ikiwa huru bila kubanwa, lakini picha ya keki iliyobanwa ilitumika hapa kwa makusudi.",
+      "oneLine": "Mchanganyiko wa ganda la mandarini lililokomaa na chai nyeupe, hutengenezwa pamoja ili harufu angavu ya ganda iingiliane na utamu wa chai nyeupe. Picha inaonyesha mtindo mdogo wa keki iliyobanwa — pia hutengenezwa ikiwa huru bila kubanwa, lakini picha ya keki iliyobanwa ilitumika hapa kwa makusudi.",
       "oxidation": "10%",
       "ratioNote": "4 g kwa 200 ml",
       "rounds": "Mimino 3–5",
@@ -4681,7 +4681,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-dongpian": {
       "name": "Dong Pian",
-      "oneLine": "Chai nyeupe ya Fujian ya majani yaliyochumwa majira ya baridi, hunyauka na kukaushwa, hutoa utamu wa duara, wa kina kutoka jani kubwa.",
+      "oneLine": "Chai nyeupe ya Fujian ya majani yaliyochumwa majira ya baridi — hunyauka na kukaushwa, hutoa utamu wa duara, wa kina kutoka jani kubwa.",
       "oxidation": "10%",
       "ratioNote": "4 g kwa 200 ml",
       "rounds": "Mimino 3–5",
@@ -4697,7 +4697,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-hadong": {
       "name": "Hadong Hwangcha",
-      "oneLine": "Chai ya manjano iliyooksidiwa ya Korea kutoka Hadong chini ya Jirisan, yenye nafaka iliyochomwa, utamu wa duara na ukakasi mdogo.",
+      "oneLine": "Chai ya manjano iliyooksidiwa ya Korea kutoka Hadong chini ya Jirisan — yenye nafaka iliyochomwa, utamu wa duara na ukakasi mdogo.",
       "oxidation": "15%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–4",
@@ -4713,7 +4713,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-mogan-huangya": {
       "name": "Mo Gan Huang Ya",
-      "oneLine": "Chai ya manjano ya chipukizi kutoka karibu na Mlima Mogan, Zhejiang, iliyogeuzwa manjano kuwa kinywaji cha dhahabu chenye utamu wa chestnut-na-mahindi na maua tulivu.",
+      "oneLine": "Chai ya manjano ya chipukizi kutoka karibu na Mlima Mogan, Zhejiang — iliyogeuzwa manjano kuwa kinywaji cha dhahabu chenye utamu wa chestnut-na-mahindi na maua tulivu.",
       "oxidation": "10%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mimino 3–4",
@@ -4729,7 +4729,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-zijuan": {
       "name": "Chai Nyeusi ya Zi Juan",
-      "oneLine": "Chai nyeusi kutoka jani la zambarau la aina ya Zijuan ya Yunnan, yenye ganda la zabibu, maua na utamu wenye uchachu kidogo.",
+      "oneLine": "Chai nyeusi kutoka jani la zambarau la aina ya Zijuan ya Yunnan — yenye ganda la zabibu, maua na utamu wenye uchachu kidogo.",
       "oxidation": "90%",
       "ratioNote": "5 g kwa 100 ml",
       "rounds": "Mimino 5–7",
@@ -4857,7 +4857,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-nuomixiang": {
       "name": "Nuo Mi Xiang Pu'er",
-      "oneLine": "Pu'er iliyokomaa ya Yunnan iliyoongezwa harufu ya majani ya nuo mi xiang; harufu ya wali wenye kunata juu ya utamu laini wa chai iliyokomaa.",
+      "oneLine": "Pu'er iliyokomaa ya Yunnan iliyoongezwa harufu ya majani ya nuo mi xiang — harufu ya wali wenye kunata juu ya utamu laini wa chai iliyokomaa.",
       "oxidation": "Imefermentiwa baadaye · iliyokomaa",
       "ratioNote": "7 g kwa 100 ml, suuza mara moja",
       "rounds": "Miminio 6–8",
@@ -4873,7 +4873,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-laochatou": {
       "name": "Lao Cha Tou",
-      "oneLine": "Mabonge yaliyogandana kiasili kutoka ufermentishaji wa rundo wa pu'er iliyokomaa, yanayofunguka polepole yenye utamu wa kina unaodumu.",
+      "oneLine": "Mabonge yaliyogandana kiasili kutoka ufermentishaji wa rundo wa pu'er iliyokomaa — yanayofunguka polepole yenye utamu wa kina unaodumu.",
       "oxidation": "Imefermentiwa baadaye · iliyokomaa",
       "ratioNote": "7 g kwa 100 ml, suuza mara moja",
       "rounds": "Miminio 8–10",
@@ -4889,7 +4889,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-huangpian": {
       "name": "Huang Pian",
-      "oneLine": "Majani makubwa yaliyokomaa kutoka upanganji wa pu'er, yenye uchungu mdogo na utamu kamili unaodumu.",
+      "oneLine": "Majani makubwa yaliyokomaa kutoka upanganji wa pu'er — yenye uchungu mdogo na utamu kamili unaodumu.",
       "oxidation": "Imefermentiwa baadaye · ghafi",
       "ratioNote": "7 g kwa 100 ml, suuza mara moja",
       "rounds": "Miminio 8–10",
@@ -4905,7 +4905,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-xiaoqinggan": {
       "name": "Xiao Qing Gan",
-      "oneLine": "Pu'er iliyokomaa ya Yunnan iliyojazwa ndani ya chungwa dogo la kijani la Xinhui na kukaushwa; harufu angavu ya ganda juu ya utamu wa chai iliyokomaa.",
+      "oneLine": "Pu'er iliyokomaa ya Yunnan iliyojazwa ndani ya chungwa dogo la kijani la Xinhui na kukaushwa — harufu angavu ya ganda juu ya utamu wa chai iliyokomaa.",
       "oxidation": "Imefermentiwa baadaye · iliyokomaa",
       "ratioNote": "Kipande kimoja (takriban 7 g) kwa 200 ml, suuza mara moja",
       "rounds": "Miminio 6–8",
@@ -4921,7 +4921,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-goishicha": {
       "name": "Goishicha",
-      "oneLine": "Chai iliyofermentiwa baadaye kutoka Otoyo, Kochi, iliyotengenezwa kwa ufermentishaji wa ukungu kisha wa asidi ya laktiki, yenye uchachu mpole na laini.",
+      "oneLine": "Chai iliyofermentiwa baadaye kutoka Otoyo, Kochi — iliyotengenezwa kwa ufermentishaji wa ukungu kisha wa asidi ya laktiki, yenye uchachu mpole na laini.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 300 ml",
       "rounds": "Miminio 2–3",
@@ -4937,7 +4937,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-liuan": {
       "name": "Liu An Hei Cha",
-      "oneLine": "Chai nyeusi ya Anhui iliyozeeshwa katika vikapu vya mianzi, yenye kina na laini, ambayo jina lake la biashara linahitaji uhakiki makini wa asili.",
+      "oneLine": "Chai nyeusi ya Anhui iliyozeeshwa katika vikapu vya mianzi — yenye kina na laini, ambayo jina lake la biashara linahitaji uhakiki makini wa asili.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Miminio 6 au zaidi",
@@ -4953,7 +4953,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-ancha": {
       "name": "An Cha",
-      "oneLine": "Chai nyeusi kutoka eneo la Luxi la Qimen, iliyozeeshwa katika vikapu vilivyowekwa majani ya mianzi-nyasi, yenye harufu kama popoo na utamu laini.",
+      "oneLine": "Chai nyeusi kutoka eneo la Luxi la Qimen — iliyozeeshwa katika vikapu vilivyowekwa majani ya mianzi-nyasi, yenye harufu kama popoo na utamu laini.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Miminio 6 au zaidi",
@@ -4969,7 +4969,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-deang-suancha": {
       "name": "De'ang Suan Cha",
-      "oneLine": "Chai iliyofermentiwa kwa asidi ya laktiki ya watu wa De'ang wa Yunnan, iliyofermentiwa ikiwa imezikwa katika mirija ya mianzi, inayochemshwa kunywa na pia kuliwa kama chakula.",
+      "oneLine": "Chai iliyofermentiwa kwa asidi ya laktiki ya watu wa De'ang wa Yunnan — iliyofermentiwa ikiwa imezikwa katika mirija ya mianzi, inayochemshwa kunywa na pia kuliwa kama chakula.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 300 ml",
       "rounds": "Miminio 2–3",
@@ -4985,7 +4985,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-heizhuan": {
       "name": "Hei Zhuan",
-      "oneLine": "Chai nyeusi ya Anhua kutoka Hunan iliyobanwa kuwa tofali, yenye moshi wa msonobari, utamu kama tende na mwili mzito.",
+      "oneLine": "Chai nyeusi ya Anhua kutoka Hunan iliyobanwa kuwa tofali — yenye moshi wa msonobari, utamu kama tende na mwili mzito.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Miminio 6 au zaidi",
@@ -5001,7 +5001,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-qujiang-baopian": {
       "name": "Qu Jiang Bao Pian",
-      "oneLine": "Chai nyeusi ya vipande vyembamba kutoka Qujiang huko Hunan, iliyotajwa katika kumbukumbu za Tang na Nasaba Tano, yenye moshi mwepesi wa msonobari na utamu laini.",
+      "oneLine": "Chai nyeusi ya vipande vyembamba kutoka Qujiang huko Hunan — iliyotajwa katika kumbukumbu za Tang na Nasaba Tano, yenye moshi mwepesi wa msonobari na utamu laini.",
       "oxidation": "Imefermentiwa baadaye",
       "ratioNote": "5 g kwa 150 ml",
       "rounds": "Miminio 6 au zaidi",
@@ -5017,7 +5017,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-buckwheat": {
       "name": "Chai ya Buckwheat",
-      "oneLine": "Mchemsho wa mbegu za buckwheat zilizokaangwa, unaotambulika kwa harufu tamu ya nafaka na utamu nyuma ya uchungu mwepesi.",
+      "oneLine": "Mchemsho wa mbegu za buckwheat zilizokaangwa — unaotambulika kwa harufu tamu ya nafaka na utamu nyuma ya uchungu mwepesi.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "5 g kwa 300 ml",
       "rounds": "Miminio 3–4",
@@ -5033,7 +5033,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-laoyingcha": {
       "name": "Lao Ying Cha",
-      "oneLine": "Chai mbadala ya kusini-magharibi mwa China ya majani ya Litsea, inayotambulika kwa harufu yenye ubaridi na utamu mrefu.",
+      "oneLine": "Chai mbadala ya kusini-magharibi mwa China ya majani ya Litsea — inayotambulika kwa harufu yenye ubaridi na utamu mrefu.",
       "oxidation": "Hakuna · haina kafeini",
       "ratioNote": "3 g kwa 300 ml",
       "rounds": "Miminio 3–4",
@@ -5065,7 +5065,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-baisha": {
       "name": "Chai ya Kijani ya Baisha",
-      "oneLine": "Chai ya kijani inayolimwa chini ya jua la kitropiki la Hainan, yenye ladha jasiri na utamu unaorudi ulio wazi.",
+      "oneLine": "Chai ya kijani inayolimwa chini ya jua la kitropiki la Hainan — yenye ladha jasiri na utamu unaorudi ulio wazi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5081,7 +5081,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-bashan-queshe": {
       "name": "Bashan Queshe",
-      "oneLine": "Chai maarufu ya Sichuan iliyotengenezwa kutoka machipukizi machanga madogo na bapa yenye umbo kama ulimi wa shomoro.",
+      "oneLine": "Chai maarufu ya Sichuan — iliyotengenezwa kutoka machipukizi machanga madogo na bapa yenye umbo kama ulimi wa shomoro.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5097,7 +5097,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-banan-yinzhen": {
       "name": "Banan Yinzhen",
-      "oneLine": "Chai ya kijani ya Chongqing kutoka Banan, iliyotengenezwa kama machipukizi yenye umbo la sindano yenye manyoya ya fedha.",
+      "oneLine": "Chai ya kijani ya Chongqing kutoka Banan — iliyotengenezwa kama machipukizi yenye umbo la sindano yenye manyoya ya fedha.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5113,7 +5113,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-baohong": {
       "name": "Chai ya Baohong",
-      "oneLine": "Chai ya kijani ya majani madogo hadi ya kati kutoka Mlima Baohong, Yiliang, Yunnan, yenye kumbukumbu ya heshima ya Ming-Qing.",
+      "oneLine": "Chai ya kijani ya majani madogo hadi ya kati kutoka Mlima Baohong — Yiliang, Yunnan, yenye kumbukumbu ya heshima ya Ming-Qing.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5129,7 +5129,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-changshan-yinhao": {
       "name": "Changshan Yinhao",
-      "oneLine": "Chai ya kijani ya Zhejiang kutoka Changshan yenye manyoya ya fedha yanayoonekana na ladha iliyo wazi na mbichi.",
+      "oneLine": "Chai ya kijani ya Zhejiang kutoka Changshan — yenye manyoya ya fedha yanayoonekana na ladha iliyo wazi na mbichi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5145,7 +5145,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-cangshan-xuelv": {
       "name": "Cangshan Xuelv",
-      "oneLine": "Chai ya kijani ya hongqing ya majani makubwa kutoka miguu ya Cangshan huko Dali, yenye manyoya kama theluji na harufu tajiri.",
+      "oneLine": "Chai ya kijani ya hongqing ya majani makubwa kutoka miguu ya Cangshan huko Dali — yenye manyoya kama theluji na harufu tajiri.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5161,7 +5161,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-caihua-maojian": {
       "name": "Caihua Maojian",
-      "oneLine": "Chai ya kijani ya mtindo wa Maojian kutoka Caihua huko Wufeng, Hubei, yenye harufu iliyo wazi na utamu unaorudi.",
+      "oneLine": "Chai ya kijani ya mtindo wa Maojian kutoka Caihua huko Wufeng — Hubei, yenye harufu iliyo wazi na utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5177,7 +5177,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-duobei": {
       "name": "Chai ya Duobei",
-      "oneLine": "Chai ya kijani ya nyanda za juu ya Guizhou: harufu ya kina ya nyasi, ukakasi ulio wazi, kisha utamu unaorudi.",
+      "oneLine": "Chai ya kijani ya nyanda za juu ya Guizhou — harufu ya kina ya nyasi, ukakasi ulio wazi, kisha utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5193,7 +5193,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-dali-gantong": {
       "name": "Chai ya Dali Gantong",
-      "oneLine": "Chai ya kijani kutoka karibu na Hekalu la Gantong huko Dali, Yunnan, yenye vidokezo vya maua na ladha inayodumu kwa muda mrefu.",
+      "oneLine": "Chai ya kijani kutoka karibu na Hekalu la Gantong huko Dali — Yunnan, yenye vidokezo vya maua na ladha inayodumu kwa muda mrefu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5209,7 +5209,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-dingjun-mingmei": {
       "name": "Dingjun Mingmei",
-      "oneLine": "Chai ya kijani ya Hanzhong, Shaanxi yenye jani lililopinda kama nyusi na harufu ya chestnut.",
+      "oneLine": "Chai ya kijani ya Hanzhong — Shaanxi yenye jani lililopinda kama nyusi na harufu ya chestnut.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5225,7 +5225,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-dinggudafang": {
       "name": "Dinggu Dafang",
-      "oneLine": "Daraja la juu zaidi la familia ya Dafang ya Anhui, iliyobanwa bapa na kukaangwa kwenye sufuria.",
+      "oneLine": "Daraja la juu zaidi la familia ya Dafang ya Anhui — iliyobanwa bapa na kukaangwa kwenye sufuria.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5241,7 +5241,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-fulaiqing": {
       "name": "Fulaiqing",
-      "oneLine": "Chai ya kijani ya kaskazini mwa Shandong: jani zito, harufu iliyokaangwa na uwezo wa kudumu.",
+      "oneLine": "Chai ya kijani ya kaskazini mwa Shandong — jani zito, harufu iliyokaangwa na uwezo wa kudumu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Miminio 3–4",
@@ -5257,7 +5257,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-fuyao-xianzhi": {
       "name": "Fuyao Xianzhi",
-      "oneLine": "Chai ya kijani kutoka milima ya Yaoli, Fuliang, Jiangxi, yenye harufu safi ya maua, utamu laini na mwisho safi.",
+      "oneLine": "Chai ya kijani kutoka milima ya Yaoli, Fuliang — Jiangxi, yenye harufu safi ya maua, utamu laini na mwisho safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5273,7 +5273,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-guiding-xueya": {
       "name": "Guiding Xueya",
-      "oneLine": "Chai ya kijani kutoka chipukizi changa vyenye manyoya laini kwenye Mlima Yunwu, Guiding, Guizhou, yenye utamu safi na umbile laini.",
+      "oneLine": "Chai ya kijani kutoka chipukizi changa vyenye manyoya laini kwenye Mlima Yunwu — Guiding, Guizhou, yenye utamu safi na umbile laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5289,7 +5289,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-guzhu-zisun": {
       "name": "Guzhu Zisun",
-      "oneLine": "Chai ya kijani kutoka Mlima Guzhu, Changxing, Zhejiang, yenye machipukizi machanga yenye rangi ya zambarau, harufu safi kama ya okidi na ladha tamu ya baadaye inayodumu muda mrefu.",
+      "oneLine": "Chai ya kijani kutoka Mlima Guzhu, Changxing, Zhejiang — yenye machipukizi machanga yenye rangi ya zambarau, harufu safi kama ya okidi na ladha tamu ya baadaye inayodumu muda mrefu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5305,7 +5305,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-gaoqiao-yinfeng": {
       "name": "Kilele cha Fedha cha Gaoqiao",
-      "oneLine": "Chai ya kijani ya Hunan kutoka Gaoqiao, yenye machipukizi kama sindano yenye manyoya ya fedha yaliyosimama, harufu safi ya juu na utamu laini.",
+      "oneLine": "Chai ya kijani ya Hunan kutoka Gaoqiao — yenye machipukizi kama sindano yenye manyoya ya fedha yaliyosimama, harufu safi ya juu na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5321,7 +5321,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-gelao-yucui": {
       "name": "Gelao Yucui",
-      "oneLine": "Chai ya kijani tambarare kutoka eneo la milima la Gelao huko Daozhen, Guizhou, yenye jani lenye rangi ya jade, harufu ya majani ya milimani na utamu laini.",
+      "oneLine": "Chai ya kijani tambarare kutoka eneo la milima la Gelao huko Daozhen — Guizhou, yenye jani lenye rangi ya jade, harufu ya majani ya milimani na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5337,7 +5337,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-huanggangshan-yulv": {
       "name": "Huanggangshan Yulv",
-      "oneLine": "Chai ya kijani ya milima mirefu kutoka miteremko ya Mlima Huanggang huko Jiangxi, yenye kinywaji cha jade na harufu safi ya kijani inayodumu.",
+      "oneLine": "Chai ya kijani ya milima mirefu kutoka miteremko ya Mlima Huanggang huko Jiangxi — yenye kinywaji cha jade na harufu safi ya kijani inayodumu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5353,7 +5353,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-hongan-laojunmei": {
       "name": "Hong'an Laojunmei",
-      "oneLine": "Chai ya kijani kutoka miguu ya milima ya Dabie huko Hong'an, Hubei, yenye jani membamba kama sindano, harufu safi ya kijani na utamu uliojaa.",
+      "oneLine": "Chai ya kijani kutoka miguu ya milima ya Dabie huko Hong'an — Hubei, yenye jani membamba kama sindano, harufu safi ya kijani na utamu uliojaa.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5369,7 +5369,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jietan-green": {
       "name": "Chai ya Kijani ya Jietan",
-      "oneLine": "Chai maarufu ya kihistoria kutoka Mlima Jietan huko Yuanling, Hunan, yenye harufu ya kokwa ya chestnut na utamu unaorudi unaodumu muda mrefu.",
+      "oneLine": "Chai maarufu ya kihistoria kutoka Mlima Jietan huko Yuanling — Hunan, yenye harufu ya kokwa ya chestnut na utamu unaorudi unaodumu muda mrefu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 3–4",
@@ -5385,7 +5385,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jiangshan-lvmudan": {
       "name": "Peony ya Kijani ya Jiangshan",
-      "oneLine": "Chai ya kijani kutoka safu ya Xianxia huko Jiangshan, Zhejiang, ambayo machipukizi yake hufunguka kama peony majini, yenye harufu safi.",
+      "oneLine": "Chai ya kijani kutoka safu ya Xianxia huko Jiangshan — Zhejiang, ambayo machipukizi yake hufunguka kama peony majini, yenye harufu safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 3–4",
@@ -5401,7 +5401,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jiukeng": {
       "name": "Chai ya Jiukeng",
-      "oneLine": "Chai maarufu ya kihistoria kutoka Jiukeng huko Chun'an, Zhejiang, yenye harufu safi ya kijani iliyopangika, utamu laini, na hadhi yake kama makao ya aina ya Jiukeng.",
+      "oneLine": "Chai maarufu ya kihistoria kutoka Jiukeng huko Chun'an, Zhejiang — yenye harufu safi ya kijani iliyopangika, utamu laini, na hadhi yake kama makao ya aina ya Jiukeng.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5417,7 +5417,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jiuhua-focha": {
       "name": "Chai ya Kibuddha ya Jiuhua",
-      "oneLine": "Chai ya kijani kutoka Mlima Jiuhua, Anhui, iliyotengenezwa kwa maumbo tambarare-nyoofu na ya mikanda, yenye harufu ya maua, safi au ya chestnut na utamu safi.",
+      "oneLine": "Chai ya kijani kutoka Mlima Jiuhua, Anhui — iliyotengenezwa kwa maumbo tambarare-nyoofu na ya mikanda, yenye harufu ya maua, safi au ya chestnut na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5433,7 +5433,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jingting-lvxue": {
       "name": "Theluji ya Kijani ya Jingting",
-      "oneLine": "Chai ya kijani iliyookwa kutoka Mlima Jingting, Xuancheng, Anhui, iliyopewa jina kwa chipukizi zenye manyoya laini zinazoelea kikombeni kama theluji.",
+      "oneLine": "Chai ya kijani iliyookwa kutoka Mlima Jingting, Xuancheng, Anhui — iliyopewa jina kwa chipukizi zenye manyoya laini zinazoelea kikombeni kama theluji.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5449,7 +5449,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jingan-baicha": {
       "name": "Chai ya Kijani ya Majani Meupe ya Jing'an",
-      "oneLine": "Chai ya kijani ya majani meupe kutoka Jing'an, Jiangxi: huitwa 'chai nyeupe' kwa majani yake mepesi ya majira ya kuchipua, lakini hutengenezwa kama chai ya kijani.",
+      "oneLine": "Chai ya kijani ya majani meupe kutoka Jing'an, Jiangxi — huitwa 'chai nyeupe' kwa majani yake mepesi ya majira ya kuchipua, lakini hutengenezwa kama chai ya kijani.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5465,7 +5465,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jingxian-lanxiang": {
       "name": "Chai yenye Harufu ya Okidi ya Jingxian",
-      "oneLine": "Chai ya kijani kutoka Kaunti ya Jing, Anhui, iliyopewa jina kwa harufu ya okidi ya jani lenyewe na yenye umbo kama vilembe vya mkasi wa kudarizi.",
+      "oneLine": "Chai ya kijani kutoka Kaunti ya Jing, Anhui — iliyopewa jina kwa harufu ya okidi ya jani lenyewe na yenye umbo kama vilembe vya mkasi wa kudarizi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5481,7 +5481,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jinshan-cuiya": {
       "name": "Jinshan Cuiya",
-      "oneLine": "Chai ya kijani tambarare iliyobuniwa Zhenjiang, Jiangsu, miaka ya 1980, yenye chipukizi tambarare nyoofu na harufu safi ya juu.",
+      "oneLine": "Chai ya kijani tambarare iliyobuniwa Zhenjiang, Jiangsu — miaka ya 1980, yenye chipukizi tambarare nyoofu na harufu safi ya juu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5497,7 +5497,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jintan-queshe": {
       "name": "Ulimi wa Shomoro wa Jintan",
-      "oneLine": "Chai ya kijani tambarare iliyokaangwa kwenye kikaango kutoka Jintan, Jiangsu, ambayo chipukizi zake ndogo tambarare hutoa harufu safi ya kijani na utamu laini.",
+      "oneLine": "Chai ya kijani tambarare iliyokaangwa kwenye kikaango kutoka Jintan — Jiangsu, ambayo chipukizi zake ndogo tambarare hutoa harufu safi ya kijani na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5513,7 +5513,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-jinggang-cuilv": {
       "name": "Jinggang Cuilv",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka Jinggangshan, Jiangxi, yenye mikanda iliyojikunja kama ndoana, manyoya laini yanayoonekana, harufu safi na ladha tamu laini.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka Jinggangshan, Jiangxi — yenye mikanda iliyojikunja kama ndoana, manyoya laini yanayoonekana, harufu safi na ladha tamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5529,7 +5529,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kaihua-longding": {
       "name": "Kaihua Longding",
-      "oneLine": "Chai ya kijani yenye umbo la sindano kutoka Kaihua, Zhejiang, yenye chipukizi zilizosimama wima, rangi ya kijani tatu na harufu safi ya juu ya maua.",
+      "oneLine": "Chai ya kijani yenye umbo la sindano kutoka Kaihua, Zhejiang — yenye chipukizi zilizosimama wima, rangi ya kijani tatu na harufu safi ya juu ya maua.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 150",
       "rounds": "mimino 3–4",
@@ -5545,7 +5545,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-kanghe": {
       "name": "Chai ya Kanghe",
-      "oneLine": "Chai ya kijani kutoka Kanghe, Heyuan, Guangdong, yenye harufu safi iliyochanganyika na kukaanga, na ladha safi laini yenye utamu unaorudi.",
+      "oneLine": "Chai ya kijani kutoka Kanghe, Heyuan, Guangdong — yenye harufu safi iliyochanganyika na kukaanga, na ladha safi laini yenye utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 3–4",
@@ -5561,7 +5561,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-lanxi-maofeng": {
       "name": "Lanxi Maofeng",
-      "oneLine": "Chai ya kijani ya mtindo wa Maofeng kutoka Lanxi, Zhejiang, yenye umbo kama okidi, harufu tamu ya okidi na ladha tamu-safi.",
+      "oneLine": "Chai ya kijani ya mtindo wa Maofeng kutoka Lanxi — Zhejiang, yenye umbo kama okidi, harufu tamu ya okidi na ladha tamu-safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5577,7 +5577,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-leishan-yinqiu": {
       "name": "Chai ya Mpira wa Fedha ya Leishan",
-      "oneLine": "Chai ya kijani yenye umbo la mpira kutoka Leishan, Guizhou; mpira uliofunikwa na manyoya laini hufunguka polepole ukiwa na harufu safi na utamu unaorudi.",
+      "oneLine": "Chai ya kijani yenye umbo la mpira kutoka Leishan, Guizhou — mpira uliofunikwa na manyoya laini hufunguka polepole ukiwa na harufu safi na utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–4",
@@ -5593,7 +5593,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-liping-queshe": {
       "name": "Ulimi wa Shomoro wa Liping",
-      "oneLine": "Chai ya kijani tambarare ya chipukizi moja moja kutoka Liping, Guizhou, yenye ubichi safi wa majani, maua hafifu na utamu mwepesi.",
+      "oneLine": "Chai ya kijani tambarare ya chipukizi moja moja kutoka Liping — Guizhou, yenye ubichi safi wa majani, maua hafifu na utamu mwepesi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5609,7 +5609,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-lvyangchun": {
       "name": "Lvyangchun",
-      "oneLine": "Chai ya kijani ya majira ya kuchipua kutoka Yizheng, Yangzhou, Jiangsu, ambayo majani yake membamba yaliyojikunja kama machipukizi ya mti wa willow hutoa harufu safi na ya chestnut pamoja na utamu laini.",
+      "oneLine": "Chai ya kijani ya majira ya kuchipua kutoka Yizheng, Yangzhou, Jiangsu — ambayo majani yake membamba yaliyojikunja kama machipukizi ya mti wa willow hutoa harufu safi na ya chestnut pamoja na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5625,7 +5625,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-magu": {
       "name": "Chai ya Magu",
-      "oneLine": "Chai ya kijani kutoka karibu na Mlima Magu, Nancheng, Jiangxi, yenye mikanda mikali yenye manyoya laini, harufu safi iliyo wazi na ladha iliyojaa laini.",
+      "oneLine": "Chai ya kijani kutoka karibu na Mlima Magu, Nancheng, Jiangxi — yenye mikanda mikali yenye manyoya laini, harufu safi iliyo wazi na ladha iliyojaa laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–4",
@@ -5641,7 +5641,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-maoshan-changqing": {
       "name": "Maoshan Changqing",
-      "oneLine": "Chai ya kijani tambarare kutoka miguu ya Mlima Mao, Jurong, Jiangsu, ambayo majani yake tambarare nyoofu hutoa harufu safi na hafifu ya maua pamoja na utamu safi.",
+      "oneLine": "Chai ya kijani tambarare kutoka miguu ya Mlima Mao, Jurong, Jiangsu — ambayo majani yake tambarare nyoofu hutoa harufu safi na hafifu ya maua pamoja na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5657,7 +5657,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-meitan-cuiya": {
       "name": "Meitan Cuiya",
-      "oneLine": "Chai ya kijani tambarare ya chipukizi tambarare nyoofu kutoka Meitan, Guizhou, yenye harufu ya chestnut, kina tajiri cha umami na utamu laini.",
+      "oneLine": "Chai ya kijani tambarare ya chipukizi tambarare nyoofu kutoka Meitan — Guizhou, yenye harufu ya chestnut, kina tajiri cha umami na utamu laini.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5673,7 +5673,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-nanyue-yunwu": {
       "name": "Chai ya Ukungu wa Mawingu ya Nanyue",
-      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka Mlima Heng, Hunan, yenye harufu ya chestnut iliyochanganyika na okidi, kinywaji safi na utamu unaorudi unaodumu muda mrefu.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwenye kikaango kutoka Mlima Heng, Hunan — yenye harufu ya chestnut iliyochanganyika na okidi, kinywaji safi na utamu unaorudi unaodumu muda mrefu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–4",
@@ -5689,7 +5689,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-ningqiang-queshe": {
       "name": "Ulimi wa Shomoro wa Ningqiang",
-      "oneLine": "Chai ya kijani ya ulimi wa shomoro iliyokaangwa kwenye kikaango kutoka Ningqiang, Shaanxi, yenye harufu ya juu na ladha laini tamu.",
+      "oneLine": "Chai ya kijani ya ulimi wa shomoro iliyokaangwa kwenye kikaango kutoka Ningqiang — Shaanxi, yenye harufu ya juu na ladha laini tamu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5705,7 +5705,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-pingli-nuwa": {
       "name": "Chai ya Nuwa ya Pingli",
-      "oneLine": "Chapa ya chai ya kijani kutoka Pingli, Shaanxi, katika mistari ya Yinfeng, Yunwu na Maojian, yenye harufu ya juu inayodumu.",
+      "oneLine": "Chapa ya chai ya kijani kutoka Pingli, Shaanxi — katika mistari ya Yinfeng, Yunwu na Maojian, yenye harufu ya juu inayodumu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–3",
@@ -5721,7 +5721,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-pingshui-rizhu": {
       "name": "Chai ya Pingshui Rizhu",
-      "oneLine": "Chai maarufu ya kihistoria kutoka Pingshui, Shaoxing, Zhejiang, iliyoviringishwa kama chipukizi yenye harufu ya chestnut na utamu unaodumu muda mrefu.",
+      "oneLine": "Chai maarufu ya kihistoria kutoka Pingshui, Shaoxing, Zhejiang — iliyoviringishwa kama chipukizi yenye harufu ya chestnut na utamu unaodumu muda mrefu.",
       "oxidation": "0%",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "mimino 2–4",
@@ -5737,7 +5737,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-pujiang-queshe": {
       "name": "Pujiang Ulimi wa Shomoro",
-      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria yenye umbo la ulimi wa shomoro kutoka Pujiang, Sichuan, yenye rangi ya zumaridi, harufu kali na ladha laini yenye uhai.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria yenye umbo la ulimi wa shomoro kutoka Pujiang — Sichuan, yenye rangi ya zumaridi, harufu kali na ladha laini yenye uhai.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kutengeneza mara 2–3",
@@ -5753,7 +5753,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-putuo-focha": {
       "name": "Chai ya Buddha ya Putuo",
-      "oneLine": "Chai ya kijani kutoka Mlima Putuo, Zhoushan, Zhejiang, yenye umbo lililopinda la nyusi za mzunguko, manyoya yanayoonekana na ladha safi freshi.",
+      "oneLine": "Chai ya kijani kutoka Mlima Putuo, Zhoushan, Zhejiang — yenye umbo lililopinda la nyusi za mzunguko, manyoya yanayoonekana na ladha safi freshi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kutengeneza mara 2–3",
@@ -5769,7 +5769,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-qiandao-yuye": {
       "name": "Qiandao Jani la Jade",
-      "oneLine": "Chai ya kijani bapa kutoka karibu na Ziwa Qiandao, Chun'an, Zhejiang, yenye machipukizi manene yenye manyoya na ladha iliyojaa, laini na tamu ya chumvi.",
+      "oneLine": "Chai ya kijani bapa kutoka karibu na Ziwa Qiandao, Chun'an, Zhejiang — yenye machipukizi manene yenye manyoya na ladha iliyojaa, laini na tamu ya chumvi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kutengeneza mara 2–3",
@@ -5785,7 +5785,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-qingcheng-xueya": {
       "name": "Qingcheng Chipukizi cha Theluji",
-      "oneLine": "Chai ya kijani ya machipukizi yenye manyoya kutoka Mlima Qingcheng, Sichuan, yenye maji safi ya chai, harufu kali na utamu unaobaki.",
+      "oneLine": "Chai ya kijani ya machipukizi yenye manyoya kutoka Mlima Qingcheng — Sichuan, yenye maji safi ya chai, harufu kali na utamu unaobaki.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kutengeneza mara 2–3",
@@ -5801,7 +5801,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-quxiang-simian": {
       "name": "Chai ya Quxiang ya Nyuzi za Hariri",
-      "oneLine": "Chai ya kijani kutoka Zigui, Hubei, yenye nyuzi zenye manyoya zilizokazwa na maridadi, harufu safi ya maua na utamu.",
+      "oneLine": "Chai ya kijani kutoka Zigui, Hubei — yenye nyuzi zenye manyoya zilizokazwa na maridadi, harufu safi ya maua na utamu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kutengeneza mara 2–3",
@@ -5817,7 +5817,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-ruoyang-longzhen": {
       "name": "Ruoyang Longzhen",
-      "oneLine": "Chai ya kijani bapa ya milimani kutoka Wucheng, Jinhua, Zhejiang, yenye umbo na harufu ya jani la mwanzi na ladha iliyojaa tamu.",
+      "oneLine": "Chai ya kijani bapa ya milimani kutoka Wucheng, Jinhua — Zhejiang, yenye umbo na harufu ya jani la mwanzi na ladha iliyojaa tamu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5833,7 +5833,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-rizhao": {
       "name": "Chai ya Kijani ya Rizhao",
-      "oneLine": "Chai ya kijani ya kaskazini kutoka pwani ya Shandong; majani manene hutoa harufu ya chestnut na kina cha ladha tamu ya chumvi kinachodumu katika kutengeneza mara kwa mara.",
+      "oneLine": "Chai ya kijani ya kaskazini kutoka pwani ya Shandong — majani manene hutoa harufu ya chestnut na kina cha ladha tamu ya chumvi kinachodumu katika kutengeneza mara kwa mara.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5849,7 +5849,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shuangjinglv": {
       "name": "Shuangjing Kijani",
-      "oneLine": "Chai ya kihistoria ya Jiangxi iliyorekodiwa katika fasihi ya Song, yenye majani yaliyokunjwa yenye manyoya na ladha safi yenye utulivu.",
+      "oneLine": "Chai ya kihistoria ya Jiangxi iliyorekodiwa katika fasihi ya Song — yenye majani yaliyokunjwa yenye manyoya na ladha safi yenye utulivu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5865,7 +5865,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shuiman": {
       "name": "Chai ya Kijani ya Shuiman",
-      "oneLine": "Chai ya kijani yenye majani makubwa kutoka nyanda za juu za kitropiki za Wuzhishan, Hainan, yenye harufu freshi, utamu safi na mwisho unaoburudisha.",
+      "oneLine": "Chai ya kijani yenye majani makubwa kutoka nyanda za juu za kitropiki za Wuzhishan — Hainan, yenye harufu freshi, utamu safi na mwisho unaoburudisha.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5881,7 +5881,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shangrao-baimei": {
       "name": "Shangrao Baimei",
-      "oneLine": "Chai maarufu yenye umbo la nyusi kutoka Shangrao, Jiangxi; machipukizi yaliyopinda yenye manyoya hutoa utamu safi laini.",
+      "oneLine": "Chai maarufu yenye umbo la nyusi kutoka Shangrao, Jiangxi — machipukizi yaliyopinda yenye manyoya hutoa utamu safi laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5897,7 +5897,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shaowu-suitong": {
       "name": "Chai ya Shaowu Suitong",
-      "oneLine": "Chai ya kijani kutoka Shaowu, Fujian; majani ya kijani mazuri na nadhifu hutoa harufu safi na ladha iliyojaa lakini laini.",
+      "oneLine": "Chai ya kijani kutoka Shaowu, Fujian — majani ya kijani mazuri na nadhifu hutoa harufu safi na ladha iliyojaa lakini laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5913,7 +5913,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shengzhou-huibai": {
       "name": "Shengzhou Huibai",
-      "oneLine": "Chai ya kijani iliyokunjwa duara kutoka Shengzhou, Zhejiang, yenye mng'ao kama barafu na ladha nzito laini.",
+      "oneLine": "Chai ya kijani iliyokunjwa duara kutoka Shengzhou — Zhejiang, yenye mng'ao kama barafu na ladha nzito laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5929,7 +5929,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shiqian-tai": {
       "name": "Chai ya Shiqian Tai",
-      "oneLine": "Chai ya kijani bapa kutoka aina ya Tai ya mahali ya Shiqian, Guizhou, yenye harufu ya chestnut changa na utamu safi.",
+      "oneLine": "Chai ya kijani bapa kutoka aina ya Tai ya mahali ya Shiqian — Guizhou, yenye harufu ya chestnut changa na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5945,7 +5945,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-shucheng-xiaolanhua": {
       "name": "Shucheng Xiaolanhua",
-      "oneLine": "Chai ya kijani yenye harufu ya okidi kutoka Shucheng, Anhui, ambayo chipukizi na majani yake yaliyounganishwa hufanana na okidi ndogo.",
+      "oneLine": "Chai ya kijani yenye harufu ya okidi kutoka Shucheng, Anhui — ambayo chipukizi na majani yake yaliyounganishwa hufanana na okidi ndogo.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5961,7 +5961,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-songyang-yinhou": {
       "name": "Songyang Yinhou",
-      "oneLine": "Chai ya kijani kutoka Songyang, Zhejiang, yenye nyuzi zilizopinda kama ndoano zenye manyoya ya fedha na harufu nzito ya chestnut.",
+      "oneLine": "Chai ya kijani kutoka Songyang, Zhejiang — yenye nyuzi zilizopinda kama ndoano zenye manyoya ya fedha na harufu nzito ya chestnut.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5977,7 +5977,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tianmu-qingding": {
       "name": "Tianmu Qingding",
-      "oneLine": "Chai ya kijani ya milima mirefu kutoka Mlima Tianmu, yenye nyuzi zilizonyooka, harufu safi au ya maua na utamu freshi laini.",
+      "oneLine": "Chai ya kijani ya milima mirefu kutoka Mlima Tianmu — yenye nyuzi zilizonyooka, harufu safi au ya maua na utamu freshi laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -5993,7 +5993,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tianmuhu-baicha": {
       "name": "Chai ya Tianmuhu Yenye Jani Jeupe",
-      "oneLine": "Chai ya kijani yenye jani jeupe kutoka Liyang, Jiangsu, inayoashiriwa na ladha tamu ya chumvi, harufu ya chestnut na maji ya chai ya manjano kama bata.",
+      "oneLine": "Chai ya kijani yenye jani jeupe kutoka Liyang, Jiangsu — inayoashiriwa na ladha tamu ya chumvi, harufu ya chestnut na maji ya chai ya manjano kama bata.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6009,7 +6009,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tianzhu-jianhao": {
       "name": "Tianzhu Jianhao",
-      "oneLine": "Chai ya kijani ya chipukizi kama upanga kutoka Mlima Tianzhu, Anhui, inayoashiriwa na manyoya meupe na harufu ya okidi.",
+      "oneLine": "Chai ya kijani ya chipukizi kama upanga kutoka Mlima Tianzhu — Anhui, inayoashiriwa na manyoya meupe na harufu ya okidi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6025,7 +6025,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-taishun-sanbeixiang": {
       "name": "Taishun Sanbeixiang",
-      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria kutoka Taishun, Zhejiang, inayoashiriwa na harufu safi inayodumu katika kutengeneza mara kadhaa.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria kutoka Taishun — Zhejiang, inayoashiriwa na harufu safi inayodumu katika kutengeneza mara kadhaa.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6041,7 +6041,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-taishan-nver": {
       "name": "Taishan Nver",
-      "oneLine": "Chai ya kijani ya kaskazini kutoka miguuni mwa Mlima Tai, Shandong, inayoashiriwa na harufu ya chestnut na ladha iliyojaa.",
+      "oneLine": "Chai ya kijani ya kaskazini kutoka miguuni mwa Mlima Tai — Shandong, inayoashiriwa na harufu ya chestnut na ladha iliyojaa.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6057,7 +6057,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tongbai-yuye": {
       "name": "Tongbai Yuye",
-      "oneLine": "Chai ya kijani bapa kutoka Mlima Tongbai, Henan, inayoashiriwa na umbo lake laini la jani la jade na harufu ya chestnut na okidi.",
+      "oneLine": "Chai ya kijani bapa kutoka Mlima Tongbai, Henan — inayoashiriwa na umbo lake laini la jani la jade na harufu ya chestnut na okidi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6073,7 +6073,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tongcheng-xiaohua": {
       "name": "Tongcheng Xiaohua",
-      "oneLine": "Chai ya kijani iliyookwa kutoka Mlima Longmian, Tongcheng, Anhui, yenye harufu ya okidi iliyopatikana bila maua yaliyoongezwa na utamu unaorudi.",
+      "oneLine": "Chai ya kijani iliyookwa kutoka Mlima Longmian, Tongcheng — Anhui, yenye harufu ya okidi iliyopatikana bila maua yaliyoongezwa na utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6089,7 +6089,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-tunlv": {
       "name": "Chai ya Kijani ya Tun",
-      "oneLine": "Jina la chai za kijani zilizokaangwa kwa sufuria za Huizhou zilizosafishwa na kusafirishwa kupitia Tunxi, zinazoashiriwa na ladha nene, harufu ya chestnut na kustahimili.",
+      "oneLine": "Jina la chai za kijani zilizokaangwa kwa sufuria za Huizhou zilizosafishwa na kusafirishwa kupitia Tunxi — zinazoashiriwa na ladha nene, harufu ya chestnut na kustahimili.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6105,7 +6105,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wanghai": {
       "name": "Chai ya Mlima Wanghai",
-      "oneLine": "Chai maarufu ya kisasa ya Ninghai, Zhejiang, inayohukumiwa kwa kijani zake tatu na harufu ya chestnut changa.",
+      "oneLine": "Chai maarufu ya kisasa ya Ninghai, Zhejiang — inayohukumiwa kwa kijani zake tatu na harufu ya chestnut changa.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6121,7 +6121,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wenjun": {
       "name": "Chai ya Kijani ya Wenjun",
-      "oneLine": "Chai ya kijani iliyokunjwa kutoka Qionglai, Sichuan, yenye manyoya meupe, harufu nyororo na utamu laini unaorudi.",
+      "oneLine": "Chai ya kijani iliyokunjwa kutoka Qionglai, Sichuan — yenye manyoya meupe, harufu nyororo na utamu laini unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6137,7 +6137,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wuyuan-xianzhi": {
       "name": "Wuyuan Xianzhi",
-      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria ya Wuyuan, Jiangxi, yenye mistari iliyosimama, harufu safi ya chestnut na utamu safi.",
+      "oneLine": "Chai ya kijani iliyokaangwa kwa sufuria ya Wuyuan — Jiangxi, yenye mistari iliyosimama, harufu safi ya chestnut na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6153,7 +6153,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wuniuzao": {
       "name": "Wuniu Zao",
-      "oneLine": "Chai ya kijani bapa iliyotengenezwa kutoka aina ya Wuniu ya mapema sana ya Yongjia, Zhejiang, yenye utamu freshi wa kuchuma kabla ya Qingming.",
+      "oneLine": "Chai ya kijani bapa iliyotengenezwa kutoka aina ya Wuniu ya mapema sana ya Yongjia — Zhejiang, yenye utamu freshi wa kuchuma kabla ya Qingming.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6169,7 +6169,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wudang-dao": {
       "name": "Chai ya Wudang Dao",
-      "oneLine": "Chai ya kijani ya chapa ya kikanda kutoka eneo la Milima ya Wudang ya Shiyan, Hubei, yenye harufu kali na ladha imara ya milimani.",
+      "oneLine": "Chai ya kijani ya chapa ya kikanda kutoka eneo la Milima ya Wudang ya Shiyan — Hubei, yenye harufu kali na ladha imara ya milimani.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6185,7 +6185,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wufeng-maojian": {
       "name": "Wufeng Maojian",
-      "oneLine": "Chai ya kijani ya mtindo wa maojian kutoka Wufeng, Hubei, ambayo machipukizi yake yenye ncha yenye manyoya hutoa harufu ya chestnut na utamu safi.",
+      "oneLine": "Chai ya kijani ya mtindo wa maojian kutoka Wufeng, Hubei — ambayo machipukizi yake yenye ncha yenye manyoya hutoa harufu ya chestnut na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6201,7 +6201,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wujiatai-gong": {
       "name": "Chai ya Kijani ya Wujiatai",
-      "oneLine": "Chai ya kijani ya ukoo wa heshima kutoka Wujiatai, Xuan'en, Hubei, ambayo nyuzi zake nadhifu hutoa harufu ya chestnut iliyoiva na utamu mrefu.",
+      "oneLine": "Chai ya kijani ya ukoo wa heshima kutoka Wujiatai, Xuan'en — Hubei, ambayo nyuzi zake nadhifu hutoa harufu ya chestnut iliyoiva na utamu mrefu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "Kutengeneza mara 3–4",
@@ -6217,7 +6217,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-wuyang-chunyu": {
       "name": "Wuyang Chunyu",
-      "oneLine": "Chai ya kijani yenye umbo la sindano iliyoundwa mwaka 1994 huko Wuyi, Zhejiang, yenye harufu ya okidi na ladha laini ya chestnut.",
+      "oneLine": "Chai ya kijani yenye umbo la sindano iliyoundwa mwaka 1994 huko Wuyi — Zhejiang, yenye harufu ya okidi na ladha laini ya chestnut.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6233,7 +6233,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-xiazhou-bifeng": {
       "name": "Xiazhou Bifeng",
-      "oneLine": "Chai ya kijani yenye umbo la utepe, nusu kukaangwa na nusu kuokwa, kutoka Yiling, Yichang huko Hubei, yenye jani la zumaridi na utamu unaorudi.",
+      "oneLine": "Chai ya kijani yenye umbo la utepe, nusu kukaangwa na nusu kuokwa — kutoka Yiling, Yichang huko Hubei, yenye jani la zumaridi na utamu unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6249,7 +6249,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-xianrenzhang": {
       "name": "Xianrenzhang",
-      "oneLine": "Chai ya kijani iliyoyeyushwa kwa mvuke kutoka Mlima Yuquan, Dangyang huko Hubei, yenye majani bapa kama kiganja na utamu safi.",
+      "oneLine": "Chai ya kijani iliyoyeyushwa kwa mvuke kutoka Mlima Yuquan — Dangyang huko Hubei, yenye majani bapa kama kiganja na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6265,7 +6265,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-xiaokeng": {
       "name": "Xiaokeng Green Tea",
-      "oneLine": "Chai ya kijani yenye dalili ya kijiografia ya kiwango cha kijiji kutoka Xiaokeng, Guichi huko Anhui, inayozingatia harufu ya chestnut.",
+      "oneLine": "Chai ya kijani yenye dalili ya kijiografia ya kiwango cha kijiji kutoka Xiaokeng — Guichi huko Anhui, inayozingatia harufu ya chestnut.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6281,7 +6281,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-xijian-chunxue": {
       "name": "Xijian Chunxue",
-      "oneLine": "Chai ya kijani bapa kutoka Mji wa Shiji, Chuzhou huko Anhui, yenye manyoya meupe na harufu safi ya maua.",
+      "oneLine": "Chai ya kijani bapa kutoka Mji wa Shiji — Chuzhou huko Anhui, yenye manyoya meupe na harufu safi ya maua.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6297,7 +6297,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yuexi-cuilan": {
       "name": "Yuexi Cuilan",
-      "oneLine": "Chai ya kijani kutoka Yuexi, Anhui, inayotambulika kwa chipukizi kilichoungana na majani yanayofunguka kama okidi na harufu safi ya maua.",
+      "oneLine": "Chai ya kijani kutoka Yuexi, Anhui — inayotambulika kwa chipukizi kilichoungana na majani yanayofunguka kama okidi na harufu safi ya maua.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6313,7 +6313,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yandang-maofeng": {
       "name": "Yandang Maofeng",
-      "oneLine": "Chai ya kijani ya mtindo wa Maofeng kutoka Mlima Yandang, Zhejiang, inayotambulika kwa harufu safi na utamu wa machipukizi yenye manyoya yaliyokua kwenye mwamba wa volkeno.",
+      "oneLine": "Chai ya kijani ya mtindo wa Maofeng kutoka Mlima Yandang, Zhejiang — inayotambulika kwa harufu safi na utamu wa machipukizi yenye manyoya yaliyokua kwenye mwamba wa volkeno.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6329,7 +6329,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yangxian-xueya": {
       "name": "Yangxian Snow Bud",
-      "oneLine": "Chai ya machipukizi iliyoitwa kwa jina la Yangxian, jina la kale la Yixing; chai maarufu iliyoundwa kisasa inayotambulika kwa manyoya ya fedha na harufu safi na ya kifahari.",
+      "oneLine": "Chai ya machipukizi iliyoitwa kwa jina la Yangxian, jina la kale la Yixing — chai maarufu iliyoundwa kisasa inayotambulika kwa manyoya ya fedha na harufu safi na ya kifahari.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6345,7 +6345,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yangyan-gouqing": {
       "name": "Yangyan Gouqing",
-      "oneLine": "Chai ya kijani kutoka Mlima Yangyan huko Linhai, Zhejiang, inayotambulika kwa majani yaliyopinda kama ndoano na harufu ya juu inayodumu ya majani machanga.",
+      "oneLine": "Chai ya kijani kutoka Mlima Yangyan huko Linhai, Zhejiang — inayotambulika kwa majani yaliyopinda kama ndoano na harufu ya juu inayodumu ya majani machanga.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6361,7 +6361,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yibin-zao": {
       "name": "Yibin Early Spring Tea",
-      "oneLine": "Chai ya kijani ya mwanzoni mwa masika kutoka Yibin, Sichuan, inayotambulika kwa kuchuma kabla ya wilaya nyingine na ubichi wa machipukizi mororo.",
+      "oneLine": "Chai ya kijani ya mwanzoni mwa masika kutoka Yibin, Sichuan — inayotambulika kwa kuchuma kabla ya wilaya nyingine na ubichi wa machipukizi mororo.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6377,7 +6377,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yashan-ruicaokui": {
       "name": "Yashan Ruicaokui",
-      "oneLine": "Chai ya kijani nyoofu, iliyobapa kidogo kutoka Langxi, Anhui, yenye harufu safi mbichi na utamu laini unaorudi.",
+      "oneLine": "Chai ya kijani nyoofu, iliyobapa kidogo kutoka Langxi — Anhui, yenye harufu safi mbichi na utamu laini unaorudi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6393,7 +6393,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yingshan-yunwu": {
       "name": "Yingshan Cloud Mist Tea",
-      "oneLine": "Chai ya kijani kutoka Yingshan kwenye miteremko ya kusini ya Dabie, inayotengenezwa kama machipukizi nyoofu au mikunjo membamba kulingana na daraja.",
+      "oneLine": "Chai ya kijani kutoka Yingshan kwenye miteremko ya kusini ya Dabie — inayotengenezwa kama machipukizi nyoofu au mikunjo membamba kulingana na daraja.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6409,7 +6409,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yongchuan-xiuya": {
       "name": "Yongchuan Xiuya",
-      "oneLine": "Chai ya kijani yenye umbo la sindano kutoka Yongchuan, Chongqing, yenye machipukizi nyoofu membamba na utamu safi.",
+      "oneLine": "Chai ya kijani yenye umbo la sindano kutoka Yongchuan — Chongqing, yenye machipukizi nyoofu membamba na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6425,7 +6425,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-yongxi-huoqing": {
       "name": "Yongxi Huoqing",
-      "oneLine": "Chai ya kijani yenye umbo la punje kutoka Yongxi, Jingxian, Anhui, iliyosokotwa kwa kubana yenye ladha kamili inayoburudisha.",
+      "oneLine": "Chai ya kijani yenye umbo la punje kutoka Yongxi — Jingxian, Anhui, iliyosokotwa kwa kubana yenye ladha kamili inayoburudisha.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6441,7 +6441,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zhengan-baicha": {
       "name": "Zheng'an White-Leaf Green (Guizhou)",
-      "oneLine": "Chai ya kijani yenye majani meupe kutoka Zheng'an, Guizhou: inaitwa baicha lakini hutengenezwa kama chai ya kijani, yenye utamu laini.",
+      "oneLine": "Chai ya kijani yenye majani meupe kutoka Zheng'an, Guizhou — inaitwa baicha lakini hutengenezwa kama chai ya kijani, yenye utamu laini.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6457,7 +6457,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zhaoping-yinshan": {
       "name": "Zhaoping Silver Fir Tea",
-      "oneLine": "Chai ya kijani yenye umbo bapa kutoka Zhaoping, Guangxi, kijani mororo kinachoonekana kupitia manyoya meupe, yenye harufu safi na utamu mrefu.",
+      "oneLine": "Chai ya kijani yenye umbo bapa kutoka Zhaoping, Guangxi — kijani mororo kinachoonekana kupitia manyoya meupe, yenye harufu safi na utamu mrefu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6473,7 +6473,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zhuji-majian": {
       "name": "Zhuji Majian Tea",
-      "oneLine": "Chai ya kijani ya Zhejiang yenye umbo la upanga iliyoundwa katika miaka ya 1990, yenye harufu ya chestnut, utamu mbichi na athari ya msitu chini ya maji katika glasi.",
+      "oneLine": "Chai ya kijani ya Zhejiang yenye umbo la upanga iliyoundwa katika miaka ya 1990 — yenye harufu ya chestnut, utamu mbichi na athari ya msitu chini ya maji katika glasi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6489,7 +6489,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-zunyi-maofeng": {
       "name": "Zunyi Maofeng",
-      "oneLine": "Chai ya kijani ya maofeng iliyotengenezwa Meitan, Guizhou mwaka 1974, yenye manyoya ya fedha, machipukizi nyoofu na utamu safi mbichi.",
+      "oneLine": "Chai ya kijani ya maofeng iliyotengenezwa Meitan — Guizhou mwaka 1974, yenye manyoya ya fedha, machipukizi nyoofu na utamu safi mbichi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6505,7 +6505,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-ziyang-maojian": {
       "name": "Ziyang Maojian",
-      "oneLine": "Chai ya kijani ya maojian kutoka Ziyang, Shaanxi, inayotambulika kwa udongo wenye selenium nyingi, harufu ya kina ya chestnut na ladha yenye mkusanyiko lakini isiyo na ukakasi.",
+      "oneLine": "Chai ya kijani ya maojian kutoka Ziyang, Shaanxi, inayotambulika kwa udongo wenye selenium nyingi — harufu ya kina ya chestnut na ladha yenye mkusanyiko lakini isiyo na ukakasi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6521,7 +6521,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-emei-maofeng": {
       "name": "Emei Maofeng",
-      "oneLine": "Chai ya kijani ya maofeng kutoka Fengming, Ya'an, Sichuan, yenye machipukizi ya fedha, harufu ya chestnut machanga na ladha mbichi yenye nguvu.",
+      "oneLine": "Chai ya kijani ya maofeng kutoka Fengming, Ya'an, Sichuan — yenye machipukizi ya fedha, harufu ya chestnut machanga na ladha mbichi yenye nguvu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6537,7 +6537,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-emei-xueya": {
       "name": "Emei Snow Bud",
-      "oneLine": "Chai ya kijani ya chipukizi cha theluji kutoka machipukizi ya milimani mirefu ya Mlima Emei, inayotambulika kwa manyoya ya fedha na utamu safi.",
+      "oneLine": "Chai ya kijani ya chipukizi cha theluji kutoka machipukizi ya milimani mirefu ya Mlima Emei — inayotambulika kwa manyoya ya fedha na utamu safi.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6553,7 +6553,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-anhua-songzhen": {
       "name": "Anhua Pine Needle",
-      "oneLine": "Chai ya kijani yenye umbo la sindano iliyoundwa mwaka 1959 huko Anhua, wilaya ya chai nyeusi, inayotambulika kwa majani nyoofu na ladha kamili na tamu.",
+      "oneLine": "Chai ya kijani yenye umbo la sindano iliyoundwa mwaka 1959 huko Anhua — wilaya ya chai nyeusi, inayotambulika kwa majani nyoofu na ladha kamili na tamu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 150 ml",
       "rounds": "mara 3–4 za kuloweka",
@@ -6569,7 +6569,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-beiyuan-gong": {
       "name": "Beiyuan Oolong",
-      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Jian'ou, Fujian, inayorithi jina la mahali la chai ya kodi ya Beiyuan ya Song, yenye ladha tulivu ya kuokwa na utamu wa mviringo.",
+      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Jian'ou, Fujian — inayorithi jina la mahali la chai ya kodi ya Beiyuan ya Song, yenye ladha tulivu ya kuokwa na utamu wa mviringo.",
       "oxidation": "55%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6585,7 +6585,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-changtai-tianzhuyan": {
       "name": "Changtai Tianzhuyan Cha",
-      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Changtai, Fujian, iliyoitwa kwa jina la mahali Tianzhuyan, inayotengenezwa katika maumbo kutoka maua safi hadi kina cha kuokwa.",
+      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Changtai, Fujian — iliyoitwa kwa jina la mahali Tianzhuyan, inayotengenezwa katika maumbo kutoka maua safi hadi kina cha kuokwa.",
       "oxidation": "50%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6601,7 +6601,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-cuilan": {
       "name": "Cuilan Oolong",
-      "oneLine": "Chai ya oolong ya Qingxin ya milimani mirefu kutoka Cuilan katika eneo kubwa la Lishan la Taiwan, yenye harufu safi ya okidi na utamu wa mviringo.",
+      "oneLine": "Chai ya oolong ya Qingxin ya milimani mirefu kutoka Cuilan katika eneo kubwa la Lishan la Taiwan — yenye harufu safi ya okidi na utamu wa mviringo.",
       "oxidation": "20%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6617,7 +6617,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dabu": {
       "name": "Dabu Oolong",
-      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Kaunti ya Dabu, Meizhou, Guangdong, yenye mwili imara, harufu ya matunda yaliyoiva na utamu unaodumu.",
+      "oneLine": "Chai ya oolong yenye dalili ya kijiografia kutoka Kaunti ya Dabu — Meizhou, Guangdong, yenye mwili imara, harufu ya matunda yaliyoiva na utamu unaodumu.",
       "oxidation": "45%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 5–7 za kuloweka",
@@ -6633,7 +6633,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-bairuixiang": {
       "name": "Bairuixiang Dancong",
-      "oneLine": "Aina adimu ya harufu ya Phoenix dancong, inayotambulika kwa harufu tamu ya maua meupe inayofanana na daphne na utamu safi.",
+      "oneLine": "Aina adimu ya harufu ya Phoenix dancong — inayotambulika kwa harufu tamu ya maua meupe inayofanana na daphne na utamu safi.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6649,7 +6649,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-huizhou-yan": {
       "name": "Huizhou Yan Cha",
-      "oneLine": "Chai ya oolong ya mtindo wa chai ya mwambani inayotengenezwa kutoka aina za Wuyi huko Huidong, Guangdong, yenye harufu ya kuokwa na mfumo imara.",
+      "oneLine": "Chai ya oolong ya mtindo wa chai ya mwambani inayotengenezwa kutoka aina za Wuyi huko Huidong — Guangdong, yenye harufu ya kuokwa na mfumo imara.",
       "oxidation": "50%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6665,7 +6665,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-jinguanyin": {
       "name": "Jin Guanyin",
-      "oneLine": "Chai ya aina ya Fujian iliyovukishwa kutoka Tieguanyin na Huangdan, inayotambulika kwa maua yenye mwangaza na mchuzi wa dhahabu.",
+      "oneLine": "Chai ya aina ya Fujian iliyovukishwa kutoka Tieguanyin na Huangdan — inayotambulika kwa maua yenye mwangaza na mchuzi wa dhahabu.",
       "oxidation": "30%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 6–8 za kuloweka",
@@ -6681,7 +6681,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-longzhou": {
       "name": "Longzhou Oolong",
-      "oneLine": "Chai ya oolong ya kisasa ya kikanda inayotengenezwa kutoka Jin Xuan huko Longzhou, Guangxi, yenye maua laini na utamu wa mviringo.",
+      "oneLine": "Chai ya oolong ya kisasa ya kikanda inayotengenezwa kutoka Jin Xuan huko Longzhou — Guangxi, yenye maua laini na utamu wa mviringo.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "mara 5–7 za kuloweka",
@@ -6697,7 +6697,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-nanjing-tulou": {
       "name": "Nanjing Tulou",
-      "oneLine": "Oolong ya chapa ya umma kutoka mandhari ya tulou ya Nanjing, Fujian, inayozingatia aina yenye harufu nzuri ya Dangui.",
+      "oneLine": "Oolong ya chapa ya umma kutoka mandhari ya tulou ya Nanjing — Fujian, inayozingatia aina yenye harufu nzuri ya Dangui.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 5–7",
@@ -6713,7 +6713,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-shiru": {
       "name": "Shiru (Oolong ya Mwamba ya Wuyi)",
-      "oneLine": "Shi Ru, kichaka maarufu cha Wuyi chenye umbile laini na la mviringo na utamu unaorejea kwa muda mrefu juu ya msingi uliokaangwa.",
+      "oneLine": "Shi Ru, kichaka maarufu cha Wuyi — chenye umbile laini na la mviringo na utamu unaorejea kwa muda mrefu juu ya msingi uliokaangwa.",
       "oxidation": "55%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6729,7 +6729,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-shaxian-hongbian": {
       "name": "Shaxian Hongbian Cha",
-      "oneLine": "Oolong ya kihistoria kutoka Shaxian, Fujian, inayojulikana kwa ukingo mwekundu wa jani na harufu ya maua, matunda na asali.",
+      "oneLine": "Oolong ya kihistoria kutoka Shaxian, Fujian — inayojulikana kwa ukingo mwekundu wa jani na harufu ya maua, matunda na asali.",
       "oxidation": "35%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 5–7",
@@ -6745,7 +6745,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-tengchong": {
       "name": "Oolong ya Tengchong",
-      "oneLine": "Oolong kutoka nyanda za juu za volkeno za Tengchong, Yunnan, inayoweka maua ya Qingxin juu ya utamu mzito na mwili.",
+      "oneLine": "Oolong kutoka nyanda za juu za volkeno za Tengchong — Yunnan, inayoweka maua ya Qingxin juu ya utamu mzito na mwili.",
       "oxidation": "45%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 5–7",
@@ -6761,7 +6761,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-xiyan": {
       "name": "Oolong ya Xiyan",
-      "oneLine": "Oolong ya kanda kutoka Mlima Xiyan, Fenglang, Dabu, Guangdong, inayoashiriwa na harufu ya maua na asali, utamu laini na utamu unaorejea.",
+      "oneLine": "Oolong ya kanda kutoka Mlima Xiyan, Fenglang, Dabu, Guangdong — inayoashiriwa na harufu ya maua na asali, utamu laini na utamu unaorejea.",
       "oxidation": "45%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6777,7 +6777,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-yanping-gong": {
       "name": "Oolong ya Yanping",
-      "oneLine": "Oolong kutoka Yanping, Nanping, Fujian, inayobeba jina la chai ya heshima, yenye utamu mzito na ustahimilivu katika kuloweka mara kadhaa.",
+      "oneLine": "Oolong kutoka Yanping, Nanping, Fujian, inayobeba jina la chai ya heshima — yenye utamu mzito na ustahimilivu katika kuloweka mara kadhaa.",
       "oxidation": "50%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6793,7 +6793,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-dancong-yulanxiang": {
       "name": "Yulanxiang Dancong",
-      "oneLine": "Aina ya harufu ya Fenghuang Dancong yenye harufu safi ya maua kama magnolia, utamu wa asali na ladha inayodumu mdomoni.",
+      "oneLine": "Aina ya harufu ya Fenghuang Dancong yenye harufu safi ya maua kama magnolia — utamu wa asali na ladha inayodumu mdomoni.",
       "oxidation": "35%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6809,7 +6809,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-yongfu-gaoshan": {
       "name": "Oolong ya Yongfu",
-      "oneLine": "Oolong safi yenye maua inayotengenezwa kwa mtindo wa milima mirefu ya Taiwan katika bustani za juu za Yongfu, Zhangping, Fujian.",
+      "oneLine": "Oolong safi yenye maua inayotengenezwa kwa mtindo wa milima mirefu ya Taiwan katika bustani za juu za Yongfu — Zhangping, Fujian.",
       "oxidation": "25%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6825,7 +6825,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhaoan-baxian": {
       "name": "Zhao'an Baxian",
-      "oneLine": "Oolong ya Minnan kutoka aina ya Baxian iliyozalishwa Zhao'an, inayoashiriwa na harufu ya juu na safi ya aina na utamu unaorejea haraka.",
+      "oneLine": "Oolong ya Minnan kutoka aina ya Baxian iliyozalishwa Zhao'an — inayoashiriwa na harufu ya juu na safi ya aina na utamu unaorejea haraka.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6841,7 +6841,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhengzhai": {
       "name": "Chai ya Zhengzhai",
-      "oneLine": "Oolong ya kanda kutoka Xianyou, Fujian, iliyorithishwa chini ya jina la ukoo wa Zheng, inayoashiriwa na kinywaji safi na harufu inayosambaa kwa upole.",
+      "oneLine": "Oolong ya kanda kutoka Xianyou, Fujian, iliyorithishwa chini ya jina la ukoo wa Zheng — inayoashiriwa na kinywaji safi na harufu inayosambaa kwa upole.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6857,7 +6857,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhangzhou-liuxiang": {
       "name": "Zhangzhou Liuxiang",
-      "oneLine": "Oolong ya kitamaduni ya Minnan inayokamilishwa kwa kuchanganya na kusafisha katika Kiwanda cha Chai cha Zhangzhou, yenye harufu ya maua inayotiririka kwa muda mrefu chini ya kukaanga.",
+      "oneLine": "Oolong ya kitamaduni ya Minnan inayokamilishwa kwa kuchanganya na kusafisha katika Kiwanda cha Chai cha Zhangzhou — yenye harufu ya maua inayotiririka kwa muda mrefu chini ya kukaanga.",
       "oxidation": "35%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6873,7 +6873,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhangzhou-sezhong": {
       "name": "Zhangzhou Sezhong",
-      "oneLine": "Oolong ya kusini mwa Fujian iliyochanganywa kutoka aina kadhaa kwa usawa na uthabiti, yenye maua na kukaanga juu ya utamu wa mviringo.",
+      "oneLine": "Oolong ya kusini mwa Fujian iliyochanganywa kutoka aina kadhaa kwa usawa na uthabiti — yenye maua na kukaanga juu ya utamu wa mviringo.",
       "oxidation": "45%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6889,7 +6889,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-zhangzhou-yizhichun": {
       "name": "Zhangzhou Yizhichun",
-      "oneLine": "Oolong ya Minnan inayokamilishwa kwa kuchanganya katika Kiwanda cha Chai cha Zhangzhou, inayoashiriwa na harufu safi ya maua na ubichi wa chai ya majira ya kuchipua.",
+      "oneLine": "Oolong ya Minnan inayokamilishwa kwa kuchanganya katika Kiwanda cha Chai cha Zhangzhou — inayoashiriwa na harufu safi ya maua na ubichi wa chai ya majira ya kuchipua.",
       "oxidation": "30%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -6905,7 +6905,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-aijiao": {
       "name": "Oolong ya Aijiao",
-      "oneLine": "Oolong kutoka aina ya kale inayokua chini ya kaskazini mwa Fujian, inayoashiriwa na harufu ya maua na matunda na utamu mzito.",
+      "oneLine": "Oolong kutoka aina ya kale inayokua chini ya kaskazini mwa Fujian — inayoashiriwa na harufu ya maua na matunda na utamu mzito.",
       "oxidation": "40%",
       "ratioNote": "5 g kwa 110 ml katika gaiwan",
       "rounds": "Kuloweka mara 6–8",
@@ -7065,7 +7065,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-qiyun": {
       "name": "Qiyun (TTES Na. 23)",
-      "oneLine": "Aina ya chai nyeusi ya majani madogo iliyozalishwa Taiwan kutoka mbegu za Qimen, yenye harufu ya maua na matunda na kinywaji angavu cha chungwa-nyekundu.",
+      "oneLine": "Aina ya chai nyeusi ya majani madogo iliyozalishwa Taiwan kutoka mbegu za Qimen — yenye harufu ya maua na matunda na kinywaji angavu cha chungwa-nyekundu.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 2–3",
@@ -7081,7 +7081,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-xinyang-hong": {
       "name": "Xinyang Hong",
-      "oneLine": "Chai nyeusi kutoka Xinyang, nyumbani kwa chai ya kijani ya Maojian, yenye harufu safi ya maua na utamu laini.",
+      "oneLine": "Chai nyeusi kutoka Xinyang — nyumbani kwa chai ya kijani ya Maojian, yenye harufu safi ya maua na utamu laini.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 2–3",
@@ -7097,7 +7097,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-yinghong-1": {
       "name": "Yinghong Na. 1",
-      "oneLine": "Aina ya chai nyeusi ya ukoo wa Assam kutoka Yingde, Guangdong, kikombe imara na kamili chenye kuinuka kwa maua.",
+      "oneLine": "Aina ya chai nyeusi ya ukoo wa Assam kutoka Yingde — Guangdong, kikombe imara na kamili chenye kuinuka kwa maua.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 2–3",
@@ -7113,7 +7113,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-yinghong-9": {
       "name": "Yinghong Na. 9",
-      "oneLine": "Aina maarufu ya majani makubwa ya chai nyeusi ya Yingde, yenye machipukizi ya dhahabu na utamu wa asali.",
+      "oneLine": "Aina maarufu ya majani makubwa ya chai nyeusi ya Yingde — yenye machipukizi ya dhahabu na utamu wa asali.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 2–3",
@@ -7129,7 +7129,7 @@ window.TEAFaiDataSw = (function () {
     },
     "white-baijian": {
       "name": "Chai Nyeupe ya Baijian",
-      "oneLine": "Chai nyeupe kutoka machipukizi makubwa moja moja ya Yunnan Jinggu Dabai, inayoashiriwa na ncha zenye ncha kali zenye manyoya meupe na utamu safi.",
+      "oneLine": "Chai nyeupe kutoka machipukizi makubwa moja moja ya Yunnan Jinggu Dabai — inayoashiriwa na ncha zenye ncha kali zenye manyoya meupe na utamu safi.",
       "oxidation": "5%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 3–4",
@@ -7145,7 +7145,7 @@ window.TEAFaiDataSw = (function () {
     },
     "yellow-dayeqing": {
       "name": "Chai ya Njano ya Dayeqing",
-      "oneLine": "Chai ya njano ya majani makubwa ya Guangdong, iliyofanywa njano hadi kinywaji cha dhahabu chenye ukaangaji wa nafaka iliyopikwa na utamu laini.",
+      "oneLine": "Chai ya njano ya majani makubwa ya Guangdong — iliyofanywa njano hadi kinywaji cha dhahabu chenye ukaangaji wa nafaka iliyopikwa na utamu laini.",
       "oxidation": "15%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Kuloweka mara 3–4",
@@ -7241,7 +7241,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-hubei-qingzhuan": {
       "name": "Chai ya Tofali ya Hubei Qingzhuan",
-      "oneLine": "Chai ya tofali ya Qingzhuan kutoka Hubei, iliyobanwa kutoka lao qing cha, yenye harufu ya kuchoma, uzito mkubwa na utamu mtulivu.",
+      "oneLine": "Chai ya tofali ya Qingzhuan kutoka Hubei — iliyobanwa kutoka lao qing cha, yenye harufu ya kuchoma, uzito mkubwa na utamu mtulivu.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kulowesha mara 5–7",
@@ -7273,7 +7273,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-jietan-hei": {
       "name": "Chai Nyeusi ya Jietan",
-      "oneLine": "Chai nyeusi iliyofermentiwa kwa kurundikwa kutoka majani karibu na Jietan huko Yuanling, Hunan, ikizingatia harufu ya kuzeeka, utamu wa mbao kama wa jujube na uzito mzito.",
+      "oneLine": "Chai nyeusi iliyofermentiwa kwa kurundikwa kutoka majani karibu na Jietan huko Yuanling — Hunan, ikizingatia harufu ya kuzeeka, utamu wa mbao kama wa jujube na uzito mzito.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kulowesha mara 5–7",
@@ -7289,7 +7289,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-pukeng": {
       "name": "Chai Nyeusi ya Pukeng",
-      "oneLine": "Chai nyeusi kutoka karibu na Kijiji cha Pukeng, Mji wa Shitan, Qingyuan, Guangdong, ambayo kupikwa tena kwa mvuke na ufermenti wa kurundika hutoa utamu ulio wazi na harufu ya kuzeeka.",
+      "oneLine": "Chai nyeusi kutoka karibu na Kijiji cha Pukeng, Mji wa Shitan, Qingyuan, Guangdong — ambayo kupikwa tena kwa mvuke na ufermenti wa kurundika hutoa utamu ulio wazi na harufu ya kuzeeka.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kulowesha mara 5–7",
@@ -7305,7 +7305,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-sheqian": {
       "name": "Chai Nyeusi ya Mapema ya Majira ya Kuchipua ya Sheqian",
-      "oneLine": "Jani la mapema la majira ya kuchipua lililochumwa kabla ya siku ya she ya majira ya kuchipua na kutengenezwa kwa njia ya chai nyeusi, likihifadhi uwazi wa jani dogo chini ya ulaini wa ufermenti.",
+      "oneLine": "Jani la mapema la majira ya kuchipua lililochumwa kabla ya siku ya she ya majira ya kuchipua na kutengenezwa kwa njia ya chai nyeusi — likihifadhi uwazi wa jani dogo chini ya ulaini wa ufermenti.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 200",
       "rounds": "Kulowesha mara 5–7",
@@ -7321,7 +7321,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-bianzi": {
       "name": "Chai ya Pu'er Iliyosokotwa",
-      "oneLine": "Jani la pu'er lililosokotwa kuwa msuko; ladha haitegemei umbo bali kama jani la msingi ni bichi au limekomaa.",
+      "oneLine": "Jani la pu'er lililosokotwa kuwa msuko — ladha haitegemei umbo bali kama jani la msingi ni bichi au limekomaa.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 110",
       "rounds": "Kulowesha mara 6–8",
@@ -7337,7 +7337,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-bazi": {
       "name": "Chai ya Pu'er Iliyofungwa Mafungu",
-      "oneLine": "Jani la pu'er lililofungwa kuwa mafungu; ladha haitegemei umbo bali kama jani la msingi ni bichi au limekomaa.",
+      "oneLine": "Jani la pu'er lililofungwa kuwa mafungu — ladha haitegemei umbo bali kama jani la msingi ni bichi au limekomaa.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 5 kwa ml 110",
       "rounds": "Kulowesha mara 6–8",
@@ -7353,7 +7353,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-dahonggan": {
       "name": "Pu'er ya Machungwa ya Dahonggan",
-      "oneLine": "Pu'er ya machungwa iliyojazwa katika ganda la mandarin nyekundu iliyokomaa, ikiweka harufu tamu ya ganda juu ya utamu uliozunguka wa pu'er iliyokomaa.",
+      "oneLine": "Pu'er ya machungwa iliyojazwa katika ganda la mandarin nyekundu iliyokomaa — ikiweka harufu tamu ya ganda juu ya utamu uliozunguka wa pu'er iliyokomaa.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 8 kwa ml 200",
       "rounds": "Kulowesha mara 5–7",
@@ -7369,7 +7369,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-jingua-gong": {
       "name": "Pu'er Yenye Umbo la Tikiti ya Jingua Gong",
-      "oneLine": "Pu'er ya Yunnan iliyobanwa kuwa umbo la tikiti, iliyotengenezwa katika matoleo bichi na yaliyokomaa yenye kinywaji na ukakasi tofauti sana.",
+      "oneLine": "Pu'er ya Yunnan iliyobanwa kuwa umbo la tikiti — iliyotengenezwa katika matoleo bichi na yaliyokomaa yenye kinywaji na ukakasi tofauti sana.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 7 kwa ml 100",
       "rounds": "Kulowesha mara 6–8",
@@ -7385,7 +7385,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-suiyinzi": {
       "name": "Vipande vya Pu'er Iliyokomaa vya Suiyinzi",
-      "oneLine": "Mabonge madogo yaliyokatwa yaliyoundwa wakati wa ufermenti wa kurundika pu'er iliyokomaa, yakitoa kinywaji kizito na utamu kama wa jujube unaofunguka polepole.",
+      "oneLine": "Mabonge madogo yaliyokatwa yaliyoundwa wakati wa ufermenti wa kurundika pu'er iliyokomaa — yakitoa kinywaji kizito na utamu kama wa jujube unaofunguka polepole.",
       "oxidation": "Ufermenti wa baadaye",
       "ratioNote": "g 7 kwa ml 100",
       "rounds": "Kulowesha mara 6–8",
@@ -7401,7 +7401,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-bailanhua": {
       "name": "Baiyulan Hua Cha",
-      "oneLine": "Chai yenye harufu inayobeba manukato mazito ya champaca nyeupe ndani ya chai ya kijani, yenye maua matamu yenye krimu juu ya kinywaji kilicho wazi.",
+      "oneLine": "Chai yenye harufu inayobeba manukato mazito ya champaca nyeupe ndani ya chai ya kijani — yenye maua matamu yenye krimu juu ya kinywaji kilicho wazi.",
       "oxidation": "0% (msingi wa chai ya kijani)",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kulowesha mara 3",
@@ -7417,7 +7417,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lily": {
       "name": "Chai ya Maua ya Lily",
-      "oneLine": "Kinywaji cha petali za lily zilizokaushwa, kinachotambulika kwa harufu mpole ya maua na utamu mpole.",
+      "oneLine": "Kinywaji cha petali za lily zilizokaushwa — kinachotambulika kwa harufu mpole ya maua na utamu mpole.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7433,7 +7433,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-daidaihua": {
       "name": "Daidaihua Cha",
-      "oneLine": "Kinywaji cha mitishamba kisicho na kafeini cha maua yaliyokaushwa ya chungwa chungu, angavu na kilicho wazi chenye uchungu mpole unaogeuka utamu.",
+      "oneLine": "Kinywaji cha mitishamba kisicho na kafeini cha maua yaliyokaushwa ya chungwa chungu — angavu na kilicho wazi chenye uchungu mpole unaogeuka utamu.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kulowesha mara 3",
@@ -7449,7 +7449,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-azalea": {
       "name": "Chai ya Maua ya Azalea",
-      "oneLine": "Chai ya maua ya majira ya kuchipua ya azalea inayoliwa iliyokaushwa, inayotambulika kwa kinywaji chepesi cha waridi na harufu mpole ya maua.",
+      "oneLine": "Chai ya maua ya majira ya kuchipua ya azalea inayoliwa iliyokaushwa — inayotambulika kwa kinywaji chepesi cha waridi na harufu mpole ya maua.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7465,7 +7465,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-senna": {
       "name": "Chai ya Majani ya Senna",
-      "oneLine": "Malighafi ya dawa ya vijani vya senna vilivyokaushwa; usiinywe kama kinywaji cha kila siku na angalia tahadhari kwanza.",
+      "oneLine": "Malighafi ya dawa ya vijani vya senna vilivyokaushwa — usiinywe kama kinywaji cha kila siku na angalia tahadhari kwanza.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 250",
       "rounds": "Kulowesha mara 1 (wakati tu unapohitajika)",
@@ -7481,7 +7481,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-hongqiaomei": {
       "name": "Chai ya Maua ya Hongqiaomei",
-      "oneLine": "Vichwa vidogo vya maua ya waridi vilivyokaushwa vinavyofurahiwa kwa rangi na umbo; uthibitishaji wa jina la kisayansi haulingani.",
+      "oneLine": "Vichwa vidogo vya maua ya waridi vilivyokaushwa vinavyofurahiwa kwa rangi na umbo — uthibitishaji wa jina la kisayansi haulingani.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7497,7 +7497,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-jiaogulan": {
       "name": "Chai ya Jiaogulan",
-      "oneLine": "Chai mbadala ya majani na mashina yaliyokaushwa ya jiaogulan, inayotambulika kwa utamu unaozunguka nyuma ya uchungu hafifu.",
+      "oneLine": "Chai mbadala ya majani na mashina yaliyokaushwa ya jiaogulan — inayotambulika kwa utamu unaozunguka nyuma ya uchungu hafifu.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7513,7 +7513,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-honeysuckle": {
       "name": "Chai ya Maua ya Honeysuckle",
-      "oneLine": "Vichipukizi vilivyokaushwa vya honeysuckle, vinavyotambulika kwa harufu ya maua kama asali na uchungu mwepesi.",
+      "oneLine": "Vichipukizi vilivyokaushwa vya honeysuckle — vinavyotambulika kwa harufu ya maua kama asali na uchungu mwepesi.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7529,7 +7529,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-calendula": {
       "name": "Chai ya Maua ya Calendula",
-      "oneLine": "Chai ya maua ya petali zilizokaushwa za calendula, inayotambulika kwa kinywaji cha dhahabu na uchungu mwepesi.",
+      "oneLine": "Chai ya maua ya petali zilizokaushwa za calendula — inayotambulika kwa kinywaji cha dhahabu na uchungu mwepesi.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7545,7 +7545,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-carnation": {
       "name": "Chai ya Maua ya Carnation",
-      "oneLine": "Chai ya maua ya petali zinazoliwa zilizokaushwa za carnation, inayotambulika kwa kinywaji chepesi cha waridi na harufu mpole.",
+      "oneLine": "Chai ya maua ya petali zinazoliwa zilizokaushwa za carnation — inayotambulika kwa kinywaji chepesi cha waridi na harufu mpole.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7561,7 +7561,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-kuding": {
       "name": "Chai ya Kuding",
-      "oneLine": "Mbadala wa majani wenye uchungu mkubwa na utamu nyuma, unaoloweshwa kidogo na kwa ufupi.",
+      "oneLine": "Mbadala wa majani wenye uchungu mkubwa na utamu nyuma — unaoloweshwa kidogo na kwa ufupi.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 2 kwa ml 250",
       "rounds": "Kulowesha mara 3",
@@ -7577,7 +7577,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lotus-seed-heart": {
       "name": "Chai ya Kiini cha Mbegu ya Lotus",
-      "oneLine": "Chai mbadala ya viini vya kijani vilivyokaushwa vya lotus, inayotambulika kwa uchungu ulio wazi na utamu nyuma.",
+      "oneLine": "Chai mbadala ya viini vya kijani vilivyokaushwa vya lotus — inayotambulika kwa uchungu ulio wazi na utamu nyuma.",
       "oxidation": "Haitumiki (mitishamba)",
       "ratioNote": "g 1 kwa ml 200",
       "rounds": "Kulowesha mara 2–3",
@@ -7593,7 +7593,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-luobuma": {
       "name": "Chai ya Luobuma",
-      "oneLine": "Mbadala wa majani ya luobuma wa eneo la Xinjiang, unaotambulika kwa harufu ya kijani na utamu hafifu usio na viungo.",
+      "oneLine": "Mbadala wa majani ya luobuma wa eneo la Xinjiang — unaotambulika kwa harufu ya kijani na utamu hafifu usio na viungo.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "g 3 kwa ml 300",
       "rounds": "Kulowesha mara 2–3",
@@ -7609,7 +7609,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-peony-flower": {
       "name": "Chai ya Maua ya Peony",
-      "oneLine": "Chai ya maua ya peony nzima iliyokaushwa, inayotambulika kwa harufu kama asali na utamu ulio wazi.",
+      "oneLine": "Chai ya maua ya peony nzima iliyokaushwa — inayotambulika kwa harufu kama asali na utamu ulio wazi.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "g 2 kwa ml 300",
       "rounds": "Kulowesha mara 2–3",
@@ -7625,7 +7625,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-lemon-slice": {
       "name": "Chai ya Limao Iliyokaushwa",
-      "oneLine": "Kinywaji cha vipande vyembamba vya limao vilivyokaushwa, kinachotambulika kwa uchachu na harufu ya ganda.",
+      "oneLine": "Kinywaji cha vipande vyembamba vya limao vilivyokaushwa — kinachotambulika kwa uchachu na harufu ya ganda.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "g 5 (karibu vipande 2) kwa ml 300",
       "rounds": "Kulowesha mara 2–3",
@@ -7641,7 +7641,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-apple-blossom": {
       "name": "Chai ya Maua ya Tufaha",
-      "oneLine": "Chai ya maua ya vichipukizi vya tufaha vya majira ya kuchipua vilivyokaushwa, inayotambulika kwa harufu mpole na utamu kama wa tufaha.",
+      "oneLine": "Chai ya maua ya vichipukizi vya tufaha vya majira ya kuchipua vilivyokaushwa — inayotambulika kwa harufu mpole na utamu kama wa tufaha.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "g 2 kwa ml 300",
       "rounds": "Kulowesha mara 2–3",
@@ -7657,7 +7657,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-hawthorn": {
       "name": "Chai ya Hawthorn",
-      "oneLine": "Kinywaji mbadala cha chai kinachotengenezwa kwa kuchemsha tunda kavu la hawthorn, kinachotambulika kwa ladha nyekundu tamu na yenye uchachu.",
+      "oneLine": "Kinywaji mbadala cha chai kinachotengenezwa kwa kuchemsha tunda kavu la hawthorn — kinachotambulika kwa ladha nyekundu tamu na yenye uchachu.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "10 g kwa 500 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7673,7 +7673,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-sanbaozha": {
       "name": "Sanbao Zha",
-      "oneLine": "Zeituni iliyotiwa chumvi iliyofungwa kwa chenpi ya Xinhui na kuachwa iive kwa muda, inayotambulika kwa harufu ya machungwa yenye chumvi na uchachu.",
+      "oneLine": "Zeituni iliyotiwa chumvi iliyofungwa kwa chenpi ya Xinhui na kuachwa iive kwa muda — inayotambulika kwa harufu ya machungwa yenye chumvi na uchachu.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "Kipande 1 (karibu 8 g) kwa 800 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7689,7 +7689,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-sanqi-flower": {
       "name": "Chai ya Maua ya Sanqi",
-      "oneLine": "Kinywaji mbadala cha chai kinachotengenezwa kwa machipukizi makavu ya sanqi ya Yunnan, kinachotambulika kwa harufu inayofanana na ginseng na utamu nyuma ya uchungu.",
+      "oneLine": "Kinywaji mbadala cha chai kinachotengenezwa kwa machipukizi makavu ya sanqi ya Yunnan — kinachotambulika kwa harufu inayofanana na ginseng na utamu nyuma ya uchungu.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "2 g kwa 300 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -7705,7 +7705,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-peach-blossom": {
       "name": "Chai ya Maua ya Pichi",
-      "oneLine": "Chai ya maua inayotengenezwa kwa maua makavu ya pichi yenye rangi ya waridi iliyofifia, inayotambulika kwa harufu nyororo ya masika na ladha ya kawaida.",
+      "oneLine": "Chai ya maua inayotengenezwa kwa maua makavu ya pichi yenye rangi ya waridi iliyofifia — inayotambulika kwa harufu nyororo ya masika na ladha ya kawaida.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "2 g kwa 300 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -7721,7 +7721,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-xinhui-chenpi": {
       "name": "Chenpi ya Xinhui",
-      "oneLine": "Maganda ya tangerine yaliyokaushwa na kuachwa yaive kwa muda mrefu, yanayotambulika kwa harufu kali ya machungwa ya maganda ya chazhi-gan ya Xinhui.",
+      "oneLine": "Maganda ya tangerine yaliyokaushwa na kuachwa yaive kwa muda mrefu — yanayotambulika kwa harufu kali ya machungwa ya maganda ya chazhi-gan ya Xinhui.",
       "oxidation": "Haitumiki (kiungo / kinywaji cha mitishamba)",
       "ratioNote": "3 g (kipande kimoja) kwa 500 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7737,7 +7737,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-china-rose": {
       "name": "Chai ya Waridi la China",
-      "oneLine": "Machipukizi makavu ya waridi la China (Rosa chinensis), waridi linalochanua mara kwa mara, yanayotoa harufu safi ya waridi yenye utamu nyororo na uchungu mwepesi.",
+      "oneLine": "Machipukizi makavu ya waridi la China (Rosa chinensis) — waridi linalochanua mara kwa mara, yanayotoa harufu safi ya waridi yenye utamu nyororo na uchungu mwepesi.",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "3 g kwa 300 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -7753,7 +7753,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-bamboo-leaf": {
       "name": "Chai ya Majani ya Mwanzi",
-      "oneLine": "Majani machanga makavu ya mwanzi, kinywaji kisicho na kafeini chenye manukato ya kijani ya majani na utamu safi na mpole. Ni mmea tofauti na danzhuye ya dawa (Lophatherum).",
+      "oneLine": "Majani machanga makavu ya mwanzi, kinywaji kisicho na kafeini chenye manukato ya kijani ya majani na utamu safi na mpole — Ni mmea tofauti na danzhuye ya dawa (Lophatherum).",
       "oxidation": "Haitumiki (kinywaji cha mitishamba)",
       "ratioNote": "3 g kwa 300 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -7769,7 +7769,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-zhulanhua": {
       "name": "Chai ya Maua ya Zhulan",
-      "oneLine": "Chai ya kijani ya Shexian iliyonukishwa kwa maua ya zhulan, maua madogo ya njano yenye umaridadi juu ya ladha safi ya kijani.",
+      "oneLine": "Chai ya kijani ya Shexian iliyonukishwa kwa maua ya zhulan — maua madogo ya njano yenye umaridadi juu ya ladha safi ya kijani.",
       "oxidation": "0% (msingi wa chai ya kijani)",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 3–4 za kuloweka",
@@ -7785,7 +7785,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-malawi": {
       "name": "Chai Nyeusi ya Malawi",
-      "oneLine": "Chai nyeusi kutoka sekta ya chai ya kibiashara ya Afrika iliyo kongwe zaidi inayoendelea kufanya kazi, yenye kinywaji kizito na nguvu kali.",
+      "oneLine": "Chai nyeusi kutoka sekta ya chai ya kibiashara ya Afrika iliyo kongwe zaidi inayoendelea kufanya kazi — yenye kinywaji kizito na nguvu kali.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 1–2 za kuloweka",
@@ -7801,7 +7801,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-java": {
       "name": "Chai Nyeusi ya Java",
-      "oneLine": "Chai nyeusi ya kawaida kutoka nyanda za juu za Priangan za Java Magharibi, yenye kimea na matunda makavu juu ya ukali safi.",
+      "oneLine": "Chai nyeusi ya kawaida kutoka nyanda za juu za Priangan za Java Magharibi — yenye kimea na matunda makavu juu ya ukali safi.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -7849,7 +7849,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-huangdan": {
       "name": "Huang Dan",
-      "oneLine": "Aina ya oolong kutoka Luoyan, Anxi; chai inayowakilisha inayotengenezwa kwayo ni Huang Jin Gui.",
+      "oneLine": "Aina ya oolong kutoka Luoyan, Anxi — chai inayowakilisha inayotengenezwa kwayo ni Huang Jin Gui.",
       "oxidation": "karibu 35%",
       "ratioNote": "7 g katika gaiwan ya 110 ml",
       "rounds": "Mara 6 za kuloweka",
@@ -7865,7 +7865,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong-yingzhi-hongxin": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "Aina ya kienyeji ya Taiwan, mzazi wa chavua wa Jin Xuan na mzazi wa mbegu wa Cuiyu, katika mizizi ya ufugaji wa oolong ya Taiwan.",
+      "oneLine": "Aina ya kienyeji ya Taiwan, mzazi wa chavua wa Jin Xuan na mzazi wa mbegu wa Cuiyu — katika mizizi ya ufugaji wa oolong ya Taiwan.",
       "oxidation": "karibu 25%",
       "ratioNote": "5 g katika 150 ml",
       "rounds": "Mara 5 za kuloweka",
@@ -7881,7 +7881,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-peach-oolong": {
       "name": "Oolong ya Pichi",
-      "oneLine": "Oolong ya Taiwan iliyonukishwa kwa pichi na kuchanganywa na vipande vya pichi kavu, utamu wa pichi nyeupe iliyoiva ukienea juu ya maua mepesi.",
+      "oneLine": "Oolong ya Taiwan iliyonukishwa kwa pichi na kuchanganywa na vipande vya pichi kavu — utamu wa pichi nyeupe iliyoiva ukienea juu ya maua mepesi.",
       "oxidation": "karibu 20–40% (hutegemea msingi)",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 3–4 za kuloweka",
@@ -7897,7 +7897,7 @@ window.TEAFaiDataSw = (function () {
     },
     "blend-yuzu-puer": {
       "name": "Pu'er ya Yuzu",
-      "oneLine": "Pu'er iliyoiva iliyonukishwa kwa maganda ya yuzu, manukato yake machungu-mtamu na angavu yakiwekwa kwa tabaka juu ya utamu wa chai iliyoiva.",
+      "oneLine": "Pu'er iliyoiva iliyonukishwa kwa maganda ya yuzu — manukato yake machungu-mtamu na angavu yakiwekwa kwa tabaka juu ya utamu wa chai iliyoiva.",
       "oxidation": "Imechakachuliwa baadaye · iliyoiva",
       "ratioNote": "5 g kwa 200 ml, kuosha mara moja",
       "rounds": "Mara 6–8 za kuloweka",
@@ -7913,7 +7913,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-azores": {
       "name": "Chai Nyeusi ya Azores",
-      "oneLine": "Chai nyeusi kutoka São Miguel, kisiwa cha volkeno cha Atlantiki, chenye kinywaji safi na utamu laini wa kimea.",
+      "oneLine": "Chai nyeusi kutoka São Miguel, kisiwa cha volkeno cha Atlantiki — chenye kinywaji safi na utamu laini wa kimea.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7929,7 +7929,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-krasnodar": {
       "name": "Chai Nyeusi ya Krasnodar",
-      "oneLine": "Chai nyeusi kutoka wilaya ya Sochi kwenye Bahari Nyeusi, yenye kinywaji kizito, harufu tamu ya kimea na ukakasi safi.",
+      "oneLine": "Chai nyeusi kutoka wilaya ya Sochi kwenye Bahari Nyeusi — yenye kinywaji kizito, harufu tamu ya kimea na ukakasi safi.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7945,7 +7945,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-lankaran": {
       "name": "Chai Nyeusi ya Lankaran",
-      "oneLine": "Chai nyeusi kutoka Lankaran kwenye pwani ya Caspian, yenye kinywaji kizito, utamu wa kimea na mwili imara.",
+      "oneLine": "Chai nyeusi kutoka Lankaran kwenye pwani ya Caspian — yenye kinywaji kizito, utamu wa kimea na mwili imara.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7961,7 +7961,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black-charleston": {
       "name": "Chai Nyeusi ya Charleston",
-      "oneLine": "Chai nyeusi inayokuzwa Kisiwa cha Wadmalaw nchini Marekani, yenye kinywaji safi na utamu laini wa kimea.",
+      "oneLine": "Chai nyeusi inayokuzwa Kisiwa cha Wadmalaw nchini Marekani — yenye kinywaji safi na utamu laini wa kimea.",
       "oxidation": "100%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7977,7 +7977,7 @@ window.TEAFaiDataSw = (function () {
     },
     "etc-cascara": {
       "name": "Cascara",
-      "oneLine": "Kinywaji cha maganda na nyama kavu ya tunda la kahawa, kikali na kitamu kama zabibu kavu na hibiscus.",
+      "oneLine": "Kinywaji cha maganda na nyama kavu ya tunda la kahawa — kikali na kitamu kama zabibu kavu na hibiscus.",
       "oxidation": "Hakuna uoksidishaji · kafeini kidogo",
       "ratioNote": "5 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -7993,7 +7993,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-dandelion": {
       "name": "Chai ya Dandelion",
-      "oneLine": "Mzizi wa dandelion uliokaangwa au jani kavu lililolowekwa, harufu tamu ya ukaangaji na uchungu.",
+      "oneLine": "Mzizi wa dandelion uliokaangwa au jani kavu lililolowekwa — harufu tamu ya ukaangaji na uchungu.",
       "oxidation": "Hakuna uoksidishaji · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -8009,7 +8009,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-mogwa": {
       "name": "Chai ya Kwini",
-      "oneLine": "Kinywaji cha majira ya baridi cha Korea cha kwini iliyohifadhiwa katika asali au sukari, ikiyeyushwa ikiwa moto; harufu kali, tamu na yenye uchachu.",
+      "oneLine": "Kinywaji cha majira ya baridi cha Korea cha kwini iliyohifadhiwa katika asali au sukari, ikiyeyushwa ikiwa moto — harufu kali, tamu na yenye uchachu.",
       "oxidation": "Hakuna uoksidishaji · haina kafeini",
       "ratioNote": "Vijiko 2 vya mezani vya sharubati kwa 200 ml",
       "rounds": "Huduma 1",
@@ -8025,7 +8025,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-pine": {
       "name": "Chai ya Majani ya Msonobari",
-      "oneLine": "Machipukizi makavu ya msonobari yaliyolowekwa, harufu safi ya msonobari na ladha ya kawaida.",
+      "oneLine": "Machipukizi makavu ya msonobari yaliyolowekwa — harufu safi ya msonobari na ladha ya kawaida.",
       "oxidation": "Hakuna uoksidishaji · haina kafeini",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2 za kuloweka",
@@ -8041,7 +8041,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-karigane": {
       "name": "Karigane",
-      "oneLine": "Chai ya mashina ya Kijapani kutoka mashina ya gyokuro na sencha laini, tamu na yenye utamu laini wa mchuzi na uchungu mdogo.",
+      "oneLine": "Chai ya mashina ya Kijapani kutoka mashina ya gyokuro na sencha laini — tamu na yenye utamu laini wa mchuzi na uchungu mdogo.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -8057,7 +8057,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark-batabata": {
       "name": "Batabatacha",
-      "oneLine": "Chai nyeusi iliyochakachuliwa kutoka Asahi, Toyama, iliyochakachuliwa kwa ukungu kutoka majani ya kiangazi, kisha huchemshwa na kupigwa hadi povu.",
+      "oneLine": "Chai nyeusi iliyochakachuliwa kutoka Asahi, Toyama — iliyochakachuliwa kwa ukungu kutoka majani ya kiangazi, kisha huchemshwa na kupigwa hadi povu.",
       "oxidation": "Imechakachuliwa baadaye",
       "ratioNote": "5 g kwa 300 ml",
       "rounds": "Huduma 2",
@@ -8073,7 +8073,7 @@ window.TEAFaiDataSw = (function () {
     },
     "green-sayama": {
       "name": "Chai ya Sayama",
-      "oneLine": "Sencha kutoka majani mazito kusini-magharibi mwa Saitama, inayotambulika kwa ukaangaji wa mwisho mkali na ladha yenye nguvu.",
+      "oneLine": "Sencha kutoka majani mazito kusini-magharibi mwa Saitama — inayotambulika kwa ukaangaji wa mwisho mkali na ladha yenye nguvu.",
       "oxidation": "0%",
       "ratioNote": "3 g kwa 200 ml",
       "rounds": "Mara 2–3 za kuloweka",
@@ -8265,7 +8265,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-geranium": {
       "name": "Geranium",
-      "oneLine": "Majani ya geranium yenye harufu yaliyolowekwa, waridi, limao na ubichi wa mimea; si Geranium halisi.",
+      "oneLine": "Majani ya geranium yenye harufu yaliyolowekwa, waridi, limao na ubichi wa mimea — si Geranium halisi.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g (majani 2–3) kwa 200 ml",
       "rounds": "Mimino 2",
@@ -8345,7 +8345,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-nurungji": {
       "name": "Nurungji",
-      "oneLine": "Wali ulioungua chini ya sufuria uliochemshwa kuwa kinywaji, ladha ya wali uliochomwa na utamu nyororo.",
+      "oneLine": "Wali ulioungua chini ya sufuria uliochemshwa kuwa kinywaji — ladha ya wali uliochomwa na utamu nyororo.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "30 g ya nurungji kwa 500 ml",
       "rounds": "Mimino 2",
@@ -8361,7 +8361,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-angelica": {
       "name": "Angelica",
-      "oneLine": "Mchemsho wa mzizi wa angelica, harufu tamu kali ya mimea; utofautishaji wa spishi unahitajika.",
+      "oneLine": "Mchemsho wa mzizi wa angelica, harufu tamu kali ya mimea — utofautishaji wa spishi unahitajika.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "5 g kwa 500 ml",
       "rounds": "Mimino 2",
@@ -8377,7 +8377,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-camellia": {
       "name": "Camellia",
-      "oneLine": "Maua ya camellia yaliyokaushwa yaliyolowekwa, kinywaji cha waridi kibichi na harufu laini ya maua; si chai ya majani.",
+      "oneLine": "Maua ya camellia yaliyokaushwa yaliyolowekwa, kinywaji cha waridi kibichi na harufu laini ya maua — si chai ya majani.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g (maua 2–3) kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8393,7 +8393,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-magnolia": {
       "name": "Magnolia",
-      "oneLine": "Vichipukizi vya magnolia vilivyokaushwa vilivyolowekwa, harufu kali baridi ya maua.",
+      "oneLine": "Vichipukizi vya magnolia vilivyokaushwa vilivyolowekwa — harufu kali baridi ya maua.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g (vichipukizi 3–4) kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8409,7 +8409,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-cherryblossom": {
       "name": "Maua ya Cherry",
-      "oneLine": "Maua ya cherry yaliyochujwa kwa chumvi yaliyofunguliwa kwa maji ya moto, ua la waridi kibichi na chumvi laini.",
+      "oneLine": "Maua ya cherry yaliyochujwa kwa chumvi yaliyofunguliwa kwa maji ya moto — ua la waridi kibichi na chumvi laini.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "3 g ya maua yaliyochujwa (maua 2–3) kwa 200 ml",
       "rounds": "Mimino 2",
@@ -8425,7 +8425,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-loquat": {
       "name": "Lokwati",
-      "oneLine": "Jani la lokwati lililokaushwa lililochemshwa, ladha isiyo na ukali iliyo wazi na uchungu kidogo nyuma.",
+      "oneLine": "Jani la lokwati lililokaushwa lililochemshwa — ladha isiyo na ukali iliyo wazi na uchungu kidogo nyuma.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "3 g kwa 500 ml",
       "rounds": "Mimino 2",
@@ -8441,7 +8441,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-cinnamon": {
       "name": "Mdalasini",
-      "oneLine": "Ganda la mdalasini lililochemshwa, harufu tamu kali; cassia na Ceylon ni spishi tofauti.",
+      "oneLine": "Ganda la mdalasini lililochemshwa, harufu tamu kali — cassia na Ceylon ni spishi tofauti.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "5 g (fimbo 1) kwa 500 ml",
       "rounds": "Mimino 2",
@@ -8457,7 +8457,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-tamarind": {
       "name": "Ukwaju",
-      "oneLine": "Nyama ya ukwaju iliyoyeyushwa katika maji, uchachu kwanza na utamu nyuma.",
+      "oneLine": "Nyama ya ukwaju iliyoyeyushwa katika maji — uchachu kwanza na utamu nyuma.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "10 g ya nyama kwa 500 ml",
       "rounds": "Mimino 2",
@@ -8473,7 +8473,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-marjoram": {
       "name": "Marjoram",
-      "oneLine": "Jani la marjoram lililolowekwa, harufu tamu yenye joto ya mimea; spishi tofauti na oregano.",
+      "oneLine": "Jani la marjoram lililolowekwa, harufu tamu yenye joto ya mimea — spishi tofauti na oregano.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g kwa 200 ml",
       "rounds": "Mimino 2",
@@ -8489,7 +8489,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-acacia": {
       "name": "Akasia",
-      "oneLine": "Maua ya Robinia yaliyokaushwa yaliyolowekwa, harufu tamu ya maua kama asali; si Akasia halisi.",
+      "oneLine": "Maua ya Robinia yaliyokaushwa yaliyolowekwa, harufu tamu ya maua kama asali — si Akasia halisi.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8505,7 +8505,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-edelweiss": {
       "name": "Edelweiss",
-      "oneLine": "Maua ya edelweiss yanayolimwa yaliyolowekwa, ladha isiyo na ukali iliyo wazi na noti nyepesi za maua.",
+      "oneLine": "Maua ya edelweiss yanayolimwa yaliyolowekwa — ladha isiyo na ukali iliyo wazi na noti nyepesi za maua.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8521,7 +8521,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-osmanthus": {
       "name": "Osmanthus",
-      "oneLine": "Maua ya osmanthus peke yake yaliyolowekwa, harufu tamu ya maua kama aprikoti na pichi.",
+      "oneLine": "Maua ya osmanthus peke yake yaliyolowekwa — harufu tamu ya maua kama aprikoti na pichi.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g ya maua (vijiko 2 vya chai) kwa 300 ml",
       "rounds": "Mimino 3",
@@ -8537,7 +8537,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-celosia": {
       "name": "Celosia",
-      "oneLine": "Maua ya celosia yaliyokaushwa yaliyolowekwa, kinywaji cha waridi kibichi, ladha iliyo wazi isiyo na ukali.",
+      "oneLine": "Maua ya celosia yaliyokaushwa yaliyolowekwa — kinywaji cha waridi kibichi, ladha iliyo wazi isiyo na ukali.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "3 g ya maua kwa 300 ml",
       "rounds": "Mimino 3",
@@ -8553,7 +8553,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-violet": {
       "name": "Violeti",
-      "oneLine": "Maua ya violeti yaliyokaushwa yaliyolowekwa, kinywaji cha zambarau kinachogeuka waridi kwa asidi.",
+      "oneLine": "Maua ya violeti yaliyokaushwa yaliyolowekwa — kinywaji cha zambarau kinachogeuka waridi kwa asidi.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g ya maua kwa 300 ml",
       "rounds": "Mimino 3",
@@ -8569,7 +8569,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-iris": {
       "name": "Iris",
-      "oneLine": "Iris kwa kawaida hainywewi kama chai; kipengele hiki ni kwa kumbukumbu ya ensaiklopidia.",
+      "oneLine": "Iris kwa kawaida hainywewi kama chai — kipengele hiki ni kwa kumbukumbu ya ensaiklopidia.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g ya maua kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8585,7 +8585,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-pansy": {
       "name": "Pansy",
-      "oneLine": "Maua ya pansy yaliyolimwa kwa chakula yaliyolowekwa, mvuto wa rangi na harufu laini.",
+      "oneLine": "Maua ya pansy yaliyolimwa kwa chakula yaliyolowekwa — mvuto wa rangi na harufu laini.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g ya maua kwa 300 ml",
       "rounds": "Mimino 3",
@@ -8601,7 +8601,7 @@ window.TEAFaiDataSw = (function () {
     },
     "herb-freesia": {
       "name": "Freesia",
-      "oneLine": "Freesia kwa kawaida hainywewi kama chai; kipengele hiki ni kwa kumbukumbu ya ensaiklopidia.",
+      "oneLine": "Freesia kwa kawaida hainywewi kama chai — kipengele hiki ni kwa kumbukumbu ya ensaiklopidia.",
       "oxidation": "Hakuna · bila kafeini",
       "ratioNote": "2 g ya maua kwa 300 ml",
       "rounds": "Mimino 2",
@@ -8678,7 +8678,7 @@ window.TEAFaiDataSw = (function () {
     },
     "oolong": {
       "name": "Chai ya oolong",
-      "oneLine": "Sanaa ya oksidishaji nusu: kusimama hasa mahali unapotaka.",
+      "oneLine": "Sanaa ya oksidishaji nusu — kusimama hasa mahali unapotaka.",
       "oxidation": "15–70%",
       "ratioNote": "g 5–7 kwa ml 110 katika gaiwan; g 5 kwa ml 300 katika kikombe cha Magharibi",
       "rounds": "mizunguko 7–10 ya kuloweka",
@@ -8698,7 +8698,7 @@ window.TEAFaiDataSw = (function () {
     },
     "black": {
       "name": "Chai nyeusi",
-      "oneLine": "Imeoksidishwa kikamilifu. Rangi nyekundu na nguvu ya kubeba maziwa hutoka hapa.",
+      "oneLine": "Imeoksidishwa kikamilifu — Rangi nyekundu na nguvu ya kubeba maziwa hutoka hapa.",
       "oxidation": "80–95%",
       "ratioNote": "Kwa chai ya maziwa, tumia g 5 kwa ml 200 kwa kikombe chenye nguvu zaidi",
       "rounds": "mizunguko 1–2 ya kuloweka",
@@ -8719,7 +8719,7 @@ window.TEAFaiDataSw = (function () {
     },
     "dark": {
       "name": "Chai nyeusi iliyochachushwa · Pu-erh",
-      "oneLine": "Wakati hapa si muda wa kuhifadhi; ni kiungo.",
+      "oneLine": "Wakati hapa si muda wa kuhifadhi — ni kiungo.",
       "oxidation": "Imechachushwa baadaye",
       "ratioNote": "g 5 kwa ml 100 katika gaiwan au buli la Yixing; suuza mara moja au mbili",
       "rounds": "mizunguko 8 au zaidi ya kuloweka",
